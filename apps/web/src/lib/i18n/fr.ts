@@ -115,6 +115,11 @@ export const fr = {
     progress: 'Progresser',
     listen: 'Écouter le programme',
     listenHint: 'les leçons lues à voix haute',
+
+    // Les trois groupes du menu « Progresser », et de sa page.
+    groupLearn: 'Apprendre',
+    groupTrain: 'S’entraîner',
+    groupReference: 'Références',
   },
 
   home: {
@@ -1374,7 +1379,7 @@ export const fr = {
   progress: {
     title: 'Progresser',
     intro:
-      'Commence par savoir où tu en es : ton palier dit ce qui te coûte des points, et tout le reste s’y range derrière.',
+      'Les leçons et la carrière pour apprendre, des positions pour t’entraîner, les références sous la main. Ton palier dit par où commencer.',
     metaDesc:
       'Ton palier, le test de niveau, les leçons guidées, la carrière et les puzzles, au même endroit.',
     palier: 'Ton palier',
@@ -1398,7 +1403,6 @@ export const fr = {
     dailyBlurb: 'La même position pour tout le monde de ton niveau. La suivante arrive à minuit.',
     dailyDetail: 'Compte pour ta série',
     dailyDone: 'relevé',
-    moreTitle: 'Pour aller plus loin',
   },
 
   level: {

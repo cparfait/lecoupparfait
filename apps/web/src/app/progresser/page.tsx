@@ -4,18 +4,18 @@
  * Sommaire de « Progresser ».
  *
  * La rubrique réunit ce que « Apprendre » et « S'entraîner » se partageaient,
- * plus la carrière : treize destinations. Les montrer toutes en grand aurait
+ * plus la carrière : quatorze destinations. Les montrer toutes en grand aurait
  * refait le mur de cartes qu'on voulait quitter — chaque page répond à une
  * question, et le reste attend qu'on le demande.
  *
- * Six portes pleines, donc, dans l'ordre de la question qu'on se pose en
- * arrivant : d'abord « où j'en suis ? » — le palier, et le test qui le mesure,
- * c'est la porte d'entrée —, puis « qu'est-ce que je fais maintenant ? » —
- * une leçon, un chapitre de carrière, des positions. Le reste, qu'on consulte
- * plus qu'on ne pratique, tient dans une liste compacte, lue dans
- * `navigation.ts` : une destination ajoutée à la rubrique y apparaît d'elle-même.
+ * La page suit les groupes du menu, lus dans `navigation.ts` — apprendre,
+ * s'entraîner, consulter —, pour qu'on retrouve en grand ce qu'on vient de
+ * parcourir en petit. Dans chaque groupe, les portes pleines d'abord, puis le
+ * reste en cartes compactes : une destination ajoutée à la rubrique y apparaît
+ * d'elle-même, à sa place.
  */
 
+import clsx from 'clsx'
 import { Check, Gauge, GraduationCap, Puzzle, Target, Trophy, Zap } from 'lucide-react'
 import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
 import { Chip, TitreDePage, TitreDeSection } from '@/components/ui/index.tsx'
@@ -23,26 +23,12 @@ import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { queteFaite } from '@/lib/daily/quotidien.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { NOMBRE_DE_LECONS } from '@/lib/lessons/compte.ts'
-import { SECTIONS } from '@/lib/navigation.ts'
+import { entreesParGroupe, SECTIONS } from '@/lib/navigation.ts'
 
 const SECTION = SECTIONS.find((s) => s.id === 'progresser')
 const TEINTE = SECTION?.teinte
 
 const PORTES = [
-  {
-    href: '/apprendre/palier',
-    icon: Target,
-    titreKey: 'progress.palier',
-    phraseKey: 'progress.palierBlurb',
-    detailKey: 'progress.palierDetail',
-  },
-  {
-    href: '/apprendre/niveau',
-    icon: Gauge,
-    titreKey: 'progress.levelTest',
-    phraseKey: 'progress.levelTestBlurb',
-    detailKey: 'progress.levelTestDetail',
-  },
   {
     href: '/apprendre',
     icon: GraduationCap,
@@ -56,6 +42,20 @@ const PORTES = [
     titreKey: 'progress.career',
     phraseKey: 'progress.careerBlurb',
     detailKey: 'progress.careerDetail',
+  },
+  {
+    href: '/apprendre/palier',
+    icon: Target,
+    titreKey: 'progress.palier',
+    phraseKey: 'progress.palierBlurb',
+    detailKey: 'progress.palierDetail',
+  },
+  {
+    href: '/apprendre/niveau',
+    icon: Gauge,
+    titreKey: 'progress.levelTest',
+    phraseKey: 'progress.levelTestBlurb',
+    detailKey: 'progress.levelTestDetail',
   },
   {
     href: '/puzzles',
@@ -73,10 +73,15 @@ const PORTES = [
   },
 ] as const
 
-const EN_GRAND = new Set<string>(PORTES.map((porte) => porte.href))
-
-/** Le reste de la rubrique, dans l'ordre de `navigation.ts`. */
-const EN_LISTE = (SECTION?.entrees ?? []).filter((entree) => !EN_GRAND.has(entree.href))
+/** Les groupes de la rubrique, chacun avec ses portes pleines et le reste. */
+const GROUPES = (SECTION ? entreesParGroupe(SECTION) : []).map(({ groupe, entrees }) => {
+  const hrefs = new Set(entrees.map((entree) => entree.href))
+  return {
+    groupe,
+    portes: PORTES.filter((porte) => hrefs.has(porte.href)),
+    reste: entrees.filter((entree) => !PORTES.some((porte) => porte.href === entree.href)),
+  }
+})
 
 export default function ProgresserPage() {
   const t = useT()
@@ -89,48 +94,51 @@ export default function ProgresserPage() {
     <div className="page">
       <TitreDePage intro={t('progress.intro')}>{t('progress.title')}</TitreDePage>
 
-      <div className="grille-cartes">
-        {PORTES.map(({ href, icon, titreKey, phraseKey, detailKey }, index) => (
-          <CarteDestination
-            key={href}
-            href={href}
-            icon={icon}
-            teinte={TEINTE}
-            titre={t(titreKey)}
-            phrase={t(phraseKey)}
-            detail={t(detailKey, { n: NOMBRE_DE_LECONS })}
-            badge={
-              href.includes('defi=1') && defiFait ? (
-                <Chip tone="success">
-                  <Check size={11} aria-hidden />
-                  {t('progress.dailyDone')}
-                </Chip>
-              ) : undefined
-            }
-            className="animate-slide-up"
-            style={{ animationDelay: `${index * 50}ms` }}
-          />
-        ))}
-      </div>
-
-      {EN_LISTE.length > 0 && (
-        <section className="mt-10">
-          <TitreDeSection>{t('progress.moreTitle')}</TitreDeSection>
-          <div className="grille-cartes">
-            {EN_LISTE.map((entree) => (
-              <CarteDestination
-                key={entree.href}
-                href={entree.href}
-                icon={entree.icon}
-                teinte={TEINTE}
-                titre={t(entree.labelKey)}
-                phrase={entree.hintKey ? t(entree.hintKey, entree.hintVars) : undefined}
-                compacte
-              />
-            ))}
-          </div>
+      {GROUPES.map(({ groupe, portes, reste }, rang) => (
+        <section key={groupe.id} className={clsx(rang > 0 && 'mt-10')}>
+          <TitreDeSection>{t(groupe.labelKey)}</TitreDeSection>
+          {portes.length > 0 && (
+            <div className="grille-cartes">
+              {portes.map(({ href, icon, titreKey, phraseKey, detailKey }, index) => (
+                <CarteDestination
+                  key={href}
+                  href={href}
+                  icon={icon}
+                  teinte={TEINTE}
+                  titre={t(titreKey)}
+                  phrase={t(phraseKey)}
+                  detail={t(detailKey, { n: NOMBRE_DE_LECONS })}
+                  badge={
+                    href.includes('defi=1') && defiFait ? (
+                      <Chip tone="success">
+                        <Check size={11} aria-hidden />
+                        {t('progress.dailyDone')}
+                      </Chip>
+                    ) : undefined
+                  }
+                  className="animate-slide-up"
+                  style={{ animationDelay: `${index * 50}ms` }}
+                />
+              ))}
+            </div>
+          )}
+          {reste.length > 0 && (
+            <div className={clsx('grille-cartes', portes.length > 0 && 'mt-4')}>
+              {reste.map((entree) => (
+                <CarteDestination
+                  key={entree.href}
+                  href={entree.href}
+                  icon={entree.icon}
+                  teinte={TEINTE}
+                  titre={t(entree.labelKey)}
+                  phrase={entree.hintKey ? t(entree.hintKey, entree.hintVars) : undefined}
+                  compacte
+                />
+              ))}
+            </div>
+          )}
         </section>
-      )}
+      ))}
     </div>
   )
 }

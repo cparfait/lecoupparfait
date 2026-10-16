@@ -47,6 +47,7 @@ import { brancherToucher } from '@/lib/notificationsAppli.ts'
 import { brancherRetourGoogle } from '@/lib/auth/googleAppli.ts'
 import { avantagePour, type AvantageCompte } from '@/lib/compte/avantages.ts'
 import {
+  entreesParGroupe,
   estActif,
   estDansPlus,
   PAGES_APPLICATION,
@@ -376,10 +377,13 @@ function MenuSection({
 }) {
   const t = useT()
   const active = sectionActive(section, pathname)
+  const groupes = entreesParGroupe(section)
 
   return (
     <Menu
-      largeur="w-72"
+      // Groupée, la rubrique s'étale en colonnes plutôt qu'en hauteur : voir
+      // `SectionNav.groupes`. Le panneau se recadre de lui-même s'il déborde.
+      largeur={groupes.length > 0 ? 'w-[46rem]' : 'w-72'}
       label={t(section.labelKey)}
       boutonClassName={MENU_BARRE}
       declencheur={(ouvert) => (
@@ -402,14 +406,46 @@ function MenuSection({
         />
       )}
 
-      {section.entrees.map((entree) => (
-        <EntreeDeMenu
-          key={entree.href}
-          entree={entree}
-          intercepter={intercepter}
-          onPorte={onPorte}
-        />
-      ))}
+      {groupes.length > 0 ? (
+        <div className="grid grid-cols-3 gap-1.5">
+          {groupes.map(({ groupe, entrees }) => (
+            <div
+              key={groupe.id}
+              role="group"
+              aria-label={t(groupe.labelKey)}
+              // Le groupe mis en avant — apprendre — est posé sur un fond cerné
+              // d'un filet (le fond seul se confond avec le panneau en thème clair) :
+              // c'est la première colonne qu'on lit, et la seule qui en porte.
+              className={clsx(
+                'rounded-[var(--radius-sm)] pb-1',
+                groupe.enAvant && 'bg-surface/70 ring-1 ring-inset ring-line',
+              )}
+            >
+              <p className="px-2.5 pb-1 pt-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-faint">
+                {t(groupe.labelKey)}
+              </p>
+              {entrees.map((entree) => (
+                <EntreeDeMenu
+                  key={entree.href}
+                  entree={entree}
+                  teinte={groupe.enAvant ? section.teinte : undefined}
+                  intercepter={intercepter}
+                  onPorte={onPorte}
+                />
+              ))}
+            </div>
+          ))}
+        </div>
+      ) : (
+        section.entrees.map((entree) => (
+          <EntreeDeMenu
+            key={entree.href}
+            entree={entree}
+            intercepter={intercepter}
+            onPorte={onPorte}
+          />
+        ))
+      )}
     </Menu>
   )
 }
@@ -585,10 +621,13 @@ function PorteDeRubrique({
 /** Une destination d'un menu de la barre, avec son cadenas s'il y a lieu. */
 function EntreeDeMenu({
   entree,
+  teinte,
   intercepter,
   onPorte,
 }: {
   entree: EntreeNav
+  /** L'icône dans la teinte de la rubrique, pour le groupe mis en avant. */
+  teinte?: string
   intercepter: Intercepteur
   onPorte: (porte: { avantage: AvantageCompte; href: string }) => void
 }) {
@@ -610,9 +649,16 @@ function EntreeDeMenu({
       }}
       className="flex items-start gap-2.5 rounded-[var(--radius-sm)] px-2.5 py-2 transition-colors hover:bg-surface-hover"
     >
-      <Icone size={16} className="mt-0.5 shrink-0 text-muted" aria-hidden />
+      <Icone
+        size={16}
+        className={clsx('mt-0.5 shrink-0', !teinte && 'text-muted')}
+        style={teinte ? { color: teinte } : undefined}
+        aria-hidden
+      />
       <span className="min-w-0 flex-1">
-        <span className="block text-sm font-medium">{t(entree.labelKey)}</span>
+        <span className={clsx('block text-sm', teinte ? 'font-semibold' : 'font-medium')}>
+          {t(entree.labelKey)}
+        </span>
         {entree.hintKey && (
           <span className="block text-[12px] leading-snug text-faint">
             {t(entree.hintKey, entree.hintVars)}

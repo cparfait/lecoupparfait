@@ -114,6 +114,11 @@ export const en: Dictionary = {
     progress: 'Improve',
     listen: 'Listen to the curriculum',
     listenHint: 'the lessons read aloud',
+
+    // The three groups of the “Improve” menu, and of its page.
+    groupLearn: 'Learn',
+    groupTrain: 'Practise',
+    groupReference: 'Reference',
   },
 
   home: {
@@ -1337,7 +1342,7 @@ export const en: Dictionary = {
   progress: {
     title: 'Improve',
     intro:
-      'Start by finding out where you stand: your tier shows what is costing you points, and everything else lines up behind it.',
+      'Lessons and the career to learn, positions to practise, references close at hand. Your tier tells you where to start.',
     metaDesc:
       'Your tier, the level test, guided lessons, the career and puzzles, all in one place.',
     palier: 'Your tier',
@@ -1360,7 +1365,6 @@ export const en: Dictionary = {
     dailyBlurb: 'The same position for everyone at your level. The next one arrives at midnight.',
     dailyDetail: 'Counts towards your streak',
     dailyDone: 'done',
-    moreTitle: 'Going further',
   },
 
   level: {

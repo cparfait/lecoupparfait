@@ -79,6 +79,18 @@ export interface EntreeNav {
    * Android —, où elle ne mènerait à rien d'utile.
    */
   bureau?: boolean
+  /** Le groupe de la rubrique où ranger l'entrée — voir `SectionNav.groupes`. */
+  groupe?: string
+}
+
+export interface GroupeNav {
+  id: string
+  labelKey: TranslationKey
+  /**
+   * Le groupe que le menu met en avant : posé sur un fond, ses icônes dans la
+   * teinte de la rubrique. Un seul par rubrique, sinon plus aucun ne l'est.
+   */
+  enAvant?: boolean
 }
 
 export interface SectionNav {
@@ -117,6 +129,20 @@ export interface SectionNav {
    * assombrit chacune pour tenir le contraste.
    */
   teinte: string
+  /**
+   * Les groupes de la rubrique, dans l'ordre — quand elle en a.
+   *
+   * « Progresser » a fini par compter quatorze destinations. Alignées dans un
+   * menu, elles demandaient 890 pixels et une barre de défilement : les leçons
+   * se perdaient entre les puzzles et le glossaire, alors qu'apprendre est la
+   * raison d'être de l'application. Rangées en groupes titrés, elles tiennent
+   * en colonnes côte à côte, et la page de la rubrique reprend les mêmes.
+   *
+   * Chaque entrée nomme son groupe (`EntreeNav.groupe`) ; les entrées d'un même
+   * groupe se suivent dans `entrees`, et l'ordre de `entrees` reste celui de
+   * lecture partout ailleurs.
+   */
+  groupes?: GroupeNav[]
   entrees: EntreeNav[]
 }
 
@@ -186,13 +212,19 @@ export const SECTIONS: SectionNav[] = [
    * Progresser : tout ce qui sert à devenir meilleur, en une rubrique.
    *
    * Elle réunit ce qui vivait dans « Apprendre » et « S'entraîner », plus la
-   * carrière. L'ordre suit la question qu'on se pose en arrivant : d'abord
-   * « où j'en suis ? » (le palier, le test qui le mesure), puis « qu'est-ce que
-   * je fais maintenant ? » (une leçon, un chapitre, des positions), enfin les
-   * références qu'on consulte plus qu'on ne les pratique.
+   * carrière, et range le tout en trois groupes : ce qu'on apprend, ce qu'on
+   * pratique, ce qu'on consulte.
+   *
+   * Apprendre d'abord, et les leçons en tête. Le palier ouvrait la liste —
+   * « où j'en suis ? » avant « qu'est-ce que je fais ? » —, mais sur quatorze
+   * lignes à plat, la première qui enseignait quelque chose arrivait en
+   * troisième position, et l'on ne voyait plus que l'application sert d'abord
+   * à apprendre. Le palier et le test de niveau restent dans le même groupe :
+   * ils disent par quoi commencer.
    *
    * Une seule teinte, celle d'« Apprendre » : deux couleurs dans une même
-   * rubrique auraient redessiné la frontière qu'on vient de retirer.
+   * rubrique auraient redessiné la frontière qu'on vient de retirer. Les
+   * groupes se distinguent par leur titre, pas par une couleur.
    */
   {
     id: 'progresser',
@@ -204,44 +236,64 @@ export const SECTIONS: SectionNav[] = [
     // n'est plus l'entrée d'aucun menu. `/apprendre`, lui, est l'entrée
     // « Leçons ».
     aussiSur: ['/entrainer'],
+    groupes: [
+      { id: 'apprendre', labelKey: 'nav.groupLearn', enAvant: true },
+      { id: 'entrainer', labelKey: 'nav.groupTrain' },
+      { id: 'consulter', labelKey: 'nav.groupReference' },
+    ],
     entrees: [
-      // Le palier en tête : c'est la réponse à « je suis à 900, qu'est-ce qui
-      // me coûte des points ? », la question qu'on se pose en arrivant — là où
-      // le sommaire des leçons répond à « qu'est-ce qu'il y a à apprendre ? ».
-      {
-        href: '/apprendre/palier',
-        labelKey: 'nav.palier',
-        icon: Target,
-        hintKey: 'nav.palierHint',
-      },
-      // Le test juste après : c'est lui qui dit dans quel palier on est. Il
-      // figurait dans les deux anciennes rubriques, faute d'en avoir une.
-      {
-        href: '/apprendre/niveau',
-        labelKey: 'nav.levelTest',
-        icon: Gauge,
-        hintKey: 'nav.levelTestHint',
-      },
       {
         href: '/apprendre',
         labelKey: 'nav.lessons',
         icon: GraduationCap,
         hintKey: 'nav.lessonsHint',
         hintVars: { n: NOMBRE_DE_LECONS },
+        groupe: 'apprendre',
       },
-      { href: '/carriere', labelKey: 'nav.career', icon: Trophy, hintKey: 'nav.careerHint' },
-      { href: '/puzzles', labelKey: 'nav.puzzles', icon: Puzzle, hintKey: 'nav.puzzlesHint' },
+      {
+        href: '/carriere',
+        labelKey: 'nav.career',
+        icon: Trophy,
+        hintKey: 'nav.careerHint',
+        groupe: 'apprendre',
+      },
+      // Le palier répond à « je suis à 900, qu'est-ce qui me coûte des
+      // points ? », et le test dit dans quel palier on est. Il figurait dans
+      // les deux anciennes rubriques, faute d'en avoir une.
+      {
+        href: '/apprendre/palier',
+        labelKey: 'nav.palier',
+        icon: Target,
+        hintKey: 'nav.palierHint',
+        groupe: 'apprendre',
+      },
+      {
+        href: '/apprendre/niveau',
+        labelKey: 'nav.levelTest',
+        icon: Gauge,
+        hintKey: 'nav.levelTestHint',
+        groupe: 'apprendre',
+      },
+      {
+        href: '/puzzles',
+        labelKey: 'nav.puzzles',
+        icon: Puzzle,
+        hintKey: 'nav.puzzlesHint',
+        groupe: 'entrainer',
+      },
       {
         href: '/puzzles?defi=1',
         labelKey: 'nav.dailyChallenge',
         icon: Zap,
         hintKey: 'nav.dailyChallengeHint',
+        groupe: 'entrainer',
       },
       {
         href: '/puzzles/rush',
         labelKey: 'nav.puzzleRush',
         icon: Timer,
         hintKey: 'nav.puzzleRushHint',
+        groupe: 'entrainer',
       },
       // Ses propres fautes, après les positions des autres : même geste que
       // les puzzles, mais le matériau vient de ses analyses. Sous
@@ -252,33 +304,52 @@ export const SECTIONS: SectionNav[] = [
         labelKey: 'revoir.nav',
         icon: RotateCcw,
         hintKey: 'revoir.navHint',
+        groupe: 'entrainer',
       },
-      { href: '/finales', labelKey: 'nav.endgames', icon: Crown, hintKey: 'nav.endgamesHint' },
+      // Les finales se pratiquent — on les joue contre le moteur —, et la
+      // vision aussi : elles s'entraînent, elles ne se consultent pas.
+      {
+        href: '/finales',
+        labelKey: 'nav.endgames',
+        icon: Crown,
+        hintKey: 'nav.endgamesHint',
+        groupe: 'entrainer',
+      },
+      {
+        href: '/vision',
+        labelKey: 'nav.vision',
+        icon: Eye,
+        hintKey: 'nav.visionHint',
+        groupe: 'entrainer',
+      },
       // Puis les références, qu'on consulte plus qu'on ne les pratique.
+      {
+        href: '/ouvertures',
+        labelKey: 'nav.openings',
+        icon: BookOpen,
+        hintKey: 'nav.openingsHint',
+        groupe: 'consulter',
+      },
       {
         href: '/apprendre/principes',
         labelKey: 'nav.principes',
         icon: ListChecks,
         hintKey: 'nav.principesHint',
+        groupe: 'consulter',
+      },
+      {
+        href: '/glossaire',
+        labelKey: 'nav.glossary',
+        icon: BookMarked,
+        hintKey: 'nav.glossaryHint',
+        groupe: 'consulter',
       },
       {
         href: '/apprendre/ecoute',
         labelKey: 'nav.listen',
         icon: Headphones,
         hintKey: 'nav.listenHint',
-      },
-      {
-        href: '/ouvertures',
-        labelKey: 'nav.openings',
-        icon: BookOpen,
-        hintKey: 'nav.openingsHint',
-      },
-      { href: '/vision', labelKey: 'nav.vision', icon: Eye, hintKey: 'nav.visionHint' },
-      {
-        href: '/glossaire',
-        labelKey: 'nav.glossary',
-        icon: BookMarked,
-        hintKey: 'nav.glossaryHint',
+        groupe: 'consulter',
       },
     ],
   },
@@ -471,6 +542,21 @@ export const RACCOURCIS_MOBILES: EntreeNav[] = [
     ],
   },
 ]
+
+/**
+ * Les entrées de la rubrique, groupe par groupe, dans l'ordre de `groupes`.
+ *
+ * Vide quand la rubrique n'a pas de groupes. Une entrée qui ne nomme aucun
+ * groupe connu n'apparaît pas : le contrôle de `navigation.test.ts` y veille.
+ */
+export function entreesParGroupe(
+  section: SectionNav,
+): Array<{ groupe: GroupeNav; entrees: EntreeNav[] }> {
+  return (section.groupes ?? []).map((groupe) => ({
+    groupe,
+    entrees: section.entrees.filter((entree) => entree.groupe === groupe.id),
+  }))
+}
 
 /**
  * Vrai si le chemin courant relève de cette section.
