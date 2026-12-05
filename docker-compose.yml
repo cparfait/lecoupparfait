@@ -103,8 +103,7 @@ services:
       - ./backups:/backups
     entrypoint: >
       sh -c "while true; do
-        pg_dump -h db -U ${POSTGRES_USER:-coupparfait} -d ${POSTGRES_DB:-coupparfait} -Fc
-          -f /backups/coupparfait-$$(date +%Y%m%d-%H%M%S).dump &&
+        pg_dump -h db -U ${POSTGRES_USER:-coupparfait} -d ${POSTGRES_DB:-coupparfait} -Fc -f /backups/coupparfait-$$(date +%Y%m%d-%H%M%S).dump &&
         find /backups -name 'coupparfait-*.dump' -mtime +14 -delete;
         sleep 86400;
       done"
