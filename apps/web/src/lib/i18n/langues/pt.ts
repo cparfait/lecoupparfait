@@ -338,7 +338,10 @@ export const pt: Traduction = {
     title: 'Jogar com alguém',
     introLive: 'Escolha um ritmo, depois envie um link ou desafie um contato.',
     timeControl: 'Ritmo',
+    timeControlHint: '“3 | 2” quer dizer 3 minutos no início e mais 2 segundos a cada lance seu.',
     orOverDays: 'Ou ao longo de vários dias',
+    daysShort: 'corr.',
+    dayUnit: '{n} d',
     sendLink: 'Enviar um link de partida',
     sendLinkDetail:
       'Uma partida com qualquer pessoa. O adversário não precisa de conta: clica e joga.',
@@ -434,6 +437,15 @@ export const pt: Traduction = {
     download: 'Baixar o aplicativo',
     upToDate: 'Atualizado',
     update: 'Atualizar',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Notificações',
+  },
+
+  install: {
+    ios: 'No iPhone e iPad: toque em compartilhar e depois em “Adicionar à Tela de Início”. Isso também libera as notificações.',
+    manual: 'Procure “Instalar” ou “Adicionar à tela inicial” no menu do navegador.',
   },
 
   leaderboard: {
@@ -665,6 +677,7 @@ export const pt: Traduction = {
       'Doze posições, mais ou menos difíceis conforme suas respostas. No fim, um nível estimado e o que fará você progredir.',
     howItWorks: 'Como funciona',
     how1: 'Uma posição, um lance, e a próxima. Se acertar, a seguinte é mais difícil; senão, mais fácil. Sem dicas nem segunda tentativa.',
+    how2: 'As posições vêm do catálogo do Lichess, com dificuldade medida em milhões de tentativas. Não é opinião, é medida.',
     how3: 'O teste não muda sua pontuação de puzzles nem seu Elo. Reserve seis minutos.',
     start: 'Começar o teste',
     seeMyTier: 'Ver meu nível',
@@ -769,7 +782,10 @@ export const pt: Traduction = {
     survivalHint: 'Sem relógio. Três erros e acabou.',
     preparing: 'Preparando…',
     start: 'Começar',
+    footer:
+      'Os puzzles ensinam a encontrar; este ensina a reconhecer. É o que mais falta nas partidas rápidas.',
     backToPuzzles: 'Voltar aos problemas',
+    solvedCount: 'puzzles resolvidos',
     newRecord: 'Novo recorde',
     recordStays: 'Seu recorde continua em {n}.',
     playAgain: 'Jogar de novo',
@@ -800,6 +816,7 @@ export const pt: Traduction = {
 
   streak: {
     days: '{n} dias',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -824,6 +841,11 @@ export const pt: Traduction = {
     whiteWins: 'Brancas',
     draws: 'Empates',
     blackWins: 'Pretas',
+    catalogued: '{n} aberturas catalogadas.',
+    bothColours: 'Você joga com as duas cores',
+    bothColoursAfter:
+      '— é um tabuleiro de estudo, ninguém responde. Avance lance a lance e veja aonde cada ramo leva.',
+    stakesLink: 'O que está em jogo nas {n} aberturas de clube',
     unlisted: 'Esta posição não está catalogada. Jogue um lance conhecido ou escolha uma abertura.',
     continuations: 'Continuações teóricas',
     searchOpening: 'Procurar uma abertura ou código ECO…',
@@ -838,6 +860,8 @@ export const pt: Traduction = {
   career: {
     tag: 'Modo carreira',
     needsAccount: 'A carreira guarda o seu lugar.',
+    needsAccountHint:
+      'É preciso uma conta para guardar seu avanço nos doze capítulos. É grátis: um nome de usuário e uma senha.',
     finished: 'Carreira concluída.',
     starsTitle: 'Estrelas ganhas em todos os capítulos',
     badgesTitle: 'Conquistas desbloqueadas',
@@ -925,12 +949,15 @@ export const pt: Traduction = {
   },
 
   notifications: {
+    title: 'Notificações',
     thisDeviceOnly: 'Só neste aparelho.',
     channelInvitation: 'Convites para jogar',
     channelFriends: 'Amigos',
     channelCorrespondence: 'Correspondência',
     channelDailyChallenge: 'Desafio do dia',
     unsupported: 'Este navegador não pode receber notificações.',
+    refused:
+      'As notificações foram recusadas para este site. Permita-as nas configurações do navegador, ao lado do endereço.',
     active: 'Este aparelho receberá avisos.',
     whenWaiting: 'Quando alguém espera por você',
     dailyChallenge: 'Desafio do dia',
@@ -1074,7 +1101,11 @@ export const pt: Traduction = {
     usernameHintLong: 'De 3 a 20 caracteres: letras, números, hífen, sublinhado.',
     passwordHintLong: 'Mínimo de 8 caracteres. O tamanho conta mais que os símbolos.',
     forgotPassword: 'Esqueceu a senha?',
+    emailHint: 'Opcional. Só para recuperar a senha. Nunca é repassado a ninguém.',
+    trySuggestion: 'Tente “{pseudo}”',
     continueWithout: 'ou continue sem conta →',
+    whatAccountAdds:
+      'Jogar, aprender, resolver puzzles e analisar funciona sem conta. A conta acrescenta a carreira, análises salvas, o desafio do dia, sua sequência, seu Elo e o histórico.',
     invitesYou: '{pseudo} convida você para jogar',
     yourName: 'Seu nome',
     play: 'Jogar',
@@ -1083,8 +1114,59 @@ export const pt: Traduction = {
     welcome: 'Boas-vindas, {pseudo}.',
     welcomeBack: 'Que bom ver você de novo, {pseudo}.',
     language: 'Idioma',
+    welcomeHint: 'Sua conta foi criada. Alguns ajustes e vamos jogar.',
+    skipAll: 'Pular, faço isso depois',
+    nothingFinal: 'Tudo fica nas configurações e no perfil. Nada é definitivo.',
+    avatarTitle: 'Este é o seu avatar',
+    avatarHint:
+      'Sorteado, para que reconheçam você desde o primeiro dia. Toque em outro se não gostar.',
+    avatarYours: 'Seu avatar',
+    avatarPick: 'Escolher este avatar',
+    avatarFailed: 'Não foi possível mudar.',
+    levelTitle: 'Qual é o seu nível, mais ou menos?',
+    levelHint: 'Isso define o primeiro adversário proposto. Seu Elo se ganha jogando.',
+    levelBeginner: 'Estou começando',
+    levelBeginnerHint: 'Estou descobrindo o jogo ou só conheço as regras.',
+    levelCasual: 'Jogo de vez em quando',
+    levelCasualHint: 'Com a família ou amigos, sem estudar.',
+    levelRegular: 'Jogo com frequência',
+    levelRegularHint: 'Online, ganho mais ou menos uma em cada duas.',
+    levelClub: 'Jogo em clube',
+    levelClubHint: 'Tenho aberturas e vejo as táticas comuns.',
+    levelStrong: 'Tenho um nível forte',
+    levelStrongHint: 'Com Elo oficial ou o equivalente online.',
+    eloTitle: 'Qual é o seu Elo?',
+    eloHint: 'Se souber, da federação ou de outro site. Só define o primeiro adversário.',
+    eloField: 'Meu Elo',
+    orPlaceYourself: 'Ou estime seu nível',
+    orYourRating: 'Ou seu Elo:',
+    dontKnow: 'Não sei: medir',
+    dontKnowHint: 'Doze posições, seis minutos. Sua pontuação não muda.',
+    firstOpponentBefore: 'Primeiro adversário proposto:',
+    firstOpponentLevel: 'nível {niveau}',
+    firstOpponentElo: 'cerca de {elo} Elo',
+    firstOpponentAfter: 'Os {paliers} níveis continuam disponíveis no controle deslizante.',
+    themeTitle: 'Escolha seu ambiente',
+    themeHint: 'A mudança é imediata. “Contraste” ajuda sob sol forte e com olhos cansados.',
+    coachTitle: 'O treinador acompanha você?',
+    coachHint: 'Depois de cada lance: quanto valia, o que dava para jogar e por quê.',
+    coachCommentaryHint: 'Recomendado no começo. Desliga durante a partida com um clique.',
+    coachVoice: 'Ler as explicações em voz alta',
+    coachVoiceHint:
+      'Para manter os olhos no tabuleiro. Sem efeito se o aparelho estiver no silencioso.',
     notificationsTitle: 'Saiba quando um amigo convidar você',
+    notificationsHint:
+      'Um convite expira em cinco minutos: sem notificação, você o perde. Não enviaremos mais nada.',
+    notificationsOn: 'Ativado neste aparelho.',
     notificationsEnable: 'Ativar as notificações',
+    notificationsRefused:
+      'Seu navegador recusou as notificações deste site. Você pode permiti-las ao lado do endereço.',
+    installManualHint:
+      'Toque em compartilhar no navegador e depois em “Adicionar à Tela de Início”. No iPhone e iPad, isso também libera as notificações.',
+    installTitle: 'Instalar o aplicativo',
+    installHint: 'Um ícone na tela inicial, em tela cheia. Nada para baixar de uma loja.',
+    install: 'Instalar',
+    installDone: 'Pronto, ou seu navegador cuida disso pelo menu.',
     errors: {
       usernameTaken: 'Esse nome de usuário já está em uso.',
       invalidCredentials: 'Nome de usuário ou senha incorretos.',
@@ -1094,7 +1176,17 @@ export const pt: Traduction = {
       generic: 'Algo deu errado. Tente de novo.',
     },
     google: {
+      button: 'Continuar com o Google',
+      or: 'ou',
+      failCancelled: 'Entrada com o Google cancelada.',
+      failRefused: 'O Google não conseguiu confirmar quem você é. Tente de novo.',
+      chooseTitle: 'Só falta um nome de usuário',
+      chooseHello: 'Olá, {nom}!',
+      chooseBlurb:
+        'Sua conta Google está verificada. Escolha o nome que aparecerá nas partidas e na classificação.',
       chooseSubmit: 'Criar minha conta',
+      link: 'Vincular minha conta Google',
+      linked: 'Entrada com o Google ativada',
     },
   },
 
@@ -1351,6 +1443,7 @@ export const pt: Traduction = {
     createAccount: 'Criar uma conta',
     community: 'Comunidade',
     changeAvatar: 'Mudar o avatar',
+    yourAvatar: 'Seu avatar',
     sendFailed: 'O envio falhou.',
     askPlaceholder: 'Faça sua pergunta…',
     levelBeginner: 'Iniciante',

@@ -332,7 +332,10 @@ export const nl: Traduction = {
     title: 'Speel tegen iemand',
     introLive: 'Kies een tempo en stuur een link of daag een contact uit.',
     timeControl: 'Speeltempo',
+    timeControlHint: '“3 | 2” betekent: 3 minuten om te beginnen en 2 seconden erbij per zet.',
     orOverDays: 'Of over meerdere dagen',
+    daysShort: 'corr.',
+    dayUnit: '{n} d',
     sendLink: 'Partijlink sturen',
     sendLinkDetail:
       'Een partij met wie je wilt. Je tegenstander heeft geen account nodig: klikken en spelen.',
@@ -431,6 +434,15 @@ export const nl: Traduction = {
     download: 'App downloaden',
     upToDate: 'Bijgewerkt',
     update: 'Bijwerken',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Meldingen',
+  },
+
+  install: {
+    ios: 'Op iPhone en iPad: tik op delen, dan “Zet op beginscherm”. Dat schakelt ook meldingen in.',
+    manual: 'Zoek “Installeren” of “Toevoegen aan startscherm” in het menu van je browser.',
   },
 
   leaderboard: {
@@ -662,6 +674,7 @@ export const nl: Traduction = {
       'Twaalf stellingen, moeilijker of makkelijker naargelang je antwoorden. Aan het eind een geschat niveau en wat je vooruithelpt.',
     howItWorks: 'Hoe het werkt',
     how1: 'Eén stelling, één zet, en door. Gevonden? Dan wordt de volgende moeilijker, anders makkelijker. Geen hint, geen tweede poging.',
+    how2: 'De stellingen komen uit de Lichess-catalogus; hun moeilijkheid is gemeten met miljoenen pogingen. Geen mening, een meting.',
     how3: 'Deze test verandert je puzzelrating en je Elo niet. Reken op zes minuten.',
     start: 'Test starten',
     seeMyTier: 'Mijn niveau bekijken',
@@ -766,7 +779,10 @@ export const nl: Traduction = {
     survivalHint: 'Geen klok. Drie fouten en het is voorbij.',
     preparing: 'Voorbereiden…',
     start: 'Beginnen',
+    footer:
+      'Puzzels leren je vinden; deze leert je herkennen. Dat ontbreekt het meest in snelle partijen.',
     backToPuzzles: 'Terug naar de puzzels',
+    solvedCount: 'puzzels opgelost',
     newRecord: 'Nieuw record',
     recordStays: 'Je record blijft {n}.',
     playAgain: 'Nog een keer',
@@ -797,6 +813,7 @@ export const nl: Traduction = {
 
   streak: {
     days: '{n} dagen',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -821,6 +838,11 @@ export const nl: Traduction = {
     whiteWins: 'Wit',
     draws: 'Remise',
     blackWins: 'Zwart',
+    catalogued: '{n} openingen in de catalogus.',
+    bothColours: 'Je speelt met beide kleuren',
+    bothColoursAfter:
+      '— dit is een studiebord, niemand antwoordt. Ga zet voor zet en zie waar elke tak heen leidt.',
+    stakesLink: 'Waar het om draait in de {n} clubopeningen',
     unlisted:
       'Deze stelling staat niet in de catalogus. Speel een bekende zet of kies een opening.',
     continuations: 'Theoretische vervolgen',
@@ -836,6 +858,8 @@ export const nl: Traduction = {
   career: {
     tag: 'Carrièremodus',
     needsAccount: 'De carrière onthoudt waar je bent.',
+    needsAccountHint:
+      'Een account onthoudt je weg door de twaalf hoofdstukken. Het is gratis: een gebruikersnaam en een wachtwoord.',
     finished: 'Carrière voltooid.',
     starsTitle: 'Sterren uit alle hoofdstukken',
     badgesTitle: 'Behaalde prestaties',
@@ -923,12 +947,15 @@ export const nl: Traduction = {
   },
 
   notifications: {
+    title: 'Meldingen',
     thisDeviceOnly: 'Alleen op dit apparaat.',
     channelInvitation: 'Uitnodigingen voor partijen',
     channelFriends: 'Vrienden',
     channelCorrespondence: 'Correspondentie',
     channelDailyChallenge: 'Dagelijkse uitdaging',
     unsupported: 'Deze browser kan geen meldingen ontvangen.',
+    refused:
+      'Meldingen zijn geweigerd voor deze site. Sta ze toe in de browserinstellingen, naast het adres.',
     active: 'Dit apparaat krijgt meldingen.',
     whenWaiting: 'Als iemand op je wacht',
     dailyChallenge: 'Dagelijkse uitdaging',
@@ -1074,7 +1101,11 @@ export const nl: Traduction = {
     usernameHintLong: '3 tot 20 tekens: letters, cijfers, koppelteken, liggend streepje.',
     passwordHintLong: 'Minstens 8 tekens. Lengte telt meer dan symbolen.',
     forgotPassword: 'Wachtwoord vergeten?',
+    emailHint: 'Optioneel. Alleen om je wachtwoord terug te krijgen. Wordt nooit doorgegeven.',
+    trySuggestion: 'Probeer “{pseudo}”',
     continueWithout: 'of ga verder zonder account →',
+    whatAccountAdds:
+      'Spelen, leren, puzzels en analyse werken zonder account. Een account voegt carrière, bewaarde analyses, daguitdaging, reeks, rating en geschiedenis toe.',
     invitesYou: '{pseudo} nodigt je uit om te spelen',
     yourName: 'Je naam',
     play: 'Spelen',
@@ -1083,8 +1114,62 @@ export const nl: Traduction = {
     welcome: 'Welkom, {pseudo}.',
     welcomeBack: 'Fijn je weer te zien, {pseudo}.',
     language: 'Taal',
+    welcomeHint: 'Je account is klaar. Nog een paar instellingen en je speelt.',
+    skipAll: 'Overslaan, dat doe ik later',
+    nothingFinal: 'Alles staat in je instellingen en profiel. Niets ligt vast.',
+    avatarTitle: 'Dit is je avatar',
+    avatarHint:
+      'Willekeurig gekozen, zodat men je meteen herkent. Tik een andere aan als hij niet bevalt.',
+    avatarYours: 'Je avatar',
+    avatarPick: 'Deze avatar kiezen',
+    avatarFailed: 'Wijzigen lukte niet.',
+    levelTitle: 'Waar sta je ongeveer?',
+    levelHint:
+      'Dit bepaalt de eerste voorgestelde tegenstander. Je rating verdien je door te spelen.',
+    levelBeginner: 'Ik begin net',
+    levelBeginnerHint: 'Ik ontdek het spel of ken net de regels.',
+    levelCasual: 'Ik speel af en toe',
+    levelCasualHint: 'Met familie of vrienden, zonder te studeren.',
+    levelRegular: 'Ik speel regelmatig',
+    levelRegularHint: 'Online win ik ongeveer één op de twee.',
+    levelClub: 'Ik speel bij een club',
+    levelClubHint: 'Ik heb openingen en zie de gewone tactieken.',
+    levelStrong: 'Ik ben sterk',
+    levelStrongHint: 'Met een officiële rating of iets vergelijkbaars online.',
+    eloTitle: 'Wat is je Elo?',
+    eloHint:
+      'Als je die kent, van je bond of een andere site. Bepaalt alleen de eerste tegenstander.',
+    eloField: 'Mijn Elo',
+    orPlaceYourself: 'Of schat jezelf in',
+    orYourRating: 'Of je Elo:',
+    dontKnow: 'Weet ik niet: meten',
+    dontKnowHint: 'Twaalf stellingen, zes minuten. Je rating verandert niet.',
+    firstOpponentBefore: 'Eerste tegenstander:',
+    firstOpponentLevel: 'niveau {niveau}',
+    firstOpponentElo: 'ongeveer {elo} Elo',
+    firstOpponentAfter: 'Alle {paliers} niveaus blijven bereikbaar met de schuifregelaar.',
+    themeTitle: 'Kies je sfeer',
+    themeHint: 'De wijziging is meteen zichtbaar. “Contrast” is voor felle zon en vermoeide ogen.',
+    coachTitle: 'Mag de coach mee?',
+    coachHint: 'Na elke zet: wat hij waard was, wat je had kunnen spelen en waarom.',
+    coachCommentaryHint: 'Aanbevolen als je begint. Tijdens de partij uit te zetten met één klik.',
+    coachVoice: 'Uitleg hardop voorlezen',
+    coachVoiceHint:
+      'Handig om naar het bord te blijven kijken. Werkt niet als je apparaat op stil staat.',
     notificationsTitle: 'Krijg bericht als een vriend je uitnodigt',
+    notificationsHint:
+      'Een uitnodiging verloopt na vijf minuten: zonder melding mis je haar. Verder sturen we niets.',
+    notificationsOn: 'Staat aan op dit apparaat.',
     notificationsEnable: 'Meldingen inschakelen',
+    notificationsRefused:
+      'Je browser heeft ze geweigerd voor deze site. Naast het adres kun je ze toestaan.',
+    installManualHint:
+      'Tik op delen in je browser en dan op “Zet op beginscherm”. Op iPhone en iPad schakelt dat ook meldingen in.',
+    installTitle: 'De app installeren',
+    installHint:
+      'Een pictogram op je beginscherm, op volledig scherm. Niets te downloaden uit een winkel.',
+    install: 'Installeren',
+    installDone: 'Klaar, of je browser regelt het via zijn menu.',
     errors: {
       usernameTaken: 'Deze gebruikersnaam is al bezet.',
       invalidCredentials: 'Gebruikersnaam of wachtwoord onjuist.',
@@ -1094,7 +1179,16 @@ export const nl: Traduction = {
       generic: 'Er ging iets mis. Probeer het nog eens.',
     },
     google: {
+      button: 'Doorgaan met Google',
+      or: 'of',
+      failCancelled: 'Inloggen met Google geannuleerd.',
+      failRefused: 'Google kon je identiteit niet bevestigen. Probeer opnieuw.',
+      chooseTitle: 'Alleen nog een gebruikersnaam',
+      chooseHello: 'Hallo {nom}!',
+      chooseBlurb: 'Je Google-account is bevestigd. Kies de naam voor je partijen en de ranglijst.',
       chooseSubmit: 'Mijn account aanmaken',
+      link: 'Mijn Google-account koppelen',
+      linked: 'Inloggen met Google staat aan',
     },
   },
 
@@ -1351,6 +1445,7 @@ export const nl: Traduction = {
     createAccount: 'Account aanmaken',
     community: 'Gemeenschap',
     changeAvatar: 'Avatar wijzigen',
+    yourAvatar: 'Je avatar',
     sendFailed: 'Versturen mislukt.',
     askPlaceholder: 'Stel je vraag…',
     levelBeginner: 'Beginner',

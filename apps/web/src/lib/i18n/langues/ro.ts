@@ -337,7 +337,11 @@ export const ro: Traduction = {
     title: 'Joacă împotriva cuiva',
     introLive: 'Alege un ritm, apoi trimite un link sau provoacă pe cineva din contacte.',
     timeControl: 'Ritm',
+    timeControlHint:
+      '„3 | 2” înseamnă 3 minute la început și 2 secunde în plus la fiecare mutare a ta.',
     orOverDays: 'Sau pe mai multe zile',
+    daysShort: 'coresp.',
+    dayUnit: '{n} z',
     sendLink: 'Trimite un link de partidă',
     sendLinkDetail: 'O partidă cu oricine. Adversarul nu are nevoie de cont: apasă și joacă.',
     yourFriends: 'Prietenii tăi',
@@ -434,6 +438,15 @@ export const ro: Traduction = {
     download: 'Descarcă aplicația',
     upToDate: 'La zi',
     update: 'Actualizează',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Notificări',
+  },
+
+  install: {
+    ios: 'Pe iPhone și iPad: atinge distribuire, apoi „Adaugă pe ecranul principal”. Activează și notificările.',
+    manual: 'Caută „Instalează” sau „Adaugă pe ecranul principal” în meniul browserului.',
   },
 
   leaderboard: {
@@ -666,6 +679,7 @@ export const ro: Traduction = {
       'Douăsprezece poziții, mai grele sau mai ușoare după răspunsuri. La final, un nivel estimat și ce te ajută să progresezi.',
     howItWorks: 'Cum funcționează',
     how1: 'O poziție, o mutare, apoi următoarea. Dacă o găsești, urmează una mai grea; altfel, mai ușoară. Fără indicii, fără a doua încercare.',
+    how2: 'Pozițiile vin din catalogul Lichess, iar dificultatea a fost măsurată pe milioane de încercări. Nu e o părere, e o măsurătoare.',
     how3: 'Testul nu îți schimbă nici punctajul la probleme, nici Elo. Durează șase minute.',
     start: 'Începe testul',
     seeMyTier: 'Vezi treapta mea',
@@ -770,7 +784,10 @@ export const ro: Traduction = {
     survivalHint: 'Fără ceas. Trei greșeli și s-a terminat.',
     preparing: 'Se pregătește…',
     start: 'Începe',
+    footer:
+      'Problemele te învață să găsești; cursa te învață să recunoști. Asta lipsește cel mai mult în partidele rapide.',
     backToPuzzles: 'Înapoi la probleme',
+    solvedCount: 'probleme rezolvate',
     newRecord: 'Record nou',
     recordStays: 'Recordul tău rămâne {n}.',
     playAgain: 'Joacă din nou',
@@ -801,6 +818,7 @@ export const ro: Traduction = {
 
   streak: {
     days: 'Zile: {n}',
+    daysShort: '{n} z',
   },
 
   errors: {
@@ -825,6 +843,11 @@ export const ro: Traduction = {
     whiteWins: 'Alb',
     draws: 'Remize',
     blackWins: 'Negru',
+    catalogued: 'Deschideri în catalog: {n}.',
+    bothColours: 'Joci cu ambele culori',
+    bothColoursAfter:
+      '— e o tablă de studiu, nimeni nu răspunde. Mergi mutare cu mutare și vezi unde duce fiecare ramură.',
+    stakesLink: 'Miza deschiderilor de club ({n})',
     unlisted:
       'Această poziție nu este catalogată. Joacă o mutare cunoscută sau alege o deschidere.',
     continuations: 'Continuări teoretice',
@@ -840,6 +863,8 @@ export const ro: Traduction = {
   career: {
     tag: 'Modul carieră',
     needsAccount: 'Cariera îți păstrează locul.',
+    needsAccountHint:
+      'Un cont ține minte drumul tău prin cele douăsprezece capitole. E gratuit: un nume și o parolă.',
     finished: 'Carieră încheiată.',
     starsTitle: 'Stele câștigate în toate capitolele',
     badgesTitle: 'Realizări deblocate',
@@ -927,12 +952,15 @@ export const ro: Traduction = {
   },
 
   notifications: {
+    title: 'Notificări',
     thisDeviceOnly: 'Doar pe acest dispozitiv.',
     channelInvitation: 'Invitații la joc',
     channelFriends: 'Prieteni',
     channelCorrespondence: 'Corespondență',
     channelDailyChallenge: 'Provocarea zilei',
     unsupported: 'Acest browser nu poate primi notificări.',
+    refused:
+      'Notificările sunt refuzate pentru acest site. Permite-le în setările browserului, lângă adresă.',
     active: 'Acest dispozitiv va fi anunțat.',
     whenWaiting: 'Când te așteaptă cineva',
     dailyChallenge: 'Provocarea zilei',
@@ -1076,7 +1104,11 @@ export const ro: Traduction = {
     usernameHintLong: 'Între 3 și 20 de caractere: litere, cifre, cratimă, liniuță jos.',
     passwordHintLong: 'Minimum 8 caractere. Lungimea contează mai mult decât simbolurile.',
     forgotPassword: 'Ai uitat parola?',
+    emailHint: 'Opțional. Doar pentru recuperarea parolei. Nu e dat nimănui.',
+    trySuggestion: 'Încearcă „{pseudo}”',
     continueWithout: 'sau continuă fără cont →',
+    whatAccountAdds:
+      'Jocul, lecțiile, problemele și analiza merg fără cont. Contul adaugă cariera, analizele salvate, provocarea zilei, seria, Elo și istoricul.',
     invitesYou: '{pseudo} te invită la joc',
     yourName: 'Numele tău',
     play: 'Joacă',
@@ -1085,8 +1117,58 @@ export const ro: Traduction = {
     welcome: 'Bun venit, {pseudo}.',
     welcomeBack: 'Ne bucurăm să te revedem, {pseudo}.',
     language: 'Limbă',
+    welcomeHint: 'Contul tău e gata. Câteva setări și joci.',
+    skipAll: 'Sari peste, fac asta mai târziu',
+    nothingFinal: 'Totul e în setări și în profil. Nimic nu e definitiv.',
+    avatarTitle: 'Iată avatarul tău',
+    avatarHint:
+      'Ales la întâmplare, ca să fii recunoscut din prima zi. Atinge altul dacă nu îți place.',
+    avatarYours: 'Avatarul tău',
+    avatarPick: 'Alege acest avatar',
+    avatarFailed: 'Nu s-a putut schimba.',
+    levelTitle: 'Cam ce nivel ai?',
+    levelHint: 'Stabilește primul adversar propus. Elo se câștigă jucând.',
+    levelBeginner: 'Sunt la început',
+    levelBeginnerHint: 'Descopăr jocul sau știu doar regulile.',
+    levelCasual: 'Joc din când în când',
+    levelCasualHint: 'Cu familia sau prietenii, fără studiu.',
+    levelRegular: 'Joc regulat',
+    levelRegularHint: 'Online câștig cam una din două.',
+    levelClub: 'Joc la club',
+    levelClubHint: 'Am deschideri și văd tacticile obișnuite.',
+    levelStrong: 'Am un nivel puternic',
+    levelStrongHint: 'Cu Elo oficial sau echivalentul online.',
+    eloTitle: 'Ce Elo ai?',
+    eloHint: 'Dacă îl știi, de la federație sau alt site. Stabilește doar primul adversar.',
+    eloField: 'Elo-ul meu',
+    orPlaceYourself: 'Sau estimează-te',
+    orYourRating: 'Sau Elo-ul tău:',
+    dontKnow: 'Nu știu: măsoară',
+    dontKnowHint: 'Douăsprezece poziții, șase minute. Punctajul tău nu se schimbă.',
+    firstOpponentBefore: 'Primul adversar propus:',
+    firstOpponentLevel: 'nivel {niveau}',
+    firstOpponentElo: 'cam {elo} Elo',
+    firstOpponentAfter: 'Toate cele {paliers} niveluri rămân disponibile din cursor.',
+    themeTitle: 'Alege-ți atmosfera',
+    themeHint: 'Schimbarea e imediată. „Contrast” ajută în plin soare și pentru ochi obosiți.',
+    coachTitle: 'Te însoțește antrenorul?',
+    coachHint: 'După fiecare mutare: cât valora, ce puteai juca și de ce.',
+    coachCommentaryHint: 'Recomandat la început. Se oprește în partidă cu un clic.',
+    coachVoice: 'Citește explicațiile cu voce tare',
+    coachVoiceHint: 'Ca să rămâi cu ochii pe tablă. Fără efect dacă dispozitivul e pe silențios.',
     notificationsTitle: 'Află când te invită un prieten',
+    notificationsHint:
+      'O invitație expiră în cinci minute: fără notificare, o pierzi. Nu trimitem altceva.',
+    notificationsOn: 'Activat pe acest dispozitiv.',
     notificationsEnable: 'Activează notificările',
+    notificationsRefused: 'Browserul le-a refuzat pentru acest site. Le poți permite lângă adresă.',
+    installManualHint:
+      'Atinge butonul de distribuire al browserului, apoi „Adaugă pe ecranul principal”. Pe iPhone și iPad activează și notificările.',
+    installTitle: 'Instalează aplicația',
+    installHint:
+      'O pictogramă pe ecranul principal, pe tot ecranul. Nimic de descărcat din magazin.',
+    install: 'Instalează',
+    installDone: 'Gata, sau browserul se ocupă din meniul lui.',
     errors: {
       usernameTaken: 'Acest nume este deja luat.',
       invalidCredentials: 'Nume de utilizator sau parolă incorecte.',
@@ -1096,7 +1178,16 @@ export const ro: Traduction = {
       generic: 'Ceva n-a mers. Mai încearcă.',
     },
     google: {
+      button: 'Continuă cu Google',
+      or: 'sau',
+      failCancelled: 'Conectarea cu Google a fost anulată.',
+      failRefused: 'Google nu ți-a putut confirma identitatea. Încearcă din nou.',
+      chooseTitle: 'Mai lipsește doar un nume',
+      chooseHello: 'Salut, {nom}!',
+      chooseBlurb: 'Contul tău Google e verificat. Alege numele afișat în partide și în clasament.',
       chooseSubmit: 'Creează-mi contul',
+      link: 'Asociază contul meu Google',
+      linked: 'Conectare cu Google activată',
     },
   },
 
@@ -1352,6 +1443,7 @@ export const ro: Traduction = {
     createAccount: 'Creează un cont',
     community: 'Comunitate',
     changeAvatar: 'Schimbă avatarul',
+    yourAvatar: 'Avatarul tău',
     sendFailed: 'Trimiterea a eșuat.',
     askPlaceholder: 'Pune-ți întrebarea…',
     levelBeginner: 'Începător',

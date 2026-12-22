@@ -305,7 +305,11 @@ export const fi: Traduction = {
     title: 'Pelaa jotakuta vastaan',
     introLive: 'Valitse miettimisaika ja lähetä linkki tai haasta yhteystieto.',
     timeControl: 'Miettimisaika',
+    timeControlHint:
+      '”3 | 2” tarkoittaa 3 minuuttia alussa ja 2 sekuntia lisää jokaisesta siirrostasi.',
     orOverDays: 'Tai usean päivän aikana',
+    daysShort: 'kirje',
+    dayUnit: '{n} pv',
     sendLink: 'Lähetä pelilinkki',
     sendLinkDetail:
       'Peli kenen tahansa kanssa. Vastustaja ei tarvitse tiliä: hän napsauttaa ja pelaa.',
@@ -402,6 +406,15 @@ export const fi: Traduction = {
     download: 'Lataa sovellus',
     upToDate: 'Ajan tasalla',
     update: 'Päivitä',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Ilmoitukset',
+  },
+
+  install: {
+    ios: 'iPhonessa ja iPadissa: jaa, sitten ”Lisää Koti-valikkoon”. Se avaa myös ilmoitukset.',
+    manual: 'Etsi selaimen valikosta ”Asenna” tai ”Lisää aloitusnäyttöön”.',
   },
 
   leaderboard: {
@@ -578,6 +591,7 @@ export const fi: Traduction = {
       'Kaksitoista asemaa, vastaustesi mukaan vaikeampia tai helpompia. Lopuksi arvioitu taso ja se, mikä vie sinua eteenpäin.',
     howItWorks: 'Näin se toimii',
     how1: 'Yksi asema, yksi siirto, sitten seuraava. Jos löydät sen, seuraava on vaikeampi, muuten helpompi. Ei vihjeitä eikä toista yritystä.',
+    how2: 'Asemat ovat Lichessin luettelosta, ja vaikeus on mitattu miljoonilla yrityksillä. Se ei ole mielipide vaan mittaus.',
     how3: 'Testi ei muuta tehtävälukuasi eikä Eloasi. Varaa kuusi minuuttia.',
     start: 'Aloita testi',
     seeMyTier: 'Katso tasoni',
@@ -672,7 +686,10 @@ export const fi: Traduction = {
     survivalHint: 'Ei kelloa. Kolme virhettä, ja se on ohi.',
     preparing: 'Valmistellaan…',
     start: 'Aloita',
+    footer:
+      'Tehtävät opettavat löytämään, tämä tunnistamaan. Juuri sitä nopeissa peleissä puuttuu eniten.',
     backToPuzzles: 'Takaisin tehtäviin',
+    solvedCount: 'ratkaistua tehtävää',
     newRecord: 'Uusi ennätys',
     recordStays: 'Ennätyksesi on yhä {n}.',
     playAgain: 'Pelaa uudelleen',
@@ -703,6 +720,7 @@ export const fi: Traduction = {
 
   streak: {
     days: '{n} päivää',
+    daysShort: '{n} pv',
   },
 
   errors: {
@@ -719,6 +737,11 @@ export const fi: Traduction = {
     title: 'Avaukset',
     whiteWins: 'Valkea',
     blackWins: 'Musta',
+    catalogued: '{n} avausta luettelossa.',
+    bothColours: 'Pelaat molemmilla väreillä',
+    bothColoursAfter:
+      '— tämä on opiskelulauta, kukaan ei vastaa. Etene siirto kerrallaan ja katso, minne kukin haara vie.',
+    stakesLink: 'Mistä {n} kerhoavauksessa on kyse',
     unlisted: 'Tätä asemaa ei ole luettelossa. Pelaa tunnettu siirto tai valitse avaus.',
     continuations: 'Teorian jatkot',
     searchOpening: 'Etsi avausta tai ECO-koodia…',
@@ -732,6 +755,8 @@ export const fi: Traduction = {
   career: {
     tag: 'Uratila',
     needsAccount: 'Ura muistaa, missä olet.',
+    needsAccountHint:
+      'Tili muistaa matkasi kahdentoista luvun läpi. Se on ilmainen: nimi ja salasana.',
     finished: 'Ura suoritettu.',
     starsTitle: 'Kaikista luvuista ansaitut tähdet',
     badgesTitle: 'Avatut saavutukset',
@@ -806,12 +831,15 @@ export const fi: Traduction = {
   },
 
   notifications: {
+    title: 'Ilmoitukset',
     thisDeviceOnly: 'Vain tällä laitteella.',
     channelInvitation: 'Pelikutsut',
     channelFriends: 'Ystävät',
     channelCorrespondence: 'Kirjeshakki',
     channelDailyChallenge: 'Päivän haaste',
     unsupported: 'Tämä selain ei voi vastaanottaa ilmoituksia.',
+    refused:
+      'Ilmoitukset on estetty tältä sivustolta. Salli ne selaimen asetuksista osoitteen vierestä.',
     active: 'Tämä laite saa ilmoituksia.',
     whenWaiting: 'Kun joku odottaa sinua',
     dailyChallenge: 'Päivän haaste',
@@ -931,14 +959,20 @@ export const fi: Traduction = {
   },
 
   auth: {
+    signIn: 'Kirjaudu',
     signUp: 'Luo tili',
     username: 'Käyttäjänimi',
     email: 'Sähköpostiosoite',
     password: 'Salasana',
+    passwordConfirm: 'Vahvista salasana',
     submitSignIn: 'Kirjaudu sisään',
     submitSignUp: 'Luo tilini',
     noAccount: 'Eikö sinulla ole vielä tiliä?',
     hasAccount: 'Onko sinulla jo tili?',
+    orGuest: 'tai jatka ilman tiliä',
+    emailOptional: 'valinnainen, vain salasanan palautukseen',
+    usernameHint: '3–20 merkkiä: kirjaimia, numeroita, yhdysviiva ja alaviiva.',
+    passwordHint: 'Vähintään 8 merkkiä.',
     signInTitle: 'Mukava nähdä taas',
     signUpTitle: 'Liity: **Le Coup Parfait**',
     signInBlurb: 'Jatka vahvuusluvustasi, peleistäsi ja edistymisestäsi.',
@@ -946,7 +980,11 @@ export const fi: Traduction = {
     usernameHintLong: '3–20 merkkiä: kirjaimia, numeroita, yhdysmerkki, alaviiva.',
     passwordHintLong: 'Vähintään 8 merkkiä. Pituus merkitsee enemmän kuin erikoismerkit.',
     forgotPassword: 'Unohditko salasanasi?',
+    emailHint: 'Valinnainen. Vain salasanan palauttamiseen. Ei koskaan luovuteta kenellekään.',
+    trySuggestion: 'Kokeile ”{pseudo}”',
     continueWithout: 'tai jatka ilman tiliä →',
+    whatAccountAdds:
+      'Pelaaminen, oppiminen, tehtävät ja analyysi toimivat ilman tiliä. Tili tuo uratilan, tallennetut analyysit, päivän haasteen, putken, vahvuusluvun ja historian.',
     invitesYou: '{pseudo} kutsuu sinut pelaamaan',
     yourName: 'Nimesi',
     play: 'Pelaa',
@@ -955,8 +993,58 @@ export const fi: Traduction = {
     welcome: 'Tervetuloa, {pseudo}.',
     welcomeBack: 'Mukava nähdä taas, {pseudo}.',
     language: 'Kieli',
+    welcomeHint: 'Tilisi on luotu. Muutama asetus, ja pelaat.',
+    skipAll: 'Ohita, teen sen myöhemmin',
+    nothingFinal: 'Kaikki löytyy asetuksista ja profiilista. Mikään ei ole lopullista.',
+    avatarTitle: 'Tässä on avatarisi',
+    avatarHint: 'Arvottu, jotta sinut tunnistetaan heti. Napauta toista, jos se ei miellytä.',
+    avatarYours: 'Avatarisi',
+    avatarPick: 'Valitse tämä avatar',
+    avatarFailed: 'Vaihto ei onnistunut.',
+    levelTitle: 'Mikä on tasosi suunnilleen?',
+    levelHint: 'Tämä määrää ensimmäisen vastustajan. Vahvuusluku ansaitaan pelaamalla.',
+    levelBeginner: 'Olen aloittelija',
+    levelBeginnerHint: 'Tutustun peliin tai osaan vain säännöt.',
+    levelCasual: 'Pelaan silloin tällöin',
+    levelCasualHint: 'Perheen tai ystävien kanssa, opiskelematta.',
+    levelRegular: 'Pelaan säännöllisesti',
+    levelRegularHint: 'Verkossa voitan noin joka toisen pelin.',
+    levelClub: 'Pelaan kerhossa',
+    levelClubHint: 'Osaan avauksia ja näen tavalliset taktiikat.',
+    levelStrong: 'Olen vahva pelaaja',
+    levelStrongHint: 'Virallinen vahvuusluku tai vastaava verkossa.',
+    eloTitle: 'Mikä on Elosi?',
+    eloHint: 'Jos tiedät: liiton tai toisen sivuston luku. Se määrää vain ensimmäisen vastustajan.',
+    eloField: 'Eloni',
+    orPlaceYourself: 'Tai arvioi itse',
+    orYourRating: 'Tai Elosi:',
+    dontKnow: 'En tiedä: mittaa se',
+    dontKnowHint: 'Kaksitoista asemaa, kuusi minuuttia. Vahvuuslukusi ei muutu.',
+    firstOpponentBefore: 'Ensimmäinen vastustaja:',
+    firstOpponentLevel: 'taso {niveau}',
+    firstOpponentElo: 'noin {elo} Elo',
+    firstOpponentAfter: 'Kaikki {paliers} tasoa ovat valittavissa liukusäätimellä.',
+    themeTitle: 'Valitse tunnelma',
+    themeHint: 'Muutos näkyy heti. ”Kontrasti” auttaa auringossa ja väsyneitä silmiä.',
+    coachTitle: 'Lähteekö valmentaja mukaan?',
+    coachHint:
+      'Jokaisen siirron jälkeen: mitä se oli arvoltaan, mitä olisi voinut pelata ja miksi.',
+    coachCommentaryHint: 'Suositellaan alkuun. Sulkeutuu pelin aikana yhdellä napsautuksella.',
+    coachVoice: 'Lue selitykset ääneen',
+    coachVoiceHint: 'Voit pitää katseen laudalla. Ei toimi, jos laite on äänettömällä.',
     notificationsTitle: 'Saa tieto, kun ystävä kutsuu',
+    notificationsHint:
+      'Kutsu vanhenee viidessä minuutissa: ilman ilmoitusta se menee ohi. Muuta emme lähetä.',
+    notificationsOn: 'Käytössä tällä laitteella.',
     notificationsEnable: 'Ota ilmoitukset käyttöön',
+    notificationsRefused:
+      'Selain on estänyt ne tältä sivustolta. Voit sallia ne osoitteen vierestä.',
+    installManualHint:
+      'Napauta selaimen jakopainiketta ja sitten ”Lisää Koti-valikkoon”. iPhonessa ja iPadissa se avaa myös ilmoitukset.',
+    installTitle: 'Asenna sovellus',
+    installHint: 'Kuvake aloitusnäytölle, koko näyttö. Mitään ei ladata kaupasta.',
+    install: 'Asenna',
+    installDone: 'Valmista, tai selain hoitaa sen valikostaan.',
     errors: {
       usernameTaken: 'Käyttäjänimi on varattu.',
       invalidCredentials: 'Väärä käyttäjänimi tai salasana.',
@@ -965,7 +1053,17 @@ export const fi: Traduction = {
       generic: 'Jokin meni pieleen. Yritä uudelleen.',
     },
     google: {
+      button: 'Jatka Googlella',
+      or: 'tai',
+      failCancelled: 'Google-kirjautuminen peruttiin.',
+      failRefused: 'Google ei voinut vahvistaa henkilöllisyyttäsi. Yritä uudelleen.',
+      chooseTitle: 'Enää käyttäjänimi puuttuu',
+      chooseHello: 'Hei {nom}!',
+      chooseBlurb:
+        'Google-tilisi on vahvistettu. Valitse nimi, joka näkyy peleissä ja tulostaululla.',
       chooseSubmit: 'Luo tilini',
+      link: 'Yhdistä Google-tilini',
+      linked: 'Google-kirjautuminen käytössä',
     },
   },
 
@@ -1124,6 +1222,7 @@ export const fi: Traduction = {
     career: 'Ura',
     leaderboard: 'Tulostaulukko',
     community: 'Yhteisö',
+    signIn: 'Kirjaudu',
     correspondence: 'Kirjeshakki',
     credits: 'Kiitokset ja lisenssit',
     train: 'Harjoittele',
@@ -1187,6 +1286,7 @@ export const fi: Traduction = {
     createAccount: 'Luo tili',
     community: 'Yhteisö',
     changeAvatar: 'Vaihda avatar',
+    yourAvatar: 'Avatarisi',
     sendFailed: 'Lähetys epäonnistui.',
     askPlaceholder: 'Kysy jotain…',
     levelBeginner: 'Aloittelija',

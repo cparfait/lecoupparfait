@@ -303,7 +303,11 @@ export const is: Traduction = {
     title: 'Tefla við einhvern',
     introLive: 'Veldu tíma, sendu svo tengil eða skoraðu á tengilið.',
     timeControl: 'Umhugsunartími',
+    timeControlHint:
+      '„3 | 2“ þýðir 3 mínútur í byrjun og 2 sekúndur til viðbótar fyrir hvern leik þinn.',
     orOverDays: 'Eða á nokkrum dögum',
+    daysShort: 'bréf',
+    dayUnit: '{n} d',
     sendLink: 'Senda skáktengil',
     sendLinkDetail: 'Skák við hvern sem er. Mótherjinn þarf engan reikning: smellir og teflir.',
     yourFriends: 'Vinir þínir',
@@ -398,6 +402,15 @@ export const is: Traduction = {
     download: 'Sækja forritið',
     upToDate: 'Uppfært',
     update: 'Uppfæra',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Tilkynningar',
+  },
+
+  install: {
+    ios: 'Á iPhone og iPad: deila, svo „Bæta við heimaskjá“. Það kveikir líka á tilkynningum.',
+    manual: 'Leitaðu að „Setja upp“ eða „Bæta við heimaskjá“ í valmynd vafrans.',
   },
 
   leaderboard: {
@@ -573,6 +586,7 @@ export const is: Traduction = {
       'Tólf stöður, erfiðari eða léttari eftir svörunum. Í lokin áætlað stig og það sem hjálpar þér áfram.',
     howItWorks: 'Hvernig þetta virkar',
     how1: 'Ein staða, einn leikur og svo næsta. Ef þú finnur hann verður sú næsta erfiðari, annars léttari. Engin vísbending og engin önnur tilraun.',
+    how2: 'Stöðurnar koma úr skrá Lichess og erfiðleikinn var mældur með milljónum tilrauna. Þetta er ekki skoðun heldur mæling.',
     how3: 'Prófið breytir hvorki þrautastigum né Elo. Það tekur sex mínútur.',
     start: 'Byrja prófið',
     seeMyTier: 'Skoða þrepið mitt',
@@ -667,7 +681,10 @@ export const is: Traduction = {
     survivalHint: 'Engin klukka. Þrjár villur og þá er búið.',
     preparing: 'Undirbý…',
     start: 'Byrja',
+    footer:
+      'Þrautir kenna þér að finna, þetta kennir þér að þekkja. Það vantar mest í hröðum skákum.',
     backToPuzzles: 'Aftur í þrautirnar',
+    solvedCount: 'leystar þrautir',
     newRecord: 'Nýtt met',
     recordStays: 'Metið þitt er áfram {n}.',
     playAgain: 'Spila aftur',
@@ -698,6 +715,7 @@ export const is: Traduction = {
 
   streak: {
     days: 'Dagar: {n}',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -714,6 +732,11 @@ export const is: Traduction = {
     title: 'Byrjanir',
     whiteWins: 'Hvítur',
     blackWins: 'Svartur',
+    catalogued: '{n} byrjanir í skránni.',
+    bothColours: 'Þú teflir báða liti',
+    bothColoursAfter:
+      '— þetta er námsborð, enginn svarar. Farðu leik fyrir leik og sjáðu hvert hver grein leiðir.',
+    stakesLink: 'Um hvað félagsbyrjanirnar {n} snúast',
     unlisted: 'Þessi staða er ekki skráð. Leiktu þekktan leik eða veldu byrjun.',
     continuations: 'Fræðileg framhöld',
     searchOpening: 'Leita að byrjun eða ECO-kóða…',
@@ -727,6 +750,8 @@ export const is: Traduction = {
   career: {
     tag: 'Ferilshamur',
     needsAccount: 'Ferillinn man hvar þú ert.',
+    needsAccountHint:
+      'Reikningur man leið þína um kaflana tólf. Hann er ókeypis: nafn og lykilorð.',
     finished: 'Ferlinum er lokið.',
     starsTitle: 'Stjörnur úr öllum köflum',
     badgesTitle: 'Opnuð afrek',
@@ -801,12 +826,15 @@ export const is: Traduction = {
   },
 
   notifications: {
+    title: 'Tilkynningar',
     thisDeviceOnly: 'Aðeins á þessu tæki.',
     channelInvitation: 'Boð í skák',
     channelFriends: 'Vinir',
     channelCorrespondence: 'Bréfskák',
     channelDailyChallenge: 'Áskorun dagsins',
     unsupported: 'Þessi vafri getur ekki tekið við tilkynningum.',
+    refused:
+      'Tilkynningum er hafnað fyrir þessa síðu. Leyfðu þær í stillingum vafrans, við hlið slóðarinnar.',
     active: 'Þetta tæki fær tilkynningar.',
     whenWaiting: 'Þegar einhver bíður eftir þér',
     dailyChallenge: 'Áskorun dagsins',
@@ -927,14 +955,20 @@ export const is: Traduction = {
   },
 
   auth: {
+    signIn: 'Innskráning',
     signUp: 'Nýskráning',
     username: 'Notandanafn',
     email: 'Netfang',
     password: 'Lykilorð',
+    passwordConfirm: 'Staðfesta lykilorð',
     submitSignIn: 'Innskráning',
     submitSignUp: 'Stofna aðganginn minn',
     noAccount: 'Enginn aðgangur enn?',
     hasAccount: 'Ertu þegar með aðgang?',
+    orGuest: 'eða halda áfram án reiknings',
+    emailOptional: 'valfrjálst, aðeins til að endurstilla lykilorð',
+    usernameHint: '3 til 20 stafir: bókstafir, tölur, bandstrik og undirstrik.',
+    passwordHint: 'Minnst 8 stafir.',
     signInTitle: 'Gaman að sjá þig aftur',
     signUpTitle: 'Vertu með í **Le Coup Parfait**',
     signInBlurb: 'Haltu áfram með stigin, skákirnar og framfarirnar.',
@@ -942,7 +976,11 @@ export const is: Traduction = {
     usernameHintLong: '3 til 20 stafir: bókstafir, tölustafir, bandstrik, undirstrik.',
     passwordHintLong: 'Minnst 8 stafir. Lengdin skiptir meira máli en táknin.',
     forgotPassword: 'Gleymdirðu lykilorðinu?',
+    emailHint: 'Valfrjálst. Aðeins til að endurheimta lykilorðið. Aldrei afhent öðrum.',
+    trySuggestion: 'Prófaðu „{pseudo}“',
     continueWithout: 'eða haltu áfram án aðgangs →',
+    whatAccountAdds:
+      'Tafl, nám, þrautir og greining virka án reiknings. Reikningur bætir við ferli, vistuðum greiningum, áskorun dagsins, röð, stigum og sögu.',
     invitesYou: '{pseudo} býður þér að tefla',
     yourName: 'Nafnið þitt',
     play: 'Tefla',
@@ -951,8 +989,58 @@ export const is: Traduction = {
     welcome: 'Velkomin(n), {pseudo}.',
     welcomeBack: 'Gaman að sjá þig aftur, {pseudo}.',
     language: 'Tungumál',
+    welcomeHint: 'Reikningurinn er tilbúinn. Fáeinar stillingar og svo teflirðu.',
+    skipAll: 'Sleppa, geri þetta síðar',
+    nothingFinal: 'Allt er í stillingum og prófíl. Ekkert er endanlegt.',
+    avatarTitle: 'Hér er myndin þín',
+    avatarHint:
+      'Valin af handahófi svo þú þekkist frá fyrsta degi. Snertu aðra ef hún hentar ekki.',
+    avatarYours: 'Myndin þín',
+    avatarPick: 'Velja þessa mynd',
+    avatarFailed: 'Ekki tókst að breyta.',
+    levelTitle: 'Á hvaða stigi ertu, um það bil?',
+    levelHint: 'Þetta ræður fyrsta mótherjanum. Stigin vinnurðu með því að tefla.',
+    levelBeginner: 'Ég er að byrja',
+    levelBeginnerHint: 'Ég er að kynnast skákinni eða kann bara reglurnar.',
+    levelCasual: 'Ég tefli stundum',
+    levelCasualHint: 'Með fjölskyldu eða vinum, án þess að læra.',
+    levelRegular: 'Ég tefli reglulega',
+    levelRegularHint: 'Á netinu vinn ég um aðra hverja skák.',
+    levelClub: 'Ég tefli í félagi',
+    levelClubHint: 'Ég kann byrjanir og sé algengar fléttur.',
+    levelStrong: 'Ég tefli vel',
+    levelStrongHint: 'Með opinber stig eða sambærilegt á netinu.',
+    eloTitle: 'Hver eru Elo-stigin þín?',
+    eloHint: 'Ef þú veist það, frá sambandinu eða annarri síðu. Ræður aðeins fyrsta mótherja.',
+    eloField: 'Mín Elo-stig',
+    orPlaceYourself: 'Eða áætlaðu gróflega',
+    orYourRating: 'Eða Elo-stigin þín:',
+    dontKnow: 'Veit ekki: mæla',
+    dontKnowHint: 'Tólf stöður, sex mínútur. Stigin þín breytast ekki.',
+    firstOpponentBefore: 'Fyrsti mótherji:',
+    firstOpponentLevel: 'stig {niveau}',
+    firstOpponentElo: 'um {elo} Elo',
+    firstOpponentAfter: 'Öll {paliers} þrepin eru áfram í boði á sleðanum.',
+    themeTitle: 'Veldu útlit',
+    themeHint: 'Breytingin sést strax. „Skerpa“ hentar í sól og fyrir þreytt augu.',
+    coachTitle: 'Á þjálfarinn að fylgja þér?',
+    coachHint: 'Eftir hvern leik: hvers virði hann var, hvað mátti leika og hvers vegna.',
+    coachCommentaryHint: 'Mælt með í byrjun. Slökkt í skákinni með einum smelli.',
+    coachVoice: 'Lesa skýringar upphátt',
+    coachVoiceHint: 'Svo þú getir horft á borðið. Virkar ekki ef tækið er hljóðlaust.',
     notificationsTitle: 'Fáðu að vita þegar vinur býður þér',
+    notificationsHint:
+      'Boð rennur út eftir fimm mínútur: án tilkynningar missirðu af því. Við sendum ekkert annað.',
+    notificationsOn: 'Kveikt á þessu tæki.',
     notificationsEnable: 'Kveikja á tilkynningum',
+    notificationsRefused:
+      'Vafrinn hafnaði þeim fyrir þessa síðu. Þú getur leyft þær við hlið slóðarinnar.',
+    installManualHint:
+      'Snertu deilingarhnappinn í vafranum og svo „Bæta við heimaskjá“. Á iPhone og iPad kveikir það líka á tilkynningum.',
+    installTitle: 'Setja upp appið',
+    installHint: 'Tákn á heimaskjánum, á öllum skjánum. Ekkert að sækja í verslun.',
+    install: 'Setja upp',
+    installDone: 'Komið, eða vafrinn sér um það í valmyndinni.',
     errors: {
       usernameTaken: 'Notandanafnið er frátekið.',
       invalidCredentials: 'Rangt notandanafn eða lykilorð.',
@@ -961,7 +1049,17 @@ export const is: Traduction = {
       generic: 'Eitthvað fór úrskeiðis. Reyndu aftur.',
     },
     google: {
+      button: 'Halda áfram með Google',
+      or: 'eða',
+      failCancelled: 'Hætt við innskráningu með Google.',
+      failRefused: 'Google gat ekki staðfest hver þú ert. Reyndu aftur.',
+      chooseTitle: 'Aðeins notandanafn eftir',
+      chooseHello: 'Halló {nom}!',
+      chooseBlurb:
+        'Google-reikningurinn er staðfestur. Veldu nafnið sem birtist í skákum og á stigatöflu.',
       chooseSubmit: 'Stofna aðganginn minn',
+      link: 'Tengja Google-reikninginn minn',
+      linked: 'Innskráning með Google virk',
     },
   },
 
@@ -1119,6 +1217,7 @@ export const is: Traduction = {
     career: 'Ferill',
     leaderboard: 'Stigatafla',
     community: 'Samfélag',
+    signIn: 'Innskráning',
     correspondence: 'Bréfskák',
     credits: 'Þakkir og leyfi',
     train: 'Þjálfun',
@@ -1182,6 +1281,7 @@ export const is: Traduction = {
     createAccount: 'Stofna aðgang',
     community: 'Samfélag',
     changeAvatar: 'Skipta um mynd',
+    yourAvatar: 'Myndin þín',
     sendFailed: 'Sending mistókst.',
     askPlaceholder: 'Spyrðu að vild…',
     levelBeginner: 'Byrjandi',

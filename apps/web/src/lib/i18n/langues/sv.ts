@@ -330,7 +330,11 @@ export const sv: Traduction = {
     title: 'Spela mot någon',
     introLive: 'Välj betänketid och skicka en länk eller utmana en kontakt.',
     timeControl: 'Betänketid',
+    timeControlHint:
+      '”3 | 2” betyder 3 minuter från start och 2 sekunder extra för varje drag du gör.',
     orOverDays: 'Eller över flera dagar',
+    daysShort: 'korr.',
+    dayUnit: '{n} d',
     sendLink: 'Skicka en partilänk',
     sendLinkDetail:
       'Ett parti med vem som helst. Motståndaren behöver inget konto: klicka och spela.',
@@ -426,6 +430,15 @@ export const sv: Traduction = {
     download: 'Ladda ner appen',
     upToDate: 'Uppdaterad',
     update: 'Uppdatera',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Aviseringar',
+  },
+
+  install: {
+    ios: 'På iPhone och iPad: tryck på dela, sedan ”Lägg till på hemskärmen”. Det aktiverar även aviseringar.',
+    manual: 'Leta efter ”Installera” eller ”Lägg till på hemskärmen” i webbläsarens meny.',
   },
 
   leaderboard: {
@@ -657,6 +670,7 @@ export const sv: Traduction = {
       'Tolv ställningar, svårare eller lättare beroende på dina svar. Till sist en uppskattad nivå och vad som hjälper dig framåt.',
     howItWorks: 'Så fungerar det',
     how1: 'En ställning, ett drag, sedan nästa. Hittar du det blir nästa svårare, annars lättare. Ingen ledtråd och inget andra försök.',
+    how2: 'Ställningarna kommer från Lichess katalog och svårigheten är mätt på miljontals försök. Det är ingen åsikt utan en mätning.',
     how3: 'Testet ändrar varken din pusselrating eller din Elo. Räkna med sex minuter.',
     start: 'Starta testet',
     seeMyTier: 'Visa min nivå',
@@ -761,7 +775,10 @@ export const sv: Traduction = {
     survivalHint: 'Ingen klocka. Tre fel och det är över.',
     preparing: 'Förbereder…',
     start: 'Börja',
+    footer:
+      'Pussel lär dig hitta, det här lär dig känna igen. Det är det som saknas mest i snabba partier.',
     backToPuzzles: 'Tillbaka till problemen',
+    solvedCount: 'lösta pussel',
     newRecord: 'Nytt rekord',
     recordStays: 'Ditt rekord är fortfarande {n}.',
     playAgain: 'Spela igen',
@@ -792,6 +809,7 @@ export const sv: Traduction = {
 
   streak: {
     days: '{n} dagar',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -816,6 +834,11 @@ export const sv: Traduction = {
     whiteWins: 'Vit',
     draws: 'Remier',
     blackWins: 'Svart',
+    catalogued: '{n} öppningar i katalogen.',
+    bothColours: 'Du spelar båda färgerna',
+    bothColoursAfter:
+      '— det är ett studiebräde, ingen svarar. Gå drag för drag och se vart varje gren leder.',
+    stakesLink: 'Vad de {n} klubböppningarna handlar om',
     unlisted:
       'Den här ställningen finns inte i katalogen. Spela ett känt drag eller välj en öppning.',
     continuations: 'Teoretiska fortsättningar',
@@ -831,6 +854,8 @@ export const sv: Traduction = {
   career: {
     tag: 'Karriärläge',
     needsAccount: 'Karriären minns var du är.',
+    needsAccountHint:
+      'Ett konto minns din väg genom de tolv kapitlen. Det är gratis: ett namn och ett lösenord.',
     finished: 'Karriären avklarad.',
     starsTitle: 'Stjärnor från alla kapitel',
     badgesTitle: 'Upplåsta prestationer',
@@ -918,12 +943,15 @@ export const sv: Traduction = {
   },
 
   notifications: {
+    title: 'Aviseringar',
     thisDeviceOnly: 'Bara på den här enheten.',
     channelInvitation: 'Inbjudningar till partier',
     channelFriends: 'Vänner',
     channelCorrespondence: 'Korrespondens',
     channelDailyChallenge: 'Dagens utmaning',
     unsupported: 'Den här webbläsaren kan inte ta emot aviseringar.',
+    refused:
+      'Aviseringar är nekade för sajten. Tillåt dem i webbläsarens inställningar, bredvid adressen.',
     active: 'Den här enheten får aviseringar.',
     whenWaiting: 'När någon väntar på dig',
     dailyChallenge: 'Dagens utmaning',
@@ -1067,7 +1095,11 @@ export const sv: Traduction = {
     usernameHintLong: '3 till 20 tecken: bokstäver, siffror, bindestreck, understreck.',
     passwordHintLong: 'Minst 8 tecken. Längden betyder mer än symbolerna.',
     forgotPassword: 'Glömt lösenordet?',
+    emailHint: 'Valfritt. Bara för att få tillbaka lösenordet. Lämnas aldrig vidare.',
+    trySuggestion: 'Prova ”{pseudo}”',
     continueWithout: 'eller fortsätt utan konto →',
+    whatAccountAdds:
+      'Att spela, lära, lösa pussel och analysera fungerar utan konto. Kontot ger karriär, sparade analyser, dagens utmaning, svit, rating och historik.',
     invitesYou: '{pseudo} bjuder in dig att spela',
     yourName: 'Ditt namn',
     play: 'Spela',
@@ -1076,8 +1108,57 @@ export const sv: Traduction = {
     welcome: 'Välkommen, {pseudo}.',
     welcomeBack: 'Kul att se dig igen, {pseudo}.',
     language: 'Språk',
+    welcomeHint: 'Ditt konto är skapat. Några inställningar, sedan spelar du.',
+    skipAll: 'Hoppa över, jag gör det senare',
+    nothingFinal: 'Allt finns i inställningarna och profilen. Inget är slutgiltigt.',
+    avatarTitle: 'Här är din avatar',
+    avatarHint: 'Slumpad, så att du syns från första dagen. Tryck på en annan om den inte passar.',
+    avatarYours: 'Din avatar',
+    avatarPick: 'Välj den här avataren',
+    avatarFailed: 'Det gick inte att ändra.',
+    levelTitle: 'Ungefär vilken nivå har du?',
+    levelHint: 'Det avgör första motståndaren. Din rating tjänar du genom att spela.',
+    levelBeginner: 'Jag börjar',
+    levelBeginnerHint: 'Jag upptäcker spelet eller kan bara reglerna.',
+    levelCasual: 'Jag spelar ibland',
+    levelCasualHint: 'Med familj eller vänner, utan att studera.',
+    levelRegular: 'Jag spelar regelbundet',
+    levelRegularHint: 'Online vinner jag ungefär varannan.',
+    levelClub: 'Jag spelar i klubb',
+    levelClubHint: 'Jag har öppningar och ser vanlig taktik.',
+    levelStrong: 'Jag är stark',
+    levelStrongHint: 'Med officiell rating eller motsvarande online.',
+    eloTitle: 'Vad är din Elo?',
+    eloHint: 'Om du vet: från förbundet eller en annan sajt. Avgör bara första motståndaren.',
+    eloField: 'Min Elo',
+    orPlaceYourself: 'Eller uppskatta själv',
+    orYourRating: 'Eller din Elo:',
+    dontKnow: 'Vet inte: mät den',
+    dontKnowHint: 'Tolv ställningar, sex minuter. Din rating ändras inte.',
+    firstOpponentBefore: 'Första motståndaren:',
+    firstOpponentLevel: 'nivå {niveau}',
+    firstOpponentElo: 'cirka {elo} Elo',
+    firstOpponentAfter: 'Alla {paliers} steg går att nå med reglaget.',
+    themeTitle: 'Välj din stämning',
+    themeHint: 'Ändringen syns direkt. ”Kontrast” är för stark sol och trötta ögon.',
+    coachTitle: 'Ska tränaren följa med?',
+    coachHint: 'Efter varje drag: vad det var värt, vad du kunde ha spelat och varför.',
+    coachCommentaryHint: 'Rekommenderas i början. Stängs av under partiet med ett klick.',
+    coachVoice: 'Läs upp förklaringarna',
+    coachVoiceHint: 'Bra för att hålla blicken på brädet. Fungerar inte i ljudlöst läge.',
     notificationsTitle: 'Få veta när en vän bjuder in dig',
+    notificationsHint:
+      'En inbjudan går ut på fem minuter: utan avisering missar du den. Vi skickar inget annat.',
+    notificationsOn: 'Aktiverat på den här enheten.',
     notificationsEnable: 'Slå på aviseringar',
+    notificationsRefused:
+      'Webbläsaren har nekat dem för sajten. Du kan tillåta dem bredvid adressen.',
+    installManualHint:
+      'Tryck på dela i webbläsaren och sedan ”Lägg till på hemskärmen”. På iPhone och iPad aktiverar det även aviseringar.',
+    installTitle: 'Installera appen',
+    installHint: 'En ikon på hemskärmen, i helskärm. Inget att hämta från en butik.',
+    install: 'Installera',
+    installDone: 'Klart, eller så sköter webbläsaren det i sin meny.',
     errors: {
       usernameTaken: 'Det användarnamnet är upptaget.',
       invalidCredentials: 'Fel användarnamn eller lösenord.',
@@ -1087,7 +1168,17 @@ export const sv: Traduction = {
       generic: 'Något gick fel. Försök igen.',
     },
     google: {
+      button: 'Fortsätt med Google',
+      or: 'eller',
+      failCancelled: 'Google-inloggningen avbröts.',
+      failRefused: 'Google kunde inte bekräfta vem du är. Försök igen.',
+      chooseTitle: 'Bara ett användarnamn kvar',
+      chooseHello: 'Hej {nom}!',
+      chooseBlurb:
+        'Ditt Google-konto är verifierat. Välj namnet som syns i partier och topplistan.',
       chooseSubmit: 'Skapa mitt konto',
+      link: 'Länka mitt Google-konto',
+      linked: 'Google-inloggning aktiverad',
     },
   },
 
@@ -1343,6 +1434,7 @@ export const sv: Traduction = {
     createAccount: 'Skapa ett konto',
     community: 'Gemenskap',
     changeAvatar: 'Byt avatar',
+    yourAvatar: 'Din avatar',
     sendFailed: 'Det gick inte att skicka.',
     askPlaceholder: 'Ställ din fråga…',
     levelBeginner: 'Nybörjare',

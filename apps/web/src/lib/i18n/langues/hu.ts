@@ -330,7 +330,10 @@ export const hu: Traduction = {
     title: 'Játék valaki ellen',
     introLive: 'Válassz időt, majd küldj linket, vagy hívj ki valakit az ismerőseid közül.',
     timeControl: 'Időbeosztás',
+    timeControlHint: 'A „3 | 2” jelentése: 3 perc induláskor, és lépésenként 2 másodperc ráadás.',
     orOverDays: 'Vagy több napon át',
+    daysShort: 'lev.',
+    dayUnit: '{n} n.',
     sendLink: 'Játszmalink küldése',
     sendLinkDetail: 'Játszma bárkivel. Az ellenfélnek nem kell fiók: kattint és játszik.',
     yourFriends: 'Barátaid',
@@ -425,6 +428,16 @@ export const hu: Traduction = {
     download: 'Az alkalmazás letöltése',
     upToDate: 'Naprakész',
     update: 'Frissítés',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Értesítések',
+  },
+
+  install: {
+    ios: 'iPhone-on és iPaden: megosztás, majd „Főképernyőhöz adás”. Ez az értesítéseket is bekapcsolja.',
+    manual:
+      'Keresd a „Telepítés” vagy a „Hozzáadás a kezdőképernyőhöz” pontot a böngésző menüjében.',
   },
 
   leaderboard: {
@@ -657,6 +670,7 @@ export const hu: Traduction = {
       'Tizenkét állás, a válaszaidtól függően nehezebb vagy könnyebb. A végén becsült szint és az, ami előrevisz.',
     howItWorks: 'Hogyan működik',
     how1: 'Egy állás, egy lépés, és tovább. Ha megtalálod, a következő nehezebb, ha nem, könnyebb. Nincs tipp, nincs második próba.',
+    how2: 'Az állások a Lichess katalógusából valók, nehézségüket próbálkozások milliói mérték ki. Ez nem vélemény, hanem mérés.',
     how3: 'A teszt nem érinti sem a feladványpontszámodat, sem az Élődet. Hat perc az egész.',
     start: 'Teszt indítása',
     seeMyTier: 'A szintem megnézése',
@@ -761,7 +775,10 @@ export const hu: Traduction = {
     survivalHint: 'Nincs óra. Három hiba, és vége.',
     preparing: 'Előkészítés…',
     start: 'Kezdés',
+    footer:
+      'A feladványok megtalálni tanítanak, ez felismerni. Gyors játszmákban ez hiányzik a legjobban.',
     backToPuzzles: 'Vissza a feladványokhoz',
+    solvedCount: 'megoldott feladvány',
     newRecord: 'Új rekord',
     recordStays: 'A rekordod továbbra is {n}.',
     playAgain: 'Újra',
@@ -792,6 +809,7 @@ export const hu: Traduction = {
 
   streak: {
     days: '{n} nap',
+    daysShort: '{n} n.',
   },
 
   errors: {
@@ -816,6 +834,11 @@ export const hu: Traduction = {
     whiteWins: 'Világos',
     draws: 'Döntetlen',
     blackWins: 'Sötét',
+    catalogued: '{n} megnyitás a katalógusban.',
+    bothColours: 'Mindkét színnel te játszol',
+    bothColoursAfter:
+      '— ez tanulótábla, senki nem válaszol. Haladj lépésenként, és nézd, hová vezetnek az ágak.',
+    stakesLink: 'Miről szól a {n} klubszintű megnyitás',
     unlisted: 'Ez az állás nincs a katalógusban. Lépj ismertet, vagy válassz megnyitást.',
     continuations: 'Elméleti folytatások',
     searchOpening: 'Megnyitás vagy ECO-kód keresése…',
@@ -830,6 +853,8 @@ export const hu: Traduction = {
   career: {
     tag: 'Karrier mód',
     needsAccount: 'A karrier megjegyzi, hol tartasz.',
+    needsAccountHint:
+      'A fiók megjegyzi, hol tartasz a tizenkét fejezetben. Ingyenes: egy név és egy jelszó.',
     finished: 'A karrier véget ért.',
     starsTitle: 'Az összes fejezetben szerzett csillagok',
     badgesTitle: 'Megszerzett eredmények',
@@ -917,12 +942,15 @@ export const hu: Traduction = {
   },
 
   notifications: {
+    title: 'Értesítések',
     thisDeviceOnly: 'Csak ezen az eszközön.',
     channelInvitation: 'Játékmeghívások',
     channelFriends: 'Barátok',
     channelCorrespondence: 'Levelezési',
     channelDailyChallenge: 'A nap kihívása',
     unsupported: 'Ez a böngésző nem tud értesítést fogadni.',
+    refused:
+      'Az értesítések el vannak utasítva ezen az oldalon. Engedélyezd a böngésző beállításaiban, a cím mellett.',
     active: 'Ez az eszköz értesítést kap.',
     whenWaiting: 'Amikor valaki vár rád',
     dailyChallenge: 'A nap kihívása',
@@ -1066,7 +1094,11 @@ export const hu: Traduction = {
     usernameHintLong: '3–20 karakter: betű, szám, kötőjel, aláhúzás.',
     passwordHintLong: 'Legalább 8 karakter. A hossz többet számít, mint a jelek.',
     forgotPassword: 'Elfelejtetted a jelszavad?',
+    emailHint: 'Nem kötelező. Csak a jelszó visszaszerzéséhez. Senkinek nem adjuk át.',
+    trySuggestion: 'Próbáld: „{pseudo}”',
     continueWithout: 'vagy folytasd fiók nélkül →',
+    whatAccountAdds:
+      'Játék, tanulás, feladványok és elemzés fiók nélkül is megy. A fiókkal jön a karrier, a mentett elemzések, a napi kihívás, a sorozat, az értékszám és az előzmények.',
     invitesYou: '{pseudo} játszani hív',
     yourName: 'A neved',
     play: 'Játék',
@@ -1075,8 +1107,58 @@ export const hu: Traduction = {
     welcome: 'Üdv, {pseudo}.',
     welcomeBack: 'Jó újra látni, {pseudo}.',
     language: 'Nyelv',
+    welcomeHint: 'A fiókod elkészült. Pár beállítás, és játszhatsz.',
+    skipAll: 'Kihagyom, majd később',
+    nothingFinal: 'Minden ott van a beállításokban és a profilodban. Semmi sem végleges.',
+    avatarTitle: 'Ez az avatárod',
+    avatarHint:
+      'Véletlenszerű, hogy az első naptól felismerjenek. Ha nem tetszik, koppints egy másikra.',
+    avatarYours: 'Az avatárod',
+    avatarPick: 'Ezt az avatárt választom',
+    avatarFailed: 'Nem sikerült módosítani.',
+    levelTitle: 'Nagyjából milyen szinten vagy?',
+    levelHint: 'Ez dönti el az első ellenfelet. Az értékszámot játékkal szerzed.',
+    levelBeginner: 'Most kezdem',
+    levelBeginnerHint: 'Ismerkedem a játékkal, vagy csak a szabályokat tudom.',
+    levelCasual: 'Néha játszom',
+    levelCasualHint: 'Családdal, barátokkal, tanulás nélkül.',
+    levelRegular: 'Rendszeresen játszom',
+    levelRegularHint: 'Online nagyjából minden másodikat megnyerem.',
+    levelClub: 'Klubban játszom',
+    levelClubHint: 'Vannak megnyitásaim, látom a szokásos taktikákat.',
+    levelStrong: 'Erősen játszom',
+    levelStrongHint: 'Hivatalos értékszámmal vagy online megfelelőjével.',
+    eloTitle: 'Mennyi az Élőd?',
+    eloHint: 'Ha tudod: a szövetségé vagy más oldalé. Csak az első ellenfelet dönti el.',
+    eloField: 'Az Élőm',
+    orPlaceYourself: 'Vagy becsüld meg',
+    orYourRating: 'Vagy az Élőd:',
+    dontKnow: 'Nem tudom: mérjük meg',
+    dontKnowHint: 'Tizenkét állás, hat perc. Az értékszámod nem változik.',
+    firstOpponentBefore: 'Első ellenfél:',
+    firstOpponentLevel: '{niveau}. szint',
+    firstOpponentElo: 'kb. {elo} Élő',
+    firstOpponentAfter: 'Mind a {paliers} szint elérhető marad a csúszkával.',
+    themeTitle: 'Válassz hangulatot',
+    themeHint: 'A változás azonnali. A „Kontraszt” erős napfényben és fáradt szemnek segít.',
+    coachTitle: 'Veled tartson az edző?',
+    coachHint: 'Minden lépés után: mennyit ért, mit lehetett volna lépni és miért.',
+    coachCommentaryHint: 'Kezdéshez ajánlott. Játszma közben egy kattintással kikapcsolható.',
+    coachVoice: 'Magyarázatok felolvasása',
+    coachVoiceHint: 'Hogy a táblán tarthasd a szemed. Némított eszközön nem szól.',
     notificationsTitle: 'Tudd meg, ha egy barátod meghív',
+    notificationsHint:
+      'A meghívó öt perc alatt lejár: értesítés nélkül lemaradsz róla. Mást nem küldünk.',
+    notificationsOn: 'Ezen az eszközön be van kapcsolva.',
     notificationsEnable: 'Értesítések bekapcsolása',
+    notificationsRefused:
+      'A böngésződ elutasította ezen az oldalon. A cím mellett engedélyezheted.',
+    installManualHint:
+      'Koppints a böngésző megosztás gombjára, majd a „Főképernyőhöz adás” pontra. iPhone-on és iPaden ez az értesítéseket is bekapcsolja.',
+    installTitle: 'Alkalmazás telepítése',
+    installHint: 'Ikon a kezdőképernyőn, teljes képernyőn. Áruházból nem kell letölteni.',
+    install: 'Telepítés',
+    installDone: 'Kész, vagy a böngésző intézi a menüjéből.',
     errors: {
       usernameTaken: 'Ez a felhasználónév már foglalt.',
       invalidCredentials: 'Hibás felhasználónév vagy jelszó.',
@@ -1086,7 +1168,16 @@ export const hu: Traduction = {
       generic: 'Valami félresikerült. Próbáld újra.',
     },
     google: {
+      button: 'Folytatás Google-lal',
+      or: 'vagy',
+      failCancelled: 'Google-bejelentkezés megszakítva.',
+      failRefused: 'A Google nem tudta igazolni, ki vagy. Próbáld újra.',
+      chooseTitle: 'Már csak egy felhasználónév kell',
+      chooseHello: 'Szia, {nom}!',
+      chooseBlurb: 'A Google-fiókod igazolva. Válassz nevet a játszmákhoz és a ranglistához.',
       chooseSubmit: 'Fiókom létrehozása',
+      link: 'Google-fiókom összekapcsolása',
+      linked: 'Google-bejelentkezés bekapcsolva',
     },
   },
 
@@ -1342,6 +1433,7 @@ export const hu: Traduction = {
     createAccount: 'Fiók létrehozása',
     community: 'Közösség',
     changeAvatar: 'Avatár cseréje',
+    yourAvatar: 'Az avatárod',
     sendFailed: 'A küldés nem sikerült.',
     askPlaceholder: 'Tedd fel a kérdésed…',
     levelBeginner: 'Kezdő',

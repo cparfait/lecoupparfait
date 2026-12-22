@@ -303,7 +303,11 @@ export const da: Traduction = {
     title: 'Spil mod nogen',
     introLive: 'Vælg en betænkningstid, og send et link eller udfordr en kontakt.',
     timeControl: 'Betænkningstid',
+    timeControlHint:
+      '“3 | 2” betyder 3 minutter fra start og 2 sekunder mere for hvert af dine træk.',
     orOverDays: 'Eller over flere dage',
+    daysShort: 'korr.',
+    dayUnit: '{n} d',
     sendLink: 'Send et partilink',
     sendLinkDetail: 'Et parti med hvem som helst. Modstanderen behøver ingen konto: klik og spil.',
     yourFriends: 'Dine venner',
@@ -399,6 +403,15 @@ export const da: Traduction = {
     download: 'Hent appen',
     upToDate: 'Opdateret',
     update: 'Opdater',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Notifikationer',
+  },
+
+  install: {
+    ios: 'På iPhone og iPad: tryk på del, derefter “Føj til hjemmeskærm”. Det slår også notifikationer til.',
+    manual: 'Find “Installér” eller “Føj til startskærm” i browserens menu.',
   },
 
   leaderboard: {
@@ -574,6 +587,7 @@ export const da: Traduction = {
       'Tolv stillinger, sværere eller lettere efter dine svar. Til sidst et anslået niveau og det, der bringer dig videre.',
     howItWorks: 'Sådan virker det',
     how1: 'Én stilling, ét træk og så den næste. Finder du det, bliver den næste sværere, ellers lettere. Intet hint og intet andet forsøg.',
+    how2: 'Stillingerne kommer fra Lichess-kataloget, og sværhedsgraden er målt på millioner af forsøg. Det er ikke en mening, men en måling.',
     how3: 'Testen ændrer hverken din opgaverating eller din Elo. Regn med seks minutter.',
     start: 'Start testen',
     seeMyTier: 'Se mit trin',
@@ -668,7 +682,10 @@ export const da: Traduction = {
     survivalHint: 'Intet ur. Tre fejl, og det er slut.',
     preparing: 'Gør klar…',
     start: 'Begynd',
+    footer:
+      'Opgaver lærer dig at finde, dette lærer dig at genkende. Det er det, der mangler mest i hurtige partier.',
     backToPuzzles: 'Tilbage til opgaverne',
+    solvedCount: 'løste opgaver',
     newRecord: 'Ny rekord',
     recordStays: 'Din rekord er stadig {n}.',
     playAgain: 'Spil igen',
@@ -699,6 +716,7 @@ export const da: Traduction = {
 
   streak: {
     days: '{n} dage',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -715,6 +733,11 @@ export const da: Traduction = {
     title: 'Åbninger',
     whiteWins: 'Hvid',
     blackWins: 'Sort',
+    catalogued: '{n} åbninger i kataloget.',
+    bothColours: 'Du spiller begge farver',
+    bothColoursAfter:
+      '— det er et studiebræt, ingen svarer. Gå træk for træk, og se hvor hver gren fører hen.',
+    stakesLink: 'Hvad det handler om i de {n} klubåbninger',
     unlisted: 'Denne stilling findes ikke i kataloget. Spil et kendt træk, eller vælg en åbning.',
     continuations: 'Teoretiske fortsættelser',
     searchOpening: 'Søg efter en åbning eller ECO-kode…',
@@ -728,6 +751,8 @@ export const da: Traduction = {
   career: {
     tag: 'Karrieretilstand',
     needsAccount: 'Karrieren husker, hvor du er.',
+    needsAccountHint:
+      'En konto husker din vej gennem de tolv kapitler. Den er gratis: et navn og en adgangskode.',
     finished: 'Karrieren er gennemført.',
     starsTitle: 'Stjerner fra alle kapitler',
     badgesTitle: 'Opnåede bedrifter',
@@ -802,12 +827,15 @@ export const da: Traduction = {
   },
 
   notifications: {
+    title: 'Notifikationer',
     thisDeviceOnly: 'Kun på denne enhed.',
     channelInvitation: 'Invitationer til partier',
     channelFriends: 'Venner',
     channelCorrespondence: 'Korrespondance',
     channelDailyChallenge: 'Dagens udfordring',
     unsupported: 'Denne browser kan ikke modtage notifikationer.',
+    refused:
+      'Notifikationer er afvist for dette site. Tillad dem i browserens indstillinger ved siden af adressen.',
     active: 'Denne enhed får besked.',
     whenWaiting: 'Når nogen venter på dig',
     dailyChallenge: 'Dagens udfordring',
@@ -928,14 +956,20 @@ export const da: Traduction = {
   },
 
   auth: {
+    signIn: 'Log ind',
     signUp: 'Opret konto',
     username: 'Brugernavn',
     email: 'E-mailadresse',
     password: 'Adgangskode',
+    passwordConfirm: 'Bekræft adgangskoden',
     submitSignIn: 'Log ind',
     submitSignUp: 'Opret min konto',
     noAccount: 'Ingen konto endnu?',
     hasAccount: 'Allerede tilmeldt?',
+    orGuest: 'eller fortsæt uden konto',
+    emailOptional: 'valgfrit, kun til nulstilling af adgangskoden',
+    usernameHint: '3 til 20 tegn: bogstaver, tal, bindestreg og understregning.',
+    passwordHint: 'Mindst 8 tegn.',
     signInTitle: 'Godt at se dig igen',
     signUpTitle: 'Bliv en del af **Le Coup Parfait**',
     signInBlurb: 'Fortsæt med din rating, dine partier og dine fremskridt.',
@@ -943,7 +977,11 @@ export const da: Traduction = {
     usernameHintLong: '3 til 20 tegn: bogstaver, tal, bindestreg, understreg.',
     passwordHintLong: 'Mindst 8 tegn. Længden betyder mere end symbolerne.',
     forgotPassword: 'Har du glemt adgangskoden?',
+    emailHint: 'Valgfrit. Kun til at få adgangskoden igen. Gives aldrig videre.',
+    trySuggestion: 'Prøv “{pseudo}”',
     continueWithout: 'eller fortsæt uden konto →',
+    whatAccountAdds:
+      'Spil, læring, opgaver og analyse virker uden konto. Kontoen giver karriere, gemte analyser, dagens udfordring, stime, rating og historik.',
     invitesYou: '{pseudo} inviterer dig til at spille',
     yourName: 'Dit navn',
     play: 'Spil',
@@ -952,8 +990,59 @@ export const da: Traduction = {
     welcome: 'Velkommen, {pseudo}.',
     welcomeBack: 'Godt at se dig igen, {pseudo}.',
     language: 'Sprog',
+    welcomeHint: 'Din konto er oprettet. Et par indstillinger, så spiller du.',
+    skipAll: 'Spring over, det gør jeg senere',
+    nothingFinal: 'Alt ligger i indstillinger og profil. Intet er endeligt.',
+    avatarTitle: 'Her er din avatar',
+    avatarHint:
+      'Tilfældigt valgt, så du bliver genkendt fra dag ét. Tryk på en anden, hvis den ikke passer.',
+    avatarYours: 'Din avatar',
+    avatarPick: 'Vælg denne avatar',
+    avatarFailed: 'Kunne ikke ændres.',
+    levelTitle: 'Hvilket niveau har du cirka?',
+    levelHint: 'Det afgør den første modstander. Din rating tjener du ved at spille.',
+    levelBeginner: 'Jeg begynder',
+    levelBeginnerHint: 'Jeg opdager spillet eller kender kun reglerne.',
+    levelCasual: 'Jeg spiller af og til',
+    levelCasualHint: 'Med familie eller venner, uden at studere.',
+    levelRegular: 'Jeg spiller jævnligt',
+    levelRegularHint: 'Online vinder jeg cirka hvert andet parti.',
+    levelClub: 'Jeg spiller i klub',
+    levelClubHint: 'Jeg har åbninger og ser almindelig taktik.',
+    levelStrong: 'Jeg er stærk',
+    levelStrongHint: 'Med officiel rating eller tilsvarende online.',
+    eloTitle: 'Hvad er din Elo?',
+    eloHint:
+      'Hvis du kender den, fra forbundet eller et andet site. Den afgør kun den første modstander.',
+    eloField: 'Min Elo',
+    orPlaceYourself: 'Eller vurdér selv',
+    orYourRating: 'Eller din Elo:',
+    dontKnow: 'Ved ikke: mål den',
+    dontKnowHint: 'Tolv stillinger, seks minutter. Din rating ændres ikke.',
+    firstOpponentBefore: 'Første modstander:',
+    firstOpponentLevel: 'niveau {niveau}',
+    firstOpponentElo: 'cirka {elo} Elo',
+    firstOpponentAfter: 'Alle {paliers} trin kan stadig nås med skyderen.',
+    themeTitle: 'Vælg din stemning',
+    themeHint: 'Ændringen ses med det samme. “Kontrast” er til skarp sol og trætte øjne.',
+    coachTitle: 'Skal træneren med?',
+    coachHint: 'Efter hvert træk: hvad det var værd, hvad du kunne have spillet, og hvorfor.',
+    coachCommentaryHint: 'Anbefales i starten. Slås fra under partiet med ét klik.',
+    coachVoice: 'Læs forklaringerne højt',
+    coachVoiceHint: 'Så du kan holde øje med brættet. Virker ikke på lydløs.',
     notificationsTitle: 'Få besked, når en ven inviterer dig',
+    notificationsHint:
+      'En invitation udløber efter fem minutter: uden besked misser du den. Vi sender ikke andet.',
+    notificationsOn: 'Slået til på denne enhed.',
     notificationsEnable: 'Slå notifikationer til',
+    notificationsRefused:
+      'Browseren har afvist dem for dette site. Du kan tillade dem ved siden af adressen.',
+    installManualHint:
+      'Tryk på del i browseren og derefter “Føj til hjemmeskærm”. På iPhone og iPad slår det også notifikationer til.',
+    installTitle: 'Installér appen',
+    installHint: 'Et ikon på hjemmeskærmen, i fuld skærm. Intet at hente fra en butik.',
+    install: 'Installér',
+    installDone: 'Klaret, eller din browser gør det fra sin menu.',
     errors: {
       usernameTaken: 'Brugernavnet er optaget.',
       invalidCredentials: 'Forkert brugernavn eller adgangskode.',
@@ -962,7 +1051,17 @@ export const da: Traduction = {
       generic: 'Noget gik galt. Prøv igen.',
     },
     google: {
+      button: 'Fortsæt med Google',
+      or: 'eller',
+      failCancelled: 'Google-login blev annulleret.',
+      failRefused: 'Google kunne ikke bekræfte, hvem du er. Prøv igen.',
+      chooseTitle: 'Kun et brugernavn tilbage',
+      chooseHello: 'Hej {nom}!',
+      chooseBlurb:
+        'Din Google-konto er bekræftet. Vælg navnet, der vises i partier og på ranglisten.',
       chooseSubmit: 'Opret min konto',
+      link: 'Tilknyt min Google-konto',
+      linked: 'Google-login er slået til',
     },
   },
 
@@ -1121,6 +1220,7 @@ export const da: Traduction = {
     career: 'Karriere',
     leaderboard: 'Rangliste',
     community: 'Fællesskab',
+    signIn: 'Log ind',
     correspondence: 'Korrespondance',
     credits: 'Kreditering og licenser',
     train: 'Træn',
@@ -1184,6 +1284,7 @@ export const da: Traduction = {
     createAccount: 'Opret en konto',
     community: 'Fællesskab',
     changeAvatar: 'Skift avatar',
+    yourAvatar: 'Din avatar',
     sendFailed: 'Afsendelsen mislykkedes.',
     askPlaceholder: 'Stil dit spørgsmål…',
     levelBeginner: 'Begynder',

@@ -304,7 +304,10 @@ export const ca: Traduction = {
     title: 'Jugar contra algú',
     introLive: 'Tria un ritme i envia un enllaç o repta un contacte.',
     timeControl: 'Ritme de joc',
+    timeControlHint: '«3 | 2» vol dir 3 minuts al començament i 2 segons més per cada jugada teva.',
     orOverDays: 'O durant uns quants dies',
+    daysShort: 'corr.',
+    dayUnit: '{n} d',
     sendLink: 'Envia un enllaç de partida',
     sendLinkDetail: 'Una partida amb qui vulguis. El rival no necessita compte: clica i juga.',
     yourFriends: 'Els teus amics',
@@ -399,6 +402,15 @@ export const ca: Traduction = {
     download: "Baixar l'aplicació",
     upToDate: 'Al dia',
     update: 'Actualitzar',
+  },
+
+  confidentialite: {
+    notificationsTitle: 'Notificacions',
+  },
+
+  install: {
+    ios: "A iPhone i iPad: compartir, després «Afegeix a la pantalla d'inici». També activa les notificacions.",
+    manual: "Busca «Instal·la» o «Afegeix a la pantalla d'inici» al menú del navegador.",
   },
 
   leaderboard: {
@@ -574,6 +586,7 @@ export const ca: Traduction = {
       'Dotze posicions, més o menys difícils segons les respostes. Al final, un nivell estimat i allò que et farà progressar.',
     howItWorks: 'Com funciona',
     how1: "Una posició, una jugada, i a la següent. Si l'encertes, la pròxima és més difícil; si no, més fàcil. Sense pistes ni segon intent.",
+    how2: "Les posicions vénen del catàleg de Lichess i la dificultat s'ha mesurat amb milions d'intents. No és una opinió, és una mesura.",
     how3: "El test no canvia ni la puntuació de puzles ni l'Elo. Calcula sis minuts.",
     start: 'Comença el test',
     seeMyTier: 'Veure el meu nivell',
@@ -668,7 +681,10 @@ export const ca: Traduction = {
     survivalHint: "Sense rellotge. Tres errors i s'ha acabat.",
     preparing: 'Preparant…',
     start: 'Començar',
+    footer:
+      'Els puzles ensenyen a trobar; aquesta cursa ensenya a reconèixer. És el que més falta a les partides ràpides.',
     backToPuzzles: 'Tornar als problemes',
+    solvedCount: 'puzles resolts',
     newRecord: 'Nou rècord',
     recordStays: 'El teu rècord continua en {n}.',
     playAgain: 'Tornar a jugar',
@@ -699,6 +715,7 @@ export const ca: Traduction = {
 
   streak: {
     days: '{n} dies',
+    daysShort: '{n} d',
   },
 
   errors: {
@@ -715,6 +732,11 @@ export const ca: Traduction = {
     title: 'Obertures',
     whiteWins: 'Blanques',
     blackWins: 'Negres',
+    catalogued: '{n} obertures catalogades.',
+    bothColours: 'Jugues amb tots dos colors',
+    bothColoursAfter:
+      "— és un tauler d'estudi, ningú no respon. Avança jugada a jugada i mira on porta cada branca.",
+    stakesLink: 'Què hi ha en joc a les {n} obertures de club',
     unlisted: 'Aquesta posició no està catalogada. Fes una jugada coneguda o tria una obertura.',
     continuations: 'Continuacions teòriques',
     searchOpening: 'Cerca una obertura o un codi ECO…',
@@ -728,6 +750,8 @@ export const ca: Traduction = {
   career: {
     tag: 'Mode carrera',
     needsAccount: 'La carrera et guarda el lloc.',
+    needsAccountHint:
+      'Cal un compte per desar el teu avenç pels dotze capítols. És gratuït: un nom i una contrasenya.',
     finished: 'Carrera acabada.',
     starsTitle: 'Estrelles guanyades en tots els capítols',
     badgesTitle: 'Fites desbloquejades',
@@ -802,12 +826,15 @@ export const ca: Traduction = {
   },
 
   notifications: {
+    title: 'Notificacions',
     thisDeviceOnly: 'Només en aquest dispositiu.',
     channelInvitation: 'Invitacions a jugar',
     channelFriends: 'Amics',
     channelCorrespondence: 'Correspondència',
     channelDailyChallenge: 'Repte del dia',
     unsupported: 'Aquest navegador no pot rebre notificacions.',
+    refused:
+      "Les notificacions estan rebutjades per a aquest lloc. Permet-les a la configuració del navegador, al costat de l'adreça.",
     active: 'Aquest dispositiu rebrà avisos.',
     whenWaiting: "Quan algú t'espera",
     dailyChallenge: 'Repte del dia',
@@ -929,14 +956,20 @@ export const ca: Traduction = {
   },
 
   auth: {
+    signIn: 'Inicia la sessió',
     signUp: 'Crea un compte',
     username: 'Nom d’usuari',
     email: 'Adreça electrònica',
     password: 'Contrasenya',
+    passwordConfirm: 'Confirma la contrasenya',
     submitSignIn: 'Inicia la sessió',
     submitSignUp: 'Crea el meu compte',
     noAccount: 'Encara no tens compte?',
     hasAccount: 'Ja tens compte?',
+    orGuest: 'o continua sense compte',
+    emailOptional: 'opcional, només per restablir la contrasenya',
+    usernameHint: 'De 3 a 20 caràcters: lletres, xifres, guionet i guió baix.',
+    passwordHint: '8 caràcters com a mínim.',
     signInTitle: 'Quina alegria tornar-te a veure',
     signUpTitle: 'Uneix-te a **Le Coup Parfait**',
     signInBlurb: 'Recupera la teva puntuació, les teves partides i el teu progrés.',
@@ -944,7 +977,11 @@ export const ca: Traduction = {
     usernameHintLong: 'De 3 a 20 caràcters: lletres, xifres, guionet, guió baix.',
     passwordHintLong: 'Mínim 8 caràcters. La llargada compta més que els símbols.',
     forgotPassword: 'Has oblidat la contrasenya?',
+    emailHint: 'Opcional. Només per recuperar la contrasenya. No es dona a ningú.',
+    trySuggestion: 'Prova «{pseudo}»',
     continueWithout: 'o continua sense compte →',
+    whatAccountAdds:
+      "Jugar, aprendre, resoldre puzles i analitzar funciona sense compte. El compte afegeix la carrera, les anàlisis desades, el repte del dia, la ratxa, l'Elo i l'historial.",
     invitesYou: '{pseudo} et convida a jugar',
     yourName: 'El teu nom',
     play: 'Jugar',
@@ -953,8 +990,60 @@ export const ca: Traduction = {
     welcome: 'Et donem la benvinguda, {pseudo}.',
     welcomeBack: 'Quina alegria tornar-te a veure, {pseudo}.',
     language: 'Idioma',
+    welcomeHint: 'El compte està creat. Uns quants ajustos i a jugar.',
+    skipAll: 'Omet-ho, ja ho faré',
+    nothingFinal: 'Tot és a la configuració i al perfil. Res no és definitiu.',
+    avatarTitle: 'Aquest és el teu avatar',
+    avatarHint:
+      "Triat a l'atzar, perquè et reconeguin des del primer dia. Toca'n un altre si no t'agrada.",
+    avatarYours: 'El teu avatar',
+    avatarPick: 'Tria aquest avatar',
+    avatarFailed: "No s'ha pogut canviar.",
+    levelTitle: 'Quin nivell tens, més o menys?',
+    levelHint: "Això fixa el primer rival proposat. L'Elo es guanya jugant.",
+    levelBeginner: 'Començo',
+    levelBeginnerHint: 'Descobreixo el joc o només en sé les regles.',
+    levelCasual: 'Jugo de tant en tant',
+    levelCasualHint: 'En família o amb amics, sense estudiar.',
+    levelRegular: 'Jugo sovint',
+    levelRegularHint: 'En línia guanyo més o menys una de cada dues.',
+    levelClub: 'Jugo en un club',
+    levelClubHint: 'Tinc obertures i veig les tàctiques habituals.',
+    levelStrong: 'Tinc un nivell fort',
+    levelStrongHint: "Amb Elo oficial o l'equivalent en línia.",
+    eloTitle: 'Quin Elo tens?',
+    eloHint: "Si el saps, de la federació o d'un altre lloc. Només fixa el primer rival.",
+    eloField: 'El meu Elo',
+    orPlaceYourself: "O situa't a ull",
+    orYourRating: 'O el teu Elo:',
+    dontKnow: "No ho sé: mesura'l",
+    dontKnowHint: 'Dotze posicions, sis minuts. La teva puntuació no canvia.',
+    firstOpponentBefore: 'Primer rival proposat:',
+    firstOpponentLevel: 'nivell {niveau}',
+    firstOpponentElo: 'uns {elo} Elo',
+    firstOpponentAfter: 'Els {paliers} nivells continuen disponibles amb el control lliscant.',
+    themeTitle: "Tria l'ambient",
+    themeHint: 'El canvi és immediat. «Contrast» ajuda a ple sol i amb els ulls cansats.',
+    coachTitle: "Vols que t'acompanyi l'entrenador?",
+    coachHint: 'Després de cada jugada: què valia, què podies jugar i per què.',
+    coachCommentaryHint: "Recomanat al principi. S'apaga durant la partida amb un clic.",
+    coachVoice: 'Llegeix les explicacions en veu alta',
+    coachVoiceHint:
+      'Per no apartar els ulls del tauler. Sense efecte si el dispositiu està en silenci.',
     notificationsTitle: 'Rep un avís quan un amic et convidi',
+    notificationsHint:
+      "Una invitació caduca en cinc minuts: sense notificació, la perds. No t'enviarem res més.",
+    notificationsOn: 'Activat en aquest dispositiu.',
     notificationsEnable: 'Activar les notificacions',
+    notificationsRefused:
+      "El navegador les ha rebutjat per a aquest lloc. Les pots permetre al costat de l'adreça.",
+    installManualHint:
+      "Toca el botó de compartir del navegador i després «Afegeix a la pantalla d'inici». A iPhone i iPad també activa les notificacions.",
+    installTitle: "Instal·la l'aplicació",
+    installHint:
+      "Una icona a la pantalla d'inici, a pantalla completa. Res per baixar d'una botiga.",
+    install: 'Instal·la',
+    installDone: 'Fet, o el navegador ho gestiona des del seu menú.',
     errors: {
       usernameTaken: 'Aquest nom d’usuari ja està agafat.',
       invalidCredentials: 'Nom d’usuari o contrasenya incorrectes.',
@@ -963,7 +1052,17 @@ export const ca: Traduction = {
       generic: 'Alguna cosa ha fallat. Torna-ho a provar.',
     },
     google: {
+      button: 'Continua amb Google',
+      or: 'o',
+      failCancelled: "S'ha cancel·lat l'inici amb Google.",
+      failRefused: 'Google no ha pogut confirmar qui ets. Torna-ho a provar.',
+      chooseTitle: "Només falta un nom d'usuari",
+      chooseHello: 'Hola, {nom}!',
+      chooseBlurb:
+        'El compte de Google està verificat. Tria el nom que es veurà a les partides i a la classificació.',
       chooseSubmit: 'Crea el meu compte',
+      link: 'Vincula el meu compte de Google',
+      linked: 'Inici amb Google activat',
     },
   },
 
@@ -1123,6 +1222,7 @@ export const ca: Traduction = {
     career: 'Carrera',
     leaderboard: 'Classificació',
     community: 'Comunitat',
+    signIn: 'Inicia la sessió',
     correspondence: 'Correspondència',
     credits: 'Crèdits i llicències',
     train: 'Entrenar',
@@ -1186,6 +1286,7 @@ export const ca: Traduction = {
     createAccount: 'Crear un compte',
     community: 'Comunitat',
     changeAvatar: "Canviar d'avatar",
+    yourAvatar: 'El teu avatar',
     sendFailed: "L'enviament ha fallat.",
     askPlaceholder: 'Fes la teva pregunta…',
     levelBeginner: 'Principiant',
