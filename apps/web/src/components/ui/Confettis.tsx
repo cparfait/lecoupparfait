@@ -14,8 +14,8 @@ import { useMemo } from 'react'
 /** Assez de pièces pour que ça pleuve, assez peu pour que ça reste fluide. */
 const CONFETTIS = 46
 
-/** Teintes des confettis : celles de la marque, plus deux chaudes. */
-const TEINTES = ['#7c5cff', '#22b8cf', '#51cf66', '#fcc419', '#ff922b', '#e64980']
+/** Teintes des confettis : le damier et le violet du logo, rien d'autre. */
+const TEINTES = ['#e9b62e', '#fbe7a1', '#7a4cff', '#cdbfff']
 
 export function Confettis() {
   /**

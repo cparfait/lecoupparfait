@@ -79,14 +79,6 @@ export default function DebuterPage() {
 
   return (
     <div className="ecran-de-partie relative isolate flex min-h-[calc(100dvh-var(--entete))] flex-col overflow-hidden">
-      <div
-        className="pointer-events-none absolute inset-0 -z-10"
-        style={{
-          background:
-            'radial-gradient(90% 50% at 50% 0%, var(--aurora-1), transparent 72%), radial-gradient(70% 40% at 50% 100%, var(--aurora-2), transparent 70%)',
-        }}
-        aria-hidden
-      />
       {rang === null ? (
         <Accueil onCommencer={() => setRang(0)} />
       ) : etape ? (

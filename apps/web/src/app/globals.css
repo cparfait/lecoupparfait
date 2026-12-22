@@ -9,306 +9,186 @@
    provoque aucun re-rendu React.
 
    Thèmes :
-     aurora    (défaut)  sombre — nuit profonde, verre dépoli, accent violet
-     clair               clair — blanc cassé et encre
-
-   Il y en a eu quatre. « Club » et « Contraste » doublaient chaque règle de
-   couleur : chaque réglage devait être vérifié quatre fois, et l'était rarement.
-   Deux habillages suffisent à couvrir le soir et le plein jour.
+     aurora    (défaut)  sombre — la nuit du logo, action jaune
+     clair               clair — papier blanc, encre de nuit, action violette
 
    ── Une couleur, un rôle ──────────────────────────────────────────────────
-   `--accent` (le violet) est la couleur de l'action : bouton primaire, lien,
-   onglet ouvert, curseur. Elle ne teinte aucune rubrique et aucune carte.
-   Les cinq rubriques — Jouer, Progresser, Analyser, et Communauté et Outils
-   sous « Plus » — ont chacune leur teinte (`--rub-*`), posée à un seul
-   endroit : la pastille d'icône d'une carte de destination et le trait de
-   l'onglet actif. À l'intérieur d'une page, on est monochrome.
-   Sur téléphone, les tuiles de « Progresser » (`.grille-tuiles`) en prennent
-   aussi un lavis : toujours une seule teinte par page.
-   « Progresser » porte `--rub-apprendre`. `--rub-entrainer`, la teinte de
-   l'ancienne rubrique « S'entraîner », ne teinte plus aucune rubrique : il
-   reste la couleur de la série du jour et des quêtes sur l'accueil.
-   Les couleurs de qualité des coups (`--q-*`) restent réservées à l'analyse
-   et aux états — succès, alerte, erreur.
+   `--accent` est la couleur de l'action : bouton primaire, lien, curseur.
+   Jaune sur la nuit, violet profond sur le papier. Elle ne teinte aucune
+   carte. Les cases (`--case-*`) sont le motif de l'application : elles ne
+   servent qu'à dessiner des cases. Les couleurs de qualité des coups
+   (`--q-*`) restent réservées à l'analyse et aux états.
    ═══════════════════════════════════════════════════════════════════════════ */
 
 /* ───────────────────────────────────────────────────────────────────────────
-   1. Thème AURORA — le défaut
+   Les valeurs partent toutes du logo : Cavale, le cheval de verre violet sur
+   fond de nuit. La nuit donne le fond du thème sombre et l'encre du clair ; le
+   violet profond du verre porte l'action en clair ; et le jaune des cases, son
+   complémentaire, est ce qui le fait ressortir — c'est lui qui porte l'action
+   sur la nuit, où le violet s'éteignait (3,3:1).
+
+   Tout est à plat : ni dégradé, ni halo, ni verre dépoli. Une surface se
+   détache par sa couleur et son trait, pas par un effet. Les jetons qui
+   portaient ces effets (`--sheen`, `--halo-*`, `--aurora-*`…) restent définis,
+   transparents, parce que des écrans les lisent encore.
    ─────────────────────────────────────────────────────────────────────────── */
 
 :root,
 [data-theme='aurora'] {
-  /* ── Matière ──────────────────────────────────────────────────────────
-     Ce qui sépare une surface d'un rectangle gris : un reflet en haut, un
-     liseré interne, et un fond qui n'est pas parfaitement uni. */
-  --sheen: rgb(255 255 255 / 0.07);
-  --inner-edge: rgb(255 255 255 / 0.09);
-  --halo-1: rgb(124 92 255 / 0.2);
-  --halo-2: rgb(0 229 168 / 0.1);
   color-scheme: dark;
 
-  /* Fonds, du plus profond au plus proche de l'œil.
+  --bg: #14112a;
+  --bg-deep: #0d0b1e;
+  --bg-elev: #1b1737;
+  /* Menus, barre du haut, barre du bas : un cran au-dessus de la page. */
+  --flottant: #1b1737;
 
-     `#0b0b14` était un noir de tableur : sans profondeur, la page se lisait
-     comme un fond d'écran éteint. Un cran plus bas et plus bleu, l'aurore
-     a de quoi se détacher et les cartes de quoi flotter. */
-  --bg: #0e0f1f;
-  --bg-deep: #08091a;
-  --bg-elev: #181a30;
-  /* Ce qui flotte au-dessus de la page : menus, barre du haut, barre du bas.
+  /* Surfaces opaques : le contraste du texte posé dessus est une propriété du
+     thème, pas un accident de superposition. */
+  --surface: #1f1b3d;
+  --surface-hover: #292450;
+  --surface-strong: #322c5e;
+  --border: #37315f;
+  --border-strong: #5c548c;
 
-     `--bg-elev` ne suffisait pas. Six points de luminance séparent #07070c de
-     #0d0d17 : posé sur la page, un menu déroulant se distinguait par son seul
-     liseré à 17 % de blanc, et disparaissait dès qu'on le regardait sur un
-     écran peu contrasté ou en plein jour. Une surface flottante doit se lire
-     comme un objet posé, pas comme une découpe du fond. */
-  --flottant: #24263e;
+  --text: #f5f3ff;
+  --text-muted: #beb8dc;
+  /* Du texte de 12 px : il tient 4,9:1 sur une carte. */
+  --text-faint: #9a93bf;
+  --text-inverse: #14112a;
 
-  /* Surfaces opaques, et non plus un voile de blanc.
+  /* L'action. */
+  --accent: #f0c043;
+  --accent-soft: #f7d67d;
+  --accent-deep: #d9a520;
+  --accent-contrast: #17122e;
+  --accent-text: #f5cd5f;
+  --accent-2: #a892ff;
+  --accent-3: #ff8f73;
 
-     Un voile à 6 % ne définit pas une couleur : il définit une opération sur
-     ce qu'il y a derrière. Le contraste du texte posé dessus dépendait donc
-     du fond traversé — l'aurore, un halo, une autre carte, l'échiquier —, et
-     il changeait d'un écran à l'autre sans que rien dans le code ne bouge.
-     Les valeurs ci-dessous sont ces mêmes voiles, mais aplatis une bonne fois
-     sur `--bg` : la carte a la même couleur partout, et le rapport de
-     contraste devient une propriété du thème plutôt qu'un accident de
-     superposition. */
-  /* Une carte doit se lire comme posée sur la page, pas découpée dedans :
-     du noir sur du noir, c'est ce qu'on voyait. Trois crans au-dessus du
-     fond, et un liseré qui se voit sans qu'on le cherche. */
-  --surface: #1c1e33;
-  --surface-hover: #23253d;
-  --surface-strong: #2c2f4a;
-  --border: rgb(255 255 255 / 0.14);
-  --border-strong: rgb(255 255 255 / 0.26);
+  /* Le fond de nuit du logo : le même dans les deux thèmes. */
+  --nuit: #14112a;
+  /* Le violet du logo, quand il faut le nommer. */
+  --marque: #a892ff;
 
-  /* Ce qu'il faut ajouter à `--surface` pour qu'une carte se voie.
-
-     Le voile à 6 % suffisait sur un écran large, où la carte se détache sur
-     les halos du fond et sur ses propres marges. Sur téléphone, elle prend
-     toute la largeur, le fond n'apparaît plus qu'entre deux cartes, et il ne
-     restait qu'un liseré à 12 % pour dire où l'une finit et où l'autre
-     commence : les blocs de l'accueil se confondaient avec la page. Voir
-     `glass`. */
-  --voile-carte: rgb(255 255 255 / 0.03);
-  --bord-carte: rgb(255 255 255 / 0.2);
-  /* Le liseré n'est plus uni : il s'éclaire en haut à gauche, là d'où vient
-     la lumière du reflet, et s'éteint en bas à droite. C'est ce qui fait
-     lire « verre posé » plutôt que « rectangle bordé ». Voir `glass`. */
-  --bord-lumiere: rgb(255 255 255 / 0.4);
-
-  /* Texte
-
-     `--text-faint` porte presque toujours du 11px : libellés de sections,
-     compteurs « 2 / 5 », détails sous un lien. Du texte petit, donc du texte
-     qui demande 4,5:1 — et l'ancien `#6d6b83` n'en donnait que 3,6 sur une
-     carte. C'était lisible en le cherchant, pas en le lisant. Éclairci juste
-     assez pour passer le seuil (4,7:1) : même teinte, même rôle de troisième
-     niveau, largement en dessous de `--text-muted` à 8:1. */
-  --text: #f2f1f8;
-  --text-muted: #b4b2c8;
-  --text-faint: #8c8aa3;
-  --text-inverse: #0b0b14;
-
-  /* Accents */
-  --accent: #7c5cff;
-  --accent-soft: #9b83ff;
-  --accent-deep: #5b3ce0;
-  --accent-contrast: #ffffff;
-  --accent-2: #00e5a8;
-  --accent-3: #ff7a59;
-  /* L'accent quand il *écrit* — lien, pastille, « tout voir » — et non quand
-     il remplit un bouton. `#7c5cff` tient 4,1:1 sur une carte sombre : un
-     lien de quatorze pixels y devenait une tache violette. Éclairci d'un
-     cran et demi (8:1), même teinte ; le bouton primaire garde le sien. */
-  --accent-text: #b7a8ff;
-
-  /* Le rouge des actions destructrices, et l'encre qu'on pose dessus.
-
-     `--q-blunder` est fait pour marquer un coup, pas pour porter du texte :
-     du blanc dessus ne donnait que 3,8:1 sur ce thème. Un rouge plus profond
-     pour le fond des boutons « Abandonner » — 4,8:1 avec l'encre blanche —
-     sans toucher au barème des coups, qui doit rester reconnaissable. */
+  /* Le rouge des actions destructrices, et l'encre qu'on pose dessus. */
   --danger-strong: #d9301f;
   --on-danger: #ffffff;
-  /* Le jaune de l'imprécision, quand il porte du texte plutôt qu'une
-     pastille : sur ce thème il est déjà lisible (11:1), le thème clair
-     l'assombrit. */
   --q-inaccuracy-text: #f7c631;
 
-  /* Teintes des rubriques (voir l'en-tête). Aucune n'est le violet de
-     l'action. */
-  --rub-jouer: #5b8def;
-  --rub-apprendre: #00e5a8;
-  --rub-entrainer: #ff7a59;
-  --rub-analyser: #22c4d8;
-  --rub-communaute: #ef5da8;
-  --rub-outils: #f2c14e;
+  /* Les rubriques ne se distinguent plus par leur couleur : cinq teintes pour
+     cinq tiroirs, c'était une légende à apprendre. Une seule, celle du logo ;
+     la série du jour garde le jaune. */
+  --rub-jouer: var(--marque);
+  --rub-apprendre: var(--marque);
+  --rub-entrainer: #f0c043;
+  --rub-analyser: var(--marque);
+  --rub-communaute: var(--marque);
+  --rub-outils: var(--marque);
 
-  /* Les étoiles du parcours des débutants : de l'or, sur cases claires et
-     sombres, d'où un cœur et un bord. */
-  --etoile: #ffc93c;
-  --etoile-coeur: #fff0b3;
-  --etoile-bord: #a85f00;
+  /* L'échiquier de la maison : les pages qui dessinent des cases hors d'un
+     vrai plateau (la colonne du jour, le calendrier) prennent les mêmes. */
+  --case-claire: #fbe7a1;
+  --case-foncee: #e9b62e;
+  --case-encre: #17122e;
+  --case-dame: #5a2fd6;
+  --case-dame-encre: #ffffff;
 
-  /* Halo lumineux caractéristique du thème */
-  /* Un liseré net plutôt qu'un halo.
+  --etoile: #7a4cff;
+  --etoile-coeur: #cdbfff;
+  --etoile-bord: #2d0f86;
 
-     Le halo à 32 px étalait la couleur de l'accent bien au-delà du bouton :
-     son bord devenait flou, et le texte blanc posé dessus perdait la limite
-     franche qui le sépare du fond. On garde le liseré — il définit l'arête —
-     et on remplace la lueur par une ombre portée, qui pose l'objet au lieu de
-     le faire briller. */
-  --glow: 0 0 0 1px rgb(124 92 255 / 0.35), 0 8px 20px -8px rgb(124 92 255 / 0.55);
-  --glow-2: 0 0 0 1px rgb(0 229 168 / 0.3), 0 8px 20px -8px rgb(0 229 168 / 0.5);
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
-  --shadow: 0 8px 30px -8px rgb(0 0 0 / 0.7);
-  --shadow-lg: 0 30px 80px -20px rgb(0 0 0 / 0.85);
+  --shadow-sm: none;
+  --shadow: 0 12px 32px -12px rgb(6 4 18 / 0.8);
+  --shadow-lg: 0 24px 64px -20px rgb(6 4 18 / 0.9);
 
-  /* Dégradé d'ambiance de la page */
-  --aurora-1: rgb(124 92 255 / 0.3);
-  --aurora-2: rgb(0 229 168 / 0.15);
-  --aurora-3: rgb(255 122 89 / 0.13);
-
-  /* Échiquier */
-  --sq-light: #e2dbee;
-  --sq-dark: #6e628f;
-  --sq-border: rgb(255 255 255 / 0.08);
-  --board-frame: rgb(255 255 255 / 0.06);
-  --piece-white: #fbfaff;
-  --piece-white-edge: #b9b4cc;
-  --piece-black: #1a1726;
+  --sq-light: #fbe7a1;
+  --sq-dark: #e9b62e;
+  --piece-white: #ffffff;
+  --piece-white-edge: #17122e;
+  --piece-black: #17122e;
   --piece-black-edge: #4a4463;
 
   /* Matériaux 3D */
   --mat-white: #f4f1fa;
   --mat-black: #232032;
-  --mat-board-light: #e0d8ec;
-  --mat-board-dark: #61548a;
-  --mat-metal: #7c5cff;
+  --mat-board-light: #fbe7a1;
+  --mat-board-dark: #e9b62e;
+  --mat-metal: #7a4cff;
   --env-intensity: 0.9;
-
-  --blur: 24px;
-  /* Des angles plus ronds, à tous les étages : c'est le trait le plus visible
-     qui sépare une interface d'aujourd'hui d'une interface de bureau. */
-  --radius: 18px;
-  --radius-sm: 12px;
-  --radius-lg: 28px;
-  --radius-xl: 36px;
-
-  --font-display: var(--font-titre), 'Bricolage Grotesque', system-ui, sans-serif;
-  --font-body: var(--font-texte), 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 /* ───────────────────────────────────────────────────────────────────────────
-   2. Thème CLAIR — minimal, lisible en plein soleil
+   Thème CLAIR — papier blanc, encre de nuit
    ─────────────────────────────────────────────────────────────────────────── */
 
 [data-theme='clair'] {
-  /* ── Matière ──────────────────────────────────────────────────────────
-     Ce qui sépare une surface d'un rectangle gris : un reflet en haut, un
-     liseré interne, et un fond qui n'est pas parfaitement uni. */
-  --sheen: rgb(255 255 255 / 0.9);
-  /* Aucun liseré clair sur un thème clair : il serait invisible sur une
-     surface déjà blanche. Ici c'est l'ombre portée qui détache la carte. */
-  --inner-edge: rgb(255 255 255 / 0);
-  --halo-1: rgb(91 60 224 / 0.11);
-  --halo-2: rgb(0 146 110 / 0.07);
   color-scheme: light;
 
-  /* Un blanc teinté de lavande, et non un gris de bureau : la page claire
-     doit avoir une couleur à elle, sinon les cartes blanches n'ont rien sur
-     quoi se poser. */
-  --bg: #f3f2f8;
-  --bg-deep: #e9e8f1;
+  --bg: #ffffff;
+  --bg-deep: #f4f2fb;
   --bg-elev: #ffffff;
-  /* Sur fond clair, une surface flottante ne peut pas monter plus haut que le
-     blanc : c'est l'ombre portée et le liseré qui la détachent, et ils sont
-     posés par l'utilitaire `popover`. */
   --flottant: #ffffff;
-  /* Même raison qu'en thème sombre : un blanc à 85 % laisse remonter le gris
-     de la page, et une carte posée sur une autre carte n'a pas la même
-     couleur qu'une carte posée sur le fond. */
   --surface: #ffffff;
-  --surface-hover: #ffffff;
-  --surface-strong: #f1f1f5;
-  --border: rgb(16 16 24 / 0.13);
-  --border-strong: rgb(16 16 24 / 0.24);
+  --surface-hover: #f4f2fb;
+  --surface-strong: #ece9f7;
+  --border: #dad5ea;
+  --border-strong: #a9a1c6;
 
-  /* Sur fond clair, une carte est déjà blanche sur gris : rien à ajouter au
-     voile, et un contour à peine plus marqué suffit à la poser. */
-  --voile-carte: transparent;
-  --bord-carte: rgb(16 16 24 / 0.14);
-  /* Sur blanc, le liseré ne s'éclaire pas : il s'efface en haut, et c'est
-     l'ombre qui pose la carte. */
-  --bord-lumiere: rgb(16 16 24 / 0.06);
-
-  --text: #14141c;
-  --text-muted: #55556a;
-  /* Le thème clair souffrait du même défaut, en plus marqué : 3,4:1. Assombri
-     plutôt qu'éclairci, mêmes 4,7:1 à l'arrivée. */
-  --text-faint: #66667a;
+  --text: #17122e;
+  --text-muted: #524b70;
+  --text-faint: #69628a;
   --text-inverse: #ffffff;
 
-  --accent: #5b3ce0;
-  --accent-soft: #7c5cff;
-  --accent-deep: #4429b8;
+  --accent: #3b12a3;
+  --accent-soft: #5a2fd6;
+  --accent-deep: #2b0a7d;
   --accent-contrast: #ffffff;
-  --accent-2: #00926e;
-  --accent-3: #d4562f;
-  /* Sur fond clair, l'accent est déjà une encre : il écrit tel quel. */
-  --accent-text: var(--accent);
+  --accent-text: #3b12a3;
+  --accent-2: #5a2fd6;
+  --accent-3: #b8431f;
 
-  /* Même rouge que le barème : il tient déjà 5,2:1 sous l'encre blanche. */
+  --marque: #4a1fc0;
+
   --danger-strong: #cf2b18;
   --on-danger: #ffffff;
-  /* `--q-inaccuracy` ne fait que 3,4:1 sur la page claire : trop pâle pour
-     du texte de 12 px. Assombri à 5,8:1, même teinte. */
   --q-inaccuracy-text: #7a5e05;
 
-  /* Mêmes teintes de rubrique, assombries pour tenir sur fond clair. */
-  --rub-jouer: #2f6ad9;
-  --rub-apprendre: #00926e;
-  --rub-entrainer: #d4562f;
-  --rub-analyser: #0e8fa3;
-  --rub-communaute: #c73d86;
-  --rub-outils: #a8790a;
+  --rub-entrainer: #8a5c00;
 
-  --glow: 0 0 0 1px rgb(91 60 224 / 0.16);
-  --glow-2: 0 0 0 1px rgb(0 146 110 / 0.2);
-  --shadow-sm: 0 1px 2px rgb(16 16 24 / 0.06);
-  --shadow: 0 6px 24px -8px rgb(16 16 24 / 0.16);
-  --shadow-lg: 0 24px 60px -20px rgb(16 16 24 / 0.22);
-
-  --aurora-1: rgb(91 60 224 / 0.14);
-  --aurora-2: rgb(0 146 110 / 0.1);
-  --aurora-3: rgb(212 86 47 / 0.08);
-
-  --sq-light: #eeeef4;
-  --sq-dark: #8e93b8;
-  --sq-border: rgb(16 16 24 / 0.07);
-  --board-frame: rgb(16 16 24 / 0.07);
-  --piece-white: #ffffff;
-  --piece-white-edge: #9a9ab0;
-  --piece-black: #24243a;
-  --piece-black-edge: #6a6a88;
+  --shadow: 0 12px 32px -14px rgb(23 18 46 / 0.28);
+  --shadow-lg: 0 24px 64px -24px rgb(23 18 46 / 0.36);
 
   --mat-white: #fbfbfe;
   --mat-black: #2a2a40;
-  --mat-board-light: #eeeef4;
-  --mat-board-dark: #8e93b8;
-  --mat-metal: #5b3ce0;
   --env-intensity: 1.1;
+}
 
-  --blur: 16px;
-  --radius: 18px;
-  --radius-sm: 12px;
-  --radius-lg: 28px;
-  --radius-xl: 36px;
+/* Commun aux deux thèmes : les formes, les polices, et les effets éteints. */
+:root {
+  --sheen: transparent;
+  --inner-edge: transparent;
+  --halo-1: transparent;
+  --halo-2: transparent;
+  --aurora-1: transparent;
+  --aurora-2: transparent;
+  --aurora-3: transparent;
+  --voile-carte: transparent;
+  --bord-carte: var(--border);
+  --bord-lumiere: var(--border);
+  --sq-border: transparent;
+  --board-frame: transparent;
+  --glow: none;
+  --glow-2: none;
+  --blur: 0px;
 
-  --font-display: var(--font-titre), 'Bricolage Grotesque', system-ui, sans-serif;
-  --font-body: var(--font-texte), 'Geist', system-ui, sans-serif;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+
+  --font-display: var(--font-texte), var(--font-arabe), var(--font-hebreu), system-ui, sans-serif;
+  --font-body: var(--font-display);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -468,38 +348,12 @@ html {
   -webkit-tap-highlight-color: transparent;
 }
 
-/*
- * Lueur ambiante, fixe et très basse en intensité.
- *
- * Seule la bannière d'accueil avait ses halos ; partout ailleurs on posait des
- * cartes sur un noir parfaitement plat, ce qui donne à l'ensemble son air de
- * tableur. Deux taches de couleur immobiles suffisent à faire respirer le
- * fond — `fixed` pour qu'elles ne défilent pas avec le contenu, et `-z-10`
- * pour qu'elles restent sous tout le reste.
- */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -10;
-  pointer-events: none;
-  background:
-    radial-gradient(58% 42% at 78% -6%, var(--halo-1), transparent 68%),
-    radial-gradient(46% 38% at 8% 104%, var(--halo-2), transparent 70%);
-}
-
 body {
   background-color: var(--bg);
-  /* Le fond n'est pas un aplat : plus clair en haut, là où la lumière de
-     l'aurore arrive, et qui s'enfonce vers le bas. Un noir uni sous des
-     cartes grises, c'est l'écran éteint qu'on reprochait au thème sombre. */
-  background-image: linear-gradient(180deg, var(--bg-elev) 0%, var(--bg) 38rem);
-  background-repeat: no-repeat;
   color: var(--text);
   font-family: var(--font-body);
   font-size: 15px;
   line-height: 1.55;
-  font-feature-settings: 'cv02', 'cv03', 'cv04', 'ss01';
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   min-height: 100dvh;
@@ -511,12 +365,8 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  /* Bricolage se resserre à grande taille grâce à son axe optique ; on
-     resserre encore d'un cran l'interlettrage, et la chasse d'un souffle, pour
-     que les titres se lisent comme un mot et non comme une suite de lettres. */
-  letter-spacing: -0.03em;
+  letter-spacing: -0.025em;
   font-weight: 700;
-  font-variation-settings: 'wdth' 96;
   text-wrap: balance;
 }
 
@@ -552,101 +402,16 @@ h4 {
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   FOND D'AMBIANCE
-   Trois taches de couleur floutées, animées très lentement. Coût nul : ce sont
-   des dégradés radiaux, pas des éléments animés.
-   ═══════════════════════════════════════════════════════════════════════════ */
-
-.ambient-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(90ch 70ch at 12% -12%, var(--aurora-1), transparent 65%),
-    radial-gradient(80ch 60ch at 92% 2%, var(--aurora-2), transparent 62%),
-    radial-gradient(70ch 60ch at 50% 108%, var(--aurora-3), transparent 60%),
-    linear-gradient(180deg, var(--bg-elev) 0%, var(--bg) 38rem);
-}
-
-/* Grain de film : casse les dégradés en bandes et donne de la matière. */
-.ambient-backdrop::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  opacity: 0.035;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-[data-effects='low'] .ambient-backdrop::after {
-  display: none;
-}
-
-/* ═══════════════════════════════════════════════════════════════════════════
    COMPOSANTS RÉCURRENTS
    ═══════════════════════════════════════════════════════════════════════════ */
 
 @utility glass {
-  /*
-   * Une surface éclairée par le haut, et non un aplat translucide.
-   *
-   * C'est le détail qui sépare une carte d'un rectangle gris : un dégradé très
-   * court en haut simule une source lumineuse au-dessus, et le liseré interne
-   * dessine l'arête que cette lumière accrocherait. Deux valeurs quasi
-   * invisibles prises isolément, mais l'œil lit « objet posé » au lieu de
-   * « zone remplie » — et c'est de là que vient l'impression d'austérité quand
-   * elles manquent.
-   *
-   * Les teintes viennent des jetons de thème : le thème clair pose du blanc
-   * franc là où les thèmes sombres posent un voile à 6 %.
-   *
-   * Ce voile-là ne suffisait pas. Il tient sur un écran large, où la carte se
-   * détache sur les halos du fond et sur ses propres marges ; sur téléphone,
-   * elle occupe toute la largeur, le fond ne se voit plus qu'entre deux cartes,
-   * et un voile à 6 % de blanc sur `#0b0b14` donne un rapport de 1,09:1 — un
-   * écart que l'œil ne trouve pas. Les blocs de l'accueil se confondaient avec
-   * la page. `--voile-carte` s'ajoute donc au fond et `--bord-carte` remplace
-   * le liseré : deux jetons par thème, transparents là où le problème ne se
-   * pose pas (« clair », « contraste »).
-   *
-   * Le voile est enveloppé dans un dégradé d'une couleur vers elle-même, comme
-   * dans `glass-lisible` et pour la même raison : dans le raccourci
-   * `background`, seule la dernière couche peut être une couleur.
-   */
-  /*
-   * Le liseré est un dégradé, et il faut ruser pour qu'un bord le soit.
-   *
-   * Un `border` ne prend qu'une couleur. On le rend donc transparent, et l'on
-   * peint une couche de plus, en dernier, découpée sur `border-box` : elle
-   * n'apparaît que dans l'anneau d'un pixel que les couches précédentes —
-   * découpées sur `padding-box` — laissent libre. Le liseré s'éclaire en haut
-   * à gauche (`--bord-lumiere`), là où arrive la lumière du reflet, et
-   * retombe sur `--bord-carte` ailleurs. Le survol des cartes cliquables
-   * ne change plus `border-color`, qui ne ferait rien : il repose les deux
-   * variables, et la couche se repeint.
-   */
+  /* Le nom date du verre dépoli. C'est aujourd'hui la carte, à plat : une
+     couleur et un trait. Il reste parce que deux cents écrans l'emploient. */
   --bord-actuel: var(--bord-carte);
-  --lumiere-actuelle: var(--bord-lumiere);
-  border: 1px solid transparent;
-  background:
-    linear-gradient(180deg, var(--sheen), transparent 46%) padding-box,
-    linear-gradient(0deg, var(--voile-carte), var(--voile-carte)) padding-box,
-    linear-gradient(0deg, var(--surface), var(--surface)) padding-box,
-    linear-gradient(
-        150deg,
-        var(--lumiere-actuelle),
-        var(--bord-actuel) 34%,
-        var(--bord-actuel) 72%,
-        var(--lumiere-actuelle)
-      )
-      border-box;
-  backdrop-filter: blur(var(--blur)) saturate(150%);
-  -webkit-backdrop-filter: blur(var(--blur)) saturate(150%);
+  border: 1px solid var(--bord-actuel);
+  background: var(--surface);
   border-radius: var(--radius);
-  box-shadow:
-    inset 0 1px 0 0 var(--inner-edge),
-    var(--shadow-sm);
   transition:
     transform 220ms cubic-bezier(0.2, 0.7, 0.3, 1),
     box-shadow 220ms ease;
@@ -661,13 +426,8 @@ h4 {
  */
 a.glass:hover,
 button.glass:hover {
-  --bord-actuel: color-mix(in oklab, var(--accent) 40%, var(--bord-carte));
-  --lumiere-actuelle: color-mix(in oklab, var(--accent-soft) 70%, var(--bord-lumiere));
-  transform: translateY(-2px);
-  box-shadow:
-    inset 0 1px 0 0 var(--inner-edge),
-    var(--shadow),
-    0 0 40px -12px color-mix(in oklab, var(--accent) 60%, transparent);
+  --bord-actuel: var(--text);
+  background: var(--surface-hover);
 }
 
 /*
@@ -699,19 +459,12 @@ button.glass:hover {
  * image, donc une couche légale.
  */
 @utility glass-lisible {
-  background:
-    linear-gradient(180deg, var(--sheen), transparent 46%),
-    linear-gradient(0deg, var(--surface), var(--surface)),
-    color-mix(in oklab, var(--bg) 88%, transparent);
-  /* Le raccourci `background` efface la couche du liseré dégradé de `glass` :
-     on repose un bord uni, sinon la carte n'en a plus du tout. */
+  background: var(--surface);
   border-color: var(--bord-carte);
 }
 
 @utility glass-strong {
   background: var(--surface-strong);
-  backdrop-filter: blur(var(--blur)) saturate(160%);
-  -webkit-backdrop-filter: blur(var(--blur)) saturate(160%);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
 }
@@ -788,32 +541,10 @@ button.glass:hover {
 .glass.teinte-reussi {
   --teinte-texte: color-mix(in oklab, var(--teinte) 62%, var(--text));
   --text-faint: var(--text-muted);
-  background:
-    linear-gradient(180deg, var(--sheen), transparent 46%),
-    linear-gradient(
-      150deg,
-      color-mix(in oklab, var(--teinte) 22%, transparent),
-      color-mix(in oklab, var(--teinte) 7%, transparent) 72%
-    ),
-    var(--surface);
+  background: color-mix(in oklab, var(--teinte) 10%, var(--surface));
   border-color: color-mix(in oklab, var(--teinte) 48%, var(--border));
-  box-shadow:
-    inset 0 1px 0 0 var(--inner-edge),
-    var(--shadow-sm),
-    0 0 32px -14px color-mix(in oklab, var(--teinte) 60%, transparent);
 }
 /* Effets réduits : la base redevient opaque, la teinte reste. */
-[data-effects='low'] .glass.teinte-defi,
-[data-effects='low'] .glass.teinte-jour,
-[data-effects='low'] .glass.teinte-reussi {
-  background:
-    linear-gradient(
-      150deg,
-      color-mix(in oklab, var(--teinte) 22%, transparent),
-      color-mix(in oklab, var(--teinte) 7%, transparent) 72%
-    ),
-    var(--bg-elev);
-}
 
 /*
  * Le bandeau de titre d'une carte.
@@ -1003,9 +734,7 @@ button.glass:hover {
     overflow: hidden;
     border: 1px solid var(--bord-carte);
     border-radius: var(--radius);
-    background:
-      linear-gradient(180deg, var(--sheen), transparent 5rem),
-      linear-gradient(0deg, var(--voile-carte), var(--voile-carte)), var(--surface);
+    background: var(--surface);
     box-shadow: var(--shadow-sm);
   }
   .grille-cartes > .carte-porte {
@@ -1018,9 +747,6 @@ button.glass:hover {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
     transform: none;
-  }
-  .grille-cartes > .carte-porte::before {
-    display: none;
   }
   /* Le filet part du texte, pas du bord : la colonne d'icônes reste entière. */
   .grille-cartes > .carte-porte:not(:last-child)::after {
@@ -1053,15 +779,9 @@ button.glass:hover {
     align-items: flex-start;
     gap: 0.75rem;
     padding: 0.875rem;
-    border: 1px solid color-mix(in oklab, var(--teinte-porte) 26%, var(--border));
+    border: 1px solid var(--border);
     border-radius: var(--radius);
-    background:
-      linear-gradient(
-        150deg,
-        color-mix(in oklab, var(--teinte-porte) 24%, transparent),
-        color-mix(in oklab, var(--teinte-porte) 4%, transparent) 70%
-      ),
-      var(--surface);
+    background: var(--surface);
     box-shadow: var(--shadow-sm);
   }
   .grille-cartes.grille-tuiles > .carte-porte::after {
@@ -1090,11 +810,6 @@ button.glass:hover {
   .glass {
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
-  }
-  /* Le grain se mélange à tout l'écran en `overlay`, et ne se distingue pas
-     sur une dalle de téléphone. */
-  .ambient-backdrop::after {
-    display: none;
   }
   /* L'entrée d'une page, en un seul geste court. La séquence de bureau dure
      presque une seconde : d'un onglet à l'autre, on attendait l'animation. */
@@ -1183,10 +898,7 @@ button.glass:hover {
 }
 
 @utility text-gradient {
-  background: linear-gradient(110deg, var(--text) 10%, var(--accent-soft) 48%, var(--accent-2) 90%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--accent-text);
 }
 
 /*
@@ -1269,46 +981,16 @@ button.glass:hover {
 }
 
 /*
- * La porte d'une rubrique — la carte de destination — s'allume au survol
- * dans sa propre teinte, par un halo dans son coin haut-droit. La teinte
- * arrive par `--teinte-porte`, posée par le composant ; sans elle, c'est
- * l'accent. Le halo vit dans un pseudo-élément : la carte est déjà
- * `position: relative` et `overflow: hidden`, il ne déborde donc jamais.
- */
-.carte-porte::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(
-    60% 70% at 100% 0%,
-    color-mix(in oklab, var(--teinte-porte, var(--accent)) 22%, transparent),
-    transparent 70%
-  );
-  /* Un lavis au repos, franc au survol : huit cartes grises identiques
-     faisaient un mur ; un souffle de leur teinte dans le coin les distingue
-     sans peindre la carte. */
-  opacity: 0.45;
-  transition: opacity 260ms ease;
-}
-.carte-porte:hover::before {
-  opacity: 1;
-}
-
-/*
  * Le grand titre d'une page : très grand, très serré, et pesant.
  *
- * Bricolage porte un axe optique : à cette taille la police se dessine avec
- * des contreformes plus serrées et des traits plus contrastés, sans qu'on
- * ait rien à demander. On ajoute la graisse et l'interlettrage négatif qui
- * font le titre d'affiche, et non le titre de document.
+ * La graisse et l'interlettrage négatif font le titre d'affiche, et non le
+ * titre de document.
  */
 @utility titre-affiche {
   font-family: var(--font-display);
-  font-weight: 750;
-  letter-spacing: -0.04em;
+  font-weight: 700;
+  letter-spacing: -0.035em;
   line-height: 0.98;
-  font-variation-settings: 'wdth' 92;
   text-wrap: balance;
 }
 
@@ -1319,72 +1001,55 @@ button.glass:hover {
   letter-spacing: -0.045em;
   line-height: 1;
   font-variant-numeric: tabular-nums;
-  font-variation-settings: 'wdth' 82;
   white-space: nowrap;
 }
 
 /*
- * Le bouton primaire brille — c'est le seul qui y a droit.
+ * Le bouton principal : un aplat, et rien d'autre.
  *
- * Un reflet en haut, une arête interne, et l'ombre colorée qui le pose ; au
- * survol il se soulève d'un pixel et l'ombre s'étend. Écrit ici plutôt que
- * dans une liste de classes utilitaires : quatre ombres imbriquées ne se
- * lisent pas dans un attribut `class`.
+ * Il brillait — reflet, arête, ombre colorée. Un seul aplat franc par écran se
+ * voit davantage que cinq qui luisent.
  */
 @utility bouton-lumineux {
-  background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.18), transparent 50%),
-    linear-gradient(140deg, var(--accent-soft), var(--accent) 55%, var(--accent-deep));
+  background: var(--accent);
   color: var(--accent-contrast);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.28),
-    inset 0 -1px 0 rgb(0 0 0 / 0.18),
-    0 1px 2px rgb(0 0 0 / 0.3),
-    0 10px 24px -10px color-mix(in oklab, var(--accent) 80%, transparent);
   transition:
-    transform 160ms cubic-bezier(0.2, 0.7, 0.3, 1),
-    box-shadow 200ms ease,
-    filter 160ms ease;
+    background-color 140ms ease,
+    transform 140ms ease;
 }
 .bouton-lumineux:hover {
-  transform: translateY(-1px);
-  filter: brightness(1.06);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.3),
-    inset 0 -1px 0 rgb(0 0 0 / 0.18),
-    0 2px 4px rgb(0 0 0 / 0.3),
-    0 16px 34px -10px color-mix(in oklab, var(--accent) 90%, transparent);
+  background: var(--accent-deep);
 }
 .bouton-lumineux:active {
-  transform: translateY(0) scale(0.985);
-  filter: brightness(0.96);
-}
-[data-effects='low'] .bouton-lumineux {
-  background: var(--accent);
-  box-shadow: none;
+  transform: translateY(1px);
 }
 
-/*
- * La grille de fond : un damier à peine visible, qui dit « échecs » sans le
- * dessiner. Posé sur les bannières seulement — partout, il ferait du bruit.
- */
+/* La grille de fond, retirée : elle faisait du bruit sous les bannières. */
 @utility fond-damier {
-  --case: color-mix(in oklab, var(--text) 4.5%, transparent);
-  background-image: conic-gradient(
-    from 90deg at 50% 50%,
-    var(--case) 25%,
-    transparent 0 50%,
-    var(--case) 0 75%,
-    transparent 0
-  );
-  background-size: 128px 128px;
-  mask-image: radial-gradient(75% 80% at 72% 40%, black 10%, transparent 100%);
-  -webkit-mask-image: radial-gradient(75% 80% at 72% 40%, black 10%, transparent 100%);
+  background-image: none;
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
    ANIMATIONS
    ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Le pion monte d'une case, ou devient dame. */
+@keyframes colonne-monter {
+  from {
+    transform: translateY(100%);
+  }
+  60% {
+    transform: translateY(-9%);
+  }
+}
+.animate-colonne-monter {
+  animation: colonne-monter 620ms cubic-bezier(0.3, 0.9, 0.4, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-colonne-monter {
+    animation: none;
+  }
+}
 
 @keyframes float {
   0%,
@@ -1733,7 +1398,7 @@ button.glass:hover {
      1,03:1 contre la page — sans lui, les effets réduits rendraient les cartes
      encore plus invisibles que le verre qu'ils remplacent. Et un bord uni,
      puisque la couche du liseré dégradé disparaît avec le raccourci. */
-  background: linear-gradient(0deg, var(--voile-carte), var(--voile-carte)), var(--bg-elev);
+  background: var(--bg-elev);
   border-color: var(--bord-carte);
 }
 [data-effects='low'] a.glass:hover,

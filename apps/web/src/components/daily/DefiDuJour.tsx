@@ -177,12 +177,12 @@ export function DefiDuJour({ className }: { className?: string }) {
           reste cliquable. */}
       <div
         className={clsx(
-          'mt-4 rounded-[var(--radius-sm)] bg-[color-mix(in_oklab,var(--q-inaccuracy)_10%,transparent)] px-3 py-2.5',
+          'mt-4 rounded-[var(--radius-sm)] bg-surface-strong px-3 py-2.5',
           replie && 'hidden',
         )}
       >
         <div className="mb-2 flex items-center justify-between">
-          <span className="flex items-center gap-1.5 text-xs font-semibold text-[color-mix(in_oklab,var(--q-inaccuracy)_62%,var(--text))]">
+          <span className="flex items-center gap-1.5 text-xs font-semibold text-ink">
             <Sun size={12} strokeWidth={2.5} aria-hidden />
             {/* « Les autres quêtes » : le défi en est une — la barre de points
                 juste dessous le compte — et il est l'encadré au-dessus. Le mot
@@ -204,7 +204,7 @@ export function DefiDuJour({ className }: { className?: string }) {
           aria-label={t('daily.pointsAria')}
         >
           <div
-            className="h-full rounded-full bg-[var(--q-inaccuracy)] transition-[width] duration-500"
+            className="h-full rounded-full bg-accent transition-[width] duration-500"
             style={{ width: `${(xp / XP_TOTAL) * 100}%` }}
           />
         </div>

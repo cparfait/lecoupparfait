@@ -1,134 +1,162 @@
 'use client'
 
 /**
- * « Plus » : ce que la barre du bas ne porte pas, en grand.
+ * « Tout le reste » : l'application entière, sur une page.
  *
- * La barre mobile a cinq onglets, et l'application cinq rubriques plus un
- * compte et des réglages. Ce qui ne tient pas dans la barre vit ici, sur une
- * page pleine et non dans un panneau : on voit d'un coup d'œil ce qui existe,
- * à taille de doigt, sans avoir à déplier quoi que ce soit.
- *
- * La page lit `SECTIONS` et `PAGES_APPLICATION`, comme l'en-tête et le menu du
- * compte : un seul endroit de vérité, et rien ici qui ne soit ailleurs.
- *
- * Sur grand écran, l'onglet « Plus » de l'en-tête est un menu qui reprend les
- * mêmes rubriques et mène ici en première ligne : c'est simplement un sommaire.
+ * Les trois onglets répondent à ce qu'on vient faire neuf fois sur dix. La
+ * dixième, on cherche quelque chose de précis — la pendule, l'éditeur, une
+ * finale — et il faut une seule réponse à « où est-ce ? ». La voici : toutes
+ * les destinations de `lib/navigation.ts`, en lignes, avec un champ pour
+ * filtrer. Ajouter une entrée là-bas l'ajoute ici.
  */
 
+import { useDeferredValue, useMemo, useState } from 'react'
 import Link from 'next/link'
-import { LogIn, LogOut, ShieldCheck, User, UserPlus } from 'lucide-react'
-import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
-import { TitreDePage, TitreDeSection } from '@/components/ui/index.tsx'
-import { useT } from '@/lib/i18n/index.tsx'
+import { Lock, LogIn, Search, ShieldCheck, User } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+import clsx from 'clsx'
+import { PorteDuCompte } from '@/components/compte/PorteDuCompte.tsx'
+import { Input } from '@/components/ui/index.tsx'
 import { useEstAdmin, useIdentite } from '@/lib/auth/useIdentite.ts'
-import { PAGES_APPLICATION, SECTIONS, SECTIONS_DANS_PLUS } from '@/lib/navigation.ts'
+import { avantagePour, type AvantageCompte } from '@/lib/compte/avantages.ts'
+import { useT } from '@/lib/i18n/index.tsx'
+import { PAGES_APPLICATION, SECTIONS } from '@/lib/navigation.ts'
 
-export default function PlusPage() {
+interface Ligne {
+  href: string
+  icone: LucideIcon
+  titre: string
+  phrase?: string
+  bureau?: boolean
+}
+
+/** « Éléphant » se trouve en tapant « elephant ». */
+function aplatir(texte: string): string {
+  return texte
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase()
+}
+
+export default function ToutLeRestePage() {
   const t = useT()
   const me = useIdentite()
   const estAdmin = useEstAdmin()
+  const [saisie, setSaisie] = useState('')
+  const recherche = useDeferredValue(aplatir(saisie.trim()))
+  const [porte, setPorte] = useState<{ avantage: AvantageCompte; href: string } | null>(null)
 
-  const rubriques = SECTIONS_DANS_PLUS.map((id) => SECTIONS.find((s) => s.id === id)).filter(
-    (s): s is NonNullable<typeof s> => s != null,
-  )
+  const rubriques = useMemo(() => {
+    const compte: Ligne[] = [
+      me
+        ? { href: `/profil/${me.username}`, icone: User, titre: t('nav.myProfile') }
+        : { href: '/connexion', icone: LogIn, titre: t('nav.signIn') },
+      ...(estAdmin ? [{ href: '/admin', icone: ShieldCheck, titre: t('nav.admin') }] : []),
+      ...PAGES_APPLICATION.map((page) => ({
+        href: page.href,
+        icone: page.icon,
+        titre: t(page.labelKey),
+        bureau: page.bureau,
+      })),
+    ]
+    return [
+      ...SECTIONS.map((section) => ({
+        id: section.id,
+        titre: t(section.labelKey),
+        lignes: section.entrees.map((entree): Ligne => ({
+          href: entree.href,
+          icone: entree.icon,
+          titre: t(entree.labelKey),
+          phrase: entree.hintKey ? t(entree.hintKey, entree.hintVars) : undefined,
+        })),
+      })),
+      { id: 'compte', titre: t('nav.account'), lignes: compte },
+    ]
+      .map((rubrique) => ({
+        ...rubrique,
+        lignes: rubrique.lignes.filter((ligne) =>
+          aplatir(`${ligne.titre} ${ligne.phrase ?? ''} ${rubrique.titre}`).includes(recherche),
+        ),
+      }))
+      .filter((rubrique) => rubrique.lignes.length > 0)
+  }, [me, estAdmin, t, recherche])
 
   return (
-    <div className="page">
-      <TitreDePage intro={t('nav.moreHint')}>{t('nav.more')}</TitreDePage>
+    <div className="page max-w-[1080px]">
+      <h1 className="titre-affiche text-[2.3rem] lg:text-[3.4rem]">{t('nav.everything')}</h1>
 
-      {rubriques.map((section) => (
-        <section key={section.id} className="mt-8">
-          <TitreDeSection
-            icon={section.icon}
-            teinte={section.teinte}
-            action={
-              section.sommaire && (
-                <Link href={section.sommaire} className="lien">
-                  {t('last.seeThePage')}
-                </Link>
+      <div className="relative mt-5 max-w-[460px]">
+        <Search
+          size={19}
+          className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-muted"
+          aria-hidden
+        />
+        <Input
+          type="search"
+          value={saisie}
+          onChange={(event) => setSaisie(event.target.value)}
+          aria-label={t('moi.chercher')}
+          placeholder={t('moi.chercher')}
+          className="h-13 w-full ps-12 text-[16px]"
+        />
+      </div>
+
+      {rubriques.map((rubrique) => (
+        <section key={rubrique.id} className="mt-9" aria-labelledby={`reste-${rubrique.id}`}>
+          <h2 id={`reste-${rubrique.id}`} className="mb-2 text-[20px] font-bold">
+            {rubrique.titre}
+          </h2>
+          <ul className="grid grid-cols-1 border-t border-line md:grid-cols-2 md:gap-x-12">
+            {rubrique.lignes.map(({ href, icone: Icone, titre, phrase, bureau }) => {
+              // Le cadenas dit la vérité : il ne paraît que si la destination
+              // demande un compte et que personne n'est connecté.
+              const reservee = me === null ? avantagePour(href) : null
+              return (
+                <li
+                  key={href}
+                  className={clsx('border-b border-line', bureau && 'pointer-coarse:hidden')}
+                >
+                  <Link
+                    href={href}
+                    onClick={(event) => {
+                      if (!reservee) return
+                      event.preventDefault()
+                      setPorte({ avantage: reservee, href })
+                    }}
+                    className="flex min-h-16 items-center gap-3.5 py-2.5 transition-colors hover:bg-surface-hover"
+                  >
+                    <Icone size={20} className="shrink-0 text-muted" aria-hidden />
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[16px] font-semibold">{titre}</span>
+                      {phrase && (
+                        <span className="block truncate text-[14px] text-muted first-letter:uppercase">
+                          {phrase}
+                        </span>
+                      )}
+                    </span>
+                    {reservee && (
+                      <Lock
+                        size={15}
+                        className="me-1 shrink-0 text-faint"
+                        aria-label={t('bits.needsAccount')}
+                      />
+                    )}
+                  </Link>
+                </li>
               )
-            }
-          >
-            {t(section.labelKey)}
-          </TitreDeSection>
-          <div className="grille-cartes">
-            {section.entrees.map((entree) => (
-              <CarteDestination
-                key={entree.href}
-                href={entree.href}
-                icon={entree.icon}
-                teinte={section.teinte}
-                titre={t(entree.labelKey)}
-                phrase={entree.hintKey ? t(entree.hintKey, entree.hintVars) : undefined}
-                compacte
-              />
-            ))}
-          </div>
+            })}
+          </ul>
         </section>
       ))}
+      {rubriques.length === 0 && <p className="mt-9 text-[16px] text-muted">{t('moi.rien')}</p>}
 
-      <section className="mt-8">
-        <TitreDeSection icon={User}>{t('nav.account')}</TitreDeSection>
-        <div className="grille-cartes">
-          {me ? (
-            <>
-              <CarteDestination
-                href={`/profil/${me.username}`}
-                icon={User}
-                titre={t('nav.myProfile')}
-                phrase={me.username}
-                compacte
-              />
-              <CarteDestination
-                href="/deconnexion"
-                icon={LogOut}
-                titre={t('nav.signOut')}
-                compacte
-                onClick={async (event) => {
-                  event.preventDefault()
-                  await fetch('/api/auth', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ action: 'signout' }),
-                  })
-                  // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- Rechargement complet et non `router.push` : la déconnexion doit vider tout l'état client — identité partagée, préférences, caches — qu'une navigation cliente conserverait.
-                  window.location.assign('/')
-                }}
-              />
-            </>
-          ) : (
-            <>
-              <CarteDestination
-                href="/connexion"
-                icon={LogIn}
-                titre={t('nav.signIn')}
-                phrase={t('bits.aNameAndPassword')}
-                compacte
-              />
-              <CarteDestination
-                href="/connexion?inscription=1"
-                icon={UserPlus}
-                titre={t('nav.signUp')}
-                phrase={t('bits.freeNoEmail')}
-                compacte
-              />
-            </>
-          )}
-          {estAdmin && (
-            <CarteDestination href="/admin" icon={ShieldCheck} titre={t('nav.admin')} compacte />
-          )}
-          {PAGES_APPLICATION.map((page) => (
-            <CarteDestination
-              key={page.href}
-              href={page.href}
-              icon={page.icon}
-              titre={t(page.labelKey)}
-              compacte
-              className={page.bureau ? 'pointer-coarse:hidden' : undefined}
-            />
-          ))}
-        </div>
-      </section>
+      {porte && (
+        <PorteDuCompte
+          avantage={porte.avantage}
+          href={porte.href}
+          onFermer={() => setPorte(null)}
+        />
+      )}
     </div>
   )
 }

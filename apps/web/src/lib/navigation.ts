@@ -14,8 +14,11 @@
  * niveau figurait d'ailleurs dans les deux. Ils ne font plus qu'une rubrique,
  * « Progresser », et la barre du téléphone y gagne un onglet d'air.
  *
- * Ce fichier ne contient que des données. L'en-tête, le menu mobile et la barre
- * inférieure les lisent tous les trois : auparavant chacun tenait sa propre
+ * Ces rubriques ne sont plus des onglets : elles rangent « Tout le reste »
+ * (`/plus`). La barre, elle, n'a que trois entrées — voir `ONGLETS`.
+ *
+ * Ce fichier ne contient que des données. L'en-tête et la barre inférieure les
+ * lisent toutes les deux : auparavant chacun tenait sa propre
  * liste, et elles divergeaient — sept pages n'étaient plus atteignables depuis
  * nulle part.
  */
@@ -34,9 +37,7 @@ import {
   Grid3x3,
   Handshake,
   Headphones,
-  Home,
   Info,
-  LayoutGrid,
   ListChecks,
   Mail,
   Monitor,
@@ -54,6 +55,7 @@ import {
   Timer,
   TrendingUp,
   Trophy,
+  User,
   Users,
   Zap,
 } from 'lucide-react'
@@ -418,11 +420,6 @@ export const SECTIONS: SectionNav[] = [
     teinte: 'var(--rub-communaute)',
     labelKey: 'nav.community',
     icon: Users,
-    // La seule rubrique qui n'avait pas de page à elle. Ses quatre écrans ne se
-    // rejoignaient donc nulle part, et sur téléphone ils n'existaient que dans
-    // le panneau « Menu » — un bouton qui ne dit pas ce qu'il contient. Le
-    // panneau a disparu : la rubrique vit dans « Plus », la page sur téléphone
-    // et le menu de l'en-tête sur ordinateur (voir `SECTIONS_DANS_PLUS`).
     sommaire: '/communaute',
     entrees: [
       {
@@ -482,7 +479,7 @@ export const SECTIONS: SectionNav[] = [
 /**
  * Les pages qui concernent l'application elle-même, et non le jeu.
  *
- * Une seule liste, lue par le menu du compte, la page « Plus » et le pied de
+ * Une seule liste, lue par le menu du compte, « Tout le reste » et le pied de
  * page : elles vivaient dans un menu sous le nom du site, derrière un
  * engrenage, et dans un pied de page invisible sous `lg`, c'est-à-dire à trois
  * endroits dont aucun n'était le bon.
@@ -500,58 +497,27 @@ export const PAGES_APPLICATION: EntreeNav[] = [
 ]
 
 /**
- * Les rubriques que « Plus » regroupe, sur téléphone comme sur ordinateur.
+ * Les trois onglets, les mêmes en bas du téléphone et en haut de l'ordinateur.
  *
- * L'en-tête du bureau les alignait avec les trois autres, à plat : cinq
- * rubriques en haut, quatre onglets en bas, et deux façons de ranger la même
- * application selon la largeur de la fenêtre. Il suit désormais la barre du
- * bas — Jouer, Progresser, Analyser, Plus — et « Plus » y est un menu qui
- * reprend les entrées de la page `/plus`.
- */
-export const SECTIONS_DANS_PLUS = ['communaute', 'outils'] as const
-
-/** Vrai si la rubrique vit dans « Plus » plutôt que dans sa propre case. */
-export function estDansPlus(section: SectionNav): boolean {
-  return (SECTIONS_DANS_PLUS as readonly string[]).includes(section.id)
-}
-
-/**
- * Barre inférieure sur téléphone : l'accueil, trois rubriques, et « Plus ».
- *
- * Cinq onglets, et non plus six. La barre en a porté six — accueil, jouer,
- * apprendre, s'entraîner, analyser, plus — et chacun n'y disposait que de
- * cinquante-trois points : « S'entraîner » y frôlait son voisin, et deux
- * onglets sur six disaient à peu près la même chose. Apprendre et s'entraîner
- * ne font plus qu'un, « Progresser », et chaque onglet regagne un cinquième
- * de largeur.
- *
- * L'accueil garde sa place en tête : sans lui, il n'est atteignable que par le
- * nom du site, en haut à gauche — un lien que rien ne signale sur un écran
- * tactile, faute de survol. Personne ne le trouvait. « Communauté » et
- * « Outils » vivent dans « Plus ».
- *
- * `actifSur` doit couvrir toutes les adresses de la rubrique, anciennes
- * pages-sommaires comprises : un lien profond vers `/apprendre` ou
- * `/entrainer` doit allumer « Progresser », sinon on ne sait plus où l'on est.
+ * L'application comptait trente-quatre destinations rangées dans cinq menus, et
+ * il fallait les ouvrir pour savoir ce qu'ils contenaient. Il ne reste que
+ * trois questions : qu'est-ce que je fais aujourd'hui, contre qui je joue, où
+ * j'en suis. Rien n'a disparu pour autant : `/plus` — « Tout le reste » — les
+ * montre toutes, et `actifSur` dit sous quel onglet chacune se range.
  *
  * `href: '/'` demande un soin particulier : tous les chemins commencent par
  * une barre oblique, donc la comparaison par préfixe qui allume les autres
  * onglets allumerait celui-ci partout. Voir `estActif`.
  */
-export const RACCOURCIS_MOBILES: EntreeNav[] = [
-  { href: '/', labelKey: 'nav.home', icon: Home },
+export const ONGLETS: EntreeNav[] = [
   {
-    href: '/jouer',
-    labelKey: 'nav.play',
-    icon: Swords,
-    actifSur: ['/correspondance', '/tournois'],
-  },
-  {
-    href: '/progresser',
-    labelKey: 'nav.progress',
-    icon: TrendingUp,
+    href: '/',
+    labelKey: 'nav.today',
+    icon: Crown,
     actifSur: [
+      '/colonne',
       '/debuter',
+      '/progresser',
       '/apprendre',
       '/entrainer',
       '/carriere',
@@ -562,12 +528,21 @@ export const RACCOURCIS_MOBILES: EntreeNav[] = [
       '/glossaire',
     ],
   },
-  { href: '/analyse', labelKey: 'nav.analysis', icon: Gauge, actifSur: ['/etudes', '/editeur'] },
   {
-    href: '/plus',
-    labelKey: 'nav.more',
-    icon: LayoutGrid,
+    href: '/jouer',
+    labelKey: 'nav.play',
+    icon: Swords,
+    actifSur: ['/correspondance', '/tournois'],
+  },
+  {
+    href: '/moi',
+    labelKey: 'nav.me',
+    icon: User,
     actifSur: [
+      '/plus',
+      '/analyse',
+      '/etudes',
+      '/editeur',
       '/communaute',
       '/classement',
       '/amis',
@@ -625,9 +600,7 @@ export function sectionActive(section: SectionNav, pathname: string): boolean {
 /**
  * Vrai si l'onglet éclaire le chemin courant.
  *
- * La barre du bas et la rangée d'icônes du paysage tenaient chacune sa copie
- * de ce calcul, et toutes deux comparaient par préfixe. L'accueil est le seul
- * chemin qui exige mieux : `'/'` préfixe absolument tout, si bien que son
+ * On compare par préfixe, sauf pour l'accueil. `'/'` préfixe absolument tout, si bien que son
  * onglet se serait allumé sur chaque page, à côté de celui de la rubrique
  * ouverte — deux onglets actifs, donc aucune information.
  */

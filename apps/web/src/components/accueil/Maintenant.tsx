@@ -1,27 +1,11 @@
 'use client'
 
-/**
- * Le bloc « Maintenant » : ce qui a quelqu'un à l'autre bout.
- *
- * Une partie où c'est ton tour, une correspondance qui attend, une partie
- * laissée ouverte contre l'ordinateur. C'est la seule chose qui passe devant
- * « Ton chemin », parce que c'est la seule qui ne peut pas attendre demain.
- *
- * Il portait le bouton primaire de l'accueil ; il n'en porte plus. L'accueil
- * « Ton chemin » n'a qu'une action pleine, « Continuer », et deux boutons
- * violets l'un au-dessus de l'autre se disputaient le regard. Les urgences se
- * signalent par leur liseré et leur place, en tête de page — une ligne
- * chacune, cliquable en entier.
- *
- * L'ordre vient de `prochainesChoses`, qui est un fichier sans React : on peut
- * y discuter des priorités sans ouvrir un composant.
- */
+/** Les lignes de `prochainesChoses`, une par chose qui attend. */
 
 import Link from 'next/link'
-import { ArrowRight, Map, Play, Sun, Swords, Target } from 'lucide-react'
+import { ArrowRight, Play, Swords } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import clsx from 'clsx'
-import { Skeleton } from '@/components/ui/index.tsx'
 import type { ProchaineChose, ProchaineChoseId } from './prochainesChoses.ts'
 
 /** Au-delà, ce n'est plus un rappel, c'est une liste — et une liste appelle un écran. */
@@ -32,25 +16,13 @@ const ICONES: Record<ProchaineChoseId, LucideIcon> = {
   correspondance: Swords,
   partieOuverte: Swords,
   repriseOrdinateur: Play,
-  defi: Target,
-  quete: Sun,
-  carriere: Map,
-  jouer: Swords,
 }
 
-export function Maintenant({
-  choses,
-  chargement,
-}: {
-  choses: ProchaineChose[]
-  /** Vrai tant qu'on ignore ce qui attend : on ne propose rien au hasard. */
-  chargement: boolean
-}) {
-  if (chargement) return <Skeleton className="h-16 w-full rounded-[var(--radius)]" />
+export function Maintenant({ choses }: { choses: ProchaineChose[] }) {
   if (choses.length === 0) return null
 
   return (
-    <ul className="glass flex flex-col overflow-hidden border-accent/60">
+    <ul className="glass flex flex-col overflow-hidden">
       {choses.slice(0, LIGNES_MAX).map((chose) => {
         const Icone = ICONES[chose.id]
         return (

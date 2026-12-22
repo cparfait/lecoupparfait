@@ -17,8 +17,12 @@
 
 import clsx from 'clsx'
 import { Check, Gauge, GraduationCap, Puzzle, Target, Trophy, Zap } from 'lucide-react'
+import { ProchaineEtape } from '@/components/accueil/ProchaineEtape.tsx'
+import { DefiDuJour } from '@/components/daily/DefiDuJour.tsx'
 import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
 import { Chip, TitreDePage, TitreDeSection } from '@/components/ui/index.tsx'
+import { useIdentite } from '@/lib/auth/useIdentite.ts'
+import { useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { queteFaite } from '@/lib/daily/quotidien.ts'
 import { useT } from '@/lib/i18n/index.tsx'
@@ -85,6 +89,8 @@ const GROUPES = (SECTION ? entreesParGroupe(SECTION) : []).map(({ groupe, entree
 
 export default function ProgresserPage() {
   const t = useT()
+  const identite = useIdentite()
+  const progression = useCarriere()
   const { etat: journee } = useQuotidien()
   // `null` tant que la journée n'est pas lue : on n'annonce pas « relevé » à
   // quelqu'un qui ne l'a pas fait, le temps d'un rendu.
@@ -93,6 +99,16 @@ export default function ProgresserPage() {
   return (
     <div className="page">
       <TitreDePage intro={t('progress.intro')}>{t('progress.title')}</TitreDePage>
+
+      {/* La journée, et le chapitre de carrière de qui a un compte : ils
+          vivaient sur l'accueil, qui ne porte plus que la colonne du jour. */}
+      <div
+        id="aujourdhui"
+        className="mb-9 grid scroll-mt-20 grid-cols-1 items-start gap-4 lg:grid-cols-2"
+      >
+        <DefiDuJour />
+        {identite && <ProchaineEtape progression={progression} />}
+      </div>
 
       {GROUPES.map(({ groupe, portes, reste }, rang) => (
         <section key={groupe.id} className={clsx(rang > 0 && 'mt-7 md:mt-10')}>

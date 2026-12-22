@@ -227,13 +227,7 @@ export default function LearnPage() {
             titre={`${prochaine.entamee ? t('learn.resumeWhere') : t('learn.whereToStart')} · ${prochaine.annexe ? t('lessonNew.appendixInline') : t('learn.chapterN', { n: prochaine.chapitre })}`}
             icone={<Play size={14} aria-hidden />}
           />
-          <div
-            className="flex flex-wrap items-center gap-4 p-5"
-            style={{
-              background:
-                'radial-gradient(90% 90% at 0% 0%, color-mix(in oklab, var(--rub-apprendre) 20%, transparent), transparent 75%)',
-            }}
-          >
+          <div className="flex flex-wrap items-center gap-4 p-5">
             <span
               className="grid h-14 w-14 shrink-0 place-items-center rounded-[var(--radius)]"
               style={{

@@ -1,7 +1,7 @@
 /**
  * Les pages qui s'ouvrent sans réseau.
  *
- * Les cinq onglets de la barre du bas, les leçons, les ouvertures à rejouer et
+ * Les trois onglets, la séance du jour, les leçons, les ouvertures à rejouer et
  * les parties qui se jouent sur l'appareil. Le reste a besoin du serveur —
  * puzzles, duels, amis, Lichess, classement — et mène, sans réseau, à la page
  * `/hors-ligne`.
@@ -15,6 +15,8 @@ export const PAGE_DE_REPLI = '/hors-ligne'
 
 export const PAGES_HORS_LIGNE: readonly string[] = [
   '/',
+  '/colonne',
+  '/moi',
   '/jouer',
   '/jouer/ordinateur',
   '/jouer/local',

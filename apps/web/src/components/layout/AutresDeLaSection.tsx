@@ -141,8 +141,7 @@ export function AutresDeLaSection({
                     <span
                       className="grid h-9 w-9 shrink-0 place-items-center rounded-[10px] transition-transform duration-300 group-hover:scale-110"
                       style={{
-                        background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} 34%, transparent), color-mix(in oklab, ${teinte} 10%, transparent))`,
-                        boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${teinte} 36%, transparent)`,
+                        background: `color-mix(in oklab, ${teinte} 14%, transparent)`,
                       }}
                       aria-hidden
                     >

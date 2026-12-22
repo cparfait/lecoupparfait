@@ -27,14 +27,10 @@ export const TEINTES_ADVERSAIRES: Record<BotPersonalityId, string> = {
 /**
  * L'habillage du cadre qui porte un portrait.
  *
- * Le même dessin que la pastille d'icône d'une carte de destination : un
- * dégradé de la teinte, franc dans le coin éclairé et presque éteint à
- * l'opposé, et un liseré interne. Écrit une fois, parce qu'il sert sur la
+ * Un aplat de la teinte, comme la pastille d'icône d'une carte de
+ * destination. Écrit une fois, parce qu'il sert sur la
  * page « Jouer », dans la galerie et sur l'écran de configuration.
  */
 export function cadreDuPortrait(teinte: string): React.CSSProperties {
-  return {
-    background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} 34%, transparent), color-mix(in oklab, ${teinte} 10%, transparent))`,
-    boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${teinte} 36%, transparent), inset 0 1px 0 color-mix(in oklab, white 18%, transparent)`,
-  }
+  return { background: `color-mix(in oklab, ${teinte} 18%, var(--surface))` }
 }

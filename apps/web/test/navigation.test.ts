@@ -10,7 +10,7 @@
 
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
-import { entreesParGroupe, SECTIONS } from '../src/lib/navigation.ts'
+import { entreesParGroupe, estActif, ONGLETS, SECTIONS } from '../src/lib/navigation.ts'
 
 const GROUPEES = SECTIONS.filter((section) => section.groupes?.length)
 
@@ -39,5 +39,14 @@ for (const section of GROUPEES) {
 
   test(`${section.id} : un seul groupe mis en avant`, () => {
     assert.ok((section.groupes?.filter((groupe) => groupe.enAvant).length ?? 0) <= 1)
+  })
+}
+
+/* Trois onglets portent toute l'application : une page qui n'en allumerait
+   aucun laisserait le joueur sans savoir où il est, deux le lui diraient mal. */
+for (const entree of SECTIONS.flatMap((section) => section.entrees)) {
+  test(`${entree.href} allume un onglet, et un seul`, () => {
+    const allumes = ONGLETS.filter((onglet) => estActif(onglet, entree.href.split(/[?#]/)[0] ?? ''))
+    assert.equal(allumes.length, 1, allumes.map((o) => o.href).join(', ') || 'aucun')
   })
 }

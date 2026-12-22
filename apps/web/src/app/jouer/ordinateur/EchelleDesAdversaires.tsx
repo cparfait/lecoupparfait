@@ -210,7 +210,7 @@ export function EchelleDesAdversaires({
                   choisi ? 'border-accent ring-1 ring-accent' : 'hover:brightness-[1.03]',
                 )}
                 style={{
-                  background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} ${force + 6}%, var(--surface)), color-mix(in oklab, ${teinte} ${Math.max(4, force - 6)}%, var(--surface)))`,
+                  background: `color-mix(in oklab, ${teinte} ${force}%, var(--surface))`,
                   ...(choisi
                     ? {}
                     : { borderColor: `color-mix(in oklab, ${teinte} 38%, var(--border))` }),

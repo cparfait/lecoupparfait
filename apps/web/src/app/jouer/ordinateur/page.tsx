@@ -391,6 +391,45 @@ export default function PlayComputerPage() {
     playSound('start')
   }, [])
 
+  /**
+   * Venu de « Jouer » : l'adversaire et la pendule y sont déjà choisis.
+   *
+   * `?direct=1` commence la partie, `?reprendre=1` rouvre celle qui attend.
+   * L'écran de réglages reste derrière le lien « Choisir ma couleur, l'aide… »,
+   * et c'est lui qui paraît si l'adresse ne dit rien.
+   */
+  const directLance = useRef(false)
+  useEffect(() => {
+    if (directLance.current) return
+    const params = new URLSearchParams(window.location.search)
+
+    if (params.get('reprendre') === '1') {
+      directLance.current = true
+      void chargerPartieEnCours().then((partie) => partie && reprendre(partie))
+      return
+    }
+
+    const niveau = Number(params.get('niveau'))
+    if (params.get('direct') !== '1') return
+    if (!Number.isInteger(niveau) || niveau < 1 || niveau > BOT_LEVELS.length) return
+    directLance.current = true
+    const lancer = (maia: boolean) =>
+      start({
+        level: niveau,
+        color: 'random',
+        timeControlId: normalizeTimeControlId(params.get('tc') ?? '0+0'),
+        // Même règle que l'écran de réglages : le jeu humain quand le serveur
+        // sait le faire à cette force, Stockfish sinon.
+        human: maia && maiaCouvre(botLevel(niveau).elo),
+        classee: false,
+        seance: null,
+      })
+    void fetch('/api/sante', { signal: AbortSignal.timeout(2500) })
+      .then((reponse) => (reponse.ok ? (reponse.json() as Promise<{ maia?: boolean }>) : null))
+      .then((sante) => lancer(sante?.maia === true))
+      .catch(() => lancer(false))
+  }, [start, reprendre])
+
   if (phase === 'setup') {
     return (
       <SetupScreen

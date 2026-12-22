@@ -22,7 +22,7 @@ import clsx from 'clsx'
 import { ChevronRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
-import { RACCOURCIS_MOBILES, SECTIONS, estActif, sectionActive } from '@/lib/navigation.ts'
+import { ONGLETS, SECTIONS, estActif, sectionActive } from '@/lib/navigation.ts'
 
 // ─────────────────────────────────────────────────────────────────────────────
 //  Bouton
@@ -41,14 +41,9 @@ type ButtonSize = 'sm' | 'md' | 'lg'
  * briller ; s'ils brillent tous, plus rien ne se distingue.
  */
 const VARIANTS: Record<ButtonVariant, string> = {
-  // La recette du relief vit dans `bouton-lumineux` (globals.css) : quatre
-  // ombres imbriquées ne se lisent pas dans une liste de classes.
   primary: 'bouton-lumineux',
-  secondary:
-    'bg-surface-strong text-ink border border-line-strong/70 shadow-[inset_0_1px_0_var(--inner-edge)] ' +
-    'hover:bg-surface-hover hover:border-[color-mix(in_oklab,var(--accent)_38%,var(--border-strong))] hover:-translate-y-px',
-  outline:
-    'border border-line-strong text-ink hover:bg-surface-hover hover:border-[color-mix(in_oklab,var(--accent)_45%,var(--border-strong))] hover:-translate-y-px',
+  secondary: 'bg-surface-strong text-ink hover:bg-[var(--border)]',
+  outline: 'border-2 border-ink text-ink hover:bg-surface-hover',
   ghost: 'text-muted hover:text-ink hover:bg-surface-hover',
   // `--danger-strong` et non `--q-blunder` : le rouge du barème est fait pour
   // une pastille, et l'encre blanche n'y tenait que 3,8:1 sur le thème sombre.
@@ -65,17 +60,12 @@ const VARIANTS: Record<ButtonVariant, string> = {
  * mise en page ne bouge pas quand la contrainte ne s'applique pas.
  */
 /*
- * Des pilules, à toutes les tailles.
- *
- * Le bouton à angles arrondis de neuf pixels est la forme de tout ce qui s'est
- * dessiné pendant dix ans ; la pilule a un avantage qui n'est pas de mode :
- * elle ne se confond jamais avec une carte, un champ ou un onglet, qui gardent
- * leurs angles.
+ * Des angles nets, ceux des cartes : une seule forme dans toute l'application.
  */
 const SIZES: Record<ButtonSize, string> = {
-  sm: 'h-8 px-3.5 text-[14px] gap-1.5 rounded-full pointer-coarse:min-h-11',
-  md: 'h-10 px-5 text-sm gap-2 rounded-full pointer-coarse:min-h-11',
-  lg: 'h-13 px-7 text-[16px] gap-2.5 rounded-full',
+  sm: 'h-8 px-3.5 text-[14px] gap-1.5 rounded-[var(--radius-sm)] pointer-coarse:min-h-11',
+  md: 'h-10 px-5 text-sm gap-2 rounded-[var(--radius-sm)] pointer-coarse:min-h-11',
+  lg: 'h-13 px-7 text-[16px] gap-2.5 rounded-[var(--radius)]',
 }
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -241,9 +231,9 @@ export function Card({
 /**
  * La rubrique d'une page, trouvée d'après son adresse.
  *
- * D'abord les rubriques de la navigation ; à défaut, l'onglet du téléphone
- * qui s'allume sur cette adresse — « Plus » pour les préférences, le profil,
- * les crédits —, sans teinte puisque « Plus » n'est pas une rubrique. Aucune
+ * D'abord les rubriques de la navigation ; à défaut, l'onglet
+ * qui s'allume sur cette adresse — « Moi » pour les préférences, le profil,
+ * les crédits —, sans teinte puisque « Moi » n'est pas une rubrique. Aucune
  * page n'a donc rien à déclarer : on ne peut pas se tromper de rubrique en
  * recopiant un en-tête.
  */
@@ -255,9 +245,7 @@ function rubriqueDuChemin(pathname: string): {
 } | null {
   const section = SECTIONS.find((candidate) => sectionActive(candidate, pathname))
   if (section) return section
-  const onglet = RACCOURCIS_MOBILES.find(
-    (entree) => entree.href !== '/' && estActif(entree, pathname),
-  )
+  const onglet = ONGLETS.find((entree) => entree.href !== '/' && estActif(entree, pathname))
   if (onglet) return { ...onglet, teinte: 'var(--text-muted)', sommaire: onglet.href }
   return null
 }
@@ -450,8 +438,7 @@ export function TitreDeSection({
             style={
               teinte
                 ? {
-                    background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} 30%, transparent), color-mix(in oklab, ${teinte} 10%, transparent))`,
-                    boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${teinte} 32%, transparent)`,
+                    background: `color-mix(in oklab, ${teinte} 14%, transparent)`,
                     color: teinte,
                   }
                 : { color: 'var(--text-muted)' }

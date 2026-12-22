@@ -520,13 +520,6 @@ function CarteCourante({
           carte : sans lui, la teinte ne servirait à rien. */}
       <div className="h-1" style={{ background: chapitre.teinte }} aria-hidden />
 
-      <div
-        className="pointer-events-none absolute inset-0"
-        style={{
-          background: `radial-gradient(80% 45% at 100% 0%, color-mix(in oklab, ${chapitre.teinte} 34%, transparent), transparent 75%)`,
-        }}
-        aria-hidden
-      />
       <div className="relative p-4">
         <div className="flex items-start gap-3">
           <span

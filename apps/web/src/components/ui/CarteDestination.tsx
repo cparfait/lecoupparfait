@@ -72,16 +72,9 @@ export function CarteDestination({
   className?: string
   style?: React.CSSProperties
 }) {
-  /*
-    La pastille n'est plus un aplat : un dégradé de la teinte, franc dans le
-    coin éclairé et presque éteint à l'opposé, un liseré interne, et l'icône
-    en pleine teinte. C'est le seul objet coloré de la carte — mais il doit
-    l'être franchement, sinon six cartes grises font une grille de bureau.
-  */
   const pastille = teinte
     ? {
-        background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} 34%, transparent), color-mix(in oklab, ${teinte} 10%, transparent))`,
-        boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${teinte} 36%, transparent), inset 0 1px 0 color-mix(in oklab, white 18%, transparent)`,
+        background: `color-mix(in oklab, ${teinte} 14%, transparent)`,
         color: teinte,
       }
     : { background: 'var(--surface-strong)', color: 'var(--text-muted)' }

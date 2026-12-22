@@ -842,7 +842,7 @@ export const Board2D = memo(function Board2D({
     <div
       className={clsx(
         'relative aspect-square w-full select-none no-select',
-        'rounded-[var(--radius)] overflow-hidden',
+        'sm:rounded-[var(--radius-sm)] overflow-hidden',
         className,
       )}
       style={{

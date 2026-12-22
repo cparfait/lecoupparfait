@@ -137,7 +137,7 @@ export function AccountButton() {
         <Link
           href="/connexion"
           title={t('nav.signIn')}
-          className="cible-doigt bouton-lumineux inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full px-4 text-[14px] font-semibold sm:px-4.5"
+          className="cible-doigt inline-flex h-9 items-center justify-center whitespace-nowrap rounded-[var(--radius-sm)] border-2 border-line-strong px-4 text-[14px] font-semibold sm:px-4.5"
         >
           {t('nav.signIn')}
         </Link>

@@ -19,6 +19,7 @@ import type { CustomProviderDef } from '../ia/providers/custom.ts'
 
 export type ThemeId = 'aurora' | 'clair'
 export type PieceSetId =
+  | 'maison'
   | 'staunton'
   | 'merida'
   | 'alpha'
@@ -30,7 +31,7 @@ export type PieceSetId =
   | 'pixel'
   | 'letter'
 export type BoardStyleId =
-  'aurore' | 'noyer' | 'marbre' | 'ardoise' | 'mousse' | 'papier' | 'neon' | 'sepia'
+  'soleil' | 'aurore' | 'noyer' | 'marbre' | 'ardoise' | 'mousse' | 'papier' | 'neon' | 'sepia'
 export type BoardView = '2d' | '3d'
 export type EffectsLevel = 'high' | 'low'
 export type PieceMaterial = 'ivoire' | 'marbre' | 'verre'
@@ -238,8 +239,8 @@ const DEFAULTS: Preferences = {
   */
   notation: 'figurine',
   theme: 'aurora',
-  pieceSet: 'staunton',
-  boardStyle: 'aurore',
+  pieceSet: 'maison',
+  boardStyle: 'soleil',
   view: '2d',
   pieceMaterial: 'ivoire',
   // Par défaut on impose l'ivoire et l'ébène plutôt que de suivre le thème :
@@ -322,7 +323,7 @@ export const usePreferences = create<PreferencesStore>()(
     }),
     {
       name: 'coupparfait.preferences',
-      version: 7,
+      version: 8,
       /**
        * Reprise des réglages enregistrés par une version antérieure.
        *
@@ -357,6 +358,13 @@ export const usePreferences = create<PreferencesStore>()(
         // existait, la case aussi, et rien ne la lisait. On retire la clé des
         // réglages enregistrés pour qu'elle ne survive pas au type.
         if (from < 7) delete (state as Record<string, unknown>).confirmMove
+        // v8 : le damier jaune et les pièces de la maison remplacent les
+        // anciens réglages d'origine. On ne touche qu'à qui les avait encore :
+        // un damier ou un jeu choisi exprès reste choisi.
+        if (from < 8) {
+          if (state.boardStyle === 'aurore') state.boardStyle = 'soleil'
+          if (state.pieceSet === 'staunton') state.pieceSet = 'maison'
+        }
         return state as Preferences
       },
       /**
@@ -519,8 +527,8 @@ export function supportsThreadedEngine(): boolean {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const THEME_LIST: Array<{ id: ThemeId; swatch: [string, string, string] }> = [
-  { id: 'aurora', swatch: ['#0b0b14', '#7c5cff', '#f2f1f8'] },
-  { id: 'clair', swatch: ['#f7f7f9', '#5b3ce0', '#14141c'] },
+  { id: 'aurora', swatch: ['#14112a', '#f0c043', '#f5f3ff'] },
+  { id: 'clair', swatch: ['#ffffff', '#3b12a3', '#17122e'] },
 ]
 
 /**
@@ -534,6 +542,7 @@ export const PIECE_SETS: Array<{
   labelKey: TranslationKey
   blurbKey: TranslationKey
 }> = [
+  { id: 'maison', labelKey: 'catalog.setMaison', blurbKey: 'catalog.setMaisonHint' },
   { id: 'staunton', labelKey: 'catalog.setStaunton', blurbKey: 'catalog.setStauntonHint' },
   { id: 'merida', labelKey: 'catalog.setMerida', blurbKey: 'catalog.setMeridaHint' },
   { id: 'alpha', labelKey: 'catalog.setAlpha', blurbKey: 'catalog.setAlphaHint' },
@@ -552,6 +561,7 @@ export const BOARD_STYLES: Array<{
   light: string
   dark: string
 }> = [
+  { id: 'soleil', labelKey: 'catalog.boardSoleil', light: '#fbe7a1', dark: '#e9b62e' },
   { id: 'aurore', labelKey: 'catalog.boardAurore', light: '#dfd7ea', dark: '#6b5f8c' },
   { id: 'noyer', labelKey: 'catalog.boardNoyer', light: '#e8dcc8', dark: '#8a6a45' },
   { id: 'marbre', labelKey: 'catalog.boardMarbre', light: '#eceff3', dark: '#7f8794' },
