@@ -10,24 +10,29 @@
  * ajoutés à la main.
  */
 
-import type { AIProvider, ModelInfo } from '../types.ts'
+import type { AIProvider, ModelInfo, OffreGratuite } from '../types.ts'
 
 interface OAChatResponse {
   choices?: Array<{ message?: { content?: string } }>
 }
 interface OAStreamChunk {
-  choices?: Array<{ delta?: { content?: string } }>
+  choices?: Array<{ delta?: { content?: string }; finish_reason?: string | null }>
+  error?: { message?: string }
 }
 interface OAModel {
   id?: string
   created?: number
+  /** Palier et genre du modèle, chez LLM7. */
+  tier?: string
+  model_type?: string
 }
 interface OAModelsResponse {
   data?: OAModel[]
 }
 
 /** Exclut les modèles non conversationnels (plongements, audio, image…). */
-const NON_CHAT = /embedding|whisper|tts|dall|moderation|audio|realtime|image|vision-?embed|rerank/i
+const NON_CHAT =
+  /embedding|^bge-|guard|stable-diffusion|solaria|whisper|tts|dall|moderation|audio|realtime|image|vision-?embed|rerank/i
 
 /**
  * Marge ajoutée au plafond de sortie pour les tokens de raisonnement.
@@ -50,7 +55,11 @@ interface OpenAICompatConfig {
   fallbackModels: ModelInfo[]
   docsUrl: string
   /** Filtre facultatif des identifiants, en plus de l'exclusion non-chat. */
-  modelFilter?: (id: string) => boolean
+  modelFilter?: (id: string, model: OAModel) => boolean
+  /** Répond sans clé : l'en-tête d'autorisation ne part que s'il y en a une. */
+  keyOptional?: boolean
+  gratuit?: OffreGratuite
+  keyUrl?: string
   /**
    * Nom du champ de plafond de sortie.
    *
@@ -67,14 +76,18 @@ export function makeOpenAICompatProvider(config: OpenAICompatConfig): AIProvider
   return {
     id: config.id,
     name: config.name,
-    needsKey: true,
+    needsKey: !config.keyOptional,
+    gratuit: config.gratuit,
+    keyUrl: config.keyUrl,
 
     chatUrl: () => config.chatEndpoint,
     streamChatUrl: () => config.chatEndpoint,
     modelsUrl: () => config.modelsEndpoint,
     buildHeaders: (apiKey) => [
       ['Content-Type', 'application/json'],
-      ['Authorization', `Bearer ${apiKey}`],
+      ...(config.keyOptional && !apiKey
+        ? []
+        : ([['Authorization', `Bearer ${apiKey}`]] as Array<[string, string]>)),
     ],
 
     buildBody: (messages, model, maxTokens, stream = false) => ({
@@ -95,7 +108,12 @@ export function makeOpenAICompatProvider(config: OpenAICompatConfig): AIProvider
       if (payload === '[DONE]') return null
       try {
         const chunk = JSON.parse(payload) as OAStreamChunk
-        return chunk.choices?.[0]?.delta?.content ?? null
+        // Plusieurs passerelles rangent leur erreur dans un corps HTTP 200.
+        if (chunk.error) return { genre: 'erreur', message: chunk.error.message ?? '' }
+        const texte = chunk.choices?.[0]?.delta?.content
+        if (texte) return { genre: 'texte', texte }
+        const fin = chunk.choices?.[0]?.finish_reason
+        return fin && fin !== 'stop' ? { genre: 'coupure' } : null
       } catch {
         return null
       }
@@ -107,7 +125,7 @@ export function makeOpenAICompatProvider(config: OpenAICompatConfig): AIProvider
         .filter((model) => {
           const id = model.id ?? ''
           if (id.length === 0 || NON_CHAT.test(id)) return false
-          return config.modelFilter ? config.modelFilter(id) : true
+          return config.modelFilter ? config.modelFilter(id, model) : true
         })
         .map<ModelInfo>((model) => ({
           id: model.id ?? '',
@@ -124,6 +142,7 @@ export function makeOpenAICompatProvider(config: OpenAICompatConfig): AIProvider
 export const openaiProvider = makeOpenAICompatProvider({
   id: 'openai',
   name: 'OpenAI (GPT)',
+  keyUrl: 'https://platform.openai.com/api-keys',
   chatEndpoint: 'https://api.openai.com/v1/chat/completions',
   modelsEndpoint: 'https://api.openai.com/v1/models',
   // Ne garde que les familles conversationnelles connues. La liste réelle vient
@@ -141,6 +160,7 @@ export const openaiProvider = makeOpenAICompatProvider({
 export const deepseekProvider = makeOpenAICompatProvider({
   id: 'deepseek',
   name: 'DeepSeek',
+  keyUrl: 'https://platform.deepseek.com/api_keys',
   chatEndpoint: 'https://api.deepseek.com/chat/completions',
   modelsEndpoint: 'https://api.deepseek.com/models',
   fallbackModels: [
@@ -153,6 +173,8 @@ export const deepseekProvider = makeOpenAICompatProvider({
 export const mistralProvider = makeOpenAICompatProvider({
   id: 'mistral',
   name: 'Mistral',
+  gratuit: { partielle: true, journalise: true },
+  keyUrl: 'https://console.mistral.ai/api-keys',
   chatEndpoint: 'https://api.mistral.ai/v1/chat/completions',
   modelsEndpoint: 'https://api.mistral.ai/v1/models',
   fallbackModels: [
@@ -170,11 +192,15 @@ export const mistralProvider = makeOpenAICompatProvider({
 export const openrouterProvider = makeOpenAICompatProvider({
   id: 'openrouter',
   name: 'OpenRouter',
+  gratuit: { partielle: true, journalise: true },
+  keyUrl: 'https://openrouter.ai/keys',
   chatEndpoint: 'https://openrouter.ai/api/v1/chat/completions',
   modelsEndpoint: 'https://openrouter.ai/api/v1/models',
   fallbackModels: [
-    { id: 'meta-llama/llama-3.3-70b-instruct:free', label: 'Llama 3.3 70B (gratuit)' },
-    { id: 'deepseek/deepseek-chat-v3-0324:free', label: 'DeepSeek V3 (gratuit)' },
+    // Le routeur choisit lui-même un modèle gratuit disponible.
+    { id: 'openrouter/free', label: 'openrouter/free' },
+    { id: 'nvidia/nemotron-3-ultra-550b-a55b:free', label: 'Nemotron 3 Ultra 550B' },
+    { id: 'google/gemma-4-31b-it:free', label: 'Gemma 4 31B' },
   ],
   docsUrl: 'https://openrouter.ai/models',
 })

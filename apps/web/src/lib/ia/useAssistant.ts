@@ -18,9 +18,9 @@ import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { getProvider } from './providers/index.ts'
 import { setCustomProviders } from './providers/custom.ts'
-import { getCle } from './cle.ts'
+import { getCle, suivreCles } from './cle.ts'
 import { demanderEnFlux, messageErreur } from './coach.ts'
-import type { AIMessage } from './types.ts'
+import type { AIMessage, Reponse } from './types.ts'
 
 export interface Assistant {
   /** Vrai si une question peut réellement partir. */
@@ -36,7 +36,9 @@ export interface Assistant {
   demander: (options: {
     historique: AIMessage[]
     onFragment: (texte: string) => void
-  }) => Promise<string>
+    /** Plafond de longueur, quand la question demande plus que le réglage. */
+    maxTokens?: number
+  }) => Promise<Reponse>
 }
 
 export function useAssistant(): Assistant {
@@ -71,7 +73,9 @@ export function useAssistant(): Assistant {
       setPret(false)
       return
     }
-    setPret(!provider.needsKey || getCle(providerId).length > 0)
+    const verifier = () => setPret(!provider.needsKey || getCle(providerId).length > 0)
+    verifier()
+    return suivreCles(verifier)
   }, [enabled, providerId, model, signature])
 
   const provider = enabled ? getProvider(providerId) : undefined
@@ -80,9 +84,11 @@ export function useAssistant(): Assistant {
     async ({
       historique,
       onFragment,
+      maxTokens: plafond,
     }: {
       historique: AIMessage[]
       onFragment: (texte: string) => void
+      maxTokens?: number
     }) => {
       const courant = getProvider(providerId)
       if (!courant) throw new Error(t('parts.iaNoProvider'))
@@ -100,11 +106,11 @@ export function useAssistant(): Assistant {
           locale,
           t,
           messages: historique,
-          maxTokens,
+          maxTokens: plafond ?? maxTokens,
           onFragment,
         })
       } catch (erreur) {
-        throw new Error(messageErreur(erreur, t))
+        throw new Error(messageErreur(erreur, t, courant))
       }
     },
     [providerId, model, locale, maxTokens, t],

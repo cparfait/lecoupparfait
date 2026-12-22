@@ -13,7 +13,7 @@
 // quarante et une, et c'est dans celle de son interlocuteur qu'il doit répondre.
 import type { Locale } from '@/lib/i18n/dictionary.ts'
 import type { useT } from '@/lib/i18n/index.tsx'
-import type { AIMessage, AIProvider } from './types.ts'
+import type { AIMessage, AIProvider, Reponse } from './types.ts'
 import { PANNES_IA, appelChat, appelChatFlux } from './transport.ts'
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
 import { systemPrompt } from './prompts.ts'
@@ -30,7 +30,11 @@ import { systemPrompt } from './prompts.ts'
  * un `catch`, et `useT` est un crochet. Sans lui, les neuf phrases de ce
  * traducteur restaient en français dans les quarante autres langues.
  */
-export function messageErreur(erreur: unknown, t: ReturnType<typeof useT>): string {
+export function messageErreur(
+  erreur: unknown,
+  t: ReturnType<typeof useT>,
+  provider?: AIProvider,
+): string {
   const message = erreur instanceof Error ? erreur.message : String(erreur)
 
   // Modèle inconnu, retiré, ou hors du périmètre de la clé. Les fournisseurs
@@ -53,6 +57,10 @@ export function messageErreur(erreur: unknown, t: ReturnType<typeof useT>): stri
     return t('parts.iaNoSuchModel')
   }
   if (code === '429') {
+    // Sans clé, le quota se compte par adresse, et tous les joueurs de
+    // l'instance partagent celle du serveur : « réessaie dans une minute »
+    // enverrait dans le mur, changer de service débloque tout de suite.
+    if (provider?.gratuit && !provider.gratuit.partielle) return t('ia.freeLimit')
     return t('parts.iaTooMany')
   }
   if (code && code.startsWith('5')) {
@@ -66,10 +74,11 @@ export function messageErreur(erreur: unknown, t: ReturnType<typeof useT>): stri
     return t('parts.iaTimeout')
   }
 
-  // Les deux pannes que `transport.ts` sait nommer. Elles passent par un code et
+  // Les pannes que `transport.ts` sait nommer. Elles passent par un code et
   // non par une phrase : le transport est un module pur, sans dictionnaire.
   if (message === PANNES_IA.illisible) return t('parts.iaUnreadable')
   if (message === PANNES_IA.sansFlux) return t('parts.iaNoStream')
+  if (message === PANNES_IA.vide) return t('ia.emptyAnswer')
 
   return message
 }
@@ -95,6 +104,10 @@ export async function demander(options: {
   return provider.parseResponse(brut)
 }
 
+/** Un 400 : le fournisseur a compris l'appel et n'en veut pas sous cette forme. */
+const refusDuCorps = (erreur: unknown) =>
+  erreur instanceof Error && erreur.message.startsWith('HTTP 400')
+
 /**
  * Même chose, mais la réponse s'écrit au fur et à mesure.
  *
@@ -111,16 +124,25 @@ export async function demanderEnFlux(options: {
   messages: AIMessage[]
   maxTokens: number
   onFragment: (texte: string) => void
-}): Promise<string> {
+}): Promise<Reponse> {
   const { provider, model, apiKey, locale, t, messages, maxTokens, onFragment } = options
   const complet: AIMessage[] = [{ role: 'system', content: systemPrompt(locale, t) }, ...messages]
-  return appelChatFlux(
-    provider,
-    provider.streamChatUrl(model, apiKey),
-    provider.buildHeaders(apiKey),
-    provider.buildBody(complet, model, maxTokens, true),
-    onFragment,
-  )
+  const envoyer = (corps: unknown) =>
+    appelChatFlux(
+      provider,
+      provider.streamChatUrl(model, apiKey),
+      provider.buildHeaders(apiKey),
+      corps,
+      onFragment,
+    )
+  const corps = provider.buildBody(complet, model, maxTokens, true)
+  try {
+    return await envoyer(corps)
+  } catch (erreur) {
+    const autre = refusDuCorps(erreur) ? provider.fallbackBody?.(corps) : null
+    if (!autre) throw erreur
+    return envoyer(autre)
+  }
 }
 
 /**
@@ -146,14 +168,24 @@ export async function testerConnexion(
     // Un appel qui aboutit suffit à valider la clé, le modèle et le réseau —
     // même si la sortie est vide, ce qui arrive avec les modèles qui
     // réfléchissent sur un budget aussi court. On ne juge donc pas le contenu.
-    await appelChat(
-      provider,
-      provider.chatUrl(model, apiKey),
-      provider.buildHeaders(apiKey),
-      provider.buildBody([{ role: 'user', content: 'Réponds par le seul mot : OK' }], model, 16),
+    const envoyer = (corps: unknown) =>
+      appelChat(provider, provider.chatUrl(model, apiKey), provider.buildHeaders(apiKey), corps)
+    const corps = provider.buildBody(
+      [{ role: 'user', content: 'Réponds par le seul mot : OK' }],
+      model,
+      16,
     )
+    try {
+      await envoyer(corps)
+    } catch (erreur) {
+      // Le même second essai que pour une vraie question, sans quoi le test
+      // déclarerait en panne un modèle qui répond très bien.
+      const autre = refusDuCorps(erreur) ? provider.fallbackBody?.(corps) : null
+      if (!autre) throw erreur
+      await envoyer(autre)
+    }
     return { ok: true }
   } catch (erreur) {
-    return { ok: false, erreur: messageErreur(erreur, t) }
+    return { ok: false, erreur: messageErreur(erreur, t, provider) }
   }
 }

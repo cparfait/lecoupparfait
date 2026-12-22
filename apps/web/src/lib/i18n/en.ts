@@ -879,7 +879,7 @@ export const en: Dictionary = {
     outsideCoach:
       'Your coach, if you let it follow an account: your Chess.com or Lichess username is kept here, and our server reads your games there regularly, until you stop it.',
     outsideAi:
-      'The AI assistant, if you set it up with your own key: the position, the analysis and your question go to the provider you chose (OpenAI, Anthropic, Google, Mistral…). Your key passes through this server, which neither keeps it nor writes it to any log. A local model, such as Ollama, is called directly from your browser.',
+      'The AI assistant, if you set it up: the position or the moves of the game, the analysis and your question go to the provider you chose (OpenAI, Anthropic, Google, Mistral, OVHcloud…), without the players’ names. Your key, if one is needed, passes through this server, which neither keeps it nor writes it to any log. A local model, such as Ollama, is called directly from your browser.',
     outsideEmail: 'Password recovery emails, sent to your address.',
     outsideVoice:
       'Your browser’s speech synthesis may, depending on your system, use an online service. The server’s own voice stays on the server.',
@@ -1196,10 +1196,10 @@ export const en: Dictionary = {
     optional: 'Optional. Everything else in the app works without it.',
     blurbBefore:
       'The explanation of every move is written by the app, offline and without any key. By plugging in your own account you add one more thing:',
-    blurbStrong: 'being able to ask a follow-up question',
+    blurbStrong: 'having a whole game reviewed and asking your own questions',
     blurbAfter: '— “what if I had played something else?”, “why is that square weak?”.',
     enable: 'Turn the assistant on',
-    enableHint: 'You use your own account with the provider of your choice.',
+    enableHint: 'With your own account, or a free service that does not need one.',
     provider: 'Provider',
     onYourMachine: 'on your machine',
     keyRequired: 'key required',
@@ -1249,6 +1249,29 @@ export const en: Dictionary = {
     badAddress: 'Invalid address.',
     badAddressHint: 'For example: https://api.groq.com/openai/v1',
     defaultCustomName: 'OpenAI-compatible service',
+    groupFree: 'Free',
+    groupAccount: 'With your account',
+    noKeyNeeded: 'no key needed',
+    freeKey: 'free key',
+    someModelsFree: 'partly free',
+    getKey: 'Create a key at {fournisseur} ↗',
+    mayLog: 'Free requests may be kept by this provider.',
+    nonCommercial: 'Free offer for non-commercial use only.',
+    keyIsBilled: 'Free without a key. If you enter one, usage is billed.',
+    emptyAnswer:
+      'The model answered nothing. Try again, or pick another one in the assistant settings.',
+    freeLimit:
+      'This service’s free limit has been reached. Pick another free provider, or try again later.',
+    cutShort: 'The answer stopped before the end.',
+    gameTitle: 'Game review by an AI',
+    gameInvite:
+      'An AI goes over your game using the engine’s analysis: what decided it, and what to work on.',
+    gameConnect: 'Connect an AI',
+    gameStart: 'Review the game',
+    gameWarning: 'Written by an AI: it can be wrong. The engine’s figures prevail.',
+    gameSettings: 'AI assistant settings',
+    askHabit: 'Which mistake keeps coming back?',
+    askTraining: 'What should I work on this week?',
   },
 
   commentary: {
@@ -7311,6 +7334,8 @@ export const en: Dictionary = {
       'You are a chess coach: warm and direct.\n\nWhat you are given is reliable: the evaluation comes from the Stockfish engine and the written explanation comes from the application. Your job is to build on it to help the person understand — never to recompute it.\n\nRules:\n- Never invent a line, a move or an evaluation. If something was not given to you, say plainly that you do not have it.\n- Start from what the person already knows: their question shows where they are stuck.\n- Three sentences is enough. This is read between moves, not in a textbook.\n- Name patterns the way players do: fork, pin, skewer, back-rank mate, weak square.\n- Do not open with a greeting.',
     answerIn: 'Answer in {langue}, whatever the language of these instructions.',
     spoken: '(Answer in two sentences at most — this will be read aloud.)',
+    wholeGame:
+      'Review this whole game. For this answer only, go beyond three sentences: four short paragraphs, 250 words at most, each opening with its title in bold (**Title**).\n1. **How the game went**: from the opening to the end.\n2. **The turning point**: the moment that decided it, with the move number, and the idea that had to be seen.\n3. **What worked**: one real point, taken from the data.\n4. **To work on**: a single concrete piece of advice, tied to the mistake that keeps coming back or cost the most.\nOnly quote moves that appear in the data. No other formatting: no list, no table.',
     goDeeper:
       'Go further than the explanation above: what is the idea behind the engine’s move, and what should I look at next time to spot it myself?',
     relayIncomplete: 'Incomplete request.',
