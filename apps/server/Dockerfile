@@ -130,7 +130,13 @@ COPY apps/web/package.json apps/web/
 
 # `--omit=dev` : le serveur exécute du TypeScript directement grâce à
 # l'effacement de types natif de Node 22, aucun compilateur n'est nécessaire.
-RUN npm ci --omit=dev --ignore-scripts
+#
+# Du paquet `stockfish`, le serveur n'emploie que le moteur léger (voir
+# `src/engine/bot.ts`). Les autres variantes pèsent 190 Mo : on les retire dans
+# la même couche, sans quoi elles resteraient dans l'image.
+RUN npm ci --omit=dev --ignore-scripts \
+    && find node_modules/stockfish/bin -type f ! -name 'stockfish-*-lite-single.*' -delete \
+    && ls node_modules/stockfish/bin/stockfish-*-lite-single.wasm
 
 # ── Étape 3 : image finale ───────────────────────────────────────────────────
 FROM node:22-bookworm-slim AS runner

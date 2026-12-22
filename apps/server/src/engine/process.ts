@@ -66,6 +66,14 @@ export interface SearchRequest {
   movetimeMs?: number
   nodes?: number
   multiPv?: number
+  /**
+   * Options UCI à poser avant de chercher — la force d'un adversaire bridé.
+   *
+   * Elles **restent** après la recherche. À réserver à une réserve qui ne sert
+   * qu'aux adversaires : sur celle de l'analyse, un bridage oublié rendrait
+   * les évaluations suivantes fausses sans un mot.
+   */
+  options?: Array<[string, string | number | boolean]>
   /** Rappelé à chaque approfondissement. */
   onUpdate?: (lines: EngineLine[], depth: number) => void
   signal?: AbortSignal
@@ -242,7 +250,11 @@ export class EngineProcess extends EventEmitter {
     if (this.busy) throw new Error('Ce processus moteur est déjà occupé.')
 
     this.busy = true
-    const multiPv = Math.max(1, Math.min(12, request.multiPv ?? 1))
+    for (const [nom, valeur] of request.options ?? []) this.setOption(nom, valeur)
+    // Vingt : les adversaires faibles tirent leur coup parmi seize lignes, et
+    // les tronquer les rendrait plus forts. L'analyse, elle, se borne à douze
+    // (`analysePosition`).
+    const multiPv = Math.max(1, Math.min(20, request.multiPv ?? 1))
     this.setOption('MultiPV', multiPv)
 
     return new Promise<PositionAnalysis>((resolve, reject) => {

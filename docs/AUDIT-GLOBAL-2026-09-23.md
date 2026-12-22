@@ -377,14 +377,16 @@ montent désormais strictement de 100 à 1850, et le chapitre 12 ne garde plus
 la force du 11 — la décision du 24 septembre sur ce point est dépassée.
 `check-elo` vérifie que les textes annoncent le bon nombre de niveaux.
 
-### Coups de l'ordinateur relus par le serveur — 22 décembre
+### L'ordinateur joué par le serveur — 22 décembre
 
-**L3 réduit, pas supprimé.** Avant de classer une victoire ou une nulle, la
-route `parties/terminee` fait relire les coups du bot par Stockfish
-(`/partie/verifier` du serveur d'analyse). Si leur perte moyenne dépasse ce que
-ce niveau a montré dans 873 parties mesurées, la partie s'archive sans compter.
-Seuils et mesures : `packages/core/src/plausibilite.ts`.
+**L3 fait.** En partie classée, le serveur joue l'adversaire. Il choisit chaque
+coup (`parties/classee/coup`), garde la partie de son côté (`rated_intents.moves`)
+et refuse de classer une fin qui n'en suit pas les coups. La relecture des coups
+par Stockfish, livrée le même jour, n'a plus d'objet et disparaît.
 
-Ce qui passe encore : un bot crédible qui ne fait qu'une grosse gaffe, un bot
-qui perd à petit feu, et un joueur qui se fait souffler ses coups par un moteur.
-Le fermer demanderait que le serveur joue lui-même les coups du bot.
+Le serveur emploie le moteur du navigateur, le `lite`, et non son Stockfish
+natif : à réglages égaux, le natif jouait une centaine de points plus fort entre
+430 et 1120. Mesures et plafond de temps : `apps/server/src/engine/bot.ts`.
+
+Ce qui passe encore : un joueur qui se fait souffler ses coups par un moteur, et
+une partie perdue que l'on ferme sans l'envoyer.

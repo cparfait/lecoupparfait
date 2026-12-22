@@ -83,6 +83,7 @@ export const CREDITS: readonly Credit[] = [
     licence: 'GPL-3.0-or-later',
     url: 'https://github.com/nmrugg/stockfish.js',
     note: 'creditsNotes.stockfish-js.note',
+    paquet: 'stockfish',
     categorie: 'moteur',
     github: 'nmrugg/stockfish.js',
   },
