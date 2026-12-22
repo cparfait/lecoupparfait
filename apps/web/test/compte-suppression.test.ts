@@ -88,6 +88,7 @@ test('le compte est anonymisé et tout ce qui lui appartient est effacé', async
     'studies',
     'friendships',
     'challenges',
+    'puzzle_duels',
     'push_subscriptions',
     'ratings',
     'rating_history',

@@ -19,11 +19,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PuzzleDeDuel } from '@coupparfait/core'
 import Link from 'next/link'
-import { Check, Flame, RotateCcw, Timer, X } from 'lucide-react'
+import { Check, Flame, RotateCcw, Swords, Timer, X } from 'lucide-react'
 import clsx from 'clsx'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
-import { Button, Card, Spinner, TitreDePage } from '@/components/ui/index.tsx'
+import { Button, ButtonLink, Card, Spinner, TitreDePage } from '@/components/ui/index.tsx'
 import { useLegalMoves } from '@/lib/game/useLegalMoves.ts'
 import { useManche } from '@/lib/puzzles/useManche.ts'
 import { playSound } from '@/lib/sound.ts'
@@ -206,6 +206,16 @@ export default function RushPage() {
         >
           {t(phase === 'chargement' ? 'rush.preparing' : 'rush.start')}
         </Button>
+
+        <ButtonLink
+          href="/puzzles/duel"
+          size="lg"
+          fullWidth
+          className="mt-2"
+          icon={<Swords size={16} />}
+        >
+          {t('duel.challengeFriend')}
+        </ButtonLink>
 
         <p className="mt-4 text-center text-xs text-faint">
           {t('rush.footer')}{' '}

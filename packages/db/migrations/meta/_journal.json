@@ -148,6 +148,13 @@
       "when": 1792083780741,
       "tag": "0020_appareil_joueur",
       "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1797968010000,
+      "tag": "0021_duels_de_puzzles",
+      "breakpoints": true
     }
   ]
 }

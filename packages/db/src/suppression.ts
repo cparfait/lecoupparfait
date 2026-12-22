@@ -41,6 +41,7 @@ import {
   mistakeReviews,
   pushSubscriptions,
   puzzleAttempts,
+  puzzleDuels,
   ratedIntents,
   ratingHistory,
   ratings,
@@ -132,6 +133,9 @@ export async function supprimerCompte(userId: string): Promise<string> {
     await tx
       .delete(challenges)
       .where(or(eq(challenges.creatorId, userId), eq(challenges.targetId, userId)))
+    await tx
+      .delete(puzzleDuels)
+      .where(or(eq(puzzleDuels.hostId, userId), eq(puzzleDuels.guestId, userId)))
     await tx.delete(announcements).where(eq(announcements.targetId, userId))
     await tx.delete(announcementReads).where(eq(announcementReads.userId, userId))
     await tx.delete(pushSubscriptions).where(eq(pushSubscriptions.userId, userId))

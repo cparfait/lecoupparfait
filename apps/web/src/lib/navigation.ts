@@ -295,6 +295,13 @@ export const SECTIONS: SectionNav[] = [
         hintKey: 'nav.puzzleRushHint',
         groupe: 'entrainer',
       },
+      {
+        href: '/puzzles/duel',
+        labelKey: 'nav.puzzleDuel',
+        icon: Swords,
+        hintKey: 'nav.puzzleDuelHint',
+        groupe: 'entrainer',
+      },
       // Ses propres fautes, après les positions des autres : même geste que
       // les puzzles, mais le matériau vient de ses analyses. Sous
       // `/progresser`, ce qui allume la rubrique sans rien ajouter à
