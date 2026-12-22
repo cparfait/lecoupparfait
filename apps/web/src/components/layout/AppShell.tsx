@@ -107,9 +107,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   // Les pages de partie masquent la navigation mobile pour libérer l'écran.
   // Seulement celles où l'on joue : le choix d'une cadence et la liste des
   // parties à regarder sont des écrans de navigation, qui la perdaient aussi.
-  const immersive = /^\/(jouer\/(ordinateur|local|partie)|puzzles\/rush|apprendre\/[^/]+)/.test(
-    pathname,
-  )
+  const immersive =
+    /^\/(jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/[^/]+)/.test(pathname)
 
   return (
     <div className="flex min-h-dvh flex-col">
