@@ -24,7 +24,7 @@
  */
 
 import { createHash } from 'node:crypto'
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { gzipSync } from 'node:zlib'
@@ -47,6 +47,22 @@ const LIVRES = new Map(
   ),
 )
 const NOM = /[\w.~-]+\.(?:js|css|woff2)\b/g
+
+const liste = join(publics, 'hors-ligne.json')
+const MOTEUR = ['engine/stockfish-lite-single.js', 'engine/stockfish-lite-single.wasm']
+
+/*
+  Le moteur n'est pas versionné : `scripts/setup-engine.mjs` le pose, ce que
+  l'image Docker fait avant de construire et ce que les contrôles de GitHub ne
+  font pas. Sans lui, pas de partie contre l'ordinateur : on ne promet donc rien
+  à l'appareil, et la construction continue. La liste d'une construction
+  précédente est retirée, elle nommerait des fichiers disparus.
+*/
+if (!MOTEUR.every((fichier) => existsSync(join(publics, fichier)))) {
+  rmSync(liste, { force: true })
+  console.warn('! Sans réseau : indisponible, moteur absent. Lancer « npm run data:engine ».')
+  process.exit(0)
+}
 
 const version = readFileSync(join(next, 'BUILD_ID'), 'utf8').trim()
 
@@ -139,8 +155,7 @@ const ressources = [
   ...fichiersDe('sounds'),
   ...fichiersDe('brand'),
   // Le moteur mono-fil, le seul que `getEngine` charge sans qu'on le demande.
-  'engine/stockfish-lite-single.js',
-  'engine/stockfish-lite-single.wasm',
+  ...MOTEUR,
   'data/openings.json',
   'favicon.png',
   'icons/icon-192.png',
@@ -168,7 +183,7 @@ const OCTETS_PAR_PAGE = 11 * 1024
 const octets = transfert + PAGES_HORS_LIGNE.length * OCTETS_PAR_PAGE
 
 writeFileSync(
-  join(publics, 'hors-ligne.json'),
+  liste,
   JSON.stringify({
     version,
     octets,
