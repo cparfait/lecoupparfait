@@ -55,6 +55,7 @@ import { useEcranAllume } from '@/lib/ecranAllume.ts'
 import { playSound } from '@/lib/sound.ts'
 import { toast } from '@/components/ui/Toast.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens'
 
 /**
  * Les cadences proposées.
@@ -251,7 +252,7 @@ export default function PendulePage() {
                       : 'border-line hover:bg-surface-hover',
                   )}
                 >
-                  {cadence.label}
+                  {deGaucheADroite(cadence.label)}
                 </button>
               ))}
             </div>
