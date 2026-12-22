@@ -19,14 +19,19 @@ import {
   Users,
 } from 'lucide-react'
 import { CartePalier } from '@/components/accueil/CartePalier.tsx'
+import { CartesSansReseau } from '@/components/layout/CartesSansReseau.tsx'
 import { Calendrier } from '@/components/moi/Calendrier.tsx'
+import { DernierePartie } from '@/components/moi/DernierePartie.tsx'
+import { RangDeCarriere } from '@/components/moi/RangDeCarriere.tsx'
 import { ButtonLink } from '@/components/ui/index.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useT } from '@/lib/i18n/index.tsx'
+import { useSansReseau } from '@/lib/reseau.ts'
 
 export default function MoiPage() {
   const t = useT()
   const identite = useIdentite()
+  const coupe = useSansReseau()
 
   const lignes = [
     ...(identite
@@ -44,16 +49,22 @@ export default function MoiPage() {
 
   return (
     <div className="page max-w-[1080px]">
-      <h1 className="titre-affiche mb-6 truncate text-[2.3rem] lg:mb-10 lg:text-[3.4rem]">
-        {identite ? identite.username : t('moi.visiteur')}
-      </h1>
+      <header className="mb-6 lg:mb-10">
+        <h1 className="titre-affiche truncate text-[2.3rem] lg:text-[3.4rem]">
+          {identite ? identite.username : t('moi.visiteur')}
+        </h1>
+        {identite && !coupe && <RangDeCarriere />}
+      </header>
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-14">
         <div className="flex min-w-0 flex-col gap-8">
           <Calendrier />
-          <CartePalier />
+          {/* Le palier vit sur le serveur : sans réseau, sa carte proposait de
+              tout commencer à qui en est au milieu. */}
+          {coupe ? <CartesSansReseau /> : <CartePalier />}
         </div>
         <div className="flex min-w-0 flex-col gap-6">
           <ul className="border-t border-line">
+            {identite && <DernierePartie />}
             {lignes.map(({ href, icone: Icone, libelle }) => (
               <li key={href} className="border-b border-line">
                 <Link

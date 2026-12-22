@@ -28,6 +28,7 @@ import { queteFaite } from '@/lib/daily/quotidien.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { NOMBRE_DE_LECONS } from '@/lib/lessons/compte.ts'
 import { entreesParGroupe, SECTIONS } from '@/lib/navigation.ts'
+import { useSansReseau } from '@/lib/reseau.ts'
 
 const SECTION = SECTIONS.find((s) => s.id === 'progresser')
 const TEINTE = SECTION?.teinte
@@ -90,6 +91,7 @@ const GROUPES = (SECTION ? entreesParGroupe(SECTION) : []).map(({ groupe, entree
 export default function ProgresserPage() {
   const t = useT()
   const identite = useIdentite()
+  const coupe = useSansReseau()
   const progression = useCarriere()
   const { etat: journee } = useQuotidien()
   // `null` tant que la journée n'est pas lue : on n'annonce pas « relevé » à
@@ -107,7 +109,7 @@ export default function ProgresserPage() {
         className="mb-9 grid scroll-mt-20 grid-cols-1 items-start gap-4 lg:grid-cols-2"
       >
         <DefiDuJour />
-        {identite && <ProchaineEtape progression={progression} />}
+        {identite && !coupe && <ProchaineEtape progression={progression} />}
       </div>
 
       {GROUPES.map(({ groupe, portes, reste }, rang) => (

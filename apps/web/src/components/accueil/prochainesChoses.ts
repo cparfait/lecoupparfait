@@ -7,7 +7,8 @@
 
 import type { useT } from '@/lib/i18n/index.tsx'
 
-export type ProchaineChoseId = 'tonTour' | 'correspondance' | 'partieOuverte' | 'repriseOrdinateur'
+export type ProchaineChoseId =
+  'tonTour' | 'correspondance' | 'partieOuverte' | 'repriseOrdinateur' | 'coach'
 
 export interface ProchaineChose {
   id: ProchaineChoseId
@@ -42,6 +43,8 @@ export interface EtatAccueil {
   correspondances: number
   /** Partie contre l'ordinateur laissée en plan. */
   reprise: { moves: number } | null
+  /** Erreurs que le coach a préparées dans les parties jouées ailleurs. */
+  erreursDuCoach: number
 }
 
 /** L'adresse d'une partie en direct, cadence comprise — sans elle, les pendules mentent. */
@@ -101,7 +104,19 @@ export function prochainesChoses(etat: EtatAccueil, t: ReturnType<typeof useT>):
       titre: t('next.computerLeftOpen'),
       detail: t(n > 1 ? 'next.halfMovesPlayed' : 'next.oneHalfMovePlayed', { n }),
       action: t('next.resume'),
-      lien: '/jouer/ordinateur',
+      lien: '/jouer/ordinateur?reprendre=1',
+    })
+  }
+
+  // ── 3. Ce que le coach a préparé, qui n'attend personne ────────────────
+  if (etat.erreursDuCoach > 0) {
+    const n = etat.erreursDuCoach
+    liste.push({
+      id: 'coach',
+      titre: t(n > 1 ? 'coach.homeLink' : 'coach.homeLinkOne', { n }),
+      detail: '',
+      action: t('next.goThere'),
+      lien: '/progresser/coach',
     })
   }
 

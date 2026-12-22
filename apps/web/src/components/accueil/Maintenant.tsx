@@ -3,7 +3,7 @@
 /** Les lignes de `prochainesChoses`, une par chose qui attend. */
 
 import Link from 'next/link'
-import { ArrowRight, Play, Swords } from 'lucide-react'
+import { ArrowRight, Play, Radar, Swords } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import clsx from 'clsx'
 import type { ProchaineChose, ProchaineChoseId } from './prochainesChoses.ts'
@@ -16,6 +16,7 @@ const ICONES: Record<ProchaineChoseId, LucideIcon> = {
   correspondance: Swords,
   partieOuverte: Swords,
   repriseOrdinateur: Play,
+  coach: Radar,
 }
 
 export function Maintenant({ choses }: { choses: ProchaineChose[] }) {
@@ -42,7 +43,9 @@ export function Maintenant({ choses }: { choses: ProchaineChose[] }) {
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[14px] font-semibold">{chose.titre}</span>
-                <span className="block truncate text-[12px] text-faint">{chose.detail}</span>
+                {chose.detail && (
+                  <span className="block truncate text-[12px] text-faint">{chose.detail}</span>
+                )}
               </span>
               <span className="shrink-0 text-[13px] font-semibold text-[var(--accent-text)]">
                 {chose.action}
