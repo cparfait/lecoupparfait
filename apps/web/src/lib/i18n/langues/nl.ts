@@ -158,6 +158,25 @@ export const nl: Traduction = {
     dailyNeedsAccount: 'Vereist een gratis account — dat houdt je dagreeks bij',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · nr. {niveau}',
+    notFound: 'Tegenstander niet gevonden',
+    metaTitle: '{nom} — kunstmatige tegenstander',
+    all: 'Alle tegenstanders',
+    galleryIntro:
+      'Zeven karakters, verspreid over {total} niveaus. Elk beoordeelt zetten op eigen wijze, en de pagina toont de cijfers en hoe je wint.',
+    whereYouMeet: 'Waar je hem tegenkomt',
+    atLevel: 'Op niveau {numeros} van {total}, dus {min} Elo.',
+    atLevels: 'Op de niveaus {numeros} van {total}, dus {min} tot {max} Elo.',
+    playAgainst: 'Speel tegen {nom}',
+    character: 'Zijn karakter',
+    characterHint:
+      'Wat zijn beoordeling bij een zet optelt of aftrekt, in honderdsten van een pion. Dat getal laat hem zo spelen.',
+    noBias:
+      'Geen enkele voorkeur, op geen enkele as. De enige van de groep, en dat maakt hem zo lastig.',
+    howToBeat: 'Hoe je wint',
+  },
+
   credits: {
     title: 'Credits en licenties',
   },
@@ -368,7 +387,14 @@ export const nl: Traduction = {
 
   friendGame: {
     title: 'Speel tegen iemand',
+    spectating: 'Je kijkt naar deze partij. Je kunt in de chat schrijven, maar niet spelen.',
+    spectatingWithOthers:
+      'Je kijkt naar deze partij, kijkers: {n}. Je kunt in de chat schrijven, maar niet spelen.',
     introLive: 'Kies een tempo en stuur een link of daag een contact uit.',
+    introDays:
+      'Eén zet per {jours} dagen. Allebei een account nodig: de partij moet op jullie kunnen wachten.',
+    introOneDay:
+      'Eén zet per dag. Allebei een account nodig: de partij moet op jullie kunnen wachten.',
     timeControl: 'Speeltempo',
     timeControlHint: '“3 | 2” betekent: 3 minuten om te beginnen en 2 seconden erbij per zet.',
     orOverDays: 'Of over meerdere dagen',
@@ -377,8 +403,18 @@ export const nl: Traduction = {
     sendLink: 'Partijlink sturen',
     sendLinkDetail:
       'Een partij met wie je wilt. Je tegenstander heeft geen account nodig: klikken en spelen.',
+    sendLinkImpossible: 'Over meerdere dagen moet je iemand uit je lijst kiezen.',
+    inviteSomeone: 'Nodig iemand uit',
+    inviteSomeoneDetail: 'Stuur je link: na aanmelden zijn jullie meteen vrienden.',
+    signInToChallenge: 'Log in om een vriend uit te dagen',
+    signInToChallengeDetail:
+      'Zonder account werkt een partij via een link prima, maar er is geen vriendenlijst.',
     yourFriends: 'Je vrienden',
     nobodyYet: 'nog niemand',
+    manageBook: 'Lijst beheren',
+    emptyBookBefore: 'Je lijst is leeg. Stuur de uitnodigingslink of',
+    emptyBookLink: 'zoek iemand op naam',
+    emptyBookAfter: 'als die al een account heeft.',
     online: 'online',
     offline: 'offline',
     challenge: 'Uitdagen',
@@ -386,19 +422,38 @@ export const nl: Traduction = {
     colourRandom: 'Willekeurig',
     colourWhite: 'Wit',
     colourBlack: 'Zwart',
+    colourNote: 'Je tegenstander krijgt de andere kleur. Zodra de partij open is, ligt die vast.',
+    guestName: 'Je naam (niet verplicht)',
+    guestNameHint: 'Alleen zodat je tegenstander weet tegen wie hij speelt.',
     ratedLabel: 'Partij met rating',
+    ratedHint: 'Beide ratings worden bijgewerkt. Allebei een account nodig.',
+    noAccountBefore:
+      'Je speelt zonder account: de partij werkt, maar telt niet mee en is later niet terug te vinden.',
+    noAccountLink: 'Log in of maak een account',
+    noAccountAfter: '— een naam, een wachtwoord, klaar.',
+    categoryNote:
+      'De categorie hangt af van hoe lang een partij van veertig zetten zou duren: onder drie minuten bullet, onder acht blitz, onder vijfentwintig rapid, daarboven klassiek. Elk heeft zijn eigen rating.',
     ready: 'De partij staat klaar',
     readyHint: 'Stuur deze link naar je tegenstander. De partij begint zodra die hem opent.',
     enterGame: 'Naar de partij',
     rated: 'Met rating',
     casual: 'Vriendschappelijk',
+    shareTitle: 'Een schaakpartij op Le Coup Parfait',
     shareText: 'Kom een partij spelen!',
+    inviteTitle: 'Kom naar me toe op Le Coup Parfait',
+    inviteText: 'Kom met me schaken.',
     linkCopied: 'Link gekopieerd',
     linkCopiedHint: 'Stuur hem naar je tegenstander.',
+    inviteCopied: 'Uitnodigingslink gekopieerd',
     copyFailed: 'Kopiëren mislukt',
+    copyFailedHint: 'Selecteer de link en kopieer hem met de hand.',
+    challengeFailed: 'Uitdagen mislukt.',
     challengeSent: 'Uitdaging verstuurd naar {pseudo}.',
     challengeSentHint: 'Wachten op antwoord.',
+    createFailed: 'De partij kon niet worden aangemaakt.',
     started: 'Partij begonnen.',
+    startedHint: 'De kleuren zijn geloot.',
+    serverUnreachable: 'De server is niet bereikbaar.',
   },
 
   board3d: {
@@ -519,6 +574,10 @@ export const nl: Traduction = {
     gamesAndWinRate: '{n} partijen · {taux}% gewonnen',
   },
 
+  verify: {
+    serverUnreachable: 'De server is niet bereikbaar.',
+  },
+
   game: {
     timeLeftOf: 'Resterende tijd van {nom}',
     writesToYou: '{nom} schrijft je',
@@ -618,33 +677,96 @@ export const nl: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\nof een volledige PGN, of een FEN-stelling.',
+    doneServer: 'Analyse klaar (engine op de server).',
+    doneBrowser: 'Analyse klaar (engine in de browser).',
+    engineServer: 'Stockfish op de server',
+    engineBrowser: 'Stockfish in de browser',
     hideWhy: 'Verbergen',
     why: 'Waarom?',
+    winLossPoints: '−{n} ptn',
     title: 'Analyse',
     pageTitle: 'De analyse, uitgelegd',
     tagShort: 'Zet voor zet: wat de partij deed kantelen en wat beter was.',
+    moveLine: 'Zet {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} winstpunten',
+    tagLong:
+      'Plak een partij en ontdek zet voor zet wat hem deed kantelen: de beste zet op het bord en de reden uitgelegd.',
+    noMove: 'Geen zet herkend.',
+    noMoveHint: 'Plak een PGN, een FEN of een lijst zetten.',
+    failed: 'De analyse is mislukt.',
+    tryAgainSoon: 'Probeer het zo nog eens.',
+    notFound: 'Analyse niet gevonden.',
+    notFoundHint: 'Misschien is ze verwijderd.',
+    reopenFailed: 'Die analyse kon niet worden geopend.',
+    handedOverEmpty: 'De ontvangen partij bevatte geen zetten.',
+    handedOverEmptyHint: 'Plak de PGN met de hand of speel nog een partij.',
+    clipboardUnavailable: 'Het klembord is niet beschikbaar.',
+    clipboardUnavailableHint: 'Plak de tekst met de hand.',
     onlineGames: 'Je online partijen',
     onlineGamesHint:
       'Chess.com of Lichess, alleen met de gebruikersnaam. Je hebt hier geen account nodig en er wordt niets bewaard.',
     gameToAnalyse: 'Te analyseren partij',
+    halfMoves: '{n} halve zetten',
     pastePlaceholder: 'Plak een PGN, een zettenlijst of een FEN',
     whichSide: 'Welke kant ben jij?',
     neitherSide: 'Geen van beide',
+    sideHint: 'De uitleg richt zich tot deze speler, ook bij de zetten van de tegenstander.',
     depthLabel: 'Analysediepte',
+    depthHint:
+      'Dieper = betrouwbaarder, maar trager. 18 is genoeg voor de fouten van een clubspeler; 24 om twee goede zetten te scheiden.',
+    handedOverReady:
+      'Je partij staat klaar, met jouw kleur ingesteld. Pas de diepte aan als je wilt en start de analyse.',
+    sharedServer:
+      "De engine bekijkt elke stelling op een gedeelde server: reken op zo'n dertig seconden per partij. Gratis en onbeperkt, maar er is maar één machine.",
+    phasePositionsServer: 'Stellingen beoordelen (engine op de server)',
+    phasePositionsBrowser: 'Stellingen beoordelen (engine in de browser)',
+    phaseWriting: 'Uitleg schrijven',
     abort: 'Analyse afbreken',
+    engineNote:
+      'De analyse gebruikt eerst Stockfish op de server. Is die niet beschikbaar, dan gaat ze verder in je browser, iets minder diep.',
+    pgnEvent: 'Analyse van Le Coup Parfait',
+    pgnCopied: 'PGN gekopieerd',
+    pgnCopiedHint: 'Plak hem waar je wilt: de aantekeningen zitten erin.',
+    copyRefused: 'De browser weigerde te kopiëren',
+    copyRefusedHint: 'Gebruik ‘PGN’ voor het bestand.',
+    imageFailed: 'Afbeelding niet gelukt',
+    imageFailedHint: 'De browser wilde de stelling niet tekenen.',
+    imageSaved: 'Afbeelding bewaard',
+    imageSavedHint: 'De stelling, met de laatste zet gemarkeerd.',
     gameResult: 'Uitslag van de partij',
+    backToDashboard: 'Terug naar het overzicht: curve, alternatieven, sleutelmomenten',
+    stepByStepTitle: 'Stap voor stap: een bord, een zin, een knop',
     stepByStep: 'Stap voor stap',
     voiceOn: 'Stem aan',
     voiceOff: 'Stem uit',
+    copyPgnTitle: 'Kopieer de PGN met aantekeningen om hem elders te analyseren',
+    downloadPgnTitle: 'Download de partij met aantekeningen als PGN',
+    saveImageTitle: 'Bewaar de stelling als PNG-afbeelding',
     analyseAGame: 'Een partij analyseren',
     otherGame: 'Andere partij',
     recommendedLine: 'Aanbevolen variant',
+    notReplayable:
+      'Die zet kan in deze stelling niet worden nagespeeld: uitleg zou verzonnen zijn.',
     whatYouCouldPlay: 'Wat je had kunnen spelen',
+    rankTitle: 'Zet {rang} van {total} volgens de engine',
+    moveNotationTitle: 'De zet, in schaaknotatie',
+    scoreTitle: 'Beoordeling na deze zet, in pionnen. Positief: wit staat beter.',
+    engineLineTitle: 'Door de engine verwachte variant: {coups}',
+    playedTitle: 'De zet die je in de partij speelde',
     played: 'gespeeld',
+    bestTitle: 'De eerste keus van de engine in deze stelling: die moest je spelen',
     best: 'beste',
     summary: 'Partijoverzicht',
     accuracy: 'Nauwkeurigheid',
+    noTurningPoint:
+      'Geen enkele zet deed de partij kantelen: het voordeel wisselde nooit ineens van kant.',
     keyMoments: 'Sleutelmomenten',
+    winner: 'Winnaar van de partij',
+    averageLossOf: 'gemiddeld verlies: {acpl} centipionnen ·',
+    performanceOf: 'prestatie in deze partij ≈ {elo} Elo',
+    performanceTitle:
+      'Wat de zetten van deze partij waard zijn, niet je rating. Eén blunder verliest een goed gespeelde partij, en een zwakke tegenstander flatteert de meting.',
     import: 'Een partij importeren',
     importPlaceholder: 'Plak hier een PGN, een FEN of een zettenlijst…',
     analyse: 'Analyse starten',
@@ -1254,6 +1376,10 @@ export const nl: Traduction = {
     offline: 'Offline',
   },
 
+  password: {
+    serverUnreachable: 'De server is niet bereikbaar.',
+  },
+
   profile: {
     title: 'Profiel',
     rating: 'Rating',
@@ -1279,6 +1405,7 @@ export const nl: Traduction = {
     ratingHistoryTitle: 'Verloop van je rating',
     recentGames: 'Recente partijen',
     noGameSaved: 'Geen partij bewaard',
+    halfMoves: '{n} halve zetten',
     analyseThisGame: 'Deze partij analyseren',
     analyseAgainst: 'Partij tegen {adversaire} analyseren',
     collapseList: 'Lijst inklappen',
@@ -1768,6 +1895,10 @@ export const nl: Traduction = {
     share: 'Delen',
   },
 
+  reset: {
+    serverUnreachable: 'De server is niet bereikbaar.',
+  },
+
   tournament: {
     streakDoubled: '{n} zeges op rij: punten tellen dubbel',
     notFound: 'Arena niet gevonden',
@@ -2064,6 +2195,7 @@ export const nl: Traduction = {
     doorComputer: 'Speel tegen de computer',
     createAccount: 'Account aanmaken',
     community: 'Gemeenschap',
+    serverDown: 'De server is niet bereikbaar.',
     changeAvatar: 'Avatar wijzigen',
     yourAvatar: 'Je avatar',
     sendFailed: 'Versturen mislukt.',
@@ -2101,6 +2233,8 @@ export const nl: Traduction = {
     halfMovesGames: '{n} partijen',
     announceSend: 'Versturen',
     notFound: 'Deze pagina bestaat niet',
+    tryAgain: 'Probeer het zo nog eens.',
+    serverDown: 'De server is niet bereikbaar.',
     modeComputer: 'Tegen de computer',
     modeCorrespondence: 'Correspondentie',
     paceRapid: 'Rapid',

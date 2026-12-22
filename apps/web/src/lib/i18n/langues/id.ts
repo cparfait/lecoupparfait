@@ -131,6 +131,25 @@ export const id: Traduction = {
     dailyNeedsAccount: 'Perlu akun gratis — akun itu menyimpan rentetan harimu',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · no. {niveau}',
+    notFound: 'Lawan tidak ditemukan',
+    metaTitle: '{nom} — lawan buatan',
+    all: 'Semua lawan',
+    galleryIntro:
+      'Tujuh karakter di {total} level. Masing-masing menilai langkah dengan caranya, dan halamannya menunjukkan angka serta cara mengalahkannya.',
+    whereYouMeet: 'Di mana bertemu',
+    atLevel: 'Di level {numeros} dari {total}, yaitu {min} Elo.',
+    atLevels: 'Di level {numeros} dari {total}, yaitu {min} sampai {max} Elo.',
+    playAgainst: 'Main lawan {nom}',
+    character: 'Wataknya',
+    characterHint:
+      'Yang ditambahkan atau dikurangi penilaiannya pada satu langkah, dalam perseratus pion. Angka inilah yang membuatnya bermain begitu.',
+    noBias:
+      'Tanpa kecenderungan di sumbu mana pun. Satu-satunya yang begitu, dan karena itu sangat merepotkan.',
+    howToBeat: 'Cara mengalahkannya',
+  },
+
   credits: {
     title: 'Kredit & lisensi',
   },
@@ -341,7 +360,13 @@ export const id: Traduction = {
 
   friendGame: {
     title: 'Main melawan seseorang',
+    spectating: 'Kamu menonton partai ini. Kamu bisa menulis di obrolan, tetapi tidak bermain.',
+    spectatingWithOthers:
+      'Kamu menonton partai ini, penonton: {n}. Kamu bisa menulis di obrolan, tetapi tidak bermain.',
     introLive: 'Pilih waktu, lalu kirim tautan atau tantang kontakmu.',
+    introDays:
+      'Satu langkah tiap {jours} hari. Kalian berdua perlu akun: partainya harus bisa menunggu.',
+    introOneDay: 'Satu langkah sehari. Kalian berdua perlu akun: partainya harus bisa menunggu.',
     timeControl: 'Kontrol waktu',
     timeControlHint: '“3 | 2” berarti 3 menit di awal dan tambahan 2 detik tiap langkahmu.',
     orOverDays: 'Atau selama beberapa hari',
@@ -349,8 +374,18 @@ export const id: Traduction = {
     dayUnit: '{n} h',
     sendLink: 'Kirim tautan partai',
     sendLinkDetail: 'Partai dengan siapa saja. Lawan tidak perlu akun: klik lalu main.',
+    sendLinkImpossible: 'Untuk partai beberapa hari, pilih seseorang dari daftarmu.',
+    inviteSomeone: 'Undang seseorang',
+    inviteSomeoneDetail: 'Kirim tautanmu: setelah mendaftar kalian langsung berteman.',
+    signInToChallenge: 'Masuk untuk menantang teman',
+    signInToChallengeDetail:
+      'Tanpa akun partai lewat tautan berjalan baik, tetapi tidak ada daftar teman.',
     yourFriends: 'Temanmu',
     nobodyYet: 'belum ada',
+    manageBook: 'Kelola daftar',
+    emptyBookBefore: 'Daftarmu kosong. Kirim tautan undangan atau',
+    emptyBookLink: 'cari seseorang menurut nama',
+    emptyBookAfter: 'jika sudah punya akun.',
     online: 'daring',
     offline: 'luring',
     challenge: 'Tantang',
@@ -358,19 +393,38 @@ export const id: Traduction = {
     colourRandom: 'Acak',
     colourWhite: 'Putih',
     colourBlack: 'Hitam',
+    colourNote: 'Lawan mendapat warna lainnya. Setelah partai dibuka, warnanya tetap.',
+    guestName: 'Namamu (opsional)',
+    guestNameHint: 'Hanya agar lawan tahu siapa yang dihadapi.',
     ratedLabel: 'Partai berperingkat',
+    ratedHint: 'Peringkat kedua pemain akan diperbarui. Keduanya perlu akun.',
+    noAccountBefore:
+      'Kamu bermain tanpa akun: partainya berjalan, tetapi tidak dihitung dan tidak bisa dicari nanti.',
+    noAccountLink: 'Masuk atau buat akun',
+    noAccountAfter: '— satu nama, satu kata sandi, selesai.',
+    categoryNote:
+      'Kategori bergantung pada lamanya partai empat puluh langkah: di bawah tiga menit bullet, di bawah delapan kilat, di bawah dua puluh lima cepat, lebih dari itu klasik. Masing-masing punya peringkat sendiri.',
     ready: 'Partai siap',
     readyHint: 'Kirim tautan ini ke lawanmu. Partai mulai begitu dibuka.',
     enterGame: 'Masuk ke partai',
     rated: 'Berperingkat',
     casual: 'Persahabatan',
+    shareTitle: 'Partai catur di Le Coup Parfait',
     shareText: 'Ayo main satu partai!',
+    inviteTitle: 'Temui aku di Le Coup Parfait',
+    inviteText: 'Ayo main catur denganku.',
     linkCopied: 'Tautan disalin',
     linkCopiedHint: 'Kirim ke lawanmu.',
+    inviteCopied: 'Tautan undangan disalin',
     copyFailed: 'Gagal menyalin',
+    copyFailedHint: 'Pilih tautannya dan salin secara manual.',
+    challengeFailed: 'Tantangan gagal.',
     challengeSent: 'Tantangan dikirim ke {pseudo}.',
     challengeSentHint: 'Menunggu jawaban.',
+    createFailed: 'Partai tidak bisa dibuat.',
     started: 'Partai dimulai.',
+    startedHint: 'Warna sudah diundi.',
+    serverUnreachable: 'Server tidak bisa dihubungi.',
   },
 
   board3d: {
@@ -489,6 +543,10 @@ export const id: Traduction = {
     gamesAndWinRate: '{n} partai · {taux}% menang',
   },
 
+  verify: {
+    serverUnreachable: 'Server tidak bisa dihubungi.',
+  },
+
   game: {
     timeLeftOf: 'Sisa waktu {nom}',
     writesToYou: '{nom} mengirimimu pesan',
@@ -576,32 +634,95 @@ export const id: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\natau PGN lengkap, atau posisi FEN.',
+    doneServer: 'Analisis selesai (mesin server).',
+    doneBrowser: 'Analisis selesai (mesin browser).',
+    engineServer: 'Stockfish di server',
+    engineBrowser: 'Stockfish di browser',
     hideWhy: 'Sembunyikan',
     why: 'Mengapa?',
+    winLossPoints: '−{n} poin',
     pageTitle: 'Analisis dengan penjelasan',
     tagShort: 'Langkah demi langkah: apa yang mengubah partai dan mana yang terbaik.',
+    moveLine: 'Langkah {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} poin kemenangan',
+    tagLong:
+      'Tempel partai dan lihat langkah demi langkah apa yang membalikkannya: langkah terbaik di papan dan alasannya.',
+    noMove: 'Tidak ada langkah yang dikenali.',
+    noMoveHint: 'Tempel PGN, FEN, atau daftar langkah.',
+    failed: 'Analisis gagal.',
+    tryAgainSoon: 'Coba lagi sebentar.',
+    notFound: 'Analisis tidak ditemukan.',
+    notFoundHint: 'Mungkin sudah dihapus.',
+    reopenFailed: 'Analisis itu tidak bisa dibuka.',
+    handedOverEmpty: 'Partai yang diterima tidak berisi langkah.',
+    handedOverEmptyHint: 'Tempel PGN secara manual atau main satu partai lagi.',
+    clipboardUnavailable: 'Papan klip tidak tersedia.',
+    clipboardUnavailableHint: 'Tempel teksnya secara manual.',
     onlineGames: 'Partai daringmu',
     onlineGamesHint:
       'Chess.com atau Lichess, cukup dengan nama pengguna. Tidak perlu akun di sini, dan tidak ada yang disimpan.',
     gameToAnalyse: 'Partai untuk dianalisis',
+    halfMoves: '{n} setengah langkah',
     pastePlaceholder: 'Tempel PGN, daftar langkah, atau FEN',
     whichSide: 'Kamu di pihak mana?',
     neitherSide: 'Bukan keduanya',
+    sideHint: 'Penjelasan ditujukan ke pemain ini, juga pada langkah lawannya.',
     depthLabel: 'Kedalaman analisis',
+    depthHint:
+      'Lebih dalam = lebih andal tetapi lebih lambat. 18 cukup untuk kesalahan pemain klub; 24 untuk membedakan dua langkah bagus.',
+    handedOverReady:
+      'Partaimu siap dan warnamu sudah diatur. Sesuaikan kedalaman kalau mau, lalu mulai analisis.',
+    sharedServer:
+      'Mesin memeriksa tiap posisi di server bersama: sekitar tiga puluh detik per partai. Gratis dan tanpa batas, tetapi mesinnya hanya satu.',
+    phasePositionsServer: 'Menilai posisi (mesin server)',
+    phasePositionsBrowser: 'Menilai posisi (mesin browser)',
+    phaseWriting: 'Menulis penjelasan',
     abort: 'Batalkan analisis',
+    engineNote:
+      'Pertama dipakai Stockfish di server. Kalau tidak tersedia, analisis berlanjut di browsermu, sedikit lebih dangkal.',
+    pgnEvent: 'Analisis Le Coup Parfait',
+    pgnCopied: 'PGN disalin',
+    pgnCopiedHint: 'Tempel di mana saja: catatannya ikut.',
+    copyRefused: 'Browser menolak penyalinan',
+    copyRefusedHint: 'Gunakan “PGN” untuk filenya.',
+    imageFailed: 'Gambar tidak bisa dibuat',
+    imageFailedHint: 'Browser tidak bisa menggambar posisinya.',
+    imageSaved: 'Gambar disimpan',
+    imageSavedHint: 'Posisinya, dengan langkah terakhir ditandai.',
     gameResult: 'Hasil partai',
+    backToDashboard: 'Kembali ke ringkasan: kurva, alternatif, momen kunci',
+    stepByStepTitle: 'Langkah demi langkah: satu papan, satu kalimat, satu tombol',
     stepByStep: 'Langkah demi langkah',
     voiceOn: 'Nyalakan suara',
     voiceOff: 'Matikan suara',
+    copyPgnTitle: 'Salin PGN bercatatan untuk dianalisis di tempat lain',
+    downloadPgnTitle: 'Unduh partai bercatatan sebagai PGN',
+    saveImageTitle: 'Simpan posisi sebagai gambar PNG',
     analyseAGame: 'Analisis partai',
     otherGame: 'Partai lain',
     recommendedLine: 'Varian yang disarankan',
+    notReplayable:
+      'Langkah itu tidak bisa dimainkan ulang di posisi ini: penjelasannya akan mengada-ada.',
     whatYouCouldPlay: 'Yang bisa kamu mainkan',
+    rankTitle: 'Langkah peringkat {rang} dari {total} menurut mesin',
+    moveNotationTitle: 'Langkah dalam notasi catur',
+    scoreTitle: 'Penilaian setelah langkah ini, dalam pion. Positif: putih lebih baik.',
+    engineLineTitle: 'Varian yang diharapkan mesin: {coups}',
+    playedTitle: 'Langkah yang kamu mainkan di partai',
     played: 'dimainkan',
+    bestTitle: 'Pilihan pertama mesin di posisi ini: yang seharusnya dimainkan',
     best: 'terbaik',
     summary: 'Ringkasan partai',
     accuracy: 'akurasi',
+    noTurningPoint:
+      'Tidak ada langkah yang membalikkan partai: keunggulan tidak pernah tiba-tiba berpindah.',
     keyMoments: 'Momen penting',
+    winner: 'Pemenang partai',
+    averageLossOf: 'kehilangan rata-rata: {acpl} per seratus pion ·',
+    performanceOf: 'performa di partai ini ≈ {elo} Elo',
+    performanceTitle:
+      'Nilai langkah-langkah di partai ini, bukan peringkatmu. Satu blunder cukup untuk kalah di partai yang bagus, dan lawan lemah mempercantik angkanya.',
     analyse: 'Mulai analisis',
     analysing: 'Menganalisis…',
     bestMove: 'Langkah terbaik',
@@ -1167,6 +1288,10 @@ export const id: Traduction = {
     offline: 'Luring',
   },
 
+  password: {
+    serverUnreachable: 'Server tidak bisa dihubungi.',
+  },
+
   profile: {
     eloAndPeak: 'Elo {elo} · tertinggi {record}',
     statistics: 'Statistik',
@@ -1183,6 +1308,7 @@ export const id: Traduction = {
     ratingHistoryTitle: 'Perkembangan peringkat',
     recentGames: 'Partai terbaru',
     noGameSaved: 'Tidak ada partai tersimpan',
+    halfMoves: '{n} setengah langkah',
     analyseThisGame: 'Analisis partai ini',
     analyseAgainst: 'Analisis partai melawan {adversaire}',
     collapseList: 'Ciutkan daftar',
@@ -1660,6 +1786,10 @@ export const id: Traduction = {
     share: 'Bagikan',
   },
 
+  reset: {
+    serverUnreachable: 'Server tidak bisa dihubungi.',
+  },
+
   tournament: {
     streakDoubled: '{n} kemenangan beruntun: poin dua kali lipat',
     notFound: 'Arena tidak ditemukan',
@@ -1952,6 +2082,7 @@ export const id: Traduction = {
     doorComputer: 'Main melawan komputer',
     createAccount: 'Buat akun',
     community: 'Komunitas',
+    serverDown: 'Server tidak bisa dihubungi.',
     changeAvatar: 'Ganti avatar',
     yourAvatar: 'Avatarmu',
     sendFailed: 'Pengiriman gagal.',
@@ -1989,6 +2120,8 @@ export const id: Traduction = {
     halfMovesGames: '{n} partai',
     announceSend: 'Kirim',
     notFound: 'Halaman ini tidak ada',
+    tryAgain: 'Coba lagi sebentar.',
+    serverDown: 'Server tidak bisa dihubungi.',
     modeComputer: 'Melawan komputer',
     modeCorrespondence: 'Korespondensi',
     paceRapid: 'Cepat',

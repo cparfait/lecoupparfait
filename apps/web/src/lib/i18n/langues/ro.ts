@@ -161,6 +161,24 @@ export const ro: Traduction = {
     dailyNeedsAccount: 'Necesită un cont gratuit — el îți ține seria de zile',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · nr. {niveau}',
+    notFound: 'Adversarul nu a fost găsit',
+    metaTitle: '{nom} — adversar artificial',
+    all: 'Toți adversarii',
+    galleryIntro:
+      'Șapte personaje pe {total} niveluri. Fiecare evaluează mutările în felul lui, iar pagina lui arată cifrele și cum îl învingi.',
+    whereYouMeet: 'Unde îl întâlnești',
+    atLevel: 'La nivelul {numeros} din {total}, adică {min} Elo.',
+    atLevels: 'La nivelurile {numeros} din {total}, adică între {min} și {max} Elo.',
+    playAgainst: 'Joacă împotriva lui {nom}',
+    character: 'Caracterul lui',
+    characterHint:
+      'Cât adaugă sau scade evaluarea lui la o mutare, în sutimi de pion. Numărul acesta îl face să joace așa.',
+    noBias: 'Nicio înclinație, pe nicio axă. E singurul din grup, de aceea e atât de incomod.',
+    howToBeat: 'Cum îl învingi',
+  },
+
   credits: {
     title: 'Mulțumiri și licențe',
   },
@@ -371,7 +389,14 @@ export const ro: Traduction = {
 
   friendGame: {
     title: 'Joacă împotriva cuiva',
+    spectating: 'Privești această partidă. Poți scrie în chat, dar nu poți juca.',
+    spectatingWithOthers:
+      'Privești această partidă, spectatori: {n}. Poți scrie în chat, dar nu poți juca.',
     introLive: 'Alege un ritm, apoi trimite un link sau provoacă pe cineva din contacte.',
+    introDays:
+      'O mutare la {jours} zile. Amândoi aveți nevoie de cont: partida trebuie să vă poată aștepta.',
+    introOneDay:
+      'O mutare pe zi. Amândoi aveți nevoie de cont: partida trebuie să vă poată aștepta.',
     timeControl: 'Ritm',
     timeControlHint:
       '„3 | 2” înseamnă 3 minute la început și 2 secunde în plus la fiecare mutare a ta.',
@@ -380,8 +405,18 @@ export const ro: Traduction = {
     dayUnit: '{n} z',
     sendLink: 'Trimite un link de partidă',
     sendLinkDetail: 'O partidă cu oricine. Adversarul nu are nevoie de cont: apasă și joacă.',
+    sendLinkImpossible: 'Pentru mai multe zile trebuie să alegi pe cineva din lista ta.',
+    inviteSomeone: 'Invită pe cineva',
+    inviteSomeoneDetail: 'Trimite linkul tău: se înscrie și sunteți deja prieteni.',
+    signInToChallenge: 'Conectează-te ca să provoci un prieten',
+    signInToChallengeDetail:
+      'Fără cont, partida prin link merge foarte bine, dar nu există listă de prieteni.',
     yourFriends: 'Prietenii tăi',
     nobodyYet: 'încă nimeni',
+    manageBook: 'Gestionează lista',
+    emptyBookBefore: 'Lista ta e goală. Trimite linkul de invitație sau',
+    emptyBookLink: 'caută pe cineva după nume',
+    emptyBookAfter: '(dacă are deja cont).',
     online: 'online',
     offline: 'offline',
     challenge: 'Provoacă',
@@ -389,19 +424,38 @@ export const ro: Traduction = {
     colourRandom: 'Aleatoriu',
     colourWhite: 'Alb',
     colourBlack: 'Negru',
+    colourNote:
+      'Adversarul primește cealaltă culoare. După deschiderea partidei, nu se mai schimbă.',
+    guestName: 'Numele tău (opțional)',
+    guestNameHint: 'Doar ca adversarul să știe cu cine joacă.',
     ratedLabel: 'Partidă cu rating',
+    ratedHint: 'Se actualizează ambele ratinguri. Amândoi au nevoie de cont.',
+    noAccountBefore: 'Joci fără cont: partida merge, dar nu contează și nu poate fi regăsită.',
+    noAccountLink: 'Conectează-te sau creează un cont',
+    noAccountAfter: '— un nume, o parolă și gata.',
+    categoryNote:
+      'Categoria depinde de cât ar dura o partidă de patruzeci de mutări: sub trei minute bullet, sub opt blitz, sub douăzeci și cinci rapid, peste clasic. Fiecare are ratingul ei.',
     ready: 'Partida e gata',
     readyHint: 'Trimite linkul adversarului. Partida începe imediat ce îl deschide.',
     enterGame: 'Intră în partidă',
     rated: 'Cu rating',
     casual: 'Amicală',
+    shareTitle: 'O partidă de șah pe Le Coup Parfait',
     shareText: 'Hai la o partidă!',
+    inviteTitle: 'Vino cu mine pe Le Coup Parfait',
+    inviteText: 'Hai să jucăm șah.',
     linkCopied: 'Link copiat',
     linkCopiedHint: 'Trimite-l adversarului.',
+    inviteCopied: 'Link de invitație copiat',
     copyFailed: 'Nu s-a putut copia',
+    copyFailedHint: 'Selectează linkul și copiază-l manual.',
+    challengeFailed: 'Provocarea a eșuat.',
     challengeSent: 'Provocare trimisă către {pseudo}.',
     challengeSentHint: 'Se așteaptă răspunsul.',
+    createFailed: 'Partida nu a putut fi creată.',
     started: 'Partida a început.',
+    startedHint: 'Culorile au fost trase la sorți.',
+    serverUnreachable: 'Serverul nu poate fi contactat.',
   },
 
   board3d: {
@@ -520,6 +574,10 @@ export const ro: Traduction = {
     gamesAndWinRate: 'Partide: {n} · victorii: {taux}%',
   },
 
+  verify: {
+    serverUnreachable: 'Serverul nu poate fi contactat.',
+  },
+
   game: {
     timeLeftOf: 'Timp rămas pentru {nom}',
     writesToYou: '{nom} îți scrie',
@@ -619,33 +677,95 @@ export const ro: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\nsau un PGN complet, sau o poziție FEN.',
+    doneServer: 'Analiză terminată (motorul de pe server).',
+    doneBrowser: 'Analiză terminată (motorul din browser).',
+    engineServer: 'Stockfish pe server',
+    engineBrowser: 'Stockfish în browser',
     hideWhy: 'Ascunde',
     why: 'De ce?',
+    winLossPoints: '−{n} pct.',
     title: 'Analiză',
     pageTitle: 'Analiza, explicată',
     tagShort: 'Mutare cu mutare: ce a schimbat partida și ce era mai bine.',
+    moveLine: 'Mutarea {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} puncte de câștig',
+    tagLong:
+      'Lipește o partidă și află, mutare cu mutare, ce a întors-o: cea mai bună mutare pe tablă și motivul explicat.',
+    noMove: 'Nicio mutare recunoscută.',
+    noMoveHint: 'Lipește un PGN, un FEN sau o listă de mutări.',
+    failed: 'Analiza a eșuat.',
+    tryAgainSoon: 'Încearcă din nou imediat.',
+    notFound: 'Analiza nu a fost găsită.',
+    notFoundHint: 'Poate a fost ștearsă.',
+    reopenFailed: 'Analiza nu a putut fi redeschisă.',
+    handedOverEmpty: 'Partida primită nu conținea mutări.',
+    handedOverEmptyHint: 'Lipește PGN-ul manual sau mai joacă o partidă.',
+    clipboardUnavailable: 'Clipboardul nu este disponibil.',
+    clipboardUnavailableHint: 'Lipește textul manual.',
     onlineGames: 'Partidele tale online',
     onlineGamesHint:
       'Chess.com sau Lichess, doar cu numele de utilizator. Nu ai nevoie de cont aici și nu se păstrează nimic.',
     gameToAnalyse: 'Partida de analizat',
+    halfMoves: '{n} semimutări',
     pastePlaceholder: 'Lipește un PGN, o listă de mutări sau un FEN',
     whichSide: 'De ce parte ești?',
     neitherSide: 'Niciuna',
+    sideHint: 'Explicațiile i se adresează acestui jucător, și la mutările adversarului.',
     depthLabel: 'Adâncimea analizei',
+    depthHint:
+      'Mai adânc = mai sigur, dar mai lent. 18 ajunge pentru greșelile unui jucător de club; 24 pentru a separa două mutări bune.',
+    handedOverReady:
+      'Partida ta e gata, cu culoarea ta setată. Reglează adâncimea dacă vrei și pornește analiza.',
+    sharedServer:
+      'Motorul analizează fiecare poziție pe un server comun: cam treizeci de secunde de partidă. Gratuit și fără limită, dar e o singură mașină.',
+    phasePositionsServer: 'Se evaluează pozițiile (motorul de pe server)',
+    phasePositionsBrowser: 'Se evaluează pozițiile (motorul din browser)',
+    phaseWriting: 'Se scriu explicațiile',
     abort: 'Abandonează analiza',
+    engineNote:
+      'Analiza folosește întâi Stockfish de pe server. Dacă nu e disponibil, continuă în browserul tău, puțin mai puțin adânc.',
+    pgnEvent: 'Analiză Le Coup Parfait',
+    pgnCopied: 'PGN copiat',
+    pgnCopiedHint: 'Lipește-l unde vrei: conține adnotările.',
+    copyRefused: 'Browserul a refuzat copierea',
+    copyRefusedHint: 'Folosește „PGN” pentru fișier.',
+    imageFailed: 'Imaginea nu a reușit',
+    imageFailedHint: 'Browserul nu a putut desena poziția.',
+    imageSaved: 'Imagine salvată',
+    imageSavedHint: 'Poziția, cu ultima mutare marcată.',
     gameResult: 'Rezultatul partidei',
+    backToDashboard: 'Înapoi la panou: curbă, alternative, momente-cheie',
+    stepByStepTitle: 'Pas cu pas: o tablă, o frază, un buton',
     stepByStep: 'Pas cu pas',
     voiceOn: 'Pornește vocea',
     voiceOff: 'Oprește vocea',
+    copyPgnTitle: 'Copiază PGN-ul adnotat ca să-l analizezi în altă parte',
+    downloadPgnTitle: 'Descarcă partida adnotată în PGN',
+    saveImageTitle: 'Salvează poziția ca imagine PNG',
     analyseAGame: 'Analizează o partidă',
     otherGame: 'Altă partidă',
     recommendedLine: 'Varianta recomandată',
+    notReplayable: 'Mutarea nu poate fi rejucată în această poziție: explicația ar fi inventată.',
     whatYouCouldPlay: 'Ce ai fi putut juca',
+    rankTitle: 'Mutarea nr. {rang} din {total} după motor',
+    moveNotationTitle: 'Mutarea, în notație de șah',
+    scoreTitle: 'Evaluarea după această mutare, în pioni. Pozitivă: albul stă mai bine.',
+    engineLineTitle: 'Varianta așteptată de motor: {coups}',
+    playedTitle: 'Mutarea pe care ai jucat-o în partidă',
     played: 'jucată',
+    bestTitle: 'Prima alegere a motorului în această poziție: cea de jucat',
     best: 'cea mai bună',
     summary: 'Bilanțul partidei',
     accuracy: 'Precizie',
+    noTurningPoint:
+      'Nicio mutare nu a întors partida: avantajul nu a trecut brusc de cealaltă parte.',
     keyMoments: 'Momente-cheie',
+    winner: 'Câștigătorul partidei',
+    averageLossOf: 'pierdere medie: {acpl} sutimi de pion ·',
+    performanceOf: 'performanța în această partidă ≈ {elo} Elo',
+    performanceTitle:
+      'Cât valorează mutările din această partidă, nu ratingul tău. O singură gafă pierde o partidă bine jucată, iar un adversar slab înfrumusețează măsura.',
     import: 'Importă o partidă',
     importPlaceholder: 'Lipește aici un PGN, un FEN sau o listă de mutări…',
     analyse: 'Pornește analiza',
@@ -1259,6 +1379,10 @@ export const ro: Traduction = {
     offline: 'Offline',
   },
 
+  password: {
+    serverUnreachable: 'Serverul nu poate fi contactat.',
+  },
+
   profile: {
     title: 'Profil',
     rating: 'Clasament',
@@ -1284,6 +1408,7 @@ export const ro: Traduction = {
     ratingHistoryTitle: 'Evoluția ratingului',
     recentGames: 'Partide recente',
     noGameSaved: 'Nicio partidă salvată',
+    halfMoves: '{n} semimutări',
     analyseThisGame: 'Analizează această partidă',
     analyseAgainst: 'Analizează partida cu {adversaire}',
     collapseList: 'Restrânge lista',
@@ -1764,6 +1889,10 @@ export const ro: Traduction = {
     share: 'Distribuie',
   },
 
+  reset: {
+    serverUnreachable: 'Serverul nu poate fi contactat.',
+  },
+
   tournament: {
     streakDoubled: '{n} victorii la rând: puncte duble',
     notFound: 'Arena nu a fost găsită',
@@ -2058,6 +2187,7 @@ export const ro: Traduction = {
     doorComputer: 'Joacă împotriva calculatorului',
     createAccount: 'Creează un cont',
     community: 'Comunitate',
+    serverDown: 'Serverul nu poate fi contactat.',
     changeAvatar: 'Schimbă avatarul',
     yourAvatar: 'Avatarul tău',
     sendFailed: 'Trimiterea a eșuat.',
@@ -2095,6 +2225,8 @@ export const ro: Traduction = {
     halfMovesGames: 'Partide: {n}',
     announceSend: 'Trimite',
     notFound: 'Această pagină nu există',
+    tryAgain: 'Încearcă din nou imediat.',
+    serverDown: 'Serverul nu poate fi contactat.',
     modeComputer: 'Împotriva calculatorului',
     modeCorrespondence: 'Corespondență',
     paceRapid: 'Rapid',

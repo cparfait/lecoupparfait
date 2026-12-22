@@ -131,6 +131,24 @@ export const ca: Traduction = {
     dailyNeedsAccount: 'Demana un compte gratuït: guarda la teva ratxa de dies',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · núm. {niveau}',
+    notFound: 'Rival no trobat',
+    metaTitle: '{nom} — rival artificial',
+    all: 'Tots els rivals',
+    galleryIntro:
+      'Set personatges en {total} nivells. Cadascun valora les jugades a la seva manera, i la seva fitxa mostra els números i com guanyar-lo.',
+    whereYouMeet: "On te'l trobes",
+    atLevel: 'Al nivell {numeros} de {total}, és a dir {min} Elo.',
+    atLevels: 'Als nivells {numeros} de {total}, de {min} a {max} Elo.',
+    playAgainst: 'Jugar contra {nom}',
+    character: 'El seu caràcter',
+    characterHint:
+      'El que la seva avaluació suma o resta a una jugada, en centèsimes de peó. És el número que el fa jugar així.',
+    noBias: "Cap inclinació, en cap eix. És l'únic del grup, i per això és tan incòmode.",
+    howToBeat: 'Com guanyar-lo',
+  },
+
   credits: {
     title: 'Crèdits i llicències',
   },
@@ -340,7 +358,14 @@ export const ca: Traduction = {
 
   friendGame: {
     title: 'Jugar contra algú',
+    spectating: 'Estàs mirant aquesta partida. Pots escriure al xat, però no jugar.',
+    spectatingWithOthers:
+      'Estàs mirant aquesta partida; espectadors: {n}. Pots escriure al xat, però no jugar.',
     introLive: 'Tria un ritme i envia un enllaç o repta un contacte.',
+    introDays:
+      'Una jugada cada {jours} dies. Tots dos necessiteu compte: la partida us ha de poder esperar.',
+    introOneDay:
+      'Una jugada al dia. Tots dos necessiteu compte: la partida us ha de poder esperar.',
     timeControl: 'Ritme de joc',
     timeControlHint: '«3 | 2» vol dir 3 minuts al començament i 2 segons més per cada jugada teva.',
     orOverDays: 'O durant uns quants dies',
@@ -348,8 +373,18 @@ export const ca: Traduction = {
     dayUnit: '{n} d',
     sendLink: 'Envia un enllaç de partida',
     sendLinkDetail: 'Una partida amb qui vulguis. El rival no necessita compte: clica i juga.',
+    sendLinkImpossible: 'Per a uns quants dies, has de triar algú de la teva llista.',
+    inviteSomeone: 'Convida algú',
+    inviteSomeoneDetail: 'Envia el teu enllaç: es registra i ja sou amics.',
+    signInToChallenge: 'Inicia la sessió per reptar un amic',
+    signInToChallengeDetail:
+      "Sense compte, la partida per enllaç va molt bé, però no hi ha llista d'amics.",
     yourFriends: 'Els teus amics',
     nobodyYet: 'ningú encara',
+    manageBook: 'Gestionar la llista',
+    emptyBookBefore: "La teva llista és buida. Envia l'enllaç d'invitació o",
+    emptyBookLink: 'busca algú pel nom',
+    emptyBookAfter: 'si ja té compte.',
     online: 'en línia',
     offline: 'desconnectat',
     challenge: 'Repta',
@@ -357,19 +392,38 @@ export const ca: Traduction = {
     colourRandom: 'Atzar',
     colourWhite: 'Blanques',
     colourBlack: 'Negres',
+    colourNote: "El rival porta l'altre color. Un cop oberta la partida, ja no canvia.",
+    guestName: 'El teu nom (opcional)',
+    guestNameHint: 'Només perquè el rival sàpiga amb qui juga.',
     ratedLabel: 'Partida puntuada',
+    ratedHint: "S'actualitzaran les dues puntuacions. Tots dos necessiten compte.",
+    noAccountBefore:
+      'Jugues sense compte: la partida funcionarà, però no comptarà ni es podrà recuperar.',
+    noAccountLink: 'Inicia la sessió o crea un compte',
+    noAccountAfter: '— un nom, una contrasenya i ja està.',
+    categoryNote:
+      'La categoria depèn del que duraria una partida de quaranta jugades: menys de tres minuts bullet, menys de vuit blitz, menys de vint-i-cinc ràpida, més clàssica. Cadascuna té la seva puntuació.',
     ready: 'La partida està a punt',
     readyHint: "Envia aquest enllaç al rival. La partida comença quan l'obri.",
     enterGame: 'Entra a la partida',
     rated: 'Puntuada',
     casual: 'Amistosa',
+    shareTitle: "Una partida d'escacs a Le Coup Parfait",
     shareText: 'Vine a jugar una partida!',
+    inviteTitle: 'Vine amb mi a Le Coup Parfait',
+    inviteText: 'Vine a jugar a escacs amb mi.',
     linkCopied: 'Enllaç copiat',
     linkCopiedHint: "Envia'l al teu rival.",
+    inviteCopied: "Enllaç d'invitació copiat",
     copyFailed: 'No s’ha pogut copiar',
+    copyFailedHint: "Selecciona l'enllaç i copia'l a mà.",
+    challengeFailed: 'El repte ha fallat.',
     challengeSent: 'Desafiament enviat a {pseudo}.',
     challengeSentHint: 'Esperant la resposta.',
+    createFailed: "No s'ha pogut crear la partida.",
     started: 'Partida començada.',
+    startedHint: "Els colors s'han sortejat.",
+    serverUnreachable: 'No es pot contactar amb el servidor.',
   },
 
   board3d: {
@@ -487,6 +541,10 @@ export const ca: Traduction = {
     gamesAndWinRate: '{n} partides · {taux}% de victòries',
   },
 
+  verify: {
+    serverUnreachable: 'No es pot contactar amb el servidor.',
+  },
+
   game: {
     timeLeftOf: 'Temps restant de {nom}',
     writesToYou: '{nom} t’escriu',
@@ -574,32 +632,96 @@ export const ca: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\no un PGN complet, o una posició FEN.',
+    doneServer: 'Anàlisi acabada (motor del servidor).',
+    doneBrowser: 'Anàlisi acabada (motor del navegador).',
+    engineServer: 'Stockfish al servidor',
+    engineBrowser: 'Stockfish al navegador',
     hideWhy: 'Amagar',
     why: 'Per què?',
+    winLossPoints: '−{n} pts',
     pageTitle: "L'anàlisi, explicada",
     tagShort: 'Jugada a jugada, què va canviar la partida i quina era la millor.',
+    moveLine: 'Jugada {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} punts de victòria',
+    tagLong:
+      'Enganxa una partida i descobreix, jugada a jugada, què la va girar: la millor jugada al tauler i el motiu explicat.',
+    noMove: 'Cap jugada reconeguda.',
+    noMoveHint: 'Enganxa un PGN, un FEN o una llista de jugades.',
+    failed: "L'anàlisi ha fallat.",
+    tryAgainSoon: "Torna-ho a provar d'aquí a un moment.",
+    notFound: 'Anàlisi no trobada.',
+    notFoundHint: "Potser s'ha esborrat.",
+    reopenFailed: "No s'ha pogut reobrir aquesta anàlisi.",
+    handedOverEmpty: 'La partida rebuda no tenia jugades.',
+    handedOverEmptyHint: 'Enganxa el PGN a mà o juga una altra partida.',
+    clipboardUnavailable: 'El porta-retalls no està disponible.',
+    clipboardUnavailableHint: 'Enganxa el text a mà.',
     onlineGames: 'Les teves partides en línia',
     onlineGamesHint:
       "Chess.com o Lichess, només amb el nom d'usuari. Aquí no cal compte i no es desa res.",
     gameToAnalyse: 'Partida per analitzar',
+    halfMoves: '{n} mitges jugades',
     pastePlaceholder: 'Enganxa un PGN, una llista de jugades o un FEN',
     whichSide: 'De quin bàndol ets?',
     neitherSide: 'Cap',
+    sideHint: "Les explicacions s'adreçaran a aquest jugador, també en les jugades del rival.",
     depthLabel: "Profunditat de l'anàlisi",
+    depthHint:
+      "Més profund = més fiable, però més lent. 18 n'hi ha prou per als errors d'un jugador de club; 24 per separar dues bones jugades.",
+    handedOverReady:
+      "La teva partida està a punt, amb el teu color posat. Ajusta la profunditat si vols i engega l'anàlisi.",
+    sharedServer:
+      'El motor analitza cada posició en un servidor compartit: uns trenta segons per partida. És gratis i sense límit, però només hi ha una màquina.',
+    phasePositionsServer: 'Avaluant posicions (motor del servidor)',
+    phasePositionsBrowser: 'Avaluant posicions (motor del navegador)',
+    phaseWriting: 'Escrivint les explicacions',
     abort: "Abandonar l'anàlisi",
+    engineNote:
+      "L'anàlisi fa servir primer l'Stockfish del servidor. Si no està disponible, continua al teu navegador, una mica menys a fons.",
+    pgnEvent: 'Anàlisi de Le Coup Parfait',
+    pgnCopied: 'PGN copiat',
+    pgnCopiedHint: "Enganxa'l on vulguis: porta les anotacions.",
+    copyRefused: 'El navegador ha rebutjat la còpia',
+    copyRefusedHint: 'Fes servir «PGN» per obtenir el fitxer.',
+    imageFailed: "No s'ha pogut fer la imatge",
+    imageFailedHint: 'El navegador no ha volgut dibuixar la posició.',
+    imageSaved: 'Imatge desada',
+    imageSavedHint: "La posició, amb l'última jugada marcada.",
     gameResult: 'Resultat de la partida',
+    backToDashboard: 'Tornar al tauler: corba, alternatives, moments clau',
+    stepByStepTitle: 'Repassar pas a pas: un tauler, una frase, un botó',
     stepByStep: 'Pas a pas',
     voiceOn: 'Activar la veu',
     voiceOff: 'Desactivar la veu',
+    copyPgnTitle: 'Copiar el PGN anotat per analitzar-lo en un altre lloc',
+    downloadPgnTitle: 'Baixar la partida anotada en PGN',
+    saveImageTitle: 'Desar la posició com a imatge PNG',
     analyseAGame: 'Analitzar una partida',
     otherGame: 'Una altra partida',
     recommendedLine: 'Línia recomanada',
+    notReplayable:
+      'Aquesta jugada no es pot repetir en aquesta posició: explicar-la seria inventar.',
     whatYouCouldPlay: 'El que podies haver jugat',
+    rankTitle: 'Jugada núm. {rang} de {total} segons el motor',
+    moveNotationTitle: "La jugada, en notació d'escacs",
+    scoreTitle:
+      "Avaluació després d'aquesta jugada, en peons. Positiva: les blanques estan millor.",
+    engineLineTitle: 'Línia prevista pel motor: {coups}',
+    playedTitle: 'La jugada que vas fer a la partida',
     played: 'jugada',
+    bestTitle: 'La primera opció del motor en aquesta posició: la que calia jugar',
     best: 'millor',
     summary: 'Resum de la partida',
     accuracy: 'precisió',
+    noTurningPoint:
+      "Cap jugada no va girar la partida: l'avantatge no va canviar mai de costat de cop.",
     keyMoments: 'Moments clau',
+    winner: 'Guanyador de la partida',
+    averageLossOf: 'pèrdua mitjana: {acpl} centipeons ·',
+    performanceOf: 'rendiment en aquesta partida ≈ {elo} Elo',
+    performanceTitle:
+      "El que valen les jugades d'aquesta partida, no la teva puntuació. Un sol error greu fa perdre una bona partida, i un rival feble embelleix la mesura.",
     analyse: 'Iniciar l’anàlisi',
     analysing: 'S’està analitzant…',
     bestMove: 'Millor jugada',
@@ -1164,6 +1286,10 @@ export const ca: Traduction = {
     offline: 'Desconnectat',
   },
 
+  password: {
+    serverUnreachable: 'No es pot contactar amb el servidor.',
+  },
+
   profile: {
     eloAndPeak: 'Elo {elo} · rècord {record}',
     statistics: 'Estadístiques',
@@ -1180,6 +1306,7 @@ export const ca: Traduction = {
     ratingHistoryTitle: 'Evolució de la puntuació',
     recentGames: 'Partides recents',
     noGameSaved: 'Cap partida desada',
+    halfMoves: '{n} mitges jugades',
     analyseThisGame: 'Analitzar aquesta partida',
     analyseAgainst: 'Analitza la partida contra {adversaire}',
     collapseList: 'Plega la llista',
@@ -1661,6 +1788,10 @@ export const ca: Traduction = {
     share: 'Compartir',
   },
 
+  reset: {
+    serverUnreachable: 'No es pot contactar amb el servidor.',
+  },
+
   tournament: {
     streakDoubled: '{n} victòries seguides: els punts valen doble',
     notFound: "No s'ha trobat l'arena",
@@ -1952,6 +2083,7 @@ export const ca: Traduction = {
     doorComputer: "Jugar contra l'ordinador",
     createAccount: 'Crear un compte',
     community: 'Comunitat',
+    serverDown: 'No es pot contactar amb el servidor.',
     changeAvatar: "Canviar d'avatar",
     yourAvatar: 'El teu avatar',
     sendFailed: "L'enviament ha fallat.",
@@ -1989,6 +2121,8 @@ export const ca: Traduction = {
     halfMovesGames: '{n} partides',
     announceSend: 'Enviar',
     notFound: 'Aquesta pàgina no existeix',
+    tryAgain: "Torna-ho a provar d'aquí a un moment.",
+    serverDown: 'No es pot contactar amb el servidor.',
     modeComputer: 'Contra l’ordinador',
     modeCorrespondence: 'Correspondència',
     paceRapid: 'Ràpida',

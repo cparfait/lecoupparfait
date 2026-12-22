@@ -158,6 +158,25 @@ export const it: Traduction = {
     dailyNeedsAccount: 'Richiede un account gratuito: conserva la tua serie di giorni',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · n. {niveau}',
+    notFound: 'Avversario non trovato',
+    metaTitle: '{nom} — avversario artificiale',
+    all: 'Tutti gli avversari',
+    galleryIntro:
+      'Sette personaggi su {total} livelli. Ognuno valuta le mosse a modo suo, e la sua scheda mostra i numeri e come batterlo.',
+    whereYouMeet: 'Dove lo incontri',
+    atLevel: 'Al livello {numeros} di {total}, cioè {min} Elo.',
+    atLevels: 'Ai livelli {numeros} di {total}, da {min} a {max} Elo.',
+    playAgainst: 'Gioca contro {nom}',
+    character: 'Il suo carattere',
+    characterHint:
+      'Quanto la sua valutazione aggiunge o toglie a una mossa, in centesimi di pedone. È il numero che lo fa giocare così.',
+    noBias:
+      "Nessuna inclinazione, su nessun asse. È l'unico del gruppo, ed è per questo che è così scomodo.",
+    howToBeat: 'Come batterlo',
+  },
+
   credits: {
     title: 'Crediti e licenze',
   },
@@ -371,7 +390,14 @@ export const it: Traduction = {
 
   friendGame: {
     title: 'Gioca contro qualcuno',
+    spectating: 'Stai guardando questa partita. Puoi scrivere nella chat, ma non giocare.',
+    spectatingWithOthers:
+      'Stai guardando questa partita, spettatori: {n}. Puoi scrivere nella chat, ma non giocare.',
     introLive: 'Scegli una cadenza, poi invia un link o sfida un contatto.',
+    introDays:
+      'Una mossa ogni {jours} giorni. Serve un account a entrambi: la partita deve potervi aspettare.',
+    introOneDay:
+      'Una mossa al giorno. Serve un account a entrambi: la partita deve potervi aspettare.',
     timeControl: 'Cadenza',
     timeControlHint: "«3 | 2» significa 3 minuti all'inizio e 2 secondi in più a ogni tua mossa.",
     orOverDays: 'O su più giorni',
@@ -380,8 +406,18 @@ export const it: Traduction = {
     sendLink: 'Invia un link di partita',
     sendLinkDetail:
       "Una partita con chiunque. All'avversario non serve un account: clicca e gioca.",
+    sendLinkImpossible: 'Su più giorni devi scegliere qualcuno dalla tua rubrica.',
+    inviteSomeone: 'Invita qualcuno',
+    inviteSomeoneDetail: 'Manda il tuo link: si iscrive e siete subito amici.',
+    signInToChallenge: 'Accedi per sfidare un amico',
+    signInToChallengeDetail:
+      "Senza account la partita con link funziona benissimo, ma non c'è una rubrica per gli amici.",
     yourFriends: 'I tuoi amici',
     nobodyYet: 'ancora nessuno',
+    manageBook: 'Gestisci la rubrica',
+    emptyBookBefore: "La tua rubrica è vuota. Manda il link d'invito oppure",
+    emptyBookLink: 'cerca qualcuno per nome',
+    emptyBookAfter: 'se è già iscritto.',
     online: 'online',
     offline: 'offline',
     challenge: 'Sfida',
@@ -389,19 +425,38 @@ export const it: Traduction = {
     colourRandom: 'Casuale',
     colourWhite: 'Bianco',
     colourBlack: 'Nero',
+    colourNote: "L'avversario prende l'altro colore. Una volta aperta la partita, non cambia più.",
+    guestName: 'Il tuo nome (facoltativo)',
+    guestNameHint: "Serve solo a far sapere all'avversario con chi gioca.",
     ratedLabel: 'Partita classificata',
+    ratedHint: 'Verranno aggiornati entrambi i punteggi. Serve un account a tutti e due.',
+    noAccountBefore:
+      'Giochi senza account: la partita funziona, ma non conta e non si ritrova dopo.',
+    noAccountLink: 'Accedi o crea un account',
+    noAccountAfter: '— un nome, una password e basta.',
+    categoryNote:
+      'La categoria dipende da quanto durerebbe una partita di quaranta mosse: meno di tre minuti bullet, meno di otto blitz, meno di venticinque rapid, oltre classica. Ognuna ha il suo punteggio.',
     ready: 'La partita è pronta',
     readyHint: "Invia questo link all'avversario. La partita inizia appena lo apre.",
     enterGame: 'Entra nella partita',
     rated: 'Classificata',
     casual: 'Amichevole',
+    shareTitle: 'Una partita a scacchi su Le Coup Parfait',
     shareText: 'Vieni a giocare una partita!',
+    inviteTitle: 'Raggiungimi su Le Coup Parfait',
+    inviteText: 'Vieni a giocare a scacchi con me.',
     linkCopied: 'Link copiato',
     linkCopiedHint: 'Invialo al tuo avversario.',
+    inviteCopied: "Link d'invito copiato",
     copyFailed: 'Copia non riuscita',
+    copyFailedHint: 'Seleziona il link e copialo a mano.',
+    challengeFailed: 'Sfida non riuscita.',
     challengeSent: 'Sfida inviata a {pseudo}.',
     challengeSentHint: 'In attesa della risposta.',
+    createFailed: 'Impossibile creare la partita.',
     started: 'Partita iniziata.',
+    startedHint: 'I colori sono stati sorteggiati.',
+    serverUnreachable: 'Il server non è raggiungibile.',
   },
 
   board3d: {
@@ -520,6 +575,10 @@ export const it: Traduction = {
     gamesAndWinRate: '{n} partite · {taux}% di vittorie',
   },
 
+  verify: {
+    serverUnreachable: 'Il server non è raggiungibile.',
+  },
+
   game: {
     timeLeftOf: 'Tempo rimasto a {nom}',
     writesToYou: '{nom} ti scrive',
@@ -619,33 +678,97 @@ export const it: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\no un PGN completo, o una posizione FEN.',
+    doneServer: 'Analisi finita (motore del server).',
+    doneBrowser: 'Analisi finita (motore del browser).',
+    engineServer: 'Stockfish sul server',
+    engineBrowser: 'Stockfish nel browser',
     hideWhy: 'Nascondi',
     why: 'Perché?',
+    winLossPoints: '−{n} pt',
     title: 'Analisi',
     pageTitle: "L'analisi, spiegata",
     tagShort: 'Mossa per mossa, che cosa ha cambiato la partita e qual era la migliore.',
+    moveLine: 'Mossa {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} punti vittoria',
+    tagLong:
+      "Incolla una partita e scopri, mossa per mossa, che cosa l'ha cambiata: la mossa migliore sulla scacchiera e il motivo spiegato.",
+    noMove: 'Nessuna mossa riconosciuta.',
+    noMoveHint: 'Incolla un PGN, un FEN o un elenco di mosse.',
+    failed: "L'analisi non è riuscita.",
+    tryAgainSoon: 'Riprova tra un attimo.',
+    notFound: 'Analisi non trovata.',
+    notFoundHint: 'Forse è stata eliminata.',
+    reopenFailed: 'Impossibile riaprire questa analisi.',
+    handedOverEmpty: 'La partita ricevuta non conteneva mosse.',
+    handedOverEmptyHint: 'Incolla il PGN a mano o rigioca una partita.',
+    clipboardUnavailable: 'Gli appunti non sono disponibili.',
+    clipboardUnavailableHint: 'Incolla il testo a mano.',
     onlineGames: 'Le tue partite online',
     onlineGamesHint:
       'Chess.com o Lichess, basta il nome utente. Qui non serve un account e non viene salvato nulla.',
     gameToAnalyse: 'Partita da analizzare',
+    halfMoves: '{n} semimosse',
     pastePlaceholder: 'Incolla un PGN, un elenco di mosse o una FEN',
     whichSide: 'Da che parte stai?',
     neitherSide: 'Nessuna',
+    sideHint:
+      "Le spiegazioni si rivolgeranno a questo giocatore, anche sulle mosse dell'avversario.",
     depthLabel: "Profondità dell'analisi",
+    depthHint:
+      'Più profondo = più affidabile, ma più lento. 18 basta per gli errori di un giocatore di circolo; 24 per distinguere due buone mosse.',
+    handedOverReady:
+      "La tua partita è pronta, con il tuo colore impostato. Regola la profondità se vuoi e avvia l'analisi.",
+    sharedServer:
+      "Il motore analizza ogni posizione su un server condiviso: circa trenta secondi a partita. È gratis e senza limiti, ma c'è una sola macchina.",
+    phasePositionsServer: 'Valutazione delle posizioni (motore del server)',
+    phasePositionsBrowser: 'Valutazione delle posizioni (motore del browser)',
+    phaseWriting: 'Scrittura delle spiegazioni',
     abort: "Interrompi l'analisi",
+    engineNote:
+      "L'analisi usa prima lo Stockfish del server. Se non è disponibile, continua nel tuo browser, un po' meno in profondità.",
+    pgnEvent: 'Analisi di Le Coup Parfait',
+    pgnCopied: 'PGN copiato',
+    pgnCopiedHint: 'Incollalo dove vuoi: contiene le annotazioni.',
+    copyRefused: 'Copia rifiutata dal browser',
+    copyRefusedHint: 'Usa «PGN» per avere il file.',
+    imageFailed: 'Immagine non riuscita',
+    imageFailedHint: 'Il browser non ha voluto disegnare la posizione.',
+    imageSaved: 'Immagine salvata',
+    imageSavedHint: "La posizione, con l'ultima mossa evidenziata.",
     gameResult: 'Risultato della partita',
+    backToDashboard: 'Torna al quadro: curva, alternative, momenti chiave',
+    stepByStepTitle: 'Rivedi passo per passo: una scacchiera, una frase, un pulsante',
     stepByStep: 'Passo per passo',
     voiceOn: 'Attiva la voce',
     voiceOff: 'Disattiva la voce',
+    copyPgnTitle: 'Copia il PGN annotato per analizzarlo altrove',
+    downloadPgnTitle: 'Scarica la partita annotata in PGN',
+    saveImageTitle: 'Salva la posizione come immagine PNG',
     analyseAGame: 'Analizza una partita',
     otherGame: "Un'altra partita",
     recommendedLine: 'Variante consigliata',
+    notReplayable:
+      'Questa mossa non si può rigiocare in questa posizione: spiegarla vorrebbe dire inventare.',
     whatYouCouldPlay: 'Che cosa potevi giocare',
+    rankTitle: 'Mossa n. {rang} su {total} per il motore',
+    moveNotationTitle: 'La mossa, in notazione scacchistica',
+    scoreTitle: 'Valutazione dopo questa mossa, in pedoni. Positiva: il Bianco sta meglio.',
+    engineLineTitle: 'Linea prevista dal motore: {coups}',
+    playedTitle: 'La mossa che hai giocato in partita',
     played: 'giocata',
+    bestTitle: 'La prima scelta del motore in questa posizione: quella da giocare',
     best: 'migliore',
     summary: 'Resoconto della partita',
     accuracy: 'Precisione',
+    noTurningPoint:
+      'Nessuna mossa ha girato la partita: il vantaggio non ha mai cambiato lato di colpo.',
     keyMoments: 'Momenti chiave',
+    winner: 'Vincitore della partita',
+    averageLossOf: 'perdita media: {acpl} centipedoni ·',
+    performanceOf: 'prestazione in questa partita ≈ {elo} Elo',
+    performanceTitle:
+      'Quanto valgono le mosse di questa partita, non il tuo punteggio. Basta un errore grave per perdere una partita giocata bene, e un avversario debole abbellisce la misura.',
     import: 'Importa una partita',
     importPlaceholder: 'Incolla qui un PGN, un FEN o un elenco di mosse…',
     analyse: 'Avvia l’analisi',
@@ -1260,6 +1383,10 @@ export const it: Traduction = {
     offline: 'Non in linea',
   },
 
+  password: {
+    serverUnreachable: 'Il server non è raggiungibile.',
+  },
+
   profile: {
     title: 'Profilo',
     rating: 'Punteggio',
@@ -1285,6 +1412,7 @@ export const it: Traduction = {
     ratingHistoryTitle: 'Andamento del punteggio',
     recentGames: 'Partite recenti',
     noGameSaved: 'Nessuna partita salvata',
+    halfMoves: '{n} semimosse',
     analyseThisGame: 'Analizza questa partita',
     analyseAgainst: 'Analizza la partita contro {adversaire}',
     collapseList: "Comprimi l'elenco",
@@ -1770,6 +1898,10 @@ export const it: Traduction = {
     share: 'Condividi',
   },
 
+  reset: {
+    serverUnreachable: 'Il server non è raggiungibile.',
+  },
+
   tournament: {
     streakDoubled: '{n} vittorie di fila: punti raddoppiati',
     notFound: 'Arena non trovata',
@@ -2069,6 +2201,7 @@ export const it: Traduction = {
     doorComputer: 'Giocare contro il computer',
     createAccount: 'Crea un account',
     community: 'Comunità',
+    serverDown: 'Il server non è raggiungibile.',
     changeAvatar: 'Cambia avatar',
     yourAvatar: 'Il tuo avatar',
     sendFailed: 'Invio non riuscito.',
@@ -2106,6 +2239,8 @@ export const it: Traduction = {
     halfMovesGames: '{n} partite',
     announceSend: 'Invia',
     notFound: 'Questa pagina non esiste',
+    tryAgain: 'Riprova tra un attimo.',
+    serverDown: 'Il server non è raggiungibile.',
     modeComputer: 'Contro il computer',
     modeCorrespondence: 'Corrispondenza',
     paceRapid: 'Rapid',

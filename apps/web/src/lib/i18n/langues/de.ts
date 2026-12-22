@@ -162,6 +162,25 @@ export const de: Traduction = {
     dailyNeedsAccount: 'Braucht ein kostenloses Konto — es führt deine Tagesserie',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · Nr. {niveau}',
+    notFound: 'Gegner nicht gefunden',
+    metaTitle: '{nom} — künstlicher Gegner',
+    all: 'Alle Gegner',
+    galleryIntro:
+      'Sieben Charaktere, verteilt auf {total} Stufen. Jeder bewertet Züge auf seine Art, und seine Seite zeigt die Zahlen dahinter und wie man ihn schlägt.',
+    whereYouMeet: 'Wo du ihn triffst',
+    atLevel: 'Auf Stufe {numeros} von {total}, also {min} Elo.',
+    atLevels: 'Auf den Stufen {numeros} von {total}, also {min} bis {max} Elo.',
+    playAgainst: 'Gegen {nom} spielen',
+    character: 'Sein Charakter',
+    characterHint:
+      'Was seine Bewertung einem Zug hinzufügt oder abzieht, in Hundertsteln eines Bauern. Diese Zahl lässt ihn so spielen.',
+    noBias:
+      'Keine Neigung, auf keiner Achse. Als Einziger der Gruppe, und genau das macht ihn so unangenehm.',
+    howToBeat: 'So schlägst du ihn',
+  },
+
   credits: {
     title: 'Danksagungen & Lizenzen',
   },
@@ -376,7 +395,14 @@ export const de: Traduction = {
 
   friendGame: {
     title: 'Gegen jemanden spielen',
+    spectating: 'Du schaust dieser Partie zu. Du kannst im Chat schreiben, aber nicht spielen.',
+    spectatingWithOthers:
+      'Du schaust dieser Partie zu, Zuschauer: {n}. Du kannst im Chat schreiben, aber nicht spielen.',
     introLive: 'Wähle eine Bedenkzeit, dann sende einen Link oder fordere einen Kontakt heraus.',
+    introDays:
+      'Ein Zug alle {jours} Tage. Beide brauchen ein Konto: Die Partie muss auf euch warten können.',
+    introOneDay:
+      'Ein Zug pro Tag. Beide brauchen ein Konto: Die Partie muss auf euch warten können.',
     timeControl: 'Bedenkzeit',
     timeControlHint:
       '„3 | 2“ heißt: 3 Minuten zu Beginn und 2 Sekunden mehr für jeden deiner Züge.',
@@ -386,8 +412,18 @@ export const de: Traduction = {
     sendLink: 'Partie-Link senden',
     sendLinkDetail:
       'Eine Partie mit wem du willst. Ein Konto ist nicht nötig: klicken und spielen.',
+    sendLinkImpossible: 'Über mehrere Tage musst du jemanden aus deiner Liste wählen.',
+    inviteSomeone: 'Lade jemanden ein',
+    inviteSomeoneDetail: 'Schick deinen Link: Nach der Anmeldung seid ihr sofort befreundet.',
+    signInToChallenge: 'Melde dich an, um Freunde herauszufordern',
+    signInToChallengeDetail:
+      'Ohne Konto klappt die Partie per Link bestens, aber es gibt keine Freundesliste.',
     yourFriends: 'Deine Freunde',
     nobodyYet: 'noch niemand',
+    manageBook: 'Liste verwalten',
+    emptyBookBefore: 'Deine Liste ist leer. Schick den Einladungslink oder',
+    emptyBookLink: 'such jemanden nach Namen',
+    emptyBookAfter: '(falls schon ein Konto besteht).',
     online: 'online',
     offline: 'offline',
     challenge: 'Herausfordern',
@@ -395,19 +431,38 @@ export const de: Traduction = {
     colourRandom: 'Zufall',
     colourWhite: 'Weiß',
     colourBlack: 'Schwarz',
+    colourNote: 'Dein Gegner bekommt die andere Farbe. Ist die Partie offen, steht sie fest.',
+    guestName: 'Dein Name (freiwillig)',
+    guestNameHint: 'Nur damit dein Gegner weiß, gegen wen er spielt.',
     ratedLabel: 'Gewertete Partie',
+    ratedHint: 'Beide Wertungen werden angepasst. Beide brauchen ein Konto.',
+    noAccountBefore:
+      'Du spielst ohne Konto: Die Partie läuft, zählt aber nicht und ist später nicht auffindbar.',
+    noAccountLink: 'Anmelden oder Konto erstellen',
+    noAccountAfter: '— ein Name, ein Passwort, fertig.',
+    categoryNote:
+      'Die Kategorie richtet sich danach, wie lange eine Partie mit vierzig Zügen dauern würde: unter drei Minuten Bullet, unter acht Blitz, unter fünfundzwanzig Schnellschach, darüber klassisch. Jede hat ihre eigene Wertung.',
     ready: 'Die Partie ist bereit',
     readyHint: 'Sende diesen Link. Die Partie beginnt, sobald er geöffnet wird.',
     enterGame: 'Zur Partie',
     rated: 'Gewertet',
     casual: 'Freie Partie',
+    shareTitle: 'Eine Schachpartie auf Le Coup Parfait',
     shareText: 'Komm, spiel eine Partie!',
+    inviteTitle: 'Komm zu mir auf Le Coup Parfait',
+    inviteText: 'Spiel eine Partie Schach mit mir.',
     linkCopied: 'Link kopiert',
     linkCopiedHint: 'Sende ihn deinem Gegenüber.',
+    inviteCopied: 'Einladungslink kopiert',
     copyFailed: 'Kopieren nicht möglich',
+    copyFailedHint: 'Markiere den Link und kopiere ihn von Hand.',
+    challengeFailed: 'Herausforderung fehlgeschlagen.',
     challengeSent: 'Herausforderung an {pseudo} gesendet.',
     challengeSentHint: 'Warten auf die Antwort.',
+    createFailed: 'Die Partie konnte nicht erstellt werden.',
     started: 'Partie gestartet.',
+    startedHint: 'Die Farben wurden ausgelost.',
+    serverUnreachable: 'Der Server ist nicht erreichbar.',
   },
 
   board3d: {
@@ -526,6 +581,10 @@ export const de: Traduction = {
     gamesAndWinRate: '{n} Partien · {taux} % Siege',
   },
 
+  verify: {
+    serverUnreachable: 'Der Server ist nicht erreichbar.',
+  },
+
   game: {
     timeLeftOf: 'Restzeit von {nom}',
     writesToYou: '{nom} schreibt dir',
@@ -627,33 +686,96 @@ export const de: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\noder ein ganzes PGN oder eine FEN-Stellung.',
+    doneServer: 'Analyse fertig (Engine auf dem Server).',
+    doneBrowser: 'Analyse fertig (Engine im Browser).',
+    engineServer: 'Stockfish auf dem Server',
+    engineBrowser: 'Stockfish im Browser',
     hideWhy: 'Ausblenden',
     why: 'Warum?',
+    winLossPoints: '−{n} Pkt.',
     title: 'Analyse',
     pageTitle: 'Die Analyse, erklärt',
     tagShort: 'Zug für Zug: was die Partie gewendet hat und was besser war.',
+    moveLine: 'Zug {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} Gewinnpunkte',
+    tagLong:
+      'Füge eine Partie ein und sieh Zug für Zug, was sie gedreht hat: der beste Zug auf dem Brett, der Grund ausgeschrieben.',
+    noMove: 'Kein Zug erkannt.',
+    noMoveHint: 'Füge ein PGN, eine FEN oder eine Zugliste ein.',
+    failed: 'Die Analyse ist fehlgeschlagen.',
+    tryAgainSoon: 'Versuch es gleich noch einmal.',
+    notFound: 'Analyse nicht gefunden.',
+    notFoundHint: 'Vielleicht wurde sie gelöscht.',
+    reopenFailed: 'Diese Analyse ließ sich nicht öffnen.',
+    handedOverEmpty: 'Die übergebene Partie enthielt keine Züge.',
+    handedOverEmptyHint: 'Füge das PGN von Hand ein oder spiel noch eine Partie.',
+    clipboardUnavailable: 'Die Zwischenablage ist nicht verfügbar.',
+    clipboardUnavailableHint: 'Füge den Text von Hand ein.',
     onlineGames: 'Deine Online-Partien',
     onlineGamesHint:
       'Chess.com oder Lichess, nur mit dem Benutzernamen. Hier ist kein Konto nötig, und nichts wird gespeichert.',
     gameToAnalyse: 'Zu analysierende Partie',
+    halfMoves: '{n} Halbzüge',
     pastePlaceholder: 'PGN, Zugliste oder FEN einfügen',
     whichSide: 'Welche Seite bist du?',
     neitherSide: 'Keine',
+    sideHint: 'Die Erklärungen richten sich an diesen Spieler, auch bei den Zügen des Gegners.',
     depthLabel: 'Analysetiefe',
+    depthHint:
+      'Tiefer = zuverlässiger, aber langsamer. 18 reicht für alle Fehler eines Vereinsspielers; 24, um zwei gute Züge zu trennen.',
+    handedOverReady:
+      'Deine Partie ist bereit, deine Farbe ist eingestellt. Passe bei Bedarf die Tiefe an und starte die Analyse.',
+    sharedServer:
+      'Die Engine prüft jede Stellung auf einem gemeinsamen Server: etwa dreißig Sekunden pro Partie. Kostenlos und ohne Limit, aber es ist nur eine Maschine.',
+    phasePositionsServer: 'Stellungen werden bewertet (Server-Engine)',
+    phasePositionsBrowser: 'Stellungen werden bewertet (Browser-Engine)',
+    phaseWriting: 'Erklärungen werden geschrieben',
     abort: 'Analyse abbrechen',
+    engineNote:
+      'Die Analyse läuft zuerst mit Stockfish auf dem Server. Ist er nicht verfügbar, geht es in deinem Browser weiter, etwas weniger tief.',
+    pgnEvent: 'Analyse von Le Coup Parfait',
+    pgnCopied: 'PGN kopiert',
+    pgnCopiedHint: 'Füge es ein, wo du willst: Die Anmerkungen sind dabei.',
+    copyRefused: 'Der Browser hat das Kopieren verweigert',
+    copyRefusedHint: 'Nimm „PGN“ für die Datei.',
+    imageFailed: 'Bild nicht möglich',
+    imageFailedHint: 'Der Browser wollte die Stellung nicht zeichnen.',
+    imageSaved: 'Bild gespeichert',
+    imageSavedHint: 'Die Stellung mit markiertem letztem Zug.',
     gameResult: 'Ergebnis der Partie',
+    backToDashboard: 'Zurück zur Übersicht: Kurve, Alternativen, Schlüsselmomente',
+    stepByStepTitle: 'Schritt für Schritt: ein Brett, ein Satz, ein Knopf',
     stepByStep: 'Schritt für Schritt',
     voiceOn: 'Stimme an',
     voiceOff: 'Stimme aus',
+    copyPgnTitle: 'Kommentiertes PGN kopieren, um es anderswo zu analysieren',
+    downloadPgnTitle: 'Kommentierte Partie als PGN herunterladen',
+    saveImageTitle: 'Angezeigte Stellung als PNG-Bild speichern',
     analyseAGame: 'Eine Partie analysieren',
     otherGame: 'Andere Partie',
     recommendedLine: 'Empfohlene Variante',
+    notReplayable:
+      'Dieser Zug lässt sich in dieser Stellung nicht nachspielen: Eine Erklärung wäre erfunden.',
     whatYouCouldPlay: 'Was du hättest spielen können',
+    rankTitle: 'Zug auf Rang {rang} von {total} laut Engine',
+    moveNotationTitle: 'Der Zug in Schachnotation',
+    scoreTitle: 'Bewertung nach diesem Zug, in Bauern. Positiv: Weiß steht besser.',
+    engineLineTitle: 'Von der Engine erwartete Variante: {coups}',
+    playedTitle: 'Der Zug, den du in der Partie gespielt hast',
     played: 'gespielt',
+    bestTitle: 'Die erste Wahl der Engine in dieser Stellung: der richtige Zug',
     best: 'bester',
     summary: 'Partiebilanz',
     accuracy: 'Genauigkeit',
+    noTurningPoint:
+      'Kein Zug hat die Partie gedreht: Der Vorteil wechselte nie plötzlich die Seite.',
     keyMoments: 'Schlüsselmomente',
+    winner: 'Sieger der Partie',
+    averageLossOf: 'durchschnittlicher Verlust: {acpl} Centibauern ·',
+    performanceOf: 'Leistung in dieser Partie ≈ {elo} Elo',
+    performanceTitle:
+      'Was die Züge dieser Partie wert sind, nicht deine Wertung. Ein einziger grober Fehler verliert eine gute Partie, und ein schwacher Gegner schönt den Wert.',
     import: 'Partie importieren',
     importPlaceholder: 'Füge hier ein PGN, ein FEN oder eine Zugliste ein…',
     analyse: 'Analyse starten',
@@ -1267,6 +1389,10 @@ export const de: Traduction = {
     offline: 'Offline',
   },
 
+  password: {
+    serverUnreachable: 'Der Server ist nicht erreichbar.',
+  },
+
   profile: {
     title: 'Profil',
     rating: 'Wertung',
@@ -1292,6 +1418,7 @@ export const de: Traduction = {
     ratingHistoryTitle: 'Verlauf der Wertung',
     recentGames: 'Letzte Partien',
     noGameSaved: 'Keine Partie gespeichert',
+    halfMoves: '{n} Halbzüge',
     analyseThisGame: 'Diese Partie analysieren',
     analyseAgainst: 'Partie gegen {adversaire} analysieren',
     collapseList: 'Liste einklappen',
@@ -1782,6 +1909,10 @@ export const de: Traduction = {
     share: 'Teilen',
   },
 
+  reset: {
+    serverUnreachable: 'Der Server ist nicht erreichbar.',
+  },
+
   tournament: {
     streakDoubled: '{n} Siege in Folge: Punkte zählen doppelt',
     notFound: 'Arena nicht gefunden',
@@ -2079,6 +2210,7 @@ export const de: Traduction = {
     doorComputer: 'Gegen den Computer spielen',
     createAccount: 'Konto erstellen',
     community: 'Gemeinschaft',
+    serverDown: 'Der Server ist nicht erreichbar.',
     changeAvatar: 'Avatar ändern',
     yourAvatar: 'Dein Avatar',
     sendFailed: 'Senden fehlgeschlagen.',
@@ -2117,6 +2249,8 @@ export const de: Traduction = {
     halfMovesGames: '{n} Partien',
     announceSend: 'Senden',
     notFound: 'Diese Seite gibt es nicht',
+    tryAgain: 'Versuch es gleich noch einmal.',
+    serverDown: 'Der Server ist nicht erreichbar.',
     modeComputer: 'Gegen den Computer',
     modeCorrespondence: 'Fernschach',
     paceRapid: 'Schnellschach',

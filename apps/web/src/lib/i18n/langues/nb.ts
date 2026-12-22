@@ -131,6 +131,24 @@ export const nb: Traduction = {
     dailyNeedsAccount: 'Krever en gratis konto — den holder styr på dagsrekken din',
   },
 
+  opponent: {
+    levelBadge: '≈ {elo} · nr. {niveau}',
+    notFound: 'Fant ikke motstanderen',
+    metaTitle: '{nom} — kunstig motstander',
+    all: 'Alle motstandere',
+    galleryIntro:
+      'Sju karakterer på {total} nivåer. Hver vurderer trekk på sin måte, og siden viser tallene og hvordan du vinner.',
+    whereYouMeet: 'Hvor du møter motstanderen',
+    atLevel: 'På nivå {numeros} av {total}, altså {min} Elo.',
+    atLevels: 'På nivåene {numeros} av {total}, altså {min} til {max} Elo.',
+    playAgainst: 'Spill mot {nom}',
+    character: 'Karakter',
+    characterHint:
+      'Hva vurderingen legger til eller trekker fra et trekk, i hundredels bonde. Det er tallet som gir spillestilen.',
+    noBias: 'Ingen tilbøyelighet, på noen akse. Den eneste i flokken, og derfor så ubehagelig.',
+    howToBeat: 'Slik vinner du',
+  },
+
   credits: {
     title: 'Kreditering og lisenser',
   },
@@ -338,7 +356,12 @@ export const nb: Traduction = {
 
   friendGame: {
     title: 'Spill mot noen',
+    spectating: 'Du ser på dette partiet. Du kan skrive i chatten, men ikke spille.',
+    spectatingWithOthers:
+      'Du ser på dette partiet, tilskuere: {n}. Du kan skrive i chatten, men ikke spille.',
     introLive: 'Velg betenkningstid, og send en lenke eller utfordre en kontakt.',
+    introDays: 'Ett trekk hver {jours}. dag. Begge må ha konto: partiet må kunne vente på dere.',
+    introOneDay: 'Ett trekk om dagen. Begge må ha konto: partiet må kunne vente på dere.',
     timeControl: 'Betenkningstid',
     timeControlHint:
       '«3 | 2» betyr 3 minutter fra start og 2 sekunder til for hvert trekk du gjør.',
@@ -348,8 +371,18 @@ export const nb: Traduction = {
     sendLink: 'Send en partilenke',
     sendLinkDetail:
       'Et parti med hvem som helst. Motstanderen trenger ingen konto: klikk og spill.',
+    sendLinkImpossible: 'Over flere dager må du velge noen fra listen din.',
+    inviteSomeone: 'Inviter noen',
+    inviteSomeoneDetail: 'Send lenken din: etter registrering er dere venner med en gang.',
+    signInToChallenge: 'Logg inn for å utfordre en venn',
+    signInToChallengeDetail:
+      'Uten konto fungerer partier via lenke fint, men det finnes ingen venneliste.',
     yourFriends: 'Vennene dine',
     nobodyYet: 'ingen ennå',
+    manageBook: 'Administrer listen',
+    emptyBookBefore: 'Listen din er tom. Send invitasjonslenken, eller',
+    emptyBookLink: 'finn noen på navn',
+    emptyBookAfter: 'hvis kontoen allerede finnes.',
     online: 'pålogget',
     offline: 'frakoblet',
     challenge: 'Utfordre',
@@ -357,19 +390,38 @@ export const nb: Traduction = {
     colourRandom: 'Tilfeldig',
     colourWhite: 'Hvit',
     colourBlack: 'Svart',
+    colourNote: 'Motstanderen får den andre fargen. Når partiet er åpnet, endres den ikke.',
+    guestName: 'Navnet ditt (valgfritt)',
+    guestNameHint: 'Bare så motstanderen vet hvem det er.',
     ratedLabel: 'Ratet parti',
+    ratedHint: 'Begges rating oppdateres. Begge må ha konto.',
+    noAccountBefore:
+      'Du spiller uten konto: partiet virker, men teller ikke og kan ikke finnes etterpå.',
+    noAccountLink: 'Logg inn eller lag en konto',
+    noAccountAfter: '— et navn, et passord, ferdig.',
+    categoryNote:
+      'Kategorien avhenger av hvor lenge et parti på førti trekk ville vart: under tre minutter bullet, under åtte lyn, under tjuefem hurtigsjakk, over det klassisk. Hver har sin egen rating.',
     ready: 'Partiet er klart',
     readyHint: 'Send lenken til motstanderen. Partiet starter når den åpnes.',
     enterGame: 'Gå til partiet',
     rated: 'Ratet',
     casual: 'Vennskapelig',
+    shareTitle: 'Et sjakkparti på Le Coup Parfait',
     shareText: 'Kom og spill et parti!',
+    inviteTitle: 'Møt meg på Le Coup Parfait',
+    inviteText: 'Kom og spill sjakk med meg.',
     linkCopied: 'Lenken er kopiert',
     linkCopiedHint: 'Send den til motstanderen.',
+    inviteCopied: 'Invitasjonslenken er kopiert',
     copyFailed: 'Kunne ikke kopiere',
+    copyFailedHint: 'Merk lenken og kopier den for hånd.',
+    challengeFailed: 'Utfordringen mislyktes.',
     challengeSent: 'Utfordring sendt til {pseudo}.',
     challengeSentHint: 'Venter på svar.',
+    createFailed: 'Partiet kunne ikke opprettes.',
     started: 'Partiet er i gang.',
+    startedHint: 'Fargene ble trukket.',
+    serverUnreachable: 'Får ikke kontakt med serveren.',
   },
 
   board3d: {
@@ -485,6 +537,10 @@ export const nb: Traduction = {
     gamesAndWinRate: '{n} partier · {taux} % seire',
   },
 
+  verify: {
+    serverUnreachable: 'Får ikke kontakt med serveren.',
+  },
+
   game: {
     timeLeftOf: 'Gjenværende tid for {nom}',
     writesToYou: '{nom} skriver til deg',
@@ -570,32 +626,94 @@ export const nb: Traduction = {
   },
 
   analysis: {
+    pgnPlaceholder: '1. e4 e5 2. Nf3 Nc6 3. Bb5 a6…\n\neller en hel PGN, eller en FEN-stilling.',
+    doneServer: 'Analysen er ferdig (motor på serveren).',
+    doneBrowser: 'Analysen er ferdig (motor i nettleseren).',
+    engineServer: 'Stockfish på serveren',
+    engineBrowser: 'Stockfish i nettleseren',
     hideWhy: 'Skjul',
     why: 'Hvorfor?',
+    winLossPoints: '−{n} p',
     pageTitle: 'Analysen, forklart',
     tagShort: 'Trekk for trekk: hva som snudde partiet, og hva som var best.',
+    moveLine: 'Trekk {n} · {camp} · {avant} → {apres}',
+    winLoss: ' · −{n} vinnerpoeng',
+    tagLong:
+      'Lim inn et parti og se trekk for trekk hva som snudde det: det beste trekket på brettet og forklaringen.',
+    noMove: 'Ingen trekk gjenkjent.',
+    noMoveHint: 'Lim inn en PGN, en FEN eller en trekkliste.',
+    failed: 'Analysen mislyktes.',
+    tryAgainSoon: 'Prøv igjen om litt.',
+    notFound: 'Fant ikke analysen.',
+    notFoundHint: 'Den kan være slettet.',
+    reopenFailed: 'Analysen kunne ikke åpnes.',
+    handedOverEmpty: 'Partiet inneholdt ingen trekk.',
+    handedOverEmptyHint: 'Lim inn PGN for hånd, eller spill et parti til.',
+    clipboardUnavailable: 'Utklippstavlen er ikke tilgjengelig.',
+    clipboardUnavailableHint: 'Lim inn teksten for hånd.',
     onlineGames: 'Partiene dine på nett',
     onlineGamesHint:
       'Chess.com eller Lichess, bare med brukernavnet. Ingen konto trengs her, og ingenting lagres.',
     gameToAnalyse: 'Parti til analyse',
+    halfMoves: '{n} halvtrekk',
     pastePlaceholder: 'Lim inn en PGN, en trekkliste eller en FEN',
     whichSide: 'Hvilken side er du?',
     neitherSide: 'Ingen av dem',
+    sideHint: 'Forklaringene henvender seg til denne spilleren, også ved motstanderens trekk.',
     depthLabel: 'Analysedybde',
+    depthHint:
+      'Dypere = mer pålitelig, men tregere. 18 holder for feilene til en klubbspiller; 24 for å skille to gode trekk.',
+    handedOverReady:
+      'Partiet er klart, med fargen din valgt. Juster dybden om du vil, og start analysen.',
+    sharedServer:
+      'Motoren går gjennom hver stilling på en delt server: regn med rundt tretti sekunder per parti. Gratis og uten grense, men det er bare én maskin.',
+    phasePositionsServer: 'Vurderer stillinger (motor på serveren)',
+    phasePositionsBrowser: 'Vurderer stillinger (motor i nettleseren)',
+    phaseWriting: 'Skriver forklaringene',
     abort: 'Avbryt analysen',
+    engineNote:
+      'Analysen bruker først Stockfish på serveren. Er den ikke tilgjengelig, fortsetter den i nettleseren din, litt mindre dypt.',
+    pgnEvent: 'Analyse fra Le Coup Parfait',
+    pgnCopied: 'PGN kopiert',
+    pgnCopiedHint: 'Lim den inn hvor du vil: kommentarene er med.',
+    copyRefused: 'Nettleseren nektet kopieringen',
+    copyRefusedHint: 'Bruk «PGN» for å få filen.',
+    imageFailed: 'Bildet kunne ikke lages',
+    imageFailedHint: 'Nettleseren kunne ikke tegne stillingen.',
+    imageSaved: 'Bildet er lagret',
+    imageSavedHint: 'Stillingen med siste trekk markert.',
     gameResult: 'Partiets resultat',
+    backToDashboard: 'Tilbake til oversikten: kurve, alternativer, nøkkeløyeblikk',
+    stepByStepTitle: 'Steg for steg: et brett, en setning, en knapp',
     stepByStep: 'Steg for steg',
     voiceOn: 'Slå på stemmen',
     voiceOff: 'Slå av stemmen',
+    copyPgnTitle: 'Kopier den kommenterte PGN-en for analyse et annet sted',
+    downloadPgnTitle: 'Last ned det kommenterte partiet som PGN',
+    saveImageTitle: 'Lagre stillingen som PNG-bilde',
     analyseAGame: 'Analyser et parti',
     otherGame: 'Et annet parti',
     recommendedLine: 'Anbefalt variant',
+    notReplayable:
+      'Det trekket kan ikke spilles på nytt i denne stillingen: en forklaring ville vært oppdiktet.',
     whatYouCouldPlay: 'Hva du kunne ha spilt',
+    rankTitle: 'Trekk nr. {rang} av {total} ifølge motoren',
+    moveNotationTitle: 'Trekket i sjakknotasjon',
+    scoreTitle: 'Vurdering etter trekket, i bønder. Positiv: hvit står best.',
+    engineLineTitle: 'Variant motoren venter: {coups}',
+    playedTitle: 'Trekket du spilte i partiet',
     played: 'spilt',
+    bestTitle: 'Motorens førstevalg i stillingen: det som burde spilles',
     best: 'best',
     summary: 'Sammendrag av partiet',
     accuracy: 'presisjon',
+    noTurningPoint: 'Ingen trekk snudde partiet: fordelen byttet aldri side brått.',
     keyMoments: 'Nøkkeløyeblikk',
+    winner: 'Partiets vinner',
+    averageLossOf: 'gjennomsnittlig tap: {acpl} hundredels bonde ·',
+    performanceOf: 'prestasjon i dette partiet ≈ {elo} Elo',
+    performanceTitle:
+      'Hva trekkene i partiet er verdt, ikke ratingen din. Én eneste bukk taper et godt parti, og en svak motstander pynter på tallet.',
     analyse: 'Start analysen',
     analysing: 'Analyserer…',
     bestMove: 'Beste trekk',
@@ -1161,6 +1279,10 @@ export const nb: Traduction = {
     offline: 'Frakoblet',
   },
 
+  password: {
+    serverUnreachable: 'Får ikke kontakt med serveren.',
+  },
+
   profile: {
     eloAndPeak: 'Elo {elo} · høyest {record}',
     statistics: 'Statistikk',
@@ -1177,6 +1299,7 @@ export const nb: Traduction = {
     ratingHistoryTitle: 'Utviklingen i ratingen',
     recentGames: 'Siste partier',
     noGameSaved: 'Ingen lagrede partier',
+    halfMoves: '{n} halvtrekk',
     analyseThisGame: 'Analyser dette partiet',
     analyseAgainst: 'Analyser partiet mot {adversaire}',
     collapseList: 'Fold sammen listen',
@@ -1656,6 +1779,10 @@ export const nb: Traduction = {
     share: 'Del',
   },
 
+  reset: {
+    serverUnreachable: 'Får ikke kontakt med serveren.',
+  },
+
   tournament: {
     streakDoubled: '{n} seire på rad: doble poeng',
     notFound: 'Fant ikke arenaen',
@@ -1946,6 +2073,7 @@ export const nb: Traduction = {
     doorComputer: 'Spill mot datamaskinen',
     createAccount: 'Opprett en konto',
     community: 'Fellesskap',
+    serverDown: 'Får ikke kontakt med serveren.',
     changeAvatar: 'Bytt avatar',
     yourAvatar: 'Avataren din',
     sendFailed: 'Sendingen mislyktes.',
@@ -1983,6 +2111,8 @@ export const nb: Traduction = {
     halfMovesGames: '{n} partier',
     announceSend: 'Send',
     notFound: 'Denne siden finnes ikke',
+    tryAgain: 'Prøv igjen om litt.',
+    serverDown: 'Får ikke kontakt med serveren.',
     modeComputer: 'Mot datamaskinen',
     modeCorrespondence: 'Korrespondanse',
     paceRapid: 'Hurtigsjakk',
