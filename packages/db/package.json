@@ -12,6 +12,7 @@
     "./schema": "./src/schema.ts",
     "./auth": "./src/auth.ts",
     "./friends": "./src/friends.ts",
+    "./duels": "./src/duels.ts",
     "./studies": "./src/studies.ts",
     "./correspondence": "./src/correspondence.ts",
     "./tournaments": "./src/tournaments.ts",
@@ -21,7 +22,10 @@
     "./menage": "./src/menage.ts",
     "./suppression": "./src/suppression.ts",
     "./google": "./src/google.ts",
-    "./signalements": "./src/signalements.ts"
+    "./signalements": "./src/signalements.ts",
+    "./revision": "./src/revision.ts",
+    "./analyses": "./src/analyses.ts",
+    "./coach": "./src/coach.ts"
   },
   "scripts": {
     "db:generate": "drizzle-kit generate",

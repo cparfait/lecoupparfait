@@ -3,7 +3,7 @@
 /**
  * Choix du mode de jeu.
  *
- * Six portes, à la même taille, dans l'ordre de ce qu'on vient chercher :
+ * Sept portes, à la même taille, dans l'ordre de ce qu'on vient chercher :
  * jouer une partie tout de suite, contre la machine ou contre quelqu'un, puis
  * le reste. La carrière n'est plus ici : elle vit dans « Progresser », au
  * cœur de « Ton chemin », où le palier dit où l'on en est et le chapitre ce
@@ -19,7 +19,7 @@
 import type { CSSProperties } from 'react'
 import Link from 'next/link'
 import clsx from 'clsx'
-import { ArrowRight, Cpu, Eye, Mail, MonitorSmartphone, Trophy, Users } from 'lucide-react'
+import { ArrowRight, Cpu, Eye, Globe, Mail, MonitorSmartphone, Trophy, Users } from 'lucide-react'
 import { BOT_PERSONALITIES } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
@@ -46,6 +46,13 @@ const MODES = [
     titleKey: 'play.vsFriend',
     blurbKey: 'play.vsFriendBlurb',
     detailKey: 'play.vsFriendDetail',
+  },
+  {
+    href: '/jouer/lichess',
+    icon: Globe,
+    titleKey: 'nav.lichess',
+    blurbKey: 'lichess.blurb',
+    detailKey: 'lichess.detail',
   },
   {
     href: '/correspondance',

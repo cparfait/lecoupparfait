@@ -68,6 +68,10 @@ entièrement navigable au clavier.
 | **Voix du coach**      | narration de toutes les explications, avec réécoute. Voix neuronale Piper si elle est installée, sinon celle du navigateur.                                                                                                                                                                                                |
 | **Mémo avant le coup** | quatre questions sous l'échiquier : ce que son coup a changé, ce qu'il attaque, ce que ton coup laisse en prise, ce que tient son coup le plus méchant. C'est la seule aide qui **ne consulte pas le moteur** — elle ne répond à aucune question, elle les pose — et donc la seule qui reste disponible en partie classée. |
 
+Et le **coach** (`/progresser/coach`) suit tes comptes Chess.com et Lichess : il
+lit tes nouvelles parties, les analyse même quand le site est fermé, range tes
+fautes dans les erreurs à revoir et te dit quoi travailler d'abord.
+
 Chacune se coupe d'un clic depuis les préférences ou depuis la partie. C'est
 le but : on s'en sert le temps d'acquérir le réflexe, puis on s'en passe.
 
@@ -127,14 +131,14 @@ endroit. Par défaut, c'est éteint.
 
 Autant le dire ici plutôt que de le laisser découvrir.
 
-- **Ça ne fonctionne pas hors ligne.** L'application s'installe sur l'écran
-  d'accueil et se comporte comme une application, mais elle a besoin du réseau :
-  `public/sw.js` ne met délibérément rien en cache. La raison est dans l'en-tête
-  de ce fichier — un moteur WebAssembly de plusieurs mégaoctets, des réseaux de
-  neurones et une base de puzzles, et un cache écrit à la légère finirait par
-  servir une version du plateau qui ne parle plus à une version du moteur. Un
-  hors-ligne modeste serait possible (la coque, les pièces, les sons, le moteur,
-  les leçons, les deux écrans de jeu solo) ; il n'est pas fait.
+- **Tout ne marche pas sans réseau.** Les leçons, les ouvertures à
+  rejouer, les parties contre l'ordinateur, les parties à deux sur le même écran et l'analyse, oui :
+  l'appareil en garde une copie d'environ 4 Mo, téléchargée toute seule en Wi-Fi
+  et mise à jour à chaque version du site (**Préférences → Notifications → Sans
+  réseau** dit si elle est prête). Les puzzles, les duels, Lichess, les
+  parties en ligne et le classement ont besoin du serveur. Une partie jouée sans réseau rejoint
+  l'historique au retour, mais n'est jamais classée. La mécanique est décrite
+  dans `apps/web/src/lib/horsLigne.ts` et `apps/web/public/sw.js`.
 - **Ça ne tient pas la charge à plusieurs instances.** Une seule instance du
   serveur temps réel : la boucle des tournois créerait deux fois les mêmes
   paires, les limiteurs de rythme comptent chacun pour soi, et la file de

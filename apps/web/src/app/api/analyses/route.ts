@@ -13,11 +13,11 @@
  * qu'à l'ouverture, par `/api/analyses/[id]`.
  */
 
-import { createHash } from 'node:crypto'
 import { NextResponse } from 'next/server'
 import { desc, eq, getDb, savedAnalyses, sql } from '@coupparfait/db'
+import { rangerAnalyse } from '@coupparfait/db/analyses'
+import { releverEtRanger } from '@coupparfait/db/revision'
 import { getCurrentUser } from '@/lib/server/session.ts'
-import { releverEtRanger } from '@/lib/server/revision.ts'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -42,20 +42,6 @@ const MAX_COUPS = 400
 const PAGE = 200
 
 const SOURCES = new Set(['local', 'chesscom', 'lichess', 'pgn'])
-
-/**
- * Identifie la partie, pas l'analyse.
- *
- * La profondeur n'entre volontairement pas dans l'empreinte : réanalyser la
- * même partie plus profond doit **remplacer** l'entrée, pas en créer une
- * seconde qui ne serait qu'une version périmée de la première.
- */
-function empreinte(startFen: string | null, moves: string): string {
-  return createHash('sha256')
-    .update(`${startFen ?? ''}|${moves}`)
-    .digest('hex')
-    .slice(0, 64)
-}
 
 export async function GET() {
   const user = await getCurrentUser()
@@ -142,64 +128,30 @@ export async function POST(request: Request) {
   const source = SOURCES.has(String(body.source)) ? String(body.source) : 'pgn'
   const lecteur = body.lecteur === 'w' || body.lecteur === 'b' ? body.lecteur : null
 
-  const tronque = (valeur: unknown, taille: number): string | null => {
-    const texte = typeof valeur === 'string' ? valeur.trim() : ''
-    return texte ? texte.slice(0, taille) : null
-  }
-
   try {
     const database = getDb()
-    const maintenant = new Date()
-
-    const [ligne] = await database
-      .insert(savedAnalyses)
-      .values({
-        userId: user.userId,
-        fingerprint: empreinte(startFen, texteDesCoups),
-        gameId: body.gameId ?? null,
-        source,
-        whiteName: tronque(entetes.White, 60),
-        blackName: tronque(entetes.Black, 60),
-        result: tronque(entetes.Result, 8) ?? '*',
-        playedAt: tronque(entetes.Date ?? entetes.UTCDate, 24),
-        eco: tronque(body.eco ?? entetes.ECO, 3),
-        opening: tronque(body.opening ?? entetes.Opening, 120),
-        lecteur,
-        depth,
-        startFen,
-        moves: texteDesCoups,
-        positions,
-        accuracyWhite: body.accuracyWhite ?? null,
-        accuracyBlack: body.accuracyBlack ?? null,
-        updatedAt: maintenant,
-      })
-      .onConflictDoUpdate({
-        target: [savedAnalyses.userId, savedAnalyses.fingerprint],
-        // Une analyse moins profonde que celle déjà en réserve n'apporte rien :
-        // on garde la meilleure. Sans cette condition, rouvrir une vieille
-        // partie et la relancer à 14 écraserait une analyse à 24.
-        setWhere: sql`${savedAnalyses.depth} <= ${depth}`,
-        set: {
-          depth,
-          lecteur,
-          positions,
-          source,
-          accuracyWhite: body.accuracyWhite ?? null,
-          accuracyBlack: body.accuracyBlack ?? null,
-          eco: tronque(body.eco ?? entetes.ECO, 3),
-          opening: tronque(body.opening ?? entetes.Opening, 120),
-          updatedAt: maintenant,
-        },
-      })
-      .returning({ id: savedAnalyses.id })
+    const id = await rangerAnalyse(database, user.userId, {
+      gameId: body.gameId ?? null,
+      source,
+      headers: entetes,
+      eco: body.eco,
+      opening: body.opening,
+      lecteur,
+      depth,
+      startFen,
+      moves: texteDesCoups,
+      positions,
+      accuracyWhite: body.accuracyWhite ?? null,
+      accuracyBlack: body.accuracyBlack ?? null,
+    })
 
     // Les fautes du joueur rejoignent ses erreurs à revoir. Sans ligne rendue,
     // l'analyse en réserve était plus profonde et n'a pas été remplacée : ses
     // fautes sont déjà relevées.
-    if (ligne?.id) {
+    if (id) {
       try {
         await releverEtRanger(database, user.userId, {
-          id: ligne.id,
+          id,
           moves: texteDesCoups,
           startFen,
           positions,
@@ -213,7 +165,7 @@ export async function POST(request: Request) {
       }
     }
 
-    return NextResponse.json({ ok: true, id: ligne?.id ?? null })
+    return NextResponse.json({ ok: true, id })
   } catch (error) {
     console.error('[analyses]', error)
     // L'analyse est déjà à l'écran : ne pas savoir la ranger ne doit pas la

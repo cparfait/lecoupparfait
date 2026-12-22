@@ -18,7 +18,7 @@ import { ButtonLink, TitreDePage } from '@/components/ui/index.tsx'
 import { avecElements, langue, useI18n, type TranslationKey } from '@/lib/i18n/index.tsx'
 
 /** Date de la dernière révision du texte. */
-const MISE_A_JOUR = new Date('2026-10-09T12:00:00Z')
+const MISE_A_JOUR = new Date('2026-12-22T12:00:00Z')
 
 const SECTIONS: Array<{
   titre: TranslationKey
@@ -43,6 +43,8 @@ const SECTIONS: Array<{
     liste: [
       'confidentialite.outsideTablebase',
       'confidentialite.outsideImport',
+      'confidentialite.outsideCoach',
+      'confidentialite.outsideLichess',
       'confidentialite.outsideAi',
       'confidentialite.outsideEmail',
       'confidentialite.outsideVoice',

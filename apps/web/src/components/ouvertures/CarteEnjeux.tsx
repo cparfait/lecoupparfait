@@ -17,7 +17,7 @@
 
 import Link from 'next/link'
 import clsx from 'clsx'
-import { AlertTriangle, GraduationCap, Grid3x3 } from 'lucide-react'
+import { AlertTriangle, GraduationCap, Grid3x3, Repeat } from 'lucide-react'
 import { Card, Chip } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { BoutonEcouter } from '@/components/ui/BoutonEcouter.tsx'
@@ -139,6 +139,13 @@ export function CarteEnjeux({
         </div>
 
         <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+          <Link
+            href={`/ouvertures/entrainement?fiche=${encodeURIComponent(fiche.id)}`}
+            className="lien inline-flex items-center gap-1.5"
+          >
+            <Repeat size={13} aria-hidden />
+            {t('mesOuvertures.train')}
+          </Link>
           {fiche.lecon && (
             <Link
               href={`/apprendre/${fiche.lecon}`}

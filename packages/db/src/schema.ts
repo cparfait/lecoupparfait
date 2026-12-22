@@ -392,6 +392,17 @@ export const savedAnalyses = pgTable(
      */
     revisionsExtraites: boolean('revisions_extraites').notNull().default(false),
 
+    /**
+     * Le jeu du lecteur, phase par phase. Rempli par le coach seulement, et
+     * c'est aussi ce qui dit qu'une partie vient de lui : son bilan porte sur
+     * les lignes où cette colonne n'est pas vide.
+     *
+     * Gardé plutôt que recalculé : il faudrait relire les évaluations de
+     * trente parties et les reclasser, plusieurs secondes de calcul, à chaque
+     * ouverture de sa page.
+     */
+    phases: jsonb('phases').$type<PhaseDuCoach[]>(),
+
     createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
     updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
   },
@@ -403,6 +414,58 @@ export const savedAnalyses = pgTable(
     uniqueIndex('saved_analyses_partage_idx').on(table.partage),
   ],
 )
+
+/** Ce que le joueur a fait dans une phase d'une partie. */
+export interface PhaseDuCoach {
+  phase: 'opening' | 'middlegame' | 'endgame'
+  /** Coups joués par le lecteur dans cette phase. */
+  moves: number
+  /** Précision moyenne, 0–100. */
+  accuracy: number
+  /** Erreurs, gaffes et occasions manquées. */
+  mistakes: number
+}
+
+/**
+ * Les comptes Chess.com et Lichess que le coach suit.
+ *
+ * Une ligne par compte suivi, et sa présence vaut consentement : personne n'a
+ * de ligne sans l'avoir demandé. Le pseudo est aussi dans les préférences, où
+ * il remplit le champ d'import ; il est recopié ici parce que les deux ne
+ * disent pas la même chose — « voici mon pseudo » n'est pas « va lire mes
+ * parties sans moi ».
+ */
+export const coachFollows = pgTable(
+  'coach_follows',
+  {
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    /** `chesscom` ou `lichess`. */
+    source: varchar('source', { length: 16 }).notNull(),
+    username: varchar('username', { length: 30 }).notNull(),
+    /**
+     * Fin de la dernière partie traitée : la prochaine lecture commence après.
+     * `null` tant que rien n'a été lu.
+     */
+    lastGameAt: timestamp('last_game_at', { withTimezone: true }),
+    /** Dernière lecture réussie chez le service. */
+    lastCheckedAt: timestamp('last_checked_at', { withTimezone: true }),
+    /** Pas de nouvelle lecture avant. */
+    nextCheckAt: timestamp('next_check_at', { withTimezone: true }).notNull().defaultNow(),
+    /** Parties trouvées et pas encore analysées. */
+    pending: smallint('pending').notNull().default(0),
+    /** `introuvable` ou `panne` ; `null` quand tout va bien. */
+    problem: varchar('problem', { length: 16 }),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    primaryKey({ columns: [table.userId, table.source] }),
+    index('coach_follows_next_idx').on(table.nextCheckAt),
+  ],
+)
+
+export type CoachFollowRow = typeof coachFollows.$inferSelect
 
 /** Une explication conservée, dans une langue du contenu. */
 export interface ExplicationDeRevision {
@@ -700,6 +763,49 @@ export const challenges = pgTable(
   (table) => [
     uniqueIndex('challenges_slug_idx').on(table.slug),
     index('challenges_status_idx').on(table.status, table.expiresAt),
+  ],
+)
+
+/**
+ * Un duel de puzzles entre deux amis.
+ *
+ * La série est figée à la création : les deux joueurs doivent recevoir
+ * exactement les mêmes positions, même si le catalogue est réimporté entre
+ * l'invitation et le départ. Rien ici ne dit « en cours » ou « fini » : cela se
+ * déduit des dates, voir `phaseDeDuel` dans `packages/core/src/duel.ts`.
+ */
+export const puzzleDuels = pgTable(
+  'puzzle_duels',
+  {
+    slug: varchar('slug', { length: 12 }).primaryKey(),
+    hostId: uuid('host_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    guestId: uuid('guest_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    /** `pending`, `accepted` ou `declined`. */
+    status: varchar('status', { length: 12 }).notNull().default('pending'),
+    /** La série : identifiant, position, solution et cote de chaque puzzle. */
+    puzzles: jsonb('puzzles').notNull(),
+    /** Départ commun, posé quand les deux joueurs sont devant l'écran. */
+    startsAt: timestamp('starts_at', { withTimezone: true }),
+    hostAnswered: smallint('host_answered').notNull().default(0),
+    hostSolved: smallint('host_solved').notNull().default(0),
+    hostErrors: smallint('host_errors').notNull().default(0),
+    hostSeenAt: timestamp('host_seen_at', { withTimezone: true }),
+    hostFinishedAt: timestamp('host_finished_at', { withTimezone: true }),
+    guestAnswered: smallint('guest_answered').notNull().default(0),
+    guestSolved: smallint('guest_solved').notNull().default(0),
+    guestErrors: smallint('guest_errors').notNull().default(0),
+    guestSeenAt: timestamp('guest_seen_at', { withTimezone: true }),
+    guestFinishedAt: timestamp('guest_finished_at', { withTimezone: true }),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+    expiresAt: timestamp('expires_at', { withTimezone: true }).notNull(),
+  },
+  (table) => [
+    index('puzzle_duels_host_idx').on(table.hostId, table.expiresAt),
+    index('puzzle_duels_guest_idx').on(table.guestId, table.expiresAt),
   ],
 )
 
@@ -1400,6 +1506,7 @@ export type NewGame = typeof games.$inferInsert
 export type Puzzle = typeof puzzles.$inferSelect
 export type PuzzleAttempt = typeof puzzleAttempts.$inferSelect
 export type Opening = typeof openings.$inferSelect
+export type PuzzleDuel = typeof puzzleDuels.$inferSelect
 export type Challenge = typeof challenges.$inferSelect
 export type Evaluation = typeof evaluations.$inferSelect
 export type DailyProgress = typeof dailyProgress.$inferSelect

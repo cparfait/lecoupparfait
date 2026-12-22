@@ -29,6 +29,7 @@ import {
   Dices,
   Eye,
   Gauge,
+  Globe,
   GraduationCap,
   Grid3x3,
   Handshake,
@@ -41,6 +42,8 @@ import {
   Monitor,
   MonitorDown,
   Puzzle,
+  Radar,
+  Repeat,
   RotateCcw,
   Scale,
   Settings,
@@ -172,6 +175,12 @@ export const SECTIONS: SectionNav[] = [
         icon: Handshake,
         hintKey: 'nav.vsFriendHint',
       },
+      {
+        href: '/jouer/lichess',
+        labelKey: 'nav.lichess',
+        icon: Globe,
+        hintKey: 'nav.lichessHint',
+      },
       // Ni séance pédagogique ni carrière ici.
       //
       // La séance était une entrée à part alors que c'est la même partie contre
@@ -295,6 +304,22 @@ export const SECTIONS: SectionNav[] = [
         hintKey: 'nav.puzzleRushHint',
         groupe: 'entrainer',
       },
+      {
+        href: '/puzzles/duel',
+        labelKey: 'nav.puzzleDuel',
+        icon: Swords,
+        hintKey: 'nav.puzzleDuelHint',
+        groupe: 'entrainer',
+      },
+      // Avant les erreurs à revoir, qu'il remplit : il lit les parties jouées
+      // sur Chess.com et Lichess et dit quoi travailler.
+      {
+        href: '/progresser/coach',
+        labelKey: 'coach.nav',
+        icon: Radar,
+        hintKey: 'coach.navHint',
+        groupe: 'entrainer',
+      },
       // Ses propres fautes, après les positions des autres : même geste que
       // les puzzles, mais le matériau vient de ses analyses. Sous
       // `/progresser`, ce qui allume la rubrique sans rien ajouter à
@@ -304,6 +329,15 @@ export const SECTIONS: SectionNav[] = [
         labelKey: 'revoir.nav',
         icon: RotateCcw,
         hintKey: 'revoir.navHint',
+        groupe: 'entrainer',
+      },
+      // Ses ouvertures, choisies puis rejouées de mémoire. L'explorateur et les
+      // fiches, qui se lisent, restent dans « Consulter ».
+      {
+        href: '/ouvertures/entrainement',
+        labelKey: 'mesOuvertures.nav',
+        icon: Repeat,
+        hintKey: 'mesOuvertures.navHint',
         groupe: 'entrainer',
       },
       // Les finales se pratiquent — on les joue contre le moteur —, et la

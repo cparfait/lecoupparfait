@@ -37,6 +37,7 @@ import { MiseEnRoute } from '@/components/layout/MiseEnRoute.tsx'
 import { MesureEnAttente } from '@/components/layout/MesureEnAttente.tsx'
 import { MotDeLEquipe } from '@/components/layout/MotDeLEquipe.tsx'
 import { Presence } from '@/components/layout/Presence.tsx'
+import { SansReseau } from '@/components/layout/SansReseau.tsx'
 import { RepriseEnLigne } from '@/components/social/RepriseEnLigne.tsx'
 import { Menu } from '@/components/ui/Menu.tsx'
 import { PorteDuCompte } from '@/components/compte/PorteDuCompte.tsx'
@@ -106,9 +107,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   // Les pages de partie masquent la navigation mobile pour libérer l'écran.
   // Seulement celles où l'on joue : le choix d'une cadence et la liste des
   // parties à regarder sont des écrans de navigation, qui la perdaient aussi.
-  const immersive = /^\/(jouer\/(ordinateur|local|partie)|puzzles\/rush|apprendre\/[^/]+)/.test(
-    pathname,
-  )
+  const immersive =
+    /^\/(jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/[^/]+)/.test(pathname)
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -204,6 +204,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </nav>
 
           <div className="ml-auto flex items-center gap-1.5 [@media(max-width:359px)]:gap-0.5">
+            <SansReseau />
             <PastilleSerie />
             {/* La voix du coach n'est plus ici.
 

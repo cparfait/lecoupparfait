@@ -25,11 +25,11 @@ import {
   savedAnalyses,
   sql,
 } from '@coupparfait/db'
+import { jourDuServeur, rattraper } from '@coupparfait/db/revision'
 import { apresRevision, estUnJour } from '@coupparfait/core'
 import { tDeLaRequete } from '@/lib/i18n/serveur.ts'
 import { creerLimiteur } from '@/lib/server/limiteur.ts'
 import { getCurrentUser } from '@/lib/server/session.ts'
-import { jourDuServeur, rattraper } from '@/lib/server/revision.ts'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'

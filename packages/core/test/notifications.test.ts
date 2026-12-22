@@ -38,6 +38,7 @@ test('le rappel du défi du jour n’est plus en français pour un compte anglai
 test('chaque sujet s’écrit dans les deux langues, avec ses valeurs', () => {
   const sujets: SujetDeNotification[] = [
     { sujet: 'defi', auteur: 'Alice', minutes: 3, increment: 2 },
+    { sujet: 'duel', auteur: 'Alice' },
     { sujet: 'amiDemande', auteur: 'Alice' },
     { sujet: 'amiAccepte', auteur: 'Alice' },
     { sujet: 'correspondance', auteur: 'Alice', jours: 3 },
@@ -52,7 +53,7 @@ test('chaque sujet s’écrit dans les deux langues, avec ses valeurs', () => {
     if (sujet.sujet !== 'essai') assert.notEqual(fr.corps, en.corps, sujet.sujet)
   }
   assert.match(texteDeNotification(sujets[0]!, 'en').corps, /^3 min \+ 2 s/)
-  assert.match(texteDeNotification(sujets[3]!, 'en').corps, /3 days/)
+  assert.match(texteDeNotification(sujets[4]!, 'en').corps, /3 days/)
   assert.match(
     texteDeNotification({ sujet: 'correspondance', auteur: 'A', jours: 1 }, 'fr').corps,
     /1 jour pour/,

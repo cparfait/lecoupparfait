@@ -55,6 +55,11 @@ export interface Board2DProps {
   orientation?: Color
   /** Couleur que l'utilisateur a le droit de déplacer. `null` = lecture seule. */
   playable?: Color | 'both' | null
+  /**
+   * Coupe les cases colorées selon la sûreté du coup, quoi qu'en dise la
+   * préférence : contre un joueur de Lichess, toute aide est interdite.
+   */
+  sansAide?: boolean
   /** Coups légaux, indexés par case de départ. */
   legalMoves?: Map<Square, Square[]>
   /** Appelé quand l'utilisateur veut jouer un coup. */
@@ -185,6 +190,7 @@ export const Board2D = memo(function Board2D({
   fen,
   orientation = 'w',
   playable = null,
+  sansAide = false,
   legalMoves,
   onMove,
   onPremove,
@@ -795,7 +801,7 @@ export const Board2D = memo(function Board2D({
    * dix fois par seconde.
    */
   const safety = useMemo<Map<Square, SafetyVerdict>>(() => {
-    if (!prefs.moveSafetyHints || !selected || selectedTargets.length === 0) {
+    if (sansAide || !prefs.moveSafetyHints || !selected || selectedTargets.length === 0) {
       return new Map()
     }
     // La position vient de changer sous la sélection — l'adversaire a joué —
@@ -805,7 +811,7 @@ export const Board2D = memo(function Board2D({
     const piece = pieces.find((p) => p.square === selected)
     if (!piece || !canMove(piece)) return new Map()
     return evaluateMoveSafety(fen, selected, selectedTargets)
-  }, [prefs.moveSafetyHints, selected, selectedTargets, fen, pieces, canMove])
+  }, [sansAide, prefs.moveSafetyHints, selected, selectedTargets, fen, pieces, canMove])
   const occupied = useMemo(() => new Set(pieces.map((p) => p.square)), [pieces])
   /** La pièce de chaque case, pour nommer les cases aux lecteurs d'écran. */
   const parCase = useMemo(() => new Map(pieces.map((p) => [p.square, p])), [pieces])

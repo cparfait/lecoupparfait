@@ -26,6 +26,7 @@ import {
 import { DEFI_TENTE } from '@coupparfait/db/push'
 import { applyPuzzleResult, getRating } from '@coupparfait/db/ratings'
 import { getCurrentUser } from '@/lib/server/session.ts'
+import { tirerSerie } from '@/lib/server/serieDePuzzles.ts'
 import { fusionnerJournee } from '@/lib/server/journee.ts'
 import { tDeLaRequete } from '@/lib/i18n/serveur.ts'
 
@@ -317,42 +318,9 @@ export async function POST(request: Request) {
   }
 }
 
-/**
- * Une série pour une manche chronométrée.
- *
- * Deux choix qui font la différence entre un exercice et un jeu :
- *
- *  - **La difficulté monte.** Commencer facile met en confiance et laisse
- *    prendre le rythme ; finir difficile fait que la manche s'arrête d'elle-
- *    même, sans qu'on ait à décider quand.
- *  - **Rien n'est exclu.** Le mode normal évite les puzzles déjà tentés, ce
- *    qui a du sens pour progresser ; ici on cherche la vitesse de
- *    reconnaissance, et revoir un motif connu est précisément l'intérêt.
- *
- * Une requête par palier plutôt qu'un grand tri aléatoire : chaque fenêtre de
- * difficulté ne compte que quelques milliers de lignes, là où un `random()`
- * sur cinq millions serait catastrophique.
- */
+/** La série d'une manche chronométrée, servie d'un bloc : voir `tirerSerie`. */
 async function rushSeries(count: number, t: ReturnType<typeof tDeLaRequete>): Promise<Response> {
-  const database = getDb()
-  const START = 600
-  const END = 2200
-  const step = (END - START) / count
-
-  const series = await Promise.all(
-    Array.from({ length: count }, async (_, index) => {
-      const target = Math.round(START + step * index)
-      const rows = await database
-        .select()
-        .from(puzzles)
-        .where(and(gte(puzzles.rating, target - 120), lte(puzzles.rating, target + 120)))
-        .orderBy(sql`random()`)
-        .limit(1)
-      return rows[0] ?? null
-    }),
-  )
-
-  const found = series.filter((puzzle) => puzzle !== null)
+  const found = await tirerSerie(count)
   if (found.length === 0) {
     console.warn('[puzzles] aucun puzzle en base — npm run data:puzzles')
     return NextResponse.json({ error: t('api.noPuzzle') }, { status: 404 })

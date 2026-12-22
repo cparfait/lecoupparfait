@@ -10,7 +10,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./data/openings": "./src/data/openings.generated.ts",
-    "./fcm": "./src/fcm.ts"
+    "./fcm": "./src/fcm.ts",
+    "./enligne": "./src/enligne.ts"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json --noEmit",
