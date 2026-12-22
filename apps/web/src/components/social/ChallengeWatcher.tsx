@@ -215,7 +215,9 @@ export function ChallengeWatcher() {
       rangeaient dans les coins.
     */
     <Alerte role="alert" insistante className="bg-accent p-[2px] shadow-[var(--shadow-lg)]">
-      <div className="flex items-center gap-3 rounded-[calc(var(--radius)-2px)] bg-[var(--bg-elev)] p-3">
+      {/* Sur téléphone, les réponses passent sous le texte : à côté, elles ne
+          lui laissaient que quatre-vingts points et il tombait mot par mot. */}
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5 rounded-[calc(var(--radius)-2px)] bg-[var(--bg-elev)] p-3 sm:flex-nowrap">
         <span
           className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-accent text-[var(--accent-contrast)]"
           aria-hidden
@@ -224,7 +226,9 @@ export function ChallengeWatcher() {
         </span>
 
         <div className="min-w-0 flex-1">
-          <p className="text-[12px] font-bold text-accent">{t('bits.invitation')}</p>
+          <p className="hidden text-[12px] font-bold text-accent sm:block">
+            {t('bits.invitation')}
+          </p>
           <p className="text-sm font-semibold leading-snug">
             {t('bits.challengeFrom', { pseudo: challenge.from.username })}
           </p>
@@ -244,25 +248,28 @@ export function ChallengeWatcher() {
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => void respond(false)}
-          disabled={answering}
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-[var(--radius-sm)] text-faint transition-colors hover:bg-surface-hover hover:text-ink disabled:opacity-50"
-          aria-label={t('friends.decline')}
-          title={t('friends.decline')}
-        >
-          <X size={17} aria-hidden />
-        </button>
-        <button
-          type="button"
-          onClick={() => void respond(true)}
-          disabled={answering}
-          className="flex h-9 shrink-0 items-center gap-1.5 rounded-[var(--radius-sm)] bg-accent px-3 text-sm font-semibold text-[var(--accent-contrast)] transition-all hover:brightness-110 disabled:opacity-50"
-        >
-          <Check size={15} aria-hidden />
-          {t('friends.accept')}
-        </button>
+        <div className="flex w-full shrink-0 items-center gap-2 sm:w-auto">
+          <button
+            type="button"
+            onClick={() => void respond(false)}
+            disabled={answering}
+            className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-[var(--radius-sm)] border border-line text-sm font-medium text-muted transition-colors hover:bg-surface-hover hover:text-ink disabled:opacity-50 sm:w-11 sm:flex-none sm:border-0"
+            aria-label={t('friends.decline')}
+            title={t('friends.decline')}
+          >
+            <X size={17} aria-hidden />
+            <span className="sm:hidden">{t('friends.decline')}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => void respond(true)}
+            disabled={answering}
+            className="flex h-11 flex-1 items-center justify-center gap-1.5 rounded-[var(--radius-sm)] bg-accent px-3 text-sm font-semibold text-[var(--accent-contrast)] transition-all hover:brightness-110 disabled:opacity-50"
+          >
+            <Check size={15} aria-hidden />
+            {t('friends.accept')}
+          </button>
+        </div>
       </div>
     </Alerte>
   )
