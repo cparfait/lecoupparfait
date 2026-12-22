@@ -127,14 +127,14 @@ endroit. Par défaut, c'est éteint.
 
 Autant le dire ici plutôt que de le laisser découvrir.
 
-- **Ça ne fonctionne pas hors ligne.** L'application s'installe sur l'écran
-  d'accueil et se comporte comme une application, mais elle a besoin du réseau :
-  `public/sw.js` ne met délibérément rien en cache. La raison est dans l'en-tête
-  de ce fichier — un moteur WebAssembly de plusieurs mégaoctets, des réseaux de
-  neurones et une base de puzzles, et un cache écrit à la légère finirait par
-  servir une version du plateau qui ne parle plus à une version du moteur. Un
-  hors-ligne modeste serait possible (la coque, les pièces, les sons, le moteur,
-  les leçons, les deux écrans de jeu solo) ; il n'est pas fait.
+- **Tout ne marche pas sans réseau.** Les leçons, les parties contre
+  l'ordinateur, les parties à deux sur le même écran et l'analyse, oui :
+  l'appareil en garde une copie d'environ 4 Mo, téléchargée toute seule en Wi-Fi
+  et mise à jour à chaque version du site (**Préférences → Notifications → Sans
+  réseau** dit si elle est prête). Les puzzles, les parties en ligne et le
+  classement ont besoin du serveur. Une partie jouée sans réseau rejoint
+  l'historique au retour, mais n'est jamais classée. La mécanique est décrite
+  dans `apps/web/src/lib/horsLigne.ts` et `apps/web/public/sw.js`.
 - **Ça ne tient pas la charge à plusieurs instances.** Une seule instance du
   serveur temps réel : la boucle des tournois créerait deux fois les mêmes
   paires, les limiteurs de rythme comptent chacun pour soi, et la file de

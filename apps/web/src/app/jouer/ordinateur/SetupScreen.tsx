@@ -35,6 +35,7 @@ import { depuis, oublierPartieEnCours, type PartieEnCours } from '@/lib/game/par
 import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
+import { useSansReseau } from '@/lib/reseau.ts'
 import { useFetchJson } from '@/lib/useFetchJson.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { palierPour } from '@/lib/apprendre/palier.ts'
@@ -153,6 +154,8 @@ export function SetupScreen({
   // guetteur de défis et cet écran en faisaient trois, à chaque navigation.
   const identite = useIdentite()
   const connecte = identite === undefined ? null : identite !== null
+  // Une partie classée se joue avec le serveur : sans réseau, pas de classement.
+  const coupe = useSansReseau()
 
   // Le mode commenté n'est pas un réglage de la partie mais une préférence
   // durable : on le lit et on l'écrit là où il vit, pour que le bouton de la
@@ -662,14 +665,16 @@ export function SetupScreen({
               <Toggle
                 label={t('friendGame.ratedLabel')}
                 description={
-                  connecte === false
-                    ? t('computer.ratedNeedsAccount')
-                    : seanceActive
-                      ? t('computer.ratedSession')
-                      : t('computer.ratedHint')
+                  coupe
+                    ? t('horsLigne.ratedNeedsNetwork')
+                    : connecte === false
+                      ? t('computer.ratedNeedsAccount')
+                      : seanceActive
+                        ? t('computer.ratedSession')
+                        : t('computer.ratedHint')
                 }
-                checked={classee && connecte !== false && !seanceActive}
-                disabled={connecte === false || seanceActive}
+                checked={classee && !coupe && connecte !== false && !seanceActive}
+                disabled={coupe || connecte === false || seanceActive}
                 onChange={setClassee}
               />
             </div>
@@ -692,7 +697,7 @@ export function SetupScreen({
                 cadence: libelleCadence(timeControlId, t),
                 mode: seanceRetenue
                   ? t('computer.summarySession', { theme: t(seanceRetenue.theme.nom) })
-                  : classee && connecte === true
+                  : classee && !coupe && connecte === true
                     ? t('computer.summaryRated')
                     : commentaryMode
                       ? t('computer.summaryCoach')
@@ -716,7 +721,7 @@ export function SetupScreen({
                 color,
                 timeControlId,
                 human: humainRetenu,
-                classee: classee && connecte === true && !seanceRetenue,
+                classee: classee && !coupe && connecte === true && !seanceRetenue,
                 seance: seanceRetenue,
               })
             }

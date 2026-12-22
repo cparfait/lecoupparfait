@@ -22,6 +22,7 @@
 
 import { useEffect, useSyncExternalStore } from 'react'
 import { usePathname } from 'next/navigation'
+import { signalerReseau } from '@/lib/reseau.ts'
 
 export interface Identite {
   username: string
@@ -41,6 +42,32 @@ export interface CompteGoogle {
 }
 
 let identite: Identite | null | undefined = undefined
+
+/**
+ * Le dernier compte connu de cet appareil, pour quand le serveur se tait.
+ *
+ * Sans lui, ouvrir l'appli dans un train affichait « Se connecter » et la page
+ * d'accueil des visiteurs à quelqu'un de connecté. Ce n'est qu'un nom à
+ * afficher : la session reste dans son témoin, et le serveur seul en juge.
+ */
+const CLE_IDENTITE = 'coupparfait.identite'
+
+function retenirIdentite(valeur: Identite | null): void {
+  try {
+    if (valeur) window.localStorage.setItem(CLE_IDENTITE, JSON.stringify(valeur))
+    else window.localStorage.removeItem(CLE_IDENTITE)
+  } catch {
+    // Stockage refusé : sans réseau, on passera pour un visiteur.
+  }
+}
+
+function identiteRetenue(): Identite | null {
+  try {
+    return JSON.parse(window.localStorage.getItem(CLE_IDENTITE) ?? 'null') as Identite | null
+  } catch {
+    return null
+  }
+}
 /**
  * Le serveur sait-il envoyer un courriel ?
  *
@@ -93,7 +120,16 @@ const instantaneServeur = () => undefined
 export function rafraichirIdentite(): Promise<void> {
   if (enCours) return enCours
   enCours = fetch('/api/auth')
-    .then((reponse) => reponse.json())
+    .then(
+      (reponse) => {
+        signalerReseau(true)
+        return reponse.json()
+      },
+      (erreur: unknown) => {
+        signalerReseau(false)
+        throw erreur
+      },
+    )
     .then(
       (donnees: {
         user: Identite | null
@@ -104,6 +140,7 @@ export function rafraichirIdentite(): Promise<void> {
         compteGoogle?: CompteGoogle
       }) => {
         identite = donnees.user
+        retenirIdentite(donnees.user)
         courriel = donnees.courriel ?? false
         adresse = donnees.email ?? null
         administrateur = donnees.admin ?? false
@@ -112,10 +149,10 @@ export function rafraichirIdentite(): Promise<void> {
       },
     )
     .catch(() => {
-      // Serveur injoignable : on considère qu'il n'y a pas de session plutôt
-      // que de rester indéfiniment dans l'état « on ne sait pas », qui
+      // Serveur injoignable : on garde le dernier compte connu, ou personne,
+      // plutôt que de rester indéfiniment dans l'état « on ne sait pas », qui
       // masquerait le bouton de connexion pour de bon.
-      identite = null
+      identite = identiteRetenue()
       // Même raisonnement en sens inverse : on ne prétend pas savoir envoyer un
       // courriel auprès d'un serveur qu'on ne joint pas.
       courriel = false

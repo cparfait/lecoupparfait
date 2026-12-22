@@ -55,6 +55,8 @@ import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { DemandesDAmi } from '@/components/social/DemandesDAmi.tsx'
 import { CartePalier } from './CartePalier.tsx'
 import { Maintenant } from './Maintenant.tsx'
+import { CartesSansReseau } from '@/components/layout/CartesSansReseau.tsx'
+import { useSansReseau } from '@/lib/reseau.ts'
 import { ProchaineEtape } from './ProchaineEtape.tsx'
 import { prochainesChoses, type EtatAccueil } from './prochainesChoses.ts'
 
@@ -106,6 +108,7 @@ function analyser(partie: PartieJouee): void {
 
 export function AccueilConnecte({ pseudo }: { pseudo: string }) {
   const t = useT()
+  const coupe = useSansReseau()
   const progression = useCarriere()
   const { etat: journee, xp } = useQuotidien()
 
@@ -252,8 +255,16 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
             <Maintenant choses={urgentes} chargement={false} />
           )}
 
-          <CartePalier />
-          <ProchaineEtape progression={progression} />
+          {/* Le palier et la carrière vivent sur le serveur : sans réseau, ces
+              cartes proposaient de tout commencer à qui en est au milieu. */}
+          {coupe ? (
+            <CartesSansReseau />
+          ) : (
+            <>
+              <CartePalier />
+              <ProchaineEtape progression={progression} />
+            </>
+          )}
         </div>
 
         {/* ── La journée ────────────────────────────────────────────── */}

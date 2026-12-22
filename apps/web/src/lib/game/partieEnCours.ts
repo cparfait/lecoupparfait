@@ -20,6 +20,7 @@
 
 import type { Color } from 'chess.js'
 import type { useT } from '@/lib/i18n/index.tsx'
+import { mettreEnAttente } from '@/lib/game/partiesEnAttente.ts'
 
 /** Ce qu'il faut pour reconstituer la partie à l'identique. */
 export interface EtatPartieEnCours {
@@ -42,8 +43,44 @@ export interface PartieEnCours extends EtatPartieEnCours {
   enregistreLe: string
 }
 
+/**
+ * Ce que le serveur n'a pas pu apprendre, faute de réseau : la partie en cours,
+ * ou `oubliee` si elle s'est finie pendant ce temps.
+ *
+ * Android ferme volontiers une appli qu'on quitte des yeux : sans cette copie,
+ * une partie commencée dans un train y restait. Écrite seulement quand un envoi
+ * échoue, effacée dès qu'un envoi passe — sa présence veut donc dire qu'elle
+ * est plus récente que celle du serveur.
+ */
+const CLE_LOCALE = 'coupparfait.partieEnCours'
+
+function retenir(valeur: PartieEnCours | 'oubliee' | null): void {
+  try {
+    if (valeur === null) window.localStorage.removeItem(CLE_LOCALE)
+    else window.localStorage.setItem(CLE_LOCALE, JSON.stringify(valeur))
+  } catch {
+    // Stockage refusé : la partie ne se reprendra pas, comme avant.
+  }
+}
+
+function retenue(): PartieEnCours | 'oubliee' | null {
+  try {
+    return JSON.parse(window.localStorage.getItem(CLE_LOCALE) ?? 'null') as
+      PartieEnCours | 'oubliee' | null
+  } catch {
+    return null
+  }
+}
+
 /** Lit la partie sauvegardée. `null` si aucune, ou si l'on n'est pas connecté. */
 export async function chargerPartieEnCours(): Promise<PartieEnCours | null> {
+  const locale = retenue()
+  if (locale === 'oubliee') {
+    // Le serveur la croit encore ouverte : on le lui redit avant tout.
+    oublierPartieEnCours()
+    return null
+  }
+  if (locale) return locale
   try {
     const reponse = await fetch('/api/partie-en-cours', { cache: 'no-store' })
     if (!reponse.ok) return null
@@ -65,9 +102,11 @@ export function enregistrerPartieEnCours(moves: string[], state: EtatPartieEnCou
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ moves, state }),
-  }).catch(() => {
+  }).then(
+    () => retenir(null),
     // Silence volontaire : voir l'en-tête du fichier.
-  })
+    () => retenir({ ...state, moves, enregistreLe: new Date().toISOString() }),
+  )
 }
 
 /**
@@ -106,7 +145,10 @@ export async function annoncerPartieClassee(annonce: {
 
 /** Oublie la partie enregistrée — partie finie, abandonnée, ou remplacée. */
 export function oublierPartieEnCours(): void {
-  void fetch('/api/partie-en-cours', { method: 'DELETE' }).catch(() => {})
+  void fetch('/api/partie-en-cours', { method: 'DELETE' }).then(
+    () => retenir(null),
+    () => retenir('oubliee'),
+  )
 }
 
 /**
@@ -204,10 +246,10 @@ export async function archiverPartie(partie: PartieTerminee): Promise<SortDeLaPa
     }
     return { classement: data.classement ?? null, raison: data.raison ?? null }
   } catch {
-    // Le réseau a lâché après la partie : on ne sait pas ce qu'elle est
-    // devenue, et prétendre le contraire dans un sens ou dans l'autre serait
-    // pire que de se taire.
-    return { classement: null, raison: null }
+    // Pas de réseau : la partie rejoindra l'historique à son retour, sans
+    // jamais compter au classement. On ne le dit qu'à qui l'avait demandé.
+    mettreEnAttente(partie)
+    return { classement: null, raison: partie.classee ? 'classement-indisponible' : null }
   }
 }
 

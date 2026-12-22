@@ -18,6 +18,8 @@ import type { Color, PieceSymbol, Square } from 'chess.js'
 import { botLevelAvecStyle, botThinkDelayMs, pickBotMove, uciOptionsFor } from '@coupparfait/core'
 import type { BotLevel, BotPersonalityId } from '@coupparfait/core'
 import { getEngine, messageMoteur } from '@/lib/engine/client.ts'
+import { demanderAMaia } from '@/lib/game/coupMaia.ts'
+import { toast } from '@/components/ui/Toast.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 
 export interface UseBotPlayerOptions {
@@ -105,6 +107,8 @@ export function useBotPlayer(options: UseBotPlayerOptions): BotPlayerState {
   // moindre re-rendu pendant la réflexion.
   const handledFen = useRef<string | null>(null)
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  /** Une fois par partie : un train traverse plusieurs tunnels. */
+  const sansMaiaAnnonce = useRef(false)
 
   useEffect(() => {
     if (!active || turn !== botColor) return
@@ -122,17 +126,21 @@ export function useBotPlayer(options: UseBotPlayerOptions): BotPlayerState {
 
         // ── Maia ───────────────────────────────────────────────────────────
         //
-        // Un aller-retour réseau au lieu d'un calcul local. En cas d'échec on
-        // ne bascule pas silencieusement sur Stockfish : l'adversaire annoncé
-        // ne serait plus celui qu'on affronte, et ses erreurs cesseraient
-        // d'être humaines sans qu'on sache pourquoi.
-        if (human) {
-          const response = await fetch('/api/maia', {
-            method: 'POST',
-            headers: { 'content-type': 'application/json' },
-            body: JSON.stringify({ fen, elo: bot.elo, ply: ply ?? 99 }),
-            signal: controller.signal,
-          })
+        // Un aller-retour réseau au lieu d'un calcul local. Si le serveur
+        // répond par une erreur, on ne bascule pas silencieusement sur
+        // Stockfish : l'adversaire annoncé ne serait plus celui qu'on
+        // affronte, et ses erreurs cesseraient d'être humaines sans qu'on
+        // sache pourquoi. Sans réseau du tout, la partie s'arrêterait là : le
+        // moteur de l'appareil prend la suite, à la même force, et on le dit.
+        const response = human
+          ? await demanderAMaia({ fen, elo: bot.elo, ply: ply ?? 99 }, controller.signal)
+          : null
+        if (cancelled) return
+        if (human && !response && !sansMaiaAnnonce.current) {
+          sansMaiaAnnonce.current = true
+          toast.info(t('horsLigne.engineTakesOver'))
+        }
+        if (response) {
           const data = await response.json().catch(() => ({}))
           if (cancelled) return
 
