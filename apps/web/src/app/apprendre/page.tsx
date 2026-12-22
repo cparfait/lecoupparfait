@@ -58,6 +58,29 @@ const LEVEL_LABELS = {
 /** Chapitres repliés, conservés d'une visite à l'autre. */
 const COLLAPSED_KEY = 'coupparfait.chaptersCollapsed'
 
+/**
+ * La leçon à proposer en grand : la première entamée sans être finie, et
+ * sinon la première qui reste à faire. `null` quand tout est terminé.
+ */
+function prochaineLecon(progress: LessonProgress) {
+  const toutes = CHAPTERS.flatMap((chapitre, index) =>
+    chapitre.lessons.map((lecon) => ({
+      lecon,
+      chapitre: index + 1,
+      annexe: chapitre.annexe === true,
+    })),
+  )
+  const entamee = toutes.find(({ lecon }) => {
+    const etat = progress[lecon.id]
+    return etat && etat.steps > 0 && !etat.completed
+  })
+  if (entamee) {
+    return { ...entamee, entamee: true, etapes: progress[entamee.lecon.id]?.steps ?? 0 }
+  }
+  const restante = toutes.find(({ lecon }) => !progress[lecon.id]?.completed)
+  return restante ? { ...restante, entamee: false, etapes: 0 } : null
+}
+
 export default function LearnPage() {
   const t = useT()
   const [progress, setProgress] = useState<LessonProgress>({})
@@ -97,8 +120,19 @@ export default function LearnPage() {
       cache une liste. Les cours se déplient donc sous la progression, tous, et
       celui qui veut refermer un chapitre fini le referme — son choix est
       conservé, et prime sur celui-ci.
+
+      Sur téléphone, un seul est ouvert : celui de la leçon en cours. Tout
+      déplier y faisait quinze écrans à faire défiler. Le mystère ne revient
+      pas pour autant : les leçons du chapitre ouvert montrent ce que les
+      autres contiennent, et « Tout déplier » reste au-dessus.
     */
-    setCollapsed({})
+    const auTelephone = window.matchMedia('(max-width: 767px)').matches
+    const enCours = (prochaineLecon(suivi)?.chapitre ?? 1) - 1
+    setCollapsed(
+      auTelephone
+        ? Object.fromEntries(CHAPTERS.map((chapitre, i) => [chapitre.id, i !== enCours]))
+        : {},
+    )
   }, [])
 
   const toggle = useCallback((id: string) => {
@@ -128,28 +162,7 @@ export default function LearnPage() {
 
   const overall = overallProgress(progress)
 
-  /**
-   * La leçon à proposer en grand : la première entamée sans être finie, et
-   * sinon la première qui reste à faire. `null` quand tout est terminé.
-   */
-  const prochaine = (() => {
-    const toutes = CHAPTERS.flatMap((chapitre, index) =>
-      chapitre.lessons.map((lecon) => ({
-        lecon,
-        chapitre: index + 1,
-        annexe: chapitre.annexe === true,
-      })),
-    )
-    const entamee = toutes.find(({ lecon }) => {
-      const etat = progress[lecon.id]
-      return etat && etat.steps > 0 && !etat.completed
-    })
-    if (entamee) {
-      return { ...entamee, entamee: true, etapes: progress[entamee.lecon.id]?.steps ?? 0 }
-    }
-    const restante = toutes.find(({ lecon }) => !progress[lecon.id]?.completed)
-    return restante ? { ...restante, entamee: false, etapes: 0 } : null
-  })()
+  const prochaine = prochaineLecon(progress)
   const termineesEnTout = CHAPTERS.reduce(
     (total, chapitre) =>
       total + chapitre.lessons.filter((lecon) => progress[lecon.id]?.completed).length,
@@ -214,7 +227,13 @@ export default function LearnPage() {
             titre={`${prochaine.entamee ? t('learn.resumeWhere') : t('learn.whereToStart')} · ${prochaine.annexe ? t('lessonNew.appendixInline') : t('learn.chapterN', { n: prochaine.chapitre })}`}
             icone={<Play size={14} aria-hidden />}
           />
-          <div className="flex flex-wrap items-center gap-4 p-5">
+          <div
+            className="flex flex-wrap items-center gap-4 p-5"
+            style={{
+              background:
+                'radial-gradient(90% 90% at 0% 0%, color-mix(in oklab, var(--rub-apprendre) 20%, transparent), transparent 75%)',
+            }}
+          >
             <span
               className="grid h-14 w-14 shrink-0 place-items-center rounded-[var(--radius)]"
               style={{
@@ -263,7 +282,7 @@ export default function LearnPage() {
           qui me coûte des points ? », « qu'est-ce que je dois me dire avant de
           jouer ? », et parfois « je n'ai pas les mains libres ». Trois portes,
           sur le même contenu, rangé autrement. */}
-      <div className="mt-6 grille-cartes">
+      <div className="mt-6 grille-cartes grille-tuiles">
         <CarteDestination
           href="/apprendre/palier"
           icon={Target}
@@ -441,7 +460,7 @@ export default function LearnPage() {
               <div
                 id={`chapitre-${chapter.id}`}
                 hidden={replie}
-                className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3"
+                className="grid gap-2 max-md:gap-0 max-md:divide-y max-md:divide-line md:grid-cols-2 lg:grid-cols-3"
               >
                 {chapter.lessons.map((lesson) => {
                   const state = progress[lesson.id]
@@ -453,7 +472,10 @@ export default function LearnPage() {
                       key={lesson.id}
                       href={`/apprendre/${lesson.id}`}
                       className={clsx(
-                        'group relative flex gap-3 rounded-[var(--radius)] border p-3.5 transition-all',
+                        'touche group relative flex gap-3 rounded-[var(--radius)] border p-3.5 transition-all',
+                        // Des lignes dans le panneau, et non des cartes dans une
+                        // carte : au téléphone, trois cadres s'emboîtaient.
+                        'max-md:rounded-none max-md:border-x-0 max-md:border-b-0 max-md:bg-transparent max-md:px-1 max-md:first:border-t-0',
                         'hover:-translate-y-0.5 hover:bg-surface-hover',
                         completed
                           ? 'border-[color-mix(in_oklab,var(--q-best)_35%,transparent)] bg-[color-mix(in_oklab,var(--q-best)_10%,transparent)]'
@@ -478,7 +500,7 @@ export default function LearnPage() {
                         <p className="mt-1 text-xs leading-relaxed text-muted">
                           {t(lesson.summary)}
                         </p>
-                        <p className="mt-2 flex items-center gap-2 text-[12px] text-faint">
+                        <p className="mt-2 flex flex-wrap items-center gap-x-2 text-[12px] text-faint [&>*]:whitespace-nowrap">
                           <Clock size={11} aria-hidden />
                           {t('common.minutes', { n: lesson.minutes })}
                           <span aria-hidden>·</span>
