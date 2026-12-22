@@ -27,7 +27,8 @@
  *  3. **Prochaine étape** : le chapitre de carrière en cours et le seul bouton
  *     plein de la page, « Continuer » (voir `ProchaineEtape`) ;
  *  4. la **série** et le **défi du jour**, côte à côte ;
- *  5. deux liens au plus.
+ *  5. deux liens au plus — et un troisième en tête, quand le coach qui suit
+ *     les comptes Chess.com et Lichess a préparé des erreurs à revoir.
  *
  * Sur bureau, le fil se coupe en deux colonnes : le chemin à gauche, la
  * journée à droite, avec la position du défi.
@@ -39,7 +40,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import Link from 'next/link'
-import { ChevronRight, Flame, Gauge, Map, Sun, Zap } from 'lucide-react'
+import { ChevronRight, Flame, Gauge, Map, Radar, Sun, Zap } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { rangPour, type Progression } from '@coupparfait/core'
 import { Board2D } from '@/components/board/Board2D.tsx'
@@ -50,6 +51,7 @@ import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { chargerPartieEnCours, type PartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { QUETES_HORS_DEFI, XP_TOTAL, quetePar } from '@/lib/daily/quetes.ts'
+import { lireLeCoach } from '@/lib/coach/coach.ts'
 import { jourLocal, queteFaite } from '@/lib/daily/quotidien.ts'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { DemandesDAmi } from '@/components/social/DemandesDAmi.tsx'
@@ -113,6 +115,7 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
   const [enDirect, setEnDirect] = useState<PartieEnDirect[] | null>(null)
   const [derniere, setDerniere] = useState<PartieJouee | null | undefined>(undefined)
   const [correspondances, setCorrespondances] = useState<number | null>(null)
+  const [erreursDuCoach, setErreursDuCoach] = useState(0)
   const [positionDuJour, setPositionDuJour] = useState<string | null>(null)
 
   useEffect(() => {
@@ -138,6 +141,12 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
         if (vivant) setCorrespondances((d.games ?? []).filter((g) => g.yourTurn).length)
       })
       .catch(() => vivant && setCorrespondances(0))
+
+    // Lire l'état du coach le réveille aussi : ouvrir l'accueil suffit pour
+    // qu'il aille chercher les parties jouées ailleurs depuis la dernière fois.
+    void lireLeCoach().then((coach) => {
+      if (vivant) setErreursDuCoach(coach && coach.suivis.length > 0 ? coach.aRevoir : 0)
+    })
 
     // La position du défi, montrée sur bureau à côté de la carte du défi.
     void fetch(`/api/defi-du-jour?jour=${jourLocal()}`, { cache: 'no-store' })
@@ -185,6 +194,17 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
     href?: string
     onClick?: () => void
   }> = []
+  if (erreursDuCoach > 0) {
+    liens.push({
+      cle: 'coach',
+      libelle: t(erreursDuCoach > 1 ? 'coach.homeLink' : 'coach.homeLinkOne', {
+        n: erreursDuCoach,
+      }),
+      icone: Radar,
+      teinte: 'var(--rub-entrainer)',
+      href: '/progresser/coach',
+    })
+  }
   if (queteSuivante) {
     liens.push({
       cle: 'quete',

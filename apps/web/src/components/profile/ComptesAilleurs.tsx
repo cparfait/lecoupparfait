@@ -14,9 +14,8 @@
  * depuis l'analyse ; ce qui est écrit ici n'est qu'une valeur de départ.
  */
 
-import Link from 'next/link'
-import { Gauge } from 'lucide-react'
-import { Button } from '@/components/ui/index.tsx'
+import { Gauge, Radar } from 'lucide-react'
+import { ButtonLink } from '@/components/ui/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { MarqueService } from '@/components/brand/MarqueService.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
@@ -71,14 +70,18 @@ export function ComptesAilleurs() {
         ))}
       </div>
       {renseigne && (
-        <Link
-          href={`/analyse?compte=${chesscom.trim() ? 'chesscom' : 'lichess'}`}
-          className="mt-3 inline-block"
-        >
-          <Button size="sm" variant="secondary" icon={<Gauge size={14} />}>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <ButtonLink
+            href={`/analyse?compte=${chesscom.trim() ? 'chesscom' : 'lichess'}`}
+            size="sm"
+            icon={<Gauge size={14} aria-hidden />}
+          >
             {t('misc.analyseOneOfThese')}
-          </Button>
-        </Link>
+          </ButtonLink>
+          <ButtonLink href="/progresser/coach" size="sm" icon={<Radar size={14} aria-hidden />}>
+            {t('coach.nav')}
+          </ButtonLink>
+        </div>
       )}
     </div>
   )

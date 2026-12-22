@@ -64,6 +64,9 @@ export * from './notifications.ts'
 // Erreurs à revoir : relevé et boîtes de Leitner
 export * from './revision.ts'
 
+// Le bilan du coach sur les parties jouées ailleurs
+export * from './coach.ts'
+
 // Duel de puzzles : phases, jugement, vainqueur
 export * from './duel.ts'
 

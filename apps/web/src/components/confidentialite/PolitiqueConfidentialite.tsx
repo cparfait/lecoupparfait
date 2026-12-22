@@ -43,6 +43,7 @@ const SECTIONS: Array<{
     liste: [
       'confidentialite.outsideTablebase',
       'confidentialite.outsideImport',
+      'confidentialite.outsideCoach',
       'confidentialite.outsideLichess',
       'confidentialite.outsideAi',
       'confidentialite.outsideEmail',

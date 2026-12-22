@@ -33,6 +33,7 @@ import {
   botProgress,
   careerProgress,
   challenges,
+  coachFollows,
   dailyProgress,
   friendships,
   games,
@@ -125,6 +126,7 @@ export async function supprimerCompte(userId: string): Promise<string> {
 
     // Les révisions d'abord : elles pointent aussi vers les analyses.
     await tx.delete(mistakeReviews).where(eq(mistakeReviews.userId, userId))
+    await tx.delete(coachFollows).where(eq(coachFollows.userId, userId))
     await tx.delete(savedAnalyses).where(eq(savedAnalyses.userId, userId))
     await tx.delete(studies).where(eq(studies.ownerId, userId))
     await tx

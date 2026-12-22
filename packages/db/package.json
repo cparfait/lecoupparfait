@@ -22,7 +22,10 @@
     "./menage": "./src/menage.ts",
     "./suppression": "./src/suppression.ts",
     "./google": "./src/google.ts",
-    "./signalements": "./src/signalements.ts"
+    "./signalements": "./src/signalements.ts",
+    "./revision": "./src/revision.ts",
+    "./analyses": "./src/analyses.ts",
+    "./coach": "./src/coach.ts"
   },
   "scripts": {
     "db:generate": "drizzle-kit generate",

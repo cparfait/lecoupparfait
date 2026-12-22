@@ -70,6 +70,7 @@ import { enregistrerSignalement, oublierSignalements } from '@coupparfait/db/sig
 import { verifySessionToken } from './auth.ts'
 import { adresseDe, creerLimiteur, creerSeau } from './limites.ts'
 import { rappelDuDefi, rappelsPossibles } from './rappels.ts'
+import { tourDuCoach } from './coach.ts'
 import { classementAccorde, creerRegistre } from './salons.ts'
 import { creerFile, type Candidat } from './appariement.ts'
 import { randomInt } from 'node:crypto'
@@ -1234,6 +1235,9 @@ async function reprendreLesSalons(): Promise<void> {
  */
 let arretEnCours = false
 
+/** Interrompt l'analyse du coach : elle reprendra au démarrage suivant. */
+const arretDuCoach = new AbortController()
+
 async function shutdown(signal: string): Promise<void> {
   // Un garde-fou, pas une précaution de style : `uncaughtException` peut
   // survenir *pendant* l'arrêt, et deux `shutdown` concurrents libéreraient
@@ -1254,6 +1258,7 @@ async function shutdown(signal: string): Promise<void> {
   }
 
   disposeMaia()
+  arretDuCoach.abort()
 
   // Cinq secondes au plus. Au-delà, ce qui traîne traînera sans nous.
   await Promise.race([
@@ -1517,3 +1522,37 @@ if (rappelsPossibles()) {
   }, RAPPEL_TICK_MS)
   rappelTimer.unref?.()
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  Le coach
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Vingt secondes entre deux tours, quand il n'y a rien à faire.
+ *
+ * C'est l'attente de quelqu'un qui vient d'activer le suivi et regarde
+ * l'écran. Un tour sans compte dû ne coûte qu'une lecture d'index.
+ */
+const COACH_TICK_MS = 20_000
+
+const pannesCoach = signaleurDePanne('coach', 'les parties suivies attendront.')
+
+/** Un tour dure des minutes : le suivant ne part que quand il a fini. */
+let coachAuTravail = false
+
+async function laisserLeCoachTravailler(): Promise<void> {
+  if (BASE_ABSENTE || coachAuTravail || arretEnCours || !pool.usable) return
+  coachAuTravail = true
+  try {
+    const faites = await tourDuCoach(arretDuCoach.signal)
+    pannesCoach.reussite()
+    if (faites) console.log(`[coach] ${faites} partie(s) analysée(s).`)
+  } catch (error) {
+    pannesCoach.echec(error)
+  } finally {
+    coachAuTravail = false
+  }
+}
+
+const coachTimer = setInterval(() => void laisserLeCoachTravailler(), COACH_TICK_MS)
+coachTimer.unref?.()

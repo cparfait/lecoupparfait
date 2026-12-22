@@ -78,6 +78,11 @@ export const AVANTAGES: Record<string, AvantageCompte> = {
     raison: 'catalog.studiesGateWhy',
     gains: ['catalog.studiesGain1', 'catalog.studiesGain2'],
   },
+  '/progresser/coach': {
+    titre: 'coach.gateTitle',
+    raison: 'coach.gateWhy',
+    gains: ['coach.gain1', 'coach.gain2', 'coach.gain3'],
+  },
   '/progresser/erreurs': {
     titre: 'revoir.gateTitle',
     raison: 'revoir.gateWhy',

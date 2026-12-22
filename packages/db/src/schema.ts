@@ -392,6 +392,17 @@ export const savedAnalyses = pgTable(
      */
     revisionsExtraites: boolean('revisions_extraites').notNull().default(false),
 
+    /**
+     * Le jeu du lecteur, phase par phase. Rempli par le coach seulement, et
+     * c'est aussi ce qui dit qu'une partie vient de lui : son bilan porte sur
+     * les lignes où cette colonne n'est pas vide.
+     *
+     * Gardé plutôt que recalculé : il faudrait relire les évaluations de
+     * trente parties et les reclasser, plusieurs secondes de calcul, à chaque
+     * ouverture de sa page.
+     */
+    phases: jsonb('phases').$type<PhaseDuCoach[]>(),
+
     createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
     updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
   },
@@ -403,6 +414,58 @@ export const savedAnalyses = pgTable(
     uniqueIndex('saved_analyses_partage_idx').on(table.partage),
   ],
 )
+
+/** Ce que le joueur a fait dans une phase d'une partie. */
+export interface PhaseDuCoach {
+  phase: 'opening' | 'middlegame' | 'endgame'
+  /** Coups joués par le lecteur dans cette phase. */
+  moves: number
+  /** Précision moyenne, 0–100. */
+  accuracy: number
+  /** Erreurs, gaffes et occasions manquées. */
+  mistakes: number
+}
+
+/**
+ * Les comptes Chess.com et Lichess que le coach suit.
+ *
+ * Une ligne par compte suivi, et sa présence vaut consentement : personne n'a
+ * de ligne sans l'avoir demandé. Le pseudo est aussi dans les préférences, où
+ * il remplit le champ d'import ; il est recopié ici parce que les deux ne
+ * disent pas la même chose — « voici mon pseudo » n'est pas « va lire mes
+ * parties sans moi ».
+ */
+export const coachFollows = pgTable(
+  'coach_follows',
+  {
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    /** `chesscom` ou `lichess`. */
+    source: varchar('source', { length: 16 }).notNull(),
+    username: varchar('username', { length: 30 }).notNull(),
+    /**
+     * Fin de la dernière partie traitée : la prochaine lecture commence après.
+     * `null` tant que rien n'a été lu.
+     */
+    lastGameAt: timestamp('last_game_at', { withTimezone: true }),
+    /** Dernière lecture réussie chez le service. */
+    lastCheckedAt: timestamp('last_checked_at', { withTimezone: true }),
+    /** Pas de nouvelle lecture avant. */
+    nextCheckAt: timestamp('next_check_at', { withTimezone: true }).notNull().defaultNow(),
+    /** Parties trouvées et pas encore analysées. */
+    pending: smallint('pending').notNull().default(0),
+    /** `introuvable` ou `panne` ; `null` quand tout va bien. */
+    problem: varchar('problem', { length: 16 }),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    primaryKey({ columns: [table.userId, table.source] }),
+    index('coach_follows_next_idx').on(table.nextCheckAt),
+  ],
+)
+
+export type CoachFollowRow = typeof coachFollows.$inferSelect
 
 /** Une explication conservée, dans une langue du contenu. */
 export interface ExplicationDeRevision {

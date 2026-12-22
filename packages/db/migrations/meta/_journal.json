@@ -162,6 +162,13 @@
       "when": 1797968598129,
       "tag": "0022_duels_de_puzzles",
       "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1797969144644,
+      "tag": "0023_coach_suit_comptes",
+      "breakpoints": true
     }
   ]
 }
