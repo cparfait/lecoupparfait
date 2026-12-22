@@ -925,6 +925,22 @@ export const fr = {
       'Tu peux demander une copie de tes données, leur correction ou leur effacement en écrivant au contact indiqué plus haut. En cas de désaccord, tu peux aussi saisir la CNIL.',
   },
 
+  horsLigne: {
+    title: 'Pas de réseau',
+    pageNeedsNetwork: 'Cette page en a besoin. En attendant, tu peux :',
+    stillWorks: 'Ce qui marche sans réseau',
+    retry: 'Réessayer',
+    ratedNeedsNetwork: 'Il faut du réseau pour une partie classée.',
+    engineTakesOver: 'Pas de réseau : l’ordinateur continue avec le moteur de ton appareil.',
+    settingTitle: 'Sans réseau',
+    settingBlurb:
+      'Les leçons, tes ouvertures et les parties contre l’ordinateur, même dans le train.',
+    ready: 'Prêt',
+    downloading: 'Téléchargement… {n} %',
+    failed: 'Le téléchargement s’est arrêté. Réessaie.',
+    download: 'Télécharger',
+    downloadSize: 'Télécharger ({mo} Mo)',
+  },
   installDesktop: {
     title: 'Sur ton ordinateur',
     intro:

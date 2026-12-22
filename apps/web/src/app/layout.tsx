@@ -17,9 +17,8 @@ import { AppShell } from '@/components/layout/AppShell.tsx'
  * C'est aussi ce qui rend possible l'en-tête `COEP: require-corp` dont
  * Stockfish multi-fils a besoin.
  *
- * Il y en avait un troisième d'annoncé, « une application qui fonctionne hors
- * ligne », et il était faux : rien n'est mis en cache. Ne dépendre d'aucun
- * tiers n'est pas se passer du réseau. Voir le README, « Ce que ça ne fait pas ».
+ * Ne dépendre d'aucun tiers n'est pas se passer du réseau : cela, c'est le rôle
+ * de la copie gardée sur l'appareil (`lib/horsLigne.ts`).
  */
 /*
  * Deux voix, et pas les deux que tout le monde a.

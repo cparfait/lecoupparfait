@@ -19,6 +19,9 @@ out/
 # moteur (binaires WASM copiés depuis node_modules, ~14 Mo)
 apps/web/public/engine/
 
+# liste de ce qu'un appareil garde sans réseau, écrite par `npm run build`
+apps/web/public/hors-ligne.json
+
 # jeux de données téléchargés (plusieurs centaines de Mo)
 data/downloads/
 # Voix neuronale : quelques centaines de mégaoctets de modèles, réinstallables

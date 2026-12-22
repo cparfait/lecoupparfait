@@ -14,6 +14,7 @@ import { Bell, BrainCircuit, Grid3x3, Palette, RotateCcw, Volume2, Zap } from 'l
 import clsx from 'clsx'
 import { Board2D } from '@/components/board/Board2D.tsx'
 import { PanneauIA } from '@/components/ia/PanneauIA.tsx'
+import { ReglageHorsLigne } from '@/components/settings/ReglageHorsLigne.tsx'
 import { ReglageInstallation } from '@/components/settings/ReglageInstallation.tsx'
 import { ReglageNotifications } from '@/components/settings/ReglageNotifications.tsx'
 import {
@@ -736,6 +737,7 @@ export default function PreferencesPage() {
                   l'installation qui les rend possibles, et lire l'un juste
                   après l'autre suffit à faire le lien. */}
               <ReglageInstallation />
+              <ReglageHorsLigne />
             </>
           )}
 

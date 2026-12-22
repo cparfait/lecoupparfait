@@ -897,6 +897,21 @@ export const en: Dictionary = {
       'You can ask for a copy of your data, its correction or its deletion by writing to the contact given above. If you disagree, you can also contact your data protection authority.',
   },
 
+  horsLigne: {
+    title: 'No connection',
+    pageNeedsNetwork: 'This page needs one. Meanwhile, you can use:',
+    stillWorks: 'What works offline',
+    retry: 'Try again',
+    ratedNeedsNetwork: 'Rated games need a connection.',
+    engineTakesOver: 'No connection: the computer carries on with your device’s own engine.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lessons, your openings and games against the computer, even on the train.',
+    ready: 'Ready',
+    downloading: 'Downloading… {n}%',
+    failed: 'The download stopped. Try again.',
+    download: 'Download',
+    downloadSize: 'Download ({mo} MB)',
+  },
   installDesktop: {
     title: 'On your computer',
     intro:

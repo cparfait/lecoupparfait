@@ -891,6 +891,9 @@ serveur temps réel, et la triche contre soi-même en partie solo.
 Le manifeste PWA, lui, ne promettait rien : il déclare `display: standalone`,
 ce qui n'est pas une promesse de hors-ligne.
 
+_Décision reprise le 22 décembre 2026 :_ le hors-ligne modeste existe, avec une
+copie entière par version du site. Voir `apps/web/src/lib/horsLigne.ts`.
+
 ### Lots E2 et E3 — 3 septembre 2026
 
 **E2. Deux écarts au document, tous deux dus à la version des outils.**
