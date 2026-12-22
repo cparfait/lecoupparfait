@@ -18,11 +18,13 @@
 
 import type { CSSProperties } from 'react'
 import Link from 'next/link'
-import { Cpu, Eye, Mail, MonitorSmartphone, Trophy, Users } from 'lucide-react'
+import clsx from 'clsx'
+import { ArrowRight, Cpu, Eye, Mail, MonitorSmartphone, Trophy, Users } from 'lucide-react'
 import { BOT_PERSONALITIES } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
+import { Defilement } from '@/components/ui/Defilement.tsx'
 import { TitreDePage, TitreDeSection } from '@/components/ui/index.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 import { SECTIONS } from '@/lib/navigation.ts'
@@ -85,6 +87,8 @@ export default function PlayLobbyPage() {
     <div className="page">
       <TitreDePage intro={t('play.lobbyIntro')}>{t('play.title')}</TitreDePage>
 
+      <EnTeteTelephone />
+
       <div className="grille-cartes">
         {MODES.map(({ href, icon, titleKey, blurbKey, detailKey }, index) => (
           <CarteDestination
@@ -95,14 +99,15 @@ export default function PlayLobbyPage() {
             titre={t(titleKey)}
             phrase={t(blurbKey)}
             detail={t(detailKey)}
-            className="animate-slide-up"
+            // En grand au-dessus de la liste sur téléphone : voir `EnTeteTelephone`.
+            className={clsx('animate-slide-up', index === 0 && 'max-md:hidden')}
             style={{ animationDelay: `${index * 50}ms` }}
           />
         ))}
       </div>
 
       {/* ── Aperçu des personnalités ─────────────────────────────────── */}
-      <section className="mt-12">
+      <section className="mt-12 max-md:hidden">
         <TitreDeSection
           hint={t('play.opponentsHint')}
           action={
@@ -160,6 +165,75 @@ export default function PlayLobbyPage() {
           })}
         </div>
       </section>
+    </div>
+  )
+}
+
+/**
+ * Le haut de la page, sur téléphone seulement.
+ *
+ * Sept portraits sculptés sont ce que l'application a de plus reconnaissable,
+ * et ils attendaient au troisième écran, réduits à une vignette. Ici, la partie
+ * qu'on vient jouer neuf fois sur dix tient en une bannière, et ses adversaires
+ * défilent juste dessous. Les autres façons de jouer suivent, en liste.
+ */
+function EnTeteTelephone() {
+  const t = useT()
+  const adversaires = Object.values(BOT_PERSONALITIES)
+  const vedette = BOT_PERSONALITIES.novice
+
+  return (
+    <div className="mb-6 md:hidden">
+      <Link
+        href="/jouer/ordinateur"
+        className="bouton-lumineux relative block overflow-hidden rounded-[var(--radius)] p-5"
+      >
+        <span className="relative z-10 block max-w-[62%]">
+          <span className="titre-affiche block text-[1.55rem]">{t('play.vsComputer')}</span>
+          <span className="mt-2 block text-[14px] leading-snug opacity-90">
+            {t('play.vsComputerBlurb')}
+          </span>
+          <span className="mt-4 inline-flex min-h-10 items-center gap-2 whitespace-nowrap rounded-full bg-[var(--accent-contrast)] px-4 text-[14px] font-semibold text-[var(--accent-deep)]">
+            {t('play.start')}
+            <ArrowRight size={16} className="rtl:-scale-x-100" aria-hidden />
+          </span>
+        </span>
+        <PortraitAdversaire
+          personality={vedette}
+          size={172}
+          className="absolute -bottom-5 end-1 drop-shadow-[0_12px_18px_rgb(0_0_0/.35)]"
+        />
+      </Link>
+
+      <div className="mb-2.5 mt-6 flex items-center justify-between gap-3">
+        <h2 className="font-display text-[1.15rem] font-bold leading-tight tracking-tight">
+          {t('play.opponentsTitle')}
+        </h2>
+        <Link
+          href="/jouer/adversaires"
+          className="lien -my-2 inline-flex min-h-11 shrink-0 items-center text-[14px]"
+        >
+          {t('play.allPortraits')}
+        </Link>
+      </div>
+      <Defilement className="-mx-4 sm:-mx-6" classeRangee="gap-2.5 px-4 pb-1 sm:px-6">
+        {adversaires.map((personality) => (
+          <Link
+            key={personality.id}
+            href={`/jouer/adversaires/${personality.id}`}
+            className="flex w-[136px] shrink-0 flex-col items-center overflow-hidden rounded-[var(--radius)] px-3 pb-3 pt-4 text-center"
+            style={cadreDuPortrait(TEINTES_ADVERSAIRES[personality.id])}
+          >
+            <PortraitAdversaire personality={personality} size={92} />
+            <span className="mt-2.5 block font-display text-[15px] font-bold tracking-[-0.015em]">
+              {tCoeur(t, personality.name)}
+            </span>
+            <span className="mt-0.5 block text-balance text-[12px] leading-snug text-muted">
+              {tCoeur(t, personality.devise)}
+            </span>
+          </Link>
+        ))}
+      </Defilement>
     </div>
   )
 }
