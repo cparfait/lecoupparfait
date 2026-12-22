@@ -274,6 +274,8 @@ services:
       # sur la synthèse du navigateur.
       PIPER_BIN: ${PIPER_BIN:-/opt/piper/piper}
       PIPER_VOICES_DIR: ${PIPER_VOICES_DIR:-/app/voices}
+      # Voix gardées prêtes en même temps, environ 100 Mo de mémoire chacune.
+      PIPER_MAX_PROCESSUS: ${PIPER_MAX_PROCESSUS:-4}
       # Notifications poussées. C'est ce conteneur, et lui seul, qui envoie le
       # rappel du défi du jour : il est le seul à tourner en permanence. Sans
       # clés — `npm run vapid` —, la boucle ne démarre pas. Voir `.env.example`.

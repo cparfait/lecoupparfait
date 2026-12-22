@@ -38,6 +38,8 @@ export function QuestionLibre({
   const t = useT()
   const assistant = useAssistant()
   const voiceEnabled = usePreferences((state) => state.voiceEnabled)
+  // Le modèle répond dans la langue de l'interface : voir `lib/ia/coach.ts`.
+  const locale = usePreferences((state) => state.locale)
 
   const [question, setQuestion] = useState('')
   const [reponse, setReponse] = useState('')
@@ -79,7 +81,7 @@ export function QuestionLibre({
           onFragment: (fragment) => setReponse((actuel) => actuel + fragment),
         })
         historique.current.push({ role: 'assistant', content: complete })
-        if (voiceEnabled && complete) speak(complete)
+        if (voiceEnabled && complete) speak(complete, { langue: locale })
       } catch (echec) {
         setErreur(echec instanceof Error ? echec.message : t('rest.requestFailed'))
         // On retire la question restée sans réponse : la laisser fausserait le
@@ -89,7 +91,7 @@ export function QuestionLibre({
         setEncours(false)
       }
     },
-    [assistant, contexte, encours, voiceEnabled, t],
+    [assistant, contexte, encours, voiceEnabled, locale, t],
   )
 
   if (!assistant.disponible) return null
@@ -117,7 +119,7 @@ export function QuestionLibre({
             {!encours && reponse && voiceEnabled && (
               <button
                 type="button"
-                onClick={() => speak(reponse)}
+                onClick={() => speak(reponse, { langue: locale })}
                 aria-label={t('rest.replayAnswer')}
                 className="ml-auto text-muted transition-colors hover:text-ink"
               >

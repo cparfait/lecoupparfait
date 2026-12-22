@@ -8,7 +8,7 @@
  *
  * [Piper](https://github.com/rhasspy/piper) résout cela sans rien trahir de la
  * promesse du projet : moteur **local**, **hors ligne**, **gratuit** (MIT), avec
- * des voix françaises de qualité neuronale. Rien ne part sur un service tiers,
+ * des voix de qualité neuronale. Rien ne part sur un service tiers,
  * pas de clé d'API, pas de quota.
  *
  * Il reste optionnel : s'il n'est pas installé, on ne casse rien, le navigateur
@@ -41,7 +41,7 @@ const CACHE_ENTRIES = 400
 export interface PiperVoice {
   /** Identifiant stable, celui du fichier : `fr_FR-siwis-medium`. */
   id: string
-  /** Nom lisible : « Siwis (français, medium) ». */
+  /** Nom lisible : « Siwis (français, medium) », « Davefx (español, medium) ». */
   label: string
   /** Étiquette BCP-47 : `fr_FR`. */
   lang: string
@@ -129,14 +129,24 @@ async function scanVoices(): Promise<PiperVoice[]> {
   return voices
 }
 
-const LANGUAGE_NAMES: Record<string, string> = {
-  fr: 'français',
-  en: 'anglais',
+/**
+ * Le nom d'une langue **dans cette langue**.
+ *
+ * L'étiquette s'affiche telle quelle dans les préférences, que le serveur ne
+ * sait pas traduire : « español » se comprend de qui a choisi l'espagnol, pas
+ * « espagnol ».
+ */
+function nomDeLangue(code: string): string {
+  try {
+    return new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
+  } catch {
+    return code
+  }
 }
 
 function describe(dataset: string, lang: string, quality: string): string {
   const name = dataset.charAt(0).toUpperCase() + dataset.slice(1)
-  const language = LANGUAGE_NAMES[lang.slice(0, 2).toLowerCase()] ?? lang
+  const language = nomDeLangue(lang.slice(0, 2).toLowerCase())
   return `${name} (${language}, ${quality})`
 }
 
@@ -195,7 +205,8 @@ export interface SynthesiseOptions {
   text: string
   /** Identifiant de voix ; à défaut, la première du catalogue pour la langue. */
   voice?: string
-  language?: 'fr' | 'en'
+  /** Langue **du texte**, en deux lettres. Français si elle n'est pas dite. */
+  language?: string
   /** Débit relatif, 0,5 à 2. 1 = vitesse naturelle du modèle. */
   rate?: number
 }
@@ -223,6 +234,27 @@ function snapRate(rate: number): number {
   )
 }
 
+/**
+ * La voix qui lira ce texte, ou `null` si aucune ne parle sa langue.
+ *
+ * `null` et non la première venue : tant qu'il n'y avait que du français et de
+ * l'anglais, se rabattre sur n'importe quelle voix passait inaperçu. Avec dix,
+ * une voix allemande lirait du turc. Le navigateur, lui, a souvent la bonne —
+ * c'est à lui de prendre le relais.
+ *
+ * Une voix choisie dans les préférences ne vaut que pour sa langue, pour la
+ * même raison : le coach commente encore en anglais dans une interface
+ * espagnole, et la voix espagnole n'a rien à y dire.
+ */
+export async function voixPour(
+  options: Pick<SynthesiseOptions, 'voice' | 'language'>,
+): Promise<PiperVoice | null> {
+  const voices = await listPiperVoices()
+  const choisie = voices.find((candidate) => candidate.id === options.voice)
+  if (choisie && (!options.language || choisie.language === options.language)) return choisie
+  return voices.find((candidate) => candidate.language === (options.language ?? 'fr')) ?? null
+}
+
 /** Petit cache mémoire des extraits déjà produits, en ordre d'insertion. */
 const cache = new Map<string, Buffer>()
 
@@ -230,13 +262,8 @@ export async function synthesise(options: SynthesiseOptions): Promise<Buffer> {
   const text = options.text.trim().slice(0, MAX_CHARS)
   if (!text) throw new Error('Texte vide.')
 
-  const voices = await listPiperVoices()
-  if (voices.length === 0) throw new Error('Aucune voix Piper installée.')
-
-  const voice =
-    voices.find((candidate) => candidate.id === options.voice) ??
-    voices.find((candidate) => candidate.language === (options.language ?? 'fr')) ??
-    voices[0]!
+  const voice = await voixPour(options)
+  if (!voice) throw new Error('Aucune voix Piper installée pour cette langue.')
 
   const rate = snapRate(options.rate ?? 1)
   const key = createHash('sha256').update(`${voice.id}|${rate}|${text}`).digest('hex')
@@ -368,10 +395,36 @@ interface Worker {
   chain: Promise<unknown>
   /** Tâche en cours, réveillée quand Piper annonce son fichier. */
   pending: ((line: string) => void) | null
+  /** Phrases demandées et pas encore rendues. */
+  enCours: number
   idleTimer: ReturnType<typeof setTimeout> | null
 }
 
+/** Les processus ouverts, du plus anciennement servi au plus récent. */
 const workers = new Map<string, Worker>()
+
+/**
+ * Nombre de processus gardés ouverts.
+ *
+ * Chacun tient son modèle en mémoire, et il y en a un par voix **et** par
+ * débit. À trois voix la question ne se posait guère ; à onze, une poignée de
+ * joueurs de langues différentes ouvrirait plus d'un gigaoctet sur un petit
+ * serveur. Au-delà de cette limite, on referme le plus anciennement servi
+ * parmi ceux qui ne disent rien : il rouvrira en une demi-seconde.
+ */
+const MAX_WORKERS = Math.max(1, Number(process.env.PIPER_MAX_PROCESSUS) || 4)
+
+function faireDeLaPlace(): void {
+  for (const [slot, worker] of workers) {
+    if (workers.size < MAX_WORKERS) return
+    // On ne coupe la parole à personne : si tous travaillent, on dépasse.
+    if (worker.enCours > 0) continue
+    workers.delete(slot)
+    if (worker.idleTimer) clearTimeout(worker.idleTimer)
+    worker.child.stdin?.end()
+    worker.child.kill()
+  }
+}
 
 /** Séparateur du protocole ligne à ligne de Piper. */
 const LINE_BREAK = '\n'
@@ -385,7 +438,13 @@ let counter = 0
 function workerFor(voice: PiperVoice, rate: number): Worker {
   const slot = `${voice.id}|${rate}`
   const existing = workers.get(slot)
-  if (existing && existing.child.exitCode === null && !existing.child.killed) return existing
+  if (existing && existing.child.exitCode === null && !existing.child.killed) {
+    // Remis en queue : l'ordre de la table est celui du dernier usage.
+    workers.delete(slot)
+    workers.set(slot, existing)
+    return existing
+  }
+  faireDeLaPlace()
 
   const child = spawn(
     PIPER_BIN,
@@ -406,7 +465,13 @@ function workerFor(voice: PiperVoice, rate: number): Worker {
     { stdio: ['pipe', 'pipe', 'pipe'] },
   )
 
-  const worker: Worker = { child, chain: Promise.resolve(), pending: null, idleTimer: null }
+  const worker: Worker = {
+    child,
+    chain: Promise.resolve(),
+    pending: null,
+    enCours: 0,
+    idleTimer: null,
+  }
 
   let buffer = ''
   child.stdout?.on('data', (chunk: Buffer) => {
@@ -479,6 +544,7 @@ function touch(worker: Worker): void {
  */
 function runPiper(text: string, voice: PiperVoice, rate: number): Promise<Buffer> {
   const worker = workerFor(voice, rate)
+  worker.enCours++
 
   const task = worker.chain.then(
     () => speakOnce(worker, text),
@@ -486,7 +552,11 @@ function runPiper(text: string, voice: PiperVoice, rate: number): Promise<Buffer
   )
   // La file ne doit jamais se rompre sur un échec : on la poursuit quoi qu'il
   // arrive, sinon une phrase ratée bloquerait toutes les suivantes.
-  worker.chain = task.catch(() => undefined)
+  worker.chain = task
+    .catch(() => undefined)
+    .finally(() => {
+      worker.enCours--
+    })
   return task
 }
 

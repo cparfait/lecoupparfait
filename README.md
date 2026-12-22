@@ -65,7 +65,7 @@ entièrement navigable au clavier.
 | **Nom de l'ouverture** | affiché et mis à jour à chaque coup pendant la partie, y compris par transposition. On retient les noms parce qu'on les voit sur ses propres parties.                                                                                                                                                                      |
 | **Mode commenté**      | l'analyse après chaque coup, avec les alternatives et le coup proposé.                                                                                                                                                                                                                                                     |
 | **Pourquoi ce coup ?** | l'inverse du mode commenté : rien ne s'affiche tant qu'on ne demande pas. Même moteur, même explication — seul le déclencheur change.                                                                                                                                                                                      |
-| **Voix du coach**      | narration de toutes les explications, avec réécoute. Voix neuronale Piper si elle est installée, sinon celle du navigateur.                                                                                                                                                                                                |
+| **Voix du coach**      | narration de toutes les explications, avec réécoute. Voix neuronale Piper en dix langues si elle est installée, sinon celle du navigateur.                                                                                                                                                                                 |
 | **Mémo avant le coup** | quatre questions sous l'échiquier : ce que son coup a changé, ce qu'il attaque, ce que ton coup laisse en prise, ce que tient son coup le plus méchant. C'est la seule aide qui **ne consulte pas le moteur** — elle ne répond à aucune question, elle les pose — et donc la seule qui reste disponible en partie classée. |
 
 Et le **coach** (`/progresser/coach`) suit tes comptes Chess.com et Lichess : il
@@ -440,26 +440,26 @@ positions de contrôle, y compris les attaques en rayon X.
 
 ## Commandes
 
-| Commande                                 | Effet                                                                   |
-| ---------------------------------------- | ----------------------------------------------------------------------- |
-| `npm run setup`                          | installation complète après un clone                                    |
-| `npm run dev`                            | démarre les deux serveurs de développement ensemble                     |
-| `npm run dev:web` / `npm run dev:server` | n'en démarrer qu'un seul                                                |
-| `npm run build`                          | construction de production                                              |
-| `npm run typecheck`                      | vérification des types sur tout le dépôt                                |
-| `npm run check:lessons`                  | **valide les 483 étapes de leçons** : positions légales, coups jouables |
-| `npm run test:realtime`                  | test de bout en bout du serveur de parties                              |
-| `npm run db:push`                        | applique le schéma à PostgreSQL, en développement                       |
-| `npm run db:generate`                    | fabrique un fichier de migration à partir du schéma                     |
-| `node scripts/migrate.mjs`               | rejoue les migrations — c'est la voie de la production                  |
-| `npm run data:openings`                  | importe les ouvertures en base                                          |
-| `npm run data:puzzles`                   | importe les puzzles (`PUZZLE_IMPORT_LIMIT=0` pour les 6 millions)       |
-| `npm run data:endgames`                  | compile les 3 568 positions de finales                                  |
-| `npm run data:opening-stats`             | calcule ce que les joueurs jouent vraiment, depuis un mois de parties   |
-| `npm run data:evals`                     | importe les évaluations pré-calculées de Lichess                        |
-| `npm run voice:install`                  | installe la voix neuronale Piper en local (facultatif)                  |
-| `npm run engine:install`                 | installe Stockfish natif en local (facultatif)                          |
-| `npm run vapid`                          | fabrique la paire de clés des notifications (facultatif)                |
+| Commande                                 | Effet                                                                                                    |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `npm run setup`                          | installation complète après un clone                                                                     |
+| `npm run dev`                            | démarre les deux serveurs de développement ensemble                                                      |
+| `npm run dev:web` / `npm run dev:server` | n'en démarrer qu'un seul                                                                                 |
+| `npm run build`                          | construction de production                                                                               |
+| `npm run typecheck`                      | vérification des types sur tout le dépôt                                                                 |
+| `npm run check:lessons`                  | **valide les 483 étapes de leçons** : positions légales, coups jouables                                  |
+| `npm run test:realtime`                  | test de bout en bout du serveur de parties                                                               |
+| `npm run db:push`                        | applique le schéma à PostgreSQL, en développement                                                        |
+| `npm run db:generate`                    | fabrique un fichier de migration à partir du schéma                                                      |
+| `node scripts/migrate.mjs`               | rejoue les migrations — c'est la voie de la production                                                   |
+| `npm run data:openings`                  | importe les ouvertures en base                                                                           |
+| `npm run data:puzzles`                   | importe les puzzles (`PUZZLE_IMPORT_LIMIT=0` pour les 6 millions)                                        |
+| `npm run data:endgames`                  | compile les 3 568 positions de finales                                                                   |
+| `npm run data:opening-stats`             | calcule ce que les joueurs jouent vraiment, depuis un mois de parties                                    |
+| `npm run data:evals`                     | importe les évaluations pré-calculées de Lichess                                                         |
+| `npm run voice:install`                  | installe la voix neuronale Piper en local (facultatif) ; `-- es de` ou `-- toutes` pour d'autres langues |
+| `npm run engine:install`                 | installe Stockfish natif en local (facultatif)                                                           |
+| `npm run vapid`                          | fabrique la paire de clés des notifications (facultatif)                                                 |
 
 ---
 

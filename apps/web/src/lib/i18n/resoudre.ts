@@ -32,6 +32,18 @@ export function resoudre(dictionnaire: unknown, chemin: string): string | null {
   return typeof courant === 'string' ? courant : null
 }
 
+/**
+ * La langue dans laquelle `t()` rend cette clé, repli compris.
+ *
+ * Le même ordre que `fabriquerT`, et il doit le rester : c'est elle qui choisit
+ * la voix, et une réponse fausse donne un texte anglais lu à l'allemande.
+ */
+export function langueDeLaCle(locale: Locale, cle: string, dictionnaires: Dictionnaires): Locale {
+  if (resoudre(dictionnaires[locale] ?? fr, cle) !== null)
+    return locale in dictionnaires ? locale : 'fr'
+  return resoudre(dictionnaires.en, cle) !== null ? 'en' : 'fr'
+}
+
 /** Remplace `{nom}` par la valeur correspondante. */
 export function interpoler(modele: string, vars: Record<string, string | number>): string {
   return modele.replace(/\{(\w+)\}/g, (entier, nom: string) =>

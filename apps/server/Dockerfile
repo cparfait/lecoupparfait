@@ -54,8 +54,8 @@ RUN make -j"$(nproc)" net \
 
 # ── Étape 1 bis : voix neuronale Piper ───────────────────────────────────────
 #
-#  Piper (MIT) synthétise une voix française de qualité neuronale, localement et
-#  hors ligne. C'est ce qui distingue un coach qu'on écoute pendant une heure
+#  Piper (MIT) synthétise des voix de qualité neuronale, localement et hors
+#  ligne. C'est ce qui distingue un coach qu'on écoute pendant une heure
 #  d'une voix robotique qu'on coupe au bout de deux minutes.
 #
 #  Entièrement facultatif : sans cette étape, l'application retombe sur la
@@ -65,10 +65,27 @@ FROM debian:bookworm-slim AS piper
 
 ARG PIPER_VERSION=2023.11.14-2
 ARG PIPER_PLATFORM=linux_x86_64
-# Voix installées, séparées par des espaces. `siwis` (féminine) et `tom`
-# (masculine) sont les deux meilleures voix françaises du catalogue ; `alba`
-# assure la version anglaise. Toutes sont sous licence libre.
-ARG PIPER_VOICES="fr/fr_FR/siwis/medium/fr_FR-siwis-medium fr/fr_FR/tom/medium/fr_FR-tom-medium en/en_GB/alba/medium/en_GB-alba-medium"
+# Voix installées, séparées par des espaces, environ 60 Mo chacune. La même
+# liste que `scripts/install-piper.mjs`, qui dit pourquoi celles-ci — un test
+# du serveur vérifie qu'elles ne divergent pas. Licences : `ATTRIBUTION.md`.
+ARG PIPER_VOICES="\
+fr/fr_FR/siwis/medium/fr_FR-siwis-medium \
+fr/fr_FR/tom/medium/fr_FR-tom-medium \
+en/en_GB/alba/medium/en_GB-alba-medium \
+es/es_ES/davefx/medium/es_ES-davefx-medium \
+de/de_DE/thorsten/medium/de_DE-thorsten-medium \
+it/it_IT/paola/medium/it_IT-paola-medium \
+pt/pt_BR/faber/medium/pt_BR-faber-medium \
+nl/nl_NL/ronnie/medium/nl_NL-ronnie-medium \
+pl/pl_PL/gosia/medium/pl_PL-gosia-medium \
+ru/ru_RU/dmitri/medium/ru_RU-dmitri-medium \
+hi/hi_IN/rohan/medium/hi_IN-rohan-medium"
+# La révision du catalogue, et surtout pas `main` : en novembre 2026 le dépôt a
+# réentraîné presque toutes ses voix, Siwis et Alba comprises, dans un format
+# que ce Piper ne sait pas ouvrir. Il s'arrête au chargement, et le coach perd
+# sa voix sans que rien d'autre ne le signale. Ne changer cette révision
+# qu'avec `PIPER_VERSION`, et laisser l'essai ci-dessous en juger.
+ARG PIPER_VOICES_REVISION=b4e358ffcb232591bf73a540e70f7de528e4174a
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates curl \
@@ -82,14 +99,21 @@ RUN curl -fsSL -o piper.tar.gz \
 
 # Chaque voix est un couple `.onnx` (le modèle) et `.onnx.json` (sa
 # configuration : fréquence d'échantillonnage, phonèmes, langue).
-RUN mkdir -p /opt/voices \
-    && for voice in ${PIPER_VOICES}; do \
-         name="$(basename "${voice}")"; \
-         base="https://huggingface.co/rhasspy/piper-voices/resolve/main/${voice}"; \
-         curl -fsSL -o "/opt/voices/${name}.onnx"      "${base}.onnx?download=true"; \
-         curl -fsSL -o "/opt/voices/${name}.onnx.json" "${base}.onnx.json?download=true"; \
-       done \
-    && ls -lh /opt/voices
+#
+# Chacune dit un mot avant d'entrer dans l'image : un fichier absent ou un
+# modèle illisible arrête la construction, alors que l'ancienne image tourne
+# encore, plutôt que de rendre le coach muet une fois en ligne.
+RUN set -e; mkdir -p /opt/voices; \
+    for voice in ${PIPER_VOICES}; do \
+      name="$(basename "${voice}")"; \
+      base="https://huggingface.co/rhasspy/piper-voices/resolve/${PIPER_VOICES_REVISION}/${voice}"; \
+      curl -fsSL --retry 3 -o "/opt/voices/${name}.onnx"      "${base}.onnx?download=true"; \
+      curl -fsSL --retry 3 -o "/opt/voices/${name}.onnx.json" "${base}.onnx.json?download=true"; \
+      echo "e4" | LD_LIBRARY_PATH=/opt/piper /opt/piper/piper --quiet \
+        --model "/opt/voices/${name}.onnx" --output_file /tmp/essai.wav > /dev/null; \
+      test -s /tmp/essai.wav; rm /tmp/essai.wav; \
+    done; \
+    ls -lh /opt/voices
 
 # ── Étape 1 ter : Lc0 et les poids Maia ──────────────────────────────────────
 #
