@@ -209,6 +209,8 @@ export const az: Traduction = {
     styleEngineHint: 'Dünyanın ən güclüsü, seçdiyin səviyyəyə endirilib',
     styleHumanNote: 'Maia o səviyyədə insanların həqiqətən etdiyi səhvləri edir.',
     styleEngineNote: 'Stockfish dəqiq oynayır, sonra birdən zəif gediş edir.',
+    styleOutOfRange:
+      'Maia {min} ilə {max} Elo arasında insan oyunlarından öyrənib və bundan kənarda oynamır: {niveau} səviyyəsində Stockfish oynayır. Maia ilə oynamaq üçün {premier} ilə {dernier} arasında səviyyə seç.',
     step2: 'Rəngin və vaxt nəzarəti',
     yourColour: 'Rəngin',
     colour: 'Rəng',
@@ -242,6 +244,7 @@ export const az: Traduction = {
     yourMove: 'Sənin gedişin',
     advisedMove: 'Tövsiyə olunan gediş (№ {rang})',
     evaluation: 'Qiymətləndirmə: {score}.',
+    expectedLine: 'Gözlənilən davam: {coups}.',
     engineTop: 'Bu dərinlikdə mühərrik onu birinci qoyur.',
     hintFailed: 'Hazırda ipucu hesablana bilmir.',
     hintTitle: 'Proqramdan ən yaxşı gedişi soruş',
@@ -255,7 +258,11 @@ export const az: Traduction = {
     usedTakeback:
       'gedişi geri aldın. Reytinq, karyera və günün tapşırığı yoxdur, amma heç nə də itirmirsən.',
     ratedAnnounceFailed: 'bu partiya reytinqli olmayacaq',
+    ratedAnnounceFailedHint:
+      'Server elanı qeyd edə bilmədi. Oyunun sayılması üçün geri qayıt və yenidən başla.',
     unratedNoOpponent: 'rəqibin elan olunmuş reytinqi yoxdur.',
+    unratedUnverifiable:
+      'vaxta görə və ya kompüterin təslim olması ilə qələbə lövhədə görünmür: onu yoxlamaq olmur.',
     unratedSetupPosition: 'partiya başlanğıc mövqedən başlamayıb.',
     unratedNotAnnounced: 'başlamazdan əvvəl elan edilməyib. Ayarlardan yenidən başlat.',
     unratedMismatch: 'elan edilənə uyğun deyil: səviyyə, vaxt və ya rəng dəyişib.',
@@ -267,6 +274,7 @@ export const az: Traduction = {
     ratedServerLost: 'Server artıq cavab vermir. Partiya davam edir, amma reytinqli olmayacaq.',
     unratedUnavailable: 'reytinq xidməti əlçatan deyildi. Partiya saxlanılıb.',
     unratedUnknown: 'server onu saymadı.',
+    tcMinutes: '{m} dəq',
     tcUnlimited: 'Limitsiz',
     tcHelp3: 'Hər kəsə üç dəqiqə, əlavəsiz. Reflekslər üçün.',
     tcHelp5: 'Hər kəsə beş dəqiqə, əlavəsiz.',
@@ -289,6 +297,9 @@ export const az: Traduction = {
     leaveTitle: 'Davam edən oyundan çıxılsın?',
     leaveHint: 'Yenisini başlamaq üçün ayarlara qayıdırsan.',
     leaveAction: 'Oyundan çıx',
+    sessionThemes: '“{palier}” pilləsi üçün mövzular',
+    ratedSession: 'Mövzulu məşqdə əlçatan deyil: bu, məşqdir.',
+    summarySession: '“{theme}” məşqi',
   },
 
   live: {
@@ -349,8 +360,26 @@ export const az: Traduction = {
   },
 
   appariement: {
+    row: 'Rəqib tap',
+    rowDetail: 'İndi eyni vaxt nəzarətini axtaran biri. Keçid göndərmək lazım deyil.',
+    rowImpossible: 'Axtarış real vaxtda gedir: dəqiqə ilə vaxt nəzarəti seç.',
+    title: 'Rəqib tap',
+    intro: 'Vaxt nəzarəti seç: eynisini axtaran ilk adamla oynayacaqsan.',
+    timeControl: 'Axtarılan vaxt nəzarəti',
+    categoryNote: '{categorie}. İkiniz də daxil olmusunuzsa reytinqli, yoxsa dostluq oyunu.',
+    search: 'Axtar',
     back: 'Geri',
+    searching: 'Rəqib axtarılır…',
+    searchingHint:
+      '{cadence} ilə. Nə qədər çox gözləsən, bir o qədər böyük reytinq fərqi qəbul olunur.',
+    elapsed: 'Gözləmə: {duree}',
     cancel: 'Ləğv et',
+    found: 'Rəqib tapıldı: {pseudo}',
+    errors: {
+      badTimeControl: 'Bu vaxt nəzarəti sürətli axtarışda yoxdur.',
+      queueFull: 'İndi çox adam axtarır. Bir azdan yenidən cəhd et.',
+      replaced: 'Axtarışın başqa vərəqə keçdi.',
+    },
   },
 
   lichess: {
@@ -463,6 +492,24 @@ export const az: Traduction = {
     switchTo2d: '2D-yə keç',
     contextLost: 'Cihazın qrafik yaddaşı geri aldı. Partiya davam edir, heç nə itməyib.',
     backTo2d: '2D-yə qayıt',
+  },
+
+  vision: {
+    mistakes: '{n} səhv',
+    mistakesOne: '{n} səhv',
+    intro:
+      'Bir xana elan olunur, sən onu klikləyirsən. Otuz saniyə. “f6” xanasını tapmaq üçün düşündükcə, o vaxt hesablamadan gedir.',
+    foundAndAccuracy: 'xana tapıldı · dəqiqlik {taux}%',
+    over: 'Raund bitdi.',
+    ready: 'Başlayaq? İlk xana burada görünəcək.',
+    time: 'Vaxt',
+    found: 'Tapılan',
+    record: 'Rekord',
+    fromBlack: 'Qaralar tərəfdən bax',
+    fromBlackHint:
+      'Başqa məşqdir və ən çox çatışmayanı da budur: öz tərəfini əzbər bilirsən, o biri tərəfi heç vaxt.',
+    noPenalty:
+      'Səhv vaxt aparmır: məqsəd refleks yaratmaqdır, təzyiq yox. Otuz saniyədə otuz xananı hədəflə.',
   },
 
   next: {
@@ -621,6 +668,33 @@ export const az: Traduction = {
   confidentialite: {
     notificationsTitle: 'Bildirişlər',
     deleteTitle: 'Hesabını sil',
+  },
+
+  horsLigne: {
+    title: 'Bağlantı yoxdur',
+    pageNeedsNetwork: 'Bu səhifəyə bağlantı lazımdır. Hələlik bunlardan istifadə edə bilərsən:',
+    stillWorks: 'Oflayn işləyənlər',
+    retry: 'Yenidən cəhd et',
+    ratedNeedsNetwork: 'Reytinqli oyunlara bağlantı lazımdır.',
+    engineTakesOver: 'Bağlantı yoxdur: kompüter cihazının öz mühərriki ilə davam edir.',
+    settingTitle: 'Oflayn',
+    settingBlurb: 'Dərslər, debütlərin və kompüterə qarşı oyunlar, hətta qatarda.',
+    ready: 'Hazırdır',
+    downloading: 'Yüklənir… {n}%',
+    failed: 'Yükləmə dayandı. Yenidən cəhd et.',
+    download: 'Yüklə',
+    downloadSize: 'Yüklə ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Kompüterində',
+    intro:
+      'İş masasında ikon və öz pəncərəsi, vərəqsiz və ünvan sətirsiz. Yükləməyə heç nə yoxdur: eyni saytdır.',
+    button: 'Bu kompüterə quraşdır',
+    done: 'Quraşdırıldı: Le Coup Parfait iş masasında gözləyir.',
+    chrome: 'Chrome və ya Edge: ünvan sətrinin sağındakı quraşdırma ikonuna kliklə.',
+    safari: 'Mac-də Safari: File menyusu, sonra “Add to Dock”.',
+    firefox: 'Firefox sayt quraşdıra bilmir: bu səhifəni Chrome və ya Edge ilə aç.',
   },
 
   install: {
@@ -839,10 +913,38 @@ export const az: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} xal qələbə şansı',
     best: 'ən yaxşı',
+    listenWhy: 'Niyə {coup}, dinlə',
+    listenExplanationOf: '{coup} izahını dinlə',
+    playInstead: '{coup}: bu daha yaxşıdır',
+    notReplayable: 'Bu gedişi bu mövqedə təkrarlamaq olmur.',
+    notReplayableHint: 'İzah yalnız təxmin olardı.',
+    placeholder:
+      'Şərh rejimi açıqdır. Hər gedişdən sonra nə oynamaq mümkün olduğunu görəcəksən: ən yaxşı üç variant və səbəbləri.',
+    staleBefore: 'Gedişin haqqında',
+    staleAfter: '– mövqe o vaxtdan dəyişib.',
+    check: 'Şah',
+    mate: 'Mat',
+    review: 'Yenidən bax',
+    analysing: 'Gediş təhlil edilir…',
+    muteVoice: 'Səsi söndür',
+    unmuteVoice: 'Səsi aç',
+    replayFull: 'Bütün izahı yenidən dinlə',
+    replay: 'İzahı yenidən dinlə',
+    hideBestMove: 'Təklif olunan gedişi lövhədə gizlət',
+    showBestMove: 'Təklif olunan gedişi lövhədə göstər',
+    bestMoveAria: 'Təklif olunan gedişi göstər',
+    resume: 'Oyuna davam et',
+    pauseToRead: 'Oxumaq üçün fasilə',
     resumeShort: 'Davam et',
+    pauseShort: 'Fasilə',
     whatYouCouldPlay: 'Nə oynaya bilərdin',
     played: 'oynanan',
+    yourMoveBest: 'Sənin gedişin: ən yaxşısı',
+    nothingBetter: 'Mühərrikdə daha yaxşısı yox idi.',
+    disable: 'Şərh rejimini söndür',
+    toggleTitle: 'Hər gedişi dərhal şərh et',
     mode: 'Şərh rejimi',
   },
 
@@ -858,8 +960,33 @@ export const az: Traduction = {
   },
 
   legend: {
+    aria: 'Oxlar nə deməkdir',
+    safeWins: 'Material qazanırsan',
+    safeWinsTitle: 'Bu gediş riskindən çoxunu qazandırır.',
+    safeSquare: 'Təhlükəsiz xana',
+    safeSquareTitle: 'Orada fiqur hücum altında deyil və ya qorunur.',
+    evenTrade: 'Bərabər dəyişmə',
+    evenTradeTitle: 'Aldığın qədər itirirsən.',
+    losesPiece: 'Fiquru itirirsən',
+    losesPieceTitle: 'Fiqur kifayət qədər əvəz olmadan götürülərdi.',
     played: 'Sənin gedişin',
+    playedTitle: 'İndicə oynadığın gediş.',
+    playedBad: 'Sənin gedişin (səhv)',
+    playedBadTitle: 'Oynanan gediş: mühərrikə görə xeyli zəifdir.',
+    best: 'Bu daha yaxşıdır',
+    bestTitle: 'Əvvəlki mövqedə sənin gedişinin yerinə oynanmalı olan.',
     hint: 'İpucu',
+    hintTitle: 'İpucunun təklif etdiyi gediş.',
+    look: 'Bura bax',
+    lookTitle: 'Məşqçinin sənə göstərdiyi.',
+    danger: 'Təhdid',
+    dangerTitle: 'Rəqibin diqqət ediləsi gedişi.',
+    solution: 'Həll',
+    solutionTitle: 'Gözlənilən gediş.',
+    yourMoveNamed: '{coup}: sənin gedişin',
+    insteadNamed: '{coup}: sənin gedişinin yerinə',
+    playedNamed: '{coup}: oynanan gediş',
+    mistakeNamed: '{coup}: səhv',
   },
 
   learn: {
@@ -1033,6 +1160,7 @@ export const az: Traduction = {
 
   listen: {
     title: 'Proqramı dinlə',
+    pause: 'Fasilə',
     nextLesson: 'Növbəti dərs',
   },
 
@@ -1043,6 +1171,7 @@ export const az: Traduction = {
     whiteToPlay: 'Ağların gedişi',
     blackToPlay: 'Qaraların gedişi',
     next: 'Növbəti tapşırıq',
+    retry: 'Yenidən cəhd et',
     showSolution: 'Həlli göstər',
     themes: 'Mövzular',
     streak: 'Seriya',
@@ -1524,6 +1653,24 @@ export const az: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} oyuna qoşuldu.',
+      disconnected: '{name} bağlantını itirdi.',
+      declined: '{name} oynamaq istəmir. Oyun ləğv edildi.',
+      left: '{name} oyunu tərk etdi.',
+      drawDeclined: 'Heç-heçə rədd edildi.',
+      takeback: 'Gediş geri götürüldü.',
+      hint: '{name} mühərrikdən ipucu istədi.',
+      hintSomeone: 'Kimsə mühərrikdən ipucu istədi.',
+      noShow: '{name} gözləmədi. Oyun ləğv edildi.',
+      notReconnected: '{name} yenidən qoşulmadı.',
+      idleAborted: 'Heç kim oynamadı: oyun ləğv edildi.',
+      aborted: 'Oyun ləğv edildi.',
+      restarting: 'Server yenidən başlayır; oyun birazdan davam edəcək.',
+    },
+  },
+
   notifications: {
     title: 'Bildirişlər',
     thisDeviceOnly: 'Yalnız bu cihazda.',
@@ -1670,6 +1817,7 @@ export const az: Traduction = {
     noLeds: 'Bu taxtanın işıqları yoxdur: düzəldiləsi xanalar burada yazılır.',
     toFix: 'Düzəldiləsi',
     pieceInHand: 'Əldə fiqur',
+    ready: 'Hazırdır',
   },
 
   homeIn: {
@@ -2379,6 +2527,10 @@ export const az: Traduction = {
     lessonNotFound: 'Dərs tapılmadı',
   },
 
+  crash: {
+    retry: 'Yenidən cəhd et',
+  },
+
   bits: {
     challengeFrom: '{pseudo} səni partiyaya çağırır',
     paste: 'Yapışdır',
@@ -2504,6 +2656,7 @@ export const az: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Hamısı',
     filterOnline: 'Onlayn',
+    search: 'Axtar',
     online: 'onlayn',
     gamesCount: '{n} partiya',
     password: 'Parol',
@@ -2516,6 +2669,8 @@ export const az: Traduction = {
 
   parts: {
     checkmate: 'Mat',
+    evenTrade: 'Bərabər dəyişmə',
+    safeSquare: 'Təhlükəsiz xana',
   },
 
   common: {

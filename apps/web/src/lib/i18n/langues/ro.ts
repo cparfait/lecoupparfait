@@ -242,6 +242,8 @@ export const ro: Traduction = {
     styleEngineHint: 'Cel mai puternic din lume, limitat la nivelul ales',
     styleHumanNote: 'Maia greșește așa cum greșesc cu adevărat oamenii la acest nivel.',
     styleEngineNote: 'Stockfish joacă precis, apoi face din senin o mutare slabă.',
+    styleOutOfRange:
+      'Maia a învățat din partide umane între {min} și {max} Elo și nu joacă în afara lor: la nivelul {niveau} joacă Stockfish. Ca să joci cu Maia, alege un nivel între {premier} și {dernier}.',
     step2: 'Culoarea ta și controlul de timp',
     yourColour: 'Culoarea ta',
     colour: 'Culoare',
@@ -276,6 +278,7 @@ export const ro: Traduction = {
     yourMove: 'Mutarea ta',
     advisedMove: 'Mutare sugerată (nr. {rang})',
     evaluation: 'Evaluare: {score}.',
+    expectedLine: 'Continuare așteptată: {coups}.',
     engineTop: 'Motorul o pune prima la această adâncime.',
     hintFailed: 'Nu se poate calcula un indiciu acum.',
     hintTitle: 'Cere motorului cea mai bună mutare',
@@ -289,7 +292,11 @@ export const ro: Traduction = {
     usedTakeback:
       'ai retras o mutare. Fără Elo, carieră sau misiunea zilei, dar nici nu pierzi nimic.',
     ratedAnnounceFailed: 'această partidă nu va fi cu Elo',
+    ratedAnnounceFailedHint:
+      'Serverul nu a putut înregistra anunțul. Întoarce-te și începe din nou partida ca să conteze.',
     unratedNoOpponent: 'adversarul nu are Elo anunțat.',
+    unratedUnverifiable:
+      'o victorie la timp sau prin cedarea calculatorului nu se vede pe tablă: nu poate fi verificată.',
     unratedSetupPosition: 'partida nu a început din poziția inițială.',
     unratedNotAnnounced: 'nu a fost anunțată înainte de start. Pornește-o din nou din setări.',
     unratedMismatch: 'nu corespunde cu anunțul: nivelul, ritmul sau culoarea s-au schimbat.',
@@ -301,6 +308,7 @@ export const ro: Traduction = {
     ratedServerLost: 'Serverul nu mai răspunde. Partida continuă, dar nu va conta la clasament.',
     unratedUnavailable: 'serviciul de Elo nu era disponibil. Partida e arhivată.',
     unratedUnknown: 'serverul nu a socotit-o.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Fără limită',
     tcHelp3: 'Trei minute fiecare, fără increment. Pentru reflexe.',
     tcHelp5: 'Cinci minute fiecare, fără increment.',
@@ -323,6 +331,9 @@ export const ro: Traduction = {
     leaveTitle: 'Părăsești partida în curs?',
     leaveHint: 'Revii la setări ca să începi alta.',
     leaveAction: 'Părăsește partida',
+    sessionThemes: 'Teme pentru treapta „{palier}”',
+    ratedSession: 'Indisponibil într-o sesiune tematică: e antrenament.',
+    summarySession: 'Sesiune „{theme}”',
   },
 
   live: {
@@ -383,8 +394,26 @@ export const ro: Traduction = {
   },
 
   appariement: {
+    row: 'Găsește un adversar',
+    rowDetail: 'Cineva care caută chiar acum același ritm. Fără link de trimis.',
+    rowImpossible: 'Căutarea se face în timp real: alege un ritm în minute.',
+    title: 'Găsește un adversar',
+    intro: 'Alege un ritm: vei juca împotriva primei persoane care îl caută pe același.',
+    timeControl: 'Ritm de căutat',
+    categoryNote: '{categorie}. Cu rating dacă sunteți amândoi conectați, altfel amicală.',
+    search: 'Caută',
     back: 'Înapoi',
+    searching: 'Se caută un adversar…',
+    searchingHint:
+      'La {cadence}. Cu cât aștepți mai mult, cu atât se acceptă o diferență de rating mai mare.',
+    elapsed: 'Așteptare: {duree}',
     cancel: 'Anulează',
+    found: 'Adversar găsit: {pseudo}',
+    errors: {
+      badTimeControl: 'Acest ritm nu este disponibil la asocierea rapidă.',
+      queueFull: 'Prea multă lume caută acum. Încearcă din nou imediat.',
+      replaced: 'Căutarea ta s-a mutat în altă filă.',
+    },
   },
 
   lichess: {
@@ -501,6 +530,24 @@ export const ro: Traduction = {
     contextLost:
       'Dispozitivul a recuperat memoria grafică. Partida continuă, nimic nu s-a pierdut.',
     backTo2d: 'Înapoi la 2D',
+  },
+
+  vision: {
+    mistakes: 'Greșeli: {n}',
+    mistakesOne: 'Greșeli: {n}',
+    intro:
+      'Se anunță un câmp și apeși pe el. Treizeci de secunde. Cât timp trebuie să te gândești unde e „f6”, acel timp se ia din calcul.',
+    foundAndAccuracy: 'câmpuri găsite · precizie {taux}%',
+    over: 'Rundă încheiată.',
+    ready: 'Totul e gata? Primul câmp va apărea aici.',
+    time: 'Timp',
+    found: 'Găsite',
+    record: 'Record',
+    fromBlack: 'Vedere dinspre negru',
+    fromBlackHint:
+      'Alt exercițiu, și cel care lipsește cel mai des: partea ta o știi pe de rost, pe cealaltă niciodată.',
+    noPenalty:
+      'O greșeală nu ia din timp: scopul e un reflex, nu presiunea. Țintește treizeci de câmpuri în treizeci de secunde.',
   },
 
   next: {
@@ -661,6 +708,33 @@ export const ro: Traduction = {
   confidentialite: {
     notificationsTitle: 'Notificări',
     deleteTitle: 'Șterge-ți contul',
+  },
+
+  horsLigne: {
+    title: 'Fără conexiune',
+    pageNeedsNetwork: 'Această pagină are nevoie de ea. Între timp, poți folosi:',
+    stillWorks: 'Ce funcționează offline',
+    retry: 'Încearcă din nou',
+    ratedNeedsNetwork: 'Partidele cu rating au nevoie de conexiune.',
+    engineTakesOver: 'Fără conexiune: calculatorul continuă cu motorul dispozitivului tău.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lecții, deschiderile tale și partide cu calculatorul, chiar și în tren.',
+    ready: 'Gata',
+    downloading: 'Se descarcă… {n}%',
+    failed: 'Descărcarea s-a oprit. Încearcă din nou.',
+    download: 'Descarcă',
+    downloadSize: 'Descarcă ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Pe calculatorul tău',
+    intro:
+      'O pictogramă pe desktop și o fereastră proprie, fără file și fără bară de adrese. Nimic de descărcat: e același site.',
+    button: 'Instalează pe acest calculator',
+    done: 'Instalat: Le Coup Parfait te așteaptă pe desktop.',
+    chrome: 'Chrome sau Edge: apasă pictograma de instalare din dreapta barei de adrese.',
+    safari: 'Safari pe Mac: meniul Fișier, apoi „Adaugă în Dock”.',
+    firefox: 'Firefox nu poate instala un site: deschide pagina în Chrome sau Edge.',
   },
 
   install: {
@@ -908,10 +982,38 @@ export const ro: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pct șanse de câștig',
     best: 'cea mai bună',
+    listenWhy: 'Ascultă de ce {coup}',
+    listenExplanationOf: 'Ascultă explicația pentru {coup}',
+    playInstead: '{coup} – mai bine așa',
+    notReplayable: 'Mutarea nu poate fi rejucată în această poziție.',
+    notReplayableHint: 'Explicația ar fi doar o presupunere.',
+    placeholder:
+      'Modul comentat este activ. După fiecare mutare vei vedea ce puteai juca: cele mai bune trei opțiuni și motivul fiecăreia.',
+    staleBefore: 'Despre mutarea ta',
+    staleAfter: '– poziția s-a schimbat între timp.',
+    check: 'Șah',
+    mate: 'Mat',
+    review: 'Privește din nou',
+    analysing: 'Se analizează mutarea…',
+    muteVoice: 'Oprește vocea',
+    unmuteVoice: 'Pornește vocea',
+    replayFull: 'Ascultă din nou explicația completă',
+    replay: 'Ascultă din nou explicația',
+    hideBestMove: 'Ascunde pe tablă mutarea sugerată',
+    showBestMove: 'Arată pe tablă mutarea sugerată',
+    bestMoveAria: 'Arată mutarea sugerată',
+    resume: 'Reia partida',
+    pauseToRead: 'Pauză pentru citit',
     resumeShort: 'Continuă',
+    pauseShort: 'Pauză',
     whatYouCouldPlay: 'Ce ai fi putut juca',
     played: 'jucată',
+    yourMoveBest: 'Mutarea ta – cea mai bună',
+    nothingBetter: 'Motorul nu avea nimic mai bun.',
+    disable: 'Dezactivează modul comentat',
+    toggleTitle: 'Comentează fiecare mutare în direct',
     mode: 'Mod comentariu',
   },
 
@@ -930,8 +1032,33 @@ export const ro: Traduction = {
   },
 
   legend: {
+    aria: 'Ce înseamnă săgețile',
+    safeWins: 'Câștigi material',
+    safeWinsTitle: 'Mutarea câștigă mai mult decât riscă.',
+    safeSquare: 'Câmp sigur',
+    safeSquareTitle: 'Acolo piesa nu este atacată sau este apărată.',
+    evenTrade: 'Schimb egal',
+    evenTradeTitle: 'Pierzi cât capturezi.',
+    losesPiece: 'Pierzi piesa',
+    losesPieceTitle: 'Piesa ar fi capturată fără compensație suficientă.',
     played: 'Mutarea ta',
+    playedTitle: 'Mutarea pe care tocmai ai jucat-o.',
+    playedBad: 'Mutarea ta (greșeală)',
+    playedBadTitle: 'Mutarea jucată: motorul o consideră clar mai slabă.',
+    best: 'Mai bine așa',
+    bestTitle: 'Ce era de jucat în locul mutării tale, în poziția anterioară.',
     hint: 'Indiciu',
+    hintTitle: 'Mutarea sugerată de indiciu.',
+    look: 'De privit',
+    lookTitle: 'Ce îți arată antrenorul.',
+    danger: 'Amenințare',
+    dangerTitle: 'O mutare a adversarului la care să fii atent.',
+    solution: 'Soluția',
+    solutionTitle: 'Mutarea așteptată.',
+    yourMoveNamed: '{coup} – mutarea ta',
+    insteadNamed: '{coup} – în locul mutării tale',
+    playedNamed: '{coup} – mutarea jucată',
+    mistakeNamed: '{coup} – greșeală',
   },
 
   learn: {
@@ -1118,6 +1245,7 @@ export const ro: Traduction = {
 
   listen: {
     title: 'Ascultă programa',
+    pause: 'Pauză',
     previousLesson: 'Lecția anterioară',
     nextLesson: 'Lecția următoare',
   },
@@ -1650,6 +1778,24 @@ export const ro: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} a intrat în partidă.',
+      disconnected: '{name} s-a deconectat.',
+      declined: '{name} nu vrea să joace. Partida este anulată.',
+      left: '{name} a părăsit partida.',
+      drawDeclined: 'Remiză refuzată.',
+      takeback: 'Mutare retrasă.',
+      hint: '{name} a cerut un indiciu motorului.',
+      hintSomeone: 'Cineva a cerut un indiciu motorului.',
+      noShow: '{name} nu a rămas. Partida este anulată.',
+      notReconnected: '{name} nu s-a reconectat.',
+      idleAborted: 'Nimeni nu a mutat: partida este anulată.',
+      aborted: 'Partidă anulată.',
+      restarting: 'Serverul repornește; partida continuă imediat.',
+    },
+  },
+
   notifications: {
     title: 'Notificări',
     thisDeviceOnly: 'Doar pe acest dispozitiv.',
@@ -1796,6 +1942,7 @@ export const ro: Traduction = {
     noLeds: 'Tabla aceasta nu are lumini: câmpurile de corectat sunt afișate aici.',
     toFix: 'De corectat',
     pieceInHand: 'Piesă în mână',
+    ready: 'Gata',
   },
 
   homeIn: {
@@ -2638,6 +2785,7 @@ export const ro: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Toate',
     filterOnline: 'Online',
+    search: 'Caută',
     online: 'online',
     gamesCount: 'Partide: {n}',
     password: 'Parolă',
@@ -2650,6 +2798,8 @@ export const ro: Traduction = {
 
   parts: {
     checkmate: 'Șah mat',
+    evenTrade: 'Schimb egal',
+    safeSquare: 'Câmp sigur',
   },
 
   common: {

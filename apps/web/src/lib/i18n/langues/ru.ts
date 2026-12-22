@@ -240,6 +240,8 @@ export const ru: Traduction = {
     styleEngineHint: 'Сильнейший в мире, ограниченный до выбранного уровня',
     styleHumanNote: 'Maia ошибается так, как люди на этом уровне ошибаются на самом деле.',
     styleEngineNote: 'Stockfish играет точно, а потом вдруг делает слабый ход.',
+    styleOutOfRange:
+      'Maia училась на партиях людей с Эло от {min} до {max} и вне этих границ не играет: на уровне {niveau} играет Stockfish. Для игры с Maia выбери уровень от {premier} до {dernier}.',
     step2: 'Твой цвет и контроль времени',
     yourColour: 'Твой цвет',
     colour: 'Цвет',
@@ -272,6 +274,7 @@ export const ru: Traduction = {
     yourMove: 'Твой ход',
     advisedMove: 'Рекомендуемый ход (№ {rang})',
     evaluation: 'Оценка: {score}.',
+    expectedLine: 'Ожидаемое продолжение: {coups}.',
     engineTop: 'На этой глубине движок ставит его первым.',
     hintFailed: 'Сейчас не удаётся вычислить подсказку.',
     hintTitle: 'Спросить у движка лучший ход',
@@ -283,7 +286,11 @@ export const ru: Traduction = {
     usedHint: 'была подсказка. Без рейтинга, карьеры и задания дня, но ничего и не теряется.',
     usedTakeback: 'был возврат хода. Без рейтинга, карьеры и задания дня, но ничего и не теряется.',
     ratedAnnounceFailed: 'эта партия не пойдёт в рейтинг',
+    ratedAnnounceFailedHint:
+      'Сервер не смог записать объявление. Вернись и начни партию заново, чтобы она засчиталась.',
     unratedNoOpponent: 'у соперника не указан рейтинг.',
+    unratedUnverifiable:
+      'победу по времени или из-за сдачи компьютера по доске не видно: проверить её нельзя.',
     unratedSetupPosition: 'партия началась не с начальной позиции.',
     unratedNotAnnounced: 'она не была объявлена заранее. Запусти её снова из настроек.',
     unratedMismatch: 'она не совпадает с объявленной: изменились уровень, время или цвет.',
@@ -295,6 +302,7 @@ export const ru: Traduction = {
     ratedServerLost: 'Сервер перестал отвечать. Партия продолжается, но на рейтинг не повлияет.',
     unratedUnavailable: 'служба рейтинга была недоступна. Партия сохранена.',
     unratedUnknown: 'сервер её не засчитал.',
+    tcMinutes: '{m} мин',
     tcUnlimited: 'Без ограничения',
     tcHelp3: 'По три минуты, без добавления. Для реакции.',
     tcHelp5: 'По пять минут, без добавления.',
@@ -317,6 +325,9 @@ export const ru: Traduction = {
     leaveTitle: 'Выйти из текущей партии?',
     leaveHint: 'Ты вернёшься к настройкам, чтобы начать другую.',
     leaveAction: 'Выйти из партии',
+    sessionThemes: 'Темы для ступени «{palier}»',
+    ratedSession: 'Недоступно в тематической тренировке: это упражнение.',
+    summarySession: 'Тренировка «{theme}»',
   },
 
   live: {
@@ -379,8 +390,26 @@ export const ru: Traduction = {
   },
 
   appariement: {
+    row: 'Найти соперника',
+    rowDetail: 'Кто-то ищет тот же контроль времени прямо сейчас. Ссылка не нужна.',
+    rowImpossible: 'Поиск идёт в реальном времени: выбери контроль в минутах.',
+    title: 'Найти соперника',
+    intro: 'Выбери контроль времени: соперником станет первый, кто ищет такой же.',
+    timeControl: 'Контроль для поиска',
+    categoryNote: '{categorie}. На рейтинг, если вы оба вошли в аккаунт, иначе товарищеская.',
+    search: 'Искать',
     back: 'Назад',
+    searching: 'Поиск соперника…',
+    searchingHint:
+      'Контроль {cadence}. Чем дольше ожидание, тем шире допустимая разница в рейтинге.',
+    elapsed: 'Ожидание: {duree}',
     cancel: 'Отмена',
+    found: 'Соперник найден: {pseudo}',
+    errors: {
+      badTimeControl: 'Этот контроль недоступен для быстрого подбора.',
+      queueFull: 'Сейчас ищет слишком много людей. Попробуй чуть позже.',
+      replaced: 'Поиск перешёл в другую вкладку.',
+    },
   },
 
   lichess: {
@@ -493,6 +522,24 @@ export const ru: Traduction = {
     switchTo2d: 'Перейти в 2D',
     contextLost: 'Устройство забрало графическую память. Партия продолжается, ничего не потеряно.',
     backTo2d: 'Вернуться в 2D',
+  },
+
+  vision: {
+    mistakes: 'Ошибок: {n}',
+    mistakesOne: 'Ошибок: {n}',
+    intro:
+      'Называется поле — нажми на него. Тридцать секунд. Пока приходится думать, где «f6», это время уходит у расчёта.',
+    foundAndAccuracy: 'полей найдено · точность {taux} %',
+    over: 'Раунд окончен.',
+    ready: 'Начнём? Первое поле появится здесь.',
+    time: 'Время',
+    found: 'Найдено',
+    record: 'Рекорд',
+    fromBlack: 'Смотреть за чёрных',
+    fromBlackHint:
+      'Другое упражнение, и его чаще всего не хватает: свою сторону знаешь наизусть, а чужую — никогда.',
+    noPenalty:
+      'Ошибка не отнимает время: цель — выработать рефлекс, а не давить. Стремись к тридцати полям за тридцать секунд.',
   },
 
   next: {
@@ -651,6 +698,33 @@ export const ru: Traduction = {
   confidentialite: {
     notificationsTitle: 'Уведомления',
     deleteTitle: 'Удалить аккаунт',
+  },
+
+  horsLigne: {
+    title: 'Нет соединения',
+    pageNeedsNetwork: 'Этой странице оно нужно. А пока доступно:',
+    stillWorks: 'Что работает без сети',
+    retry: 'Повторить',
+    ratedNeedsNetwork: 'Для рейтинговых партий нужно соединение.',
+    engineTakesOver: 'Нет соединения: компьютер продолжает на движке твоего устройства.',
+    settingTitle: 'Без сети',
+    settingBlurb: 'Уроки, твои дебюты и партии с компьютером, даже в поезде.',
+    ready: 'Готово',
+    downloading: 'Загрузка… {n} %',
+    failed: 'Загрузка прервалась. Попробуй снова.',
+    download: 'Загрузить',
+    downloadSize: 'Загрузить ({mo} МБ)',
+  },
+
+  installDesktop: {
+    title: 'На твоём компьютере',
+    intro:
+      'Значок на рабочем столе и отдельное окно, без вкладок и адресной строки. Загружать нечего: это тот же сайт.',
+    button: 'Установить на этот компьютер',
+    done: 'Установлено: Le Coup Parfait ждёт на рабочем столе.',
+    chrome: 'Chrome или Edge: нажми на значок установки справа в адресной строке.',
+    safari: 'Safari на Mac: меню «Файл», затем «Добавить в Dock».',
+    firefox: 'Firefox не умеет устанавливать сайты: открой эту страницу в Chrome или Edge.',
   },
 
   install: {
@@ -896,10 +970,38 @@ export const ru: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} п. шансов на победу',
     best: 'лучший',
+    listenWhy: 'Прослушать, почему {coup}',
+    listenExplanationOf: 'Прослушать объяснение хода {coup}',
+    playInstead: '{coup} — лучше так',
+    notReplayable: 'Этот ход нельзя повторить в этой позиции.',
+    notReplayableHint: 'Объяснение было бы выдумкой.',
+    placeholder:
+      'Комментарии включены. После каждого хода будет видно, что можно было сыграть: три лучших варианта и причина каждого.',
+    staleBefore: 'О твоём ходе',
+    staleAfter: '— позиция с тех пор изменилась.',
+    check: 'Шах',
+    mate: 'Мат',
+    review: 'Посмотреть ещё раз',
+    analysing: 'Анализ хода…',
+    muteVoice: 'Выключить голос',
+    unmuteVoice: 'Включить голос',
+    replayFull: 'Прослушать полное объяснение ещё раз',
+    replay: 'Прослушать объяснение ещё раз',
+    hideBestMove: 'Скрыть подсказанный ход на доске',
+    showBestMove: 'Показать подсказанный ход на доске',
+    bestMoveAria: 'Показать подсказанный ход',
+    resume: 'Продолжить партию',
+    pauseToRead: 'Пауза, чтобы прочитать',
     resumeShort: 'Продолжить',
+    pauseShort: 'Пауза',
     whatYouCouldPlay: 'Что можно было сыграть',
     played: 'сыграно',
+    yourMoveBest: 'Твой ход — лучший',
+    nothingBetter: 'Лучшего хода движок не нашёл.',
+    disable: 'Выключить комментарии',
+    toggleTitle: 'Комментировать каждый ход сразу',
     mode: 'Режим комментариев',
   },
 
@@ -918,8 +1020,33 @@ export const ru: Traduction = {
   },
 
   legend: {
+    aria: 'Что означают стрелки',
+    safeWins: 'Выигрыш материала',
+    safeWinsTitle: 'Этот ход даёт больше, чем ставит под угрозу.',
+    safeSquare: 'Безопасное поле',
+    safeSquareTitle: 'Там фигуру не атакуют или она защищена.',
+    evenTrade: 'Равный размен',
+    evenTradeTitle: 'Теряешь столько же, сколько берёшь.',
+    losesPiece: 'Потеря фигуры',
+    losesPieceTitle: 'Фигуру возьмут без достаточной компенсации.',
     played: 'Твой ход',
+    playedTitle: 'Твой последний ход.',
+    playedBad: 'Твой ход (ошибка)',
+    playedBadTitle: 'Сделанный ход: движок считает его явно хуже.',
+    best: 'Лучше так',
+    bestTitle: 'Что стоило сыграть вместо твоего хода в предыдущей позиции.',
     hint: 'Подсказка',
+    hintTitle: 'Ход из подсказки.',
+    look: 'Обрати внимание',
+    lookTitle: 'То, что показывает тренер.',
+    danger: 'Угроза',
+    dangerTitle: 'Ход соперника, за которым нужно следить.',
+    solution: 'Решение',
+    solutionTitle: 'Ожидаемый ход.',
+    yourMoveNamed: '{coup} — твой ход',
+    insteadNamed: '{coup} — вместо твоего хода',
+    playedNamed: '{coup} — сделанный ход',
+    mistakeNamed: '{coup} — ошибка',
   },
 
   learn: {
@@ -1103,6 +1230,7 @@ export const ru: Traduction = {
 
   listen: {
     title: 'Слушать курс',
+    pause: 'Пауза',
     previousLesson: 'Предыдущий урок',
     nextLesson: 'Следующий урок',
   },
@@ -1629,6 +1757,24 @@ export const ru: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} теперь в партии.',
+      disconnected: '{name}: соединение потеряно.',
+      declined: '{name} не хочет играть. Партия отменена.',
+      left: '{name} больше не в партии.',
+      drawDeclined: 'Ничья отклонена.',
+      takeback: 'Ход возвращён.',
+      hint: '{name} берёт подсказку у движка.',
+      hintSomeone: 'У движка попросили подсказку.',
+      noShow: '{name} больше не ждёт. Партия отменена.',
+      notReconnected: '{name}: соединение не восстановлено.',
+      idleAborted: 'Никто не сходил: партия отменена.',
+      aborted: 'Партия отменена.',
+      restarting: 'Сервер перезапускается; партия скоро продолжится.',
+    },
+  },
+
   notifications: {
     title: 'Уведомления',
     thisDeviceOnly: 'Только на этом устройстве.',
@@ -1774,6 +1920,7 @@ export const ru: Traduction = {
     noLeds: 'У этой доски нет подсветки: поля для исправления показаны здесь.',
     toFix: 'Исправить',
     pieceInHand: 'Фигура в руке',
+    ready: 'Готово',
   },
 
   homeIn: {
@@ -2613,6 +2760,7 @@ export const ru: Traduction = {
     statusStalemate: 'Пат',
     filterAll: 'Все',
     filterOnline: 'В сети',
+    search: 'Искать',
     online: 'в сети',
     gamesCount: 'Партий: {n}',
     password: 'Пароль',
@@ -2625,6 +2773,8 @@ export const ru: Traduction = {
 
   parts: {
     checkmate: 'Мат',
+    evenTrade: 'Равный размен',
+    safeSquare: 'Безопасное поле',
   },
 
   common: {

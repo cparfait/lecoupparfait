@@ -234,6 +234,8 @@ export const uk: Traduction = {
     styleEngineHint: 'Найсильніший у світі, обмежений до обраного рівня',
     styleHumanNote: 'Maia помиляється так, як люди на цьому рівні помиляються насправді.',
     styleEngineNote: 'Stockfish грає точно, а потім раптом робить слабкий хід.',
+    styleOutOfRange:
+      'Maia вчилася на партіях людей з Ело від {min} до {max} і поза цими межами не грає: на рівні {niveau} грає Stockfish. Для гри з Maia вибери рівень від {premier} до {dernier}.',
     step2: 'Твій колір і контроль часу',
     yourColour: 'Твій колір',
     colour: 'Колір',
@@ -267,6 +269,7 @@ export const uk: Traduction = {
     yourMove: 'Твій хід',
     advisedMove: 'Рекомендований хід (№ {rang})',
     evaluation: 'Оцінка: {score}.',
+    expectedLine: 'Очікуване продовження: {coups}.',
     engineTop: 'На цій глибині рушій ставить його першим.',
     hintFailed: 'Зараз не вдається обчислити підказку.',
     hintTitle: 'Запитати в рушія найкращий хід',
@@ -279,7 +282,11 @@ export const uk: Traduction = {
     usedTakeback:
       "було повернення ходу. Без рейтингу, кар'єри й завдання дня, але нічого й не втрачено.",
     ratedAnnounceFailed: 'ця партія не піде в рейтинг',
+    ratedAnnounceFailedHint:
+      'Сервер не зміг записати оголошення. Повернися й почни партію знову, щоб вона зарахувалася.',
     unratedNoOpponent: 'у суперника не вказано рейтинг.',
+    unratedUnverifiable:
+      'перемогу за часом або через здачу комп’ютера на дошці не видно: перевірити її не можна.',
     unratedSetupPosition: 'партія почалася не з початкової позиції.',
     unratedNotAnnounced: 'її не було оголошено заздалегідь. Запусти її знову з налаштувань.',
     unratedMismatch: 'вона не збігається з оголошеною: змінилися рівень, час або колір.',
@@ -291,6 +298,7 @@ export const uk: Traduction = {
     ratedServerLost: 'Сервер перестав відповідати. Партія триває, але на рейтинг не вплине.',
     unratedUnavailable: 'служба рейтингу була недоступна. Партію збережено.',
     unratedUnknown: 'сервер її не зарахував.',
+    tcMinutes: '{m} хв',
     tcUnlimited: 'Без обмеження',
     tcHelp3: 'По три хвилини, без додавання. Для реакції.',
     tcHelp5: "По п'ять хвилин, без додавання.",
@@ -313,6 +321,9 @@ export const uk: Traduction = {
     leaveTitle: 'Вийти з поточної партії?',
     leaveHint: 'Ти повернешся до налаштувань, щоб почати іншу.',
     leaveAction: 'Вийти з партії',
+    sessionThemes: 'Теми для рівня «{palier}»',
+    ratedSession: 'Недоступно в тематичному тренуванні: це вправа.',
+    summarySession: 'Тренування «{theme}»',
   },
 
   live: {
@@ -373,8 +384,26 @@ export const uk: Traduction = {
   },
 
   appariement: {
+    row: 'Знайти суперника',
+    rowDetail: 'Хтось шукає той самий контроль часу просто зараз. Посилання не потрібне.',
+    rowImpossible: 'Пошук іде в реальному часі: вибери контроль у хвилинах.',
+    title: 'Знайти суперника',
+    intro: 'Вибери контроль часу: суперником стане перший, хто шукає такий самий.',
+    timeControl: 'Контроль для пошуку',
+    categoryNote: '{categorie}. На рейтинг, якщо ви обоє ввійшли в акаунт, інакше товариська.',
+    search: 'Шукати',
     back: 'Назад',
+    searching: 'Пошук суперника…',
+    searchingHint:
+      'Контроль {cadence}. Що довше очікування, то ширша допустима різниця в рейтингу.',
+    elapsed: 'Очікування: {duree}',
     cancel: 'Скасувати',
+    found: 'Суперника знайдено: {pseudo}',
+    errors: {
+      badTimeControl: 'Цей контроль недоступний для швидкого підбору.',
+      queueFull: 'Зараз шукає забагато людей. Спробуй трохи пізніше.',
+      replaced: 'Пошук перейшов до іншої вкладки.',
+    },
   },
 
   lichess: {
@@ -486,6 +515,24 @@ export const uk: Traduction = {
     switchTo2d: 'Перейти в 2D',
     contextLost: "Пристрій забрав графічну пам'ять. Партія триває, нічого не втрачено.",
     backTo2d: 'Назад до 2D',
+  },
+
+  vision: {
+    mistakes: 'Помилок: {n}',
+    mistakesOne: 'Помилок: {n}',
+    intro:
+      'Називається поле — натисни на нього. Тридцять секунд. Поки доводиться думати, де «f6», цей час забирається в розрахунку.',
+    foundAndAccuracy: 'полів знайдено · точність {taux} %',
+    over: 'Раунд закінчено.',
+    ready: 'Почнемо? Перше поле з’явиться тут.',
+    time: 'Час',
+    found: 'Знайдено',
+    record: 'Рекорд',
+    fromBlack: 'Дивитися за чорних',
+    fromBlackHint:
+      'Інша вправа, і її найчастіше бракує: свій бік знаєш напам’ять, а чужий — ніколи.',
+    noPenalty:
+      'Помилка не забирає часу: мета — виробити рефлекс, а не тиснути. Прагни тридцяти полів за тридцять секунд.',
   },
 
   next: {
@@ -644,6 +691,33 @@ export const uk: Traduction = {
   confidentialite: {
     notificationsTitle: 'Сповіщення',
     deleteTitle: 'Видалити акаунт',
+  },
+
+  horsLigne: {
+    title: 'Немає з’єднання',
+    pageNeedsNetwork: 'Цій сторінці воно потрібне. А поки доступно:',
+    stillWorks: 'Що працює без мережі',
+    retry: 'Повторити',
+    ratedNeedsNetwork: 'Для рейтингових партій потрібне з’єднання.',
+    engineTakesOver: 'Немає з’єднання: комп’ютер продовжує на рушії твого пристрою.',
+    settingTitle: 'Без мережі',
+    settingBlurb: 'Уроки, твої дебюти й партії з комп’ютером, навіть у потязі.',
+    ready: 'Готово',
+    downloading: 'Завантаження… {n} %',
+    failed: 'Завантаження перервалося. Спробуй знову.',
+    download: 'Завантажити',
+    downloadSize: 'Завантажити ({mo} МБ)',
+  },
+
+  installDesktop: {
+    title: 'На твоєму комп’ютері',
+    intro:
+      'Значок на робочому столі й окреме вікно, без вкладок і адресного рядка. Завантажувати нічого: це той самий сайт.',
+    button: 'Установити на цей комп’ютер',
+    done: 'Установлено: Le Coup Parfait чекає на робочому столі.',
+    chrome: 'Chrome або Edge: натисни значок установлення праворуч в адресному рядку.',
+    safari: 'Safari на Mac: меню «Файл», потім «Додати до Dock».',
+    firefox: 'Firefox не вміє встановлювати сайти: відкрий цю сторінку в Chrome або Edge.',
   },
 
   install: {
@@ -888,10 +962,38 @@ export const uk: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} п. шансів на перемогу',
     best: 'найкращий',
+    listenWhy: 'Прослухати, чому {coup}',
+    listenExplanationOf: 'Прослухати пояснення ходу {coup}',
+    playInstead: '{coup} — краще так',
+    notReplayable: 'Цей хід не можна повторити в цій позиції.',
+    notReplayableHint: 'Пояснення було б вигадкою.',
+    placeholder:
+      'Коментарі ввімкнено. Після кожного ходу буде видно, що можна було зіграти: три найкращі варіанти й причина кожного.',
+    staleBefore: 'Про твій хід',
+    staleAfter: '— позиція відтоді змінилася.',
+    check: 'Шах',
+    mate: 'Мат',
+    review: 'Подивитися ще раз',
+    analysing: 'Аналіз ходу…',
+    muteVoice: 'Вимкнути голос',
+    unmuteVoice: 'Увімкнути голос',
+    replayFull: 'Прослухати повне пояснення ще раз',
+    replay: 'Прослухати пояснення ще раз',
+    hideBestMove: 'Сховати підказаний хід на дошці',
+    showBestMove: 'Показати підказаний хід на дошці',
+    bestMoveAria: 'Показати підказаний хід',
+    resume: 'Продовжити партію',
+    pauseToRead: 'Пауза, щоб прочитати',
     resumeShort: 'Продовжити',
+    pauseShort: 'Пауза',
     whatYouCouldPlay: 'Що можна було зіграти',
     played: 'зіграно',
+    yourMoveBest: 'Твій хід — найкращий',
+    nothingBetter: 'Кращого ходу рушій не знайшов.',
+    disable: 'Вимкнути коментарі',
+    toggleTitle: 'Коментувати кожен хід одразу',
     mode: 'Режим коментарів',
   },
 
@@ -910,8 +1012,33 @@ export const uk: Traduction = {
   },
 
   legend: {
+    aria: 'Що означають стрілки',
+    safeWins: 'Виграш матеріалу',
+    safeWinsTitle: 'Цей хід дає більше, ніж ставить під загрозу.',
+    safeSquare: 'Безпечне поле',
+    safeSquareTitle: 'Там фігуру не атакують або вона захищена.',
+    evenTrade: 'Рівний розмін',
+    evenTradeTitle: 'Втрачаєш стільки ж, скільки береш.',
+    losesPiece: 'Втрата фігури',
+    losesPieceTitle: 'Фігуру візьмуть без достатньої компенсації.',
     played: 'Твій хід',
+    playedTitle: 'Твій останній хід.',
+    playedBad: 'Твій хід (помилка)',
+    playedBadTitle: 'Зроблений хід: рушій вважає його явно гіршим.',
+    best: 'Краще так',
+    bestTitle: 'Що варто було зіграти замість твого ходу в попередній позиції.',
     hint: 'Підказка',
+    hintTitle: 'Хід із підказки.',
+    look: 'Зверни увагу',
+    lookTitle: 'Те, що показує тренер.',
+    danger: 'Загроза',
+    dangerTitle: 'Хід суперника, за яким треба стежити.',
+    solution: 'Розв’язок',
+    solutionTitle: 'Очікуваний хід.',
+    yourMoveNamed: '{coup} — твій хід',
+    insteadNamed: '{coup} — замість твого ходу',
+    playedNamed: '{coup} — зроблений хід',
+    mistakeNamed: '{coup} — помилка',
   },
 
   learn: {
@@ -1095,6 +1222,7 @@ export const uk: Traduction = {
 
   listen: {
     title: 'Слухати курс',
+    pause: 'Пауза',
     previousLesson: 'Попередній урок',
     nextLesson: 'Наступний урок',
   },
@@ -1619,6 +1747,24 @@ export const uk: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} тепер у партії.',
+      disconnected: '{name}: з’єднання втрачено.',
+      declined: '{name} не хоче грати. Партію скасовано.',
+      left: '{name} більше не в партії.',
+      drawDeclined: 'Нічию відхилено.',
+      takeback: 'Хід повернуто.',
+      hint: '{name} бере підказку в рушія.',
+      hintSomeone: 'У рушія попросили підказку.',
+      noShow: '{name} не чекає на партію. Партію скасовано.',
+      notReconnected: '{name}: з’єднання не відновлено.',
+      idleAborted: 'Ніхто не походив: партію скасовано.',
+      aborted: 'Партію скасовано.',
+      restarting: 'Сервер перезапускається; партія скоро продовжиться.',
+    },
+  },
+
   notifications: {
     title: 'Сповіщення',
     thisDeviceOnly: 'Лише на цьому пристрої.',
@@ -1764,6 +1910,7 @@ export const uk: Traduction = {
     noLeds: 'Ця дошка не має підсвітки: поля для виправлення показано тут.',
     toFix: 'Виправити',
     pieceInHand: 'Фігура в руці',
+    ready: 'Готово',
   },
 
   homeIn: {
@@ -2601,6 +2748,7 @@ export const uk: Traduction = {
     statusStalemate: 'Пат',
     filterAll: 'Усі',
     filterOnline: 'У мережі',
+    search: 'Шукати',
     online: 'у мережі',
     gamesCount: 'Партій: {n}',
     password: 'Пароль',
@@ -2613,6 +2761,8 @@ export const uk: Traduction = {
 
   parts: {
     checkmate: 'Мат',
+    evenTrade: 'Рівний розмін',
+    safeSquare: 'Безпечне поле',
   },
 
   common: {

@@ -243,6 +243,8 @@ export const de: Traduction = {
     styleHumanNote: 'Maia macht die Fehler, die Menschen auf diesem Niveau wirklich machen.',
     styleEngineNote:
       'Stockfish spielt genau und macht dann aus heiterem Himmel einen schwachen Zug.',
+    styleOutOfRange:
+      'Maia hat aus Partien von Menschen zwischen {min} und {max} Elo gelernt und spielt nur in diesem Bereich: Auf Stufe {niveau} spielt Stockfish. Für Maia wähle eine Stufe zwischen {premier} und {dernier}.',
     step2: 'Deine Farbe und die Bedenkzeit',
     yourColour: 'Deine Farbe',
     colour: 'Farbe',
@@ -277,6 +279,7 @@ export const de: Traduction = {
     yourMove: 'Dein Zug',
     advisedMove: 'Empfohlener Zug (Nr. {rang})',
     evaluation: 'Bewertung: {score}.',
+    expectedLine: 'Erwartete Fortsetzung: {coups}.',
     engineTop: 'Die Engine setzt ihn bei dieser Tiefe an die erste Stelle.',
     hintFailed: 'Gerade lässt sich kein Tipp berechnen.',
     hintTitle: 'Die Engine nach dem besten Zug fragen',
@@ -290,7 +293,11 @@ export const de: Traduction = {
     usedTakeback:
       'du hast einen Zug zurückgenommen. Keine Wertung, keine Karriere, keine Tagesaufgabe, aber du verlierst auch nichts.',
     ratedAnnounceFailed: 'diese Partie wird nicht gewertet',
+    ratedAnnounceFailedHint:
+      'Der Server konnte die Ankündigung nicht speichern. Geh zurück und starte die Partie neu, damit sie zählt.',
     unratedNoOpponent: 'der Gegner hat keine angegebene Elo.',
+    unratedUnverifiable:
+      'ein Sieg auf Zeit oder durch Aufgabe des Computers ist auf dem Brett nicht zu sehen: Er lässt sich nicht prüfen.',
     unratedSetupPosition: 'die Partie begann nicht aus der Grundstellung.',
     unratedNotAnnounced:
       'sie war vor dem Start nicht angemeldet. Starte sie neu aus der Einrichtung.',
@@ -305,6 +312,7 @@ export const de: Traduction = {
       'Der Server antwortet nicht mehr. Die Partie geht weiter, wird aber nicht gewertet.',
     unratedUnavailable: 'der Wertungsdienst war nicht erreichbar. Die Partie bleibt gespeichert.',
     unratedUnknown: 'der Server hat sie nicht gezählt.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Ohne Limit',
     tcHelp3: 'Je drei Minuten, ohne Inkrement. Für die Reflexe.',
     tcHelp5: 'Je fünf Minuten, ohne Inkrement.',
@@ -327,6 +335,9 @@ export const de: Traduction = {
     leaveTitle: 'Laufende Partie verlassen?',
     leaveHint: 'Du kehrst zu den Einstellungen zurück, um eine neue zu starten.',
     leaveAction: 'Partie verlassen',
+    sessionThemes: 'Themen für die Stufe „{palier}“',
+    ratedSession: 'In einer Themenstunde nicht möglich: Das ist Training.',
+    summarySession: 'Themenstunde „{theme}“',
   },
 
   live: {
@@ -389,8 +400,26 @@ export const de: Traduction = {
   },
 
   appariement: {
+    row: 'Gegner finden',
+    rowDetail: 'Jemand, der gerade dieselbe Bedenkzeit sucht. Kein Link nötig.',
+    rowImpossible: 'Die Suche läuft in Echtzeit: Wähle eine Bedenkzeit in Minuten.',
+    title: 'Gegner finden',
+    intro: 'Wähle eine Bedenkzeit: Du spielst gegen die erste Person, die dieselbe sucht.',
+    timeControl: 'Gesuchte Bedenkzeit',
+    categoryNote: '{categorie}. Gewertet, wenn ihr beide angemeldet seid, sonst freundschaftlich.',
+    search: 'Suchen',
     back: 'Zurück',
+    searching: 'Gegner wird gesucht…',
+    searchingHint:
+      'Bei {cadence}. Je länger du wartest, desto größer darf der Wertungsabstand sein.',
+    elapsed: 'Wartezeit: {duree}',
     cancel: 'Abbrechen',
+    found: 'Gegner gefunden: {pseudo}',
+    errors: {
+      badTimeControl: 'Diese Bedenkzeit gibt es bei der Schnellsuche nicht.',
+      queueFull: 'Gerade suchen zu viele. Versuch es gleich noch einmal.',
+      replaced: 'Deine Suche läuft jetzt in einem anderen Tab.',
+    },
   },
 
   lichess: {
@@ -509,6 +538,24 @@ export const de: Traduction = {
     contextLost:
       'Dein Gerät hat den Grafikspeicher zurückgeholt. Die Partie geht weiter, nichts ist verloren.',
     backTo2d: 'Zurück zu 2D',
+  },
+
+  vision: {
+    mistakes: '{n} Fehler',
+    mistakesOne: '{n} Fehler',
+    intro:
+      'Ein Feld wird genannt, du klickst es an. Dreißig Sekunden. Solange du überlegen musst, wo „f6“ liegt, fehlt dir diese Zeit beim Rechnen.',
+    foundAndAccuracy: 'Felder gefunden · {taux} % Genauigkeit',
+    over: 'Runde beendet.',
+    ready: 'Bereit? Das erste Feld erscheint hier.',
+    time: 'Zeit',
+    found: 'Gefunden',
+    record: 'Rekord',
+    fromBlack: 'Aus Sicht von Schwarz',
+    fromBlackHint:
+      'Eine andere Übung, und die, die am häufigsten fehlt: Die eigene Seite kennst du auswendig, die andere nie.',
+    noPenalty:
+      'Ein Fehler kostet keine Zeit: Es geht um einen Reflex, nicht um Druck. Ziel sind dreißig Felder in dreißig Sekunden.',
   },
 
   next: {
@@ -669,6 +716,33 @@ export const de: Traduction = {
   confidentialite: {
     notificationsTitle: 'Mitteilungen',
     deleteTitle: 'Dein Konto löschen',
+  },
+
+  horsLigne: {
+    title: 'Keine Verbindung',
+    pageNeedsNetwork: 'Diese Seite braucht eine. Solange kannst du nutzen:',
+    stillWorks: 'Was offline funktioniert',
+    retry: 'Noch einmal versuchen',
+    ratedNeedsNetwork: 'Gewertete Partien brauchen eine Verbindung.',
+    engineTakesOver: 'Keine Verbindung: Der Computer spielt mit der Engine deines Geräts weiter.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lektionen, deine Eröffnungen und Partien gegen den Computer, sogar im Zug.',
+    ready: 'Bereit',
+    downloading: 'Wird geladen… {n} %',
+    failed: 'Der Download wurde unterbrochen. Versuch es noch einmal.',
+    download: 'Herunterladen',
+    downloadSize: 'Herunterladen ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Auf deinem Computer',
+    intro:
+      'Ein Symbol auf dem Desktop und ein eigenes Fenster, ohne Tabs und Adressleiste. Nichts herunterzuladen: Es ist dieselbe Seite.',
+    button: 'Auf diesem Computer installieren',
+    done: 'Installiert: Le Coup Parfait wartet auf deinem Desktop.',
+    chrome: 'Chrome oder Edge: Klicke auf das Installationssymbol rechts in der Adressleiste.',
+    safari: 'Safari auf dem Mac: Menü „Ablage“, dann „Zum Dock hinzufügen“.',
+    firefox: 'Firefox kann keine Seite installieren: Öffne sie in Chrome oder Edge.',
   },
 
   install: {
@@ -919,10 +993,38 @@ export const de: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} Pkt. Gewinnchance',
     best: 'bester',
+    listenWhy: 'Anhören, warum {coup}',
+    listenExplanationOf: 'Erklärung zu {coup} anhören',
+    playInstead: '{coup} – spiel lieber das',
+    notReplayable: 'Dieser Zug lässt sich in dieser Stellung nicht wiederholen.',
+    notReplayableHint: 'Eine Erklärung wäre nur geraten.',
+    placeholder:
+      'Der Kommentarmodus ist an. Nach jedem Zug siehst du, was möglich war: die drei besten Optionen und den Grund dafür.',
+    staleBefore: 'Zu deinem Zug',
+    staleAfter: '– die Stellung hat sich seitdem geändert.',
+    check: 'Schach',
+    mate: 'Matt',
+    review: 'Noch einmal ansehen',
+    analysing: 'Zug wird analysiert…',
+    muteVoice: 'Stimme stummschalten',
+    unmuteVoice: 'Stimme einschalten',
+    replayFull: 'Vollständige Erklärung noch einmal hören',
+    replay: 'Erklärung noch einmal hören',
+    hideBestMove: 'Vorgeschlagenen Zug auf dem Brett ausblenden',
+    showBestMove: 'Vorgeschlagenen Zug auf dem Brett zeigen',
+    bestMoveAria: 'Vorgeschlagenen Zug zeigen',
+    resume: 'Partie fortsetzen',
+    pauseToRead: 'Zum Lesen anhalten',
     resumeShort: 'Fortsetzen',
+    pauseShort: 'Pause',
     whatYouCouldPlay: 'Was du hättest spielen können',
     played: 'gespielt',
+    yourMoveBest: 'Dein Zug – der beste',
+    nothingBetter: 'Die Engine hatte nichts Besseres.',
+    disable: 'Kommentarmodus ausschalten',
+    toggleTitle: 'Jeden Zug live kommentieren',
     mode: 'Kommentarmodus',
   },
 
@@ -941,8 +1043,33 @@ export const de: Traduction = {
   },
 
   legend: {
+    aria: 'Was die Pfeile bedeuten',
+    safeWins: 'Du gewinnst Material',
+    safeWinsTitle: 'Dieser Zug gewinnt mehr, als er riskiert.',
+    safeSquare: 'Sicheres Feld',
+    safeSquareTitle: 'Dort ist die Figur nicht angegriffen oder sie ist gedeckt.',
+    evenTrade: 'Gleicher Abtausch',
+    evenTradeTitle: 'Du verlierst so viel, wie du schlägst.',
+    losesPiece: 'Du verlierst die Figur',
+    losesPieceTitle: 'Die Figur würde dort ohne genügend Ausgleich geschlagen.',
     played: 'Dein Zug',
+    playedTitle: 'Der Zug, den du gerade gespielt hast.',
+    playedBad: 'Dein Zug (Fehler)',
+    playedBadTitle: 'Der gespielte Zug: Die Engine hält ihn für klar schlechter.',
+    best: 'Spiel lieber das',
+    bestTitle: 'Was in der vorigen Stellung besser gewesen wäre als dein Zug.',
     hint: 'Tipp',
+    hintTitle: 'Der Zug, den der Tipp vorschlägt.',
+    look: 'Sieh hier hin',
+    lookTitle: 'Was dir der Coach zeigt.',
+    danger: 'Drohung',
+    dangerTitle: 'Ein gegnerischer Zug, auf den du achten solltest.',
+    solution: 'Die Lösung',
+    solutionTitle: 'Der erwartete Zug.',
+    yourMoveNamed: '{coup} – dein Zug',
+    insteadNamed: '{coup} – statt deines Zuges',
+    playedNamed: '{coup} – der gespielte Zug',
+    mistakeNamed: '{coup} – Fehler',
   },
 
   learn: {
@@ -1130,6 +1257,7 @@ export const de: Traduction = {
 
   listen: {
     title: 'Lehrgang anhören',
+    pause: 'Pause',
     previousLesson: 'Vorige Lektion',
     nextLesson: 'Nächste Lektion',
   },
@@ -1663,6 +1791,24 @@ export const de: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} ist der Partie beigetreten.',
+      disconnected: '{name} hat die Verbindung verloren.',
+      declined: '{name} möchte nicht spielen. Die Partie wird abgebrochen.',
+      left: '{name} hat die Partie verlassen.',
+      drawDeclined: 'Remis abgelehnt.',
+      takeback: 'Zug zurückgenommen.',
+      hint: '{name} hat die Engine um einen Tipp gebeten.',
+      hintSomeone: 'Jemand hat die Engine um einen Tipp gebeten.',
+      noShow: '{name} ist nicht geblieben. Die Partie wird abgebrochen.',
+      notReconnected: '{name} hat sich nicht wieder verbunden.',
+      idleAborted: 'Niemand hat gezogen: Die Partie wird abgebrochen.',
+      aborted: 'Partie abgebrochen.',
+      restarting: 'Der Server startet neu; die Partie geht gleich weiter.',
+    },
+  },
+
   notifications: {
     title: 'Mitteilungen',
     thisDeviceOnly: 'Nur auf diesem Gerät.',
@@ -1813,6 +1959,7 @@ export const de: Traduction = {
       'Dieses Brett hat keine LEDs: Die zu korrigierenden Felder stehen hier statt auf dem Brett.',
     toFix: 'Zu korrigieren',
     pieceInHand: 'Figur in der Hand',
+    ready: 'Bereit',
   },
 
   homeIn: {
@@ -2670,6 +2817,7 @@ export const de: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Alle',
     filterOnline: 'Online',
+    search: 'Suchen',
     online: 'online',
     gamesCount: '{n} Partien',
     password: 'Passwort',
@@ -2682,6 +2830,8 @@ export const de: Traduction = {
 
   parts: {
     checkmate: 'Schachmatt',
+    evenTrade: 'Gleicher Abtausch',
+    safeSquare: 'Sicheres Feld',
   },
 
   common: {

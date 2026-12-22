@@ -237,6 +237,8 @@ export const ar: Traduction = {
     styleEngineHint: 'الأقوى في العالم، مقيّد بالمستوى الذي تختاره',
     styleHumanNote: 'يخطئ Maia كما يخطئ الناس فعلًا في هذا المستوى.',
     styleEngineNote: 'يلعب Stockfish بدقة، ثم يلعب فجأة نقلة ضعيفة.',
+    styleOutOfRange:
+      'تعلّم Maia من مباريات بشرية بين {min} و{max} Elo ولا يلعب خارج هذا النطاق: في المستوى {niveau} يلعب Stockfish. لمواجهة Maia، اختر مستوى بين {premier} و{dernier}.',
     step2: 'لونك والتوقيت',
     yourColour: 'لونك',
     colour: 'اللون',
@@ -268,6 +270,7 @@ export const ar: Traduction = {
     yourMove: 'نقلتك',
     advisedMove: 'النقلة المقترحة (رقم {rang})',
     evaluation: 'التقييم: {score}.',
+    expectedLine: 'التتمة المتوقعة: ⁦{coups}⁩.',
     engineTop: 'يضعها المحرك أولًا عند هذا العمق.',
     hintFailed: 'يتعذّر حساب تلميح الآن.',
     hintTitle: 'اطلب من المحرك أفضل نقلة',
@@ -279,7 +282,11 @@ export const ar: Traduction = {
     usedHint: 'طلبت تلميحًا. لا تقييم ولا مسيرة ولا مهمة يومية، ولا تخسر شيئًا أيضًا.',
     usedTakeback: 'تراجعت عن نقلة. لا تقييم ولا مسيرة ولا مهمة يومية، ولا تخسر شيئًا أيضًا.',
     ratedAnnounceFailed: 'هذه المباراة لن تُقيَّم',
+    ratedAnnounceFailedHint:
+      'لم يستطع الخادم تسجيل الإعلان. ارجع وابدأ المباراة من جديد لكي تُحتسب.',
     unratedNoOpponent: 'لا تقييم معلنًا للخصم.',
+    unratedUnverifiable:
+      'الفوز بالوقت أو باستسلام الحاسوب لا يظهر على الرقعة: لا شيء يتيح التحقق منه.',
     unratedSetupPosition: 'لم تبدأ المباراة من الوضع الابتدائي.',
     unratedNotAnnounced: 'لم تُعلن قبل البدء. ابدأها من جديد من شاشة الإعداد.',
     unratedMismatch: 'لا تطابق ما أُعلن: تغيّر المستوى أو الوقت أو اللون.',
@@ -290,6 +297,7 @@ export const ar: Traduction = {
     ratedServerLost: 'توقف الخادم عن الاستجابة. تستمر المباراة لكنها لن تُقيَّم.',
     unratedUnavailable: 'كانت خدمة التقييم غير متاحة. المباراة محفوظة.',
     unratedUnknown: 'لم يحتسبها الخادم.',
+    tcMinutes: '{m} د',
     tcUnlimited: 'بلا حد',
     tcHelp3: 'ثلاث دقائق لكل لاعب، دون زيادة. لسرعة البديهة.',
     tcHelp5: 'خمس دقائق لكل لاعب، دون زيادة.',
@@ -312,6 +320,9 @@ export const ar: Traduction = {
     leaveTitle: 'مغادرة المباراة الجارية؟',
     leaveHint: 'ستعود إلى الإعدادات لبدء مباراة أخرى.',
     leaveAction: 'مغادرة المباراة',
+    sessionThemes: 'مواضيع مرحلة «{palier}»',
+    ratedSession: 'غير متاح في حصة موضوعية: إنها تدريب.',
+    summarySession: 'حصة «{theme}»',
   },
 
   live: {
@@ -372,8 +383,25 @@ export const ar: Traduction = {
   },
 
   appariement: {
+    row: 'ابحث عن خصم',
+    rowDetail: 'شخص يبحث الآن عن التوقيت نفسه. لا رابط لإرساله.',
+    rowImpossible: 'البحث يجري مباشرة: اختر توقيتًا بالدقائق.',
+    title: 'ابحث عن خصم',
+    intro: 'اختر توقيتًا: ستلعب ضد أول من يبحث عن التوقيت نفسه.',
+    timeControl: 'التوقيت المطلوب',
+    categoryNote: '{categorie}. مصنّفة إن كنتما مسجّلي الدخول، وإلا فودية.',
+    search: 'بحث',
     back: 'رجوع',
+    searching: 'جارٍ البحث عن خصم…',
+    searchingHint: 'بتوقيت ⁦{cadence}⁩. كلما طال انتظارك، اتسع فارق التصنيف المقبول.',
+    elapsed: 'الانتظار: {duree}',
     cancel: 'إلغاء',
+    found: 'عُثر على خصم: {pseudo}',
+    errors: {
+      badTimeControl: 'هذا التوقيت غير متاح للمطابقة السريعة.',
+      queueFull: 'عدد الباحثين الآن كبير جدًا. حاول بعد قليل.',
+      replaced: 'انتقل بحثك إلى تبويب آخر.',
+    },
   },
 
   lichess: {
@@ -484,6 +512,23 @@ export const ar: Traduction = {
     switchTo2d: 'الانتقال إلى 2D',
     contextLost: 'استعاد جهازك ذاكرة الرسوم. المباراة مستمرة ولم يضع شيء.',
     backTo2d: 'العودة إلى 2D',
+  },
+
+  vision: {
+    mistakes: 'الأخطاء: {n}',
+    mistakesOne: 'الأخطاء: {n}',
+    intro:
+      'يُعلن اسم مربع فتنقر عليه. ثلاثون ثانية. ما دمت تحتاج إلى التفكير لتجد «f6»، فذلك الوقت يُقتطع من الحساب.',
+    foundAndAccuracy: 'مربعات صحيحة · الدقة {taux}%',
+    over: 'انتهت الجولة.',
+    ready: 'جاهز؟ سيظهر المربع الأول هنا.',
+    time: 'الوقت',
+    found: 'الصحيحة',
+    record: 'الرقم القياسي',
+    fromBlack: 'انظر من جهة الأسود',
+    fromBlackHint: 'تمرين مختلف، وهو الأكثر نقصًا: تحفظ جهتك عن ظهر قلب، ولا تحفظ الأخرى أبدًا.',
+    noPenalty:
+      'الخطأ لا يكلّف وقتًا: الهدف بناء رد فعل، لا ضغط. استهدف ثلاثين مربعًا في ثلاثين ثانية.',
   },
 
   next: {
@@ -637,6 +682,33 @@ export const ar: Traduction = {
   confidentialite: {
     notificationsTitle: 'الإشعارات',
     deleteTitle: 'حذف حسابك',
+  },
+
+  horsLigne: {
+    title: 'لا يوجد اتصال',
+    pageNeedsNetwork: 'هذه الصفحة تحتاج إليه. في هذه الأثناء يمكنك استخدام:',
+    stillWorks: 'ما يعمل دون اتصال',
+    retry: 'أعد المحاولة',
+    ratedNeedsNetwork: 'المباريات المصنّفة تحتاج إلى اتصال.',
+    engineTakesOver: 'لا اتصال: يواصل الحاسوب بمحرك جهازك.',
+    settingTitle: 'دون اتصال',
+    settingBlurb: 'الدروس وافتتاحاتك ومباريات ضد الحاسوب، حتى في القطار.',
+    ready: 'جاهز',
+    downloading: 'جارٍ التنزيل… {n}%',
+    failed: 'توقف التنزيل. أعد المحاولة.',
+    download: 'تنزيل',
+    downloadSize: 'تنزيل ({mo} م.ب)',
+  },
+
+  installDesktop: {
+    title: 'على حاسوبك',
+    intro:
+      'أيقونة على سطح المكتب ونافذة خاصة، دون تبويبات ولا شريط عنوان. لا شيء للتنزيل: إنه الموقع نفسه.',
+    button: 'ثبّت على هذا الحاسوب',
+    done: 'تم التثبيت: Le Coup Parfait بانتظارك على سطح المكتب.',
+    chrome: '‏Chrome أو Edge: انقر على أيقونة التثبيت عند طرف شريط العنوان.',
+    safari: '‏Safari على Mac: قائمة «ملف»، ثم «إضافة إلى Dock».',
+    firefox: 'لا يستطيع Firefox تثبيت موقع: افتح هذه الصفحة في Chrome أو Edge.',
   },
 
   install: {
@@ -875,10 +947,38 @@ export const ar: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · ⁦−{n}⁩ نقطة من فرص الفوز',
     best: 'الأفضل',
+    listenWhy: 'استمع لماذا ⁦{coup}⁩',
+    listenExplanationOf: 'استمع إلى شرح ⁦{coup}⁩',
+    playInstead: '⁦{coup}⁩: الأفضل هذه',
+    notReplayable: 'لا يمكن إعادة هذه النقلة في هذه الوضعية.',
+    notReplayableHint: 'سيكون شرحها مجرد تخمين.',
+    placeholder:
+      'وضع التعليق مفعّل. بعد كل نقلة سترى ما كان بإمكانك لعبه: أفضل ثلاثة خيارات وسبب كل منها.',
+    staleBefore: 'عن نقلتك',
+    staleAfter: '– تغيّرت الوضعية منذ ذلك الحين.',
+    check: 'كش',
+    mate: 'مات',
+    review: 'انظر مجددًا',
+    analysing: 'جارٍ تحليل النقلة…',
+    muteVoice: 'كتم الصوت',
+    unmuteVoice: 'تشغيل الصوت',
+    replayFull: 'استمع مجددًا إلى الشرح كاملًا',
+    replay: 'استمع مجددًا إلى الشرح',
+    hideBestMove: 'إخفاء النقلة المقترحة على الرقعة',
+    showBestMove: 'عرض النقلة المقترحة على الرقعة',
+    bestMoveAria: 'عرض النقلة المقترحة',
+    resume: 'استئناف المباراة',
+    pauseToRead: 'توقف للقراءة',
     resumeShort: 'تابِع',
+    pauseShort: 'توقف',
     whatYouCouldPlay: 'ما كان بإمكانك لعبه',
     played: 'ملعوبة',
+    yourMoveBest: 'نقلتك: الأفضل',
+    nothingBetter: 'لم يكن لدى المحرك أفضل منها.',
+    disable: 'إيقاف وضع التعليق',
+    toggleTitle: 'تعليق مباشر على كل نقلة',
     mode: 'وضع التعليق',
   },
 
@@ -897,8 +997,33 @@ export const ar: Traduction = {
   },
 
   legend: {
+    aria: 'ماذا تعني الأسهم',
+    safeWins: 'تكسب مادة',
+    safeWinsTitle: 'هذه النقلة تكسب أكثر مما تخاطر به.',
+    safeSquare: 'مربع آمن',
+    safeSquareTitle: 'القطعة هناك غير مهاجَمة، أو محمية.',
+    evenTrade: 'تبادل متكافئ',
+    evenTradeTitle: 'تخسر بقدر ما تأخذ.',
+    losesPiece: 'تخسر القطعة',
+    losesPieceTitle: 'ستؤخذ القطعة هناك دون تعويض كافٍ.',
     played: 'نقلتك',
+    playedTitle: 'النقلة التي لعبتها للتو.',
+    playedBad: 'نقلتك (خطأ)',
+    playedBadTitle: 'النقلة الملعوبة: يراها المحرك أسوأ بوضوح.',
+    best: 'الأفضل هذه',
+    bestTitle: 'ما كان ينبغي لعبه بدلًا من نقلتك في الوضعية السابقة.',
     hint: 'تلميح',
+    hintTitle: 'النقلة التي يقترحها التلميح.',
+    look: 'انظر هنا',
+    lookTitle: 'ما يريك إياه المدرب.',
+    danger: 'تهديد',
+    dangerTitle: 'نقلة للخصم ينبغي الحذر منها.',
+    solution: 'الحل',
+    solutionTitle: 'النقلة المتوقعة.',
+    yourMoveNamed: '⁦{coup}⁩: نقلتك',
+    insteadNamed: '⁦{coup}⁩: بدلًا من نقلتك',
+    playedNamed: '⁦{coup}⁩: النقلة الملعوبة',
+    mistakeNamed: '⁦{coup}⁩: خطأ',
   },
 
   learn: {
@@ -1079,6 +1204,7 @@ export const ar: Traduction = {
 
   listen: {
     title: 'الاستماع إلى البرنامج',
+    pause: 'توقف',
     previousLesson: 'الدرس السابق',
     nextLesson: 'الدرس التالي',
   },
@@ -1590,6 +1716,24 @@ export const ar: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: 'انضم {name} إلى المباراة.',
+      disconnected: 'انقطع اتصال {name}.',
+      declined: '{name}: لا رغبة في اللعب. أُلغيت المباراة.',
+      left: 'غادر {name} المباراة.',
+      drawDeclined: 'رُفض التعادل.',
+      takeback: 'أُلغيت النقلة.',
+      hint: 'طلب {name} تلميحًا من المحرك.',
+      hintSomeone: 'طُلب تلميح من المحرك.',
+      noShow: 'لم ينتظر {name}. أُلغيت المباراة.',
+      notReconnected: 'لم يعد {name} إلى الاتصال.',
+      idleAborted: 'لم يلعب أحد: أُلغيت المباراة.',
+      aborted: 'أُلغيت المباراة.',
+      restarting: 'يُعاد تشغيل الخادم؛ ستُستأنف المباراة بعد لحظات.',
+    },
+  },
+
   notifications: {
     title: 'الإشعارات',
     thisDeviceOnly: 'على هذا الجهاز فقط.',
@@ -1730,6 +1874,7 @@ export const ar: Traduction = {
     noLeds: 'لا أضواء في هذه الرقعة: المربعات المطلوب تصحيحها مكتوبة هنا.',
     toFix: 'للتصحيح',
     pieceInHand: 'قطعة في اليد',
+    ready: 'جاهز',
   },
 
   homeIn: {
@@ -2556,6 +2701,7 @@ export const ar: Traduction = {
     statusStalemate: 'خنق',
     filterAll: 'الكل',
     filterOnline: 'متصل',
+    search: 'بحث',
     online: 'متصل',
     gamesCount: 'المباريات: {n}',
     password: 'كلمة السر',
@@ -2568,6 +2714,8 @@ export const ar: Traduction = {
 
   parts: {
     checkmate: 'كش مات',
+    evenTrade: 'تبادل متكافئ',
+    safeSquare: 'مربع آمن',
   },
 
   common: {

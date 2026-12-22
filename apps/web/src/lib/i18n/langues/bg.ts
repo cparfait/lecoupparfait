@@ -208,6 +208,8 @@ export const bg: Traduction = {
     styleEngineHint: 'Най-силната в света, ограничена до избраното ниво',
     styleHumanNote: 'Maia греши така, както хората на това ниво наистина грешат.',
     styleEngineNote: 'Stockfish играе точно и изведнъж прави слаб ход.',
+    styleOutOfRange:
+      'Maia се е учила от човешки партии между {min} и {max} Elo и не играе извън тях: на ниво {niveau} играе Stockfish. За да играеш с Maia, избери ниво от {premier} до {dernier}.',
     step2: 'Твоят цвят и контролата на времето',
     yourColour: 'Твоят цвят',
     colour: 'Цвят',
@@ -242,6 +244,7 @@ export const bg: Traduction = {
     yourMove: 'Твоят ход',
     advisedMove: 'Препоръчан ход (№ {rang})',
     evaluation: 'Оценка: {score}.',
+    expectedLine: 'Очаквано продължение: {coups}.',
     engineTop: 'На тази дълбочина двигателят го поставя на първо място.',
     hintFailed: 'В момента не може да се изчисли подсказка.',
     hintTitle: 'Попитай програмата за най-добрия ход',
@@ -253,7 +256,11 @@ export const bg: Traduction = {
     usedHint: 'поискана е подсказка. Без рейтинг, кариера и дневна задача, но и нищо не губиш.',
     usedTakeback: 'върнат е ход. Без рейтинг, кариера и дневна задача, но и нищо не губиш.',
     ratedAnnounceFailed: 'тази партия няма да е за рейтинг',
+    ratedAnnounceFailedHint:
+      'Сървърът не записа обявяването. Върни се и започни партията отново, за да се зачете.',
     unratedNoOpponent: 'съперникът няма обявен рейтинг.',
+    unratedUnverifiable:
+      'победа по време или заради предаване на компютъра не се вижда на дъската: няма как да се провери.',
     unratedSetupPosition: 'партията не започна от началната позиция.',
     unratedNotAnnounced: 'не е обявена преди началото. Пусни я пак от настройките.',
     unratedMismatch: 'не съвпада с обявеното: сменени са нивото, времето или цветът.',
@@ -265,6 +272,7 @@ export const bg: Traduction = {
     ratedServerLost: 'Сървърът спря да отговаря. Партията продължава, но няма да е за рейтинг.',
     unratedUnavailable: 'услугата за рейтинг не беше достъпна. Партията е запазена.',
     unratedUnknown: 'сървърът не я зачете.',
+    tcMinutes: '{m} мин',
     tcUnlimited: 'Без лимит',
     tcHelp3: 'По три минути, без добавка. За рефлексите.',
     tcHelp5: 'По пет минути, без добавка.',
@@ -287,6 +295,9 @@ export const bg: Traduction = {
     leaveTitle: 'Да напуснеш текущата партия?',
     leaveHint: 'Връщаш се към настройките, за да започнеш друга.',
     leaveAction: 'Напусни партията',
+    sessionThemes: 'Теми за степен „{palier}“',
+    ratedSession: 'Не се предлага в тематична тренировка: това е упражнение.',
+    summarySession: 'Тренировка „{theme}“',
   },
 
   live: {
@@ -347,8 +358,27 @@ export const bg: Traduction = {
   },
 
   appariement: {
+    row: 'Намери съперник',
+    rowDetail: 'Някой, който точно сега търси същия контрол. Без връзка за изпращане.',
+    rowImpossible: 'Търсенето е на живо: избери контрол в минути.',
+    title: 'Намери съперник',
+    intro: 'Избери контрол: ще играеш с първия, който търси същия.',
+    timeControl: 'Контрол за търсене',
+    categoryNote:
+      '{categorie}. С рейтинг, ако и двамата сте влезли в профила си, иначе приятелска.',
+    search: 'Търси',
     back: 'Назад',
+    searching: 'Търсене на съперник…',
+    searchingHint:
+      'При {cadence}. Колкото по-дълго чакаш, толкова по-голяма разлика в рейтинга се приема.',
+    elapsed: 'Чакане: {duree}',
     cancel: 'Отказ',
+    found: 'Намерен съперник: {pseudo}',
+    errors: {
+      badTimeControl: 'Този контрол не се предлага за бързо търсене.',
+      queueFull: 'В момента търсят твърде много хора. Опитай след малко.',
+      replaced: 'Търсенето ти премина в друг раздел.',
+    },
   },
 
   lichess: {
@@ -463,6 +493,24 @@ export const bg: Traduction = {
     switchTo2d: 'Премини към 2D',
     contextLost: 'Устройството си върна графичната памет. Партията продължава, нищо не е загубено.',
     backTo2d: 'Обратно към 2D',
+  },
+
+  vision: {
+    mistakes: 'Грешки: {n}',
+    mistakesOne: 'Грешки: {n}',
+    intro:
+      'Обявява се поле и ти щракваш върху него. Трийсет секунди. Докато трябва да мислиш къде е „f6“, това време се отнема от смятането.',
+    foundAndAccuracy: 'намерени полета · точност {taux}%',
+    over: 'Рундът приключи.',
+    ready: 'Започваме ли? Първото поле ще се появи тук.',
+    time: 'Време',
+    found: 'Намерени',
+    record: 'Рекорд',
+    fromBlack: 'Виж от страната на черните',
+    fromBlackHint:
+      'Друго упражнение, и това, което най-често липсва: своята страна знаеш наизуст, другата – никога.',
+    noPenalty:
+      'Грешката не отнема време: целта е рефлекс, а не напрежение. Цели се в трийсет полета за трийсет секунди.',
   },
 
   next: {
@@ -621,6 +669,33 @@ export const bg: Traduction = {
   confidentialite: {
     notificationsTitle: 'Известия',
     deleteTitle: 'Изтриване на профила ти',
+  },
+
+  horsLigne: {
+    title: 'Няма връзка',
+    pageNeedsNetwork: 'Тази страница има нужда от нея. Междувременно можеш да ползваш:',
+    stillWorks: 'Какво работи офлайн',
+    retry: 'Опитай отново',
+    ratedNeedsNetwork: 'Партиите с рейтинг изискват връзка.',
+    engineTakesOver: 'Няма връзка: компютърът продължава с двигателя на твоето устройство.',
+    settingTitle: 'Офлайн',
+    settingBlurb: 'Уроци, твоите дебюти и партии срещу компютъра, дори във влака.',
+    ready: 'Готово',
+    downloading: 'Изтегляне… {n}%',
+    failed: 'Изтеглянето спря. Опитай отново.',
+    download: 'Изтегли',
+    downloadSize: 'Изтегли ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'На твоя компютър',
+    intro:
+      'Икона на работния плот и собствен прозорец, без раздели и адресна лента. Няма нищо за изтегляне: това е същият сайт.',
+    button: 'Инсталирай на този компютър',
+    done: 'Инсталирано: Le Coup Parfait те чака на работния плот.',
+    chrome: 'Chrome или Edge: щракни върху иконата за инсталиране вдясно в адресната лента.',
+    safari: 'Safari на Mac: меню „Файл“, после „Добавяне към Dock“.',
+    firefox: 'Firefox не може да инсталира сайт: отвори страницата в Chrome или Edge.',
   },
 
   install: {
@@ -838,10 +913,38 @@ export const bg: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} т. шанс за победа',
     best: 'най-добър',
+    listenWhy: 'Чуй защо {coup}',
+    listenExplanationOf: 'Чуй обяснението за {coup}',
+    playInstead: '{coup} – по-добре това',
+    notReplayable: 'Този ход не може да се повтори в тази позиция.',
+    notReplayableHint: 'Обяснението би било само предположение.',
+    placeholder:
+      'Режимът с коментари е включен. След всеки ход ще виждаш какво е можело да се изиграе: трите най-добри варианта и причината за всеки.',
+    staleBefore: 'За твоя ход',
+    staleAfter: '– позицията се е променила оттогава.',
+    check: 'Шах',
+    mate: 'Мат',
+    review: 'Виж отново',
+    analysing: 'Анализ на хода…',
+    muteVoice: 'Изключи гласа',
+    unmuteVoice: 'Включи гласа',
+    replayFull: 'Чуй отново цялото обяснение',
+    replay: 'Чуй отново обяснението',
+    hideBestMove: 'Скрий предложения ход на дъската',
+    showBestMove: 'Покажи предложения ход на дъската',
+    bestMoveAria: 'Покажи предложения ход',
+    resume: 'Продължи партията',
+    pauseToRead: 'Пауза за четене',
     resumeShort: 'Продължи',
+    pauseShort: 'Пауза',
     whatYouCouldPlay: 'Какво можеше да изиграеш',
     played: 'изигран',
+    yourMoveBest: 'Твоят ход – най-добрият',
+    nothingBetter: 'Двигателят нямаше нищо по-добро.',
+    disable: 'Изключи коментарите',
+    toggleTitle: 'Коментирай всеки ход на живо',
     mode: 'Режим с коментари',
   },
 
@@ -857,8 +960,33 @@ export const bg: Traduction = {
   },
 
   legend: {
+    aria: 'Какво означават стрелките',
+    safeWins: 'Печелиш материал',
+    safeWinsTitle: 'Този ход печели повече, отколкото рискува.',
+    safeSquare: 'Безопасно поле',
+    safeSquareTitle: 'Там фигурата не е нападната или е защитена.',
+    evenTrade: 'Равен размен',
+    evenTradeTitle: 'Губиш колкото вземаш.',
+    losesPiece: 'Губиш фигурата',
+    losesPieceTitle: 'Фигурата би била взета без достатъчна компенсация.',
     played: 'Твоят ход',
+    playedTitle: 'Последният ти ход.',
+    playedBad: 'Твоят ход (грешка)',
+    playedBadTitle: 'Изиграният ход: двигателят го оценява като явно по-лош.',
+    best: 'По-добре това',
+    bestTitle: 'Какво трябваше да се изиграе вместо твоя ход в предишната позиция.',
     hint: 'Подсказка',
+    hintTitle: 'Ходът, предложен от подсказката.',
+    look: 'Погледни тук',
+    lookTitle: 'Това, което ти показва треньорът.',
+    danger: 'Заплаха',
+    dangerTitle: 'Ход на съперника, за който да внимаваш.',
+    solution: 'Решението',
+    solutionTitle: 'Очакваният ход.',
+    yourMoveNamed: '{coup} – твоят ход',
+    insteadNamed: '{coup} – вместо твоя ход',
+    playedNamed: '{coup} – изиграният ход',
+    mistakeNamed: '{coup} – грешка',
   },
 
   learn: {
@@ -1033,6 +1161,7 @@ export const bg: Traduction = {
 
   listen: {
     title: 'Слушай програмата',
+    pause: 'Пауза',
     nextLesson: 'Следващ урок',
   },
 
@@ -1043,6 +1172,7 @@ export const bg: Traduction = {
     whiteToPlay: 'Белите са на ход',
     blackToPlay: 'Черните са на ход',
     next: 'Следваща задача',
+    retry: 'Опитай отново',
     showSolution: 'Покажи решението',
     themes: 'Теми',
     streak: 'Серия',
@@ -1531,6 +1661,24 @@ export const bg: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} е в партията.',
+      disconnected: '{name} губи връзка.',
+      declined: '{name} не иска да играе. Партията е отменена.',
+      left: '{name} напуска партията.',
+      drawDeclined: 'Ремито е отказано.',
+      takeback: 'Ходът е върнат.',
+      hint: '{name} поиска подсказка от двигателя.',
+      hintSomeone: 'Някой поиска подсказка от двигателя.',
+      noShow: '{name} не изчака. Партията е отменена.',
+      notReconnected: '{name} не се върна.',
+      idleAborted: 'Никой не игра: партията е отменена.',
+      aborted: 'Партията е отменена.',
+      restarting: 'Сървърът се рестартира; партията ще продължи след малко.',
+    },
+  },
+
   notifications: {
     title: 'Известия',
     thisDeviceOnly: 'Само на това устройство.',
@@ -1677,6 +1825,7 @@ export const bg: Traduction = {
     noLeds: 'Тази дъска няма светлини: полетата за поправка са изписани тук.',
     toFix: 'За поправка',
     pieceInHand: 'Фигура в ръка',
+    ready: 'Готово',
   },
 
   homeIn: {
@@ -2384,6 +2533,10 @@ export const bg: Traduction = {
     lessonNotFound: 'Урокът не е намерен',
   },
 
+  crash: {
+    retry: 'Опитай отново',
+  },
+
   bits: {
     challengeFrom: '{pseudo} те предизвиква на партия',
     paste: 'Постави',
@@ -2508,6 +2661,7 @@ export const bg: Traduction = {
     statusStalemate: 'Пат',
     filterAll: 'Всички',
     filterOnline: 'На линия',
+    search: 'Търси',
     online: 'на линия',
     gamesCount: '{n} партии',
     password: 'Парола',
@@ -2520,6 +2674,8 @@ export const bg: Traduction = {
 
   parts: {
     checkmate: 'Мат',
+    evenTrade: 'Равен размен',
+    safeSquare: 'Безопасно поле',
   },
 
   common: {

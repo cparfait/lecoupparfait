@@ -234,6 +234,8 @@ export const zh: Traduction = {
     styleEngineHint: '世界最强，限制到你选择的等级',
     styleHumanNote: 'Maia 犯的错，正是这个水平的人真正会犯的错。',
     styleEngineNote: 'Stockfish 下得很准，然后突然走出一步弱棋。',
+    styleOutOfRange:
+      'Maia 从 {min} 到 {max} Elo 的人类对局中学习，超出这个范围就不下：第 {niveau} 级由 Stockfish 下。想与 Maia 对弈，请选择 {premier} 到 {dernier} 级。',
     step2: '执棋颜色与时限',
     yourColour: '执棋颜色',
     colour: '颜色',
@@ -265,6 +267,7 @@ export const zh: Traduction = {
     yourMove: '你的着法',
     advisedMove: '建议着法（第 {rang} 选择）',
     evaluation: '评估：{score}。',
+    expectedLine: '预计后续：{coups}。',
     engineTop: '引擎在此深度把它排在第一。',
     hintFailed: '暂时无法计算提示。',
     hintTitle: '向引擎询问最佳着法',
@@ -276,7 +279,9 @@ export const zh: Traduction = {
     usedHint: '你要过提示。不计分、不算生涯和每日任务，但也没有任何损失。',
     usedTakeback: '你悔过棋。不计分、不算生涯和每日任务，但也没有任何损失。',
     ratedAnnounceFailed: '本局不计分',
+    ratedAnnounceFailedHint: '服务器未能登记声明。请返回重新开始对局，这样才会计分。',
     unratedNoOpponent: '对手没有公布等级分。',
+    unratedUnverifiable: '超时获胜或电脑认输在棋盘上看不出来，无法核实。',
     unratedSetupPosition: '对局不是从初始局面开始的。',
     unratedNotAnnounced: '开始前没有登记。请从设置页面重新开始。',
     unratedMismatch: '与登记的不符：级别、用时或颜色有变。',
@@ -287,6 +292,7 @@ export const zh: Traduction = {
     ratedServerLost: '服务器已停止响应。对局继续，但不会计分。',
     unratedUnavailable: '等级分服务当时不可用。对局已存档。',
     unratedUnknown: '服务器没有计入。',
+    tcMinutes: '{m} 分钟',
     tcUnlimited: '不限时',
     tcHelp3: '每方三分钟，不加秒。锻炼反应。',
     tcHelp5: '每方五分钟，不加秒。',
@@ -309,6 +315,9 @@ export const zh: Traduction = {
     leaveTitle: '离开进行中的对局？',
     leaveHint: '你将返回设置，开始另一盘。',
     leaveAction: '离开对局',
+    sessionThemes: '“{palier}”阶段的主题',
+    ratedSession: '主题训练中不可用：这是练习。',
+    summarySession: '“{theme}”训练',
   },
 
   live: {
@@ -368,8 +377,25 @@ export const zh: Traduction = {
   },
 
   appariement: {
+    row: '寻找对手',
+    rowDetail: '此刻也在找同样用时的人。无需发送链接。',
+    rowImpossible: '搜索是实时进行的：请选择以分钟计的用时。',
+    title: '寻找对手',
+    intro: '选择用时：你将与第一个寻找相同用时的人对弈。',
+    timeControl: '搜索的用时',
+    categoryNote: '{categorie}。双方都已登录则计等级分，否则为友谊赛。',
+    search: '搜索',
     back: '返回',
+    searching: '正在寻找对手…',
+    searchingHint: '用时 {cadence}。等得越久，允许的等级分差距越大。',
+    elapsed: '已等待：{duree}',
     cancel: '取消',
+    found: '找到对手：{pseudo}',
+    errors: {
+      badTimeControl: '快速配对不支持这个用时。',
+      queueFull: '现在搜索的人太多，请稍后再试。',
+      replaced: '你的搜索已转到另一个标签页。',
+    },
   },
 
   lichess: {
@@ -479,6 +505,21 @@ export const zh: Traduction = {
     switchTo2d: '切换到 2D',
     contextLost: '设备收回了显存。对局继续，没有任何丢失。',
     backTo2d: '回到 2D',
+  },
+
+  vision: {
+    mistakes: '{n} 次失误',
+    mistakesOne: '{n} 次失误',
+    intro: '报出一个格子，你点击它。限时三十秒。只要还得想“f6”在哪里，这些时间就从计算中被占走。',
+    foundAndAccuracy: '个格子 · 准确率 {taux}%',
+    over: '本轮结束。',
+    ready: '准备好了吗？第一个格子会显示在这里。',
+    time: '时间',
+    found: '找到',
+    record: '最佳纪录',
+    fromBlack: '从黑方视角看',
+    fromBlackHint: '这是另一种练习，也是最常缺少的：自己这边你烂熟于心，对面却从来不熟。',
+    noPenalty: '出错不扣时间：目的是养成反射，而不是制造压力。目标是三十秒三十格。',
   },
 
   next: {
@@ -627,6 +668,32 @@ export const zh: Traduction = {
   confidentialite: {
     notificationsTitle: '通知',
     deleteTitle: '删除你的账号',
+  },
+
+  horsLigne: {
+    title: '没有网络连接',
+    pageNeedsNetwork: '此页面需要联网。现在你可以使用：',
+    stillWorks: '离线可用的功能',
+    retry: '重试',
+    ratedNeedsNetwork: '等级分对局需要联网。',
+    engineTakesOver: '没有网络：电脑改用你设备上的引擎继续对局。',
+    settingTitle: '离线',
+    settingBlurb: '课程、你的开局和与电脑的对局，在火车上也能用。',
+    ready: '已就绪',
+    downloading: '正在下载… {n}%',
+    failed: '下载已中断，请重试。',
+    download: '下载',
+    downloadSize: '下载（{mo} MB）',
+  },
+
+  installDesktop: {
+    title: '在你的电脑上',
+    intro: '桌面上一个图标，独立窗口，没有标签页和地址栏。无需下载：还是同一个网站。',
+    button: '安装到这台电脑',
+    done: '已安装：Le Coup Parfait 就在你的桌面上。',
+    chrome: 'Chrome 或 Edge：点击地址栏右侧的安装图标。',
+    safari: 'Mac 上的 Safari：打开“文件”菜单，选择“添加到程序坞”。',
+    firefox: 'Firefox 无法安装网站：请用 Chrome 或 Edge 打开此页面。',
   },
 
   install: {
@@ -863,10 +930,37 @@ export const zh: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · 胜率 −{n} 个百分点',
     best: '最佳',
+    listenWhy: '听听为什么走 {coup}',
+    listenExplanationOf: '听 {coup} 的讲解',
+    playInstead: '{coup}：这样走更好',
+    notReplayable: '这步棋无法在当前局面重演。',
+    notReplayableHint: '强行解释只会是臆测。',
+    placeholder: '讲解模式已开启。每走一步，你都能看到本可以怎么走：三个最佳选择及其理由。',
+    staleBefore: '关于你的这步棋',
+    staleAfter: '——此后局面已改变。',
+    check: '将军',
+    mate: '将杀',
+    review: '再看一次',
+    analysing: '正在分析这步棋…',
+    muteVoice: '关闭语音',
+    unmuteVoice: '打开语音',
+    replayFull: '再听一遍完整讲解',
+    replay: '再听一遍讲解',
+    hideBestMove: '在棋盘上隐藏建议着法',
+    showBestMove: '在棋盘上显示建议着法',
+    bestMoveAria: '显示建议着法',
+    resume: '继续对局',
+    pauseToRead: '暂停阅读',
     resumeShort: '继续',
+    pauseShort: '暂停',
     whatYouCouldPlay: '你本可以这样走',
     played: '实战',
+    yourMoveBest: '你的着法：最佳',
+    nothingBetter: '引擎也没有更好的着法。',
+    disable: '关闭讲解模式',
+    toggleTitle: '实时讲解每一步',
     mode: '讲解模式',
   },
 
@@ -885,8 +979,33 @@ export const zh: Traduction = {
   },
 
   legend: {
+    aria: '箭头的含义',
+    safeWins: '赢得子力',
+    safeWinsTitle: '这步棋的收益大于风险。',
+    safeSquare: '安全格',
+    safeSquareTitle: '棋子在那里不受攻击，或有保护。',
+    evenTrade: '等价交换',
+    evenTradeTitle: '吃多少，丢多少。',
+    losesPiece: '会丢子',
+    losesPieceTitle: '棋子会被吃掉，且没有足够补偿。',
     played: '你的着法',
+    playedTitle: '你刚走的这步棋。',
+    playedBad: '你的着法（失误）',
+    playedBadTitle: '实际着法：引擎认为明显较差。',
+    best: '这样走更好',
+    bestTitle: '在上一个局面中，应当代替你那步棋的走法。',
     hint: '提示',
+    hintTitle: '提示建议的着法。',
+    look: '值得留意',
+    lookTitle: '教练指给你看的地方。',
+    danger: '威胁',
+    dangerTitle: '需要提防的对手着法。',
+    solution: '答案',
+    solutionTitle: '预期的着法。',
+    yourMoveNamed: '{coup}：你的着法',
+    insteadNamed: '{coup}：代替你的着法',
+    playedNamed: '{coup}：实际着法',
+    mistakeNamed: '{coup}：失误',
   },
 
   learn: {
@@ -1063,6 +1182,7 @@ export const zh: Traduction = {
 
   listen: {
     title: '收听课程',
+    pause: '暂停',
     previousLesson: '上一课',
     nextLesson: '下一课',
   },
@@ -1569,6 +1689,24 @@ export const zh: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} 加入了对局。',
+      disconnected: '{name} 断线了。',
+      declined: '{name} 不想下棋。对局已取消。',
+      left: '{name} 离开了对局。',
+      drawDeclined: '和棋提议被拒绝。',
+      takeback: '已悔棋。',
+      hint: '{name} 向引擎请求了提示。',
+      hintSomeone: '有棋手向引擎请求了提示。',
+      noShow: '{name} 没有留下。对局已取消。',
+      notReconnected: '{name} 没有重新连接。',
+      idleAborted: '双方都没有走棋：对局已取消。',
+      aborted: '对局已取消。',
+      restarting: '服务器正在重启，对局马上继续。',
+    },
+  },
+
   notifications: {
     title: '通知',
     thisDeviceOnly: '仅限此设备。',
@@ -1708,6 +1846,7 @@ export const zh: Traduction = {
     noLeds: '这块棋盘没有指示灯：需要纠正的格子列在这里。',
     toFix: '需纠正',
     pieceInHand: '手中的棋子',
+    ready: '已就绪',
   },
 
   homeIn: {
@@ -2524,6 +2663,7 @@ export const zh: Traduction = {
     statusStalemate: '逼和',
     filterAll: '全部',
     filterOnline: '在线',
+    search: '搜索',
     online: '在线',
     gamesCount: '{n} 盘',
     password: '密码',
@@ -2536,6 +2676,8 @@ export const zh: Traduction = {
 
   parts: {
     checkmate: '将死',
+    evenTrade: '等价交换',
+    safeSquare: '安全格',
   },
 
   common: {

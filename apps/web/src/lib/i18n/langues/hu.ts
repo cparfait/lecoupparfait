@@ -236,6 +236,8 @@ export const hu: Traduction = {
     styleEngineHint: 'A világ legerősebbje, a választott szintre visszafogva',
     styleHumanNote: 'Maia úgy hibázik, ahogy az emberek ezen a szinten tényleg hibáznak.',
     styleEngineNote: 'A Stockfish pontosan játszik, aztán váratlanul gyenge lépést tesz.',
+    styleOutOfRange:
+      'A Maia {min} és {max} Élő közötti emberi játszmákból tanult, és ezen kívül nem játszik: a(z) {niveau}. szinten a Stockfish játszik. Ha Maiával játszanál, válassz szintet {premier} és {dernier} között.',
     step2: 'A színed és az időbeosztás',
     yourColour: 'A színed',
     colour: 'Szín',
@@ -270,6 +272,7 @@ export const hu: Traduction = {
     yourMove: 'A te lépésed',
     advisedMove: 'Javasolt lépés ({rang}.)',
     evaluation: 'Értékelés: {score}.',
+    expectedLine: 'Várható folytatás: {coups}.',
     engineTop: 'A motor ezen a mélységen az első helyre teszi.',
     hintFailed: 'Most nem sikerült tippet számolni.',
     hintTitle: 'A legjobb lépés lekérése a sakkmotortól',
@@ -283,7 +286,11 @@ export const hu: Traduction = {
     usedTakeback:
       'visszavettél egy lépést. Nincs értékszám, karrier és napi feladat, de nem is veszítesz semmit.',
     ratedAnnounceFailed: 'ez a játszma nem lesz értékelt',
+    ratedAnnounceFailedHint:
+      'A szerver nem tudta rögzíteni a bejelentést. Menj vissza, és kezdd újra a játszmát, hogy beszámítson.',
     unratedNoOpponent: 'az ellenfélnek nincs megadott értékszáma.',
+    unratedUnverifiable:
+      'az idővel vagy a számítógép feladásával szerzett győzelem nem látszik a táblán: nem ellenőrizhető.',
     unratedSetupPosition: 'a játszma nem az alapállásból indult.',
     unratedNotAnnounced: 'nem volt előre bejelentve. Indítsd újra a beállításokból.',
     unratedMismatch: 'eltér a bejelentéstől: változott a szint, az idő vagy a szín.',
@@ -295,6 +302,7 @@ export const hu: Traduction = {
     ratedServerLost: 'A szerver nem válaszol. A játszma folytatódik, de nem lesz értékelt.',
     unratedUnavailable: 'az értékszám-szolgáltatás nem volt elérhető. A játszma megmaradt.',
     unratedUnknown: 'a szerver nem számította be.',
+    tcMinutes: '{m} perc',
     tcUnlimited: 'Korlátlan',
     tcHelp3: 'Három perc fejenként, növelés nélkül. A reflexeknek.',
     tcHelp5: 'Öt perc fejenként, növelés nélkül.',
@@ -317,6 +325,9 @@ export const hu: Traduction = {
     leaveTitle: 'Kilépsz a folyamatban lévő játszmából?',
     leaveHint: 'Visszakerülsz a beállításokhoz, és újat kezdhetsz.',
     leaveAction: 'Kilépés a játszmából',
+    sessionThemes: 'Témák a(z) „{palier}” fokozathoz',
+    ratedSession: 'Tematikus edzésen nem érhető el: ez gyakorlás.',
+    summarySession: '„{theme}” edzés',
   },
 
   live: {
@@ -377,8 +388,27 @@ export const hu: Traduction = {
   },
 
   appariement: {
+    row: 'Ellenfél keresése',
+    rowDetail: 'Valaki, aki épp ugyanezt az időkontrollt keresi. Nem kell linket küldeni.',
+    rowImpossible: 'A keresés valós idejű: válassz percben megadott időkontrollt.',
+    title: 'Ellenfél keresése',
+    intro: 'Válassz időkontrollt: az első emberrel játszol, aki ugyanezt keresi.',
+    timeControl: 'Keresett időkontroll',
+    categoryNote:
+      '{categorie}. Értékszámos, ha mindketten be vagytok jelentkezve, különben barátságos.',
+    search: 'Keresés',
     back: 'Vissza',
+    searching: 'Ellenfél keresése…',
+    searchingHint:
+      '{cadence} időkontroll. Minél tovább vársz, annál nagyobb értékszám-különbség fogadható el.',
+    elapsed: 'Várakozás: {duree}',
     cancel: 'Mégse',
+    found: 'Megvan az ellenfél: {pseudo}',
+    errors: {
+      badTimeControl: 'Ez az időkontroll nem érhető el gyors párosításnál.',
+      queueFull: 'Most túl sokan keresnek. Próbáld újra kicsit később.',
+      replaced: 'A keresésed átkerült egy másik lapra.',
+    },
   },
 
   lichess: {
@@ -493,6 +523,24 @@ export const hu: Traduction = {
     contextLost:
       'Az eszközöd visszavette a grafikus memóriát. A játszma folytatódik, semmi sem veszett el.',
     backTo2d: 'Vissza 2D-re',
+  },
+
+  vision: {
+    mistakes: '{n} hiba',
+    mistakesOne: '{n} hiba',
+    intro:
+      'Elhangzik egy mező, te rákattintasz. Harminc másodperc. Amíg gondolkodnod kell, hol az „f6”, azt az időt a számolástól veszed el.',
+    foundAndAccuracy: 'megtalált mező · {taux}% pontosság',
+    over: 'Vége a körnek.',
+    ready: 'Kezdhetjük? Az első mező itt jelenik meg.',
+    time: 'Idő',
+    found: 'Megtalált',
+    record: 'Rekord',
+    fromBlack: 'Nézet sötéttel',
+    fromBlackHint:
+      'Más gyakorlat, és ez hiányzik a leggyakrabban: a saját oldaladat kívülről tudod, a másikat soha.',
+    noPenalty:
+      'A hiba nem visz el időt: reflexet építünk, nem nyomást. A cél harminc mező harminc másodperc alatt.',
   },
 
   next: {
@@ -651,6 +699,33 @@ export const hu: Traduction = {
   confidentialite: {
     notificationsTitle: 'Értesítések',
     deleteTitle: 'Fiók törlése',
+  },
+
+  horsLigne: {
+    title: 'Nincs kapcsolat',
+    pageNeedsNetwork: 'Ehhez az oldalhoz szükséges. Addig ezeket használhatod:',
+    stillWorks: 'Ami kapcsolat nélkül is működik',
+    retry: 'Újra',
+    ratedNeedsNetwork: 'Az értékszámos játszmákhoz kapcsolat kell.',
+    engineTakesOver: 'Nincs kapcsolat: a számítógép az eszközöd motorjával játszik tovább.',
+    settingTitle: 'Kapcsolat nélkül',
+    settingBlurb: 'Leckék, a megnyitásaid és játszmák a számítógép ellen, akár a vonaton is.',
+    ready: 'Kész',
+    downloading: 'Letöltés… {n}%',
+    failed: 'A letöltés megszakadt. Próbáld újra.',
+    download: 'Letöltés',
+    downloadSize: 'Letöltés ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'A számítógépeden',
+    intro:
+      'Ikon az asztalon és saját ablak, lapok és címsor nélkül. Nincs mit letölteni: ugyanaz az oldal.',
+    button: 'Telepítés erre a gépre',
+    done: 'Telepítve: a Le Coup Parfait az asztalodon vár.',
+    chrome: 'Chrome vagy Edge: kattints a telepítés ikonra a címsor jobb oldalán.',
+    safari: 'Safari Macen: Fájl menü, majd „Hozzáadás a Dockhoz”.',
+    firefox: 'A Firefox nem tud oldalt telepíteni: nyisd meg Chrome-ban vagy Edge-ben.',
   },
 
   install: {
@@ -900,10 +975,38 @@ export const hu: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pont nyerési esély',
     best: 'legjobb',
+    listenWhy: 'Hallgasd meg, miért {coup}',
+    listenExplanationOf: '{coup} magyarázatának meghallgatása',
+    playInstead: '{coup} – inkább ezt',
+    notReplayable: 'Ez a lépés ebben az állásban nem játszható újra.',
+    notReplayableHint: 'A magyarázat csak találgatás lenne.',
+    placeholder:
+      'A kommentált mód be van kapcsolva. Minden lépés után látod, mit játszhattál volna: a három legjobb lehetőséget és az okát.',
+    staleBefore: 'A lépésedről',
+    staleAfter: '– azóta megváltozott az állás.',
+    check: 'Sakk',
+    mate: 'Matt',
+    review: 'Nézd meg újra',
+    analysing: 'Lépés elemzése…',
+    muteVoice: 'Hang némítása',
+    unmuteVoice: 'Hang bekapcsolása',
+    replayFull: 'A teljes magyarázat újra',
+    replay: 'A magyarázat újra',
+    hideBestMove: 'Javasolt lépés elrejtése a táblán',
+    showBestMove: 'Javasolt lépés mutatása a táblán',
+    bestMoveAria: 'Javasolt lépés mutatása',
+    resume: 'Játszma folytatása',
+    pauseToRead: 'Szünet az olvasáshoz',
     resumeShort: 'Folytatás',
+    pauseShort: 'Szünet',
     whatYouCouldPlay: 'Amit léphettél volna',
     played: 'meglépett',
+    yourMoveBest: 'A te lépésed – a legjobb',
+    nothingBetter: 'A motor sem tudott jobbat.',
+    disable: 'Kommentált mód kikapcsolása',
+    toggleTitle: 'Minden lépés kommentálása élőben',
     mode: 'Kommentár mód',
   },
 
@@ -922,8 +1025,33 @@ export const hu: Traduction = {
   },
 
   legend: {
+    aria: 'Mit jelentenek a nyilak',
+    safeWins: 'Anyagot nyersz',
+    safeWinsTitle: 'Ez a lépés többet nyer, mint amennyit kockáztat.',
+    safeSquare: 'Biztonságos mező',
+    safeSquareTitle: 'Ott a bábot nem támadják, vagy védve van.',
+    evenTrade: 'Egyenlő csere',
+    evenTradeTitle: 'Annyit veszítesz, amennyit ütsz.',
+    losesPiece: 'Elveszíted a bábot',
+    losesPieceTitle: 'A bábot elég ellenérték nélkül leütnék.',
     played: 'A te lépésed',
+    playedTitle: 'Az imént megtett lépésed.',
+    playedBad: 'A te lépésed (hiba)',
+    playedBadTitle: 'A megtett lépés: a motor szerint egyértelműen rosszabb.',
+    best: 'Inkább ezt',
+    bestTitle: 'Amit az előző állásban a lépésed helyett érdemes volt játszani.',
     hint: 'Tipp',
+    hintTitle: 'A tipp által javasolt lépés.',
+    look: 'Erre figyelj',
+    lookTitle: 'Amit az edző mutat neked.',
+    danger: 'Fenyegetés',
+    dangerTitle: 'Az ellenfél lépése, amire figyelni kell.',
+    solution: 'A megoldás',
+    solutionTitle: 'A várt lépés.',
+    yourMoveNamed: '{coup} – a te lépésed',
+    insteadNamed: '{coup} – a te lépésed helyett',
+    playedNamed: '{coup} – a megtett lépés',
+    mistakeNamed: '{coup} – hiba',
   },
 
   learn: {
@@ -1109,6 +1237,7 @@ export const hu: Traduction = {
 
   listen: {
     title: 'A tananyag meghallgatása',
+    pause: 'Szünet',
     previousLesson: 'Előző lecke',
     nextLesson: 'Következő lecke',
   },
@@ -1637,6 +1766,24 @@ export const hu: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} csatlakozott a játszmához.',
+      disconnected: '{name} kapcsolata megszakadt.',
+      declined: '{name} nem szeretne játszani. A játszma törölve.',
+      left: '{name} elhagyta a játszmát.',
+      drawDeclined: 'Döntetlen elutasítva.',
+      takeback: 'Lépés visszavonva.',
+      hint: '{name} tippet kért a motortól.',
+      hintSomeone: 'Valaki tippet kért a motortól.',
+      noShow: '{name} nem várta meg. A játszma törölve.',
+      notReconnected: '{name} nem csatlakozott újra.',
+      idleAborted: 'Senki sem lépett: a játszma törölve.',
+      aborted: 'Játszma törölve.',
+      restarting: 'A szerver újraindul; a játszma hamarosan folytatódik.',
+    },
+  },
+
   notifications: {
     title: 'Értesítések',
     thisDeviceOnly: 'Csak ezen az eszközön.',
@@ -1783,6 +1930,7 @@ export const hu: Traduction = {
     noLeds: 'Ezen a táblán nincsenek fények: a javítandó mezőket itt soroljuk fel.',
     toFix: 'Javítandó',
     pieceInHand: 'Bábu a kézben',
+    ready: 'Kész',
   },
 
   homeIn: {
@@ -2623,6 +2771,7 @@ export const hu: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Mind',
     filterOnline: 'Online',
+    search: 'Keresés',
     online: 'elérhető',
     gamesCount: '{n} játszma',
     password: 'Jelszó',
@@ -2635,6 +2784,8 @@ export const hu: Traduction = {
 
   parts: {
     checkmate: 'Sakkmatt',
+    evenTrade: 'Egyenlő csere',
+    safeSquare: 'Biztonságos mező',
   },
 
   common: {

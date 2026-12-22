@@ -239,6 +239,8 @@ export const nl: Traduction = {
     styleEngineHint: 'De sterkste ter wereld, afgeremd tot het gekozen niveau',
     styleHumanNote: 'Maia maakt de fouten die mensen op dat niveau echt maken.',
     styleEngineNote: 'Stockfish speelt nauwkeurig en doet dan ineens een zwakke zet.',
+    styleOutOfRange:
+      'Maia leerde van partijen van mensen tussen {min} en {max} Elo en speelt daar niet buiten: op niveau {niveau} speelt Stockfish. Kies voor Maia een niveau tussen {premier} en {dernier}.',
     step2: 'Je kleur en het speeltempo',
     yourColour: 'Je kleur',
     colour: 'Kleur',
@@ -273,6 +275,7 @@ export const nl: Traduction = {
     yourMove: 'Jouw zet',
     advisedMove: 'Aanbevolen zet (nr. {rang})',
     evaluation: 'Evaluatie: {score}.',
+    expectedLine: 'Verwacht vervolg: {coups}.',
     engineTop: 'De engine zet hem op deze diepte bovenaan.',
     hintFailed: 'Er kan nu geen hint worden berekend.',
     hintTitle: 'Vraag de engine om de beste zet',
@@ -286,7 +289,11 @@ export const nl: Traduction = {
     usedTakeback:
       'je nam een zet terug. Geen rating, carrière of dagopdracht, maar je verliest ook niets.',
     ratedAnnounceFailed: 'deze partij telt niet voor de rating',
+    ratedAnnounceFailedHint:
+      'De server kon de aankondiging niet opslaan. Ga terug en begin de partij opnieuw, zodat ze meetelt.',
     unratedNoOpponent: 'de tegenstander heeft geen bekende Elo.',
+    unratedUnverifiable:
+      'winst op tijd of door opgave van de computer is niet op het bord te zien: niets kan dat controleren.',
     unratedSetupPosition: 'de partij begon niet vanuit de beginstelling.',
     unratedNotAnnounced: 'ze was niet vooraf aangemeld. Start opnieuw via de instellingen.',
     unratedMismatch: 'ze klopt niet met de aanmelding: niveau, tempo of kleur is veranderd.',
@@ -299,6 +306,7 @@ export const nl: Traduction = {
       'De server reageert niet meer. De partij gaat door, maar telt niet voor je rating.',
     unratedUnavailable: 'de ratingdienst was niet beschikbaar. De partij is bewaard.',
     unratedUnknown: 'de server heeft haar niet geteld.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Zonder limiet',
     tcHelp3: 'Drie minuten elk, zonder increment. Voor de reflexen.',
     tcHelp5: 'Vijf minuten elk, zonder increment.',
@@ -321,6 +329,9 @@ export const nl: Traduction = {
     leaveTitle: 'De lopende partij verlaten?',
     leaveHint: 'Je gaat terug naar de instellingen om een nieuwe te starten.',
     leaveAction: 'Partij verlaten',
+    sessionThemes: "Thema's voor het niveau “{palier}”",
+    ratedSession: 'Niet beschikbaar in een themasessie: dit is oefening.',
+    summarySession: 'Sessie “{theme}”',
   },
 
   live: {
@@ -381,8 +392,26 @@ export const nl: Traduction = {
   },
 
   appariement: {
+    row: 'Tegenstander zoeken',
+    rowDetail: 'Iemand die nu hetzelfde tempo zoekt. Geen link nodig.',
+    rowImpossible: 'Zoeken gebeurt live: kies een tempo in minuten.',
+    title: 'Tegenstander zoeken',
+    intro: 'Kies een tempo: je speelt tegen de eerste die hetzelfde zoekt.',
+    timeControl: 'Tempo om te zoeken',
+    categoryNote:
+      '{categorie}. Met rating als jullie allebei zijn ingelogd, anders vriendschappelijk.',
+    search: 'Zoeken',
     back: 'Terug',
+    searching: 'Tegenstander wordt gezocht…',
+    searchingHint: 'Op {cadence}. Hoe langer je wacht, hoe groter het ratingverschil mag zijn.',
+    elapsed: 'Wachttijd: {duree}',
     cancel: 'Annuleren',
+    found: 'Tegenstander gevonden: {pseudo}',
+    errors: {
+      badTimeControl: 'Dit tempo is niet beschikbaar bij snel zoeken.',
+      queueFull: 'Er zoeken nu te veel mensen. Probeer het zo nog eens.',
+      replaced: 'Je zoekopdracht loopt nu in een ander tabblad.',
+    },
   },
 
   lichess: {
@@ -500,6 +529,24 @@ export const nl: Traduction = {
     contextLost:
       'Je apparaat nam het grafische geheugen terug. De partij gaat door: niets is verloren.',
     backTo2d: 'Terug naar 2D',
+  },
+
+  vision: {
+    mistakes: 'Fouten: {n}',
+    mistakesOne: 'Fouten: {n}',
+    intro:
+      'Er wordt een veld genoemd, jij klikt erop. Dertig seconden. Zolang je moet nadenken waar “f6” ligt, gaat die tijd af van je rekenwerk.',
+    foundAndAccuracy: 'velden gevonden · {taux}% nauwkeurigheid',
+    over: 'Ronde afgelopen.',
+    ready: 'Klaar? Het eerste veld verschijnt hier.',
+    time: 'Tijd',
+    found: 'Gevonden',
+    record: 'Record',
+    fromBlack: 'Vanaf zwart bekijken',
+    fromBlackHint:
+      'Een andere oefening, en die ontbreekt het vaakst: je eigen kant ken je uit je hoofd, de andere nooit.',
+    noPenalty:
+      'Een fout kost geen tijd: het gaat om een reflex, niet om druk. Mik op dertig velden in dertig seconden.',
   },
 
   next: {
@@ -662,6 +709,33 @@ export const nl: Traduction = {
   confidentialite: {
     notificationsTitle: 'Meldingen',
     deleteTitle: 'Je account verwijderen',
+  },
+
+  horsLigne: {
+    title: 'Geen verbinding',
+    pageNeedsNetwork: 'Deze pagina heeft er een nodig. Intussen kun je gebruiken:',
+    stillWorks: 'Wat offline werkt',
+    retry: 'Opnieuw proberen',
+    ratedNeedsNetwork: 'Partijen met rating hebben een verbinding nodig.',
+    engineTakesOver: 'Geen verbinding: de computer speelt verder met de engine van je apparaat.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lessen, je openingen en partijen tegen de computer, zelfs in de trein.',
+    ready: 'Klaar',
+    downloading: 'Downloaden… {n}%',
+    failed: 'De download is gestopt. Probeer het opnieuw.',
+    download: 'Downloaden',
+    downloadSize: 'Downloaden ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Op je computer',
+    intro:
+      'Een pictogram op je bureaublad en een eigen venster, zonder tabbladen of adresbalk. Niets te downloaden: het is dezelfde site.',
+    button: 'Op deze computer installeren',
+    done: 'Geïnstalleerd: Le Coup Parfait staat klaar op je bureaublad.',
+    chrome: 'Chrome of Edge: klik op het installatiepictogram rechts in de adresbalk.',
+    safari: 'Safari op Mac: menu Archief en dan “Voeg toe aan Dock”.',
+    firefox: 'Firefox kan geen site installeren: open deze pagina in Chrome of Edge.',
   },
 
   install: {
@@ -910,10 +984,38 @@ export const nl: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} ptn winstkans',
     best: 'beste',
+    listenWhy: 'Luister waarom {coup}',
+    listenExplanationOf: 'Luister naar de uitleg van {coup}',
+    playInstead: '{coup} – speel liever dit',
+    notReplayable: 'Die zet kan in deze stelling niet worden nagespeeld.',
+    notReplayableHint: 'Uitleg zou giswerk zijn.',
+    placeholder:
+      'De commentaarmodus staat aan. Na elke zet zie je wat je had kunnen spelen: de drie beste opties en de reden erachter.',
+    staleBefore: 'Over je zet',
+    staleAfter: '– de stelling is sindsdien veranderd.',
+    check: 'Schaak',
+    mate: 'Mat',
+    review: 'Nog eens bekijken',
+    analysing: 'Zet wordt geanalyseerd…',
+    muteVoice: 'Stem dempen',
+    unmuteVoice: 'Stem aanzetten',
+    replayFull: 'Volledige uitleg opnieuw beluisteren',
+    replay: 'Uitleg opnieuw beluisteren',
+    hideBestMove: 'Voorgestelde zet op het bord verbergen',
+    showBestMove: 'Voorgestelde zet op het bord tonen',
+    bestMoveAria: 'Voorgestelde zet tonen',
+    resume: 'Partij hervatten',
+    pauseToRead: 'Pauzeren om te lezen',
     resumeShort: 'Hervatten',
+    pauseShort: 'Pauze',
     whatYouCouldPlay: 'Wat je had kunnen spelen',
     played: 'gespeeld',
+    yourMoveBest: 'Jouw zet – de beste',
+    nothingBetter: 'De engine had niets beters.',
+    disable: 'Commentaarmodus uitzetten',
+    toggleTitle: 'Elke zet live becommentariëren',
     mode: 'Commentaarmodus',
   },
 
@@ -932,8 +1034,33 @@ export const nl: Traduction = {
   },
 
   legend: {
+    aria: 'Wat de pijlen betekenen',
+    safeWins: 'Je wint materiaal',
+    safeWinsTitle: 'Deze zet wint meer dan hij riskeert.',
+    safeSquare: 'Veilig veld',
+    safeSquareTitle: 'Daar wordt het stuk niet aangevallen, of het is gedekt.',
+    evenTrade: 'Gelijke ruil',
+    evenTradeTitle: 'Je verliest evenveel als je slaat.',
+    losesPiece: 'Je verliest het stuk',
+    losesPieceTitle: 'Het stuk zou zonder genoeg compensatie worden geslagen.',
     played: 'Jouw zet',
+    playedTitle: 'De zet die je net hebt gespeeld.',
+    playedBad: 'Jouw zet (fout)',
+    playedBadTitle: 'De gespeelde zet: volgens de engine duidelijk slechter.',
+    best: 'Speel liever dit',
+    bestTitle: 'Wat in de vorige stelling beter was dan jouw zet.',
     hint: 'Hint',
+    hintTitle: 'De zet die de hint voorstelt.',
+    look: 'Kijk hier',
+    lookTitle: 'Wat de coach je laat zien.',
+    danger: 'Dreiging',
+    dangerTitle: 'Een zet van de tegenstander om op te letten.',
+    solution: 'De oplossing',
+    solutionTitle: 'De verwachte zet.',
+    yourMoveNamed: '{coup} – jouw zet',
+    insteadNamed: '{coup} – in plaats van jouw zet',
+    playedNamed: '{coup} – de gespeelde zet',
+    mistakeNamed: '{coup} – fout',
   },
 
   learn: {
@@ -1118,6 +1245,7 @@ export const nl: Traduction = {
 
   listen: {
     title: 'Het programma beluisteren',
+    pause: 'Pauze',
     previousLesson: 'Vorige les',
     nextLesson: 'Volgende les',
   },
@@ -1650,6 +1778,24 @@ export const nl: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} doet mee aan de partij.',
+      disconnected: '{name} heeft geen verbinding meer.',
+      declined: '{name} wil niet spelen. De partij gaat niet door.',
+      left: '{name} heeft de partij verlaten.',
+      drawDeclined: 'Remise geweigerd.',
+      takeback: 'Zet teruggenomen.',
+      hint: '{name} heeft de engine om een hint gevraagd.',
+      hintSomeone: 'Iemand heeft de engine om een hint gevraagd.',
+      noShow: '{name} is niet gebleven. De partij gaat niet door.',
+      notReconnected: '{name} is niet teruggekomen.',
+      idleAborted: 'Niemand heeft gezet: de partij gaat niet door.',
+      aborted: 'Partij geannuleerd.',
+      restarting: 'De server start opnieuw; de partij gaat zo verder.',
+    },
+  },
+
   notifications: {
     title: 'Meldingen',
     thisDeviceOnly: 'Alleen op dit apparaat.',
@@ -1799,6 +1945,7 @@ export const nl: Traduction = {
     noLeds: 'Dit bord heeft geen lampjes: de te herstellen velden staan hier.',
     toFix: 'Te herstellen',
     pieceInHand: 'Stuk in de hand',
+    ready: 'Klaar',
   },
 
   homeIn: {
@@ -2649,6 +2796,7 @@ export const nl: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Alle',
     filterOnline: 'Online',
+    search: 'Zoeken',
     online: 'online',
     gamesCount: '{n} partijen',
     password: 'Wachtwoord',
@@ -2661,6 +2809,8 @@ export const nl: Traduction = {
 
   parts: {
     checkmate: 'Schaakmat',
+    evenTrade: 'Gelijke ruil',
+    safeSquare: 'Veilig veld',
   },
 
   common: {

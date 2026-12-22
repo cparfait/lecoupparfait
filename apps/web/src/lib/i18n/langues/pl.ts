@@ -239,6 +239,8 @@ export const pl: Traduction = {
     styleEngineHint: 'Najsilniejszy na świecie, ograniczony do wybranego poziomu',
     styleHumanNote: 'Maia myli się tak, jak ludzie naprawdę mylą się na tym poziomie.',
     styleEngineNote: 'Stockfish gra dokładnie, a potem nagle robi słaby ruch.',
+    styleOutOfRange:
+      'Maia uczyła się na partiach ludzi z Elo od {min} do {max} i poza tym zakresem nie gra: na poziomie {niveau} gra Stockfish. Aby zagrać z Maią, wybierz poziom od {premier} do {dernier}.',
     step2: 'Twój kolor i tempo gry',
     yourColour: 'Twój kolor',
     colour: 'Kolor',
@@ -272,6 +274,7 @@ export const pl: Traduction = {
     yourMove: 'Twój ruch',
     advisedMove: 'Sugerowany ruch (nr {rang})',
     evaluation: 'Ocena: {score}.',
+    expectedLine: 'Oczekiwana kontynuacja: {coups}.',
     engineTop: 'Na tej głębokości silnik stawia go na pierwszym miejscu.',
     hintFailed: 'Nie można teraz obliczyć podpowiedzi.',
     hintTitle: 'Zapytaj silnik o najlepszy ruch',
@@ -284,7 +287,11 @@ export const pl: Traduction = {
     usedTakeback:
       'było cofnięcie ruchu. Bez rankingu, kariery i zadania dnia, ale nic nie tracisz.',
     ratedAnnounceFailed: 'ta partia nie będzie rankingowa',
+    ratedAnnounceFailedHint:
+      'Serwer nie zapisał zapowiedzi. Wróć i zacznij partię od nowa, żeby się liczyła.',
     unratedNoOpponent: 'rywal nie ma podanego rankingu.',
+    unratedUnverifiable:
+      'wygranej na czas lub przez poddanie się komputera nie widać na szachownicy: nie da się jej sprawdzić.',
     unratedSetupPosition: 'partia nie zaczęła się od pozycji początkowej.',
     unratedNotAnnounced: 'nie zgłoszono jej przed startem. Uruchom ją ponownie z ustawień.',
     unratedMismatch: 'nie zgadza się ze zgłoszeniem: zmienił się poziom, tempo lub kolor.',
@@ -297,6 +304,7 @@ export const pl: Traduction = {
       'Serwer przestał odpowiadać. Partia trwa dalej, ale nie będzie liczona do rankingu.',
     unratedUnavailable: 'usługa rankingu była niedostępna. Partia jest zapisana.',
     unratedUnknown: 'serwer jej nie zaliczył.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Bez limitu',
     tcHelp3: 'Po trzy minuty, bez dodatku. Na refleks.',
     tcHelp5: 'Po pięć minut, bez dodatku.',
@@ -319,6 +327,9 @@ export const pl: Traduction = {
     leaveTitle: 'Opuścić trwającą partię?',
     leaveHint: 'Wrócisz do ustawień, by rozpocząć inną.',
     leaveAction: 'Opuść partię',
+    sessionThemes: 'Tematy dla poziomu „{palier}”',
+    ratedSession: 'Niedostępne w sesji tematycznej: to trening.',
+    summarySession: 'Sesja „{theme}”',
   },
 
   live: {
@@ -380,8 +391,25 @@ export const pl: Traduction = {
   },
 
   appariement: {
+    row: 'Znajdź przeciwnika',
+    rowDetail: 'Ktoś, kto właśnie szuka tego samego tempa. Bez wysyłania linku.',
+    rowImpossible: 'Wyszukiwanie działa na żywo: wybierz tempo w minutach.',
+    title: 'Znajdź przeciwnika',
+    intro: 'Wybierz tempo: zagrasz z pierwszą osobą, która szuka tego samego.',
+    timeControl: 'Szukane tempo',
+    categoryNote: '{categorie}. Rankingowa, jeśli obie strony są zalogowane, inaczej towarzyska.',
+    search: 'Szukaj',
     back: 'Wstecz',
+    searching: 'Szukanie przeciwnika…',
+    searchingHint: 'Tempo {cadence}. Im dłużej czekasz, tym większa dopuszczalna różnica rankingu.',
+    elapsed: 'Czekasz: {duree}',
     cancel: 'Anuluj',
+    found: 'Znaleziono przeciwnika: {pseudo}',
+    errors: {
+      badTimeControl: 'To tempo nie jest dostępne w szybkim kojarzeniu.',
+      queueFull: 'Zbyt wiele osób teraz szuka. Spróbuj za chwilę.',
+      replaced: 'Wyszukiwanie przeszło do innej karty.',
+    },
   },
 
   lichess: {
@@ -496,6 +524,24 @@ export const pl: Traduction = {
     switchTo2d: 'Przejdź do 2D',
     contextLost: 'Urządzenie odebrało pamięć graficzną. Partia trwa dalej, nic nie przepadło.',
     backTo2d: 'Wróć do 2D',
+  },
+
+  vision: {
+    mistakes: 'Błędy: {n}',
+    mistakesOne: 'Błędy: {n}',
+    intro:
+      'Pada nazwa pola, a ty w nie klikasz. Trzydzieści sekund. Dopóki musisz szukać „f6”, ten czas odbierasz liczeniu wariantów.',
+    foundAndAccuracy: 'znalezionych pól · dokładność {taux}%',
+    over: 'Koniec rundy.',
+    ready: 'Zaczynamy? Pierwsze pole pojawi się tutaj.',
+    time: 'Czas',
+    found: 'Znalezione',
+    record: 'Rekord',
+    fromBlack: 'Widok od strony czarnych',
+    fromBlackHint:
+      'Inne ćwiczenie, i to którego najczęściej brakuje: swoją stronę znasz na pamięć, drugiej nigdy.',
+    noPenalty:
+      'Błąd nie zabiera czasu: chodzi o odruch, a nie o presję. Celuj w trzydzieści pól w trzydzieści sekund.',
   },
 
   next: {
@@ -654,6 +700,33 @@ export const pl: Traduction = {
   confidentialite: {
     notificationsTitle: 'Powiadomienia',
     deleteTitle: 'Usuń swoje konto',
+  },
+
+  horsLigne: {
+    title: 'Brak połączenia',
+    pageNeedsNetwork: 'Ta strona go potrzebuje. Tymczasem możesz użyć:',
+    stillWorks: 'Co działa bez połączenia',
+    retry: 'Spróbuj ponownie',
+    ratedNeedsNetwork: 'Partie rankingowe wymagają połączenia.',
+    engineTakesOver: 'Brak połączenia: komputer gra dalej na silniku twojego urządzenia.',
+    settingTitle: 'Bez połączenia',
+    settingBlurb: 'Lekcje, twoje debiuty i partie z komputerem, nawet w pociągu.',
+    ready: 'Gotowe',
+    downloading: 'Pobieranie… {n}%',
+    failed: 'Pobieranie przerwane. Spróbuj ponownie.',
+    download: 'Pobierz',
+    downloadSize: 'Pobierz ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Na twoim komputerze',
+    intro:
+      'Ikona na pulpicie i osobne okno, bez kart i paska adresu. Nic do pobrania: to ta sama strona.',
+    button: 'Zainstaluj na tym komputerze',
+    done: 'Zainstalowano: Le Coup Parfait czeka na pulpicie.',
+    chrome: 'Chrome lub Edge: kliknij ikonę instalacji po prawej stronie paska adresu.',
+    safari: 'Safari na Macu: menu Plik, potem „Dodaj do Docka”.',
+    firefox: 'Firefox nie instaluje stron: otwórz tę stronę w Chrome lub Edge.',
   },
 
   install: {
@@ -900,10 +973,38 @@ export const pl: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pkt szans na wygraną',
     best: 'najlepszy',
+    listenWhy: 'Posłuchaj, dlaczego {coup}',
+    listenExplanationOf: 'Posłuchaj wyjaśnienia: {coup}',
+    playInstead: '{coup} – lepiej tak',
+    notReplayable: 'Tego ruchu nie da się powtórzyć w tej pozycji.',
+    notReplayableHint: 'Wyjaśnienie byłoby zmyśleniem.',
+    placeholder:
+      'Tryb komentarza jest włączony. Po każdym ruchu zobaczysz, co można było zagrać: trzy najlepsze opcje i powód każdej z nich.',
+    staleBefore: 'O twoim ruchu',
+    staleAfter: '– pozycja od tego czasu się zmieniła.',
+    check: 'Szach',
+    mate: 'Mat',
+    review: 'Zobacz jeszcze raz',
+    analysing: 'Analiza ruchu…',
+    muteVoice: 'Wycisz głos',
+    unmuteVoice: 'Włącz głos',
+    replayFull: 'Odsłuchaj ponownie całe wyjaśnienie',
+    replay: 'Odsłuchaj ponownie wyjaśnienie',
+    hideBestMove: 'Ukryj sugerowany ruch na szachownicy',
+    showBestMove: 'Pokaż sugerowany ruch na szachownicy',
+    bestMoveAria: 'Pokaż sugerowany ruch',
+    resume: 'Wznów partię',
+    pauseToRead: 'Zatrzymaj, by przeczytać',
     resumeShort: 'Wznów',
+    pauseShort: 'Pauza',
     whatYouCouldPlay: 'Co można było zagrać',
     played: 'zagrany',
+    yourMoveBest: 'Twój ruch – najlepszy',
+    nothingBetter: 'Silnik nie miał nic lepszego.',
+    disable: 'Wyłącz tryb komentarza',
+    toggleTitle: 'Komentuj każdy ruch na żywo',
     mode: 'Tryb komentarza',
   },
 
@@ -922,8 +1023,33 @@ export const pl: Traduction = {
   },
 
   legend: {
+    aria: 'Co oznaczają strzałki',
+    safeWins: 'Zyskujesz materiał',
+    safeWinsTitle: 'Ten ruch zyskuje więcej, niż ryzykuje.',
+    safeSquare: 'Bezpieczne pole',
+    safeSquareTitle: 'Figura nie jest tam atakowana albo jest broniona.',
+    evenTrade: 'Równa wymiana',
+    evenTradeTitle: 'Tracisz tyle, ile bijesz.',
+    losesPiece: 'Tracisz figurę',
+    losesPieceTitle: 'Figura zostałaby zbita bez wystarczającej rekompensaty.',
     played: 'Twój ruch',
+    playedTitle: 'Twój ostatni ruch.',
+    playedBad: 'Twój ruch (błąd)',
+    playedBadTitle: 'Zagrany ruch: silnik ocenia go wyraźnie gorzej.',
+    best: 'Lepiej tak',
+    bestTitle: 'Co warto było zagrać zamiast twojego ruchu w poprzedniej pozycji.',
     hint: 'Podpowiedź',
+    hintTitle: 'Ruch z podpowiedzi.',
+    look: 'Zwróć uwagę',
+    lookTitle: 'To, co pokazuje ci trener.',
+    danger: 'Groźba',
+    dangerTitle: 'Ruch przeciwnika, na który trzeba uważać.',
+    solution: 'Rozwiązanie',
+    solutionTitle: 'Oczekiwany ruch.',
+    yourMoveNamed: '{coup} – twój ruch',
+    insteadNamed: '{coup} – zamiast twojego ruchu',
+    playedNamed: '{coup} – zagrany ruch',
+    mistakeNamed: '{coup} – błąd',
   },
 
   learn: {
@@ -1108,6 +1234,7 @@ export const pl: Traduction = {
 
   listen: {
     title: 'Słuchaj programu',
+    pause: 'Pauza',
     previousLesson: 'Poprzednia lekcja',
     nextLesson: 'Następna lekcja',
   },
@@ -1633,6 +1760,24 @@ export const pl: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} dołącza do partii.',
+      disconnected: '{name} traci połączenie.',
+      declined: '{name} nie chce grać. Partia anulowana.',
+      left: '{name} opuszcza partię.',
+      drawDeclined: 'Remis odrzucony.',
+      takeback: 'Ruch cofnięty.',
+      hint: '{name} prosi silnik o podpowiedź.',
+      hintSomeone: 'Ktoś prosi silnik o podpowiedź.',
+      noShow: '{name} nie czeka na partię. Partia anulowana.',
+      notReconnected: '{name} nie wraca do partii.',
+      idleAborted: 'Nikt nie zagrał: partia anulowana.',
+      aborted: 'Partia anulowana.',
+      restarting: 'Serwer uruchamia się ponownie; partia zaraz ruszy dalej.',
+    },
+  },
+
   notifications: {
     title: 'Powiadomienia',
     thisDeviceOnly: 'Tylko na tym urządzeniu.',
@@ -1778,6 +1923,7 @@ export const pl: Traduction = {
     noLeds: 'Ta szachownica nie ma diod: pola do poprawienia są wypisane tutaj.',
     toFix: 'Do poprawienia',
     pieceInHand: 'Figura w ręce',
+    ready: 'Gotowe',
   },
 
   homeIn: {
@@ -2616,6 +2762,7 @@ export const pl: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Wszystkie',
     filterOnline: 'Online',
+    search: 'Szukaj',
     online: 'online',
     gamesCount: 'Partie: {n}',
     password: 'Hasło',
@@ -2628,6 +2775,8 @@ export const pl: Traduction = {
 
   parts: {
     checkmate: 'Mat',
+    evenTrade: 'Równa wymiana',
+    safeSquare: 'Bezpieczne pole',
   },
 
   common: {

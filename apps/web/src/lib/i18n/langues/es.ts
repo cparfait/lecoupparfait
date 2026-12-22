@@ -244,6 +244,8 @@ export const es: Traduction = {
     styleEngineHint: 'El más fuerte del mundo, limitado al nivel elegido',
     styleHumanNote: 'Maia se equivoca como se equivoca la gente de verdad a ese nivel.',
     styleEngineNote: 'Stockfish juega con precisión y de repente suelta una jugada floja.',
+    styleOutOfRange:
+      'Maia ha aprendido de partidas humanas entre {min} y {max} Elo y no juega fuera de ese rango: en el nivel {niveau} juega Stockfish. Para enfrentarte a Maia, elige un nivel entre {premier} y {dernier}.',
     step2: 'Tu color y el ritmo de juego',
     yourColour: 'Tu color',
     colour: 'Color',
@@ -278,6 +280,7 @@ export const es: Traduction = {
     yourMove: 'Tu jugada',
     advisedMove: 'Jugada sugerida (n.º {rang})',
     evaluation: 'Evaluación: {score}.',
+    expectedLine: 'Continuación esperada: {coups}.',
     engineTop: 'El motor la pone primera a esta profundidad.',
     hintFailed: 'No se puede calcular una pista en este momento.',
     hintTitle: 'Pedir la mejor jugada al motor',
@@ -290,7 +293,11 @@ export const es: Traduction = {
     usedTakeback:
       'deshiciste una jugada. Sin puntuación, carrera ni misión del día, y no pierdes nada.',
     ratedAnnounceFailed: 'esta partida no contará para tu Elo',
+    ratedAnnounceFailedHint:
+      'El servidor no ha podido registrar el anuncio. Vuelve atrás y empieza de nuevo para que la partida cuente.',
     unratedNoOpponent: 'el rival no tiene Elo anunciado.',
+    unratedUnverifiable:
+      'una victoria por tiempo o por abandono del ordenador no se ve en el tablero: nada permite comprobarla.',
     unratedSetupPosition: 'la partida no empezó desde la posición inicial.',
     unratedNotAnnounced:
       'no se había anunciado antes de empezar. Vuelve a lanzarla desde los ajustes.',
@@ -305,6 +312,7 @@ export const es: Traduction = {
     unratedUnavailable:
       'el servicio de puntuación no estaba disponible. La partida queda guardada.',
     unratedUnknown: 'el servidor no la contó.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Sin límite',
     tcHelp3: 'Tres minutos cada uno, sin incremento. Para los reflejos.',
     tcHelp5: 'Cinco minutos cada uno, sin incremento.',
@@ -327,6 +335,9 @@ export const es: Traduction = {
     leaveTitle: '¿Salir de la partida en curso?',
     leaveHint: 'Vuelves a los ajustes para empezar otra.',
     leaveAction: 'Salir de la partida',
+    sessionThemes: 'Temas para el nivel «{palier}»',
+    ratedSession: 'No disponible en una sesión temática: es entrenamiento.',
+    summarySession: 'Sesión «{theme}»',
   },
 
   live: {
@@ -388,8 +399,26 @@ export const es: Traduction = {
   },
 
   appariement: {
+    row: 'Buscar rival',
+    rowDetail: 'Alguien que busca la misma cadencia, ahora mismo. Sin enlace que enviar.',
+    rowImpossible: 'La búsqueda es en tiempo real: elige una cadencia en minutos.',
+    title: 'Buscar rival',
+    intro: 'Elige una cadencia: jugarás con la primera persona que busque la misma.',
+    timeControl: 'Cadencia que buscar',
+    categoryNote: '{categorie}. Puntuada si ambos tenéis la sesión iniciada; si no, amistosa.',
+    search: 'Buscar',
     back: 'Volver',
+    searching: 'Buscando rival…',
+    searchingHint:
+      'A {cadence}. Cuanto más esperes, mayor será la diferencia de puntuación aceptada.',
+    elapsed: 'Espera: {duree}',
     cancel: 'Cancelar',
+    found: 'Rival encontrado: {pseudo}',
+    errors: {
+      badTimeControl: 'Esta cadencia no está disponible para el emparejamiento rápido.',
+      queueFull: 'Hay demasiadas personas buscando ahora. Inténtalo en un momento.',
+      replaced: 'Tu búsqueda ha pasado a otra pestaña.',
+    },
   },
 
   lichess: {
@@ -505,6 +534,24 @@ export const es: Traduction = {
     switchTo2d: 'Pasar a 2D',
     contextLost: 'Tu dispositivo recuperó la memoria gráfica. La partida sigue: no se pierde nada.',
     backTo2d: 'Volver a 2D',
+  },
+
+  vision: {
+    mistakes: 'Errores: {n}',
+    mistakesOne: 'Errores: {n}',
+    intro:
+      'Se anuncia una casilla y haces clic en ella. Treinta segundos. Mientras tengas que pensar para encontrar «f6», ese tiempo se lo quitas al cálculo.',
+    foundAndAccuracy: 'casillas encontradas · {taux} % de precisión',
+    over: 'Se acabó la ronda.',
+    ready: '¿Todo listo? La primera casilla aparecerá aquí.',
+    time: 'Tiempo',
+    found: 'Encontradas',
+    record: 'Récord',
+    fromBlack: 'Ver desde las negras',
+    fromBlackHint:
+      'Otro ejercicio, y el que más suele faltar: conoces tu lado de memoria, el otro nunca.',
+    noPenalty:
+      'Un error no quita tiempo: se trata de crear un reflejo, no de meter presión. Apunta a treinta casillas en treinta segundos.',
   },
 
   next: {
@@ -664,6 +711,34 @@ export const es: Traduction = {
   confidentialite: {
     notificationsTitle: 'Notificaciones',
     deleteTitle: 'Eliminar tu cuenta',
+  },
+
+  horsLigne: {
+    title: 'Sin conexión',
+    pageNeedsNetwork: 'Esta página la necesita. Mientras tanto, puedes usar:',
+    stillWorks: 'Lo que funciona sin conexión',
+    retry: 'Reintentar',
+    ratedNeedsNetwork: 'Las partidas puntuadas necesitan conexión.',
+    engineTakesOver: 'Sin conexión: el ordenador sigue con el motor de tu dispositivo.',
+    settingTitle: 'Sin conexión',
+    settingBlurb: 'Lecciones, tus aperturas y partidas contra el ordenador, incluso en el tren.',
+    ready: 'Listo',
+    downloading: 'Descargando… {n} %',
+    failed: 'La descarga se ha detenido. Inténtalo de nuevo.',
+    download: 'Descargar',
+    downloadSize: 'Descargar ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'En tu ordenador',
+    intro:
+      'Un icono en el escritorio y una ventana propia, sin pestañas ni barra de direcciones. No hay nada que descargar: es el mismo sitio.',
+    button: 'Instalar en este ordenador',
+    done: 'Instalado: Le Coup Parfait te espera en el escritorio.',
+    chrome:
+      'Chrome o Edge: haz clic en el icono de instalación, a la derecha de la barra de direcciones.',
+    safari: 'Safari en Mac: menú Archivo y luego «Añadir al Dock».',
+    firefox: 'Firefox no puede instalar un sitio: abre esta página en Chrome o Edge.',
   },
 
   install: {
@@ -913,10 +988,38 @@ export const es: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pts de probabilidad de ganar',
     best: 'mejor',
+    listenWhy: 'Escuchar por qué {coup}',
+    listenExplanationOf: 'Escuchar la explicación de {coup}',
+    playInstead: '{coup}: mejor esta',
+    notReplayable: 'Esa jugada no se puede repetir en esta posición.',
+    notReplayableHint: 'Explicarla sería arriesgarse a inventar.',
+    placeholder:
+      'El modo comentado está activado. Tras cada jugada verás qué podías jugar, con las tres mejores opciones y su motivo.',
+    staleBefore: 'Sobre tu jugada',
+    staleAfter: ': la posición ha cambiado desde entonces.',
+    check: 'Jaque',
+    mate: 'Mate',
+    review: 'Volver a mirar',
+    analysing: 'Analizando la jugada…',
+    muteVoice: 'Silenciar la voz',
+    unmuteVoice: 'Activar la voz',
+    replayFull: 'Volver a oír la explicación completa',
+    replay: 'Volver a oír la explicación',
+    hideBestMove: 'Ocultar en el tablero la jugada sugerida',
+    showBestMove: 'Mostrar en el tablero la jugada sugerida',
+    bestMoveAria: 'Mostrar la jugada sugerida',
+    resume: 'Reanudar la partida',
+    pauseToRead: 'Pausar para leer',
     resumeShort: 'Continuar',
+    pauseShort: 'Pausa',
     whatYouCouldPlay: 'Lo que podías haber jugado',
     played: 'jugada',
+    yourMoveBest: 'Tu jugada: la mejor',
+    nothingBetter: 'El motor no tenía nada mejor.',
+    disable: 'Desactivar el modo comentado',
+    toggleTitle: 'Comentar cada jugada en directo',
     mode: 'Modo comentario',
   },
 
@@ -935,8 +1038,33 @@ export const es: Traduction = {
   },
 
   legend: {
+    aria: 'Qué significan las flechas',
+    safeWins: 'Ganas material',
+    safeWinsTitle: 'Esta jugada gana más de lo que arriesga.',
+    safeSquare: 'Casilla segura',
+    safeSquareTitle: 'Allí la pieza no está atacada, o está defendida.',
+    evenTrade: 'Cambio igualado',
+    evenTradeTitle: 'Pierdes tanto como capturas.',
+    losesPiece: 'Pierdes la pieza',
+    losesPieceTitle: 'La pieza sería capturada sin compensación suficiente.',
     played: 'Tu jugada',
+    playedTitle: 'La jugada que acabas de hacer.',
+    playedBad: 'Tu jugada (error)',
+    playedBadTitle: 'La jugada hecha: el motor la considera claramente peor.',
+    best: 'Mejor esta',
+    bestTitle: 'Lo que debías jugar en lugar de tu jugada, en la posición anterior.',
     hint: 'Pista',
+    hintTitle: 'La jugada que sugiere la pista.',
+    look: 'Para mirar',
+    lookTitle: 'Lo que te muestra el entrenador.',
+    danger: 'Amenaza',
+    dangerTitle: 'Una jugada del rival a vigilar.',
+    solution: 'La solución',
+    solutionTitle: 'La jugada esperada.',
+    yourMoveNamed: '{coup}: tu jugada',
+    insteadNamed: '{coup}: en lugar de tu jugada',
+    playedNamed: '{coup}: la jugada hecha',
+    mistakeNamed: '{coup}: error',
   },
 
   learn: {
@@ -1123,6 +1251,7 @@ export const es: Traduction = {
 
   listen: {
     title: 'Escuchar el programa',
+    pause: 'Pausa',
     previousLesson: 'Lección anterior',
     nextLesson: 'Lección siguiente',
   },
@@ -1654,6 +1783,24 @@ export const es: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} se ha unido a la partida.',
+      disconnected: '{name} se ha desconectado.',
+      declined: '{name} no quiere jugar. La partida se cancela.',
+      left: '{name} ha dejado la partida.',
+      drawDeclined: 'Tablas rechazadas.',
+      takeback: 'Jugada deshecha.',
+      hint: '{name} ha pedido una pista al motor.',
+      hintSomeone: 'Alguien ha pedido una pista al motor.',
+      noShow: '{name} no se ha quedado. La partida se cancela.',
+      notReconnected: '{name} no se ha reconectado.',
+      idleAborted: 'Nadie ha jugado: la partida se cancela.',
+      aborted: 'Partida cancelada.',
+      restarting: 'El servidor se reinicia; la partida seguirá en un momento.',
+    },
+  },
+
   notifications: {
     title: 'Notificaciones',
     thisDeviceOnly: 'Solo en este dispositivo.',
@@ -1804,6 +1951,7 @@ export const es: Traduction = {
       'Este tablero no tiene luces: las casillas por corregir aparecen aquí, no en el tablero.',
     toFix: 'Por corregir',
     pieceInHand: 'Pieza en la mano',
+    ready: 'Listo',
   },
 
   homeIn: {
@@ -2655,6 +2803,7 @@ export const es: Traduction = {
     statusStalemate: 'Ahogado',
     filterAll: 'Todos',
     filterOnline: 'En línea',
+    search: 'Buscar',
     online: 'en línea',
     gamesCount: '{n} partidas',
     password: 'Contraseña',
@@ -2667,6 +2816,8 @@ export const es: Traduction = {
 
   parts: {
     checkmate: 'Jaque mate',
+    evenTrade: 'Cambio igualado',
+    safeSquare: 'Casilla segura',
   },
 
   common: {

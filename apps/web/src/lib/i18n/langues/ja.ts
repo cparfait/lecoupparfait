@@ -237,6 +237,8 @@ export const ja: Traduction = {
     styleEngineHint: '世界最強を、選んだレベルまで抑えたもの',
     styleHumanNote: 'Maiaは、そのレベルの人が実際にするミスをします。',
     styleEngineNote: 'Stockfishは正確に指し、突然弱い手を指します。',
+    styleOutOfRange:
+      'Maia は Elo {min}〜{max} の人間の対局から学習しており、その範囲外では指しません。レベル{niveau}では Stockfish が指します。Maia と対局するには、レベル{premier}〜{dernier}を選んでください。',
     step2: '手番の色と持ち時間',
     yourColour: '手番の色',
     colour: '色',
@@ -269,6 +271,7 @@ export const ja: Traduction = {
     yourMove: 'あなたの手',
     advisedMove: 'おすすめの手（{rang} 番目）',
     evaluation: '評価：{score}。',
+    expectedLine: '予想される続き：{coups}。',
     engineTop: 'この深さではエンジンの第一候補です。',
     hintFailed: '今はヒントを計算できません。',
     hintTitle: 'エンジンに最善手を聞く',
@@ -282,7 +285,11 @@ export const ja: Traduction = {
     usedTakeback:
       '手を戻しました。レート、キャリア、今日の課題には入りませんが、失うものもありません。',
     ratedAnnounceFailed: 'この対局はレート対象外です',
+    ratedAnnounceFailedHint:
+      'サーバーが宣言を記録できませんでした。対局を有効にするには、戻って最初からやり直してください。',
     unratedNoOpponent: '相手のレーティングが公表されていません。',
+    unratedUnverifiable:
+      '時間切れやコンピューターの投了による勝ちは盤上から確認できないため、検証できません。',
     unratedSetupPosition: '初期局面から始まっていません。',
     unratedNotAnnounced: '開始前に登録されていませんでした。設定画面から始め直してください。',
     unratedMismatch: '登録と一致しません。レベル、持ち時間、色のどれかが変わりました。',
@@ -293,6 +300,7 @@ export const ja: Traduction = {
     ratedServerLost: 'サーバーが応答しなくなりました。対局は続きますが、レートには入りません。',
     unratedUnavailable: 'レーティングのサービスが使えませんでした。対局は保存されています。',
     unratedUnknown: 'サーバーが数えませんでした。',
+    tcMinutes: '{m}分',
     tcUnlimited: '無制限',
     tcHelp3: '各3分、加算なし。反射神経を鍛えます。',
     tcHelp5: '各5分、加算なし。',
@@ -315,6 +323,9 @@ export const ja: Traduction = {
     leaveTitle: '進行中の対局を離れますか？',
     leaveHint: '設定に戻り、別の対局を始められます。',
     leaveAction: '対局を離れる',
+    sessionThemes: '「{palier}」段階のテーマ',
+    ratedSession: 'テーマ練習中は使えません。これは練習です。',
+    summarySession: '「{theme}」の練習',
   },
 
   live: {
@@ -375,8 +386,26 @@ export const ja: Traduction = {
   },
 
   appariement: {
+    row: '対戦相手を探す',
+    rowDetail: '今、同じ持ち時間で相手を探している人と対局。リンクは不要です。',
+    rowImpossible: '検索はリアルタイムです。分単位の持ち時間を選んでください。',
+    title: '対戦相手を探す',
+    intro: '持ち時間を選ぶと、同じ条件で最初に見つかった人と対局します。',
+    timeControl: '探す持ち時間',
+    categoryNote:
+      '{categorie}。両者がログインしていればレート戦、そうでなければフレンドリー戦です。',
+    search: '探す',
     back: '戻る',
+    searching: '対戦相手を探しています…',
+    searchingHint: '持ち時間 {cadence}。待つほど、許容されるレーティング差が広がります。',
+    elapsed: '待ち時間：{duree}',
     cancel: 'キャンセル',
+    found: '相手が見つかりました：{pseudo}',
+    errors: {
+      badTimeControl: 'この持ち時間はクイックマッチでは使えません。',
+      queueFull: '現在、検索中の人が多すぎます。少し待ってからお試しください。',
+      replaced: '検索は別のタブに移りました。',
+    },
   },
 
   lichess: {
@@ -489,6 +518,24 @@ export const ja: Traduction = {
     switchTo2d: '2Dに切り替え',
     contextLost: '端末が画像用メモリーを回収しました。対局は続き、何も失われていません。',
     backTo2d: '2Dに戻る',
+  },
+
+  vision: {
+    mistakes: 'ミス{n}回',
+    mistakesOne: 'ミス{n}回',
+    intro:
+      'マスの名前が出たらクリックします。制限時間は30秒。「f6」を探すのに考えているうちは、その時間が読みから奪われています。',
+    foundAndAccuracy: 'マス発見 · 正確さ{taux}%',
+    over: 'ラウンド終了。',
+    ready: '準備はいいですか？最初のマスがここに表示されます。',
+    time: '時間',
+    found: '発見',
+    record: '記録',
+    fromBlack: '黒側から見る',
+    fromBlackHint:
+      '別の練習で、最も不足しがちなものです。自分の側は暗記していても、反対側はなかなか覚えていません。',
+    noPenalty:
+      'ミスしても時間は減りません。目的は反射を身につけることで、焦ることではありません。30秒で30マスを目指しましょう。',
   },
 
   next: {
@@ -649,6 +696,34 @@ export const ja: Traduction = {
   confidentialite: {
     notificationsTitle: '通知',
     deleteTitle: 'アカウントを削除',
+  },
+
+  horsLigne: {
+    title: '接続がありません',
+    pageNeedsNetwork: 'このページには接続が必要です。その間に使えるもの：',
+    stillWorks: 'オフラインで使えるもの',
+    retry: '再試行',
+    ratedNeedsNetwork: 'レート戦には接続が必要です。',
+    engineTakesOver: '接続がないため、端末内のエンジンでコンピューターが続けます。',
+    settingTitle: 'オフライン',
+    settingBlurb: 'レッスン、自分のオープニング、コンピューター戦を電車の中でも。',
+    ready: '準備完了',
+    downloading: 'ダウンロード中… {n}%',
+    failed: 'ダウンロードが止まりました。もう一度お試しください。',
+    download: 'ダウンロード',
+    downloadSize: 'ダウンロード（{mo} MB）',
+  },
+
+  installDesktop: {
+    title: 'パソコンで使う',
+    intro:
+      'デスクトップのアイコンから、タブもアドレスバーもない専用ウィンドウで開きます。ダウンロードは不要、同じサイトです。',
+    button: 'このパソコンにインストール',
+    done: 'インストール完了：Le Coup Parfait がデスクトップにあります。',
+    chrome: 'Chrome または Edge：アドレスバー右側のインストールアイコンをクリックします。',
+    safari: 'Mac の Safari：「ファイル」メニューから「Dock に追加」を選びます。',
+    firefox:
+      'Firefox ではサイトをインストールできません。Chrome か Edge でこのページを開いてください。',
   },
 
   install: {
@@ -894,10 +969,37 @@ export const ja: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · 勝率 −{n} ポイント',
     best: '最善',
+    listenWhy: 'なぜ {coup} なのかを聞く',
+    listenExplanationOf: '{coup} の解説を聞く',
+    playInstead: '{coup}：こちらが良い手',
+    notReplayable: 'この局面ではその手を再現できません。',
+    notReplayableHint: '解説しても憶測になってしまいます。',
+    placeholder: '解説モードはオンです。1手ごとに、指せた手の候補上位3つとその理由が表示されます。',
+    staleBefore: 'あなたの手について',
+    staleAfter: '（その後、局面が変わりました）',
+    check: 'チェック',
+    mate: 'メイト',
+    review: 'もう一度見る',
+    analysing: '手を分析中…',
+    muteVoice: '音声をオフ',
+    unmuteVoice: '音声をオン',
+    replayFull: '解説を全部もう一度聞く',
+    replay: '解説をもう一度聞く',
+    hideBestMove: '盤上のおすすめ手を隠す',
+    showBestMove: '盤上におすすめ手を表示',
+    bestMoveAria: 'おすすめ手を表示',
+    resume: '対局を再開',
+    pauseToRead: '止めて読む',
     resumeShort: '再開',
+    pauseShort: '一時停止',
     whatYouCouldPlay: '指せたはずの手',
     played: '実戦',
+    yourMoveBest: 'あなたの手：最善手',
+    nothingBetter: 'エンジンにもこれ以上の手はありませんでした。',
+    disable: '解説モードをオフにする',
+    toggleTitle: '1手ごとにリアルタイムで解説',
     mode: '解説モード',
   },
 
@@ -916,8 +1018,33 @@ export const ja: Traduction = {
   },
 
   legend: {
+    aria: '矢印の意味',
+    safeWins: '駒得',
+    safeWinsTitle: 'リスクより得るものが大きい手です。',
+    safeSquare: '安全なマス',
+    safeSquareTitle: 'そこでは駒が狙われていないか、守られています。',
+    evenTrade: '対等な交換',
+    evenTradeTitle: '取った分だけ失います。',
+    losesPiece: '駒を失う',
+    losesPieceTitle: '十分な代償なしに駒を取られます。',
     played: 'あなたの手',
+    playedTitle: '今指した手です。',
+    playedBad: 'あなたの手（ミス）',
+    playedBadTitle: '指した手：エンジンの評価では明らかに劣ります。',
+    best: 'こちらが良い手',
+    bestTitle: '直前の局面で、あなたの手の代わりに指すべきだった手です。',
     hint: 'ヒント',
+    hintTitle: 'ヒントが示す手です。',
+    look: '注目',
+    lookTitle: 'コーチが示している点です。',
+    danger: '脅威',
+    dangerTitle: '注意すべき相手の手です。',
+    solution: '正解',
+    solutionTitle: '期待される手です。',
+    yourMoveNamed: '{coup}：あなたの手',
+    insteadNamed: '{coup}：あなたの手の代わり',
+    playedNamed: '{coup}：指した手',
+    mistakeNamed: '{coup}：ミス',
   },
 
   learn: {
@@ -1100,6 +1227,7 @@ export const ja: Traduction = {
 
   listen: {
     title: 'カリキュラムを聴く',
+    pause: '一時停止',
     previousLesson: '前のレッスン',
     nextLesson: '次のレッスン',
   },
@@ -1618,6 +1746,24 @@ export const ja: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name}さんが対局に参加しました。',
+      disconnected: '{name}さんの接続が切れました。',
+      declined: '{name}さんは対局を辞退しました。対局は中止です。',
+      left: '{name}さんが対局から離れました。',
+      drawDeclined: '引き分けは拒否されました。',
+      takeback: '手が取り消されました。',
+      hint: '{name}さんがエンジンにヒントを求めました。',
+      hintSomeone: 'プレイヤーがエンジンにヒントを求めました。',
+      noShow: '{name}さんが離れたため、対局は中止です。',
+      notReconnected: '{name}さんは再接続しませんでした。',
+      idleAborted: '誰も指さなかったため、対局は中止です。',
+      aborted: '対局は中止されました。',
+      restarting: 'サーバーを再起動しています。対局はまもなく再開します。',
+    },
+  },
+
   notifications: {
     title: '通知',
     thisDeviceOnly: 'この端末のみ。',
@@ -1761,6 +1907,7 @@ export const ja: Traduction = {
     noLeds: 'この盤にはライトがないため、直すマスをここに表示します。',
     toFix: '直すマス',
     pieceInHand: '手に持った駒',
+    ready: '準備完了',
   },
 
   homeIn: {
@@ -2598,6 +2745,7 @@ export const ja: Traduction = {
     statusStalemate: 'ステイルメイト',
     filterAll: 'すべて',
     filterOnline: 'オンライン',
+    search: '探す',
     online: 'オンライン',
     gamesCount: '{n}局',
     password: 'パスワード',
@@ -2610,6 +2758,8 @@ export const ja: Traduction = {
 
   parts: {
     checkmate: 'チェックメイト',
+    evenTrade: '対等な交換',
+    safeSquare: '安全なマス',
   },
 
   common: {

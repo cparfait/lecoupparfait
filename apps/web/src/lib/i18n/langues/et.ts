@@ -208,6 +208,8 @@ export const et: Traduction = {
     styleEngineHint: 'Maailma tugevaim, ohjatud valitud tasemele',
     styleHumanNote: 'Maia eksib nii, nagu inimesed sellel tasemel päriselt eksivad.',
     styleEngineNote: 'Stockfish mängib täpselt ja teeb siis äkki nõrga käigu.',
+    styleOutOfRange:
+      'Maia õppis inimeste partiidest vahemikus {min}–{max} Elo ja väljaspool seda ei mängi: tasemel {niveau} mängib Stockfish. Maia vastu mängimiseks vali tase vahemikus {premier}–{dernier}.',
     step2: 'Sinu värv ja ajakontroll',
     yourColour: 'Sinu värv',
     colour: 'Värv',
@@ -242,6 +244,7 @@ export const et: Traduction = {
     yourMove: 'Sinu käik',
     advisedMove: 'Soovitatud käik (nr {rang})',
     evaluation: 'Hinnang: {score}.',
+    expectedLine: 'Oodatav jätk: {coups}.',
     engineTop: 'Sellel sügavusel seab mootor selle esimeseks.',
     hintFailed: 'Praegu ei saa vihjet arvutada.',
     hintTitle: 'Küsi mootorilt parimat käiku',
@@ -255,7 +258,11 @@ export const et: Traduction = {
     usedTakeback:
       'võtsid käigu tagasi. Ei reitingut, karjääri ega päeva ülesannet, aga sa ei kaota ka midagi.',
     ratedAnnounceFailed: 'see partii ei anna reitingut',
+    ratedAnnounceFailedHint:
+      'Server ei saanud teadet salvestada. Mine tagasi ja alusta partiid uuesti, et see arvesse läheks.',
     unratedNoOpponent: 'vastasel pole avaldatud reitingut.',
+    unratedUnverifiable:
+      'võitu ajaga või arvuti alistumisega laualt ei näe: seda ei saa kontrollida.',
     unratedSetupPosition: 'partii ei alanud algseisust.',
     unratedNotAnnounced: 'seda ei teatatud enne algust. Alusta uuesti seadetest.',
     unratedMismatch: 'see ei vasta teatatule: tase, aeg või värv muutus.',
@@ -267,6 +274,7 @@ export const et: Traduction = {
     ratedServerLost: 'Server ei vasta enam. Partii jätkub, kuid reitingut see ei anna.',
     unratedUnavailable: 'reitinguteenus polnud saadaval. Partii on salvestatud.',
     unratedUnknown: 'server ei arvestanud seda.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Piiranguta',
     tcHelp3: 'Kummalegi kolm minutit, lisaajata. Reflekside jaoks.',
     tcHelp5: 'Kummalegi viis minutit, lisaajata.',
@@ -289,6 +297,9 @@ export const et: Traduction = {
     leaveTitle: 'Kas lahkuda käimasolevast partiist?',
     leaveHint: 'Naased seadetesse, et alustada uut.',
     leaveAction: 'Lahku partiist',
+    sessionThemes: 'Teemad astmele „{palier}“',
+    ratedSession: 'Pole teematreeningus saadaval: see on harjutamine.',
+    summarySession: 'Treening „{theme}“',
   },
 
   live: {
@@ -349,8 +360,25 @@ export const et: Traduction = {
   },
 
   appariement: {
+    row: 'Leia vastane',
+    rowDetail: 'Keegi, kes otsib praegu sama ajakontrolli. Linki pole vaja.',
+    rowImpossible: 'Otsing käib reaalajas: vali ajakontroll minutites.',
+    title: 'Leia vastane',
+    intro: 'Vali ajakontroll: mängid esimesega, kes otsib sama.',
+    timeControl: 'Otsitav ajakontroll',
+    categoryNote: '{categorie}. Reitinguga, kui olete mõlemad sisse loginud, muidu sõprusmäng.',
+    search: 'Otsi',
     back: 'Tagasi',
+    searching: 'Vastase otsimine…',
+    searchingHint: 'Ajaga {cadence}. Mida kauem ootad, seda suurem reitinguvahe on lubatud.',
+    elapsed: 'Ootamine: {duree}',
     cancel: 'Loobu',
+    found: 'Vastane leitud: {pseudo}',
+    errors: {
+      badTimeControl: 'See ajakontroll pole kiirotsingus saadaval.',
+      queueFull: 'Praegu otsib liiga palju inimesi. Proovi varsti uuesti.',
+      replaced: 'Sinu otsing liikus teisele vahelehele.',
+    },
   },
 
   lichess: {
@@ -462,6 +490,24 @@ export const et: Traduction = {
     switchTo2d: 'Lülitu 2D-le',
     contextLost: 'Seade võttis graafikamälu tagasi. Partii jätkub, midagi ei läinud kaduma.',
     backTo2d: 'Tagasi 2D-le',
+  },
+
+  vision: {
+    mistakes: 'Vigu: {n}',
+    mistakesOne: 'Vigu: {n}',
+    intro:
+      'Öeldakse väli ja sina klõpsad sellel. Kolmkümmend sekundit. Kuni pead mõtlema, kus on „f6“, läheb see aeg arvestamisest maha.',
+    foundAndAccuracy: 'välja leitud · täpsus {taux}%',
+    over: 'Voor on läbi.',
+    ready: 'Valmis? Esimene väli ilmub siia.',
+    time: 'Aeg',
+    found: 'Leitud',
+    record: 'Rekord',
+    fromBlack: 'Vaata musta poolelt',
+    fromBlackHint:
+      'Teistsugune harjutus, ja see, mis kõige sagedamini puudub: oma poolt tead peast, teist mitte kunagi.',
+    noPenalty:
+      'Viga aega ei võta: eesmärk on refleks, mitte surve. Sihi kolmkümmend välja kolmekümne sekundiga.',
   },
 
   next: {
@@ -619,6 +665,33 @@ export const et: Traduction = {
   confidentialite: {
     notificationsTitle: 'Teavitused',
     deleteTitle: 'Kustuta oma konto',
+  },
+
+  horsLigne: {
+    title: 'Ühendus puudub',
+    pageNeedsNetwork: 'See leht vajab ühendust. Seni saad kasutada:',
+    stillWorks: 'Mis töötab ühenduseta',
+    retry: 'Proovi uuesti',
+    ratedNeedsNetwork: 'Reitinguga partiid vajavad ühendust.',
+    engineTakesOver: 'Ühendus puudub: arvuti jätkab sinu seadme mootoriga.',
+    settingTitle: 'Ühenduseta',
+    settingBlurb: 'Õppetunnid, sinu avangud ja partiid arvuti vastu, isegi rongis.',
+    ready: 'Valmis',
+    downloading: 'Allalaadimine… {n}%',
+    failed: 'Allalaadimine katkes. Proovi uuesti.',
+    download: 'Laadi alla',
+    downloadSize: 'Laadi alla ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Sinu arvutis',
+    intro:
+      'Ikoon töölaual ja oma aken, ilma vahelehtede ja aadressiribata. Midagi pole vaja alla laadida: see on sama sait.',
+    button: 'Paigalda sellesse arvutisse',
+    done: 'Paigaldatud: Le Coup Parfait ootab töölaual.',
+    chrome: 'Chrome või Edge: klõpsa aadressiriba paremas servas paigaldusikooni.',
+    safari: 'Safari Macis: menüü File, seejärel „Add to Dock“.',
+    firefox: 'Firefox ei saa saiti paigaldada: ava see leht Chrome’is või Edge’is.',
   },
 
   install: {
@@ -838,10 +911,38 @@ export const et: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} p võiduvõimalustest',
     best: 'parim',
+    listenWhy: 'Kuula, miks {coup}',
+    listenExplanationOf: 'Kuula käigu {coup} selgitust',
+    playInstead: '{coup} – parem see',
+    notReplayable: 'Seda käiku ei saa selles seisus korrata.',
+    notReplayableHint: 'Selgitus oleks pelk oletus.',
+    placeholder:
+      'Kommentaarid on sees. Pärast iga käiku näed, mida oleks saanud mängida: kolm parimat valikut ja nende põhjused.',
+    staleBefore: 'Sinu käigu kohta',
+    staleAfter: '– seis on pärast seda muutunud.',
+    check: 'Tuli',
+    mate: 'Matt',
+    review: 'Vaata uuesti',
+    analysing: 'Käigu analüüs…',
+    muteVoice: 'Vaigista hääl',
+    unmuteVoice: 'Lülita hääl sisse',
+    replayFull: 'Kuula kogu selgitust uuesti',
+    replay: 'Kuula selgitust uuesti',
+    hideBestMove: 'Peida soovitatud käik laual',
+    showBestMove: 'Näita soovitatud käiku laual',
+    bestMoveAria: 'Näita soovitatud käiku',
+    resume: 'Jätka partiid',
+    pauseToRead: 'Paus lugemiseks',
     resumeShort: 'Jätka',
+    pauseShort: 'Paus',
     whatYouCouldPlay: 'Mida oleksid võinud mängida',
     played: 'mängitud',
+    yourMoveBest: 'Sinu käik – parim',
+    nothingBetter: 'Mootoril polnud midagi paremat.',
+    disable: 'Lülita kommentaarid välja',
+    toggleTitle: 'Kommenteeri iga käiku kohe',
     mode: 'Kommentaarirežiim',
   },
 
@@ -857,8 +958,33 @@ export const et: Traduction = {
   },
 
   legend: {
+    aria: 'Mida nooled tähendavad',
+    safeWins: 'Võidad materjali',
+    safeWinsTitle: 'See käik võidab rohkem, kui riskib.',
+    safeSquare: 'Ohutu väli',
+    safeSquareTitle: 'Seal vigendit ei rünnata või on see kaitstud.',
+    evenTrade: 'Võrdne vahetus',
+    evenTradeTitle: 'Kaotad sama palju, kui võtad.',
+    losesPiece: 'Kaotad vigendi',
+    losesPieceTitle: 'Vigend võetaks ära piisava tasuta.',
     played: 'Sinu käik',
+    playedTitle: 'Käik, mille sa äsja tegid.',
+    playedBad: 'Sinu käik (viga)',
+    playedBadTitle: 'Tehtud käik: mootori hinnangul selgelt halvem.',
+    best: 'Parem see',
+    bestTitle: 'Mida oleks eelmises seisus pidanud sinu käigu asemel mängima.',
     hint: 'Vihje',
+    hintTitle: 'Vihje soovitatud käik.',
+    look: 'Vaata siia',
+    lookTitle: 'See, mida treener sulle näitab.',
+    danger: 'Oht',
+    dangerTitle: 'Vastase käik, mille eest olla valvel.',
+    solution: 'Lahendus',
+    solutionTitle: 'Oodatud käik.',
+    yourMoveNamed: '{coup} – sinu käik',
+    insteadNamed: '{coup} – sinu käigu asemel',
+    playedNamed: '{coup} – tehtud käik',
+    mistakeNamed: '{coup} – viga',
   },
 
   learn: {
@@ -1034,6 +1160,7 @@ export const et: Traduction = {
 
   listen: {
     title: 'Kuula programmi',
+    pause: 'Paus',
     nextLesson: 'Järgmine õppetund',
   },
 
@@ -1044,6 +1171,7 @@ export const et: Traduction = {
     whiteToPlay: 'Valge käik',
     blackToPlay: 'Musta käik',
     next: 'Järgmine ülesanne',
+    retry: 'Proovi uuesti',
     showSolution: 'Näita lahendust',
     themes: 'Teemad',
     streak: 'Seeria',
@@ -1530,6 +1658,24 @@ export const et: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} liitus partiiga.',
+      disconnected: '{name} kaotas ühenduse.',
+      declined: '{name} ei soovi mängida. Partii on tühistatud.',
+      left: '{name} lahkus partiist.',
+      drawDeclined: 'Viigist keelduti.',
+      takeback: 'Käik võeti tagasi.',
+      hint: '{name} küsis mootorilt vihjet.',
+      hintSomeone: 'Keegi küsis mootorilt vihjet.',
+      noShow: '{name} ei jäänud ootama. Partii on tühistatud.',
+      notReconnected: '{name} ei ühendunud uuesti.',
+      idleAborted: 'Keegi ei käinud: partii on tühistatud.',
+      aborted: 'Partii on tühistatud.',
+      restarting: 'Server taaskäivitub; partii jätkub hetke pärast.',
+    },
+  },
+
   notifications: {
     title: 'Teavitused',
     thisDeviceOnly: 'Ainult selles seadmes.',
@@ -1674,6 +1820,7 @@ export const et: Traduction = {
     noLeds: 'Sellel laual pole tulesid: parandatavad ruudud on kirjas siin.',
     toFix: 'Parandada',
     pieceInHand: 'Nupp käes',
+    ready: 'Valmis',
   },
 
   homeIn: {
@@ -2379,6 +2526,10 @@ export const et: Traduction = {
     lessonNotFound: 'Õppetundi ei leitud',
   },
 
+  crash: {
+    retry: 'Proovi uuesti',
+  },
+
   bits: {
     challengeFrom: '{pseudo} kutsub sind partiile',
     paste: 'Kleebi',
@@ -2503,6 +2654,7 @@ export const et: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Kõik',
     filterOnline: 'Võrgus',
+    search: 'Otsi',
     online: 'võrgus',
     gamesCount: '{n} partiid',
     password: 'Parool',
@@ -2515,6 +2667,8 @@ export const et: Traduction = {
 
   parts: {
     checkmate: 'Matt',
+    evenTrade: 'Võrdne vahetus',
+    safeSquare: 'Ohutu väli',
   },
 
   common: {

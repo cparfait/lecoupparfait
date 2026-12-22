@@ -235,6 +235,8 @@ export const tr: Traduction = {
     styleEngineHint: 'Dünyanın en güçlüsü, seçtiğin seviyeye indirilmiş',
     styleHumanNote: 'Maia, o seviyedeki insanların gerçekten yaptığı hataları yapar.',
     styleEngineNote: 'Stockfish isabetli oynar, sonra birden zayıf bir hamle yapar.',
+    styleOutOfRange:
+      'Maia, {min} ile {max} Elo arasındaki insan oyunlarından öğrendi ve bunun dışında oynamaz: {niveau}. seviyede Stockfish oynar. Maia ile oynamak için {premier} ile {dernier} arasında bir seviye seç.',
     step2: 'Rengin ve tempo',
     yourColour: 'Rengin',
     colour: 'Renk',
@@ -268,6 +270,7 @@ export const tr: Traduction = {
     yourMove: 'Senin hamlen',
     advisedMove: 'Önerilen hamle (no. {rang})',
     evaluation: 'Değerlendirme: {score}.',
+    expectedLine: 'Beklenen devam: {coups}.',
     engineTop: 'Motor bu derinlikte onu ilk sıraya koyuyor.',
     hintFailed: 'Şu anda ipucu hesaplanamıyor.',
     hintTitle: 'Motora en iyi hamleyi sor',
@@ -279,7 +282,11 @@ export const tr: Traduction = {
     usedHint: 'ipucu istedin. Puan, kariyer ve günün görevi yok, ama kaybın da yok.',
     usedTakeback: 'hamle geri aldın. Puan, kariyer ve günün görevi yok, ama kaybın da yok.',
     ratedAnnounceFailed: 'bu oyun puanlı olmayacak',
+    ratedAnnounceFailedHint:
+      'Sunucu duyuruyu kaydedemedi. Oyunun sayılması için geri dön ve yeniden başlat.',
     unratedNoOpponent: 'rakibin açıklanmış puanı yok.',
+    unratedUnverifiable:
+      'süreyle ya da bilgisayarın çekilmesiyle gelen galibiyet tahtadan okunamaz: doğrulanamaz.',
     unratedSetupPosition: 'oyun başlangıç konumundan başlamadı.',
     unratedNotAnnounced: 'başlamadan önce bildirilmemişti. Ayar ekranından yeniden başlat.',
     unratedMismatch: 'bildirilenle uyuşmuyor: seviye, süre veya renk değişti.',
@@ -290,6 +297,7 @@ export const tr: Traduction = {
     ratedServerLost: 'Sunucu yanıt vermiyor. Oyun sürüyor ama puana sayılmayacak.',
     unratedUnavailable: 'puan hizmeti kullanılamıyordu. Oyun arşivlendi.',
     unratedUnknown: 'sunucu saymadı.',
+    tcMinutes: '{m} dk',
     tcUnlimited: 'Sınırsız',
     tcHelp3: 'Kişi başı üç dakika, eklemesiz. Refleksler için.',
     tcHelp5: 'Kişi başı beş dakika, eklemesiz.',
@@ -312,6 +320,9 @@ export const tr: Traduction = {
     leaveTitle: 'Süren oyundan çıkılsın mı?',
     leaveHint: 'Yeni bir oyun başlatmak için ayarlara dönersin.',
     leaveAction: 'Oyundan çık',
+    sessionThemes: '“{palier}” kademesi için temalar',
+    ratedSession: 'Temalı çalışmada kullanılamaz: bu bir antrenman.',
+    summarySession: '“{theme}” çalışması',
   },
 
   live: {
@@ -372,8 +383,25 @@ export const tr: Traduction = {
   },
 
   appariement: {
+    row: 'Rakip bul',
+    rowDetail: 'Şu anda aynı tempoyu arayan biri. Gönderilecek bağlantı yok.',
+    rowImpossible: 'Arama gerçek zamanlıdır: dakikalık bir tempo seç.',
+    title: 'Rakip bul',
+    intro: 'Bir tempo seç: aynısını arayan ilk kişiyle oynarsın.',
+    timeControl: 'Aranacak tempo',
+    categoryNote: '{categorie}. İkiniz de oturum açtıysanız puanlı, değilse dostluk oyunu.',
+    search: 'Ara',
     back: 'Geri',
+    searching: 'Rakip aranıyor…',
+    searchingHint: '{cadence} için. Bekledikçe kabul edilen puan farkı artar.',
+    elapsed: 'Bekleme: {duree}',
     cancel: 'Vazgeç',
+    found: 'Rakip bulundu: {pseudo}',
+    errors: {
+      badTimeControl: 'Bu tempo hızlı eşleşmede yok.',
+      queueFull: 'Şu anda çok fazla kişi arıyor. Birazdan yeniden dene.',
+      replaced: 'Araman başka bir sekmeye geçti.',
+    },
   },
 
   lichess: {
@@ -484,6 +512,24 @@ export const tr: Traduction = {
     switchTo2d: "2B'ye geç",
     contextLost: 'Cihazın grafik belleğini geri aldı. Oyun sürüyor, kayıp yok.',
     backTo2d: "2B'ye dön",
+  },
+
+  vision: {
+    mistakes: '{n} hata',
+    mistakesOne: '{n} hata',
+    intro:
+      'Bir kare söylenir, sen ona tıklarsın. Otuz saniye. “f6”yı bulmak için düşündüğün süre, hesaplamadan çalınır.',
+    foundAndAccuracy: 'kare bulundu · %{taux} isabet',
+    over: 'Tur bitti.',
+    ready: 'Hazır mısın? İlk kare burada görünecek.',
+    time: 'Süre',
+    found: 'Bulunan',
+    record: 'Rekor',
+    fromBlack: 'Siyahtan bak',
+    fromBlackHint:
+      'Başka bir alıştırma, en sık eksik kalanı da bu: kendi tarafını ezbere bilirsin, karşıyı asla.',
+    noPenalty:
+      'Hata süre götürmez: amaç baskı değil, refleks kazanmak. Otuz saniyede otuz kare hedefle.',
   },
 
   next: {
@@ -641,6 +687,33 @@ export const tr: Traduction = {
   confidentialite: {
     notificationsTitle: 'Bildirimler',
     deleteTitle: 'Hesabını sil',
+  },
+
+  horsLigne: {
+    title: 'Bağlantı yok',
+    pageNeedsNetwork: 'Bu sayfa bağlantı ister. Bu arada şunları kullanabilirsin:',
+    stillWorks: 'Çevrimdışı çalışanlar',
+    retry: 'Yeniden dene',
+    ratedNeedsNetwork: 'Puanlı oyunlar bağlantı ister.',
+    engineTakesOver: 'Bağlantı yok: bilgisayar cihazındaki motorla devam ediyor.',
+    settingTitle: 'Çevrimdışı',
+    settingBlurb: 'Dersler, açılışların ve bilgisayara karşı oyunlar, trende bile.',
+    ready: 'Hazır',
+    downloading: 'İndiriliyor… %{n}',
+    failed: 'İndirme durdu. Yeniden dene.',
+    download: 'İndir',
+    downloadSize: 'İndir ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Bilgisayarında',
+    intro:
+      'Masaüstünde bir simge ve kendi penceresi, sekmesiz ve adres çubuksuz. İndirilecek bir şey yok: aynı site.',
+    button: 'Bu bilgisayara yükle',
+    done: 'Yüklendi: Le Coup Parfait masaüstünde seni bekliyor.',
+    chrome: 'Chrome veya Edge: adres çubuğunun sağındaki yükleme simgesine tıkla.',
+    safari: 'Mac’te Safari: Dosya menüsü, sonra “Dock’a Ekle”.',
+    firefox: 'Firefox site yükleyemez: bu sayfayı Chrome veya Edge’de aç.',
   },
 
   install: {
@@ -886,10 +959,38 @@ export const tr: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} puan kazanma şansı',
     best: 'en iyi',
+    listenWhy: 'Neden {coup}, dinle',
+    listenExplanationOf: '{coup} açıklamasını dinle',
+    playInstead: '{coup}: bunu oyna',
+    notReplayable: 'Bu hamle bu konumda yeniden oynanamaz.',
+    notReplayableHint: 'Açıklamak uydurmak olurdu.',
+    placeholder:
+      'Yorum modu açık. Her hamleden sonra neler oynayabileceğini, en iyi üç seçeneği ve nedenlerini göreceksin.',
+    staleBefore: 'Hamlen hakkında',
+    staleAfter: ': konum o zamandan beri değişti.',
+    check: 'Şah',
+    mate: 'Mat',
+    review: 'Yeniden bak',
+    analysing: 'Hamle analiz ediliyor…',
+    muteVoice: 'Sesi kapat',
+    unmuteVoice: 'Sesi aç',
+    replayFull: 'Açıklamanın tamamını yeniden dinle',
+    replay: 'Açıklamayı yeniden dinle',
+    hideBestMove: 'Önerilen hamleyi tahtada gizle',
+    showBestMove: 'Önerilen hamleyi tahtada göster',
+    bestMoveAria: 'Önerilen hamleyi göster',
+    resume: 'Oyuna devam et',
+    pauseToRead: 'Okumak için duraklat',
     resumeShort: 'Devam et',
+    pauseShort: 'Duraklat',
     whatYouCouldPlay: 'Ne oynayabilirdin',
     played: 'oynanan',
+    yourMoveBest: 'Hamlen: en iyisi',
+    nothingBetter: 'Motorun daha iyisi yoktu.',
+    disable: 'Yorum modunu kapat',
+    toggleTitle: 'Her hamleyi canlı yorumla',
     mode: 'Yorum modu',
   },
 
@@ -908,8 +1009,33 @@ export const tr: Traduction = {
   },
 
   legend: {
+    aria: 'Okların anlamı',
+    safeWins: 'Materyal kazanırsın',
+    safeWinsTitle: 'Bu hamle riske attığından fazlasını kazandırır.',
+    safeSquare: 'Güvenli kare',
+    safeSquareTitle: 'Taş orada saldırı altında değil ya da korunuyor.',
+    evenTrade: 'Eşit değişim',
+    evenTradeTitle: 'Aldığın kadar kaybedersin.',
+    losesPiece: 'Taşı kaybedersin',
+    losesPieceTitle: 'Taş orada yeterli karşılık olmadan alınır.',
     played: 'Senin hamlen',
+    playedTitle: 'Az önce oynadığın hamle.',
+    playedBad: 'Hamlen (hata)',
+    playedBadTitle: 'Oynanan hamle: motora göre belirgin biçimde daha kötü.',
+    best: 'Bunu oyna',
+    bestTitle: 'Önceki konumda senin hamlen yerine oynanması gereken.',
     hint: 'İpucu',
+    hintTitle: 'İpucunun önerdiği hamle.',
+    look: 'Buraya bak',
+    lookTitle: 'Koçun sana gösterdiği.',
+    danger: 'Tehdit',
+    dangerTitle: 'Dikkat edilecek bir rakip hamlesi.',
+    solution: 'Çözüm',
+    solutionTitle: 'Beklenen hamle.',
+    yourMoveNamed: '{coup}: senin hamlen',
+    insteadNamed: '{coup}: senin hamlenin yerine',
+    playedNamed: '{coup}: oynanan hamle',
+    mistakeNamed: '{coup}: hata',
   },
 
   learn: {
@@ -1093,6 +1219,7 @@ export const tr: Traduction = {
 
   listen: {
     title: 'Programı dinle',
+    pause: 'Duraklat',
     previousLesson: 'Önceki ders',
     nextLesson: 'Sonraki ders',
   },
@@ -1616,6 +1743,24 @@ export const tr: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} oyuna katıldı.',
+      disconnected: '{name} bağlantısı koptu.',
+      declined: '{name} oynamak istemiyor. Oyun iptal edildi.',
+      left: '{name} oyundan ayrıldı.',
+      drawDeclined: 'Beraberlik reddedildi.',
+      takeback: 'Hamle geri alındı.',
+      hint: '{name} motordan ipucu istedi.',
+      hintSomeone: 'Biri motordan ipucu istedi.',
+      noShow: '{name} beklemedi. Oyun iptal edildi.',
+      notReconnected: '{name} yeniden bağlanmadı.',
+      idleAborted: 'Kimse oynamadı: oyun iptal edildi.',
+      aborted: 'Oyun iptal edildi.',
+      restarting: 'Sunucu yeniden başlıyor; oyun birazdan sürecek.',
+    },
+  },
+
   notifications: {
     title: 'Bildirimler',
     thisDeviceOnly: 'Yalnızca bu cihazda.',
@@ -1763,6 +1908,7 @@ export const tr: Traduction = {
     noLeds: 'Bu tahtanın ışığı yok: düzeltilecek kareler burada listelenir.',
     toFix: 'Düzeltilecek',
     pieceInHand: 'Elde taş',
+    ready: 'Hazır',
   },
 
   homeIn: {
@@ -2597,6 +2743,7 @@ export const tr: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Tümü',
     filterOnline: 'Çevrimiçi',
+    search: 'Ara',
     online: 'çevrimiçi',
     gamesCount: '{n} oyun',
     password: 'Parola',
@@ -2609,6 +2756,8 @@ export const tr: Traduction = {
 
   parts: {
     checkmate: 'Şah mat',
+    evenTrade: 'Eşit değişim',
+    safeSquare: 'Güvenli kare',
   },
 
   common: {

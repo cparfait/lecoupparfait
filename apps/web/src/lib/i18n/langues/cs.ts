@@ -233,6 +233,8 @@ export const cs: Traduction = {
     styleEngineHint: 'Nejsilnější na světě, omezený na zvolenou úroveň',
     styleHumanNote: 'Maia chybuje tak, jak lidé na této úrovni opravdu chybují.',
     styleEngineNote: 'Stockfish hraje přesně a pak zničehonic udělá slabý tah.',
+    styleOutOfRange:
+      'Maia se učila z partií lidí s Elo {min} až {max} a mimo tento rozsah nehraje: na úrovni {niveau} hraje Stockfish. Pro hru s Maiou vyber úroveň od {premier} do {dernier}.',
     step2: 'Tvá barva a tempo hry',
     yourColour: 'Tvá barva',
     colour: 'Barva',
@@ -266,6 +268,7 @@ export const cs: Traduction = {
     yourMove: 'Tvůj tah',
     advisedMove: 'Doporučený tah (č. {rang})',
     evaluation: 'Hodnocení: {score}.',
+    expectedLine: 'Očekávané pokračování: {coups}.',
     engineTop: 'V této hloubce ho engine řadí na první místo.',
     hintFailed: 'Nápovědu teď nelze spočítat.',
     hintTitle: 'Zeptat se motoru na nejlepší tah',
@@ -278,7 +281,11 @@ export const cs: Traduction = {
     usedTakeback:
       'došlo k vrácení tahu. Bez hodnocení, kariéry a denního úkolu, ale nic neztrácíš.',
     ratedAnnounceFailed: 'tato partie nebude hodnocená',
+    ratedAnnounceFailedHint:
+      'Server oznámení nezaznamenal. Vrať se a začni partii znovu, aby se počítala.',
     unratedNoOpponent: 'soupeř nemá uvedené hodnocení.',
+    unratedUnverifiable:
+      'výhru na čas nebo vzdáním počítače na šachovnici nevidíš: nelze ji ověřit.',
     unratedSetupPosition: 'partie nezačala ze základního postavení.',
     unratedNotAnnounced: 'nebyla předem ohlášena. Spusť ji znovu z nastavení.',
     unratedMismatch: 'neodpovídá ohlášení: změnila se úroveň, tempo nebo barva.',
@@ -290,6 +297,7 @@ export const cs: Traduction = {
     ratedServerLost: 'Server přestal odpovídat. Partie pokračuje, ale nebude se hodnotit.',
     unratedUnavailable: 'služba hodnocení nebyla dostupná. Partie je uložena.',
     unratedUnknown: 'server ji nezapočítal.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Bez omezení',
     tcHelp3: 'Tři minuty pro každého, bez přídavku. Na reflexy.',
     tcHelp5: 'Pět minut pro každého, bez přídavku.',
@@ -312,6 +320,9 @@ export const cs: Traduction = {
     leaveTitle: 'Opustit rozehranou partii?',
     leaveHint: 'Vrátíš se do nastavení a můžeš začít jinou.',
     leaveAction: 'Opustit partii',
+    sessionThemes: 'Témata pro stupeň „{palier}“',
+    ratedSession: 'V tematické lekci není k dispozici: je to trénink.',
+    summarySession: 'Lekce „{theme}“',
   },
 
   live: {
@@ -371,8 +382,25 @@ export const cs: Traduction = {
   },
 
   appariement: {
+    row: 'Najít soupeře',
+    rowDetail: 'Někdo, kdo právě teď hledá stejné tempo. Bez posílání odkazu.',
+    rowImpossible: 'Hledá se v reálném čase: vyber tempo v minutách.',
+    title: 'Najít soupeře',
+    intro: 'Vyber tempo: zahraješ si s prvním, kdo hledá stejné.',
+    timeControl: 'Hledané tempo',
+    categoryNote: '{categorie}. Hodnocená, pokud jste oba přihlášeni, jinak přátelská.',
+    search: 'Hledat',
     back: 'Zpět',
+    searching: 'Hledání soupeře…',
+    searchingHint: 'Tempo {cadence}. Čím déle čekáš, tím větší rozdíl ratingu se přijme.',
+    elapsed: 'Čekání: {duree}',
     cancel: 'Zrušit',
+    found: 'Soupeř nalezen: {pseudo}',
+    errors: {
+      badTimeControl: 'Toto tempo není v rychlém párování k dispozici.',
+      queueFull: 'Právě hledá příliš mnoho lidí. Zkus to za chvíli.',
+      replaced: 'Hledání se přesunulo do jiné karty.',
+    },
   },
 
   lichess: {
@@ -483,6 +511,23 @@ export const cs: Traduction = {
     switchTo2d: 'Přepnout do 2D',
     contextLost: 'Zařízení si vzalo grafickou paměť. Partie pokračuje, nic se neztratilo.',
     backTo2d: 'Zpět do 2D',
+  },
+
+  vision: {
+    mistakes: 'Chyby: {n}',
+    mistakesOne: 'Chyby: {n}',
+    intro:
+      'Zazní pole a ty na něj klikneš. Třicet sekund. Dokud musíš hledat „f6“, bereš ten čas počítání variant.',
+    foundAndAccuracy: 'nalezených polí · přesnost {taux} %',
+    over: 'Kolo skončilo.',
+    ready: 'Začneme? První pole se objeví tady.',
+    time: 'Čas',
+    found: 'Nalezeno',
+    record: 'Rekord',
+    fromBlack: 'Pohled černého',
+    fromBlackHint:
+      'Jiné cvičení, a to, které nejčastěji chybí: svou stranu znáš nazpaměť, tu druhou nikdy.',
+    noPenalty: 'Chyba nebere čas: jde o reflex, ne o tlak. Miř na třicet polí za třicet sekund.',
   },
 
   next: {
@@ -640,6 +685,33 @@ export const cs: Traduction = {
   confidentialite: {
     notificationsTitle: 'Oznámení',
     deleteTitle: 'Smazat účet',
+  },
+
+  horsLigne: {
+    title: 'Bez připojení',
+    pageNeedsNetwork: 'Tato stránka ho potřebuje. Zatím můžeš použít:',
+    stillWorks: 'Co funguje offline',
+    retry: 'Zkusit znovu',
+    ratedNeedsNetwork: 'Hodnocené partie potřebují připojení.',
+    engineTakesOver: 'Bez připojení: počítač pokračuje s enginem tvého zařízení.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lekce, tvá zahájení a partie proti počítači, i ve vlaku.',
+    ready: 'Připraveno',
+    downloading: 'Stahování… {n} %',
+    failed: 'Stahování se přerušilo. Zkus to znovu.',
+    download: 'Stáhnout',
+    downloadSize: 'Stáhnout ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Na tvém počítači',
+    intro:
+      'Ikona na ploše a vlastní okno, bez karet a adresního řádku. Nic se nestahuje: je to stejný web.',
+    button: 'Nainstalovat do tohoto počítače',
+    done: 'Nainstalováno: Le Coup Parfait čeká na ploše.',
+    chrome: 'Chrome nebo Edge: klikni na ikonu instalace vpravo v adresním řádku.',
+    safari: 'Safari na Macu: nabídka Soubor, pak „Přidat do Docku“.',
+    firefox: 'Firefox web nainstalovat neumí: otevři tuto stránku v Chrome nebo Edge.',
   },
 
   install: {
@@ -883,10 +955,38 @@ export const cs: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} b. šance na výhru',
     best: 'nejlepší',
+    listenWhy: 'Poslechnout, proč {coup}',
+    listenExplanationOf: 'Poslechnout vysvětlení tahu {coup}',
+    playInstead: '{coup} – raději tohle',
+    notReplayable: 'Tento tah nelze v této pozici zopakovat.',
+    notReplayableHint: 'Vysvětlení by bylo jen hádání.',
+    placeholder:
+      'Režim komentářů je zapnutý. Po každém tahu uvidíš, co šlo zahrát: tři nejlepší možnosti a důvod každé z nich.',
+    staleBefore: 'K tvému tahu',
+    staleAfter: '– pozice se od té doby změnila.',
+    check: 'Šach',
+    mate: 'Mat',
+    review: 'Podívat se znovu',
+    analysing: 'Analýza tahu…',
+    muteVoice: 'Ztlumit hlas',
+    unmuteVoice: 'Zapnout hlas',
+    replayFull: 'Přehrát znovu celé vysvětlení',
+    replay: 'Přehrát znovu vysvětlení',
+    hideBestMove: 'Skrýt navržený tah na šachovnici',
+    showBestMove: 'Zobrazit navržený tah na šachovnici',
+    bestMoveAria: 'Zobrazit navržený tah',
+    resume: 'Pokračovat v partii',
+    pauseToRead: 'Pozastavit na čtení',
     resumeShort: 'Pokračovat',
+    pauseShort: 'Pauza',
     whatYouCouldPlay: 'Co šlo zahrát',
     played: 'zahraný',
+    yourMoveBest: 'Tvůj tah – ten nejlepší',
+    nothingBetter: 'Engine nic lepšího neměl.',
+    disable: 'Vypnout režim komentářů',
+    toggleTitle: 'Komentovat každý tah živě',
     mode: 'Režim komentáře',
   },
 
@@ -905,8 +1005,33 @@ export const cs: Traduction = {
   },
 
   legend: {
+    aria: 'Co znamenají šipky',
+    safeWins: 'Získáš materiál',
+    safeWinsTitle: 'Tento tah získá víc, než riskuje.',
+    safeSquare: 'Bezpečné pole',
+    safeSquareTitle: 'Figura tam není napadená, nebo je krytá.',
+    evenTrade: 'Rovná výměna',
+    evenTradeTitle: 'Ztratíš tolik, kolik bereš.',
+    losesPiece: 'Ztratíš figuru',
+    losesPieceTitle: 'Figura by tam byla sebrána bez dostatečné náhrady.',
     played: 'Tvůj tah',
+    playedTitle: 'Tvůj poslední tah.',
+    playedBad: 'Tvůj tah (chyba)',
+    playedBadTitle: 'Zahraný tah: engine ho hodnotí výrazně hůř.',
+    best: 'Raději tohle',
+    bestTitle: 'Co bylo lepší zahrát místo tvého tahu v předchozí pozici.',
     hint: 'Nápověda',
+    hintTitle: 'Tah z nápovědy.',
+    look: 'Stojí za pohled',
+    lookTitle: 'To, co ti ukazuje trenér.',
+    danger: 'Hrozba',
+    dangerTitle: 'Tah soupeře, na který si dát pozor.',
+    solution: 'Řešení',
+    solutionTitle: 'Očekávaný tah.',
+    yourMoveNamed: '{coup} – tvůj tah',
+    insteadNamed: '{coup} – místo tvého tahu',
+    playedNamed: '{coup} – zahraný tah',
+    mistakeNamed: '{coup} – chyba',
   },
 
   learn: {
@@ -1089,6 +1214,7 @@ export const cs: Traduction = {
 
   listen: {
     title: 'Poslouchat kurz',
+    pause: 'Pauza',
     previousLesson: 'Předchozí lekce',
     nextLesson: 'Další lekce',
   },
@@ -1609,6 +1735,24 @@ export const cs: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} se připojuje k partii.',
+      disconnected: '{name} ztrácí spojení.',
+      declined: '{name} nechce hrát. Partie je zrušena.',
+      left: '{name} opouští partii.',
+      drawDeclined: 'Remíza odmítnuta.',
+      takeback: 'Tah vrácen.',
+      hint: '{name} žádá engine o nápovědu.',
+      hintSomeone: 'Někdo žádá engine o nápovědu.',
+      noShow: '{name} nečeká. Partie je zrušena.',
+      notReconnected: '{name} se nevrací.',
+      idleAborted: 'Nikdo netáhl: partie je zrušena.',
+      aborted: 'Partie zrušena.',
+      restarting: 'Server se restartuje; partie bude za chvíli pokračovat.',
+    },
+  },
+
   notifications: {
     title: 'Oznámení',
     thisDeviceOnly: 'Jen na tomto zařízení.',
@@ -1752,6 +1896,7 @@ export const cs: Traduction = {
     noLeds: 'Tato šachovnice nemá diody: pole k opravě jsou vypsána zde.',
     toFix: 'K opravě',
     pieceInHand: 'Figura v ruce',
+    ready: 'Připraveno',
   },
 
   homeIn: {
@@ -2582,6 +2727,7 @@ export const cs: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Vše',
     filterOnline: 'Online',
+    search: 'Hledat',
     online: 'online',
     gamesCount: 'Partie: {n}',
     password: 'Heslo',
@@ -2594,6 +2740,8 @@ export const cs: Traduction = {
 
   parts: {
     checkmate: 'Mat',
+    evenTrade: 'Rovná výměna',
+    safeSquare: 'Bezpečné pole',
   },
 
   common: {

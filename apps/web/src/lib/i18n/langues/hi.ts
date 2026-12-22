@@ -235,6 +235,8 @@ export const hi: Traduction = {
     styleEngineHint: 'दुनिया का सबसे मज़बूत, चुने गए स्तर तक सीमित',
     styleHumanNote: 'Maia वैसी ही ग़लतियाँ करता है जैसी लोग इस स्तर पर सच में करते हैं।',
     styleEngineNote: 'Stockfish सटीक खेलता है, फिर अचानक एक कमज़ोर चाल चल देता है।',
+    styleOutOfRange:
+      'Maia ने {min} से {max} Elo की मानवीय बाज़ियों से सीखा है और इससे बाहर नहीं खेलती: स्तर {niveau} पर Stockfish खेलता है। Maia से खेलने के लिए {premier} से {dernier} के बीच का स्तर चुनें।',
     step2: 'आपका रंग और समय-सीमा',
     yourColour: 'आपका रंग',
     colour: 'रंग',
@@ -267,6 +269,7 @@ export const hi: Traduction = {
     yourMove: 'आपकी चाल',
     advisedMove: 'सुझाई गई चाल (क्र. {rang})',
     evaluation: 'मूल्यांकन: {score}।',
+    expectedLine: 'अपेक्षित आगे की चालें: {coups}।',
     engineTop: 'इस गहराई पर इंजन इसे पहले स्थान पर रखता है।',
     hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
     hintTitle: 'इंजन से सबसे अच्छी चाल पूछो',
@@ -278,7 +281,11 @@ export const hi: Traduction = {
     usedHint: 'आपने संकेत लिया। रेटिंग, करियर और दैनिक कार्य नहीं, पर कोई नुकसान भी नहीं।',
     usedTakeback: 'आपने चाल वापस ली। रेटिंग, करियर और दैनिक कार्य नहीं, पर कोई नुकसान भी नहीं।',
     ratedAnnounceFailed: 'यह बाज़ी रेटेड नहीं होगी',
+    ratedAnnounceFailedHint:
+      'सर्वर घोषणा दर्ज नहीं कर सका। बाज़ी गिनी जाए, इसके लिए वापस जाकर फिर शुरू करें।',
     unratedNoOpponent: 'प्रतिद्वंद्वी की रेटिंग घोषित नहीं है।',
+    unratedUnverifiable:
+      'समय से या कंप्यूटर के हार मानने से मिली जीत बिसात पर नहीं दिखती: उसे जाँचा नहीं जा सकता।',
     unratedSetupPosition: 'बाज़ी आरंभिक स्थिति से शुरू नहीं हुई।',
     unratedNotAnnounced: 'शुरू होने से पहले घोषित नहीं थी। सेटिंग स्क्रीन से फिर शुरू करें।',
     unratedMismatch: 'घोषणा से मेल नहीं खाती: स्तर, समय या रंग बदल गया।',
@@ -289,6 +296,7 @@ export const hi: Traduction = {
     ratedServerLost: 'सर्वर अब उत्तर नहीं दे रहा। बाज़ी जारी है, पर रेटेड नहीं होगी।',
     unratedUnavailable: 'रेटिंग सेवा उपलब्ध नहीं थी। बाज़ी सहेज ली गई है।',
     unratedUnknown: 'सर्वर ने इसे नहीं गिना।',
+    tcMinutes: '{m} मि.',
     tcUnlimited: 'असीमित',
     tcHelp3: 'हर एक को तीन मिनट, बिना बढ़त के। फुर्ती के लिए।',
     tcHelp5: 'हर एक को पाँच मिनट, बिना बढ़त के।',
@@ -311,6 +319,9 @@ export const hi: Traduction = {
     leaveTitle: 'चल रही बाज़ी छोड़ें?',
     leaveHint: 'आप सेटिंग पर लौटेंगे और नई बाज़ी शुरू कर सकेंगे।',
     leaveAction: 'बाज़ी छोड़ो',
+    sessionThemes: '“{palier}” चरण के विषय',
+    ratedSession: 'विषय वाले अभ्यास में उपलब्ध नहीं: यह अभ्यास है।',
+    summarySession: '“{theme}” अभ्यास',
   },
 
   live: {
@@ -370,8 +381,25 @@ export const hi: Traduction = {
   },
 
   appariement: {
+    row: 'प्रतिद्वंद्वी खोजें',
+    rowDetail: 'कोई जो अभी यही समय-नियंत्रण खोज रहा है। लिंक भेजने की ज़रूरत नहीं।',
+    rowImpossible: 'खोज तुरंत होती है: मिनटों वाला समय-नियंत्रण चुनें।',
+    title: 'प्रतिद्वंद्वी खोजें',
+    intro: 'समय-नियंत्रण चुनें: जो पहला व्यक्ति वही खोजे, आप उसी से खेलेंगे।',
+    timeControl: 'खोजने का समय-नियंत्रण',
+    categoryNote: '{categorie}। दोनों साइन इन हों तो रेटेड, वरना दोस्ताना।',
+    search: 'खोजें',
     back: 'वापस',
+    searching: 'प्रतिद्वंद्वी की खोज…',
+    searchingHint: '{cadence} पर। जितना इंतज़ार, उतना बड़ा रेटिंग अंतर स्वीकार होगा।',
+    elapsed: 'इंतज़ार: {duree}',
     cancel: 'रद्द करें',
+    found: 'प्रतिद्वंद्वी मिला: {pseudo}',
+    errors: {
+      badTimeControl: 'यह समय-नियंत्रण त्वरित जोड़ी में उपलब्ध नहीं।',
+      queueFull: 'अभी बहुत लोग खोज रहे हैं। थोड़ी देर में फिर कोशिश करें।',
+      replaced: 'आपकी खोज दूसरे टैब में चली गई।',
+    },
   },
 
   lichess: {
@@ -481,6 +509,24 @@ export const hi: Traduction = {
     switchTo2d: '2D पर जाएँ',
     contextLost: 'डिवाइस ने ग्राफ़िक मेमोरी वापस ले ली। बाज़ी जारी है, कुछ नहीं खोया।',
     backTo2d: '2D पर लौटें',
+  },
+
+  vision: {
+    mistakes: 'ग़लतियाँ: {n}',
+    mistakesOne: 'ग़लतियाँ: {n}',
+    intro:
+      'एक खाना बताया जाता है, आप उस पर क्लिक करते हैं। तीस सेकंड। जब तक “f6” ढूँढने के लिए सोचना पड़े, वह समय गणना से कटता है।',
+    foundAndAccuracy: 'खाने मिले · {taux}% सटीकता',
+    over: 'दौर समाप्त।',
+    ready: 'तैयार? पहला खाना यहाँ दिखेगा।',
+    time: 'समय',
+    found: 'मिले',
+    record: 'रिकॉर्ड',
+    fromBlack: 'काले की ओर से देखें',
+    fromBlackHint:
+      'यह अलग अभ्यास है, और अक्सर इसी की कमी रहती है: अपना पक्ष ज़ुबानी याद रहता है, दूसरा कभी नहीं।',
+    noPenalty:
+      'ग़लती से समय नहीं घटता: लक्ष्य आदत बनाना है, दबाव डालना नहीं। तीस सेकंड में तीस खाने का लक्ष्य रखें।',
   },
 
   next: {
@@ -635,6 +681,33 @@ export const hi: Traduction = {
   confidentialite: {
     notificationsTitle: 'सूचनाएँ',
     deleteTitle: 'अपना खाता हटाएँ',
+  },
+
+  horsLigne: {
+    title: 'कनेक्शन नहीं',
+    pageNeedsNetwork: 'इस पेज को कनेक्शन चाहिए। तब तक आप ये इस्तेमाल कर सकते हैं:',
+    stillWorks: 'ऑफ़लाइन क्या चलता है',
+    retry: 'फिर कोशिश करें',
+    ratedNeedsNetwork: 'रेटेड बाज़ियों को कनेक्शन चाहिए।',
+    engineTakesOver: 'कनेक्शन नहीं: कंप्यूटर आपके डिवाइस के इंजन से खेलता रहेगा।',
+    settingTitle: 'ऑफ़लाइन',
+    settingBlurb: 'पाठ, आपकी ओपनिंग और कंप्यूटर से बाज़ियाँ, ट्रेन में भी।',
+    ready: 'तैयार',
+    downloading: 'डाउनलोड हो रहा है… {n}%',
+    failed: 'डाउनलोड रुक गया। फिर कोशिश करें।',
+    download: 'डाउनलोड करें',
+    downloadSize: 'डाउनलोड करें ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'आपके कंप्यूटर पर',
+    intro:
+      'डेस्कटॉप पर आइकन और अपनी अलग विंडो, बिना टैब और पता पट्टी के। कुछ डाउनलोड नहीं करना: यह वही साइट है।',
+    button: 'इस कंप्यूटर पर इंस्टॉल करें',
+    done: 'इंस्टॉल हो गया: Le Coup Parfait आपके डेस्कटॉप पर है।',
+    chrome: 'Chrome या Edge: पता पट्टी के दाईं ओर इंस्टॉल आइकन पर क्लिक करें।',
+    safari: 'Mac पर Safari: File मेन्यू, फिर “Add to Dock”।',
+    firefox: 'Firefox साइट इंस्टॉल नहीं कर सकता: यह पेज Chrome या Edge में खोलें।',
   },
 
   install: {
@@ -877,10 +950,38 @@ export const hi: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · जीत की संभावना −{n} अंक',
     best: 'सबसे अच्छी',
+    listenWhy: 'सुनें कि {coup} क्यों',
+    listenExplanationOf: '{coup} की व्याख्या सुनें',
+    playInstead: '{coup}: यह बेहतर है',
+    notReplayable: 'यह चाल इस स्थिति में दोहराई नहीं जा सकती।',
+    notReplayableHint: 'इसे समझाना केवल अंदाज़ा होगा।',
+    placeholder:
+      'टिप्पणी मोड चालू है। हर चाल के बाद दिखेगा कि आप क्या खेल सकते थे: तीन सबसे अच्छे विकल्प और उनके कारण।',
+    staleBefore: 'आपकी चाल के बारे में',
+    staleAfter: '– तब से स्थिति बदल गई है।',
+    check: 'शह',
+    mate: 'मात',
+    review: 'फिर देखें',
+    analysing: 'चाल का विश्लेषण…',
+    muteVoice: 'आवाज़ बंद करें',
+    unmuteVoice: 'आवाज़ चालू करें',
+    replayFull: 'पूरी व्याख्या फिर सुनें',
+    replay: 'व्याख्या फिर सुनें',
+    hideBestMove: 'सुझाई चाल बिसात पर छिपाएँ',
+    showBestMove: 'सुझाई चाल बिसात पर दिखाएँ',
+    bestMoveAria: 'सुझाई चाल दिखाएँ',
+    resume: 'बाज़ी फिर शुरू करें',
+    pauseToRead: 'पढ़ने के लिए रोकें',
     resumeShort: 'जारी रखें',
+    pauseShort: 'रोकें',
     whatYouCouldPlay: 'आप क्या खेल सकते थे',
     played: 'खेली गई',
+    yourMoveBest: 'आपकी चाल: सबसे अच्छी',
+    nothingBetter: 'इंजन के पास इससे बेहतर कुछ नहीं था।',
+    disable: 'टिप्पणी मोड बंद करें',
+    toggleTitle: 'हर चाल पर तुरंत टिप्पणी',
     mode: 'टिप्पणी मोड',
   },
 
@@ -899,8 +1000,33 @@ export const hi: Traduction = {
   },
 
   legend: {
+    aria: 'तीरों का अर्थ',
+    safeWins: 'आपको मोहरे का लाभ',
+    safeWinsTitle: 'यह चाल जोखिम से ज़्यादा लाभ देती है।',
+    safeSquare: 'सुरक्षित खाना',
+    safeSquareTitle: 'वहाँ मोहरे पर हमला नहीं है, या वह सुरक्षित है।',
+    evenTrade: 'बराबर अदला-बदली',
+    evenTradeTitle: 'जितना लेते हैं, उतना खोते हैं।',
+    losesPiece: 'आप मोहरा खो देंगे',
+    losesPieceTitle: 'मोहरा पर्याप्त बदले के बिना कट जाएगा।',
     played: 'आपकी चाल',
+    playedTitle: 'आपने अभी जो चाल चली।',
+    playedBad: 'आपकी चाल (ग़लती)',
+    playedBadTitle: 'चली गई चाल: इंजन इसे साफ़ तौर पर कमज़ोर मानता है।',
+    best: 'यह बेहतर है',
+    bestTitle: 'पिछली स्थिति में आपकी चाल की जगह जो खेलना चाहिए था।',
     hint: 'संकेत',
+    hintTitle: 'संकेत में सुझाई चाल।',
+    look: 'यहाँ ध्यान दें',
+    lookTitle: 'जो कोच आपको दिखा रहा है।',
+    danger: 'ख़तरा',
+    dangerTitle: 'प्रतिद्वंद्वी की चाल, जिस पर नज़र रखें।',
+    solution: 'हल',
+    solutionTitle: 'अपेक्षित चाल।',
+    yourMoveNamed: '{coup}: आपकी चाल',
+    insteadNamed: '{coup}: आपकी चाल की जगह',
+    playedNamed: '{coup}: चली गई चाल',
+    mistakeNamed: '{coup}: ग़लती',
   },
 
   learn: {
@@ -1081,6 +1207,7 @@ export const hi: Traduction = {
 
   listen: {
     title: 'पाठ्यक्रम सुनो',
+    pause: 'रोकें',
     previousLesson: 'पिछला पाठ',
     nextLesson: 'अगला पाठ',
   },
@@ -1594,6 +1721,24 @@ export const hi: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} बाज़ी में शामिल।',
+      disconnected: '{name} का कनेक्शन टूट गया।',
+      declined: '{name} नहीं खेलना चाहते। बाज़ी रद्द।',
+      left: '{name} ने बाज़ी छोड़ दी।',
+      drawDeclined: 'ड्रॉ अस्वीकार।',
+      takeback: 'चाल वापस ली गई।',
+      hint: '{name} ने इंजन से संकेत माँगा।',
+      hintSomeone: 'किसी ने इंजन से संकेत माँगा।',
+      noShow: '{name} ने इंतज़ार नहीं किया। बाज़ी रद्द।',
+      notReconnected: '{name} फिर कनेक्ट नहीं हुए।',
+      idleAborted: 'किसी ने चाल नहीं चली: बाज़ी रद्द।',
+      aborted: 'बाज़ी रद्द।',
+      restarting: 'सर्वर फिर शुरू हो रहा है; बाज़ी थोड़ी देर में जारी होगी।',
+    },
+  },
+
   notifications: {
     title: 'सूचनाएँ',
     thisDeviceOnly: 'सिर्फ़ इस डिवाइस पर।',
@@ -1735,6 +1880,7 @@ export const hi: Traduction = {
     noLeds: 'इस बोर्ड में बत्तियाँ नहीं: ठीक करने वाले खाने यहाँ लिखे हैं।',
     toFix: 'ठीक करना है',
     pieceInHand: 'हाथ में मोहरा',
+    ready: 'तैयार',
   },
 
   homeIn: {
@@ -2557,6 +2703,7 @@ export const hi: Traduction = {
     statusStalemate: 'स्टेलमेट',
     filterAll: 'सभी',
     filterOnline: 'ऑनलाइन',
+    search: 'खोजें',
     online: 'ऑनलाइन',
     gamesCount: '{n} बाज़ियाँ',
     password: 'पासवर्ड',
@@ -2569,6 +2716,8 @@ export const hi: Traduction = {
 
   parts: {
     checkmate: 'शहमात',
+    evenTrade: 'बराबर अदला-बदली',
+    safeSquare: 'सुरक्षित खाना',
   },
 
   common: {

@@ -205,6 +205,8 @@ export const ko: Traduction = {
     styleEngineHint: '세계 최강을 선택한 레벨로 낮춘 상대',
     styleHumanNote: 'Maia는 그 수준의 사람들이 실제로 하는 실수를 합니다.',
     styleEngineNote: 'Stockfish는 정확하게 두다가 갑자기 약한 수를 둡니다.',
+    styleOutOfRange:
+      'Maia는 {min}~{max} Elo 사람들의 대국으로 배웠고 그 밖에서는 두지 않아요. 레벨 {niveau}에서는 Stockfish가 둡니다. Maia와 두려면 레벨 {premier}~{dernier} 중에서 고르세요.',
     step2: '내 색과 제한 시간',
     yourColour: '내 색',
     colour: '색',
@@ -237,6 +239,7 @@ export const ko: Traduction = {
     yourMove: '내 수',
     advisedMove: '추천 수({rang}순위)',
     evaluation: '평가: {score}.',
+    expectedLine: '예상되는 진행: {coups}.',
     engineTop: '이 깊이에서 엔진이 첫째로 꼽는 수입니다.',
     hintFailed: '지금은 힌트를 계산할 수 없습니다.',
     hintTitle: '엔진에게 최선의 수 묻기',
@@ -250,7 +253,10 @@ export const ko: Traduction = {
     usedTakeback:
       '수를 물렀습니다. 레이팅, 커리어, 오늘의 과제에 들어가지 않지만 잃는 것도 없습니다.',
     ratedAnnounceFailed: '이 대국은 레이팅에 반영되지 않습니다',
+    ratedAnnounceFailedHint:
+      '서버가 선언을 기록하지 못했어요. 대국이 인정되도록 돌아가서 다시 시작하세요.',
     unratedNoOpponent: '상대의 공개된 레이팅이 없습니다.',
+    unratedUnverifiable: '시간승이나 컴퓨터의 기권승은 체스판에 드러나지 않아 확인할 수 없어요.',
     unratedSetupPosition: '초기 포지션에서 시작하지 않았습니다.',
     unratedNotAnnounced: '시작 전에 등록되지 않았습니다. 설정 화면에서 다시 시작하세요.',
     unratedMismatch: '등록 내용과 다릅니다. 레벨, 시간 또는 색이 바뀌었습니다.',
@@ -262,6 +268,7 @@ export const ko: Traduction = {
       '서버가 더 이상 응답하지 않습니다. 대국은 계속되지만 레이팅에 반영되지 않습니다.',
     unratedUnavailable: '레이팅 서비스를 쓸 수 없었습니다. 대국은 저장되었습니다.',
     unratedUnknown: '서버가 반영하지 않았습니다.',
+    tcMinutes: '{m}분',
     tcUnlimited: '무제한',
     tcHelp3: '각자 3분, 추가 시간 없음. 순발력을 위한 대국입니다.',
     tcHelp5: '각자 5분, 추가 시간 없음.',
@@ -284,6 +291,9 @@ export const ko: Traduction = {
     leaveTitle: '진행 중인 대국에서 나갈까요?',
     leaveHint: '설정으로 돌아가 새 대국을 시작할 수 있습니다.',
     leaveAction: '대국 나가기',
+    sessionThemes: '“{palier}” 단계의 주제',
+    ratedSession: '주제 연습 중에는 쓸 수 없어요. 이건 연습이에요.',
+    summarySession: '“{theme}” 연습',
   },
 
   live: {
@@ -344,8 +354,25 @@ export const ko: Traduction = {
   },
 
   appariement: {
+    row: '상대 찾기',
+    rowDetail: '지금 같은 제한 시간을 찾는 사람과 두기. 링크는 필요 없어요.',
+    rowImpossible: '검색은 실시간이에요. 분 단위 제한 시간을 고르세요.',
+    title: '상대 찾기',
+    intro: '제한 시간을 고르면 같은 것을 찾는 첫 번째 사람과 두게 돼요.',
+    timeControl: '찾을 제한 시간',
+    categoryNote: '{categorie}. 둘 다 로그인했다면 레이팅 대국, 아니면 친선 대국이에요.',
+    search: '찾기',
     back: '뒤로',
+    searching: '상대를 찾는 중…',
+    searchingHint: '제한 시간 {cadence}. 오래 기다릴수록 허용되는 레이팅 차이가 커져요.',
+    elapsed: '대기: {duree}',
     cancel: '취소',
+    found: '상대를 찾았어요: {pseudo}',
+    errors: {
+      badTimeControl: '이 제한 시간은 빠른 매칭에서 쓸 수 없어요.',
+      queueFull: '지금 찾는 사람이 너무 많아요. 잠시 뒤 다시 시도하세요.',
+      replaced: '검색이 다른 탭으로 옮겨졌어요.',
+    },
   },
 
   lichess: {
@@ -457,6 +484,24 @@ export const ko: Traduction = {
     switchTo2d: '2D로 전환',
     contextLost: '기기가 그래픽 메모리를 회수했습니다. 대국은 계속되며 잃은 것은 없습니다.',
     backTo2d: '2D로 돌아가기',
+  },
+
+  vision: {
+    mistakes: '실수 {n}번',
+    mistakesOne: '실수 {n}번',
+    intro:
+      '칸 이름이 나오면 그 칸을 클릭하세요. 제한 시간은 30초. “f6”이 어디인지 생각해야 하는 동안은 수읽기 시간을 빼앗기는 셈이에요.',
+    foundAndAccuracy: '칸 찾음 · 정확도 {taux}%',
+    over: '라운드 종료.',
+    ready: '준비됐나요? 첫 칸이 여기에 나와요.',
+    time: '시간',
+    found: '찾은 칸',
+    record: '최고 기록',
+    fromBlack: '흑 쪽에서 보기',
+    fromBlackHint:
+      '다른 연습이고, 가장 자주 부족한 부분이에요. 자기 쪽은 외우지만 반대쪽은 좀처럼 외우지 못하거든요.',
+    noPenalty:
+      '틀려도 시간은 줄지 않아요. 목표는 압박이 아니라 반사 신경이에요. 30초에 30칸을 노려 보세요.',
   },
 
   next: {
@@ -613,6 +658,33 @@ export const ko: Traduction = {
   confidentialite: {
     notificationsTitle: '알림',
     deleteTitle: '계정 삭제',
+  },
+
+  horsLigne: {
+    title: '연결 없음',
+    pageNeedsNetwork: '이 페이지는 연결이 필요해요. 그동안 쓸 수 있는 것:',
+    stillWorks: '오프라인에서 되는 것',
+    retry: '다시 시도',
+    ratedNeedsNetwork: '레이팅 대국에는 연결이 필요해요.',
+    engineTakesOver: '연결이 없어 컴퓨터가 기기의 엔진으로 계속해요.',
+    settingTitle: '오프라인',
+    settingBlurb: '레슨, 내 오프닝, 컴퓨터 대국을 기차 안에서도.',
+    ready: '준비됨',
+    downloading: '내려받는 중… {n}%',
+    failed: '내려받기가 멈췄어요. 다시 시도하세요.',
+    download: '내려받기',
+    downloadSize: '내려받기 ({mo}MB)',
+  },
+
+  installDesktop: {
+    title: '내 컴퓨터에서',
+    intro:
+      '바탕 화면 아이콘과 탭이나 주소창이 없는 전용 창. 내려받을 것은 없어요. 같은 사이트예요.',
+    button: '이 컴퓨터에 설치',
+    done: '설치 완료: Le Coup Parfait가 바탕 화면에 있어요.',
+    chrome: 'Chrome 또는 Edge: 주소창 오른쪽의 설치 아이콘을 클릭하세요.',
+    safari: 'Mac의 Safari: 파일 메뉴에서 “Dock에 추가”를 누르세요.',
+    firefox: 'Firefox는 사이트를 설치할 수 없어요. Chrome이나 Edge로 이 페이지를 여세요.',
   },
 
   install: {
@@ -830,10 +902,38 @@ export const ko: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · 승리 확률 −{n}점',
     best: '최선',
+    listenWhy: '왜 {coup}인지 듣기',
+    listenExplanationOf: '{coup} 해설 듣기',
+    playInstead: '{coup}: 이 수가 더 좋아요',
+    notReplayable: '이 국면에서는 그 수를 다시 둘 수 없어요.',
+    notReplayableHint: '설명하면 지어내는 셈이 돼요.',
+    placeholder:
+      '해설 모드가 켜졌어요. 매 수마다 둘 수 있었던 최선의 세 가지와 그 이유가 표시돼요.',
+    staleBefore: '내 수에 대해',
+    staleAfter: '– 그 뒤로 국면이 바뀌었어요.',
+    check: '체크',
+    mate: '메이트',
+    review: '다시 보기',
+    analysing: '수를 분석하는 중…',
+    muteVoice: '음성 끄기',
+    unmuteVoice: '음성 켜기',
+    replayFull: '전체 해설 다시 듣기',
+    replay: '해설 다시 듣기',
+    hideBestMove: '체스판에서 추천 수 숨기기',
+    showBestMove: '체스판에 추천 수 표시',
+    bestMoveAria: '추천 수 표시',
+    resume: '대국 계속하기',
+    pauseToRead: '멈추고 읽기',
     resumeShort: '이어하기',
+    pauseShort: '일시정지',
     whatYouCouldPlay: '둘 수 있었던 수',
     played: '둔 수',
+    yourMoveBest: '내 수: 최선',
+    nothingBetter: '엔진에도 더 좋은 수가 없었어요.',
+    disable: '해설 모드 끄기',
+    toggleTitle: '매 수 실시간 해설',
     mode: '해설 모드',
   },
 
@@ -849,8 +949,33 @@ export const ko: Traduction = {
   },
 
   legend: {
+    aria: '화살표의 의미',
+    safeWins: '기물 이득',
+    safeWinsTitle: '위험보다 얻는 것이 큰 수예요.',
+    safeSquare: '안전한 칸',
+    safeSquareTitle: '그 칸에서는 기물이 공격받지 않거나 보호받아요.',
+    evenTrade: '동등한 교환',
+    evenTradeTitle: '잡은 만큼 잃어요.',
+    losesPiece: '기물을 잃음',
+    losesPieceTitle: '충분한 보상 없이 기물을 잡히게 돼요.',
     played: '내 수',
+    playedTitle: '방금 둔 수예요.',
+    playedBad: '내 수 (실수)',
+    playedBadTitle: '둔 수: 엔진 평가로는 확실히 나빠요.',
+    best: '이 수가 더 좋아요',
+    bestTitle: '바로 전 국면에서 내 수 대신 두었어야 할 수예요.',
     hint: '힌트',
+    hintTitle: '힌트가 추천한 수예요.',
+    look: '눈여겨보기',
+    lookTitle: '코치가 보여 주는 부분이에요.',
+    danger: '위협',
+    dangerTitle: '조심해야 할 상대의 수예요.',
+    solution: '정답',
+    solutionTitle: '기대되는 수예요.',
+    yourMoveNamed: '{coup}: 내 수',
+    insteadNamed: '{coup}: 내 수 대신',
+    playedNamed: '{coup}: 둔 수',
+    mistakeNamed: '{coup}: 실수',
   },
 
   learn: {
@@ -1023,6 +1148,7 @@ export const ko: Traduction = {
 
   listen: {
     title: '과정 듣기',
+    pause: '일시정지',
     nextLesson: '다음 레슨',
   },
 
@@ -1033,6 +1159,7 @@ export const ko: Traduction = {
     whiteToPlay: '백 차례',
     blackToPlay: '흑 차례',
     next: '다음 퍼즐',
+    retry: '다시 시도',
     showSolution: '풀이 보기',
     themes: '테마',
     streak: '연속',
@@ -1514,6 +1641,24 @@ export const ko: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} 님이 대국에 들어왔어요.',
+      disconnected: '{name} 님의 연결이 끊겼어요.',
+      declined: '{name} 님이 대국을 원하지 않아요. 대국이 취소됐어요.',
+      left: '{name} 님이 대국을 떠났어요.',
+      drawDeclined: '무승부가 거절됐어요.',
+      takeback: '수를 물렀어요.',
+      hint: '{name} 님이 엔진에게 힌트를 요청했어요.',
+      hintSomeone: '누군가 엔진에게 힌트를 요청했어요.',
+      noShow: '{name} 님이 기다리지 않아 대국이 취소됐어요.',
+      notReconnected: '{name} 님이 다시 연결하지 않았어요.',
+      idleAborted: '아무도 두지 않아 대국이 취소됐어요.',
+      aborted: '대국이 취소됐어요.',
+      restarting: '서버가 다시 시작되는 중이에요. 대국은 곧 이어져요.',
+    },
+  },
+
   notifications: {
     title: '알림',
     thisDeviceOnly: '이 기기에서만.',
@@ -1657,6 +1802,7 @@ export const ko: Traduction = {
     noLeds: '이 보드에는 불빛이 없어 고칠 칸을 여기에 표시합니다.',
     toFix: '고칠 칸',
     pieceInHand: '손에 든 기물',
+    ready: '준비됨',
   },
 
   homeIn: {
@@ -2356,6 +2502,10 @@ export const ko: Traduction = {
     lessonNotFound: '레슨을 찾을 수 없습니다',
   },
 
+  crash: {
+    retry: '다시 시도',
+  },
+
   bits: {
     challengeFrom: '{pseudo}님이 대국을 신청했습니다',
     paste: '붙여넣기',
@@ -2479,6 +2629,7 @@ export const ko: Traduction = {
     statusStalemate: '스테일메이트',
     filterAll: '전체',
     filterOnline: '온라인',
+    search: '찾기',
     online: '온라인',
     gamesCount: '{n}국',
     password: '비밀번호',
@@ -2491,6 +2642,8 @@ export const ko: Traduction = {
 
   parts: {
     checkmate: '체크메이트',
+    evenTrade: '동등한 교환',
+    safeSquare: '안전한 칸',
   },
 
   common: {

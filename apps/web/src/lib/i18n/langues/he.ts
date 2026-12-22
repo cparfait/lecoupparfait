@@ -204,6 +204,8 @@ export const he: Traduction = {
     styleEngineHint: 'החזק בעולם, מוגבל לרמה שנבחרה',
     styleHumanNote: '‏Maia טועה כמו שאנשים באמת טועים ברמה הזאת.',
     styleEngineNote: '‏Stockfish משחק מדויק, ואז פתאום עושה מסע חלש.',
+    styleOutOfRange:
+      '‏Maia למד ממשחקים של בני אדם בין {min} ל־{max} Elo ולא משחק מחוץ לטווח הזה: ברמה {niveau} משחק Stockfish. כדי לשחק נגד Maia, יש לבחור רמה בין {premier} ל־{dernier}.',
     step2: 'הצבע שלך וקצב הזמן',
     yourColour: 'הצבע שלך',
     colour: 'צבע',
@@ -236,6 +238,7 @@ export const he: Traduction = {
     yourMove: 'המסע שלך',
     advisedMove: 'מסע מומלץ (מס׳ {rang})',
     evaluation: 'הערכה: {score}.',
+    expectedLine: 'ההמשך הצפוי: ⁦{coups}⁩.',
     engineTop: 'בעומק הזה המנוע מדרג אותו ראשון.',
     hintFailed: 'אי אפשר לחשב רמז כרגע.',
     hintTitle: 'לשאול את המנוע מה המסע הטוב ביותר',
@@ -247,7 +250,10 @@ export const he: Traduction = {
     usedHint: 'ביקשת רמז. בלי דירוג, קריירה או משימה יומית, אבל גם לא מפסידים כלום.',
     usedTakeback: 'ביטלת מסע. בלי דירוג, קריירה או משימה יומית, אבל גם לא מפסידים כלום.',
     ratedAnnounceFailed: 'המשחק הזה לא יהיה מדורג',
+    ratedAnnounceFailedHint:
+      'השרת לא הצליח לרשום את ההודעה. יש לחזור ולהתחיל את המשחק מחדש כדי שהוא ייחשב.',
     unratedNoOpponent: 'ליריב אין דירוג מוצהר.',
+    unratedUnverifiable: 'ניצחון על זמן או בכניעת המחשב לא נראה על הלוח: אין דרך לאמת אותו.',
     unratedSetupPosition: 'המשחק לא התחיל מעמדת הפתיחה.',
     unratedNotAnnounced: 'הוא לא הוצהר לפני ההתחלה. אפשר להתחיל שוב ממסך ההגדרות.',
     unratedMismatch: 'הוא לא תואם להצהרה: הרמה, הזמן או הצבע השתנו.',
@@ -258,6 +264,7 @@ export const he: Traduction = {
     ratedServerLost: 'השרת הפסיק להגיב. המשחק ממשיך, אבל לא יהיה מדורג.',
     unratedUnavailable: 'שירות הדירוג לא היה זמין. המשחק נשמר.',
     unratedUnknown: 'השרת לא ספר אותו.',
+    tcMinutes: '{m} דק׳',
     tcUnlimited: 'ללא הגבלה',
     tcHelp3: 'שלוש דקות לכל צד, בלי תוספת. בשביל הרפלקסים.',
     tcHelp5: 'חמש דקות לכל צד, בלי תוספת.',
@@ -280,6 +287,9 @@ export const he: Traduction = {
     leaveTitle: 'לצאת מהמשחק הפעיל?',
     leaveHint: 'חוזרים להגדרות כדי להתחיל משחק אחר.',
     leaveAction: 'יציאה מהמשחק',
+    sessionThemes: 'נושאים לשלב ״{palier}״',
+    ratedSession: 'לא זמין באימון לפי נושא: זה תרגול.',
+    summarySession: 'אימון ״{theme}״',
   },
 
   live: {
@@ -339,8 +349,25 @@ export const he: Traduction = {
   },
 
   appariement: {
+    row: 'מציאת יריב',
+    rowDetail: 'מישהו שמחפש עכשיו את אותו קצב. אין צורך לשלוח קישור.',
+    rowImpossible: 'החיפוש נעשה בזמן אמת: יש לבחור קצב בדקות.',
+    title: 'מציאת יריב',
+    intro: 'בוחרים קצב ומשחקים נגד הראשון שמחפש את אותו קצב.',
+    timeControl: 'קצב לחיפוש',
+    categoryNote: '{categorie}. מדורג אם שני הצדדים מחוברים, אחרת ידידותי.',
+    search: 'חיפוש',
     back: 'חזרה',
+    searching: 'מחפש יריב…',
+    searchingHint: 'בקצב ⁦{cadence}⁩. ככל שההמתנה ארוכה יותר, כך מתקבל פער דירוג גדול יותר.',
+    elapsed: 'המתנה: {duree}',
     cancel: 'ביטול',
+    found: 'נמצא יריב: {pseudo}',
+    errors: {
+      badTimeControl: 'הקצב הזה לא זמין לחיפוש מהיר.',
+      queueFull: 'יותר מדי אנשים מחפשים כרגע. כדאי לנסות שוב עוד רגע.',
+      replaced: 'החיפוש שלך עבר ללשונית אחרת.',
+    },
   },
 
   lichess: {
@@ -450,6 +477,22 @@ export const he: Traduction = {
     switchTo2d: 'מעבר ל־2D',
     contextLost: 'המכשיר לקח בחזרה את הזיכרון הגרפי. המשחק ממשיך ושום דבר לא אבד.',
     backTo2d: 'חזרה ל־2D',
+  },
+
+  vision: {
+    mistakes: 'טעויות: {n}',
+    mistakesOne: 'טעויות: {n}',
+    intro:
+      'מכריזים על משבצת ולוחצים עליה. שלושים שניות. כל עוד צריך לחשוב איפה ״f6״, הזמן הזה נלקח מהחישוב.',
+    foundAndAccuracy: 'משבצות נמצאו · דיוק {taux}%',
+    over: 'הסיבוב הסתיים.',
+    ready: 'מתחילים? המשבצת הראשונה תופיע כאן.',
+    time: 'זמן',
+    found: 'נמצאו',
+    record: 'שיא',
+    fromBlack: 'מבט מהצד של השחור',
+    fromBlackHint: 'תרגיל אחר, וזה שחסר הכי הרבה: את הצד שלך יודעים בעל פה, את השני אף פעם.',
+    noPenalty: 'טעות לא עולה בזמן: המטרה היא רפלקס, לא לחץ. היעד הוא שלושים משבצות בשלושים שניות.',
   },
 
   next: {
@@ -602,6 +645,32 @@ export const he: Traduction = {
   confidentialite: {
     notificationsTitle: 'התראות',
     deleteTitle: 'מחיקת החשבון שלך',
+  },
+
+  horsLigne: {
+    title: 'אין חיבור',
+    pageNeedsNetwork: 'הדף הזה זקוק לחיבור. בינתיים אפשר להשתמש ב:',
+    stillWorks: 'מה עובד בלי חיבור',
+    retry: 'ניסיון נוסף',
+    ratedNeedsNetwork: 'משחקים מדורגים דורשים חיבור.',
+    engineTakesOver: 'אין חיבור: המחשב ממשיך עם המנוע של המכשיר שלך.',
+    settingTitle: 'בלי חיבור',
+    settingBlurb: 'שיעורים, הפתיחות שלך ומשחקים נגד המחשב, אפילו ברכבת.',
+    ready: 'מוכן',
+    downloading: 'מוריד… {n}%',
+    failed: 'ההורדה נעצרה. כדאי לנסות שוב.',
+    download: 'הורדה',
+    downloadSize: 'הורדה ({mo} מ״ב)',
+  },
+
+  installDesktop: {
+    title: 'במחשב שלך',
+    intro: 'סמל בשולחן העבודה וחלון נפרד, בלי לשוניות ובלי שורת כתובת. אין מה להוריד: זה אותו אתר.',
+    button: 'התקנה במחשב הזה',
+    done: 'הותקן: Le Coup Parfait מחכה בשולחן העבודה.',
+    chrome: '‏Chrome או Edge: לוחצים על סמל ההתקנה בקצה שורת הכתובת.',
+    safari: '‏Safari ב־Mac: תפריט ״קובץ״ ואז ״הוספה ל־Dock״.',
+    firefox: '‏Firefox לא יכול להתקין אתר: אפשר לפתוח את הדף ב־Chrome או ב־Edge.',
   },
 
   install: {
@@ -815,10 +884,38 @@ export const he: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · ⁦−{n}⁩ נק׳ מסיכויי הניצחון',
     best: 'הטוב ביותר',
+    listenWhy: 'האזנה: למה ⁦{coup}⁩',
+    listenExplanationOf: 'האזנה להסבר על ⁦{coup}⁩',
+    playInstead: '⁦{coup}⁩: עדיף ככה',
+    notReplayable: 'אי אפשר לשחק שוב את המהלך הזה בעמדה הזאת.',
+    notReplayableHint: 'הסבר היה רק ניחוש.',
+    placeholder:
+      'מצב הפרשנות פועל. אחרי כל מהלך יוצג מה היה אפשר לשחק: שלוש האפשרויות הטובות ביותר והסיבה לכל אחת.',
+    staleBefore: 'על המהלך שלך',
+    staleAfter: '– העמדה השתנתה מאז.',
+    check: 'שח',
+    mate: 'מט',
+    review: 'מבט נוסף',
+    analysing: 'מנתח את המהלך…',
+    muteVoice: 'השתקת הקול',
+    unmuteVoice: 'הפעלת הקול',
+    replayFull: 'האזנה חוזרת להסבר המלא',
+    replay: 'האזנה חוזרת להסבר',
+    hideBestMove: 'הסתרת המהלך המוצע על הלוח',
+    showBestMove: 'הצגת המהלך המוצע על הלוח',
+    bestMoveAria: 'הצגת המהלך המוצע',
+    resume: 'המשך המשחק',
+    pauseToRead: 'עצירה לקריאה',
     resumeShort: 'המשך',
+    pauseShort: 'השהיה',
     whatYouCouldPlay: 'מה היה אפשר לשחק',
     played: 'שוחק',
+    yourMoveBest: 'המהלך שלך: הטוב ביותר',
+    nothingBetter: 'גם למנוע לא היה משהו טוב יותר.',
+    disable: 'כיבוי מצב הפרשנות',
+    toggleTitle: 'פרשנות חיה לכל מהלך',
     mode: 'מצב פרשנות',
   },
 
@@ -834,8 +931,33 @@ export const he: Traduction = {
   },
 
   legend: {
+    aria: 'מה אומרים החצים',
+    safeWins: 'רווח בחומר',
+    safeWinsTitle: 'המהלך מרוויח יותר ממה שהוא מסכן.',
+    safeSquare: 'משבצת בטוחה',
+    safeSquareTitle: 'שם הכלי לא מותקף, או שהוא מוגן.',
+    evenTrade: 'חילוף שווה',
+    evenTradeTitle: 'ההפסד שווה לרווח.',
+    losesPiece: 'הכלי אובד',
+    losesPieceTitle: 'הכלי יוכה שם בלי פיצוי מספיק.',
     played: 'המסע שלך',
+    playedTitle: 'המהלך האחרון ששיחקת.',
+    playedBad: 'המהלך שלך (טעות)',
+    playedBadTitle: 'המהלך ששוחק: המנוע מעריך אותו כגרוע בהרבה.',
+    best: 'עדיף ככה',
+    bestTitle: 'מה היה כדאי לשחק במקום המהלך שלך, בעמדה הקודמת.',
     hint: 'רמז',
+    hintTitle: 'המהלך שהרמז מציע.',
+    look: 'שווה מבט',
+    lookTitle: 'מה שהמאמן מראה לך.',
+    danger: 'איום',
+    dangerTitle: 'מהלך של היריב שצריך להיזהר ממנו.',
+    solution: 'הפתרון',
+    solutionTitle: 'המהלך המצופה.',
+    yourMoveNamed: '⁦{coup}⁩: המהלך שלך',
+    insteadNamed: '⁦{coup}⁩: במקום המהלך שלך',
+    playedNamed: '⁦{coup}⁩: המהלך ששוחק',
+    mistakeNamed: '⁦{coup}⁩: טעות',
   },
 
   learn: {
@@ -1005,6 +1127,7 @@ export const he: Traduction = {
 
   listen: {
     title: 'האזנה לתוכנית',
+    pause: 'השהיה',
     nextLesson: 'השיעור הבא',
   },
 
@@ -1015,6 +1138,7 @@ export const he: Traduction = {
     whiteToPlay: 'תור הלבן',
     blackToPlay: 'תור השחור',
     next: 'החידה הבאה',
+    retry: 'ניסיון נוסף',
     showSolution: 'הצגת הפתרון',
     themes: 'נושאים',
     streak: 'רצף',
@@ -1487,6 +1611,24 @@ export const he: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} במשחק.',
+      disconnected: 'החיבור של {name} נותק.',
+      declined: '{name}: אין רצון לשחק. המשחק בוטל.',
+      left: '{name} כבר לא במשחק.',
+      drawDeclined: 'התיקו נדחה.',
+      takeback: 'המהלך בוטל.',
+      hint: '{name}: נתבקש רמז מהמנוע.',
+      hintSomeone: 'נתבקש רמז מהמנוע.',
+      noShow: '{name} כבר לא כאן. המשחק בוטל.',
+      notReconnected: 'החיבור של {name} לא חזר.',
+      idleAborted: 'אף אחד לא שיחק: המשחק בוטל.',
+      aborted: 'המשחק בוטל.',
+      restarting: 'השרת מופעל מחדש; המשחק יימשך עוד רגע.',
+    },
+  },
+
   notifications: {
     title: 'התראות',
     thisDeviceOnly: 'רק במכשיר הזה.',
@@ -1628,6 +1770,7 @@ export const he: Traduction = {
     noLeds: 'ללוח הזה אין נורות: המשבצות לתיקון רשומות כאן.',
     toFix: 'לתיקון',
     pieceInHand: 'כלי ביד',
+    ready: 'מוכן',
   },
 
   homeIn: {
@@ -2321,6 +2464,10 @@ export const he: Traduction = {
     lessonNotFound: 'השיעור לא נמצא',
   },
 
+  crash: {
+    retry: 'ניסיון נוסף',
+  },
+
   bits: {
     challengeFrom: 'אתגר למשחק מאת {pseudo}',
     paste: 'הדבקה',
@@ -2445,6 +2592,7 @@ export const he: Traduction = {
     statusStalemate: 'פט',
     filterAll: 'הכול',
     filterOnline: 'בחיבור',
+    search: 'חיפוש',
     online: 'בחיבור',
     gamesCount: '{n} משחקים',
     password: 'סיסמה',
@@ -2457,6 +2605,8 @@ export const he: Traduction = {
 
   parts: {
     checkmate: 'מט',
+    evenTrade: 'חילוף שווה',
+    safeSquare: 'משבצת בטוחה',
   },
 
   common: {

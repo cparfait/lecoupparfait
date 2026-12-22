@@ -206,6 +206,8 @@ export const sl: Traduction = {
     styleEngineHint: 'Najmočnejši na svetu, omejen na izbrano raven',
     styleHumanNote: 'Maia greši tako, kot ljudje na tej ravni zares grešijo.',
     styleEngineNote: 'Stockfish igra natančno, nato pa nenadoma odigra slabo potezo.',
+    styleOutOfRange:
+      'Maia se je učila iz partij ljudi med {min} in {max} Elo in zunaj tega ne igra: na stopnji {niveau} igra Stockfish. Za partijo z Maio izberi stopnjo od {premier} do {dernier}.',
     step2: 'Tvoja barva in igralni čas',
     yourColour: 'Tvoja barva',
     colour: 'Barva',
@@ -239,6 +241,7 @@ export const sl: Traduction = {
     yourMove: 'Tvoja poteza',
     advisedMove: 'Priporočena poteza (št. {rang})',
     evaluation: 'Ocena: {score}.',
+    expectedLine: 'Pričakovano nadaljevanje: {coups}.',
     engineTop: 'Na tej globini jo motor postavi na prvo mesto.',
     hintFailed: 'Namiga trenutno ni mogoče izračunati.',
     hintTitle: 'Vprašaj program za najboljšo potezo',
@@ -252,7 +255,11 @@ export const sl: Traduction = {
     usedTakeback:
       'poteza je bila vzeta nazaj. Brez ratinga, kariere in dnevne naloge, a tudi ne izgubiš ničesar.',
     ratedAnnounceFailed: 'ta partija ne bo štela za rating',
+    ratedAnnounceFailedHint:
+      'Strežnik najave ni zabeležil. Vrni se in začni partijo znova, da bo štela.',
     unratedNoOpponent: 'nasprotnik nima objavljenega ratinga.',
+    unratedUnverifiable:
+      'zmage na čas ali zaradi predaje računalnika se na šahovnici ne vidi: ni je mogoče preveriti.',
     unratedSetupPosition: 'partija se ni začela iz začetne pozicije.',
     unratedNotAnnounced: 'pred začetkom ni bila napovedana. Zaženi jo znova iz nastavitev.',
     unratedMismatch: 'ne ujema se z napovedjo: spremenila se je raven, tempo ali barva.',
@@ -264,6 +271,7 @@ export const sl: Traduction = {
     ratedServerLost: 'Strežnik se ne odziva več. Partija teče naprej, a ne bo štela za rating.',
     unratedUnavailable: 'storitev ratinga ni bila na voljo. Partija je shranjena.',
     unratedUnknown: 'strežnik je ni štel.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Brez omejitve',
     tcHelp3: 'Po tri minute, brez dodatka. Za reflekse.',
     tcHelp5: 'Po pet minut, brez dodatka.',
@@ -286,6 +294,9 @@ export const sl: Traduction = {
     leaveTitle: 'Zapustiti partijo v teku?',
     leaveHint: 'Vrneš se v nastavitve, da začneš novo.',
     leaveAction: 'Zapusti partijo',
+    sessionThemes: 'Teme za stopnjo »{palier}«',
+    ratedSession: 'Ni na voljo v tematski vadbi: to je trening.',
+    summarySession: 'Vadba »{theme}«',
   },
 
   live: {
@@ -346,8 +357,25 @@ export const sl: Traduction = {
   },
 
   appariement: {
+    row: 'Najdi nasprotnika',
+    rowDetail: 'Nekdo, ki prav zdaj išče enak tempo. Brez pošiljanja povezave.',
+    rowImpossible: 'Išče se v živo: izberi tempo v minutah.',
+    title: 'Najdi nasprotnika',
+    intro: 'Izberi tempo: igraš s prvo osebo, ki išče enakega.',
+    timeControl: 'Iskani tempo',
+    categoryNote: '{categorie}. Ocenjena, če sta prijavljeni obe strani, sicer prijateljska.',
+    search: 'Išči',
     back: 'Nazaj',
+    searching: 'Iskanje nasprotnika…',
+    searchingHint: 'Tempo {cadence}. Dlje ko čakaš, večja razlika v ratingu je dovoljena.',
+    elapsed: 'Čakanje: {duree}',
     cancel: 'Prekliči',
+    found: 'Nasprotnik najden: {pseudo}',
+    errors: {
+      badTimeControl: 'Ta tempo ni na voljo za hitro iskanje.',
+      queueFull: 'Trenutno išče preveč ljudi. Poskusi čez trenutek.',
+      replaced: 'Iskanje se je preselilo v drug zavihek.',
+    },
   },
 
   lichess: {
@@ -462,6 +490,24 @@ export const sl: Traduction = {
     contextLost:
       'Naprava je vzela nazaj grafični pomnilnik. Partija teče naprej, nič ni izgubljeno.',
     backTo2d: 'Nazaj na 2D',
+  },
+
+  vision: {
+    mistakes: 'Napake: {n}',
+    mistakesOne: 'Napake: {n}',
+    intro:
+      'Napove se polje, ti pa ga klikneš. Trideset sekund. Dokler moraš iskati »f6«, ta čas jemlješ računanju.',
+    foundAndAccuracy: 'najdenih polj · natančnost {taux} %',
+    over: 'Krog je končan.',
+    ready: 'Začneva? Prvo polje se bo prikazalo tukaj.',
+    time: 'Čas',
+    found: 'Najdeno',
+    record: 'Rekord',
+    fromBlack: 'Pogled s strani črnega',
+    fromBlackHint:
+      'Druga vaja, in tista, ki najpogosteje manjka: svojo stran znaš na pamet, druge nikoli.',
+    noPenalty:
+      'Napaka ne vzame časa: cilj je refleks, ne pritisk. Ciljaj na trideset polj v tridesetih sekundah.',
   },
 
   next: {
@@ -619,6 +665,33 @@ export const sl: Traduction = {
   confidentialite: {
     notificationsTitle: 'Obvestila',
     deleteTitle: 'Izbriši svoj račun',
+  },
+
+  horsLigne: {
+    title: 'Ni povezave',
+    pageNeedsNetwork: 'Ta stran jo potrebuje. Medtem lahko uporabljaš:',
+    stillWorks: 'Kaj deluje brez povezave',
+    retry: 'Poskusi znova',
+    ratedNeedsNetwork: 'Ocenjene partije potrebujejo povezavo.',
+    engineTakesOver: 'Ni povezave: računalnik nadaljuje z motorjem tvoje naprave.',
+    settingTitle: 'Brez povezave',
+    settingBlurb: 'Lekcije, tvoje otvoritve in partije proti računalniku, celo na vlaku.',
+    ready: 'Pripravljeno',
+    downloading: 'Prenašanje… {n} %',
+    failed: 'Prenos se je ustavil. Poskusi znova.',
+    download: 'Prenesi',
+    downloadSize: 'Prenesi ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Na tvojem računalniku',
+    intro:
+      'Ikona na namizju in lastno okno, brez zavihkov in naslovne vrstice. Ničesar ni treba prenesti: to je isto spletno mesto.',
+    button: 'Namesti v ta računalnik',
+    done: 'Nameščeno: Le Coup Parfait čaka na namizju.',
+    chrome: 'Chrome ali Edge: klikni ikono za namestitev desno v naslovni vrstici.',
+    safari: 'Safari na Macu: meni Datoteka, nato »Dodaj v Dock«.',
+    firefox: 'Firefox ne more namestiti spletnega mesta: odpri to stran v Chromu ali Edgeu.',
   },
 
   install: {
@@ -836,10 +909,38 @@ export const sl: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} t. možnosti za zmago',
     best: 'najboljša',
+    listenWhy: 'Poslušaj, zakaj {coup}',
+    listenExplanationOf: 'Poslušaj razlago poteze {coup}',
+    playInstead: '{coup} – raje to',
+    notReplayable: 'Te poteze v tem položaju ni mogoče ponoviti.',
+    notReplayableHint: 'Razlaga bi bila le ugibanje.',
+    placeholder:
+      'Način s komentarji je vklopljen. Po vsaki potezi vidiš, kaj je bilo mogoče odigrati: tri najboljše možnosti in razlog za vsako.',
+    staleBefore: 'O tvoji potezi',
+    staleAfter: '– položaj se je od takrat spremenil.',
+    check: 'Šah',
+    mate: 'Mat',
+    review: 'Poglej znova',
+    analysing: 'Analiza poteze…',
+    muteVoice: 'Izklopi glas',
+    unmuteVoice: 'Vklopi glas',
+    replayFull: 'Znova poslušaj celotno razlago',
+    replay: 'Znova poslušaj razlago',
+    hideBestMove: 'Skrij predlagano potezo na šahovnici',
+    showBestMove: 'Pokaži predlagano potezo na šahovnici',
+    bestMoveAria: 'Pokaži predlagano potezo',
+    resume: 'Nadaljuj partijo',
+    pauseToRead: 'Ustavi za branje',
     resumeShort: 'Nadaljuj',
+    pauseShort: 'Premor',
     whatYouCouldPlay: 'Kaj se je dalo odigrati',
     played: 'odigrana',
+    yourMoveBest: 'Tvoja poteza – najboljša',
+    nothingBetter: 'Motor ni imel nič boljšega.',
+    disable: 'Izklopi komentarje',
+    toggleTitle: 'Komentiraj vsako potezo v živo',
     mode: 'Način s komentarji',
   },
 
@@ -855,8 +956,33 @@ export const sl: Traduction = {
   },
 
   legend: {
+    aria: 'Kaj pomenijo puščice',
+    safeWins: 'Pridobiš material',
+    safeWinsTitle: 'Ta poteza pridobi več, kot tvega.',
+    safeSquare: 'Varno polje',
+    safeSquareTitle: 'Figura tam ni napadena ali pa je branjena.',
+    evenTrade: 'Enakovredna menjava',
+    evenTradeTitle: 'Izgubiš toliko, kolikor vzameš.',
+    losesPiece: 'Izgubiš figuro',
+    losesPieceTitle: 'Figura bi bila vzeta brez zadostnega nadomestila.',
     played: 'Tvoja poteza',
+    playedTitle: 'Tvoja zadnja poteza.',
+    playedBad: 'Tvoja poteza (napaka)',
+    playedBadTitle: 'Odigrana poteza: motor jo ocenjuje kot precej slabšo.',
+    best: 'Raje to',
+    bestTitle: 'Kaj bi bilo treba odigrati namesto tvoje poteze v prejšnjem položaju.',
     hint: 'Namig',
+    hintTitle: 'Poteza, ki jo predlaga namig.',
+    look: 'Poglej sem',
+    lookTitle: 'To, kar ti kaže trener.',
+    danger: 'Grožnja',
+    dangerTitle: 'Nasprotnikova poteza, na katero je treba paziti.',
+    solution: 'Rešitev',
+    solutionTitle: 'Pričakovana poteza.',
+    yourMoveNamed: '{coup} – tvoja poteza',
+    insteadNamed: '{coup} – namesto tvoje poteze',
+    playedNamed: '{coup} – odigrana poteza',
+    mistakeNamed: '{coup} – napaka',
   },
 
   learn: {
@@ -1028,6 +1154,7 @@ export const sl: Traduction = {
 
   listen: {
     title: 'Poslušaj program',
+    pause: 'Premor',
     nextLesson: 'Naslednja lekcija',
   },
 
@@ -1038,6 +1165,7 @@ export const sl: Traduction = {
     whiteToPlay: 'Beli na potezi',
     blackToPlay: 'Črni na potezi',
     next: 'Naslednji problem',
+    retry: 'Poskusi znova',
     showSolution: 'Pokaži rešitev',
     themes: 'Teme',
     streak: 'Niz',
@@ -1523,6 +1651,24 @@ export const sl: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} je v partiji.',
+      disconnected: '{name} izgublja povezavo.',
+      declined: '{name} ne želi igrati. Partija je preklicana.',
+      left: '{name} zapušča partijo.',
+      drawDeclined: 'Remi zavrnjen.',
+      takeback: 'Poteza razveljavljena.',
+      hint: '{name} prosi motor za namig.',
+      hintSomeone: 'Nekdo prosi motor za namig.',
+      noShow: '{name} ne čaka. Partija je preklicana.',
+      notReconnected: '{name} se ne vrača.',
+      idleAborted: 'Nihče ni potegnil: partija je preklicana.',
+      aborted: 'Partija je preklicana.',
+      restarting: 'Strežnik se znova zaganja; partija se bo kmalu nadaljevala.',
+    },
+  },
+
   notifications: {
     title: 'Obvestila',
     thisDeviceOnly: 'Samo na tej napravi.',
@@ -1667,6 +1813,7 @@ export const sl: Traduction = {
     noLeds: 'Ta šahovnica nima lučk: polja za popravek so navedena tukaj.',
     toFix: 'Za popravek',
     pieceInHand: 'Figura v roki',
+    ready: 'Pripravljeno',
   },
 
   homeIn: {
@@ -2373,6 +2520,10 @@ export const sl: Traduction = {
     lessonNotFound: 'Lekcije ni mogoče najti',
   },
 
+  crash: {
+    retry: 'Poskusi znova',
+  },
+
   bits: {
     challengeFrom: '{pseudo} te izziva na partijo',
     paste: 'Prilepi',
@@ -2497,6 +2648,7 @@ export const sl: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Vse',
     filterOnline: 'Na spletu',
+    search: 'Išči',
     online: 'na spletu',
     gamesCount: 'Partije: {n}',
     password: 'Geslo',
@@ -2509,6 +2661,8 @@ export const sl: Traduction = {
 
   parts: {
     checkmate: 'Mat',
+    evenTrade: 'Enakovredna menjava',
+    safeSquare: 'Varno polje',
   },
 
   common: {

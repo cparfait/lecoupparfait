@@ -210,6 +210,8 @@ export const fi: Traduction = {
     styleEngineHint: 'Maailman vahvin, hillittynä valitulle tasolle',
     styleHumanNote: 'Maia tekee virheitä, joita ihmiset oikeasti tekevät sillä tasolla.',
     styleEngineNote: 'Stockfish pelaa tarkasti ja tekee sitten yllättäen heikon siirron.',
+    styleOutOfRange:
+      'Maia on oppinut ihmisten peleistä välillä {min}–{max} Elo eikä pelaa sen ulkopuolella: tasolla {niveau} pelaa Stockfish. Jos haluat vastaasi Maian, valitse taso väliltä {premier}–{dernier}.',
     step2: 'Värisi ja miettimisaika',
     yourColour: 'Värisi',
     colour: 'Väri',
@@ -244,6 +246,7 @@ export const fi: Traduction = {
     yourMove: 'Sinun siirtosi',
     advisedMove: 'Ehdotettu siirto (nro {rang})',
     evaluation: 'Arvio: {score}.',
+    expectedLine: 'Odotettu jatko: {coups}.',
     engineTop: 'Tällä syvyydellä moottori pitää sitä parhaana.',
     hintFailed: 'Vihjettä ei voi laskea juuri nyt.',
     hintTitle: 'Kysy moottorilta parasta siirtoa',
@@ -257,7 +260,11 @@ export const fi: Traduction = {
     usedTakeback:
       'peruit siirron. Ei vahvuuslukua, uraa eikä päivän tehtävää, mutta et menetäkään mitään.',
     ratedAnnounceFailed: 'tätä peliä ei pisteytetä',
+    ratedAnnounceFailedHint:
+      'Palvelin ei voinut kirjata ilmoitusta. Palaa takaisin ja aloita peli alusta, jotta se lasketaan.',
     unratedNoOpponent: 'vastustajalla ei ole ilmoitettua vahvuuslukua.',
+    unratedUnverifiable:
+      'voittoa ajalla tai tietokoneen luovutuksella ei näe laudalta: mikään ei voi vahvistaa sitä.',
     unratedSetupPosition: 'peli ei alkanut alkuasemasta.',
     unratedNotAnnounced: 'sitä ei ilmoitettu ennen alkua. Aloita uudelleen asetuksista.',
     unratedMismatch: 'se ei vastaa ilmoitettua: taso, aika tai väri muuttui.',
@@ -269,6 +276,7 @@ export const fi: Traduction = {
     ratedServerLost: 'Palvelin ei enää vastaa. Peli jatkuu, mutta sitä ei pisteytetä.',
     unratedUnavailable: 'vahvuuslukupalvelu ei ollut käytettävissä. Peli on tallessa.',
     unratedUnknown: 'palvelin ei laskenut sitä.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Ei rajaa',
     tcHelp3: 'Kolme minuuttia kummallekin, ei lisäaikaa. Reflekseille.',
     tcHelp5: 'Viisi minuuttia kummallekin, ei lisäaikaa.',
@@ -291,6 +299,9 @@ export const fi: Traduction = {
     leaveTitle: 'Poistutaanko käynnissä olevasta pelistä?',
     leaveHint: 'Palaat asetuksiin aloittamaan uuden.',
     leaveAction: 'Poistu pelistä',
+    sessionThemes: 'Teemat portaalle ”{palier}”',
+    ratedSession: 'Ei käytettävissä teemaharjoituksessa: tämä on harjoittelua.',
+    summarySession: 'Harjoitus ”{theme}”',
   },
 
   live: {
@@ -351,8 +362,26 @@ export const fi: Traduction = {
   },
 
   appariement: {
+    row: 'Etsi vastustaja',
+    rowDetail: 'Joku, joka etsii samaa miettimisaikaa juuri nyt. Linkkiä ei tarvita.',
+    rowImpossible: 'Haku tapahtuu reaaliajassa: valitse miettimisaika minuutteina.',
+    title: 'Etsi vastustaja',
+    intro: 'Valitse miettimisaika: pelaat ensimmäistä samaa etsivää vastaan.',
+    timeControl: 'Haettava miettimisaika',
+    categoryNote:
+      '{categorie}. Pisteytetty, jos olette molemmat kirjautuneet, muuten ystävyyspeli.',
+    search: 'Etsi',
     back: 'Takaisin',
+    searching: 'Etsitään vastustajaa…',
+    searchingHint: 'Ajalla {cadence}. Mitä kauemmin odotat, sitä suurempi vahvuusero hyväksytään.',
+    elapsed: 'Odotus: {duree}',
     cancel: 'Peruuta',
+    found: 'Vastustaja löytyi: {pseudo}',
+    errors: {
+      badTimeControl: 'Tätä miettimisaikaa ei voi käyttää pikahaussa.',
+      queueFull: 'Hakijoita on nyt liikaa. Yritä hetken päästä uudelleen.',
+      replaced: 'Hakusi siirtyi toiseen välilehteen.',
+    },
   },
 
   lichess: {
@@ -466,6 +495,24 @@ export const fi: Traduction = {
     switchTo2d: 'Vaihda 2D:hen',
     contextLost: 'Laite otti grafiikkamuistin takaisin. Peli jatkuu, mitään ei menetetty.',
     backTo2d: 'Takaisin 2D:hen',
+  },
+
+  vision: {
+    mistakes: 'Virheitä: {n}',
+    mistakesOne: 'Virheitä: {n}',
+    intro:
+      'Ruutu sanotaan, ja sinä napsautat sitä. Kolmekymmentä sekuntia. Niin kauan kuin joudut miettimään, missä ”f6” on, se aika on pois laskemisesta.',
+    foundAndAccuracy: 'ruutua löytyi · tarkkuus {taux} %',
+    over: 'Kierros päättyi.',
+    ready: 'Valmiina? Ensimmäinen ruutu ilmestyy tähän.',
+    time: 'Aika',
+    found: 'Löydetty',
+    record: 'Ennätys',
+    fromBlack: 'Katso mustan puolelta',
+    fromBlackHint:
+      'Toisenlainen harjoitus, ja se, joka useimmin puuttuu: oman puolesi osaat ulkoa, toista et koskaan.',
+    noPenalty:
+      'Virhe ei vie aikaa: tarkoitus on oppia refleksi, ei paineistaa. Tavoittele kolmeakymmentä ruutua kolmessakymmenessä sekunnissa.',
   },
 
   next: {
@@ -625,6 +672,33 @@ export const fi: Traduction = {
   confidentialite: {
     notificationsTitle: 'Ilmoitukset',
     deleteTitle: 'Poista tilisi',
+  },
+
+  horsLigne: {
+    title: 'Ei yhteyttä',
+    pageNeedsNetwork: 'Tämä sivu tarvitsee yhteyden. Sillä välin voit käyttää:',
+    stillWorks: 'Mikä toimii ilman yhteyttä',
+    retry: 'Yritä uudelleen',
+    ratedNeedsNetwork: 'Pisteytetyt pelit tarvitsevat yhteyden.',
+    engineTakesOver: 'Ei yhteyttä: tietokone jatkaa laitteesi omalla moottorilla.',
+    settingTitle: 'Ilman yhteyttä',
+    settingBlurb: 'Oppitunnit, omat avauksesi ja pelit tietokonetta vastaan, vaikka junassa.',
+    ready: 'Valmis',
+    downloading: 'Ladataan… {n} %',
+    failed: 'Lataus keskeytyi. Yritä uudelleen.',
+    download: 'Lataa',
+    downloadSize: 'Lataa ({mo} Mt)',
+  },
+
+  installDesktop: {
+    title: 'Tietokoneellasi',
+    intro:
+      'Kuvake työpöydällä ja oma ikkuna ilman välilehtiä ja osoitepalkkia. Mitään ei tarvitse ladata: sivusto on sama.',
+    button: 'Asenna tälle tietokoneelle',
+    done: 'Asennettu: Le Coup Parfait odottaa työpöydälläsi.',
+    chrome: 'Chrome tai Edge: napsauta asennuskuvaketta osoitepalkin oikeassa reunassa.',
+    safari: 'Safari Macilla: Arkisto-valikko ja sitten ”Lisää Dockiin”.',
+    firefox: 'Firefox ei osaa asentaa sivustoa: avaa sivu Chromessa tai Edgessä.',
   },
 
   install: {
@@ -844,10 +918,38 @@ export const fi: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pist. voittomahdollisuuksista',
     best: 'paras',
+    listenWhy: 'Kuuntele, miksi {coup}',
+    listenExplanationOf: 'Kuuntele siirron {coup} selitys',
+    playInstead: '{coup} – mieluummin tämä',
+    notReplayable: 'Siirtoa ei voi toistaa tässä asemassa.',
+    notReplayableHint: 'Selitys olisi pelkkää arvailua.',
+    placeholder:
+      'Kommentointi on päällä. Jokaisen siirron jälkeen näet, mitä olisi voinut pelata: kolme parasta vaihtoehtoa ja perustelut.',
+    staleBefore: 'Siirrostasi',
+    staleAfter: '– asema on sen jälkeen muuttunut.',
+    check: 'Shakki',
+    mate: 'Matti',
+    review: 'Katso uudelleen',
+    analysing: 'Analysoidaan siirtoa…',
+    muteVoice: 'Mykistä ääni',
+    unmuteVoice: 'Ota ääni käyttöön',
+    replayFull: 'Kuuntele koko selitys uudelleen',
+    replay: 'Kuuntele selitys uudelleen',
+    hideBestMove: 'Piilota ehdotettu siirto laudalta',
+    showBestMove: 'Näytä ehdotettu siirto laudalla',
+    bestMoveAria: 'Näytä ehdotettu siirto',
+    resume: 'Jatka peliä',
+    pauseToRead: 'Keskeytä lukemista varten',
     resumeShort: 'Jatka',
+    pauseShort: 'Tauko',
     whatYouCouldPlay: 'Mitä olisit voinut pelata',
     played: 'pelattu',
+    yourMoveBest: 'Siirtosi – paras',
+    nothingBetter: 'Moottorilla ei ollut parempaa.',
+    disable: 'Poista kommentointi käytöstä',
+    toggleTitle: 'Kommentoi jokainen siirto heti',
     mode: 'Kommenttitila',
   },
 
@@ -863,8 +965,33 @@ export const fi: Traduction = {
   },
 
   legend: {
+    aria: 'Mitä nuolet tarkoittavat',
+    safeWins: 'Voitat materiaalia',
+    safeWinsTitle: 'Siirto voittaa enemmän kuin riskeeraa.',
+    safeSquare: 'Turvallinen ruutu',
+    safeSquareTitle: 'Siellä nappulaa ei uhata, tai se on suojattu.',
+    evenTrade: 'Tasavaihto',
+    evenTradeTitle: 'Menetät yhtä paljon kuin lyöt.',
+    losesPiece: 'Menetät nappulan',
+    losesPieceTitle: 'Nappula lyötäisiin ilman riittävää korvausta.',
     played: 'Sinun siirtosi',
+    playedTitle: 'Siirto, jonka juuri pelasit.',
+    playedBad: 'Siirtosi (virhe)',
+    playedBadTitle: 'Pelattu siirto: moottorin mukaan selvästi heikompi.',
+    best: 'Mieluummin tämä',
+    bestTitle: 'Mitä edellisessä asemassa olisi pitänyt pelata siirtosi sijaan.',
     hint: 'Vihje',
+    hintTitle: 'Vihjeen ehdottama siirto.',
+    look: 'Katso tätä',
+    lookTitle: 'Mitä valmentaja näyttää sinulle.',
+    danger: 'Uhka',
+    dangerTitle: 'Vastustajan siirto, jota kannattaa varoa.',
+    solution: 'Ratkaisu',
+    solutionTitle: 'Odotettu siirto.',
+    yourMoveNamed: '{coup} – sinun siirtosi',
+    insteadNamed: '{coup} – siirtosi sijaan',
+    playedNamed: '{coup} – pelattu siirto',
+    mistakeNamed: '{coup} – virhe',
   },
 
   learn: {
@@ -1040,6 +1167,7 @@ export const fi: Traduction = {
 
   listen: {
     title: 'Kuuntele ohjelma',
+    pause: 'Tauko',
     nextLesson: 'Seuraava oppitunti',
   },
 
@@ -1050,6 +1178,7 @@ export const fi: Traduction = {
     whiteToPlay: 'Valkean siirto',
     blackToPlay: 'Mustan siirto',
     next: 'Seuraava tehtävä',
+    retry: 'Yritä uudelleen',
     showSolution: 'Näytä ratkaisu',
     themes: 'Teemat',
     streak: 'Putki',
@@ -1538,6 +1667,24 @@ export const fi: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} liittyi peliin.',
+      disconnected: '{name} menetti yhteyden.',
+      declined: '{name} ei halua pelata. Peli on peruttu.',
+      left: '{name} poistui pelistä.',
+      drawDeclined: 'Tasapeli hylätty.',
+      takeback: 'Siirto peruttu.',
+      hint: '{name} pyysi moottorilta vihjettä.',
+      hintSomeone: 'Joku pyysi moottorilta vihjettä.',
+      noShow: '{name} ei jäänyt odottamaan. Peli on peruttu.',
+      notReconnected: '{name} ei palannut.',
+      idleAborted: 'Kukaan ei siirtänyt: peli on peruttu.',
+      aborted: 'Peli on peruttu.',
+      restarting: 'Palvelin käynnistyy uudelleen; peli jatkuu hetken kuluttua.',
+    },
+  },
+
   notifications: {
     title: 'Ilmoitukset',
     thisDeviceOnly: 'Vain tällä laitteella.',
@@ -1684,6 +1831,7 @@ export const fi: Traduction = {
     noLeds: 'Laudassa ei ole valoja: korjattavat ruudut luetellaan tässä.',
     toFix: 'Korjattavaa',
     pieceInHand: 'Nappula kädessä',
+    ready: 'Valmis',
   },
 
   homeIn: {
@@ -2395,6 +2543,10 @@ export const fi: Traduction = {
     lessonNotFound: 'Oppituntia ei löydy',
   },
 
+  crash: {
+    retry: 'Yritä uudelleen',
+  },
+
   bits: {
     challengeFrom: '{pseudo} haastaa sinut peliin',
     paste: 'Liitä',
@@ -2520,6 +2672,7 @@ export const fi: Traduction = {
     statusStalemate: 'Patti',
     filterAll: 'Kaikki',
     filterOnline: 'Paikalla',
+    search: 'Etsi',
     online: 'paikalla',
     gamesCount: '{n} peliä',
     password: 'Salasana',
@@ -2532,6 +2685,8 @@ export const fi: Traduction = {
 
   parts: {
     checkmate: 'Matti',
+    evenTrade: 'Tasavaihto',
+    safeSquare: 'Turvallinen ruutu',
   },
 
   common: {

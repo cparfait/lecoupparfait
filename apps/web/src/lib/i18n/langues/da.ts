@@ -209,6 +209,8 @@ export const da: Traduction = {
     styleEngineHint: 'Verdens stærkeste, dæmpet til det valgte niveau',
     styleHumanNote: 'Maia laver de fejl, som mennesker faktisk laver på det niveau.',
     styleEngineNote: 'Stockfish spiller præcist og laver så pludselig et svagt træk.',
+    styleOutOfRange:
+      'Maia har lært af menneskers partier mellem {min} og {max} Elo og spiller ikke uden for det: på niveau {niveau} spiller Stockfish. Vælg et niveau mellem {premier} og {dernier} for at møde Maia.',
     step2: 'Din farve og betænkningstiden',
     yourColour: 'Din farve',
     colour: 'Farve',
@@ -243,6 +245,7 @@ export const da: Traduction = {
     yourMove: 'Dit træk',
     advisedMove: 'Foreslået træk (nr. {rang})',
     evaluation: 'Vurdering: {score}.',
+    expectedLine: 'Forventet fortsættelse: {coups}.',
     engineTop: 'Motoren sætter det først i denne dybde.',
     hintFailed: 'Der kan ikke beregnes et hint lige nu.',
     hintTitle: 'Spørg skakmotoren om det bedste træk',
@@ -256,7 +259,11 @@ export const da: Traduction = {
     usedTakeback:
       'du tog et træk tilbage. Ingen rating, karriere eller dagsopgave, men du mister heller ikke noget.',
     ratedAnnounceFailed: 'dette parti bliver ikke ratet',
+    ratedAnnounceFailedHint:
+      'Serveren kunne ikke registrere meldingen. Gå tilbage, og start partiet forfra, så det tæller.',
     unratedNoOpponent: 'modstanderen har ingen oplyst rating.',
+    unratedUnverifiable:
+      'en sejr på tid, eller fordi computeren giver op, kan ikke ses på brættet: den kan ikke kontrolleres.',
     unratedSetupPosition: 'partiet begyndte ikke fra udgangsstillingen.',
     unratedNotAnnounced: 'det var ikke anmeldt før start. Start det igen fra indstillingerne.',
     unratedMismatch: 'det passer ikke med anmeldelsen: niveau, tid eller farve er ændret.',
@@ -268,6 +275,7 @@ export const da: Traduction = {
     ratedServerLost: 'Serveren svarer ikke længere. Partiet fortsætter, men bliver ikke ratet.',
     unratedUnavailable: 'ratingtjenesten var ikke tilgængelig. Partiet er gemt.',
     unratedUnknown: 'serveren talte det ikke med.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Uden grænse',
     tcHelp3: 'Tre minutter hver, uden tillæg. For reflekserne.',
     tcHelp5: 'Fem minutter hver, uden tillæg.',
@@ -290,6 +298,9 @@ export const da: Traduction = {
     leaveTitle: 'Forlad det igangværende parti?',
     leaveHint: 'Du kommer tilbage til indstillingerne for at starte et nyt.',
     leaveAction: 'Forlad partiet',
+    sessionThemes: 'Temaer til trinnet »{palier}«',
+    ratedSession: 'Ikke muligt i en temasession: det er træning.',
+    summarySession: 'Session »{theme}«',
   },
 
   live: {
@@ -350,8 +361,25 @@ export const da: Traduction = {
   },
 
   appariement: {
+    row: 'Find en modstander',
+    rowDetail: 'En, der søger samme tempo lige nu. Intet link at sende.',
+    rowImpossible: 'Søgningen foregår live: vælg et tempo i minutter.',
+    title: 'Find en modstander',
+    intro: 'Vælg et tempo: du spiller mod den første, der søger det samme.',
+    timeControl: 'Tempo at søge efter',
+    categoryNote: '{categorie}. Ratet, hvis I begge er logget ind, ellers venskabeligt.',
+    search: 'Søg',
     back: 'Tilbage',
+    searching: 'Søger efter en modstander…',
+    searchingHint: 'Med {cadence}. Jo længere du venter, jo større ratingforskel accepteres.',
+    elapsed: 'Ventetid: {duree}',
     cancel: 'Annullér',
+    found: 'Modstander fundet: {pseudo}',
+    errors: {
+      badTimeControl: 'Tempoet kan ikke bruges til hurtig parring.',
+      queueFull: 'Der er for mange, der søger lige nu. Prøv igen om lidt.',
+      replaced: 'Din søgning er flyttet til en anden fane.',
+    },
   },
 
   lichess: {
@@ -466,6 +494,24 @@ export const da: Traduction = {
     switchTo2d: 'Skift til 2D',
     contextLost: 'Enheden tog grafikhukommelsen tilbage. Partiet fortsætter, intet er tabt.',
     backTo2d: 'Tilbage til 2D',
+  },
+
+  vision: {
+    mistakes: '{n} fejl',
+    mistakesOne: '{n} fejl',
+    intro:
+      'Et felt bliver nævnt, og du klikker på det. Tredive sekunder. Så længe du skal tænke over, hvor »f6« er, går den tid fra beregningen.',
+    foundAndAccuracy: 'felter fundet · {taux} % præcision',
+    over: 'Runden er slut.',
+    ready: 'Klar? Det første felt vises her.',
+    time: 'Tid',
+    found: 'Fundet',
+    record: 'Rekord',
+    fromBlack: 'Se fra sorts side',
+    fromBlackHint:
+      'En anden øvelse, og den der oftest mangler: din egen side kan du udenad, den anden aldrig.',
+    noPenalty:
+      'En fejl koster ingen tid: målet er en refleks, ikke pres. Gå efter tredive felter på tredive sekunder.',
   },
 
   next: {
@@ -625,6 +671,33 @@ export const da: Traduction = {
   confidentialite: {
     notificationsTitle: 'Notifikationer',
     deleteTitle: 'Slet din konto',
+  },
+
+  horsLigne: {
+    title: 'Ingen forbindelse',
+    pageNeedsNetwork: 'Siden kræver en. Imens kan du bruge:',
+    stillWorks: 'Det, der virker offline',
+    retry: 'Prøv igen',
+    ratedNeedsNetwork: 'Ratede partier kræver forbindelse.',
+    engineTakesOver: 'Ingen forbindelse: computeren fortsætter med motoren på din enhed.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lektioner, dine åbninger og partier mod computeren, selv i toget.',
+    ready: 'Klar',
+    downloading: 'Henter… {n} %',
+    failed: 'Overførslen stoppede. Prøv igen.',
+    download: 'Hent',
+    downloadSize: 'Hent ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'På din computer',
+    intro:
+      'Et ikon på skrivebordet og sit eget vindue uden faner og adresselinje. Intet at hente: det er det samme websted.',
+    button: 'Installér på denne computer',
+    done: 'Installeret: Le Coup Parfait venter på skrivebordet.',
+    chrome: 'Chrome eller Edge: klik på installationsikonet til højre i adresselinjen.',
+    safari: 'Safari på Mac: menuen Arkiv og derefter »Føj til Dock«.',
+    firefox: 'Firefox kan ikke installere et websted: åbn siden i Chrome eller Edge.',
   },
 
   install: {
@@ -845,10 +918,38 @@ export const da: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} point vinderchance',
     best: 'bedst',
+    listenWhy: 'Hør hvorfor {coup}',
+    listenExplanationOf: 'Hør forklaringen på {coup}',
+    playInstead: '{coup} – hellere dette',
+    notReplayable: 'Trækket kan ikke gentages i denne stilling.',
+    notReplayableHint: 'En forklaring ville kun være gætværk.',
+    placeholder:
+      'Kommentartilstand er slået til. Efter hvert træk ser du, hvad du kunne have spillet: de tre bedste muligheder og hvorfor.',
+    staleBefore: 'Om dit træk',
+    staleAfter: '– stillingen har ændret sig siden.',
+    check: 'Skak',
+    mate: 'Mat',
+    review: 'Se igen',
+    analysing: 'Analyserer trækket…',
+    muteVoice: 'Slå stemmen fra',
+    unmuteVoice: 'Slå stemmen til',
+    replayFull: 'Hør hele forklaringen igen',
+    replay: 'Hør forklaringen igen',
+    hideBestMove: 'Skjul det foreslåede træk på brættet',
+    showBestMove: 'Vis det foreslåede træk på brættet',
+    bestMoveAria: 'Vis det foreslåede træk',
+    resume: 'Fortsæt partiet',
+    pauseToRead: 'Pause for at læse',
     resumeShort: 'Fortsæt',
+    pauseShort: 'Pause',
     whatYouCouldPlay: 'Hvad du kunne have spillet',
     played: 'spillet',
+    yourMoveBest: 'Dit træk – det bedste',
+    nothingBetter: 'Motoren havde ikke noget bedre.',
+    disable: 'Slå kommentartilstand fra',
+    toggleTitle: 'Kommentér hvert træk live',
     mode: 'Kommentartilstand',
   },
 
@@ -864,8 +965,33 @@ export const da: Traduction = {
   },
 
   legend: {
+    aria: 'Hvad pilene betyder',
+    safeWins: 'Du vinder materiale',
+    safeWinsTitle: 'Trækket vinder mere, end det risikerer.',
+    safeSquare: 'Sikkert felt',
+    safeSquareTitle: 'Dér er brikken ikke angrebet, eller også er den dækket.',
+    evenTrade: 'Lige bytte',
+    evenTradeTitle: 'Du mister lige så meget, som du slår.',
+    losesPiece: 'Du mister brikken',
+    losesPieceTitle: 'Brikken ville blive slået uden nok kompensation.',
     played: 'Dit træk',
+    playedTitle: 'Trækket, du lige har spillet.',
+    playedBad: 'Dit træk (fejl)',
+    playedBadTitle: 'Det spillede træk: motoren vurderer det klart dårligere.',
+    best: 'Hellere dette',
+    bestTitle: 'Hvad du burde have spillet i stedet for dit træk i den forrige stilling.',
     hint: 'Hint',
+    hintTitle: 'Trækket, som tippet foreslår.',
+    look: 'Se her',
+    lookTitle: 'Det, træneren viser dig.',
+    danger: 'Trussel',
+    dangerTitle: 'Et modtræk at holde øje med.',
+    solution: 'Løsningen',
+    solutionTitle: 'Det forventede træk.',
+    yourMoveNamed: '{coup} – dit træk',
+    insteadNamed: '{coup} – i stedet for dit træk',
+    playedNamed: '{coup} – det spillede træk',
+    mistakeNamed: '{coup} – fejl',
   },
 
   learn: {
@@ -1040,6 +1166,7 @@ export const da: Traduction = {
 
   listen: {
     title: 'Lyt til kurset',
+    pause: 'Pause',
     nextLesson: 'Næste lektion',
   },
 
@@ -1050,6 +1177,7 @@ export const da: Traduction = {
     whiteToPlay: 'Hvid trækker',
     blackToPlay: 'Sort trækker',
     next: 'Næste opgave',
+    retry: 'Prøv igen',
     showSolution: 'Vis løsningen',
     themes: 'Temaer',
     streak: 'Stime',
@@ -1538,6 +1666,24 @@ export const da: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} er kommet med i partiet.',
+      disconnected: '{name} har mistet forbindelsen.',
+      declined: '{name} vil ikke spille. Partiet er aflyst.',
+      left: '{name} har forladt partiet.',
+      drawDeclined: 'Remis afslået.',
+      takeback: 'Træk taget tilbage.',
+      hint: '{name} bad motoren om et tip.',
+      hintSomeone: 'En spiller bad motoren om et tip.',
+      noShow: '{name} blev ikke. Partiet er aflyst.',
+      notReconnected: '{name} kom ikke tilbage.',
+      idleAborted: 'Ingen trak: partiet er aflyst.',
+      aborted: 'Partiet er aflyst.',
+      restarting: 'Serveren genstarter; partiet fortsætter om lidt.',
+    },
+  },
+
   notifications: {
     title: 'Notifikationer',
     thisDeviceOnly: 'Kun på denne enhed.',
@@ -1684,6 +1830,7 @@ export const da: Traduction = {
     noLeds: 'Brættet har ingen lys: felterne, der skal rettes, står her.',
     toFix: 'Skal rettes',
     pieceInHand: 'Brik i hånden',
+    ready: 'Klar',
   },
 
   homeIn: {
@@ -2396,6 +2543,10 @@ export const da: Traduction = {
     lessonNotFound: 'Lektionen blev ikke fundet',
   },
 
+  crash: {
+    retry: 'Prøv igen',
+  },
+
   bits: {
     challengeFrom: '{pseudo} udfordrer dig til et parti',
     paste: 'Indsæt',
@@ -2521,6 +2672,7 @@ export const da: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Alle',
     filterOnline: 'Online',
+    search: 'Søg',
     online: 'online',
     gamesCount: '{n} partier',
     password: 'Adgangskode',
@@ -2533,6 +2685,8 @@ export const da: Traduction = {
 
   parts: {
     checkmate: 'Skakmat',
+    evenTrade: 'Lige bytte',
+    safeSquare: 'Sikkert felt',
   },
 
   common: {

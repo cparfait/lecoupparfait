@@ -208,6 +208,8 @@ export const lt: Traduction = {
     styleEngineHint: 'Stipriausia pasaulyje, apribota iki pasirinkto lygio',
     styleHumanNote: 'Maia klysta taip, kaip žmonės šiame lygyje iš tikrųjų klysta.',
     styleEngineNote: 'Stockfish žaidžia tiksliai, o tada staiga padaro silpną ėjimą.',
+    styleOutOfRange:
+      'Maia mokėsi iš žmonių partijų nuo {min} iki {max} Elo ir už šių ribų nežaidžia: {niveau} lygyje žaidžia Stockfish. Jei nori žaisti su Maia, pasirink lygį nuo {premier} iki {dernier}.',
     step2: 'Tavo spalva ir laiko kontrolė',
     yourColour: 'Tavo spalva',
     colour: 'Spalva',
@@ -241,6 +243,7 @@ export const lt: Traduction = {
     yourMove: 'Tavo ėjimas',
     advisedMove: 'Siūlomas ėjimas (Nr. {rang})',
     evaluation: 'Vertinimas: {score}.',
+    expectedLine: 'Laukiama tąsa: {coups}.',
     engineTop: 'Šiame gylyje variklis jį laiko pirmu.',
     hintFailed: 'Šiuo metu užuominos apskaičiuoti nepavyksta.',
     hintTitle: 'Klausti programos geriausio ėjimo',
@@ -254,7 +257,11 @@ export const lt: Traduction = {
     usedTakeback:
       'ėjimas buvo atšauktas. Be reitingo, karjeros ir dienos užduoties, bet nieko ir neprarandi.',
     ratedAnnounceFailed: 'ši partija nebus reitinginė',
+    ratedAnnounceFailedHint:
+      'Serveris nepajėgė įrašyti pranešimo. Grįžk ir pradėk partiją iš naujo, kad ji būtų įskaityta.',
     unratedNoOpponent: 'varžovas neturi nurodyto reitingo.',
+    unratedUnverifiable:
+      'pergalės laiku ar kompiuteriui pasidavus lentoje nesimato: jos patikrinti neįmanoma.',
     unratedSetupPosition: 'partija prasidėjo ne nuo pradinės pozicijos.',
     unratedNotAnnounced: 'ji nebuvo paskelbta prieš pradžią. Pradėk iš naujo nustatymuose.',
     unratedMismatch: 'ji neatitinka paskelbtos: pasikeitė lygis, laikas arba spalva.',
@@ -266,6 +273,7 @@ export const lt: Traduction = {
     ratedServerLost: 'Serveris nebeatsako. Partija tęsiasi, bet nebus reitinginė.',
     unratedUnavailable: 'reitingo paslauga buvo nepasiekiama. Partija išsaugota.',
     unratedUnknown: 'serveris jos neįskaitė.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Be apribojimo',
     tcHelp3: 'Po tris minutes, be priedo. Refleksams.',
     tcHelp5: 'Po penkias minutes, be priedo.',
@@ -288,6 +296,9 @@ export const lt: Traduction = {
     leaveTitle: 'Išeiti iš vykstančios partijos?',
     leaveHint: 'Grįši į nustatymus ir galėsi pradėti kitą.',
     leaveAction: 'Išeiti iš partijos',
+    sessionThemes: 'Temos pakopai „{palier}“',
+    ratedSession: 'Teminėje treniruotėje neprieinama: tai pratimas.',
+    summarySession: 'Treniruotė „{theme}“',
   },
 
   live: {
@@ -348,8 +359,25 @@ export const lt: Traduction = {
   },
 
   appariement: {
+    row: 'Rasti varžovą',
+    rowDetail: 'Kažkas, kas dabar ieško tos pačios laiko kontrolės. Nuorodos siųsti nereikia.',
+    rowImpossible: 'Paieška vyksta tikruoju laiku: pasirink laiko kontrolę minutėmis.',
+    title: 'Rasti varžovą',
+    intro: 'Pasirink laiko kontrolę: žaisi su pirmu žmogumi, ieškančiu tos pačios.',
+    timeControl: 'Ieškoma laiko kontrolė',
+    categoryNote: '{categorie}. Reitinguota, jei abu esate prisijungę, kitaip draugiška.',
+    search: 'Ieškoti',
     back: 'Atgal',
+    searching: 'Ieškoma varžovo…',
+    searchingHint: 'Su {cadence}. Kuo ilgiau lauki, tuo didesnis reitingų skirtumas priimamas.',
+    elapsed: 'Laukimas: {duree}',
     cancel: 'Atšaukti',
+    found: 'Varžovas rastas: {pseudo}',
+    errors: {
+      badTimeControl: 'Ši laiko kontrolė greitajai paieškai netinka.',
+      queueFull: 'Dabar ieško per daug žmonių. Pabandyk po akimirkos.',
+      replaced: 'Tavo paieška persikėlė į kitą kortelę.',
+    },
   },
 
   lichess: {
@@ -462,6 +490,24 @@ export const lt: Traduction = {
     switchTo2d: 'Perjungti į 2D',
     contextLost: 'Įrenginys atsiėmė grafikos atmintį. Partija tęsiasi, nieko neprarasta.',
     backTo2d: 'Atgal į 2D',
+  },
+
+  vision: {
+    mistakes: 'Klaidos: {n}',
+    mistakesOne: 'Klaidos: {n}',
+    intro:
+      'Paskelbiamas langelis, ir tu jį spusteli. Trisdešimt sekundžių. Kol reikia galvoti, kur yra „f6“, tas laikas atimamas iš skaičiavimo.',
+    foundAndAccuracy: 'rasta langelių · tikslumas {taux} %',
+    over: 'Raundas baigtas.',
+    ready: 'Pradedam? Pirmas langelis pasirodys čia.',
+    time: 'Laikas',
+    found: 'Rasta',
+    record: 'Rekordas',
+    fromBlack: 'Žiūrėti iš juodųjų pusės',
+    fromBlackHint:
+      'Kitas pratimas, ir būtent jo dažniausiai trūksta: savo pusę moki mintinai, kitos niekada.',
+    noPenalty:
+      'Klaida laiko neatima: tikslas yra refleksas, o ne spaudimas. Siek trisdešimties langelių per trisdešimt sekundžių.',
   },
 
   next: {
@@ -620,6 +666,33 @@ export const lt: Traduction = {
   confidentialite: {
     notificationsTitle: 'Pranešimai',
     deleteTitle: 'Ištrinti savo paskyrą',
+  },
+
+  horsLigne: {
+    title: 'Nėra ryšio',
+    pageNeedsNetwork: 'Šiam puslapiui jo reikia. Kol kas gali naudotis:',
+    stillWorks: 'Kas veikia be ryšio',
+    retry: 'Bandyti dar kartą',
+    ratedNeedsNetwork: 'Reitinguotoms partijoms reikia ryšio.',
+    engineTakesOver: 'Nėra ryšio: kompiuteris tęsia su tavo įrenginio varikliu.',
+    settingTitle: 'Be ryšio',
+    settingBlurb: 'Pamokos, tavo debiutai ir partijos su kompiuteriu, net traukinyje.',
+    ready: 'Paruošta',
+    downloading: 'Atsisiunčiama… {n} %',
+    failed: 'Atsisiuntimas nutrūko. Bandyk dar kartą.',
+    download: 'Atsisiųsti',
+    downloadSize: 'Atsisiųsti ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Tavo kompiuteryje',
+    intro:
+      'Piktograma darbalaukyje ir atskiras langas, be kortelių ir adreso juostos. Nieko atsisiųsti nereikia: tai ta pati svetainė.',
+    button: 'Įdiegti šiame kompiuteryje',
+    done: 'Įdiegta: Le Coup Parfait laukia darbalaukyje.',
+    chrome: 'Chrome arba Edge: spustelėk diegimo piktogramą adreso juostos dešinėje.',
+    safari: 'Safari „Mac“ kompiuteryje: meniu File, tada „Add to Dock“.',
+    firefox: 'Firefox negali įdiegti svetainės: atidaryk šį puslapį su Chrome arba Edge.',
   },
 
   install: {
@@ -838,10 +911,38 @@ export const lt: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} t. laimėjimo tikimybės',
     best: 'geriausias',
+    listenWhy: 'Klausykis, kodėl {coup}',
+    listenExplanationOf: 'Klausykis ėjimo {coup} paaiškinimo',
+    playInstead: '{coup} – geriau taip',
+    notReplayable: 'Šio ėjimo šioje pozicijoje pakartoti negalima.',
+    notReplayableHint: 'Paaiškinimas būtų tik spėlionė.',
+    placeholder:
+      'Komentarai įjungti. Po kiekvieno ėjimo matysi, ką buvo galima žaisti: tris geriausius variantus ir jų priežastis.',
+    staleBefore: 'Apie tavo ėjimą',
+    staleAfter: '– nuo tada pozicija pasikeitė.',
+    check: 'Šachas',
+    mate: 'Matas',
+    review: 'Pažiūrėti dar kartą',
+    analysing: 'Analizuojamas ėjimas…',
+    muteVoice: 'Išjungti balsą',
+    unmuteVoice: 'Įjungti balsą',
+    replayFull: 'Dar kartą klausytis viso paaiškinimo',
+    replay: 'Dar kartą klausytis paaiškinimo',
+    hideBestMove: 'Slėpti siūlomą ėjimą lentoje',
+    showBestMove: 'Rodyti siūlomą ėjimą lentoje',
+    bestMoveAria: 'Rodyti siūlomą ėjimą',
+    resume: 'Tęsti partiją',
+    pauseToRead: 'Pauzė paskaityti',
     resumeShort: 'Tęsti',
+    pauseShort: 'Pauzė',
     whatYouCouldPlay: 'Ką buvo galima žaisti',
     played: 'žaistas',
+    yourMoveBest: 'Tavo ėjimas – geriausias',
+    nothingBetter: 'Variklis nieko geresnio neturėjo.',
+    disable: 'Išjungti komentarus',
+    toggleTitle: 'Komentuoti kiekvieną ėjimą iškart',
     mode: 'Komentarų režimas',
   },
 
@@ -857,8 +958,33 @@ export const lt: Traduction = {
   },
 
   legend: {
+    aria: 'Ką reiškia rodyklės',
+    safeWins: 'Laimi medžiagos',
+    safeWinsTitle: 'Šis ėjimas laimi daugiau, nei rizikuoja.',
+    safeSquare: 'Saugus langelis',
+    safeSquareTitle: 'Ten figūra nepuolama arba yra ginama.',
+    evenTrade: 'Lygūs mainai',
+    evenTradeTitle: 'Prarandi tiek, kiek kerti.',
+    losesPiece: 'Prarandi figūrą',
+    losesPieceTitle: 'Figūra būtų nukirsta be pakankamos kompensacijos.',
     played: 'Tavo ėjimas',
+    playedTitle: 'Tavo paskutinis ėjimas.',
+    playedBad: 'Tavo ėjimas (klaida)',
+    playedBadTitle: 'Atliktas ėjimas: variklis vertina jį gerokai prasčiau.',
+    best: 'Geriau taip',
+    bestTitle: 'Ką reikėjo žaisti vietoj tavo ėjimo ankstesnėje pozicijoje.',
     hint: 'Užuomina',
+    hintTitle: 'Užuominos siūlomas ėjimas.',
+    look: 'Žvilgtelėk čia',
+    lookTitle: 'Tai, ką tau rodo treneris.',
+    danger: 'Grėsmė',
+    dangerTitle: 'Varžovo ėjimas, kurio reikia saugotis.',
+    solution: 'Sprendimas',
+    solutionTitle: 'Laukiamas ėjimas.',
+    yourMoveNamed: '{coup} – tavo ėjimas',
+    insteadNamed: '{coup} – vietoj tavo ėjimo',
+    playedNamed: '{coup} – atliktas ėjimas',
+    mistakeNamed: '{coup} – klaida',
   },
 
   learn: {
@@ -1032,6 +1158,7 @@ export const lt: Traduction = {
 
   listen: {
     title: 'Klausytis programos',
+    pause: 'Pauzė',
     nextLesson: 'Kita pamoka',
   },
 
@@ -1042,6 +1169,7 @@ export const lt: Traduction = {
     whiteToPlay: 'Baltųjų ėjimas',
     blackToPlay: 'Juodųjų ėjimas',
     next: 'Kitas uždavinys',
+    retry: 'Bandyti dar kartą',
     showSolution: 'Rodyti sprendimą',
     themes: 'Temos',
     streak: 'Serija',
@@ -1530,6 +1658,24 @@ export const lt: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} prisijungia prie partijos.',
+      disconnected: '{name} praranda ryšį.',
+      declined: '{name} nenori žaisti. Partija atšaukta.',
+      left: '{name} palieka partiją.',
+      drawDeclined: 'Lygiosios atmestos.',
+      takeback: 'Ėjimas atšauktas.',
+      hint: '{name} prašo variklio užuominos.',
+      hintSomeone: 'Kažkas prašo variklio užuominos.',
+      noShow: '{name} nelaukia. Partija atšaukta.',
+      notReconnected: '{name} negrįžta.',
+      idleAborted: 'Niekas nepadarė ėjimo: partija atšaukta.',
+      aborted: 'Partija atšaukta.',
+      restarting: 'Serveris paleidžiamas iš naujo; partija netrukus tęsis.',
+    },
+  },
+
   notifications: {
     title: 'Pranešimai',
     thisDeviceOnly: 'Tik šiame įrenginyje.',
@@ -1675,6 +1821,7 @@ export const lt: Traduction = {
     noLeds: 'Ši lenta neturi lempučių: taisytini langeliai surašyti čia.',
     toFix: 'Taisytina',
     pieceInHand: 'Figūra rankoje',
+    ready: 'Paruošta',
   },
 
   homeIn: {
@@ -2382,6 +2529,10 @@ export const lt: Traduction = {
     lessonNotFound: 'Pamoka nerasta',
   },
 
+  crash: {
+    retry: 'Bandyti dar kartą',
+  },
+
   bits: {
     challengeFrom: '{pseudo} kviečia tave į partiją',
     paste: 'Įklijuoti',
@@ -2508,6 +2659,7 @@ export const lt: Traduction = {
     statusStalemate: 'Patas',
     filterAll: 'Visi',
     filterOnline: 'Prisijungę',
+    search: 'Ieškoti',
     online: 'prisijungęs',
     gamesCount: 'Partijos: {n}',
     password: 'Slaptažodis',
@@ -2520,6 +2672,8 @@ export const lt: Traduction = {
 
   parts: {
     checkmate: 'Matas',
+    evenTrade: 'Lygūs mainai',
+    safeSquare: 'Saugus langelis',
   },
 
   common: {

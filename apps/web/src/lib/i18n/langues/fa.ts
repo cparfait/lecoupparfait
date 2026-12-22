@@ -208,6 +208,8 @@ export const fa: Traduction = {
     styleEngineHint: 'قوی‌ترین در جهان، محدود به سطحی که انتخاب کرده‌ای',
     styleHumanNote: '‏Maia همان‌طور اشتباه می‌کند که آدم‌ها واقعاً در این سطح اشتباه می‌کنند.',
     styleEngineNote: '‏Stockfish دقیق بازی می‌کند و ناگهان یک حرکت ضعیف انجام می‌دهد.',
+    styleOutOfRange:
+      '‏Maia از بازی‌های انسان‌ها میان {min} و {max} Elo آموخته و بیرون از آن بازی نمی‌کند: در سطح {niveau}، Stockfish بازی می‌کند. برای بازی با Maia سطحی میان {premier} و {dernier} برگزین.',
     step2: 'رنگ تو و زمان بازی',
     yourColour: 'رنگ تو',
     colour: 'رنگ',
@@ -241,6 +243,7 @@ export const fa: Traduction = {
     yourMove: 'حرکت تو',
     advisedMove: 'حرکت پیشنهادی (شمارهٔ {rang})',
     evaluation: 'ارزیابی: {score}.',
+    expectedLine: 'ادامهٔ مورد انتظار: ⁦{coups}⁩.',
     engineTop: 'در این عمق، موتور آن را نخست می‌گذارد.',
     hintFailed: 'اکنون نمی‌توان راهنمایی را محاسبه کرد.',
     hintTitle: 'بهترین حرکت را از موتور بپرس',
@@ -252,7 +255,11 @@ export const fa: Traduction = {
     usedHint: 'راهنمایی خواستی. بدون امتیاز، مسیر و مأموریت روز، ولی چیزی هم از دست نمی‌دهی.',
     usedTakeback: 'حرکتی را پس گرفتی. بدون امتیاز، مسیر و مأموریت روز، ولی چیزی هم از دست نمی‌دهی.',
     ratedAnnounceFailed: 'این بازی رتبه‌ای نخواهد بود',
+    ratedAnnounceFailedHint:
+      'سرور نتوانست اعلام را ثبت کند. برگرد و بازی را از نو آغاز کن تا به حساب آید.',
     unratedNoOpponent: 'حریف امتیاز اعلام‌شده ندارد.',
+    unratedUnverifiable:
+      'برد با زمان یا با تسلیم رایانه روی صفحه دیده نمی‌شود: راهی برای بررسی‌اش نیست.',
     unratedSetupPosition: 'بازی از وضعیت آغازین شروع نشد.',
     unratedNotAnnounced: 'پیش از آغاز اعلام نشده بود. از صفحهٔ تنظیم دوباره آغازش کن.',
     unratedMismatch: 'با آنچه اعلام شد نمی‌خواند: سطح، زمان یا رنگ عوض شده.',
@@ -264,6 +271,7 @@ export const fa: Traduction = {
     ratedServerLost: 'سرور دیگر پاسخ نمی‌دهد. بازی ادامه دارد، ولی رتبه‌ای نخواهد بود.',
     unratedUnavailable: 'سرویس امتیاز در دسترس نبود. بازی بایگانی شد.',
     unratedUnknown: 'سرور آن را حساب نکرد.',
+    tcMinutes: '{m} دقیقه',
     tcUnlimited: 'بدون محدودیت',
     tcHelp3: 'هر نفر سه دقیقه، بدون افزایش زمان. برای تقویت واکنش.',
     tcHelp5: 'هر نفر پنج دقیقه، بدون افزایش زمان.',
@@ -286,6 +294,9 @@ export const fa: Traduction = {
     leaveTitle: 'بازی در جریان را ترک می‌کنی؟',
     leaveHint: 'به تنظیمات برمی‌گردی تا بازی دیگری شروع کنی.',
     leaveAction: 'ترک بازی',
+    sessionThemes: 'موضوع‌های پلهٔ «{palier}»',
+    ratedSession: 'در جلسهٔ موضوعی در دسترس نیست: این تمرین است.',
+    summarySession: 'جلسهٔ «{theme}»',
   },
 
   live: {
@@ -346,8 +357,25 @@ export const fa: Traduction = {
   },
 
   appariement: {
+    row: 'یافتن حریف',
+    rowDetail: 'کسی که همین حالا دنبال همین زمان است. نیازی به فرستادن پیوند نیست.',
+    rowImpossible: 'جستجو زنده است: زمانی به دقیقه برگزین.',
+    title: 'یافتن حریف',
+    intro: 'زمانی برگزین: با نخستین کسی بازی می‌کنی که همان را می‌جوید.',
+    timeControl: 'زمان مورد جستجو',
+    categoryNote: '{categorie}. اگر هر دو وارد شده باشید ریتینگ‌دار، وگرنه دوستانه.',
+    search: 'جستجو',
     back: 'بازگشت',
+    searching: 'در جستجوی حریف…',
+    searchingHint: 'با زمان ⁦{cadence}⁩. هرچه بیشتر صبر کنی، اختلاف ریتینگ بیشتری پذیرفته می‌شود.',
+    elapsed: 'انتظار: {duree}',
     cancel: 'لغو',
+    found: 'حریف پیدا شد: {pseudo}',
+    errors: {
+      badTimeControl: 'این زمان برای جفت‌یابی سریع در دسترس نیست.',
+      queueFull: 'الان افراد زیادی در جستجو هستند. کمی بعد دوباره امتحان کن.',
+      replaced: 'جستجویت به زبانهٔ دیگری رفت.',
+    },
   },
 
   lichess: {
@@ -459,6 +487,24 @@ export const fa: Traduction = {
     switchTo2d: 'رفتن به 2D',
     contextLost: 'دستگاهت حافظهٔ گرافیکی را پس گرفت. بازی ادامه دارد و چیزی از دست نرفته.',
     backTo2d: 'بازگشت به 2D',
+  },
+
+  vision: {
+    mistakes: '{n} اشتباه',
+    mistakesOne: '{n} اشتباه',
+    intro:
+      'نام یک خانه گفته می‌شود و تو رویش کلیک می‌کنی. سی ثانیه. تا وقتی برای یافتن «f6» باید فکر کنی، آن زمان از محاسبه کم می‌شود.',
+    foundAndAccuracy: 'خانه پیدا شد · دقت {taux}٪',
+    over: 'دور تمام شد.',
+    ready: 'آماده‌ای؟ خانهٔ اول اینجا نمایان می‌شود.',
+    time: 'زمان',
+    found: 'پیداشده',
+    record: 'رکورد',
+    fromBlack: 'دیدن از سمت سیاه',
+    fromBlackHint:
+      'تمرینی دیگر، و همانی که بیشتر وقت‌ها کم است: سمت خودت را از بری، سمت دیگر را هرگز.',
+    noPenalty:
+      'اشتباه از زمان کم نمی‌کند: هدف ساختن واکنش است، نه فشار. سی خانه در سی ثانیه را هدف بگیر.',
   },
 
   next: {
@@ -616,6 +662,33 @@ export const fa: Traduction = {
   confidentialite: {
     notificationsTitle: 'اعلان‌ها',
     deleteTitle: 'حذف حساب تو',
+  },
+
+  horsLigne: {
+    title: 'اتصال نیست',
+    pageNeedsNetwork: 'این صفحه به اتصال نیاز دارد. در این میان می‌توانی از این‌ها استفاده کنی:',
+    stillWorks: 'آنچه بدون اتصال کار می‌کند',
+    retry: 'تلاش دوباره',
+    ratedNeedsNetwork: 'بازی‌های ریتینگ‌دار به اتصال نیاز دارند.',
+    engineTakesOver: 'اتصال نیست: رایانه با موتور دستگاه خودت ادامه می‌دهد.',
+    settingTitle: 'بدون اتصال',
+    settingBlurb: 'درس‌ها، گشایش‌هایت و بازی با رایانه، حتی در قطار.',
+    ready: 'آماده',
+    downloading: 'در حال دریافت… {n}٪',
+    failed: 'دریافت متوقف شد. دوباره امتحان کن.',
+    download: 'دریافت',
+    downloadSize: 'دریافت ({mo} مگابایت)',
+  },
+
+  installDesktop: {
+    title: 'روی رایانه‌ات',
+    intro:
+      'نمادی روی میزکار و پنجره‌ای جدا، بدون زبانه و نوار نشانی. چیزی برای دریافت نیست: همان سایت است.',
+    button: 'نصب روی این رایانه',
+    done: 'نصب شد: Le Coup Parfait روی میزکار منتظر توست.',
+    chrome: '‏Chrome یا Edge: روی نماد نصب در انتهای نوار نشانی کلیک کن.',
+    safari: '‏Safari در Mac: فهرست File و سپس «Add to Dock».',
+    firefox: '‏Firefox نمی‌تواند سایت نصب کند: این صفحه را در Chrome یا Edge باز کن.',
   },
 
   install: {
@@ -832,10 +905,38 @@ export const fa: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · ⁦−{n}⁩ واحد از شانس برد',
     best: 'بهترین',
+    listenWhy: 'بشنو چرا ⁦{coup}⁩',
+    listenExplanationOf: 'شنیدن توضیح ⁦{coup}⁩',
+    playInstead: '⁦{coup}⁩: این بهتر است',
+    notReplayable: 'این حرکت را در این وضعیت نمی‌توان تکرار کرد.',
+    notReplayableHint: 'توضیح دادنش فقط حدس زدن است.',
+    placeholder:
+      'حالت تفسیر روشن است. پس از هر حرکت می‌بینی چه می‌شد بازی کرد: سه گزینهٔ برتر و دلیل هر کدام.',
+    staleBefore: 'دربارهٔ حرکت تو',
+    staleAfter: '– از آن زمان وضعیت عوض شده است.',
+    check: 'کیش',
+    mate: 'مات',
+    review: 'دوباره نگاه کن',
+    analysing: 'در حال تحلیل حرکت…',
+    muteVoice: 'بی‌صدا کردن',
+    unmuteVoice: 'روشن کردن صدا',
+    replayFull: 'شنیدن دوبارهٔ توضیح کامل',
+    replay: 'شنیدن دوبارهٔ توضیح',
+    hideBestMove: 'پنهان کردن حرکت پیشنهادی روی صفحه',
+    showBestMove: 'نمایش حرکت پیشنهادی روی صفحه',
+    bestMoveAria: 'نمایش حرکت پیشنهادی',
+    resume: 'ادامهٔ بازی',
+    pauseToRead: 'توقف برای خواندن',
     resumeShort: 'ادامه',
+    pauseShort: 'توقف',
     whatYouCouldPlay: 'آنچه می‌توانستی بازی کنی',
     played: 'بازی‌شده',
+    yourMoveBest: 'حرکت تو: بهترین',
+    nothingBetter: 'موتور چیز بهتری نداشت.',
+    disable: 'خاموش کردن حالت تفسیر',
+    toggleTitle: 'تفسیر زندهٔ هر حرکت',
     mode: 'حالت تفسیر',
   },
 
@@ -851,8 +952,33 @@ export const fa: Traduction = {
   },
 
   legend: {
+    aria: 'معنی پیکان‌ها',
+    safeWins: 'مهره به دست می‌آوری',
+    safeWinsTitle: 'این حرکت بیش از خطرش سود دارد.',
+    safeSquare: 'خانهٔ امن',
+    safeSquareTitle: 'مهره آنجا زیر حمله نیست، یا دفاع شده است.',
+    evenTrade: 'تعویض برابر',
+    evenTradeTitle: 'همان‌قدر که می‌گیری از دست می‌دهی.',
+    losesPiece: 'مهره را از دست می‌دهی',
+    losesPieceTitle: 'مهره آنجا بدون جبران کافی گرفته می‌شود.',
     played: 'حرکت تو',
+    playedTitle: 'حرکتی که همین حالا بازی کردی.',
+    playedBad: 'حرکت تو (اشتباه)',
+    playedBadTitle: 'حرکت بازی‌شده: موتور آن را آشکارا بدتر می‌داند.',
+    best: 'این بهتر است',
+    bestTitle: 'آنچه باید در وضعیت قبلی به جای حرکتت بازی می‌شد.',
     hint: 'راهنمایی',
+    hintTitle: 'حرکتی که راهنما پیشنهاد می‌کند.',
+    look: 'اینجا را ببین',
+    lookTitle: 'آنچه مربی نشانت می‌دهد.',
+    danger: 'تهدید',
+    dangerTitle: 'حرکتی از حریف که باید مراقبش بود.',
+    solution: 'پاسخ',
+    solutionTitle: 'حرکت مورد انتظار.',
+    yourMoveNamed: '⁦{coup}⁩: حرکت تو',
+    insteadNamed: '⁦{coup}⁩: به جای حرکت تو',
+    playedNamed: '⁦{coup}⁩: حرکت بازی‌شده',
+    mistakeNamed: '⁦{coup}⁩: اشتباه',
   },
 
   learn: {
@@ -1026,6 +1152,7 @@ export const fa: Traduction = {
 
   listen: {
     title: 'شنیدن برنامه',
+    pause: 'توقف',
     nextLesson: 'درس بعد',
   },
 
@@ -1036,6 +1163,7 @@ export const fa: Traduction = {
     whiteToPlay: 'نوبت سفید',
     blackToPlay: 'نوبت سیاه',
     next: 'معمای بعدی',
+    retry: 'تلاش دوباره',
     showSolution: 'نمایش راه‌حل',
     themes: 'موضوع‌ها',
     streak: 'پیاپی',
@@ -1519,6 +1647,24 @@ export const fa: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} به بازی پیوست.',
+      disconnected: 'اتصال {name} قطع شد.',
+      declined: '{name} نمی‌خواهد بازی کند. بازی لغو شد.',
+      left: '{name} بازی را ترک کرد.',
+      drawDeclined: 'تساوی رد شد.',
+      takeback: 'حرکت پس گرفته شد.',
+      hint: '{name} از موتور راهنمایی خواست.',
+      hintSomeone: 'کسی از موتور راهنمایی خواست.',
+      noShow: '{name} صبر نکرد. بازی لغو شد.',
+      notReconnected: '{name} دوباره وصل نشد.',
+      idleAborted: 'کسی حرکتی نکرد: بازی لغو شد.',
+      aborted: 'بازی لغو شد.',
+      restarting: 'سرور دوباره راه‌اندازی می‌شود؛ بازی تا لحظه‌ای دیگر ادامه می‌یابد.',
+    },
+  },
+
   notifications: {
     title: 'اعلان‌ها',
     thisDeviceOnly: 'فقط روی این دستگاه.',
@@ -1665,6 +1811,7 @@ export const fa: Traduction = {
     noLeds: 'این صفحه چراغ ندارد: خانه‌هایی که باید درست شوند اینجا نوشته می‌شوند.',
     toFix: 'برای اصلاح',
     pieceInHand: 'مهره در دست',
+    ready: 'آماده',
   },
 
   homeIn: {
@@ -2368,6 +2515,10 @@ export const fa: Traduction = {
     lessonNotFound: 'درس پیدا نشد',
   },
 
+  crash: {
+    retry: 'تلاش دوباره',
+  },
+
   bits: {
     challengeFrom: '{pseudo} تو را به مبارزه می‌طلبد',
     paste: 'چسباندن',
@@ -2492,6 +2643,7 @@ export const fa: Traduction = {
     statusStalemate: 'پات',
     filterAll: 'همه',
     filterOnline: 'آنلاین',
+    search: 'جستجو',
     online: 'آنلاین',
     gamesCount: '{n} بازی',
     password: 'گذرواژه',
@@ -2504,6 +2656,8 @@ export const fa: Traduction = {
 
   parts: {
     checkmate: 'مات',
+    evenTrade: 'تعویض برابر',
+    safeSquare: 'خانهٔ امن',
   },
 
   common: {

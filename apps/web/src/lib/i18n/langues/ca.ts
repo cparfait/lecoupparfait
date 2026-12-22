@@ -210,6 +210,8 @@ export const ca: Traduction = {
     styleEngineHint: 'El més fort del món, limitat al nivell triat',
     styleHumanNote: "Maia s'equivoca com la gent s'equivoca de veritat en aquest nivell.",
     styleEngineNote: 'Stockfish juga amb precisió i de cop fa una jugada fluixa.',
+    styleOutOfRange:
+      "Maia ha après de partides humanes entre {min} i {max} Elo i no juga fora d'aquest marge: al nivell {niveau} juga Stockfish. Per enfrontar-te a Maia, tria un nivell entre {premier} i {dernier}.",
     step2: 'El teu color i el ritme de joc',
     yourColour: 'El teu color',
     colour: 'Color',
@@ -244,6 +246,7 @@ export const ca: Traduction = {
     yourMove: 'La teva jugada',
     advisedMove: 'Jugada suggerida (núm. {rang})',
     evaluation: 'Avaluació: {score}.',
+    expectedLine: 'Continuació esperada: {coups}.',
     engineTop: 'El motor la posa primera a aquesta profunditat.',
     hintFailed: 'Ara mateix no es pot calcular cap pista.',
     hintTitle: 'Demanar la millor jugada al motor',
@@ -257,7 +260,11 @@ export const ca: Traduction = {
     usedTakeback:
       'has desfet una jugada. Sense puntuació, carrera ni missió del dia, però no perds res.',
     ratedAnnounceFailed: 'aquesta partida no puntuarà',
+    ratedAnnounceFailedHint:
+      "El servidor no ha pogut registrar l'anunci. Torna enrere i recomença la partida perquè compti.",
     unratedNoOpponent: 'el rival no té cap Elo anunciat.',
+    unratedUnverifiable:
+      "una victòria per temps o per abandonament de l'ordinador no es veu al tauler: res no permet comprovar-la.",
     unratedSetupPosition: 'la partida no ha començat des de la posició inicial.',
     unratedNotAnnounced:
       "no s'havia anunciat abans de començar. Torna-la a llançar des de la configuració.",
@@ -270,6 +277,7 @@ export const ca: Traduction = {
     ratedServerLost: 'El servidor ha deixat de respondre. La partida continua, però no puntuarà.',
     unratedUnavailable: 'el servei de puntuació no estava disponible. La partida queda arxivada.',
     unratedUnknown: "el servidor no l'ha comptada.",
+    tcMinutes: '{m} min',
     tcUnlimited: 'Sense límit',
     tcHelp3: 'Tres minuts cadascú, sense increment. Per als reflexos.',
     tcHelp5: 'Cinc minuts cadascú, sense increment.',
@@ -292,6 +300,9 @@ export const ca: Traduction = {
     leaveTitle: 'Sortir de la partida en curs?',
     leaveHint: 'Tornes a la configuració per començar-ne una altra.',
     leaveAction: 'Sortir de la partida',
+    sessionThemes: 'Temes per al nivell «{palier}»',
+    ratedSession: 'No disponible en una sessió temàtica: és entrenament.',
+    summarySession: 'Sessió «{theme}»',
   },
 
   live: {
@@ -352,8 +363,26 @@ export const ca: Traduction = {
   },
 
   appariement: {
+    row: 'Troba un rival',
+    rowDetail: 'Algú que busca el mateix ritme, ara mateix. Cap enllaç per enviar.',
+    rowImpossible: 'La cerca és en temps real: tria un ritme en minuts.',
+    title: 'Troba un rival',
+    intro: 'Tria un ritme: jugaràs amb la primera persona que busqui el mateix.',
+    timeControl: 'Ritme que cal buscar',
+    categoryNote: '{categorie}. Puntuada si tots dos heu iniciat la sessió; si no, amistosa.',
+    search: 'Cerca',
     back: 'Enrere',
+    searching: "S'està buscant un rival…",
+    searchingHint:
+      'A {cadence}. Com més esperis, més gran serà la diferència de puntuació acceptada.',
+    elapsed: 'Espera: {duree}',
     cancel: 'Cancel·lar',
+    found: 'Rival trobat: {pseudo}',
+    errors: {
+      badTimeControl: "Aquest ritme no està disponible per a l'aparellament ràpid.",
+      queueFull: "Ara mateix hi ha massa gent buscant. Torna-ho a provar d'aquí a un moment.",
+      replaced: 'La teva cerca ha passat a una altra pestanya.',
+    },
   },
 
   lichess: {
@@ -470,6 +499,24 @@ export const ca: Traduction = {
     contextLost:
       "El dispositiu ha recuperat la memòria gràfica. La partida continua: no s'ha perdut res.",
     backTo2d: 'Torna a 2D',
+  },
+
+  vision: {
+    mistakes: 'Errors: {n}',
+    mistakesOne: 'Errors: {n}',
+    intro:
+      "S'anuncia una casella i hi fas clic. Trenta segons. Mentre hagis de pensar per trobar «f6», aquest temps el treus del càlcul.",
+    foundAndAccuracy: 'caselles trobades · {taux} % de precisió',
+    over: "S'ha acabat la ronda.",
+    ready: 'Tot a punt? La primera casella apareixerà aquí.',
+    time: 'Temps',
+    found: 'Trobades',
+    record: 'Rècord',
+    fromBlack: 'Mira-ho des de les negres',
+    fromBlackHint:
+      "Un altre exercici, i el que falta més sovint: el teu costat te'l saps de memòria, l'altre mai.",
+    noPenalty:
+      'Un error no treu temps: es tracta de crear un reflex, no de fer pressió. Apunta a trenta caselles en trenta segons.',
   },
 
   next: {
@@ -629,6 +676,33 @@ export const ca: Traduction = {
   confidentialite: {
     notificationsTitle: 'Notificacions',
     deleteTitle: 'Eliminar el teu compte',
+  },
+
+  horsLigne: {
+    title: 'Sense connexió',
+    pageNeedsNetwork: 'Aquesta pàgina en necessita. Mentrestant, pots fer servir:',
+    stillWorks: 'Què funciona sense connexió',
+    retry: 'Torna-ho a provar',
+    ratedNeedsNetwork: 'Les partides puntuades necessiten connexió.',
+    engineTakesOver: "Sense connexió: l'ordinador continua amb el motor del teu dispositiu.",
+    settingTitle: 'Sense connexió',
+    settingBlurb: "Lliçons, les teves obertures i partides contra l'ordinador, fins i tot al tren.",
+    ready: 'A punt',
+    downloading: "S'està baixant… {n} %",
+    failed: "La baixada s'ha aturat. Torna-ho a provar.",
+    download: 'Baixa',
+    downloadSize: 'Baixa ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Al teu ordinador',
+    intro:
+      "Una icona a l'escriptori i una finestra pròpia, sense pestanyes ni barra d'adreces. No cal baixar res: és el mateix lloc.",
+    button: 'Instal·la en aquest ordinador',
+    done: "Instal·lat: Le Coup Parfait t'espera a l'escriptori.",
+    chrome: "Chrome o Edge: fes clic a la icona d'instal·lació, a la dreta de la barra d'adreces.",
+    safari: 'Safari al Mac: menú Fitxer i després «Afegeix al Dock».',
+    firefox: 'Firefox no pot instal·lar un lloc: obre aquesta pàgina a Chrome o Edge.',
   },
 
   install: {
@@ -853,10 +927,38 @@ export const ca: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} pts de probabilitat de guanyar',
     best: 'millor',
+    listenWhy: 'Escolta per què {coup}',
+    listenExplanationOf: "Escolta l'explicació de {coup}",
+    playInstead: '{coup}: millor aquesta',
+    notReplayable: 'Aquesta jugada no es pot repetir en aquesta posició.',
+    notReplayableHint: 'Explicar-la seria inventar.',
+    placeholder:
+      'El mode comentat està activat. Després de cada jugada veuràs què podies jugar, amb les tres millors opcions i el motiu.',
+    staleBefore: 'Sobre la teva jugada',
+    staleAfter: ": la posició ha canviat des d'aleshores.",
+    check: 'Escac',
+    mate: 'Mat',
+    review: 'Torna-ho a mirar',
+    analysing: "S'està analitzant la jugada…",
+    muteVoice: 'Silencia la veu',
+    unmuteVoice: 'Activa la veu',
+    replayFull: "Torna a escoltar l'explicació completa",
+    replay: "Torna a escoltar l'explicació",
+    hideBestMove: 'Amaga al tauler la jugada suggerida',
+    showBestMove: 'Mostra al tauler la jugada suggerida',
+    bestMoveAria: 'Mostra la jugada suggerida',
+    resume: 'Reprèn la partida',
+    pauseToRead: 'Pausa per llegir',
     resumeShort: 'Reprendre',
+    pauseShort: 'Pausa',
     whatYouCouldPlay: 'El que podies haver jugat',
     played: 'jugada',
+    yourMoveBest: 'La teva jugada: la millor',
+    nothingBetter: 'El motor no tenia res millor.',
+    disable: 'Desactiva el mode comentat',
+    toggleTitle: 'Comenta cada jugada en directe',
     mode: 'Mode comentari',
   },
 
@@ -872,8 +974,33 @@ export const ca: Traduction = {
   },
 
   legend: {
+    aria: 'Què volen dir les fletxes',
+    safeWins: 'Guanyes material',
+    safeWinsTitle: 'Aquesta jugada guanya més del que arrisca.',
+    safeSquare: 'Casella segura',
+    safeSquareTitle: 'Allà la peça no està atacada, o està defensada.',
+    evenTrade: 'Canvi igualat',
+    evenTradeTitle: 'Perds tant com captures.',
+    losesPiece: 'Perds la peça',
+    losesPieceTitle: 'La peça seria capturada sense prou compensació.',
     played: 'La teva jugada',
+    playedTitle: 'La jugada que acabes de fer.',
+    playedBad: 'La teva jugada (error)',
+    playedBadTitle: 'La jugada feta: el motor la considera clarament pitjor.',
+    best: 'Millor aquesta',
+    bestTitle: 'El que calia jugar en lloc de la teva jugada, a la posició anterior.',
     hint: 'Pista',
+    hintTitle: 'La jugada que suggereix la pista.',
+    look: 'Per mirar',
+    lookTitle: "El que et mostra l'entrenador.",
+    danger: 'Amenaça',
+    dangerTitle: 'Una jugada del rival que cal vigilar.',
+    solution: 'La solució',
+    solutionTitle: 'La jugada esperada.',
+    yourMoveNamed: '{coup}: la teva jugada',
+    insteadNamed: '{coup}: en lloc de la teva jugada',
+    playedNamed: '{coup}: la jugada feta',
+    mistakeNamed: '{coup}: error',
   },
 
   learn: {
@@ -1049,6 +1176,7 @@ export const ca: Traduction = {
 
   listen: {
     title: 'Escoltar el programa',
+    pause: 'Pausa',
     nextLesson: 'Lliçó següent',
   },
 
@@ -1059,6 +1187,7 @@ export const ca: Traduction = {
     whiteToPlay: 'Juguen blanques',
     blackToPlay: 'Juguen negres',
     next: 'Problema següent',
+    retry: 'Torna-ho a provar',
     showSolution: 'Mostrar la solució',
     themes: 'Temes',
     streak: 'Ratxa',
@@ -1550,6 +1679,24 @@ export const ca: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: "{name} s'ha unit a la partida.",
+      disconnected: "{name} s'ha desconnectat.",
+      declined: "{name} no vol jugar. La partida s'anul·la.",
+      left: '{name} ha deixat la partida.',
+      drawDeclined: 'Taules rebutjades.',
+      takeback: 'Jugada desfeta.',
+      hint: '{name} ha demanat una pista al motor.',
+      hintSomeone: 'Algú ha demanat una pista al motor.',
+      noShow: "{name} no s'ha esperat. La partida s'anul·la.",
+      notReconnected: "{name} no s'ha tornat a connectar.",
+      idleAborted: "Ningú no ha jugat: la partida s'anul·la.",
+      aborted: 'Partida anul·lada.',
+      restarting: "El servidor es reinicia; la partida continuarà d'aquí a un moment.",
+    },
+  },
+
   notifications: {
     title: 'Notificacions',
     thisDeviceOnly: 'Només en aquest dispositiu.',
@@ -1698,6 +1845,7 @@ export const ca: Traduction = {
     noLeds: 'Aquest tauler no té llums: les caselles per corregir surten aquí.',
     toFix: 'Per corregir',
     pieceInHand: 'Peça a la mà',
+    ready: 'A punt',
   },
 
   homeIn: {
@@ -2412,6 +2560,10 @@ export const ca: Traduction = {
     lessonNotFound: "No s'ha trobat la lliçó",
   },
 
+  crash: {
+    retry: 'Torna-ho a provar',
+  },
+
   bits: {
     challengeFrom: '{pseudo} et desafia a una partida',
     paste: 'Enganxar',
@@ -2538,6 +2690,7 @@ export const ca: Traduction = {
     statusStalemate: 'Ofegat',
     filterAll: 'Tots',
     filterOnline: 'En línia',
+    search: 'Cerca',
     online: 'en línia',
     gamesCount: '{n} partides',
     password: 'Contrasenya',
@@ -2550,6 +2703,8 @@ export const ca: Traduction = {
 
   parts: {
     checkmate: 'Escac i mat',
+    evenTrade: 'Canvi igualat',
+    safeSquare: 'Casella segura',
   },
 
   common: {

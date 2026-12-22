@@ -236,6 +236,8 @@ export const sv: Traduction = {
     styleEngineHint: 'Den starkaste i världen, dämpad till vald nivå',
     styleHumanNote: 'Maia gör fel på samma sätt som människor verkligen gör på den nivån.',
     styleEngineNote: 'Stockfish spelar exakt och gör sedan plötsligt ett svagt drag.',
+    styleOutOfRange:
+      'Maia har lärt sig av mänskliga partier mellan {min} och {max} Elo och spelar inte utanför det: på nivå {niveau} spelar Stockfish. För att möta Maia, välj en nivå mellan {premier} och {dernier}.',
     step2: 'Din färg och betänketiden',
     yourColour: 'Din färg',
     colour: 'Färg',
@@ -270,6 +272,7 @@ export const sv: Traduction = {
     yourMove: 'Ditt drag',
     advisedMove: 'Föreslaget drag (nr {rang})',
     evaluation: 'Värdering: {score}.',
+    expectedLine: 'Väntad fortsättning: {coups}.',
     engineTop: 'Motorn sätter det först på det här djupet.',
     hintFailed: 'Det går inte att räkna ut ett tips just nu.',
     hintTitle: 'Fråga motorn om bästa draget',
@@ -283,7 +286,11 @@ export const sv: Traduction = {
     usedTakeback:
       'du tog tillbaka ett drag. Ingen rating, karriär eller dagsuppgift, men du förlorar inget heller.',
     ratedAnnounceFailed: 'det här partiet blir inte ratat',
+    ratedAnnounceFailedHint:
+      'Servern kunde inte registrera anmälan. Gå tillbaka och starta om partiet så att det räknas.',
     unratedNoOpponent: 'motståndaren har ingen angiven rating.',
+    unratedUnverifiable:
+      'en vinst på tid eller för att datorn ger upp syns inte på brädet: den går inte att kontrollera.',
     unratedSetupPosition: 'partiet började inte från utgångsställningen.',
     unratedNotAnnounced: 'det var inte anmält före start. Starta om från inställningarna.',
     unratedMismatch: 'det stämmer inte med anmälan: nivå, betänketid eller färg ändrades.',
@@ -295,6 +302,7 @@ export const sv: Traduction = {
     ratedServerLost: 'Servern svarar inte längre. Partiet fortsätter men räknas inte för rating.',
     unratedUnavailable: 'ratingtjänsten var inte tillgänglig. Partiet är sparat.',
     unratedUnknown: 'servern räknade det inte.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Utan gräns',
     tcHelp3: 'Tre minuter var, utan tillägg. För reflexerna.',
     tcHelp5: 'Fem minuter var, utan tillägg.',
@@ -317,6 +325,9 @@ export const sv: Traduction = {
     leaveTitle: 'Lämna det pågående partiet?',
     leaveHint: 'Du kommer tillbaka till inställningarna för att starta ett nytt.',
     leaveAction: 'Lämna partiet',
+    sessionThemes: 'Teman för nivån ”{palier}”',
+    ratedSession: 'Inte tillgängligt i ett temapass: det är träning.',
+    summarySession: 'Pass ”{theme}”',
   },
 
   live: {
@@ -377,8 +388,25 @@ export const sv: Traduction = {
   },
 
   appariement: {
+    row: 'Hitta motståndare',
+    rowDetail: 'Någon som söker samma betänketid just nu. Ingen länk att skicka.',
+    rowImpossible: 'Sökningen sker i realtid: välj en betänketid i minuter.',
+    title: 'Hitta motståndare',
+    intro: 'Välj en betänketid: du möter den första som söker samma.',
+    timeControl: 'Betänketid att söka',
+    categoryNote: '{categorie}. Rankat om ni båda är inloggade, annars vänskapligt.',
+    search: 'Sök',
     back: 'Tillbaka',
+    searching: 'Söker motståndare…',
+    searchingHint: 'Med {cadence}. Ju längre du väntar, desto större ratingskillnad godtas.',
+    elapsed: 'Väntetid: {duree}',
     cancel: 'Avbryt',
+    found: 'Motståndare hittad: {pseudo}',
+    errors: {
+      badTimeControl: 'Den här betänketiden finns inte för snabbparning.',
+      queueFull: 'För många söker just nu. Försök igen om en stund.',
+      replaced: 'Din sökning flyttades till en annan flik.',
+    },
   },
 
   lichess: {
@@ -493,6 +521,24 @@ export const sv: Traduction = {
     switchTo2d: 'Byt till 2D',
     contextLost: 'Enheten tog tillbaka grafikminnet. Partiet fortsätter, inget är förlorat.',
     backTo2d: 'Tillbaka till 2D',
+  },
+
+  vision: {
+    mistakes: '{n} misstag',
+    mistakesOne: '{n} misstag',
+    intro:
+      'En ruta ropas upp och du klickar på den. Trettio sekunder. Så länge du måste fundera på var ”f6” ligger tas den tiden från kalkylen.',
+    foundAndAccuracy: 'rutor hittade · {taux} % precision',
+    over: 'Omgången är slut.',
+    ready: 'Redo? Den första rutan visas här.',
+    time: 'Tid',
+    found: 'Hittade',
+    record: 'Rekord',
+    fromBlack: 'Se från svarts sida',
+    fromBlackHint:
+      'En annan övning, och den som oftast saknas: din egen sida kan du utantill, den andra aldrig.',
+    noPenalty:
+      'Ett misstag kostar ingen tid: målet är en reflex, inte stress. Sikta på trettio rutor på trettio sekunder.',
   },
 
   next: {
@@ -651,6 +697,33 @@ export const sv: Traduction = {
   confidentialite: {
     notificationsTitle: 'Aviseringar',
     deleteTitle: 'Radera ditt konto',
+  },
+
+  horsLigne: {
+    title: 'Ingen anslutning',
+    pageNeedsNetwork: 'Den här sidan behöver en. Under tiden kan du använda:',
+    stillWorks: 'Det som fungerar offline',
+    retry: 'Försök igen',
+    ratedNeedsNetwork: 'Rankade partier kräver anslutning.',
+    engineTakesOver: 'Ingen anslutning: datorn fortsätter med motorn i din enhet.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lektioner, dina öppningar och partier mot datorn, även på tåget.',
+    ready: 'Klart',
+    downloading: 'Laddar ner… {n} %',
+    failed: 'Nedladdningen avbröts. Försök igen.',
+    download: 'Ladda ner',
+    downloadSize: 'Ladda ner ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'På din dator',
+    intro:
+      'En ikon på skrivbordet och ett eget fönster, utan flikar och adressfält. Inget att ladda ner: det är samma sajt.',
+    button: 'Installera på den här datorn',
+    done: 'Installerat: Le Coup Parfait väntar på skrivbordet.',
+    chrome: 'Chrome eller Edge: klicka på installationsikonen till höger i adressfältet.',
+    safari: 'Safari på Mac: Arkivmenyn, sedan ”Lägg till i Dock”.',
+    firefox: 'Firefox kan inte installera en sajt: öppna sidan i Chrome eller Edge.',
   },
 
   install: {
@@ -899,10 +972,38 @@ export const sv: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} p vinstchans',
     best: 'bäst',
+    listenWhy: 'Lyssna på varför {coup}',
+    listenExplanationOf: 'Lyssna på förklaringen av {coup}',
+    playInstead: '{coup} – hellre det här',
+    notReplayable: 'Draget kan inte spelas om i den här ställningen.',
+    notReplayableHint: 'En förklaring vore bara en gissning.',
+    placeholder:
+      'Kommentarsläget är på. Efter varje drag ser du vad du kunde ha spelat: de tre bästa alternativen och varför.',
+    staleBefore: 'Om ditt drag',
+    staleAfter: '– ställningen har ändrats sedan dess.',
+    check: 'Schack',
+    mate: 'Matt',
+    review: 'Titta igen',
+    analysing: 'Analyserar draget…',
+    muteVoice: 'Stäng av rösten',
+    unmuteVoice: 'Slå på rösten',
+    replayFull: 'Hör hela förklaringen igen',
+    replay: 'Hör förklaringen igen',
+    hideBestMove: 'Dölj föreslaget drag på brädet',
+    showBestMove: 'Visa föreslaget drag på brädet',
+    bestMoveAria: 'Visa föreslaget drag',
+    resume: 'Fortsätt partiet',
+    pauseToRead: 'Pausa för att läsa',
     resumeShort: 'Fortsätt',
+    pauseShort: 'Paus',
     whatYouCouldPlay: 'Vad du kunde ha spelat',
     played: 'spelat',
+    yourMoveBest: 'Ditt drag – det bästa',
+    nothingBetter: 'Motorn hade inget bättre.',
+    disable: 'Stäng av kommentarsläget',
+    toggleTitle: 'Kommentera varje drag live',
     mode: 'Kommentarläge',
   },
 
@@ -921,8 +1022,33 @@ export const sv: Traduction = {
   },
 
   legend: {
+    aria: 'Vad pilarna betyder',
+    safeWins: 'Du vinner material',
+    safeWinsTitle: 'Draget vinner mer än det riskerar.',
+    safeSquare: 'Säker ruta',
+    safeSquareTitle: 'Där är pjäsen inte hotad, eller så är den garderad.',
+    evenTrade: 'Jämnt byte',
+    evenTradeTitle: 'Du förlorar lika mycket som du slår.',
+    losesPiece: 'Du förlorar pjäsen',
+    losesPieceTitle: 'Pjäsen skulle slås utan tillräcklig kompensation.',
     played: 'Ditt drag',
+    playedTitle: 'Draget du just spelade.',
+    playedBad: 'Ditt drag (misstag)',
+    playedBadTitle: 'Det spelade draget: motorn bedömer det som klart sämre.',
+    best: 'Hellre det här',
+    bestTitle: 'Vad du borde ha spelat i stället för ditt drag, i föregående ställning.',
     hint: 'Ledtråd',
+    hintTitle: 'Draget som tipset föreslår.',
+    look: 'Titta här',
+    lookTitle: 'Det som tränaren visar dig.',
+    danger: 'Hot',
+    dangerTitle: 'Ett motståndardrag att se upp med.',
+    solution: 'Lösningen',
+    solutionTitle: 'Det väntade draget.',
+    yourMoveNamed: '{coup} – ditt drag',
+    insteadNamed: '{coup} – i stället för ditt drag',
+    playedNamed: '{coup} – det spelade draget',
+    mistakeNamed: '{coup} – misstag',
   },
 
   learn: {
@@ -1109,6 +1235,7 @@ export const sv: Traduction = {
 
   listen: {
     title: 'Lyssna på kursen',
+    pause: 'Paus',
     previousLesson: 'Föregående lektion',
     nextLesson: 'Nästa lektion',
   },
@@ -1638,6 +1765,24 @@ export const sv: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} har anslutit till partiet.',
+      disconnected: '{name} har tappat anslutningen.',
+      declined: '{name} vill inte spela. Partiet är inställt.',
+      left: '{name} har lämnat partiet.',
+      drawDeclined: 'Remi avböjd.',
+      takeback: 'Drag ångrat.',
+      hint: '{name} bad motorn om ett tips.',
+      hintSomeone: 'Någon bad motorn om ett tips.',
+      noShow: '{name} stannade inte. Partiet är inställt.',
+      notReconnected: '{name} kom inte tillbaka.',
+      idleAborted: 'Ingen drog: partiet är inställt.',
+      aborted: 'Partiet är inställt.',
+      restarting: 'Servern startar om; partiet fortsätter strax.',
+    },
+  },
+
   notifications: {
     title: 'Aviseringar',
     thisDeviceOnly: 'Bara på den här enheten.',
@@ -1785,6 +1930,7 @@ export const sv: Traduction = {
     noLeds: 'Brädet har inga lampor: rutorna att rätta står här.',
     toFix: 'Att rätta',
     pieceInHand: 'Pjäs i handen',
+    ready: 'Klart',
   },
 
   homeIn: {
@@ -2623,6 +2769,7 @@ export const sv: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Alla',
     filterOnline: 'Online',
+    search: 'Sök',
     online: 'online',
     gamesCount: '{n} partier',
     password: 'Lösenord',
@@ -2635,6 +2782,8 @@ export const sv: Traduction = {
 
   parts: {
     checkmate: 'Schackmatt',
+    evenTrade: 'Jämnt byte',
+    safeSquare: 'Säker ruta',
   },
 
   common: {

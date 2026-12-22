@@ -209,6 +209,8 @@ export const is: Traduction = {
     styleEngineHint: 'Sú sterkasta í heimi, stillt niður á valið stig',
     styleHumanNote: 'Maia gerir þau mistök sem fólk gerir í raun á þessu stigi.',
     styleEngineNote: 'Stockfish teflir nákvæmt og leikur svo skyndilega veikum leik.',
+    styleOutOfRange:
+      'Maia lærði af skákum fólks á bilinu {min} til {max} Elo og teflir ekki utan þess: á stigi {niveau} teflir Stockfish. Veldu stig á milli {premier} og {dernier} til að mæta Maiu.',
     step2: 'Liturinn þinn og umhugsunartíminn',
     yourColour: 'Liturinn þinn',
     colour: 'Litur',
@@ -242,6 +244,7 @@ export const is: Traduction = {
     yourMove: 'Þinn leikur',
     advisedMove: 'Ráðlagður leikur (nr. {rang})',
     evaluation: 'Mat: {score}.',
+    expectedLine: 'Væntanlegt framhald: {coups}.',
     engineTop: 'Vélin setur hann fremst á þessu dýpi.',
     hintFailed: 'Ekki er hægt að reikna vísbendingu núna.',
     hintTitle: 'Spyrja vélina um besta leikinn',
@@ -254,7 +257,11 @@ export const is: Traduction = {
     usedTakeback:
       'þú tókst leik til baka. Engin stig, ferill eða dagsverk, en þú tapar engu heldur.',
     ratedAnnounceFailed: 'þessi skák verður ekki til stiga',
+    ratedAnnounceFailedHint:
+      'Þjónninn gat ekki skráð tilkynninguna. Farðu til baka og byrjaðu skákina aftur svo hún teljist með.',
     unratedNoOpponent: 'mótherjinn hefur engin uppgefin stig.',
+    unratedUnverifiable:
+      'sigur á tíma eða vegna uppgjafar tölvunnar sést ekki á borðinu: ekkert getur staðfest hann.',
     unratedSetupPosition: 'skákin hófst ekki úr upphafsstöðu.',
     unratedNotAnnounced: 'hún var ekki tilkynnt fyrir upphaf. Byrjaðu aftur úr stillingunum.',
     unratedMismatch: 'hún passar ekki við tilkynninguna: stig, tími eða litur breyttist.',
@@ -266,6 +273,7 @@ export const is: Traduction = {
     ratedServerLost: 'Þjónninn svarar ekki lengur. Skákin heldur áfram en verður ekki til stiga.',
     unratedUnavailable: 'stigaþjónustan var ekki tiltæk. Skákin er geymd.',
     unratedUnknown: 'þjónninn taldi hana ekki.',
+    tcMinutes: '{m} mín.',
     tcUnlimited: 'Ótakmarkað',
     tcHelp3: 'Þrjár mínútur á mann, engin viðbót. Fyrir viðbragðið.',
     tcHelp5: 'Fimm mínútur á mann, engin viðbót.',
@@ -288,6 +296,9 @@ export const is: Traduction = {
     leaveTitle: 'Yfirgefa skákina sem er í gangi?',
     leaveHint: 'Þú ferð aftur í stillingarnar til að hefja nýja.',
     leaveAction: 'Yfirgefa skákina',
+    sessionThemes: 'Þemu fyrir þrepið „{palier}“',
+    ratedSession: 'Ekki í boði í þemaæfingu: þetta er æfing.',
+    summarySession: 'Æfing „{theme}“',
   },
 
   live: {
@@ -348,8 +359,25 @@ export const is: Traduction = {
   },
 
   appariement: {
+    row: 'Finna andstæðing',
+    rowDetail: 'Einhver sem leitar að sömu tímamörkum núna. Enginn hlekkur til að senda.',
+    rowImpossible: 'Leitin fer fram í rauntíma: veldu tímamörk í mínútum.',
+    title: 'Finna andstæðing',
+    intro: 'Veldu tímamörk: þú teflir við fyrstu manneskjuna sem leitar að þeim sömu.',
+    timeControl: 'Tímamörk til að leita að',
+    categoryNote: '{categorie}. Stigaskák ef þið eruð bæði innskráð, annars vináttuskák.',
+    search: 'Leita',
     back: 'Til baka',
+    searching: 'Leita að andstæðingi…',
+    searchingHint: 'Með {cadence}. Því lengur sem þú bíður, því meiri stigamunur er samþykktur.',
+    elapsed: 'Bið: {duree}',
     cancel: 'Hætta við',
+    found: 'Andstæðingur fundinn: {pseudo}',
+    errors: {
+      badTimeControl: 'Þessi tímamörk eru ekki í boði í hraðpörun.',
+      queueFull: 'Of margir leita núna. Reyndu aftur eftir augnablik.',
+      replaced: 'Leitin þín fluttist í annan flipa.',
+    },
   },
 
   lichess: {
@@ -462,6 +490,23 @@ export const is: Traduction = {
     switchTo2d: 'Skipta í 2D',
     contextLost: 'Tækið tók grafíkminnið aftur. Skákin heldur áfram, ekkert tapaðist.',
     backTo2d: 'Aftur í 2D',
+  },
+
+  vision: {
+    mistakes: 'Mistök: {n}',
+    mistakesOne: 'Mistök: {n}',
+    intro:
+      'Reitur er nefndur og þú smellir á hann. Þrjátíu sekúndur. Á meðan þú þarft að hugsa hvar „f6“ er fer sá tími frá útreikningnum.',
+    foundAndAccuracy: 'reitir fundnir · {taux}% nákvæmni',
+    over: 'Umferð lokið.',
+    ready: 'Til í þetta? Fyrsti reiturinn birtist hér.',
+    time: 'Tími',
+    found: 'Fundnir',
+    record: 'Met',
+    fromBlack: 'Séð frá svörtum',
+    fromBlackHint: 'Önnur æfing, og sú sem oftast vantar: þína hlið kanntu utan að, hina aldrei.',
+    noPenalty:
+      'Mistök kosta engan tíma: markmiðið er viðbragð, ekki pressa. Stefndu á þrjátíu reiti á þrjátíu sekúndum.',
   },
 
   next: {
@@ -620,6 +665,33 @@ export const is: Traduction = {
   confidentialite: {
     notificationsTitle: 'Tilkynningar',
     deleteTitle: 'Eyða aðganginum þínum',
+  },
+
+  horsLigne: {
+    title: 'Engin tenging',
+    pageNeedsNetwork: 'Þessi síða þarf tengingu. Á meðan geturðu notað:',
+    stillWorks: 'Það sem virkar án tengingar',
+    retry: 'Reyna aftur',
+    ratedNeedsNetwork: 'Stigaskákir þurfa tengingu.',
+    engineTakesOver: 'Engin tenging: tölvan heldur áfram með vélinni í tækinu þínu.',
+    settingTitle: 'Án tengingar',
+    settingBlurb: 'Kennslustundir, byrjanirnar þínar og skákir við tölvuna, jafnvel í lestinni.',
+    ready: 'Tilbúið',
+    downloading: 'Sæki… {n}%',
+    failed: 'Niðurhalið stöðvaðist. Reyndu aftur.',
+    download: 'Sækja',
+    downloadSize: 'Sækja ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Í tölvunni þinni',
+    intro:
+      'Tákn á skjáborðinu og eigin gluggi, án flipa og veffangastiku. Ekkert að sækja: þetta er sami vefurinn.',
+    button: 'Setja upp í þessari tölvu',
+    done: 'Uppsett: Le Coup Parfait bíður á skjáborðinu.',
+    chrome: 'Chrome eða Edge: smelltu á uppsetningartáknið hægra megin í veffangastikunni.',
+    safari: 'Safari á Mac: File-valmyndin og svo „Add to Dock“.',
+    firefox: 'Firefox getur ekki sett upp vef: opnaðu síðuna í Chrome eða Edge.',
   },
 
   install: {
@@ -840,10 +912,38 @@ export const is: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} stig af vinningslíkum',
     best: 'best',
+    listenWhy: 'Hlustaðu á hvers vegna {coup}',
+    listenExplanationOf: 'Hlustaðu á skýringuna á {coup}',
+    playInstead: '{coup} – frekar þetta',
+    notReplayable: 'Ekki er hægt að endurtaka leikinn í þessari stöðu.',
+    notReplayableHint: 'Skýring væri aðeins ágiskun.',
+    placeholder:
+      'Skýringarhamur er á. Eftir hvern leik sérðu hvað þú hefðir getað leikið: þrjá bestu kostina og ástæðuna.',
+    staleBefore: 'Um leikinn þinn',
+    staleAfter: '– staðan hefur breyst síðan.',
+    check: 'Skák',
+    mate: 'Mát',
+    review: 'Skoða aftur',
+    analysing: 'Greini leikinn…',
+    muteVoice: 'Slökkva á röddinni',
+    unmuteVoice: 'Kveikja á röddinni',
+    replayFull: 'Hlusta aftur á alla skýringuna',
+    replay: 'Hlusta aftur á skýringuna',
+    hideBestMove: 'Fela tillögu á borðinu',
+    showBestMove: 'Sýna tillögu á borðinu',
+    bestMoveAria: 'Sýna tillöguna',
+    resume: 'Halda skákinni áfram',
+    pauseToRead: 'Hlé til að lesa',
     resumeShort: 'Halda áfram',
+    pauseShort: 'Hlé',
     whatYouCouldPlay: 'Það sem þú hefðir getað leikið',
     played: 'leikið',
+    yourMoveBest: 'Leikurinn þinn – sá besti',
+    nothingBetter: 'Vélin átti ekkert betra.',
+    disable: 'Slökkva á skýringarham',
+    toggleTitle: 'Skýra hvern leik jafnóðum',
     mode: 'Skýringahamur',
   },
 
@@ -859,8 +959,33 @@ export const is: Traduction = {
   },
 
   legend: {
+    aria: 'Hvað örvarnar þýða',
+    safeWins: 'Þú vinnur lið',
+    safeWinsTitle: 'Leikurinn vinnur meira en hann hættir á.',
+    safeSquare: 'Öruggur reitur',
+    safeSquareTitle: 'Þar er ekki ráðist á manninn, eða hann er valdaður.',
+    evenTrade: 'Jöfn skipti',
+    evenTradeTitle: 'Þú tapar jafn miklu og þú drepur.',
+    losesPiece: 'Þú tapar manninum',
+    losesPieceTitle: 'Maðurinn yrði drepinn án nægra bóta.',
     played: 'Þinn leikur',
+    playedTitle: 'Leikurinn sem þú lékst rétt í þessu.',
+    playedBad: 'Leikurinn þinn (mistök)',
+    playedBadTitle: 'Leikurinn sem var leikinn: vélin metur hann greinilega verri.',
+    best: 'Frekar þetta',
+    bestTitle: 'Það sem átti að leika í stað leiksins þíns í fyrri stöðu.',
     hint: 'Vísbending',
+    hintTitle: 'Leikurinn sem vísbendingin leggur til.',
+    look: 'Líttu hingað',
+    lookTitle: 'Það sem þjálfarinn sýnir þér.',
+    danger: 'Hótun',
+    dangerTitle: 'Leikur andstæðings sem þarf að varast.',
+    solution: 'Lausnin',
+    solutionTitle: 'Leikurinn sem beðið er um.',
+    yourMoveNamed: '{coup} – leikurinn þinn',
+    insteadNamed: '{coup} – í stað leiksins þíns',
+    playedNamed: '{coup} – leikurinn sem var leikinn',
+    mistakeNamed: '{coup} – mistök',
   },
 
   learn: {
@@ -1035,6 +1160,7 @@ export const is: Traduction = {
 
   listen: {
     title: 'Hlusta á námsefnið',
+    pause: 'Hlé',
     nextLesson: 'Næsta kennsla',
   },
 
@@ -1045,6 +1171,7 @@ export const is: Traduction = {
     whiteToPlay: 'Hvítur á leik',
     blackToPlay: 'Svartur á leik',
     next: 'Næsta þraut',
+    retry: 'Reyna aftur',
     showSolution: 'Sýna lausn',
     themes: 'Þemu',
     streak: 'Röð',
@@ -1536,6 +1663,24 @@ export const is: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} er með í skákinni.',
+      disconnected: '{name} missti tenginguna.',
+      declined: '{name} vill ekki tefla. Skákinni er aflýst.',
+      left: '{name} fór úr skákinni.',
+      drawDeclined: 'Jafntefli hafnað.',
+      takeback: 'Leikur tekinn til baka.',
+      hint: '{name} bað vélina um vísbendingu.',
+      hintSomeone: 'Einhver bað vélina um vísbendingu.',
+      noShow: '{name} beið ekki. Skákinni er aflýst.',
+      notReconnected: '{name} tengdist ekki aftur.',
+      idleAborted: 'Enginn lék: skákinni er aflýst.',
+      aborted: 'Skákinni er aflýst.',
+      restarting: 'Þjónninn endurræsist; skákin heldur áfram eftir augnablik.',
+    },
+  },
+
   notifications: {
     title: 'Tilkynningar',
     thisDeviceOnly: 'Aðeins á þessu tæki.',
@@ -1682,6 +1827,7 @@ export const is: Traduction = {
     noLeds: 'Borðið hefur engin ljós: reitirnir sem þarf að laga eru taldir upp hér.',
     toFix: 'Þarf að laga',
     pieceInHand: 'Maður í hendi',
+    ready: 'Tilbúið',
   },
 
   homeIn: {
@@ -2389,6 +2535,10 @@ export const is: Traduction = {
     lessonNotFound: 'Kennslan fannst ekki',
   },
 
+  crash: {
+    retry: 'Reyna aftur',
+  },
+
   bits: {
     challengeFrom: '{pseudo} skorar á þig í skák',
     paste: 'Líma',
@@ -2514,6 +2664,7 @@ export const is: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Allt',
     filterOnline: 'Á netinu',
+    search: 'Leita',
     online: 'tengdur',
     gamesCount: 'Skákir: {n}',
     password: 'Lykilorð',
@@ -2526,6 +2677,8 @@ export const is: Traduction = {
 
   parts: {
     checkmate: 'Mát',
+    evenTrade: 'Jöfn skipti',
+    safeSquare: 'Öruggur reitur',
   },
 
   common: {

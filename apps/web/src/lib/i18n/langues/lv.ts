@@ -209,6 +209,8 @@ export const lv: Traduction = {
     styleEngineHint: 'Stiprākā pasaulē, ierobežota līdz izvēlētajam līmenim',
     styleHumanNote: 'Maia kļūdās tā, kā cilvēki šajā līmenī patiešām kļūdās.',
     styleEngineNote: 'Stockfish spēlē precīzi un tad pēkšņi izdara vāju gājienu.',
+    styleOutOfRange:
+      'Maia mācījās no cilvēku partijām no {min} līdz {max} Elo un ārpus tā nespēlē: {niveau}. līmenī spēlē Stockfish. Lai spēlētu ar Maia, izvēlies līmeni no {premier} līdz {dernier}.',
     step2: 'Tava krāsa un laika kontrole',
     yourColour: 'Tava krāsa',
     colour: 'Krāsa',
@@ -242,6 +244,7 @@ export const lv: Traduction = {
     yourMove: 'Tavs gājiens',
     advisedMove: 'Ieteicamais gājiens (nr. {rang})',
     evaluation: 'Novērtējums: {score}.',
+    expectedLine: 'Gaidāmais turpinājums: {coups}.',
     engineTop: 'Šajā dziļumā dzinējs to liek pirmajā vietā.',
     hintFailed: 'Pašlaik padomu nevar aprēķināt.',
     hintTitle: 'Jautāt programmai labāko gājienu',
@@ -255,7 +258,11 @@ export const lv: Traduction = {
     usedTakeback:
       'gājiens tika atsaukts. Bez reitinga, karjeras un dienas uzdevuma, bet arī nekas netiek zaudēts.',
     ratedAnnounceFailed: 'šī partija nebūs reitinga partija',
+    ratedAnnounceFailedHint:
+      'Serveris nevarēja reģistrēt pieteikumu. Atgriezies un sāc partiju no jauna, lai tā tiktu ieskaitīta.',
     unratedNoOpponent: 'pretiniekam nav norādīts reitings.',
+    unratedUnverifiable:
+      'uzvaru uz laiku vai datoram padodoties uz galdiņa neredz: to nevar pārbaudīt.',
     unratedSetupPosition: 'partija nesākās no sākuma pozīcijas.',
     unratedNotAnnounced: 'tā nebija pieteikta pirms sākuma. Sāc no jauna iestatījumos.',
     unratedMismatch: 'tā neatbilst pieteiktajam: mainījies līmenis, laiks vai krāsa.',
@@ -267,6 +274,7 @@ export const lv: Traduction = {
     ratedServerLost: 'Serveris vairs neatbild. Partija turpinās, bet reitingā neskaitīsies.',
     unratedUnavailable: 'reitinga pakalpojums nebija pieejams. Partija ir saglabāta.',
     unratedUnknown: 'serveris to neieskaitīja.',
+    tcMinutes: '{m} min',
     tcUnlimited: 'Bez ierobežojuma',
     tcHelp3: 'Trīs minūtes katram, bez papildlaika. Refleksiem.',
     tcHelp5: 'Piecas minūtes katram, bez papildlaika.',
@@ -289,6 +297,9 @@ export const lv: Traduction = {
     leaveTitle: 'Pamest notiekošo partiju?',
     leaveHint: 'Tu atgriezīsies iestatījumos, lai sāktu citu.',
     leaveAction: 'Pamest partiju',
+    sessionThemes: 'Tēmas pakāpei “{palier}”',
+    ratedSession: 'Nav pieejams tematiskajā treniņā: tas ir vingrinājums.',
+    summarySession: 'Treniņš “{theme}”',
   },
 
   live: {
@@ -349,8 +360,25 @@ export const lv: Traduction = {
   },
 
   appariement: {
+    row: 'Atrast pretinieku',
+    rowDetail: 'Kāds, kas tieši tagad meklē tādu pašu laika kontroli. Saite nav jāsūta.',
+    rowImpossible: 'Meklēšana notiek reāllaikā: izvēlies laika kontroli minūtēs.',
+    title: 'Atrast pretinieku',
+    intro: 'Izvēlies laika kontroli: spēlēsi ar pirmo, kas meklē tādu pašu.',
+    timeControl: 'Meklējamā laika kontrole',
+    categoryNote: '{categorie}. Vērtēta, ja abi esat pieteikušies, citādi draudzības.',
+    search: 'Meklēt',
     back: 'Atpakaļ',
+    searching: 'Meklē pretinieku…',
+    searchingHint: 'Ar {cadence}. Jo ilgāk gaidi, jo lielāka reitinga starpība tiek pieņemta.',
+    elapsed: 'Gaidīšana: {duree}',
     cancel: 'Atcelt',
+    found: 'Pretinieks atrasts: {pseudo}',
+    errors: {
+      badTimeControl: 'Šī laika kontrole nav pieejama ātrajā meklēšanā.',
+      queueFull: 'Pašlaik meklē pārāk daudz cilvēku. Mēģini pēc brīža.',
+      replaced: 'Tava meklēšana pārcēlās uz citu cilni.',
+    },
   },
 
   lichess: {
@@ -462,6 +490,24 @@ export const lv: Traduction = {
     switchTo2d: 'Pārslēgt uz 2D',
     contextLost: 'Ierīce atņēma grafikas atmiņu. Partija turpinās, nekas nav zudis.',
     backTo2d: 'Atpakaļ uz 2D',
+  },
+
+  vision: {
+    mistakes: 'Kļūdas: {n}',
+    mistakesOne: 'Kļūdas: {n}',
+    intro:
+      'Tiek nosaukts lauciņš, un tu uz tā noklikšķini. Trīsdesmit sekundes. Kamēr jādomā, kur ir “f6”, šis laiks tiek atņemts aprēķinam.',
+    foundAndAccuracy: 'atrasti lauciņi · precizitāte {taux} %',
+    over: 'Raunds beidzies.',
+    ready: 'Sākam? Pirmais lauciņš parādīsies šeit.',
+    time: 'Laiks',
+    found: 'Atrasti',
+    record: 'Rekords',
+    fromBlack: 'Skatīt no melnā puses',
+    fromBlackHint:
+      'Cits vingrinājums, un tieši tas visbiežāk pietrūkst: savu pusi zini no galvas, otru nekad.',
+    noPenalty:
+      'Kļūda neatņem laiku: mērķis ir reflekss, nevis spiediens. Tiecies uz trīsdesmit lauciņiem trīsdesmit sekundēs.',
   },
 
   next: {
@@ -619,6 +665,33 @@ export const lv: Traduction = {
   confidentialite: {
     notificationsTitle: 'Paziņojumi',
     deleteTitle: 'Dzēst savu kontu',
+  },
+
+  horsLigne: {
+    title: 'Nav savienojuma',
+    pageNeedsNetwork: 'Šai lapai tas ir vajadzīgs. Tikmēr vari izmantot:',
+    stillWorks: 'Kas darbojas bezsaistē',
+    retry: 'Mēģināt vēlreiz',
+    ratedNeedsNetwork: 'Vērtētajām partijām vajag savienojumu.',
+    engineTakesOver: 'Nav savienojuma: dators turpina ar tavas ierīces dzinēju.',
+    settingTitle: 'Bezsaistē',
+    settingBlurb: 'Nodarbības, tavas atklātnes un partijas pret datoru, pat vilcienā.',
+    ready: 'Gatavs',
+    downloading: 'Lejupielādē… {n} %',
+    failed: 'Lejupielāde pārtrūka. Mēģini vēlreiz.',
+    download: 'Lejupielādēt',
+    downloadSize: 'Lejupielādēt ({mo} MB)',
+  },
+
+  installDesktop: {
+    title: 'Tavā datorā',
+    intro:
+      'Ikona uz darbvirsmas un savs logs, bez cilnēm un adreses joslas. Nekas nav jālejupielādē: tā ir tā pati vietne.',
+    button: 'Instalēt šajā datorā',
+    done: 'Instalēts: Le Coup Parfait gaida uz darbvirsmas.',
+    chrome: 'Chrome vai Edge: noklikšķini uz instalēšanas ikonas adreses joslas labajā pusē.',
+    safari: 'Safari Mac datorā: izvēlne File, tad “Add to Dock”.',
+    firefox: 'Firefox nevar instalēt vietni: atver šo lapu ar Chrome vai Edge.',
   },
 
   install: {
@@ -835,10 +908,38 @@ export const lv: Traduction = {
   },
 
   commentary: {
+    winChancesLost: ' · −{n} p. uzvaras izredžu',
     best: 'labākais',
+    listenWhy: 'Klausies, kāpēc {coup}',
+    listenExplanationOf: 'Klausies gājiena {coup} skaidrojumu',
+    playInstead: '{coup} – labāk šo',
+    notReplayable: 'Šo gājienu šajā pozīcijā nevar atkārtot.',
+    notReplayableHint: 'Skaidrojums būtu tikai minējums.',
+    placeholder:
+      'Komentāri ir ieslēgti. Pēc katra gājiena redzēsi, ko varēja spēlēt: trīs labākos variantus un katra iemeslu.',
+    staleBefore: 'Par tavu gājienu',
+    staleAfter: '– pozīcija kopš tā laika ir mainījusies.',
+    check: 'Šahs',
+    mate: 'Mats',
+    review: 'Apskatīt vēlreiz',
+    analysing: 'Analizē gājienu…',
+    muteVoice: 'Izslēgt balsi',
+    unmuteVoice: 'Ieslēgt balsi',
+    replayFull: 'Klausīties visu skaidrojumu vēlreiz',
+    replay: 'Klausīties skaidrojumu vēlreiz',
+    hideBestMove: 'Paslēpt ieteikto gājienu uz galdiņa',
+    showBestMove: 'Rādīt ieteikto gājienu uz galdiņa',
+    bestMoveAria: 'Rādīt ieteikto gājienu',
+    resume: 'Turpināt partiju',
+    pauseToRead: 'Pauze lasīšanai',
     resumeShort: 'Turpināt',
+    pauseShort: 'Pauze',
     whatYouCouldPlay: 'Ko varēja izspēlēt',
     played: 'izdarītais',
+    yourMoveBest: 'Tavs gājiens – labākais',
+    nothingBetter: 'Dzinējam nebija nekā labāka.',
+    disable: 'Izslēgt komentārus',
+    toggleTitle: 'Komentēt katru gājienu uzreiz',
     mode: 'Komentāru režīms',
   },
 
@@ -854,8 +955,33 @@ export const lv: Traduction = {
   },
 
   legend: {
+    aria: 'Ko nozīmē bultiņas',
+    safeWins: 'Iegūsti materiālu',
+    safeWinsTitle: 'Šis gājiens iegūst vairāk, nekā riskē.',
+    safeSquare: 'Drošs lauciņš',
+    safeSquareTitle: 'Tur figūrai neuzbrūk vai tā ir aizsargāta.',
+    evenTrade: 'Līdzvērtīga maiņa',
+    evenTradeTitle: 'Zaudē tikpat, cik paņem.',
+    losesPiece: 'Zaudē figūru',
+    losesPieceTitle: 'Figūru paņemtu bez pietiekamas kompensācijas.',
     played: 'Tavs gājiens',
+    playedTitle: 'Tavs pēdējais gājiens.',
+    playedBad: 'Tavs gājiens (kļūda)',
+    playedBadTitle: 'Izspēlētais gājiens: dzinējs to vērtē kā krietni sliktāku.',
+    best: 'Labāk šo',
+    bestTitle: 'Kas bija jāspēlē tava gājiena vietā iepriekšējā pozīcijā.',
     hint: 'Padoms',
+    hintTitle: 'Gājiens, ko iesaka padoms.',
+    look: 'Paskaties šeit',
+    lookTitle: 'Tas, ko tev rāda treneris.',
+    danger: 'Draudi',
+    dangerTitle: 'Pretinieka gājiens, no kura jāuzmanās.',
+    solution: 'Risinājums',
+    solutionTitle: 'Gaidītais gājiens.',
+    yourMoveNamed: '{coup} – tavs gājiens',
+    insteadNamed: '{coup} – tava gājiena vietā',
+    playedNamed: '{coup} – izspēlētais gājiens',
+    mistakeNamed: '{coup} – kļūda',
   },
 
   learn: {
@@ -1030,6 +1156,7 @@ export const lv: Traduction = {
 
   listen: {
     title: 'Klausīties programmu',
+    pause: 'Pauze',
     nextLesson: 'Nākamā mācība',
   },
 
@@ -1040,6 +1167,7 @@ export const lv: Traduction = {
     whiteToPlay: 'Baltie izdara gājienu',
     blackToPlay: 'Melnie izdara gājienu',
     next: 'Nākamais uzdevums',
+    retry: 'Mēģināt vēlreiz',
     showSolution: 'Rādīt atrisinājumu',
     themes: 'Tēmas',
     streak: 'Sērija',
@@ -1529,6 +1657,24 @@ export const lv: Traduction = {
     },
   },
 
+  systeme: {
+    salon: {
+      joined: '{name} pievienojas partijai.',
+      disconnected: '{name} zaudē savienojumu.',
+      declined: '{name} nevēlas spēlēt. Partija atcelta.',
+      left: '{name} pamet partiju.',
+      drawDeclined: 'Neizšķirts noraidīts.',
+      takeback: 'Gājiens atsaukts.',
+      hint: '{name} lūdz dzinējam padomu.',
+      hintSomeone: 'Kāds lūdz dzinējam padomu.',
+      noShow: '{name} negaida. Partija atcelta.',
+      notReconnected: '{name} neatgriežas.',
+      idleAborted: 'Neviens neizdarīja gājienu: partija atcelta.',
+      aborted: 'Partija atcelta.',
+      restarting: 'Serveris restartējas; partija pēc brīža turpināsies.',
+    },
+  },
+
   notifications: {
     title: 'Paziņojumi',
     thisDeviceOnly: 'Tikai šajā ierīcē.',
@@ -1674,6 +1820,7 @@ export const lv: Traduction = {
     noLeds: 'Šim galdiņam nav gaismiņu: labojamie lauciņi uzskaitīti šeit.',
     toFix: 'Jālabo',
     pieceInHand: 'Figūra rokā',
+    ready: 'Gatavs',
   },
 
   homeIn: {
@@ -2377,6 +2524,10 @@ export const lv: Traduction = {
     lessonNotFound: 'Mācība nav atrasta',
   },
 
+  crash: {
+    retry: 'Mēģināt vēlreiz',
+  },
+
   bits: {
     challengeFrom: '{pseudo} izaicina tevi uz partiju',
     paste: 'Ielīmēt',
@@ -2502,6 +2653,7 @@ export const lv: Traduction = {
     statusStalemate: 'Pats',
     filterAll: 'Visi',
     filterOnline: 'Tiešsaistē',
+    search: 'Meklēt',
     online: 'tiešsaistē',
     gamesCount: 'Partijas: {n}',
     password: 'Parole',
@@ -2514,6 +2666,8 @@ export const lv: Traduction = {
 
   parts: {
     checkmate: 'Mats',
+    evenTrade: 'Līdzvērtīga maiņa',
+    safeSquare: 'Drošs lauciņš',
   },
 
   common: {
