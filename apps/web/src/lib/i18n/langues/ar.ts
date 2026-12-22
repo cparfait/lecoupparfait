@@ -215,6 +215,8 @@ export const ar: Traduction = {
     styleHumanHint: 'شبكة تدرّبت على ملايين المباريات الحقيقية',
     styleEngine: 'محرك (Stockfish)',
     styleEngineHint: 'الأقوى في العالم، مقيّد بالمستوى الذي تختاره',
+    styleHumanNote: 'يخطئ Maia كما يخطئ الناس فعلًا في هذا المستوى.',
+    styleEngineNote: 'يلعب Stockfish بدقة، ثم يلعب فجأة نقلة ضعيفة.',
     step2: 'لونك والتوقيت',
     yourColour: 'لونك',
     colour: 'اللون',
@@ -254,6 +256,14 @@ export const ar: Traduction = {
     backToTournament: 'العودة إلى البطولة',
     otherSession: 'حصة أخرى',
     tcUnlimited: 'بلا حد',
+    tcHelp3: 'ثلاث دقائق لكل لاعب، دون زيادة. لسرعة البديهة.',
+    tcHelp5: 'خمس دقائق لكل لاعب، دون زيادة.',
+    tcHelp5i3: 'خمس دقائق في البداية، وثلاث ثوانٍ إضافية مع كل نقلة.',
+    tcHelp10: 'عشر دقائق لكل لاعب: الإيقاع المناسب للتعلّم.',
+    tcHelp10i5: 'عشر دقائق في البداية، وخمس ثوانٍ إضافية مع كل نقلة.',
+    tcHelp15i10: 'خمس عشرة دقيقة، وعشر ثوانٍ لكل نقلة: وقت للحساب.',
+    tcHelp30: 'ثلاثون دقيقة لكل لاعب، لمباراة طويلة حقًا.',
+    tcHelpNone: 'بلا ساعة. خذ ما تحتاجه من وقت.',
     opponentStrength: '≈ {elo} إيلو · المستوى {n} من {total}',
     ladderLabel: 'اختر مستوى الخصم، من 1 إلى {n}',
     ladderCard: 'المستوى {n}، {nom}، نحو {elo} إيلو',
@@ -268,6 +278,7 @@ export const ar: Traduction = {
 
   live: {
     hintFailed: 'يتعذّر حساب تلميح الآن.',
+    resignConfirm: 'هل تريد الانسحاب من المباراة؟',
   },
 
   appariement: {
@@ -281,6 +292,8 @@ export const ar: Traduction = {
     colourRandom: 'عشوائي',
     colourWhite: 'الأبيض',
     colourBlack: 'الأسود',
+    ratedLabel: 'مباراة مصنّفة',
+    rated: 'مصنّفة',
     copyFailed: 'تعذّر النسخ',
   },
 
@@ -331,6 +344,13 @@ export const ar: Traduction = {
 
   guided2: {
     next: 'التالي',
+  },
+
+  moves: {
+    start: 'البداية',
+    previous: 'النقلة السابقة',
+    list: 'قائمة النقلات',
+    empty: 'ستظهر النقلات هنا.',
   },
 
   game: {
@@ -546,6 +566,8 @@ export const ar: Traduction = {
   },
 
   revoir: {
+    nav: 'أخطائي للمراجعة',
+    navHint: 'أخطاؤك أنت، تعود في الوقت المناسب',
     analyse: 'حلّل مباراة',
   },
 
@@ -680,7 +702,21 @@ export const ar: Traduction = {
     emailOptional: 'اختياري — يُستعمل فقط لاستعادة كلمة السر',
     usernameHint: 'من 3 إلى 20 محرفًا: حروف وأرقام وشرطة وشرطة سفلية.',
     passwordHint: '8 محارف على الأقل.',
+    signInTitle: 'سعداء برؤيتك من جديد',
+    signUpTitle: 'انضم إلى **Le Coup Parfait**',
+    signInBlurb: 'استعد تصنيفك ومبارياتك وتقدّمك.',
+    signUpBlurb: 'اسم مستخدم وكلمة مرور. هذا كل شيء، ومجاني إلى الأبد.',
+    usernameHintLong: 'من 3 إلى 20 حرفًا: حروف وأرقام وشرطة وشرطة سفلية.',
+    passwordHintLong: '8 أحرف على الأقل. الطول أهم من الرموز.',
+    forgotPassword: 'هل نسيت كلمة المرور؟',
+    continueWithout: 'أو تابع دون حساب ←',
+    invitesYou: 'دعوة للعب من {pseudo}',
+    yourName: 'اسمك',
     play: 'العب',
+    gameFailed: 'تعذّر بدء المباراة.',
+    serverUnreachable: 'تعذّر الوصول إلى الخادم.',
+    welcome: 'مرحبًا، {pseudo}.',
+    welcomeBack: 'سعداء برؤيتك من جديد، {pseudo}.',
     language: 'اللغة',
     errors: {
       usernameTaken: 'هذا الاسم مأخوذ بالفعل.',
@@ -727,7 +763,10 @@ export const ar: Traduction = {
   misc: {
     readMore: 'اقرأ المزيد',
     dailyQuest: 'مهمة يومية',
+    opponentThinking: 'خصمك يفكّر…',
     yourTurn: 'دورك',
+    whiteToMove: 'الدور للأبيض',
+    blackToMove: 'الدور للأسود',
     stopReading: 'أوقف القراءة',
   },
 
@@ -741,6 +780,7 @@ export const ar: Traduction = {
   last: {
     readMore: 'اقرأ المزيد',
     board: 'الرقعة',
+    seeThePage: 'عرض الصفحة',
     gameInProgress: 'مباراة جارية',
   },
 
@@ -824,17 +864,26 @@ export const ar: Traduction = {
   },
 
   bits: {
+    undo: 'تراجع',
+    nextMove: 'النقلة التالية',
+    toEnd: 'النهاية',
+    needsAccount: 'يتطلب حسابًا',
     analyse: 'التحليل',
   },
 
   rest: {
+    doorLearn: 'تعلّم الشطرنج من الصفر',
     doorAnalyse: 'حلّل مباراة',
+    doorComputer: 'العب ضد الحاسوب',
     community: 'المجتمع',
     levelBeginner: 'مبتدئ',
     levelIntermediate: 'متوسّط',
     levelAdvanced: 'متقدّم',
+    positionCopied: 'نُسخ الوضع',
+    copyFailed: 'تعذّر النسخ',
     white: 'الأبيض',
     black: 'الأسود',
+    seeYouSoon: 'إلى اللقاء!',
   },
 
   admin: {

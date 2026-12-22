@@ -213,6 +213,8 @@ export const sv: Traduction = {
     styleHumanHint: 'Ett nätverk tränat på miljontals riktiga partier',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'Den starkaste i världen, dämpad till vald nivå',
+    styleHumanNote: 'Maia gör fel på samma sätt som människor verkligen gör på den nivån.',
+    styleEngineNote: 'Stockfish spelar exakt och gör sedan plötsligt ett svagt drag.',
     step2: 'Din färg och betänketiden',
     yourColour: 'Din färg',
     colour: 'Färg',
@@ -255,6 +257,14 @@ export const sv: Traduction = {
     backToTournament: 'Tillbaka till turneringen',
     otherSession: 'Annat pass',
     tcUnlimited: 'Utan gräns',
+    tcHelp3: 'Tre minuter var, utan tillägg. För reflexerna.',
+    tcHelp5: 'Fem minuter var, utan tillägg.',
+    tcHelp5i3: 'Fem minuter från start, tre sekunder extra per drag.',
+    tcHelp10: 'Tio minuter var: rätt tempo för att lära sig.',
+    tcHelp10i5: 'Tio minuter från start, fem sekunder extra per drag.',
+    tcHelp15i10: 'Femton minuter, tio sekunder per drag: tid att räkna.',
+    tcHelp30: 'Trettio minuter var, för ett riktigt långt parti.',
+    tcHelpNone: 'Ingen klocka. Ta den tid du behöver.',
     opponentStrength: '≈ {elo} Elo · nivå {n} av {total}',
     ladderLabel: 'Välj motståndarens nivå, från 1 till {n}',
     ladderCard: 'Nivå {n}, {nom}, cirka {elo} Elo',
@@ -269,6 +279,7 @@ export const sv: Traduction = {
 
   live: {
     hintFailed: 'Det går inte att räkna ut ett tips just nu.',
+    resignConfirm: 'Ge upp partiet?',
   },
 
   appariement: {
@@ -282,6 +293,8 @@ export const sv: Traduction = {
     colourRandom: 'Slump',
     colourWhite: 'Vit',
     colourBlack: 'Svart',
+    ratedLabel: 'Rankat parti',
+    rated: 'Rankat',
     copyFailed: 'Kunde inte kopiera',
   },
 
@@ -332,6 +345,13 @@ export const sv: Traduction = {
 
   guided2: {
     next: 'Nästa',
+  },
+
+  moves: {
+    start: 'Början',
+    previous: 'Föregående drag',
+    list: 'Draglista',
+    empty: 'Spelade drag visas här.',
   },
 
   game: {
@@ -547,6 +567,8 @@ export const sv: Traduction = {
   },
 
   revoir: {
+    nav: 'Mina misstag att repetera',
+    navHint: 'Dina egna misstag, tillbaka i rätt ögonblick',
     analyse: 'Analysera ett parti',
   },
 
@@ -681,7 +703,21 @@ export const sv: Traduction = {
     emailOptional: 'valfritt — används bara för att återställa lösenordet',
     usernameHint: '3 till 20 tecken: bokstäver, siffror, bindestreck och understreck.',
     passwordHint: 'Minst 8 tecken.',
+    signInTitle: 'Kul att se dig igen',
+    signUpTitle: 'Gå med i **Le Coup Parfait**',
+    signInBlurb: 'Fortsätt med din ranking, dina partier och dina framsteg.',
+    signUpBlurb: 'Ett användarnamn, ett lösenord. Det är allt, och det är gratis för alltid.',
+    usernameHintLong: '3 till 20 tecken: bokstäver, siffror, bindestreck, understreck.',
+    passwordHintLong: 'Minst 8 tecken. Längden betyder mer än symbolerna.',
+    forgotPassword: 'Glömt lösenordet?',
+    continueWithout: 'eller fortsätt utan konto →',
+    invitesYou: '{pseudo} bjuder in dig att spela',
+    yourName: 'Ditt namn',
     play: 'Spela',
+    gameFailed: 'Partiet kunde inte startas.',
+    serverUnreachable: 'Servern går inte att nå.',
+    welcome: 'Välkommen, {pseudo}.',
+    welcomeBack: 'Kul att se dig igen, {pseudo}.',
     language: 'Språk',
     errors: {
       usernameTaken: 'Det användarnamnet är upptaget.',
@@ -728,7 +764,10 @@ export const sv: Traduction = {
   misc: {
     readMore: 'Läs mer',
     dailyQuest: 'Dagsuppdrag',
+    opponentThinking: 'Din motståndare tänker…',
     yourTurn: 'Din tur',
+    whiteToMove: 'Vit vid draget',
+    blackToMove: 'Svart vid draget',
     stopReading: 'Sluta läsa',
   },
 
@@ -742,6 +781,7 @@ export const sv: Traduction = {
   last: {
     readMore: 'Läs mer',
     board: 'Bräde',
+    seeThePage: 'Visa sidan',
     gameInProgress: 'Pågående parti',
   },
 
@@ -825,17 +865,26 @@ export const sv: Traduction = {
   },
 
   bits: {
+    undo: 'Ångra',
+    nextMove: 'Nästa drag',
+    toEnd: 'Slut',
+    needsAccount: 'kräver ett konto',
     analyse: 'Analys',
   },
 
   rest: {
+    doorLearn: 'Lär dig schack från grunden',
     doorAnalyse: 'Analysera ett parti',
+    doorComputer: 'Spela mot datorn',
     community: 'Gemenskap',
     levelBeginner: 'Nybörjare',
     levelIntermediate: 'Medel',
     levelAdvanced: 'Erfaren',
+    positionCopied: 'Ställningen kopierad',
+    copyFailed: 'Det går inte att kopiera',
     white: 'Vit',
     black: 'Svart',
+    seeYouSoon: 'Vi ses snart!',
   },
 
   admin: {

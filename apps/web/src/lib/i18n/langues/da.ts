@@ -186,6 +186,8 @@ export const da: Traduction = {
     styleHumanHint: 'Et netværk trænet på millioner af rigtige partier',
     styleEngine: 'Skakmotor (Stockfish)',
     styleEngineHint: 'Verdens stærkeste, dæmpet til det valgte niveau',
+    styleHumanNote: 'Maia laver de fejl, som mennesker faktisk laver på det niveau.',
+    styleEngineNote: 'Stockfish spiller præcist og laver så pludselig et svagt træk.',
     step2: 'Din farve og betænkningstiden',
     yourColour: 'Din farve',
     colour: 'Farve',
@@ -228,6 +230,14 @@ export const da: Traduction = {
     backToTournament: 'Tilbage til turneringen',
     otherSession: 'En anden session',
     tcUnlimited: 'Uden grænse',
+    tcHelp3: 'Tre minutter hver, uden tillæg. For reflekserne.',
+    tcHelp5: 'Fem minutter hver, uden tillæg.',
+    tcHelp5i3: 'Fem minutter fra start, tre sekunder ekstra pr. træk.',
+    tcHelp10: 'Ti minutter hver: det rette tempo til at lære.',
+    tcHelp10i5: 'Ti minutter fra start, fem sekunder ekstra pr. træk.',
+    tcHelp15i10: 'Femten minutter, ti sekunder pr. træk: tid til at regne.',
+    tcHelp30: 'Tredive minutter hver, til et rigtig langt parti.',
+    tcHelpNone: 'Intet ur. Tag den tid, du har brug for.',
     opponentStrength: '≈ {elo} Elo · niveau {n} af {total}',
     ladderLabel: 'Vælg modstanderens niveau, fra 1 til {n}',
     ladderCard: 'Niveau {n}, {nom}, cirka {elo} Elo',
@@ -242,6 +252,7 @@ export const da: Traduction = {
 
   live: {
     hintFailed: 'Der kan ikke beregnes et hint lige nu.',
+    resignConfirm: 'Vil du opgive partiet?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const da: Traduction = {
     colourRandom: 'Tilfældig',
     colourWhite: 'Hvid',
     colourBlack: 'Sort',
+    ratedLabel: 'Ratet parti',
+    rated: 'Ratet',
     copyFailed: 'Kunne ikke kopiere',
   },
 
@@ -306,6 +319,13 @@ export const da: Traduction = {
 
   guided2: {
     next: 'Næste',
+  },
+
+  moves: {
+    start: 'Start',
+    previous: 'Forrige træk',
+    list: 'Trækliste',
+    empty: 'De spillede træk vises her.',
   },
 
   game: {
@@ -449,6 +469,8 @@ export const da: Traduction = {
   },
 
   revoir: {
+    nav: 'Mine fejl til genopfriskning',
+    navHint: 'Dine egne fejl, tilbage på det rette tidspunkt',
     analyse: 'Analysér et parti',
   },
 
@@ -546,7 +568,21 @@ export const da: Traduction = {
     submitSignUp: 'Opret min konto',
     noAccount: 'Ingen konto endnu?',
     hasAccount: 'Allerede tilmeldt?',
+    signInTitle: 'Godt at se dig igen',
+    signUpTitle: 'Bliv en del af **Le Coup Parfait**',
+    signInBlurb: 'Fortsæt med din rating, dine partier og dine fremskridt.',
+    signUpBlurb: 'Et brugernavn, en adgangskode. Det er alt, og det er gratis for altid.',
+    usernameHintLong: '3 til 20 tegn: bogstaver, tal, bindestreg, understreg.',
+    passwordHintLong: 'Mindst 8 tegn. Længden betyder mere end symbolerne.',
+    forgotPassword: 'Har du glemt adgangskoden?',
+    continueWithout: 'eller fortsæt uden konto →',
+    invitesYou: '{pseudo} inviterer dig til at spille',
+    yourName: 'Dit navn',
     play: 'Spil',
+    gameFailed: 'Partiet kunne ikke startes.',
+    serverUnreachable: 'Serveren kan ikke nås.',
+    welcome: 'Velkommen, {pseudo}.',
+    welcomeBack: 'Godt at se dig igen, {pseudo}.',
     language: 'Sprog',
     errors: {
       usernameTaken: 'Brugernavnet er optaget.',
@@ -587,7 +623,10 @@ export const da: Traduction = {
   misc: {
     readMore: 'Læs mere',
     dailyQuest: 'Dagsopgave',
+    opponentThinking: 'Din modstander tænker…',
     yourTurn: 'Din tur',
+    whiteToMove: 'Hvid i trækket',
+    blackToMove: 'Sort i trækket',
   },
 
   quests: {
@@ -599,6 +638,7 @@ export const da: Traduction = {
 
   last: {
     readMore: 'Læs mere',
+    seeThePage: 'Se siden',
     gameInProgress: 'Igangværende parti',
   },
 
@@ -645,14 +685,23 @@ export const da: Traduction = {
   },
 
   bits: {
+    undo: 'Fortryd',
+    nextMove: 'Næste træk',
+    toEnd: 'Slut',
+    needsAccount: 'kræver en konto',
     analyse: 'Analysér',
   },
 
   rest: {
+    doorLearn: 'Lær skak fra bunden',
     doorAnalyse: 'Analysér et parti',
+    doorComputer: 'Spil mod computeren',
     community: 'Fællesskab',
+    positionCopied: 'Stillingen er kopieret',
+    copyFailed: 'Kan ikke kopiere',
     white: 'Hvid',
     black: 'Sort',
+    seeYouSoon: 'Vi ses snart!',
   },
 
   admin: {

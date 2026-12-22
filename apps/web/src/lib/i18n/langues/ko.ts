@@ -183,6 +183,8 @@ export const ko: Traduction = {
     styleHumanHint: '실제 대국 수백만 판으로 학습한 신경망',
     styleEngine: '엔진(Stockfish)',
     styleEngineHint: '세계 최강을 선택한 레벨로 낮춘 상대',
+    styleHumanNote: 'Maia는 그 수준의 사람들이 실제로 하는 실수를 합니다.',
+    styleEngineNote: 'Stockfish는 정확하게 두다가 갑자기 약한 수를 둡니다.',
     step2: '내 색과 제한 시간',
     yourColour: '내 색',
     colour: '색',
@@ -223,6 +225,14 @@ export const ko: Traduction = {
     backToTournament: '토너먼트로 돌아가기',
     otherSession: '다른 훈련',
     tcUnlimited: '무제한',
+    tcHelp3: '각자 3분, 추가 시간 없음. 순발력을 위한 대국입니다.',
+    tcHelp5: '각자 5분, 추가 시간 없음.',
+    tcHelp5i3: '처음 5분, 한 수마다 3초 추가.',
+    tcHelp10: '각자 10분: 배우기에 알맞은 속도입니다.',
+    tcHelp10i5: '처음 10분, 한 수마다 5초 추가.',
+    tcHelp15i10: '15분, 한 수마다 10초: 계산할 시간이 있습니다.',
+    tcHelp30: '각자 30분, 제대로 긴 대국을 위해.',
+    tcHelpNone: '시계 없음. 필요한 만큼 생각하세요.',
     opponentStrength: '≈ {elo} Elo · 레벨 {n}/{total}',
     ladderLabel: '상대 레벨 선택, 1~{n}',
     ladderCard: '레벨 {n}, {nom}, 약 {elo} Elo',
@@ -237,6 +247,7 @@ export const ko: Traduction = {
 
   live: {
     hintFailed: '지금은 힌트를 계산할 수 없습니다.',
+    resignConfirm: '기권할까요?',
   },
 
   appariement: {
@@ -250,6 +261,8 @@ export const ko: Traduction = {
     colourRandom: '무작위',
     colourWhite: '백',
     colourBlack: '흑',
+    ratedLabel: '레이팅 대국',
+    rated: '레이팅',
     copyFailed: '복사할 수 없음',
   },
 
@@ -300,6 +313,13 @@ export const ko: Traduction = {
 
   guided2: {
     next: '다음',
+  },
+
+  moves: {
+    start: '처음',
+    previous: '이전 수',
+    list: '수 목록',
+    empty: '둔 수가 여기에 표시됩니다.',
   },
 
   game: {
@@ -443,6 +463,8 @@ export const ko: Traduction = {
   },
 
   revoir: {
+    nav: '복습할 내 실수',
+    navHint: '내가 한 실수를 알맞은 때에 다시',
     analyse: '대국 분석',
   },
 
@@ -540,7 +562,21 @@ export const ko: Traduction = {
     submitSignUp: '내 계정 만들기',
     noAccount: '아직 계정이 없나요?',
     hasAccount: '이미 계정이 있나요?',
+    signInTitle: '다시 만나서 반가워요',
+    signUpTitle: '**Le Coup Parfait** 가입하기',
+    signInBlurb: '레이팅, 대국, 진도를 이어 가세요.',
+    signUpBlurb: '사용자 이름과 비밀번호. 그게 전부이고, 영원히 무료입니다.',
+    usernameHintLong: '3~20자: 글자, 숫자, 하이픈, 밑줄.',
+    passwordHintLong: '최소 8자. 기호보다 길이가 중요합니다.',
+    forgotPassword: '비밀번호를 잊으셨나요?',
+    continueWithout: '또는 계정 없이 계속하기 →',
+    invitesYou: '{pseudo}님이 대국에 초대했습니다',
+    yourName: '이름',
     play: '대국',
+    gameFailed: '대국을 시작할 수 없습니다.',
+    serverUnreachable: '서버에 연결할 수 없습니다.',
+    welcome: '환영합니다, {pseudo}님.',
+    welcomeBack: '다시 만나서 반가워요, {pseudo}님.',
     language: '언어',
     errors: {
       usernameTaken: '이미 사용 중인 사용자 이름입니다.',
@@ -581,7 +617,10 @@ export const ko: Traduction = {
   misc: {
     readMore: '더 읽기',
     dailyQuest: '오늘의 퀘스트',
+    opponentThinking: '상대가 생각 중입니다…',
     yourTurn: '내 차례',
+    whiteToMove: '백 차례',
+    blackToMove: '흑 차례',
   },
 
   quests: {
@@ -593,6 +632,7 @@ export const ko: Traduction = {
 
   last: {
     readMore: '더 읽기',
+    seeThePage: '페이지 보기',
     gameInProgress: '진행 중인 대국',
   },
 
@@ -639,14 +679,23 @@ export const ko: Traduction = {
   },
 
   bits: {
+    undo: '되돌리기',
+    nextMove: '다음 수',
+    toEnd: '끝',
+    needsAccount: '계정 필요',
     analyse: '분석',
   },
 
   rest: {
+    doorLearn: '체스를 처음부터 배우기',
     doorAnalyse: '대국 분석',
+    doorComputer: '컴퓨터와 대국하기',
     community: '커뮤니티',
+    positionCopied: '포지션을 복사했습니다',
+    copyFailed: '복사할 수 없음',
     white: '백',
     black: '흑',
+    seeYouSoon: '또 만나요!',
   },
 
   admin: {

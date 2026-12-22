@@ -211,6 +211,8 @@ export const cs: Traduction = {
     styleHumanHint: 'Síť trénovaná na milionech skutečných partií',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'Nejsilnější na světě, omezený na zvolenou úroveň',
+    styleHumanNote: 'Maia chybuje tak, jak lidé na této úrovni opravdu chybují.',
+    styleEngineNote: 'Stockfish hraje přesně a pak zničehonic udělá slabý tah.',
     step2: 'Tvá barva a tempo hry',
     yourColour: 'Tvá barva',
     colour: 'Barva',
@@ -252,6 +254,14 @@ export const cs: Traduction = {
     backToTournament: 'Zpět na turnaj',
     otherSession: 'Jiná lekce',
     tcUnlimited: 'Bez omezení',
+    tcHelp3: 'Tři minuty pro každého, bez přídavku. Na reflexy.',
+    tcHelp5: 'Pět minut pro každého, bez přídavku.',
+    tcHelp5i3: 'Pět minut na začátku a tři sekundy za každý tah.',
+    tcHelp10: 'Deset minut pro každého: správné tempo na učení.',
+    tcHelp10i5: 'Deset minut na začátku a pět sekund za každý tah.',
+    tcHelp15i10: 'Patnáct minut a deset sekund na tah: čas na propočet.',
+    tcHelp30: 'Třicet minut pro každého, na opravdu dlouhou partii.',
+    tcHelpNone: 'Bez hodin. Přemýšlej, jak dlouho potřebuješ.',
     opponentStrength: '≈ {elo} Elo · úroveň {n} z {total}',
     ladderLabel: 'Vybrat úroveň soupeře, od 1 do {n}',
     ladderCard: 'Úroveň {n}, {nom}, asi {elo} Elo',
@@ -266,6 +276,7 @@ export const cs: Traduction = {
 
   live: {
     hintFailed: 'Nápovědu teď nelze spočítat.',
+    resignConfirm: 'Vzdát partii?',
   },
 
   appariement: {
@@ -279,6 +290,8 @@ export const cs: Traduction = {
     colourRandom: 'Náhodně',
     colourWhite: 'Bílý',
     colourBlack: 'Černý',
+    ratedLabel: 'Hodnocená partie',
+    rated: 'Hodnocená',
     copyFailed: 'Nelze zkopírovat',
   },
 
@@ -329,6 +342,13 @@ export const cs: Traduction = {
 
   guided2: {
     next: 'Dál',
+  },
+
+  moves: {
+    start: 'Začátek',
+    previous: 'Předchozí tah',
+    list: 'Seznam tahů',
+    empty: 'Zahrané tahy se objeví zde.',
   },
 
   game: {
@@ -544,6 +564,8 @@ export const cs: Traduction = {
   },
 
   revoir: {
+    nav: 'Moje chyby k zopakování',
+    navHint: 'Tvoje vlastní chyby, znovu a ve správnou chvíli',
     analyse: 'Analyzovat partii',
   },
 
@@ -678,7 +700,21 @@ export const cs: Traduction = {
     emailOptional: 'nepovinné — slouží jen k obnovení hesla',
     usernameHint: '3 až 20 znaků: písmena, číslice, pomlčka a podtržítko.',
     passwordHint: 'Nejméně 8 znaků.',
+    signInTitle: 'Rádi tě zase vidíme',
+    signUpTitle: 'Přidej se k **Le Coup Parfait**',
+    signInBlurb: 'Vrať se ke svému hodnocení, partiím a pokroku.',
+    signUpBlurb: 'Uživatelské jméno a heslo. To je vše, a je to navždy zdarma.',
+    usernameHintLong: '3 až 20 znaků: písmena, číslice, spojovník, podtržítko.',
+    passwordHintLong: 'Nejméně 8 znaků. Délka znamená víc než symboly.',
+    forgotPassword: 'Nepamatuješ si heslo?',
+    continueWithout: 'nebo pokračuj bez účtu →',
+    invitesYou: '{pseudo} tě zve ke hře',
+    yourName: 'Tvé jméno',
     play: 'Hrát',
+    gameFailed: 'Partii se nepodařilo spustit.',
+    serverUnreachable: 'Server je nedostupný.',
+    welcome: 'Vítej, {pseudo}.',
+    welcomeBack: 'Rádi tě zase vidíme, {pseudo}.',
     language: 'Jazyk',
     errors: {
       usernameTaken: 'Toto jméno je už obsazené.',
@@ -725,7 +761,10 @@ export const cs: Traduction = {
   misc: {
     readMore: 'Číst dál',
     dailyQuest: 'Úkol dne',
+    opponentThinking: 'Soupeř přemýšlí…',
     yourTurn: 'Jsi na tahu',
+    whiteToMove: 'Bílý na tahu',
+    blackToMove: 'Černý na tahu',
     stopReading: 'Zastavit čtení',
   },
 
@@ -739,6 +778,7 @@ export const cs: Traduction = {
   last: {
     readMore: 'Číst dál',
     board: 'Šachovnice',
+    seeThePage: 'Zobrazit stránku',
     gameInProgress: 'Probíhající partie',
   },
 
@@ -822,17 +862,26 @@ export const cs: Traduction = {
   },
 
   bits: {
+    undo: 'Zpět',
+    nextMove: 'Další tah',
+    toEnd: 'Konec',
+    needsAccount: 'vyžaduje účet',
     analyse: 'Analýza',
   },
 
   rest: {
+    doorLearn: 'Naučit se šachy od nuly',
     doorAnalyse: 'Analyzovat partii',
+    doorComputer: 'Hrát proti počítači',
     community: 'Komunita',
     levelBeginner: 'Začátečník',
     levelIntermediate: 'Pokročilý',
     levelAdvanced: 'Zkušený',
+    positionCopied: 'Pozice zkopírována',
+    copyFailed: 'Nelze zkopírovat',
     white: 'Bílý',
     black: 'Černý',
+    seeYouSoon: 'Na viděnou!',
   },
 
   admin: {

@@ -186,6 +186,8 @@ export const ka: Traduction = {
     styleHumanHint: 'მილიონობით ნამდვილ პარტიაზე გაწვრთნილი ქსელი',
     styleEngine: 'ძრავა (Stockfish)',
     styleEngineHint: 'მსოფლიოში უძლიერესი, არჩეულ დონემდე შეზღუდული',
+    styleHumanNote: 'Maia ისე ცდება, როგორც ადამიანები ამ დონეზე მართლა ცდებიან.',
+    styleEngineNote: 'Stockfish ზუსტად თამაშობს, მერე კი უცებ სუსტ სვლას აკეთებს.',
     step2: 'შენი ფერი და დროის კონტროლი',
     yourColour: 'შენი ფერი',
     colour: 'ფერი',
@@ -227,6 +229,14 @@ export const ka: Traduction = {
     backToTournament: 'ტურნირზე დაბრუნება',
     otherSession: 'სხვა ვარჯიში',
     tcUnlimited: 'შეუზღუდავი',
+    tcHelp3: 'თითოს სამი წუთი, დამატების გარეშე. რეფლექსებისთვის.',
+    tcHelp5: 'თითოს ხუთი წუთი, დამატების გარეშე.',
+    tcHelp5i3: 'დასაწყისში ხუთი წუთი, ყოველ სვლაზე სამი წამი ემატება.',
+    tcHelp10: 'თითოს ათი წუთი: სწორი ტემპი სწავლისთვის.',
+    tcHelp10i5: 'დასაწყისში ათი წუთი, ყოველ სვლაზე ხუთი წამი ემატება.',
+    tcHelp15i10: 'თხუთმეტი წუთი, სვლაზე ათი წამი: გამოთვლის დრო.',
+    tcHelp30: 'თითოს ოცდაათი წუთი, ნამდვილი გრძელი პარტიისთვის.',
+    tcHelpNone: 'საათის გარეშე. იფიქრე, რამდენიც გჭირდება.',
     opponentStrength: '≈ {elo} ელო · დონე {n}/{total}',
     ladderLabel: 'აირჩიე მეტოქის დონე, 1-დან {n}-მდე',
     ladderCard: 'დონე {n}, {nom}, დაახლოებით {elo} ელო',
@@ -241,6 +251,7 @@ export const ka: Traduction = {
 
   live: {
     hintFailed: 'მინიშნების გამოთვლა ახლა ვერ ხერხდება.',
+    resignConfirm: 'ნებდები?',
   },
 
   appariement: {
@@ -254,6 +265,8 @@ export const ka: Traduction = {
     colourRandom: 'შემთხვევითი',
     colourWhite: 'თეთრები',
     colourBlack: 'შავები',
+    ratedLabel: 'სარეიტინგო პარტია',
+    rated: 'სარეიტინგო',
     copyFailed: 'კოპირება ვერ მოხერხდა',
   },
 
@@ -305,6 +318,13 @@ export const ka: Traduction = {
 
   guided2: {
     next: 'შემდეგი',
+  },
+
+  moves: {
+    start: 'დასაწყისი',
+    previous: 'წინა სვლა',
+    list: 'სვლების სია',
+    empty: 'გაკეთებული სვლები აქ გამოჩნდება.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const ka: Traduction = {
   },
 
   revoir: {
+    nav: 'გასამეორებელი შეცდომები',
+    navHint: 'შენი საკუთარი შეცდომები, ისევ საჭირო დროს',
     analyse: 'პარტიის ანალიზი',
   },
 
@@ -545,7 +567,21 @@ export const ka: Traduction = {
     submitSignUp: 'ჩემი ანგარიშის შექმნა',
     noAccount: 'ჯერ არ გაქვს ანგარიში?',
     hasAccount: 'უკვე გაქვს ანგარიში?',
+    signInTitle: 'გვიხარია შენი ხელახლა ნახვა',
+    signUpTitle: 'შემოუერთდი: **Le Coup Parfait**',
+    signInBlurb: 'დაუბრუნდი შენს რეიტინგს, პარტიებსა და პროგრესს.',
+    signUpBlurb: 'მომხმარებლის სახელი და პაროლი. სულ ესაა და სამუდამოდ უფასოა.',
+    usernameHintLong: '3-დან 20 სიმბოლომდე: ასოები, ციფრები, დეფისი, ქვედა ტირე.',
+    passwordHintLong: 'მინიმუმ 8 სიმბოლო. სიგრძე ნიშნებზე მნიშვნელოვანია.',
+    forgotPassword: 'დაგავიწყდა პაროლი?',
+    continueWithout: 'ან გააგრძელე ანგარიშის გარეშე →',
+    invitesYou: '{pseudo} გეპატიჟება სათამაშოდ',
+    yourName: 'შენი სახელი',
     play: 'თამაში',
+    gameFailed: 'პარტიის დაწყება ვერ მოხერხდა.',
+    serverUnreachable: 'სერვერი მიუწვდომელია.',
+    welcome: 'კეთილი იყოს შენი მობრძანება, {pseudo}.',
+    welcomeBack: 'გვიხარია შენი ხელახლა ნახვა, {pseudo}.',
     language: 'ენა',
     errors: {
       usernameTaken: 'ეს სახელი დაკავებულია.',
@@ -586,7 +622,10 @@ export const ka: Traduction = {
   misc: {
     readMore: 'წაიკითხე მეტი',
     dailyQuest: 'დღის დავალება',
+    opponentThinking: 'მეტოქე ფიქრობს…',
     yourTurn: 'შენი ჯერია',
+    whiteToMove: 'თეთრების სვლაა',
+    blackToMove: 'შავების სვლაა',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const ka: Traduction = {
 
   last: {
     readMore: 'წაიკითხე მეტი',
+    seeThePage: 'გვერდის ნახვა',
     gameInProgress: 'მიმდინარე პარტია',
   },
 
@@ -644,14 +684,23 @@ export const ka: Traduction = {
   },
 
   bits: {
+    undo: 'გაუქმება',
+    nextMove: 'შემდეგი სვლა',
+    toEnd: 'დასასრული',
+    needsAccount: 'საჭიროა ანგარიში',
     analyse: 'ანალიზი',
   },
 
   rest: {
+    doorLearn: 'ისწავლე ჭადრაკი ნულიდან',
     doorAnalyse: 'პარტიის ანალიზი',
+    doorComputer: 'ეთამაშე კომპიუტერს',
     community: 'საზოგადოება',
+    positionCopied: 'პოზიცია დაკოპირდა',
+    copyFailed: 'კოპირება ვერ ხერხდება',
     white: 'თეთრები',
     black: 'შავები',
+    seeYouSoon: 'დროებით!',
   },
 
   admin: {

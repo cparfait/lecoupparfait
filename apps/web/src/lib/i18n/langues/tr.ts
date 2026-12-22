@@ -213,6 +213,8 @@ export const tr: Traduction = {
     styleHumanHint: 'Milyonlarca gerçek oyunla eğitilmiş bir ağ',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'Dünyanın en güçlüsü, seçtiğin seviyeye indirilmiş',
+    styleHumanNote: 'Maia, o seviyedeki insanların gerçekten yaptığı hataları yapar.',
+    styleEngineNote: 'Stockfish isabetli oynar, sonra birden zayıf bir hamle yapar.',
     step2: 'Rengin ve tempo',
     yourColour: 'Rengin',
     colour: 'Renk',
@@ -254,6 +256,14 @@ export const tr: Traduction = {
     backToTournament: 'Turnuvaya dön',
     otherSession: 'Başka bir çalışma',
     tcUnlimited: 'Sınırsız',
+    tcHelp3: 'Kişi başı üç dakika, eklemesiz. Refleksler için.',
+    tcHelp5: 'Kişi başı beş dakika, eklemesiz.',
+    tcHelp5i3: 'Başlangıçta beş dakika, her hamlede üç saniye ek.',
+    tcHelp10: 'Kişi başı on dakika: öğrenmek için doğru tempo.',
+    tcHelp10i5: 'Başlangıçta on dakika, her hamlede beş saniye ek.',
+    tcHelp15i10: 'On beş dakika, hamle başına on saniye: hesaplamaya vakit var.',
+    tcHelp30: 'Kişi başı otuz dakika, gerçek bir uzun oyun için.',
+    tcHelpNone: 'Saat yok. İstediğin kadar düşün.',
     opponentStrength: '≈ {elo} Elo · seviye {n}/{total}',
     ladderLabel: 'Rakibin seviyesini seç, 1 ile {n} arası',
     ladderCard: 'Seviye {n}, {nom}, yaklaşık {elo} Elo',
@@ -268,6 +278,7 @@ export const tr: Traduction = {
 
   live: {
     hintFailed: 'Şu anda ipucu hesaplanamıyor.',
+    resignConfirm: 'Oyunu terk etmek istiyor musun?',
   },
 
   appariement: {
@@ -281,6 +292,8 @@ export const tr: Traduction = {
     colourRandom: 'Rastgele',
     colourWhite: 'Beyaz',
     colourBlack: 'Siyah',
+    ratedLabel: 'Puanlı oyun',
+    rated: 'Puanlı',
     copyFailed: 'Kopyalanamadı',
   },
 
@@ -331,6 +344,13 @@ export const tr: Traduction = {
 
   guided2: {
     next: 'İleri',
+  },
+
+  moves: {
+    start: 'Baş',
+    previous: 'Önceki hamle',
+    list: 'Hamle listesi',
+    empty: 'Oynanan hamleler burada görünecek.',
   },
 
   game: {
@@ -546,6 +566,8 @@ export const tr: Traduction = {
   },
 
   revoir: {
+    nav: 'Tekrar edilecek hatalarım',
+    navHint: 'Kendi hataların, doğru zamanda yeniden karşında',
     analyse: 'Bir oyunu analiz et',
   },
 
@@ -680,7 +702,21 @@ export const tr: Traduction = {
     emailOptional: 'isteğe bağlı — yalnızca parolanı kurtarmak için kullanılır',
     usernameHint: '3 ila 20 karakter: harf, rakam, tire ve alt çizgi.',
     passwordHint: 'En az 8 karakter.',
+    signInTitle: 'Seni yeniden görmek güzel',
+    signUpTitle: '**Le Coup Parfait** ailesine katıl',
+    signInBlurb: 'Puanına, oyunlarına ve ilerlemene kaldığın yerden devam et.',
+    signUpBlurb: 'Bir kullanıcı adı, bir parola. Hepsi bu ve sonsuza dek ücretsiz.',
+    usernameHintLong: '3 ila 20 karakter: harf, rakam, tire, alt çizgi.',
+    passwordHintLong: 'En az 8 karakter. Uzunluk, sembollerden daha önemlidir.',
+    forgotPassword: 'Parolanı mı unuttun?',
+    continueWithout: 'veya hesapsız devam et →',
+    invitesYou: '{pseudo} seni oynamaya davet ediyor',
+    yourName: 'Adın',
     play: 'Oyna',
+    gameFailed: 'Oyun başlatılamadı.',
+    serverUnreachable: 'Sunucuya ulaşılamıyor.',
+    welcome: 'Hoş geldin, {pseudo}.',
+    welcomeBack: 'Seni yeniden görmek güzel, {pseudo}.',
     language: 'Dil',
     errors: {
       usernameTaken: 'Bu kullanıcı adı alınmış.',
@@ -727,7 +763,10 @@ export const tr: Traduction = {
   misc: {
     readMore: 'Devamını oku',
     dailyQuest: 'Günlük görev',
+    opponentThinking: 'Rakibin düşünüyor…',
     yourTurn: 'Sıra sende',
+    whiteToMove: 'Sıra beyazda',
+    blackToMove: 'Sıra siyahta',
     stopReading: 'Okumayı durdur',
   },
 
@@ -741,6 +780,7 @@ export const tr: Traduction = {
   last: {
     readMore: 'Devamını oku',
     board: 'Tahta',
+    seeThePage: 'Sayfayı gör',
     gameInProgress: 'Süren oyun',
   },
 
@@ -824,17 +864,26 @@ export const tr: Traduction = {
   },
 
   bits: {
+    undo: 'Geri al',
+    nextMove: 'Sonraki hamle',
+    toEnd: 'Son',
+    needsAccount: 'hesap gerektirir',
     analyse: 'Analiz',
   },
 
   rest: {
+    doorLearn: 'Satrancı sıfırdan öğren',
     doorAnalyse: 'Bir oyunu analiz et',
+    doorComputer: 'Bilgisayara karşı oyna',
     community: 'Topluluk',
     levelBeginner: 'Başlangıç',
     levelIntermediate: 'Orta',
     levelAdvanced: 'İleri',
+    positionCopied: 'Konum kopyalandı',
+    copyFailed: 'Kopyalanamıyor',
     white: 'Beyaz',
     black: 'Siyah',
+    seeYouSoon: 'Görüşürüz!',
   },
 
   admin: {

@@ -213,6 +213,8 @@ export const zh: Traduction = {
     styleHumanHint: '用数百万盘真实对局训练的网络',
     styleEngine: '引擎（Stockfish）',
     styleEngineHint: '世界最强，限制到你选择的等级',
+    styleHumanNote: 'Maia 犯的错，正是这个水平的人真正会犯的错。',
+    styleEngineNote: 'Stockfish 下得很准，然后突然走出一步弱棋。',
     step2: '执棋颜色与时限',
     yourColour: '执棋颜色',
     colour: '颜色',
@@ -252,6 +254,14 @@ export const zh: Traduction = {
     backToTournament: '返回比赛',
     otherSession: '其他训练',
     tcUnlimited: '不限时',
+    tcHelp3: '每方三分钟，不加秒。锻炼反应。',
+    tcHelp5: '每方五分钟，不加秒。',
+    tcHelp5i3: '初始五分钟，每步加三秒。',
+    tcHelp10: '每方十分钟：适合学习的节奏。',
+    tcHelp10i5: '初始十分钟，每步加五秒。',
+    tcHelp15i10: '十五分钟，每步加十秒：有时间计算。',
+    tcHelp30: '每方三十分钟，下一盘真正的慢棋。',
+    tcHelpNone: '不计时，想多久都行。',
     opponentStrength: '≈ {elo} Elo · 等级 {n}/{total}',
     ladderLabel: '选择对手等级，1 至 {n}',
     ladderCard: '等级 {n}，{nom}，约 {elo} Elo',
@@ -266,6 +276,7 @@ export const zh: Traduction = {
 
   live: {
     hintFailed: '暂时无法计算提示。',
+    resignConfirm: '要认输吗？',
   },
 
   appariement: {
@@ -279,6 +290,8 @@ export const zh: Traduction = {
     colourRandom: '随机',
     colourWhite: '白方',
     colourBlack: '黑方',
+    ratedLabel: '等级分对局',
+    rated: '计等级分',
     copyFailed: '无法复制',
   },
 
@@ -329,6 +342,13 @@ export const zh: Traduction = {
 
   guided2: {
     next: '下一步',
+  },
+
+  moves: {
+    start: '开头',
+    previous: '上一步',
+    list: '着法列表',
+    empty: '走过的棋会显示在这里。',
   },
 
   game: {
@@ -544,6 +564,8 @@ export const zh: Traduction = {
   },
 
   revoir: {
+    nav: '待复习的错误',
+    navHint: '你自己的错误，在合适的时候再次出现',
     analyse: '分析一局棋',
   },
 
@@ -678,7 +700,21 @@ export const zh: Traduction = {
     emailOptional: '可选——仅用于找回密码',
     usernameHint: '3 到 20 个字符：字母、数字、连字符和下划线。',
     passwordHint: '至少 8 个字符。',
+    signInTitle: '很高兴再次见到你',
+    signUpTitle: '加入 **Le Coup Parfait**',
+    signInBlurb: '找回你的等级分、对局和进度。',
+    signUpBlurb: '一个用户名，一个密码。就这么简单，而且永远免费。',
+    usernameHintLong: '3 到 20 个字符：字母、数字、连字符、下划线。',
+    passwordHintLong: '至少 8 个字符。长度比符号更重要。',
+    forgotPassword: '忘记密码？',
+    continueWithout: '或不用账号继续 →',
+    invitesYou: '{pseudo} 邀请你下棋',
+    yourName: '你的名字',
     play: '对弈',
+    gameFailed: '无法开始对局。',
+    serverUnreachable: '无法连接服务器。',
+    welcome: '欢迎，{pseudo}。',
+    welcomeBack: '很高兴再次见到你，{pseudo}。',
     language: '语言',
     errors: {
       usernameTaken: '该用户名已被占用。',
@@ -725,7 +761,10 @@ export const zh: Traduction = {
   misc: {
     readMore: '阅读更多',
     dailyQuest: '每日任务',
+    opponentThinking: '对手正在思考…',
     yourTurn: '轮到你了',
+    whiteToMove: '白方走棋',
+    blackToMove: '黑方走棋',
     stopReading: '停止朗读',
   },
 
@@ -739,6 +778,7 @@ export const zh: Traduction = {
   last: {
     readMore: '阅读更多',
     board: '棋盘',
+    seeThePage: '查看页面',
     gameInProgress: '进行中的对局',
   },
 
@@ -822,17 +862,26 @@ export const zh: Traduction = {
   },
 
   bits: {
+    undo: '撤销',
+    nextMove: '下一步',
+    toEnd: '结尾',
+    needsAccount: '需要账号',
     analyse: '分析',
   },
 
   rest: {
+    doorLearn: '从零开始学国际象棋',
     doorAnalyse: '分析一局棋',
+    doorComputer: '与电脑对弈',
     community: '社区',
     levelBeginner: '入门',
     levelIntermediate: '进阶',
     levelAdvanced: '熟练',
+    positionCopied: '局面已复制',
+    copyFailed: '无法复制',
     white: '白方',
     black: '黑方',
+    seeYouSoon: '回头见！',
   },
 
   admin: {

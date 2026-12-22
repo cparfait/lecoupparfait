@@ -218,6 +218,8 @@ export const ru: Traduction = {
     styleHumanHint: 'Нейросеть, обученная на миллионах настоящих партий',
     styleEngine: 'Движок (Stockfish)',
     styleEngineHint: 'Сильнейший в мире, ограниченный до выбранного уровня',
+    styleHumanNote: 'Maia ошибается так, как люди на этом уровне ошибаются на самом деле.',
+    styleEngineNote: 'Stockfish играет точно, а потом вдруг делает слабый ход.',
     step2: 'Твой цвет и контроль времени',
     yourColour: 'Твой цвет',
     colour: 'Цвет',
@@ -258,6 +260,14 @@ export const ru: Traduction = {
     backToTournament: 'Назад к турниру',
     otherSession: 'Другое занятие',
     tcUnlimited: 'Без ограничения',
+    tcHelp3: 'По три минуты, без добавления. Для реакции.',
+    tcHelp5: 'По пять минут, без добавления.',
+    tcHelp5i3: 'Пять минут в начале и три секунды за каждый ход.',
+    tcHelp10: 'По десять минут: хороший темп для учёбы.',
+    tcHelp10i5: 'Десять минут в начале и пять секунд за каждый ход.',
+    tcHelp15i10: 'Пятнадцать минут и десять секунд за ход: есть время посчитать.',
+    tcHelp30: 'По тридцать минут, для настоящей долгой партии.',
+    tcHelpNone: 'Без часов. Думай сколько нужно.',
     opponentStrength: '≈ {elo} Эло · уровень {n} из {total}',
     ladderLabel: 'Выбрать уровень соперника, от 1 до {n}',
     ladderCard: 'Уровень {n}, {nom}, около {elo} Эло',
@@ -272,6 +282,7 @@ export const ru: Traduction = {
 
   live: {
     hintFailed: 'Сейчас не удаётся вычислить подсказку.',
+    resignConfirm: 'Сдать партию?',
   },
 
   appariement: {
@@ -285,6 +296,8 @@ export const ru: Traduction = {
     colourRandom: 'Случайно',
     colourWhite: 'Белые',
     colourBlack: 'Чёрные',
+    ratedLabel: 'Рейтинговая партия',
+    rated: 'Рейтинговая',
     copyFailed: 'Не удалось скопировать',
   },
 
@@ -335,6 +348,13 @@ export const ru: Traduction = {
 
   guided2: {
     next: 'Дальше',
+  },
+
+  moves: {
+    start: 'Начало',
+    previous: 'Предыдущий ход',
+    list: 'Список ходов',
+    empty: 'Здесь появятся сделанные ходы.',
   },
 
   game: {
@@ -550,6 +570,8 @@ export const ru: Traduction = {
   },
 
   revoir: {
+    nav: 'Мои ошибки на повторение',
+    navHint: 'Твои собственные ошибки, снова и в нужный момент',
     analyse: 'Разобрать партию',
   },
 
@@ -684,7 +706,21 @@ export const ru: Traduction = {
     emailOptional: 'необязательно — нужен только для восстановления пароля',
     usernameHint: 'От 3 до 20 символов: буквы, цифры, дефис и подчёркивание.',
     passwordHint: 'Минимум 8 символов.',
+    signInTitle: 'С возвращением',
+    signUpTitle: 'Присоединяйся к **Le Coup Parfait**',
+    signInBlurb: 'Твой рейтинг, партии и прогресс ждут тебя.',
+    signUpBlurb: 'Имя и пароль. Это всё, и это бесплатно навсегда.',
+    usernameHintLong: 'От 3 до 20 символов: буквы, цифры, дефис, подчёркивание.',
+    passwordHintLong: 'Не меньше 8 символов. Длина важнее спецсимволов.',
+    forgotPassword: 'Не помнишь пароль?',
+    continueWithout: 'или продолжай без аккаунта →',
+    invitesYou: '{pseudo} приглашает тебя сыграть',
+    yourName: 'Твоё имя',
     play: 'Играть',
+    gameFailed: 'Не удалось начать партию.',
+    serverUnreachable: 'Сервер недоступен.',
+    welcome: 'Добро пожаловать, {pseudo}.',
+    welcomeBack: 'С возвращением, {pseudo}.',
     language: 'Язык',
     errors: {
       usernameTaken: 'Это имя уже занято.',
@@ -731,7 +767,10 @@ export const ru: Traduction = {
   misc: {
     readMore: 'Читать дальше',
     dailyQuest: 'Задание дня',
+    opponentThinking: 'Соперник думает…',
     yourTurn: 'Твой ход',
+    whiteToMove: 'Ход белых',
+    blackToMove: 'Ход чёрных',
     stopReading: 'Остановить чтение',
   },
 
@@ -745,6 +784,7 @@ export const ru: Traduction = {
   last: {
     readMore: 'Читать дальше',
     board: 'Доска',
+    seeThePage: 'Открыть страницу',
     gameInProgress: 'Текущая партия',
   },
 
@@ -828,17 +868,26 @@ export const ru: Traduction = {
   },
 
   bits: {
+    undo: 'Отменить',
+    nextMove: 'Следующий ход',
+    toEnd: 'Конец',
+    needsAccount: 'нужен аккаунт',
     analyse: 'Анализ',
   },
 
   rest: {
+    doorLearn: 'Научиться шахматам с нуля',
     doorAnalyse: 'Разобрать партию',
+    doorComputer: 'Сыграть с компьютером',
     community: 'Сообщество',
     levelBeginner: 'Начинающий',
     levelIntermediate: 'Средний',
     levelAdvanced: 'Опытный',
+    positionCopied: 'Позиция скопирована',
+    copyFailed: 'Не удалось скопировать',
     white: 'Белые',
     black: 'Чёрные',
+    seeYouSoon: 'До скорого!',
   },
 
   admin: {

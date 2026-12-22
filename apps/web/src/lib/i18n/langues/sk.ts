@@ -184,6 +184,8 @@ export const sk: Traduction = {
     styleHumanHint: 'Sieť trénovaná na miliónoch skutočných partií',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'Najsilnejší na svete, obmedzený na zvolenú úroveň',
+    styleHumanNote: 'Maia robí chyby, aké ľudia na tejto úrovni naozaj robia.',
+    styleEngineNote: 'Stockfish hrá presne a potom zrazu urobí slabý ťah.',
     step2: 'Tvoja farba a tempo hry',
     yourColour: 'Tvoja farba',
     colour: 'Farba',
@@ -225,6 +227,14 @@ export const sk: Traduction = {
     backToTournament: 'Späť na turnaj',
     otherSession: 'Iná lekcia',
     tcUnlimited: 'Bez obmedzenia',
+    tcHelp3: 'Tri minúty pre každého, bez prídavku. Na reflexy.',
+    tcHelp5: 'Päť minút pre každého, bez prídavku.',
+    tcHelp5i3: 'Päť minút na začiatku a tri sekundy za každý ťah.',
+    tcHelp10: 'Desať minút pre každého: správne tempo na učenie.',
+    tcHelp10i5: 'Desať minút na začiatku a päť sekúnd za každý ťah.',
+    tcHelp15i10: 'Pätnásť minút a desať sekúnd na ťah: čas na prepočet.',
+    tcHelp30: 'Tridsať minút pre každého, na naozaj dlhú partiu.',
+    tcHelpNone: 'Bez hodín. Premýšľaj, koľko potrebuješ.',
     opponentStrength: '≈ {elo} Elo · úroveň {n} z {total}',
     ladderLabel: 'Vybrať úroveň súpera, od 1 do {n}',
     ladderCard: 'Úroveň {n}, {nom}, asi {elo} Elo',
@@ -239,6 +249,7 @@ export const sk: Traduction = {
 
   live: {
     hintFailed: 'Nápovedu teraz nemožno vypočítať.',
+    resignConfirm: 'Vzdať partiu?',
   },
 
   appariement: {
@@ -252,6 +263,8 @@ export const sk: Traduction = {
     colourRandom: 'Náhodne',
     colourWhite: 'Biely',
     colourBlack: 'Čierny',
+    ratedLabel: 'Hodnotená partia',
+    rated: 'Hodnotená',
     copyFailed: 'Nedá sa skopírovať',
   },
 
@@ -302,6 +315,13 @@ export const sk: Traduction = {
 
   guided2: {
     next: 'Ďalej',
+  },
+
+  moves: {
+    start: 'Začiatok',
+    previous: 'Predchádzajúci ťah',
+    list: 'Zoznam ťahov',
+    empty: 'Zahrané ťahy sa zobrazia tu.',
   },
 
   game: {
@@ -445,6 +465,8 @@ export const sk: Traduction = {
   },
 
   revoir: {
+    nav: 'Moje chyby na zopakovanie',
+    navHint: 'Tvoje vlastné chyby, znova a v správnej chvíli',
     analyse: 'Analyzovať partiu',
   },
 
@@ -542,7 +564,21 @@ export const sk: Traduction = {
     submitSignUp: 'Vytvoriť môj účet',
     noAccount: 'Ešte nemáš účet?',
     hasAccount: 'Už máš účet?',
+    signInTitle: 'Radi ťa znova vidíme',
+    signUpTitle: 'Pridaj sa k **Le Coup Parfait**',
+    signInBlurb: 'Vráť sa k svojmu hodnoteniu, partiám a pokroku.',
+    signUpBlurb: 'Používateľské meno a heslo. To je všetko, a je to navždy zadarmo.',
+    usernameHintLong: '3 až 20 znakov: písmená, číslice, spojovník, podčiarkovník.',
+    passwordHintLong: 'Najmenej 8 znakov. Dĺžka znamená viac než symboly.',
+    forgotPassword: 'Nepamätáš si heslo?',
+    continueWithout: 'alebo pokračuj bez účtu →',
+    invitesYou: '{pseudo} ťa pozýva na partiu',
+    yourName: 'Tvoje meno',
     play: 'Hrať',
+    gameFailed: 'Partiu sa nepodarilo spustiť.',
+    serverUnreachable: 'Server je nedostupný.',
+    welcome: 'Vitaj, {pseudo}.',
+    welcomeBack: 'Radi ťa znova vidíme, {pseudo}.',
     language: 'Jazyk',
     errors: {
       usernameTaken: 'Toto používateľské meno je obsadené.',
@@ -583,7 +619,10 @@ export const sk: Traduction = {
   misc: {
     readMore: 'Čítať ďalej',
     dailyQuest: 'Úloha dňa',
+    opponentThinking: 'Súper premýšľa…',
     yourTurn: 'Si na ťahu',
+    whiteToMove: 'Biely na ťahu',
+    blackToMove: 'Čierny na ťahu',
   },
 
   quests: {
@@ -595,6 +634,7 @@ export const sk: Traduction = {
 
   last: {
     readMore: 'Čítať ďalej',
+    seeThePage: 'Zobraziť stránku',
     gameInProgress: 'Prebiehajúca partia',
   },
 
@@ -641,14 +681,23 @@ export const sk: Traduction = {
   },
 
   bits: {
+    undo: 'Späť',
+    nextMove: 'Ďalší ťah',
+    toEnd: 'Koniec',
+    needsAccount: 'vyžaduje účet',
     analyse: 'Analyzovať',
   },
 
   rest: {
+    doorLearn: 'Nauč sa šach od nuly',
     doorAnalyse: 'Analyzovať partiu',
+    doorComputer: 'Hrať proti počítaču',
     community: 'Komunita',
+    positionCopied: 'Pozícia skopírovaná',
+    copyFailed: 'Nedá sa skopírovať',
     white: 'Biely',
     black: 'Čierny',
+    seeYouSoon: 'Dovidenia!',
   },
 
   admin: {

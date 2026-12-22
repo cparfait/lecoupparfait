@@ -187,6 +187,8 @@ export const lv: Traduction = {
     styleHumanHint: 'Tīkls, kas apmācīts ar miljoniem īstu partiju',
     styleEngine: 'Programma (Stockfish)',
     styleEngineHint: 'Stiprākā pasaulē, ierobežota līdz izvēlētajam līmenim',
+    styleHumanNote: 'Maia kļūdās tā, kā cilvēki šajā līmenī patiešām kļūdās.',
+    styleEngineNote: 'Stockfish spēlē precīzi un tad pēkšņi izdara vāju gājienu.',
     step2: 'Tava krāsa un laika kontrole',
     yourColour: 'Tava krāsa',
     colour: 'Krāsa',
@@ -228,6 +230,14 @@ export const lv: Traduction = {
     backToTournament: 'Atpakaļ uz turnīru',
     otherSession: 'Cits treniņš',
     tcUnlimited: 'Bez ierobežojuma',
+    tcHelp3: 'Trīs minūtes katram, bez papildlaika. Refleksiem.',
+    tcHelp5: 'Piecas minūtes katram, bez papildlaika.',
+    tcHelp5i3: 'Piecas minūtes sākumā, trīs sekundes klāt par katru gājienu.',
+    tcHelp10: 'Desmit minūtes katram: īstais temps, lai mācītos.',
+    tcHelp10i5: 'Desmit minūtes sākumā, piecas sekundes klāt par katru gājienu.',
+    tcHelp15i10: 'Piecpadsmit minūtes, desmit sekundes par gājienu: laiks rēķināt.',
+    tcHelp30: 'Trīsdesmit minūtes katram, īstai garai partijai.',
+    tcHelpNone: 'Bez pulksteņa. Domā, cik ilgi vajag.',
     opponentStrength: '≈ {elo} Elo · līmenis {n} no {total}',
     ladderLabel: 'Izvēlies pretinieka līmeni, no 1 līdz {n}',
     ladderCard: 'Līmenis {n}, {nom}, aptuveni {elo} Elo',
@@ -242,6 +252,7 @@ export const lv: Traduction = {
 
   live: {
     hintFailed: 'Pašlaik padomu nevar aprēķināt.',
+    resignConfirm: 'Vai padoties?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const lv: Traduction = {
     colourRandom: 'Nejauši',
     colourWhite: 'Baltie',
     colourBlack: 'Melnie',
+    ratedLabel: 'Reitinga partija',
+    rated: 'Ar reitingu',
     copyFailed: 'Neizdevās nokopēt',
   },
 
@@ -305,6 +318,13 @@ export const lv: Traduction = {
 
   guided2: {
     next: 'Tālāk',
+  },
+
+  moves: {
+    start: 'Sākums',
+    previous: 'Iepriekšējais gājiens',
+    list: 'Gājienu saraksts',
+    empty: 'Izdarītie gājieni parādīsies šeit.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const lv: Traduction = {
   },
 
   revoir: {
+    nav: 'Manas kļūdas atkārtošanai',
+    navHint: 'Tavas paša kļūdas, atkal īstajā brīdī',
     analyse: 'Analizēt partiju',
   },
 
@@ -545,7 +567,21 @@ export const lv: Traduction = {
     submitSignUp: 'Izveidot manu kontu',
     noAccount: 'Vēl nav konta?',
     hasAccount: 'Jau ir konts?',
+    signInTitle: 'Prieks tevi atkal redzēt',
+    signUpTitle: 'Pievienojies: **Le Coup Parfait**',
+    signInBlurb: 'Turpini ar savu reitingu, partijām un progresu.',
+    signUpBlurb: 'Lietotājvārds un parole. Tas ir viss, un tas ir bez maksas uz visiem laikiem.',
+    usernameHintLong: 'No 3 līdz 20 zīmēm: burti, cipari, defise, pasvītra.',
+    passwordHintLong: 'Vismaz 8 zīmes. Garums ir svarīgāks par simboliem.',
+    forgotPassword: 'Aizmirsi paroli?',
+    continueWithout: 'vai turpini bez konta →',
+    invitesYou: '{pseudo} aicina tevi spēlēt',
+    yourName: 'Tavs vārds',
     play: 'Spēlēt',
+    gameFailed: 'Neizdevās sākt partiju.',
+    serverUnreachable: 'Serveris nav sasniedzams.',
+    welcome: 'Laipni lūdzam, {pseudo}.',
+    welcomeBack: 'Prieks tevi atkal redzēt, {pseudo}.',
     language: 'Valoda',
     errors: {
       usernameTaken: 'Šis lietotājvārds ir aizņemts.',
@@ -586,7 +622,10 @@ export const lv: Traduction = {
   misc: {
     readMore: 'Lasīt vairāk',
     dailyQuest: 'Dienas uzdevums',
+    opponentThinking: 'Pretinieks domā…',
     yourTurn: 'Tavs gājiens',
+    whiteToMove: 'Baltā gājiens',
+    blackToMove: 'Melnā gājiens',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const lv: Traduction = {
 
   last: {
     readMore: 'Lasīt vairāk',
+    seeThePage: 'Skatīt lapu',
     gameInProgress: 'Notiekoša partija',
   },
 
@@ -644,14 +684,23 @@ export const lv: Traduction = {
   },
 
   bits: {
+    undo: 'Atsaukt',
+    nextMove: 'Nākamais gājiens',
+    toEnd: 'Beigas',
+    needsAccount: 'vajadzīgs konts',
     analyse: 'Analizēt',
   },
 
   rest: {
+    doorLearn: 'Mācies šahu no nulles',
     doorAnalyse: 'Analizēt partiju',
+    doorComputer: 'Spēlē pret datoru',
     community: 'Kopiena',
+    positionCopied: 'Pozīcija nokopēta',
+    copyFailed: 'Nevar nokopēt',
     white: 'Baltie',
     black: 'Melnie',
+    seeYouSoon: 'Uz drīzu tikšanos!',
   },
 
   admin: {

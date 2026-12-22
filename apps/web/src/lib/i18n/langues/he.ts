@@ -182,6 +182,8 @@ export const he: Traduction = {
     styleHumanHint: 'רשת שאומנה על מיליוני משחקים אמיתיים',
     styleEngine: 'מנוע (Stockfish)',
     styleEngineHint: 'החזק בעולם, מוגבל לרמה שנבחרה',
+    styleHumanNote: '‏Maia טועה כמו שאנשים באמת טועים ברמה הזאת.',
+    styleEngineNote: '‏Stockfish משחק מדויק, ואז פתאום עושה מסע חלש.',
     step2: 'הצבע שלך וקצב הזמן',
     yourColour: 'הצבע שלך',
     colour: 'צבע',
@@ -222,6 +224,14 @@ export const he: Traduction = {
     backToTournament: 'חזרה לטורניר',
     otherSession: 'אימון אחר',
     tcUnlimited: 'ללא הגבלה',
+    tcHelp3: 'שלוש דקות לכל צד, בלי תוספת. בשביל הרפלקסים.',
+    tcHelp5: 'חמש דקות לכל צד, בלי תוספת.',
+    tcHelp5i3: 'חמש דקות בהתחלה ועוד שלוש שניות בכל מסע.',
+    tcHelp10: 'עשר דקות לכל צד: הקצב הנכון ללמידה.',
+    tcHelp10i5: 'עשר דקות בהתחלה ועוד חמש שניות בכל מסע.',
+    tcHelp15i10: 'חמש עשרה דקות ועשר שניות למסע: יש זמן לחשב.',
+    tcHelp30: 'שלושים דקות לכל צד, למשחק ארוך באמת.',
+    tcHelpNone: 'בלי שעון. יש לך את כל הזמן שצריך.',
     opponentStrength: '≈ {elo} Elo · רמה {n} מתוך {total}',
     ladderLabel: 'בחירת רמת היריב, מ-1 עד {n}',
     ladderCard: 'רמה {n}, {nom}, בערך {elo} Elo',
@@ -236,6 +246,7 @@ export const he: Traduction = {
 
   live: {
     hintFailed: 'אי אפשר לחשב רמז כרגע.',
+    resignConfirm: 'להיכנע במשחק?',
   },
 
   appariement: {
@@ -249,6 +260,8 @@ export const he: Traduction = {
     colourRandom: 'אקראי',
     colourWhite: 'לבן',
     colourBlack: 'שחור',
+    ratedLabel: 'משחק מדורג',
+    rated: 'מדורג',
     copyFailed: 'ההעתקה נכשלה',
   },
 
@@ -299,6 +312,13 @@ export const he: Traduction = {
 
   guided2: {
     next: 'הבא',
+  },
+
+  moves: {
+    start: 'התחלה',
+    previous: 'המסע הקודם',
+    list: 'רשימת המסעים',
+    empty: 'המסעים שישוחקו יופיעו כאן.',
   },
 
   game: {
@@ -442,6 +462,8 @@ export const he: Traduction = {
   },
 
   revoir: {
+    nav: 'הטעויות שלי לחזרה',
+    navHint: 'הטעויות שלך, שוב ברגע הנכון',
     analyse: 'ניתוח משחק',
   },
 
@@ -539,7 +561,21 @@ export const he: Traduction = {
     submitSignUp: 'יצירת החשבון שלי',
     noAccount: 'עדיין אין לך חשבון?',
     hasAccount: 'כבר יש לך חשבון?',
+    signInTitle: 'טוב לראות אותך שוב',
+    signUpTitle: 'להצטרף אל **Le Coup Parfait**',
+    signInBlurb: 'הדירוג, המשחקים וההתקדמות שלך מחכים לך.',
+    signUpBlurb: 'שם משתמש וסיסמה. זה הכול, וזה חינם לתמיד.',
+    usernameHintLong: 'בין 3 ל־20 תווים: אותיות, ספרות, מקף, קו תחתון.',
+    passwordHintLong: 'לפחות 8 תווים. האורך חשוב יותר מהסימנים.',
+    forgotPassword: 'שכחת את הסיסמה?',
+    continueWithout: 'או להמשיך בלי חשבון ←',
+    invitesYou: 'הזמנה למשחק מאת {pseudo}',
+    yourName: 'השם שלך',
     play: 'משחק',
+    gameFailed: 'אי אפשר להתחיל את המשחק.',
+    serverUnreachable: 'השרת אינו זמין.',
+    welcome: 'ברוכים הבאים, {pseudo}.',
+    welcomeBack: 'טוב לראות אותך שוב, {pseudo}.',
     language: 'שפה',
     errors: {
       usernameTaken: 'שם המשתמש הזה תפוס.',
@@ -580,7 +616,10 @@ export const he: Traduction = {
   misc: {
     readMore: 'קריאה נוספת',
     dailyQuest: 'משימה יומית',
+    opponentThinking: 'היריב חושב…',
     yourTurn: 'תורך',
+    whiteToMove: 'תור הלבן',
+    blackToMove: 'תור השחור',
   },
 
   quests: {
@@ -592,6 +631,7 @@ export const he: Traduction = {
 
   last: {
     readMore: 'קריאה נוספת',
+    seeThePage: 'לצפייה בדף',
     gameInProgress: 'משחק פעיל',
   },
 
@@ -638,14 +678,23 @@ export const he: Traduction = {
   },
 
   bits: {
+    undo: 'ביטול',
+    nextMove: 'המסע הבא',
+    toEnd: 'סוף',
+    needsAccount: 'דורש חשבון',
     analyse: 'ניתוח',
   },
 
   rest: {
+    doorLearn: 'ללמוד שחמט מאפס',
     doorAnalyse: 'ניתוח משחק',
+    doorComputer: 'לשחק נגד המחשב',
     community: 'קהילה',
+    positionCopied: 'העמדה הועתקה',
+    copyFailed: 'אי אפשר להעתיק',
     white: 'לבן',
     black: 'שחור',
+    seeYouSoon: 'להתראות!',
   },
 
   admin: {

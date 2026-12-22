@@ -186,6 +186,8 @@ export const az: Traduction = {
     styleHumanHint: 'Milyonlarla real oyunla öyrədilmiş şəbəkə',
     styleEngine: 'Proqram (Stockfish)',
     styleEngineHint: 'Dünyanın ən güclüsü, seçdiyin səviyyəyə endirilib',
+    styleHumanNote: 'Maia o səviyyədə insanların həqiqətən etdiyi səhvləri edir.',
+    styleEngineNote: 'Stockfish dəqiq oynayır, sonra birdən zəif gediş edir.',
     step2: 'Rəngin və vaxt nəzarəti',
     yourColour: 'Rəngin',
     colour: 'Rəng',
@@ -227,6 +229,14 @@ export const az: Traduction = {
     backToTournament: 'Turnirə qayıt',
     otherSession: 'Başqa məşq',
     tcUnlimited: 'Limitsiz',
+    tcHelp3: 'Hər kəsə üç dəqiqə, əlavəsiz. Reflekslər üçün.',
+    tcHelp5: 'Hər kəsə beş dəqiqə, əlavəsiz.',
+    tcHelp5i3: 'Başlanğıcda beş dəqiqə, hər gedişdə üç saniyə əlavə.',
+    tcHelp10: 'Hər kəsə on dəqiqə: öyrənmək üçün düzgün temp.',
+    tcHelp10i5: 'Başlanğıcda on dəqiqə, hər gedişdə beş saniyə əlavə.',
+    tcHelp15i10: 'On beş dəqiqə, gedişə on saniyə: hesablamağa vaxt var.',
+    tcHelp30: 'Hər kəsə otuz dəqiqə, əsl uzun partiya üçün.',
+    tcHelpNone: 'Saat yoxdur. Lazım olan qədər düşün.',
     opponentStrength: '≈ {elo} Elo · səviyyə {n}/{total}',
     ladderLabel: 'Rəqibin səviyyəsini seç, 1–{n}',
     ladderCard: 'Səviyyə {n}, {nom}, təxminən {elo} Elo',
@@ -241,6 +251,7 @@ export const az: Traduction = {
 
   live: {
     hintFailed: 'Hazırda ipucu hesablana bilmir.',
+    resignConfirm: 'Partiyanı təslim edirsən?',
   },
 
   appariement: {
@@ -254,6 +265,8 @@ export const az: Traduction = {
     colourRandom: 'Təsadüfi',
     colourWhite: 'Ağlar',
     colourBlack: 'Qaralar',
+    ratedLabel: 'Reytinqli partiya',
+    rated: 'Reytinqli',
     copyFailed: 'Kopyalamaq alınmadı',
   },
 
@@ -304,6 +317,13 @@ export const az: Traduction = {
 
   guided2: {
     next: 'Növbəti',
+  },
+
+  moves: {
+    start: 'Əvvəl',
+    previous: 'Əvvəlki gediş',
+    list: 'Gedişlər siyahısı',
+    empty: 'Oynanan gedişlər burada görünəcək.',
   },
 
   game: {
@@ -447,6 +467,8 @@ export const az: Traduction = {
   },
 
   revoir: {
+    nav: 'Təkrarlanacaq səhvlərim',
+    navHint: 'Öz səhvlərin, doğru anda yenidən',
     analyse: 'Oyunu təhlil et',
   },
 
@@ -544,7 +566,21 @@ export const az: Traduction = {
     submitSignUp: 'Hesabımı yarat',
     noAccount: 'Hələ hesabın yoxdur?',
     hasAccount: 'Artıq hesabın var?',
+    signInTitle: 'Səni yenidən görmək xoşdur',
+    signUpTitle: '**Le Coup Parfait** oyununa qoşul',
+    signInBlurb: 'Reytinqinə, partiyalarına və irəliləyişinə qayıt.',
+    signUpBlurb: 'Bir istifadəçi adı, bir parol. Hamısı budur və həmişəlik pulsuzdur.',
+    usernameHintLong: '3-20 simvol: hərflər, rəqəmlər, defis, alt xətt.',
+    passwordHintLong: 'Ən azı 8 simvol. Uzunluq işarələrdən daha vacibdir.',
+    forgotPassword: 'Parolu unutmusan?',
+    continueWithout: 'və ya hesabsız davam et →',
+    invitesYou: '{pseudo} səni oynamağa dəvət edir',
+    yourName: 'Adın',
     play: 'Oyna',
+    gameFailed: 'Partiyanı başlatmaq olmadı.',
+    serverUnreachable: 'Serverə qoşulmaq olmur.',
+    welcome: 'Xoş gəldin, {pseudo}.',
+    welcomeBack: 'Səni yenidən görmək xoşdur, {pseudo}.',
     language: 'Dil',
     errors: {
       usernameTaken: 'Bu istifadəçi adı tutulub.',
@@ -585,7 +621,10 @@ export const az: Traduction = {
   misc: {
     readMore: 'Ardını oxu',
     dailyQuest: 'Gündəlik tapşırıq',
+    opponentThinking: 'Rəqib düşünür…',
     yourTurn: 'Sənin növbən',
+    whiteToMove: 'Ağların gedişi',
+    blackToMove: 'Qaraların gedişi',
   },
 
   quests: {
@@ -597,6 +636,7 @@ export const az: Traduction = {
 
   last: {
     readMore: 'Ardını oxu',
+    seeThePage: 'Səhifəyə bax',
     gameInProgress: 'Davam edən oyun',
   },
 
@@ -643,14 +683,23 @@ export const az: Traduction = {
   },
 
   bits: {
+    undo: 'Geri al',
+    nextMove: 'Növbəti gediş',
+    toEnd: 'Son',
+    needsAccount: 'hesab tələb edir',
     analyse: 'Təhlil et',
   },
 
   rest: {
+    doorLearn: 'Şahmatı sıfırdan öyrən',
     doorAnalyse: 'Oyunu təhlil et',
+    doorComputer: 'Kompüterə qarşı oyna',
     community: 'İcma',
+    positionCopied: 'Mövqe kopyalandı',
+    copyFailed: 'Kopyalamaq olmur',
     white: 'Ağlar',
     black: 'Qaralar',
+    seeYouSoon: 'Tezliklə görüşərik!',
   },
 
   admin: {

@@ -186,6 +186,8 @@ export const lt: Traduction = {
     styleHumanHint: 'Tinklas, išmokytas iš milijonų tikrų partijų',
     styleEngine: 'Programa (Stockfish)',
     styleEngineHint: 'Stipriausia pasaulyje, apribota iki pasirinkto lygio',
+    styleHumanNote: 'Maia klysta taip, kaip žmonės šiame lygyje iš tikrųjų klysta.',
+    styleEngineNote: 'Stockfish žaidžia tiksliai, o tada staiga padaro silpną ėjimą.',
     step2: 'Tavo spalva ir laiko kontrolė',
     yourColour: 'Tavo spalva',
     colour: 'Spalva',
@@ -227,6 +229,14 @@ export const lt: Traduction = {
     backToTournament: 'Atgal į turnyrą',
     otherSession: 'Kita treniruotė',
     tcUnlimited: 'Be apribojimo',
+    tcHelp3: 'Po tris minutes, be priedo. Refleksams.',
+    tcHelp5: 'Po penkias minutes, be priedo.',
+    tcHelp5i3: 'Penkios minutės pradžioje ir trys sekundės už kiekvieną ėjimą.',
+    tcHelp10: 'Po dešimt minučių: tinkamas tempas mokytis.',
+    tcHelp10i5: 'Dešimt minučių pradžioje ir penkios sekundės už kiekvieną ėjimą.',
+    tcHelp15i10: 'Penkiolika minučių ir dešimt sekundžių ėjimui: yra laiko skaičiuoti.',
+    tcHelp30: 'Po trisdešimt minučių, tikrai ilgai partijai.',
+    tcHelpNone: 'Be laikrodžio. Galvok, kiek reikia.',
     opponentStrength: '≈ {elo} Elo · {n} lygis iš {total}',
     ladderLabel: 'Pasirink varžovo lygį, nuo 1 iki {n}',
     ladderCard: '{n} lygis, {nom}, apie {elo} Elo',
@@ -241,6 +251,7 @@ export const lt: Traduction = {
 
   live: {
     hintFailed: 'Šiuo metu užuominos apskaičiuoti nepavyksta.',
+    resignConfirm: 'Pasiduoti?',
   },
 
   appariement: {
@@ -254,6 +265,8 @@ export const lt: Traduction = {
     colourRandom: 'Atsitiktinai',
     colourWhite: 'Baltieji',
     colourBlack: 'Juodieji',
+    ratedLabel: 'Reitinginė partija',
+    rated: 'Reitinginė',
     copyFailed: 'Nepavyko nukopijuoti',
   },
 
@@ -304,6 +317,13 @@ export const lt: Traduction = {
 
   guided2: {
     next: 'Toliau',
+  },
+
+  moves: {
+    start: 'Pradžia',
+    previous: 'Ankstesnis ėjimas',
+    list: 'Ėjimų sąrašas',
+    empty: 'Atlikti ėjimai atsiras čia.',
   },
 
   game: {
@@ -447,6 +467,8 @@ export const lt: Traduction = {
   },
 
   revoir: {
+    nav: 'Mano klaidos kartojimui',
+    navHint: 'Tavo paties klaidos, vėl tinkamu metu',
     analyse: 'Analizuoti partiją',
   },
 
@@ -544,7 +566,21 @@ export const lt: Traduction = {
     submitSignUp: 'Sukurti mano paskyrą',
     noAccount: 'Dar neturi paskyros?',
     hasAccount: 'Jau turi paskyrą?',
+    signInTitle: 'Malonu vėl tave matyti',
+    signUpTitle: 'Prisijunk prie **Le Coup Parfait**',
+    signInBlurb: 'Tęsk savo reitingą, partijas ir pažangą.',
+    signUpBlurb: 'Naudotojo vardas ir slaptažodis. Tai viskas, ir tai nemokama visam laikui.',
+    usernameHintLong: 'Nuo 3 iki 20 ženklų: raidės, skaitmenys, brūkšnelis, pabraukimas.',
+    passwordHintLong: 'Bent 8 ženklai. Ilgis svarbiau už simbolius.',
+    forgotPassword: 'Pamiršai slaptažodį?',
+    continueWithout: 'arba tęsk be paskyros →',
+    invitesYou: '{pseudo} kviečia tave žaisti',
+    yourName: 'Tavo vardas',
     play: 'Žaisti',
+    gameFailed: 'Nepavyko pradėti partijos.',
+    serverUnreachable: 'Serveris nepasiekiamas.',
+    welcome: 'Sveiki, {pseudo}.',
+    welcomeBack: 'Malonu vėl tave matyti, {pseudo}.',
     language: 'Kalba',
     errors: {
       usernameTaken: 'Šis naudotojo vardas užimtas.',
@@ -585,7 +621,10 @@ export const lt: Traduction = {
   misc: {
     readMore: 'Skaityti toliau',
     dailyQuest: 'Dienos užduotis',
+    opponentThinking: 'Varžovas galvoja…',
     yourTurn: 'Tavo ėjimas',
+    whiteToMove: 'Baltųjų ėjimas',
+    blackToMove: 'Juodųjų ėjimas',
   },
 
   quests: {
@@ -597,6 +636,7 @@ export const lt: Traduction = {
 
   last: {
     readMore: 'Skaityti toliau',
+    seeThePage: 'Žiūrėti puslapį',
     gameInProgress: 'Vykstanti partija',
   },
 
@@ -643,14 +683,23 @@ export const lt: Traduction = {
   },
 
   bits: {
+    undo: 'Atšaukti',
+    nextMove: 'Kitas ėjimas',
+    toEnd: 'Pabaiga',
+    needsAccount: 'reikia paskyros',
     analyse: 'Analizuoti',
   },
 
   rest: {
+    doorLearn: 'Mokykis šachmatų nuo nulio',
     doorAnalyse: 'Analizuoti partiją',
+    doorComputer: 'Žaisk su kompiuteriu',
     community: 'Bendruomenė',
+    positionCopied: 'Pozicija nukopijuota',
+    copyFailed: 'Nepavyko nukopijuoti',
     white: 'Baltieji',
     black: 'Juodieji',
+    seeYouSoon: 'Iki greito!',
   },
 
   admin: {

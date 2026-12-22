@@ -188,6 +188,8 @@ export const id: Traduction = {
     styleHumanHint: 'Jaringan yang dilatih dengan jutaan partai nyata',
     styleEngine: 'Mesin (Stockfish)',
     styleEngineHint: 'Terkuat di dunia, dibatasi ke level pilihanmu',
+    styleHumanNote: 'Maia salah seperti orang memang salah di level itu.',
+    styleEngineNote: 'Stockfish bermain akurat, lalu tiba-tiba membuat langkah lemah.',
     step2: 'Warnamu dan kontrol waktu',
     yourColour: 'Warnamu',
     colour: 'Warna',
@@ -230,6 +232,14 @@ export const id: Traduction = {
     backToTournament: 'Kembali ke turnamen',
     otherSession: 'Sesi lain',
     tcUnlimited: 'Tanpa batas',
+    tcHelp3: 'Masing-masing tiga menit, tanpa tambahan. Untuk refleks.',
+    tcHelp5: 'Masing-masing lima menit, tanpa tambahan.',
+    tcHelp5i3: 'Lima menit di awal, tambah tiga detik tiap langkah.',
+    tcHelp10: 'Masing-masing sepuluh menit: tempo yang pas untuk belajar.',
+    tcHelp10i5: 'Sepuluh menit di awal, tambah lima detik tiap langkah.',
+    tcHelp15i10: 'Lima belas menit, sepuluh detik per langkah: ada waktu menghitung.',
+    tcHelp30: 'Masing-masing tiga puluh menit, untuk partai yang benar-benar panjang.',
+    tcHelpNone: 'Tanpa jam. Pikirkan selama yang kamu perlu.',
     opponentStrength: '≈ {elo} Elo · level {n} dari {total}',
     ladderLabel: 'Pilih level lawan, dari 1 hingga {n}',
     ladderCard: 'Level {n}, {nom}, sekitar {elo} Elo',
@@ -244,6 +254,7 @@ export const id: Traduction = {
 
   live: {
     hintFailed: 'Petunjuk tidak dapat dihitung saat ini.',
+    resignConfirm: 'Menyerah di partai ini?',
   },
 
   appariement: {
@@ -257,6 +268,8 @@ export const id: Traduction = {
     colourRandom: 'Acak',
     colourWhite: 'Putih',
     colourBlack: 'Hitam',
+    ratedLabel: 'Partai berperingkat',
+    rated: 'Berperingkat',
     copyFailed: 'Gagal menyalin',
   },
 
@@ -308,6 +321,13 @@ export const id: Traduction = {
 
   guided2: {
     next: 'Berikutnya',
+  },
+
+  moves: {
+    start: 'Awal',
+    previous: 'Langkah sebelumnya',
+    list: 'Daftar langkah',
+    empty: 'Langkah yang dimainkan akan muncul di sini.',
   },
 
   game: {
@@ -451,6 +471,8 @@ export const id: Traduction = {
   },
 
   revoir: {
+    nav: 'Kesalahanku untuk diulang',
+    navHint: 'Kesalahanmu sendiri, muncul lagi di saat yang tepat',
     analyse: 'Analisis partai',
   },
 
@@ -548,7 +570,21 @@ export const id: Traduction = {
     submitSignUp: 'Buat akunku',
     noAccount: 'Belum punya akun?',
     hasAccount: 'Sudah punya akun?',
+    signInTitle: 'Senang bertemu lagi',
+    signUpTitle: 'Gabung dengan **Le Coup Parfait**',
+    signInBlurb: 'Lanjutkan peringkat, partai, dan kemajuanmu.',
+    signUpBlurb: 'Satu nama pengguna, satu kata sandi. Itu saja, dan gratis selamanya.',
+    usernameHintLong: '3 sampai 20 karakter: huruf, angka, tanda hubung, garis bawah.',
+    passwordHintLong: 'Minimal 8 karakter. Panjang lebih penting daripada simbol.',
+    forgotPassword: 'Lupa kata sandi?',
+    continueWithout: 'atau lanjut tanpa akun →',
+    invitesYou: '{pseudo} mengajakmu bermain',
+    yourName: 'Namamu',
     play: 'Main',
+    gameFailed: 'Partai tidak bisa dimulai.',
+    serverUnreachable: 'Server tidak dapat dijangkau.',
+    welcome: 'Selamat datang, {pseudo}.',
+    welcomeBack: 'Senang bertemu lagi, {pseudo}.',
     language: 'Bahasa',
     errors: {
       usernameTaken: 'Nama pengguna itu sudah dipakai.',
@@ -589,7 +625,10 @@ export const id: Traduction = {
   misc: {
     readMore: 'Baca selengkapnya',
     dailyQuest: 'Misi harian',
+    opponentThinking: 'Lawanmu sedang berpikir…',
     yourTurn: 'Giliranmu',
+    whiteToMove: 'Giliran Putih',
+    blackToMove: 'Giliran Hitam',
   },
 
   quests: {
@@ -601,6 +640,7 @@ export const id: Traduction = {
 
   last: {
     readMore: 'Baca selengkapnya',
+    seeThePage: 'Lihat halaman',
     gameInProgress: 'Partai berlangsung',
   },
 
@@ -647,14 +687,23 @@ export const id: Traduction = {
   },
 
   bits: {
+    undo: 'Urungkan',
+    nextMove: 'Langkah berikutnya',
+    toEnd: 'Akhir',
+    needsAccount: 'perlu akun',
     analyse: 'Analisis',
   },
 
   rest: {
+    doorLearn: 'Belajar catur dari nol',
     doorAnalyse: 'Analisis partai',
+    doorComputer: 'Main melawan komputer',
     community: 'Komunitas',
+    positionCopied: 'Posisi disalin',
+    copyFailed: 'Tidak bisa menyalin',
     white: 'Putih',
     black: 'Hitam',
+    seeYouSoon: 'Sampai jumpa!',
   },
 
   admin: {

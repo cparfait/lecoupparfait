@@ -220,6 +220,8 @@ export const ro: Traduction = {
     styleHumanHint: 'O rețea antrenată pe milioane de partide reale',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'Cel mai puternic din lume, limitat la nivelul ales',
+    styleHumanNote: 'Maia greșește așa cum greșesc cu adevărat oamenii la acest nivel.',
+    styleEngineNote: 'Stockfish joacă precis, apoi face din senin o mutare slabă.',
     step2: 'Culoarea ta și controlul de timp',
     yourColour: 'Culoarea ta',
     colour: 'Culoare',
@@ -262,6 +264,14 @@ export const ro: Traduction = {
     backToTournament: 'Înapoi la turneu',
     otherSession: 'Altă ședință',
     tcUnlimited: 'Fără limită',
+    tcHelp3: 'Trei minute fiecare, fără increment. Pentru reflexe.',
+    tcHelp5: 'Cinci minute fiecare, fără increment.',
+    tcHelp5i3: 'Cinci minute la început, trei secunde în plus la fiecare mutare.',
+    tcHelp10: 'Zece minute fiecare: ritmul potrivit pentru învățat.',
+    tcHelp10i5: 'Zece minute la început, cinci secunde în plus la fiecare mutare.',
+    tcHelp15i10: 'Cincisprezece minute, zece secunde pe mutare: timp de calcul.',
+    tcHelp30: 'Treizeci de minute fiecare, pentru o partidă cu adevărat lungă.',
+    tcHelpNone: 'Fără ceas. Ia-ți tot timpul necesar.',
     opponentStrength: '≈ {elo} Elo · nivelul {n} din {total}',
     ladderLabel: 'Alege nivelul adversarului, de la 1 la {n}',
     ladderCard: 'Nivelul {n}, {nom}, aproximativ {elo} Elo',
@@ -276,6 +286,7 @@ export const ro: Traduction = {
 
   live: {
     hintFailed: 'Nu se poate calcula un indiciu acum.',
+    resignConfirm: 'Cedezi partida?',
   },
 
   appariement: {
@@ -289,6 +300,8 @@ export const ro: Traduction = {
     colourRandom: 'Aleatoriu',
     colourWhite: 'Alb',
     colourBlack: 'Negru',
+    ratedLabel: 'Partidă cu rating',
+    rated: 'Cu rating',
     copyFailed: 'Nu s-a putut copia',
   },
 
@@ -341,6 +354,13 @@ export const ro: Traduction = {
 
   guided2: {
     next: 'Înainte',
+  },
+
+  moves: {
+    start: 'Început',
+    previous: 'Mutarea precedentă',
+    list: 'Lista mutărilor',
+    empty: 'Mutările jucate vor apărea aici.',
   },
 
   game: {
@@ -556,6 +576,8 @@ export const ro: Traduction = {
   },
 
   revoir: {
+    nav: 'Greșelile mele de revăzut',
+    navHint: 'Propriile tale greșeli, readuse la momentul potrivit',
     analyse: 'Analizează o partidă',
   },
 
@@ -690,7 +712,21 @@ export const ro: Traduction = {
     emailOptional: 'opțional — servește doar la recuperarea parolei',
     usernameHint: 'De la 3 la 20 de caractere: litere, cifre, cratimă și liniuță de subliniere.',
     passwordHint: 'Minimum 8 caractere.',
+    signInTitle: 'Ne bucurăm să te revedem',
+    signUpTitle: 'Alătură-te **Le Coup Parfait**',
+    signInBlurb: 'Regăsește-ți ratingul, partidele și progresul.',
+    signUpBlurb: 'Un nume de utilizator, o parolă. Atât, și este gratuit pentru totdeauna.',
+    usernameHintLong: 'Între 3 și 20 de caractere: litere, cifre, cratimă, liniuță jos.',
+    passwordHintLong: 'Minimum 8 caractere. Lungimea contează mai mult decât simbolurile.',
+    forgotPassword: 'Ai uitat parola?',
+    continueWithout: 'sau continuă fără cont →',
+    invitesYou: '{pseudo} te invită la joc',
+    yourName: 'Numele tău',
     play: 'Joacă',
+    gameFailed: 'Partida nu a putut fi pornită.',
+    serverUnreachable: 'Serverul nu poate fi contactat.',
+    welcome: 'Bun venit, {pseudo}.',
+    welcomeBack: 'Ne bucurăm să te revedem, {pseudo}.',
     language: 'Limbă',
     errors: {
       usernameTaken: 'Acest nume este deja luat.',
@@ -737,7 +773,10 @@ export const ro: Traduction = {
   misc: {
     readMore: 'Citește mai mult',
     dailyQuest: 'Misiunea zilei',
+    opponentThinking: 'Adversarul se gândește…',
     yourTurn: 'E rândul tău',
+    whiteToMove: 'Albul la mutare',
+    blackToMove: 'Negrul la mutare',
     stopReading: 'Oprește citirea',
   },
 
@@ -751,6 +790,7 @@ export const ro: Traduction = {
   last: {
     readMore: 'Citește mai mult',
     board: 'Tablă',
+    seeThePage: 'Vezi pagina',
     gameInProgress: 'Partidă în curs',
   },
 
@@ -834,17 +874,26 @@ export const ro: Traduction = {
   },
 
   bits: {
+    undo: 'Anulează',
+    nextMove: 'Mutarea următoare',
+    toEnd: 'Sfârșit',
+    needsAccount: 'necesită un cont',
     analyse: 'Analiză',
   },
 
   rest: {
+    doorLearn: 'Învață șah de la zero',
     doorAnalyse: 'Analizează o partidă',
+    doorComputer: 'Joacă împotriva calculatorului',
     community: 'Comunitate',
     levelBeginner: 'Începător',
     levelIntermediate: 'Intermediar',
     levelAdvanced: 'Avansat',
+    positionCopied: 'Poziție copiată',
+    copyFailed: 'Nu se poate copia',
     white: 'Alb',
     black: 'Negru',
+    seeYouSoon: 'Pe curând!',
   },
 
   admin: {

@@ -214,6 +214,8 @@ export const ja: Traduction = {
     styleHumanHint: '何百万もの実戦で学習したネットワーク',
     styleEngine: 'エンジン（Stockfish）',
     styleEngineHint: '世界最強を、選んだレベルまで抑えたもの',
+    styleHumanNote: 'Maiaは、そのレベルの人が実際にするミスをします。',
+    styleEngineNote: 'Stockfishは正確に指し、突然弱い手を指します。',
     step2: '手番の色と持ち時間',
     yourColour: '手番の色',
     colour: '色',
@@ -254,6 +256,14 @@ export const ja: Traduction = {
     backToTournament: 'トーナメントに戻る',
     otherSession: '別のセッション',
     tcUnlimited: '無制限',
+    tcHelp3: '各3分、加算なし。反射神経を鍛えます。',
+    tcHelp5: '各5分、加算なし。',
+    tcHelp5i3: '持ち時間5分、1手ごとに3秒加算。',
+    tcHelp10: '各10分。学ぶのにちょうどよいペースです。',
+    tcHelp10i5: '持ち時間10分、1手ごとに5秒加算。',
+    tcHelp15i10: '15分、1手ごとに10秒加算。読む時間があります。',
+    tcHelp30: '各30分。本格的な長い対局に。',
+    tcHelpNone: '時計なし。好きなだけ考えられます。',
     opponentStrength: '≈ {elo} Elo · レベル {n}/{total}',
     ladderLabel: '相手のレベルを 1〜{n} から選ぶ',
     ladderCard: 'レベル {n}、{nom}、約 {elo} Elo',
@@ -268,6 +278,7 @@ export const ja: Traduction = {
 
   live: {
     hintFailed: '今はヒントを計算できません。',
+    resignConfirm: '投了しますか？',
   },
 
   appariement: {
@@ -281,6 +292,8 @@ export const ja: Traduction = {
     colourRandom: 'ランダム',
     colourWhite: '白',
     colourBlack: '黒',
+    ratedLabel: 'レート戦',
+    rated: 'レートあり',
     copyFailed: 'コピーできませんでした',
   },
 
@@ -332,6 +345,13 @@ export const ja: Traduction = {
 
   guided2: {
     next: '次へ',
+  },
+
+  moves: {
+    start: '最初',
+    previous: '前の手',
+    list: '指し手一覧',
+    empty: '指した手がここに表示されます。',
   },
 
   game: {
@@ -547,6 +567,8 @@ export const ja: Traduction = {
   },
 
   revoir: {
+    nav: '復習するミス',
+    navHint: '自分のミスが、ちょうどよい時期にもう一度',
     analyse: '対局を解析する',
   },
 
@@ -681,7 +703,21 @@ export const ja: Traduction = {
     emailOptional: '任意——パスワードの再発行にだけ使います',
     usernameHint: '3〜20文字：英数字、ハイフン、アンダースコア。',
     passwordHint: '8文字以上。',
+    signInTitle: 'おかえりなさい',
+    signUpTitle: '**Le Coup Parfait** に参加',
+    signInBlurb: 'レート、対局、進み具合の続きから。',
+    signUpBlurb: 'ユーザー名とパスワードだけ。ずっと無料です。',
+    usernameHintLong: '3〜20文字：英字、数字、ハイフン、アンダースコア。',
+    passwordHintLong: '8文字以上。記号よりも長さが大切です。',
+    forgotPassword: 'パスワードを忘れましたか？',
+    continueWithout: 'またはアカウントなしで続ける →',
+    invitesYou: '{pseudo}さんから対局の招待です',
+    yourName: 'あなたの名前',
     play: '対局',
+    gameFailed: '対局を開始できませんでした。',
+    serverUnreachable: 'サーバーに接続できません。',
+    welcome: 'ようこそ、{pseudo}さん。',
+    welcomeBack: 'おかえりなさい、{pseudo}さん。',
     language: '言語',
     errors: {
       usernameTaken: 'そのユーザー名はすでに使われています。',
@@ -728,7 +764,10 @@ export const ja: Traduction = {
   misc: {
     readMore: '続きを読む',
     dailyQuest: '今日のクエスト',
+    opponentThinking: '相手が考えています…',
     yourTurn: 'あなたの手番',
+    whiteToMove: '白の手番',
+    blackToMove: '黒の手番',
     stopReading: '読み上げを止める',
   },
 
@@ -742,6 +781,7 @@ export const ja: Traduction = {
   last: {
     readMore: '続きを読む',
     board: '盤',
+    seeThePage: 'ページを見る',
     gameInProgress: '進行中の対局',
   },
 
@@ -825,17 +865,26 @@ export const ja: Traduction = {
   },
 
   bits: {
+    undo: '元に戻す',
+    nextMove: '次の手',
+    toEnd: '最後',
+    needsAccount: 'アカウントが必要',
     analyse: '解析',
   },
 
   rest: {
+    doorLearn: 'チェスをゼロから学ぶ',
     doorAnalyse: '対局を解析する',
+    doorComputer: 'コンピューターと対戦',
     community: 'コミュニティ',
     levelBeginner: '入門',
     levelIntermediate: '中級',
     levelAdvanced: '上級',
+    positionCopied: '局面をコピーしました',
+    copyFailed: 'コピーできません',
     white: '白',
     black: '黒',
+    seeYouSoon: 'またね！',
   },
 
   admin: {

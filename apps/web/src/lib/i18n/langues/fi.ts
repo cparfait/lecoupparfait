@@ -188,6 +188,8 @@ export const fi: Traduction = {
     styleHumanHint: 'Miljoonilla oikeilla peleillä opetettu verkko',
     styleEngine: 'Moottori (Stockfish)',
     styleEngineHint: 'Maailman vahvin, hillittynä valitulle tasolle',
+    styleHumanNote: 'Maia tekee virheitä, joita ihmiset oikeasti tekevät sillä tasolla.',
+    styleEngineNote: 'Stockfish pelaa tarkasti ja tekee sitten yllättäen heikon siirron.',
     step2: 'Värisi ja miettimisaika',
     yourColour: 'Värisi',
     colour: 'Väri',
@@ -230,6 +232,14 @@ export const fi: Traduction = {
     backToTournament: 'Takaisin turnaukseen',
     otherSession: 'Toinen harjoitus',
     tcUnlimited: 'Ei rajaa',
+    tcHelp3: 'Kolme minuuttia kummallekin, ei lisäaikaa. Reflekseille.',
+    tcHelp5: 'Viisi minuuttia kummallekin, ei lisäaikaa.',
+    tcHelp5i3: 'Viisi minuuttia alussa, kolme sekuntia lisää joka siirrosta.',
+    tcHelp10: 'Kymmenen minuuttia kummallekin: sopiva tahti oppimiseen.',
+    tcHelp10i5: 'Kymmenen minuuttia alussa, viisi sekuntia lisää joka siirrosta.',
+    tcHelp15i10: 'Viisitoista minuuttia, kymmenen sekuntia siirtoa kohti: aikaa laskea.',
+    tcHelp30: 'Kolmekymmentä minuuttia kummallekin, kunnon pitkään peliin.',
+    tcHelpNone: 'Ei kelloa. Mieti niin kauan kuin tarvitset.',
     opponentStrength: '≈ {elo} Elo · taso {n}/{total}',
     ladderLabel: 'Valitse vastustajan taso, 1–{n}',
     ladderCard: 'Taso {n}, {nom}, noin {elo} Elo',
@@ -244,6 +254,7 @@ export const fi: Traduction = {
 
   live: {
     hintFailed: 'Vihjettä ei voi laskea juuri nyt.',
+    resignConfirm: 'Luovutatko pelin?',
   },
 
   appariement: {
@@ -257,6 +268,8 @@ export const fi: Traduction = {
     colourRandom: 'Satunnainen',
     colourWhite: 'Valkea',
     colourBlack: 'Musta',
+    ratedLabel: 'Pisteytetty peli',
+    rated: 'Pisteytetty',
     copyFailed: 'Kopiointi ei onnistunut',
   },
 
@@ -308,6 +321,13 @@ export const fi: Traduction = {
 
   guided2: {
     next: 'Seuraava',
+  },
+
+  moves: {
+    start: 'Alku',
+    previous: 'Edellinen siirto',
+    list: 'Siirtoluettelo',
+    empty: 'Pelatut siirrot näkyvät täällä.',
   },
 
   game: {
@@ -451,6 +471,8 @@ export const fi: Traduction = {
   },
 
   revoir: {
+    nav: 'Kerrattavat virheeni',
+    navHint: 'Omat virheesi, uudelleen oikealla hetkellä',
     analyse: 'Analysoi peli',
   },
 
@@ -548,7 +570,21 @@ export const fi: Traduction = {
     submitSignUp: 'Luo tilini',
     noAccount: 'Eikö sinulla ole vielä tiliä?',
     hasAccount: 'Onko sinulla jo tili?',
+    signInTitle: 'Mukava nähdä taas',
+    signUpTitle: 'Liity: **Le Coup Parfait**',
+    signInBlurb: 'Jatka vahvuusluvustasi, peleistäsi ja edistymisestäsi.',
+    signUpBlurb: 'Käyttäjänimi ja salasana. Siinä kaikki, ja se on ilmaista ikuisesti.',
+    usernameHintLong: '3–20 merkkiä: kirjaimia, numeroita, yhdysmerkki, alaviiva.',
+    passwordHintLong: 'Vähintään 8 merkkiä. Pituus merkitsee enemmän kuin erikoismerkit.',
+    forgotPassword: 'Unohditko salasanasi?',
+    continueWithout: 'tai jatka ilman tiliä →',
+    invitesYou: '{pseudo} kutsuu sinut pelaamaan',
+    yourName: 'Nimesi',
     play: 'Pelaa',
+    gameFailed: 'Peliä ei voitu aloittaa.',
+    serverUnreachable: 'Palvelimeen ei saada yhteyttä.',
+    welcome: 'Tervetuloa, {pseudo}.',
+    welcomeBack: 'Mukava nähdä taas, {pseudo}.',
     language: 'Kieli',
     errors: {
       usernameTaken: 'Käyttäjänimi on varattu.',
@@ -589,7 +625,10 @@ export const fi: Traduction = {
   misc: {
     readMore: 'Lue lisää',
     dailyQuest: 'Päivän tehtävä',
+    opponentThinking: 'Vastustaja miettii…',
     yourTurn: 'Sinun vuorosi',
+    whiteToMove: 'Valkean vuoro',
+    blackToMove: 'Mustan vuoro',
   },
 
   quests: {
@@ -601,6 +640,7 @@ export const fi: Traduction = {
 
   last: {
     readMore: 'Lue lisää',
+    seeThePage: 'Katso sivu',
     gameInProgress: 'Peli käynnissä',
   },
 
@@ -647,14 +687,23 @@ export const fi: Traduction = {
   },
 
   bits: {
+    undo: 'Kumoa',
+    nextMove: 'Seuraava siirto',
+    toEnd: 'Loppu',
+    needsAccount: 'vaatii tilin',
     analyse: 'Analysoi',
   },
 
   rest: {
+    doorLearn: 'Opi shakkia alusta alkaen',
     doorAnalyse: 'Analysoi peli',
+    doorComputer: 'Pelaa tietokonetta vastaan',
     community: 'Yhteisö',
+    positionCopied: 'Asema kopioitu',
+    copyFailed: 'Kopiointi ei onnistu',
     white: 'Valkea',
     black: 'Musta',
+    seeYouSoon: 'Nähdään pian!',
   },
 
   admin: {

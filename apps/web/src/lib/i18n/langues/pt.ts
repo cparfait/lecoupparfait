@@ -220,6 +220,8 @@ export const pt: Traduction = {
     styleHumanHint: 'Uma rede treinada com milhões de partidas reais',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'O mais forte do mundo, limitado ao nível escolhido',
+    styleHumanNote: 'Maia erra como as pessoas realmente erram nesse nível.',
+    styleEngineNote: 'Stockfish joga com precisão e, de repente, solta um lance fraco.',
     step2: 'Sua cor e o ritmo de jogo',
     yourColour: 'Sua cor',
     colour: 'Cor',
@@ -262,6 +264,14 @@ export const pt: Traduction = {
     backToTournament: 'Voltar ao torneio',
     otherSession: 'Outra sessão',
     tcUnlimited: 'Sem limite',
+    tcHelp3: 'Três minutos para cada um, sem incremento. Para os reflexos.',
+    tcHelp5: 'Cinco minutos para cada um, sem incremento.',
+    tcHelp5i3: 'Cinco minutos no início e três segundos a mais por lance.',
+    tcHelp10: 'Dez minutos para cada um: o ritmo certo para aprender.',
+    tcHelp10i5: 'Dez minutos no início e cinco segundos a mais por lance.',
+    tcHelp15i10: 'Quinze minutos e dez segundos por lance: tempo para calcular.',
+    tcHelp30: 'Trinta minutos para cada um, para uma partida longa de verdade.',
+    tcHelpNone: 'Sem relógio. Leve o tempo que precisar.',
     opponentStrength: '≈ {elo} Elo · nível {n} de {total}',
     ladderLabel: 'Escolher o nível do adversário, de 1 a {n}',
     ladderCard: 'Nível {n}, {nom}, cerca de {elo} Elo',
@@ -276,6 +286,7 @@ export const pt: Traduction = {
 
   live: {
     hintFailed: 'Não foi possível calcular uma dica agora.',
+    resignConfirm: 'Abandonar a partida?',
   },
 
   appariement: {
@@ -289,6 +300,8 @@ export const pt: Traduction = {
     colourRandom: 'Aleatório',
     colourWhite: 'Brancas',
     colourBlack: 'Pretas',
+    ratedLabel: 'Partida ranqueada',
+    rated: 'Ranqueada',
     copyFailed: 'Não foi possível copiar',
   },
 
@@ -339,6 +352,13 @@ export const pt: Traduction = {
 
   guided2: {
     next: 'Próximo',
+  },
+
+  moves: {
+    start: 'Início',
+    previous: 'Lance anterior',
+    list: 'Lista de lances',
+    empty: 'Os lances jogados aparecerão aqui.',
   },
 
   game: {
@@ -554,6 +574,8 @@ export const pt: Traduction = {
   },
 
   revoir: {
+    nav: 'Meus erros para rever',
+    navHint: 'Seus próprios erros, de volta na hora certa',
     analyse: 'Analisar uma partida',
   },
 
@@ -688,7 +710,21 @@ export const pt: Traduction = {
     emailOptional: 'opcional — serve apenas para recuperar sua senha',
     usernameHint: 'De 3 a 20 caracteres: letras, números, hífen e sublinhado.',
     passwordHint: 'No mínimo 8 caracteres.',
+    signInTitle: 'Que bom ver você de novo',
+    signUpTitle: 'Junte-se ao **Le Coup Parfait**',
+    signInBlurb: 'Recupere sua pontuação, suas partidas e seu progresso.',
+    signUpBlurb: 'Um nome de usuário, uma senha. É só isso, e é grátis para sempre.',
+    usernameHintLong: 'De 3 a 20 caracteres: letras, números, hífen, sublinhado.',
+    passwordHintLong: 'Mínimo de 8 caracteres. O tamanho conta mais que os símbolos.',
+    forgotPassword: 'Esqueceu a senha?',
+    continueWithout: 'ou continue sem conta →',
+    invitesYou: '{pseudo} convida você para jogar',
+    yourName: 'Seu nome',
     play: 'Jogar',
+    gameFailed: 'Não foi possível iniciar a partida.',
+    serverUnreachable: 'O servidor está inacessível.',
+    welcome: 'Boas-vindas, {pseudo}.',
+    welcomeBack: 'Que bom ver você de novo, {pseudo}.',
     language: 'Idioma',
     errors: {
       usernameTaken: 'Esse nome de usuário já está em uso.',
@@ -735,7 +771,10 @@ export const pt: Traduction = {
   misc: {
     readMore: 'Ler mais',
     dailyQuest: 'Missão do dia',
+    opponentThinking: 'Seu adversário está pensando…',
     yourTurn: 'Sua vez',
+    whiteToMove: 'Brancas jogam',
+    blackToMove: 'Pretas jogam',
     stopReading: 'Parar a leitura',
   },
 
@@ -749,6 +788,7 @@ export const pt: Traduction = {
   last: {
     readMore: 'Ler mais',
     board: 'Tabuleiro',
+    seeThePage: 'Ver a página',
     gameInProgress: 'Partida em andamento',
   },
 
@@ -832,17 +872,26 @@ export const pt: Traduction = {
   },
 
   bits: {
+    undo: 'Desfazer',
+    nextMove: 'Próximo lance',
+    toEnd: 'Fim',
+    needsAccount: 'requer uma conta',
     analyse: 'Análise',
   },
 
   rest: {
+    doorLearn: 'Aprender xadrez do zero',
     doorAnalyse: 'Analisar uma partida',
+    doorComputer: 'Jogar contra o computador',
     community: 'Comunidade',
     levelBeginner: 'Iniciante',
     levelIntermediate: 'Intermediário',
     levelAdvanced: 'Avançado',
+    positionCopied: 'Posição copiada',
+    copyFailed: 'Não foi possível copiar',
     white: 'Brancas',
     black: 'Pretas',
+    seeYouSoon: 'Até breve!',
   },
 
   admin: {

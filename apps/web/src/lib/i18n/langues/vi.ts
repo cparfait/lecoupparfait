@@ -186,6 +186,8 @@ export const vi: Traduction = {
     styleHumanHint: 'Mạng được huấn luyện trên hàng triệu ván thật',
     styleEngine: 'Máy (Stockfish)',
     styleEngineHint: 'Mạnh nhất thế giới, được hạ xuống cấp bạn chọn',
+    styleHumanNote: 'Maia sai theo đúng cách con người thật sự sai ở trình độ đó.',
+    styleEngineNote: 'Stockfish chơi chính xác, rồi bất ngờ đi một nước yếu.',
     step2: 'Màu quân và thời gian',
     yourColour: 'Màu quân của bạn',
     colour: 'Màu quân',
@@ -227,6 +229,14 @@ export const vi: Traduction = {
     backToTournament: 'Quay lại giải đấu',
     otherSession: 'Buổi tập khác',
     tcUnlimited: 'Không giới hạn',
+    tcHelp3: 'Mỗi bên ba phút, không cộng giờ. Để luyện phản xạ.',
+    tcHelp5: 'Mỗi bên năm phút, không cộng giờ.',
+    tcHelp5i3: 'Bắt đầu với năm phút, mỗi nước cộng ba giây.',
+    tcHelp10: 'Mỗi bên mười phút: nhịp độ phù hợp để học.',
+    tcHelp10i5: 'Bắt đầu với mười phút, mỗi nước cộng năm giây.',
+    tcHelp15i10: 'Mười lăm phút, mỗi nước mười giây: đủ thời gian tính toán.',
+    tcHelp30: 'Mỗi bên ba mươi phút, cho một ván dài thực sự.',
+    tcHelpNone: 'Không đồng hồ. Cứ nghĩ bao lâu tùy bạn.',
     opponentStrength: '≈ {elo} Elo · cấp {n} trên {total}',
     ladderLabel: 'Chọn cấp đối thủ, từ 1 đến {n}',
     ladderCard: 'Cấp {n}, {nom}, khoảng {elo} Elo',
@@ -241,6 +251,7 @@ export const vi: Traduction = {
 
   live: {
     hintFailed: 'Hiện không tính được gợi ý.',
+    resignConfirm: 'Xin thua ván này?',
   },
 
   appariement: {
@@ -254,6 +265,8 @@ export const vi: Traduction = {
     colourRandom: 'Ngẫu nhiên',
     colourWhite: 'Trắng',
     colourBlack: 'Đen',
+    ratedLabel: 'Ván tính điểm',
+    rated: 'Tính điểm',
     copyFailed: 'Không sao chép được',
   },
 
@@ -305,6 +318,13 @@ export const vi: Traduction = {
 
   guided2: {
     next: 'Tiếp',
+  },
+
+  moves: {
+    start: 'Đầu',
+    previous: 'Nước trước',
+    list: 'Danh sách nước đi',
+    empty: 'Các nước đã đi sẽ hiện ở đây.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const vi: Traduction = {
   },
 
   revoir: {
+    nav: 'Lỗi của tôi cần ôn lại',
+    navHint: 'Lỗi của chính bạn, trở lại đúng lúc',
     analyse: 'Phân tích một ván',
   },
 
@@ -545,7 +567,21 @@ export const vi: Traduction = {
     submitSignUp: 'Tạo tài khoản của tôi',
     noAccount: 'Chưa có tài khoản?',
     hasAccount: 'Đã có tài khoản?',
+    signInTitle: 'Rất vui được gặp lại',
+    signUpTitle: 'Tham gia **Le Coup Parfait**',
+    signInBlurb: 'Tiếp tục với điểm số, ván cờ và tiến bộ của bạn.',
+    signUpBlurb: 'Một tên người dùng, một mật khẩu. Chỉ vậy thôi, và miễn phí mãi mãi.',
+    usernameHintLong: '3 đến 20 ký tự: chữ, số, gạch nối, gạch dưới.',
+    passwordHintLong: 'Tối thiểu 8 ký tự. Độ dài quan trọng hơn ký hiệu.',
+    forgotPassword: 'Quên mật khẩu?',
+    continueWithout: 'hoặc tiếp tục không cần tài khoản →',
+    invitesYou: '{pseudo} mời bạn chơi',
+    yourName: 'Tên của bạn',
     play: 'Chơi',
+    gameFailed: 'Không thể bắt đầu ván cờ.',
+    serverUnreachable: 'Không kết nối được máy chủ.',
+    welcome: 'Chào mừng, {pseudo}.',
+    welcomeBack: 'Rất vui được gặp lại, {pseudo}.',
     language: 'Ngôn ngữ',
     errors: {
       usernameTaken: 'Tên người dùng này đã có người dùng.',
@@ -586,7 +622,10 @@ export const vi: Traduction = {
   misc: {
     readMore: 'Đọc thêm',
     dailyQuest: 'Nhiệm vụ trong ngày',
+    opponentThinking: 'Đối thủ đang suy nghĩ…',
     yourTurn: 'Đến lượt bạn',
+    whiteToMove: 'Trắng đi',
+    blackToMove: 'Đen đi',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const vi: Traduction = {
 
   last: {
     readMore: 'Đọc thêm',
+    seeThePage: 'Xem trang',
     gameInProgress: 'Ván đang diễn ra',
   },
 
@@ -644,14 +684,23 @@ export const vi: Traduction = {
   },
 
   bits: {
+    undo: 'Hoàn tác',
+    nextMove: 'Nước tiếp',
+    toEnd: 'Cuối',
+    needsAccount: 'cần có tài khoản',
     analyse: 'Phân tích',
   },
 
   rest: {
+    doorLearn: 'Học cờ vua từ con số không',
     doorAnalyse: 'Phân tích một ván',
+    doorComputer: 'Chơi với máy tính',
     community: 'Cộng đồng',
+    positionCopied: 'Đã sao chép thế cờ',
+    copyFailed: 'Không thể sao chép',
     white: 'Trắng',
     black: 'Đen',
+    seeYouSoon: 'Hẹn gặp lại!',
   },
 
   admin: {

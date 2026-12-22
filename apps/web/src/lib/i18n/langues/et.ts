@@ -186,6 +186,8 @@ export const et: Traduction = {
     styleHumanHint: 'Miljonitel päris partiidel treenitud võrk',
     styleEngine: 'Mootor (Stockfish)',
     styleEngineHint: 'Maailma tugevaim, ohjatud valitud tasemele',
+    styleHumanNote: 'Maia eksib nii, nagu inimesed sellel tasemel päriselt eksivad.',
+    styleEngineNote: 'Stockfish mängib täpselt ja teeb siis äkki nõrga käigu.',
     step2: 'Sinu värv ja ajakontroll',
     yourColour: 'Sinu värv',
     colour: 'Värv',
@@ -228,6 +230,14 @@ export const et: Traduction = {
     backToTournament: 'Tagasi turniirile',
     otherSession: 'Teine treening',
     tcUnlimited: 'Piiranguta',
+    tcHelp3: 'Kummalegi kolm minutit, lisaajata. Reflekside jaoks.',
+    tcHelp5: 'Kummalegi viis minutit, lisaajata.',
+    tcHelp5i3: 'Alguses viis minutit, iga käiguga kolm sekundit juurde.',
+    tcHelp10: 'Kummalegi kümme minutit: õige tempo õppimiseks.',
+    tcHelp10i5: 'Alguses kümme minutit, iga käiguga viis sekundit juurde.',
+    tcHelp15i10: 'Viisteist minutit, kümme sekundit käigu kohta: aega arvutada.',
+    tcHelp30: 'Kummalegi kolmkümmend minutit, tõeliselt pikaks partiiks.',
+    tcHelpNone: 'Kella pole. Mõtle nii kaua, kui vaja.',
     opponentStrength: '≈ {elo} Elo · tase {n}/{total}',
     ladderLabel: 'Vali vastase tase, 1 kuni {n}',
     ladderCard: 'Tase {n}, {nom}, umbes {elo} Elo',
@@ -242,6 +252,7 @@ export const et: Traduction = {
 
   live: {
     hintFailed: 'Praegu ei saa vihjet arvutada.',
+    resignConfirm: 'Kas annad partii alla?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const et: Traduction = {
     colourRandom: 'Juhuslik',
     colourWhite: 'Valge',
     colourBlack: 'Must',
+    ratedLabel: 'Reitinguga partii',
+    rated: 'Reitinguga',
     copyFailed: 'Kopeerimine ebaõnnestus',
   },
 
@@ -305,6 +318,13 @@ export const et: Traduction = {
 
   guided2: {
     next: 'Edasi',
+  },
+
+  moves: {
+    start: 'Algus',
+    previous: 'Eelmine käik',
+    list: 'Käikude loend',
+    empty: 'Tehtud käigud ilmuvad siia.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const et: Traduction = {
   },
 
   revoir: {
+    nav: 'Minu vead kordamiseks',
+    navHint: 'Sinu enda vead, õigel hetkel uuesti',
     analyse: 'Analüüsi partiid',
   },
 
@@ -545,7 +567,21 @@ export const et: Traduction = {
     submitSignUp: 'Loo minu konto',
     noAccount: 'Kontot veel pole?',
     hasAccount: 'Konto juba olemas?',
+    signInTitle: 'Tore sind jälle näha',
+    signUpTitle: 'Liitu: **Le Coup Parfait**',
+    signInBlurb: 'Jätka oma reitingu, partiide ja edusammudega.',
+    signUpBlurb: 'Kasutajanimi ja parool. See on kõik, ja see on igavesti tasuta.',
+    usernameHintLong: '3 kuni 20 märki: tähed, numbrid, sidekriips, allkriips.',
+    passwordHintLong: 'Vähemalt 8 märki. Pikkus loeb rohkem kui sümbolid.',
+    forgotPassword: 'Kas unustasid parooli?',
+    continueWithout: 'või jätka ilma kontota →',
+    invitesYou: '{pseudo} kutsub sind mängima',
+    yourName: 'Sinu nimi',
     play: 'Mängi',
+    gameFailed: 'Partiid ei õnnestunud alustada.',
+    serverUnreachable: 'Server pole kättesaadav.',
+    welcome: 'Tere tulemast, {pseudo}.',
+    welcomeBack: 'Tore sind jälle näha, {pseudo}.',
     language: 'Keel',
     errors: {
       usernameTaken: 'See kasutajanimi on võetud.',
@@ -586,7 +622,10 @@ export const et: Traduction = {
   misc: {
     readMore: 'Loe edasi',
     dailyQuest: 'Päevaülesanne',
+    opponentThinking: 'Vastane mõtleb…',
     yourTurn: 'Sinu käik',
+    whiteToMove: 'Valge käik',
+    blackToMove: 'Musta käik',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const et: Traduction = {
 
   last: {
     readMore: 'Loe edasi',
+    seeThePage: 'Vaata lehte',
     gameInProgress: 'Käimasolev partii',
   },
 
@@ -644,14 +684,23 @@ export const et: Traduction = {
   },
 
   bits: {
+    undo: 'Võta tagasi',
+    nextMove: 'Järgmine käik',
+    toEnd: 'Lõpp',
+    needsAccount: 'vajab kontot',
     analyse: 'Analüüsi',
   },
 
   rest: {
+    doorLearn: 'Õpi malet nullist',
     doorAnalyse: 'Analüüsi partiid',
+    doorComputer: 'Mängi arvuti vastu',
     community: 'Kogukond',
+    positionCopied: 'Seis kopeeritud',
+    copyFailed: 'Kopeerida ei saa',
     white: 'Valge',
     black: 'Must',
+    seeYouSoon: 'Kohtumiseni!',
   },
 
   admin: {

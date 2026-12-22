@@ -215,6 +215,8 @@ export const nl: Traduction = {
     styleHumanHint: 'Een netwerk getraind op miljoenen echte partijen',
     styleEngine: 'Engine (Stockfish)',
     styleEngineHint: 'De sterkste ter wereld, afgeremd tot het gekozen niveau',
+    styleHumanNote: 'Maia maakt de fouten die mensen op dat niveau echt maken.',
+    styleEngineNote: 'Stockfish speelt nauwkeurig en doet dan ineens een zwakke zet.',
     step2: 'Je kleur en het speeltempo',
     yourColour: 'Je kleur',
     colour: 'Kleur',
@@ -257,6 +259,14 @@ export const nl: Traduction = {
     backToTournament: 'Terug naar het toernooi',
     otherSession: 'Andere sessie',
     tcUnlimited: 'Zonder limiet',
+    tcHelp3: 'Drie minuten elk, zonder increment. Voor de reflexen.',
+    tcHelp5: 'Vijf minuten elk, zonder increment.',
+    tcHelp5i3: 'Vijf minuten om te beginnen, drie seconden erbij per zet.',
+    tcHelp10: 'Tien minuten elk: het juiste tempo om te leren.',
+    tcHelp10i5: 'Tien minuten om te beginnen, vijf seconden erbij per zet.',
+    tcHelp15i10: 'Vijftien minuten, tien seconden per zet: tijd om te rekenen.',
+    tcHelp30: 'Dertig minuten elk, voor een echte lange partij.',
+    tcHelpNone: 'Geen klok. Neem alle tijd die je nodig hebt.',
     opponentStrength: '≈ {elo} Elo · niveau {n} van {total}',
     ladderLabel: 'Kies het niveau van de tegenstander, van 1 tot {n}',
     ladderCard: 'Niveau {n}, {nom}, ongeveer {elo} Elo',
@@ -271,6 +281,7 @@ export const nl: Traduction = {
 
   live: {
     hintFailed: 'Er kan nu geen hint worden berekend.',
+    resignConfirm: 'De partij opgeven?',
   },
 
   appariement: {
@@ -284,6 +295,8 @@ export const nl: Traduction = {
     colourRandom: 'Willekeurig',
     colourWhite: 'Wit',
     colourBlack: 'Zwart',
+    ratedLabel: 'Partij met rating',
+    rated: 'Met rating',
     copyFailed: 'Kopiëren mislukt',
   },
 
@@ -337,6 +350,13 @@ export const nl: Traduction = {
 
   guided2: {
     next: 'Volgende',
+  },
+
+  moves: {
+    start: 'Begin',
+    previous: 'Vorige zet',
+    list: 'Zettenlijst',
+    empty: 'De gespeelde zetten verschijnen hier.',
   },
 
   game: {
@@ -552,6 +572,8 @@ export const nl: Traduction = {
   },
 
   revoir: {
+    nav: 'Mijn fouten om te herhalen',
+    navHint: 'Je eigen fouten, op het juiste moment terug',
     analyse: 'Een partij analyseren',
   },
 
@@ -686,7 +708,21 @@ export const nl: Traduction = {
     emailOptional: 'optioneel — dient alleen om je wachtwoord te herstellen',
     usernameHint: '3 tot 20 tekens: letters, cijfers, koppelteken en onderstrepingsteken.',
     passwordHint: 'Minstens 8 tekens.',
+    signInTitle: 'Fijn je weer te zien',
+    signUpTitle: 'Word lid van **Le Coup Parfait**',
+    signInBlurb: 'Ga verder met je rating, je partijen en je voortgang.',
+    signUpBlurb: 'Een gebruikersnaam, een wachtwoord. Dat is alles, en het blijft altijd gratis.',
+    usernameHintLong: '3 tot 20 tekens: letters, cijfers, koppelteken, liggend streepje.',
+    passwordHintLong: 'Minstens 8 tekens. Lengte telt meer dan symbolen.',
+    forgotPassword: 'Wachtwoord vergeten?',
+    continueWithout: 'of ga verder zonder account →',
+    invitesYou: '{pseudo} nodigt je uit om te spelen',
+    yourName: 'Je naam',
     play: 'Spelen',
+    gameFailed: 'De partij kon niet worden gestart.',
+    serverUnreachable: 'De server is onbereikbaar.',
+    welcome: 'Welkom, {pseudo}.',
+    welcomeBack: 'Fijn je weer te zien, {pseudo}.',
     language: 'Taal',
     errors: {
       usernameTaken: 'Deze gebruikersnaam is al bezet.',
@@ -733,7 +769,10 @@ export const nl: Traduction = {
   misc: {
     readMore: 'Meer lezen',
     dailyQuest: 'Dagopdracht',
+    opponentThinking: 'Je tegenstander denkt na…',
     yourTurn: 'Jij bent aan zet',
+    whiteToMove: 'Wit aan zet',
+    blackToMove: 'Zwart aan zet',
     stopReading: 'Voorlezen stoppen',
   },
 
@@ -747,6 +786,7 @@ export const nl: Traduction = {
   last: {
     readMore: 'Meer lezen',
     board: 'Bord',
+    seeThePage: 'Bekijk de pagina',
     gameInProgress: 'Lopende partij',
   },
 
@@ -830,17 +870,26 @@ export const nl: Traduction = {
   },
 
   bits: {
+    undo: 'Ongedaan maken',
+    nextMove: 'Volgende zet',
+    toEnd: 'Einde',
+    needsAccount: 'vereist een account',
     analyse: 'Analyse',
   },
 
   rest: {
+    doorLearn: 'Leer schaken vanaf nul',
     doorAnalyse: 'Een partij analyseren',
+    doorComputer: 'Speel tegen de computer',
     community: 'Gemeenschap',
     levelBeginner: 'Beginner',
     levelIntermediate: 'Gevorderd',
     levelAdvanced: 'Ervaren',
+    positionCopied: 'Stelling gekopieerd',
+    copyFailed: 'Kopiëren lukt niet',
     white: 'Wit',
     black: 'Zwart',
+    seeYouSoon: 'Tot snel!',
   },
 
   admin: {

@@ -186,6 +186,8 @@ export const fa: Traduction = {
     styleHumanHint: 'شبکه‌ای آموزش‌دیده با میلیون‌ها بازی واقعی',
     styleEngine: 'موتور (Stockfish)',
     styleEngineHint: 'قوی‌ترین در جهان، محدود به سطحی که انتخاب کرده‌ای',
+    styleHumanNote: '‏Maia همان‌طور اشتباه می‌کند که آدم‌ها واقعاً در این سطح اشتباه می‌کنند.',
+    styleEngineNote: '‏Stockfish دقیق بازی می‌کند و ناگهان یک حرکت ضعیف انجام می‌دهد.',
     step2: 'رنگ تو و زمان بازی',
     yourColour: 'رنگ تو',
     colour: 'رنگ',
@@ -227,6 +229,14 @@ export const fa: Traduction = {
     backToTournament: 'بازگشت به مسابقه',
     otherSession: 'تمرین دیگر',
     tcUnlimited: 'بدون محدودیت',
+    tcHelp3: 'هر نفر سه دقیقه، بدون افزایش زمان. برای تقویت واکنش.',
+    tcHelp5: 'هر نفر پنج دقیقه، بدون افزایش زمان.',
+    tcHelp5i3: 'پنج دقیقه در آغاز و سه ثانیه بیشتر با هر حرکت.',
+    tcHelp10: 'هر نفر ده دقیقه: سرعت مناسب برای یادگیری.',
+    tcHelp10i5: 'ده دقیقه در آغاز و پنج ثانیه بیشتر با هر حرکت.',
+    tcHelp15i10: 'پانزده دقیقه و ده ثانیه برای هر حرکت: وقت برای محاسبه.',
+    tcHelp30: 'هر نفر سی دقیقه، برای یک بازی واقعاً طولانی.',
+    tcHelpNone: 'بدون ساعت. هر قدر لازم است فکر کن.',
     opponentStrength: '≈ {elo} Elo · سطح {n} از {total}',
     ladderLabel: 'انتخاب سطح حریف، از 1 تا {n}',
     ladderCard: 'سطح {n}، {nom}، حدود {elo} Elo',
@@ -241,6 +251,7 @@ export const fa: Traduction = {
 
   live: {
     hintFailed: 'اکنون نمی‌توان راهنمایی را محاسبه کرد.',
+    resignConfirm: 'تسلیم می‌شوی؟',
   },
 
   appariement: {
@@ -254,6 +265,8 @@ export const fa: Traduction = {
     colourRandom: 'تصادفی',
     colourWhite: 'سفید',
     colourBlack: 'سیاه',
+    ratedLabel: 'بازی رتبه‌ای',
+    rated: 'رتبه‌ای',
     copyFailed: 'رونوشت ممکن نشد',
   },
 
@@ -304,6 +317,13 @@ export const fa: Traduction = {
 
   guided2: {
     next: 'بعدی',
+  },
+
+  moves: {
+    start: 'آغاز',
+    previous: 'حرکت قبلی',
+    list: 'فهرست حرکت‌ها',
+    empty: 'حرکت‌های انجام‌شده اینجا نمایش داده می‌شوند.',
   },
 
   game: {
@@ -447,6 +467,8 @@ export const fa: Traduction = {
   },
 
   revoir: {
+    nav: 'اشتباه‌های من برای مرور',
+    navHint: 'اشتباه‌های خودت، دوباره در زمان مناسب',
     analyse: 'تحلیل یک بازی',
   },
 
@@ -544,7 +566,21 @@ export const fa: Traduction = {
     submitSignUp: 'ساخت حساب من',
     noAccount: 'هنوز حساب نداری؟',
     hasAccount: 'از قبل حساب داری؟',
+    signInTitle: 'خوشحالیم که دوباره می‌بینیمت',
+    signUpTitle: 'به **Le Coup Parfait** بپیوند',
+    signInBlurb: 'امتیاز، بازی‌ها و پیشرفتت را از سر بگیر.',
+    signUpBlurb: 'یک نام کاربری، یک گذرواژه. همین، و برای همیشه رایگان است.',
+    usernameHintLong: '۳ تا ۲۰ نویسه: حرف، رقم، خط تیره، زیرخط.',
+    passwordHintLong: 'دست‌کم ۸ نویسه. طول مهم‌تر از نمادهاست.',
+    forgotPassword: 'گذرواژه را فراموش کرده‌ای؟',
+    continueWithout: 'یا بدون حساب ادامه بده ←',
+    invitesYou: '{pseudo} تو را به بازی دعوت می‌کند',
+    yourName: 'نام تو',
     play: 'بازی',
+    gameFailed: 'شروع بازی ممکن نشد.',
+    serverUnreachable: 'سرور در دسترس نیست.',
+    welcome: 'خوش آمدی، {pseudo}.',
+    welcomeBack: 'خوشحالیم که دوباره می‌بینیمت، {pseudo}.',
     language: 'زبان',
     errors: {
       usernameTaken: 'این نام کاربری گرفته شده است.',
@@ -585,7 +621,10 @@ export const fa: Traduction = {
   misc: {
     readMore: 'بیشتر بخوان',
     dailyQuest: 'مأموریت روز',
+    opponentThinking: 'حریف در حال فکر کردن است…',
     yourTurn: 'نوبت توست',
+    whiteToMove: 'نوبت سفید',
+    blackToMove: 'نوبت سیاه',
   },
 
   quests: {
@@ -597,6 +636,7 @@ export const fa: Traduction = {
 
   last: {
     readMore: 'بیشتر بخوان',
+    seeThePage: 'دیدن صفحه',
     gameInProgress: 'بازی در جریان',
   },
 
@@ -643,14 +683,23 @@ export const fa: Traduction = {
   },
 
   bits: {
+    undo: 'واگرد',
+    nextMove: 'حرکت بعدی',
+    toEnd: 'پایان',
+    needsAccount: 'نیاز به حساب دارد',
     analyse: 'تحلیل',
   },
 
   rest: {
+    doorLearn: 'یادگیری شطرنج از صفر',
     doorAnalyse: 'تحلیل یک بازی',
+    doorComputer: 'بازی با رایانه',
     community: 'انجمن',
+    positionCopied: 'وضعیت کپی شد',
+    copyFailed: 'کپی ممکن نیست',
     white: 'سفید',
     black: 'سیاه',
+    seeYouSoon: 'به‌زودی می‌بینمت!',
   },
 
   admin: {

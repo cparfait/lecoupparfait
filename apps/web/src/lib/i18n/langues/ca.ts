@@ -187,6 +187,8 @@ export const ca: Traduction = {
     styleHumanHint: 'Una xarxa entrenada amb milions de partides reals',
     styleEngine: 'Motor (Stockfish)',
     styleEngineHint: 'El més fort del món, limitat al nivell triat',
+    styleHumanNote: "Maia s'equivoca com la gent s'equivoca de veritat en aquest nivell.",
+    styleEngineNote: 'Stockfish juga amb precisió i de cop fa una jugada fluixa.',
     step2: 'El teu color i el ritme de joc',
     yourColour: 'El teu color',
     colour: 'Color',
@@ -229,6 +231,14 @@ export const ca: Traduction = {
     backToTournament: 'Tornar al torneig',
     otherSession: 'Una altra sessió',
     tcUnlimited: 'Sense límit',
+    tcHelp3: 'Tres minuts cadascú, sense increment. Per als reflexos.',
+    tcHelp5: 'Cinc minuts cadascú, sense increment.',
+    tcHelp5i3: "Cinc minuts d'inici i tres segons més per jugada.",
+    tcHelp10: 'Deu minuts cadascú: el bon ritme per aprendre.',
+    tcHelp10i5: "Deu minuts d'inici i cinc segons més per jugada.",
+    tcHelp15i10: 'Quinze minuts i deu segons per jugada: temps per calcular.',
+    tcHelp30: 'Trenta minuts cadascú, per a una partida llarga de debò.',
+    tcHelpNone: 'Sense rellotge. Pren-te el temps que calgui.',
     opponentStrength: '≈ {elo} Elo · nivell {n} de {total}',
     ladderLabel: 'Triar el nivell del rival, d’1 a {n}',
     ladderCard: 'Nivell {n}, {nom}, uns {elo} Elo',
@@ -243,6 +253,7 @@ export const ca: Traduction = {
 
   live: {
     hintFailed: 'Ara mateix no es pot calcular cap pista.',
+    resignConfirm: 'Vols abandonar la partida?',
   },
 
   appariement: {
@@ -256,6 +267,8 @@ export const ca: Traduction = {
     colourRandom: 'Atzar',
     colourWhite: 'Blanques',
     colourBlack: 'Negres',
+    ratedLabel: 'Partida puntuada',
+    rated: 'Puntuada',
     copyFailed: 'No s’ha pogut copiar',
   },
 
@@ -306,6 +319,13 @@ export const ca: Traduction = {
 
   guided2: {
     next: 'Següent',
+  },
+
+  moves: {
+    start: 'Inici',
+    previous: 'Jugada anterior',
+    list: 'Llista de jugades',
+    empty: 'Les jugades apareixeran aquí.',
   },
 
   game: {
@@ -449,6 +469,8 @@ export const ca: Traduction = {
   },
 
   revoir: {
+    nav: 'Els meus errors per repassar',
+    navHint: 'Els teus propis errors, de nou en el moment just',
     analyse: 'Analitzar una partida',
   },
 
@@ -546,7 +568,21 @@ export const ca: Traduction = {
     submitSignUp: 'Crea el meu compte',
     noAccount: 'Encara no tens compte?',
     hasAccount: 'Ja tens compte?',
+    signInTitle: 'Quina alegria tornar-te a veure',
+    signUpTitle: 'Uneix-te a **Le Coup Parfait**',
+    signInBlurb: 'Recupera la teva puntuació, les teves partides i el teu progrés.',
+    signUpBlurb: "Un nom d'usuari i una contrasenya. Això és tot, i és gratis per sempre.",
+    usernameHintLong: 'De 3 a 20 caràcters: lletres, xifres, guionet, guió baix.',
+    passwordHintLong: 'Mínim 8 caràcters. La llargada compta més que els símbols.',
+    forgotPassword: 'Has oblidat la contrasenya?',
+    continueWithout: 'o continua sense compte →',
+    invitesYou: '{pseudo} et convida a jugar',
+    yourName: 'El teu nom',
     play: 'Jugar',
+    gameFailed: "No s'ha pogut iniciar la partida.",
+    serverUnreachable: 'No es pot connectar amb el servidor.',
+    welcome: 'Et donem la benvinguda, {pseudo}.',
+    welcomeBack: 'Quina alegria tornar-te a veure, {pseudo}.',
     language: 'Idioma',
     errors: {
       usernameTaken: 'Aquest nom d’usuari ja està agafat.',
@@ -587,7 +623,10 @@ export const ca: Traduction = {
   misc: {
     readMore: 'Llegir més',
     dailyQuest: 'Missió del dia',
+    opponentThinking: 'El rival està pensant…',
     yourTurn: 'Et toca',
+    whiteToMove: 'Juguen blanques',
+    blackToMove: 'Juguen negres',
   },
 
   quests: {
@@ -599,6 +638,7 @@ export const ca: Traduction = {
 
   last: {
     readMore: 'Llegir més',
+    seeThePage: 'Veure la pàgina',
     gameInProgress: 'Partida en curs',
   },
 
@@ -645,14 +685,23 @@ export const ca: Traduction = {
   },
 
   bits: {
+    undo: 'Desfer',
+    nextMove: 'Jugada següent',
+    toEnd: 'Final',
+    needsAccount: 'cal un compte',
     analyse: 'Analitzar',
   },
 
   rest: {
+    doorLearn: 'Aprendre escacs des de zero',
     doorAnalyse: 'Analitzar una partida',
+    doorComputer: "Jugar contra l'ordinador",
     community: 'Comunitat',
+    positionCopied: 'Posició copiada',
+    copyFailed: 'No es pot copiar',
     white: 'Blanques',
     black: 'Negres',
+    seeYouSoon: 'Fins aviat!',
   },
 
   admin: {

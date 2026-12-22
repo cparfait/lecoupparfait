@@ -187,6 +187,8 @@ export const is: Traduction = {
     styleHumanHint: 'Tauganet þjálfað á milljónum raunverulegra skáka',
     styleEngine: 'Skákvél (Stockfish)',
     styleEngineHint: 'Sú sterkasta í heimi, stillt niður á valið stig',
+    styleHumanNote: 'Maia gerir þau mistök sem fólk gerir í raun á þessu stigi.',
+    styleEngineNote: 'Stockfish teflir nákvæmt og leikur svo skyndilega veikum leik.',
     step2: 'Liturinn þinn og umhugsunartíminn',
     yourColour: 'Liturinn þinn',
     colour: 'Litur',
@@ -228,6 +230,14 @@ export const is: Traduction = {
     backToTournament: 'Til baka í mótið',
     otherSession: 'Önnur æfing',
     tcUnlimited: 'Ótakmarkað',
+    tcHelp3: 'Þrjár mínútur á mann, engin viðbót. Fyrir viðbragðið.',
+    tcHelp5: 'Fimm mínútur á mann, engin viðbót.',
+    tcHelp5i3: 'Fimm mínútur í byrjun, þrjár sekúndur bætast við hvern leik.',
+    tcHelp10: 'Tíu mínútur á mann: rétti hraðinn til að læra.',
+    tcHelp10i5: 'Tíu mínútur í byrjun, fimm sekúndur bætast við hvern leik.',
+    tcHelp15i10: 'Fimmtán mínútur, tíu sekúndur á leik: tími til að reikna.',
+    tcHelp30: 'Þrjátíu mínútur á mann, fyrir alvöru langa skák.',
+    tcHelpNone: 'Engin klukka. Taktu þann tíma sem þú þarft.',
     opponentStrength: '≈ {elo} Elo · stig {n} af {total}',
     ladderLabel: 'Veldu stig andstæðingsins, frá 1 til {n}',
     ladderCard: 'Stig {n}, {nom}, um {elo} Elo',
@@ -242,6 +252,7 @@ export const is: Traduction = {
 
   live: {
     hintFailed: 'Ekki er hægt að reikna vísbendingu núna.',
+    resignConfirm: 'Viltu gefa skákina?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const is: Traduction = {
     colourRandom: 'Af handahófi',
     colourWhite: 'Hvítur',
     colourBlack: 'Svartur',
+    ratedLabel: 'Skák til stiga',
+    rated: 'Til stiga',
     copyFailed: 'Ekki tókst að afrita',
   },
 
@@ -305,6 +318,13 @@ export const is: Traduction = {
 
   guided2: {
     next: 'Næsta',
+  },
+
+  moves: {
+    start: 'Byrjun',
+    previous: 'Fyrri leikur',
+    list: 'Leikjalisti',
+    empty: 'Leiknir leikir birtast hér.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const is: Traduction = {
   },
 
   revoir: {
+    nav: 'Mistökin mín til upprifjunar',
+    navHint: 'Þín eigin mistök, aftur á réttum tíma',
     analyse: 'Greina skák',
   },
 
@@ -545,7 +567,21 @@ export const is: Traduction = {
     submitSignUp: 'Stofna aðganginn minn',
     noAccount: 'Enginn aðgangur enn?',
     hasAccount: 'Ertu þegar með aðgang?',
+    signInTitle: 'Gaman að sjá þig aftur',
+    signUpTitle: 'Vertu með í **Le Coup Parfait**',
+    signInBlurb: 'Haltu áfram með stigin, skákirnar og framfarirnar.',
+    signUpBlurb: 'Notandanafn og lykilorð. Það er allt og sumt, og ókeypis að eilífu.',
+    usernameHintLong: '3 til 20 stafir: bókstafir, tölustafir, bandstrik, undirstrik.',
+    passwordHintLong: 'Minnst 8 stafir. Lengdin skiptir meira máli en táknin.',
+    forgotPassword: 'Gleymdirðu lykilorðinu?',
+    continueWithout: 'eða haltu áfram án aðgangs →',
+    invitesYou: '{pseudo} býður þér að tefla',
+    yourName: 'Nafnið þitt',
     play: 'Tefla',
+    gameFailed: 'Ekki tókst að hefja skákina.',
+    serverUnreachable: 'Ekki næst samband við þjóninn.',
+    welcome: 'Velkomin(n), {pseudo}.',
+    welcomeBack: 'Gaman að sjá þig aftur, {pseudo}.',
     language: 'Tungumál',
     errors: {
       usernameTaken: 'Notandanafnið er frátekið.',
@@ -586,7 +622,10 @@ export const is: Traduction = {
   misc: {
     readMore: 'Lesa meira',
     dailyQuest: 'Verkefni dagsins',
+    opponentThinking: 'Andstæðingurinn hugsar…',
     yourTurn: 'Þú átt leik',
+    whiteToMove: 'Hvítur á leik',
+    blackToMove: 'Svartur á leik',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const is: Traduction = {
 
   last: {
     readMore: 'Lesa meira',
+    seeThePage: 'Skoða síðuna',
     gameInProgress: 'Skák í gangi',
   },
 
@@ -644,14 +684,23 @@ export const is: Traduction = {
   },
 
   bits: {
+    undo: 'Afturkalla',
+    nextMove: 'Næsti leikur',
+    toEnd: 'Endir',
+    needsAccount: 'krefst aðgangs',
     analyse: 'Greina',
   },
 
   rest: {
+    doorLearn: 'Lærðu skák frá grunni',
     doorAnalyse: 'Greina skák',
+    doorComputer: 'Tefldu við tölvuna',
     community: 'Samfélag',
+    positionCopied: 'Staðan afrituð',
+    copyFailed: 'Ekki hægt að afrita',
     white: 'Hvítur',
     black: 'Svartur',
+    seeYouSoon: 'Sjáumst fljótlega!',
   },
 
   admin: {

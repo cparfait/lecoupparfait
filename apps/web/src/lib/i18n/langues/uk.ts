@@ -212,6 +212,8 @@ export const uk: Traduction = {
     styleHumanHint: 'Нейромережа, навчена на мільйонах справжніх партій',
     styleEngine: 'Рушій (Stockfish)',
     styleEngineHint: 'Найсильніший у світі, обмежений до обраного рівня',
+    styleHumanNote: 'Maia помиляється так, як люди на цьому рівні помиляються насправді.',
+    styleEngineNote: 'Stockfish грає точно, а потім раптом робить слабкий хід.',
     step2: 'Твій колір і контроль часу',
     yourColour: 'Твій колір',
     colour: 'Колір',
@@ -253,6 +255,14 @@ export const uk: Traduction = {
     backToTournament: 'Назад до турніру',
     otherSession: 'Інше заняття',
     tcUnlimited: 'Без обмеження',
+    tcHelp3: 'По три хвилини, без додавання. Для реакції.',
+    tcHelp5: "По п'ять хвилин, без додавання.",
+    tcHelp5i3: "П'ять хвилин на початку і три секунди за кожен хід.",
+    tcHelp10: 'По десять хвилин: добрий темп для навчання.',
+    tcHelp10i5: "Десять хвилин на початку і п'ять секунд за кожен хід.",
+    tcHelp15i10: "П'ятнадцять хвилин і десять секунд на хід: є час порахувати.",
+    tcHelp30: 'По тридцять хвилин, для справжньої довгої партії.',
+    tcHelpNone: 'Без годинника. Думай скільки треба.',
     opponentStrength: '≈ {elo} Ело · рівень {n} з {total}',
     ladderLabel: 'Обрати рівень суперника, від 1 до {n}',
     ladderCard: 'Рівень {n}, {nom}, близько {elo} Ело',
@@ -267,6 +277,7 @@ export const uk: Traduction = {
 
   live: {
     hintFailed: 'Зараз не вдається обчислити підказку.',
+    resignConfirm: 'Здати партію?',
   },
 
   appariement: {
@@ -280,6 +291,8 @@ export const uk: Traduction = {
     colourRandom: 'Випадково',
     colourWhite: 'Білі',
     colourBlack: 'Чорні',
+    ratedLabel: 'Рейтингова партія',
+    rated: 'Рейтингова',
     copyFailed: 'Не вдалося скопіювати',
   },
 
@@ -330,6 +343,13 @@ export const uk: Traduction = {
 
   guided2: {
     next: 'Далі',
+  },
+
+  moves: {
+    start: 'Початок',
+    previous: 'Попередній хід',
+    list: 'Список ходів',
+    empty: "Тут з'являться зроблені ходи.",
   },
 
   game: {
@@ -545,6 +565,8 @@ export const uk: Traduction = {
   },
 
   revoir: {
+    nav: 'Мої помилки на повторення',
+    navHint: 'Твої власні помилки, знову і в потрібний момент',
     analyse: 'Розібрати партію',
   },
 
@@ -679,7 +701,21 @@ export const uk: Traduction = {
     emailOptional: 'необов’язково — потрібна лише для відновлення пароля',
     usernameHint: 'Від 3 до 20 символів: літери, цифри, дефіс і підкреслення.',
     passwordHint: 'Щонайменше 8 символів.',
+    signInTitle: 'Раді бачити тебе знову',
+    signUpTitle: 'Приєднуйся до **Le Coup Parfait**',
+    signInBlurb: 'Твій рейтинг, партії та прогрес чекають на тебе.',
+    signUpBlurb: "Ім'я та пароль. Це все, і це безкоштовно назавжди.",
+    usernameHintLong: 'Від 3 до 20 символів: літери, цифри, дефіс, підкреслення.',
+    passwordHintLong: 'Щонайменше 8 символів. Довжина важливіша за спецсимволи.',
+    forgotPassword: "Не пам'ятаєш пароль?",
+    continueWithout: 'або продовжуй без облікового запису →',
+    invitesYou: '{pseudo} запрошує тебе зіграти',
+    yourName: "Твоє ім'я",
     play: 'Грати',
+    gameFailed: 'Не вдалося почати партію.',
+    serverUnreachable: 'Сервер недоступний.',
+    welcome: 'Вітаємо, {pseudo}.',
+    welcomeBack: 'Раді бачити тебе знову, {pseudo}.',
     language: 'Мова',
     errors: {
       usernameTaken: 'Це ім’я вже зайняте.',
@@ -726,7 +762,10 @@ export const uk: Traduction = {
   misc: {
     readMore: 'Читати далі',
     dailyQuest: 'Завдання дня',
+    opponentThinking: 'Суперник думає…',
     yourTurn: 'Твій хід',
+    whiteToMove: 'Хід білих',
+    blackToMove: 'Хід чорних',
     stopReading: 'Зупинити читання',
   },
 
@@ -740,6 +779,7 @@ export const uk: Traduction = {
   last: {
     readMore: 'Читати далі',
     board: 'Дошка',
+    seeThePage: 'Відкрити сторінку',
     gameInProgress: 'Поточна партія',
   },
 
@@ -823,17 +863,26 @@ export const uk: Traduction = {
   },
 
   bits: {
+    undo: 'Скасувати',
+    nextMove: 'Наступний хід',
+    toEnd: 'Кінець',
+    needsAccount: 'потрібен обліковий запис',
     analyse: 'Аналіз',
   },
 
   rest: {
+    doorLearn: 'Навчитися шахів з нуля',
     doorAnalyse: 'Розібрати партію',
+    doorComputer: "Зіграти з комп'ютером",
     community: 'Спільнота',
     levelBeginner: 'Початківець',
     levelIntermediate: 'Середній',
     levelAdvanced: 'Досвідчений',
+    positionCopied: 'Позицію скопійовано',
+    copyFailed: 'Не вдалося скопіювати',
     white: 'Білі',
     black: 'Чорні',
+    seeYouSoon: 'До зустрічі!',
   },
 
   admin: {

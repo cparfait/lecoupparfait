@@ -186,6 +186,8 @@ export const nb: Traduction = {
     styleHumanHint: 'Et nettverk trent på millioner av ekte partier',
     styleEngine: 'Sjakkmotor (Stockfish)',
     styleEngineHint: 'Verdens sterkeste, dempet til valgt nivå',
+    styleHumanNote: 'Maia gjør de feilene folk faktisk gjør på det nivået.',
+    styleEngineNote: 'Stockfish spiller presist og gjør så plutselig et svakt trekk.',
     step2: 'Fargen din og betenkningstiden',
     yourColour: 'Fargen din',
     colour: 'Farge',
@@ -228,6 +230,14 @@ export const nb: Traduction = {
     backToTournament: 'Tilbake til turneringen',
     otherSession: 'En annen økt',
     tcUnlimited: 'Uten grense',
+    tcHelp3: 'Tre minutter hver, uten tillegg. For refleksene.',
+    tcHelp5: 'Fem minutter hver, uten tillegg.',
+    tcHelp5i3: 'Fem minutter fra start, tre sekunder ekstra per trekk.',
+    tcHelp10: 'Ti minutter hver: riktig tempo for å lære.',
+    tcHelp10i5: 'Ti minutter fra start, fem sekunder ekstra per trekk.',
+    tcHelp15i10: 'Femten minutter, ti sekunder per trekk: tid til å regne.',
+    tcHelp30: 'Tretti minutter hver, for et skikkelig langt parti.',
+    tcHelpNone: 'Ingen klokke. Ta den tiden du trenger.',
     opponentStrength: '≈ {elo} Elo · nivå {n} av {total}',
     ladderLabel: 'Velg motstanderens nivå, fra 1 til {n}',
     ladderCard: 'Nivå {n}, {nom}, omtrent {elo} Elo',
@@ -242,6 +252,7 @@ export const nb: Traduction = {
 
   live: {
     hintFailed: 'Kan ikke beregne et hint akkurat nå.',
+    resignConfirm: 'Vil du gi opp partiet?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const nb: Traduction = {
     colourRandom: 'Tilfeldig',
     colourWhite: 'Hvit',
     colourBlack: 'Svart',
+    ratedLabel: 'Ratet parti',
+    rated: 'Ratet',
     copyFailed: 'Kunne ikke kopiere',
   },
 
@@ -305,6 +318,13 @@ export const nb: Traduction = {
 
   guided2: {
     next: 'Neste',
+  },
+
+  moves: {
+    start: 'Start',
+    previous: 'Forrige trekk',
+    list: 'Trekkliste',
+    empty: 'Trekkene som spilles, vises her.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const nb: Traduction = {
   },
 
   revoir: {
+    nav: 'Mine feil å repetere',
+    navHint: 'Dine egne feil, tilbake til rett tid',
     analyse: 'Analyser et parti',
   },
 
@@ -545,7 +567,21 @@ export const nb: Traduction = {
     submitSignUp: 'Opprett kontoen min',
     noAccount: 'Ingen konto ennå?',
     hasAccount: 'Allerede registrert?',
+    signInTitle: 'Godt å se deg igjen',
+    signUpTitle: 'Bli med i **Le Coup Parfait**',
+    signInBlurb: 'Fortsett med ratingen, partiene og framgangen din.',
+    signUpBlurb: 'Et brukernavn, et passord. Det er alt, og det er gratis for alltid.',
+    usernameHintLong: '3 til 20 tegn: bokstaver, tall, bindestrek, understrek.',
+    passwordHintLong: 'Minst 8 tegn. Lengden betyr mer enn symbolene.',
+    forgotPassword: 'Glemt passordet?',
+    continueWithout: 'eller fortsett uten konto →',
+    invitesYou: '{pseudo} inviterer deg til å spille',
+    yourName: 'Navnet ditt',
     play: 'Spill',
+    gameFailed: 'Kunne ikke starte partiet.',
+    serverUnreachable: 'Får ikke kontakt med serveren.',
+    welcome: 'Velkommen, {pseudo}.',
+    welcomeBack: 'Godt å se deg igjen, {pseudo}.',
     language: 'Språk',
     errors: {
       usernameTaken: 'Brukernavnet er opptatt.',
@@ -586,7 +622,10 @@ export const nb: Traduction = {
   misc: {
     readMore: 'Les mer',
     dailyQuest: 'Dagsoppdrag',
+    opponentThinking: 'Motstanderen tenker…',
     yourTurn: 'Din tur',
+    whiteToMove: 'Hvit i trekket',
+    blackToMove: 'Svart i trekket',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const nb: Traduction = {
 
   last: {
     readMore: 'Les mer',
+    seeThePage: 'Se siden',
     gameInProgress: 'Pågående parti',
   },
 
@@ -644,14 +684,23 @@ export const nb: Traduction = {
   },
 
   bits: {
+    undo: 'Angre',
+    nextMove: 'Neste trekk',
+    toEnd: 'Slutt',
+    needsAccount: 'krever en konto',
     analyse: 'Analyser',
   },
 
   rest: {
+    doorLearn: 'Lær sjakk fra bunnen av',
     doorAnalyse: 'Analyser et parti',
+    doorComputer: 'Spill mot datamaskinen',
     community: 'Fellesskap',
+    positionCopied: 'Stillingen er kopiert',
+    copyFailed: 'Kan ikke kopiere',
     white: 'Hvit',
     black: 'Svart',
+    seeYouSoon: 'Ses snart!',
   },
 
   admin: {

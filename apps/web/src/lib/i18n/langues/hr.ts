@@ -186,6 +186,8 @@ export const hr: Traduction = {
     styleHumanHint: 'Mreža uvježbana na milijunima stvarnih partija',
     styleEngine: 'Program (Stockfish)',
     styleEngineHint: 'Najjači na svijetu, ograničen na odabranu razinu',
+    styleHumanNote: 'Maia griješi onako kako ljudi na toj razini doista griješe.',
+    styleEngineNote: 'Stockfish igra precizno, pa odjednom odigra slab potez.',
     step2: 'Tvoja boja i tempo igre',
     yourColour: 'Tvoja boja',
     colour: 'Boja',
@@ -228,6 +230,14 @@ export const hr: Traduction = {
     backToTournament: 'Natrag na turnir',
     otherSession: 'Drugi trening',
     tcUnlimited: 'Bez ograničenja',
+    tcHelp3: 'Po tri minute, bez dodatka. Za reflekse.',
+    tcHelp5: 'Po pet minuta, bez dodatka.',
+    tcHelp5i3: 'Pet minuta na početku i tri sekunde za svaki potez.',
+    tcHelp10: 'Po deset minuta: pravi tempo za učenje.',
+    tcHelp10i5: 'Deset minuta na početku i pet sekundi za svaki potez.',
+    tcHelp15i10: 'Petnaest minuta i deset sekundi po potezu: vrijeme za računanje.',
+    tcHelp30: 'Po trideset minuta, za pravu dugu partiju.',
+    tcHelpNone: 'Bez sata. Razmišljaj koliko ti treba.',
     opponentStrength: '≈ {elo} Elo · razina {n} od {total}',
     ladderLabel: 'Odaberi razinu protivnika, od 1 do {n}',
     ladderCard: 'Razina {n}, {nom}, oko {elo} Elo',
@@ -242,6 +252,7 @@ export const hr: Traduction = {
 
   live: {
     hintFailed: 'Trenutačno nije moguće izračunati savjet.',
+    resignConfirm: 'Predati partiju?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const hr: Traduction = {
     colourRandom: 'Nasumično',
     colourWhite: 'Bijeli',
     colourBlack: 'Crni',
+    ratedLabel: 'Rejtingirana partija',
+    rated: 'Rejtingirana',
     copyFailed: 'Kopiranje nije uspjelo',
   },
 
@@ -305,6 +318,13 @@ export const hr: Traduction = {
 
   guided2: {
     next: 'Dalje',
+  },
+
+  moves: {
+    start: 'Početak',
+    previous: 'Prethodni potez',
+    list: 'Popis poteza',
+    empty: 'Odigrani potezi pojavit će se ovdje.',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const hr: Traduction = {
   },
 
   revoir: {
+    nav: 'Moje pogreške za ponavljanje',
+    navHint: 'Tvoje vlastite pogreške, ponovno u pravom trenutku',
     analyse: 'Analiziraj partiju',
   },
 
@@ -545,7 +567,21 @@ export const hr: Traduction = {
     submitSignUp: 'Izradi moj račun',
     noAccount: 'Još nemaš račun?',
     hasAccount: 'Već imaš račun?',
+    signInTitle: 'Drago nam je što te opet vidimo',
+    signUpTitle: 'Pridruži se: **Le Coup Parfait**',
+    signInBlurb: 'Nastavi sa svojim rejtingom, partijama i napretkom.',
+    signUpBlurb: 'Korisničko ime i lozinka. To je sve, i besplatno je zauvijek.',
+    usernameHintLong: 'Od 3 do 20 znakova: slova, znamenke, crtica, donja crta.',
+    passwordHintLong: 'Najmanje 8 znakova. Duljina vrijedi više od simbola.',
+    forgotPassword: 'Ne sjećaš se lozinke?',
+    continueWithout: 'ili nastavi bez računa →',
+    invitesYou: '{pseudo} te poziva na partiju',
+    yourName: 'Tvoje ime',
     play: 'Igraj',
+    gameFailed: 'Partija se nije mogla pokrenuti.',
+    serverUnreachable: 'Poslužitelj nije dostupan.',
+    welcome: 'Dobro došli, {pseudo}.',
+    welcomeBack: 'Drago nam je što te opet vidimo, {pseudo}.',
     language: 'Jezik',
     errors: {
       usernameTaken: 'To je korisničko ime zauzeto.',
@@ -586,7 +622,10 @@ export const hr: Traduction = {
   misc: {
     readMore: 'Pročitaj više',
     dailyQuest: 'Zadatak dana',
+    opponentThinking: 'Protivnik razmišlja…',
     yourTurn: 'Ti si na potezu',
+    whiteToMove: 'Bijeli na potezu',
+    blackToMove: 'Crni na potezu',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const hr: Traduction = {
 
   last: {
     readMore: 'Pročitaj više',
+    seeThePage: 'Pogledaj stranicu',
     gameInProgress: 'Partija u tijeku',
   },
 
@@ -644,14 +684,23 @@ export const hr: Traduction = {
   },
 
   bits: {
+    undo: 'Poništi',
+    nextMove: 'Sljedeći potez',
+    toEnd: 'Kraj',
+    needsAccount: 'potreban je račun',
     analyse: 'Analiziraj',
   },
 
   rest: {
+    doorLearn: 'Nauči šah od nule',
     doorAnalyse: 'Analiziraj partiju',
+    doorComputer: 'Igraj protiv računala',
     community: 'Zajednica',
+    positionCopied: 'Pozicija je kopirana',
+    copyFailed: 'Kopiranje nije moguće',
     white: 'Bijeli',
     black: 'Crni',
+    seeYouSoon: 'Vidimo se uskoro!',
   },
 
   admin: {

@@ -217,6 +217,8 @@ export const el: Traduction = {
     styleHumanHint: 'Δίκτυο εκπαιδευμένο σε εκατομμύρια πραγματικές παρτίδες',
     styleEngine: 'Μηχανή (Stockfish)',
     styleEngineHint: 'Η ισχυρότερη στον κόσμο, περιορισμένη στο επίπεδο που διάλεξες',
+    styleHumanNote: 'Η Maia κάνει τα λάθη που κάνουν πραγματικά οι άνθρωποι σε αυτό το επίπεδο.',
+    styleEngineNote: 'Το Stockfish παίζει με ακρίβεια και ξαφνικά κάνει μια αδύναμη κίνηση.',
     step2: 'Το χρώμα σου και ο χρόνος σκέψης',
     yourColour: 'Το χρώμα σου',
     colour: 'Χρώμα',
@@ -260,6 +262,14 @@ export const el: Traduction = {
     backToTournament: 'Πίσω στο τουρνουά',
     otherSession: 'Άλλη προπόνηση',
     tcUnlimited: 'Χωρίς όριο',
+    tcHelp3: 'Τρία λεπτά ο καθένας, χωρίς προσαύξηση. Για τα αντανακλαστικά.',
+    tcHelp5: 'Πέντε λεπτά ο καθένας, χωρίς προσαύξηση.',
+    tcHelp5i3: 'Πέντε λεπτά στην αρχή, τρία δευτερόλεπτα σε κάθε κίνηση.',
+    tcHelp10: 'Δέκα λεπτά ο καθένας: ο σωστός ρυθμός για μάθηση.',
+    tcHelp10i5: 'Δέκα λεπτά στην αρχή, πέντε δευτερόλεπτα σε κάθε κίνηση.',
+    tcHelp15i10: 'Δεκαπέντε λεπτά, δέκα δευτερόλεπτα ανά κίνηση: χρόνος για υπολογισμό.',
+    tcHelp30: 'Τριάντα λεπτά ο καθένας, για μια πραγματικά μεγάλη παρτίδα.',
+    tcHelpNone: 'Χωρίς ρολόι. Πάρε όσο χρόνο χρειάζεσαι.',
     opponentStrength: '≈ {elo} Έλο · επίπεδο {n} από {total}',
     ladderLabel: 'Διάλεξε το επίπεδο του αντιπάλου, από 1 έως {n}',
     ladderCard: 'Επίπεδο {n}, {nom}, περίπου {elo} Έλο',
@@ -274,6 +284,7 @@ export const el: Traduction = {
 
   live: {
     hintFailed: 'Δεν μπορεί να υπολογιστεί υπόδειξη αυτή τη στιγμή.',
+    resignConfirm: 'Να εγκαταλείψεις την παρτίδα;',
   },
 
   appariement: {
@@ -287,6 +298,8 @@ export const el: Traduction = {
     colourRandom: 'Τυχαία',
     colourWhite: 'Λευκά',
     colourBlack: 'Μαύρα',
+    ratedLabel: 'Βαθμολογημένη παρτίδα',
+    rated: 'Βαθμολογημένη',
     copyFailed: 'Η αντιγραφή απέτυχε',
   },
 
@@ -339,6 +352,13 @@ export const el: Traduction = {
 
   guided2: {
     next: 'Επόμενο',
+  },
+
+  moves: {
+    start: 'Αρχή',
+    previous: 'Προηγούμενη κίνηση',
+    list: 'Λίστα κινήσεων',
+    empty: 'Οι κινήσεις θα εμφανίζονται εδώ.',
   },
 
   game: {
@@ -554,6 +574,8 @@ export const el: Traduction = {
   },
 
   revoir: {
+    nav: 'Τα λάθη μου για επανάληψη',
+    navHint: 'Τα δικά σου λάθη, ξανά την κατάλληλη στιγμή',
     analyse: 'Ανάλυσε μια παρτίδα',
   },
 
@@ -688,7 +710,21 @@ export const el: Traduction = {
     emailOptional: 'προαιρετικό — χρησιμεύει μόνο για την ανάκτηση του κωδικού',
     usernameHint: 'Από 3 ως 20 χαρακτήρες: γράμματα, ψηφία, παύλα και κάτω παύλα.',
     passwordHint: 'Τουλάχιστον 8 χαρακτήρες.',
+    signInTitle: 'Χαιρόμαστε που σε ξαναβλέπουμε',
+    signUpTitle: 'Έλα στο **Le Coup Parfait**',
+    signInBlurb: 'Βρες ξανά τη βαθμολογία, τις παρτίδες και την πρόοδό σου.',
+    signUpBlurb: 'Ένα όνομα χρήστη, ένας κωδικός. Αυτό είναι όλο, και είναι δωρεάν για πάντα.',
+    usernameHintLong: '3 έως 20 χαρακτήρες: γράμματα, ψηφία, παύλα, κάτω παύλα.',
+    passwordHintLong: 'Τουλάχιστον 8 χαρακτήρες. Το μήκος μετρά περισσότερο από τα σύμβολα.',
+    forgotPassword: 'Ξέχασες τον κωδικό σου;',
+    continueWithout: 'ή συνέχισε χωρίς λογαριασμό →',
+    invitesYou: 'Πρόσκληση για παιχνίδι από: {pseudo}',
+    yourName: 'Το όνομά σου',
     play: 'Παίξε',
+    gameFailed: 'Δεν ήταν δυνατή η έναρξη της παρτίδας.',
+    serverUnreachable: 'Ο διακομιστής δεν είναι διαθέσιμος.',
+    welcome: 'Καλώς ήρθες, {pseudo}.',
+    welcomeBack: 'Χαιρόμαστε που σε ξαναβλέπουμε, {pseudo}.',
     language: 'Γλώσσα',
     errors: {
       usernameTaken: 'Αυτό το όνομα χρήστη είναι ήδη πιασμένο.',
@@ -735,7 +771,10 @@ export const el: Traduction = {
   misc: {
     readMore: 'Διάβασε περισσότερα',
     dailyQuest: 'Αποστολή της ημέρας',
+    opponentThinking: 'Ο αντίπαλος σκέφτεται…',
     yourTurn: 'Η σειρά σου',
+    whiteToMove: 'Παίζουν τα λευκά',
+    blackToMove: 'Παίζουν τα μαύρα',
     stopReading: 'Σταμάτα την ανάγνωση',
   },
 
@@ -749,6 +788,7 @@ export const el: Traduction = {
   last: {
     readMore: 'Διάβασε περισσότερα',
     board: 'Σκακιέρα',
+    seeThePage: 'Δες τη σελίδα',
     gameInProgress: 'Παρτίδα σε εξέλιξη',
   },
 
@@ -832,17 +872,26 @@ export const el: Traduction = {
   },
 
   bits: {
+    undo: 'Αναίρεση',
+    nextMove: 'Επόμενη κίνηση',
+    toEnd: 'Τέλος',
+    needsAccount: 'χρειάζεται λογαριασμός',
     analyse: 'Ανάλυση',
   },
 
   rest: {
+    doorLearn: 'Μάθε σκάκι από το μηδέν',
     doorAnalyse: 'Ανάλυσε μια παρτίδα',
+    doorComputer: 'Παίξε με τον υπολογιστή',
     community: 'Κοινότητα',
     levelBeginner: 'Αρχάριος',
     levelIntermediate: 'Μεσαίος',
     levelAdvanced: 'Προχωρημένος',
+    positionCopied: 'Η θέση αντιγράφηκε',
+    copyFailed: 'Αδύνατη η αντιγραφή',
     white: 'Λευκά',
     black: 'Μαύρα',
+    seeYouSoon: 'Τα λέμε σύντομα!',
   },
 
   admin: {

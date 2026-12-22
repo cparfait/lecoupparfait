@@ -218,6 +218,9 @@ export const de: Traduction = {
     styleHumanHint: 'Ein Netz, trainiert mit Millionen echter Partien',
     styleEngine: 'Engine (Stockfish)',
     styleEngineHint: 'Die stärkste der Welt, auf die gewählte Stufe gedrosselt',
+    styleHumanNote: 'Maia macht die Fehler, die Menschen auf diesem Niveau wirklich machen.',
+    styleEngineNote:
+      'Stockfish spielt genau und macht dann aus heiterem Himmel einen schwachen Zug.',
     step2: 'Deine Farbe und die Bedenkzeit',
     yourColour: 'Deine Farbe',
     colour: 'Farbe',
@@ -260,6 +263,14 @@ export const de: Traduction = {
     backToTournament: 'Zurück zum Turnier',
     otherSession: 'Andere Einheit',
     tcUnlimited: 'Ohne Limit',
+    tcHelp3: 'Je drei Minuten, ohne Inkrement. Für die Reflexe.',
+    tcHelp5: 'Je fünf Minuten, ohne Inkrement.',
+    tcHelp5i3: 'Fünf Minuten zu Beginn, drei Sekunden mehr pro Zug.',
+    tcHelp10: 'Je zehn Minuten: das richtige Tempo zum Lernen.',
+    tcHelp10i5: 'Zehn Minuten zu Beginn, fünf Sekunden mehr pro Zug.',
+    tcHelp15i10: 'Fünfzehn Minuten, zehn Sekunden pro Zug: Zeit zum Rechnen.',
+    tcHelp30: 'Je dreißig Minuten, für eine richtig lange Partie.',
+    tcHelpNone: 'Keine Uhr. Nimm dir so viel Zeit, wie du brauchst.',
     opponentStrength: '≈ {elo} Elo · Stufe {n} von {total}',
     ladderLabel: 'Stufe des Gegners wählen, von 1 bis {n}',
     ladderCard: 'Stufe {n}, {nom}, etwa {elo} Elo',
@@ -274,6 +285,7 @@ export const de: Traduction = {
 
   live: {
     hintFailed: 'Gerade lässt sich kein Tipp berechnen.',
+    resignConfirm: 'Partie aufgeben?',
   },
 
   appariement: {
@@ -287,6 +299,8 @@ export const de: Traduction = {
     colourRandom: 'Zufall',
     colourWhite: 'Weiß',
     colourBlack: 'Schwarz',
+    ratedLabel: 'Gewertete Partie',
+    rated: 'Gewertet',
     copyFailed: 'Kopieren nicht möglich',
   },
 
@@ -338,6 +352,13 @@ export const de: Traduction = {
 
   guided2: {
     next: 'Weiter',
+  },
+
+  moves: {
+    start: 'Anfang',
+    previous: 'Vorheriger Zug',
+    list: 'Zugliste',
+    empty: 'Die gespielten Züge erscheinen hier.',
   },
 
   game: {
@@ -553,6 +574,8 @@ export const de: Traduction = {
   },
 
   revoir: {
+    nav: 'Meine Fehler zum Wiederholen',
+    navHint: 'Deine eigenen Fehler, im richtigen Moment wieder vorgelegt',
     analyse: 'Eine Partie analysieren',
   },
 
@@ -687,7 +710,22 @@ export const de: Traduction = {
     emailOptional: 'optional — dient nur dazu, dein Passwort wiederherzustellen',
     usernameHint: '3 bis 20 Zeichen: Buchstaben, Ziffern, Binde- und Unterstrich.',
     passwordHint: 'Mindestens 8 Zeichen.',
+    signInTitle: 'Schön, dich wiederzusehen',
+    signUpTitle: 'Werde Teil von **Le Coup Parfait**',
+    signInBlurb: 'Deine Wertung, deine Partien und dein Fortschritt warten auf dich.',
+    signUpBlurb:
+      'Ein Benutzername, ein Passwort. Das ist alles, und es bleibt für immer kostenlos.',
+    usernameHintLong: '3 bis 20 Zeichen: Buchstaben, Ziffern, Bindestrich, Unterstrich.',
+    passwordHintLong: 'Mindestens 8 Zeichen. Länge zählt mehr als Sonderzeichen.',
+    forgotPassword: 'Passwort vergessen?',
+    continueWithout: 'oder ohne Konto weitermachen →',
+    invitesYou: '{pseudo} lädt dich zu einer Partie ein',
+    yourName: 'Dein Name',
     play: 'Spielen',
+    gameFailed: 'Die Partie konnte nicht gestartet werden.',
+    serverUnreachable: 'Der Server ist nicht erreichbar.',
+    welcome: 'Willkommen, {pseudo}.',
+    welcomeBack: 'Schön, dich wiederzusehen, {pseudo}.',
     language: 'Sprache',
     errors: {
       usernameTaken: 'Dieser Benutzername ist bereits vergeben.',
@@ -734,7 +772,10 @@ export const de: Traduction = {
   misc: {
     readMore: 'Weiterlesen',
     dailyQuest: 'Tagesauftrag',
+    opponentThinking: 'Dein Gegner denkt nach…',
     yourTurn: 'Du bist am Zug',
+    whiteToMove: 'Weiß am Zug',
+    blackToMove: 'Schwarz am Zug',
     stopReading: 'Vorlesen beenden',
   },
 
@@ -748,6 +789,7 @@ export const de: Traduction = {
   last: {
     readMore: 'Weiterlesen',
     board: 'Brett',
+    seeThePage: 'Seite ansehen',
     gameInProgress: 'Laufende Partie',
   },
 
@@ -831,17 +873,26 @@ export const de: Traduction = {
   },
 
   bits: {
+    undo: 'Rückgängig',
+    nextMove: 'Nächster Zug',
+    toEnd: 'Ende',
+    needsAccount: 'erfordert ein Konto',
     analyse: 'Analyse',
   },
 
   rest: {
+    doorLearn: 'Schach von Grund auf lernen',
     doorAnalyse: 'Eine Partie analysieren',
+    doorComputer: 'Gegen den Computer spielen',
     community: 'Gemeinschaft',
     levelBeginner: 'Anfänger',
     levelIntermediate: 'Fortgeschritten',
     levelAdvanced: 'Erfahren',
+    positionCopied: 'Stellung kopiert',
+    copyFailed: 'Kopieren nicht möglich',
     white: 'Weiß',
     black: 'Schwarz',
+    seeYouSoon: 'Bis bald!',
   },
 
   admin: {

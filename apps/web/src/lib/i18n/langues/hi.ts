@@ -214,6 +214,8 @@ export const hi: Traduction = {
     styleHumanHint: 'लाखों असली बाज़ियों पर प्रशिक्षित नेटवर्क',
     styleEngine: 'इंजन (Stockfish)',
     styleEngineHint: 'दुनिया का सबसे मज़बूत, चुने गए स्तर तक सीमित',
+    styleHumanNote: 'Maia वैसी ही ग़लतियाँ करता है जैसी लोग इस स्तर पर सच में करते हैं।',
+    styleEngineNote: 'Stockfish सटीक खेलता है, फिर अचानक एक कमज़ोर चाल चल देता है।',
     step2: 'तुम्हारा रंग और समय-सीमा',
     yourColour: 'तुम्हारा रंग',
     colour: 'रंग',
@@ -254,6 +256,14 @@ export const hi: Traduction = {
     backToTournament: 'टूर्नामेंट पर वापस',
     otherSession: 'दूसरा सत्र',
     tcUnlimited: 'असीमित',
+    tcHelp3: 'हर एक को तीन मिनट, बिना बढ़त के। फुर्ती के लिए।',
+    tcHelp5: 'हर एक को पाँच मिनट, बिना बढ़त के।',
+    tcHelp5i3: 'शुरू में पाँच मिनट, हर चाल पर तीन सेकंड और।',
+    tcHelp10: 'हर एक को दस मिनट: सीखने के लिए सही रफ़्तार।',
+    tcHelp10i5: 'शुरू में दस मिनट, हर चाल पर पाँच सेकंड और।',
+    tcHelp15i10: 'पंद्रह मिनट, हर चाल पर दस सेकंड: गणना का समय।',
+    tcHelp30: 'हर एक को तीस मिनट, सचमुच लंबी बाज़ी के लिए।',
+    tcHelpNone: 'कोई घड़ी नहीं। जितना चाहिए उतना समय लें।',
     opponentStrength: '≈ {elo} Elo · स्तर {n}/{total}',
     ladderLabel: 'विरोधी का स्तर चुनो, 1 से {n} तक',
     ladderCard: 'स्तर {n}, {nom}, लगभग {elo} Elo',
@@ -268,6 +278,7 @@ export const hi: Traduction = {
 
   live: {
     hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
+    resignConfirm: 'बाज़ी छोड़ दें?',
   },
 
   appariement: {
@@ -281,6 +292,8 @@ export const hi: Traduction = {
     colourRandom: 'यादृच्छिक',
     colourWhite: 'सफ़ेद',
     colourBlack: 'काला',
+    ratedLabel: 'रेटेड बाज़ी',
+    rated: 'रेटेड',
     copyFailed: 'कॉपी नहीं हो सका',
   },
 
@@ -331,6 +344,13 @@ export const hi: Traduction = {
 
   guided2: {
     next: 'आगे',
+  },
+
+  moves: {
+    start: 'शुरुआत',
+    previous: 'पिछली चाल',
+    list: 'चालों की सूची',
+    empty: 'खेली गई चालें यहाँ दिखेंगी।',
   },
 
   game: {
@@ -546,6 +566,8 @@ export const hi: Traduction = {
   },
 
   revoir: {
+    nav: 'दोहराने के लिए मेरी ग़लतियाँ',
+    navHint: 'आपकी अपनी ग़लतियाँ, सही समय पर फिर से',
     analyse: 'किसी खेल का विश्लेषण',
   },
 
@@ -680,7 +702,21 @@ export const hi: Traduction = {
     emailOptional: 'वैकल्पिक — सिर्फ़ पासवर्ड वापस पाने के काम आता है',
     usernameHint: '3 से 20 अक्षर: अक्षर, अंक, हाइफ़न और अंडरस्कोर।',
     passwordHint: 'कम से कम 8 अक्षर।',
+    signInTitle: 'आपको फिर देखकर अच्छा लगा',
+    signUpTitle: '**Le Coup Parfait** से जुड़ें',
+    signInBlurb: 'अपनी रेटिंग, बाज़ियाँ और प्रगति फिर से पाएँ।',
+    signUpBlurb: 'एक यूज़रनेम, एक पासवर्ड। बस इतना ही, और हमेशा मुफ़्त।',
+    usernameHintLong: '3 से 20 अक्षर: अक्षर, अंक, हाइफ़न, अंडरस्कोर।',
+    passwordHintLong: 'कम से कम 8 अक्षर। लंबाई चिह्नों से ज़्यादा मायने रखती है।',
+    forgotPassword: 'पासवर्ड भूल गए?',
+    continueWithout: 'या बिना खाते के जारी रखें →',
+    invitesYou: '{pseudo} की ओर से खेलने का न्योता',
+    yourName: 'आपका नाम',
     play: 'खेलें',
+    gameFailed: 'बाज़ी शुरू नहीं हो सकी।',
+    serverUnreachable: 'सर्वर से संपर्क नहीं हो रहा।',
+    welcome: 'स्वागत है, {pseudo}।',
+    welcomeBack: 'आपको फिर देखकर अच्छा लगा, {pseudo}।',
     language: 'भाषा',
     errors: {
       usernameTaken: 'यह नाम पहले से लिया जा चुका है।',
@@ -727,7 +763,10 @@ export const hi: Traduction = {
   misc: {
     readMore: 'और पढ़ो',
     dailyQuest: 'आज का लक्ष्य',
+    opponentThinking: 'प्रतिद्वंद्वी सोच रहा है…',
     yourTurn: 'तुम्हारी बारी',
+    whiteToMove: 'सफ़ेद की चाल',
+    blackToMove: 'काले की चाल',
     stopReading: 'पढ़ना रोकें',
   },
 
@@ -741,6 +780,7 @@ export const hi: Traduction = {
   last: {
     readMore: 'और पढ़ो',
     board: 'बोर्ड',
+    seeThePage: 'पेज देखें',
     gameInProgress: 'चल रही बाज़ी',
   },
 
@@ -824,17 +864,26 @@ export const hi: Traduction = {
   },
 
   bits: {
+    undo: 'वापस लें',
+    nextMove: 'अगली चाल',
+    toEnd: 'अंत',
+    needsAccount: 'खाता ज़रूरी है',
     analyse: 'विश्लेषण',
   },
 
   rest: {
+    doorLearn: 'शतरंज शुरू से सीखें',
     doorAnalyse: 'किसी खेल का विश्लेषण',
+    doorComputer: 'कंप्यूटर के ख़िलाफ़ खेलें',
     community: 'समुदाय',
     levelBeginner: 'शुरुआती',
     levelIntermediate: 'मध्यम',
     levelAdvanced: 'उन्नत',
+    positionCopied: 'स्थिति कॉपी हुई',
+    copyFailed: 'कॉपी नहीं हो सका',
     white: 'सफ़ेद',
     black: 'काला',
+    seeYouSoon: 'फिर मिलेंगे!',
   },
 
   admin: {

@@ -186,6 +186,8 @@ export const bg: Traduction = {
     styleHumanHint: 'Мрежа, обучена върху милиони истински партии',
     styleEngine: 'Програма (Stockfish)',
     styleEngineHint: 'Най-силната в света, ограничена до избраното ниво',
+    styleHumanNote: 'Maia греши така, както хората на това ниво наистина грешат.',
+    styleEngineNote: 'Stockfish играе точно и изведнъж прави слаб ход.',
     step2: 'Твоят цвят и контролата на времето',
     yourColour: 'Твоят цвят',
     colour: 'Цвят',
@@ -228,6 +230,14 @@ export const bg: Traduction = {
     backToTournament: 'Назад към турнира',
     otherSession: 'Друга тренировка',
     tcUnlimited: 'Без лимит',
+    tcHelp3: 'По три минути, без добавка. За рефлексите.',
+    tcHelp5: 'По пет минути, без добавка.',
+    tcHelp5i3: 'Пет минути в началото и три секунди за всеки ход.',
+    tcHelp10: 'По десет минути: точното темпо за учене.',
+    tcHelp10i5: 'Десет минути в началото и пет секунди за всеки ход.',
+    tcHelp15i10: 'Петнайсет минути и десет секунди на ход: време за смятане.',
+    tcHelp30: 'По трийсет минути, за истинска дълга партия.',
+    tcHelpNone: 'Без часовник. Мисли колкото ти трябва.',
     opponentStrength: '≈ {elo} Ело · ниво {n} от {total}',
     ladderLabel: 'Избери нивото на съперника, от 1 до {n}',
     ladderCard: 'Ниво {n}, {nom}, около {elo} Ело',
@@ -242,6 +252,7 @@ export const bg: Traduction = {
 
   live: {
     hintFailed: 'В момента не може да се изчисли подсказка.',
+    resignConfirm: 'Да предадеш ли партията?',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const bg: Traduction = {
     colourRandom: 'Случайно',
     colourWhite: 'Белите',
     colourBlack: 'Черните',
+    ratedLabel: 'Партия за рейтинг',
+    rated: 'За рейтинг',
     copyFailed: 'Неуспешно копиране',
   },
 
@@ -306,6 +319,13 @@ export const bg: Traduction = {
 
   guided2: {
     next: 'Напред',
+  },
+
+  moves: {
+    start: 'Начало',
+    previous: 'Предишен ход',
+    list: 'Списък с ходове',
+    empty: 'Изиграните ходове ще се появят тук.',
   },
 
   game: {
@@ -449,6 +469,8 @@ export const bg: Traduction = {
   },
 
   revoir: {
+    nav: 'Моите грешки за преговор',
+    navHint: 'Твоите собствени грешки, отново в точния момент',
     analyse: 'Анализирай партия',
   },
 
@@ -546,7 +568,21 @@ export const bg: Traduction = {
     submitSignUp: 'Създай моя профил',
     noAccount: 'Още нямаш профил?',
     hasAccount: 'Вече имаш профил?',
+    signInTitle: 'Радваме се да те видим отново',
+    signUpTitle: 'Присъедини се към **Le Coup Parfait**',
+    signInBlurb: 'Продължи с рейтинга, партиите и напредъка си.',
+    signUpBlurb: 'Потребителско име и парола. Това е всичко, и е безплатно завинаги.',
+    usernameHintLong: 'От 3 до 20 знака: букви, цифри, тире, долна черта.',
+    passwordHintLong: 'Поне 8 знака. Дължината е по-важна от символите.',
+    forgotPassword: 'Забравена парола?',
+    continueWithout: 'или продължи без профил →',
+    invitesYou: '{pseudo} те кани на партия',
+    yourName: 'Твоето име',
     play: 'Играй',
+    gameFailed: 'Партията не можа да започне.',
+    serverUnreachable: 'Няма връзка със сървъра.',
+    welcome: 'Добре дошли, {pseudo}.',
+    welcomeBack: 'Радваме се да те видим отново, {pseudo}.',
     language: 'Език',
     errors: {
       usernameTaken: 'Това потребителско име е заето.',
@@ -587,7 +623,10 @@ export const bg: Traduction = {
   misc: {
     readMore: 'Прочети още',
     dailyQuest: 'Мисия за деня',
+    opponentThinking: 'Противникът мисли…',
     yourTurn: 'Ти си на ход',
+    whiteToMove: 'Белите са на ход',
+    blackToMove: 'Черните са на ход',
   },
 
   quests: {
@@ -599,6 +638,7 @@ export const bg: Traduction = {
 
   last: {
     readMore: 'Прочети още',
+    seeThePage: 'Виж страницата',
     gameInProgress: 'Текуща партия',
   },
 
@@ -645,14 +685,23 @@ export const bg: Traduction = {
   },
 
   bits: {
+    undo: 'Отмени',
+    nextMove: 'Следващ ход',
+    toEnd: 'Край',
+    needsAccount: 'изисква профил',
     analyse: 'Анализирай',
   },
 
   rest: {
+    doorLearn: 'Научи шахмат от нулата',
     doorAnalyse: 'Анализирай партия',
+    doorComputer: 'Играй срещу компютъра',
     community: 'Общност',
+    positionCopied: 'Позицията е копирана',
+    copyFailed: 'Не може да се копира',
     white: 'Белите',
     black: 'Черните',
+    seeYouSoon: 'До скоро!',
   },
 
   admin: {

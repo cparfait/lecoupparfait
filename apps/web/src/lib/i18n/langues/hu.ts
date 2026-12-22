@@ -213,6 +213,8 @@ export const hu: Traduction = {
     styleHumanHint: 'Valódi játszmák millióin tanított hálózat',
     styleEngine: 'Sakkmotor (Stockfish)',
     styleEngineHint: 'A világ legerősebbje, a választott szintre visszafogva',
+    styleHumanNote: 'Maia úgy hibázik, ahogy az emberek ezen a szinten tényleg hibáznak.',
+    styleEngineNote: 'A Stockfish pontosan játszik, aztán váratlanul gyenge lépést tesz.',
     step2: 'A színed és az időbeosztás',
     yourColour: 'A színed',
     colour: 'Szín',
@@ -255,6 +257,14 @@ export const hu: Traduction = {
     backToTournament: 'Vissza a versenyhez',
     otherSession: 'Másik edzés',
     tcUnlimited: 'Korlátlan',
+    tcHelp3: 'Három perc fejenként, növelés nélkül. A reflexeknek.',
+    tcHelp5: 'Öt perc fejenként, növelés nélkül.',
+    tcHelp5i3: 'Öt perc induláskor, lépésenként három másodperc ráadás.',
+    tcHelp10: 'Tíz perc fejenként: jó tempó a tanuláshoz.',
+    tcHelp10i5: 'Tíz perc induláskor, lépésenként öt másodperc ráadás.',
+    tcHelp15i10: 'Tizenöt perc, lépésenként tíz másodperc: van idő számolni.',
+    tcHelp30: 'Harminc perc fejenként, egy igazi hosszú játszmához.',
+    tcHelpNone: 'Nincs óra. Annyi időd van, amennyi kell.',
     opponentStrength: '≈ {elo} Élő · {n}. szint (összesen {total})',
     ladderLabel: 'Az ellenfél szintjének kiválasztása 1 és {n} között',
     ladderCard: '{n}. szint, {nom}, körülbelül {elo} Élő',
@@ -269,6 +279,7 @@ export const hu: Traduction = {
 
   live: {
     hintFailed: 'Most nem sikerült tippet számolni.',
+    resignConfirm: 'Feladod a játszmát?',
   },
 
   appariement: {
@@ -282,6 +293,8 @@ export const hu: Traduction = {
     colourRandom: 'Véletlen',
     colourWhite: 'Világos',
     colourBlack: 'Sötét',
+    ratedLabel: 'Értékelt játszma',
+    rated: 'Értékelt',
     copyFailed: 'Nem sikerült kimásolni',
   },
 
@@ -332,6 +345,13 @@ export const hu: Traduction = {
 
   guided2: {
     next: 'Tovább',
+  },
+
+  moves: {
+    start: 'Eleje',
+    previous: 'Előző lépés',
+    list: 'Lépéslista',
+    empty: 'A megtett lépések itt jelennek meg.',
   },
 
   game: {
@@ -547,6 +567,8 @@ export const hu: Traduction = {
   },
 
   revoir: {
+    nav: 'Átnézendő hibáim',
+    navHint: 'A saját hibáid, a megfelelő pillanatban újra',
     analyse: 'Játszma elemzése',
   },
 
@@ -681,7 +703,21 @@ export const hu: Traduction = {
     emailOptional: 'nem kötelező — csak a jelszó visszaállításához kell',
     usernameHint: '3–20 karakter: betűk, számok, kötőjel és aláhúzás.',
     passwordHint: 'Legalább 8 karakter.',
+    signInTitle: 'Jó újra látni',
+    signUpTitle: 'Csatlakozz: **Le Coup Parfait**',
+    signInBlurb: 'Folytasd a pontszámoddal, a játszmáiddal és a fejlődéseddel.',
+    signUpBlurb: 'Egy felhasználónév, egy jelszó. Ennyi az egész, és örökre ingyenes.',
+    usernameHintLong: '3–20 karakter: betű, szám, kötőjel, aláhúzás.',
+    passwordHintLong: 'Legalább 8 karakter. A hossz többet számít, mint a jelek.',
+    forgotPassword: 'Elfelejtetted a jelszavad?',
+    continueWithout: 'vagy folytasd fiók nélkül →',
+    invitesYou: '{pseudo} játszani hív',
+    yourName: 'A neved',
     play: 'Játék',
+    gameFailed: 'Nem sikerült elindítani a játszmát.',
+    serverUnreachable: 'A szerver nem érhető el.',
+    welcome: 'Üdv, {pseudo}.',
+    welcomeBack: 'Jó újra látni, {pseudo}.',
     language: 'Nyelv',
     errors: {
       usernameTaken: 'Ez a felhasználónév már foglalt.',
@@ -728,7 +764,10 @@ export const hu: Traduction = {
   misc: {
     readMore: 'Bővebben',
     dailyQuest: 'Napi küldetés',
+    opponentThinking: 'Az ellenfeled gondolkodik…',
     yourTurn: 'Te következel',
+    whiteToMove: 'Világos lép',
+    blackToMove: 'Sötét lép',
     stopReading: 'Felolvasás leállítása',
   },
 
@@ -742,6 +781,7 @@ export const hu: Traduction = {
   last: {
     readMore: 'Bővebben',
     board: 'Tábla',
+    seeThePage: 'Az oldal megnyitása',
     gameInProgress: 'Folyamatban lévő játszma',
   },
 
@@ -825,17 +865,26 @@ export const hu: Traduction = {
   },
 
   bits: {
+    undo: 'Visszavonás',
+    nextMove: 'Következő lépés',
+    toEnd: 'Vége',
+    needsAccount: 'fiók szükséges',
     analyse: 'Elemzés',
   },
 
   rest: {
+    doorLearn: 'Sakktanulás az alapoktól',
     doorAnalyse: 'Játszma elemzése',
+    doorComputer: 'Játék a számítógép ellen',
     community: 'Közösség',
     levelBeginner: 'Kezdő',
     levelIntermediate: 'Haladó',
     levelAdvanced: 'Gyakorlott',
+    positionCopied: 'Állás másolva',
+    copyFailed: 'Nem lehet másolni',
     white: 'Világos',
     black: 'Sötét',
+    seeYouSoon: 'Viszlát hamarosan!',
   },
 
   admin: {

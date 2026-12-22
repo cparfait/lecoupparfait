@@ -185,6 +185,8 @@ export const hy: Traduction = {
     styleHumanHint: 'Միլիոնավոր իրական պարտիաներով մարզված ցանց',
     styleEngine: 'Շարժիչ (Stockfish)',
     styleEngineHint: 'Աշխարհի ամենաուժեղը՝ սահմանափակված ընտրած մակարդակով',
+    styleHumanNote: 'Maia-ն սխալվում է այնպես, ինչպես մարդիկ իրոք սխալվում են այդ մակարդակում։',
+    styleEngineNote: 'Stockfish-ը ճշգրիտ է խաղում, հետո հանկարծ թույլ քայլ է անում։',
     step2: 'Քո գույնն ու ժամանակի հսկողությունը',
     yourColour: 'Քո գույնը',
     colour: 'Գույն',
@@ -228,6 +230,14 @@ export const hy: Traduction = {
     backToTournament: 'Վերադառնալ մրցաշար',
     otherSession: 'Այլ պարապմունք',
     tcUnlimited: 'Անժամկետ',
+    tcHelp3: 'Երեքական րոպե, առանց հավելման։ Ռեակցիայի համար։',
+    tcHelp5: 'Հնգական րոպե, առանց հավելման։',
+    tcHelp5i3: 'Սկզբում հինգ րոպե, ամեն քայլին՝ երեք վայրկյան ավել։',
+    tcHelp10: 'Տասնական րոպե՝ ճիշտ տեմպ սովորելու համար։',
+    tcHelp10i5: 'Սկզբում տասը րոպե, ամեն քայլին՝ հինգ վայրկյան ավել։',
+    tcHelp15i10: 'Տասնհինգ րոպե, քայլին տասը վայրկյան՝ հաշվելու ժամանակ։',
+    tcHelp30: 'Երեսունական րոպե՝ իսկական երկար պարտիայի համար։',
+    tcHelpNone: 'Առանց ժամացույցի։ Մտածիր այնքան, որքան պետք է։',
     opponentStrength: '≈ {elo} Էլո · մակարդակ {n}/{total}',
     ladderLabel: 'Ընտրել մրցակցի մակարդակը՝ 1-ից {n}',
     ladderCard: 'Մակարդակ {n}, {nom}, մոտ {elo} Էլո',
@@ -242,6 +252,7 @@ export const hy: Traduction = {
 
   live: {
     hintFailed: 'Այս պահին հնարավոր չէ հուշում հաշվարկել։',
+    resignConfirm: 'Հանձնե՞լ պարտիան',
   },
 
   appariement: {
@@ -255,6 +266,8 @@ export const hy: Traduction = {
     colourRandom: 'Վիճակով',
     colourWhite: 'Սպիտակ',
     colourBlack: 'Սև',
+    ratedLabel: 'Վարկանիշային պարտիա',
+    rated: 'Վարկանիշային',
     copyFailed: 'Չհաջողվեց պատճենել',
   },
 
@@ -305,6 +318,13 @@ export const hy: Traduction = {
 
   guided2: {
     next: 'Հաջորդը',
+  },
+
+  moves: {
+    start: 'Սկիզբ',
+    previous: 'Նախորդ քայլը',
+    list: 'Քայլերի ցանկ',
+    empty: 'Արված քայլերը կհայտնվեն այստեղ։',
   },
 
   game: {
@@ -448,6 +468,8 @@ export const hy: Traduction = {
   },
 
   revoir: {
+    nav: 'Կրկնելու իմ սխալները',
+    navHint: 'Քո սեփական սխալները՝ նորից ճիշտ պահին',
     analyse: 'Վերլուծել պարտիա',
   },
 
@@ -545,7 +567,21 @@ export const hy: Traduction = {
     submitSignUp: 'Ստեղծել իմ հաշիվը',
     noAccount: 'Դեռ հաշիվ չունե՞ս',
     hasAccount: 'Արդեն հաշիվ ունե՞ս',
+    signInTitle: 'Ուրախ ենք նորից տեսնել քեզ',
+    signUpTitle: 'Միացիր **Le Coup Parfait**-ին',
+    signInBlurb: 'Շարունակիր քո վարկանիշը, պարտիաներն ու առաջընթացը։',
+    signUpBlurb: 'Օգտանուն և գաղտնաբառ։ Այսքանը, և ընդմիշտ անվճար է։',
+    usernameHintLong: '3-ից 20 նիշ՝ տառեր, թվանշաններ, գծիկ, ընդգծում։',
+    passwordHintLong: 'Առնվազն 8 նիշ։ Երկարությունն ավելի կարևոր է, քան նշանները։',
+    forgotPassword: 'Մոռացե՞լ ես գաղտնաբառը',
+    continueWithout: 'կամ շարունակիր առանց հաշվի →',
+    invitesYou: '{pseudo}-ը հրավիրում է քեզ խաղալու',
+    yourName: 'Քո անունը',
     play: 'Խաղալ',
+    gameFailed: 'Չհաջողվեց սկսել պարտիան։',
+    serverUnreachable: 'Սերվերը հասանելի չէ։',
+    welcome: 'Բարի գալուստ, {pseudo}։',
+    welcomeBack: 'Ուրախ ենք նորից տեսնել քեզ, {pseudo}։',
     language: 'Լեզու',
     errors: {
       usernameTaken: 'Այս օգտանունը զբաղված է։',
@@ -586,7 +622,10 @@ export const hy: Traduction = {
   misc: {
     readMore: 'Կարդալ ավելին',
     dailyQuest: 'Օրվա առաջադրանք',
+    opponentThinking: 'Մրցակիցը մտածում է…',
     yourTurn: 'Քո հերթն է',
+    whiteToMove: 'Սպիտակների քայլն է',
+    blackToMove: 'Սևերի քայլն է',
   },
 
   quests: {
@@ -598,6 +637,7 @@ export const hy: Traduction = {
 
   last: {
     readMore: 'Կարդալ ավելին',
+    seeThePage: 'Տեսնել էջը',
     gameInProgress: 'Ընթացիկ պարտիա',
   },
 
@@ -644,14 +684,23 @@ export const hy: Traduction = {
   },
 
   bits: {
+    undo: 'Հետարկել',
+    nextMove: 'Հաջորդ քայլը',
+    toEnd: 'Վերջ',
+    needsAccount: 'պահանջում է հաշիվ',
     analyse: 'Վերլուծել',
   },
 
   rest: {
+    doorLearn: 'Սովորիր շախմատ զրոյից',
     doorAnalyse: 'Վերլուծել պարտիա',
+    doorComputer: 'Խաղա համակարգչի դեմ',
     community: 'Համայնք',
+    positionCopied: 'Դիրքը պատճենված է',
+    copyFailed: 'Հնարավոր չէ պատճենել',
     white: 'Սպիտակներ',
     black: 'Սևեր',
+    seeYouSoon: 'Առայժմ։',
   },
 
   admin: {
