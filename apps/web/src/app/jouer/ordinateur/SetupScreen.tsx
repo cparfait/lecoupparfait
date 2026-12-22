@@ -391,7 +391,7 @@ export function SetupScreen({
                 <Trophy size={15} className="mt-[3px] shrink-0 text-accent" aria-hidden />
                 <p className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
                   {progress.defeated === 0 ? (
-                    <span>{t('computer.noneBeaten')}</span>
+                    <span className="max-md:hidden">{t('computer.noneBeaten')}</span>
                   ) : (
                     <span>
                       {t('computer.bestBeaten')}{' '}

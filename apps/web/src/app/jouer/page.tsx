@@ -98,6 +98,7 @@ export default function PlayLobbyPage() {
             teinte={TEINTE}
             titre={t(titleKey)}
             phrase={t(blurbKey)}
+            phraseCourte={href === '/correspondance' ? t('play.correspondenceShort') : undefined}
             detail={t(detailKey)}
             // En grand au-dessus de la liste sur téléphone : voir `EnTeteTelephone`.
             className={clsx('animate-slide-up', index === 0 && 'max-md:hidden')}
@@ -191,7 +192,7 @@ function EnTeteTelephone() {
         <span className="relative z-10 block max-w-[62%]">
           <span className="titre-affiche block text-[1.55rem]">{t('play.vsComputer')}</span>
           <span className="mt-2 block text-[14px] leading-snug opacity-90">
-            {t('play.vsComputerBlurb')}
+            {t('nav.vsComputerHint')}
           </span>
           <span className="mt-4 inline-flex min-h-10 items-center gap-2 whitespace-nowrap rounded-full bg-[var(--accent-contrast)] px-4 text-[14px] font-semibold text-[var(--accent-deep)]">
             {t('play.start')}
@@ -200,7 +201,7 @@ function EnTeteTelephone() {
         </span>
         <PortraitAdversaire
           personality={vedette}
-          size={172}
+          size={150}
           className="absolute -bottom-5 end-1 drop-shadow-[0_12px_18px_rgb(0_0_0/.35)]"
         />
       </Link>

@@ -741,7 +741,9 @@ function ImportScreen({
         </div>
       </Card>
 
-      <p className="mt-4 text-center text-xs text-faint">{t('analysis.engineNote')}</p>
+      <p className="mt-4 text-center text-xs text-faint max-md:hidden">
+        {t('analysis.engineNote')}
+      </p>
 
       <AutresDeLaSection section="analyser" />
     </div>

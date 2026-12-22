@@ -29,6 +29,13 @@ import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { MouseEventHandler, ReactNode } from 'react'
 import clsx from 'clsx'
+import { useT } from '@/lib/i18n/index.tsx'
+import { SECTIONS } from '@/lib/navigation.ts'
+
+/** Les entrées du menu par adresse, pour leur phrase courte. */
+const ENTREES = new Map(
+  SECTIONS.flatMap((section) => section.entrees).map((entree) => [entree.href, entree]),
+)
 
 export function CarteDestination({
   href,
@@ -36,6 +43,7 @@ export function CarteDestination({
   teinte,
   titre,
   phrase,
+  phraseCourte,
   detail,
   badge,
   compacte = false,
@@ -49,6 +57,12 @@ export function CarteDestination({
   teinte?: string
   titre: ReactNode
   phrase?: ReactNode
+  /**
+   * La même en quelques mots, pour le téléphone. Sans elle, on prend celle du
+   * menu quand la destination y figure (`hintKey`) : elle est déjà courte, et
+   * déjà traduite.
+   */
+  phraseCourte?: ReactNode
   /** Une ligne de plus, en petit, sur la carte ordinaire à partir de `md`. */
   detail?: ReactNode
   /** Une pastille à côté du titre : « relevé », « nouveau ». */
@@ -71,6 +85,9 @@ export function CarteDestination({
         color: teinte,
       }
     : { background: 'var(--surface-strong)', color: 'var(--text-muted)' }
+  const t = useT()
+  const entree = ENTREES.get(href)
+  const courte = phraseCourte ?? (entree?.hintKey ? t(entree.hintKey, entree.hintVars) : undefined)
   const halo = teinte ? ({ '--teinte-porte': teinte } as React.CSSProperties) : undefined
 
   return (
@@ -116,9 +133,15 @@ export function CarteDestination({
           {titre}
           {badge}
         </span>
+        {courte && phrase && (
+          <span className="mt-0.5 block text-[13px] leading-snug text-muted first-letter:uppercase md:hidden">
+            {courte}
+          </span>
+        )}
         {phrase && (
           <span
             className={clsx(
+              courte && 'max-md:hidden',
               'mt-0.5 line-clamp-2 block text-[13px] leading-snug text-muted md:text-[14px]',
               !compacte && 'md:mt-1.5 md:line-clamp-none md:leading-relaxed',
             )}

@@ -221,6 +221,7 @@ export const en: Dictionary = {
     watchGame: 'Watch a game',
     watchBlurb: 'Follow games in progress, move by move.',
     correspondence: 'Correspondence',
+    correspondenceShort: 'a move when you can, over several days',
     correspondenceBlurb: 'One move whenever you can, over days.',
     arena: 'Arena',
     arenaBlurb: 'A tournament you can join and leave at will.',
@@ -1290,6 +1291,7 @@ export const en: Dictionary = {
       'The lessons read out loud, with nothing to touch. For revising while doing something else.',
     ecouteDetail: '{etapes} steps, played one after another',
     seanceTitle: 'Coaching session',
+    seanceShort: 'a game built around one theme',
     seanceBlurb:
       'A game with a theme announced before you start, and a debrief telling you where that theme showed up.',
     seanceDetail: 'Opponent matched to your tier',
@@ -7858,6 +7860,7 @@ export const en: Dictionary = {
     iaNoProvider: 'No provider configured.',
   },
   common: {
+    readMore: 'Read more',
     moveNumber: 'Move {n}',
     moveNumberLower: 'move {n}',
     by: 'by {nom}',

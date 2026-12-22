@@ -316,6 +316,7 @@ export default function LearnPage() {
           teinte="var(--rub-jouer)"
           titre={t('learn.seanceTitle')}
           phrase={t('learn.seanceBlurb')}
+          phraseCourte={t('learn.seanceShort')}
           detail={t('learn.seanceDetail')}
           compacte
         />
@@ -450,7 +451,9 @@ export default function LearnPage() {
                 <p
                   className={clsx(
                     'max-w-2xl pt-3 text-[13px] leading-relaxed text-muted',
-                    !replie && 'pb-3',
+                    // Au téléphone, elle attend l'ouverture : neuf paragraphes
+                    // séparaient neuf titres qui se lisent d'un coup d'œil.
+                    replie ? 'max-md:hidden' : 'pb-3',
                   )}
                 >
                   {t(chapter.description)}
@@ -497,10 +500,10 @@ export default function LearnPage() {
                       </span>
                       <div className="min-w-0 flex-1">
                         <p className="text-sm font-semibold leading-snug">{t(lesson.title)}</p>
-                        <p className="mt-1 text-xs leading-relaxed text-muted">
+                        <p className="mt-1 text-xs leading-relaxed text-muted max-md:hidden">
                           {t(lesson.summary)}
                         </p>
-                        <p className="mt-2 flex flex-wrap items-center gap-x-2 text-[12px] text-faint [&>*]:whitespace-nowrap">
+                        <p className="mt-2 flex flex-wrap items-center gap-x-2 text-[12px] max-md:mt-0.5 text-faint [&>*]:whitespace-nowrap">
                           <Clock size={11} aria-hidden />
                           {t('common.minutes', { n: lesson.minutes })}
                           <span aria-hidden>·</span>

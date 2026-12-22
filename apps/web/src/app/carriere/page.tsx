@@ -597,7 +597,7 @@ function CarteCourante({
             <span className="block truncate text-[14px] font-medium">
               {tCoeur(t, personnalite.name)} · {elo} Elo
             </span>
-            <span className="line-clamp-2 text-[12px] leading-snug text-muted">
+            <span className="line-clamp-2 text-[12px] leading-snug text-muted max-md:hidden">
               {tCoeur(t, personnalite.blurb)}
             </span>
           </span>
