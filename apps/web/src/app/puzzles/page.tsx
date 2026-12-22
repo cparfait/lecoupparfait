@@ -767,7 +767,7 @@ export default function PuzzlesPage() {
   const solutionRatee = status === 'failed' && puzzle ? sanOf(fen, puzzle.moves[moveIndex]) : null
 
   return (
-    <div className="etude mx-auto w-full max-w-[1100px] px-3 py-4 sm:px-5 lg:py-8">
+    <div className="etude mx-auto w-full max-w-[1100px] px-3 py-4 [--reserve-portrait:23rem] sm:px-5 lg:py-8">
       <div className="etude-tete">
         {/* ── Filtres et score ───────────────────────────────────────── */}
         <div className="mb-4 flex flex-wrap items-center gap-2">
@@ -849,7 +849,10 @@ export default function PuzzlesPage() {
             colonne de droite, sous la consigne — voir plus bas. */}
         <Defilement
           className={clsx('-mx-3 mb-4 sm:mx-0 lg:hidden', modeDefi && 'hidden')}
-          classeRangee="gap-1.5 px-3 sm:flex-wrap sm:overflow-visible sm:px-0"
+          // En paysage sur téléphone, l'écran dépasse `sm` mais n'a pas de
+          // hauteur à donner : les pastilles y prenaient cinq rangées et
+          // poussaient l'échiquier hors de l'écran. Elles y défilent.
+          classeRangee="gap-1.5 px-3 sm:not-paysage:flex-wrap sm:not-paysage:overflow-visible sm:px-0"
         >
           {THEMES.map((entree) => (
             <button
@@ -904,12 +907,28 @@ export default function PuzzlesPage() {
                 )}
                 aria-hidden
               />
-              <span className="whitespace-nowrap">
-                {t(orientation === 'w' ? 'puzzles.whiteToPlay' : 'puzzles.blackToPlay')}
-              </span>
-              <span className="min-w-0 flex-1 truncate font-normal text-muted">
-                {t('puzzles.findBest')}
-              </span>
+              {/* L'essai manqué et la solution s'écrivent ici aussi : en
+                  portrait le panneau est masqué tant qu'on cherche, et un
+                  verdict posé sous le plateau passait derrière les boutons. */}
+              {revealedSan ? (
+                <span className="min-w-0 flex-1 truncate" role="status">
+                  {t('puzzles.solutionIs')}{' '}
+                  <strong className="text-[var(--accent-text)]">{format(revealedSan)}</strong>
+                </span>
+              ) : wrongAttempts > 0 ? (
+                <span className="min-w-0 flex-1 truncate text-[var(--q-blunder)]" role="status">
+                  {t('puzzles.notIt')}
+                </span>
+              ) : (
+                <>
+                  <span className="whitespace-nowrap">
+                    {t(orientation === 'w' ? 'puzzles.whiteToPlay' : 'puzzles.blackToPlay')}
+                  </span>
+                  <span className="min-w-0 flex-1 truncate font-normal text-muted">
+                    {t('puzzles.findBest')}
+                  </span>
+                </>
+              )}
               <CategorieDuPuzzle
                 puzzle={puzzle}
                 filtre={theme}
@@ -956,6 +975,9 @@ export default function PuzzlesPage() {
           <Card
             className={clsx(
               'relative overflow-hidden p-5',
+              // Empilé sous le plateau, le panneau répétait la ligne du dessus
+              // et repoussait les boutons derrière la barre de navigation.
+              status === 'playing' && 'max-lg:portrait:hidden',
               status === 'playing' && 'teinte-defi',
               status === 'solved' && 'teinte-reussi',
             )}
@@ -1114,10 +1136,11 @@ export default function PuzzlesPage() {
               défilement entre chacun, c'est la moitié du temps passé à
               chercher le bouton plutôt qu'à chercher le coup.
 
-              `bottom-16` dégage la barre de navigation basse. À partir de
+              Le décalage dégage la barre de navigation basse, barre de gestes
+              du téléphone comprise ; en paysage elle n'existe pas. À partir de
               `lg`, la colonne est à côté de l'échiquier et tient dans l'écran :
               la barre redevient un élément ordinaire du flux. */}
-          <div className="sticky bottom-16 z-10 -mx-1 flex flex-wrap gap-2 rounded-[var(--radius)] bg-bg/85 px-1 py-2 backdrop-blur-sm lg:static lg:mx-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+          <div className="sticky bottom-[calc(3.75rem+max(env(safe-area-inset-bottom),0.5rem))] paysage:bottom-0 z-10 -mx-1 flex flex-wrap gap-2 rounded-[var(--radius)] bg-bg/85 px-1 py-2 backdrop-blur-sm lg:static lg:mx-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
             {/* Y compris après un échec : la solution ne s'affiche plus
                 d'elle-même, il faut donc pouvoir la demander là aussi. */}
             {(status === 'playing' || status === 'failed') && !revealed && (
