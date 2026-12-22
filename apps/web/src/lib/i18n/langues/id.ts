@@ -315,11 +315,13 @@ export const id: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'namamu di {service}',
     vsComputer: 'Melawan komputer',
     vsSomeone: 'Melawan seseorang',
   },
 
   guided2: {
+    skip: 'Lewati',
     next: 'Berikutnya',
   },
 
@@ -401,7 +403,29 @@ export const id: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Sembunyikan',
+    why: 'Mengapa?',
+    pageTitle: 'Analisis dengan penjelasan',
+    tagShort: 'Langkah demi langkah: apa yang mengubah partai dan mana yang terbaik.',
+    onlineGames: 'Partai daringmu',
+    onlineGamesHint:
+      'Chess.com atau Lichess, cukup dengan nama pengguna. Tidak perlu akun di sini, dan tidak ada yang disimpan.',
+    gameToAnalyse: 'Partai untuk dianalisis',
+    pastePlaceholder: 'Tempel PGN, daftar langkah, atau FEN',
+    whichSide: 'Kamu di pihak mana?',
+    neitherSide: 'Bukan keduanya',
+    depthLabel: 'Kedalaman analisis',
+    abort: 'Batalkan analisis',
+    gameResult: 'Hasil partai',
+    stepByStep: 'Langkah demi langkah',
+    voiceOn: 'Nyalakan suara',
+    voiceOff: 'Matikan suara',
     analyseAGame: 'Analisis partai',
+    otherGame: 'Partai lain',
+    recommendedLine: 'Varian yang disarankan',
+    whatYouCouldPlay: 'Yang bisa kamu mainkan',
+    played: 'dimainkan',
+    best: 'terbaik',
     summary: 'Ringkasan partai',
     accuracy: 'akurasi',
     keyMoments: 'Momen penting',
@@ -411,7 +435,11 @@ export const id: Traduction = {
   },
 
   commentary: {
+    best: 'terbaik',
     resumeShort: 'Lanjutkan',
+    whatYouCouldPlay: 'Yang bisa kamu mainkan',
+    played: 'dimainkan',
+    mode: 'Mode komentar',
   },
 
   legend: {
@@ -429,9 +457,11 @@ export const id: Traduction = {
   },
 
   train: {
+    title: 'Latihan',
     puzzles: 'Teka-teki',
     rush: 'Puzzle rush',
     daily: 'Tantangan harian',
+    dailyDone: 'selesai',
     levelTest: 'Tes level',
   },
 
@@ -442,10 +472,12 @@ export const id: Traduction = {
     career: 'Karier',
     puzzles: 'Teka-teki',
     daily: 'Tantangan harian',
+    dailyDone: 'selesai',
   },
 
   level: {
     title: 'Tes level',
+    missed: 'Meleset',
   },
 
   elo: {
@@ -458,11 +490,31 @@ export const id: Traduction = {
 
   puzzles: {
     title: 'Teka-teki',
+    streakChip: '{n} beruntun',
     whiteToPlay: 'Putih melangkah',
     blackToPlay: 'Hitam melangkah',
     next: 'Teka-teki berikutnya',
     showSolution: 'Tampilkan solusi',
     themes: 'Tema',
+    loadFailed: 'Teka-teki gagal dimuat.',
+    noneAvailable: 'Tidak ada teka-teki',
+    onlyOne: 'Temukan langkah terbaik. Hanya ada satu.',
+    notIt: 'Bukan itu. Coba sekali lagi.',
+    solutionIs: 'Solusi:',
+    dailyDone: 'Tantangan hari ini selesai!',
+    dailyAlreadyDone: 'sudah selesai hari ini',
+    timedRun: 'Adu waktu',
+    solvedTitle: 'Terpecahkan!',
+    solvedFirstTry: 'Sekali coba langsung benar. Itulah yang harus dilihat.',
+    failedTitle: 'Meleset',
+    shouldHavePlayed: 'Langkahnya adalah',
+    whatToSee: 'Yang harus dilihat',
+    puzzleRating: 'Peringkat teka-teki: {cote}',
+    skip: 'Lewati',
+    restart: 'Mulai lagi',
+    myQuests: 'Misiku',
+    leaveDaily: 'Teka-teki lain',
+    seeCategory: 'Tampilkan kategori',
     dailyPuzzle: 'Teka-teki harian',
   },
 
@@ -477,7 +529,22 @@ export const id: Traduction = {
   },
 
   rush: {
+    title: 'Adu waktu',
+    hint: 'Teka-teki demi teka-teki, makin lama makin sulit. Tiga kesalahan dan selesai.',
+    threeMinutes: '3 menit',
+    threeMinutesHint: 'Paling menegangkan. Kamu berhenti menghitung dan mulai mengenali.',
+    fiveMinutes: '5 menit',
+    fiveMinutesHint: 'Cukup untuk menemukan ritme.',
+    survival: 'Bertahan',
+    survivalHint: 'Tanpa jam. Tiga kesalahan dan selesai.',
+    preparing: 'Menyiapkan…',
     start: 'Mulai',
+    backToPuzzles: 'Kembali ke teka-teki',
+    newRecord: 'Rekor baru',
+    recordStays: 'Rekormu tetap {n}.',
+    playAgain: 'Main lagi',
+    changeMode: 'Ganti mode',
+    stopRun: 'Hentikan',
   },
 
   correspondence: {
@@ -519,8 +586,12 @@ export const id: Traduction = {
 
   settings: {
     title: 'Pengaturan',
+    subtitle: 'Semua langsung berlaku dan tersimpan di perambanmu.',
+    tabsLabel: 'Kelompok pengaturan',
     tabs: {
       son: 'Bunyi dan suara',
+      ia: 'Asisten AI',
+      notifications: 'Notifikasi',
     },
     theme: 'Tema',
     themes: {
@@ -529,27 +600,58 @@ export const id: Traduction = {
     },
     boardTexture: 'Petak',
     pieceSet: 'Set buah catur',
+    display: 'Tampilan',
     defaultView: 'Tampilan bawaan',
+    pieceMaterial: 'Bahan buah catur',
+    material: 'Bahan',
+    pieceColours: 'Warna buah catur',
+    whitePiecesColour: 'Warna buah putih',
+    blackPiecesColour: 'Warna buah hitam',
     white: 'putih',
     black: 'hitam',
     coordinates: 'Koordinat',
     legalMoveHints: 'Langkah legal',
+    safetyHints: 'Warnai langkah menurut bahaya',
+    memo: 'Daftar periksa sebelum tiap langkah',
+    openingName: 'Nama pembukaan selama partai',
+    announceOpening: 'Ucapkan nama pembukaan',
+    commentary: 'Mode komentar',
+    commentaryPause: 'Tunggu sampai kamu selesai membaca',
     lastMoveHighlight: 'Sorot langkah terakhir',
+    notation: 'Notasi langkah',
+    whiteAlwaysBottom: 'Putih selalu di bawah',
+    highlightCheck: 'Tandai skak',
     premove: 'Pralangkah',
+    evalBarInGame: 'Bilah evaluasi selama partai',
     animationSpeed: 'Kecepatan animasi',
+    animationInstant: 'seketika',
     effects: 'Efek visual',
     effectsHigh: 'Spektakuler',
     effectsLow: 'Performa',
     sound: 'Bunyi dan suara',
     soundEffects: 'Efek suara',
+    haptics: 'Getaran',
     voiceEnabled: 'Komentar lisan',
     volume: 'Volume',
+    speechEngine: 'Mesin suara',
+    engineNeural: 'Suara neural (disarankan)',
+    engineSystem: 'Suara peramban',
+    neuralVoice: 'Suara neural',
+    neuralVoiceFirst: 'Suara pertama yang tersedia',
+    browserVoiceFallback: 'Suara peramban (cadangan)',
     voiceSelect: 'Suara',
+    systemDefaultVoice: 'Suara bawaan sistem',
     voiceRate: 'Kecepatan',
     voicePitch: 'Nada',
+    announceMoves: 'Ucapkan setiap langkah',
     testVoice: 'Uji suara',
+    testVoiceNeural: 'Suara neural',
+    testVoiceBrowser: 'Suara peramban',
     language: 'Bahasa',
     account: 'Akun',
+    reset: 'Kembalikan pengaturan bawaan',
+    resetConfirm: 'Kembalikan semua pengaturan?',
+    preview: 'Pratinjau langsung',
   },
 
   homeIn: {
@@ -624,11 +726,13 @@ export const id: Traduction = {
 
   misc: {
     readMore: 'Baca selengkapnya',
+    alsoIn: 'Juga di {rubrique}',
     dailyQuest: 'Misi harian',
     opponentThinking: 'Lawanmu sedang berpikir…',
     yourTurn: 'Giliranmu',
     whiteToMove: 'Giliran Putih',
     blackToMove: 'Giliran Hitam',
+    chesscomHandle: 'namamu di Chess.com',
   },
 
   quests: {
@@ -666,6 +770,7 @@ export const id: Traduction = {
     community: 'Komunitas',
     correspondence: 'Korespondensi',
     credits: 'Kredit & lisensi',
+    train: 'Latihan',
     studies: 'Studi',
     endgames: 'Permainan akhir',
     glossary: 'Glosarium',
@@ -690,8 +795,10 @@ export const id: Traduction = {
     undo: 'Urungkan',
     nextMove: 'Langkah berikutnya',
     toEnd: 'Akhir',
+    load: 'Muat',
     needsAccount: 'perlu akun',
     analyse: 'Analisis',
+    hide: 'Sembunyikan',
   },
 
   rest: {

@@ -339,11 +339,13 @@ export const sv: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'ditt namn på {service}',
     vsComputer: 'Mot datorn',
     vsSomeone: 'Mot någon',
   },
 
   guided2: {
+    skip: 'Hoppa över',
     next: 'Nästa',
   },
 
@@ -440,8 +442,30 @@ export const sv: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Dölj',
+    why: 'Varför?',
     title: 'Analys',
+    pageTitle: 'Analysen, förklarad',
+    tagShort: 'Drag för drag: vad som vände partiet och vad som var bäst.',
+    onlineGames: 'Dina partier online',
+    onlineGamesHint:
+      'Chess.com eller Lichess, bara med användarnamnet. Inget konto behövs här och inget sparas.',
+    gameToAnalyse: 'Parti att analysera',
+    pastePlaceholder: 'Klistra in en PGN, en draglista eller en FEN',
+    whichSide: 'Vilken sida är du?',
+    neitherSide: 'Ingen',
+    depthLabel: 'Analysdjup',
+    abort: 'Avbryt analysen',
+    gameResult: 'Partiets resultat',
+    stepByStep: 'Steg för steg',
+    voiceOn: 'Slå på rösten',
+    voiceOff: 'Stäng av rösten',
     analyseAGame: 'Analysera ett parti',
+    otherGame: 'Ett annat parti',
+    recommendedLine: 'Rekommenderad variant',
+    whatYouCouldPlay: 'Vad du kunde ha spelat',
+    played: 'spelat',
+    best: 'bäst',
     summary: 'Partisammanfattning',
     accuracy: 'Träffsäkerhet',
     keyMoments: 'Nyckelögonblick',
@@ -465,7 +489,11 @@ export const sv: Traduction = {
   },
 
   commentary: {
+    best: 'bäst',
     resumeShort: 'Fortsätt',
+    whatYouCouldPlay: 'Vad du kunde ha spelat',
+    played: 'spelat',
+    mode: 'Kommentarläge',
   },
 
   quality: {
@@ -514,9 +542,11 @@ export const sv: Traduction = {
   },
 
   train: {
+    title: 'Träna',
     puzzles: 'Problem',
     rush: 'Puzzle rush',
     daily: 'Dagens utmaning',
+    dailyDone: 'klart',
     levelTest: 'Nivåtest',
   },
 
@@ -527,10 +557,12 @@ export const sv: Traduction = {
     career: 'Karriär',
     puzzles: 'Problem',
     daily: 'Dagens utmaning',
+    dailyDone: 'klart',
   },
 
   level: {
     title: 'Nivåtest',
+    missed: 'Miss',
   },
 
   elo: {
@@ -545,6 +577,7 @@ export const sv: Traduction = {
 
   puzzles: {
     title: 'Problem',
+    streakChip: 'svit på {n}',
     subtitle: 'Sex miljoner taktiska ställningar, ordnade efter tema och nivå.',
     yourRating: 'Din problemrating',
     findTheMove: 'Hitta bästa draget',
@@ -559,6 +592,25 @@ export const sv: Traduction = {
     themes: 'Teman',
     allThemes: 'Alla teman',
     streak: 'Svit',
+    loadFailed: 'Det gick inte att ladda ett problem.',
+    noneAvailable: 'Inget problem tillgängligt',
+    onlyOne: 'Hitta det bästa draget. Det finns bara ett.',
+    notIt: 'Det är inte det. Ett försök till.',
+    solutionIs: 'Lösning:',
+    dailyDone: 'Dagens utmaning klar!',
+    dailyAlreadyDone: 'redan gjort i dag',
+    timedRun: 'På tid',
+    solvedTitle: 'Löst!',
+    solvedFirstTry: 'På första försöket. Precis det gällde det att se.',
+    failedTitle: 'Miss',
+    shouldHavePlayed: 'Draget var',
+    whatToSee: 'Vad som fanns att se',
+    puzzleRating: 'Problemranking: {cote}',
+    skip: 'Hoppa över',
+    restart: 'Börja om',
+    myQuests: 'Mina uppdrag',
+    leaveDaily: 'Andra problem',
+    seeCategory: 'Visa kategorin',
     dailyPuzzle: 'Dagens problem',
   },
 
@@ -573,7 +625,22 @@ export const sv: Traduction = {
   },
 
   rush: {
+    title: 'På tid',
+    hint: 'Problem efter problem, allt svårare. Tre fel och det är slut.',
+    threeMinutes: '3 minuter',
+    threeMinutesHint: 'Den mest intensiva. Du slutar räkna och börjar känna igen.',
+    fiveMinutes: '5 minuter',
+    fiveMinutesHint: 'Lagom för att hitta rytmen.',
+    survival: 'Överlevnad',
+    survivalHint: 'Ingen klocka. Tre fel och det är över.',
+    preparing: 'Förbereder…',
     start: 'Börja',
+    backToPuzzles: 'Tillbaka till problemen',
+    newRecord: 'Nytt rekord',
+    recordStays: 'Ditt rekord är fortfarande {n}.',
+    playAgain: 'Spela igen',
+    changeMode: 'Byt läge',
+    stopRun: 'Stoppa',
   },
 
   correspondence: {
@@ -641,10 +708,14 @@ export const sv: Traduction = {
 
   settings: {
     title: 'Inställningar',
+    subtitle: 'Allt gäller direkt och sparas i din webbläsare.',
+    tabsLabel: 'Grupper av inställningar',
     tabs: {
       apparence: 'Utseende',
       echiquier: 'Bräde',
       son: 'Ljud',
+      ia: 'AI-assistent',
+      notifications: 'Aviseringar',
     },
     appearance: 'Utseende',
     theme: 'Tema',
@@ -655,27 +726,58 @@ export const sv: Traduction = {
     board: 'Bräde',
     boardTexture: 'Brädmönster',
     pieceSet: 'Pjäsuppsättning',
+    display: 'Visning',
     defaultView: 'Standardvy',
+    pieceMaterial: 'Pjäsernas material',
+    material: 'Material',
+    pieceColours: 'Pjäsernas färger',
+    whitePiecesColour: 'De vita pjäsernas färg',
+    blackPiecesColour: 'De svarta pjäsernas färg',
     white: 'vit',
     black: 'svart',
     coordinates: 'Visa koordinater',
     legalMoveHints: 'Visa tillåtna drag',
+    safetyHints: 'Färga dragen efter fara',
+    memo: 'Checklista före varje drag',
+    openingName: 'Öppningens namn under partiet',
+    announceOpening: 'Säg öppningen högt',
+    commentary: 'Kommentarläge',
+    commentaryPause: 'Vänta tills du har läst',
     lastMoveHighlight: 'Markera senaste draget',
+    notation: 'Dragnotation',
+    whiteAlwaysBottom: 'Vit alltid nederst',
+    highlightCheck: 'Markera schack',
     premove: 'Tillåt fördrag',
+    evalBarInGame: 'Värderingsstapel under partiet',
     animationSpeed: 'Animeringshastighet',
+    animationInstant: 'direkt',
     effects: 'Visuella effekter',
     effectsHigh: 'Spektakulära',
     effectsLow: 'Prestanda',
     sound: 'Ljud',
     soundEffects: 'Ljudeffekter',
+    haptics: 'Vibration',
     voiceEnabled: 'Talad kommentar',
     volume: 'Volym',
+    speechEngine: 'Talmotor',
+    engineNeural: 'Neural röst (rekommenderas)',
+    engineSystem: 'Webbläsarens röst',
+    neuralVoice: 'Neural röst',
+    neuralVoiceFirst: 'Första tillgängliga röst',
+    browserVoiceFallback: 'Webbläsarens röst (reserv)',
     voiceSelect: 'Röst',
+    systemDefaultVoice: 'Systemets standardröst',
     voiceRate: 'Talhastighet',
     voicePitch: 'Tonhöjd',
+    announceMoves: 'Säg varje drag',
     testVoice: 'Testa rösten',
+    testVoiceNeural: 'Neural röst',
+    testVoiceBrowser: 'Webbläsarens röst',
     language: 'Språk',
     account: 'Konto',
+    reset: 'Återställ standardinställningarna',
+    resetConfirm: 'Återställa alla inställningar?',
+    preview: 'Förhandsvisning',
   },
 
   homeIn: {
@@ -763,12 +865,14 @@ export const sv: Traduction = {
 
   misc: {
     readMore: 'Läs mer',
+    alsoIn: 'Även i {rubrique}',
     dailyQuest: 'Dagsuppdrag',
     opponentThinking: 'Din motståndare tänker…',
     yourTurn: 'Din tur',
     whiteToMove: 'Vit vid draget',
     blackToMove: 'Svart vid draget',
     stopReading: 'Sluta läsa',
+    chesscomHandle: 'ditt namn på Chess.com',
   },
 
   quests: {
@@ -840,6 +944,7 @@ export const sv: Traduction = {
     signIn: 'Inloggning',
     correspondence: 'Korrespondens',
     credits: 'Tack och licenser',
+    train: 'Träna',
     studies: 'Studier',
     endgames: 'Slutspel',
     glossary: 'Ordlista',
@@ -868,8 +973,10 @@ export const sv: Traduction = {
     undo: 'Ångra',
     nextMove: 'Nästa drag',
     toEnd: 'Slut',
+    load: 'Hämta',
     needsAccount: 'kräver ett konto',
     analyse: 'Analys',
+    hide: 'Dölj',
   },
 
   rest: {

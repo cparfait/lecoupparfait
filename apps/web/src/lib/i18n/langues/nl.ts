@@ -344,11 +344,13 @@ export const nl: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'je naam op {service}',
     vsComputer: 'Tegen de computer',
     vsSomeone: 'Tegen iemand',
   },
 
   guided2: {
+    skip: 'Overslaan',
     next: 'Volgende',
   },
 
@@ -445,8 +447,30 @@ export const nl: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Verbergen',
+    why: 'Waarom?',
     title: 'Analyse',
+    pageTitle: 'De analyse, uitgelegd',
+    tagShort: 'Zet voor zet: wat de partij deed kantelen en wat beter was.',
+    onlineGames: 'Je online partijen',
+    onlineGamesHint:
+      'Chess.com of Lichess, alleen met de gebruikersnaam. Je hebt hier geen account nodig en er wordt niets bewaard.',
+    gameToAnalyse: 'Te analyseren partij',
+    pastePlaceholder: 'Plak een PGN, een zettenlijst of een FEN',
+    whichSide: 'Welke kant ben jij?',
+    neitherSide: 'Geen van beide',
+    depthLabel: 'Analysediepte',
+    abort: 'Analyse afbreken',
+    gameResult: 'Uitslag van de partij',
+    stepByStep: 'Stap voor stap',
+    voiceOn: 'Stem aan',
+    voiceOff: 'Stem uit',
     analyseAGame: 'Een partij analyseren',
+    otherGame: 'Andere partij',
+    recommendedLine: 'Aanbevolen variant',
+    whatYouCouldPlay: 'Wat je had kunnen spelen',
+    played: 'gespeeld',
+    best: 'beste',
     summary: 'Partijoverzicht',
     accuracy: 'Nauwkeurigheid',
     keyMoments: 'Sleutelmomenten',
@@ -470,7 +494,11 @@ export const nl: Traduction = {
   },
 
   commentary: {
+    best: 'beste',
     resumeShort: 'Hervatten',
+    whatYouCouldPlay: 'Wat je had kunnen spelen',
+    played: 'gespeeld',
+    mode: 'Commentaarmodus',
   },
 
   quality: {
@@ -519,9 +547,11 @@ export const nl: Traduction = {
   },
 
   train: {
+    title: 'Trainen',
     puzzles: 'Puzzels',
     rush: 'Puzzle rush',
     daily: 'Dagelijkse uitdaging',
+    dailyDone: 'gedaan',
     levelTest: 'Niveautest',
   },
 
@@ -532,10 +562,12 @@ export const nl: Traduction = {
     career: 'Carrière',
     puzzles: 'Puzzels',
     daily: 'Dagelijkse uitdaging',
+    dailyDone: 'gedaan',
   },
 
   level: {
     title: 'Niveautest',
+    missed: 'Gemist',
   },
 
   elo: {
@@ -550,6 +582,7 @@ export const nl: Traduction = {
 
   puzzles: {
     title: 'Puzzels',
+    streakChip: 'reeks van {n}',
     subtitle: 'Zes miljoen tactische stellingen, gesorteerd op thema en niveau.',
     yourRating: 'Jouw puzzelrating',
     findTheMove: 'Vind de beste zet',
@@ -564,6 +597,25 @@ export const nl: Traduction = {
     themes: 'Thema’s',
     allThemes: 'Alle thema’s',
     streak: 'Reeks',
+    loadFailed: 'Kon geen puzzel laden.',
+    noneAvailable: 'Geen puzzel beschikbaar',
+    onlyOne: 'Vind de beste zet. Er is er maar één.',
+    notIt: 'Dat is hem niet. Nog een poging.',
+    solutionIs: 'Oplossing:',
+    dailyDone: 'Dagelijkse uitdaging voltooid!',
+    dailyAlreadyDone: 'vandaag al gedaan',
+    timedRun: 'Race tegen de klok',
+    solvedTitle: 'Opgelost!',
+    solvedFirstTry: 'Meteen gevonden. Dat was precies wat er te zien was.',
+    failedTitle: 'Gemist',
+    shouldHavePlayed: 'De zet was',
+    whatToSee: 'Wat er te zien was',
+    puzzleRating: 'Puzzelrating: {cote}',
+    skip: 'Overslaan',
+    restart: 'Opnieuw beginnen',
+    myQuests: 'Mijn opdrachten',
+    leaveDaily: 'Andere puzzels',
+    seeCategory: 'Categorie tonen',
     dailyPuzzle: 'Puzzel van de dag',
   },
 
@@ -578,7 +630,22 @@ export const nl: Traduction = {
   },
 
   rush: {
+    title: 'Race tegen de klok',
+    hint: 'De ene puzzel na de andere, steeds moeilijker. Na drie fouten is het voorbij.',
+    threeMinutes: '3 minuten',
+    threeMinutesHint: 'De spannendste. Je rekent niet meer, je herkent.',
+    fiveMinutes: '5 minuten',
+    fiveMinutesHint: 'Net genoeg om in je ritme te komen.',
+    survival: 'Overleven',
+    survivalHint: 'Geen klok. Drie fouten en het is voorbij.',
+    preparing: 'Voorbereiden…',
     start: 'Beginnen',
+    backToPuzzles: 'Terug naar de puzzels',
+    newRecord: 'Nieuw record',
+    recordStays: 'Je record blijft {n}.',
+    playAgain: 'Nog een keer',
+    changeMode: 'Andere modus',
+    stopRun: 'Stoppen',
   },
 
   correspondence: {
@@ -646,10 +713,14 @@ export const nl: Traduction = {
 
   settings: {
     title: 'Voorkeuren',
+    subtitle: 'Alles geldt meteen en blijft bewaard in je browser.',
+    tabsLabel: 'Groepen instellingen',
     tabs: {
       apparence: 'Uiterlijk',
       echiquier: 'Bord',
       son: 'Geluid',
+      ia: 'AI-assistent',
+      notifications: 'Meldingen',
     },
     appearance: 'Uiterlijk',
     theme: 'Thema',
@@ -660,27 +731,58 @@ export const nl: Traduction = {
     board: 'Bord',
     boardTexture: 'Bordpatroon',
     pieceSet: 'Stukkenset',
+    display: 'Weergave',
     defaultView: 'Standaardweergave',
+    pieceMaterial: 'Materiaal van de stukken',
+    material: 'Materiaal',
+    pieceColours: 'Kleuren van de stukken',
+    whitePiecesColour: 'Kleur van de witte stukken',
+    blackPiecesColour: 'Kleur van de zwarte stukken',
     white: 'wit',
     black: 'zwart',
     coordinates: 'Coördinaten tonen',
     legalMoveHints: 'Legale zetten tonen',
+    safetyHints: 'Zetten kleuren op gevaar',
+    memo: 'Checklist voor elke zet',
+    openingName: 'Naam van de opening tijdens de partij',
+    announceOpening: 'Opening hardop noemen',
+    commentary: 'Commentaarmodus',
+    commentaryPause: 'Wachten tot je het gelezen hebt',
     lastMoveHighlight: 'Laatste zet markeren',
+    notation: 'Zetnotatie',
+    whiteAlwaysBottom: 'Wit altijd onder',
+    highlightCheck: 'Schaak aangeven',
     premove: 'Voorzetten toestaan',
+    evalBarInGame: 'Evaluatiebalk tijdens de partij',
     animationSpeed: 'Animatiesnelheid',
+    animationInstant: 'direct',
     effects: 'Visuele effecten',
     effectsHigh: 'Spectaculair',
     effectsLow: 'Prestatie',
     sound: 'Geluid',
     soundEffects: 'Geluidseffecten',
+    haptics: 'Trillen',
     voiceEnabled: 'Gesproken commentaar',
     volume: 'Volume',
+    speechEngine: 'Spraaksysteem',
+    engineNeural: 'Neurale stem (aanbevolen)',
+    engineSystem: 'Stem van de browser',
+    neuralVoice: 'Neurale stem',
+    neuralVoiceFirst: 'Eerste beschikbare stem',
+    browserVoiceFallback: 'Stem van de browser (reserve)',
     voiceSelect: 'Stem',
+    systemDefaultVoice: 'Standaardstem van het systeem',
     voiceRate: 'Snelheid',
     voicePitch: 'Toonhoogte',
+    announceMoves: 'Elke zet uitspreken',
     testVoice: 'Stem testen',
+    testVoiceNeural: 'Neurale stem',
+    testVoiceBrowser: 'Stem van de browser',
     language: 'Taal',
     account: 'Account',
+    reset: 'Standaardinstellingen herstellen',
+    resetConfirm: 'Alle instellingen herstellen?',
+    preview: 'Livevoorbeeld',
   },
 
   homeIn: {
@@ -768,12 +870,14 @@ export const nl: Traduction = {
 
   misc: {
     readMore: 'Meer lezen',
+    alsoIn: 'Ook in {rubrique}',
     dailyQuest: 'Dagopdracht',
     opponentThinking: 'Je tegenstander denkt na…',
     yourTurn: 'Jij bent aan zet',
     whiteToMove: 'Wit aan zet',
     blackToMove: 'Zwart aan zet',
     stopReading: 'Voorlezen stoppen',
+    chesscomHandle: 'je naam op Chess.com',
   },
 
   quests: {
@@ -845,6 +949,7 @@ export const nl: Traduction = {
     signIn: 'Inloggen',
     correspondence: 'Correspondentie',
     credits: 'Credits en licenties',
+    train: 'Trainen',
     studies: 'Studies',
     endgames: 'Eindspelen',
     glossary: 'Woordenlijst',
@@ -873,8 +978,10 @@ export const nl: Traduction = {
     undo: 'Ongedaan maken',
     nextMove: 'Volgende zet',
     toEnd: 'Einde',
+    load: 'Laden',
     needsAccount: 'vereist een account',
     analyse: 'Analyse',
+    hide: 'Verbergen',
   },
 
   rest: {

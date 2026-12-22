@@ -311,11 +311,13 @@ export const az: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '{service} adın',
     vsComputer: 'Kompüterə qarşı',
     vsSomeone: 'Kiməsə qarşı',
   },
 
   guided2: {
+    skip: 'Keç',
     next: 'Növbəti',
   },
 
@@ -397,7 +399,29 @@ export const az: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Gizlət',
+    why: 'Niyə?',
+    pageTitle: 'İzahlı təhlil',
+    tagShort: 'Gediş-gediş: partiyanı nə dəyişdi və ən yaxşısı nə idi.',
+    onlineGames: 'Onlayn partiyaların',
+    onlineGamesHint:
+      'Chess.com və ya Lichess, yalnız istifadəçi adı ilə. Burada hesab lazım deyil və heç nə saxlanılmır.',
+    gameToAnalyse: 'Təhlil ediləcək partiya',
+    pastePlaceholder: 'PGN, gediş siyahısı və ya FEN yapışdır',
+    whichSide: 'Hansı tərəfsən?',
+    neitherSide: 'Heç biri',
+    depthLabel: 'Təhlilin dərinliyi',
+    abort: 'Təhlili dayandır',
+    gameResult: 'Partiyanın nəticəsi',
+    stepByStep: 'Addım-addım',
+    voiceOn: 'Səsi aç',
+    voiceOff: 'Səsi bağla',
     analyseAGame: 'Oyunu təhlil et',
+    otherGame: 'Başqa partiya',
+    recommendedLine: 'Tövsiyə olunan variant',
+    whatYouCouldPlay: 'Nə oynaya bilərdin',
+    played: 'oynanan',
+    best: 'ən yaxşı',
     summary: 'Oyunun xülasəsi',
     accuracy: 'dəqiqlik',
     keyMoments: 'Əsas anlar',
@@ -407,7 +431,11 @@ export const az: Traduction = {
   },
 
   commentary: {
+    best: 'ən yaxşı',
     resumeShort: 'Davam et',
+    whatYouCouldPlay: 'Nə oynaya bilərdin',
+    played: 'oynanan',
+    mode: 'Şərh rejimi',
   },
 
   legend: {
@@ -425,9 +453,11 @@ export const az: Traduction = {
   },
 
   train: {
+    title: 'Məşq',
     puzzles: 'Tapşırıqlar',
     rush: 'Puzzle rush',
     daily: 'Günün çağırışı',
+    dailyDone: 'edildi',
     levelTest: 'Səviyyə testi',
   },
 
@@ -438,10 +468,12 @@ export const az: Traduction = {
     career: 'Karyera',
     puzzles: 'Tapşırıqlar',
     daily: 'Günün çağırışı',
+    dailyDone: 'edildi',
   },
 
   level: {
     title: 'Səviyyə testi',
+    missed: 'Alınmadı',
   },
 
   elo: {
@@ -454,11 +486,31 @@ export const az: Traduction = {
 
   puzzles: {
     title: 'Tapşırıqlar',
+    streakChip: 'seriya: {n}',
     whiteToPlay: 'Ağların gedişi',
     blackToPlay: 'Qaraların gedişi',
     next: 'Növbəti tapşırıq',
     showSolution: 'Həlli göstər',
     themes: 'Mövzular',
+    loadFailed: 'Tapşırığı yükləmək olmadı.',
+    noneAvailable: 'Mövcud tapşırıq yoxdur',
+    onlyOne: 'Ən yaxşı gedişi tap. Yalnız biri var.',
+    notIt: 'Bu deyil. Bir də cəhd et.',
+    solutionIs: 'Həll:',
+    dailyDone: 'Günün çağırışı tamamlandı!',
+    dailyAlreadyDone: 'bu gün artıq edilib',
+    timedRun: 'Vaxta qarşı',
+    solvedTitle: 'Həll olundu!',
+    solvedFirstTry: 'İlk cəhddən tapdın. Görülməli olan məhz bu idi.',
+    failedTitle: 'Alınmadı',
+    shouldHavePlayed: 'Düzgün gediş',
+    whatToSee: 'Nəyi görmək lazım idi',
+    puzzleRating: 'Tapşırıq reytinqi: {cote}',
+    skip: 'Keç',
+    restart: 'Yenidən başla',
+    myQuests: 'Missiyalarım',
+    leaveDaily: 'Başqa tapşırıqlar',
+    seeCategory: 'Kateqoriyanı göstər',
     dailyPuzzle: 'Günün tapşırığı',
   },
 
@@ -473,7 +525,22 @@ export const az: Traduction = {
   },
 
   rush: {
+    title: 'Vaxta qarşı',
+    hint: 'Tapşırıq dalınca tapşırıq, getdikcə çətin. Üç səhv və son.',
+    threeMinutes: '3 dəqiqə',
+    threeMinutesHint: 'Ən gərgini. Hesablamağı dayandırıb tanımağa başlayırsan.',
+    fiveMinutes: '5 dəqiqə',
+    fiveMinutesHint: 'Ritmi tapmağa yetər.',
+    survival: 'Sağ qalma',
+    survivalHint: 'Saat yoxdur. Üç səhv və bitdi.',
+    preparing: 'Hazırlanır…',
     start: 'Başla',
+    backToPuzzles: 'Tapşırıqlara qayıt',
+    newRecord: 'Yeni rekord',
+    recordStays: 'Rekordun hələ də {n}.',
+    playAgain: 'Yenidən oyna',
+    changeMode: 'Rejimi dəyiş',
+    stopRun: 'Dayandır',
   },
 
   correspondence: {
@@ -515,8 +582,12 @@ export const az: Traduction = {
 
   settings: {
     title: 'Ayarlar',
+    subtitle: 'Hər şey dərhal tətbiq olunur və brauzerində saxlanılır.',
+    tabsLabel: 'Ayar qrupları',
     tabs: {
       son: 'Səs və nitq',
+      ia: 'Sİ köməkçisi',
+      notifications: 'Bildirişlər',
     },
     theme: 'Mövzu',
     themes: {
@@ -525,27 +596,58 @@ export const az: Traduction = {
     },
     boardTexture: 'Xanalar',
     pieceSet: 'Fiqur dəsti',
+    display: 'Görünüş',
     defaultView: 'Standart görünüş',
+    pieceMaterial: 'Fiqurların materialı',
+    material: 'Material',
+    pieceColours: 'Fiqurların rəngləri',
+    whitePiecesColour: 'Ağ fiqurların rəngi',
+    blackPiecesColour: 'Qara fiqurların rəngi',
     white: 'ağlar',
     black: 'qaralar',
     coordinates: 'Koordinatlar',
     legalMoveHints: 'Mümkün gedişlər',
+    safetyHints: 'Gedişləri təhlükəyə görə rənglə',
+    memo: 'Hər gedişdən əvvəl yoxlama siyahısı',
+    openingName: 'Partiya zamanı debütün adı',
+    announceOpening: 'Debütü səslə söylə',
+    commentary: 'Şərh rejimi',
+    commentaryPause: 'Oxuyana qədər gözlə',
     lastMoveHighlight: 'Son gedişi vurğula',
+    notation: 'Gedişlərin yazılışı',
+    whiteAlwaysBottom: 'Ağlar həmişə aşağıda',
+    highlightCheck: 'Şahı göstər',
     premove: 'Öncədən gedişlər',
+    evalBarInGame: 'Partiya zamanı qiymətləndirmə zolağı',
     animationSpeed: 'Animasiya sürəti',
+    animationInstant: 'ani',
     effects: 'Vizual effektlər',
     effectsHigh: 'Möhtəşəm',
     effectsLow: 'Performans',
     sound: 'Səs və nitq',
     soundEffects: 'Səs effektləri',
+    haptics: 'Vibrasiya',
     voiceEnabled: 'Səsli şərh',
     volume: 'Səs səviyyəsi',
+    speechEngine: 'Nitq mühərriki',
+    engineNeural: 'Neyron səs (tövsiyə olunur)',
+    engineSystem: 'Brauzerin səsi',
+    neuralVoice: 'Neyron səs',
+    neuralVoiceFirst: 'İlk mövcud səs',
+    browserVoiceFallback: 'Brauzerin səsi (ehtiyat)',
     voiceSelect: 'Səs',
+    systemDefaultVoice: 'Sistemin standart səsi',
     voiceRate: 'Sürət',
     voicePitch: 'Səs tonu',
+    announceMoves: 'Hər gedişi söylə',
     testVoice: 'Səsi yoxla',
+    testVoiceNeural: 'Neyron səs',
+    testVoiceBrowser: 'Brauzerin səsi',
     language: 'Dil',
     account: 'Hesab',
+    reset: 'Standart ayarları bərpa et',
+    resetConfirm: 'Bütün ayarlar bərpa edilsin?',
+    preview: 'Canlı önizləmə',
   },
 
   homeIn: {
@@ -620,11 +722,13 @@ export const az: Traduction = {
 
   misc: {
     readMore: 'Ardını oxu',
+    alsoIn: 'Həmçinin: {rubrique}',
     dailyQuest: 'Gündəlik tapşırıq',
     opponentThinking: 'Rəqib düşünür…',
     yourTurn: 'Sənin növbən',
     whiteToMove: 'Ağların gedişi',
     blackToMove: 'Qaraların gedişi',
+    chesscomHandle: 'Chess.com adın',
   },
 
   quests: {
@@ -662,6 +766,7 @@ export const az: Traduction = {
     community: 'İcma',
     correspondence: 'Yazışma',
     credits: 'Təşəkkürlər və lisenziyalar',
+    train: 'Məşq',
     studies: 'Araşdırmalar',
     endgames: 'Endşpillər',
     glossary: 'Lüğət',
@@ -686,8 +791,10 @@ export const az: Traduction = {
     undo: 'Geri al',
     nextMove: 'Növbəti gediş',
     toEnd: 'Son',
+    load: 'Yüklə',
     needsAccount: 'hesab tələb edir',
     analyse: 'Təhlil et',
+    hide: 'Gizlət',
   },
 
   rest: {

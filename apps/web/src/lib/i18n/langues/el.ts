@@ -346,11 +346,13 @@ export const el: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'το όνομά σου στο {service}',
     vsComputer: 'Με τον υπολογιστή',
     vsSomeone: 'Με κάποιον',
   },
 
   guided2: {
+    skip: 'Παράλειψη',
     next: 'Επόμενο',
   },
 
@@ -447,8 +449,30 @@ export const el: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Απόκρυψη',
+    why: 'Γιατί;',
     title: 'Ανάλυση',
+    pageTitle: 'Η ανάλυση, με εξηγήσεις',
+    tagShort: 'Κίνηση προς κίνηση: τι άλλαξε την παρτίδα και τι ήταν καλύτερο.',
+    onlineGames: 'Οι διαδικτυακές σου παρτίδες',
+    onlineGamesHint:
+      'Chess.com ή Lichess, μόνο με το όνομα χρήστη. Δεν χρειάζεται λογαριασμός εδώ και τίποτα δεν αποθηκεύεται.',
+    gameToAnalyse: 'Παρτίδα για ανάλυση',
+    pastePlaceholder: 'Επικόλλησε PGN, λίστα κινήσεων ή FEN',
+    whichSide: 'Με ποια πλευρά είσαι;',
+    neitherSide: 'Καμία',
+    depthLabel: 'Βάθος ανάλυσης',
+    abort: 'Διακοπή της ανάλυσης',
+    gameResult: 'Αποτέλεσμα παρτίδας',
+    stepByStep: 'Βήμα βήμα',
+    voiceOn: 'Ενεργοποίηση φωνής',
+    voiceOff: 'Απενεργοποίηση φωνής',
     analyseAGame: 'Ανάλυσε μια παρτίδα',
+    otherGame: 'Άλλη παρτίδα',
+    recommendedLine: 'Προτεινόμενη συνέχεια',
+    whatYouCouldPlay: 'Τι μπορούσες να παίξεις',
+    played: 'παίχτηκε',
+    best: 'καλύτερη',
     summary: 'Απολογισμός παρτίδας',
     accuracy: 'Ακρίβεια',
     keyMoments: 'Κρίσιμες στιγμές',
@@ -472,7 +496,11 @@ export const el: Traduction = {
   },
 
   commentary: {
+    best: 'καλύτερη',
     resumeShort: 'Συνέχισε',
+    whatYouCouldPlay: 'Τι μπορούσες να παίξεις',
+    played: 'παίχτηκε',
+    mode: 'Λειτουργία σχολιασμού',
   },
 
   quality: {
@@ -521,9 +549,11 @@ export const el: Traduction = {
   },
 
   train: {
+    title: 'Προπόνηση',
     puzzles: 'Προβλήματα',
     rush: 'Puzzle rush',
     daily: 'Πρόκληση της ημέρας',
+    dailyDone: 'έγινε',
     levelTest: 'Τεστ επιπέδου',
   },
 
@@ -534,10 +564,12 @@ export const el: Traduction = {
     career: 'Καριέρα',
     puzzles: 'Προβλήματα',
     daily: 'Πρόκληση της ημέρας',
+    dailyDone: 'έγινε',
   },
 
   level: {
     title: 'Τεστ επιπέδου',
+    missed: 'Αστοχία',
   },
 
   elo: {
@@ -552,6 +584,7 @@ export const el: Traduction = {
 
   puzzles: {
     title: 'Προβλήματα',
+    streakChip: 'σερί {n}',
     subtitle: 'Έξι εκατομμύρια τακτικές θέσεις, ταξινομημένες κατά θέμα και επίπεδο.',
     yourRating: 'Η βαθμολογία σου στα προβλήματα',
     findTheMove: 'Βρες την καλύτερη κίνηση',
@@ -566,6 +599,25 @@ export const el: Traduction = {
     themes: 'Θέματα',
     allThemes: 'Όλα τα θέματα',
     streak: 'Σερί',
+    loadFailed: 'Δεν φορτώθηκε γρίφος.',
+    noneAvailable: 'Κανένας διαθέσιμος γρίφος',
+    onlyOne: 'Βρες την καλύτερη κίνηση. Υπάρχει μόνο μία.',
+    notIt: 'Δεν είναι αυτή. Προσπάθησε ξανά.',
+    solutionIs: 'Λύση:',
+    dailyDone: 'Η πρόκληση της ημέρας ολοκληρώθηκε!',
+    dailyAlreadyDone: 'έγινε ήδη σήμερα',
+    timedRun: 'Με χρόνο',
+    solvedTitle: 'Λύθηκε!',
+    solvedFirstTry: 'Με την πρώτη. Αυτό ακριβώς έπρεπε να δεις.',
+    failedTitle: 'Αστοχία',
+    shouldHavePlayed: 'Η κίνηση ήταν',
+    whatToSee: 'Τι έπρεπε να δεις',
+    puzzleRating: 'Βαθμολογία γρίφων: {cote}',
+    skip: 'Παράλειψη',
+    restart: 'Από την αρχή',
+    myQuests: 'Οι αποστολές μου',
+    leaveDaily: 'Άλλοι γρίφοι',
+    seeCategory: 'Εμφάνιση κατηγορίας',
     dailyPuzzle: 'Το πρόβλημα της ημέρας',
   },
 
@@ -580,7 +632,22 @@ export const el: Traduction = {
   },
 
   rush: {
+    title: 'Με χρόνο',
+    hint: 'Ο ένας γρίφος μετά τον άλλο, όλο και πιο δύσκολοι. Τρία λάθη και τέλος.',
+    threeMinutes: '3 λεπτά',
+    threeMinutesHint: 'Η πιο έντονη. Σταματάς να υπολογίζεις και αρχίζεις να αναγνωρίζεις.',
+    fiveMinutes: '5 λεπτά',
+    fiveMinutesHint: 'Όσο χρειάζεται για να βρεις ρυθμό.',
+    survival: 'Επιβίωση',
+    survivalHint: 'Χωρίς ρολόι. Τρία λάθη και τελείωσε.',
+    preparing: 'Προετοιμασία…',
     start: 'Ξεκίνα',
+    backToPuzzles: 'Πίσω στους γρίφους',
+    newRecord: 'Νέο ρεκόρ',
+    recordStays: 'Το ρεκόρ σου μένει στο {n}.',
+    playAgain: 'Παίξε ξανά',
+    changeMode: 'Αλλαγή λειτουργίας',
+    stopRun: 'Διακοπή',
   },
 
   correspondence: {
@@ -648,10 +715,14 @@ export const el: Traduction = {
 
   settings: {
     title: 'Ρυθμίσεις',
+    subtitle: 'Όλα ισχύουν αμέσως και αποθηκεύονται στον περιηγητή σου.',
+    tabsLabel: 'Ομάδες ρυθμίσεων',
     tabs: {
       apparence: 'Εμφάνιση',
       echiquier: 'Σκακιέρα',
       son: 'Ήχος',
+      ia: 'Βοηθός ΤΝ',
+      notifications: 'Ειδοποιήσεις',
     },
     appearance: 'Εμφάνιση',
     theme: 'Θέμα',
@@ -662,27 +733,58 @@ export const el: Traduction = {
     board: 'Σκακιέρα',
     boardTexture: 'Μοτίβο σκακιέρας',
     pieceSet: 'Σετ κομματιών',
+    display: 'Εμφάνιση',
     defaultView: 'Προεπιλεγμένη προβολή',
+    pieceMaterial: 'Υλικό των κομματιών',
+    material: 'Υλικό',
+    pieceColours: 'Χρώματα των κομματιών',
+    whitePiecesColour: 'Χρώμα των λευκών κομματιών',
+    blackPiecesColour: 'Χρώμα των μαύρων κομματιών',
     white: 'με τα λευκά',
     black: 'με τα μαύρα',
     coordinates: 'Εμφάνιση συντεταγμένων',
     legalMoveHints: 'Δείξε τις νόμιμες κινήσεις',
+    safetyHints: 'Χρωματισμός κινήσεων ανάλογα με τον κίνδυνο',
+    memo: 'Λίστα ελέγχου πριν από κάθε κίνηση',
+    openingName: 'Όνομα ανοίγματος κατά την παρτίδα',
+    announceOpening: 'Εκφώνηση του ανοίγματος',
+    commentary: 'Λειτουργία σχολιασμού',
+    commentaryPause: 'Αναμονή μέχρι να διαβάσεις',
     lastMoveHighlight: 'Τόνισε την τελευταία κίνηση',
+    notation: 'Σημειογραφία κινήσεων',
+    whiteAlwaysBottom: 'Τα λευκά πάντα κάτω',
+    highlightCheck: 'Ένδειξη σαχ',
     premove: 'Επίτρεψε προ-κινήσεις',
+    evalBarInGame: 'Μπάρα αξιολόγησης κατά την παρτίδα',
     animationSpeed: 'Ταχύτητα κίνησης',
+    animationInstant: 'άμεση',
     effects: 'Οπτικά εφέ',
     effectsHigh: 'Εντυπωσιακά',
     effectsLow: 'Απόδοση',
     sound: 'Ήχος',
     soundEffects: 'Ηχητικά εφέ',
+    haptics: 'Δόνηση',
     voiceEnabled: 'Προφορικό σχόλιο',
     volume: 'Ένταση',
+    speechEngine: 'Μηχανή ομιλίας',
+    engineNeural: 'Νευρωνική φωνή (συνιστάται)',
+    engineSystem: 'Φωνή του περιηγητή',
+    neuralVoice: 'Νευρωνική φωνή',
+    neuralVoiceFirst: 'Πρώτη διαθέσιμη φωνή',
+    browserVoiceFallback: 'Φωνή του περιηγητή (εφεδρική)',
     voiceSelect: 'Φωνή',
+    systemDefaultVoice: 'Προεπιλεγμένη φωνή συστήματος',
     voiceRate: 'Ταχύτητα ομιλίας',
     voicePitch: 'Ύψος φωνής',
+    announceMoves: 'Εκφώνηση κάθε κίνησης',
     testVoice: 'Δοκίμασε τη φωνή',
+    testVoiceNeural: 'Νευρωνική φωνή',
+    testVoiceBrowser: 'Φωνή του περιηγητή',
     language: 'Γλώσσα',
     account: 'Λογαριασμός',
+    reset: 'Επαναφορά προεπιλογών',
+    resetConfirm: 'Επαναφορά όλων των ρυθμίσεων;',
+    preview: 'Ζωντανή προεπισκόπηση',
   },
 
   homeIn: {
@@ -770,12 +872,14 @@ export const el: Traduction = {
 
   misc: {
     readMore: 'Διάβασε περισσότερα',
+    alsoIn: 'Επίσης: {rubrique}',
     dailyQuest: 'Αποστολή της ημέρας',
     opponentThinking: 'Ο αντίπαλος σκέφτεται…',
     yourTurn: 'Η σειρά σου',
     whiteToMove: 'Παίζουν τα λευκά',
     blackToMove: 'Παίζουν τα μαύρα',
     stopReading: 'Σταμάτα την ανάγνωση',
+    chesscomHandle: 'το όνομά σου στο Chess.com',
   },
 
   quests: {
@@ -847,6 +951,7 @@ export const el: Traduction = {
     signIn: 'Σύνδεση',
     correspondence: 'Αλληλογραφία',
     credits: 'Ευχαριστίες και άδειες',
+    train: 'Προπόνηση',
     studies: 'Μελέτες',
     endgames: 'Φινάλε',
     glossary: 'Γλωσσάρι',
@@ -875,8 +980,10 @@ export const el: Traduction = {
     undo: 'Αναίρεση',
     nextMove: 'Επόμενη κίνηση',
     toEnd: 'Τέλος',
+    load: 'Φόρτωση',
     needsAccount: 'χρειάζεται λογαριασμός',
     analyse: 'Ανάλυση',
+    hide: 'Απόκρυψη',
   },
 
   rest: {

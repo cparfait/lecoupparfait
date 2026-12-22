@@ -339,11 +339,13 @@ export const hu: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'a neved itt: {service}',
     vsComputer: 'A gép ellen',
     vsSomeone: 'Valaki ellen',
   },
 
   guided2: {
+    skip: 'Kihagyás',
     next: 'Tovább',
   },
 
@@ -440,8 +442,30 @@ export const hu: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Elrejtés',
+    why: 'Miért?',
     title: 'Elemzés',
+    pageTitle: 'Az elemzés, elmagyarázva',
+    tagShort: 'Lépésről lépésre: mi fordította meg a játszmát, és mi volt a legjobb.',
+    onlineGames: 'Online játszmáid',
+    onlineGamesHint:
+      'Chess.com vagy Lichess, csak a felhasználónév kell. Itt nem kell fiók, és semmit sem tárolunk.',
+    gameToAnalyse: 'Elemzendő játszma',
+    pastePlaceholder: 'Illessz be PGN-t, lépéslistát vagy FEN-t',
+    whichSide: 'Melyik oldalon játszottál?',
+    neitherSide: 'Egyiken sem',
+    depthLabel: 'Az elemzés mélysége',
+    abort: 'Elemzés megszakítása',
+    gameResult: 'A játszma eredménye',
+    stepByStep: 'Lépésről lépésre',
+    voiceOn: 'Hang be',
+    voiceOff: 'Hang ki',
     analyseAGame: 'Játszma elemzése',
+    otherGame: 'Másik játszma',
+    recommendedLine: 'Ajánlott folytatás',
+    whatYouCouldPlay: 'Amit léphettél volna',
+    played: 'meglépett',
+    best: 'legjobb',
     summary: 'A játszma mérlege',
     accuracy: 'Pontosság',
     keyMoments: 'Kulcspillanatok',
@@ -465,7 +489,11 @@ export const hu: Traduction = {
   },
 
   commentary: {
+    best: 'legjobb',
     resumeShort: 'Folytatás',
+    whatYouCouldPlay: 'Amit léphettél volna',
+    played: 'meglépett',
+    mode: 'Kommentár mód',
   },
 
   quality: {
@@ -514,9 +542,11 @@ export const hu: Traduction = {
   },
 
   train: {
+    title: 'Edzés',
     puzzles: 'Feladványok',
     rush: 'Puzzle rush',
     daily: 'A nap kihívása',
+    dailyDone: 'kész',
     levelTest: 'Szintfelmérő',
   },
 
@@ -527,10 +557,12 @@ export const hu: Traduction = {
     career: 'Karrier',
     puzzles: 'Feladványok',
     daily: 'A nap kihívása',
+    dailyDone: 'kész',
   },
 
   level: {
     title: 'Szintfelmérő',
+    missed: 'Nem talált',
   },
 
   elo: {
@@ -545,6 +577,7 @@ export const hu: Traduction = {
 
   puzzles: {
     title: 'Feladványok',
+    streakChip: 'sorozat: {n}',
     subtitle: 'Hatmillió taktikai állás, téma és szint szerint rendezve.',
     yourRating: 'Feladvány-értékszámod',
     findTheMove: 'Találd meg a legjobb lépést',
@@ -559,6 +592,25 @@ export const hu: Traduction = {
     themes: 'Témák',
     allThemes: 'Minden téma',
     streak: 'Sorozat',
+    loadFailed: 'Nem sikerült feladványt betölteni.',
+    noneAvailable: 'Nincs elérhető feladvány',
+    onlyOne: 'Találd meg a legjobb lépést. Csak egy van.',
+    notIt: 'Nem ez az. Próbáld újra.',
+    solutionIs: 'Megoldás:',
+    dailyDone: 'A napi kihívás kész!',
+    dailyAlreadyDone: 'ma már megvolt',
+    timedRun: 'Időre',
+    solvedTitle: 'Megoldva!',
+    solvedFirstTry: 'Elsőre megvan. Pontosan ezt kellett meglátni.',
+    failedTitle: 'Nem talált',
+    shouldHavePlayed: 'A helyes lépés:',
+    whatToSee: 'Amit meg kellett látni',
+    puzzleRating: 'Feladványpontszám: {cote}',
+    skip: 'Kihagyás',
+    restart: 'Újrakezdés',
+    myQuests: 'Küldetéseim',
+    leaveDaily: 'Más feladványok',
+    seeCategory: 'Kategória mutatása',
     dailyPuzzle: 'A nap feladványa',
   },
 
@@ -573,7 +625,22 @@ export const hu: Traduction = {
   },
 
   rush: {
+    title: 'Időre',
+    hint: 'Feladvány feladvány után, egyre nehezebb. Három hiba, és vége.',
+    threeMinutes: '3 perc',
+    threeMinutesHint: 'A legfeszültebb. Már nem számolsz, hanem felismersz.',
+    fiveMinutes: '5 perc',
+    fiveMinutesHint: 'Épp elég, hogy ráérezz a ritmusra.',
+    survival: 'Túlélés',
+    survivalHint: 'Nincs óra. Három hiba, és vége.',
+    preparing: 'Előkészítés…',
     start: 'Kezdés',
+    backToPuzzles: 'Vissza a feladványokhoz',
+    newRecord: 'Új rekord',
+    recordStays: 'A rekordod továbbra is {n}.',
+    playAgain: 'Újra',
+    changeMode: 'Módváltás',
+    stopRun: 'Leállítás',
   },
 
   correspondence: {
@@ -641,10 +708,14 @@ export const hu: Traduction = {
 
   settings: {
     title: 'Beállítások',
+    subtitle: 'Minden azonnal érvényes, és a böngésződben marad mentve.',
+    tabsLabel: 'Beállításcsoportok',
     tabs: {
       apparence: 'Megjelenés',
       echiquier: 'Tábla',
       son: 'Hang',
+      ia: 'MI-asszisztens',
+      notifications: 'Értesítések',
     },
     appearance: 'Megjelenés',
     theme: 'Téma',
@@ -655,27 +726,58 @@ export const hu: Traduction = {
     board: 'Tábla',
     boardTexture: 'Táblaminta',
     pieceSet: 'Bábukészlet',
+    display: 'Megjelenítés',
     defaultView: 'Alapértelmezett nézet',
+    pieceMaterial: 'A bábuk anyaga',
+    material: 'Anyag',
+    pieceColours: 'A bábuk színei',
+    whitePiecesColour: 'A világos bábuk színe',
+    blackPiecesColour: 'A sötét bábuk színe',
     white: 'világos',
     black: 'sötét',
     coordinates: 'Koordináták megjelenítése',
     legalMoveHints: 'Szabályos lépések mutatása',
+    safetyHints: 'Lépések színezése veszély szerint',
+    memo: 'Ellenőrző lista minden lépés előtt',
+    openingName: 'A megnyitás neve játszma közben',
+    announceOpening: 'A megnyitás kimondása',
+    commentary: 'Kommentár mód',
+    commentaryPause: 'Várjon, amíg elolvasod',
     lastMoveHighlight: 'Utolsó lépés kiemelése',
+    notation: 'Lépésjelölés',
+    whiteAlwaysBottom: 'Világos mindig alul',
+    highlightCheck: 'Sakk jelzése',
     premove: 'Előlépések engedélyezése',
+    evalBarInGame: 'Értékelősáv játszma közben',
     animationSpeed: 'Animáció sebessége',
+    animationInstant: 'azonnali',
     effects: 'Vizuális hatások',
     effectsHigh: 'Látványos',
     effectsLow: 'Teljesítmény',
     sound: 'Hang',
     soundEffects: 'Hangeffektek',
+    haptics: 'Rezgés',
     voiceEnabled: 'Hangos kommentár',
     volume: 'Hangerő',
+    speechEngine: 'Beszédmotor',
+    engineNeural: 'Neurális hang (ajánlott)',
+    engineSystem: 'A böngésző hangja',
+    neuralVoice: 'Neurális hang',
+    neuralVoiceFirst: 'Első elérhető hang',
+    browserVoiceFallback: 'A böngésző hangja (tartalék)',
     voiceSelect: 'Hang',
+    systemDefaultVoice: 'A rendszer alapértelmezett hangja',
     voiceRate: 'Beszédsebesség',
     voicePitch: 'Hangmagasság',
+    announceMoves: 'Minden lépés kimondása',
     testVoice: 'Hang kipróbálása',
+    testVoiceNeural: 'Neurális hang',
+    testVoiceBrowser: 'A böngésző hangja',
     language: 'Nyelv',
     account: 'Fiók',
+    reset: 'Alapbeállítások visszaállítása',
+    resetConfirm: 'Visszaállítod az összes beállítást?',
+    preview: 'Élő előnézet',
   },
 
   homeIn: {
@@ -763,12 +865,14 @@ export const hu: Traduction = {
 
   misc: {
     readMore: 'Bővebben',
+    alsoIn: 'Itt is: {rubrique}',
     dailyQuest: 'Napi küldetés',
     opponentThinking: 'Az ellenfeled gondolkodik…',
     yourTurn: 'Te következel',
     whiteToMove: 'Világos lép',
     blackToMove: 'Sötét lép',
     stopReading: 'Felolvasás leállítása',
+    chesscomHandle: 'a neved itt: Chess.com',
   },
 
   quests: {
@@ -840,6 +944,7 @@ export const hu: Traduction = {
     signIn: 'Bejelentkezés',
     correspondence: 'Levelezési',
     credits: 'Köszönetnyilvánítás és licencek',
+    train: 'Edzés',
     studies: 'Tanulmányok',
     endgames: 'Végjátékok',
     glossary: 'Szószedet',
@@ -868,8 +973,10 @@ export const hu: Traduction = {
     undo: 'Visszavonás',
     nextMove: 'Következő lépés',
     toEnd: 'Vége',
+    load: 'Betöltés',
     needsAccount: 'fiók szükséges',
     analyse: 'Elemzés',
+    hide: 'Elrejtés',
   },
 
   rest: {

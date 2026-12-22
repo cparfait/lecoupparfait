@@ -312,11 +312,13 @@ export const ka: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'შენი სახელი {service}-ზე',
     vsComputer: 'კომპიუტერის წინააღმდეგ',
     vsSomeone: 'ვინმეს წინააღმდეგ',
   },
 
   guided2: {
+    skip: 'გამოტოვება',
     next: 'შემდეგი',
   },
 
@@ -398,7 +400,29 @@ export const ka: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'დამალვა',
+    why: 'რატომ?',
+    pageTitle: 'ანალიზი განმარტებით',
+    tagShort: 'სვლა-სვლა: რამ შეცვალა პარტია და რა იყო საუკეთესო.',
+    onlineGames: 'შენი ონლაინ პარტიები',
+    onlineGamesHint:
+      'Chess.com ან Lichess, მხოლოდ მომხმარებლის სახელით. აქ ანგარიში არ არის საჭირო და არაფერი ინახება.',
+    gameToAnalyse: 'გასაანალიზებელი პარტია',
+    pastePlaceholder: 'ჩასვი PGN, სვლების სია ან FEN',
+    whichSide: 'რომელ მხარეს ხარ?',
+    neitherSide: 'არცერთს',
+    depthLabel: 'ანალიზის სიღრმე',
+    abort: 'ანალიზის შეწყვეტა',
+    gameResult: 'პარტიის შედეგი',
+    stepByStep: 'ნაბიჯ-ნაბიჯ',
+    voiceOn: 'ხმის ჩართვა',
+    voiceOff: 'ხმის გამორთვა',
     analyseAGame: 'პარტიის ანალიზი',
+    otherGame: 'სხვა პარტია',
+    recommendedLine: 'რეკომენდებული ვარიანტი',
+    whatYouCouldPlay: 'რისი თამაში შეგეძლო',
+    played: 'ნათამაშები',
+    best: 'საუკეთესო',
     summary: 'პარტიის შეჯამება',
     accuracy: 'სიზუსტე',
     keyMoments: 'გადამწყვეტი მომენტები',
@@ -408,7 +432,11 @@ export const ka: Traduction = {
   },
 
   commentary: {
+    best: 'საუკეთესო',
     resumeShort: 'გაგრძელება',
+    whatYouCouldPlay: 'რისი თამაში შეგეძლო',
+    played: 'ნათამაშები',
+    mode: 'კომენტარის რეჟიმი',
   },
 
   legend: {
@@ -426,9 +454,11 @@ export const ka: Traduction = {
   },
 
   train: {
+    title: 'ვარჯიში',
     puzzles: 'ამოცანები',
     rush: 'Puzzle rush',
     daily: 'დღის გამოწვევა',
+    dailyDone: 'შესრულდა',
     levelTest: 'დონის ტესტი',
   },
 
@@ -439,10 +469,12 @@ export const ka: Traduction = {
     career: 'კარიერა',
     puzzles: 'ამოცანები',
     daily: 'დღის გამოწვევა',
+    dailyDone: 'შესრულდა',
   },
 
   level: {
     title: 'დონის ტესტი',
+    missed: 'აცდენა',
   },
 
   elo: {
@@ -455,11 +487,31 @@ export const ka: Traduction = {
 
   puzzles: {
     title: 'ამოცანები',
+    streakChip: 'სერია: {n}',
     whiteToPlay: 'თეთრების სვლაა',
     blackToPlay: 'შავების სვლაა',
     next: 'შემდეგი ამოცანა',
     showSolution: 'ამოხსნის ჩვენება',
     themes: 'თემები',
+    loadFailed: 'ამოცანა ვერ ჩაიტვირთა.',
+    noneAvailable: 'ამოცანა არ არის ხელმისაწვდომი',
+    onlyOne: 'იპოვე საუკეთესო სვლა. მხოლოდ ერთია.',
+    notIt: 'ეს არ არის. კიდევ სცადე.',
+    solutionIs: 'ამოხსნა:',
+    dailyDone: 'დღის გამოწვევა შესრულდა!',
+    dailyAlreadyDone: 'დღეს უკვე შესრულდა',
+    timedRun: 'დროზე',
+    solvedTitle: 'ამოხსნილია!',
+    solvedFirstTry: 'პირველივე ცდაზე. სწორედ ეს უნდა დაგენახა.',
+    failedTitle: 'აცდენა',
+    shouldHavePlayed: 'სწორი სვლა იყო',
+    whatToSee: 'რა უნდა დაგენახა',
+    puzzleRating: 'ამოცანების რეიტინგი: {cote}',
+    skip: 'გამოტოვება',
+    restart: 'თავიდან დაწყება',
+    myQuests: 'ჩემი მისიები',
+    leaveDaily: 'სხვა ამოცანები',
+    seeCategory: 'კატეგორიის ჩვენება',
     dailyPuzzle: 'დღის ამოცანა',
   },
 
@@ -474,7 +526,22 @@ export const ka: Traduction = {
   },
 
   rush: {
+    title: 'დროზე',
+    hint: 'ამოცანა ამოცანაზე, სულ უფრო რთული. სამი შეცდომა და დასასრული.',
+    threeMinutes: '3 წუთი',
+    threeMinutesHint: 'ყველაზე დაძაბული. აღარ ითვლი, უკვე ცნობ.',
+    fiveMinutes: '5 წუთი',
+    fiveMinutesHint: 'ზუსტად იმდენი, რომ რიტმი დაიჭირო.',
+    survival: 'გადარჩენა',
+    survivalHint: 'საათის გარეშე. სამი შეცდომა და მორჩა.',
+    preparing: 'მზადდება…',
     start: 'დაწყება',
+    backToPuzzles: 'ამოცანებზე დაბრუნება',
+    newRecord: 'ახალი რეკორდი',
+    recordStays: 'შენი რეკორდი კვლავ {n}-ია.',
+    playAgain: 'ხელახლა თამაში',
+    changeMode: 'რეჟიმის შეცვლა',
+    stopRun: 'გაჩერება',
   },
 
   correspondence: {
@@ -516,8 +583,12 @@ export const ka: Traduction = {
 
   settings: {
     title: 'პარამეტრები',
+    subtitle: 'ყველაფერი მაშინვე მოქმედებს და ბრაუზერში ინახება.',
+    tabsLabel: 'პარამეტრების ჯგუფები',
     tabs: {
       son: 'ხმა და მეტყველება',
+      ia: 'AI ასისტენტი',
+      notifications: 'შეტყობინებები',
     },
     theme: 'თემა',
     themes: {
@@ -526,27 +597,58 @@ export const ka: Traduction = {
     },
     boardTexture: 'უჯრები',
     pieceSet: 'ფიგურების ნაკრები',
+    display: 'ჩვენება',
     defaultView: 'ნაგულისხმევი ხედი',
+    pieceMaterial: 'ფიგურების მასალა',
+    material: 'მასალა',
+    pieceColours: 'ფიგურების ფერები',
+    whitePiecesColour: 'თეთრი ფიგურების ფერი',
+    blackPiecesColour: 'შავი ფიგურების ფერი',
     white: 'თეთრები',
     black: 'შავები',
     coordinates: 'კოორდინატები',
     legalMoveHints: 'დასაშვები სვლები',
+    safetyHints: 'სვლების შეფერადება საფრთხის მიხედვით',
+    memo: 'საკონტროლო სია ყოველი სვლის წინ',
+    openingName: 'დებიუტის სახელი პარტიის დროს',
+    announceOpening: 'დებიუტის ხმამაღლა თქმა',
+    commentary: 'კომენტარის რეჟიმი',
+    commentaryPause: 'დაცდა, სანამ წაიკითხავ',
     lastMoveHighlight: 'ბოლო სვლის გამოკვეთა',
+    notation: 'სვლების ჩაწერა',
+    whiteAlwaysBottom: 'თეთრები ყოველთვის ქვემოთ',
+    highlightCheck: 'ქიშის ჩვენება',
     premove: 'წინასწარი სვლები',
+    evalBarInGame: 'შეფასების ზოლი პარტიის დროს',
     animationSpeed: 'ანიმაციის სიჩქარე',
+    animationInstant: 'მყისიერი',
     effects: 'ვიზუალური ეფექტები',
     effectsHigh: 'შთამბეჭდავი',
     effectsLow: 'წარმადობა',
     sound: 'ხმა და მეტყველება',
     soundEffects: 'ხმოვანი ეფექტები',
+    haptics: 'ვიბრაცია',
     voiceEnabled: 'ხმოვანი კომენტარი',
     volume: 'ხმის სიმძლავრე',
+    speechEngine: 'მეტყველების ძრავა',
+    engineNeural: 'ნეირონული ხმა (რეკომენდებული)',
+    engineSystem: 'ბრაუზერის ხმა',
+    neuralVoice: 'ნეირონული ხმა',
+    neuralVoiceFirst: 'პირველი ხელმისაწვდომი ხმა',
+    browserVoiceFallback: 'ბრაუზერის ხმა (სათადარიგო)',
     voiceSelect: 'ხმა',
+    systemDefaultVoice: 'სისტემის ნაგულისხმევი ხმა',
     voiceRate: 'სიჩქარე',
     voicePitch: 'ხმის სიმაღლე',
+    announceMoves: 'ყოველი სვლის თქმა',
     testVoice: 'ხმის მოსინჯვა',
+    testVoiceNeural: 'ნეირონული ხმა',
+    testVoiceBrowser: 'ბრაუზერის ხმა',
     language: 'ენა',
     account: 'ანგარიში',
+    reset: 'ნაგულისხმევი პარამეტრების აღდგენა',
+    resetConfirm: 'აღდგეს ყველა პარამეტრი?',
+    preview: 'ცოცხალი გადახედვა',
   },
 
   homeIn: {
@@ -621,11 +723,13 @@ export const ka: Traduction = {
 
   misc: {
     readMore: 'წაიკითხე მეტი',
+    alsoIn: 'ასევე: {rubrique}',
     dailyQuest: 'დღის დავალება',
     opponentThinking: 'მეტოქე ფიქრობს…',
     yourTurn: 'შენი ჯერია',
     whiteToMove: 'თეთრების სვლაა',
     blackToMove: 'შავების სვლაა',
+    chesscomHandle: 'შენი სახელი Chess.com-ზე',
   },
 
   quests: {
@@ -663,6 +767,7 @@ export const ka: Traduction = {
     community: 'საზოგადოება',
     correspondence: 'მიმოწერითი',
     credits: 'მადლობები და ლიცენზიები',
+    train: 'ვარჯიში',
     studies: 'კვლევები',
     endgames: 'ენდშპილები',
     glossary: 'ლექსიკონი',
@@ -687,8 +792,10 @@ export const ka: Traduction = {
     undo: 'გაუქმება',
     nextMove: 'შემდეგი სვლა',
     toEnd: 'დასასრული',
+    load: 'ჩატვირთვა',
     needsAccount: 'საჭიროა ანგარიში',
     analyse: 'ანალიზი',
+    hide: 'დამალვა',
   },
 
   rest: {

@@ -313,11 +313,13 @@ export const da: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'dit navn på {service}',
     vsComputer: 'Mod computeren',
     vsSomeone: 'Mod en anden',
   },
 
   guided2: {
+    skip: 'Spring over',
     next: 'Næste',
   },
 
@@ -399,7 +401,29 @@ export const da: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Skjul',
+    why: 'Hvorfor?',
+    pageTitle: 'Analysen, forklaret',
+    tagShort: 'Træk for træk: hvad der vendte partiet, og hvad der var bedst.',
+    onlineGames: 'Dine onlinepartier',
+    onlineGamesHint:
+      'Chess.com eller Lichess, kun med brugernavnet. Ingen konto er nødvendig her, og intet gemmes.',
+    gameToAnalyse: 'Parti til analyse',
+    pastePlaceholder: 'Indsæt en PGN, en trækliste eller en FEN',
+    whichSide: 'Hvilken side er du?',
+    neitherSide: 'Ingen af dem',
+    depthLabel: 'Analysedybde',
+    abort: 'Afbryd analysen',
+    gameResult: 'Partiets resultat',
+    stepByStep: 'Trin for trin',
+    voiceOn: 'Slå stemmen til',
+    voiceOff: 'Slå stemmen fra',
     analyseAGame: 'Analysér et parti',
+    otherGame: 'Et andet parti',
+    recommendedLine: 'Anbefalet variant',
+    whatYouCouldPlay: 'Hvad du kunne have spillet',
+    played: 'spillet',
+    best: 'bedst',
     summary: 'Partiets resumé',
     accuracy: 'præcision',
     keyMoments: 'Nøgleøjeblikke',
@@ -409,7 +433,11 @@ export const da: Traduction = {
   },
 
   commentary: {
+    best: 'bedst',
     resumeShort: 'Fortsæt',
+    whatYouCouldPlay: 'Hvad du kunne have spillet',
+    played: 'spillet',
+    mode: 'Kommentartilstand',
   },
 
   legend: {
@@ -427,9 +455,11 @@ export const da: Traduction = {
   },
 
   train: {
+    title: 'Træn',
     puzzles: 'Skakopgaver',
     rush: 'Puzzle rush',
     daily: 'Dagens udfordring',
+    dailyDone: 'klaret',
     levelTest: 'Niveautest',
   },
 
@@ -440,10 +470,12 @@ export const da: Traduction = {
     career: 'Karriere',
     puzzles: 'Skakopgaver',
     daily: 'Dagens udfordring',
+    dailyDone: 'klaret',
   },
 
   level: {
     title: 'Niveautest',
+    missed: 'Forbi',
   },
 
   elo: {
@@ -456,11 +488,31 @@ export const da: Traduction = {
 
   puzzles: {
     title: 'Skakopgaver',
+    streakChip: 'stime på {n}',
     whiteToPlay: 'Hvid trækker',
     blackToPlay: 'Sort trækker',
     next: 'Næste opgave',
     showSolution: 'Vis løsningen',
     themes: 'Temaer',
+    loadFailed: 'Kunne ikke hente en opgave.',
+    noneAvailable: 'Ingen opgave tilgængelig',
+    onlyOne: 'Find det bedste træk. Der er kun ét.',
+    notIt: 'Det er ikke det. Prøv igen.',
+    solutionIs: 'Løsning:',
+    dailyDone: 'Dagens udfordring klaret!',
+    dailyAlreadyDone: 'allerede klaret i dag',
+    timedRun: 'På tid',
+    solvedTitle: 'Løst!',
+    solvedFirstTry: 'I første forsøg. Det var lige det, der var at se.',
+    failedTitle: 'Forbi',
+    shouldHavePlayed: 'Trækket var',
+    whatToSee: 'Hvad der var at se',
+    puzzleRating: 'Opgaverating: {cote}',
+    skip: 'Spring over',
+    restart: 'Start forfra',
+    myQuests: 'Mine missioner',
+    leaveDaily: 'Andre opgaver',
+    seeCategory: 'Vis kategorien',
     dailyPuzzle: 'Dagens opgave',
   },
 
@@ -475,7 +527,22 @@ export const da: Traduction = {
   },
 
   rush: {
+    title: 'På tid',
+    hint: 'Den ene opgave efter den anden, sværere og sværere. Tre fejl, og det er slut.',
+    threeMinutes: '3 minutter',
+    threeMinutesHint: 'Den mest intense. Du holder op med at regne og begynder at genkende.',
+    fiveMinutes: '5 minutter',
+    fiveMinutesHint: 'Lige nok til at finde rytmen.',
+    survival: 'Overlevelse',
+    survivalHint: 'Intet ur. Tre fejl, og det er slut.',
+    preparing: 'Gør klar…',
     start: 'Begynd',
+    backToPuzzles: 'Tilbage til opgaverne',
+    newRecord: 'Ny rekord',
+    recordStays: 'Din rekord er stadig {n}.',
+    playAgain: 'Spil igen',
+    changeMode: 'Skift tilstand',
+    stopRun: 'Stop',
   },
 
   correspondence: {
@@ -517,8 +584,12 @@ export const da: Traduction = {
 
   settings: {
     title: 'Indstillinger',
+    subtitle: 'Alt gælder med det samme og gemmes i din browser.',
+    tabsLabel: 'Grupper af indstillinger',
     tabs: {
       son: 'Lyd og stemme',
+      ia: 'AI-assistent',
+      notifications: 'Notifikationer',
     },
     theme: 'Tema',
     themes: {
@@ -527,27 +598,58 @@ export const da: Traduction = {
     },
     boardTexture: 'Felter',
     pieceSet: 'Briksæt',
+    display: 'Visning',
     defaultView: 'Standardvisning',
+    pieceMaterial: 'Brikkernes materiale',
+    material: 'Materiale',
+    pieceColours: 'Brikkernes farver',
+    whitePiecesColour: 'De hvide brikkers farve',
+    blackPiecesColour: 'De sorte brikkers farve',
     white: 'hvid',
     black: 'sort',
     coordinates: 'Koordinater',
     legalMoveHints: 'Lovlige træk',
+    safetyHints: 'Farv trækkene efter fare',
+    memo: 'Tjekliste før hvert træk',
+    openingName: 'Åbningens navn under partiet',
+    announceOpening: 'Sig åbningen højt',
+    commentary: 'Kommentartilstand',
+    commentaryPause: 'Vent, til du har læst det',
     lastMoveHighlight: 'Fremhæv det seneste træk',
+    notation: 'Træknotation',
+    whiteAlwaysBottom: 'Hvid altid nederst',
+    highlightCheck: 'Vis skak',
     premove: 'Forhåndstræk',
+    evalBarInGame: 'Vurderingsbjælke under partiet',
     animationSpeed: 'Animationshastighed',
+    animationInstant: 'øjeblikkelig',
     effects: 'Visuelle effekter',
     effectsHigh: 'Spektakulært',
     effectsLow: 'Ydeevne',
     sound: 'Lyd og stemme',
     soundEffects: 'Lydeffekter',
+    haptics: 'Vibration',
     voiceEnabled: 'Oplæste kommentarer',
     volume: 'Lydstyrke',
+    speechEngine: 'Talemotor',
+    engineNeural: 'Neural stemme (anbefales)',
+    engineSystem: 'Browserens stemme',
+    neuralVoice: 'Neural stemme',
+    neuralVoiceFirst: 'Første tilgængelige stemme',
+    browserVoiceFallback: 'Browserens stemme (reserve)',
     voiceSelect: 'Stemme',
+    systemDefaultVoice: 'Systemets standardstemme',
     voiceRate: 'Tempo',
     voicePitch: 'Tonehøjde',
+    announceMoves: 'Sig hvert træk',
     testVoice: 'Test stemmen',
+    testVoiceNeural: 'Neural stemme',
+    testVoiceBrowser: 'Browserens stemme',
     language: 'Sprog',
     account: 'Konto',
+    reset: 'Gendan standardindstillingerne',
+    resetConfirm: 'Vil du nulstille alle indstillinger?',
+    preview: 'Direkte forhåndsvisning',
   },
 
   homeIn: {
@@ -622,11 +724,13 @@ export const da: Traduction = {
 
   misc: {
     readMore: 'Læs mere',
+    alsoIn: 'Også i {rubrique}',
     dailyQuest: 'Dagsopgave',
     opponentThinking: 'Din modstander tænker…',
     yourTurn: 'Din tur',
     whiteToMove: 'Hvid i trækket',
     blackToMove: 'Sort i trækket',
+    chesscomHandle: 'dit navn på Chess.com',
   },
 
   quests: {
@@ -664,6 +768,7 @@ export const da: Traduction = {
     community: 'Fællesskab',
     correspondence: 'Korrespondance',
     credits: 'Kreditering og licenser',
+    train: 'Træn',
     studies: 'Studier',
     endgames: 'Slutspil',
     glossary: 'Ordliste',
@@ -688,8 +793,10 @@ export const da: Traduction = {
     undo: 'Fortryd',
     nextMove: 'Næste træk',
     toEnd: 'Slut',
+    load: 'Hent',
     needsAccount: 'kræver en konto',
     analyse: 'Analysér',
+    hide: 'Skjul',
   },
 
   rest: {

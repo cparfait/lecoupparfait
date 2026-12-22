@@ -337,11 +337,13 @@ export const uk: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: "твоє ім'я на {service}",
     vsComputer: 'Проти комп’ютера',
     vsSomeone: 'Проти людини',
   },
 
   guided2: {
+    skip: 'Пропустити',
     next: 'Далі',
   },
 
@@ -438,8 +440,30 @@ export const uk: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Сховати',
+    why: 'Чому?',
     title: 'Аналіз',
+    pageTitle: 'Аналіз із поясненнями',
+    tagShort: 'Хід за ходом: що змінило партію і як було краще.',
+    onlineGames: 'Твої онлайн-партії',
+    onlineGamesHint:
+      'Chess.com або Lichess, лише за іменем. Обліковий запис тут не потрібен, і нічого не зберігається.',
+    gameToAnalyse: 'Партія для аналізу',
+    pastePlaceholder: 'Встав PGN, список ходів або FEN',
+    whichSide: 'За кого ти граєш?',
+    neitherSide: 'Ні за кого',
+    depthLabel: 'Глибина аналізу',
+    abort: 'Перервати аналіз',
+    gameResult: 'Результат партії',
+    stepByStep: 'Крок за кроком',
+    voiceOn: 'Увімкнути голос',
+    voiceOff: 'Вимкнути голос',
     analyseAGame: 'Розібрати партію',
+    otherGame: 'Інша партія',
+    recommendedLine: 'Рекомендований варіант',
+    whatYouCouldPlay: 'Що можна було зіграти',
+    played: 'зіграно',
+    best: 'найкращий',
     summary: 'Підсумок партії',
     accuracy: 'Точність',
     keyMoments: 'Ключові моменти',
@@ -463,7 +487,11 @@ export const uk: Traduction = {
   },
 
   commentary: {
+    best: 'найкращий',
     resumeShort: 'Продовжити',
+    whatYouCouldPlay: 'Що можна було зіграти',
+    played: 'зіграно',
+    mode: 'Режим коментарів',
   },
 
   quality: {
@@ -512,9 +540,11 @@ export const uk: Traduction = {
   },
 
   train: {
+    title: 'Тренування',
     puzzles: 'Задачі',
     rush: 'Puzzle rush',
     daily: 'Задача дня',
+    dailyDone: 'готово',
     levelTest: 'Тест рівня',
   },
 
@@ -525,10 +555,12 @@ export const uk: Traduction = {
     career: 'Кар’єра',
     puzzles: 'Задачі',
     daily: 'Задача дня',
+    dailyDone: 'готово',
   },
 
   level: {
     title: 'Тест рівня',
+    missed: 'Повз',
   },
 
   elo: {
@@ -543,6 +575,7 @@ export const uk: Traduction = {
 
   puzzles: {
     title: 'Задачі',
+    streakChip: 'серія: {n}',
     subtitle: 'Шість мільйонів тактичних позицій, за темами та рівнями.',
     yourRating: 'Твій рейтинг у задачах',
     findTheMove: 'Знайди найкращий хід',
@@ -557,6 +590,25 @@ export const uk: Traduction = {
     themes: 'Теми',
     allThemes: 'Усі теми',
     streak: 'Серія',
+    loadFailed: 'Не вдалося завантажити задачу.',
+    noneAvailable: 'Немає доступних задач',
+    onlyOne: 'Знайди найкращий хід. Він лише один.',
+    notIt: 'Не той. Ще одна спроба.',
+    solutionIs: "Розв'язок:",
+    dailyDone: 'Завдання дня виконано!',
+    dailyAlreadyDone: 'сьогодні вже зроблено',
+    timedRun: 'На час',
+    solvedTitle: "Розв'язано!",
+    solvedFirstTry: 'З першого разу. Саме це й треба було побачити.',
+    failedTitle: 'Повз',
+    shouldHavePlayed: 'Правильний хід:',
+    whatToSee: 'Що треба було побачити',
+    puzzleRating: 'Рейтинг задач: {cote}',
+    skip: 'Пропустити',
+    restart: 'Почати знову',
+    myQuests: 'Мої завдання',
+    leaveDaily: 'Інші задачі',
+    seeCategory: 'Показати тему',
     dailyPuzzle: 'Задача дня',
   },
 
@@ -571,7 +623,22 @@ export const uk: Traduction = {
   },
 
   rush: {
+    title: 'На час',
+    hint: 'Задача за задачею, дедалі важче. Три помилки, і кінець.',
+    threeMinutes: '3 хвилини',
+    threeMinutesHint: 'Найнапруженіший. Уже не рахуєш, а впізнаєш.',
+    fiveMinutes: '5 хвилин',
+    fiveMinutesHint: 'Досить, щоб увійти в ритм.',
+    survival: 'Виживання',
+    survivalHint: 'Без годинника. Три помилки, і все.',
+    preparing: 'Підготовка…',
     start: 'Почати',
+    backToPuzzles: 'Назад до задач',
+    newRecord: 'Новий рекорд',
+    recordStays: 'Твій рекорд незмінний: {n}.',
+    playAgain: 'Ще раз',
+    changeMode: 'Змінити режим',
+    stopRun: 'Зупинити',
   },
 
   correspondence: {
@@ -639,10 +706,14 @@ export const uk: Traduction = {
 
   settings: {
     title: 'Налаштування',
+    subtitle: 'Усе діє одразу й зберігається у браузері.',
+    tabsLabel: 'Групи налаштувань',
     tabs: {
       apparence: 'Оформлення',
       echiquier: 'Дошка',
       son: 'Звук',
+      ia: 'ШІ-помічник',
+      notifications: 'Сповіщення',
     },
     appearance: 'Оформлення',
     theme: 'Тема',
@@ -653,27 +724,58 @@ export const uk: Traduction = {
     board: 'Дошка',
     boardTexture: 'Візерунок дошки',
     pieceSet: 'Набір фігур',
+    display: 'Відображення',
     defaultView: 'Вигляд за замовчуванням',
+    pieceMaterial: 'Матеріал фігур',
+    material: 'Матеріал',
+    pieceColours: 'Кольори фігур',
+    whitePiecesColour: 'Колір білих фігур',
+    blackPiecesColour: 'Колір чорних фігур',
     white: 'білі',
     black: 'чорні',
     coordinates: 'Показувати координати',
     legalMoveHints: 'Показувати можливі ходи',
+    safetyHints: 'Забарвлювати ходи за небезпекою',
+    memo: "Пам'ятка перед кожним ходом",
+    openingName: 'Назва дебюту під час партії',
+    announceOpening: 'Називати дебют уголос',
+    commentary: 'Режим коментарів',
+    commentaryPause: 'Чекати, доки ти прочитаєш',
     lastMoveHighlight: 'Підсвічувати останній хід',
+    notation: 'Запис ходів',
+    whiteAlwaysBottom: 'Білі завжди внизу',
+    highlightCheck: 'Показувати шах',
     premove: 'Дозволити попередні ходи',
+    evalBarInGame: 'Шкала оцінки під час партії',
     animationSpeed: 'Швидкість анімації',
+    animationInstant: 'миттєво',
     effects: 'Візуальні ефекти',
     effectsHigh: 'Ефектні',
     effectsLow: 'Продуктивність',
     sound: 'Звук',
     soundEffects: 'Звукові ефекти',
+    haptics: 'Вібрація',
     voiceEnabled: 'Голосовий коментар',
     volume: 'Гучність',
+    speechEngine: 'Синтез мовлення',
+    engineNeural: 'Нейронний голос (рекомендовано)',
+    engineSystem: 'Голос браузера',
+    neuralVoice: 'Нейронний голос',
+    neuralVoiceFirst: 'Перший доступний голос',
+    browserVoiceFallback: 'Голос браузера (запасний)',
     voiceSelect: 'Голос',
+    systemDefaultVoice: 'Типовий голос системи',
     voiceRate: 'Швидкість мовлення',
     voicePitch: 'Висота голосу',
+    announceMoves: 'Називати кожен хід',
     testVoice: 'Перевірити голос',
+    testVoiceNeural: 'Нейронний голос',
+    testVoiceBrowser: 'Голос браузера',
     language: 'Мова',
     account: 'Акаунт',
+    reset: 'Повернути типові налаштування',
+    resetConfirm: 'Скинути всі налаштування?',
+    preview: 'Попередній перегляд',
   },
 
   homeIn: {
@@ -761,12 +863,14 @@ export const uk: Traduction = {
 
   misc: {
     readMore: 'Читати далі',
+    alsoIn: 'Також у розділі «{rubrique}»',
     dailyQuest: 'Завдання дня',
     opponentThinking: 'Суперник думає…',
     yourTurn: 'Твій хід',
     whiteToMove: 'Хід білих',
     blackToMove: 'Хід чорних',
     stopReading: 'Зупинити читання',
+    chesscomHandle: "твоє ім'я на Chess.com",
   },
 
   quests: {
@@ -838,6 +942,7 @@ export const uk: Traduction = {
     signIn: 'Вхід',
     correspondence: 'За листуванням',
     credits: 'Подяки та ліцензії',
+    train: 'Тренування',
     studies: 'Етюди',
     endgames: 'Ендшпілі',
     glossary: 'Словник',
@@ -866,8 +971,10 @@ export const uk: Traduction = {
     undo: 'Скасувати',
     nextMove: 'Наступний хід',
     toEnd: 'Кінець',
+    load: 'Завантажити',
     needsAccount: 'потрібен обліковий запис',
     analyse: 'Аналіз',
+    hide: 'Сховати',
   },
 
   rest: {

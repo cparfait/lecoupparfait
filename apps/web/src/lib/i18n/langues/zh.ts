@@ -336,11 +336,13 @@ export const zh: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '你的 {service} 用户名',
     vsComputer: '与电脑对弈',
     vsSomeone: '与他人对弈',
   },
 
   guided2: {
+    skip: '跳过',
     next: '下一步',
   },
 
@@ -437,8 +439,29 @@ export const zh: Traduction = {
   },
 
   analysis: {
+    hideWhy: '隐藏',
+    why: '为什么？',
     title: '分析',
+    pageTitle: '有讲解的分析',
+    tagShort: '逐步讲解：哪里改变了局势，怎样走最好。',
+    onlineGames: '你的在线对局',
+    onlineGamesHint: 'Chess.com 或 Lichess，只需用户名。这里不需要账号，也不保存任何内容。',
+    gameToAnalyse: '要分析的对局',
+    pastePlaceholder: '粘贴 PGN、着法列表或 FEN',
+    whichSide: '你是哪一方？',
+    neitherSide: '都不是',
+    depthLabel: '分析深度',
+    abort: '放弃分析',
+    gameResult: '对局结果',
+    stepByStep: '逐步回放',
+    voiceOn: '开启语音',
+    voiceOff: '关闭语音',
     analyseAGame: '分析一局棋',
+    otherGame: '另一盘棋',
+    recommendedLine: '推荐变化',
+    whatYouCouldPlay: '你本可以这样走',
+    played: '实战',
+    best: '最佳',
     summary: '对局总结',
     accuracy: '准确率',
     keyMoments: '关键时刻',
@@ -462,7 +485,11 @@ export const zh: Traduction = {
   },
 
   commentary: {
+    best: '最佳',
     resumeShort: '继续',
+    whatYouCouldPlay: '你本可以这样走',
+    played: '实战',
+    mode: '讲解模式',
   },
 
   quality: {
@@ -511,9 +538,11 @@ export const zh: Traduction = {
   },
 
   train: {
+    title: '训练',
     puzzles: '战术题',
     rush: '战术冲刺',
     daily: '每日挑战',
+    dailyDone: '已完成',
     levelTest: '水平测试',
   },
 
@@ -524,10 +553,12 @@ export const zh: Traduction = {
     career: '生涯',
     puzzles: '战术题',
     daily: '每日挑战',
+    dailyDone: '已完成',
   },
 
   level: {
     title: '水平测试',
+    missed: '没找到',
   },
 
   elo: {
@@ -542,6 +573,7 @@ export const zh: Traduction = {
 
   puzzles: {
     title: '战术题',
+    streakChip: '连对 {n} 题',
     subtitle: '六百万个战术局面，按主题和水平分类。',
     yourRating: '你的战术等级分',
     findTheMove: '找出最佳着法',
@@ -556,6 +588,25 @@ export const zh: Traduction = {
     themes: '主题',
     allThemes: '全部主题',
     streak: '连胜',
+    loadFailed: '无法加载棋题。',
+    noneAvailable: '没有可用的棋题',
+    onlyOne: '找出最佳着法，只有一个。',
+    notIt: '不是这步，再试一次。',
+    solutionIs: '答案：',
+    dailyDone: '每日挑战完成！',
+    dailyAlreadyDone: '今天已完成',
+    timedRun: '限时挑战',
+    solvedTitle: '解出来了！',
+    solvedFirstTry: '一次就找到了，要看的正是这个。',
+    failedTitle: '没找到',
+    shouldHavePlayed: '正确着法是',
+    whatToSee: '要看出的要点',
+    puzzleRating: '棋题等级分：{cote}',
+    skip: '跳过',
+    restart: '重新开始',
+    myQuests: '我的任务',
+    leaveDaily: '其他棋题',
+    seeCategory: '显示类别',
     dailyPuzzle: '每日一题',
   },
 
@@ -570,7 +621,22 @@ export const zh: Traduction = {
   },
 
   rush: {
+    title: '限时挑战',
+    hint: '一题接一题，越来越难。错三次就结束。',
+    threeMinutes: '3 分钟',
+    threeMinutesHint: '最紧张的模式：不再计算，而是一眼认出。',
+    fiveMinutes: '5 分钟',
+    fiveMinutesHint: '刚好够你找到节奏。',
+    survival: '生存',
+    survivalHint: '不计时。错三次就结束。',
+    preparing: '准备中…',
     start: '开始',
+    backToPuzzles: '返回棋题',
+    newRecord: '新纪录',
+    recordStays: '你的纪录仍是 {n}。',
+    playAgain: '再来一次',
+    changeMode: '更换模式',
+    stopRun: '停止',
   },
 
   correspondence: {
@@ -638,10 +704,14 @@ export const zh: Traduction = {
 
   settings: {
     title: '偏好设置',
+    subtitle: '所有更改立即生效，并保存在浏览器中。',
+    tabsLabel: '设置分组',
     tabs: {
       apparence: '外观',
       echiquier: '棋盘',
       son: '声音',
+      ia: 'AI 助手',
+      notifications: '通知',
     },
     appearance: '外观',
     theme: '主题',
@@ -652,27 +722,58 @@ export const zh: Traduction = {
     board: '棋盘',
     boardTexture: '棋盘纹样',
     pieceSet: '棋子样式',
+    display: '显示',
     defaultView: '默认视图',
+    pieceMaterial: '棋子材质',
+    material: '材质',
+    pieceColours: '棋子颜色',
+    whitePiecesColour: '白棋颜色',
+    blackPiecesColour: '黑棋颜色',
     white: '白棋',
     black: '黑棋',
     coordinates: '显示坐标',
     legalMoveHints: '显示合法着法',
+    safetyHints: '按危险程度为着法着色',
+    memo: '每步棋前的检查清单',
+    openingName: '对局中显示开局名称',
+    announceOpening: '朗读开局名称',
+    commentary: '讲解模式',
+    commentaryPause: '等你读完再继续',
     lastMoveHighlight: '高亮上一步',
+    notation: '着法记谱',
+    whiteAlwaysBottom: '白方始终在下',
+    highlightCheck: '提示将军',
     premove: '允许预走',
+    evalBarInGame: '对局中显示评估条',
     animationSpeed: '动画速度',
+    animationInstant: '即时',
     effects: '视觉效果',
     effectsHigh: '华丽',
     effectsLow: '性能优先',
     sound: '声音',
     soundEffects: '音效',
+    haptics: '振动',
     voiceEnabled: '语音讲解',
     volume: '音量',
+    speechEngine: '语音引擎',
+    engineNeural: '神经语音（推荐）',
+    engineSystem: '浏览器语音',
+    neuralVoice: '神经语音',
+    neuralVoiceFirst: '第一个可用语音',
+    browserVoiceFallback: '浏览器语音（备用）',
     voiceSelect: '语音',
+    systemDefaultVoice: '系统默认语音',
     voiceRate: '语速',
     voicePitch: '音调',
+    announceMoves: '朗读每步棋',
     testVoice: '试听',
+    testVoiceNeural: '神经语音',
+    testVoiceBrowser: '浏览器语音',
     language: '语言',
     account: '账号',
+    reset: '恢复默认设置',
+    resetConfirm: '要恢复所有设置吗？',
+    preview: '实时预览',
   },
 
   homeIn: {
@@ -760,12 +861,14 @@ export const zh: Traduction = {
 
   misc: {
     readMore: '阅读更多',
+    alsoIn: '“{rubrique}”中还有',
     dailyQuest: '每日任务',
     opponentThinking: '对手正在思考…',
     yourTurn: '轮到你了',
     whiteToMove: '白方走棋',
     blackToMove: '黑方走棋',
     stopReading: '停止朗读',
+    chesscomHandle: '你的 Chess.com 用户名',
   },
 
   quests: {
@@ -837,6 +940,7 @@ export const zh: Traduction = {
     signIn: '登录',
     correspondence: '通信棋',
     credits: '鸣谢与许可',
+    train: '训练',
     studies: '研究',
     endgames: '残局',
     glossary: '术语表',
@@ -865,8 +969,10 @@ export const zh: Traduction = {
     undo: '撤销',
     nextMove: '下一步',
     toEnd: '结尾',
+    load: '加载',
     needsAccount: '需要账号',
     analyse: '分析',
+    hide: '隐藏',
   },
 
   rest: {

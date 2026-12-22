@@ -313,11 +313,13 @@ export const bg: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'името ти в {service}',
     vsComputer: 'Срещу компютъра',
     vsSomeone: 'Срещу някого',
   },
 
   guided2: {
+    skip: 'Пропусни',
     next: 'Напред',
   },
 
@@ -399,7 +401,29 @@ export const bg: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Скрий',
+    why: 'Защо?',
+    pageTitle: 'Анализ с обяснения',
+    tagShort: 'Ход по ход: какво обърна партията и кое беше най-добро.',
+    onlineGames: 'Твоите онлайн партии',
+    onlineGamesHint:
+      'Chess.com или Lichess, само с потребителското име. Тук не е нужен профил и нищо не се пази.',
+    gameToAnalyse: 'Партия за анализ',
+    pastePlaceholder: 'Постави PGN, списък с ходове или FEN',
+    whichSide: 'От коя страна си?',
+    neitherSide: 'От никоя',
+    depthLabel: 'Дълбочина на анализа',
+    abort: 'Прекъсни анализа',
+    gameResult: 'Резултат от партията',
+    stepByStep: 'Стъпка по стъпка',
+    voiceOn: 'Включи гласа',
+    voiceOff: 'Изключи гласа',
     analyseAGame: 'Анализирай партия',
+    otherGame: 'Друга партия',
+    recommendedLine: 'Препоръчан вариант',
+    whatYouCouldPlay: 'Какво можеше да изиграеш',
+    played: 'изигран',
+    best: 'най-добър',
     summary: 'Обобщение на партията',
     accuracy: 'точност',
     keyMoments: 'Ключови моменти',
@@ -409,7 +433,11 @@ export const bg: Traduction = {
   },
 
   commentary: {
+    best: 'най-добър',
     resumeShort: 'Продължи',
+    whatYouCouldPlay: 'Какво можеше да изиграеш',
+    played: 'изигран',
+    mode: 'Режим с коментари',
   },
 
   legend: {
@@ -427,9 +455,11 @@ export const bg: Traduction = {
   },
 
   train: {
+    title: 'Тренировка',
     puzzles: 'Задачи',
     rush: 'Puzzle rush',
     daily: 'Предизвикателство на деня',
+    dailyDone: 'готово',
     levelTest: 'Тест за ниво',
   },
 
@@ -440,10 +470,12 @@ export const bg: Traduction = {
     career: 'Кариера',
     puzzles: 'Задачи',
     daily: 'Предизвикателство на деня',
+    dailyDone: 'готово',
   },
 
   level: {
     title: 'Тест за ниво',
+    missed: 'Пропуск',
   },
 
   elo: {
@@ -456,11 +488,31 @@ export const bg: Traduction = {
 
   puzzles: {
     title: 'Задачи',
+    streakChip: 'серия: {n}',
     whiteToPlay: 'Белите са на ход',
     blackToPlay: 'Черните са на ход',
     next: 'Следваща задача',
     showSolution: 'Покажи решението',
     themes: 'Теми',
+    loadFailed: 'Задачата не можа да се зареди.',
+    noneAvailable: 'Няма налични задачи',
+    onlyOne: 'Намери най-добрия ход. Само един е.',
+    notIt: 'Не е този. Опитай пак.',
+    solutionIs: 'Решение:',
+    dailyDone: 'Предизвикателството за деня е изпълнено!',
+    dailyAlreadyDone: 'вече направено днес',
+    timedRun: 'На време',
+    solvedTitle: 'Решено!',
+    solvedFirstTry: 'От първия път. Точно това трябваше да се види.',
+    failedTitle: 'Пропуск',
+    shouldHavePlayed: 'Ходът беше',
+    whatToSee: 'Какво трябваше да се види',
+    puzzleRating: 'Рейтинг на задачите: {cote}',
+    skip: 'Пропусни',
+    restart: 'Започни отначало',
+    myQuests: 'Моите мисии',
+    leaveDaily: 'Други задачи',
+    seeCategory: 'Покажи категорията',
     dailyPuzzle: 'Задача на деня',
   },
 
@@ -475,7 +527,22 @@ export const bg: Traduction = {
   },
 
   rush: {
+    title: 'На време',
+    hint: 'Задача след задача, все по-трудни. Три грешки и край.',
+    threeMinutes: '3 минути',
+    threeMinutesHint: 'Най-напрегнатият. Спираш да смяташ и започваш да разпознаваш.',
+    fiveMinutes: '5 минути',
+    fiveMinutesHint: 'Точно колкото да влезеш в ритъм.',
+    survival: 'Оцеляване',
+    survivalHint: 'Без часовник. Три грешки и край.',
+    preparing: 'Подготовка…',
     start: 'Започни',
+    backToPuzzles: 'Назад към задачите',
+    newRecord: 'Нов рекорд',
+    recordStays: 'Рекордът ти остава {n}.',
+    playAgain: 'Играй пак',
+    changeMode: 'Смени режима',
+    stopRun: 'Спри',
   },
 
   correspondence: {
@@ -517,8 +584,12 @@ export const bg: Traduction = {
 
   settings: {
     title: 'Настройки',
+    subtitle: 'Всичко важи веднага и се пази в браузъра ти.',
+    tabsLabel: 'Групи настройки',
     tabs: {
       son: 'Звук и глас',
+      ia: 'AI помощник',
+      notifications: 'Известия',
     },
     theme: 'Тема',
     themes: {
@@ -527,27 +598,58 @@ export const bg: Traduction = {
     },
     boardTexture: 'Полета',
     pieceSet: 'Комплект фигури',
+    display: 'Показване',
     defaultView: 'Изглед по подразбиране',
+    pieceMaterial: 'Материал на фигурите',
+    material: 'Материал',
+    pieceColours: 'Цветове на фигурите',
+    whitePiecesColour: 'Цвят на белите фигури',
+    blackPiecesColour: 'Цвят на черните фигури',
     white: 'с белите',
     black: 'с черните',
     coordinates: 'Координати',
     legalMoveHints: 'Възможни ходове',
+    safetyHints: 'Оцветявай ходовете според опасността',
+    memo: 'Списък за проверка преди всеки ход',
+    openingName: 'Име на дебюта по време на партията',
+    announceOpening: 'Казвай дебюта на глас',
+    commentary: 'Режим с коментари',
+    commentaryPause: 'Изчакай да прочетеш',
     lastMoveHighlight: 'Открои последния ход',
+    notation: 'Запис на ходовете',
+    whiteAlwaysBottom: 'Белите винаги долу',
+    highlightCheck: 'Показвай шаха',
     premove: 'Предварителни ходове',
+    evalBarInGame: 'Лента за оценка по време на партията',
     animationSpeed: 'Скорост на анимацията',
+    animationInstant: 'мигновено',
     effects: 'Визуални ефекти',
     effectsHigh: 'Зрелищно',
     effectsLow: 'Производителност',
     sound: 'Звук и глас',
     soundEffects: 'Звукови ефекти',
+    haptics: 'Вибрация',
     voiceEnabled: 'Гласов коментар',
     volume: 'Сила на звука',
+    speechEngine: 'Гласов модул',
+    engineNeural: 'Невронен глас (препоръчан)',
+    engineSystem: 'Глас на браузъра',
+    neuralVoice: 'Невронен глас',
+    neuralVoiceFirst: 'Първият наличен глас',
+    browserVoiceFallback: 'Глас на браузъра (резервен)',
     voiceSelect: 'Глас',
+    systemDefaultVoice: 'Глас на системата по подразбиране',
     voiceRate: 'Скорост',
     voicePitch: 'Височина на гласа',
+    announceMoves: 'Казвай всеки ход',
     testVoice: 'Изпробвай гласа',
+    testVoiceNeural: 'Невронен глас',
+    testVoiceBrowser: 'Глас на браузъра',
     language: 'Език',
     account: 'Профил',
+    reset: 'Върни настройките по подразбиране',
+    resetConfirm: 'Да се върнат ли всички настройки?',
+    preview: 'Преглед на живо',
   },
 
   homeIn: {
@@ -622,11 +724,13 @@ export const bg: Traduction = {
 
   misc: {
     readMore: 'Прочети още',
+    alsoIn: 'Още в {rubrique}',
     dailyQuest: 'Мисия за деня',
     opponentThinking: 'Противникът мисли…',
     yourTurn: 'Ти си на ход',
     whiteToMove: 'Белите са на ход',
     blackToMove: 'Черните са на ход',
+    chesscomHandle: 'името ти в Chess.com',
   },
 
   quests: {
@@ -664,6 +768,7 @@ export const bg: Traduction = {
     community: 'Общност',
     correspondence: 'Кореспонденция',
     credits: 'Благодарности и лицензи',
+    train: 'Тренировка',
     studies: 'Студии',
     endgames: 'Ендшпили',
     glossary: 'Речник',
@@ -688,8 +793,10 @@ export const bg: Traduction = {
     undo: 'Отмени',
     nextMove: 'Следващ ход',
     toEnd: 'Край',
+    load: 'Зареди',
     needsAccount: 'изисква профил',
     analyse: 'Анализирай',
+    hide: 'Скрий',
   },
 
   rest: {

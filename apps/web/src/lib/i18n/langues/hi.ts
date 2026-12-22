@@ -338,11 +338,13 @@ export const hi: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '{service} पर आपका यूज़रनेम',
     vsComputer: 'कंप्यूटर के ख़िलाफ़',
     vsSomeone: 'किसी के ख़िलाफ़',
   },
 
   guided2: {
+    skip: 'छोड़ें',
     next: 'आगे',
   },
 
@@ -439,8 +441,30 @@ export const hi: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'छिपाएँ',
+    why: 'क्यों?',
     title: 'विश्लेषण',
+    pageTitle: 'विश्लेषण, समझाया हुआ',
+    tagShort: 'चाल दर चाल: बाज़ी कहाँ पलटी और सबसे अच्छी चाल क्या थी।',
+    onlineGames: 'आपकी ऑनलाइन बाज़ियाँ',
+    onlineGamesHint:
+      'Chess.com या Lichess, सिर्फ़ यूज़रनेम से। यहाँ खाता ज़रूरी नहीं, और कुछ भी सहेजा नहीं जाता।',
+    gameToAnalyse: 'विश्लेषण के लिए बाज़ी',
+    pastePlaceholder: 'PGN, चालों की सूची या FEN चिपकाएँ',
+    whichSide: 'आप किस तरफ़ हैं?',
+    neitherSide: 'कोई नहीं',
+    depthLabel: 'विश्लेषण की गहराई',
+    abort: 'विश्लेषण छोड़ें',
+    gameResult: 'बाज़ी का नतीजा',
+    stepByStep: 'क़दम दर क़दम',
+    voiceOn: 'आवाज़ चालू करें',
+    voiceOff: 'आवाज़ बंद करें',
     analyseAGame: 'किसी खेल का विश्लेषण',
+    otherGame: 'दूसरी बाज़ी',
+    recommendedLine: 'सुझाई गई लाइन',
+    whatYouCouldPlay: 'आप क्या खेल सकते थे',
+    played: 'खेली गई',
+    best: 'सबसे अच्छी',
     summary: 'खेल का ब्योरा',
     accuracy: 'सटीकता',
     keyMoments: 'निर्णायक क्षण',
@@ -464,7 +488,11 @@ export const hi: Traduction = {
   },
 
   commentary: {
+    best: 'सबसे अच्छी',
     resumeShort: 'जारी रखें',
+    whatYouCouldPlay: 'आप क्या खेल सकते थे',
+    played: 'खेली गई',
+    mode: 'टिप्पणी मोड',
   },
 
   quality: {
@@ -513,9 +541,11 @@ export const hi: Traduction = {
   },
 
   train: {
+    title: 'अभ्यास',
     puzzles: 'पहेलियाँ',
     rush: 'पज़ल रश',
     daily: 'आज की चुनौती',
+    dailyDone: 'पूरा',
     levelTest: 'स्तर परीक्षण',
   },
 
@@ -526,10 +556,12 @@ export const hi: Traduction = {
     career: 'कैरियर',
     puzzles: 'पहेलियाँ',
     daily: 'आज की चुनौती',
+    dailyDone: 'पूरा',
   },
 
   level: {
     title: 'स्तर परीक्षण',
+    missed: 'चूक गए',
   },
 
   elo: {
@@ -544,6 +576,7 @@ export const hi: Traduction = {
 
   puzzles: {
     title: 'पहेलियाँ',
+    streakChip: 'लगातार {n}',
     subtitle: 'साठ लाख रणनीतिक स्थितियाँ, विषय और स्तर के अनुसार।',
     yourRating: 'पहेलियों में तुम्हारी रेटिंग',
     findTheMove: 'सबसे अच्छी चाल ढूँढो',
@@ -558,6 +591,25 @@ export const hi: Traduction = {
     themes: 'विषय',
     allThemes: 'सभी विषय',
     streak: 'लगातार',
+    loadFailed: 'पहेली लोड नहीं हो सकी।',
+    noneAvailable: 'कोई पहेली उपलब्ध नहीं',
+    onlyOne: 'सबसे अच्छी चाल खोजें। सिर्फ़ एक है।',
+    notIt: 'यह नहीं। एक बार और कोशिश करें।',
+    solutionIs: 'हल:',
+    dailyDone: 'आज की चुनौती पूरी!',
+    dailyAlreadyDone: 'आज हो चुका',
+    timedRun: 'समय के साथ दौड़',
+    solvedTitle: 'हल हो गया!',
+    solvedFirstTry: 'पहली बार में मिल गया। यही देखना था।',
+    failedTitle: 'चूक गए',
+    shouldHavePlayed: 'सही चाल थी',
+    whatToSee: 'क्या देखना था',
+    puzzleRating: 'पहेली रेटिंग: {cote}',
+    skip: 'छोड़ें',
+    restart: 'फिर से शुरू करें',
+    myQuests: 'मेरे मिशन',
+    leaveDaily: 'दूसरी पहेलियाँ',
+    seeCategory: 'श्रेणी दिखाएँ',
     dailyPuzzle: 'आज की पहेली',
   },
 
@@ -572,7 +624,22 @@ export const hi: Traduction = {
   },
 
   rush: {
+    title: 'समय के साथ दौड़',
+    hint: 'एक के बाद एक पहेली, हर बार कठिन। तीन ग़लतियाँ और खेल ख़त्म।',
+    threeMinutes: '3 मिनट',
+    threeMinutesHint: 'सबसे तनावभरा। गणना छोड़कर पहचानना शुरू करते हैं।',
+    fiveMinutes: '5 मिनट',
+    fiveMinutesHint: 'लय पकड़ने के लिए काफ़ी।',
+    survival: 'सर्वाइवल',
+    survivalHint: 'कोई घड़ी नहीं। तीन ग़लतियाँ और ख़त्म।',
+    preparing: 'तैयारी हो रही है…',
     start: 'शुरू करें',
+    backToPuzzles: 'पहेलियों पर वापस',
+    newRecord: 'नया रिकॉर्ड',
+    recordStays: 'आपका रिकॉर्ड {n} ही है।',
+    playAgain: 'फिर से खेलें',
+    changeMode: 'मोड बदलें',
+    stopRun: 'रोकें',
   },
 
   correspondence: {
@@ -640,10 +707,14 @@ export const hi: Traduction = {
 
   settings: {
     title: 'सेटिंग्स',
+    subtitle: 'हर बदलाव तुरंत लागू होता है और आपके ब्राउज़र में सेव रहता है।',
+    tabsLabel: 'सेटिंग के समूह',
     tabs: {
       apparence: 'रूप',
       echiquier: 'बोर्ड',
       son: 'ध्वनि',
+      ia: 'AI सहायक',
+      notifications: 'सूचनाएँ',
     },
     appearance: 'रूप',
     theme: 'थीम',
@@ -654,27 +725,58 @@ export const hi: Traduction = {
     board: 'बोर्ड',
     boardTexture: 'बोर्ड का नमूना',
     pieceSet: 'मोहरों का सेट',
+    display: 'डिस्प्ले',
     defaultView: 'तयशुदा दृश्य',
+    pieceMaterial: 'मोहरों की सामग्री',
+    material: 'सामग्री',
+    pieceColours: 'मोहरों के रंग',
+    whitePiecesColour: 'सफ़ेद मोहरों का रंग',
+    blackPiecesColour: 'काले मोहरों का रंग',
     white: 'सफ़ेद',
     black: 'काला',
     coordinates: 'निर्देशांक दिखाएँ',
     legalMoveHints: 'वैध चालें दिखाएँ',
+    safetyHints: 'ख़तरे के हिसाब से चालें रंगें',
+    memo: 'हर चाल से पहले जाँच सूची',
+    openingName: 'बाज़ी के दौरान ओपनिंग का नाम',
+    announceOpening: 'ओपनिंग का नाम बोलें',
+    commentary: 'टिप्पणी मोड',
+    commentaryPause: 'आपके पढ़ने तक रुकें',
     lastMoveHighlight: 'पिछली चाल उभारें',
+    notation: 'चालों का अंकन',
+    whiteAlwaysBottom: 'सफ़ेद हमेशा नीचे',
+    highlightCheck: 'शह दिखाएँ',
     premove: 'पूर्व-चाल की अनुमति',
+    evalBarInGame: 'बाज़ी के दौरान मूल्यांकन पट्टी',
     animationSpeed: 'चलन की गति',
+    animationInstant: 'तुरंत',
     effects: 'दृश्य प्रभाव',
     effectsHigh: 'भव्य',
     effectsLow: 'तेज़',
     sound: 'ध्वनि',
     soundEffects: 'ध्वनि प्रभाव',
+    haptics: 'कंपन',
     voiceEnabled: 'बोली हुई टिप्पणी',
     volume: 'आवाज़',
+    speechEngine: 'आवाज़ का इंजन',
+    engineNeural: 'न्यूरल आवाज़ (सुझाई गई)',
+    engineSystem: 'ब्राउज़र की आवाज़',
+    neuralVoice: 'न्यूरल आवाज़',
+    neuralVoiceFirst: 'पहली उपलब्ध आवाज़',
+    browserVoiceFallback: 'ब्राउज़र की आवाज़ (वैकल्पिक)',
     voiceSelect: 'आवाज़',
+    systemDefaultVoice: 'सिस्टम की डिफ़ॉल्ट आवाज़',
     voiceRate: 'बोलने की गति',
     voicePitch: 'स्वर',
+    announceMoves: 'हर चाल बोलें',
     testVoice: 'आवाज़ आज़माएँ',
+    testVoiceNeural: 'न्यूरल आवाज़',
+    testVoiceBrowser: 'ब्राउज़र की आवाज़',
     language: 'भाषा',
     account: 'खाता',
+    reset: 'डिफ़ॉल्ट सेटिंग बहाल करें',
+    resetConfirm: 'सारी सेटिंग रीसेट करें?',
+    preview: 'लाइव झलक',
   },
 
   homeIn: {
@@ -762,12 +864,14 @@ export const hi: Traduction = {
 
   misc: {
     readMore: 'और पढ़ो',
+    alsoIn: '{rubrique} में और भी',
     dailyQuest: 'आज का लक्ष्य',
     opponentThinking: 'प्रतिद्वंद्वी सोच रहा है…',
     yourTurn: 'तुम्हारी बारी',
     whiteToMove: 'सफ़ेद की चाल',
     blackToMove: 'काले की चाल',
     stopReading: 'पढ़ना रोकें',
+    chesscomHandle: 'Chess.com पर आपका यूज़रनेम',
   },
 
   quests: {
@@ -839,6 +943,7 @@ export const hi: Traduction = {
     signIn: 'साइन इन',
     correspondence: 'पत्राचार',
     credits: 'आभार और लाइसेंस',
+    train: 'अभ्यास',
     studies: 'अध्ययन',
     endgames: 'एंडगेम',
     glossary: 'शब्दावली',
@@ -867,8 +972,10 @@ export const hi: Traduction = {
     undo: 'वापस लें',
     nextMove: 'अगली चाल',
     toEnd: 'अंत',
+    load: 'लोड करें',
     needsAccount: 'खाता ज़रूरी है',
     analyse: 'विश्लेषण',
+    hide: 'छिपाएँ',
   },
 
   rest: {

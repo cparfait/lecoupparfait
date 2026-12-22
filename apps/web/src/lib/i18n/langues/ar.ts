@@ -338,11 +338,13 @@ export const ar: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'اسمك على {service}',
     vsComputer: 'ضد الحاسوب',
     vsSomeone: 'ضد شخص',
   },
 
   guided2: {
+    skip: 'تخطٍّ',
     next: 'التالي',
   },
 
@@ -439,8 +441,29 @@ export const ar: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'إخفاء',
+    why: 'لماذا؟',
     title: 'التحليل',
+    pageTitle: 'التحليل مع الشرح',
+    tagShort: 'نقلة بنقلة: ما الذي قلب المباراة وما كان الأفضل.',
+    onlineGames: 'مبارياتك على الإنترنت',
+    onlineGamesHint: 'Chess.com أو Lichess، باسم المستخدم فقط. لا حاجة إلى حساب هنا، ولا يُحفظ شيء.',
+    gameToAnalyse: 'المباراة المراد تحليلها',
+    pastePlaceholder: 'الصق PGN أو قائمة نقلات أو FEN',
+    whichSide: 'أي جانب أنت؟',
+    neitherSide: 'لا أحد منهما',
+    depthLabel: 'عمق التحليل',
+    abort: 'إلغاء التحليل',
+    gameResult: 'نتيجة المباراة',
+    stepByStep: 'خطوة بخطوة',
+    voiceOn: 'تشغيل الصوت',
+    voiceOff: 'إيقاف الصوت',
     analyseAGame: 'حلّل مباراة',
+    otherGame: 'مباراة أخرى',
+    recommendedLine: 'التكملة الموصى بها',
+    whatYouCouldPlay: 'ما كان بإمكانك لعبه',
+    played: 'ملعوبة',
+    best: 'الأفضل',
     summary: 'حصيلة المباراة',
     accuracy: 'الدقّة',
     keyMoments: 'اللحظات الحاسمة',
@@ -464,7 +487,11 @@ export const ar: Traduction = {
   },
 
   commentary: {
+    best: 'الأفضل',
     resumeShort: 'تابِع',
+    whatYouCouldPlay: 'ما كان بإمكانك لعبه',
+    played: 'ملعوبة',
+    mode: 'وضع التعليق',
   },
 
   quality: {
@@ -513,9 +540,11 @@ export const ar: Traduction = {
   },
 
   train: {
+    title: 'التدريب',
     puzzles: 'الألغاز',
     rush: 'سباق الألغاز',
     daily: 'تحدّي اليوم',
+    dailyDone: 'تم',
     levelTest: 'اختبار المستوى',
   },
 
@@ -526,10 +555,12 @@ export const ar: Traduction = {
     career: 'المسيرة',
     puzzles: 'الألغاز',
     daily: 'تحدّي اليوم',
+    dailyDone: 'تم',
   },
 
   level: {
     title: 'اختبار المستوى',
+    missed: 'لم تُصب',
   },
 
   elo: {
@@ -544,6 +575,7 @@ export const ar: Traduction = {
 
   puzzles: {
     title: 'الألغاز',
+    streakChip: 'سلسلة من {n}',
     subtitle: 'ستة ملايين وضعية تكتيكية، مرتّبة حسب الموضوع والمستوى.',
     yourRating: 'تصنيفك في الألغاز',
     findTheMove: 'اعثر على أفضل نقلة',
@@ -558,6 +590,25 @@ export const ar: Traduction = {
     themes: 'المواضيع',
     allThemes: 'كل المواضيع',
     streak: 'سلسلة',
+    loadFailed: 'تعذّر تحميل لغز.',
+    noneAvailable: 'لا يوجد لغز متاح',
+    onlyOne: 'جِد أفضل نقلة. هناك واحدة فقط.',
+    notIt: 'ليست هذه. حاول مرة أخرى.',
+    solutionIs: 'الحل:',
+    dailyDone: 'اكتمل تحدي اليوم!',
+    dailyAlreadyDone: 'أُنجز اليوم',
+    timedRun: 'سباق مع الوقت',
+    solvedTitle: 'حُلّ اللغز!',
+    solvedFirstTry: 'من المحاولة الأولى. هذا بالضبط ما كان يجب رؤيته.',
+    failedTitle: 'لم تُصب',
+    shouldHavePlayed: 'النقلة كانت',
+    whatToSee: 'ما كان يجب رؤيته',
+    puzzleRating: 'تصنيف الألغاز: {cote}',
+    skip: 'تخطٍّ',
+    restart: 'البدء من جديد',
+    myQuests: 'مهماتي',
+    leaveDaily: 'ألغاز أخرى',
+    seeCategory: 'إظهار الفئة',
     dailyPuzzle: 'لغز اليوم',
   },
 
@@ -572,7 +623,22 @@ export const ar: Traduction = {
   },
 
   rush: {
+    title: 'سباق مع الوقت',
+    hint: 'لغز بعد آخر، أصعب فأصعب. ثلاثة أخطاء وينتهي السباق.',
+    threeMinutes: '3 دقائق',
+    threeMinutesHint: 'الأشد توترًا. تتوقف عن الحساب وتبدأ بالتعرّف.',
+    fiveMinutes: '5 دقائق',
+    fiveMinutesHint: 'ما يكفي لتجد إيقاعك.',
+    survival: 'البقاء',
+    survivalHint: 'بلا ساعة. ثلاثة أخطاء وتنتهي.',
+    preparing: 'جارٍ التحضير…',
     start: 'ابدأ',
+    backToPuzzles: 'العودة إلى الألغاز',
+    newRecord: 'رقم قياسي جديد',
+    recordStays: 'رقمك القياسي لا يزال {n}.',
+    playAgain: 'العب مجددًا',
+    changeMode: 'تغيير الوضع',
+    stopRun: 'إيقاف',
   },
 
   correspondence: {
@@ -640,10 +706,14 @@ export const ar: Traduction = {
 
   settings: {
     title: 'التفضيلات',
+    subtitle: 'يُطبَّق كل شيء فورًا ويُحفظ في متصفحك.',
+    tabsLabel: 'مجموعات الإعدادات',
     tabs: {
       apparence: 'المظهر',
       echiquier: 'الرقعة',
       son: 'الصوت',
+      ia: 'مساعد الذكاء الاصطناعي',
+      notifications: 'الإشعارات',
     },
     appearance: 'المظهر',
     theme: 'السمة',
@@ -654,27 +724,58 @@ export const ar: Traduction = {
     board: 'الرقعة',
     boardTexture: 'نقش الرقعة',
     pieceSet: 'طقم القطع',
+    display: 'العرض',
     defaultView: 'العرض الافتراضي',
+    pieceMaterial: 'خامة القطع',
+    material: 'الخامة',
+    pieceColours: 'ألوان القطع',
+    whitePiecesColour: 'لون القطع البيضاء',
+    blackPiecesColour: 'لون القطع السوداء',
     white: 'بالأبيض',
     black: 'بالأسود',
     coordinates: 'أظهر الإحداثيات',
     legalMoveHints: 'أظهر النقلات القانونية',
+    safetyHints: 'تلوين النقلات حسب الخطر',
+    memo: 'قائمة تحقق قبل كل نقلة',
+    openingName: 'اسم الافتتاح أثناء المباراة',
+    announceOpening: 'نطق اسم الافتتاح',
+    commentary: 'وضع التعليق',
+    commentaryPause: 'الانتظار حتى تنتهي من القراءة',
     lastMoveHighlight: 'أبرِز النقلة الأخيرة',
+    notation: 'تدوين النقلات',
+    whiteAlwaysBottom: 'الأبيض دائمًا في الأسفل',
+    highlightCheck: 'الإشارة إلى الكش',
     premove: 'اسمح بالنقلات المسبقة',
+    evalBarInGame: 'شريط التقييم أثناء المباراة',
     animationSpeed: 'سرعة الحركة',
+    animationInstant: 'فوري',
     effects: 'المؤثرات البصرية',
     effectsHigh: 'مبهرة',
     effectsLow: 'الأداء',
     sound: 'الصوت',
     soundEffects: 'المؤثرات الصوتية',
+    haptics: 'الاهتزاز',
     voiceEnabled: 'تعليق منطوق',
     volume: 'مستوى الصوت',
+    speechEngine: 'محرك الصوت',
+    engineNeural: 'صوت عصبي (موصى به)',
+    engineSystem: 'صوت المتصفح',
+    neuralVoice: 'صوت عصبي',
+    neuralVoiceFirst: 'أول صوت متاح',
+    browserVoiceFallback: 'صوت المتصفح (احتياطي)',
     voiceSelect: 'الصوت',
+    systemDefaultVoice: 'صوت النظام الافتراضي',
     voiceRate: 'سرعة الكلام',
     voicePitch: 'حدّة الصوت',
+    announceMoves: 'نطق كل نقلة',
     testVoice: 'جرّب الصوت',
+    testVoiceNeural: 'صوت عصبي',
+    testVoiceBrowser: 'صوت المتصفح',
     language: 'اللغة',
     account: 'الحساب',
+    reset: 'استعادة الإعدادات الافتراضية',
+    resetConfirm: 'هل تريد استعادة كل الإعدادات؟',
+    preview: 'معاينة مباشرة',
   },
 
   homeIn: {
@@ -762,12 +863,14 @@ export const ar: Traduction = {
 
   misc: {
     readMore: 'اقرأ المزيد',
+    alsoIn: 'أيضًا في {rubrique}',
     dailyQuest: 'مهمة يومية',
     opponentThinking: 'خصمك يفكّر…',
     yourTurn: 'دورك',
     whiteToMove: 'الدور للأبيض',
     blackToMove: 'الدور للأسود',
     stopReading: 'أوقف القراءة',
+    chesscomHandle: 'اسمك على Chess.com',
   },
 
   quests: {
@@ -839,6 +942,7 @@ export const ar: Traduction = {
     signIn: 'تسجيل الدخول',
     correspondence: 'مراسلة',
     credits: 'شكر وتراخيص',
+    train: 'التدريب',
     studies: 'الدراسات',
     endgames: 'نهايات المباراة',
     glossary: 'المصطلحات',
@@ -867,8 +971,10 @@ export const ar: Traduction = {
     undo: 'تراجع',
     nextMove: 'النقلة التالية',
     toEnd: 'النهاية',
+    load: 'تحميل',
     needsAccount: 'يتطلب حسابًا',
     analyse: 'التحليل',
+    hide: 'إخفاء',
   },
 
   rest: {

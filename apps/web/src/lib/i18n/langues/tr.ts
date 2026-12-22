@@ -338,11 +338,13 @@ export const tr: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '{service} kullanıcı adın',
     vsComputer: 'Bilgisayara karşı',
     vsSomeone: 'Birine karşı',
   },
 
   guided2: {
+    skip: 'Atla',
     next: 'İleri',
   },
 
@@ -439,8 +441,30 @@ export const tr: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Gizle',
+    why: 'Neden?',
     title: 'Analiz',
+    pageTitle: 'Açıklamalı analiz',
+    tagShort: 'Hamle hamle: oyunu ne değiştirdi, en iyisi neydi.',
+    onlineGames: 'Çevrimiçi oyunların',
+    onlineGamesHint:
+      'Chess.com veya Lichess, yalnızca kullanıcı adıyla. Burada hesap gerekmez ve hiçbir şey saklanmaz.',
+    gameToAnalyse: 'Analiz edilecek oyun',
+    pastePlaceholder: 'PGN, hamle listesi veya FEN yapıştır',
+    whichSide: 'Hangi taraf sensin?',
+    neitherSide: 'Hiçbiri',
+    depthLabel: 'Analiz derinliği',
+    abort: 'Analizi bırak',
+    gameResult: 'Oyunun sonucu',
+    stepByStep: 'Adım adım',
+    voiceOn: 'Sesi aç',
+    voiceOff: 'Sesi kapat',
     analyseAGame: 'Bir oyunu analiz et',
+    otherGame: 'Başka oyun',
+    recommendedLine: 'Önerilen devam yolu',
+    whatYouCouldPlay: 'Ne oynayabilirdin',
+    played: 'oynanan',
+    best: 'en iyi',
     summary: 'Oyun değerlendirmesi',
     accuracy: 'İsabet',
     keyMoments: 'Kilit anlar',
@@ -464,7 +488,11 @@ export const tr: Traduction = {
   },
 
   commentary: {
+    best: 'en iyi',
     resumeShort: 'Devam et',
+    whatYouCouldPlay: 'Ne oynayabilirdin',
+    played: 'oynanan',
+    mode: 'Yorum modu',
   },
 
   quality: {
@@ -513,9 +541,11 @@ export const tr: Traduction = {
   },
 
   train: {
+    title: 'Antrenman',
     puzzles: 'Problemler',
     rush: 'Puzzle rush',
     daily: 'Günün meydan okuması',
+    dailyDone: 'tamam',
     levelTest: 'Seviye testi',
   },
 
@@ -526,10 +556,12 @@ export const tr: Traduction = {
     career: 'Kariyer',
     puzzles: 'Problemler',
     daily: 'Günün meydan okuması',
+    dailyDone: 'tamam',
   },
 
   level: {
     title: 'Seviye testi',
+    missed: 'Kaçtı',
   },
 
   elo: {
@@ -544,6 +576,7 @@ export const tr: Traduction = {
 
   puzzles: {
     title: 'Problemler',
+    streakChip: 'seri: {n}',
     subtitle: 'Altı milyon taktik konum, temaya ve seviyeye göre sıralanmış.',
     yourRating: 'Problem derecen',
     findTheMove: 'En iyi hamleyi bul',
@@ -558,6 +591,25 @@ export const tr: Traduction = {
     themes: 'Temalar',
     allThemes: 'Tüm temalar',
     streak: 'Seri',
+    loadFailed: 'Bulmaca yüklenemedi.',
+    noneAvailable: 'Bulmaca yok',
+    onlyOne: 'En iyi hamleyi bul. Yalnızca bir tane var.',
+    notIt: 'Bu değil. Bir daha dene.',
+    solutionIs: 'Çözüm:',
+    dailyDone: 'Günün görevi tamam!',
+    dailyAlreadyDone: 'bugün zaten yapıldı',
+    timedRun: 'Zamana karşı',
+    solvedTitle: 'Çözüldü!',
+    solvedFirstTry: 'İlk denemede buldun. Görülmesi gereken tam da buydu.',
+    failedTitle: 'Kaçtı',
+    shouldHavePlayed: 'Doğru hamle',
+    whatToSee: 'Görülmesi gereken',
+    puzzleRating: 'Bulmaca puanı: {cote}',
+    skip: 'Atla',
+    restart: 'Baştan başla',
+    myQuests: 'Görevlerim',
+    leaveDaily: 'Diğer bulmacalar',
+    seeCategory: 'Kategoriyi göster',
     dailyPuzzle: 'Günün problemi',
   },
 
@@ -572,7 +624,22 @@ export const tr: Traduction = {
   },
 
   rush: {
+    title: 'Zamana karşı',
+    hint: 'Art arda, gittikçe zorlaşan bulmacalar. Üç hatada biter.',
+    threeMinutes: '3 dakika',
+    threeMinutesHint: 'En yoğunu. Hesaplamayı bırakır, tanımaya başlarsın.',
+    fiveMinutes: '5 dakika',
+    fiveMinutesHint: 'Ritmini bulmaya yetecek kadar.',
+    survival: 'Hayatta kalma',
+    survivalHint: 'Saat yok. Üç hata ve bitti.',
+    preparing: 'Hazırlanıyor…',
     start: 'Başla',
+    backToPuzzles: 'Bulmacalara dön',
+    newRecord: 'Yeni rekor',
+    recordStays: 'Rekorun hâlâ {n}.',
+    playAgain: 'Tekrar oyna',
+    changeMode: 'Modu değiştir',
+    stopRun: 'Durdur',
   },
 
   correspondence: {
@@ -640,10 +707,14 @@ export const tr: Traduction = {
 
   settings: {
     title: 'Tercihler',
+    subtitle: 'Her şey hemen uygulanır ve tarayıcında saklanır.',
+    tabsLabel: 'Ayar grupları',
     tabs: {
       apparence: 'Görünüm',
       echiquier: 'Tahta',
       son: 'Ses',
+      ia: 'Yapay zekâ asistanı',
+      notifications: 'Bildirimler',
     },
     appearance: 'Görünüm',
     theme: 'Tema',
@@ -654,27 +725,58 @@ export const tr: Traduction = {
     board: 'Tahta',
     boardTexture: 'Tahta deseni',
     pieceSet: 'Taş takımı',
+    display: 'Görünüm',
     defaultView: 'Varsayılan görünüm',
+    pieceMaterial: 'Taşların malzemesi',
+    material: 'Malzeme',
+    pieceColours: 'Taş renkleri',
+    whitePiecesColour: 'Beyaz taşların rengi',
+    blackPiecesColour: 'Siyah taşların rengi',
     white: 'beyaz',
     black: 'siyah',
     coordinates: 'Koordinatları göster',
     legalMoveHints: 'Kurallı hamleleri göster',
+    safetyHints: 'Hamleleri tehlikeye göre renklendir',
+    memo: 'Her hamleden önce kontrol listesi',
+    openingName: 'Oyun sırasında açılışın adı',
+    announceOpening: 'Açılışı sesli söyle',
+    commentary: 'Yorum modu',
+    commentaryPause: 'Okumanı bekle',
     lastMoveHighlight: 'Son hamleyi vurgula',
+    notation: 'Hamle notasyonu',
+    whiteAlwaysBottom: 'Beyaz hep altta',
+    highlightCheck: 'Şahı göster',
     premove: 'Ön hamlelere izin ver',
+    evalBarInGame: 'Oyun sırasında değerlendirme çubuğu',
     animationSpeed: 'Animasyon hızı',
+    animationInstant: 'anında',
     effects: 'Görsel efektler',
     effectsHigh: 'Gösterişli',
     effectsLow: 'Performans',
     sound: 'Ses',
     soundEffects: 'Ses efektleri',
+    haptics: 'Titreşim',
     voiceEnabled: 'Sesli yorum',
     volume: 'Ses düzeyi',
+    speechEngine: 'Ses motoru',
+    engineNeural: 'Nöral ses (önerilir)',
+    engineSystem: 'Tarayıcı sesi',
+    neuralVoice: 'Nöral ses',
+    neuralVoiceFirst: 'İlk kullanılabilir ses',
+    browserVoiceFallback: 'Tarayıcı sesi (yedek)',
     voiceSelect: 'Ses',
+    systemDefaultVoice: 'Sistemin varsayılan sesi',
     voiceRate: 'Konuşma hızı',
     voicePitch: 'Ses tonu',
+    announceMoves: 'Her hamleyi söyle',
     testVoice: 'Sesi dene',
+    testVoiceNeural: 'Nöral ses',
+    testVoiceBrowser: 'Tarayıcı sesi',
     language: 'Dil',
     account: 'Hesap',
+    reset: 'Varsayılan ayarlara dön',
+    resetConfirm: 'Tüm ayarlar sıfırlansın mı?',
+    preview: 'Canlı önizleme',
   },
 
   homeIn: {
@@ -762,12 +864,14 @@ export const tr: Traduction = {
 
   misc: {
     readMore: 'Devamını oku',
+    alsoIn: '{rubrique} bölümünde ayrıca',
     dailyQuest: 'Günlük görev',
     opponentThinking: 'Rakibin düşünüyor…',
     yourTurn: 'Sıra sende',
     whiteToMove: 'Sıra beyazda',
     blackToMove: 'Sıra siyahta',
     stopReading: 'Okumayı durdur',
+    chesscomHandle: 'Chess.com kullanıcı adın',
   },
 
   quests: {
@@ -839,6 +943,7 @@ export const tr: Traduction = {
     signIn: 'Giriş',
     correspondence: 'Yazışmalı',
     credits: 'Katkılar ve lisanslar',
+    train: 'Antrenman',
     studies: 'Etütler',
     endgames: 'Oyun sonları',
     glossary: 'Sözlük',
@@ -867,8 +972,10 @@ export const tr: Traduction = {
     undo: 'Geri al',
     nextMove: 'Sonraki hamle',
     toEnd: 'Son',
+    load: 'Yükle',
     needsAccount: 'hesap gerektirir',
     analyse: 'Analiz',
+    hide: 'Gizle',
   },
 
   rest: {

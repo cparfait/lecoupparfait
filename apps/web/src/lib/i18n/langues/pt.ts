@@ -346,11 +346,13 @@ export const pt: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'seu nome no {service}',
     vsComputer: 'Contra o computador',
     vsSomeone: 'Contra alguém',
   },
 
   guided2: {
+    skip: 'Pular',
     next: 'Próximo',
   },
 
@@ -447,8 +449,30 @@ export const pt: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Ocultar',
+    why: 'Por quê?',
     title: 'Análise',
+    pageTitle: 'A análise, explicada',
+    tagShort: 'Lance a lance, o que mudou a partida e qual era o melhor.',
+    onlineGames: 'Suas partidas on-line',
+    onlineGamesHint:
+      'Chess.com ou Lichess, só com o nome de usuário. Não é preciso ter conta aqui, e nada é guardado.',
+    gameToAnalyse: 'Partida para analisar',
+    pastePlaceholder: 'Cole um PGN, uma lista de lances ou um FEN',
+    whichSide: 'De que lado você está?',
+    neitherSide: 'Nenhum',
+    depthLabel: 'Profundidade da análise',
+    abort: 'Abandonar a análise',
+    gameResult: 'Resultado da partida',
+    stepByStep: 'Passo a passo',
+    voiceOn: 'Ligar a voz',
+    voiceOff: 'Desligar a voz',
     analyseAGame: 'Analisar uma partida',
+    otherGame: 'Outra partida',
+    recommendedLine: 'Linha recomendada',
+    whatYouCouldPlay: 'O que você poderia ter jogado',
+    played: 'jogado',
+    best: 'melhor',
     summary: 'Balanço da partida',
     accuracy: 'Precisão',
     keyMoments: 'Momentos-chave',
@@ -472,7 +496,11 @@ export const pt: Traduction = {
   },
 
   commentary: {
+    best: 'melhor',
     resumeShort: 'Continuar',
+    whatYouCouldPlay: 'O que você poderia ter jogado',
+    played: 'jogado',
+    mode: 'Modo comentário',
   },
 
   quality: {
@@ -521,9 +549,11 @@ export const pt: Traduction = {
   },
 
   train: {
+    title: 'Treinar',
     puzzles: 'Táticas',
     rush: 'Puzzle rush',
     daily: 'Desafio do dia',
+    dailyDone: 'feito',
     levelTest: 'Teste de nível',
   },
 
@@ -534,10 +564,12 @@ export const pt: Traduction = {
     career: 'Carreira',
     puzzles: 'Táticas',
     daily: 'Desafio do dia',
+    dailyDone: 'feito',
   },
 
   level: {
     title: 'Teste de nível',
+    missed: 'Errou',
   },
 
   elo: {
@@ -552,6 +584,7 @@ export const pt: Traduction = {
 
   puzzles: {
     title: 'Táticas',
+    streakChip: 'sequência de {n}',
     subtitle: 'Seis milhões de posições táticas, ordenadas por tema e por nível.',
     yourRating: 'Sua classificação em táticas',
     findTheMove: 'Encontre o melhor lance',
@@ -566,6 +599,25 @@ export const pt: Traduction = {
     themes: 'Temas',
     allThemes: 'Todos os temas',
     streak: 'Sequência',
+    loadFailed: 'Não foi possível carregar um problema.',
+    noneAvailable: 'Nenhum problema disponível',
+    onlyOne: 'Encontre o melhor lance. Só existe um.',
+    notIt: 'Não é esse. Tente mais uma vez.',
+    solutionIs: 'Solução:',
+    dailyDone: 'Desafio do dia concluído!',
+    dailyAlreadyDone: 'já feito hoje',
+    timedRun: 'Contra o relógio',
+    solvedTitle: 'Resolvido!',
+    solvedFirstTry: 'De primeira. Era exatamente o que havia para ver.',
+    failedTitle: 'Errou',
+    shouldHavePlayed: 'O lance era',
+    whatToSee: 'O que havia para ver',
+    puzzleRating: 'Pontuação em problemas: {cote}',
+    skip: 'Pular',
+    restart: 'Recomeçar',
+    myQuests: 'Minhas missões',
+    leaveDaily: 'Outros problemas',
+    seeCategory: 'Mostrar a categoria',
     dailyPuzzle: 'Problema do dia',
   },
 
@@ -580,7 +632,22 @@ export const pt: Traduction = {
   },
 
   rush: {
+    title: 'Contra o relógio',
+    hint: 'Um problema após o outro, cada vez mais difícil. Três erros e acaba.',
+    threeMinutes: '3 minutos',
+    threeMinutesHint: 'A mais intensa. Você para de calcular e começa a reconhecer.',
+    fiveMinutes: '5 minutos',
+    fiveMinutesHint: 'O tempo de pegar o ritmo.',
+    survival: 'Sobrevivência',
+    survivalHint: 'Sem relógio. Três erros e acabou.',
+    preparing: 'Preparando…',
     start: 'Começar',
+    backToPuzzles: 'Voltar aos problemas',
+    newRecord: 'Novo recorde',
+    recordStays: 'Seu recorde continua em {n}.',
+    playAgain: 'Jogar de novo',
+    changeMode: 'Mudar de modo',
+    stopRun: 'Parar',
   },
 
   correspondence: {
@@ -648,10 +715,14 @@ export const pt: Traduction = {
 
   settings: {
     title: 'Preferências',
+    subtitle: 'Tudo se aplica na hora e fica salvo no seu navegador.',
+    tabsLabel: 'Grupos de configurações',
     tabs: {
       apparence: 'Aparência',
       echiquier: 'Tabuleiro',
       son: 'Som',
+      ia: 'Assistente de IA',
+      notifications: 'Notificações',
     },
     appearance: 'Aparência',
     theme: 'Tema',
@@ -662,27 +733,58 @@ export const pt: Traduction = {
     board: 'Tabuleiro',
     boardTexture: 'Padrão do tabuleiro',
     pieceSet: 'Conjunto de peças',
+    display: 'Exibição',
     defaultView: 'Vista padrão',
+    pieceMaterial: 'Material das peças',
+    material: 'Material',
+    pieceColours: 'Cores das peças',
+    whitePiecesColour: 'Cor das peças brancas',
+    blackPiecesColour: 'Cor das peças pretas',
     white: 'brancas',
     black: 'pretas',
     coordinates: 'Mostrar as coordenadas',
     legalMoveHints: 'Mostrar os lances legais',
+    safetyHints: 'Colorir os lances conforme o perigo',
+    memo: 'Lista de verificação antes de cada lance',
+    openingName: 'Nome da abertura durante a partida',
+    announceOpening: 'Dizer a abertura em voz alta',
+    commentary: 'Modo comentário',
+    commentaryPause: 'Esperar até você ler',
     lastMoveHighlight: 'Destacar o último lance',
+    notation: 'Notação dos lances',
+    whiteAlwaysBottom: 'Brancas sempre embaixo',
+    highlightCheck: 'Sinalizar o xeque',
     premove: 'Permitir pré-lances',
+    evalBarInGame: 'Barra de avaliação durante a partida',
     animationSpeed: 'Velocidade da animação',
+    animationInstant: 'instantânea',
     effects: 'Efeitos visuais',
     effectsHigh: 'Espetaculares',
     effectsLow: 'Desempenho',
     sound: 'Som',
     soundEffects: 'Efeitos sonoros',
+    haptics: 'Vibração',
     voiceEnabled: 'Comentário falado',
     volume: 'Volume',
+    speechEngine: 'Motor de voz',
+    engineNeural: 'Voz neural (recomendada)',
+    engineSystem: 'Voz do navegador',
+    neuralVoice: 'Voz neural',
+    neuralVoiceFirst: 'Primeira voz disponível',
+    browserVoiceFallback: 'Voz do navegador (reserva)',
     voiceSelect: 'Voz',
+    systemDefaultVoice: 'Voz padrão do sistema',
     voiceRate: 'Velocidade',
     voicePitch: 'Tom',
+    announceMoves: 'Dizer cada lance',
     testVoice: 'Testar a voz',
+    testVoiceNeural: 'Voz neural',
+    testVoiceBrowser: 'Voz do navegador',
     language: 'Idioma',
     account: 'Conta',
+    reset: 'Restaurar as configurações padrão',
+    resetConfirm: 'Restaurar todas as configurações?',
+    preview: 'Prévia ao vivo',
   },
 
   homeIn: {
@@ -770,12 +872,14 @@ export const pt: Traduction = {
 
   misc: {
     readMore: 'Ler mais',
+    alsoIn: 'Também em {rubrique}',
     dailyQuest: 'Missão do dia',
     opponentThinking: 'Seu adversário está pensando…',
     yourTurn: 'Sua vez',
     whiteToMove: 'Brancas jogam',
     blackToMove: 'Pretas jogam',
     stopReading: 'Parar a leitura',
+    chesscomHandle: 'seu nome no Chess.com',
   },
 
   quests: {
@@ -847,6 +951,7 @@ export const pt: Traduction = {
     signIn: 'Entrar',
     correspondence: 'Correspondência',
     credits: 'Créditos e licenças',
+    train: 'Treinar',
     studies: 'Estudos',
     endgames: 'Finais',
     glossary: 'Glossário',
@@ -875,8 +980,10 @@ export const pt: Traduction = {
     undo: 'Desfazer',
     nextMove: 'Próximo lance',
     toEnd: 'Fim',
+    load: 'Carregar',
     needsAccount: 'requer uma conta',
     analyse: 'Análise',
+    hide: 'Ocultar',
   },
 
   rest: {

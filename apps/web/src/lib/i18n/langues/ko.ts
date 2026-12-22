@@ -307,11 +307,13 @@ export const ko: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '{service} 사용자 이름',
     vsComputer: '컴퓨터와 대국',
     vsSomeone: '상대와 대국',
   },
 
   guided2: {
+    skip: '건너뛰기',
     next: '다음',
   },
 
@@ -393,7 +395,29 @@ export const ko: Traduction = {
   },
 
   analysis: {
+    hideWhy: '숨기기',
+    why: '왜?',
+    pageTitle: '설명이 있는 분석',
+    tagShort: '한 수씩, 흐름을 바꾼 수와 최선의 수를 설명합니다.',
+    onlineGames: '내 온라인 대국',
+    onlineGamesHint:
+      'Chess.com 또는 Lichess 사용자 이름만 있으면 됩니다. 여기서는 계정이 필요 없고 아무것도 저장되지 않습니다.',
+    gameToAnalyse: '분석할 대국',
+    pastePlaceholder: 'PGN, 수 목록 또는 FEN 붙여넣기',
+    whichSide: '어느 쪽인가요?',
+    neitherSide: '둘 다 아님',
+    depthLabel: '분석 깊이',
+    abort: '분석 중단',
+    gameResult: '대국 결과',
+    stepByStep: '한 수씩',
+    voiceOn: '음성 켜기',
+    voiceOff: '음성 끄기',
     analyseAGame: '대국 분석',
+    otherGame: '다른 대국',
+    recommendedLine: '추천 수순',
+    whatYouCouldPlay: '둘 수 있었던 수',
+    played: '둔 수',
+    best: '최선',
     summary: '대국 요약',
     accuracy: '정확도',
     keyMoments: '결정적 순간',
@@ -403,7 +427,11 @@ export const ko: Traduction = {
   },
 
   commentary: {
+    best: '최선',
     resumeShort: '이어하기',
+    whatYouCouldPlay: '둘 수 있었던 수',
+    played: '둔 수',
+    mode: '해설 모드',
   },
 
   legend: {
@@ -421,9 +449,11 @@ export const ko: Traduction = {
   },
 
   train: {
+    title: '훈련',
     puzzles: '퍼즐',
     rush: 'Puzzle rush',
     daily: '오늘의 도전',
+    dailyDone: '완료',
     levelTest: '레벨 테스트',
   },
 
@@ -434,10 +464,12 @@ export const ko: Traduction = {
     career: '커리어',
     puzzles: '퍼즐',
     daily: '오늘의 도전',
+    dailyDone: '완료',
   },
 
   level: {
     title: '레벨 테스트',
+    missed: '실패',
   },
 
   elo: {
@@ -450,11 +482,31 @@ export const ko: Traduction = {
 
   puzzles: {
     title: '퍼즐',
+    streakChip: '{n}연속',
     whiteToPlay: '백 차례',
     blackToPlay: '흑 차례',
     next: '다음 퍼즐',
     showSolution: '풀이 보기',
     themes: '테마',
+    loadFailed: '퍼즐을 불러올 수 없습니다.',
+    noneAvailable: '이용할 수 있는 퍼즐이 없습니다',
+    onlyOne: '최선의 수를 찾으세요. 하나뿐입니다.',
+    notIt: '아닙니다. 한 번 더 해 보세요.',
+    solutionIs: '정답:',
+    dailyDone: '오늘의 도전 완료!',
+    dailyAlreadyDone: '오늘 이미 완료',
+    timedRun: '시간 도전',
+    solvedTitle: '풀었습니다!',
+    solvedFirstTry: '한 번에 찾았습니다. 바로 그것을 봐야 했습니다.',
+    failedTitle: '실패',
+    shouldHavePlayed: '정답은',
+    whatToSee: '봐야 했던 것',
+    puzzleRating: '퍼즐 레이팅: {cote}',
+    skip: '건너뛰기',
+    restart: '처음부터',
+    myQuests: '내 퀘스트',
+    leaveDaily: '다른 퍼즐',
+    seeCategory: '분류 보기',
     dailyPuzzle: '오늘의 퍼즐',
   },
 
@@ -469,7 +521,22 @@ export const ko: Traduction = {
   },
 
   rush: {
+    title: '시간 도전',
+    hint: '퍼즐이 이어지며 점점 어려워집니다. 세 번 틀리면 끝납니다.',
+    threeMinutes: '3분',
+    threeMinutesHint: '가장 긴장되는 모드. 계산 대신 알아보게 됩니다.',
+    fiveMinutes: '5분',
+    fiveMinutesHint: '리듬을 찾기에 알맞은 시간입니다.',
+    survival: '서바이벌',
+    survivalHint: '시계 없음. 세 번 틀리면 끝입니다.',
+    preparing: '준비 중…',
     start: '시작',
+    backToPuzzles: '퍼즐로 돌아가기',
+    newRecord: '신기록',
+    recordStays: '기록은 그대로 {n}입니다.',
+    playAgain: '다시 하기',
+    changeMode: '모드 변경',
+    stopRun: '그만하기',
   },
 
   correspondence: {
@@ -511,8 +578,12 @@ export const ko: Traduction = {
 
   settings: {
     title: '설정',
+    subtitle: '모든 설정은 바로 적용되고 브라우저에 저장됩니다.',
+    tabsLabel: '설정 그룹',
     tabs: {
       son: '소리와 음성',
+      ia: 'AI 도우미',
+      notifications: '알림',
     },
     theme: '테마',
     themes: {
@@ -521,27 +592,58 @@ export const ko: Traduction = {
     },
     boardTexture: '칸',
     pieceSet: '기물 세트',
+    display: '화면',
     defaultView: '기본 보기',
+    pieceMaterial: '기물 재질',
+    material: '재질',
+    pieceColours: '기물 색',
+    whitePiecesColour: '백 기물의 색',
+    blackPiecesColour: '흑 기물의 색',
     white: '백',
     black: '흑',
     coordinates: '좌표',
     legalMoveHints: '가능한 수',
+    safetyHints: '위험도에 따라 수에 색칠하기',
+    memo: '매 수 전 점검 목록',
+    openingName: '대국 중 오프닝 이름 표시',
+    announceOpening: '오프닝 이름 읽어 주기',
+    commentary: '해설 모드',
+    commentaryPause: '다 읽을 때까지 기다리기',
     lastMoveHighlight: '마지막 수 강조',
+    notation: '기보 표기',
+    whiteAlwaysBottom: '백을 항상 아래에',
+    highlightCheck: '체크 표시',
     premove: '미리 두기',
+    evalBarInGame: '대국 중 평가 막대',
     animationSpeed: '애니메이션 속도',
+    animationInstant: '즉시',
     effects: '시각 효과',
     effectsHigh: '화려하게',
     effectsLow: '성능 우선',
     sound: '소리와 음성',
     soundEffects: '효과음',
+    haptics: '진동',
     voiceEnabled: '음성 해설',
     volume: '음량',
+    speechEngine: '음성 엔진',
+    engineNeural: '신경망 음성(추천)',
+    engineSystem: '브라우저 음성',
+    neuralVoice: '신경망 음성',
+    neuralVoiceFirst: '사용 가능한 첫 음성',
+    browserVoiceFallback: '브라우저 음성(예비)',
     voiceSelect: '음성',
+    systemDefaultVoice: '시스템 기본 음성',
     voiceRate: '속도',
     voicePitch: '음높이',
+    announceMoves: '모든 수 읽어 주기',
     testVoice: '음성 테스트',
+    testVoiceNeural: '신경망 음성',
+    testVoiceBrowser: '브라우저 음성',
     language: '언어',
     account: '계정',
+    reset: '기본 설정 복원',
+    resetConfirm: '모든 설정을 초기화할까요?',
+    preview: '실시간 미리 보기',
   },
 
   homeIn: {
@@ -616,11 +718,13 @@ export const ko: Traduction = {
 
   misc: {
     readMore: '더 읽기',
+    alsoIn: '{rubrique}의 다른 메뉴',
     dailyQuest: '오늘의 퀘스트',
     opponentThinking: '상대가 생각 중입니다…',
     yourTurn: '내 차례',
     whiteToMove: '백 차례',
     blackToMove: '흑 차례',
+    chesscomHandle: 'Chess.com 사용자 이름',
   },
 
   quests: {
@@ -658,6 +762,7 @@ export const ko: Traduction = {
     community: '커뮤니티',
     correspondence: '통신 대국',
     credits: '출처 및 라이선스',
+    train: '훈련',
     studies: '연구',
     endgames: '엔드게임',
     glossary: '용어집',
@@ -682,8 +787,10 @@ export const ko: Traduction = {
     undo: '되돌리기',
     nextMove: '다음 수',
     toEnd: '끝',
+    load: '불러오기',
     needsAccount: '계정 필요',
     analyse: '분석',
+    hide: '숨기기',
   },
 
   rest: {

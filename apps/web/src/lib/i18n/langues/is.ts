@@ -312,11 +312,13 @@ export const is: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'nafnið þitt á {service}',
     vsComputer: 'Gegn tölvunni',
     vsSomeone: 'Gegn öðrum',
   },
 
   guided2: {
+    skip: 'Sleppa',
     next: 'Næsta',
   },
 
@@ -398,7 +400,29 @@ export const is: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Fela',
+    why: 'Af hverju?',
+    pageTitle: 'Greiningin, útskýrð',
+    tagShort: 'Leik fyrir leik: hvað sneri skákinni og hvað var best.',
+    onlineGames: 'Netskákirnar þínar',
+    onlineGamesHint:
+      'Chess.com eða Lichess, aðeins með notandanafni. Hér þarf engan aðgang og ekkert er vistað.',
+    gameToAnalyse: 'Skák til greiningar',
+    pastePlaceholder: 'Límdu PGN, leikjalista eða FEN',
+    whichSide: 'Hvorum megin ert þú?',
+    neitherSide: 'Hvorugum',
+    depthLabel: 'Dýpt greiningar',
+    abort: 'Hætta við greiningu',
+    gameResult: 'Úrslit skákarinnar',
+    stepByStep: 'Skref fyrir skref',
+    voiceOn: 'Kveikja á rödd',
+    voiceOff: 'Slökkva á rödd',
     analyseAGame: 'Greina skák',
+    otherGame: 'Önnur skák',
+    recommendedLine: 'Ráðlagt framhald',
+    whatYouCouldPlay: 'Það sem þú hefðir getað leikið',
+    played: 'leikið',
+    best: 'best',
     summary: 'Samantekt skákarinnar',
     accuracy: 'nákvæmni',
     keyMoments: 'Lykilaugnablik',
@@ -408,7 +432,11 @@ export const is: Traduction = {
   },
 
   commentary: {
+    best: 'best',
     resumeShort: 'Halda áfram',
+    whatYouCouldPlay: 'Það sem þú hefðir getað leikið',
+    played: 'leikið',
+    mode: 'Skýringahamur',
   },
 
   legend: {
@@ -426,9 +454,11 @@ export const is: Traduction = {
   },
 
   train: {
+    title: 'Þjálfun',
     puzzles: 'Skákþrautir',
     rush: 'Puzzle rush',
     daily: 'Áskorun dagsins',
+    dailyDone: 'lokið',
     levelTest: 'Getupróf',
   },
 
@@ -439,10 +469,12 @@ export const is: Traduction = {
     career: 'Ferill',
     puzzles: 'Skákþrautir',
     daily: 'Áskorun dagsins',
+    dailyDone: 'lokið',
   },
 
   level: {
     title: 'Getupróf',
+    missed: 'Framhjá',
   },
 
   elo: {
@@ -455,11 +487,31 @@ export const is: Traduction = {
 
   puzzles: {
     title: 'Skákþrautir',
+    streakChip: '{n} í röð',
     whiteToPlay: 'Hvítur á leik',
     blackToPlay: 'Svartur á leik',
     next: 'Næsta þraut',
     showSolution: 'Sýna lausn',
     themes: 'Þemu',
+    loadFailed: 'Ekki tókst að sækja þraut.',
+    noneAvailable: 'Engin þraut tiltæk',
+    onlyOne: 'Finndu besta leikinn. Hann er aðeins einn.',
+    notIt: 'Þetta er ekki hann. Reyndu aftur.',
+    solutionIs: 'Lausn:',
+    dailyDone: 'Áskorun dagsins lokið!',
+    dailyAlreadyDone: 'þegar gert í dag',
+    timedRun: 'Á tíma',
+    solvedTitle: 'Leyst!',
+    solvedFirstTry: 'Í fyrstu tilraun. Einmitt þetta þurfti að sjá.',
+    failedTitle: 'Framhjá',
+    shouldHavePlayed: 'Leikurinn var',
+    whatToSee: 'Það sem þurfti að sjá',
+    puzzleRating: 'Þrautastig: {cote}',
+    skip: 'Sleppa',
+    restart: 'Byrja aftur',
+    myQuests: 'Verkefnin mín',
+    leaveDaily: 'Aðrar þrautir',
+    seeCategory: 'Sýna flokkinn',
     dailyPuzzle: 'Þraut dagsins',
   },
 
@@ -474,7 +526,22 @@ export const is: Traduction = {
   },
 
   rush: {
+    title: 'Á tíma',
+    hint: 'Hver þrautin af annarri, sífellt erfiðari. Þrjár villur og þá er búið.',
+    threeMinutes: '3 mínútur',
+    threeMinutesHint: 'Sá ákafasti. Þú hættir að reikna og ferð að þekkja.',
+    fiveMinutes: '5 mínútur',
+    fiveMinutesHint: 'Nóg til að finna taktinn.',
+    survival: 'Að lifa af',
+    survivalHint: 'Engin klukka. Þrjár villur og þá er búið.',
+    preparing: 'Undirbý…',
     start: 'Byrja',
+    backToPuzzles: 'Aftur í þrautirnar',
+    newRecord: 'Nýtt met',
+    recordStays: 'Metið þitt er áfram {n}.',
+    playAgain: 'Spila aftur',
+    changeMode: 'Skipta um ham',
+    stopRun: 'Stöðva',
   },
 
   correspondence: {
@@ -516,8 +583,12 @@ export const is: Traduction = {
 
   settings: {
     title: 'Stillingar',
+    subtitle: 'Allt tekur gildi strax og geymist í vafranum þínum.',
+    tabsLabel: 'Stillingahópar',
     tabs: {
       son: 'Hljóð og rödd',
+      ia: 'Gervigreindarhjálp',
+      notifications: 'Tilkynningar',
     },
     theme: 'Útlit',
     themes: {
@@ -526,27 +597,58 @@ export const is: Traduction = {
     },
     boardTexture: 'Reitir',
     pieceSet: 'Taflmenn',
+    display: 'Birting',
     defaultView: 'Sjálfgefin sýn',
+    pieceMaterial: 'Efni taflmannanna',
+    material: 'Efni',
+    pieceColours: 'Litir taflmannanna',
+    whitePiecesColour: 'Litur hvítu mannanna',
+    blackPiecesColour: 'Litur svörtu mannanna',
     white: 'hvítur',
     black: 'svartur',
     coordinates: 'Hnit',
     legalMoveHints: 'Löglegir leikir',
+    safetyHints: 'Lita leiki eftir hættu',
+    memo: 'Gátlisti fyrir hvern leik',
+    openingName: 'Nafn byrjunar meðan á skák stendur',
+    announceOpening: 'Segja nafn byrjunar upphátt',
+    commentary: 'Skýringahamur',
+    commentaryPause: 'Bíða þar til þú hefur lesið',
     lastMoveHighlight: 'Merkja síðasta leik',
+    notation: 'Ritháttur leikja',
+    whiteAlwaysBottom: 'Hvítur alltaf neðst',
+    highlightCheck: 'Sýna skák',
     premove: 'Forleikir',
+    evalBarInGame: 'Matsstika meðan á skák stendur',
     animationSpeed: 'Hraði hreyfinga',
+    animationInstant: 'samstundis',
     effects: 'Sjónrænar brellur',
     effectsHigh: 'Tilkomumikið',
     effectsLow: 'Afköst',
     sound: 'Hljóð og rödd',
     soundEffects: 'Hljóðbrellur',
+    haptics: 'Titringur',
     voiceEnabled: 'Talaðar skýringar',
     volume: 'Hljóðstyrkur',
+    speechEngine: 'Talvél',
+    engineNeural: 'Tauganetsrödd (mælt með)',
+    engineSystem: 'Rödd vafrans',
+    neuralVoice: 'Tauganetsrödd',
+    neuralVoiceFirst: 'Fyrsta tiltæka rödd',
+    browserVoiceFallback: 'Rödd vafrans (til vara)',
     voiceSelect: 'Rödd',
+    systemDefaultVoice: 'Sjálfgefin rödd kerfisins',
     voiceRate: 'Hraði',
     voicePitch: 'Tónhæð',
+    announceMoves: 'Segja hvern leik',
     testVoice: 'Prófa röddina',
+    testVoiceNeural: 'Tauganetsrödd',
+    testVoiceBrowser: 'Rödd vafrans',
     language: 'Tungumál',
     account: 'Aðgangur',
+    reset: 'Endurheimta sjálfgefnar stillingar',
+    resetConfirm: 'Endurstilla allar stillingar?',
+    preview: 'Bein forskoðun',
   },
 
   homeIn: {
@@ -621,11 +723,13 @@ export const is: Traduction = {
 
   misc: {
     readMore: 'Lesa meira',
+    alsoIn: 'Einnig í {rubrique}',
     dailyQuest: 'Verkefni dagsins',
     opponentThinking: 'Andstæðingurinn hugsar…',
     yourTurn: 'Þú átt leik',
     whiteToMove: 'Hvítur á leik',
     blackToMove: 'Svartur á leik',
+    chesscomHandle: 'nafnið þitt á Chess.com',
   },
 
   quests: {
@@ -663,6 +767,7 @@ export const is: Traduction = {
     community: 'Samfélag',
     correspondence: 'Bréfskák',
     credits: 'Þakkir og leyfi',
+    train: 'Þjálfun',
     studies: 'Rannsóknir',
     endgames: 'Endatöfl',
     glossary: 'Orðasafn',
@@ -687,8 +792,10 @@ export const is: Traduction = {
     undo: 'Afturkalla',
     nextMove: 'Næsti leikur',
     toEnd: 'Endir',
+    load: 'Sækja',
     needsAccount: 'krefst aðgangs',
     analyse: 'Greina',
+    hide: 'Fela',
   },
 
   rest: {

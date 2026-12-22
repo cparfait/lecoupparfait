@@ -312,11 +312,13 @@ export const hy: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'քո անունը {service}-ում',
     vsComputer: 'Համակարգչի դեմ',
     vsSomeone: 'Մեկի դեմ',
   },
 
   guided2: {
+    skip: 'Բաց թողնել',
     next: 'Հաջորդը',
   },
 
@@ -398,7 +400,29 @@ export const hy: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Թաքցնել',
+    why: 'Ինչո՞ւ',
+    pageTitle: 'Վերլուծություն՝ բացատրված',
+    tagShort: 'Քայլ առ քայլ՝ ինչը շրջեց պարտիան և որն էր լավագույնը։',
+    onlineGames: 'Քո առցանց պարտիաները',
+    onlineGamesHint:
+      'Chess.com կամ Lichess՝ միայն օգտանունով։ Այստեղ հաշիվ պետք չէ, և ոչինչ չի պահվում։',
+    gameToAnalyse: 'Վերլուծելու պարտիա',
+    pastePlaceholder: 'Տեղադրիր PGN, քայլերի ցանկ կամ FEN',
+    whichSide: 'Ո՞ր կողմն ես',
+    neitherSide: 'Ոչ մեկը',
+    depthLabel: 'Վերլուծության խորությունը',
+    abort: 'Դադարեցնել վերլուծությունը',
+    gameResult: 'Պարտիայի արդյունքը',
+    stepByStep: 'Քայլ առ քայլ',
+    voiceOn: 'Միացնել ձայնը',
+    voiceOff: 'Անջատել ձայնը',
     analyseAGame: 'Վերլուծել պարտիա',
+    otherGame: 'Այլ պարտիա',
+    recommendedLine: 'Առաջարկվող տարբերակ',
+    whatYouCouldPlay: 'Ինչ կարող էիր խաղալ',
+    played: 'խաղացված',
+    best: 'լավագույն',
     summary: 'Պարտիայի ամփոփում',
     accuracy: 'ճշգրտություն',
     keyMoments: 'Վճռորոշ պահեր',
@@ -408,7 +432,11 @@ export const hy: Traduction = {
   },
 
   commentary: {
+    best: 'լավագույն',
     resumeShort: 'Շարունակել',
+    whatYouCouldPlay: 'Ինչ կարող էիր խաղալ',
+    played: 'խաղացված',
+    mode: 'Մեկնաբանության ռեժիմ',
   },
 
   legend: {
@@ -426,9 +454,11 @@ export const hy: Traduction = {
   },
 
   train: {
+    title: 'Մարզում',
     puzzles: 'Խնդիրներ',
     rush: 'Puzzle rush',
     daily: 'Օրվա մարտահրավերը',
+    dailyDone: 'արված է',
     levelTest: 'Մակարդակի թեստ',
   },
 
@@ -439,10 +469,12 @@ export const hy: Traduction = {
     career: 'Կարիերա',
     puzzles: 'Խնդիրներ',
     daily: 'Օրվա մարտահրավերը',
+    dailyDone: 'արված է',
   },
 
   level: {
     title: 'Մակարդակի թեստ',
+    missed: 'Վրիպում',
   },
 
   elo: {
@@ -455,11 +487,31 @@ export const hy: Traduction = {
 
   puzzles: {
     title: 'Խնդիրներ',
+    streakChip: 'շարք՝ {n}',
     whiteToPlay: 'Սպիտակների քայլն է',
     blackToPlay: 'Սևերի քայլն է',
     next: 'Հաջորդ խնդիրը',
     showSolution: 'Ցույց տալ լուծումը',
     themes: 'Թեմաներ',
+    loadFailed: 'Չհաջողվեց բեռնել խնդիրը։',
+    noneAvailable: 'Հասանելի խնդիր չկա',
+    onlyOne: 'Գտիր լավագույն քայլը։ Միայն մեկն է։',
+    notIt: 'Դա չէ։ Փորձիր ևս մեկ անգամ։',
+    solutionIs: 'Լուծում՝',
+    dailyDone: 'Օրվա մարտահրավերը կատարված է։',
+    dailyAlreadyDone: 'այսօր արդեն արված է',
+    timedRun: 'Ժամանակի դեմ',
+    solvedTitle: 'Լուծված է։',
+    solvedFirstTry: 'Առաջին փորձից։ Հենց դա էր պետք տեսնել։',
+    failedTitle: 'Վրիպում',
+    shouldHavePlayed: 'Ճիշտ քայլն էր',
+    whatToSee: 'Ինչ էր պետք տեսնել',
+    puzzleRating: 'Խնդիրների վարկանիշ՝ {cote}',
+    skip: 'Բաց թողնել',
+    restart: 'Սկսել նորից',
+    myQuests: 'Իմ առաջադրանքները',
+    leaveDaily: 'Այլ խնդիրներ',
+    seeCategory: 'Ցույց տալ կատեգորիան',
     dailyPuzzle: 'Օրվա խնդիրը',
   },
 
@@ -474,7 +526,22 @@ export const hy: Traduction = {
   },
 
   rush: {
+    title: 'Ժամանակի դեմ',
+    hint: 'Խնդիր խնդրի հետևից, ավելի ու ավելի բարդ։ Երեք սխալ, և վերջ։',
+    threeMinutes: '3 րոպե',
+    threeMinutesHint: 'Ամենալարվածը։ Դադարում ես հաշվել և սկսում ճանաչել։',
+    fiveMinutes: '5 րոպե',
+    fiveMinutesHint: 'Ճիշտ այնքան, որ ռիթմը գտնես։',
+    survival: 'Գոյատևում',
+    survivalHint: 'Առանց ժամացույցի։ Երեք սխալ, և վերջ։',
+    preparing: 'Պատրաստվում է…',
     start: 'Սկսել',
+    backToPuzzles: 'Վերադառնալ խնդիրներին',
+    newRecord: 'Նոր ռեկորդ',
+    recordStays: 'Քո ռեկորդը մնում է {n}։',
+    playAgain: 'Խաղալ նորից',
+    changeMode: 'Փոխել ռեժիմը',
+    stopRun: 'Կանգնեցնել',
   },
 
   correspondence: {
@@ -516,8 +583,12 @@ export const hy: Traduction = {
 
   settings: {
     title: 'Կարգավորումներ',
+    subtitle: 'Ամեն ինչ գործում է անմիջապես և պահվում է դիտարկիչում։',
+    tabsLabel: 'Կարգավորումների խմբեր',
     tabs: {
       son: 'Հնչյուն և ձայն',
+      ia: 'ԱԲ օգնական',
+      notifications: 'Ծանուցումներ',
     },
     theme: 'Ոճ',
     themes: {
@@ -526,27 +597,58 @@ export const hy: Traduction = {
     },
     boardTexture: 'Դաշտեր',
     pieceSet: 'Խաղաքարերի հավաքածու',
+    display: 'Ցուցադրում',
     defaultView: 'Լռելյայն տեսք',
+    pieceMaterial: 'Խաղաքարերի նյութը',
+    material: 'Նյութ',
+    pieceColours: 'Խաղաքարերի գույները',
+    whitePiecesColour: 'Սպիտակ խաղաքարերի գույնը',
+    blackPiecesColour: 'Սև խաղաքարերի գույնը',
     white: 'սպիտակներ',
     black: 'սևեր',
     coordinates: 'Կոորդինատներ',
     legalMoveHints: 'Թույլատրելի քայլեր',
+    safetyHints: 'Գունավորել քայլերն ըստ վտանգի',
+    memo: 'Ստուգացանկ ամեն քայլից առաջ',
+    openingName: 'Սկզբնախաղի անունը պարտիայի ընթացքում',
+    announceOpening: 'Բարձրաձայն ասել սկզբնախաղը',
+    commentary: 'Մեկնաբանության ռեժիմ',
+    commentaryPause: 'Սպասել, մինչև կարդաս',
     lastMoveHighlight: 'Ընդգծել վերջին քայլը',
+    notation: 'Քայլերի գրառում',
+    whiteAlwaysBottom: 'Սպիտակները միշտ ներքևում',
+    highlightCheck: 'Նշել շախը',
     premove: 'Նախաքայլեր',
+    evalBarInGame: 'Գնահատման սանդղակ պարտիայի ընթացքում',
     animationSpeed: 'Շարժապատկերի արագություն',
+    animationInstant: 'ակնթարթային',
     effects: 'Տեսողական էֆեկտներ',
     effectsHigh: 'Տպավորիչ',
     effectsLow: 'Արագագործություն',
     sound: 'Հնչյուն և ձայն',
     soundEffects: 'Ձայնային էֆեկտներ',
+    haptics: 'Թրթռում',
     voiceEnabled: 'Խոսակցական մեկնաբանություն',
     volume: 'Ձայնի ուժգնություն',
+    speechEngine: 'Խոսքի շարժիչ',
+    engineNeural: 'Նեյրոնային ձայն (խորհուրդ է տրվում)',
+    engineSystem: 'Դիտարկիչի ձայն',
+    neuralVoice: 'Նեյրոնային ձայն',
+    neuralVoiceFirst: 'Առաջին հասանելի ձայնը',
+    browserVoiceFallback: 'Դիտարկիչի ձայն (պահեստային)',
     voiceSelect: 'Ձայն',
+    systemDefaultVoice: 'Համակարգի լռելյայն ձայնը',
     voiceRate: 'Արագություն',
     voicePitch: 'Ձայնի բարձրություն',
+    announceMoves: 'Ասել ամեն քայլը',
     testVoice: 'Փորձել ձայնը',
+    testVoiceNeural: 'Նեյրոնային ձայն',
+    testVoiceBrowser: 'Դիտարկիչի ձայն',
     language: 'Լեզու',
     account: 'Հաշիվ',
+    reset: 'Վերականգնել բոլորը',
+    resetConfirm: 'Վերականգնե՞լ բոլոր կարգավորումները',
+    preview: 'Կենդանի նախադիտում',
   },
 
   homeIn: {
@@ -621,11 +723,13 @@ export const hy: Traduction = {
 
   misc: {
     readMore: 'Կարդալ ավելին',
+    alsoIn: 'Նաև՝ {rubrique}',
     dailyQuest: 'Օրվա առաջադրանք',
     opponentThinking: 'Մրցակիցը մտածում է…',
     yourTurn: 'Քո հերթն է',
     whiteToMove: 'Սպիտակների քայլն է',
     blackToMove: 'Սևերի քայլն է',
+    chesscomHandle: 'քո անունը Chess.com-ում',
   },
 
   quests: {
@@ -663,6 +767,7 @@ export const hy: Traduction = {
     community: 'Համայնք',
     correspondence: 'Նամակագրական',
     credits: 'Երախտիք և լիցենզիաներ',
+    train: 'Մարզում',
     studies: 'Ուսումնասիրություններ',
     endgames: 'Վերջնախաղեր',
     glossary: 'Բառարան',
@@ -687,8 +792,10 @@ export const hy: Traduction = {
     undo: 'Հետարկել',
     nextMove: 'Հաջորդ քայլը',
     toEnd: 'Վերջ',
+    load: 'Բեռնել',
     needsAccount: 'պահանջում է հաշիվ',
     analyse: 'Վերլուծել',
+    hide: 'Թաքցնել',
   },
 
   rest: {

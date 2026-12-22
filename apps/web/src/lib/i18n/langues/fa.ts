@@ -311,11 +311,13 @@ export const fa: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'نام تو در {service}',
     vsComputer: 'در برابر رایانه',
     vsSomeone: 'در برابر دیگری',
   },
 
   guided2: {
+    skip: 'رد کردن',
     next: 'بعدی',
   },
 
@@ -397,7 +399,29 @@ export const fa: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'پنهان کردن',
+    why: 'چرا؟',
+    pageTitle: 'تحلیل با توضیح',
+    tagShort: 'حرکت به حرکت: چه چیزی بازی را برگرداند و بهترین چه بود.',
+    onlineGames: 'بازی‌های آنلاین تو',
+    onlineGamesHint:
+      'Chess.com یا Lichess، تنها با نام کاربری. اینجا حساب لازم نیست و چیزی ذخیره نمی‌شود.',
+    gameToAnalyse: 'بازی برای تحلیل',
+    pastePlaceholder: 'یک PGN، فهرست حرکت‌ها یا FEN بچسبان',
+    whichSide: 'کدام طرف هستی؟',
+    neitherSide: 'هیچ‌کدام',
+    depthLabel: 'عمق تحلیل',
+    abort: 'رها کردن تحلیل',
+    gameResult: 'نتیجهٔ بازی',
+    stepByStep: 'گام به گام',
+    voiceOn: 'روشن کردن صدا',
+    voiceOff: 'خاموش کردن صدا',
     analyseAGame: 'تحلیل یک بازی',
+    otherGame: 'بازی دیگر',
+    recommendedLine: 'ادامهٔ پیشنهادی',
+    whatYouCouldPlay: 'آنچه می‌توانستی بازی کنی',
+    played: 'بازی‌شده',
+    best: 'بهترین',
     summary: 'خلاصهٔ بازی',
     accuracy: 'دقت',
     keyMoments: 'لحظه‌های کلیدی',
@@ -407,7 +431,11 @@ export const fa: Traduction = {
   },
 
   commentary: {
+    best: 'بهترین',
     resumeShort: 'ادامه',
+    whatYouCouldPlay: 'آنچه می‌توانستی بازی کنی',
+    played: 'بازی‌شده',
+    mode: 'حالت تفسیر',
   },
 
   legend: {
@@ -425,9 +453,11 @@ export const fa: Traduction = {
   },
 
   train: {
+    title: 'تمرین',
     puzzles: 'معماها',
     rush: 'Puzzle rush',
     daily: 'چالش روز',
+    dailyDone: 'انجام شد',
     levelTest: 'آزمون سطح',
   },
 
@@ -438,10 +468,12 @@ export const fa: Traduction = {
     career: 'مسیر حرفه‌ای',
     puzzles: 'معماها',
     daily: 'چالش روز',
+    dailyDone: 'انجام شد',
   },
 
   level: {
     title: 'آزمون سطح',
+    missed: 'از دست رفت',
   },
 
   elo: {
@@ -454,11 +486,31 @@ export const fa: Traduction = {
 
   puzzles: {
     title: 'معماها',
+    streakChip: '{n} پیاپی',
     whiteToPlay: 'نوبت سفید',
     blackToPlay: 'نوبت سیاه',
     next: 'معمای بعدی',
     showSolution: 'نمایش راه‌حل',
     themes: 'موضوع‌ها',
+    loadFailed: 'بارگذاری معما ممکن نشد.',
+    noneAvailable: 'معمایی موجود نیست',
+    onlyOne: 'بهترین حرکت را پیدا کن. فقط یکی هست.',
+    notIt: 'این نیست. یک بار دیگر امتحان کن.',
+    solutionIs: 'پاسخ:',
+    dailyDone: 'چالش امروز انجام شد!',
+    dailyAlreadyDone: 'امروز انجام شده',
+    timedRun: 'مسابقه با زمان',
+    solvedTitle: 'حل شد!',
+    solvedFirstTry: 'در نخستین تلاش. دقیقاً همین را باید می‌دیدی.',
+    failedTitle: 'از دست رفت',
+    shouldHavePlayed: 'حرکت درست این بود:',
+    whatToSee: 'آنچه باید دیده می‌شد',
+    puzzleRating: 'امتیاز معما: {cote}',
+    skip: 'رد کردن',
+    restart: 'شروع دوباره',
+    myQuests: 'مأموریت‌های من',
+    leaveDaily: 'معماهای دیگر',
+    seeCategory: 'نمایش دسته',
     dailyPuzzle: 'معمای روز',
   },
 
@@ -473,7 +525,22 @@ export const fa: Traduction = {
   },
 
   rush: {
+    title: 'مسابقه با زمان',
+    hint: 'معما پشت معما، هر بار سخت‌تر. سه اشتباه و تمام.',
+    threeMinutes: '۳ دقیقه',
+    threeMinutesHint: 'پرتنش‌ترین حالت. دیگر حساب نمی‌کنی، تشخیص می‌دهی.',
+    fiveMinutes: '۵ دقیقه',
+    fiveMinutesHint: 'به اندازه‌ای که ریتم را پیدا کنی.',
+    survival: 'بقا',
+    survivalHint: 'بدون ساعت. سه اشتباه و تمام.',
+    preparing: 'در حال آماده‌سازی…',
     start: 'شروع',
+    backToPuzzles: 'بازگشت به معماها',
+    newRecord: 'رکورد تازه',
+    recordStays: 'رکوردت همچنان {n} است.',
+    playAgain: 'بازی دوباره',
+    changeMode: 'تغییر حالت',
+    stopRun: 'توقف',
   },
 
   correspondence: {
@@ -515,8 +582,12 @@ export const fa: Traduction = {
 
   settings: {
     title: 'تنظیمات',
+    subtitle: 'همه‌چیز بی‌درنگ اعمال و در مرورگرت ذخیره می‌شود.',
+    tabsLabel: 'گروه‌های تنظیمات',
     tabs: {
       son: 'صدا و گفتار',
+      ia: 'دستیار هوش مصنوعی',
+      notifications: 'اعلان‌ها',
     },
     theme: 'پوسته',
     themes: {
@@ -525,27 +596,58 @@ export const fa: Traduction = {
     },
     boardTexture: 'خانه‌ها',
     pieceSet: 'مجموعهٔ مهره‌ها',
+    display: 'نمایش',
     defaultView: 'نمای پیش‌فرض',
+    pieceMaterial: 'جنس مهره‌ها',
+    material: 'جنس',
+    pieceColours: 'رنگ مهره‌ها',
+    whitePiecesColour: 'رنگ مهره‌های سفید',
+    blackPiecesColour: 'رنگ مهره‌های سیاه',
     white: 'سفید',
     black: 'سیاه',
     coordinates: 'مختصات',
     legalMoveHints: 'حرکت‌های مجاز',
+    safetyHints: 'رنگ‌آمیزی حرکت‌ها بر پایهٔ خطر',
+    memo: 'فهرست بررسی پیش از هر حرکت',
+    openingName: 'نام گشایش هنگام بازی',
+    announceOpening: 'گفتن نام گشایش با صدا',
+    commentary: 'حالت تفسیر',
+    commentaryPause: 'صبر تا خواندن تو تمام شود',
     lastMoveHighlight: 'برجسته کردن آخرین حرکت',
+    notation: 'نوشتار حرکت‌ها',
+    whiteAlwaysBottom: 'سفید همیشه پایین',
+    highlightCheck: 'نشان دادن کیش',
     premove: 'پیش‌حرکت‌ها',
+    evalBarInGame: 'نوار ارزیابی هنگام بازی',
     animationSpeed: 'سرعت پویانمایی',
+    animationInstant: 'فوری',
     effects: 'جلوه‌های بصری',
     effectsHigh: 'چشمگیر',
     effectsLow: 'کارایی',
     sound: 'صدا و گفتار',
     soundEffects: 'جلوه‌های صوتی',
+    haptics: 'لرزش',
     voiceEnabled: 'توضیح گفتاری',
     volume: 'بلندی صدا',
+    speechEngine: 'موتور گفتار',
+    engineNeural: 'صدای عصبی (پیشنهادی)',
+    engineSystem: 'صدای مرورگر',
+    neuralVoice: 'صدای عصبی',
+    neuralVoiceFirst: 'نخستین صدای موجود',
+    browserVoiceFallback: 'صدای مرورگر (جایگزین)',
     voiceSelect: 'صدا',
+    systemDefaultVoice: 'صدای پیش‌فرض سیستم',
     voiceRate: 'سرعت',
     voicePitch: 'زیر و بمی',
+    announceMoves: 'گفتن هر حرکت',
     testVoice: 'آزمایش صدا',
+    testVoiceNeural: 'صدای عصبی',
+    testVoiceBrowser: 'صدای مرورگر',
     language: 'زبان',
     account: 'حساب',
+    reset: 'بازگرداندن تنظیمات پیش‌فرض',
+    resetConfirm: 'همهٔ تنظیمات بازگردانده شوند؟',
+    preview: 'پیش‌نمایش زنده',
   },
 
   homeIn: {
@@ -620,11 +722,13 @@ export const fa: Traduction = {
 
   misc: {
     readMore: 'بیشتر بخوان',
+    alsoIn: 'همچنین در {rubrique}',
     dailyQuest: 'مأموریت روز',
     opponentThinking: 'حریف در حال فکر کردن است…',
     yourTurn: 'نوبت توست',
     whiteToMove: 'نوبت سفید',
     blackToMove: 'نوبت سیاه',
+    chesscomHandle: 'نام تو در Chess.com',
   },
 
   quests: {
@@ -662,6 +766,7 @@ export const fa: Traduction = {
     community: 'انجمن',
     correspondence: 'مکاتبه‌ای',
     credits: 'قدردانی و مجوزها',
+    train: 'تمرین',
     studies: 'مطالعه‌ها',
     endgames: 'آخر بازی‌ها',
     glossary: 'واژه‌نامه',
@@ -686,8 +791,10 @@ export const fa: Traduction = {
     undo: 'واگرد',
     nextMove: 'حرکت بعدی',
     toEnd: 'پایان',
+    load: 'بارگذاری',
     needsAccount: 'نیاز به حساب دارد',
     analyse: 'تحلیل',
+    hide: 'پنهان کردن',
   },
 
   rest: {

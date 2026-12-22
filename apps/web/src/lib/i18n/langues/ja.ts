@@ -339,11 +339,13 @@ export const ja: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: '{service}のユーザー名',
     vsComputer: 'コンピューターと対局',
     vsSomeone: '誰かと対局',
   },
 
   guided2: {
+    skip: 'スキップ',
     next: '次へ',
   },
 
@@ -440,8 +442,30 @@ export const ja: Traduction = {
   },
 
   analysis: {
+    hideWhy: '隠す',
+    why: 'なぜ？',
     title: '解析',
+    pageTitle: '解説つきの解析',
+    tagShort: '一手ずつ、流れを変えた手と最善手を解説します。',
+    onlineGames: 'オンラインの対局',
+    onlineGamesHint:
+      'Chess.comかLichessのユーザー名だけでOK。ここではアカウント不要で、何も保存しません。',
+    gameToAnalyse: '解析する対局',
+    pastePlaceholder: 'PGN、指し手一覧、FENを貼り付け',
+    whichSide: 'あなたはどちら側？',
+    neitherSide: 'どちらでもない',
+    depthLabel: '解析の深さ',
+    abort: '解析を中止',
+    gameResult: '対局の結果',
+    stepByStep: '一手ずつ',
+    voiceOn: '音声をオン',
+    voiceOff: '音声をオフ',
     analyseAGame: '対局を解析する',
+    otherGame: '別の対局',
+    recommendedLine: 'おすすめの手順',
+    whatYouCouldPlay: '指せたはずの手',
+    played: '実戦',
+    best: '最善',
     summary: '対局のまとめ',
     accuracy: '正確度',
     keyMoments: '分かれ目',
@@ -465,7 +489,11 @@ export const ja: Traduction = {
   },
 
   commentary: {
+    best: '最善',
     resumeShort: '再開',
+    whatYouCouldPlay: '指せたはずの手',
+    played: '実戦',
+    mode: '解説モード',
   },
 
   quality: {
@@ -514,9 +542,11 @@ export const ja: Traduction = {
   },
 
   train: {
+    title: 'トレーニング',
     puzzles: '戦術問題',
     rush: 'パズルラッシュ',
     daily: '今日の挑戦',
+    dailyDone: '完了',
     levelTest: 'レベルテスト',
   },
 
@@ -527,10 +557,12 @@ export const ja: Traduction = {
     career: 'キャリア',
     puzzles: '戦術問題',
     daily: '今日の挑戦',
+    dailyDone: '完了',
   },
 
   level: {
     title: 'レベルテスト',
+    missed: '不正解',
   },
 
   elo: {
@@ -545,6 +577,7 @@ export const ja: Traduction = {
 
   puzzles: {
     title: '戦術問題',
+    streakChip: '{n}連続',
     subtitle: '600万の戦術局面。テーマとレベルで整理されています。',
     yourRating: 'あなたの戦術レーティング',
     findTheMove: '最善手を見つけてください',
@@ -559,6 +592,25 @@ export const ja: Traduction = {
     themes: 'テーマ',
     allThemes: 'すべてのテーマ',
     streak: '連続正解',
+    loadFailed: '問題を読み込めませんでした。',
+    noneAvailable: '利用できる問題がありません',
+    onlyOne: '最善手を見つけましょう。1つだけです。',
+    notIt: '違います。もう一度。',
+    solutionIs: '答え：',
+    dailyDone: '今日のチャレンジ達成！',
+    dailyAlreadyDone: '今日は達成済み',
+    timedRun: 'タイムアタック',
+    solvedTitle: '正解！',
+    solvedFirstTry: '一発で正解。まさに見るべき点でした。',
+    failedTitle: '不正解',
+    shouldHavePlayed: '正解は',
+    whatToSee: '見るべきだった点',
+    puzzleRating: '問題レート：{cote}',
+    skip: 'スキップ',
+    restart: '最初から',
+    myQuests: 'マイクエスト',
+    leaveDaily: '他の問題',
+    seeCategory: 'カテゴリーを表示',
     dailyPuzzle: '今日の問題',
   },
 
@@ -573,7 +625,22 @@ export const ja: Traduction = {
   },
 
   rush: {
+    title: 'タイムアタック',
+    hint: '問題が次々に出て、だんだん難しくなります。3回間違えると終了です。',
+    threeMinutes: '3分',
+    threeMinutesHint: '最も緊張感のあるモード。計算より、見て分かる力。',
+    fiveMinutes: '5分',
+    fiveMinutesHint: 'リズムをつかむのにちょうどよい長さです。',
+    survival: 'サバイバル',
+    survivalHint: '時計なし。3回間違えると終了です。',
+    preparing: '準備中…',
     start: '始める',
+    backToPuzzles: '問題に戻る',
+    newRecord: '新記録',
+    recordStays: '記録は{n}のままです。',
+    playAgain: 'もう一度',
+    changeMode: 'モードを変更',
+    stopRun: 'やめる',
   },
 
   correspondence: {
@@ -641,10 +708,14 @@ export const ja: Traduction = {
 
   settings: {
     title: '設定',
+    subtitle: '設定はすぐに反映され、ブラウザーに保存されます。',
+    tabsLabel: '設定グループ',
     tabs: {
       apparence: '外観',
       echiquier: '盤',
       son: '音',
+      ia: 'AIアシスタント',
+      notifications: '通知',
     },
     appearance: '外観',
     theme: 'テーマ',
@@ -655,27 +726,58 @@ export const ja: Traduction = {
     board: '盤',
     boardTexture: '盤の模様',
     pieceSet: '駒のデザイン',
+    display: '表示',
     defaultView: '既定の表示',
+    pieceMaterial: '駒の素材',
+    material: '素材',
+    pieceColours: '駒の色',
+    whitePiecesColour: '白の駒の色',
+    blackPiecesColour: '黒の駒の色',
     white: '白',
     black: '黒',
     coordinates: '座標を表示',
     legalMoveHints: '合法手を表示',
+    safetyHints: '危険度で手に色を付ける',
+    memo: '1手ごとのチェックリスト',
+    openingName: '対局中にオープニング名を表示',
+    announceOpening: 'オープニング名を読み上げる',
+    commentary: '解説モード',
+    commentaryPause: '読み終わるまで待つ',
     lastMoveHighlight: '直前の手を強調',
+    notation: '指し手の表記',
+    whiteAlwaysBottom: '白を常に下に',
+    highlightCheck: 'チェックを知らせる',
     premove: 'プリムーブを許可',
+    evalBarInGame: '対局中に評価バーを表示',
     animationSpeed: 'アニメーション速度',
+    animationInstant: '即時',
     effects: '視覚効果',
     effectsHigh: '華やかに',
     effectsLow: '軽快に',
     sound: '音',
     soundEffects: '効果音',
+    haptics: '振動',
     voiceEnabled: '音声解説',
     volume: '音量',
+    speechEngine: '音声エンジン',
+    engineNeural: 'ニューラル音声（おすすめ）',
+    engineSystem: 'ブラウザーの音声',
+    neuralVoice: 'ニューラル音声',
+    neuralVoiceFirst: '最初に使える音声',
+    browserVoiceFallback: 'ブラウザーの音声（予備）',
     voiceSelect: '声',
+    systemDefaultVoice: 'システム標準の音声',
     voiceRate: '話す速さ',
     voicePitch: '声の高さ',
+    announceMoves: 'すべての手を読み上げる',
     testVoice: '声を試す',
+    testVoiceNeural: 'ニューラル音声',
+    testVoiceBrowser: 'ブラウザーの音声',
     language: '言語',
     account: 'アカウント',
+    reset: '初期設定に戻す',
+    resetConfirm: 'すべての設定を初期化しますか？',
+    preview: 'ライブプレビュー',
   },
 
   homeIn: {
@@ -763,12 +865,14 @@ export const ja: Traduction = {
 
   misc: {
     readMore: '続きを読む',
+    alsoIn: '「{rubrique}」の他のページ',
     dailyQuest: '今日のクエスト',
     opponentThinking: '相手が考えています…',
     yourTurn: 'あなたの手番',
     whiteToMove: '白の手番',
     blackToMove: '黒の手番',
     stopReading: '読み上げを止める',
+    chesscomHandle: 'Chess.comのユーザー名',
   },
 
   quests: {
@@ -840,6 +944,7 @@ export const ja: Traduction = {
     signIn: 'ログイン',
     correspondence: '通信対局',
     credits: 'クレジットとライセンス',
+    train: 'トレーニング',
     studies: 'スタディ',
     endgames: 'エンドゲーム',
     glossary: '用語集',
@@ -868,8 +973,10 @@ export const ja: Traduction = {
     undo: '元に戻す',
     nextMove: '次の手',
     toEnd: '最後',
+    load: '読み込む',
     needsAccount: 'アカウントが必要',
     analyse: '解析',
+    hide: '隠す',
   },
 
   rest: {

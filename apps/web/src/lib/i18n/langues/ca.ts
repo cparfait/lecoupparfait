@@ -313,11 +313,13 @@ export const ca: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'el teu usuari de {service}',
     vsComputer: 'Contra l’ordinador',
     vsSomeone: 'Contra algú',
   },
 
   guided2: {
+    skip: 'Saltar',
     next: 'Següent',
   },
 
@@ -399,7 +401,29 @@ export const ca: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Amagar',
+    why: 'Per què?',
+    pageTitle: "L'anàlisi, explicada",
+    tagShort: 'Jugada a jugada, què va canviar la partida i quina era la millor.',
+    onlineGames: 'Les teves partides en línia',
+    onlineGamesHint:
+      "Chess.com o Lichess, només amb el nom d'usuari. Aquí no cal compte i no es desa res.",
+    gameToAnalyse: 'Partida per analitzar',
+    pastePlaceholder: 'Enganxa un PGN, una llista de jugades o un FEN',
+    whichSide: 'De quin bàndol ets?',
+    neitherSide: 'Cap',
+    depthLabel: "Profunditat de l'anàlisi",
+    abort: "Abandonar l'anàlisi",
+    gameResult: 'Resultat de la partida',
+    stepByStep: 'Pas a pas',
+    voiceOn: 'Activar la veu',
+    voiceOff: 'Desactivar la veu',
     analyseAGame: 'Analitzar una partida',
+    otherGame: 'Una altra partida',
+    recommendedLine: 'Línia recomanada',
+    whatYouCouldPlay: 'El que podies haver jugat',
+    played: 'jugada',
+    best: 'millor',
     summary: 'Resum de la partida',
     accuracy: 'precisió',
     keyMoments: 'Moments clau',
@@ -409,7 +433,11 @@ export const ca: Traduction = {
   },
 
   commentary: {
+    best: 'millor',
     resumeShort: 'Reprendre',
+    whatYouCouldPlay: 'El que podies haver jugat',
+    played: 'jugada',
+    mode: 'Mode comentari',
   },
 
   legend: {
@@ -427,9 +455,11 @@ export const ca: Traduction = {
   },
 
   train: {
+    title: 'Entrenar',
     puzzles: 'Problemes',
     rush: 'Puzzle rush',
     daily: 'Repte del dia',
+    dailyDone: 'fet',
     levelTest: 'Prova de nivell',
   },
 
@@ -440,10 +470,12 @@ export const ca: Traduction = {
     career: 'Carrera',
     puzzles: 'Problemes',
     daily: 'Repte del dia',
+    dailyDone: 'fet',
   },
 
   level: {
     title: 'Prova de nivell',
+    missed: 'Fallat',
   },
 
   elo: {
@@ -456,11 +488,31 @@ export const ca: Traduction = {
 
   puzzles: {
     title: 'Problemes',
+    streakChip: 'ratxa de {n}',
     whiteToPlay: 'Juguen blanques',
     blackToPlay: 'Juguen negres',
     next: 'Problema següent',
     showSolution: 'Mostrar la solució',
     themes: 'Temes',
+    loadFailed: "No s'ha pogut carregar cap problema.",
+    noneAvailable: 'No hi ha cap problema disponible',
+    onlyOne: "Troba la millor jugada. Només n'hi ha una.",
+    notIt: 'No és aquesta. Torna-ho a provar.',
+    solutionIs: 'Solució:',
+    dailyDone: 'Repte del dia superat!',
+    dailyAlreadyDone: 'ja fet avui',
+    timedRun: 'Contrarellotge',
+    solvedTitle: 'Resolt!',
+    solvedFirstTry: 'A la primera. És just el que calia veure.',
+    failedTitle: 'Fallat',
+    shouldHavePlayed: 'La jugada era',
+    whatToSee: 'El que calia veure',
+    puzzleRating: 'Puntuació en problemes: {cote}',
+    skip: 'Saltar',
+    restart: 'Tornar a començar',
+    myQuests: 'Les meves missions',
+    leaveDaily: 'Altres problemes',
+    seeCategory: 'Mostrar la categoria',
     dailyPuzzle: 'Problema del dia',
   },
 
@@ -475,7 +527,22 @@ export const ca: Traduction = {
   },
 
   rush: {
+    title: 'Contrarellotge',
+    hint: "Un problema rere l'altre, cada cop més difícil. Tres errors i s'acaba.",
+    threeMinutes: '3 minuts',
+    threeMinutesHint: 'La més intensa. Deixes de calcular i comences a reconèixer.',
+    fiveMinutes: '5 minuts',
+    fiveMinutesHint: 'El temps just per agafar el ritme.',
+    survival: 'Supervivència',
+    survivalHint: "Sense rellotge. Tres errors i s'ha acabat.",
+    preparing: 'Preparant…',
     start: 'Començar',
+    backToPuzzles: 'Tornar als problemes',
+    newRecord: 'Nou rècord',
+    recordStays: 'El teu rècord continua en {n}.',
+    playAgain: 'Tornar a jugar',
+    changeMode: 'Canviar de mode',
+    stopRun: 'Aturar',
   },
 
   correspondence: {
@@ -517,8 +584,12 @@ export const ca: Traduction = {
 
   settings: {
     title: 'Preferències',
+    subtitle: "Tot s'aplica a l'instant i queda desat al navegador.",
+    tabsLabel: "Grups d'ajustos",
     tabs: {
       son: 'So i veu',
+      ia: "Assistent d'IA",
+      notifications: 'Notificacions',
     },
     theme: 'Tema',
     themes: {
@@ -527,27 +598,58 @@ export const ca: Traduction = {
     },
     boardTexture: 'Caselles',
     pieceSet: 'Joc de peces',
+    display: 'Visualització',
     defaultView: 'Vista per defecte',
+    pieceMaterial: 'Material de les peces',
+    material: 'Material',
+    pieceColours: 'Colors de les peces',
+    whitePiecesColour: 'Color de les peces blanques',
+    blackPiecesColour: 'Color de les peces negres',
     white: 'blanques',
     black: 'negres',
     coordinates: 'Coordenades',
     legalMoveHints: 'Jugades legals',
+    safetyHints: 'Acolorir les jugades segons el perill',
+    memo: 'Llista de comprovació abans de cada jugada',
+    openingName: "Nom de l'obertura durant la partida",
+    announceOpening: "Dir l'obertura en veu alta",
+    commentary: 'Mode comentari',
+    commentaryPause: 'Esperar que ho hagis llegit',
     lastMoveHighlight: 'Ressaltar l’última jugada',
+    notation: 'Notació de les jugades',
+    whiteAlwaysBottom: 'Blanques sempre a baix',
+    highlightCheck: "Assenyalar l'escac",
     premove: 'Jugades anticipades',
+    evalBarInGame: "Barra d'avaluació durant la partida",
     animationSpeed: 'Velocitat de l’animació',
+    animationInstant: 'instantània',
     effects: 'Efectes visuals',
     effectsHigh: 'Espectacular',
     effectsLow: 'Rendiment',
     sound: 'So i veu',
     soundEffects: 'Efectes de so',
+    haptics: 'Vibració',
     voiceEnabled: 'Comentaris parlats',
     volume: 'Volum',
+    speechEngine: 'Motor de veu',
+    engineNeural: 'Veu neuronal (recomanada)',
+    engineSystem: 'Veu del navegador',
+    neuralVoice: 'Veu neuronal',
+    neuralVoiceFirst: 'Primera veu disponible',
+    browserVoiceFallback: 'Veu del navegador (alternativa)',
     voiceSelect: 'Veu',
+    systemDefaultVoice: 'Veu predeterminada del sistema',
     voiceRate: 'Velocitat',
     voicePitch: 'To',
+    announceMoves: 'Dir cada jugada',
     testVoice: 'Provar la veu',
+    testVoiceNeural: 'Veu neuronal',
+    testVoiceBrowser: 'Veu del navegador',
     language: 'Idioma',
     account: 'Compte',
+    reset: 'Restablir els ajustos',
+    resetConfirm: 'Vols restablir tots els ajustos?',
+    preview: 'Vista prèvia en directe',
   },
 
   homeIn: {
@@ -622,11 +724,13 @@ export const ca: Traduction = {
 
   misc: {
     readMore: 'Llegir més',
+    alsoIn: 'També a {rubrique}',
     dailyQuest: 'Missió del dia',
     opponentThinking: 'El rival està pensant…',
     yourTurn: 'Et toca',
     whiteToMove: 'Juguen blanques',
     blackToMove: 'Juguen negres',
+    chesscomHandle: 'el teu usuari de Chess.com',
   },
 
   quests: {
@@ -664,6 +768,7 @@ export const ca: Traduction = {
     community: 'Comunitat',
     correspondence: 'Correspondència',
     credits: 'Crèdits i llicències',
+    train: 'Entrenar',
     studies: 'Estudis',
     endgames: 'Finals',
     glossary: 'Glossari',
@@ -688,8 +793,10 @@ export const ca: Traduction = {
     undo: 'Desfer',
     nextMove: 'Jugada següent',
     toEnd: 'Final',
+    load: 'Carregar',
     needsAccount: 'cal un compte',
     analyse: 'Analitzar',
+    hide: 'Amagar',
   },
 
   rest: {

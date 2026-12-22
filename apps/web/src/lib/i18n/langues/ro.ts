@@ -348,11 +348,13 @@ export const ro: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'numele tău pe {service}',
     vsComputer: 'Împotriva calculatorului',
     vsSomeone: 'Împotriva cuiva',
   },
 
   guided2: {
+    skip: 'Sari peste',
     next: 'Înainte',
   },
 
@@ -449,8 +451,30 @@ export const ro: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Ascunde',
+    why: 'De ce?',
     title: 'Analiză',
+    pageTitle: 'Analiza, explicată',
+    tagShort: 'Mutare cu mutare: ce a schimbat partida și ce era mai bine.',
+    onlineGames: 'Partidele tale online',
+    onlineGamesHint:
+      'Chess.com sau Lichess, doar cu numele de utilizator. Nu ai nevoie de cont aici și nu se păstrează nimic.',
+    gameToAnalyse: 'Partida de analizat',
+    pastePlaceholder: 'Lipește un PGN, o listă de mutări sau un FEN',
+    whichSide: 'De ce parte ești?',
+    neitherSide: 'Niciuna',
+    depthLabel: 'Adâncimea analizei',
+    abort: 'Abandonează analiza',
+    gameResult: 'Rezultatul partidei',
+    stepByStep: 'Pas cu pas',
+    voiceOn: 'Pornește vocea',
+    voiceOff: 'Oprește vocea',
     analyseAGame: 'Analizează o partidă',
+    otherGame: 'Altă partidă',
+    recommendedLine: 'Varianta recomandată',
+    whatYouCouldPlay: 'Ce ai fi putut juca',
+    played: 'jucată',
+    best: 'cea mai bună',
     summary: 'Bilanțul partidei',
     accuracy: 'Precizie',
     keyMoments: 'Momente-cheie',
@@ -474,7 +498,11 @@ export const ro: Traduction = {
   },
 
   commentary: {
+    best: 'cea mai bună',
     resumeShort: 'Continuă',
+    whatYouCouldPlay: 'Ce ai fi putut juca',
+    played: 'jucată',
+    mode: 'Mod comentariu',
   },
 
   quality: {
@@ -523,9 +551,11 @@ export const ro: Traduction = {
   },
 
   train: {
+    title: 'Antrenament',
     puzzles: 'Probleme',
     rush: 'Puzzle rush',
     daily: 'Provocarea zilei',
+    dailyDone: 'gata',
     levelTest: 'Test de nivel',
   },
 
@@ -536,10 +566,12 @@ export const ro: Traduction = {
     career: 'Carieră',
     puzzles: 'Probleme',
     daily: 'Provocarea zilei',
+    dailyDone: 'gata',
   },
 
   level: {
     title: 'Test de nivel',
+    missed: 'Ratat',
   },
 
   elo: {
@@ -554,6 +586,7 @@ export const ro: Traduction = {
 
   puzzles: {
     title: 'Probleme',
+    streakChip: 'serie de {n}',
     subtitle: 'Șase milioane de poziții tactice, ordonate pe teme și pe niveluri.',
     yourRating: 'Cotația ta la probleme',
     findTheMove: 'Găsește cea mai bună mutare',
@@ -568,6 +601,25 @@ export const ro: Traduction = {
     themes: 'Teme',
     allThemes: 'Toate temele',
     streak: 'Serie',
+    loadFailed: 'Nu s-a putut încărca o problemă.',
+    noneAvailable: 'Nicio problemă disponibilă',
+    onlyOne: 'Găsește cea mai bună mutare. Există doar una.',
+    notIt: 'Nu e asta. Mai încearcă o dată.',
+    solutionIs: 'Soluție:',
+    dailyDone: 'Provocarea zilei, reușită!',
+    dailyAlreadyDone: 'deja făcut azi',
+    timedRun: 'Contratimp',
+    solvedTitle: 'Rezolvat!',
+    solvedFirstTry: 'Din prima. Exact asta era de văzut.',
+    failedTitle: 'Ratat',
+    shouldHavePlayed: 'Mutarea era',
+    whatToSee: 'Ce era de văzut',
+    puzzleRating: 'Rating la probleme: {cote}',
+    skip: 'Sari peste',
+    restart: 'Ia-o de la capăt',
+    myQuests: 'Misiunile mele',
+    leaveDaily: 'Alte probleme',
+    seeCategory: 'Arată categoria',
     dailyPuzzle: 'Problema zilei',
   },
 
@@ -582,7 +634,22 @@ export const ro: Traduction = {
   },
 
   rush: {
+    title: 'Contratimp',
+    hint: 'Problemă după problemă, tot mai grele. Trei greșeli și gata.',
+    threeMinutes: '3 minute',
+    threeMinutesHint: 'Cea mai intensă. Nu mai calculezi, recunoști.',
+    fiveMinutes: '5 minute',
+    fiveMinutesHint: 'Cât să-ți intri în ritm.',
+    survival: 'Supraviețuire',
+    survivalHint: 'Fără ceas. Trei greșeli și s-a terminat.',
+    preparing: 'Se pregătește…',
     start: 'Începe',
+    backToPuzzles: 'Înapoi la probleme',
+    newRecord: 'Record nou',
+    recordStays: 'Recordul tău rămâne {n}.',
+    playAgain: 'Joacă din nou',
+    changeMode: 'Schimbă modul',
+    stopRun: 'Oprește',
   },
 
   correspondence: {
@@ -650,10 +717,14 @@ export const ro: Traduction = {
 
   settings: {
     title: 'Preferințe',
+    subtitle: 'Totul se aplică imediat și rămâne salvat în browser.',
+    tabsLabel: 'Grupuri de setări',
     tabs: {
       apparence: 'Aspect',
       echiquier: 'Tablă',
       son: 'Sunet',
+      ia: 'Asistent AI',
+      notifications: 'Notificări',
     },
     appearance: 'Aspect',
     theme: 'Temă',
@@ -664,27 +735,58 @@ export const ro: Traduction = {
     board: 'Tablă',
     boardTexture: 'Modelul tablei',
     pieceSet: 'Set de piese',
+    display: 'Afișare',
     defaultView: 'Vedere implicită',
+    pieceMaterial: 'Materialul pieselor',
+    material: 'Material',
+    pieceColours: 'Culorile pieselor',
+    whitePiecesColour: 'Culoarea pieselor albe',
+    blackPiecesColour: 'Culoarea pieselor negre',
     white: 'alb',
     black: 'negru',
     coordinates: 'Afișează coordonatele',
     legalMoveHints: 'Arată mutările legale',
+    safetyHints: 'Colorează mutările după pericol',
+    memo: 'Listă de verificare înainte de fiecare mutare',
+    openingName: 'Numele deschiderii în timpul partidei',
+    announceOpening: 'Spune deschiderea cu voce tare',
+    commentary: 'Mod comentariu',
+    commentaryPause: 'Așteaptă până ai citit',
     lastMoveHighlight: 'Evidențiază ultima mutare',
+    notation: 'Notația mutărilor',
+    whiteAlwaysBottom: 'Albul mereu jos',
+    highlightCheck: 'Semnalează șahul',
     premove: 'Permite premutările',
+    evalBarInGame: 'Bară de evaluare în timpul partidei',
     animationSpeed: 'Viteza animației',
+    animationInstant: 'instantanee',
     effects: 'Efecte vizuale',
     effectsHigh: 'Spectaculoase',
     effectsLow: 'Performanță',
     sound: 'Sunet',
     soundEffects: 'Efecte sonore',
+    haptics: 'Vibrație',
     voiceEnabled: 'Comentariu vocal',
     volume: 'Volum',
+    speechEngine: 'Motor vocal',
+    engineNeural: 'Voce neuronală (recomandată)',
+    engineSystem: 'Vocea browserului',
+    neuralVoice: 'Voce neuronală',
+    neuralVoiceFirst: 'Prima voce disponibilă',
+    browserVoiceFallback: 'Vocea browserului (rezervă)',
     voiceSelect: 'Voce',
+    systemDefaultVoice: 'Vocea implicită a sistemului',
     voiceRate: 'Viteza vorbirii',
     voicePitch: 'Înălțimea vocii',
+    announceMoves: 'Spune fiecare mutare',
     testVoice: 'Testează vocea',
+    testVoiceNeural: 'Voce neuronală',
+    testVoiceBrowser: 'Vocea browserului',
     language: 'Limbă',
     account: 'Cont',
+    reset: 'Revino la setările implicite',
+    resetConfirm: 'Resetezi toate setările?',
+    preview: 'Previzualizare live',
   },
 
   homeIn: {
@@ -772,12 +874,14 @@ export const ro: Traduction = {
 
   misc: {
     readMore: 'Citește mai mult',
+    alsoIn: 'Tot în {rubrique}',
     dailyQuest: 'Misiunea zilei',
     opponentThinking: 'Adversarul se gândește…',
     yourTurn: 'E rândul tău',
     whiteToMove: 'Albul la mutare',
     blackToMove: 'Negrul la mutare',
     stopReading: 'Oprește citirea',
+    chesscomHandle: 'numele tău pe Chess.com',
   },
 
   quests: {
@@ -849,6 +953,7 @@ export const ro: Traduction = {
     signIn: 'Autentificare',
     correspondence: 'Corespondență',
     credits: 'Mulțumiri și licențe',
+    train: 'Antrenament',
     studies: 'Studii',
     endgames: 'Finaluri',
     glossary: 'Glosar',
@@ -877,8 +982,10 @@ export const ro: Traduction = {
     undo: 'Anulează',
     nextMove: 'Mutarea următoare',
     toEnd: 'Sfârșit',
+    load: 'Încarcă',
     needsAccount: 'necesită un cont',
     analyse: 'Analiză',
+    hide: 'Ascunde',
   },
 
   rest: {

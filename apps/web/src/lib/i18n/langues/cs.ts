@@ -336,11 +336,13 @@ export const cs: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'tvé jméno na {service}',
     vsComputer: 'Proti počítači',
     vsSomeone: 'Proti někomu',
   },
 
   guided2: {
+    skip: 'Přeskočit',
     next: 'Dál',
   },
 
@@ -437,8 +439,30 @@ export const cs: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Skrýt',
+    why: 'Proč?',
     title: 'Analýza',
+    pageTitle: 'Analýza s vysvětlením',
+    tagShort: 'Tah za tahem: co partii zvrátilo a co bylo nejlepší.',
+    onlineGames: 'Tvé online partie',
+    onlineGamesHint:
+      'Chess.com nebo Lichess, stačí uživatelské jméno. Účet tu není potřeba a nic se neukládá.',
+    gameToAnalyse: 'Partie k analýze',
+    pastePlaceholder: 'Vlož PGN, seznam tahů nebo FEN',
+    whichSide: 'Za koho hraješ?',
+    neitherSide: 'Za nikoho',
+    depthLabel: 'Hloubka analýzy',
+    abort: 'Přerušit analýzu',
+    gameResult: 'Výsledek partie',
+    stepByStep: 'Krok za krokem',
+    voiceOn: 'Zapnout hlas',
+    voiceOff: 'Vypnout hlas',
     analyseAGame: 'Analyzovat partii',
+    otherGame: 'Jiná partie',
+    recommendedLine: 'Doporučená varianta',
+    whatYouCouldPlay: 'Co šlo zahrát',
+    played: 'zahraný',
+    best: 'nejlepší',
     summary: 'Shrnutí partie',
     accuracy: 'Přesnost',
     keyMoments: 'Klíčové okamžiky',
@@ -462,7 +486,11 @@ export const cs: Traduction = {
   },
 
   commentary: {
+    best: 'nejlepší',
     resumeShort: 'Pokračovat',
+    whatYouCouldPlay: 'Co šlo zahrát',
+    played: 'zahraný',
+    mode: 'Režim komentáře',
   },
 
   quality: {
@@ -511,9 +539,11 @@ export const cs: Traduction = {
   },
 
   train: {
+    title: 'Trénink',
     puzzles: 'Úlohy',
     rush: 'Puzzle rush',
     daily: 'Výzva dne',
+    dailyDone: 'hotovo',
     levelTest: 'Test úrovně',
   },
 
@@ -524,10 +554,12 @@ export const cs: Traduction = {
     career: 'Kariéra',
     puzzles: 'Úlohy',
     daily: 'Výzva dne',
+    dailyDone: 'hotovo',
   },
 
   level: {
     title: 'Test úrovně',
+    missed: 'Vedle',
   },
 
   elo: {
@@ -542,6 +574,7 @@ export const cs: Traduction = {
 
   puzzles: {
     title: 'Úlohy',
+    streakChip: 'série: {n}',
     subtitle: 'Šest milionů taktických pozic, podle témat a úrovně.',
     yourRating: 'Tvoje hodnocení v úlohách',
     findTheMove: 'Najdi nejlepší tah',
@@ -556,6 +589,25 @@ export const cs: Traduction = {
     themes: 'Témata',
     allThemes: 'Všechna témata',
     streak: 'Série',
+    loadFailed: 'Úlohu se nepodařilo načíst.',
+    noneAvailable: 'Žádná úloha není k dispozici',
+    onlyOne: 'Najdi nejlepší tah. Je jen jeden.',
+    notIt: 'To není on. Zkus to ještě jednou.',
+    solutionIs: 'Řešení:',
+    dailyDone: 'Denní výzva splněna!',
+    dailyAlreadyDone: 'dnes už hotovo',
+    timedRun: 'Na čas',
+    solvedTitle: 'Vyřešeno!',
+    solvedFirstTry: 'Napoprvé. Přesně tohle bylo třeba vidět.',
+    failedTitle: 'Vedle',
+    shouldHavePlayed: 'Správný tah byl',
+    whatToSee: 'Co bylo třeba vidět',
+    puzzleRating: 'Hodnocení úloh: {cote}',
+    skip: 'Přeskočit',
+    restart: 'Začít znovu',
+    myQuests: 'Moje úkoly',
+    leaveDaily: 'Jiné úlohy',
+    seeCategory: 'Zobrazit kategorii',
     dailyPuzzle: 'Úloha dne',
   },
 
@@ -570,7 +622,22 @@ export const cs: Traduction = {
   },
 
   rush: {
+    title: 'Na čas',
+    hint: 'Úloha za úlohou, stále těžší. Tři chyby a konec.',
+    threeMinutes: '3 minuty',
+    threeMinutesHint: 'Nejnapínavější. Přestaneš počítat a začneš poznávat.',
+    fiveMinutes: '5 minut',
+    fiveMinutesHint: 'Akorát na to, dostat se do rytmu.',
+    survival: 'Přežití',
+    survivalHint: 'Bez hodin. Tři chyby a je konec.',
+    preparing: 'Připravuje se…',
     start: 'Začít',
+    backToPuzzles: 'Zpět k úlohám',
+    newRecord: 'Nový rekord',
+    recordStays: 'Tvůj rekord zůstává {n}.',
+    playAgain: 'Hrát znovu',
+    changeMode: 'Změnit režim',
+    stopRun: 'Zastavit',
   },
 
   correspondence: {
@@ -638,10 +705,14 @@ export const cs: Traduction = {
 
   settings: {
     title: 'Nastavení',
+    subtitle: 'Vše platí hned a zůstane uložené v prohlížeči.',
+    tabsLabel: 'Skupiny nastavení',
     tabs: {
       apparence: 'Vzhled',
       echiquier: 'Šachovnice',
       son: 'Zvuk',
+      ia: 'Asistent AI',
+      notifications: 'Oznámení',
     },
     appearance: 'Vzhled',
     theme: 'Motiv',
@@ -652,27 +723,58 @@ export const cs: Traduction = {
     board: 'Šachovnice',
     boardTexture: 'Vzor šachovnice',
     pieceSet: 'Sada kamenů',
+    display: 'Zobrazení',
     defaultView: 'Výchozí pohled',
+    pieceMaterial: 'Materiál figur',
+    material: 'Materiál',
+    pieceColours: 'Barvy figur',
+    whitePiecesColour: 'Barva bílých figur',
+    blackPiecesColour: 'Barva černých figur',
     white: 'bílé',
     black: 'černé',
     coordinates: 'Zobrazit souřadnice',
     legalMoveHints: 'Zobrazit možné tahy',
+    safetyHints: 'Obarvit tahy podle nebezpečí',
+    memo: 'Kontrolní seznam před každým tahem',
+    openingName: 'Název zahájení během partie',
+    announceOpening: 'Říkat zahájení nahlas',
+    commentary: 'Režim komentáře',
+    commentaryPause: 'Počkat, až si to přečteš',
     lastMoveHighlight: 'Zvýraznit poslední tah',
+    notation: 'Zápis tahů',
+    whiteAlwaysBottom: 'Bílý vždy dole',
+    highlightCheck: 'Upozornit na šach',
     premove: 'Povolit předtahy',
+    evalBarInGame: 'Ukazatel hodnocení během partie',
     animationSpeed: 'Rychlost animace',
+    animationInstant: 'okamžitě',
     effects: 'Vizuální efekty',
     effectsHigh: 'Efektní',
     effectsLow: 'Výkon',
     sound: 'Zvuk',
     soundEffects: 'Zvukové efekty',
+    haptics: 'Vibrace',
     voiceEnabled: 'Mluvený komentář',
     volume: 'Hlasitost',
+    speechEngine: 'Hlasový modul',
+    engineNeural: 'Neuronový hlas (doporučeno)',
+    engineSystem: 'Hlas prohlížeče',
+    neuralVoice: 'Neuronový hlas',
+    neuralVoiceFirst: 'První dostupný hlas',
+    browserVoiceFallback: 'Hlas prohlížeče (záložní)',
     voiceSelect: 'Hlas',
+    systemDefaultVoice: 'Výchozí hlas systému',
     voiceRate: 'Rychlost řeči',
     voicePitch: 'Výška hlasu',
+    announceMoves: 'Říkat každý tah',
     testVoice: 'Vyzkoušet hlas',
+    testVoiceNeural: 'Neuronový hlas',
+    testVoiceBrowser: 'Hlas prohlížeče',
     language: 'Jazyk',
     account: 'Účet',
+    reset: 'Obnovit výchozí nastavení',
+    resetConfirm: 'Obnovit všechna nastavení?',
+    preview: 'Živý náhled',
   },
 
   homeIn: {
@@ -760,12 +862,14 @@ export const cs: Traduction = {
 
   misc: {
     readMore: 'Číst dál',
+    alsoIn: 'Také v sekci {rubrique}',
     dailyQuest: 'Úkol dne',
     opponentThinking: 'Soupeř přemýšlí…',
     yourTurn: 'Jsi na tahu',
     whiteToMove: 'Bílý na tahu',
     blackToMove: 'Černý na tahu',
     stopReading: 'Zastavit čtení',
+    chesscomHandle: 'tvé jméno na Chess.com',
   },
 
   quests: {
@@ -837,6 +941,7 @@ export const cs: Traduction = {
     signIn: 'Přihlášení',
     correspondence: 'Korespondenční',
     credits: 'Poděkování a licence',
+    train: 'Trénink',
     studies: 'Studie',
     endgames: 'Koncovky',
     glossary: 'Slovníček',
@@ -865,8 +970,10 @@ export const cs: Traduction = {
     undo: 'Zpět',
     nextMove: 'Další tah',
     toEnd: 'Konec',
+    load: 'Načíst',
     needsAccount: 'vyžaduje účet',
     analyse: 'Analýza',
+    hide: 'Skrýt',
   },
 
   rest: {

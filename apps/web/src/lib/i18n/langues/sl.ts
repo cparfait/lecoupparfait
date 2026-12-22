@@ -309,11 +309,13 @@ export const sl: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'tvoje ime na {service}',
     vsComputer: 'Proti računalniku',
     vsSomeone: 'Proti nekomu',
   },
 
   guided2: {
+    skip: 'Preskoči',
     next: 'Naprej',
   },
 
@@ -395,7 +397,29 @@ export const sl: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Skrij',
+    why: 'Zakaj?',
+    pageTitle: 'Analiza z razlago',
+    tagShort: 'Poteza za potezo: kaj je obrnilo partijo in kaj je bilo najbolje.',
+    onlineGames: 'Tvoje spletne partije',
+    onlineGamesHint:
+      'Chess.com ali Lichess, samo z uporabniškim imenom. Račun tu ni potreben in nič se ne shrani.',
+    gameToAnalyse: 'Partija za analizo',
+    pastePlaceholder: 'Prilepi PGN, seznam potez ali FEN',
+    whichSide: 'Na kateri strani si?',
+    neitherSide: 'Na nobeni',
+    depthLabel: 'Globina analize',
+    abort: 'Prekini analizo',
+    gameResult: 'Izid partije',
+    stepByStep: 'Korak za korakom',
+    voiceOn: 'Vklopi glas',
+    voiceOff: 'Izklopi glas',
     analyseAGame: 'Analiziraj partijo',
+    otherGame: 'Druga partija',
+    recommendedLine: 'Priporočena varianta',
+    whatYouCouldPlay: 'Kaj se je dalo odigrati',
+    played: 'odigrana',
+    best: 'najboljša',
     summary: 'Povzetek partije',
     accuracy: 'natančnost',
     keyMoments: 'Ključni trenutki',
@@ -405,7 +429,11 @@ export const sl: Traduction = {
   },
 
   commentary: {
+    best: 'najboljša',
     resumeShort: 'Nadaljuj',
+    whatYouCouldPlay: 'Kaj se je dalo odigrati',
+    played: 'odigrana',
+    mode: 'Način s komentarji',
   },
 
   legend: {
@@ -423,9 +451,11 @@ export const sl: Traduction = {
   },
 
   train: {
+    title: 'Trening',
     puzzles: 'Problemi',
     rush: 'Puzzle rush',
     daily: 'Izziv dneva',
+    dailyDone: 'opravljeno',
     levelTest: 'Preizkus ravni',
   },
 
@@ -436,10 +466,12 @@ export const sl: Traduction = {
     career: 'Kariera',
     puzzles: 'Problemi',
     daily: 'Izziv dneva',
+    dailyDone: 'opravljeno',
   },
 
   level: {
     title: 'Preizkus ravni',
+    missed: 'Zgrešeno',
   },
 
   elo: {
@@ -452,11 +484,31 @@ export const sl: Traduction = {
 
   puzzles: {
     title: 'Problemi',
+    streakChip: 'niz: {n}',
     whiteToPlay: 'Beli na potezi',
     blackToPlay: 'Črni na potezi',
     next: 'Naslednji problem',
     showSolution: 'Pokaži rešitev',
     themes: 'Teme',
+    loadFailed: 'Naloge ni bilo mogoče naložiti.',
+    noneAvailable: 'Ni razpoložljivih nalog',
+    onlyOne: 'Najdi najboljšo potezo. Samo ena je.',
+    notIt: 'Ni ta. Poskusi še enkrat.',
+    solutionIs: 'Rešitev:',
+    dailyDone: 'Dnevni izziv je opravljen!',
+    dailyAlreadyDone: 'danes že opravljeno',
+    timedRun: 'Na čas',
+    solvedTitle: 'Rešeno!',
+    solvedFirstTry: 'V prvem poskusu. Prav to je bilo treba videti.',
+    failedTitle: 'Zgrešeno',
+    shouldHavePlayed: 'Poteza je bila',
+    whatToSee: 'Kaj je bilo treba videti',
+    puzzleRating: 'Rating nalog: {cote}',
+    skip: 'Preskoči',
+    restart: 'Začni znova',
+    myQuests: 'Moje misije',
+    leaveDaily: 'Druge naloge',
+    seeCategory: 'Pokaži kategorijo',
     dailyPuzzle: 'Problem dneva',
   },
 
@@ -471,7 +523,22 @@ export const sl: Traduction = {
   },
 
   rush: {
+    title: 'Na čas',
+    hint: 'Naloga za nalogo, vse težje. Tri napake in konec.',
+    threeMinutes: '3 minute',
+    threeMinutesHint: 'Najbolj napet. Nehaš računati in začneš prepoznavati.',
+    fiveMinutes: '5 minut',
+    fiveMinutesHint: 'Ravno prav, da ujameš ritem.',
+    survival: 'Preživetje',
+    survivalHint: 'Brez ure. Tri napake in konec je.',
+    preparing: 'Priprava…',
     start: 'Začni',
+    backToPuzzles: 'Nazaj na naloge',
+    newRecord: 'Nov rekord',
+    recordStays: 'Tvoj rekord ostaja {n}.',
+    playAgain: 'Igraj znova',
+    changeMode: 'Spremeni način',
+    stopRun: 'Ustavi',
   },
 
   correspondence: {
@@ -513,8 +580,12 @@ export const sl: Traduction = {
 
   settings: {
     title: 'Nastavitve',
+    subtitle: 'Vse velja takoj in ostane shranjeno v brskalniku.',
+    tabsLabel: 'Skupine nastavitev',
     tabs: {
       son: 'Zvok in glas',
+      ia: 'Pomočnik UI',
+      notifications: 'Obvestila',
     },
     theme: 'Tema',
     themes: {
@@ -523,27 +594,58 @@ export const sl: Traduction = {
     },
     boardTexture: 'Polja',
     pieceSet: 'Komplet figur',
+    display: 'Prikaz',
     defaultView: 'Privzeti pogled',
+    pieceMaterial: 'Material figur',
+    material: 'Material',
+    pieceColours: 'Barve figur',
+    whitePiecesColour: 'Barva belih figur',
+    blackPiecesColour: 'Barva črnih figur',
     white: 'beli',
     black: 'črni',
     coordinates: 'Koordinate',
     legalMoveHints: 'Dovoljene poteze',
+    safetyHints: 'Obarvaj poteze glede na nevarnost',
+    memo: 'Kontrolni seznam pred vsako potezo',
+    openingName: 'Ime otvoritve med partijo',
+    announceOpening: 'Izgovori otvoritev',
+    commentary: 'Način s komentarji',
+    commentaryPause: 'Počakaj, da prebereš',
     lastMoveHighlight: 'Označi zadnjo potezo',
+    notation: 'Zapis potez',
+    whiteAlwaysBottom: 'Beli vedno spodaj',
+    highlightCheck: 'Označi šah',
     premove: 'Vnaprejšnje poteze',
+    evalBarInGame: 'Vrstica ocene med partijo',
     animationSpeed: 'Hitrost animacije',
+    animationInstant: 'takoj',
     effects: 'Vizualni učinki',
     effectsHigh: 'Spektakularno',
     effectsLow: 'Zmogljivost',
     sound: 'Zvok in glas',
     soundEffects: 'Zvočni učinki',
+    haptics: 'Vibriranje',
     voiceEnabled: 'Govorjeni komentar',
     volume: 'Glasnost',
+    speechEngine: 'Govorni modul',
+    engineNeural: 'Nevronski glas (priporočeno)',
+    engineSystem: 'Glas brskalnika',
+    neuralVoice: 'Nevronski glas',
+    neuralVoiceFirst: 'Prvi razpoložljivi glas',
+    browserVoiceFallback: 'Glas brskalnika (rezerva)',
     voiceSelect: 'Glas',
+    systemDefaultVoice: 'Privzeti glas sistema',
     voiceRate: 'Hitrost',
     voicePitch: 'Višina glasu',
+    announceMoves: 'Izgovori vsako potezo',
     testVoice: 'Preizkusi glas',
+    testVoiceNeural: 'Nevronski glas',
+    testVoiceBrowser: 'Glas brskalnika',
     language: 'Jezik',
     account: 'Račun',
+    reset: 'Obnovi privzete nastavitve',
+    resetConfirm: 'Obnovim vse nastavitve?',
+    preview: 'Predogled v živo',
   },
 
   homeIn: {
@@ -618,11 +720,13 @@ export const sl: Traduction = {
 
   misc: {
     readMore: 'Preberi več',
+    alsoIn: 'Tudi v razdelku {rubrique}',
     dailyQuest: 'Naloga dneva',
     opponentThinking: 'Nasprotnik razmišlja…',
     yourTurn: 'Na potezi si',
     whiteToMove: 'Beli na potezi',
     blackToMove: 'Črni na potezi',
+    chesscomHandle: 'tvoje ime na Chess.com',
   },
 
   quests: {
@@ -660,6 +764,7 @@ export const sl: Traduction = {
     community: 'Skupnost',
     correspondence: 'Dopisni',
     credits: 'Zasluge in licence',
+    train: 'Trening',
     studies: 'Študije',
     endgames: 'Končnice',
     glossary: 'Slovarček',
@@ -684,8 +789,10 @@ export const sl: Traduction = {
     undo: 'Razveljavi',
     nextMove: 'Naslednja poteza',
     toEnd: 'Konec',
+    load: 'Naloži',
     needsAccount: 'potreben je račun',
     analyse: 'Analiziraj',
+    hide: 'Skrij',
   },
 
   rest: {

@@ -312,11 +312,13 @@ export const vi: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'tên của bạn trên {service}',
     vsComputer: 'Đấu với máy',
     vsSomeone: 'Đấu với người khác',
   },
 
   guided2: {
+    skip: 'Bỏ qua',
     next: 'Tiếp',
   },
 
@@ -398,7 +400,29 @@ export const vi: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Ẩn',
+    why: 'Vì sao?',
+    pageTitle: 'Phân tích có giải thích',
+    tagShort: 'Từng nước một: điều gì xoay chuyển ván cờ và nước nào tốt nhất.',
+    onlineGames: 'Các ván trực tuyến của bạn',
+    onlineGamesHint:
+      'Chess.com hoặc Lichess, chỉ cần tên người dùng. Không cần tài khoản ở đây và không lưu gì cả.',
+    gameToAnalyse: 'Ván cần phân tích',
+    pastePlaceholder: 'Dán PGN, danh sách nước đi hoặc FEN',
+    whichSide: 'Bạn là bên nào?',
+    neitherSide: 'Không bên nào',
+    depthLabel: 'Độ sâu phân tích',
+    abort: 'Bỏ phân tích',
+    gameResult: 'Kết quả ván cờ',
+    stepByStep: 'Từng bước',
+    voiceOn: 'Bật giọng nói',
+    voiceOff: 'Tắt giọng nói',
     analyseAGame: 'Phân tích một ván',
+    otherGame: 'Ván khác',
+    recommendedLine: 'Biến được đề xuất',
+    whatYouCouldPlay: 'Bạn đã có thể đi gì',
+    played: 'đã đi',
+    best: 'tốt nhất',
     summary: 'Tóm tắt ván cờ',
     accuracy: 'độ chính xác',
     keyMoments: 'Thời điểm then chốt',
@@ -408,7 +432,11 @@ export const vi: Traduction = {
   },
 
   commentary: {
+    best: 'tốt nhất',
     resumeShort: 'Tiếp tục',
+    whatYouCouldPlay: 'Bạn đã có thể đi gì',
+    played: 'đã đi',
+    mode: 'Chế độ bình luận',
   },
 
   legend: {
@@ -426,9 +454,11 @@ export const vi: Traduction = {
   },
 
   train: {
+    title: 'Luyện tập',
     puzzles: 'Câu đố',
     rush: 'Puzzle rush',
     daily: 'Thử thách trong ngày',
+    dailyDone: 'xong',
     levelTest: 'Kiểm tra trình độ',
   },
 
@@ -439,10 +469,12 @@ export const vi: Traduction = {
     career: 'Sự nghiệp',
     puzzles: 'Câu đố',
     daily: 'Thử thách trong ngày',
+    dailyDone: 'xong',
   },
 
   level: {
     title: 'Kiểm tra trình độ',
+    missed: 'Trượt',
   },
 
   elo: {
@@ -455,11 +487,31 @@ export const vi: Traduction = {
 
   puzzles: {
     title: 'Câu đố',
+    streakChip: 'chuỗi {n}',
     whiteToPlay: 'Trắng đi',
     blackToPlay: 'Đen đi',
     next: 'Câu đố tiếp theo',
     showSolution: 'Xem lời giải',
     themes: 'Chủ đề',
+    loadFailed: 'Không thể tải câu đố.',
+    noneAvailable: 'Không có câu đố nào',
+    onlyOne: 'Tìm nước đi tốt nhất. Chỉ có một.',
+    notIt: 'Không phải nước đó. Thử lại lần nữa.',
+    solutionIs: 'Lời giải:',
+    dailyDone: 'Hoàn thành thử thách hôm nay!',
+    dailyAlreadyDone: 'hôm nay đã làm',
+    timedRun: 'Chạy đua thời gian',
+    solvedTitle: 'Đã giải!',
+    solvedFirstTry: 'Đúng ngay lần đầu. Đó chính là điều cần thấy.',
+    failedTitle: 'Trượt',
+    shouldHavePlayed: 'Nước đúng là',
+    whatToSee: 'Điều cần nhìn ra',
+    puzzleRating: 'Điểm câu đố: {cote}',
+    skip: 'Bỏ qua',
+    restart: 'Làm lại từ đầu',
+    myQuests: 'Nhiệm vụ của tôi',
+    leaveDaily: 'Câu đố khác',
+    seeCategory: 'Hiện chủ đề',
     dailyPuzzle: 'Câu đố trong ngày',
   },
 
@@ -474,7 +526,22 @@ export const vi: Traduction = {
   },
 
   rush: {
+    title: 'Chạy đua thời gian',
+    hint: 'Hết câu này đến câu khác, càng lúc càng khó. Sai ba lần là hết.',
+    threeMinutes: '3 phút',
+    threeMinutesHint: 'Căng nhất. Bạn thôi tính toán và bắt đầu nhận ra.',
+    fiveMinutes: '5 phút',
+    fiveMinutesHint: 'Vừa đủ để vào nhịp.',
+    survival: 'Sinh tồn',
+    survivalHint: 'Không đồng hồ. Sai ba lần là hết.',
+    preparing: 'Đang chuẩn bị…',
     start: 'Bắt đầu',
+    backToPuzzles: 'Quay lại câu đố',
+    newRecord: 'Kỷ lục mới',
+    recordStays: 'Kỷ lục của bạn vẫn là {n}.',
+    playAgain: 'Chơi lại',
+    changeMode: 'Đổi chế độ',
+    stopRun: 'Dừng',
   },
 
   correspondence: {
@@ -516,8 +583,12 @@ export const vi: Traduction = {
 
   settings: {
     title: 'Cài đặt',
+    subtitle: 'Mọi thứ có hiệu lực ngay và được lưu trong trình duyệt.',
+    tabsLabel: 'Nhóm cài đặt',
     tabs: {
       son: 'Âm thanh và giọng nói',
+      ia: 'Trợ lý AI',
+      notifications: 'Thông báo',
     },
     theme: 'Giao diện',
     themes: {
@@ -526,27 +597,58 @@ export const vi: Traduction = {
     },
     boardTexture: 'Ô cờ',
     pieceSet: 'Bộ quân',
+    display: 'Hiển thị',
     defaultView: 'Chế độ xem mặc định',
+    pieceMaterial: 'Chất liệu quân cờ',
+    material: 'Chất liệu',
+    pieceColours: 'Màu quân cờ',
+    whitePiecesColour: 'Màu quân trắng',
+    blackPiecesColour: 'Màu quân đen',
     white: 'trắng',
     black: 'đen',
     coordinates: 'Tọa độ',
     legalMoveHints: 'Nước đi hợp lệ',
+    safetyHints: 'Tô màu nước đi theo mức nguy hiểm',
+    memo: 'Danh sách kiểm tra trước mỗi nước',
+    openingName: 'Tên khai cuộc trong ván',
+    announceOpening: 'Đọc to tên khai cuộc',
+    commentary: 'Chế độ bình luận',
+    commentaryPause: 'Chờ bạn đọc xong',
     lastMoveHighlight: 'Tô sáng nước vừa đi',
+    notation: 'Ký hiệu nước đi',
+    whiteAlwaysBottom: 'Trắng luôn ở dưới',
+    highlightCheck: 'Báo chiếu',
     premove: 'Đi trước',
+    evalBarInGame: 'Thanh đánh giá trong ván',
     animationSpeed: 'Tốc độ hiệu ứng',
+    animationInstant: 'tức thì',
     effects: 'Hiệu ứng hình ảnh',
     effectsHigh: 'Ấn tượng',
     effectsLow: 'Hiệu năng',
     sound: 'Âm thanh và giọng nói',
     soundEffects: 'Hiệu ứng âm thanh',
+    haptics: 'Rung',
     voiceEnabled: 'Bình luận bằng giọng nói',
     volume: 'Âm lượng',
+    speechEngine: 'Bộ đọc giọng nói',
+    engineNeural: 'Giọng nơ-ron (khuyên dùng)',
+    engineSystem: 'Giọng của trình duyệt',
+    neuralVoice: 'Giọng nơ-ron',
+    neuralVoiceFirst: 'Giọng khả dụng đầu tiên',
+    browserVoiceFallback: 'Giọng của trình duyệt (dự phòng)',
     voiceSelect: 'Giọng',
+    systemDefaultVoice: 'Giọng mặc định của hệ thống',
     voiceRate: 'Tốc độ',
     voicePitch: 'Cao độ',
+    announceMoves: 'Đọc từng nước đi',
     testVoice: 'Thử giọng',
+    testVoiceNeural: 'Giọng nơ-ron',
+    testVoiceBrowser: 'Giọng của trình duyệt',
     language: 'Ngôn ngữ',
     account: 'Tài khoản',
+    reset: 'Khôi phục cài đặt mặc định',
+    resetConfirm: 'Khôi phục mọi cài đặt?',
+    preview: 'Xem trước trực tiếp',
   },
 
   homeIn: {
@@ -621,11 +723,13 @@ export const vi: Traduction = {
 
   misc: {
     readMore: 'Đọc thêm',
+    alsoIn: 'Cũng trong {rubrique}',
     dailyQuest: 'Nhiệm vụ trong ngày',
     opponentThinking: 'Đối thủ đang suy nghĩ…',
     yourTurn: 'Đến lượt bạn',
     whiteToMove: 'Trắng đi',
     blackToMove: 'Đen đi',
+    chesscomHandle: 'tên của bạn trên Chess.com',
   },
 
   quests: {
@@ -663,6 +767,7 @@ export const vi: Traduction = {
     community: 'Cộng đồng',
     correspondence: 'Cờ thư',
     credits: 'Ghi công và giấy phép',
+    train: 'Luyện tập',
     studies: 'Nghiên cứu',
     endgames: 'Tàn cuộc',
     glossary: 'Thuật ngữ',
@@ -687,8 +792,10 @@ export const vi: Traduction = {
     undo: 'Hoàn tác',
     nextMove: 'Nước tiếp',
     toEnd: 'Cuối',
+    load: 'Tải',
     needsAccount: 'cần có tài khoản',
     analyse: 'Phân tích',
+    hide: 'Ẩn',
   },
 
   rest: {

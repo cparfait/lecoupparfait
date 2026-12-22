@@ -311,11 +311,13 @@ export const lt: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'tavo vardas {service}',
     vsComputer: 'Prieš kompiuterį',
     vsSomeone: 'Prieš ką nors',
   },
 
   guided2: {
+    skip: 'Praleisti',
     next: 'Toliau',
   },
 
@@ -397,7 +399,29 @@ export const lt: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Slėpti',
+    why: 'Kodėl?',
+    pageTitle: 'Analizė su paaiškinimais',
+    tagShort: 'Ėjimas po ėjimo: kas pakeitė partiją ir kas buvo geriausia.',
+    onlineGames: 'Tavo internetinės partijos',
+    onlineGamesHint:
+      'Chess.com arba Lichess, užtenka naudotojo vardo. Paskyros čia nereikia ir niekas nesaugoma.',
+    gameToAnalyse: 'Analizuojama partija',
+    pastePlaceholder: 'Įklijuok PGN, ėjimų sąrašą arba FEN',
+    whichSide: 'Kurioje pusėje esi?',
+    neitherSide: 'Nė vienoje',
+    depthLabel: 'Analizės gylis',
+    abort: 'Nutraukti analizę',
+    gameResult: 'Partijos rezultatas',
+    stepByStep: 'Žingsnis po žingsnio',
+    voiceOn: 'Įjungti balsą',
+    voiceOff: 'Išjungti balsą',
     analyseAGame: 'Analizuoti partiją',
+    otherGame: 'Kita partija',
+    recommendedLine: 'Rekomenduojamas variantas',
+    whatYouCouldPlay: 'Ką buvo galima žaisti',
+    played: 'žaistas',
+    best: 'geriausias',
     summary: 'Partijos santrauka',
     accuracy: 'tikslumas',
     keyMoments: 'Svarbiausi momentai',
@@ -407,7 +431,11 @@ export const lt: Traduction = {
   },
 
   commentary: {
+    best: 'geriausias',
     resumeShort: 'Tęsti',
+    whatYouCouldPlay: 'Ką buvo galima žaisti',
+    played: 'žaistas',
+    mode: 'Komentarų režimas',
   },
 
   legend: {
@@ -425,9 +453,11 @@ export const lt: Traduction = {
   },
 
   train: {
+    title: 'Treniruotė',
     puzzles: 'Uždaviniai',
     rush: 'Puzzle rush',
     daily: 'Dienos iššūkis',
+    dailyDone: 'atlikta',
     levelTest: 'Lygio testas',
   },
 
@@ -438,10 +468,12 @@ export const lt: Traduction = {
     career: 'Karjera',
     puzzles: 'Uždaviniai',
     daily: 'Dienos iššūkis',
+    dailyDone: 'atlikta',
   },
 
   level: {
     title: 'Lygio testas',
+    missed: 'Pro šalį',
   },
 
   elo: {
@@ -454,11 +486,31 @@ export const lt: Traduction = {
 
   puzzles: {
     title: 'Uždaviniai',
+    streakChip: 'serija: {n}',
     whiteToPlay: 'Baltųjų ėjimas',
     blackToPlay: 'Juodųjų ėjimas',
     next: 'Kitas uždavinys',
     showSolution: 'Rodyti sprendimą',
     themes: 'Temos',
+    loadFailed: 'Nepavyko įkelti uždavinio.',
+    noneAvailable: 'Uždavinių nėra',
+    onlyOne: 'Rask geriausią ėjimą. Jis tik vienas.',
+    notIt: 'Ne tas. Bandyk dar kartą.',
+    solutionIs: 'Sprendimas:',
+    dailyDone: 'Dienos iššūkis įveiktas!',
+    dailyAlreadyDone: 'šiandien jau atlikta',
+    timedRun: 'Laikui',
+    solvedTitle: 'Išspręsta!',
+    solvedFirstTry: 'Iš pirmo karto. Būtent tai ir reikėjo pamatyti.',
+    failedTitle: 'Pro šalį',
+    shouldHavePlayed: 'Teisingas ėjimas buvo',
+    whatToSee: 'Ką reikėjo pamatyti',
+    puzzleRating: 'Uždavinių reitingas: {cote}',
+    skip: 'Praleisti',
+    restart: 'Pradėti iš naujo',
+    myQuests: 'Mano misijos',
+    leaveDaily: 'Kiti uždaviniai',
+    seeCategory: 'Rodyti kategoriją',
     dailyPuzzle: 'Dienos uždavinys',
   },
 
@@ -473,7 +525,22 @@ export const lt: Traduction = {
   },
 
   rush: {
+    title: 'Laikui',
+    hint: 'Uždavinys po uždavinio, vis sunkesni. Trys klaidos, ir viskas.',
+    threeMinutes: '3 minutės',
+    threeMinutesHint: 'Įtempčiausias. Nustoji skaičiuoti ir imi atpažinti.',
+    fiveMinutes: '5 minutės',
+    fiveMinutesHint: 'Kaip tik pagauti ritmą.',
+    survival: 'Išlikimas',
+    survivalHint: 'Be laikrodžio. Trys klaidos, ir viskas.',
+    preparing: 'Ruošiama…',
     start: 'Pradėti',
+    backToPuzzles: 'Atgal prie uždavinių',
+    newRecord: 'Naujas rekordas',
+    recordStays: 'Tavo rekordas tebėra {n}.',
+    playAgain: 'Žaisti dar kartą',
+    changeMode: 'Keisti režimą',
+    stopRun: 'Sustabdyti',
   },
 
   correspondence: {
@@ -515,8 +582,12 @@ export const lt: Traduction = {
 
   settings: {
     title: 'Nustatymai',
+    subtitle: 'Viskas galioja iškart ir lieka įrašyta naršyklėje.',
+    tabsLabel: 'Nustatymų grupės',
     tabs: {
       son: 'Garsas ir balsas',
+      ia: 'DI pagalbininkas',
+      notifications: 'Pranešimai',
     },
     theme: 'Tema',
     themes: {
@@ -525,27 +596,58 @@ export const lt: Traduction = {
     },
     boardTexture: 'Langeliai',
     pieceSet: 'Figūrų rinkinys',
+    display: 'Rodymas',
     defaultView: 'Numatytasis vaizdas',
+    pieceMaterial: 'Figūrų medžiaga',
+    material: 'Medžiaga',
+    pieceColours: 'Figūrų spalvos',
+    whitePiecesColour: 'Baltųjų figūrų spalva',
+    blackPiecesColour: 'Juodųjų figūrų spalva',
     white: 'baltieji',
     black: 'juodieji',
     coordinates: 'Koordinatės',
     legalMoveHints: 'Leistini ėjimai',
+    safetyHints: 'Spalvinti ėjimus pagal pavojų',
+    memo: 'Kontrolinis sąrašas prieš kiekvieną ėjimą',
+    openingName: 'Debiuto pavadinimas partijos metu',
+    announceOpening: 'Pasakyti debiutą balsu',
+    commentary: 'Komentarų režimas',
+    commentaryPause: 'Palaukti, kol perskaitysi',
     lastMoveHighlight: 'Paryškinti paskutinį ėjimą',
+    notation: 'Ėjimų užrašymas',
+    whiteAlwaysBottom: 'Baltieji visada apačioje',
+    highlightCheck: 'Rodyti šachą',
     premove: 'Išankstiniai ėjimai',
+    evalBarInGame: 'Vertinimo juosta partijos metu',
     animationSpeed: 'Animacijos greitis',
+    animationInstant: 'akimirksniu',
     effects: 'Vaizdo efektai',
     effectsHigh: 'Įspūdinga',
     effectsLow: 'Našumas',
     sound: 'Garsas ir balsas',
     soundEffects: 'Garso efektai',
+    haptics: 'Vibracija',
     voiceEnabled: 'Balso komentarai',
     volume: 'Garsumas',
+    speechEngine: 'Kalbos variklis',
+    engineNeural: 'Neuroninis balsas (rekomenduojama)',
+    engineSystem: 'Naršyklės balsas',
+    neuralVoice: 'Neuroninis balsas',
+    neuralVoiceFirst: 'Pirmas prieinamas balsas',
+    browserVoiceFallback: 'Naršyklės balsas (atsarginis)',
     voiceSelect: 'Balsas',
+    systemDefaultVoice: 'Numatytasis sistemos balsas',
     voiceRate: 'Greitis',
     voicePitch: 'Balso aukštis',
+    announceMoves: 'Pasakyti kiekvieną ėjimą',
     testVoice: 'Išbandyti balsą',
+    testVoiceNeural: 'Neuroninis balsas',
+    testVoiceBrowser: 'Naršyklės balsas',
     language: 'Kalba',
     account: 'Paskyra',
+    reset: 'Atkurti numatytuosius nustatymus',
+    resetConfirm: 'Atkurti visus nustatymus?',
+    preview: 'Tiesioginė peržiūra',
   },
 
   homeIn: {
@@ -620,11 +722,13 @@ export const lt: Traduction = {
 
   misc: {
     readMore: 'Skaityti toliau',
+    alsoIn: 'Taip pat skiltyje {rubrique}',
     dailyQuest: 'Dienos užduotis',
     opponentThinking: 'Varžovas galvoja…',
     yourTurn: 'Tavo ėjimas',
     whiteToMove: 'Baltųjų ėjimas',
     blackToMove: 'Juodųjų ėjimas',
+    chesscomHandle: 'tavo vardas Chess.com',
   },
 
   quests: {
@@ -662,6 +766,7 @@ export const lt: Traduction = {
     community: 'Bendruomenė',
     correspondence: 'Korespondenciniai',
     credits: 'Padėkos ir licencijos',
+    train: 'Treniruotė',
     studies: 'Studijos',
     endgames: 'Endšpiliai',
     glossary: 'Žodynėlis',
@@ -686,8 +791,10 @@ export const lt: Traduction = {
     undo: 'Atšaukti',
     nextMove: 'Kitas ėjimas',
     toEnd: 'Pabaiga',
+    load: 'Įkelti',
     needsAccount: 'reikia paskyros',
     analyse: 'Analizuoti',
+    hide: 'Slėpti',
   },
 
   rest: {

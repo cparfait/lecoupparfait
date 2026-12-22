@@ -312,11 +312,13 @@ export const et: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'sinu nimi: {service}',
     vsComputer: 'Arvuti vastu',
     vsSomeone: 'Kellegi vastu',
   },
 
   guided2: {
+    skip: 'Jäta vahele',
     next: 'Edasi',
   },
 
@@ -398,7 +400,29 @@ export const et: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'Peida',
+    why: 'Miks?',
+    pageTitle: 'Analüüs koos selgitustega',
+    tagShort: 'Käik käigu haaval: mis partii pööras ja mis oli parim.',
+    onlineGames: 'Sinu veebipartiid',
+    onlineGamesHint:
+      'Chess.com või Lichess, ainult kasutajanimega. Kontot pole siin vaja ja midagi ei salvestata.',
+    gameToAnalyse: 'Analüüsitav partii',
+    pastePlaceholder: 'Kleebi PGN, käikude loend või FEN',
+    whichSide: 'Kummal poolel sa oled?',
+    neitherSide: 'Kummalgi',
+    depthLabel: 'Analüüsi sügavus',
+    abort: 'Katkesta analüüs',
+    gameResult: 'Partii tulemus',
+    stepByStep: 'Samm-sammult',
+    voiceOn: 'Hääl sisse',
+    voiceOff: 'Hääl välja',
     analyseAGame: 'Analüüsi partiid',
+    otherGame: 'Teine partii',
+    recommendedLine: 'Soovitatav jätk',
+    whatYouCouldPlay: 'Mida oleksid võinud mängida',
+    played: 'mängitud',
+    best: 'parim',
     summary: 'Partii kokkuvõte',
     accuracy: 'täpsus',
     keyMoments: 'Võtmehetked',
@@ -408,7 +432,11 @@ export const et: Traduction = {
   },
 
   commentary: {
+    best: 'parim',
     resumeShort: 'Jätka',
+    whatYouCouldPlay: 'Mida oleksid võinud mängida',
+    played: 'mängitud',
+    mode: 'Kommentaarirežiim',
   },
 
   legend: {
@@ -426,9 +454,11 @@ export const et: Traduction = {
   },
 
   train: {
+    title: 'Treening',
     puzzles: 'Ülesanded',
     rush: 'Puzzle rush',
     daily: 'Päeva väljakutse',
+    dailyDone: 'tehtud',
     levelTest: 'Tasemetest',
   },
 
@@ -439,10 +469,12 @@ export const et: Traduction = {
     career: 'Karjäär',
     puzzles: 'Ülesanded',
     daily: 'Päeva väljakutse',
+    dailyDone: 'tehtud',
   },
 
   level: {
     title: 'Tasemetest',
+    missed: 'Mööda',
   },
 
   elo: {
@@ -455,11 +487,31 @@ export const et: Traduction = {
 
   puzzles: {
     title: 'Ülesanded',
+    streakChip: '{n} järjest',
     whiteToPlay: 'Valge käik',
     blackToPlay: 'Musta käik',
     next: 'Järgmine ülesanne',
     showSolution: 'Näita lahendust',
     themes: 'Teemad',
+    loadFailed: 'Ülesannet ei õnnestunud laadida.',
+    noneAvailable: 'Ühtegi ülesannet pole saadaval',
+    onlyOne: 'Leia parim käik. Neid on ainult üks.',
+    notIt: 'See pole see. Proovi veel.',
+    solutionIs: 'Lahendus:',
+    dailyDone: 'Päeva väljakutse tehtud!',
+    dailyAlreadyDone: 'täna juba tehtud',
+    timedRun: 'Aja peale',
+    solvedTitle: 'Lahendatud!',
+    solvedFirstTry: 'Esimese korraga. Just seda oligi vaja näha.',
+    failedTitle: 'Mööda',
+    shouldHavePlayed: 'Õige käik oli',
+    whatToSee: 'Mida oli vaja näha',
+    puzzleRating: 'Ülesannete reiting: {cote}',
+    skip: 'Jäta vahele',
+    restart: 'Alusta uuesti',
+    myQuests: 'Minu missioonid',
+    leaveDaily: 'Muud ülesanded',
+    seeCategory: 'Näita kategooriat',
     dailyPuzzle: 'Päeva ülesanne',
   },
 
@@ -474,7 +526,22 @@ export const et: Traduction = {
   },
 
   rush: {
+    title: 'Aja peale',
+    hint: 'Ülesanne ülesande järel, aina raskemad. Kolm viga ja läbi.',
+    threeMinutes: '3 minutit',
+    threeMinutesHint: 'Kõige pingelisem. Lõpetad arvutamise ja hakkad ära tundma.',
+    fiveMinutes: '5 minutit',
+    fiveMinutesHint: 'Parasjagu, et rütmi leida.',
+    survival: 'Ellujäämine',
+    survivalHint: 'Kella pole. Kolm viga ja läbi.',
+    preparing: 'Ettevalmistus…',
     start: 'Alusta',
+    backToPuzzles: 'Tagasi ülesannete juurde',
+    newRecord: 'Uus rekord',
+    recordStays: 'Sinu rekord on endiselt {n}.',
+    playAgain: 'Mängi uuesti',
+    changeMode: 'Vaheta režiimi',
+    stopRun: 'Peata',
   },
 
   correspondence: {
@@ -516,8 +583,12 @@ export const et: Traduction = {
 
   settings: {
     title: 'Seaded',
+    subtitle: 'Kõik kehtib kohe ja jääb sinu brauserisse alles.',
+    tabsLabel: 'Seadete rühmad',
     tabs: {
       son: 'Heli ja hääl',
+      ia: 'AI-abiline',
+      notifications: 'Teavitused',
     },
     theme: 'Teema',
     themes: {
@@ -526,27 +597,58 @@ export const et: Traduction = {
     },
     boardTexture: 'Väljad',
     pieceSet: 'Malendid',
+    display: 'Kuva',
     defaultView: 'Vaikevaade',
+    pieceMaterial: 'Malendite materjal',
+    material: 'Materjal',
+    pieceColours: 'Malendite värvid',
+    whitePiecesColour: 'Valgete malendite värv',
+    blackPiecesColour: 'Mustade malendite värv',
     white: 'valge',
     black: 'must',
     coordinates: 'Koordinaadid',
     legalMoveHints: 'Lubatud käigud',
+    safetyHints: 'Värvi käigud ohu järgi',
+    memo: 'Kontrollnimekiri enne iga käiku',
+    openingName: 'Avangu nimi partii ajal',
+    announceOpening: 'Ütle avang valjusti',
+    commentary: 'Kommentaarirežiim',
+    commentaryPause: 'Oota, kuni oled lugenud',
     lastMoveHighlight: 'Tõsta esile viimane käik',
+    notation: 'Käikude üleskirjutus',
+    whiteAlwaysBottom: 'Valge alati all',
+    highlightCheck: 'Näita tuld',
     premove: 'Eelkäigud',
+    evalBarInGame: 'Hinnanguriba partii ajal',
     animationSpeed: 'Animatsiooni kiirus',
+    animationInstant: 'kohene',
     effects: 'Visuaalefektid',
     effectsHigh: 'Suurejooneline',
     effectsLow: 'Jõudlus',
     sound: 'Heli ja hääl',
     soundEffects: 'Heliefektid',
+    haptics: 'Vibratsioon',
     voiceEnabled: 'Kõnekommentaar',
     volume: 'Helitugevus',
+    speechEngine: 'Kõnemootor',
+    engineNeural: 'Närvivõrgu hääl (soovitatav)',
+    engineSystem: 'Brauseri hääl',
+    neuralVoice: 'Närvivõrgu hääl',
+    neuralVoiceFirst: 'Esimene saadaolev hääl',
+    browserVoiceFallback: 'Brauseri hääl (varuks)',
     voiceSelect: 'Hääl',
+    systemDefaultVoice: 'Süsteemi vaikehääl',
     voiceRate: 'Kiirus',
     voicePitch: 'Hääle kõrgus',
+    announceMoves: 'Ütle iga käik',
     testVoice: 'Proovi häält',
+    testVoiceNeural: 'Närvivõrgu hääl',
+    testVoiceBrowser: 'Brauseri hääl',
     language: 'Keel',
     account: 'Konto',
+    reset: 'Taasta vaikeseaded',
+    resetConfirm: 'Kas taastada kõik seaded?',
+    preview: 'Reaalajas eelvaade',
   },
 
   homeIn: {
@@ -621,11 +723,13 @@ export const et: Traduction = {
 
   misc: {
     readMore: 'Loe edasi',
+    alsoIn: 'Veel jaotises {rubrique}',
     dailyQuest: 'Päevaülesanne',
     opponentThinking: 'Vastane mõtleb…',
     yourTurn: 'Sinu käik',
     whiteToMove: 'Valge käik',
     blackToMove: 'Musta käik',
+    chesscomHandle: 'sinu nimi: Chess.com',
   },
 
   quests: {
@@ -663,6 +767,7 @@ export const et: Traduction = {
     community: 'Kogukond',
     correspondence: 'Kirimale',
     credits: 'Tänud ja litsentsid',
+    train: 'Treening',
     studies: 'Uuringud',
     endgames: 'Lõppmängud',
     glossary: 'Sõnastik',
@@ -687,8 +792,10 @@ export const et: Traduction = {
     undo: 'Võta tagasi',
     nextMove: 'Järgmine käik',
     toEnd: 'Lõpp',
+    load: 'Laadi',
     needsAccount: 'vajab kontot',
     analyse: 'Analüüsi',
+    hide: 'Peida',
   },
 
   rest: {

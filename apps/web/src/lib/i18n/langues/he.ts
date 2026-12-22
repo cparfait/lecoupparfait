@@ -306,11 +306,13 @@ export const he: Traduction = {
   },
 
   myGames: {
+    yourUsernameOn: 'השם שלך ב־{service}',
     vsComputer: 'נגד המחשב',
     vsSomeone: 'נגד מישהו',
   },
 
   guided2: {
+    skip: 'דילוג',
     next: 'הבא',
   },
 
@@ -392,7 +394,29 @@ export const he: Traduction = {
   },
 
   analysis: {
+    hideWhy: 'הסתרה',
+    why: 'למה?',
+    pageTitle: 'הניתוח, עם הסברים',
+    tagShort: 'מסע אחר מסע: מה הפך את המשחק ומה היה הטוב ביותר.',
+    onlineGames: 'המשחקים המקוונים שלך',
+    onlineGamesHint:
+      'Chess.com או Lichess, רק עם שם המשתמש. אין צורך בחשבון כאן, ושום דבר לא נשמר.',
+    gameToAnalyse: 'משחק לניתוח',
+    pastePlaceholder: 'להדביק PGN, רשימת מסעים או FEN',
+    whichSide: 'באיזה צד שיחקת?',
+    neitherSide: 'באף אחד',
+    depthLabel: 'עומק הניתוח',
+    abort: 'ביטול הניתוח',
+    gameResult: 'תוצאת המשחק',
+    stepByStep: 'צעד אחר צעד',
+    voiceOn: 'הפעלת הקול',
+    voiceOff: 'כיבוי הקול',
     analyseAGame: 'ניתוח משחק',
+    otherGame: 'משחק אחר',
+    recommendedLine: 'המשך מומלץ',
+    whatYouCouldPlay: 'מה היה אפשר לשחק',
+    played: 'שוחק',
+    best: 'הטוב ביותר',
     summary: 'סיכום המשחק',
     accuracy: 'דיוק',
     keyMoments: 'רגעי מפתח',
@@ -402,7 +426,11 @@ export const he: Traduction = {
   },
 
   commentary: {
+    best: 'הטוב ביותר',
     resumeShort: 'המשך',
+    whatYouCouldPlay: 'מה היה אפשר לשחק',
+    played: 'שוחק',
+    mode: 'מצב פרשנות',
   },
 
   legend: {
@@ -420,9 +448,11 @@ export const he: Traduction = {
   },
 
   train: {
+    title: 'אימון',
     puzzles: 'חידות',
     rush: 'Puzzle rush',
     daily: 'האתגר היומי',
+    dailyDone: 'בוצע',
     levelTest: 'מבחן רמה',
   },
 
@@ -433,10 +463,12 @@ export const he: Traduction = {
     career: 'קריירה',
     puzzles: 'חידות',
     daily: 'האתגר היומי',
+    dailyDone: 'בוצע',
   },
 
   level: {
     title: 'מבחן רמה',
+    missed: 'החטאה',
   },
 
   elo: {
@@ -449,11 +481,31 @@ export const he: Traduction = {
 
   puzzles: {
     title: 'חידות',
+    streakChip: 'רצף של {n}',
     whiteToPlay: 'תור הלבן',
     blackToPlay: 'תור השחור',
     next: 'החידה הבאה',
     showSolution: 'הצגת הפתרון',
     themes: 'נושאים',
+    loadFailed: 'אי אפשר לטעון חידה.',
+    noneAvailable: 'אין חידה זמינה',
+    onlyOne: 'יש למצוא את המסע הטוב ביותר. יש רק אחד.',
+    notIt: 'זה לא זה. עוד ניסיון אחד.',
+    solutionIs: 'פתרון:',
+    dailyDone: 'האתגר היומי הושלם!',
+    dailyAlreadyDone: 'כבר בוצע היום',
+    timedRun: 'נגד הזמן',
+    solvedTitle: 'נפתר!',
+    solvedFirstTry: 'בניסיון הראשון. בדיוק את זה היה צריך לראות.',
+    failedTitle: 'החטאה',
+    shouldHavePlayed: 'המסע היה',
+    whatToSee: 'מה היה צריך לראות',
+    puzzleRating: 'דירוג חידות: {cote}',
+    skip: 'דילוג',
+    restart: 'להתחיל מחדש',
+    myQuests: 'המשימות שלי',
+    leaveDaily: 'חידות אחרות',
+    seeCategory: 'הצגת הקטגוריה',
     dailyPuzzle: 'החידה היומית',
   },
 
@@ -468,7 +520,22 @@ export const he: Traduction = {
   },
 
   rush: {
+    title: 'נגד הזמן',
+    hint: 'חידה אחר חידה, קשות יותר ויותר. שלוש טעויות וזה נגמר.',
+    threeMinutes: '3 דקות',
+    threeMinutesHint: 'הכי אינטנסיבי. מפסיקים לחשב ומתחילים לזהות.',
+    fiveMinutes: '5 דקות',
+    fiveMinutesHint: 'בדיוק מספיק כדי להיכנס לקצב.',
+    survival: 'הישרדות',
+    survivalHint: 'בלי שעון. שלוש טעויות וזה נגמר.',
+    preparing: 'בהכנה…',
     start: 'התחלה',
+    backToPuzzles: 'חזרה לחידות',
+    newRecord: 'שיא חדש',
+    recordStays: 'השיא שלך נשאר {n}.',
+    playAgain: 'לשחק שוב',
+    changeMode: 'החלפת מצב',
+    stopRun: 'עצירה',
   },
 
   correspondence: {
@@ -510,8 +577,12 @@ export const he: Traduction = {
 
   settings: {
     title: 'הגדרות',
+    subtitle: 'הכול חל מיד ונשמר בדפדפן שלך.',
+    tabsLabel: 'קבוצות הגדרות',
     tabs: {
       son: 'צליל וקול',
+      ia: 'עוזר בינה מלאכותית',
+      notifications: 'התראות',
     },
     theme: 'ערכת נושא',
     themes: {
@@ -520,27 +591,58 @@ export const he: Traduction = {
     },
     boardTexture: 'משבצות',
     pieceSet: 'ערכת כלים',
+    display: 'תצוגה',
     defaultView: 'תצוגת ברירת מחדל',
+    pieceMaterial: 'חומר הכלים',
+    material: 'חומר',
+    pieceColours: 'צבעי הכלים',
+    whitePiecesColour: 'צבע הכלים הלבנים',
+    blackPiecesColour: 'צבע הכלים השחורים',
     white: 'לבן',
     black: 'שחור',
     coordinates: 'קואורדינטות',
     legalMoveHints: 'מסעים חוקיים',
+    safetyHints: 'צביעת מסעים לפי הסכנה',
+    memo: 'רשימת בדיקה לפני כל מסע',
+    openingName: 'שם הפתיחה במהלך המשחק',
+    announceOpening: 'הקראת שם הפתיחה',
+    commentary: 'מצב פרשנות',
+    commentaryPause: 'להמתין עד סוף הקריאה',
     lastMoveHighlight: 'הדגשת המסע האחרון',
+    notation: 'רישום המסעים',
+    whiteAlwaysBottom: 'הלבן תמיד למטה',
+    highlightCheck: 'סימון שח',
     premove: 'מסעים מוקדמים',
+    evalBarInGame: 'סרגל הערכה במהלך המשחק',
     animationSpeed: 'מהירות ההנפשה',
+    animationInstant: 'מיידי',
     effects: 'אפקטים חזותיים',
     effectsHigh: 'מרהיב',
     effectsLow: 'ביצועים',
     sound: 'צליל וקול',
     soundEffects: 'אפקטים קוליים',
+    haptics: 'רטט',
     voiceEnabled: 'פרשנות מדוברת',
     volume: 'עוצמה',
+    speechEngine: 'מנוע דיבור',
+    engineNeural: 'קול נוירוני (מומלץ)',
+    engineSystem: 'הקול של הדפדפן',
+    neuralVoice: 'קול נוירוני',
+    neuralVoiceFirst: 'הקול הזמין הראשון',
+    browserVoiceFallback: 'הקול של הדפדפן (גיבוי)',
     voiceSelect: 'קול',
+    systemDefaultVoice: 'קול ברירת המחדל של המערכת',
     voiceRate: 'מהירות',
     voicePitch: 'גובה הקול',
+    announceMoves: 'הקראת כל מסע',
     testVoice: 'בדיקת הקול',
+    testVoiceNeural: 'קול נוירוני',
+    testVoiceBrowser: 'הקול של הדפדפן',
     language: 'שפה',
     account: 'חשבון',
+    reset: 'שחזור הגדרות ברירת המחדל',
+    resetConfirm: 'לשחזר את כל ההגדרות?',
+    preview: 'תצוגה מקדימה חיה',
   },
 
   homeIn: {
@@ -615,11 +717,13 @@ export const he: Traduction = {
 
   misc: {
     readMore: 'קריאה נוספת',
+    alsoIn: 'גם ב{rubrique}',
     dailyQuest: 'משימה יומית',
     opponentThinking: 'היריב חושב…',
     yourTurn: 'תורך',
     whiteToMove: 'תור הלבן',
     blackToMove: 'תור השחור',
+    chesscomHandle: 'השם שלך ב־Chess.com',
   },
 
   quests: {
@@ -657,6 +761,7 @@ export const he: Traduction = {
     community: 'קהילה',
     correspondence: 'התכתבות',
     credits: 'קרדיטים ורישיונות',
+    train: 'אימון',
     studies: 'לימודים',
     endgames: 'סיומים',
     glossary: 'מילון מונחים',
@@ -681,8 +786,10 @@ export const he: Traduction = {
     undo: 'ביטול',
     nextMove: 'המסע הבא',
     toEnd: 'סוף',
+    load: 'טעינה',
     needsAccount: 'דורש חשבון',
     analyse: 'ניתוח',
+    hide: 'הסתרה',
   },
 
   rest: {
