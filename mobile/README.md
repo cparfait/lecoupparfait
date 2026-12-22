@@ -32,12 +32,14 @@ s'installent à part (`cd mobile && npm ci`) et n'entrent ni dans le
 ## Publier une nouvelle version
 
 1. Augmenter `versionCode` (de 1) et `versionName` dans
-   `android/app/build.gradle`, et les mêmes valeurs dans `APPLI_ANDROID`
-   (`apps/web/src/lib/appliAndroid.ts`). Le test `appliAndroid.test.ts`
-   refuse un écart entre les deux.
-2. `npm run apk` : synchronise la configuration, construit l'APK signé et le
-   dépose dans `apps/web/public/telechargements/`.
-3. Commiter, puis déployer le site. Les appareils équipés voient le bandeau
+   `android/app/build.gradle`.
+2. `npm ci`, puis `npm run apk` : synchronise la configuration, construit l'APK
+   signé, le dépose dans `apps/web/public/telechargements/` et écrit sa version
+   dans `APPLI_ANDROID` (`apps/web/src/lib/appliAndroid.ts`). Le test
+   `appliAndroid.test.ts` lit la version dans l'APK et refuse un écart.
+   Rien n'est encore publié : c'est le moment de copier l'APK sur un téléphone
+   et de l'essayer.
+3. Commiter les deux fichiers, puis déployer le site. Les appareils équipés voient le bandeau
    « Nouvelle version de l'appli » au lancement suivant, et ceux qui ont gardé
    la mise à jour automatique la téléchargent d'eux-mêmes. Android demande
    toujours de confirmer l'installation.

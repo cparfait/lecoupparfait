@@ -23,9 +23,9 @@ import { useCallback, useEffect, useSyncExternalStore } from 'react'
 /**
  * La dernière version publiée de l'APK.
  *
- * À changer en même temps que `versionCode` et `versionName` dans
- * `mobile/android/app/build.gradle`, et que le fichier servi : le test
- * `appliAndroid.test.ts` y veille.
+ * C'est celle du fichier servi, jamais celle qu'on prépare : annoncée trop tôt,
+ * elle ferait réinstaller l'ancienne en boucle. `npm run apk` (dans `mobile/`)
+ * l'écrit en déposant l'APK, et `appliAndroid.test.ts` y veille.
  */
 export const APPLI_ANDROID = {
   versionCode: 5,
