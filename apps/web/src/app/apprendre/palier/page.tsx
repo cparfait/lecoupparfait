@@ -252,7 +252,13 @@ export default function PalierPage() {
               >
                 {t('tier.takeTest')}
               </ButtonLink>
-              <Button size="lg" onClick={() => setForce('pieces-en-prise')}>
+              {/* Un bouton ne passe pas à la ligne d'ordinaire. Cette phrase-ci est plus
+                  large que la carte sur un téléphone, et sa fin était coupée. */}
+              <Button
+                size="lg"
+                className="h-auto! min-h-13 max-w-full whitespace-normal! py-2"
+                onClick={() => setForce('pieces-en-prise')}
+              >
                 {t('tier.showAnyway')}
               </Button>
             </div>
