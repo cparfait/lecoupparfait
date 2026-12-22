@@ -285,6 +285,7 @@ export const el: Traduction = {
   live: {
     hintFailed: 'Δεν μπορεί να υπολογιστεί υπόδειξη αυτή τη στιγμή.',
     resignConfirm: 'Να εγκαταλείψεις την παρτίδα;',
+    chatSend: 'Αποστολή',
   },
 
   appariement: {
@@ -361,6 +362,13 @@ export const el: Traduction = {
     previous: 'Προηγούμενη κίνηση',
     list: 'Λίστα κινήσεων',
     empty: 'Οι κινήσεις θα εμφανίζονται εδώ.',
+  },
+
+  appli: {
+    title: 'Η εφαρμογή Android',
+    download: 'Λήψη της εφαρμογής',
+    upToDate: 'Ενημερωμένη',
+    update: 'Ενημέρωση',
   },
 
   game: {
@@ -525,6 +533,7 @@ export const el: Traduction = {
   learn: {
     title: 'Μάθε',
     subtitle: 'Καθοδηγούμενα μαθήματα, με τον ρυθμό σου, με σκακιέρα και φωνή.',
+    palierTitle: 'Η βαθμίδα σου',
     ecouteTitle: 'Άκου το πρόγραμμα',
     chapters: 'Κεφάλαια',
     lessons: 'μαθήματα',
@@ -559,17 +568,32 @@ export const el: Traduction = {
 
   progress: {
     title: 'Βελτίωση',
+    palier: 'Η βαθμίδα σου',
+    palierBlurb:
+      'Τι κοστίζει τους περισσότερους βαθμούς στο επίπεδό σου και ποια μοτίβα σου ξεφεύγουν.',
     levelTest: 'Τεστ επιπέδου',
+    levelTestBlurb:
+      'Θέσεις πιο δύσκολες ή πιο εύκολες ανάλογα με τις απαντήσεις σου. Στο τέλος, μια βαθμίδα και τι να δουλέψεις.',
     lessons: 'Καθοδηγούμενα μαθήματα',
+    lessonsBlurb: 'Μια σκακιέρα, μια φωνή που εξηγεί κάθε κίνηση και τίποτα κλειδωμένο.',
     career: 'Καριέρα',
+    careerBlurb: 'Κεφάλαια με μάθημα, γρίφους και μονομαχία.',
     puzzles: 'Προβλήματα',
+    puzzlesBlurb: 'Μια θέση, μία κίνηση να βρεις. Η δυσκολία ακολουθεί εσένα.',
     daily: 'Πρόκληση της ημέρας',
+    dailyBlurb: 'Η ίδια θέση για όλους στο επίπεδό σου. Η επόμενη έρχεται τα μεσάνυχτα.',
     dailyDone: 'έγινε',
   },
 
   level: {
     title: 'Τεστ επιπέδου',
+    seeMyTier: 'Δες τη βαθμίδα μου',
     missed: 'Αστοχία',
+    yourTier: 'Η βαθμίδα σου',
+  },
+
+  tier: {
+    title: 'Η βαθμίδα σου',
   },
 
   elo: {
@@ -656,6 +680,9 @@ export const el: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Κάτι πήγε στραβά',
+    notFound: 'Αυτή η σελίδα δεν υπάρχει',
+    backHome: 'Πίσω στην αρχική',
     playAGame: 'Παίξε μια παρτίδα',
   },
 
@@ -678,9 +705,11 @@ export const el: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Αιτήματα φιλίας: {n}',
     decline: 'Αρνήσου',
     timeControl: 'Χρόνος',
     play: 'Παίξε',
+    online: 'Σε σύνδεση',
   },
 
   profile: {
@@ -707,10 +736,20 @@ export const el: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Μόνο σε αυτή τη συσκευή.',
+    channelInvitation: 'Προσκλήσεις για παιχνίδι',
     channelFriends: 'Φίλοι',
     channelCorrespondence: 'Αλληλογραφία',
     channelDailyChallenge: 'Πρόκληση της ημέρας',
+    unsupported: 'Αυτός ο περιηγητής δεν μπορεί να λάβει ειδοποιήσεις.',
+    active: 'Αυτή η συσκευή θα ειδοποιείται.',
+    whenWaiting: 'Όταν κάποιος σε περιμένει',
     dailyChallenge: 'Πρόκληση της ημέρας',
+    sendTest: 'Αποστολή δοκιμής',
+    stop: 'Διακοπή λήψης',
+    blurb:
+      'Μήνυμα όταν σε προσκαλεί κάποιος φίλος και υπενθύμιση για την πρόκληση της ημέρας. Τίποτα άλλο.',
+    enable: 'Ενεργοποίηση ειδοποιήσεων',
   },
 
   settings: {
@@ -726,6 +765,7 @@ export const el: Traduction = {
     },
     appearance: 'Εμφάνιση',
     theme: 'Θέμα',
+    themeHint: 'Αλλάζει τη διάθεση όλης της εφαρμογής.',
     themes: {
       aurora: 'Σκούρο',
       clair: 'Ανοιχτό',
@@ -743,28 +783,38 @@ export const el: Traduction = {
     white: 'με τα λευκά',
     black: 'με τα μαύρα',
     coordinates: 'Εμφάνιση συντεταγμένων',
+    coordinatesHint: 'Γράμματα και αριθμοί στις άκρες της σκακιέρας.',
     legalMoveHints: 'Δείξε τις νόμιμες κινήσεις',
+    legalMoveHintsHint: 'Δείχνει πού μπορεί να πάει το επιλεγμένο κομμάτι.',
     safetyHints: 'Χρωματισμός κινήσεων ανάλογα με τον κίνδυνο',
     memo: 'Λίστα ελέγχου πριν από κάθε κίνηση',
     openingName: 'Όνομα ανοίγματος κατά την παρτίδα',
     announceOpening: 'Εκφώνηση του ανοίγματος',
+    announceOpeningHint: 'Ο προπονητής λέει το όνομα κάθε φορά που αλλάζει.',
     commentary: 'Λειτουργία σχολιασμού',
     commentaryPause: 'Αναμονή μέχρι να διαβάσεις',
     lastMoveHighlight: 'Τόνισε την τελευταία κίνηση',
     notation: 'Σημειογραφία κινήσεων',
     whiteAlwaysBottom: 'Τα λευκά πάντα κάτω',
     highlightCheck: 'Ένδειξη σαχ',
+    highlightCheckHint: 'Κόκκινη λάμψη γύρω από τον βασιλιά που απειλείται.',
     premove: 'Επίτρεψε προ-κινήσεις',
+    premoveHint: 'Παίξε στη σειρά του αντιπάλου· η κίνηση γίνεται αμέσως μετά τη δική του.',
     evalBarInGame: 'Μπάρα αξιολόγησης κατά την παρτίδα',
+    evalBarInGameHint: 'Δεν συνιστάται: βλέποντας την αξιολόγηση δεν μαθαίνεις να αξιολογείς.',
     animationSpeed: 'Ταχύτητα κίνησης',
     animationInstant: 'άμεση',
     effects: 'Οπτικά εφέ',
+    effectsHint: 'Μείωσε τα εφέ αν η εφαρμογή κολλάει.',
     effectsHigh: 'Εντυπωσιακά',
     effectsLow: 'Απόδοση',
     sound: 'Ήχος',
     soundEffects: 'Ηχητικά εφέ',
+    soundEffectsHint: 'Διαφορετικός ήχος για κίνηση, κόψιμο και σαχ.',
     haptics: 'Δόνηση',
+    hapticsHint: 'Το κινητό δονείται σε κινήσεις, κοψίματα και ματ.',
     voiceEnabled: 'Προφορικό σχόλιο',
+    voiceEnabledHint: 'Ο προπονητής διαβάζει δυνατά τις εξηγήσεις στα μαθήματα και στην ανάλυση.',
     volume: 'Ένταση',
     speechEngine: 'Μηχανή ομιλίας',
     engineNeural: 'Νευρωνική φωνή (συνιστάται)',
@@ -788,11 +838,15 @@ export const el: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Δες τον χάρτη',
+    hello: 'Γεια σου {pseudo}',
+    startCareer: 'Ξεκίνα την καριέρα σου',
     start: 'Ξεκίνα',
     analyseAGame: 'Ανάλυσε μια παρτίδα',
   },
 
   chemin: {
+    tierUnknown: 'Η βαθμίδα σου',
     daily: 'Πρόκληση της ημέρας',
     streak: 'Σερί',
   },
@@ -828,6 +882,8 @@ export const el: Traduction = {
     welcome: 'Καλώς ήρθες, {pseudo}.',
     welcomeBack: 'Χαιρόμαστε που σε ξαναβλέπουμε, {pseudo}.',
     language: 'Γλώσσα',
+    notificationsTitle: 'Μάθε πότε σε προσκαλεί ένας φίλος',
+    notificationsEnable: 'Ενεργοποίηση ειδοποιήσεων',
     errors: {
       usernameTaken: 'Αυτό το όνομα χρήστη είναι ήδη πιασμένο.',
       invalidCredentials: 'Λάθος όνομα χρήστη ή κωδικός.',
@@ -842,6 +898,8 @@ export const el: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Σίγαση του προπονητή',
+    unmuteCoach: 'Ενεργοποίηση φωνής προπονητή',
     previous: 'Προηγούμενο',
     nextLesson: 'Επόμενο μάθημα',
     trapResume: 'Συνέχισε',
@@ -857,8 +915,16 @@ export const el: Traduction = {
     black: 'Μαύρα',
   },
 
+  arena: {
+    soloTitle: 'Τουρνουά με τον υπολογιστή',
+  },
+
   studies: {
     share: 'Μοιράσου',
+  },
+
+  watch: {
+    seeWhoPlays: 'Δες ποιοι παίζουν',
   },
 
   tools: {
@@ -873,11 +939,17 @@ export const el: Traduction = {
   misc: {
     readMore: 'Διάβασε περισσότερα',
     alsoIn: 'Επίσης: {rubrique}',
+    exitFullscreen: 'Έξοδος από πλήρη οθόνη',
+    fullscreen: 'Πλήρης οθόνη',
     dailyQuest: 'Αποστολή της ημέρας',
+    allQuestsDone: 'Όλες οι αποστολές της ημέρας έγιναν. Η επόμενη έρχεται τα μεσάνυχτα.',
+    seeMyDay: 'Δες τη μέρα μου',
     opponentThinking: 'Ο αντίπαλος σκέφτεται…',
     yourTurn: 'Η σειρά σου',
     whiteToMove: 'Παίζουν τα λευκά',
     blackToMove: 'Παίζουν τα μαύρα',
+    wonShort: 'νίκη',
+    noResult: 'χωρίς αποτέλεσμα',
     stopReading: 'Σταμάτα την ανάγνωση',
     chesscomHandle: 'το όνομά σου στο Chess.com',
   },
@@ -885,15 +957,36 @@ export const el: Traduction = {
   quests: {
     left: 'Σου μένουν {n} αποστολές σήμερα.',
     leftOne: 'Σου μένει {n} αποστολή σήμερα.',
+    daily: 'Λύσε την πρόκληση της ημέρας',
     dailyAction: 'Βρες την κίνηση',
     play: 'Παίξε μια παρτίδα',
+    win: 'Κέρδισε μια παρτίδα',
+    threePuzzles: 'Λύσε 3 γρίφους στη σειρά',
+    solvePuzzles: 'Λύσε γρίφους',
   },
 
   last: {
     readMore: 'Διάβασε περισσότερα',
+    installTitle: 'Εγκατάσταση του Le Coup Parfait',
+    installBlurb: 'Ένα εικονίδιο στην αρχική οθόνη, σε πλήρη οθόνη. Χωρίς κατάστημα εφαρμογών.',
+    notifyTitle: 'Μάθε πότε σε προσκαλεί ένας φίλος',
+    later: 'Αργότερα',
+    askWhatToSee: 'Τι έπρεπε να είχα δει;',
+    askWhatThreatens: 'Τι απειλεί τώρα ο αντίπαλος;',
+    askThePlan: 'Ποιο είναι το σχέδιο από εδώ;',
+    askWhatToWatch: 'Τι πρέπει να προσέξω;',
+    muteCoach: 'Σίγαση του προπονητή',
+    unmuteCoach: 'Ενεργοποίηση φωνής προπονητή',
     board: 'Σκακιέρα',
+    pointsCount: '{n} βαθμοί',
     seeThePage: 'Δες τη σελίδα',
+    whyThisMove: 'Γιατί αυτή η κίνηση;',
+    replayMove: 'Παίξε ξανά την κίνηση',
+    nowYourFriend: 'Εσύ και {pseudo} είστε πλέον φίλοι.',
+    friendRequests: 'Αιτήματα φιλίας: {n}',
+    online: 'Σε σύνδεση',
     gameInProgress: 'Παρτίδα σε εξέλιξη',
+    seeWhoPlays: 'Δες ποιοι παίζουν',
   },
 
   api: {
@@ -938,6 +1031,7 @@ export const el: Traduction = {
   },
 
   meta: {
+    androidApp: 'Η εφαρμογή Android',
     installDesktop: 'Εγκατάσταση στον υπολογιστή',
     about: 'Σχετικά',
     admin: 'Διαχείριση',
@@ -945,6 +1039,7 @@ export const el: Traduction = {
     analysis: 'Ανάλυσε μια παρτίδα',
     learn: 'Μάθε',
     levelTest: 'Τεστ επιπέδου',
+    tier: 'Η βαθμίδα σου',
     career: 'Καριέρα',
     leaderboard: 'Κατάταξη',
     community: 'Κοινότητα',
@@ -969,6 +1064,7 @@ export const el: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Στατιστικά',
     tournaments: 'Τουρνουά',
+    computerTournament: 'Τουρνουά με τον υπολογιστή',
     vision: 'Ματιά στη σκακιέρα',
   },
 
@@ -977,12 +1073,34 @@ export const el: Traduction = {
   },
 
   bits: {
+    challengeFrom: 'Πρόκληση σε παρτίδα από: {pseudo}',
+    paste: 'Επικόλληση',
+    asImage: 'Εικόνα',
+    flip: 'Αναστροφή',
+    clear: 'Άδειασμα',
+    remove: 'Αφαίρεση',
+    refresh: 'Ανανέωση',
+    chapter: 'Κεφάλαιο',
     undo: 'Αναίρεση',
+    options: 'Επιλογές',
+    seeMyTier: 'Δες τη βαθμίδα μου',
+    watch: 'Παρακολούθηση',
+    back: 'Πίσω',
+    startPosition: 'Αρχική θέση',
     nextMove: 'Επόμενη κίνηση',
     toEnd: 'Τέλος',
+    capturedPieces: 'Κομμένα κομμάτια',
+    send: 'Αποστολή',
+    goDeeper: 'Περισσότερο βάθος',
     load: 'Φόρτωση',
+    sections: 'Ενότητες',
     needsAccount: 'χρειάζεται λογαριασμός',
+    invitation: 'Πρόσκληση',
+    giveUp: 'Παραίτηση',
+    reset: 'Επαναφορά',
     analyse: 'Ανάλυση',
+    newRecord: 'Νέο ρεκόρ!',
+    show: 'Εμφάνιση',
     hide: 'Απόκρυψη',
   },
 
@@ -990,27 +1108,52 @@ export const el: Traduction = {
     doorLearn: 'Μάθε σκάκι από το μηδέν',
     doorAnalyse: 'Ανάλυσε μια παρτίδα',
     doorComputer: 'Παίξε με τον υπολογιστή',
+    createAccount: 'Δημιουργία λογαριασμού',
     community: 'Κοινότητα',
+    changeAvatar: 'Αλλαγή άβαταρ',
+    sendFailed: 'Η αποστολή απέτυχε.',
+    askPlaceholder: 'Κάνε την ερώτησή σου…',
     levelBeginner: 'Αρχάριος',
     levelIntermediate: 'Μεσαίος',
     levelAdvanced: 'Προχωρημένος',
     positionCopied: 'Η θέση αντιγράφηκε',
     copyFailed: 'Αδύνατη η αντιγραφή',
+    searchPlayer: 'Αναζήτηση παίκτη…',
+    nobodyByThatName: 'Κανείς με αυτό το όνομα στον κατάλογο.',
+    chapterDone: 'Το κεφάλαιο ολοκληρώθηκε',
+    wellPlayed: 'Καλό παιχνίδι',
+    hideOpening: 'Απόκρυψη ονόματος ανοίγματος',
+    won: 'νίκη',
+    lost: 'ήττα',
+    drawn: 'ισοπαλία',
+    noResult: 'χωρίς αποτέλεσμα',
     white: 'Λευκά',
     black: 'Μαύρα',
+    engineCouldntPlay: 'Η μηχανή δεν μπόρεσε να παίξει. Δοκίμασε ξανά ή φόρτωσε πάλι τη σελίδα.',
     seeYouSoon: 'Τα λέμε σύντομα!',
+    installApp: 'Εγκατάσταση της εφαρμογής',
+    theOpponent: 'ο αντίπαλος',
+    theComputer: 'ο υπολογιστής',
+    justNow: 'μόλις τώρα',
+    explorer: 'Ο εξερευνητής',
+    openingExplorer: 'Εξερευνητής ανοιγμάτων',
+    computerTournament: 'Τουρνουά με τον υπολογιστή',
   },
 
   admin: {
     title: 'Διαχείριση',
     tabTools: 'Εργαλεία',
+    announceSend: 'Αποστολή',
+    notFound: 'Αυτή η σελίδα δεν υπάρχει',
     modeComputer: 'Με τον υπολογιστή',
     modeCorrespondence: 'Αλληλογραφία',
     paceRapid: 'Ράπιντ',
     paceClassical: 'Κλασικό',
     puzzles: 'Προβλήματα',
     statusCheckmate: 'Ματ',
+    filterOnline: 'Σε σύνδεση',
     password: 'Κωδικός',
+    onlineMeasure: 'Σε σύνδεση',
     white: 'Λευκά',
     black: 'Μαύρα',
   },

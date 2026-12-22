@@ -279,6 +279,7 @@ export const hi: Traduction = {
   live: {
     hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
     resignConfirm: 'बाज़ी छोड़ दें?',
+    chatSend: 'भेजें',
   },
 
   appariement: {
@@ -353,6 +354,13 @@ export const hi: Traduction = {
     previous: 'पिछली चाल',
     list: 'चालों की सूची',
     empty: 'खेली गई चालें यहाँ दिखेंगी।',
+  },
+
+  appli: {
+    title: 'Android ऐप',
+    download: 'ऐप डाउनलोड करें',
+    upToDate: 'अप टू डेट',
+    update: 'अपडेट करें',
   },
 
   game: {
@@ -517,6 +525,7 @@ export const hi: Traduction = {
   learn: {
     title: 'सीखें',
     subtitle: 'निर्देशित पाठ, तुम्हारी रफ़्तार से, बोर्ड और आवाज़ के साथ।',
+    palierTitle: 'आपका चरण',
     ecouteTitle: 'पाठ्यक्रम सुनो',
     chapters: 'अध्याय',
     lessons: 'पाठ',
@@ -551,17 +560,30 @@ export const hi: Traduction = {
 
   progress: {
     title: 'सुधार करो',
+    palier: 'आपका चरण',
+    palierBlurb: 'आपके स्तर पर सबसे ज़्यादा अंक किससे जाते हैं और कौन से पैटर्न छूटते हैं।',
     levelTest: 'स्तर परीक्षण',
+    levelTestBlurb: 'आपके जवाबों के हिसाब से कठिन या आसान स्थितियाँ। अंत में एक चरण और अभ्यास की दिशा।',
     lessons: 'निर्देशित पाठ',
+    lessonsBlurb: 'एक बिसात, हर चाल समझाती आवाज़, और कुछ भी बंद नहीं।',
     career: 'कैरियर',
+    careerBlurb: 'पार करने के लिए अध्याय, हर एक में पाठ, पहेलियाँ और एक मुक़ाबला।',
     puzzles: 'पहेलियाँ',
+    puzzlesBlurb: 'एक स्थिति, खोजने के लिए एक चाल। कठिनाई आपके हिसाब से।',
     daily: 'आज की चुनौती',
+    dailyBlurb: 'आपके स्तर के सभी लोगों के लिए एक ही स्थिति। अगली आधी रात को आएगी।',
     dailyDone: 'पूरा',
   },
 
   level: {
     title: 'स्तर परीक्षण',
+    seeMyTier: 'मेरा चरण देखें',
     missed: 'चूक गए',
+    yourTier: 'आपका चरण',
+  },
+
+  tier: {
+    title: 'आपका चरण',
   },
 
   elo: {
@@ -648,6 +670,9 @@ export const hi: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'कुछ गड़बड़ हो गई',
+    notFound: 'यह पेज मौजूद नहीं है',
+    backHome: 'होम पेज पर वापस',
     playAGame: 'एक बाज़ी खेलो',
   },
 
@@ -670,9 +695,11 @@ export const hi: Traduction = {
   },
 
   friends: {
+    manyRequests: '{n} दोस्ती के अनुरोध',
     decline: 'अस्वीकार',
     timeControl: 'समय',
     play: 'खेलें',
+    online: 'ऑनलाइन',
   },
 
   profile: {
@@ -699,10 +726,19 @@ export const hi: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'सिर्फ़ इस डिवाइस पर।',
+    channelInvitation: 'खेलने के न्योते',
     channelFriends: 'मित्र',
     channelCorrespondence: 'पत्राचार',
     channelDailyChallenge: 'आज की चुनौती',
+    unsupported: 'यह ब्राउज़र सूचनाएँ नहीं पा सकता।',
+    active: 'इस डिवाइस पर सूचना मिलेगी।',
+    whenWaiting: 'जब कोई आपका इंतज़ार करे',
     dailyChallenge: 'आज की चुनौती',
+    sendTest: 'जाँच भेजें',
+    stop: 'इन्हें पाना बंद करें',
+    blurb: 'दोस्त के न्योते की सूचना और आज की चुनौती की याद। और कुछ नहीं।',
+    enable: 'सूचनाएँ चालू करें',
   },
 
   settings: {
@@ -718,6 +754,7 @@ export const hi: Traduction = {
     },
     appearance: 'रूप',
     theme: 'थीम',
+    themeHint: 'पूरे ऐप का माहौल बदलता है।',
     themes: {
       aurora: 'गहरा',
       clair: 'हल्का',
@@ -735,28 +772,38 @@ export const hi: Traduction = {
     white: 'सफ़ेद',
     black: 'काला',
     coordinates: 'निर्देशांक दिखाएँ',
+    coordinatesHint: 'बिसात के किनारों पर अक्षर और अंक।',
     legalMoveHints: 'वैध चालें दिखाएँ',
+    legalMoveHintsHint: 'चुना हुआ मोहरा जिन ख़ानों में जा सकता है, उन्हें दिखाता है।',
     safetyHints: 'ख़तरे के हिसाब से चालें रंगें',
     memo: 'हर चाल से पहले जाँच सूची',
     openingName: 'बाज़ी के दौरान ओपनिंग का नाम',
     announceOpening: 'ओपनिंग का नाम बोलें',
+    announceOpeningHint: 'नाम बदलते ही कोच उसे बोलता है।',
     commentary: 'टिप्पणी मोड',
     commentaryPause: 'आपके पढ़ने तक रुकें',
     lastMoveHighlight: 'पिछली चाल उभारें',
     notation: 'चालों का अंकन',
     whiteAlwaysBottom: 'सफ़ेद हमेशा नीचे',
     highlightCheck: 'शह दिखाएँ',
+    highlightCheckHint: 'हमले में घिरे राजा के चारों ओर लाल घेरा।',
     premove: 'पूर्व-चाल की अनुमति',
+    premoveHint: 'प्रतिद्वंद्वी की बारी में चलें; उसके चलते ही आपकी चाल हो जाएगी।',
     evalBarInGame: 'बाज़ी के दौरान मूल्यांकन पट्टी',
+    evalBarInGameHint: 'सुझाव नहीं: खेलते समय मूल्यांकन देखने से ख़ुद आँकना नहीं आता।',
     animationSpeed: 'चलन की गति',
     animationInstant: 'तुरंत',
     effects: 'दृश्य प्रभाव',
+    effectsHint: 'अगर ऐप अटके तो प्रभाव कम करें।',
     effectsHigh: 'भव्य',
     effectsLow: 'तेज़',
     sound: 'ध्वनि',
     soundEffects: 'ध्वनि प्रभाव',
+    soundEffectsHint: 'चाल, पकड़ और शह के लिए अलग आवाज़ें।',
     haptics: 'कंपन',
+    hapticsHint: 'चाल, पकड़ और मात पर फ़ोन कंपन करता है।',
     voiceEnabled: 'बोली हुई टिप्पणी',
+    voiceEnabledHint: 'पाठों और विश्लेषण में कोच अपनी बातें पढ़कर सुनाता है।',
     volume: 'आवाज़',
     speechEngine: 'आवाज़ का इंजन',
     engineNeural: 'न्यूरल आवाज़ (सुझाई गई)',
@@ -780,11 +827,15 @@ export const hi: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'नक्शा देखें',
+    hello: 'नमस्ते {pseudo}',
+    startCareer: 'अपना करियर शुरू करें',
     start: 'शुरू करें',
     analyseAGame: 'किसी खेल का विश्लेषण',
   },
 
   chemin: {
+    tierUnknown: 'आपका चरण',
     daily: 'आज की चुनौती',
     streak: 'लगातार',
   },
@@ -820,6 +871,8 @@ export const hi: Traduction = {
     welcome: 'स्वागत है, {pseudo}।',
     welcomeBack: 'आपको फिर देखकर अच्छा लगा, {pseudo}।',
     language: 'भाषा',
+    notificationsTitle: 'दोस्त न्योता दे तो ख़बर पाएँ',
+    notificationsEnable: 'सूचनाएँ चालू करें',
     errors: {
       usernameTaken: 'यह नाम पहले से लिया जा चुका है।',
       invalidCredentials: 'उपयोगकर्ता नाम या पासवर्ड ग़लत है।',
@@ -834,6 +887,8 @@ export const hi: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'कोच की आवाज़ बंद करें',
+    unmuteCoach: 'कोच की आवाज़ चालू करें',
     previous: 'पिछला',
     nextLesson: 'अगला पाठ',
     trapResume: 'जारी रखें',
@@ -849,8 +904,16 @@ export const hi: Traduction = {
     black: 'काला',
   },
 
+  arena: {
+    soloTitle: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
+  },
+
   studies: {
     share: 'साझा करें',
+  },
+
+  watch: {
+    seeWhoPlays: 'देखें कौन खेल रहा है',
   },
 
   tools: {
@@ -865,11 +928,17 @@ export const hi: Traduction = {
   misc: {
     readMore: 'और पढ़ो',
     alsoIn: '{rubrique} में और भी',
+    exitFullscreen: 'पूरी स्क्रीन से बाहर',
+    fullscreen: 'पूरी स्क्रीन',
     dailyQuest: 'आज का लक्ष्य',
+    allQuestsDone: 'आज के सभी मिशन पूरे। अगला आधी रात को आएगा।',
+    seeMyDay: 'मेरा दिन देखें',
     opponentThinking: 'प्रतिद्वंद्वी सोच रहा है…',
     yourTurn: 'तुम्हारी बारी',
     whiteToMove: 'सफ़ेद की चाल',
     blackToMove: 'काले की चाल',
+    wonShort: 'जीत',
+    noResult: 'कोई नतीजा नहीं',
     stopReading: 'पढ़ना रोकें',
     chesscomHandle: 'Chess.com पर आपका यूज़रनेम',
   },
@@ -877,15 +946,36 @@ export const hi: Traduction = {
   quests: {
     left: 'आज {n} लक्ष्य बाकी हैं।',
     leftOne: 'आज {n} लक्ष्य बाकी है।',
+    daily: 'आज की चुनौती हल करें',
     dailyAction: 'चाल खोजो',
     play: 'एक बाज़ी खेलो',
+    win: 'एक बाज़ी जीतें',
+    threePuzzles: 'लगातार 3 पहेलियाँ हल करें',
+    solvePuzzles: 'पहेलियाँ हल करें',
   },
 
   last: {
     readMore: 'और पढ़ो',
+    installTitle: 'Le Coup Parfait इंस्टॉल करें',
+    installBlurb: 'होम स्क्रीन पर आइकन, पूरी स्क्रीन। किसी स्टोर की ज़रूरत नहीं।',
+    notifyTitle: 'दोस्त न्योता दे तो ख़बर पाएँ',
+    later: 'बाद में',
+    askWhatToSee: 'मुझे क्या देखना चाहिए था?',
+    askWhatThreatens: 'प्रतिद्वंद्वी अब क्या धमकी दे रहा है?',
+    askThePlan: 'यहाँ से योजना क्या है?',
+    askWhatToWatch: 'मुझे किससे सावधान रहना चाहिए?',
+    muteCoach: 'कोच की आवाज़ बंद करें',
+    unmuteCoach: 'कोच की आवाज़ चालू करें',
     board: 'बोर्ड',
+    pointsCount: '{n} अंक',
     seeThePage: 'पेज देखें',
+    whyThisMove: 'यह चाल क्यों?',
+    replayMove: 'चाल फिर से चलें',
+    nowYourFriend: '{pseudo} अब आपके दोस्त हैं।',
+    friendRequests: '{n} दोस्ती के अनुरोध',
+    online: 'ऑनलाइन',
     gameInProgress: 'चल रही बाज़ी',
+    seeWhoPlays: 'देखें कौन खेल रहा है',
   },
 
   api: {
@@ -930,6 +1020,7 @@ export const hi: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android ऐप',
     installDesktop: 'कंप्यूटर पर इंस्टॉल करो',
     about: 'परिचय',
     admin: 'प्रशासन',
@@ -937,6 +1028,7 @@ export const hi: Traduction = {
     analysis: 'किसी खेल का विश्लेषण',
     learn: 'सीखो',
     levelTest: 'स्तर परीक्षण',
+    tier: 'आपका चरण',
     career: 'कैरियर',
     leaderboard: 'रैंकिंग',
     community: 'समुदाय',
@@ -961,6 +1053,7 @@ export const hi: Traduction = {
     rush: 'पज़ल रश',
     stats: 'आँकड़े',
     tournaments: 'टूर्नामेंट',
+    computerTournament: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
     vision: 'बोर्ड की नज़र',
   },
 
@@ -969,12 +1062,34 @@ export const hi: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} की ओर से बाज़ी की चुनौती',
+    paste: 'चिपकाएँ',
+    asImage: 'चित्र',
+    flip: 'पलटें',
+    clear: 'ख़ाली करें',
+    remove: 'हटाएँ',
+    refresh: 'रीफ़्रेश करें',
+    chapter: 'अध्याय',
     undo: 'वापस लें',
+    options: 'विकल्प',
+    seeMyTier: 'मेरा चरण देखें',
+    watch: 'देखें',
+    back: 'वापस',
+    startPosition: 'शुरुआती स्थिति',
     nextMove: 'अगली चाल',
     toEnd: 'अंत',
+    capturedPieces: 'पकड़े गए मोहरे',
+    send: 'भेजें',
+    goDeeper: 'और गहराई में',
     load: 'लोड करें',
+    sections: 'अनुभाग',
     needsAccount: 'खाता ज़रूरी है',
+    invitation: 'न्योता',
+    giveUp: 'छोड़ दें',
+    reset: 'रीसेट करें',
     analyse: 'विश्लेषण',
+    newRecord: 'नया रिकॉर्ड!',
+    show: 'दिखाएँ',
     hide: 'छिपाएँ',
   },
 
@@ -982,27 +1097,52 @@ export const hi: Traduction = {
     doorLearn: 'शतरंज शुरू से सीखें',
     doorAnalyse: 'किसी खेल का विश्लेषण',
     doorComputer: 'कंप्यूटर के ख़िलाफ़ खेलें',
+    createAccount: 'खाता बनाएँ',
     community: 'समुदाय',
+    changeAvatar: 'अवतार बदलें',
+    sendFailed: 'भेजना नाकाम रहा।',
+    askPlaceholder: 'अपना सवाल पूछें…',
     levelBeginner: 'शुरुआती',
     levelIntermediate: 'मध्यम',
     levelAdvanced: 'उन्नत',
     positionCopied: 'स्थिति कॉपी हुई',
     copyFailed: 'कॉपी नहीं हो सका',
+    searchPlayer: 'खिलाड़ी खोजें…',
+    nobodyByThatName: 'इस नाम का कोई नहीं मिला।',
+    chapterDone: 'अध्याय पूरा',
+    wellPlayed: 'बढ़िया खेले',
+    hideOpening: 'ओपनिंग का नाम छिपाएँ',
+    won: 'जीत',
+    lost: 'हार',
+    drawn: 'ड्रॉ',
+    noResult: 'कोई नतीजा नहीं',
     white: 'सफ़ेद',
     black: 'काला',
+    engineCouldntPlay: 'इंजन चाल नहीं चल सका। फिर कोशिश करें या पेज दोबारा लोड करें।',
     seeYouSoon: 'फिर मिलेंगे!',
+    installApp: 'ऐप इंस्टॉल करें',
+    theOpponent: 'प्रतिद्वंद्वी',
+    theComputer: 'कंप्यूटर',
+    justNow: 'अभी-अभी',
+    explorer: 'एक्सप्लोरर',
+    openingExplorer: 'ओपनिंग एक्सप्लोरर',
+    computerTournament: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
   },
 
   admin: {
     title: 'प्रशासन',
     tabTools: 'उपकरण',
+    announceSend: 'भेजें',
+    notFound: 'यह पेज मौजूद नहीं है',
     modeComputer: 'कंप्यूटर के ख़िलाफ़',
     modeCorrespondence: 'पत्राचार',
     paceRapid: 'रैपिड',
     paceClassical: 'क्लासिकल',
     puzzles: 'पहेलियाँ',
     statusCheckmate: 'शहमात',
+    filterOnline: 'ऑनलाइन',
     password: 'पासवर्ड',
+    onlineMeasure: 'ऑनलाइन',
     white: 'सफ़ेद',
     black: 'काला',
   },

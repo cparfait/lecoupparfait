@@ -253,6 +253,7 @@ export const nb: Traduction = {
   live: {
     hintFailed: 'Kan ikke beregne et hint akkurat nå.',
     resignConfirm: 'Vil du gi opp partiet?',
+    chatSend: 'Send',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const nb: Traduction = {
     previous: 'Forrige trekk',
     list: 'Trekkliste',
     empty: 'Trekkene som spilles, vises her.',
+  },
+
+  appli: {
+    title: 'Android-appen',
+    download: 'Last ned appen',
+    upToDate: 'Oppdatert',
+    update: 'Oppdater',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const nb: Traduction = {
 
   learn: {
     title: 'Lær',
+    palierTitle: 'Trinnet ditt',
     ecouteTitle: 'Lytt til kurset',
     chapters: 'Kapitler',
     start: 'Begynn',
     resume: 'Fortsett',
     correct: 'Riktig!',
+    levels: {
+      beginner: 'Nybegynner',
+      intermediate: 'Middels',
+      advanced: 'Avansert',
+    },
   },
 
   train: {
@@ -464,17 +478,31 @@ export const nb: Traduction = {
 
   progress: {
     title: 'Bli bedre',
+    palier: 'Trinnet ditt',
+    palierBlurb: 'Det som koster flest poeng på ditt nivå, og motivene du overser.',
     levelTest: 'Nivåtest',
+    levelTestBlurb:
+      'Stillinger som blir vanskeligere eller lettere etter svarene dine. Til slutt et trinn og hva du bør øve på.',
     lessons: 'Veiledede leksjoner',
+    lessonsBlurb: 'Et brett, en stemme som forklarer hvert trekk, og ingenting er låst.',
     career: 'Karriere',
+    careerBlurb: 'Kapitler å klare, hvert med en leksjon, oppgaver og en duell.',
     puzzles: 'Sjakkoppgaver',
+    puzzlesBlurb: 'En stilling, ett trekk å finne. Vanskelighetsgraden følger deg.',
     daily: 'Dagens utfordring',
+    dailyBlurb: 'Samme stilling for alle på ditt nivå. Den neste kommer ved midnatt.',
     dailyDone: 'gjort',
   },
 
   level: {
     title: 'Nivåtest',
+    seeMyTier: 'Se trinnet mitt',
     missed: 'Bom',
+    yourTier: 'Trinnet ditt',
+  },
+
+  tier: {
+    title: 'Trinnet ditt',
   },
 
   elo: {
@@ -550,6 +578,9 @@ export const nb: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Noe gikk galt',
+    notFound: 'Denne siden finnes ikke',
+    backHome: 'Tilbake til forsiden',
     playAGame: 'Spill et parti',
   },
 
@@ -559,12 +590,15 @@ export const nb: Traduction = {
     title: 'Åpninger',
     whiteWins: 'Hvit',
     blackWins: 'Svart',
+    bandBeginner: 'Nybegynner',
   },
 
   friends: {
+    manyRequests: 'Venneforespørsler: {n}',
     decline: 'Avslå',
     timeControl: 'Betenkningstid',
     play: 'Spill',
+    online: 'På nett',
   },
 
   profile: {
@@ -575,10 +609,20 @@ export const nb: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Bare på denne enheten.',
+    channelInvitation: 'Invitasjoner til partier',
     channelFriends: 'Venner',
     channelCorrespondence: 'Korrespondanse',
     channelDailyChallenge: 'Dagens utfordring',
+    unsupported: 'Denne nettleseren kan ikke motta varsler.',
+    active: 'Denne enheten får varsler.',
+    whenWaiting: 'Når noen venter på deg',
     dailyChallenge: 'Dagens utfordring',
+    sendTest: 'Send en test',
+    stop: 'Slutt å motta dem',
+    blurb:
+      'Beskjed når en venn inviterer deg, og en påminnelse om dagens utfordring. Ingenting annet.',
+    enable: 'Slå på varsler',
   },
 
   settings: {
@@ -586,15 +630,18 @@ export const nb: Traduction = {
     subtitle: 'Alt gjelder med en gang og lagres i nettleseren din.',
     tabsLabel: 'Grupper av innstillinger',
     tabs: {
+      echiquier: 'Brett',
       son: 'Lyd og stemme',
       ia: 'KI-assistent',
       notifications: 'Varsler',
     },
     theme: 'Tema',
+    themeHint: 'Endrer stemningen i hele appen.',
     themes: {
       aurora: 'Mørkt',
       clair: 'Lyst',
     },
+    board: 'Brett',
     boardTexture: 'Felter',
     pieceSet: 'Brikkesett',
     display: 'Visning',
@@ -607,28 +654,39 @@ export const nb: Traduction = {
     white: 'hvit',
     black: 'svart',
     coordinates: 'Koordinater',
+    coordinatesHint: 'Bokstaver og tall langs brettkantene.',
     legalMoveHints: 'Lovlige trekk',
+    legalMoveHintsHint: 'Viser rutene den valgte brikken kan gå til.',
     safetyHints: 'Fargelegg trekkene etter fare',
     memo: 'Sjekkliste før hvert trekk',
     openingName: 'Åpningens navn under partiet',
     announceOpening: 'Si åpningen høyt',
+    announceOpeningHint: 'Treneren sier navnet hver gang det endres.',
     commentary: 'Kommentarmodus',
     commentaryPause: 'Vent til du har lest det',
     lastMoveHighlight: 'Marker siste trekk',
     notation: 'Trekknotasjon',
     whiteAlwaysBottom: 'Hvit alltid nederst',
     highlightCheck: 'Vis sjakk',
+    highlightCheckHint: 'Rødt skjær rundt den angrepne kongen.',
     premove: 'Forhåndstrekk',
+    premoveHint: 'Spill i motstanderens tur; trekket utføres så snart de har trukket.',
     evalBarInGame: 'Vurderingsstolpe under partiet',
+    evalBarInGameHint:
+      'Anbefales ikke: ser du vurderingen mens du spiller, lærer du ikke å vurdere selv.',
     animationSpeed: 'Animasjonshastighet',
     animationInstant: 'øyeblikkelig',
     effects: 'Visuelle effekter',
+    effectsHint: 'Demp effektene hvis appen hakker.',
     effectsHigh: 'Spektakulært',
     effectsLow: 'Ytelse',
     sound: 'Lyd og stemme',
     soundEffects: 'Lydeffekter',
+    soundEffectsHint: 'Ulik lyd for trekk, slag og sjakk.',
     haptics: 'Vibrasjon',
+    hapticsHint: 'Telefonen vibrerer ved trekk, slag og matt.',
     voiceEnabled: 'Opplest kommentar',
+    voiceEnabledHint: 'Treneren leser forklaringene høyt i leksjoner og analyse.',
     volume: 'Volum',
     speechEngine: 'Talemotor',
     engineNeural: 'Nevral stemme (anbefales)',
@@ -652,11 +710,15 @@ export const nb: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Se kartet',
+    hello: 'Hei {pseudo}',
+    startCareer: 'Start karrieren din',
     start: 'Begynn',
     analyseAGame: 'Analyser et parti',
   },
 
   chemin: {
+    tierUnknown: 'Trinnet ditt',
     daily: 'Dagens utfordring',
   },
 
@@ -685,6 +747,8 @@ export const nb: Traduction = {
     welcome: 'Velkommen, {pseudo}.',
     welcomeBack: 'Godt å se deg igjen, {pseudo}.',
     language: 'Språk',
+    notificationsTitle: 'Få beskjed når en venn inviterer deg',
+    notificationsEnable: 'Slå på varsler',
     errors: {
       usernameTaken: 'Brukernavnet er opptatt.',
       invalidCredentials: 'Feil brukernavn eller passord.',
@@ -698,6 +762,8 @@ export const nb: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Slå av trenerens stemme',
+    unmuteCoach: 'Slå på trenerens stemme',
     previous: 'Forrige',
     trapResume: 'Fortsett',
   },
@@ -708,8 +774,16 @@ export const nb: Traduction = {
     black: 'Svart',
   },
 
+  arena: {
+    soloTitle: 'Turnering mot datamaskinen',
+  },
+
   studies: {
     share: 'Del',
+  },
+
+  watch: {
+    seeWhoPlays: 'Se hvem som spiller',
   },
 
   tools: {
@@ -724,29 +798,62 @@ export const nb: Traduction = {
   misc: {
     readMore: 'Les mer',
     alsoIn: 'Også i {rubrique}',
+    exitFullscreen: 'Avslutt fullskjerm',
+    fullscreen: 'Fullskjerm',
     dailyQuest: 'Dagsoppdrag',
+    allQuestsDone: 'Alle dagens oppdrag er gjort. Det neste kommer ved midnatt.',
+    seeMyDay: 'Se dagen min',
     opponentThinking: 'Motstanderen tenker…',
     yourTurn: 'Din tur',
     whiteToMove: 'Hvit i trekket',
     blackToMove: 'Svart i trekket',
+    wonShort: 'vunnet',
+    noResult: 'uten resultat',
     chesscomHandle: 'navnet ditt på Chess.com',
   },
 
   quests: {
     left: 'Du har {n} oppdrag igjen i dag.',
     leftOne: 'Du har {n} oppdrag igjen i dag.',
+    daily: 'Løs dagens utfordring',
     dailyAction: 'Finn trekket',
     play: 'Spill et parti',
+    win: 'Vinn et parti',
+    threePuzzles: 'Løs 3 oppgaver på rad',
+    solvePuzzles: 'Løs oppgaver',
   },
 
   last: {
     readMore: 'Les mer',
+    installTitle: 'Installer Le Coup Parfait',
+    installBlurb: 'Et ikon på startskjermen, i fullskjerm. Uten noen appbutikk.',
+    notifyTitle: 'Få beskjed når en venn inviterer deg',
+    later: 'Senere',
+    askWhatToSee: 'Hva burde jeg ha sett?',
+    askWhatThreatens: 'Hva truer motstanderen med nå?',
+    askThePlan: 'Hva er planen herfra?',
+    askWhatToWatch: 'Hva må jeg passe på?',
+    muteCoach: 'Slå av trenerens stemme',
+    unmuteCoach: 'Slå på trenerens stemme',
+    board: 'Brett',
+    pointsCount: '{n} poeng',
     seeThePage: 'Se siden',
+    whyThisMove: 'Hvorfor dette trekket?',
+    replayMove: 'Spill trekket på nytt',
+    nowYourFriend: '{pseudo} er nå vennen din.',
+    friendRequests: 'Venneforespørsler: {n}',
+    online: 'På nett',
     gameInProgress: 'Pågående parti',
+    seeWhoPlays: 'Se hvem som spiller',
   },
 
   api: {
     passwordTooShort: 'Passordet er for kort (minst 8 tegn).',
+  },
+
+  niveaux: {
+    debutant: 'Nybegynner',
+    confirme: 'Avansert',
   },
 
   arbitrage: {
@@ -755,6 +862,7 @@ export const nb: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android-appen',
     installDesktop: 'Installer på datamaskinen',
     about: 'Om',
     admin: 'Administrasjon',
@@ -762,6 +870,7 @@ export const nb: Traduction = {
     analysis: 'Analyser et parti',
     learn: 'Lær',
     levelTest: 'Nivåtest',
+    tier: 'Trinnet ditt',
     career: 'Karriere',
     leaderboard: 'Rangliste',
     community: 'Fellesskap',
@@ -785,16 +894,39 @@ export const nb: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistikk',
     tournaments: 'Turneringer',
+    computerTournament: 'Turnering mot datamaskinen',
     vision: 'Brettsyn',
   },
 
   bits: {
+    challengeFrom: '{pseudo} utfordrer deg til et parti',
+    paste: 'Lim inn',
+    asImage: 'Bilde',
+    flip: 'Snu',
+    clear: 'Tøm',
+    remove: 'Fjern',
+    refresh: 'Oppdater',
+    chapter: 'Kapittel',
     undo: 'Angre',
+    options: 'Alternativer',
+    seeMyTier: 'Se trinnet mitt',
+    watch: 'Se på',
+    back: 'Tilbake',
+    startPosition: 'Utgangsstilling',
     nextMove: 'Neste trekk',
     toEnd: 'Slutt',
+    capturedPieces: 'Slåtte brikker',
+    send: 'Send',
+    goDeeper: 'Gå i dybden',
     load: 'Hent',
+    sections: 'Seksjoner',
     needsAccount: 'krever en konto',
+    invitation: 'Invitasjon',
+    giveUp: 'Gi opp',
+    reset: 'Tilbakestill',
     analyse: 'Analyser',
+    newRecord: 'Ny rekord!',
+    show: 'Vis',
     hide: 'Skjul',
   },
 
@@ -802,23 +934,51 @@ export const nb: Traduction = {
     doorLearn: 'Lær sjakk fra bunnen av',
     doorAnalyse: 'Analyser et parti',
     doorComputer: 'Spill mot datamaskinen',
+    createAccount: 'Opprett en konto',
     community: 'Fellesskap',
+    changeAvatar: 'Bytt avatar',
+    sendFailed: 'Sendingen mislyktes.',
+    askPlaceholder: 'Still spørsmålet ditt…',
+    levelBeginner: 'Nybegynner',
+    levelIntermediate: 'Middels',
+    levelAdvanced: 'Avansert',
     positionCopied: 'Stillingen er kopiert',
     copyFailed: 'Kan ikke kopiere',
+    searchPlayer: 'Søk etter en spiller…',
+    nobodyByThatName: 'Ingen med det navnet på listen.',
+    chapterDone: 'Kapitlet er fullført',
+    wellPlayed: 'Godt spilt',
+    hideOpening: 'Skjul navnet på åpningen',
+    won: 'vunnet',
+    lost: 'tapt',
+    drawn: 'remis',
+    noResult: 'uten resultat',
     white: 'Hvit',
     black: 'Svart',
+    engineCouldntPlay: 'Motoren kunne ikke trekke. Prøv igjen eller last siden på nytt.',
     seeYouSoon: 'Ses snart!',
+    installApp: 'Installer appen',
+    theOpponent: 'motstanderen',
+    theComputer: 'datamaskinen',
+    justNow: 'akkurat nå',
+    explorer: 'Utforskeren',
+    openingExplorer: 'Åpningsutforsker',
+    computerTournament: 'Turnering mot datamaskinen',
   },
 
   admin: {
     title: 'Administrasjon',
     tabTools: 'Verktøy',
+    announceSend: 'Send',
+    notFound: 'Denne siden finnes ikke',
     modeComputer: 'Mot datamaskinen',
     modeCorrespondence: 'Korrespondanse',
     paceRapid: 'Hurtigsjakk',
     paceClassical: 'Klassisk',
     puzzles: 'Sjakkoppgaver',
+    filterOnline: 'På nett',
     password: 'Passord',
+    onlineMeasure: 'På nett',
     white: 'Hvit',
     black: 'Svart',
   },

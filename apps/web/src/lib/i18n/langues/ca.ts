@@ -254,6 +254,7 @@ export const ca: Traduction = {
   live: {
     hintFailed: 'Ara mateix no es pot calcular cap pista.',
     resignConfirm: 'Vols abandonar la partida?',
+    chatSend: 'Enviar',
   },
 
   appariement: {
@@ -328,6 +329,13 @@ export const ca: Traduction = {
     previous: 'Jugada anterior',
     list: 'Llista de jugades',
     empty: 'Les jugades apareixeran aquí.',
+  },
+
+  appli: {
+    title: "L'aplicació Android",
+    download: "Baixar l'aplicació",
+    upToDate: 'Al dia',
+    update: 'Actualitzar',
   },
 
   game: {
@@ -447,11 +455,17 @@ export const ca: Traduction = {
 
   learn: {
     title: 'Aprendre',
+    palierTitle: 'El teu nivell',
     ecouteTitle: 'Escoltar el programa',
     chapters: 'Capítols',
     start: 'Començar',
     resume: 'Reprendre',
     correct: 'Correcte!',
+    levels: {
+      beginner: 'Principiant',
+      intermediate: 'Intermedi',
+      advanced: 'Avançat',
+    },
   },
 
   train: {
@@ -465,17 +479,31 @@ export const ca: Traduction = {
 
   progress: {
     title: 'Progressar',
+    palier: 'El teu nivell',
+    palierBlurb: "El que costa més punts al teu nivell i els motius que se t'escapen.",
     levelTest: 'Prova de nivell',
+    levelTestBlurb:
+      'Posicions més o menys difícils segons les teves respostes. Al final, un nivell i què cal treballar.',
     lessons: 'Lliçons guiades',
+    lessonsBlurb: 'Un tauler, una veu que explica cada jugada i res bloquejat.',
     career: 'Carrera',
+    careerBlurb: 'Capítols per superar, cadascun amb una lliçó, problemes i un duel.',
     puzzles: 'Problemes',
+    puzzlesBlurb: 'Una posició, una jugada per trobar. La dificultat segueix la teva.',
     daily: 'Repte del dia',
+    dailyBlurb: 'La mateixa posició per a tothom del teu nivell. La següent arriba a mitjanit.',
     dailyDone: 'fet',
   },
 
   level: {
     title: 'Prova de nivell',
+    seeMyTier: 'Veure el meu nivell',
     missed: 'Fallat',
+    yourTier: 'El teu nivell',
+  },
+
+  tier: {
+    title: 'El teu nivell',
   },
 
   elo: {
@@ -551,6 +579,9 @@ export const ca: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Alguna cosa ha fallat',
+    notFound: 'Aquesta pàgina no existeix',
+    backHome: "Tornar a l'inici",
     playAGame: 'Jugar una partida',
   },
 
@@ -560,12 +591,15 @@ export const ca: Traduction = {
     title: 'Obertures',
     whiteWins: 'Blanques',
     blackWins: 'Negres',
+    bandBeginner: 'Principiant',
   },
 
   friends: {
+    manyRequests: "Sol·licituds d'amistat: {n}",
     decline: 'Rebutjar',
     timeControl: 'Ritme de joc',
     play: 'Jugar',
+    online: 'En línia',
   },
 
   profile: {
@@ -576,10 +610,19 @@ export const ca: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Només en aquest dispositiu.',
+    channelInvitation: 'Invitacions a jugar',
     channelFriends: 'Amics',
     channelCorrespondence: 'Correspondència',
     channelDailyChallenge: 'Repte del dia',
+    unsupported: 'Aquest navegador no pot rebre notificacions.',
+    active: 'Aquest dispositiu rebrà avisos.',
+    whenWaiting: "Quan algú t'espera",
     dailyChallenge: 'Repte del dia',
+    sendTest: 'Enviar una prova',
+    stop: 'Deixar de rebre-les',
+    blurb: 'Un avís quan un amic et convida i un recordatori del repte del dia. Res més.',
+    enable: 'Activar les notificacions',
   },
 
   settings: {
@@ -587,15 +630,18 @@ export const ca: Traduction = {
     subtitle: "Tot s'aplica a l'instant i queda desat al navegador.",
     tabsLabel: "Grups d'ajustos",
     tabs: {
+      echiquier: 'Tauler',
       son: 'So i veu',
       ia: "Assistent d'IA",
       notifications: 'Notificacions',
     },
     theme: 'Tema',
+    themeHint: "Canvia l'ambient de tota l'aplicació.",
     themes: {
       aurora: 'Fosc',
       clair: 'Clar',
     },
+    board: 'Tauler',
     boardTexture: 'Caselles',
     pieceSet: 'Joc de peces',
     display: 'Visualització',
@@ -608,28 +654,40 @@ export const ca: Traduction = {
     white: 'blanques',
     black: 'negres',
     coordinates: 'Coordenades',
+    coordinatesHint: 'Lletres i números a les vores del tauler.',
     legalMoveHints: 'Jugades legals',
+    legalMoveHintsHint: 'Mostra les caselles on pot anar la peça triada.',
     safetyHints: 'Acolorir les jugades segons el perill',
     memo: 'Llista de comprovació abans de cada jugada',
     openingName: "Nom de l'obertura durant la partida",
     announceOpening: "Dir l'obertura en veu alta",
+    announceOpeningHint: "L'entrenador diu el nom cada cop que canvia.",
     commentary: 'Mode comentari',
     commentaryPause: 'Esperar que ho hagis llegit',
     lastMoveHighlight: 'Ressaltar l’última jugada',
     notation: 'Notació de les jugades',
     whiteAlwaysBottom: 'Blanques sempre a baix',
     highlightCheck: "Assenyalar l'escac",
+    highlightCheckHint: 'Halo vermell al voltant del rei atacat.',
     premove: 'Jugades anticipades',
+    premoveHint: 'Juga durant el torn del rival; la jugada surt tan bon punt hagi mogut.',
     evalBarInGame: "Barra d'avaluació durant la partida",
+    evalBarInGameHint:
+      "No recomanat: veure l'avaluació mentre jugues t'impedeix aprendre a avaluar.",
     animationSpeed: 'Velocitat de l’animació',
     animationInstant: 'instantània',
     effects: 'Efectes visuals',
+    effectsHint: 'Redueix els efectes si la interfície va a batzegades.',
     effectsHigh: 'Espectacular',
     effectsLow: 'Rendiment',
     sound: 'So i veu',
     soundEffects: 'Efectes de so',
+    soundEffectsHint: 'Un so diferent per a jugada, captura i escac.',
     haptics: 'Vibració',
+    hapticsHint: 'El telèfon vibra amb les jugades, les captures i el mat.',
     voiceEnabled: 'Comentaris parlats',
+    voiceEnabledHint:
+      "L'entrenador llegeix les explicacions en veu alta a les lliçons i a l'anàlisi.",
     volume: 'Volum',
     speechEngine: 'Motor de veu',
     engineNeural: 'Veu neuronal (recomanada)',
@@ -653,11 +711,15 @@ export const ca: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Veure el mapa',
+    hello: 'Hola, {pseudo}',
+    startCareer: 'Començar la teva carrera',
     start: 'Començar',
     analyseAGame: 'Analitzar una partida',
   },
 
   chemin: {
+    tierUnknown: 'El teu nivell',
     daily: 'Repte del dia',
   },
 
@@ -686,6 +748,8 @@ export const ca: Traduction = {
     welcome: 'Et donem la benvinguda, {pseudo}.',
     welcomeBack: 'Quina alegria tornar-te a veure, {pseudo}.',
     language: 'Idioma',
+    notificationsTitle: 'Rep un avís quan un amic et convidi',
+    notificationsEnable: 'Activar les notificacions',
     errors: {
       usernameTaken: 'Aquest nom d’usuari ja està agafat.',
       invalidCredentials: 'Nom d’usuari o contrasenya incorrectes.',
@@ -699,6 +763,8 @@ export const ca: Traduction = {
   },
 
   lesson: {
+    muteCoach: "Silenciar l'entrenador",
+    unmuteCoach: "Activar la veu de l'entrenador",
     previous: 'Anterior',
     trapResume: 'Reprendre',
   },
@@ -709,8 +775,16 @@ export const ca: Traduction = {
     black: 'Negres',
   },
 
+  arena: {
+    soloTitle: "Torneig contra l'ordinador",
+  },
+
   studies: {
     share: 'Compartir',
+  },
+
+  watch: {
+    seeWhoPlays: 'Veure qui juga',
   },
 
   tools: {
@@ -725,29 +799,63 @@ export const ca: Traduction = {
   misc: {
     readMore: 'Llegir més',
     alsoIn: 'També a {rubrique}',
+    exitFullscreen: 'Sortir de pantalla completa',
+    fullscreen: 'Pantalla completa',
     dailyQuest: 'Missió del dia',
+    allQuestsDone: 'Totes les missions del dia estan fetes. La següent arriba a mitjanit.',
+    seeMyDay: 'Veure el meu dia',
     opponentThinking: 'El rival està pensant…',
     yourTurn: 'Et toca',
     whiteToMove: 'Juguen blanques',
     blackToMove: 'Juguen negres',
+    wonShort: 'guanyada',
+    noResult: 'sense resultat',
     chesscomHandle: 'el teu usuari de Chess.com',
   },
 
   quests: {
     left: 'Avui et queden {n} missions.',
     leftOne: 'Avui et queda {n} missió.',
+    daily: 'Resoldre el repte del dia',
     dailyAction: 'Buscar la jugada',
     play: 'Jugar una partida',
+    win: 'Guanyar una partida',
+    threePuzzles: 'Resoldre 3 problemes seguits',
+    solvePuzzles: 'Resoldre problemes',
   },
 
   last: {
     readMore: 'Llegir més',
+    installTitle: 'Instal·lar Le Coup Parfait',
+    installBlurb:
+      "Una icona a la pantalla d'inici, a pantalla completa. Sense passar per cap botiga.",
+    notifyTitle: 'Rep un avís quan un amic et convidi',
+    later: 'Més tard',
+    askWhatToSee: "Què hauria d'haver vist?",
+    askWhatThreatens: 'Què amenaça ara el meu rival?',
+    askThePlan: "Quin és el pla a partir d'aquí?",
+    askWhatToWatch: "Amb què he d'anar amb compte?",
+    muteCoach: "Silenciar l'entrenador",
+    unmuteCoach: "Activar la veu de l'entrenador",
+    board: 'Tauler',
+    pointsCount: '{n} punts',
     seeThePage: 'Veure la pàgina',
+    whyThisMove: 'Per què aquesta jugada?',
+    replayMove: 'Repetir la jugada',
+    nowYourFriend: '{pseudo} i tu ja sou amics.',
+    friendRequests: "Sol·licituds d'amistat: {n}",
+    online: 'En línia',
     gameInProgress: 'Partida en curs',
+    seeWhoPlays: 'Veure qui juga',
   },
 
   api: {
     passwordTooShort: 'Contrasenya massa curta (8 caràcters com a mínim).',
+  },
+
+  niveaux: {
+    debutant: 'Principiant',
+    confirme: 'Avançat',
   },
 
   arbitrage: {
@@ -756,6 +864,7 @@ export const ca: Traduction = {
   },
 
   meta: {
+    androidApp: "L'aplicació Android",
     installDesktop: 'Instal·lar a l’ordinador',
     about: 'Quant a',
     admin: 'Administració',
@@ -763,6 +872,7 @@ export const ca: Traduction = {
     analysis: 'Analitzar una partida',
     learn: 'Aprendre',
     levelTest: 'Prova de nivell',
+    tier: 'El teu nivell',
     career: 'Carrera',
     leaderboard: 'Classificació',
     community: 'Comunitat',
@@ -786,16 +896,39 @@ export const ca: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Estadístiques',
     tournaments: 'Tornejos',
+    computerTournament: "Torneig contra l'ordinador",
     vision: 'Visió',
   },
 
   bits: {
+    challengeFrom: '{pseudo} et desafia a una partida',
+    paste: 'Enganxar',
+    asImage: 'Imatge',
+    flip: 'Girar',
+    clear: 'Buidar',
+    remove: 'Treure',
+    refresh: 'Actualitzar',
+    chapter: 'Capítol',
     undo: 'Desfer',
+    options: 'Opcions',
+    seeMyTier: 'Veure el meu nivell',
+    watch: 'Mirar',
+    back: 'Tornar',
+    startPosition: 'Posició inicial',
     nextMove: 'Jugada següent',
     toEnd: 'Final',
+    capturedPieces: 'Peces capturades',
+    send: 'Enviar',
+    goDeeper: 'Aprofundir',
     load: 'Carregar',
+    sections: 'Seccions',
     needsAccount: 'cal un compte',
+    invitation: 'Invitació',
+    giveUp: 'Rendir-se',
+    reset: 'Restablir',
     analyse: 'Analitzar',
+    newRecord: 'Nou rècord!',
+    show: 'Mostrar',
     hide: 'Amagar',
   },
 
@@ -803,23 +936,51 @@ export const ca: Traduction = {
     doorLearn: 'Aprendre escacs des de zero',
     doorAnalyse: 'Analitzar una partida',
     doorComputer: "Jugar contra l'ordinador",
+    createAccount: 'Crear un compte',
     community: 'Comunitat',
+    changeAvatar: "Canviar d'avatar",
+    sendFailed: "L'enviament ha fallat.",
+    askPlaceholder: 'Fes la teva pregunta…',
+    levelBeginner: 'Principiant',
+    levelIntermediate: 'Intermedi',
+    levelAdvanced: 'Avançat',
     positionCopied: 'Posició copiada',
     copyFailed: 'No es pot copiar',
+    searchPlayer: 'Cercar un jugador…',
+    nobodyByThatName: 'Ningú amb aquest nom al directori.',
+    chapterDone: 'Capítol acabat',
+    wellPlayed: 'Ben jugat',
+    hideOpening: "Amagar el nom de l'obertura",
+    won: 'guanyada',
+    lost: 'perduda',
+    drawn: 'taules',
+    noResult: 'sense resultat',
     white: 'Blanques',
     black: 'Negres',
+    engineCouldntPlay: 'El motor no ha pogut jugar. Torna-ho a provar o recarrega la pàgina.',
     seeYouSoon: 'Fins aviat!',
+    installApp: "Instal·lar l'aplicació",
+    theOpponent: 'el rival',
+    theComputer: "l'ordinador",
+    justNow: 'ara mateix',
+    explorer: "L'explorador",
+    openingExplorer: "Explorador d'obertures",
+    computerTournament: "Torneig contra l'ordinador",
   },
 
   admin: {
     title: 'Administració',
     tabTools: 'Eines',
+    announceSend: 'Enviar',
+    notFound: 'Aquesta pàgina no existeix',
     modeComputer: 'Contra l’ordinador',
     modeCorrespondence: 'Correspondència',
     paceRapid: 'Ràpida',
     paceClassical: 'Clàssica',
     puzzles: 'Problemes',
+    filterOnline: 'En línia',
     password: 'Contrasenya',
+    onlineMeasure: 'En línia',
     white: 'Blanques',
     black: 'Negres',
   },

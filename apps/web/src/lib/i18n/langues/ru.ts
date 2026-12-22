@@ -283,6 +283,7 @@ export const ru: Traduction = {
   live: {
     hintFailed: 'Сейчас не удаётся вычислить подсказку.',
     resignConfirm: 'Сдать партию?',
+    chatSend: 'Отправить',
   },
 
   appariement: {
@@ -357,6 +358,13 @@ export const ru: Traduction = {
     previous: 'Предыдущий ход',
     list: 'Список ходов',
     empty: 'Здесь появятся сделанные ходы.',
+  },
+
+  appli: {
+    title: 'Приложение для Android',
+    download: 'Скачать приложение',
+    upToDate: 'Обновлено',
+    update: 'Обновить',
   },
 
   game: {
@@ -521,6 +529,7 @@ export const ru: Traduction = {
   learn: {
     title: 'Учиться',
     subtitle: 'Уроки с сопровождением, в твоём темпе, с доской и голосом.',
+    palierTitle: 'Твоя ступень',
     ecouteTitle: 'Слушать курс',
     chapters: 'Главы',
     lessons: 'уроков',
@@ -555,17 +564,31 @@ export const ru: Traduction = {
 
   progress: {
     title: 'Прогресс',
+    palier: 'Твоя ступень',
+    palierBlurb: 'Что на твоём уровне стоит больше всего очков и какие приёмы ты пропускаешь.',
     levelTest: 'Тест уровня',
+    levelTestBlurb:
+      'Позиции сложнее или проще, смотря по ответам. В конце ступень и что тренировать.',
     lessons: 'Уроки с сопровождением',
+    lessonsBlurb: 'Доска, голос, который объясняет каждый ход, и ничего не закрыто.',
     career: 'Карьера',
+    careerBlurb: 'Главы, в каждой урок, задачи и поединок.',
     puzzles: 'Задачи',
+    puzzlesBlurb: 'Одна позиция, один ход. Сложность подстраивается под тебя.',
     daily: 'Задача дня',
+    dailyBlurb: 'Одна позиция для всех твоего уровня. Следующая появится в полночь.',
     dailyDone: 'готово',
   },
 
   level: {
     title: 'Тест уровня',
+    seeMyTier: 'Моя ступень',
     missed: 'Мимо',
+    yourTier: 'Твоя ступень',
+  },
+
+  tier: {
+    title: 'Твоя ступень',
   },
 
   elo: {
@@ -652,6 +675,9 @@ export const ru: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Что-то пошло не так',
+    notFound: 'Такой страницы нет',
+    backHome: 'На главную',
     playAGame: 'Сыграть партию',
   },
 
@@ -674,9 +700,11 @@ export const ru: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Заявки в друзья: {n}',
     decline: 'Отклонить',
     timeControl: 'Контроль времени',
     play: 'Играть',
+    online: 'В сети',
   },
 
   profile: {
@@ -703,10 +731,19 @@ export const ru: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Только на этом устройстве.',
+    channelInvitation: 'Приглашения в партию',
     channelFriends: 'Друзья',
     channelCorrespondence: 'По переписке',
     channelDailyChallenge: 'Задача дня',
+    unsupported: 'Этот браузер не может получать уведомления.',
+    active: 'Это устройство будет получать уведомления.',
+    whenWaiting: 'Когда тебя кто-то ждёт',
     dailyChallenge: 'Задача дня',
+    sendTest: 'Отправить проверку',
+    stop: 'Больше не получать',
+    blurb: 'Сообщим, когда друг зовёт играть, и напомним о задаче дня. Больше ничего.',
+    enable: 'Включить уведомления',
   },
 
   settings: {
@@ -722,6 +759,7 @@ export const ru: Traduction = {
     },
     appearance: 'Оформление',
     theme: 'Тема',
+    themeHint: 'Меняет настроение всего приложения.',
     themes: {
       aurora: 'Тёмная',
       clair: 'Светлая',
@@ -739,28 +777,38 @@ export const ru: Traduction = {
     white: 'белые',
     black: 'чёрные',
     coordinates: 'Показывать координаты',
+    coordinatesHint: 'Буквы и цифры по краям доски.',
     legalMoveHints: 'Показывать возможные ходы',
+    legalMoveHintsHint: 'Показывает, куда может пойти выбранная фигура.',
     safetyHints: 'Окрашивать ходы по опасности',
     memo: 'Памятка перед каждым ходом',
     openingName: 'Название дебюта во время партии',
     announceOpening: 'Называть дебют вслух',
+    announceOpeningHint: 'Тренер называет дебют, когда он меняется.',
     commentary: 'Режим комментариев',
     commentaryPause: 'Ждать, пока ты прочитаешь',
     lastMoveHighlight: 'Подсвечивать последний ход',
     notation: 'Запись ходов',
     whiteAlwaysBottom: 'Белые всегда внизу',
     highlightCheck: 'Показывать шах',
+    highlightCheckHint: 'Красное свечение вокруг атакованного короля.',
     premove: 'Разрешить предварительные ходы',
+    premoveHint: 'Ходи во время хода соперника: ход выполнится сразу после его.',
     evalBarInGame: 'Шкала оценки во время партии',
+    evalBarInGameHint: 'Не советуем: видя оценку, не научишься оценивать сам.',
     animationSpeed: 'Скорость анимации',
     animationInstant: 'мгновенно',
     effects: 'Визуальные эффекты',
+    effectsHint: 'Убавь эффекты, если интерфейс тормозит.',
     effectsHigh: 'Эффектные',
     effectsLow: 'Производительность',
     sound: 'Звук',
     soundEffects: 'Звуковые эффекты',
+    soundEffectsHint: 'Разные звуки для хода, взятия и шаха.',
     haptics: 'Вибрация',
+    hapticsHint: 'Телефон вибрирует при ходах, взятиях и мате.',
     voiceEnabled: 'Голосовой комментарий',
+    voiceEnabledHint: 'Тренер читает объяснения вслух в уроках и анализе.',
     volume: 'Громкость',
     speechEngine: 'Синтез речи',
     engineNeural: 'Нейронный голос (рекомендуется)',
@@ -784,11 +832,15 @@ export const ru: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Открыть карту',
+    hello: 'Привет, {pseudo}',
+    startCareer: 'Начать карьеру',
     start: 'Начать',
     analyseAGame: 'Разобрать партию',
   },
 
   chemin: {
+    tierUnknown: 'Твоя ступень',
     daily: 'Задача дня',
     streak: 'Серия',
   },
@@ -824,6 +876,8 @@ export const ru: Traduction = {
     welcome: 'Добро пожаловать, {pseudo}.',
     welcomeBack: 'С возвращением, {pseudo}.',
     language: 'Язык',
+    notificationsTitle: 'Узнавай, когда друг зовёт играть',
+    notificationsEnable: 'Включить уведомления',
     errors: {
       usernameTaken: 'Это имя уже занято.',
       invalidCredentials: 'Неверное имя пользователя или пароль.',
@@ -838,6 +892,8 @@ export const ru: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Выключить голос тренера',
+    unmuteCoach: 'Включить голос тренера',
     previous: 'Назад',
     nextLesson: 'Следующий урок',
     trapResume: 'Продолжить',
@@ -853,8 +909,16 @@ export const ru: Traduction = {
     black: 'Чёрные',
   },
 
+  arena: {
+    soloTitle: 'Турнир с компьютером',
+  },
+
   studies: {
     share: 'Поделиться',
+  },
+
+  watch: {
+    seeWhoPlays: 'Кто сейчас играет',
   },
 
   tools: {
@@ -869,11 +933,17 @@ export const ru: Traduction = {
   misc: {
     readMore: 'Читать дальше',
     alsoIn: 'Ещё в разделе «{rubrique}»',
+    exitFullscreen: 'Выйти из полноэкранного режима',
+    fullscreen: 'На весь экран',
     dailyQuest: 'Задание дня',
+    allQuestsDone: 'Все задания дня выполнены. Следующее появится в полночь.',
+    seeMyDay: 'Мой день',
     opponentThinking: 'Соперник думает…',
     yourTurn: 'Твой ход',
     whiteToMove: 'Ход белых',
     blackToMove: 'Ход чёрных',
+    wonShort: 'победа',
+    noResult: 'без результата',
     stopReading: 'Остановить чтение',
     chesscomHandle: 'твоё имя на Chess.com',
   },
@@ -881,15 +951,36 @@ export const ru: Traduction = {
   quests: {
     left: 'На сегодня осталось заданий: {n}.',
     leftOne: 'На сегодня осталось {n} задание.',
+    daily: 'Решить задачу дня',
     dailyAction: 'Найти ход',
     play: 'Сыграть партию',
+    win: 'Выиграть партию',
+    threePuzzles: 'Решить 3 задачи подряд',
+    solvePuzzles: 'Решать задачи',
   },
 
   last: {
     readMore: 'Читать дальше',
+    installTitle: 'Установить Le Coup Parfait',
+    installBlurb: 'Значок на главном экране, на весь экран. Без магазина приложений.',
+    notifyTitle: 'Узнавай, когда друг зовёт играть',
+    later: 'Позже',
+    askWhatToSee: 'Что нужно было увидеть?',
+    askWhatThreatens: 'Чем сейчас грозит соперник?',
+    askThePlan: 'Каков план отсюда?',
+    askWhatToWatch: 'Чего мне опасаться?',
+    muteCoach: 'Выключить голос тренера',
+    unmuteCoach: 'Включить голос тренера',
     board: 'Доска',
+    pointsCount: 'Очки: {n}',
     seeThePage: 'Открыть страницу',
+    whyThisMove: 'Почему этот ход?',
+    replayMove: 'Повторить ход',
+    nowYourFriend: '{pseudo} теперь у тебя в друзьях.',
+    friendRequests: 'Заявки в друзья: {n}',
+    online: 'В сети',
     gameInProgress: 'Текущая партия',
+    seeWhoPlays: 'Кто сейчас играет',
   },
 
   api: {
@@ -934,6 +1025,7 @@ export const ru: Traduction = {
   },
 
   meta: {
+    androidApp: 'Приложение для Android',
     installDesktop: 'Установить на компьютер',
     about: 'О проекте',
     admin: 'Администрирование',
@@ -941,6 +1033,7 @@ export const ru: Traduction = {
     analysis: 'Разобрать партию',
     learn: 'Учиться',
     levelTest: 'Тест уровня',
+    tier: 'Твоя ступень',
     career: 'Карьера',
     leaderboard: 'Рейтинг',
     community: 'Сообщество',
@@ -965,6 +1058,7 @@ export const ru: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Статистика',
     tournaments: 'Турниры',
+    computerTournament: 'Турнир с компьютером',
     vision: 'Видение доски',
   },
 
@@ -973,12 +1067,34 @@ export const ru: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} вызывает тебя на партию',
+    paste: 'Вставить',
+    asImage: 'Картинка',
+    flip: 'Перевернуть',
+    clear: 'Очистить',
+    remove: 'Убрать',
+    refresh: 'Обновить',
+    chapter: 'Глава',
     undo: 'Отменить',
+    options: 'Параметры',
+    seeMyTier: 'Моя ступень',
+    watch: 'Смотреть',
+    back: 'Назад',
+    startPosition: 'Начальная позиция',
     nextMove: 'Следующий ход',
     toEnd: 'Конец',
+    capturedPieces: 'Взятые фигуры',
+    send: 'Отправить',
+    goDeeper: 'Подробнее',
     load: 'Загрузить',
+    sections: 'Разделы',
     needsAccount: 'нужен аккаунт',
+    invitation: 'Приглашение',
+    giveUp: 'Сдаться',
+    reset: 'Сбросить',
     analyse: 'Анализ',
+    newRecord: 'Новый рекорд!',
+    show: 'Показать',
     hide: 'Скрыть',
   },
 
@@ -986,27 +1102,52 @@ export const ru: Traduction = {
     doorLearn: 'Научиться шахматам с нуля',
     doorAnalyse: 'Разобрать партию',
     doorComputer: 'Сыграть с компьютером',
+    createAccount: 'Создать аккаунт',
     community: 'Сообщество',
+    changeAvatar: 'Сменить аватар',
+    sendFailed: 'Не удалось отправить.',
+    askPlaceholder: 'Задай вопрос…',
     levelBeginner: 'Начинающий',
     levelIntermediate: 'Средний',
     levelAdvanced: 'Опытный',
     positionCopied: 'Позиция скопирована',
     copyFailed: 'Не удалось скопировать',
+    searchPlayer: 'Найти игрока…',
+    nobodyByThatName: 'В списке никого с таким именем.',
+    chapterDone: 'Глава пройдена',
+    wellPlayed: 'Отлично сыграно',
+    hideOpening: 'Скрыть название дебюта',
+    won: 'победа',
+    lost: 'поражение',
+    drawn: 'ничья',
+    noResult: 'без результата',
     white: 'Белые',
     black: 'Чёрные',
+    engineCouldntPlay: 'Движок не смог сделать ход. Попробуй ещё раз или обнови страницу.',
     seeYouSoon: 'До скорого!',
+    installApp: 'Установить приложение',
+    theOpponent: 'соперник',
+    theComputer: 'компьютер',
+    justNow: 'только что',
+    explorer: 'Обозреватель',
+    openingExplorer: 'Обозреватель дебютов',
+    computerTournament: 'Турнир с компьютером',
   },
 
   admin: {
     title: 'Администрирование',
     tabTools: 'Инструменты',
+    announceSend: 'Отправить',
+    notFound: 'Такой страницы нет',
     modeComputer: 'Против компьютера',
     modeCorrespondence: 'По переписке',
     paceRapid: 'Рапид',
     paceClassical: 'Классика',
     puzzles: 'Задачи',
     statusCheckmate: 'Мат',
+    filterOnline: 'В сети',
     password: 'Пароль',
+    onlineMeasure: 'В сети',
     white: 'Белые',
     black: 'Чёрные',
   },

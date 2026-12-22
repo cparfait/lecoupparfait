@@ -253,6 +253,7 @@ export const hy: Traduction = {
   live: {
     hintFailed: 'Այս պահին հնարավոր չէ հուշում հաշվարկել։',
     resignConfirm: 'Հանձնե՞լ պարտիան',
+    chatSend: 'Ուղարկել',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const hy: Traduction = {
     previous: 'Նախորդ քայլը',
     list: 'Քայլերի ցանկ',
     empty: 'Արված քայլերը կհայտնվեն այստեղ։',
+  },
+
+  appli: {
+    title: 'Android հավելվածը',
+    download: 'Ներբեռնել հավելվածը',
+    upToDate: 'Թարմացված է',
+    update: 'Թարմացնել',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const hy: Traduction = {
 
   learn: {
     title: 'Սովորել',
+    palierTitle: 'Քո աստիճանը',
     ecouteTitle: 'Լսել ծրագիրը',
     chapters: 'Գլուխներ',
     start: 'Սկսել',
     resume: 'Շարունակել',
     correct: 'Ճի՛շտ է',
+    levels: {
+      beginner: 'Սկսնակ',
+      intermediate: 'Միջին',
+      advanced: 'Առաջադեմ',
+    },
   },
 
   train: {
@@ -464,17 +478,30 @@ export const hy: Traduction = {
 
   progress: {
     title: 'Առաջադիմել',
+    palier: 'Քո աստիճանը',
+    palierBlurb: 'Ինչն է քո մակարդակում ամենաշատ միավոր խլում և որ մոտիվներն ես բաց թողնում։',
     levelTest: 'Մակարդակի թեստ',
+    levelTestBlurb: 'Դիրքեր՝ ավելի բարդ կամ հեշտ՝ ըստ պատասխանների։ Վերջում՝ աստիճան և ինչ մարզել։',
     lessons: 'Ուղղորդված դասեր',
+    lessonsBlurb: 'Տախտակ, ձայն, որը բացատրում է ամեն քայլ, և ոչինչ փակ չէ։',
     career: 'Կարիերա',
+    careerBlurb: 'Գլուխներ՝ ամեն մեկում դաս, խնդիրներ և մենամարտ։',
     puzzles: 'Խնդիրներ',
+    puzzlesBlurb: 'Մեկ դիրք, մեկ քայլ։ Բարդությունը հարմարվում է քեզ։',
     daily: 'Օրվա մարտահրավերը',
+    dailyBlurb: 'Նույն դիրքը քո մակարդակի բոլորի համար։ Հաջորդը կգա կեսգիշերին։',
     dailyDone: 'արված է',
   },
 
   level: {
     title: 'Մակարդակի թեստ',
+    seeMyTier: 'Տեսնել իմ աստիճանը',
     missed: 'Վրիպում',
+    yourTier: 'Քո աստիճանը',
+  },
+
+  tier: {
+    title: 'Քո աստիճանը',
   },
 
   elo: {
@@ -550,6 +577,9 @@ export const hy: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Ինչ-որ բան սխալ գնաց',
+    notFound: 'Այս էջը գոյություն չունի',
+    backHome: 'Վերադառնալ գլխավոր էջ',
     playAGame: 'Խաղալ պարտիա',
   },
 
@@ -559,12 +589,15 @@ export const hy: Traduction = {
     title: 'Սկզբնախաղեր',
     whiteWins: 'Սպիտակներ',
     blackWins: 'Սևեր',
+    bandBeginner: 'Սկսնակ',
   },
 
   friends: {
+    manyRequests: 'Ընկերության հայտեր՝ {n}',
     decline: 'Մերժել',
     timeControl: 'Ժամանակի հսկողություն',
     play: 'Խաղալ',
+    online: 'Առցանց',
   },
 
   profile: {
@@ -575,10 +608,20 @@ export const hy: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Միայն այս սարքում։',
+    channelInvitation: 'Խաղի հրավերներ',
     channelFriends: 'Ընկերներ',
     channelCorrespondence: 'Նամակագրական',
     channelDailyChallenge: 'Օրվա մարտահրավերը',
+    unsupported: 'Այս դիտարկիչը չի կարող ծանուցումներ ստանալ։',
+    active: 'Այս սարքը ծանուցումներ կստանա։',
+    whenWaiting: 'Երբ ինչ-որ մեկը սպասում է քեզ',
     dailyChallenge: 'Օրվա մարտահրավերը',
+    sendTest: 'Ուղարկել փորձ',
+    stop: 'Այլևս չստանալ',
+    blurb:
+      'Հաղորդում, երբ ընկերդ հրավիրում է խաղալու, և հիշեցում օրվա մարտահրավերի մասին։ Ուրիշ ոչինչ։',
+    enable: 'Միացնել ծանուցումները',
   },
 
   settings: {
@@ -586,15 +629,18 @@ export const hy: Traduction = {
     subtitle: 'Ամեն ինչ գործում է անմիջապես և պահվում է դիտարկիչում։',
     tabsLabel: 'Կարգավորումների խմբեր',
     tabs: {
+      echiquier: 'Տախտակ',
       son: 'Հնչյուն և ձայն',
       ia: 'ԱԲ օգնական',
       notifications: 'Ծանուցումներ',
     },
     theme: 'Ոճ',
+    themeHint: 'Փոխում է ամբողջ հավելվածի տրամադրությունը։',
     themes: {
       aurora: 'Մուգ',
       clair: 'Բաց',
     },
+    board: 'Տախտակ',
     boardTexture: 'Դաշտեր',
     pieceSet: 'Խաղաքարերի հավաքածու',
     display: 'Ցուցադրում',
@@ -607,28 +653,40 @@ export const hy: Traduction = {
     white: 'սպիտակներ',
     black: 'սևեր',
     coordinates: 'Կոորդինատներ',
+    coordinatesHint: 'Տառեր և թվեր տախտակի եզրերին։',
     legalMoveHints: 'Թույլատրելի քայլեր',
+    legalMoveHintsHint: 'Ցույց է տալիս, թե ուր կարող է գնալ ընտրված խաղաքարը։',
     safetyHints: 'Գունավորել քայլերն ըստ վտանգի',
     memo: 'Ստուգացանկ ամեն քայլից առաջ',
     openingName: 'Սկզբնախաղի անունը պարտիայի ընթացքում',
     announceOpening: 'Բարձրաձայն ասել սկզբնախաղը',
+    announceOpeningHint: 'Մարզիչն ասում է անունը, երբ այն փոխվում է։',
     commentary: 'Մեկնաբանության ռեժիմ',
     commentaryPause: 'Սպասել, մինչև կարդաս',
     lastMoveHighlight: 'Ընդգծել վերջին քայլը',
     notation: 'Քայլերի գրառում',
     whiteAlwaysBottom: 'Սպիտակները միշտ ներքևում',
     highlightCheck: 'Նշել շախը',
+    highlightCheckHint: 'Կարմիր լույս հարձակման տակ գտնվող արքայի շուրջ։',
     premove: 'Նախաքայլեր',
+    premoveHint: 'Խաղա մրցակցի հերթին. քո քայլը կկատարվի նրանից անմիջապես հետո։',
     evalBarInGame: 'Գնահատման սանդղակ պարտիայի ընթացքում',
+    evalBarInGameHint:
+      'Խորհուրդ չի տրվում. խաղալիս տեսնելով գնահատականը՝ ինքդ գնահատել չես սովորի։',
     animationSpeed: 'Շարժապատկերի արագություն',
     animationInstant: 'ակնթարթային',
     effects: 'Տեսողական էֆեկտներ',
+    effectsHint: 'Նվազեցրու էֆեկտները, եթե հավելվածը դանդաղում է։',
     effectsHigh: 'Տպավորիչ',
     effectsLow: 'Արագագործություն',
     sound: 'Հնչյուն և ձայն',
     soundEffects: 'Ձայնային էֆեկտներ',
+    soundEffectsHint: 'Տարբեր ձայներ քայլի, վերցնելու և շախի համար։',
     haptics: 'Թրթռում',
+    hapticsHint: 'Հեռախոսը թրթռում է քայլերի, վերցնելու և մատի ժամանակ։',
     voiceEnabled: 'Խոսակցական մեկնաբանություն',
+    voiceEnabledHint:
+      'Մարզիչը դասերում և վերլուծությունում բարձրաձայն կարդում է բացատրությունները։',
     volume: 'Ձայնի ուժգնություն',
     speechEngine: 'Խոսքի շարժիչ',
     engineNeural: 'Նեյրոնային ձայն (խորհուրդ է տրվում)',
@@ -652,11 +710,15 @@ export const hy: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Տեսնել քարտեզը',
+    hello: 'Բարև, {pseudo}',
+    startCareer: 'Սկսել կարիերան',
     start: 'Սկսել',
     analyseAGame: 'Վերլուծել պարտիա',
   },
 
   chemin: {
+    tierUnknown: 'Քո աստիճանը',
     daily: 'Օրվա մարտահրավերը',
   },
 
@@ -685,6 +747,8 @@ export const hy: Traduction = {
     welcome: 'Բարի գալուստ, {pseudo}։',
     welcomeBack: 'Ուրախ ենք նորից տեսնել քեզ, {pseudo}։',
     language: 'Լեզու',
+    notificationsTitle: 'Իմացիր, երբ ընկերդ հրավիրում է',
+    notificationsEnable: 'Միացնել ծանուցումները',
     errors: {
       usernameTaken: 'Այս օգտանունը զբաղված է։',
       invalidCredentials: 'Սխալ օգտանուն կամ գաղտնաբառ։',
@@ -698,6 +762,8 @@ export const hy: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Լռեցնել մարզիչին',
+    unmuteCoach: 'Միացնել մարզչի ձայնը',
     previous: 'Նախորդը',
     trapResume: 'Շարունակել',
   },
@@ -708,8 +774,16 @@ export const hy: Traduction = {
     black: 'Սևեր',
   },
 
+  arena: {
+    soloTitle: 'Մրցաշար համակարգչի դեմ',
+  },
+
   studies: {
     share: 'Կիսվել',
+  },
+
+  watch: {
+    seeWhoPlays: 'Տեսնել՝ ով է խաղում',
   },
 
   tools: {
@@ -724,29 +798,62 @@ export const hy: Traduction = {
   misc: {
     readMore: 'Կարդալ ավելին',
     alsoIn: 'Նաև՝ {rubrique}',
+    exitFullscreen: 'Փակել ամբողջ էկրանը',
+    fullscreen: 'Ամբողջ էկրան',
     dailyQuest: 'Օրվա առաջադրանք',
+    allQuestsDone: 'Օրվա բոլոր առաջադրանքները կատարված են։ Հաջորդը կգա կեսգիշերին։',
+    seeMyDay: 'Իմ օրը',
     opponentThinking: 'Մրցակիցը մտածում է…',
     yourTurn: 'Քո հերթն է',
     whiteToMove: 'Սպիտակների քայլն է',
     blackToMove: 'Սևերի քայլն է',
+    wonShort: 'հաղթանակ',
+    noResult: 'առանց արդյունքի',
     chesscomHandle: 'քո անունը Chess.com-ում',
   },
 
   quests: {
     left: 'Այսօր մնում է {n} առաջադրանք։',
     leftOne: 'Այսօր մնում է {n} առաջադրանք։',
+    daily: 'Լուծիր օրվա մարտահրավերը',
     dailyAction: 'Գտնել քայլը',
     play: 'Խաղալ պարտիա',
+    win: 'Հաղթիր պարտիայում',
+    threePuzzles: 'Լուծիր 3 խնդիր անընդմեջ',
+    solvePuzzles: 'Լուծիր խնդիրներ',
   },
 
   last: {
     readMore: 'Կարդալ ավելին',
+    installTitle: 'Տեղադրել Le Coup Parfait-ը',
+    installBlurb: 'Պատկերակ գլխավոր էկրանին, ամբողջ էկրանով։ Առանց հավելվածների խանութի։',
+    notifyTitle: 'Իմացիր, երբ ընկերդ հրավիրում է',
+    later: 'Ավելի ուշ',
+    askWhatToSee: 'Ի՞նչ պետք է տեսնեի',
+    askWhatThreatens: 'Ի՞նչ է սպառնում մրցակիցը հիմա',
+    askThePlan: 'Ո՞րն է պլանն այստեղից',
+    askWhatToWatch: 'Ինչի՞ց զգուշանամ',
+    muteCoach: 'Լռեցնել մարզիչին',
+    unmuteCoach: 'Միացնել մարզչի ձայնը',
+    board: 'Տախտակ',
+    pointsCount: '{n} միավոր',
     seeThePage: 'Տեսնել էջը',
+    whyThisMove: 'Ինչո՞ւ այս քայլը',
+    replayMove: 'Կրկնել քայլը',
+    nowYourFriend: '{pseudo}-ն այժմ քո ընկերն է։',
+    friendRequests: 'Ընկերության հայտեր՝ {n}',
+    online: 'Առցանց',
     gameInProgress: 'Ընթացիկ պարտիա',
+    seeWhoPlays: 'Տեսնել՝ ով է խաղում',
   },
 
   api: {
     passwordTooShort: 'Գաղտնաբառը շատ կարճ է (առնվազն 8 նիշ)։',
+  },
+
+  niveaux: {
+    debutant: 'Սկսնակ',
+    confirme: 'Առաջադեմ',
   },
 
   arbitrage: {
@@ -755,6 +862,7 @@ export const hy: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android հավելվածը',
     installDesktop: 'Տեղադրել համակարգչում',
     about: 'Մեր մասին',
     admin: 'Կառավարում',
@@ -762,6 +870,7 @@ export const hy: Traduction = {
     analysis: 'Վերլուծել պարտիա',
     learn: 'Սովորել',
     levelTest: 'Մակարդակի թեստ',
+    tier: 'Քո աստիճանը',
     career: 'Կարիերա',
     leaderboard: 'Վարկանիշային աղյուսակ',
     community: 'Համայնք',
@@ -785,16 +894,39 @@ export const hy: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Վիճակագրություն',
     tournaments: 'Մրցաշարեր',
+    computerTournament: 'Մրցաշար համակարգչի դեմ',
     vision: 'Տախտակի տեսողություն',
   },
 
   bits: {
+    challengeFrom: '{pseudo}-ն քեզ մարտահրավեր է նետում',
+    paste: 'Տեղադրել',
+    asImage: 'Պատկեր',
+    flip: 'Շրջել',
+    clear: 'Դատարկել',
+    remove: 'Հեռացնել',
+    refresh: 'Թարմացնել',
+    chapter: 'Գլուխ',
     undo: 'Հետարկել',
+    options: 'Ընտրանքներ',
+    seeMyTier: 'Տեսնել իմ աստիճանը',
+    watch: 'Դիտել',
+    back: 'Հետ',
+    startPosition: 'Սկզբնական դիրք',
     nextMove: 'Հաջորդ քայլը',
     toEnd: 'Վերջ',
+    capturedPieces: 'Վերցված խաղաքարեր',
+    send: 'Ուղարկել',
+    goDeeper: 'Խորանալ',
     load: 'Բեռնել',
+    sections: 'Բաժիններ',
     needsAccount: 'պահանջում է հաշիվ',
+    invitation: 'Հրավեր',
+    giveUp: 'Հանձնվել',
+    reset: 'Վերակայել',
     analyse: 'Վերլուծել',
+    newRecord: 'Նոր ռեկորդ։',
+    show: 'Ցույց տալ',
     hide: 'Թաքցնել',
   },
 
@@ -802,23 +934,51 @@ export const hy: Traduction = {
     doorLearn: 'Սովորիր շախմատ զրոյից',
     doorAnalyse: 'Վերլուծել պարտիա',
     doorComputer: 'Խաղա համակարգչի դեմ',
+    createAccount: 'Ստեղծել հաշիվ',
     community: 'Համայնք',
+    changeAvatar: 'Փոխել ավատարը',
+    sendFailed: 'Ուղարկումը ձախողվեց։',
+    askPlaceholder: 'Տուր քո հարցը…',
+    levelBeginner: 'Սկսնակ',
+    levelIntermediate: 'Միջին',
+    levelAdvanced: 'Առաջադեմ',
     positionCopied: 'Դիրքը պատճենված է',
     copyFailed: 'Հնարավոր չէ պատճենել',
+    searchPlayer: 'Փնտրել խաղացող…',
+    nobodyByThatName: 'Ցանկում այս անունով ոչ ոք չկա։',
+    chapterDone: 'Գլուխն ավարտված է',
+    wellPlayed: 'Լավ խաղացիր',
+    hideOpening: 'Թաքցնել սկզբնախաղի անունը',
+    won: 'հաղթանակ',
+    lost: 'պարտություն',
+    drawn: 'ոչ-ոքի',
+    noResult: 'առանց արդյունքի',
     white: 'Սպիտակներ',
     black: 'Սևեր',
+    engineCouldntPlay: 'Շարժիչը չկարողացավ քայլ անել։ Փորձիր նորից կամ վերաբեռնիր էջը։',
     seeYouSoon: 'Առայժմ։',
+    installApp: 'Տեղադրել հավելվածը',
+    theOpponent: 'մրցակիցը',
+    theComputer: 'համակարգիչը',
+    justNow: 'հենց նոր',
+    explorer: 'Հետազոտիչ',
+    openingExplorer: 'Սկզբնախաղերի հետազոտիչ',
+    computerTournament: 'Մրցաշար համակարգչի դեմ',
   },
 
   admin: {
     title: 'Կառավարում',
     tabTools: 'Գործիքներ',
+    announceSend: 'Ուղարկել',
+    notFound: 'Այս էջը գոյություն չունի',
     modeComputer: 'Համակարգչի դեմ',
     modeCorrespondence: 'Նամակագրական',
     paceRapid: 'Արագ',
     paceClassical: 'Դասական',
     puzzles: 'Խնդիրներ',
+    filterOnline: 'Առցանց',
     password: 'Գաղտնաբառ',
+    onlineMeasure: 'Առցանց',
     white: 'Սպիտակներ',
     black: 'Սևեր',
   },

@@ -252,6 +252,7 @@ export const az: Traduction = {
   live: {
     hintFailed: 'Hazırda ipucu hesablana bilmir.',
     resignConfirm: 'Partiyanı təslim edirsən?',
+    chatSend: 'Göndər',
   },
 
   appariement: {
@@ -326,6 +327,13 @@ export const az: Traduction = {
     previous: 'Əvvəlki gediş',
     list: 'Gedişlər siyahısı',
     empty: 'Oynanan gedişlər burada görünəcək.',
+  },
+
+  appli: {
+    title: 'Android tətbiqi',
+    download: 'Tətbiqi yüklə',
+    upToDate: 'Yenidir',
+    update: 'Yenilə',
   },
 
   game: {
@@ -445,11 +453,17 @@ export const az: Traduction = {
 
   learn: {
     title: 'Öyrən',
+    palierTitle: 'Sənin pillən',
     ecouteTitle: 'Proqramı dinlə',
     chapters: 'Fəsillər',
     start: 'Başla',
     resume: 'Davam et',
     correct: 'Düzdür!',
+    levels: {
+      beginner: 'Yeni başlayan',
+      intermediate: 'Orta',
+      advanced: 'İrəli',
+    },
   },
 
   train: {
@@ -463,17 +477,31 @@ export const az: Traduction = {
 
   progress: {
     title: 'İnkişaf et',
+    palier: 'Sənin pillən',
+    palierBlurb: 'Səviyyəndə ən çox xal itirən şeylər və gözündən qaçan motivlər.',
     levelTest: 'Səviyyə testi',
+    levelTestBlurb:
+      'Cavablarına görə çətinləşən və ya asanlaşan mövqelər. Sonda pillə və nəyi məşq etməli.',
     lessons: 'Bələdçili dərslər',
+    lessonsBlurb: 'Lövhə, hər gedişi izah edən səs və heç nə kilidli deyil.',
     career: 'Karyera',
+    careerBlurb: 'Keçiləcək fəsillər: hər birində dərs, tapşırıqlar və duel.',
     puzzles: 'Tapşırıqlar',
+    puzzlesBlurb: 'Bir mövqe, tapılacaq bir gediş. Çətinlik sənə uyğunlaşır.',
     daily: 'Günün çağırışı',
+    dailyBlurb: 'Səviyyəndəki hər kəs üçün eyni mövqe. Növbətisi gecə yarısı gəlir.',
     dailyDone: 'edildi',
   },
 
   level: {
     title: 'Səviyyə testi',
+    seeMyTier: 'Pilləmə bax',
     missed: 'Alınmadı',
+    yourTier: 'Sənin pillən',
+  },
+
+  tier: {
+    title: 'Sənin pillən',
   },
 
   elo: {
@@ -549,6 +577,9 @@ export const az: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Nəsə səhv getdi',
+    notFound: 'Belə səhifə yoxdur',
+    backHome: 'Ana səhifəyə qayıt',
     playAGame: 'Bir oyun oyna',
   },
 
@@ -558,12 +589,15 @@ export const az: Traduction = {
     title: 'Debütlər',
     whiteWins: 'Ağlar',
     blackWins: 'Qaralar',
+    bandBeginner: 'Yeni başlayan',
   },
 
   friends: {
+    manyRequests: 'Dostluq istəkləri: {n}',
     decline: 'Rədd et',
     timeControl: 'Vaxt nəzarəti',
     play: 'Oyna',
+    online: 'Onlayn',
   },
 
   profile: {
@@ -574,10 +608,19 @@ export const az: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Yalnız bu cihazda.',
+    channelInvitation: 'Oyun dəvətləri',
     channelFriends: 'Dostlar',
     channelCorrespondence: 'Yazışma',
     channelDailyChallenge: 'Günün çağırışı',
+    unsupported: 'Bu brauzer bildiriş ala bilmir.',
+    active: 'Bu cihaz bildiriş alacaq.',
+    whenWaiting: 'Kimsə səni gözləyəndə',
     dailyChallenge: 'Günün çağırışı',
+    sendTest: 'Sınaq göndər',
+    stop: 'Daha alma',
+    blurb: 'Dost səni oyuna dəvət edəndə xəbər və günün çağırışı barədə xatırlatma. Başqa heç nə.',
+    enable: 'Bildirişləri aç',
   },
 
   settings: {
@@ -585,15 +628,18 @@ export const az: Traduction = {
     subtitle: 'Hər şey dərhal tətbiq olunur və brauzerində saxlanılır.',
     tabsLabel: 'Ayar qrupları',
     tabs: {
+      echiquier: 'Lövhə',
       son: 'Səs və nitq',
       ia: 'Sİ köməkçisi',
       notifications: 'Bildirişlər',
     },
     theme: 'Mövzu',
+    themeHint: 'Bütün tətbiqin ovqatını dəyişir.',
     themes: {
       aurora: 'Tünd',
       clair: 'Açıq',
     },
+    board: 'Lövhə',
     boardTexture: 'Xanalar',
     pieceSet: 'Fiqur dəsti',
     display: 'Görünüş',
@@ -606,28 +652,39 @@ export const az: Traduction = {
     white: 'ağlar',
     black: 'qaralar',
     coordinates: 'Koordinatlar',
+    coordinatesHint: 'Lövhənin kənarlarında hərflər və rəqəmlər.',
     legalMoveHints: 'Mümkün gedişlər',
+    legalMoveHintsHint: 'Seçilmiş fiqurun gedə biləcəyi xanaları göstərir.',
     safetyHints: 'Gedişləri təhlükəyə görə rənglə',
     memo: 'Hər gedişdən əvvəl yoxlama siyahısı',
     openingName: 'Partiya zamanı debütün adı',
     announceOpening: 'Debütü səslə söylə',
+    announceOpeningHint: 'Məşqçi ad hər dəyişəndə onu deyir.',
     commentary: 'Şərh rejimi',
     commentaryPause: 'Oxuyana qədər gözlə',
     lastMoveHighlight: 'Son gedişi vurğula',
     notation: 'Gedişlərin yazılışı',
     whiteAlwaysBottom: 'Ağlar həmişə aşağıda',
     highlightCheck: 'Şahı göstər',
+    highlightCheckHint: 'Hücuma məruz qalan şahın ətrafında qırmızı işıq.',
     premove: 'Öncədən gedişlər',
+    premoveHint: 'Rəqibin növbəsində oyna; gedişin onunkundan dərhal sonra edilir.',
     evalBarInGame: 'Partiya zamanı qiymətləndirmə zolağı',
+    evalBarInGameHint:
+      'Tövsiyə olunmur: oynayarkən qiyməti görmək özün qiymətləndirməyi öyrənməyə mane olur.',
     animationSpeed: 'Animasiya sürəti',
     animationInstant: 'ani',
     effects: 'Vizual effektlər',
+    effectsHint: 'İnterfeys ləngiyirsə, effektləri azalt.',
     effectsHigh: 'Möhtəşəm',
     effectsLow: 'Performans',
     sound: 'Səs və nitq',
     soundEffects: 'Səs effektləri',
+    soundEffectsHint: 'Gediş, vurma və şah üçün fərqli səslər.',
     haptics: 'Vibrasiya',
+    hapticsHint: 'Telefon gedişdə, vurmada və matda titrəyir.',
     voiceEnabled: 'Səsli şərh',
+    voiceEnabledHint: 'Məşqçi dərslərdə və təhlildə izahlarını səslə oxuyur.',
     volume: 'Səs səviyyəsi',
     speechEngine: 'Nitq mühərriki',
     engineNeural: 'Neyron səs (tövsiyə olunur)',
@@ -651,11 +708,15 @@ export const az: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Xəritəyə bax',
+    hello: 'Salam, {pseudo}',
+    startCareer: 'Karyerana başla',
     start: 'Başla',
     analyseAGame: 'Oyunu təhlil et',
   },
 
   chemin: {
+    tierUnknown: 'Sənin pillən',
     daily: 'Günün çağırışı',
   },
 
@@ -684,6 +745,8 @@ export const az: Traduction = {
     welcome: 'Xoş gəldin, {pseudo}.',
     welcomeBack: 'Səni yenidən görmək xoşdur, {pseudo}.',
     language: 'Dil',
+    notificationsTitle: 'Dost səni dəvət edəndə xəbərin olsun',
+    notificationsEnable: 'Bildirişləri aç',
     errors: {
       usernameTaken: 'Bu istifadəçi adı tutulub.',
       invalidCredentials: 'İstifadəçi adı və ya parol səhvdir.',
@@ -697,6 +760,8 @@ export const az: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Məşqçini səssiz et',
+    unmuteCoach: 'Məşqçinin səsini aç',
     previous: 'Əvvəlki',
     trapResume: 'Davam et',
   },
@@ -707,8 +772,16 @@ export const az: Traduction = {
     black: 'Qaralar',
   },
 
+  arena: {
+    soloTitle: 'Kompüterə qarşı turnir',
+  },
+
   studies: {
     share: 'Paylaş',
+  },
+
+  watch: {
+    seeWhoPlays: 'Kimin oynadığına bax',
   },
 
   tools: {
@@ -723,29 +796,62 @@ export const az: Traduction = {
   misc: {
     readMore: 'Ardını oxu',
     alsoIn: 'Həmçinin: {rubrique}',
+    exitFullscreen: 'Tam ekrandan çıx',
+    fullscreen: 'Tam ekran',
     dailyQuest: 'Gündəlik tapşırıq',
+    allQuestsDone: 'Günün bütün missiyaları tamamdır. Növbətisi gecə yarısı gəlir.',
+    seeMyDay: 'Günümə bax',
     opponentThinking: 'Rəqib düşünür…',
     yourTurn: 'Sənin növbən',
     whiteToMove: 'Ağların gedişi',
     blackToMove: 'Qaraların gedişi',
+    wonShort: 'qələbə',
+    noResult: 'nəticəsiz',
     chesscomHandle: 'Chess.com adın',
   },
 
   quests: {
     left: 'Bu gün {n} tapşırığın qalıb.',
     leftOne: 'Bu gün {n} tapşırığın qalıb.',
+    daily: 'Günün çağırışını həll et',
     dailyAction: 'Gedişi tap',
     play: 'Bir oyun oyna',
+    win: 'Bir partiya qazan',
+    threePuzzles: 'Ardıcıl 3 tapşırıq həll et',
+    solvePuzzles: 'Tapşırıq həll et',
   },
 
   last: {
     readMore: 'Ardını oxu',
+    installTitle: 'Le Coup Parfait tətbiqini quraşdır',
+    installBlurb: 'Əsas ekranda ikon, tam ekran. Mağazaya ehtiyac yoxdur.',
+    notifyTitle: 'Dost səni dəvət edəndə xəbərin olsun',
+    later: 'Sonra',
+    askWhatToSee: 'Nəyi görməli idim?',
+    askWhatThreatens: 'Rəqibim indi nə ilə hədələyir?',
+    askThePlan: 'Buradan sonra plan nədir?',
+    askWhatToWatch: 'Nəyə diqqət etməliyəm?',
+    muteCoach: 'Məşqçini səssiz et',
+    unmuteCoach: 'Məşqçinin səsini aç',
+    board: 'Lövhə',
+    pointsCount: '{n} xal',
     seeThePage: 'Səhifəyə bax',
+    whyThisMove: 'Niyə bu gediş?',
+    replayMove: 'Gedişi yenidən oyna',
+    nowYourFriend: '{pseudo} indi dostundur.',
+    friendRequests: 'Dostluq istəkləri: {n}',
+    online: 'Onlayn',
     gameInProgress: 'Davam edən oyun',
+    seeWhoPlays: 'Kimin oynadığına bax',
   },
 
   api: {
     passwordTooShort: 'Parol çox qısadır (ən azı 8 simvol).',
+  },
+
+  niveaux: {
+    debutant: 'Yeni başlayan',
+    confirme: 'İrəli',
   },
 
   arbitrage: {
@@ -754,6 +860,7 @@ export const az: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android tətbiqi',
     installDesktop: 'Kompüterə quraşdır',
     about: 'Haqqında',
     admin: 'İdarəetmə',
@@ -761,6 +868,7 @@ export const az: Traduction = {
     analysis: 'Oyunu təhlil et',
     learn: 'Öyrən',
     levelTest: 'Səviyyə testi',
+    tier: 'Sənin pillən',
     career: 'Karyera',
     leaderboard: 'Reytinq cədvəli',
     community: 'İcma',
@@ -784,16 +892,39 @@ export const az: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistika',
     tournaments: 'Turnirlər',
+    computerTournament: 'Kompüterə qarşı turnir',
     vision: 'Lövhə görümü',
   },
 
   bits: {
+    challengeFrom: '{pseudo} səni partiyaya çağırır',
+    paste: 'Yapışdır',
+    asImage: 'Şəkil',
+    flip: 'Çevir',
+    clear: 'Boşalt',
+    remove: 'Sil',
+    refresh: 'Təzələ',
+    chapter: 'Fəsil',
     undo: 'Geri al',
+    options: 'Seçimlər',
+    seeMyTier: 'Pilləmə bax',
+    watch: 'İzlə',
+    back: 'Geri',
+    startPosition: 'Başlanğıc mövqe',
     nextMove: 'Növbəti gediş',
     toEnd: 'Son',
+    capturedPieces: 'Vurulan fiqurlar',
+    send: 'Göndər',
+    goDeeper: 'Dərinə get',
     load: 'Yüklə',
+    sections: 'Bölmələr',
     needsAccount: 'hesab tələb edir',
+    invitation: 'Dəvət',
+    giveUp: 'Təslim ol',
+    reset: 'Sıfırla',
     analyse: 'Təhlil et',
+    newRecord: 'Yeni rekord!',
+    show: 'Göstər',
     hide: 'Gizlət',
   },
 
@@ -801,23 +932,51 @@ export const az: Traduction = {
     doorLearn: 'Şahmatı sıfırdan öyrən',
     doorAnalyse: 'Oyunu təhlil et',
     doorComputer: 'Kompüterə qarşı oyna',
+    createAccount: 'Hesab yarat',
     community: 'İcma',
+    changeAvatar: 'Avatarı dəyiş',
+    sendFailed: 'Göndərmək alınmadı.',
+    askPlaceholder: 'Sualını ver…',
+    levelBeginner: 'Yeni başlayan',
+    levelIntermediate: 'Orta',
+    levelAdvanced: 'İrəli',
     positionCopied: 'Mövqe kopyalandı',
     copyFailed: 'Kopyalamaq olmur',
+    searchPlayer: 'Oyunçu axtar…',
+    nobodyByThatName: 'Siyahıda bu adda heç kim yoxdur.',
+    chapterDone: 'Fəsil tamamlandı',
+    wellPlayed: 'Yaxşı oynadın',
+    hideOpening: 'Debütün adını gizlət',
+    won: 'qələbə',
+    lost: 'məğlubiyyət',
+    drawn: 'heç-heçə',
+    noResult: 'nəticəsiz',
     white: 'Ağlar',
     black: 'Qaralar',
+    engineCouldntPlay: 'Mühərrik gediş edə bilmədi. Yenidən cəhd et və ya səhifəni təzələ.',
     seeYouSoon: 'Tezliklə görüşərik!',
+    installApp: 'Tətbiqi quraşdır',
+    theOpponent: 'rəqib',
+    theComputer: 'kompüter',
+    justNow: 'indicə',
+    explorer: 'Tədqiqatçı',
+    openingExplorer: 'Debüt tədqiqatçısı',
+    computerTournament: 'Kompüterə qarşı turnir',
   },
 
   admin: {
     title: 'İdarəetmə',
     tabTools: 'Alətlər',
+    announceSend: 'Göndər',
+    notFound: 'Belə səhifə yoxdur',
     modeComputer: 'Kompüterə qarşı',
     modeCorrespondence: 'Yazışma',
     paceRapid: 'Rapid',
     paceClassical: 'Klassik',
     puzzles: 'Tapşırıqlar',
+    filterOnline: 'Onlayn',
     password: 'Parol',
+    onlineMeasure: 'Onlayn',
     white: 'Ağlar',
     black: 'Qaralar',
   },

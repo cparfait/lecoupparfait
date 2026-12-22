@@ -253,6 +253,7 @@ export const bg: Traduction = {
   live: {
     hintFailed: 'В момента не може да се изчисли подсказка.',
     resignConfirm: 'Да предадеш ли партията?',
+    chatSend: 'Изпрати',
   },
 
   appariement: {
@@ -328,6 +329,13 @@ export const bg: Traduction = {
     previous: 'Предишен ход',
     list: 'Списък с ходове',
     empty: 'Изиграните ходове ще се появят тук.',
+  },
+
+  appli: {
+    title: 'Приложението за Android',
+    download: 'Изтегли приложението',
+    upToDate: 'Обновено',
+    update: 'Обнови',
   },
 
   game: {
@@ -447,11 +455,17 @@ export const bg: Traduction = {
 
   learn: {
     title: 'Учи',
+    palierTitle: 'Твоето стъпало',
     ecouteTitle: 'Слушай програмата',
     chapters: 'Глави',
     start: 'Започни',
     resume: 'Продължи',
     correct: 'Правилно!',
+    levels: {
+      beginner: 'Начинаещ',
+      intermediate: 'Среден',
+      advanced: 'Напреднал',
+    },
   },
 
   train: {
@@ -465,17 +479,31 @@ export const bg: Traduction = {
 
   progress: {
     title: 'Напредвай',
+    palier: 'Твоето стъпало',
+    palierBlurb: 'Какво струва най-много точки на твоето ниво и кои мотиви пропускаш.',
     levelTest: 'Тест за ниво',
+    levelTestBlurb:
+      'Позиции, по-трудни или по-лесни според отговорите ти. Накрая стъпало и какво да упражняваш.',
     lessons: 'Уроци с насоки',
+    lessonsBlurb: 'Дъска, глас, който обяснява всеки ход, и нищо не е заключено.',
     career: 'Кариера',
+    careerBlurb: 'Глави за преминаване, всяка с урок, задачи и двубой.',
     puzzles: 'Задачи',
+    puzzlesBlurb: 'Една позиция, един ход. Трудността следва теб.',
     daily: 'Предизвикателство на деня',
+    dailyBlurb: 'Една и съща позиция за всички на твоето ниво. Следващата идва в полунощ.',
     dailyDone: 'готово',
   },
 
   level: {
     title: 'Тест за ниво',
+    seeMyTier: 'Виж моето стъпало',
     missed: 'Пропуск',
+    yourTier: 'Твоето стъпало',
+  },
+
+  tier: {
+    title: 'Твоето стъпало',
   },
 
   elo: {
@@ -551,6 +579,9 @@ export const bg: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Нещо се обърка',
+    notFound: 'Тази страница не съществува',
+    backHome: 'Обратно към началото',
     playAGame: 'Изиграй партия',
   },
 
@@ -560,12 +591,15 @@ export const bg: Traduction = {
     title: 'Дебюти',
     whiteWins: 'Белите',
     blackWins: 'Черните',
+    bandBeginner: 'Начинаещ',
   },
 
   friends: {
+    manyRequests: 'Покани за приятелство: {n}',
     decline: 'Откажи',
     timeControl: 'Контрола на времето',
     play: 'Играй',
+    online: 'На линия',
   },
 
   profile: {
@@ -576,10 +610,20 @@ export const bg: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Само на това устройство.',
+    channelInvitation: 'Покани за игра',
     channelFriends: 'Приятели',
     channelCorrespondence: 'Кореспонденция',
     channelDailyChallenge: 'Предизвикателство на деня',
+    unsupported: 'Този браузър не може да получава известия.',
+    active: 'Това устройство ще получава известия.',
+    whenWaiting: 'Когато някой те чака',
     dailyChallenge: 'Предизвикателство на деня',
+    sendTest: 'Изпрати проба',
+    stop: 'Спри получаването',
+    blurb:
+      'Съобщение, когато приятел те покани, и напомняне за предизвикателството на деня. Нищо друго.',
+    enable: 'Включи известията',
   },
 
   settings: {
@@ -587,15 +631,18 @@ export const bg: Traduction = {
     subtitle: 'Всичко важи веднага и се пази в браузъра ти.',
     tabsLabel: 'Групи настройки',
     tabs: {
+      echiquier: 'Дъска',
       son: 'Звук и глас',
       ia: 'AI помощник',
       notifications: 'Известия',
     },
     theme: 'Тема',
+    themeHint: 'Променя настроението на цялото приложение.',
     themes: {
       aurora: 'Тъмна',
       clair: 'Светла',
     },
+    board: 'Дъска',
     boardTexture: 'Полета',
     pieceSet: 'Комплект фигури',
     display: 'Показване',
@@ -608,28 +655,38 @@ export const bg: Traduction = {
     white: 'с белите',
     black: 'с черните',
     coordinates: 'Координати',
+    coordinatesHint: 'Букви и цифри по краищата на дъската.',
     legalMoveHints: 'Възможни ходове',
+    legalMoveHintsHint: 'Показва полетата, на които може да отиде избраната фигура.',
     safetyHints: 'Оцветявай ходовете според опасността',
     memo: 'Списък за проверка преди всеки ход',
     openingName: 'Име на дебюта по време на партията',
     announceOpening: 'Казвай дебюта на глас',
+    announceOpeningHint: 'Треньорът казва името при всяка промяна.',
     commentary: 'Режим с коментари',
     commentaryPause: 'Изчакай да прочетеш',
     lastMoveHighlight: 'Открои последния ход',
     notation: 'Запис на ходовете',
     whiteAlwaysBottom: 'Белите винаги долу',
     highlightCheck: 'Показвай шаха',
+    highlightCheckHint: 'Червено сияние около атакувания цар.',
     premove: 'Предварителни ходове',
+    premoveHint: 'Играй по време на хода на противника; твоят ход идва веднага след неговия.',
     evalBarInGame: 'Лента за оценка по време на партията',
+    evalBarInGameHint: 'Не се препоръчва: ако виждаш оценката, няма да се научиш да преценяваш.',
     animationSpeed: 'Скорост на анимацията',
     animationInstant: 'мигновено',
     effects: 'Визуални ефекти',
+    effectsHint: 'Намали ефектите, ако интерфейсът засича.',
     effectsHigh: 'Зрелищно',
     effectsLow: 'Производителност',
     sound: 'Звук и глас',
     soundEffects: 'Звукови ефекти',
+    soundEffectsHint: 'Различен звук за ход, вземане и шах.',
     haptics: 'Вибрация',
+    hapticsHint: 'Телефонът вибрира при ход, вземане и мат.',
     voiceEnabled: 'Гласов коментар',
+    voiceEnabledHint: 'Треньорът чете обясненията си на глас в уроците и анализа.',
     volume: 'Сила на звука',
     speechEngine: 'Гласов модул',
     engineNeural: 'Невронен глас (препоръчан)',
@@ -653,11 +710,15 @@ export const bg: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Виж картата',
+    hello: 'Здравей, {pseudo}',
+    startCareer: 'Започни кариерата си',
     start: 'Започни',
     analyseAGame: 'Анализирай партия',
   },
 
   chemin: {
+    tierUnknown: 'Твоето стъпало',
     daily: 'Предизвикателство на деня',
   },
 
@@ -686,6 +747,8 @@ export const bg: Traduction = {
     welcome: 'Добре дошли, {pseudo}.',
     welcomeBack: 'Радваме се да те видим отново, {pseudo}.',
     language: 'Език',
+    notificationsTitle: 'Разбери, когато приятел те покани',
+    notificationsEnable: 'Включи известията',
     errors: {
       usernameTaken: 'Това потребителско име е заето.',
       invalidCredentials: 'Грешно потребителско име или парола.',
@@ -699,6 +762,8 @@ export const bg: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Заглуши треньора',
+    unmuteCoach: 'Включи гласа на треньора',
     previous: 'Предишно',
     trapResume: 'Продължи',
   },
@@ -709,8 +774,16 @@ export const bg: Traduction = {
     black: 'Черните',
   },
 
+  arena: {
+    soloTitle: 'Турнир срещу компютъра',
+  },
+
   studies: {
     share: 'Сподели',
+  },
+
+  watch: {
+    seeWhoPlays: 'Виж кой играе',
   },
 
   tools: {
@@ -725,29 +798,62 @@ export const bg: Traduction = {
   misc: {
     readMore: 'Прочети още',
     alsoIn: 'Още в {rubrique}',
+    exitFullscreen: 'Изход от цял екран',
+    fullscreen: 'Цял екран',
     dailyQuest: 'Мисия за деня',
+    allQuestsDone: 'Всички мисии за деня са изпълнени. Следващата идва в полунощ.',
+    seeMyDay: 'Моят ден',
     opponentThinking: 'Противникът мисли…',
     yourTurn: 'Ти си на ход',
     whiteToMove: 'Белите са на ход',
     blackToMove: 'Черните са на ход',
+    wonShort: 'победа',
+    noResult: 'без резултат',
     chesscomHandle: 'името ти в Chess.com',
   },
 
   quests: {
     left: 'Оставащи мисии днес: {n}.',
     leftOne: 'Днес ти остава {n} мисия.',
+    daily: 'Реши предизвикателството на деня',
     dailyAction: 'Намери хода',
     play: 'Изиграй партия',
+    win: 'Спечели партия',
+    threePuzzles: 'Реши 3 задачи подред',
+    solvePuzzles: 'Решавай задачи',
   },
 
   last: {
     readMore: 'Прочети още',
+    installTitle: 'Инсталирай Le Coup Parfait',
+    installBlurb: 'Икона на началния екран, на цял екран. Без магазин за приложения.',
+    notifyTitle: 'Разбери, когато приятел те покани',
+    later: 'По-късно',
+    askWhatToSee: 'Какво трябваше да видя?',
+    askWhatThreatens: 'С какво заплашва противникът сега?',
+    askThePlan: 'Какъв е планът оттук?',
+    askWhatToWatch: 'За какво да внимавам?',
+    muteCoach: 'Заглуши треньора',
+    unmuteCoach: 'Включи гласа на треньора',
+    board: 'Дъска',
+    pointsCount: '{n} точки',
     seeThePage: 'Виж страницата',
+    whyThisMove: 'Защо този ход?',
+    replayMove: 'Повтори хода',
+    nowYourFriend: '{pseudo} вече е сред приятелите ти.',
+    friendRequests: 'Покани за приятелство: {n}',
+    online: 'На линия',
     gameInProgress: 'Текуща партия',
+    seeWhoPlays: 'Виж кой играе',
   },
 
   api: {
     passwordTooShort: 'Паролата е твърде кратка (поне 8 знака).',
+  },
+
+  niveaux: {
+    debutant: 'Начинаещ',
+    confirme: 'Напреднал',
   },
 
   arbitrage: {
@@ -756,6 +862,7 @@ export const bg: Traduction = {
   },
 
   meta: {
+    androidApp: 'Приложението за Android',
     installDesktop: 'Инсталирай на компютъра',
     about: 'За приложението',
     admin: 'Администрация',
@@ -763,6 +870,7 @@ export const bg: Traduction = {
     analysis: 'Анализирай партия',
     learn: 'Учи',
     levelTest: 'Тест за ниво',
+    tier: 'Твоето стъпало',
     career: 'Кариера',
     leaderboard: 'Класация',
     community: 'Общност',
@@ -786,16 +894,39 @@ export const bg: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Статистика',
     tournaments: 'Турнири',
+    computerTournament: 'Турнир срещу компютъра',
     vision: 'Виждане на дъската',
   },
 
   bits: {
+    challengeFrom: '{pseudo} те предизвиква на партия',
+    paste: 'Постави',
+    asImage: 'Изображение',
+    flip: 'Обърни',
+    clear: 'Изпразни',
+    remove: 'Премахни',
+    refresh: 'Опресни',
+    chapter: 'Глава',
     undo: 'Отмени',
+    options: 'Опции',
+    seeMyTier: 'Виж моето стъпало',
+    watch: 'Гледай',
+    back: 'Назад',
+    startPosition: 'Начална позиция',
     nextMove: 'Следващ ход',
     toEnd: 'Край',
+    capturedPieces: 'Взети фигури',
+    send: 'Изпрати',
+    goDeeper: 'Научи повече',
     load: 'Зареди',
+    sections: 'Раздели',
     needsAccount: 'изисква профил',
+    invitation: 'Покана',
+    giveUp: 'Откажи се',
+    reset: 'Нулирай',
     analyse: 'Анализирай',
+    newRecord: 'Нов рекорд!',
+    show: 'Покажи',
     hide: 'Скрий',
   },
 
@@ -803,23 +934,51 @@ export const bg: Traduction = {
     doorLearn: 'Научи шахмат от нулата',
     doorAnalyse: 'Анализирай партия',
     doorComputer: 'Играй срещу компютъра',
+    createAccount: 'Създай профил',
     community: 'Общност',
+    changeAvatar: 'Смени аватара',
+    sendFailed: 'Изпращането не успя.',
+    askPlaceholder: 'Задай въпроса си…',
+    levelBeginner: 'Начинаещ',
+    levelIntermediate: 'Среден',
+    levelAdvanced: 'Напреднал',
     positionCopied: 'Позицията е копирана',
     copyFailed: 'Не може да се копира',
+    searchPlayer: 'Търси играч…',
+    nobodyByThatName: 'Няма никого с това име.',
+    chapterDone: 'Главата е завършена',
+    wellPlayed: 'Добре изиграно',
+    hideOpening: 'Скрий името на дебюта',
+    won: 'победа',
+    lost: 'загуба',
+    drawn: 'реми',
+    noResult: 'без резултат',
     white: 'Белите',
     black: 'Черните',
+    engineCouldntPlay: 'Програмата не можа да изиграе ход. Опитай пак или презареди страницата.',
     seeYouSoon: 'До скоро!',
+    installApp: 'Инсталирай приложението',
+    theOpponent: 'противникът',
+    theComputer: 'компютърът',
+    justNow: 'току-що',
+    explorer: 'Изследователят',
+    openingExplorer: 'Изследовател на дебюти',
+    computerTournament: 'Турнир срещу компютъра',
   },
 
   admin: {
     title: 'Администрация',
     tabTools: 'Инструменти',
+    announceSend: 'Изпрати',
+    notFound: 'Тази страница не съществува',
     modeComputer: 'Срещу компютъра',
     modeCorrespondence: 'Кореспонденция',
     paceRapid: 'Ускорен',
     paceClassical: 'Класически',
     puzzles: 'Задачи',
+    filterOnline: 'На линия',
     password: 'Парола',
+    onlineMeasure: 'На линия',
     white: 'Белите',
     black: 'Черните',
   },

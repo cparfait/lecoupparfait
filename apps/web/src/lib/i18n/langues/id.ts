@@ -255,6 +255,7 @@ export const id: Traduction = {
   live: {
     hintFailed: 'Petunjuk tidak dapat dihitung saat ini.',
     resignConfirm: 'Menyerah di partai ini?',
+    chatSend: 'Kirim',
   },
 
   appariement: {
@@ -330,6 +331,13 @@ export const id: Traduction = {
     previous: 'Langkah sebelumnya',
     list: 'Daftar langkah',
     empty: 'Langkah yang dimainkan akan muncul di sini.',
+  },
+
+  appli: {
+    title: 'Aplikasi Android',
+    download: 'Unduh aplikasi',
+    upToDate: 'Terbaru',
+    update: 'Perbarui',
   },
 
   game: {
@@ -449,11 +457,17 @@ export const id: Traduction = {
 
   learn: {
     title: 'Belajar',
+    palierTitle: 'Tingkatmu',
     ecouteTitle: 'Dengarkan programnya',
     chapters: 'Bab',
     start: 'Mulai',
     resume: 'Lanjutkan',
     correct: 'Benar!',
+    levels: {
+      beginner: 'Pemula',
+      intermediate: 'Menengah',
+      advanced: 'Mahir',
+    },
   },
 
   train: {
@@ -467,17 +481,31 @@ export const id: Traduction = {
 
   progress: {
     title: 'Berkembang',
+    palier: 'Tingkatmu',
+    palierBlurb: 'Yang paling banyak menghabiskan poin di levelmu dan pola yang kamu lewatkan.',
     levelTest: 'Tes level',
+    levelTestBlurb:
+      'Posisi yang makin sulit atau mudah sesuai jawabanmu. Di akhir, tingkat dan apa yang perlu dilatih.',
     lessons: 'Pelajaran terpandu',
+    lessonsBlurb: 'Papan, suara yang menjelaskan tiap langkah, dan tidak ada yang terkunci.',
     career: 'Karier',
+    careerBlurb: 'Bab untuk dilewati, masing-masing dengan pelajaran, teka-teki, dan duel.',
     puzzles: 'Teka-teki',
+    puzzlesBlurb: 'Satu posisi, satu langkah untuk ditemukan. Kesulitannya mengikutimu.',
     daily: 'Tantangan harian',
+    dailyBlurb: 'Posisi yang sama untuk semua di levelmu. Berikutnya datang tengah malam.',
     dailyDone: 'selesai',
   },
 
   level: {
     title: 'Tes level',
+    seeMyTier: 'Lihat tingkatku',
     missed: 'Meleset',
+    yourTier: 'Tingkatmu',
+  },
+
+  tier: {
+    title: 'Tingkatmu',
   },
 
   elo: {
@@ -553,6 +581,9 @@ export const id: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Ada yang salah',
+    notFound: 'Halaman ini tidak ada',
+    backHome: 'Kembali ke beranda',
     playAGame: 'Main satu partai',
   },
 
@@ -562,12 +593,15 @@ export const id: Traduction = {
     title: 'Pembukaan',
     whiteWins: 'Putih',
     blackWins: 'Hitam',
+    bandBeginner: 'Pemula',
   },
 
   friends: {
+    manyRequests: '{n} permintaan pertemanan',
     decline: 'Tolak',
     timeControl: 'Kontrol waktu',
     play: 'Main',
+    online: 'Daring',
   },
 
   profile: {
@@ -578,10 +612,19 @@ export const id: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Hanya di perangkat ini.',
+    channelInvitation: 'Undangan bermain',
     channelFriends: 'Teman',
     channelCorrespondence: 'Korespondensi',
     channelDailyChallenge: 'Tantangan harian',
+    unsupported: 'Peramban ini tidak bisa menerima notifikasi.',
+    active: 'Perangkat ini akan diberi tahu.',
+    whenWaiting: 'Saat ada yang menunggumu',
     dailyChallenge: 'Tantangan harian',
+    sendTest: 'Kirim uji coba',
+    stop: 'Berhenti menerima',
+    blurb: 'Kabar saat teman mengundangmu dan pengingat tantangan harian. Tidak ada yang lain.',
+    enable: 'Nyalakan notifikasi',
   },
 
   settings: {
@@ -589,15 +632,18 @@ export const id: Traduction = {
     subtitle: 'Semua langsung berlaku dan tersimpan di perambanmu.',
     tabsLabel: 'Kelompok pengaturan',
     tabs: {
+      echiquier: 'Papan',
       son: 'Bunyi dan suara',
       ia: 'Asisten AI',
       notifications: 'Notifikasi',
     },
     theme: 'Tema',
+    themeHint: 'Mengubah suasana seluruh aplikasi.',
     themes: {
       aurora: 'Gelap',
       clair: 'Terang',
     },
+    board: 'Papan',
     boardTexture: 'Petak',
     pieceSet: 'Set buah catur',
     display: 'Tampilan',
@@ -610,28 +656,39 @@ export const id: Traduction = {
     white: 'putih',
     black: 'hitam',
     coordinates: 'Koordinat',
+    coordinatesHint: 'Huruf dan angka di tepi papan.',
     legalMoveHints: 'Langkah legal',
+    legalMoveHintsHint: 'Menampilkan petak yang bisa dituju buah terpilih.',
     safetyHints: 'Warnai langkah menurut bahaya',
     memo: 'Daftar periksa sebelum tiap langkah',
     openingName: 'Nama pembukaan selama partai',
     announceOpening: 'Ucapkan nama pembukaan',
+    announceOpeningHint: 'Pelatih menyebut namanya setiap kali berubah.',
     commentary: 'Mode komentar',
     commentaryPause: 'Tunggu sampai kamu selesai membaca',
     lastMoveHighlight: 'Sorot langkah terakhir',
     notation: 'Notasi langkah',
     whiteAlwaysBottom: 'Putih selalu di bawah',
     highlightCheck: 'Tandai skak',
+    highlightCheckHint: 'Cahaya merah di sekitar raja yang diserang.',
     premove: 'Pralangkah',
+    premoveHint: 'Mainkan saat giliran lawan; langkahmu dijalankan begitu ia selesai.',
     evalBarInGame: 'Bilah evaluasi selama partai',
+    evalBarInGameHint:
+      'Tidak disarankan: melihat evaluasi saat bermain membuatmu tidak belajar menilai sendiri.',
     animationSpeed: 'Kecepatan animasi',
     animationInstant: 'seketika',
     effects: 'Efek visual',
+    effectsHint: 'Kurangi efek jika tampilan tersendat.',
     effectsHigh: 'Spektakuler',
     effectsLow: 'Performa',
     sound: 'Bunyi dan suara',
     soundEffects: 'Efek suara',
+    soundEffectsHint: 'Suara berbeda untuk langkah, tangkapan, dan skak.',
     haptics: 'Getaran',
+    hapticsHint: 'Ponselmu bergetar saat langkah, tangkapan, dan skakmat.',
     voiceEnabled: 'Komentar lisan',
+    voiceEnabledHint: 'Pelatih membacakan penjelasannya di pelajaran dan analisis.',
     volume: 'Volume',
     speechEngine: 'Mesin suara',
     engineNeural: 'Suara neural (disarankan)',
@@ -655,11 +712,15 @@ export const id: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Lihat peta',
+    hello: 'Halo {pseudo}',
+    startCareer: 'Mulai kariermu',
     start: 'Mulai',
     analyseAGame: 'Analisis partai',
   },
 
   chemin: {
+    tierUnknown: 'Tingkatmu',
     daily: 'Tantangan harian',
   },
 
@@ -688,6 +749,8 @@ export const id: Traduction = {
     welcome: 'Selamat datang, {pseudo}.',
     welcomeBack: 'Senang bertemu lagi, {pseudo}.',
     language: 'Bahasa',
+    notificationsTitle: 'Dapatkan kabar saat teman mengundangmu',
+    notificationsEnable: 'Nyalakan notifikasi',
     errors: {
       usernameTaken: 'Nama pengguna itu sudah dipakai.',
       invalidCredentials: 'Nama pengguna atau kata sandi salah.',
@@ -701,6 +764,8 @@ export const id: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Bisukan pelatih',
+    unmuteCoach: 'Nyalakan suara pelatih',
     previous: 'Sebelumnya',
     trapResume: 'Lanjutkan',
   },
@@ -711,8 +776,16 @@ export const id: Traduction = {
     black: 'Hitam',
   },
 
+  arena: {
+    soloTitle: 'Turnamen melawan komputer',
+  },
+
   studies: {
     share: 'Bagikan',
+  },
+
+  watch: {
+    seeWhoPlays: 'Lihat siapa yang bermain',
   },
 
   tools: {
@@ -727,29 +800,62 @@ export const id: Traduction = {
   misc: {
     readMore: 'Baca selengkapnya',
     alsoIn: 'Juga di {rubrique}',
+    exitFullscreen: 'Keluar dari layar penuh',
+    fullscreen: 'Layar penuh',
     dailyQuest: 'Misi harian',
+    allQuestsDone: 'Semua misi hari ini selesai. Berikutnya datang tengah malam.',
+    seeMyDay: 'Lihat hariku',
     opponentThinking: 'Lawanmu sedang berpikir…',
     yourTurn: 'Giliranmu',
     whiteToMove: 'Giliran Putih',
     blackToMove: 'Giliran Hitam',
+    wonShort: 'menang',
+    noResult: 'tanpa hasil',
     chesscomHandle: 'namamu di Chess.com',
   },
 
   quests: {
     left: 'Sisa {n} misi hari ini.',
     leftOne: 'Sisa {n} misi hari ini.',
+    daily: 'Pecahkan tantangan harian',
     dailyAction: 'Cari langkahnya',
     play: 'Main satu partai',
+    win: 'Menangkan satu partai',
+    threePuzzles: '3 teka-teki beruntun',
+    solvePuzzles: 'Pecahkan teka-teki',
   },
 
   last: {
     readMore: 'Baca selengkapnya',
+    installTitle: 'Pasang Le Coup Parfait',
+    installBlurb: 'Ikon di layar utama, layar penuh. Tanpa toko aplikasi.',
+    notifyTitle: 'Dapatkan kabar saat teman mengundangmu',
+    later: 'Nanti',
+    askWhatToSee: 'Apa yang seharusnya kulihat?',
+    askWhatThreatens: 'Apa ancaman lawanku sekarang?',
+    askThePlan: 'Apa rencananya dari sini?',
+    askWhatToWatch: 'Apa yang harus kuwaspadai?',
+    muteCoach: 'Bisukan pelatih',
+    unmuteCoach: 'Nyalakan suara pelatih',
+    board: 'Papan',
+    pointsCount: '{n} poin',
     seeThePage: 'Lihat halaman',
+    whyThisMove: 'Mengapa langkah ini?',
+    replayMove: 'Ulangi langkah',
+    nowYourFriend: '{pseudo} kini temanmu.',
+    friendRequests: '{n} permintaan pertemanan',
+    online: 'Daring',
     gameInProgress: 'Partai berlangsung',
+    seeWhoPlays: 'Lihat siapa yang bermain',
   },
 
   api: {
     passwordTooShort: 'Kata sandi terlalu pendek (minimal 8 karakter).',
+  },
+
+  niveaux: {
+    debutant: 'Pemula',
+    confirme: 'Mahir',
   },
 
   arbitrage: {
@@ -758,6 +864,7 @@ export const id: Traduction = {
   },
 
   meta: {
+    androidApp: 'Aplikasi Android',
     installDesktop: 'Pasang di komputer',
     about: 'Tentang',
     admin: 'Administrasi',
@@ -765,6 +872,7 @@ export const id: Traduction = {
     analysis: 'Analisis partai',
     learn: 'Belajar',
     levelTest: 'Tes level',
+    tier: 'Tingkatmu',
     career: 'Karier',
     leaderboard: 'Papan peringkat',
     community: 'Komunitas',
@@ -788,16 +896,39 @@ export const id: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistik',
     tournaments: 'Turnamen',
+    computerTournament: 'Turnamen melawan komputer',
     vision: 'Visi papan',
   },
 
   bits: {
+    challengeFrom: '{pseudo} menantangmu bermain',
+    paste: 'Tempel',
+    asImage: 'Gambar',
+    flip: 'Balik',
+    clear: 'Kosongkan',
+    remove: 'Hapus',
+    refresh: 'Segarkan',
+    chapter: 'Bab',
     undo: 'Urungkan',
+    options: 'Opsi',
+    seeMyTier: 'Lihat tingkatku',
+    watch: 'Tonton',
+    back: 'Kembali',
+    startPosition: 'Posisi awal',
     nextMove: 'Langkah berikutnya',
     toEnd: 'Akhir',
+    capturedPieces: 'Buah yang ditangkap',
+    send: 'Kirim',
+    goDeeper: 'Dalami',
     load: 'Muat',
+    sections: 'Bagian',
     needsAccount: 'perlu akun',
+    invitation: 'Undangan',
+    giveUp: 'Menyerah',
+    reset: 'Atur ulang',
     analyse: 'Analisis',
+    newRecord: 'Rekor baru!',
+    show: 'Tampilkan',
     hide: 'Sembunyikan',
   },
 
@@ -805,23 +936,51 @@ export const id: Traduction = {
     doorLearn: 'Belajar catur dari nol',
     doorAnalyse: 'Analisis partai',
     doorComputer: 'Main melawan komputer',
+    createAccount: 'Buat akun',
     community: 'Komunitas',
+    changeAvatar: 'Ganti avatar',
+    sendFailed: 'Pengiriman gagal.',
+    askPlaceholder: 'Ajukan pertanyaanmu…',
+    levelBeginner: 'Pemula',
+    levelIntermediate: 'Menengah',
+    levelAdvanced: 'Mahir',
     positionCopied: 'Posisi disalin',
     copyFailed: 'Tidak bisa menyalin',
+    searchPlayer: 'Cari pemain…',
+    nobodyByThatName: 'Tidak ada yang bernama itu di direktori.',
+    chapterDone: 'Bab selesai',
+    wellPlayed: 'Bagus sekali',
+    hideOpening: 'Sembunyikan nama pembukaan',
+    won: 'menang',
+    lost: 'kalah',
+    drawn: 'remis',
+    noResult: 'tanpa hasil',
     white: 'Putih',
     black: 'Hitam',
+    engineCouldntPlay: 'Mesin tidak bisa melangkah. Coba lagi atau muat ulang halaman.',
     seeYouSoon: 'Sampai jumpa!',
+    installApp: 'Pasang aplikasi',
+    theOpponent: 'lawan',
+    theComputer: 'komputer',
+    justNow: 'baru saja',
+    explorer: 'Penjelajah',
+    openingExplorer: 'Penjelajah pembukaan',
+    computerTournament: 'Turnamen melawan komputer',
   },
 
   admin: {
     title: 'Administrasi',
     tabTools: 'Alat',
+    announceSend: 'Kirim',
+    notFound: 'Halaman ini tidak ada',
     modeComputer: 'Melawan komputer',
     modeCorrespondence: 'Korespondensi',
     paceRapid: 'Cepat',
     paceClassical: 'Klasik',
     puzzles: 'Teka-teki',
+    filterOnline: 'Daring',
     password: 'Kata sandi',
+    onlineMeasure: 'Daring',
     white: 'Putih',
     black: 'Hitam',
   },

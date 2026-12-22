@@ -255,6 +255,7 @@ export const fi: Traduction = {
   live: {
     hintFailed: 'Vihjettä ei voi laskea juuri nyt.',
     resignConfirm: 'Luovutatko pelin?',
+    chatSend: 'Lähetä',
   },
 
   appariement: {
@@ -330,6 +331,13 @@ export const fi: Traduction = {
     previous: 'Edellinen siirto',
     list: 'Siirtoluettelo',
     empty: 'Pelatut siirrot näkyvät täällä.',
+  },
+
+  appli: {
+    title: 'Android-sovellus',
+    download: 'Lataa sovellus',
+    upToDate: 'Ajan tasalla',
+    update: 'Päivitä',
   },
 
   game: {
@@ -449,11 +457,17 @@ export const fi: Traduction = {
 
   learn: {
     title: 'Opi',
+    palierTitle: 'Tasosi',
     ecouteTitle: 'Kuuntele ohjelma',
     chapters: 'Luvut',
     start: 'Aloita',
     resume: 'Jatka',
     correct: 'Oikein!',
+    levels: {
+      beginner: 'Aloittelija',
+      intermediate: 'Keskitaso',
+      advanced: 'Edistynyt',
+    },
   },
 
   train: {
@@ -467,17 +481,32 @@ export const fi: Traduction = {
 
   progress: {
     title: 'Kehity',
+    palier: 'Tasosi',
+    palierBlurb:
+      'Mikä maksaa tasollasi eniten pisteitä ja mitkä kuviot jäävät sinulta huomaamatta.',
     levelTest: 'Tasotesti',
+    levelTestBlurb:
+      'Asemia, jotka vaikeutuvat tai helpottuvat vastaustesi mukaan. Lopuksi taso ja harjoiteltavaa.',
     lessons: 'Ohjatut oppitunnit',
+    lessonsBlurb: 'Lauta, ääni, joka selittää joka siirron, eikä mitään ole lukittu.',
     career: 'Ura',
+    careerBlurb: 'Lukuja läpäistäväksi: jokaisessa oppitunti, tehtäviä ja kaksintaistelu.',
     puzzles: 'Tehtävät',
+    puzzlesBlurb: 'Yksi asema, yksi siirto löydettäväksi. Vaikeus seuraa sinua.',
     daily: 'Päivän haaste',
+    dailyBlurb: 'Sama asema kaikille tasollasi. Seuraava tulee keskiyöllä.',
     dailyDone: 'tehty',
   },
 
   level: {
     title: 'Tasotesti',
+    seeMyTier: 'Katso tasoni',
     missed: 'Ohi',
+    yourTier: 'Tasosi',
+  },
+
+  tier: {
+    title: 'Tasosi',
   },
 
   elo: {
@@ -553,6 +582,9 @@ export const fi: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Jokin meni pieleen',
+    notFound: 'Tätä sivua ei ole',
+    backHome: 'Takaisin etusivulle',
     playAGame: 'Pelaa peli',
   },
 
@@ -562,12 +594,15 @@ export const fi: Traduction = {
     title: 'Avaukset',
     whiteWins: 'Valkea',
     blackWins: 'Musta',
+    bandBeginner: 'Aloittelija',
   },
 
   friends: {
+    manyRequests: 'Kaveripyyntöjä: {n}',
     decline: 'Hylkää',
     timeControl: 'Miettimisaika',
     play: 'Pelaa',
+    online: 'Paikalla',
   },
 
   profile: {
@@ -578,10 +613,19 @@ export const fi: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Vain tällä laitteella.',
+    channelInvitation: 'Pelikutsut',
     channelFriends: 'Ystävät',
     channelCorrespondence: 'Kirjeshakki',
     channelDailyChallenge: 'Päivän haaste',
+    unsupported: 'Tämä selain ei voi vastaanottaa ilmoituksia.',
+    active: 'Tämä laite saa ilmoituksia.',
+    whenWaiting: 'Kun joku odottaa sinua',
     dailyChallenge: 'Päivän haaste',
+    sendTest: 'Lähetä testi',
+    stop: 'Lopeta ilmoitukset',
+    blurb: 'Viesti, kun ystävä kutsuu pelaamaan, ja muistutus päivän haasteesta. Ei muuta.',
+    enable: 'Ota ilmoitukset käyttöön',
   },
 
   settings: {
@@ -589,15 +633,18 @@ export const fi: Traduction = {
     subtitle: 'Kaikki tulee voimaan heti ja tallentuu selaimeesi.',
     tabsLabel: 'Asetusryhmät',
     tabs: {
+      echiquier: 'Lauta',
       son: 'Ääni ja puhe',
       ia: 'Tekoälyavustaja',
       notifications: 'Ilmoitukset',
     },
     theme: 'Teema',
+    themeHint: 'Muuttaa koko sovelluksen tunnelmaa.',
     themes: {
       aurora: 'Tumma',
       clair: 'Vaalea',
     },
+    board: 'Lauta',
     boardTexture: 'Ruudut',
     pieceSet: 'Nappulat',
     display: 'Näyttö',
@@ -610,28 +657,38 @@ export const fi: Traduction = {
     white: 'valkea',
     black: 'musta',
     coordinates: 'Koordinaatit',
+    coordinatesHint: 'Kirjaimet ja numerot laudan reunoilla.',
     legalMoveHints: 'Sallitut siirrot',
+    legalMoveHintsHint: 'Näyttää ruudut, joihin valittu nappula voi siirtyä.',
     safetyHints: 'Väritä siirrot vaaran mukaan',
     memo: 'Tarkistuslista ennen joka siirtoa',
     openingName: 'Avauksen nimi pelin aikana',
     announceOpening: 'Sano avaus ääneen',
+    announceOpeningHint: 'Valmentaja sanoo nimen aina, kun se vaihtuu.',
     commentary: 'Kommenttitila',
     commentaryPause: 'Odota, kunnes olet lukenut',
     lastMoveHighlight: 'Korosta viimeisin siirto',
     notation: 'Siirtojen merkintä',
     whiteAlwaysBottom: 'Valkea aina alhaalla',
     highlightCheck: 'Näytä shakki',
+    highlightCheckHint: 'Punainen hehku uhatun kuninkaan ympärillä.',
     premove: 'Ennakkosiirrot',
+    premoveHint: 'Siirrä vastustajan vuorolla; siirtosi tehdään heti hänen jälkeensä.',
     evalBarInGame: 'Arviopalkki pelin aikana',
+    evalBarInGameHint: 'Ei suositella: jos näet arvion pelatessasi, et opi arvioimaan itse.',
     animationSpeed: 'Animaation nopeus',
     animationInstant: 'välitön',
     effects: 'Visuaaliset tehosteet',
+    effectsHint: 'Vähennä tehosteita, jos sovellus nykii.',
     effectsHigh: 'Näyttävä',
     effectsLow: 'Suorituskyky',
     sound: 'Ääni ja puhe',
     soundEffects: 'Äänitehosteet',
+    soundEffectsHint: 'Eri ääni siirrolle, lyönnille ja shakille.',
     haptics: 'Värinä',
+    hapticsHint: 'Puhelin värisee siirroista, lyönneistä ja matista.',
     voiceEnabled: 'Puhutut kommentit',
+    voiceEnabledHint: 'Valmentaja lukee selityksensä ääneen oppitunneilla ja analyysissä.',
     volume: 'Äänenvoimakkuus',
     speechEngine: 'Puhemoottori',
     engineNeural: 'Neuroääni (suositus)',
@@ -655,11 +712,15 @@ export const fi: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Katso kartta',
+    hello: 'Hei {pseudo}',
+    startCareer: 'Aloita urasi',
     start: 'Aloita',
     analyseAGame: 'Analysoi peli',
   },
 
   chemin: {
+    tierUnknown: 'Tasosi',
     daily: 'Päivän haaste',
   },
 
@@ -688,6 +749,8 @@ export const fi: Traduction = {
     welcome: 'Tervetuloa, {pseudo}.',
     welcomeBack: 'Mukava nähdä taas, {pseudo}.',
     language: 'Kieli',
+    notificationsTitle: 'Saa tieto, kun ystävä kutsuu',
+    notificationsEnable: 'Ota ilmoitukset käyttöön',
     errors: {
       usernameTaken: 'Käyttäjänimi on varattu.',
       invalidCredentials: 'Väärä käyttäjänimi tai salasana.',
@@ -701,6 +764,8 @@ export const fi: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Mykistä valmentaja',
+    unmuteCoach: 'Valmentajan ääni päälle',
     previous: 'Edellinen',
     trapResume: 'Jatka',
   },
@@ -711,8 +776,16 @@ export const fi: Traduction = {
     black: 'Musta',
   },
 
+  arena: {
+    soloTitle: 'Turnaus tietokonetta vastaan',
+  },
+
   studies: {
     share: 'Jaa',
+  },
+
+  watch: {
+    seeWhoPlays: 'Katso, ketkä pelaavat',
   },
 
   tools: {
@@ -727,29 +800,62 @@ export const fi: Traduction = {
   misc: {
     readMore: 'Lue lisää',
     alsoIn: 'Myös osiossa {rubrique}',
+    exitFullscreen: 'Poistu koko näytöstä',
+    fullscreen: 'Koko näyttö',
     dailyQuest: 'Päivän tehtävä',
+    allQuestsDone: 'Kaikki päivän tehtävät on tehty. Seuraava tulee keskiyöllä.',
+    seeMyDay: 'Oma päiväni',
     opponentThinking: 'Vastustaja miettii…',
     yourTurn: 'Sinun vuorosi',
     whiteToMove: 'Valkean vuoro',
     blackToMove: 'Mustan vuoro',
+    wonShort: 'voitto',
+    noResult: 'ei tulosta',
     chesscomHandle: 'nimesi palvelussa Chess.com',
   },
 
   quests: {
     left: 'Tänään on jäljellä {n} tehtävää.',
     leftOne: 'Tänään on jäljellä {n} tehtävä.',
+    daily: 'Ratkaise päivän haaste',
     dailyAction: 'Etsi siirto',
     play: 'Pelaa peli',
+    win: 'Voita peli',
+    threePuzzles: 'Ratkaise 3 tehtävää putkeen',
+    solvePuzzles: 'Ratkaise tehtäviä',
   },
 
   last: {
     readMore: 'Lue lisää',
+    installTitle: 'Asenna Le Coup Parfait',
+    installBlurb: 'Kuvake aloitusnäytöllä, koko näyttö. Ilman sovelluskauppaa.',
+    notifyTitle: 'Saa tieto, kun ystävä kutsuu',
+    later: 'Myöhemmin',
+    askWhatToSee: 'Mitä minun olisi pitänyt nähdä?',
+    askWhatThreatens: 'Mitä vastustaja uhkaa nyt?',
+    askThePlan: 'Mikä on suunnitelma tästä?',
+    askWhatToWatch: 'Mitä minun pitää varoa?',
+    muteCoach: 'Mykistä valmentaja',
+    unmuteCoach: 'Valmentajan ääni päälle',
+    board: 'Lauta',
+    pointsCount: '{n} pistettä',
     seeThePage: 'Katso sivu',
+    whyThisMove: 'Miksi tämä siirto?',
+    replayMove: 'Pelaa siirto uudelleen',
+    nowYourFriend: '{pseudo} on nyt ystäväsi.',
+    friendRequests: 'Kaveripyyntöjä: {n}',
+    online: 'Paikalla',
     gameInProgress: 'Peli käynnissä',
+    seeWhoPlays: 'Katso, ketkä pelaavat',
   },
 
   api: {
     passwordTooShort: 'Salasana on liian lyhyt (vähintään 8 merkkiä).',
+  },
+
+  niveaux: {
+    debutant: 'Aloittelija',
+    confirme: 'Edistynyt',
   },
 
   arbitrage: {
@@ -758,6 +864,7 @@ export const fi: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android-sovellus',
     installDesktop: 'Asenna tietokoneelle',
     about: 'Tietoja',
     admin: 'Ylläpito',
@@ -765,6 +872,7 @@ export const fi: Traduction = {
     analysis: 'Analysoi peli',
     learn: 'Opi',
     levelTest: 'Tasotesti',
+    tier: 'Tasosi',
     career: 'Ura',
     leaderboard: 'Tulostaulukko',
     community: 'Yhteisö',
@@ -788,16 +896,39 @@ export const fi: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Tilastot',
     tournaments: 'Turnaukset',
+    computerTournament: 'Turnaus tietokonetta vastaan',
     vision: 'Laudan hahmotus',
   },
 
   bits: {
+    challengeFrom: '{pseudo} haastaa sinut peliin',
+    paste: 'Liitä',
+    asImage: 'Kuva',
+    flip: 'Käännä',
+    clear: 'Tyhjennä',
+    remove: 'Poista',
+    refresh: 'Päivitä',
+    chapter: 'Luku',
     undo: 'Kumoa',
+    options: 'Valinnat',
+    seeMyTier: 'Katso tasoni',
+    watch: 'Katso',
+    back: 'Takaisin',
+    startPosition: 'Alkuasema',
     nextMove: 'Seuraava siirto',
     toEnd: 'Loppu',
+    capturedPieces: 'Lyödyt nappulat',
+    send: 'Lähetä',
+    goDeeper: 'Syvenny',
     load: 'Lataa',
+    sections: 'Osiot',
     needsAccount: 'vaatii tilin',
+    invitation: 'Kutsu',
+    giveUp: 'Luovuta',
+    reset: 'Palauta',
     analyse: 'Analysoi',
+    newRecord: 'Uusi ennätys!',
+    show: 'Näytä',
     hide: 'Piilota',
   },
 
@@ -805,23 +936,51 @@ export const fi: Traduction = {
     doorLearn: 'Opi shakkia alusta alkaen',
     doorAnalyse: 'Analysoi peli',
     doorComputer: 'Pelaa tietokonetta vastaan',
+    createAccount: 'Luo tili',
     community: 'Yhteisö',
+    changeAvatar: 'Vaihda avatar',
+    sendFailed: 'Lähetys epäonnistui.',
+    askPlaceholder: 'Kysy jotain…',
+    levelBeginner: 'Aloittelija',
+    levelIntermediate: 'Keskitaso',
+    levelAdvanced: 'Edistynyt',
     positionCopied: 'Asema kopioitu',
     copyFailed: 'Kopiointi ei onnistu',
+    searchPlayer: 'Etsi pelaajaa…',
+    nobodyByThatName: 'Luettelossa ei ole ketään tällä nimellä.',
+    chapterDone: 'Luku suoritettu',
+    wellPlayed: 'Hyvin pelattu',
+    hideOpening: 'Piilota avauksen nimi',
+    won: 'voitto',
+    lost: 'tappio',
+    drawn: 'tasapeli',
+    noResult: 'ei tulosta',
     white: 'Valkea',
     black: 'Musta',
+    engineCouldntPlay: 'Moottori ei voinut siirtää. Yritä uudelleen tai lataa sivu uudelleen.',
     seeYouSoon: 'Nähdään pian!',
+    installApp: 'Asenna sovellus',
+    theOpponent: 'vastustaja',
+    theComputer: 'tietokone',
+    justNow: 'juuri nyt',
+    explorer: 'Selain',
+    openingExplorer: 'Avausselain',
+    computerTournament: 'Turnaus tietokonetta vastaan',
   },
 
   admin: {
     title: 'Ylläpito',
     tabTools: 'Työkalut',
+    announceSend: 'Lähetä',
+    notFound: 'Tätä sivua ei ole',
     modeComputer: 'Tietokonetta vastaan',
     modeCorrespondence: 'Kirjeshakki',
     paceRapid: 'Nopea shakki',
     paceClassical: 'Klassinen',
     puzzles: 'Tehtävät',
+    filterOnline: 'Paikalla',
     password: 'Salasana',
+    onlineMeasure: 'Paikalla',
     white: 'Valkea',
     black: 'Musta',
   },

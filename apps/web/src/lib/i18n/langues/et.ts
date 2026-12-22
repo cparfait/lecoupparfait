@@ -253,6 +253,7 @@ export const et: Traduction = {
   live: {
     hintFailed: 'Praegu ei saa vihjet arvutada.',
     resignConfirm: 'Kas annad partii alla?',
+    chatSend: 'Saada',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const et: Traduction = {
     previous: 'Eelmine käik',
     list: 'Käikude loend',
     empty: 'Tehtud käigud ilmuvad siia.',
+  },
+
+  appli: {
+    title: 'Androidi rakendus',
+    download: 'Laadi rakendus alla',
+    upToDate: 'Ajakohane',
+    update: 'Uuenda',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const et: Traduction = {
 
   learn: {
     title: 'Õpi',
+    palierTitle: 'Sinu aste',
     ecouteTitle: 'Kuula programmi',
     chapters: 'Peatükid',
     start: 'Alusta',
     resume: 'Jätka',
     correct: 'Õige!',
+    levels: {
+      beginner: 'Algaja',
+      intermediate: 'Keskmine',
+      advanced: 'Edasijõudnu',
+    },
   },
 
   train: {
@@ -464,17 +478,32 @@ export const et: Traduction = {
 
   progress: {
     title: 'Arene',
+    palier: 'Sinu aste',
+    palierBlurb:
+      'Mis maksab sinu tasemel kõige rohkem punkte ja millised motiivid jäävad märkamata.',
     levelTest: 'Tasemetest',
+    levelTestBlurb:
+      'Seisud, mis lähevad vastuste järgi raskemaks või kergemaks. Lõpuks aste ja mida harjutada.',
     lessons: 'Juhendatud õppetunnid',
+    lessonsBlurb: 'Laud, hääl, mis selgitab iga käiku, ja miski pole lukus.',
     career: 'Karjäär',
+    careerBlurb: 'Peatükid, igaühes õppetund, ülesanded ja duell.',
     puzzles: 'Ülesanded',
+    puzzlesBlurb: 'Üks seis, üks käik leida. Raskus järgib sind.',
     daily: 'Päeva väljakutse',
+    dailyBlurb: 'Sama seis kõigile sinu tasemel. Järgmine tuleb keskööl.',
     dailyDone: 'tehtud',
   },
 
   level: {
     title: 'Tasemetest',
+    seeMyTier: 'Vaata minu astet',
     missed: 'Mööda',
+    yourTier: 'Sinu aste',
+  },
+
+  tier: {
+    title: 'Sinu aste',
   },
 
   elo: {
@@ -550,6 +579,9 @@ export const et: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Midagi läks valesti',
+    notFound: 'Seda lehte pole olemas',
+    backHome: 'Tagasi avalehele',
     playAGame: 'Mängi partii',
   },
 
@@ -559,12 +591,15 @@ export const et: Traduction = {
     title: 'Avangud',
     whiteWins: 'Valge',
     blackWins: 'Must',
+    bandBeginner: 'Algaja',
   },
 
   friends: {
+    manyRequests: 'Sõbrakutseid: {n}',
     decline: 'Keeldu',
     timeControl: 'Ajakontroll',
     play: 'Mängi',
+    online: 'Võrgus',
   },
 
   profile: {
@@ -575,10 +610,19 @@ export const et: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Ainult selles seadmes.',
+    channelInvitation: 'Mängukutsed',
     channelFriends: 'Sõbrad',
     channelCorrespondence: 'Kirimale',
     channelDailyChallenge: 'Päeva väljakutse',
+    unsupported: 'See brauser ei saa teavitusi vastu võtta.',
+    active: 'See seade saab teavitusi.',
+    whenWaiting: 'Kui keegi sind ootab',
     dailyChallenge: 'Päeva väljakutse',
+    sendTest: 'Saada proov',
+    stop: 'Lõpeta teavitused',
+    blurb: 'Teade, kui sõber mängima kutsub, ja meeldetuletus päeva väljakutsest. Ei midagi muud.',
+    enable: 'Lülita teavitused sisse',
   },
 
   settings: {
@@ -586,15 +630,18 @@ export const et: Traduction = {
     subtitle: 'Kõik kehtib kohe ja jääb sinu brauserisse alles.',
     tabsLabel: 'Seadete rühmad',
     tabs: {
+      echiquier: 'Laud',
       son: 'Heli ja hääl',
       ia: 'AI-abiline',
       notifications: 'Teavitused',
     },
     theme: 'Teema',
+    themeHint: 'Muudab kogu rakenduse meeleolu.',
     themes: {
       aurora: 'Tume',
       clair: 'Hele',
     },
+    board: 'Laud',
     boardTexture: 'Väljad',
     pieceSet: 'Malendid',
     display: 'Kuva',
@@ -607,28 +654,38 @@ export const et: Traduction = {
     white: 'valge',
     black: 'must',
     coordinates: 'Koordinaadid',
+    coordinatesHint: 'Tähed ja numbrid laua servades.',
     legalMoveHints: 'Lubatud käigud',
+    legalMoveHintsHint: 'Näitab välju, kuhu valitud malend saab minna.',
     safetyHints: 'Värvi käigud ohu järgi',
     memo: 'Kontrollnimekiri enne iga käiku',
     openingName: 'Avangu nimi partii ajal',
     announceOpening: 'Ütle avang valjusti',
+    announceOpeningHint: 'Treener ütleb nime iga kord, kui see muutub.',
     commentary: 'Kommentaarirežiim',
     commentaryPause: 'Oota, kuni oled lugenud',
     lastMoveHighlight: 'Tõsta esile viimane käik',
     notation: 'Käikude üleskirjutus',
     whiteAlwaysBottom: 'Valge alati all',
     highlightCheck: 'Näita tuld',
+    highlightCheckHint: 'Punane kuma rünnatud kuninga ümber.',
     premove: 'Eelkäigud',
+    premoveHint: 'Käi vastase käigu ajal; sinu käik tehakse kohe pärast tema oma.',
     evalBarInGame: 'Hinnanguriba partii ajal',
+    evalBarInGameHint: 'Ei soovita: kui näed mängides hinnangut, ei õpi sa ise hindama.',
     animationSpeed: 'Animatsiooni kiirus',
     animationInstant: 'kohene',
     effects: 'Visuaalefektid',
+    effectsHint: 'Vähenda efekte, kui rakendus hakib.',
     effectsHigh: 'Suurejooneline',
     effectsLow: 'Jõudlus',
     sound: 'Heli ja hääl',
     soundEffects: 'Heliefektid',
+    soundEffectsHint: 'Erinev heli käigule, löömisele ja tulele.',
     haptics: 'Vibratsioon',
+    hapticsHint: 'Telefon vibreerib käikude, löömiste ja mati puhul.',
     voiceEnabled: 'Kõnekommentaar',
+    voiceEnabledHint: 'Treener loeb selgitusi valjusti õppetundides ja analüüsis.',
     volume: 'Helitugevus',
     speechEngine: 'Kõnemootor',
     engineNeural: 'Närvivõrgu hääl (soovitatav)',
@@ -652,11 +709,15 @@ export const et: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Vaata kaarti',
+    hello: 'Tere, {pseudo}',
+    startCareer: 'Alusta karjääri',
     start: 'Alusta',
     analyseAGame: 'Analüüsi partiid',
   },
 
   chemin: {
+    tierUnknown: 'Sinu aste',
     daily: 'Päeva väljakutse',
   },
 
@@ -685,6 +746,8 @@ export const et: Traduction = {
     welcome: 'Tere tulemast, {pseudo}.',
     welcomeBack: 'Tore sind jälle näha, {pseudo}.',
     language: 'Keel',
+    notificationsTitle: 'Saa teada, kui sõber sind kutsub',
+    notificationsEnable: 'Lülita teavitused sisse',
     errors: {
       usernameTaken: 'See kasutajanimi on võetud.',
       invalidCredentials: 'Vale kasutajanimi või parool.',
@@ -698,6 +761,8 @@ export const et: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Vaigista treener',
+    unmuteCoach: 'Lülita treeneri hääl sisse',
     previous: 'Eelmine',
     trapResume: 'Jätka',
   },
@@ -708,8 +773,16 @@ export const et: Traduction = {
     black: 'Must',
   },
 
+  arena: {
+    soloTitle: 'Turniir arvuti vastu',
+  },
+
   studies: {
     share: 'Jaga',
+  },
+
+  watch: {
+    seeWhoPlays: 'Vaata, kes mängib',
   },
 
   tools: {
@@ -724,29 +797,62 @@ export const et: Traduction = {
   misc: {
     readMore: 'Loe edasi',
     alsoIn: 'Veel jaotises {rubrique}',
+    exitFullscreen: 'Välju täisekraanilt',
+    fullscreen: 'Täisekraan',
     dailyQuest: 'Päevaülesanne',
+    allQuestsDone: 'Kõik päeva missioonid on tehtud. Järgmine tuleb keskööl.',
+    seeMyDay: 'Minu päev',
     opponentThinking: 'Vastane mõtleb…',
     yourTurn: 'Sinu käik',
     whiteToMove: 'Valge käik',
     blackToMove: 'Musta käik',
+    wonShort: 'võit',
+    noResult: 'tulemuseta',
     chesscomHandle: 'sinu nimi: Chess.com',
   },
 
   quests: {
     left: 'Tänaseks on jäänud {n} ülesannet.',
     leftOne: 'Tänaseks on jäänud {n} ülesanne.',
+    daily: 'Lahenda päeva väljakutse',
     dailyAction: 'Leia käik',
     play: 'Mängi partii',
+    win: 'Võida partii',
+    threePuzzles: 'Lahenda 3 ülesannet järjest',
+    solvePuzzles: 'Lahenda ülesandeid',
   },
 
   last: {
     readMore: 'Loe edasi',
+    installTitle: 'Paigalda Le Coup Parfait',
+    installBlurb: 'Ikoon avakuval, täisekraanil. Ilma rakendustepoeta.',
+    notifyTitle: 'Saa teada, kui sõber sind kutsub',
+    later: 'Hiljem',
+    askWhatToSee: 'Mida ma oleksin pidanud nägema?',
+    askWhatThreatens: 'Millega vastane praegu ähvardab?',
+    askThePlan: 'Mis on siit edasi plaan?',
+    askWhatToWatch: 'Mille eest peaksin hoiduma?',
+    muteCoach: 'Vaigista treener',
+    unmuteCoach: 'Lülita treeneri hääl sisse',
+    board: 'Laud',
+    pointsCount: '{n} punkti',
     seeThePage: 'Vaata lehte',
+    whyThisMove: 'Miks see käik?',
+    replayMove: 'Mängi käik uuesti',
+    nowYourFriend: '{pseudo} on nüüd sinu sõber.',
+    friendRequests: 'Sõbrakutseid: {n}',
+    online: 'Võrgus',
     gameInProgress: 'Käimasolev partii',
+    seeWhoPlays: 'Vaata, kes mängib',
   },
 
   api: {
     passwordTooShort: 'Parool on liiga lühike (vähemalt 8 märki).',
+  },
+
+  niveaux: {
+    debutant: 'Algaja',
+    confirme: 'Edasijõudnu',
   },
 
   arbitrage: {
@@ -755,6 +861,7 @@ export const et: Traduction = {
   },
 
   meta: {
+    androidApp: 'Androidi rakendus',
     installDesktop: 'Paigalda arvutisse',
     about: 'Teave',
     admin: 'Haldus',
@@ -762,6 +869,7 @@ export const et: Traduction = {
     analysis: 'Analüüsi partiid',
     learn: 'Õpi',
     levelTest: 'Tasemetest',
+    tier: 'Sinu aste',
     career: 'Karjäär',
     leaderboard: 'Edetabel',
     community: 'Kogukond',
@@ -785,16 +893,39 @@ export const et: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistika',
     tournaments: 'Turniirid',
+    computerTournament: 'Turniir arvuti vastu',
     vision: 'Lauanägemine',
   },
 
   bits: {
+    challengeFrom: '{pseudo} kutsub sind partiile',
+    paste: 'Kleebi',
+    asImage: 'Pilt',
+    flip: 'Pööra',
+    clear: 'Tühjenda',
+    remove: 'Eemalda',
+    refresh: 'Värskenda',
+    chapter: 'Peatükk',
     undo: 'Võta tagasi',
+    options: 'Valikud',
+    seeMyTier: 'Vaata minu astet',
+    watch: 'Vaata',
+    back: 'Tagasi',
+    startPosition: 'Algseis',
     nextMove: 'Järgmine käik',
     toEnd: 'Lõpp',
+    capturedPieces: 'Löödud malendid',
+    send: 'Saada',
+    goDeeper: 'Süvene',
     load: 'Laadi',
+    sections: 'Jaotised',
     needsAccount: 'vajab kontot',
+    invitation: 'Kutse',
+    giveUp: 'Loobu',
+    reset: 'Lähtesta',
     analyse: 'Analüüsi',
+    newRecord: 'Uus rekord!',
+    show: 'Näita',
     hide: 'Peida',
   },
 
@@ -802,23 +933,51 @@ export const et: Traduction = {
     doorLearn: 'Õpi malet nullist',
     doorAnalyse: 'Analüüsi partiid',
     doorComputer: 'Mängi arvuti vastu',
+    createAccount: 'Loo konto',
     community: 'Kogukond',
+    changeAvatar: 'Vaheta avatari',
+    sendFailed: 'Saatmine ebaõnnestus.',
+    askPlaceholder: 'Esita küsimus…',
+    levelBeginner: 'Algaja',
+    levelIntermediate: 'Keskmine',
+    levelAdvanced: 'Edasijõudnu',
     positionCopied: 'Seis kopeeritud',
     copyFailed: 'Kopeerida ei saa',
+    searchPlayer: 'Otsi mängijat…',
+    nobodyByThatName: 'Sellise nimega kedagi nimekirjas pole.',
+    chapterDone: 'Peatükk läbitud',
+    wellPlayed: 'Hästi mängitud',
+    hideOpening: 'Peida avangu nimi',
+    won: 'võit',
+    lost: 'kaotus',
+    drawn: 'viik',
+    noResult: 'tulemuseta',
     white: 'Valge',
     black: 'Must',
+    engineCouldntPlay: 'Mootor ei saanud käia. Proovi uuesti või laadi leht uuesti.',
     seeYouSoon: 'Kohtumiseni!',
+    installApp: 'Paigalda rakendus',
+    theOpponent: 'vastane',
+    theComputer: 'arvuti',
+    justNow: 'just praegu',
+    explorer: 'Uurija',
+    openingExplorer: 'Avangute uurija',
+    computerTournament: 'Turniir arvuti vastu',
   },
 
   admin: {
     title: 'Haldus',
     tabTools: 'Tööriistad',
+    announceSend: 'Saada',
+    notFound: 'Seda lehte pole olemas',
     modeComputer: 'Arvuti vastu',
     modeCorrespondence: 'Kirimale',
     paceRapid: 'Kiirmale',
     paceClassical: 'Klassikaline',
     puzzles: 'Ülesanded',
+    filterOnline: 'Võrgus',
     password: 'Parool',
+    onlineMeasure: 'Võrgus',
     white: 'Valge',
     black: 'Must',
   },

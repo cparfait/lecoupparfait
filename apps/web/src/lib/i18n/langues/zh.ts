@@ -277,6 +277,7 @@ export const zh: Traduction = {
   live: {
     hintFailed: '暂时无法计算提示。',
     resignConfirm: '要认输吗？',
+    chatSend: '发送',
   },
 
   appariement: {
@@ -351,6 +352,13 @@ export const zh: Traduction = {
     previous: '上一步',
     list: '着法列表',
     empty: '走过的棋会显示在这里。',
+  },
+
+  appli: {
+    title: 'Android 应用',
+    download: '下载应用',
+    upToDate: '已是最新',
+    update: '更新',
   },
 
   game: {
@@ -514,6 +522,7 @@ export const zh: Traduction = {
   learn: {
     title: '学习',
     subtitle: '引导课程，按你的节奏，配棋盘与语音。',
+    palierTitle: '你的段位',
     ecouteTitle: '收听课程',
     chapters: '章节',
     lessons: '课',
@@ -548,17 +557,30 @@ export const zh: Traduction = {
 
   progress: {
     title: '提高',
+    palier: '你的段位',
+    palierBlurb: '在你的水平上最丢分的地方，以及你常漏看的棋形。',
     levelTest: '水平测试',
+    levelTestBlurb: '局面会根据你的回答变难或变易。最后给出段位和练习方向。',
     lessons: '引导课程',
+    lessonsBlurb: '一个棋盘，一个讲解每步棋的声音，全部开放。',
     career: '生涯',
+    careerBlurb: '逐章闯关，每章有课程、棋题和一场对决。',
     puzzles: '战术题',
+    puzzlesBlurb: '一个局面，找出一步棋。难度随你调整。',
     daily: '每日挑战',
+    dailyBlurb: '同水平的人都做同一个局面，下一个在午夜到来。',
     dailyDone: '已完成',
   },
 
   level: {
     title: '水平测试',
+    seeMyTier: '查看我的段位',
     missed: '没找到',
+    yourTier: '你的段位',
+  },
+
+  tier: {
+    title: '你的段位',
   },
 
   elo: {
@@ -645,6 +667,9 @@ export const zh: Traduction = {
   },
 
   errors: {
+    somethingWrong: '出了点问题',
+    notFound: '此页面不存在',
+    backHome: '返回首页',
     playAGame: '下一盘棋',
   },
 
@@ -667,9 +692,11 @@ export const zh: Traduction = {
   },
 
   friends: {
+    manyRequests: '{n} 个好友请求',
     decline: '拒绝',
     timeControl: '时限',
     play: '对弈',
+    online: '在线',
   },
 
   profile: {
@@ -696,10 +723,19 @@ export const zh: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: '仅限此设备。',
+    channelInvitation: '对局邀请',
     channelFriends: '好友',
     channelCorrespondence: '通信棋',
     channelDailyChallenge: '每日挑战',
+    unsupported: '此浏览器无法接收通知。',
+    active: '此设备会收到通知。',
+    whenWaiting: '有人在等你时',
     dailyChallenge: '每日挑战',
+    sendTest: '发送测试',
+    stop: '不再接收',
+    blurb: '朋友邀请你下棋时通知你，并提醒每日挑战。仅此而已。',
+    enable: '开启通知',
   },
 
   settings: {
@@ -715,6 +751,7 @@ export const zh: Traduction = {
     },
     appearance: '外观',
     theme: '主题',
+    themeHint: '改变整个应用的氛围。',
     themes: {
       aurora: '深色',
       clair: '浅色',
@@ -732,28 +769,38 @@ export const zh: Traduction = {
     white: '白棋',
     black: '黑棋',
     coordinates: '显示坐标',
+    coordinatesHint: '棋盘边缘的字母和数字。',
     legalMoveHints: '显示合法着法',
+    legalMoveHintsHint: '显示所选棋子可以走到的格子。',
     safetyHints: '按危险程度为着法着色',
     memo: '每步棋前的检查清单',
     openingName: '对局中显示开局名称',
     announceOpening: '朗读开局名称',
+    announceOpeningHint: '开局名称变化时，教练会读出来。',
     commentary: '讲解模式',
     commentaryPause: '等你读完再继续',
     lastMoveHighlight: '高亮上一步',
     notation: '着法记谱',
     whiteAlwaysBottom: '白方始终在下',
     highlightCheck: '提示将军',
+    highlightCheckHint: '被攻击的王周围显示红光。',
     premove: '允许预走',
+    premoveHint: '在对手回合先走，对手一走完就自动执行。',
     evalBarInGame: '对局中显示评估条',
+    evalBarInGameHint: '不推荐：对局中看评估，就学不会自己判断。',
     animationSpeed: '动画速度',
     animationInstant: '即时',
     effects: '视觉效果',
+    effectsHint: '如果界面卡顿，请减少特效。',
     effectsHigh: '华丽',
     effectsLow: '性能优先',
     sound: '声音',
     soundEffects: '音效',
+    soundEffectsHint: '走棋、吃子和将军各有不同声音。',
     haptics: '振动',
+    hapticsHint: '走棋、吃子和将杀时手机会振动。',
     voiceEnabled: '语音讲解',
+    voiceEnabledHint: '教练在课程和分析中朗读讲解。',
     volume: '音量',
     speechEngine: '语音引擎',
     engineNeural: '神经语音（推荐）',
@@ -777,11 +824,15 @@ export const zh: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: '查看地图',
+    hello: '你好，{pseudo}',
+    startCareer: '开始生涯',
     start: '开始',
     analyseAGame: '分析一局棋',
   },
 
   chemin: {
+    tierUnknown: '你的段位',
     daily: '每日挑战',
     streak: '连胜',
   },
@@ -817,6 +868,8 @@ export const zh: Traduction = {
     welcome: '欢迎，{pseudo}。',
     welcomeBack: '很高兴再次见到你，{pseudo}。',
     language: '语言',
+    notificationsTitle: '朋友邀请你时收到通知',
+    notificationsEnable: '开启通知',
     errors: {
       usernameTaken: '该用户名已被占用。',
       invalidCredentials: '用户名或密码不正确。',
@@ -831,6 +884,8 @@ export const zh: Traduction = {
   },
 
   lesson: {
+    muteCoach: '教练静音',
+    unmuteCoach: '开启教练语音',
     previous: '上一步',
     nextLesson: '下一课',
     trapResume: '继续',
@@ -846,8 +901,16 @@ export const zh: Traduction = {
     black: '黑方',
   },
 
+  arena: {
+    soloTitle: '与电脑的锦标赛',
+  },
+
   studies: {
     share: '分享',
+  },
+
+  watch: {
+    seeWhoPlays: '看看谁在下棋',
   },
 
   tools: {
@@ -862,11 +925,17 @@ export const zh: Traduction = {
   misc: {
     readMore: '阅读更多',
     alsoIn: '“{rubrique}”中还有',
+    exitFullscreen: '退出全屏',
+    fullscreen: '全屏',
     dailyQuest: '每日任务',
+    allQuestsDone: '今日任务已全部完成，下一个在午夜到来。',
+    seeMyDay: '查看我的一天',
     opponentThinking: '对手正在思考…',
     yourTurn: '轮到你了',
     whiteToMove: '白方走棋',
     blackToMove: '黑方走棋',
+    wonShort: '胜',
+    noResult: '无结果',
     stopReading: '停止朗读',
     chesscomHandle: '你的 Chess.com 用户名',
   },
@@ -874,15 +943,36 @@ export const zh: Traduction = {
   quests: {
     left: '今天还剩 {n} 个任务。',
     leftOne: '今天还剩 {n} 个任务。',
+    daily: '完成每日挑战',
     dailyAction: '寻找着法',
     play: '下一盘棋',
+    win: '赢一盘棋',
+    threePuzzles: '连续解出 3 道棋题',
+    solvePuzzles: '解棋题',
   },
 
   last: {
     readMore: '阅读更多',
+    installTitle: '安装 Le Coup Parfait',
+    installBlurb: '主屏幕图标，全屏显示，无需应用商店。',
+    notifyTitle: '朋友邀请你时收到通知',
+    later: '以后再说',
+    askWhatToSee: '我本该看到什么？',
+    askWhatThreatens: '对手现在有什么威胁？',
+    askThePlan: '接下来的计划是什么？',
+    askWhatToWatch: '我该注意什么？',
+    muteCoach: '教练静音',
+    unmuteCoach: '开启教练语音',
     board: '棋盘',
+    pointsCount: '{n} 分',
     seeThePage: '查看页面',
+    whyThisMove: '为什么走这步？',
+    replayMove: '重走这步',
+    nowYourFriend: '{pseudo} 现在是你的好友。',
+    friendRequests: '{n} 个好友请求',
+    online: '在线',
     gameInProgress: '进行中的对局',
+    seeWhoPlays: '看看谁在下棋',
   },
 
   api: {
@@ -927,6 +1017,7 @@ export const zh: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android 应用',
     installDesktop: '安装到电脑',
     about: '关于',
     admin: '管理',
@@ -934,6 +1025,7 @@ export const zh: Traduction = {
     analysis: '分析一局棋',
     learn: '学习',
     levelTest: '水平测试',
+    tier: '你的段位',
     career: '生涯',
     leaderboard: '排行榜',
     community: '社区',
@@ -958,6 +1050,7 @@ export const zh: Traduction = {
     rush: '战术冲刺',
     stats: '统计',
     tournaments: '比赛',
+    computerTournament: '与电脑的锦标赛',
     vision: '棋盘视野',
   },
 
@@ -966,12 +1059,34 @@ export const zh: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} 向你发起挑战',
+    paste: '粘贴',
+    asImage: '图片',
+    flip: '翻转',
+    clear: '清空',
+    remove: '移除',
+    refresh: '刷新',
+    chapter: '章节',
     undo: '撤销',
+    options: '选项',
+    seeMyTier: '查看我的段位',
+    watch: '观看',
+    back: '返回',
+    startPosition: '初始局面',
     nextMove: '下一步',
     toEnd: '结尾',
+    capturedPieces: '被吃的棋子',
+    send: '发送',
+    goDeeper: '深入了解',
     load: '加载',
+    sections: '栏目',
     needsAccount: '需要账号',
+    invitation: '邀请',
+    giveUp: '放弃',
+    reset: '重置',
     analyse: '分析',
+    newRecord: '新纪录！',
+    show: '显示',
     hide: '隐藏',
   },
 
@@ -979,27 +1094,52 @@ export const zh: Traduction = {
     doorLearn: '从零开始学国际象棋',
     doorAnalyse: '分析一局棋',
     doorComputer: '与电脑对弈',
+    createAccount: '创建账号',
     community: '社区',
+    changeAvatar: '更换头像',
+    sendFailed: '发送失败。',
+    askPlaceholder: '输入你的问题…',
     levelBeginner: '入门',
     levelIntermediate: '进阶',
     levelAdvanced: '熟练',
     positionCopied: '局面已复制',
     copyFailed: '无法复制',
+    searchPlayer: '搜索棋手…',
+    nobodyByThatName: '名录中没有这个名字。',
+    chapterDone: '本章完成',
+    wellPlayed: '下得好',
+    hideOpening: '隐藏开局名称',
+    won: '胜',
+    lost: '负',
+    drawn: '和',
+    noResult: '无结果',
     white: '白方',
     black: '黑方',
+    engineCouldntPlay: '引擎无法走棋，请重试或刷新页面。',
     seeYouSoon: '回头见！',
+    installApp: '安装应用',
+    theOpponent: '对手',
+    theComputer: '电脑',
+    justNow: '刚刚',
+    explorer: '浏览器',
+    openingExplorer: '开局浏览器',
+    computerTournament: '与电脑的锦标赛',
   },
 
   admin: {
     title: '管理',
     tabTools: '工具',
+    announceSend: '发送',
+    notFound: '此页面不存在',
     modeComputer: '与电脑对弈',
     modeCorrespondence: '通信棋',
     paceRapid: '快棋',
     paceClassical: '慢棋',
     puzzles: '战术题',
     statusCheckmate: '将死',
+    filterOnline: '在线',
     password: '密码',
+    onlineMeasure: '在线',
     white: '白方',
     black: '黑方',
   },

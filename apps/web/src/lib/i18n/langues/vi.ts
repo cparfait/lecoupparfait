@@ -252,6 +252,7 @@ export const vi: Traduction = {
   live: {
     hintFailed: 'Hiện không tính được gợi ý.',
     resignConfirm: 'Xin thua ván này?',
+    chatSend: 'Gửi',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const vi: Traduction = {
     previous: 'Nước trước',
     list: 'Danh sách nước đi',
     empty: 'Các nước đã đi sẽ hiện ở đây.',
+  },
+
+  appli: {
+    title: 'Ứng dụng Android',
+    download: 'Tải ứng dụng',
+    upToDate: 'Đã mới nhất',
+    update: 'Cập nhật',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const vi: Traduction = {
 
   learn: {
     title: 'Học',
+    palierTitle: 'Bậc của bạn',
     ecouteTitle: 'Nghe chương trình học',
     chapters: 'Chương',
     start: 'Bắt đầu',
     resume: 'Tiếp tục',
     correct: 'Đúng rồi!',
+    levels: {
+      beginner: 'Mới chơi',
+      intermediate: 'Trung cấp',
+      advanced: 'Nâng cao',
+    },
   },
 
   train: {
@@ -464,17 +478,31 @@ export const vi: Traduction = {
 
   progress: {
     title: 'Tiến bộ',
+    palier: 'Bậc của bạn',
+    palierBlurb: 'Điều gì khiến bạn mất nhiều điểm nhất ở trình độ này và những mẫu bạn hay bỏ lỡ.',
     levelTest: 'Kiểm tra trình độ',
+    levelTestBlurb:
+      'Các thế cờ khó hơn hoặc dễ hơn tùy câu trả lời. Cuối cùng là bậc và điều cần luyện.',
     lessons: 'Bài học có hướng dẫn',
+    lessonsBlurb: 'Một bàn cờ, một giọng nói giải thích từng nước và không gì bị khóa.',
     career: 'Sự nghiệp',
+    careerBlurb: 'Các chương cần vượt qua, mỗi chương có bài học, câu đố và một trận đấu.',
     puzzles: 'Câu đố',
+    puzzlesBlurb: 'Một thế cờ, một nước cần tìm. Độ khó theo bạn.',
     daily: 'Thử thách trong ngày',
+    dailyBlurb: 'Cùng một thế cờ cho mọi người ở trình độ của bạn. Thế tiếp theo có lúc nửa đêm.',
     dailyDone: 'xong',
   },
 
   level: {
     title: 'Kiểm tra trình độ',
+    seeMyTier: 'Xem bậc của tôi',
     missed: 'Trượt',
+    yourTier: 'Bậc của bạn',
+  },
+
+  tier: {
+    title: 'Bậc của bạn',
   },
 
   elo: {
@@ -550,6 +578,9 @@ export const vi: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Đã có lỗi xảy ra',
+    notFound: 'Trang này không tồn tại',
+    backHome: 'Về trang chủ',
     playAGame: 'Chơi một ván',
   },
 
@@ -559,12 +590,15 @@ export const vi: Traduction = {
     title: 'Khai cuộc',
     whiteWins: 'Trắng',
     blackWins: 'Đen',
+    bandBeginner: 'Mới chơi',
   },
 
   friends: {
+    manyRequests: '{n} lời mời kết bạn',
     decline: 'Từ chối',
     timeControl: 'Thời gian',
     play: 'Chơi',
+    online: 'Trực tuyến',
   },
 
   profile: {
@@ -575,10 +609,19 @@ export const vi: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Chỉ trên thiết bị này.',
+    channelInvitation: 'Lời mời chơi',
     channelFriends: 'Bạn bè',
     channelCorrespondence: 'Cờ thư',
     channelDailyChallenge: 'Thử thách trong ngày',
+    unsupported: 'Trình duyệt này không nhận được thông báo.',
+    active: 'Thiết bị này sẽ nhận thông báo.',
+    whenWaiting: 'Khi có người đang chờ bạn',
     dailyChallenge: 'Thử thách trong ngày',
+    sendTest: 'Gửi thử',
+    stop: 'Ngừng nhận',
+    blurb: 'Báo khi bạn bè mời chơi và nhắc thử thách hằng ngày. Không gì khác.',
+    enable: 'Bật thông báo',
   },
 
   settings: {
@@ -586,15 +629,18 @@ export const vi: Traduction = {
     subtitle: 'Mọi thứ có hiệu lực ngay và được lưu trong trình duyệt.',
     tabsLabel: 'Nhóm cài đặt',
     tabs: {
+      echiquier: 'Bàn cờ',
       son: 'Âm thanh và giọng nói',
       ia: 'Trợ lý AI',
       notifications: 'Thông báo',
     },
     theme: 'Giao diện',
+    themeHint: 'Đổi không khí của toàn bộ ứng dụng.',
     themes: {
       aurora: 'Tối',
       clair: 'Sáng',
     },
+    board: 'Bàn cờ',
     boardTexture: 'Ô cờ',
     pieceSet: 'Bộ quân',
     display: 'Hiển thị',
@@ -607,28 +653,39 @@ export const vi: Traduction = {
     white: 'trắng',
     black: 'đen',
     coordinates: 'Tọa độ',
+    coordinatesHint: 'Chữ và số dọc mép bàn cờ.',
     legalMoveHints: 'Nước đi hợp lệ',
+    legalMoveHintsHint: 'Hiện các ô mà quân đã chọn có thể đến.',
     safetyHints: 'Tô màu nước đi theo mức nguy hiểm',
     memo: 'Danh sách kiểm tra trước mỗi nước',
     openingName: 'Tên khai cuộc trong ván',
     announceOpening: 'Đọc to tên khai cuộc',
+    announceOpeningHint: 'Huấn luyện viên đọc tên mỗi khi nó thay đổi.',
     commentary: 'Chế độ bình luận',
     commentaryPause: 'Chờ bạn đọc xong',
     lastMoveHighlight: 'Tô sáng nước vừa đi',
     notation: 'Ký hiệu nước đi',
     whiteAlwaysBottom: 'Trắng luôn ở dưới',
     highlightCheck: 'Báo chiếu',
+    highlightCheckHint: 'Quầng đỏ quanh vua đang bị tấn công.',
     premove: 'Đi trước',
+    premoveHint: 'Đi trong lượt đối thủ; nước của bạn được thực hiện ngay sau họ.',
     evalBarInGame: 'Thanh đánh giá trong ván',
+    evalBarInGameHint:
+      'Không nên: thấy đánh giá khi đang chơi khiến bạn không học được cách tự đánh giá.',
     animationSpeed: 'Tốc độ hiệu ứng',
     animationInstant: 'tức thì',
     effects: 'Hiệu ứng hình ảnh',
+    effectsHint: 'Giảm hiệu ứng nếu giao diện bị giật.',
     effectsHigh: 'Ấn tượng',
     effectsLow: 'Hiệu năng',
     sound: 'Âm thanh và giọng nói',
     soundEffects: 'Hiệu ứng âm thanh',
+    soundEffectsHint: 'Âm thanh khác nhau cho nước đi, bắt quân và chiếu.',
     haptics: 'Rung',
+    hapticsHint: 'Điện thoại rung khi đi quân, bắt quân và chiếu hết.',
     voiceEnabled: 'Bình luận bằng giọng nói',
+    voiceEnabledHint: 'Huấn luyện viên đọc to lời giải thích trong bài học và phân tích.',
     volume: 'Âm lượng',
     speechEngine: 'Bộ đọc giọng nói',
     engineNeural: 'Giọng nơ-ron (khuyên dùng)',
@@ -652,11 +709,15 @@ export const vi: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Xem bản đồ',
+    hello: 'Xin chào {pseudo}',
+    startCareer: 'Bắt đầu sự nghiệp',
     start: 'Bắt đầu',
     analyseAGame: 'Phân tích một ván',
   },
 
   chemin: {
+    tierUnknown: 'Bậc của bạn',
     daily: 'Thử thách trong ngày',
   },
 
@@ -685,6 +746,8 @@ export const vi: Traduction = {
     welcome: 'Chào mừng, {pseudo}.',
     welcomeBack: 'Rất vui được gặp lại, {pseudo}.',
     language: 'Ngôn ngữ',
+    notificationsTitle: 'Nhận thông báo khi bạn bè mời',
+    notificationsEnable: 'Bật thông báo',
     errors: {
       usernameTaken: 'Tên người dùng này đã có người dùng.',
       invalidCredentials: 'Sai tên người dùng hoặc mật khẩu.',
@@ -698,6 +761,8 @@ export const vi: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Tắt tiếng huấn luyện viên',
+    unmuteCoach: 'Bật giọng huấn luyện viên',
     previous: 'Trước',
     trapResume: 'Tiếp tục',
   },
@@ -708,8 +773,16 @@ export const vi: Traduction = {
     black: 'Đen',
   },
 
+  arena: {
+    soloTitle: 'Giải đấu với máy tính',
+  },
+
   studies: {
     share: 'Chia sẻ',
+  },
+
+  watch: {
+    seeWhoPlays: 'Xem ai đang chơi',
   },
 
   tools: {
@@ -724,29 +797,62 @@ export const vi: Traduction = {
   misc: {
     readMore: 'Đọc thêm',
     alsoIn: 'Cũng trong {rubrique}',
+    exitFullscreen: 'Thoát toàn màn hình',
+    fullscreen: 'Toàn màn hình',
     dailyQuest: 'Nhiệm vụ trong ngày',
+    allQuestsDone: 'Đã xong mọi nhiệm vụ hôm nay. Nhiệm vụ tiếp theo có lúc nửa đêm.',
+    seeMyDay: 'Xem ngày của tôi',
     opponentThinking: 'Đối thủ đang suy nghĩ…',
     yourTurn: 'Đến lượt bạn',
     whiteToMove: 'Trắng đi',
     blackToMove: 'Đen đi',
+    wonShort: 'thắng',
+    noResult: 'không có kết quả',
     chesscomHandle: 'tên của bạn trên Chess.com',
   },
 
   quests: {
     left: 'Hôm nay bạn còn {n} nhiệm vụ.',
     leftOne: 'Hôm nay bạn còn {n} nhiệm vụ.',
+    daily: 'Giải thử thách hằng ngày',
     dailyAction: 'Tìm nước đi',
     play: 'Chơi một ván',
+    win: 'Thắng một ván',
+    threePuzzles: 'Giải 3 câu đố liên tiếp',
+    solvePuzzles: 'Giải câu đố',
   },
 
   last: {
     readMore: 'Đọc thêm',
+    installTitle: 'Cài đặt Le Coup Parfait',
+    installBlurb: 'Một biểu tượng trên màn hình chính, toàn màn hình. Không cần cửa hàng ứng dụng.',
+    notifyTitle: 'Nhận thông báo khi bạn bè mời',
+    later: 'Để sau',
+    askWhatToSee: 'Tôi đáng lẽ phải thấy gì?',
+    askWhatThreatens: 'Đối thủ đang đe dọa gì?',
+    askThePlan: 'Kế hoạch từ đây là gì?',
+    askWhatToWatch: 'Tôi cần đề phòng gì?',
+    muteCoach: 'Tắt tiếng huấn luyện viên',
+    unmuteCoach: 'Bật giọng huấn luyện viên',
+    board: 'Bàn cờ',
+    pointsCount: '{n} điểm',
     seeThePage: 'Xem trang',
+    whyThisMove: 'Vì sao nước này?',
+    replayMove: 'Đi lại nước này',
+    nowYourFriend: '{pseudo} giờ đã là bạn của bạn.',
+    friendRequests: '{n} lời mời kết bạn',
+    online: 'Trực tuyến',
     gameInProgress: 'Ván đang diễn ra',
+    seeWhoPlays: 'Xem ai đang chơi',
   },
 
   api: {
     passwordTooShort: 'Mật khẩu quá ngắn (ít nhất 8 ký tự).',
+  },
+
+  niveaux: {
+    debutant: 'Mới chơi',
+    confirme: 'Nâng cao',
   },
 
   arbitrage: {
@@ -755,6 +861,7 @@ export const vi: Traduction = {
   },
 
   meta: {
+    androidApp: 'Ứng dụng Android',
     installDesktop: 'Cài trên máy tính',
     about: 'Giới thiệu',
     admin: 'Quản trị',
@@ -762,6 +869,7 @@ export const vi: Traduction = {
     analysis: 'Phân tích một ván',
     learn: 'Học',
     levelTest: 'Kiểm tra trình độ',
+    tier: 'Bậc của bạn',
     career: 'Sự nghiệp',
     leaderboard: 'Bảng xếp hạng',
     community: 'Cộng đồng',
@@ -785,16 +893,39 @@ export const vi: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Thống kê',
     tournaments: 'Giải đấu',
+    computerTournament: 'Giải đấu với máy tính',
     vision: 'Nhìn bàn cờ',
   },
 
   bits: {
+    challengeFrom: '{pseudo} thách đấu bạn',
+    paste: 'Dán',
+    asImage: 'Hình ảnh',
+    flip: 'Lật',
+    clear: 'Làm trống',
+    remove: 'Xóa',
+    refresh: 'Làm mới',
+    chapter: 'Chương',
     undo: 'Hoàn tác',
+    options: 'Tùy chọn',
+    seeMyTier: 'Xem bậc của tôi',
+    watch: 'Xem',
+    back: 'Quay lại',
+    startPosition: 'Thế cờ ban đầu',
     nextMove: 'Nước tiếp',
     toEnd: 'Cuối',
+    capturedPieces: 'Quân đã bắt',
+    send: 'Gửi',
+    goDeeper: 'Tìm hiểu sâu hơn',
     load: 'Tải',
+    sections: 'Các mục',
     needsAccount: 'cần có tài khoản',
+    invitation: 'Lời mời',
+    giveUp: 'Bỏ cuộc',
+    reset: 'Đặt lại',
     analyse: 'Phân tích',
+    newRecord: 'Kỷ lục mới!',
+    show: 'Hiện',
     hide: 'Ẩn',
   },
 
@@ -802,23 +933,51 @@ export const vi: Traduction = {
     doorLearn: 'Học cờ vua từ con số không',
     doorAnalyse: 'Phân tích một ván',
     doorComputer: 'Chơi với máy tính',
+    createAccount: 'Tạo tài khoản',
     community: 'Cộng đồng',
+    changeAvatar: 'Đổi ảnh đại diện',
+    sendFailed: 'Gửi không thành công.',
+    askPlaceholder: 'Đặt câu hỏi…',
+    levelBeginner: 'Mới chơi',
+    levelIntermediate: 'Trung cấp',
+    levelAdvanced: 'Nâng cao',
     positionCopied: 'Đã sao chép thế cờ',
     copyFailed: 'Không thể sao chép',
+    searchPlayer: 'Tìm người chơi…',
+    nobodyByThatName: 'Không có ai tên như vậy trong danh bạ.',
+    chapterDone: 'Đã xong chương',
+    wellPlayed: 'Chơi hay lắm',
+    hideOpening: 'Ẩn tên khai cuộc',
+    won: 'thắng',
+    lost: 'thua',
+    drawn: 'hòa',
+    noResult: 'không có kết quả',
     white: 'Trắng',
     black: 'Đen',
+    engineCouldntPlay: 'Máy không đi được. Hãy thử lại hoặc tải lại trang.',
     seeYouSoon: 'Hẹn gặp lại!',
+    installApp: 'Cài đặt ứng dụng',
+    theOpponent: 'đối thủ',
+    theComputer: 'máy tính',
+    justNow: 'vừa xong',
+    explorer: 'Trình khám phá',
+    openingExplorer: 'Trình khám phá khai cuộc',
+    computerTournament: 'Giải đấu với máy tính',
   },
 
   admin: {
     title: 'Quản trị',
     tabTools: 'Công cụ',
+    announceSend: 'Gửi',
+    notFound: 'Trang này không tồn tại',
     modeComputer: 'Đấu với máy',
     modeCorrespondence: 'Cờ thư',
     paceRapid: 'Cờ nhanh',
     paceClassical: 'Cờ tiêu chuẩn',
     puzzles: 'Câu đố',
+    filterOnline: 'Trực tuyến',
     password: 'Mật khẩu',
+    onlineMeasure: 'Trực tuyến',
     white: 'Trắng',
     black: 'Đen',
   },

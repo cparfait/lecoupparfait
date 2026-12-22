@@ -252,6 +252,7 @@ export const ka: Traduction = {
   live: {
     hintFailed: 'მინიშნების გამოთვლა ახლა ვერ ხერხდება.',
     resignConfirm: 'ნებდები?',
+    chatSend: 'გაგზავნა',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const ka: Traduction = {
     previous: 'წინა სვლა',
     list: 'სვლების სია',
     empty: 'გაკეთებული სვლები აქ გამოჩნდება.',
+  },
+
+  appli: {
+    title: 'Android აპი',
+    download: 'აპის ჩამოტვირთვა',
+    upToDate: 'განახლებულია',
+    update: 'განახლება',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const ka: Traduction = {
 
   learn: {
     title: 'სწავლა',
+    palierTitle: 'შენი საფეხური',
     ecouteTitle: 'პროგრამის მოსმენა',
     chapters: 'თავები',
     start: 'დაწყება',
     resume: 'გაგრძელება',
     correct: 'სწორია!',
+    levels: {
+      beginner: 'დამწყები',
+      intermediate: 'საშუალო',
+      advanced: 'მაღალი',
+    },
   },
 
   train: {
@@ -464,17 +478,31 @@ export const ka: Traduction = {
 
   progress: {
     title: 'წინსვლა',
+    palier: 'შენი საფეხური',
+    palierBlurb: 'რა ჯდება შენს დონეზე ყველაზე მეტი ქულა და რომელ მოტივებს ვერ ამჩნევ.',
     levelTest: 'დონის ტესტი',
+    levelTestBlurb:
+      'პოზიციები, რომლებიც პასუხების მიხედვით რთულდება ან მარტივდება. ბოლოს საფეხური და სავარჯიშო.',
     lessons: 'გაკვეთილები მითითებებით',
+    lessonsBlurb: 'დაფა, ხმა, რომელიც ყოველ სვლას ხსნის, და არაფერია ჩაკეტილი.',
     career: 'კარიერა',
+    careerBlurb: 'თავები გაკვეთილით, ამოცანებითა და ორთაბრძოლით.',
     puzzles: 'ამოცანები',
+    puzzlesBlurb: 'ერთი პოზიცია, ერთი სვლა. სირთულე შენ გერგება.',
     daily: 'დღის გამოწვევა',
+    dailyBlurb: 'ერთი და იგივე პოზიცია შენი დონის ყველასთვის. შემდეგი შუაღამისას მოვა.',
     dailyDone: 'შესრულდა',
   },
 
   level: {
     title: 'დონის ტესტი',
+    seeMyTier: 'ჩემი საფეხურის ნახვა',
     missed: 'აცდენა',
+    yourTier: 'შენი საფეხური',
+  },
+
+  tier: {
+    title: 'შენი საფეხური',
   },
 
   elo: {
@@ -550,6 +578,9 @@ export const ka: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'რაღაც შეცდომა მოხდა',
+    notFound: 'ეს გვერდი არ არსებობს',
+    backHome: 'მთავარზე დაბრუნება',
     playAGame: 'ითამაშე პარტია',
   },
 
@@ -559,12 +590,15 @@ export const ka: Traduction = {
     title: 'დებიუტები',
     whiteWins: 'თეთრები',
     blackWins: 'შავები',
+    bandBeginner: 'დამწყები',
   },
 
   friends: {
+    manyRequests: 'მეგობრობის მოთხოვნები: {n}',
     decline: 'უარყოფა',
     timeControl: 'დროის კონტროლი',
     play: 'თამაში',
+    online: 'ონლაინ',
   },
 
   profile: {
@@ -575,10 +609,19 @@ export const ka: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'მხოლოდ ამ მოწყობილობაზე.',
+    channelInvitation: 'თამაშის მოწვევები',
     channelFriends: 'მეგობრები',
     channelCorrespondence: 'მიმოწერითი',
     channelDailyChallenge: 'დღის გამოწვევა',
+    unsupported: 'ეს ბრაუზერი შეტყობინებებს ვერ მიიღებს.',
+    active: 'ეს მოწყობილობა შეტყობინებებს მიიღებს.',
+    whenWaiting: 'როცა ვინმე გელოდება',
     dailyChallenge: 'დღის გამოწვევა',
+    sendTest: 'ცდის გაგზავნა',
+    stop: 'აღარ მიიღო',
+    blurb: 'შეტყობინება, როცა მეგობარი გეპატიჟება, და დღის გამოწვევის შეხსენება. სხვა არაფერი.',
+    enable: 'შეტყობინებების ჩართვა',
   },
 
   settings: {
@@ -586,15 +629,18 @@ export const ka: Traduction = {
     subtitle: 'ყველაფერი მაშინვე მოქმედებს და ბრაუზერში ინახება.',
     tabsLabel: 'პარამეტრების ჯგუფები',
     tabs: {
+      echiquier: 'დაფა',
       son: 'ხმა და მეტყველება',
       ia: 'AI ასისტენტი',
       notifications: 'შეტყობინებები',
     },
     theme: 'თემა',
+    themeHint: 'ცვლის მთელი აპის განწყობას.',
     themes: {
       aurora: 'მუქი',
       clair: 'ღია',
     },
+    board: 'დაფა',
     boardTexture: 'უჯრები',
     pieceSet: 'ფიგურების ნაკრები',
     display: 'ჩვენება',
@@ -607,28 +653,39 @@ export const ka: Traduction = {
     white: 'თეთრები',
     black: 'შავები',
     coordinates: 'კოორდინატები',
+    coordinatesHint: 'ასოები და ციფრები დაფის კიდეებზე.',
     legalMoveHints: 'დასაშვები სვლები',
+    legalMoveHintsHint: 'აჩვენებს, სად შეუძლია წასვლა არჩეულ ფიგურას.',
     safetyHints: 'სვლების შეფერადება საფრთხის მიხედვით',
     memo: 'საკონტროლო სია ყოველი სვლის წინ',
     openingName: 'დებიუტის სახელი პარტიის დროს',
     announceOpening: 'დებიუტის ხმამაღლა თქმა',
+    announceOpeningHint: 'მწვრთნელი სახელს ამბობს ყოველი ცვლილებისას.',
     commentary: 'კომენტარის რეჟიმი',
     commentaryPause: 'დაცდა, სანამ წაიკითხავ',
     lastMoveHighlight: 'ბოლო სვლის გამოკვეთა',
     notation: 'სვლების ჩაწერა',
     whiteAlwaysBottom: 'თეთრები ყოველთვის ქვემოთ',
     highlightCheck: 'ქიშის ჩვენება',
+    highlightCheckHint: 'წითელი შუქი თავდასხმული მეფის გარშემო.',
     premove: 'წინასწარი სვლები',
+    premoveHint: 'ითამაშე მეტოქის ჯერზე; შენი სვლა მისი სვლისთანავე შესრულდება.',
     evalBarInGame: 'შეფასების ზოლი პარტიის დროს',
+    evalBarInGameHint:
+      'არ არის რეკომენდებული: თამაშისას შეფასების ნახვა ხელს გიშლის, თავად ისწავლო შეფასება.',
     animationSpeed: 'ანიმაციის სიჩქარე',
     animationInstant: 'მყისიერი',
     effects: 'ვიზუალური ეფექტები',
+    effectsHint: 'შეამცირე ეფექტები, თუ აპი ჭედავს.',
     effectsHigh: 'შთამბეჭდავი',
     effectsLow: 'წარმადობა',
     sound: 'ხმა და მეტყველება',
     soundEffects: 'ხმოვანი ეფექტები',
+    soundEffectsHint: 'სხვადასხვა ხმა სვლისთვის, აყვანისთვის და ქიშისთვის.',
     haptics: 'ვიბრაცია',
+    hapticsHint: 'ტელეფონი ვიბრირებს სვლისას, აყვანისას და შამათისას.',
     voiceEnabled: 'ხმოვანი კომენტარი',
+    voiceEnabledHint: 'მწვრთნელი განმარტებებს ხმამაღლა კითხულობს გაკვეთილებსა და ანალიზში.',
     volume: 'ხმის სიმძლავრე',
     speechEngine: 'მეტყველების ძრავა',
     engineNeural: 'ნეირონული ხმა (რეკომენდებული)',
@@ -652,11 +709,15 @@ export const ka: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'რუკის ნახვა',
+    hello: 'გამარჯობა, {pseudo}',
+    startCareer: 'დაიწყე კარიერა',
     start: 'დაწყება',
     analyseAGame: 'პარტიის ანალიზი',
   },
 
   chemin: {
+    tierUnknown: 'შენი საფეხური',
     daily: 'დღის გამოწვევა',
   },
 
@@ -685,6 +746,8 @@ export const ka: Traduction = {
     welcome: 'კეთილი იყოს შენი მობრძანება, {pseudo}.',
     welcomeBack: 'გვიხარია შენი ხელახლა ნახვა, {pseudo}.',
     language: 'ენა',
+    notificationsTitle: 'გაიგე, როცა მეგობარი გეპატიჟება',
+    notificationsEnable: 'შეტყობინებების ჩართვა',
     errors: {
       usernameTaken: 'ეს სახელი დაკავებულია.',
       invalidCredentials: 'არასწორი სახელი ან პაროლი.',
@@ -698,6 +761,8 @@ export const ka: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'მწვრთნელის დადუმება',
+    unmuteCoach: 'მწვრთნელის ხმის ჩართვა',
     previous: 'წინა',
     trapResume: 'გაგრძელება',
   },
@@ -708,8 +773,16 @@ export const ka: Traduction = {
     black: 'შავები',
   },
 
+  arena: {
+    soloTitle: 'ტურნირი კომპიუტერთან',
+  },
+
   studies: {
     share: 'გაზიარება',
+  },
+
+  watch: {
+    seeWhoPlays: 'ნახე, ვინ თამაშობს',
   },
 
   tools: {
@@ -724,29 +797,62 @@ export const ka: Traduction = {
   misc: {
     readMore: 'წაიკითხე მეტი',
     alsoIn: 'ასევე: {rubrique}',
+    exitFullscreen: 'სრული ეკრანიდან გასვლა',
+    fullscreen: 'სრული ეკრანი',
     dailyQuest: 'დღის დავალება',
+    allQuestsDone: 'დღის ყველა მისია შესრულებულია. შემდეგი შუაღამისას მოვა.',
+    seeMyDay: 'ჩემი დღე',
     opponentThinking: 'მეტოქე ფიქრობს…',
     yourTurn: 'შენი ჯერია',
     whiteToMove: 'თეთრების სვლაა',
     blackToMove: 'შავების სვლაა',
+    wonShort: 'მოგება',
+    noResult: 'უშედეგო',
     chesscomHandle: 'შენი სახელი Chess.com-ზე',
   },
 
   quests: {
     left: 'დღეს დაგრჩა {n} დავალება.',
     leftOne: 'დღეს დაგრჩა {n} დავალება.',
+    daily: 'ამოხსენი დღის გამოწვევა',
     dailyAction: 'იპოვე სვლა',
     play: 'ითამაშე პარტია',
+    win: 'მოიგე პარტია',
+    threePuzzles: 'ამოხსენი 3 ამოცანა ზედიზედ',
+    solvePuzzles: 'ამოხსენი ამოცანები',
   },
 
   last: {
     readMore: 'წაიკითხე მეტი',
+    installTitle: 'Le Coup Parfait-ის დაყენება',
+    installBlurb: 'ხატულა მთავარ ეკრანზე, სრულ ეკრანზე. მაღაზიის გარეშე.',
+    notifyTitle: 'გაიგე, როცა მეგობარი გეპატიჟება',
+    later: 'მოგვიანებით',
+    askWhatToSee: 'რა უნდა დამენახა?',
+    askWhatThreatens: 'რით მემუქრება ახლა მეტოქე?',
+    askThePlan: 'რა გეგმაა აქედან?',
+    askWhatToWatch: 'რას უნდა ვუფრთხილდე?',
+    muteCoach: 'მწვრთნელის დადუმება',
+    unmuteCoach: 'მწვრთნელის ხმის ჩართვა',
+    board: 'დაფა',
+    pointsCount: '{n} ქულა',
     seeThePage: 'გვერდის ნახვა',
+    whyThisMove: 'რატომ ეს სვლა?',
+    replayMove: 'სვლის გამეორება',
+    nowYourFriend: '{pseudo} ახლა შენი მეგობარია.',
+    friendRequests: 'მეგობრობის მოთხოვნები: {n}',
+    online: 'ონლაინ',
     gameInProgress: 'მიმდინარე პარტია',
+    seeWhoPlays: 'ნახე, ვინ თამაშობს',
   },
 
   api: {
     passwordTooShort: 'პაროლი ძალიან მოკლეა (მინიმუმ 8 სიმბოლო).',
+  },
+
+  niveaux: {
+    debutant: 'დამწყები',
+    confirme: 'მაღალი',
   },
 
   arbitrage: {
@@ -755,6 +861,7 @@ export const ka: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android აპი',
     installDesktop: 'კომპიუტერზე დაყენება',
     about: 'შესახებ',
     admin: 'ადმინისტრირება',
@@ -762,6 +869,7 @@ export const ka: Traduction = {
     analysis: 'პარტიის ანალიზი',
     learn: 'სწავლა',
     levelTest: 'დონის ტესტი',
+    tier: 'შენი საფეხური',
     career: 'კარიერა',
     leaderboard: 'რეიტინგის ცხრილი',
     community: 'საზოგადოება',
@@ -785,16 +893,39 @@ export const ka: Traduction = {
     rush: 'Puzzle rush',
     stats: 'სტატისტიკა',
     tournaments: 'ტურნირები',
+    computerTournament: 'ტურნირი კომპიუტერთან',
     vision: 'დაფის ხედვა',
   },
 
   bits: {
+    challengeFrom: '{pseudo} პარტიაში გიწვევს',
+    paste: 'ჩასმა',
+    asImage: 'სურათი',
+    flip: 'შებრუნება',
+    clear: 'დაცარიელება',
+    remove: 'წაშლა',
+    refresh: 'განახლება',
+    chapter: 'თავი',
     undo: 'გაუქმება',
+    options: 'ვარიანტები',
+    seeMyTier: 'ჩემი საფეხურის ნახვა',
+    watch: 'ყურება',
+    back: 'უკან',
+    startPosition: 'საწყისი პოზიცია',
     nextMove: 'შემდეგი სვლა',
     toEnd: 'დასასრული',
+    capturedPieces: 'აყვანილი ფიგურები',
+    send: 'გაგზავნა',
+    goDeeper: 'ჩაღრმავება',
     load: 'ჩატვირთვა',
+    sections: 'განყოფილებები',
     needsAccount: 'საჭიროა ანგარიში',
+    invitation: 'მოწვევა',
+    giveUp: 'დანებება',
+    reset: 'ჩამოყრა',
     analyse: 'ანალიზი',
+    newRecord: 'ახალი რეკორდი!',
+    show: 'ჩვენება',
     hide: 'დამალვა',
   },
 
@@ -802,23 +933,51 @@ export const ka: Traduction = {
     doorLearn: 'ისწავლე ჭადრაკი ნულიდან',
     doorAnalyse: 'პარტიის ანალიზი',
     doorComputer: 'ეთამაშე კომპიუტერს',
+    createAccount: 'ანგარიშის შექმნა',
     community: 'საზოგადოება',
+    changeAvatar: 'ავატარის შეცვლა',
+    sendFailed: 'გაგზავნა ვერ მოხერხდა.',
+    askPlaceholder: 'დასვი შეკითხვა…',
+    levelBeginner: 'დამწყები',
+    levelIntermediate: 'საშუალო',
+    levelAdvanced: 'მაღალი',
     positionCopied: 'პოზიცია დაკოპირდა',
     copyFailed: 'კოპირება ვერ ხერხდება',
+    searchPlayer: 'მოთამაშის ძებნა…',
+    nobodyByThatName: 'ამ სახელით სიაში არავინაა.',
+    chapterDone: 'თავი დასრულდა',
+    wellPlayed: 'კარგად ითამაშე',
+    hideOpening: 'დებიუტის სახელის დამალვა',
+    won: 'მოგება',
+    lost: 'წაგება',
+    drawn: 'ფრე',
+    noResult: 'უშედეგო',
     white: 'თეთრები',
     black: 'შავები',
+    engineCouldntPlay: 'ძრავამ სვლა ვერ გააკეთა. სცადე ხელახლა ან განაახლე გვერდი.',
     seeYouSoon: 'დროებით!',
+    installApp: 'აპის დაყენება',
+    theOpponent: 'მეტოქე',
+    theComputer: 'კომპიუტერი',
+    justNow: 'ახლახან',
+    explorer: 'მკვლევარი',
+    openingExplorer: 'დებიუტების მკვლევარი',
+    computerTournament: 'ტურნირი კომპიუტერთან',
   },
 
   admin: {
     title: 'ადმინისტრირება',
     tabTools: 'ხელსაწყოები',
+    announceSend: 'გაგზავნა',
+    notFound: 'ეს გვერდი არ არსებობს',
     modeComputer: 'კომპიუტერის წინააღმდეგ',
     modeCorrespondence: 'მიმოწერითი',
     paceRapid: 'რაპიდი',
     paceClassical: 'კლასიკური',
     puzzles: 'ამოცანები',
+    filterOnline: 'ონლაინ',
     password: 'პაროლი',
+    onlineMeasure: 'ონლაინ',
     white: 'თეთრები',
     black: 'შავები',
   },

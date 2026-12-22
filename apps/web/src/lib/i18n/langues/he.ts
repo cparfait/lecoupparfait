@@ -247,6 +247,7 @@ export const he: Traduction = {
   live: {
     hintFailed: 'אי אפשר לחשב רמז כרגע.',
     resignConfirm: 'להיכנע במשחק?',
+    chatSend: 'שליחה',
   },
 
   appariement: {
@@ -321,6 +322,13 @@ export const he: Traduction = {
     previous: 'המסע הקודם',
     list: 'רשימת המסעים',
     empty: 'המסעים שישוחקו יופיעו כאן.',
+  },
+
+  appli: {
+    title: 'אפליקציית Android',
+    download: 'הורדת האפליקציה',
+    upToDate: 'מעודכן',
+    update: 'עדכון',
   },
 
   game: {
@@ -440,11 +448,17 @@ export const he: Traduction = {
 
   learn: {
     title: 'לימוד',
+    palierTitle: 'הדרגה שלך',
     ecouteTitle: 'האזנה לתוכנית',
     chapters: 'פרקים',
     start: 'התחלה',
     resume: 'המשך',
     correct: 'נכון!',
+    levels: {
+      beginner: 'מתחילים',
+      intermediate: 'בינוני',
+      advanced: 'מתקדמים',
+    },
   },
 
   train: {
@@ -458,17 +472,30 @@ export const he: Traduction = {
 
   progress: {
     title: 'התקדמות',
+    palier: 'הדרגה שלך',
+    palierBlurb: 'מה עולה הכי הרבה נקודות ברמה שלך ואילו מוטיבים חומקים ממך.',
     levelTest: 'מבחן רמה',
+    levelTestBlurb: 'עמדות קשות או קלות יותר לפי התשובות. בסוף, דרגה ומה כדאי לתרגל.',
     lessons: 'שיעורים מודרכים',
+    lessonsBlurb: 'לוח, קול שמסביר כל מסע, ושום דבר לא נעול.',
     career: 'קריירה',
+    careerBlurb: 'פרקים לעבור, בכל אחד שיעור, חידות ודו־קרב.',
     puzzles: 'חידות',
+    puzzlesBlurb: 'עמדה אחת, מסע אחד למצוא. הקושי מתאים את עצמו אליך.',
     daily: 'האתגר היומי',
+    dailyBlurb: 'אותה עמדה לכל מי שברמה שלך. הבאה מגיעה בחצות.',
     dailyDone: 'בוצע',
   },
 
   level: {
     title: 'מבחן רמה',
+    seeMyTier: 'לצפייה בדרגה שלי',
     missed: 'החטאה',
+    yourTier: 'הדרגה שלך',
+  },
+
+  tier: {
+    title: 'הדרגה שלך',
   },
 
   elo: {
@@ -544,6 +571,9 @@ export const he: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'משהו השתבש',
+    notFound: 'הדף הזה לא קיים',
+    backHome: 'חזרה לדף הבית',
     playAGame: 'לשחק משחק',
   },
 
@@ -553,12 +583,15 @@ export const he: Traduction = {
     title: 'פתיחות',
     whiteWins: 'לבן',
     blackWins: 'שחור',
+    bandBeginner: 'מתחילים',
   },
 
   friends: {
+    manyRequests: 'בקשות חברות: {n}',
     decline: 'דחייה',
     timeControl: 'קצב זמן',
     play: 'משחק',
+    online: 'בחיבור',
   },
 
   profile: {
@@ -569,10 +602,19 @@ export const he: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'רק במכשיר הזה.',
+    channelInvitation: 'הזמנות למשחק',
     channelFriends: 'חברים',
     channelCorrespondence: 'התכתבות',
     channelDailyChallenge: 'האתגר היומי',
+    unsupported: 'הדפדפן הזה לא יכול לקבל התראות.',
+    active: 'המכשיר הזה יקבל התראות.',
+    whenWaiting: 'כשמישהו מחכה לך',
     dailyChallenge: 'האתגר היומי',
+    sendTest: 'שליחת בדיקה',
+    stop: 'להפסיק לקבל',
+    blurb: 'הודעה כשחבר מזמין אותך ותזכורת לאתגר היומי. שום דבר אחר.',
+    enable: 'הפעלת התראות',
   },
 
   settings: {
@@ -580,15 +622,18 @@ export const he: Traduction = {
     subtitle: 'הכול חל מיד ונשמר בדפדפן שלך.',
     tabsLabel: 'קבוצות הגדרות',
     tabs: {
+      echiquier: 'לוח',
       son: 'צליל וקול',
       ia: 'עוזר בינה מלאכותית',
       notifications: 'התראות',
     },
     theme: 'ערכת נושא',
+    themeHint: 'משנה את האווירה של כל האפליקציה.',
     themes: {
       aurora: 'כהה',
       clair: 'בהירה',
     },
+    board: 'לוח',
     boardTexture: 'משבצות',
     pieceSet: 'ערכת כלים',
     display: 'תצוגה',
@@ -601,28 +646,38 @@ export const he: Traduction = {
     white: 'לבן',
     black: 'שחור',
     coordinates: 'קואורדינטות',
+    coordinatesHint: 'אותיות ומספרים בשולי הלוח.',
     legalMoveHints: 'מסעים חוקיים',
+    legalMoveHintsHint: 'מציג את המשבצות שהכלי הנבחר יכול להגיע אליהן.',
     safetyHints: 'צביעת מסעים לפי הסכנה',
     memo: 'רשימת בדיקה לפני כל מסע',
     openingName: 'שם הפתיחה במהלך המשחק',
     announceOpening: 'הקראת שם הפתיחה',
+    announceOpeningHint: 'המאמן אומר את השם בכל פעם שהוא משתנה.',
     commentary: 'מצב פרשנות',
     commentaryPause: 'להמתין עד סוף הקריאה',
     lastMoveHighlight: 'הדגשת המסע האחרון',
     notation: 'רישום המסעים',
     whiteAlwaysBottom: 'הלבן תמיד למטה',
     highlightCheck: 'סימון שח',
+    highlightCheckHint: 'הילה אדומה סביב המלך המותקף.',
     premove: 'מסעים מוקדמים',
+    premoveHint: 'לשחק בתור היריב; המסע יבוצע מיד אחרי שלו.',
     evalBarInGame: 'סרגל הערכה במהלך המשחק',
+    evalBarInGameHint: 'לא מומלץ: מי שרואה את ההערכה תוך כדי משחק לא לומד להעריך לבד.',
     animationSpeed: 'מהירות ההנפשה',
     animationInstant: 'מיידי',
     effects: 'אפקטים חזותיים',
+    effectsHint: 'כדאי להפחית אפקטים אם הממשק מקרטע.',
     effectsHigh: 'מרהיב',
     effectsLow: 'ביצועים',
     sound: 'צליל וקול',
     soundEffects: 'אפקטים קוליים',
+    soundEffectsHint: 'צליל שונה למסע, להכאה ולשח.',
     haptics: 'רטט',
+    hapticsHint: 'הטלפון רוטט במסעים, בהכאות ובמט.',
     voiceEnabled: 'פרשנות מדוברת',
+    voiceEnabledHint: 'המאמן מקריא את ההסברים בשיעורים ובניתוח.',
     volume: 'עוצמה',
     speechEngine: 'מנוע דיבור',
     engineNeural: 'קול נוירוני (מומלץ)',
@@ -646,11 +701,15 @@ export const he: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'לצפייה במפה',
+    hello: 'שלום {pseudo}',
+    startCareer: 'להתחיל את הקריירה',
     start: 'התחלה',
     analyseAGame: 'ניתוח משחק',
   },
 
   chemin: {
+    tierUnknown: 'הדרגה שלך',
     daily: 'האתגר היומי',
   },
 
@@ -679,6 +738,8 @@ export const he: Traduction = {
     welcome: 'ברוכים הבאים, {pseudo}.',
     welcomeBack: 'טוב לראות אותך שוב, {pseudo}.',
     language: 'שפה',
+    notificationsTitle: 'לדעת כשחבר מזמין אותך',
+    notificationsEnable: 'הפעלת התראות',
     errors: {
       usernameTaken: 'שם המשתמש הזה תפוס.',
       invalidCredentials: 'שם משתמש או סיסמה שגויים.',
@@ -692,6 +753,8 @@ export const he: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'השתקת המאמן',
+    unmuteCoach: 'הפעלת קול המאמן',
     previous: 'הקודם',
     trapResume: 'המשך',
   },
@@ -702,8 +765,16 @@ export const he: Traduction = {
     black: 'שחור',
   },
 
+  arena: {
+    soloTitle: 'טורניר נגד המחשב',
+  },
+
   studies: {
     share: 'שיתוף',
+  },
+
+  watch: {
+    seeWhoPlays: 'לראות מי משחק',
   },
 
   tools: {
@@ -718,29 +789,62 @@ export const he: Traduction = {
   misc: {
     readMore: 'קריאה נוספת',
     alsoIn: 'גם ב{rubrique}',
+    exitFullscreen: 'יציאה ממסך מלא',
+    fullscreen: 'מסך מלא',
     dailyQuest: 'משימה יומית',
+    allQuestsDone: 'כל המשימות היומיות הושלמו. הבאה מגיעה בחצות.',
+    seeMyDay: 'היום שלי',
     opponentThinking: 'היריב חושב…',
     yourTurn: 'תורך',
     whiteToMove: 'תור הלבן',
     blackToMove: 'תור השחור',
+    wonShort: 'ניצחון',
+    noResult: 'ללא תוצאה',
     chesscomHandle: 'השם שלך ב־Chess.com',
   },
 
   quests: {
     left: 'נשארו לך {n} משימות להיום.',
     leftOne: 'נשארה לך משימה ({n}) להיום.',
+    daily: 'לפתור את האתגר היומי',
     dailyAction: 'מציאת המסע',
     play: 'לשחק משחק',
+    win: 'לנצח במשחק',
+    threePuzzles: 'לפתור 3 חידות ברצף',
+    solvePuzzles: 'לפתור חידות',
   },
 
   last: {
     readMore: 'קריאה נוספת',
+    installTitle: 'התקנת Le Coup Parfait',
+    installBlurb: 'סמל במסך הבית, במסך מלא. בלי חנות אפליקציות.',
+    notifyTitle: 'לדעת כשחבר מזמין אותך',
+    later: 'אחר כך',
+    askWhatToSee: 'מה היה עליי לראות?',
+    askWhatThreatens: 'במה היריב מאיים עכשיו?',
+    askThePlan: 'מה התוכנית מכאן?',
+    askWhatToWatch: 'ממה עליי להיזהר?',
+    muteCoach: 'השתקת המאמן',
+    unmuteCoach: 'הפעלת קול המאמן',
+    board: 'לוח',
+    pointsCount: '{n} נקודות',
     seeThePage: 'לצפייה בדף',
+    whyThisMove: 'למה המסע הזה?',
+    replayMove: 'לשחק שוב את המסע',
+    nowYourFriend: 'עכשיו יש ביניכם חברות: {pseudo}.',
+    friendRequests: 'בקשות חברות: {n}',
+    online: 'בחיבור',
     gameInProgress: 'משחק פעיל',
+    seeWhoPlays: 'לראות מי משחק',
   },
 
   api: {
     passwordTooShort: 'הסיסמה קצרה מדי (לפחות 8 תווים).',
+  },
+
+  niveaux: {
+    debutant: 'מתחילים',
+    confirme: 'מתקדמים',
   },
 
   arbitrage: {
@@ -749,6 +853,7 @@ export const he: Traduction = {
   },
 
   meta: {
+    androidApp: 'אפליקציית Android',
     installDesktop: 'התקנה במחשב',
     about: 'אודות',
     admin: 'ניהול',
@@ -756,6 +861,7 @@ export const he: Traduction = {
     analysis: 'ניתוח משחק',
     learn: 'לימוד',
     levelTest: 'מבחן רמה',
+    tier: 'הדרגה שלך',
     career: 'קריירה',
     leaderboard: 'טבלת דירוג',
     community: 'קהילה',
@@ -779,16 +885,39 @@ export const he: Traduction = {
     rush: 'Puzzle rush',
     stats: 'סטטיסטיקה',
     tournaments: 'טורנירים',
+    computerTournament: 'טורניר נגד המחשב',
     vision: 'ראיית לוח',
   },
 
   bits: {
+    challengeFrom: 'אתגר למשחק מאת {pseudo}',
+    paste: 'הדבקה',
+    asImage: 'תמונה',
+    flip: 'היפוך',
+    clear: 'ריקון',
+    remove: 'הסרה',
+    refresh: 'רענון',
+    chapter: 'פרק',
     undo: 'ביטול',
+    options: 'אפשרויות',
+    seeMyTier: 'לצפייה בדרגה שלי',
+    watch: 'צפייה',
+    back: 'חזרה',
+    startPosition: 'עמדת הפתיחה',
     nextMove: 'המסע הבא',
     toEnd: 'סוף',
+    capturedPieces: 'כלים שהוכו',
+    send: 'שליחה',
+    goDeeper: 'להעמיק',
     load: 'טעינה',
+    sections: 'מדורים',
     needsAccount: 'דורש חשבון',
+    invitation: 'הזמנה',
+    giveUp: 'לוותר',
+    reset: 'איפוס',
     analyse: 'ניתוח',
+    newRecord: 'שיא חדש!',
+    show: 'הצגה',
     hide: 'הסתרה',
   },
 
@@ -796,23 +925,51 @@ export const he: Traduction = {
     doorLearn: 'ללמוד שחמט מאפס',
     doorAnalyse: 'ניתוח משחק',
     doorComputer: 'לשחק נגד המחשב',
+    createAccount: 'יצירת חשבון',
     community: 'קהילה',
+    changeAvatar: 'החלפת אווטאר',
+    sendFailed: 'השליחה נכשלה.',
+    askPlaceholder: 'כאן שואלים…',
+    levelBeginner: 'מתחילים',
+    levelIntermediate: 'בינוני',
+    levelAdvanced: 'מתקדמים',
     positionCopied: 'העמדה הועתקה',
     copyFailed: 'אי אפשר להעתיק',
+    searchPlayer: 'חיפוש שחקן…',
+    nobodyByThatName: 'אין מישהו בשם הזה במדריך.',
+    chapterDone: 'הפרק הושלם',
+    wellPlayed: 'שיחקת יפה',
+    hideOpening: 'הסתרת שם הפתיחה',
+    won: 'ניצחון',
+    lost: 'הפסד',
+    drawn: 'תיקו',
+    noResult: 'ללא תוצאה',
     white: 'לבן',
     black: 'שחור',
+    engineCouldntPlay: 'המנוע לא הצליח לשחק. אפשר לנסות שוב או לרענן את הדף.',
     seeYouSoon: 'להתראות!',
+    installApp: 'התקנת האפליקציה',
+    theOpponent: 'היריב',
+    theComputer: 'המחשב',
+    justNow: 'ממש עכשיו',
+    explorer: 'הסייר',
+    openingExplorer: 'סייר הפתיחות',
+    computerTournament: 'טורניר נגד המחשב',
   },
 
   admin: {
     title: 'ניהול',
     tabTools: 'כלים',
+    announceSend: 'שליחה',
+    notFound: 'הדף הזה לא קיים',
     modeComputer: 'נגד המחשב',
     modeCorrespondence: 'התכתבות',
     paceRapid: 'מהיר',
     paceClassical: 'קלאסי',
     puzzles: 'חידות',
+    filterOnline: 'בחיבור',
     password: 'סיסמה',
+    onlineMeasure: 'בחיבור',
     white: 'לבן',
     black: 'שחור',
   },

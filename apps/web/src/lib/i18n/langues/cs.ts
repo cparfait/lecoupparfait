@@ -277,6 +277,7 @@ export const cs: Traduction = {
   live: {
     hintFailed: 'Nápovědu teď nelze spočítat.',
     resignConfirm: 'Vzdát partii?',
+    chatSend: 'Odeslat',
   },
 
   appariement: {
@@ -351,6 +352,13 @@ export const cs: Traduction = {
     previous: 'Předchozí tah',
     list: 'Seznam tahů',
     empty: 'Zahrané tahy se objeví zde.',
+  },
+
+  appli: {
+    title: 'Aplikace pro Android',
+    download: 'Stáhnout aplikaci',
+    upToDate: 'Aktuální',
+    update: 'Aktualizovat',
   },
 
   game: {
@@ -515,6 +523,7 @@ export const cs: Traduction = {
   learn: {
     title: 'Učit se',
     subtitle: 'Vedené lekce, tvým tempem, se šachovnicí a hlasem.',
+    palierTitle: 'Tvůj stupeň',
     ecouteTitle: 'Poslouchat kurz',
     chapters: 'Kapitoly',
     lessons: 'lekcí',
@@ -549,17 +558,30 @@ export const cs: Traduction = {
 
   progress: {
     title: 'Zlepšit se',
+    palier: 'Tvůj stupeň',
+    palierBlurb: 'Co na tvé úrovni stojí nejvíc bodů a které motivy ti unikají.',
     levelTest: 'Test úrovně',
+    levelTestBlurb: 'Pozice těžší nebo lehčí podle tvých odpovědí. Na konci stupeň a co trénovat.',
     lessons: 'Vedené lekce',
+    lessonsBlurb: 'Šachovnice, hlas, který vysvětlí každý tah, a nic není zamčené.',
     career: 'Kariéra',
+    careerBlurb: 'Kapitoly k projití, každá s lekcí, úlohami a soubojem.',
     puzzles: 'Úlohy',
+    puzzlesBlurb: 'Jedna pozice, jeden tah k nalezení. Obtížnost se přizpůsobí tobě.',
     daily: 'Výzva dne',
+    dailyBlurb: 'Stejná pozice pro všechny na tvé úrovni. Další přijde o půlnoci.',
     dailyDone: 'hotovo',
   },
 
   level: {
     title: 'Test úrovně',
+    seeMyTier: 'Zobrazit můj stupeň',
     missed: 'Vedle',
+    yourTier: 'Tvůj stupeň',
+  },
+
+  tier: {
+    title: 'Tvůj stupeň',
   },
 
   elo: {
@@ -646,6 +668,9 @@ export const cs: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Něco se pokazilo',
+    notFound: 'Tato stránka neexistuje',
+    backHome: 'Zpět na úvod',
     playAGame: 'Zahrát partii',
   },
 
@@ -668,9 +693,11 @@ export const cs: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Žádosti o přátelství: {n}',
     decline: 'Odmítnout',
     timeControl: 'Tempo hry',
     play: 'Hrát',
+    online: 'Online',
   },
 
   profile: {
@@ -697,10 +724,19 @@ export const cs: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Jen na tomto zařízení.',
+    channelInvitation: 'Pozvánky ke hře',
     channelFriends: 'Přátelé',
     channelCorrespondence: 'Korespondenční',
     channelDailyChallenge: 'Výzva dne',
+    unsupported: 'Tento prohlížeč neumí přijímat oznámení.',
+    active: 'Toto zařízení bude dostávat oznámení.',
+    whenWaiting: 'Když na tebe někdo čeká',
     dailyChallenge: 'Výzva dne',
+    sendTest: 'Poslat zkoušku',
+    stop: 'Už nedostávat',
+    blurb: 'Zpráva, když tě kamarád pozve, a připomínka denní výzvy. Nic víc.',
+    enable: 'Zapnout oznámení',
   },
 
   settings: {
@@ -716,6 +752,7 @@ export const cs: Traduction = {
     },
     appearance: 'Vzhled',
     theme: 'Motiv',
+    themeHint: 'Změní náladu celé aplikace.',
     themes: {
       aurora: 'Tmavý',
       clair: 'Světlý',
@@ -733,28 +770,38 @@ export const cs: Traduction = {
     white: 'bílé',
     black: 'černé',
     coordinates: 'Zobrazit souřadnice',
+    coordinatesHint: 'Písmena a čísla po okrajích šachovnice.',
     legalMoveHints: 'Zobrazit možné tahy',
+    legalMoveHintsHint: 'Ukáže pole, kam může vybraná figura.',
     safetyHints: 'Obarvit tahy podle nebezpečí',
     memo: 'Kontrolní seznam před každým tahem',
     openingName: 'Název zahájení během partie',
     announceOpening: 'Říkat zahájení nahlas',
+    announceOpeningHint: 'Trenér řekne název, kdykoli se změní.',
     commentary: 'Režim komentáře',
     commentaryPause: 'Počkat, až si to přečteš',
     lastMoveHighlight: 'Zvýraznit poslední tah',
     notation: 'Zápis tahů',
     whiteAlwaysBottom: 'Bílý vždy dole',
     highlightCheck: 'Upozornit na šach',
+    highlightCheckHint: 'Červená záře kolem napadeného krále.',
     premove: 'Povolit předtahy',
+    premoveHint: 'Hraj během soupeřova tahu; tvůj tah přijde hned po něm.',
     evalBarInGame: 'Ukazatel hodnocení během partie',
+    evalBarInGameHint: 'Nedoporučeno: kdo při hře vidí hodnocení, nenaučí se hodnotit sám.',
     animationSpeed: 'Rychlost animace',
     animationInstant: 'okamžitě',
     effects: 'Vizuální efekty',
+    effectsHint: 'Omez efekty, pokud se rozhraní seká.',
     effectsHigh: 'Efektní',
     effectsLow: 'Výkon',
     sound: 'Zvuk',
     soundEffects: 'Zvukové efekty',
+    soundEffectsHint: 'Jiný zvuk pro tah, braní a šach.',
     haptics: 'Vibrace',
+    hapticsHint: 'Telefon vibruje při tazích, braní a matu.',
     voiceEnabled: 'Mluvený komentář',
+    voiceEnabledHint: 'Trenér čte svá vysvětlení nahlas v lekcích i analýze.',
     volume: 'Hlasitost',
     speechEngine: 'Hlasový modul',
     engineNeural: 'Neuronový hlas (doporučeno)',
@@ -778,11 +825,15 @@ export const cs: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Zobrazit mapu',
+    hello: 'Ahoj, {pseudo}',
+    startCareer: 'Začít kariéru',
     start: 'Začít',
     analyseAGame: 'Analyzovat partii',
   },
 
   chemin: {
+    tierUnknown: 'Tvůj stupeň',
     daily: 'Výzva dne',
     streak: 'Série',
   },
@@ -818,6 +869,8 @@ export const cs: Traduction = {
     welcome: 'Vítej, {pseudo}.',
     welcomeBack: 'Rádi tě zase vidíme, {pseudo}.',
     language: 'Jazyk',
+    notificationsTitle: 'Dozvíš se, když tě kamarád pozve',
+    notificationsEnable: 'Zapnout oznámení',
     errors: {
       usernameTaken: 'Toto jméno je už obsazené.',
       invalidCredentials: 'Nesprávné jméno nebo heslo.',
@@ -832,6 +885,8 @@ export const cs: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Ztlumit trenéra',
+    unmuteCoach: 'Zapnout hlas trenéra',
     previous: 'Předchozí',
     nextLesson: 'Další lekce',
     trapResume: 'Pokračovat',
@@ -847,8 +902,16 @@ export const cs: Traduction = {
     black: 'Černý',
   },
 
+  arena: {
+    soloTitle: 'Turnaj proti počítači',
+  },
+
   studies: {
     share: 'Sdílet',
+  },
+
+  watch: {
+    seeWhoPlays: 'Podívat se, kdo hraje',
   },
 
   tools: {
@@ -863,11 +926,17 @@ export const cs: Traduction = {
   misc: {
     readMore: 'Číst dál',
     alsoIn: 'Také v sekci {rubrique}',
+    exitFullscreen: 'Ukončit celou obrazovku',
+    fullscreen: 'Celá obrazovka',
     dailyQuest: 'Úkol dne',
+    allQuestsDone: 'Všechny denní úkoly jsou hotové. Další přijde o půlnoci.',
+    seeMyDay: 'Můj den',
     opponentThinking: 'Soupeř přemýšlí…',
     yourTurn: 'Jsi na tahu',
     whiteToMove: 'Bílý na tahu',
     blackToMove: 'Černý na tahu',
+    wonShort: 'výhra',
+    noResult: 'bez výsledku',
     stopReading: 'Zastavit čtení',
     chesscomHandle: 'tvé jméno na Chess.com',
   },
@@ -875,15 +944,36 @@ export const cs: Traduction = {
   quests: {
     left: 'Dnes ti zbývá úkolů: {n}.',
     leftOne: 'Dnes ti zbývá {n} úkol.',
+    daily: 'Vyřešit denní výzvu',
     dailyAction: 'Najít tah',
     play: 'Zahrát partii',
+    win: 'Vyhrát partii',
+    threePuzzles: 'Vyřešit 3 úlohy za sebou',
+    solvePuzzles: 'Řešit úlohy',
   },
 
   last: {
     readMore: 'Číst dál',
+    installTitle: 'Nainstalovat Le Coup Parfait',
+    installBlurb: 'Ikona na domovské obrazovce, na celou obrazovku. Bez obchodu s aplikacemi.',
+    notifyTitle: 'Dozvíš se, když tě kamarád pozve',
+    later: 'Později',
+    askWhatToSee: 'Co bylo třeba vidět?',
+    askWhatThreatens: 'Čím teď soupeř hrozí?',
+    askThePlan: 'Jaký je odsud plán?',
+    askWhatToWatch: 'Na co si mám dát pozor?',
+    muteCoach: 'Ztlumit trenéra',
+    unmuteCoach: 'Zapnout hlas trenéra',
     board: 'Šachovnice',
+    pointsCount: 'Body: {n}',
     seeThePage: 'Zobrazit stránku',
+    whyThisMove: 'Proč tento tah?',
+    replayMove: 'Zopakovat tah',
+    nowYourFriend: '{pseudo} je teď mezi tvými přáteli.',
+    friendRequests: 'Žádosti o přátelství: {n}',
+    online: 'Online',
     gameInProgress: 'Probíhající partie',
+    seeWhoPlays: 'Podívat se, kdo hraje',
   },
 
   api: {
@@ -928,6 +1018,7 @@ export const cs: Traduction = {
   },
 
   meta: {
+    androidApp: 'Aplikace pro Android',
     installDesktop: 'Nainstalovat do počítače',
     about: 'O projektu',
     admin: 'Správa',
@@ -935,6 +1026,7 @@ export const cs: Traduction = {
     analysis: 'Analyzovat partii',
     learn: 'Učit se',
     levelTest: 'Test úrovně',
+    tier: 'Tvůj stupeň',
     career: 'Kariéra',
     leaderboard: 'Žebříček',
     community: 'Komunita',
@@ -959,6 +1051,7 @@ export const cs: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistiky',
     tournaments: 'Turnaje',
+    computerTournament: 'Turnaj proti počítači',
     vision: 'Pohled na šachovnici',
   },
 
@@ -967,12 +1060,34 @@ export const cs: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} tě vyzývá na partii',
+    paste: 'Vložit',
+    asImage: 'Obrázek',
+    flip: 'Otočit',
+    clear: 'Vyprázdnit',
+    remove: 'Odebrat',
+    refresh: 'Obnovit',
+    chapter: 'Kapitola',
     undo: 'Zpět',
+    options: 'Možnosti',
+    seeMyTier: 'Zobrazit můj stupeň',
+    watch: 'Sledovat',
+    back: 'Zpět',
+    startPosition: 'Základní postavení',
     nextMove: 'Další tah',
     toEnd: 'Konec',
+    capturedPieces: 'Sebrané figury',
+    send: 'Odeslat',
+    goDeeper: 'Jít do hloubky',
     load: 'Načíst',
+    sections: 'Oddíly',
     needsAccount: 'vyžaduje účet',
+    invitation: 'Pozvánka',
+    giveUp: 'Vzdát',
+    reset: 'Resetovat',
     analyse: 'Analýza',
+    newRecord: 'Nový rekord!',
+    show: 'Zobrazit',
     hide: 'Skrýt',
   },
 
@@ -980,27 +1095,52 @@ export const cs: Traduction = {
     doorLearn: 'Naučit se šachy od nuly',
     doorAnalyse: 'Analyzovat partii',
     doorComputer: 'Hrát proti počítači',
+    createAccount: 'Vytvořit účet',
     community: 'Komunita',
+    changeAvatar: 'Změnit avatar',
+    sendFailed: 'Odeslání se nezdařilo.',
+    askPlaceholder: 'Polož otázku…',
     levelBeginner: 'Začátečník',
     levelIntermediate: 'Pokročilý',
     levelAdvanced: 'Zkušený',
     positionCopied: 'Pozice zkopírována',
     copyFailed: 'Nelze zkopírovat',
+    searchPlayer: 'Hledat hráče…',
+    nobodyByThatName: 'Nikdo s tímto jménem v seznamu není.',
+    chapterDone: 'Kapitola dokončena',
+    wellPlayed: 'Dobře zahráno',
+    hideOpening: 'Skrýt název zahájení',
+    won: 'výhra',
+    lost: 'prohra',
+    drawn: 'remíza',
+    noResult: 'bez výsledku',
     white: 'Bílý',
     black: 'Černý',
+    engineCouldntPlay: 'Engine nemohl táhnout. Zkus to znovu nebo načti stránku.',
     seeYouSoon: 'Na viděnou!',
+    installApp: 'Nainstalovat aplikaci',
+    theOpponent: 'soupeř',
+    theComputer: 'počítač',
+    justNow: 'právě teď',
+    explorer: 'Průzkumník',
+    openingExplorer: 'Průzkumník zahájení',
+    computerTournament: 'Turnaj proti počítači',
   },
 
   admin: {
     title: 'Správa',
     tabTools: 'Nástroje',
+    announceSend: 'Odeslat',
+    notFound: 'Tato stránka neexistuje',
     modeComputer: 'Proti počítači',
     modeCorrespondence: 'Korespondenční',
     paceRapid: 'Rapid',
     paceClassical: 'Klasický šach',
     puzzles: 'Úlohy',
     statusCheckmate: 'Mat',
+    filterOnline: 'Online',
     password: 'Heslo',
+    onlineMeasure: 'Online',
     white: 'Bílý',
     black: 'Černý',
   },

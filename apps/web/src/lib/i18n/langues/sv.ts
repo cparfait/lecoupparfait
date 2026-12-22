@@ -280,6 +280,7 @@ export const sv: Traduction = {
   live: {
     hintFailed: 'Det går inte att räkna ut ett tips just nu.',
     resignConfirm: 'Ge upp partiet?',
+    chatSend: 'Skicka',
   },
 
   appariement: {
@@ -354,6 +355,13 @@ export const sv: Traduction = {
     previous: 'Föregående drag',
     list: 'Draglista',
     empty: 'Spelade drag visas här.',
+  },
+
+  appli: {
+    title: 'Android-appen',
+    download: 'Ladda ner appen',
+    upToDate: 'Uppdaterad',
+    update: 'Uppdatera',
   },
 
   game: {
@@ -518,6 +526,7 @@ export const sv: Traduction = {
   learn: {
     title: 'Lär dig',
     subtitle: 'Guidade lektioner, i din takt, med ett bräde och en röst.',
+    palierTitle: 'Din nivå',
     ecouteTitle: 'Lyssna på kursen',
     chapters: 'Kapitel',
     lessons: 'lektioner',
@@ -552,17 +561,31 @@ export const sv: Traduction = {
 
   progress: {
     title: 'Bli bättre',
+    palier: 'Din nivå',
+    palierBlurb: 'Det som kostar mest poäng på din nivå, och motiven du missar.',
     levelTest: 'Nivåtest',
+    levelTestBlurb:
+      'Ställningar som blir svårare eller lättare efter dina svar. Till slut en nivå och vad du bör öva på.',
     lessons: 'Guidade lektioner',
+    lessonsBlurb: 'Ett bräde, en röst som förklarar varje drag, och inget är låst.',
     career: 'Karriär',
+    careerBlurb: 'Kapitel att klara, vart och ett med lektion, problem och en duell.',
     puzzles: 'Problem',
+    puzzlesBlurb: 'En ställning, ett drag att hitta. Svårigheten följer din.',
     daily: 'Dagens utmaning',
+    dailyBlurb: 'Samma ställning för alla på din nivå. Nästa kommer vid midnatt.',
     dailyDone: 'klart',
   },
 
   level: {
     title: 'Nivåtest',
+    seeMyTier: 'Visa min nivå',
     missed: 'Miss',
+    yourTier: 'Din nivå',
+  },
+
+  tier: {
+    title: 'Din nivå',
   },
 
   elo: {
@@ -649,6 +672,9 @@ export const sv: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Något gick fel',
+    notFound: 'Den här sidan finns inte',
+    backHome: 'Tillbaka till startsidan',
     playAGame: 'Spela ett parti',
   },
 
@@ -671,9 +697,11 @@ export const sv: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Vänförfrågningar: {n}',
     decline: 'Avböj',
     timeControl: 'Betänketid',
     play: 'Spela',
+    online: 'Online',
   },
 
   profile: {
@@ -700,10 +728,19 @@ export const sv: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Bara på den här enheten.',
+    channelInvitation: 'Inbjudningar till partier',
     channelFriends: 'Vänner',
     channelCorrespondence: 'Korrespondens',
     channelDailyChallenge: 'Dagens utmaning',
+    unsupported: 'Den här webbläsaren kan inte ta emot aviseringar.',
+    active: 'Den här enheten får aviseringar.',
+    whenWaiting: 'När någon väntar på dig',
     dailyChallenge: 'Dagens utmaning',
+    sendTest: 'Skicka ett test',
+    stop: 'Sluta ta emot',
+    blurb: 'Ett besked när en vän bjuder in dig och en påminnelse om dagens utmaning. Inget annat.',
+    enable: 'Slå på aviseringar',
   },
 
   settings: {
@@ -719,6 +756,7 @@ export const sv: Traduction = {
     },
     appearance: 'Utseende',
     theme: 'Tema',
+    themeHint: 'Ändrar stämningen i hela appen.',
     themes: {
       aurora: 'Mörkt',
       clair: 'Ljust',
@@ -736,28 +774,39 @@ export const sv: Traduction = {
     white: 'vit',
     black: 'svart',
     coordinates: 'Visa koordinater',
+    coordinatesHint: 'Bokstäver och siffror längs brädets kanter.',
     legalMoveHints: 'Visa tillåtna drag',
+    legalMoveHintsHint: 'Visar rutorna dit den valda pjäsen kan gå.',
     safetyHints: 'Färga dragen efter fara',
     memo: 'Checklista före varje drag',
     openingName: 'Öppningens namn under partiet',
     announceOpening: 'Säg öppningen högt',
+    announceOpeningHint: 'Tränaren säger namnet varje gång det ändras.',
     commentary: 'Kommentarläge',
     commentaryPause: 'Vänta tills du har läst',
     lastMoveHighlight: 'Markera senaste draget',
     notation: 'Dragnotation',
     whiteAlwaysBottom: 'Vit alltid nederst',
     highlightCheck: 'Markera schack',
+    highlightCheckHint: 'Rött sken runt den hotade kungen.',
     premove: 'Tillåt fördrag',
+    premoveHint: 'Spela under motståndarens tur; draget kommer direkt efter deras.',
     evalBarInGame: 'Värderingsstapel under partiet',
+    evalBarInGameHint:
+      'Rekommenderas inte: den som ser värderingen under spelet lär sig inte att värdera själv.',
     animationSpeed: 'Animeringshastighet',
     animationInstant: 'direkt',
     effects: 'Visuella effekter',
+    effectsHint: 'Minska effekterna om gränssnittet hackar.',
     effectsHigh: 'Spektakulära',
     effectsLow: 'Prestanda',
     sound: 'Ljud',
     soundEffects: 'Ljudeffekter',
+    soundEffectsHint: 'Olika ljud för drag, slag och schack.',
     haptics: 'Vibration',
+    hapticsHint: 'Telefonen vibrerar vid drag, slag och matt.',
     voiceEnabled: 'Talad kommentar',
+    voiceEnabledHint: 'Tränaren läser upp sina förklaringar i lektioner och analys.',
     volume: 'Volym',
     speechEngine: 'Talmotor',
     engineNeural: 'Neural röst (rekommenderas)',
@@ -781,11 +830,15 @@ export const sv: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Visa kartan',
+    hello: 'Hej {pseudo}',
+    startCareer: 'Börja din karriär',
     start: 'Börja',
     analyseAGame: 'Analysera ett parti',
   },
 
   chemin: {
+    tierUnknown: 'Din nivå',
     daily: 'Dagens utmaning',
     streak: 'Svit',
   },
@@ -821,6 +874,8 @@ export const sv: Traduction = {
     welcome: 'Välkommen, {pseudo}.',
     welcomeBack: 'Kul att se dig igen, {pseudo}.',
     language: 'Språk',
+    notificationsTitle: 'Få veta när en vän bjuder in dig',
+    notificationsEnable: 'Slå på aviseringar',
     errors: {
       usernameTaken: 'Det användarnamnet är upptaget.',
       invalidCredentials: 'Fel användarnamn eller lösenord.',
@@ -835,6 +890,8 @@ export const sv: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Stäng av tränarens röst',
+    unmuteCoach: 'Slå på tränarens röst',
     previous: 'Föregående',
     nextLesson: 'Nästa lektion',
     trapResume: 'Fortsätt',
@@ -850,8 +907,16 @@ export const sv: Traduction = {
     black: 'Svart',
   },
 
+  arena: {
+    soloTitle: 'Turnering mot datorn',
+  },
+
   studies: {
     share: 'Dela',
+  },
+
+  watch: {
+    seeWhoPlays: 'Se vilka som spelar',
   },
 
   tools: {
@@ -866,11 +931,17 @@ export const sv: Traduction = {
   misc: {
     readMore: 'Läs mer',
     alsoIn: 'Även i {rubrique}',
+    exitFullscreen: 'Lämna helskärm',
+    fullscreen: 'Helskärm',
     dailyQuest: 'Dagsuppdrag',
+    allQuestsDone: 'Alla dagens uppdrag är klara. Nästa kommer vid midnatt.',
+    seeMyDay: 'Visa min dag',
     opponentThinking: 'Din motståndare tänker…',
     yourTurn: 'Din tur',
     whiteToMove: 'Vit vid draget',
     blackToMove: 'Svart vid draget',
+    wonShort: 'vunnet',
+    noResult: 'inget resultat',
     stopReading: 'Sluta läsa',
     chesscomHandle: 'ditt namn på Chess.com',
   },
@@ -878,15 +949,36 @@ export const sv: Traduction = {
   quests: {
     left: 'Du har {n} uppdrag kvar i dag.',
     leftOne: 'Du har {n} uppdrag kvar i dag.',
+    daily: 'Lös dagens utmaning',
     dailyAction: 'Hitta draget',
     play: 'Spela ett parti',
+    win: 'Vinn ett parti',
+    threePuzzles: 'Lös 3 problem i rad',
+    solvePuzzles: 'Lös problem',
   },
 
   last: {
     readMore: 'Läs mer',
+    installTitle: 'Installera Le Coup Parfait',
+    installBlurb: 'En ikon på hemskärmen, i helskärm. Utan någon appbutik.',
+    notifyTitle: 'Få veta när en vän bjuder in dig',
+    later: 'Senare',
+    askWhatToSee: 'Vad borde jag ha sett?',
+    askWhatThreatens: 'Vad hotar min motståndare med nu?',
+    askThePlan: 'Vad är planen härifrån?',
+    askWhatToWatch: 'Vad ska jag se upp med?',
+    muteCoach: 'Stäng av tränarens röst',
+    unmuteCoach: 'Slå på tränarens röst',
     board: 'Bräde',
+    pointsCount: '{n} poäng',
     seeThePage: 'Visa sidan',
+    whyThisMove: 'Varför det här draget?',
+    replayMove: 'Spela om draget',
+    nowYourFriend: '{pseudo} är nu din vän.',
+    friendRequests: 'Vänförfrågningar: {n}',
+    online: 'Online',
     gameInProgress: 'Pågående parti',
+    seeWhoPlays: 'Se vilka som spelar',
   },
 
   api: {
@@ -931,6 +1023,7 @@ export const sv: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android-appen',
     installDesktop: 'Installera på datorn',
     about: 'Om',
     admin: 'Administration',
@@ -938,6 +1031,7 @@ export const sv: Traduction = {
     analysis: 'Analysera ett parti',
     learn: 'Lär dig',
     levelTest: 'Nivåtest',
+    tier: 'Din nivå',
     career: 'Karriär',
     leaderboard: 'Rankning',
     community: 'Gemenskap',
@@ -962,6 +1056,7 @@ export const sv: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistik',
     tournaments: 'Turneringar',
+    computerTournament: 'Turnering mot datorn',
     vision: 'Brädblick',
   },
 
@@ -970,12 +1065,34 @@ export const sv: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} utmanar dig på ett parti',
+    paste: 'Klistra in',
+    asImage: 'Bild',
+    flip: 'Vänd',
+    clear: 'Töm',
+    remove: 'Ta bort',
+    refresh: 'Uppdatera',
+    chapter: 'Kapitel',
     undo: 'Ångra',
+    options: 'Alternativ',
+    seeMyTier: 'Visa min nivå',
+    watch: 'Titta',
+    back: 'Tillbaka',
+    startPosition: 'Utgångsställning',
     nextMove: 'Nästa drag',
     toEnd: 'Slut',
+    capturedPieces: 'Slagna pjäser',
+    send: 'Skicka',
+    goDeeper: 'Fördjupa',
     load: 'Hämta',
+    sections: 'Avdelningar',
     needsAccount: 'kräver ett konto',
+    invitation: 'Inbjudan',
+    giveUp: 'Ge upp',
+    reset: 'Återställ',
     analyse: 'Analys',
+    newRecord: 'Nytt rekord!',
+    show: 'Visa',
     hide: 'Dölj',
   },
 
@@ -983,27 +1100,52 @@ export const sv: Traduction = {
     doorLearn: 'Lär dig schack från grunden',
     doorAnalyse: 'Analysera ett parti',
     doorComputer: 'Spela mot datorn',
+    createAccount: 'Skapa ett konto',
     community: 'Gemenskap',
+    changeAvatar: 'Byt avatar',
+    sendFailed: 'Det gick inte att skicka.',
+    askPlaceholder: 'Ställ din fråga…',
     levelBeginner: 'Nybörjare',
     levelIntermediate: 'Medel',
     levelAdvanced: 'Erfaren',
     positionCopied: 'Ställningen kopierad',
     copyFailed: 'Det går inte att kopiera',
+    searchPlayer: 'Sök en spelare…',
+    nobodyByThatName: 'Ingen med det namnet i listan.',
+    chapterDone: 'Kapitlet klart',
+    wellPlayed: 'Bra spelat',
+    hideOpening: 'Dölj öppningens namn',
+    won: 'vunnet',
+    lost: 'förlorat',
+    drawn: 'remi',
+    noResult: 'inget resultat',
     white: 'Vit',
     black: 'Svart',
+    engineCouldntPlay: 'Motorn kunde inte spela. Försök igen eller ladda om sidan.',
     seeYouSoon: 'Vi ses snart!',
+    installApp: 'Installera appen',
+    theOpponent: 'motståndaren',
+    theComputer: 'datorn',
+    justNow: 'alldeles nyss',
+    explorer: 'Utforskaren',
+    openingExplorer: 'Öppningsutforskare',
+    computerTournament: 'Turnering mot datorn',
   },
 
   admin: {
     title: 'Administration',
     tabTools: 'Verktyg',
+    announceSend: 'Skicka',
+    notFound: 'Den här sidan finns inte',
     modeComputer: 'Mot datorn',
     modeCorrespondence: 'Korrespondens',
     paceRapid: 'Snabbschack',
     paceClassical: 'Klassiskt',
     puzzles: 'Problem',
     statusCheckmate: 'Schackmatt',
+    filterOnline: 'Online',
     password: 'Lösenord',
+    onlineMeasure: 'Online',
     white: 'Vit',
     black: 'Svart',
   },

@@ -279,6 +279,7 @@ export const ja: Traduction = {
   live: {
     hintFailed: '今はヒントを計算できません。',
     resignConfirm: '投了しますか？',
+    chatSend: '送信',
   },
 
   appariement: {
@@ -354,6 +355,13 @@ export const ja: Traduction = {
     previous: '前の手',
     list: '指し手一覧',
     empty: '指した手がここに表示されます。',
+  },
+
+  appli: {
+    title: 'Androidアプリ',
+    download: 'アプリをダウンロード',
+    upToDate: '最新です',
+    update: '更新',
   },
 
   game: {
@@ -518,6 +526,7 @@ export const ja: Traduction = {
   learn: {
     title: '学ぶ',
     subtitle: 'ガイド付きレッスン。自分のペースで、盤と声とともに。',
+    palierTitle: 'あなたの段階',
     ecouteTitle: 'カリキュラムを聴く',
     chapters: '章',
     lessons: 'レッスン',
@@ -552,17 +561,30 @@ export const ja: Traduction = {
 
   progress: {
     title: '上達する',
+    palier: 'あなたの段階',
+    palierBlurb: 'あなたのレベルで最も点を失う点と、見落としているパターン。',
     levelTest: 'レベルテスト',
+    levelTestBlurb: '答えに合わせて難しさが変わる局面。最後に段階と練習すべき点が分かります。',
     lessons: 'ガイド付きレッスン',
+    lessonsBlurb: '盤と、一手ずつ説明する声。すべて自由に使えます。',
     career: 'キャリア',
+    careerBlurb: 'レッスン、問題、対決のある章を進みます。',
     puzzles: '戦術問題',
+    puzzlesBlurb: '1つの局面、見つける手は1つ。難しさはあなたに合わせます。',
     daily: '今日の挑戦',
+    dailyBlurb: '同じレベルの全員に同じ局面。次は午前0時に届きます。',
     dailyDone: '完了',
   },
 
   level: {
     title: 'レベルテスト',
+    seeMyTier: '自分の段階を見る',
     missed: '不正解',
+    yourTier: 'あなたの段階',
+  },
+
+  tier: {
+    title: 'あなたの段階',
   },
 
   elo: {
@@ -649,6 +671,9 @@ export const ja: Traduction = {
   },
 
   errors: {
+    somethingWrong: '問題が発生しました',
+    notFound: 'このページは存在しません',
+    backHome: 'ホームに戻る',
     playAGame: '対局する',
   },
 
@@ -671,9 +696,11 @@ export const ja: Traduction = {
   },
 
   friends: {
+    manyRequests: '友達申請{n}件',
     decline: '断る',
     timeControl: '持ち時間',
     play: '対局',
+    online: 'オンライン',
   },
 
   profile: {
@@ -700,10 +727,19 @@ export const ja: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'この端末のみ。',
+    channelInvitation: '対局の招待',
     channelFriends: 'フレンド',
     channelCorrespondence: '通信対局',
     channelDailyChallenge: '今日の挑戦',
+    unsupported: 'このブラウザーは通知を受け取れません。',
+    active: 'この端末に通知が届きます。',
+    whenWaiting: '誰かがあなたを待っているとき',
     dailyChallenge: '今日の挑戦',
+    sendTest: 'テストを送信',
+    stop: '受け取りをやめる',
+    blurb: '友達からの招待と、今日のチャレンジのお知らせだけです。',
+    enable: '通知をオンにする',
   },
 
   settings: {
@@ -719,6 +755,7 @@ export const ja: Traduction = {
     },
     appearance: '外観',
     theme: 'テーマ',
+    themeHint: 'アプリ全体の雰囲気が変わります。',
     themes: {
       aurora: 'ダーク',
       clair: 'ライト',
@@ -736,28 +773,38 @@ export const ja: Traduction = {
     white: '白',
     black: '黒',
     coordinates: '座標を表示',
+    coordinatesHint: '盤の端に文字と数字を表示します。',
     legalMoveHints: '合法手を表示',
+    legalMoveHintsHint: '選んだ駒が動けるマスを表示します。',
     safetyHints: '危険度で手に色を付ける',
     memo: '1手ごとのチェックリスト',
     openingName: '対局中にオープニング名を表示',
     announceOpening: 'オープニング名を読み上げる',
+    announceOpeningHint: 'オープニング名が変わるたびにコーチが読み上げます。',
     commentary: '解説モード',
     commentaryPause: '読み終わるまで待つ',
     lastMoveHighlight: '直前の手を強調',
     notation: '指し手の表記',
     whiteAlwaysBottom: '白を常に下に',
     highlightCheck: 'チェックを知らせる',
+    highlightCheckHint: '攻撃されたキングの周りが赤く光ります。',
     premove: 'プリムーブを許可',
+    premoveHint: '相手の番に先に指すと、相手が指した直後に実行されます。',
     evalBarInGame: '対局中に評価バーを表示',
+    evalBarInGameHint: 'おすすめしません。評価を見ながら指すと、自分で判断する力がつきません。',
     animationSpeed: 'アニメーション速度',
     animationInstant: '即時',
     effects: '視覚効果',
+    effectsHint: '画面がカクつくときは効果を減らしましょう。',
     effectsHigh: '華やかに',
     effectsLow: '軽快に',
     sound: '音',
     soundEffects: '効果音',
+    soundEffectsHint: '移動、駒取り、チェックで音が変わります。',
     haptics: '振動',
+    hapticsHint: '移動、駒取り、チェックメイトで振動します。',
     voiceEnabled: '音声解説',
+    voiceEnabledHint: 'レッスンと解析で、コーチが説明を読み上げます。',
     volume: '音量',
     speechEngine: '音声エンジン',
     engineNeural: 'ニューラル音声（おすすめ）',
@@ -781,11 +828,15 @@ export const ja: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'マップを見る',
+    hello: 'こんにちは、{pseudo}さん',
+    startCareer: 'キャリアを始める',
     start: '始める',
     analyseAGame: '対局を解析する',
   },
 
   chemin: {
+    tierUnknown: 'あなたの段階',
     daily: '今日の挑戦',
     streak: '連続正解',
   },
@@ -821,6 +872,8 @@ export const ja: Traduction = {
     welcome: 'ようこそ、{pseudo}さん。',
     welcomeBack: 'おかえりなさい、{pseudo}さん。',
     language: '言語',
+    notificationsTitle: '友達からの招待をお知らせ',
+    notificationsEnable: '通知をオンにする',
     errors: {
       usernameTaken: 'そのユーザー名はすでに使われています。',
       invalidCredentials: 'ユーザー名かパスワードが違います。',
@@ -835,6 +888,8 @@ export const ja: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'コーチを消音',
+    unmuteCoach: 'コーチの声をオン',
     previous: '前へ',
     nextLesson: '次のレッスン',
     trapResume: '再開',
@@ -850,8 +905,16 @@ export const ja: Traduction = {
     black: '黒',
   },
 
+  arena: {
+    soloTitle: 'コンピューターとのトーナメント',
+  },
+
   studies: {
     share: '共有',
+  },
+
+  watch: {
+    seeWhoPlays: '対局中の人を見る',
   },
 
   tools: {
@@ -866,11 +929,17 @@ export const ja: Traduction = {
   misc: {
     readMore: '続きを読む',
     alsoIn: '「{rubrique}」の他のページ',
+    exitFullscreen: '全画面を終了',
+    fullscreen: '全画面',
     dailyQuest: '今日のクエスト',
+    allQuestsDone: '今日のクエストはすべて完了。次は午前0時に届きます。',
+    seeMyDay: '今日の予定を見る',
     opponentThinking: '相手が考えています…',
     yourTurn: 'あなたの手番',
     whiteToMove: '白の手番',
     blackToMove: '黒の手番',
+    wonShort: '勝ち',
+    noResult: '結果なし',
     stopReading: '読み上げを止める',
     chesscomHandle: 'Chess.comのユーザー名',
   },
@@ -878,15 +947,36 @@ export const ja: Traduction = {
   quests: {
     left: '今日はあと {n} 件です。',
     leftOne: '今日はあと {n} 件です。',
+    daily: '今日のチャレンジを解く',
     dailyAction: '手を探す',
     play: '対局する',
+    win: '対局に勝つ',
+    threePuzzles: '3問連続で解く',
+    solvePuzzles: '問題を解く',
   },
 
   last: {
     readMore: '続きを読む',
+    installTitle: 'Le Coup Parfaitをインストール',
+    installBlurb: 'ホーム画面にアイコンを追加して全画面で。ストアは不要です。',
+    notifyTitle: '友達からの招待をお知らせ',
+    later: 'あとで',
+    askWhatToSee: '何を見るべきだった？',
+    askWhatThreatens: '相手は今、何を狙っている？',
+    askThePlan: 'ここからの作戦は？',
+    askWhatToWatch: '何に気をつけるべき？',
+    muteCoach: 'コーチを消音',
+    unmuteCoach: 'コーチの声をオン',
     board: '盤',
+    pointsCount: '{n}ポイント',
     seeThePage: 'ページを見る',
+    whyThisMove: 'なぜこの手？',
+    replayMove: 'この手をやり直す',
+    nowYourFriend: '{pseudo}さんと友達になりました。',
+    friendRequests: '友達申請{n}件',
+    online: 'オンライン',
     gameInProgress: '進行中の対局',
+    seeWhoPlays: '対局中の人を見る',
   },
 
   api: {
@@ -931,6 +1021,7 @@ export const ja: Traduction = {
   },
 
   meta: {
+    androidApp: 'Androidアプリ',
     installDesktop: 'パソコンにインストール',
     about: 'このサイトについて',
     admin: '管理',
@@ -938,6 +1029,7 @@ export const ja: Traduction = {
     analysis: '対局を解析する',
     learn: '学ぶ',
     levelTest: 'レベルテスト',
+    tier: 'あなたの段階',
     career: 'キャリア',
     leaderboard: 'ランキング',
     community: 'コミュニティ',
@@ -962,6 +1054,7 @@ export const ja: Traduction = {
     rush: 'パズルラッシュ',
     stats: '統計',
     tournaments: 'トーナメント',
+    computerTournament: 'コンピューターとのトーナメント',
     vision: '盤の見え方',
   },
 
@@ -970,12 +1063,34 @@ export const ja: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo}さんから挑戦です',
+    paste: '貼り付け',
+    asImage: '画像',
+    flip: '反転',
+    clear: '空にする',
+    remove: '削除',
+    refresh: '更新',
+    chapter: '章',
     undo: '元に戻す',
+    options: 'オプション',
+    seeMyTier: '自分の段階を見る',
+    watch: '観戦',
+    back: '戻る',
+    startPosition: '初期局面',
     nextMove: '次の手',
     toEnd: '最後',
+    capturedPieces: '取った駒',
+    send: '送信',
+    goDeeper: 'もっと詳しく',
     load: '読み込む',
+    sections: 'セクション',
     needsAccount: 'アカウントが必要',
+    invitation: '招待',
+    giveUp: 'あきらめる',
+    reset: 'リセット',
     analyse: '解析',
+    newRecord: '新記録！',
+    show: '表示',
     hide: '隠す',
   },
 
@@ -983,27 +1098,53 @@ export const ja: Traduction = {
     doorLearn: 'チェスをゼロから学ぶ',
     doorAnalyse: '対局を解析する',
     doorComputer: 'コンピューターと対戦',
+    createAccount: 'アカウントを作成',
     community: 'コミュニティ',
+    changeAvatar: 'アバターを変更',
+    sendFailed: '送信に失敗しました。',
+    askPlaceholder: '質問を入力…',
     levelBeginner: '入門',
     levelIntermediate: '中級',
     levelAdvanced: '上級',
     positionCopied: '局面をコピーしました',
     copyFailed: 'コピーできません',
+    searchPlayer: 'プレイヤーを検索…',
+    nobodyByThatName: 'その名前の人は見つかりません。',
+    chapterDone: '章を完了',
+    wellPlayed: 'お見事',
+    hideOpening: 'オープニング名を隠す',
+    won: '勝ち',
+    lost: '負け',
+    drawn: '引き分け',
+    noResult: '結果なし',
     white: '白',
     black: '黒',
+    engineCouldntPlay:
+      'エンジンが指せませんでした。もう一度試すか、ページを再読み込みしてください。',
     seeYouSoon: 'またね！',
+    installApp: 'アプリをインストール',
+    theOpponent: '相手',
+    theComputer: 'コンピューター',
+    justNow: 'たった今',
+    explorer: 'エクスプローラー',
+    openingExplorer: 'オープニング・エクスプローラー',
+    computerTournament: 'コンピューターとのトーナメント',
   },
 
   admin: {
     title: '管理',
     tabTools: 'ツール',
+    announceSend: '送信',
+    notFound: 'このページは存在しません',
     modeComputer: 'コンピューターと対局',
     modeCorrespondence: '通信対局',
     paceRapid: 'ラピッド',
     paceClassical: 'クラシカル',
     puzzles: '戦術問題',
     statusCheckmate: 'チェックメイト',
+    filterOnline: 'オンライン',
     password: 'パスワード',
+    onlineMeasure: 'オンライン',
     white: '白',
     black: '黒',
   },

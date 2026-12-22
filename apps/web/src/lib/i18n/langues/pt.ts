@@ -287,6 +287,7 @@ export const pt: Traduction = {
   live: {
     hintFailed: 'Não foi possível calcular uma dica agora.',
     resignConfirm: 'Abandonar a partida?',
+    chatSend: 'Enviar',
   },
 
   appariement: {
@@ -361,6 +362,13 @@ export const pt: Traduction = {
     previous: 'Lance anterior',
     list: 'Lista de lances',
     empty: 'Os lances jogados aparecerão aqui.',
+  },
+
+  appli: {
+    title: 'O aplicativo Android',
+    download: 'Baixar o aplicativo',
+    upToDate: 'Atualizado',
+    update: 'Atualizar',
   },
 
   game: {
@@ -525,6 +533,7 @@ export const pt: Traduction = {
   learn: {
     title: 'Aprender',
     subtitle: 'Lições guiadas, no seu ritmo, com um tabuleiro e uma voz.',
+    palierTitle: 'Seu nível',
     ecouteTitle: 'Ouvir o programa',
     chapters: 'Capítulos',
     lessons: 'lições',
@@ -559,17 +568,31 @@ export const pt: Traduction = {
 
   progress: {
     title: 'Evoluir',
+    palier: 'Seu nível',
+    palierBlurb: 'O que mais custa pontos no seu nível e os padrões que você deixa passar.',
     levelTest: 'Teste de nível',
+    levelTestBlurb:
+      'Posições mais ou menos difíceis conforme suas respostas. No fim, um nível e o que treinar.',
     lessons: 'Lições guiadas',
+    lessonsBlurb: 'Um tabuleiro, uma voz que explica cada lance e nada bloqueado.',
     career: 'Carreira',
+    careerBlurb: 'Capítulos para vencer, cada um com uma lição, problemas e um duelo.',
     puzzles: 'Táticas',
+    puzzlesBlurb: 'Uma posição, um lance a encontrar. A dificuldade acompanha a sua.',
     daily: 'Desafio do dia',
+    dailyBlurb: 'A mesma posição para todos do seu nível. A próxima chega à meia-noite.',
     dailyDone: 'feito',
   },
 
   level: {
     title: 'Teste de nível',
+    seeMyTier: 'Ver meu nível',
     missed: 'Errou',
+    yourTier: 'Seu nível',
+  },
+
+  tier: {
+    title: 'Seu nível',
   },
 
   elo: {
@@ -656,6 +679,9 @@ export const pt: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Algo deu errado',
+    notFound: 'Esta página não existe',
+    backHome: 'Voltar ao início',
     playAGame: 'Jogar uma partida',
   },
 
@@ -678,9 +704,11 @@ export const pt: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Pedidos de amizade: {n}',
     decline: 'Recusar',
     timeControl: 'Ritmo',
     play: 'Jogar',
+    online: 'On-line',
   },
 
   profile: {
@@ -707,10 +735,19 @@ export const pt: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Só neste aparelho.',
+    channelInvitation: 'Convites para jogar',
     channelFriends: 'Amigos',
     channelCorrespondence: 'Correspondência',
     channelDailyChallenge: 'Desafio do dia',
+    unsupported: 'Este navegador não pode receber notificações.',
+    active: 'Este aparelho receberá avisos.',
+    whenWaiting: 'Quando alguém espera por você',
     dailyChallenge: 'Desafio do dia',
+    sendTest: 'Enviar um teste',
+    stop: 'Parar de receber',
+    blurb: 'Um aviso quando um amigo convida você e um lembrete do desafio do dia. Nada mais.',
+    enable: 'Ativar as notificações',
   },
 
   settings: {
@@ -726,6 +763,7 @@ export const pt: Traduction = {
     },
     appearance: 'Aparência',
     theme: 'Tema',
+    themeHint: 'Muda o clima de todo o aplicativo.',
     themes: {
       aurora: 'Escuro',
       clair: 'Claro',
@@ -743,28 +781,39 @@ export const pt: Traduction = {
     white: 'brancas',
     black: 'pretas',
     coordinates: 'Mostrar as coordenadas',
+    coordinatesHint: 'Letras e números nas bordas do tabuleiro.',
     legalMoveHints: 'Mostrar os lances legais',
+    legalMoveHintsHint: 'Mostra as casas para onde a peça escolhida pode ir.',
     safetyHints: 'Colorir os lances conforme o perigo',
     memo: 'Lista de verificação antes de cada lance',
     openingName: 'Nome da abertura durante a partida',
     announceOpening: 'Dizer a abertura em voz alta',
+    announceOpeningHint: 'O treinador diz o nome sempre que ele muda.',
     commentary: 'Modo comentário',
     commentaryPause: 'Esperar até você ler',
     lastMoveHighlight: 'Destacar o último lance',
     notation: 'Notação dos lances',
     whiteAlwaysBottom: 'Brancas sempre embaixo',
     highlightCheck: 'Sinalizar o xeque',
+    highlightCheckHint: 'Halo vermelho em volta do rei atacado.',
     premove: 'Permitir pré-lances',
+    premoveHint: 'Jogue na vez do adversário; o lance sai assim que ele jogar.',
     evalBarInGame: 'Barra de avaliação durante a partida',
+    evalBarInGameHint:
+      'Não recomendado: ver a avaliação enquanto joga impede você de aprender a avaliar.',
     animationSpeed: 'Velocidade da animação',
     animationInstant: 'instantânea',
     effects: 'Efeitos visuais',
+    effectsHint: 'Reduza os efeitos se a interface travar.',
     effectsHigh: 'Espetaculares',
     effectsLow: 'Desempenho',
     sound: 'Som',
     soundEffects: 'Efeitos sonoros',
+    soundEffectsHint: 'Um som diferente para lance, captura e xeque.',
     haptics: 'Vibração',
+    hapticsHint: 'Seu telefone vibra nos lances, nas capturas e no mate.',
     voiceEnabled: 'Comentário falado',
+    voiceEnabledHint: 'O treinador lê as explicações em voz alta nas lições e na análise.',
     volume: 'Volume',
     speechEngine: 'Motor de voz',
     engineNeural: 'Voz neural (recomendada)',
@@ -788,11 +837,15 @@ export const pt: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Ver o mapa',
+    hello: 'Olá, {pseudo}',
+    startCareer: 'Começar sua carreira',
     start: 'Começar',
     analyseAGame: 'Analisar uma partida',
   },
 
   chemin: {
+    tierUnknown: 'Seu nível',
     daily: 'Desafio do dia',
     streak: 'Sequência',
   },
@@ -828,6 +881,8 @@ export const pt: Traduction = {
     welcome: 'Boas-vindas, {pseudo}.',
     welcomeBack: 'Que bom ver você de novo, {pseudo}.',
     language: 'Idioma',
+    notificationsTitle: 'Saiba quando um amigo convidar você',
+    notificationsEnable: 'Ativar as notificações',
     errors: {
       usernameTaken: 'Esse nome de usuário já está em uso.',
       invalidCredentials: 'Nome de usuário ou senha incorretos.',
@@ -842,6 +897,8 @@ export const pt: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Silenciar o treinador',
+    unmuteCoach: 'Ligar a voz do treinador',
     previous: 'Anterior',
     nextLesson: 'Próxima lição',
     trapResume: 'Continuar',
@@ -857,8 +914,16 @@ export const pt: Traduction = {
     black: 'Pretas',
   },
 
+  arena: {
+    soloTitle: 'Torneio contra o computador',
+  },
+
   studies: {
     share: 'Compartilhar',
+  },
+
+  watch: {
+    seeWhoPlays: 'Ver quem está jogando',
   },
 
   tools: {
@@ -873,11 +938,17 @@ export const pt: Traduction = {
   misc: {
     readMore: 'Ler mais',
     alsoIn: 'Também em {rubrique}',
+    exitFullscreen: 'Sair da tela cheia',
+    fullscreen: 'Tela cheia',
     dailyQuest: 'Missão do dia',
+    allQuestsDone: 'Todas as missões do dia estão feitas. A próxima chega à meia-noite.',
+    seeMyDay: 'Ver meu dia',
     opponentThinking: 'Seu adversário está pensando…',
     yourTurn: 'Sua vez',
     whiteToMove: 'Brancas jogam',
     blackToMove: 'Pretas jogam',
+    wonShort: 'vitória',
+    noResult: 'sem resultado',
     stopReading: 'Parar a leitura',
     chesscomHandle: 'seu nome no Chess.com',
   },
@@ -885,15 +956,36 @@ export const pt: Traduction = {
   quests: {
     left: 'Faltam {n} missões hoje.',
     leftOne: 'Falta {n} missão hoje.',
+    daily: 'Resolver o desafio do dia',
     dailyAction: 'Procurar o lance',
     play: 'Jogar uma partida',
+    win: 'Vencer uma partida',
+    threePuzzles: 'Resolver 3 problemas seguidos',
+    solvePuzzles: 'Resolver problemas',
   },
 
   last: {
     readMore: 'Ler mais',
+    installTitle: 'Instalar o Le Coup Parfait',
+    installBlurb: 'Um ícone na tela inicial, em tela cheia. Sem passar por nenhuma loja.',
+    notifyTitle: 'Saiba quando um amigo convidar você',
+    later: 'Mais tarde',
+    askWhatToSee: 'O que eu deveria ter visto?',
+    askWhatThreatens: 'O que meu adversário ameaça agora?',
+    askThePlan: 'Qual é o plano a partir daqui?',
+    askWhatToWatch: 'Com o que devo tomar cuidado?',
+    muteCoach: 'Silenciar o treinador',
+    unmuteCoach: 'Ligar a voz do treinador',
     board: 'Tabuleiro',
+    pointsCount: '{n} pontos',
     seeThePage: 'Ver a página',
+    whyThisMove: 'Por que este lance?',
+    replayMove: 'Repetir o lance',
+    nowYourFriend: 'Você e {pseudo} agora são amigos.',
+    friendRequests: 'Pedidos de amizade: {n}',
+    online: 'On-line',
     gameInProgress: 'Partida em andamento',
+    seeWhoPlays: 'Ver quem está jogando',
   },
 
   api: {
@@ -938,6 +1030,7 @@ export const pt: Traduction = {
   },
 
   meta: {
+    androidApp: 'O aplicativo Android',
     installDesktop: 'Instalar no computador',
     about: 'Sobre',
     admin: 'Administração',
@@ -945,6 +1038,7 @@ export const pt: Traduction = {
     analysis: 'Analisar uma partida',
     learn: 'Aprender',
     levelTest: 'Teste de nível',
+    tier: 'Seu nível',
     career: 'Carreira',
     leaderboard: 'Classificação',
     community: 'Comunidade',
@@ -969,6 +1063,7 @@ export const pt: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Estatísticas',
     tournaments: 'Torneios',
+    computerTournament: 'Torneio contra o computador',
     vision: 'Visão',
   },
 
@@ -977,12 +1072,34 @@ export const pt: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} desafia você para uma partida',
+    paste: 'Colar',
+    asImage: 'Imagem',
+    flip: 'Girar',
+    clear: 'Esvaziar',
+    remove: 'Remover',
+    refresh: 'Atualizar',
+    chapter: 'Capítulo',
     undo: 'Desfazer',
+    options: 'Opções',
+    seeMyTier: 'Ver meu nível',
+    watch: 'Assistir',
+    back: 'Voltar',
+    startPosition: 'Posição inicial',
     nextMove: 'Próximo lance',
     toEnd: 'Fim',
+    capturedPieces: 'Peças capturadas',
+    send: 'Enviar',
+    goDeeper: 'Aprofundar',
     load: 'Carregar',
+    sections: 'Seções',
     needsAccount: 'requer uma conta',
+    invitation: 'Convite',
+    giveUp: 'Desistir',
+    reset: 'Redefinir',
     analyse: 'Análise',
+    newRecord: 'Novo recorde!',
+    show: 'Mostrar',
     hide: 'Ocultar',
   },
 
@@ -990,27 +1107,52 @@ export const pt: Traduction = {
     doorLearn: 'Aprender xadrez do zero',
     doorAnalyse: 'Analisar uma partida',
     doorComputer: 'Jogar contra o computador',
+    createAccount: 'Criar uma conta',
     community: 'Comunidade',
+    changeAvatar: 'Mudar o avatar',
+    sendFailed: 'O envio falhou.',
+    askPlaceholder: 'Faça sua pergunta…',
     levelBeginner: 'Iniciante',
     levelIntermediate: 'Intermediário',
     levelAdvanced: 'Avançado',
     positionCopied: 'Posição copiada',
     copyFailed: 'Não foi possível copiar',
+    searchPlayer: 'Procurar um jogador…',
+    nobodyByThatName: 'Ninguém com esse nome no diretório.',
+    chapterDone: 'Capítulo concluído',
+    wellPlayed: 'Bem jogado',
+    hideOpening: 'Ocultar o nome da abertura',
+    won: 'vitória',
+    lost: 'derrota',
+    drawn: 'empate',
+    noResult: 'sem resultado',
     white: 'Brancas',
     black: 'Pretas',
+    engineCouldntPlay: 'O motor não conseguiu jogar. Tente de novo ou recarregue a página.',
     seeYouSoon: 'Até breve!',
+    installApp: 'Instalar o aplicativo',
+    theOpponent: 'o adversário',
+    theComputer: 'o computador',
+    justNow: 'agora mesmo',
+    explorer: 'O explorador',
+    openingExplorer: 'Explorador de aberturas',
+    computerTournament: 'Torneio contra o computador',
   },
 
   admin: {
     title: 'Administração',
     tabTools: 'Ferramentas',
+    announceSend: 'Enviar',
+    notFound: 'Esta página não existe',
     modeComputer: 'Contra o computador',
     modeCorrespondence: 'Correspondência',
     paceRapid: 'Rápida',
     paceClassical: 'Clássica',
     puzzles: 'Táticas',
     statusCheckmate: 'Xeque-mate',
+    filterOnline: 'On-line',
     password: 'Senha',
+    onlineMeasure: 'On-line',
     white: 'Brancas',
     black: 'Pretas',
   },

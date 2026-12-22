@@ -248,6 +248,7 @@ export const ko: Traduction = {
   live: {
     hintFailed: '지금은 힌트를 계산할 수 없습니다.',
     resignConfirm: '기권할까요?',
+    chatSend: '보내기',
   },
 
   appariement: {
@@ -322,6 +323,13 @@ export const ko: Traduction = {
     previous: '이전 수',
     list: '수 목록',
     empty: '둔 수가 여기에 표시됩니다.',
+  },
+
+  appli: {
+    title: 'Android 앱',
+    download: '앱 다운로드',
+    upToDate: '최신 상태',
+    update: '업데이트',
   },
 
   game: {
@@ -441,11 +449,17 @@ export const ko: Traduction = {
 
   learn: {
     title: '배우기',
+    palierTitle: '내 단계',
     ecouteTitle: '과정 듣기',
     chapters: '장',
     start: '시작',
     resume: '이어하기',
     correct: '정답!',
+    levels: {
+      beginner: '초급',
+      intermediate: '중급',
+      advanced: '고급',
+    },
   },
 
   train: {
@@ -459,17 +473,31 @@ export const ko: Traduction = {
 
   progress: {
     title: '실력 향상',
+    palier: '내 단계',
+    palierBlurb: '내 수준에서 점수를 가장 많이 잃는 부분과 자주 놓치는 패턴.',
     levelTest: '레벨 테스트',
+    levelTestBlurb:
+      '답에 따라 어려워지거나 쉬워지는 포지션. 끝나면 단계와 연습할 점을 알려 줍니다.',
     lessons: '안내 레슨',
+    lessonsBlurb: '체스판과 매 수를 설명하는 목소리. 모두 열려 있습니다.',
     career: '커리어',
+    careerBlurb: '레슨, 퍼즐, 대결이 있는 장을 하나씩 통과합니다.',
     puzzles: '퍼즐',
+    puzzlesBlurb: '포지션 하나, 찾을 수 하나. 난이도는 나에게 맞춰집니다.',
     daily: '오늘의 도전',
+    dailyBlurb: '같은 수준의 모두에게 같은 포지션. 다음 문제는 자정에 나옵니다.',
     dailyDone: '완료',
   },
 
   level: {
     title: '레벨 테스트',
+    seeMyTier: '내 단계 보기',
     missed: '실패',
+    yourTier: '내 단계',
+  },
+
+  tier: {
+    title: '내 단계',
   },
 
   elo: {
@@ -545,6 +573,9 @@ export const ko: Traduction = {
   },
 
   errors: {
+    somethingWrong: '문제가 생겼습니다',
+    notFound: '없는 페이지입니다',
+    backHome: '홈으로 돌아가기',
     playAGame: '대국하기',
   },
 
@@ -554,12 +585,15 @@ export const ko: Traduction = {
     title: '오프닝',
     whiteWins: '백',
     blackWins: '흑',
+    bandBeginner: '초급',
   },
 
   friends: {
+    manyRequests: '친구 요청 {n}건',
     decline: '거절',
     timeControl: '제한 시간',
     play: '대국',
+    online: '온라인',
   },
 
   profile: {
@@ -570,10 +604,19 @@ export const ko: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: '이 기기에서만.',
+    channelInvitation: '대국 초대',
     channelFriends: '친구',
     channelCorrespondence: '통신 대국',
     channelDailyChallenge: '오늘의 도전',
+    unsupported: '이 브라우저는 알림을 받을 수 없습니다.',
+    active: '이 기기로 알림이 옵니다.',
+    whenWaiting: '누군가 기다리고 있을 때',
     dailyChallenge: '오늘의 도전',
+    sendTest: '테스트 보내기',
+    stop: '그만 받기',
+    blurb: '친구의 초대와 오늘의 도전만 알려 드립니다. 그 밖에는 없습니다.',
+    enable: '알림 켜기',
   },
 
   settings: {
@@ -581,15 +624,18 @@ export const ko: Traduction = {
     subtitle: '모든 설정은 바로 적용되고 브라우저에 저장됩니다.',
     tabsLabel: '설정 그룹',
     tabs: {
+      echiquier: '체스판',
       son: '소리와 음성',
       ia: 'AI 도우미',
       notifications: '알림',
     },
     theme: '테마',
+    themeHint: '앱 전체의 분위기를 바꿉니다.',
     themes: {
       aurora: '어둡게',
       clair: '밝게',
     },
+    board: '체스판',
     boardTexture: '칸',
     pieceSet: '기물 세트',
     display: '화면',
@@ -602,28 +648,38 @@ export const ko: Traduction = {
     white: '백',
     black: '흑',
     coordinates: '좌표',
+    coordinatesHint: '체스판 가장자리의 글자와 숫자.',
     legalMoveHints: '가능한 수',
+    legalMoveHintsHint: '선택한 기물이 갈 수 있는 칸을 보여 줍니다.',
     safetyHints: '위험도에 따라 수에 색칠하기',
     memo: '매 수 전 점검 목록',
     openingName: '대국 중 오프닝 이름 표시',
     announceOpening: '오프닝 이름 읽어 주기',
+    announceOpeningHint: '이름이 바뀔 때마다 코치가 말해 줍니다.',
     commentary: '해설 모드',
     commentaryPause: '다 읽을 때까지 기다리기',
     lastMoveHighlight: '마지막 수 강조',
     notation: '기보 표기',
     whiteAlwaysBottom: '백을 항상 아래에',
     highlightCheck: '체크 표시',
+    highlightCheckHint: '공격받는 킹 둘레에 붉은 빛.',
     premove: '미리 두기',
+    premoveHint: '상대 차례에 미리 두면 상대가 둔 직후 실행됩니다.',
     evalBarInGame: '대국 중 평가 막대',
+    evalBarInGameHint: '권장하지 않음: 두면서 평가를 보면 스스로 평가하는 법을 배우지 못합니다.',
     animationSpeed: '애니메이션 속도',
     animationInstant: '즉시',
     effects: '시각 효과',
+    effectsHint: '화면이 끊기면 효과를 줄이세요.',
     effectsHigh: '화려하게',
     effectsLow: '성능 우선',
     sound: '소리와 음성',
     soundEffects: '효과음',
+    soundEffectsHint: '이동, 잡기, 체크마다 다른 소리.',
     haptics: '진동',
+    hapticsHint: '이동, 잡기, 체크메이트 때 휴대전화가 진동합니다.',
     voiceEnabled: '음성 해설',
+    voiceEnabledHint: '레슨과 분석에서 코치가 설명을 읽어 줍니다.',
     volume: '음량',
     speechEngine: '음성 엔진',
     engineNeural: '신경망 음성(추천)',
@@ -647,11 +703,15 @@ export const ko: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: '지도 보기',
+    hello: '안녕하세요, {pseudo}님',
+    startCareer: '커리어 시작하기',
     start: '시작',
     analyseAGame: '대국 분석',
   },
 
   chemin: {
+    tierUnknown: '내 단계',
     daily: '오늘의 도전',
   },
 
@@ -680,6 +740,8 @@ export const ko: Traduction = {
     welcome: '환영합니다, {pseudo}님.',
     welcomeBack: '다시 만나서 반가워요, {pseudo}님.',
     language: '언어',
+    notificationsTitle: '친구가 초대하면 알림 받기',
+    notificationsEnable: '알림 켜기',
     errors: {
       usernameTaken: '이미 사용 중인 사용자 이름입니다.',
       invalidCredentials: '사용자 이름 또는 비밀번호가 틀렸습니다.',
@@ -693,6 +755,8 @@ export const ko: Traduction = {
   },
 
   lesson: {
+    muteCoach: '코치 음소거',
+    unmuteCoach: '코치 음성 켜기',
     previous: '이전',
     trapResume: '이어하기',
   },
@@ -703,8 +767,16 @@ export const ko: Traduction = {
     black: '흑',
   },
 
+  arena: {
+    soloTitle: '컴퓨터와의 토너먼트',
+  },
+
   studies: {
     share: '공유',
+  },
+
+  watch: {
+    seeWhoPlays: '누가 두고 있는지 보기',
   },
 
   tools: {
@@ -719,29 +791,62 @@ export const ko: Traduction = {
   misc: {
     readMore: '더 읽기',
     alsoIn: '{rubrique}의 다른 메뉴',
+    exitFullscreen: '전체 화면 끝내기',
+    fullscreen: '전체 화면',
     dailyQuest: '오늘의 퀘스트',
+    allQuestsDone: '오늘의 퀘스트를 모두 끝냈습니다. 다음 퀘스트는 자정에 나옵니다.',
+    seeMyDay: '오늘 할 일 보기',
     opponentThinking: '상대가 생각 중입니다…',
     yourTurn: '내 차례',
     whiteToMove: '백 차례',
     blackToMove: '흑 차례',
+    wonShort: '승리',
+    noResult: '결과 없음',
     chesscomHandle: 'Chess.com 사용자 이름',
   },
 
   quests: {
     left: '오늘 퀘스트가 {n}개 남았습니다.',
     leftOne: '오늘 퀘스트가 {n}개 남았습니다.',
+    daily: '오늘의 도전 풀기',
     dailyAction: '수 찾기',
     play: '대국하기',
+    win: '대국 이기기',
+    threePuzzles: '퍼즐 3개 연속 풀기',
+    solvePuzzles: '퍼즐 풀기',
   },
 
   last: {
     readMore: '더 읽기',
+    installTitle: 'Le Coup Parfait 설치',
+    installBlurb: '홈 화면 아이콘으로 전체 화면에서. 스토어가 필요 없습니다.',
+    notifyTitle: '친구가 초대하면 알림 받기',
+    later: '나중에',
+    askWhatToSee: '무엇을 봤어야 하나요?',
+    askWhatThreatens: '상대는 지금 무엇을 노리나요?',
+    askThePlan: '여기서 계획은 무엇인가요?',
+    askWhatToWatch: '무엇을 조심해야 하나요?',
+    muteCoach: '코치 음소거',
+    unmuteCoach: '코치 음성 켜기',
+    board: '체스판',
+    pointsCount: '{n}점',
     seeThePage: '페이지 보기',
+    whyThisMove: '왜 이 수인가요?',
+    replayMove: '이 수 다시 두기',
+    nowYourFriend: '{pseudo}님과 친구가 되었습니다.',
+    friendRequests: '친구 요청 {n}건',
+    online: '온라인',
     gameInProgress: '진행 중인 대국',
+    seeWhoPlays: '누가 두고 있는지 보기',
   },
 
   api: {
     passwordTooShort: '비밀번호가 너무 짧습니다(최소 8자).',
+  },
+
+  niveaux: {
+    debutant: '초급',
+    confirme: '고급',
   },
 
   arbitrage: {
@@ -750,6 +855,7 @@ export const ko: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android 앱',
     installDesktop: '컴퓨터에 설치',
     about: '소개',
     admin: '관리',
@@ -757,6 +863,7 @@ export const ko: Traduction = {
     analysis: '대국 분석',
     learn: '배우기',
     levelTest: '레벨 테스트',
+    tier: '내 단계',
     career: '커리어',
     leaderboard: '순위표',
     community: '커뮤니티',
@@ -780,16 +887,39 @@ export const ko: Traduction = {
     rush: 'Puzzle rush',
     stats: '통계',
     tournaments: '토너먼트',
+    computerTournament: '컴퓨터와의 토너먼트',
     vision: '보드 시야',
   },
 
   bits: {
+    challengeFrom: '{pseudo}님이 대국을 신청했습니다',
+    paste: '붙여넣기',
+    asImage: '이미지',
+    flip: '뒤집기',
+    clear: '비우기',
+    remove: '제거',
+    refresh: '새로 고침',
+    chapter: '장',
     undo: '되돌리기',
+    options: '옵션',
+    seeMyTier: '내 단계 보기',
+    watch: '관전',
+    back: '뒤로',
+    startPosition: '시작 포지션',
     nextMove: '다음 수',
     toEnd: '끝',
+    capturedPieces: '잡은 기물',
+    send: '보내기',
+    goDeeper: '더 알아보기',
     load: '불러오기',
+    sections: '섹션',
     needsAccount: '계정 필요',
+    invitation: '초대',
+    giveUp: '포기',
+    reset: '초기화',
     analyse: '분석',
+    newRecord: '신기록!',
+    show: '보기',
     hide: '숨기기',
   },
 
@@ -797,23 +927,51 @@ export const ko: Traduction = {
     doorLearn: '체스를 처음부터 배우기',
     doorAnalyse: '대국 분석',
     doorComputer: '컴퓨터와 대국하기',
+    createAccount: '계정 만들기',
     community: '커뮤니티',
+    changeAvatar: '아바타 바꾸기',
+    sendFailed: '보내지 못했습니다.',
+    askPlaceholder: '질문을 입력하세요…',
+    levelBeginner: '초급',
+    levelIntermediate: '중급',
+    levelAdvanced: '고급',
     positionCopied: '포지션을 복사했습니다',
     copyFailed: '복사할 수 없음',
+    searchPlayer: '플레이어 찾기…',
+    nobodyByThatName: '그 이름을 가진 사람이 없습니다.',
+    chapterDone: '장 완료',
+    wellPlayed: '잘 두었습니다',
+    hideOpening: '오프닝 이름 숨기기',
+    won: '승리',
+    lost: '패배',
+    drawn: '무승부',
+    noResult: '결과 없음',
     white: '백',
     black: '흑',
+    engineCouldntPlay: '엔진이 수를 두지 못했습니다. 다시 시도하거나 페이지를 새로 고치세요.',
     seeYouSoon: '또 만나요!',
+    installApp: '앱 설치',
+    theOpponent: '상대',
+    theComputer: '컴퓨터',
+    justNow: '방금',
+    explorer: '탐색기',
+    openingExplorer: '오프닝 탐색기',
+    computerTournament: '컴퓨터와의 토너먼트',
   },
 
   admin: {
     title: '관리',
     tabTools: '도구',
+    announceSend: '보내기',
+    notFound: '없는 페이지입니다',
     modeComputer: '컴퓨터와 대국',
     modeCorrespondence: '통신 대국',
     paceRapid: '래피드',
     paceClassical: '클래식',
     puzzles: '퍼즐',
+    filterOnline: '온라인',
     password: '비밀번호',
+    onlineMeasure: '온라인',
     white: '백',
     black: '흑',
   },

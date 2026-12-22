@@ -279,6 +279,7 @@ export const ar: Traduction = {
   live: {
     hintFailed: 'يتعذّر حساب تلميح الآن.',
     resignConfirm: 'هل تريد الانسحاب من المباراة؟',
+    chatSend: 'إرسال',
   },
 
   appariement: {
@@ -353,6 +354,13 @@ export const ar: Traduction = {
     previous: 'النقلة السابقة',
     list: 'قائمة النقلات',
     empty: 'ستظهر النقلات هنا.',
+  },
+
+  appli: {
+    title: 'تطبيق Android',
+    download: 'تنزيل التطبيق',
+    upToDate: 'محدَّث',
+    update: 'تحديث',
   },
 
   game: {
@@ -516,6 +524,7 @@ export const ar: Traduction = {
   learn: {
     title: 'تعلَّم',
     subtitle: 'دروس موجَّهة، على إيقاعك، مع رقعة وصوت.',
+    palierTitle: 'مرحلتك',
     ecouteTitle: 'الاستماع إلى البرنامج',
     chapters: 'الفصول',
     lessons: 'دروس',
@@ -550,17 +559,30 @@ export const ar: Traduction = {
 
   progress: {
     title: 'تحسين المستوى',
+    palier: 'مرحلتك',
+    palierBlurb: 'أكثر ما يكلّفك النقاط في مستواك، والأنماط التي تفوتك.',
     levelTest: 'اختبار المستوى',
+    levelTestBlurb: 'أوضاع أصعب أو أسهل حسب إجاباتك. وفي النهاية مرحلة وما ينبغي التدرّب عليه.',
     lessons: 'دروس موجَّهة',
+    lessonsBlurb: 'رقعة وصوت يشرح كل نقلة، ولا شيء مقفل.',
     career: 'المسيرة',
+    careerBlurb: 'فصول تجتازها، في كل منها درس وألغاز ومبارزة.',
     puzzles: 'الألغاز',
+    puzzlesBlurb: 'وضع واحد ونقلة واحدة تجدها. تتبع الصعوبة مستواك.',
     daily: 'تحدّي اليوم',
+    dailyBlurb: 'الوضع نفسه لكل من في مستواك. يصل التالي عند منتصف الليل.',
     dailyDone: 'تم',
   },
 
   level: {
     title: 'اختبار المستوى',
+    seeMyTier: 'عرض مرحلتي',
     missed: 'لم تُصب',
+    yourTier: 'مرحلتك',
+  },
+
+  tier: {
+    title: 'مرحلتك',
   },
 
   elo: {
@@ -647,6 +669,9 @@ export const ar: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'حدث خطأ ما',
+    notFound: 'هذه الصفحة غير موجودة',
+    backHome: 'العودة إلى الصفحة الرئيسية',
     playAGame: 'العب مباراة',
   },
 
@@ -669,9 +694,11 @@ export const ar: Traduction = {
   },
 
   friends: {
+    manyRequests: 'طلبات الصداقة: {n}',
     decline: 'ارفض',
     timeControl: 'التوقيت',
     play: 'العب',
+    online: 'متصل',
   },
 
   profile: {
@@ -698,10 +725,19 @@ export const ar: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'على هذا الجهاز فقط.',
+    channelInvitation: 'دعوات اللعب',
     channelFriends: 'الأصدقاء',
     channelCorrespondence: 'مراسلة',
     channelDailyChallenge: 'تحدّي اليوم',
+    unsupported: 'لا يستطيع هذا المتصفح تلقّي الإشعارات.',
+    active: 'سيتلقى هذا الجهاز الإشعارات.',
+    whenWaiting: 'عندما ينتظرك أحد',
     dailyChallenge: 'تحدّي اليوم',
+    sendTest: 'إرسال تجربة',
+    stop: 'إيقاف استقبالها',
+    blurb: 'تنبيه عندما يدعوك صديق، وتذكير بتحدي اليوم. لا شيء غير ذلك.',
+    enable: 'تفعيل الإشعارات',
   },
 
   settings: {
@@ -717,6 +753,7 @@ export const ar: Traduction = {
     },
     appearance: 'المظهر',
     theme: 'السمة',
+    themeHint: 'يغيّر أجواء التطبيق كله.',
     themes: {
       aurora: 'داكن',
       clair: 'فاتح',
@@ -734,28 +771,38 @@ export const ar: Traduction = {
     white: 'بالأبيض',
     black: 'بالأسود',
     coordinates: 'أظهر الإحداثيات',
+    coordinatesHint: 'حروف وأرقام على حواف الرقعة.',
     legalMoveHints: 'أظهر النقلات القانونية',
+    legalMoveHintsHint: 'يعرض المربعات التي يمكن للقطعة المختارة الذهاب إليها.',
     safetyHints: 'تلوين النقلات حسب الخطر',
     memo: 'قائمة تحقق قبل كل نقلة',
     openingName: 'اسم الافتتاح أثناء المباراة',
     announceOpening: 'نطق اسم الافتتاح',
+    announceOpeningHint: 'ينطق المدرب الاسم كلما تغيّر.',
     commentary: 'وضع التعليق',
     commentaryPause: 'الانتظار حتى تنتهي من القراءة',
     lastMoveHighlight: 'أبرِز النقلة الأخيرة',
     notation: 'تدوين النقلات',
     whiteAlwaysBottom: 'الأبيض دائمًا في الأسفل',
     highlightCheck: 'الإشارة إلى الكش',
+    highlightCheckHint: 'هالة حمراء حول الملك المهاجَم.',
     premove: 'اسمح بالنقلات المسبقة',
+    premoveHint: 'العب في دور خصمك؛ تُنفَّذ نقلتك فور أن يلعب.',
     evalBarInGame: 'شريط التقييم أثناء المباراة',
+    evalBarInGameHint: 'غير مستحسن: رؤية التقييم أثناء اللعب تمنعك من تعلّم التقييم بنفسك.',
     animationSpeed: 'سرعة الحركة',
     animationInstant: 'فوري',
     effects: 'المؤثرات البصرية',
+    effectsHint: 'قلّل المؤثرات إذا كانت الواجهة تتقطع.',
     effectsHigh: 'مبهرة',
     effectsLow: 'الأداء',
     sound: 'الصوت',
     soundEffects: 'المؤثرات الصوتية',
+    soundEffectsHint: 'صوت مختلف للنقلة والأسر والكش.',
     haptics: 'الاهتزاز',
+    hapticsHint: 'يهتز هاتفك عند النقلات والأسر والكش مات.',
     voiceEnabled: 'تعليق منطوق',
+    voiceEnabledHint: 'يقرأ المدرب شروحه بصوت عالٍ في الدروس والتحليل.',
     volume: 'مستوى الصوت',
     speechEngine: 'محرك الصوت',
     engineNeural: 'صوت عصبي (موصى به)',
@@ -779,11 +826,15 @@ export const ar: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'عرض الخريطة',
+    hello: 'مرحبًا {pseudo}',
+    startCareer: 'ابدأ مسيرتك',
     start: 'ابدأ',
     analyseAGame: 'حلّل مباراة',
   },
 
   chemin: {
+    tierUnknown: 'مرحلتك',
     daily: 'تحدّي اليوم',
     streak: 'سلسلة',
   },
@@ -819,6 +870,8 @@ export const ar: Traduction = {
     welcome: 'مرحبًا، {pseudo}.',
     welcomeBack: 'سعداء برؤيتك من جديد، {pseudo}.',
     language: 'اللغة',
+    notificationsTitle: 'اعرف متى يدعوك صديق',
+    notificationsEnable: 'تفعيل الإشعارات',
     errors: {
       usernameTaken: 'هذا الاسم مأخوذ بالفعل.',
       invalidCredentials: 'اسم المستخدم أو كلمة السر غير صحيحة.',
@@ -833,6 +886,8 @@ export const ar: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'كتم صوت المدرب',
+    unmuteCoach: 'تشغيل صوت المدرب',
     previous: 'السابق',
     nextLesson: 'الدرس التالي',
     trapResume: 'تابِع',
@@ -848,8 +903,16 @@ export const ar: Traduction = {
     black: 'الأسود',
   },
 
+  arena: {
+    soloTitle: 'بطولة ضد الحاسوب',
+  },
+
   studies: {
     share: 'مشاركة',
+  },
+
+  watch: {
+    seeWhoPlays: 'شاهد من يلعب',
   },
 
   tools: {
@@ -864,11 +927,17 @@ export const ar: Traduction = {
   misc: {
     readMore: 'اقرأ المزيد',
     alsoIn: 'أيضًا في {rubrique}',
+    exitFullscreen: 'الخروج من ملء الشاشة',
+    fullscreen: 'ملء الشاشة',
     dailyQuest: 'مهمة يومية',
+    allQuestsDone: 'اكتملت كل مهمات اليوم. تصل التالية عند منتصف الليل.',
+    seeMyDay: 'عرض يومي',
     opponentThinking: 'خصمك يفكّر…',
     yourTurn: 'دورك',
     whiteToMove: 'الدور للأبيض',
     blackToMove: 'الدور للأسود',
+    wonShort: 'فوز',
+    noResult: 'بلا نتيجة',
     stopReading: 'أوقف القراءة',
     chesscomHandle: 'اسمك على Chess.com',
   },
@@ -876,15 +945,36 @@ export const ar: Traduction = {
   quests: {
     left: 'المهام المتبقية اليوم: {n}.',
     leftOne: 'المهام المتبقية اليوم: {n}.',
+    daily: 'حلّ تحدي اليوم',
     dailyAction: 'ابحث عن النقلة',
     play: 'العب مباراة',
+    win: 'اربح مباراة',
+    threePuzzles: 'حلّ 3 ألغاز متتالية',
+    solvePuzzles: 'حلّ الألغاز',
   },
 
   last: {
     readMore: 'اقرأ المزيد',
+    installTitle: 'تثبيت Le Coup Parfait',
+    installBlurb: 'أيقونة على شاشتك الرئيسية، بملء الشاشة. دون أي متجر.',
+    notifyTitle: 'اعرف متى يدعوك صديق',
+    later: 'لاحقًا',
+    askWhatToSee: 'ماذا كان ينبغي أن أرى؟',
+    askWhatThreatens: 'بمَ يهدد خصمي الآن؟',
+    askThePlan: 'ما الخطة من هنا؟',
+    askWhatToWatch: 'ممَّ يجب أن أحذر؟',
+    muteCoach: 'كتم صوت المدرب',
+    unmuteCoach: 'تشغيل صوت المدرب',
     board: 'الرقعة',
+    pointsCount: 'النقاط: {n}',
     seeThePage: 'عرض الصفحة',
+    whyThisMove: 'لماذا هذه النقلة؟',
+    replayMove: 'إعادة النقلة',
+    nowYourFriend: 'أصبح {pseudo} من أصدقائك.',
+    friendRequests: 'طلبات الصداقة: {n}',
+    online: 'متصل',
     gameInProgress: 'مباراة جارية',
+    seeWhoPlays: 'شاهد من يلعب',
   },
 
   api: {
@@ -929,6 +1019,7 @@ export const ar: Traduction = {
   },
 
   meta: {
+    androidApp: 'تطبيق Android',
     installDesktop: 'التثبيت على الحاسوب',
     about: 'عن المشروع',
     admin: 'الإدارة',
@@ -936,6 +1027,7 @@ export const ar: Traduction = {
     analysis: 'حلّل مباراة',
     learn: 'التعلّم',
     levelTest: 'اختبار المستوى',
+    tier: 'مرحلتك',
     career: 'المسيرة',
     leaderboard: 'الترتيب',
     community: 'المجتمع',
@@ -960,6 +1052,7 @@ export const ar: Traduction = {
     rush: 'سباق الألغاز',
     stats: 'الإحصاءات',
     tournaments: 'البطولات',
+    computerTournament: 'بطولة ضد الحاسوب',
     vision: 'رؤية الرقعة',
   },
 
@@ -968,12 +1061,34 @@ export const ar: Traduction = {
   },
 
   bits: {
+    challengeFrom: 'تحدٍّ لمباراة من {pseudo}',
+    paste: 'لصق',
+    asImage: 'صورة',
+    flip: 'قلب',
+    clear: 'تفريغ',
+    remove: 'إزالة',
+    refresh: 'تحديث',
+    chapter: 'فصل',
     undo: 'تراجع',
+    options: 'خيارات',
+    seeMyTier: 'عرض مرحلتي',
+    watch: 'مشاهدة',
+    back: 'رجوع',
+    startPosition: 'الوضع الابتدائي',
     nextMove: 'النقلة التالية',
     toEnd: 'النهاية',
+    capturedPieces: 'القطع المأسورة',
+    send: 'إرسال',
+    goDeeper: 'التعمّق',
     load: 'تحميل',
+    sections: 'الأقسام',
     needsAccount: 'يتطلب حسابًا',
+    invitation: 'دعوة',
+    giveUp: 'استسلام',
+    reset: 'إعادة ضبط',
     analyse: 'التحليل',
+    newRecord: 'رقم قياسي جديد!',
+    show: 'إظهار',
     hide: 'إخفاء',
   },
 
@@ -981,27 +1096,52 @@ export const ar: Traduction = {
     doorLearn: 'تعلّم الشطرنج من الصفر',
     doorAnalyse: 'حلّل مباراة',
     doorComputer: 'العب ضد الحاسوب',
+    createAccount: 'إنشاء حساب',
     community: 'المجتمع',
+    changeAvatar: 'تغيير الصورة الرمزية',
+    sendFailed: 'فشل الإرسال.',
+    askPlaceholder: 'اطرح سؤالك…',
     levelBeginner: 'مبتدئ',
     levelIntermediate: 'متوسّط',
     levelAdvanced: 'متقدّم',
     positionCopied: 'نُسخ الوضع',
     copyFailed: 'تعذّر النسخ',
+    searchPlayer: 'ابحث عن لاعب…',
+    nobodyByThatName: 'لا أحد بهذا الاسم في الدليل.',
+    chapterDone: 'اكتمل الفصل',
+    wellPlayed: 'أحسنت اللعب',
+    hideOpening: 'إخفاء اسم الافتتاح',
+    won: 'فوز',
+    lost: 'خسارة',
+    drawn: 'تعادل',
+    noResult: 'بلا نتيجة',
     white: 'الأبيض',
     black: 'الأسود',
+    engineCouldntPlay: 'لم يتمكن المحرك من اللعب. حاول مجددًا أو أعد تحميل الصفحة.',
     seeYouSoon: 'إلى اللقاء!',
+    installApp: 'تثبيت التطبيق',
+    theOpponent: 'الخصم',
+    theComputer: 'الحاسوب',
+    justNow: 'الآن',
+    explorer: 'المستكشف',
+    openingExplorer: 'مستكشف الافتتاحات',
+    computerTournament: 'بطولة ضد الحاسوب',
   },
 
   admin: {
     title: 'الإدارة',
     tabTools: 'الأدوات',
+    announceSend: 'إرسال',
+    notFound: 'هذه الصفحة غير موجودة',
     modeComputer: 'ضد الحاسوب',
     modeCorrespondence: 'مراسلة',
     paceRapid: 'سريع',
     paceClassical: 'كلاسيكي',
     puzzles: 'الألغاز',
     statusCheckmate: 'كش مات',
+    filterOnline: 'متصل',
     password: 'كلمة السر',
+    onlineMeasure: 'متصل',
     white: 'الأبيض',
     black: 'الأسود',
   },

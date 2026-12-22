@@ -284,6 +284,7 @@ export const it: Traduction = {
   live: {
     hintFailed: 'Impossibile calcolare un suggerimento in questo momento.',
     resignConfirm: 'Abbandonare la partita?',
+    chatSend: 'Invia',
   },
 
   appariement: {
@@ -359,6 +360,13 @@ export const it: Traduction = {
     previous: 'Mossa precedente',
     list: 'Elenco delle mosse',
     empty: 'Le mosse giocate appariranno qui.',
+  },
+
+  appli: {
+    title: "L'app Android",
+    download: "Scarica l'app",
+    upToDate: 'Aggiornata',
+    update: 'Aggiorna',
   },
 
   game: {
@@ -523,6 +531,7 @@ export const it: Traduction = {
   learn: {
     title: 'Impara',
     subtitle: 'Lezioni guidate, al tuo ritmo, con una scacchiera e una voce.',
+    palierTitle: 'Il tuo livello',
     ecouteTitle: 'Ascolta il programma',
     chapters: 'Capitoli',
     lessons: 'lezioni',
@@ -557,17 +566,32 @@ export const it: Traduction = {
 
   progress: {
     title: 'Migliorare',
+    palier: 'Il tuo livello',
+    palierBlurb: 'Ciò che costa più punti al tuo livello e i motivi che ti sfuggono.',
     levelTest: 'Test di livello',
+    levelTestBlurb:
+      'Posizioni più o meno difficili secondo le tue risposte. Alla fine, un livello e che cosa allenare.',
     lessons: 'Lezioni guidate',
+    lessonsBlurb: 'Una scacchiera, una voce che spiega ogni mossa e niente di bloccato.',
     career: 'Carriera',
+    careerBlurb: 'Capitoli da superare, ognuno con una lezione, problemi e un duello.',
     puzzles: 'Tattica',
+    puzzlesBlurb: 'Una posizione, una mossa da trovare. La difficoltà segue la tua.',
     daily: 'Sfida del giorno',
+    dailyBlurb:
+      'La stessa posizione per tutti quelli del tuo livello. La prossima arriva a mezzanotte.',
     dailyDone: 'fatto',
   },
 
   level: {
     title: 'Test di livello',
+    seeMyTier: 'Vedi il mio livello',
     missed: 'Sbagliato',
+    yourTier: 'Il tuo livello',
+  },
+
+  tier: {
+    title: 'Il tuo livello',
   },
 
   elo: {
@@ -654,6 +678,9 @@ export const it: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Qualcosa è andato storto',
+    notFound: 'Questa pagina non esiste',
+    backHome: 'Torna alla pagina iniziale',
     playAGame: 'Gioca una partita',
   },
 
@@ -676,9 +703,11 @@ export const it: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Richieste di amicizia: {n}',
     decline: 'Rifiuta',
     timeControl: 'Cadenza',
     play: 'Gioca',
+    online: 'In linea',
   },
 
   profile: {
@@ -705,10 +734,20 @@ export const it: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Solo su questo dispositivo.',
+    channelInvitation: 'Inviti a giocare',
     channelFriends: 'Amici',
     channelCorrespondence: 'Corrispondenza',
     channelDailyChallenge: 'Sfida del giorno',
+    unsupported: 'Questo browser non può ricevere notifiche.',
+    active: 'Questo dispositivo riceverà gli avvisi.',
+    whenWaiting: 'Quando qualcuno ti aspetta',
     dailyChallenge: 'Sfida del giorno',
+    sendTest: 'Invia una prova',
+    stop: 'Non riceverle più',
+    blurb:
+      "Un avviso quando un amico ti invita e un promemoria per la sfida del giorno. Nient'altro.",
+    enable: 'Attiva le notifiche',
   },
 
   settings: {
@@ -724,6 +763,7 @@ export const it: Traduction = {
     },
     appearance: 'Aspetto',
     theme: 'Tema',
+    themeHint: "Cambia l'atmosfera di tutta l'app.",
     themes: {
       aurora: 'Scuro',
       clair: 'Chiaro',
@@ -741,28 +781,40 @@ export const it: Traduction = {
     white: 'Bianco',
     black: 'Nero',
     coordinates: 'Mostra le coordinate',
+    coordinatesHint: 'Lettere e numeri lungo i bordi della scacchiera.',
     legalMoveHints: 'Mostra le mosse legali',
+    legalMoveHintsHint: 'Mostra le case in cui può andare il pezzo scelto.',
     safetyHints: 'Colora le mosse in base al pericolo',
     memo: 'Lista di controllo prima di ogni mossa',
     openingName: "Nome dell'apertura durante la partita",
     announceOpening: "Annuncia l'apertura a voce",
+    announceOpeningHint: "L'allenatore dice il nome ogni volta che cambia.",
     commentary: 'Modalità commento',
     commentaryPause: 'Aspetta che tu abbia letto',
     lastMoveHighlight: 'Evidenzia l’ultima mossa',
     notation: 'Notazione delle mosse',
     whiteAlwaysBottom: 'Bianco sempre in basso',
     highlightCheck: 'Segnala lo scacco',
+    highlightCheckHint: 'Alone rosso attorno al re attaccato.',
     premove: 'Consenti le pre-mosse',
+    premoveHint: "Gioca durante il turno dell'avversario; la mossa parte appena ha mosso.",
     evalBarInGame: 'Barra di valutazione durante la partita',
+    evalBarInGameHint:
+      'Sconsigliato: vedere la valutazione mentre giochi ti impedisce di imparare a valutare.',
     animationSpeed: 'Velocità di animazione',
     animationInstant: 'istantanea',
     effects: 'Effetti visivi',
+    effectsHint: "Riduci gli effetti se l'interfaccia va a scatti.",
     effectsHigh: 'Spettacolari',
     effectsLow: 'Prestazioni',
     sound: 'Suono',
     soundEffects: 'Effetti sonori',
+    soundEffectsHint: 'Un suono diverso per mossa, cattura e scacco.',
     haptics: 'Vibrazione',
+    hapticsHint: 'Il telefono vibra per mosse, catture e scacco matto.',
     voiceEnabled: 'Commento vocale',
+    voiceEnabledHint:
+      "L'allenatore legge ad alta voce le spiegazioni nelle lezioni e nell'analisi.",
     volume: 'Volume',
     speechEngine: 'Motore vocale',
     engineNeural: 'Voce neurale (consigliata)',
@@ -786,11 +838,15 @@ export const it: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Vedi la mappa',
+    hello: 'Ciao {pseudo}',
+    startCareer: 'Inizia la tua carriera',
     start: 'Comincia',
     analyseAGame: 'Analizza una partita',
   },
 
   chemin: {
+    tierUnknown: 'Il tuo livello',
     daily: 'Sfida del giorno',
     streak: 'Serie',
   },
@@ -826,6 +882,8 @@ export const it: Traduction = {
     welcome: 'Ti diamo il benvenuto, {pseudo}.',
     welcomeBack: 'Che bello rivederti, {pseudo}.',
     language: 'Lingua',
+    notificationsTitle: 'Ricevi un avviso quando un amico ti invita',
+    notificationsEnable: 'Attiva le notifiche',
     errors: {
       usernameTaken: 'Questo nome utente è già preso.',
       invalidCredentials: 'Nome utente o password errati.',
@@ -840,6 +898,8 @@ export const it: Traduction = {
   },
 
   lesson: {
+    muteCoach: "Silenzia l'allenatore",
+    unmuteCoach: "Attiva la voce dell'allenatore",
     previous: 'Precedente',
     nextLesson: 'Lezione successiva',
     trapResume: 'Riprendi',
@@ -855,8 +915,16 @@ export const it: Traduction = {
     black: 'Nero',
   },
 
+  arena: {
+    soloTitle: 'Torneo contro il computer',
+  },
+
   studies: {
     share: 'Condividi',
+  },
+
+  watch: {
+    seeWhoPlays: 'Vedi chi sta giocando',
   },
 
   tools: {
@@ -871,11 +939,17 @@ export const it: Traduction = {
   misc: {
     readMore: 'Leggi di più',
     alsoIn: 'Anche in {rubrique}',
+    exitFullscreen: 'Esci da schermo intero',
+    fullscreen: 'Schermo intero',
     dailyQuest: 'Missione del giorno',
+    allQuestsDone: 'Tutte le missioni del giorno sono fatte. La prossima arriva a mezzanotte.',
+    seeMyDay: 'Vedi la mia giornata',
     opponentThinking: "L'avversario sta pensando…",
     yourTurn: 'Tocca a te',
     whiteToMove: 'Muove il Bianco',
     blackToMove: 'Muove il Nero',
+    wonShort: 'vinta',
+    noResult: 'senza risultato',
     stopReading: 'Ferma la lettura',
     chesscomHandle: 'il tuo nome su Chess.com',
   },
@@ -883,15 +957,37 @@ export const it: Traduction = {
   quests: {
     left: 'Oggi ti restano {n} missioni.',
     leftOne: 'Oggi ti resta {n} missione.',
+    daily: 'Risolvi la sfida del giorno',
     dailyAction: 'Trova la mossa',
     play: 'Gioca una partita',
+    win: 'Vinci una partita',
+    threePuzzles: 'Risolvi 3 problemi di fila',
+    solvePuzzles: 'Risolvi problemi',
   },
 
   last: {
     readMore: 'Leggi di più',
+    installTitle: 'Installa Le Coup Parfait',
+    installBlurb:
+      "Un'icona sulla schermata iniziale, a schermo intero. Senza passare da uno store.",
+    notifyTitle: 'Ricevi un avviso quando un amico ti invita',
+    later: 'Più tardi',
+    askWhatToSee: 'Che cosa avrei dovuto vedere?',
+    askWhatThreatens: "Che cosa minaccia ora l'avversario?",
+    askThePlan: 'Qual è il piano da qui?',
+    askWhatToWatch: 'A che cosa devo stare attento?',
+    muteCoach: "Silenzia l'allenatore",
+    unmuteCoach: "Attiva la voce dell'allenatore",
     board: 'Scacchiera',
+    pointsCount: '{n} punti',
     seeThePage: 'Vedi la pagina',
+    whyThisMove: 'Perché questa mossa?',
+    replayMove: 'Rigioca la mossa',
+    nowYourFriend: 'Ora tu e {pseudo} siete amici.',
+    friendRequests: 'Richieste di amicizia: {n}',
+    online: 'In linea',
     gameInProgress: 'Partita in corso',
+    seeWhoPlays: 'Vedi chi sta giocando',
   },
 
   api: {
@@ -936,6 +1032,7 @@ export const it: Traduction = {
   },
 
   meta: {
+    androidApp: "L'app Android",
     installDesktop: 'Installa sul computer',
     about: 'Informazioni',
     admin: 'Amministrazione',
@@ -943,6 +1040,7 @@ export const it: Traduction = {
     analysis: 'Analizza una partita',
     learn: 'Imparare',
     levelTest: 'Test di livello',
+    tier: 'Il tuo livello',
     career: 'Carriera',
     leaderboard: 'Classifica',
     community: 'Comunità',
@@ -967,6 +1065,7 @@ export const it: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistiche',
     tournaments: 'Tornei',
+    computerTournament: 'Torneo contro il computer',
     vision: 'Colpo d’occhio',
   },
 
@@ -975,12 +1074,34 @@ export const it: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} ti sfida a una partita',
+    paste: 'Incolla',
+    asImage: 'Immagine',
+    flip: 'Gira',
+    clear: 'Svuota',
+    remove: 'Rimuovi',
+    refresh: 'Aggiorna',
+    chapter: 'Capitolo',
     undo: 'Annulla',
+    options: 'Opzioni',
+    seeMyTier: 'Vedi il mio livello',
+    watch: 'Guarda',
+    back: 'Indietro',
+    startPosition: 'Posizione iniziale',
     nextMove: 'Mossa successiva',
     toEnd: 'Fine',
+    capturedPieces: 'Pezzi catturati',
+    send: 'Invia',
+    goDeeper: 'Approfondisci',
     load: 'Carica',
+    sections: 'Sezioni',
     needsAccount: 'richiede un account',
+    invitation: 'Invito',
+    giveUp: 'Rinuncia',
+    reset: 'Reimposta',
     analyse: 'Analisi',
+    newRecord: 'Nuovo record!',
+    show: 'Mostra',
     hide: 'Nascondi',
   },
 
@@ -988,27 +1109,52 @@ export const it: Traduction = {
     doorLearn: 'Imparare gli scacchi da zero',
     doorAnalyse: 'Analizza una partita',
     doorComputer: 'Giocare contro il computer',
+    createAccount: 'Crea un account',
     community: 'Comunità',
+    changeAvatar: 'Cambia avatar',
+    sendFailed: 'Invio non riuscito.',
+    askPlaceholder: 'Fai la tua domanda…',
     levelBeginner: 'Principiante',
     levelIntermediate: 'Intermedio',
     levelAdvanced: 'Avanzato',
     positionCopied: 'Posizione copiata',
     copyFailed: 'Impossibile copiare',
+    searchPlayer: 'Cerca un giocatore…',
+    nobodyByThatName: "Nessuno con questo nome nell'elenco.",
+    chapterDone: 'Capitolo completato',
+    wellPlayed: 'Ben giocato',
+    hideOpening: "Nascondi il nome dell'apertura",
+    won: 'vinta',
+    lost: 'persa',
+    drawn: 'patta',
+    noResult: 'senza risultato',
     white: 'Bianco',
     black: 'Nero',
+    engineCouldntPlay: 'Il motore non è riuscito a giocare. Riprova o ricarica la pagina.',
     seeYouSoon: 'A presto!',
+    installApp: "Installa l'applicazione",
+    theOpponent: "l'avversario",
+    theComputer: 'il computer',
+    justNow: 'proprio ora',
+    explorer: "L'esploratore",
+    openingExplorer: 'Esploratore delle aperture',
+    computerTournament: 'Torneo contro il computer',
   },
 
   admin: {
     title: 'Amministrazione',
     tabTools: 'Strumenti',
+    announceSend: 'Invia',
+    notFound: 'Questa pagina non esiste',
     modeComputer: 'Contro il computer',
     modeCorrespondence: 'Corrispondenza',
     paceRapid: 'Rapid',
     paceClassical: 'Classica',
     puzzles: 'Tattica',
     statusCheckmate: 'Scacco matto',
+    filterOnline: 'In linea',
     password: 'Password',
+    onlineMeasure: 'In linea',
     white: 'Bianco',
     black: 'Nero',
   },

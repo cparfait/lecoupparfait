@@ -253,6 +253,7 @@ export const lv: Traduction = {
   live: {
     hintFailed: 'Pašlaik padomu nevar aprēķināt.',
     resignConfirm: 'Vai padoties?',
+    chatSend: 'Sūtīt',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const lv: Traduction = {
     previous: 'Iepriekšējais gājiens',
     list: 'Gājienu saraksts',
     empty: 'Izdarītie gājieni parādīsies šeit.',
+  },
+
+  appli: {
+    title: 'Android lietotne',
+    download: 'Lejupielādēt lietotni',
+    upToDate: 'Atjaunināta',
+    update: 'Atjaunināt',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const lv: Traduction = {
 
   learn: {
     title: 'Mācīties',
+    palierTitle: 'Tava pakāpe',
     ecouteTitle: 'Klausīties programmu',
     chapters: 'Nodaļas',
     start: 'Sākt',
     resume: 'Turpināt',
     correct: 'Pareizi!',
+    levels: {
+      beginner: 'Iesācējs',
+      intermediate: 'Vidējs',
+      advanced: 'Pieredzējis',
+    },
   },
 
   train: {
@@ -464,17 +478,31 @@ export const lv: Traduction = {
 
   progress: {
     title: 'Pilnveidojies',
+    palier: 'Tava pakāpe',
+    palierBlurb: 'Kas tavā līmenī maksā visvairāk punktu un kurus motīvus tu palaid garām.',
     levelTest: 'Līmeņa tests',
+    levelTestBlurb:
+      'Pozīcijas, grūtākas vai vieglākas atkarībā no atbildēm. Beigās pakāpe un ko trenēt.',
     lessons: 'Vadītas nodarbības',
+    lessonsBlurb: 'Galdiņš, balss, kas izskaidro katru gājienu, un nekas nav slēgts.',
     career: 'Karjera',
+    careerBlurb: 'Nodaļas, katrā mācība, uzdevumi un duelis.',
     puzzles: 'Uzdevumi',
+    puzzlesBlurb: 'Viena pozīcija, viens gājiens. Grūtība pielāgojas tev.',
     daily: 'Dienas izaicinājums',
+    dailyBlurb: 'Tā pati pozīcija visiem tavā līmenī. Nākamā būs pusnaktī.',
     dailyDone: 'izdarīts',
   },
 
   level: {
     title: 'Līmeņa tests',
+    seeMyTier: 'Skatīt manu pakāpi',
     missed: 'Garām',
+    yourTier: 'Tava pakāpe',
+  },
+
+  tier: {
+    title: 'Tava pakāpe',
   },
 
   elo: {
@@ -550,6 +578,9 @@ export const lv: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Kaut kas nogāja greizi',
+    notFound: 'Šādas lapas nav',
+    backHome: 'Uz sākumlapu',
     playAGame: 'Spēlēt partiju',
   },
 
@@ -559,12 +590,15 @@ export const lv: Traduction = {
     title: 'Atklātnes',
     whiteWins: 'Baltie',
     blackWins: 'Melnie',
+    bandBeginner: 'Iesācējs',
   },
 
   friends: {
+    manyRequests: 'Draudzības pieprasījumi: {n}',
     decline: 'Noraidīt',
     timeControl: 'Laika kontrole',
     play: 'Spēlēt',
+    online: 'Tiešsaistē',
   },
 
   profile: {
@@ -575,10 +609,19 @@ export const lv: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Tikai šajā ierīcē.',
+    channelInvitation: 'Uzaicinājumi spēlēt',
     channelFriends: 'Draugi',
     channelCorrespondence: 'Korespondence',
     channelDailyChallenge: 'Dienas izaicinājums',
+    unsupported: 'Šis pārlūks nevar saņemt paziņojumus.',
+    active: 'Šī ierīce saņems paziņojumus.',
+    whenWaiting: 'Kad kāds tevi gaida',
     dailyChallenge: 'Dienas izaicinājums',
+    sendTest: 'Nosūtīt pārbaudi',
+    stop: 'Vairs nesaņemt',
+    blurb: 'Ziņa, kad draugs aicina spēlēt, un atgādinājums par dienas izaicinājumu. Nekas cits.',
+    enable: 'Ieslēgt paziņojumus',
   },
 
   settings: {
@@ -586,15 +629,18 @@ export const lv: Traduction = {
     subtitle: 'Viss stājas spēkā uzreiz un paliek saglabāts pārlūkā.',
     tabsLabel: 'Iestatījumu grupas',
     tabs: {
+      echiquier: 'Galdiņš',
       son: 'Skaņa un balss',
       ia: 'MI palīgs',
       notifications: 'Paziņojumi',
     },
     theme: 'Motīvs',
+    themeHint: 'Maina visas lietotnes noskaņu.',
     themes: {
       aurora: 'Tumšs',
       clair: 'Gaišs',
     },
+    board: 'Galdiņš',
     boardTexture: 'Lauki',
     pieceSet: 'Figūru komplekts',
     display: 'Attēlojums',
@@ -607,28 +653,38 @@ export const lv: Traduction = {
     white: 'baltie',
     black: 'melnie',
     coordinates: 'Koordinātas',
+    coordinatesHint: 'Burti un cipari gar galdiņa malām.',
     legalMoveHints: 'Atļautie gājieni',
+    legalMoveHintsHint: 'Rāda laukus, uz kuriem var iet izvēlētā figūra.',
     safetyHints: 'Krāsot gājienus pēc briesmām',
     memo: 'Pārbaudes saraksts pirms katra gājiena',
     openingName: 'Atklātnes nosaukums partijas laikā',
     announceOpening: 'Nosaukt atklātni balsī',
+    announceOpeningHint: 'Treneris nosauc atklātni ikreiz, kad tā mainās.',
     commentary: 'Komentāru režīms',
     commentaryPause: 'Gaidīt, līdz izlasīsi',
     lastMoveHighlight: 'Izcelt pēdējo gājienu',
     notation: 'Gājienu pieraksts',
     whiteAlwaysBottom: 'Baltie vienmēr apakšā',
     highlightCheck: 'Rādīt šahu',
+    highlightCheckHint: 'Sarkans mirdzums ap apdraudēto karali.',
     premove: 'Iepriekšēji gājieni',
+    premoveHint: 'Izdari gājienu pretinieka laikā; tas notiks uzreiz pēc viņa gājiena.',
     evalBarInGame: 'Vērtējuma josla partijas laikā',
+    evalBarInGameHint: 'Nav ieteicams: redzot vērtējumu spēles laikā, neiemācīsies vērtēt pats.',
     animationSpeed: 'Animācijas ātrums',
     animationInstant: 'tūlītēja',
     effects: 'Vizuālie efekti',
+    effectsHint: 'Samazini efektus, ja lietotne raustās.',
     effectsHigh: 'Iespaidīgi',
     effectsLow: 'Veiktspēja',
     sound: 'Skaņa un balss',
     soundEffects: 'Skaņas efekti',
+    soundEffectsHint: 'Atšķirīga skaņa gājienam, sišanai un šaham.',
     haptics: 'Vibrācija',
+    hapticsHint: 'Tālrunis vibrē pie gājieniem, sišanas un mata.',
     voiceEnabled: 'Runāti komentāri',
+    voiceEnabledHint: 'Treneris lasa skaidrojumus balsī mācībās un analīzē.',
     volume: 'Skaļums',
     speechEngine: 'Runas dzinējs',
     engineNeural: 'Neironu balss (ieteicama)',
@@ -652,11 +708,15 @@ export const lv: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Skatīt karti',
+    hello: 'Sveiki, {pseudo}',
+    startCareer: 'Sākt karjeru',
     start: 'Sākt',
     analyseAGame: 'Analizēt partiju',
   },
 
   chemin: {
+    tierUnknown: 'Tava pakāpe',
     daily: 'Dienas izaicinājums',
   },
 
@@ -685,6 +745,8 @@ export const lv: Traduction = {
     welcome: 'Laipni lūdzam, {pseudo}.',
     welcomeBack: 'Prieks tevi atkal redzēt, {pseudo}.',
     language: 'Valoda',
+    notificationsTitle: 'Uzzini, kad draugs tevi aicina',
+    notificationsEnable: 'Ieslēgt paziņojumus',
     errors: {
       usernameTaken: 'Šis lietotājvārds ir aizņemts.',
       invalidCredentials: 'Nepareizs lietotājvārds vai parole.',
@@ -698,6 +760,8 @@ export const lv: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Izslēgt trenera balsi',
+    unmuteCoach: 'Ieslēgt trenera balsi',
     previous: 'Iepriekšējais',
     trapResume: 'Turpināt',
   },
@@ -708,8 +772,16 @@ export const lv: Traduction = {
     black: 'Melnie',
   },
 
+  arena: {
+    soloTitle: 'Turnīrs pret datoru',
+  },
+
   studies: {
     share: 'Kopīgot',
+  },
+
+  watch: {
+    seeWhoPlays: 'Skatīt, kas spēlē',
   },
 
   tools: {
@@ -724,29 +796,62 @@ export const lv: Traduction = {
   misc: {
     readMore: 'Lasīt vairāk',
     alsoIn: 'Arī sadaļā {rubrique}',
+    exitFullscreen: 'Iziet no pilnekrāna',
+    fullscreen: 'Pilnekrāns',
     dailyQuest: 'Dienas uzdevums',
+    allQuestsDone: 'Visas dienas misijas ir izpildītas. Nākamā būs pusnaktī.',
+    seeMyDay: 'Mana diena',
     opponentThinking: 'Pretinieks domā…',
     yourTurn: 'Tavs gājiens',
     whiteToMove: 'Baltā gājiens',
     blackToMove: 'Melnā gājiens',
+    wonShort: 'uzvara',
+    noResult: 'bez rezultāta',
     chesscomHandle: 'tavs vārds vietnē Chess.com',
   },
 
   quests: {
     left: 'Šodien atlikušie uzdevumi: {n}.',
     leftOne: 'Šodien tev atlicis {n} uzdevums.',
+    daily: 'Atrisini dienas izaicinājumu',
     dailyAction: 'Atrast gājienu',
     play: 'Spēlēt partiju',
+    win: 'Uzvari partijā',
+    threePuzzles: 'Atrisini 3 uzdevumus pēc kārtas',
+    solvePuzzles: 'Risini uzdevumus',
   },
 
   last: {
     readMore: 'Lasīt vairāk',
+    installTitle: 'Instalēt Le Coup Parfait',
+    installBlurb: 'Ikona sākuma ekrānā, pilnekrānā. Bez lietotņu veikala.',
+    notifyTitle: 'Uzzini, kad draugs tevi aicina',
+    later: 'Vēlāk',
+    askWhatToSee: 'Kas man bija jāierauga?',
+    askWhatThreatens: 'Ar ko pretinieks tagad draud?',
+    askThePlan: 'Kāds ir plāns no šejienes?',
+    askWhatToWatch: 'No kā man jāuzmanās?',
+    muteCoach: 'Izslēgt trenera balsi',
+    unmuteCoach: 'Ieslēgt trenera balsi',
+    board: 'Galdiņš',
+    pointsCount: 'Punkti: {n}',
     seeThePage: 'Skatīt lapu',
+    whyThisMove: 'Kāpēc šis gājiens?',
+    replayMove: 'Atkārtot gājienu',
+    nowYourFriend: '{pseudo} tagad ir tavs draugs.',
+    friendRequests: 'Draudzības pieprasījumi: {n}',
+    online: 'Tiešsaistē',
     gameInProgress: 'Notiekoša partija',
+    seeWhoPlays: 'Skatīt, kas spēlē',
   },
 
   api: {
     passwordTooShort: 'Parole ir pārāk īsa (vismaz 8 rakstzīmes).',
+  },
+
+  niveaux: {
+    debutant: 'Iesācējs',
+    confirme: 'Pieredzējis',
   },
 
   arbitrage: {
@@ -755,6 +860,7 @@ export const lv: Traduction = {
   },
 
   meta: {
+    androidApp: 'Android lietotne',
     installDesktop: 'Instalēt datorā',
     about: 'Par lietotni',
     admin: 'Pārvaldība',
@@ -762,6 +868,7 @@ export const lv: Traduction = {
     analysis: 'Analizēt partiju',
     learn: 'Mācīties',
     levelTest: 'Līmeņa tests',
+    tier: 'Tava pakāpe',
     career: 'Karjera',
     leaderboard: 'Līderu saraksts',
     community: 'Kopiena',
@@ -785,16 +892,39 @@ export const lv: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistika',
     tournaments: 'Turnīri',
+    computerTournament: 'Turnīrs pret datoru',
     vision: 'Galdiņa redzējums',
   },
 
   bits: {
+    challengeFrom: '{pseudo} izaicina tevi uz partiju',
+    paste: 'Ielīmēt',
+    asImage: 'Attēls',
+    flip: 'Apgriezt',
+    clear: 'Iztukšot',
+    remove: 'Noņemt',
+    refresh: 'Atsvaidzināt',
+    chapter: 'Nodaļa',
     undo: 'Atsaukt',
+    options: 'Opcijas',
+    seeMyTier: 'Skatīt manu pakāpi',
+    watch: 'Skatīties',
+    back: 'Atpakaļ',
+    startPosition: 'Sākuma pozīcija',
     nextMove: 'Nākamais gājiens',
     toEnd: 'Beigas',
+    capturedPieces: 'Nosistās figūras',
+    send: 'Sūtīt',
+    goDeeper: 'Iedziļināties',
     load: 'Ielādēt',
+    sections: 'Sadaļas',
     needsAccount: 'vajadzīgs konts',
+    invitation: 'Uzaicinājums',
+    giveUp: 'Padoties',
+    reset: 'Atiestatīt',
     analyse: 'Analizēt',
+    newRecord: 'Jauns rekords!',
+    show: 'Rādīt',
     hide: 'Paslēpt',
   },
 
@@ -802,23 +932,51 @@ export const lv: Traduction = {
     doorLearn: 'Mācies šahu no nulles',
     doorAnalyse: 'Analizēt partiju',
     doorComputer: 'Spēlē pret datoru',
+    createAccount: 'Izveidot kontu',
     community: 'Kopiena',
+    changeAvatar: 'Mainīt avataru',
+    sendFailed: 'Neizdevās nosūtīt.',
+    askPlaceholder: 'Uzdod jautājumu…',
+    levelBeginner: 'Iesācējs',
+    levelIntermediate: 'Vidējs',
+    levelAdvanced: 'Pieredzējis',
     positionCopied: 'Pozīcija nokopēta',
     copyFailed: 'Nevar nokopēt',
+    searchPlayer: 'Meklēt spēlētāju…',
+    nobodyByThatName: 'Sarakstā nav neviena ar šādu vārdu.',
+    chapterDone: 'Nodaļa pabeigta',
+    wellPlayed: 'Labi nospēlēts',
+    hideOpening: 'Paslēpt atklātnes nosaukumu',
+    won: 'uzvara',
+    lost: 'zaudējums',
+    drawn: 'neizšķirts',
+    noResult: 'bez rezultāta',
     white: 'Baltie',
     black: 'Melnie',
+    engineCouldntPlay: 'Dzinējs nevarēja izdarīt gājienu. Mēģini vēlreiz vai pārlādē lapu.',
     seeYouSoon: 'Uz drīzu tikšanos!',
+    installApp: 'Instalēt lietotni',
+    theOpponent: 'pretinieks',
+    theComputer: 'dators',
+    justNow: 'tikko',
+    explorer: 'Pārlūks',
+    openingExplorer: 'Atklātņu pārlūks',
+    computerTournament: 'Turnīrs pret datoru',
   },
 
   admin: {
     title: 'Pārvaldība',
     tabTools: 'Rīki',
+    announceSend: 'Sūtīt',
+    notFound: 'Šādas lapas nav',
     modeComputer: 'Pret datoru',
     modeCorrespondence: 'Korespondence',
     paceRapid: 'Ātrais šahs',
     paceClassical: 'Klasiskais',
     puzzles: 'Uzdevumi',
+    filterOnline: 'Tiešsaistē',
     password: 'Parole',
+    onlineMeasure: 'Tiešsaistē',
     white: 'Baltie',
     black: 'Melnie',
   },

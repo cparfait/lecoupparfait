@@ -253,6 +253,7 @@ export const hr: Traduction = {
   live: {
     hintFailed: 'Trenutačno nije moguće izračunati savjet.',
     resignConfirm: 'Predati partiju?',
+    chatSend: 'Pošalji',
   },
 
   appariement: {
@@ -327,6 +328,13 @@ export const hr: Traduction = {
     previous: 'Prethodni potez',
     list: 'Popis poteza',
     empty: 'Odigrani potezi pojavit će se ovdje.',
+  },
+
+  appli: {
+    title: 'Aplikacija za Android',
+    download: 'Preuzmi aplikaciju',
+    upToDate: 'Ažurno',
+    update: 'Ažuriraj',
   },
 
   game: {
@@ -446,11 +454,17 @@ export const hr: Traduction = {
 
   learn: {
     title: 'Uči',
+    palierTitle: 'Tvoj stupanj',
     ecouteTitle: 'Slušaj program',
     chapters: 'Poglavlja',
     start: 'Započni',
     resume: 'Nastavi',
     correct: 'Točno!',
+    levels: {
+      beginner: 'Početnik',
+      intermediate: 'Srednji',
+      advanced: 'Napredni',
+    },
   },
 
   train: {
@@ -464,17 +478,31 @@ export const hr: Traduction = {
 
   progress: {
     title: 'Napreduj',
+    palier: 'Tvoj stupanj',
+    palierBlurb: 'Što na tvojoj razini stoji najviše bodova i koji ti motivi promiču.',
     levelTest: 'Test razine',
+    levelTestBlurb:
+      'Pozicije teže ili lakše, prema tvojim odgovorima. Na kraju stupanj i što vježbati.',
     lessons: 'Vođene lekcije',
+    lessonsBlurb: 'Ploča, glas koji objašnjava svaki potez i ništa nije zaključano.',
     career: 'Karijera',
+    careerBlurb: 'Poglavlja za prijeći, svako s lekcijom, zadacima i dvobojem.',
     puzzles: 'Problemi',
+    puzzlesBlurb: 'Jedna pozicija, jedan potez. Težina prati tebe.',
     daily: 'Izazov dana',
+    dailyBlurb: 'Ista pozicija za sve na tvojoj razini. Sljedeća stiže u ponoć.',
     dailyDone: 'gotovo',
   },
 
   level: {
     title: 'Test razine',
+    seeMyTier: 'Pogledaj moj stupanj',
     missed: 'Promašaj',
+    yourTier: 'Tvoj stupanj',
+  },
+
+  tier: {
+    title: 'Tvoj stupanj',
   },
 
   elo: {
@@ -550,6 +578,9 @@ export const hr: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Nešto je pošlo po zlu',
+    notFound: 'Ova stranica ne postoji',
+    backHome: 'Natrag na početnu',
     playAGame: 'Odigraj partiju',
   },
 
@@ -559,12 +590,15 @@ export const hr: Traduction = {
     title: 'Otvaranja',
     whiteWins: 'Bijeli',
     blackWins: 'Crni',
+    bandBeginner: 'Početnik',
   },
 
   friends: {
+    manyRequests: 'Zahtjevi za prijateljstvo: {n}',
     decline: 'Odbij',
     timeControl: 'Tempo igre',
     play: 'Igraj',
+    online: 'Na mreži',
   },
 
   profile: {
@@ -575,10 +609,19 @@ export const hr: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Samo na ovom uređaju.',
+    channelInvitation: 'Pozivi na partiju',
     channelFriends: 'Prijatelji',
     channelCorrespondence: 'Dopisni',
     channelDailyChallenge: 'Izazov dana',
+    unsupported: 'Ovaj preglednik ne može primati obavijesti.',
+    active: 'Ovaj će uređaj dobivati obavijesti.',
+    whenWaiting: 'Kad te netko čeka',
     dailyChallenge: 'Izazov dana',
+    sendTest: 'Pošalji probu',
+    stop: 'Ne primaj više',
+    blurb: 'Poruka kad te prijatelj pozove i podsjetnik za izazov dana. Ništa više.',
+    enable: 'Uključi obavijesti',
   },
 
   settings: {
@@ -586,15 +629,18 @@ export const hr: Traduction = {
     subtitle: 'Sve vrijedi odmah i ostaje spremljeno u pregledniku.',
     tabsLabel: 'Skupine postavki',
     tabs: {
+      echiquier: 'Ploča',
       son: 'Zvuk i glas',
       ia: 'AI pomoćnik',
       notifications: 'Obavijesti',
     },
     theme: 'Tema',
+    themeHint: 'Mijenja ugođaj cijele aplikacije.',
     themes: {
       aurora: 'Tamna',
       clair: 'Svijetla',
     },
+    board: 'Ploča',
     boardTexture: 'Polja',
     pieceSet: 'Set figura',
     display: 'Prikaz',
@@ -607,28 +653,39 @@ export const hr: Traduction = {
     white: 'bijeli',
     black: 'crni',
     coordinates: 'Koordinate',
+    coordinatesHint: 'Slova i brojevi uz rubove ploče.',
     legalMoveHints: 'Dopušteni potezi',
+    legalMoveHintsHint: 'Pokazuje polja na koja odabrana figura može.',
     safetyHints: 'Oboji poteze prema opasnosti',
     memo: 'Podsjetnik prije svakog poteza',
     openingName: 'Naziv otvaranja tijekom partije',
     announceOpening: 'Izgovori otvaranje',
+    announceOpeningHint: 'Trener kaže naziv kad god se promijeni.',
     commentary: 'Način s komentarima',
     commentaryPause: 'Čekaj dok ne pročitaš',
     lastMoveHighlight: 'Istakni posljednji potez',
     notation: 'Zapis poteza',
     whiteAlwaysBottom: 'Bijeli uvijek dolje',
     highlightCheck: 'Označi šah',
+    highlightCheckHint: 'Crveni sjaj oko napadnutog kralja.',
     premove: 'Unaprijed zadani potezi',
+    premoveHint: 'Igraj tijekom protivnikova poteza; tvoj ide odmah nakon njega.',
     evalBarInGame: 'Traka procjene tijekom partije',
+    evalBarInGameHint:
+      'Ne preporučuje se: vidiš li procjenu dok igraš, nećeš naučiti procjenjivati.',
     animationSpeed: 'Brzina animacije',
     animationInstant: 'trenutačno',
     effects: 'Vizualni efekti',
+    effectsHint: 'Smanji efekte ako sučelje zapinje.',
     effectsHigh: 'Spektakularno',
     effectsLow: 'Performanse',
     sound: 'Zvuk i glas',
     soundEffects: 'Zvučni efekti',
+    soundEffectsHint: 'Različit zvuk za potez, uzimanje i šah.',
     haptics: 'Vibracija',
+    hapticsHint: 'Telefon vibrira pri potezima, uzimanju i matu.',
     voiceEnabled: 'Govorni komentar',
+    voiceEnabledHint: 'Trener čita objašnjenja naglas u lekcijama i analizi.',
     volume: 'Glasnoća',
     speechEngine: 'Govorni modul',
     engineNeural: 'Neuronski glas (preporučeno)',
@@ -652,11 +709,15 @@ export const hr: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Pogledaj kartu',
+    hello: 'Bok, {pseudo}',
+    startCareer: 'Započni karijeru',
     start: 'Započni',
     analyseAGame: 'Analiziraj partiju',
   },
 
   chemin: {
+    tierUnknown: 'Tvoj stupanj',
     daily: 'Izazov dana',
   },
 
@@ -685,6 +746,8 @@ export const hr: Traduction = {
     welcome: 'Dobro došli, {pseudo}.',
     welcomeBack: 'Drago nam je što te opet vidimo, {pseudo}.',
     language: 'Jezik',
+    notificationsTitle: 'Saznaj kad te prijatelj pozove',
+    notificationsEnable: 'Uključi obavijesti',
     errors: {
       usernameTaken: 'To je korisničko ime zauzeto.',
       invalidCredentials: 'Pogrešno korisničko ime ili lozinka.',
@@ -698,6 +761,8 @@ export const hr: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Utišaj trenera',
+    unmuteCoach: 'Uključi glas trenera',
     previous: 'Prethodno',
     trapResume: 'Nastavi',
   },
@@ -708,8 +773,16 @@ export const hr: Traduction = {
     black: 'Crni',
   },
 
+  arena: {
+    soloTitle: 'Turnir protiv računala',
+  },
+
   studies: {
     share: 'Podijeli',
+  },
+
+  watch: {
+    seeWhoPlays: 'Pogledaj tko igra',
   },
 
   tools: {
@@ -724,29 +797,62 @@ export const hr: Traduction = {
   misc: {
     readMore: 'Pročitaj više',
     alsoIn: 'Također u odjeljku {rubrique}',
+    exitFullscreen: 'Izađi iz cijelog zaslona',
+    fullscreen: 'Cijeli zaslon',
     dailyQuest: 'Zadatak dana',
+    allQuestsDone: 'Sve su dnevne misije gotove. Sljedeća stiže u ponoć.',
+    seeMyDay: 'Moj dan',
     opponentThinking: 'Protivnik razmišlja…',
     yourTurn: 'Ti si na potezu',
     whiteToMove: 'Bijeli na potezu',
     blackToMove: 'Crni na potezu',
+    wonShort: 'pobjeda',
+    noResult: 'bez rezultata',
     chesscomHandle: 'tvoje ime na Chess.com',
   },
 
   quests: {
     left: 'Preostalo zadataka danas: {n}.',
     leftOne: 'Danas ti preostaje {n} zadatak.',
+    daily: 'Riješi izazov dana',
     dailyAction: 'Pronađi potez',
     play: 'Odigraj partiju',
+    win: 'Pobijedi u partiji',
+    threePuzzles: 'Riješi 3 zadatka zaredom',
+    solvePuzzles: 'Rješavaj zadatke',
   },
 
   last: {
     readMore: 'Pročitaj više',
+    installTitle: 'Instaliraj Le Coup Parfait',
+    installBlurb: 'Ikona na početnom zaslonu, preko cijelog zaslona. Bez trgovine aplikacijama.',
+    notifyTitle: 'Saznaj kad te prijatelj pozove',
+    later: 'Kasnije',
+    askWhatToSee: 'Što je trebalo vidjeti?',
+    askWhatThreatens: 'Čime protivnik sada prijeti?',
+    askThePlan: 'Kakav je plan odavde?',
+    askWhatToWatch: 'Na što trebam paziti?',
+    muteCoach: 'Utišaj trenera',
+    unmuteCoach: 'Uključi glas trenera',
+    board: 'Ploča',
+    pointsCount: 'Bodovi: {n}',
     seeThePage: 'Pogledaj stranicu',
+    whyThisMove: 'Zašto ovaj potez?',
+    replayMove: 'Ponovi potez',
+    nowYourFriend: '{pseudo} je sada među tvojim prijateljima.',
+    friendRequests: 'Zahtjevi za prijateljstvo: {n}',
+    online: 'Na mreži',
     gameInProgress: 'Partija u tijeku',
+    seeWhoPlays: 'Pogledaj tko igra',
   },
 
   api: {
     passwordTooShort: 'Lozinka je prekratka (najmanje 8 znakova).',
+  },
+
+  niveaux: {
+    debutant: 'Početnik',
+    confirme: 'Napredni',
   },
 
   arbitrage: {
@@ -755,6 +861,7 @@ export const hr: Traduction = {
   },
 
   meta: {
+    androidApp: 'Aplikacija za Android',
     installDesktop: 'Instaliraj na računalo',
     about: 'O aplikaciji',
     admin: 'Administracija',
@@ -762,6 +869,7 @@ export const hr: Traduction = {
     analysis: 'Analiziraj partiju',
     learn: 'Uči',
     levelTest: 'Test razine',
+    tier: 'Tvoj stupanj',
     career: 'Karijera',
     leaderboard: 'Ljestvica',
     community: 'Zajednica',
@@ -785,16 +893,39 @@ export const hr: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistika',
     tournaments: 'Turniri',
+    computerTournament: 'Turnir protiv računala',
     vision: 'Vizija ploče',
   },
 
   bits: {
+    challengeFrom: '{pseudo} te izaziva na partiju',
+    paste: 'Zalijepi',
+    asImage: 'Slika',
+    flip: 'Okreni',
+    clear: 'Isprazni',
+    remove: 'Ukloni',
+    refresh: 'Osvježi',
+    chapter: 'Poglavlje',
     undo: 'Poništi',
+    options: 'Opcije',
+    seeMyTier: 'Pogledaj moj stupanj',
+    watch: 'Gledaj',
+    back: 'Natrag',
+    startPosition: 'Početna pozicija',
     nextMove: 'Sljedeći potez',
     toEnd: 'Kraj',
+    capturedPieces: 'Uzete figure',
+    send: 'Pošalji',
+    goDeeper: 'Saznaj više',
     load: 'Učitaj',
+    sections: 'Odjeljci',
     needsAccount: 'potreban je račun',
+    invitation: 'Poziv',
+    giveUp: 'Odustani',
+    reset: 'Resetiraj',
     analyse: 'Analiziraj',
+    newRecord: 'Novi rekord!',
+    show: 'Prikaži',
     hide: 'Sakrij',
   },
 
@@ -802,23 +933,51 @@ export const hr: Traduction = {
     doorLearn: 'Nauči šah od nule',
     doorAnalyse: 'Analiziraj partiju',
     doorComputer: 'Igraj protiv računala',
+    createAccount: 'Otvori račun',
     community: 'Zajednica',
+    changeAvatar: 'Promijeni avatar',
+    sendFailed: 'Slanje nije uspjelo.',
+    askPlaceholder: 'Postavi pitanje…',
+    levelBeginner: 'Početnik',
+    levelIntermediate: 'Srednji',
+    levelAdvanced: 'Napredni',
     positionCopied: 'Pozicija je kopirana',
     copyFailed: 'Kopiranje nije moguće',
+    searchPlayer: 'Traži igrača…',
+    nobodyByThatName: 'Nema nikoga s tim imenom.',
+    chapterDone: 'Poglavlje je završeno',
+    wellPlayed: 'Dobro odigrano',
+    hideOpening: 'Sakrij naziv otvaranja',
+    won: 'pobjeda',
+    lost: 'poraz',
+    drawn: 'remi',
+    noResult: 'bez rezultata',
     white: 'Bijeli',
     black: 'Crni',
+    engineCouldntPlay: 'Program nije mogao odigrati. Pokušaj ponovno ili osvježi stranicu.',
     seeYouSoon: 'Vidimo se uskoro!',
+    installApp: 'Instaliraj aplikaciju',
+    theOpponent: 'protivnik',
+    theComputer: 'računalo',
+    justNow: 'upravo sada',
+    explorer: 'Istraživač',
+    openingExplorer: 'Istraživač otvaranja',
+    computerTournament: 'Turnir protiv računala',
   },
 
   admin: {
     title: 'Administracija',
     tabTools: 'Alati',
+    announceSend: 'Pošalji',
+    notFound: 'Ova stranica ne postoji',
     modeComputer: 'Protiv računala',
     modeCorrespondence: 'Dopisni',
     paceRapid: 'Ubrzani',
     paceClassical: 'Klasični',
     puzzles: 'Problemi',
+    filterOnline: 'Na mreži',
     password: 'Lozinka',
+    onlineMeasure: 'Na mreži',
     white: 'Bijeli',
     black: 'Crni',
   },

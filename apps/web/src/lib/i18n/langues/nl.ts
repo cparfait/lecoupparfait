@@ -282,6 +282,7 @@ export const nl: Traduction = {
   live: {
     hintFailed: 'Er kan nu geen hint worden berekend.',
     resignConfirm: 'De partij opgeven?',
+    chatSend: 'Versturen',
   },
 
   appariement: {
@@ -359,6 +360,13 @@ export const nl: Traduction = {
     previous: 'Vorige zet',
     list: 'Zettenlijst',
     empty: 'De gespeelde zetten verschijnen hier.',
+  },
+
+  appli: {
+    title: 'De Android-app',
+    download: 'App downloaden',
+    upToDate: 'Bijgewerkt',
+    update: 'Bijwerken',
   },
 
   game: {
@@ -523,6 +531,7 @@ export const nl: Traduction = {
   learn: {
     title: 'Leren',
     subtitle: 'Begeleide lessen, in jouw tempo, met een bord en een stem.',
+    palierTitle: 'Jouw niveau',
     ecouteTitle: 'Het programma beluisteren',
     chapters: 'Hoofdstukken',
     lessons: 'lessen',
@@ -557,17 +566,31 @@ export const nl: Traduction = {
 
   progress: {
     title: 'Beter worden',
+    palier: 'Jouw niveau',
+    palierBlurb: 'Wat op jouw niveau de meeste punten kost, en de motieven die je mist.',
     levelTest: 'Niveautest',
+    levelTestBlurb:
+      'Stellingen die moeilijker of makkelijker worden met je antwoorden. Aan het eind een niveau en wat je kunt oefenen.',
     lessons: 'Begeleide lessen',
+    lessonsBlurb: 'Een bord, een stem die elke zet uitlegt, en niets zit op slot.',
     career: 'Carrière',
+    careerBlurb: 'Hoofdstukken om te halen, elk met een les, puzzels en een duel.',
     puzzles: 'Puzzels',
+    puzzlesBlurb: 'Een stelling, één zet om te vinden. De moeilijkheid volgt die van jou.',
     daily: 'Dagelijkse uitdaging',
+    dailyBlurb: 'Dezelfde stelling voor iedereen op jouw niveau. De volgende komt om middernacht.',
     dailyDone: 'gedaan',
   },
 
   level: {
     title: 'Niveautest',
+    seeMyTier: 'Mijn niveau bekijken',
     missed: 'Gemist',
+    yourTier: 'Jouw niveau',
+  },
+
+  tier: {
+    title: 'Jouw niveau',
   },
 
   elo: {
@@ -654,6 +677,9 @@ export const nl: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'Er ging iets mis',
+    notFound: 'Deze pagina bestaat niet',
+    backHome: 'Terug naar de startpagina',
     playAGame: 'Een partij spelen',
   },
 
@@ -676,9 +702,11 @@ export const nl: Traduction = {
   },
 
   friends: {
+    manyRequests: 'Vriendschapsverzoeken: {n}',
     decline: 'Weigeren',
     timeControl: 'Speeltempo',
     play: 'Spelen',
+    online: 'Online',
   },
 
   profile: {
@@ -705,10 +733,20 @@ export const nl: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'Alleen op dit apparaat.',
+    channelInvitation: 'Uitnodigingen voor partijen',
     channelFriends: 'Vrienden',
     channelCorrespondence: 'Correspondentie',
     channelDailyChallenge: 'Dagelijkse uitdaging',
+    unsupported: 'Deze browser kan geen meldingen ontvangen.',
+    active: 'Dit apparaat krijgt meldingen.',
+    whenWaiting: 'Als iemand op je wacht',
     dailyChallenge: 'Dagelijkse uitdaging',
+    sendTest: 'Een test sturen',
+    stop: 'Niet meer ontvangen',
+    blurb:
+      'Een bericht als een vriend je uitnodigt en een herinnering aan de dagelijkse uitdaging. Verder niets.',
+    enable: 'Meldingen inschakelen',
   },
 
   settings: {
@@ -724,6 +762,7 @@ export const nl: Traduction = {
     },
     appearance: 'Uiterlijk',
     theme: 'Thema',
+    themeHint: 'Verandert de sfeer van de hele app.',
     themes: {
       aurora: 'Donker',
       clair: 'Licht',
@@ -741,28 +780,40 @@ export const nl: Traduction = {
     white: 'wit',
     black: 'zwart',
     coordinates: 'Coördinaten tonen',
+    coordinatesHint: 'Letters en cijfers langs de rand van het bord.',
     legalMoveHints: 'Legale zetten tonen',
+    legalMoveHintsHint: 'Toont de velden waar het gekozen stuk heen kan.',
     safetyHints: 'Zetten kleuren op gevaar',
     memo: 'Checklist voor elke zet',
     openingName: 'Naam van de opening tijdens de partij',
     announceOpening: 'Opening hardop noemen',
+    announceOpeningHint: 'De coach zegt de naam zodra die verandert.',
     commentary: 'Commentaarmodus',
     commentaryPause: 'Wachten tot je het gelezen hebt',
     lastMoveHighlight: 'Laatste zet markeren',
     notation: 'Zetnotatie',
     whiteAlwaysBottom: 'Wit altijd onder',
     highlightCheck: 'Schaak aangeven',
+    highlightCheckHint: 'Rode gloed rond de aangevallen koning.',
     premove: 'Voorzetten toestaan',
+    premoveHint:
+      'Speel tijdens de beurt van je tegenstander; de zet volgt zodra die gespeeld heeft.',
     evalBarInGame: 'Evaluatiebalk tijdens de partij',
+    evalBarInGameHint:
+      'Niet aanbevolen: wie de evaluatie tijdens het spelen ziet, leert niet zelf beoordelen.',
     animationSpeed: 'Animatiesnelheid',
     animationInstant: 'direct',
     effects: 'Visuele effecten',
+    effectsHint: 'Verminder de effecten als de interface hapert.',
     effectsHigh: 'Spectaculair',
     effectsLow: 'Prestatie',
     sound: 'Geluid',
     soundEffects: 'Geluidseffecten',
+    soundEffectsHint: 'Een ander geluid voor een zet, een slag en schaak.',
     haptics: 'Trillen',
+    hapticsHint: 'Je telefoon trilt bij zetten, slagen en mat.',
     voiceEnabled: 'Gesproken commentaar',
+    voiceEnabledHint: 'De coach leest zijn uitleg voor tijdens lessen en analyse.',
     volume: 'Volume',
     speechEngine: 'Spraaksysteem',
     engineNeural: 'Neurale stem (aanbevolen)',
@@ -786,11 +837,15 @@ export const nl: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'Bekijk de kaart',
+    hello: 'Hallo {pseudo}',
+    startCareer: 'Begin je carrière',
     start: 'Beginnen',
     analyseAGame: 'Een partij analyseren',
   },
 
   chemin: {
+    tierUnknown: 'Jouw niveau',
     daily: 'Dagelijkse uitdaging',
     streak: 'Reeks',
   },
@@ -826,6 +881,8 @@ export const nl: Traduction = {
     welcome: 'Welkom, {pseudo}.',
     welcomeBack: 'Fijn je weer te zien, {pseudo}.',
     language: 'Taal',
+    notificationsTitle: 'Krijg bericht als een vriend je uitnodigt',
+    notificationsEnable: 'Meldingen inschakelen',
     errors: {
       usernameTaken: 'Deze gebruikersnaam is al bezet.',
       invalidCredentials: 'Gebruikersnaam of wachtwoord onjuist.',
@@ -840,6 +897,8 @@ export const nl: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'Coach dempen',
+    unmuteCoach: 'Stem van de coach aanzetten',
     previous: 'Vorige',
     nextLesson: 'Volgende les',
     trapResume: 'Hervatten',
@@ -855,8 +914,16 @@ export const nl: Traduction = {
     black: 'Zwart',
   },
 
+  arena: {
+    soloTitle: 'Toernooi tegen de computer',
+  },
+
   studies: {
     share: 'Delen',
+  },
+
+  watch: {
+    seeWhoPlays: 'Bekijk wie er speelt',
   },
 
   tools: {
@@ -871,11 +938,17 @@ export const nl: Traduction = {
   misc: {
     readMore: 'Meer lezen',
     alsoIn: 'Ook in {rubrique}',
+    exitFullscreen: 'Volledig scherm sluiten',
+    fullscreen: 'Volledig scherm',
     dailyQuest: 'Dagopdracht',
+    allQuestsDone: 'Alle opdrachten van vandaag zijn klaar. De volgende komt om middernacht.',
+    seeMyDay: 'Mijn dag bekijken',
     opponentThinking: 'Je tegenstander denkt na…',
     yourTurn: 'Jij bent aan zet',
     whiteToMove: 'Wit aan zet',
     blackToMove: 'Zwart aan zet',
+    wonShort: 'gewonnen',
+    noResult: 'geen uitslag',
     stopReading: 'Voorlezen stoppen',
     chesscomHandle: 'je naam op Chess.com',
   },
@@ -883,15 +956,36 @@ export const nl: Traduction = {
   quests: {
     left: 'Je hebt vandaag nog {n} opdrachten.',
     leftOne: 'Je hebt vandaag nog {n} opdracht.',
+    daily: 'De dagelijkse uitdaging oplossen',
     dailyAction: 'Zoek de zet',
     play: 'Een partij spelen',
+    win: 'Een partij winnen',
+    threePuzzles: '3 puzzels achter elkaar oplossen',
+    solvePuzzles: 'Puzzels oplossen',
   },
 
   last: {
     readMore: 'Meer lezen',
+    installTitle: 'Le Coup Parfait installeren',
+    installBlurb: 'Een pictogram op je beginscherm, op volledig scherm. Zonder appwinkel.',
+    notifyTitle: 'Krijg bericht als een vriend je uitnodigt',
+    later: 'Later',
+    askWhatToSee: 'Wat had ik moeten zien?',
+    askWhatThreatens: 'Wat dreigt mijn tegenstander nu?',
+    askThePlan: 'Wat is het plan vanaf hier?',
+    askWhatToWatch: 'Waar moet ik op letten?',
+    muteCoach: 'Coach dempen',
+    unmuteCoach: 'Stem van de coach aanzetten',
     board: 'Bord',
+    pointsCount: '{n} punten',
     seeThePage: 'Bekijk de pagina',
+    whyThisMove: 'Waarom deze zet?',
+    replayMove: 'Zet opnieuw spelen',
+    nowYourFriend: '{pseudo} en jij zijn nu vrienden.',
+    friendRequests: 'Vriendschapsverzoeken: {n}',
+    online: 'Online',
     gameInProgress: 'Lopende partij',
+    seeWhoPlays: 'Bekijk wie er speelt',
   },
 
   api: {
@@ -936,6 +1030,7 @@ export const nl: Traduction = {
   },
 
   meta: {
+    androidApp: 'De Android-app',
     installDesktop: 'Op de computer installeren',
     about: 'Over',
     admin: 'Beheer',
@@ -943,6 +1038,7 @@ export const nl: Traduction = {
     analysis: 'Een partij analyseren',
     learn: 'Leren',
     levelTest: 'Niveautest',
+    tier: 'Jouw niveau',
     career: 'Carrière',
     leaderboard: 'Ranglijst',
     community: 'Gemeenschap',
@@ -967,6 +1063,7 @@ export const nl: Traduction = {
     rush: 'Puzzle rush',
     stats: 'Statistieken',
     tournaments: 'Toernooien',
+    computerTournament: 'Toernooi tegen de computer',
     vision: 'Bordblik',
   },
 
@@ -975,12 +1072,34 @@ export const nl: Traduction = {
   },
 
   bits: {
+    challengeFrom: '{pseudo} daagt je uit voor een partij',
+    paste: 'Plakken',
+    asImage: 'Afbeelding',
+    flip: 'Draaien',
+    clear: 'Leegmaken',
+    remove: 'Verwijderen',
+    refresh: 'Vernieuwen',
+    chapter: 'Hoofdstuk',
     undo: 'Ongedaan maken',
+    options: 'Opties',
+    seeMyTier: 'Mijn niveau bekijken',
+    watch: 'Kijken',
+    back: 'Terug',
+    startPosition: 'Beginstelling',
     nextMove: 'Volgende zet',
     toEnd: 'Einde',
+    capturedPieces: 'Geslagen stukken',
+    send: 'Versturen',
+    goDeeper: 'Verdiepen',
     load: 'Laden',
+    sections: 'Onderdelen',
     needsAccount: 'vereist een account',
+    invitation: 'Uitnodiging',
+    giveUp: 'Opgeven',
+    reset: 'Herstellen',
     analyse: 'Analyse',
+    newRecord: 'Nieuw record!',
+    show: 'Tonen',
     hide: 'Verbergen',
   },
 
@@ -988,27 +1107,52 @@ export const nl: Traduction = {
     doorLearn: 'Leer schaken vanaf nul',
     doorAnalyse: 'Een partij analyseren',
     doorComputer: 'Speel tegen de computer',
+    createAccount: 'Account aanmaken',
     community: 'Gemeenschap',
+    changeAvatar: 'Avatar wijzigen',
+    sendFailed: 'Versturen mislukt.',
+    askPlaceholder: 'Stel je vraag…',
     levelBeginner: 'Beginner',
     levelIntermediate: 'Gevorderd',
     levelAdvanced: 'Ervaren',
     positionCopied: 'Stelling gekopieerd',
     copyFailed: 'Kopiëren lukt niet',
+    searchPlayer: 'Zoek een speler…',
+    nobodyByThatName: 'Niemand met die naam in de lijst.',
+    chapterDone: 'Hoofdstuk voltooid',
+    wellPlayed: 'Goed gespeeld',
+    hideOpening: 'Naam van de opening verbergen',
+    won: 'gewonnen',
+    lost: 'verloren',
+    drawn: 'remise',
+    noResult: 'geen uitslag',
     white: 'Wit',
     black: 'Zwart',
+    engineCouldntPlay: 'De engine kon niet spelen. Probeer het opnieuw of herlaad de pagina.',
     seeYouSoon: 'Tot snel!',
+    installApp: 'App installeren',
+    theOpponent: 'de tegenstander',
+    theComputer: 'de computer',
+    justNow: 'zojuist',
+    explorer: 'De verkenner',
+    openingExplorer: 'Openingsverkenner',
+    computerTournament: 'Toernooi tegen de computer',
   },
 
   admin: {
     title: 'Beheer',
     tabTools: 'Hulpmiddelen',
+    announceSend: 'Versturen',
+    notFound: 'Deze pagina bestaat niet',
     modeComputer: 'Tegen de computer',
     modeCorrespondence: 'Correspondentie',
     paceRapid: 'Rapid',
     paceClassical: 'Klassiek',
     puzzles: 'Puzzels',
     statusCheckmate: 'Schaakmat',
+    filterOnline: 'Online',
     password: 'Wachtwoord',
+    onlineMeasure: 'Online',
     white: 'Wit',
     black: 'Zwart',
   },

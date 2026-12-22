@@ -252,6 +252,7 @@ export const fa: Traduction = {
   live: {
     hintFailed: 'اکنون نمی‌توان راهنمایی را محاسبه کرد.',
     resignConfirm: 'تسلیم می‌شوی؟',
+    chatSend: 'ارسال',
   },
 
   appariement: {
@@ -326,6 +327,13 @@ export const fa: Traduction = {
     previous: 'حرکت قبلی',
     list: 'فهرست حرکت‌ها',
     empty: 'حرکت‌های انجام‌شده اینجا نمایش داده می‌شوند.',
+  },
+
+  appli: {
+    title: 'برنامهٔ Android',
+    download: 'دانلود برنامه',
+    upToDate: 'به‌روز است',
+    update: 'به‌روزرسانی',
   },
 
   game: {
@@ -445,11 +453,17 @@ export const fa: Traduction = {
 
   learn: {
     title: 'یادگیری',
+    palierTitle: 'پلهٔ تو',
     ecouteTitle: 'شنیدن برنامه',
     chapters: 'فصل‌ها',
     start: 'شروع',
     resume: 'ادامه',
     correct: 'درست است!',
+    levels: {
+      beginner: 'مبتدی',
+      intermediate: 'متوسط',
+      advanced: 'پیشرفته',
+    },
   },
 
   train: {
@@ -463,17 +477,31 @@ export const fa: Traduction = {
 
   progress: {
     title: 'پیشرفت',
+    palier: 'پلهٔ تو',
+    palierBlurb: 'آنچه در سطح تو بیشترین امتیاز را می‌گیرد و الگوهایی که نمی‌بینی.',
     levelTest: 'آزمون سطح',
+    levelTestBlurb:
+      'وضعیت‌هایی سخت‌تر یا آسان‌تر بر پایهٔ پاسخ‌هایت. در پایان، یک پله و آنچه باید تمرین کنی.',
     lessons: 'درس‌های گام‌به‌گام',
+    lessonsBlurb: 'یک صفحه، صدایی که هر حرکت را توضیح می‌دهد و هیچ‌چیز قفل نیست.',
     career: 'مسیر حرفه‌ای',
+    careerBlurb: 'فصل‌هایی برای گذراندن، هر کدام با درس، معما و یک دوئل.',
     puzzles: 'معماها',
+    puzzlesBlurb: 'یک وضعیت، یک حرکت برای یافتن. سختی با تو هماهنگ می‌شود.',
     daily: 'چالش روز',
+    dailyBlurb: 'یک وضعیت برای همهٔ هم‌سطح‌های تو. بعدی نیمه‌شب می‌رسد.',
     dailyDone: 'انجام شد',
   },
 
   level: {
     title: 'آزمون سطح',
+    seeMyTier: 'دیدن پلهٔ من',
     missed: 'از دست رفت',
+    yourTier: 'پلهٔ تو',
+  },
+
+  tier: {
+    title: 'پلهٔ تو',
   },
 
   elo: {
@@ -549,6 +577,9 @@ export const fa: Traduction = {
   },
 
   errors: {
+    somethingWrong: 'مشکلی پیش آمد',
+    notFound: 'این صفحه وجود ندارد',
+    backHome: 'بازگشت به صفحهٔ اصلی',
     playAGame: 'یک بازی انجام بده',
   },
 
@@ -558,12 +589,15 @@ export const fa: Traduction = {
     title: 'شروع بازی‌ها',
     whiteWins: 'سفید',
     blackWins: 'سیاه',
+    bandBeginner: 'مبتدی',
   },
 
   friends: {
+    manyRequests: 'درخواست‌های دوستی: {n}',
     decline: 'رد',
     timeControl: 'زمان بازی',
     play: 'بازی',
+    online: 'آنلاین',
   },
 
   profile: {
@@ -574,10 +608,19 @@ export const fa: Traduction = {
   },
 
   notifications: {
+    thisDeviceOnly: 'فقط روی این دستگاه.',
+    channelInvitation: 'دعوت به بازی',
     channelFriends: 'دوستان',
     channelCorrespondence: 'مکاتبه‌ای',
     channelDailyChallenge: 'چالش روز',
+    unsupported: 'این مرورگر نمی‌تواند اعلان دریافت کند.',
+    active: 'این دستگاه اعلان دریافت خواهد کرد.',
+    whenWaiting: 'وقتی کسی منتظر توست',
     dailyChallenge: 'چالش روز',
+    sendTest: 'ارسال آزمایشی',
+    stop: 'دیگر دریافت نکن',
+    blurb: 'خبر دعوت دوستان و یادآوری چالش روز. نه چیز دیگر.',
+    enable: 'روشن کردن اعلان‌ها',
   },
 
   settings: {
@@ -585,15 +628,18 @@ export const fa: Traduction = {
     subtitle: 'همه‌چیز بی‌درنگ اعمال و در مرورگرت ذخیره می‌شود.',
     tabsLabel: 'گروه‌های تنظیمات',
     tabs: {
+      echiquier: 'صفحه',
       son: 'صدا و گفتار',
       ia: 'دستیار هوش مصنوعی',
       notifications: 'اعلان‌ها',
     },
     theme: 'پوسته',
+    themeHint: 'حال‌وهوای کل برنامه را عوض می‌کند.',
     themes: {
       aurora: 'تیره',
       clair: 'روشن',
     },
+    board: 'صفحه',
     boardTexture: 'خانه‌ها',
     pieceSet: 'مجموعهٔ مهره‌ها',
     display: 'نمایش',
@@ -606,28 +652,39 @@ export const fa: Traduction = {
     white: 'سفید',
     black: 'سیاه',
     coordinates: 'مختصات',
+    coordinatesHint: 'حروف و عددها در لبهٔ صفحه.',
     legalMoveHints: 'حرکت‌های مجاز',
+    legalMoveHintsHint: 'خانه‌هایی را که مهرهٔ انتخابی می‌تواند برود نشان می‌دهد.',
     safetyHints: 'رنگ‌آمیزی حرکت‌ها بر پایهٔ خطر',
     memo: 'فهرست بررسی پیش از هر حرکت',
     openingName: 'نام گشایش هنگام بازی',
     announceOpening: 'گفتن نام گشایش با صدا',
+    announceOpeningHint: 'مربی هر بار که نام عوض شود آن را می‌گوید.',
     commentary: 'حالت تفسیر',
     commentaryPause: 'صبر تا خواندن تو تمام شود',
     lastMoveHighlight: 'برجسته کردن آخرین حرکت',
     notation: 'نوشتار حرکت‌ها',
     whiteAlwaysBottom: 'سفید همیشه پایین',
     highlightCheck: 'نشان دادن کیش',
+    highlightCheckHint: 'هالهٔ سرخ گرد شاهِ زیر حمله.',
     premove: 'پیش‌حرکت‌ها',
+    premoveHint: 'در نوبت حریف بازی کن؛ حرکتت بی‌درنگ پس از او انجام می‌شود.',
     evalBarInGame: 'نوار ارزیابی هنگام بازی',
+    evalBarInGameHint:
+      'پیشنهاد نمی‌شود: دیدن ارزیابی هنگام بازی نمی‌گذارد خودت ارزیابی را یاد بگیری.',
     animationSpeed: 'سرعت پویانمایی',
     animationInstant: 'فوری',
     effects: 'جلوه‌های بصری',
+    effectsHint: 'اگر برنامه گیر می‌کند، جلوه‌ها را کم کن.',
     effectsHigh: 'چشمگیر',
     effectsLow: 'کارایی',
     sound: 'صدا و گفتار',
     soundEffects: 'جلوه‌های صوتی',
+    soundEffectsHint: 'صدایی جدا برای حرکت، گرفتن و کیش.',
     haptics: 'لرزش',
+    hapticsHint: 'گوشی هنگام حرکت، گرفتن و مات می‌لرزد.',
     voiceEnabled: 'توضیح گفتاری',
+    voiceEnabledHint: 'مربی در درس‌ها و تحلیل توضیح‌هایش را بلند می‌خواند.',
     volume: 'بلندی صدا',
     speechEngine: 'موتور گفتار',
     engineNeural: 'صدای عصبی (پیشنهادی)',
@@ -651,11 +708,15 @@ export const fa: Traduction = {
   },
 
   homeIn: {
+    seeTheMap: 'دیدن نقشه',
+    hello: 'سلام {pseudo}',
+    startCareer: 'مسیرت را آغاز کن',
     start: 'شروع',
     analyseAGame: 'تحلیل یک بازی',
   },
 
   chemin: {
+    tierUnknown: 'پلهٔ تو',
     daily: 'چالش روز',
   },
 
@@ -684,6 +745,8 @@ export const fa: Traduction = {
     welcome: 'خوش آمدی، {pseudo}.',
     welcomeBack: 'خوشحالیم که دوباره می‌بینیمت، {pseudo}.',
     language: 'زبان',
+    notificationsTitle: 'وقتی دوستی دعوتت کرد باخبر شو',
+    notificationsEnable: 'روشن کردن اعلان‌ها',
     errors: {
       usernameTaken: 'این نام کاربری گرفته شده است.',
       invalidCredentials: 'نام کاربری یا گذرواژه نادرست است.',
@@ -697,6 +760,8 @@ export const fa: Traduction = {
   },
 
   lesson: {
+    muteCoach: 'بی‌صدا کردن مربی',
+    unmuteCoach: 'روشن کردن صدای مربی',
     previous: 'قبلی',
     trapResume: 'ادامه',
   },
@@ -707,8 +772,16 @@ export const fa: Traduction = {
     black: 'سیاه',
   },
 
+  arena: {
+    soloTitle: 'مسابقات با رایانه',
+  },
+
   studies: {
     share: 'هم‌رسانی',
+  },
+
+  watch: {
+    seeWhoPlays: 'ببین چه کسی بازی می‌کند',
   },
 
   tools: {
@@ -723,29 +796,62 @@ export const fa: Traduction = {
   misc: {
     readMore: 'بیشتر بخوان',
     alsoIn: 'همچنین در {rubrique}',
+    exitFullscreen: 'خروج از تمام‌صفحه',
+    fullscreen: 'تمام‌صفحه',
     dailyQuest: 'مأموریت روز',
+    allQuestsDone: 'همهٔ مأموریت‌های امروز انجام شد. بعدی نیمه‌شب می‌رسد.',
+    seeMyDay: 'دیدن روز من',
     opponentThinking: 'حریف در حال فکر کردن است…',
     yourTurn: 'نوبت توست',
     whiteToMove: 'نوبت سفید',
     blackToMove: 'نوبت سیاه',
+    wonShort: 'برد',
+    noResult: 'بدون نتیجه',
     chesscomHandle: 'نام تو در Chess.com',
   },
 
   quests: {
     left: 'امروز {n} مأموریت مانده است.',
     leftOne: 'امروز {n} مأموریت مانده است.',
+    daily: 'حل چالش روز',
     dailyAction: 'حرکت را پیدا کن',
     play: 'یک بازی انجام بده',
+    win: 'بردن یک بازی',
+    threePuzzles: 'حل ۳ معمای پیاپی',
+    solvePuzzles: 'حل معما',
   },
 
   last: {
     readMore: 'بیشتر بخوان',
+    installTitle: 'نصب Le Coup Parfait',
+    installBlurb: 'نمادی روی صفحهٔ اصلی، تمام‌صفحه. بدون هیچ فروشگاهی.',
+    notifyTitle: 'وقتی دوستی دعوتت کرد باخبر شو',
+    later: 'بعداً',
+    askWhatToSee: 'چه چیزی را باید می‌دیدم؟',
+    askWhatThreatens: 'حریف اکنون چه تهدیدی دارد؟',
+    askThePlan: 'از اینجا برنامه چیست؟',
+    askWhatToWatch: 'مراقب چه باشم؟',
+    muteCoach: 'بی‌صدا کردن مربی',
+    unmuteCoach: 'روشن کردن صدای مربی',
+    board: 'صفحه',
+    pointsCount: '{n} امتیاز',
     seeThePage: 'دیدن صفحه',
+    whyThisMove: 'چرا این حرکت؟',
+    replayMove: 'تکرار حرکت',
+    nowYourFriend: '{pseudo} اکنون دوست توست.',
+    friendRequests: 'درخواست‌های دوستی: {n}',
+    online: 'آنلاین',
     gameInProgress: 'بازی در جریان',
+    seeWhoPlays: 'ببین چه کسی بازی می‌کند',
   },
 
   api: {
     passwordTooShort: 'گذرواژه خیلی کوتاه است (دست‌کم 8 نویسه).',
+  },
+
+  niveaux: {
+    debutant: 'مبتدی',
+    confirme: 'پیشرفته',
   },
 
   arbitrage: {
@@ -754,6 +860,7 @@ export const fa: Traduction = {
   },
 
   meta: {
+    androidApp: 'برنامهٔ Android',
     installDesktop: 'نصب روی رایانه',
     about: 'درباره',
     admin: 'مدیریت',
@@ -761,6 +868,7 @@ export const fa: Traduction = {
     analysis: 'تحلیل یک بازی',
     learn: 'یادگیری',
     levelTest: 'آزمون سطح',
+    tier: 'پلهٔ تو',
     career: 'مسیر حرفه‌ای',
     leaderboard: 'جدول رده‌بندی',
     community: 'انجمن',
@@ -784,16 +892,39 @@ export const fa: Traduction = {
     rush: 'Puzzle rush',
     stats: 'آمار',
     tournaments: 'مسابقات',
+    computerTournament: 'مسابقات با رایانه',
     vision: 'دید صفحه',
   },
 
   bits: {
+    challengeFrom: '{pseudo} تو را به مبارزه می‌طلبد',
+    paste: 'چسباندن',
+    asImage: 'تصویر',
+    flip: 'چرخاندن',
+    clear: 'خالی کردن',
+    remove: 'حذف',
+    refresh: 'تازه‌سازی',
+    chapter: 'فصل',
     undo: 'واگرد',
+    options: 'گزینه‌ها',
+    seeMyTier: 'دیدن پلهٔ من',
+    watch: 'تماشا',
+    back: 'بازگشت',
+    startPosition: 'وضعیت آغازین',
     nextMove: 'حرکت بعدی',
     toEnd: 'پایان',
+    capturedPieces: 'مهره‌های گرفته‌شده',
+    send: 'ارسال',
+    goDeeper: 'بیشتر بدان',
     load: 'بارگذاری',
+    sections: 'بخش‌ها',
     needsAccount: 'نیاز به حساب دارد',
+    invitation: 'دعوت',
+    giveUp: 'تسلیم',
+    reset: 'بازنشانی',
     analyse: 'تحلیل',
+    newRecord: 'رکورد تازه!',
+    show: 'نمایش',
     hide: 'پنهان کردن',
   },
 
@@ -801,23 +932,51 @@ export const fa: Traduction = {
     doorLearn: 'یادگیری شطرنج از صفر',
     doorAnalyse: 'تحلیل یک بازی',
     doorComputer: 'بازی با رایانه',
+    createAccount: 'ساخت حساب',
     community: 'انجمن',
+    changeAvatar: 'تغییر آواتار',
+    sendFailed: 'ارسال ناموفق بود.',
+    askPlaceholder: 'پرسشت را بنویس…',
+    levelBeginner: 'مبتدی',
+    levelIntermediate: 'متوسط',
+    levelAdvanced: 'پیشرفته',
     positionCopied: 'وضعیت کپی شد',
     copyFailed: 'کپی ممکن نیست',
+    searchPlayer: 'جست‌وجوی بازیکن…',
+    nobodyByThatName: 'کسی با این نام در فهرست نیست.',
+    chapterDone: 'فصل تمام شد',
+    wellPlayed: 'آفرین',
+    hideOpening: 'پنهان کردن نام گشایش',
+    won: 'برد',
+    lost: 'باخت',
+    drawn: 'مساوی',
+    noResult: 'بدون نتیجه',
     white: 'سفید',
     black: 'سیاه',
+    engineCouldntPlay: 'موتور نتوانست بازی کند. دوباره امتحان کن یا صفحه را تازه کن.',
     seeYouSoon: 'به‌زودی می‌بینمت!',
+    installApp: 'نصب برنامه',
+    theOpponent: 'حریف',
+    theComputer: 'رایانه',
+    justNow: 'همین حالا',
+    explorer: 'کاوشگر',
+    openingExplorer: 'کاوشگر گشایش‌ها',
+    computerTournament: 'مسابقات با رایانه',
   },
 
   admin: {
     title: 'مدیریت',
     tabTools: 'ابزارها',
+    announceSend: 'ارسال',
+    notFound: 'این صفحه وجود ندارد',
     modeComputer: 'در برابر رایانه',
     modeCorrespondence: 'مکاتبه‌ای',
     paceRapid: 'سریع',
     paceClassical: 'کلاسیک',
     puzzles: 'معماها',
+    filterOnline: 'آنلاین',
     password: 'گذرواژه',
+    onlineMeasure: 'آنلاین',
     white: 'سفید',
     black: 'سیاه',
   },
