@@ -2,7 +2,7 @@
 #  Le Coup Parfait — déploiement auto-hébergé
 #
 #  Quatre services :
-#    db      PostgreSQL 17, seul service à conserver un volume de données
+#    db      PostgreSQL 18, seul service à conserver un volume de données
 #    backup  un dump par jour, quinze jours de conservation
 #    server  Stockfish natif + temps réel  (3001)
 #    web     interface Next.js             (3000)
@@ -51,7 +51,7 @@ name: coupparfait
 
 services:
   db:
-    image: postgres:17-alpine
+    image: postgres:18-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-coupparfait}
@@ -62,8 +62,35 @@ services:
       # `scram-sha-256` impose le mot de passe chiffré, y compris sur le réseau
       # interne — un réseau privé n'est pas un réseau de confiance.
       POSTGRES_INITDB_ARGS: '--encoding=UTF8 --locale=C --auth-host=scram-sha-256'
+    # GARDE-FOU — ne jamais servir une base vide à la place de l'ancienne.
+    #
+    # PostgreSQL 18 ne lit pas les fichiers de la 17, et range les siens
+    # ailleurs. Sans ce test, un simple `docker compose up` après la mise à jour
+    # démarrerait une base neuve : le site répondrait, sans un seul compte. On
+    # refuse donc de démarrer tant que `scripts/convertir-postgres.sh` n'a pas
+    # recopié l'ancienne base et posé son témoin. Une installation neuve, dont
+    # l'ancien volume est vide, passe sans rien demander.
+    #
+    # Le témoin est l'empreinte du fichier de contrôle de l'ancienne base, que
+    # PostgreSQL réécrit dès qu'il démarre. Après un retour en arrière, elle ne
+    # correspond plus : on ne ressert pas une copie devenue périmée.
+    entrypoint:
+      - sh
+      - -c
+      - |
+        if [ -s /ancienne-base/PG_VERSION ] && [ -z "$$CONVERSION_EN_COURS" ] &&
+          [ "$$(cat /var/lib/postgresql/.conversion-terminee 2>/dev/null)" != "$$(sha256sum </ancienne-base/global/pg_control)" ]; then
+          echo "L'ancienne base (PostgreSQL $$(cat /ancienne-base/PG_VERSION)) n'a pas été convertie, ou a resservi depuis. Lancer ./scripts/convertir-postgres.sh" >&2
+          exit 1
+        fi
+        exec docker-entrypoint.sh "$$@"
+      - db
+    command: [postgres]
     volumes:
-      - db-data:/var/lib/postgresql/data
+      # Un volume par version majeure : l'ancien reste intact, en lecture seule,
+      # et c'est lui qui permet de revenir en arrière.
+      - db-data-18:/var/lib/postgresql
+      - db-data:/ancienne-base:ro
     # Aucun port publié. La base était exposée sur `127.0.0.1:5432` : commode
     # pour brancher un client, et c'est un accès sans TLS ni journal offert à
     # quiconque obtient un shell sur la machine. Pour une inspection ponctuelle,
@@ -92,7 +119,7 @@ services:
   # adresses e-mail, qui suffisent à justifier qu'on ne laisse pas traîner le
   # dossier.
   backup:
-    image: postgres:17-alpine
+    image: postgres:18-alpine
     restart: unless-stopped
     depends_on:
       db:
@@ -387,6 +414,12 @@ services:
         aliases: [coupparfait-web]
 
 volumes:
+  # La base, au format PostgreSQL 18.
+  db-data-18:
+    driver: local
+
+  # L'ancienne, au format 17 : plus rien n'y écrit. Voir docs/deploiement.md,
+  # « Changer de version de PostgreSQL », pour s'en défaire.
   db-data:
     driver: local
 
