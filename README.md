@@ -95,7 +95,7 @@ que l'application peut garantir, ce n'est pas l'absence d'aide, c'est la
 transparence. Le bouton demande confirmation, et l'adversaire est prévenu dans
 le tchat de la partie à l'instant où on s'en sert.
 
-### L'assistant IA — facultatif, avec ta clé
+### L'assistant IA — facultatif, avec ta clé ou sans
 
 Tout ce qui précède fonctionne **sans le moindre appel à un service
 extérieur** : les explications sont écrites par l'application, pas par un
@@ -103,10 +103,12 @@ modèle de langue. C'est un choix de fond, et il ne change pas.
 
 Reste une chose qu'un texte pré-rédigé ne saura jamais faire : répondre à _ta_
 question. « Et si j'avais joué autre chose ? », « pourquoi cette case est
-faible ? ». Pour ça, et seulement pour ça, tu peux brancher ton propre compte
-chez un fournisseur d'IA — OpenAI, Anthropic, Google, Mistral, DeepSeek,
-OpenRouter, ou **Ollama sur ta machine**. N'importe quel service compatible
-OpenAI s'ajoute avec un nom et une adresse.
+faible ? ». Ou relire la partie d'un bout à l'autre et dire ce qui l'a décidée.
+Pour ça, et seulement pour ça, tu peux brancher un fournisseur d'IA : un service
+gratuit (OVHcloud, Kilo et LLM7 répondent sans clé ; Groq, NVIDIA et Cohere avec
+une clé gratuite), ton propre compte (OpenAI, Anthropic, Google, Mistral,
+DeepSeek, OpenRouter…) ou **Ollama sur ta machine**. N'importe quel service
+compatible OpenAI s'ajoute avec un nom et une adresse.
 
 Ce qu'il faut savoir avant de saisir une clé :
 
@@ -124,8 +126,8 @@ Ce qu'il faut savoir avant de saisir une clé :
   de proposer sa propre évaluation. C'est la seule façon connue d'empêcher un
   modèle de langue de raconter des coups qui n'existent pas.
 
-Tout cela se règle dans **Préférences → Assistant IA**, et se désactive du même
-endroit. Par défaut, c'est éteint.
+Tout cela se branche depuis l'analyse d'une partie (**Brancher une IA**) ou dans
+**Préférences → Assistant IA**, et se désactive au même endroit. Par défaut, c'est éteint.
 
 ### Ce que ça ne fait pas
 

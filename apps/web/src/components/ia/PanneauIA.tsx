@@ -26,7 +26,7 @@ import {
 import { toast } from '@/components/ui/Toast.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
-import { allProviders, getProvider, PROVIDERS } from '@/lib/ia/providers/index.ts'
+import { allProviders, estGratuit, getProvider, PROVIDERS } from '@/lib/ia/providers/index.ts'
 import {
   newCustomProviderId,
   setCustomProviders,
@@ -35,7 +35,7 @@ import {
 import { effacerToutesLesCles, getCle, setCle } from '@/lib/ia/cle.ts'
 import { fetchModels } from '@/lib/ia/modeles.ts'
 import { testerConnexion } from '@/lib/ia/coach.ts'
-import type { ModelInfo } from '@/lib/ia/types.ts'
+import type { AIProvider, ModelInfo } from '@/lib/ia/types.ts'
 
 export function PanneauIA() {
   const t = useT()
@@ -111,8 +111,10 @@ export function PanneauIA() {
     (id: string) => {
       set('iaProvider', id)
       // Un modèle n'a de sens que chez son fournisseur : le garder produirait
-      // un 404 incompréhensible au premier appel.
-      set('iaModel', '')
+      // un 404 incompréhensible au premier appel. Sans clé à saisir, il ne
+      // resterait que ce menu entre le joueur et sa réponse : on le remplit.
+      const choisi = getProvider(id)
+      set('iaModel', choisi?.gratuit?.sansCle ? (choisi.fallbackModels[0]?.id ?? '') : '')
       setTest('idle')
     },
     [set],
@@ -149,56 +151,80 @@ export function PanneauIA() {
           {/* ── Fournisseur ─────────────────────────────────────────── */}
           <div>
             <span className="mb-2 block text-sm font-medium">{t('ia.provider')}</span>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-              {allProviders().map((entry) => (
-                <button
-                  key={entry.id}
-                  type="button"
-                  onClick={() => choisirFournisseur(entry.id)}
-                  className={clsx(
-                    'rounded-[var(--radius-sm)] border px-3 py-2 text-left text-sm transition-colors',
-                    entry.id === providerId
-                      ? 'border-accent bg-[color-mix(in_oklab,var(--accent)_12%,transparent)]'
-                      : 'border-line bg-surface hover:bg-surface-hover',
-                  )}
-                >
-                  <span className="block truncate font-medium">{entry.name}</span>
-                  <span className="mt-0.5 block text-[12px] text-faint">
-                    {t(
-                      entry.local
-                        ? 'ia.onYourMachine'
-                        : entry.needsKey
-                          ? 'ia.keyRequired'
-                          : 'ia.keyOptional',
-                    )}
-                  </span>
-                </button>
-              ))}
-            </div>
+            {(['ia.groupFree', 'ia.groupAccount'] as const).map((groupe) => (
+              <div key={groupe} className="mb-3">
+                <span className="mb-1.5 block text-[12px] font-semibold text-faint">
+                  {t(groupe)}
+                </span>
+                <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                  {allProviders()
+                    .filter((entry) => estGratuit(entry) === (groupe === 'ia.groupFree'))
+                    .map((entry) => (
+                      <button
+                        key={entry.id}
+                        type="button"
+                        aria-pressed={entry.id === providerId}
+                        onClick={() => choisirFournisseur(entry.id)}
+                        className={clsx(
+                          'rounded-[var(--radius-sm)] border px-3 py-2 text-left text-sm transition-colors',
+                          entry.id === providerId
+                            ? 'border-accent bg-[color-mix(in_oklab,var(--accent)_12%,transparent)]'
+                            : 'border-line bg-surface hover:bg-surface-hover',
+                        )}
+                      >
+                        <span className="block truncate font-medium">{entry.name}</span>
+                        <span className="mt-0.5 block text-[12px] text-faint">
+                          {t(conditions(entry))}
+                        </span>
+                      </button>
+                    ))}
+                </div>
+              </div>
+            ))}
           </div>
 
           {provider && (
             <>
               {/* ── Clé ──────────────────────────────────────────────── */}
-              {(provider.needsKey || provider.custom) && (
-                <Input
-                  type="password"
-                  name="ia-cle"
-                  label={t('ia.apiKey')}
-                  autoComplete="off"
-                  spellCheck={false}
-                  placeholder={
-                    provider.needsKey ? t('ia.pasteKey') : t('ia.keyOptionalPlaceholder')
-                  }
-                  value={cle}
-                  onChange={(event) => {
-                    setCleLocale(event.target.value)
-                    setCle(provider.id, event.target.value)
-                    setTest('idle')
-                  }}
-                  hint={t('ia.keyStorage')}
-                />
+              {(provider.needsKey || provider.custom || provider.gratuit?.sansCle) && (
+                <div>
+                  <Input
+                    type="password"
+                    name="ia-cle"
+                    label={t('ia.apiKey')}
+                    autoComplete="off"
+                    spellCheck={false}
+                    placeholder={
+                      provider.needsKey ? t('ia.pasteKey') : t('ia.keyOptionalPlaceholder')
+                    }
+                    value={cle}
+                    onChange={(event) => {
+                      setCleLocale(event.target.value)
+                      setCle(provider.id, event.target.value)
+                      setTest('idle')
+                    }}
+                    hint={t('ia.keyStorage')}
+                  />
+                  {provider.keyUrl && (
+                    <a
+                      href={provider.keyUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="mt-1.5 inline-block text-xs text-accent hover:underline"
+                    >
+                      {t('ia.getKey', { fournisseur: provider.name })}
+                    </a>
+                  )}
+                </div>
               )}
+
+              {/* ── Ce que l'offre gratuite ne dit pas toute seule ───── */}
+              {reserves(provider).map((cle) => (
+                <p key={cle} className="flex items-start gap-1.5 text-xs text-muted">
+                  <TriangleAlert size={13} className="mt-px shrink-0" aria-hidden />
+                  {t(cle)}
+                </p>
+              ))}
 
               {/* ── Modèle ───────────────────────────────────────────── */}
               <div>
@@ -355,6 +381,25 @@ export function PanneauIA() {
       )}
     </Card>
   )
+}
+
+/** Ce qu'il faut pour s'en servir, en trois mots, sous le nom du fournisseur. */
+function conditions(entry: AIProvider) {
+  if (entry.local) return 'ia.onYourMachine'
+  if (entry.gratuit?.sansCle) return 'ia.noKeyNeeded'
+  if (entry.gratuit?.partielle) return 'ia.someModelsFree'
+  if (entry.gratuit) return 'ia.freeKey'
+  return entry.needsKey ? 'ia.keyRequired' : 'ia.keyOptional'
+}
+
+/** Les contreparties d'une offre gratuite, à lire avant de la choisir. */
+function reserves(entry: AIProvider) {
+  const offre = entry.gratuit
+  return [
+    offre?.journalise && ('ia.mayLog' as const),
+    offre?.nonCommerciale && ('ia.nonCommercial' as const),
+    offre?.cleFacturee && ('ia.keyIsBilled' as const),
+  ].filter((cle) => typeof cle === 'string')
 }
 
 /**

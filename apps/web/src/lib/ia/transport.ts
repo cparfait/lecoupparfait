@@ -19,19 +19,21 @@
  * l'hébergeur. Les services locaux, eux, n'exposent la clé à personne.
  */
 
-import type { AIProvider } from './types.ts'
+import type { AIProvider, Reponse } from './types.ts'
+import { FiltreDeReflexion, sansReflexion } from './reflexion.ts'
 
 /**
- * Les deux pannes que ce module sait nommer.
+ * Les pannes que ce module sait nommer.
  *
  * Un code et non une phrase : le transport est un module pur, appelé hors de tout
- * composant, et ses deux messages restaient donc en français dans les quarante
+ * composant, et ses messages restaient donc en français dans les quarante
  * autres langues. C'est `messageErreur`, dans `coach.ts`, qui les traduit — comme
  * il traduit déjà les neuf réponses du fournisseur.
  */
 export const PANNES_IA = {
   illisible: 'ia:illisible',
   sansFlux: 'ia:sans-flux',
+  vide: 'ia:vide',
 } as const
 import { urlEstLocale } from './hote.ts'
 
@@ -140,7 +142,7 @@ export async function appelChatFlux(
   headers: Array<[string, string]>,
   body: unknown,
   onFragment: (texte: string) => void,
-): Promise<string> {
+): Promise<Reponse> {
   const reponse = estLocal(provider, url)
     ? await appelDirect(url, 'POST', headers, body)
     : await appelRelaye('chat', provider.id, url, headers, body)
@@ -152,17 +154,34 @@ export async function appelChatFlux(
   const decodeur = new TextDecoder()
   let tampon = ''
   let complet = ''
+  let coupee = false
+  let erreur: string | null = null
+  const filtre = new FiltreDeReflexion()
 
   const traiter = (ligne: string) => {
-    const texte = provider.parseStreamChunk(ligne)
-    if (texte) {
-      complet += texte
-      onFragment(texte)
+    const fragment = provider.parseStreamChunk(ligne)
+    if (!fragment) return
+    if (fragment.genre === 'coupure') coupee = true
+    else if (fragment.genre === 'erreur') erreur = fragment.message
+    else {
+      complet += fragment.texte
+      const visible = filtre.ajouter(fragment.texte)
+      if (visible) onFragment(visible)
     }
   }
 
   for (;;) {
-    const { done, value } = await lecteur.read()
+    let morceau: Awaited<ReturnType<typeof lecteur.read>>
+    try {
+      morceau = await lecteur.read()
+    } catch (echec) {
+      // Le réseau lâche en cours de route. Ce qui est déjà écrit a été lu, et
+      // souvent payé : on le garde en disant qu'il est incomplet.
+      if (!sansReflexion(complet)) throw echec
+      coupee = true
+      break
+    }
+    const { done, value } = morceau
     if (done) break
     tampon += decodeur.decode(value, { stream: true })
 
@@ -179,5 +198,7 @@ export async function appelChatFlux(
   // Dernière ligne éventuelle, si le flux se termine sans retour à la ligne.
   if (tampon.trim()) traiter(tampon.trim())
 
-  return complet
+  const texte = sansReflexion(complet).trim()
+  if (!texte) throw new Error(erreur || PANNES_IA.vide)
+  return { texte, coupee: coupee || erreur !== null }
 }
