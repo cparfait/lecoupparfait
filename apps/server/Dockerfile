@@ -119,7 +119,7 @@ RUN meson setup build --buildtype=release -Ddnnl=false -Dgtest=false     && ninj
 RUN mkdir -p /opt/maia     && for elo in ${MAIA_RATINGS}; do          curl -fsSL -o "/opt/maia/maia-${elo}.pb.gz"            "https://github.com/CSSLab/maia-chess/raw/master/maia_weights/maia-${elo}.pb.gz";        done     && ls -lh /opt/maia
 
 # ── Étape 2 : dépendances Node ───────────────────────────────────────────────
-FROM node:22-bookworm-slim AS deps
+FROM node:24-bookworm-slim AS deps
 
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -129,11 +129,11 @@ COPY apps/server/package.json apps/server/
 COPY apps/web/package.json apps/web/
 
 # `--omit=dev` : le serveur exécute du TypeScript directement grâce à
-# l'effacement de types natif de Node 22, aucun compilateur n'est nécessaire.
+# l'effacement de types natif de Node, aucun compilateur n'est nécessaire.
 RUN npm ci --omit=dev --ignore-scripts
 
 # ── Étape 3 : image finale ───────────────────────────────────────────────────
-FROM node:22-bookworm-slim AS runner
+FROM node:24-bookworm-slim AS runner
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates \
