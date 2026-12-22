@@ -65,6 +65,7 @@ export const en: Dictionary = {
 
     vsComputer: 'Against the computer',
     vsFriend: 'Against someone',
+    lichess: 'Against a Lichess player',
     localGame: 'Two on this screen',
     correspondence: 'My correspondence games',
     tournaments: 'Tournaments',
@@ -84,6 +85,7 @@ export const en: Dictionary = {
 
     vsComputerHint: '20 levels, 7 personalities',
     vsFriendHint: 'a link, or days per move',
+    lichessHint: 'real opponents, at any hour',
     localGameHint: 'two players, one device',
     clockHint: 'time your game on a real board',
     eloCalculatorHint: 'what a tournament gains or costs you',
@@ -450,6 +452,43 @@ export const en: Dictionary = {
       queueFull: 'Too many people are searching right now. Try again in a moment.',
       replaced: 'Your search moved to another tab.',
     },
+  },
+
+  lichess: {
+    title: 'Play on Lichess',
+    intro: 'Real opponents, without leaving this board.',
+    blurb: 'Real opponents, at any hour, with your free Lichess account.',
+    detail: '10 to 30 minutes · casual or rated',
+    link: 'Link my Lichess account',
+    linkHint: 'Lichess is free, with no ads. It will ask for your permission, just once.',
+    signUp: 'No account yet? Create one',
+    linkedAs: 'Linked to {pseudo}',
+    unlink: 'Unlink',
+    linkErrors: {
+      refusee: 'You declined access. Your account is not linked.',
+      echec: 'Linking did not go through. Try again.',
+      expiree: 'The authorisation has expired. Link your account again.',
+      appli: 'Update the app to link your account.',
+    },
+    ongoing: 'Your ongoing games',
+    stakes: 'Game stakes',
+    ratedHint: 'Counts towards your Lichess rating.',
+    noHelp: 'Coach and hints are off: Lichess rules.',
+    searchErrors: {
+      reseau: 'Lichess is not responding. Check your connection.',
+      attendre: 'Lichess is asking for a pause. Try again in a minute.',
+      refus: 'Lichess declined the search. You may have another game in progress.',
+      personne: 'Nobody for now. Try again, or change the time control.',
+    },
+    newSearch: 'New search',
+    notFound: 'This game cannot be played here.',
+    firstMove: 'Your turn: move soon',
+    reconnecting: 'Reconnecting to Lichess…',
+    moveFailed: 'Your move did not go through. Play it again.',
+    actionFailed: 'Lichess did not accept. Try again.',
+    claimWin: 'Claim the win',
+    abort: 'Cancel the game',
+    aborted: 'Game cancelled, with no consequence.',
   },
 
   friendGame: {
@@ -833,6 +872,8 @@ export const en: Dictionary = {
     outsideTablebase:
       'Endgames with seven pieces or fewer: only the position is sent to the Lichess endgame tablebases.',
     outsideImport: 'Importing your games: the username you type is sent to chess.com or Lichess.',
+    outsideLichess:
+      'Playing on Lichess, if you link your account: your browser talks directly to Lichess, which sees your games and your IP address. The authorisation stays on your device and never reaches this server. “Unlink” revokes it.',
     outsideAi:
       'The AI assistant, if you set it up with your own key: the position, the analysis and your question go to the provider you chose (OpenAI, Anthropic, Google, Mistral…). Your key passes through this server, which neither keeps it nor writes it to any log. A local model, such as Ollama, is called directly from your browser.',
     outsideEmail: 'Password recovery emails, sent to your address.',
@@ -7235,6 +7276,7 @@ export const en: Dictionary = {
     opponentsDesc:
       'Seven opponents, seven genuinely different styles of play — their story, their measured leanings, and how to beat each of them.',
     playFriend: 'Play against someone',
+    playLichess: 'Play against a Lichess player',
     play: 'Play',
     playDesc: 'Against the computer, against a friend, or on the same screen.',
     local: 'Game on the same screen',

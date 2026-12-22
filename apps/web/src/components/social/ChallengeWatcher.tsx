@@ -94,7 +94,7 @@ export function ChallengeWatcher() {
    * contre l'ordinateur juste avant. Mais on prévient : accepter emmène sur un
    * autre échiquier, et celui qu'on quitte continue à tourner.
    */
-  const enPartie = pathname.startsWith('/jouer/partie/')
+  const enPartie = pathname.startsWith('/jouer/partie/') || pathname.startsWith('/jouer/lichess/')
 
   /**
    * Emmener celui qui a proposé, dès que l'autre accepte.

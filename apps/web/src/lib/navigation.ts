@@ -29,6 +29,7 @@ import {
   Dices,
   Eye,
   Gauge,
+  Globe,
   GraduationCap,
   Grid3x3,
   Handshake,
@@ -172,6 +173,12 @@ export const SECTIONS: SectionNav[] = [
         labelKey: 'nav.vsFriend',
         icon: Handshake,
         hintKey: 'nav.vsFriendHint',
+      },
+      {
+        href: '/jouer/lichess',
+        labelKey: 'nav.lichess',
+        icon: Globe,
+        hintKey: 'nav.lichessHint',
       },
       // Ni séance pédagogique ni carrière ici.
       //
