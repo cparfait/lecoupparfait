@@ -257,6 +257,7 @@ export const ko: Traduction = {
   },
 
   friendGame: {
+    title: '다른 사람과 두기',
     timeControl: '제한 시간',
     yourColour: '내 색',
     colourRandom: '무작위',
@@ -265,6 +266,7 @@ export const ko: Traduction = {
     ratedLabel: '레이팅 대국',
     rated: '레이팅',
     copyFailed: '복사할 수 없음',
+    challengeSent: '{pseudo}님에게 도전을 보냈습니다.',
   },
 
   next: {
@@ -311,6 +313,12 @@ export const ko: Traduction = {
     yourUsernameOn: '{service} 사용자 이름',
     vsComputer: '컴퓨터와 대국',
     vsSomeone: '상대와 대국',
+    won: '승리',
+    lost: '패배',
+    title: '내 대국',
+    versus: '상대: {nom}',
+    someOpponent: '알 수 없음',
+    level: '· 레벨 {n}',
   },
 
   guided2: {
@@ -330,6 +338,12 @@ export const ko: Traduction = {
     download: '앱 다운로드',
     upToDate: '최신 상태',
     update: '업데이트',
+  },
+
+  leaderboard: {
+    unavailable: '순위표를 볼 수 없습니다',
+    empty: '순위표에 아직 아무도 없습니다',
+    gamesAndWinRate: '{n}국 · 승률 {taux}%',
   },
 
   game: {
@@ -434,6 +448,10 @@ export const ko: Traduction = {
     yourMove: '내 수',
   },
 
+  ia: {
+    customAdd: '추가',
+  },
+
   commentary: {
     best: '최선',
     resumeShort: '이어하기',
@@ -500,8 +518,13 @@ export const ko: Traduction = {
     title: '내 단계',
   },
 
+  principles: {
+    allPhases: '전체',
+  },
+
   elo: {
     title: 'Elo 계산기',
+    yourGames: '내 대국',
   },
 
   listen: {
@@ -516,6 +539,7 @@ export const ko: Traduction = {
     next: '다음 퍼즐',
     showSolution: '풀이 보기',
     themes: '테마',
+    streak: '연속',
     loadFailed: '퍼즐을 불러올 수 없습니다.',
     noneAvailable: '이용할 수 있는 퍼즐이 없습니다',
     onlyOne: '최선의 수를 찾으세요. 하나뿐입니다.',
@@ -568,8 +592,24 @@ export const ko: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n}일 남음',
     title: '통신 대국',
+    hint: '편할 때 한 수씩. 화면 앞에서 기다리는 사람은 없습니다.',
+    needsAccount: '통신 대국에는 계정이 필요합니다',
+    noGame: '대국이 없습니다. 연락처의 누군가와 시작하세요.',
     newGame: '새 대국',
+    playSomeone: '다른 사람과 두기',
+    yourTurnIn: '내 차례: {temps}',
+    waiting: '대기 중',
+    overdue: '기한 지남',
+    hoursLeft: '{n}시간 남음',
+    resignConfirm: '이 대국을 기권할까요?',
+    versus: '상대: {nom}',
+    gameOver: '대국 종료: {resultat}.',
+  },
+
+  streak: {
+    days: '{n}일',
   },
 
   errors: {
@@ -582,25 +622,94 @@ export const ko: Traduction = {
   openings: {
     movesCount: '{n}수',
     movesCountOne: '{n}수',
+    gamesCount: '{n}국',
     title: '오프닝',
     whiteWins: '백',
     blackWins: '흑',
+    unlisted: '목록에 없는 포지션입니다. 알려진 수를 두거나 오프닝을 고르세요.',
+    continuations: '이론상 이어지는 수',
+    searchOpening: '오프닝 또는 ECO 코드 검색…',
+    searchTitle: '오프닝 검색',
     bandBeginner: '초급',
+    bandClub: '클럽',
+    bandStrong: '강자',
+    whatIsPlayed: '여기서 두는 수',
+  },
+
+  career: {
+    tag: '커리어 모드',
+    needsAccount: '커리어는 진행 위치를 기억합니다.',
+    finished: '커리어 완료.',
+    starsTitle: '모든 장에서 얻은 별',
+    badgesTitle: '달성한 업적',
+    reviewLesson: '레슨 복습',
+    playAnyway: '그래도 두기',
+    comingUp: '곧 공개',
+    chapterOf: '{total}장 중 {n}장',
   },
 
   friends: {
+    requestSent: '{pseudo}님에게 요청을 보냈습니다.',
+    title: '내 친구',
+    hint: '함께 두는 사람을 추가하고 클릭 한 번으로 대국을 시작하세요.',
+    needsAccount: '연락처에는 계정이 필요합니다',
+    challengeSent: '{pseudo}님에게 도전을 보냈습니다.',
+    inviteTitle: '아직 여기 없는 사람 초대하기',
+    inviteHint: '이 링크를 보내세요. 계정을 만들면 바로 친구가 됩니다.',
     manyRequests: '친구 요청 {n}건',
+    accept: '수락',
     decline: '거절',
+    searchPlaceholder: '사용자 이름…',
+    searchAria: '플레이어 찾기',
+    nobodyNamed: '그 이름을 가진 사람이 없습니다. 초대 링크를 보내 보세요.',
+    add: '추가',
+    myBook: '내 연락처',
     timeControl: '제한 시간',
+    challengeSomeone: '{pseudo}님에게 도전',
     play: '대국',
+    remove: '{pseudo}님 제거',
+    pendingGames: '대기 중인 대국',
+    join: '참가',
+    deleteGame: '이 대국 삭제',
+    expiresIn: '{temps} 후 만료',
     online: '온라인',
+    offline: '오프라인',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · 최고 {record}',
     statistics: '통계',
+    memberSinceDate: '{date}부터 회원',
+    seeLeaderboard: '순위표 보기',
+    yourRatings: '내 레이팅',
+    detailedStats: '자세한 통계',
+    noRatedGame: '레이팅 대국 없음',
+    challengeFriend: '친구에게 도전',
+    ratingHistoryTitle: '레이팅 변화',
     recentGames: '최근 대국',
+    analyseThisGame: '이 대국 분석',
+    yourAccount: '내 계정',
     signOut: '로그아웃',
+    today: '오늘',
+    yesterday: '어제',
     emailConfirm: '확인',
+  },
+
+  stats: {
+    title: '내 통계',
+    noGame: '아직 레이팅 대국이 없습니다',
+    noGameHint: '친구와 몇 판 두면 통계가 여기에 나타납니다.',
+    days30: '30일',
+    year1: '1년',
+    all: '전체',
+    allGames: '모든 대국',
+    asWhite: '백으로',
+    asBlack: '흑으로',
+    gamesCount: '{n}국',
+    weakSpot: '약점:',
+    byOpening: '오프닝별',
+    bySpeed: '시간별',
+    howGamesEnd: '대국이 끝나는 방식',
   },
 
   notifications: {
@@ -711,8 +820,21 @@ export const ko: Traduction = {
   },
 
   chemin: {
+    topRank: '최고 등급',
     tierUnknown: '내 단계',
+    whatCostsPoints: '점수를 잃는 이유',
+    noLevelTitle: '내 수준은 어디쯤일까요?',
+    takeTest: '레벨 테스트 보기',
+    nextStep: '다음 단계 · {total}장 중 {n}장',
+    chaptersAria: '{total}장 중 {n}장',
+    duelAgainst: '대결: {adversaire}',
+    continue: '계속',
     daily: '오늘의 도전',
+    dailyTodo: '할 일',
+    streak: '연속',
+    days: '{n}일',
+    alsoForYou: '추천',
+    reviewLastGame: '지난 대국 복기하기',
   },
 
   auth: {
@@ -761,6 +883,10 @@ export const ko: Traduction = {
     trapResume: '이어하기',
   },
 
+  lessonExtra: {
+    carryOn: '계속',
+  },
+
   draw: {
     title: '추첨',
     white: '백',
@@ -769,13 +895,40 @@ export const ko: Traduction = {
 
   arena: {
     soloTitle: '컴퓨터와의 토너먼트',
+    howMany: '상대 수',
+    opponentsCount: '상대 {n}명',
+    theirStrength: '상대의 실력',
+    level: '레벨',
+    roundOf: '{total}라운드 중 {n}라운드',
+    newTournament: '새 토너먼트',
+    standings: '순위',
+    round: '{n}라운드',
+    back: '← 토너먼트로 돌아가기',
+    variedStrengths: '다양한 실력',
+    sameLevel: '모두 같은 레벨',
+    yourTournament: '내 토너먼트',
+    youWin: '토너먼트에서 우승했습니다.',
+    abandon: '이 토너먼트 그만두기',
+    playThisGame: '이 대국 두기',
   },
 
   studies: {
     share: '공유',
   },
 
+  tournament: {
+    allArenas: '모든 아레나',
+    nobodyRegistered: '아직 등록한 사람이 없습니다.',
+    signIn: '로그인',
+    startsAt: '{heure}에 시작.',
+  },
+
   watch: {
+    join: '참가',
+    intro: '진행 중인 대국, 상대를 찾는 대국, 친구들이 컴퓨터와 두는 대국.',
+    noFriendPlaying: '지금 대국 중인 친구가 없습니다',
+    seeAllGames: '모든 대국 보기',
+    nobodyPlaying: '지금은 아무도 두고 있지 않습니다',
     seeWhoPlays: '누가 두고 있는지 보기',
   },
 
@@ -846,7 +999,9 @@ export const ko: Traduction = {
 
   niveaux: {
     debutant: '초급',
+    club: '클럽',
     confirme: '고급',
+    fort: '강자',
   },
 
   arbitrage: {
@@ -962,6 +1117,7 @@ export const ko: Traduction = {
   admin: {
     title: '관리',
     tabTools: '도구',
+    halfMovesGames: '{n}국',
     announceSend: '보내기',
     notFound: '없는 페이지입니다',
     modeComputer: '컴퓨터와 대국',
@@ -970,10 +1126,12 @@ export const ko: Traduction = {
     paceClassical: '클래식',
     puzzles: '퍼즐',
     filterOnline: '온라인',
+    gamesCount: '{n}국',
     password: '비밀번호',
     onlineMeasure: '온라인',
     white: '백',
     black: '흑',
+    deleteGame: '이 대국 삭제',
   },
 
   common: {

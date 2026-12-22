@@ -262,6 +262,7 @@ export const hy: Traduction = {
   },
 
   friendGame: {
+    title: 'Խաղալ մեկի դեմ',
     timeControl: 'Ժամանակի հսկողություն',
     yourColour: 'Քո գույնը',
     colourRandom: 'Վիճակով',
@@ -270,6 +271,7 @@ export const hy: Traduction = {
     ratedLabel: 'Վարկանիշային պարտիա',
     rated: 'Վարկանիշային',
     copyFailed: 'Չհաջողվեց պատճենել',
+    challengeSent: 'Մարտահրավերն ուղարկված է՝ {pseudo}։',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const hy: Traduction = {
     yourUsernameOn: 'քո անունը {service}-ում',
     vsComputer: 'Համակարգչի դեմ',
     vsSomeone: 'Մեկի դեմ',
+    won: 'Հաղթանակ',
+    lost: 'Պարտություն',
+    title: 'Քո պարտիաները',
+    versus: 'մրցակից՝ {nom}',
+    someOpponent: 'անհայտ',
+    level: '· մակարդակ {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const hy: Traduction = {
     download: 'Ներբեռնել հավելվածը',
     upToDate: 'Թարմացված է',
     update: 'Թարմացնել',
+  },
+
+  leaderboard: {
+    unavailable: 'Առաջատարների ցանկը հասանելի չէ',
+    empty: 'Ցանկում դեռ ոչ ոք չկա',
+    gamesAndWinRate: '{n} պարտիա · {taux}% հաղթանակ',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const hy: Traduction = {
     yourMove: 'Քո քայլը',
   },
 
+  ia: {
+    customAdd: 'Ավելացնել',
+  },
+
   commentary: {
     best: 'լավագույն',
     resumeShort: 'Շարունակել',
@@ -504,8 +522,13 @@ export const hy: Traduction = {
     title: 'Քո աստիճանը',
   },
 
+  principles: {
+    allPhases: 'Ամբողջը',
+  },
+
   elo: {
     title: 'Էլո հաշվիչ',
+    yourGames: 'Քո պարտիաները',
   },
 
   listen: {
@@ -520,6 +543,7 @@ export const hy: Traduction = {
     next: 'Հաջորդ խնդիրը',
     showSolution: 'Ցույց տալ լուծումը',
     themes: 'Թեմաներ',
+    streak: 'Շարք',
     loadFailed: 'Չհաջողվեց բեռնել խնդիրը։',
     noneAvailable: 'Հասանելի խնդիր չկա',
     onlyOne: 'Գտիր լավագույն քայլը։ Միայն մեկն է։',
@@ -572,8 +596,24 @@ export const hy: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'մնացել է {n} օր',
     title: 'Նամակագրական',
+    hint: 'Քայլ, երբ կարող ես։ Ոչ ոք չի սպասում էկրանի առջև։',
+    needsAccount: 'Նամակագրական խաղի համար հաշիվ է պետք',
+    noGame: 'Պարտիա չկա։ Սկսիր մեկը կոնտակտներիցդ որևէ մեկի հետ։',
     newGame: 'Նոր պարտիա',
+    playSomeone: 'Խաղալ մեկի դեմ',
+    yourTurnIn: 'Քո հերթն է՝ {temps}',
+    waiting: 'Սպասում',
+    overdue: 'ժամկետն անցել է',
+    hoursLeft: 'մնացել է {n} ժ',
+    resignConfirm: 'Հանձնե՞լ այս պարտիան',
+    versus: 'մրցակից՝ {nom}',
+    gameOver: 'Պարտիան ավարտված է՝ {resultat}։',
+  },
+
+  streak: {
+    days: '{n} օր',
   },
 
   errors: {
@@ -586,25 +626,94 @@ export const hy: Traduction = {
   openings: {
     movesCount: '{n} քայլ',
     movesCountOne: '{n} քայլ',
+    gamesCount: '{n} պարտիա',
     title: 'Սկզբնախաղեր',
     whiteWins: 'Սպիտակներ',
     blackWins: 'Սևեր',
+    unlisted: 'Այս դիրքը գրանցված չէ։ Հայտնի քայլ արա կամ սկզբնախաղ ընտրիր։',
+    continuations: 'Տեսական շարունակություններ',
+    searchOpening: 'Փնտրել սկզբնախաղ կամ ECO կոդ…',
+    searchTitle: 'Փնտրել սկզբնախաղ',
     bandBeginner: 'Սկսնակ',
+    bandClub: 'Ակումբ',
+    bandStrong: 'Ուժեղ',
+    whatIsPlayed: 'Ինչ են խաղում այստեղ',
+  },
+
+  career: {
+    tag: 'Կարիերայի ռեժիմ',
+    needsAccount: 'Կարիերան հիշում է, թե որտեղ ես։',
+    finished: 'Կարիերան ավարտված է։',
+    starsTitle: 'Բոլոր գլուխներում վաստակած աստղերը',
+    badgesTitle: 'Բացված նվաճումներ',
+    reviewLesson: 'Կրկնել դասը',
+    playAnyway: 'Այնուամենայնիվ խաղալ',
+    comingUp: 'շուտով',
+    chapterOf: 'Գլուխ {n}՝ {total}-ից',
   },
 
   friends: {
+    requestSent: 'Հայտն ուղարկված է՝ {pseudo}։',
+    title: 'Իմ ընկերները',
+    hint: 'Ավելացրու նրանց, ում հետ խաղում ես, և սկսիր պարտիա մեկ սեղմումով։',
+    needsAccount: 'Կոնտակտների համար հաշիվ է պետք',
+    challengeSent: 'Մարտահրավերն ուղարկված է՝ {pseudo}։',
+    inviteTitle: 'Հրավիրել մեկին, ով դեռ այստեղ չէ',
+    inviteHint: 'Ուղարկիր այս հղումը։ Հաշիվը ստեղծելուն պես ընկերներ կլինեք։',
     manyRequests: 'Ընկերության հայտեր՝ {n}',
+    accept: 'Ընդունել',
     decline: 'Մերժել',
+    searchPlaceholder: 'Օգտանուն…',
+    searchAria: 'Փնտրել խաղացող',
+    nobodyNamed: 'Այդ անունով ոչ ոք չկա։ Ավելի լավ է ուղարկես հրավերի հղումը։',
+    add: 'Ավելացնել',
+    myBook: 'Իմ կոնտակտները',
     timeControl: 'Ժամանակի հսկողություն',
+    challengeSomeone: 'Մարտահրավեր՝ {pseudo}',
     play: 'Խաղալ',
+    remove: 'Հեռացնել՝ {pseudo}',
+    pendingGames: 'Սպասող պարտիաներ',
+    join: 'Միանալ',
+    deleteGame: 'Ջնջել այս պարտիան',
+    expiresIn: 'կսպառվի {temps} հետո',
     online: 'Առցանց',
+    offline: 'Անցանց',
   },
 
   profile: {
+    eloAndPeak: 'Էլո {elo} · առավելագույնը {record}',
     statistics: 'Վիճակագրություն',
+    memberSinceDate: 'Անդամ՝ {date}-ից',
+    seeLeaderboard: 'Տեսնել առաջատարներին',
+    yourRatings: 'Քո վարկանիշները',
+    detailedStats: 'Մանրամասն վիճակագրություն',
+    noRatedGame: 'Վարկանիշային պարտիա չկա',
+    challengeFriend: 'Մարտահրավեր նետել ընկերոջը',
+    ratingHistoryTitle: 'Վարկանիշի փոփոխությունը',
     recentGames: 'Վերջին պարտիաները',
+    analyseThisGame: 'Վերլուծել այս պարտիան',
+    yourAccount: 'Քո հաշիվը',
     signOut: 'Ելք',
+    today: 'այսօր',
+    yesterday: 'երեկ',
     emailConfirm: 'Հաստատել',
+  },
+
+  stats: {
+    title: 'Իմ վիճակագրությունը',
+    noGame: 'Դեռ վարկանիշային պարտիա չկա',
+    noGameHint: 'Մի քանի պարտիա խաղա ընկերոջ հետ, և վիճակագրությունը կհայտնվի այստեղ։',
+    days30: '30 օր',
+    year1: '1 տարի',
+    all: 'Ամբողջը',
+    allGames: 'Բոլոր պարտիաները',
+    asWhite: 'Սպիտակներով',
+    asBlack: 'Սևերով',
+    gamesCount: '{n} պարտիա',
+    weakSpot: 'Քո թույլ կողմը՝',
+    byOpening: 'Ըստ սկզբնախաղի',
+    bySpeed: 'Ըստ ժամանակի',
+    howGamesEnd: 'Ինչպես են ավարտվում պարտիաներդ',
   },
 
   notifications: {
@@ -718,8 +827,21 @@ export const hy: Traduction = {
   },
 
   chemin: {
+    topRank: 'ամենաբարձր աստիճանը',
     tierUnknown: 'Քո աստիճանը',
+    whatCostsPoints: 'Ինչն է քեզ միավոր արժենում',
+    noLevelTitle: 'Ի՞նչ մակարդակ ունես',
+    takeTest: 'Անցնել մակարդակի թեստը',
+    nextStep: 'Հաջորդ քայլ · գլուխ {n}՝ {total}-ից',
+    chaptersAria: 'Գլուխ {n}՝ {total}-ից',
+    duelAgainst: 'Մենամարտ՝ {adversaire}',
+    continue: 'Շարունակել',
     daily: 'Օրվա մարտահրավերը',
+    dailyTodo: 'Անելու',
+    streak: 'Շարք',
+    days: '{n} օր',
+    alsoForYou: 'Նաև քեզ համար',
+    reviewLastGame: 'Վերանայել վերջին պարտիադ',
   },
 
   auth: {
@@ -768,6 +890,10 @@ export const hy: Traduction = {
     trapResume: 'Շարունակել',
   },
 
+  lessonExtra: {
+    carryOn: 'Շարունակել',
+  },
+
   draw: {
     title: 'Վիճակահանություն',
     white: 'Սպիտակներ',
@@ -776,13 +902,40 @@ export const hy: Traduction = {
 
   arena: {
     soloTitle: 'Մրցաշար համակարգչի դեմ',
+    howMany: 'Քանի մրցակից',
+    opponentsCount: '{n} մրցակից',
+    theirStrength: 'Նրանց ուժը',
+    level: 'Մակարդակ',
+    roundOf: 'Փուլ {n}՝ {total}-ից',
+    newTournament: 'Նոր մրցաշար',
+    standings: 'Աղյուսակ',
+    round: 'Փուլ {n}',
+    back: '← Վերադառնալ մրցաշարերին',
+    variedStrengths: 'Տարբեր ուժ',
+    sameLevel: 'Բոլորը նույն մակարդակի',
+    yourTournament: 'Քո մրցաշարը',
+    youWin: 'Հաղթում ես մրցաշարում։',
+    abandon: 'Լքել այս մրցաշարը',
+    playThisGame: 'Խաղալ այս պարտիան',
   },
 
   studies: {
     share: 'Կիսվել',
   },
 
+  tournament: {
+    allArenas: 'Բոլոր ասպարեզները',
+    nobodyRegistered: 'Դեռ ոչ ոք չի գրանցվել։',
+    signIn: 'Մուտք',
+    startsAt: 'Սկիզբը՝ {heure}։',
+  },
+
   watch: {
+    join: 'միանալ',
+    intro: 'Ընթացիկ պարտիաները, մրցակից փնտրողները և ընկերներիդ խաղերը համակարգչի դեմ։',
+    noFriendPlaying: 'Ընկերներիցդ ոչ ոք հիմա չի խաղում',
+    seeAllGames: 'Տեսնել բոլոր պարտիաները',
+    nobodyPlaying: 'Հիմա ոչ ոք չի խաղում',
     seeWhoPlays: 'Տեսնել՝ ով է խաղում',
   },
 
@@ -853,7 +1006,9 @@ export const hy: Traduction = {
 
   niveaux: {
     debutant: 'Սկսնակ',
+    club: 'Ակումբ',
     confirme: 'Առաջադեմ',
+    fort: 'Ուժեղ',
   },
 
   arbitrage: {
@@ -969,6 +1124,7 @@ export const hy: Traduction = {
   admin: {
     title: 'Կառավարում',
     tabTools: 'Գործիքներ',
+    halfMovesGames: '{n} պարտիա',
     announceSend: 'Ուղարկել',
     notFound: 'Այս էջը գոյություն չունի',
     modeComputer: 'Համակարգչի դեմ',
@@ -977,10 +1133,12 @@ export const hy: Traduction = {
     paceClassical: 'Դասական',
     puzzles: 'Խնդիրներ',
     filterOnline: 'Առցանց',
+    gamesCount: '{n} պարտիա',
     password: 'Գաղտնաբառ',
     onlineMeasure: 'Առցանց',
     white: 'Սպիտակներ',
     black: 'Սևեր',
+    deleteGame: 'Ջնջել այս պարտիան',
   },
 
   common: {

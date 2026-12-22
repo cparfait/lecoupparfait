@@ -286,6 +286,7 @@ export const zh: Traduction = {
   },
 
   friendGame: {
+    title: '与人对弈',
     timeControl: '时限',
     yourColour: '执棋颜色',
     colourRandom: '随机',
@@ -294,6 +295,7 @@ export const zh: Traduction = {
     ratedLabel: '等级分对局',
     rated: '计等级分',
     copyFailed: '无法复制',
+    challengeSent: '已向 {pseudo} 发起挑战。',
   },
 
   next: {
@@ -340,6 +342,12 @@ export const zh: Traduction = {
     yourUsernameOn: '你的 {service} 用户名',
     vsComputer: '与电脑对弈',
     vsSomeone: '与他人对弈',
+    won: '胜',
+    lost: '负',
+    title: '你的对局',
+    versus: '对手：{nom}',
+    someOpponent: '未知',
+    level: '· 第 {n} 级',
   },
 
   guided2: {
@@ -359,6 +367,12 @@ export const zh: Traduction = {
     download: '下载应用',
     upToDate: '已是最新',
     update: '更新',
+  },
+
+  leaderboard: {
+    unavailable: '排行榜不可用',
+    empty: '排行榜上还没有人',
+    gamesAndWinRate: '{n} 盘 · 胜率 {taux}%',
   },
 
   game: {
@@ -492,6 +506,10 @@ export const zh: Traduction = {
     stopSpeaking: '停止朗读',
   },
 
+  ia: {
+    customAdd: '添加',
+  },
+
   commentary: {
     best: '最佳',
     resumeShort: '继续',
@@ -583,8 +601,13 @@ export const zh: Traduction = {
     title: '你的段位',
   },
 
+  principles: {
+    allPhases: '全部',
+  },
+
   elo: {
     title: '等级分计算器',
+    yourGames: '你的对局',
   },
 
   listen: {
@@ -662,8 +685,24 @@ export const zh: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '剩 {n} 天',
     title: '通信棋',
+    hint: '有空就走一步，没有人在屏幕前等着。',
+    needsAccount: '通讯棋需要账号',
+    noGame: '没有对局。和通讯录里的人开始一盘吧。',
     newGame: '新对局',
+    playSomeone: '与人对弈',
+    yourTurnIn: '轮到你：{temps}',
+    waiting: '等待中',
+    overdue: '已超时',
+    hoursLeft: '剩 {n} 小时',
+    resignConfirm: '要认输吗？',
+    versus: '对手：{nom}',
+    gameOver: '对局结束：{resultat}。',
+  },
+
+  streak: {
+    days: '{n} 天',
   },
 
   errors: {
@@ -676,6 +715,7 @@ export const zh: Traduction = {
   openings: {
     movesCount: '{n} 步',
     movesCountOne: '{n} 步',
+    gamesCount: '{n} 盘',
     title: '开局',
     subtitle: '3810 个收录开局，有讲解，可上手。',
     explorer: '浏览器',
@@ -687,21 +727,61 @@ export const zh: Traduction = {
     whiteWins: '白胜',
     draws: '和棋',
     blackWins: '黑胜',
+    unlisted: '此局面未收录。请走一步已知的棋，或选择一个开局。',
+    continuations: '理论后续',
+    searchOpening: '搜索开局或 ECO 代码…',
+    searchTitle: '搜索开局',
     bandBeginner: '入门',
+    bandClub: '俱乐部',
+    bandStrong: '强手',
+    whatIsPlayed: '这里常走什么',
     masterGames: '大师对局',
   },
 
+  career: {
+    tag: '生涯模式',
+    needsAccount: '生涯会保存你的进度。',
+    finished: '生涯已完成。',
+    starsTitle: '所有章节获得的星星',
+    badgesTitle: '已解锁的成就',
+    reviewLesson: '复习课程',
+    playAnyway: '仍要下棋',
+    comingUp: '即将推出',
+    chapterOf: '第 {n} 章，共 {total} 章',
+  },
+
   friends: {
+    requestSent: '已向 {pseudo} 发送请求。',
+    title: '我的好友',
+    hint: '添加和你下棋的人，一键开始对局。',
+    needsAccount: '通讯录需要账号',
+    challengeSent: '已向 {pseudo} 发起挑战。',
+    inviteTitle: '邀请还没来这里的人',
+    inviteHint: '发送此链接。对方创建账号后，你们马上就是好友。',
     manyRequests: '{n} 个好友请求',
+    accept: '接受',
     decline: '拒绝',
+    searchPlaceholder: '用户名…',
+    searchAria: '搜索棋手',
+    nobodyNamed: '没有这个名字的人，不如发送邀请链接。',
+    add: '添加',
+    myBook: '我的通讯录',
     timeControl: '时限',
+    challengeSomeone: '挑战 {pseudo}',
     play: '对弈',
+    remove: '移除 {pseudo}',
+    pendingGames: '等待中的对局',
+    join: '加入',
+    deleteGame: '删除此对局',
+    expiresIn: '{temps}后过期',
     online: '在线',
+    offline: '离线',
   },
 
   profile: {
     title: '个人资料',
     rating: '等级分',
+    eloAndPeak: '等级分 {elo} · 最高 {record}',
     provisional: '临时',
     gamesPlayed: '对局',
     winRate: '胜局',
@@ -710,13 +790,38 @@ export const zh: Traduction = {
     ratingHistory: '等级分变化',
     strengths: '强项',
     weaknesses: '待提高',
+    memberSinceDate: '{date} 加入',
+    seeLeaderboard: '查看排行榜',
+    yourRatings: '你的等级分',
+    detailedStats: '详细统计',
+    noRatedGame: '没有等级分对局',
+    challengeFriend: '挑战好友',
+    ratingHistoryTitle: '等级分变化',
     recentGames: '最近对局',
+    analyseThisGame: '分析此对局',
+    yourAccount: '你的账号',
     signOut: '退出登录',
+    today: '今天',
+    yesterday: '昨天',
     emailConfirm: '确认',
     memberSince: '注册于',
   },
 
   stats: {
+    title: '我的统计',
+    noGame: '还没有等级分对局',
+    noGameHint: '和朋友下几盘棋，统计就会显示在这里。',
+    days30: '30 天',
+    year1: '1 年',
+    all: '全部',
+    allGames: '所有对局',
+    asWhite: '执白',
+    asBlack: '执黑',
+    gamesCount: '{n} 盘',
+    weakSpot: '你的弱点：',
+    byOpening: '按开局',
+    bySpeed: '按用时',
+    howGamesEnd: '你的对局如何结束',
     endings: {
       checkmate: '将死',
     },
@@ -832,9 +937,21 @@ export const zh: Traduction = {
   },
 
   chemin: {
+    topRank: '最高等级',
     tierUnknown: '你的段位',
+    whatCostsPoints: '让你丢分的地方',
+    noLevelTitle: '你是什么水平？',
+    takeTest: '参加水平测试',
+    nextStep: '下一步 · 第 {n} 章，共 {total} 章',
+    chaptersAria: '第 {n} 章，共 {total} 章',
+    duelAgainst: '对决 {adversaire}',
+    continue: '继续',
     daily: '每日挑战',
+    dailyTodo: '待完成',
     streak: '连胜',
+    days: '{n} 天',
+    alsoForYou: '也推荐给你',
+    reviewLastGame: '复盘上一盘棋',
   },
 
   auth: {
@@ -893,6 +1010,7 @@ export const zh: Traduction = {
 
   lessonExtra: {
     showMe: '给我看',
+    carryOn: '继续',
   },
 
   draw: {
@@ -903,13 +1021,40 @@ export const zh: Traduction = {
 
   arena: {
     soloTitle: '与电脑的锦标赛',
+    howMany: '对手数量',
+    opponentsCount: '{n} 名对手',
+    theirStrength: '对手实力',
+    level: '水平',
+    roundOf: '第 {n} 轮，共 {total} 轮',
+    newTournament: '新锦标赛',
+    standings: '积分榜',
+    round: '第 {n} 轮',
+    back: '← 返回锦标赛',
+    variedStrengths: '实力不一',
+    sameLevel: '水平相同',
+    yourTournament: '你的锦标赛',
+    youWin: '你赢得了锦标赛。',
+    abandon: '放弃此锦标赛',
+    playThisGame: '下这盘棋',
   },
 
   studies: {
     share: '分享',
   },
 
+  tournament: {
+    allArenas: '所有竞技场',
+    nobodyRegistered: '还没有人报名。',
+    signIn: '登录',
+    startsAt: '{heure} 开始。',
+  },
+
   watch: {
+    join: '加入',
+    intro: '正在进行的对局、寻找对手的对局，以及好友与电脑的对局。',
+    noFriendPlaying: '现在没有好友在下棋',
+    seeAllGames: '查看所有对局',
+    nobodyPlaying: '现在没有人在下棋',
     seeWhoPlays: '看看谁在下棋',
   },
 
@@ -1008,7 +1153,9 @@ export const zh: Traduction = {
 
   niveaux: {
     debutant: '入门',
+    club: '俱乐部',
     confirme: '熟练',
+    fort: '强手',
   },
 
   arbitrage: {
@@ -1129,6 +1276,7 @@ export const zh: Traduction = {
   admin: {
     title: '管理',
     tabTools: '工具',
+    halfMovesGames: '{n} 盘',
     announceSend: '发送',
     notFound: '此页面不存在',
     modeComputer: '与电脑对弈',
@@ -1138,10 +1286,12 @@ export const zh: Traduction = {
     puzzles: '战术题',
     statusCheckmate: '将死',
     filterOnline: '在线',
+    gamesCount: '{n} 盘',
     password: '密码',
     onlineMeasure: '在线',
     white: '白方',
     black: '黑方',
+    deleteGame: '删除此对局',
   },
 
   parts: {

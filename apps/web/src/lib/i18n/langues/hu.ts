@@ -289,6 +289,7 @@ export const hu: Traduction = {
   },
 
   friendGame: {
+    title: 'Játék valaki ellen',
     timeControl: 'Időbeosztás',
     yourColour: 'A színed',
     colourRandom: 'Véletlen',
@@ -297,6 +298,7 @@ export const hu: Traduction = {
     ratedLabel: 'Értékelt játszma',
     rated: 'Értékelt',
     copyFailed: 'Nem sikerült kimásolni',
+    challengeSent: 'Kihívás elküldve: {pseudo}.',
   },
 
   next: {
@@ -343,6 +345,12 @@ export const hu: Traduction = {
     yourUsernameOn: 'a neved itt: {service}',
     vsComputer: 'A gép ellen',
     vsSomeone: 'Valaki ellen',
+    won: 'Győzelem',
+    lost: 'Vereség',
+    title: 'Játszmáid',
+    versus: 'ellenfél: {nom}',
+    someOpponent: 'ismeretlen',
+    level: '· {n}. szint',
   },
 
   guided2: {
@@ -362,6 +370,12 @@ export const hu: Traduction = {
     download: 'Az alkalmazás letöltése',
     upToDate: 'Naprakész',
     update: 'Frissítés',
+  },
+
+  leaderboard: {
+    unavailable: 'A ranglista nem érhető el',
+    empty: 'Még senki sincs a ranglistán',
+    gamesAndWinRate: '{n} játszma · {taux}% győzelem',
   },
 
   game: {
@@ -496,6 +510,10 @@ export const hu: Traduction = {
     stopSpeaking: 'Felolvasás leállítása',
   },
 
+  ia: {
+    customAdd: 'Hozzáadás',
+  },
+
   commentary: {
     best: 'legjobb',
     resumeShort: 'Folytatás',
@@ -589,8 +607,13 @@ export const hu: Traduction = {
     title: 'A szinted',
   },
 
+  principles: {
+    allPhases: 'Mind',
+  },
+
   elo: {
     title: 'Élő-kalkulátor',
+    yourGames: 'Játszmáid',
   },
 
   listen: {
@@ -668,8 +691,24 @@ export const hu: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'még {n} nap',
     title: 'Levelezési',
+    hint: 'Lépj, amikor ráérsz. Senki sem vár a képernyő előtt.',
+    needsAccount: 'A levelezéshez fiók kell',
+    noGame: 'Nincs játszma. Kezdj egyet valakivel a címjegyzékedből.',
     newGame: 'Új játszma',
+    playSomeone: 'Játék valaki ellen',
+    yourTurnIn: 'Te jössz: {temps}',
+    waiting: 'Várakozás',
+    overdue: 'lejárt a határidő',
+    hoursLeft: 'még {n} óra',
+    resignConfirm: 'Feladod ezt a játszmát?',
+    versus: 'ellenfél: {nom}',
+    gameOver: 'A játszma véget ért: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} nap',
   },
 
   errors: {
@@ -682,6 +721,7 @@ export const hu: Traduction = {
   openings: {
     movesCount: '{n} lépés',
     movesCountOne: '{n} lépés',
+    gamesCount: '{n} játszma',
     title: 'Megnyitások',
     subtitle: '3810 nyilvántartott megnyitás, elmagyarázva és lejátszhatóan.',
     explorer: 'Böngésző',
@@ -693,21 +733,61 @@ export const hu: Traduction = {
     whiteWins: 'Világos',
     draws: 'Döntetlen',
     blackWins: 'Sötét',
+    unlisted: 'Ez az állás nincs a katalógusban. Lépj ismertet, vagy válassz megnyitást.',
+    continuations: 'Elméleti folytatások',
+    searchOpening: 'Megnyitás vagy ECO-kód keresése…',
+    searchTitle: 'Megnyitás keresése',
     bandBeginner: 'Kezdő',
+    bandClub: 'Klub',
+    bandStrong: 'Erős',
+    whatIsPlayed: 'Mit játszanak itt',
     masterGames: 'Mesterjátszmák',
   },
 
+  career: {
+    tag: 'Karrier mód',
+    needsAccount: 'A karrier megjegyzi, hol tartasz.',
+    finished: 'A karrier véget ért.',
+    starsTitle: 'Az összes fejezetben szerzett csillagok',
+    badgesTitle: 'Megszerzett eredmények',
+    reviewLesson: 'A lecke átismétlése',
+    playAnyway: 'Játék mindenképp',
+    comingUp: 'hamarosan',
+    chapterOf: '{n}. fejezet / {total}',
+  },
+
   friends: {
+    requestSent: 'Kérés elküldve: {pseudo}.',
+    title: 'Barátaim',
+    hint: 'Add hozzá, akikkel játszol, és indíts játszmát egy kattintással.',
+    needsAccount: 'A címjegyzékhez fiók kell',
+    challengeSent: 'Kihívás elküldve: {pseudo}.',
+    inviteTitle: 'Hívj meg valakit, aki még nincs itt',
+    inviteHint: 'Küldd el ezt a linket. A regisztráció után rögtön barátok lesztek.',
     manyRequests: '{n} barátkérés',
+    accept: 'Elfogadás',
     decline: 'Elutasítás',
+    searchPlaceholder: 'Felhasználónév…',
+    searchAria: 'Játékos keresése',
+    nobodyNamed: 'Nincs ilyen nevű. Küldd el inkább a meghívó linket.',
+    add: 'Hozzáadás',
+    myBook: 'A címjegyzékem',
     timeControl: 'Időbeosztás',
+    challengeSomeone: '{pseudo} kihívása',
     play: 'Játék',
+    remove: '{pseudo} eltávolítása',
+    pendingGames: 'Várakozó játszmák',
+    join: 'Csatlakozás',
+    deleteGame: 'A játszma törlése',
+    expiresIn: 'lejár: {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
     title: 'Profil',
     rating: 'Értékszám',
+    eloAndPeak: 'Élő {elo} · csúcs {record}',
     provisional: 'ideiglenes',
     gamesPlayed: 'játszma',
     winRate: 'Győzelmek',
@@ -716,13 +796,38 @@ export const hu: Traduction = {
     ratingHistory: 'Értékszám alakulása',
     strengths: 'Erősségek',
     weaknesses: 'Fejlesztendő',
+    memberSinceDate: 'Tag ettől: {date}',
+    seeLeaderboard: 'A ranglista megnyitása',
+    yourRatings: 'Pontszámaid',
+    detailedStats: 'Részletes statisztika',
+    noRatedGame: 'Nincs értékelt játszma',
+    challengeFriend: 'Barát kihívása',
+    ratingHistoryTitle: 'A pontszám alakulása',
     recentGames: 'Legutóbbi játszmák',
+    analyseThisGame: 'A játszma elemzése',
+    yourAccount: 'A fiókod',
     signOut: 'Kijelentkezés',
+    today: 'ma',
+    yesterday: 'tegnap',
     emailConfirm: 'Megerősítés',
     memberSince: 'Tag ekkortól',
   },
 
   stats: {
+    title: 'Statisztikáim',
+    noGame: 'Még nincs értékelt játszma',
+    noGameHint: 'Játssz pár játszmát egy baráttal, és itt megjelennek a statisztikáid.',
+    days30: '30 nap',
+    year1: '1 év',
+    all: 'Mind',
+    allGames: 'Minden játszma',
+    asWhite: 'Világossal',
+    asBlack: 'Sötéttel',
+    gamesCount: '{n} játszma',
+    weakSpot: 'A gyenge pontod:',
+    byOpening: 'Megnyitás szerint',
+    bySpeed: 'Időkontroll szerint',
+    howGamesEnd: 'Hogyan érnek véget a játszmáid',
     endings: {
       checkmate: 'Sakkmatt',
     },
@@ -839,9 +944,21 @@ export const hu: Traduction = {
   },
 
   chemin: {
+    topRank: 'a legmagasabb rang',
     tierUnknown: 'A szinted',
+    whatCostsPoints: 'Ami pontokba kerül neked',
+    noLevelTitle: 'Hol tartasz?',
+    takeTest: 'A szintfelmérő kitöltése',
+    nextStep: 'Következő lépés · {n}. fejezet / {total}',
+    chaptersAria: '{n}. fejezet / {total}',
+    duelAgainst: 'Párbaj: {adversaire}',
+    continue: 'Folytatás',
     daily: 'A nap kihívása',
+    dailyTodo: 'Teendő',
     streak: 'Sorozat',
+    days: '{n} nap',
+    alsoForYou: 'Neked is',
+    reviewLastGame: 'Az utolsó játszmád átnézése',
   },
 
   auth: {
@@ -900,6 +1017,7 @@ export const hu: Traduction = {
 
   lessonExtra: {
     showMe: 'Mutasd meg',
+    carryOn: 'Folytatás',
   },
 
   draw: {
@@ -910,13 +1028,40 @@ export const hu: Traduction = {
 
   arena: {
     soloTitle: 'Verseny a számítógép ellen',
+    howMany: 'Hány ellenfél',
+    opponentsCount: '{n} ellenfél',
+    theirStrength: 'Az erejük',
+    level: 'Szint',
+    roundOf: '{n}. forduló / {total}',
+    newTournament: 'Új verseny',
+    standings: 'Állás',
+    round: '{n}. forduló',
+    back: '← Vissza a versenyekhez',
+    variedStrengths: 'Vegyes erősség',
+    sameLevel: 'Mind azonos szinten',
+    yourTournament: 'A versenyed',
+    youWin: 'Megnyered a versenyt.',
+    abandon: 'A verseny feladása',
+    playThisGame: 'A játszma lejátszása',
   },
 
   studies: {
     share: 'Megosztás',
   },
 
+  tournament: {
+    allArenas: 'Minden aréna',
+    nobodyRegistered: 'Még senki sem jelentkezett.',
+    signIn: 'Bejelentkezés',
+    startsAt: 'Kezdés: {heure}.',
+  },
+
   watch: {
+    join: 'csatlakozás',
+    intro: 'Folyó játszmák, ellenfélre váró játszmák és a barátaid gép elleni játszmái.',
+    noFriendPlaying: 'Most egyik barátod sem játszik',
+    seeAllGames: 'Minden játszma',
+    nobodyPlaying: 'Most senki sem játszik',
     seeWhoPlays: 'Nézd meg, ki játszik',
   },
 
@@ -1015,7 +1160,9 @@ export const hu: Traduction = {
 
   niveaux: {
     debutant: 'Kezdő',
+    club: 'Klub',
     confirme: 'Gyakorlott',
+    fort: 'Erős',
   },
 
   arbitrage: {
@@ -1136,6 +1283,7 @@ export const hu: Traduction = {
   admin: {
     title: 'Adminisztráció',
     tabTools: 'Eszközök',
+    halfMovesGames: '{n} játszma',
     announceSend: 'Küldés',
     notFound: 'Ez az oldal nem létezik',
     modeComputer: 'A gép ellen',
@@ -1145,10 +1293,12 @@ export const hu: Traduction = {
     puzzles: 'Feladványok',
     statusCheckmate: 'Sakkmatt',
     filterOnline: 'Online',
+    gamesCount: '{n} játszma',
     password: 'Jelszó',
     onlineMeasure: 'Online',
     white: 'Világos',
     black: 'Sötét',
+    deleteGame: 'A játszma törlése',
   },
 
   parts: {

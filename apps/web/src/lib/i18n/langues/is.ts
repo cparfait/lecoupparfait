@@ -262,6 +262,7 @@ export const is: Traduction = {
   },
 
   friendGame: {
+    title: 'Tefla við einhvern',
     timeControl: 'Umhugsunartími',
     yourColour: 'Liturinn þinn',
     colourRandom: 'Af handahófi',
@@ -270,6 +271,7 @@ export const is: Traduction = {
     ratedLabel: 'Skák til stiga',
     rated: 'Til stiga',
     copyFailed: 'Ekki tókst að afrita',
+    challengeSent: 'Áskorun send: {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const is: Traduction = {
     yourUsernameOn: 'nafnið þitt á {service}',
     vsComputer: 'Gegn tölvunni',
     vsSomeone: 'Gegn öðrum',
+    won: 'Sigur',
+    lost: 'Tap',
+    title: 'Skákirnar þínar',
+    versus: 'gegn: {nom}',
+    someOpponent: 'óþekktur',
+    level: '· stig {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const is: Traduction = {
     download: 'Sækja forritið',
     upToDate: 'Uppfært',
     update: 'Uppfæra',
+  },
+
+  leaderboard: {
+    unavailable: 'Stigataflan er ekki tiltæk',
+    empty: 'Enginn á stigatöflunni enn',
+    gamesAndWinRate: 'Skákir: {n} · sigrar: {taux}%',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const is: Traduction = {
     yourMove: 'Þinn leikur',
   },
 
+  ia: {
+    customAdd: 'Bæta við',
+  },
+
   commentary: {
     best: 'best',
     resumeShort: 'Halda áfram',
@@ -505,8 +523,13 @@ export const is: Traduction = {
     title: 'Þrepið þitt',
   },
 
+  principles: {
+    allPhases: 'Allt',
+  },
+
   elo: {
     title: 'Elo-reiknivél',
+    yourGames: 'Skákirnar þínar',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const is: Traduction = {
     next: 'Næsta þraut',
     showSolution: 'Sýna lausn',
     themes: 'Þemu',
+    streak: 'Röð',
     loadFailed: 'Ekki tókst að sækja þraut.',
     noneAvailable: 'Engin þraut tiltæk',
     onlyOne: 'Finndu besta leikinn. Hann er aðeins einn.',
@@ -573,8 +597,24 @@ export const is: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'dagar eftir: {n}',
     title: 'Bréfskák',
+    hint: 'Leikur þegar þér hentar. Enginn bíður við skjá.',
+    needsAccount: 'Bréfskák krefst aðgangs',
+    noGame: 'Engin skák. Byrjaðu eina við einhvern úr tengiliðunum.',
     newGame: 'Ný skák',
+    playSomeone: 'Tefla við einhvern',
+    yourTurnIn: 'Þú átt leik: {temps}',
+    waiting: 'Í bið',
+    overdue: 'fresturinn er liðinn',
+    hoursLeft: '{n} klst. eftir',
+    resignConfirm: 'Viltu gefa þessa skák?',
+    versus: 'gegn: {nom}',
+    gameOver: 'Skákinni er lokið: {resultat}.',
+  },
+
+  streak: {
+    days: 'Dagar: {n}',
   },
 
   errors: {
@@ -587,25 +627,94 @@ export const is: Traduction = {
   openings: {
     movesCount: 'leikir: {n}',
     movesCountOne: 'leikir: {n}',
+    gamesCount: 'Skákir: {n}',
     title: 'Byrjanir',
     whiteWins: 'Hvítur',
     blackWins: 'Svartur',
+    unlisted: 'Þessi staða er ekki skráð. Leiktu þekktan leik eða veldu byrjun.',
+    continuations: 'Fræðileg framhöld',
+    searchOpening: 'Leita að byrjun eða ECO-kóða…',
+    searchTitle: 'Leita að byrjun',
     bandBeginner: 'Byrjandi',
+    bandClub: 'Félag',
+    bandStrong: 'Sterkir',
+    whatIsPlayed: 'Það sem er leikið hér',
+  },
+
+  career: {
+    tag: 'Ferilshamur',
+    needsAccount: 'Ferillinn man hvar þú ert.',
+    finished: 'Ferlinum er lokið.',
+    starsTitle: 'Stjörnur úr öllum köflum',
+    badgesTitle: 'Opnuð afrek',
+    reviewLesson: 'Rifja upp kennsluna',
+    playAnyway: 'Tefla samt',
+    comingUp: 'væntanlegt',
+    chapterOf: 'Kafli {n} af {total}',
   },
 
   friends: {
+    requestSent: 'Beiðni send: {pseudo}.',
+    title: 'Vinir mínir',
+    hint: 'Bættu við þeim sem þú teflir við og byrjaðu skák með einum smelli.',
+    needsAccount: 'Tengiliðir krefjast aðgangs',
+    challengeSent: 'Áskorun send: {pseudo}.',
+    inviteTitle: 'Bjóða einhverjum sem er ekki hér enn',
+    inviteHint: 'Sendu þennan tengil. Um leið og aðgangur er stofnaður eruð þið vinir.',
     manyRequests: 'Vinabeiðnir: {n}',
+    accept: 'Samþykkja',
     decline: 'Hafna',
+    searchPlaceholder: 'Notandanafn…',
+    searchAria: 'Leita að skákmanni',
+    nobodyNamed: 'Enginn með þessu nafni. Sendu frekar boðstengilinn.',
+    add: 'Bæta við',
+    myBook: 'Tengiliðir mínir',
     timeControl: 'Umhugsunartími',
+    challengeSomeone: 'Skora á: {pseudo}',
     play: 'Tefla',
+    remove: 'Fjarlægja: {pseudo}',
+    pendingGames: 'Skákir í bið',
+    join: 'Taka þátt',
+    deleteGame: 'Eyða þessari skák',
+    expiresIn: 'rennur út eftir {temps}',
     online: 'Á netinu',
+    offline: 'Ótengd(ur)',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · hæst {record}',
     statistics: 'Tölfræði',
+    memberSinceDate: 'Meðlimur síðan {date}',
+    seeLeaderboard: 'Skoða stigatöfluna',
+    yourRatings: 'Stigin þín',
+    detailedStats: 'Ítarleg tölfræði',
+    noRatedGame: 'Engin skák til stiga',
+    challengeFriend: 'Skora á vin',
+    ratingHistoryTitle: 'Þróun stiga',
     recentGames: 'Nýlegar skákir',
+    analyseThisGame: 'Greina þessa skák',
+    yourAccount: 'Aðgangurinn þinn',
     signOut: 'Útskráning',
+    today: 'í dag',
+    yesterday: 'í gær',
     emailConfirm: 'Staðfesta',
+  },
+
+  stats: {
+    title: 'Tölfræðin mín',
+    noGame: 'Engin skák til stiga enn',
+    noGameHint: 'Tefldu nokkrar skákir við vin og tölfræðin birtist hér.',
+    days30: '30 dagar',
+    year1: '1 ár',
+    all: 'Allt',
+    allGames: 'Allar skákir',
+    asWhite: 'Með hvítu',
+    asBlack: 'Með svörtu',
+    gamesCount: 'Skákir: {n}',
+    weakSpot: 'Veiki punkturinn þinn:',
+    byOpening: 'Eftir byrjun',
+    bySpeed: 'Eftir tímamörkum',
+    howGamesEnd: 'Hvernig skákirnar þínar enda',
   },
 
   notifications: {
@@ -717,8 +826,21 @@ export const is: Traduction = {
   },
 
   chemin: {
+    topRank: 'hæsta tignin',
     tierUnknown: 'Þrepið þitt',
+    whatCostsPoints: 'Það sem kostar þig stig',
+    noLevelTitle: 'Hvar stendur þú?',
+    takeTest: 'Taka stöðuprófið',
+    nextStep: 'Næsta skref · kafli {n} af {total}',
+    chaptersAria: 'Kafli {n} af {total}',
+    duelAgainst: 'Einvígi: {adversaire}',
+    continue: 'Halda áfram',
     daily: 'Áskorun dagsins',
+    dailyTodo: 'Ólokið',
+    streak: 'Röð',
+    days: 'Dagar: {n}',
+    alsoForYou: 'Líka fyrir þig',
+    reviewLastGame: 'Fara yfir síðustu skákina',
   },
 
   auth: {
@@ -767,6 +889,10 @@ export const is: Traduction = {
     trapResume: 'Halda áfram',
   },
 
+  lessonExtra: {
+    carryOn: 'Halda áfram',
+  },
+
   draw: {
     title: 'Hlutkesti',
     white: 'Hvítur',
@@ -775,13 +901,40 @@ export const is: Traduction = {
 
   arena: {
     soloTitle: 'Mót gegn tölvunni',
+    howMany: 'Fjöldi andstæðinga',
+    opponentsCount: 'Andstæðingar: {n}',
+    theirStrength: 'Styrkur þeirra',
+    level: 'Stig',
+    roundOf: 'Umferð {n} af {total}',
+    newTournament: 'Nýtt mót',
+    standings: 'Staðan',
+    round: 'Umferð {n}',
+    back: '← Aftur í mótin',
+    variedStrengths: 'Misjafn styrkur',
+    sameLevel: 'Allir á sama stigi',
+    yourTournament: 'Mótið þitt',
+    youWin: 'Þú vinnur mótið.',
+    abandon: 'Hætta í þessu móti',
+    playThisGame: 'Tefla þessa skák',
   },
 
   studies: {
     share: 'Deila',
   },
 
+  tournament: {
+    allArenas: 'Allir vellir',
+    nobodyRegistered: 'Enginn skráður enn.',
+    signIn: 'Skrá inn',
+    startsAt: 'Hefst kl. {heure}.',
+  },
+
   watch: {
+    join: 'taka þátt',
+    intro: 'Skákir í gangi, skákir sem vantar andstæðing og skákir vina þinna við tölvuna.',
+    noFriendPlaying: 'Enginn vina þinna er að tefla núna',
+    seeAllGames: 'Skoða allar skákir',
+    nobodyPlaying: 'Enginn er að tefla núna',
     seeWhoPlays: 'Sjá hverjir eru að tefla',
   },
 
@@ -852,7 +1005,9 @@ export const is: Traduction = {
 
   niveaux: {
     debutant: 'Byrjandi',
+    club: 'Félag',
     confirme: 'Lengra komnir',
+    fort: 'Sterkir',
   },
 
   arbitrage: {
@@ -968,6 +1123,7 @@ export const is: Traduction = {
   admin: {
     title: 'Stjórnun',
     tabTools: 'Verkfæri',
+    halfMovesGames: 'Skákir: {n}',
     announceSend: 'Senda',
     notFound: 'Þessi síða er ekki til',
     modeComputer: 'Gegn tölvunni',
@@ -976,10 +1132,12 @@ export const is: Traduction = {
     paceClassical: 'Kappskák',
     puzzles: 'Skákþrautir',
     filterOnline: 'Á netinu',
+    gamesCount: 'Skákir: {n}',
     password: 'Lykilorð',
     onlineMeasure: 'Á netinu',
     white: 'Hvítur',
     black: 'Svartur',
+    deleteGame: 'Eyða þessari skák',
   },
 
   common: {

@@ -294,6 +294,7 @@ export const el: Traduction = {
   },
 
   friendGame: {
+    title: 'Παίξε με κάποιον',
     timeControl: 'Χρόνος',
     yourColour: 'Το χρώμα σου',
     colourRandom: 'Τυχαία',
@@ -302,6 +303,7 @@ export const el: Traduction = {
     ratedLabel: 'Βαθμολογημένη παρτίδα',
     rated: 'Βαθμολογημένη',
     copyFailed: 'Η αντιγραφή απέτυχε',
+    challengeSent: 'Στάλθηκε πρόκληση: {pseudo}.',
   },
 
   next: {
@@ -350,6 +352,12 @@ export const el: Traduction = {
     yourUsernameOn: 'το όνομά σου στο {service}',
     vsComputer: 'Με τον υπολογιστή',
     vsSomeone: 'Με κάποιον',
+    won: 'Νίκη',
+    lost: 'Ήττα',
+    title: 'Οι παρτίδες σου',
+    versus: 'αντίπαλος: {nom}',
+    someOpponent: 'άγνωστος',
+    level: '· επίπεδο {n}',
   },
 
   guided2: {
@@ -369,6 +377,12 @@ export const el: Traduction = {
     download: 'Λήψη της εφαρμογής',
     upToDate: 'Ενημερωμένη',
     update: 'Ενημέρωση',
+  },
+
+  leaderboard: {
+    unavailable: 'Η κατάταξη δεν είναι διαθέσιμη',
+    empty: 'Κανείς στην κατάταξη ακόμη',
+    gamesAndWinRate: '{n} παρτίδες · {taux}% νίκες',
   },
 
   game: {
@@ -503,6 +517,10 @@ export const el: Traduction = {
     stopSpeaking: 'Σταμάτα την ανάγνωση',
   },
 
+  ia: {
+    customAdd: 'Προσθήκη',
+  },
+
   commentary: {
     best: 'καλύτερη',
     resumeShort: 'Συνέχισε',
@@ -596,8 +614,13 @@ export const el: Traduction = {
     title: 'Η βαθμίδα σου',
   },
 
+  principles: {
+    allPhases: 'Όλα',
+  },
+
   elo: {
     title: 'Υπολογιστής Elo',
+    yourGames: 'Οι παρτίδες σου',
   },
 
   listen: {
@@ -675,8 +698,24 @@ export const el: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'απομένουν {n} ημέρες',
     title: 'Αλληλογραφία',
+    hint: 'Μια κίνηση όποτε μπορείς. Κανείς δεν περιμένει στην οθόνη.',
+    needsAccount: "Το σκάκι δι' αλληλογραφίας απαιτεί λογαριασμό",
+    noGame: 'Καμία παρτίδα. Ξεκίνα μία με κάποιον από τις επαφές σου.',
     newGame: 'Νέα παρτίδα',
+    playSomeone: 'Παίξε με κάποιον',
+    yourTurnIn: 'Η σειρά σου: {temps}',
+    waiting: 'Αναμονή',
+    overdue: 'εκπρόθεσμη',
+    hoursLeft: 'απομένουν {n} ώρες',
+    resignConfirm: 'Να εγκαταλείψεις την παρτίδα;',
+    versus: 'αντίπαλος: {nom}',
+    gameOver: 'Τέλος παρτίδας: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} ημέρες',
   },
 
   errors: {
@@ -689,6 +728,7 @@ export const el: Traduction = {
   openings: {
     movesCount: '{n} κινήσεις',
     movesCountOne: '{n} κίνηση',
+    gamesCount: '{n} παρτίδες',
     title: 'Ανοίγματα',
     subtitle: '3810 καταγεγραμμένα ανοίγματα, εξηγημένα και παίξιμα.',
     explorer: 'Εξερευνητής',
@@ -700,21 +740,61 @@ export const el: Traduction = {
     whiteWins: 'Λευκά',
     draws: 'Ισοπαλίες',
     blackWins: 'Μαύρα',
+    unlisted: 'Αυτή η θέση δεν υπάρχει στον κατάλογο. Παίξε μια γνωστή κίνηση ή διάλεξε άνοιγμα.',
+    continuations: 'Θεωρητικές συνέχειες',
+    searchOpening: 'Αναζήτηση ανοίγματος ή κωδικού ECO…',
+    searchTitle: 'Αναζήτηση ανοίγματος',
     bandBeginner: 'Αρχάριος',
+    bandClub: 'Σύλλογος',
+    bandStrong: 'Ισχυροί',
+    whatIsPlayed: 'Τι παίζεται εδώ',
     masterGames: 'Παρτίδες μαστόρων',
   },
 
+  career: {
+    tag: 'Λειτουργία καριέρας',
+    needsAccount: 'Η καριέρα θυμάται πού έμεινες.',
+    finished: 'Η καριέρα ολοκληρώθηκε.',
+    starsTitle: 'Αστέρια από όλα τα κεφάλαια',
+    badgesTitle: 'Ξεκλειδωμένα επιτεύγματα',
+    reviewLesson: 'Επανάληψη μαθήματος',
+    playAnyway: 'Παίξε έτσι κι αλλιώς',
+    comingUp: 'σύντομα',
+    chapterOf: 'Κεφάλαιο {n} από {total}',
+  },
+
   friends: {
+    requestSent: 'Στάλθηκε αίτημα: {pseudo}.',
+    title: 'Οι φίλοι μου',
+    hint: 'Πρόσθεσε όσους παίζουν μαζί σου και ξεκίνα παρτίδα με ένα κλικ.',
+    needsAccount: 'Οι επαφές απαιτούν λογαριασμό',
+    challengeSent: 'Στάλθηκε πρόκληση: {pseudo}.',
+    inviteTitle: 'Προσκάλεσε κάποιον που δεν είναι ακόμη εδώ',
+    inviteHint: 'Στείλε αυτόν τον σύνδεσμο. Μόλις φτιάξει λογαριασμό, θα είστε φίλοι.',
     manyRequests: 'Αιτήματα φιλίας: {n}',
+    accept: 'Αποδοχή',
     decline: 'Αρνήσου',
+    searchPlaceholder: 'Όνομα χρήστη…',
+    searchAria: 'Αναζήτηση παίκτη',
+    nobodyNamed: 'Κανείς με αυτό το όνομα. Στείλε καλύτερα τον σύνδεσμο πρόσκλησης.',
+    add: 'Προσθήκη',
+    myBook: 'Οι επαφές μου',
     timeControl: 'Χρόνος',
+    challengeSomeone: 'Πρόκληση: {pseudo}',
     play: 'Παίξε',
+    remove: 'Αφαίρεση: {pseudo}',
+    pendingGames: 'Παρτίδες σε αναμονή',
+    join: 'Συμμετοχή',
+    deleteGame: 'Διαγραφή παρτίδας',
+    expiresIn: 'λήγει σε {temps}',
     online: 'Σε σύνδεση',
+    offline: 'Εκτός σύνδεσης',
   },
 
   profile: {
     title: 'Προφίλ',
     rating: 'Βαθμολογία',
+    eloAndPeak: 'Έλο {elo} · μέγιστο {record}',
     provisional: 'προσωρινή',
     gamesPlayed: 'παρτίδες',
     winRate: 'Νίκες',
@@ -723,13 +803,38 @@ export const el: Traduction = {
     ratingHistory: 'Εξέλιξη βαθμολογίας',
     strengths: 'Δυνατά σημεία',
     weaknesses: 'Προς βελτίωση',
+    memberSinceDate: 'Μέλος από {date}',
+    seeLeaderboard: 'Δες την κατάταξη',
+    yourRatings: 'Οι βαθμολογίες σου',
+    detailedStats: 'Αναλυτικά στατιστικά',
+    noRatedGame: 'Καμία βαθμολογημένη παρτίδα',
+    challengeFriend: 'Προκάλεσε έναν φίλο',
+    ratingHistoryTitle: 'Εξέλιξη βαθμολογίας',
     recentGames: 'Πρόσφατες παρτίδες',
+    analyseThisGame: 'Ανάλυση αυτής της παρτίδας',
+    yourAccount: 'Ο λογαριασμός σου',
     signOut: 'Αποσύνδεση',
+    today: 'σήμερα',
+    yesterday: 'χθες',
     emailConfirm: 'Επιβεβαίωση',
     memberSince: 'Μέλος από',
   },
 
   stats: {
+    title: 'Τα στατιστικά μου',
+    noGame: 'Καμία βαθμολογημένη παρτίδα ακόμη',
+    noGameHint: 'Παίξε μερικές παρτίδες με έναν φίλο και τα στατιστικά θα εμφανιστούν εδώ.',
+    days30: '30 ημέρες',
+    year1: '1 έτος',
+    all: 'Όλα',
+    allGames: 'Όλες οι παρτίδες',
+    asWhite: 'Με τα λευκά',
+    asBlack: 'Με τα μαύρα',
+    gamesCount: '{n} παρτίδες',
+    weakSpot: 'Το αδύναμο σημείο σου:',
+    byOpening: 'Ανά άνοιγμα',
+    bySpeed: 'Ανά χρόνο σκέψης',
+    howGamesEnd: 'Πώς τελειώνουν οι παρτίδες σου',
     endings: {
       checkmate: 'Ματ',
     },
@@ -846,9 +951,21 @@ export const el: Traduction = {
   },
 
   chemin: {
+    topRank: 'ο υψηλότερος βαθμός',
     tierUnknown: 'Η βαθμίδα σου',
+    whatCostsPoints: 'Τι σου κοστίζει βαθμούς',
+    noLevelTitle: 'Σε ποιο επίπεδο είσαι;',
+    takeTest: 'Κάνε το τεστ επιπέδου',
+    nextStep: 'Επόμενο βήμα · κεφάλαιο {n} από {total}',
+    chaptersAria: 'Κεφάλαιο {n} από {total}',
+    duelAgainst: 'Μονομαχία: {adversaire}',
+    continue: 'Συνέχεια',
     daily: 'Πρόκληση της ημέρας',
+    dailyTodo: 'Για σήμερα',
     streak: 'Σερί',
+    days: '{n} ημέρες',
+    alsoForYou: 'Επίσης για σένα',
+    reviewLastGame: 'Δες ξανά την τελευταία παρτίδα',
   },
 
   auth: {
@@ -907,6 +1024,7 @@ export const el: Traduction = {
 
   lessonExtra: {
     showMe: 'Δείξε μου',
+    carryOn: 'Συνέχεια',
   },
 
   draw: {
@@ -917,13 +1035,41 @@ export const el: Traduction = {
 
   arena: {
     soloTitle: 'Τουρνουά με τον υπολογιστή',
+    howMany: 'Πόσοι αντίπαλοι',
+    opponentsCount: '{n} αντίπαλοι',
+    theirStrength: 'Η δύναμή τους',
+    level: 'Επίπεδο',
+    roundOf: 'Γύρος {n} από {total}',
+    newTournament: 'Νέο τουρνουά',
+    standings: 'Κατάταξη',
+    round: 'Γύρος {n}',
+    back: '← Πίσω στα τουρνουά',
+    variedStrengths: 'Διάφορες δυνάμεις',
+    sameLevel: 'Όλοι στο ίδιο επίπεδο',
+    yourTournament: 'Το τουρνουά σου',
+    youWin: 'Κερδίζεις το τουρνουά.',
+    abandon: 'Εγκατάλειψη τουρνουά',
+    playThisGame: 'Παίξε αυτή την παρτίδα',
   },
 
   studies: {
     share: 'Μοιράσου',
   },
 
+  tournament: {
+    allArenas: 'Όλες οι αρένες',
+    nobodyRegistered: 'Καμία εγγραφή ακόμη.',
+    signIn: 'Σύνδεση',
+    startsAt: 'Αρχίζει στις {heure}.',
+  },
+
   watch: {
+    join: 'συμμετοχή',
+    intro:
+      'Παρτίδες σε εξέλιξη, παρτίδες που ψάχνουν αντίπαλο και όσες παίζουν οι φίλοι σου με τον υπολογιστή.',
+    noFriendPlaying: 'Κανένας φίλος σου δεν παίζει τώρα',
+    seeAllGames: 'Δες όλες τις παρτίδες',
+    nobodyPlaying: 'Κανείς δεν παίζει τώρα',
     seeWhoPlays: 'Δες ποιοι παίζουν',
   },
 
@@ -1022,7 +1168,9 @@ export const el: Traduction = {
 
   niveaux: {
     debutant: 'Αρχάριος',
+    club: 'Σύλλογος',
     confirme: 'Προχωρημένος',
+    fort: 'Ισχυροί',
   },
 
   arbitrage: {
@@ -1143,6 +1291,7 @@ export const el: Traduction = {
   admin: {
     title: 'Διαχείριση',
     tabTools: 'Εργαλεία',
+    halfMovesGames: '{n} παρτίδες',
     announceSend: 'Αποστολή',
     notFound: 'Αυτή η σελίδα δεν υπάρχει',
     modeComputer: 'Με τον υπολογιστή',
@@ -1152,10 +1301,12 @@ export const el: Traduction = {
     puzzles: 'Προβλήματα',
     statusCheckmate: 'Ματ',
     filterOnline: 'Σε σύνδεση',
+    gamesCount: '{n} παρτίδες',
     password: 'Κωδικός',
     onlineMeasure: 'Σε σύνδεση',
     white: 'Λευκά',
     black: 'Μαύρα',
+    deleteGame: 'Διαγραφή παρτίδας',
   },
 
   parts: {

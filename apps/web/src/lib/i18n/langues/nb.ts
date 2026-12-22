@@ -262,6 +262,7 @@ export const nb: Traduction = {
   },
 
   friendGame: {
+    title: 'Spill mot noen',
     timeControl: 'Betenkningstid',
     yourColour: 'Fargen din',
     colourRandom: 'Tilfeldig',
@@ -270,6 +271,7 @@ export const nb: Traduction = {
     ratedLabel: 'Ratet parti',
     rated: 'Ratet',
     copyFailed: 'Kunne ikke kopiere',
+    challengeSent: 'Utfordring sendt til {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const nb: Traduction = {
     yourUsernameOn: 'navnet ditt på {service}',
     vsComputer: 'Mot datamaskinen',
     vsSomeone: 'Mot noen',
+    won: 'Vunnet',
+    lost: 'Tapt',
+    title: 'Partiene dine',
+    versus: 'mot {nom}',
+    someOpponent: 'en motstander',
+    level: '· nivå {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const nb: Traduction = {
     download: 'Last ned appen',
     upToDate: 'Oppdatert',
     update: 'Oppdater',
+  },
+
+  leaderboard: {
+    unavailable: 'Rangeringen er ikke tilgjengelig',
+    empty: 'Ingen på rangeringen ennå',
+    gamesAndWinRate: '{n} partier · {taux} % seire',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const nb: Traduction = {
     yourMove: 'Ditt trekk',
   },
 
+  ia: {
+    customAdd: 'Legg til',
+  },
+
   commentary: {
     best: 'best',
     resumeShort: 'Fortsett',
@@ -505,8 +523,13 @@ export const nb: Traduction = {
     title: 'Trinnet ditt',
   },
 
+  principles: {
+    allPhases: 'Alt',
+  },
+
   elo: {
     title: 'Elo-kalkulator',
+    yourGames: 'Partiene dine',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const nb: Traduction = {
     next: 'Neste oppgave',
     showSolution: 'Vis løsningen',
     themes: 'Temaer',
+    streak: 'Rekke',
     loadFailed: 'Kunne ikke laste en oppgave.',
     noneAvailable: 'Ingen oppgave tilgjengelig',
     onlyOne: 'Finn det beste trekket. Det er bare ett.',
@@ -573,8 +597,24 @@ export const nb: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} dager igjen',
     title: 'Korrespondanse',
+    hint: 'Et trekk når du kan. Ingen venter foran en skjerm.',
+    needsAccount: 'Fjernsjakk krever en konto',
+    noGame: 'Ingen partier. Start et med noen fra kontaktene dine.',
     newGame: 'Nytt parti',
+    playSomeone: 'Spill mot noen',
+    yourTurnIn: 'Din tur: {temps}',
+    waiting: 'Venter',
+    overdue: 'fristen er ute',
+    hoursLeft: '{n} t igjen',
+    resignConfirm: 'Vil du gi opp dette partiet?',
+    versus: 'mot {nom}',
+    gameOver: 'Partiet er over: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} dager',
   },
 
   errors: {
@@ -587,25 +627,95 @@ export const nb: Traduction = {
   openings: {
     movesCount: '{n} trekk',
     movesCountOne: '{n} trekk',
+    gamesCount: '{n} partier',
     title: 'Åpninger',
     whiteWins: 'Hvit',
     blackWins: 'Svart',
+    unlisted:
+      'Denne stillingen finnes ikke i katalogen. Spill et kjent trekk eller velg en åpning.',
+    continuations: 'Teoretiske fortsettelser',
+    searchOpening: 'Søk etter en åpning eller ECO-kode…',
+    searchTitle: 'Søk etter en åpning',
     bandBeginner: 'Nybegynner',
+    bandClub: 'Klubb',
+    bandStrong: 'Sterk',
+    whatIsPlayed: 'Hva som spilles her',
+  },
+
+  career: {
+    tag: 'Karrieremodus',
+    needsAccount: 'Karrieren husker hvor du er.',
+    finished: 'Karrieren er fullført.',
+    starsTitle: 'Stjerner fra alle kapitler',
+    badgesTitle: 'Oppnådde prestasjoner',
+    reviewLesson: 'Gå gjennom leksjonen igjen',
+    playAnyway: 'Spill likevel',
+    comingUp: 'kommer snart',
+    chapterOf: 'Kapittel {n} av {total}',
   },
 
   friends: {
+    requestSent: 'Forespørsel sendt til {pseudo}.',
+    title: 'Vennene mine',
+    hint: 'Legg til dem du spiller med, og start et parti med ett klikk.',
+    needsAccount: 'Kontakter krever en konto',
+    challengeSent: 'Utfordring sendt til {pseudo}.',
+    inviteTitle: 'Inviter noen som ikke er her ennå',
+    inviteHint: 'Send denne lenken. Når kontoen er opprettet, er dere venner med en gang.',
     manyRequests: 'Venneforespørsler: {n}',
+    accept: 'Godta',
     decline: 'Avslå',
+    searchPlaceholder: 'Brukernavn…',
+    searchAria: 'Søk etter en spiller',
+    nobodyNamed: 'Ingen med det navnet. Send heller invitasjonslenken.',
+    add: 'Legg til',
+    myBook: 'Kontaktene mine',
     timeControl: 'Betenkningstid',
+    challengeSomeone: 'Utfordre {pseudo}',
     play: 'Spill',
+    remove: 'Fjern {pseudo}',
+    pendingGames: 'Ventende partier',
+    join: 'Bli med',
+    deleteGame: 'Slett dette partiet',
+    expiresIn: 'utløper om {temps}',
     online: 'På nett',
+    offline: 'Frakoblet',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · høyest {record}',
     statistics: 'Statistikk',
+    memberSinceDate: 'Medlem siden {date}',
+    seeLeaderboard: 'Se rangeringen',
+    yourRatings: 'Ratingene dine',
+    detailedStats: 'Detaljert statistikk',
+    noRatedGame: 'Ingen ratede partier',
+    challengeFriend: 'Utfordre en venn',
+    ratingHistoryTitle: 'Utviklingen i ratingen',
     recentGames: 'Siste partier',
+    analyseThisGame: 'Analyser dette partiet',
+    yourAccount: 'Kontoen din',
     signOut: 'Logg ut',
+    today: 'i dag',
+    yesterday: 'i går',
     emailConfirm: 'Bekreft',
+  },
+
+  stats: {
+    title: 'Statistikken min',
+    noGame: 'Ingen ratede partier ennå',
+    noGameHint: 'Spill noen partier mot en venn, så vises statistikken din her.',
+    days30: '30 dager',
+    year1: '1 år',
+    all: 'Alt',
+    allGames: 'Alle partier',
+    asWhite: 'Med hvit',
+    asBlack: 'Med svart',
+    gamesCount: '{n} partier',
+    weakSpot: 'Det svake punktet ditt:',
+    byOpening: 'Etter åpning',
+    bySpeed: 'Etter betenkningstid',
+    howGamesEnd: 'Hvordan partiene dine ender',
   },
 
   notifications: {
@@ -718,8 +828,21 @@ export const nb: Traduction = {
   },
 
   chemin: {
+    topRank: 'den høyeste rangen',
     tierUnknown: 'Trinnet ditt',
+    whatCostsPoints: 'Det som koster deg poeng',
+    noLevelTitle: 'Hvor står du?',
+    takeTest: 'Ta nivåtesten',
+    nextStep: 'Neste steg · kapittel {n} av {total}',
+    chaptersAria: 'Kapittel {n} av {total}',
+    duelAgainst: 'Duell mot {adversaire}',
+    continue: 'Fortsett',
     daily: 'Dagens utfordring',
+    dailyTodo: 'Å gjøre',
+    streak: 'Rekke',
+    days: '{n} dager',
+    alsoForYou: 'Også for deg',
+    reviewLastGame: 'Gå gjennom det siste partiet ditt',
   },
 
   auth: {
@@ -768,6 +891,10 @@ export const nb: Traduction = {
     trapResume: 'Fortsett',
   },
 
+  lessonExtra: {
+    carryOn: 'Fortsett',
+  },
+
   draw: {
     title: 'Loddtrekning',
     white: 'Hvit',
@@ -776,13 +903,41 @@ export const nb: Traduction = {
 
   arena: {
     soloTitle: 'Turnering mot datamaskinen',
+    howMany: 'Hvor mange motstandere',
+    opponentsCount: '{n} motstandere',
+    theirStrength: 'Styrken deres',
+    level: 'Nivå',
+    roundOf: 'Runde {n} av {total}',
+    newTournament: 'Ny turnering',
+    standings: 'Stilling',
+    round: 'Runde {n}',
+    back: '← Tilbake til turneringene',
+    variedStrengths: 'Ulik styrke',
+    sameLevel: 'Alle på samme nivå',
+    yourTournament: 'Turneringen din',
+    youWin: 'Du vinner turneringen.',
+    abandon: 'Forlat denne turneringen',
+    playThisGame: 'Spill dette partiet',
   },
 
   studies: {
     share: 'Del',
   },
 
+  tournament: {
+    allArenas: 'Alle arenaer',
+    nobodyRegistered: 'Ingen påmeldt ennå.',
+    signIn: 'Logg inn',
+    startsAt: 'Starter kl. {heure}.',
+  },
+
   watch: {
+    join: 'bli med',
+    intro:
+      'Pågående partier, partier som søker motstander, og det vennene dine spiller mot datamaskinen.',
+    noFriendPlaying: 'Ingen av vennene dine spiller nå',
+    seeAllGames: 'Se alle partier',
+    nobodyPlaying: 'Ingen spiller nå',
     seeWhoPlays: 'Se hvem som spiller',
   },
 
@@ -853,7 +1008,9 @@ export const nb: Traduction = {
 
   niveaux: {
     debutant: 'Nybegynner',
+    club: 'Klubb',
     confirme: 'Avansert',
+    fort: 'Sterk',
   },
 
   arbitrage: {
@@ -969,6 +1126,7 @@ export const nb: Traduction = {
   admin: {
     title: 'Administrasjon',
     tabTools: 'Verktøy',
+    halfMovesGames: '{n} partier',
     announceSend: 'Send',
     notFound: 'Denne siden finnes ikke',
     modeComputer: 'Mot datamaskinen',
@@ -977,10 +1135,12 @@ export const nb: Traduction = {
     paceClassical: 'Klassisk',
     puzzles: 'Sjakkoppgaver',
     filterOnline: 'På nett',
+    gamesCount: '{n} partier',
     password: 'Passord',
     onlineMeasure: 'På nett',
     white: 'Hvit',
     black: 'Svart',
+    deleteGame: 'Slett dette partiet',
   },
 
   common: {

@@ -288,6 +288,7 @@ export const ar: Traduction = {
   },
 
   friendGame: {
+    title: 'العب ضد شخص',
     timeControl: 'التوقيت',
     yourColour: 'لونك',
     colourRandom: 'عشوائي',
@@ -296,6 +297,7 @@ export const ar: Traduction = {
     ratedLabel: 'مباراة مصنّفة',
     rated: 'مصنّفة',
     copyFailed: 'تعذّر النسخ',
+    challengeSent: 'أُرسل التحدي إلى {pseudo}.',
   },
 
   next: {
@@ -342,6 +344,12 @@ export const ar: Traduction = {
     yourUsernameOn: 'اسمك على {service}',
     vsComputer: 'ضد الحاسوب',
     vsSomeone: 'ضد شخص',
+    won: 'فوز',
+    lost: 'خسارة',
+    title: 'مبارياتك',
+    versus: 'ضد {nom}',
+    someOpponent: 'خصم مجهول',
+    level: '· المستوى {n}',
   },
 
   guided2: {
@@ -361,6 +369,12 @@ export const ar: Traduction = {
     download: 'تنزيل التطبيق',
     upToDate: 'محدَّث',
     update: 'تحديث',
+  },
+
+  leaderboard: {
+    unavailable: 'الترتيب غير متاح',
+    empty: 'لا أحد في الترتيب بعد',
+    gamesAndWinRate: 'المباريات: {n} · الفوز: {taux}%',
   },
 
   game: {
@@ -494,6 +508,10 @@ export const ar: Traduction = {
     stopSpeaking: 'أوقف القراءة',
   },
 
+  ia: {
+    customAdd: 'إضافة',
+  },
+
   commentary: {
     best: 'الأفضل',
     resumeShort: 'تابِع',
@@ -585,8 +603,13 @@ export const ar: Traduction = {
     title: 'مرحلتك',
   },
 
+  principles: {
+    allPhases: 'الكل',
+  },
+
   elo: {
     title: 'حاسبة إيلو',
+    yourGames: 'مبارياتك',
   },
 
   listen: {
@@ -664,8 +687,24 @@ export const ar: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'الأيام المتبقية: {n}',
     title: 'مراسلة',
+    hint: 'نقلة متى استطعت. لا أحد ينتظر أمام الشاشة.',
+    needsAccount: 'تتطلب المراسلة حسابًا',
+    noGame: 'لا مباريات. ابدأ واحدة مع أحد جهات اتصالك.',
     newGame: 'مباراة جديدة',
+    playSomeone: 'العب ضد شخص',
+    yourTurnIn: 'دورك: {temps}',
+    waiting: 'في الانتظار',
+    overdue: 'انتهت المهلة',
+    hoursLeft: 'الساعات المتبقية: {n}',
+    resignConfirm: 'هل تنسحب من هذه المباراة؟',
+    versus: 'ضد {nom}',
+    gameOver: 'انتهت المباراة: {resultat}.',
+  },
+
+  streak: {
+    days: 'الأيام: {n}',
   },
 
   errors: {
@@ -678,6 +717,7 @@ export const ar: Traduction = {
   openings: {
     movesCount: 'النقلات: {n}',
     movesCountOne: 'النقلات: {n}',
+    gamesCount: 'المباريات: {n}',
     title: 'الافتتاحيات',
     subtitle: '3810 افتتاحيات مسجَّلة، مشروحة وقابلة للّعب.',
     explorer: 'المستكشف',
@@ -689,21 +729,61 @@ export const ar: Traduction = {
     whiteWins: 'الأبيض',
     draws: 'تعادلات',
     blackWins: 'الأسود',
+    unlisted: 'هذا الوضع غير مفهرس. العب نقلة معروفة أو اختر افتتاحًا.',
+    continuations: 'تكملات نظرية',
+    searchOpening: 'ابحث عن افتتاح أو رمز ECO…',
+    searchTitle: 'البحث عن افتتاح',
     bandBeginner: 'مبتدئ',
+    bandClub: 'نادٍ',
+    bandStrong: 'قوي',
+    whatIsPlayed: 'ما يُلعب هنا',
     masterGames: 'مباريات الأساتذة',
   },
 
+  career: {
+    tag: 'وضع المسيرة',
+    needsAccount: 'تحفظ المسيرة مكانك.',
+    finished: 'اكتملت المسيرة.',
+    starsTitle: 'النجوم المكتسبة في كل الفصول',
+    badgesTitle: 'الإنجازات المفتوحة',
+    reviewLesson: 'مراجعة الدرس',
+    playAnyway: 'العب على أي حال',
+    comingUp: 'قريبًا',
+    chapterOf: 'الفصل {n} من {total}',
+  },
+
   friends: {
+    requestSent: 'أُرسل الطلب إلى {pseudo}.',
+    title: 'أصدقائي',
+    hint: 'أضف من تلعب معهم وابدأ مباراة بنقرة واحدة.',
+    needsAccount: 'تتطلب جهات الاتصال حسابًا',
+    challengeSent: 'أُرسل التحدي إلى {pseudo}.',
+    inviteTitle: 'ادعُ شخصًا ليس هنا بعد',
+    inviteHint: 'أرسل هذا الرابط. ما إن يُنشأ الحساب حتى تصبحا صديقين.',
     manyRequests: 'طلبات الصداقة: {n}',
+    accept: 'قبول',
     decline: 'ارفض',
+    searchPlaceholder: 'اسم المستخدم…',
+    searchAria: 'البحث عن لاعب',
+    nobodyNamed: 'لا أحد بهذا الاسم. أرسل رابط الدعوة بدلًا من ذلك.',
+    add: 'إضافة',
+    myBook: 'جهات اتصالي',
     timeControl: 'التوقيت',
+    challengeSomeone: 'تحدّي {pseudo}',
     play: 'العب',
+    remove: 'إزالة {pseudo}',
+    pendingGames: 'مباريات في الانتظار',
+    join: 'انضمام',
+    deleteGame: 'حذف هذه المباراة',
+    expiresIn: 'تنتهي خلال {temps}',
     online: 'متصل',
+    offline: 'غير متصل',
   },
 
   profile: {
     title: 'الملف الشخصي',
     rating: 'التصنيف',
+    eloAndPeak: 'إيلو {elo} · الأعلى {record}',
     provisional: 'مؤقّت',
     gamesPlayed: 'مباراة',
     winRate: 'الانتصارات',
@@ -712,13 +792,38 @@ export const ar: Traduction = {
     ratingHistory: 'تطوّر التصنيف',
     strengths: 'نقاط القوة',
     weaknesses: 'للتحسين',
+    memberSinceDate: 'عضو منذ {date}',
+    seeLeaderboard: 'عرض الترتيب',
+    yourRatings: 'تصنيفاتك',
+    detailedStats: 'إحصاءات مفصّلة',
+    noRatedGame: 'لا مباراة مصنّفة',
+    challengeFriend: 'تحدَّ صديقًا',
+    ratingHistoryTitle: 'تطوّر التصنيف',
     recentGames: 'المباريات الأخيرة',
+    analyseThisGame: 'تحليل هذه المباراة',
+    yourAccount: 'حسابك',
     signOut: 'تسجيل الخروج',
+    today: 'اليوم',
+    yesterday: 'أمس',
     emailConfirm: 'تأكيد',
     memberSince: 'عضو منذ',
   },
 
   stats: {
+    title: 'إحصاءاتي',
+    noGame: 'لا مباريات مصنّفة بعد',
+    noGameHint: 'العب بضع مباريات مع صديق وستظهر إحصاءاتك هنا.',
+    days30: '30 يومًا',
+    year1: 'سنة',
+    all: 'الكل',
+    allGames: 'كل المباريات',
+    asWhite: 'بالأبيض',
+    asBlack: 'بالأسود',
+    gamesCount: 'المباريات: {n}',
+    weakSpot: 'نقطة ضعفك:',
+    byOpening: 'حسب الافتتاح',
+    bySpeed: 'حسب الوقت',
+    howGamesEnd: 'كيف تنتهي مبارياتك',
     endings: {
       checkmate: 'كش مات',
     },
@@ -834,9 +939,21 @@ export const ar: Traduction = {
   },
 
   chemin: {
+    topRank: 'أعلى رتبة',
     tierUnknown: 'مرحلتك',
+    whatCostsPoints: 'ما يكلّفك النقاط',
+    noLevelTitle: 'ما مستواك؟',
+    takeTest: 'أجرِ اختبار المستوى',
+    nextStep: 'الخطوة التالية · الفصل {n} من {total}',
+    chaptersAria: 'الفصل {n} من {total}',
+    duelAgainst: 'مبارزة مع {adversaire}',
+    continue: 'متابعة',
     daily: 'تحدّي اليوم',
+    dailyTodo: 'للإنجاز',
     streak: 'سلسلة',
+    days: 'الأيام: {n}',
+    alsoForYou: 'لك أيضًا',
+    reviewLastGame: 'راجع مباراتك الأخيرة',
   },
 
   auth: {
@@ -895,6 +1012,7 @@ export const ar: Traduction = {
 
   lessonExtra: {
     showMe: 'أرِني',
+    carryOn: 'متابعة',
   },
 
   draw: {
@@ -905,13 +1023,40 @@ export const ar: Traduction = {
 
   arena: {
     soloTitle: 'بطولة ضد الحاسوب',
+    howMany: 'عدد الخصوم',
+    opponentsCount: 'الخصوم: {n}',
+    theirStrength: 'قوتهم',
+    level: 'المستوى',
+    roundOf: 'الجولة {n} من {total}',
+    newTournament: 'بطولة جديدة',
+    standings: 'الترتيب',
+    round: 'الجولة {n}',
+    back: '→ العودة إلى البطولات',
+    variedStrengths: 'قوى متنوعة',
+    sameLevel: 'الجميع في المستوى نفسه',
+    yourTournament: 'بطولتك',
+    youWin: 'فزت بالبطولة.',
+    abandon: 'الانسحاب من هذه البطولة',
+    playThisGame: 'العب هذه المباراة',
   },
 
   studies: {
     share: 'مشاركة',
   },
 
+  tournament: {
+    allArenas: 'كل الساحات',
+    nobodyRegistered: 'لم يسجّل أحد بعد.',
+    signIn: 'تسجيل الدخول',
+    startsAt: 'تبدأ الساعة {heure}.',
+  },
+
   watch: {
+    join: 'انضمام',
+    intro: 'المباريات الجارية، والتي تبحث عن خصم، وما يلعبه أصدقاؤك ضد الحاسوب.',
+    noFriendPlaying: 'لا أحد من أصدقائك يلعب الآن',
+    seeAllGames: 'عرض كل المباريات',
+    nobodyPlaying: 'لا أحد يلعب الآن',
     seeWhoPlays: 'شاهد من يلعب',
   },
 
@@ -1010,7 +1155,9 @@ export const ar: Traduction = {
 
   niveaux: {
     debutant: 'مبتدئ',
+    club: 'نادٍ',
     confirme: 'متقدّم',
+    fort: 'قوي',
   },
 
   arbitrage: {
@@ -1131,6 +1278,7 @@ export const ar: Traduction = {
   admin: {
     title: 'الإدارة',
     tabTools: 'الأدوات',
+    halfMovesGames: 'المباريات: {n}',
     announceSend: 'إرسال',
     notFound: 'هذه الصفحة غير موجودة',
     modeComputer: 'ضد الحاسوب',
@@ -1140,10 +1288,12 @@ export const ar: Traduction = {
     puzzles: 'الألغاز',
     statusCheckmate: 'كش مات',
     filterOnline: 'متصل',
+    gamesCount: 'المباريات: {n}',
     password: 'كلمة السر',
     onlineMeasure: 'متصل',
     white: 'الأبيض',
     black: 'الأسود',
+    deleteGame: 'حذف هذه المباراة',
   },
 
   parts: {

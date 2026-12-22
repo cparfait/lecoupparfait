@@ -264,6 +264,7 @@ export const fi: Traduction = {
   },
 
   friendGame: {
+    title: 'Pelaa jotakuta vastaan',
     timeControl: 'Miettimisaika',
     yourColour: 'Värisi',
     colourRandom: 'Satunnainen',
@@ -272,6 +273,7 @@ export const fi: Traduction = {
     ratedLabel: 'Pisteytetty peli',
     rated: 'Pisteytetty',
     copyFailed: 'Kopiointi ei onnistunut',
+    challengeSent: 'Haaste lähetetty: {pseudo}.',
   },
 
   next: {
@@ -319,6 +321,12 @@ export const fi: Traduction = {
     yourUsernameOn: 'nimesi palvelussa {service}',
     vsComputer: 'Tietokonetta vastaan',
     vsSomeone: 'Toista pelaajaa vastaan',
+    won: 'Voitto',
+    lost: 'Tappio',
+    title: 'Pelisi',
+    versus: 'vastustaja: {nom}',
+    someOpponent: 'tuntematon',
+    level: '· taso {n}',
   },
 
   guided2: {
@@ -338,6 +346,12 @@ export const fi: Traduction = {
     download: 'Lataa sovellus',
     upToDate: 'Ajan tasalla',
     update: 'Päivitä',
+  },
+
+  leaderboard: {
+    unavailable: 'Tulostaulu ei ole käytettävissä',
+    empty: 'Tulostaululla ei ole vielä ketään',
+    gamesAndWinRate: '{n} peliä · {taux} % voittoja',
   },
 
   game: {
@@ -442,6 +456,10 @@ export const fi: Traduction = {
     yourMove: 'Sinun siirtosi',
   },
 
+  ia: {
+    customAdd: 'Lisää',
+  },
+
   commentary: {
     best: 'paras',
     resumeShort: 'Jatka',
@@ -509,8 +527,13 @@ export const fi: Traduction = {
     title: 'Tasosi',
   },
 
+  principles: {
+    allPhases: 'Kaikki',
+  },
+
   elo: {
     title: 'Elo-laskuri',
+    yourGames: 'Pelisi',
   },
 
   listen: {
@@ -525,6 +548,7 @@ export const fi: Traduction = {
     next: 'Seuraava tehtävä',
     showSolution: 'Näytä ratkaisu',
     themes: 'Teemat',
+    streak: 'Putki',
     loadFailed: 'Tehtävää ei voitu ladata.',
     noneAvailable: 'Ei tehtäviä saatavilla',
     onlyOne: 'Etsi paras siirto. Niitä on vain yksi.',
@@ -577,8 +601,24 @@ export const fi: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} päivää jäljellä',
     title: 'Kirjeshakki',
+    hint: 'Siirto silloin kun ehdit. Kukaan ei odota ruudun ääressä.',
+    needsAccount: 'Kirjeshakki vaatii tilin',
+    noGame: 'Ei pelejä. Aloita yksi jonkun yhteystietosi kanssa.',
     newGame: 'Uusi peli',
+    playSomeone: 'Pelaa jotakuta vastaan',
+    yourTurnIn: 'Sinun vuorosi: {temps}',
+    waiting: 'Odottaa',
+    overdue: 'aika umpeutui',
+    hoursLeft: '{n} h jäljellä',
+    resignConfirm: 'Luovutatko tämän pelin?',
+    versus: 'vastustaja: {nom}',
+    gameOver: 'Peli päättyi: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} päivää',
   },
 
   errors: {
@@ -591,25 +631,94 @@ export const fi: Traduction = {
   openings: {
     movesCount: '{n} siirtoa',
     movesCountOne: '{n} siirto',
+    gamesCount: '{n} peliä',
     title: 'Avaukset',
     whiteWins: 'Valkea',
     blackWins: 'Musta',
+    unlisted: 'Tätä asemaa ei ole luettelossa. Pelaa tunnettu siirto tai valitse avaus.',
+    continuations: 'Teorian jatkot',
+    searchOpening: 'Etsi avausta tai ECO-koodia…',
+    searchTitle: 'Etsi avausta',
     bandBeginner: 'Aloittelija',
+    bandClub: 'Kerho',
+    bandStrong: 'Vahva',
+    whatIsPlayed: 'Mitä täällä pelataan',
+  },
+
+  career: {
+    tag: 'Uratila',
+    needsAccount: 'Ura muistaa, missä olet.',
+    finished: 'Ura suoritettu.',
+    starsTitle: 'Kaikista luvuista ansaitut tähdet',
+    badgesTitle: 'Avatut saavutukset',
+    reviewLesson: 'Kertaa oppitunti',
+    playAnyway: 'Pelaa silti',
+    comingUp: 'tulossa',
+    chapterOf: 'Luku {n}/{total}',
   },
 
   friends: {
+    requestSent: 'Pyyntö lähetetty: {pseudo}.',
+    title: 'Ystäväni',
+    hint: 'Lisää pelikaverisi ja aloita peli yhdellä napsautuksella.',
+    needsAccount: 'Yhteystiedot vaativat tilin',
+    challengeSent: 'Haaste lähetetty: {pseudo}.',
+    inviteTitle: 'Kutsu joku, joka ei ole vielä täällä',
+    inviteHint: 'Lähetä tämä linkki. Kun tili on luotu, olette heti ystäviä.',
     manyRequests: 'Kaveripyyntöjä: {n}',
+    accept: 'Hyväksy',
     decline: 'Hylkää',
+    searchPlaceholder: 'Käyttäjänimi…',
+    searchAria: 'Etsi pelaajaa',
+    nobodyNamed: 'Ei ketään tällä nimellä. Lähetä mieluummin kutsulinkki.',
+    add: 'Lisää',
+    myBook: 'Yhteystietoni',
     timeControl: 'Miettimisaika',
+    challengeSomeone: 'Haasta {pseudo}',
     play: 'Pelaa',
+    remove: 'Poista {pseudo}',
+    pendingGames: 'Odottavat pelit',
+    join: 'Liity',
+    deleteGame: 'Poista tämä peli',
+    expiresIn: 'vanhenee: {temps}',
     online: 'Paikalla',
+    offline: 'Poissa',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · huippu {record}',
     statistics: 'Tilastot',
+    memberSinceDate: 'Jäsen alkaen {date}',
+    seeLeaderboard: 'Katso tulostaulu',
+    yourRatings: 'Vahvuuslukusi',
+    detailedStats: 'Tarkat tilastot',
+    noRatedGame: 'Ei pisteytettyjä pelejä',
+    challengeFriend: 'Haasta ystävä',
+    ratingHistoryTitle: 'Vahvuusluvun kehitys',
     recentGames: 'Viimeisimmät pelit',
+    analyseThisGame: 'Analysoi tämä peli',
+    yourAccount: 'Tilisi',
     signOut: 'Kirjaudu ulos',
+    today: 'tänään',
+    yesterday: 'eilen',
     emailConfirm: 'Vahvista',
+  },
+
+  stats: {
+    title: 'Tilastoni',
+    noGame: 'Ei vielä pisteytettyjä pelejä',
+    noGameHint: 'Pelaa muutama peli ystävää vastaan, niin tilastosi näkyvät täällä.',
+    days30: '30 päivää',
+    year1: '1 vuosi',
+    all: 'Kaikki',
+    allGames: 'Kaikki pelit',
+    asWhite: 'Valkeilla',
+    asBlack: 'Mustilla',
+    gamesCount: '{n} peliä',
+    weakSpot: 'Heikko kohtasi:',
+    byOpening: 'Avauksen mukaan',
+    bySpeed: 'Miettimisajan mukaan',
+    howGamesEnd: 'Miten pelisi päättyvät',
   },
 
   notifications: {
@@ -720,8 +829,21 @@ export const fi: Traduction = {
   },
 
   chemin: {
+    topRank: 'korkein arvo',
     tierUnknown: 'Tasosi',
+    whatCostsPoints: 'Mikä maksaa sinulle pisteitä',
+    noLevelTitle: 'Mikä on tasosi?',
+    takeTest: 'Tee tasotesti',
+    nextStep: 'Seuraava askel · luku {n}/{total}',
+    chaptersAria: 'Luku {n}/{total}',
+    duelAgainst: 'Kaksintaistelu: {adversaire}',
+    continue: 'Jatka',
     daily: 'Päivän haaste',
+    dailyTodo: 'Tekemättä',
+    streak: 'Putki',
+    days: '{n} päivää',
+    alsoForYou: 'Sinulle myös',
+    reviewLastGame: 'Käy läpi viimeisin pelisi',
   },
 
   auth: {
@@ -770,6 +892,10 @@ export const fi: Traduction = {
     trapResume: 'Jatka',
   },
 
+  lessonExtra: {
+    carryOn: 'Jatka',
+  },
+
   draw: {
     title: 'Arvonta',
     white: 'Valkea',
@@ -778,13 +904,41 @@ export const fi: Traduction = {
 
   arena: {
     soloTitle: 'Turnaus tietokonetta vastaan',
+    howMany: 'Montako vastustajaa',
+    opponentsCount: '{n} vastustajaa',
+    theirStrength: 'Heidän vahvuutensa',
+    level: 'Taso',
+    roundOf: 'Kierros {n}/{total}',
+    newTournament: 'Uusi turnaus',
+    standings: 'Sarjataulukko',
+    round: 'Kierros {n}',
+    back: '← Takaisin turnauksiin',
+    variedStrengths: 'Vaihteleva vahvuus',
+    sameLevel: 'Kaikki samalla tasolla',
+    yourTournament: 'Turnauksesi',
+    youWin: 'Voitat turnauksen.',
+    abandon: 'Jätä tämä turnaus',
+    playThisGame: 'Pelaa tämä peli',
   },
 
   studies: {
     share: 'Jaa',
   },
 
+  tournament: {
+    allArenas: 'Kaikki areenat',
+    nobodyRegistered: 'Kukaan ei ole vielä ilmoittautunut.',
+    signIn: 'Kirjaudu',
+    startsAt: 'Alkaa klo {heure}.',
+  },
+
   watch: {
+    join: 'liity',
+    intro:
+      'Käynnissä olevat pelit, vastustajaa etsivät pelit ja ystäviesi pelit tietokonetta vastaan.',
+    noFriendPlaying: 'Kukaan ystävistäsi ei pelaa nyt',
+    seeAllGames: 'Katso kaikki pelit',
+    nobodyPlaying: 'Kukaan ei pelaa nyt',
     seeWhoPlays: 'Katso, ketkä pelaavat',
   },
 
@@ -855,7 +1009,9 @@ export const fi: Traduction = {
 
   niveaux: {
     debutant: 'Aloittelija',
+    club: 'Kerho',
     confirme: 'Edistynyt',
+    fort: 'Vahva',
   },
 
   arbitrage: {
@@ -971,6 +1127,7 @@ export const fi: Traduction = {
   admin: {
     title: 'Ylläpito',
     tabTools: 'Työkalut',
+    halfMovesGames: '{n} peliä',
     announceSend: 'Lähetä',
     notFound: 'Tätä sivua ei ole',
     modeComputer: 'Tietokonetta vastaan',
@@ -979,10 +1136,12 @@ export const fi: Traduction = {
     paceClassical: 'Klassinen',
     puzzles: 'Tehtävät',
     filterOnline: 'Paikalla',
+    gamesCount: '{n} peliä',
     password: 'Salasana',
     onlineMeasure: 'Paikalla',
     white: 'Valkea',
     black: 'Musta',
+    deleteGame: 'Poista tämä peli',
   },
 
   common: {

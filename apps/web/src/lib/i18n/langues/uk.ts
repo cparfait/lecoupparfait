@@ -287,6 +287,7 @@ export const uk: Traduction = {
   },
 
   friendGame: {
+    title: 'Зіграти з кимось',
     timeControl: 'Контроль часу',
     yourColour: 'Твій колір',
     colourRandom: 'Випадково',
@@ -295,6 +296,7 @@ export const uk: Traduction = {
     ratedLabel: 'Рейтингова партія',
     rated: 'Рейтингова',
     copyFailed: 'Не вдалося скопіювати',
+    challengeSent: 'Виклик надіслано: {pseudo}.',
   },
 
   next: {
@@ -341,6 +343,12 @@ export const uk: Traduction = {
     yourUsernameOn: "твоє ім'я на {service}",
     vsComputer: 'Проти комп’ютера',
     vsSomeone: 'Проти людини',
+    won: 'Перемога',
+    lost: 'Поразка',
+    title: 'Твої партії',
+    versus: 'суперник: {nom}',
+    someOpponent: 'невідомий',
+    level: '· рівень {n}',
   },
 
   guided2: {
@@ -360,6 +368,12 @@ export const uk: Traduction = {
     download: 'Завантажити застосунок',
     upToDate: 'Оновлено',
     update: 'Оновити',
+  },
+
+  leaderboard: {
+    unavailable: 'Таблиця недоступна',
+    empty: 'У таблиці поки нікого немає',
+    gamesAndWinRate: 'Партій: {n} · перемог: {taux} %',
   },
 
   game: {
@@ -494,6 +508,10 @@ export const uk: Traduction = {
     stopSpeaking: 'Зупинити читання',
   },
 
+  ia: {
+    customAdd: 'Додати',
+  },
+
   commentary: {
     best: 'найкращий',
     resumeShort: 'Продовжити',
@@ -586,8 +604,13 @@ export const uk: Traduction = {
     title: 'Твій щабель',
   },
 
+  principles: {
+    allPhases: 'Усе',
+  },
+
   elo: {
     title: 'Калькулятор Ело',
+    yourGames: 'Твої партії',
   },
 
   listen: {
@@ -665,8 +688,24 @@ export const uk: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'залишилося днів: {n}',
     title: 'За листуванням',
+    hint: 'Хід, коли зручно. Ніхто не чекає біля екрана.',
+    needsAccount: 'Для гри листуванням потрібен обліковий запис',
+    noGame: 'Партій немає. Почни з кимось із контактів.',
     newGame: 'Нова партія',
+    playSomeone: 'Зіграти з кимось',
+    yourTurnIn: 'Твій хід: {temps}',
+    waiting: 'Очікування',
+    overdue: 'термін минув',
+    hoursLeft: 'залишилося {n} год',
+    resignConfirm: 'Здати цю партію?',
+    versus: 'суперник: {nom}',
+    gameOver: 'Партію закінчено: {resultat}.',
+  },
+
+  streak: {
+    days: 'Днів: {n}',
   },
 
   errors: {
@@ -679,6 +718,7 @@ export const uk: Traduction = {
   openings: {
     movesCount: 'ходів: {n}',
     movesCountOne: 'ходів: {n}',
+    gamesCount: 'Партій: {n}',
     title: 'Дебюти',
     subtitle: '3810 дебютів у довіднику, з поясненнями та на дошці.',
     explorer: 'Оглядач',
@@ -690,21 +730,61 @@ export const uk: Traduction = {
     whiteWins: 'Білі',
     draws: 'Нічиї',
     blackWins: 'Чорні',
+    unlisted: 'Цієї позиції немає в каталозі. Зроби відомий хід або вибери дебют.',
+    continuations: 'Теоретичні продовження',
+    searchOpening: 'Знайти дебют або код ECO…',
+    searchTitle: 'Знайти дебют',
     bandBeginner: 'Початківець',
+    bandClub: 'Клуб',
+    bandStrong: 'Сильні',
+    whatIsPlayed: 'Що тут грають',
     masterGames: 'Партії майстрів',
   },
 
+  career: {
+    tag: "Режим кар'єри",
+    needsAccount: "Кар'єра пам'ятає, де ти.",
+    finished: "Кар'єру пройдено.",
+    starsTitle: 'Зірки за всі розділи',
+    badgesTitle: 'Відкриті досягнення',
+    reviewLesson: 'Повторити урок',
+    playAnyway: 'Усе одно грати',
+    comingUp: 'незабаром',
+    chapterOf: 'Розділ {n} з {total}',
+  },
+
   friends: {
+    requestSent: 'Запит надіслано: {pseudo}.',
+    title: 'Мої друзі',
+    hint: 'Додай тих, з ким граєш, і починай партію одним натисканням.',
+    needsAccount: 'Для контактів потрібен обліковий запис',
+    challengeSent: 'Виклик надіслано: {pseudo}.',
+    inviteTitle: 'Запросити того, кого тут ще немає',
+    inviteHint: 'Надішли це посилання. Після реєстрації ви одразу станете друзями.',
     manyRequests: 'Запити в друзі: {n}',
+    accept: 'Прийняти',
     decline: 'Відхилити',
+    searchPlaceholder: "Ім'я…",
+    searchAria: 'Знайти гравця',
+    nobodyNamed: "Нікого з таким ім'ям. Краще надішли посилання-запрошення.",
+    add: 'Додати',
+    myBook: 'Мої контакти',
     timeControl: 'Контроль часу',
+    challengeSomeone: 'Викликати: {pseudo}',
     play: 'Грати',
+    remove: 'Видалити: {pseudo}',
+    pendingGames: 'Партії в очікуванні',
+    join: 'Приєднатися',
+    deleteGame: 'Видалити цю партію',
+    expiresIn: 'спливає через {temps}',
     online: 'У мережі',
+    offline: 'Не в мережі',
   },
 
   profile: {
     title: 'Профіль',
     rating: 'Рейтинг',
+    eloAndPeak: 'Ело {elo} · максимум {record}',
     provisional: 'попередній',
     gamesPlayed: 'партій',
     winRate: 'Перемоги',
@@ -713,13 +793,38 @@ export const uk: Traduction = {
     ratingHistory: 'Динаміка рейтингу',
     strengths: 'Сильні сторони',
     weaknesses: 'Над чим працювати',
+    memberSinceDate: 'На сайті з {date}',
+    seeLeaderboard: 'Відкрити таблицю лідерів',
+    yourRatings: 'Твої рейтинги',
+    detailedStats: 'Докладна статистика',
+    noRatedGame: 'Немає рейтингових партій',
+    challengeFriend: 'Викликати друга',
+    ratingHistoryTitle: 'Динаміка рейтингу',
     recentGames: 'Останні партії',
+    analyseThisGame: 'Розібрати цю партію',
+    yourAccount: 'Твій обліковий запис',
     signOut: 'Вийти',
+    today: 'сьогодні',
+    yesterday: 'вчора',
     emailConfirm: 'Підтвердити',
     memberSince: 'З нами від',
   },
 
   stats: {
+    title: 'Моя статистика',
+    noGame: 'Рейтингових партій поки немає',
+    noGameHint: "Зіграй кілька партій із другом, і статистика з'явиться тут.",
+    days30: '30 днів',
+    year1: '1 рік',
+    all: 'Усе',
+    allGames: 'Усі партії',
+    asWhite: 'За білих',
+    asBlack: 'За чорних',
+    gamesCount: 'Партій: {n}',
+    weakSpot: 'Слабке місце:',
+    byOpening: 'За дебютами',
+    bySpeed: 'За контролем часу',
+    howGamesEnd: 'Чим закінчуються твої партії',
     endings: {
       checkmate: 'Мат',
     },
@@ -835,9 +940,21 @@ export const uk: Traduction = {
   },
 
   chemin: {
+    topRank: 'найвищий ранг',
     tierUnknown: 'Твій щабель',
+    whatCostsPoints: 'На чому ти втрачаєш очки',
+    noLevelTitle: 'Який у тебе рівень?',
+    takeTest: 'Пройти тест рівня',
+    nextStep: 'Наступний крок · розділ {n} з {total}',
+    chaptersAria: 'Розділ {n} з {total}',
+    duelAgainst: 'Поєдинок: {adversaire}',
+    continue: 'Продовжити',
     daily: 'Задача дня',
+    dailyTodo: 'Зробити',
     streak: 'Серія',
+    days: 'Днів: {n}',
+    alsoForYou: 'Ще для тебе',
+    reviewLastGame: 'Розібрати останню партію',
   },
 
   auth: {
@@ -896,6 +1013,7 @@ export const uk: Traduction = {
 
   lessonExtra: {
     showMe: 'Покажи мені',
+    carryOn: 'Продовжити',
   },
 
   draw: {
@@ -906,13 +1024,40 @@ export const uk: Traduction = {
 
   arena: {
     soloTitle: "Турнір із комп'ютером",
+    howMany: 'Скільки суперників',
+    opponentsCount: 'Суперників: {n}',
+    theirStrength: 'Їхня сила',
+    level: 'Рівень',
+    roundOf: 'Тур {n} з {total}',
+    newTournament: 'Новий турнір',
+    standings: 'Таблиця',
+    round: 'Тур {n}',
+    back: '← Назад до турнірів',
+    variedStrengths: 'Різна сила',
+    sameLevel: 'Усі одного рівня',
+    yourTournament: 'Твій турнір',
+    youWin: 'Ти виграєш турнір.',
+    abandon: 'Покинути турнір',
+    playThisGame: 'Зіграти цю партію',
   },
 
   studies: {
     share: 'Поділитися',
   },
 
+  tournament: {
+    allArenas: 'Усі арени',
+    nobodyRegistered: 'Ще ніхто не записався.',
+    signIn: 'Увійти',
+    startsAt: 'Початок о {heure}.',
+  },
+
   watch: {
+    join: 'приєднатися',
+    intro: "Поточні партії, партії в пошуку суперника та ігри друзів із комп'ютером.",
+    noFriendPlaying: 'Ніхто з друзів зараз не грає',
+    seeAllGames: 'Усі партії',
+    nobodyPlaying: 'Зараз ніхто не грає',
     seeWhoPlays: 'Хто зараз грає',
   },
 
@@ -1011,7 +1156,9 @@ export const uk: Traduction = {
 
   niveaux: {
     debutant: 'Початківець',
+    club: 'Клуб',
     confirme: 'Досвідчений',
+    fort: 'Сильні',
   },
 
   arbitrage: {
@@ -1132,6 +1279,7 @@ export const uk: Traduction = {
   admin: {
     title: 'Адміністрування',
     tabTools: 'Інструменти',
+    halfMovesGames: 'Партій: {n}',
     announceSend: 'Надіслати',
     notFound: 'Такої сторінки немає',
     modeComputer: 'Проти комп’ютера',
@@ -1141,10 +1289,12 @@ export const uk: Traduction = {
     puzzles: 'Задачі',
     statusCheckmate: 'Мат',
     filterOnline: 'У мережі',
+    gamesCount: 'Партій: {n}',
     password: 'Пароль',
     onlineMeasure: 'У мережі',
     white: 'Білі',
     black: 'Чорні',
+    deleteGame: 'Видалити цю партію',
   },
 
   parts: {

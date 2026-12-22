@@ -261,6 +261,7 @@ export const az: Traduction = {
   },
 
   friendGame: {
+    title: 'Kiminləsə oyna',
     timeControl: 'Vaxt nəzarəti',
     yourColour: 'Rəngin',
     colourRandom: 'Təsadüfi',
@@ -269,6 +270,7 @@ export const az: Traduction = {
     ratedLabel: 'Reytinqli partiya',
     rated: 'Reytinqli',
     copyFailed: 'Kopyalamaq alınmadı',
+    challengeSent: 'Çağırış göndərildi: {pseudo}.',
   },
 
   next: {
@@ -315,6 +317,12 @@ export const az: Traduction = {
     yourUsernameOn: '{service} adın',
     vsComputer: 'Kompüterə qarşı',
     vsSomeone: 'Kiməsə qarşı',
+    won: 'Qələbə',
+    lost: 'Məğlubiyyət',
+    title: 'Partiyaların',
+    versus: 'rəqib: {nom}',
+    someOpponent: 'naməlum',
+    level: '· səviyyə {n}',
   },
 
   guided2: {
@@ -334,6 +342,12 @@ export const az: Traduction = {
     download: 'Tətbiqi yüklə',
     upToDate: 'Yenidir',
     update: 'Yenilə',
+  },
+
+  leaderboard: {
+    unavailable: 'Liderlər cədvəli əlçatan deyil',
+    empty: 'Cədvəldə hələ heç kim yoxdur',
+    gamesAndWinRate: '{n} partiya · {taux}% qələbə',
   },
 
   game: {
@@ -438,6 +452,10 @@ export const az: Traduction = {
     yourMove: 'Sənin gedişin',
   },
 
+  ia: {
+    customAdd: 'Əlavə et',
+  },
+
   commentary: {
     best: 'ən yaxşı',
     resumeShort: 'Davam et',
@@ -504,8 +522,13 @@ export const az: Traduction = {
     title: 'Sənin pillən',
   },
 
+  principles: {
+    allPhases: 'Hamısı',
+  },
+
   elo: {
     title: 'Elo kalkulyatoru',
+    yourGames: 'Partiyaların',
   },
 
   listen: {
@@ -520,6 +543,7 @@ export const az: Traduction = {
     next: 'Növbəti tapşırıq',
     showSolution: 'Həlli göstər',
     themes: 'Mövzular',
+    streak: 'Seriya',
     loadFailed: 'Tapşırığı yükləmək olmadı.',
     noneAvailable: 'Mövcud tapşırıq yoxdur',
     onlyOne: 'Ən yaxşı gedişi tap. Yalnız biri var.',
@@ -572,8 +596,24 @@ export const az: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} gün qalıb',
     title: 'Yazışma',
+    hint: 'Vaxtın olanda bir gediş. Heç kim ekran qarşısında gözləmir.',
+    needsAccount: 'Yazışma oyunu üçün hesab lazımdır',
+    noGame: 'Partiya yoxdur. Kontaktlarından biri ilə başla.',
     newGame: 'Yeni oyun',
+    playSomeone: 'Kiminləsə oyna',
+    yourTurnIn: 'Sənin növbən: {temps}',
+    waiting: 'Gözləyir',
+    overdue: 'vaxt keçib',
+    hoursLeft: '{n} saat qalıb',
+    resignConfirm: 'Bu partiyanı təslim edirsən?',
+    versus: 'rəqib: {nom}',
+    gameOver: 'Partiya bitdi: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} gün',
   },
 
   errors: {
@@ -586,25 +626,94 @@ export const az: Traduction = {
   openings: {
     movesCount: '{n} gediş',
     movesCountOne: '{n} gediş',
+    gamesCount: '{n} partiya',
     title: 'Debütlər',
     whiteWins: 'Ağlar',
     blackWins: 'Qaralar',
+    unlisted: 'Bu mövqe kataloqda yoxdur. Məlum gediş et və ya debüt seç.',
+    continuations: 'Nəzəri davamlar',
+    searchOpening: 'Debüt və ya ECO kodu axtar…',
+    searchTitle: 'Debüt axtar',
     bandBeginner: 'Yeni başlayan',
+    bandClub: 'Klub',
+    bandStrong: 'Güclü',
+    whatIsPlayed: 'Burada nə oynanır',
+  },
+
+  career: {
+    tag: 'Karyera rejimi',
+    needsAccount: 'Karyera harada qaldığını yadda saxlayır.',
+    finished: 'Karyera bitdi.',
+    starsTitle: 'Bütün fəsillərdə qazanılan ulduzlar',
+    badgesTitle: 'Açılan nailiyyətlər',
+    reviewLesson: 'Dərsi təkrarla',
+    playAnyway: 'Yenə də oyna',
+    comingUp: 'tezliklə',
+    chapterOf: 'Fəsil {n} / {total}',
   },
 
   friends: {
+    requestSent: 'İstək göndərildi: {pseudo}.',
+    title: 'Dostlarım',
+    hint: 'Oynadığın adamları əlavə et və bir kliklə partiyaya başla.',
+    needsAccount: 'Kontaktlar üçün hesab lazımdır',
+    challengeSent: 'Çağırış göndərildi: {pseudo}.',
+    inviteTitle: 'Hələ burada olmayan birini dəvət et',
+    inviteHint: 'Bu linki göndər. Hesab yaranan kimi dost olacaqsınız.',
     manyRequests: 'Dostluq istəkləri: {n}',
+    accept: 'Qəbul et',
     decline: 'Rədd et',
+    searchPlaceholder: 'İstifadəçi adı…',
+    searchAria: 'Oyunçu axtar',
+    nobodyNamed: 'Bu adda heç kim yoxdur. Yaxşısı budur dəvət linkini göndər.',
+    add: 'Əlavə et',
+    myBook: 'Kontaktlarım',
     timeControl: 'Vaxt nəzarəti',
+    challengeSomeone: 'Çağır: {pseudo}',
     play: 'Oyna',
+    remove: 'Çıxar: {pseudo}',
+    pendingGames: 'Gözləyən partiyalar',
+    join: 'Qoşul',
+    deleteGame: 'Bu partiyanı sil',
+    expiresIn: '{temps} sonra bitir',
     online: 'Onlayn',
+    offline: 'Oflayn',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · ən yüksək {record}',
     statistics: 'Statistika',
+    memberSinceDate: 'Üzvlük: {date}',
+    seeLeaderboard: 'Liderlər cədvəlinə bax',
+    yourRatings: 'Reytinqlərin',
+    detailedStats: 'Ətraflı statistika',
+    noRatedGame: 'Reytinqli partiya yoxdur',
+    challengeFriend: 'Dostunu çağır',
+    ratingHistoryTitle: 'Reytinqin dəyişməsi',
     recentGames: 'Son oyunlar',
+    analyseThisGame: 'Bu partiyanı təhlil et',
+    yourAccount: 'Hesabın',
     signOut: 'Çıxış',
+    today: 'bu gün',
+    yesterday: 'dünən',
     emailConfirm: 'Təsdiqlə',
+  },
+
+  stats: {
+    title: 'Statistikam',
+    noGame: 'Hələ reytinqli partiya yoxdur',
+    noGameHint: 'Dostunla bir neçə partiya oyna, statistikan burada görünəcək.',
+    days30: '30 gün',
+    year1: '1 il',
+    all: 'Hamısı',
+    allGames: 'Bütün partiyalar',
+    asWhite: 'Ağlarla',
+    asBlack: 'Qaralarla',
+    gamesCount: '{n} partiya',
+    weakSpot: 'Zəif yerin:',
+    byOpening: 'Debütə görə',
+    bySpeed: 'Vaxta görə',
+    howGamesEnd: 'Partiyaların necə bitir',
   },
 
   notifications: {
@@ -716,8 +825,21 @@ export const az: Traduction = {
   },
 
   chemin: {
+    topRank: 'ən yüksək rütbə',
     tierUnknown: 'Sənin pillən',
+    whatCostsPoints: 'Sənə xal itirən nədir',
+    noLevelTitle: 'Hansı səviyyədəsən?',
+    takeTest: 'Səviyyə testindən keç',
+    nextStep: 'Növbəti addım · fəsil {n} / {total}',
+    chaptersAria: 'Fəsil {n} / {total}',
+    duelAgainst: 'Duel: {adversaire}',
+    continue: 'Davam et',
     daily: 'Günün çağırışı',
+    dailyTodo: 'Ediləcək',
+    streak: 'Seriya',
+    days: '{n} gün',
+    alsoForYou: 'Sənin üçün də',
+    reviewLastGame: 'Son partiyana bax',
   },
 
   auth: {
@@ -766,6 +888,10 @@ export const az: Traduction = {
     trapResume: 'Davam et',
   },
 
+  lessonExtra: {
+    carryOn: 'Davam et',
+  },
+
   draw: {
     title: 'Püşkatma',
     white: 'Ağlar',
@@ -774,13 +900,40 @@ export const az: Traduction = {
 
   arena: {
     soloTitle: 'Kompüterə qarşı turnir',
+    howMany: 'Neçə rəqib',
+    opponentsCount: '{n} rəqib',
+    theirStrength: 'Onların gücü',
+    level: 'Səviyyə',
+    roundOf: 'Tur {n} / {total}',
+    newTournament: 'Yeni turnir',
+    standings: 'Cədvəl',
+    round: 'Tur {n}',
+    back: '← Turnirlərə qayıt',
+    variedStrengths: 'Müxtəlif güc',
+    sameLevel: 'Hamısı eyni səviyyədə',
+    yourTournament: 'Turnirin',
+    youWin: 'Turniri qazanırsan.',
+    abandon: 'Bu turniri tərk et',
+    playThisGame: 'Bu partiyanı oyna',
   },
 
   studies: {
     share: 'Paylaş',
   },
 
+  tournament: {
+    allArenas: 'Bütün arenalar',
+    nobodyRegistered: 'Hələ heç kim yazılmayıb.',
+    signIn: 'Daxil ol',
+    startsAt: 'Başlanğıc: {heure}.',
+  },
+
   watch: {
+    join: 'qoşul',
+    intro: 'Gedən partiyalar, rəqib axtaranlar və dostlarının kompüterlə oyunları.',
+    noFriendPlaying: 'İndi heç bir dostun oynamır',
+    seeAllGames: 'Bütün partiyalara bax',
+    nobodyPlaying: 'İndi heç kim oynamır',
     seeWhoPlays: 'Kimin oynadığına bax',
   },
 
@@ -851,7 +1004,9 @@ export const az: Traduction = {
 
   niveaux: {
     debutant: 'Yeni başlayan',
+    club: 'Klub',
     confirme: 'İrəli',
+    fort: 'Güclü',
   },
 
   arbitrage: {
@@ -967,6 +1122,7 @@ export const az: Traduction = {
   admin: {
     title: 'İdarəetmə',
     tabTools: 'Alətlər',
+    halfMovesGames: '{n} partiya',
     announceSend: 'Göndər',
     notFound: 'Belə səhifə yoxdur',
     modeComputer: 'Kompüterə qarşı',
@@ -975,10 +1131,12 @@ export const az: Traduction = {
     paceClassical: 'Klassik',
     puzzles: 'Tapşırıqlar',
     filterOnline: 'Onlayn',
+    gamesCount: '{n} partiya',
     password: 'Parol',
     onlineMeasure: 'Onlayn',
     white: 'Ağlar',
     black: 'Qaralar',
+    deleteGame: 'Bu partiyanı sil',
   },
 
   common: {

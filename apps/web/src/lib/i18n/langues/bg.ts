@@ -262,6 +262,7 @@ export const bg: Traduction = {
   },
 
   friendGame: {
+    title: 'Играй срещу някого',
     timeControl: 'Контрола на времето',
     yourColour: 'Твоят цвят',
     colourRandom: 'Случайно',
@@ -270,6 +271,7 @@ export const bg: Traduction = {
     ratedLabel: 'Партия за рейтинг',
     rated: 'За рейтинг',
     copyFailed: 'Неуспешно копиране',
+    challengeSent: 'Изпратено предизвикателство: {pseudo}.',
   },
 
   next: {
@@ -317,6 +319,12 @@ export const bg: Traduction = {
     yourUsernameOn: 'името ти в {service}',
     vsComputer: 'Срещу компютъра',
     vsSomeone: 'Срещу някого',
+    won: 'Победа',
+    lost: 'Загуба',
+    title: 'Твоите партии',
+    versus: 'противник: {nom}',
+    someOpponent: 'неизвестен',
+    level: '· ниво {n}',
   },
 
   guided2: {
@@ -336,6 +344,12 @@ export const bg: Traduction = {
     download: 'Изтегли приложението',
     upToDate: 'Обновено',
     update: 'Обнови',
+  },
+
+  leaderboard: {
+    unavailable: 'Класацията не е достъпна',
+    empty: 'Още няма никого в класацията',
+    gamesAndWinRate: '{n} партии · {taux}% победи',
   },
 
   game: {
@@ -440,6 +454,10 @@ export const bg: Traduction = {
     yourMove: 'Твоят ход',
   },
 
+  ia: {
+    customAdd: 'Добави',
+  },
+
   commentary: {
     best: 'най-добър',
     resumeShort: 'Продължи',
@@ -506,8 +524,13 @@ export const bg: Traduction = {
     title: 'Твоето стъпало',
   },
 
+  principles: {
+    allPhases: 'Всичко',
+  },
+
   elo: {
     title: 'Калкулатор за Ело',
+    yourGames: 'Твоите партии',
   },
 
   listen: {
@@ -522,6 +545,7 @@ export const bg: Traduction = {
     next: 'Следваща задача',
     showSolution: 'Покажи решението',
     themes: 'Теми',
+    streak: 'Серия',
     loadFailed: 'Задачата не можа да се зареди.',
     noneAvailable: 'Няма налични задачи',
     onlyOne: 'Намери най-добрия ход. Само един е.',
@@ -574,8 +598,24 @@ export const bg: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'остават {n} дни',
     title: 'Кореспонденция',
+    hint: 'Ход, когато можеш. Никой не чака пред екрана.',
+    needsAccount: 'За кореспондентски шах е нужен профил',
+    noGame: 'Няма партии. Започни с някого от контактите си.',
     newGame: 'Нова партия',
+    playSomeone: 'Играй срещу някого',
+    yourTurnIn: 'Твой ред е: {temps}',
+    waiting: 'Изчакване',
+    overdue: 'срокът изтече',
+    hoursLeft: 'остават {n} ч',
+    resignConfirm: 'Да предадеш ли тази партия?',
+    versus: 'противник: {nom}',
+    gameOver: 'Край на партията: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} дни',
   },
 
   errors: {
@@ -588,25 +628,94 @@ export const bg: Traduction = {
   openings: {
     movesCount: 'ходове: {n}',
     movesCountOne: 'ходове: {n}',
+    gamesCount: '{n} партии',
     title: 'Дебюти',
     whiteWins: 'Белите',
     blackWins: 'Черните',
+    unlisted: 'Тази позиция не е в каталога. Изиграй познат ход или избери дебют.',
+    continuations: 'Теоретични продължения',
+    searchOpening: 'Търси дебют или ECO код…',
+    searchTitle: 'Търси дебют',
     bandBeginner: 'Начинаещ',
+    bandClub: 'Клуб',
+    bandStrong: 'Силни',
+    whatIsPlayed: 'Какво се играе тук',
+  },
+
+  career: {
+    tag: 'Режим кариера',
+    needsAccount: 'Кариерата помни докъде си.',
+    finished: 'Кариерата е завършена.',
+    starsTitle: 'Звезди от всички глави',
+    badgesTitle: 'Отключени постижения',
+    reviewLesson: 'Преговори урока',
+    playAnyway: 'Играй въпреки това',
+    comingUp: 'очаквайте скоро',
+    chapterOf: 'Глава {n} от {total}',
   },
 
   friends: {
+    requestSent: 'Изпратена заявка: {pseudo}.',
+    title: 'Моите приятели',
+    hint: 'Добави хората, с които играеш, и започни партия с едно щракване.',
+    needsAccount: 'За контактите е нужен профил',
+    challengeSent: 'Изпратено предизвикателство: {pseudo}.',
+    inviteTitle: 'Покани някого, който още не е тук',
+    inviteHint: 'Изпрати този линк. Щом си направи профил, ставате приятели.',
     manyRequests: 'Покани за приятелство: {n}',
+    accept: 'Приеми',
     decline: 'Откажи',
+    searchPlaceholder: 'Потребителско име…',
+    searchAria: 'Търси играч',
+    nobodyNamed: 'Няма никого с това име. По-добре изпрати линка за покана.',
+    add: 'Добави',
+    myBook: 'Моите контакти',
     timeControl: 'Контрола на времето',
+    challengeSomeone: 'Предизвикай: {pseudo}',
     play: 'Играй',
+    remove: 'Премахни: {pseudo}',
+    pendingGames: 'Чакащи партии',
+    join: 'Включи се',
+    deleteGame: 'Изтрий тази партия',
+    expiresIn: 'изтича след {temps}',
     online: 'На линия',
+    offline: 'Извън линия',
   },
 
   profile: {
+    eloAndPeak: 'Ело {elo} · най-високо {record}',
     statistics: 'Статистика',
+    memberSinceDate: 'Член от {date}',
+    seeLeaderboard: 'Виж класацията',
+    yourRatings: 'Твоите рейтинги',
+    detailedStats: 'Подробна статистика',
+    noRatedGame: 'Няма партии за рейтинг',
+    challengeFriend: 'Предизвикай приятел',
+    ratingHistoryTitle: 'Развитие на рейтинга',
     recentGames: 'Последни партии',
+    analyseThisGame: 'Анализирай тази партия',
+    yourAccount: 'Твоят профил',
     signOut: 'Изход',
+    today: 'днес',
+    yesterday: 'вчера',
     emailConfirm: 'Потвърди',
+  },
+
+  stats: {
+    title: 'Моята статистика',
+    noGame: 'Още няма партии за рейтинг',
+    noGameHint: 'Изиграй няколко партии с приятел и статистиката ще се появи тук.',
+    days30: '30 дни',
+    year1: '1 година',
+    all: 'Всичко',
+    allGames: 'Всички партии',
+    asWhite: 'С белите',
+    asBlack: 'С черните',
+    gamesCount: '{n} партии',
+    weakSpot: 'Слабото ти място:',
+    byOpening: 'По дебют',
+    bySpeed: 'По контрола на времето',
+    howGamesEnd: 'Как завършват партиите ти',
   },
 
   notifications: {
@@ -718,8 +827,21 @@ export const bg: Traduction = {
   },
 
   chemin: {
+    topRank: 'най-високият ранг',
     tierUnknown: 'Твоето стъпало',
+    whatCostsPoints: 'Какво ти струва точки',
+    noLevelTitle: 'Какво е нивото ти?',
+    takeTest: 'Направи теста за ниво',
+    nextStep: 'Следваща стъпка · глава {n} от {total}',
+    chaptersAria: 'Глава {n} от {total}',
+    duelAgainst: 'Двубой: {adversaire}',
+    continue: 'Продължи',
     daily: 'Предизвикателство на деня',
+    dailyTodo: 'За изпълнение',
+    streak: 'Серия',
+    days: '{n} дни',
+    alsoForYou: 'Още за теб',
+    reviewLastGame: 'Прегледай последната си партия',
   },
 
   auth: {
@@ -768,6 +890,10 @@ export const bg: Traduction = {
     trapResume: 'Продължи',
   },
 
+  lessonExtra: {
+    carryOn: 'Продължи',
+  },
+
   draw: {
     title: 'Жребий',
     white: 'Белите',
@@ -776,13 +902,40 @@ export const bg: Traduction = {
 
   arena: {
     soloTitle: 'Турнир срещу компютъра',
+    howMany: 'Колко противници',
+    opponentsCount: '{n} противници',
+    theirStrength: 'Тяхната сила',
+    level: 'Ниво',
+    roundOf: 'Кръг {n} от {total}',
+    newTournament: 'Нов турнир',
+    standings: 'Класиране',
+    round: 'Кръг {n}',
+    back: '← Обратно към турнирите',
+    variedStrengths: 'Различна сила',
+    sameLevel: 'Всички на едно ниво',
+    yourTournament: 'Твоят турнир',
+    youWin: 'Печелиш турнира.',
+    abandon: 'Напусни този турнир',
+    playThisGame: 'Изиграй тази партия',
   },
 
   studies: {
     share: 'Сподели',
   },
 
+  tournament: {
+    allArenas: 'Всички арени',
+    nobodyRegistered: 'Още няма записани.',
+    signIn: 'Влез',
+    startsAt: 'Начало в {heure}.',
+  },
+
   watch: {
+    join: 'включи се',
+    intro: 'Текущите партии, тези, които търсят противник, и игрите на приятелите ти с компютъра.',
+    noFriendPlaying: 'Никой от приятелите ти не играе сега',
+    seeAllGames: 'Виж всички партии',
+    nobodyPlaying: 'Никой не играе сега',
     seeWhoPlays: 'Виж кой играе',
   },
 
@@ -853,7 +1006,9 @@ export const bg: Traduction = {
 
   niveaux: {
     debutant: 'Начинаещ',
+    club: 'Клуб',
     confirme: 'Напреднал',
+    fort: 'Силни',
   },
 
   arbitrage: {
@@ -969,6 +1124,7 @@ export const bg: Traduction = {
   admin: {
     title: 'Администрация',
     tabTools: 'Инструменти',
+    halfMovesGames: '{n} партии',
     announceSend: 'Изпрати',
     notFound: 'Тази страница не съществува',
     modeComputer: 'Срещу компютъра',
@@ -977,10 +1133,12 @@ export const bg: Traduction = {
     paceClassical: 'Класически',
     puzzles: 'Задачи',
     filterOnline: 'На линия',
+    gamesCount: '{n} партии',
     password: 'Парола',
     onlineMeasure: 'На линия',
     white: 'Белите',
     black: 'Черните',
+    deleteGame: 'Изтрий тази партия',
   },
 
   common: {

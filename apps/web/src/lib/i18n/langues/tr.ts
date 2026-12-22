@@ -288,6 +288,7 @@ export const tr: Traduction = {
   },
 
   friendGame: {
+    title: 'Biriyle oyna',
     timeControl: 'Süre',
     yourColour: 'Rengin',
     colourRandom: 'Rastgele',
@@ -296,6 +297,7 @@ export const tr: Traduction = {
     ratedLabel: 'Puanlı oyun',
     rated: 'Puanlı',
     copyFailed: 'Kopyalanamadı',
+    challengeSent: '{pseudo} için meydan okuma gönderildi.',
   },
 
   next: {
@@ -342,6 +344,12 @@ export const tr: Traduction = {
     yourUsernameOn: '{service} kullanıcı adın',
     vsComputer: 'Bilgisayara karşı',
     vsSomeone: 'Birine karşı',
+    won: 'Kazanıldı',
+    lost: 'Kaybedildi',
+    title: 'Oyunların',
+    versus: 'rakip: {nom}',
+    someOpponent: 'bilinmiyor',
+    level: '· seviye {n}',
   },
 
   guided2: {
@@ -361,6 +369,12 @@ export const tr: Traduction = {
     download: 'Uygulamayı indir',
     upToDate: 'Güncel',
     update: 'Güncelle',
+  },
+
+  leaderboard: {
+    unavailable: 'Sıralama kullanılamıyor',
+    empty: 'Sıralamada henüz kimse yok',
+    gamesAndWinRate: '{n} oyun · %{taux} galibiyet',
   },
 
   game: {
@@ -495,6 +509,10 @@ export const tr: Traduction = {
     stopSpeaking: 'Okumayı durdur',
   },
 
+  ia: {
+    customAdd: 'Ekle',
+  },
+
   commentary: {
     best: 'en iyi',
     resumeShort: 'Devam et',
@@ -587,8 +605,13 @@ export const tr: Traduction = {
     title: 'Kademen',
   },
 
+  principles: {
+    allPhases: 'Tümü',
+  },
+
   elo: {
     title: 'Elo hesaplayıcı',
+    yourGames: 'Oyunların',
   },
 
   listen: {
@@ -666,8 +689,24 @@ export const tr: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} gün kaldı',
     title: 'Yazışmalı',
+    hint: 'Ne zaman istersen bir hamle. Kimse ekran başında beklemez.',
+    needsAccount: 'Yazışmalı oyun için hesap gerekir',
+    noGame: 'Oyun yok. Rehberinden biriyle başlat.',
     newGame: 'Yeni oyun',
+    playSomeone: 'Biriyle oyna',
+    yourTurnIn: 'Sıra sende: {temps}',
+    waiting: 'Bekleniyor',
+    overdue: 'süre geçti',
+    hoursLeft: '{n} saat kaldı',
+    resignConfirm: 'Bu oyun terk edilsin mi?',
+    versus: 'rakip: {nom}',
+    gameOver: 'Oyun bitti: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} gün',
   },
 
   errors: {
@@ -680,6 +719,7 @@ export const tr: Traduction = {
   openings: {
     movesCount: '{n} hamle',
     movesCountOne: '{n} hamle',
+    gamesCount: '{n} oyun',
     title: 'Açılışlar',
     subtitle: '3810 kayıtlı açılış, açıklamalı ve oynanabilir.',
     explorer: 'Gezgin',
@@ -691,21 +731,61 @@ export const tr: Traduction = {
     whiteWins: 'Beyaz',
     draws: 'Berabere',
     blackWins: 'Siyah',
+    unlisted: 'Bu konum katalogda yok. Bilinen bir hamle oyna ya da bir açılış seç.',
+    continuations: 'Teorik devam yolları',
+    searchOpening: 'Açılış veya ECO kodu ara…',
+    searchTitle: 'Açılış ara',
     bandBeginner: 'Başlangıç',
+    bandClub: 'Kulüp',
+    bandStrong: 'Güçlü',
+    whatIsPlayed: 'Burada ne oynanıyor',
     masterGames: 'Usta oyunları',
   },
 
+  career: {
+    tag: 'Kariyer modu',
+    needsAccount: 'Kariyer kaldığın yeri saklar.',
+    finished: 'Kariyer bitti.',
+    starsTitle: 'Tüm bölümlerde kazanılan yıldızlar',
+    badgesTitle: 'Açılan başarılar',
+    reviewLesson: 'Dersi tekrar et',
+    playAnyway: 'Yine de oyna',
+    comingUp: 'yakında',
+    chapterOf: 'Bölüm {n} / {total}',
+  },
+
   friends: {
+    requestSent: '{pseudo} için istek gönderildi.',
+    title: 'Arkadaşlarım',
+    hint: 'Oynadığın kişileri ekle, tek tıkla oyun başlat.',
+    needsAccount: 'Rehber için hesap gerekir',
+    challengeSent: '{pseudo} için meydan okuma gönderildi.',
+    inviteTitle: 'Henüz burada olmayan birini davet et',
+    inviteHint: 'Bu bağlantıyı gönder. Hesap açınca hemen arkadaş olursunuz.',
     manyRequests: '{n} arkadaşlık isteği',
+    accept: 'Kabul et',
     decline: 'Reddet',
+    searchPlaceholder: 'Kullanıcı adı…',
+    searchAria: 'Oyuncu ara',
+    nobodyNamed: 'Bu adda kimse yok. Davet bağlantısını gönder.',
+    add: 'Ekle',
+    myBook: 'Rehberim',
     timeControl: 'Süre',
+    challengeSomeone: '{pseudo} oyuncusuna meydan oku',
     play: 'Oyna',
+    remove: '{pseudo} oyuncusunu çıkar',
+    pendingGames: 'Bekleyen oyunlar',
+    join: 'Katıl',
+    deleteGame: 'Bu oyunu sil',
+    expiresIn: '{temps} içinde sona eriyor',
     online: 'Çevrimiçi',
+    offline: 'Çevrimdışı',
   },
 
   profile: {
     title: 'Profil',
     rating: 'Derece',
+    eloAndPeak: 'Elo {elo} · en yüksek {record}',
     provisional: 'geçici',
     gamesPlayed: 'oyun',
     winRate: 'Galibiyet',
@@ -714,13 +794,38 @@ export const tr: Traduction = {
     ratingHistory: 'Derece geçmişi',
     strengths: 'Güçlü yanlar',
     weaknesses: 'Geliştirilecekler',
+    memberSinceDate: 'Üyelik: {date}',
+    seeLeaderboard: 'Sıralamayı gör',
+    yourRatings: 'Puanların',
+    detailedStats: 'Ayrıntılı istatistikler',
+    noRatedGame: 'Puanlı oyun yok',
+    challengeFriend: 'Bir arkadaşa meydan oku',
+    ratingHistoryTitle: 'Puanın gelişimi',
     recentGames: 'Son oyunlar',
+    analyseThisGame: 'Bu oyunu analiz et',
+    yourAccount: 'Hesabın',
     signOut: 'Çıkış yap',
+    today: 'bugün',
+    yesterday: 'dün',
     emailConfirm: 'Onayla',
     memberSince: 'Üyelik başlangıcı',
   },
 
   stats: {
+    title: 'İstatistiklerim',
+    noGame: 'Henüz puanlı oyun yok',
+    noGameHint: 'Bir arkadaşınla birkaç oyun oyna: istatistiklerin burada görünecek.',
+    days30: '30 gün',
+    year1: '1 yıl',
+    all: 'Tümü',
+    allGames: 'Tüm oyunlar',
+    asWhite: 'Beyazla',
+    asBlack: 'Siyahla',
+    gamesCount: '{n} oyun',
+    weakSpot: 'Zayıf noktan:',
+    byOpening: 'Açılışa göre',
+    bySpeed: 'Süreye göre',
+    howGamesEnd: 'Oyunların nasıl bitiyor',
     endings: {
       checkmate: 'Şah mat',
     },
@@ -838,9 +943,21 @@ export const tr: Traduction = {
   },
 
   chemin: {
+    topRank: 'en yüksek rütbe',
     tierUnknown: 'Kademen',
+    whatCostsPoints: 'Sana puan kaybettirenler',
+    noLevelTitle: 'Hangi seviyedesin?',
+    takeTest: 'Seviye testini yap',
+    nextStep: 'Sıradaki adım · bölüm {n} / {total}',
+    chaptersAria: 'Bölüm {n} / {total}',
+    duelAgainst: 'Düello: {adversaire}',
+    continue: 'Devam et',
     daily: 'Günün meydan okuması',
+    dailyTodo: 'Yapılacak',
     streak: 'Seri',
+    days: '{n} gün',
+    alsoForYou: 'Senin için ayrıca',
+    reviewLastGame: 'Son oyununu gözden geçir',
   },
 
   auth: {
@@ -899,6 +1016,7 @@ export const tr: Traduction = {
 
   lessonExtra: {
     showMe: 'Bana göster',
+    carryOn: 'Devam et',
   },
 
   draw: {
@@ -909,13 +1027,40 @@ export const tr: Traduction = {
 
   arena: {
     soloTitle: 'Bilgisayara karşı turnuva',
+    howMany: 'Kaç rakip',
+    opponentsCount: '{n} rakip',
+    theirStrength: 'Güçleri',
+    level: 'Seviye',
+    roundOf: 'Tur {n} / {total}',
+    newTournament: 'Yeni turnuva',
+    standings: 'Puan durumu',
+    round: 'Tur {n}',
+    back: '← Turnuvalara dön',
+    variedStrengths: 'Farklı güçler',
+    sameLevel: 'Hepsi aynı seviyede',
+    yourTournament: 'Turnuvan',
+    youWin: 'Turnuvayı kazandın.',
+    abandon: 'Bu turnuvayı bırak',
+    playThisGame: 'Bu oyunu oyna',
   },
 
   studies: {
     share: 'Paylaş',
   },
 
+  tournament: {
+    allArenas: 'Tüm arenalar',
+    nobodyRegistered: 'Henüz kayıtlı kimse yok.',
+    signIn: 'Giriş yap',
+    startsAt: 'Başlangıç: {heure}.',
+  },
+
   watch: {
+    join: 'katıl',
+    intro: 'Süren oyunlar, rakip arayanlar ve arkadaşlarının bilgisayarla oynadıkları.',
+    noFriendPlaying: 'Şu an hiçbir arkadaşın oynamıyor',
+    seeAllGames: 'Tüm oyunları gör',
+    nobodyPlaying: 'Şu an kimse oynamıyor',
     seeWhoPlays: 'Kimler oynuyor, gör',
   },
 
@@ -1014,7 +1159,9 @@ export const tr: Traduction = {
 
   niveaux: {
     debutant: 'Başlangıç',
+    club: 'Kulüp',
     confirme: 'İleri',
+    fort: 'Güçlü',
   },
 
   arbitrage: {
@@ -1135,6 +1282,7 @@ export const tr: Traduction = {
   admin: {
     title: 'Yönetim',
     tabTools: 'Araçlar',
+    halfMovesGames: '{n} oyun',
     announceSend: 'Gönder',
     notFound: 'Bu sayfa yok',
     modeComputer: 'Bilgisayara karşı',
@@ -1144,10 +1292,12 @@ export const tr: Traduction = {
     puzzles: 'Problemler',
     statusCheckmate: 'Şah mat',
     filterOnline: 'Çevrimiçi',
+    gamesCount: '{n} oyun',
     password: 'Parola',
     onlineMeasure: 'Çevrimiçi',
     white: 'Beyaz',
     black: 'Siyah',
+    deleteGame: 'Bu oyunu sil',
   },
 
   parts: {

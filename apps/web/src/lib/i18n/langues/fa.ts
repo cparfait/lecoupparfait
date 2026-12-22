@@ -261,6 +261,7 @@ export const fa: Traduction = {
   },
 
   friendGame: {
+    title: 'بازی با کسی',
     timeControl: 'زمان بازی',
     yourColour: 'رنگ تو',
     colourRandom: 'تصادفی',
@@ -269,6 +270,7 @@ export const fa: Traduction = {
     ratedLabel: 'بازی رتبه‌ای',
     rated: 'رتبه‌ای',
     copyFailed: 'رونوشت ممکن نشد',
+    challengeSent: 'چالش برای {pseudo} فرستاده شد.',
   },
 
   next: {
@@ -315,6 +317,12 @@ export const fa: Traduction = {
     yourUsernameOn: 'نام تو در {service}',
     vsComputer: 'در برابر رایانه',
     vsSomeone: 'در برابر دیگری',
+    won: 'برد',
+    lost: 'باخت',
+    title: 'بازی‌های تو',
+    versus: 'حریف: {nom}',
+    someOpponent: 'ناشناس',
+    level: '· سطح {n}',
   },
 
   guided2: {
@@ -334,6 +342,12 @@ export const fa: Traduction = {
     download: 'دانلود برنامه',
     upToDate: 'به‌روز است',
     update: 'به‌روزرسانی',
+  },
+
+  leaderboard: {
+    unavailable: 'جدول برترین‌ها در دسترس نیست',
+    empty: 'هنوز کسی در جدول نیست',
+    gamesAndWinRate: '{n} بازی · {taux}٪ برد',
   },
 
   game: {
@@ -438,6 +452,10 @@ export const fa: Traduction = {
     yourMove: 'حرکت تو',
   },
 
+  ia: {
+    customAdd: 'افزودن',
+  },
+
   commentary: {
     best: 'بهترین',
     resumeShort: 'ادامه',
@@ -504,8 +522,13 @@ export const fa: Traduction = {
     title: 'پلهٔ تو',
   },
 
+  principles: {
+    allPhases: 'همه',
+  },
+
   elo: {
     title: 'محاسبه‌گر Elo',
+    yourGames: 'بازی‌های تو',
   },
 
   listen: {
@@ -520,6 +543,7 @@ export const fa: Traduction = {
     next: 'معمای بعدی',
     showSolution: 'نمایش راه‌حل',
     themes: 'موضوع‌ها',
+    streak: 'پیاپی',
     loadFailed: 'بارگذاری معما ممکن نشد.',
     noneAvailable: 'معمایی موجود نیست',
     onlyOne: 'بهترین حرکت را پیدا کن. فقط یکی هست.',
@@ -572,8 +596,24 @@ export const fa: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} روز مانده',
     title: 'مکاتبه‌ای',
+    hint: 'هر وقت توانستی یک حرکت. کسی پشت صفحه منتظر نیست.',
+    needsAccount: 'شطرنج مکاتبه‌ای به حساب نیاز دارد',
+    noGame: 'بازی‌ای نیست. با یکی از مخاطبانت آغاز کن.',
     newGame: 'بازی جدید',
+    playSomeone: 'بازی با کسی',
+    yourTurnIn: 'نوبت توست: {temps}',
+    waiting: 'در انتظار',
+    overdue: 'مهلت گذشته',
+    hoursLeft: '{n} ساعت مانده',
+    resignConfirm: 'در این بازی تسلیم می‌شوی؟',
+    versus: 'حریف: {nom}',
+    gameOver: 'بازی پایان یافت: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} روز',
   },
 
   errors: {
@@ -586,25 +626,94 @@ export const fa: Traduction = {
   openings: {
     movesCount: '{n} حرکت',
     movesCountOne: '{n} حرکت',
+    gamesCount: '{n} بازی',
     title: 'شروع بازی‌ها',
     whiteWins: 'سفید',
     blackWins: 'سیاه',
+    unlisted: 'این وضعیت در فهرست نیست. حرکتی شناخته‌شده انجام بده یا گشایشی انتخاب کن.',
+    continuations: 'ادامه‌های نظری',
+    searchOpening: 'جست‌وجوی گشایش یا کد ECO…',
+    searchTitle: 'جست‌وجوی گشایش',
     bandBeginner: 'مبتدی',
+    bandClub: 'باشگاه',
+    bandStrong: 'قوی',
+    whatIsPlayed: 'آنچه اینجا بازی می‌شود',
+  },
+
+  career: {
+    tag: 'حالت مسیر حرفه‌ای',
+    needsAccount: 'مسیر جای تو را نگه می‌دارد.',
+    finished: 'مسیر به پایان رسید.',
+    starsTitle: 'ستاره‌های همهٔ فصل‌ها',
+    badgesTitle: 'دستاوردهای بازشده',
+    reviewLesson: 'مرور درس',
+    playAnyway: 'به هر حال بازی کن',
+    comingUp: 'به‌زودی',
+    chapterOf: 'فصل {n} از {total}',
   },
 
   friends: {
+    requestSent: 'درخواست برای {pseudo} فرستاده شد.',
+    title: 'دوستان من',
+    hint: 'هم‌بازی‌هایت را اضافه کن و با یک کلیک بازی را آغاز کن.',
+    needsAccount: 'مخاطبان به حساب نیاز دارند',
+    challengeSent: 'چالش برای {pseudo} فرستاده شد.',
+    inviteTitle: 'دعوت از کسی که هنوز اینجا نیست',
+    inviteHint: 'این پیوند را بفرست. با ساختن حساب، بی‌درنگ دوست می‌شوید.',
     manyRequests: 'درخواست‌های دوستی: {n}',
+    accept: 'پذیرفتن',
     decline: 'رد',
+    searchPlaceholder: 'نام کاربری…',
+    searchAria: 'جست‌وجوی بازیکن',
+    nobodyNamed: 'کسی با این نام نیست. بهتر است پیوند دعوت را بفرستی.',
+    add: 'افزودن',
+    myBook: 'مخاطبان من',
     timeControl: 'زمان بازی',
+    challengeSomeone: 'چالش با {pseudo}',
     play: 'بازی',
+    remove: 'حذف {pseudo}',
+    pendingGames: 'بازی‌های در انتظار',
+    join: 'پیوستن',
+    deleteGame: 'حذف این بازی',
+    expiresIn: 'تا {temps} دیگر منقضی می‌شود',
     online: 'آنلاین',
+    offline: 'آفلاین',
   },
 
   profile: {
+    eloAndPeak: 'الو {elo} · بیشترین {record}',
     statistics: 'آمار',
+    memberSinceDate: 'عضو از {date}',
+    seeLeaderboard: 'دیدن جدول برترین‌ها',
+    yourRatings: 'امتیازهای تو',
+    detailedStats: 'آمار دقیق',
+    noRatedGame: 'بازی رتبه‌ای نیست',
+    challengeFriend: 'به چالش کشیدن دوست',
+    ratingHistoryTitle: 'روند امتیاز',
     recentGames: 'بازی‌های اخیر',
+    analyseThisGame: 'تحلیل این بازی',
+    yourAccount: 'حساب تو',
     signOut: 'خروج',
+    today: 'امروز',
+    yesterday: 'دیروز',
     emailConfirm: 'تأیید',
+  },
+
+  stats: {
+    title: 'آمار من',
+    noGame: 'هنوز بازی رتبه‌ای نیست',
+    noGameHint: 'چند بازی با یک دوست انجام بده تا آمارت اینجا نمایان شود.',
+    days30: '۳۰ روز',
+    year1: '۱ سال',
+    all: 'همه',
+    allGames: 'همهٔ بازی‌ها',
+    asWhite: 'با سفید',
+    asBlack: 'با سیاه',
+    gamesCount: '{n} بازی',
+    weakSpot: 'نقطه‌ضعف تو:',
+    byOpening: 'بر پایهٔ گشایش',
+    bySpeed: 'بر پایهٔ زمان',
+    howGamesEnd: 'بازی‌هایت چگونه پایان می‌یابد',
   },
 
   notifications: {
@@ -716,8 +825,21 @@ export const fa: Traduction = {
   },
 
   chemin: {
+    topRank: 'بالاترین رتبه',
     tierUnknown: 'پلهٔ تو',
+    whatCostsPoints: 'آنچه امتیازت را می‌گیرد',
+    noLevelTitle: 'در چه سطحی هستی؟',
+    takeTest: 'آزمون سطح بده',
+    nextStep: 'گام بعدی · فصل {n} از {total}',
+    chaptersAria: 'فصل {n} از {total}',
+    duelAgainst: 'دوئل با {adversaire}',
+    continue: 'ادامه',
     daily: 'چالش روز',
+    dailyTodo: 'انجام‌نشده',
+    streak: 'پیاپی',
+    days: '{n} روز',
+    alsoForYou: 'برای تو هم',
+    reviewLastGame: 'مرور آخرین بازی',
   },
 
   auth: {
@@ -766,6 +888,10 @@ export const fa: Traduction = {
     trapResume: 'ادامه',
   },
 
+  lessonExtra: {
+    carryOn: 'ادامه',
+  },
+
   draw: {
     title: 'قرعه‌کشی',
     white: 'سفید',
@@ -774,13 +900,40 @@ export const fa: Traduction = {
 
   arena: {
     soloTitle: 'مسابقات با رایانه',
+    howMany: 'چند حریف',
+    opponentsCount: '{n} حریف',
+    theirStrength: 'قدرت آن‌ها',
+    level: 'سطح',
+    roundOf: 'دور {n} از {total}',
+    newTournament: 'مسابقات تازه',
+    standings: 'جدول',
+    round: 'دور {n}',
+    back: '→ بازگشت به مسابقات',
+    variedStrengths: 'قدرت‌های گوناگون',
+    sameLevel: 'همه در یک سطح',
+    yourTournament: 'مسابقات تو',
+    youWin: 'مسابقات را بردی.',
+    abandon: 'ترک این مسابقات',
+    playThisGame: 'این بازی را انجام بده',
   },
 
   studies: {
     share: 'هم‌رسانی',
   },
 
+  tournament: {
+    allArenas: 'همهٔ میدان‌ها',
+    nobodyRegistered: 'هنوز کسی ثبت‌نام نکرده.',
+    signIn: 'ورود',
+    startsAt: 'آغاز در ساعت {heure}.',
+  },
+
   watch: {
+    join: 'پیوستن',
+    intro: 'بازی‌های در جریان، بازی‌های در جست‌وجوی حریف و بازی دوستانت با رایانه.',
+    noFriendPlaying: 'اکنون هیچ‌یک از دوستانت بازی نمی‌کند',
+    seeAllGames: 'دیدن همهٔ بازی‌ها',
+    nobodyPlaying: 'اکنون کسی بازی نمی‌کند',
     seeWhoPlays: 'ببین چه کسی بازی می‌کند',
   },
 
@@ -851,7 +1004,9 @@ export const fa: Traduction = {
 
   niveaux: {
     debutant: 'مبتدی',
+    club: 'باشگاه',
     confirme: 'پیشرفته',
+    fort: 'قوی',
   },
 
   arbitrage: {
@@ -967,6 +1122,7 @@ export const fa: Traduction = {
   admin: {
     title: 'مدیریت',
     tabTools: 'ابزارها',
+    halfMovesGames: '{n} بازی',
     announceSend: 'ارسال',
     notFound: 'این صفحه وجود ندارد',
     modeComputer: 'در برابر رایانه',
@@ -975,10 +1131,12 @@ export const fa: Traduction = {
     paceClassical: 'کلاسیک',
     puzzles: 'معماها',
     filterOnline: 'آنلاین',
+    gamesCount: '{n} بازی',
     password: 'گذرواژه',
     onlineMeasure: 'آنلاین',
     white: 'سفید',
     black: 'سیاه',
+    deleteGame: 'حذف این بازی',
   },
 
   common: {

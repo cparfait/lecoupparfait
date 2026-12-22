@@ -262,6 +262,7 @@ export const hr: Traduction = {
   },
 
   friendGame: {
+    title: 'Igraj protiv nekoga',
     timeControl: 'Tempo igre',
     yourColour: 'Tvoja boja',
     colourRandom: 'Nasumično',
@@ -270,6 +271,7 @@ export const hr: Traduction = {
     ratedLabel: 'Rejtingirana partija',
     rated: 'Rejtingirana',
     copyFailed: 'Kopiranje nije uspjelo',
+    challengeSent: 'Izazov je poslan: {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const hr: Traduction = {
     yourUsernameOn: 'tvoje ime na {service}',
     vsComputer: 'Protiv računala',
     vsSomeone: 'Protiv nekoga',
+    won: 'Pobjeda',
+    lost: 'Poraz',
+    title: 'Tvoje partije',
+    versus: 'protivnik: {nom}',
+    someOpponent: 'nepoznat',
+    level: '· razina {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const hr: Traduction = {
     download: 'Preuzmi aplikaciju',
     upToDate: 'Ažurno',
     update: 'Ažuriraj',
+  },
+
+  leaderboard: {
+    unavailable: 'Ljestvica nije dostupna',
+    empty: 'Još nikoga nema na ljestvici',
+    gamesAndWinRate: 'Partije: {n} · pobjede: {taux} %',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const hr: Traduction = {
     yourMove: 'Tvoj potez',
   },
 
+  ia: {
+    customAdd: 'Dodaj',
+  },
+
   commentary: {
     best: 'najbolji',
     resumeShort: 'Nastavi',
@@ -505,8 +523,13 @@ export const hr: Traduction = {
     title: 'Tvoj stupanj',
   },
 
+  principles: {
+    allPhases: 'Sve',
+  },
+
   elo: {
     title: 'Elo kalkulator',
+    yourGames: 'Tvoje partije',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const hr: Traduction = {
     next: 'Sljedeći problem',
     showSolution: 'Prikaži rješenje',
     themes: 'Teme',
+    streak: 'Niz',
     loadFailed: 'Zadatak se nije mogao učitati.',
     noneAvailable: 'Nema dostupnih zadataka',
     onlyOne: 'Nađi najbolji potez. Samo je jedan.',
@@ -573,8 +597,24 @@ export const hr: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'preostalo dana: {n}',
     title: 'Dopisni',
+    hint: 'Potez kad možeš. Nitko ne čeka pred zaslonom.',
+    needsAccount: 'Za dopisni šah potreban je račun',
+    noGame: 'Nema partija. Započni jednu s nekim iz kontakata.',
     newGame: 'Nova partija',
+    playSomeone: 'Igraj protiv nekoga',
+    yourTurnIn: 'Ti si na potezu: {temps}',
+    waiting: 'Na čekanju',
+    overdue: 'rok je istekao',
+    hoursLeft: 'preostalo {n} h',
+    resignConfirm: 'Predati ovu partiju?',
+    versus: 'protivnik: {nom}',
+    gameOver: 'Partija je završena: {resultat}.',
+  },
+
+  streak: {
+    days: 'Dani: {n}',
   },
 
   errors: {
@@ -587,25 +627,94 @@ export const hr: Traduction = {
   openings: {
     movesCount: 'poteza: {n}',
     movesCountOne: 'poteza: {n}',
+    gamesCount: 'Partije: {n}',
     title: 'Otvaranja',
     whiteWins: 'Bijeli',
     blackWins: 'Crni',
+    unlisted: 'Ova pozicija nije u katalogu. Odigraj poznat potez ili odaberi otvaranje.',
+    continuations: 'Teorijski nastavci',
+    searchOpening: 'Traži otvaranje ili ECO kod…',
+    searchTitle: 'Traži otvaranje',
     bandBeginner: 'Početnik',
+    bandClub: 'Klub',
+    bandStrong: 'Jaki',
+    whatIsPlayed: 'Što se ovdje igra',
+  },
+
+  career: {
+    tag: 'Način karijere',
+    needsAccount: 'Karijera pamti gdje si.',
+    finished: 'Karijera je završena.',
+    starsTitle: 'Zvjezdice iz svih poglavlja',
+    badgesTitle: 'Otključana postignuća',
+    reviewLesson: 'Ponovi lekciju',
+    playAnyway: 'Ipak igraj',
+    comingUp: 'uskoro',
+    chapterOf: 'Poglavlje {n} od {total}',
   },
 
   friends: {
+    requestSent: 'Zahtjev je poslan: {pseudo}.',
+    title: 'Moji prijatelji',
+    hint: 'Dodaj ljude s kojima igraš i započni partiju jednim klikom.',
+    needsAccount: 'Za kontakte je potreban račun',
+    challengeSent: 'Izazov je poslan: {pseudo}.',
+    inviteTitle: 'Pozovi nekoga tko još nije ovdje',
+    inviteHint: 'Pošalji ovu poveznicu. Čim otvori račun, postajete prijatelji.',
     manyRequests: 'Zahtjevi za prijateljstvo: {n}',
+    accept: 'Prihvati',
     decline: 'Odbij',
+    searchPlaceholder: 'Korisničko ime…',
+    searchAria: 'Traži igrača',
+    nobodyNamed: 'Nema nikoga s tim imenom. Radije pošalji poveznicu s pozivom.',
+    add: 'Dodaj',
+    myBook: 'Moji kontakti',
     timeControl: 'Tempo igre',
+    challengeSomeone: 'Izazovi: {pseudo}',
     play: 'Igraj',
+    remove: 'Ukloni: {pseudo}',
+    pendingGames: 'Partije na čekanju',
+    join: 'Pridruži se',
+    deleteGame: 'Izbriši ovu partiju',
+    expiresIn: 'istječe za {temps}',
     online: 'Na mreži',
+    offline: 'Izvan mreže',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · najviše {record}',
     statistics: 'Statistika',
+    memberSinceDate: 'Član od {date}',
+    seeLeaderboard: 'Pogledaj ljestvicu',
+    yourRatings: 'Tvoji rejtinzi',
+    detailedStats: 'Detaljna statistika',
+    noRatedGame: 'Nema rejtingiranih partija',
+    challengeFriend: 'Izazovi prijatelja',
+    ratingHistoryTitle: 'Kretanje rejtinga',
     recentGames: 'Nedavne partije',
+    analyseThisGame: 'Analiziraj ovu partiju',
+    yourAccount: 'Tvoj račun',
     signOut: 'Odjava',
+    today: 'danas',
+    yesterday: 'jučer',
     emailConfirm: 'Potvrdi',
+  },
+
+  stats: {
+    title: 'Moja statistika',
+    noGame: 'Još nema rejtingiranih partija',
+    noGameHint: 'Odigraj nekoliko partija s prijateljem i statistika će se pojaviti ovdje.',
+    days30: '30 dana',
+    year1: '1 godina',
+    all: 'Sve',
+    allGames: 'Sve partije',
+    asWhite: 'Bijelima',
+    asBlack: 'Crnima',
+    gamesCount: 'Partije: {n}',
+    weakSpot: 'Tvoja slaba točka:',
+    byOpening: 'Po otvaranju',
+    bySpeed: 'Po vremenu',
+    howGamesEnd: 'Kako tvoje partije završavaju',
   },
 
   notifications: {
@@ -717,8 +826,21 @@ export const hr: Traduction = {
   },
 
   chemin: {
+    topRank: 'najviši rang',
     tierUnknown: 'Tvoj stupanj',
+    whatCostsPoints: 'Što te stoji bodova',
+    noLevelTitle: 'Koja je tvoja razina?',
+    takeTest: 'Riješi test razine',
+    nextStep: 'Sljedeći korak · poglavlje {n} od {total}',
+    chaptersAria: 'Poglavlje {n} od {total}',
+    duelAgainst: 'Dvoboj: {adversaire}',
+    continue: 'Nastavi',
     daily: 'Izazov dana',
+    dailyTodo: 'Za učiniti',
+    streak: 'Niz',
+    days: 'Dani: {n}',
+    alsoForYou: 'Još za tebe',
+    reviewLastGame: 'Pregledaj zadnju partiju',
   },
 
   auth: {
@@ -767,6 +889,10 @@ export const hr: Traduction = {
     trapResume: 'Nastavi',
   },
 
+  lessonExtra: {
+    carryOn: 'Nastavi',
+  },
+
   draw: {
     title: 'Ždrijeb',
     white: 'Bijeli',
@@ -775,13 +901,40 @@ export const hr: Traduction = {
 
   arena: {
     soloTitle: 'Turnir protiv računala',
+    howMany: 'Koliko protivnika',
+    opponentsCount: 'Protivnici: {n}',
+    theirStrength: 'Njihova snaga',
+    level: 'Razina',
+    roundOf: 'Kolo {n} od {total}',
+    newTournament: 'Novi turnir',
+    standings: 'Tablica',
+    round: 'Kolo {n}',
+    back: '← Natrag na turnire',
+    variedStrengths: 'Različita snaga',
+    sameLevel: 'Svi na istoj razini',
+    yourTournament: 'Tvoj turnir',
+    youWin: 'Pobjeđuješ na turniru.',
+    abandon: 'Napusti ovaj turnir',
+    playThisGame: 'Odigraj ovu partiju',
   },
 
   studies: {
     share: 'Podijeli',
   },
 
+  tournament: {
+    allArenas: 'Sve arene',
+    nobodyRegistered: 'Još nitko nije prijavljen.',
+    signIn: 'Prijavi se',
+    startsAt: 'Počinje u {heure}.',
+  },
+
   watch: {
+    join: 'pridruži se',
+    intro: 'Partije u tijeku, partije koje traže protivnika i igre prijatelja protiv računala.',
+    noFriendPlaying: 'Nitko od prijatelja sada ne igra',
+    seeAllGames: 'Pogledaj sve partije',
+    nobodyPlaying: 'Sada nitko ne igra',
     seeWhoPlays: 'Pogledaj tko igra',
   },
 
@@ -852,7 +1005,9 @@ export const hr: Traduction = {
 
   niveaux: {
     debutant: 'Početnik',
+    club: 'Klub',
     confirme: 'Napredni',
+    fort: 'Jaki',
   },
 
   arbitrage: {
@@ -968,6 +1123,7 @@ export const hr: Traduction = {
   admin: {
     title: 'Administracija',
     tabTools: 'Alati',
+    halfMovesGames: 'Partije: {n}',
     announceSend: 'Pošalji',
     notFound: 'Ova stranica ne postoji',
     modeComputer: 'Protiv računala',
@@ -976,10 +1132,12 @@ export const hr: Traduction = {
     paceClassical: 'Klasični',
     puzzles: 'Problemi',
     filterOnline: 'Na mreži',
+    gamesCount: 'Partije: {n}',
     password: 'Lozinka',
     onlineMeasure: 'Na mreži',
     white: 'Bijeli',
     black: 'Crni',
+    deleteGame: 'Izbriši ovu partiju',
   },
 
   common: {

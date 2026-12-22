@@ -263,6 +263,7 @@ export const ca: Traduction = {
   },
 
   friendGame: {
+    title: 'Jugar contra algú',
     timeControl: 'Ritme de joc',
     yourColour: 'El teu color',
     colourRandom: 'Atzar',
@@ -271,6 +272,7 @@ export const ca: Traduction = {
     ratedLabel: 'Partida puntuada',
     rated: 'Puntuada',
     copyFailed: 'No s’ha pogut copiar',
+    challengeSent: 'Desafiament enviat a {pseudo}.',
   },
 
   next: {
@@ -317,6 +319,12 @@ export const ca: Traduction = {
     yourUsernameOn: 'el teu usuari de {service}',
     vsComputer: 'Contra l’ordinador',
     vsSomeone: 'Contra algú',
+    won: 'Guanyada',
+    lost: 'Perduda',
+    title: 'Les teves partides',
+    versus: 'contra {nom}',
+    someOpponent: 'un rival',
+    level: '· nivell {n}',
   },
 
   guided2: {
@@ -336,6 +344,12 @@ export const ca: Traduction = {
     download: "Baixar l'aplicació",
     upToDate: 'Al dia',
     update: 'Actualitzar',
+  },
+
+  leaderboard: {
+    unavailable: 'Classificació no disponible',
+    empty: 'Encara no hi ha ningú a la classificació',
+    gamesAndWinRate: '{n} partides · {taux}% de victòries',
   },
 
   game: {
@@ -440,6 +454,10 @@ export const ca: Traduction = {
     yourMove: 'La teva jugada',
   },
 
+  ia: {
+    customAdd: 'Afegir',
+  },
+
   commentary: {
     best: 'millor',
     resumeShort: 'Reprendre',
@@ -506,8 +524,13 @@ export const ca: Traduction = {
     title: 'El teu nivell',
   },
 
+  principles: {
+    allPhases: 'Tot',
+  },
+
   elo: {
     title: 'Calculadora Elo',
+    yourGames: 'Les teves partides',
   },
 
   listen: {
@@ -522,6 +545,7 @@ export const ca: Traduction = {
     next: 'Problema següent',
     showSolution: 'Mostrar la solució',
     themes: 'Temes',
+    streak: 'Ratxa',
     loadFailed: "No s'ha pogut carregar cap problema.",
     noneAvailable: 'No hi ha cap problema disponible',
     onlyOne: "Troba la millor jugada. Només n'hi ha una.",
@@ -574,8 +598,24 @@ export const ca: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'queden {n} dies',
     title: 'Correspondència',
+    hint: "Una jugada quan puguis. Ningú espera davant d'una pantalla.",
+    needsAccount: 'La correspondència requereix un compte',
+    noGame: "Cap partida. Comença'n una amb algú de la teva agenda.",
     newGame: 'Partida nova',
+    playSomeone: 'Jugar contra algú',
+    yourTurnIn: 'Et toca: {temps}',
+    waiting: 'En espera',
+    overdue: 'fora de termini',
+    hoursLeft: 'queden {n} h',
+    resignConfirm: 'Vols abandonar aquesta partida?',
+    versus: 'contra {nom}',
+    gameOver: 'Partida acabada: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} dies',
   },
 
   errors: {
@@ -588,25 +628,94 @@ export const ca: Traduction = {
   openings: {
     movesCount: '{n} jugades',
     movesCountOne: '{n} jugada',
+    gamesCount: '{n} partides',
     title: 'Obertures',
     whiteWins: 'Blanques',
     blackWins: 'Negres',
+    unlisted: 'Aquesta posició no està catalogada. Fes una jugada coneguda o tria una obertura.',
+    continuations: 'Continuacions teòriques',
+    searchOpening: 'Cerca una obertura o un codi ECO…',
+    searchTitle: 'Cercar una obertura',
     bandBeginner: 'Principiant',
+    bandClub: 'Club',
+    bandStrong: 'Fort',
+    whatIsPlayed: 'El que es juga aquí',
+  },
+
+  career: {
+    tag: 'Mode carrera',
+    needsAccount: 'La carrera et guarda el lloc.',
+    finished: 'Carrera acabada.',
+    starsTitle: 'Estrelles guanyades en tots els capítols',
+    badgesTitle: 'Fites desbloquejades',
+    reviewLesson: 'Repassar la lliçó',
+    playAnyway: 'Jugar igualment',
+    comingUp: 'aviat',
+    chapterOf: 'Capítol {n} de {total}',
   },
 
   friends: {
+    requestSent: 'Sol·licitud enviada a {pseudo}.',
+    title: 'Els meus amics',
+    hint: 'Afegeix la gent amb qui jugues i comença una partida amb un clic.',
+    needsAccount: "L'agenda requereix un compte",
+    challengeSent: 'Desafiament enviat a {pseudo}.',
+    inviteTitle: 'Convidar algú que encara no hi és',
+    inviteHint: 'Envia aquest enllaç. Quan es creï el compte, ja sereu amics.',
     manyRequests: "Sol·licituds d'amistat: {n}",
+    accept: 'Acceptar',
     decline: 'Rebutjar',
+    searchPlaceholder: "Nom d'usuari…",
+    searchAria: 'Cercar un jugador',
+    nobodyNamed: "Ningú amb aquest nom. Envia més aviat l'enllaç d'invitació.",
+    add: 'Afegir',
+    myBook: 'La meva agenda',
     timeControl: 'Ritme de joc',
+    challengeSomeone: 'Desafiar {pseudo}',
     play: 'Jugar',
+    remove: 'Treure {pseudo}',
+    pendingGames: 'Partides en espera',
+    join: 'Unir-se',
+    deleteGame: 'Eliminar aquesta partida',
+    expiresIn: "caduca d'aquí a {temps}",
     online: 'En línia',
+    offline: 'Desconnectat',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · rècord {record}',
     statistics: 'Estadístiques',
+    memberSinceDate: 'Membre des de {date}',
+    seeLeaderboard: 'Veure la classificació',
+    yourRatings: 'Les teves puntuacions',
+    detailedStats: 'Estadístiques detallades',
+    noRatedGame: 'Cap partida puntuada',
+    challengeFriend: 'Desafiar un amic',
+    ratingHistoryTitle: 'Evolució de la puntuació',
     recentGames: 'Partides recents',
+    analyseThisGame: 'Analitzar aquesta partida',
+    yourAccount: 'El teu compte',
     signOut: 'Tanca la sessió',
+    today: 'avui',
+    yesterday: 'ahir',
     emailConfirm: 'Confirmar',
+  },
+
+  stats: {
+    title: 'Les meves estadístiques',
+    noGame: 'Encara cap partida puntuada',
+    noGameHint: 'Juga unes quantes partides amb un amic: les teves estadístiques apareixeran aquí.',
+    days30: '30 dies',
+    year1: '1 any',
+    all: 'Tot',
+    allGames: 'Totes les partides',
+    asWhite: 'Amb blanques',
+    asBlack: 'Amb negres',
+    gamesCount: '{n} partides',
+    weakSpot: 'El teu punt feble:',
+    byOpening: 'Per obertura',
+    bySpeed: 'Per ritme de joc',
+    howGamesEnd: 'Com acaben les teves partides',
   },
 
   notifications: {
@@ -719,8 +828,21 @@ export const ca: Traduction = {
   },
 
   chemin: {
+    topRank: 'el rang més alt',
     tierUnknown: 'El teu nivell',
+    whatCostsPoints: 'El que et costa punts',
+    noLevelTitle: 'Quin nivell tens?',
+    takeTest: 'Fer la prova de nivell',
+    nextStep: 'Següent etapa · capítol {n} de {total}',
+    chaptersAria: 'Capítol {n} de {total}',
+    duelAgainst: 'Duel contra {adversaire}',
+    continue: 'Continuar',
     daily: 'Repte del dia',
+    dailyTodo: 'Per fer',
+    streak: 'Ratxa',
+    days: '{n} dies',
+    alsoForYou: 'També per a tu',
+    reviewLastGame: "Repassar l'última partida",
   },
 
   auth: {
@@ -769,6 +891,10 @@ export const ca: Traduction = {
     trapResume: 'Reprendre',
   },
 
+  lessonExtra: {
+    carryOn: 'Continuar',
+  },
+
   draw: {
     title: 'Sorteig',
     white: 'Blanques',
@@ -777,13 +903,41 @@ export const ca: Traduction = {
 
   arena: {
     soloTitle: "Torneig contra l'ordinador",
+    howMany: 'Quants rivals',
+    opponentsCount: '{n} rivals',
+    theirStrength: 'La seva força',
+    level: 'Nivell',
+    roundOf: 'Ronda {n} de {total}',
+    newTournament: 'Nou torneig',
+    standings: 'Classificació',
+    round: 'Ronda {n}',
+    back: '← Tornar als tornejos',
+    variedStrengths: 'Forces variades',
+    sameLevel: 'Tots al mateix nivell',
+    yourTournament: 'El teu torneig',
+    youWin: 'Guanyes el torneig.',
+    abandon: 'Abandonar aquest torneig',
+    playThisGame: 'Jugar aquesta partida',
   },
 
   studies: {
     share: 'Compartir',
   },
 
+  tournament: {
+    allArenas: 'Totes les arenes',
+    nobodyRegistered: 'Encara no hi ha ningú inscrit.',
+    signIn: 'Iniciar sessió',
+    startsAt: 'Comença a les {heure}.',
+  },
+
   watch: {
+    join: 'unir-se',
+    intro:
+      "Les partides en curs, les que busquen rival i el que els teus amics juguen contra l'ordinador.",
+    noFriendPlaying: 'Cap amic teu està jugant ara',
+    seeAllGames: 'Veure totes les partides',
+    nobodyPlaying: 'Ningú està jugant ara',
     seeWhoPlays: 'Veure qui juga',
   },
 
@@ -855,7 +1009,9 @@ export const ca: Traduction = {
 
   niveaux: {
     debutant: 'Principiant',
+    club: 'Club',
     confirme: 'Avançat',
+    fort: 'Fort',
   },
 
   arbitrage: {
@@ -971,6 +1127,7 @@ export const ca: Traduction = {
   admin: {
     title: 'Administració',
     tabTools: 'Eines',
+    halfMovesGames: '{n} partides',
     announceSend: 'Enviar',
     notFound: 'Aquesta pàgina no existeix',
     modeComputer: 'Contra l’ordinador',
@@ -979,10 +1136,12 @@ export const ca: Traduction = {
     paceClassical: 'Clàssica',
     puzzles: 'Problemes',
     filterOnline: 'En línia',
+    gamesCount: '{n} partides',
     password: 'Contrasenya',
     onlineMeasure: 'En línia',
     white: 'Blanques',
     black: 'Negres',
+    deleteGame: 'Eliminar aquesta partida',
   },
 
   common: {

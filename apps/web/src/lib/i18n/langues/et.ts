@@ -262,6 +262,7 @@ export const et: Traduction = {
   },
 
   friendGame: {
+    title: 'Mängi kellegagi',
     timeControl: 'Ajakontroll',
     yourColour: 'Sinu värv',
     colourRandom: 'Juhuslik',
@@ -270,6 +271,7 @@ export const et: Traduction = {
     ratedLabel: 'Reitinguga partii',
     rated: 'Reitinguga',
     copyFailed: 'Kopeerimine ebaõnnestus',
+    challengeSent: 'Väljakutse saadetud: {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const et: Traduction = {
     yourUsernameOn: 'sinu nimi: {service}',
     vsComputer: 'Arvuti vastu',
     vsSomeone: 'Kellegi vastu',
+    won: 'Võit',
+    lost: 'Kaotus',
+    title: 'Sinu partiid',
+    versus: 'vastane: {nom}',
+    someOpponent: 'tundmatu',
+    level: '· tase {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const et: Traduction = {
     download: 'Laadi rakendus alla',
     upToDate: 'Ajakohane',
     update: 'Uuenda',
+  },
+
+  leaderboard: {
+    unavailable: 'Edetabel pole saadaval',
+    empty: 'Edetabelis pole veel kedagi',
+    gamesAndWinRate: '{n} partiid · {taux}% võite',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const et: Traduction = {
     yourMove: 'Sinu käik',
   },
 
+  ia: {
+    customAdd: 'Lisa',
+  },
+
   commentary: {
     best: 'parim',
     resumeShort: 'Jätka',
@@ -506,8 +524,13 @@ export const et: Traduction = {
     title: 'Sinu aste',
   },
 
+  principles: {
+    allPhases: 'Kõik',
+  },
+
   elo: {
     title: 'Elo kalkulaator',
+    yourGames: 'Sinu partiid',
   },
 
   listen: {
@@ -522,6 +545,7 @@ export const et: Traduction = {
     next: 'Järgmine ülesanne',
     showSolution: 'Näita lahendust',
     themes: 'Teemad',
+    streak: 'Seeria',
     loadFailed: 'Ülesannet ei õnnestunud laadida.',
     noneAvailable: 'Ühtegi ülesannet pole saadaval',
     onlyOne: 'Leia parim käik. Neid on ainult üks.',
@@ -574,8 +598,24 @@ export const et: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'jäänud {n} päeva',
     title: 'Kirimale',
+    hint: 'Käik siis, kui saad. Keegi ei oota ekraani ees.',
+    needsAccount: 'Kirimale jaoks on vaja kontot',
+    noGame: 'Partiisid pole. Alusta mõne oma kontaktiga.',
     newGame: 'Uus partii',
+    playSomeone: 'Mängi kellegagi',
+    yourTurnIn: 'Sinu käik: {temps}',
+    waiting: 'Ootel',
+    overdue: 'tähtaeg möödas',
+    hoursLeft: 'jäänud {n} t',
+    resignConfirm: 'Kas annad selle partii alla?',
+    versus: 'vastane: {nom}',
+    gameOver: 'Partii läbi: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} päeva',
   },
 
   errors: {
@@ -588,25 +628,94 @@ export const et: Traduction = {
   openings: {
     movesCount: '{n} käiku',
     movesCountOne: '{n} käik',
+    gamesCount: '{n} partiid',
     title: 'Avangud',
     whiteWins: 'Valge',
     blackWins: 'Must',
+    unlisted: 'Seda seisu pole kataloogis. Tee tuntud käik või vali avang.',
+    continuations: 'Teooria jätkud',
+    searchOpening: 'Otsi avangut või ECO-koodi…',
+    searchTitle: 'Otsi avangut',
     bandBeginner: 'Algaja',
+    bandClub: 'Klubi',
+    bandStrong: 'Tugevad',
+    whatIsPlayed: 'Mida siin mängitakse',
+  },
+
+  career: {
+    tag: 'Karjäärirežiim',
+    needsAccount: 'Karjäär jätab su koha meelde.',
+    finished: 'Karjäär on läbitud.',
+    starsTitle: 'Kõigist peatükkidest teenitud tähed',
+    badgesTitle: 'Avatud saavutused',
+    reviewLesson: 'Korda õppetundi',
+    playAnyway: 'Mängi ikkagi',
+    comingUp: 'tulekul',
+    chapterOf: 'Peatükk {n}/{total}',
   },
 
   friends: {
+    requestSent: 'Kutse saadetud: {pseudo}.',
+    title: 'Minu sõbrad',
+    hint: 'Lisa need, kellega mängid, ja alusta partiid ühe klõpsuga.',
+    needsAccount: 'Kontaktide jaoks on vaja kontot',
+    challengeSent: 'Väljakutse saadetud: {pseudo}.',
+    inviteTitle: 'Kutsu keegi, keda siin veel pole',
+    inviteHint: 'Saada see link. Kui konto on loodud, olete kohe sõbrad.',
     manyRequests: 'Sõbrakutseid: {n}',
+    accept: 'Võta vastu',
     decline: 'Keeldu',
+    searchPlaceholder: 'Kasutajanimi…',
+    searchAria: 'Otsi mängijat',
+    nobodyNamed: 'Sellise nimega kedagi pole. Saada parem kutselink.',
+    add: 'Lisa',
+    myBook: 'Minu kontaktid',
     timeControl: 'Ajakontroll',
+    challengeSomeone: 'Kutsu välja: {pseudo}',
     play: 'Mängi',
+    remove: 'Eemalda: {pseudo}',
+    pendingGames: 'Ootel partiid',
+    join: 'Liitu',
+    deleteGame: 'Kustuta see partii',
+    expiresIn: 'aegub: {temps}',
     online: 'Võrgus',
+    offline: 'Võrgust väljas',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · tipp {record}',
     statistics: 'Statistika',
+    memberSinceDate: 'Liige alates {date}',
+    seeLeaderboard: 'Vaata edetabelit',
+    yourRatings: 'Sinu reitingud',
+    detailedStats: 'Üksikasjalik statistika',
+    noRatedGame: 'Reitinguga partiisid pole',
+    challengeFriend: 'Kutsu sõber välja',
+    ratingHistoryTitle: 'Reitingu muutumine',
     recentGames: 'Viimased partiid',
+    analyseThisGame: 'Analüüsi seda partiid',
+    yourAccount: 'Sinu konto',
     signOut: 'Logi välja',
+    today: 'täna',
+    yesterday: 'eile',
     emailConfirm: 'Kinnita',
+  },
+
+  stats: {
+    title: 'Minu statistika',
+    noGame: 'Reitinguga partiisid veel pole',
+    noGameHint: 'Mängi sõbraga mõni partii ja statistika ilmub siia.',
+    days30: '30 päeva',
+    year1: '1 aasta',
+    all: 'Kõik',
+    allGames: 'Kõik partiid',
+    asWhite: 'Valgetega',
+    asBlack: 'Mustadega',
+    gamesCount: '{n} partiid',
+    weakSpot: 'Sinu nõrk koht:',
+    byOpening: 'Avangu järgi',
+    bySpeed: 'Ajakontrolli järgi',
+    howGamesEnd: 'Kuidas su partiid lõpevad',
   },
 
   notifications: {
@@ -717,8 +826,21 @@ export const et: Traduction = {
   },
 
   chemin: {
+    topRank: 'kõrgeim auaste',
     tierUnknown: 'Sinu aste',
+    whatCostsPoints: 'Mis sulle punkte maksab',
+    noLevelTitle: 'Mis tasemel sa oled?',
+    takeTest: 'Tee tasemetest',
+    nextStep: 'Järgmine samm · peatükk {n}/{total}',
+    chaptersAria: 'Peatükk {n}/{total}',
+    duelAgainst: 'Duell: {adversaire}',
+    continue: 'Jätka',
     daily: 'Päeva väljakutse',
+    dailyTodo: 'Tegemata',
+    streak: 'Seeria',
+    days: '{n} päeva',
+    alsoForYou: 'Sulle veel',
+    reviewLastGame: 'Vaata üle viimane partii',
   },
 
   auth: {
@@ -767,6 +889,10 @@ export const et: Traduction = {
     trapResume: 'Jätka',
   },
 
+  lessonExtra: {
+    carryOn: 'Jätka',
+  },
+
   draw: {
     title: 'Loosimine',
     white: 'Valge',
@@ -775,13 +901,40 @@ export const et: Traduction = {
 
   arena: {
     soloTitle: 'Turniir arvuti vastu',
+    howMany: 'Mitu vastast',
+    opponentsCount: '{n} vastast',
+    theirStrength: 'Nende tugevus',
+    level: 'Tase',
+    roundOf: 'Voor {n}/{total}',
+    newTournament: 'Uus turniir',
+    standings: 'Tabel',
+    round: 'Voor {n}',
+    back: '← Tagasi turniiride juurde',
+    variedStrengths: 'Erinev tugevus',
+    sameLevel: 'Kõik samal tasemel',
+    yourTournament: 'Sinu turniir',
+    youWin: 'Sa võidad turniiri.',
+    abandon: 'Lahku turniirilt',
+    playThisGame: 'Mängi see partii',
   },
 
   studies: {
     share: 'Jaga',
   },
 
+  tournament: {
+    allArenas: 'Kõik areenid',
+    nobodyRegistered: 'Keegi pole veel registreerunud.',
+    signIn: 'Logi sisse',
+    startsAt: 'Algab kell {heure}.',
+  },
+
   watch: {
+    join: 'liitu',
+    intro: 'Käimasolevad partiid, vastast otsivad partiid ja sõprade mängud arvutiga.',
+    noFriendPlaying: 'Ükski sõber praegu ei mängi',
+    seeAllGames: 'Vaata kõiki partiisid',
+    nobodyPlaying: 'Praegu ei mängi keegi',
     seeWhoPlays: 'Vaata, kes mängib',
   },
 
@@ -852,7 +1005,9 @@ export const et: Traduction = {
 
   niveaux: {
     debutant: 'Algaja',
+    club: 'Klubi',
     confirme: 'Edasijõudnu',
+    fort: 'Tugevad',
   },
 
   arbitrage: {
@@ -968,6 +1123,7 @@ export const et: Traduction = {
   admin: {
     title: 'Haldus',
     tabTools: 'Tööriistad',
+    halfMovesGames: '{n} partiid',
     announceSend: 'Saada',
     notFound: 'Seda lehte pole olemas',
     modeComputer: 'Arvuti vastu',
@@ -976,10 +1132,12 @@ export const et: Traduction = {
     paceClassical: 'Klassikaline',
     puzzles: 'Ülesanded',
     filterOnline: 'Võrgus',
+    gamesCount: '{n} partiid',
     password: 'Parool',
     onlineMeasure: 'Võrgus',
     white: 'Valge',
     black: 'Must',
+    deleteGame: 'Kustuta see partii',
   },
 
   common: {

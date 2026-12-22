@@ -288,6 +288,7 @@ export const ja: Traduction = {
   },
 
   friendGame: {
+    title: '誰かと対局',
     timeControl: '持ち時間',
     yourColour: '手番の色',
     colourRandom: 'ランダム',
@@ -296,6 +297,7 @@ export const ja: Traduction = {
     ratedLabel: 'レート戦',
     rated: 'レートあり',
     copyFailed: 'コピーできませんでした',
+    challengeSent: '{pseudo}さんに挑戦を送りました。',
   },
 
   next: {
@@ -343,6 +345,12 @@ export const ja: Traduction = {
     yourUsernameOn: '{service}のユーザー名',
     vsComputer: 'コンピューターと対局',
     vsSomeone: '誰かと対局',
+    won: '勝ち',
+    lost: '負け',
+    title: 'あなたの対局',
+    versus: '相手：{nom}',
+    someOpponent: '不明',
+    level: '・レベル{n}',
   },
 
   guided2: {
@@ -362,6 +370,12 @@ export const ja: Traduction = {
     download: 'アプリをダウンロード',
     upToDate: '最新です',
     update: '更新',
+  },
+
+  leaderboard: {
+    unavailable: 'ランキングを表示できません',
+    empty: 'ランキングにはまだ誰もいません',
+    gamesAndWinRate: '{n}局・勝率{taux}%',
   },
 
   game: {
@@ -496,6 +510,10 @@ export const ja: Traduction = {
     stopSpeaking: '読み上げを止める',
   },
 
+  ia: {
+    customAdd: '追加',
+  },
+
   commentary: {
     best: '最善',
     resumeShort: '再開',
@@ -587,8 +605,13 @@ export const ja: Traduction = {
     title: 'あなたの段階',
   },
 
+  principles: {
+    allPhases: 'すべて',
+  },
+
   elo: {
     title: 'レーティング計算機',
+    yourGames: 'あなたの対局',
   },
 
   listen: {
@@ -666,8 +689,24 @@ export const ja: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '残り{n}日',
     title: '通信対局',
+    hint: '好きなときに一手。画面の前で待つ人はいません。',
+    needsAccount: '通信対局にはアカウントが必要です',
+    noGame: '対局はありません。アドレス帳の誰かと始めましょう。',
     newGame: '新しい対局',
+    playSomeone: '誰かと対局',
+    yourTurnIn: 'あなたの番：{temps}',
+    waiting: '待機中',
+    overdue: '期限切れ',
+    hoursLeft: '残り{n}時間',
+    resignConfirm: 'この対局を投了しますか？',
+    versus: '相手：{nom}',
+    gameOver: '対局終了：{resultat}。',
+  },
+
+  streak: {
+    days: '{n}日',
   },
 
   errors: {
@@ -680,6 +719,7 @@ export const ja: Traduction = {
   openings: {
     movesCount: '{n} 手',
     movesCountOne: '{n} 手',
+    gamesCount: '{n}局',
     title: 'オープニング',
     subtitle: '収録3810。説明つきで、その場で指せます。',
     explorer: 'エクスプローラー',
@@ -691,21 +731,61 @@ export const ja: Traduction = {
     whiteWins: '白',
     draws: '引き分け',
     blackWins: '黒',
+    unlisted: 'この局面は登録されていません。知られた手を指すか、オープニングを選んでください。',
+    continuations: '定跡の続き',
+    searchOpening: 'オープニングまたはECOコードを検索…',
+    searchTitle: 'オープニングを検索',
     bandBeginner: '入門',
+    bandClub: 'クラブ',
+    bandStrong: '強豪',
+    whatIsPlayed: 'ここで指される手',
     masterGames: 'マスターの対局',
   },
 
+  career: {
+    tag: 'キャリアモード',
+    needsAccount: 'キャリアは進み具合を保存します。',
+    finished: 'キャリア完了。',
+    starsTitle: '全章で獲得した星',
+    badgesTitle: '獲得した実績',
+    reviewLesson: 'レッスンを復習',
+    playAnyway: 'それでも指す',
+    comingUp: '近日公開',
+    chapterOf: '第{n}章（全{total}章）',
+  },
+
   friends: {
+    requestSent: '{pseudo}さんに申請を送りました。',
+    title: '友達',
+    hint: '一緒に指す人を追加して、ワンクリックで対局を始めましょう。',
+    needsAccount: 'アドレス帳にはアカウントが必要です',
+    challengeSent: '{pseudo}さんに挑戦を送りました。',
+    inviteTitle: 'まだここにいない人を招待',
+    inviteHint: 'このリンクを送ってください。アカウントを作るとすぐに友達になります。',
     manyRequests: '友達申請{n}件',
+    accept: '承認',
     decline: '断る',
+    searchPlaceholder: 'ユーザー名…',
+    searchAria: 'プレイヤーを検索',
+    nobodyNamed: 'その名前の人はいません。招待リンクを送りましょう。',
+    add: '追加',
+    myBook: 'アドレス帳',
     timeControl: '持ち時間',
+    challengeSomeone: '{pseudo}さんに挑戦',
     play: '対局',
+    remove: '{pseudo}さんを削除',
+    pendingGames: '待機中の対局',
+    join: '参加',
+    deleteGame: 'この対局を削除',
+    expiresIn: 'あと{temps}で期限切れ',
     online: 'オンライン',
+    offline: 'オフライン',
   },
 
   profile: {
     title: 'プロフィール',
     rating: 'レーティング',
+    eloAndPeak: 'レート{elo}・最高{record}',
     provisional: '暫定',
     gamesPlayed: '対局',
     winRate: '勝ち',
@@ -714,13 +794,38 @@ export const ja: Traduction = {
     ratingHistory: 'レーティングの推移',
     strengths: '強み',
     weaknesses: '課題',
+    memberSinceDate: '{date}から参加',
+    seeLeaderboard: 'ランキングを見る',
+    yourRatings: 'あなたのレート',
+    detailedStats: '詳しい統計',
+    noRatedGame: 'レート戦なし',
+    challengeFriend: '友達に挑戦',
+    ratingHistoryTitle: 'レートの推移',
     recentGames: '最近の対局',
+    analyseThisGame: 'この対局を解析',
+    yourAccount: 'あなたのアカウント',
     signOut: 'ログアウト',
+    today: '今日',
+    yesterday: '昨日',
     emailConfirm: '確定',
     memberSince: '登録',
   },
 
   stats: {
+    title: '統計',
+    noGame: 'レート戦はまだありません',
+    noGameHint: '友達と何局か指すと、ここに統計が表示されます。',
+    days30: '30日',
+    year1: '1年',
+    all: 'すべて',
+    allGames: 'すべての対局',
+    asWhite: '白番',
+    asBlack: '黒番',
+    gamesCount: '{n}局',
+    weakSpot: '弱点：',
+    byOpening: 'オープニング別',
+    bySpeed: '持ち時間別',
+    howGamesEnd: '対局の終わり方',
     endings: {
       checkmate: 'チェックメイト',
     },
@@ -836,9 +941,21 @@ export const ja: Traduction = {
   },
 
   chemin: {
+    topRank: '最高ランク',
     tierUnknown: 'あなたの段階',
+    whatCostsPoints: '点を失う原因',
+    noLevelTitle: '今のレベルは？',
+    takeTest: 'レベルテストを受ける',
+    nextStep: '次のステップ・第{n}章（全{total}章）',
+    chaptersAria: '第{n}章（全{total}章）',
+    duelAgainst: '{adversaire}との対決',
+    continue: '続ける',
     daily: '今日の挑戦',
+    dailyTodo: '未完了',
     streak: '連続正解',
+    days: '{n}日',
+    alsoForYou: 'こちらもおすすめ',
+    reviewLastGame: '最後の対局を振り返る',
   },
 
   auth: {
@@ -897,6 +1014,7 @@ export const ja: Traduction = {
 
   lessonExtra: {
     showMe: '見せて',
+    carryOn: '続ける',
   },
 
   draw: {
@@ -907,13 +1025,40 @@ export const ja: Traduction = {
 
   arena: {
     soloTitle: 'コンピューターとのトーナメント',
+    howMany: '対戦相手の人数',
+    opponentsCount: '対戦相手{n}人',
+    theirStrength: '相手の強さ',
+    level: 'レベル',
+    roundOf: '第{n}回戦（全{total}回戦）',
+    newTournament: '新しいトーナメント',
+    standings: '順位表',
+    round: '第{n}回戦',
+    back: '← トーナメント一覧へ',
+    variedStrengths: 'さまざまな強さ',
+    sameLevel: '全員同じレベル',
+    yourTournament: 'あなたのトーナメント',
+    youWin: 'トーナメント優勝です。',
+    abandon: 'このトーナメントをやめる',
+    playThisGame: 'この対局を指す',
   },
 
   studies: {
     share: '共有',
   },
 
+  tournament: {
+    allArenas: 'すべてのアリーナ',
+    nobodyRegistered: 'まだ誰も登録していません。',
+    signIn: 'ログイン',
+    startsAt: '{heure}開始。',
+  },
+
   watch: {
+    join: '参加',
+    intro: '進行中の対局、相手を募集中の対局、友達とコンピューターの対局。',
+    noFriendPlaying: '今、対局中の友達はいません',
+    seeAllGames: 'すべての対局を見る',
+    nobodyPlaying: '今は誰も対局していません',
     seeWhoPlays: '対局中の人を見る',
   },
 
@@ -1012,7 +1157,9 @@ export const ja: Traduction = {
 
   niveaux: {
     debutant: '入門',
+    club: 'クラブ',
     confirme: '上級',
+    fort: '強豪',
   },
 
   arbitrage: {
@@ -1134,6 +1281,7 @@ export const ja: Traduction = {
   admin: {
     title: '管理',
     tabTools: 'ツール',
+    halfMovesGames: '{n}局',
     announceSend: '送信',
     notFound: 'このページは存在しません',
     modeComputer: 'コンピューターと対局',
@@ -1143,10 +1291,12 @@ export const ja: Traduction = {
     puzzles: '戦術問題',
     statusCheckmate: 'チェックメイト',
     filterOnline: 'オンライン',
+    gamesCount: '{n}局',
     password: 'パスワード',
     onlineMeasure: 'オンライン',
     white: '白',
     black: '黒',
+    deleteGame: 'この対局を削除',
   },
 
   parts: {

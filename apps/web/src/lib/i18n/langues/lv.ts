@@ -262,6 +262,7 @@ export const lv: Traduction = {
   },
 
   friendGame: {
+    title: 'Spēlēt pret kādu',
     timeControl: 'Laika kontrole',
     yourColour: 'Tava krāsa',
     colourRandom: 'Nejauši',
@@ -270,6 +271,7 @@ export const lv: Traduction = {
     ratedLabel: 'Reitinga partija',
     rated: 'Ar reitingu',
     copyFailed: 'Neizdevās nokopēt',
+    challengeSent: 'Izaicinājums nosūtīts: {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const lv: Traduction = {
     yourUsernameOn: 'tavs vārds vietnē {service}',
     vsComputer: 'Pret datoru',
     vsSomeone: 'Pret kādu',
+    won: 'Uzvara',
+    lost: 'Zaudējums',
+    title: 'Tavas partijas',
+    versus: 'pretinieks: {nom}',
+    someOpponent: 'nezināms',
+    level: '· {n}. līmenis',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const lv: Traduction = {
     download: 'Lejupielādēt lietotni',
     upToDate: 'Atjaunināta',
     update: 'Atjaunināt',
+  },
+
+  leaderboard: {
+    unavailable: 'Līderu saraksts nav pieejams',
+    empty: 'Līderu sarakstā vēl neviena nav',
+    gamesAndWinRate: 'Partijas: {n} · uzvaras: {taux}%',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const lv: Traduction = {
     yourMove: 'Tavs gājiens',
   },
 
+  ia: {
+    customAdd: 'Pievienot',
+  },
+
   commentary: {
     best: 'labākais',
     resumeShort: 'Turpināt',
@@ -505,8 +523,13 @@ export const lv: Traduction = {
     title: 'Tava pakāpe',
   },
 
+  principles: {
+    allPhases: 'Viss',
+  },
+
   elo: {
     title: 'Elo kalkulators',
+    yourGames: 'Tavas partijas',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const lv: Traduction = {
     next: 'Nākamais uzdevums',
     showSolution: 'Rādīt atrisinājumu',
     themes: 'Tēmas',
+    streak: 'Sērija',
     loadFailed: 'Neizdevās ielādēt uzdevumu.',
     noneAvailable: 'Nav pieejamu uzdevumu',
     onlyOne: 'Atrodi labāko gājienu. Tas ir tikai viens.',
@@ -573,8 +597,24 @@ export const lv: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'atlikušas dienas: {n}',
     title: 'Korespondence',
+    hint: 'Gājiens, kad vari. Neviens negaida pie ekrāna.',
+    needsAccount: 'Korespondences spēlei vajadzīgs konts',
+    noGame: 'Nav partiju. Sāc ar kādu no kontaktiem.',
     newGame: 'Jauna partija',
+    playSomeone: 'Spēlēt pret kādu',
+    yourTurnIn: 'Tavs gājiens: {temps}',
+    waiting: 'Gaida',
+    overdue: 'termiņš pagājis',
+    hoursLeft: 'atlikušas {n} h',
+    resignConfirm: 'Padoties šajā partijā?',
+    versus: 'pretinieks: {nom}',
+    gameOver: 'Partija beigusies: {resultat}.',
+  },
+
+  streak: {
+    days: 'Dienas: {n}',
   },
 
   errors: {
@@ -587,25 +627,94 @@ export const lv: Traduction = {
   openings: {
     movesCount: 'gājieni: {n}',
     movesCountOne: 'gājieni: {n}',
+    gamesCount: 'Partijas: {n}',
     title: 'Atklātnes',
     whiteWins: 'Baltie',
     blackWins: 'Melnie',
+    unlisted: 'Šīs pozīcijas katalogā nav. Izdari zināmu gājienu vai izvēlies atklātni.',
+    continuations: 'Teorētiskie turpinājumi',
+    searchOpening: 'Meklēt atklātni vai ECO kodu…',
+    searchTitle: 'Meklēt atklātni',
     bandBeginner: 'Iesācējs',
+    bandClub: 'Klubs',
+    bandStrong: 'Spēcīgi',
+    whatIsPlayed: 'Ko te spēlē',
+  },
+
+  career: {
+    tag: 'Karjeras režīms',
+    needsAccount: 'Karjera atceras, kur tu esi.',
+    finished: 'Karjera pabeigta.',
+    starsTitle: 'Visās nodaļās iegūtās zvaigznes',
+    badgesTitle: 'Atbloķētie sasniegumi',
+    reviewLesson: 'Atkārtot mācību',
+    playAnyway: 'Tomēr spēlēt',
+    comingUp: 'drīzumā',
+    chapterOf: '{n}. nodaļa no {total}',
   },
 
   friends: {
+    requestSent: 'Pieprasījums nosūtīts: {pseudo}.',
+    title: 'Mani draugi',
+    hint: 'Pievieno tos, ar kuriem spēlē, un sāc partiju ar vienu klikšķi.',
+    needsAccount: 'Kontaktiem vajadzīgs konts',
+    challengeSent: 'Izaicinājums nosūtīts: {pseudo}.',
+    inviteTitle: 'Uzaicini kādu, kura te vēl nav',
+    inviteHint: 'Nosūti šo saiti. Tiklīdz konts izveidots, jūs būsiet draugi.',
     manyRequests: 'Draudzības pieprasījumi: {n}',
+    accept: 'Pieņemt',
     decline: 'Noraidīt',
+    searchPlaceholder: 'Lietotājvārds…',
+    searchAria: 'Meklēt spēlētāju',
+    nobodyNamed: 'Neviena ar šādu vārdu. Labāk nosūti ielūguma saiti.',
+    add: 'Pievienot',
+    myBook: 'Mani kontakti',
     timeControl: 'Laika kontrole',
+    challengeSomeone: 'Izaicināt: {pseudo}',
     play: 'Spēlēt',
+    remove: 'Noņemt: {pseudo}',
+    pendingGames: 'Gaidošās partijas',
+    join: 'Pievienoties',
+    deleteGame: 'Dzēst šo partiju',
+    expiresIn: 'beigsies pēc {temps}',
     online: 'Tiešsaistē',
+    offline: 'Bezsaistē',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · augstākais {record}',
     statistics: 'Statistika',
+    memberSinceDate: 'Dalībnieks kopš {date}',
+    seeLeaderboard: 'Skatīt līderu sarakstu',
+    yourRatings: 'Tavi reitingi',
+    detailedStats: 'Detalizēta statistika',
+    noRatedGame: 'Nav reitinga partiju',
+    challengeFriend: 'Izaicināt draugu',
+    ratingHistoryTitle: 'Reitinga izmaiņas',
     recentGames: 'Nesenās partijas',
+    analyseThisGame: 'Analizēt šo partiju',
+    yourAccount: 'Tavs konts',
     signOut: 'Izrakstīties',
+    today: 'šodien',
+    yesterday: 'vakar',
     emailConfirm: 'Apstiprināt',
+  },
+
+  stats: {
+    title: 'Mana statistika',
+    noGame: 'Vēl nav reitinga partiju',
+    noGameHint: 'Izspēlē dažas partijas ar draugu, un statistika parādīsies šeit.',
+    days30: '30 dienas',
+    year1: '1 gads',
+    all: 'Viss',
+    allGames: 'Visas partijas',
+    asWhite: 'Ar baltajiem',
+    asBlack: 'Ar melnajiem',
+    gamesCount: 'Partijas: {n}',
+    weakSpot: 'Tava vājā vieta:',
+    byOpening: 'Pēc atklātnes',
+    bySpeed: 'Pēc laika kontroles',
+    howGamesEnd: 'Kā beidzas tavas partijas',
   },
 
   notifications: {
@@ -716,8 +825,21 @@ export const lv: Traduction = {
   },
 
   chemin: {
+    topRank: 'augstākais rangs',
     tierUnknown: 'Tava pakāpe',
+    whatCostsPoints: 'Kas tev maksā punktus',
+    noLevelTitle: 'Kāds ir tavs līmenis?',
+    takeTest: 'Izpildīt līmeņa testu',
+    nextStep: 'Nākamais solis · {n}. nodaļa no {total}',
+    chaptersAria: '{n}. nodaļa no {total}',
+    duelAgainst: 'Duelis: {adversaire}',
+    continue: 'Turpināt',
     daily: 'Dienas izaicinājums',
+    dailyTodo: 'Jāizdara',
+    streak: 'Sērija',
+    days: 'Dienas: {n}',
+    alsoForYou: 'Arī tev',
+    reviewLastGame: 'Pārskatīt pēdējo partiju',
   },
 
   auth: {
@@ -766,6 +888,10 @@ export const lv: Traduction = {
     trapResume: 'Turpināt',
   },
 
+  lessonExtra: {
+    carryOn: 'Turpināt',
+  },
+
   draw: {
     title: 'Izloze',
     white: 'Baltie',
@@ -774,13 +900,40 @@ export const lv: Traduction = {
 
   arena: {
     soloTitle: 'Turnīrs pret datoru',
+    howMany: 'Cik pretinieku',
+    opponentsCount: 'Pretinieki: {n}',
+    theirStrength: 'Viņu spēks',
+    level: 'Līmenis',
+    roundOf: '{n}. kārta no {total}',
+    newTournament: 'Jauns turnīrs',
+    standings: 'Tabula',
+    round: '{n}. kārta',
+    back: '← Atpakaļ uz turnīriem',
+    variedStrengths: 'Dažāds spēks',
+    sameLevel: 'Visi vienā līmenī',
+    yourTournament: 'Tavs turnīrs',
+    youWin: 'Tu uzvari turnīrā.',
+    abandon: 'Pamest šo turnīru',
+    playThisGame: 'Spēlēt šo partiju',
   },
 
   studies: {
     share: 'Kopīgot',
   },
 
+  tournament: {
+    allArenas: 'Visas arēnas',
+    nobodyRegistered: 'Vēl neviens nav pieteicies.',
+    signIn: 'Pieslēgties',
+    startsAt: 'Sākums {heure}.',
+  },
+
   watch: {
+    join: 'pievienoties',
+    intro: 'Notiekošās partijas, partijas, kas meklē pretinieku, un draugu spēles pret datoru.',
+    noFriendPlaying: 'Neviens no draugiem tagad nespēlē',
+    seeAllGames: 'Skatīt visas partijas',
+    nobodyPlaying: 'Tagad neviens nespēlē',
     seeWhoPlays: 'Skatīt, kas spēlē',
   },
 
@@ -851,7 +1004,9 @@ export const lv: Traduction = {
 
   niveaux: {
     debutant: 'Iesācējs',
+    club: 'Klubs',
     confirme: 'Pieredzējis',
+    fort: 'Spēcīgi',
   },
 
   arbitrage: {
@@ -967,6 +1122,7 @@ export const lv: Traduction = {
   admin: {
     title: 'Pārvaldība',
     tabTools: 'Rīki',
+    halfMovesGames: 'Partijas: {n}',
     announceSend: 'Sūtīt',
     notFound: 'Šādas lapas nav',
     modeComputer: 'Pret datoru',
@@ -975,10 +1131,12 @@ export const lv: Traduction = {
     paceClassical: 'Klasiskais',
     puzzles: 'Uzdevumi',
     filterOnline: 'Tiešsaistē',
+    gamesCount: 'Partijas: {n}',
     password: 'Parole',
     onlineMeasure: 'Tiešsaistē',
     white: 'Baltie',
     black: 'Melnie',
+    deleteGame: 'Dzēst šo partiju',
   },
 
   common: {

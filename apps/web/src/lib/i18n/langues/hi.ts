@@ -288,6 +288,7 @@ export const hi: Traduction = {
   },
 
   friendGame: {
+    title: 'किसी के साथ खेलें',
     timeControl: 'समय',
     yourColour: 'तुम्हारा रंग',
     colourRandom: 'यादृच्छिक',
@@ -296,6 +297,7 @@ export const hi: Traduction = {
     ratedLabel: 'रेटेड बाज़ी',
     rated: 'रेटेड',
     copyFailed: 'कॉपी नहीं हो सका',
+    challengeSent: '{pseudo} को चुनौती भेजी गई।',
   },
 
   next: {
@@ -342,6 +344,12 @@ export const hi: Traduction = {
     yourUsernameOn: '{service} पर आपका यूज़रनेम',
     vsComputer: 'कंप्यूटर के ख़िलाफ़',
     vsSomeone: 'किसी के ख़िलाफ़',
+    won: 'जीत',
+    lost: 'हार',
+    title: 'आपकी बाज़ियाँ',
+    versus: 'प्रतिद्वंद्वी: {nom}',
+    someOpponent: 'अज्ञात',
+    level: '· स्तर {n}',
   },
 
   guided2: {
@@ -361,6 +369,12 @@ export const hi: Traduction = {
     download: 'ऐप डाउनलोड करें',
     upToDate: 'अप टू डेट',
     update: 'अपडेट करें',
+  },
+
+  leaderboard: {
+    unavailable: 'रैंकिंग उपलब्ध नहीं',
+    empty: 'रैंकिंग में अभी कोई नहीं',
+    gamesAndWinRate: '{n} बाज़ियाँ · {taux}% जीत',
   },
 
   game: {
@@ -495,6 +509,10 @@ export const hi: Traduction = {
     stopSpeaking: 'पढ़ना रोकें',
   },
 
+  ia: {
+    customAdd: 'जोड़ें',
+  },
+
   commentary: {
     best: 'सबसे अच्छी',
     resumeShort: 'जारी रखें',
@@ -586,8 +604,13 @@ export const hi: Traduction = {
     title: 'आपका चरण',
   },
 
+  principles: {
+    allPhases: 'सब',
+  },
+
   elo: {
     title: 'एलो कैलकुलेटर',
+    yourGames: 'आपकी बाज़ियाँ',
   },
 
   listen: {
@@ -665,8 +688,24 @@ export const hi: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} दिन बाक़ी',
     title: 'पत्राचार',
+    hint: 'जब समय हो तब एक चाल। स्क्रीन के सामने कोई इंतज़ार नहीं करता।',
+    needsAccount: 'पत्राचार के लिए खाता ज़रूरी है',
+    noGame: 'कोई बाज़ी नहीं। अपने संपर्कों में से किसी के साथ शुरू करें।',
     newGame: 'नया खेल',
+    playSomeone: 'किसी के साथ खेलें',
+    yourTurnIn: 'आपकी बारी: {temps}',
+    waiting: 'इंतज़ार',
+    overdue: 'समय निकल गया',
+    hoursLeft: '{n} घंटे बाक़ी',
+    resignConfirm: 'यह बाज़ी छोड़ दें?',
+    versus: 'प्रतिद्वंद्वी: {nom}',
+    gameOver: 'बाज़ी ख़त्म: {resultat}।',
+  },
+
+  streak: {
+    days: '{n} दिन',
   },
 
   errors: {
@@ -679,6 +718,7 @@ export const hi: Traduction = {
   openings: {
     movesCount: '{n} चालें',
     movesCountOne: '{n} चाल',
+    gamesCount: '{n} बाज़ियाँ',
     title: 'ओपनिंग',
     subtitle: '3810 दर्ज ओपनिंग, समझाई हुई और खेलने योग्य।',
     explorer: 'खोजकर्ता',
@@ -690,21 +730,61 @@ export const hi: Traduction = {
     whiteWins: 'सफ़ेद',
     draws: 'बराबरी',
     blackWins: 'काला',
+    unlisted: 'यह स्थिति सूची में नहीं है। कोई जानी-पहचानी चाल चलें या ओपनिंग चुनें।',
+    continuations: 'सैद्धांतिक आगे की चालें',
+    searchOpening: 'ओपनिंग या ECO कोड खोजें…',
+    searchTitle: 'ओपनिंग खोजें',
     bandBeginner: 'शुरुआती',
+    bandClub: 'क्लब',
+    bandStrong: 'मज़बूत',
+    whatIsPlayed: 'यहाँ क्या खेला जाता है',
     masterGames: 'उस्तादों के खेल',
   },
 
+  career: {
+    tag: 'करियर मोड',
+    needsAccount: 'करियर आपकी जगह याद रखता है।',
+    finished: 'करियर पूरा।',
+    starsTitle: 'सभी अध्यायों में जीते सितारे',
+    badgesTitle: 'खुली उपलब्धियाँ',
+    reviewLesson: 'पाठ दोहराएँ',
+    playAnyway: 'फिर भी खेलें',
+    comingUp: 'जल्द आ रहा है',
+    chapterOf: 'अध्याय {n} / {total}',
+  },
+
   friends: {
+    requestSent: '{pseudo} को अनुरोध भेजा गया।',
+    title: 'मेरे दोस्त',
+    hint: 'जिनके साथ खेलते हैं उन्हें जोड़ें और एक क्लिक में बाज़ी शुरू करें।',
+    needsAccount: 'संपर्कों के लिए खाता ज़रूरी है',
+    challengeSent: '{pseudo} को चुनौती भेजी गई।',
+    inviteTitle: 'जो अभी यहाँ नहीं है उसे बुलाएँ',
+    inviteHint: 'यह लिंक भेजें। खाता बनते ही आप दोस्त बन जाएँगे।',
     manyRequests: '{n} दोस्ती के अनुरोध',
+    accept: 'स्वीकारें',
     decline: 'अस्वीकार',
+    searchPlaceholder: 'यूज़रनेम…',
+    searchAria: 'खिलाड़ी खोजें',
+    nobodyNamed: 'इस नाम का कोई नहीं। बेहतर है न्योते का लिंक भेजें।',
+    add: 'जोड़ें',
+    myBook: 'मेरे संपर्क',
     timeControl: 'समय',
+    challengeSomeone: '{pseudo} को चुनौती दें',
     play: 'खेलें',
+    remove: '{pseudo} को हटाएँ',
+    pendingGames: 'इंतज़ार में बाज़ियाँ',
+    join: 'शामिल हों',
+    deleteGame: 'यह बाज़ी हटाएँ',
+    expiresIn: '{temps} में समाप्त',
     online: 'ऑनलाइन',
+    offline: 'ऑफ़लाइन',
   },
 
   profile: {
     title: 'प्रोफ़ाइल',
     rating: 'रेटिंग',
+    eloAndPeak: 'एलो {elo} · सर्वोच्च {record}',
     provisional: 'अस्थायी',
     gamesPlayed: 'खेल',
     winRate: 'जीत',
@@ -713,13 +793,38 @@ export const hi: Traduction = {
     ratingHistory: 'रेटिंग का सफ़र',
     strengths: 'मज़बूत पक्ष',
     weaknesses: 'सुधारने योग्य',
+    memberSinceDate: '{date} से सदस्य',
+    seeLeaderboard: 'रैंकिंग देखें',
+    yourRatings: 'आपकी रेटिंग',
+    detailedStats: 'विस्तृत आँकड़े',
+    noRatedGame: 'कोई रेटेड बाज़ी नहीं',
+    challengeFriend: 'दोस्त को चुनौती दें',
+    ratingHistoryTitle: 'रेटिंग का सफ़र',
     recentGames: 'हाल के खेल',
+    analyseThisGame: 'इस बाज़ी का विश्लेषण करें',
+    yourAccount: 'आपका खाता',
     signOut: 'साइन आउट',
+    today: 'आज',
+    yesterday: 'कल',
     emailConfirm: 'पुष्टि करें',
     memberSince: 'सदस्य कब से',
   },
 
   stats: {
+    title: 'मेरे आँकड़े',
+    noGame: 'अभी कोई रेटेड बाज़ी नहीं',
+    noGameHint: 'दोस्त के साथ कुछ बाज़ियाँ खेलें: आपके आँकड़े यहाँ दिखेंगे।',
+    days30: '30 दिन',
+    year1: '1 साल',
+    all: 'सब',
+    allGames: 'सारी बाज़ियाँ',
+    asWhite: 'सफ़ेद से',
+    asBlack: 'काले से',
+    gamesCount: '{n} बाज़ियाँ',
+    weakSpot: 'आपकी कमज़ोरी:',
+    byOpening: 'ओपनिंग के अनुसार',
+    bySpeed: 'समय के अनुसार',
+    howGamesEnd: 'आपकी बाज़ियाँ कैसे ख़त्म होती हैं',
     endings: {
       checkmate: 'शहमात',
     },
@@ -835,9 +940,21 @@ export const hi: Traduction = {
   },
 
   chemin: {
+    topRank: 'सबसे ऊँचा पद',
     tierUnknown: 'आपका चरण',
+    whatCostsPoints: 'आपके अंक कहाँ जाते हैं',
+    noLevelTitle: 'आप किस स्तर पर हैं?',
+    takeTest: 'स्तर परीक्षा दें',
+    nextStep: 'अगला क़दम · अध्याय {n} / {total}',
+    chaptersAria: 'अध्याय {n} / {total}',
+    duelAgainst: 'मुक़ाबला: {adversaire}',
+    continue: 'जारी रखें',
     daily: 'आज की चुनौती',
+    dailyTodo: 'करना है',
     streak: 'लगातार',
+    days: '{n} दिन',
+    alsoForYou: 'आपके लिए और भी',
+    reviewLastGame: 'अपनी पिछली बाज़ी देखें',
   },
 
   auth: {
@@ -896,6 +1013,7 @@ export const hi: Traduction = {
 
   lessonExtra: {
     showMe: 'मुझे दिखाओ',
+    carryOn: 'जारी रखें',
   },
 
   draw: {
@@ -906,13 +1024,40 @@ export const hi: Traduction = {
 
   arena: {
     soloTitle: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
+    howMany: 'कितने प्रतिद्वंद्वी',
+    opponentsCount: '{n} प्रतिद्वंद्वी',
+    theirStrength: 'उनकी ताक़त',
+    level: 'स्तर',
+    roundOf: 'दौर {n} / {total}',
+    newTournament: 'नया टूर्नामेंट',
+    standings: 'अंक तालिका',
+    round: 'दौर {n}',
+    back: '← टूर्नामेंट पर वापस',
+    variedStrengths: 'अलग-अलग ताक़त',
+    sameLevel: 'सब एक ही स्तर पर',
+    yourTournament: 'आपका टूर्नामेंट',
+    youWin: 'आपने टूर्नामेंट जीत लिया।',
+    abandon: 'यह टूर्नामेंट छोड़ें',
+    playThisGame: 'यह बाज़ी खेलें',
   },
 
   studies: {
     share: 'साझा करें',
   },
 
+  tournament: {
+    allArenas: 'सभी अखाड़े',
+    nobodyRegistered: 'अभी तक किसी ने नाम नहीं लिखाया।',
+    signIn: 'साइन इन करें',
+    startsAt: '{heure} बजे शुरू।',
+  },
+
   watch: {
+    join: 'शामिल हों',
+    intro: 'चल रही बाज़ियाँ, प्रतिद्वंद्वी खोजती बाज़ियाँ और कंप्यूटर के ख़िलाफ़ दोस्तों की बाज़ियाँ।',
+    noFriendPlaying: 'अभी आपका कोई दोस्त नहीं खेल रहा',
+    seeAllGames: 'सारी बाज़ियाँ देखें',
+    nobodyPlaying: 'अभी कोई नहीं खेल रहा',
     seeWhoPlays: 'देखें कौन खेल रहा है',
   },
 
@@ -1011,7 +1156,9 @@ export const hi: Traduction = {
 
   niveaux: {
     debutant: 'शुरुआती',
+    club: 'क्लब',
     confirme: 'उन्नत',
+    fort: 'मज़बूत',
   },
 
   arbitrage: {
@@ -1132,6 +1279,7 @@ export const hi: Traduction = {
   admin: {
     title: 'प्रशासन',
     tabTools: 'उपकरण',
+    halfMovesGames: '{n} बाज़ियाँ',
     announceSend: 'भेजें',
     notFound: 'यह पेज मौजूद नहीं है',
     modeComputer: 'कंप्यूटर के ख़िलाफ़',
@@ -1141,10 +1289,12 @@ export const hi: Traduction = {
     puzzles: 'पहेलियाँ',
     statusCheckmate: 'शहमात',
     filterOnline: 'ऑनलाइन',
+    gamesCount: '{n} बाज़ियाँ',
     password: 'पासवर्ड',
     onlineMeasure: 'ऑनलाइन',
     white: 'सफ़ेद',
     black: 'काला',
+    deleteGame: 'यह बाज़ी हटाएँ',
   },
 
   parts: {

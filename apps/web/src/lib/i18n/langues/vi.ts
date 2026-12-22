@@ -261,6 +261,7 @@ export const vi: Traduction = {
   },
 
   friendGame: {
+    title: 'Chơi với ai đó',
     timeControl: 'Thời gian',
     yourColour: 'Màu quân của bạn',
     colourRandom: 'Ngẫu nhiên',
@@ -269,6 +270,7 @@ export const vi: Traduction = {
     ratedLabel: 'Ván tính điểm',
     rated: 'Tính điểm',
     copyFailed: 'Không sao chép được',
+    challengeSent: 'Đã gửi thách đấu đến {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const vi: Traduction = {
     yourUsernameOn: 'tên của bạn trên {service}',
     vsComputer: 'Đấu với máy',
     vsSomeone: 'Đấu với người khác',
+    won: 'Thắng',
+    lost: 'Thua',
+    title: 'Các ván của bạn',
+    versus: 'đối thủ: {nom}',
+    someOpponent: 'không rõ',
+    level: '· cấp {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const vi: Traduction = {
     download: 'Tải ứng dụng',
     upToDate: 'Đã mới nhất',
     update: 'Cập nhật',
+  },
+
+  leaderboard: {
+    unavailable: 'Bảng xếp hạng không khả dụng',
+    empty: 'Chưa có ai trên bảng xếp hạng',
+    gamesAndWinRate: '{n} ván · thắng {taux}%',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const vi: Traduction = {
     yourMove: 'Nước của bạn',
   },
 
+  ia: {
+    customAdd: 'Thêm',
+  },
+
   commentary: {
     best: 'tốt nhất',
     resumeShort: 'Tiếp tục',
@@ -505,8 +523,13 @@ export const vi: Traduction = {
     title: 'Bậc của bạn',
   },
 
+  principles: {
+    allPhases: 'Tất cả',
+  },
+
   elo: {
     title: 'Máy tính Elo',
+    yourGames: 'Các ván của bạn',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const vi: Traduction = {
     next: 'Câu đố tiếp theo',
     showSolution: 'Xem lời giải',
     themes: 'Chủ đề',
+    streak: 'Chuỗi',
     loadFailed: 'Không thể tải câu đố.',
     noneAvailable: 'Không có câu đố nào',
     onlyOne: 'Tìm nước đi tốt nhất. Chỉ có một.',
@@ -573,8 +597,24 @@ export const vi: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'còn {n} ngày',
     title: 'Cờ thư',
+    hint: 'Đi một nước khi bạn rảnh. Không ai chờ trước màn hình.',
+    needsAccount: 'Cờ thư cần có tài khoản',
+    noGame: 'Chưa có ván nào. Bắt đầu với ai đó trong danh bạ.',
     newGame: 'Ván mới',
+    playSomeone: 'Chơi với ai đó',
+    yourTurnIn: 'Lượt bạn: {temps}',
+    waiting: 'Đang chờ',
+    overdue: 'quá hạn',
+    hoursLeft: 'còn {n} giờ',
+    resignConfirm: 'Xin thua ván này?',
+    versus: 'đối thủ: {nom}',
+    gameOver: 'Ván cờ kết thúc: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} ngày',
   },
 
   errors: {
@@ -587,25 +627,94 @@ export const vi: Traduction = {
   openings: {
     movesCount: '{n} nước',
     movesCountOne: '{n} nước',
+    gamesCount: '{n} ván',
     title: 'Khai cuộc',
     whiteWins: 'Trắng',
     blackWins: 'Đen',
+    unlisted: 'Thế cờ này chưa có trong danh mục. Hãy đi một nước quen thuộc hoặc chọn khai cuộc.',
+    continuations: 'Các biến lý thuyết',
+    searchOpening: 'Tìm khai cuộc hoặc mã ECO…',
+    searchTitle: 'Tìm khai cuộc',
     bandBeginner: 'Mới chơi',
+    bandClub: 'Câu lạc bộ',
+    bandStrong: 'Mạnh',
+    whatIsPlayed: 'Người ta chơi gì ở đây',
+  },
+
+  career: {
+    tag: 'Chế độ sự nghiệp',
+    needsAccount: 'Sự nghiệp lưu lại vị trí của bạn.',
+    finished: 'Đã hoàn thành sự nghiệp.',
+    starsTitle: 'Số sao đạt được ở mọi chương',
+    badgesTitle: 'Thành tích đã mở',
+    reviewLesson: 'Ôn lại bài học',
+    playAnyway: 'Vẫn chơi',
+    comingUp: 'sắp có',
+    chapterOf: 'Chương {n}/{total}',
   },
 
   friends: {
+    requestSent: 'Đã gửi lời mời đến {pseudo}.',
+    title: 'Bạn bè của tôi',
+    hint: 'Thêm những người bạn hay chơi cùng và bắt đầu ván cờ chỉ với một lần nhấp.',
+    needsAccount: 'Danh bạ cần có tài khoản',
+    challengeSent: 'Đã gửi thách đấu đến {pseudo}.',
+    inviteTitle: 'Mời người chưa có ở đây',
+    inviteHint: 'Gửi liên kết này. Tạo tài khoản xong là thành bạn bè ngay.',
     manyRequests: '{n} lời mời kết bạn',
+    accept: 'Chấp nhận',
     decline: 'Từ chối',
+    searchPlaceholder: 'Tên người dùng…',
+    searchAria: 'Tìm người chơi',
+    nobodyNamed: 'Không có ai tên như vậy. Hãy gửi liên kết mời.',
+    add: 'Thêm',
+    myBook: 'Danh bạ của tôi',
     timeControl: 'Thời gian',
+    challengeSomeone: 'Thách đấu {pseudo}',
     play: 'Chơi',
+    remove: 'Xóa {pseudo}',
+    pendingGames: 'Các ván đang chờ',
+    join: 'Tham gia',
+    deleteGame: 'Xóa ván này',
+    expiresIn: 'hết hạn sau {temps}',
     online: 'Trực tuyến',
+    offline: 'Ngoại tuyến',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · cao nhất {record}',
     statistics: 'Thống kê',
+    memberSinceDate: 'Thành viên từ {date}',
+    seeLeaderboard: 'Xem bảng xếp hạng',
+    yourRatings: 'Điểm của bạn',
+    detailedStats: 'Thống kê chi tiết',
+    noRatedGame: 'Không có ván tính điểm',
+    challengeFriend: 'Thách đấu bạn bè',
+    ratingHistoryTitle: 'Diễn biến điểm số',
     recentGames: 'Ván gần đây',
+    analyseThisGame: 'Phân tích ván này',
+    yourAccount: 'Tài khoản của bạn',
     signOut: 'Đăng xuất',
+    today: 'hôm nay',
+    yesterday: 'hôm qua',
     emailConfirm: 'Xác nhận',
+  },
+
+  stats: {
+    title: 'Thống kê của tôi',
+    noGame: 'Chưa có ván tính điểm nào',
+    noGameHint: 'Chơi vài ván với bạn bè: thống kê sẽ hiện ở đây.',
+    days30: '30 ngày',
+    year1: '1 năm',
+    all: 'Tất cả',
+    allGames: 'Mọi ván',
+    asWhite: 'Cầm Trắng',
+    asBlack: 'Cầm Đen',
+    gamesCount: '{n} ván',
+    weakSpot: 'Điểm yếu của bạn:',
+    byOpening: 'Theo khai cuộc',
+    bySpeed: 'Theo thời gian',
+    howGamesEnd: 'Các ván của bạn kết thúc thế nào',
   },
 
   notifications: {
@@ -717,8 +826,21 @@ export const vi: Traduction = {
   },
 
   chemin: {
+    topRank: 'hạng cao nhất',
     tierUnknown: 'Bậc của bạn',
+    whatCostsPoints: 'Điều khiến bạn mất điểm',
+    noLevelTitle: 'Bạn đang ở trình độ nào?',
+    takeTest: 'Làm bài kiểm tra trình độ',
+    nextStep: 'Bước tiếp theo · chương {n}/{total}',
+    chaptersAria: 'Chương {n}/{total}',
+    duelAgainst: 'Đấu với {adversaire}',
+    continue: 'Tiếp tục',
     daily: 'Thử thách trong ngày',
+    dailyTodo: 'Cần làm',
+    streak: 'Chuỗi',
+    days: '{n} ngày',
+    alsoForYou: 'Cũng dành cho bạn',
+    reviewLastGame: 'Xem lại ván gần nhất',
   },
 
   auth: {
@@ -767,6 +889,10 @@ export const vi: Traduction = {
     trapResume: 'Tiếp tục',
   },
 
+  lessonExtra: {
+    carryOn: 'Tiếp tục',
+  },
+
   draw: {
     title: 'Bốc thăm',
     white: 'Trắng',
@@ -775,13 +901,40 @@ export const vi: Traduction = {
 
   arena: {
     soloTitle: 'Giải đấu với máy tính',
+    howMany: 'Bao nhiêu đối thủ',
+    opponentsCount: '{n} đối thủ',
+    theirStrength: 'Sức mạnh của họ',
+    level: 'Trình độ',
+    roundOf: 'Vòng {n}/{total}',
+    newTournament: 'Giải đấu mới',
+    standings: 'Bảng điểm',
+    round: 'Vòng {n}',
+    back: '← Quay lại các giải đấu',
+    variedStrengths: 'Sức mạnh khác nhau',
+    sameLevel: 'Tất cả cùng trình độ',
+    yourTournament: 'Giải đấu của bạn',
+    youWin: 'Bạn vô địch giải đấu.',
+    abandon: 'Bỏ giải đấu này',
+    playThisGame: 'Chơi ván này',
   },
 
   studies: {
     share: 'Chia sẻ',
   },
 
+  tournament: {
+    allArenas: 'Mọi đấu trường',
+    nobodyRegistered: 'Chưa có ai đăng ký.',
+    signIn: 'Đăng nhập',
+    startsAt: 'Bắt đầu lúc {heure}.',
+  },
+
   watch: {
+    join: 'tham gia',
+    intro: 'Các ván đang diễn ra, ván đang tìm đối thủ và ván bạn bè chơi với máy.',
+    noFriendPlaying: 'Hiện không có bạn nào đang chơi',
+    seeAllGames: 'Xem mọi ván',
+    nobodyPlaying: 'Hiện không có ai đang chơi',
     seeWhoPlays: 'Xem ai đang chơi',
   },
 
@@ -852,7 +1005,9 @@ export const vi: Traduction = {
 
   niveaux: {
     debutant: 'Mới chơi',
+    club: 'Câu lạc bộ',
     confirme: 'Nâng cao',
+    fort: 'Mạnh',
   },
 
   arbitrage: {
@@ -968,6 +1123,7 @@ export const vi: Traduction = {
   admin: {
     title: 'Quản trị',
     tabTools: 'Công cụ',
+    halfMovesGames: '{n} ván',
     announceSend: 'Gửi',
     notFound: 'Trang này không tồn tại',
     modeComputer: 'Đấu với máy',
@@ -976,10 +1132,12 @@ export const vi: Traduction = {
     paceClassical: 'Cờ tiêu chuẩn',
     puzzles: 'Câu đố',
     filterOnline: 'Trực tuyến',
+    gamesCount: '{n} ván',
     password: 'Mật khẩu',
     onlineMeasure: 'Trực tuyến',
     white: 'Trắng',
     black: 'Đen',
+    deleteGame: 'Xóa ván này',
   },
 
   common: {

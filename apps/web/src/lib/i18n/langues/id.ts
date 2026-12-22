@@ -264,6 +264,7 @@ export const id: Traduction = {
   },
 
   friendGame: {
+    title: 'Main melawan seseorang',
     timeControl: 'Kontrol waktu',
     yourColour: 'Warnamu',
     colourRandom: 'Acak',
@@ -272,6 +273,7 @@ export const id: Traduction = {
     ratedLabel: 'Partai berperingkat',
     rated: 'Berperingkat',
     copyFailed: 'Gagal menyalin',
+    challengeSent: 'Tantangan dikirim ke {pseudo}.',
   },
 
   next: {
@@ -319,6 +321,12 @@ export const id: Traduction = {
     yourUsernameOn: 'namamu di {service}',
     vsComputer: 'Melawan komputer',
     vsSomeone: 'Melawan seseorang',
+    won: 'Menang',
+    lost: 'Kalah',
+    title: 'Partaimu',
+    versus: 'melawan {nom}',
+    someOpponent: 'lawan tak dikenal',
+    level: '· level {n}',
   },
 
   guided2: {
@@ -338,6 +346,12 @@ export const id: Traduction = {
     download: 'Unduh aplikasi',
     upToDate: 'Terbaru',
     update: 'Perbarui',
+  },
+
+  leaderboard: {
+    unavailable: 'Papan peringkat tidak tersedia',
+    empty: 'Belum ada siapa pun di papan peringkat',
+    gamesAndWinRate: '{n} partai · {taux}% menang',
   },
 
   game: {
@@ -442,6 +456,10 @@ export const id: Traduction = {
     yourMove: 'Langkahmu',
   },
 
+  ia: {
+    customAdd: 'Tambah',
+  },
+
   commentary: {
     best: 'terbaik',
     resumeShort: 'Lanjutkan',
@@ -508,8 +526,13 @@ export const id: Traduction = {
     title: 'Tingkatmu',
   },
 
+  principles: {
+    allPhases: 'Semua',
+  },
+
   elo: {
     title: 'Kalkulator Elo',
+    yourGames: 'Partaimu',
   },
 
   listen: {
@@ -524,6 +547,7 @@ export const id: Traduction = {
     next: 'Teka-teki berikutnya',
     showSolution: 'Tampilkan solusi',
     themes: 'Tema',
+    streak: 'Beruntun',
     loadFailed: 'Teka-teki gagal dimuat.',
     noneAvailable: 'Tidak ada teka-teki',
     onlyOne: 'Temukan langkah terbaik. Hanya ada satu.',
@@ -576,8 +600,24 @@ export const id: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'sisa {n} hari',
     title: 'Korespondensi',
+    hint: 'Satu langkah saat kamu sempat. Tidak ada yang menunggu di depan layar.',
+    needsAccount: 'Korespondensi memerlukan akun',
+    noGame: 'Tidak ada partai. Mulai dengan seseorang dari kontakmu.',
     newGame: 'Partai baru',
+    playSomeone: 'Main melawan seseorang',
+    yourTurnIn: 'Giliranmu: {temps}',
+    waiting: 'Menunggu',
+    overdue: 'lewat tenggat',
+    hoursLeft: 'sisa {n} jam',
+    resignConfirm: 'Menyerah di partai ini?',
+    versus: 'melawan {nom}',
+    gameOver: 'Partai selesai: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} hari',
   },
 
   errors: {
@@ -590,25 +630,94 @@ export const id: Traduction = {
   openings: {
     movesCount: '{n} langkah',
     movesCountOne: '{n} langkah',
+    gamesCount: '{n} partai',
     title: 'Pembukaan',
     whiteWins: 'Putih',
     blackWins: 'Hitam',
+    unlisted: 'Posisi ini tidak ada di katalog. Mainkan langkah yang dikenal atau pilih pembukaan.',
+    continuations: 'Lanjutan teori',
+    searchOpening: 'Cari pembukaan atau kode ECO…',
+    searchTitle: 'Cari pembukaan',
     bandBeginner: 'Pemula',
+    bandClub: 'Klub',
+    bandStrong: 'Kuat',
+    whatIsPlayed: 'Yang dimainkan di sini',
+  },
+
+  career: {
+    tag: 'Mode karier',
+    needsAccount: 'Karier mengingat posisimu.',
+    finished: 'Karier selesai.',
+    starsTitle: 'Bintang dari semua bab',
+    badgesTitle: 'Pencapaian terbuka',
+    reviewLesson: 'Ulangi pelajaran',
+    playAnyway: 'Tetap main',
+    comingUp: 'segera hadir',
+    chapterOf: 'Bab {n} dari {total}',
   },
 
   friends: {
+    requestSent: 'Permintaan dikirim ke {pseudo}.',
+    title: 'Temanku',
+    hint: 'Tambahkan orang yang bermain denganmu dan mulai partai dengan satu klik.',
+    needsAccount: 'Kontak memerlukan akun',
+    challengeSent: 'Tantangan dikirim ke {pseudo}.',
+    inviteTitle: 'Undang orang yang belum ada di sini',
+    inviteHint: 'Kirim tautan ini. Begitu akunnya dibuat, kalian langsung berteman.',
     manyRequests: '{n} permintaan pertemanan',
+    accept: 'Terima',
     decline: 'Tolak',
+    searchPlaceholder: 'Nama pengguna…',
+    searchAria: 'Cari pemain',
+    nobodyNamed: 'Tidak ada yang bernama itu. Kirim saja tautan undangan.',
+    add: 'Tambah',
+    myBook: 'Kontakku',
     timeControl: 'Kontrol waktu',
+    challengeSomeone: 'Tantang {pseudo}',
     play: 'Main',
+    remove: 'Hapus {pseudo}',
+    pendingGames: 'Partai menunggu',
+    join: 'Gabung',
+    deleteGame: 'Hapus partai ini',
+    expiresIn: 'berakhir dalam {temps}',
     online: 'Daring',
+    offline: 'Luring',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · tertinggi {record}',
     statistics: 'Statistik',
+    memberSinceDate: 'Anggota sejak {date}',
+    seeLeaderboard: 'Lihat papan peringkat',
+    yourRatings: 'Peringkatmu',
+    detailedStats: 'Statistik lengkap',
+    noRatedGame: 'Tidak ada partai berperingkat',
+    challengeFriend: 'Tantang teman',
+    ratingHistoryTitle: 'Perkembangan peringkat',
     recentGames: 'Partai terbaru',
+    analyseThisGame: 'Analisis partai ini',
+    yourAccount: 'Akunmu',
     signOut: 'Keluar',
+    today: 'hari ini',
+    yesterday: 'kemarin',
     emailConfirm: 'Konfirmasi',
+  },
+
+  stats: {
+    title: 'Statistikku',
+    noGame: 'Belum ada partai berperingkat',
+    noGameHint: 'Mainkan beberapa partai dengan teman: statistikmu akan muncul di sini.',
+    days30: '30 hari',
+    year1: '1 tahun',
+    all: 'Semua',
+    allGames: 'Semua partai',
+    asWhite: 'Dengan Putih',
+    asBlack: 'Dengan Hitam',
+    gamesCount: '{n} partai',
+    weakSpot: 'Titik lemahmu:',
+    byOpening: 'Menurut pembukaan',
+    bySpeed: 'Menurut kontrol waktu',
+    howGamesEnd: 'Bagaimana partaimu berakhir',
   },
 
   notifications: {
@@ -720,8 +829,21 @@ export const id: Traduction = {
   },
 
   chemin: {
+    topRank: 'pangkat tertinggi',
     tierUnknown: 'Tingkatmu',
+    whatCostsPoints: 'Yang membuatmu kehilangan poin',
+    noLevelTitle: 'Di mana levelmu?',
+    takeTest: 'Ikuti tes level',
+    nextStep: 'Langkah berikutnya · bab {n} dari {total}',
+    chaptersAria: 'Bab {n} dari {total}',
+    duelAgainst: 'Duel melawan {adversaire}',
+    continue: 'Lanjutkan',
     daily: 'Tantangan harian',
+    dailyTodo: 'Belum selesai',
+    streak: 'Beruntun',
+    days: '{n} hari',
+    alsoForYou: 'Juga untukmu',
+    reviewLastGame: 'Tinjau partai terakhirmu',
   },
 
   auth: {
@@ -770,6 +892,10 @@ export const id: Traduction = {
     trapResume: 'Lanjutkan',
   },
 
+  lessonExtra: {
+    carryOn: 'Lanjutkan',
+  },
+
   draw: {
     title: 'Undian',
     white: 'Putih',
@@ -778,13 +904,41 @@ export const id: Traduction = {
 
   arena: {
     soloTitle: 'Turnamen melawan komputer',
+    howMany: 'Berapa lawan',
+    opponentsCount: '{n} lawan',
+    theirStrength: 'Kekuatan mereka',
+    level: 'Level',
+    roundOf: 'Ronde {n} dari {total}',
+    newTournament: 'Turnamen baru',
+    standings: 'Klasemen',
+    round: 'Ronde {n}',
+    back: '← Kembali ke turnamen',
+    variedStrengths: 'Kekuatan beragam',
+    sameLevel: 'Semua di level yang sama',
+    yourTournament: 'Turnamenmu',
+    youWin: 'Kamu memenangkan turnamen.',
+    abandon: 'Tinggalkan turnamen ini',
+    playThisGame: 'Mainkan partai ini',
   },
 
   studies: {
     share: 'Bagikan',
   },
 
+  tournament: {
+    allArenas: 'Semua arena',
+    nobodyRegistered: 'Belum ada yang mendaftar.',
+    signIn: 'Masuk',
+    startsAt: 'Mulai pukul {heure}.',
+  },
+
   watch: {
+    join: 'gabung',
+    intro:
+      'Partai yang berlangsung, yang mencari lawan, dan yang dimainkan temanmu melawan komputer.',
+    noFriendPlaying: 'Tidak ada temanmu yang bermain sekarang',
+    seeAllGames: 'Lihat semua partai',
+    nobodyPlaying: 'Tidak ada yang bermain sekarang',
     seeWhoPlays: 'Lihat siapa yang bermain',
   },
 
@@ -855,7 +1009,9 @@ export const id: Traduction = {
 
   niveaux: {
     debutant: 'Pemula',
+    club: 'Klub',
     confirme: 'Mahir',
+    fort: 'Kuat',
   },
 
   arbitrage: {
@@ -971,6 +1127,7 @@ export const id: Traduction = {
   admin: {
     title: 'Administrasi',
     tabTools: 'Alat',
+    halfMovesGames: '{n} partai',
     announceSend: 'Kirim',
     notFound: 'Halaman ini tidak ada',
     modeComputer: 'Melawan komputer',
@@ -979,10 +1136,12 @@ export const id: Traduction = {
     paceClassical: 'Klasik',
     puzzles: 'Teka-teki',
     filterOnline: 'Daring',
+    gamesCount: '{n} partai',
     password: 'Kata sandi',
     onlineMeasure: 'Daring',
     white: 'Putih',
     black: 'Hitam',
+    deleteGame: 'Hapus partai ini',
   },
 
   common: {

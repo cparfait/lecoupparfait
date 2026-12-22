@@ -261,6 +261,7 @@ export const ka: Traduction = {
   },
 
   friendGame: {
+    title: 'ვინმესთან თამაში',
     timeControl: 'დროის კონტროლი',
     yourColour: 'შენი ფერი',
     colourRandom: 'შემთხვევითი',
@@ -269,6 +270,7 @@ export const ka: Traduction = {
     ratedLabel: 'სარეიტინგო პარტია',
     rated: 'სარეიტინგო',
     copyFailed: 'კოპირება ვერ მოხერხდა',
+    challengeSent: 'გამოწვევა გაიგზავნა: {pseudo}.',
   },
 
   next: {
@@ -316,6 +318,12 @@ export const ka: Traduction = {
     yourUsernameOn: 'შენი სახელი {service}-ზე',
     vsComputer: 'კომპიუტერის წინააღმდეგ',
     vsSomeone: 'ვინმეს წინააღმდეგ',
+    won: 'მოგება',
+    lost: 'წაგება',
+    title: 'შენი პარტიები',
+    versus: 'მეტოქე: {nom}',
+    someOpponent: 'უცნობი',
+    level: '· დონე {n}',
   },
 
   guided2: {
@@ -335,6 +343,12 @@ export const ka: Traduction = {
     download: 'აპის ჩამოტვირთვა',
     upToDate: 'განახლებულია',
     update: 'განახლება',
+  },
+
+  leaderboard: {
+    unavailable: 'ლიდერების სია მიუწვდომელია',
+    empty: 'სიაში ჯერ არავინაა',
+    gamesAndWinRate: '{n} პარტია · {taux}% მოგება',
   },
 
   game: {
@@ -439,6 +453,10 @@ export const ka: Traduction = {
     yourMove: 'შენი სვლა',
   },
 
+  ia: {
+    customAdd: 'დამატება',
+  },
+
   commentary: {
     best: 'საუკეთესო',
     resumeShort: 'გაგრძელება',
@@ -505,8 +523,13 @@ export const ka: Traduction = {
     title: 'შენი საფეხური',
   },
 
+  principles: {
+    allPhases: 'ყველა',
+  },
+
   elo: {
     title: 'ელოს კალკულატორი',
+    yourGames: 'შენი პარტიები',
   },
 
   listen: {
@@ -521,6 +544,7 @@ export const ka: Traduction = {
     next: 'შემდეგი ამოცანა',
     showSolution: 'ამოხსნის ჩვენება',
     themes: 'თემები',
+    streak: 'სერია',
     loadFailed: 'ამოცანა ვერ ჩაიტვირთა.',
     noneAvailable: 'ამოცანა არ არის ხელმისაწვდომი',
     onlyOne: 'იპოვე საუკეთესო სვლა. მხოლოდ ერთია.',
@@ -573,8 +597,24 @@ export const ka: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'დარჩა {n} დღე',
     title: 'მიმოწერითი',
+    hint: 'სვლა, როცა შეგიძლია. ეკრანთან არავინ ელოდება.',
+    needsAccount: 'მიმოწერით თამაშს ანგარიში სჭირდება',
+    noGame: 'პარტია არ არის. დაიწყე ვინმესთან შენი კონტაქტებიდან.',
     newGame: 'ახალი პარტია',
+    playSomeone: 'ვინმესთან თამაში',
+    yourTurnIn: 'შენი ჯერია: {temps}',
+    waiting: 'მოლოდინი',
+    overdue: 'ვადა გავიდა',
+    hoursLeft: 'დარჩა {n} სთ',
+    resignConfirm: 'ნებდები ამ პარტიაში?',
+    versus: 'მეტოქე: {nom}',
+    gameOver: 'პარტია დასრულდა: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} დღე',
   },
 
   errors: {
@@ -587,25 +627,94 @@ export const ka: Traduction = {
   openings: {
     movesCount: '{n} სვლა',
     movesCountOne: '{n} სვლა',
+    gamesCount: '{n} პარტია',
     title: 'დებიუტები',
     whiteWins: 'თეთრები',
     blackWins: 'შავები',
+    unlisted: 'ეს პოზიცია კატალოგში არ არის. გააკეთე ცნობილი სვლა ან აირჩიე დებიუტი.',
+    continuations: 'თეორიული გაგრძელებები',
+    searchOpening: 'მოძებნე დებიუტი ან ECO კოდი…',
+    searchTitle: 'დებიუტის ძებნა',
     bandBeginner: 'დამწყები',
+    bandClub: 'კლუბი',
+    bandStrong: 'ძლიერი',
+    whatIsPlayed: 'რას თამაშობენ აქ',
+  },
+
+  career: {
+    tag: 'კარიერის რეჟიმი',
+    needsAccount: 'კარიერას ახსოვს, სად ხარ.',
+    finished: 'კარიერა დასრულდა.',
+    starsTitle: 'ყველა თავში მოპოვებული ვარსკვლავები',
+    badgesTitle: 'გახსნილი მიღწევები',
+    reviewLesson: 'გაკვეთილის გამეორება',
+    playAnyway: 'მაინც თამაში',
+    comingUp: 'მალე',
+    chapterOf: 'თავი {n} / {total}',
   },
 
   friends: {
+    requestSent: 'მოთხოვნა გაიგზავნა: {pseudo}.',
+    title: 'ჩემი მეგობრები',
+    hint: 'დაამატე, ვისთანაც თამაშობ, და დაიწყე პარტია ერთი დაჭერით.',
+    needsAccount: 'კონტაქტებს ანგარიში სჭირდება',
+    challengeSent: 'გამოწვევა გაიგზავნა: {pseudo}.',
+    inviteTitle: 'მოიწვიე ის, ვინც ჯერ აქ არ არის',
+    inviteHint: 'გაუგზავნე ეს ბმული. ანგარიშის შექმნისთანავე მეგობრები იქნებით.',
     manyRequests: 'მეგობრობის მოთხოვნები: {n}',
+    accept: 'მიღება',
     decline: 'უარყოფა',
+    searchPlaceholder: 'მომხმარებლის სახელი…',
+    searchAria: 'მოთამაშის ძებნა',
+    nobodyNamed: 'ამ სახელით არავინაა. სჯობს მოწვევის ბმული გაუგზავნო.',
+    add: 'დამატება',
+    myBook: 'ჩემი კონტაქტები',
     timeControl: 'დროის კონტროლი',
+    challengeSomeone: 'გამოწვევა: {pseudo}',
     play: 'თამაში',
+    remove: 'მოშორება: {pseudo}',
+    pendingGames: 'მომლოდინე პარტიები',
+    join: 'შეერთება',
+    deleteGame: 'ამ პარტიის წაშლა',
+    expiresIn: 'იწურება {temps}-ში',
     online: 'ონლაინ',
+    offline: 'ხაზგარეშე',
   },
 
   profile: {
+    eloAndPeak: 'ელო {elo} · მაქსიმუმი {record}',
     statistics: 'სტატისტიკა',
+    memberSinceDate: 'წევრია {date}-დან',
+    seeLeaderboard: 'ლიდერების ნახვა',
+    yourRatings: 'შენი რეიტინგები',
+    detailedStats: 'დეტალური სტატისტიკა',
+    noRatedGame: 'სარეიტინგო პარტია არ არის',
+    challengeFriend: 'მეგობრის გამოწვევა',
+    ratingHistoryTitle: 'რეიტინგის ცვლილება',
     recentGames: 'ბოლო პარტიები',
+    analyseThisGame: 'ამ პარტიის ანალიზი',
+    yourAccount: 'შენი ანგარიში',
     signOut: 'გასვლა',
+    today: 'დღეს',
+    yesterday: 'გუშინ',
     emailConfirm: 'დადასტურება',
+  },
+
+  stats: {
+    title: 'ჩემი სტატისტიკა',
+    noGame: 'სარეიტინგო პარტია ჯერ არ არის',
+    noGameHint: 'ითამაშე რამდენიმე პარტია მეგობართან და სტატისტიკა აქ გამოჩნდება.',
+    days30: '30 დღე',
+    year1: '1 წელი',
+    all: 'ყველა',
+    allGames: 'ყველა პარტია',
+    asWhite: 'თეთრებით',
+    asBlack: 'შავებით',
+    gamesCount: '{n} პარტია',
+    weakSpot: 'შენი სუსტი წერტილი:',
+    byOpening: 'დებიუტის მიხედვით',
+    bySpeed: 'დროის მიხედვით',
+    howGamesEnd: 'როგორ მთავრდება შენი პარტიები',
   },
 
   notifications: {
@@ -717,8 +826,21 @@ export const ka: Traduction = {
   },
 
   chemin: {
+    topRank: 'უმაღლესი წოდება',
     tierUnknown: 'შენი საფეხური',
+    whatCostsPoints: 'რა გიჯდება ქულები',
+    noLevelTitle: 'რა დონეზე ხარ?',
+    takeTest: 'გაიარე დონის ტესტი',
+    nextStep: 'შემდეგი ნაბიჯი · თავი {n} / {total}',
+    chaptersAria: 'თავი {n} / {total}',
+    duelAgainst: 'ორთაბრძოლა: {adversaire}',
+    continue: 'გაგრძელება',
     daily: 'დღის გამოწვევა',
+    dailyTodo: 'გასაკეთებელი',
+    streak: 'სერია',
+    days: '{n} დღე',
+    alsoForYou: 'შენთვისაც',
+    reviewLastGame: 'გადახედე ბოლო პარტიას',
   },
 
   auth: {
@@ -767,6 +889,10 @@ export const ka: Traduction = {
     trapResume: 'გაგრძელება',
   },
 
+  lessonExtra: {
+    carryOn: 'გაგრძელება',
+  },
+
   draw: {
     title: 'კენჭისყრა',
     white: 'თეთრები',
@@ -775,13 +901,40 @@ export const ka: Traduction = {
 
   arena: {
     soloTitle: 'ტურნირი კომპიუტერთან',
+    howMany: 'რამდენი მეტოქე',
+    opponentsCount: '{n} მეტოქე',
+    theirStrength: 'მათი ძალა',
+    level: 'დონე',
+    roundOf: 'ტური {n} / {total}',
+    newTournament: 'ახალი ტურნირი',
+    standings: 'ცხრილი',
+    round: 'ტური {n}',
+    back: '← ტურნირებზე დაბრუნება',
+    variedStrengths: 'სხვადასხვა ძალა',
+    sameLevel: 'ყველა ერთ დონეზე',
+    yourTournament: 'შენი ტურნირი',
+    youWin: 'იგებ ტურნირს.',
+    abandon: 'ტურნირის დატოვება',
+    playThisGame: 'ამ პარტიის თამაში',
   },
 
   studies: {
     share: 'გაზიარება',
   },
 
+  tournament: {
+    allArenas: 'ყველა არენა',
+    nobodyRegistered: 'ჯერ არავინ დარეგისტრირებულა.',
+    signIn: 'შესვლა',
+    startsAt: 'დაწყება: {heure}.',
+  },
+
   watch: {
+    join: 'შეერთება',
+    intro: 'მიმდინარე პარტიები, მეტოქის მაძიებლები და მეგობრების თამაშები კომპიუტერთან.',
+    noFriendPlaying: 'არცერთი მეგობარი ახლა არ თამაშობს',
+    seeAllGames: 'ყველა პარტიის ნახვა',
+    nobodyPlaying: 'ახლა არავინ თამაშობს',
     seeWhoPlays: 'ნახე, ვინ თამაშობს',
   },
 
@@ -852,7 +1005,9 @@ export const ka: Traduction = {
 
   niveaux: {
     debutant: 'დამწყები',
+    club: 'კლუბი',
     confirme: 'მაღალი',
+    fort: 'ძლიერი',
   },
 
   arbitrage: {
@@ -968,6 +1123,7 @@ export const ka: Traduction = {
   admin: {
     title: 'ადმინისტრირება',
     tabTools: 'ხელსაწყოები',
+    halfMovesGames: '{n} პარტია',
     announceSend: 'გაგზავნა',
     notFound: 'ეს გვერდი არ არსებობს',
     modeComputer: 'კომპიუტერის წინააღმდეგ',
@@ -976,10 +1132,12 @@ export const ka: Traduction = {
     paceClassical: 'კლასიკური',
     puzzles: 'ამოცანები',
     filterOnline: 'ონლაინ',
+    gamesCount: '{n} პარტია',
     password: 'პაროლი',
     onlineMeasure: 'ონლაინ',
     white: 'თეთრები',
     black: 'შავები',
+    deleteGame: 'ამ პარტიის წაშლა',
   },
 
   common: {

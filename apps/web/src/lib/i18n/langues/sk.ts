@@ -259,6 +259,7 @@ export const sk: Traduction = {
   },
 
   friendGame: {
+    title: 'Hrať s niekým',
     timeControl: 'Tempo hry',
     yourColour: 'Tvoja farba',
     colourRandom: 'Náhodne',
@@ -267,6 +268,7 @@ export const sk: Traduction = {
     ratedLabel: 'Hodnotená partia',
     rated: 'Hodnotená',
     copyFailed: 'Nedá sa skopírovať',
+    challengeSent: 'Výzva odoslaná: {pseudo}.',
   },
 
   next: {
@@ -313,6 +315,12 @@ export const sk: Traduction = {
     yourUsernameOn: 'tvoje meno na {service}',
     vsComputer: 'Proti počítaču',
     vsSomeone: 'Proti niekomu',
+    won: 'Výhra',
+    lost: 'Prehra',
+    title: 'Tvoje partie',
+    versus: 'súper: {nom}',
+    someOpponent: 'neznámy',
+    level: '· úroveň {n}',
   },
 
   guided2: {
@@ -332,6 +340,12 @@ export const sk: Traduction = {
     download: 'Stiahnuť aplikáciu',
     upToDate: 'Aktuálna',
     update: 'Aktualizovať',
+  },
+
+  leaderboard: {
+    unavailable: 'Rebríček nie je dostupný',
+    empty: 'V rebríčku zatiaľ nikto nie je',
+    gamesAndWinRate: 'Partie: {n} · výhry: {taux} %',
   },
 
   game: {
@@ -436,6 +450,10 @@ export const sk: Traduction = {
     yourMove: 'Tvoj ťah',
   },
 
+  ia: {
+    customAdd: 'Pridať',
+  },
+
   commentary: {
     best: 'najlepší',
     resumeShort: 'Pokračovať',
@@ -502,8 +520,13 @@ export const sk: Traduction = {
     title: 'Tvoj stupeň',
   },
 
+  principles: {
+    allPhases: 'Všetko',
+  },
+
   elo: {
     title: 'Kalkulačka Elo',
+    yourGames: 'Tvoje partie',
   },
 
   listen: {
@@ -518,6 +541,7 @@ export const sk: Traduction = {
     next: 'Ďalšia úloha',
     showSolution: 'Zobraziť riešenie',
     themes: 'Témy',
+    streak: 'Séria',
     loadFailed: 'Úlohu sa nepodarilo načítať.',
     noneAvailable: 'Žiadna úloha nie je dostupná',
     onlyOne: 'Nájdi najlepší ťah. Je len jeden.',
@@ -570,8 +594,24 @@ export const sk: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'zostáva dní: {n}',
     title: 'Korešpondenčne',
+    hint: 'Ťah, keď môžeš. Nikto nečaká pri obrazovke.',
+    needsAccount: 'Korešpondenčná hra vyžaduje účet',
+    noGame: 'Žiadna partia. Začni s niekým z kontaktov.',
     newGame: 'Nová partia',
+    playSomeone: 'Hrať s niekým',
+    yourTurnIn: 'Si na ťahu: {temps}',
+    waiting: 'Čaká sa',
+    overdue: 'po termíne',
+    hoursLeft: 'zostáva {n} h',
+    resignConfirm: 'Vzdať túto partiu?',
+    versus: 'súper: {nom}',
+    gameOver: 'Koniec partie: {resultat}.',
+  },
+
+  streak: {
+    days: 'Dni: {n}',
   },
 
   errors: {
@@ -584,25 +624,94 @@ export const sk: Traduction = {
   openings: {
     movesCount: 'ťahov: {n}',
     movesCountOne: 'ťahov: {n}',
+    gamesCount: 'Partie: {n}',
     title: 'Otvorenia',
     whiteWins: 'Biely',
     blackWins: 'Čierny',
+    unlisted: 'Táto pozícia nie je v katalógu. Zahraj známy ťah alebo vyber otvorenie.',
+    continuations: 'Teoretické pokračovania',
+    searchOpening: 'Hľadať otvorenie alebo kód ECO…',
+    searchTitle: 'Hľadať otvorenie',
     bandBeginner: 'Začiatočník',
+    bandClub: 'Klub',
+    bandStrong: 'Silní',
+    whatIsPlayed: 'Čo sa tu hrá',
+  },
+
+  career: {
+    tag: 'Režim kariéry',
+    needsAccount: 'Kariéra si pamätá, kde si.',
+    finished: 'Kariéra dokončená.',
+    starsTitle: 'Hviezdy zo všetkých kapitol',
+    badgesTitle: 'Odomknuté úspechy',
+    reviewLesson: 'Zopakovať lekciu',
+    playAnyway: 'Aj tak hrať',
+    comingUp: 'už čoskoro',
+    chapterOf: 'Kapitola {n} z {total}',
   },
 
   friends: {
+    requestSent: 'Žiadosť odoslaná: {pseudo}.',
+    title: 'Moji priatelia',
+    hint: 'Pridaj ľudí, s ktorými hráš, a začni partiu jedným kliknutím.',
+    needsAccount: 'Kontakty vyžadujú účet',
+    challengeSent: 'Výzva odoslaná: {pseudo}.',
+    inviteTitle: 'Pozvať niekoho, kto tu ešte nie je',
+    inviteHint: 'Pošli tento odkaz. Po založení účtu budete hneď priatelia.',
     manyRequests: 'Žiadosti o priateľstvo: {n}',
+    accept: 'Prijať',
     decline: 'Odmietnuť',
+    searchPlaceholder: 'Používateľské meno…',
+    searchAria: 'Hľadať hráča',
+    nobodyNamed: 'Nikto s týmto menom. Pošli radšej odkaz s pozvánkou.',
+    add: 'Pridať',
+    myBook: 'Moje kontakty',
     timeControl: 'Tempo hry',
+    challengeSomeone: 'Vyzvať: {pseudo}',
     play: 'Hrať',
+    remove: 'Odobrať: {pseudo}',
+    pendingGames: 'Čakajúce partie',
+    join: 'Pripojiť sa',
+    deleteGame: 'Zmazať túto partiu',
+    expiresIn: 'vyprší o {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · maximum {record}',
     statistics: 'Štatistiky',
+    memberSinceDate: 'Členom od {date}',
+    seeLeaderboard: 'Zobraziť rebríček',
+    yourRatings: 'Tvoje hodnotenia',
+    detailedStats: 'Podrobné štatistiky',
+    noRatedGame: 'Žiadna hodnotená partia',
+    challengeFriend: 'Vyzvať kamaráta',
+    ratingHistoryTitle: 'Vývoj hodnotenia',
     recentGames: 'Nedávne partie',
+    analyseThisGame: 'Analyzovať túto partiu',
+    yourAccount: 'Tvoj účet',
     signOut: 'Odhlásiť sa',
+    today: 'dnes',
+    yesterday: 'včera',
     emailConfirm: 'Potvrdiť',
+  },
+
+  stats: {
+    title: 'Moje štatistiky',
+    noGame: 'Zatiaľ žiadna hodnotená partia',
+    noGameHint: 'Zahraj pár partií s kamarátom a štatistiky sa objavia tu.',
+    days30: '30 dní',
+    year1: '1 rok',
+    all: 'Všetko',
+    allGames: 'Všetky partie',
+    asWhite: 'Bielymi',
+    asBlack: 'Čiernymi',
+    gamesCount: 'Partie: {n}',
+    weakSpot: 'Tvoje slabé miesto:',
+    byOpening: 'Podľa otvorenia',
+    bySpeed: 'Podľa tempa',
+    howGamesEnd: 'Ako sa tvoje partie končia',
   },
 
   notifications: {
@@ -713,8 +822,21 @@ export const sk: Traduction = {
   },
 
   chemin: {
+    topRank: 'najvyššia hodnosť',
     tierUnknown: 'Tvoj stupeň',
+    whatCostsPoints: 'Čo ťa stojí body',
+    noLevelTitle: 'Aká je tvoja úroveň?',
+    takeTest: 'Urobiť test úrovne',
+    nextStep: 'Ďalší krok · kapitola {n} z {total}',
+    chaptersAria: 'Kapitola {n} z {total}',
+    duelAgainst: 'Súboj: {adversaire}',
+    continue: 'Pokračovať',
     daily: 'Výzva dňa',
+    dailyTodo: 'Treba urobiť',
+    streak: 'Séria',
+    days: 'Dni: {n}',
+    alsoForYou: 'Aj pre teba',
+    reviewLastGame: 'Prejsť si poslednú partiu',
   },
 
   auth: {
@@ -763,6 +885,10 @@ export const sk: Traduction = {
     trapResume: 'Pokračovať',
   },
 
+  lessonExtra: {
+    carryOn: 'Pokračovať',
+  },
+
   draw: {
     title: 'Žrebovanie',
     white: 'Biely',
@@ -771,13 +897,40 @@ export const sk: Traduction = {
 
   arena: {
     soloTitle: 'Turnaj proti počítaču',
+    howMany: 'Koľko súperov',
+    opponentsCount: 'Súperi: {n}',
+    theirStrength: 'Ich sila',
+    level: 'Úroveň',
+    roundOf: 'Kolo {n} z {total}',
+    newTournament: 'Nový turnaj',
+    standings: 'Tabuľka',
+    round: 'Kolo {n}',
+    back: '← Späť na turnaje',
+    variedStrengths: 'Rôzna sila',
+    sameLevel: 'Všetci na rovnakej úrovni',
+    yourTournament: 'Tvoj turnaj',
+    youWin: 'Vyhrávaš turnaj.',
+    abandon: 'Opustiť tento turnaj',
+    playThisGame: 'Hrať túto partiu',
   },
 
   studies: {
     share: 'Zdieľať',
   },
 
+  tournament: {
+    allArenas: 'Všetky arény',
+    nobodyRegistered: 'Zatiaľ nikto nie je prihlásený.',
+    signIn: 'Prihlásiť sa',
+    startsAt: 'Začiatok o {heure}.',
+  },
+
   watch: {
+    join: 'pripojiť sa',
+    intro: 'Prebiehajúce partie, partie hľadajúce súpera a hry priateľov proti počítaču.',
+    noFriendPlaying: 'Nikto z priateľov teraz nehrá',
+    seeAllGames: 'Zobraziť všetky partie',
+    nobodyPlaying: 'Teraz nikto nehrá',
     seeWhoPlays: 'Pozrieť sa, kto hrá',
   },
 
@@ -848,7 +1001,9 @@ export const sk: Traduction = {
 
   niveaux: {
     debutant: 'Začiatočník',
+    club: 'Klub',
     confirme: 'Pokročilý',
+    fort: 'Silní',
   },
 
   arbitrage: {
@@ -964,6 +1119,7 @@ export const sk: Traduction = {
   admin: {
     title: 'Správa',
     tabTools: 'Nástroje',
+    halfMovesGames: 'Partie: {n}',
     announceSend: 'Odoslať',
     notFound: 'Táto stránka neexistuje',
     modeComputer: 'Proti počítaču',
@@ -972,10 +1128,12 @@ export const sk: Traduction = {
     paceClassical: 'Klasický šach',
     puzzles: 'Úlohy',
     filterOnline: 'Online',
+    gamesCount: 'Partie: {n}',
     password: 'Heslo',
     onlineMeasure: 'Online',
     white: 'Biely',
     black: 'Čierny',
+    deleteGame: 'Zmazať túto partiu',
   },
 
   common: {

@@ -289,6 +289,7 @@ export const sv: Traduction = {
   },
 
   friendGame: {
+    title: 'Spela mot någon',
     timeControl: 'Betänketid',
     yourColour: 'Din färg',
     colourRandom: 'Slump',
@@ -297,6 +298,7 @@ export const sv: Traduction = {
     ratedLabel: 'Rankat parti',
     rated: 'Rankat',
     copyFailed: 'Kunde inte kopiera',
+    challengeSent: 'Utmaning skickad till {pseudo}.',
   },
 
   next: {
@@ -343,6 +345,12 @@ export const sv: Traduction = {
     yourUsernameOn: 'ditt namn på {service}',
     vsComputer: 'Mot datorn',
     vsSomeone: 'Mot någon',
+    won: 'Vinst',
+    lost: 'Förlust',
+    title: 'Dina partier',
+    versus: 'mot {nom}',
+    someOpponent: 'en motståndare',
+    level: '· nivå {n}',
   },
 
   guided2: {
@@ -362,6 +370,12 @@ export const sv: Traduction = {
     download: 'Ladda ner appen',
     upToDate: 'Uppdaterad',
     update: 'Uppdatera',
+  },
+
+  leaderboard: {
+    unavailable: 'Topplistan är inte tillgänglig',
+    empty: 'Ingen på topplistan än',
+    gamesAndWinRate: '{n} partier · {taux} % vinster',
   },
 
   game: {
@@ -496,6 +510,10 @@ export const sv: Traduction = {
     stopSpeaking: 'Sluta läsa',
   },
 
+  ia: {
+    customAdd: 'Lägg till',
+  },
+
   commentary: {
     best: 'bäst',
     resumeShort: 'Fortsätt',
@@ -588,8 +606,13 @@ export const sv: Traduction = {
     title: 'Din nivå',
   },
 
+  principles: {
+    allPhases: 'Allt',
+  },
+
   elo: {
     title: 'Elo-räknare',
+    yourGames: 'Dina partier',
   },
 
   listen: {
@@ -667,8 +690,24 @@ export const sv: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} dagar kvar',
     title: 'Korrespondens',
+    hint: 'Ett drag när du kan. Ingen väntar framför en skärm.',
+    needsAccount: 'Korrespondens kräver ett konto',
+    noGame: 'Inget parti. Starta ett med någon från din kontaktlista.',
     newGame: 'Nytt parti',
+    playSomeone: 'Spela mot någon',
+    yourTurnIn: 'Din tur: {temps}',
+    waiting: 'Väntar',
+    overdue: 'tiden har gått ut',
+    hoursLeft: '{n} h kvar',
+    resignConfirm: 'Ge upp det här partiet?',
+    versus: 'mot {nom}',
+    gameOver: 'Partiet är slut: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} dagar',
   },
 
   errors: {
@@ -681,6 +720,7 @@ export const sv: Traduction = {
   openings: {
     movesCount: '{n} drag',
     movesCountOne: '{n} drag',
+    gamesCount: '{n} partier',
     title: 'Öppningar',
     subtitle: '3810 registrerade öppningar, förklarade och spelbara.',
     explorer: 'Utforskare',
@@ -692,21 +732,62 @@ export const sv: Traduction = {
     whiteWins: 'Vit',
     draws: 'Remier',
     blackWins: 'Svart',
+    unlisted:
+      'Den här ställningen finns inte i katalogen. Spela ett känt drag eller välj en öppning.',
+    continuations: 'Teoretiska fortsättningar',
+    searchOpening: 'Sök en öppning eller ECO-kod…',
+    searchTitle: 'Sök en öppning',
     bandBeginner: 'Nybörjare',
+    bandClub: 'Klubb',
+    bandStrong: 'Stark',
+    whatIsPlayed: 'Vad som spelas här',
     masterGames: 'Mästarpartier',
   },
 
+  career: {
+    tag: 'Karriärläge',
+    needsAccount: 'Karriären minns var du är.',
+    finished: 'Karriären avklarad.',
+    starsTitle: 'Stjärnor från alla kapitel',
+    badgesTitle: 'Upplåsta prestationer',
+    reviewLesson: 'Repetera lektionen',
+    playAnyway: 'Spela ändå',
+    comingUp: 'kommer snart',
+    chapterOf: 'Kapitel {n} av {total}',
+  },
+
   friends: {
+    requestSent: 'Förfrågan skickad till {pseudo}.',
+    title: 'Mina vänner',
+    hint: 'Lägg till dem du spelar med och starta ett parti med ett klick.',
+    needsAccount: 'Kontaktlistan kräver ett konto',
+    challengeSent: 'Utmaning skickad till {pseudo}.',
+    inviteTitle: 'Bjud in någon som inte är här än',
+    inviteHint: 'Skicka den här länken. När kontot är skapat är ni vänner direkt.',
     manyRequests: 'Vänförfrågningar: {n}',
+    accept: 'Godkänn',
     decline: 'Avböj',
+    searchPlaceholder: 'Användarnamn…',
+    searchAria: 'Sök en spelare',
+    nobodyNamed: 'Ingen med det namnet. Skicka inbjudningslänken i stället.',
+    add: 'Lägg till',
+    myBook: 'Min kontaktlista',
     timeControl: 'Betänketid',
+    challengeSomeone: 'Utmana {pseudo}',
     play: 'Spela',
+    remove: 'Ta bort {pseudo}',
+    pendingGames: 'Väntande partier',
+    join: 'Gå med',
+    deleteGame: 'Ta bort det här partiet',
+    expiresIn: 'går ut om {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
     title: 'Profil',
     rating: 'Rating',
+    eloAndPeak: 'Elo {elo} · högst {record}',
     provisional: 'preliminär',
     gamesPlayed: 'partier',
     winRate: 'Vinster',
@@ -715,13 +796,38 @@ export const sv: Traduction = {
     ratingHistory: 'Ratingutveckling',
     strengths: 'Styrkor',
     weaknesses: 'Att förbättra',
+    memberSinceDate: 'Medlem sedan {date}',
+    seeLeaderboard: 'Visa topplistan',
+    yourRatings: 'Dina rankingtal',
+    detailedStats: 'Detaljerad statistik',
+    noRatedGame: 'Inget rankat parti',
+    challengeFriend: 'Utmana en vän',
+    ratingHistoryTitle: 'Rankingens utveckling',
     recentGames: 'Senaste partier',
+    analyseThisGame: 'Analysera det här partiet',
+    yourAccount: 'Ditt konto',
     signOut: 'Logga ut',
+    today: 'i dag',
+    yesterday: 'i går',
     emailConfirm: 'Bekräfta',
     memberSince: 'Medlem sedan',
   },
 
   stats: {
+    title: 'Min statistik',
+    noGame: 'Inget rankat parti än',
+    noGameHint: 'Spela några partier mot en vän, så visas din statistik här.',
+    days30: '30 dagar',
+    year1: '1 år',
+    all: 'Allt',
+    allGames: 'Alla partier',
+    asWhite: 'Med vit',
+    asBlack: 'Med svart',
+    gamesCount: '{n} partier',
+    weakSpot: 'Din svaga punkt:',
+    byOpening: 'Per öppning',
+    bySpeed: 'Per betänketid',
+    howGamesEnd: 'Hur dina partier slutar',
     endings: {
       checkmate: 'Schackmatt',
     },
@@ -838,9 +944,21 @@ export const sv: Traduction = {
   },
 
   chemin: {
+    topRank: 'den högsta rangen',
     tierUnknown: 'Din nivå',
+    whatCostsPoints: 'Det som kostar dig poäng',
+    noLevelTitle: 'Var ligger du?',
+    takeTest: 'Gör nivåtestet',
+    nextStep: 'Nästa steg · kapitel {n} av {total}',
+    chaptersAria: 'Kapitel {n} av {total}',
+    duelAgainst: 'Duell mot {adversaire}',
+    continue: 'Fortsätt',
     daily: 'Dagens utmaning',
+    dailyTodo: 'Att göra',
     streak: 'Svit',
+    days: '{n} dagar',
+    alsoForYou: 'Också för dig',
+    reviewLastGame: 'Gå igenom ditt senaste parti',
   },
 
   auth: {
@@ -899,6 +1017,7 @@ export const sv: Traduction = {
 
   lessonExtra: {
     showMe: 'Visa mig',
+    carryOn: 'Fortsätt',
   },
 
   draw: {
@@ -909,13 +1028,40 @@ export const sv: Traduction = {
 
   arena: {
     soloTitle: 'Turnering mot datorn',
+    howMany: 'Hur många motståndare',
+    opponentsCount: '{n} motståndare',
+    theirStrength: 'Deras styrka',
+    level: 'Nivå',
+    roundOf: 'Rond {n} av {total}',
+    newTournament: 'Ny turnering',
+    standings: 'Ställning',
+    round: 'Rond {n}',
+    back: '← Tillbaka till turneringarna',
+    variedStrengths: 'Olika styrka',
+    sameLevel: 'Alla på samma nivå',
+    yourTournament: 'Din turnering',
+    youWin: 'Du vinner turneringen.',
+    abandon: 'Lämna turneringen',
+    playThisGame: 'Spela det här partiet',
   },
 
   studies: {
     share: 'Dela',
   },
 
+  tournament: {
+    allArenas: 'Alla arenor',
+    nobodyRegistered: 'Ingen anmäld än.',
+    signIn: 'Logga in',
+    startsAt: 'Börjar {heure}.',
+  },
+
   watch: {
+    join: 'gå med',
+    intro: 'Pågående partier, partier som söker motståndare och vad dina vänner spelar mot datorn.',
+    noFriendPlaying: 'Ingen av dina vänner spelar just nu',
+    seeAllGames: 'Visa alla partier',
+    nobodyPlaying: 'Ingen spelar just nu',
     seeWhoPlays: 'Se vilka som spelar',
   },
 
@@ -1014,7 +1160,9 @@ export const sv: Traduction = {
 
   niveaux: {
     debutant: 'Nybörjare',
+    club: 'Klubb',
     confirme: 'Erfaren',
+    fort: 'Stark',
   },
 
   arbitrage: {
@@ -1135,6 +1283,7 @@ export const sv: Traduction = {
   admin: {
     title: 'Administration',
     tabTools: 'Verktyg',
+    halfMovesGames: '{n} partier',
     announceSend: 'Skicka',
     notFound: 'Den här sidan finns inte',
     modeComputer: 'Mot datorn',
@@ -1144,10 +1293,12 @@ export const sv: Traduction = {
     puzzles: 'Problem',
     statusCheckmate: 'Schackmatt',
     filterOnline: 'Online',
+    gamesCount: '{n} partier',
     password: 'Lösenord',
     onlineMeasure: 'Online',
     white: 'Vit',
     black: 'Svart',
+    deleteGame: 'Ta bort det här partiet',
   },
 
   parts: {

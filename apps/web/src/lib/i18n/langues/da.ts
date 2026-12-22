@@ -262,6 +262,7 @@ export const da: Traduction = {
   },
 
   friendGame: {
+    title: 'Spil mod nogen',
     timeControl: 'Betænkningstid',
     yourColour: 'Din farve',
     colourRandom: 'Tilfældig',
@@ -270,6 +271,7 @@ export const da: Traduction = {
     ratedLabel: 'Ratet parti',
     rated: 'Ratet',
     copyFailed: 'Kunne ikke kopiere',
+    challengeSent: 'Udfordring sendt til {pseudo}.',
   },
 
   next: {
@@ -317,6 +319,12 @@ export const da: Traduction = {
     yourUsernameOn: 'dit navn på {service}',
     vsComputer: 'Mod computeren',
     vsSomeone: 'Mod en anden',
+    won: 'Vundet',
+    lost: 'Tabt',
+    title: 'Dine partier',
+    versus: 'mod {nom}',
+    someOpponent: 'en modstander',
+    level: '· niveau {n}',
   },
 
   guided2: {
@@ -336,6 +344,12 @@ export const da: Traduction = {
     download: 'Hent appen',
     upToDate: 'Opdateret',
     update: 'Opdater',
+  },
+
+  leaderboard: {
+    unavailable: 'Ranglisten er ikke tilgængelig',
+    empty: 'Ingen på ranglisten endnu',
+    gamesAndWinRate: '{n} partier · {taux} % sejre',
   },
 
   game: {
@@ -440,6 +454,10 @@ export const da: Traduction = {
     yourMove: 'Dit træk',
   },
 
+  ia: {
+    customAdd: 'Tilføj',
+  },
+
   commentary: {
     best: 'bedst',
     resumeShort: 'Fortsæt',
@@ -506,8 +524,13 @@ export const da: Traduction = {
     title: 'Dit trin',
   },
 
+  principles: {
+    allPhases: 'Alt',
+  },
+
   elo: {
     title: 'Elo-beregner',
+    yourGames: 'Dine partier',
   },
 
   listen: {
@@ -522,6 +545,7 @@ export const da: Traduction = {
     next: 'Næste opgave',
     showSolution: 'Vis løsningen',
     themes: 'Temaer',
+    streak: 'Stime',
     loadFailed: 'Kunne ikke hente en opgave.',
     noneAvailable: 'Ingen opgave tilgængelig',
     onlyOne: 'Find det bedste træk. Der er kun ét.',
@@ -574,8 +598,24 @@ export const da: Traduction = {
   },
 
   correspondence: {
+    daysLeft: '{n} dage tilbage',
     title: 'Korrespondance',
+    hint: 'Et træk, når du kan. Ingen venter foran en skærm.',
+    needsAccount: 'Korrespondance kræver en konto',
+    noGame: 'Intet parti. Start et med en fra dine kontakter.',
     newGame: 'Nyt parti',
+    playSomeone: 'Spil mod nogen',
+    yourTurnIn: 'Din tur: {temps}',
+    waiting: 'Venter',
+    overdue: 'fristen er overskredet',
+    hoursLeft: '{n} t. tilbage',
+    resignConfirm: 'Vil du opgive dette parti?',
+    versus: 'mod {nom}',
+    gameOver: 'Partiet er slut: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} dage',
   },
 
   errors: {
@@ -588,25 +628,94 @@ export const da: Traduction = {
   openings: {
     movesCount: '{n} træk',
     movesCountOne: '{n} træk',
+    gamesCount: '{n} partier',
     title: 'Åbninger',
     whiteWins: 'Hvid',
     blackWins: 'Sort',
+    unlisted: 'Denne stilling findes ikke i kataloget. Spil et kendt træk, eller vælg en åbning.',
+    continuations: 'Teoretiske fortsættelser',
+    searchOpening: 'Søg efter en åbning eller ECO-kode…',
+    searchTitle: 'Søg efter en åbning',
     bandBeginner: 'Begynder',
+    bandClub: 'Klub',
+    bandStrong: 'Stærk',
+    whatIsPlayed: 'Det, der spilles her',
+  },
+
+  career: {
+    tag: 'Karrieretilstand',
+    needsAccount: 'Karrieren husker, hvor du er.',
+    finished: 'Karrieren er gennemført.',
+    starsTitle: 'Stjerner fra alle kapitler',
+    badgesTitle: 'Opnåede bedrifter',
+    reviewLesson: 'Gennemgå lektionen igen',
+    playAnyway: 'Spil alligevel',
+    comingUp: 'kommer snart',
+    chapterOf: 'Kapitel {n} af {total}',
   },
 
   friends: {
+    requestSent: 'Anmodning sendt til {pseudo}.',
+    title: 'Mine venner',
+    hint: 'Tilføj dem, du spiller med, og start et parti med ét klik.',
+    needsAccount: 'Kontakter kræver en konto',
+    challengeSent: 'Udfordring sendt til {pseudo}.',
+    inviteTitle: 'Inviter en, der ikke er her endnu',
+    inviteHint: 'Send dette link. Når kontoen er oprettet, er I venner med det samme.',
     manyRequests: 'Venneanmodninger: {n}',
+    accept: 'Accepter',
     decline: 'Afslå',
+    searchPlaceholder: 'Brugernavn…',
+    searchAria: 'Søg efter en spiller',
+    nobodyNamed: 'Ingen med det navn. Send hellere invitationslinket.',
+    add: 'Tilføj',
+    myBook: 'Mine kontakter',
     timeControl: 'Betænkningstid',
+    challengeSomeone: 'Udfordr {pseudo}',
     play: 'Spil',
+    remove: 'Fjern {pseudo}',
+    pendingGames: 'Ventende partier',
+    join: 'Deltag',
+    deleteGame: 'Slet dette parti',
+    expiresIn: 'udløber om {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · højest {record}',
     statistics: 'Statistik',
+    memberSinceDate: 'Medlem siden {date}',
+    seeLeaderboard: 'Se ranglisten',
+    yourRatings: 'Dine ratings',
+    detailedStats: 'Detaljeret statistik',
+    noRatedGame: 'Intet ratet parti',
+    challengeFriend: 'Udfordr en ven',
+    ratingHistoryTitle: 'Ratingens udvikling',
     recentGames: 'Seneste partier',
+    analyseThisGame: 'Analyser dette parti',
+    yourAccount: 'Din konto',
     signOut: 'Log ud',
+    today: 'i dag',
+    yesterday: 'i går',
     emailConfirm: 'Bekræft',
+  },
+
+  stats: {
+    title: 'Min statistik',
+    noGame: 'Intet ratet parti endnu',
+    noGameHint: 'Spil nogle partier mod en ven, så vises din statistik her.',
+    days30: '30 dage',
+    year1: '1 år',
+    all: 'Alt',
+    allGames: 'Alle partier',
+    asWhite: 'Med hvid',
+    asBlack: 'Med sort',
+    gamesCount: '{n} partier',
+    weakSpot: 'Dit svage punkt:',
+    byOpening: 'Efter åbning',
+    bySpeed: 'Efter betænkningstid',
+    howGamesEnd: 'Sådan slutter dine partier',
   },
 
   notifications: {
@@ -718,8 +827,21 @@ export const da: Traduction = {
   },
 
   chemin: {
+    topRank: 'den højeste rang',
     tierUnknown: 'Dit trin',
+    whatCostsPoints: 'Det, der koster dig point',
+    noLevelTitle: 'Hvor står du?',
+    takeTest: 'Tag niveautesten',
+    nextStep: 'Næste skridt · kapitel {n} af {total}',
+    chaptersAria: 'Kapitel {n} af {total}',
+    duelAgainst: 'Duel mod {adversaire}',
+    continue: 'Fortsæt',
     daily: 'Dagens udfordring',
+    dailyTodo: 'Skal klares',
+    streak: 'Stime',
+    days: '{n} dage',
+    alsoForYou: 'Også til dig',
+    reviewLastGame: 'Gennemgå dit seneste parti',
   },
 
   auth: {
@@ -768,6 +890,10 @@ export const da: Traduction = {
     trapResume: 'Fortsæt',
   },
 
+  lessonExtra: {
+    carryOn: 'Fortsæt',
+  },
+
   draw: {
     title: 'Lodtrækning',
     white: 'Hvid',
@@ -776,13 +902,41 @@ export const da: Traduction = {
 
   arena: {
     soloTitle: 'Turnering mod computeren',
+    howMany: 'Hvor mange modstandere',
+    opponentsCount: '{n} modstandere',
+    theirStrength: 'Deres styrke',
+    level: 'Niveau',
+    roundOf: 'Runde {n} af {total}',
+    newTournament: 'Ny turnering',
+    standings: 'Stilling',
+    round: 'Runde {n}',
+    back: '← Tilbage til turneringerne',
+    variedStrengths: 'Blandet styrke',
+    sameLevel: 'Alle på samme niveau',
+    yourTournament: 'Din turnering',
+    youWin: 'Du vinder turneringen.',
+    abandon: 'Forlad denne turnering',
+    playThisGame: 'Spil dette parti',
   },
 
   studies: {
     share: 'Del',
   },
 
+  tournament: {
+    allArenas: 'Alle arenaer',
+    nobodyRegistered: 'Ingen tilmeldt endnu.',
+    signIn: 'Log ind',
+    startsAt: 'Starter kl. {heure}.',
+  },
+
   watch: {
+    join: 'deltag',
+    intro:
+      'Igangværende partier, partier der søger modstander, og det dine venner spiller mod computeren.',
+    noFriendPlaying: 'Ingen af dine venner spiller lige nu',
+    seeAllGames: 'Se alle partier',
+    nobodyPlaying: 'Ingen spiller lige nu',
     seeWhoPlays: 'Se, hvem der spiller',
   },
 
@@ -853,7 +1007,9 @@ export const da: Traduction = {
 
   niveaux: {
     debutant: 'Begynder',
+    club: 'Klub',
     confirme: 'Avanceret',
+    fort: 'Stærk',
   },
 
   arbitrage: {
@@ -969,6 +1125,7 @@ export const da: Traduction = {
   admin: {
     title: 'Administration',
     tabTools: 'Værktøjer',
+    halfMovesGames: '{n} partier',
     announceSend: 'Send',
     notFound: 'Denne side findes ikke',
     modeComputer: 'Mod computeren',
@@ -977,10 +1134,12 @@ export const da: Traduction = {
     paceClassical: 'Klassisk',
     puzzles: 'Skakopgaver',
     filterOnline: 'Online',
+    gamesCount: '{n} partier',
     password: 'Adgangskode',
     onlineMeasure: 'Online',
     white: 'Hvid',
     black: 'Sort',
+    deleteGame: 'Slet dette parti',
   },
 
   common: {

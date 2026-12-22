@@ -296,6 +296,7 @@ export const ro: Traduction = {
   },
 
   friendGame: {
+    title: 'Joacă împotriva cuiva',
     timeControl: 'Ritm',
     yourColour: 'Culoarea ta',
     colourRandom: 'Aleatoriu',
@@ -304,6 +305,7 @@ export const ro: Traduction = {
     ratedLabel: 'Partidă cu rating',
     rated: 'Cu rating',
     copyFailed: 'Nu s-a putut copia',
+    challengeSent: 'Provocare trimisă către {pseudo}.',
   },
 
   next: {
@@ -352,6 +354,12 @@ export const ro: Traduction = {
     yourUsernameOn: 'numele tău pe {service}',
     vsComputer: 'Împotriva calculatorului',
     vsSomeone: 'Împotriva cuiva',
+    won: 'Câștigată',
+    lost: 'Pierdută',
+    title: 'Partidele tale',
+    versus: 'contra: {nom}',
+    someOpponent: 'un adversar',
+    level: '· nivelul {n}',
   },
 
   guided2: {
@@ -371,6 +379,12 @@ export const ro: Traduction = {
     download: 'Descarcă aplicația',
     upToDate: 'La zi',
     update: 'Actualizează',
+  },
+
+  leaderboard: {
+    unavailable: 'Clasament indisponibil',
+    empty: 'Încă nimeni în clasament',
+    gamesAndWinRate: 'Partide: {n} · victorii: {taux}%',
   },
 
   game: {
@@ -505,6 +519,10 @@ export const ro: Traduction = {
     stopSpeaking: 'Oprește citirea',
   },
 
+  ia: {
+    customAdd: 'Adaugă',
+  },
+
   commentary: {
     best: 'cea mai bună',
     resumeShort: 'Continuă',
@@ -598,8 +616,13 @@ export const ro: Traduction = {
     title: 'Treapta ta',
   },
 
+  principles: {
+    allPhases: 'Tot',
+  },
+
   elo: {
     title: 'Calculator Elo',
+    yourGames: 'Partidele tale',
   },
 
   listen: {
@@ -677,8 +700,24 @@ export const ro: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'zile rămase: {n}',
     title: 'Corespondență',
+    hint: 'O mutare când poți. Nimeni nu așteaptă în fața ecranului.',
+    needsAccount: 'Corespondența cere un cont',
+    noGame: 'Nicio partidă. Începe una cu cineva din agendă.',
     newGame: 'Partidă nouă',
+    playSomeone: 'Joacă împotriva cuiva',
+    yourTurnIn: 'E rândul tău: {temps}',
+    waiting: 'În așteptare',
+    overdue: 'termen depășit',
+    hoursLeft: 'mai sunt {n} h',
+    resignConfirm: 'Cedezi această partidă?',
+    versus: 'contra: {nom}',
+    gameOver: 'Partidă încheiată: {resultat}.',
+  },
+
+  streak: {
+    days: 'Zile: {n}',
   },
 
   errors: {
@@ -691,6 +730,7 @@ export const ro: Traduction = {
   openings: {
     movesCount: '{n} mutări',
     movesCountOne: '{n} mutare',
+    gamesCount: 'Partide: {n}',
     title: 'Deschideri',
     subtitle: '3810 deschideri catalogate, explicate și de jucat.',
     explorer: 'Explorator',
@@ -702,21 +742,62 @@ export const ro: Traduction = {
     whiteWins: 'Alb',
     draws: 'Remize',
     blackWins: 'Negru',
+    unlisted:
+      'Această poziție nu este catalogată. Joacă o mutare cunoscută sau alege o deschidere.',
+    continuations: 'Continuări teoretice',
+    searchOpening: 'Caută o deschidere sau un cod ECO…',
+    searchTitle: 'Caută o deschidere',
     bandBeginner: 'Începător',
+    bandClub: 'Club',
+    bandStrong: 'Puternic',
+    whatIsPlayed: 'Ce se joacă aici',
     masterGames: 'Partide de maeștri',
   },
 
+  career: {
+    tag: 'Modul carieră',
+    needsAccount: 'Cariera îți păstrează locul.',
+    finished: 'Carieră încheiată.',
+    starsTitle: 'Stele câștigate în toate capitolele',
+    badgesTitle: 'Realizări deblocate',
+    reviewLesson: 'Reia lecția',
+    playAnyway: 'Joacă oricum',
+    comingUp: 'în curând',
+    chapterOf: 'Capitolul {n} din {total}',
+  },
+
   friends: {
+    requestSent: 'Cerere trimisă către {pseudo}.',
+    title: 'Prietenii mei',
+    hint: 'Adaugă-i pe cei cu care joci și începe o partidă dintr-un clic.',
+    needsAccount: 'Agenda cere un cont',
+    challengeSent: 'Provocare trimisă către {pseudo}.',
+    inviteTitle: 'Invită pe cineva care nu e încă aici',
+    inviteHint: 'Trimite acest link. După crearea contului, sunteți imediat prieteni.',
     manyRequests: 'Cereri de prietenie: {n}',
+    accept: 'Acceptă',
     decline: 'Refuză',
+    searchPlaceholder: 'Nume de utilizator…',
+    searchAria: 'Caută un jucător',
+    nobodyNamed: 'Nimeni cu acest nume. Trimite mai bine linkul de invitație.',
+    add: 'Adaugă',
+    myBook: 'Agenda mea',
     timeControl: 'Ritm',
+    challengeSomeone: 'Provoacă-l pe {pseudo}',
     play: 'Joacă',
+    remove: 'Elimină: {pseudo}',
+    pendingGames: 'Partide în așteptare',
+    join: 'Intră',
+    deleteGame: 'Șterge această partidă',
+    expiresIn: 'expiră în {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
     title: 'Profil',
     rating: 'Clasament',
+    eloAndPeak: 'Elo {elo} · maxim {record}',
     provisional: 'provizoriu',
     gamesPlayed: 'partide',
     winRate: 'Victorii',
@@ -725,13 +806,38 @@ export const ro: Traduction = {
     ratingHistory: 'Evoluția clasamentului',
     strengths: 'Puncte forte',
     weaknesses: 'De îmbunătățit',
+    memberSinceDate: 'Membru din {date}',
+    seeLeaderboard: 'Vezi clasamentul',
+    yourRatings: 'Ratingurile tale',
+    detailedStats: 'Statistici detaliate',
+    noRatedGame: 'Nicio partidă cu rating',
+    challengeFriend: 'Provoacă un prieten',
+    ratingHistoryTitle: 'Evoluția ratingului',
     recentGames: 'Partide recente',
+    analyseThisGame: 'Analizează această partidă',
+    yourAccount: 'Contul tău',
     signOut: 'Deconectare',
+    today: 'azi',
+    yesterday: 'ieri',
     emailConfirm: 'Confirmă',
     memberSince: 'Membru din',
   },
 
   stats: {
+    title: 'Statisticile mele',
+    noGame: 'Încă nicio partidă cu rating',
+    noGameHint: 'Joacă câteva partide cu un prieten: statisticile apar aici.',
+    days30: '30 de zile',
+    year1: '1 an',
+    all: 'Tot',
+    allGames: 'Toate partidele',
+    asWhite: 'Cu albele',
+    asBlack: 'Cu negrele',
+    gamesCount: 'Partide: {n}',
+    weakSpot: 'Punctul tău slab:',
+    byOpening: 'După deschidere',
+    bySpeed: 'După ritmul de joc',
+    howGamesEnd: 'Cum se încheie partidele tale',
     endings: {
       checkmate: 'Șah mat',
     },
@@ -848,9 +954,21 @@ export const ro: Traduction = {
   },
 
   chemin: {
+    topRank: 'cel mai înalt rang',
     tierUnknown: 'Treapta ta',
+    whatCostsPoints: 'Ce te costă puncte',
+    noLevelTitle: 'La ce nivel ești?',
+    takeTest: 'Fă testul de nivel',
+    nextStep: 'Pasul următor · capitolul {n} din {total}',
+    chaptersAria: 'Capitolul {n} din {total}',
+    duelAgainst: 'Duel cu {adversaire}',
+    continue: 'Continuă',
     daily: 'Provocarea zilei',
+    dailyTodo: 'De făcut',
     streak: 'Serie',
+    days: 'Zile: {n}',
+    alsoForYou: 'Tot pentru tine',
+    reviewLastGame: 'Revezi ultima ta partidă',
   },
 
   auth: {
@@ -909,6 +1027,7 @@ export const ro: Traduction = {
 
   lessonExtra: {
     showMe: 'Arată-mi',
+    carryOn: 'Continuă',
   },
 
   draw: {
@@ -919,13 +1038,40 @@ export const ro: Traduction = {
 
   arena: {
     soloTitle: 'Turneu împotriva calculatorului',
+    howMany: 'Câți adversari',
+    opponentsCount: 'Adversari: {n}',
+    theirStrength: 'Forța lor',
+    level: 'Nivel',
+    roundOf: 'Runda {n} din {total}',
+    newTournament: 'Turneu nou',
+    standings: 'Clasament',
+    round: 'Runda {n}',
+    back: '← Înapoi la turnee',
+    variedStrengths: 'Forțe variate',
+    sameLevel: 'Toți la același nivel',
+    yourTournament: 'Turneul tău',
+    youWin: 'Câștigi turneul.',
+    abandon: 'Abandonează acest turneu',
+    playThisGame: 'Joacă această partidă',
   },
 
   studies: {
     share: 'Distribuie',
   },
 
+  tournament: {
+    allArenas: 'Toate arenele',
+    nobodyRegistered: 'Încă nimeni înscris.',
+    signIn: 'Conectează-te',
+    startsAt: 'Începe la {heure}.',
+  },
+
   watch: {
+    join: 'intră',
+    intro: 'Partidele în curs, cele care caută adversar și ce joacă prietenii tăi cu calculatorul.',
+    noFriendPlaying: 'Niciun prieten nu joacă acum',
+    seeAllGames: 'Vezi toate partidele',
+    nobodyPlaying: 'Nimeni nu joacă acum',
     seeWhoPlays: 'Vezi cine joacă',
   },
 
@@ -1024,7 +1170,9 @@ export const ro: Traduction = {
 
   niveaux: {
     debutant: 'Începător',
+    club: 'Club',
     confirme: 'Avansat',
+    fort: 'Puternic',
   },
 
   arbitrage: {
@@ -1145,6 +1293,7 @@ export const ro: Traduction = {
   admin: {
     title: 'Administrare',
     tabTools: 'Unelte',
+    halfMovesGames: 'Partide: {n}',
     announceSend: 'Trimite',
     notFound: 'Această pagină nu există',
     modeComputer: 'Împotriva calculatorului',
@@ -1154,10 +1303,12 @@ export const ro: Traduction = {
     puzzles: 'Probleme',
     statusCheckmate: 'Șah mat',
     filterOnline: 'Online',
+    gamesCount: 'Partide: {n}',
     password: 'Parolă',
     onlineMeasure: 'Online',
     white: 'Alb',
     black: 'Negru',
+    deleteGame: 'Șterge această partidă',
   },
 
   parts: {

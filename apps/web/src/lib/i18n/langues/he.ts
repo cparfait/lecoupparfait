@@ -256,6 +256,7 @@ export const he: Traduction = {
   },
 
   friendGame: {
+    title: 'לשחק נגד מישהו',
     timeControl: 'קצב זמן',
     yourColour: 'הצבע שלך',
     colourRandom: 'אקראי',
@@ -264,6 +265,7 @@ export const he: Traduction = {
     ratedLabel: 'משחק מדורג',
     rated: 'מדורג',
     copyFailed: 'ההעתקה נכשלה',
+    challengeSent: 'נשלח אתגר אל {pseudo}.',
   },
 
   next: {
@@ -310,6 +312,12 @@ export const he: Traduction = {
     yourUsernameOn: 'השם שלך ב־{service}',
     vsComputer: 'נגד המחשב',
     vsSomeone: 'נגד מישהו',
+    won: 'ניצחון',
+    lost: 'הפסד',
+    title: 'המשחקים שלך',
+    versus: 'נגד {nom}',
+    someOpponent: 'יריב לא ידוע',
+    level: '· רמה {n}',
   },
 
   guided2: {
@@ -329,6 +337,12 @@ export const he: Traduction = {
     download: 'הורדת האפליקציה',
     upToDate: 'מעודכן',
     update: 'עדכון',
+  },
+
+  leaderboard: {
+    unavailable: 'טבלת הדירוג אינה זמינה',
+    empty: 'עדיין אין אף אחד בטבלה',
+    gamesAndWinRate: '{n} משחקים · {taux}% ניצחונות',
   },
 
   game: {
@@ -433,6 +447,10 @@ export const he: Traduction = {
     yourMove: 'המסע שלך',
   },
 
+  ia: {
+    customAdd: 'הוספה',
+  },
+
   commentary: {
     best: 'הטוב ביותר',
     resumeShort: 'המשך',
@@ -498,8 +516,13 @@ export const he: Traduction = {
     title: 'הדרגה שלך',
   },
 
+  principles: {
+    allPhases: 'הכול',
+  },
+
   elo: {
     title: 'מחשבון Elo',
+    yourGames: 'המשחקים שלך',
   },
 
   listen: {
@@ -514,6 +537,7 @@ export const he: Traduction = {
     next: 'החידה הבאה',
     showSolution: 'הצגת הפתרון',
     themes: 'נושאים',
+    streak: 'רצף',
     loadFailed: 'אי אפשר לטעון חידה.',
     noneAvailable: 'אין חידה זמינה',
     onlyOne: 'יש למצוא את המסע הטוב ביותר. יש רק אחד.',
@@ -566,8 +590,24 @@ export const he: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'נותרו {n} ימים',
     title: 'התכתבות',
+    hint: 'מסע מתי שנוח. אף אחד לא מחכה מול מסך.',
+    needsAccount: 'שחמט בהתכתבות דורש חשבון',
+    noGame: 'אין משחק. אפשר להתחיל עם מישהו מאנשי הקשר.',
     newGame: 'משחק חדש',
+    playSomeone: 'לשחק נגד מישהו',
+    yourTurnIn: 'תורך: {temps}',
+    waiting: 'בהמתנה',
+    overdue: 'עבר המועד',
+    hoursLeft: 'נותרו {n} שעות',
+    resignConfirm: 'להיכנע במשחק הזה?',
+    versus: 'נגד {nom}',
+    gameOver: 'המשחק נגמר: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} ימים',
   },
 
   errors: {
@@ -580,25 +620,94 @@ export const he: Traduction = {
   openings: {
     movesCount: '{n} מסעים',
     movesCountOne: 'מסע {n}',
+    gamesCount: '{n} משחקים',
     title: 'פתיחות',
     whiteWins: 'לבן',
     blackWins: 'שחור',
+    unlisted: 'העמדה הזאת לא בקטלוג. אפשר לשחק מסע מוכר או לבחור פתיחה.',
+    continuations: 'המשכים תיאורטיים',
+    searchOpening: 'חיפוש פתיחה או קוד ECO…',
+    searchTitle: 'חיפוש פתיחה',
     bandBeginner: 'מתחילים',
+    bandClub: 'מועדון',
+    bandStrong: 'חזקים',
+    whatIsPlayed: 'מה משחקים כאן',
+  },
+
+  career: {
+    tag: 'מצב קריירה',
+    needsAccount: 'הקריירה שומרת את המקום שלך.',
+    finished: 'הקריירה הושלמה.',
+    starsTitle: 'כוכבים מכל הפרקים',
+    badgesTitle: 'הישגים שנפתחו',
+    reviewLesson: 'חזרה על השיעור',
+    playAnyway: 'לשחק בכל זאת',
+    comingUp: 'בקרוב',
+    chapterOf: 'פרק {n} מתוך {total}',
   },
 
   friends: {
+    requestSent: 'נשלחה בקשה אל {pseudo}.',
+    title: 'החברים שלי',
+    hint: 'כאן מוסיפים את מי שמשחקים איתו ומתחילים משחק בלחיצה.',
+    needsAccount: 'אנשי הקשר דורשים חשבון',
+    challengeSent: 'נשלח אתגר אל {pseudo}.',
+    inviteTitle: 'הזמנת מישהו שעוד לא כאן',
+    inviteHint: 'לשלוח את הקישור הזה. ברגע שנפתח חשבון, אתם חברים.',
     manyRequests: 'בקשות חברות: {n}',
+    accept: 'אישור',
     decline: 'דחייה',
+    searchPlaceholder: 'שם משתמש…',
+    searchAria: 'חיפוש שחקן',
+    nobodyNamed: 'אין מישהו בשם הזה. עדיף לשלוח את קישור ההזמנה.',
+    add: 'הוספה',
+    myBook: 'אנשי הקשר שלי',
     timeControl: 'קצב זמן',
+    challengeSomeone: 'אתגר ל־{pseudo}',
     play: 'משחק',
+    remove: 'הסרת {pseudo}',
+    pendingGames: 'משחקים ממתינים',
+    join: 'הצטרפות',
+    deleteGame: 'מחיקת המשחק הזה',
+    expiresIn: 'יפוג בעוד {temps}',
     online: 'בחיבור',
+    offline: 'לא בחיבור',
   },
 
   profile: {
+    eloAndPeak: 'אלו {elo} · שיא {record}',
     statistics: 'סטטיסטיקה',
+    memberSinceDate: 'חברות מאז {date}',
+    seeLeaderboard: 'לטבלת הדירוג',
+    yourRatings: 'הדירוגים שלך',
+    detailedStats: 'סטטיסטיקה מפורטת',
+    noRatedGame: 'אין משחק מדורג',
+    challengeFriend: 'אתגר לחבר',
+    ratingHistoryTitle: 'התפתחות הדירוג',
     recentGames: 'משחקים אחרונים',
+    analyseThisGame: 'ניתוח המשחק הזה',
+    yourAccount: 'החשבון שלך',
     signOut: 'יציאה',
+    today: 'היום',
+    yesterday: 'אתמול',
     emailConfirm: 'אישור',
+  },
+
+  stats: {
+    title: 'הסטטיסטיקה שלי',
+    noGame: 'עדיין אין משחק מדורג',
+    noGameHint: 'אחרי כמה משחקים נגד חבר, הסטטיסטיקה תופיע כאן.',
+    days30: '30 ימים',
+    year1: 'שנה',
+    all: 'הכול',
+    allGames: 'כל המשחקים',
+    asWhite: 'בלבן',
+    asBlack: 'בשחור',
+    gamesCount: '{n} משחקים',
+    weakSpot: 'נקודת התורפה שלך:',
+    byOpening: 'לפי פתיחה',
+    bySpeed: 'לפי קצב',
+    howGamesEnd: 'איך המשחקים שלך נגמרים',
   },
 
   notifications: {
@@ -709,8 +818,21 @@ export const he: Traduction = {
   },
 
   chemin: {
+    topRank: 'הדרגה הגבוהה ביותר',
     tierUnknown: 'הדרגה שלך',
+    whatCostsPoints: 'מה עולה לך נקודות',
+    noLevelTitle: 'מה הרמה שלך?',
+    takeTest: 'למבחן הרמה',
+    nextStep: 'השלב הבא · פרק {n} מתוך {total}',
+    chaptersAria: 'פרק {n} מתוך {total}',
+    duelAgainst: 'דו־קרב נגד {adversaire}',
+    continue: 'המשך',
     daily: 'האתגר היומי',
+    dailyTodo: 'לביצוע',
+    streak: 'רצף',
+    days: '{n} ימים',
+    alsoForYou: 'גם בשבילך',
+    reviewLastGame: 'לעבור על המשחק האחרון',
   },
 
   auth: {
@@ -759,6 +881,10 @@ export const he: Traduction = {
     trapResume: 'המשך',
   },
 
+  lessonExtra: {
+    carryOn: 'המשך',
+  },
+
   draw: {
     title: 'הגרלה',
     white: 'לבן',
@@ -767,13 +893,40 @@ export const he: Traduction = {
 
   arena: {
     soloTitle: 'טורניר נגד המחשב',
+    howMany: 'כמה יריבים',
+    opponentsCount: '{n} יריבים',
+    theirStrength: 'הכוח שלהם',
+    level: 'רמה',
+    roundOf: 'סיבוב {n} מתוך {total}',
+    newTournament: 'טורניר חדש',
+    standings: 'טבלה',
+    round: 'סיבוב {n}',
+    back: '→ חזרה לטורנירים',
+    variedStrengths: 'כוחות מגוונים',
+    sameLevel: 'כולם באותה רמה',
+    yourTournament: 'הטורניר שלך',
+    youWin: 'ניצחת בטורניר.',
+    abandon: 'פרישה מהטורניר',
+    playThisGame: 'לשחק את המשחק הזה',
   },
 
   studies: {
     share: 'שיתוף',
   },
 
+  tournament: {
+    allArenas: 'כל הזירות',
+    nobodyRegistered: 'עדיין אין נרשמים.',
+    signIn: 'כניסה',
+    startsAt: 'מתחיל בשעה {heure}.',
+  },
+
   watch: {
+    join: 'הצטרפות',
+    intro: 'המשחקים הפעילים, אלה שמחפשים יריב, ומה שהחברים משחקים נגד המחשב.',
+    noFriendPlaying: 'אף חבר שלך לא משחק עכשיו',
+    seeAllGames: 'לכל המשחקים',
+    nobodyPlaying: 'אף אחד לא משחק עכשיו',
     seeWhoPlays: 'לראות מי משחק',
   },
 
@@ -844,7 +997,9 @@ export const he: Traduction = {
 
   niveaux: {
     debutant: 'מתחילים',
+    club: 'מועדון',
     confirme: 'מתקדמים',
+    fort: 'חזקים',
   },
 
   arbitrage: {
@@ -960,6 +1115,7 @@ export const he: Traduction = {
   admin: {
     title: 'ניהול',
     tabTools: 'כלים',
+    halfMovesGames: '{n} משחקים',
     announceSend: 'שליחה',
     notFound: 'הדף הזה לא קיים',
     modeComputer: 'נגד המחשב',
@@ -968,10 +1124,12 @@ export const he: Traduction = {
     paceClassical: 'קלאסי',
     puzzles: 'חידות',
     filterOnline: 'בחיבור',
+    gamesCount: '{n} משחקים',
     password: 'סיסמה',
     onlineMeasure: 'בחיבור',
     white: 'לבן',
     black: 'שחור',
+    deleteGame: 'מחיקת המשחק הזה',
   },
 
   common: {

@@ -291,6 +291,7 @@ export const nl: Traduction = {
   },
 
   friendGame: {
+    title: 'Speel tegen iemand',
     timeControl: 'Speeltempo',
     yourColour: 'Je kleur',
     colourRandom: 'Willekeurig',
@@ -299,6 +300,7 @@ export const nl: Traduction = {
     ratedLabel: 'Partij met rating',
     rated: 'Met rating',
     copyFailed: 'Kopiëren mislukt',
+    challengeSent: 'Uitdaging verstuurd naar {pseudo}.',
   },
 
   next: {
@@ -348,6 +350,12 @@ export const nl: Traduction = {
     yourUsernameOn: 'je naam op {service}',
     vsComputer: 'Tegen de computer',
     vsSomeone: 'Tegen iemand',
+    won: 'Gewonnen',
+    lost: 'Verloren',
+    title: 'Je partijen',
+    versus: 'tegen {nom}',
+    someOpponent: 'een tegenstander',
+    level: '· niveau {n}',
   },
 
   guided2: {
@@ -367,6 +375,12 @@ export const nl: Traduction = {
     download: 'App downloaden',
     upToDate: 'Bijgewerkt',
     update: 'Bijwerken',
+  },
+
+  leaderboard: {
+    unavailable: 'Ranglijst niet beschikbaar',
+    empty: 'Nog niemand op de ranglijst',
+    gamesAndWinRate: '{n} partijen · {taux}% gewonnen',
   },
 
   game: {
@@ -501,6 +515,10 @@ export const nl: Traduction = {
     stopSpeaking: 'Voorlezen stoppen',
   },
 
+  ia: {
+    customAdd: 'Toevoegen',
+  },
+
   commentary: {
     best: 'beste',
     resumeShort: 'Hervatten',
@@ -593,8 +611,13 @@ export const nl: Traduction = {
     title: 'Jouw niveau',
   },
 
+  principles: {
+    allPhases: 'Alles',
+  },
+
   elo: {
     title: 'Elo-calculator',
+    yourGames: 'Je partijen',
   },
 
   listen: {
@@ -672,8 +695,24 @@ export const nl: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'nog {n} dagen',
     title: 'Correspondentie',
+    hint: 'Een zet wanneer het jou uitkomt. Niemand wacht achter een scherm.',
+    needsAccount: 'Voor correspondentieschaak is een account nodig',
+    noGame: 'Geen partij. Begin er een met iemand uit je adresboek.',
     newGame: 'Nieuwe partij',
+    playSomeone: 'Speel tegen iemand',
+    yourTurnIn: 'Jij bent aan zet: {temps}',
+    waiting: 'Wachten',
+    overdue: 'termijn verstreken',
+    hoursLeft: 'nog {n} uur',
+    resignConfirm: 'Deze partij opgeven?',
+    versus: 'tegen {nom}',
+    gameOver: 'Partij afgelopen: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} dagen',
   },
 
   errors: {
@@ -686,6 +725,7 @@ export const nl: Traduction = {
   openings: {
     movesCount: '{n} zetten',
     movesCountOne: '{n} zet',
+    gamesCount: '{n} partijen',
     title: 'Openingen',
     subtitle: '3810 vastgelegde openingen, uitgelegd en speelbaar.',
     explorer: 'Verkenner',
@@ -697,21 +737,62 @@ export const nl: Traduction = {
     whiteWins: 'Wit',
     draws: 'Remise',
     blackWins: 'Zwart',
+    unlisted:
+      'Deze stelling staat niet in de catalogus. Speel een bekende zet of kies een opening.',
+    continuations: 'Theoretische vervolgen',
+    searchOpening: 'Zoek een opening of ECO-code…',
+    searchTitle: 'Zoek een opening',
     bandBeginner: 'Beginner',
+    bandClub: 'Club',
+    bandStrong: 'Sterk',
+    whatIsPlayed: 'Wat hier gespeeld wordt',
     masterGames: 'Meesterpartijen',
   },
 
+  career: {
+    tag: 'Carrièremodus',
+    needsAccount: 'De carrière onthoudt waar je bent.',
+    finished: 'Carrière voltooid.',
+    starsTitle: 'Sterren uit alle hoofdstukken',
+    badgesTitle: 'Behaalde prestaties',
+    reviewLesson: 'Les herhalen',
+    playAnyway: 'Toch spelen',
+    comingUp: 'binnenkort',
+    chapterOf: 'Hoofdstuk {n} van {total}',
+  },
+
   friends: {
+    requestSent: 'Verzoek verstuurd naar {pseudo}.',
+    title: 'Mijn vrienden',
+    hint: 'Voeg toe met wie je speelt en start een partij met één klik.',
+    needsAccount: 'Voor het adresboek is een account nodig',
+    challengeSent: 'Uitdaging verstuurd naar {pseudo}.',
+    inviteTitle: 'Nodig iemand uit die hier nog niet is',
+    inviteHint: 'Stuur deze link. Zodra het account er is, zijn jullie vrienden.',
     manyRequests: 'Vriendschapsverzoeken: {n}',
+    accept: 'Accepteren',
     decline: 'Weigeren',
+    searchPlaceholder: 'Gebruikersnaam…',
+    searchAria: 'Zoek een speler',
+    nobodyNamed: 'Niemand met die naam. Stuur liever de uitnodigingslink.',
+    add: 'Toevoegen',
+    myBook: 'Mijn adresboek',
     timeControl: 'Speeltempo',
+    challengeSomeone: '{pseudo} uitdagen',
     play: 'Spelen',
+    remove: '{pseudo} verwijderen',
+    pendingGames: 'Wachtende partijen',
+    join: 'Meedoen',
+    deleteGame: 'Deze partij verwijderen',
+    expiresIn: 'verloopt over {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
     title: 'Profiel',
     rating: 'Rating',
+    eloAndPeak: 'Elo {elo} · piek {record}',
     provisional: 'voorlopig',
     gamesPlayed: 'partijen',
     winRate: 'Overwinningen',
@@ -720,13 +801,38 @@ export const nl: Traduction = {
     ratingHistory: 'Ratingverloop',
     strengths: 'Sterke punten',
     weaknesses: 'Te verbeteren',
+    memberSinceDate: 'Lid sinds {date}',
+    seeLeaderboard: 'Bekijk de ranglijst',
+    yourRatings: 'Je ratings',
+    detailedStats: 'Uitgebreide statistieken',
+    noRatedGame: 'Geen partij met rating',
+    challengeFriend: 'Daag een vriend uit',
+    ratingHistoryTitle: 'Verloop van je rating',
     recentGames: 'Recente partijen',
+    analyseThisGame: 'Deze partij analyseren',
+    yourAccount: 'Je account',
     signOut: 'Uitloggen',
+    today: 'vandaag',
+    yesterday: 'gisteren',
     emailConfirm: 'Bevestigen',
     memberSince: 'Lid sinds',
   },
 
   stats: {
+    title: 'Mijn statistieken',
+    noGame: 'Nog geen partij met rating',
+    noGameHint: 'Speel een paar partijen tegen een vriend: je statistieken verschijnen hier.',
+    days30: '30 dagen',
+    year1: '1 jaar',
+    all: 'Alles',
+    allGames: 'Alle partijen',
+    asWhite: 'Met wit',
+    asBlack: 'Met zwart',
+    gamesCount: '{n} partijen',
+    weakSpot: 'Je zwakke punt:',
+    byOpening: 'Per opening',
+    bySpeed: 'Per speeltempo',
+    howGamesEnd: 'Hoe je partijen eindigen',
     endings: {
       checkmate: 'Schaakmat',
     },
@@ -845,9 +951,21 @@ export const nl: Traduction = {
   },
 
   chemin: {
+    topRank: 'de hoogste rang',
     tierUnknown: 'Jouw niveau',
+    whatCostsPoints: 'Wat je punten kost',
+    noLevelTitle: 'Waar sta je?',
+    takeTest: 'Doe de niveautest',
+    nextStep: 'Volgende stap · hoofdstuk {n} van {total}',
+    chaptersAria: 'Hoofdstuk {n} van {total}',
+    duelAgainst: 'Duel tegen {adversaire}',
+    continue: 'Doorgaan',
     daily: 'Dagelijkse uitdaging',
+    dailyTodo: 'Te doen',
     streak: 'Reeks',
+    days: '{n} dagen',
+    alsoForYou: 'Ook voor jou',
+    reviewLastGame: 'Bekijk je laatste partij',
   },
 
   auth: {
@@ -906,6 +1024,7 @@ export const nl: Traduction = {
 
   lessonExtra: {
     showMe: 'Laat het zien',
+    carryOn: 'Doorgaan',
   },
 
   draw: {
@@ -916,13 +1035,41 @@ export const nl: Traduction = {
 
   arena: {
     soloTitle: 'Toernooi tegen de computer',
+    howMany: 'Hoeveel tegenstanders',
+    opponentsCount: '{n} tegenstanders',
+    theirStrength: 'Hun sterkte',
+    level: 'Niveau',
+    roundOf: 'Ronde {n} van {total}',
+    newTournament: 'Nieuw toernooi',
+    standings: 'Stand',
+    round: 'Ronde {n}',
+    back: '← Terug naar de toernooien',
+    variedStrengths: 'Wisselende sterkte',
+    sameLevel: 'Allemaal hetzelfde niveau',
+    yourTournament: 'Jouw toernooi',
+    youWin: 'Je wint het toernooi.',
+    abandon: 'Dit toernooi opgeven',
+    playThisGame: 'Deze partij spelen',
   },
 
   studies: {
     share: 'Delen',
   },
 
+  tournament: {
+    allArenas: "Alle arena's",
+    nobodyRegistered: 'Nog niemand ingeschreven.',
+    signIn: 'Inloggen',
+    startsAt: 'Begint om {heure}.',
+  },
+
   watch: {
+    join: 'meedoen',
+    intro:
+      'Lopende partijen, partijen die een tegenstander zoeken en wat je vrienden tegen de computer spelen.',
+    noFriendPlaying: 'Geen van je vrienden speelt nu',
+    seeAllGames: 'Bekijk alle partijen',
+    nobodyPlaying: 'Er speelt nu niemand',
     seeWhoPlays: 'Bekijk wie er speelt',
   },
 
@@ -1021,7 +1168,9 @@ export const nl: Traduction = {
 
   niveaux: {
     debutant: 'Beginner',
+    club: 'Club',
     confirme: 'Ervaren',
+    fort: 'Sterk',
   },
 
   arbitrage: {
@@ -1142,6 +1291,7 @@ export const nl: Traduction = {
   admin: {
     title: 'Beheer',
     tabTools: 'Hulpmiddelen',
+    halfMovesGames: '{n} partijen',
     announceSend: 'Versturen',
     notFound: 'Deze pagina bestaat niet',
     modeComputer: 'Tegen de computer',
@@ -1151,10 +1301,12 @@ export const nl: Traduction = {
     puzzles: 'Puzzels',
     statusCheckmate: 'Schaakmat',
     filterOnline: 'Online',
+    gamesCount: '{n} partijen',
     password: 'Wachtwoord',
     onlineMeasure: 'Online',
     white: 'Wit',
     black: 'Zwart',
+    deleteGame: 'Deze partij verwijderen',
   },
 
   parts: {

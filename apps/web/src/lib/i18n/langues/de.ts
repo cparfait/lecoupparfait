@@ -295,6 +295,7 @@ export const de: Traduction = {
   },
 
   friendGame: {
+    title: 'Gegen jemanden spielen',
     timeControl: 'Bedenkzeit',
     yourColour: 'Deine Farbe',
     colourRandom: 'Zufall',
@@ -303,6 +304,7 @@ export const de: Traduction = {
     ratedLabel: 'Gewertete Partie',
     rated: 'Gewertet',
     copyFailed: 'Kopieren nicht möglich',
+    challengeSent: 'Herausforderung an {pseudo} gesendet.',
   },
 
   next: {
@@ -350,6 +352,12 @@ export const de: Traduction = {
     yourUsernameOn: 'dein {service}-Name',
     vsComputer: 'Gegen den Computer',
     vsSomeone: 'Gegen jemanden',
+    won: 'Gewonnen',
+    lost: 'Verloren',
+    title: 'Deine Partien',
+    versus: 'gegen {nom}',
+    someOpponent: 'einen Gegner',
+    level: '· Stufe {n}',
   },
 
   guided2: {
@@ -369,6 +377,12 @@ export const de: Traduction = {
     download: 'App herunterladen',
     upToDate: 'Aktuell',
     update: 'Aktualisieren',
+  },
+
+  leaderboard: {
+    unavailable: 'Rangliste nicht verfügbar',
+    empty: 'Noch niemand in der Rangliste',
+    gamesAndWinRate: '{n} Partien · {taux} % Siege',
   },
 
   game: {
@@ -503,6 +517,10 @@ export const de: Traduction = {
     stopSpeaking: 'Vorlesen beenden',
   },
 
+  ia: {
+    customAdd: 'Hinzufügen',
+  },
+
   commentary: {
     best: 'bester',
     resumeShort: 'Fortsetzen',
@@ -595,8 +613,13 @@ export const de: Traduction = {
     title: 'Deine Stufe',
   },
 
+  principles: {
+    allPhases: 'Alle',
+  },
+
   elo: {
     title: 'Elo-Rechner',
+    yourGames: 'Deine Partien',
   },
 
   listen: {
@@ -674,8 +697,24 @@ export const de: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'noch {n} Tage',
     title: 'Fernschach',
+    hint: 'Ein Zug, wann du kannst. Niemand wartet vor dem Bildschirm.',
+    needsAccount: 'Fernschach erfordert ein Konto',
+    noGame: 'Keine Partie. Starte eine mit jemandem aus deinem Adressbuch.',
     newGame: 'Neue Partie',
+    playSomeone: 'Gegen jemanden spielen',
+    yourTurnIn: 'Du bist am Zug: {temps}',
+    waiting: 'Wartet',
+    overdue: 'Frist abgelaufen',
+    hoursLeft: 'noch {n} Std.',
+    resignConfirm: 'Diese Partie aufgeben?',
+    versus: 'gegen {nom}',
+    gameOver: 'Partie beendet: {resultat}.',
+  },
+
+  streak: {
+    days: '{n} Tage',
   },
 
   errors: {
@@ -688,6 +727,7 @@ export const de: Traduction = {
   openings: {
     movesCount: '{n} Züge',
     movesCountOne: '{n} Zug',
+    gamesCount: '{n} Partien',
     title: 'Eröffnungen',
     subtitle: '3810 erfasste Eröffnungen, erklärt und spielbar.',
     explorer: 'Explorer',
@@ -699,21 +739,62 @@ export const de: Traduction = {
     whiteWins: 'Weiß',
     draws: 'Remis',
     blackWins: 'Schwarz',
+    unlisted:
+      'Diese Stellung ist nicht verzeichnet. Spiel einen bekannten Zug oder wähle eine Eröffnung.',
+    continuations: 'Theoretische Fortsetzungen',
+    searchOpening: 'Eröffnung oder ECO-Code suchen…',
+    searchTitle: 'Eröffnung nachschlagen',
     bandBeginner: 'Anfänger',
+    bandClub: 'Verein',
+    bandStrong: 'Stark',
+    whatIsPlayed: 'Was hier gespielt wird',
     masterGames: 'Meisterpartien',
   },
 
+  career: {
+    tag: 'Karrieremodus',
+    needsAccount: 'Die Karriere merkt sich deinen Stand.',
+    finished: 'Karriere abgeschlossen.',
+    starsTitle: 'Sterne aus allen Kapiteln',
+    badgesTitle: 'Freigeschaltete Erfolge',
+    reviewLesson: 'Lektion wiederholen',
+    playAnyway: 'Trotzdem spielen',
+    comingUp: 'demnächst',
+    chapterOf: 'Kapitel {n} von {total}',
+  },
+
   friends: {
+    requestSent: 'Anfrage an {pseudo} gesendet.',
+    title: 'Meine Freunde',
+    hint: 'Füge Leute hinzu, mit denen du spielst, und starte mit einem Klick eine Partie.',
+    needsAccount: 'Das Adressbuch erfordert ein Konto',
+    challengeSent: 'Herausforderung an {pseudo} gesendet.',
+    inviteTitle: 'Jemanden einladen, der noch nicht hier ist',
+    inviteHint: 'Schick diesen Link. Mit dem neuen Konto seid ihr sofort befreundet.',
     manyRequests: 'Freundschaftsanfragen: {n}',
+    accept: 'Annehmen',
     decline: 'Ablehnen',
+    searchPlaceholder: 'Benutzername…',
+    searchAria: 'Spieler suchen',
+    nobodyNamed: 'Niemand mit diesem Namen. Schick lieber den Einladungslink.',
+    add: 'Hinzufügen',
+    myBook: 'Mein Adressbuch',
     timeControl: 'Bedenkzeit',
+    challengeSomeone: '{pseudo} herausfordern',
     play: 'Spielen',
+    remove: '{pseudo} entfernen',
+    pendingGames: 'Wartende Partien',
+    join: 'Beitreten',
+    deleteGame: 'Diese Partie löschen',
+    expiresIn: 'läuft ab in {temps}',
     online: 'Online',
+    offline: 'Offline',
   },
 
   profile: {
     title: 'Profil',
     rating: 'Wertung',
+    eloAndPeak: 'Elo {elo} · Höchstwert {record}',
     provisional: 'vorläufig',
     gamesPlayed: 'Partien',
     winRate: 'Siege',
@@ -722,13 +803,38 @@ export const de: Traduction = {
     ratingHistory: 'Wertungsverlauf',
     strengths: 'Stärken',
     weaknesses: 'Zu verbessern',
+    memberSinceDate: 'Mitglied seit {date}',
+    seeLeaderboard: 'Rangliste ansehen',
+    yourRatings: 'Deine Wertungen',
+    detailedStats: 'Ausführliche Statistik',
+    noRatedGame: 'Keine gewertete Partie',
+    challengeFriend: 'Einen Freund herausfordern',
+    ratingHistoryTitle: 'Verlauf der Wertung',
     recentGames: 'Letzte Partien',
+    analyseThisGame: 'Diese Partie analysieren',
+    yourAccount: 'Dein Konto',
     signOut: 'Abmelden',
+    today: 'heute',
+    yesterday: 'gestern',
     emailConfirm: 'Bestätigen',
     memberSince: 'Mitglied seit',
   },
 
   stats: {
+    title: 'Meine Statistik',
+    noGame: 'Noch keine gewertete Partie',
+    noGameHint: 'Spiel ein paar Partien gegen einen Freund: Deine Statistik erscheint hier.',
+    days30: '30 Tage',
+    year1: '1 Jahr',
+    all: 'Alle',
+    allGames: 'Alle Partien',
+    asWhite: 'Mit Weiß',
+    asBlack: 'Mit Schwarz',
+    gamesCount: '{n} Partien',
+    weakSpot: 'Deine Schwachstelle:',
+    byOpening: 'Nach Eröffnung',
+    bySpeed: 'Nach Bedenkzeit',
+    howGamesEnd: 'Wie deine Partien enden',
     endings: {
       checkmate: 'Schachmatt',
     },
@@ -846,9 +952,21 @@ export const de: Traduction = {
   },
 
   chemin: {
+    topRank: 'der höchste Rang',
     tierUnknown: 'Deine Stufe',
+    whatCostsPoints: 'Was dich Punkte kostet',
+    noLevelTitle: 'Wo stehst du?',
+    takeTest: 'Einstufungstest machen',
+    nextStep: 'Nächster Schritt · Kapitel {n} von {total}',
+    chaptersAria: 'Kapitel {n} von {total}',
+    duelAgainst: 'Duell gegen {adversaire}',
+    continue: 'Weiter',
     daily: 'Tagesaufgabe',
+    dailyTodo: 'Zu erledigen',
     streak: 'Serie',
+    days: '{n} Tage',
+    alsoForYou: 'Auch für dich',
+    reviewLastGame: 'Deine letzte Partie ansehen',
   },
 
   auth: {
@@ -908,6 +1026,7 @@ export const de: Traduction = {
 
   lessonExtra: {
     showMe: 'Zeig es mir',
+    carryOn: 'Weiter',
   },
 
   draw: {
@@ -918,13 +1037,40 @@ export const de: Traduction = {
 
   arena: {
     soloTitle: 'Turnier gegen den Computer',
+    howMany: 'Wie viele Gegner',
+    opponentsCount: '{n} Gegner',
+    theirStrength: 'Ihre Stärke',
+    level: 'Niveau',
+    roundOf: 'Runde {n} von {total}',
+    newTournament: 'Neues Turnier',
+    standings: 'Tabelle',
+    round: 'Runde {n}',
+    back: '← Zurück zu den Turnieren',
+    variedStrengths: 'Gemischte Stärken',
+    sameLevel: 'Alle auf gleichem Niveau',
+    yourTournament: 'Dein Turnier',
+    youWin: 'Du gewinnst das Turnier.',
+    abandon: 'Dieses Turnier aufgeben',
+    playThisGame: 'Diese Partie spielen',
   },
 
   studies: {
     share: 'Teilen',
   },
 
+  tournament: {
+    allArenas: 'Alle Arenen',
+    nobodyRegistered: 'Noch niemand angemeldet.',
+    signIn: 'Anmelden',
+    startsAt: 'Beginn um {heure}.',
+  },
+
   watch: {
+    join: 'beitreten',
+    intro: 'Laufende Partien, offene Partien und was deine Freunde gegen den Computer spielen.',
+    noFriendPlaying: 'Keiner deiner Freunde spielt gerade',
+    seeAllGames: 'Alle Partien ansehen',
+    nobodyPlaying: 'Gerade spielt niemand',
     seeWhoPlays: 'Sehen, wer spielt',
   },
 
@@ -1023,7 +1169,9 @@ export const de: Traduction = {
 
   niveaux: {
     debutant: 'Anfänger',
+    club: 'Verein',
     confirme: 'Erfahren',
+    fort: 'Stark',
   },
 
   arbitrage: {
@@ -1145,6 +1293,7 @@ export const de: Traduction = {
   admin: {
     title: 'Verwaltung',
     tabTools: 'Werkzeuge',
+    halfMovesGames: '{n} Partien',
     announceSend: 'Senden',
     notFound: 'Diese Seite gibt es nicht',
     modeComputer: 'Gegen den Computer',
@@ -1154,10 +1303,12 @@ export const de: Traduction = {
     puzzles: 'Taktikaufgaben',
     statusCheckmate: 'Schachmatt',
     filterOnline: 'Online',
+    gamesCount: '{n} Partien',
     password: 'Passwort',
     onlineMeasure: 'Online',
     white: 'Weiß',
     black: 'Schwarz',
+    deleteGame: 'Diese Partie löschen',
   },
 
   parts: {

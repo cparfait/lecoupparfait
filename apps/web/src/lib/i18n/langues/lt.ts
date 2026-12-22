@@ -261,6 +261,7 @@ export const lt: Traduction = {
   },
 
   friendGame: {
+    title: 'Žaisti su kuo nors',
     timeControl: 'Laiko kontrolė',
     yourColour: 'Tavo spalva',
     colourRandom: 'Atsitiktinai',
@@ -269,6 +270,7 @@ export const lt: Traduction = {
     ratedLabel: 'Reitinginė partija',
     rated: 'Reitinginė',
     copyFailed: 'Nepavyko nukopijuoti',
+    challengeSent: 'Iššūkis išsiųstas: {pseudo}.',
   },
 
   next: {
@@ -315,6 +317,12 @@ export const lt: Traduction = {
     yourUsernameOn: 'tavo vardas {service}',
     vsComputer: 'Prieš kompiuterį',
     vsSomeone: 'Prieš ką nors',
+    won: 'Pergalė',
+    lost: 'Pralaimėjimas',
+    title: 'Tavo partijos',
+    versus: 'varžovas: {nom}',
+    someOpponent: 'nežinomas',
+    level: '· {n} lygis',
   },
 
   guided2: {
@@ -334,6 +342,12 @@ export const lt: Traduction = {
     download: 'Atsisiųsti programėlę',
     upToDate: 'Atnaujinta',
     update: 'Atnaujinti',
+  },
+
+  leaderboard: {
+    unavailable: 'Lyderių lentelė nepasiekiama',
+    empty: 'Lyderių lentelėje dar nieko nėra',
+    gamesAndWinRate: 'Partijos: {n} · pergalės: {taux} %',
   },
 
   game: {
@@ -438,6 +452,10 @@ export const lt: Traduction = {
     yourMove: 'Tavo ėjimas',
   },
 
+  ia: {
+    customAdd: 'Pridėti',
+  },
+
   commentary: {
     best: 'geriausias',
     resumeShort: 'Tęsti',
@@ -504,8 +522,13 @@ export const lt: Traduction = {
     title: 'Tavo pakopa',
   },
 
+  principles: {
+    allPhases: 'Viskas',
+  },
+
   elo: {
     title: 'Elo skaičiuoklė',
+    yourGames: 'Tavo partijos',
   },
 
   listen: {
@@ -520,6 +543,7 @@ export const lt: Traduction = {
     next: 'Kitas uždavinys',
     showSolution: 'Rodyti sprendimą',
     themes: 'Temos',
+    streak: 'Serija',
     loadFailed: 'Nepavyko įkelti uždavinio.',
     noneAvailable: 'Uždavinių nėra',
     onlyOne: 'Rask geriausią ėjimą. Jis tik vienas.',
@@ -572,8 +596,24 @@ export const lt: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'liko dienų: {n}',
     title: 'Korespondenciniai',
+    hint: 'Ėjimas, kai gali. Niekas nelaukia prie ekrano.',
+    needsAccount: 'Korespondenciniam žaidimui reikia paskyros',
+    noGame: 'Partijų nėra. Pradėk su kuo nors iš kontaktų.',
     newGame: 'Nauja partija',
+    playSomeone: 'Žaisti su kuo nors',
+    yourTurnIn: 'Tavo ėjimas: {temps}',
+    waiting: 'Laukiama',
+    overdue: 'terminas praėjo',
+    hoursLeft: 'liko {n} val.',
+    resignConfirm: 'Pasiduoti šioje partijoje?',
+    versus: 'varžovas: {nom}',
+    gameOver: 'Partija baigta: {resultat}.',
+  },
+
+  streak: {
+    days: 'Dienos: {n}',
   },
 
   errors: {
@@ -586,25 +626,94 @@ export const lt: Traduction = {
   openings: {
     movesCount: 'ėjimai: {n}',
     movesCountOne: 'ėjimai: {n}',
+    gamesCount: 'Partijos: {n}',
     title: 'Debiutai',
     whiteWins: 'Baltieji',
     blackWins: 'Juodieji',
+    unlisted: 'Šios pozicijos kataloge nėra. Atlik žinomą ėjimą arba pasirink debiutą.',
+    continuations: 'Teoriniai tęsiniai',
+    searchOpening: 'Ieškoti debiuto arba ECO kodo…',
+    searchTitle: 'Ieškoti debiuto',
     bandBeginner: 'Pradedantysis',
+    bandClub: 'Klubas',
+    bandStrong: 'Stiprūs',
+    whatIsPlayed: 'Kas čia žaidžiama',
+  },
+
+  career: {
+    tag: 'Karjeros režimas',
+    needsAccount: 'Karjera įsimena, kur esi.',
+    finished: 'Karjera baigta.',
+    starsTitle: 'Visuose skyriuose pelnytos žvaigždės',
+    badgesTitle: 'Atrakinti pasiekimai',
+    reviewLesson: 'Pakartoti pamoką',
+    playAnyway: 'Vis tiek žaisti',
+    comingUp: 'netrukus',
+    chapterOf: '{n} skyrius iš {total}',
   },
 
   friends: {
+    requestSent: 'Užklausa išsiųsta: {pseudo}.',
+    title: 'Mano draugai',
+    hint: 'Pridėk žmones, su kuriais žaidi, ir pradėk partiją vienu spustelėjimu.',
+    needsAccount: 'Kontaktams reikia paskyros',
+    challengeSent: 'Iššūkis išsiųstas: {pseudo}.',
+    inviteTitle: 'Pakviesk ką nors, ko čia dar nėra',
+    inviteHint: 'Nusiųsk šią nuorodą. Sukūrus paskyrą iškart būsite draugai.',
     manyRequests: 'Draugystės užklausos: {n}',
+    accept: 'Priimti',
     decline: 'Atmesti',
+    searchPlaceholder: 'Naudotojo vardas…',
+    searchAria: 'Ieškoti žaidėjo',
+    nobodyNamed: 'Nėra nieko tokiu vardu. Verčiau nusiųsk kvietimo nuorodą.',
+    add: 'Pridėti',
+    myBook: 'Mano kontaktai',
     timeControl: 'Laiko kontrolė',
+    challengeSomeone: 'Mesti iššūkį: {pseudo}',
     play: 'Žaisti',
+    remove: 'Pašalinti: {pseudo}',
+    pendingGames: 'Laukiančios partijos',
+    join: 'Prisijungti',
+    deleteGame: 'Ištrinti šią partiją',
+    expiresIn: 'baigsis po {temps}',
     online: 'Prisijungę',
+    offline: 'Neprisijungę',
   },
 
   profile: {
+    eloAndPeak: 'Elo {elo} · aukščiausias {record}',
     statistics: 'Statistika',
+    memberSinceDate: 'Narys nuo {date}',
+    seeLeaderboard: 'Žiūrėti lyderių lentelę',
+    yourRatings: 'Tavo reitingai',
+    detailedStats: 'Išsami statistika',
+    noRatedGame: 'Nėra reitinginių partijų',
+    challengeFriend: 'Mesti iššūkį draugui',
+    ratingHistoryTitle: 'Reitingo kaita',
     recentGames: 'Naujausios partijos',
+    analyseThisGame: 'Analizuoti šią partiją',
+    yourAccount: 'Tavo paskyra',
     signOut: 'Atsijungti',
+    today: 'šiandien',
+    yesterday: 'vakar',
     emailConfirm: 'Patvirtinti',
+  },
+
+  stats: {
+    title: 'Mano statistika',
+    noGame: 'Dar nėra reitinginių partijų',
+    noGameHint: 'Sužaisk kelias partijas su draugu ir statistika atsiras čia.',
+    days30: '30 dienų',
+    year1: '1 metai',
+    all: 'Viskas',
+    allGames: 'Visos partijos',
+    asWhite: 'Baltaisiais',
+    asBlack: 'Juodaisiais',
+    gamesCount: 'Partijos: {n}',
+    weakSpot: 'Tavo silpnoji vieta:',
+    byOpening: 'Pagal debiutą',
+    bySpeed: 'Pagal laiko kontrolę',
+    howGamesEnd: 'Kaip baigiasi tavo partijos',
   },
 
   notifications: {
@@ -715,8 +824,21 @@ export const lt: Traduction = {
   },
 
   chemin: {
+    topRank: 'aukščiausias rangas',
     tierUnknown: 'Tavo pakopa',
+    whatCostsPoints: 'Kas tau kainuoja taškus',
+    noLevelTitle: 'Koks tavo lygis?',
+    takeTest: 'Atlikti lygio testą',
+    nextStep: 'Kitas žingsnis · {n} skyrius iš {total}',
+    chaptersAria: '{n} skyrius iš {total}',
+    duelAgainst: 'Dvikova: {adversaire}',
+    continue: 'Tęsti',
     daily: 'Dienos iššūkis',
+    dailyTodo: 'Reikia atlikti',
+    streak: 'Serija',
+    days: 'Dienos: {n}',
+    alsoForYou: 'Dar tau',
+    reviewLastGame: 'Peržiūrėti paskutinę partiją',
   },
 
   auth: {
@@ -765,6 +887,10 @@ export const lt: Traduction = {
     trapResume: 'Tęsti',
   },
 
+  lessonExtra: {
+    carryOn: 'Tęsti',
+  },
+
   draw: {
     title: 'Burtai',
     white: 'Baltieji',
@@ -773,13 +899,40 @@ export const lt: Traduction = {
 
   arena: {
     soloTitle: 'Turnyras su kompiuteriu',
+    howMany: 'Kiek varžovų',
+    opponentsCount: 'Varžovai: {n}',
+    theirStrength: 'Jų jėga',
+    level: 'Lygis',
+    roundOf: '{n} ratas iš {total}',
+    newTournament: 'Naujas turnyras',
+    standings: 'Lentelė',
+    round: '{n} ratas',
+    back: '← Atgal į turnyrus',
+    variedStrengths: 'Įvairi jėga',
+    sameLevel: 'Visi vieno lygio',
+    yourTournament: 'Tavo turnyras',
+    youWin: 'Laimi turnyrą.',
+    abandon: 'Palikti šį turnyrą',
+    playThisGame: 'Žaisti šią partiją',
   },
 
   studies: {
     share: 'Bendrinti',
   },
 
+  tournament: {
+    allArenas: 'Visos arenos',
+    nobodyRegistered: 'Dar niekas neužsiregistravo.',
+    signIn: 'Prisijungti',
+    startsAt: 'Pradžia {heure}.',
+  },
+
   watch: {
+    join: 'prisijungti',
+    intro: 'Vykstančios partijos, varžovo ieškančios partijos ir draugų žaidimai su kompiuteriu.',
+    noFriendPlaying: 'Nė vienas draugas dabar nežaidžia',
+    seeAllGames: 'Žiūrėti visas partijas',
+    nobodyPlaying: 'Dabar niekas nežaidžia',
     seeWhoPlays: 'Žiūrėti, kas žaidžia',
   },
 
@@ -850,7 +1003,9 @@ export const lt: Traduction = {
 
   niveaux: {
     debutant: 'Pradedantysis',
+    club: 'Klubas',
     confirme: 'Pažengęs',
+    fort: 'Stiprūs',
   },
 
   arbitrage: {
@@ -967,6 +1122,7 @@ export const lt: Traduction = {
   admin: {
     title: 'Administravimas',
     tabTools: 'Įrankiai',
+    halfMovesGames: 'Partijos: {n}',
     announceSend: 'Siųsti',
     notFound: 'Tokio puslapio nėra',
     modeComputer: 'Prieš kompiuterį',
@@ -975,10 +1131,12 @@ export const lt: Traduction = {
     paceClassical: 'Klasikiniai',
     puzzles: 'Uždaviniai',
     filterOnline: 'Prisijungę',
+    gamesCount: 'Partijos: {n}',
     password: 'Slaptažodis',
     onlineMeasure: 'Prisijungę',
     white: 'Baltieji',
     black: 'Juodieji',
+    deleteGame: 'Ištrinti šią partiją',
   },
 
   common: {

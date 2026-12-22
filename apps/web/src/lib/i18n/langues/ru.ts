@@ -292,6 +292,7 @@ export const ru: Traduction = {
   },
 
   friendGame: {
+    title: 'Сыграть с кем-то',
     timeControl: 'Контроль времени',
     yourColour: 'Твой цвет',
     colourRandom: 'Случайно',
@@ -300,6 +301,7 @@ export const ru: Traduction = {
     ratedLabel: 'Рейтинговая партия',
     rated: 'Рейтинговая',
     copyFailed: 'Не удалось скопировать',
+    challengeSent: 'Вызов отправлен: {pseudo}.',
   },
 
   next: {
@@ -346,6 +348,12 @@ export const ru: Traduction = {
     yourUsernameOn: 'твоё имя на {service}',
     vsComputer: 'Против компьютера',
     vsSomeone: 'Против человека',
+    won: 'Победа',
+    lost: 'Поражение',
+    title: 'Твои партии',
+    versus: 'соперник: {nom}',
+    someOpponent: 'неизвестен',
+    level: '· уровень {n}',
   },
 
   guided2: {
@@ -365,6 +373,12 @@ export const ru: Traduction = {
     download: 'Скачать приложение',
     upToDate: 'Обновлено',
     update: 'Обновить',
+  },
+
+  leaderboard: {
+    unavailable: 'Таблица недоступна',
+    empty: 'В таблице пока никого нет',
+    gamesAndWinRate: 'Партий: {n} · побед: {taux} %',
   },
 
   game: {
@@ -499,6 +513,10 @@ export const ru: Traduction = {
     stopSpeaking: 'Остановить чтение',
   },
 
+  ia: {
+    customAdd: 'Добавить',
+  },
+
   commentary: {
     best: 'лучший',
     resumeShort: 'Продолжить',
@@ -591,8 +609,13 @@ export const ru: Traduction = {
     title: 'Твоя ступень',
   },
 
+  principles: {
+    allPhases: 'Всё',
+  },
+
   elo: {
     title: 'Калькулятор Эло',
+    yourGames: 'Твои партии',
   },
 
   listen: {
@@ -670,8 +693,24 @@ export const ru: Traduction = {
   },
 
   correspondence: {
+    daysLeft: 'осталось дней: {n}',
     title: 'По переписке',
+    hint: 'Ход, когда удобно. Никто не ждёт у экрана.',
+    needsAccount: 'Для игры по переписке нужен аккаунт',
+    noGame: 'Партий нет. Начни с кем-нибудь из контактов.',
     newGame: 'Новая партия',
+    playSomeone: 'Сыграть с кем-то',
+    yourTurnIn: 'Твой ход: {temps}',
+    waiting: 'Ожидание',
+    overdue: 'срок истёк',
+    hoursLeft: 'осталось {n} ч',
+    resignConfirm: 'Сдать эту партию?',
+    versus: 'соперник: {nom}',
+    gameOver: 'Партия окончена: {resultat}.',
+  },
+
+  streak: {
+    days: 'Дней: {n}',
   },
 
   errors: {
@@ -684,6 +723,7 @@ export const ru: Traduction = {
   openings: {
     movesCount: 'ходов: {n}',
     movesCountOne: 'ходов: {n}',
+    gamesCount: 'Партий: {n}',
     title: 'Дебюты',
     subtitle: '3810 дебютов в справочнике, с объяснениями и на доске.',
     explorer: 'Обозреватель',
@@ -695,21 +735,61 @@ export const ru: Traduction = {
     whiteWins: 'Белые',
     draws: 'Ничьи',
     blackWins: 'Чёрные',
+    unlisted: 'Этой позиции нет в каталоге. Сделай известный ход или выбери дебют.',
+    continuations: 'Теоретические продолжения',
+    searchOpening: 'Найти дебют или код ECO…',
+    searchTitle: 'Найти дебют',
     bandBeginner: 'Начинающий',
+    bandClub: 'Клуб',
+    bandStrong: 'Сильные',
+    whatIsPlayed: 'Что здесь играют',
     masterGames: 'Партии мастеров',
   },
 
+  career: {
+    tag: 'Режим карьеры',
+    needsAccount: 'Карьера помнит, где ты.',
+    finished: 'Карьера пройдена.',
+    starsTitle: 'Звёзды за все главы',
+    badgesTitle: 'Открытые достижения',
+    reviewLesson: 'Повторить урок',
+    playAnyway: 'Всё равно играть',
+    comingUp: 'скоро',
+    chapterOf: 'Глава {n} из {total}',
+  },
+
   friends: {
+    requestSent: 'Заявка отправлена: {pseudo}.',
+    title: 'Мои друзья',
+    hint: 'Добавь тех, с кем играешь, и начинай партию одним нажатием.',
+    needsAccount: 'Для контактов нужен аккаунт',
+    challengeSent: 'Вызов отправлен: {pseudo}.',
+    inviteTitle: 'Пригласить того, кого здесь ещё нет',
+    inviteHint: 'Отправь эту ссылку. После регистрации вы сразу станете друзьями.',
     manyRequests: 'Заявки в друзья: {n}',
+    accept: 'Принять',
     decline: 'Отклонить',
+    searchPlaceholder: 'Имя…',
+    searchAria: 'Найти игрока',
+    nobodyNamed: 'Никого с таким именем. Лучше отправь ссылку-приглашение.',
+    add: 'Добавить',
+    myBook: 'Мои контакты',
     timeControl: 'Контроль времени',
+    challengeSomeone: 'Вызвать: {pseudo}',
     play: 'Играть',
+    remove: 'Удалить: {pseudo}',
+    pendingGames: 'Партии в ожидании',
+    join: 'Войти',
+    deleteGame: 'Удалить эту партию',
+    expiresIn: 'истекает через {temps}',
     online: 'В сети',
+    offline: 'Не в сети',
   },
 
   profile: {
     title: 'Профиль',
     rating: 'Рейтинг',
+    eloAndPeak: 'Эло {elo} · максимум {record}',
     provisional: 'предварительный',
     gamesPlayed: 'партий',
     winRate: 'Победы',
@@ -718,13 +798,38 @@ export const ru: Traduction = {
     ratingHistory: 'Динамика рейтинга',
     strengths: 'Сильные стороны',
     weaknesses: 'Над чем работать',
+    memberSinceDate: 'На сайте с {date}',
+    seeLeaderboard: 'Открыть таблицу лидеров',
+    yourRatings: 'Твои рейтинги',
+    detailedStats: 'Подробная статистика',
+    noRatedGame: 'Нет рейтинговых партий',
+    challengeFriend: 'Вызвать друга',
+    ratingHistoryTitle: 'Динамика рейтинга',
     recentGames: 'Последние партии',
+    analyseThisGame: 'Разобрать эту партию',
+    yourAccount: 'Твой аккаунт',
     signOut: 'Выйти',
+    today: 'сегодня',
+    yesterday: 'вчера',
     emailConfirm: 'Подтвердить',
     memberSince: 'С нами с',
   },
 
   stats: {
+    title: 'Моя статистика',
+    noGame: 'Рейтинговых партий пока нет',
+    noGameHint: 'Сыграй несколько партий с другом, и статистика появится здесь.',
+    days30: '30 дней',
+    year1: '1 год',
+    all: 'Всё',
+    allGames: 'Все партии',
+    asWhite: 'За белых',
+    asBlack: 'За чёрных',
+    gamesCount: 'Партий: {n}',
+    weakSpot: 'Слабое место:',
+    byOpening: 'По дебютам',
+    bySpeed: 'По контролю времени',
+    howGamesEnd: 'Чем кончаются твои партии',
     endings: {
       checkmate: 'Мат',
     },
@@ -840,9 +945,21 @@ export const ru: Traduction = {
   },
 
   chemin: {
+    topRank: 'высший ранг',
     tierUnknown: 'Твоя ступень',
+    whatCostsPoints: 'На чём ты теряешь очки',
+    noLevelTitle: 'Какой у тебя уровень?',
+    takeTest: 'Пройти тест уровня',
+    nextStep: 'Следующий шаг · глава {n} из {total}',
+    chaptersAria: 'Глава {n} из {total}',
+    duelAgainst: 'Поединок: {adversaire}',
+    continue: 'Продолжить',
     daily: 'Задача дня',
+    dailyTodo: 'Сделать',
     streak: 'Серия',
+    days: 'Дней: {n}',
+    alsoForYou: 'Ещё для тебя',
+    reviewLastGame: 'Разобрать последнюю партию',
   },
 
   auth: {
@@ -901,6 +1018,7 @@ export const ru: Traduction = {
 
   lessonExtra: {
     showMe: 'Покажи мне',
+    carryOn: 'Продолжить',
   },
 
   draw: {
@@ -911,13 +1029,40 @@ export const ru: Traduction = {
 
   arena: {
     soloTitle: 'Турнир с компьютером',
+    howMany: 'Сколько соперников',
+    opponentsCount: 'Соперников: {n}',
+    theirStrength: 'Их сила',
+    level: 'Уровень',
+    roundOf: 'Тур {n} из {total}',
+    newTournament: 'Новый турнир',
+    standings: 'Таблица',
+    round: 'Тур {n}',
+    back: '← Назад к турнирам',
+    variedStrengths: 'Разная сила',
+    sameLevel: 'Все одного уровня',
+    yourTournament: 'Твой турнир',
+    youWin: 'Ты выигрываешь турнир.',
+    abandon: 'Покинуть турнир',
+    playThisGame: 'Сыграть эту партию',
   },
 
   studies: {
     share: 'Поделиться',
   },
 
+  tournament: {
+    allArenas: 'Все арены',
+    nobodyRegistered: 'Пока никто не записался.',
+    signIn: 'Войти',
+    startsAt: 'Начало в {heure}.',
+  },
+
   watch: {
+    join: 'войти',
+    intro: 'Идущие партии, партии в поиске соперника и игры друзей с компьютером.',
+    noFriendPlaying: 'Никто из друзей сейчас не играет',
+    seeAllGames: 'Все партии',
+    nobodyPlaying: 'Сейчас никто не играет',
     seeWhoPlays: 'Кто сейчас играет',
   },
 
@@ -1016,7 +1161,9 @@ export const ru: Traduction = {
 
   niveaux: {
     debutant: 'Начинающий',
+    club: 'Клуб',
     confirme: 'Опытный',
+    fort: 'Сильные',
   },
 
   arbitrage: {
@@ -1137,6 +1284,7 @@ export const ru: Traduction = {
   admin: {
     title: 'Администрирование',
     tabTools: 'Инструменты',
+    halfMovesGames: 'Партий: {n}',
     announceSend: 'Отправить',
     notFound: 'Такой страницы нет',
     modeComputer: 'Против компьютера',
@@ -1146,10 +1294,12 @@ export const ru: Traduction = {
     puzzles: 'Задачи',
     statusCheckmate: 'Мат',
     filterOnline: 'В сети',
+    gamesCount: 'Партий: {n}',
     password: 'Пароль',
     onlineMeasure: 'В сети',
     white: 'Белые',
     black: 'Чёрные',
+    deleteGame: 'Удалить эту партию',
   },
 
   parts: {
