@@ -98,7 +98,7 @@ export default function ProgresserPage() {
         <section key={groupe.id} className={clsx(rang > 0 && 'mt-7 md:mt-10')}>
           <TitreDeSection>{t(groupe.labelKey)}</TitreDeSection>
           {portes.length > 0 && (
-            <div className="grille-cartes">
+            <div className="grille-cartes grille-tuiles">
               {portes.map(({ href, icon, titreKey, phraseKey, detailKey }, index) => (
                 <CarteDestination
                   key={href}

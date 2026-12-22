@@ -23,6 +23,8 @@
    sous « Plus » — ont chacune leur teinte (`--rub-*`), posée à un seul
    endroit : la pastille d'icône d'une carte de destination et le trait de
    l'onglet actif. À l'intérieur d'une page, on est monochrome.
+   Sur téléphone, les tuiles de « Progresser » (`.grille-tuiles`) en prennent
+   aussi un lavis : toujours une seule teinte par page.
    « Progresser » porte `--rub-apprendre`. `--rub-entrainer`, la teinte de
    l'ancienne rubrique « S'entraîner », ne teinte plus aucune rubrique : il
    reste la couleur de la série du jour et des quêtes sur l'accueil.
@@ -1025,6 +1027,46 @@ button.glass:hover {
   }
   .grille-cartes > .carte-porte:active {
     background: var(--surface-hover);
+  }
+  /* Les portes principales d'une rubrique, en tuiles deux par deux.
+
+     La liste convient à ce qu'on consulte ; ce qu'on vient faire chaque jour
+     mérite une cible large et la teinte de sa rubrique. Une seule teinte par
+     page, comme partout : c'est la surface qui change, pas la règle. */
+  .grille-cartes.grille-tuiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .grille-cartes.grille-tuiles > .carte-porte {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.875rem;
+    border: 1px solid color-mix(in oklab, var(--teinte-porte) 26%, var(--border));
+    border-radius: var(--radius);
+    background:
+      linear-gradient(
+        150deg,
+        color-mix(in oklab, var(--teinte-porte) 24%, transparent),
+        color-mix(in oklab, var(--teinte-porte) 4%, transparent) 70%
+      ),
+      var(--surface);
+    box-shadow: var(--shadow-sm);
+  }
+  .grille-cartes.grille-tuiles > .carte-porte::after {
+    display: none;
+  }
+  /* Une tuile est déjà un bouton : le chevron n'y dirait rien de plus. */
+  .grille-cartes.grille-tuiles > .carte-porte > svg {
+    display: none;
+  }
+  .grille-cartes.grille-tuiles > .carte-porte:active {
+    transform: scale(0.98);
   }
   .page,
   .page-etroite {
