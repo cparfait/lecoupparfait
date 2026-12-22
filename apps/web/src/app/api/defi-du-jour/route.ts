@@ -79,7 +79,9 @@ export async function GET(request: Request) {
 
     const puzzle = rangees[0]
     if (!puzzle) {
-      return NextResponse.json({ error: t('api.noPuzzleNpm') }, { status: 404 })
+      // La marche à suivre va au journal : le joueur, lui, n'y peut rien.
+      console.warn('[défi du jour] aucun puzzle en base — npm run data:puzzles')
+      return NextResponse.json({ error: t('api.noPuzzle') }, { status: 404 })
     }
 
     return NextResponse.json({

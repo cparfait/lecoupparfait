@@ -749,14 +749,6 @@ export default function PuzzlesPage() {
               </Button>
             }
           />
-          {!puzzleIllisible && (
-            <div className="border-t border-line/60 px-5 py-4">
-              <p className="text-xs text-faint">{t('rest.importCommand')}</p>
-              <code className="mt-1 block rounded bg-surface px-2 py-1.5 font-mono text-[12px]">
-                node scripts/import-puzzles.mjs
-              </code>
-            </div>
-          )}
         </Card>
       </div>
     )
@@ -857,7 +849,7 @@ export default function PuzzlesPage() {
           // En paysage sur téléphone, l'écran dépasse `sm` mais n'a pas de
           // hauteur à donner : les pastilles y prenaient cinq rangées et
           // poussaient l'échiquier hors de l'écran. Elles y défilent.
-          classeRangee="gap-1.5 px-3 sm:not-paysage:flex-wrap sm:not-paysage:overflow-visible sm:px-0"
+          classeRangee="gap-1.5 px-3 sm:hors-paysage:flex-wrap sm:hors-paysage:overflow-visible sm:px-0"
         >
           {THEMES.map((entree) => (
             <button

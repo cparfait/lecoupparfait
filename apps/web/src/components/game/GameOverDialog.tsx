@@ -15,12 +15,26 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useDialogue } from '@/lib/useDialogue.ts'
 import Link from 'next/link'
-import { Check, Gauge, LayoutGrid, RotateCcw, Swords, Target, Trophy, X } from 'lucide-react'
+import {
+  Check,
+  Gauge,
+  LayoutGrid,
+  RotateCcw,
+  Share2,
+  Swords,
+  Target,
+  Trophy,
+  X,
+} from 'lucide-react'
 import clsx from 'clsx'
 import type { Color } from 'chess.js'
 import type { GameResult, GameStatus } from '@coupparfait/core'
 import { formatPgnDate, toPgn } from '@coupparfait/core'
 import { Button } from '@/components/ui/index.tsx'
+import { Confettis } from '@/components/ui/Confettis.tsx'
+import { toast } from '@/components/ui/Toast.tsx'
+import { pieceUrl } from '@/components/board/boardKit.ts'
+import { usePreferences } from '@/lib/store/preferences.ts'
 import type { PlayedMove } from '@/lib/game/useChessGame.ts'
 import type { BilanDesCoups as Bilan } from '@/lib/game/useQualitesDesCoups.ts'
 import { BilanDesCoups } from '@/components/game/BilanDesCoups.tsx'
@@ -40,6 +54,7 @@ export function GameOverDialog({
   result,
   playerColor,
   opponentName,
+  portrait,
   moves,
   bilan,
   ratingDelta,
@@ -57,6 +72,8 @@ export function GameOverDialog({
   /** Couleur du joueur humain, ou `null` en partie locale. */
   playerColor: Color | null
   opponentName: string
+  /** Son portrait, quand il en a un. Sinon, le roi de son camp. */
+  portrait?: string
   moves: PlayedMove[]
   /**
    * La pertinence des coups de chaque camp, si l'écran l'a calculée.
@@ -132,6 +149,7 @@ export function GameOverDialog({
   quete?: { libelle: string; faite: boolean; restantes: number }
 }) {
   const t = useT()
+  const pieceSet = usePreferences((state) => state.pieceSet)
   const [dismissed, setDismissed] = useState(false)
 
   /**
@@ -182,7 +200,63 @@ export function GameOverDialog({
           ? t('game.over.win')
           : t('game.over.loss')
 
-  const tone = drawn ? 'var(--q-forced)' : won ? 'var(--q-best)' : 'var(--q-blunder)'
+  /*
+    L'ambiance. Le rouge de la gaffe ne sert plus : perdre n'est pas une
+    erreur d'affichage, et à deux sur un écran il accueillait même le vainqueur.
+    Une victoire s'allume, une défaite s'éteint.
+  */
+  const fete = won || (playerColor === null && !drawn)
+  const teinte = fete ? 'var(--q-best)' : drawn ? 'var(--accent)' : 'var(--text-faint)'
+
+  // Face à face, on montre l'adversaire. À deux sur le même écran, celui qui
+  // vient de gagner.
+  const campMontre: Color =
+    playerColor === null ? (result === '0-1' ? 'b' : 'w') : playerColor === 'w' ? 'b' : 'w'
+
+  const raison =
+    status === 'timeout' && drawn
+      ? // Article 6.9 : le drapeau est tombé, mais l'adversaire n'avait plus de
+        // quoi mater. « Au temps » seul se lirait comme une défaite.
+        t('game.over.timeoutNoMate')
+      : SANS_RAISON.has(status)
+        ? result
+        : t(`game.reasons.${status}` as never)
+
+  // En coups, comme sur une feuille de partie, et non en demi-coups.
+  const nombreDeCoups = Math.ceil(moves.length / 2)
+  const enCoups = t(nombreDeCoups > 1 ? 'game.over.moveCount' : 'game.over.moveCountOne', {
+    n: nombreDeCoups,
+  })
+
+  const partager = async () => {
+    const texte = t(
+      playerColor === null
+        ? 'game.over.shareLocal'
+        : drawn
+          ? 'game.over.shareDraw'
+          : won
+            ? 'game.over.shareWin'
+            : 'game.over.shareLoss',
+      { adversaire: opponentName, coups: enCoups },
+    )
+    const url = window.location.origin
+    if (navigator.share) {
+      try {
+        await navigator.share({ text: texte, url })
+        return
+      } catch (erreur) {
+        // Feuille de partage refermée : c'est un choix, pas une panne.
+        if (erreur instanceof DOMException && erreur.name === 'AbortError') return
+      }
+    }
+    // L'appli Android passe par ici : sa WebView n'a pas de feuille de partage.
+    try {
+      await navigator.clipboard.writeText(`${texte} ${url}`)
+      toast.success(t('game.over.shareCopied'), t('game.over.shareCopiedHint'))
+    } catch {
+      toast.warning(t('game.over.shareFailed'))
+    }
+  }
 
   /** Prépare le PGN pour l'analyse : on le passe par le stockage de session. */
   const handOffForAnalysis = () => {
@@ -234,7 +308,9 @@ export function GameOverDialog({
 
   return (
     <div
-      className="fixed inset-0 z-[90] grid place-items-center p-4"
+      // En feuille au bas de l'écran sur téléphone : la position finale reste
+      // visible au-dessus. Centrée ailleurs.
+      className="fixed inset-0 z-[90] grid items-end justify-items-center p-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:place-items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="game-over-title"
@@ -248,6 +324,12 @@ export function GameOverDialog({
         aria-hidden
       />
 
+      {fete && (
+        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
+          <Confettis />
+        </div>
+      )}
+
       {/* Opaque, comme toute surface qui se superpose au contenu : à travers
           le verre, l'échiquier passait au milieu du texte et « Victoire ! » se
           lisait par-dessus un damier. */}
@@ -256,7 +338,7 @@ export function GameOverDialog({
         // Le bilan ajoute une boîte, et le détail déplié une dizaine de
         // lignes : sur un téléphone en paysage, « Retour au menu » sortait par
         // le bas sans qu'aucun défilement ne le rattrape.
-        className="popover animate-slide-up relative max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto p-6 text-center shadow-[var(--shadow-lg)]"
+        className="popover animate-slide-up relative max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto p-5 pt-0 text-center shadow-[var(--shadow-lg)]"
       >
         {/* Quarante-quatre points : une croix de vingt-quatre se rate au
             pouce, et c'est le geste qu'on fait pour revoir la position. Le
@@ -264,30 +346,49 @@ export function GameOverDialog({
         <button
           type="button"
           onClick={() => setDismissed(true)}
-          className="absolute right-1.5 top-1.5 grid h-11 w-11 place-items-center rounded text-faint transition-colors hover:text-ink"
+          className="absolute right-1.5 top-1.5 z-10 grid h-11 w-11 place-items-center rounded text-faint transition-colors hover:text-ink"
           aria-label={t('game.over.close')}
         >
           <X size={16} aria-hidden />
         </button>
 
+        {/* ── Qui, et comment ────────────────────────────────────────────
+            Le bandeau va d'un bord à l'autre et porte la teinte du résultat :
+            on sait comment ça s'est fini avant d'avoir lu un mot. */}
         <div
-          className="mx-auto mb-4 h-1.5 w-16 rounded-full"
-          style={{ background: tone }}
-          aria-hidden
-        />
-
-        <h2 id="game-over-title" className="font-display text-2xl font-bold tracking-tight">
-          {title}
-        </h2>
-        <p className="mt-1.5 text-sm text-muted">
-          {/* Article 6.9 : le drapeau est tombé, mais l'adversaire n'avait plus
-              de quoi mater. « Au temps » seul se lirait comme une défaite. */}
-          {status === 'timeout' && result === '1/2-1/2'
-            ? t('game.over.timeoutNoMate')
-            : SANS_RAISON.has(status)
-              ? result
-              : t(`game.reasons.${status}` as never)}
-        </p>
+          className="-mx-5 flex items-end gap-4 border-b border-line/60 px-5 pt-5 text-left"
+          style={{
+            background: `linear-gradient(to bottom, color-mix(in oklab, ${teinte} 30%, transparent), color-mix(in oklab, ${teinte} 8%, transparent))`,
+          }}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element -- Pièces et portraits sont des fichiers locaux déjà à la bonne taille. */}
+          <img
+            src={portrait ?? pieceUrl(pieceSet, campMontre, 'k')}
+            alt=""
+            className={clsx(
+              'h-28 w-20 shrink-0 object-contain object-bottom',
+              // Battu, il perd ses couleurs.
+              won && 'opacity-80 grayscale',
+            )}
+          />
+          <div className="min-w-0 flex-1 self-center pb-4 pr-8">
+            <h2
+              id="game-over-title"
+              className="font-display text-3xl font-bold leading-tight tracking-tight"
+            >
+              {title}
+            </h2>
+            {playerColor !== null && (
+              <p className="mt-1 truncate text-[15px] font-semibold">
+                {t('game.over.against', { adversaire: opponentName })}
+              </p>
+            )}
+            <p className="mt-0.5 text-sm text-muted">
+              {raison}
+              {nombreDeCoups > 0 && ` · ${enCoups}`}
+            </p>
+          </div>
+        </div>
 
         {ratingDelta != null && (
           <p
@@ -313,8 +414,6 @@ export function GameOverDialog({
             {t('game.over.continuedUntimed')}
           </p>
         )}
-
-        <p className="mt-4 text-xs text-faint">{t('game.over.halfMoves', { n: moves.length })}</p>
 
         {/* ── La pertinence des coups ───────────────────────────────────
             Avant les boutons : c'est le bilan qui décide si l'on veut
@@ -423,7 +522,7 @@ export function GameOverDialog({
           </div>
         )}
 
-        <div className="mt-6 space-y-2">
+        <div className="mt-5 space-y-2">
           {/* Quête remplie : la sortie passe devant tout le reste. */}
           {quete?.faite && !retour && (
             <Link href="/" className="block">
@@ -528,13 +627,25 @@ export function GameOverDialog({
 
               En lien plutôt qu'en bouton : c'est la porte de service, pas
               l'issue qu'on recommande. */}
-          <Link
-            href="/jouer"
-            className="mt-4 inline-flex items-center justify-center gap-1.5 text-[14px] font-medium text-muted transition-colors hover:text-ink"
-          >
-            <LayoutGrid size={13} aria-hidden />
-            {t('game.over.backToMenu')}
-          </Link>
+          <div className="flex items-center justify-center gap-2 pt-1">
+            {moves.length > 0 && (
+              <button
+                type="button"
+                onClick={() => void partager()}
+                className="inline-flex min-h-11 items-center gap-1.5 px-3 text-[14px] font-medium text-muted transition-colors hover:text-ink"
+              >
+                <Share2 size={14} aria-hidden />
+                {t('game.over.share')}
+              </button>
+            )}
+            <Link
+              href="/jouer"
+              className="inline-flex min-h-11 items-center gap-1.5 px-3 text-[14px] font-medium text-muted transition-colors hover:text-ink"
+            >
+              <LayoutGrid size={13} aria-hidden />
+              {t('game.over.backToMenu')}
+            </Link>
+          </div>
         </div>
       </div>
     </div>

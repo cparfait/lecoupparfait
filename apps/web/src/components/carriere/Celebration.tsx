@@ -15,10 +15,11 @@
  * décevant possible pour ce genre d'écran.
  */
 
-import { useEffect, useMemo, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import clsx from 'clsx'
 import { HAUTS_FAITS, rangPour } from '@coupparfait/core'
 import { Button } from '@/components/ui/index.tsx'
+import { Confettis } from '@/components/ui/Confettis.tsx'
 import { IconeCarriere } from '@/components/ui/IconeCarriere.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -29,9 +30,6 @@ export interface Gains {
   badges: string[]
   chapitreTermine: boolean
 }
-
-/** Assez de pièces pour que ça pleuve, assez peu pour que ça reste fluide. */
-const CONFETTIS = 46
 
 export function Celebration({
   gains,
@@ -63,35 +61,6 @@ export function Celebration({
     return () => window.removeEventListener('keydown', surTouche)
   }, [])
 
-  /**
-   * Les confettis, tirés une seule fois.
-   *
-   * Dans un `useMemo` et non recalculés à chaque rendu : sans cela, le moindre
-   * nouveau rendu redistribuerait les positions et la pluie sauterait d'un
-   * coup. Les valeurs viennent de l'index et d'un pseudo-hasard déterministe
-   * plutôt que de `Math.random`, pour que le rendu serveur et le rendu client
-   * ne se contredisent pas.
-   */
-  const confettis = useMemo(
-    () =>
-      Array.from({ length: CONFETTIS }, (_, i) => {
-        // Suite de Weyl : bien répartie, sans état, et identique des deux côtés.
-        const a = (i * 0.618_033_988_75) % 1
-        const b = (i * 0.381_966_011_25) % 1
-        return {
-          gauche: `${Math.round(a * 100)}%`,
-          derive: `${Math.round((b - 0.5) * 160)}px`,
-          tour: `${Math.round(b * 1080 - 360)}deg`,
-          duree: `${(1.8 + b * 1.6).toFixed(2)}s`,
-          retard: `${(a * 0.5).toFixed(2)}s`,
-          taille: 6 + Math.round(b * 8),
-          teinte: TEINTES[i % TEINTES.length]!,
-          rond: i % 3 === 0,
-        }
-      }),
-    [],
-  )
-
   const rang = rangPour(xpTotal)
   const rangPrecedent = rangPour(Math.max(0, xpTotal - gains.xp))
   const monteEnRang = rang.rang.id !== rangPrecedent.rang.id
@@ -111,23 +80,7 @@ export function Celebration({
       {/* La pluie est au-dessus du voile mais sous la carte : on la voit
           derrière le texte sans qu'elle le rende illisible. */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
-        {confettis.map((c, i) => (
-          <span
-            key={i}
-            className="animate-carriere-confetti absolute top-0 block"
-            style={{
-              left: c.gauche,
-              width: c.taille,
-              height: c.taille,
-              background: c.teinte,
-              borderRadius: c.rond ? '50%' : '2px',
-              ['--derive' as string]: c.derive,
-              ['--tour' as string]: c.tour,
-              ['--duree' as string]: c.duree,
-              ['--retard' as string]: c.retard,
-            }}
-          />
-        ))}
+        <Confettis />
       </div>
 
       <div
@@ -209,6 +162,3 @@ export function Celebration({
     </div>
   )
 }
-
-/** Teintes des confettis : celles de la marque, plus deux chaudes. */
-const TEINTES = ['#7c5cff', '#22b8cf', '#51cf66', '#fcc419', '#ff922b', '#e64980']

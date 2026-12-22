@@ -35,8 +35,7 @@ const FILES: Record<SoundId, string> = {
   move: '/sounds/move.mp3',
   capture: '/sounds/capture.mp3',
   check: '/sounds/check.mp3',
-  // Le roque et la promotion réutilisent des bruitages proches : inutile de
-  // multiplier les fichiers pour des nuances qu'on ne distingue pas.
+  // Le roque est le bruit d'un coup, joué deux fois : voir `playMoveSound`.
   castle: '/sounds/move.mp3',
   promote: '/sounds/confirmation.mp3',
   victory: '/sounds/victory.mp3',
@@ -159,13 +158,19 @@ export interface MoveSoundContext {
   isPromotion: boolean
 }
 
+/** Entre le roi et la tour : assez pour entendre deux chocs, pas deux coups. */
+const ECART_DU_ROQUE_MS = 130
+
 /**
  * Choisit le bruitage correspondant à un coup.
  * L'ordre de priorité reflète l'importance : un mat prime sur tout le reste.
  */
 export function playMoveSound(context: MoveSoundContext): void {
   if (context.isCheckmate) {
-    playSound('victory')
+    // Pas `victory` : qui se faisait mater entendait la fanfare du vainqueur,
+    // puis celle de la défaite par-dessus. Le résultat a son propre bruitage,
+    // que chaque écran joue du point de vue du joueur — `playResultSound`.
+    playSound('check')
     return
   }
   if (context.isCheck) {
@@ -181,7 +186,9 @@ export function playMoveSound(context: MoveSoundContext): void {
     return
   }
   if (context.isCastle) {
+    // Deux pièces se posent, on entend donc deux chocs, le second plus léger.
     playSound('castle')
+    setTimeout(() => playSound('castle', 0.7), ECART_DU_ROQUE_MS)
     return
   }
   playSound('move')
@@ -220,13 +227,18 @@ export function playMoveFor(move: Move): void {
  * donc rien ne se perd en pratique.
  */
 export function playMoveForSan(san: string): void {
-  playMoveSound({
+  playMoveSound(contexteDuSan(san))
+}
+
+/** Ce qu'un coup fait entendre et sentir, lu dans sa notation. */
+export function contexteDuSan(san: string): MoveSoundContext {
+  return {
     isCapture: san.includes('x'),
     isCheck: san.includes('+'),
     isCheckmate: san.includes('#'),
     isCastle: san.startsWith('O-O'),
     isPromotion: san.includes('='),
-  })
+  }
 }
 
 /** Bruitage de fin de partie, selon le résultat du point de vue du joueur. */

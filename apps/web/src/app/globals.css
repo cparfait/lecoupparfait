@@ -1459,6 +1459,24 @@ button.glass:hover {
   --entete: calc(3.5rem + 1px + env(safe-area-inset-top, 0px));
 }
 
+/* Pendant une partie, sur téléphone et tablette, l'en-tête s'efface.
+
+   Le nom du site et « Se connecter » n'ont rien à dire à qui joue, et leurs
+   57 px manquaient à l'échiquier. `--entete` retombe à la zone sûre : tout ce
+   qui se cale dessous — la grille de partie, les alertes — suit sans rien
+   savoir de plus. L'écran de réglages, sur la même adresse, garde le sien. */
+@media (max-width: 1023px) {
+  :root:has(.ecran-de-partie) {
+    --entete: env(safe-area-inset-top, 0px);
+  }
+  :root:has(.ecran-de-partie) .entete-site {
+    display: none;
+  }
+  .ecran-de-partie {
+    margin-top: env(safe-area-inset-top, 0px);
+  }
+}
+
 /* Ce qui apparaît en haut de l'écran vient d'en haut.
    `slide-up` remonte de 14 px : appliqué à un bandeau collé sous l'en-tête, il
    le faisait sortir de dessous la barre au lieu d'y entrer. */
@@ -1763,6 +1781,12 @@ button.glass:hover {
    mise en page décide si l'on voit l'échiquier entier ou seulement son
    tiers. La variante s'écrit `paysage:` dans les classes. */
 @custom-variant paysage (@media (orientation: landscape) and (max-height: 540px));
+
+/* Le contraire, écrit en toutes lettres. `not-paysage:` donnait
+   `@media not (orientation: landscape) and (max-height: 540px)`, que le
+   serveur de développement refuse de lire : il affichait une erreur à la place
+   de toutes les pages. */
+@custom-variant hors-paysage (@media (orientation: portrait) or (min-height: 541px));
 
 /* ── Réserve de hauteur du plateau en portrait ───────────────────────────
    La page dit ce qu'elle occupe autour du plateau (`--reserve-demandee`,

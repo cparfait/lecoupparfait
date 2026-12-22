@@ -302,11 +302,23 @@ const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" 
   <rect width="1200" height="630" fill="url(#g)"/>
   <rect width="1200" height="630" fill="url(#halo)"/>
   <rect width="1200" height="630" fill="url(#halo2)"/>
-  <text x="90" y="290" font-family="Georgia, serif" font-size="86" font-weight="700" fill="#f2f1f8">Les échecs,</text>
-  <text x="90" y="386" font-family="Georgia, serif" font-size="86" font-weight="700" fill="#9b83ff">enfin expliqués.</text>
-  <text x="94" y="452" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#a9a7bd">Le Coup Parfait — libre, gratuit, sans publicité</text>
+  <text x="80" y="270" font-family="Bricolage Grotesque, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-3" fill="#f2f1f8">Les échecs,</text>
+  <text x="80" y="374" font-family="Bricolage Grotesque, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-3" fill="#9b83ff">enfin expliqués.</text>
+  <text x="84" y="446" font-family="Geist, Helvetica, Arial, sans-serif" font-size="32" fill="#c3c1d6">Le Coup Parfait · gratuit, sans publicité</text>
 </svg>`
+// Cavale à droite : la même sculpture qu'à l'accueil, pour qu'un lien reçu dans
+// une conversation ressemble déjà au site.
+const cavale = await sharp(join(root, 'apps', 'web', 'public', 'brand', 'cavale-aurora.webp'))
+  .resize({ height: 560, width: 400, fit: 'inside' })
+  .toBuffer({ resolveWithObject: true })
 await sharp(Buffer.from(card))
+  .composite([
+    {
+      input: cavale.data,
+      left: 1160 - cavale.info.width,
+      top: Math.round((630 - cavale.info.height) / 2),
+    },
+  ])
   .png()
   .toFile(join(root, 'apps', 'web', 'public', 'og-image.png'))
 console.log('  ✓ og-image.png')

@@ -45,6 +45,7 @@ import { PIECE_ARTICLE, PIECE_NAMES, QUALITY_STYLES, type MoveQuality } from '@c
 import { PromotionPicker } from './PromotionPicker.tsx'
 import { SAFETY_COLOURS, evaluateMoveSafety, type SafetyVerdict } from './moveSafety.ts'
 import { playSound } from '@/lib/sound.ts'
+import { vibrer } from '@/lib/vibration.ts'
 import { usePreferencesDe } from '@/lib/store/preferences.ts'
 import type { BoardStyleId } from '@/lib/store/preferences.ts'
 import { useT } from '@/lib/i18n/index.tsx'
@@ -422,7 +423,7 @@ export const Board2D = memo(function Board2D({
   const signalerRefus = useCallback(
     (from: Square) => {
       playSound('error')
-      if (typeof navigator !== 'undefined') navigator.vibrate?.(30)
+      vibrer(30)
 
       const piece = pieces.find((p) => p.square === from)
       const noeud = piece ? noeudsDesPieces.current.get(piece.id) : undefined
@@ -578,7 +579,7 @@ export const Board2D = memo(function Board2D({
             // La pièce retombe sur sa case ; le geste devient une annotation.
             setDrag(null)
             setUserArrows(cibles.map((to) => ({ from: square, to, color: 'yellow' as const })))
-            navigator.vibrate?.(12)
+            vibrer(12)
           }, APPUI_LONG_MS)
         }
       }
