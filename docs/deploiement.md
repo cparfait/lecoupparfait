@@ -191,6 +191,45 @@ crée les tables sans `IF NOT EXISTS` et échouera. Voir le README.
 
 ---
 
+## Changer de version de PostgreSQL
+
+Une version majeure ne lit pas les fichiers de la précédente : passer de la 17 à
+la 18 demande de recopier la base. Le site est coupé pendant la copie. À faire
+une seule fois, avant de déployer la livraison qui demande la 18 :
+
+```bash
+git pull --ff-only
+./scripts/convertir-postgres.sh
+./scripts/deployer.sh --sans-git
+```
+
+La nouvelle base est écrite dans un **autre volume**, `db-data-18`. L'ancien,
+`db-data`, n'est pas effacé. Le script compare le nombre de lignes de chaque
+table avant de basculer ; au moindre écart ou échec, il remet l'ancienne base et
+le site en route. Il garde aussi un export dans `backups/avant-postgres-18-….dump`,
+que le ménage des quinze jours laisse en place.
+
+Tant que la conversion n'est pas faite, `deployer.sh` s'arrête avant de
+construire, et la base refuse de démarrer plutôt que de se présenter vide.
+
+### Revenir à la 17
+
+**Ce qui a été écrit depuis la conversion n'existe que dans la base 18** : les
+comptes et les parties créés entre-temps disparaissent du site. Avec `<commit>`,
+la dernière révision qui demandait la 17 :
+
+```bash
+git checkout <commit> -- docker-compose.yml
+docker compose up -d --no-build --wait db
+docker compose up -d --no-build --no-deps backup
+```
+
+Pour convertir de nouveau plus tard, il faut d'abord jeter la copie en 18,
+devenue périmée. Le script le refuse de lui-même : `docker compose rm -sf db`,
+puis `docker volume rm coupparfait_db-data-18`.
+
+---
+
 ## La page d'attente
 
 Pendant la bascule, Nginx Proxy Manager ne joint plus le conteneur. Plutôt que
