@@ -34,7 +34,19 @@ const DOUZE = ['e4', 'e5', 'Nf3', 'Nc6', 'Bc4', 'Bc5', 'c3', 'Nf6', 'd3', 'd6', 
 /** Le mat du lion : les Noirs matent au quatrième demi-coup. */
 const MAT_DES_NOIRS = ['f3', 'e5', 'g4', 'Qh4#']
 
+/** Les Blancs matent au onzième demi-coup, contre un ordinateur complaisant. */
+const VICTOIRE_DES_BLANCS = 'e4 a6 Bc4 b6 Qh5 c6 d3 a5 Nc3 b5 Qxf7#'.split(' ')
+
 let base: FausseBase
+/** Ce que rend le serveur d'analyse, et les parties qu'on lui a fait relire. */
+let relecture: () => Response | Promise<Response>
+const relues: Array<Record<string, unknown>> = []
+globalThis.fetch = (async (url: string | URL | Request, init?: RequestInit) => {
+  assert.match(String(url), /\/partie\/verifier$/, 'la route n’appelle rien d’autre')
+  relues.push(JSON.parse(String(init?.body)))
+  return relecture()
+}) as typeof fetch
+
 /** L'annonce de partie classée que la base rendra, ou aucune. */
 let annonce: Record<string, unknown> | null
 
@@ -53,6 +65,8 @@ function annonceConforme(userId: string) {
 beforeEach(() => {
   annonce = null
   classements.length = 0
+  relues.length = 0
+  relecture = () => Response.json({ vraisemblable: true })
   base = installerFausseBase((op: Operation) => {
     if (op.type === 'delete' && op.table === 'rated_intents') return annonce ? [annonce] : []
     if (op.type === 'insert' && op.table === 'games') return [{ id: 'partie-1' }]
@@ -216,4 +230,74 @@ test('une partie classée qui part d’une position imposée ne l’est pas', as
   const corps = await reponse.json()
   assert.equal(corps.classee, false)
   assert.equal(corps.raison, 'position-imposee')
+})
+
+// ── Les coups de l'ordinateur, relus par le serveur d'analyse ───────────────
+
+function victoire(pseudo: string) {
+  const moi = joueur(pseudo)
+  session.utilisateur = moi
+  annonce = annonceConforme(moi.userId)
+  return envoyer(partie({ moves: VICTOIRE_DES_BLANCS, result: '1-0', classee: true }))
+}
+
+test('une victoire que le moteur juge vraisemblable est classée', async () => {
+  const corps = await (await victoire('vraisemblable')).json()
+  assert.equal(corps.classee, true, JSON.stringify(corps))
+  assert.equal(relues.length, 1)
+  // Le camp relu est celui de l'ordinateur, pas celui du joueur.
+  assert.equal(relues[0]!.botColor, 'b')
+  assert.equal(relues[0]!.level, NIVEAU)
+  assert.deepEqual(relues[0]!.moves, VICTOIRE_DES_BLANCS)
+})
+
+test('un ordinateur qui joue pour perdre : la partie s’archive sans être classée', async () => {
+  relecture = () => Response.json({ vraisemblable: false })
+  const corps = await (await victoire('complaisant')).json()
+  assert.equal(corps.ok, true)
+  assert.equal(corps.classee, false)
+  assert.equal(corps.raison, 'adversaire-invraisemblable')
+  assert.equal(partieInseree().rated, false)
+  assert.equal(classements.length, 0)
+})
+
+test('un serveur d’analyse absent, en panne ou débordé ne prive pas du classement', async () => {
+  const pannes: Array<() => Response | Promise<Response>> = [
+    () => Promise.reject(new TypeError('fetch failed')),
+    () => Response.json({ error: 'indisponible' }, { status: 503 }),
+    () => new Response('<html>502</html>', { status: 502 }),
+    () => Response.json({ error: 'file pleine', saturee: true }, { status: 429 }),
+  ]
+  for (const [i, panne] of pannes.entries()) {
+    relecture = panne
+    const corps = await (await victoire(`panne-${i}`)).json()
+    assert.equal(corps.classee, true, `panne ${i} : ${JSON.stringify(corps)}`)
+  }
+})
+
+test('épuiser son quota de relecture ne la désarme pas', async () => {
+  relecture = () => Response.json({ error: 'trop' }, { status: 429 })
+  const corps = await (await victoire('quota-epuise')).json()
+  assert.equal(corps.classee, false)
+  assert.equal(corps.raison, 'adversaire-invraisemblable')
+})
+
+test('une nulle se relit aussi, une défaite non', async () => {
+  const nul = joueur('nulle')
+  session.utilisateur = nul
+  annonce = annonceConforme(nul.userId)
+  await envoyer(partie({ moves: DOUZE, result: '1/2-1/2', classee: true }))
+  assert.equal(relues.length, 1)
+
+  const perdant = joueur('perdant')
+  session.utilisateur = perdant
+  annonce = annonceConforme(perdant.userId)
+  await envoyer(partie({ moves: DOUZE, result: '0-1', classee: true }))
+  assert.equal(relues.length, 1, 'la défaite ne coûte rien au moteur')
+})
+
+test('une partie non classée n’est jamais relue', async () => {
+  session.utilisateur = joueur('amicale')
+  await envoyer(partie({ moves: VICTOIRE_DES_BLANCS, result: '1-0' }))
+  assert.equal(relues.length, 0)
 })
