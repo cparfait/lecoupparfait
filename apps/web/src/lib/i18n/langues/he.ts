@@ -266,14 +266,21 @@ export const he: Traduction = {
   live: {
     errors: {
       tooFast: 'יותר מדי פעולות בבת אחת. צריך לחכות רגע.',
+      missingSlug: 'חסר מזהה המשחק.',
       linkUsed: 'הקישור שייך למשחק שנגמר. צריך ליצור חדש.',
+      serverFull: 'השרת כבר מארח כמה משחקים שהוא יכול. כדאי לנסות עוד רגע.',
+      tooManyRooms: 'יש לך יותר מדי משחקים פתוחים. צריך לסיים אחד לפני שיוצרים חדש.',
+      notAPlayer: 'המשחק הזה הוא בין שחקנים אחרים.',
+      notPlaying: 'המשחק לא פעיל.',
       notYourTurn: 'זה לא תורך.',
       flagged: 'הזמן נגמר.',
       illegal: 'מסע לא חוקי.',
       unknown: 'השרת דחה את הבקשה.',
     },
     connecting: 'מתחברים למשחק…',
+    gameLabel: 'משחק {slug}',
     serverDown: 'שרת המשחק אינו זמין',
+    serverDownHint: 'השירות החי לא עונה. בינתיים אפשר לשחק נגד המחשב: הכול פועל בדפדפן.',
     reconnecting:
       'החיבור אבד, מתחברים מחדש. המקום שלך שמור: מפסידים רק אם היריב מחכה, ולא לפני מחצית הזמן.',
     waitingPlayer: 'ממתינים…',
@@ -290,7 +297,10 @@ export const he: Traduction = {
     drawOffered: 'היריב מציע תיקו.',
     drawOfferedHint: 'אפשר לקבל או לדחות למטה.',
     chat: "צ'אט",
+    chatDialog: "צ'אט המשחק",
+    chatClose: "סגירת הצ'אט",
     chatEmpty: 'כדאי לומר שלום ליריב.',
+    messageActions: 'דיווח על {nom} או חסימה',
     report: 'דיווח',
     reported: 'דווח',
     block: 'חסימת {nom}',
@@ -300,11 +310,13 @@ export const he: Traduction = {
     blockedLine: 'חסמת את {nom}: ההודעות מוסתרות.',
     unblock: 'ביטול החסימה',
     chatPlaceholder: 'הודעה…',
+    chatAria: "הודעת צ'אט",
     chatSend: 'שליחה',
     waitingOpponent: 'ממתינים ליריב…',
     waitingOpponentHint: 'אפשר לשתף את כתובת הדף. המשחק יתחיל ברגע שהיריב יגיע.',
     copyLink: 'העתקת הקישור',
     coachPanel: 'המאמן',
+    aboutMove: 'על {coup} ·',
   },
 
   appariement: {
@@ -391,6 +403,18 @@ export const he: Traduction = {
     allUpToDate: 'הכול מעודכן',
     allUpToDateDetail: 'האתגר נפתר ואין משחק שמחכה. נשארה ההנאה מהמשחק.',
     playAGame: 'לשחק משחק',
+  },
+
+  local: {
+    flipBoard: 'סיבוב הלוח',
+    undoLast: 'ביטול המסע האחרון',
+    gameOver: 'המשחק נגמר',
+    boardTurning: 'המסע בוצע: הלוח מסתובב…',
+    turnTo: 'התור: {couleur}',
+    toMove: 'התור כאן',
+    autoFlip: 'סיבוב אוטומטי',
+    autoFlipHint:
+      'הלוח מסתובב אחרי כל מסע, כך שכל אחד רואה אותו מהצד שלו. הוא מחכה שנייה כדי שהמסע ייראה. נוח כשהטלפון מונח ביניכם.',
   },
 
   myGames: {
@@ -587,6 +611,7 @@ export const he: Traduction = {
     chapters: 'פרקים',
     start: 'התחלה',
     resume: 'המשך',
+    nextLesson: 'השיעור הבא',
     correct: 'נכון!',
     levels: {
       beginner: 'מתחילים',
@@ -706,6 +731,7 @@ export const he: Traduction = {
   },
 
   principles: {
+    opening: 'פתיחה',
     allPhases: 'הכול',
   },
 
@@ -717,9 +743,11 @@ export const he: Traduction = {
 
   listen: {
     title: 'האזנה לתוכנית',
+    nextLesson: 'השיעור הבא',
   },
 
   puzzles: {
+    solutionSpoken: 'הפתרון הוא {coup}',
     title: 'חידות',
     streakChip: 'רצף של {n}',
     whiteToPlay: 'תור הלבן',
@@ -729,18 +757,30 @@ export const he: Traduction = {
     themes: 'נושאים',
     streak: 'רצף',
     loadFailed: 'אי אפשר לטעון חידה.',
+    unusable: 'החידה הזאת לא שמישה',
+    unusableHint: 'העמדה בחידה לא תואמת לפתרון. הבאה תהיה תקינה.',
     noneAvailable: 'אין חידה זמינה',
+    emptyBase: 'החידות יחזרו בקרוב. כדאי לנסות עוד רגע.',
     serviceDown: 'שירות החידות לא זמין.',
+    spokenWhite: 'תור הלבן. צריך למצוא את המסע הטוב ביותר.',
+    spokenBlack: 'תור השחור. צריך למצוא את המסע הטוב ביותר.',
     onlyOne: 'יש למצוא את המסע הטוב ביותר. יש רק אחד.',
+    findBest: '— מה המסע הטוב ביותר?',
     notIt: 'זה לא זה. עוד ניסיון אחד.',
     solutionIs: 'פתרון:',
     dailyDone: 'האתגר היומי הושלם!',
     dailyAlreadyDone: 'כבר בוצע היום',
+    dailyOnlyOne: 'עמדה אחת בלבד',
     timedRun: 'נגד הזמן',
     solvedTitle: 'נפתר!',
+    solvedDaily: 'זו הייתה עמדת היום, זהה לכל מי שברמה שלך. הבאה תגיע בחצות.',
     solvedFirstTry: 'בניסיון הראשון. בדיוק את זה היה צריך לראות.',
+    solvedAfterTries: 'יפה מאוד. עוד חידה באותו נושא תקבע את המוטיב.',
     failedTitle: 'החטאה',
     shouldHavePlayed: 'המסע היה',
+    replayRevealed: 'כדאי לשחק שוב את העמדה: מי שמבצע את המסע בעצמו מתחיל לזהות את המוטיב במבט.',
+    replayOrReveal:
+      'כדאי לשחק שוב את העמדה, או לבקש את הפתרון: מי שמבצע את המסע בעצמו מתחיל לזהות את המוטיב.',
     whatToSee: 'מה היה צריך לראות',
     puzzleRating: 'דירוג חידות: {cote}',
     skip: 'דילוג',
@@ -748,12 +788,34 @@ export const he: Traduction = {
     myQuests: 'המשימות שלי',
     leaveDaily: 'חידות אחרות',
     seeCategory: 'הצגת הקטגוריה',
+    accountHint: 'עם חשבון אפשר לעקוב אחרי דירוג החידות ולא לראות שוב את אותן עמדות.',
+    themeNames: {
+      all: 'הכול',
+      fork: 'מזלג',
+      pin: 'ריתוק',
+      skewer: 'שיפוד',
+      discoveredAttack: 'התקפת גילוי',
+      hangingPiece: 'כלי תלוי',
+      mateIn1: 'מט ב־1',
+      mateIn2: 'מט ב־2',
+      backRankMate: 'מט בשורה האחרונה',
+      sacrifice: 'הקרבה',
+      promotion: 'הכתרה',
+      zugzwang: 'צוגצוואנג',
+      trappedPiece: 'כלי לכוד',
+      quietMove: 'מסע שקט',
+    },
     dailyPuzzle: 'החידה היומית',
   },
 
   session: {
     title: 'משחק אימון',
+    beforeStarting: 'לפני שמתחילים',
     commentEachMove: 'פרשנות לכל מסע',
+  },
+
+  coach: {
+    opening: 'פתיחה',
   },
 
   revoir: {
@@ -764,7 +826,11 @@ export const he: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} טעויות מתוך {max}',
+    errorsOfOne: '{n} טעויות מתוך {max}',
     title: 'נגד הזמן',
+    whiteToPlay: 'תור הלבן: למצוא מסע, מהר.',
+    blackToPlay: 'תור השחור: למצוא מסע, מהר.',
     hint: 'חידה אחר חידה, קשות יותר ויותר. שלוש טעויות וזה נגמר.',
     threeMinutes: '3 דקות',
     threeMinutesHint: 'הכי אינטנסיבי. מפסיקים לחשב ומתחילים לזהות.',
@@ -777,6 +843,10 @@ export const he: Traduction = {
     footer: 'חידות מלמדות למצוא, והמרוץ הזה מלמד לזהות. זה מה שהכי חסר במשחקים מהירים.',
     backToPuzzles: 'חזרה לחידות',
     solvedCount: 'חידות נפתרו',
+    solvedOne: 'חידה נפתרה',
+    recordIs: 'השיא שלך:',
+    puzzlesWord: 'חידות.',
+    solvedWord: 'נפתרו',
     newRecord: 'שיא חדש',
     recordStays: 'השיא שלך נשאר {n}.',
     playAgain: 'לשחק שוב',
@@ -786,19 +856,40 @@ export const he: Traduction = {
 
   correspondence: {
     daysLeft: 'נותרו {n} ימים',
+    dayLeftOne: 'נותר יום {n}',
     title: 'התכתבות',
     hint: 'מסע מתי שנוח. אף אחד לא מחכה מול מסך.',
     needsAccount: 'שחמט בהתכתבות דורש חשבון',
+    needsAccountHint: 'משחק שנמשך שבועות צריך למצוא אותך מחדש בכל ביקור.',
+    moveRefused: 'המסע נדחה.',
     noGame: 'אין משחק. אפשר להתחיל עם מישהו מאנשי הקשר.',
     newGame: 'משחק חדש',
+    newGameHint: 'מתחילים ממסך המשחק, בבחירת זמן בימים.',
     playSomeone: 'לשחק נגד מישהו',
     yourTurnIn: 'תורך: {temps}',
     waiting: 'בהמתנה',
+    finished: 'הסתיים · {resultat}',
+    yourTurnShort: 'תורך · {temps}',
+    waitingShort: 'בהמתנה',
     overdue: 'עבר המועד',
     hoursLeft: 'נותרו {n} שעות',
     resignConfirm: 'להיכנע במשחק הזה?',
+    pickAGame: 'אפשר לבחור משחק מהרשימה, או להתחיל אחד עם מישהו מהחברים.',
     versus: 'נגד {nom}',
+    youPlayDay: '· הצבע שלך: {couleur} · ימים למסע: {n}',
+    youPlayDays: '· הצבע שלך: {couleur} · ימים למסע: {n}',
     gameOver: 'המשחק נגמר: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'אין מסעים רשומים.',
+    noMoveHint: 'מחברים לוח אלקטרוני, והמשחק נרשם מעצמו.',
+    intro:
+      'מניחים את המכשיר בין שני השחקנים. כל אחד נוגע בצד שלו אחרי המסע, כמו בשעון מכני. עם לוח אלקטרוני לא נוגעים בכלום: הוא רואה את המסע, מחליף את השעון ורושם את המשחק.',
+    start: 'התחלה: תור הלבן',
+    startHint: 'הנגיעה הראשונה מפעילה את שעון הלבן בלי לגרוע זמן.',
+    analyse: 'ניתוח המשחק',
+    asSeenByBoard: 'המשחק, כפי שהלוח ראה אותו',
   },
 
   savedAnalyses: {
@@ -1279,11 +1370,39 @@ export const he: Traduction = {
   },
 
   lesson: {
+    stepOf: 'שלב ⁦{n} / {total}⁩',
+    wrongMove: 'זה לא המסע הצפוי. כדאי לנסות שוב.',
+    cannotShow: 'אי אפשר להציג כאן את המסע.',
+    notFound: 'השיעור לא נמצא',
+    notFoundHint: 'השיעור הזה לא קיים, או ששמו השתנה.',
+    backToCurriculum: 'חזרה לתוכנית',
+    yourTurn: 'תורך.',
     coach: 'המאמן',
     muteCoach: 'השתקת המאמן',
     unmuteCoach: 'הפעלת קול המאמן',
+    replay: 'להאזין שוב',
     previous: 'הקודם',
+    nextLesson: 'השיעור הבא',
+    replayStep: 'לחזור על השלב',
+    trapBrief: 'לפני שמתחילים',
+    trapOpening: 'פתיחה',
+    trapSide: 'הצבע שלך',
+    trapSideWhite: 'המשחק שלך בלבן',
+    trapSideBlack: 'המשחק שלך בשחור',
+    trapRisk: 'אם היריב לא נופל בפח',
+    trapTheme: 'מוטיב',
+    trapLength: '{minutes} דק׳ · {steps} שלבים',
+    trapDiscover: 'היכרות',
+    trapDiscoverHint: 'המאמן מסביר כל מסע',
     trapResume: 'המשך',
+    trapResumeHint: 'הגעת לשלב {n}',
+    trapRevise: 'חזרה',
+    trapReviseHint: 'לשחק את הקו בלי עזרה',
+    trapVerified: 'הקו נבדק מסע אחר מסע',
+    trapBackToBrief: 'חזרה לתיאור',
+    revisionBadge: 'חזרה',
+    revisionSilent: 'המאמן שותק. לשחק את הקו מהזיכרון.',
+    revisionWatch: 'שימו לב: המסע הזה קורה מעצמו.',
   },
 
   lessonExtra: {
@@ -1292,8 +1411,33 @@ export const he: Traduction = {
 
   draw: {
     title: 'הגרלה',
+    intro: 'הצבעים במשחק, הזוגות בסיבוב, הסדר. הגרלה שכולם רואים ואף אחד לא מערער עליה.',
+    what: 'מה מגרילים',
+    colours: 'צבעים',
+    pairs: 'זוגות',
+    firstPlayer: 'השחקן הראשון',
+    secondPlayer: 'השחקן השני',
+    player1: 'שחקן 1',
+    player2: 'שחקן 2',
+    drawAgain: 'הגרלה חוזרת',
     white: 'לבן',
     black: 'שחור',
+    hasColour: 'צבע: {couleur}',
+    playersCount: '{n} שחקנים',
+    onePlayer: '{n} שחקנים',
+    table: 'לוח {n}',
+    sitsOut: 'במנוחה בסיבוב הזה.',
+    drawOrder: 'הגרלת הסדר',
+    order: 'סדר',
+    drawColours: 'הגרלת הצבעים',
+    result: 'תוצאת ההגרלה',
+    playersOnePerLine: 'השחקנים, אחד בכל שורה',
+    noName: 'עוד אין שמות.',
+    oddNumber: '— מספר אי־זוגי: מישהו ינוח.',
+    redoPairs: 'הרכבת הזוגות מחדש',
+    makePairs: 'הרכבת הזוגות',
+    tables: 'הלוחות',
+    reshuffle: 'ערבוב מחדש',
   },
 
   arena: {
@@ -1361,14 +1505,30 @@ export const he: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'מקום פנוי',
+    versusWord: 'נגד',
     yourFriend: 'חבר שלך',
     join: 'הצטרפות',
+    spectators: 'צופים: {n}',
+    spectatorsOne: 'צופים: {n}',
+    secondsAgo: 'לפני {n} שנ׳',
+    minutesAgo: 'לפני {n} דק׳',
     intro: 'המשחקים הפעילים, אלה שמחפשים יריב, ומה שהחברים משחקים נגד המחשב.',
+    backToLiveOne: 'חזרה לשידור החי: פיגור של {n} מסעים',
+    backToLiveMany: 'חזרה לשידור החי: פיגור של {n} מסעים',
+    noEval: 'בזמן המשחק לא מוצגת הערכה: {raison} הסיכום יגיע בסוף.',
+    noEvalReason: "זו הייתה דרך ללחוש את המסע בצ'אט.",
     serverDown: 'שרת המשחק אינו זמין',
+    serverDownHint: 'אי אפשר לדעת מי משחק. כדאי לבדוק ששרת המשחקים פועל.',
     noFriendPlaying: 'אף חבר שלך לא משחק עכשיו',
+    noFriendPlayingHint: 'ברגע שחבר יתחיל משחק, הוא יופיע כאן ואפשר יהיה לעקוב מסע אחר מסע.',
     seeAllGames: 'לכל המשחקים',
     nobodyPlaying: 'אף אחד לא משחק עכשיו',
+    nobodyPlayingHint: 'משחקים שהתחילו יופיעו כאן, ואפשר לעקוב אחריהם מסע אחר מסע.',
+    freeSeat: ' · מקום פנוי',
     rated: ' · מדורג',
+    notPlaying: '{pseudo} לא במשחק כרגע',
+    youAreWatching: 'צפייה במשחק של',
     seeWhoPlays: 'לראות מי משחק',
   },
 
@@ -1438,6 +1598,34 @@ export const he: Traduction = {
   api: {
     passwordTooShort: 'הסיסמה קצרה מדי (לפחות 8 תווים).',
     illegalMove: 'מסע לא חוקי.',
+    noPuzzle: 'החידות יחזרו בקרוב. כדאי לנסות עוד רגע.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'כלי תלוי',
+    },
+    fork: {
+      name: 'מזלג',
+    },
+    pin: {
+      name: 'ריתוק',
+    },
+    skewer: {
+      name: 'שיפוד',
+    },
+    backRankMate: {
+      name: 'מט בשורה האחרונה',
+    },
+    sacrifice: {
+      name: 'הקרבה',
+    },
+    promotion: {
+      name: 'הכתרה',
+    },
+    zugzwang: {
+      name: 'צוגצוואנג',
+    },
   },
 
   niveaux: {
@@ -1450,6 +1638,14 @@ export const he: Traduction = {
   arbitrage: {
     paceRapid: 'מהיר',
     paceBlitz: 'בליץ',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'כלי לכוד',
+      },
+    },
   },
 
   meta: {
@@ -1488,6 +1684,7 @@ export const he: Traduction = {
     tournaments: 'טורנירים',
     computerTournament: 'טורניר נגד המחשב',
     vision: 'ראיית לוח',
+    lessonNotFound: 'השיעור לא נמצא',
   },
 
   bits: {
@@ -1574,6 +1771,7 @@ export const he: Traduction = {
     statusResign: 'כניעה',
     statusTimeout: 'נגמר הזמן',
     statusStalemate: 'פט',
+    filterAll: 'הכול',
     filterOnline: 'בחיבור',
     online: 'בחיבור',
     gamesCount: '{n} משחקים',

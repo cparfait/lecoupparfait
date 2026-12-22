@@ -275,14 +275,22 @@ export const lv: Traduction = {
   live: {
     errors: {
       tooFast: 'Pārāk daudz darbību reizē. Mazliet pagaidi.',
+      missingSlug: 'Trūkst partijas identifikatora.',
       linkUsed: 'Šī saite ir no pabeigtas partijas. Izveido jaunu.',
+      serverFull: 'Serverī jau ir tik partiju, cik tas spēj. Mēģini pēc brīža.',
+      tooManyRooms: 'Tev ir pārāk daudz atvērtu partiju. Pabeidz vienu, pirms veido jaunu.',
+      notAPlayer: 'Tu nespēlē šajā partijā.',
+      notPlaying: 'Partija nenotiek.',
       notYourTurn: 'Nav tavs gājiens.',
       flagged: 'Laiks beidzies.',
       illegal: 'Neatļauts gājiens.',
       unknown: 'Serveris noraidīja pieprasījumu.',
     },
     connecting: 'Savienojas ar partiju…',
+    gameLabel: 'Partija {slug}',
     serverDown: 'Spēles serveris nav pieejams',
+    serverDownHint:
+      'Tiešsaistes pakalpojums neatbild. Pa to laiku spēlē pret datoru: tas viss darbojas pārlūkā.',
     reconnecting:
       'Savienojums zudis, savienojas no jauna. Tava vieta saglabāta: zaudēsi tikai tad, ja pretinieks gaida, un ne pirms puses laika.',
     waitingPlayer: 'Gaida…',
@@ -299,7 +307,10 @@ export const lv: Traduction = {
     drawOffered: 'Pretinieks piedāvā neizšķirtu.',
     drawOfferedHint: 'Pieņem vai noraidi zemāk.',
     chat: 'Tērzēšana',
+    chatDialog: 'Partijas tērzēšana',
+    chatClose: 'Aizvērt tērzēšanu',
     chatEmpty: 'Sasveicinies ar pretinieku.',
+    messageActions: 'Ziņot vai bloķēt: {nom}',
     report: 'Ziņot',
     reported: 'Ziņots',
     block: 'Bloķēt: {nom}',
@@ -309,11 +320,13 @@ export const lv: Traduction = {
     blockedLine: 'Bloķēts: {nom}. Ziņas ir paslēptas.',
     unblock: 'Atbloķēt',
     chatPlaceholder: 'Ziņa…',
+    chatAria: 'Tērzēšanas ziņa',
     chatSend: 'Sūtīt',
     waitingOpponent: 'Gaida pretinieku…',
     waitingOpponentHint: 'Padalies ar šīs lapas adresi. Partija sāksies, tiklīdz kāds ieradīsies.',
     copyLink: 'Kopēt saiti',
     coachPanel: 'Treneris',
+    aboutMove: 'Par {coup} ·',
   },
 
   appariement: {
@@ -400,6 +413,18 @@ export const lv: Traduction = {
     allUpToDate: 'Viss ir paveikts',
     allUpToDateDetail: 'Izaicinājums atrisināts, neviena partija negaida. Atliek spēles prieks.',
     playAGame: 'Spēlēt partiju',
+  },
+
+  local: {
+    flipBoard: 'Pagriezt galdiņu',
+    undoLast: 'Atsaukt pēdējo gājienu',
+    gameOver: 'Partija beigusies',
+    boardTurning: 'Gājiens izdarīts: galdiņš griežas…',
+    turnTo: 'Gājiens: {couleur}',
+    toMove: 'Pie gājiena',
+    autoFlip: 'Automātiska pagriešana',
+    autoFlipHint:
+      'Galdiņš pagriežas pēc katra gājiena, lai katrs to redz no savas puses. Tas pagaida sekundi, lai gājienu paspētu redzēt. Ērti, ja tālrunis ir starp jums.',
   },
 
   myGames: {
@@ -596,6 +621,7 @@ export const lv: Traduction = {
     chapters: 'Nodaļas',
     start: 'Sākt',
     resume: 'Turpināt',
+    nextLesson: 'Nākamā mācība',
     correct: 'Pareizi!',
     levels: {
       beginner: 'Iesācējs',
@@ -720,6 +746,7 @@ export const lv: Traduction = {
   },
 
   principles: {
+    opening: 'Atklātne',
     allPhases: 'Viss',
   },
 
@@ -731,9 +758,11 @@ export const lv: Traduction = {
 
   listen: {
     title: 'Klausīties programmu',
+    nextLesson: 'Nākamā mācība',
   },
 
   puzzles: {
+    solutionSpoken: 'Atrisinājums ir {coup}',
     title: 'Uzdevumi',
     streakChip: 'sērija: {n}',
     whiteToPlay: 'Baltie izdara gājienu',
@@ -743,18 +772,32 @@ export const lv: Traduction = {
     themes: 'Tēmas',
     streak: 'Sērija',
     loadFailed: 'Neizdevās ielādēt uzdevumu.',
+    unusable: 'Šis uzdevums nav derīgs',
+    unusableHint: 'Uzdevuma pozīcija neatbilst atrisinājumam. Nākamais būs kārtībā.',
     noneAvailable: 'Nav pieejamu uzdevumu',
+    emptyBase: 'Uzdevumi drīz atgriezīsies. Mēģini pēc brīža.',
     serviceDown: 'Uzdevumu pakalpojums nav sasniedzams.',
+    spokenWhite: 'Baltie izdara gājienu. Atrodi labāko gājienu.',
+    spokenBlack: 'Melnie izdara gājienu. Atrodi labāko gājienu.',
     onlyOne: 'Atrodi labāko gājienu. Tas ir tikai viens.',
+    findBest: '— atrodi labāko gājienu',
     notIt: 'Tas nav īstais. Mēģini vēlreiz.',
     solutionIs: 'Atrisinājums:',
     dailyDone: 'Dienas izaicinājums izpildīts!',
     dailyAlreadyDone: 'šodien jau izdarīts',
+    dailyOnlyOne: 'tikai viena pozīcija',
     timedRun: 'Uz laiku',
     solvedTitle: 'Atrisināts!',
+    solvedDaily: 'Tā bija dienas pozīcija, vienāda visiem tavā līmenī. Nākamā būs pusnaktī.',
     solvedFirstTry: 'Ar pirmo reizi. Tieši to vajadzēja ieraudzīt.',
+    solvedAfterTries:
+      'Labi nospēlēts. Atrisini vēl vienu par to pašu tēmu, lai motīvs nostiprinās.',
     failedTitle: 'Garām',
     shouldHavePlayed: 'Pareizais gājiens bija',
+    replayRevealed:
+      'Izspēlē pozīciju vēlreiz: izdarot gājienu pašrocīgi, motīvu sāc pazīt no pirmā acu uzmetiena.',
+    replayOrReveal:
+      'Izspēlē pozīciju vēlreiz vai palūdz atrisinājumu: izdarot gājienu pašrocīgi, motīvu sāc pazīt.',
     whatToSee: 'Ko vajadzēja ieraudzīt',
     puzzleRating: 'Uzdevumu reitings: {cote}',
     skip: 'Izlaist',
@@ -762,12 +805,34 @@ export const lv: Traduction = {
     myQuests: 'Manas misijas',
     leaveDaily: 'Citi uzdevumi',
     seeCategory: 'Rādīt kategoriju',
+    accountHint: 'Izveido kontu, lai sekotu uzdevumu reitingam un neredzētu tās pašas pozīcijas.',
+    themeNames: {
+      all: 'Visi',
+      fork: 'Dakša',
+      pin: 'Sasaiste',
+      skewer: 'Iesms',
+      discoveredAttack: 'Atklātais uzbrukums',
+      hangingPiece: 'Neaizsargāta figūra',
+      mateIn1: 'Mats 1 gājienā',
+      mateIn2: 'Mats 2 gājienos',
+      backRankMate: 'Mats pēdējā rindā',
+      sacrifice: 'Upuris',
+      promotion: 'Pārvēršana',
+      zugzwang: 'Cugcvangs',
+      trappedPiece: 'Noķerta figūra',
+      quietMove: 'Kluss gājiens',
+    },
     dailyPuzzle: 'Dienas uzdevums',
   },
 
   session: {
     title: 'Treniņpartija',
+    beforeStarting: 'Pirms sākuma',
     commentEachMove: 'Komentēt katru gājienu',
+  },
+
+  coach: {
+    opening: 'Atklātne',
   },
 
   revoir: {
@@ -778,7 +843,11 @@ export const lv: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Kļūdas: {n} no {max}',
+    errorsOfOne: 'Kļūdas: {n} no {max}',
     title: 'Uz laiku',
+    whiteToPlay: 'Baltie: atrodi gājienu, ātri.',
+    blackToPlay: 'Melnie: atrodi gājienu, ātri.',
     hint: 'Uzdevums pēc uzdevuma, arvien grūtāki. Trīs kļūdas, un viss.',
     threeMinutes: '3 minūtes',
     threeMinutesHint: 'Saspringtākais. Tu vairs nerēķini, bet atpazīsti.',
@@ -792,6 +861,10 @@ export const lv: Traduction = {
       'Uzdevumi māca atrast, šis māca atpazīt. Tieši tā ātrajās partijās visvairāk pietrūkst.',
     backToPuzzles: 'Atpakaļ pie uzdevumiem',
     solvedCount: 'atrisināti uzdevumi',
+    solvedOne: 'uzdevums atrisināts',
+    recordIs: 'Tavs rekords:',
+    puzzlesWord: 'uzdevumi.',
+    solvedWord: 'atrisināti',
     newRecord: 'Jauns rekords',
     recordStays: 'Tavs rekords joprojām ir {n}.',
     playAgain: 'Spēlēt vēlreiz',
@@ -801,19 +874,40 @@ export const lv: Traduction = {
 
   correspondence: {
     daysLeft: 'atlikušas dienas: {n}',
+    dayLeftOne: 'atlikusi {n} diena',
     title: 'Korespondence',
     hint: 'Gājiens, kad vari. Neviens negaida pie ekrāna.',
     needsAccount: 'Korespondences spēlei vajadzīgs konts',
+    needsAccountHint: 'Partijai, kas ilgst nedēļas, tevi jāatrod katrā reizē.',
+    moveRefused: 'Gājiens noraidīts.',
     noGame: 'Nav partiju. Sāc ar kādu no kontaktiem.',
     newGame: 'Jauna partija',
+    newGameHint: 'To sāk spēles ekrānā, izvēloties laiku dienās.',
     playSomeone: 'Spēlēt pret kādu',
     yourTurnIn: 'Tavs gājiens: {temps}',
     waiting: 'Gaida',
+    finished: 'pabeigta · {resultat}',
+    yourTurnShort: 'tavs gājiens · {temps}',
+    waitingShort: 'gaida',
     overdue: 'termiņš pagājis',
     hoursLeft: 'atlikušas {n} h',
     resignConfirm: 'Padoties šajā partijā?',
+    pickAGame: 'Izvēlies partiju pa kreisi vai sāc jaunu ar kādu no saraksta.',
     versus: 'pretinieks: {nom}',
+    youPlayDay: '· tava krāsa: {couleur} · dienas gājienam: {n}',
+    youPlayDays: '· tava krāsa: {couleur} · dienas gājienam: {n}',
     gameOver: 'Partija beigusies: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Nav pierakstītu gājienu.',
+    noMoveHint: 'Pievieno elektronisko galdiņu, un partija pierakstīsies pati.',
+    intro:
+      'Noliec ierīci starp spēlētājiem. Katrs pēc gājiena pieskaras savai pusei kā mehāniskam pulkstenim. Ar elektronisko galdiņu nekam nav jāpieskaras: tas redz gājienu, pārslēdz pulksteni un pieraksta partiju.',
+    start: 'Sākt: baltie izdara gājienu',
+    startHint: 'Pirmais pieskāriens iedarbina balto pulksteni, neatņemot laiku.',
+    analyse: 'Analizēt partiju',
+    asSeenByBoard: 'Partija, kā to redzēja galdiņš',
   },
 
   savedAnalyses: {
@@ -1307,11 +1401,39 @@ export const lv: Traduction = {
   },
 
   lesson: {
+    stepOf: '{n}. solis / {total}',
+    wrongMove: 'Tas nav gaidītais gājiens. Mēģini vēlreiz.',
+    cannotShow: 'Gājienu šeit nevar parādīt.',
+    notFound: 'Mācība nav atrasta',
+    notFoundHint: 'Šādas mācības nav, vai arī tā ir pārsaukta.',
+    backToCurriculum: 'Atpakaļ uz programmu',
+    yourTurn: 'Tavs gājiens.',
     coach: 'Treneris',
     muteCoach: 'Izslēgt trenera balsi',
     unmuteCoach: 'Ieslēgt trenera balsi',
+    replay: 'Klausīties vēlreiz',
     previous: 'Iepriekšējais',
+    nextLesson: 'Nākamā mācība',
+    replayStep: 'Atkārtot soli',
+    trapBrief: 'Pirms sākuma',
+    trapOpening: 'Atklātne',
+    trapSide: 'Tu spēlē',
+    trapSideWhite: 'Tu spēlē ar baltajiem',
+    trapSideBlack: 'Tu spēlē ar melnajiem',
+    trapRisk: 'Ja pretinieks neuzķeras',
+    trapTheme: 'Motīvs',
+    trapLength: '{minutes} min · soļi: {steps}',
+    trapDiscover: 'Iepazīt',
+    trapDiscoverHint: 'treneris skaidro katru gājienu',
     trapResume: 'Turpināt',
+    trapResumeHint: 'tu esi {n}. solī',
+    trapRevise: 'Atkārtot',
+    trapReviseHint: 'izspēlēt variantu bez palīdzības',
+    trapVerified: 'Variants pārbaudīts gājienu pa gājienam',
+    trapBackToBrief: 'Atpakaļ uz aprakstu',
+    revisionBadge: 'Atkārtošana',
+    revisionSilent: 'Treneris klusē. Izspēlē variantu no galvas.',
+    revisionWatch: 'Skaties: šis gājiens notiek pats.',
   },
 
   lessonExtra: {
@@ -1320,8 +1442,33 @@ export const lv: Traduction = {
 
   draw: {
     title: 'Izloze',
+    intro: 'Partijas krāsas, kārtas pāri, secība. Izloze, ko visi redz un neviens neapstrīd.',
+    what: 'Ko izlozēt',
+    colours: 'Krāsas',
+    pairs: 'Pāri',
+    firstPlayer: 'Pirmais spēlētājs',
+    secondPlayer: 'Otrais spēlētājs',
+    player1: '1. spēlētājs',
+    player2: '2. spēlētājs',
+    drawAgain: 'Izlozēt vēlreiz',
     white: 'Baltie',
     black: 'Melnie',
+    hasColour: 'krāsa: {couleur}',
+    playersCount: 'spēlētāji: {n}',
+    onePlayer: 'spēlētāji: {n}',
+    table: '{n}. galdiņš',
+    sitsOut: 'šajā kārtā ir brīvs.',
+    drawOrder: 'Izlozēt secību',
+    order: 'Secība',
+    drawColours: 'Izlozēt krāsas',
+    result: 'Izlozes rezultāts',
+    playersOnePerLine: 'Spēlētāji, katrs savā rindā',
+    noName: 'Vārdu vēl nav.',
+    oddNumber: '— nepāra skaits: kāds būs brīvs.',
+    redoPairs: 'Veidot pārus vēlreiz',
+    makePairs: 'Veidot pārus',
+    tables: 'Galdiņi',
+    reshuffle: 'Sajaukt vēlreiz',
   },
 
   arena: {
@@ -1389,14 +1536,31 @@ export const lv: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'brīva vieta',
+    versusWord: 'pret',
     yourFriend: 'tavs draugs',
     join: 'pievienoties',
+    spectators: 'skatītāji: {n}',
+    spectatorsOne: 'skatītāji: {n}',
+    secondsAgo: 'pirms {n} s',
+    minutesAgo: 'pirms {n} min',
     intro: 'Notiekošās partijas, partijas, kas meklē pretinieku, un draugu spēles pret datoru.',
+    backToLiveOne: 'Atpakaļ tiešraidē: atpaliek par gājieniem: {n}',
+    backToLiveMany: 'Atpakaļ tiešraidē: atpaliek par gājieniem: {n}',
+    noEval: 'Partijas laikā vērtējumu nerāda: {raison} Pārskats būs beigās.',
+    noEvalReason: 'tā gājienu varētu pačukstēt tērzēšanā.',
     serverDown: 'Spēles serveris nav pieejams',
+    serverDownHint: 'Nevar zināt, kas spēlē. Pārbaudi, vai partiju serveris darbojas.',
     noFriendPlaying: 'Neviens no draugiem tagad nespēlē',
+    noFriendPlayingHint:
+      'Tiklīdz kāds draugs sāks partiju, tā parādīsies šeit un varēsi tai sekot gājienu pa gājienam.',
     seeAllGames: 'Skatīt visas partijas',
     nobodyPlaying: 'Tagad neviens nespēlē',
+    nobodyPlayingHint: 'Sāktās partijas parādīsies šeit, un varēsi tām sekot gājienu pa gājienam.',
+    freeSeat: ' · brīva vieta',
     rated: ' · ar reitingu',
+    notPlaying: '{pseudo} pašlaik nespēlē',
+    youAreWatching: 'Tu skaties partiju:',
     seeWhoPlays: 'Skatīt, kas spēlē',
   },
 
@@ -1466,6 +1630,34 @@ export const lv: Traduction = {
   api: {
     passwordTooShort: 'Parole ir pārāk īsa (vismaz 8 rakstzīmes).',
     illegalMove: 'Neatļauts gājiens.',
+    noPuzzle: 'Uzdevumi drīz atgriezīsies. Mēģini pēc brīža.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Neaizsargāta figūra',
+    },
+    fork: {
+      name: 'Dakša',
+    },
+    pin: {
+      name: 'Sasaiste',
+    },
+    skewer: {
+      name: 'Iesms',
+    },
+    backRankMate: {
+      name: 'Mats pēdējā rindā',
+    },
+    sacrifice: {
+      name: 'Upuris',
+    },
+    promotion: {
+      name: 'Pārvēršana',
+    },
+    zugzwang: {
+      name: 'Cugcvangs',
+    },
   },
 
   niveaux: {
@@ -1478,6 +1670,14 @@ export const lv: Traduction = {
   arbitrage: {
     paceRapid: 'Ātrais šahs',
     paceBlitz: 'Zibensšahs',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Noķerta figūra',
+      },
+    },
   },
 
   meta: {
@@ -1516,6 +1716,7 @@ export const lv: Traduction = {
     tournaments: 'Turnīri',
     computerTournament: 'Turnīrs pret datoru',
     vision: 'Galdiņa redzējums',
+    lessonNotFound: 'Mācība nav atrasta',
   },
 
   bits: {
@@ -1602,6 +1803,7 @@ export const lv: Traduction = {
     statusResign: 'Padošanās',
     statusTimeout: 'Laiks beidzies',
     statusStalemate: 'Pats',
+    filterAll: 'Visi',
     filterOnline: 'Tiešsaistē',
     online: 'tiešsaistē',
     gamesCount: 'Partijas: {n}',

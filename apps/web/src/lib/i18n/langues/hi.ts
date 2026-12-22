@@ -298,14 +298,21 @@ export const hi: Traduction = {
   live: {
     errors: {
       tooFast: 'एक साथ बहुत सारी क्रियाएँ। थोड़ा रुकें।',
+      missingSlug: 'बाज़ी की पहचान नहीं मिली।',
       linkUsed: 'यह लिंक समाप्त बाज़ी का है। नई बाज़ी बनाएँ।',
+      serverFull: 'सर्वर पर बाज़ियाँ पूरी भर चुकी हैं। थोड़ी देर में कोशिश करें।',
+      tooManyRooms: 'आपकी बहुत-सी बाज़ियाँ खुली हैं। नई बनाने से पहले एक पूरी करें।',
+      notAPlayer: 'आप इस बाज़ी के खिलाड़ी नहीं हैं।',
+      notPlaying: 'बाज़ी जारी नहीं है।',
       notYourTurn: 'अभी आपकी चाल नहीं है।',
       flagged: 'समय समाप्त।',
       illegal: 'अवैध चाल।',
       unknown: 'सर्वर ने अनुरोध अस्वीकार किया।',
     },
     connecting: 'बाज़ी से जुड़ रहे हैं…',
+    gameLabel: 'बाज़ी {slug}',
     serverDown: 'गेम सर्वर उपलब्ध नहीं',
+    serverDownHint: 'लाइव सेवा उत्तर नहीं दे रही। तब तक कंप्यूटर से खेलें: वह पूरी तरह ब्राउज़र में चलता है।',
     reconnecting:
       'कनेक्शन टूट गया, फिर जुड़ रहे हैं। आपकी जगह सुरक्षित है: हार तभी होगी जब प्रतिद्वंद्वी प्रतीक्षा करे, और आधे समय से पहले नहीं।',
     waitingPlayer: 'प्रतीक्षा…',
@@ -322,7 +329,10 @@ export const hi: Traduction = {
     drawOffered: 'प्रतिद्वंद्वी ने ड्रॉ का प्रस्ताव दिया है।',
     drawOfferedHint: 'नीचे स्वीकार या अस्वीकार करें।',
     chat: 'चैट',
+    chatDialog: 'बाज़ी की चैट',
+    chatClose: 'चैट बंद करें',
     chatEmpty: 'प्रतिद्वंद्वी को नमस्ते कहें।',
+    messageActions: '{nom} की शिकायत करें या ब्लॉक करें',
     report: 'रिपोर्ट करें',
     reported: 'रिपोर्ट किया गया',
     block: '{nom} को ब्लॉक करें',
@@ -332,11 +342,13 @@ export const hi: Traduction = {
     blockedLine: '{nom} ब्लॉक है: संदेश छिपे हुए हैं।',
     unblock: 'अनब्लॉक करें',
     chatPlaceholder: 'संदेश…',
+    chatAria: 'चैट संदेश',
     chatSend: 'भेजें',
     waitingOpponent: 'प्रतिद्वंद्वी की प्रतीक्षा…',
     waitingOpponentHint: 'इस पेज का पता साझा करें। प्रतिद्वंद्वी के आते ही बाज़ी शुरू होगी।',
     copyLink: 'लिंक कॉपी करें',
     coachPanel: 'कोच',
+    aboutMove: '{coup} के बारे में ·',
   },
 
   appariement: {
@@ -423,6 +435,18 @@ export const hi: Traduction = {
     allUpToDate: 'सब पूरा है',
     allUpToDateDetail: 'चुनौती हल हो गई, कोई बाज़ी इंतज़ार में नहीं। बचा है खेलने का आनंद।',
     playAGame: 'एक बाज़ी खेलो',
+  },
+
+  local: {
+    flipBoard: 'बोर्ड घुमाएँ',
+    undoLast: 'पिछली चाल वापस लें',
+    gameOver: 'बाज़ी समाप्त',
+    boardTurning: 'चाल हुई: बोर्ड घूम रहा है…',
+    turnTo: '{couleur} की चाल',
+    toMove: 'चाल की बारी',
+    autoFlip: 'स्वतः घुमाव',
+    autoFlipHint:
+      'हर चाल के बाद बोर्ड घूमता है ताकि हर कोई अपनी ओर से देखे। चाल दिखाने के लिए एक सेकंड रुकता है। फ़ोन आप दोनों के बीच रखा हो तो सुविधाजनक।',
   },
 
   myGames: {
@@ -793,6 +817,7 @@ export const hi: Traduction = {
   },
 
   principles: {
+    opening: 'ओपनिंग',
     allPhases: 'सब',
   },
 
@@ -809,6 +834,7 @@ export const hi: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'हल है {coup}',
     title: 'पहेलियाँ',
     streakChip: 'लगातार {n}',
     subtitle: 'साठ लाख रणनीतिक स्थितियाँ, विषय और स्तर के अनुसार।',
@@ -826,18 +852,29 @@ export const hi: Traduction = {
     allThemes: 'सभी विषय',
     streak: 'लगातार',
     loadFailed: 'पहेली लोड नहीं हो सकी।',
+    unusable: 'यह पहेली उपयोग योग्य नहीं',
+    unusableHint: 'इस पहेली की स्थिति इसके हल से मेल नहीं खाती। अगली ठीक होगी।',
     noneAvailable: 'कोई पहेली उपलब्ध नहीं',
+    emptyBase: 'पहेलियाँ जल्द लौटेंगी। थोड़ी देर में कोशिश करें।',
     serviceDown: 'पहेली सेवा से संपर्क नहीं हो रहा।',
+    spokenWhite: 'सफ़ेद की चाल। सबसे अच्छी चाल खोजें।',
+    spokenBlack: 'काले की चाल। सबसे अच्छी चाल खोजें।',
     onlyOne: 'सबसे अच्छी चाल खोजें। सिर्फ़ एक है।',
+    findBest: '— सबसे अच्छी चाल खोजें',
     notIt: 'यह नहीं। एक बार और कोशिश करें।',
     solutionIs: 'हल:',
     dailyDone: 'आज की चुनौती पूरी!',
     dailyAlreadyDone: 'आज हो चुका',
+    dailyOnlyOne: 'केवल एक स्थिति',
     timedRun: 'समय के साथ दौड़',
     solvedTitle: 'हल हो गया!',
+    solvedDaily: 'यह आज की स्थिति थी, आपके स्तर के सभी के लिए एक ही। अगली आधी रात को आएगी।',
     solvedFirstTry: 'पहली बार में मिल गया। यही देखना था।',
+    solvedAfterTries: 'बहुत अच्छे। इसी विषय की एक और हल करें ताकि पैटर्न याद रहे।',
     failedTitle: 'चूक गए',
     shouldHavePlayed: 'सही चाल थी',
+    replayRevealed: 'स्थिति फिर से खेलें: चाल ख़ुद चलने से पैटर्न एक नज़र में पहचान में आने लगता है।',
+    replayOrReveal: 'स्थिति फिर से खेलें, या अटकने पर हल देखें: चाल ख़ुद चलने से पैटर्न पहचान में आने लगता है।',
     whatToSee: 'क्या देखना था',
     puzzleRating: 'पहेली रेटिंग: {cote}',
     skip: 'छोड़ें',
@@ -845,12 +882,34 @@ export const hi: Traduction = {
     myQuests: 'मेरे मिशन',
     leaveDaily: 'दूसरी पहेलियाँ',
     seeCategory: 'श्रेणी दिखाएँ',
+    accountHint: 'पहेली रेटिंग देखने और वही स्थितियाँ दोबारा न पाने के लिए खाता बनाएँ।',
+    themeNames: {
+      all: 'सभी',
+      fork: 'फ़ोर्क',
+      pin: 'पिन',
+      skewer: 'स्क्यूअर',
+      discoveredAttack: 'खुला हमला',
+      hangingPiece: 'लटका मोहरा',
+      mateIn1: '1 चाल में मात',
+      mateIn2: '2 चाल में मात',
+      backRankMate: 'आख़िरी पंक्ति की मात',
+      sacrifice: 'बलिदान',
+      promotion: 'पदोन्नति',
+      zugzwang: 'ज़ुगत्स्वांग',
+      trappedPiece: 'फँसा मोहरा',
+      quietMove: 'शांत चाल',
+    },
     dailyPuzzle: 'आज की पहेली',
   },
 
   session: {
     title: 'अभ्यास बाज़ी',
+    beforeStarting: 'शुरू करने से पहले',
     commentEachMove: 'हर चाल पर टिप्पणी',
+  },
+
+  coach: {
+    opening: 'ओपनिंग',
   },
 
   revoir: {
@@ -861,7 +920,11 @@ export const hi: Traduction = {
   },
 
   rush: {
+    errorsOf: '{max} में से {n} ग़लतियाँ',
+    errorsOfOne: '{max} में से {n} ग़लतियाँ',
     title: 'समय के साथ दौड़',
+    whiteToPlay: 'सफ़ेद की चाल: जल्दी खोजें।',
+    blackToPlay: 'काले की चाल: जल्दी खोजें।',
     hint: 'एक के बाद एक पहेली, हर बार कठिन। तीन ग़लतियाँ और खेल ख़त्म।',
     threeMinutes: '3 मिनट',
     threeMinutesHint: 'सबसे तनावभरा। गणना छोड़कर पहचानना शुरू करते हैं।',
@@ -874,6 +937,10 @@ export const hi: Traduction = {
     footer: 'पहेलियाँ खोजना सिखाती हैं, यह दौड़ पहचानना। तेज़ बाज़ियों में इसी की सबसे ज़्यादा कमी होती है।',
     backToPuzzles: 'पहेलियों पर वापस',
     solvedCount: 'हल की गई पहेलियाँ',
+    solvedOne: 'पहेली हल',
+    recordIs: 'आपका रिकॉर्ड:',
+    puzzlesWord: 'पहेलियाँ।',
+    solvedWord: 'हल',
     newRecord: 'नया रिकॉर्ड',
     recordStays: 'आपका रिकॉर्ड {n} ही है।',
     playAgain: 'फिर से खेलें',
@@ -883,19 +950,40 @@ export const hi: Traduction = {
 
   correspondence: {
     daysLeft: '{n} दिन बाक़ी',
+    dayLeftOne: '{n} दिन बाकी',
     title: 'पत्राचार',
     hint: 'जब समय हो तब एक चाल। स्क्रीन के सामने कोई इंतज़ार नहीं करता।',
     needsAccount: 'पत्राचार के लिए खाता ज़रूरी है',
+    needsAccountHint: 'हफ़्तों चलने वाली बाज़ी को हर बार आपको पहचानना होता है।',
+    moveRefused: 'चाल अस्वीकृत।',
     noGame: 'कोई बाज़ी नहीं। अपने संपर्कों में से किसी के साथ शुरू करें।',
     newGame: 'नया खेल',
+    newGameHint: 'यह खेल स्क्रीन से शुरू होती है, दिनों में समय चुनकर।',
     playSomeone: 'किसी के साथ खेलें',
     yourTurnIn: 'आपकी बारी: {temps}',
     waiting: 'इंतज़ार',
+    finished: 'समाप्त · {resultat}',
+    yourTurnShort: 'आपकी बारी · {temps}',
+    waitingShort: 'प्रतीक्षा',
     overdue: 'समय निकल गया',
     hoursLeft: '{n} घंटे बाक़ी',
     resignConfirm: 'यह बाज़ी छोड़ दें?',
+    pickAGame: 'बाईं ओर से बाज़ी चुनें, या सूची में से किसी के साथ नई शुरू करें।',
     versus: 'प्रतिद्वंद्वी: {nom}',
+    youPlayDay: '· आपका रंग: {couleur} · प्रति चाल दिन: {n}',
+    youPlayDays: '· आपका रंग: {couleur} · प्रति चाल दिन: {n}',
     gameOver: 'बाज़ी ख़त्म: {resultat}।',
+  },
+
+  clock: {
+    noMove: 'कोई चाल दर्ज नहीं।',
+    noMoveHint: 'इलेक्ट्रॉनिक बोर्ड जोड़ें, बाज़ी अपने आप लिखी जाएगी।',
+    intro:
+      'डिवाइस दोनों खिलाड़ियों के बीच रखें। चाल के बाद हर कोई अपनी ओर छूता है, जैसे यांत्रिक घड़ी में। इलेक्ट्रॉनिक बोर्ड हो तो कुछ छूना नहीं: वह चाल देखता है, घड़ी बदलता है और बाज़ी लिखता है।',
+    start: 'शुरू: सफ़ेद की चाल',
+    startHint: 'पहला स्पर्श सफ़ेद की घड़ी चलाता है, समय काटे बिना।',
+    analyse: 'बाज़ी का विश्लेषण',
+    asSeenByBoard: 'बाज़ी, जैसी बोर्ड ने देखी',
   },
 
   savedAnalyses: {
@@ -1397,12 +1485,39 @@ export const hi: Traduction = {
   },
 
   lesson: {
+    stepOf: 'चरण {n} / {total}',
+    wrongMove: 'यह अपेक्षित चाल नहीं। फिर कोशिश करें।',
+    cannotShow: 'चाल यहाँ नहीं दिखाई जा सकती।',
+    notFound: 'पाठ नहीं मिला',
+    notFoundHint: 'यह पाठ मौजूद नहीं, या इसका नाम बदल गया है।',
+    backToCurriculum: 'पाठ्यक्रम पर लौटें',
+    yourTurn: 'आपकी बारी।',
     coach: 'कोच',
     muteCoach: 'कोच की आवाज़ बंद करें',
     unmuteCoach: 'कोच की आवाज़ चालू करें',
+    replay: 'फिर सुनें',
     previous: 'पिछला',
     nextLesson: 'अगला पाठ',
+    replayStep: 'यह चरण दोहराएँ',
+    trapBrief: 'शुरू करने से पहले',
+    trapOpening: 'ओपनिंग',
+    trapSide: 'आपका रंग',
+    trapSideWhite: 'आप सफ़ेद से खेलते हैं',
+    trapSideBlack: 'आप काले से खेलते हैं',
+    trapRisk: 'अगर वे झाँसे में न आएँ',
+    trapTheme: 'पैटर्न',
+    trapLength: '{minutes} मिनट · {steps} चरण',
+    trapDiscover: 'सीखें',
+    trapDiscoverHint: 'कोच हर चाल समझाता है',
     trapResume: 'जारी रखें',
+    trapResumeHint: 'आप चरण {n} पर हैं',
+    trapRevise: 'दोहराएँ',
+    trapReviseHint: 'बिना मदद लाइन खेलें',
+    trapVerified: 'लाइन चाल-दर-चाल जाँची गई',
+    trapBackToBrief: 'विवरण पर लौटें',
+    revisionBadge: 'दोहराव',
+    revisionSilent: 'कोच चुप है। लाइन याद से खेलें।',
+    revisionWatch: 'देखें: यह चाल अपने आप चलती है।',
   },
 
   lessonExtra: {
@@ -1412,8 +1527,33 @@ export const hi: Traduction = {
 
   draw: {
     title: 'ड्रॉ निकालना',
+    intro: 'बाज़ी के रंग, दौर की जोड़ियाँ, क्रम। ऐसा ड्रॉ जिसे सब देखें और कोई विवाद न करे।',
+    what: 'क्या निकालना है',
+    colours: 'रंग',
+    pairs: 'जोड़ियाँ',
+    firstPlayer: 'पहला खिलाड़ी',
+    secondPlayer: 'दूसरा खिलाड़ी',
+    player1: 'खिलाड़ी 1',
+    player2: 'खिलाड़ी 2',
+    drawAgain: 'फिर निकालें',
     white: 'सफ़ेद',
     black: 'काला',
+    hasColour: 'रंग: {couleur}',
+    playersCount: 'खिलाड़ी: {n}',
+    onePlayer: 'खिलाड़ी: {n}',
+    table: 'बोर्ड {n}',
+    sitsOut: 'इस दौर में आराम करेंगे।',
+    drawOrder: 'क्रम निकालें',
+    order: 'क्रम',
+    drawColours: 'रंग निकालें',
+    result: 'ड्रॉ का परिणाम',
+    playersOnePerLine: 'खिलाड़ी, हर पंक्ति में एक',
+    noName: 'अभी कोई नाम नहीं।',
+    oddNumber: '— विषम संख्या: किसी को आराम मिलेगा।',
+    redoPairs: 'जोड़ियाँ फिर बनाएँ',
+    makePairs: 'जोड़ियाँ बनाएँ',
+    tables: 'बोर्ड',
+    reshuffle: 'फिर फेंटें',
   },
 
   arena: {
@@ -1481,14 +1621,30 @@ export const hi: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'खाली जगह',
+    versusWord: 'बनाम',
     yourFriend: 'आपका मित्र',
     join: 'शामिल हों',
+    spectators: 'दर्शक: {n}',
+    spectatorsOne: 'दर्शक: {n}',
+    secondsAgo: '{n} से. पहले',
+    minutesAgo: '{n} मिनट पहले',
     intro: 'चल रही बाज़ियाँ, प्रतिद्वंद्वी खोजती बाज़ियाँ और कंप्यूटर के ख़िलाफ़ दोस्तों की बाज़ियाँ।',
+    backToLiveOne: 'लाइव पर लौटें: {n} चाल पीछे',
+    backToLiveMany: 'लाइव पर लौटें: {n} चाल पीछे',
+    noEval: 'खेल के दौरान मूल्यांकन नहीं दिखता: {raison} सार अंत में आएगा।',
+    noEvalReason: 'इससे चैट में चाल बताई जा सकती थी।',
     serverDown: 'गेम सर्वर उपलब्ध नहीं',
+    serverDownHint: 'पता नहीं चल सकता कि कौन खेल रहा है। जाँचें कि गेम सर्वर चल रहा है।',
     noFriendPlaying: 'अभी आपका कोई दोस्त नहीं खेल रहा',
+    noFriendPlayingHint: 'कोई मित्र बाज़ी शुरू करते ही यहाँ दिखेगा, और आप उसे चाल-दर-चाल देख सकेंगे।',
     seeAllGames: 'सारी बाज़ियाँ देखें',
     nobodyPlaying: 'अभी कोई नहीं खेल रहा',
+    nobodyPlayingHint: 'शुरू हुई बाज़ियाँ यहाँ दिखेंगी, और आप उन्हें चाल-दर-चाल देख सकेंगे।',
+    freeSeat: ' · एक जगह खाली',
     rated: ' · रेटेड',
+    notPlaying: '{pseudo} अभी नहीं खेल रहे',
+    youAreWatching: 'आप यह बाज़ी देख रहे हैं:',
     seeWhoPlays: 'देखें कौन खेल रहा है',
   },
 
@@ -1559,6 +1715,34 @@ export const hi: Traduction = {
   api: {
     passwordTooShort: 'पासवर्ड बहुत छोटा है (कम से कम 8 अक्षर)।',
     illegalMove: 'अवैध चाल।',
+    noPuzzle: 'पहेलियाँ जल्द लौटेंगी। थोड़ी देर में कोशिश करें।',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'लटका मोहरा',
+    },
+    fork: {
+      name: 'फ़ोर्क',
+    },
+    pin: {
+      name: 'पिन',
+    },
+    skewer: {
+      name: 'स्क्यूअर',
+    },
+    backRankMate: {
+      name: 'आख़िरी पंक्ति की मात',
+    },
+    sacrifice: {
+      name: 'बलिदान',
+    },
+    promotion: {
+      name: 'पदोन्नति',
+    },
+    zugzwang: {
+      name: 'ज़ुगत्स्वांग',
+    },
   },
 
   qualites: {
@@ -1600,6 +1784,14 @@ export const hi: Traduction = {
     paceBlitz: 'ब्लिट्ज़',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'फँसा मोहरा',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Android ऐप',
     installDesktop: 'कंप्यूटर पर इंस्टॉल करो',
@@ -1636,6 +1828,7 @@ export const hi: Traduction = {
     tournaments: 'टूर्नामेंट',
     computerTournament: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
     vision: 'बोर्ड की नज़र',
+    lessonNotFound: 'पाठ नहीं मिला',
   },
 
   crash: {
@@ -1726,6 +1919,7 @@ export const hi: Traduction = {
     statusResign: 'हार मानी',
     statusTimeout: 'समय समाप्त',
     statusStalemate: 'स्टेलमेट',
+    filterAll: 'सभी',
     filterOnline: 'ऑनलाइन',
     online: 'ऑनलाइन',
     gamesCount: '{n} बाज़ियाँ',

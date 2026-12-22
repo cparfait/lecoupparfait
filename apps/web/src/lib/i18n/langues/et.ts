@@ -275,14 +275,22 @@ export const et: Traduction = {
   live: {
     errors: {
       tooFast: 'Liiga palju tegevusi korraga. Oota veidi.',
+      missingSlug: 'Partii tunnus puudub.',
       linkUsed: 'See link kuulub lõppenud partiile. Loo uus.',
+      serverFull: 'Serveris on juba nii palju partiisid kui mahub. Proovi veidi hiljem.',
+      tooManyRooms: 'Sul on liiga palju avatud partiisid. Lõpeta üks enne uue loomist.',
+      notAPlayer: 'Sa ei mängi selles partiis.',
+      notPlaying: 'Partii ei käi.',
       notYourTurn: 'Pole sinu käik.',
       flagged: 'Aeg sai läbi.',
       illegal: 'Lubamatu käik.',
       unknown: 'Server lükkas päringu tagasi.',
     },
     connecting: 'Ühendamine partiiga…',
+    gameLabel: 'Partii {slug}',
     serverDown: 'Mänguserver pole kättesaadav',
+    serverDownHint:
+      'Otseteenus ei vasta. Mängi seni arvuti vastu: see töötab tervenisti brauseris.',
     reconnecting:
       'Ühendus katkes, ühendame uuesti. Sinu koht jääb alles: kaotad vaid siis, kui vastane ootab, ja mitte enne poolt aega.',
     waitingPlayer: 'Ootel…',
@@ -299,7 +307,10 @@ export const et: Traduction = {
     drawOffered: 'Vastane pakub viiki.',
     drawOfferedHint: 'Võta vastu või keeldu allpool.',
     chat: 'Vestlus',
+    chatDialog: 'Partii vestlus',
+    chatClose: 'Sulge vestlus',
     chatEmpty: 'Tervita vastast.',
+    messageActions: 'Teata või blokeeri: {nom}',
     report: 'Teata',
     reported: 'Teatatud',
     block: 'Blokeeri {nom}',
@@ -309,11 +320,13 @@ export const et: Traduction = {
     blockedLine: 'Blokeeritud: {nom}. Sõnumid on peidetud.',
     unblock: 'Tühista blokeering',
     chatPlaceholder: 'Sõnum…',
+    chatAria: 'Vestluse sõnum',
     chatSend: 'Saada',
     waitingOpponent: 'Vastase ootel…',
     waitingOpponentHint: 'Jaga selle lehe aadressi. Partii algab kohe, kui keegi tuleb.',
     copyLink: 'Kopeeri link',
     coachPanel: 'Treener',
+    aboutMove: 'Käigu {coup} kohta ·',
   },
 
   appariement: {
@@ -400,6 +413,18 @@ export const et: Traduction = {
     allUpToDate: 'Kõik on tehtud',
     allUpToDateDetail: 'Väljakutse on lahendatud, ükski partii ei oota. Jääb mängurõõm.',
     playAGame: 'Mängi partii',
+  },
+
+  local: {
+    flipBoard: 'Pööra lauda',
+    undoLast: 'Võta viimane käik tagasi',
+    gameOver: 'Partii läbi',
+    boardTurning: 'Käik tehtud: laud pöördub…',
+    turnTo: 'Käigul: {couleur}',
+    toMove: 'Käigul',
+    autoFlip: 'Automaatne pööramine',
+    autoFlipHint:
+      'Laud pöördub pärast iga käiku, et kumbki näeks seda oma poolt. See ootab sekundi, et käik jõuaks paista. Mugav, kui telefon on teie vahel.',
   },
 
   myGames: {
@@ -597,6 +622,7 @@ export const et: Traduction = {
     chapters: 'Peatükid',
     start: 'Alusta',
     resume: 'Jätka',
+    nextLesson: 'Järgmine õppetund',
     correct: 'Õige!',
     levels: {
       beginner: 'Algaja',
@@ -722,6 +748,7 @@ export const et: Traduction = {
   },
 
   principles: {
+    opening: 'Avang',
     allPhases: 'Kõik',
   },
 
@@ -733,9 +760,11 @@ export const et: Traduction = {
 
   listen: {
     title: 'Kuula programmi',
+    nextLesson: 'Järgmine õppetund',
   },
 
   puzzles: {
+    solutionSpoken: 'Lahendus on {coup}',
     title: 'Ülesanded',
     streakChip: '{n} järjest',
     whiteToPlay: 'Valge käik',
@@ -745,18 +774,30 @@ export const et: Traduction = {
     themes: 'Teemad',
     streak: 'Seeria',
     loadFailed: 'Ülesannet ei õnnestunud laadida.',
+    unusable: 'See ülesanne ei kõlba',
+    unusableHint: 'Ülesande seis ei vasta lahendusele. Järgmine on korras.',
     noneAvailable: 'Ühtegi ülesannet pole saadaval',
+    emptyBase: 'Ülesanded tulevad varsti tagasi. Proovi veidi hiljem.',
     serviceDown: 'Ülesannete teenus pole kättesaadav.',
+    spokenWhite: 'Valge käik. Leia parim käik.',
+    spokenBlack: 'Musta käik. Leia parim käik.',
     onlyOne: 'Leia parim käik. Neid on ainult üks.',
+    findBest: '— leia parim käik',
     notIt: 'See pole see. Proovi veel.',
     solutionIs: 'Lahendus:',
     dailyDone: 'Päeva väljakutse tehtud!',
     dailyAlreadyDone: 'täna juba tehtud',
+    dailyOnlyOne: 'üksainus seis',
     timedRun: 'Aja peale',
     solvedTitle: 'Lahendatud!',
+    solvedDaily: 'See oli päeva seis, sama kõigile sinu tasemel. Järgmine tuleb keskööl.',
     solvedFirstTry: 'Esimese korraga. Just seda oligi vaja näha.',
+    solvedAfterTries: 'Hästi mängitud. Lahenda samal teemal veel üks, et motiiv kinnistuks.',
     failedTitle: 'Mööda',
     shouldHavePlayed: 'Õige käik oli',
+    replayRevealed: 'Mängi seis uuesti: ise käiku tehes hakkad motiivi esimese pilguga ära tundma.',
+    replayOrReveal:
+      'Mängi seis uuesti või küsi lahendust, kui jäid jänni: ise käiku tehes hakkad motiivi ära tundma.',
     whatToSee: 'Mida oli vaja näha',
     puzzleRating: 'Ülesannete reiting: {cote}',
     skip: 'Jäta vahele',
@@ -764,12 +805,34 @@ export const et: Traduction = {
     myQuests: 'Minu missioonid',
     leaveDaily: 'Muud ülesanded',
     seeCategory: 'Näita kategooriat',
+    accountHint: 'Loo konto, et jälgida ülesannete reitingut ja mitte näha samu seise.',
+    themeNames: {
+      all: 'Kõik',
+      fork: 'Kahvel',
+      pin: 'Seotus',
+      skewer: 'Varras',
+      discoveredAttack: 'Avarünnak',
+      hangingPiece: 'Kaitseta nupp',
+      mateIn1: 'Matt 1 käiguga',
+      mateIn2: 'Matt 2 käiguga',
+      backRankMate: 'Tagarea matt',
+      sacrifice: 'Ohver',
+      promotion: 'Muundumine',
+      zugzwang: 'Käigusund',
+      trappedPiece: 'Lõksu jäänud nupp',
+      quietMove: 'Vaikne käik',
+    },
     dailyPuzzle: 'Päeva ülesanne',
   },
 
   session: {
     title: 'Treeningpartii',
+    beforeStarting: 'Enne alustamist',
     commentEachMove: 'Kommenteeri iga käiku',
+  },
+
+  coach: {
+    opening: 'Avang',
   },
 
   revoir: {
@@ -780,7 +843,11 @@ export const et: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Vigu {n}, lubatud {max}',
+    errorsOfOne: 'Vigu {n}, lubatud {max}',
     title: 'Aja peale',
+    whiteToPlay: 'Valge käik: leia käik, kiiresti.',
+    blackToPlay: 'Musta käik: leia käik, kiiresti.',
     hint: 'Ülesanne ülesande järel, aina raskemad. Kolm viga ja läbi.',
     threeMinutes: '3 minutit',
     threeMinutesHint: 'Kõige pingelisem. Lõpetad arvutamise ja hakkad ära tundma.',
@@ -794,6 +861,10 @@ export const et: Traduction = {
       'Ülesanded õpetavad leidma, see õpetab ära tundma. Just seda napib kiiretes partiides kõige rohkem.',
     backToPuzzles: 'Tagasi ülesannete juurde',
     solvedCount: 'lahendatud ülesannet',
+    solvedOne: 'ülesanne lahendatud',
+    recordIs: 'Sinu rekord:',
+    puzzlesWord: 'ülesannet.',
+    solvedWord: 'lahendatud',
     newRecord: 'Uus rekord',
     recordStays: 'Sinu rekord on endiselt {n}.',
     playAgain: 'Mängi uuesti',
@@ -803,19 +874,40 @@ export const et: Traduction = {
 
   correspondence: {
     daysLeft: 'jäänud {n} päeva',
+    dayLeftOne: 'jäänud {n} päev',
     title: 'Kirimale',
     hint: 'Käik siis, kui saad. Keegi ei oota ekraani ees.',
     needsAccount: 'Kirimale jaoks on vaja kontot',
+    needsAccountHint: 'Nädalaid kestev partii peab su iga kord üles leidma.',
+    moveRefused: 'Käik lükati tagasi.',
     noGame: 'Partiisid pole. Alusta mõne oma kontaktiga.',
     newGame: 'Uus partii',
+    newGameHint: 'See algab mänguekraanilt, valides aja päevades.',
     playSomeone: 'Mängi kellegagi',
     yourTurnIn: 'Sinu käik: {temps}',
     waiting: 'Ootel',
+    finished: 'lõppenud · {resultat}',
+    yourTurnShort: 'sinu käik · {temps}',
+    waitingShort: 'ootel',
     overdue: 'tähtaeg möödas',
     hoursLeft: 'jäänud {n} t',
     resignConfirm: 'Kas annad selle partii alla?',
+    pickAGame: 'Vali partii vasakult või alusta uut kellegagi oma loendist.',
     versus: 'vastane: {nom}',
+    youPlayDay: '· sinu värv: {couleur} · päevi käigu kohta: {n}',
+    youPlayDays: '· sinu värv: {couleur} · päevi käigu kohta: {n}',
     gameOver: 'Partii läbi: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ühtki käiku pole kirjas.',
+    noMoveHint: 'Ühenda elektrooniline laud ja partii kirjutab end ise üles.',
+    intro:
+      'Pane seade mängijate vahele. Kumbki puudutab pärast käiku oma poolt, nagu mehaanilisel kellal. Elektroonilise lauaga ei pea midagi puudutama: see näeb käiku, vahetab kella ja kirjutab partii üles.',
+    start: 'Alusta: valge käik',
+    startHint: 'Esimene puudutus käivitab valge kella aega maha võtmata.',
+    analyse: 'Analüüsi partiid',
+    asSeenByBoard: 'Partii, nagu laud seda nägi',
   },
 
   savedAnalyses: {
@@ -1309,11 +1401,39 @@ export const et: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Samm {n} / {total}',
+    wrongMove: 'See pole oodatud käik. Proovi uuesti.',
+    cannotShow: 'Käiku ei saa siin näidata.',
+    notFound: 'Õppetundi ei leitud',
+    notFoundHint: 'Seda õppetundi pole või on selle nimi muutunud.',
+    backToCurriculum: 'Tagasi programmi juurde',
+    yourTurn: 'Sinu käik.',
     coach: 'Treener',
     muteCoach: 'Vaigista treener',
     unmuteCoach: 'Lülita treeneri hääl sisse',
+    replay: 'Kuula uuesti',
     previous: 'Eelmine',
+    nextLesson: 'Järgmine õppetund',
+    replayStep: 'Korda sammu',
+    trapBrief: 'Enne alustamist',
+    trapOpening: 'Avang',
+    trapSide: 'Mängid',
+    trapSideWhite: 'Mängid valgetega',
+    trapSideBlack: 'Mängid mustadega',
+    trapRisk: 'Kui vastane õnge ei lähe',
+    trapTheme: 'Motiiv',
+    trapLength: '{minutes} min · samme: {steps}',
+    trapDiscover: 'Tutvu',
+    trapDiscoverHint: 'treener selgitab iga käiku',
     trapResume: 'Jätka',
+    trapResumeHint: 'oled sammul {n}',
+    trapRevise: 'Korda',
+    trapReviseHint: 'mängi variant abita läbi',
+    trapVerified: 'Variant kontrollitud käik käigu haaval',
+    trapBackToBrief: 'Tagasi ülevaate juurde',
+    revisionBadge: 'Kordamine',
+    revisionSilent: 'Treener vaikib. Mängi variant peast.',
+    revisionWatch: 'Vaata: see käik tehakse ise.',
   },
 
   lessonExtra: {
@@ -1322,8 +1442,34 @@ export const et: Traduction = {
 
   draw: {
     title: 'Loosimine',
+    intro:
+      'Partii värvid, vooru paarid, järjekord. Loosimine, mida kõik näevad ja keegi ei vaidlusta.',
+    what: 'Mida loosida',
+    colours: 'Värvid',
+    pairs: 'Paarid',
+    firstPlayer: 'Esimene mängija',
+    secondPlayer: 'Teine mängija',
+    player1: 'Mängija 1',
+    player2: 'Mängija 2',
+    drawAgain: 'Loosi uuesti',
     white: 'Valge',
     black: 'Must',
+    hasColour: 'värv: {couleur}',
+    playersCount: 'mängijaid: {n}',
+    onePlayer: 'mängijaid: {n}',
+    table: 'Laud {n}',
+    sitsOut: 'on selles voorus vaba.',
+    drawOrder: 'Loosi järjekord',
+    order: 'Järjekord',
+    drawColours: 'Loosi värvid',
+    result: 'Loosimise tulemus',
+    playersOnePerLine: 'Mängijad, igaüks eraldi real',
+    noName: 'Nimesid veel pole.',
+    oddNumber: '— paaritu arv: keegi jääb vabaks.',
+    redoPairs: 'Tee paarid uuesti',
+    makePairs: 'Tee paarid',
+    tables: 'Lauad',
+    reshuffle: 'Sega uuesti',
   },
 
   arena: {
@@ -1391,14 +1537,31 @@ export const et: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'vaba koht',
+    versusWord: '–',
     yourFriend: 'sinu sõber',
     join: 'liitu',
+    spectators: 'vaatajaid: {n}',
+    spectatorsOne: 'vaatajaid: {n}',
+    secondsAgo: '{n} s tagasi',
+    minutesAgo: '{n} min tagasi',
     intro: 'Käimasolevad partiid, vastast otsivad partiid ja sõprade mängud arvutiga.',
+    backToLiveOne: 'Tagasi otsepilti: {n} käiku maas',
+    backToLiveMany: 'Tagasi otsepilti: {n} käiku maas',
+    noEval: 'Mängu ajal hinnangut ei näidata: {raison} Kokkuvõte tuleb lõpus.',
+    noEvalReason: 'nii saaks käigu vestluses ette öelda.',
     serverDown: 'Mänguserver pole kättesaadav',
+    serverDownHint: 'Pole võimalik teada, kes mängib. Kontrolli, kas partiiserver töötab.',
     noFriendPlaying: 'Ükski sõber praegu ei mängi',
+    noFriendPlayingHint:
+      'Niipea kui sõber partiid alustab, ilmub see siia ja saad seda käik käigu haaval jälgida.',
     seeAllGames: 'Vaata kõiki partiisid',
     nobodyPlaying: 'Praegu ei mängi keegi',
+    nobodyPlayingHint: 'Alanud partiid ilmuvad siia ja saad neid käik käigu haaval jälgida.',
+    freeSeat: ' · vaba koht',
     rated: ' · reitinguga',
+    notPlaying: '{pseudo} praegu ei mängi',
+    youAreWatching: 'Vaatad partiid:',
     seeWhoPlays: 'Vaata, kes mängib',
   },
 
@@ -1468,6 +1631,34 @@ export const et: Traduction = {
   api: {
     passwordTooShort: 'Parool on liiga lühike (vähemalt 8 märki).',
     illegalMove: 'Lubamatu käik.',
+    noPuzzle: 'Ülesanded tulevad varsti tagasi. Proovi veidi hiljem.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Kaitseta nupp',
+    },
+    fork: {
+      name: 'Kahvel',
+    },
+    pin: {
+      name: 'Seotus',
+    },
+    skewer: {
+      name: 'Varras',
+    },
+    backRankMate: {
+      name: 'Tagarea matt',
+    },
+    sacrifice: {
+      name: 'Ohver',
+    },
+    promotion: {
+      name: 'Muundumine',
+    },
+    zugzwang: {
+      name: 'Käigusund',
+    },
   },
 
   niveaux: {
@@ -1480,6 +1671,14 @@ export const et: Traduction = {
   arbitrage: {
     paceRapid: 'Kiirmale',
     paceBlitz: 'Välkmale',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Lõksu jäänud nupp',
+      },
+    },
   },
 
   meta: {
@@ -1518,6 +1717,7 @@ export const et: Traduction = {
     tournaments: 'Turniirid',
     computerTournament: 'Turniir arvuti vastu',
     vision: 'Lauanägemine',
+    lessonNotFound: 'Õppetundi ei leitud',
   },
 
   bits: {
@@ -1604,6 +1804,7 @@ export const et: Traduction = {
     statusResign: 'Alistumine',
     statusTimeout: 'Aeg läbi',
     statusStalemate: 'Patt',
+    filterAll: 'Kõik',
     filterOnline: 'Võrgus',
     online: 'võrgus',
     gamesCount: '{n} partiid',

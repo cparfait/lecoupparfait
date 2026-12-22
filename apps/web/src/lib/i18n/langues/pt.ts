@@ -309,14 +309,22 @@ export const pt: Traduction = {
   live: {
     errors: {
       tooFast: 'Ações demais ao mesmo tempo. Espere um instante.',
+      missingSlug: 'Falta o identificador da partida.',
       linkUsed: 'Este link já serviu para uma partida encerrada. Crie outra.',
+      serverFull: 'O servidor já hospeda todas as partidas que pode. Tente daqui a pouco.',
+      tooManyRooms: 'Você já tem partidas abertas demais. Termine uma antes de criar outra.',
+      notAPlayer: 'Você não participa desta partida.',
+      notPlaying: 'A partida não está em andamento.',
       notYourTurn: 'Não é a sua vez.',
       flagged: 'O tempo acabou.',
       illegal: 'Lance ilegal.',
       unknown: 'O servidor recusou o pedido.',
     },
     connecting: 'Conectando à partida…',
+    gameLabel: 'Partida {slug}',
     serverDown: 'Servidor de jogo inacessível',
+    serverDownHint:
+      'O serviço ao vivo não responde. Enquanto isso, jogue contra o computador: funciona todo no seu navegador.',
     reconnecting:
       'Conexão perdida, reconectando. Seu lugar está guardado: você só perde se o adversário esperar, e nunca antes da metade do tempo.',
     waitingPlayer: 'Aguardando…',
@@ -333,7 +341,10 @@ export const pt: Traduction = {
     drawOffered: 'Seu adversário propõe empate.',
     drawOfferedHint: 'Aceite ou recuse abaixo.',
     chat: 'Chat',
+    chatDialog: 'Chat da partida',
+    chatClose: 'Fechar o chat',
     chatEmpty: 'Diga olá ao seu adversário.',
+    messageActions: 'Denunciar ou bloquear {nom}',
     report: 'Denunciar',
     reported: 'Denunciado',
     block: 'Bloquear {nom}',
@@ -343,12 +354,14 @@ export const pt: Traduction = {
     blockedLine: 'Você bloqueou {nom}: as mensagens estão ocultas.',
     unblock: 'Desbloquear',
     chatPlaceholder: 'Mensagem…',
+    chatAria: 'Mensagem do chat',
     chatSend: 'Enviar',
     waitingOpponent: 'Aguardando seu adversário…',
     waitingOpponentHint:
       'Compartilhe o endereço desta página. A partida começa assim que alguém chegar.',
     copyLink: 'Copiar o link',
     coachPanel: 'O treinador',
+    aboutMove: 'Sobre {coup} ·',
   },
 
   appariement: {
@@ -437,6 +450,18 @@ export const pt: Traduction = {
     allUpToDate: 'Tudo em dia',
     allUpToDateDetail: 'O desafio está resolvido, nenhuma partida espera. Resta o prazer de jogar.',
     playAGame: 'Jogar uma partida',
+  },
+
+  local: {
+    flipBoard: 'Girar o tabuleiro',
+    undoLast: 'Desfazer o último lance',
+    gameOver: 'Partida encerrada',
+    boardTurning: 'Lance feito: o tabuleiro está girando…',
+    turnTo: 'Vez de: {couleur}',
+    toMove: 'É a vez',
+    autoFlip: 'Giro automático',
+    autoFlipHint:
+      'O tabuleiro gira depois de cada lance, para cada um ver do seu lado. Espera um segundo, o tempo de ver o lance. Prático com o celular entre os dois.',
   },
 
   myGames: {
@@ -813,6 +838,7 @@ export const pt: Traduction = {
   },
 
   principles: {
+    opening: 'Abertura',
     allPhases: 'Tudo',
   },
 
@@ -829,6 +855,7 @@ export const pt: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'A solução é {coup}',
     title: 'Táticas',
     streakChip: 'sequência de {n}',
     subtitle: 'Seis milhões de posições táticas, ordenadas por tema e por nível.',
@@ -846,18 +873,32 @@ export const pt: Traduction = {
     allThemes: 'Todos os temas',
     streak: 'Sequência',
     loadFailed: 'Não foi possível carregar um problema.',
+    unusable: 'Este puzzle não serve',
+    unusableHint: 'A posição deste puzzle não corresponde à solução. O próximo estará certo.',
     noneAvailable: 'Nenhum problema disponível',
+    emptyBase: 'Os puzzles voltam em breve. Tente de novo daqui a pouco.',
     serviceDown: 'O serviço de puzzles não responde.',
+    spokenWhite: 'Brancas jogam. Encontre o melhor lance.',
+    spokenBlack: 'Pretas jogam. Encontre o melhor lance.',
     onlyOne: 'Encontre o melhor lance. Só existe um.',
+    findBest: '— encontre o melhor lance',
     notIt: 'Não é esse. Tente mais uma vez.',
     solutionIs: 'Solução:',
     dailyDone: 'Desafio do dia concluído!',
     dailyAlreadyDone: 'já feito hoje',
+    dailyOnlyOne: 'uma única posição',
     timedRun: 'Contra o relógio',
     solvedTitle: 'Resolvido!',
+    solvedDaily:
+      'Era a posição do dia, a mesma para todos do seu nível. A próxima chega à meia-noite.',
     solvedFirstTry: 'De primeira. Era exatamente o que havia para ver.',
+    solvedAfterTries: 'Bem jogado. Faça outro do mesmo tema para fixar o padrão.',
     failedTitle: 'Errou',
     shouldHavePlayed: 'O lance era',
+    replayRevealed:
+      'Jogue a posição de novo: é fazendo o lance que você passa a reconhecer o padrão de imediato.',
+    replayOrReveal:
+      'Jogue a posição de novo, ou peça a solução se travar: é fazendo o lance que você passa a reconhecer o padrão.',
     whatToSee: 'O que havia para ver',
     puzzleRating: 'Pontuação em problemas: {cote}',
     skip: 'Pular',
@@ -865,12 +906,35 @@ export const pt: Traduction = {
     myQuests: 'Minhas missões',
     leaveDaily: 'Outros problemas',
     seeCategory: 'Mostrar a categoria',
+    accountHint:
+      'Crie uma conta para acompanhar sua pontuação de puzzles e não rever as mesmas posições.',
+    themeNames: {
+      all: 'Todos',
+      fork: 'Garfo',
+      pin: 'Cravada',
+      skewer: 'Espeto',
+      discoveredAttack: 'Ataque descoberto',
+      hangingPiece: 'Peça pendurada',
+      mateIn1: 'Mate em 1',
+      mateIn2: 'Mate em 2',
+      backRankMate: 'Mate do corredor',
+      sacrifice: 'Sacrifício',
+      promotion: 'Promoção',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Peça presa',
+      quietMove: 'Lance quieto',
+    },
     dailyPuzzle: 'Problema do dia',
   },
 
   session: {
     title: 'Sessão de treino',
+    beforeStarting: 'Antes de começar',
     commentEachMove: 'Comentar cada lance',
+  },
+
+  coach: {
+    opening: 'Abertura',
   },
 
   revoir: {
@@ -881,7 +945,11 @@ export const pt: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} erros de {max}',
+    errorsOfOne: '{n} erros de {max}',
     title: 'Contra o relógio',
+    whiteToPlay: 'Brancas jogam: ache o lance, rápido.',
+    blackToPlay: 'Pretas jogam: ache o lance, rápido.',
     hint: 'Um problema após o outro, cada vez mais difícil. Três erros e acaba.',
     threeMinutes: '3 minutos',
     threeMinutesHint: 'A mais intensa. Você para de calcular e começa a reconhecer.',
@@ -895,6 +963,10 @@ export const pt: Traduction = {
       'Os puzzles ensinam a encontrar; este ensina a reconhecer. É o que mais falta nas partidas rápidas.',
     backToPuzzles: 'Voltar aos problemas',
     solvedCount: 'puzzles resolvidos',
+    solvedOne: 'puzzle resolvido',
+    recordIs: 'Seu recorde:',
+    puzzlesWord: 'puzzles.',
+    solvedWord: 'resolvidos',
     newRecord: 'Novo recorde',
     recordStays: 'Seu recorde continua em {n}.',
     playAgain: 'Jogar de novo',
@@ -904,19 +976,41 @@ export const pt: Traduction = {
 
   correspondence: {
     daysLeft: 'faltam {n} dias',
+    dayLeftOne: '{n} dia restante',
     title: 'Correspondência',
     hint: 'Um lance quando você puder. Ninguém espera na frente da tela.',
     needsAccount: 'A correspondência exige uma conta',
+    needsAccountHint:
+      'Uma partida que dura semanas precisa reencontrar você de uma sessão para outra.',
+    moveRefused: 'Lance recusado.',
     noGame: 'Nenhuma partida. Comece uma com alguém da sua agenda.',
     newGame: 'Nova partida',
+    newGameHint: 'Ela começa na tela de jogo, escolhendo um ritmo em dias.',
     playSomeone: 'Jogar com alguém',
     yourTurnIn: 'Sua vez: {temps}',
     waiting: 'Em espera',
+    finished: 'terminada · {resultat}',
+    yourTurnShort: 'sua vez · {temps}',
+    waitingShort: 'aguardando',
     overdue: 'prazo vencido',
     hoursLeft: 'faltam {n} h',
     resignConfirm: 'Abandonar esta partida?',
+    pickAGame: 'Escolha uma partida à esquerda, ou comece uma com alguém da sua agenda.',
     versus: 'contra {nom}',
+    youPlayDay: '· você joga de {couleur} · dias por lance: {n}',
+    youPlayDays: '· você joga de {couleur} · dias por lance: {n}',
     gameOver: 'Partida encerrada: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Nenhum lance registrado.',
+    noMoveHint: 'Conecte um tabuleiro eletrônico para a partida se escrever sozinha.',
+    intro:
+      'Coloque o aparelho entre os dois jogadores. Cada um toca no seu lado depois de jogar, como num relógio mecânico. Com um tabuleiro eletrônico não é preciso tocar em nada: ele vê o lance, muda o relógio e escreve a partida.',
+    start: 'Começar: brancas jogam',
+    startHint: 'O primeiro toque inicia o relógio das brancas sem descontar tempo.',
+    analyse: 'Analisar a partida',
+    asSeenByBoard: 'A partida vista pelo tabuleiro',
   },
 
   savedAnalyses: {
@@ -1434,12 +1528,39 @@ export const pt: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Passo {n} / {total}',
+    wrongMove: 'Não é o lance esperado. Tente de novo.',
+    cannotShow: 'O lance não pode ser mostrado aqui.',
+    notFound: 'Lição não encontrada',
+    notFoundHint: 'Esta lição não existe ou mudou de nome.',
+    backToCurriculum: 'Voltar ao programa',
+    yourTurn: 'Sua vez.',
     coach: 'O treinador',
     muteCoach: 'Silenciar o treinador',
     unmuteCoach: 'Ligar a voz do treinador',
+    replay: 'Ouvir de novo',
     previous: 'Anterior',
     nextLesson: 'Próxima lição',
+    replayStep: 'Repetir este passo',
+    trapBrief: 'Antes de começar',
+    trapOpening: 'Abertura',
+    trapSide: 'Você joga de',
+    trapSideWhite: 'Você joga de brancas',
+    trapSideBlack: 'Você joga de pretas',
+    trapRisk: 'Se não morder a isca',
+    trapTheme: 'Padrão',
+    trapLength: '{minutes} min · {steps} passos',
+    trapDiscover: 'Descobrir',
+    trapDiscoverHint: 'o treinador explica cada lance',
     trapResume: 'Continuar',
+    trapResumeHint: 'você está no passo {n}',
+    trapRevise: 'Revisar',
+    trapReviseHint: 'refazer a linha sem ajuda',
+    trapVerified: 'Linha verificada lance a lance',
+    trapBackToBrief: 'Voltar à ficha',
+    revisionBadge: 'Revisão',
+    revisionSilent: 'O treinador fica quieto. Jogue a linha de memória.',
+    revisionWatch: 'Observe: este lance se joga sozinho.',
   },
 
   lessonExtra: {
@@ -1449,8 +1570,34 @@ export const pt: Traduction = {
 
   draw: {
     title: 'Sorteio',
+    intro:
+      'As cores de uma partida, os emparceiramentos de uma rodada, a ordem de jogo. Um sorteio que todos veem e ninguém contesta.',
+    what: 'O que sortear',
+    colours: 'Cores',
+    pairs: 'Emparceiramentos',
+    firstPlayer: 'Primeiro jogador',
+    secondPlayer: 'Segundo jogador',
+    player1: 'Jogador 1',
+    player2: 'Jogador 2',
+    drawAgain: 'Sortear de novo',
     white: 'Brancas',
     black: 'Pretas',
+    hasColour: 'joga de {couleur}',
+    playersCount: 'jogadores: {n}',
+    onePlayer: 'jogadores: {n}',
+    table: 'Tabuleiro {n}',
+    sitsOut: 'folga nesta rodada.',
+    drawOrder: 'Sortear a ordem',
+    order: 'Ordem de jogo',
+    drawColours: 'Sortear as cores',
+    result: 'Resultado do sorteio',
+    playersOnePerLine: 'Os jogadores, um por linha',
+    noName: 'Nenhum nome ainda.',
+    oddNumber: '— número ímpar: alguém vai folgar.',
+    redoPairs: 'Refazer os emparceiramentos',
+    makePairs: 'Fazer os emparceiramentos',
+    tables: 'Os tabuleiros',
+    reshuffle: 'Embaralhar de novo',
   },
 
   arena: {
@@ -1520,15 +1667,34 @@ export const pt: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'lugar livre',
+    versusWord: 'contra',
     yourFriend: 'seu amigo',
     join: 'entrar',
+    spectators: 'espectadores: {n}',
+    spectatorsOne: 'espectadores: {n}',
+    secondsAgo: 'há {n} s',
+    minutesAgo: 'há {n} min',
     intro:
       'As partidas em andamento, as que procuram adversário e o que seus amigos jogam contra o computador.',
+    backToLiveOne: 'Voltar ao vivo: {n} lances atrás',
+    backToLiveMany: 'Voltar ao vivo: {n} lances atrás',
+    noEval: 'Nenhuma avaliação aparece durante a partida: {raison} O balanço virá no final.',
+    noEvalReason: 'seria um jeito de soprar o lance pelo chat.',
     serverDown: 'Servidor de jogo inacessível',
+    serverDownHint:
+      'Não dá para saber quem está jogando. Verifique se o servidor de partidas está ativo.',
     noFriendPlaying: 'Nenhum dos seus amigos está jogando agora',
+    noFriendPlayingHint:
+      'Assim que alguém começar uma partida, ela aparecerá aqui e você poderá segui-la lance a lance.',
     seeAllGames: 'Ver todas as partidas',
     nobodyPlaying: 'Ninguém está jogando agora',
+    nobodyPlayingHint:
+      'As partidas iniciadas aparecerão aqui e você poderá segui-las lance a lance.',
+    freeSeat: ' · um lugar livre',
     rated: ' · valendo rating',
+    notPlaying: '{pseudo} não está jogando agora',
+    youAreWatching: 'Você está assistindo à partida de',
     seeWhoPlays: 'Ver quem está jogando',
   },
 
@@ -1599,6 +1765,34 @@ export const pt: Traduction = {
   api: {
     passwordTooShort: 'Senha curta demais (mínimo de 8 caracteres).',
     illegalMove: 'Lance ilegal.',
+    noPuzzle: 'Os puzzles voltam em breve. Tente de novo daqui a pouco.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Peça pendurada',
+    },
+    fork: {
+      name: 'Garfo',
+    },
+    pin: {
+      name: 'Cravada',
+    },
+    skewer: {
+      name: 'Espeto',
+    },
+    backRankMate: {
+      name: 'Mate do corredor',
+    },
+    sacrifice: {
+      name: 'Sacrifício',
+    },
+    promotion: {
+      name: 'Promoção',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   qualites: {
@@ -1640,6 +1834,14 @@ export const pt: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Peça presa',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'O aplicativo Android',
     installDesktop: 'Instalar no computador',
@@ -1676,6 +1878,7 @@ export const pt: Traduction = {
     tournaments: 'Torneios',
     computerTournament: 'Torneio contra o computador',
     vision: 'Visão',
+    lessonNotFound: 'Lição não encontrada',
   },
 
   crash: {
@@ -1766,6 +1969,7 @@ export const pt: Traduction = {
     statusResign: 'Abandono',
     statusTimeout: 'Tempo esgotado',
     statusStalemate: 'Afogamento',
+    filterAll: 'Todos',
     filterOnline: 'On-line',
     online: 'online',
     gamesCount: '{n} partidas',

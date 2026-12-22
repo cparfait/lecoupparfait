@@ -274,14 +274,22 @@ export const lt: Traduction = {
   live: {
     errors: {
       tooFast: 'Per daug veiksmų vienu metu. Truputį palauk.',
+      missingSlug: 'Trūksta partijos identifikatoriaus.',
       linkUsed: 'Ši nuoroda jau iš baigtos partijos. Sukurk naują.',
+      serverFull: 'Serveryje jau tiek partijų, kiek telpa. Bandyk po akimirkos.',
+      tooManyRooms: 'Turi per daug atvirų partijų. Užbaik vieną prieš kurdami naują.',
+      notAPlayer: 'Šioje partijoje nežaidi.',
+      notPlaying: 'Partija nevyksta.',
       notYourTurn: 'Ne tavo ėjimas.',
       flagged: 'Laikas baigėsi.',
       illegal: 'Neleistinas ėjimas.',
       unknown: 'Serveris atmetė užklausą.',
     },
     connecting: 'Jungiamasi prie partijos…',
+    gameLabel: 'Partija {slug}',
     serverDown: 'Žaidimo serveris nepasiekiamas',
+    serverDownHint:
+      'Tiesioginė paslauga neatsako. Tuo tarpu žaisk su kompiuteriu: viskas veikia naršyklėje.',
     reconnecting:
       'Ryšys nutrūko, jungiamasi iš naujo. Tavo vieta išsaugota: pralaimi tik jei varžovas laukia, ir ne anksčiau nei po pusės laiko.',
     waitingPlayer: 'Laukiama…',
@@ -298,7 +306,10 @@ export const lt: Traduction = {
     drawOffered: 'Varžovas siūlo lygiąsias.',
     drawOfferedHint: 'Priimk arba atmesk žemiau.',
     chat: 'Pokalbis',
+    chatDialog: 'Partijos pokalbis',
+    chatClose: 'Užverti pokalbį',
     chatEmpty: 'Pasisveikink su varžovu.',
+    messageActions: 'Pranešti arba blokuoti: {nom}',
     report: 'Pranešti',
     reported: 'Pranešta',
     block: 'Blokuoti: {nom}',
@@ -308,11 +319,13 @@ export const lt: Traduction = {
     blockedLine: 'Užblokuota: {nom}. Žinutės paslėptos.',
     unblock: 'Atblokuoti',
     chatPlaceholder: 'Žinutė…',
+    chatAria: 'Pokalbio žinutė',
     chatSend: 'Siųsti',
     waitingOpponent: 'Laukiama varžovo…',
     waitingOpponentHint: 'Pasidalyk šio puslapio adresu. Partija prasidės, kai tik kas nors ateis.',
     copyLink: 'Kopijuoti nuorodą',
     coachPanel: 'Treneris',
+    aboutMove: 'Apie {coup} ·',
   },
 
   appariement: {
@@ -399,6 +412,18 @@ export const lt: Traduction = {
     allUpToDate: 'Viskas atlikta',
     allUpToDateDetail: 'Iššūkis išspręstas, jokia partija nelaukia. Lieka žaidimo malonumas.',
     playAGame: 'Žaisti partiją',
+  },
+
+  local: {
+    flipBoard: 'Pasukti lentą',
+    undoLast: 'Atšaukti paskutinį ėjimą',
+    gameOver: 'Partija baigta',
+    boardTurning: 'Ėjimas atliktas: lenta sukasi…',
+    turnTo: 'Ėjimas: {couleur}',
+    toMove: 'Prie ėjimo',
+    autoFlip: 'Automatinis sukimas',
+    autoFlipHint:
+      'Lenta pasisuka po kiekvieno ėjimo, kad kiekvienas ją matytų iš savo pusės. Ji palaukia sekundę, kad ėjimas spėtų pasimatyti. Patogu, kai telefonas guli tarp jūsų.',
   },
 
   myGames: {
@@ -595,6 +620,7 @@ export const lt: Traduction = {
     chapters: 'Skyriai',
     start: 'Pradėti',
     resume: 'Tęsti',
+    nextLesson: 'Kita pamoka',
     correct: 'Teisingai!',
     levels: {
       beginner: 'Pradedantysis',
@@ -718,6 +744,7 @@ export const lt: Traduction = {
   },
 
   principles: {
+    opening: 'Debiutas',
     allPhases: 'Viskas',
   },
 
@@ -729,9 +756,11 @@ export const lt: Traduction = {
 
   listen: {
     title: 'Klausytis programos',
+    nextLesson: 'Kita pamoka',
   },
 
   puzzles: {
+    solutionSpoken: 'Sprendimas: {coup}',
     title: 'Uždaviniai',
     streakChip: 'serija: {n}',
     whiteToPlay: 'Baltųjų ėjimas',
@@ -741,18 +770,33 @@ export const lt: Traduction = {
     themes: 'Temos',
     streak: 'Serija',
     loadFailed: 'Nepavyko įkelti uždavinio.',
+    unusable: 'Šis uždavinys netinkamas',
+    unusableHint: 'Uždavinio pozicija neatitinka sprendimo. Kitas bus tvarkingas.',
     noneAvailable: 'Uždavinių nėra',
+    emptyBase: 'Uždaviniai netrukus grįš. Bandyk po akimirkos.',
     serviceDown: 'Uždavinių paslauga nepasiekiama.',
+    spokenWhite: 'Baltųjų ėjimas. Rask geriausią ėjimą.',
+    spokenBlack: 'Juodųjų ėjimas. Rask geriausią ėjimą.',
     onlyOne: 'Rask geriausią ėjimą. Jis tik vienas.',
+    findBest: '— rask geriausią ėjimą',
     notIt: 'Ne tas. Bandyk dar kartą.',
     solutionIs: 'Sprendimas:',
     dailyDone: 'Dienos iššūkis įveiktas!',
     dailyAlreadyDone: 'šiandien jau atlikta',
+    dailyOnlyOne: 'viena pozicija',
     timedRun: 'Laikui',
     solvedTitle: 'Išspręsta!',
+    solvedDaily:
+      'Tai buvo dienos pozicija, vienoda visiems tavo lygio žaidėjams. Kita pasirodys vidurnaktį.',
     solvedFirstTry: 'Iš pirmo karto. Būtent tai ir reikėjo pamatyti.',
+    solvedAfterTries:
+      'Puikiai sužaista. Išspręsk dar vieną ta pačia tema, kad motyvas įsitvirtintų.',
     failedTitle: 'Pro šalį',
     shouldHavePlayed: 'Teisingas ėjimas buvo',
+    replayRevealed:
+      'Sužaisk poziciją dar kartą: atlikdami ėjimą motyvą imame atpažinti iš pirmo žvilgsnio.',
+    replayOrReveal:
+      'Sužaisk poziciją dar kartą arba paprašyk sprendimo: atlikdami ėjimą motyvą imame atpažinti iš pirmo žvilgsnio.',
     whatToSee: 'Ką reikėjo pamatyti',
     puzzleRating: 'Uždavinių reitingas: {cote}',
     skip: 'Praleisti',
@@ -760,12 +804,35 @@ export const lt: Traduction = {
     myQuests: 'Mano misijos',
     leaveDaily: 'Kiti uždaviniai',
     seeCategory: 'Rodyti kategoriją',
+    accountHint:
+      'Susikurk paskyrą, kad matytum uždavinių reitingą ir nekartotum tų pačių pozicijų.',
+    themeNames: {
+      all: 'Visi',
+      fork: 'Šakutė',
+      pin: 'Surišimas',
+      skewer: 'Iešmas',
+      discoveredAttack: 'Atidengtas puolimas',
+      hangingPiece: 'Neapginta figūra',
+      mateIn1: 'Matas 1 ėjimu',
+      mateIn2: 'Matas 2 ėjimais',
+      backRankMate: 'Matas paskutinėje eilėje',
+      sacrifice: 'Auka',
+      promotion: 'Pėstininko virtimas',
+      zugzwang: 'Cugcvangas',
+      trappedPiece: 'Pagauta figūra',
+      quietMove: 'Tylus ėjimas',
+    },
     dailyPuzzle: 'Dienos uždavinys',
   },
 
   session: {
     title: 'Treniruočių partija',
+    beforeStarting: 'Prieš pradedant',
     commentEachMove: 'Komentuoti kiekvieną ėjimą',
+  },
+
+  coach: {
+    opening: 'Debiutas',
   },
 
   revoir: {
@@ -776,7 +843,11 @@ export const lt: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Klaidos: {n} iš {max}',
+    errorsOfOne: 'Klaidos: {n} iš {max}',
     title: 'Laikui',
+    whiteToPlay: 'Baltųjų ėjimas: rask jį greitai.',
+    blackToPlay: 'Juodųjų ėjimas: rask jį greitai.',
     hint: 'Uždavinys po uždavinio, vis sunkesni. Trys klaidos, ir viskas.',
     threeMinutes: '3 minutės',
     threeMinutesHint: 'Įtempčiausias. Nustoji skaičiuoti ir imi atpažinti.',
@@ -790,6 +861,10 @@ export const lt: Traduction = {
       'Uždaviniai moko rasti, o šis bėgimas – atpažinti. Greitose partijose to labiausiai trūksta.',
     backToPuzzles: 'Atgal prie uždavinių',
     solvedCount: 'išspręsti uždaviniai',
+    solvedOne: 'uždavinys išspręstas',
+    recordIs: 'Tavo rekordas:',
+    puzzlesWord: 'uždaviniai.',
+    solvedWord: 'išspręsta',
     newRecord: 'Naujas rekordas',
     recordStays: 'Tavo rekordas tebėra {n}.',
     playAgain: 'Žaisti dar kartą',
@@ -799,19 +874,40 @@ export const lt: Traduction = {
 
   correspondence: {
     daysLeft: 'liko dienų: {n}',
+    dayLeftOne: 'liko {n} diena',
     title: 'Korespondenciniai',
     hint: 'Ėjimas, kai gali. Niekas nelaukia prie ekrano.',
     needsAccount: 'Korespondenciniam žaidimui reikia paskyros',
+    needsAccountHint: 'Savaites trunkanti partija turi tave rasti kiekvieną kartą.',
+    moveRefused: 'Ėjimas atmestas.',
     noGame: 'Partijų nėra. Pradėk su kuo nors iš kontaktų.',
     newGame: 'Nauja partija',
+    newGameHint: 'Ji pradedama žaidimo ekrane pasirinkus laiką dienomis.',
     playSomeone: 'Žaisti su kuo nors',
     yourTurnIn: 'Tavo ėjimas: {temps}',
     waiting: 'Laukiama',
+    finished: 'baigta · {resultat}',
+    yourTurnShort: 'tavo ėjimas · {temps}',
+    waitingShort: 'laukiama',
     overdue: 'terminas praėjo',
     hoursLeft: 'liko {n} val.',
     resignConfirm: 'Pasiduoti šioje partijoje?',
+    pickAGame: 'Pasirink partiją kairėje arba pradėk naują su kuo nors iš sąrašo.',
     versus: 'varžovas: {nom}',
+    youPlayDay: '· tavo spalva: {couleur} · dienos ėjimui: {n}',
+    youPlayDays: '· tavo spalva: {couleur} · dienos ėjimui: {n}',
     gameOver: 'Partija baigta: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Užrašytų ėjimų nėra.',
+    noMoveHint: 'Prijunk elektroninę lentą, ir partija užsirašys savaime.',
+    intro:
+      'Padėk įrenginį tarp žaidėjų. Kiekvienas po ėjimo paliečia savo pusę, kaip mechaniniame laikrodyje. Su elektronine lenta nieko liesti nereikia: ji mato ėjimą, perjungia laikrodį ir užrašo partiją.',
+    start: 'Pradėti: baltųjų ėjimas',
+    startHint: 'Pirmas palietimas paleidžia baltųjų laikrodį neatimdamas laiko.',
+    analyse: 'Analizuoti partiją',
+    asSeenByBoard: 'Partija, kaip ją matė lenta',
   },
 
   savedAnalyses: {
@@ -1305,11 +1401,39 @@ export const lt: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Žingsnis {n} / {total}',
+    wrongMove: 'Tai ne tas ėjimas. Bandyk dar kartą.',
+    cannotShow: 'Ėjimo čia parodyti negalima.',
+    notFound: 'Pamoka nerasta',
+    notFoundHint: 'Tokios pamokos nėra arba ji pervadinta.',
+    backToCurriculum: 'Atgal į programą',
+    yourTurn: 'Tavo ėjimas.',
     coach: 'Treneris',
     muteCoach: 'Nutildyti trenerį',
     unmuteCoach: 'Įjungti trenerio balsą',
+    replay: 'Klausyti dar kartą',
     previous: 'Ankstesnis',
+    nextLesson: 'Kita pamoka',
+    replayStep: 'Kartoti žingsnį',
+    trapBrief: 'Prieš pradedant',
+    trapOpening: 'Debiutas',
+    trapSide: 'Tu žaidi',
+    trapSideWhite: 'Tu žaidi baltaisiais',
+    trapSideBlack: 'Tu žaidi juodaisiais',
+    trapRisk: 'Jei varžovas neužkimba',
+    trapTheme: 'Motyvas',
+    trapLength: '{minutes} min. · žingsniai: {steps}',
+    trapDiscover: 'Susipažinti',
+    trapDiscoverHint: 'treneris paaiškina kiekvieną ėjimą',
     trapResume: 'Tęsti',
+    trapResumeHint: 'esi {n} žingsnyje',
+    trapRevise: 'Kartoti',
+    trapReviseHint: 'sužaisti variantą be pagalbos',
+    trapVerified: 'Variantas patikrintas ėjimas po ėjimo',
+    trapBackToBrief: 'Atgal į aprašymą',
+    revisionBadge: 'Kartojimas',
+    revisionSilent: 'Treneris tyli. Sužaisk variantą atmintinai.',
+    revisionWatch: 'Žiūrėk: šis ėjimas atliekamas pats.',
   },
 
   lessonExtra: {
@@ -1318,8 +1442,34 @@ export const lt: Traduction = {
 
   draw: {
     title: 'Burtai',
+    intro:
+      'Partijos spalvos, rato poros, eilės tvarka. Burtai, kuriuos visi mato ir niekas neginčija.',
+    what: 'Ką traukti',
+    colours: 'Spalvos',
+    pairs: 'Poros',
+    firstPlayer: 'Pirmas žaidėjas',
+    secondPlayer: 'Antras žaidėjas',
+    player1: '1 žaidėjas',
+    player2: '2 žaidėjas',
+    drawAgain: 'Traukti dar kartą',
     white: 'Baltieji',
     black: 'Juodieji',
+    hasColour: 'spalva: {couleur}',
+    playersCount: 'žaidėjai: {n}',
+    onePlayer: 'žaidėjai: {n}',
+    table: '{n} lenta',
+    sitsOut: 'šį ratą ilsisi.',
+    drawOrder: 'Traukti eilės tvarką',
+    order: 'Eilės tvarka',
+    drawColours: 'Traukti spalvas',
+    result: 'Burtų rezultatas',
+    playersOnePerLine: 'Žaidėjai, po vieną eilutėje',
+    noName: 'Vardų dar nėra.',
+    oddNumber: '— nelyginis skaičius: kažkas ilsėsis.',
+    redoPairs: 'Sudaryti poras iš naujo',
+    makePairs: 'Sudaryti poras',
+    tables: 'Lentos',
+    reshuffle: 'Maišyti dar kartą',
   },
 
   arena: {
@@ -1387,14 +1537,32 @@ export const lt: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'laisva vieta',
+    versusWord: 'prieš',
     yourFriend: 'tavo draugas',
     join: 'prisijungti',
+    spectators: 'žiūrovai: {n}',
+    spectatorsOne: 'žiūrovai: {n}',
+    secondsAgo: 'prieš {n} s',
+    minutesAgo: 'prieš {n} min.',
     intro: 'Vykstančios partijos, varžovo ieškančios partijos ir draugų žaidimai su kompiuteriu.',
+    backToLiveOne: 'Grįžti į tiesioginę: atsilikimas ėjimais: {n}',
+    backToLiveMany: 'Grįžti į tiesioginę: atsilikimas ėjimais: {n}',
+    noEval: 'Kol žaidžiama, įvertinimas nerodomas: {raison} Apžvalga bus pabaigoje.',
+    noEvalReason: 'taip būtų galima pašnibždėti ėjimą pokalbyje.',
     serverDown: 'Žaidimo serveris nepasiekiamas',
+    serverDownHint: 'Neįmanoma sužinoti, kas žaidžia. Patikrink, ar veikia partijų serveris.',
     noFriendPlaying: 'Nė vienas draugas dabar nežaidžia',
+    noFriendPlayingHint:
+      'Kai tik draugas pradės partiją, ji pasirodys čia ir galėsi ją stebėti ėjimas po ėjimo.',
     seeAllGames: 'Žiūrėti visas partijas',
     nobodyPlaying: 'Dabar niekas nežaidžia',
+    nobodyPlayingHint:
+      'Prasidėjusios partijos pasirodys čia ir galėsi jas stebėti ėjimas po ėjimo.',
+    freeSeat: ' · laisva vieta',
     rated: ' · reitinginė',
+    notPlaying: '{pseudo} dabar nežaidžia',
+    youAreWatching: 'Stebi partiją:',
     seeWhoPlays: 'Žiūrėti, kas žaidžia',
   },
 
@@ -1464,6 +1632,34 @@ export const lt: Traduction = {
   api: {
     passwordTooShort: 'Slaptažodis per trumpas (bent 8 ženklai).',
     illegalMove: 'Neleistinas ėjimas.',
+    noPuzzle: 'Uždaviniai netrukus grįš. Bandyk po akimirkos.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Neapginta figūra',
+    },
+    fork: {
+      name: 'Šakutė',
+    },
+    pin: {
+      name: 'Surišimas',
+    },
+    skewer: {
+      name: 'Iešmas',
+    },
+    backRankMate: {
+      name: 'Matas paskutinėje eilėje',
+    },
+    sacrifice: {
+      name: 'Auka',
+    },
+    promotion: {
+      name: 'Pėstininko virtimas',
+    },
+    zugzwang: {
+      name: 'Cugcvangas',
+    },
   },
 
   niveaux: {
@@ -1476,6 +1672,14 @@ export const lt: Traduction = {
   arbitrage: {
     paceRapid: 'Greitieji',
     paceBlitz: 'Žaibo',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Pagauta figūra',
+      },
+    },
   },
 
   meta: {
@@ -1514,6 +1718,7 @@ export const lt: Traduction = {
     tournaments: 'Turnyrai',
     computerTournament: 'Turnyras su kompiuteriu',
     vision: 'Lentos matymas',
+    lessonNotFound: 'Pamoka nerasta',
   },
 
   bits: {
@@ -1601,6 +1806,7 @@ export const lt: Traduction = {
     statusResign: 'Pasidavimas',
     statusTimeout: 'Baigėsi laikas',
     statusStalemate: 'Patas',
+    filterAll: 'Visi',
     filterOnline: 'Prisijungę',
     online: 'prisijungęs',
     gamesCount: 'Partijos: {n}',

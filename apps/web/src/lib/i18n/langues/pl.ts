@@ -305,14 +305,22 @@ export const pl: Traduction = {
   live: {
     errors: {
       tooFast: 'Za dużo działań naraz. Poczekaj chwilę.',
+      missingSlug: 'Brak identyfikatora partii.',
       linkUsed: 'Ten link należy do zakończonej partii. Utwórz nową.',
+      serverFull: 'Serwer obsługuje już tyle partii, ile może. Spróbuj za chwilę.',
+      tooManyRooms: 'Masz już za dużo otwartych partii. Zakończ jedną, zanim utworzysz nową.',
+      notAPlayer: 'Nie grasz w tej partii.',
+      notPlaying: 'Partia nie jest w toku.',
       notYourTurn: 'To nie twój ruch.',
       flagged: 'Czas minął.',
       illegal: 'Niedozwolony ruch.',
       unknown: 'Serwer odrzucił żądanie.',
     },
     connecting: 'Łączenie z partią…',
+    gameLabel: 'Partia {slug}',
     serverDown: 'Serwer gry nieosiągalny',
+    serverDownHint:
+      'Usługa na żywo nie odpowiada. Zagraj tymczasem z komputerem: to działa w całości w przeglądarce.',
     reconnecting:
       'Utracono połączenie, łączymy ponownie. Twoje miejsce czeka: przegrasz tylko, gdy rywal czeka, i nie przed połową czasu.',
     waitingPlayer: 'Oczekiwanie…',
@@ -329,7 +337,10 @@ export const pl: Traduction = {
     drawOffered: 'Rywal proponuje remis.',
     drawOfferedHint: 'Przyjmij lub odrzuć poniżej.',
     chat: 'Czat',
+    chatDialog: 'Czat partii',
+    chatClose: 'Zamknij czat',
     chatEmpty: 'Przywitaj się z rywalem.',
+    messageActions: 'Zgłoś lub zablokuj: {nom}',
     report: 'Zgłoś',
     reported: 'Zgłoszono',
     block: 'Zablokuj: {nom}',
@@ -339,12 +350,14 @@ export const pl: Traduction = {
     blockedLine: 'Blokada: {nom}. Wiadomości są ukryte.',
     unblock: 'Odblokuj',
     chatPlaceholder: 'Wiadomość…',
+    chatAria: 'Wiadomość na czacie',
     chatSend: 'Wyślij',
     waitingOpponent: 'Czekamy na rywala…',
     waitingOpponentHint:
       'Udostępnij adres tej strony. Partia zacznie się, gdy tylko rywal dołączy.',
     copyLink: 'Skopiuj link',
     coachPanel: 'Trener',
+    aboutMove: 'O ruchu {coup} ·',
   },
 
   appariement: {
@@ -432,6 +445,18 @@ export const pl: Traduction = {
     allUpToDate: 'Wszystko zrobione',
     allUpToDateDetail: 'Zadanie rozwiązane, żadna partia nie czeka. Zostaje przyjemność z gry.',
     playAGame: 'Zagraj partię',
+  },
+
+  local: {
+    flipBoard: 'Obróć szachownicę',
+    undoLast: 'Cofnij ostatni ruch',
+    gameOver: 'Koniec partii',
+    boardTurning: 'Ruch wykonany: szachownica się obraca…',
+    turnTo: 'Ruch: {couleur}',
+    toMove: 'Na ruchu',
+    autoFlip: 'Obrót automatyczny',
+    autoFlipHint:
+      'Szachownica obraca się po każdym ruchu, by każdy widział ją ze swojej strony. Czeka sekundę, żeby zdążyć zobaczyć ruch. Wygodne, gdy telefon leży między wami.',
   },
 
   myGames: {
@@ -807,6 +832,7 @@ export const pl: Traduction = {
   },
 
   principles: {
+    opening: 'Otwarcie',
     allPhases: 'Wszystko',
   },
 
@@ -823,6 +849,7 @@ export const pl: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'Rozwiązanie to {coup}',
     title: 'Zadania',
     streakChip: 'seria: {n}',
     subtitle: 'Sześć milionów pozycji taktycznych, według tematu i poziomu.',
@@ -840,18 +867,32 @@ export const pl: Traduction = {
     allThemes: 'Wszystkie tematy',
     streak: 'Seria',
     loadFailed: 'Nie udało się wczytać zadania.',
+    unusable: 'To zadanie jest wadliwe',
+    unusableHint: 'Pozycja w tym zadaniu nie pasuje do rozwiązania. Następne będzie dobre.',
     noneAvailable: 'Brak dostępnych zadań',
+    emptyBase: 'Zadania wkrótce wrócą. Spróbuj za chwilę.',
     serviceDown: 'Usługa zadań jest niedostępna.',
+    spokenWhite: 'Ruch białych. Znajdź najlepszy ruch.',
+    spokenBlack: 'Ruch czarnych. Znajdź najlepszy ruch.',
     onlyOne: 'Znajdź najlepszy ruch. Jest tylko jeden.',
+    findBest: '— znajdź najlepszy ruch',
     notIt: 'To nie ten. Spróbuj jeszcze raz.',
     solutionIs: 'Rozwiązanie:',
     dailyDone: 'Wyzwanie dnia wykonane!',
     dailyAlreadyDone: 'dziś już zrobione',
+    dailyOnlyOne: 'jedna pozycja',
     timedRun: 'Na czas',
     solvedTitle: 'Rozwiązane!',
+    solvedDaily:
+      'To była pozycja dnia, ta sama dla wszystkich na twoim poziomie. Następna pojawi się o północy.',
     solvedFirstTry: 'Za pierwszym razem. Dokładnie to trzeba było zobaczyć.',
+    solvedAfterTries: 'Dobra gra. Zrób jeszcze jedno na ten sam temat, by utrwalić motyw.',
     failedTitle: 'Pudło',
     shouldHavePlayed: 'Właściwy ruch to',
+    replayRevealed:
+      'Zagraj pozycję jeszcze raz: wykonując ruch samodzielnie, zaczniesz rozpoznawać motyw od razu.',
+    replayOrReveal:
+      'Zagraj pozycję jeszcze raz albo poproś o rozwiązanie: wykonując ruch samodzielnie, zaczniesz rozpoznawać motyw.',
     whatToSee: 'Co trzeba było zobaczyć',
     puzzleRating: 'Ranking zadań: {cote}',
     skip: 'Pomiń',
@@ -859,12 +900,34 @@ export const pl: Traduction = {
     myQuests: 'Moje misje',
     leaveDaily: 'Inne zadania',
     seeCategory: 'Pokaż kategorię',
+    accountHint: 'Utwórz konto, by śledzić ranking zadań i nie widzieć ciągle tych samych pozycji.',
+    themeNames: {
+      all: 'Wszystkie',
+      fork: 'Widełki',
+      pin: 'Związanie',
+      skewer: 'Rożen',
+      discoveredAttack: 'Atak z odsłony',
+      hangingPiece: 'Wisząca figura',
+      mateIn1: 'Mat w 1',
+      mateIn2: 'Mat w 2',
+      backRankMate: 'Mat na ostatniej linii',
+      sacrifice: 'Poświęcenie',
+      promotion: 'Promocja',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Złapana figura',
+      quietMove: 'Cichy ruch',
+    },
     dailyPuzzle: 'Zadanie dnia',
   },
 
   session: {
     title: 'Partia treningowa',
+    beforeStarting: 'Zanim zaczniesz',
     commentEachMove: 'Komentuj każdy ruch',
+  },
+
+  coach: {
+    opening: 'Otwarcie',
   },
 
   revoir: {
@@ -875,7 +938,11 @@ export const pl: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Błędy: {n} z {max}',
+    errorsOfOne: 'Błędy: {n} z {max}',
     title: 'Na czas',
+    whiteToPlay: 'Ruch białych: znajdź ruch, szybko.',
+    blackToPlay: 'Ruch czarnych: znajdź ruch, szybko.',
     hint: 'Zadanie za zadaniem, coraz trudniejsze. Trzy błędy i koniec.',
     threeMinutes: '3 minuty',
     threeMinutesHint: 'Najbardziej intensywny. Przestajesz liczyć, zaczynasz rozpoznawać.',
@@ -889,6 +956,10 @@ export const pl: Traduction = {
       'Zadania uczą znajdować, ten bieg uczy rozpoznawać. Tego najbardziej brakuje w szybkich partiach.',
     backToPuzzles: 'Wróć do zadań',
     solvedCount: 'rozwiązanych zadań',
+    solvedOne: 'zadanie rozwiązane',
+    recordIs: 'Twój rekord:',
+    puzzlesWord: 'zadań.',
+    solvedWord: 'rozwiązane',
     newRecord: 'Nowy rekord',
     recordStays: 'Twój rekord to nadal {n}.',
     playAgain: 'Zagraj ponownie',
@@ -898,19 +969,40 @@ export const pl: Traduction = {
 
   correspondence: {
     daysLeft: 'pozostało dni: {n}',
+    dayLeftOne: 'został {n} dzień',
     title: 'Korespondencyjne',
     hint: 'Ruch, kiedy możesz. Nikt nie czeka przed ekranem.',
     needsAccount: 'Gra korespondencyjna wymaga konta',
+    needsAccountHint: 'Partia trwająca tygodnie musi cię odnaleźć przy każdym wejściu.',
+    moveRefused: 'Ruch odrzucony.',
     noGame: 'Brak partii. Zacznij z kimś z kontaktów.',
     newGame: 'Nowa partia',
+    newGameHint: 'Zaczyna się na ekranie gry, po wybraniu tempa w dniach.',
     playSomeone: 'Zagraj z kimś',
     yourTurnIn: 'Twój ruch: {temps}',
     waiting: 'Oczekiwanie',
+    finished: 'zakończona · {resultat}',
+    yourTurnShort: 'twój ruch · {temps}',
+    waitingShort: 'oczekuje',
     overdue: 'po terminie',
     hoursLeft: 'pozostało {n} godz.',
     resignConfirm: 'Poddać tę partię?',
+    pickAGame: 'Wybierz partię po lewej albo zacznij nową z kimś z listy.',
     versus: 'przeciwnik: {nom}',
+    youPlayDay: '· twój kolor: {couleur} · dni na ruch: {n}',
+    youPlayDays: '· twój kolor: {couleur} · dni na ruch: {n}',
     gameOver: 'Koniec partii: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Brak zapisanych ruchów.',
+    noMoveHint: 'Połącz szachownicę elektroniczną, a partia zapisze się sama.',
+    intro:
+      'Połóż urządzenie między graczami. Każdy po ruchu dotyka swojej strony, jak na zegarze mechanicznym. Z szachownicą elektroniczną nie trzeba niczego dotykać: widzi ruch, przełącza zegar i zapisuje partię.',
+    start: 'Start: ruch białych',
+    startHint: 'Pierwsze dotknięcie uruchamia zegar białych, nie odejmując czasu.',
+    analyse: 'Analizuj partię',
+    asSeenByBoard: 'Partia widziana przez szachownicę',
   },
 
   savedAnalyses: {
@@ -1424,12 +1516,39 @@ export const pl: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Krok {n} / {total}',
+    wrongMove: 'To nie ten ruch. Spróbuj jeszcze raz.',
+    cannotShow: 'Nie można tu pokazać tego ruchu.',
+    notFound: 'Nie znaleziono lekcji',
+    notFoundHint: 'Ta lekcja nie istnieje albo zmieniła nazwę.',
+    backToCurriculum: 'Wróć do programu',
+    yourTurn: 'Twój ruch.',
     coach: 'Trener',
     muteCoach: 'Wycisz trenera',
     unmuteCoach: 'Włącz głos trenera',
+    replay: 'Posłuchaj jeszcze raz',
     previous: 'Poprzedni',
     nextLesson: 'Następna lekcja',
+    replayStep: 'Powtórz ten krok',
+    trapBrief: 'Zanim zaczniesz',
+    trapOpening: 'Otwarcie',
+    trapSide: 'Grasz',
+    trapSideWhite: 'Grasz białymi',
+    trapSideBlack: 'Grasz czarnymi',
+    trapRisk: 'Jeśli przeciwnik się nie złapie',
+    trapTheme: 'Motyw',
+    trapLength: '{minutes} min · kroki: {steps}',
+    trapDiscover: 'Poznaj',
+    trapDiscoverHint: 'trener wyjaśnia każdy ruch',
     trapResume: 'Wznów',
+    trapResumeHint: 'jesteś na kroku {n}',
+    trapRevise: 'Powtórz',
+    trapReviseHint: 'zagraj wariant bez pomocy',
+    trapVerified: 'Wariant sprawdzony ruch po ruchu',
+    trapBackToBrief: 'Wróć do opisu',
+    revisionBadge: 'Powtórka',
+    revisionSilent: 'Trener milczy. Zagraj wariant z pamięci.',
+    revisionWatch: 'Patrz: ten ruch wykona się sam.',
   },
 
   lessonExtra: {
@@ -1439,8 +1558,34 @@ export const pl: Traduction = {
 
   draw: {
     title: 'Losowanie',
+    intro:
+      'Kolory w partii, pary rundy, kolejność. Losowanie, które wszyscy widzą i nikt nie podważa.',
+    what: 'Co losować',
+    colours: 'Kolory',
+    pairs: 'Pary',
+    firstPlayer: 'Pierwszy gracz',
+    secondPlayer: 'Drugi gracz',
+    player1: 'Gracz 1',
+    player2: 'Gracz 2',
+    drawAgain: 'Losuj ponownie',
     white: 'Białe',
     black: 'Czarne',
+    hasColour: 'kolor: {couleur}',
+    playersCount: 'gracze: {n}',
+    onePlayer: 'gracze: {n}',
+    table: 'Szachownica {n}',
+    sitsOut: 'pauzuje w tej rundzie.',
+    drawOrder: 'Losuj kolejność',
+    order: 'Kolejność',
+    drawColours: 'Losuj kolory',
+    result: 'Wynik losowania',
+    playersOnePerLine: 'Gracze, po jednym w wierszu',
+    noName: 'Nie ma jeszcze imion.',
+    oddNumber: '— liczba nieparzysta: ktoś pauzuje.',
+    redoPairs: 'Ułóż pary ponownie',
+    makePairs: 'Ułóż pary',
+    tables: 'Szachownice',
+    reshuffle: 'Potasuj ponownie',
   },
 
   arena: {
@@ -1508,14 +1653,32 @@ export const pl: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'wolne miejsce',
+    versusWord: 'przeciw',
     yourFriend: 'twój znajomy',
     join: 'dołącz',
+    spectators: 'oglądający: {n}',
+    spectatorsOne: 'oglądający: {n}',
+    secondsAgo: '{n} s temu',
+    minutesAgo: '{n} min temu',
     intro: 'Trwające partie, partie szukające przeciwnika i gry znajomych z komputerem.',
+    backToLiveOne: 'Wróć na żywo: opóźnienie w ruchach: {n}',
+    backToLiveMany: 'Wróć na żywo: opóźnienie w ruchach: {n}',
+    noEval: 'Podczas gry nie pokazujemy oceny: {raison} Podsumowanie pojawi się na końcu.',
+    noEvalReason: 'można by w ten sposób podpowiedzieć ruch na czacie.',
     serverDown: 'Serwer gry nieosiągalny',
+    serverDownHint: 'Nie wiadomo, kto gra. Sprawdź, czy serwer partii działa.',
     noFriendPlaying: 'Nikt ze znajomych teraz nie gra',
+    noFriendPlayingHint:
+      'Gdy ktoś zacznie partię, pojawi się tutaj i będzie można śledzić ją ruch po ruchu.',
     seeAllGames: 'Zobacz wszystkie partie',
     nobodyPlaying: 'Nikt teraz nie gra',
+    nobodyPlayingHint:
+      'Rozpoczęte partie pojawią się tutaj i będzie można śledzić je ruch po ruchu.',
+    freeSeat: ' · wolne miejsce',
     rated: ' · rankingowa',
+    notPlaying: '{pseudo} teraz nie gra',
+    youAreWatching: 'Oglądasz partię:',
     seeWhoPlays: 'Zobacz, kto gra',
   },
 
@@ -1586,6 +1749,34 @@ export const pl: Traduction = {
   api: {
     passwordTooShort: 'Hasło za krótkie (minimum 8 znaków).',
     illegalMove: 'Niedozwolony ruch.',
+    noPuzzle: 'Zadania wkrótce wrócą. Spróbuj za chwilę.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Wisząca figura',
+    },
+    fork: {
+      name: 'Widełki',
+    },
+    pin: {
+      name: 'Związanie',
+    },
+    skewer: {
+      name: 'Rożen',
+    },
+    backRankMate: {
+      name: 'Mat na ostatniej linii',
+    },
+    sacrifice: {
+      name: 'Poświęcenie',
+    },
+    promotion: {
+      name: 'Promocja',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   qualites: {
@@ -1627,6 +1818,14 @@ export const pl: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Złapana figura',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Aplikacja na Androida',
     installDesktop: 'Zainstaluj na komputerze',
@@ -1663,6 +1862,7 @@ export const pl: Traduction = {
     tournaments: 'Turnieje',
     computerTournament: 'Turniej z komputerem',
     vision: 'Wzrok szachisty',
+    lessonNotFound: 'Nie znaleziono lekcji',
   },
 
   crash: {
@@ -1753,6 +1953,7 @@ export const pl: Traduction = {
     statusResign: 'Poddanie',
     statusTimeout: 'Koniec czasu',
     statusStalemate: 'Pat',
+    filterAll: 'Wszystkie',
     filterOnline: 'Online',
     online: 'online',
     gamesCount: 'Partie: {n}',

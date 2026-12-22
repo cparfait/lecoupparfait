@@ -278,14 +278,22 @@ export const ca: Traduction = {
   live: {
     errors: {
       tooFast: 'Massa accions alhora. Espera un moment.',
+      missingSlug: "Falta l'identificador de la partida.",
       linkUsed: "Aquest enllaç és d'una partida acabada. Crea'n una altra.",
+      serverFull: "El servidor ja acull totes les partides que pot. Prova-ho d'aquí a un moment.",
+      tooManyRooms: "Ja tens massa partides obertes. Acaba'n una abans de crear-ne una altra.",
+      notAPlayer: 'No jugues en aquesta partida.',
+      notPlaying: 'La partida no està en curs.',
       notYourTurn: 'No és el teu torn.',
       flagged: "S'ha acabat el temps.",
       illegal: 'Jugada il·legal.',
       unknown: 'El servidor ha rebutjat la petició.',
     },
     connecting: 'Connectant amb la partida…',
+    gameLabel: 'Partida {slug}',
     serverDown: 'Servidor de joc inaccessible',
+    serverDownHint:
+      "El servei en directe no respon. Mentrestant juga contra l'ordinador: funciona tot al navegador.",
     reconnecting:
       'Connexió perduda, reconnectant. Et guardem el lloc: només perds si el rival espera, i mai abans de la meitat del temps.',
     waitingPlayer: 'Esperant…',
@@ -302,7 +310,10 @@ export const ca: Traduction = {
     drawOffered: 'El rival ofereix taules.',
     drawOfferedHint: 'Accepta o rebutja a sota.',
     chat: 'Xat',
+    chatDialog: 'Xat de la partida',
+    chatClose: 'Tanca el xat',
     chatEmpty: 'Saluda el teu rival.',
+    messageActions: 'Denuncia o bloqueja {nom}',
     report: 'Denuncia',
     reported: 'Denunciat',
     block: 'Bloqueja {nom}',
@@ -312,11 +323,13 @@ export const ca: Traduction = {
     blockedLine: 'Has bloquejat {nom}: els missatges estan amagats.',
     unblock: 'Desbloqueja',
     chatPlaceholder: 'Missatge…',
+    chatAria: 'Missatge del xat',
     chatSend: 'Enviar',
     waitingOpponent: 'Esperant el rival…',
     waitingOpponentHint: "Comparteix l'adreça d'aquesta pàgina. La partida comença quan arribi.",
     copyLink: "Copia l'enllaç",
     coachPanel: "L'entrenador",
+    aboutMove: 'Sobre {coup} ·',
   },
 
   appariement: {
@@ -405,6 +418,18 @@ export const ca: Traduction = {
     allUpToDate: 'Tot al dia',
     allUpToDateDetail: 'El repte està resolt i cap partida no espera. Queda el plaer de jugar.',
     playAGame: 'Jugar una partida',
+  },
+
+  local: {
+    flipBoard: 'Gira el tauler',
+    undoLast: "Desfés l'última jugada",
+    gameOver: 'Partida acabada',
+    boardTurning: 'Jugada feta: el tauler gira…',
+    turnTo: 'Torn: {couleur}',
+    toMove: 'Li toca',
+    autoFlip: 'Gir automàtic',
+    autoFlipHint:
+      "El tauler gira després de cada jugada perquè cadascú el vegi des del seu costat. S'espera un segon, el temps de veure la jugada. Pràctic amb un telèfon entre tots dos.",
   },
 
   myGames: {
@@ -604,6 +629,7 @@ export const ca: Traduction = {
     chapters: 'Capítols',
     start: 'Començar',
     resume: 'Reprendre',
+    nextLesson: 'Lliçó següent',
     correct: 'Correcte!',
     levels: {
       beginner: 'Principiant',
@@ -729,6 +755,7 @@ export const ca: Traduction = {
   },
 
   principles: {
+    opening: 'Obertura',
     allPhases: 'Tot',
   },
 
@@ -740,9 +767,11 @@ export const ca: Traduction = {
 
   listen: {
     title: 'Escoltar el programa',
+    nextLesson: 'Lliçó següent',
   },
 
   puzzles: {
+    solutionSpoken: 'La solució és {coup}',
     title: 'Problemes',
     streakChip: 'ratxa de {n}',
     whiteToPlay: 'Juguen blanques',
@@ -752,18 +781,32 @@ export const ca: Traduction = {
     themes: 'Temes',
     streak: 'Ratxa',
     loadFailed: "No s'ha pogut carregar cap problema.",
+    unusable: 'Aquest problema no serveix',
+    unusableHint: "La posició d'aquest problema no coincideix amb la solució. El següent anirà bé.",
     noneAvailable: 'No hi ha cap problema disponible',
+    emptyBase: "Els problemes tornaran aviat. Torna-ho a provar d'aquí a un moment.",
     serviceDown: 'El servei de problemes no respon.',
+    spokenWhite: 'Juguen blanques. Troba la millor jugada.',
+    spokenBlack: 'Juguen negres. Troba la millor jugada.',
     onlyOne: "Troba la millor jugada. Només n'hi ha una.",
+    findBest: '— troba la millor jugada',
     notIt: 'No és aquesta. Torna-ho a provar.',
     solutionIs: 'Solució:',
     dailyDone: 'Repte del dia superat!',
     dailyAlreadyDone: 'ja fet avui',
+    dailyOnlyOne: 'una sola posició',
     timedRun: 'Contrarellotge',
     solvedTitle: 'Resolt!',
+    solvedDaily:
+      'Era la posició del dia, la mateixa per a tothom del teu nivell. La següent arriba a mitjanit.',
     solvedFirstTry: 'A la primera. És just el que calia veure.',
+    solvedAfterTries: 'Ben jugat. Fes-ne un altre del mateix tema per fixar el motiu.',
     failedTitle: 'Fallat',
     shouldHavePlayed: 'La jugada era',
+    replayRevealed:
+      "Torna a jugar la posició: fent tu la jugada acabaràs reconeixent el motiu a cop d'ull.",
+    replayOrReveal:
+      "Torna a jugar la posició, o demana la solució si t'encalles: fent tu la jugada acabaràs reconeixent el motiu.",
     whatToSee: 'El que calia veure',
     puzzleRating: 'Puntuació en problemes: {cote}',
     skip: 'Saltar',
@@ -771,12 +814,34 @@ export const ca: Traduction = {
     myQuests: 'Les meves missions',
     leaveDaily: 'Altres problemes',
     seeCategory: 'Mostrar la categoria',
+    accountHint: 'Crea un compte per seguir la teva puntuació de problemes i no repetir posicions.',
+    themeNames: {
+      all: 'Tots',
+      fork: 'Forquilla',
+      pin: 'Clavada',
+      skewer: 'Enfilada',
+      discoveredAttack: 'Atac a la descoberta',
+      hangingPiece: 'Peça penjada',
+      mateIn1: 'Mat en 1',
+      mateIn2: 'Mat en 2',
+      backRankMate: 'Mat del passadís',
+      sacrifice: 'Sacrifici',
+      promotion: 'Promoció',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Peça atrapada',
+      quietMove: 'Jugada tranquil·la',
+    },
     dailyPuzzle: 'Problema del dia',
   },
 
   session: {
     title: "Sessió d'entrenament",
+    beforeStarting: 'Abans de començar',
     commentEachMove: 'Comentar cada jugada',
+  },
+
+  coach: {
+    opening: 'Obertura',
   },
 
   revoir: {
@@ -787,7 +852,11 @@ export const ca: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} errors de {max}',
+    errorsOfOne: '{n} errors de {max}',
     title: 'Contrarellotge',
+    whiteToPlay: 'Juguen blanques: troba la jugada, de pressa.',
+    blackToPlay: 'Juguen negres: troba la jugada, de pressa.',
     hint: "Un problema rere l'altre, cada cop més difícil. Tres errors i s'acaba.",
     threeMinutes: '3 minuts',
     threeMinutesHint: 'La més intensa. Deixes de calcular i comences a reconèixer.',
@@ -801,6 +870,10 @@ export const ca: Traduction = {
       'Els puzles ensenyen a trobar; aquesta cursa ensenya a reconèixer. És el que més falta a les partides ràpides.',
     backToPuzzles: 'Tornar als problemes',
     solvedCount: 'puzles resolts',
+    solvedOne: 'problema resolt',
+    recordIs: 'El teu rècord:',
+    puzzlesWord: 'problemes.',
+    solvedWord: 'resolts',
     newRecord: 'Nou rècord',
     recordStays: 'El teu rècord continua en {n}.',
     playAgain: 'Tornar a jugar',
@@ -810,19 +883,40 @@ export const ca: Traduction = {
 
   correspondence: {
     daysLeft: 'queden {n} dies',
+    dayLeftOne: 'queda {n} dia',
     title: 'Correspondència',
     hint: "Una jugada quan puguis. Ningú espera davant d'una pantalla.",
     needsAccount: 'La correspondència requereix un compte',
+    needsAccountHint: "Una partida que dura setmanes t'ha de retrobar d'una sessió a l'altra.",
+    moveRefused: 'Jugada rebutjada.',
     noGame: "Cap partida. Comença'n una amb algú de la teva agenda.",
     newGame: 'Partida nova',
+    newGameHint: 'Es comença des de la pantalla de joc, triant un ritme en dies.',
     playSomeone: 'Jugar contra algú',
     yourTurnIn: 'Et toca: {temps}',
     waiting: 'En espera',
+    finished: 'acabada · {resultat}',
+    yourTurnShort: 'et toca · {temps}',
+    waitingShort: 'en espera',
     overdue: 'fora de termini',
     hoursLeft: 'queden {n} h',
     resignConfirm: 'Vols abandonar aquesta partida?',
+    pickAGame: "Tria una partida a l'esquerra, o comença'n una amb algú de la teva agenda.",
     versus: 'contra {nom}',
+    youPlayDay: '· jugues amb {couleur} · dies per jugada: {n}',
+    youPlayDays: '· jugues amb {couleur} · dies per jugada: {n}',
     gameOver: 'Partida acabada: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Cap jugada registrada.',
+    noMoveHint: "Connecta un tauler electrònic i la partida s'escriurà sola.",
+    intro:
+      'Posa el dispositiu entre els dos jugadors. Cadascú toca el seu costat després de jugar, com en un rellotge mecànic. Amb un tauler electrònic no cal tocar res: veu la jugada, canvia el rellotge i escriu la partida.',
+    start: 'Comença: juguen blanques',
+    startHint: "El primer toc engega el rellotge de les blanques sense treure'ls temps.",
+    analyse: 'Analitza la partida',
+    asSeenByBoard: 'La partida, vista pel tauler',
   },
 
   savedAnalyses: {
@@ -1323,11 +1417,39 @@ export const ca: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Pas {n} / {total}',
+    wrongMove: 'No és la jugada esperada. Torna-ho a provar.',
+    cannotShow: 'La jugada no es pot mostrar aquí.',
+    notFound: "No s'ha trobat la lliçó",
+    notFoundHint: 'Aquesta lliçó no existeix o ha canviat de nom.',
+    backToCurriculum: 'Torna al programa',
+    yourTurn: 'Et toca.',
     coach: "L'entrenador",
     muteCoach: "Silenciar l'entrenador",
     unmuteCoach: "Activar la veu de l'entrenador",
+    replay: 'Torna-ho a escoltar',
     previous: 'Anterior',
+    nextLesson: 'Lliçó següent',
+    replayStep: 'Repeteix aquest pas',
+    trapBrief: 'Abans de començar',
+    trapOpening: 'Obertura',
+    trapSide: 'Jugues amb',
+    trapSideWhite: 'Jugues amb blanques',
+    trapSideBlack: 'Jugues amb negres',
+    trapRisk: 'Si no hi cau',
+    trapTheme: 'Motiu',
+    trapLength: '{minutes} min · {steps} passos',
+    trapDiscover: 'Descobreix-la',
+    trapDiscoverHint: "l'entrenador explica cada jugada",
     trapResume: 'Reprendre',
+    trapResumeHint: 'vas pel pas {n}',
+    trapRevise: 'Repassa',
+    trapReviseHint: 'torna a jugar la línia sense ajuda',
+    trapVerified: 'Línia verificada jugada a jugada',
+    trapBackToBrief: 'Torna a la fitxa',
+    revisionBadge: 'Repàs',
+    revisionSilent: "L'entrenador calla. Juga la línia de memòria.",
+    revisionWatch: 'Mira: aquesta jugada es fa sola.',
   },
 
   lessonExtra: {
@@ -1336,8 +1458,34 @@ export const ca: Traduction = {
 
   draw: {
     title: 'Sorteig',
+    intro:
+      "Els colors d'una partida, els aparellaments d'una ronda, l'ordre. Un sorteig que tothom veu i ningú discuteix.",
+    what: "Què s'ha de sortejar",
+    colours: 'Colors',
+    pairs: 'Aparellaments',
+    firstPlayer: 'Primer jugador',
+    secondPlayer: 'Segon jugador',
+    player1: 'Jugador 1',
+    player2: 'Jugador 2',
+    drawAgain: 'Torna a sortejar',
     white: 'Blanques',
     black: 'Negres',
+    hasColour: 'porta {couleur}',
+    playersCount: 'jugadors: {n}',
+    onePlayer: 'jugadors: {n}',
+    table: 'Tauler {n}',
+    sitsOut: 'descansa aquesta ronda.',
+    drawOrder: "Sorteja l'ordre",
+    order: 'Ordre',
+    drawColours: 'Sorteja els colors',
+    result: 'Resultat del sorteig',
+    playersOnePerLine: 'Els jugadors, un per línia',
+    noName: 'Encara cap nom.',
+    oddNumber: '— nombre senar: algú descansarà.',
+    redoPairs: 'Refés els aparellaments',
+    makePairs: 'Fes els aparellaments',
+    tables: 'Els taulers',
+    reshuffle: 'Torna a barrejar',
   },
 
   arena: {
@@ -1405,15 +1553,32 @@ export const ca: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'lloc lliure',
+    versusWord: 'contra',
     yourFriend: 'el teu amic',
     join: 'unir-se',
+    spectators: 'espectadors: {n}',
+    spectatorsOne: 'espectadors: {n}',
+    secondsAgo: 'fa {n} s',
+    minutesAgo: 'fa {n} min',
     intro:
       "Les partides en curs, les que busquen rival i el que els teus amics juguen contra l'ordinador.",
+    backToLiveOne: 'Torna al directe: {n} jugades de retard',
+    backToLiveMany: 'Torna al directe: {n} jugades de retard',
+    noEval: 'No es mostra cap avaluació mentre juga: {raison} El balanç arribarà al final.',
+    noEvalReason: 'seria una manera de bufar-li la jugada pel xat.',
     serverDown: 'Servidor de joc inaccessible',
+    serverDownHint: 'No es pot saber qui juga. Comprova que el servidor de partides funciona.',
     noFriendPlaying: 'Cap amic teu està jugant ara',
+    noFriendPlayingHint:
+      'Quan algú comenci una partida, sortirà aquí i la podràs seguir jugada a jugada.',
     seeAllGames: 'Veure totes les partides',
     nobodyPlaying: 'Ningú està jugant ara',
+    nobodyPlayingHint: 'Les partides començades sortiran aquí i les podràs seguir jugada a jugada.',
+    freeSeat: ' · un lloc lliure',
     rated: ' · puntuada',
+    notPlaying: '{pseudo} no està jugant ara',
+    youAreWatching: 'Estàs mirant la partida de',
     seeWhoPlays: 'Veure qui juga',
   },
 
@@ -1484,6 +1649,34 @@ export const ca: Traduction = {
   api: {
     passwordTooShort: 'Contrasenya massa curta (8 caràcters com a mínim).',
     illegalMove: 'Jugada il·legal.',
+    noPuzzle: "Els problemes tornaran aviat. Torna-ho a provar d'aquí a un moment.",
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Peça penjada',
+    },
+    fork: {
+      name: 'Forquilla',
+    },
+    pin: {
+      name: 'Clavada',
+    },
+    skewer: {
+      name: 'Enfilada',
+    },
+    backRankMate: {
+      name: 'Mat del passadís',
+    },
+    sacrifice: {
+      name: 'Sacrifici',
+    },
+    promotion: {
+      name: 'Promoció',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   niveaux: {
@@ -1496,6 +1689,14 @@ export const ca: Traduction = {
   arbitrage: {
     paceRapid: 'Ràpida',
     paceBlitz: 'Blitz',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Peça atrapada',
+      },
+    },
   },
 
   meta: {
@@ -1534,6 +1735,7 @@ export const ca: Traduction = {
     tournaments: 'Tornejos',
     computerTournament: "Torneig contra l'ordinador",
     vision: 'Visió',
+    lessonNotFound: "No s'ha trobat la lliçó",
   },
 
   bits: {
@@ -1620,6 +1822,7 @@ export const ca: Traduction = {
     statusResign: 'Abandonament',
     statusTimeout: 'Temps esgotat',
     statusStalemate: 'Ofegat',
+    filterAll: 'Tots',
     filterOnline: 'En línia',
     online: 'en línia',
     gamesCount: '{n} partides',

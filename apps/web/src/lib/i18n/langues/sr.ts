@@ -272,14 +272,22 @@ export const sr: Traduction = {
   live: {
     errors: {
       tooFast: 'Превише радњи одједном. Сачекај мало.',
+      missingSlug: 'Недостаје ознака партије.',
       linkUsed: 'Ова веза је од завршене партије. Направи нову.',
+      serverFull: 'Сервер већ има онолико партија колико може. Покушај мало касније.',
+      tooManyRooms: 'Имаш превише отворених партија. Заврши једну пре него што направиш нову.',
+      notAPlayer: 'Не играш у овој партији.',
+      notPlaying: 'Партија није у току.',
       notYourTurn: 'Ниси на потезу.',
       flagged: 'Време је истекло.',
       illegal: 'Недозвољен потез.',
       unknown: 'Сервер је одбио захтев.',
     },
     connecting: 'Повезивање са партијом…',
+    gameLabel: 'Партија {slug}',
     serverDown: 'Сервер за игру није доступан',
+    serverDownHint:
+      'Услуга уживо не одговара. У међувремену играј против рачунара: ради у целини у прегледачу.',
     reconnecting:
       'Веза је прекинута, поновно повезивање. Место ти је сачувано: губиш само ако противник чека, и не пре половине времена.',
     waitingPlayer: 'Чекање…',
@@ -296,7 +304,10 @@ export const sr: Traduction = {
     drawOffered: 'Противник нуди реми.',
     drawOfferedHint: 'Прихвати или одбиј испод.',
     chat: 'Ћаскање',
+    chatDialog: 'Ћаскање партије',
+    chatClose: 'Затвори ћаскање',
     chatEmpty: 'Поздрави противника.',
+    messageActions: 'Пријави или блокирај: {nom}',
     report: 'Пријави',
     reported: 'Пријављено',
     block: 'Блокирај: {nom}',
@@ -306,11 +317,13 @@ export const sr: Traduction = {
     blockedLine: 'Блокирано: {nom}. Поруке су скривене.',
     unblock: 'Одблокирај',
     chatPlaceholder: 'Порука…',
+    chatAria: 'Порука у ћаскању',
     chatSend: 'Пошаљи',
     waitingOpponent: 'Чека се противник…',
     waitingOpponentHint: 'Подели адресу ове странице. Партија почиње чим противник стигне.',
     copyLink: 'Копирај везу',
     coachPanel: 'Тренер',
+    aboutMove: 'О потезу {coup} ·',
   },
 
   appariement: {
@@ -397,6 +410,18 @@ export const sr: Traduction = {
     allUpToDate: 'Све је обављено',
     allUpToDateDetail: 'Изазов је решен, ниједна партија не чека. Остаје уживање у игри.',
     playAGame: 'Одиграј партију',
+  },
+
+  local: {
+    flipBoard: 'Окрени таблу',
+    undoLast: 'Врати последњи потез',
+    gameOver: 'Крај партије',
+    boardTurning: 'Потез одигран: табла се окреће…',
+    turnTo: 'На потезу: {couleur}',
+    toMove: 'На потезу',
+    autoFlip: 'Аутоматско окретање',
+    autoFlipHint:
+      'Табла се окреће после сваког потеза да је свако види са своје стране. Сачека секунд да се потез види. Згодно кад је телефон између вас.',
   },
 
   myGames: {
@@ -593,6 +618,7 @@ export const sr: Traduction = {
     chapters: 'Поглавља',
     start: 'Започни',
     resume: 'Настави',
+    nextLesson: 'Следећа лекција',
     correct: 'Тачно!',
     levels: {
       beginner: 'Почетник',
@@ -716,6 +742,7 @@ export const sr: Traduction = {
   },
 
   principles: {
+    opening: 'Отварање',
     allPhases: 'Све',
   },
 
@@ -727,9 +754,11 @@ export const sr: Traduction = {
 
   listen: {
     title: 'Слушај програм',
+    nextLesson: 'Следећа лекција',
   },
 
   puzzles: {
+    solutionSpoken: 'Решење је {coup}',
     title: 'Проблеми',
     streakChip: 'низ: {n}',
     whiteToPlay: 'Бели на потезу',
@@ -739,18 +768,31 @@ export const sr: Traduction = {
     themes: 'Теме',
     streak: 'Низ',
     loadFailed: 'Задатак није могао да се учита.',
+    unusable: 'Овај задатак је неупотребљив',
+    unusableHint: 'Позиција овог задатка се не слаже са решењем. Следећи ће бити у реду.',
     noneAvailable: 'Нема доступних задатака',
+    emptyBase: 'Задаци се ускоро враћају. Покушај мало касније.',
     serviceDown: 'Служба задатака није доступна.',
+    spokenWhite: 'Бели је на потезу. Нађи најбољи потез.',
+    spokenBlack: 'Црни је на потезу. Нађи најбољи потез.',
     onlyOne: 'Нађи најбољи потез. Само је један.',
+    findBest: '— нађи најбољи потез',
     notIt: 'Није тај. Пробај још једном.',
     solutionIs: 'Решење:',
     dailyDone: 'Изазов дана је завршен!',
     dailyAlreadyDone: 'већ урађено данас',
+    dailyOnlyOne: 'само једна позиција',
     timedRun: 'На време',
     solvedTitle: 'Решено!',
+    solvedDaily: 'То је била позиција дана, иста за све на твом нивоу. Следећа стиже у поноћ.',
     solvedFirstTry: 'Из првог покушаја. Баш то је требало видети.',
+    solvedAfterTries: 'Добро одиграно. Реши још један на исту тему да мотив остане.',
     failedTitle: 'Промашај',
     shouldHavePlayed: 'Потез је био',
+    replayRevealed:
+      'Одиграј позицију поново: кад потез повучеш руком, мотив почињеш да препознајеш на први поглед.',
+    replayOrReveal:
+      'Одиграј позицију поново или затражи решење: кад потез повучеш руком, мотив почињеш да препознајеш.',
     whatToSee: 'Шта је требало видети',
     puzzleRating: 'Рејтинг задатака: {cote}',
     skip: 'Прескочи',
@@ -758,12 +800,34 @@ export const sr: Traduction = {
     myQuests: 'Моје мисије',
     leaveDaily: 'Други задаци',
     seeCategory: 'Прикажи категорију',
+    accountHint: 'Направи налог да пратиш рејтинг задатака и не гледаш исте позиције.',
+    themeNames: {
+      all: 'Све',
+      fork: 'Виљушка',
+      pin: 'Везивање',
+      skewer: 'Ражањ',
+      discoveredAttack: 'Откривени напад',
+      hangingPiece: 'Незаштићена фигура',
+      mateIn1: 'Мат у 1',
+      mateIn2: 'Мат у 2',
+      backRankMate: 'Мат на последњем реду',
+      sacrifice: 'Жртва',
+      promotion: 'Промоција',
+      zugzwang: 'Цугцванг',
+      trappedPiece: 'Ухваћена фигура',
+      quietMove: 'Тихи потез',
+    },
     dailyPuzzle: 'Проблем дана',
   },
 
   session: {
     title: 'Тренинг партија',
+    beforeStarting: 'Пре почетка',
     commentEachMove: 'Коментариши сваки потез',
+  },
+
+  coach: {
+    opening: 'Отварање',
   },
 
   revoir: {
@@ -774,7 +838,11 @@ export const sr: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Грешака: {n} од {max}',
+    errorsOfOne: 'Грешака: {n} од {max}',
     title: 'На време',
+    whiteToPlay: 'Бели на потезу: нађи потез, брзо.',
+    blackToPlay: 'Црни на потезу: нађи потез, брзо.',
     hint: 'Задатак за задатком, све теже. Три грешке и крај.',
     threeMinutes: '3 минута',
     threeMinutesHint: 'Најнапетији. Престајеш да рачунаш и почињеш да препознајеш.',
@@ -788,6 +856,10 @@ export const sr: Traduction = {
       'Проблеми те уче да нађеш, ова трка да препознаш. То највише недостаје у брзим партијама.',
     backToPuzzles: 'Назад на задатке',
     solvedCount: 'решених проблема',
+    solvedOne: 'задатак решен',
+    recordIs: 'Твој рекорд:',
+    puzzlesWord: 'задатака.',
+    solvedWord: 'решено',
     newRecord: 'Нови рекорд',
     recordStays: 'Твој рекорд остаје {n}.',
     playAgain: 'Играј поново',
@@ -797,19 +869,40 @@ export const sr: Traduction = {
 
   correspondence: {
     daysLeft: 'преостало дана: {n}',
+    dayLeftOne: 'остао је {n} дан',
     title: 'Дописни',
     hint: 'Потез кад можеш. Нико не чека испред екрана.',
     needsAccount: 'За дописни шах је потребан налог',
+    needsAccountHint: 'Партија од неколико недеља мора да те пронађе при свакој посети.',
+    moveRefused: 'Потез одбијен.',
     noGame: 'Нема партија. Започни једну с неким из контаката.',
     newGame: 'Нова партија',
+    newGameHint: 'Почиње са екрана за игру, избором темпа у данима.',
     playSomeone: 'Играј против некога',
     yourTurnIn: 'Ти си на потезу: {temps}',
     waiting: 'На чекању',
+    finished: 'завршена · {resultat}',
+    yourTurnShort: 'на потезу си · {temps}',
+    waitingShort: 'чека се',
     overdue: 'рок је истекао',
     hoursLeft: 'преостало {n} ч',
     resignConfirm: 'Предати ову партију?',
+    pickAGame: 'Изабери партију лево или започни нову с неким са списка.',
     versus: 'противник: {nom}',
+    youPlayDay: '· твоја боја: {couleur} · дана по потезу: {n}',
+    youPlayDays: '· твоја боја: {couleur} · дана по потезу: {n}',
     gameOver: 'Партија је завршена: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Нема забележених потеза.',
+    noMoveHint: 'Повежи електронску таблу и партија ће се сама записати.',
+    intro:
+      'Стави уређај између два играча. Свако после потеза додирне своју страну, као на механичком сату. Са електронском таблом ништа не дираш: она види потез, пребаци сат и запише партију.',
+    start: 'Почни: бели на потезу',
+    startHint: 'Први додир покреће сат белог без одузимања времена.',
+    analyse: 'Анализирај партију',
+    asSeenByBoard: 'Партија како ју је табла видела',
   },
 
   savedAnalyses: {
@@ -1301,11 +1394,39 @@ export const sr: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Корак {n} / {total}',
+    wrongMove: 'То није очекивани потез. Покушај поново.',
+    cannotShow: 'Потез овде не може да се прикаже.',
+    notFound: 'Лекција није пронађена',
+    notFoundHint: 'Ова лекција не постоји или је преименована.',
+    backToCurriculum: 'Назад на програм',
+    yourTurn: 'Ти си на потезу.',
     coach: 'Тренер',
     muteCoach: 'Утишај тренера',
     unmuteCoach: 'Укључи глас тренера',
+    replay: 'Послушај поново',
     previous: 'Претходно',
+    nextLesson: 'Следећа лекција',
+    replayStep: 'Понови корак',
+    trapBrief: 'Пре почетка',
+    trapOpening: 'Отварање',
+    trapSide: 'Играш',
+    trapSideWhite: 'Играш белим',
+    trapSideBlack: 'Играш црним',
+    trapRisk: 'Ако се противник не упеца',
+    trapTheme: 'Мотив',
+    trapLength: '{minutes} мин · корака: {steps}',
+    trapDiscover: 'Упознај',
+    trapDiscoverHint: 'тренер објашњава сваки потез',
     trapResume: 'Настави',
+    trapResumeHint: 'на кораку си {n}',
+    trapRevise: 'Понови',
+    trapReviseHint: 'одиграј варијанту без помоћи',
+    trapVerified: 'Варијанта проверена потез по потез',
+    trapBackToBrief: 'Назад на преглед',
+    revisionBadge: 'Понављање',
+    revisionSilent: 'Тренер ћути. Одиграј варијанту напамет.',
+    revisionWatch: 'Гледај: овај потез се игра сам.',
   },
 
   lessonExtra: {
@@ -1314,8 +1435,33 @@ export const sr: Traduction = {
 
   draw: {
     title: 'Жреб',
+    intro: 'Боје у партији, парови кола, редослед. Жреб који сви виде и нико не оспорава.',
+    what: 'Шта се жреба',
+    colours: 'Боје',
+    pairs: 'Парови',
+    firstPlayer: 'Први играч',
+    secondPlayer: 'Други играч',
+    player1: 'Играч 1',
+    player2: 'Играч 2',
+    drawAgain: 'Жребај поново',
     white: 'Бели',
     black: 'Црни',
+    hasColour: 'боја: {couleur}',
+    playersCount: 'играча: {n}',
+    onePlayer: 'играча: {n}',
+    table: 'Табла {n}',
+    sitsOut: 'паузира у овом колу.',
+    drawOrder: 'Жребај редослед',
+    order: 'Редослед',
+    drawColours: 'Жребај боје',
+    result: 'Резултат жреба',
+    playersOnePerLine: 'Играчи, по један у реду',
+    noName: 'Још нема имена.',
+    oddNumber: '— непаран број: неко паузира.',
+    redoPairs: 'Поново састави парове',
+    makePairs: 'Састави парове',
+    tables: 'Табле',
+    reshuffle: 'Поново промешај',
   },
 
   arena: {
@@ -1384,14 +1530,31 @@ export const sr: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'слободно место',
+    versusWord: 'против',
     yourFriend: 'твој пријатељ',
     join: 'придружи се',
+    spectators: 'гледалаца: {n}',
+    spectatorsOne: 'гледалаца: {n}',
+    secondsAgo: 'пре {n} с',
+    minutesAgo: 'пре {n} мин',
     intro: 'Партије у току, партије које траже противника и игре пријатеља против рачунара.',
+    backToLiveOne: 'Назад уживо: кашњење у потезима: {n}',
+    backToLiveMany: 'Назад уживо: кашњење у потезима: {n}',
+    noEval: 'Процена се не приказује док траје партија: {raison} Преглед стиже на крају.',
+    noEvalReason: 'тако би потез могао да се дошапне преко ћаскања.',
     serverDown: 'Сервер за игру није доступан',
+    serverDownHint: 'Не може се знати ко игра. Провери да ли сервер партија ради.',
     noFriendPlaying: 'Нико од пријатеља сада не игра',
+    noFriendPlayingHint:
+      'Чим неко почне партију, појавиће се овде и моћи ћеш да је пратиш потез по потез.',
     seeAllGames: 'Погледај све партије',
     nobodyPlaying: 'Сада нико не игра',
+    nobodyPlayingHint: 'Започете партије појавиће се овде и моћи ћеш да их пратиш потез по потез.',
+    freeSeat: ' · слободно место',
     rated: ' · рејтинг',
+    notPlaying: '{pseudo} сада не игра',
+    youAreWatching: 'Гледаш партију играча',
     seeWhoPlays: 'Погледај ко игра',
   },
 
@@ -1461,6 +1624,34 @@ export const sr: Traduction = {
   api: {
     passwordTooShort: 'Лозинка је прекратка (најмање 8 знакова).',
     illegalMove: 'Недозвољен потез.',
+    noPuzzle: 'Задаци се ускоро враћају. Покушај мало касније.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Незаштићена фигура',
+    },
+    fork: {
+      name: 'Виљушка',
+    },
+    pin: {
+      name: 'Везивање',
+    },
+    skewer: {
+      name: 'Ражањ',
+    },
+    backRankMate: {
+      name: 'Мат на последњем реду',
+    },
+    sacrifice: {
+      name: 'Жртва',
+    },
+    promotion: {
+      name: 'Промоција',
+    },
+    zugzwang: {
+      name: 'Цугцванг',
+    },
   },
 
   niveaux: {
@@ -1473,6 +1664,14 @@ export const sr: Traduction = {
   arbitrage: {
     paceRapid: 'Убрзани',
     paceBlitz: 'Брзопотезни',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Ухваћена фигура',
+      },
+    },
   },
 
   meta: {
@@ -1511,6 +1710,7 @@ export const sr: Traduction = {
     tournaments: 'Турнири',
     computerTournament: 'Турнир против рачунара',
     vision: 'Визија табле',
+    lessonNotFound: 'Лекција није пронађена',
   },
 
   bits: {
@@ -1597,6 +1797,7 @@ export const sr: Traduction = {
     statusResign: 'Предаја',
     statusTimeout: 'Време истекло',
     statusStalemate: 'Пат',
+    filterAll: 'Све',
     filterOnline: 'На мрежи',
     online: 'на мрежи',
     gamesCount: 'Партије: {n}',

@@ -279,14 +279,22 @@ export const id: Traduction = {
   live: {
     errors: {
       tooFast: 'Terlalu banyak tindakan sekaligus. Tunggu sebentar.',
+      missingSlug: 'Kode partai tidak ada.',
       linkUsed: 'Tautan ini milik partai yang sudah selesai. Buat yang baru.',
+      serverFull: 'Server sudah menampung partai sebanyak mungkin. Coba sebentar lagi.',
+      tooManyRooms: 'Partai terbukamu terlalu banyak. Selesaikan satu sebelum membuat yang baru.',
+      notAPlayer: 'Kamu bukan pemain di partai ini.',
+      notPlaying: 'Partai tidak sedang berlangsung.',
       notYourTurn: 'Bukan giliranmu.',
       flagged: 'Waktu habis.',
       illegal: 'Langkah tidak sah.',
       unknown: 'Server menolak permintaan.',
     },
     connecting: 'Menghubungkan ke partai…',
+    gameLabel: 'Partai {slug}',
     serverDown: 'Server permainan tidak terjangkau',
+    serverDownHint:
+      'Layanan langsung tidak merespons. Sementara itu lawan komputer: semuanya berjalan di browser.',
     reconnecting:
       'Koneksi terputus, menyambung lagi. Tempatmu aman: kamu hanya kalah jika lawan menunggu, dan tidak sebelum separuh waktu.',
     waitingPlayer: 'Menunggu…',
@@ -303,7 +311,10 @@ export const id: Traduction = {
     drawOffered: 'Lawanmu menawarkan remis.',
     drawOfferedHint: 'Terima atau tolak di bawah.',
     chat: 'Obrolan',
+    chatDialog: 'Obrolan partai',
+    chatClose: 'Tutup obrolan',
     chatEmpty: 'Sapa lawanmu.',
+    messageActions: 'Laporkan atau blokir {nom}',
     report: 'Laporkan',
     reported: 'Dilaporkan',
     block: 'Blokir {nom}',
@@ -313,11 +324,13 @@ export const id: Traduction = {
     blockedLine: 'Kamu memblokir {nom}: pesannya disembunyikan.',
     unblock: 'Buka blokir',
     chatPlaceholder: 'Pesan…',
+    chatAria: 'Pesan obrolan',
     chatSend: 'Kirim',
     waitingOpponent: 'Menunggu lawanmu…',
     waitingOpponentHint: 'Bagikan alamat halaman ini. Partai mulai begitu lawan datang.',
     copyLink: 'Salin tautan',
     coachPanel: 'Pelatih',
+    aboutMove: 'Tentang {coup} ·',
   },
 
   appariement: {
@@ -407,6 +420,18 @@ export const id: Traduction = {
     allUpToDateDetail:
       'Tantangan terpecahkan, tidak ada partai yang menunggu. Tinggal senangnya bermain.',
     playAGame: 'Main satu partai',
+  },
+
+  local: {
+    flipBoard: 'Putar papan',
+    undoLast: 'Batalkan langkah terakhir',
+    gameOver: 'Partai selesai',
+    boardTurning: 'Sudah melangkah: papan berputar…',
+    turnTo: 'Giliran: {couleur}',
+    toMove: 'Gilirannya',
+    autoFlip: 'Putar otomatis',
+    autoFlipHint:
+      'Papan berputar setelah tiap langkah agar setiap pemain melihat dari sisinya. Papan menunggu sedetik supaya langkahnya terlihat. Praktis saat ponsel ada di antara kalian.',
   },
 
   myGames: {
@@ -606,6 +631,7 @@ export const id: Traduction = {
     chapters: 'Bab',
     start: 'Mulai',
     resume: 'Lanjutkan',
+    nextLesson: 'Pelajaran berikutnya',
     correct: 'Benar!',
     levels: {
       beginner: 'Pemula',
@@ -731,6 +757,7 @@ export const id: Traduction = {
   },
 
   principles: {
+    opening: 'Pembukaan',
     allPhases: 'Semua',
   },
 
@@ -742,9 +769,11 @@ export const id: Traduction = {
 
   listen: {
     title: 'Dengarkan programnya',
+    nextLesson: 'Pelajaran berikutnya',
   },
 
   puzzles: {
+    solutionSpoken: 'Jawabannya {coup}',
     title: 'Teka-teki',
     streakChip: '{n} beruntun',
     whiteToPlay: 'Putih melangkah',
@@ -754,18 +783,32 @@ export const id: Traduction = {
     themes: 'Tema',
     streak: 'Beruntun',
     loadFailed: 'Teka-teki gagal dimuat.',
+    unusable: 'Teka-teki ini tidak bisa dipakai',
+    unusableHint: 'Posisi teka-teki ini tidak cocok dengan solusinya. Yang berikutnya akan baik.',
     noneAvailable: 'Tidak ada teka-teki',
+    emptyBase: 'Teka-teki segera kembali. Coba sebentar lagi.',
     serviceDown: 'Layanan teka-teki tidak terjangkau.',
+    spokenWhite: 'Putih melangkah. Temukan langkah terbaik.',
+    spokenBlack: 'Hitam melangkah. Temukan langkah terbaik.',
     onlyOne: 'Temukan langkah terbaik. Hanya ada satu.',
+    findBest: '— temukan langkah terbaik',
     notIt: 'Bukan itu. Coba sekali lagi.',
     solutionIs: 'Solusi:',
     dailyDone: 'Tantangan hari ini selesai!',
     dailyAlreadyDone: 'sudah selesai hari ini',
+    dailyOnlyOne: 'satu posisi saja',
     timedRun: 'Adu waktu',
     solvedTitle: 'Terpecahkan!',
+    solvedDaily:
+      'Itu posisi hari ini, sama untuk semua di levelmu. Berikutnya datang tengah malam.',
     solvedFirstTry: 'Sekali coba langsung benar. Itulah yang harus dilihat.',
+    solvedAfterTries: 'Bagus. Kerjakan satu lagi bertema sama agar motifnya melekat.',
     failedTitle: 'Meleset',
     shouldHavePlayed: 'Langkahnya adalah',
+    replayRevealed:
+      'Mainkan lagi posisinya: dengan melangkah sendiri kamu akan mengenali motifnya sekali lihat.',
+    replayOrReveal:
+      'Mainkan lagi posisinya, atau minta solusi kalau buntu: dengan melangkah sendiri kamu akan mengenali motifnya.',
     whatToSee: 'Yang harus dilihat',
     puzzleRating: 'Peringkat teka-teki: {cote}',
     skip: 'Lewati',
@@ -773,12 +816,35 @@ export const id: Traduction = {
     myQuests: 'Misiku',
     leaveDaily: 'Teka-teki lain',
     seeCategory: 'Tampilkan kategori',
+    accountHint:
+      'Buat akun untuk mengikuti peringkat teka-teki dan tidak melihat posisi yang sama.',
+    themeNames: {
+      all: 'Semua',
+      fork: 'Garpu',
+      pin: 'Pin',
+      skewer: 'Tusukan',
+      discoveredAttack: 'Serangan terbuka',
+      hangingPiece: 'Bidak menggantung',
+      mateIn1: 'Mat 1 langkah',
+      mateIn2: 'Mat 2 langkah',
+      backRankMate: 'Mat baris belakang',
+      sacrifice: 'Pengorbanan',
+      promotion: 'Promosi',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Bidak terjebak',
+      quietMove: 'Langkah tenang',
+    },
     dailyPuzzle: 'Teka-teki harian',
   },
 
   session: {
     title: 'Partai latihan',
+    beforeStarting: 'Sebelum mulai',
     commentEachMove: 'Komentari setiap langkah',
+  },
+
+  coach: {
+    opening: 'Pembukaan',
   },
 
   revoir: {
@@ -789,7 +855,11 @@ export const id: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} kesalahan dari {max}',
+    errorsOfOne: '{n} kesalahan dari {max}',
     title: 'Adu waktu',
+    whiteToPlay: 'Putih melangkah: temukan, cepat.',
+    blackToPlay: 'Hitam melangkah: temukan, cepat.',
     hint: 'Teka-teki demi teka-teki, makin lama makin sulit. Tiga kesalahan dan selesai.',
     threeMinutes: '3 menit',
     threeMinutesHint: 'Paling menegangkan. Kamu berhenti menghitung dan mulai mengenali.',
@@ -803,6 +873,10 @@ export const id: Traduction = {
       'Teka-teki mengajarimu menemukan; ini mengajarimu mengenali. Itulah yang paling kurang di partai cepat.',
     backToPuzzles: 'Kembali ke teka-teki',
     solvedCount: 'teka-teki selesai',
+    solvedOne: 'teka-teki terpecahkan',
+    recordIs: 'Rekormu:',
+    puzzlesWord: 'teka-teki.',
+    solvedWord: 'terpecahkan',
     newRecord: 'Rekor baru',
     recordStays: 'Rekormu tetap {n}.',
     playAgain: 'Main lagi',
@@ -812,19 +886,40 @@ export const id: Traduction = {
 
   correspondence: {
     daysLeft: 'sisa {n} hari',
+    dayLeftOne: 'sisa {n} hari',
     title: 'Korespondensi',
     hint: 'Satu langkah saat kamu sempat. Tidak ada yang menunggu di depan layar.',
     needsAccount: 'Korespondensi memerlukan akun',
+    needsAccountHint: 'Partai berminggu-minggu harus bisa menemukanmu lagi setiap kali.',
+    moveRefused: 'Langkah ditolak.',
     noGame: 'Tidak ada partai. Mulai dengan seseorang dari kontakmu.',
     newGame: 'Partai baru',
+    newGameHint: 'Dimulai dari layar main dengan memilih waktu dalam hari.',
     playSomeone: 'Main melawan seseorang',
     yourTurnIn: 'Giliranmu: {temps}',
     waiting: 'Menunggu',
+    finished: 'selesai · {resultat}',
+    yourTurnShort: 'giliranmu · {temps}',
+    waitingShort: 'menunggu',
     overdue: 'lewat tenggat',
     hoursLeft: 'sisa {n} jam',
     resignConfirm: 'Menyerah di partai ini?',
+    pickAGame: 'Pilih partai di kiri, atau mulai yang baru dengan seseorang dari daftarmu.',
     versus: 'melawan {nom}',
+    youPlayDay: '· warnamu: {couleur} · hari per langkah: {n}',
+    youPlayDays: '· warnamu: {couleur} · hari per langkah: {n}',
     gameOver: 'Partai selesai: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Belum ada langkah tercatat.',
+    noMoveHint: 'Hubungkan papan elektronik agar partainya tercatat sendiri.',
+    intro:
+      'Letakkan perangkat di antara kedua pemain. Masing-masing menyentuh sisinya setelah melangkah, seperti jam mekanik. Dengan papan elektronik tidak perlu menyentuh apa pun: papan melihat langkah, mengganti jam, dan mencatat partai.',
+    start: 'Mulai: putih melangkah',
+    startHint: 'Sentuhan pertama menjalankan jam putih tanpa mengurangi waktu.',
+    analyse: 'Analisis partai',
+    asSeenByBoard: 'Partai seperti yang dilihat papan',
   },
 
   savedAnalyses: {
@@ -1321,11 +1416,39 @@ export const id: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Tahap {n} / {total}',
+    wrongMove: 'Bukan langkah yang diharapkan. Coba lagi.',
+    cannotShow: 'Langkah tidak bisa ditampilkan di sini.',
+    notFound: 'Pelajaran tidak ditemukan',
+    notFoundHint: 'Pelajaran ini tidak ada, atau namanya berubah.',
+    backToCurriculum: 'Kembali ke program',
+    yourTurn: 'Giliranmu.',
     coach: 'Pelatih',
     muteCoach: 'Bisukan pelatih',
     unmuteCoach: 'Nyalakan suara pelatih',
+    replay: 'Dengar lagi',
     previous: 'Sebelumnya',
+    nextLesson: 'Pelajaran berikutnya',
+    replayStep: 'Ulangi tahap ini',
+    trapBrief: 'Sebelum mulai',
+    trapOpening: 'Pembukaan',
+    trapSide: 'Kamu main',
+    trapSideWhite: 'Kamu main putih',
+    trapSideBlack: 'Kamu main hitam',
+    trapRisk: 'Jika lawan tidak terpancing',
+    trapTheme: 'Motif',
+    trapLength: '{minutes} mnt · {steps} tahap',
+    trapDiscover: 'Pelajari',
+    trapDiscoverHint: 'pelatih menjelaskan setiap langkah',
     trapResume: 'Lanjutkan',
+    trapResumeHint: 'kamu di tahap {n}',
+    trapRevise: 'Ulang',
+    trapReviseHint: 'mainkan variannya tanpa bantuan',
+    trapVerified: 'Varian diperiksa langkah demi langkah',
+    trapBackToBrief: 'Kembali ke ringkasan',
+    revisionBadge: 'Pengulangan',
+    revisionSilent: 'Pelatih diam. Mainkan variannya dari ingatan.',
+    revisionWatch: 'Lihat: langkah ini jalan sendiri.',
   },
 
   lessonExtra: {
@@ -1334,8 +1457,34 @@ export const id: Traduction = {
 
   draw: {
     title: 'Undian',
+    intro:
+      'Warna untuk satu partai, pasangan untuk satu ronde, urutan main. Undian yang dilihat semua dan tidak digugat siapa pun.',
+    what: 'Yang diundi',
+    colours: 'Warna',
+    pairs: 'Pasangan',
+    firstPlayer: 'Pemain pertama',
+    secondPlayer: 'Pemain kedua',
+    player1: 'Pemain 1',
+    player2: 'Pemain 2',
+    drawAgain: 'Undi lagi',
     white: 'Putih',
     black: 'Hitam',
+    hasColour: 'warna: {couleur}',
+    playersCount: '{n} pemain',
+    onePlayer: '{n} pemain',
+    table: 'Papan {n}',
+    sitsOut: 'istirahat ronde ini.',
+    drawOrder: 'Undi urutan',
+    order: 'Urutan',
+    drawColours: 'Undi warna',
+    result: 'Hasil undian',
+    playersOnePerLine: 'Para pemain, satu per baris',
+    noName: 'Belum ada nama.',
+    oddNumber: '— jumlah ganjil: satu orang istirahat.',
+    redoPairs: 'Susun ulang pasangan',
+    makePairs: 'Susun pasangan',
+    tables: 'Papan-papan',
+    reshuffle: 'Acak lagi',
   },
 
   arena: {
@@ -1403,15 +1552,34 @@ export const id: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'kursi kosong',
+    versusWord: 'lawan',
     yourFriend: 'temanmu',
     join: 'gabung',
+    spectators: '{n} orang menonton',
+    spectatorsOne: '{n} orang menonton',
+    secondsAgo: '{n} dtk lalu',
+    minutesAgo: '{n} mnt lalu',
     intro:
       'Partai yang berlangsung, yang mencari lawan, dan yang dimainkan temanmu melawan komputer.',
+    backToLiveOne: 'Kembali ke siaran langsung: tertinggal {n} langkah',
+    backToLiveMany: 'Kembali ke siaran langsung: tertinggal {n} langkah',
+    noEval:
+      'Selama partai berlangsung penilaian tidak ditampilkan: {raison} Ringkasannya muncul di akhir.',
+    noEvalReason: 'itu bisa jadi cara membisikkan langkah lewat obrolan.',
     serverDown: 'Server permainan tidak terjangkau',
+    serverDownHint: 'Tidak bisa tahu siapa yang bermain. Periksa apakah server partai berjalan.',
     noFriendPlaying: 'Tidak ada temanmu yang bermain sekarang',
+    noFriendPlayingHint:
+      'Begitu temanmu memulai partai, partainya muncul di sini dan bisa kamu ikuti langkah demi langkah.',
     seeAllGames: 'Lihat semua partai',
     nobodyPlaying: 'Tidak ada yang bermain sekarang',
+    nobodyPlayingHint:
+      'Partai yang sudah mulai muncul di sini dan bisa kamu ikuti langkah demi langkah.',
+    freeSeat: ' · ada kursi kosong',
     rated: ' · berperingkat',
+    notPlaying: '{pseudo} sedang tidak bermain',
+    youAreWatching: 'Kamu menonton partai',
     seeWhoPlays: 'Lihat siapa yang bermain',
   },
 
@@ -1481,6 +1649,34 @@ export const id: Traduction = {
   api: {
     passwordTooShort: 'Kata sandi terlalu pendek (minimal 8 karakter).',
     illegalMove: 'Langkah tidak sah.',
+    noPuzzle: 'Teka-teki segera kembali. Coba sebentar lagi.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Bidak menggantung',
+    },
+    fork: {
+      name: 'Garpu',
+    },
+    pin: {
+      name: 'Pin',
+    },
+    skewer: {
+      name: 'Tusukan',
+    },
+    backRankMate: {
+      name: 'Mat baris belakang',
+    },
+    sacrifice: {
+      name: 'Pengorbanan',
+    },
+    promotion: {
+      name: 'Promosi',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   niveaux: {
@@ -1493,6 +1689,14 @@ export const id: Traduction = {
   arbitrage: {
     paceRapid: 'Cepat',
     paceBlitz: 'Blitz',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Bidak terjebak',
+      },
+    },
   },
 
   meta: {
@@ -1531,6 +1735,7 @@ export const id: Traduction = {
     tournaments: 'Turnamen',
     computerTournament: 'Turnamen melawan komputer',
     vision: 'Visi papan',
+    lessonNotFound: 'Pelajaran tidak ditemukan',
   },
 
   bits: {
@@ -1617,6 +1822,7 @@ export const id: Traduction = {
     statusResign: 'Menyerah',
     statusTimeout: 'Waktu habis',
     statusStalemate: 'Pat',
+    filterAll: 'Semua',
     filterOnline: 'Daring',
     online: 'daring',
     gamesCount: '{n} partai',

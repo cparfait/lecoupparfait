@@ -303,14 +303,22 @@ export const sv: Traduction = {
   live: {
     errors: {
       tooFast: 'För många åtgärder på en gång. Vänta lite.',
+      missingSlug: 'Partiets kod saknas.',
       linkUsed: 'Länken hör till ett avslutat parti. Skapa ett nytt.',
+      serverFull: 'Servern har redan så många partier den klarar. Försök igen om en stund.',
+      tooManyRooms: 'Du har redan för många öppna partier. Avsluta ett innan du skapar ett nytt.',
+      notAPlayer: 'Du spelar inte i det här partiet.',
+      notPlaying: 'Partiet pågår inte.',
       notYourTurn: 'Det är inte din tur.',
       flagged: 'Tiden är ute.',
       illegal: 'Ogiltigt drag.',
       unknown: 'Servern nekade begäran.',
     },
     connecting: 'Ansluter till partiet…',
+    gameLabel: 'Parti {slug}',
     serverDown: 'Spelservern kan inte nås',
+    serverDownHint:
+      'Livetjänsten svarar inte. Spela mot datorn så länge: det körs helt i webbläsaren.',
     reconnecting:
       'Anslutningen bröts, ansluter igen. Din plats är kvar: du förlorar bara om motståndaren väntar, och aldrig före halva tiden.',
     waitingPlayer: 'Väntar…',
@@ -327,7 +335,10 @@ export const sv: Traduction = {
     drawOffered: 'Motståndaren erbjuder remi.',
     drawOfferedHint: 'Acceptera eller avböj nedan.',
     chat: 'Chatt',
+    chatDialog: 'Partichatt',
+    chatClose: 'Stäng chatten',
     chatEmpty: 'Säg hej till din motståndare.',
+    messageActions: 'Rapportera eller blockera {nom}',
     report: 'Anmäl',
     reported: 'Anmält',
     block: 'Blockera {nom}',
@@ -337,11 +348,13 @@ export const sv: Traduction = {
     blockedLine: 'Du har blockerat {nom}: meddelandena är dolda.',
     unblock: 'Avblockera',
     chatPlaceholder: 'Meddelande…',
+    chatAria: 'Chattmeddelande',
     chatSend: 'Skicka',
     waitingOpponent: 'Väntar på motståndaren…',
     waitingOpponentHint: 'Dela sidans adress. Partiet börjar så fort någon kommer.',
     copyLink: 'Kopiera länken',
     coachPanel: 'Tränaren',
+    aboutMove: 'Om {coup} ·',
   },
 
   appariement: {
@@ -430,6 +443,18 @@ export const sv: Traduction = {
     allUpToDate: 'Allt är klart',
     allUpToDateDetail: 'Utmaningen är löst och inget parti väntar. Kvar är glädjen i att spela.',
     playAGame: 'Spela ett parti',
+  },
+
+  local: {
+    flipBoard: 'Vänd brädet',
+    undoLast: 'Ångra senaste draget',
+    gameOver: 'Partiet är slut',
+    boardTurning: 'Draget är gjort: brädet vänds…',
+    turnTo: '{couleur} vid draget',
+    toMove: 'Vid draget',
+    autoFlip: 'Automatisk vändning',
+    autoFlipHint:
+      'Brädet vänds efter varje drag så att var och en ser det från sin sida. Det väntar en sekund så att draget hinner synas. Bra när telefonen ligger mellan er.',
   },
 
   myGames: {
@@ -808,6 +833,7 @@ export const sv: Traduction = {
   },
 
   principles: {
+    opening: 'Öppning',
     allPhases: 'Allt',
   },
 
@@ -824,6 +850,7 @@ export const sv: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'Lösningen är {coup}',
     title: 'Problem',
     streakChip: 'svit på {n}',
     subtitle: 'Sex miljoner taktiska ställningar, ordnade efter tema och nivå.',
@@ -841,18 +868,31 @@ export const sv: Traduction = {
     allThemes: 'Alla teman',
     streak: 'Svit',
     loadFailed: 'Det gick inte att ladda ett problem.',
+    unusable: 'Pusslet går inte att använda',
+    unusableHint: 'Pusslets ställning stämmer inte med lösningen. Nästa blir bra.',
     noneAvailable: 'Inget problem tillgängligt',
+    emptyBase: 'Pusslen är snart tillbaka. Försök igen om en stund.',
     serviceDown: 'Pusseltjänsten går inte att nå.',
+    spokenWhite: 'Vit vid draget. Hitta bästa draget.',
+    spokenBlack: 'Svart vid draget. Hitta bästa draget.',
     onlyOne: 'Hitta det bästa draget. Det finns bara ett.',
+    findBest: '— hitta bästa draget',
     notIt: 'Det är inte det. Ett försök till.',
     solutionIs: 'Lösning:',
     dailyDone: 'Dagens utmaning klar!',
     dailyAlreadyDone: 'redan gjort i dag',
+    dailyOnlyOne: 'en enda ställning',
     timedRun: 'På tid',
     solvedTitle: 'Löst!',
+    solvedDaily: 'Det var dagens ställning, samma för alla på din nivå. Nästa kommer vid midnatt.',
     solvedFirstTry: 'På första försöket. Precis det gällde det att se.',
+    solvedAfterTries: 'Bra spelat. Gör ett till på samma tema så att motivet fastnar.',
     failedTitle: 'Miss',
     shouldHavePlayed: 'Draget var',
+    replayRevealed:
+      'Spela ställningen igen: genom att göra draget själv lär du dig känna igen motivet direkt.',
+    replayOrReveal:
+      'Spela ställningen igen, eller be om lösningen om du kört fast: genom att göra draget själv lär du dig känna igen motivet.',
     whatToSee: 'Vad som fanns att se',
     puzzleRating: 'Problemranking: {cote}',
     skip: 'Hoppa över',
@@ -860,12 +900,35 @@ export const sv: Traduction = {
     myQuests: 'Mina uppdrag',
     leaveDaily: 'Andra problem',
     seeCategory: 'Visa kategorin',
+    accountHint:
+      'Skapa ett konto för att följa din pusselrating och slippa samma ställningar igen.',
+    themeNames: {
+      all: 'Alla',
+      fork: 'Gaffel',
+      pin: 'Bindning',
+      skewer: 'Spett',
+      discoveredAttack: 'Avdragsattack',
+      hangingPiece: 'Hängande pjäs',
+      mateIn1: 'Matt i 1',
+      mateIn2: 'Matt i 2',
+      backRankMate: 'Bakradsmatt',
+      sacrifice: 'Offer',
+      promotion: 'Förvandling',
+      zugzwang: 'Dragtvång',
+      trappedPiece: 'Fångad pjäs',
+      quietMove: 'Tyst drag',
+    },
     dailyPuzzle: 'Dagens problem',
   },
 
   session: {
     title: 'Träningsparti',
+    beforeStarting: 'Innan du börjar',
     commentEachMove: 'Kommentera varje drag',
+  },
+
+  coach: {
+    opening: 'Öppning',
   },
 
   revoir: {
@@ -876,7 +939,11 @@ export const sv: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} fel av {max}',
+    errorsOfOne: '{n} fel av {max}',
     title: 'På tid',
+    whiteToPlay: 'Vit vid draget: hitta draget, snabbt.',
+    blackToPlay: 'Svart vid draget: hitta draget, snabbt.',
     hint: 'Problem efter problem, allt svårare. Tre fel och det är slut.',
     threeMinutes: '3 minuter',
     threeMinutesHint: 'Den mest intensiva. Du slutar räkna och börjar känna igen.',
@@ -890,6 +957,10 @@ export const sv: Traduction = {
       'Pussel lär dig hitta, det här lär dig känna igen. Det är det som saknas mest i snabba partier.',
     backToPuzzles: 'Tillbaka till problemen',
     solvedCount: 'lösta pussel',
+    solvedOne: 'pussel löst',
+    recordIs: 'Ditt rekord:',
+    puzzlesWord: 'pussel.',
+    solvedWord: 'lösta',
     newRecord: 'Nytt rekord',
     recordStays: 'Ditt rekord är fortfarande {n}.',
     playAgain: 'Spela igen',
@@ -899,19 +970,40 @@ export const sv: Traduction = {
 
   correspondence: {
     daysLeft: '{n} dagar kvar',
+    dayLeftOne: '{n} dag kvar',
     title: 'Korrespondens',
     hint: 'Ett drag när du kan. Ingen väntar framför en skärm.',
     needsAccount: 'Korrespondens kräver ett konto',
+    needsAccountHint: 'Ett parti som varar i veckor måste hitta dig igen från gång till gång.',
+    moveRefused: 'Draget avvisades.',
     noGame: 'Inget parti. Starta ett med någon från din kontaktlista.',
     newGame: 'Nytt parti',
+    newGameHint: 'Det startas från spelskärmen genom att välja tid i dagar.',
     playSomeone: 'Spela mot någon',
     yourTurnIn: 'Din tur: {temps}',
     waiting: 'Väntar',
+    finished: 'avslutat · {resultat}',
+    yourTurnShort: 'din tur · {temps}',
+    waitingShort: 'väntar',
     overdue: 'tiden har gått ut',
     hoursLeft: '{n} h kvar',
     resignConfirm: 'Ge upp det här partiet?',
+    pickAGame: 'Välj ett parti till vänster, eller börja ett med någon från din lista.',
     versus: 'mot {nom}',
+    youPlayDay: '· din färg: {couleur} · dagar per drag: {n}',
+    youPlayDays: '· din färg: {couleur} · dagar per drag: {n}',
     gameOver: 'Partiet är slut: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Inga drag registrerade.',
+    noMoveHint: 'Anslut ett elektroniskt bräde så skrivs partiet av sig självt.',
+    intro:
+      'Lägg enheten mellan spelarna. Var och en trycker på sin sida efter draget, som på en mekanisk klocka. Med ett elektroniskt bräde behöver du inte röra något: det ser draget, växlar klockan och skriver partiet.',
+    start: 'Starta: vit vid draget',
+    startHint: 'Första trycket startar vits klocka utan att dra av tid.',
+    analyse: 'Analysera partiet',
+    asSeenByBoard: 'Partiet som brädet såg det',
   },
 
   savedAnalyses: {
@@ -1429,12 +1521,39 @@ export const sv: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Steg {n} / {total}',
+    wrongMove: 'Det är inte det väntade draget. Försök igen.',
+    cannotShow: 'Draget kan inte visas här.',
+    notFound: 'Lektionen hittades inte',
+    notFoundHint: 'Lektionen finns inte, eller har bytt namn.',
+    backToCurriculum: 'Tillbaka till programmet',
+    yourTurn: 'Din tur.',
     coach: 'Tränaren',
     muteCoach: 'Stäng av tränarens röst',
     unmuteCoach: 'Slå på tränarens röst',
+    replay: 'Lyssna igen',
     previous: 'Föregående',
     nextLesson: 'Nästa lektion',
+    replayStep: 'Gör om steget',
+    trapBrief: 'Innan du börjar',
+    trapOpening: 'Öppning',
+    trapSide: 'Du spelar',
+    trapSideWhite: 'Du spelar vit',
+    trapSideBlack: 'Du spelar svart',
+    trapRisk: 'Om motståndaren inte nappar',
+    trapTheme: 'Motiv',
+    trapLength: '{minutes} min · {steps} steg',
+    trapDiscover: 'Upptäck',
+    trapDiscoverHint: 'coachen förklarar varje drag',
     trapResume: 'Fortsätt',
+    trapResumeHint: 'du är på steg {n}',
+    trapRevise: 'Repetera',
+    trapReviseHint: 'spela varianten utan hjälp',
+    trapVerified: 'Varianten kontrollerad drag för drag',
+    trapBackToBrief: 'Tillbaka till översikten',
+    revisionBadge: 'Repetition',
+    revisionSilent: 'Coachen är tyst. Spela varianten ur minnet.',
+    revisionWatch: 'Titta: det här draget spelas av sig självt.',
   },
 
   lessonExtra: {
@@ -1444,8 +1563,34 @@ export const sv: Traduction = {
 
   draw: {
     title: 'Lottning',
+    intro:
+      'Färgerna i ett parti, paren i en rond, turordningen. En lottning som alla ser och ingen ifrågasätter.',
+    what: 'Vad ska lottas',
+    colours: 'Färger',
+    pairs: 'Par',
+    firstPlayer: 'Första spelaren',
+    secondPlayer: 'Andra spelaren',
+    player1: 'Spelare 1',
+    player2: 'Spelare 2',
+    drawAgain: 'Lotta igen',
     white: 'Vit',
     black: 'Svart',
+    hasColour: 'har {couleur}',
+    playersCount: '{n} spelare',
+    onePlayer: '{n} spelare',
+    table: 'Bräde {n}',
+    sitsOut: 'står över den här ronden.',
+    drawOrder: 'Lotta ordningen',
+    order: 'Ordning',
+    drawColours: 'Lotta färgerna',
+    result: 'Lottningens resultat',
+    playersOnePerLine: 'Spelarna, en per rad',
+    noName: 'Inga namn än.',
+    oddNumber: '— udda antal: någon står över.',
+    redoPairs: 'Gör om paren',
+    makePairs: 'Gör paren',
+    tables: 'Bräden',
+    reshuffle: 'Blanda igen',
   },
 
   arena: {
@@ -1513,14 +1658,31 @@ export const sv: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'ledig plats',
+    versusWord: 'mot',
     yourFriend: 'din vän',
     join: 'gå med',
+    spectators: '{n} tittar på',
+    spectatorsOne: '{n} tittar på',
+    secondsAgo: 'för {n} s sedan',
+    minutesAgo: 'för {n} min sedan',
     intro: 'Pågående partier, partier som söker motståndare och vad dina vänner spelar mot datorn.',
+    backToLiveOne: 'Tillbaka till live: {n} drag efter',
+    backToLiveMany: 'Tillbaka till live: {n} drag efter',
+    noEval: 'Ingen värdering visas medan partiet pågår: {raison} Genomgången kommer på slutet.',
+    noEvalReason: 'det vore ett sätt att viska draget via chatten.',
     serverDown: 'Spelservern kan inte nås',
+    serverDownHint: 'Det går inte att se vem som spelar. Kontrollera att partiservern är igång.',
     noFriendPlaying: 'Ingen av dina vänner spelar just nu',
+    noFriendPlayingHint:
+      'Så fort någon börjar ett parti visas det här, och du kan följa det drag för drag.',
     seeAllGames: 'Visa alla partier',
     nobodyPlaying: 'Ingen spelar just nu',
+    nobodyPlayingHint: 'Påbörjade partier visas här, och du kan följa dem drag för drag.',
+    freeSeat: ' · en ledig plats',
     rated: ' · ratat',
+    notPlaying: '{pseudo} spelar inte just nu',
+    youAreWatching: 'Du tittar på partiet av',
     seeWhoPlays: 'Se vilka som spelar',
   },
 
@@ -1591,6 +1753,34 @@ export const sv: Traduction = {
   api: {
     passwordTooShort: 'Lösenordet är för kort (minst 8 tecken).',
     illegalMove: 'Ogiltigt drag.',
+    noPuzzle: 'Pusslen är snart tillbaka. Försök igen om en stund.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Hängande pjäs',
+    },
+    fork: {
+      name: 'Gaffel',
+    },
+    pin: {
+      name: 'Bindning',
+    },
+    skewer: {
+      name: 'Spett',
+    },
+    backRankMate: {
+      name: 'Bakradsmatt',
+    },
+    sacrifice: {
+      name: 'Offer',
+    },
+    promotion: {
+      name: 'Förvandling',
+    },
+    zugzwang: {
+      name: 'Dragtvång',
+    },
   },
 
   qualites: {
@@ -1632,6 +1822,14 @@ export const sv: Traduction = {
     paceBlitz: 'Blixt',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Fångad pjäs',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Android-appen',
     installDesktop: 'Installera på datorn',
@@ -1668,6 +1866,7 @@ export const sv: Traduction = {
     tournaments: 'Turneringar',
     computerTournament: 'Turnering mot datorn',
     vision: 'Brädblick',
+    lessonNotFound: 'Lektionen hittades inte',
   },
 
   crash: {
@@ -1758,6 +1957,7 @@ export const sv: Traduction = {
     statusResign: 'Uppgivet',
     statusTimeout: 'Tiden ute',
     statusStalemate: 'Patt',
+    filterAll: 'Alla',
     filterOnline: 'Online',
     online: 'online',
     gamesCount: '{n} partier',

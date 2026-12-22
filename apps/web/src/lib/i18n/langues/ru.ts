@@ -303,14 +303,23 @@ export const ru: Traduction = {
   live: {
     errors: {
       tooFast: 'Слишком много действий сразу. Подожди немного.',
+      missingSlug: 'Нет идентификатора партии.',
       linkUsed: 'Эта ссылка уже от завершённой партии. Создай новую.',
+      serverFull: 'Сервер полностью занят партиями. Попробуй чуть позже.',
+      tooManyRooms:
+        'У тебя слишком много открытых партий. Заверши одну, прежде чем создавать новую.',
+      notAPlayer: 'Ты не участвуешь в этой партии.',
+      notPlaying: 'Партия не идёт.',
       notYourTurn: 'Сейчас не твой ход.',
       flagged: 'Время вышло.',
       illegal: 'Недопустимый ход.',
       unknown: 'Сервер отклонил запрос.',
     },
     connecting: 'Подключение к партии…',
+    gameLabel: 'Партия {slug}',
     serverDown: 'Игровой сервер недоступен',
+    serverDownHint:
+      'Игровой сервис не отвечает. А пока сыграй с компьютером: это работает прямо в браузере.',
     reconnecting:
       'Связь потеряна, переподключаемся. Место за тобой: поражение возможно, только если соперник ждёт, и не раньше половины времени.',
     waitingPlayer: 'Ожидание…',
@@ -327,7 +336,10 @@ export const ru: Traduction = {
     drawOffered: 'Соперник предлагает ничью.',
     drawOfferedHint: 'Прими или отклони ниже.',
     chat: 'Чат',
+    chatDialog: 'Чат партии',
+    chatClose: 'Закрыть чат',
     chatEmpty: 'Поздоровайся с соперником.',
+    messageActions: 'Пожаловаться на {nom} или заблокировать',
     report: 'Пожаловаться',
     reported: 'Жалоба отправлена',
     block: 'Заблокировать {nom}',
@@ -337,12 +349,14 @@ export const ru: Traduction = {
     blockedLine: '{nom} в блокировке: сообщения скрыты.',
     unblock: 'Разблокировать',
     chatPlaceholder: 'Сообщение…',
+    chatAria: 'Сообщение в чат',
     chatSend: 'Отправить',
     waitingOpponent: 'Ждём соперника…',
     waitingOpponentHint:
       'Поделись адресом этой страницы. Партия начнётся, как только соперник придёт.',
     copyLink: 'Скопировать ссылку',
     coachPanel: 'Тренер',
+    aboutMove: 'О ходе {coup} ·',
   },
 
   appariement: {
@@ -429,6 +443,18 @@ export const ru: Traduction = {
     allUpToDate: 'Всё сделано',
     allUpToDateDetail: 'Задача решена, ни одна партия не ждёт. Остаётся удовольствие от игры.',
     playAGame: 'Сыграть партию',
+  },
+
+  local: {
+    flipBoard: 'Повернуть доску',
+    undoLast: 'Отменить последний ход',
+    gameOver: 'Партия окончена',
+    boardTurning: 'Ход сделан: доска поворачивается…',
+    turnTo: 'Ход: {couleur}',
+    toMove: 'Ходит',
+    autoFlip: 'Автоповорот',
+    autoFlipHint:
+      'Доска поворачивается после каждого хода, чтобы каждый видел её со своей стороны. Пауза в секунду даёт увидеть ход. Удобно, когда телефон лежит между вами.',
   },
 
   myGames: {
@@ -803,6 +829,7 @@ export const ru: Traduction = {
   },
 
   principles: {
+    opening: 'Дебют',
     allPhases: 'Всё',
   },
 
@@ -819,6 +846,7 @@ export const ru: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'Решение: {coup}',
     title: 'Задачи',
     streakChip: 'серия: {n}',
     subtitle: 'Шесть миллионов тактических позиций, по темам и по уровню.',
@@ -836,18 +864,31 @@ export const ru: Traduction = {
     allThemes: 'Все темы',
     streak: 'Серия',
     loadFailed: 'Не удалось загрузить задачу.',
+    unusable: 'Эта задача негодна',
+    unusableHint: 'Позиция этой задачи не соответствует решению. Следующая будет в порядке.',
     noneAvailable: 'Нет доступных задач',
+    emptyBase: 'Задачи скоро вернутся. Попробуй чуть позже.',
     serviceDown: 'Сервис задач недоступен.',
+    spokenWhite: 'Ход белых. Найди лучший ход.',
+    spokenBlack: 'Ход чёрных. Найди лучший ход.',
     onlyOne: 'Найди лучший ход. Он только один.',
+    findBest: '— найди лучший ход',
     notIt: 'Не тот. Ещё одна попытка.',
     solutionIs: 'Решение:',
     dailyDone: 'Задача дня решена!',
     dailyAlreadyDone: 'сегодня уже решено',
+    dailyOnlyOne: 'одна позиция',
     timedRun: 'На время',
     solvedTitle: 'Решено!',
+    solvedDaily: 'Это была позиция дня, одна для всех твоего уровня. Следующая появится в полночь.',
     solvedFirstTry: 'С первого раза. Именно это и нужно было увидеть.',
+    solvedAfterTries: 'Отлично. Реши ещё одну на ту же тему, чтобы закрепить мотив.',
     failedTitle: 'Мимо',
     shouldHavePlayed: 'Ход был',
+    replayRevealed:
+      'Сыграй позицию ещё раз: делая ход самостоятельно, начинаешь узнавать мотив с первого взгляда.',
+    replayOrReveal:
+      'Сыграй позицию ещё раз или попроси решение: делая ход самостоятельно, начинаешь узнавать мотив с первого взгляда.',
     whatToSee: 'Что нужно было увидеть',
     puzzleRating: 'Рейтинг задач: {cote}',
     skip: 'Пропустить',
@@ -855,12 +896,35 @@ export const ru: Traduction = {
     myQuests: 'Мои задания',
     leaveDaily: 'Другие задачи',
     seeCategory: 'Показать тему',
+    accountHint:
+      'Создай аккаунт, чтобы следить за рейтингом задач и не видеть одни и те же позиции.',
+    themeNames: {
+      all: 'Все',
+      fork: 'Вилка',
+      pin: 'Связка',
+      skewer: 'Линейный удар',
+      discoveredAttack: 'Вскрытое нападение',
+      hangingPiece: 'Незащищённая фигура',
+      mateIn1: 'Мат в 1 ход',
+      mateIn2: 'Мат в 2 хода',
+      backRankMate: 'Мат на последней горизонтали',
+      sacrifice: 'Жертва',
+      promotion: 'Превращение',
+      zugzwang: 'Цугцванг',
+      trappedPiece: 'Пойманная фигура',
+      quietMove: 'Тихий ход',
+    },
     dailyPuzzle: 'Задача дня',
   },
 
   session: {
     title: 'Тренировочная партия',
+    beforeStarting: 'Перед началом',
     commentEachMove: 'Комментировать каждый ход',
+  },
+
+  coach: {
+    opening: 'Дебют',
   },
 
   revoir: {
@@ -871,7 +935,11 @@ export const ru: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Ошибок: {n} из {max}',
+    errorsOfOne: 'Ошибок: {n} из {max}',
     title: 'На время',
+    whiteToPlay: 'Ход белых: найди ход, быстро.',
+    blackToPlay: 'Ход чёрных: найди ход, быстро.',
     hint: 'Задача за задачей, всё труднее. Три ошибки, и конец.',
     threeMinutes: '3 минуты',
     threeMinutesHint: 'Самый напряжённый. Уже не считаешь, а узнаёшь.',
@@ -885,6 +953,10 @@ export const ru: Traduction = {
       'Задачи учат находить, а эта гонка — узнавать. Этого больше всего не хватает в быстрых партиях.',
     backToPuzzles: 'Назад к задачам',
     solvedCount: 'решено задач',
+    solvedOne: 'задача решена',
+    recordIs: 'Твой рекорд:',
+    puzzlesWord: 'задач.',
+    solvedWord: 'решено',
     newRecord: 'Новый рекорд',
     recordStays: 'Твой рекорд прежний: {n}.',
     playAgain: 'Ещё раз',
@@ -894,19 +966,40 @@ export const ru: Traduction = {
 
   correspondence: {
     daysLeft: 'осталось дней: {n}',
+    dayLeftOne: 'остался {n} день',
     title: 'По переписке',
     hint: 'Ход, когда удобно. Никто не ждёт у экрана.',
     needsAccount: 'Для игры по переписке нужен аккаунт',
+    needsAccountHint: 'Партия длиной в недели должна находить тебя при каждом входе.',
+    moveRefused: 'Ход отклонён.',
     noGame: 'Партий нет. Начни с кем-нибудь из контактов.',
     newGame: 'Новая партия',
+    newGameHint: 'Она начинается с экрана игры: выбери контроль в днях.',
     playSomeone: 'Сыграть с кем-то',
     yourTurnIn: 'Твой ход: {temps}',
     waiting: 'Ожидание',
+    finished: 'окончена · {resultat}',
+    yourTurnShort: 'твой ход · {temps}',
+    waitingShort: 'ожидание',
     overdue: 'срок истёк',
     hoursLeft: 'осталось {n} ч',
     resignConfirm: 'Сдать эту партию?',
+    pickAGame: 'Выбери партию слева или начни новую с кем-то из списка.',
     versus: 'соперник: {nom}',
+    youPlayDay: '· твой цвет: {couleur} · дней на ход: {n}',
+    youPlayDays: '· твой цвет: {couleur} · дней на ход: {n}',
     gameOver: 'Партия окончена: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ходов не записано.',
+    noMoveHint: 'Подключи электронную доску, и партия запишется сама.',
+    intro:
+      'Положи устройство между игроками. Каждый касается своей стороны после хода, как на механических часах. С электронной доской ничего касаться не надо: она видит ход, переключает часы и записывает партию.',
+    start: 'Начать: ход белых',
+    startHint: 'Первое касание запускает часы белых, не отнимая времени.',
+    analyse: 'Анализировать партию',
+    asSeenByBoard: 'Партия, какой её видела доска',
   },
 
   savedAnalyses: {
@@ -1419,12 +1512,39 @@ export const ru: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Шаг {n} / {total}',
+    wrongMove: 'Это не тот ход. Попробуй ещё раз.',
+    cannotShow: 'Ход нельзя показать здесь.',
+    notFound: 'Урок не найден',
+    notFoundHint: 'Этого урока нет, или он переименован.',
+    backToCurriculum: 'Назад к программе',
+    yourTurn: 'Твой ход.',
     coach: 'Тренер',
     muteCoach: 'Выключить голос тренера',
     unmuteCoach: 'Включить голос тренера',
+    replay: 'Послушать ещё раз',
     previous: 'Назад',
     nextLesson: 'Следующий урок',
+    replayStep: 'Повторить шаг',
+    trapBrief: 'Перед началом',
+    trapOpening: 'Дебют',
+    trapSide: 'Ты играешь',
+    trapSideWhite: 'Ты играешь белыми',
+    trapSideBlack: 'Ты играешь чёрными',
+    trapRisk: 'Если соперник не попался',
+    trapTheme: 'Мотив',
+    trapLength: '{minutes} мин · шагов: {steps}',
+    trapDiscover: 'Изучить',
+    trapDiscoverHint: 'тренер объясняет каждый ход',
     trapResume: 'Продолжить',
+    trapResumeHint: 'ты на шаге {n}',
+    trapRevise: 'Повторить',
+    trapReviseHint: 'сыграть вариант без подсказок',
+    trapVerified: 'Вариант проверен ход за ходом',
+    trapBackToBrief: 'Назад к описанию',
+    revisionBadge: 'Повторение',
+    revisionSilent: 'Тренер молчит. Сыграй вариант по памяти.',
+    revisionWatch: 'Смотри: этот ход делается сам.',
   },
 
   lessonExtra: {
@@ -1434,8 +1554,34 @@ export const ru: Traduction = {
 
   draw: {
     title: 'Жеребьёвка',
+    intro:
+      'Цвета в партии, пары тура, порядок выступления. Жеребьёвка, которую видят все и никто не оспорит.',
+    what: 'Что разыграть',
+    colours: 'Цвета',
+    pairs: 'Пары',
+    firstPlayer: 'Первый игрок',
+    secondPlayer: 'Второй игрок',
+    player1: 'Игрок 1',
+    player2: 'Игрок 2',
+    drawAgain: 'Ещё раз',
     white: 'Белые',
     black: 'Чёрные',
+    hasColour: 'цвет: {couleur}',
+    playersCount: 'игроков: {n}',
+    onePlayer: 'игроков: {n}',
+    table: 'Доска {n}',
+    sitsOut: 'пропускает этот тур.',
+    drawOrder: 'Разыграть порядок',
+    order: 'Порядок',
+    drawColours: 'Разыграть цвета',
+    result: 'Результат жеребьёвки',
+    playersOnePerLine: 'Игроки, по одному в строке',
+    noName: 'Имён пока нет.',
+    oddNumber: '— нечётное число: кто-то пропустит тур.',
+    redoPairs: 'Составить пары заново',
+    makePairs: 'Составить пары',
+    tables: 'Доски',
+    reshuffle: 'Перемешать заново',
   },
 
   arena: {
@@ -1503,14 +1649,31 @@ export const ru: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'свободное место',
+    versusWord: 'против',
     yourFriend: 'твой друг',
     join: 'войти',
+    spectators: 'зрителей: {n}',
+    spectatorsOne: 'зрителей: {n}',
+    secondsAgo: '{n} с назад',
+    minutesAgo: '{n} мин назад',
     intro: 'Идущие партии, партии в поиске соперника и игры друзей с компьютером.',
+    backToLiveOne: 'К прямой трансляции: отставание {n} ход.',
+    backToLiveMany: 'К прямой трансляции: отставание {n} ход.',
+    noEval: 'Пока идёт партия, оценка не показывается: {raison} Разбор появится в конце.',
+    noEvalReason: 'так можно было бы подсказать ход через чат.',
     serverDown: 'Игровой сервер недоступен',
+    serverDownHint: 'Не узнать, кто играет. Проверь, работает ли сервер партий.',
     noFriendPlaying: 'Никто из друзей сейчас не играет',
+    noFriendPlayingHint:
+      'Как только кто-то начнёт партию, она появится здесь, и её можно будет смотреть ход за ходом.',
     seeAllGames: 'Все партии',
     nobodyPlaying: 'Сейчас никто не играет',
+    nobodyPlayingHint: 'Начатые партии появятся здесь, их можно смотреть ход за ходом.',
+    freeSeat: ' · есть место',
     rated: ' · рейтинговая',
+    notPlaying: '{pseudo} сейчас не играет',
+    youAreWatching: 'Ты смотришь партию игрока',
     seeWhoPlays: 'Кто сейчас играет',
   },
 
@@ -1581,6 +1744,34 @@ export const ru: Traduction = {
   api: {
     passwordTooShort: 'Пароль слишком короткий (минимум 8 символов).',
     illegalMove: 'Недопустимый ход.',
+    noPuzzle: 'Задачи скоро вернутся. Попробуй чуть позже.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Незащищённая фигура',
+    },
+    fork: {
+      name: 'Вилка',
+    },
+    pin: {
+      name: 'Связка',
+    },
+    skewer: {
+      name: 'Линейный удар',
+    },
+    backRankMate: {
+      name: 'Мат на последней горизонтали',
+    },
+    sacrifice: {
+      name: 'Жертва',
+    },
+    promotion: {
+      name: 'Превращение',
+    },
+    zugzwang: {
+      name: 'Цугцванг',
+    },
   },
 
   qualites: {
@@ -1622,6 +1813,14 @@ export const ru: Traduction = {
     paceBlitz: 'Блиц',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Пойманная фигура',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Приложение для Android',
     installDesktop: 'Установить на компьютер',
@@ -1658,6 +1857,7 @@ export const ru: Traduction = {
     tournaments: 'Турниры',
     computerTournament: 'Турнир с компьютером',
     vision: 'Видение доски',
+    lessonNotFound: 'Урок не найден',
   },
 
   crash: {
@@ -1748,6 +1948,7 @@ export const ru: Traduction = {
     statusResign: 'Сдача',
     statusTimeout: 'Время вышло',
     statusStalemate: 'Пат',
+    filterAll: 'Все',
     filterOnline: 'В сети',
     online: 'в сети',
     gamesCount: 'Партий: {n}',

@@ -296,14 +296,21 @@ export const zh: Traduction = {
   live: {
     errors: {
       tooFast: '操作过于频繁，请稍等。',
+      missingSlug: '缺少对局编号。',
       linkUsed: '该链接属于已结束的对局，请新建一局。',
+      serverFull: '服务器上的对局已满，请稍后再试。',
+      tooManyRooms: '你打开的对局太多了。请先下完一局再创建。',
+      notAPlayer: '你不是这局的棋手。',
+      notPlaying: '对局未在进行。',
       notYourTurn: '还没轮到你。',
       flagged: '时间到。',
       illegal: '不合规则的着法。',
       unknown: '服务器拒绝了请求。',
     },
     connecting: '正在连接对局…',
+    gameLabel: '对局 {slug}',
     serverDown: '无法连接对局服务器',
+    serverDownHint: '实时服务没有响应。可以先与电脑对弈：完全在浏览器中运行。',
     reconnecting:
       '连接中断，正在重连。你的位置会保留：只有对手在等待时才会判负，且不会早于用时的一半。',
     waitingPlayer: '等待中…',
@@ -320,7 +327,10 @@ export const zh: Traduction = {
     drawOffered: '对手提议和棋。',
     drawOfferedHint: '请在下方接受或拒绝。',
     chat: '聊天',
+    chatDialog: '对局聊天',
+    chatClose: '关闭聊天',
     chatEmpty: '跟对手打个招呼吧。',
+    messageActions: '举报或屏蔽 {nom}',
     report: '举报',
     reported: '已举报',
     block: '屏蔽 {nom}',
@@ -330,11 +340,13 @@ export const zh: Traduction = {
     blockedLine: '你已屏蔽 {nom}，其消息已隐藏。',
     unblock: '取消屏蔽',
     chatPlaceholder: '消息…',
+    chatAria: '聊天消息',
     chatSend: '发送',
     waitingOpponent: '正在等待对手…',
     waitingOpponentHint: '分享本页地址，对手一到对局就开始。',
     copyLink: '复制链接',
     coachPanel: '教练',
+    aboutMove: '关于 {coup} ·',
   },
 
   appariement: {
@@ -421,6 +433,18 @@ export const zh: Traduction = {
     allUpToDate: '全部完成',
     allUpToDateDetail: '挑战已解开，没有对局在等你。剩下的就是下棋的乐趣。',
     playAGame: '下一盘棋',
+  },
+
+  local: {
+    flipBoard: '翻转棋盘',
+    undoLast: '撤销上一步',
+    gameOver: '对局结束',
+    boardTurning: '已走棋：棋盘正在翻转…',
+    turnTo: '轮到{couleur}',
+    toMove: '轮到走棋',
+    autoFlip: '自动翻转',
+    autoFlipHint:
+      '每步之后棋盘会翻转，让双方都从自己一侧看。翻转前停一秒，好看清刚走的棋。手机放在两人中间时很方便。',
   },
 
   myGames: {
@@ -785,6 +809,7 @@ export const zh: Traduction = {
   },
 
   principles: {
+    opening: '开局',
     allPhases: '全部',
   },
 
@@ -801,6 +826,7 @@ export const zh: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: '答案是 {coup}',
     title: '战术题',
     streakChip: '连对 {n} 题',
     subtitle: '六百万个战术局面，按主题和水平分类。',
@@ -818,18 +844,29 @@ export const zh: Traduction = {
     allThemes: '全部主题',
     streak: '连胜',
     loadFailed: '无法加载棋题。',
+    unusable: '这道谜题无法使用',
+    unusableHint: '这道谜题的局面与答案不符。下一题会正常。',
     noneAvailable: '没有可用的棋题',
+    emptyBase: '谜题很快恢复，请稍后再试。',
     serviceDown: '谜题服务无法连接。',
+    spokenWhite: '白方走。找出最佳着法。',
+    spokenBlack: '黑方走。找出最佳着法。',
     onlyOne: '找出最佳着法，只有一个。',
+    findBest: '— 找出最佳着法',
     notIt: '不是这步，再试一次。',
     solutionIs: '答案：',
     dailyDone: '每日挑战完成！',
     dailyAlreadyDone: '今天已完成',
+    dailyOnlyOne: '只有一个局面',
     timedRun: '限时挑战',
     solvedTitle: '解出来了！',
+    solvedDaily: '这是今天的局面，同水平的人都一样。下一个在午夜到来。',
     solvedFirstTry: '一次就找到了，要看的正是这个。',
+    solvedAfterTries: '下得好。再做一道同主题的，巩固这个套路。',
     failedTitle: '没找到',
     shouldHavePlayed: '正确着法是',
+    replayRevealed: '把这个局面再下一遍：亲手走出这步，才能一眼认出套路。',
+    replayOrReveal: '再下一遍，卡住了就看答案：亲手走出这步，才能一眼认出套路。',
     whatToSee: '要看出的要点',
     puzzleRating: '棋题等级分：{cote}',
     skip: '跳过',
@@ -837,12 +874,34 @@ export const zh: Traduction = {
     myQuests: '我的任务',
     leaveDaily: '其他棋题',
     seeCategory: '显示类别',
+    accountHint: '创建账号可跟踪谜题分，并避免重复局面。',
+    themeNames: {
+      all: '全部',
+      fork: '捉双',
+      pin: '牵制',
+      skewer: '串击',
+      discoveredAttack: '闪击',
+      hangingPiece: '悬子',
+      mateIn1: '一步杀',
+      mateIn2: '两步杀',
+      backRankMate: '底线杀',
+      sacrifice: '弃子',
+      promotion: '升变',
+      zugzwang: '楚茨文克',
+      trappedPiece: '困子',
+      quietMove: '静着',
+    },
     dailyPuzzle: '每日一题',
   },
 
   session: {
     title: '训练对局',
+    beforeStarting: '开始之前',
     commentEachMove: '讲解每一步',
+  },
+
+  coach: {
+    opening: '开局',
   },
 
   revoir: {
@@ -853,7 +912,11 @@ export const zh: Traduction = {
   },
 
   rush: {
+    errorsOf: '{max} 次错误已用 {n} 次',
+    errorsOfOne: '{max} 次错误已用 {n} 次',
     title: '限时挑战',
+    whiteToPlay: '白方走：快找出着法。',
+    blackToPlay: '黑方走：快找出着法。',
     hint: '一题接一题，越来越难。错三次就结束。',
     threeMinutes: '3 分钟',
     threeMinutesHint: '最紧张的模式：不再计算，而是一眼认出。',
@@ -866,6 +929,10 @@ export const zh: Traduction = {
     footer: '普通谜题教你寻找，这里教你识别。快棋中最缺的正是这一点。',
     backToPuzzles: '返回棋题',
     solvedCount: '已解谜题',
+    solvedOne: '题已解',
+    recordIs: '你的纪录：',
+    puzzlesWord: '题。',
+    solvedWord: '已解',
     newRecord: '新纪录',
     recordStays: '你的纪录仍是 {n}。',
     playAgain: '再来一次',
@@ -875,19 +942,40 @@ export const zh: Traduction = {
 
   correspondence: {
     daysLeft: '剩 {n} 天',
+    dayLeftOne: '还剩 {n} 天',
     title: '通信棋',
     hint: '有空就走一步，没有人在屏幕前等着。',
     needsAccount: '通讯棋需要账号',
+    needsAccountHint: '持续数周的对局，需要每次都能认出你。',
+    moveRefused: '着法被拒绝。',
     noGame: '没有对局。和通讯录里的人开始一盘吧。',
     newGame: '新对局',
+    newGameHint: '在对弈页面选择以天计的用时即可开始。',
     playSomeone: '与人对弈',
     yourTurnIn: '轮到你：{temps}',
     waiting: '等待中',
+    finished: '已结束 · {resultat}',
+    yourTurnShort: '轮到你 · {temps}',
+    waitingShort: '等待中',
     overdue: '已超时',
     hoursLeft: '剩 {n} 小时',
     resignConfirm: '要认输吗？',
+    pickAGame: '在左侧选一局，或与名单中的人开始一局。',
     versus: '对手：{nom}',
+    youPlayDay: '· 你执{couleur} · 每步天数：{n}',
+    youPlayDays: '· 你执{couleur} · 每步天数：{n}',
     gameOver: '对局结束：{resultat}。',
+  },
+
+  clock: {
+    noMove: '没有记录着法。',
+    noMoveHint: '连接电子棋盘，对局会自动记录。',
+    intro:
+      '把设备放在两位棋手之间。走完后各自点自己一侧，就像机械棋钟。使用电子棋盘则无需触碰：它会识别着法、切换棋钟并记录对局。',
+    start: '开始：白方走',
+    startHint: '第一次点击启动白方的钟，不扣时间。',
+    analyse: '分析对局',
+    asSeenByBoard: '棋盘看到的对局',
   },
 
   savedAnalyses: {
@@ -1385,12 +1473,39 @@ export const zh: Traduction = {
   },
 
   lesson: {
+    stepOf: '第 {n} / {total} 步',
+    wrongMove: '不是预期的着法，再试一次。',
+    cannotShow: '这步棋无法在这里演示。',
+    notFound: '找不到课程',
+    notFoundHint: '这门课程不存在，或已改名。',
+    backToCurriculum: '返回课程表',
+    yourTurn: '轮到你。',
     coach: '教练',
     muteCoach: '教练静音',
     unmuteCoach: '开启教练语音',
+    replay: '再听一遍',
     previous: '上一步',
     nextLesson: '下一课',
+    replayStep: '重做这一步',
+    trapBrief: '开始之前',
+    trapOpening: '开局',
+    trapSide: '你执',
+    trapSideWhite: '你执白',
+    trapSideBlack: '你执黑',
+    trapRisk: '如果对方不上当',
+    trapTheme: '主题',
+    trapLength: '{minutes} 分钟 · {steps} 步',
+    trapDiscover: '学习',
+    trapDiscoverHint: '教练讲解每一步',
     trapResume: '继续',
+    trapResumeHint: '你在第 {n} 步',
+    trapRevise: '复习',
+    trapReviseHint: '不看提示重走变化',
+    trapVerified: '变化已逐步验证',
+    trapBackToBrief: '返回简介',
+    revisionBadge: '复习',
+    revisionSilent: '教练不说话。凭记忆走出变化。',
+    revisionWatch: '看：这步会自动走出。',
   },
 
   lessonExtra: {
@@ -1400,8 +1515,33 @@ export const zh: Traduction = {
 
   draw: {
     title: '抽签',
+    intro: '对局的颜色、一轮的配对、出场顺序。人人可见、无人争议的抽签。',
+    what: '抽什么',
+    colours: '颜色',
+    pairs: '配对',
+    firstPlayer: '第一位棋手',
+    secondPlayer: '第二位棋手',
+    player1: '棋手 1',
+    player2: '棋手 2',
+    drawAgain: '重新抽签',
     white: '白方',
     black: '黑方',
+    hasColour: '执{couleur}',
+    playersCount: '{n} 名棋手',
+    onePlayer: '{n} 名棋手',
+    table: '第 {n} 台',
+    sitsOut: '本轮轮空。',
+    drawOrder: '抽顺序',
+    order: '顺序',
+    drawColours: '抽颜色',
+    result: '抽签结果',
+    playersOnePerLine: '棋手，每行一位',
+    noName: '还没有名字。',
+    oddNumber: '— 人数为奇数：有一人轮空。',
+    redoPairs: '重新配对',
+    makePairs: '配对',
+    tables: '各台',
+    reshuffle: '重新打乱',
   },
 
   arena: {
@@ -1469,14 +1609,30 @@ export const zh: Traduction = {
   },
 
   watch: {
+    freeSeatName: '空位',
+    versusWord: '对',
     yourFriend: '你的朋友',
     join: '加入',
+    spectators: '{n} 人观看',
+    spectatorsOne: '{n} 人观看',
+    secondsAgo: '{n} 秒前',
+    minutesAgo: '{n} 分钟前',
     intro: '正在进行的对局、寻找对手的对局，以及好友与电脑的对局。',
+    backToLiveOne: '回到直播：落后 {n} 步',
+    backToLiveMany: '回到直播：落后 {n} 步',
+    noEval: '对局进行中不显示评估：{raison}总结会在结束后出现。',
+    noEvalReason: '否则可以通过聊天把着法透露给对方。',
     serverDown: '无法连接对局服务器',
+    serverDownHint: '无法得知谁在下棋。请检查对局服务器是否运行。',
     noFriendPlaying: '现在没有好友在下棋',
+    noFriendPlayingHint: '好友一开始对局，就会出现在这里，你可以逐步观看。',
     seeAllGames: '查看所有对局',
     nobodyPlaying: '现在没有人在下棋',
+    nobodyPlayingHint: '已开始的对局会出现在这里，你可以逐步观看。',
+    freeSeat: ' · 有空位',
     rated: ' · 计分',
+    notPlaying: '{pseudo} 现在没有在下棋',
+    youAreWatching: '你正在观看对局：',
     seeWhoPlays: '看看谁在下棋',
   },
 
@@ -1547,6 +1703,34 @@ export const zh: Traduction = {
   api: {
     passwordTooShort: '密码太短（至少 8 个字符）。',
     illegalMove: '不合规则的着法。',
+    noPuzzle: '谜题很快恢复，请稍后再试。',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: '悬子',
+    },
+    fork: {
+      name: '捉双',
+    },
+    pin: {
+      name: '牵制',
+    },
+    skewer: {
+      name: '串击',
+    },
+    backRankMate: {
+      name: '底线杀',
+    },
+    sacrifice: {
+      name: '弃子',
+    },
+    promotion: {
+      name: '升变',
+    },
+    zugzwang: {
+      name: '楚茨文克',
+    },
   },
 
   qualites: {
@@ -1588,6 +1772,14 @@ export const zh: Traduction = {
     paceBlitz: '闪电棋',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: '困子',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Android 应用',
     installDesktop: '安装到电脑',
@@ -1624,6 +1816,7 @@ export const zh: Traduction = {
     tournaments: '比赛',
     computerTournament: '与电脑的锦标赛',
     vision: '棋盘视野',
+    lessonNotFound: '找不到课程',
   },
 
   crash: {
@@ -1714,6 +1907,7 @@ export const zh: Traduction = {
     statusResign: '认输',
     statusTimeout: '超时',
     statusStalemate: '逼和',
+    filterAll: '全部',
     filterOnline: '在线',
     online: '在线',
     gamesCount: '{n} 盘',

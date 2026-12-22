@@ -270,14 +270,22 @@ export const ko: Traduction = {
   live: {
     errors: {
       tooFast: '한 번에 너무 많은 동작입니다. 잠시 기다리세요.',
+      missingSlug: '대국 번호가 없습니다.',
       linkUsed: '이미 끝난 대국의 링크입니다. 새 대국을 만드세요.',
+      serverFull: '서버가 이미 최대한 많은 대국을 열고 있습니다. 잠시 후 다시 시도하세요.',
+      tooManyRooms: '열린 대국이 너무 많습니다. 하나를 끝낸 뒤 새로 만드세요.',
+      notAPlayer: '이 대국의 참가자가 아닙니다.',
+      notPlaying: '진행 중인 대국이 아닙니다.',
       notYourTurn: '내 차례가 아닙니다.',
       flagged: '시간 초과입니다.',
       illegal: '둘 수 없는 수입니다.',
       unknown: '서버가 요청을 거부했습니다.',
     },
     connecting: '대국에 연결하는 중…',
+    gameLabel: '대국 {slug}',
     serverDown: '대국 서버에 연결할 수 없습니다',
+    serverDownHint:
+      '실시간 서비스가 응답하지 않습니다. 그동안 컴퓨터와 두세요. 브라우저만으로 작동합니다.',
     reconnecting:
       '연결이 끊겨 다시 연결하는 중입니다. 자리는 유지됩니다. 상대가 기다리고 있을 때만 패배하며, 제한 시간의 절반이 지나기 전에는 패배하지 않습니다.',
     waitingPlayer: '대기 중…',
@@ -294,7 +302,10 @@ export const ko: Traduction = {
     drawOffered: '상대가 무승부를 제안했습니다.',
     drawOfferedHint: '아래에서 수락하거나 거절하세요.',
     chat: '채팅',
+    chatDialog: '대국 채팅',
+    chatClose: '채팅 닫기',
     chatEmpty: '상대에게 인사해 보세요.',
+    messageActions: '{nom}님 신고 또는 차단',
     report: '신고',
     reported: '신고됨',
     block: '{nom}님 차단',
@@ -304,11 +315,13 @@ export const ko: Traduction = {
     blockedLine: '{nom}님을 차단했습니다. 메시지가 숨겨집니다.',
     unblock: '차단 해제',
     chatPlaceholder: '메시지…',
+    chatAria: '채팅 메시지',
     chatSend: '보내기',
     waitingOpponent: '상대를 기다리는 중…',
     waitingOpponentHint: '이 페이지 주소를 공유하세요. 상대가 오면 바로 시작합니다.',
     copyLink: '링크 복사',
     coachPanel: '코치',
+    aboutMove: '{coup} 관련 ·',
   },
 
   appariement: {
@@ -395,6 +408,18 @@ export const ko: Traduction = {
     allUpToDate: '모두 완료',
     allUpToDateDetail: '도전을 풀었고 기다리는 대국도 없어요. 이제 두는 즐거움만 남았어요.',
     playAGame: '대국하기',
+  },
+
+  local: {
+    flipBoard: '보드 돌리기',
+    undoLast: '마지막 수 무르기',
+    gameOver: '대국 종료',
+    boardTurning: '수를 두었습니다. 보드가 돌아갑니다…',
+    turnTo: '{couleur} 차례',
+    toMove: '둘 차례',
+    autoFlip: '자동 회전',
+    autoFlipHint:
+      '수마다 보드가 돌아가 각자 자기 쪽에서 봅니다. 방금 둔 수가 보이도록 1초 기다립니다. 두 사람 사이에 휴대폰을 둘 때 편합니다.',
   },
 
   myGames: {
@@ -592,6 +617,7 @@ export const ko: Traduction = {
     chapters: '장',
     start: '시작',
     resume: '이어하기',
+    nextLesson: '다음 레슨',
     correct: '정답!',
     levels: {
       beginner: '초급',
@@ -714,6 +740,7 @@ export const ko: Traduction = {
   },
 
   principles: {
+    opening: '오프닝',
     allPhases: '전체',
   },
 
@@ -725,9 +752,11 @@ export const ko: Traduction = {
 
   listen: {
     title: '과정 듣기',
+    nextLesson: '다음 레슨',
   },
 
   puzzles: {
+    solutionSpoken: '정답은 {coup}입니다',
     title: '퍼즐',
     streakChip: '{n}연속',
     whiteToPlay: '백 차례',
@@ -737,18 +766,30 @@ export const ko: Traduction = {
     themes: '테마',
     streak: '연속',
     loadFailed: '퍼즐을 불러올 수 없습니다.',
+    unusable: '이 퍼즐은 쓸 수 없습니다',
+    unusableHint: '이 퍼즐의 포지션이 정답과 맞지 않습니다. 다음 퍼즐은 괜찮습니다.',
     noneAvailable: '이용할 수 있는 퍼즐이 없습니다',
+    emptyBase: '퍼즐이 곧 돌아옵니다. 잠시 후 다시 시도하세요.',
     serviceDown: '퍼즐 서비스에 연결할 수 없습니다.',
+    spokenWhite: '백이 둘 차례입니다. 최선의 수를 찾으세요.',
+    spokenBlack: '흑이 둘 차례입니다. 최선의 수를 찾으세요.',
     onlyOne: '최선의 수를 찾으세요. 하나뿐입니다.',
+    findBest: '— 최선의 수를 찾으세요',
     notIt: '아닙니다. 한 번 더 해 보세요.',
     solutionIs: '정답:',
     dailyDone: '오늘의 도전 완료!',
     dailyAlreadyDone: '오늘 이미 완료',
+    dailyOnlyOne: '포지션 하나',
     timedRun: '시간 도전',
     solvedTitle: '풀었습니다!',
+    solvedDaily: '오늘의 포지션이었습니다. 같은 레벨이면 모두 같습니다. 다음은 자정에 나옵니다.',
     solvedFirstTry: '한 번에 찾았습니다. 바로 그것을 봐야 했습니다.',
+    solvedAfterTries: '잘하셨습니다. 같은 주제로 하나 더 풀어 익혀 두세요.',
     failedTitle: '실패',
     shouldHavePlayed: '정답은',
+    replayRevealed: '포지션을 다시 두어 보세요. 직접 수를 두어야 모양이 한눈에 들어옵니다.',
+    replayOrReveal:
+      '포지션을 다시 두거나, 막히면 정답을 보세요. 직접 수를 두어야 모양이 한눈에 들어옵니다.',
     whatToSee: '봐야 했던 것',
     puzzleRating: '퍼즐 레이팅: {cote}',
     skip: '건너뛰기',
@@ -756,12 +797,34 @@ export const ko: Traduction = {
     myQuests: '내 퀘스트',
     leaveDaily: '다른 퍼즐',
     seeCategory: '분류 보기',
+    accountHint: '계정을 만들면 퍼즐 레이팅을 보고 같은 포지션을 피할 수 있습니다.',
+    themeNames: {
+      all: '전체',
+      fork: '포크',
+      pin: '핀',
+      skewer: '스큐어',
+      discoveredAttack: '디스커버드 어택',
+      hangingPiece: '무방비 기물',
+      mateIn1: '1수 메이트',
+      mateIn2: '2수 메이트',
+      backRankMate: '백랭크 메이트',
+      sacrifice: '희생',
+      promotion: '승진',
+      zugzwang: '추크츠방',
+      trappedPiece: '갇힌 기물',
+      quietMove: '조용한 수',
+    },
     dailyPuzzle: '오늘의 퍼즐',
   },
 
   session: {
     title: '훈련 대국',
+    beforeStarting: '시작하기 전에',
     commentEachMove: '모든 수 해설',
+  },
+
+  coach: {
+    opening: '오프닝',
   },
 
   revoir: {
@@ -772,7 +835,11 @@ export const ko: Traduction = {
   },
 
   rush: {
+    errorsOf: '실수 {n} / {max}',
+    errorsOfOne: '실수 {n} / {max}',
     title: '시간 도전',
+    whiteToPlay: '백 차례: 빨리 수를 찾으세요.',
+    blackToPlay: '흑 차례: 빨리 수를 찾으세요.',
     hint: '퍼즐이 이어지며 점점 어려워집니다. 세 번 틀리면 끝납니다.',
     threeMinutes: '3분',
     threeMinutesHint: '가장 긴장되는 모드. 계산 대신 알아보게 됩니다.',
@@ -786,6 +853,10 @@ export const ko: Traduction = {
       '퍼즐은 찾는 법을, 이 러시는 알아보는 법을 가르칩니다. 빠른 대국에서 가장 부족한 능력입니다.',
     backToPuzzles: '퍼즐로 돌아가기',
     solvedCount: '푼 퍼즐',
+    solvedOne: '개 해결',
+    recordIs: '내 기록:',
+    puzzlesWord: '퍼즐.',
+    solvedWord: '해결',
     newRecord: '신기록',
     recordStays: '기록은 그대로 {n}입니다.',
     playAgain: '다시 하기',
@@ -795,19 +866,40 @@ export const ko: Traduction = {
 
   correspondence: {
     daysLeft: '{n}일 남음',
+    dayLeftOne: '{n}일 남음',
     title: '통신 대국',
     hint: '편할 때 한 수씩. 화면 앞에서 기다리는 사람은 없습니다.',
     needsAccount: '통신 대국에는 계정이 필요합니다',
+    needsAccountHint: '몇 주 동안 이어지는 대국은 매번 나를 찾을 수 있어야 합니다.',
+    moveRefused: '수가 거부되었습니다.',
     noGame: '대국이 없습니다. 연락처의 누군가와 시작하세요.',
     newGame: '새 대국',
+    newGameHint: '대국 화면에서 일 단위 시간을 고르면 시작됩니다.',
     playSomeone: '다른 사람과 두기',
     yourTurnIn: '내 차례: {temps}',
     waiting: '대기 중',
+    finished: '종료 · {resultat}',
+    yourTurnShort: '내 차례 · {temps}',
+    waitingShort: '대기 중',
     overdue: '기한 지남',
     hoursLeft: '{n}시간 남음',
     resignConfirm: '이 대국을 기권할까요?',
+    pickAGame: '왼쪽에서 대국을 고르거나 목록의 사람과 새로 시작하세요.',
     versus: '상대: {nom}',
+    youPlayDay: '· 내 색: {couleur} · 한 수당 일수: {n}',
+    youPlayDays: '· 내 색: {couleur} · 한 수당 일수: {n}',
     gameOver: '대국 종료: {resultat}.',
+  },
+
+  clock: {
+    noMove: '기록된 수가 없습니다.',
+    noMoveHint: '전자 보드를 연결하면 대국이 저절로 기록됩니다.',
+    intro:
+      '두 사람 사이에 기기를 놓으세요. 수를 둔 뒤 각자 자기 쪽을 누릅니다. 기계식 시계와 같습니다. 전자 보드가 있으면 아무것도 누르지 않아도 됩니다. 수를 읽고, 시계를 바꾸고, 대국을 기록합니다.',
+    start: '시작: 백 차례',
+    startHint: '첫 터치는 시간을 줄이지 않고 백의 시계를 시작합니다.',
+    analyse: '대국 분석',
+    asSeenByBoard: '보드가 본 대국',
   },
 
   savedAnalyses: {
@@ -1296,11 +1388,39 @@ export const ko: Traduction = {
   },
 
   lesson: {
+    stepOf: '단계 {n} / {total}',
+    wrongMove: '기대한 수가 아닙니다. 다시 해 보세요.',
+    cannotShow: '여기서는 수를 보여 줄 수 없습니다.',
+    notFound: '레슨을 찾을 수 없습니다',
+    notFoundHint: '이 레슨은 없거나 이름이 바뀌었습니다.',
+    backToCurriculum: '과정으로 돌아가기',
+    yourTurn: '내 차례입니다.',
     coach: '코치',
     muteCoach: '코치 음소거',
     unmuteCoach: '코치 음성 켜기',
+    replay: '다시 듣기',
     previous: '이전',
+    nextLesson: '다음 레슨',
+    replayStep: '이 단계 다시 하기',
+    trapBrief: '시작하기 전에',
+    trapOpening: '오프닝',
+    trapSide: '내 색',
+    trapSideWhite: '백으로 둡니다',
+    trapSideBlack: '흑으로 둡니다',
+    trapRisk: '상대가 걸려들지 않으면',
+    trapTheme: '주제',
+    trapLength: '{minutes}분 · {steps}단계',
+    trapDiscover: '배우기',
+    trapDiscoverHint: '코치가 모든 수를 설명합니다',
     trapResume: '이어하기',
+    trapResumeHint: '{n}단계까지 진행 중',
+    trapRevise: '복습',
+    trapReviseHint: '도움 없이 변화를 다시 두기',
+    trapVerified: '한 수씩 검증된 변화',
+    trapBackToBrief: '소개로 돌아가기',
+    revisionBadge: '복습',
+    revisionSilent: '코치는 조용합니다. 기억으로 변화를 두세요.',
+    revisionWatch: '보세요. 이 수는 저절로 둡니다.',
   },
 
   lessonExtra: {
@@ -1309,8 +1429,33 @@ export const ko: Traduction = {
 
   draw: {
     title: '추첨',
+    intro: '대국의 색, 라운드 대진, 순서. 모두가 보고 아무도 이의를 달지 않는 추첨입니다.',
+    what: '무엇을 추첨할까요',
+    colours: '색',
+    pairs: '대진',
+    firstPlayer: '첫째 선수',
+    secondPlayer: '둘째 선수',
+    player1: '선수 1',
+    player2: '선수 2',
+    drawAgain: '다시 추첨',
     white: '백',
     black: '흑',
+    hasColour: '색: {couleur}',
+    playersCount: '선수 {n}명',
+    onePlayer: '선수 {n}명',
+    table: '{n}번 보드',
+    sitsOut: '이번 라운드를 쉽니다.',
+    drawOrder: '순서 추첨',
+    order: '순서',
+    drawColours: '색 추첨',
+    result: '추첨 결과',
+    playersOnePerLine: '선수, 한 줄에 한 명',
+    noName: '아직 이름이 없습니다.',
+    oddNumber: '— 홀수라서 한 명이 쉽니다.',
+    redoPairs: '대진 다시 짜기',
+    makePairs: '대진 짜기',
+    tables: '보드',
+    reshuffle: '다시 섞기',
   },
 
   arena: {
@@ -1378,14 +1523,30 @@ export const ko: Traduction = {
   },
 
   watch: {
+    freeSeatName: '빈자리',
+    versusWord: '대',
     yourFriend: '내 친구',
     join: '참가',
+    spectators: '관전자 {n}명',
+    spectatorsOne: '관전자 {n}명',
+    secondsAgo: '{n}초 전',
+    minutesAgo: '{n}분 전',
     intro: '진행 중인 대국, 상대를 찾는 대국, 친구들이 컴퓨터와 두는 대국.',
+    backToLiveOne: '실시간으로 돌아가기: {n}수 뒤처짐',
+    backToLiveMany: '실시간으로 돌아가기: {n}수 뒤처짐',
+    noEval: '대국 중에는 평가를 표시하지 않습니다. {raison} 정리는 끝나고 나옵니다.',
+    noEvalReason: '채팅으로 수를 알려 줄 수 있기 때문입니다.',
     serverDown: '대국 서버에 연결할 수 없습니다',
+    serverDownHint: '누가 두고 있는지 알 수 없습니다. 대국 서버가 작동하는지 확인하세요.',
     noFriendPlaying: '지금 대국 중인 친구가 없습니다',
+    noFriendPlayingHint: '친구가 대국을 시작하면 여기에 나타나고, 한 수씩 따라갈 수 있습니다.',
     seeAllGames: '모든 대국 보기',
     nobodyPlaying: '지금은 아무도 두고 있지 않습니다',
+    nobodyPlayingHint: '시작된 대국이 여기에 나타나고, 한 수씩 따라갈 수 있습니다.',
+    freeSeat: ' · 빈자리 있음',
     rated: ' · 레이팅',
+    notPlaying: '{pseudo}님은 지금 두고 있지 않습니다',
+    youAreWatching: '관전 중인 대국:',
     seeWhoPlays: '누가 두고 있는지 보기',
   },
 
@@ -1455,6 +1616,34 @@ export const ko: Traduction = {
   api: {
     passwordTooShort: '비밀번호가 너무 짧습니다(최소 8자).',
     illegalMove: '둘 수 없는 수입니다.',
+    noPuzzle: '퍼즐이 곧 돌아옵니다. 잠시 후 다시 시도하세요.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: '무방비 기물',
+    },
+    fork: {
+      name: '포크',
+    },
+    pin: {
+      name: '핀',
+    },
+    skewer: {
+      name: '스큐어',
+    },
+    backRankMate: {
+      name: '백랭크 메이트',
+    },
+    sacrifice: {
+      name: '희생',
+    },
+    promotion: {
+      name: '승진',
+    },
+    zugzwang: {
+      name: '추크츠방',
+    },
   },
 
   niveaux: {
@@ -1467,6 +1656,14 @@ export const ko: Traduction = {
   arbitrage: {
     paceRapid: '래피드',
     paceBlitz: '블리츠',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: '갇힌 기물',
+      },
+    },
   },
 
   meta: {
@@ -1505,6 +1702,7 @@ export const ko: Traduction = {
     tournaments: '토너먼트',
     computerTournament: '컴퓨터와의 토너먼트',
     vision: '보드 시야',
+    lessonNotFound: '레슨을 찾을 수 없습니다',
   },
 
   bits: {
@@ -1591,6 +1789,7 @@ export const ko: Traduction = {
     statusResign: '기권',
     statusTimeout: '시간 초과',
     statusStalemate: '스테일메이트',
+    filterAll: '전체',
     filterOnline: '온라인',
     online: '온라인',
     gamesCount: '{n}국',

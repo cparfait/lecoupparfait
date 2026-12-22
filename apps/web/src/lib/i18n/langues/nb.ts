@@ -276,14 +276,22 @@ export const nb: Traduction = {
   live: {
     errors: {
       tooFast: 'For mange handlinger på én gang. Vent litt.',
+      missingSlug: 'Partiets kode mangler.',
       linkUsed: 'Lenken hører til et avsluttet parti. Lag et nytt.',
+      serverFull: 'Tjeneren har allerede så mange partier den kan. Prøv igjen om litt.',
+      tooManyRooms: 'Du har allerede for mange åpne partier. Avslutt ett før du oppretter et nytt.',
+      notAPlayer: 'Du spiller ikke i dette partiet.',
+      notPlaying: 'Partiet pågår ikke.',
       notYourTurn: 'Det er ikke din tur.',
       flagged: 'Tiden er ute.',
       illegal: 'Ulovlig trekk.',
       unknown: 'Serveren avviste forespørselen.',
     },
     connecting: 'Kobler til partiet…',
+    gameLabel: 'Parti {slug}',
     serverDown: 'Spillserveren svarer ikke',
+    serverDownHint:
+      'Direktetjenesten svarer ikke. Spill imens mot datamaskinen: det kjører helt i nettleseren.',
     reconnecting:
       'Mistet forbindelsen, kobler til igjen. Plassen din er holdt av: du taper bare hvis motstanderen venter, og aldri før halve tiden.',
     waitingPlayer: 'Venter…',
@@ -300,7 +308,10 @@ export const nb: Traduction = {
     drawOffered: 'Motstanderen tilbyr remis.',
     drawOfferedHint: 'Godta eller avslå nedenfor.',
     chat: 'Chat',
+    chatDialog: 'Partichat',
+    chatClose: 'Lukk chatten',
     chatEmpty: 'Si hei til motstanderen.',
+    messageActions: 'Rapporter eller blokker {nom}',
     report: 'Rapporter',
     reported: 'Rapportert',
     block: 'Blokker {nom}',
@@ -310,11 +321,13 @@ export const nb: Traduction = {
     blockedLine: 'Du har blokkert {nom}: meldingene er skjult.',
     unblock: 'Opphev blokkering',
     chatPlaceholder: 'Melding…',
+    chatAria: 'Chatmelding',
     chatSend: 'Send',
     waitingOpponent: 'Venter på motstanderen…',
     waitingOpponentHint: 'Del adressen til denne siden. Partiet starter så snart noen kommer.',
     copyLink: 'Kopier lenken',
     coachPanel: 'Treneren',
+    aboutMove: 'Om {coup} ·',
   },
 
   appariement: {
@@ -403,6 +416,18 @@ export const nb: Traduction = {
     allUpToDate: 'Alt er i orden',
     allUpToDateDetail: 'Utfordringen er løst, ingen partier venter. Igjen er gleden ved å spille.',
     playAGame: 'Spill et parti',
+  },
+
+  local: {
+    flipBoard: 'Snu brettet',
+    undoLast: 'Angre siste trekk',
+    gameOver: 'Partiet er slutt',
+    boardTurning: 'Trekket er spilt: brettet snus…',
+    turnTo: '{couleur} i trekket',
+    toMove: 'I trekket',
+    autoFlip: 'Automatisk snuing',
+    autoFlipHint:
+      'Brettet snus etter hvert trekk, så hver ser det fra sin side. Det venter et sekund, så trekket rekker å vises. Praktisk med en telefon mellom dere.',
   },
 
   myGames: {
@@ -600,6 +625,7 @@ export const nb: Traduction = {
     chapters: 'Kapitler',
     start: 'Begynn',
     resume: 'Fortsett',
+    nextLesson: 'Neste leksjon',
     correct: 'Riktig!',
     levels: {
       beginner: 'Nybegynner',
@@ -725,6 +751,7 @@ export const nb: Traduction = {
   },
 
   principles: {
+    opening: 'Åpning',
     allPhases: 'Alt',
   },
 
@@ -736,9 +763,11 @@ export const nb: Traduction = {
 
   listen: {
     title: 'Lytt til kurset',
+    nextLesson: 'Neste leksjon',
   },
 
   puzzles: {
+    solutionSpoken: 'Løsningen er {coup}',
     title: 'Sjakkoppgaver',
     streakChip: 'rekke på {n}',
     whiteToPlay: 'Hvit trekker',
@@ -748,18 +777,32 @@ export const nb: Traduction = {
     themes: 'Temaer',
     streak: 'Rekke',
     loadFailed: 'Kunne ikke laste en oppgave.',
+    unusable: 'Oppgaven kan ikke brukes',
+    unusableHint: 'Stillingen i oppgaven passer ikke til løsningen. Den neste er i orden.',
     noneAvailable: 'Ingen oppgave tilgjengelig',
+    emptyBase: 'Oppgavene er snart tilbake. Prøv igjen om litt.',
     serviceDown: 'Oppgavetjenesten kan ikke nås.',
+    spokenWhite: 'Hvit i trekket. Finn det beste trekket.',
+    spokenBlack: 'Svart i trekket. Finn det beste trekket.',
     onlyOne: 'Finn det beste trekket. Det er bare ett.',
+    findBest: '— finn det beste trekket',
     notIt: 'Det er ikke det. Prøv igjen.',
     solutionIs: 'Løsning:',
     dailyDone: 'Dagens utfordring er klart!',
     dailyAlreadyDone: 'allerede gjort i dag',
+    dailyOnlyOne: 'én enkelt stilling',
     timedRun: 'På tid',
     solvedTitle: 'Løst!',
+    solvedDaily:
+      'Det var dagens stilling, den samme for alle på ditt nivå. Den neste kommer ved midnatt.',
     solvedFirstTry: 'På første forsøk. Det var akkurat det som var å se.',
+    solvedAfterTries: 'Godt spilt. Løs en til om samme tema, så sitter motivet.',
     failedTitle: 'Bom',
     shouldHavePlayed: 'Trekket var',
+    replayRevealed:
+      'Spill stillingen igjen: ved å utføre trekket selv lærer du å kjenne igjen motivet med en gang.',
+    replayOrReveal:
+      'Spill stillingen igjen, eller be om løsningen hvis du står fast: ved å utføre trekket selv lærer du å kjenne igjen motivet.',
     whatToSee: 'Hva som var å se',
     puzzleRating: 'Oppgaverating: {cote}',
     skip: 'Hopp over',
@@ -767,12 +810,34 @@ export const nb: Traduction = {
     myQuests: 'Mine oppdrag',
     leaveDaily: 'Andre oppgaver',
     seeCategory: 'Vis kategorien',
+    accountHint: 'Opprett en konto for å følge oppgaveratingen din og slippe de samme stillingene.',
+    themeNames: {
+      all: 'Alle',
+      fork: 'Gaffel',
+      pin: 'Binding',
+      skewer: 'Spidd',
+      discoveredAttack: 'Avdekkerangrep',
+      hangingPiece: 'Hengende brikke',
+      mateIn1: 'Matt i 1',
+      mateIn2: 'Matt i 2',
+      backRankMate: 'Matt på bakerste rad',
+      sacrifice: 'Offer',
+      promotion: 'Forvandling',
+      zugzwang: 'Trekktvang',
+      trappedPiece: 'Fanget brikke',
+      quietMove: 'Stille trekk',
+    },
     dailyPuzzle: 'Dagens oppgave',
   },
 
   session: {
     title: 'Treningsparti',
+    beforeStarting: 'Før du begynner',
     commentEachMove: 'Kommenter hvert trekk',
+  },
+
+  coach: {
+    opening: 'Åpning',
   },
 
   revoir: {
@@ -783,7 +848,11 @@ export const nb: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} feil av {max}',
+    errorsOfOne: '{n} feil av {max}',
     title: 'På tid',
+    whiteToPlay: 'Hvit i trekket: finn trekket, fort.',
+    blackToPlay: 'Svart i trekket: finn trekket, fort.',
     hint: 'Oppgave etter oppgave, stadig vanskeligere. Tre feil, og det er slutt.',
     threeMinutes: '3 minutter',
     threeMinutesHint: 'Den mest intense. Du slutter å regne og begynner å kjenne igjen.',
@@ -797,6 +866,10 @@ export const nb: Traduction = {
       'Oppgaver lærer deg å finne, dette lærer deg å gjenkjenne. Det er det som mangler mest i hurtige partier.',
     backToPuzzles: 'Tilbake til oppgavene',
     solvedCount: 'løste oppgaver',
+    solvedOne: 'oppgave løst',
+    recordIs: 'Rekorden din:',
+    puzzlesWord: 'oppgaver.',
+    solvedWord: 'løst',
     newRecord: 'Ny rekord',
     recordStays: 'Rekorden din er fortsatt {n}.',
     playAgain: 'Spill igjen',
@@ -806,19 +879,40 @@ export const nb: Traduction = {
 
   correspondence: {
     daysLeft: '{n} dager igjen',
+    dayLeftOne: '{n} dag igjen',
     title: 'Korrespondanse',
     hint: 'Et trekk når du kan. Ingen venter foran en skjerm.',
     needsAccount: 'Fjernsjakk krever en konto',
+    needsAccountHint: 'Et parti som varer i uker, må kunne finne deg igjen fra gang til gang.',
+    moveRefused: 'Trekket ble avvist.',
     noGame: 'Ingen partier. Start et med noen fra kontaktene dine.',
     newGame: 'Nytt parti',
+    newGameHint: 'Det startes fra spillskjermen ved å velge tid i dager.',
     playSomeone: 'Spill mot noen',
     yourTurnIn: 'Din tur: {temps}',
     waiting: 'Venter',
+    finished: 'slutt · {resultat}',
+    yourTurnShort: 'din tur · {temps}',
+    waitingShort: 'venter',
     overdue: 'fristen er ute',
     hoursLeft: '{n} t igjen',
     resignConfirm: 'Vil du gi opp dette partiet?',
+    pickAGame: 'Velg et parti til venstre, eller begynn et med noen fra listen din.',
     versus: 'mot {nom}',
+    youPlayDay: '· fargen din: {couleur} · dager per trekk: {n}',
+    youPlayDays: '· fargen din: {couleur} · dager per trekk: {n}',
     gameOver: 'Partiet er over: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ingen trekk registrert.',
+    noMoveHint: 'Koble til et elektronisk brett, så skriver partiet seg selv.',
+    intro:
+      'Legg enheten mellom de to spillerne. Hver trykker på sin side etter trekket, som på en mekanisk klokke. Med et elektronisk brett trenger du ikke røre noe: det ser trekket, bytter klokken og skriver partiet.',
+    start: 'Start: hvit i trekket',
+    startHint: 'Det første trykket starter hvits klokke uten å trekke fra tid.',
+    analyse: 'Analyser partiet',
+    asSeenByBoard: 'Partiet slik brettet så det',
   },
 
   savedAnalyses: {
@@ -1317,11 +1411,39 @@ export const nb: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Trinn {n} / {total}',
+    wrongMove: 'Det er ikke det ventede trekket. Prøv igjen.',
+    cannotShow: 'Trekket kan ikke vises her.',
+    notFound: 'Fant ikke leksjonen',
+    notFoundHint: 'Leksjonen finnes ikke, eller den har byttet navn.',
+    backToCurriculum: 'Tilbake til programmet',
+    yourTurn: 'Din tur.',
     coach: 'Treneren',
     muteCoach: 'Slå av trenerens stemme',
     unmuteCoach: 'Slå på trenerens stemme',
+    replay: 'Hør igjen',
     previous: 'Forrige',
+    nextLesson: 'Neste leksjon',
+    replayStep: 'Gjenta trinnet',
+    trapBrief: 'Før du begynner',
+    trapOpening: 'Åpning',
+    trapSide: 'Du spiller',
+    trapSideWhite: 'Du spiller hvit',
+    trapSideBlack: 'Du spiller svart',
+    trapRisk: 'Hvis motstanderen ikke biter på',
+    trapTheme: 'Motiv',
+    trapLength: '{minutes} min · {steps} trinn',
+    trapDiscover: 'Lær den',
+    trapDiscoverHint: 'treneren forklarer hvert trekk',
     trapResume: 'Fortsett',
+    trapResumeHint: 'du er på trinn {n}',
+    trapRevise: 'Repeter',
+    trapReviseHint: 'spill varianten uten hjelp',
+    trapVerified: 'Varianten kontrollert trekk for trekk',
+    trapBackToBrief: 'Tilbake til oversikten',
+    revisionBadge: 'Repetisjon',
+    revisionSilent: 'Treneren tier. Spill varianten fra hukommelsen.',
+    revisionWatch: 'Se: dette trekket spiller seg selv.',
   },
 
   lessonExtra: {
@@ -1330,8 +1452,34 @@ export const nb: Traduction = {
 
   draw: {
     title: 'Loddtrekning',
+    intro:
+      'Fargene i et parti, paringene i en runde, rekkefølgen. En trekning alle ser og ingen bestrider.',
+    what: 'Hva skal trekkes',
+    colours: 'Farger',
+    pairs: 'Paringer',
+    firstPlayer: 'Første spiller',
+    secondPlayer: 'Andre spiller',
+    player1: 'Spiller 1',
+    player2: 'Spiller 2',
+    drawAgain: 'Trekk igjen',
     white: 'Hvit',
     black: 'Svart',
+    hasColour: 'har {couleur}',
+    playersCount: '{n} spillere',
+    onePlayer: '{n} spillere',
+    table: 'Brett {n}',
+    sitsOut: 'står over denne runden.',
+    drawOrder: 'Trekk rekkefølgen',
+    order: 'Rekkefølge',
+    drawColours: 'Trekk fargene',
+    result: 'Resultat av trekningen',
+    playersOnePerLine: 'Spillerne, én per linje',
+    noName: 'Ingen navn ennå.',
+    oddNumber: '— oddetall: én står over.',
+    redoPairs: 'Lag paringene på nytt',
+    makePairs: 'Lag paringene',
+    tables: 'Brettene',
+    reshuffle: 'Stokk igjen',
   },
 
   arena: {
@@ -1400,15 +1548,32 @@ export const nb: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'ledig plass',
+    versusWord: 'mot',
     yourFriend: 'vennen din',
     join: 'bli med',
+    spectators: '{n} ser på',
+    spectatorsOne: '{n} ser på',
+    secondsAgo: 'for {n} s siden',
+    minutesAgo: 'for {n} min siden',
     intro:
       'Pågående partier, partier som søker motstander, og det vennene dine spiller mot datamaskinen.',
+    backToLiveOne: 'Tilbake til direkte: {n} trekk bak',
+    backToLiveMany: 'Tilbake til direkte: {n} trekk bak',
+    noEval: 'Ingen vurdering vises mens partiet pågår: {raison} Oppsummeringen kommer til slutt.',
+    noEvalReason: 'det ville vært en måte å hviske trekket på via chatten.',
     serverDown: 'Spillserveren svarer ikke',
+    serverDownHint: 'Vi kan ikke se hvem som spiller. Sjekk at partitjeneren kjører.',
     noFriendPlaying: 'Ingen av vennene dine spiller nå',
+    noFriendPlayingHint:
+      'Så snart en venn begynner et parti, vises det her, og du kan følge det trekk for trekk.',
     seeAllGames: 'Se alle partier',
     nobodyPlaying: 'Ingen spiller nå',
+    nobodyPlayingHint: 'Partier som har begynt, vises her, og du kan følge dem trekk for trekk.',
+    freeSeat: ' · en ledig plass',
     rated: ' · ratet',
+    notPlaying: '{pseudo} spiller ikke akkurat nå',
+    youAreWatching: 'Du ser på partiet til',
     seeWhoPlays: 'Se hvem som spiller',
   },
 
@@ -1478,6 +1643,34 @@ export const nb: Traduction = {
   api: {
     passwordTooShort: 'Passordet er for kort (minst 8 tegn).',
     illegalMove: 'Ulovlig trekk.',
+    noPuzzle: 'Oppgavene er snart tilbake. Prøv igjen om litt.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Hengende brikke',
+    },
+    fork: {
+      name: 'Gaffel',
+    },
+    pin: {
+      name: 'Binding',
+    },
+    skewer: {
+      name: 'Spidd',
+    },
+    backRankMate: {
+      name: 'Matt på bakerste rad',
+    },
+    sacrifice: {
+      name: 'Offer',
+    },
+    promotion: {
+      name: 'Forvandling',
+    },
+    zugzwang: {
+      name: 'Trekktvang',
+    },
   },
 
   niveaux: {
@@ -1490,6 +1683,14 @@ export const nb: Traduction = {
   arbitrage: {
     paceRapid: 'Hurtigsjakk',
     paceBlitz: 'Lynsjakk',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Fanget brikke',
+      },
+    },
   },
 
   meta: {
@@ -1528,6 +1729,7 @@ export const nb: Traduction = {
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mot datamaskinen',
     vision: 'Brettsyn',
+    lessonNotFound: 'Fant ikke leksjonen',
   },
 
   bits: {
@@ -1614,6 +1816,7 @@ export const nb: Traduction = {
     statusResign: 'Oppgitt',
     statusTimeout: 'Tiden ute',
     statusStalemate: 'Patt',
+    filterAll: 'Alle',
     filterOnline: 'På nett',
     online: 'pålogget',
     gamesCount: '{n} partier',

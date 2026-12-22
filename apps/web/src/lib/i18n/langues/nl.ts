@@ -306,14 +306,22 @@ export const nl: Traduction = {
   live: {
     errors: {
       tooFast: 'Te veel acties tegelijk. Wacht even.',
+      missingSlug: 'De partijcode ontbreekt.',
       linkUsed: 'Deze link hoort bij een afgelopen partij. Maak een nieuwe.',
+      serverFull: 'De server zit vol met partijen. Probeer het zo nog eens.',
+      tooManyRooms: 'Je hebt al te veel open partijen. Rond er eerst een af.',
+      notAPlayer: 'Je speelt niet mee in deze partij.',
+      notPlaying: 'De partij is niet bezig.',
       notYourTurn: 'Je bent niet aan zet.',
       flagged: 'De tijd is om.',
       illegal: 'Ongeldige zet.',
       unknown: 'De server weigerde het verzoek.',
     },
     connecting: 'Verbinden met de partij…',
+    gameLabel: 'Partij {slug}',
     serverDown: 'Spelserver onbereikbaar',
+    serverDownHint:
+      'De livedienst antwoordt niet. Speel intussen tegen de computer: dat werkt volledig in je browser.',
     reconnecting:
       'Verbinding verbroken, opnieuw verbinden. Je plek blijft vrij: je verliest alleen als je tegenstander wacht, en nooit vóór de helft van de tijd.',
     waitingPlayer: 'Wachten…',
@@ -330,7 +338,10 @@ export const nl: Traduction = {
     drawOffered: 'Je tegenstander biedt remise aan.',
     drawOfferedHint: 'Accepteer of weiger hieronder.',
     chat: 'Chat',
+    chatDialog: 'Partijchat',
+    chatClose: 'Chat sluiten',
     chatEmpty: 'Zeg hallo tegen je tegenstander.',
+    messageActions: '{nom} melden of blokkeren',
     report: 'Melden',
     reported: 'Gemeld',
     block: '{nom} blokkeren',
@@ -340,11 +351,13 @@ export const nl: Traduction = {
     blockedLine: 'Je hebt {nom} geblokkeerd: de berichten zijn verborgen.',
     unblock: 'Deblokkeren',
     chatPlaceholder: 'Bericht…',
+    chatAria: 'Chatbericht',
     chatSend: 'Versturen',
     waitingOpponent: 'Wachten op je tegenstander…',
     waitingOpponentHint: 'Deel het adres van deze pagina. De partij begint zodra iemand er is.',
     copyLink: 'Link kopiëren',
     coachPanel: 'De coach',
+    aboutMove: 'Over {coup} ·',
   },
 
   appariement: {
@@ -437,6 +450,18 @@ export const nl: Traduction = {
     allUpToDateDetail:
       'De uitdaging is opgelost, er wacht geen partij. Rest het plezier van het spelen.',
     playAGame: 'Een partij spelen',
+  },
+
+  local: {
+    flipBoard: 'Bord draaien',
+    undoLast: 'Laatste zet terugnemen',
+    gameOver: 'Partij afgelopen',
+    boardTurning: 'Zet gespeeld: het bord draait…',
+    turnTo: '{couleur} aan zet',
+    toMove: 'Aan zet',
+    autoFlip: 'Automatisch draaien',
+    autoFlipHint:
+      'Het bord draait na elke zet, zodat ieder het van zijn kant ziet. Het wacht een seconde, zodat je de zet nog ziet. Handig met een telefoon tussen jullie in.',
   },
 
   myGames: {
@@ -812,6 +837,7 @@ export const nl: Traduction = {
   },
 
   principles: {
+    opening: 'Opening',
     allPhases: 'Alles',
   },
 
@@ -828,6 +854,7 @@ export const nl: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'De oplossing is {coup}',
     title: 'Puzzels',
     streakChip: 'reeks van {n}',
     subtitle: 'Zes miljoen tactische stellingen, gesorteerd op thema en niveau.',
@@ -845,18 +872,33 @@ export const nl: Traduction = {
     allThemes: 'Alle thema’s',
     streak: 'Reeks',
     loadFailed: 'Kon geen puzzel laden.',
+    unusable: 'Deze puzzel is onbruikbaar',
+    unusableHint: 'De stelling van deze puzzel past niet bij de oplossing. De volgende klopt wel.',
     noneAvailable: 'Geen puzzel beschikbaar',
+    emptyBase: 'De puzzels zijn snel terug. Probeer het zo nog eens.',
     serviceDown: 'De puzzeldienst is niet bereikbaar.',
+    spokenWhite: 'Wit aan zet. Zoek de beste zet.',
+    spokenBlack: 'Zwart aan zet. Zoek de beste zet.',
     onlyOne: 'Vind de beste zet. Er is er maar één.',
+    findBest: '— zoek de beste zet',
     notIt: 'Dat is hem niet. Nog een poging.',
     solutionIs: 'Oplossing:',
     dailyDone: 'Dagelijkse uitdaging voltooid!',
     dailyAlreadyDone: 'vandaag al gedaan',
+    dailyOnlyOne: 'één enkele stelling',
     timedRun: 'Race tegen de klok',
     solvedTitle: 'Opgelost!',
+    solvedDaily:
+      'Dat was de stelling van de dag, dezelfde voor iedereen op jouw niveau. De volgende komt om middernacht.',
     solvedFirstTry: 'Meteen gevonden. Dat was precies wat er te zien was.',
+    solvedAfterTries:
+      'Goed gespeeld. Doe er nog een met hetzelfde thema om het motief vast te zetten.',
     failedTitle: 'Gemist',
     shouldHavePlayed: 'De zet was',
+    replayRevealed:
+      'Speel de stelling opnieuw: door de zet zelf te doen ga je het motief in één oogopslag herkennen.',
+    replayOrReveal:
+      'Speel de stelling opnieuw, of vraag de oplossing als je vastzit: door de zet zelf te doen ga je het motief herkennen.',
     whatToSee: 'Wat er te zien was',
     puzzleRating: 'Puzzelrating: {cote}',
     skip: 'Overslaan',
@@ -864,12 +906,34 @@ export const nl: Traduction = {
     myQuests: 'Mijn opdrachten',
     leaveDaily: 'Andere puzzels',
     seeCategory: 'Categorie tonen',
+    accountHint: 'Maak een account om je puzzelrating te volgen en stellingen niet dubbel te zien.',
+    themeNames: {
+      all: 'Alle',
+      fork: 'Vork',
+      pin: 'Penning',
+      skewer: 'Röntgenaanval',
+      discoveredAttack: 'Aftrekaanval',
+      hangingPiece: 'Hangend stuk',
+      mateIn1: 'Mat in 1',
+      mateIn2: 'Mat in 2',
+      backRankMate: 'Mat op de onderste rij',
+      sacrifice: 'Offer',
+      promotion: 'Promotie',
+      zugzwang: 'Zetdwang',
+      trappedPiece: 'Ingesloten stuk',
+      quietMove: 'Stille zet',
+    },
     dailyPuzzle: 'Puzzel van de dag',
   },
 
   session: {
     title: 'Trainingspartij',
+    beforeStarting: 'Voor je begint',
     commentEachMove: 'Elke zet becommentariëren',
+  },
+
+  coach: {
+    opening: 'Opening',
   },
 
   revoir: {
@@ -880,7 +944,11 @@ export const nl: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} van {max} fouten',
+    errorsOfOne: '{n} van {max} fouten',
     title: 'Race tegen de klok',
+    whiteToPlay: 'Wit aan zet: zoek de zet, snel.',
+    blackToPlay: 'Zwart aan zet: zoek de zet, snel.',
     hint: 'De ene puzzel na de andere, steeds moeilijker. Na drie fouten is het voorbij.',
     threeMinutes: '3 minuten',
     threeMinutesHint: 'De spannendste. Je rekent niet meer, je herkent.',
@@ -894,6 +962,10 @@ export const nl: Traduction = {
       'Puzzels leren je vinden; deze leert je herkennen. Dat ontbreekt het meest in snelle partijen.',
     backToPuzzles: 'Terug naar de puzzels',
     solvedCount: 'puzzels opgelost',
+    solvedOne: 'puzzel opgelost',
+    recordIs: 'Je record:',
+    puzzlesWord: 'puzzels.',
+    solvedWord: 'opgelost',
     newRecord: 'Nieuw record',
     recordStays: 'Je record blijft {n}.',
     playAgain: 'Nog een keer',
@@ -903,19 +975,40 @@ export const nl: Traduction = {
 
   correspondence: {
     daysLeft: 'nog {n} dagen',
+    dayLeftOne: 'nog {n} dag',
     title: 'Correspondentie',
     hint: 'Een zet wanneer het jou uitkomt. Niemand wacht achter een scherm.',
     needsAccount: 'Voor correspondentieschaak is een account nodig',
+    needsAccountHint: 'Een partij die weken duurt, moet je van sessie tot sessie terugvinden.',
+    moveRefused: 'Zet geweigerd.',
     noGame: 'Geen partij. Begin er een met iemand uit je adresboek.',
     newGame: 'Nieuwe partij',
+    newGameHint: 'Je start hem op het speelscherm, met een tempo in dagen.',
     playSomeone: 'Speel tegen iemand',
     yourTurnIn: 'Jij bent aan zet: {temps}',
     waiting: 'Wachten',
+    finished: 'afgelopen · {resultat}',
+    yourTurnShort: 'jouw beurt · {temps}',
+    waitingShort: 'wacht',
     overdue: 'termijn verstreken',
     hoursLeft: 'nog {n} uur',
     resignConfirm: 'Deze partij opgeven?',
+    pickAGame: 'Kies links een partij, of begin er een met iemand uit je lijst.',
     versus: 'tegen {nom}',
+    youPlayDay: '· je speelt met {couleur} · dagen per zet: {n}',
+    youPlayDays: '· je speelt met {couleur} · dagen per zet: {n}',
     gameOver: 'Partij afgelopen: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Geen zet vastgelegd.',
+    noMoveHint: 'Verbind een elektronisch bord en de partij schrijft zichzelf.',
+    intro:
+      'Leg het toestel tussen de twee spelers. Ieder tikt na zijn zet op zijn eigen kant, zoals bij een mechanische klok. Met een elektronisch bord hoef je niets aan te raken: het ziet de zet, wisselt de klok en noteert de partij.',
+    start: 'Start: wit aan zet',
+    startHint: 'De eerste tik start de klok van wit zonder er tijd af te halen.',
+    analyse: 'Partij analyseren',
+    asSeenByBoard: 'De partij zoals het bord die zag',
   },
 
   savedAnalyses: {
@@ -1440,12 +1533,39 @@ export const nl: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Stap {n} / {total}',
+    wrongMove: 'Dat is niet de verwachte zet. Probeer het opnieuw.',
+    cannotShow: 'De zet kan hier niet worden getoond.',
+    notFound: 'Les niet gevonden',
+    notFoundHint: 'Deze les bestaat niet, of heeft een andere naam gekregen.',
+    backToCurriculum: 'Terug naar het programma',
+    yourTurn: 'Jij bent aan de beurt.',
     coach: 'De coach',
     muteCoach: 'Coach dempen',
     unmuteCoach: 'Stem van de coach aanzetten',
+    replay: 'Nog eens horen',
     previous: 'Vorige',
     nextLesson: 'Volgende les',
+    replayStep: 'Stap herhalen',
+    trapBrief: 'Voor je begint',
+    trapOpening: 'Opening',
+    trapSide: 'Je speelt',
+    trapSideWhite: 'Je speelt met wit',
+    trapSideBlack: 'Je speelt met zwart',
+    trapRisk: 'Als de ander niet toehapt',
+    trapTheme: 'Motief',
+    trapLength: '{minutes} min · {steps} stappen',
+    trapDiscover: 'Ontdekken',
+    trapDiscoverHint: 'de coach legt elke zet uit',
     trapResume: 'Hervatten',
+    trapResumeHint: 'je bent bij stap {n}',
+    trapRevise: 'Herhalen',
+    trapReviseHint: 'speel de variant zonder hulp na',
+    trapVerified: 'Variant zet voor zet gecontroleerd',
+    trapBackToBrief: 'Terug naar het overzicht',
+    revisionBadge: 'Herhaling',
+    revisionSilent: 'De coach zwijgt. Speel de variant uit je hoofd.',
+    revisionWatch: 'Kijk: deze zet speelt zichzelf.',
   },
 
   lessonExtra: {
@@ -1455,8 +1575,34 @@ export const nl: Traduction = {
 
   draw: {
     title: 'Loting',
+    intro:
+      'De kleuren van een partij, de paringen van een ronde, de volgorde. Een loting die iedereen ziet en niemand betwist.',
+    what: 'Wat loten',
+    colours: 'Kleuren',
+    pairs: 'Paringen',
+    firstPlayer: 'Eerste speler',
+    secondPlayer: 'Tweede speler',
+    player1: 'Speler 1',
+    player2: 'Speler 2',
+    drawAgain: 'Opnieuw loten',
     white: 'Wit',
     black: 'Zwart',
+    hasColour: 'heeft {couleur}',
+    playersCount: 'spelers: {n}',
+    onePlayer: 'spelers: {n}',
+    table: 'Bord {n}',
+    sitsOut: 'is deze ronde vrij.',
+    drawOrder: 'Volgorde loten',
+    order: 'Volgorde',
+    drawColours: 'Kleuren loten',
+    result: 'Uitslag van de loting',
+    playersOnePerLine: 'De spelers, één per regel',
+    noName: 'Nog geen naam.',
+    oddNumber: '— oneven aantal: iemand is vrij.',
+    redoPairs: 'Opnieuw paren',
+    makePairs: 'Paringen maken',
+    tables: 'De borden',
+    reshuffle: 'Opnieuw schudden',
   },
 
   arena: {
@@ -1526,15 +1672,33 @@ export const nl: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'vrije plaats',
+    versusWord: 'tegen',
     yourFriend: 'je vriend',
     join: 'meedoen',
+    spectators: '{n} kijken mee',
+    spectatorsOne: '{n} kijken mee',
+    secondsAgo: '{n} s geleden',
+    minutesAgo: '{n} min geleden',
     intro:
       'Lopende partijen, partijen die een tegenstander zoeken en wat je vrienden tegen de computer spelen.',
+    backToLiveOne: 'Terug naar live: {n} zetten achter',
+    backToLiveMany: 'Terug naar live: {n} zetten achter',
+    noEval:
+      'Tijdens het spelen tonen we geen evaluatie: {raison} De nabespreking komt aan het eind.',
+    noEvalReason: 'zo zou je de zet via de chat kunnen doorgeven.',
     serverDown: 'Spelserver onbereikbaar',
+    serverDownHint: 'We kunnen niet zien wie er speelt. Controleer of de partijserver draait.',
     noFriendPlaying: 'Geen van je vrienden speelt nu',
+    noFriendPlayingHint:
+      'Zodra iemand een partij begint, verschijnt die hier en kun je hem zet voor zet volgen.',
     seeAllGames: 'Bekijk alle partijen',
     nobodyPlaying: 'Er speelt nu niemand',
+    nobodyPlayingHint: 'Begonnen partijen verschijnen hier en je kunt ze zet voor zet volgen.',
+    freeSeat: ' · een vrije plaats',
     rated: ' · voor rating',
+    notPlaying: '{pseudo} speelt nu niet',
+    youAreWatching: 'Je kijkt naar de partij van',
     seeWhoPlays: 'Bekijk wie er speelt',
   },
 
@@ -1605,6 +1769,34 @@ export const nl: Traduction = {
   api: {
     passwordTooShort: 'Wachtwoord te kort (minstens 8 tekens).',
     illegalMove: 'Ongeldige zet.',
+    noPuzzle: 'De puzzels zijn snel terug. Probeer het zo nog eens.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Hangend stuk',
+    },
+    fork: {
+      name: 'Vork',
+    },
+    pin: {
+      name: 'Penning',
+    },
+    skewer: {
+      name: 'Röntgenaanval',
+    },
+    backRankMate: {
+      name: 'Mat op de onderste rij',
+    },
+    sacrifice: {
+      name: 'Offer',
+    },
+    promotion: {
+      name: 'Promotie',
+    },
+    zugzwang: {
+      name: 'Zetdwang',
+    },
   },
 
   qualites: {
@@ -1646,6 +1838,14 @@ export const nl: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Ingesloten stuk',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'De Android-app',
     installDesktop: 'Op de computer installeren',
@@ -1682,6 +1882,7 @@ export const nl: Traduction = {
     tournaments: 'Toernooien',
     computerTournament: 'Toernooi tegen de computer',
     vision: 'Bordblik',
+    lessonNotFound: 'Les niet gevonden',
   },
 
   crash: {
@@ -1772,6 +1973,7 @@ export const nl: Traduction = {
     statusResign: 'Opgave',
     statusTimeout: 'Tijd om',
     statusStalemate: 'Pat',
+    filterAll: 'Alle',
     filterOnline: 'Online',
     online: 'online',
     gamesCount: '{n} partijen',

@@ -303,14 +303,22 @@ export const hu: Traduction = {
   live: {
     errors: {
       tooFast: 'Túl sok művelet egyszerre. Várj egy kicsit.',
+      missingSlug: 'Hiányzik a játszma azonosítója.',
       linkUsed: 'Ez a link egy befejezett játszmáé. Hozz létre újat.',
+      serverFull: 'A szerver már a lehető legtöbb játszmát futtatja. Próbáld kicsit később.',
+      tooManyRooms: 'Túl sok nyitott játszmád van. Fejezz be egyet, mielőtt újat hozol létre.',
+      notAPlayer: 'Nem játszol ebben a játszmában.',
+      notPlaying: 'A játszma nincs folyamatban.',
       notYourTurn: 'Nem te jössz.',
       flagged: 'Lejárt az idő.',
       illegal: 'Szabálytalan lépés.',
       unknown: 'A szerver elutasította a kérést.',
     },
     connecting: 'Csatlakozás a játszmához…',
+    gameLabel: 'Játszma: {slug}',
     serverDown: 'A játékszerver nem érhető el',
+    serverDownHint:
+      'Az élő szolgáltatás nem válaszol. Addig játssz a gép ellen: az teljesen a böngésződben fut.',
     reconnecting:
       'Megszakadt a kapcsolat, újracsatlakozás. A helyed megmarad: csak akkor veszítesz, ha az ellenfeled vár, és nem az idő fele előtt.',
     waitingPlayer: 'Várakozás…',
@@ -327,7 +335,10 @@ export const hu: Traduction = {
     drawOffered: 'Ellenfeled döntetlent ajánl.',
     drawOfferedHint: 'Fogadd el vagy utasítsd el lent.',
     chat: 'Csevegés',
+    chatDialog: 'Játszmacsevegés',
+    chatClose: 'Csevegés bezárása',
     chatEmpty: 'Köszönj az ellenfelednek.',
+    messageActions: '{nom} jelentése vagy tiltása',
     report: 'Jelentés',
     reported: 'Jelentve',
     block: '{nom} letiltása',
@@ -337,11 +348,13 @@ export const hu: Traduction = {
     blockedLine: 'Letiltottad: {nom}. Az üzenetei rejtve vannak.',
     unblock: 'Feloldás',
     chatPlaceholder: 'Üzenet…',
+    chatAria: 'Csevegőüzenet',
     chatSend: 'Küldés',
     waitingOpponent: 'Várakozás az ellenfeledre…',
     waitingOpponentHint: 'Oszd meg ennek az oldalnak a címét. A játszma az érkezésekor indul.',
     copyLink: 'Link másolása',
     coachPanel: 'Az edző',
+    aboutMove: '{coup} lépésről ·',
   },
 
   appariement: {
@@ -429,6 +442,18 @@ export const hu: Traduction = {
     allUpToDate: 'Minden kész',
     allUpToDateDetail: 'A kihívás megoldva, egy játszma sem vár. Marad a játék öröme.',
     playAGame: 'Játszma indítása',
+  },
+
+  local: {
+    flipBoard: 'Tábla megfordítása',
+    undoLast: 'Utolsó lépés visszavonása',
+    gameOver: 'Vége a játszmának',
+    boardTurning: 'Lépés megtéve: a tábla fordul…',
+    turnTo: 'Lép: {couleur}',
+    toMove: 'Lépésen',
+    autoFlip: 'Automatikus fordítás',
+    autoFlipHint:
+      'A tábla minden lépés után megfordul, hogy mindenki a saját oldaláról lássa. Egy másodpercet vár, hogy látszódjon a lépés. Hasznos, ha a telefon köztetek fekszik.',
   },
 
   myGames: {
@@ -807,6 +832,7 @@ export const hu: Traduction = {
   },
 
   principles: {
+    opening: 'Megnyitás',
     allPhases: 'Mind',
   },
 
@@ -823,6 +849,7 @@ export const hu: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'A megoldás: {coup}',
     title: 'Feladványok',
     streakChip: 'sorozat: {n}',
     subtitle: 'Hatmillió taktikai állás, téma és szint szerint rendezve.',
@@ -840,18 +867,31 @@ export const hu: Traduction = {
     allThemes: 'Minden téma',
     streak: 'Sorozat',
     loadFailed: 'Nem sikerült feladványt betölteni.',
+    unusable: 'Ez a feladvány használhatatlan',
+    unusableHint: 'A feladvány állása nem egyezik a megoldással. A következő rendben lesz.',
     noneAvailable: 'Nincs elérhető feladvány',
+    emptyBase: 'A feladványok hamarosan visszatérnek. Próbáld újra kicsit később.',
     serviceDown: 'A feladványszolgáltatás nem érhető el.',
+    spokenWhite: 'Világos lép. Keresd meg a legjobb lépést.',
+    spokenBlack: 'Sötét lép. Keresd meg a legjobb lépést.',
     onlyOne: 'Találd meg a legjobb lépést. Csak egy van.',
+    findBest: '— keresd meg a legjobb lépést',
     notIt: 'Nem ez az. Próbáld újra.',
     solutionIs: 'Megoldás:',
     dailyDone: 'A napi kihívás kész!',
     dailyAlreadyDone: 'ma már megvolt',
+    dailyOnlyOne: 'egyetlen állás',
     timedRun: 'Időre',
     solvedTitle: 'Megoldva!',
+    solvedDaily: 'Ez volt a nap állása, mindenkinek ugyanaz a szinteden. A következő éjfélkor jön.',
     solvedFirstTry: 'Elsőre megvan. Pontosan ezt kellett meglátni.',
+    solvedAfterTries: 'Szép volt. Oldj meg még egyet ugyanebben a témában, hogy rögzüljön.',
     failedTitle: 'Nem talált',
     shouldHavePlayed: 'A helyes lépés:',
+    replayRevealed:
+      'Játszd le újra az állást: ha te teszed meg a lépést, idővel első látásra felismered a motívumot.',
+    replayOrReveal:
+      'Játszd le újra az állást, vagy kérd a megoldást, ha elakadtál: ha te teszed meg a lépést, idővel felismered a motívumot.',
     whatToSee: 'Amit meg kellett látni',
     puzzleRating: 'Feladványpontszám: {cote}',
     skip: 'Kihagyás',
@@ -859,12 +899,35 @@ export const hu: Traduction = {
     myQuests: 'Küldetéseim',
     leaveDaily: 'Más feladványok',
     seeCategory: 'Kategória mutatása',
+    accountHint:
+      'Hozz létre fiókot, hogy kövesd a feladványpontodat, és ne lásd újra ugyanazokat az állásokat.',
+    themeNames: {
+      all: 'Mind',
+      fork: 'Villa',
+      pin: 'Kötés',
+      skewer: 'Nyárs',
+      discoveredAttack: 'Felfedett támadás',
+      hangingPiece: 'Lógó bábu',
+      mateIn1: 'Matt 1 lépésben',
+      mateIn2: 'Matt 2 lépésben',
+      backRankMate: 'Alapsori matt',
+      sacrifice: 'Áldozat',
+      promotion: 'Átváltozás',
+      zugzwang: 'Lépéskényszer',
+      trappedPiece: 'Csapdába esett bábu',
+      quietMove: 'Csendes lépés',
+    },
     dailyPuzzle: 'A nap feladványa',
   },
 
   session: {
     title: 'Edzőjátszma',
+    beforeStarting: 'Mielőtt elkezded',
     commentEachMove: 'Minden lépés kommentálása',
+  },
+
+  coach: {
+    opening: 'Megnyitás',
   },
 
   revoir: {
@@ -875,7 +938,11 @@ export const hu: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} hiba a {max} lehetségesből',
+    errorsOfOne: '{n} hiba a {max} lehetségesből',
     title: 'Időre',
+    whiteToPlay: 'Világos lép: találd meg, gyorsan.',
+    blackToPlay: 'Sötét lép: találd meg, gyorsan.',
     hint: 'Feladvány feladvány után, egyre nehezebb. Három hiba, és vége.',
     threeMinutes: '3 perc',
     threeMinutesHint: 'A legfeszültebb. Már nem számolsz, hanem felismersz.',
@@ -889,6 +956,10 @@ export const hu: Traduction = {
       'A feladványok megtalálni tanítanak, ez felismerni. Gyors játszmákban ez hiányzik a legjobban.',
     backToPuzzles: 'Vissza a feladványokhoz',
     solvedCount: 'megoldott feladvány',
+    solvedOne: 'feladvány megoldva',
+    recordIs: 'A rekordod:',
+    puzzlesWord: 'feladvány.',
+    solvedWord: 'megoldva',
     newRecord: 'Új rekord',
     recordStays: 'A rekordod továbbra is {n}.',
     playAgain: 'Újra',
@@ -898,19 +969,40 @@ export const hu: Traduction = {
 
   correspondence: {
     daysLeft: 'még {n} nap',
+    dayLeftOne: '{n} nap van hátra',
     title: 'Levelezési',
     hint: 'Lépj, amikor ráérsz. Senki sem vár a képernyő előtt.',
     needsAccount: 'A levelezéshez fiók kell',
+    needsAccountHint: 'Egy hetekig tartó játszmának alkalomról alkalomra meg kell találnia téged.',
+    moveRefused: 'A lépés elutasítva.',
     noGame: 'Nincs játszma. Kezdj egyet valakivel a címjegyzékedből.',
     newGame: 'Új játszma',
+    newGameHint: 'A játék képernyőjén indul, napokban mért idővel.',
     playSomeone: 'Játék valaki ellen',
     yourTurnIn: 'Te jössz: {temps}',
     waiting: 'Várakozás',
+    finished: 'véget ért · {resultat}',
+    yourTurnShort: 'te jössz · {temps}',
+    waitingShort: 'várakozik',
     overdue: 'lejárt a határidő',
     hoursLeft: 'még {n} óra',
     resignConfirm: 'Feladod ezt a játszmát?',
+    pickAGame: 'Válassz egy játszmát balról, vagy kezdj egyet valakivel a listádról.',
     versus: 'ellenfél: {nom}',
+    youPlayDay: '· a színed: {couleur} · nap lépésenként: {n}',
+    youPlayDays: '· a színed: {couleur} · nap lépésenként: {n}',
     gameOver: 'A játszma véget ért: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Nincs rögzített lépés.',
+    noMoveHint: 'Csatlakoztass elektronikus táblát, és a játszma magától leíródik.',
+    intro:
+      'Tedd az eszközt a két játékos közé. Lépés után mindenki a saját oldalára koppint, mint a mechanikus óránál. Elektronikus táblával semmihez sem kell nyúlni: látja a lépést, átváltja az órát és leírja a játszmát.',
+    start: 'Indítás: világos lép',
+    startHint: 'Az első koppintás elindítja világos óráját, időveszteség nélkül.',
+    analyse: 'Játszma elemzése',
+    asSeenByBoard: 'A játszma, ahogy a tábla látta',
   },
 
   savedAnalyses: {
@@ -1425,12 +1517,39 @@ export const hu: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Lépés: {n} / {total}',
+    wrongMove: 'Nem ez a várt lépés. Próbáld újra.',
+    cannotShow: 'A lépés itt nem mutatható meg.',
+    notFound: 'A lecke nem található',
+    notFoundHint: 'Ez a lecke nem létezik, vagy átnevezték.',
+    backToCurriculum: 'Vissza a tananyaghoz',
+    yourTurn: 'Te jössz.',
     coach: 'Az edző',
     muteCoach: 'Az edző némítása',
     unmuteCoach: 'Az edző hangjának bekapcsolása',
+    replay: 'Meghallgatás újra',
     previous: 'Előző',
     nextLesson: 'Következő lecke',
+    replayStep: 'Rész ismétlése',
+    trapBrief: 'Mielőtt elkezded',
+    trapOpening: 'Megnyitás',
+    trapSide: 'A színed',
+    trapSideWhite: 'Világossal játszol',
+    trapSideBlack: 'Sötéttel játszol',
+    trapRisk: 'Ha nem dől be',
+    trapTheme: 'Motívum',
+    trapLength: '{minutes} perc · {steps} rész',
+    trapDiscover: 'Megismerés',
+    trapDiscoverHint: 'az edző minden lépést elmagyaráz',
     trapResume: 'Folytatás',
+    trapResumeHint: 'a(z) {n}. résznél tartasz',
+    trapRevise: 'Ismétlés',
+    trapReviseHint: 'a változat lejátszása segítség nélkül',
+    trapVerified: 'A változat lépésenként ellenőrizve',
+    trapBackToBrief: 'Vissza az összefoglalóhoz',
+    revisionBadge: 'Ismétlés',
+    revisionSilent: 'Az edző hallgat. Játszd le a változatot fejből.',
+    revisionWatch: 'Figyelj: ez a lépés magától megtörténik.',
   },
 
   lessonExtra: {
@@ -1440,8 +1559,34 @@ export const hu: Traduction = {
 
   draw: {
     title: 'Sorsolás',
+    intro:
+      'Egy játszma színei, egy forduló párosítása, a sorrend. Sorsolás, amelyet mindenki lát, és senki sem vitat.',
+    what: 'Mit sorsoljunk',
+    colours: 'Színek',
+    pairs: 'Párosítás',
+    firstPlayer: 'Első játékos',
+    secondPlayer: 'Második játékos',
+    player1: '1. játékos',
+    player2: '2. játékos',
+    drawAgain: 'Új sorsolás',
     white: 'Világos',
     black: 'Sötét',
+    hasColour: 'színe: {couleur}',
+    playersCount: '{n} játékos',
+    onePlayer: '{n} játékos',
+    table: '{n}. tábla',
+    sitsOut: 'ebben a fordulóban szabadnapos.',
+    drawOrder: 'Sorrend sorsolása',
+    order: 'Sorrend',
+    drawColours: 'Színek sorsolása',
+    result: 'A sorsolás eredménye',
+    playersOnePerLine: 'A játékosok, soronként egy',
+    noName: 'Még nincs név.',
+    oddNumber: '— páratlan szám: valaki szabadnapos lesz.',
+    redoPairs: 'Új párosítás',
+    makePairs: 'Párosítás',
+    tables: 'A táblák',
+    reshuffle: 'Újrakeverés',
   },
 
   arena: {
@@ -1509,14 +1654,32 @@ export const hu: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'szabad hely',
+    versusWord: '–',
     yourFriend: 'barátod',
     join: 'csatlakozás',
+    spectators: 'nézők: {n}',
+    spectatorsOne: 'nézők: {n}',
+    secondsAgo: '{n} mp-e',
+    minutesAgo: '{n} perce',
     intro: 'Folyó játszmák, ellenfélre váró játszmák és a barátaid gép elleni játszmái.',
+    backToLiveOne: 'Vissza az élőhöz: {n} lépés lemaradás',
+    backToLiveMany: 'Vissza az élőhöz: {n} lépés lemaradás',
+    noEval: 'Játék közben nem mutatunk értékelést: {raison} Az összegzés a végén jön.',
+    noEvalReason: 'így a csevegésben súgni lehetne a lépést.',
     serverDown: 'A játékszerver nem érhető el',
+    serverDownHint: 'Nem tudni, ki játszik. Ellenőrizd, hogy fut-e a játékszerver.',
     noFriendPlaying: 'Most egyik barátod sem játszik',
+    noFriendPlayingHint:
+      'Amint valaki elkezd egy játszmát, itt megjelenik, és lépésről lépésre követheted.',
     seeAllGames: 'Minden játszma',
     nobodyPlaying: 'Most senki sem játszik',
+    nobodyPlayingHint:
+      'A megkezdett játszmák itt jelennek meg, és lépésről lépésre követheted őket.',
+    freeSeat: ' · egy szabad hely',
     rated: ' · értékelt',
+    notPlaying: '{pseudo} most nem játszik',
+    youAreWatching: 'Ezt a játszmát nézed:',
     seeWhoPlays: 'Nézd meg, ki játszik',
   },
 
@@ -1587,6 +1750,34 @@ export const hu: Traduction = {
   api: {
     passwordTooShort: 'A jelszó túl rövid (legalább 8 karakter).',
     illegalMove: 'Szabálytalan lépés.',
+    noPuzzle: 'A feladványok hamarosan visszatérnek. Próbáld újra kicsit később.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Lógó bábu',
+    },
+    fork: {
+      name: 'Villa',
+    },
+    pin: {
+      name: 'Kötés',
+    },
+    skewer: {
+      name: 'Nyárs',
+    },
+    backRankMate: {
+      name: 'Alapsori matt',
+    },
+    sacrifice: {
+      name: 'Áldozat',
+    },
+    promotion: {
+      name: 'Átváltozás',
+    },
+    zugzwang: {
+      name: 'Lépéskényszer',
+    },
   },
 
   qualites: {
@@ -1628,6 +1819,14 @@ export const hu: Traduction = {
     paceBlitz: 'Villám',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Csapdába esett bábu',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Az androidos alkalmazás',
     installDesktop: 'Telepítés számítógépre',
@@ -1664,6 +1863,7 @@ export const hu: Traduction = {
     tournaments: 'Versenyek',
     computerTournament: 'Verseny a számítógép ellen',
     vision: 'Tábla-látás',
+    lessonNotFound: 'A lecke nem található',
   },
 
   crash: {
@@ -1754,6 +1954,7 @@ export const hu: Traduction = {
     statusResign: 'Feladás',
     statusTimeout: 'Lejárt az idő',
     statusStalemate: 'Patt',
+    filterAll: 'Mind',
     filterOnline: 'Online',
     online: 'elérhető',
     gamesCount: '{n} játszma',

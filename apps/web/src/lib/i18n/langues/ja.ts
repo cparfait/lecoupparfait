@@ -301,14 +301,22 @@ export const ja: Traduction = {
   live: {
     errors: {
       tooFast: '操作が多すぎます。少しお待ちください。',
+      missingSlug: '対局の番号がありません。',
       linkUsed: 'このリンクは終了した対局のものです。新しい対局を作ってください。',
+      serverFull: 'サーバーの対局数が上限です。少し待ってお試しください。',
+      tooManyRooms: '開いている対局が多すぎます。1局終えてから作ってください。',
+      notAPlayer: 'この対局の参加者ではありません。',
+      notPlaying: 'この対局は進行中ではありません。',
       notYourTurn: 'あなたの手番ではありません。',
       flagged: '時間切れです。',
       illegal: '反則手です。',
       unknown: 'サーバーが要求を拒否しました。',
     },
     connecting: '対局に接続中…',
+    gameLabel: '対局 {slug}',
     serverDown: '対局サーバーに接続できません',
+    serverDownHint:
+      'リアルタイムのサービスが応答しません。その間、コンピューターと対局できます。ブラウザーだけで動きます。',
     reconnecting:
       '接続が切れました。再接続中です。席は確保されています。負けになるのは相手が待っている場合だけで、持ち時間の半分が過ぎるまではありません。',
     waitingPlayer: '待機中…',
@@ -325,7 +333,10 @@ export const ja: Traduction = {
     drawOffered: '相手がドローを提案しています。',
     drawOfferedHint: '下で承諾か拒否を選んでください。',
     chat: 'チャット',
+    chatDialog: '対局チャット',
+    chatClose: 'チャットを閉じる',
     chatEmpty: '相手にあいさつしましょう。',
+    messageActions: '{nom}さんを通報またはブロック',
     report: '報告',
     reported: '報告済み',
     block: '{nom}をブロック',
@@ -335,11 +346,13 @@ export const ja: Traduction = {
     blockedLine: '{nom}をブロック中です。メッセージは非表示です。',
     unblock: 'ブロックを解除',
     chatPlaceholder: 'メッセージ…',
+    chatAria: 'チャットのメッセージ',
     chatSend: '送信',
     waitingOpponent: '相手を待っています…',
     waitingOpponentHint: 'このページのアドレスを共有してください。相手が来たらすぐに始まります。',
     copyLink: 'リンクをコピー',
     coachPanel: 'コーチ',
+    aboutMove: '{coup}について ·',
   },
 
   appariement: {
@@ -427,6 +440,18 @@ export const ja: Traduction = {
     allUpToDate: 'すべて完了',
     allUpToDateDetail: 'チャレンジは解決済み、待っている対局もありません。あとは指す楽しみだけ。',
     playAGame: '対局する',
+  },
+
+  local: {
+    flipBoard: '盤を回転',
+    undoLast: '最後の手を戻す',
+    gameOver: '対局終了',
+    boardTurning: '指しました。盤が回ります…',
+    turnTo: '{couleur}の番',
+    toMove: '手番',
+    autoFlip: '自動回転',
+    autoFlipHint:
+      '一手ごとに盤が回り、それぞれが自分の側から見られます。直前の手が見えるよう1秒待ちます。間にスマートフォンを置くときに便利です。',
   },
 
   myGames: {
@@ -800,6 +825,7 @@ export const ja: Traduction = {
   },
 
   principles: {
+    opening: 'オープニング',
     allPhases: 'すべて',
   },
 
@@ -816,6 +842,7 @@ export const ja: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: '正解は{coup}です',
     title: '戦術問題',
     streakChip: '{n}連続',
     subtitle: '600万の戦術局面。テーマとレベルで整理されています。',
@@ -833,18 +860,31 @@ export const ja: Traduction = {
     allThemes: 'すべてのテーマ',
     streak: '連続正解',
     loadFailed: '問題を読み込めませんでした。',
+    unusable: 'このパズルは使えません',
+    unusableHint: 'このパズルの局面は正解と合っていません。次は大丈夫です。',
     noneAvailable: '利用できる問題がありません',
+    emptyBase: 'パズルはまもなく戻ります。少し待ってお試しください。',
     serviceDown: 'パズルのサービスにつながりません。',
+    spokenWhite: '白の番です。最善手を見つけましょう。',
+    spokenBlack: '黒の番です。最善手を見つけましょう。',
     onlyOne: '最善手を見つけましょう。1つだけです。',
+    findBest: '— 最善手を見つけよう',
     notIt: '違います。もう一度。',
     solutionIs: '答え：',
     dailyDone: '今日のチャレンジ達成！',
     dailyAlreadyDone: '今日は達成済み',
+    dailyOnlyOne: '1局面だけ',
     timedRun: 'タイムアタック',
     solvedTitle: '正解！',
+    solvedDaily: '今日の局面でした。同じレベルの人は全員同じです。次は午前0時に届きます。',
     solvedFirstTry: '一発で正解。まさに見るべき点でした。',
+    solvedAfterTries: 'お見事。同じテーマをもう1問解いて定着させましょう。',
     failedTitle: '不正解',
     shouldHavePlayed: '正解は',
+    replayRevealed:
+      'もう一度指してみましょう。自分で手を指すことで、形がひと目でわかるようになります。',
+    replayOrReveal:
+      'もう一度指すか、行き詰まったら正解を見ましょう。自分で手を指すことで、形がわかるようになります。',
     whatToSee: '見るべきだった点',
     puzzleRating: '問題レート：{cote}',
     skip: 'スキップ',
@@ -852,12 +892,34 @@ export const ja: Traduction = {
     myQuests: 'マイクエスト',
     leaveDaily: '他の問題',
     seeCategory: 'カテゴリーを表示',
+    accountHint: 'アカウントを作ると、パズルのレートを追え、同じ局面も避けられます。',
+    themeNames: {
+      all: 'すべて',
+      fork: 'フォーク',
+      pin: 'ピン',
+      skewer: 'スキュア',
+      discoveredAttack: 'ディスカバードアタック',
+      hangingPiece: '浮き駒',
+      mateIn1: '1手メイト',
+      mateIn2: '2手メイト',
+      backRankMate: 'バックランクメイト',
+      sacrifice: 'サクリファイス',
+      promotion: '昇格',
+      zugzwang: 'ツークツワンク',
+      trappedPiece: '捕まった駒',
+      quietMove: '静かな手',
+    },
     dailyPuzzle: '今日の問題',
   },
 
   session: {
     title: '練習対局',
+    beforeStarting: '始める前に',
     commentEachMove: '一手ごとに解説する',
+  },
+
+  coach: {
+    opening: 'オープニング',
   },
 
   revoir: {
@@ -868,7 +930,11 @@ export const ja: Traduction = {
   },
 
   rush: {
+    errorsOf: 'ミス {n} / {max}',
+    errorsOfOne: 'ミス {n} / {max}',
     title: 'タイムアタック',
+    whiteToPlay: '白の番：手を見つけて、速く。',
+    blackToPlay: '黒の番：手を見つけて、速く。',
     hint: '問題が次々に出て、だんだん難しくなります。3回間違えると終了です。',
     threeMinutes: '3分',
     threeMinutesHint: '最も緊張感のあるモード。計算より、見て分かる力。',
@@ -881,6 +947,10 @@ export const ja: Traduction = {
     footer: 'ふつうのパズルは見つける力、これは気づく力を養います。早指しで最も足りない力です。',
     backToPuzzles: '問題に戻る',
     solvedCount: '解いたパズル',
+    solvedOne: '問正解',
+    recordIs: 'あなたの記録：',
+    puzzlesWord: '問。',
+    solvedWord: '正解',
     newRecord: '新記録',
     recordStays: '記録は{n}のままです。',
     playAgain: 'もう一度',
@@ -890,19 +960,40 @@ export const ja: Traduction = {
 
   correspondence: {
     daysLeft: '残り{n}日',
+    dayLeftOne: '残り{n}日',
     title: '通信対局',
     hint: '好きなときに一手。画面の前で待つ人はいません。',
     needsAccount: '通信対局にはアカウントが必要です',
+    needsAccountHint: '何週間も続く対局では、毎回あなたを見分ける必要があります。',
+    moveRefused: '手が拒否されました。',
     noGame: '対局はありません。アドレス帳の誰かと始めましょう。',
     newGame: '新しい対局',
+    newGameHint: '対局画面で日数の持ち時間を選ぶと始まります。',
     playSomeone: '誰かと対局',
     yourTurnIn: 'あなたの番：{temps}',
     waiting: '待機中',
+    finished: '終了 · {resultat}',
+    yourTurnShort: 'あなたの番 · {temps}',
+    waitingShort: '待機中',
     overdue: '期限切れ',
     hoursLeft: '残り{n}時間',
     resignConfirm: 'この対局を投了しますか？',
+    pickAGame: '左の対局を選ぶか、一覧の誰かと新しく始めましょう。',
     versus: '相手：{nom}',
+    youPlayDay: '· あなたは{couleur} · 1手の日数：{n}',
+    youPlayDays: '· あなたは{couleur} · 1手の日数：{n}',
     gameOver: '対局終了：{resultat}。',
+  },
+
+  clock: {
+    noMove: '記録された手はありません。',
+    noMoveHint: '電子ボードをつなぐと棋譜が自動で残ります。',
+    intro:
+      '2人の間に端末を置きます。指したら自分の側を押します。機械式の時計と同じです。電子ボードなら何も触りません。手を読み取り、時計を切り替え、棋譜を書きます。',
+    start: '開始：白の番',
+    startHint: '最初のタップで白の時計が動きます。時間は減りません。',
+    analyse: '対局を解析',
+    asSeenByBoard: 'ボードが見た対局',
   },
 
   savedAnalyses: {
@@ -1411,12 +1502,39 @@ export const ja: Traduction = {
   },
 
   lesson: {
+    stepOf: 'ステップ {n} / {total}',
+    wrongMove: '想定の手ではありません。もう一度どうぞ。',
+    cannotShow: 'ここではその手を示せません。',
+    notFound: 'レッスンが見つかりません',
+    notFoundHint: 'このレッスンは存在しないか、名前が変わりました。',
+    backToCurriculum: '課程に戻る',
+    yourTurn: 'あなたの番です。',
     coach: 'コーチ',
     muteCoach: 'コーチを消音',
     unmuteCoach: 'コーチの声をオン',
+    replay: 'もう一度聞く',
     previous: '前へ',
     nextLesson: '次のレッスン',
+    replayStep: 'このステップをやり直す',
+    trapBrief: '始める前に',
+    trapOpening: 'オープニング',
+    trapSide: 'あなたの色',
+    trapSideWhite: '白で指します',
+    trapSideBlack: '黒で指します',
+    trapRisk: '相手が乗ってこないとき',
+    trapTheme: 'テーマ',
+    trapLength: '{minutes}分 · {steps}ステップ',
+    trapDiscover: '学ぶ',
+    trapDiscoverHint: 'コーチが一手ずつ解説',
     trapResume: '再開',
+    trapResumeHint: 'ステップ{n}まで進んでいます',
+    trapRevise: '復習',
+    trapReviseHint: 'ヒントなしで手順を再現',
+    trapVerified: '手順は一手ずつ確認済み',
+    trapBackToBrief: '概要に戻る',
+    revisionBadge: '復習',
+    revisionSilent: 'コーチは黙っています。記憶だけで手順を指しましょう。',
+    revisionWatch: '見ていてください。この手は自動で進みます。',
   },
 
   lessonExtra: {
@@ -1426,8 +1544,33 @@ export const ja: Traduction = {
 
   draw: {
     title: '抽選',
+    intro: '対局の色、ラウンドの組み合わせ、順番。全員に見え、誰も文句を言わない抽選です。',
+    what: '抽選するもの',
+    colours: '色',
+    pairs: '組み合わせ',
+    firstPlayer: '1人目',
+    secondPlayer: '2人目',
+    player1: 'プレイヤー1',
+    player2: 'プレイヤー2',
+    drawAgain: 'もう一度抽選',
     white: '白',
     black: '黒',
+    hasColour: '{couleur}を持つ',
+    playersCount: '{n}人',
+    onePlayer: '{n}人',
+    table: '第{n}盤',
+    sitsOut: 'はこのラウンドは休みです。',
+    drawOrder: '順番を抽選',
+    order: '順番',
+    drawColours: '色を抽選',
+    result: '抽選結果',
+    playersOnePerLine: 'プレイヤー（1行に1人）',
+    noName: 'まだ名前がありません。',
+    oddNumber: '— 奇数なので1人休みになります。',
+    redoPairs: '組み直す',
+    makePairs: '組み合わせを作る',
+    tables: '各盤',
+    reshuffle: 'もう一度混ぜる',
   },
 
   arena: {
@@ -1495,14 +1638,30 @@ export const ja: Traduction = {
   },
 
   watch: {
+    freeSeatName: '空席',
+    versusWord: '対',
     yourFriend: '友だち',
     join: '参加',
+    spectators: '観戦者{n}人',
+    spectatorsOne: '観戦者{n}人',
+    secondsAgo: '{n}秒前',
+    minutesAgo: '{n}分前',
     intro: '進行中の対局、相手を募集中の対局、友達とコンピューターの対局。',
+    backToLiveOne: 'ライブに戻る：{n}手遅れ',
+    backToLiveMany: 'ライブに戻る：{n}手遅れ',
+    noEval: '対局中は評価を表示しません。{raison}振り返りは最後に出ます。',
+    noEvalReason: 'チャットで手を教えられてしまうためです。',
     serverDown: '対局サーバーに接続できません',
+    serverDownHint: '誰が指しているかわかりません。対局サーバーの動作を確認してください。',
     noFriendPlaying: '今、対局中の友達はいません',
+    noFriendPlayingHint: '友だちが対局を始めるとここに出て、一手ずつ観戦できます。',
     seeAllGames: 'すべての対局を見る',
     nobodyPlaying: '今は誰も対局していません',
+    nobodyPlayingHint: '始まった対局がここに出て、一手ずつ観戦できます。',
+    freeSeat: ' · 空席あり',
     rated: ' · レート戦',
+    notPlaying: '{pseudo}さんは今対局していません',
+    youAreWatching: '観戦中の対局：',
     seeWhoPlays: '対局中の人を見る',
   },
 
@@ -1573,6 +1732,34 @@ export const ja: Traduction = {
   api: {
     passwordTooShort: 'パスワードが短すぎます（8文字以上）。',
     illegalMove: '反則手です。',
+    noPuzzle: 'パズルはまもなく戻ります。少し待ってお試しください。',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: '浮き駒',
+    },
+    fork: {
+      name: 'フォーク',
+    },
+    pin: {
+      name: 'ピン',
+    },
+    skewer: {
+      name: 'スキュア',
+    },
+    backRankMate: {
+      name: 'バックランクメイト',
+    },
+    sacrifice: {
+      name: 'サクリファイス',
+    },
+    promotion: {
+      name: '昇格',
+    },
+    zugzwang: {
+      name: 'ツークツワンク',
+    },
   },
 
   qualites: {
@@ -1614,6 +1801,14 @@ export const ja: Traduction = {
     paceBlitz: 'ブリッツ',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: '捕まった駒',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Androidアプリ',
     installDesktop: 'パソコンにインストール',
@@ -1650,6 +1845,7 @@ export const ja: Traduction = {
     tournaments: 'トーナメント',
     computerTournament: 'コンピューターとのトーナメント',
     vision: '盤の見え方',
+    lessonNotFound: 'レッスンが見つかりません',
   },
 
   crash: {
@@ -1741,6 +1937,7 @@ export const ja: Traduction = {
     statusResign: '投了',
     statusTimeout: '時間切れ',
     statusStalemate: 'ステイルメイト',
+    filterAll: 'すべて',
     filterOnline: 'オンライン',
     online: 'オンライン',
     gamesCount: '{n}局',

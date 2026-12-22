@@ -273,14 +273,22 @@ export const bg: Traduction = {
   live: {
     errors: {
       tooFast: 'Твърде много действия наведнъж. Изчакай малко.',
+      missingSlug: 'Липсва номер на партията.',
       linkUsed: 'Тази връзка е от завършила партия. Създай нова.',
+      serverFull: 'Сървърът вече побира колкото партии може. Опитай след малко.',
+      tooManyRooms: 'Имаш твърде много отворени партии. Завърши една, преди да създадеш нова.',
+      notAPlayer: 'Не играеш в тази партия.',
+      notPlaying: 'Партията не е в ход.',
       notYourTurn: 'Не е твой ред.',
       flagged: 'Времето изтече.',
       illegal: 'Невалиден ход.',
       unknown: 'Сървърът отказа заявката.',
     },
     connecting: 'Свързване с партията…',
+    gameLabel: 'Партия {slug}',
     serverDown: 'Сървърът за игра е недостъпен',
+    serverDownHint:
+      'Услугата на живо не отговаря. Междувременно играй срещу компютъра: работи изцяло в браузъра.',
     reconnecting:
       'Връзката прекъсна, свързваме се отново. Мястото ти е запазено: губиш само ако съперникът чака, и не преди половината време.',
     waitingPlayer: 'Изчакване…',
@@ -297,7 +305,10 @@ export const bg: Traduction = {
     drawOffered: 'Съперникът предлага реми.',
     drawOfferedHint: 'Приеми или откажи по-долу.',
     chat: 'Чат',
+    chatDialog: 'Чат на партията',
+    chatClose: 'Затвори чата',
     chatEmpty: 'Поздрави съперника.',
+    messageActions: 'Докладвай или блокирай: {nom}',
     report: 'Докладвай',
     reported: 'Докладвано',
     block: 'Блокирай {nom}',
@@ -307,11 +318,13 @@ export const bg: Traduction = {
     blockedLine: '{nom} е в блокирани: съобщенията са скрити.',
     unblock: 'Отблокирай',
     chatPlaceholder: 'Съобщение…',
+    chatAria: 'Съобщение в чата',
     chatSend: 'Изпрати',
     waitingOpponent: 'Изчакване на съперника…',
     waitingOpponentHint: 'Сподели адреса на тази страница. Партията започва, щом съперникът дойде.',
     copyLink: 'Копирай връзката',
     coachPanel: 'Треньорът',
+    aboutMove: 'За хода {coup} ·',
   },
 
   appariement: {
@@ -399,6 +412,18 @@ export const bg: Traduction = {
     allUpToDateDetail:
       'Предизвикателството е решено, никоя партия не чака. Остава удоволствието от играта.',
     playAGame: 'Изиграй партия',
+  },
+
+  local: {
+    flipBoard: 'Обърни дъската',
+    undoLast: 'Върни последния ход',
+    gameOver: 'Край на партията',
+    boardTurning: 'Ходът е изигран: дъската се обръща…',
+    turnTo: 'На ход: {couleur}',
+    toMove: 'На ход',
+    autoFlip: 'Автоматично обръщане',
+    autoFlipHint:
+      'Дъската се обръща след всеки ход, за да я вижда всеки от своята страна. Изчаква секунда, за да се види ходът. Удобно, когато телефонът е между вас.',
   },
 
   myGames: {
@@ -595,6 +620,7 @@ export const bg: Traduction = {
     chapters: 'Глави',
     start: 'Започни',
     resume: 'Продължи',
+    nextLesson: 'Следващ урок',
     correct: 'Правилно!',
     levels: {
       beginner: 'Начинаещ',
@@ -719,6 +745,7 @@ export const bg: Traduction = {
   },
 
   principles: {
+    opening: 'Дебют',
     allPhases: 'Всичко',
   },
 
@@ -730,9 +757,11 @@ export const bg: Traduction = {
 
   listen: {
     title: 'Слушай програмата',
+    nextLesson: 'Следващ урок',
   },
 
   puzzles: {
+    solutionSpoken: 'Решението е {coup}',
     title: 'Задачи',
     streakChip: 'серия: {n}',
     whiteToPlay: 'Белите са на ход',
@@ -742,18 +771,32 @@ export const bg: Traduction = {
     themes: 'Теми',
     streak: 'Серия',
     loadFailed: 'Задачата не можа да се зареди.',
+    unusable: 'Тази задача е неизползваема',
+    unusableHint: 'Позицията на задачата не отговаря на решението. Следващата ще е наред.',
     noneAvailable: 'Няма налични задачи',
+    emptyBase: 'Задачите скоро ще се върнат. Опитай след малко.',
     serviceDown: 'Услугата за задачи не е достъпна.',
+    spokenWhite: 'Белите са на ход. Намери най-добрия ход.',
+    spokenBlack: 'Черните са на ход. Намери най-добрия ход.',
     onlyOne: 'Намери най-добрия ход. Само един е.',
+    findBest: '— намери най-добрия ход',
     notIt: 'Не е този. Опитай пак.',
     solutionIs: 'Решение:',
     dailyDone: 'Предизвикателството за деня е изпълнено!',
     dailyAlreadyDone: 'вече направено днес',
+    dailyOnlyOne: 'само една позиция',
     timedRun: 'На време',
     solvedTitle: 'Решено!',
+    solvedDaily:
+      'Това беше позицията на деня, еднаква за всички на твоето ниво. Следващата идва в полунощ.',
     solvedFirstTry: 'От първия път. Точно това трябваше да се види.',
+    solvedAfterTries: 'Добра игра. Реши още една по същата тема, за да се затвърди мотивът.',
     failedTitle: 'Пропуск',
     shouldHavePlayed: 'Ходът беше',
+    replayRevealed:
+      'Изиграй позицията отново: когато направиш хода, започваш да разпознаваш мотива от пръв поглед.',
+    replayOrReveal:
+      'Изиграй позицията отново или поискай решението: когато направиш хода, започваш да разпознаваш мотива.',
     whatToSee: 'Какво трябваше да се види',
     puzzleRating: 'Рейтинг на задачите: {cote}',
     skip: 'Пропусни',
@@ -761,12 +804,34 @@ export const bg: Traduction = {
     myQuests: 'Моите мисии',
     leaveDaily: 'Други задачи',
     seeCategory: 'Покажи категорията',
+    accountHint: 'Създай профил, за да следиш рейтинга си на задачи и да не виждаш същите позиции.',
+    themeNames: {
+      all: 'Всички',
+      fork: 'Вилица',
+      pin: 'Свръзка',
+      skewer: 'Шиш',
+      discoveredAttack: 'Открито нападение',
+      hangingPiece: 'Незащитена фигура',
+      mateIn1: 'Мат в 1',
+      mateIn2: 'Мат в 2',
+      backRankMate: 'Мат на последния ред',
+      sacrifice: 'Жертва',
+      promotion: 'Произвеждане',
+      zugzwang: 'Цугцванг',
+      trappedPiece: 'Хваната фигура',
+      quietMove: 'Тих ход',
+    },
     dailyPuzzle: 'Задача на деня',
   },
 
   session: {
     title: 'Тренировъчна партия',
+    beforeStarting: 'Преди да започнеш',
     commentEachMove: 'Коментирай всеки ход',
+  },
+
+  coach: {
+    opening: 'Дебют',
   },
 
   revoir: {
@@ -777,7 +842,11 @@ export const bg: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Грешки: {n} от {max}',
+    errorsOfOne: 'Грешки: {n} от {max}',
     title: 'На време',
+    whiteToPlay: 'Белите са на ход: намери хода, бързо.',
+    blackToPlay: 'Черните са на ход: намери хода, бързо.',
     hint: 'Задача след задача, все по-трудни. Три грешки и край.',
     threeMinutes: '3 минути',
     threeMinutesHint: 'Най-напрегнатият. Спираш да смяташ и започваш да разпознаваш.',
@@ -791,6 +860,10 @@ export const bg: Traduction = {
       'Задачите учат да намираш, а това бягане — да разпознаваш. Именно това липсва най-много в бързите партии.',
     backToPuzzles: 'Назад към задачите',
     solvedCount: 'решени задачи',
+    solvedOne: 'решена задача',
+    recordIs: 'Твоят рекорд:',
+    puzzlesWord: 'задачи.',
+    solvedWord: 'решени',
     newRecord: 'Нов рекорд',
     recordStays: 'Рекордът ти остава {n}.',
     playAgain: 'Играй пак',
@@ -800,19 +873,40 @@ export const bg: Traduction = {
 
   correspondence: {
     daysLeft: 'остават {n} дни',
+    dayLeftOne: 'остава {n} ден',
     title: 'Кореспонденция',
     hint: 'Ход, когато можеш. Никой не чака пред екрана.',
     needsAccount: 'За кореспондентски шах е нужен профил',
+    needsAccountHint: 'Партия, която трае седмици, трябва да те намира при всяко влизане.',
+    moveRefused: 'Ходът е отхвърлен.',
     noGame: 'Няма партии. Започни с някого от контактите си.',
     newGame: 'Нова партия',
+    newGameHint: 'Започва се от екрана за игра с избор на време в дни.',
     playSomeone: 'Играй срещу някого',
     yourTurnIn: 'Твой ред е: {temps}',
     waiting: 'Изчакване',
+    finished: 'завършена · {resultat}',
+    yourTurnShort: 'твой ред е · {temps}',
+    waitingShort: 'изчакване',
     overdue: 'срокът изтече',
     hoursLeft: 'остават {n} ч',
     resignConfirm: 'Да предадеш ли тази партия?',
+    pickAGame: 'Избери партия отляво или започни нова с някого от списъка.',
     versus: 'противник: {nom}',
+    youPlayDay: '· твоят цвят: {couleur} · дни на ход: {n}',
+    youPlayDays: '· твоят цвят: {couleur} · дни на ход: {n}',
     gameOver: 'Край на партията: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Няма записани ходове.',
+    noMoveHint: 'Свържи електронна дъска и партията ще се запише сама.',
+    intro:
+      'Постави устройството между двамата играчи. Всеки докосва своята страна след хода, както при механичен часовник. С електронна дъска нищо не се пипа: тя вижда хода, превключва часовника и записва партията.',
+    start: 'Старт: белите са на ход',
+    startHint: 'Първото докосване пуска часовника на белите, без да отнема време.',
+    analyse: 'Анализирай партията',
+    asSeenByBoard: 'Партията, както я видя дъската',
   },
 
   savedAnalyses: {
@@ -1306,11 +1400,39 @@ export const bg: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Стъпка {n} / {total}',
+    wrongMove: 'Това не е очакваният ход. Опитай пак.',
+    cannotShow: 'Ходът не може да се покаже тук.',
+    notFound: 'Урокът не е намерен',
+    notFoundHint: 'Този урок не съществува или е преименуван.',
+    backToCurriculum: 'Обратно към програмата',
+    yourTurn: 'Твой ред е.',
     coach: 'Треньорът',
     muteCoach: 'Заглуши треньора',
     unmuteCoach: 'Включи гласа на треньора',
+    replay: 'Чуй отново',
     previous: 'Предишно',
+    nextLesson: 'Следващ урок',
+    replayStep: 'Повтори стъпката',
+    trapBrief: 'Преди да започнеш',
+    trapOpening: 'Дебют',
+    trapSide: 'Играеш',
+    trapSideWhite: 'Играеш с белите',
+    trapSideBlack: 'Играеш с черните',
+    trapRisk: 'Ако съперникът не се хване',
+    trapTheme: 'Мотив',
+    trapLength: '{minutes} мин · стъпки: {steps}',
+    trapDiscover: 'Запознай се',
+    trapDiscoverHint: 'треньорът обяснява всеки ход',
     trapResume: 'Продължи',
+    trapResumeHint: 'на стъпка {n} си',
+    trapRevise: 'Преговор',
+    trapReviseHint: 'изиграй варианта без помощ',
+    trapVerified: 'Вариантът е проверен ход по ход',
+    trapBackToBrief: 'Обратно към описанието',
+    revisionBadge: 'Преговор',
+    revisionSilent: 'Треньорът мълчи. Изиграй варианта по памет.',
+    revisionWatch: 'Гледай: този ход се играе сам.',
   },
 
   lessonExtra: {
@@ -1319,8 +1441,34 @@ export const bg: Traduction = {
 
   draw: {
     title: 'Жребий',
+    intro:
+      'Цветовете в партия, двойките в кръг, редът. Жребий, който всички виждат и никой не оспорва.',
+    what: 'Какво да се тегли',
+    colours: 'Цветове',
+    pairs: 'Двойки',
+    firstPlayer: 'Първи играч',
+    secondPlayer: 'Втори играч',
+    player1: 'Играч 1',
+    player2: 'Играч 2',
+    drawAgain: 'Тегли отново',
     white: 'Белите',
     black: 'Черните',
+    hasColour: 'цвят: {couleur}',
+    playersCount: 'играчи: {n}',
+    onePlayer: 'играчи: {n}',
+    table: 'Дъска {n}',
+    sitsOut: 'почива в този кръг.',
+    drawOrder: 'Тегли реда',
+    order: 'Ред',
+    drawColours: 'Тегли цветовете',
+    result: 'Резултат от жребия',
+    playersOnePerLine: 'Играчите, по един на ред',
+    noName: 'Още няма имена.',
+    oddNumber: '— нечетен брой: някой ще почива.',
+    redoPairs: 'Състави двойките отново',
+    makePairs: 'Състави двойките',
+    tables: 'Дъските',
+    reshuffle: 'Разбъркай отново',
   },
 
   arena: {
@@ -1388,14 +1536,31 @@ export const bg: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'свободно място',
+    versusWord: 'срещу',
     yourFriend: 'твой приятел',
     join: 'включи се',
+    spectators: 'зрители: {n}',
+    spectatorsOne: 'зрители: {n}',
+    secondsAgo: 'преди {n} с',
+    minutesAgo: 'преди {n} мин',
     intro: 'Текущите партии, тези, които търсят противник, и игрите на приятелите ти с компютъра.',
+    backToLiveOne: 'Обратно на живо: изоставане в ходове: {n}',
+    backToLiveMany: 'Обратно на живо: изоставане в ходове: {n}',
+    noEval: 'Докато трае партията, оценка не се показва: {raison} Обзорът идва накрая.',
+    noEvalReason: 'така ходът би могъл да се подскаже в чата.',
     serverDown: 'Сървърът за игра е недостъпен',
+    serverDownHint: 'Не може да се разбере кой играе. Провери дали сървърът за партии работи.',
     noFriendPlaying: 'Никой от приятелите ти не играе сега',
+    noFriendPlayingHint:
+      'Щом някой започне партия, тя ще се появи тук и ще можеш да я следиш ход по ход.',
     seeAllGames: 'Виж всички партии',
     nobodyPlaying: 'Никой не играе сега',
+    nobodyPlayingHint: 'Започналите партии ще се появят тук и ще можеш да ги следиш ход по ход.',
+    freeSeat: ' · свободно място',
     rated: ' · за рейтинг',
+    notPlaying: '{pseudo} не играе в момента',
+    youAreWatching: 'Гледаш партията на',
     seeWhoPlays: 'Виж кой играе',
   },
 
@@ -1465,6 +1630,34 @@ export const bg: Traduction = {
   api: {
     passwordTooShort: 'Паролата е твърде кратка (поне 8 знака).',
     illegalMove: 'Невалиден ход.',
+    noPuzzle: 'Задачите скоро ще се върнат. Опитай след малко.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Незащитена фигура',
+    },
+    fork: {
+      name: 'Вилица',
+    },
+    pin: {
+      name: 'Свръзка',
+    },
+    skewer: {
+      name: 'Шиш',
+    },
+    backRankMate: {
+      name: 'Мат на последния ред',
+    },
+    sacrifice: {
+      name: 'Жертва',
+    },
+    promotion: {
+      name: 'Произвеждане',
+    },
+    zugzwang: {
+      name: 'Цугцванг',
+    },
   },
 
   niveaux: {
@@ -1477,6 +1670,14 @@ export const bg: Traduction = {
   arbitrage: {
     paceRapid: 'Ускорен',
     paceBlitz: 'Блиц',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Хваната фигура',
+      },
+    },
   },
 
   meta: {
@@ -1515,6 +1716,7 @@ export const bg: Traduction = {
     tournaments: 'Турнири',
     computerTournament: 'Турнир срещу компютъра',
     vision: 'Виждане на дъската',
+    lessonNotFound: 'Урокът не е намерен',
   },
 
   bits: {
@@ -1601,6 +1803,7 @@ export const bg: Traduction = {
     statusResign: 'Предаване',
     statusTimeout: 'Времето изтече',
     statusStalemate: 'Пат',
+    filterAll: 'Всички',
     filterOnline: 'На линия',
     online: 'на линия',
     gamesCount: '{n} партии',

@@ -276,14 +276,22 @@ export const da: Traduction = {
   live: {
     errors: {
       tooFast: 'For mange handlinger på én gang. Vent lidt.',
+      missingSlug: 'Partiets kode mangler.',
       linkUsed: 'Linket hører til et afsluttet parti. Opret et nyt.',
+      serverFull: 'Serveren har allerede så mange partier, den kan. Prøv igen om lidt.',
+      tooManyRooms: 'Du har allerede for mange åbne partier. Afslut et, før du opretter et nyt.',
+      notAPlayer: 'Du spiller ikke med i dette parti.',
+      notPlaying: 'Partiet er ikke i gang.',
       notYourTurn: 'Det er ikke din tur.',
       flagged: 'Tiden er gået.',
       illegal: 'Ulovligt træk.',
       unknown: 'Serveren afviste anmodningen.',
     },
     connecting: 'Forbinder til partiet…',
+    gameLabel: 'Parti {slug}',
     serverDown: 'Spilserveren kan ikke nås',
+    serverDownHint:
+      'Livetjenesten svarer ikke. Spil imens mod computeren: det kører helt i din browser.',
     reconnecting:
       'Forbindelsen blev afbrudt, forbinder igen. Din plads er reserveret: du taber kun, hvis modstanderen venter, og aldrig før halvdelen af tiden.',
     waitingPlayer: 'Venter…',
@@ -300,7 +308,10 @@ export const da: Traduction = {
     drawOffered: 'Modstanderen tilbyder remis.',
     drawOfferedHint: 'Accepter eller afslå nedenfor.',
     chat: 'Chat',
+    chatDialog: 'Partichat',
+    chatClose: 'Luk chatten',
     chatEmpty: 'Sig hej til din modstander.',
+    messageActions: 'Anmeld eller blokér {nom}',
     report: 'Anmeld',
     reported: 'Anmeldt',
     block: 'Blokér {nom}',
@@ -310,11 +321,13 @@ export const da: Traduction = {
     blockedLine: 'Du har blokeret {nom}: beskederne er skjult.',
     unblock: 'Fjern blokering',
     chatPlaceholder: 'Besked…',
+    chatAria: 'Chatbesked',
     chatSend: 'Send',
     waitingOpponent: 'Venter på modstanderen…',
     waitingOpponentHint: 'Del sidens adresse. Partiet starter, så snart nogen kommer.',
     copyLink: 'Kopiér linket',
     coachPanel: 'Træneren',
+    aboutMove: 'Om {coup} ·',
   },
 
   appariement: {
@@ -403,6 +416,18 @@ export const da: Traduction = {
     allUpToDateDetail:
       'Udfordringen er løst, og intet parti venter. Tilbage er glæden ved at spille.',
     playAGame: 'Spil et parti',
+  },
+
+  local: {
+    flipBoard: 'Vend brættet',
+    undoLast: 'Fortryd sidste træk',
+    gameOver: 'Partiet er slut',
+    boardTurning: 'Trækket er spillet: brættet vender…',
+    turnTo: '{couleur} trækker',
+    toMove: 'I trækket',
+    autoFlip: 'Automatisk vending',
+    autoFlipHint:
+      'Brættet vender efter hvert træk, så hver især ser det fra sin side. Det venter et sekund, så trækket kan ses. Praktisk med en telefon mellem jer.',
   },
 
   myGames: {
@@ -600,6 +625,7 @@ export const da: Traduction = {
     chapters: 'Kapitler',
     start: 'Begynd',
     resume: 'Fortsæt',
+    nextLesson: 'Næste lektion',
     correct: 'Rigtigt!',
     levels: {
       beginner: 'Begynder',
@@ -724,6 +750,7 @@ export const da: Traduction = {
   },
 
   principles: {
+    opening: 'Åbning',
     allPhases: 'Alt',
   },
 
@@ -735,9 +762,11 @@ export const da: Traduction = {
 
   listen: {
     title: 'Lyt til kurset',
+    nextLesson: 'Næste lektion',
   },
 
   puzzles: {
+    solutionSpoken: 'Løsningen er {coup}',
     title: 'Skakopgaver',
     streakChip: 'stime på {n}',
     whiteToPlay: 'Hvid trækker',
@@ -747,18 +776,32 @@ export const da: Traduction = {
     themes: 'Temaer',
     streak: 'Stime',
     loadFailed: 'Kunne ikke hente en opgave.',
+    unusable: 'Opgaven kan ikke bruges',
+    unusableHint: 'Opgavens stilling passer ikke til løsningen. Den næste er i orden.',
     noneAvailable: 'Ingen opgave tilgængelig',
+    emptyBase: 'Opgaverne er snart tilbage. Prøv igen om lidt.',
     serviceDown: 'Opgavetjenesten kan ikke nås.',
+    spokenWhite: 'Hvid trækker. Find det bedste træk.',
+    spokenBlack: 'Sort trækker. Find det bedste træk.',
     onlyOne: 'Find det bedste træk. Der er kun ét.',
+    findBest: '— find det bedste træk',
     notIt: 'Det er ikke det. Prøv igen.',
     solutionIs: 'Løsning:',
     dailyDone: 'Dagens udfordring klaret!',
     dailyAlreadyDone: 'allerede klaret i dag',
+    dailyOnlyOne: 'én enkelt stilling',
     timedRun: 'På tid',
     solvedTitle: 'Løst!',
+    solvedDaily:
+      'Det var dagens stilling, den samme for alle på dit niveau. Den næste kommer ved midnat.',
     solvedFirstTry: 'I første forsøg. Det var lige det, der var at se.',
+    solvedAfterTries: 'Godt spillet. Løs en til om samme tema, så motivet sidder fast.',
     failedTitle: 'Forbi',
     shouldHavePlayed: 'Trækket var',
+    replayRevealed:
+      'Spil stillingen igen: ved selv at udføre trækket lærer du at genkende motivet med det samme.',
+    replayOrReveal:
+      'Spil stillingen igen, eller bed om løsningen, hvis du sidder fast: ved selv at udføre trækket lærer du at genkende motivet.',
     whatToSee: 'Hvad der var at se',
     puzzleRating: 'Opgaverating: {cote}',
     skip: 'Spring over',
@@ -766,12 +809,34 @@ export const da: Traduction = {
     myQuests: 'Mine missioner',
     leaveDaily: 'Andre opgaver',
     seeCategory: 'Vis kategorien',
+    accountHint: 'Opret en konto for at følge din opgaverating og undgå de samme stillinger.',
+    themeNames: {
+      all: 'Alle',
+      fork: 'Gaffel',
+      pin: 'Binding',
+      skewer: 'Spid',
+      discoveredAttack: 'Afdækkerangreb',
+      hangingPiece: 'Hængende brik',
+      mateIn1: 'Mat i 1',
+      mateIn2: 'Mat i 2',
+      backRankMate: 'Mat på bageste række',
+      sacrifice: 'Offer',
+      promotion: 'Forvandling',
+      zugzwang: 'Træktvang',
+      trappedPiece: 'Fanget brik',
+      quietMove: 'Stille træk',
+    },
     dailyPuzzle: 'Dagens opgave',
   },
 
   session: {
     title: 'Træningsparti',
+    beforeStarting: 'Før du begynder',
     commentEachMove: 'Kommentér hvert træk',
+  },
+
+  coach: {
+    opening: 'Åbning',
   },
 
   revoir: {
@@ -782,7 +847,11 @@ export const da: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} fejl ud af {max}',
+    errorsOfOne: '{n} fejl ud af {max}',
     title: 'På tid',
+    whiteToPlay: 'Hvid trækker: find trækket, hurtigt.',
+    blackToPlay: 'Sort trækker: find trækket, hurtigt.',
     hint: 'Den ene opgave efter den anden, sværere og sværere. Tre fejl, og det er slut.',
     threeMinutes: '3 minutter',
     threeMinutesHint: 'Den mest intense. Du holder op med at regne og begynder at genkende.',
@@ -796,6 +865,10 @@ export const da: Traduction = {
       'Opgaver lærer dig at finde, dette lærer dig at genkende. Det er det, der mangler mest i hurtige partier.',
     backToPuzzles: 'Tilbage til opgaverne',
     solvedCount: 'løste opgaver',
+    solvedOne: 'opgave løst',
+    recordIs: 'Din rekord:',
+    puzzlesWord: 'opgaver.',
+    solvedWord: 'løst',
     newRecord: 'Ny rekord',
     recordStays: 'Din rekord er stadig {n}.',
     playAgain: 'Spil igen',
@@ -805,19 +878,40 @@ export const da: Traduction = {
 
   correspondence: {
     daysLeft: '{n} dage tilbage',
+    dayLeftOne: '{n} dag tilbage',
     title: 'Korrespondance',
     hint: 'Et træk, når du kan. Ingen venter foran en skærm.',
     needsAccount: 'Korrespondance kræver en konto',
+    needsAccountHint: 'Et parti, der varer uger, skal kunne finde dig igen fra gang til gang.',
+    moveRefused: 'Trækket blev afvist.',
     noGame: 'Intet parti. Start et med en fra dine kontakter.',
     newGame: 'Nyt parti',
+    newGameHint: 'Det startes fra spilleskærmen ved at vælge betænkningstid i dage.',
     playSomeone: 'Spil mod nogen',
     yourTurnIn: 'Din tur: {temps}',
     waiting: 'Venter',
+    finished: 'slut · {resultat}',
+    yourTurnShort: 'din tur · {temps}',
+    waitingShort: 'venter',
     overdue: 'fristen er overskredet',
     hoursLeft: '{n} t. tilbage',
     resignConfirm: 'Vil du opgive dette parti?',
+    pickAGame: 'Vælg et parti til venstre, eller begynd et med en fra din liste.',
     versus: 'mod {nom}',
+    youPlayDay: '· din farve: {couleur} · dage pr. træk: {n}',
+    youPlayDays: '· din farve: {couleur} · dage pr. træk: {n}',
     gameOver: 'Partiet er slut: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ingen træk registreret.',
+    noMoveHint: 'Tilslut et elektronisk bræt, så skriver partiet sig selv.',
+    intro:
+      'Læg enheden mellem de to spillere. Hver trykker på sin side efter trækket, som på et mekanisk ur. Med et elektronisk bræt skal du intet røre: det ser trækket, skifter uret og skriver partiet.',
+    start: 'Start: hvid trækker',
+    startHint: 'Det første tryk starter hvids ur uden at trække tid fra.',
+    analyse: 'Analysér partiet',
+    asSeenByBoard: 'Partiet, som brættet så det',
   },
 
   savedAnalyses: {
@@ -1314,11 +1408,39 @@ export const da: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Trin {n} / {total}',
+    wrongMove: 'Det er ikke det ventede træk. Prøv igen.',
+    cannotShow: 'Trækket kan ikke vises her.',
+    notFound: 'Lektionen blev ikke fundet',
+    notFoundHint: 'Lektionen findes ikke, eller den har skiftet navn.',
+    backToCurriculum: 'Tilbage til programmet',
+    yourTurn: 'Din tur.',
     coach: 'Træneren',
     muteCoach: 'Slå trænerens stemme fra',
     unmuteCoach: 'Slå trænerens stemme til',
+    replay: 'Hør igen',
     previous: 'Forrige',
+    nextLesson: 'Næste lektion',
+    replayStep: 'Gentag trinnet',
+    trapBrief: 'Før du begynder',
+    trapOpening: 'Åbning',
+    trapSide: 'Du spiller',
+    trapSideWhite: 'Du spiller hvid',
+    trapSideBlack: 'Du spiller sort',
+    trapRisk: 'Hvis modstanderen ikke hopper på den',
+    trapTheme: 'Motiv',
+    trapLength: '{minutes} min · {steps} trin',
+    trapDiscover: 'Lær den',
+    trapDiscoverHint: 'træneren forklarer hvert træk',
     trapResume: 'Fortsæt',
+    trapResumeHint: 'du er på trin {n}',
+    trapRevise: 'Repetér',
+    trapReviseHint: 'spil varianten uden hjælp',
+    trapVerified: 'Varianten kontrolleret træk for træk',
+    trapBackToBrief: 'Tilbage til oversigten',
+    revisionBadge: 'Repetition',
+    revisionSilent: 'Træneren tier. Spil varianten efter hukommelsen.',
+    revisionWatch: 'Se: dette træk spiller sig selv.',
   },
 
   lessonExtra: {
@@ -1327,8 +1449,34 @@ export const da: Traduction = {
 
   draw: {
     title: 'Lodtrækning',
+    intro:
+      'Farverne i et parti, parringerne i en runde, rækkefølgen. En lodtrækning, alle ser og ingen bestrider.',
+    what: 'Hvad skal trækkes',
+    colours: 'Farver',
+    pairs: 'Parringer',
+    firstPlayer: 'Første spiller',
+    secondPlayer: 'Anden spiller',
+    player1: 'Spiller 1',
+    player2: 'Spiller 2',
+    drawAgain: 'Træk igen',
     white: 'Hvid',
     black: 'Sort',
+    hasColour: 'har {couleur}',
+    playersCount: '{n} spillere',
+    onePlayer: '{n} spillere',
+    table: 'Bræt {n}',
+    sitsOut: 'sidder over i denne runde.',
+    drawOrder: 'Træk rækkefølgen',
+    order: 'Rækkefølge',
+    drawColours: 'Træk farverne',
+    result: 'Resultat af lodtrækningen',
+    playersOnePerLine: 'Spillerne, én pr. linje',
+    noName: 'Ingen navne endnu.',
+    oddNumber: '— ulige antal: én sidder over.',
+    redoPairs: 'Lav parringerne om',
+    makePairs: 'Lav parringerne',
+    tables: 'Brætterne',
+    reshuffle: 'Bland igen',
   },
 
   arena: {
@@ -1397,15 +1545,32 @@ export const da: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'ledig plads',
+    versusWord: 'mod',
     yourFriend: 'din ven',
     join: 'deltag',
+    spectators: '{n} ser med',
+    spectatorsOne: '{n} ser med',
+    secondsAgo: 'for {n} s siden',
+    minutesAgo: 'for {n} min siden',
     intro:
       'Igangværende partier, partier der søger modstander, og det dine venner spiller mod computeren.',
+    backToLiveOne: 'Tilbage til live: {n} træk bagud',
+    backToLiveMany: 'Tilbage til live: {n} træk bagud',
+    noEval: 'Der vises ingen vurdering under partiet: {raison} Opsummeringen kommer til sidst.',
+    noEvalReason: 'det ville være en måde at hviske trækket på via chatten.',
     serverDown: 'Spilserveren kan ikke nås',
+    serverDownHint: 'Vi kan ikke se, hvem der spiller. Tjek, at partiserveren kører.',
     noFriendPlaying: 'Ingen af dine venner spiller lige nu',
+    noFriendPlayingHint:
+      'Så snart en ven begynder et parti, vises det her, og du kan følge det træk for træk.',
     seeAllGames: 'Se alle partier',
     nobodyPlaying: 'Ingen spiller lige nu',
+    nobodyPlayingHint: 'Partier, der er begyndt, vises her, og du kan følge dem træk for træk.',
+    freeSeat: ' · en ledig plads',
     rated: ' · ratet',
+    notPlaying: '{pseudo} spiller ikke lige nu',
+    youAreWatching: 'Du ser partiet af',
     seeWhoPlays: 'Se, hvem der spiller',
   },
 
@@ -1475,6 +1640,34 @@ export const da: Traduction = {
   api: {
     passwordTooShort: 'Adgangskoden er for kort (mindst 8 tegn).',
     illegalMove: 'Ulovligt træk.',
+    noPuzzle: 'Opgaverne er snart tilbage. Prøv igen om lidt.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Hængende brik',
+    },
+    fork: {
+      name: 'Gaffel',
+    },
+    pin: {
+      name: 'Binding',
+    },
+    skewer: {
+      name: 'Spid',
+    },
+    backRankMate: {
+      name: 'Mat på bageste række',
+    },
+    sacrifice: {
+      name: 'Offer',
+    },
+    promotion: {
+      name: 'Forvandling',
+    },
+    zugzwang: {
+      name: 'Træktvang',
+    },
   },
 
   niveaux: {
@@ -1487,6 +1680,14 @@ export const da: Traduction = {
   arbitrage: {
     paceRapid: 'Hurtigskak',
     paceBlitz: 'Lynskak',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Fanget brik',
+      },
+    },
   },
 
   meta: {
@@ -1525,6 +1726,7 @@ export const da: Traduction = {
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mod computeren',
     vision: 'Brætsyn',
+    lessonNotFound: 'Lektionen blev ikke fundet',
   },
 
   bits: {
@@ -1611,6 +1813,7 @@ export const da: Traduction = {
     statusResign: 'Opgivet',
     statusTimeout: 'Tiden gået',
     statusStalemate: 'Pat',
+    filterAll: 'Alle',
     filterOnline: 'Online',
     online: 'online',
     gamesCount: '{n} partier',

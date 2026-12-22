@@ -277,14 +277,22 @@ export const hy: Traduction = {
   live: {
     errors: {
       tooFast: 'Չափազանց շատ գործողություն միանգամից։ Մի փոքր սպասիր։',
+      missingSlug: 'Պարտիայի նույնացուցիչը բացակայում է։',
       linkUsed: 'Այս հղումը ավարտված պարտիայի է։ Ստեղծիր նորը։',
+      serverFull: 'Սերվերն արդեն լի է պարտիաներով։ Փորձիր քիչ անց։',
+      tooManyRooms: 'Չափազանց շատ բաց պարտիա ունես։ Մեկն ավարտիր, հետո նորը ստեղծիր։',
+      notAPlayer: 'Դու այս պարտիայում չես խաղում։',
+      notPlaying: 'Պարտիան ընթացքի մեջ չէ։',
       notYourTurn: 'Քո հերթը չէ։',
       flagged: 'Ժամանակը սպառվեց։',
       illegal: 'Անթույլատրելի քայլ։',
       unknown: 'Սերվերը մերժեց հարցումը։',
     },
     connecting: 'Միացում պարտիային…',
+    gameLabel: 'Պարտիա {slug}',
     serverDown: 'Խաղի սերվերը հասանելի չէ',
+    serverDownHint:
+      'Ուղիղ ծառայությունը չի պատասխանում։ Մինչ այդ խաղա համակարգչի դեմ․ այն ամբողջությամբ դիտարկիչում է։',
     reconnecting:
       'Կապն ընդհատվեց, վերամիանում ենք։ Տեղդ պահված է․ պարտվում ես միայն, եթե մրցակիցը սպասում է, և ոչ շուտ, քան ժամանակի կեսը։',
     waitingPlayer: 'Սպասում…',
@@ -301,7 +309,10 @@ export const hy: Traduction = {
     drawOffered: 'Մրցակիցը ոչ-ոքի է առաջարկում։',
     drawOfferedHint: 'Ընդունիր կամ մերժիր ներքևում։',
     chat: 'Զրույց',
+    chatDialog: 'Պարտիայի զրույց',
+    chatClose: 'Փակել զրույցը',
     chatEmpty: 'Բարևիր մրցակցիդ։',
+    messageActions: 'Բողոքել կամ արգելափակել՝ {nom}',
     report: 'Բողոքել',
     reported: 'Բողոքն ուղարկված է',
     block: 'Արգելափակել՝ {nom}',
@@ -311,11 +322,13 @@ export const hy: Traduction = {
     blockedLine: 'Արգելափակված է՝ {nom}։ Հաղորդագրությունները թաքցված են։',
     unblock: 'Ապաարգելափակել',
     chatPlaceholder: 'Հաղորդագրություն…',
+    chatAria: 'Զրույցի հաղորդագրություն',
     chatSend: 'Ուղարկել',
     waitingOpponent: 'Սպասում ենք մրցակցին…',
     waitingOpponentHint: 'Կիսվիր այս էջի հասցեով։ Պարտիան կսկսվի, հենց որ մրցակիցը գա։',
     copyLink: 'Պատճենել հղումը',
     coachPanel: 'Մարզիչը',
+    aboutMove: '{coup} քայլի մասին ·',
   },
 
   appariement: {
@@ -403,6 +416,18 @@ export const hy: Traduction = {
     allUpToDate: 'Ամեն ինչ արված է',
     allUpToDateDetail: 'Մարտահրավերը լուծված է, ոչ մի պարտիա չի սպասում։ Մնում է խաղալու հաճույքը։',
     playAGame: 'Խաղալ պարտիա',
+  },
+
+  local: {
+    flipBoard: 'Շրջել տախտակը',
+    undoLast: 'Հետ վերցնել վերջին քայլը',
+    gameOver: 'Պարտիան ավարտված է',
+    boardTurning: 'Քայլն արված է․ տախտակը շրջվում է…',
+    turnTo: 'Քայլի հերթը՝ {couleur}',
+    toMove: 'Քայլի հերթ',
+    autoFlip: 'Ինքնաշխատ շրջում',
+    autoFlipHint:
+      'Տախտակը շրջվում է ամեն քայլից հետո, որ ամեն մեկն իր կողմից տեսնի։ Մեկ վայրկյան սպասում է, որ քայլը երևա։ Հարմար է, երբ հեռախոսը ձեր միջև է։',
   },
 
   myGames: {
@@ -600,6 +625,7 @@ export const hy: Traduction = {
     chapters: 'Գլուխներ',
     start: 'Սկսել',
     resume: 'Շարունակել',
+    nextLesson: 'Հաջորդ դասը',
     correct: 'Ճի՛շտ է',
     levels: {
       beginner: 'Սկսնակ',
@@ -722,6 +748,7 @@ export const hy: Traduction = {
   },
 
   principles: {
+    opening: 'Սկզբնախաղ',
     allPhases: 'Ամբողջը',
   },
 
@@ -733,9 +760,11 @@ export const hy: Traduction = {
 
   listen: {
     title: 'Լսել ծրագիրը',
+    nextLesson: 'Հաջորդ դասը',
   },
 
   puzzles: {
+    solutionSpoken: 'Լուծումը {coup} է',
     title: 'Խնդիրներ',
     streakChip: 'շարք՝ {n}',
     whiteToPlay: 'Սպիտակների քայլն է',
@@ -745,18 +774,31 @@ export const hy: Traduction = {
     themes: 'Թեմաներ',
     streak: 'Շարք',
     loadFailed: 'Չհաջողվեց բեռնել խնդիրը։',
+    unusable: 'Այս խնդիրը պիտանի չէ',
+    unusableHint: 'Խնդրի դիրքը չի համապատասխանում լուծմանը։ Հաջորդը կարգին կլինի։',
     noneAvailable: 'Հասանելի խնդիր չկա',
+    emptyBase: 'Խնդիրները շուտով կվերադառնան։ Փորձիր քիչ անց։',
     serviceDown: 'Խնդիրների ծառայությունը հասանելի չէ։',
+    spokenWhite: 'Սպիտակների քայլն է։ Գտիր լավագույն քայլը։',
+    spokenBlack: 'Սևերի քայլն է։ Գտիր լավագույն քայլը։',
     onlyOne: 'Գտիր լավագույն քայլը։ Միայն մեկն է։',
+    findBest: '— գտիր լավագույն քայլը',
     notIt: 'Դա չէ։ Փորձիր ևս մեկ անգամ։',
     solutionIs: 'Լուծում՝',
     dailyDone: 'Օրվա մարտահրավերը կատարված է։',
     dailyAlreadyDone: 'այսօր արդեն արված է',
+    dailyOnlyOne: 'մեկ դիրք',
     timedRun: 'Ժամանակի դեմ',
     solvedTitle: 'Լուծված է։',
+    solvedDaily: 'Սա օրվա դիրքն էր՝ նույնը քո մակարդակի բոլորի համար։ Հաջորդը կգա կեսգիշերին։',
     solvedFirstTry: 'Առաջին փորձից։ Հենց դա էր պետք տեսնել։',
+    solvedAfterTries: 'Լավ է։ Լուծիր ևս մեկը նույն թեմայով, որ մոտիվը ամրապնդվի։',
     failedTitle: 'Վրիպում',
     shouldHavePlayed: 'Ճիշտ քայլն էր',
+    replayRevealed:
+      'Նորից խաղա դիրքը․ քայլն ինքնուրույն անելով՝ սկսում ես մոտիվը ճանաչել առաջին հայացքից։',
+    replayOrReveal:
+      'Նորից խաղա դիրքը կամ խնդրիր լուծումը․ քայլն ինքնուրույն անելով՝ սկսում ես մոտիվը ճանաչել։',
     whatToSee: 'Ինչ էր պետք տեսնել',
     puzzleRating: 'Խնդիրների վարկանիշ՝ {cote}',
     skip: 'Բաց թողնել',
@@ -764,12 +806,34 @@ export const hy: Traduction = {
     myQuests: 'Իմ առաջադրանքները',
     leaveDaily: 'Այլ խնդիրներ',
     seeCategory: 'Ցույց տալ կատեգորիան',
+    accountHint: 'Ստեղծիր հաշիվ՝ խնդիրների վարկանիշին հետևելու և նույն դիրքերը չտեսնելու համար։',
+    themeNames: {
+      all: 'Բոլորը',
+      fork: 'Պատառաքաղ',
+      pin: 'Կապում',
+      skewer: 'Շամփուր',
+      discoveredAttack: 'Բացված հարձակում',
+      hangingPiece: 'Անպաշտպան խաղաքար',
+      mateIn1: 'Մատ 1 քայլից',
+      mateIn2: 'Մատ 2 քայլից',
+      backRankMate: 'Մատ վերջին շարքում',
+      sacrifice: 'Զոհաբերություն',
+      promotion: 'Փոխակերպում',
+      zugzwang: 'Ցուգցվանգ',
+      trappedPiece: 'Թակարդված խաղաքար',
+      quietMove: 'Հանգիստ քայլ',
+    },
     dailyPuzzle: 'Օրվա խնդիրը',
   },
 
   session: {
     title: 'Մարզական պարտիա',
+    beforeStarting: 'Սկսելուց առաջ',
     commentEachMove: 'Մեկնաբանել ամեն քայլը',
+  },
+
+  coach: {
+    opening: 'Սկզբնախաղ',
   },
 
   revoir: {
@@ -780,7 +844,11 @@ export const hy: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Սխալ՝ {n} / {max}',
+    errorsOfOne: 'Սխալ՝ {n} / {max}',
     title: 'Ժամանակի դեմ',
+    whiteToPlay: 'Սպիտակների քայլն է․ գտիր արագ։',
+    blackToPlay: 'Սևերի քայլն է․ գտիր արագ։',
     hint: 'Խնդիր խնդրի հետևից, ավելի ու ավելի բարդ։ Երեք սխալ, և վերջ։',
     threeMinutes: '3 րոպե',
     threeMinutesHint: 'Ամենալարվածը։ Դադարում ես հաշվել և սկսում ճանաչել։',
@@ -794,6 +862,10 @@ export const hy: Traduction = {
       'Խնդիրները սովորեցնում են գտնել, իսկ այս վազքը՝ ճանաչել։ Արագ պարտիաներում հենց դա է ամենից շատ պակասում։',
     backToPuzzles: 'Վերադառնալ խնդիրներին',
     solvedCount: 'լուծված խնդիր',
+    solvedOne: 'խնդիր լուծված է',
+    recordIs: 'Քո ռեկորդը՝',
+    puzzlesWord: 'խնդիր։',
+    solvedWord: 'լուծված',
     newRecord: 'Նոր ռեկորդ',
     recordStays: 'Քո ռեկորդը մնում է {n}։',
     playAgain: 'Խաղալ նորից',
@@ -803,19 +875,40 @@ export const hy: Traduction = {
 
   correspondence: {
     daysLeft: 'մնացել է {n} օր',
+    dayLeftOne: 'մնացել է {n} օր',
     title: 'Նամակագրական',
     hint: 'Քայլ, երբ կարող ես։ Ոչ ոք չի սպասում էկրանի առջև։',
     needsAccount: 'Նամակագրական խաղի համար հաշիվ է պետք',
+    needsAccountHint: 'Շաբաթներ տևող պարտիան պետք է ամեն անգամ քեզ գտնի։',
+    moveRefused: 'Քայլը մերժվեց։',
     noGame: 'Պարտիա չկա։ Սկսիր մեկը կոնտակտներիցդ որևէ մեկի հետ։',
     newGame: 'Նոր պարտիա',
+    newGameHint: 'Սկսվում է խաղի էկրանից՝ ընտրելով ժամանակ օրերով։',
     playSomeone: 'Խաղալ մեկի դեմ',
     yourTurnIn: 'Քո հերթն է՝ {temps}',
     waiting: 'Սպասում',
+    finished: 'ավարտված · {resultat}',
+    yourTurnShort: 'քո քայլն է · {temps}',
+    waitingShort: 'սպասում է',
     overdue: 'ժամկետն անցել է',
     hoursLeft: 'մնացել է {n} ժ',
     resignConfirm: 'Հանձնե՞լ այս պարտիան',
+    pickAGame: 'Ընտրիր պարտիա ձախից կամ սկսիր նորը ցուցակիցդ որևէ մեկի հետ։',
     versus: 'մրցակից՝ {nom}',
+    youPlayDay: '· քո գույնը՝ {couleur} · օր մեկ քայլին՝ {n}',
+    youPlayDays: '· քո գույնը՝ {couleur} · օր մեկ քայլին՝ {n}',
     gameOver: 'Պարտիան ավարտված է՝ {resultat}։',
+  },
+
+  clock: {
+    noMove: 'Գրանցված քայլ չկա։',
+    noMoveHint: 'Միացրու էլեկտրոնային տախտակ, և պարտիան ինքնիրեն կգրվի։',
+    intro:
+      'Սարքը դիր երկու խաղացողի միջև։ Ամեն մեկը քայլից հետո հպվում է իր կողմին, ինչպես մեխանիկական ժամացույցին։ Էլեկտրոնային տախտակով ոչնչի պետք չէ հպվել․ այն տեսնում է քայլը, փոխում ժամացույցը և գրում պարտիան։',
+    start: 'Սկսել․ սպիտակների քայլն է',
+    startHint: 'Առաջին հպումը գործարկում է սպիտակների ժամացույցը՝ ժամանակ չխլելով։',
+    analyse: 'Վերլուծել պարտիան',
+    asSeenByBoard: 'Պարտիան, ինչպես տեսավ տախտակը',
   },
 
   savedAnalyses: {
@@ -1313,11 +1406,39 @@ export const hy: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Քայլ {n} / {total}',
+    wrongMove: 'Սա սպասված քայլը չէ։ Նորից փորձիր։',
+    cannotShow: 'Քայլն այստեղ հնարավոր չէ ցույց տալ։',
+    notFound: 'Դասը չի գտնվել',
+    notFoundHint: 'Այս դասը չկա կամ վերանվանվել է։',
+    backToCurriculum: 'Վերադառնալ ծրագրին',
+    yourTurn: 'Քո հերթն է։',
     coach: 'Մարզիչը',
     muteCoach: 'Լռեցնել մարզիչին',
     unmuteCoach: 'Միացնել մարզչի ձայնը',
+    replay: 'Նորից լսել',
     previous: 'Նախորդը',
+    nextLesson: 'Հաջորդ դասը',
+    replayStep: 'Կրկնել այս փուլը',
+    trapBrief: 'Սկսելուց առաջ',
+    trapOpening: 'Սկզբնախաղ',
+    trapSide: 'Գույնդ',
+    trapSideWhite: 'Խաղում ես սպիտակներով',
+    trapSideBlack: 'Խաղում ես սևերով',
+    trapRisk: 'Եթե մրցակիցը չխաբվի',
+    trapTheme: 'Մոտիվ',
+    trapLength: '{minutes} ր · փուլեր՝ {steps}',
+    trapDiscover: 'Ծանոթանալ',
+    trapDiscoverHint: 'մարզիչը բացատրում է ամեն քայլը',
     trapResume: 'Շարունակել',
+    trapResumeHint: 'դու {n}-րդ փուլում ես',
+    trapRevise: 'Կրկնել',
+    trapReviseHint: 'խաղալ տարբերակն առանց օգնության',
+    trapVerified: 'Տարբերակը ստուգված է քայլ առ քայլ',
+    trapBackToBrief: 'Վերադառնալ նկարագրությանը',
+    revisionBadge: 'Կրկնություն',
+    revisionSilent: 'Մարզիչը լռում է։ Խաղա տարբերակը հիշողությամբ։',
+    revisionWatch: 'Նայիր․ այս քայլն ինքն է արվում։',
   },
 
   lessonExtra: {
@@ -1326,8 +1447,34 @@ export const hy: Traduction = {
 
   draw: {
     title: 'Վիճակահանություն',
+    intro:
+      'Պարտիայի գույները, փուլի զույգերը, հերթականությունը։ Վիճակահանություն, որը բոլորը տեսնում են, և ոչ ոք չի վիճարկում։',
+    what: 'Ինչ վիճակահանել',
+    colours: 'Գույներ',
+    pairs: 'Զույգեր',
+    firstPlayer: 'Առաջին խաղացող',
+    secondPlayer: 'Երկրորդ խաղացող',
+    player1: 'Խաղացող 1',
+    player2: 'Խաղացող 2',
+    drawAgain: 'Նորից վիճակահանել',
     white: 'Սպիտակներ',
     black: 'Սևեր',
+    hasColour: 'գույնը՝ {couleur}',
+    playersCount: 'խաղացողներ՝ {n}',
+    onePlayer: 'խաղացողներ՝ {n}',
+    table: 'Տախտակ {n}',
+    sitsOut: 'այս փուլում հանգստանում է։',
+    drawOrder: 'Վիճակահանել հերթը',
+    order: 'Հերթականություն',
+    drawColours: 'Վիճակահանել գույները',
+    result: 'Վիճակահանության արդյունքը',
+    playersOnePerLine: 'Խաղացողները՝ մեկական ամեն տողում',
+    noName: 'Դեռ անուն չկա։',
+    oddNumber: '— կենտ թիվ․ մեկը կհանգստանա։',
+    redoPairs: 'Նորից կազմել զույգերը',
+    makePairs: 'Կազմել զույգերը',
+    tables: 'Տախտակները',
+    reshuffle: 'Նորից խառնել',
   },
 
   arena: {
@@ -1396,14 +1543,30 @@ export const hy: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'ազատ տեղ',
+    versusWord: '–',
     yourFriend: 'քո ընկերը',
     join: 'միանալ',
+    spectators: 'դիտողներ՝ {n}',
+    spectatorsOne: 'դիտողներ՝ {n}',
+    secondsAgo: '{n} վ առաջ',
+    minutesAgo: '{n} ր առաջ',
     intro: 'Ընթացիկ պարտիաները, մրցակից փնտրողները և ընկերներիդ խաղերը համակարգչի դեմ։',
+    backToLiveOne: 'Վերադառնալ ուղիղ եթեր․ {n} քայլ ետ',
+    backToLiveMany: 'Վերադառնալ ուղիղ եթեր․ {n} քայլ ետ',
+    noEval: 'Խաղի ընթացքում գնահատական չի ցուցադրվում․ {raison} Ամփոփումը կլինի վերջում։',
+    noEvalReason: 'այդպես կարելի էր քայլը հուշել զրույցով։',
     serverDown: 'Խաղի սերվերը հասանելի չէ',
+    serverDownHint: 'Հնարավոր չէ իմանալ՝ ով է խաղում։ Ստուգիր, որ պարտիաների սերվերն աշխատում է։',
     noFriendPlaying: 'Ընկերներիցդ ոչ ոք հիմա չի խաղում',
+    noFriendPlayingHint: 'Հենց ընկերդ պարտիա սկսի, այն կհայտնվի այստեղ, և կհետևես քայլ առ քայլ։',
     seeAllGames: 'Տեսնել բոլոր պարտիաները',
     nobodyPlaying: 'Հիմա ոչ ոք չի խաղում',
+    nobodyPlayingHint: 'Սկսված պարտիաները կհայտնվեն այստեղ, և կհետևես դրանց քայլ առ քայլ։',
+    freeSeat: ' · ազատ տեղ',
     rated: ' · վարկանիշային',
+    notPlaying: '{pseudo}-ն հիմա չի խաղում',
+    youAreWatching: 'Դիտում ես պարտիան՝',
     seeWhoPlays: 'Տեսնել՝ ով է խաղում',
   },
 
@@ -1473,6 +1636,34 @@ export const hy: Traduction = {
   api: {
     passwordTooShort: 'Գաղտնաբառը շատ կարճ է (առնվազն 8 նիշ)։',
     illegalMove: 'Անթույլատրելի քայլ։',
+    noPuzzle: 'Խնդիրները շուտով կվերադառնան։ Փորձիր քիչ անց։',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Անպաշտպան խաղաքար',
+    },
+    fork: {
+      name: 'Պատառաքաղ',
+    },
+    pin: {
+      name: 'Կապում',
+    },
+    skewer: {
+      name: 'Շամփուր',
+    },
+    backRankMate: {
+      name: 'Մատ վերջին շարքում',
+    },
+    sacrifice: {
+      name: 'Զոհաբերություն',
+    },
+    promotion: {
+      name: 'Փոխակերպում',
+    },
+    zugzwang: {
+      name: 'Ցուգցվանգ',
+    },
   },
 
   niveaux: {
@@ -1485,6 +1676,14 @@ export const hy: Traduction = {
   arbitrage: {
     paceRapid: 'Արագ',
     paceBlitz: 'Բլից',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Թակարդված խաղաքար',
+      },
+    },
   },
 
   meta: {
@@ -1523,6 +1722,7 @@ export const hy: Traduction = {
     tournaments: 'Մրցաշարեր',
     computerTournament: 'Մրցաշար համակարգչի դեմ',
     vision: 'Տախտակի տեսողություն',
+    lessonNotFound: 'Դասը չի գտնվել',
   },
 
   bits: {
@@ -1609,6 +1809,7 @@ export const hy: Traduction = {
     statusResign: 'Հանձնում',
     statusTimeout: 'Ժամանակը սպառվեց',
     statusStalemate: 'Պատ',
+    filterAll: 'Բոլորը',
     filterOnline: 'Առցանց',
     online: 'առցանց',
     gamesCount: '{n} պարտիա',

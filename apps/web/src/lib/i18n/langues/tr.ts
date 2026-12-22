@@ -298,14 +298,22 @@ export const tr: Traduction = {
   live: {
     errors: {
       tooFast: 'Aynı anda çok fazla işlem. Biraz bekle.',
+      missingSlug: 'Oyun kimliği eksik.',
       linkUsed: 'Bu bağlantı bitmiş bir partiye ait. Yeni bir parti oluştur.',
+      serverFull: 'Sunucu zaten olabildiğince çok oyun barındırıyor. Birazdan dene.',
+      tooManyRooms: 'Çok fazla açık oyunun var. Yenisini açmadan birini bitir.',
+      notAPlayer: 'Bu oyunda oyuncu değilsin.',
+      notPlaying: 'Oyun sürmüyor.',
       notYourTurn: 'Sıra sende değil.',
       flagged: 'Süre doldu.',
       illegal: 'Geçersiz hamle.',
       unknown: 'Sunucu isteği reddetti.',
     },
     connecting: 'Partiye bağlanılıyor…',
+    gameLabel: 'Oyun {slug}',
     serverDown: 'Oyun sunucusuna ulaşılamıyor',
+    serverDownHint:
+      'Canlı hizmet yanıt vermiyor. Bu arada bilgisayara karşı oyna: tümüyle tarayıcında çalışır.',
     reconnecting:
       'Bağlantı koptu, yeniden bağlanılıyor. Yerin saklı: yalnızca rakibin beklerse kaybedersin, o da sürenin yarısından önce olmaz.',
     waitingPlayer: 'Bekleniyor…',
@@ -322,7 +330,10 @@ export const tr: Traduction = {
     drawOffered: 'Rakibin beraberlik öneriyor.',
     drawOfferedHint: 'Aşağıdan kabul et veya reddet.',
     chat: 'Sohbet',
+    chatDialog: 'Oyun sohbeti',
+    chatClose: 'Sohbeti kapat',
     chatEmpty: 'Rakibine merhaba de.',
+    messageActions: '{nom} adlı kişiyi bildir veya engelle',
     report: 'Bildir',
     reported: 'Bildirildi',
     block: 'Engelle: {nom}',
@@ -332,11 +343,13 @@ export const tr: Traduction = {
     blockedLine: '{nom} engellendi: mesajları gizli.',
     unblock: 'Engeli kaldır',
     chatPlaceholder: 'Mesaj…',
+    chatAria: 'Sohbet mesajı',
     chatSend: 'Gönder',
     waitingOpponent: 'Rakibin bekleniyor…',
     waitingOpponentHint: 'Bu sayfanın adresini paylaş. Rakibin gelir gelmez parti başlar.',
     copyLink: 'Bağlantıyı kopyala',
     coachPanel: 'Koç',
+    aboutMove: '{coup} hakkında ·',
   },
 
   appariement: {
@@ -423,6 +436,18 @@ export const tr: Traduction = {
     allUpToDate: 'Her şey tamam',
     allUpToDateDetail: 'Görev çözüldü, bekleyen oyun yok. Geriye oynamanın keyfi kaldı.',
     playAGame: 'Bir oyun oyna',
+  },
+
+  local: {
+    flipBoard: 'Tahtayı çevir',
+    undoLast: 'Son hamleyi geri al',
+    gameOver: 'Oyun bitti',
+    boardTurning: 'Hamle oynandı: tahta dönüyor…',
+    turnTo: 'Sıra: {couleur}',
+    toMove: 'Sırası',
+    autoFlip: 'Otomatik dönüş',
+    autoFlipHint:
+      'Tahta her hamleden sonra döner, herkes kendi tarafından görür. Hamleyi görebilmen için bir saniye bekler. Telefon aranızdayken kullanışlı.',
   },
 
   myGames: {
@@ -796,6 +821,7 @@ export const tr: Traduction = {
   },
 
   principles: {
+    opening: 'Açılış',
     allPhases: 'Tümü',
   },
 
@@ -812,6 +838,7 @@ export const tr: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'Çözüm: {coup}',
     title: 'Problemler',
     streakChip: 'seri: {n}',
     subtitle: 'Altı milyon taktik konum, temaya ve seviyeye göre sıralanmış.',
@@ -829,18 +856,31 @@ export const tr: Traduction = {
     allThemes: 'Tüm temalar',
     streak: 'Seri',
     loadFailed: 'Bulmaca yüklenemedi.',
+    unusable: 'Bu bulmaca kullanılamıyor',
+    unusableHint: 'Bu bulmacanın konumu çözümüyle uyuşmuyor. Sıradaki doğru olacak.',
     noneAvailable: 'Bulmaca yok',
+    emptyBase: 'Bulmacalar yakında dönecek. Birazdan tekrar dene.',
     serviceDown: 'Bulmaca hizmetine ulaşılamıyor.',
+    spokenWhite: 'Hamle beyazda. En iyi hamleyi bul.',
+    spokenBlack: 'Hamle siyahta. En iyi hamleyi bul.',
     onlyOne: 'En iyi hamleyi bul. Yalnızca bir tane var.',
+    findBest: '— en iyi hamleyi bul',
     notIt: 'Bu değil. Bir daha dene.',
     solutionIs: 'Çözüm:',
     dailyDone: 'Günün görevi tamam!',
     dailyAlreadyDone: 'bugün zaten yapıldı',
+    dailyOnlyOne: 'tek bir konum',
     timedRun: 'Zamana karşı',
     solvedTitle: 'Çözüldü!',
+    solvedDaily: 'Bu günün konumuydu, seviyendeki herkes için aynı. Sonraki gece yarısı gelir.',
     solvedFirstTry: 'İlk denemede buldun. Görülmesi gereken tam da buydu.',
+    solvedAfterTries: 'İyi oynadın. Motifi pekiştirmek için aynı temadan bir tane daha yap.',
     failedTitle: 'Kaçtı',
     shouldHavePlayed: 'Doğru hamle',
+    replayRevealed:
+      'Konumu yeniden oyna: hamleyi kendin yaparak motifi ilk bakışta tanımaya başlarsın.',
+    replayOrReveal:
+      'Konumu yeniden oyna ya da takıldıysan çözümü iste: hamleyi kendin yaparak motifi tanımaya başlarsın.',
     whatToSee: 'Görülmesi gereken',
     puzzleRating: 'Bulmaca puanı: {cote}',
     skip: 'Atla',
@@ -848,12 +888,34 @@ export const tr: Traduction = {
     myQuests: 'Görevlerim',
     leaveDaily: 'Diğer bulmacalar',
     seeCategory: 'Kategoriyi göster',
+    accountHint: 'Bulmaca puanını izlemek ve aynı konumları görmemek için hesap oluştur.',
+    themeNames: {
+      all: 'Tümü',
+      fork: 'Çatal',
+      pin: 'Açmaz',
+      skewer: 'Şiş',
+      discoveredAttack: 'Açarak saldırı',
+      hangingPiece: 'Asılı taş',
+      mateIn1: '1 hamlede mat',
+      mateIn2: '2 hamlede mat',
+      backRankMate: 'Son yatay matı',
+      sacrifice: 'Feda',
+      promotion: 'Terfi',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Kapana kısılmış taş',
+      quietMove: 'Sessiz hamle',
+    },
     dailyPuzzle: 'Günün problemi',
   },
 
   session: {
     title: 'Antrenman oyunu',
+    beforeStarting: 'Başlamadan önce',
     commentEachMove: 'Her hamleyi yorumla',
+  },
+
+  coach: {
+    opening: 'Açılış',
   },
 
   revoir: {
@@ -864,7 +926,11 @@ export const tr: Traduction = {
   },
 
   rush: {
+    errorsOf: '{max} hatadan {n}',
+    errorsOfOne: '{max} hatadan {n}',
     title: 'Zamana karşı',
+    whiteToPlay: 'Hamle beyazda: hamleyi bul, çabuk.',
+    blackToPlay: 'Hamle siyahta: hamleyi bul, çabuk.',
     hint: 'Art arda, gittikçe zorlaşan bulmacalar. Üç hatada biter.',
     threeMinutes: '3 dakika',
     threeMinutesHint: 'En yoğunu. Hesaplamayı bırakır, tanımaya başlarsın.',
@@ -878,6 +944,10 @@ export const tr: Traduction = {
       'Bulmacalar bulmayı, bu yarış tanımayı öğretir. Hızlı partilerde en çok eksik olan budur.',
     backToPuzzles: 'Bulmacalara dön',
     solvedCount: 'çözülen bulmaca',
+    solvedOne: 'bulmaca çözüldü',
+    recordIs: 'Rekorun:',
+    puzzlesWord: 'bulmaca.',
+    solvedWord: 'çözüldü',
     newRecord: 'Yeni rekor',
     recordStays: 'Rekorun hâlâ {n}.',
     playAgain: 'Tekrar oyna',
@@ -887,19 +957,40 @@ export const tr: Traduction = {
 
   correspondence: {
     daysLeft: '{n} gün kaldı',
+    dayLeftOne: '{n} gün kaldı',
     title: 'Yazışmalı',
     hint: 'Ne zaman istersen bir hamle. Kimse ekran başında beklemez.',
     needsAccount: 'Yazışmalı oyun için hesap gerekir',
+    needsAccountHint: 'Haftalarca süren bir oyun, her girişinde seni yeniden bulmalı.',
+    moveRefused: 'Hamle reddedildi.',
     noGame: 'Oyun yok. Rehberinden biriyle başlat.',
     newGame: 'Yeni oyun',
+    newGameHint: 'Oyun ekranından, gün cinsinden süre seçerek başlar.',
     playSomeone: 'Biriyle oyna',
     yourTurnIn: 'Sıra sende: {temps}',
     waiting: 'Bekleniyor',
+    finished: 'bitti · {resultat}',
+    yourTurnShort: 'sıra sende · {temps}',
+    waitingShort: 'bekliyor',
     overdue: 'süre geçti',
     hoursLeft: '{n} saat kaldı',
     resignConfirm: 'Bu oyun terk edilsin mi?',
+    pickAGame: 'Soldan bir oyun seç ya da listenden biriyle yeni bir oyun başlat.',
     versus: 'rakip: {nom}',
+    youPlayDay: '· rengin: {couleur} · hamle başına gün: {n}',
+    youPlayDays: '· rengin: {couleur} · hamle başına gün: {n}',
     gameOver: 'Oyun bitti: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Kayıtlı hamle yok.',
+    noMoveHint: 'Elektronik tahta bağla, oyun kendiliğinden yazılsın.',
+    intro:
+      'Cihazı iki oyuncunun arasına koy. Herkes hamlesinden sonra kendi tarafına dokunur, mekanik saatteki gibi. Elektronik tahtayla hiçbir şeye dokunman gerekmez: hamleyi görür, saati değiştirir, oyunu yazar.',
+    start: 'Başla: hamle beyazda',
+    startHint: 'İlk dokunuş beyazın saatini süre eksiltmeden başlatır.',
+    analyse: 'Oyunu analiz et',
+    asSeenByBoard: 'Tahtanın gördüğü oyun',
   },
 
   savedAnalyses: {
@@ -1414,12 +1505,39 @@ export const tr: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Adım {n} / {total}',
+    wrongMove: 'Beklenen hamle bu değil. Tekrar dene.',
+    cannotShow: 'Hamle burada gösterilemiyor.',
+    notFound: 'Ders bulunamadı',
+    notFoundHint: 'Bu ders yok ya da adı değişti.',
+    backToCurriculum: 'Programa dön',
+    yourTurn: 'Sıra sende.',
     coach: 'Koç',
     muteCoach: 'Koçu sustur',
     unmuteCoach: 'Koçun sesini aç',
+    replay: 'Tekrar dinle',
     previous: 'Önceki',
     nextLesson: 'Sonraki ders',
+    replayStep: 'Bu adımı tekrarla',
+    trapBrief: 'Başlamadan önce',
+    trapOpening: 'Açılış',
+    trapSide: 'Rengin',
+    trapSideWhite: 'Beyazla oynuyorsun',
+    trapSideBlack: 'Siyahla oynuyorsun',
+    trapRisk: 'Rakip kanmazsa',
+    trapTheme: 'Motif',
+    trapLength: '{minutes} dk · {steps} adım',
+    trapDiscover: 'Keşfet',
+    trapDiscoverHint: 'koç her hamleyi açıklar',
     trapResume: 'Devam et',
+    trapResumeHint: '{n}. adımdasın',
+    trapRevise: 'Tekrar et',
+    trapReviseHint: 'devam yolunu yardımsız oyna',
+    trapVerified: 'Devam yolu hamle hamle doğrulandı',
+    trapBackToBrief: 'Özete dön',
+    revisionBadge: 'Tekrar',
+    revisionSilent: 'Koç susuyor. Devam yolunu ezberden oyna.',
+    revisionWatch: 'İzle: bu hamle kendiliğinden oynanır.',
   },
 
   lessonExtra: {
@@ -1429,8 +1547,34 @@ export const tr: Traduction = {
 
   draw: {
     title: 'Kura',
+    intro:
+      'Bir oyunun renkleri, bir turun eşleşmeleri, sıra. Herkesin gördüğü, kimsenin itiraz etmediği bir kura.',
+    what: 'Ne çekilecek',
+    colours: 'Renkler',
+    pairs: 'Eşleşmeler',
+    firstPlayer: 'Birinci oyuncu',
+    secondPlayer: 'İkinci oyuncu',
+    player1: 'Oyuncu 1',
+    player2: 'Oyuncu 2',
+    drawAgain: 'Yeniden çek',
     white: 'Beyaz',
     black: 'Siyah',
+    hasColour: 'rengi: {couleur}',
+    playersCount: '{n} oyuncu',
+    onePlayer: '{n} oyuncu',
+    table: 'Masa {n}',
+    sitsOut: 'bu turu boş geçiyor.',
+    drawOrder: 'Sırayı çek',
+    order: 'Sıra',
+    drawColours: 'Renkleri çek',
+    result: 'Kura sonucu',
+    playersOnePerLine: 'Oyuncular, her satırda bir',
+    noName: 'Henüz isim yok.',
+    oddNumber: '— tek sayı: biri boş geçecek.',
+    redoPairs: 'Eşleşmeleri yenile',
+    makePairs: 'Eşleştir',
+    tables: 'Masalar',
+    reshuffle: 'Yeniden karıştır',
   },
 
   arena: {
@@ -1498,14 +1642,30 @@ export const tr: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'boş yer',
+    versusWord: '–',
     yourFriend: 'arkadaşın',
     join: 'katıl',
+    spectators: '{n} kişi izliyor',
+    spectatorsOne: '{n} kişi izliyor',
+    secondsAgo: '{n} sn önce',
+    minutesAgo: '{n} dk önce',
     intro: 'Süren oyunlar, rakip arayanlar ve arkadaşlarının bilgisayarla oynadıkları.',
+    backToLiveOne: 'Canlıya dön: {n} hamle geride',
+    backToLiveMany: 'Canlıya dön: {n} hamle geride',
+    noEval: 'Oyun sürerken değerlendirme gösterilmez: {raison} Özet sonda gelecek.',
+    noEvalReason: 'sohbetten hamle fısıldamanın bir yolu olurdu.',
     serverDown: 'Oyun sunucusuna ulaşılamıyor',
+    serverDownHint: 'Kimin oynadığı bilinemiyor. Oyun sunucusunun çalıştığını kontrol et.',
     noFriendPlaying: 'Şu an hiçbir arkadaşın oynamıyor',
+    noFriendPlayingHint: 'Biri oyuna başlayınca burada görünür, hamle hamle izleyebilirsin.',
     seeAllGames: 'Tüm oyunları gör',
     nobodyPlaying: 'Şu an kimse oynamıyor',
+    nobodyPlayingHint: 'Başlayan oyunlar burada görünür, hamle hamle izleyebilirsin.',
+    freeSeat: ' · boş bir yer',
     rated: ' · puanlı',
+    notPlaying: '{pseudo} şu anda oynamıyor',
+    youAreWatching: 'İzlediğin oyun:',
     seeWhoPlays: 'Kimler oynuyor, gör',
   },
 
@@ -1576,6 +1736,34 @@ export const tr: Traduction = {
   api: {
     passwordTooShort: 'Parola çok kısa (en az 8 karakter).',
     illegalMove: 'Geçersiz hamle.',
+    noPuzzle: 'Bulmacalar yakında dönecek. Birazdan tekrar dene.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Asılı taş',
+    },
+    fork: {
+      name: 'Çatal',
+    },
+    pin: {
+      name: 'Açmaz',
+    },
+    skewer: {
+      name: 'Şiş',
+    },
+    backRankMate: {
+      name: 'Son yatay matı',
+    },
+    sacrifice: {
+      name: 'Feda',
+    },
+    promotion: {
+      name: 'Terfi',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   qualites: {
@@ -1617,6 +1805,14 @@ export const tr: Traduction = {
     paceBlitz: 'Yıldırım',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Kapana kısılmış taş',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'Android uygulaması',
     installDesktop: 'Bilgisayara yükle',
@@ -1653,6 +1849,7 @@ export const tr: Traduction = {
     tournaments: 'Turnuvalar',
     computerTournament: 'Bilgisayara karşı turnuva',
     vision: 'Tahta görüşü',
+    lessonNotFound: 'Ders bulunamadı',
   },
 
   crash: {
@@ -1743,6 +1940,7 @@ export const tr: Traduction = {
     statusResign: 'Terk',
     statusTimeout: 'Süre bitti',
     statusStalemate: 'Pat',
+    filterAll: 'Tümü',
     filterOnline: 'Çevrimiçi',
     online: 'çevrimiçi',
     gamesCount: '{n} oyun',

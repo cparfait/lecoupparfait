@@ -298,14 +298,22 @@ export const ar: Traduction = {
   live: {
     errors: {
       tooFast: 'إجراءات كثيرة دفعة واحدة. انتظر قليلًا.',
+      missingSlug: 'معرّف المباراة ناقص.',
       linkUsed: 'هذا الرابط لمباراة منتهية. أنشئ مباراة جديدة.',
+      serverFull: 'يستضيف الخادم أقصى عدد من المباريات. حاول بعد قليل.',
+      tooManyRooms: 'لديك مباريات مفتوحة كثيرة. أنهِ واحدة قبل إنشاء أخرى.',
+      notAPlayer: 'لست لاعبًا في هذه المباراة.',
+      notPlaying: 'المباراة ليست جارية.',
       notYourTurn: 'ليس دورك.',
       flagged: 'انتهى الوقت.',
       illegal: 'نقلة غير قانونية.',
       unknown: 'رفض الخادم الطلب.',
     },
     connecting: 'جارٍ الاتصال بالمباراة…',
+    gameLabel: 'المباراة {slug}',
     serverDown: 'خادم اللعب غير متاح',
+    serverDownHint:
+      'الخدمة المباشرة لا تستجيب. العب ضد الحاسوب في هذه الأثناء: يعمل كله في متصفحك.',
     reconnecting:
       'انقطع الاتصال، جارٍ إعادة الاتصال. مكانك محفوظ: لا تخسر إلا إذا كان الخصم ينتظر، وليس قبل نصف الوقت.',
     waitingPlayer: 'في الانتظار…',
@@ -322,7 +330,10 @@ export const ar: Traduction = {
     drawOffered: 'الخصم يعرض التعادل.',
     drawOfferedHint: 'اقبل أو ارفض أدناه.',
     chat: 'الدردشة',
+    chatDialog: 'محادثة المباراة',
+    chatClose: 'إغلاق المحادثة',
     chatEmpty: 'ألقِ التحية على خصمك.',
+    messageActions: 'الإبلاغ عن {nom} أو حظره',
     report: 'إبلاغ',
     reported: 'تم الإبلاغ',
     block: 'حظر {nom}',
@@ -332,11 +343,13 @@ export const ar: Traduction = {
     blockedLine: 'حظرت {nom}: الرسائل مخفية.',
     unblock: 'إلغاء الحظر',
     chatPlaceholder: 'رسالة…',
+    chatAria: 'رسالة في المحادثة',
     chatSend: 'إرسال',
     waitingOpponent: 'في انتظار الخصم…',
     waitingOpponentHint: 'شارك عنوان هذه الصفحة. تبدأ المباراة فور وصول الخصم.',
     copyLink: 'نسخ الرابط',
     coachPanel: 'المدرب',
+    aboutMove: 'حول {coup} ·',
   },
 
   appariement: {
@@ -423,6 +436,18 @@ export const ar: Traduction = {
     allUpToDate: 'كل شيء مكتمل',
     allUpToDateDetail: 'حُلّ التحدي ولا مباراة تنتظر. بقيت متعة اللعب.',
     playAGame: 'العب مباراة',
+  },
+
+  local: {
+    flipBoard: 'تدوير الرقعة',
+    undoLast: 'التراجع عن آخر نقلة',
+    gameOver: 'انتهت المباراة',
+    boardTurning: 'لُعبت النقلة: الرقعة تدور…',
+    turnTo: 'الدور: {couleur}',
+    toMove: 'عليه الدور',
+    autoFlip: 'دوران تلقائي',
+    autoFlipHint:
+      'تدور الرقعة بعد كل نقلة ليراها كل لاعب من جهته. تنتظر ثانية ليظهر ما لُعب. مفيد مع هاتف موضوع بينكما.',
   },
 
   myGames: {
@@ -792,6 +817,7 @@ export const ar: Traduction = {
   },
 
   principles: {
+    opening: 'الافتتاحية',
     allPhases: 'الكل',
   },
 
@@ -808,6 +834,7 @@ export const ar: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'الحل هو {coup}',
     title: 'الألغاز',
     streakChip: 'سلسلة من {n}',
     subtitle: 'ستة ملايين وضعية تكتيكية، مرتّبة حسب الموضوع والمستوى.',
@@ -825,18 +852,29 @@ export const ar: Traduction = {
     allThemes: 'كل المواضيع',
     streak: 'سلسلة',
     loadFailed: 'تعذّر تحميل لغز.',
+    unusable: 'هذا اللغز غير صالح',
+    unusableHint: 'وضع هذا اللغز لا يطابق حله. التالي سيكون سليمًا.',
     noneAvailable: 'لا يوجد لغز متاح',
+    emptyBase: 'ستعود الألغاز قريبًا. حاول بعد قليل.',
     serviceDown: 'خدمة الألغاز لا تستجيب.',
+    spokenWhite: 'الدور للأبيض. جد أفضل نقلة.',
+    spokenBlack: 'الدور للأسود. جد أفضل نقلة.',
     onlyOne: 'جِد أفضل نقلة. هناك واحدة فقط.',
+    findBest: '— جد أفضل نقلة',
     notIt: 'ليست هذه. حاول مرة أخرى.',
     solutionIs: 'الحل:',
     dailyDone: 'اكتمل تحدي اليوم!',
     dailyAlreadyDone: 'أُنجز اليوم',
+    dailyOnlyOne: 'وضع واحد فقط',
     timedRun: 'سباق مع الوقت',
     solvedTitle: 'حُلّ اللغز!',
+    solvedDaily: 'كان هذا وضع اليوم، نفسه لكل من في مستواك. التالي يصل عند منتصف الليل.',
     solvedFirstTry: 'من المحاولة الأولى. هذا بالضبط ما كان يجب رؤيته.',
+    solvedAfterTries: 'أحسنت. حل لغزًا آخر من الموضوع نفسه لترسيخ النمط.',
     failedTitle: 'لم تُصب',
     shouldHavePlayed: 'النقلة كانت',
+    replayRevealed: 'العب الوضع من جديد: بتنفيذك النقلة تتعلم تمييز النمط من نظرة.',
+    replayOrReveal: 'العب الوضع من جديد، أو اطلب الحل إن تعثرت: بتنفيذك النقلة تتعلم تمييز النمط.',
     whatToSee: 'ما كان يجب رؤيته',
     puzzleRating: 'تصنيف الألغاز: {cote}',
     skip: 'تخطٍّ',
@@ -844,12 +882,34 @@ export const ar: Traduction = {
     myQuests: 'مهماتي',
     leaveDaily: 'ألغاز أخرى',
     seeCategory: 'إظهار الفئة',
+    accountHint: 'أنشئ حسابًا لمتابعة تقييم الألغاز وتجنب تكرار الأوضاع.',
+    themeNames: {
+      all: 'الكل',
+      fork: 'شوكة',
+      pin: 'تثبيت',
+      skewer: 'سيخ',
+      discoveredAttack: 'هجوم مكشوف',
+      hangingPiece: 'قطعة معلقة',
+      mateIn1: 'مات في 1',
+      mateIn2: 'مات في 2',
+      backRankMate: 'مات الصف الأخير',
+      sacrifice: 'تضحية',
+      promotion: 'ترقية',
+      zugzwang: 'تسوغتسفانغ',
+      trappedPiece: 'قطعة محاصرة',
+      quietMove: 'نقلة هادئة',
+    },
     dailyPuzzle: 'لغز اليوم',
   },
 
   session: {
     title: 'مباراة تدريب',
+    beforeStarting: 'قبل أن تبدأ',
     commentEachMove: 'التعليق على كل نقلة',
+  },
+
+  coach: {
+    opening: 'الافتتاحية',
   },
 
   revoir: {
@@ -860,7 +920,11 @@ export const ar: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} أخطاء من {max}',
+    errorsOfOne: '{n} أخطاء من {max}',
     title: 'سباق مع الوقت',
+    whiteToPlay: 'الدور للأبيض: جد النقلة بسرعة.',
+    blackToPlay: 'الدور للأسود: جد النقلة بسرعة.',
     hint: 'لغز بعد آخر، أصعب فأصعب. ثلاثة أخطاء وينتهي السباق.',
     threeMinutes: '3 دقائق',
     threeMinutesHint: 'الأشد توترًا. تتوقف عن الحساب وتبدأ بالتعرّف.',
@@ -874,6 +938,10 @@ export const ar: Traduction = {
       'الألغاز تعلّمك أن تجد، وهذا السباق يعلّمك أن تتعرف. وهذا أكثر ما ينقص في المباريات السريعة.',
     backToPuzzles: 'العودة إلى الألغاز',
     solvedCount: 'ألغاز محلولة',
+    solvedOne: 'لغز محلول',
+    recordIs: 'رقمك القياسي:',
+    puzzlesWord: 'لغزًا.',
+    solvedWord: 'محلول',
     newRecord: 'رقم قياسي جديد',
     recordStays: 'رقمك القياسي لا يزال {n}.',
     playAgain: 'العب مجددًا',
@@ -883,19 +951,40 @@ export const ar: Traduction = {
 
   correspondence: {
     daysLeft: 'الأيام المتبقية: {n}',
+    dayLeftOne: 'بقي {n} يوم',
     title: 'مراسلة',
     hint: 'نقلة متى استطعت. لا أحد ينتظر أمام الشاشة.',
     needsAccount: 'تتطلب المراسلة حسابًا',
+    needsAccountHint: 'مباراة تدوم أسابيع يجب أن تجدك في كل زيارة.',
+    moveRefused: 'رُفضت النقلة.',
     noGame: 'لا مباريات. ابدأ واحدة مع أحد جهات اتصالك.',
     newGame: 'مباراة جديدة',
+    newGameHint: 'تبدأ من شاشة اللعب باختيار وقت بالأيام.',
     playSomeone: 'العب ضد شخص',
     yourTurnIn: 'دورك: {temps}',
     waiting: 'في الانتظار',
+    finished: 'انتهت · {resultat}',
+    yourTurnShort: 'دورك · {temps}',
+    waitingShort: 'في الانتظار',
     overdue: 'انتهت المهلة',
     hoursLeft: 'الساعات المتبقية: {n}',
     resignConfirm: 'هل تنسحب من هذه المباراة؟',
+    pickAGame: 'اختر مباراة من القائمة، أو ابدأ واحدة مع شخص من قائمتك.',
     versus: 'ضد {nom}',
+    youPlayDay: '· لونك: {couleur} · أيام لكل نقلة: {n}',
+    youPlayDays: '· لونك: {couleur} · أيام لكل نقلة: {n}',
     gameOver: 'انتهت المباراة: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'لا نقلات مسجلة.',
+    noMoveHint: 'صِل رقعة إلكترونية لتُكتب المباراة وحدها.',
+    intro:
+      'ضع الجهاز بين اللاعبين. يلمس كل لاعب جهته بعد النقلة كما في الساعة الميكانيكية. مع رقعة إلكترونية لا تلمس شيئًا: ترى النقلة وتبدّل الساعة وتكتب المباراة.',
+    start: 'ابدأ: الدور للأبيض',
+    startHint: 'اللمسة الأولى تشغّل ساعة الأبيض دون خصم وقت.',
+    analyse: 'تحليل المباراة',
+    asSeenByBoard: 'المباراة كما رأتها الرقعة',
   },
 
   savedAnalyses: {
@@ -1396,12 +1485,39 @@ export const ar: Traduction = {
   },
 
   lesson: {
+    stepOf: 'الخطوة ⁦{n} / {total}⁩',
+    wrongMove: 'ليست النقلة المنتظرة. حاول ثانية.',
+    cannotShow: 'لا يمكن عرض النقلة هنا.',
+    notFound: 'الدرس غير موجود',
+    notFoundHint: 'هذا الدرس غير موجود أو تغيّر اسمه.',
+    backToCurriculum: 'العودة إلى البرنامج',
+    yourTurn: 'دورك.',
     coach: 'المدرب',
     muteCoach: 'كتم صوت المدرب',
     unmuteCoach: 'تشغيل صوت المدرب',
+    replay: 'الاستماع ثانية',
     previous: 'السابق',
     nextLesson: 'الدرس التالي',
+    replayStep: 'إعادة هذه الخطوة',
+    trapBrief: 'قبل أن تبدأ',
+    trapOpening: 'الافتتاحية',
+    trapSide: 'لونك',
+    trapSideWhite: 'تلعب بالأبيض',
+    trapSideBlack: 'تلعب بالأسود',
+    trapRisk: 'إن لم يقع في الفخ',
+    trapTheme: 'النمط',
+    trapLength: '{minutes} د · {steps} خطوات',
+    trapDiscover: 'اكتشف',
+    trapDiscoverHint: 'يشرح المدرب كل نقلة',
     trapResume: 'تابِع',
+    trapResumeHint: 'أنت في الخطوة {n}',
+    trapRevise: 'مراجعة',
+    trapReviseHint: 'إعادة الخط دون مساعدة',
+    trapVerified: 'خط متحقق منه نقلة نقلة',
+    trapBackToBrief: 'العودة إلى الملخص',
+    revisionBadge: 'مراجعة',
+    revisionSilent: 'المدرب صامت. العب الخط من الذاكرة.',
+    revisionWatch: 'انظر: هذه النقلة تُلعب وحدها.',
   },
 
   lessonExtra: {
@@ -1411,8 +1527,33 @@ export const ar: Traduction = {
 
   draw: {
     title: 'القرعة',
+    intro: 'ألوان مباراة، أزواج جولة، ترتيب الأدوار. قرعة يراها الجميع ولا يعترض عليها أحد.',
+    what: 'ما الذي نقترع عليه',
+    colours: 'الألوان',
+    pairs: 'الأزواج',
+    firstPlayer: 'اللاعب الأول',
+    secondPlayer: 'اللاعب الثاني',
+    player1: 'لاعب 1',
+    player2: 'لاعب 2',
+    drawAgain: 'قرعة جديدة',
     white: 'الأبيض',
     black: 'الأسود',
+    hasColour: 'اللون: {couleur}',
+    playersCount: 'اللاعبون: {n}',
+    onePlayer: 'اللاعبون: {n}',
+    table: 'الرقعة {n}',
+    sitsOut: 'يستريح في هذه الجولة.',
+    drawOrder: 'اقتراع الترتيب',
+    order: 'الترتيب',
+    drawColours: 'اقتراع الألوان',
+    result: 'نتيجة القرعة',
+    playersOnePerLine: 'اللاعبون، واحد في كل سطر',
+    noName: 'لا أسماء بعد.',
+    oddNumber: '— عدد فردي: سيستريح أحدهم.',
+    redoPairs: 'إعادة الأزواج',
+    makePairs: 'تكوين الأزواج',
+    tables: 'الرقع',
+    reshuffle: 'خلط من جديد',
   },
 
   arena: {
@@ -1480,14 +1621,30 @@ export const ar: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'مقعد شاغر',
+    versusWord: 'ضد',
     yourFriend: 'صديقك',
     join: 'انضمام',
+    spectators: 'المشاهدون: {n}',
+    spectatorsOne: 'المشاهدون: {n}',
+    secondsAgo: 'قبل {n} ث',
+    minutesAgo: 'قبل {n} د',
     intro: 'المباريات الجارية، والتي تبحث عن خصم، وما يلعبه أصدقاؤك ضد الحاسوب.',
+    backToLiveOne: 'العودة إلى المباشر: متأخر {n} نقلات',
+    backToLiveMany: 'العودة إلى المباشر: متأخر {n} نقلات',
+    noEval: 'لا يظهر تقييم أثناء اللعب: {raison} يأتي الملخص في النهاية.',
+    noEvalReason: 'سيكون ذلك وسيلة لهمس النقلة عبر المحادثة.',
     serverDown: 'خادم اللعب غير متاح',
+    serverDownHint: 'لا يمكن معرفة من يلعب. تحقق من عمل خادم المباريات.',
     noFriendPlaying: 'لا أحد من أصدقائك يلعب الآن',
+    noFriendPlayingHint: 'حين يبدأ أحد الأصدقاء مباراة ستظهر هنا ويمكنك متابعتها نقلة نقلة.',
     seeAllGames: 'عرض كل المباريات',
     nobodyPlaying: 'لا أحد يلعب الآن',
+    nobodyPlayingHint: 'ستظهر المباريات التي بدأت هنا ويمكنك متابعتها نقلة نقلة.',
+    freeSeat: ' · مقعد شاغر',
     rated: ' · مقيّمة',
+    notPlaying: '{pseudo} لا يلعب الآن',
+    youAreWatching: 'تشاهد مباراة',
     seeWhoPlays: 'شاهد من يلعب',
   },
 
@@ -1558,6 +1715,34 @@ export const ar: Traduction = {
   api: {
     passwordTooShort: 'كلمة السر قصيرة جدًا (8 محارف على الأقل).',
     illegalMove: 'نقلة غير قانونية.',
+    noPuzzle: 'ستعود الألغاز قريبًا. حاول بعد قليل.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'قطعة معلقة',
+    },
+    fork: {
+      name: 'شوكة',
+    },
+    pin: {
+      name: 'تثبيت',
+    },
+    skewer: {
+      name: 'سيخ',
+    },
+    backRankMate: {
+      name: 'مات الصف الأخير',
+    },
+    sacrifice: {
+      name: 'تضحية',
+    },
+    promotion: {
+      name: 'ترقية',
+    },
+    zugzwang: {
+      name: 'تسوغتسفانغ',
+    },
   },
 
   qualites: {
@@ -1599,6 +1784,14 @@ export const ar: Traduction = {
     paceBlitz: 'خاطف',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'قطعة محاصرة',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'تطبيق Android',
     installDesktop: 'التثبيت على الحاسوب',
@@ -1635,6 +1828,7 @@ export const ar: Traduction = {
     tournaments: 'البطولات',
     computerTournament: 'بطولة ضد الحاسوب',
     vision: 'رؤية الرقعة',
+    lessonNotFound: 'الدرس غير موجود',
   },
 
   crash: {
@@ -1725,6 +1919,7 @@ export const ar: Traduction = {
     statusResign: 'استسلام',
     statusTimeout: 'انتهى الوقت',
     statusStalemate: 'خنق',
+    filterAll: 'الكل',
     filterOnline: 'متصل',
     online: 'متصل',
     gamesCount: 'المباريات: {n}',

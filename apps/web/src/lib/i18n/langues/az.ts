@@ -275,14 +275,22 @@ export const az: Traduction = {
   live: {
     errors: {
       tooFast: 'Eyni anda həddən çox əməliyyat. Bir az gözlə.',
+      missingSlug: 'Partiyanın kodu çatışmır.',
       linkUsed: 'Bu link bitmiş partiyaya aiddir. Yenisini yarat.',
+      serverFull: 'Server artıq maksimum sayda partiya aparır. Bir azdan cəhd et.',
+      tooManyRooms: 'Çox sayda açıq partiyan var. Yenisini yaratmazdan əvvəl birini bitir.',
+      notAPlayer: 'Bu partiyada oyunçu deyilsən.',
+      notPlaying: 'Partiya getmir.',
       notYourTurn: 'Növbə səndə deyil.',
       flagged: 'Vaxt bitdi.',
       illegal: 'Qaydasız gediş.',
       unknown: 'Server sorğunu rədd etdi.',
     },
     connecting: 'Partiyaya qoşulur…',
+    gameLabel: 'Partiya {slug}',
     serverDown: 'Oyun serveri əlçatan deyil',
+    serverDownHint:
+      'Canlı xidmət cavab vermir. Bu arada kompüterlə oyna: tamamilə brauzerdə işləyir.',
     reconnecting:
       'Bağlantı kəsildi, yenidən qoşulur. Yerin saxlanılıb: yalnız rəqib gözləyirsə uduzursan, o da vaxtın yarısından tez olmur.',
     waitingPlayer: 'Gözlənilir…',
@@ -299,7 +307,10 @@ export const az: Traduction = {
     drawOffered: 'Rəqib heç-heçə təklif edir.',
     drawOfferedHint: 'Aşağıda qəbul və ya rədd et.',
     chat: 'Söhbət',
+    chatDialog: 'Partiya çatı',
+    chatClose: 'Çatı bağla',
     chatEmpty: 'Rəqibini salamla.',
+    messageActions: 'Şikayət et və ya blokla: {nom}',
     report: 'Şikayət et',
     reported: 'Şikayət edildi',
     block: 'Blokla: {nom}',
@@ -309,11 +320,13 @@ export const az: Traduction = {
     blockedLine: 'Bloklandı: {nom}. Mesajlar gizlədilib.',
     unblock: 'Bloku aç',
     chatPlaceholder: 'Mesaj…',
+    chatAria: 'Çat mesajı',
     chatSend: 'Göndər',
     waitingOpponent: 'Rəqib gözlənilir…',
     waitingOpponentHint: 'Bu səhifənin ünvanını paylaş. Rəqib gələn kimi partiya başlayır.',
     copyLink: 'Linki kopyala',
     coachPanel: 'Məşqçi',
+    aboutMove: '{coup} haqqında ·',
   },
 
   appariement: {
@@ -400,6 +413,18 @@ export const az: Traduction = {
     allUpToDate: 'Hər şey qaydasındadır',
     allUpToDateDetail: 'Çağırış həll olunub, gözləyən oyun yoxdur. Qalır oynamağın zövqü.',
     playAGame: 'Bir oyun oyna',
+  },
+
+  local: {
+    flipBoard: 'Taxtanı çevir',
+    undoLast: 'Son gedişi geri al',
+    gameOver: 'Partiya bitdi',
+    boardTurning: 'Gediş edildi: taxta çevrilir…',
+    turnTo: 'Gediş: {couleur}',
+    toMove: 'Növbədə',
+    autoFlip: 'Avtomatik çevrilmə',
+    autoFlipHint:
+      'Taxta hər gedişdən sonra çevrilir ki, hər kəs onu öz tərəfindən görsün. Gediş görünsün deyə bir saniyə gözləyir. Telefon aranızda olanda rahatdır.',
   },
 
   myGames: {
@@ -596,6 +621,7 @@ export const az: Traduction = {
     chapters: 'Fəsillər',
     start: 'Başla',
     resume: 'Davam et',
+    nextLesson: 'Növbəti dərs',
     correct: 'Düzdür!',
     levels: {
       beginner: 'Yeni başlayan',
@@ -719,6 +745,7 @@ export const az: Traduction = {
   },
 
   principles: {
+    opening: 'Debüt',
     allPhases: 'Hamısı',
   },
 
@@ -730,9 +757,11 @@ export const az: Traduction = {
 
   listen: {
     title: 'Proqramı dinlə',
+    nextLesson: 'Növbəti dərs',
   },
 
   puzzles: {
+    solutionSpoken: 'Həll: {coup}',
     title: 'Tapşırıqlar',
     streakChip: 'seriya: {n}',
     whiteToPlay: 'Ağların gedişi',
@@ -742,18 +771,31 @@ export const az: Traduction = {
     themes: 'Mövzular',
     streak: 'Seriya',
     loadFailed: 'Tapşırığı yükləmək olmadı.',
+    unusable: 'Bu tapmaca yararsızdır',
+    unusableHint: 'Bu tapmacanın mövqeyi həllinə uyğun deyil. Növbəti düz olacaq.',
     noneAvailable: 'Mövcud tapşırıq yoxdur',
+    emptyBase: 'Tapmacalar tezliklə qayıdacaq. Bir azdan cəhd et.',
     serviceDown: 'Tapmaca xidməti əlçatan deyil.',
+    spokenWhite: 'Gediş ağlarındır. Ən yaxşı gedişi tap.',
+    spokenBlack: 'Gediş qaralarındır. Ən yaxşı gedişi tap.',
     onlyOne: 'Ən yaxşı gedişi tap. Yalnız biri var.',
+    findBest: '— ən yaxşı gedişi tap',
     notIt: 'Bu deyil. Bir də cəhd et.',
     solutionIs: 'Həll:',
     dailyDone: 'Günün çağırışı tamamlandı!',
     dailyAlreadyDone: 'bu gün artıq edilib',
+    dailyOnlyOne: 'tək bir mövqe',
     timedRun: 'Vaxta qarşı',
     solvedTitle: 'Həll olundu!',
+    solvedDaily: 'Bu, günün mövqeyi idi, səviyyəndəki hamı üçün eyni. Növbəti gecə yarısı gəlir.',
     solvedFirstTry: 'İlk cəhddən tapdın. Görülməli olan məhz bu idi.',
+    solvedAfterTries: 'Yaxşı oynadın. Motiv möhkəmlənsin deyə eyni mövzudan birini də həll et.',
     failedTitle: 'Alınmadı',
     shouldHavePlayed: 'Düzgün gediş',
+    replayRevealed:
+      'Mövqeni yenidən oyna: gedişi özün etdikcə motivi ilk baxışdan tanımağa başlayırsan.',
+    replayOrReveal:
+      'Mövqeni yenidən oyna və ya ilişmisənsə həlli istə: gedişi özün etdikcə motivi tanımağa başlayırsan.',
     whatToSee: 'Nəyi görmək lazım idi',
     puzzleRating: 'Tapşırıq reytinqi: {cote}',
     skip: 'Keç',
@@ -761,12 +803,34 @@ export const az: Traduction = {
     myQuests: 'Missiyalarım',
     leaveDaily: 'Başqa tapşırıqlar',
     seeCategory: 'Kateqoriyanı göstər',
+    accountHint: 'Tapmaca reytinqini izləmək və eyni mövqeləri görməmək üçün hesab yarat.',
+    themeNames: {
+      all: 'Hamısı',
+      fork: 'Çəngəl',
+      pin: 'Bağlama',
+      skewer: 'Şiş',
+      discoveredAttack: 'Açılan hücum',
+      hangingPiece: 'Müdafiəsiz fiqur',
+      mateIn1: '1 gedişə mat',
+      mateIn2: '2 gedişə mat',
+      backRankMate: 'Son sıra matı',
+      sacrifice: 'Qurban',
+      promotion: 'Çevrilmə',
+      zugzwang: 'Suqsvanq',
+      trappedPiece: 'Tələyə düşən fiqur',
+      quietMove: 'Sakit gediş',
+    },
     dailyPuzzle: 'Günün tapşırığı',
   },
 
   session: {
     title: 'Məşq partiyası',
+    beforeStarting: 'Başlamazdan əvvəl',
     commentEachMove: 'Hər gedişi şərh et',
+  },
+
+  coach: {
+    opening: 'Debüt',
   },
 
   revoir: {
@@ -777,7 +841,11 @@ export const az: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Səhv: {n} / {max}',
+    errorsOfOne: 'Səhv: {n} / {max}',
     title: 'Vaxta qarşı',
+    whiteToPlay: 'Gediş ağlarındır: tez tap.',
+    blackToPlay: 'Gediş qaralarındır: tez tap.',
     hint: 'Tapşırıq dalınca tapşırıq, getdikcə çətin. Üç səhv və son.',
     threeMinutes: '3 dəqiqə',
     threeMinutesHint: 'Ən gərgini. Hesablamağı dayandırıb tanımağa başlayırsan.',
@@ -791,6 +859,10 @@ export const az: Traduction = {
       'Tapmacalar tapmağı, bu yarış tanımağı öyrədir. Sürətli partiyalarda ən çox çatışmayan budur.',
     backToPuzzles: 'Tapşırıqlara qayıt',
     solvedCount: 'həll olunan tapmaca',
+    solvedOne: 'tapmaca həll olundu',
+    recordIs: 'Rekordun:',
+    puzzlesWord: 'tapmaca.',
+    solvedWord: 'həll olundu',
     newRecord: 'Yeni rekord',
     recordStays: 'Rekordun hələ də {n}.',
     playAgain: 'Yenidən oyna',
@@ -800,19 +872,40 @@ export const az: Traduction = {
 
   correspondence: {
     daysLeft: '{n} gün qalıb',
+    dayLeftOne: '{n} gün qalıb',
     title: 'Yazışma',
     hint: 'Vaxtın olanda bir gediş. Heç kim ekran qarşısında gözləmir.',
     needsAccount: 'Yazışma oyunu üçün hesab lazımdır',
+    needsAccountHint: 'Həftələrlə davam edən partiya hər dəfə səni tapmalıdır.',
+    moveRefused: 'Gediş rədd edildi.',
     noGame: 'Partiya yoxdur. Kontaktlarından biri ilə başla.',
     newGame: 'Yeni oyun',
+    newGameHint: 'Oyun ekranından, günlərlə vaxt seçərək başlayır.',
     playSomeone: 'Kiminləsə oyna',
     yourTurnIn: 'Sənin növbən: {temps}',
     waiting: 'Gözləyir',
+    finished: 'bitdi · {resultat}',
+    yourTurnShort: 'növbə səndədir · {temps}',
+    waitingShort: 'gözləyir',
     overdue: 'vaxt keçib',
     hoursLeft: '{n} saat qalıb',
     resignConfirm: 'Bu partiyanı təslim edirsən?',
+    pickAGame: 'Soldan partiya seç və ya siyahından biri ilə yenisinə başla.',
     versus: 'rəqib: {nom}',
+    youPlayDay: '· rəngin: {couleur} · gedişə düşən gün: {n}',
+    youPlayDays: '· rəngin: {couleur} · gedişə düşən gün: {n}',
     gameOver: 'Partiya bitdi: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Yazılmış gediş yoxdur.',
+    noMoveHint: 'Elektron taxta qoş, partiya özü yazılsın.',
+    intro:
+      'Cihazı iki oyunçunun arasına qoy. Hərə gedişdən sonra öz tərəfinə toxunur, mexaniki saatdakı kimi. Elektron taxta ilə heç nəyə toxunmaq lazım deyil: gedişi görür, saatı dəyişir və partiyanı yazır.',
+    start: 'Başla: gediş ağlarındır',
+    startHint: 'İlk toxunuş ağların saatını vaxt azaltmadan işə salır.',
+    analyse: 'Partiyanı təhlil et',
+    asSeenByBoard: 'Partiya, taxtanın gördüyü kimi',
   },
 
   savedAnalyses: {
@@ -1307,11 +1400,39 @@ export const az: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Addım {n} / {total}',
+    wrongMove: 'Gözlənilən gediş bu deyil. Yenə cəhd et.',
+    cannotShow: 'Gedişi burada göstərmək olmur.',
+    notFound: 'Dərs tapılmadı',
+    notFoundHint: 'Bu dərs yoxdur və ya adı dəyişib.',
+    backToCurriculum: 'Proqrama qayıt',
+    yourTurn: 'Növbə səndədir.',
     coach: 'Məşqçi',
     muteCoach: 'Məşqçini səssiz et',
     unmuteCoach: 'Məşqçinin səsini aç',
+    replay: 'Yenə dinlə',
     previous: 'Əvvəlki',
+    nextLesson: 'Növbəti dərs',
+    replayStep: 'Bu addımı təkrarla',
+    trapBrief: 'Başlamazdan əvvəl',
+    trapOpening: 'Debüt',
+    trapSide: 'Rəngin',
+    trapSideWhite: 'Ağlarla oynayırsan',
+    trapSideBlack: 'Qaralarla oynayırsan',
+    trapRisk: 'Rəqib aldanmasa',
+    trapTheme: 'Motiv',
+    trapLength: '{minutes} dəq · {steps} addım',
+    trapDiscover: 'Tanış ol',
+    trapDiscoverHint: 'məşqçi hər gedişi izah edir',
     trapResume: 'Davam et',
+    trapResumeHint: '{n}. addımdasan',
+    trapRevise: 'Təkrarla',
+    trapReviseHint: 'variantı köməksiz oyna',
+    trapVerified: 'Variant gediş-gediş yoxlanılıb',
+    trapBackToBrief: 'Təsvirə qayıt',
+    revisionBadge: 'Təkrar',
+    revisionSilent: 'Məşqçi susur. Variantı yaddan oyna.',
+    revisionWatch: 'Bax: bu gediş özü oynanır.',
   },
 
   lessonExtra: {
@@ -1320,8 +1441,34 @@ export const az: Traduction = {
 
   draw: {
     title: 'Püşkatma',
+    intro:
+      'Partiyanın rəngləri, turun cütləri, sıra. Hamının gördüyü və heç kimin mübahisə etmədiyi püşk.',
+    what: 'Nə üçün püşk',
+    colours: 'Rənglər',
+    pairs: 'Cütlər',
+    firstPlayer: 'Birinci oyunçu',
+    secondPlayer: 'İkinci oyunçu',
+    player1: 'Oyunçu 1',
+    player2: 'Oyunçu 2',
+    drawAgain: 'Yenidən püşk at',
     white: 'Ağlar',
     black: 'Qaralar',
+    hasColour: 'rəngi: {couleur}',
+    playersCount: '{n} oyunçu',
+    onePlayer: '{n} oyunçu',
+    table: 'Taxta {n}',
+    sitsOut: 'bu turda dincəlir.',
+    drawOrder: 'Sıranı püşklə təyin et',
+    order: 'Sıra',
+    drawColours: 'Rəngləri püşklə təyin et',
+    result: 'Püşkün nəticəsi',
+    playersOnePerLine: 'Oyunçular, hər sətirdə biri',
+    noName: 'Hələ ad yoxdur.',
+    oddNumber: '— tək say: biri dincələcək.',
+    redoPairs: 'Cütləri yenidən qur',
+    makePairs: 'Cütləri qur',
+    tables: 'Taxtalar',
+    reshuffle: 'Yenidən qarışdır',
   },
 
   arena: {
@@ -1389,14 +1536,31 @@ export const az: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'boş yer',
+    versusWord: '–',
     yourFriend: 'dostun',
     join: 'qoşul',
+    spectators: '{n} nəfər baxır',
+    spectatorsOne: '{n} nəfər baxır',
+    secondsAgo: '{n} san əvvəl',
+    minutesAgo: '{n} dəq əvvəl',
     intro: 'Gedən partiyalar, rəqib axtaranlar və dostlarının kompüterlə oyunları.',
+    backToLiveOne: 'Canlıya qayıt: {n} gediş geridə',
+    backToLiveMany: 'Canlıya qayıt: {n} gediş geridə',
+    noEval: 'Oyun zamanı qiymət göstərilmir: {raison} Xülasə sonda gələcək.',
+    noEvalReason: 'bu, çatda gedişi pıçıldamağın yolu olardı.',
     serverDown: 'Oyun serveri əlçatan deyil',
+    serverDownHint: 'Kimin oynadığını bilmək olmur. Partiya serverinin işlədiyini yoxla.',
     noFriendPlaying: 'İndi heç bir dostun oynamır',
+    noFriendPlayingHint:
+      'Dostun partiyaya başlayan kimi burada görünəcək və gediş-gediş izləyə biləcəksən.',
     seeAllGames: 'Bütün partiyalara bax',
     nobodyPlaying: 'İndi heç kim oynamır',
+    nobodyPlayingHint: 'Başlamış partiyalar burada görünəcək və gediş-gediş izləyə biləcəksən.',
+    freeSeat: ' · boş yer var',
     rated: ' · reytinqli',
+    notPlaying: '{pseudo} indi oynamır',
+    youAreWatching: 'Baxdığın partiya:',
     seeWhoPlays: 'Kimin oynadığına bax',
   },
 
@@ -1466,6 +1630,34 @@ export const az: Traduction = {
   api: {
     passwordTooShort: 'Parol çox qısadır (ən azı 8 simvol).',
     illegalMove: 'Qaydasız gediş.',
+    noPuzzle: 'Tapmacalar tezliklə qayıdacaq. Bir azdan cəhd et.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Müdafiəsiz fiqur',
+    },
+    fork: {
+      name: 'Çəngəl',
+    },
+    pin: {
+      name: 'Bağlama',
+    },
+    skewer: {
+      name: 'Şiş',
+    },
+    backRankMate: {
+      name: 'Son sıra matı',
+    },
+    sacrifice: {
+      name: 'Qurban',
+    },
+    promotion: {
+      name: 'Çevrilmə',
+    },
+    zugzwang: {
+      name: 'Suqsvanq',
+    },
   },
 
   niveaux: {
@@ -1478,6 +1670,14 @@ export const az: Traduction = {
   arbitrage: {
     paceRapid: 'Rapid',
     paceBlitz: 'Blits',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Tələyə düşən fiqur',
+      },
+    },
   },
 
   meta: {
@@ -1516,6 +1716,7 @@ export const az: Traduction = {
     tournaments: 'Turnirlər',
     computerTournament: 'Kompüterə qarşı turnir',
     vision: 'Lövhə görümü',
+    lessonNotFound: 'Dərs tapılmadı',
   },
 
   bits: {
@@ -1602,6 +1803,7 @@ export const az: Traduction = {
     statusResign: 'Təslim',
     statusTimeout: 'Vaxt bitdi',
     statusStalemate: 'Pat',
+    filterAll: 'Hamısı',
     filterOnline: 'Onlayn',
     online: 'onlayn',
     gamesCount: '{n} partiya',

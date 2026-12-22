@@ -272,14 +272,22 @@ export const fa: Traduction = {
   live: {
     errors: {
       tooFast: 'کارهای زیادی هم‌زمان انجام شد. کمی صبر کن.',
+      missingSlug: 'شناسهٔ بازی نیست.',
       linkUsed: 'این پیوند برای بازی پایان‌یافته‌ای است. بازی تازه بساز.',
+      serverFull: 'سرور به اندازهٔ توانش بازی دارد. کمی بعد تلاش کن.',
+      tooManyRooms: 'بازی‌های باز تو زیادند. پیش از ساختن بازی تازه یکی را تمام کن.',
+      notAPlayer: 'تو بازیکن این بازی نیستی.',
+      notPlaying: 'بازی در جریان نیست.',
       notYourTurn: 'نوبت تو نیست.',
       flagged: 'زمان تمام شد.',
       illegal: 'حرکت غیرمجاز.',
       unknown: 'سرور درخواست را رد کرد.',
     },
     connecting: 'در حال اتصال به بازی…',
+    gameLabel: 'بازی {slug}',
     serverDown: 'سرور بازی در دسترس نیست',
+    serverDownHint:
+      'سرویس زنده پاسخ نمی‌دهد. تا آن هنگام با رایانه بازی کن: همه‌اش در مرورگر اجرا می‌شود.',
     reconnecting:
       'ارتباط قطع شد، در حال اتصال دوباره. جایت محفوظ است: تنها اگر حریف منتظر باشد می‌بازی، و نه پیش از گذشت نیمی از زمان.',
     waitingPlayer: 'در انتظار…',
@@ -296,7 +304,10 @@ export const fa: Traduction = {
     drawOffered: 'حریف پیشنهاد تساوی داده است.',
     drawOfferedHint: 'در پایین بپذیر یا رد کن.',
     chat: 'گفت‌وگو',
+    chatDialog: 'گفتگوی بازی',
+    chatClose: 'بستن گفتگو',
     chatEmpty: 'به حریفت سلام کن.',
+    messageActions: 'گزارش یا مسدود کردن {nom}',
     report: 'گزارش',
     reported: 'گزارش شد',
     block: 'مسدود کردن {nom}',
@@ -306,11 +317,13 @@ export const fa: Traduction = {
     blockedLine: '{nom} مسدود است: پیام‌ها پنهان‌اند.',
     unblock: 'رفع انسداد',
     chatPlaceholder: 'پیام…',
+    chatAria: 'پیام گفتگو',
     chatSend: 'ارسال',
     waitingOpponent: 'در انتظار حریف…',
     waitingOpponentHint: 'نشانی این صفحه را بفرست. بازی با رسیدن حریف آغاز می‌شود.',
     copyLink: 'رونوشت پیوند',
     coachPanel: 'مربی',
+    aboutMove: 'دربارهٔ {coup} ·',
   },
 
   appariement: {
@@ -397,6 +410,18 @@ export const fa: Traduction = {
     allUpToDate: 'همه‌چیز انجام شده',
     allUpToDateDetail: 'چالش حل شده و بازی‌ای منتظر نیست. لذت بازی کردن می‌ماند.',
     playAGame: 'یک بازی انجام بده',
+  },
+
+  local: {
+    flipBoard: 'چرخاندن صفحه',
+    undoLast: 'واگرد آخرین حرکت',
+    gameOver: 'پایان بازی',
+    boardTurning: 'حرکت انجام شد: صفحه می‌چرخد…',
+    turnTo: 'نوبت: {couleur}',
+    toMove: 'نوبت اوست',
+    autoFlip: 'چرخش خودکار',
+    autoFlipHint:
+      'صفحه پس از هر حرکت می‌چرخد تا هر کس آن را از سوی خود ببیند. یک ثانیه می‌ماند تا حرکت دیده شود. وقتی گوشی میان شماست به کار می‌آید.',
   },
 
   myGames: {
@@ -593,6 +618,7 @@ export const fa: Traduction = {
     chapters: 'فصل‌ها',
     start: 'شروع',
     resume: 'ادامه',
+    nextLesson: 'درس بعد',
     correct: 'درست است!',
     levels: {
       beginner: 'مبتدی',
@@ -716,6 +742,7 @@ export const fa: Traduction = {
   },
 
   principles: {
+    opening: 'گشایش',
     allPhases: 'همه',
   },
 
@@ -727,9 +754,11 @@ export const fa: Traduction = {
 
   listen: {
     title: 'شنیدن برنامه',
+    nextLesson: 'درس بعد',
   },
 
   puzzles: {
+    solutionSpoken: 'پاسخ {coup} است',
     title: 'معماها',
     streakChip: '{n} پیاپی',
     whiteToPlay: 'نوبت سفید',
@@ -739,18 +768,31 @@ export const fa: Traduction = {
     themes: 'موضوع‌ها',
     streak: 'پیاپی',
     loadFailed: 'بارگذاری معما ممکن نشد.',
+    unusable: 'این معما به کار نمی‌آید',
+    unusableHint: 'وضعیت این معما با پاسخش نمی‌خواند. بعدی درست خواهد بود.',
     noneAvailable: 'معمایی موجود نیست',
+    emptyBase: 'معماها به‌زودی برمی‌گردند. کمی بعد تلاش کن.',
     serviceDown: 'سرویس معماها در دسترس نیست.',
+    spokenWhite: 'نوبت سفید است. بهترین حرکت را پیدا کن.',
+    spokenBlack: 'نوبت سیاه است. بهترین حرکت را پیدا کن.',
     onlyOne: 'بهترین حرکت را پیدا کن. فقط یکی هست.',
+    findBest: '— بهترین حرکت را پیدا کن',
     notIt: 'این نیست. یک بار دیگر امتحان کن.',
     solutionIs: 'پاسخ:',
     dailyDone: 'چالش امروز انجام شد!',
     dailyAlreadyDone: 'امروز انجام شده',
+    dailyOnlyOne: 'تنها یک وضعیت',
     timedRun: 'مسابقه با زمان',
     solvedTitle: 'حل شد!',
+    solvedDaily: 'این وضعیت روز بود، برای همهٔ هم‌سطح‌های تو یکسان. بعدی نیمه‌شب می‌رسد.',
     solvedFirstTry: 'در نخستین تلاش. دقیقاً همین را باید می‌دیدی.',
+    solvedAfterTries: 'آفرین. یکی دیگر با همین موضوع حل کن تا الگو جا بیفتد.',
     failedTitle: 'از دست رفت',
     shouldHavePlayed: 'حرکت درست این بود:',
+    replayRevealed:
+      'وضعیت را دوباره بازی کن: با انجام خود حرکت است که الگو را در یک نگاه می‌شناسی.',
+    replayOrReveal:
+      'وضعیت را دوباره بازی کن، یا اگر گیر کردی پاسخ را بخواه: با انجام خود حرکت است که الگو را می‌شناسی.',
     whatToSee: 'آنچه باید دیده می‌شد',
     puzzleRating: 'امتیاز معما: {cote}',
     skip: 'رد کردن',
@@ -758,12 +800,34 @@ export const fa: Traduction = {
     myQuests: 'مأموریت‌های من',
     leaveDaily: 'معماهای دیگر',
     seeCategory: 'نمایش دسته',
+    accountHint: 'حساب بساز تا امتیاز معماهایت را دنبال کنی و وضعیت‌های تکراری نبینی.',
+    themeNames: {
+      all: 'همه',
+      fork: 'چنگال',
+      pin: 'آچمز',
+      skewer: 'سیخ',
+      discoveredAttack: 'حملهٔ برخاست',
+      hangingPiece: 'مهرهٔ بی‌دفاع',
+      mateIn1: 'مات در ۱',
+      mateIn2: 'مات در ۲',
+      backRankMate: 'مات ردیف آخر',
+      sacrifice: 'قربانی',
+      promotion: 'ارتقا',
+      zugzwang: 'تسوگتسوانگ',
+      trappedPiece: 'مهرهٔ گرفتار',
+      quietMove: 'حرکت آرام',
+    },
     dailyPuzzle: 'معمای روز',
   },
 
   session: {
     title: 'بازی تمرینی',
+    beforeStarting: 'پیش از آغاز',
     commentEachMove: 'توضیح هر حرکت',
+  },
+
+  coach: {
+    opening: 'گشایش',
   },
 
   revoir: {
@@ -774,7 +838,11 @@ export const fa: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} خطا از {max}',
+    errorsOfOne: '{n} خطا از {max}',
     title: 'مسابقه با زمان',
+    whiteToPlay: 'نوبت سفید: زود حرکت را پیدا کن.',
+    blackToPlay: 'نوبت سیاه: زود حرکت را پیدا کن.',
     hint: 'معما پشت معما، هر بار سخت‌تر. سه اشتباه و تمام.',
     threeMinutes: '۳ دقیقه',
     threeMinutesHint: 'پرتنش‌ترین حالت. دیگر حساب نمی‌کنی، تشخیص می‌دهی.',
@@ -788,6 +856,10 @@ export const fa: Traduction = {
       'معماها یافتن را می‌آموزند و این مسابقه بازشناختن را. در بازی‌های سریع همین بیش از همه کم است.',
     backToPuzzles: 'بازگشت به معماها',
     solvedCount: 'معمای حل‌شده',
+    solvedOne: 'معما حل شد',
+    recordIs: 'رکورد تو:',
+    puzzlesWord: 'معما.',
+    solvedWord: 'حل‌شده',
     newRecord: 'رکورد تازه',
     recordStays: 'رکوردت همچنان {n} است.',
     playAgain: 'بازی دوباره',
@@ -797,19 +869,40 @@ export const fa: Traduction = {
 
   correspondence: {
     daysLeft: '{n} روز مانده',
+    dayLeftOne: '{n} روز مانده',
     title: 'مکاتبه‌ای',
     hint: 'هر وقت توانستی یک حرکت. کسی پشت صفحه منتظر نیست.',
     needsAccount: 'شطرنج مکاتبه‌ای به حساب نیاز دارد',
+    needsAccountHint: 'بازی چند‌هفته‌ای باید هر بار تو را بازیابد.',
+    moveRefused: 'حرکت رد شد.',
     noGame: 'بازی‌ای نیست. با یکی از مخاطبانت آغاز کن.',
     newGame: 'بازی جدید',
+    newGameHint: 'از صفحهٔ بازی، با گزینش زمان به روز آغاز می‌شود.',
     playSomeone: 'بازی با کسی',
     yourTurnIn: 'نوبت توست: {temps}',
     waiting: 'در انتظار',
+    finished: 'پایان یافت · {resultat}',
+    yourTurnShort: 'نوبت تو · {temps}',
+    waitingShort: 'در انتظار',
     overdue: 'مهلت گذشته',
     hoursLeft: '{n} ساعت مانده',
     resignConfirm: 'در این بازی تسلیم می‌شوی؟',
+    pickAGame: 'یک بازی از فهرست برگزین، یا با کسی از دوستانت تازه آغاز کن.',
     versus: 'حریف: {nom}',
+    youPlayDay: '· رنگ تو: {couleur} · روز برای هر حرکت: {n}',
+    youPlayDays: '· رنگ تو: {couleur} · روز برای هر حرکت: {n}',
     gameOver: 'بازی پایان یافت: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'حرکتی ثبت نشده.',
+    noMoveHint: 'صفحهٔ الکترونیکی وصل کن تا بازی خودش نوشته شود.',
+    intro:
+      'دستگاه را میان دو بازیکن بگذار. هر کس پس از حرکت سوی خود را لمس می‌کند، مانند ساعت مکانیکی. با صفحهٔ الکترونیکی به چیزی دست نمی‌زنی: حرکت را می‌بیند، ساعت را عوض می‌کند و بازی را می‌نویسد.',
+    start: 'آغاز: نوبت سفید',
+    startHint: 'نخستین لمس ساعت سفید را بدون کم کردن زمان به کار می‌اندازد.',
+    analyse: 'تحلیل بازی',
+    asSeenByBoard: 'بازی، آن‌گونه که صفحه دید',
   },
 
   savedAnalyses: {
@@ -1299,11 +1392,39 @@ export const fa: Traduction = {
   },
 
   lesson: {
+    stepOf: 'گام ⁦{n} / {total}⁩',
+    wrongMove: 'این حرکت مورد انتظار نیست. دوباره تلاش کن.',
+    cannotShow: 'حرکت را اینجا نمی‌توان نشان داد.',
+    notFound: 'درس پیدا نشد',
+    notFoundHint: 'این درس وجود ندارد یا نامش عوض شده.',
+    backToCurriculum: 'بازگشت به برنامه',
+    yourTurn: 'نوبت توست.',
     coach: 'مربی',
     muteCoach: 'بی‌صدا کردن مربی',
     unmuteCoach: 'روشن کردن صدای مربی',
+    replay: 'دوباره بشنو',
     previous: 'قبلی',
+    nextLesson: 'درس بعد',
+    replayStep: 'تکرار این گام',
+    trapBrief: 'پیش از آغاز',
+    trapOpening: 'گشایش',
+    trapSide: 'رنگ تو',
+    trapSideWhite: 'با سفید بازی می‌کنی',
+    trapSideBlack: 'با سیاه بازی می‌کنی',
+    trapRisk: 'اگر حریف فریب نخورد',
+    trapTheme: 'الگو',
+    trapLength: '{minutes} دقیقه · {steps} گام',
+    trapDiscover: 'آشنایی',
+    trapDiscoverHint: 'مربی هر حرکت را توضیح می‌دهد',
     trapResume: 'ادامه',
+    trapResumeHint: 'در گام {n} هستی',
+    trapRevise: 'مرور',
+    trapReviseHint: 'شاخه را بدون کمک بازی کن',
+    trapVerified: 'شاخه حرکت به حرکت بررسی شده',
+    trapBackToBrief: 'بازگشت به شرح',
+    revisionBadge: 'مرور',
+    revisionSilent: 'مربی خاموش است. شاخه را از حفظ بازی کن.',
+    revisionWatch: 'ببین: این حرکت خودش انجام می‌شود.',
   },
 
   lessonExtra: {
@@ -1312,8 +1433,34 @@ export const fa: Traduction = {
 
   draw: {
     title: 'قرعه‌کشی',
+    intro:
+      'رنگ‌های یک بازی، جفت‌های یک دور، ترتیب. قرعه‌ای که همه می‌بینند و کسی به آن اعتراض نمی‌کند.',
+    what: 'قرعه برای چه',
+    colours: 'رنگ‌ها',
+    pairs: 'جفت‌ها',
+    firstPlayer: 'بازیکن نخست',
+    secondPlayer: 'بازیکن دوم',
+    player1: 'بازیکن ۱',
+    player2: 'بازیکن ۲',
+    drawAgain: 'قرعهٔ دوباره',
     white: 'سفید',
     black: 'سیاه',
+    hasColour: 'رنگ: {couleur}',
+    playersCount: '{n} بازیکن',
+    onePlayer: '{n} بازیکن',
+    table: 'میز {n}',
+    sitsOut: 'این دور استراحت دارد.',
+    drawOrder: 'قرعهٔ ترتیب',
+    order: 'ترتیب',
+    drawColours: 'قرعهٔ رنگ‌ها',
+    result: 'نتیجهٔ قرعه',
+    playersOnePerLine: 'بازیکنان، هر کدام در یک خط',
+    noName: 'هنوز نامی نیست.',
+    oddNumber: '— شمار فرد: یکی استراحت می‌کند.',
+    redoPairs: 'چیدن دوبارهٔ جفت‌ها',
+    makePairs: 'چیدن جفت‌ها',
+    tables: 'میزها',
+    reshuffle: 'بُر زدن دوباره',
   },
 
   arena: {
@@ -1381,14 +1528,31 @@ export const fa: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'جای خالی',
+    versusWord: 'با',
     yourFriend: 'دوست تو',
     join: 'پیوستن',
+    spectators: 'تماشاگران: {n}',
+    spectatorsOne: 'تماشاگران: {n}',
+    secondsAgo: '{n} ثانیه پیش',
+    minutesAgo: '{n} دقیقه پیش',
     intro: 'بازی‌های در جریان، بازی‌های در جست‌وجوی حریف و بازی دوستانت با رایانه.',
+    backToLiveOne: 'بازگشت به زنده: {n} حرکت عقب',
+    backToLiveMany: 'بازگشت به زنده: {n} حرکت عقب',
+    noEval: 'هنگام بازی ارزیابی نشان داده نمی‌شود: {raison} مرور در پایان می‌آید.',
+    noEvalReason: 'می‌شد حرکت را از راه گفتگو رساند.',
     serverDown: 'سرور بازی در دسترس نیست',
+    serverDownHint: 'نمی‌توان دانست چه کسی بازی می‌کند. ببین سرور بازی‌ها روشن است یا نه.',
     noFriendPlaying: 'اکنون هیچ‌یک از دوستانت بازی نمی‌کند',
+    noFriendPlayingHint:
+      'همین که دوستی بازی آغاز کند اینجا پیدا می‌شود و حرکت به حرکت دنبالش می‌کنی.',
     seeAllGames: 'دیدن همهٔ بازی‌ها',
     nobodyPlaying: 'اکنون کسی بازی نمی‌کند',
+    nobodyPlayingHint: 'بازی‌های آغازشده اینجا پیدا می‌شوند و حرکت به حرکت دنبالشان می‌کنی.',
+    freeSeat: ' · یک جای خالی',
     rated: ' · رتبه‌ای',
+    notPlaying: '{pseudo} اکنون بازی نمی‌کند',
+    youAreWatching: 'تماشای بازیِ',
     seeWhoPlays: 'ببین چه کسی بازی می‌کند',
   },
 
@@ -1458,6 +1622,34 @@ export const fa: Traduction = {
   api: {
     passwordTooShort: 'گذرواژه خیلی کوتاه است (دست‌کم 8 نویسه).',
     illegalMove: 'حرکت غیرمجاز.',
+    noPuzzle: 'معماها به‌زودی برمی‌گردند. کمی بعد تلاش کن.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'مهرهٔ بی‌دفاع',
+    },
+    fork: {
+      name: 'چنگال',
+    },
+    pin: {
+      name: 'آچمز',
+    },
+    skewer: {
+      name: 'سیخ',
+    },
+    backRankMate: {
+      name: 'مات ردیف آخر',
+    },
+    sacrifice: {
+      name: 'قربانی',
+    },
+    promotion: {
+      name: 'ارتقا',
+    },
+    zugzwang: {
+      name: 'تسوگتسوانگ',
+    },
   },
 
   niveaux: {
@@ -1470,6 +1662,14 @@ export const fa: Traduction = {
   arbitrage: {
     paceRapid: 'سریع',
     paceBlitz: 'برق‌آسا',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'مهرهٔ گرفتار',
+      },
+    },
   },
 
   meta: {
@@ -1508,6 +1708,7 @@ export const fa: Traduction = {
     tournaments: 'مسابقات',
     computerTournament: 'مسابقات با رایانه',
     vision: 'دید صفحه',
+    lessonNotFound: 'درس پیدا نشد',
   },
 
   bits: {
@@ -1594,6 +1795,7 @@ export const fa: Traduction = {
     statusResign: 'تسلیم',
     statusTimeout: 'پایان زمان',
     statusStalemate: 'پات',
+    filterAll: 'همه',
     filterOnline: 'آنلاین',
     online: 'آنلاین',
     gamesCount: '{n} بازی',

@@ -275,14 +275,22 @@ export const vi: Traduction = {
   live: {
     errors: {
       tooFast: 'Quá nhiều thao tác cùng lúc. Hãy chờ một chút.',
+      missingSlug: 'Thiếu mã ván cờ.',
       linkUsed: 'Liên kết này thuộc về ván đã kết thúc. Hãy tạo ván mới.',
+      serverFull: 'Máy chủ đã chứa tối đa số ván. Hãy thử lại sau giây lát.',
+      tooManyRooms: 'Bạn đang mở quá nhiều ván. Hãy kết thúc một ván trước khi tạo ván mới.',
+      notAPlayer: 'Bạn không phải người chơi trong ván này.',
+      notPlaying: 'Ván cờ không diễn ra.',
       notYourTurn: 'Chưa đến lượt bạn.',
       flagged: 'Hết giờ.',
       illegal: 'Nước đi không hợp lệ.',
       unknown: 'Máy chủ đã từ chối yêu cầu.',
     },
     connecting: 'Đang kết nối với ván cờ…',
+    gameLabel: 'Ván {slug}',
     serverDown: 'Không kết nối được máy chủ',
+    serverDownHint:
+      'Dịch vụ trực tiếp không trả lời. Trong lúc đó hãy đấu với máy: mọi thứ chạy ngay trong trình duyệt.',
     reconnecting:
       'Mất kết nối, đang kết nối lại. Chỗ của bạn vẫn được giữ: bạn chỉ thua nếu đối thủ đang chờ, và không trước nửa thời gian.',
     waitingPlayer: 'Đang chờ…',
@@ -299,7 +307,10 @@ export const vi: Traduction = {
     drawOffered: 'Đối thủ đề nghị hòa.',
     drawOfferedHint: 'Chấp nhận hoặc từ chối bên dưới.',
     chat: 'Trò chuyện',
+    chatDialog: 'Trò chuyện trong ván',
+    chatClose: 'Đóng trò chuyện',
     chatEmpty: 'Hãy chào đối thủ của bạn.',
+    messageActions: 'Báo cáo hoặc chặn {nom}',
     report: 'Báo cáo',
     reported: 'Đã báo cáo',
     block: 'Chặn {nom}',
@@ -309,11 +320,13 @@ export const vi: Traduction = {
     blockedLine: 'Bạn đã chặn {nom}: tin nhắn đã bị ẩn.',
     unblock: 'Bỏ chặn',
     chatPlaceholder: 'Tin nhắn…',
+    chatAria: 'Tin nhắn trò chuyện',
     chatSend: 'Gửi',
     waitingOpponent: 'Đang chờ đối thủ…',
     waitingOpponentHint: 'Chia sẻ địa chỉ trang này. Ván cờ bắt đầu ngay khi đối thủ đến.',
     copyLink: 'Sao chép liên kết',
     coachPanel: 'Huấn luyện viên',
+    aboutMove: 'Về nước {coup} ·',
   },
 
   appariement: {
@@ -401,6 +414,18 @@ export const vi: Traduction = {
     allUpToDate: 'Mọi thứ đã xong',
     allUpToDateDetail: 'Thử thách đã giải, không ván nào chờ. Chỉ còn niềm vui chơi cờ.',
     playAGame: 'Chơi một ván',
+  },
+
+  local: {
+    flipBoard: 'Xoay bàn cờ',
+    undoLast: 'Hoàn lại nước cuối',
+    gameOver: 'Ván cờ kết thúc',
+    boardTurning: 'Đã đi: bàn cờ đang xoay…',
+    turnTo: 'Lượt: {couleur}',
+    toMove: 'Đến lượt',
+    autoFlip: 'Tự động xoay',
+    autoFlipHint:
+      'Bàn cờ xoay sau mỗi nước để mỗi người nhìn từ phía mình. Nó chờ một giây để kịp thấy nước vừa đi. Tiện khi điện thoại đặt giữa hai người.',
   },
 
   myGames: {
@@ -597,6 +622,7 @@ export const vi: Traduction = {
     chapters: 'Chương',
     start: 'Bắt đầu',
     resume: 'Tiếp tục',
+    nextLesson: 'Bài tiếp theo',
     correct: 'Đúng rồi!',
     levels: {
       beginner: 'Mới chơi',
@@ -722,6 +748,7 @@ export const vi: Traduction = {
   },
 
   principles: {
+    opening: 'Khai cuộc',
     allPhases: 'Tất cả',
   },
 
@@ -733,9 +760,11 @@ export const vi: Traduction = {
 
   listen: {
     title: 'Nghe chương trình học',
+    nextLesson: 'Bài tiếp theo',
   },
 
   puzzles: {
+    solutionSpoken: 'Đáp án là {coup}',
     title: 'Câu đố',
     streakChip: 'chuỗi {n}',
     whiteToPlay: 'Trắng đi',
@@ -745,18 +774,32 @@ export const vi: Traduction = {
     themes: 'Chủ đề',
     streak: 'Chuỗi',
     loadFailed: 'Không thể tải câu đố.',
+    unusable: 'Câu đố này không dùng được',
+    unusableHint: 'Thế cờ của câu đố không khớp với đáp án. Câu tiếp theo sẽ ổn.',
     noneAvailable: 'Không có câu đố nào',
+    emptyBase: 'Câu đố sẽ sớm trở lại. Hãy thử lại sau giây lát.',
     serviceDown: 'Không kết nối được dịch vụ câu đố.',
+    spokenWhite: 'Trắng đi. Hãy tìm nước hay nhất.',
+    spokenBlack: 'Đen đi. Hãy tìm nước hay nhất.',
     onlyOne: 'Tìm nước đi tốt nhất. Chỉ có một.',
+    findBest: '— tìm nước hay nhất',
     notIt: 'Không phải nước đó. Thử lại lần nữa.',
     solutionIs: 'Lời giải:',
     dailyDone: 'Hoàn thành thử thách hôm nay!',
     dailyAlreadyDone: 'hôm nay đã làm',
+    dailyOnlyOne: 'chỉ một thế cờ',
     timedRun: 'Chạy đua thời gian',
     solvedTitle: 'Đã giải!',
+    solvedDaily:
+      'Đó là thế cờ hôm nay, giống nhau với mọi người cùng trình độ. Thế tiếp theo đến lúc nửa đêm.',
     solvedFirstTry: 'Đúng ngay lần đầu. Đó chính là điều cần thấy.',
+    solvedAfterTries: 'Hay lắm. Giải thêm một câu cùng chủ đề để nhớ mô típ.',
     failedTitle: 'Trượt',
     shouldHavePlayed: 'Nước đúng là',
+    replayRevealed:
+      'Hãy chơi lại thế cờ: tự tay đi nước đó, bạn sẽ dần nhận ra mô típ ngay từ cái nhìn đầu tiên.',
+    replayOrReveal:
+      'Hãy chơi lại thế cờ, hoặc xem đáp án nếu bí: tự tay đi nước đó, bạn sẽ dần nhận ra mô típ.',
     whatToSee: 'Điều cần nhìn ra',
     puzzleRating: 'Điểm câu đố: {cote}',
     skip: 'Bỏ qua',
@@ -764,12 +807,34 @@ export const vi: Traduction = {
     myQuests: 'Nhiệm vụ của tôi',
     leaveDaily: 'Câu đố khác',
     seeCategory: 'Hiện chủ đề',
+    accountHint: 'Tạo tài khoản để theo dõi điểm câu đố và không gặp lại thế cờ cũ.',
+    themeNames: {
+      all: 'Tất cả',
+      fork: 'Đòn đôi',
+      pin: 'Ghim',
+      skewer: 'Xiên',
+      discoveredAttack: 'Tấn công mở',
+      hangingPiece: 'Quân treo',
+      mateIn1: 'Chiếu hết 1 nước',
+      mateIn2: 'Chiếu hết 2 nước',
+      backRankMate: 'Chiếu hết hàng cuối',
+      sacrifice: 'Thí quân',
+      promotion: 'Phong cấp',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Quân bị bẫy',
+      quietMove: 'Nước đi êm',
+    },
     dailyPuzzle: 'Câu đố trong ngày',
   },
 
   session: {
     title: 'Ván luyện tập',
+    beforeStarting: 'Trước khi bắt đầu',
     commentEachMove: 'Bình luận từng nước đi',
+  },
+
+  coach: {
+    opening: 'Khai cuộc',
   },
 
   revoir: {
@@ -780,7 +845,11 @@ export const vi: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} lỗi trên {max}',
+    errorsOfOne: '{n} lỗi trên {max}',
     title: 'Chạy đua thời gian',
+    whiteToPlay: 'Trắng đi: tìm nước, nhanh lên.',
+    blackToPlay: 'Đen đi: tìm nước, nhanh lên.',
     hint: 'Hết câu này đến câu khác, càng lúc càng khó. Sai ba lần là hết.',
     threeMinutes: '3 phút',
     threeMinutesHint: 'Căng nhất. Bạn thôi tính toán và bắt đầu nhận ra.',
@@ -794,6 +863,10 @@ export const vi: Traduction = {
       'Câu đố dạy bạn tìm ra; vòng này dạy bạn nhận ra. Đó là điều thiếu nhất trong cờ nhanh.',
     backToPuzzles: 'Quay lại câu đố',
     solvedCount: 'câu đố đã giải',
+    solvedOne: 'câu đố đã giải',
+    recordIs: 'Kỷ lục của bạn:',
+    puzzlesWord: 'câu đố.',
+    solvedWord: 'đã giải',
     newRecord: 'Kỷ lục mới',
     recordStays: 'Kỷ lục của bạn vẫn là {n}.',
     playAgain: 'Chơi lại',
@@ -803,19 +876,40 @@ export const vi: Traduction = {
 
   correspondence: {
     daysLeft: 'còn {n} ngày',
+    dayLeftOne: 'còn {n} ngày',
     title: 'Cờ thư',
     hint: 'Đi một nước khi bạn rảnh. Không ai chờ trước màn hình.',
     needsAccount: 'Cờ thư cần có tài khoản',
+    needsAccountHint: 'Ván cờ kéo dài nhiều tuần cần nhận ra bạn ở mỗi lần quay lại.',
+    moveRefused: 'Nước đi bị từ chối.',
     noGame: 'Chưa có ván nào. Bắt đầu với ai đó trong danh bạ.',
     newGame: 'Ván mới',
+    newGameHint: 'Bắt đầu từ màn hình chơi bằng cách chọn thời gian tính theo ngày.',
     playSomeone: 'Chơi với ai đó',
     yourTurnIn: 'Lượt bạn: {temps}',
     waiting: 'Đang chờ',
+    finished: 'kết thúc · {resultat}',
+    yourTurnShort: 'lượt bạn · {temps}',
+    waitingShort: 'đang chờ',
     overdue: 'quá hạn',
     hoursLeft: 'còn {n} giờ',
     resignConfirm: 'Xin thua ván này?',
+    pickAGame: 'Chọn một ván bên trái, hoặc bắt đầu ván mới với người trong danh sách.',
     versus: 'đối thủ: {nom}',
+    youPlayDay: '· bạn cầm quân {couleur} · số ngày mỗi nước: {n}',
+    youPlayDays: '· bạn cầm quân {couleur} · số ngày mỗi nước: {n}',
     gameOver: 'Ván cờ kết thúc: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Chưa ghi nước nào.',
+    noMoveHint: 'Kết nối bàn cờ điện tử để ván cờ tự ghi lại.',
+    intro:
+      'Đặt thiết bị giữa hai người chơi. Mỗi người chạm phía của mình sau khi đi, như đồng hồ cơ. Có bàn cờ điện tử thì không cần chạm gì: nó thấy nước đi, đổi đồng hồ và ghi ván cờ.',
+    start: 'Bắt đầu: trắng đi',
+    startHint: 'Lần chạm đầu tiên khởi động đồng hồ bên trắng mà không trừ thời gian.',
+    analyse: 'Phân tích ván cờ',
+    asSeenByBoard: 'Ván cờ theo bàn cờ ghi nhận',
   },
 
   savedAnalyses: {
@@ -1308,11 +1402,39 @@ export const vi: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Bước {n} / {total}',
+    wrongMove: 'Đó không phải nước mong đợi. Hãy thử lại.',
+    cannotShow: 'Không thể hiện nước đi ở đây.',
+    notFound: 'Không tìm thấy bài học',
+    notFoundHint: 'Bài học này không tồn tại hoặc đã đổi tên.',
+    backToCurriculum: 'Về chương trình',
+    yourTurn: 'Đến lượt bạn.',
     coach: 'Huấn luyện viên',
     muteCoach: 'Tắt tiếng huấn luyện viên',
     unmuteCoach: 'Bật giọng huấn luyện viên',
+    replay: 'Nghe lại',
     previous: 'Trước',
+    nextLesson: 'Bài tiếp theo',
+    replayStep: 'Làm lại bước này',
+    trapBrief: 'Trước khi bắt đầu',
+    trapOpening: 'Khai cuộc',
+    trapSide: 'Bạn chơi',
+    trapSideWhite: 'Bạn cầm quân trắng',
+    trapSideBlack: 'Bạn cầm quân đen',
+    trapRisk: 'Nếu đối thủ không mắc bẫy',
+    trapTheme: 'Mô típ',
+    trapLength: '{minutes} phút · {steps} bước',
+    trapDiscover: 'Tìm hiểu',
+    trapDiscoverHint: 'huấn luyện viên giải thích từng nước',
     trapResume: 'Tiếp tục',
+    trapResumeHint: 'bạn đang ở bước {n}',
+    trapRevise: 'Ôn tập',
+    trapReviseHint: 'đi lại phương án không trợ giúp',
+    trapVerified: 'Phương án đã kiểm tra từng nước',
+    trapBackToBrief: 'Về phần giới thiệu',
+    revisionBadge: 'Ôn tập',
+    revisionSilent: 'Huấn luyện viên im lặng. Hãy đi phương án theo trí nhớ.',
+    revisionWatch: 'Hãy xem: nước này tự đi.',
   },
 
   lessonExtra: {
@@ -1321,8 +1443,34 @@ export const vi: Traduction = {
 
   draw: {
     title: 'Bốc thăm',
+    intro:
+      'Màu quân của ván, cặp đấu của vòng, thứ tự. Một lượt bốc thăm ai cũng thấy và không ai tranh cãi.',
+    what: 'Bốc thăm gì',
+    colours: 'Màu quân',
+    pairs: 'Cặp đấu',
+    firstPlayer: 'Người chơi thứ nhất',
+    secondPlayer: 'Người chơi thứ hai',
+    player1: 'Người chơi 1',
+    player2: 'Người chơi 2',
+    drawAgain: 'Bốc lại',
     white: 'Trắng',
     black: 'Đen',
+    hasColour: 'cầm quân {couleur}',
+    playersCount: '{n} người chơi',
+    onePlayer: '{n} người chơi',
+    table: 'Bàn {n}',
+    sitsOut: 'nghỉ vòng này.',
+    drawOrder: 'Bốc thứ tự',
+    order: 'Thứ tự',
+    drawColours: 'Bốc màu quân',
+    result: 'Kết quả bốc thăm',
+    playersOnePerLine: 'Người chơi, mỗi người một dòng',
+    noName: 'Chưa có tên nào.',
+    oddNumber: '— số lẻ: sẽ có một người nghỉ.',
+    redoPairs: 'Xếp lại cặp',
+    makePairs: 'Xếp cặp',
+    tables: 'Các bàn',
+    reshuffle: 'Trộn lại',
   },
 
   arena: {
@@ -1390,14 +1538,31 @@ export const vi: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'chỗ trống',
+    versusWord: 'đấu với',
     yourFriend: 'bạn của bạn',
     join: 'tham gia',
+    spectators: '{n} người xem',
+    spectatorsOne: '{n} người xem',
+    secondsAgo: '{n} giây trước',
+    minutesAgo: '{n} phút trước',
     intro: 'Các ván đang diễn ra, ván đang tìm đối thủ và ván bạn bè chơi với máy.',
+    backToLiveOne: 'Về trực tiếp: chậm {n} nước',
+    backToLiveMany: 'Về trực tiếp: chậm {n} nước',
+    noEval: 'Không hiện đánh giá khi ván đang diễn ra: {raison} Phần tổng kết sẽ có ở cuối.',
+    noEvalReason: 'nếu không, có thể mách nước qua trò chuyện.',
     serverDown: 'Không kết nối được máy chủ',
+    serverDownHint: 'Không biết được ai đang chơi. Hãy kiểm tra máy chủ ván cờ có chạy không.',
     noFriendPlaying: 'Hiện không có bạn nào đang chơi',
+    noFriendPlayingHint:
+      'Khi một người bạn bắt đầu ván, nó sẽ hiện ở đây và bạn có thể theo dõi từng nước.',
     seeAllGames: 'Xem mọi ván',
     nobodyPlaying: 'Hiện không có ai đang chơi',
+    nobodyPlayingHint: 'Các ván đã bắt đầu sẽ hiện ở đây và bạn có thể theo dõi từng nước.',
+    freeSeat: ' · còn chỗ trống',
     rated: ' · tính điểm',
+    notPlaying: '{pseudo} hiện không chơi',
+    youAreWatching: 'Bạn đang xem ván của',
     seeWhoPlays: 'Xem ai đang chơi',
   },
 
@@ -1467,6 +1632,34 @@ export const vi: Traduction = {
   api: {
     passwordTooShort: 'Mật khẩu quá ngắn (ít nhất 8 ký tự).',
     illegalMove: 'Nước đi không hợp lệ.',
+    noPuzzle: 'Câu đố sẽ sớm trở lại. Hãy thử lại sau giây lát.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Quân treo',
+    },
+    fork: {
+      name: 'Đòn đôi',
+    },
+    pin: {
+      name: 'Ghim',
+    },
+    skewer: {
+      name: 'Xiên',
+    },
+    backRankMate: {
+      name: 'Chiếu hết hàng cuối',
+    },
+    sacrifice: {
+      name: 'Thí quân',
+    },
+    promotion: {
+      name: 'Phong cấp',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   niveaux: {
@@ -1479,6 +1672,14 @@ export const vi: Traduction = {
   arbitrage: {
     paceRapid: 'Cờ nhanh',
     paceBlitz: 'Cờ chớp',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Quân bị bẫy',
+      },
+    },
   },
 
   meta: {
@@ -1517,6 +1718,7 @@ export const vi: Traduction = {
     tournaments: 'Giải đấu',
     computerTournament: 'Giải đấu với máy tính',
     vision: 'Nhìn bàn cờ',
+    lessonNotFound: 'Không tìm thấy bài học',
   },
 
   bits: {
@@ -1603,6 +1805,7 @@ export const vi: Traduction = {
     statusResign: 'Xin thua',
     statusTimeout: 'Hết giờ',
     statusStalemate: 'Hết nước đi',
+    filterAll: 'Tất cả',
     filterOnline: 'Trực tuyến',
     online: 'trực tuyến',
     gamesCount: '{n} ván',

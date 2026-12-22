@@ -312,14 +312,22 @@ export const es: Traduction = {
   live: {
     errors: {
       tooFast: 'Demasiadas acciones a la vez. Espera un momento.',
+      missingSlug: 'Falta el identificador de la partida.',
       linkUsed: 'Este enlace ya se usó en una partida terminada. Crea otra.',
+      serverFull: 'El servidor ya aloja todas las partidas que puede. Inténtalo en un momento.',
+      tooManyRooms: 'Ya tienes demasiadas partidas abiertas. Termina una antes de crear otra.',
+      notAPlayer: 'No participas en esta partida.',
+      notPlaying: 'La partida no está en curso.',
       notYourTurn: 'No es tu turno.',
       flagged: 'Se acabó el tiempo.',
       illegal: 'Jugada ilegal.',
       unknown: 'El servidor rechazó la petición.',
     },
     connecting: 'Conectando con la partida…',
+    gameLabel: 'Partida {slug}',
     serverDown: 'Servidor de juego inaccesible',
+    serverDownHint:
+      'El servicio en directo no responde. Mientras tanto, juega contra el ordenador: funciona entero en tu navegador.',
     reconnecting:
       'Conexión perdida, reconectando. Tu sitio está guardado: solo pierdes si tu rival espera, y nunca antes de la mitad del tiempo.',
     waitingPlayer: 'Esperando…',
@@ -336,7 +344,10 @@ export const es: Traduction = {
     drawOffered: 'Tu rival ofrece tablas.',
     drawOfferedHint: 'Acepta o rechaza abajo.',
     chat: 'Chat',
+    chatDialog: 'Chat de la partida',
+    chatClose: 'Cerrar el chat',
     chatEmpty: 'Saluda a tu rival.',
+    messageActions: 'Denunciar o bloquear a {nom}',
     report: 'Denunciar',
     reported: 'Denunciado',
     block: 'Bloquear a {nom}',
@@ -346,12 +357,14 @@ export const es: Traduction = {
     blockedLine: 'Has bloqueado a {nom}: sus mensajes están ocultos.',
     unblock: 'Desbloquear',
     chatPlaceholder: 'Mensaje…',
+    chatAria: 'Mensaje del chat',
     chatSend: 'Enviar',
     waitingOpponent: 'Esperando a tu rival…',
     waitingOpponentHint:
       'Comparte la dirección de esta página. La partida empieza en cuanto llegue.',
     copyLink: 'Copiar el enlace',
     coachPanel: 'El entrenador',
+    aboutMove: 'Sobre {coup} ·',
   },
 
   appariement: {
@@ -440,6 +453,18 @@ export const es: Traduction = {
     allUpToDate: 'Todo está al día',
     allUpToDateDetail: 'El reto está resuelto y ninguna partida espera. Queda el placer de jugar.',
     playAGame: 'Jugar una partida',
+  },
+
+  local: {
+    flipBoard: 'Girar el tablero',
+    undoLast: 'Deshacer la última jugada',
+    gameOver: 'Partida terminada',
+    boardTurning: 'Jugada hecha: el tablero gira…',
+    turnTo: 'Turno: {couleur}',
+    toMove: 'Le toca',
+    autoFlip: 'Giro automático',
+    autoFlipHint:
+      'El tablero gira tras cada jugada para que cada cual lo vea desde su lado. Espera un segundo, lo justo para ver la jugada. Práctico con un teléfono entre los dos.',
   },
 
   myGames: {
@@ -819,6 +844,7 @@ export const es: Traduction = {
   },
 
   principles: {
+    opening: 'Apertura',
     allPhases: 'Todo',
   },
 
@@ -835,6 +861,7 @@ export const es: Traduction = {
   },
 
   puzzles: {
+    solutionSpoken: 'La solución es {coup}',
     title: 'Problemas',
     streakChip: 'racha de {n}',
     subtitle: 'Seis millones de posiciones tácticas, ordenadas por tema y por nivel.',
@@ -852,18 +879,32 @@ export const es: Traduction = {
     allThemes: 'Todos los temas',
     streak: 'Racha',
     loadFailed: 'No se ha podido cargar un problema.',
+    unusable: 'Este puzle no sirve',
+    unusableHint: 'La posición de este puzle no coincide con su solución. El siguiente irá bien.',
     noneAvailable: 'No hay problemas disponibles',
+    emptyBase: 'Los puzles volverán pronto. Inténtalo de nuevo en un momento.',
     serviceDown: 'El servicio de puzles no responde.',
+    spokenWhite: 'Juegan blancas. Encuentra la mejor jugada.',
+    spokenBlack: 'Juegan negras. Encuentra la mejor jugada.',
     onlyOne: 'Encuentra la mejor jugada. Solo hay una.',
+    findBest: '— encuentra la mejor jugada',
     notIt: 'No es esa. Prueba otra vez.',
     solutionIs: 'Solución:',
     dailyDone: '¡Desafío del día superado!',
     dailyAlreadyDone: 'ya hecho hoy',
+    dailyOnlyOne: 'una sola posición',
     timedRun: 'Contrarreloj',
     solvedTitle: '¡Resuelto!',
+    solvedDaily:
+      'Era la posición del día, la misma para todos los de tu nivel. La siguiente llega a medianoche.',
     solvedFirstTry: 'A la primera. Es justo lo que había que ver.',
+    solvedAfterTries: 'Bien jugado. Haz otro del mismo tema para fijar el motivo.',
     failedTitle: 'Fallado',
     shouldHavePlayed: 'La jugada era',
+    replayRevealed:
+      'Vuelve a jugar la posición: haciendo tú la jugada acabarás reconociendo el motivo a simple vista.',
+    replayOrReveal:
+      'Vuelve a jugar la posición, o pide la solución si te atascas: haciendo tú la jugada acabarás reconociendo el motivo.',
     whatToSee: 'Lo que había que ver',
     puzzleRating: 'Puntuación en problemas: {cote}',
     skip: 'Saltar',
@@ -871,12 +912,34 @@ export const es: Traduction = {
     myQuests: 'Mis misiones',
     leaveDaily: 'Otros problemas',
     seeCategory: 'Mostrar la categoría',
+    accountHint: 'Crea una cuenta para seguir tu puntuación de puzles y no repetir posiciones.',
+    themeNames: {
+      all: 'Todos',
+      fork: 'Horquilla',
+      pin: 'Clavada',
+      skewer: 'Enfilada',
+      discoveredAttack: 'Ataque a la descubierta',
+      hangingPiece: 'Pieza colgada',
+      mateIn1: 'Mate en 1',
+      mateIn2: 'Mate en 2',
+      backRankMate: 'Mate del pasillo',
+      sacrifice: 'Sacrificio',
+      promotion: 'Promoción',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Pieza atrapada',
+      quietMove: 'Jugada tranquila',
+    },
     dailyPuzzle: 'Problema del día',
   },
 
   session: {
     title: 'Sesión de entrenamiento',
+    beforeStarting: 'Antes de empezar',
     commentEachMove: 'Comentar cada jugada',
+  },
+
+  coach: {
+    opening: 'Apertura',
   },
 
   revoir: {
@@ -887,7 +950,11 @@ export const es: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} errores de {max}',
+    errorsOfOne: '{n} errores de {max}',
     title: 'Contrarreloj',
+    whiteToPlay: 'Juegan blancas: encuentra la jugada, rápido.',
+    blackToPlay: 'Juegan negras: encuentra la jugada, rápido.',
     hint: 'Un problema tras otro, cada vez más difíciles. Con tres errores se acaba.',
     threeMinutes: '3 minutos',
     threeMinutesHint: 'La más intensa. Dejas de calcular y empiezas a reconocer.',
@@ -901,6 +968,10 @@ export const es: Traduction = {
       'Los puzles enseñan a encontrar; este enseña a reconocer. Es lo que más falta en las partidas rápidas.',
     backToPuzzles: 'Volver a los problemas',
     solvedCount: 'puzles resueltos',
+    solvedOne: 'puzle resuelto',
+    recordIs: 'Tu récord:',
+    puzzlesWord: 'puzles.',
+    solvedWord: 'resueltos',
     newRecord: 'Nuevo récord',
     recordStays: 'Tu récord sigue en {n}.',
     playAgain: 'Jugar otra vez',
@@ -910,19 +981,40 @@ export const es: Traduction = {
 
   correspondence: {
     daysLeft: 'quedan {n} días',
+    dayLeftOne: '{n} día restante',
     title: 'Correspondencia',
     hint: 'Una jugada cuando puedas. Nadie espera delante de una pantalla.',
     needsAccount: 'La correspondencia requiere una cuenta',
+    needsAccountHint: 'Una partida que dura semanas tiene que reencontrarte de una sesión a otra.',
+    moveRefused: 'Jugada rechazada.',
     noGame: 'Ninguna partida. Empieza una con alguien de tu agenda.',
     newGame: 'Nueva partida',
+    newGameHint: 'Se empieza desde la pantalla de juego, eligiendo un ritmo en días.',
     playSomeone: 'Jugar contra alguien',
     yourTurnIn: 'Te toca: {temps}',
     waiting: 'En espera',
+    finished: 'terminada · {resultat}',
+    yourTurnShort: 'te toca · {temps}',
+    waitingShort: 'en espera',
     overdue: 'fuera de plazo',
     hoursLeft: 'quedan {n} h',
     resignConfirm: '¿Abandonar esta partida?',
+    pickAGame: 'Elige una partida a la izquierda, o empieza una con alguien de tu agenda.',
     versus: 'contra {nom}',
+    youPlayDay: '· juegas con {couleur} · días por jugada: {n}',
+    youPlayDays: '· juegas con {couleur} · días por jugada: {n}',
     gameOver: 'Partida terminada: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ninguna jugada registrada.',
+    noMoveHint: 'Conecta un tablero electrónico para que la partida se escriba sola.',
+    intro:
+      'Pon el dispositivo entre los dos jugadores. Cada cual toca su lado tras jugar, como en un reloj mecánico. Con un tablero electrónico no hay que tocar nada: ve la jugada, cambia el reloj y escribe la partida.',
+    start: 'Empezar: juegan blancas',
+    startHint: 'El primer toque pone en marcha el reloj de las blancas sin quitarle tiempo.',
+    analyse: 'Analizar la partida',
+    asSeenByBoard: 'La partida, vista por el tablero',
   },
 
   savedAnalyses: {
@@ -1447,12 +1539,39 @@ export const es: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Paso {n} / {total}',
+    wrongMove: 'No es la jugada esperada. Inténtalo otra vez.',
+    cannotShow: 'La jugada no se puede mostrar aquí.',
+    notFound: 'Lección no encontrada',
+    notFoundHint: 'Esta lección no existe o ha cambiado de nombre.',
+    backToCurriculum: 'Volver al programa',
+    yourTurn: 'Te toca.',
     coach: 'El entrenador',
     muteCoach: 'Silenciar al entrenador',
     unmuteCoach: 'Activar la voz del entrenador',
+    replay: 'Escuchar otra vez',
     previous: 'Anterior',
     nextLesson: 'Lección siguiente',
+    replayStep: 'Repetir este paso',
+    trapBrief: 'Antes de empezar',
+    trapOpening: 'Apertura',
+    trapSide: 'Juegas con',
+    trapSideWhite: 'Juegas con blancas',
+    trapSideBlack: 'Juegas con negras',
+    trapRisk: 'Si no pica',
+    trapTheme: 'Motivo',
+    trapLength: '{minutes} min · {steps} pasos',
+    trapDiscover: 'Descubrir',
+    trapDiscoverHint: 'el entrenador explica cada jugada',
     trapResume: 'Continuar',
+    trapResumeHint: 'vas por el paso {n}',
+    trapRevise: 'Repasar',
+    trapReviseHint: 'rejugar la línea sin ayuda',
+    trapVerified: 'Línea verificada jugada a jugada',
+    trapBackToBrief: 'Volver a la ficha',
+    revisionBadge: 'Repaso',
+    revisionSilent: 'El entrenador calla. Juega la línea de memoria.',
+    revisionWatch: 'Mira: esta jugada se hace sola.',
   },
 
   lessonExtra: {
@@ -1462,8 +1581,34 @@ export const es: Traduction = {
 
   draw: {
     title: 'Sorteo',
+    intro:
+      'Los colores de una partida, los emparejamientos de una ronda, el orden de paso. Un sorteo que todos ven y nadie discute.',
+    what: 'Qué sortear',
+    colours: 'Colores',
+    pairs: 'Emparejamientos',
+    firstPlayer: 'Primer jugador',
+    secondPlayer: 'Segundo jugador',
+    player1: 'Jugador 1',
+    player2: 'Jugador 2',
+    drawAgain: 'Sortear otra vez',
     white: 'Blancas',
     black: 'Negras',
+    hasColour: 'lleva {couleur}',
+    playersCount: 'jugadores: {n}',
+    onePlayer: 'jugadores: {n}',
+    table: 'Tablero {n}',
+    sitsOut: 'descansa esta ronda.',
+    drawOrder: 'Sortear el orden',
+    order: 'Orden de paso',
+    drawColours: 'Sortear los colores',
+    result: 'Resultado del sorteo',
+    playersOnePerLine: 'Los jugadores, uno por línea',
+    noName: 'Ningún nombre todavía.',
+    oddNumber: '— número impar: alguien descansará.',
+    redoPairs: 'Rehacer los emparejamientos',
+    makePairs: 'Hacer los emparejamientos',
+    tables: 'Los tableros',
+    reshuffle: 'Barajar de nuevo',
   },
 
   arena: {
@@ -1531,15 +1676,34 @@ export const es: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'asiento libre',
+    versusWord: 'contra',
     yourFriend: 'tu amigo',
     join: 'unirse',
+    spectators: 'espectadores: {n}',
+    spectatorsOne: 'espectadores: {n}',
+    secondsAgo: 'hace {n} s',
+    minutesAgo: 'hace {n} min',
     intro:
       'Las partidas en curso, las que buscan rival y lo que juegan tus amigos contra el ordenador.',
+    backToLiveOne: 'Volver al directo: {n} jugadas de retraso',
+    backToLiveMany: 'Volver al directo: {n} jugadas de retraso',
+    noEval:
+      'No se muestra evaluación mientras juega: {raison} El balance vendrá al final, en su lugar.',
+    noEvalReason: 'sería una forma de soplarle la jugada por el chat.',
     serverDown: 'Servidor de juego inaccesible',
+    serverDownHint:
+      'No hay forma de saber quién juega. Comprueba que el servidor de partidas funciona.',
     noFriendPlaying: 'Ninguno de tus amigos está jugando ahora',
+    noFriendPlayingHint:
+      'En cuanto alguien empiece una partida, aparecerá aquí y podrás seguirla jugada a jugada.',
     seeAllGames: 'Ver todas las partidas',
     nobodyPlaying: 'Nadie está jugando ahora',
+    nobodyPlayingHint: 'Las partidas empezadas aparecerán aquí y podrás seguirlas jugada a jugada.',
+    freeSeat: ' · un asiento libre',
     rated: ' · clasificatoria',
+    notPlaying: '{pseudo} no está jugando ahora',
+    youAreWatching: 'Estás viendo la partida de',
     seeWhoPlays: 'Ver quién está jugando',
   },
 
@@ -1611,6 +1775,34 @@ export const es: Traduction = {
   api: {
     passwordTooShort: 'Contraseña demasiado corta (8 caracteres como mínimo).',
     illegalMove: 'Jugada ilegal.',
+    noPuzzle: 'Los puzles volverán pronto. Inténtalo de nuevo en un momento.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Pieza colgada',
+    },
+    fork: {
+      name: 'Horquilla',
+    },
+    pin: {
+      name: 'Clavada',
+    },
+    skewer: {
+      name: 'Enfilada',
+    },
+    backRankMate: {
+      name: 'Mate del pasillo',
+    },
+    sacrifice: {
+      name: 'Sacrificio',
+    },
+    promotion: {
+      name: 'Promoción',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   qualites: {
@@ -1652,6 +1844,14 @@ export const es: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Pieza atrapada',
+      },
+    },
+  },
+
   meta: {
     androidApp: 'La aplicación Android',
     installDesktop: 'Instalar en el ordenador',
@@ -1688,6 +1888,7 @@ export const es: Traduction = {
     tournaments: 'Torneos',
     computerTournament: 'Torneo contra el ordenador',
     vision: 'Visión',
+    lessonNotFound: 'Lección no encontrada',
   },
 
   crash: {
@@ -1778,6 +1979,7 @@ export const es: Traduction = {
     statusResign: 'Abandono',
     statusTimeout: 'Tiempo agotado',
     statusStalemate: 'Ahogado',
+    filterAll: 'Todos',
     filterOnline: 'En línea',
     online: 'en línea',
     gamesCount: '{n} partidas',

@@ -277,14 +277,22 @@ export const fi: Traduction = {
   live: {
     errors: {
       tooFast: 'Liian monta toimintoa kerralla. Odota hetki.',
+      missingSlug: 'Pelin tunniste puuttuu.',
       linkUsed: 'Linkki kuuluu päättyneeseen peliin. Luo uusi.',
+      serverFull: 'Palvelimella on jo niin monta peliä kuin mahtuu. Yritä hetken päästä.',
+      tooManyRooms: 'Sinulla on liian monta avointa peliä. Päätä yksi ennen kuin luot uuden.',
+      notAPlayer: 'Et pelaa tässä pelissä.',
+      notPlaying: 'Peli ei ole käynnissä.',
       notYourTurn: 'Ei ole sinun vuorosi.',
       flagged: 'Aika loppui.',
       illegal: 'Sääntöjen vastainen siirto.',
       unknown: 'Palvelin hylkäsi pyynnön.',
     },
     connecting: 'Yhdistetään peliin…',
+    gameLabel: 'Peli {slug}',
     serverDown: 'Pelipalvelin ei vastaa',
+    serverDownHint:
+      'Suora palvelu ei vastaa. Pelaa sillä välin tietokonetta vastaan: se toimii kokonaan selaimessa.',
     reconnecting:
       'Yhteys katkesi, yhdistetään uudelleen. Paikkasi säilyy: häviät vain, jos vastustaja odottaa, eikä ennen kuin puolet ajasta on kulunut.',
     waitingPlayer: 'Odotetaan…',
@@ -301,7 +309,10 @@ export const fi: Traduction = {
     drawOffered: 'Vastustaja tarjoaa tasapeliä.',
     drawOfferedHint: 'Hyväksy tai hylkää alla.',
     chat: 'Keskustelu',
+    chatDialog: 'Pelin keskustelu',
+    chatClose: 'Sulje keskustelu',
     chatEmpty: 'Tervehdi vastustajaasi.',
+    messageActions: 'Ilmoita tai estä: {nom}',
     report: 'Ilmoita',
     reported: 'Ilmoitettu',
     block: 'Estä {nom}',
@@ -311,11 +322,13 @@ export const fi: Traduction = {
     blockedLine: 'Esto: {nom}. Viestit on piilotettu.',
     unblock: 'Poista esto',
     chatPlaceholder: 'Viesti…',
+    chatAria: 'Keskusteluviesti',
     chatSend: 'Lähetä',
     waitingOpponent: 'Odotetaan vastustajaa…',
     waitingOpponentHint: 'Jaa tämän sivun osoite. Peli alkaa heti, kun joku saapuu.',
     copyLink: 'Kopioi linkki',
     coachPanel: 'Valmentaja',
+    aboutMove: 'Siirrosta {coup} ·',
   },
 
   appariement: {
@@ -405,6 +418,18 @@ export const fi: Traduction = {
     allUpToDate: 'Kaikki on ajan tasalla',
     allUpToDateDetail: 'Haaste on ratkaistu, mikään peli ei odota. Jäljellä on pelaamisen ilo.',
     playAGame: 'Pelaa peli',
+  },
+
+  local: {
+    flipBoard: 'Käännä lauta',
+    undoLast: 'Peru viimeinen siirto',
+    gameOver: 'Peli päättyi',
+    boardTurning: 'Siirto tehty: lauta kääntyy…',
+    turnTo: 'Siirtovuoro: {couleur}',
+    toMove: 'Siirtovuorossa',
+    autoFlip: 'Automaattinen kääntö',
+    autoFlipHint:
+      'Lauta kääntyy joka siirron jälkeen, joten kumpikin näkee sen omalta puoleltaan. Se odottaa sekunnin, jotta siirto ehtii näkyä. Kätevä, kun puhelin on välissänne.',
   },
 
   myGames: {
@@ -602,6 +627,7 @@ export const fi: Traduction = {
     chapters: 'Luvut',
     start: 'Aloita',
     resume: 'Jatka',
+    nextLesson: 'Seuraava oppitunti',
     correct: 'Oikein!',
     levels: {
       beginner: 'Aloittelija',
@@ -727,6 +753,7 @@ export const fi: Traduction = {
   },
 
   principles: {
+    opening: 'Avaus',
     allPhases: 'Kaikki',
   },
 
@@ -738,9 +765,11 @@ export const fi: Traduction = {
 
   listen: {
     title: 'Kuuntele ohjelma',
+    nextLesson: 'Seuraava oppitunti',
   },
 
   puzzles: {
+    solutionSpoken: 'Ratkaisu on {coup}',
     title: 'Tehtävät',
     streakChip: '{n} putkeen',
     whiteToPlay: 'Valkean siirto',
@@ -750,18 +779,31 @@ export const fi: Traduction = {
     themes: 'Teemat',
     streak: 'Putki',
     loadFailed: 'Tehtävää ei voitu ladata.',
+    unusable: 'Tämä tehtävä ei kelpaa',
+    unusableHint: 'Tehtävän asema ei vastaa sen ratkaisua. Seuraava on kunnossa.',
     noneAvailable: 'Ei tehtäviä saatavilla',
+    emptyBase: 'Tehtävät palaavat pian. Yritä hetken päästä.',
     serviceDown: 'Tehtäväpalveluun ei saada yhteyttä.',
+    spokenWhite: 'Valkea siirtää. Etsi paras siirto.',
+    spokenBlack: 'Musta siirtää. Etsi paras siirto.',
     onlyOne: 'Etsi paras siirto. Niitä on vain yksi.',
+    findBest: '— etsi paras siirto',
     notIt: 'Ei se. Yritä vielä kerran.',
     solutionIs: 'Ratkaisu:',
     dailyDone: 'Päivän haaste tehty!',
     dailyAlreadyDone: 'tehty jo tänään',
+    dailyOnlyOne: 'vain yksi asema',
     timedRun: 'Aikaa vastaan',
     solvedTitle: 'Ratkaistu!',
+    solvedDaily: 'Se oli päivän asema, sama kaikille tasollasi. Seuraava tulee keskiyöllä.',
     solvedFirstTry: 'Ensimmäisellä yrityksellä. Juuri se piti nähdä.',
+    solvedAfterTries: 'Hyvin pelattu. Ratkaise toinen samasta teemasta, niin kuvio jää mieleen.',
     failedTitle: 'Ohi',
     shouldHavePlayed: 'Oikea siirto oli',
+    replayRevealed:
+      'Pelaa asema uudelleen: kun teet siirron itse, alat tunnistaa kuvion yhdellä silmäyksellä.',
+    replayOrReveal:
+      'Pelaa asema uudelleen tai pyydä ratkaisu, jos olet jumissa: kun teet siirron itse, alat tunnistaa kuvion.',
     whatToSee: 'Mitä piti nähdä',
     puzzleRating: 'Tehtäväluku: {cote}',
     skip: 'Ohita',
@@ -769,12 +811,34 @@ export const fi: Traduction = {
     myQuests: 'Omat tehtäväni',
     leaveDaily: 'Muita tehtäviä',
     seeCategory: 'Näytä luokka',
+    accountHint: 'Luo tili, niin voit seurata tehtävälukuasi etkä näe samoja asemia uudelleen.',
+    themeNames: {
+      all: 'Kaikki',
+      fork: 'Haarukka',
+      pin: 'Kiinnitys',
+      skewer: 'Varras',
+      discoveredAttack: 'Paljastushyökkäys',
+      hangingPiece: 'Suojaton nappula',
+      mateIn1: 'Matti 1 siirrolla',
+      mateIn2: 'Matti 2 siirrolla',
+      backRankMate: 'Takarivin matti',
+      sacrifice: 'Uhraus',
+      promotion: 'Korotus',
+      zugzwang: 'Siirtopakko',
+      trappedPiece: 'Loukkuun jäänyt nappula',
+      quietMove: 'Hiljainen siirto',
+    },
     dailyPuzzle: 'Päivän tehtävä',
   },
 
   session: {
     title: 'Harjoituspeli',
+    beforeStarting: 'Ennen kuin aloitat',
     commentEachMove: 'Kommentoi jokainen siirto',
+  },
+
+  coach: {
+    opening: 'Avaus',
   },
 
   revoir: {
@@ -785,7 +849,11 @@ export const fi: Traduction = {
   },
 
   rush: {
+    errorsOf: '{n} virhettä, enintään {max}',
+    errorsOfOne: '{n} virhettä, enintään {max}',
     title: 'Aikaa vastaan',
+    whiteToPlay: 'Valkea siirtää: löydä siirto, nopeasti.',
+    blackToPlay: 'Musta siirtää: löydä siirto, nopeasti.',
     hint: 'Tehtävä toisensa jälkeen, yhä vaikeampia. Kolme virhettä, ja se loppuu.',
     threeMinutes: '3 minuuttia',
     threeMinutesHint: 'Kiihkein. Lakkaat laskemasta ja alat tunnistaa.',
@@ -799,6 +867,10 @@ export const fi: Traduction = {
       'Tehtävät opettavat löytämään, tämä tunnistamaan. Juuri sitä nopeissa peleissä puuttuu eniten.',
     backToPuzzles: 'Takaisin tehtäviin',
     solvedCount: 'ratkaistua tehtävää',
+    solvedOne: 'tehtävä ratkaistu',
+    recordIs: 'Ennätyksesi:',
+    puzzlesWord: 'tehtävää.',
+    solvedWord: 'ratkaistu',
     newRecord: 'Uusi ennätys',
     recordStays: 'Ennätyksesi on yhä {n}.',
     playAgain: 'Pelaa uudelleen',
@@ -808,19 +880,40 @@ export const fi: Traduction = {
 
   correspondence: {
     daysLeft: '{n} päivää jäljellä',
+    dayLeftOne: '{n} päivä jäljellä',
     title: 'Kirjeshakki',
     hint: 'Siirto silloin kun ehdit. Kukaan ei odota ruudun ääressä.',
     needsAccount: 'Kirjeshakki vaatii tilin',
+    needsAccountHint: 'Viikkoja kestävän pelin on löydettävä sinut joka käynnillä.',
+    moveRefused: 'Siirto hylättiin.',
     noGame: 'Ei pelejä. Aloita yksi jonkun yhteystietosi kanssa.',
     newGame: 'Uusi peli',
+    newGameHint: 'Se aloitetaan pelinäytöltä valitsemalla aika päivissä.',
     playSomeone: 'Pelaa jotakuta vastaan',
     yourTurnIn: 'Sinun vuorosi: {temps}',
     waiting: 'Odottaa',
+    finished: 'päättynyt · {resultat}',
+    yourTurnShort: 'sinun vuorosi · {temps}',
+    waitingShort: 'odottaa',
     overdue: 'aika umpeutui',
     hoursLeft: '{n} h jäljellä',
     resignConfirm: 'Luovutatko tämän pelin?',
+    pickAGame: 'Valitse peli vasemmalta tai aloita uusi jonkun luettelosi ystävän kanssa.',
     versus: 'vastustaja: {nom}',
+    youPlayDay: '· värisi: {couleur} · päiviä siirtoa kohti: {n}',
+    youPlayDays: '· värisi: {couleur} · päiviä siirtoa kohti: {n}',
     gameOver: 'Peli päättyi: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Ei kirjattuja siirtoja.',
+    noMoveHint: 'Yhdistä elektroninen lauta, niin peli kirjautuu itsestään.',
+    intro:
+      'Aseta laite pelaajien väliin. Kumpikin koskettaa omaa puoltaan siirron jälkeen, kuten mekaanisessa kellossa. Elektronisella laudalla mihinkään ei tarvitse koskea: se näkee siirron, vaihtaa kelloa ja kirjaa pelin.',
+    start: 'Aloita: valkea siirtää',
+    startHint: 'Ensimmäinen kosketus käynnistää valkean kellon viemättä aikaa.',
+    analyse: 'Analysoi peli',
+    asSeenByBoard: 'Peli sellaisena kuin lauta sen näki',
   },
 
   savedAnalyses: {
@@ -1317,11 +1410,39 @@ export const fi: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Vaihe {n} / {total}',
+    wrongMove: 'Se ei ole odotettu siirto. Yritä uudelleen.',
+    cannotShow: 'Siirtoa ei voi näyttää tässä.',
+    notFound: 'Oppituntia ei löydy',
+    notFoundHint: 'Oppituntia ei ole, tai sen nimi on vaihtunut.',
+    backToCurriculum: 'Takaisin ohjelmaan',
+    yourTurn: 'Sinun vuorosi.',
     coach: 'Valmentaja',
     muteCoach: 'Mykistä valmentaja',
     unmuteCoach: 'Valmentajan ääni päälle',
+    replay: 'Kuuntele uudelleen',
     previous: 'Edellinen',
+    nextLesson: 'Seuraava oppitunti',
+    replayStep: 'Toista vaihe',
+    trapBrief: 'Ennen kuin aloitat',
+    trapOpening: 'Avaus',
+    trapSide: 'Pelaat',
+    trapSideWhite: 'Pelaat valkeilla',
+    trapSideBlack: 'Pelaat mustilla',
+    trapRisk: 'Jos vastustaja ei tartu syöttiin',
+    trapTheme: 'Kuvio',
+    trapLength: '{minutes} min · {steps} vaihetta',
+    trapDiscover: 'Tutustu',
+    trapDiscoverHint: 'valmentaja selittää joka siirron',
     trapResume: 'Jatka',
+    trapResumeHint: 'olet vaiheessa {n}',
+    trapRevise: 'Kertaa',
+    trapReviseHint: 'pelaa muunnelma ilman apua',
+    trapVerified: 'Muunnelma tarkistettu siirto siirrolta',
+    trapBackToBrief: 'Takaisin esittelyyn',
+    revisionBadge: 'Kertaus',
+    revisionSilent: 'Valmentaja on hiljaa. Pelaa muunnelma muistista.',
+    revisionWatch: 'Katso: tämä siirto pelataan itsestään.',
   },
 
   lessonExtra: {
@@ -1330,8 +1451,34 @@ export const fi: Traduction = {
 
   draw: {
     title: 'Arvonta',
+    intro:
+      'Pelin värit, kierroksen parit, järjestys. Arvonta, jonka kaikki näkevät eikä kukaan kiistä.',
+    what: 'Mitä arvotaan',
+    colours: 'Värit',
+    pairs: 'Parit',
+    firstPlayer: 'Ensimmäinen pelaaja',
+    secondPlayer: 'Toinen pelaaja',
+    player1: 'Pelaaja 1',
+    player2: 'Pelaaja 2',
+    drawAgain: 'Arvo uudelleen',
     white: 'Valkea',
     black: 'Musta',
+    hasColour: 'väri: {couleur}',
+    playersCount: 'pelaajia: {n}',
+    onePlayer: 'pelaajia: {n}',
+    table: 'Lauta {n}',
+    sitsOut: 'lepää tämän kierroksen.',
+    drawOrder: 'Arvo järjestys',
+    order: 'Järjestys',
+    drawColours: 'Arvo värit',
+    result: 'Arvonnan tulos',
+    playersOnePerLine: 'Pelaajat, yksi riviä kohti',
+    noName: 'Ei vielä nimiä.',
+    oddNumber: '— pariton määrä: joku lepää.',
+    redoPairs: 'Tee parit uudelleen',
+    makePairs: 'Tee parit',
+    tables: 'Laudat',
+    reshuffle: 'Sekoita uudelleen',
   },
 
   arena: {
@@ -1399,15 +1546,32 @@ export const fi: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'vapaa paikka',
+    versusWord: '–',
     yourFriend: 'ystäväsi',
     join: 'liity',
+    spectators: 'katsojia: {n}',
+    spectatorsOne: 'katsojia: {n}',
+    secondsAgo: '{n} s sitten',
+    minutesAgo: '{n} min sitten',
     intro:
       'Käynnissä olevat pelit, vastustajaa etsivät pelit ja ystäviesi pelit tietokonetta vastaan.',
+    backToLiveOne: 'Takaisin suoraan: {n} siirtoa jäljessä',
+    backToLiveMany: 'Takaisin suoraan: {n} siirtoa jäljessä',
+    noEval: 'Pelin aikana ei näytetä arviota: {raison} Yhteenveto tulee lopuksi.',
+    noEvalReason: 'siirron voisi kuiskata keskustelussa.',
     serverDown: 'Pelipalvelin ei vastaa',
+    serverDownHint: 'Ei voida tietää, kuka pelaa. Tarkista, että pelipalvelin on käynnissä.',
     noFriendPlaying: 'Kukaan ystävistäsi ei pelaa nyt',
+    noFriendPlayingHint:
+      'Heti kun ystävä aloittaa pelin, se näkyy tässä, ja voit seurata sitä siirto siirrolta.',
     seeAllGames: 'Katso kaikki pelit',
     nobodyPlaying: 'Kukaan ei pelaa nyt',
+    nobodyPlayingHint: 'Alkaneet pelit näkyvät tässä, ja voit seurata niitä siirto siirrolta.',
+    freeSeat: ' · vapaa paikka',
     rated: ' · pisteytetty',
+    notPlaying: '{pseudo} ei pelaa juuri nyt',
+    youAreWatching: 'Katsot peliä:',
     seeWhoPlays: 'Katso, ketkä pelaavat',
   },
 
@@ -1477,6 +1641,34 @@ export const fi: Traduction = {
   api: {
     passwordTooShort: 'Salasana on liian lyhyt (vähintään 8 merkkiä).',
     illegalMove: 'Sääntöjen vastainen siirto.',
+    noPuzzle: 'Tehtävät palaavat pian. Yritä hetken päästä.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Suojaton nappula',
+    },
+    fork: {
+      name: 'Haarukka',
+    },
+    pin: {
+      name: 'Kiinnitys',
+    },
+    skewer: {
+      name: 'Varras',
+    },
+    backRankMate: {
+      name: 'Takarivin matti',
+    },
+    sacrifice: {
+      name: 'Uhraus',
+    },
+    promotion: {
+      name: 'Korotus',
+    },
+    zugzwang: {
+      name: 'Siirtopakko',
+    },
   },
 
   niveaux: {
@@ -1489,6 +1681,14 @@ export const fi: Traduction = {
   arbitrage: {
     paceRapid: 'Nopea shakki',
     paceBlitz: 'Pikashakki',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Loukkuun jäänyt nappula',
+      },
+    },
   },
 
   meta: {
@@ -1527,6 +1727,7 @@ export const fi: Traduction = {
     tournaments: 'Turnaukset',
     computerTournament: 'Turnaus tietokonetta vastaan',
     vision: 'Laudan hahmotus',
+    lessonNotFound: 'Oppituntia ei löydy',
   },
 
   bits: {
@@ -1613,6 +1814,7 @@ export const fi: Traduction = {
     statusResign: 'Luovutus',
     statusTimeout: 'Aika loppui',
     statusStalemate: 'Patti',
+    filterAll: 'Kaikki',
     filterOnline: 'Paikalla',
     online: 'paikalla',
     gamesCount: '{n} peliä',

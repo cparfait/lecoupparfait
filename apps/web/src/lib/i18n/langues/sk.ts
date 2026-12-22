@@ -271,14 +271,22 @@ export const sk: Traduction = {
   live: {
     errors: {
       tooFast: 'Priveľa akcií naraz. Chvíľu počkaj.',
+      missingSlug: 'Chýba označenie partie.',
       linkUsed: 'Tento odkaz patrí skončenej partii. Vytvor novú.',
+      serverFull: 'Server už hostí toľko partií, koľko zvládne. Skús to o chvíľu.',
+      tooManyRooms: 'Máš už príliš veľa otvorených partií. Jednu dohraj, než založíš ďalšiu.',
+      notAPlayer: 'V tejto partii nehráš.',
+      notPlaying: 'Partia neprebieha.',
       notYourTurn: 'Nie si na ťahu.',
       flagged: 'Čas vypršal.',
       illegal: 'Neplatný ťah.',
       unknown: 'Server požiadavku odmietol.',
     },
     connecting: 'Pripájanie k partii…',
+    gameLabel: 'Partia {slug}',
     serverDown: 'Herný server je nedostupný',
+    serverDownHint:
+      'Živá služba neodpovedá. Zatiaľ hraj proti počítaču: beží to celé v prehliadači.',
     reconnecting:
       'Spojenie sa prerušilo, pripájame sa znova. Miesto ti ostáva: prehráš, len ak súper čaká, a nie pred polovicou času.',
     waitingPlayer: 'Čakanie…',
@@ -295,7 +303,10 @@ export const sk: Traduction = {
     drawOffered: 'Súper ponúka remízu.',
     drawOfferedHint: 'Prijmi alebo odmietni nižšie.',
     chat: 'Chat',
+    chatDialog: 'Čet partie',
+    chatClose: 'Zavrieť čet',
     chatEmpty: 'Pozdrav súpera.',
+    messageActions: 'Nahlásiť alebo zablokovať: {nom}',
     report: 'Nahlásiť',
     reported: 'Nahlásené',
     block: 'Blokovať: {nom}',
@@ -305,11 +316,13 @@ export const sk: Traduction = {
     blockedLine: 'Blokované: {nom}. Správy sú skryté.',
     unblock: 'Odblokovať',
     chatPlaceholder: 'Správa…',
+    chatAria: 'Správa v čete',
     chatSend: 'Odoslať',
     waitingOpponent: 'Čaká sa na súpera…',
     waitingOpponentHint: 'Pošli adresu tejto stránky. Partia sa začne, keď súper príde.',
     copyLink: 'Kopírovať odkaz',
     coachPanel: 'Tréner',
+    aboutMove: 'K ťahu {coup} ·',
   },
 
   appariement: {
@@ -396,6 +409,18 @@ export const sk: Traduction = {
     allUpToDate: 'Všetko je hotové',
     allUpToDateDetail: 'Výzva je vyriešená, žiadna partia nečaká. Zostáva radosť z hry.',
     playAGame: 'Zahrať partiu',
+  },
+
+  local: {
+    flipBoard: 'Otočiť šachovnicu',
+    undoLast: 'Vrátiť posledný ťah',
+    gameOver: 'Koniec partie',
+    boardTurning: 'Ťah zahraný: šachovnica sa otáča…',
+    turnTo: 'Na ťahu: {couleur}',
+    toMove: 'Na ťahu',
+    autoFlip: 'Automatické otáčanie',
+    autoFlipHint:
+      'Šachovnica sa po každom ťahu otočí, aby ju každý videl zo svojej strany. Sekundu počká, nech je ťah vidno. Hodí sa, keď telefón leží medzi vami.',
   },
 
   myGames: {
@@ -592,6 +617,7 @@ export const sk: Traduction = {
     chapters: 'Kapitoly',
     start: 'Začať',
     resume: 'Pokračovať',
+    nextLesson: 'Ďalšia lekcia',
     correct: 'Správne!',
     levels: {
       beginner: 'Začiatočník',
@@ -715,6 +741,7 @@ export const sk: Traduction = {
   },
 
   principles: {
+    opening: 'Otvorenie',
     allPhases: 'Všetko',
   },
 
@@ -726,9 +753,11 @@ export const sk: Traduction = {
 
   listen: {
     title: 'Počúvať kurz',
+    nextLesson: 'Ďalšia lekcia',
   },
 
   puzzles: {
+    solutionSpoken: 'Riešenie je {coup}',
     title: 'Úlohy',
     streakChip: 'séria: {n}',
     whiteToPlay: 'Biely na ťahu',
@@ -738,18 +767,31 @@ export const sk: Traduction = {
     themes: 'Témy',
     streak: 'Séria',
     loadFailed: 'Úlohu sa nepodarilo načítať.',
+    unusable: 'Táto úloha je nepoužiteľná',
+    unusableHint: 'Pozícia tejto úlohy nezodpovedá riešeniu. Ďalšia bude v poriadku.',
     noneAvailable: 'Žiadna úloha nie je dostupná',
+    emptyBase: 'Úlohy sa čoskoro vrátia. Skús to o chvíľu.',
     serviceDown: 'Služba úloh nie je dostupná.',
+    spokenWhite: 'Biely na ťahu. Nájdi najlepší ťah.',
+    spokenBlack: 'Čierny na ťahu. Nájdi najlepší ťah.',
     onlyOne: 'Nájdi najlepší ťah. Je len jeden.',
+    findBest: '— nájdi najlepší ťah',
     notIt: 'To nie je on. Skús ešte raz.',
     solutionIs: 'Riešenie:',
     dailyDone: 'Denná výzva splnená!',
     dailyAlreadyDone: 'dnes už hotovo',
+    dailyOnlyOne: 'jediná pozícia',
     timedRun: 'Na čas',
     solvedTitle: 'Vyriešené!',
+    solvedDaily:
+      'To bola pozícia dňa, rovnaká pre všetkých na tvojej úrovni. Ďalšia príde o polnoci.',
     solvedFirstTry: 'Na prvý raz. Presne toto bolo treba vidieť.',
+    solvedAfterTries: 'Dobrá hra. Vyrieš ešte jednu na tú istú tému, nech sa motív usadí.',
     failedTitle: 'Vedľa',
     shouldHavePlayed: 'Správny ťah bol',
+    replayRevealed: 'Zahraj pozíciu znova: keď ťah vykonáš, začneš motív spoznávať na prvý pohľad.',
+    replayOrReveal:
+      'Zahraj pozíciu znova alebo si vyžiadaj riešenie: keď ťah vykonáš, začneš motív spoznávať na prvý pohľad.',
     whatToSee: 'Čo bolo treba vidieť',
     puzzleRating: 'Hodnotenie úloh: {cote}',
     skip: 'Preskočiť',
@@ -757,12 +799,34 @@ export const sk: Traduction = {
     myQuests: 'Moje úlohy dňa',
     leaveDaily: 'Iné úlohy',
     seeCategory: 'Zobraziť kategóriu',
+    accountHint: 'Vytvor si účet, aby sa dalo sledovať hodnotenie úloh a neopakovali sa pozície.',
+    themeNames: {
+      all: 'Všetko',
+      fork: 'Vidlička',
+      pin: 'Väzba',
+      skewer: 'Röntgen',
+      discoveredAttack: 'Odťahový útok',
+      hangingPiece: 'Visiaca figúra',
+      mateIn1: 'Mat 1. ťahom',
+      mateIn2: 'Mat 2. ťahom',
+      backRankMate: 'Mat na poslednom rade',
+      sacrifice: 'Obeť',
+      promotion: 'Premena',
+      zugzwang: 'Zugzwang',
+      trappedPiece: 'Chytená figúra',
+      quietMove: 'Tichý ťah',
+    },
     dailyPuzzle: 'Úloha dňa',
   },
 
   session: {
     title: 'Tréningová partia',
+    beforeStarting: 'Skôr než začneš',
     commentEachMove: 'Komentovať každý ťah',
+  },
+
+  coach: {
+    opening: 'Otvorenie',
   },
 
   revoir: {
@@ -773,7 +837,11 @@ export const sk: Traduction = {
   },
 
   rush: {
+    errorsOf: 'Chyby: {n} z {max}',
+    errorsOfOne: 'Chyby: {n} z {max}',
     title: 'Na čas',
+    whiteToPlay: 'Biely na ťahu: nájdi ťah, rýchlo.',
+    blackToPlay: 'Čierny na ťahu: nájdi ťah, rýchlo.',
     hint: 'Úloha za úlohou, čoraz ťažšia. Tri chyby a koniec.',
     threeMinutes: '3 minúty',
     threeMinutesHint: 'Najnapínavejší. Prestaneš počítať a začneš spoznávať.',
@@ -786,6 +854,10 @@ export const sk: Traduction = {
     footer: 'Úlohy učia hľadať, tento beh učí spoznávať. To v rýchlych partiách chýba najviac.',
     backToPuzzles: 'Späť k úlohám',
     solvedCount: 'vyriešených úloh',
+    solvedOne: 'úloha vyriešená',
+    recordIs: 'Tvoj rekord:',
+    puzzlesWord: 'úloh.',
+    solvedWord: 'vyriešené',
     newRecord: 'Nový rekord',
     recordStays: 'Tvoj rekord zostáva {n}.',
     playAgain: 'Hrať znova',
@@ -795,19 +867,40 @@ export const sk: Traduction = {
 
   correspondence: {
     daysLeft: 'zostáva dní: {n}',
+    dayLeftOne: 'ostáva {n} deň',
     title: 'Korešpondenčne',
     hint: 'Ťah, keď môžeš. Nikto nečaká pri obrazovke.',
     needsAccount: 'Korešpondenčná hra vyžaduje účet',
+    needsAccountHint: 'Partia na niekoľko týždňov ťa musí pri každej návšteve znova nájsť.',
+    moveRefused: 'Ťah odmietnutý.',
     noGame: 'Žiadna partia. Začni s niekým z kontaktov.',
     newGame: 'Nová partia',
+    newGameHint: 'Začína sa na hernej obrazovke výberom tempa v dňoch.',
     playSomeone: 'Hrať s niekým',
     yourTurnIn: 'Si na ťahu: {temps}',
     waiting: 'Čaká sa',
+    finished: 'dokončené · {resultat}',
+    yourTurnShort: 'si na ťahu · {temps}',
+    waitingShort: 'čaká sa',
     overdue: 'po termíne',
     hoursLeft: 'zostáva {n} h',
     resignConfirm: 'Vzdať túto partiu?',
+    pickAGame: 'Vyber partiu vľavo alebo začni novú s niekým zo zoznamu.',
     versus: 'súper: {nom}',
+    youPlayDay: '· tvoja farba: {couleur} · dni na ťah: {n}',
+    youPlayDays: '· tvoja farba: {couleur} · dni na ťah: {n}',
     gameOver: 'Koniec partie: {resultat}.',
+  },
+
+  clock: {
+    noMove: 'Žiadny zaznamenaný ťah.',
+    noMoveHint: 'Pripoj elektronickú šachovnicu a partia sa zapíše sama.',
+    intro:
+      'Polož zariadenie medzi oboch hráčov. Každý po ťahu ťukne na svoju stranu, ako pri mechanických hodinách. S elektronickou šachovnicou sa ničoho netreba dotýkať: vidí ťah, prepne hodiny a zapíše partiu.',
+    start: 'Začať: biely na ťahu',
+    startHint: 'Prvé ťuknutie spustí hodiny bieleho bez uberania času.',
+    analyse: 'Analyzovať partiu',
+    asSeenByBoard: 'Partia, ako ju videla šachovnica',
   },
 
   savedAnalyses: {
@@ -1297,11 +1390,39 @@ export const sk: Traduction = {
   },
 
   lesson: {
+    stepOf: 'Krok {n} / {total}',
+    wrongMove: 'To nie je očakávaný ťah. Skús to znova.',
+    cannotShow: 'Ťah sa tu nedá ukázať.',
+    notFound: 'Lekcia sa nenašla',
+    notFoundHint: 'Táto lekcia neexistuje alebo bola premenovaná.',
+    backToCurriculum: 'Späť na program',
+    yourTurn: 'Si na ťahu.',
     coach: 'Tréner',
     muteCoach: 'Stlmiť trénera',
     unmuteCoach: 'Zapnúť hlas trénera',
+    replay: 'Vypočuť znova',
     previous: 'Predchádzajúce',
+    nextLesson: 'Ďalšia lekcia',
+    replayStep: 'Opakovať krok',
+    trapBrief: 'Skôr než začneš',
+    trapOpening: 'Otvorenie',
+    trapSide: 'Hráš',
+    trapSideWhite: 'Hráš s bielymi',
+    trapSideBlack: 'Hráš s čiernymi',
+    trapRisk: 'Ak sa súper nechytí',
+    trapTheme: 'Motív',
+    trapLength: '{minutes} min · kroky: {steps}',
+    trapDiscover: 'Spoznať',
+    trapDiscoverHint: 'tréner vysvetlí každý ťah',
     trapResume: 'Pokračovať',
+    trapResumeHint: 'si na kroku {n}',
+    trapRevise: 'Zopakovať',
+    trapReviseHint: 'prehrať variant bez pomoci',
+    trapVerified: 'Variant overený ťah po ťahu',
+    trapBackToBrief: 'Späť na prehľad',
+    revisionBadge: 'Opakovanie',
+    revisionSilent: 'Tréner mlčí. Zahraj variant naspamäť.',
+    revisionWatch: 'Sleduj: tento ťah sa zahrá sám.',
   },
 
   lessonExtra: {
@@ -1310,8 +1431,33 @@ export const sk: Traduction = {
 
   draw: {
     title: 'Žrebovanie',
+    intro: 'Farby v partii, dvojice kola, poradie. Žreb, ktorý všetci vidia a nikto nespochybní.',
+    what: 'Čo žrebovať',
+    colours: 'Farby',
+    pairs: 'Dvojice',
+    firstPlayer: 'Prvý hráč',
+    secondPlayer: 'Druhý hráč',
+    player1: 'Hráč 1',
+    player2: 'Hráč 2',
+    drawAgain: 'Žrebovať znova',
     white: 'Biely',
     black: 'Čierny',
+    hasColour: 'farba: {couleur}',
+    playersCount: 'hráči: {n}',
+    onePlayer: 'hráči: {n}',
+    table: 'Šachovnica {n}',
+    sitsOut: 'má v tomto kole voľno.',
+    drawOrder: 'Žrebovať poradie',
+    order: 'Poradie',
+    drawColours: 'Žrebovať farby',
+    result: 'Výsledok žrebu',
+    playersOnePerLine: 'Hráči, každý v svojom riadku',
+    noName: 'Zatiaľ žiadne meno.',
+    oddNumber: '— nepárny počet: niekto bude mať voľno.',
+    redoPairs: 'Znova zostaviť dvojice',
+    makePairs: 'Zostaviť dvojice',
+    tables: 'Šachovnice',
+    reshuffle: 'Znova zamiešať',
   },
 
   arena: {
@@ -1379,14 +1525,31 @@ export const sk: Traduction = {
   },
 
   watch: {
+    freeSeatName: 'voľné miesto',
+    versusWord: 'proti',
     yourFriend: 'tvoj priateľ',
     join: 'pripojiť sa',
+    spectators: 'diváci: {n}',
+    spectatorsOne: 'diváci: {n}',
+    secondsAgo: 'pred {n} s',
+    minutesAgo: 'pred {n} min',
     intro: 'Prebiehajúce partie, partie hľadajúce súpera a hry priateľov proti počítaču.',
+    backToLiveOne: 'Späť naživo: meškanie v ťahoch: {n}',
+    backToLiveMany: 'Späť naživo: meškanie v ťahoch: {n}',
+    noEval: 'Počas partie hodnotenie neukazujeme: {raison} Prehľad príde na konci.',
+    noEvalReason: 'dal by sa tak cez čet našepkať ťah.',
     serverDown: 'Herný server je nedostupný',
+    serverDownHint: 'Nedá sa zistiť, kto hrá. Over, či herný server beží.',
     noFriendPlaying: 'Nikto z priateľov teraz nehrá',
+    noFriendPlayingHint:
+      'Len čo niekto začne partiu, objaví sa tu a bude sa dať sledovať ťah po ťahu.',
     seeAllGames: 'Zobraziť všetky partie',
     nobodyPlaying: 'Teraz nikto nehrá',
+    nobodyPlayingHint: 'Začaté partie sa objavia tu a budú sa dať sledovať ťah po ťahu.',
+    freeSeat: ' · voľné miesto',
     rated: ' · hodnotená',
+    notPlaying: '{pseudo} teraz nehrá',
+    youAreWatching: 'Sleduješ partiu hráča',
     seeWhoPlays: 'Pozrieť sa, kto hrá',
   },
 
@@ -1456,6 +1619,34 @@ export const sk: Traduction = {
   api: {
     passwordTooShort: 'Heslo je príliš krátke (aspoň 8 znakov).',
     illegalMove: 'Neplatný ťah.',
+    noPuzzle: 'Úlohy sa čoskoro vrátia. Skús to o chvíľu.',
+  },
+
+  motifs: {
+    hangingPiece: {
+      name: 'Visiaca figúra',
+    },
+    fork: {
+      name: 'Vidlička',
+    },
+    pin: {
+      name: 'Väzba',
+    },
+    skewer: {
+      name: 'Röntgen',
+    },
+    backRankMate: {
+      name: 'Mat na poslednom rade',
+    },
+    sacrifice: {
+      name: 'Obeť',
+    },
+    promotion: {
+      name: 'Premena',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+    },
   },
 
   niveaux: {
@@ -1468,6 +1659,14 @@ export const sk: Traduction = {
   arbitrage: {
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  lecons: {
+    pieges: {
+      'piege-arche-de-noe': {
+        theme: 'Chytená figúra',
+      },
+    },
   },
 
   meta: {
@@ -1506,6 +1705,7 @@ export const sk: Traduction = {
     tournaments: 'Turnaje',
     computerTournament: 'Turnaj proti počítaču',
     vision: 'Videnie šachovnice',
+    lessonNotFound: 'Lekcia sa nenašla',
   },
 
   bits: {
@@ -1592,6 +1792,7 @@ export const sk: Traduction = {
     statusResign: 'Vzdanie',
     statusTimeout: 'Čas vypršal',
     statusStalemate: 'Pat',
+    filterAll: 'Všetko',
     filterOnline: 'Online',
     online: 'online',
     gamesCount: 'Partie: {n}',
