@@ -21,6 +21,7 @@ export const pt: Traduction = {
   },
 
   nav: {
+    restOfSection: 'O resto da seção {rubrique}',
     home: 'Início',
     play: 'Jogar',
     career: 'Carreira',
@@ -31,6 +32,11 @@ export const pt: Traduction = {
     analysis: 'Análise',
     vision: 'Visão',
     glossary: 'Glossário',
+    famRegles: 'Regras',
+    famPieces: 'Peças e material',
+    famPhases: 'Fases da partida',
+    famEvaluation: 'Avaliação e jogo',
+    famMotifs: 'Temas táticos',
     leaderboard: 'Classificação',
     friends: 'Amigos',
     editor: 'Editor',
@@ -40,7 +46,6 @@ export const pt: Traduction = {
     signUp: 'Criar uma conta',
     signOut: 'Sair',
     menu: 'Menu',
-
     community: 'Comunidade',
     tools: 'Ferramentas',
     more: 'Mais',
@@ -48,8 +53,10 @@ export const pt: Traduction = {
     account: 'Conta',
     about: 'Sobre',
     credits: 'Créditos e licenças',
+    installDesktop: 'Instalar no computador',
+    privacy: 'Privacidade',
     admin: 'Administração',
-
+    updatesAvailable: '{n} atualização(ões) disponível(is)',
     vsComputer: 'Contra o computador',
     vsFriend: 'Contra alguém',
     localGame: 'Dois nesta tela',
@@ -68,7 +75,6 @@ export const pt: Traduction = {
     eloCalculator: 'Calculadora de Elo',
     draw: 'Sorteio',
     arbiter: 'Guia de arbitragem',
-
     vsComputerHint: '20 níveis, 7 personalidades',
     vsFriendHint: 'um link, ou vários dias por lance',
     localGameHint: 'dois jogadores, um só aparelho',
@@ -77,11 +83,11 @@ export const pt: Traduction = {
     drawHint: 'cores, emparceiramentos, ordem de saída',
     arbiterHint: 'as regras que geram discussão, em uma página',
     correspondenceHint: 'as partidas em que é a sua vez',
-    watchHint: 'as partidas em andamento',
     tournamentsHint: 'uma arena: entra-se e sai-se quando se quer',
     leaderboardHint: 'quem joga aqui, e em que nível',
     friendsHint: 'sua agenda e os desafios recebidos',
     statsHint: 'o que suas partidas dizem do seu jogo',
+    watchHint: 'as partidas em andamento',
     lessonsHint: '{n} lições, do zero ao repertório',
     palierHint: 'o que lhe custa pontos no seu nível',
     principesHint: 'o lembrete de antes de cada lance, e os princípios',
@@ -95,9 +101,19 @@ export const pt: Traduction = {
     analyseGameHint: 'lance a lance, com as razões',
     studiesHint: 'suas posições anotadas',
     editorHint: 'montar uma posição',
+    levelTest: 'Teste de nível',
+    levelTestHint: 'seis minutos para saber em que ponto você está',
+    progress: 'Evoluir',
+    listen: 'Ouvir o programa',
+    listenHint: 'as lições lidas em voz alta',
+    groupLearn: 'Aprender',
+    groupTrain: 'Treinar',
+    groupReference: 'Referências',
   },
 
   home: {
+    statsLevels: 'níveis de adversários, de {min} a {max} Elo',
+    statsTablebase: 'peças: finais resolvidos com perfeição',
     heroTitle: 'O xadrez, enfim explicado.',
     heroSubtitle:
       'Um motor que não se limita a dizer qual lance jogar, mas **por quê**. Uma voz que acompanha você. E zero reais, para sempre.',
@@ -122,9 +138,31 @@ export const pt: Traduction = {
       freeBody:
         'Nenhum recurso pago, nenhum rastreador, nenhum dado revendido. O código está sob licença AGPL: hospede você mesmo, se quiser.',
     },
+    badge: '100% grátis · código aberto · sem anúncios',
+    heroTitleTop: 'O xadrez,',
+    heroTitleBottom: 'enfim explicado.',
+    noSignup: 'Não é preciso se cadastrar para jogar ou aprender.',
+    accountBefore: 'Uma conta —',
+    accountLink: 'grátis, um nome de usuário e uma senha',
+    accountAfter:
+      '— acrescenta o desafio do dia, sua sequência, seu rating por ritmo de jogo e o histórico das suas partidas.',
+    goFurther: 'Ir mais longe',
     statsGames: 'partidas jogadas',
     statsPuzzles: 'problemas disponíveis',
     statsOpenings: 'aberturas catalogadas',
+    startTitle: 'Por onde começar?',
+    discoverTitle: 'Estou descobrindo o xadrez',
+    discoverHint: 'Primeira lição · {lecon} · {minutes} min',
+    knowTitle: 'Já sei jogar',
+    knowHint: 'Teste de nível · {n} posições',
+    playTitle: 'Só quero jogar',
+    playHint: 'Contra o computador · {n} níveis · sem conta',
+    catalogTitle: 'O suficiente para evoluir por anos',
+    dailyNeedsAccount: 'Requer uma conta gratuita — ela guarda sua sequência de dias',
+  },
+
+  credits: {
+    title: 'Créditos e licenças',
   },
 
   play: {
@@ -138,18 +176,176 @@ export const pt: Traduction = {
     watchGame: 'Assistir a uma partida',
     watchBlurb: 'Acompanhe ao vivo as partidas começadas por outros, lance a lance.',
     correspondence: 'Por correspondência',
+    correspondenceShort: 'um lance quando puder, ao longo de vários dias',
     correspondenceBlurb:
       'Um lance quando puder, ao longo de dias. Ninguém espera na frente da tela.',
     arena: 'Arena',
     arenaBlurb:
       'Um torneio em que se entra e se sai quando se quer, com novo emparceiramento ao fim de cada partida.',
+    lobbyIntro:
+      'Contra a máquina para treinar no seu ritmo, contra um amigo por diversão, ou a dois na mesma tela.',
+    vsComputerDetail: '20 níveis · 7 personalidades · de 100 a 3200 Elo',
+    vsFriendDetail: 'De 15 segundos a 14 dias por lance · um link ou um amigo',
+    correspondenceDetail: 'Um lance quando puder · de 1 a 14 dias por lance',
+    localDetail: 'O tabuleiro gira a cada lance, se você quiser',
+    arenaDetail: 'Chegue quando quiser, saia quando quiser',
+    watchDetail: 'As partidas em andamento, seguidas lance a lance',
+    opponentsTitle: 'Seus adversários artificiais',
+    opponentsHint:
+      'Cada um joga de um jeito realmente diferente: a forma de escolher um lance pende para aquilo de que gosta.',
+    allPortraits: 'Todos os retratos',
     white: 'brancas',
     black: 'pretas',
     timeControl: 'Ritmo',
     start: 'Começar a partida',
   },
 
+  computer: {
+    back: 'Voltar à escolha do modo',
+    intro: '{n} níveis, {p} personalidades. Escolha um adversário um pouco acima de você.',
+    badFen: 'Esta posição não pode ser jogada.',
+    resume: 'Você tem uma partida em andamento',
+    resumeDetail:
+      'Contra {moteur}, nível {niveau} · com as {couleur} · {coups} meios-lances, {depuis}.',
+    forget: 'Esquecer',
+    step1: 'Quem você vai enfrentar?',
+    opponentGroup: 'Adversário',
+    noneBeaten: 'Nenhum nível vencido ainda. Comece pelo primeiro — ele aprende junto com você.',
+    bestBeaten: 'Nível mais alto vencido:',
+    winsOf: '{victoires} vitórias em {parties} partidas.',
+    oneWinOf: '{victoires} vitória em {parties} partidas.',
+    nextToBeat: 'Enfrentar o nível {niveau}, o próximo a vencer',
+    playStyle: 'Estilo de jogo',
+    styleHuman: 'Humano (Maia)',
+    styleHumanHint: 'Uma rede treinada com milhões de partidas reais',
+    styleEngine: 'Motor (Stockfish)',
+    styleEngineHint: 'O mais forte do mundo, limitado ao nível escolhido',
+    step2: 'Sua cor e o ritmo de jogo',
+    yourColour: 'Sua cor',
+    colour: 'Cor',
+    whiteStarts: 'As brancas começam. Para aprender, alterne.',
+    randomColour: 'Cor aleatória',
+    step3: 'Durante a partida',
+    ratedNeedsAccount: 'Requer uma conta: é ela que guarda o rating.',
+    ratedHint:
+      'O resultado atualiza seu rating neste ritmo. Em troca: sem voltar lances, sem dicas, sem comentários.',
+    commentaryEach: 'Comentar cada lance',
+    commentaryRated: 'Indisponível em partida valendo rating: o comentário mostra o melhor lance.',
+    commentaryHint:
+      'Quanto vale seu lance, as melhores opções e o motivo de cada uma, lidos em voz alta. Recomendado para iniciantes.',
+    commentaryOpponent: 'Comentar também o adversário',
+    commentaryOpponentHint:
+      'O dobro de comentários. Para dissecar uma partida, mais do que jogá-la.',
+    summaryRated: 'valendo rating',
+    summaryCoach: 'treinador ativado',
+    summaryPlain: 'sem comentários',
+    engineLoading: 'Carregando o motor…',
+    thinking: 'pensando…',
+    engineLevel: 'Nível {niveau}',
+    backToGame: 'Voltar à partida',
+    continuePlays: 'Continuar — {adversaire} joga',
+    reviewingGame: 'Você está revendo a partida. Nada é apagado.',
+    reviewingMove: 'Você está revendo a partida — lance {coup}. Nada é apagado.',
+    shouldHavePlayed:
+      'Era preciso jogar {conseille} em vez de {joue} — a seta azul mostra esse lance na posição anterior, não um lance para agora.',
+    enginePreferred:
+      'Seu lance é bom. O motor preferia por pouco {conseille} — a seta azul o mostra na posição anterior, não como lance para agora.',
+    gameOptions: 'Opções da partida',
+    yourMove: 'Seu lance',
+    advisedMove: 'Lance sugerido (nº {rang})',
+    evaluation: 'Avaliação: {score}.',
+    hintFailed: 'Não foi possível calcular uma dica agora.',
+    hintTitle: 'Pedir o melhor lance ao motor',
+    undoTitle: 'Desfaz seu último lance e a resposta do computador',
+    undoAria: 'Desfazer seu último lance',
+    backToChapter: 'Voltar ao capítulo {n}',
+    backToTournament: 'Voltar ao torneio',
+    otherSession: 'Outra sessão',
+    tcUnlimited: 'Sem limite',
+    opponentStrength: '≈ {elo} Elo · nível {n} de {total}',
+    ladderLabel: 'Escolher o nível do adversário, de 1 a {n}',
+    ladderCard: 'Nível {n}, {nom}, cerca de {elo} Elo',
+    ladderLevel: 'Nível {n}',
+    ladderBeaten: 'já vencido',
+    ladderTier: 'Faixa “{palier}”. Não sabe seu nível?',
+    ladderTest: 'O teste de nível responde',
+    leaveTitle: 'Sair da partida em andamento?',
+    leaveHint: 'Você volta às configurações para começar outra.',
+    leaveAction: 'Sair da partida',
+  },
+
+  live: {
+    hintFailed: 'Não foi possível calcular uma dica agora.',
+  },
+
+  appariement: {
+    back: 'Voltar',
+    cancel: 'Cancelar',
+  },
+
+  friendGame: {
+    timeControl: 'Ritmo',
+    yourColour: 'Sua cor',
+    colourRandom: 'Aleatório',
+    colourWhite: 'Brancas',
+    colourBlack: 'Pretas',
+    copyFailed: 'Não foi possível copiar',
+  },
+
+  next: {
+    dailyWorth: 'A mesma para todos do seu nível, e vale {xp} dos {total} pontos do dia. ',
+    careerChapter: 'Carreira · capítulo {n}',
+    someoneWaits: 'Alguém está esperando você',
+    yourTurnAgainst: 'É sua vez contra {adversaire}',
+    opponentOnline: 'Está online, diante do tabuleiro.',
+    opponentOffline: 'Desconectou-se, mas a partida continua de pé.',
+    playMyMove: 'Fazer meu lance',
+    gamesWaiting: '{n} partidas esperam seu lance',
+    oneGameWaiting: 'Uma partida espera seu lance',
+    correspondenceDetail: 'Por correspondência, joga-se quando se quer — mas joga-se.',
+    goThere: 'Ir para lá',
+    gameInProgress: 'Partida em andamento',
+    gameContinues: 'Sua partida contra {adversaire} continua',
+    gameWaitsOpponent: 'Sua partida espera um adversário',
+    thinking: 'Está pensando. Seu lugar está guardado.',
+    nobodyOpened: 'Ninguém abriu seu link ainda.',
+    backToBoard: 'Voltar ao tabuleiro',
+    gameLeftOpen: 'Partida em suspenso',
+    computerLeftOpen: 'Sua partida contra o computador ficou aberta',
+    halfMovesPlayed: '{n} meios-lances jogados. Ela espera você como estava.',
+    oneHalfMovePlayed: '{n} meio-lance jogado. Ela espera você como estava.',
+    resume: 'Retomar',
+    dailyChallenge: 'O desafio do dia',
+    onePositionOnly: 'Uma posição, e só uma, até meia-noite',
+    otherQuestsWait: 'Outras {n} missões esperam abaixo.',
+    oneOtherQuestWaits: 'Outra missão ({n}) espera abaixo.',
+    lastQuest: 'É sua última missão do dia.',
+    findTheMove: 'Procurar o lance',
+    aDailyQuest: 'Uma missão do dia',
+    pointsOfDay: '{xp} / {total} pontos de hoje.',
+    questsLeft: ' Mais {n} missões antes da meia-noite.',
+    lastQuestBefore: ' Última missão antes da meia-noite.',
+    careerResumes: 'Seu percurso continua de onde parou.',
+    nothingUrgent: 'Nada urgente',
+    allUpToDate: 'Tudo em dia',
+    allUpToDateDetail: 'O desafio está resolvido, nenhuma partida espera. Resta o prazer de jogar.',
+    playAGame: 'Jogar uma partida',
+  },
+
+  myGames: {
+    vsComputer: 'Contra o computador',
+    vsSomeone: 'Contra alguém',
+  },
+
+  guided2: {
+    next: 'Próximo',
+  },
+
   game: {
+    timeLeftOf: 'Tempo restante de {nom}',
+    writesToYou: '{nom} escreveu para você',
+    unreadMessages: '{n} mensagens não lidas',
+    unreadMessagesOne: '{n} mensagem não lida',
     yourTurn: 'Sua vez',
     opponentTurn: 'O adversário está pensando…',
     thinking: 'Pensando…',
@@ -183,6 +379,48 @@ export const pt: Traduction = {
     byFiftyMoves: 'pela regra dos cinquenta lances',
     byInsufficientMaterial: 'material insuficiente',
     ratingChange: 'Classificação',
+    over: {
+      whiteWins: 'As brancas vencem',
+      blackWins: 'As pretas vencem',
+      win: 'Vitória!',
+      loss: 'Derrota',
+      draw: 'Empate',
+      close: 'Fechar',
+      against: 'contra {adversaire}',
+      moveCount: '{n} lances',
+      moveCountOne: '{n} lance',
+      share: 'Compartilhar',
+      shareWin: 'Venci {adversaire} no xadrez em {coups}. Sua vez!',
+      shareLoss: '{adversaire} me venceu no xadrez em {coups}. Você faz melhor?',
+      shareDraw: 'Empatei com {adversaire} em {coups}. Você faz melhor?',
+      shareLocal: 'Uma partida de xadrez terminada em {coups}. Vamos jogar uma?',
+      shareCopied: 'Resultado copiado',
+      shareCopiedHint: 'Cole onde quiser.',
+      shareFailed: 'Não foi possível copiar',
+      notRated: 'Partida sem rating:',
+      timeoutNoMate: 'o tempo acabou, mas o adversário já não podia dar mate',
+      questTitle: 'Missão do dia',
+      questDone: '— feita',
+      questAllDone: 'Todas as missões do dia estão feitas.',
+      questRemaining: 'Falta {n} missão hoje.',
+      questRemainingPlural: 'Faltam {n} missões hoje.',
+      questTodo: 'Ainda não: é preciso vencer. Mais uma partida e pronto.',
+      backToQuests: 'Voltar às missões do dia',
+      playAgain: 'Jogar outra partida',
+      backToMenu: 'Voltar ao menu',
+    },
+    reasons: {
+      checkmate: 'por xeque-mate',
+      stalemate: 'por afogamento — o rei não está em xeque, mas nenhum lance é possível',
+      resign: 'por abandono',
+      timeout: 'no tempo',
+      draw: 'de comum acordo',
+      insufficientMaterial: 'material insuficiente para dar mate',
+      threefold: 'por tripla repetição',
+      fiftyMoves: 'pela regra dos cinquenta lances',
+      aborted: 'partida cancelada',
+      abandoned: 'partida abandonada',
+    },
     view2D: 'Vista 2D',
     view3D: 'Vista 3D',
     switchView: 'Mudar de vista',
@@ -190,26 +428,31 @@ export const pt: Traduction = {
 
   analysis: {
     title: 'Análise',
+    analyseAGame: 'Analisar uma partida',
+    summary: 'Balanço da partida',
+    accuracy: 'Precisão',
+    keyMoments: 'Momentos-chave',
     import: 'Importar uma partida',
     importPlaceholder: 'Cole aqui um PGN, um FEN ou uma lista de lances…',
     analyse: 'Iniciar a análise',
     analysing: 'Analisando…',
     depth: 'Profundidade',
-    accuracy: 'Precisão',
     bestMove: 'Melhor lance',
     yourMove: 'Seu lance',
     evaluation: 'Avaliação',
     evalBar: 'Barra de avaliação',
     whyBetter: 'Por que é melhor',
     engineLines: 'Variantes do motor',
-    summary: 'Balanço da partida',
-    keyMoments: 'Momentos-chave',
     openingPlayed: 'Abertura jogada',
     estimatedLevel: 'Nível estimado',
     averageLoss: 'Perda média',
     exportPgn: 'Exportar em PGN',
     speak: 'Ler em voz alta',
     stopSpeaking: 'Parar a leitura',
+  },
+
+  commentary: {
+    resumeShort: 'Continuar',
   },
 
   quality: {
@@ -226,9 +469,15 @@ export const pt: Traduction = {
     miss: 'Oportunidade perdida',
   },
 
+  legend: {
+    played: 'Seu lance',
+    hint: 'Dica',
+  },
+
   learn: {
     title: 'Aprender',
     subtitle: 'Lições guiadas, no seu ritmo, com um tabuleiro e uma voz.',
+    ecouteTitle: 'Ouvir o programa',
     chapters: 'Capítulos',
     lessons: 'lições',
     minutes: 'min',
@@ -251,6 +500,36 @@ export const pt: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Táticas',
+    rush: 'Puzzle rush',
+    daily: 'Desafio do dia',
+    levelTest: 'Teste de nível',
+  },
+
+  progress: {
+    title: 'Evoluir',
+    levelTest: 'Teste de nível',
+    lessons: 'Lições guiadas',
+    career: 'Carreira',
+    puzzles: 'Táticas',
+    daily: 'Desafio do dia',
+  },
+
+  level: {
+    title: 'Teste de nível',
+  },
+
+  elo: {
+    title: 'Calculadora de Elo',
+  },
+
+  listen: {
+    title: 'Ouvir o programa',
+    previousLesson: 'Lição anterior',
+    nextLesson: 'Próxima lição',
+  },
+
   puzzles: {
     title: 'Táticas',
     subtitle: 'Seis milhões de posições táticas, ordenadas por tema e por nível.',
@@ -270,7 +549,30 @@ export const pt: Traduction = {
     dailyPuzzle: 'Problema do dia',
   },
 
+  session: {
+    commentEachMove: 'Comentar cada lance',
+  },
+
+  revoir: {
+    analyse: 'Analisar uma partida',
+  },
+
+  rush: {
+    start: 'Começar',
+  },
+
+  correspondence: {
+    title: 'Correspondência',
+    newGame: 'Nova partida',
+  },
+
+  errors: {
+    playAGame: 'Jogar uma partida',
+  },
+
   openings: {
+    movesCount: '{n} lances',
+    movesCountOne: '{n} lance',
     title: 'Aberturas',
     subtitle: '3810 aberturas catalogadas, explicadas e jogáveis.',
     explorer: 'Explorador',
@@ -282,7 +584,14 @@ export const pt: Traduction = {
     whiteWins: 'Brancas',
     draws: 'Empates',
     blackWins: 'Pretas',
+    bandBeginner: 'Iniciante',
     masterGames: 'Partidas de mestres',
+  },
+
+  friends: {
+    decline: 'Recusar',
+    timeControl: 'Ritmo',
+    play: 'Jogar',
   },
 
   profile: {
@@ -292,16 +601,36 @@ export const pt: Traduction = {
     gamesPlayed: 'partidas',
     winRate: 'Vitórias',
     bestWin: 'Melhor vitória',
-    recentGames: 'Partidas recentes',
     statistics: 'Estatísticas',
     ratingHistory: 'Evolução da classificação',
     strengths: 'Pontos fortes',
     weaknesses: 'A melhorar',
+    recentGames: 'Partidas recentes',
+    signOut: 'Sair',
+    emailConfirm: 'Confirmar',
     memberSince: 'Membro desde',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Xeque-mate',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Amigos',
+    channelCorrespondence: 'Correspondência',
+    channelDailyChallenge: 'Desafio do dia',
+    dailyChallenge: 'Desafio do dia',
   },
 
   settings: {
     title: 'Preferências',
+    tabs: {
+      apparence: 'Aparência',
+      echiquier: 'Tabuleiro',
+      son: 'Som',
+    },
     appearance: 'Aparência',
     theme: 'Tema',
     themes: {
@@ -309,27 +638,39 @@ export const pt: Traduction = {
       clair: 'Claro',
     },
     board: 'Tabuleiro',
-    pieceSet: 'Conjunto de peças',
     boardTexture: 'Padrão do tabuleiro',
+    pieceSet: 'Conjunto de peças',
     defaultView: 'Vista padrão',
+    white: 'brancas',
+    black: 'pretas',
     coordinates: 'Mostrar as coordenadas',
-    lastMoveHighlight: 'Destacar o último lance',
     legalMoveHints: 'Mostrar os lances legais',
+    lastMoveHighlight: 'Destacar o último lance',
+    premove: 'Permitir pré-lances',
     animationSpeed: 'Velocidade da animação',
     effects: 'Efeitos visuais',
     effectsHigh: 'Espetaculares',
     effectsLow: 'Desempenho',
     sound: 'Som',
     soundEffects: 'Efeitos sonoros',
-    volume: 'Volume',
     voiceEnabled: 'Comentário falado',
+    volume: 'Volume',
     voiceSelect: 'Voz',
     voiceRate: 'Velocidade',
     voicePitch: 'Tom',
     testVoice: 'Testar a voz',
     language: 'Idioma',
     account: 'Conta',
-    premove: 'Permitir pré-lances',
+  },
+
+  homeIn: {
+    start: 'Começar',
+    analyseAGame: 'Analisar uma partida',
+  },
+
+  chemin: {
+    daily: 'Desafio do dia',
+    streak: 'Sequência',
   },
 
   auth: {
@@ -347,6 +688,8 @@ export const pt: Traduction = {
     emailOptional: 'opcional — serve apenas para recuperar sua senha',
     usernameHint: 'De 3 a 20 caracteres: letras, números, hífen e sublinhado.',
     passwordHint: 'No mínimo 8 caracteres.',
+    play: 'Jogar',
+    language: 'Idioma',
     errors: {
       usernameTaken: 'Esse nome de usuário já está em uso.',
       invalidCredentials: 'Nome de usuário ou senha incorretos.',
@@ -355,9 +698,185 @@ export const pt: Traduction = {
       emailTaken: 'Esse endereço já está em uso.',
       generic: 'Algo deu errado. Tente de novo.',
     },
+    google: {
+      chooseSubmit: 'Criar minha conta',
+    },
+  },
+
+  lesson: {
+    previous: 'Anterior',
+    nextLesson: 'Próxima lição',
+    trapResume: 'Continuar',
+  },
+
+  lessonExtra: {
+    showMe: 'Mostre-me',
+  },
+
+  draw: {
+    title: 'Sorteio',
+    white: 'Brancas',
+    black: 'Pretas',
+  },
+
+  studies: {
+    share: 'Compartilhar',
+  },
+
+  tools: {
+    drawTitle: 'Sorteio',
+    arbiterTitle: 'Guia de arbitragem',
+  },
+
+  community: {
+    title: 'Comunidade',
+  },
+
+  misc: {
+    readMore: 'Ler mais',
+    dailyQuest: 'Missão do dia',
+    yourTurn: 'Sua vez',
+    stopReading: 'Parar a leitura',
+  },
+
+  quests: {
+    left: 'Faltam {n} missões hoje.',
+    leftOne: 'Falta {n} missão hoje.',
+    dailyAction: 'Procurar o lance',
+    play: 'Jogar uma partida',
+  },
+
+  last: {
+    readMore: 'Ler mais',
+    board: 'Tabuleiro',
+    gameInProgress: 'Partida em andamento',
+  },
+
+  api: {
+    passwordTooShort: 'Senha curta demais (mínimo de 8 caracteres).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Brilhante',
+    },
+    great: {
+      label: 'Lance único',
+    },
+    best: {
+      label: 'Melhor lance',
+    },
+    excellent: {
+      label: 'Excelente',
+    },
+    inaccuracy: {
+      label: 'Imprecisão',
+    },
+    mistake: {
+      label: 'Erro',
+    },
+    blunder: {
+      label: 'Erro grave',
+    },
+    miss: {
+      label: 'Oportunidade perdida',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Iniciante',
+    confirme: 'Avançado',
+  },
+
+  arbitrage: {
+    paceRapid: 'Rápida',
+    paceBlitz: 'Blitz',
+  },
+
+  meta: {
+    installDesktop: 'Instalar no computador',
+    about: 'Sobre',
+    admin: 'Administração',
+    friends: 'Amigos',
+    analysis: 'Analisar uma partida',
+    learn: 'Aprender',
+    levelTest: 'Teste de nível',
+    career: 'Carreira',
+    leaderboard: 'Classificação',
+    community: 'Comunidade',
+    signIn: 'Entrar',
+    correspondence: 'Correspondência',
+    credits: 'Créditos e licenças',
+    studies: 'Estudos',
+    endgames: 'Finais',
+    glossary: 'Glossário',
+    play: 'Jogar',
+    computer: 'Contra o computador',
+    computerDesc: 'Vinte e cinco níveis, do primeiro lance ao grande mestre.',
+    watch: 'Assistir a uma partida',
+    elo: 'Calculadora de Elo',
+    tools: 'Ferramentas',
+    draw: 'Sorteio',
+    openings: 'Aberturas',
+    more: 'Mais',
+    settings: 'Preferências',
+    puzzles: 'Táticas',
+    rush: 'Puzzle rush',
+    stats: 'Estatísticas',
+    tournaments: 'Torneios',
+    vision: 'Visão',
+  },
+
+  crash: {
+    retry: 'Tentar de novo',
+  },
+
+  bits: {
+    analyse: 'Análise',
+  },
+
+  rest: {
+    doorAnalyse: 'Analisar uma partida',
+    community: 'Comunidade',
+    levelBeginner: 'Iniciante',
+    levelIntermediate: 'Intermediário',
+    levelAdvanced: 'Avançado',
+    white: 'Brancas',
+    black: 'Pretas',
+  },
+
+  admin: {
+    title: 'Administração',
+    tabTools: 'Ferramentas',
+    modeComputer: 'Contra o computador',
+    modeCorrespondence: 'Correspondência',
+    paceRapid: 'Rápida',
+    paceClassical: 'Clássica',
+    puzzles: 'Táticas',
+    statusCheckmate: 'Xeque-mate',
+    password: 'Senha',
+    white: 'Brancas',
+    black: 'Pretas',
+  },
+
+  parts: {
+    checkmate: 'Xeque-mate',
   },
 
   common: {
+    readMore: 'Ler mais',
+    moveNumber: 'Lance {n}',
+    moveNumberLower: 'lance {n}',
+    by: 'por {nom}',
+    white: 'Brancas',
+    black: 'Pretas',
+    bullet: 'Bullet',
+    blitz: 'Blitz',
+    rapid: 'Rápida',
+    classical: 'Clássica',
+    correspondence: 'Correspondência',
+    puzzle: 'Táticas',
+    versus: 'contra {nom}',
     loading: 'Carregando…',
     error: 'Erro',
     retry: 'Tentar de novo',

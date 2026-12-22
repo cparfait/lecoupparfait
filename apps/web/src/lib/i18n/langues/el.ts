@@ -16,6 +16,7 @@ export const el: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Τα υπόλοιπα της ενότητας {rubrique}',
     home: 'Αρχική',
     play: 'Παίξε',
     career: 'Καριέρα',
@@ -26,6 +27,11 @@ export const el: Traduction = {
     analysis: 'Ανάλυση',
     vision: 'Ματιά στη σκακιέρα',
     glossary: 'Γλωσσάρι',
+    famRegles: 'Κανόνες',
+    famPieces: 'Κομμάτια και υλικό',
+    famPhases: 'Φάσεις της παρτίδας',
+    famEvaluation: 'Αξιολόγηση και παιχνίδι',
+    famMotifs: 'Τακτικά μοτίβα',
     leaderboard: 'Κατάταξη',
     friends: 'Φίλοι',
     editor: 'Επεξεργαστής',
@@ -35,7 +41,6 @@ export const el: Traduction = {
     signUp: 'Δημιουργία λογαριασμού',
     signOut: 'Αποσύνδεση',
     menu: 'Μενού',
-
     community: 'Κοινότητα',
     tools: 'Εργαλεία',
     more: 'Περισσότερα',
@@ -43,8 +48,10 @@ export const el: Traduction = {
     account: 'Λογαριασμός',
     about: 'Σχετικά',
     credits: 'Ευχαριστίες και άδειες',
+    installDesktop: 'Εγκατάσταση στον υπολογιστή',
+    privacy: 'Απόρρητο',
     admin: 'Διαχείριση',
-
+    updatesAvailable: 'Διαθέσιμες ενημερώσεις: {n}',
     vsComputer: 'Με τον υπολογιστή',
     vsFriend: 'Με κάποιον',
     localGame: 'Δύο σε αυτή την οθόνη',
@@ -63,7 +70,6 @@ export const el: Traduction = {
     eloCalculator: 'Υπολογιστής Elo',
     draw: 'Κλήρωση',
     arbiter: 'Βοήθημα διαιτησίας',
-
     vsComputerHint: '20 επίπεδα, 7 χαρακτήρες',
     vsFriendHint: 'ένας σύνδεσμος, ή μέρες ανά κίνηση',
     localGameHint: 'δύο άτομα, μία συσκευή',
@@ -72,11 +78,11 @@ export const el: Traduction = {
     drawHint: 'χρώματα, ζευγάρια, σειρά',
     arbiterHint: 'οι κανόνες που συζητιούνται, σε μία σελίδα',
     correspondenceHint: 'οι παρτίδες όπου παίζεις εσύ',
-    watchHint: 'οι παρτίδες σε εξέλιξη',
     tournamentsHint: 'αρένα: μπαίνεις και βγαίνεις όποτε θες',
     leaderboardHint: 'ποιοι παίζουν εδώ, και σε τι επίπεδο',
     friendsHint: 'η λίστα σου και οι προκλήσεις που έλαβες',
     statsHint: 'τι λένε οι παρτίδες σου για το παιχνίδι σου',
+    watchHint: 'οι παρτίδες σε εξέλιξη',
     lessonsHint: '{n} μαθήματα, από το μηδέν ως το ρεπερτόριο',
     palierHint: 'τι σου κοστίζει πόντους στο επίπεδό σου',
     principesHint: 'η υπενθύμιση πριν από κάθε κίνηση, και οι αρχές',
@@ -90,9 +96,19 @@ export const el: Traduction = {
     analyseGameHint: 'κίνηση προς κίνηση, με τους λόγους',
     studiesHint: 'οι σχολιασμένες θέσεις σου',
     editorHint: 'να στήσεις μια θέση',
+    levelTest: 'Τεστ επιπέδου',
+    levelTestHint: 'έξι λεπτά για να μάθεις πού βρίσκεσαι',
+    progress: 'Βελτίωση',
+    listen: 'Άκου το πρόγραμμα',
+    listenHint: 'τα μαθήματα διαβασμένα δυνατά',
+    groupLearn: 'Μάθε',
+    groupTrain: 'Εξασκήσου',
+    groupReference: 'Αναφορά',
   },
 
   home: {
+    statsLevels: 'επίπεδα αντιπάλων, από {min} έως {max} Έλο',
+    statsTablebase: 'κομμάτια: φινάλε λυμένα στην εντέλεια',
     heroTitle: 'Το σκάκι, επιτέλους εξηγημένο.',
     heroSubtitle:
       'Μια μηχανή που δεν λέει μόνο ποια κίνηση να παίξεις, αλλά και **γιατί**. Μια φωνή που σε συνοδεύει. Και μηδέν ευρώ, για πάντα.',
@@ -117,9 +133,31 @@ export const el: Traduction = {
       freeBody:
         'Καμία πληρωμένη λειτουργία, κανένας ιχνηλάτης, κανένα δεδομένο προς πώληση. Ο κώδικας είναι υπό άδεια AGPL: φιλοξένησέ τον μόνος σου, αν θες.',
     },
+    badge: '100% δωρεάν · ανοιχτός κώδικας · χωρίς διαφημίσεις',
+    heroTitleTop: 'Το σκάκι,',
+    heroTitleBottom: 'επιτέλους με εξηγήσεις.',
+    noSignup: 'Δεν χρειάζεται εγγραφή για να παίξεις ή να μάθεις.',
+    accountBefore: 'Ένας λογαριασμός —',
+    accountLink: 'δωρεάν, όνομα χρήστη και κωδικός',
+    accountAfter:
+      '— προσθέτει την πρόκληση της ημέρας, το σερί σου, τη βαθμολογία σου ανά χρόνο σκέψης και το ιστορικό των παρτίδων σου.',
+    goFurther: 'Προχώρα παραπέρα',
     statsGames: 'παρτίδες που παίχτηκαν',
     statsPuzzles: 'διαθέσιμα προβλήματα',
     statsOpenings: 'καταγεγραμμένα ανοίγματα',
+    startTitle: 'Από πού να αρχίσω;',
+    discoverTitle: 'Ανακαλύπτω το σκάκι',
+    discoverHint: 'Πρώτο μάθημα · {lecon} · {minutes} λεπτά',
+    knowTitle: 'Ξέρω ήδη να παίζω',
+    knowHint: 'Τεστ επιπέδου · {n} θέσεις',
+    playTitle: 'Θέλω απλώς να παίξω',
+    playHint: 'Εναντίον του υπολογιστή · {n} επίπεδα · χωρίς λογαριασμό',
+    catalogTitle: 'Αρκετά για να βελτιώνεσαι για χρόνια',
+    dailyNeedsAccount: 'Χρειάζεται δωρεάν λογαριασμό — αυτός κρατά το σερί των ημερών σου',
+  },
+
+  credits: {
+    title: 'Ευχαριστίες και άδειες',
   },
 
   play: {
@@ -134,18 +172,180 @@ export const el: Traduction = {
     watchGame: 'Δες μια παρτίδα',
     watchBlurb: 'Παρακολούθησε ζωντανά παρτίδες άλλων, κίνηση προς κίνηση.',
     correspondence: 'Δι’ αλληλογραφίας',
+    correspondenceShort: 'μια κίνηση όποτε μπορείς, μέσα σε αρκετές μέρες',
     correspondenceBlurb:
       'Μια κίνηση όποτε μπορείς, μέσα σε μέρες. Κανείς δεν περιμένει μπροστά στην οθόνη.',
     arena: 'Αρένα',
     arenaBlurb:
       'Τουρνουά όπου μπαίνεις και βγαίνεις όποτε θες, με νέο ζευγάρωμα μετά από κάθε παρτίδα.',
+    lobbyIntro:
+      'Εναντίον της μηχανής για προπόνηση στον ρυθμό σου, εναντίον φίλου για τη χαρά του παιχνιδιού ή δύο στην ίδια οθόνη.',
+    vsComputerDetail: '20 επίπεδα · 7 προσωπικότητες · από 100 έως 3200 Έλο',
+    vsFriendDetail: 'Από 15 δευτερόλεπτα έως 14 μέρες ανά κίνηση · σύνδεσμος ή φίλος',
+    correspondenceDetail: 'Μια κίνηση όποτε μπορείς · 1 έως 14 μέρες ανά κίνηση',
+    localDetail: 'Η σκακιέρα γυρίζει μετά από κάθε κίνηση, αν το θέλεις',
+    arenaDetail: 'Έρχεσαι όποτε θες, φεύγεις όποτε θες',
+    watchDetail: 'Οι παρτίδες σε εξέλιξη, κίνηση προς κίνηση',
+    opponentsTitle: 'Οι τεχνητοί αντίπαλοί σου',
+    opponentsHint:
+      'Ο καθένας παίζει πραγματικά διαφορετικά: όταν επιλέγει κίνηση, γέρνει προς αυτό που του αρέσει.',
+    allPortraits: 'Όλα τα πορτρέτα',
     white: 'τα λευκά',
     black: 'τα μαύρα',
     timeControl: 'Χρόνος',
     start: 'Ξεκίνα την παρτίδα',
   },
 
+  computer: {
+    back: 'Πίσω στην επιλογή τρόπου',
+    intro: '{n} επίπεδα, {p} προσωπικότητες. Διάλεξε αντίπαλο λίγο πάνω από σένα.',
+    badFen: 'Αυτή η θέση δεν παίζεται.',
+    resume: 'Έχεις παρτίδα σε εξέλιξη',
+    resumeDetail:
+      'Εναντίον {moteur}, επίπεδο {niveau} · {couleur} · {coups} μισές κινήσεις, {depuis}.',
+    forget: 'Ξέχνα την',
+    step1: 'Ποιον αντιμετωπίζεις;',
+    opponentGroup: 'Αντίπαλος',
+    noneBeaten:
+      'Κανένα επίπεδο δεν έχει νικηθεί ακόμη. Ξεκίνα από το πρώτο — μαθαίνει μαζί με σένα.',
+    bestBeaten: 'Υψηλότερο επίπεδο που νίκησες:',
+    winsOf: '{victoires} νίκες σε {parties} παρτίδες.',
+    oneWinOf: '{victoires} νίκη σε {parties} παρτίδες.',
+    nextToBeat: 'Αντιμετώπισε το επίπεδο {niveau}, το επόμενο που πρέπει να νικήσεις',
+    playStyle: 'Στυλ παιχνιδιού',
+    styleHuman: 'Ανθρώπινο (Maia)',
+    styleHumanHint: 'Δίκτυο εκπαιδευμένο σε εκατομμύρια πραγματικές παρτίδες',
+    styleEngine: 'Μηχανή (Stockfish)',
+    styleEngineHint: 'Η ισχυρότερη στον κόσμο, περιορισμένη στο επίπεδο που διάλεξες',
+    step2: 'Το χρώμα σου και ο χρόνος σκέψης',
+    yourColour: 'Το χρώμα σου',
+    colour: 'Χρώμα',
+    whiteStarts: 'Τα Λευκά ξεκινούν. Για να μάθεις, κάνε εναλλαγή.',
+    randomColour: 'Τυχαίο χρώμα',
+    step3: 'Στη διάρκεια της παρτίδας',
+    ratedNeedsAccount: 'Χρειάζεται λογαριασμό: εκεί κρατιέται η βαθμολογία.',
+    ratedHint:
+      'Το αποτέλεσμα αλλάζει τη βαθμολογία σου σε αυτόν τον χρόνο. Σε αντάλλαγμα: χωρίς αναιρέσεις, χωρίς υποδείξεις, χωρίς σχόλια.',
+    commentaryEach: 'Σχολιασμός κάθε κίνησης',
+    commentaryRated:
+      'Δεν διατίθεται σε βαθμολογημένη παρτίδα: το σχόλιο δείχνει την καλύτερη κίνηση.',
+    commentaryHint:
+      'Τι αξίζει η κίνησή σου, οι καλύτερες επιλογές και ο λόγος τους, διαβασμένα δυνατά. Συνιστάται για αρχή.',
+    commentaryOpponent: 'Σχολιασμός και του αντιπάλου',
+    commentaryOpponentHint:
+      'Διπλάσια σχόλια. Περισσότερο για να αναλύσεις μια παρτίδα παρά για να την παίξεις.',
+    summaryRated: 'βαθμολογημένη παρτίδα',
+    summaryCoach: 'προπονητής ενεργός',
+    summaryPlain: 'χωρίς σχόλια',
+    engineLoading: 'Φόρτωση της μηχανής…',
+    thinking: 'σκέφτεται…',
+    engineLevel: 'Επίπεδο {niveau}',
+    backToGame: 'Πίσω στην παρτίδα',
+    continuePlays: 'Συνέχεια — παίζει {adversaire}',
+    reviewingGame: 'Ξαναβλέπεις την παρτίδα. Τίποτα δεν σβήνεται.',
+    reviewingMove: 'Ξαναβλέπεις την παρτίδα — κίνηση {coup}. Τίποτα δεν σβήνεται.',
+    shouldHavePlayed:
+      'Έπρεπε να παιχτεί {conseille} αντί για {joue} — το μπλε βέλος δείχνει εκείνη την κίνηση στην προηγούμενη θέση, όχι κίνηση για τώρα.',
+    enginePreferred:
+      'Η κίνησή σου είναι εντάξει. Η μηχανή προτιμούσε λίγο το {conseille} — το μπλε βέλος το δείχνει στην προηγούμενη θέση, όχι ως κίνηση για τώρα.',
+    gameOptions: 'Επιλογές παρτίδας',
+    yourMove: 'Η κίνησή σου',
+    advisedMove: 'Προτεινόμενη κίνηση (αρ. {rang})',
+    evaluation: 'Αξιολόγηση: {score}.',
+    hintFailed: 'Δεν μπορεί να υπολογιστεί υπόδειξη αυτή τη στιγμή.',
+    hintTitle: 'Ζήτα από τη μηχανή την καλύτερη κίνηση',
+    undoTitle: 'Αναιρεί την τελευταία σου κίνηση και την απάντηση του υπολογιστή',
+    undoAria: 'Αναίρεση της τελευταίας σου κίνησης',
+    backToChapter: 'Πίσω στο κεφάλαιο {n}',
+    backToTournament: 'Πίσω στο τουρνουά',
+    otherSession: 'Άλλη προπόνηση',
+    tcUnlimited: 'Χωρίς όριο',
+    opponentStrength: '≈ {elo} Έλο · επίπεδο {n} από {total}',
+    ladderLabel: 'Διάλεξε το επίπεδο του αντιπάλου, από 1 έως {n}',
+    ladderCard: 'Επίπεδο {n}, {nom}, περίπου {elo} Έλο',
+    ladderLevel: 'Επίπεδο {n}',
+    ladderBeaten: 'το έχεις νικήσει',
+    ladderTier: 'Βαθμίδα «{palier}». Δεν ξέρεις το επίπεδό σου;',
+    ladderTest: 'Θα σου το πει το τεστ επιπέδου',
+    leaveTitle: 'Έξοδος από την παρτίδα σε εξέλιξη;',
+    leaveHint: 'Γυρίζεις στις ρυθμίσεις για να ξεκινήσεις άλλη.',
+    leaveAction: 'Έξοδος από την παρτίδα',
+  },
+
+  live: {
+    hintFailed: 'Δεν μπορεί να υπολογιστεί υπόδειξη αυτή τη στιγμή.',
+  },
+
+  appariement: {
+    back: 'Πίσω',
+    cancel: 'Άκυρο',
+  },
+
+  friendGame: {
+    timeControl: 'Χρόνος',
+    yourColour: 'Το χρώμα σου',
+    colourRandom: 'Τυχαία',
+    colourWhite: 'Λευκά',
+    colourBlack: 'Μαύρα',
+    copyFailed: 'Η αντιγραφή απέτυχε',
+  },
+
+  next: {
+    dailyWorth:
+      'Ίδια για όλους στο επίπεδό σου, και αξίζει {xp} από τους {total} πόντους της ημέρας. ',
+    careerChapter: 'Καριέρα · κεφάλαιο {n}',
+    someoneWaits: 'Κάποιος σε περιμένει',
+    yourTurnAgainst: 'Είναι η σειρά σου εναντίον {adversaire}',
+    opponentOnline: 'Είναι σε σύνδεση, μπροστά στη σκακιέρα.',
+    opponentOffline: 'Αποσυνδέθηκε, αλλά η παρτίδα ισχύει ακόμη.',
+    playMyMove: 'Κάνω την κίνησή μου',
+    gamesWaiting: '{n} παρτίδες περιμένουν την κίνησή σου',
+    oneGameWaiting: 'Μια παρτίδα περιμένει την κίνησή σου',
+    correspondenceDetail: 'Στην αλληλογραφία παίζεις όποτε θέλεις — αλλά παίζεις.',
+    goThere: 'Πήγαινε εκεί',
+    gameInProgress: 'Παρτίδα σε εξέλιξη',
+    gameContinues: 'Η παρτίδα σου εναντίον {adversaire} συνεχίζεται',
+    gameWaitsOpponent: 'Η παρτίδα σου περιμένει αντίπαλο',
+    thinking: 'Ο αντίπαλος σκέφτεται. Η θέση σου κρατιέται.',
+    nobodyOpened: 'Κανείς δεν άνοιξε ακόμη τον σύνδεσμό σου.',
+    backToBoard: 'Πίσω στη σκακιέρα',
+    gameLeftOpen: 'Παρτίδα σε εκκρεμότητα',
+    computerLeftOpen: 'Η παρτίδα σου με τον υπολογιστή έμεινε ανοιχτή',
+    halfMovesPlayed: 'Παίχτηκαν {n} μισές κινήσεις. Σε περιμένει όπως ήταν.',
+    oneHalfMovePlayed: 'Παίχτηκε {n} μισή κίνηση. Σε περιμένει όπως ήταν.',
+    resume: 'Συνέχεια',
+    dailyChallenge: 'Η πρόκληση της ημέρας',
+    onePositionOnly: 'Μία θέση, μόνο μία, ως τα μεσάνυχτα',
+    otherQuestsWait: 'Άλλες {n} αποστολές περιμένουν πιο κάτω.',
+    oneOtherQuestWaits: 'Άλλη {n} αποστολή περιμένει πιο κάτω.',
+    lastQuest: 'Είναι η τελευταία σου αποστολή για σήμερα.',
+    findTheMove: 'Βρες την κίνηση',
+    aDailyQuest: 'Μια αποστολή της ημέρας',
+    pointsOfDay: '{xp} / {total} πόντοι για σήμερα.',
+    questsLeft: ' Ακόμη {n} αποστολές πριν τα μεσάνυχτα.',
+    lastQuestBefore: ' Τελευταία αποστολή πριν τα μεσάνυχτα.',
+    careerResumes: 'Η διαδρομή σου συνεχίζεται από εκεί που την άφησες.',
+    nothingUrgent: 'Τίποτα επείγον',
+    allUpToDate: 'Όλα είναι έτοιμα',
+    allUpToDateDetail:
+      'Η πρόκληση λύθηκε, καμία παρτίδα δεν περιμένει. Μένει η χαρά του παιχνιδιού.',
+    playAGame: 'Παίξε μια παρτίδα',
+  },
+
+  myGames: {
+    vsComputer: 'Με τον υπολογιστή',
+    vsSomeone: 'Με κάποιον',
+  },
+
+  guided2: {
+    next: 'Επόμενο',
+  },
+
   game: {
+    timeLeftOf: 'Χρόνος που απομένει: {nom}',
+    writesToYou: 'Μήνυμα από {nom}',
+    unreadMessages: '{n} αδιάβαστα μηνύματα',
+    unreadMessagesOne: '{n} αδιάβαστο μήνυμα',
     yourTurn: 'Η σειρά σου',
     opponentTurn: 'Ο αντίπαλος σκέφτεται…',
     thinking: 'Σκέφτεται…',
@@ -179,6 +379,48 @@ export const el: Traduction = {
     byFiftyMoves: 'με τον κανόνα των πενήντα κινήσεων',
     byInsufficientMaterial: 'ανεπαρκές υλικό',
     ratingChange: 'Βαθμολογία',
+    over: {
+      whiteWins: 'Κερδίζουν τα Λευκά',
+      blackWins: 'Κερδίζουν τα Μαύρα',
+      win: 'Νίκη!',
+      loss: 'Ήττα',
+      draw: 'Ισοπαλία',
+      close: 'Κλείσιμο',
+      against: 'εναντίον {adversaire}',
+      moveCount: '{n} κινήσεις',
+      moveCountOne: '{n} κίνηση',
+      share: 'Κοινοποίηση',
+      shareWin: 'Νίκησα στο σκάκι, αντίπαλος: {adversaire}, σε {coups}. Σειρά σου!',
+      shareLoss: 'Έχασα στο σκάκι, αντίπαλος: {adversaire}, σε {coups}. Μπορείς καλύτερα;',
+      shareDraw: 'Ισοπαλία, αντίπαλος: {adversaire}, σε {coups}. Μπορείς καλύτερα;',
+      shareLocal: 'Μια παρτίδα σκάκι τελείωσε σε {coups}. Παίζουμε μία;',
+      shareCopied: 'Το αποτέλεσμα αντιγράφηκε',
+      shareCopiedHint: 'Επικόλλησέ το όπου θέλεις.',
+      shareFailed: 'Η αντιγραφή απέτυχε',
+      notRated: 'Μη βαθμολογημένη παρτίδα:',
+      timeoutNoMate: 'ο χρόνος τελείωσε, αλλά ο αντίπαλος δεν μπορούσε πια να κάνει ματ',
+      questTitle: 'Αποστολή της ημέρας',
+      questDone: '— έγινε',
+      questAllDone: 'Όλες οι αποστολές της ημέρας έγιναν.',
+      questRemaining: 'Σου μένει {n} αποστολή σήμερα.',
+      questRemainingPlural: 'Σου μένουν {n} αποστολές σήμερα.',
+      questTodo: 'Όχι ακόμη: χρειάζεται νίκη. Άλλη μία παρτίδα και έγινε.',
+      backToQuests: 'Πίσω στις αποστολές της ημέρας',
+      playAgain: 'Παίξε άλλη μία παρτίδα',
+      backToMenu: 'Πίσω στο μενού',
+    },
+    reasons: {
+      checkmate: 'με ματ',
+      stalemate: 'με πατ — ο βασιλιάς δεν δέχεται σαχ, αλλά καμία κίνηση δεν είναι δυνατή',
+      resign: 'με εγκατάλειψη',
+      timeout: 'στον χρόνο',
+      draw: 'κατόπιν συμφωνίας',
+      insufficientMaterial: 'ανεπαρκές υλικό για ματ',
+      threefold: 'με τριπλή επανάληψη',
+      fiftyMoves: 'με τον κανόνα των πενήντα κινήσεων',
+      aborted: 'η παρτίδα ακυρώθηκε',
+      abandoned: 'η παρτίδα εγκαταλείφθηκε',
+    },
     view2D: 'Προβολή 2D',
     view3D: 'Προβολή 3D',
     switchView: 'Άλλαξε προβολή',
@@ -186,26 +428,31 @@ export const el: Traduction = {
 
   analysis: {
     title: 'Ανάλυση',
+    analyseAGame: 'Ανάλυσε μια παρτίδα',
+    summary: 'Απολογισμός παρτίδας',
+    accuracy: 'Ακρίβεια',
+    keyMoments: 'Κρίσιμες στιγμές',
     import: 'Εισαγωγή παρτίδας',
     importPlaceholder: 'Επικόλλησε εδώ ένα PGN, ένα FEN ή έναν κατάλογο κινήσεων…',
     analyse: 'Ξεκίνα την ανάλυση',
     analysing: 'Ανάλυση σε εξέλιξη…',
     depth: 'Βάθος',
-    accuracy: 'Ακρίβεια',
     bestMove: 'Καλύτερη κίνηση',
     yourMove: 'Η κίνησή σου',
     evaluation: 'Αξιολόγηση',
     evalBar: 'Μπάρα αξιολόγησης',
     whyBetter: 'Γιατί είναι καλύτερο',
     engineLines: 'Παραλλαγές της μηχανής',
-    summary: 'Απολογισμός παρτίδας',
-    keyMoments: 'Κρίσιμες στιγμές',
     openingPlayed: 'Άνοιγμα που παίχτηκε',
     estimatedLevel: 'Εκτιμώμενο επίπεδο',
     averageLoss: 'Μέση απώλεια',
     exportPgn: 'Εξαγωγή σε PGN',
     speak: 'Διάβασε φωναχτά',
     stopSpeaking: 'Σταμάτα την ανάγνωση',
+  },
+
+  commentary: {
+    resumeShort: 'Συνέχισε',
   },
 
   quality: {
@@ -222,9 +469,15 @@ export const el: Traduction = {
     miss: 'Χαμένη ευκαιρία',
   },
 
+  legend: {
+    played: 'Η κίνησή σου',
+    hint: 'Υπόδειξη',
+  },
+
   learn: {
     title: 'Μάθε',
     subtitle: 'Καθοδηγούμενα μαθήματα, με τον ρυθμό σου, με σκακιέρα και φωνή.',
+    ecouteTitle: 'Άκου το πρόγραμμα',
     chapters: 'Κεφάλαια',
     lessons: 'μαθήματα',
     minutes: 'λεπτά',
@@ -247,6 +500,36 @@ export const el: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Προβλήματα',
+    rush: 'Puzzle rush',
+    daily: 'Πρόκληση της ημέρας',
+    levelTest: 'Τεστ επιπέδου',
+  },
+
+  progress: {
+    title: 'Βελτίωση',
+    levelTest: 'Τεστ επιπέδου',
+    lessons: 'Καθοδηγούμενα μαθήματα',
+    career: 'Καριέρα',
+    puzzles: 'Προβλήματα',
+    daily: 'Πρόκληση της ημέρας',
+  },
+
+  level: {
+    title: 'Τεστ επιπέδου',
+  },
+
+  elo: {
+    title: 'Υπολογιστής Elo',
+  },
+
+  listen: {
+    title: 'Άκου το πρόγραμμα',
+    previousLesson: 'Προηγούμενο μάθημα',
+    nextLesson: 'Επόμενο μάθημα',
+  },
+
   puzzles: {
     title: 'Προβλήματα',
     subtitle: 'Έξι εκατομμύρια τακτικές θέσεις, ταξινομημένες κατά θέμα και επίπεδο.',
@@ -266,7 +549,30 @@ export const el: Traduction = {
     dailyPuzzle: 'Το πρόβλημα της ημέρας',
   },
 
+  session: {
+    commentEachMove: 'Σχολιασμός κάθε κίνησης',
+  },
+
+  revoir: {
+    analyse: 'Ανάλυσε μια παρτίδα',
+  },
+
+  rush: {
+    start: 'Ξεκίνα',
+  },
+
+  correspondence: {
+    title: 'Αλληλογραφία',
+    newGame: 'Νέα παρτίδα',
+  },
+
+  errors: {
+    playAGame: 'Παίξε μια παρτίδα',
+  },
+
   openings: {
+    movesCount: '{n} κινήσεις',
+    movesCountOne: '{n} κίνηση',
     title: 'Ανοίγματα',
     subtitle: '3810 καταγεγραμμένα ανοίγματα, εξηγημένα και παίξιμα.',
     explorer: 'Εξερευνητής',
@@ -278,7 +584,14 @@ export const el: Traduction = {
     whiteWins: 'Λευκά',
     draws: 'Ισοπαλίες',
     blackWins: 'Μαύρα',
+    bandBeginner: 'Αρχάριος',
     masterGames: 'Παρτίδες μαστόρων',
+  },
+
+  friends: {
+    decline: 'Αρνήσου',
+    timeControl: 'Χρόνος',
+    play: 'Παίξε',
   },
 
   profile: {
@@ -288,16 +601,36 @@ export const el: Traduction = {
     gamesPlayed: 'παρτίδες',
     winRate: 'Νίκες',
     bestWin: 'Καλύτερη νίκη',
-    recentGames: 'Πρόσφατες παρτίδες',
     statistics: 'Στατιστικά',
     ratingHistory: 'Εξέλιξη βαθμολογίας',
     strengths: 'Δυνατά σημεία',
     weaknesses: 'Προς βελτίωση',
+    recentGames: 'Πρόσφατες παρτίδες',
+    signOut: 'Αποσύνδεση',
+    emailConfirm: 'Επιβεβαίωση',
     memberSince: 'Μέλος από',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Ματ',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Φίλοι',
+    channelCorrespondence: 'Αλληλογραφία',
+    channelDailyChallenge: 'Πρόκληση της ημέρας',
+    dailyChallenge: 'Πρόκληση της ημέρας',
   },
 
   settings: {
     title: 'Ρυθμίσεις',
+    tabs: {
+      apparence: 'Εμφάνιση',
+      echiquier: 'Σκακιέρα',
+      son: 'Ήχος',
+    },
     appearance: 'Εμφάνιση',
     theme: 'Θέμα',
     themes: {
@@ -305,27 +638,39 @@ export const el: Traduction = {
       clair: 'Ανοιχτό',
     },
     board: 'Σκακιέρα',
-    pieceSet: 'Σετ κομματιών',
     boardTexture: 'Μοτίβο σκακιέρας',
+    pieceSet: 'Σετ κομματιών',
     defaultView: 'Προεπιλεγμένη προβολή',
+    white: 'με τα λευκά',
+    black: 'με τα μαύρα',
     coordinates: 'Εμφάνιση συντεταγμένων',
-    lastMoveHighlight: 'Τόνισε την τελευταία κίνηση',
     legalMoveHints: 'Δείξε τις νόμιμες κινήσεις',
+    lastMoveHighlight: 'Τόνισε την τελευταία κίνηση',
+    premove: 'Επίτρεψε προ-κινήσεις',
     animationSpeed: 'Ταχύτητα κίνησης',
     effects: 'Οπτικά εφέ',
     effectsHigh: 'Εντυπωσιακά',
     effectsLow: 'Απόδοση',
     sound: 'Ήχος',
     soundEffects: 'Ηχητικά εφέ',
-    volume: 'Ένταση',
     voiceEnabled: 'Προφορικό σχόλιο',
+    volume: 'Ένταση',
     voiceSelect: 'Φωνή',
     voiceRate: 'Ταχύτητα ομιλίας',
     voicePitch: 'Ύψος φωνής',
     testVoice: 'Δοκίμασε τη φωνή',
     language: 'Γλώσσα',
     account: 'Λογαριασμός',
-    premove: 'Επίτρεψε προ-κινήσεις',
+  },
+
+  homeIn: {
+    start: 'Ξεκίνα',
+    analyseAGame: 'Ανάλυσε μια παρτίδα',
+  },
+
+  chemin: {
+    daily: 'Πρόκληση της ημέρας',
+    streak: 'Σερί',
   },
 
   auth: {
@@ -343,6 +688,8 @@ export const el: Traduction = {
     emailOptional: 'προαιρετικό — χρησιμεύει μόνο για την ανάκτηση του κωδικού',
     usernameHint: 'Από 3 ως 20 χαρακτήρες: γράμματα, ψηφία, παύλα και κάτω παύλα.',
     passwordHint: 'Τουλάχιστον 8 χαρακτήρες.',
+    play: 'Παίξε',
+    language: 'Γλώσσα',
     errors: {
       usernameTaken: 'Αυτό το όνομα χρήστη είναι ήδη πιασμένο.',
       invalidCredentials: 'Λάθος όνομα χρήστη ή κωδικός.',
@@ -351,9 +698,185 @@ export const el: Traduction = {
       emailTaken: 'Αυτή η διεύθυνση χρησιμοποιείται ήδη.',
       generic: 'Κάτι πήγε στραβά. Ξαναπροσπάθησε.',
     },
+    google: {
+      chooseSubmit: 'Δημιούργησε τον λογαριασμό μου',
+    },
+  },
+
+  lesson: {
+    previous: 'Προηγούμενο',
+    nextLesson: 'Επόμενο μάθημα',
+    trapResume: 'Συνέχισε',
+  },
+
+  lessonExtra: {
+    showMe: 'Δείξε μου',
+  },
+
+  draw: {
+    title: 'Κλήρωση',
+    white: 'Λευκά',
+    black: 'Μαύρα',
+  },
+
+  studies: {
+    share: 'Μοιράσου',
+  },
+
+  tools: {
+    drawTitle: 'Κλήρωση',
+    arbiterTitle: 'Βοήθημα διαιτησίας',
+  },
+
+  community: {
+    title: 'Κοινότητα',
+  },
+
+  misc: {
+    readMore: 'Διάβασε περισσότερα',
+    dailyQuest: 'Αποστολή της ημέρας',
+    yourTurn: 'Η σειρά σου',
+    stopReading: 'Σταμάτα την ανάγνωση',
+  },
+
+  quests: {
+    left: 'Σου μένουν {n} αποστολές σήμερα.',
+    leftOne: 'Σου μένει {n} αποστολή σήμερα.',
+    dailyAction: 'Βρες την κίνηση',
+    play: 'Παίξε μια παρτίδα',
+  },
+
+  last: {
+    readMore: 'Διάβασε περισσότερα',
+    board: 'Σκακιέρα',
+    gameInProgress: 'Παρτίδα σε εξέλιξη',
+  },
+
+  api: {
+    passwordTooShort: 'Ο κωδικός είναι πολύ σύντομος (τουλάχιστον 8 χαρακτήρες).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Λαμπρή',
+    },
+    great: {
+      label: 'Μοναδική κίνηση',
+    },
+    best: {
+      label: 'Καλύτερη κίνηση',
+    },
+    excellent: {
+      label: 'Εξαιρετική',
+    },
+    inaccuracy: {
+      label: 'Ανακρίβεια',
+    },
+    mistake: {
+      label: 'Λάθος',
+    },
+    blunder: {
+      label: 'Σοβαρό λάθος',
+    },
+    miss: {
+      label: 'Χαμένη ευκαιρία',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Αρχάριος',
+    confirme: 'Προχωρημένος',
+  },
+
+  arbitrage: {
+    paceRapid: 'Ράπιντ',
+    paceBlitz: 'Μπλιτς',
+  },
+
+  meta: {
+    installDesktop: 'Εγκατάσταση στον υπολογιστή',
+    about: 'Σχετικά',
+    admin: 'Διαχείριση',
+    friends: 'Φίλοι',
+    analysis: 'Ανάλυσε μια παρτίδα',
+    learn: 'Μάθε',
+    levelTest: 'Τεστ επιπέδου',
+    career: 'Καριέρα',
+    leaderboard: 'Κατάταξη',
+    community: 'Κοινότητα',
+    signIn: 'Σύνδεση',
+    correspondence: 'Αλληλογραφία',
+    credits: 'Ευχαριστίες και άδειες',
+    studies: 'Μελέτες',
+    endgames: 'Φινάλε',
+    glossary: 'Γλωσσάρι',
+    play: 'Παίξε',
+    computer: 'Με τον υπολογιστή',
+    computerDesc: 'Είκοσι πέντε επίπεδα, από την πρώτη κίνηση ως τον γκρανμάστερ.',
+    watch: 'Δες μια παρτίδα',
+    elo: 'Υπολογιστής Elo',
+    tools: 'Εργαλεία',
+    draw: 'Κλήρωση',
+    openings: 'Ανοίγματα',
+    more: 'Περισσότερα',
+    settings: 'Ρυθμίσεις',
+    puzzles: 'Προβλήματα',
+    rush: 'Puzzle rush',
+    stats: 'Στατιστικά',
+    tournaments: 'Τουρνουά',
+    vision: 'Ματιά στη σκακιέρα',
+  },
+
+  crash: {
+    retry: 'Ξαναπροσπάθησε',
+  },
+
+  bits: {
+    analyse: 'Ανάλυση',
+  },
+
+  rest: {
+    doorAnalyse: 'Ανάλυσε μια παρτίδα',
+    community: 'Κοινότητα',
+    levelBeginner: 'Αρχάριος',
+    levelIntermediate: 'Μεσαίος',
+    levelAdvanced: 'Προχωρημένος',
+    white: 'Λευκά',
+    black: 'Μαύρα',
+  },
+
+  admin: {
+    title: 'Διαχείριση',
+    tabTools: 'Εργαλεία',
+    modeComputer: 'Με τον υπολογιστή',
+    modeCorrespondence: 'Αλληλογραφία',
+    paceRapid: 'Ράπιντ',
+    paceClassical: 'Κλασικό',
+    puzzles: 'Προβλήματα',
+    statusCheckmate: 'Ματ',
+    password: 'Κωδικός',
+    white: 'Λευκά',
+    black: 'Μαύρα',
+  },
+
+  parts: {
+    checkmate: 'Ματ',
   },
 
   common: {
+    readMore: 'Διάβασε περισσότερα',
+    moveNumber: 'Κίνηση {n}',
+    moveNumberLower: 'κίνηση {n}',
+    by: 'από {nom}',
+    white: 'Λευκά',
+    black: 'Μαύρα',
+    bullet: 'Bullet',
+    blitz: 'Μπλιτς',
+    rapid: 'Ράπιντ',
+    classical: 'Κλασικό',
+    correspondence: 'Αλληλογραφία',
+    puzzle: 'Προβλήματα',
+    versus: 'εναντίον {nom}',
     loading: 'Φόρτωση…',
     error: 'Σφάλμα',
     retry: 'Ξαναπροσπάθησε',

@@ -23,6 +23,7 @@ export const ar: Traduction = {
   },
 
   nav: {
+    restOfSection: 'بقية قسم {rubrique}',
     home: 'الرئيسية',
     play: 'العب',
     career: 'المسيرة',
@@ -33,6 +34,11 @@ export const ar: Traduction = {
     analysis: 'التحليل',
     vision: 'رؤية الرقعة',
     glossary: 'المصطلحات',
+    famRegles: 'القواعد',
+    famPieces: 'القطع والمادة',
+    famPhases: 'مراحل المباراة',
+    famEvaluation: 'التقييم واللعب',
+    famMotifs: 'الأنماط التكتيكية',
     leaderboard: 'الترتيب',
     friends: 'الأصدقاء',
     editor: 'المحرّر',
@@ -42,7 +48,6 @@ export const ar: Traduction = {
     signUp: 'إنشاء حساب',
     signOut: 'تسجيل الخروج',
     menu: 'القائمة',
-
     community: 'المجتمع',
     tools: 'الأدوات',
     more: 'المزيد',
@@ -50,8 +55,10 @@ export const ar: Traduction = {
     account: 'الحساب',
     about: 'عن المشروع',
     credits: 'شكر وتراخيص',
+    installDesktop: 'التثبيت على الحاسوب',
+    privacy: 'الخصوصية',
     admin: 'الإدارة',
-
+    updatesAvailable: 'التحديثات المتاحة: {n}',
     vsComputer: 'ضد الحاسوب',
     vsFriend: 'ضد شخص',
     localGame: 'اثنان على هذه الشاشة',
@@ -70,7 +77,6 @@ export const ar: Traduction = {
     eloCalculator: 'حاسبة إيلو',
     draw: 'القرعة',
     arbiter: 'مذكّرة التحكيم',
-
     vsComputerHint: '20 مستوى، 7 طباع',
     vsFriendHint: 'رابط واحد، أو أيام لكل نقلة',
     localGameHint: 'اثنان، على جهاز واحد',
@@ -79,11 +85,11 @@ export const ar: Traduction = {
     drawHint: 'الألوان والمواجهات وترتيب البدء',
     arbiterHint: 'القواعد المختلَف عليها، في صفحة واحدة',
     correspondenceHint: 'المباريات التي عليك الدور فيها',
-    watchHint: 'المباريات الجارية',
     tournamentsHint: 'حلبة: تدخل وتخرج متى شئت',
     leaderboardHint: 'من يلعب هنا، وبأي مستوى',
     friendsHint: 'قائمتك والتحديات الواردة',
     statsHint: 'ما تقوله مبارياتك عن لعبك',
+    watchHint: 'المباريات الجارية',
     lessonsHint: '{n} درسًا، من الصفر إلى ذخيرة افتتاحية',
     palierHint: 'ما يكلّفك نقاطًا في مستواك',
     principesHint: 'تذكِرة ما قبل كل نقلة، والمبادئ',
@@ -97,9 +103,19 @@ export const ar: Traduction = {
     analyseGameHint: 'نقلة بنقلة، مع الأسباب',
     studiesHint: 'وضعياتك المشروحة',
     editorHint: 'تركيب وضعية',
+    levelTest: 'اختبار المستوى',
+    levelTestHint: 'ست دقائق لتعرف مستواك',
+    progress: 'تحسين المستوى',
+    listen: 'الاستماع إلى البرنامج',
+    listenHint: 'الدروس مقروءة بصوت عالٍ',
+    groupLearn: 'التعلّم',
+    groupTrain: 'التدريب',
+    groupReference: 'مراجع',
   },
 
   home: {
+    statsLevels: 'مستوى للخصوم، من {min} إلى {max} إيلو',
+    statsTablebase: 'قطع: نهايات محلولة بإتقان',
     heroTitle: 'الشطرنج، مشروحًا أخيرًا.',
     heroSubtitle:
       'محرّك لا يكتفي بقول أي نقلة تلعب، بل يقول **لماذا**. وصوت يرافقك. وبلا مقابل، إلى الأبد.',
@@ -123,9 +139,30 @@ export const ar: Traduction = {
       freeBody:
         'لا ميزة مدفوعة، ولا متعقِّب، ولا بيانات تُباع. الشيفرة برخصة AGPL: استضفها بنفسك إن شئت.',
     },
+    badge: 'مجاني 100% · مفتوح المصدر · بلا إعلانات',
+    heroTitleTop: 'الشطرنج،',
+    heroTitleBottom: 'مشروحًا أخيرًا.',
+    noSignup: 'لا حاجة إلى التسجيل للعب أو التعلّم.',
+    accountBefore: 'الحساب —',
+    accountLink: 'مجاني، اسم مستخدم وكلمة مرور',
+    accountAfter: '— يضيف تحدي اليوم وسلسلتك وتصنيفك في كل توقيت وسجل مبارياتك.',
+    goFurther: 'المزيد',
     statsGames: 'مباراة لُعبت',
     statsPuzzles: 'لغزًا متاحًا',
     statsOpenings: 'افتتاحية مسجَّلة',
+    startTitle: 'من أين أبدأ؟',
+    discoverTitle: 'أكتشف الشطرنج لأول مرة',
+    discoverHint: 'الدرس الأول · {lecon} · {minutes} د',
+    knowTitle: 'أعرف اللعب مسبقًا',
+    knowHint: 'اختبار المستوى · عدد الوضعيات: {n}',
+    playTitle: 'أريد اللعب فقط',
+    playHint: 'ضد الحاسوب · عدد المستويات: {n} · بلا حساب',
+    catalogTitle: 'ما يكفي للتقدم سنوات',
+    dailyNeedsAccount: 'يتطلب حسابًا مجانيًا يحفظ سلسلة أيامك',
+  },
+
+  credits: {
+    title: 'شكر وتراخيص',
   },
 
   play: {
@@ -139,16 +176,168 @@ export const ar: Traduction = {
     watchGame: 'شاهد مباراة',
     watchBlurb: 'تابع مباشرةً مباريات بدأها آخرون، نقلة بنقلة.',
     correspondence: 'بالمراسلة',
+    correspondenceShort: 'نقلة متى استطعت، على مدى أيام',
     correspondenceBlurb: 'نقلة حين تستطيع، على مدى أيام. لا أحد ينتظر أمام الشاشة.',
     arena: 'الحلبة',
     arenaBlurb: 'بطولة تدخلها وتخرج منها متى شئت، مع مواجهة جديدة بعد كل مباراة.',
+    lobbyIntro: 'ضد الآلة للتدرّب على وتيرتك، أو ضد صديق للمتعة، أو شخصان على الشاشة نفسها.',
+    vsComputerDetail: '20 مستوى · 7 شخصيات · من 100 إلى 3200 إيلو',
+    vsFriendDetail: 'من 15 ثانية إلى 14 يومًا للنقلة · رابط أو صديق',
+    correspondenceDetail: 'نقلة متى استطعت · من يوم إلى 14 يومًا للنقلة',
+    localDetail: 'تدور الرقعة بعد كل نقلة إن أردت',
+    arenaDetail: 'تدخل متى شئت وتغادر متى شئت',
+    watchDetail: 'المباريات الجارية، نقلة بنقلة',
+    opponentsTitle: 'خصومك الاصطناعيون',
+    opponentsHint: 'لكل منهم أسلوب مختلف حقًا: عند اختيار النقلة يميل إلى ما يحبه.',
+    allPortraits: 'كل الصور',
     white: 'الأبيض',
     black: 'الأسود',
     timeControl: 'التوقيت',
     start: 'ابدأ المباراة',
   },
 
+  computer: {
+    back: 'العودة إلى اختيار الوضع',
+    intro: 'المستويات: {n}، الشخصيات: {p}. اختر خصمًا أقوى منك قليلًا.',
+    badFen: 'لا يمكن لعب هذه الوضعية.',
+    resume: 'لديك مباراة جارية',
+    resumeDetail: 'ضد {moteur}، المستوى {niveau} · {couleur} · أنصاف النقلات: {coups}، {depuis}.',
+    forget: 'تجاهلها',
+    step1: 'من ستواجه؟',
+    opponentGroup: 'الخصم',
+    noneBeaten: 'لم تهزم أي مستوى بعد. ابدأ بالأول، فهو يتعلّم معك.',
+    bestBeaten: 'أعلى مستوى هزمته:',
+    winsOf: 'الانتصارات: {victoires} من {parties}.',
+    oneWinOf: 'الانتصارات: {victoires} من {parties}.',
+    nextToBeat: 'واجه المستوى {niveau}، هدفك التالي',
+    playStyle: 'أسلوب اللعب',
+    styleHuman: 'بشري (Maia)',
+    styleHumanHint: 'شبكة تدرّبت على ملايين المباريات الحقيقية',
+    styleEngine: 'محرك (Stockfish)',
+    styleEngineHint: 'الأقوى في العالم، مقيّد بالمستوى الذي تختاره',
+    step2: 'لونك والتوقيت',
+    yourColour: 'لونك',
+    colour: 'اللون',
+    whiteStarts: 'الأبيض يبدأ. لتتعلّم، بدّل بين اللونين.',
+    randomColour: 'لون عشوائي',
+    step3: 'أثناء المباراة',
+    ratedNeedsAccount: 'يتطلب حسابًا، ففيه يُحفظ التصنيف.',
+    ratedHint: 'تُحدّث النتيجة تصنيفك في هذا التوقيت. في المقابل: لا تراجع ولا تلميحات ولا تعليق.',
+    commentaryEach: 'التعليق على كل نقلة',
+    commentaryRated: 'غير متاح في مباراة مصنّفة: التعليق يُظهر أفضل نقلة.',
+    commentaryHint: 'قيمة نقلتك وأفضل الخيارات وأسبابها، مقروءة بصوت عالٍ. موصى به للمبتدئين.',
+    commentaryOpponent: 'التعليق على الخصم أيضًا',
+    commentaryOpponentHint: 'ضعف التعليقات. لتشريح المباراة أكثر من لعبها.',
+    summaryRated: 'مباراة مصنّفة',
+    summaryCoach: 'المدرب مفعّل',
+    summaryPlain: 'بلا تعليق',
+    engineLoading: 'جارٍ تحميل المحرك…',
+    thinking: 'يفكّر…',
+    engineLevel: 'المستوى {niveau}',
+    backToGame: 'العودة إلى المباراة',
+    continuePlays: 'متابعة — الدور على {adversaire}',
+    reviewingGame: 'أنت تراجع المباراة. لا يُمحى شيء.',
+    reviewingMove: 'أنت تراجع المباراة — النقلة {coup}. لا يُمحى شيء.',
+    shouldHavePlayed:
+      'كان الأفضل لعب {conseille} بدلًا من {joue}. السهم الأزرق يُظهر تلك النقلة في الوضعية السابقة، لا نقلة تُلعب الآن.',
+    enginePreferred:
+      'نقلتك جيدة. فضّل المحرك {conseille} قليلًا. السهم الأزرق يُظهرها في الوضعية السابقة، لا كنقلة تُلعب الآن.',
+    gameOptions: 'خيارات المباراة',
+    yourMove: 'نقلتك',
+    advisedMove: 'النقلة المقترحة (رقم {rang})',
+    evaluation: 'التقييم: {score}.',
+    hintFailed: 'يتعذّر حساب تلميح الآن.',
+    hintTitle: 'اطلب من المحرك أفضل نقلة',
+    undoTitle: 'يتراجع عن نقلتك الأخيرة وردّ الحاسوب',
+    undoAria: 'التراجع عن نقلتك الأخيرة',
+    backToChapter: 'العودة إلى الفصل {n}',
+    backToTournament: 'العودة إلى البطولة',
+    otherSession: 'حصة أخرى',
+    tcUnlimited: 'بلا حد',
+    opponentStrength: '≈ {elo} إيلو · المستوى {n} من {total}',
+    ladderLabel: 'اختر مستوى الخصم، من 1 إلى {n}',
+    ladderCard: 'المستوى {n}، {nom}، نحو {elo} إيلو',
+    ladderLevel: 'المستوى {n}',
+    ladderBeaten: 'هُزم مسبقًا',
+    ladderTier: 'مرحلة «{palier}». لا تعرف مستواك؟',
+    ladderTest: 'سيخبرك اختبار المستوى',
+    leaveTitle: 'مغادرة المباراة الجارية؟',
+    leaveHint: 'ستعود إلى الإعدادات لبدء مباراة أخرى.',
+    leaveAction: 'مغادرة المباراة',
+  },
+
+  live: {
+    hintFailed: 'يتعذّر حساب تلميح الآن.',
+  },
+
+  appariement: {
+    back: 'رجوع',
+    cancel: 'إلغاء',
+  },
+
+  friendGame: {
+    timeControl: 'التوقيت',
+    yourColour: 'لونك',
+    colourRandom: 'عشوائي',
+    colourWhite: 'الأبيض',
+    colourBlack: 'الأسود',
+    copyFailed: 'تعذّر النسخ',
+  },
+
+  next: {
+    dailyWorth: 'نفسه لكل من في مستواك، وقيمته {xp} من نقاط اليوم الـ{total}. ',
+    careerChapter: 'المسيرة · الفصل {n}',
+    someoneWaits: 'هناك من ينتظرك',
+    yourTurnAgainst: 'دورك ضد {adversaire}',
+    opponentOnline: 'الخصم متصل، أمام الرقعة.',
+    opponentOffline: 'انقطع اتصال الخصم، لكن المباراة ما زالت قائمة.',
+    playMyMove: 'العب نقلتي',
+    gamesWaiting: 'مباريات تنتظر نقلتك: {n}',
+    oneGameWaiting: 'مباراة تنتظر نقلتك',
+    correspondenceDetail: 'في المراسلة تلعب متى شئت، لكنك تلعب.',
+    goThere: 'اذهب إليها',
+    gameInProgress: 'مباراة جارية',
+    gameContinues: 'مباراتك ضد {adversaire} مستمرة',
+    gameWaitsOpponent: 'مباراتك تنتظر خصمًا',
+    thinking: 'الخصم يفكّر. مكانك محفوظ.',
+    nobodyOpened: 'لم يفتح أحد رابطك بعد.',
+    backToBoard: 'العودة إلى الرقعة',
+    gameLeftOpen: 'مباراة معلّقة',
+    computerLeftOpen: 'مباراتك ضد الحاسوب ما زالت مفتوحة',
+    halfMovesPlayed: 'أنصاف النقلات الملعوبة: {n}. المباراة تنتظرك كما كانت.',
+    oneHalfMovePlayed: 'أنصاف النقلات الملعوبة: {n}. المباراة تنتظرك كما كانت.',
+    resume: 'استئناف',
+    dailyChallenge: 'تحدي اليوم',
+    onePositionOnly: 'وضعية واحدة فقط، حتى منتصف الليل',
+    otherQuestsWait: 'مهام أخرى تنتظر في الأسفل: {n}.',
+    oneOtherQuestWaits: 'مهام أخرى تنتظر في الأسفل: {n}.',
+    lastQuest: 'هذه آخر مهمة لك اليوم.',
+    findTheMove: 'ابحث عن النقلة',
+    aDailyQuest: 'مهمة يومية',
+    pointsOfDay: '{xp} / {total} من نقاط اليوم.',
+    questsLeft: ' المهام المتبقية قبل منتصف الليل: {n}.',
+    lastQuestBefore: ' آخر مهمة قبل منتصف الليل.',
+    careerResumes: 'يتواصل مسارك من حيث توقفت.',
+    nothingUrgent: 'لا شيء مستعجل',
+    allUpToDate: 'كل شيء مكتمل',
+    allUpToDateDetail: 'حُلّ التحدي ولا مباراة تنتظر. بقيت متعة اللعب.',
+    playAGame: 'العب مباراة',
+  },
+
+  myGames: {
+    vsComputer: 'ضد الحاسوب',
+    vsSomeone: 'ضد شخص',
+  },
+
+  guided2: {
+    next: 'التالي',
+  },
+
   game: {
+    timeLeftOf: 'الوقت المتبقي: {nom}',
+    writesToYou: 'رسالة من {nom}',
+    unreadMessages: 'رسائل غير مقروءة: {n}',
+    unreadMessagesOne: 'رسائل غير مقروءة: {n}',
     yourTurn: 'دورك',
     opponentTurn: 'الخصم يفكّر…',
     thinking: 'يفكّر…',
@@ -182,6 +371,48 @@ export const ar: Traduction = {
     byFiftyMoves: 'بقاعدة الخمسين نقلة',
     byInsufficientMaterial: 'قطع غير كافية',
     ratingChange: 'التصنيف',
+    over: {
+      whiteWins: 'فاز الأبيض',
+      blackWins: 'فاز الأسود',
+      win: 'فوز!',
+      loss: 'هزيمة',
+      draw: 'تعادل',
+      close: 'إغلاق',
+      against: 'ضد {adversaire}',
+      moveCount: 'النقلات: {n}',
+      moveCountOne: 'النقلات: {n}',
+      share: 'مشاركة',
+      shareWin: 'فزت في الشطرنج على {adversaire} ({coups}). دورك الآن!',
+      shareLoss: 'خسرت في الشطرنج أمام {adversaire} ({coups}). هل تستطيع أفضل من ذلك؟',
+      shareDraw: 'تعادلت مع {adversaire} ({coups}). هل تستطيع أفضل من ذلك؟',
+      shareLocal: 'انتهت مباراة شطرنج ({coups}). هل نلعب واحدة؟',
+      shareCopied: 'نُسخت النتيجة',
+      shareCopiedHint: 'الصقها حيث تشاء.',
+      shareFailed: 'تعذّر النسخ',
+      notRated: 'مباراة غير مصنّفة:',
+      timeoutNoMate: 'انتهى الوقت، لكن الخصم لم يعد قادرًا على كش مات',
+      questTitle: 'مهمة يومية',
+      questDone: '— اكتملت',
+      questAllDone: 'اكتملت كل مهام اليوم.',
+      questRemaining: 'المهام المتبقية اليوم: {n}.',
+      questRemainingPlural: 'المهام المتبقية اليوم: {n}.',
+      questTodo: 'ليس بعد: يلزم فوز. مباراة أخرى وينتهي الأمر.',
+      backToQuests: 'العودة إلى مهام اليوم',
+      playAgain: 'العب مباراة أخرى',
+      backToMenu: 'العودة إلى القائمة',
+    },
+    reasons: {
+      checkmate: 'بكش مات',
+      stalemate: 'بالجمود: الملك ليس في كش، لكن لا نقلة ممكنة',
+      resign: 'بالاستسلام',
+      timeout: 'بانتهاء الوقت',
+      draw: 'باتفاق الطرفين',
+      insufficientMaterial: 'مادة غير كافية لكش مات',
+      threefold: 'بتكرار الوضعية ثلاث مرات',
+      fiftyMoves: 'بقاعدة الخمسين نقلة',
+      aborted: 'أُلغيت المباراة',
+      abandoned: 'تُركت المباراة',
+    },
     view2D: 'عرض ثنائي الأبعاد',
     view3D: 'عرض ثلاثي الأبعاد',
     switchView: 'غيّر العرض',
@@ -189,26 +420,31 @@ export const ar: Traduction = {
 
   analysis: {
     title: 'التحليل',
+    analyseAGame: 'حلّل مباراة',
+    summary: 'حصيلة المباراة',
+    accuracy: 'الدقّة',
+    keyMoments: 'اللحظات الحاسمة',
     import: 'استورد مباراة',
     importPlaceholder: 'ألصق هنا PGN أو FEN أو قائمة نقلات…',
     analyse: 'ابدأ التحليل',
     analysing: 'جارٍ التحليل…',
     depth: 'العمق',
-    accuracy: 'الدقّة',
     bestMove: 'أفضل نقلة',
     yourMove: 'نقلتك',
     evaluation: 'التقييم',
     evalBar: 'شريط التقييم',
     whyBetter: 'لماذا هي أفضل',
     engineLines: 'خطوط المحرّك',
-    summary: 'حصيلة المباراة',
-    keyMoments: 'اللحظات الحاسمة',
     openingPlayed: 'الافتتاحية المُلعَبة',
     estimatedLevel: 'المستوى التقديري',
     averageLoss: 'متوسّط الخسارة',
     exportPgn: 'تصدير إلى PGN',
     speak: 'اقرأ بصوت عالٍ',
     stopSpeaking: 'أوقف القراءة',
+  },
+
+  commentary: {
+    resumeShort: 'تابِع',
   },
 
   quality: {
@@ -225,9 +461,15 @@ export const ar: Traduction = {
     miss: 'فرصة ضائعة',
   },
 
+  legend: {
+    played: 'نقلتك',
+    hint: 'تلميح',
+  },
+
   learn: {
     title: 'تعلَّم',
     subtitle: 'دروس موجَّهة، على إيقاعك، مع رقعة وصوت.',
+    ecouteTitle: 'الاستماع إلى البرنامج',
     chapters: 'الفصول',
     lessons: 'دروس',
     minutes: 'دقيقة',
@@ -250,6 +492,36 @@ export const ar: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'الألغاز',
+    rush: 'سباق الألغاز',
+    daily: 'تحدّي اليوم',
+    levelTest: 'اختبار المستوى',
+  },
+
+  progress: {
+    title: 'تحسين المستوى',
+    levelTest: 'اختبار المستوى',
+    lessons: 'دروس موجَّهة',
+    career: 'المسيرة',
+    puzzles: 'الألغاز',
+    daily: 'تحدّي اليوم',
+  },
+
+  level: {
+    title: 'اختبار المستوى',
+  },
+
+  elo: {
+    title: 'حاسبة إيلو',
+  },
+
+  listen: {
+    title: 'الاستماع إلى البرنامج',
+    previousLesson: 'الدرس السابق',
+    nextLesson: 'الدرس التالي',
+  },
+
   puzzles: {
     title: 'الألغاز',
     subtitle: 'ستة ملايين وضعية تكتيكية، مرتّبة حسب الموضوع والمستوى.',
@@ -269,7 +541,30 @@ export const ar: Traduction = {
     dailyPuzzle: 'لغز اليوم',
   },
 
+  session: {
+    commentEachMove: 'التعليق على كل نقلة',
+  },
+
+  revoir: {
+    analyse: 'حلّل مباراة',
+  },
+
+  rush: {
+    start: 'ابدأ',
+  },
+
+  correspondence: {
+    title: 'مراسلة',
+    newGame: 'مباراة جديدة',
+  },
+
+  errors: {
+    playAGame: 'العب مباراة',
+  },
+
   openings: {
+    movesCount: 'النقلات: {n}',
+    movesCountOne: 'النقلات: {n}',
     title: 'الافتتاحيات',
     subtitle: '3810 افتتاحيات مسجَّلة، مشروحة وقابلة للّعب.',
     explorer: 'المستكشف',
@@ -281,7 +576,14 @@ export const ar: Traduction = {
     whiteWins: 'الأبيض',
     draws: 'تعادلات',
     blackWins: 'الأسود',
+    bandBeginner: 'مبتدئ',
     masterGames: 'مباريات الأساتذة',
+  },
+
+  friends: {
+    decline: 'ارفض',
+    timeControl: 'التوقيت',
+    play: 'العب',
   },
 
   profile: {
@@ -291,16 +593,36 @@ export const ar: Traduction = {
     gamesPlayed: 'مباراة',
     winRate: 'الانتصارات',
     bestWin: 'أفضل فوز',
-    recentGames: 'المباريات الأخيرة',
     statistics: 'الإحصاءات',
     ratingHistory: 'تطوّر التصنيف',
     strengths: 'نقاط القوة',
     weaknesses: 'للتحسين',
+    recentGames: 'المباريات الأخيرة',
+    signOut: 'تسجيل الخروج',
+    emailConfirm: 'تأكيد',
     memberSince: 'عضو منذ',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'كش مات',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'الأصدقاء',
+    channelCorrespondence: 'مراسلة',
+    channelDailyChallenge: 'تحدّي اليوم',
+    dailyChallenge: 'تحدّي اليوم',
   },
 
   settings: {
     title: 'التفضيلات',
+    tabs: {
+      apparence: 'المظهر',
+      echiquier: 'الرقعة',
+      son: 'الصوت',
+    },
     appearance: 'المظهر',
     theme: 'السمة',
     themes: {
@@ -308,27 +630,39 @@ export const ar: Traduction = {
       clair: 'فاتح',
     },
     board: 'الرقعة',
-    pieceSet: 'طقم القطع',
     boardTexture: 'نقش الرقعة',
+    pieceSet: 'طقم القطع',
     defaultView: 'العرض الافتراضي',
+    white: 'بالأبيض',
+    black: 'بالأسود',
     coordinates: 'أظهر الإحداثيات',
-    lastMoveHighlight: 'أبرِز النقلة الأخيرة',
     legalMoveHints: 'أظهر النقلات القانونية',
+    lastMoveHighlight: 'أبرِز النقلة الأخيرة',
+    premove: 'اسمح بالنقلات المسبقة',
     animationSpeed: 'سرعة الحركة',
     effects: 'المؤثرات البصرية',
     effectsHigh: 'مبهرة',
     effectsLow: 'الأداء',
     sound: 'الصوت',
     soundEffects: 'المؤثرات الصوتية',
-    volume: 'مستوى الصوت',
     voiceEnabled: 'تعليق منطوق',
+    volume: 'مستوى الصوت',
     voiceSelect: 'الصوت',
     voiceRate: 'سرعة الكلام',
     voicePitch: 'حدّة الصوت',
     testVoice: 'جرّب الصوت',
     language: 'اللغة',
     account: 'الحساب',
-    premove: 'اسمح بالنقلات المسبقة',
+  },
+
+  homeIn: {
+    start: 'ابدأ',
+    analyseAGame: 'حلّل مباراة',
+  },
+
+  chemin: {
+    daily: 'تحدّي اليوم',
+    streak: 'سلسلة',
   },
 
   auth: {
@@ -346,6 +680,8 @@ export const ar: Traduction = {
     emailOptional: 'اختياري — يُستعمل فقط لاستعادة كلمة السر',
     usernameHint: 'من 3 إلى 20 محرفًا: حروف وأرقام وشرطة وشرطة سفلية.',
     passwordHint: '8 محارف على الأقل.',
+    play: 'العب',
+    language: 'اللغة',
     errors: {
       usernameTaken: 'هذا الاسم مأخوذ بالفعل.',
       invalidCredentials: 'اسم المستخدم أو كلمة السر غير صحيحة.',
@@ -354,9 +690,185 @@ export const ar: Traduction = {
       emailTaken: 'هذا العنوان مستعمل بالفعل.',
       generic: 'حدث خلل ما. حاول مرة أخرى.',
     },
+    google: {
+      chooseSubmit: 'أنشئ حسابي',
+    },
+  },
+
+  lesson: {
+    previous: 'السابق',
+    nextLesson: 'الدرس التالي',
+    trapResume: 'تابِع',
+  },
+
+  lessonExtra: {
+    showMe: 'أرِني',
+  },
+
+  draw: {
+    title: 'القرعة',
+    white: 'الأبيض',
+    black: 'الأسود',
+  },
+
+  studies: {
+    share: 'مشاركة',
+  },
+
+  tools: {
+    drawTitle: 'القرعة',
+    arbiterTitle: 'مذكّرة التحكيم',
+  },
+
+  community: {
+    title: 'المجتمع',
+  },
+
+  misc: {
+    readMore: 'اقرأ المزيد',
+    dailyQuest: 'مهمة يومية',
+    yourTurn: 'دورك',
+    stopReading: 'أوقف القراءة',
+  },
+
+  quests: {
+    left: 'المهام المتبقية اليوم: {n}.',
+    leftOne: 'المهام المتبقية اليوم: {n}.',
+    dailyAction: 'ابحث عن النقلة',
+    play: 'العب مباراة',
+  },
+
+  last: {
+    readMore: 'اقرأ المزيد',
+    board: 'الرقعة',
+    gameInProgress: 'مباراة جارية',
+  },
+
+  api: {
+    passwordTooShort: 'كلمة السر قصيرة جدًا (8 محارف على الأقل).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'رائعة',
+    },
+    great: {
+      label: 'النقلة الوحيدة',
+    },
+    best: {
+      label: 'أفضل نقلة',
+    },
+    excellent: {
+      label: 'ممتازة',
+    },
+    inaccuracy: {
+      label: 'عدم دقّة',
+    },
+    mistake: {
+      label: 'خطأ',
+    },
+    blunder: {
+      label: 'خطأ فادح',
+    },
+    miss: {
+      label: 'فرصة ضائعة',
+    },
+  },
+
+  niveaux: {
+    debutant: 'مبتدئ',
+    confirme: 'متقدّم',
+  },
+
+  arbitrage: {
+    paceRapid: 'سريع',
+    paceBlitz: 'خاطف',
+  },
+
+  meta: {
+    installDesktop: 'التثبيت على الحاسوب',
+    about: 'عن المشروع',
+    admin: 'الإدارة',
+    friends: 'الأصدقاء',
+    analysis: 'حلّل مباراة',
+    learn: 'التعلّم',
+    levelTest: 'اختبار المستوى',
+    career: 'المسيرة',
+    leaderboard: 'الترتيب',
+    community: 'المجتمع',
+    signIn: 'تسجيل الدخول',
+    correspondence: 'مراسلة',
+    credits: 'شكر وتراخيص',
+    studies: 'الدراسات',
+    endgames: 'نهايات المباراة',
+    glossary: 'المصطلحات',
+    play: 'العب',
+    computer: 'ضد الحاسوب',
+    computerDesc: 'خمسة وعشرون مستوى، من أول نقلة إلى الأستاذ الكبير.',
+    watch: 'شاهد مباراة',
+    elo: 'حاسبة إيلو',
+    tools: 'الأدوات',
+    draw: 'القرعة',
+    openings: 'الافتتاحيات',
+    more: 'المزيد',
+    settings: 'التفضيلات',
+    puzzles: 'الألغاز',
+    rush: 'سباق الألغاز',
+    stats: 'الإحصاءات',
+    tournaments: 'البطولات',
+    vision: 'رؤية الرقعة',
+  },
+
+  crash: {
+    retry: 'حاول مجددًا',
+  },
+
+  bits: {
+    analyse: 'التحليل',
+  },
+
+  rest: {
+    doorAnalyse: 'حلّل مباراة',
+    community: 'المجتمع',
+    levelBeginner: 'مبتدئ',
+    levelIntermediate: 'متوسّط',
+    levelAdvanced: 'متقدّم',
+    white: 'الأبيض',
+    black: 'الأسود',
+  },
+
+  admin: {
+    title: 'الإدارة',
+    tabTools: 'الأدوات',
+    modeComputer: 'ضد الحاسوب',
+    modeCorrespondence: 'مراسلة',
+    paceRapid: 'سريع',
+    paceClassical: 'كلاسيكي',
+    puzzles: 'الألغاز',
+    statusCheckmate: 'كش مات',
+    password: 'كلمة السر',
+    white: 'الأبيض',
+    black: 'الأسود',
+  },
+
+  parts: {
+    checkmate: 'كش مات',
   },
 
   common: {
+    readMore: 'اقرأ المزيد',
+    moveNumber: 'النقلة {n}',
+    moveNumberLower: 'النقلة {n}',
+    by: 'بواسطة {nom}',
+    white: 'الأبيض',
+    black: 'الأسود',
+    bullet: 'رصاصة',
+    blitz: 'خاطف',
+    rapid: 'سريع',
+    classical: 'كلاسيكي',
+    correspondence: 'مراسلة',
+    puzzle: 'الألغاز',
+    versus: 'ضد {nom}',
     loading: 'جارٍ التحميل…',
     error: 'خطأ',
     retry: 'حاول مجددًا',

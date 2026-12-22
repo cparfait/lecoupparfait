@@ -21,6 +21,7 @@ export const de: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Der Rest des Bereichs {rubrique}',
     home: 'Start',
     play: 'Spielen',
     career: 'Karriere',
@@ -31,6 +32,11 @@ export const de: Traduction = {
     analysis: 'Analyse',
     vision: 'Brettblick',
     glossary: 'Glossar',
+    famRegles: 'Regeln',
+    famPieces: 'Figuren und Material',
+    famPhases: 'Partiephasen',
+    famEvaluation: 'Bewertung und Spiel',
+    famMotifs: 'Taktische Motive',
     leaderboard: 'Rangliste',
     friends: 'Freunde',
     editor: 'Editor',
@@ -40,7 +46,6 @@ export const de: Traduction = {
     signUp: 'Konto erstellen',
     signOut: 'Abmelden',
     menu: 'Menü',
-
     community: 'Gemeinschaft',
     tools: 'Werkzeuge',
     more: 'Mehr',
@@ -48,8 +53,10 @@ export const de: Traduction = {
     account: 'Konto',
     about: 'Über',
     credits: 'Danksagungen & Lizenzen',
+    installDesktop: 'Auf dem Computer installieren',
+    privacy: 'Datenschutz',
     admin: 'Verwaltung',
-
+    updatesAvailable: '{n} Update(s) verfügbar',
     vsComputer: 'Gegen den Computer',
     vsFriend: 'Gegen jemanden',
     localGame: 'Zu zweit an diesem Bildschirm',
@@ -68,7 +75,6 @@ export const de: Traduction = {
     eloCalculator: 'Elo-Rechner',
     draw: 'Auslosung',
     arbiter: 'Schiedsrichter-Spickzettel',
-
     vsComputerHint: '20 Stufen, 7 Persönlichkeiten',
     vsFriendHint: 'ein Link, oder mehrere Tage pro Zug',
     localGameHint: 'zu zweit, an einem Gerät',
@@ -77,11 +83,11 @@ export const de: Traduction = {
     drawHint: 'Farben, Paarungen, Startreihenfolge',
     arbiterHint: 'die umstrittenen Regeln, auf einer Seite',
     correspondenceHint: 'die Partien, in denen du am Zug bist',
-    watchHint: 'die laufenden Partien',
     tournamentsHint: 'eine Arena: man kommt und geht, wann man will',
     leaderboardHint: 'wer hier spielt, und wie stark',
     friendsHint: 'dein Adressbuch und die erhaltenen Herausforderungen',
     statsHint: 'was deine Partien über dein Spiel sagen',
+    watchHint: 'die laufenden Partien',
     lessonsHint: '{n} Lektionen, von null bis zum Repertoire',
     palierHint: 'was dich auf deiner Stufe Punkte kostet',
     principesHint: 'der Merkzettel vor jedem Zug, und die Grundsätze',
@@ -95,9 +101,19 @@ export const de: Traduction = {
     analyseGameHint: 'Zug für Zug, mit Begründung',
     studiesHint: 'deine kommentierten Stellungen',
     editorHint: 'eine Stellung aufbauen',
+    levelTest: 'Einstufungstest',
+    levelTestHint: 'sechs Minuten, um zu wissen, wo du stehst',
+    progress: 'Besser werden',
+    listen: 'Lehrgang anhören',
+    listenHint: 'die Lektionen, laut vorgelesen',
+    groupLearn: 'Lernen',
+    groupTrain: 'Trainieren',
+    groupReference: 'Nachschlagen',
   },
 
   home: {
+    statsLevels: 'Gegnerstufen, von {min} bis {max} Elo',
+    statsTablebase: 'Steine: Endspiele perfekt gelöst',
     heroTitle: 'Schach, endlich erklärt.',
     heroSubtitle:
       'Eine Engine, die nicht nur sagt, welcher Zug der beste ist, sondern **warum**. Eine Stimme, die dich begleitet. Und null Euro, für immer.',
@@ -122,9 +138,31 @@ export const de: Traduction = {
       freeBody:
         'Keine Bezahlfunktion, kein Tracker, keine verkauften Daten. Der Quelltext steht unter AGPL: Hoste ihn selbst, wenn du willst.',
     },
+    badge: '100 % kostenlos · Open Source · werbefrei',
+    heroTitleTop: 'Schach,',
+    heroTitleBottom: 'endlich erklärt.',
+    noSignup: 'Keine Anmeldung nötig, um zu spielen oder zu lernen.',
+    accountBefore: 'Ein Konto —',
+    accountLink: 'kostenlos, ein Benutzername und ein Passwort',
+    accountAfter:
+      '— bringt die Tagesaufgabe, deine Serie, deine Wertung je Bedenkzeit und den Verlauf deiner Partien.',
+    goFurther: 'Weitergehen',
     statsGames: 'gespielte Partien',
     statsPuzzles: 'verfügbare Aufgaben',
     statsOpenings: 'erfasste Eröffnungen',
+    startTitle: 'Wo anfangen?',
+    discoverTitle: 'Ich entdecke Schach neu',
+    discoverHint: 'Erste Lektion · {lecon} · {minutes} Min.',
+    knowTitle: 'Ich kann schon spielen',
+    knowHint: 'Einstufungstest · {n} Stellungen',
+    playTitle: 'Ich will einfach spielen',
+    playHint: 'Gegen den Computer · {n} Stufen · ohne Konto',
+    catalogTitle: 'Genug, um jahrelang besser zu werden',
+    dailyNeedsAccount: 'Braucht ein kostenloses Konto — es führt deine Tagesserie',
+  },
+
+  credits: {
+    title: 'Danksagungen & Lizenzen',
   },
 
   play: {
@@ -138,17 +176,175 @@ export const de: Traduction = {
     watchGame: 'Eine Partie zuschauen',
     watchBlurb: 'Verfolge laufende Partien anderer live, Zug für Zug.',
     correspondence: 'Fernschach',
+    correspondenceShort: 'ein Zug, wann du kannst, über mehrere Tage',
     correspondenceBlurb: 'Ein Zug, wenn du kannst, über Tage. Niemand wartet vor dem Bildschirm.',
     arena: 'Arena',
     arenaBlurb:
       'Ein Turnier, bei dem man kommt und geht, wann man will, und nach jeder Partie neu gepaart wird.',
+    lobbyIntro:
+      'Gegen die Maschine, um in deinem Tempo zu üben, gegen einen Freund zum Spaß oder zu zweit an einem Bildschirm.',
+    vsComputerDetail: '20 Stufen · 7 Charaktere · von 100 bis 3200 Elo',
+    vsFriendDetail: 'Von 15 Sekunden bis 14 Tage pro Zug · ein Link oder ein Freund',
+    correspondenceDetail: 'Ein Zug, wann du kannst · 1 bis 14 Tage pro Zug',
+    localDetail: 'Auf Wunsch dreht sich das Brett nach jedem Zug',
+    arenaDetail: 'Komm, wann du willst, geh, wann du willst',
+    watchDetail: 'Laufende Partien, Zug für Zug verfolgt',
+    opponentsTitle: 'Deine künstlichen Gegner',
+    opponentsHint: 'Jeder spielt wirklich anders: Bei der Zugwahl neigt jeder zu dem, was er mag.',
+    allPortraits: 'Alle Porträts',
     white: 'Weiß',
     black: 'Schwarz',
     timeControl: 'Bedenkzeit',
     start: 'Partie beginnen',
   },
 
+  computer: {
+    back: 'Zurück zur Moduswahl',
+    intro: '{n} Stufen, {p} Charaktere. Wähle einen Gegner knapp über dir.',
+    badFen: 'Diese Stellung ist nicht spielbar.',
+    resume: 'Du hast eine laufende Partie',
+    resumeDetail: 'Gegen {moteur}, Stufe {niveau} · mit {couleur} · {coups} Halbzüge, {depuis}.',
+    forget: 'Verwerfen',
+    step1: 'Gegen wen spielst du?',
+    opponentGroup: 'Gegner',
+    noneBeaten:
+      'Noch keine Stufe geschlagen. Fang mit der ersten an — sie lernt gleichzeitig mit dir.',
+    bestBeaten: 'Höchste geschlagene Stufe:',
+    winsOf: '{victoires} Siege aus {parties} Partien.',
+    oneWinOf: '{victoires} Sieg aus {parties} Partien.',
+    nextToBeat: 'Gegen Stufe {niveau} antreten, die nächste, die es zu schlagen gilt',
+    playStyle: 'Spielstil',
+    styleHuman: 'Menschlich (Maia)',
+    styleHumanHint: 'Ein Netz, trainiert mit Millionen echter Partien',
+    styleEngine: 'Engine (Stockfish)',
+    styleEngineHint: 'Die stärkste der Welt, auf die gewählte Stufe gedrosselt',
+    step2: 'Deine Farbe und die Bedenkzeit',
+    yourColour: 'Deine Farbe',
+    colour: 'Farbe',
+    whiteStarts: 'Weiß beginnt. Zum Lernen: abwechseln.',
+    randomColour: 'Zufällige Farbe',
+    step3: 'Während der Partie',
+    ratedNeedsAccount: 'Braucht ein Konto: Dort wird die Wertung geführt.',
+    ratedHint:
+      'Das Ergebnis ändert deine Wertung in dieser Bedenkzeit. Dafür: keine Rücknahme, keine Tipps, keine Kommentare.',
+    commentaryEach: 'Jeden Zug kommentieren',
+    commentaryRated: 'In gewerteten Partien nicht verfügbar: Der Kommentar zeigt den besten Zug.',
+    commentaryHint:
+      'Was dein Zug wert ist, die besten Möglichkeiten und warum, laut vorgelesen. Für den Einstieg empfohlen.',
+    commentaryOpponent: 'Auch den Gegner kommentieren',
+    commentaryOpponentHint:
+      'Doppelt so viele Kommentare. Eher zum Zerlegen einer Partie als zum Spielen.',
+    summaryRated: 'gewertete Partie',
+    summaryCoach: 'Trainer an',
+    summaryPlain: 'ohne Kommentar',
+    engineLoading: 'Engine wird geladen…',
+    thinking: 'denkt nach…',
+    engineLevel: 'Stufe {niveau}',
+    backToGame: 'Zurück zur Partie',
+    continuePlays: 'Weiter — {adversaire} zieht',
+    reviewingGame: 'Du siehst dir die Partie noch einmal an. Nichts wird gelöscht.',
+    reviewingMove: 'Du siehst dir die Partie noch einmal an — Zug {coup}. Nichts wird gelöscht.',
+    shouldHavePlayed:
+      'Besser war {conseille} statt {joue} — der blaue Pfeil zeigt diesen Zug in der Stellung davor, nicht einen Zug für jetzt.',
+    enginePreferred:
+      'Dein Zug ist gut. Die Engine zog {conseille} knapp vor — der blaue Pfeil zeigt ihn in der Stellung davor, nicht als Zug für jetzt.',
+    gameOptions: 'Partieoptionen',
+    yourMove: 'Dein Zug',
+    advisedMove: 'Empfohlener Zug (Nr. {rang})',
+    evaluation: 'Bewertung: {score}.',
+    hintFailed: 'Gerade lässt sich kein Tipp berechnen.',
+    hintTitle: 'Die Engine nach dem besten Zug fragen',
+    undoTitle: 'Nimmt deinen letzten Zug und die Antwort des Computers zurück',
+    undoAria: 'Deinen letzten Zug zurücknehmen',
+    backToChapter: 'Zurück zu Kapitel {n}',
+    backToTournament: 'Zurück zum Turnier',
+    otherSession: 'Andere Einheit',
+    tcUnlimited: 'Ohne Limit',
+    opponentStrength: '≈ {elo} Elo · Stufe {n} von {total}',
+    ladderLabel: 'Stufe des Gegners wählen, von 1 bis {n}',
+    ladderCard: 'Stufe {n}, {nom}, etwa {elo} Elo',
+    ladderLevel: 'Stufe {n}',
+    ladderBeaten: 'schon geschlagen',
+    ladderTier: 'Etappe „{palier}“. Unsicher, wo du stehst?',
+    ladderTest: 'Der Einstufungstest sagt es dir',
+    leaveTitle: 'Laufende Partie verlassen?',
+    leaveHint: 'Du kehrst zu den Einstellungen zurück, um eine neue zu starten.',
+    leaveAction: 'Partie verlassen',
+  },
+
+  live: {
+    hintFailed: 'Gerade lässt sich kein Tipp berechnen.',
+  },
+
+  appariement: {
+    back: 'Zurück',
+    cancel: 'Abbrechen',
+  },
+
+  friendGame: {
+    timeControl: 'Bedenkzeit',
+    yourColour: 'Deine Farbe',
+    colourRandom: 'Zufall',
+    colourWhite: 'Weiß',
+    colourBlack: 'Schwarz',
+    copyFailed: 'Kopieren nicht möglich',
+  },
+
+  next: {
+    dailyWorth:
+      'Dieselbe für alle auf deinem Niveau, und sie bringt {xp} der {total} Tagespunkte. ',
+    careerChapter: 'Karriere · Kapitel {n}',
+    someoneWaits: 'Jemand wartet auf dich',
+    yourTurnAgainst: 'Du bist am Zug gegen {adversaire}',
+    opponentOnline: 'Online, am Brett.',
+    opponentOffline: 'Verbindung getrennt, aber die Partie läuft weiter.',
+    playMyMove: 'Meinen Zug machen',
+    gamesWaiting: '{n} Partien warten auf deinen Zug',
+    oneGameWaiting: 'Eine Partie wartet auf deinen Zug',
+    correspondenceDetail: 'Im Fernschach spielt man, wann man will — aber man spielt.',
+    goThere: 'Hingehen',
+    gameInProgress: 'Laufende Partie',
+    gameContinues: 'Deine Partie gegen {adversaire} geht weiter',
+    gameWaitsOpponent: 'Deine Partie wartet auf einen Gegner',
+    thinking: 'Dein Gegner denkt nach. Dein Platz bleibt frei.',
+    nobodyOpened: 'Noch hat niemand deinen Link geöffnet.',
+    backToBoard: 'Zurück zum Brett',
+    gameLeftOpen: 'Offene Partie',
+    computerLeftOpen: 'Deine Partie gegen den Computer ist noch offen',
+    halfMovesPlayed: '{n} Halbzüge gespielt. Sie wartet unverändert auf dich.',
+    oneHalfMovePlayed: '{n} Halbzug gespielt. Sie wartet unverändert auf dich.',
+    resume: 'Fortsetzen',
+    dailyChallenge: 'Die Tagesaufgabe',
+    onePositionOnly: 'Eine Stellung, nur eine, bis Mitternacht',
+    otherQuestsWait: '{n} weitere Aufträge warten unten.',
+    oneOtherQuestWaits: '{n} weiterer Auftrag wartet unten.',
+    lastQuest: 'Es ist dein letzter Auftrag für heute.',
+    findTheMove: 'Zug finden',
+    aDailyQuest: 'Ein Tagesauftrag',
+    pointsOfDay: '{xp} / {total} Punkte für heute.',
+    questsLeft: ' Noch {n} Aufträge bis Mitternacht.',
+    lastQuestBefore: ' Letzter Auftrag vor Mitternacht.',
+    careerResumes: 'Dein Weg geht dort weiter, wo du aufgehört hast.',
+    nothingUrgent: 'Nichts Dringendes',
+    allUpToDate: 'Alles erledigt',
+    allUpToDateDetail: 'Die Aufgabe ist gelöst, keine Partie wartet. Bleibt die Freude am Spiel.',
+    playAGame: 'Partie spielen',
+  },
+
+  myGames: {
+    vsComputer: 'Gegen den Computer',
+    vsSomeone: 'Gegen jemanden',
+  },
+
+  guided2: {
+    next: 'Weiter',
+  },
+
   game: {
+    timeLeftOf: 'Restzeit von {nom}',
+    writesToYou: '{nom} schreibt dir',
+    unreadMessages: '{n} ungelesene Nachrichten',
+    unreadMessagesOne: '{n} ungelesene Nachricht',
     yourTurn: 'Du bist am Zug',
     opponentTurn: 'Der Gegner denkt nach…',
     thinking: 'Denkt nach…',
@@ -182,6 +378,48 @@ export const de: Traduction = {
     byFiftyMoves: 'durch die Fünfzig-Züge-Regel',
     byInsufficientMaterial: 'ungenügendes Material',
     ratingChange: 'Wertung',
+    over: {
+      whiteWins: 'Weiß gewinnt',
+      blackWins: 'Schwarz gewinnt',
+      win: 'Gewonnen!',
+      loss: 'Niederlage',
+      draw: 'Remis',
+      close: 'Schließen',
+      against: 'gegen {adversaire}',
+      moveCount: '{n} Züge',
+      moveCountOne: '{n} Zug',
+      share: 'Teilen',
+      shareWin: 'Ich habe {adversaire} im Schach geschlagen ({coups}). Du bist dran!',
+      shareLoss: '{adversaire} hat mich im Schach geschlagen ({coups}). Kannst du es besser?',
+      shareDraw: 'Remis gegen {adversaire} ({coups}). Kannst du es besser?',
+      shareLocal: 'Eine Schachpartie ist zu Ende ({coups}). Spielen wir eine?',
+      shareCopied: 'Ergebnis kopiert',
+      shareCopiedHint: 'Füge es ein, wo du willst.',
+      shareFailed: 'Kopieren nicht möglich',
+      notRated: 'Ungewertete Partie:',
+      timeoutNoMate: 'die Zeit ist abgelaufen, aber der Gegner konnte nicht mehr mattsetzen',
+      questTitle: 'Tagesauftrag',
+      questDone: '— erledigt',
+      questAllDone: 'Alle Tagesaufträge sind erledigt.',
+      questRemaining: 'Heute bleibt dir noch {n} Auftrag.',
+      questRemainingPlural: 'Heute bleiben dir noch {n} Aufträge.',
+      questTodo: 'Noch nicht: Es braucht einen Sieg. Noch eine Partie, und es ist geschafft.',
+      backToQuests: 'Zurück zu den Tagesaufträgen',
+      playAgain: 'Noch eine Partie',
+      backToMenu: 'Zurück zum Menü',
+    },
+    reasons: {
+      checkmate: 'durch Schachmatt',
+      stalemate: 'durch Patt — der König steht nicht im Schach, aber kein Zug ist möglich',
+      resign: 'durch Aufgabe',
+      timeout: 'auf Zeit',
+      draw: 'durch Vereinbarung',
+      insufficientMaterial: 'zu wenig Material zum Mattsetzen',
+      threefold: 'durch dreifache Stellungswiederholung',
+      fiftyMoves: 'nach der Fünfzig-Züge-Regel',
+      aborted: 'Partie abgebrochen',
+      abandoned: 'Partie verlassen',
+    },
     view2D: '2D-Ansicht',
     view3D: '3D-Ansicht',
     switchView: 'Ansicht wechseln',
@@ -189,26 +427,31 @@ export const de: Traduction = {
 
   analysis: {
     title: 'Analyse',
+    analyseAGame: 'Eine Partie analysieren',
+    summary: 'Partiebilanz',
+    accuracy: 'Genauigkeit',
+    keyMoments: 'Schlüsselmomente',
     import: 'Partie importieren',
     importPlaceholder: 'Füge hier ein PGN, ein FEN oder eine Zugliste ein…',
     analyse: 'Analyse starten',
     analysing: 'Analysiere…',
     depth: 'Tiefe',
-    accuracy: 'Genauigkeit',
     bestMove: 'Bester Zug',
     yourMove: 'Dein Zug',
     evaluation: 'Bewertung',
     evalBar: 'Bewertungsbalken',
     whyBetter: 'Warum das besser ist',
     engineLines: 'Engine-Varianten',
-    summary: 'Partiebilanz',
-    keyMoments: 'Schlüsselmomente',
     openingPlayed: 'Gespielte Eröffnung',
     estimatedLevel: 'Geschätzte Stärke',
     averageLoss: 'Durchschnittlicher Verlust',
     exportPgn: 'Als PGN exportieren',
     speak: 'Vorlesen',
     stopSpeaking: 'Vorlesen beenden',
+  },
+
+  commentary: {
+    resumeShort: 'Fortsetzen',
   },
 
   quality: {
@@ -225,9 +468,15 @@ export const de: Traduction = {
     miss: 'Verpasste Gelegenheit',
   },
 
+  legend: {
+    played: 'Dein Zug',
+    hint: 'Tipp',
+  },
+
   learn: {
     title: 'Lernen',
     subtitle: 'Geführte Lektionen, in deinem Tempo, mit Brett und Stimme.',
+    ecouteTitle: 'Lehrgang anhören',
     chapters: 'Kapitel',
     lessons: 'Lektionen',
     minutes: 'Min.',
@@ -250,6 +499,36 @@ export const de: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Taktikaufgaben',
+    rush: 'Puzzle Rush',
+    daily: 'Tagesaufgabe',
+    levelTest: 'Einstufungstest',
+  },
+
+  progress: {
+    title: 'Besser werden',
+    levelTest: 'Einstufungstest',
+    lessons: 'Geführte Lektionen',
+    career: 'Karriere',
+    puzzles: 'Taktikaufgaben',
+    daily: 'Tagesaufgabe',
+  },
+
+  level: {
+    title: 'Einstufungstest',
+  },
+
+  elo: {
+    title: 'Elo-Rechner',
+  },
+
+  listen: {
+    title: 'Lehrgang anhören',
+    previousLesson: 'Vorige Lektion',
+    nextLesson: 'Nächste Lektion',
+  },
+
   puzzles: {
     title: 'Taktikaufgaben',
     subtitle: 'Sechs Millionen taktische Stellungen, nach Thema und Stärke sortiert.',
@@ -269,7 +548,30 @@ export const de: Traduction = {
     dailyPuzzle: 'Aufgabe des Tages',
   },
 
+  session: {
+    commentEachMove: 'Jeden Zug kommentieren',
+  },
+
+  revoir: {
+    analyse: 'Eine Partie analysieren',
+  },
+
+  rush: {
+    start: 'Beginnen',
+  },
+
+  correspondence: {
+    title: 'Fernschach',
+    newGame: 'Neue Partie',
+  },
+
+  errors: {
+    playAGame: 'Partie spielen',
+  },
+
   openings: {
+    movesCount: '{n} Züge',
+    movesCountOne: '{n} Zug',
     title: 'Eröffnungen',
     subtitle: '3810 erfasste Eröffnungen, erklärt und spielbar.',
     explorer: 'Explorer',
@@ -281,7 +583,14 @@ export const de: Traduction = {
     whiteWins: 'Weiß',
     draws: 'Remis',
     blackWins: 'Schwarz',
+    bandBeginner: 'Anfänger',
     masterGames: 'Meisterpartien',
+  },
+
+  friends: {
+    decline: 'Ablehnen',
+    timeControl: 'Bedenkzeit',
+    play: 'Spielen',
   },
 
   profile: {
@@ -291,16 +600,36 @@ export const de: Traduction = {
     gamesPlayed: 'Partien',
     winRate: 'Siege',
     bestWin: 'Bester Sieg',
-    recentGames: 'Letzte Partien',
     statistics: 'Statistiken',
     ratingHistory: 'Wertungsverlauf',
     strengths: 'Stärken',
     weaknesses: 'Zu verbessern',
+    recentGames: 'Letzte Partien',
+    signOut: 'Abmelden',
+    emailConfirm: 'Bestätigen',
     memberSince: 'Mitglied seit',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Schachmatt',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Freunde',
+    channelCorrespondence: 'Fernschach',
+    channelDailyChallenge: 'Tagesaufgabe',
+    dailyChallenge: 'Tagesaufgabe',
   },
 
   settings: {
     title: 'Einstellungen',
+    tabs: {
+      apparence: 'Erscheinungsbild',
+      echiquier: 'Brett',
+      son: 'Ton',
+    },
     appearance: 'Erscheinungsbild',
     theme: 'Design',
     themes: {
@@ -308,27 +637,39 @@ export const de: Traduction = {
       clair: 'Hell',
     },
     board: 'Brett',
-    pieceSet: 'Figurensatz',
     boardTexture: 'Brettmuster',
+    pieceSet: 'Figurensatz',
     defaultView: 'Standardansicht',
+    white: 'Weiß',
+    black: 'Schwarz',
     coordinates: 'Koordinaten anzeigen',
-    lastMoveHighlight: 'Letzten Zug hervorheben',
     legalMoveHints: 'Legale Züge anzeigen',
+    lastMoveHighlight: 'Letzten Zug hervorheben',
+    premove: 'Vorzüge erlauben',
     animationSpeed: 'Animationsgeschwindigkeit',
     effects: 'Visuelle Effekte',
     effectsHigh: 'Spektakulär',
     effectsLow: 'Leistung',
     sound: 'Ton',
     soundEffects: 'Geräusche',
-    volume: 'Lautstärke',
     voiceEnabled: 'Gesprochener Kommentar',
+    volume: 'Lautstärke',
     voiceSelect: 'Stimme',
     voiceRate: 'Tempo',
     voicePitch: 'Tonhöhe',
     testVoice: 'Stimme testen',
     language: 'Sprache',
     account: 'Konto',
-    premove: 'Vorzüge erlauben',
+  },
+
+  homeIn: {
+    start: 'Beginnen',
+    analyseAGame: 'Eine Partie analysieren',
+  },
+
+  chemin: {
+    daily: 'Tagesaufgabe',
+    streak: 'Serie',
   },
 
   auth: {
@@ -346,6 +687,8 @@ export const de: Traduction = {
     emailOptional: 'optional — dient nur dazu, dein Passwort wiederherzustellen',
     usernameHint: '3 bis 20 Zeichen: Buchstaben, Ziffern, Binde- und Unterstrich.',
     passwordHint: 'Mindestens 8 Zeichen.',
+    play: 'Spielen',
+    language: 'Sprache',
     errors: {
       usernameTaken: 'Dieser Benutzername ist bereits vergeben.',
       invalidCredentials: 'Benutzername oder Passwort falsch.',
@@ -354,9 +697,185 @@ export const de: Traduction = {
       emailTaken: 'Diese Adresse wird bereits verwendet.',
       generic: 'Etwas ist schiefgelaufen. Versuch es noch einmal.',
     },
+    google: {
+      chooseSubmit: 'Mein Konto erstellen',
+    },
+  },
+
+  lesson: {
+    previous: 'Zurück',
+    nextLesson: 'Nächste Lektion',
+    trapResume: 'Fortsetzen',
+  },
+
+  lessonExtra: {
+    showMe: 'Zeig es mir',
+  },
+
+  draw: {
+    title: 'Auslosung',
+    white: 'Weiß',
+    black: 'Schwarz',
+  },
+
+  studies: {
+    share: 'Teilen',
+  },
+
+  tools: {
+    drawTitle: 'Auslosung',
+    arbiterTitle: 'Schiedsrichter-Spickzettel',
+  },
+
+  community: {
+    title: 'Gemeinschaft',
+  },
+
+  misc: {
+    readMore: 'Weiterlesen',
+    dailyQuest: 'Tagesauftrag',
+    yourTurn: 'Du bist am Zug',
+    stopReading: 'Vorlesen beenden',
+  },
+
+  quests: {
+    left: 'Heute bleiben dir noch {n} Aufträge.',
+    leftOne: 'Heute bleibt dir noch {n} Auftrag.',
+    dailyAction: 'Zug finden',
+    play: 'Partie spielen',
+  },
+
+  last: {
+    readMore: 'Weiterlesen',
+    board: 'Brett',
+    gameInProgress: 'Laufende Partie',
+  },
+
+  api: {
+    passwordTooShort: 'Passwort zu kurz (mindestens 8 Zeichen).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Brillant',
+    },
+    great: {
+      label: 'Einziger Zug',
+    },
+    best: {
+      label: 'Bester Zug',
+    },
+    excellent: {
+      label: 'Ausgezeichnet',
+    },
+    inaccuracy: {
+      label: 'Ungenauigkeit',
+    },
+    mistake: {
+      label: 'Fehler',
+    },
+    blunder: {
+      label: 'Grober Fehler',
+    },
+    miss: {
+      label: 'Verpasste Gelegenheit',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Anfänger',
+    confirme: 'Erfahren',
+  },
+
+  arbitrage: {
+    paceRapid: 'Schnellschach',
+    paceBlitz: 'Blitz',
+  },
+
+  meta: {
+    installDesktop: 'Auf dem Computer installieren',
+    about: 'Über',
+    admin: 'Verwaltung',
+    friends: 'Freunde',
+    analysis: 'Eine Partie analysieren',
+    learn: 'Lernen',
+    levelTest: 'Einstufungstest',
+    career: 'Karriere',
+    leaderboard: 'Rangliste',
+    community: 'Gemeinschaft',
+    signIn: 'Anmelden',
+    correspondence: 'Fernschach',
+    credits: 'Danksagungen & Lizenzen',
+    studies: 'Studien',
+    endgames: 'Endspiele',
+    glossary: 'Glossar',
+    play: 'Spielen',
+    computer: 'Gegen den Computer',
+    computerDesc: 'Fünfundzwanzig Stufen, vom allerersten Zug bis zum Großmeister.',
+    watch: 'Eine Partie zuschauen',
+    elo: 'Elo-Rechner',
+    tools: 'Werkzeuge',
+    draw: 'Auslosung',
+    openings: 'Eröffnungen',
+    more: 'Mehr',
+    settings: 'Einstellungen',
+    puzzles: 'Taktikaufgaben',
+    rush: 'Puzzle Rush',
+    stats: 'Statistiken',
+    tournaments: 'Turniere',
+    vision: 'Brettblick',
+  },
+
+  crash: {
+    retry: 'Noch einmal',
+  },
+
+  bits: {
+    analyse: 'Analyse',
+  },
+
+  rest: {
+    doorAnalyse: 'Eine Partie analysieren',
+    community: 'Gemeinschaft',
+    levelBeginner: 'Anfänger',
+    levelIntermediate: 'Fortgeschritten',
+    levelAdvanced: 'Erfahren',
+    white: 'Weiß',
+    black: 'Schwarz',
+  },
+
+  admin: {
+    title: 'Verwaltung',
+    tabTools: 'Werkzeuge',
+    modeComputer: 'Gegen den Computer',
+    modeCorrespondence: 'Fernschach',
+    paceRapid: 'Schnellschach',
+    paceClassical: 'Klassisch',
+    puzzles: 'Taktikaufgaben',
+    statusCheckmate: 'Schachmatt',
+    password: 'Passwort',
+    white: 'Weiß',
+    black: 'Schwarz',
+  },
+
+  parts: {
+    checkmate: 'Schachmatt',
   },
 
   common: {
+    readMore: 'Weiterlesen',
+    moveNumber: 'Zug {n}',
+    moveNumberLower: 'Zug {n}',
+    by: 'von {nom}',
+    white: 'Weiß',
+    black: 'Schwarz',
+    bullet: 'Bullet',
+    blitz: 'Blitz',
+    rapid: 'Schnellschach',
+    classical: 'Klassisch',
+    correspondence: 'Fernschach',
+    puzzle: 'Taktikaufgaben',
+    versus: 'gegen {nom}',
     loading: 'Lädt…',
     error: 'Fehler',
     retry: 'Noch einmal',

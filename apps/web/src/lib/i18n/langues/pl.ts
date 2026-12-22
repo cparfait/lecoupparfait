@@ -19,6 +19,7 @@ export const pl: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Pozostałe w dziale {rubrique}',
     home: 'Start',
     play: 'Graj',
     career: 'Kariera',
@@ -29,6 +30,11 @@ export const pl: Traduction = {
     analysis: 'Analiza',
     vision: 'Wzrok szachisty',
     glossary: 'Słowniczek',
+    famRegles: 'Zasady',
+    famPieces: 'Figury i materiał',
+    famPhases: 'Fazy partii',
+    famEvaluation: 'Ocena i gra',
+    famMotifs: 'Motywy taktyczne',
     leaderboard: 'Ranking',
     friends: 'Znajomi',
     editor: 'Edytor',
@@ -38,7 +44,6 @@ export const pl: Traduction = {
     signUp: 'Załóż konto',
     signOut: 'Wyloguj się',
     menu: 'Menu',
-
     community: 'Społeczność',
     tools: 'Narzędzia',
     more: 'Więcej',
@@ -46,8 +51,10 @@ export const pl: Traduction = {
     account: 'Konto',
     about: 'O projekcie',
     credits: 'Podziękowania i licencje',
+    installDesktop: 'Zainstaluj na komputerze',
+    privacy: 'Prywatność',
     admin: 'Administracja',
-
+    updatesAvailable: 'Dostępne aktualizacje: {n}',
     vsComputer: 'Z komputerem',
     vsFriend: 'Z kimś',
     localGame: 'We dwoje na tym ekranie',
@@ -66,7 +73,6 @@ export const pl: Traduction = {
     eloCalculator: 'Kalkulator Elo',
     draw: 'Losowanie',
     arbiter: 'Ściąga sędziowska',
-
     vsComputerHint: '20 poziomów, 7 osobowości',
     vsFriendHint: 'link albo kilka dni na ruch',
     localGameHint: 'we dwoje, na jednym urządzeniu',
@@ -75,11 +81,11 @@ export const pl: Traduction = {
     drawHint: 'kolory, pary, kolejność',
     arbiterHint: 'sporne przepisy, na jednej stronie',
     correspondenceHint: 'partie, w których to twój ruch',
-    watchHint: 'trwające partie',
     tournamentsHint: 'arena: wchodzi się i wychodzi, kiedy się chce',
     leaderboardHint: 'kto tu gra i jak mocno',
     friendsHint: 'twoja lista i otrzymane wyzwania',
     statsHint: 'co twoje partie mówią o twojej grze',
+    watchHint: 'trwające partie',
     lessonsHint: '{n} lekcji, od zera do repertuaru',
     palierHint: 'co kosztuje cię punkty na twoim poziomie',
     principesHint: 'ściąga przed każdym ruchem i zasady',
@@ -93,9 +99,19 @@ export const pl: Traduction = {
     analyseGameHint: 'ruch po ruchu, z uzasadnieniem',
     studiesHint: 'twoje skomentowane pozycje',
     editorHint: 'ułożyć pozycję',
+    levelTest: 'Test poziomu',
+    levelTestHint: 'sześć minut, by sprawdzić, na czym stoisz',
+    progress: 'Postępy',
+    listen: 'Słuchaj programu',
+    listenHint: 'lekcje czytane na głos',
+    groupLearn: 'Nauka',
+    groupTrain: 'Trening',
+    groupReference: 'Kompendium',
   },
 
   home: {
+    statsLevels: 'poziomów przeciwników, od {min} do {max} Elo',
+    statsTablebase: 'bierek: końcówki rozwiązane bezbłędnie',
     heroTitle: 'Szachy, wreszcie wyjaśnione.',
     heroSubtitle:
       'Silnik, który nie tylko mówi, jaki ruch zagrać, ale **dlaczego**. Głos, który ci towarzyszy. I zero złotych, na zawsze.',
@@ -120,9 +136,30 @@ export const pl: Traduction = {
       freeBody:
         'Żadnej płatnej funkcji, żadnego trackera, żadnych sprzedanych danych. Kod na licencji AGPL: postaw go u siebie, jeśli chcesz.',
     },
+    badge: '100% za darmo · otwarty kod · bez reklam',
+    heroTitleTop: 'Szachy,',
+    heroTitleBottom: 'wreszcie wyjaśnione.',
+    noSignup: 'Aby grać i się uczyć, nie trzeba się rejestrować.',
+    accountBefore: 'Konto —',
+    accountLink: 'darmowe, nazwa użytkownika i hasło',
+    accountAfter: '— daje zadanie dnia, serię, ranking dla każdego tempa i historię partii.',
+    goFurther: 'Dalej',
     statsGames: 'rozegranych partii',
     statsPuzzles: 'dostępnych zadań',
     statsOpenings: 'skatalogowanych debiutów',
+    startTitle: 'Od czego zacząć?',
+    discoverTitle: 'Dopiero poznaję szachy',
+    discoverHint: 'Pierwsza lekcja · {lecon} · {minutes} min',
+    knowTitle: 'Umiem już grać',
+    knowHint: 'Test poziomu · pozycji: {n}',
+    playTitle: 'Chcę po prostu zagrać',
+    playHint: 'Z komputerem · poziomów: {n} · bez konta',
+    catalogTitle: 'Wystarczy, by rozwijać się latami',
+    dailyNeedsAccount: 'Wymaga darmowego konta — ono pilnuje twojej serii dni',
+  },
+
+  credits: {
+    title: 'Podziękowania i licencje',
   },
 
   play: {
@@ -136,17 +173,174 @@ export const pl: Traduction = {
     watchGame: 'Obejrzyj partię',
     watchBlurb: 'Śledź na żywo partie rozpoczęte przez innych, ruch po ruchu.',
     correspondence: 'Korespondencyjnie',
+    correspondenceShort: 'ruch, kiedy możesz, przez kilka dni',
     correspondenceBlurb: 'Ruch, kiedy możesz, przez wiele dni. Nikt nie czeka przed ekranem.',
     arena: 'Arena',
     arenaBlurb:
       'Turniej, do którego wchodzi się i z którego wychodzi, kiedy się chce, z nową parą po każdej partii.',
+    lobbyIntro:
+      'Z maszyną, by trenować we własnym tempie, ze znajomym dla przyjemności albo we dwoje przy jednym ekranie.',
+    vsComputerDetail: '20 poziomów · 7 osobowości · od 100 do 3200 Elo',
+    vsFriendDetail: 'Od 15 sekund do 14 dni na ruch · przez link lub ze znajomym',
+    correspondenceDetail: 'Ruch, kiedy możesz · od 1 do 14 dni na ruch',
+    localDetail: 'Jeśli chcesz, szachownica obraca się po każdym ruchu',
+    arenaDetail: 'Przychodzisz i wychodzisz, kiedy chcesz',
+    watchDetail: 'Trwające partie, ruch po ruchu',
+    opponentsTitle: 'Twoi sztuczni przeciwnicy',
+    opponentsHint: 'Każdy naprawdę gra inaczej: wybierając ruch, skłania się ku temu, co lubi.',
+    allPortraits: 'Wszystkie portrety',
     white: 'białymi',
     black: 'czarnymi',
     timeControl: 'Tempo gry',
     start: 'Rozpocznij partię',
   },
 
+  computer: {
+    back: 'Powrót do wyboru trybu',
+    intro: 'Poziomów: {n}, osobowości: {p}. Wybierz przeciwnika nieco silniejszego od siebie.',
+    badFen: 'Tej pozycji nie da się rozegrać.',
+    resume: 'Masz trwającą partię',
+    resumeDetail:
+      'Przeciwnik: {moteur}, poziom {niveau} · {couleur} · półruchów: {coups}, {depuis}.',
+    forget: 'Zapomnij',
+    step1: 'Z kim grasz?',
+    opponentGroup: 'Przeciwnik',
+    noneBeaten:
+      'Żaden poziom nie jest jeszcze pokonany. Zacznij od pierwszego — uczy się razem z tobą.',
+    bestBeaten: 'Najwyższy pokonany poziom:',
+    winsOf: 'Zwycięstw: {victoires}, partii: {parties}.',
+    oneWinOf: 'Zwycięstw: {victoires}, partii: {parties}.',
+    nextToBeat: 'Zagraj z poziomem {niveau}, następnym do pokonania',
+    playStyle: 'Styl gry',
+    styleHuman: 'Ludzki (Maia)',
+    styleHumanHint: 'Sieć wytrenowana na milionach prawdziwych partii',
+    styleEngine: 'Silnik (Stockfish)',
+    styleEngineHint: 'Najsilniejszy na świecie, ograniczony do wybranego poziomu',
+    step2: 'Twój kolor i tempo gry',
+    yourColour: 'Twój kolor',
+    colour: 'Kolor',
+    whiteStarts: 'Zaczynają białe. Żeby się uczyć, graj na zmianę.',
+    randomColour: 'Losowy kolor',
+    step3: 'W trakcie partii',
+    ratedNeedsAccount: 'Wymaga konta: to w nim zapisuje się ranking.',
+    ratedHint:
+      'Wynik zmienia twój ranking w tym tempie. W zamian: bez cofania, bez podpowiedzi, bez komentarzy.',
+    commentaryEach: 'Komentuj każdy ruch',
+    commentaryRated: 'Niedostępne w partii rankingowej: komentarz pokazuje najlepszy ruch.',
+    commentaryHint:
+      'Ile wart jest twój ruch, najlepsze możliwości i ich powód, czytane na głos. Polecane na początek.',
+    commentaryOpponent: 'Komentuj też przeciwnika',
+    commentaryOpponentHint: 'Dwa razy więcej komentarzy. Raczej do rozbioru partii niż do gry.',
+    summaryRated: 'partia rankingowa',
+    summaryCoach: 'trener włączony',
+    summaryPlain: 'bez komentarza',
+    engineLoading: 'Wczytywanie silnika…',
+    thinking: 'myśli…',
+    engineLevel: 'Poziom {niveau}',
+    backToGame: 'Powrót do partii',
+    continuePlays: 'Dalej — ruch wykonuje {adversaire}',
+    reviewingGame: 'Przeglądasz partię. Nic nie zostaje usunięte.',
+    reviewingMove: 'Przeglądasz partię — ruch {coup}. Nic nie zostaje usunięte.',
+    shouldHavePlayed:
+      'Należało zagrać {conseille} zamiast {joue} — niebieska strzałka pokazuje ten ruch w poprzedniej pozycji, a nie ruch na teraz.',
+    enginePreferred:
+      'Twój ruch jest dobry. Silnik minimalnie wolał {conseille} — niebieska strzałka pokazuje go w poprzedniej pozycji, a nie jako ruch na teraz.',
+    gameOptions: 'Opcje partii',
+    yourMove: 'Twój ruch',
+    advisedMove: 'Sugerowany ruch (nr {rang})',
+    evaluation: 'Ocena: {score}.',
+    hintFailed: 'Nie można teraz obliczyć podpowiedzi.',
+    hintTitle: 'Zapytaj silnik o najlepszy ruch',
+    undoTitle: 'Cofa twój ostatni ruch i odpowiedź komputera',
+    undoAria: 'Cofnij swój ostatni ruch',
+    backToChapter: 'Powrót do rozdziału {n}',
+    backToTournament: 'Powrót do turnieju',
+    otherSession: 'Inna sesja',
+    tcUnlimited: 'Bez limitu',
+    opponentStrength: '≈ {elo} Elo · poziom {n} z {total}',
+    ladderLabel: 'Wybierz poziom przeciwnika, od 1 do {n}',
+    ladderCard: 'Poziom {n}, {nom}, około {elo} Elo',
+    ladderLevel: 'Poziom {n}',
+    ladderBeaten: 'już pokonany',
+    ladderTier: 'Etap „{palier}”. Nie znasz swojego poziomu?',
+    ladderTest: 'Test poziomu ci powie',
+    leaveTitle: 'Opuścić trwającą partię?',
+    leaveHint: 'Wrócisz do ustawień, by rozpocząć inną.',
+    leaveAction: 'Opuść partię',
+  },
+
+  live: {
+    hintFailed: 'Nie można teraz obliczyć podpowiedzi.',
+  },
+
+  appariement: {
+    back: 'Wstecz',
+    cancel: 'Anuluj',
+  },
+
+  friendGame: {
+    timeControl: 'Tempo gry',
+    yourColour: 'Twój kolor',
+    colourRandom: 'Losowo',
+    colourWhite: 'Białe',
+    colourBlack: 'Czarne',
+    copyFailed: 'Nie udało się skopiować',
+  },
+
+  next: {
+    dailyWorth: 'To samo dla wszystkich na twoim poziomie, warte {xp} z {total} punktów dnia. ',
+    careerChapter: 'Kariera · rozdział {n}',
+    someoneWaits: 'Ktoś na ciebie czeka',
+    yourTurnAgainst: 'Twój ruch, przeciwnik: {adversaire}',
+    opponentOnline: 'Jest online, przy szachownicy.',
+    opponentOffline: 'Połączenie zerwane, ale partia nadal trwa.',
+    playMyMove: 'Wykonaj ruch',
+    gamesWaiting: 'Partie czekające na twój ruch: {n}',
+    oneGameWaiting: 'Partia czeka na twój ruch',
+    correspondenceDetail: 'Korespondencyjnie gra się, kiedy się chce — ale się gra.',
+    goThere: 'Przejdź',
+    gameInProgress: 'Trwająca partia',
+    gameContinues: 'Twoja partia trwa, przeciwnik: {adversaire}',
+    gameWaitsOpponent: 'Twoja partia czeka na przeciwnika',
+    thinking: 'Przeciwnik myśli. Twoje miejsce jest zachowane.',
+    nobodyOpened: 'Nikt jeszcze nie otworzył twojego linku.',
+    backToBoard: 'Powrót do szachownicy',
+    gameLeftOpen: 'Niedokończona partia',
+    computerLeftOpen: 'Twoja partia z komputerem pozostała otwarta',
+    halfMovesPlayed: 'Rozegranych półruchów: {n}. Czeka na ciebie bez zmian.',
+    oneHalfMovePlayed: 'Rozegranych półruchów: {n}. Czeka na ciebie bez zmian.',
+    resume: 'Wznów',
+    dailyChallenge: 'Zadanie dnia',
+    onePositionOnly: 'Jedna jedyna pozycja, do północy',
+    otherQuestsWait: 'Poniżej czekają inne misje: {n}.',
+    oneOtherQuestWaits: 'Poniżej czeka jeszcze {n} misja.',
+    lastQuest: 'To twoja ostatnia misja na dziś.',
+    findTheMove: 'Znajdź ruch',
+    aDailyQuest: 'Misja dnia',
+    pointsOfDay: '{xp} / {total} punktów na dziś.',
+    questsLeft: ' Misji do północy: {n}.',
+    lastQuestBefore: ' Ostatnia misja przed północą.',
+    careerResumes: 'Twoja droga trwa od miejsca, w którym ją przerwano.',
+    nothingUrgent: 'Nic pilnego',
+    allUpToDate: 'Wszystko zrobione',
+    allUpToDateDetail: 'Zadanie rozwiązane, żadna partia nie czeka. Zostaje przyjemność z gry.',
+    playAGame: 'Zagraj partię',
+  },
+
+  myGames: {
+    vsComputer: 'Z komputerem',
+    vsSomeone: 'Z kimś',
+  },
+
+  guided2: {
+    next: 'Dalej',
+  },
+
   game: {
+    timeLeftOf: 'Pozostały czas: {nom}',
+    writesToYou: '{nom} pisze do ciebie',
+    unreadMessages: 'Nieprzeczytanych wiadomości: {n}',
+    unreadMessagesOne: 'Nieprzeczytanych wiadomości: {n}',
     yourTurn: 'Twój ruch',
     opponentTurn: 'Przeciwnik myśli…',
     thinking: 'Myśli…',
@@ -180,6 +374,48 @@ export const pl: Traduction = {
     byFiftyMoves: 'przez regułę pięćdziesięciu posunięć',
     byInsufficientMaterial: 'niewystarczający materiał',
     ratingChange: 'Ranking',
+    over: {
+      whiteWins: 'Białe wygrywają',
+      blackWins: 'Czarne wygrywają',
+      win: 'Zwycięstwo!',
+      loss: 'Porażka',
+      draw: 'Remis',
+      close: 'Zamknij',
+      against: 'przeciwnik: {adversaire}',
+      moveCount: 'ruchów: {n}',
+      moveCountOne: 'ruchów: {n}',
+      share: 'Udostępnij',
+      shareWin: 'Wygrywam w szachy, przeciwnik: {adversaire} ({coups}). Twoja kolej!',
+      shareLoss: '{adversaire} wygrywa ze mną w szachy ({coups}). Potrafisz lepiej?',
+      shareDraw: 'Remis, przeciwnik: {adversaire} ({coups}). Potrafisz lepiej?',
+      shareLocal: 'Partia szachów zakończona ({coups}). Zagramy?',
+      shareCopied: 'Wynik skopiowany',
+      shareCopiedHint: 'Wklej go, gdzie chcesz.',
+      shareFailed: 'Nie udało się skopiować',
+      notRated: 'Partia nierankingowa:',
+      timeoutNoMate: 'czas minął, ale przeciwnik nie mógł już dać mata',
+      questTitle: 'Misja dnia',
+      questDone: '— wykonana',
+      questAllDone: 'Wszystkie misje dnia są wykonane.',
+      questRemaining: 'Na dziś została {n} misja.',
+      questRemainingPlural: 'Misji na dziś: {n}.',
+      questTodo: 'Jeszcze nie: potrzebne jest zwycięstwo. Jeszcze jedna partia i gotowe.',
+      backToQuests: 'Powrót do misji dnia',
+      playAgain: 'Zagraj jeszcze raz',
+      backToMenu: 'Powrót do menu',
+    },
+    reasons: {
+      checkmate: 'przez mata',
+      stalemate: 'przez pata — król nie jest szachowany, ale żaden ruch nie jest możliwy',
+      resign: 'przez poddanie partii',
+      timeout: 'na czas',
+      draw: 'za obopólną zgodą',
+      insufficientMaterial: 'za mało materiału, by dać mata',
+      threefold: 'przez trzykrotne powtórzenie pozycji',
+      fiftyMoves: 'zgodnie z regułą pięćdziesięciu ruchów',
+      aborted: 'partia anulowana',
+      abandoned: 'partia porzucona',
+    },
     view2D: 'Widok 2D',
     view3D: 'Widok 3D',
     switchView: 'Zmień widok',
@@ -187,26 +423,31 @@ export const pl: Traduction = {
 
   analysis: {
     title: 'Analiza',
+    analyseAGame: 'Przeanalizuj partię',
+    summary: 'Podsumowanie partii',
+    accuracy: 'Dokładność',
+    keyMoments: 'Kluczowe momenty',
     import: 'Zaimportuj partię',
     importPlaceholder: 'Wklej tu PGN, FEN albo listę ruchów…',
     analyse: 'Uruchom analizę',
     analysing: 'Analizuję…',
     depth: 'Głębokość',
-    accuracy: 'Dokładność',
     bestMove: 'Najlepszy ruch',
     yourMove: 'Twój ruch',
     evaluation: 'Ocena',
     evalBar: 'Pasek oceny',
     whyBetter: 'Dlaczego tak jest lepiej',
     engineLines: 'Warianty silnika',
-    summary: 'Podsumowanie partii',
-    keyMoments: 'Kluczowe momenty',
     openingPlayed: 'Rozegrany debiut',
     estimatedLevel: 'Szacowany poziom',
     averageLoss: 'Średnia strata',
     exportPgn: 'Eksportuj do PGN',
     speak: 'Przeczytaj na głos',
     stopSpeaking: 'Zatrzymaj czytanie',
+  },
+
+  commentary: {
+    resumeShort: 'Wznów',
   },
 
   quality: {
@@ -223,9 +464,15 @@ export const pl: Traduction = {
     miss: 'Przegapiona okazja',
   },
 
+  legend: {
+    played: 'Twój ruch',
+    hint: 'Podpowiedź',
+  },
+
   learn: {
     title: 'Ucz się',
     subtitle: 'Lekcje prowadzone, w twoim tempie, z szachownicą i głosem.',
+    ecouteTitle: 'Słuchaj programu',
     chapters: 'Rozdziały',
     lessons: 'lekcji',
     minutes: 'min',
@@ -248,6 +495,36 @@ export const pl: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Zadania',
+    rush: 'Puzzle rush',
+    daily: 'Wyzwanie dnia',
+    levelTest: 'Test poziomu',
+  },
+
+  progress: {
+    title: 'Postępy',
+    levelTest: 'Test poziomu',
+    lessons: 'Lekcje prowadzone',
+    career: 'Kariera',
+    puzzles: 'Zadania',
+    daily: 'Wyzwanie dnia',
+  },
+
+  level: {
+    title: 'Test poziomu',
+  },
+
+  elo: {
+    title: 'Kalkulator Elo',
+  },
+
+  listen: {
+    title: 'Słuchaj programu',
+    previousLesson: 'Poprzednia lekcja',
+    nextLesson: 'Następna lekcja',
+  },
+
   puzzles: {
     title: 'Zadania',
     subtitle: 'Sześć milionów pozycji taktycznych, według tematu i poziomu.',
@@ -267,7 +544,30 @@ export const pl: Traduction = {
     dailyPuzzle: 'Zadanie dnia',
   },
 
+  session: {
+    commentEachMove: 'Komentuj każdy ruch',
+  },
+
+  revoir: {
+    analyse: 'Przeanalizuj partię',
+  },
+
+  rush: {
+    start: 'Zacznij',
+  },
+
+  correspondence: {
+    title: 'Korespondencyjne',
+    newGame: 'Nowa partia',
+  },
+
+  errors: {
+    playAGame: 'Zagraj partię',
+  },
+
   openings: {
+    movesCount: 'ruchów: {n}',
+    movesCountOne: 'ruchów: {n}',
     title: 'Debiuty',
     subtitle: '3810 skatalogowanych debiutów, wyjaśnionych i do rozegrania.',
     explorer: 'Przeglądarka',
@@ -279,7 +579,14 @@ export const pl: Traduction = {
     whiteWins: 'Białe',
     draws: 'Remisy',
     blackWins: 'Czarne',
+    bandBeginner: 'Początkujący',
     masterGames: 'Partie mistrzów',
+  },
+
+  friends: {
+    decline: 'Odrzuć',
+    timeControl: 'Tempo gry',
+    play: 'Graj',
   },
 
   profile: {
@@ -289,16 +596,36 @@ export const pl: Traduction = {
     gamesPlayed: 'partii',
     winRate: 'Wygrane',
     bestWin: 'Najlepsza wygrana',
-    recentGames: 'Ostatnie partie',
     statistics: 'Statystyki',
     ratingHistory: 'Historia rankingu',
     strengths: 'Mocne strony',
     weaknesses: 'Do poprawy',
+    recentGames: 'Ostatnie partie',
+    signOut: 'Wyloguj się',
+    emailConfirm: 'Potwierdź',
     memberSince: 'W serwisie od',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Mat',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Znajomi',
+    channelCorrespondence: 'Korespondencyjne',
+    channelDailyChallenge: 'Wyzwanie dnia',
+    dailyChallenge: 'Wyzwanie dnia',
   },
 
   settings: {
     title: 'Ustawienia',
+    tabs: {
+      apparence: 'Wygląd',
+      echiquier: 'Szachownica',
+      son: 'Dźwięk',
+    },
     appearance: 'Wygląd',
     theme: 'Motyw',
     themes: {
@@ -306,27 +633,39 @@ export const pl: Traduction = {
       clair: 'Jasny',
     },
     board: 'Szachownica',
-    pieceSet: 'Zestaw bierek',
     boardTexture: 'Wzór szachownicy',
+    pieceSet: 'Zestaw bierek',
     defaultView: 'Widok domyślny',
+    white: 'białe',
+    black: 'czarne',
     coordinates: 'Pokazuj współrzędne',
-    lastMoveHighlight: 'Podświetlaj ostatni ruch',
     legalMoveHints: 'Pokazuj możliwe ruchy',
+    lastMoveHighlight: 'Podświetlaj ostatni ruch',
+    premove: 'Zezwalaj na ruchy z wyprzedzeniem',
     animationSpeed: 'Szybkość animacji',
     effects: 'Efekty wizualne',
     effectsHigh: 'Efektowne',
     effectsLow: 'Wydajność',
     sound: 'Dźwięk',
     soundEffects: 'Efekty dźwiękowe',
-    volume: 'Głośność',
     voiceEnabled: 'Komentarz głosowy',
+    volume: 'Głośność',
     voiceSelect: 'Głos',
     voiceRate: 'Tempo mowy',
     voicePitch: 'Wysokość głosu',
     testVoice: 'Przetestuj głos',
     language: 'Język',
     account: 'Konto',
-    premove: 'Zezwalaj na ruchy z wyprzedzeniem',
+  },
+
+  homeIn: {
+    start: 'Zacznij',
+    analyseAGame: 'Przeanalizuj partię',
+  },
+
+  chemin: {
+    daily: 'Wyzwanie dnia',
+    streak: 'Seria',
   },
 
   auth: {
@@ -344,6 +683,8 @@ export const pl: Traduction = {
     emailOptional: 'opcjonalny — służy tylko do odzyskania hasła',
     usernameHint: 'Od 3 do 20 znaków: litery, cyfry, myślnik i podkreślnik.',
     passwordHint: 'Minimum 8 znaków.',
+    play: 'Graj',
+    language: 'Język',
     errors: {
       usernameTaken: 'Ta nazwa jest już zajęta.',
       invalidCredentials: 'Błędna nazwa użytkownika lub hasło.',
@@ -352,9 +693,185 @@ export const pl: Traduction = {
       emailTaken: 'Ten adres jest już używany.',
       generic: 'Coś poszło nie tak. Spróbuj jeszcze raz.',
     },
+    google: {
+      chooseSubmit: 'Załóż moje konto',
+    },
+  },
+
+  lesson: {
+    previous: 'Poprzedni',
+    nextLesson: 'Następna lekcja',
+    trapResume: 'Wznów',
+  },
+
+  lessonExtra: {
+    showMe: 'Pokaż mi',
+  },
+
+  draw: {
+    title: 'Losowanie',
+    white: 'Białe',
+    black: 'Czarne',
+  },
+
+  studies: {
+    share: 'Udostępnij',
+  },
+
+  tools: {
+    drawTitle: 'Losowanie',
+    arbiterTitle: 'Ściąga sędziowska',
+  },
+
+  community: {
+    title: 'Społeczność',
+  },
+
+  misc: {
+    readMore: 'Czytaj więcej',
+    dailyQuest: 'Misja dnia',
+    yourTurn: 'Twój ruch',
+    stopReading: 'Zatrzymaj czytanie',
+  },
+
+  quests: {
+    left: 'Misji na dziś: {n}.',
+    leftOne: 'Na dziś została {n} misja.',
+    dailyAction: 'Znajdź ruch',
+    play: 'Zagraj partię',
+  },
+
+  last: {
+    readMore: 'Czytaj więcej',
+    board: 'Szachownica',
+    gameInProgress: 'Trwająca partia',
+  },
+
+  api: {
+    passwordTooShort: 'Hasło za krótkie (minimum 8 znaków).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Genialny',
+    },
+    great: {
+      label: 'Jedyny ruch',
+    },
+    best: {
+      label: 'Najlepszy ruch',
+    },
+    excellent: {
+      label: 'Znakomity',
+    },
+    inaccuracy: {
+      label: 'Nieścisłość',
+    },
+    mistake: {
+      label: 'Błąd',
+    },
+    blunder: {
+      label: 'Gruby błąd',
+    },
+    miss: {
+      label: 'Przegapiona okazja',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Początkujący',
+    confirme: 'Zaawansowany',
+  },
+
+  arbitrage: {
+    paceRapid: 'Szybkie',
+    paceBlitz: 'Blitz',
+  },
+
+  meta: {
+    installDesktop: 'Zainstaluj na komputerze',
+    about: 'O projekcie',
+    admin: 'Administracja',
+    friends: 'Znajomi',
+    analysis: 'Przeanalizuj partię',
+    learn: 'Nauka',
+    levelTest: 'Test poziomu',
+    career: 'Kariera',
+    leaderboard: 'Ranking',
+    community: 'Społeczność',
+    signIn: 'Logowanie',
+    correspondence: 'Korespondencyjne',
+    credits: 'Podziękowania i licencje',
+    studies: 'Studia',
+    endgames: 'Końcówki',
+    glossary: 'Słowniczek',
+    play: 'Graj',
+    computer: 'Z komputerem',
+    computerDesc: 'Dwadzieścia pięć poziomów, od pierwszego ruchu po arcymistrza.',
+    watch: 'Obejrzyj partię',
+    elo: 'Kalkulator Elo',
+    tools: 'Narzędzia',
+    draw: 'Losowanie',
+    openings: 'Debiuty',
+    more: 'Więcej',
+    settings: 'Ustawienia',
+    puzzles: 'Zadania',
+    rush: 'Puzzle rush',
+    stats: 'Statystyki',
+    tournaments: 'Turnieje',
+    vision: 'Wzrok szachisty',
+  },
+
+  crash: {
+    retry: 'Spróbuj jeszcze raz',
+  },
+
+  bits: {
+    analyse: 'Analiza',
+  },
+
+  rest: {
+    doorAnalyse: 'Przeanalizuj partię',
+    community: 'Społeczność',
+    levelBeginner: 'Początkujący',
+    levelIntermediate: 'Średnio zaawansowany',
+    levelAdvanced: 'Zaawansowany',
+    white: 'Białe',
+    black: 'Czarne',
+  },
+
+  admin: {
+    title: 'Administracja',
+    tabTools: 'Narzędzia',
+    modeComputer: 'Z komputerem',
+    modeCorrespondence: 'Korespondencyjne',
+    paceRapid: 'Szybkie',
+    paceClassical: 'Klasyczne',
+    puzzles: 'Zadania',
+    statusCheckmate: 'Mat',
+    password: 'Hasło',
+    white: 'Białe',
+    black: 'Czarne',
+  },
+
+  parts: {
+    checkmate: 'Mat',
   },
 
   common: {
+    readMore: 'Czytaj więcej',
+    moveNumber: 'Ruch {n}',
+    moveNumberLower: 'ruch {n}',
+    by: 'autor: {nom}',
+    white: 'Białe',
+    black: 'Czarne',
+    bullet: 'Bullet',
+    blitz: 'Blitz',
+    rapid: 'Szybkie',
+    classical: 'Klasyczne',
+    correspondence: 'Korespondencyjne',
+    puzzle: 'Zadania',
+    versus: 'przeciwnik: {nom}',
     loading: 'Wczytywanie…',
     error: 'Błąd',
     retry: 'Spróbuj jeszcze raz',

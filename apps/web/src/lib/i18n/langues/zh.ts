@@ -21,6 +21,7 @@ export const zh: Traduction = {
   },
 
   nav: {
+    restOfSection: '“{rubrique}”栏目的其他内容',
     home: '首页',
     play: '对弈',
     career: '生涯',
@@ -31,6 +32,11 @@ export const zh: Traduction = {
     analysis: '分析',
     vision: '棋盘视野',
     glossary: '术语表',
+    famRegles: '规则',
+    famPieces: '棋子与子力',
+    famPhases: '对局阶段',
+    famEvaluation: '评估与下法',
+    famMotifs: '战术主题',
     leaderboard: '排行榜',
     friends: '好友',
     editor: '编辑器',
@@ -40,7 +46,6 @@ export const zh: Traduction = {
     signUp: '创建账号',
     signOut: '退出登录',
     menu: '菜单',
-
     community: '社区',
     tools: '工具',
     more: '更多',
@@ -48,8 +53,10 @@ export const zh: Traduction = {
     account: '账号',
     about: '关于',
     credits: '鸣谢与许可',
+    installDesktop: '安装到电脑',
+    privacy: '隐私',
     admin: '管理',
-
+    updatesAvailable: '有 {n} 个更新',
     vsComputer: '与电脑对弈',
     vsFriend: '与他人对弈',
     localGame: '两人共用此屏幕',
@@ -68,7 +75,6 @@ export const zh: Traduction = {
     eloCalculator: '等级分计算器',
     draw: '抽签',
     arbiter: '裁判备忘',
-
     vsComputerHint: '20 个等级，7 种性格',
     vsFriendHint: '一个链接，或每步数天',
     localGameHint: '两人，一台设备',
@@ -77,11 +83,11 @@ export const zh: Traduction = {
     drawHint: '执子、配对、出场顺序',
     arbiterHint: '有争议的规则，一页说清',
     correspondenceHint: '轮到你走的对局',
-    watchHint: '正在进行的对局',
     tournamentsHint: '竞技场：想来就来，想走就走',
     leaderboardHint: '谁在这里下棋，水平如何',
     friendsHint: '你的好友与收到的挑战',
     statsHint: '你的对局透露了什么',
+    watchHint: '正在进行的对局',
     lessonsHint: '{n} 节课，从零到开局体系',
     palierHint: '在你这个水平上最耗分的地方',
     principesHint: '每步棋前的备忘，以及各项原则',
@@ -95,9 +101,19 @@ export const zh: Traduction = {
     analyseGameHint: '逐步讲解，附上理由',
     studiesHint: '你标注过的局面',
     editorHint: '摆一个局面',
+    levelTest: '水平测试',
+    levelTestHint: '六分钟，了解你的水平',
+    progress: '提高',
+    listen: '收听课程',
+    listenHint: '朗读版课程',
+    groupLearn: '学习',
+    groupTrain: '训练',
+    groupReference: '参考',
   },
 
   home: {
+    statsLevels: '个对手等级，Elo {min} 至 {max}',
+    statsTablebase: '枚棋子以内：残局完美求解',
     heroTitle: '国际象棋，终于被讲明白了。',
     heroSubtitle:
       '一个引擎，不只告诉你走哪一步，还告诉你**为什么**。一个陪着你的声音。永远零费用。',
@@ -121,9 +137,30 @@ export const zh: Traduction = {
       freeBody:
         '没有付费功能，没有追踪器，不出售任何数据。代码采用 AGPL 许可：你想自己部署就自己部署。',
     },
+    badge: '100% 免费 · 开源 · 无广告',
+    heroTitleTop: '国际象棋，',
+    heroTitleBottom: '终于讲明白了。',
+    noSignup: '下棋或学习都无需注册。',
+    accountBefore: '注册账号 —',
+    accountLink: '免费，只需用户名和密码',
+    accountAfter: '— 即可获得每日挑战、连续天数、各时限等级分和对局记录。',
+    goFurther: '更进一步',
     statsGames: '已下对局',
     statsPuzzles: '可用战术题',
     statsOpenings: '收录开局',
+    startTitle: '从哪里开始？',
+    discoverTitle: '我刚接触国际象棋',
+    discoverHint: '第一课 · {lecon} · {minutes} 分钟',
+    knowTitle: '我已经会下棋',
+    knowHint: '水平测试 · {n} 个局面',
+    playTitle: '我只想下棋',
+    playHint: '对战电脑 · {n} 个等级 · 无需账号',
+    catalogTitle: '足够你进步好多年',
+    dailyNeedsAccount: '需要免费账号，用来记录你的连续天数',
+  },
+
+  credits: {
+    title: '鸣谢与许可',
   },
 
   play: {
@@ -137,16 +174,168 @@ export const zh: Traduction = {
     watchGame: '观看一局',
     watchBlurb: '实时跟看别人开始的对局，一步一步。',
     correspondence: '通信对局',
+    correspondenceShort: '有空就走一步，持续数天',
     correspondenceBlurb: '有空时走一步，持续数日。没人守在屏幕前。',
     arena: '竞技场',
     arenaBlurb: '想来就来、想走就走的比赛，每局结束后重新配对。',
+    lobbyIntro: '与电脑对弈，按自己的节奏训练；与朋友对弈，享受乐趣；或两人共用一个屏幕。',
+    vsComputerDetail: '20 个等级 · 7 种性格 · Elo 100 至 3200',
+    vsFriendDetail: '每步 15 秒到 14 天 · 发送链接或邀请好友',
+    correspondenceDetail: '有空就走一步 · 每步 1 至 14 天',
+    localDetail: '如果需要，每步之后棋盘会翻转',
+    arenaDetail: '随时来，随时走',
+    watchDetail: '正在进行的对局，逐步跟看',
+    opponentsTitle: '你的人工智能对手',
+    opponentsHint: '每个对手的下法确实不同：选择着法时会偏向自己喜欢的走法。',
+    allPortraits: '全部肖像',
     white: '白棋',
     black: '黑棋',
     timeControl: '时限',
     start: '开始对局',
   },
 
+  computer: {
+    back: '返回模式选择',
+    intro: '{n} 个等级，{p} 种性格。选一个比你略强的对手。',
+    badFen: '这个局面无法对弈。',
+    resume: '你有一盘进行中的对局',
+    resumeDetail: '对阵 {moteur}，等级 {niveau} · 执{couleur} · 已走 {coups} 个半回合，{depuis}。',
+    forget: '忽略',
+    step1: '你要对阵谁？',
+    opponentGroup: '对手',
+    noneBeaten: '还没有战胜任何等级。从第一级开始吧，它会和你一起学习。',
+    bestBeaten: '已战胜的最高等级：',
+    winsOf: '{parties} 局中胜 {victoires} 局。',
+    oneWinOf: '{parties} 局中胜 {victoires} 局。',
+    nextToBeat: '挑战等级 {niveau}，你的下一个目标',
+    playStyle: '棋风',
+    styleHuman: '人类风格（Maia）',
+    styleHumanHint: '用数百万盘真实对局训练的网络',
+    styleEngine: '引擎（Stockfish）',
+    styleEngineHint: '世界最强，限制到你选择的等级',
+    step2: '执棋颜色与时限',
+    yourColour: '执棋颜色',
+    colour: '颜色',
+    whiteStarts: '白方先行。想学习就轮流执棋。',
+    randomColour: '随机颜色',
+    step3: '对局过程中',
+    ratedNeedsAccount: '需要账号：等级分记录在账号中。',
+    ratedHint: '结果会更新你在该时限的等级分。相应地：不能悔棋，没有提示，没有讲解。',
+    commentaryEach: '讲解每一步',
+    commentaryRated: '等级分对局中不可用：讲解会显示最佳着法。',
+    commentaryHint: '朗读你这步棋的价值、最佳选择及其理由。推荐初学者使用。',
+    commentaryOpponent: '同时讲解对手的着法',
+    commentaryOpponentHint: '讲解加倍。更适合剖析对局，而不是下棋。',
+    summaryRated: '等级分对局',
+    summaryCoach: '教练已开启',
+    summaryPlain: '无讲解',
+    engineLoading: '正在加载引擎…',
+    thinking: '思考中…',
+    engineLevel: '等级 {niveau}',
+    backToGame: '返回对局',
+    continuePlays: '继续 — 轮到 {adversaire}',
+    reviewingGame: '你正在回看对局，不会删除任何内容。',
+    reviewingMove: '你正在回看对局 — 第 {coup} 步。不会删除任何内容。',
+    shouldHavePlayed:
+      '应该走 {conseille} 而不是 {joue}。蓝色箭头显示的是前一局面中的着法，不是现在要走的棋。',
+    enginePreferred:
+      '你的着法可行。引擎略微偏好 {conseille}。蓝色箭头显示的是前一局面中的着法，不是现在要走的棋。',
+    gameOptions: '对局选项',
+    yourMove: '你的着法',
+    advisedMove: '建议着法（第 {rang} 选择）',
+    evaluation: '评估：{score}。',
+    hintFailed: '暂时无法计算提示。',
+    hintTitle: '向引擎询问最佳着法',
+    undoTitle: '撤回你的上一步和电脑的应着',
+    undoAria: '撤回你的上一步',
+    backToChapter: '返回第 {n} 章',
+    backToTournament: '返回比赛',
+    otherSession: '其他训练',
+    tcUnlimited: '不限时',
+    opponentStrength: '≈ {elo} Elo · 等级 {n}/{total}',
+    ladderLabel: '选择对手等级，1 至 {n}',
+    ladderCard: '等级 {n}，{nom}，约 {elo} Elo',
+    ladderLevel: '等级 {n}',
+    ladderBeaten: '已战胜',
+    ladderTier: '“{palier}”阶段。不确定自己的水平？',
+    ladderTest: '水平测试会告诉你',
+    leaveTitle: '离开进行中的对局？',
+    leaveHint: '你将返回设置，开始另一盘。',
+    leaveAction: '离开对局',
+  },
+
+  live: {
+    hintFailed: '暂时无法计算提示。',
+  },
+
+  appariement: {
+    back: '返回',
+    cancel: '取消',
+  },
+
+  friendGame: {
+    timeControl: '时限',
+    yourColour: '执棋颜色',
+    colourRandom: '随机',
+    colourWhite: '白方',
+    colourBlack: '黑方',
+    copyFailed: '无法复制',
+  },
+
+  next: {
+    dailyWorth: '同水平的人题目相同，占今日 {total} 分中的 {xp} 分。 ',
+    careerChapter: '生涯 · 第 {n} 章',
+    someoneWaits: '有人在等你',
+    yourTurnAgainst: '轮到你走，对手：{adversaire}',
+    opponentOnline: '对手在线，正在棋盘前。',
+    opponentOffline: '对手已断线，但对局仍然有效。',
+    playMyMove: '去走棋',
+    gamesWaiting: '{n} 盘对局在等你走棋',
+    oneGameWaiting: '有一盘对局在等你走棋',
+    correspondenceDetail: '通信棋想什么时候下都行，但总得下。',
+    goThere: '前往',
+    gameInProgress: '进行中的对局',
+    gameContinues: '你与 {adversaire} 的对局仍在继续',
+    gameWaitsOpponent: '你的对局正在等待对手',
+    thinking: '对手正在思考。你的位置已保留。',
+    nobodyOpened: '还没有人打开你的链接。',
+    backToBoard: '返回棋盘',
+    gameLeftOpen: '未完成的对局',
+    computerLeftOpen: '你与电脑的对局还没下完',
+    halfMovesPlayed: '已走 {n} 个半回合。对局原样等着你。',
+    oneHalfMovePlayed: '已走 {n} 个半回合。对局原样等着你。',
+    resume: '继续',
+    dailyChallenge: '每日挑战',
+    onePositionOnly: '午夜之前，只此一个局面',
+    otherQuestsWait: '下方还有 {n} 个任务。',
+    oneOtherQuestWaits: '下方还有 {n} 个任务。',
+    lastQuest: '这是你今天的最后一个任务。',
+    findTheMove: '寻找着法',
+    aDailyQuest: '每日任务',
+    pointsOfDay: '今日 {xp} / {total} 分。',
+    questsLeft: ' 午夜前还有 {n} 个任务。',
+    lastQuestBefore: ' 午夜前的最后一个任务。',
+    careerResumes: '从上次停下的地方继续。',
+    nothingUrgent: '没有急事',
+    allUpToDate: '全部完成',
+    allUpToDateDetail: '挑战已解开，没有对局在等你。剩下的就是下棋的乐趣。',
+    playAGame: '下一盘棋',
+  },
+
+  myGames: {
+    vsComputer: '与电脑对弈',
+    vsSomeone: '与他人对弈',
+  },
+
+  guided2: {
+    next: '下一步',
+  },
+
   game: {
+    timeLeftOf: '{nom} 的剩余时间',
+    writesToYou: '{nom} 给你发来消息',
+    unreadMessages: '{n} 条未读消息',
+    unreadMessagesOne: '{n} 条未读消息',
     yourTurn: '轮到你了',
     opponentTurn: '对手在思考…',
     thinking: '思考中…',
@@ -180,6 +369,48 @@ export const zh: Traduction = {
     byFiftyMoves: '五十回合规则',
     byInsufficientMaterial: '子力不足',
     ratingChange: '等级分',
+    over: {
+      whiteWins: '白方获胜',
+      blackWins: '黑方获胜',
+      win: '你赢了！',
+      loss: '失败',
+      draw: '和棋',
+      close: '关闭',
+      against: '对阵 {adversaire}',
+      moveCount: '{n} 步',
+      moveCountOne: '{n} 步',
+      share: '分享',
+      shareWin: '我下国际象棋赢了 {adversaire}，用了 {coups}。轮到你了！',
+      shareLoss: '{adversaire} 下国际象棋赢了我，用了 {coups}。你能做得更好吗？',
+      shareDraw: '我与 {adversaire} 下了 {coups} 和棋。你能做得更好吗？',
+      shareLocal: '一盘国际象棋在 {coups} 后结束。来一盘？',
+      shareCopied: '结果已复制',
+      shareCopiedHint: '粘贴到任何地方。',
+      shareFailed: '无法复制',
+      notRated: '非等级分对局：',
+      timeoutNoMate: '时间用尽，但对手已无法将杀',
+      questTitle: '每日任务',
+      questDone: '— 已完成',
+      questAllDone: '今日任务已全部完成。',
+      questRemaining: '今天还剩 {n} 个任务。',
+      questRemainingPlural: '今天还剩 {n} 个任务。',
+      questTodo: '还没有：需要赢一局。再下一盘就好。',
+      backToQuests: '返回每日任务',
+      playAgain: '再下一盘',
+      backToMenu: '返回菜单',
+    },
+    reasons: {
+      checkmate: '将杀',
+      stalemate: '逼和：王未被将军，但无棋可走',
+      resign: '认输',
+      timeout: '超时',
+      draw: '双方同意',
+      insufficientMaterial: '子力不足以将杀',
+      threefold: '三次重复局面',
+      fiftyMoves: '五十回合规则',
+      aborted: '对局已取消',
+      abandoned: '对局已放弃',
+    },
     view2D: '二维视图',
     view3D: '三维视图',
     switchView: '切换视图',
@@ -187,26 +418,31 @@ export const zh: Traduction = {
 
   analysis: {
     title: '分析',
+    analyseAGame: '分析一局棋',
+    summary: '对局总结',
+    accuracy: '准确率',
+    keyMoments: '关键时刻',
     import: '导入一局棋',
     importPlaceholder: '在此粘贴 PGN、FEN 或着法列表…',
     analyse: '开始分析',
     analysing: '正在分析…',
     depth: '深度',
-    accuracy: '准确率',
     bestMove: '最佳着法',
     yourMove: '你的着法',
     evaluation: '评估',
     evalBar: '评估条',
     whyBetter: '为什么更好',
     engineLines: '引擎变例',
-    summary: '对局总结',
-    keyMoments: '关键时刻',
     openingPlayed: '所走开局',
     estimatedLevel: '估算水平',
     averageLoss: '平均损失',
     exportPgn: '导出为 PGN',
     speak: '朗读',
     stopSpeaking: '停止朗读',
+  },
+
+  commentary: {
+    resumeShort: '继续',
   },
 
   quality: {
@@ -223,9 +459,15 @@ export const zh: Traduction = {
     miss: '错失良机',
   },
 
+  legend: {
+    played: '你的着法',
+    hint: '提示',
+  },
+
   learn: {
     title: '学习',
     subtitle: '引导课程，按你的节奏，配棋盘与语音。',
+    ecouteTitle: '收听课程',
     chapters: '章节',
     lessons: '课',
     minutes: '分钟',
@@ -248,6 +490,36 @@ export const zh: Traduction = {
     },
   },
 
+  train: {
+    puzzles: '战术题',
+    rush: '战术冲刺',
+    daily: '每日挑战',
+    levelTest: '水平测试',
+  },
+
+  progress: {
+    title: '提高',
+    levelTest: '水平测试',
+    lessons: '引导课程',
+    career: '生涯',
+    puzzles: '战术题',
+    daily: '每日挑战',
+  },
+
+  level: {
+    title: '水平测试',
+  },
+
+  elo: {
+    title: '等级分计算器',
+  },
+
+  listen: {
+    title: '收听课程',
+    previousLesson: '上一课',
+    nextLesson: '下一课',
+  },
+
   puzzles: {
     title: '战术题',
     subtitle: '六百万个战术局面，按主题和水平分类。',
@@ -267,7 +539,30 @@ export const zh: Traduction = {
     dailyPuzzle: '每日一题',
   },
 
+  session: {
+    commentEachMove: '讲解每一步',
+  },
+
+  revoir: {
+    analyse: '分析一局棋',
+  },
+
+  rush: {
+    start: '开始',
+  },
+
+  correspondence: {
+    title: '通信棋',
+    newGame: '新对局',
+  },
+
+  errors: {
+    playAGame: '下一盘棋',
+  },
+
   openings: {
+    movesCount: '{n} 步',
+    movesCountOne: '{n} 步',
     title: '开局',
     subtitle: '3810 个收录开局，有讲解，可上手。',
     explorer: '浏览器',
@@ -279,7 +574,14 @@ export const zh: Traduction = {
     whiteWins: '白胜',
     draws: '和棋',
     blackWins: '黑胜',
+    bandBeginner: '入门',
     masterGames: '大师对局',
+  },
+
+  friends: {
+    decline: '拒绝',
+    timeControl: '时限',
+    play: '对弈',
   },
 
   profile: {
@@ -289,16 +591,36 @@ export const zh: Traduction = {
     gamesPlayed: '对局',
     winRate: '胜局',
     bestWin: '最佳胜局',
-    recentGames: '最近对局',
     statistics: '统计',
     ratingHistory: '等级分变化',
     strengths: '强项',
     weaknesses: '待提高',
+    recentGames: '最近对局',
+    signOut: '退出登录',
+    emailConfirm: '确认',
     memberSince: '注册于',
+  },
+
+  stats: {
+    endings: {
+      checkmate: '将死',
+    },
+  },
+
+  notifications: {
+    channelFriends: '好友',
+    channelCorrespondence: '通信棋',
+    channelDailyChallenge: '每日挑战',
+    dailyChallenge: '每日挑战',
   },
 
   settings: {
     title: '偏好设置',
+    tabs: {
+      apparence: '外观',
+      echiquier: '棋盘',
+      son: '声音',
+    },
     appearance: '外观',
     theme: '主题',
     themes: {
@@ -306,27 +628,39 @@ export const zh: Traduction = {
       clair: '浅色',
     },
     board: '棋盘',
-    pieceSet: '棋子样式',
     boardTexture: '棋盘纹样',
+    pieceSet: '棋子样式',
     defaultView: '默认视图',
+    white: '白棋',
+    black: '黑棋',
     coordinates: '显示坐标',
-    lastMoveHighlight: '高亮上一步',
     legalMoveHints: '显示合法着法',
+    lastMoveHighlight: '高亮上一步',
+    premove: '允许预走',
     animationSpeed: '动画速度',
     effects: '视觉效果',
     effectsHigh: '华丽',
     effectsLow: '性能优先',
     sound: '声音',
     soundEffects: '音效',
-    volume: '音量',
     voiceEnabled: '语音讲解',
+    volume: '音量',
     voiceSelect: '语音',
     voiceRate: '语速',
     voicePitch: '音调',
     testVoice: '试听',
     language: '语言',
     account: '账号',
-    premove: '允许预走',
+  },
+
+  homeIn: {
+    start: '开始',
+    analyseAGame: '分析一局棋',
+  },
+
+  chemin: {
+    daily: '每日挑战',
+    streak: '连胜',
   },
 
   auth: {
@@ -344,6 +678,8 @@ export const zh: Traduction = {
     emailOptional: '可选——仅用于找回密码',
     usernameHint: '3 到 20 个字符：字母、数字、连字符和下划线。',
     passwordHint: '至少 8 个字符。',
+    play: '对弈',
+    language: '语言',
     errors: {
       usernameTaken: '该用户名已被占用。',
       invalidCredentials: '用户名或密码不正确。',
@@ -352,9 +688,185 @@ export const zh: Traduction = {
       emailTaken: '该邮箱已被使用。',
       generic: '出了点问题。再试一次。',
     },
+    google: {
+      chooseSubmit: '创建我的账号',
+    },
+  },
+
+  lesson: {
+    previous: '上一步',
+    nextLesson: '下一课',
+    trapResume: '继续',
+  },
+
+  lessonExtra: {
+    showMe: '给我看',
+  },
+
+  draw: {
+    title: '抽签',
+    white: '白方',
+    black: '黑方',
+  },
+
+  studies: {
+    share: '分享',
+  },
+
+  tools: {
+    drawTitle: '抽签',
+    arbiterTitle: '裁判备忘',
+  },
+
+  community: {
+    title: '社区',
+  },
+
+  misc: {
+    readMore: '阅读更多',
+    dailyQuest: '每日任务',
+    yourTurn: '轮到你了',
+    stopReading: '停止朗读',
+  },
+
+  quests: {
+    left: '今天还剩 {n} 个任务。',
+    leftOne: '今天还剩 {n} 个任务。',
+    dailyAction: '寻找着法',
+    play: '下一盘棋',
+  },
+
+  last: {
+    readMore: '阅读更多',
+    board: '棋盘',
+    gameInProgress: '进行中的对局',
+  },
+
+  api: {
+    passwordTooShort: '密码太短（至少 8 个字符）。',
+  },
+
+  qualites: {
+    brilliant: {
+      label: '妙手',
+    },
+    great: {
+      label: '唯一好手',
+    },
+    best: {
+      label: '最佳着法',
+    },
+    excellent: {
+      label: '优秀',
+    },
+    inaccuracy: {
+      label: '不精确',
+    },
+    mistake: {
+      label: '失误',
+    },
+    blunder: {
+      label: '严重失误',
+    },
+    miss: {
+      label: '错失良机',
+    },
+  },
+
+  niveaux: {
+    debutant: '入门',
+    confirme: '熟练',
+  },
+
+  arbitrage: {
+    paceRapid: '快棋',
+    paceBlitz: '闪电棋',
+  },
+
+  meta: {
+    installDesktop: '安装到电脑',
+    about: '关于',
+    admin: '管理',
+    friends: '好友',
+    analysis: '分析一局棋',
+    learn: '学习',
+    levelTest: '水平测试',
+    career: '生涯',
+    leaderboard: '排行榜',
+    community: '社区',
+    signIn: '登录',
+    correspondence: '通信棋',
+    credits: '鸣谢与许可',
+    studies: '研究',
+    endgames: '残局',
+    glossary: '术语表',
+    play: '对弈',
+    computer: '与电脑对弈',
+    computerDesc: '二十五个等级，从最初一步到特级大师。',
+    watch: '观看一局',
+    elo: '等级分计算器',
+    tools: '工具',
+    draw: '抽签',
+    openings: '开局',
+    more: '更多',
+    settings: '偏好设置',
+    puzzles: '战术题',
+    rush: '战术冲刺',
+    stats: '统计',
+    tournaments: '比赛',
+    vision: '棋盘视野',
+  },
+
+  crash: {
+    retry: '再试一次',
+  },
+
+  bits: {
+    analyse: '分析',
+  },
+
+  rest: {
+    doorAnalyse: '分析一局棋',
+    community: '社区',
+    levelBeginner: '入门',
+    levelIntermediate: '进阶',
+    levelAdvanced: '熟练',
+    white: '白方',
+    black: '黑方',
+  },
+
+  admin: {
+    title: '管理',
+    tabTools: '工具',
+    modeComputer: '与电脑对弈',
+    modeCorrespondence: '通信棋',
+    paceRapid: '快棋',
+    paceClassical: '慢棋',
+    puzzles: '战术题',
+    statusCheckmate: '将死',
+    password: '密码',
+    white: '白方',
+    black: '黑方',
+  },
+
+  parts: {
+    checkmate: '将死',
   },
 
   common: {
+    readMore: '阅读更多',
+    moveNumber: '第 {n} 步',
+    moveNumberLower: '第 {n} 步',
+    by: '作者：{nom}',
+    white: '白方',
+    black: '黑方',
+    bullet: '子弹棋',
+    blitz: '闪电棋',
+    rapid: '快棋',
+    classical: '慢棋',
+    correspondence: '通信棋',
+    puzzle: '战术题',
+    versus: '对阵 {nom}',
     loading: '加载中…',
     error: '错误',
     retry: '重试',

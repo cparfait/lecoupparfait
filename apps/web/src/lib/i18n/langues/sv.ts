@@ -16,6 +16,7 @@ export const sv: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Resten av avdelningen {rubrique}',
     home: 'Start',
     play: 'Spela',
     career: 'Karriär',
@@ -26,6 +27,11 @@ export const sv: Traduction = {
     analysis: 'Analys',
     vision: 'Brädblick',
     glossary: 'Ordlista',
+    famRegles: 'Regler',
+    famPieces: 'Pjäser och material',
+    famPhases: 'Partiets faser',
+    famEvaluation: 'Värdering och spel',
+    famMotifs: 'Taktiska motiv',
     leaderboard: 'Rankning',
     friends: 'Vänner',
     editor: 'Redigerare',
@@ -35,7 +41,6 @@ export const sv: Traduction = {
     signUp: 'Skapa konto',
     signOut: 'Logga ut',
     menu: 'Meny',
-
     community: 'Gemenskap',
     tools: 'Verktyg',
     more: 'Mer',
@@ -43,8 +48,10 @@ export const sv: Traduction = {
     account: 'Konto',
     about: 'Om',
     credits: 'Tack och licenser',
+    installDesktop: 'Installera på datorn',
+    privacy: 'Integritet',
     admin: 'Administration',
-
+    updatesAvailable: '{n} uppdatering(ar) tillgänglig(a)',
     vsComputer: 'Mot datorn',
     vsFriend: 'Mot någon',
     localGame: 'Två på den här skärmen',
@@ -63,7 +70,6 @@ export const sv: Traduction = {
     eloCalculator: 'Elo-räknare',
     draw: 'Lottning',
     arbiter: 'Domarlathund',
-
     vsComputerHint: '20 nivåer, 7 personligheter',
     vsFriendHint: 'en länk, eller flera dagar per drag',
     localGameHint: 'två personer, en enhet',
@@ -72,11 +78,11 @@ export const sv: Traduction = {
     drawHint: 'färger, lottning, startordning',
     arbiterHint: 'reglerna man tvistar om, på en sida',
     correspondenceHint: 'partierna där det är din tur',
-    watchHint: 'pågående partier',
     tournamentsHint: 'en arena: man kommer och går när man vill',
     leaderboardHint: 'vilka som spelar här, och hur starkt',
     friendsHint: 'din lista och mottagna utmaningar',
     statsHint: 'vad dina partier säger om ditt spel',
+    watchHint: 'pågående partier',
     lessonsHint: '{n} lektioner, från noll till repertoar',
     palierHint: 'vad som kostar dig poäng på din nivå',
     principesHint: 'minneslistan före varje drag, och principerna',
@@ -90,9 +96,19 @@ export const sv: Traduction = {
     analyseGameHint: 'drag för drag, med skälen',
     studiesHint: 'dina kommenterade ställningar',
     editorHint: 'bygga en ställning',
+    levelTest: 'Nivåtest',
+    levelTestHint: 'sex minuter för att veta var du står',
+    progress: 'Bli bättre',
+    listen: 'Lyssna på kursen',
+    listenHint: 'lektionerna, upplästa',
+    groupLearn: 'Lär dig',
+    groupTrain: 'Träna',
+    groupReference: 'Uppslag',
   },
 
   home: {
+    statsLevels: 'motståndarnivåer, från {min} till {max} Elo',
+    statsTablebase: 'pjäser: slutspel perfekt lösta',
     heroTitle: 'Schack, äntligen förklarat.',
     heroSubtitle:
       'En motor som inte bara säger vilket drag du ska spela, utan **varför**. En röst som följer dig. Och noll kronor, för alltid.',
@@ -117,9 +133,31 @@ export const sv: Traduction = {
       freeBody:
         'Ingen betalfunktion, ingen spårare, inga sålda uppgifter. Koden står under AGPL: driv den själv om du vill.',
     },
+    badge: '100 % gratis · öppen källkod · reklamfritt',
+    heroTitleTop: 'Schack,',
+    heroTitleBottom: 'äntligen förklarat.',
+    noSignup: 'Ingen registrering behövs för att spela eller lära sig.',
+    accountBefore: 'Ett konto —',
+    accountLink: 'gratis, ett användarnamn och ett lösenord',
+    accountAfter:
+      '— ger dig dagens utmaning, din svit, din rating per betänketid och historiken över dina partier.',
+    goFurther: 'Gå vidare',
     statsGames: 'spelade partier',
     statsPuzzles: 'tillgängliga problem',
     statsOpenings: 'registrerade öppningar',
+    startTitle: 'Var ska man börja?',
+    discoverTitle: 'Schack är nytt för mig',
+    discoverHint: 'Första lektionen · {lecon} · {minutes} min',
+    knowTitle: 'Jag kan redan spela',
+    knowHint: 'Nivåtest · {n} ställningar',
+    playTitle: 'Jag vill bara spela',
+    playHint: 'Mot datorn · {n} nivåer · utan konto',
+    catalogTitle: 'Tillräckligt för att bli bättre i åratal',
+    dailyNeedsAccount: 'Kräver ett gratis konto — det håller räkningen på din dagssvit',
+  },
+
+  credits: {
+    title: 'Tack och licenser',
   },
 
   play: {
@@ -133,17 +171,174 @@ export const sv: Traduction = {
     watchGame: 'Se ett parti',
     watchBlurb: 'Följ andras partier direkt, drag för drag.',
     correspondence: 'Korrespondens',
+    correspondenceShort: 'ett drag när du kan, över flera dagar',
     correspondenceBlurb: 'Ett drag när du kan, över dagar. Ingen väntar framför skärmen.',
     arena: 'Arena',
     arenaBlurb:
       'En turnering där man kommer och går när man vill, med ny lottning efter varje parti.',
+    lobbyIntro:
+      'Mot maskinen för att träna i din egen takt, mot en vän för nöjes skull, eller två vid samma skärm.',
+    vsComputerDetail: '20 nivåer · 7 personligheter · från 100 till 3200 Elo',
+    vsFriendDetail: 'Från 15 sekunder till 14 dagar per drag · en länk eller en vän',
+    correspondenceDetail: 'Ett drag när du kan · 1 till 14 dagar per drag',
+    localDetail: 'Brädet vänds efter varje drag om du vill',
+    arenaDetail: 'Kom när du vill, gå när du vill',
+    watchDetail: 'Pågående partier, drag för drag',
+    opponentsTitle: 'Dina artificiella motståndare',
+    opponentsHint:
+      'De spelar verkligen olika: när de väljer drag lutar var och en åt det den gillar.',
+    allPortraits: 'Alla porträtt',
     white: 'vit',
     black: 'svart',
     timeControl: 'Betänketid',
     start: 'Starta partiet',
   },
 
+  computer: {
+    back: 'Tillbaka till val av spelläge',
+    intro: '{n} nivåer, {p} personligheter. Välj en motståndare strax över dig.',
+    badFen: 'Ställningen går inte att spela.',
+    resume: 'Du har ett pågående parti',
+    resumeDetail: 'Mot {moteur}, nivå {niveau} · med {couleur} · {coups} halvdrag, {depuis}.',
+    forget: 'Glöm det',
+    step1: 'Vem möter du?',
+    opponentGroup: 'Motståndare',
+    noneBeaten: 'Ingen nivå besegrad än. Börja med den första — den lär sig samtidigt som du.',
+    bestBeaten: 'Högsta besegrade nivå:',
+    winsOf: '{victoires} vinster på {parties} partier.',
+    oneWinOf: '{victoires} vinst på {parties} partier.',
+    nextToBeat: 'Möt nivå {niveau}, nästa att besegra',
+    playStyle: 'Spelstil',
+    styleHuman: 'Mänsklig (Maia)',
+    styleHumanHint: 'Ett nätverk tränat på miljontals riktiga partier',
+    styleEngine: 'Motor (Stockfish)',
+    styleEngineHint: 'Den starkaste i världen, dämpad till vald nivå',
+    step2: 'Din färg och betänketiden',
+    yourColour: 'Din färg',
+    colour: 'Färg',
+    whiteStarts: 'Vit börjar. Växla för att lära dig.',
+    randomColour: 'Slumpad färg',
+    step3: 'Under partiet',
+    ratedNeedsAccount: 'Kräver ett konto: det är där ratingen finns.',
+    ratedHint:
+      'Resultatet uppdaterar din rating i denna betänketid. I gengäld: inga ångrade drag, inga tips, inga kommentarer.',
+    commentaryEach: 'Kommentera varje drag',
+    commentaryRated: 'Inte tillgängligt i ratade partier: kommentaren visar det bästa draget.',
+    commentaryHint:
+      'Vad ditt drag är värt, de bästa alternativen och varför, uppläst. Rekommenderas för nybörjare.',
+    commentaryOpponent: 'Kommentera även motståndaren',
+    commentaryOpponentHint:
+      'Dubbelt så många kommentarer. Mer för att plocka isär ett parti än för att spela det.',
+    summaryRated: 'ratat parti',
+    summaryCoach: 'tränare på',
+    summaryPlain: 'utan kommentarer',
+    engineLoading: 'Laddar motorn…',
+    thinking: 'tänker…',
+    engineLevel: 'Nivå {niveau}',
+    backToGame: 'Tillbaka till partiet',
+    continuePlays: 'Fortsätt — {adversaire} drar',
+    reviewingGame: 'Du går igenom partiet. Inget raderas.',
+    reviewingMove: 'Du går igenom partiet — drag {coup}. Inget raderas.',
+    shouldHavePlayed:
+      'Du borde ha spelat {conseille} i stället för {joue} — den blå pilen visar draget i ställningen före, inte ett drag att spela nu.',
+    enginePreferred:
+      'Ditt drag duger. Motorn föredrog knappt {conseille} — den blå pilen visar det i ställningen före, inte som ett drag att spela nu.',
+    gameOptions: 'Partialternativ',
+    yourMove: 'Ditt drag',
+    advisedMove: 'Föreslaget drag (nr {rang})',
+    evaluation: 'Värdering: {score}.',
+    hintFailed: 'Det går inte att räkna ut ett tips just nu.',
+    hintTitle: 'Fråga motorn om bästa draget',
+    undoTitle: 'Ångrar ditt senaste drag och datorns svar',
+    undoAria: 'Ångra ditt senaste drag',
+    backToChapter: 'Tillbaka till kapitel {n}',
+    backToTournament: 'Tillbaka till turneringen',
+    otherSession: 'Annat pass',
+    tcUnlimited: 'Utan gräns',
+    opponentStrength: '≈ {elo} Elo · nivå {n} av {total}',
+    ladderLabel: 'Välj motståndarens nivå, från 1 till {n}',
+    ladderCard: 'Nivå {n}, {nom}, cirka {elo} Elo',
+    ladderLevel: 'Nivå {n}',
+    ladderBeaten: 'redan besegrad',
+    ladderTier: 'Steget ”{palier}”. Osäker på din nivå?',
+    ladderTest: 'Nivåtestet ger svaret',
+    leaveTitle: 'Lämna det pågående partiet?',
+    leaveHint: 'Du kommer tillbaka till inställningarna för att starta ett nytt.',
+    leaveAction: 'Lämna partiet',
+  },
+
+  live: {
+    hintFailed: 'Det går inte att räkna ut ett tips just nu.',
+  },
+
+  appariement: {
+    back: 'Tillbaka',
+    cancel: 'Avbryt',
+  },
+
+  friendGame: {
+    timeControl: 'Betänketid',
+    yourColour: 'Din färg',
+    colourRandom: 'Slump',
+    colourWhite: 'Vit',
+    colourBlack: 'Svart',
+    copyFailed: 'Kunde inte kopiera',
+  },
+
+  next: {
+    dailyWorth: 'Samma för alla på din nivå, och den är värd {xp} av dagens {total} poäng. ',
+    careerChapter: 'Karriär · kapitel {n}',
+    someoneWaits: 'Någon väntar på dig',
+    yourTurnAgainst: 'Det är ditt drag mot {adversaire}',
+    opponentOnline: 'Online, vid brädet.',
+    opponentOffline: 'Har tappat anslutningen, men partiet gäller fortfarande.',
+    playMyMove: 'Spela mitt drag',
+    gamesWaiting: '{n} partier väntar på ditt drag',
+    oneGameWaiting: 'Ett parti väntar på ditt drag',
+    correspondenceDetail: 'I korrespondens spelar man när man vill — men man spelar.',
+    goThere: 'Gå dit',
+    gameInProgress: 'Pågående parti',
+    gameContinues: 'Ditt parti mot {adversaire} fortsätter',
+    gameWaitsOpponent: 'Ditt parti väntar på en motståndare',
+    thinking: 'Motståndaren tänker. Din plats är kvar.',
+    nobodyOpened: 'Ingen har öppnat din länk än.',
+    backToBoard: 'Tillbaka till brädet',
+    gameLeftOpen: 'Oavslutat parti',
+    computerLeftOpen: 'Ditt parti mot datorn lämnades öppet',
+    halfMovesPlayed: '{n} halvdrag spelade. Det väntar på dig precis som det var.',
+    oneHalfMovePlayed: '{n} halvdrag spelat. Det väntar på dig precis som det var.',
+    resume: 'Återuppta',
+    dailyChallenge: 'Dagens utmaning',
+    onePositionOnly: 'En ställning, bara en, till midnatt',
+    otherQuestsWait: '{n} andra uppdrag väntar nedanför.',
+    oneOtherQuestWaits: '{n} annat uppdrag väntar nedanför.',
+    lastQuest: 'Det är ditt sista uppdrag för dagen.',
+    findTheMove: 'Hitta draget',
+    aDailyQuest: 'Ett dagsuppdrag',
+    pointsOfDay: '{xp} / {total} poäng i dag.',
+    questsLeft: ' {n} uppdrag kvar före midnatt.',
+    lastQuestBefore: ' Sista uppdraget före midnatt.',
+    careerResumes: 'Din resa fortsätter där du slutade.',
+    nothingUrgent: 'Inget brådskar',
+    allUpToDate: 'Allt är klart',
+    allUpToDateDetail: 'Utmaningen är löst och inget parti väntar. Kvar är glädjen i att spela.',
+    playAGame: 'Spela ett parti',
+  },
+
+  myGames: {
+    vsComputer: 'Mot datorn',
+    vsSomeone: 'Mot någon',
+  },
+
+  guided2: {
+    next: 'Nästa',
+  },
+
   game: {
+    timeLeftOf: 'Tid kvar för {nom}',
+    writesToYou: '{nom} skriver till dig',
+    unreadMessages: '{n} olästa meddelanden',
+    unreadMessagesOne: '{n} oläst meddelande',
     yourTurn: 'Din tur',
     opponentTurn: 'Motståndaren tänker…',
     thinking: 'Tänker…',
@@ -177,6 +372,48 @@ export const sv: Traduction = {
     byFiftyMoves: 'genom femtiodragsregeln',
     byInsufficientMaterial: 'otillräckligt material',
     ratingChange: 'Rating',
+    over: {
+      whiteWins: 'Vit vinner',
+      blackWins: 'Svart vinner',
+      win: 'Vinst!',
+      loss: 'Förlust',
+      draw: 'Remi',
+      close: 'Stäng',
+      against: 'mot {adversaire}',
+      moveCount: '{n} drag',
+      moveCountOne: '{n} drag',
+      share: 'Dela',
+      shareWin: 'Jag slog {adversaire} i schack på {coups}. Din tur!',
+      shareLoss: '{adversaire} slog mig i schack på {coups}. Kan du bättre?',
+      shareDraw: 'Remi mot {adversaire} på {coups}. Kan du bättre?',
+      shareLocal: 'Ett schackparti, klart på {coups}. Ska vi spela ett?',
+      shareCopied: 'Resultatet kopierat',
+      shareCopiedHint: 'Klistra in det var du vill.',
+      shareFailed: 'Kunde inte kopiera',
+      notRated: 'Oratat parti:',
+      timeoutNoMate: 'tiden gick ut, men motståndaren kunde inte längre sätta matt',
+      questTitle: 'Dagsuppdrag',
+      questDone: '— klart',
+      questAllDone: 'Alla dagsuppdrag är klara.',
+      questRemaining: 'Du har {n} uppdrag kvar i dag.',
+      questRemainingPlural: 'Du har {n} uppdrag kvar i dag.',
+      questTodo: 'Inte än: det krävs en vinst. Ett parti till så är det klart.',
+      backToQuests: 'Tillbaka till dagsuppdragen',
+      playAgain: 'Spela ett parti till',
+      backToMenu: 'Tillbaka till menyn',
+    },
+    reasons: {
+      checkmate: 'genom schackmatt',
+      stalemate: 'genom patt — kungen står inte i schack men inget drag är möjligt',
+      resign: 'genom uppgivning',
+      timeout: 'på tid',
+      draw: 'genom överenskommelse',
+      insufficientMaterial: 'otillräckligt material för matt',
+      threefold: 'genom trefaldig upprepning',
+      fiftyMoves: 'enligt femtiodragsregeln',
+      aborted: 'partiet avbrutet',
+      abandoned: 'partiet övergivet',
+    },
     view2D: '2D-vy',
     view3D: '3D-vy',
     switchView: 'Byt vy',
@@ -184,26 +421,31 @@ export const sv: Traduction = {
 
   analysis: {
     title: 'Analys',
+    analyseAGame: 'Analysera ett parti',
+    summary: 'Partisammanfattning',
+    accuracy: 'Träffsäkerhet',
+    keyMoments: 'Nyckelögonblick',
     import: 'Importera ett parti',
     importPlaceholder: 'Klistra in en PGN, en FEN eller en draglista här…',
     analyse: 'Starta analysen',
     analysing: 'Analyserar…',
     depth: 'Djup',
-    accuracy: 'Träffsäkerhet',
     bestMove: 'Bästa draget',
     yourMove: 'Ditt drag',
     evaluation: 'Bedömning',
     evalBar: 'Bedömningsstapel',
     whyBetter: 'Varför det är bättre',
     engineLines: 'Motorns varianter',
-    summary: 'Partisammanfattning',
-    keyMoments: 'Nyckelögonblick',
     openingPlayed: 'Spelad öppning',
     estimatedLevel: 'Uppskattad nivå',
     averageLoss: 'Genomsnittlig förlust',
     exportPgn: 'Exportera som PGN',
     speak: 'Läs högt',
     stopSpeaking: 'Sluta läsa',
+  },
+
+  commentary: {
+    resumeShort: 'Fortsätt',
   },
 
   quality: {
@@ -220,9 +462,15 @@ export const sv: Traduction = {
     miss: 'Missad chans',
   },
 
+  legend: {
+    played: 'Ditt drag',
+    hint: 'Ledtråd',
+  },
+
   learn: {
     title: 'Lär dig',
     subtitle: 'Guidade lektioner, i din takt, med ett bräde och en röst.',
+    ecouteTitle: 'Lyssna på kursen',
     chapters: 'Kapitel',
     lessons: 'lektioner',
     minutes: 'min',
@@ -245,6 +493,36 @@ export const sv: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Problem',
+    rush: 'Puzzle rush',
+    daily: 'Dagens utmaning',
+    levelTest: 'Nivåtest',
+  },
+
+  progress: {
+    title: 'Bli bättre',
+    levelTest: 'Nivåtest',
+    lessons: 'Guidade lektioner',
+    career: 'Karriär',
+    puzzles: 'Problem',
+    daily: 'Dagens utmaning',
+  },
+
+  level: {
+    title: 'Nivåtest',
+  },
+
+  elo: {
+    title: 'Elo-räknare',
+  },
+
+  listen: {
+    title: 'Lyssna på kursen',
+    previousLesson: 'Föregående lektion',
+    nextLesson: 'Nästa lektion',
+  },
+
   puzzles: {
     title: 'Problem',
     subtitle: 'Sex miljoner taktiska ställningar, ordnade efter tema och nivå.',
@@ -264,7 +542,30 @@ export const sv: Traduction = {
     dailyPuzzle: 'Dagens problem',
   },
 
+  session: {
+    commentEachMove: 'Kommentera varje drag',
+  },
+
+  revoir: {
+    analyse: 'Analysera ett parti',
+  },
+
+  rush: {
+    start: 'Börja',
+  },
+
+  correspondence: {
+    title: 'Korrespondens',
+    newGame: 'Nytt parti',
+  },
+
+  errors: {
+    playAGame: 'Spela ett parti',
+  },
+
   openings: {
+    movesCount: '{n} drag',
+    movesCountOne: '{n} drag',
     title: 'Öppningar',
     subtitle: '3810 registrerade öppningar, förklarade och spelbara.',
     explorer: 'Utforskare',
@@ -276,7 +577,14 @@ export const sv: Traduction = {
     whiteWins: 'Vit',
     draws: 'Remier',
     blackWins: 'Svart',
+    bandBeginner: 'Nybörjare',
     masterGames: 'Mästarpartier',
+  },
+
+  friends: {
+    decline: 'Avböj',
+    timeControl: 'Betänketid',
+    play: 'Spela',
   },
 
   profile: {
@@ -286,16 +594,36 @@ export const sv: Traduction = {
     gamesPlayed: 'partier',
     winRate: 'Vinster',
     bestWin: 'Bästa vinst',
-    recentGames: 'Senaste partier',
     statistics: 'Statistik',
     ratingHistory: 'Ratingutveckling',
     strengths: 'Styrkor',
     weaknesses: 'Att förbättra',
+    recentGames: 'Senaste partier',
+    signOut: 'Logga ut',
+    emailConfirm: 'Bekräfta',
     memberSince: 'Medlem sedan',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Schackmatt',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Vänner',
+    channelCorrespondence: 'Korrespondens',
+    channelDailyChallenge: 'Dagens utmaning',
+    dailyChallenge: 'Dagens utmaning',
   },
 
   settings: {
     title: 'Inställningar',
+    tabs: {
+      apparence: 'Utseende',
+      echiquier: 'Bräde',
+      son: 'Ljud',
+    },
     appearance: 'Utseende',
     theme: 'Tema',
     themes: {
@@ -303,27 +631,39 @@ export const sv: Traduction = {
       clair: 'Ljust',
     },
     board: 'Bräde',
-    pieceSet: 'Pjäsuppsättning',
     boardTexture: 'Brädmönster',
+    pieceSet: 'Pjäsuppsättning',
     defaultView: 'Standardvy',
+    white: 'vit',
+    black: 'svart',
     coordinates: 'Visa koordinater',
-    lastMoveHighlight: 'Markera senaste draget',
     legalMoveHints: 'Visa tillåtna drag',
+    lastMoveHighlight: 'Markera senaste draget',
+    premove: 'Tillåt fördrag',
     animationSpeed: 'Animeringshastighet',
     effects: 'Visuella effekter',
     effectsHigh: 'Spektakulära',
     effectsLow: 'Prestanda',
     sound: 'Ljud',
     soundEffects: 'Ljudeffekter',
-    volume: 'Volym',
     voiceEnabled: 'Talad kommentar',
+    volume: 'Volym',
     voiceSelect: 'Röst',
     voiceRate: 'Talhastighet',
     voicePitch: 'Tonhöjd',
     testVoice: 'Testa rösten',
     language: 'Språk',
     account: 'Konto',
-    premove: 'Tillåt fördrag',
+  },
+
+  homeIn: {
+    start: 'Börja',
+    analyseAGame: 'Analysera ett parti',
+  },
+
+  chemin: {
+    daily: 'Dagens utmaning',
+    streak: 'Svit',
   },
 
   auth: {
@@ -341,6 +681,8 @@ export const sv: Traduction = {
     emailOptional: 'valfritt — används bara för att återställa lösenordet',
     usernameHint: '3 till 20 tecken: bokstäver, siffror, bindestreck och understreck.',
     passwordHint: 'Minst 8 tecken.',
+    play: 'Spela',
+    language: 'Språk',
     errors: {
       usernameTaken: 'Det användarnamnet är upptaget.',
       invalidCredentials: 'Fel användarnamn eller lösenord.',
@@ -349,9 +691,185 @@ export const sv: Traduction = {
       emailTaken: 'Den adressen används redan.',
       generic: 'Något gick fel. Försök igen.',
     },
+    google: {
+      chooseSubmit: 'Skapa mitt konto',
+    },
+  },
+
+  lesson: {
+    previous: 'Föregående',
+    nextLesson: 'Nästa lektion',
+    trapResume: 'Fortsätt',
+  },
+
+  lessonExtra: {
+    showMe: 'Visa mig',
+  },
+
+  draw: {
+    title: 'Lottning',
+    white: 'Vit',
+    black: 'Svart',
+  },
+
+  studies: {
+    share: 'Dela',
+  },
+
+  tools: {
+    drawTitle: 'Lottning',
+    arbiterTitle: 'Domarlathund',
+  },
+
+  community: {
+    title: 'Gemenskap',
+  },
+
+  misc: {
+    readMore: 'Läs mer',
+    dailyQuest: 'Dagsuppdrag',
+    yourTurn: 'Din tur',
+    stopReading: 'Sluta läsa',
+  },
+
+  quests: {
+    left: 'Du har {n} uppdrag kvar i dag.',
+    leftOne: 'Du har {n} uppdrag kvar i dag.',
+    dailyAction: 'Hitta draget',
+    play: 'Spela ett parti',
+  },
+
+  last: {
+    readMore: 'Läs mer',
+    board: 'Bräde',
+    gameInProgress: 'Pågående parti',
+  },
+
+  api: {
+    passwordTooShort: 'Lösenordet är för kort (minst 8 tecken).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Briljant',
+    },
+    great: {
+      label: 'Enda draget',
+    },
+    best: {
+      label: 'Bästa draget',
+    },
+    excellent: {
+      label: 'Utmärkt',
+    },
+    inaccuracy: {
+      label: 'Onoggrannhet',
+    },
+    mistake: {
+      label: 'Misstag',
+    },
+    blunder: {
+      label: 'Grovt fel',
+    },
+    miss: {
+      label: 'Missad chans',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Nybörjare',
+    confirme: 'Erfaren',
+  },
+
+  arbitrage: {
+    paceRapid: 'Snabbschack',
+    paceBlitz: 'Blixt',
+  },
+
+  meta: {
+    installDesktop: 'Installera på datorn',
+    about: 'Om',
+    admin: 'Administration',
+    friends: 'Vänner',
+    analysis: 'Analysera ett parti',
+    learn: 'Lär dig',
+    levelTest: 'Nivåtest',
+    career: 'Karriär',
+    leaderboard: 'Rankning',
+    community: 'Gemenskap',
+    signIn: 'Inloggning',
+    correspondence: 'Korrespondens',
+    credits: 'Tack och licenser',
+    studies: 'Studier',
+    endgames: 'Slutspel',
+    glossary: 'Ordlista',
+    play: 'Spela',
+    computer: 'Mot datorn',
+    computerDesc: 'Tjugofem nivåer, från allra första draget till stormästare.',
+    watch: 'Se ett parti',
+    elo: 'Elo-räknare',
+    tools: 'Verktyg',
+    draw: 'Lottning',
+    openings: 'Öppningar',
+    more: 'Mer',
+    settings: 'Inställningar',
+    puzzles: 'Problem',
+    rush: 'Puzzle rush',
+    stats: 'Statistik',
+    tournaments: 'Turneringar',
+    vision: 'Brädblick',
+  },
+
+  crash: {
+    retry: 'Försök igen',
+  },
+
+  bits: {
+    analyse: 'Analys',
+  },
+
+  rest: {
+    doorAnalyse: 'Analysera ett parti',
+    community: 'Gemenskap',
+    levelBeginner: 'Nybörjare',
+    levelIntermediate: 'Medel',
+    levelAdvanced: 'Erfaren',
+    white: 'Vit',
+    black: 'Svart',
+  },
+
+  admin: {
+    title: 'Administration',
+    tabTools: 'Verktyg',
+    modeComputer: 'Mot datorn',
+    modeCorrespondence: 'Korrespondens',
+    paceRapid: 'Snabbschack',
+    paceClassical: 'Klassiskt',
+    puzzles: 'Problem',
+    statusCheckmate: 'Schackmatt',
+    password: 'Lösenord',
+    white: 'Vit',
+    black: 'Svart',
+  },
+
+  parts: {
+    checkmate: 'Schackmatt',
   },
 
   common: {
+    readMore: 'Läs mer',
+    moveNumber: 'Drag {n}',
+    moveNumberLower: 'drag {n}',
+    by: 'av {nom}',
+    white: 'Vit',
+    black: 'Svart',
+    bullet: 'Bullet',
+    blitz: 'Blixt',
+    rapid: 'Snabbschack',
+    classical: 'Klassiskt',
+    correspondence: 'Korrespondens',
+    puzzle: 'Problem',
+    versus: 'mot {nom}',
     loading: 'Laddar…',
     error: 'Fel',
     retry: 'Försök igen',

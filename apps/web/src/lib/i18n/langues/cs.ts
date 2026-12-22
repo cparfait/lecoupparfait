@@ -16,6 +16,7 @@ export const cs: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Zbytek sekce {rubrique}',
     home: 'Domů',
     play: 'Hrát',
     career: 'Kariéra',
@@ -26,6 +27,11 @@ export const cs: Traduction = {
     analysis: 'Analýza',
     vision: 'Pohled na šachovnici',
     glossary: 'Slovníček',
+    famRegles: 'Pravidla',
+    famPieces: 'Figury a materiál',
+    famPhases: 'Fáze partie',
+    famEvaluation: 'Hodnocení a hra',
+    famMotifs: 'Taktické motivy',
     leaderboard: 'Žebříček',
     friends: 'Přátelé',
     editor: 'Editor',
@@ -35,7 +41,6 @@ export const cs: Traduction = {
     signUp: 'Vytvořit účet',
     signOut: 'Odhlásit se',
     menu: 'Nabídka',
-
     community: 'Komunita',
     tools: 'Nástroje',
     more: 'Více',
@@ -43,8 +48,10 @@ export const cs: Traduction = {
     account: 'Účet',
     about: 'O projektu',
     credits: 'Poděkování a licence',
+    installDesktop: 'Nainstalovat do počítače',
+    privacy: 'Soukromí',
     admin: 'Správa',
-
+    updatesAvailable: 'Dostupné aktualizace: {n}',
     vsComputer: 'Proti počítači',
     vsFriend: 'Proti někomu',
     localGame: 'Ve dvou na této obrazovce',
@@ -63,7 +70,6 @@ export const cs: Traduction = {
     eloCalculator: 'Kalkulačka Elo',
     draw: 'Losování',
     arbiter: 'Rozhodcovský tahák',
-
     vsComputerHint: '20 úrovní, 7 povah',
     vsFriendHint: 'odkaz, nebo několik dní na tah',
     localGameHint: 've dvou, na jednom zařízení',
@@ -72,11 +78,11 @@ export const cs: Traduction = {
     drawHint: 'barvy, dvojice, pořadí',
     arbiterHint: 'sporná pravidla, na jedné stránce',
     correspondenceHint: 'partie, kde jsi na tahu',
-    watchHint: 'probíhající partie',
     tournamentsHint: 'aréna: přijdeš a odejdeš, kdy chceš',
     leaderboardHint: 'kdo tu hraje a jak silně',
     friendsHint: 'tvůj seznam a přijaté výzvy',
     statsHint: 'co tvoje partie říkají o tvé hře',
+    watchHint: 'probíhající partie',
     lessonsHint: '{n} lekcí, od nuly k repertoáru',
     palierHint: 'co tě na tvé úrovni stojí body',
     principesHint: 'tahák před každým tahem a zásady',
@@ -90,9 +96,19 @@ export const cs: Traduction = {
     analyseGameHint: 'tah po tahu, s důvody',
     studiesHint: 'tvoje okomentované pozice',
     editorHint: 'sestavit pozici',
+    levelTest: 'Test úrovně',
+    levelTestHint: 'šest minut a zjistíš, jak na tom jsi',
+    progress: 'Zlepšit se',
+    listen: 'Poslouchat kurz',
+    listenHint: 'lekce čtené nahlas',
+    groupLearn: 'Učit se',
+    groupTrain: 'Trénovat',
+    groupReference: 'Příručka',
   },
 
   home: {
+    statsLevels: 'úrovní soupeřů, od {min} do {max} Elo',
+    statsTablebase: 'figur: koncovky vyřešené bezchybně',
     heroTitle: 'Šachy, konečně vysvětlené.',
     heroSubtitle:
       'Engine, který neříká jen jaký tah zahrát, ale i **proč**. Hlas, který tě provází. A nula korun, navždy.',
@@ -117,9 +133,30 @@ export const cs: Traduction = {
       freeBody:
         'Žádná placená funkce, žádný sledovač, žádná prodaná data. Kód je pod licencí AGPL: provozuj si ho sám, jestli chceš.',
     },
+    badge: '100 % zdarma · otevřený kód · bez reklam',
+    heroTitleTop: 'Šachy,',
+    heroTitleBottom: 'konečně vysvětlené.',
+    noSignup: 'Ke hře ani k učení není potřeba registrace.',
+    accountBefore: 'Účet —',
+    accountLink: 'zdarma, uživatelské jméno a heslo',
+    accountAfter: '— přidá výzvu dne, tvou sérii, rating pro každé tempo a historii partií.',
+    goFurther: 'Jít dál',
     statsGames: 'odehraných partií',
     statsPuzzles: 'dostupných úloh',
     statsOpenings: 'zaznamenaných zahájení',
+    startTitle: 'Kde začít?',
+    discoverTitle: 'Šachy teprve objevuji',
+    discoverHint: 'První lekce · {lecon} · {minutes} min',
+    knowTitle: 'Hrát už umím',
+    knowHint: 'Test úrovně · pozic: {n}',
+    playTitle: 'Chci si jen zahrát',
+    playHint: 'Proti počítači · úrovní: {n} · bez účtu',
+    catalogTitle: 'Dost na celé roky zlepšování',
+    dailyNeedsAccount: 'Vyžaduje bezplatný účet — ten hlídá tvou sérii dní',
+  },
+
+  credits: {
+    title: 'Poděkování a licence',
   },
 
   play: {
@@ -133,17 +170,172 @@ export const cs: Traduction = {
     watchGame: 'Sledovat partii',
     watchBlurb: 'Sleduj živě partie, které začali ostatní, tah po tahu.',
     correspondence: 'Korespondenčně',
+    correspondenceShort: 'tah, kdy můžeš, během několika dní',
     correspondenceBlurb: 'Tah, když můžeš, v průběhu dní. Nikdo nečeká u obrazovky.',
     arena: 'Aréna',
     arenaBlurb:
       'Turnaj, kam se přichází a odkud se odchází, kdy kdo chce, s novou dvojicí po každé partii.',
+    lobbyIntro:
+      'Proti stroji pro trénink vlastním tempem, proti příteli pro radost, nebo ve dvou u jedné obrazovky.',
+    vsComputerDetail: '20 úrovní · 7 osobností · od 100 do 3200 Elo',
+    vsFriendDetail: 'Od 15 sekund do 14 dní na tah · odkaz, nebo přítel',
+    correspondenceDetail: 'Tah, kdy můžeš · 1 až 14 dní na tah',
+    localDetail: 'Šachovnice se na přání po každém tahu otočí',
+    arenaDetail: 'Přijď, kdy chceš, odejdi, kdy chceš',
+    watchDetail: 'Probíhající partie, tah po tahu',
+    opponentsTitle: 'Tvoji umělí soupeři',
+    opponentsHint: 'Každý hraje opravdu jinak: při výběru tahu se kloní k tomu, co má rád.',
+    allPortraits: 'Všechny portréty',
     white: 'bílými',
     black: 'černými',
     timeControl: 'Tempo hry',
     start: 'Začít partii',
   },
 
+  computer: {
+    back: 'Zpět na výběr režimu',
+    intro: 'Úrovní: {n}, osobností: {p}. Vyber si soupeře o něco silnějšího, než jsi ty.',
+    badFen: 'Tuto pozici nelze hrát.',
+    resume: 'Máš rozehranou partii',
+    resumeDetail: 'Soupeř: {moteur}, úroveň {niveau} · {couleur} · půltahů: {coups}, {depuis}.',
+    forget: 'Zapomenout',
+    step1: 'S kým hraješ?',
+    opponentGroup: 'Soupeř',
+    noneBeaten: 'Zatím žádná poražená úroveň. Začni první — učí se zároveň s tebou.',
+    bestBeaten: 'Nejvyšší poražená úroveň:',
+    winsOf: 'Výher: {victoires}, partií: {parties}.',
+    oneWinOf: 'Výher: {victoires}, partií: {parties}.',
+    nextToBeat: 'Hrát s úrovní {niveau}, další na řadě',
+    playStyle: 'Styl hry',
+    styleHuman: 'Lidský (Maia)',
+    styleHumanHint: 'Síť trénovaná na milionech skutečných partií',
+    styleEngine: 'Motor (Stockfish)',
+    styleEngineHint: 'Nejsilnější na světě, omezený na zvolenou úroveň',
+    step2: 'Tvá barva a tempo hry',
+    yourColour: 'Tvá barva',
+    colour: 'Barva',
+    whiteStarts: 'Bílý začíná. Pro učení barvy střídej.',
+    randomColour: 'Náhodná barva',
+    step3: 'Během partie',
+    ratedNeedsAccount: 'Vyžaduje účet: k němu patří rating.',
+    ratedHint:
+      'Výsledek změní tvůj rating v tomto tempu. Na oplátku: žádné vracení tahů, žádné nápovědy, žádné komentáře.',
+    commentaryEach: 'Komentovat každý tah',
+    commentaryRated: 'V hodnocené partii nedostupné: komentář ukazuje nejlepší tah.',
+    commentaryHint:
+      'Jakou hodnotu má tvůj tah, nejlepší možnosti a proč, čteno nahlas. Doporučeno začátečníkům.',
+    commentaryOpponent: 'Komentovat i soupeře',
+    commentaryOpponentHint: 'Dvakrát tolik komentářů. Spíš na rozbor partie než na hraní.',
+    summaryRated: 'hodnocená partie',
+    summaryCoach: 'trenér zapnutý',
+    summaryPlain: 'bez komentáře',
+    engineLoading: 'Načítání motoru…',
+    thinking: 'přemýšlí…',
+    engineLevel: 'Úroveň {niveau}',
+    backToGame: 'Zpět k partii',
+    continuePlays: 'Pokračovat — na tahu {adversaire}',
+    reviewingGame: 'Procházíš si partii. Nic se nemaže.',
+    reviewingMove: 'Procházíš si partii — tah {coup}. Nic se nemaže.',
+    shouldHavePlayed:
+      'Mělo se hrát {conseille} místo {joue} — modrá šipka ukazuje tento tah v předchozí pozici, ne tah, který máš hrát teď.',
+    enginePreferred:
+      'Tvůj tah je dobrý. Motor o něco preferoval {conseille} — modrá šipka ho ukazuje v předchozí pozici, ne jako tah pro teď.',
+    gameOptions: 'Možnosti partie',
+    yourMove: 'Tvůj tah',
+    advisedMove: 'Doporučený tah (č. {rang})',
+    evaluation: 'Hodnocení: {score}.',
+    hintFailed: 'Nápovědu teď nelze spočítat.',
+    hintTitle: 'Zeptat se motoru na nejlepší tah',
+    undoTitle: 'Vrátí tvůj poslední tah i odpověď počítače',
+    undoAria: 'Vrátit tvůj poslední tah',
+    backToChapter: 'Zpět na kapitolu {n}',
+    backToTournament: 'Zpět na turnaj',
+    otherSession: 'Jiná lekce',
+    tcUnlimited: 'Bez omezení',
+    opponentStrength: '≈ {elo} Elo · úroveň {n} z {total}',
+    ladderLabel: 'Vybrat úroveň soupeře, od 1 do {n}',
+    ladderCard: 'Úroveň {n}, {nom}, asi {elo} Elo',
+    ladderLevel: 'Úroveň {n}',
+    ladderBeaten: 'už poražena',
+    ladderTier: 'Stupeň „{palier}“. Neznáš svou úroveň?',
+    ladderTest: 'Test úrovně ti ji řekne',
+    leaveTitle: 'Opustit rozehranou partii?',
+    leaveHint: 'Vrátíš se do nastavení a můžeš začít jinou.',
+    leaveAction: 'Opustit partii',
+  },
+
+  live: {
+    hintFailed: 'Nápovědu teď nelze spočítat.',
+  },
+
+  appariement: {
+    back: 'Zpět',
+    cancel: 'Zrušit',
+  },
+
+  friendGame: {
+    timeControl: 'Tempo hry',
+    yourColour: 'Tvá barva',
+    colourRandom: 'Náhodně',
+    colourWhite: 'Bílý',
+    colourBlack: 'Černý',
+    copyFailed: 'Nelze zkopírovat',
+  },
+
+  next: {
+    dailyWorth: 'Stejná pro všechny na tvé úrovni a má hodnotu {xp} z {total} bodů dne. ',
+    careerChapter: 'Kariéra · kapitola {n}',
+    someoneWaits: 'Někdo na tebe čeká',
+    yourTurnAgainst: 'Jsi na tahu, soupeř: {adversaire}',
+    opponentOnline: 'Je online, u šachovnice.',
+    opponentOffline: 'Spojení se přerušilo, ale partie stále platí.',
+    playMyMove: 'Zahrát tah',
+    gamesWaiting: 'Partie čekající na tvůj tah: {n}',
+    oneGameWaiting: 'Partie čeká na tvůj tah',
+    correspondenceDetail: 'Korespondenčně se hraje, kdy se chce — ale hraje se.',
+    goThere: 'Přejít',
+    gameInProgress: 'Probíhající partie',
+    gameContinues: 'Tvá partie pokračuje, soupeř: {adversaire}',
+    gameWaitsOpponent: 'Tvá partie čeká na soupeře',
+    thinking: 'Soupeř přemýšlí. Tvé místo zůstává volné.',
+    nobodyOpened: 'Tvůj odkaz zatím nikdo neotevřel.',
+    backToBoard: 'Zpět k šachovnici',
+    gameLeftOpen: 'Nedohraná partie',
+    computerLeftOpen: 'Tvá partie s počítačem zůstala otevřená',
+    halfMovesPlayed: 'Odehraných půltahů: {n}. Čeká na tebe tak, jak byla.',
+    oneHalfMovePlayed: 'Odehraných půltahů: {n}. Čeká na tebe tak, jak byla.',
+    resume: 'Pokračovat',
+    dailyChallenge: 'Výzva dne',
+    onePositionOnly: 'Jediná pozice, až do půlnoci',
+    otherQuestsWait: 'Níže čekají další úkoly: {n}.',
+    oneOtherQuestWaits: 'Níže čeká ještě {n} úkol.',
+    lastQuest: 'Je to tvůj poslední úkol dne.',
+    findTheMove: 'Najít tah',
+    aDailyQuest: 'Úkol dne',
+    pointsOfDay: '{xp} / {total} bodů pro dnešek.',
+    questsLeft: ' Do půlnoci zbývá úkolů: {n}.',
+    lastQuestBefore: ' Poslední úkol před půlnocí.',
+    careerResumes: 'Tvá cesta pokračuje tam, kde skončila.',
+    nothingUrgent: 'Nic nespěchá',
+    allUpToDate: 'Vše je hotovo',
+    allUpToDateDetail: 'Výzva je vyřešená, žádná partie nečeká. Zbývá radost ze hry.',
+    playAGame: 'Zahrát partii',
+  },
+
+  myGames: {
+    vsComputer: 'Proti počítači',
+    vsSomeone: 'Proti někomu',
+  },
+
+  guided2: {
+    next: 'Dál',
+  },
+
   game: {
+    timeLeftOf: 'Zbývající čas: {nom}',
+    writesToYou: '{nom} ti píše',
+    unreadMessages: 'Nepřečtených zpráv: {n}',
+    unreadMessagesOne: 'Nepřečtených zpráv: {n}',
     yourTurn: 'Jsi na tahu',
     opponentTurn: 'Soupeř přemýšlí…',
     thinking: 'Přemýšlí…',
@@ -177,6 +369,48 @@ export const cs: Traduction = {
     byFiftyMoves: 'pravidlem padesáti tahů',
     byInsufficientMaterial: 'nedostatek materiálu',
     ratingChange: 'Hodnocení',
+    over: {
+      whiteWins: 'Bílý vyhrává',
+      blackWins: 'Černý vyhrává',
+      win: 'Výhra!',
+      loss: 'Prohra',
+      draw: 'Remíza',
+      close: 'Zavřít',
+      against: 'soupeř: {adversaire}',
+      moveCount: 'tahů: {n}',
+      moveCountOne: 'tahů: {n}',
+      share: 'Sdílet',
+      shareWin: 'Výhra v šachu, soupeř: {adversaire} ({coups}). Jsi na řadě!',
+      shareLoss: '{adversaire} mě poráží v šachu ({coups}). Zvládneš to lépe?',
+      shareDraw: 'Remíza, soupeř: {adversaire} ({coups}). Zvládneš to lépe?',
+      shareLocal: 'Šachová partie skončila ({coups}). Zahrajeme si?',
+      shareCopied: 'Výsledek zkopírován',
+      shareCopiedHint: 'Vlož ho, kam chceš.',
+      shareFailed: 'Nelze zkopírovat',
+      notRated: 'Nehodnocená partie:',
+      timeoutNoMate: 'čas vypršel, ale soupeř už nemohl dát mat',
+      questTitle: 'Úkol dne',
+      questDone: '— hotovo',
+      questAllDone: 'Všechny úkoly dne jsou hotové.',
+      questRemaining: 'Dnes ti zbývá {n} úkol.',
+      questRemainingPlural: 'Dnes ti zbývá úkolů: {n}.',
+      questTodo: 'Ještě ne: je potřeba výhra. Ještě jedna partie a je to.',
+      backToQuests: 'Zpět na úkoly dne',
+      playAgain: 'Hrát další partii',
+      backToMenu: 'Zpět do nabídky',
+    },
+    reasons: {
+      checkmate: 'matem',
+      stalemate: 'patem — král není v šachu, ale žádný tah není možný',
+      resign: 'vzdáním',
+      timeout: 'na čas',
+      draw: 'dohodou',
+      insufficientMaterial: 'nedostatečný materiál k matu',
+      threefold: 'trojím opakováním pozice',
+      fiftyMoves: 'podle pravidla padesáti tahů',
+      aborted: 'partie zrušena',
+      abandoned: 'partie opuštěna',
+    },
     view2D: 'Pohled 2D',
     view3D: 'Pohled 3D',
     switchView: 'Změnit pohled',
@@ -184,26 +418,31 @@ export const cs: Traduction = {
 
   analysis: {
     title: 'Analýza',
+    analyseAGame: 'Analyzovat partii',
+    summary: 'Shrnutí partie',
+    accuracy: 'Přesnost',
+    keyMoments: 'Klíčové okamžiky',
     import: 'Importovat partii',
     importPlaceholder: 'Vlož sem PGN, FEN nebo seznam tahů…',
     analyse: 'Spustit analýzu',
     analysing: 'Probíhá analýza…',
     depth: 'Hloubka',
-    accuracy: 'Přesnost',
     bestMove: 'Nejlepší tah',
     yourMove: 'Tvůj tah',
     evaluation: 'Hodnocení',
     evalBar: 'Ukazatel hodnocení',
     whyBetter: 'Proč je to lepší',
     engineLines: 'Varianty enginu',
-    summary: 'Shrnutí partie',
-    keyMoments: 'Klíčové okamžiky',
     openingPlayed: 'Zahrané zahájení',
     estimatedLevel: 'Odhadovaná úroveň',
     averageLoss: 'Průměrná ztráta',
     exportPgn: 'Exportovat do PGN',
     speak: 'Přečíst nahlas',
     stopSpeaking: 'Zastavit čtení',
+  },
+
+  commentary: {
+    resumeShort: 'Pokračovat',
   },
 
   quality: {
@@ -220,9 +459,15 @@ export const cs: Traduction = {
     miss: 'Promarněná příležitost',
   },
 
+  legend: {
+    played: 'Tvůj tah',
+    hint: 'Nápověda',
+  },
+
   learn: {
     title: 'Učit se',
     subtitle: 'Vedené lekce, tvým tempem, se šachovnicí a hlasem.',
+    ecouteTitle: 'Poslouchat kurz',
     chapters: 'Kapitoly',
     lessons: 'lekcí',
     minutes: 'min',
@@ -245,6 +490,36 @@ export const cs: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Úlohy',
+    rush: 'Puzzle rush',
+    daily: 'Výzva dne',
+    levelTest: 'Test úrovně',
+  },
+
+  progress: {
+    title: 'Zlepšit se',
+    levelTest: 'Test úrovně',
+    lessons: 'Vedené lekce',
+    career: 'Kariéra',
+    puzzles: 'Úlohy',
+    daily: 'Výzva dne',
+  },
+
+  level: {
+    title: 'Test úrovně',
+  },
+
+  elo: {
+    title: 'Kalkulačka Elo',
+  },
+
+  listen: {
+    title: 'Poslouchat kurz',
+    previousLesson: 'Předchozí lekce',
+    nextLesson: 'Další lekce',
+  },
+
   puzzles: {
     title: 'Úlohy',
     subtitle: 'Šest milionů taktických pozic, podle témat a úrovně.',
@@ -264,7 +539,30 @@ export const cs: Traduction = {
     dailyPuzzle: 'Úloha dne',
   },
 
+  session: {
+    commentEachMove: 'Komentovat každý tah',
+  },
+
+  revoir: {
+    analyse: 'Analyzovat partii',
+  },
+
+  rush: {
+    start: 'Začít',
+  },
+
+  correspondence: {
+    title: 'Korespondenční',
+    newGame: 'Nová partie',
+  },
+
+  errors: {
+    playAGame: 'Zahrát partii',
+  },
+
   openings: {
+    movesCount: 'tahů: {n}',
+    movesCountOne: 'tahů: {n}',
     title: 'Zahájení',
     subtitle: '3810 zaznamenaných zahájení, vysvětlených a hratelných.',
     explorer: 'Prohlížeč',
@@ -276,7 +574,14 @@ export const cs: Traduction = {
     whiteWins: 'Bílý',
     draws: 'Remízy',
     blackWins: 'Černý',
+    bandBeginner: 'Začátečník',
     masterGames: 'Partie mistrů',
+  },
+
+  friends: {
+    decline: 'Odmítnout',
+    timeControl: 'Tempo hry',
+    play: 'Hrát',
   },
 
   profile: {
@@ -286,16 +591,36 @@ export const cs: Traduction = {
     gamesPlayed: 'partií',
     winRate: 'Výhry',
     bestWin: 'Nejlepší výhra',
-    recentGames: 'Poslední partie',
     statistics: 'Statistiky',
     ratingHistory: 'Vývoj hodnocení',
     strengths: 'Silné stránky',
     weaknesses: 'Ke zlepšení',
+    recentGames: 'Poslední partie',
+    signOut: 'Odhlásit se',
+    emailConfirm: 'Potvrdit',
     memberSince: 'Členem od',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Mat',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Přátelé',
+    channelCorrespondence: 'Korespondenční',
+    channelDailyChallenge: 'Výzva dne',
+    dailyChallenge: 'Výzva dne',
   },
 
   settings: {
     title: 'Nastavení',
+    tabs: {
+      apparence: 'Vzhled',
+      echiquier: 'Šachovnice',
+      son: 'Zvuk',
+    },
     appearance: 'Vzhled',
     theme: 'Motiv',
     themes: {
@@ -303,27 +628,39 @@ export const cs: Traduction = {
       clair: 'Světlý',
     },
     board: 'Šachovnice',
-    pieceSet: 'Sada kamenů',
     boardTexture: 'Vzor šachovnice',
+    pieceSet: 'Sada kamenů',
     defaultView: 'Výchozí pohled',
+    white: 'bílé',
+    black: 'černé',
     coordinates: 'Zobrazit souřadnice',
-    lastMoveHighlight: 'Zvýraznit poslední tah',
     legalMoveHints: 'Zobrazit možné tahy',
+    lastMoveHighlight: 'Zvýraznit poslední tah',
+    premove: 'Povolit předtahy',
     animationSpeed: 'Rychlost animace',
     effects: 'Vizuální efekty',
     effectsHigh: 'Efektní',
     effectsLow: 'Výkon',
     sound: 'Zvuk',
     soundEffects: 'Zvukové efekty',
-    volume: 'Hlasitost',
     voiceEnabled: 'Mluvený komentář',
+    volume: 'Hlasitost',
     voiceSelect: 'Hlas',
     voiceRate: 'Rychlost řeči',
     voicePitch: 'Výška hlasu',
     testVoice: 'Vyzkoušet hlas',
     language: 'Jazyk',
     account: 'Účet',
-    premove: 'Povolit předtahy',
+  },
+
+  homeIn: {
+    start: 'Začít',
+    analyseAGame: 'Analyzovat partii',
+  },
+
+  chemin: {
+    daily: 'Výzva dne',
+    streak: 'Série',
   },
 
   auth: {
@@ -341,6 +678,8 @@ export const cs: Traduction = {
     emailOptional: 'nepovinné — slouží jen k obnovení hesla',
     usernameHint: '3 až 20 znaků: písmena, číslice, pomlčka a podtržítko.',
     passwordHint: 'Nejméně 8 znaků.',
+    play: 'Hrát',
+    language: 'Jazyk',
     errors: {
       usernameTaken: 'Toto jméno je už obsazené.',
       invalidCredentials: 'Nesprávné jméno nebo heslo.',
@@ -349,9 +688,185 @@ export const cs: Traduction = {
       emailTaken: 'Tato adresa se už používá.',
       generic: 'Něco se pokazilo. Zkus to znovu.',
     },
+    google: {
+      chooseSubmit: 'Vytvořit můj účet',
+    },
+  },
+
+  lesson: {
+    previous: 'Předchozí',
+    nextLesson: 'Další lekce',
+    trapResume: 'Pokračovat',
+  },
+
+  lessonExtra: {
+    showMe: 'Ukaž mi to',
+  },
+
+  draw: {
+    title: 'Losování',
+    white: 'Bílý',
+    black: 'Černý',
+  },
+
+  studies: {
+    share: 'Sdílet',
+  },
+
+  tools: {
+    drawTitle: 'Losování',
+    arbiterTitle: 'Rozhodcovský tahák',
+  },
+
+  community: {
+    title: 'Komunita',
+  },
+
+  misc: {
+    readMore: 'Číst dál',
+    dailyQuest: 'Úkol dne',
+    yourTurn: 'Jsi na tahu',
+    stopReading: 'Zastavit čtení',
+  },
+
+  quests: {
+    left: 'Dnes ti zbývá úkolů: {n}.',
+    leftOne: 'Dnes ti zbývá {n} úkol.',
+    dailyAction: 'Najít tah',
+    play: 'Zahrát partii',
+  },
+
+  last: {
+    readMore: 'Číst dál',
+    board: 'Šachovnice',
+    gameInProgress: 'Probíhající partie',
+  },
+
+  api: {
+    passwordTooShort: 'Heslo je příliš krátké (nejméně 8 znaků).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Skvělé',
+    },
+    great: {
+      label: 'Jediný tah',
+    },
+    best: {
+      label: 'Nejlepší tah',
+    },
+    excellent: {
+      label: 'Výborné',
+    },
+    inaccuracy: {
+      label: 'Nepřesnost',
+    },
+    mistake: {
+      label: 'Chyba',
+    },
+    blunder: {
+      label: 'Hrubá chyba',
+    },
+    miss: {
+      label: 'Promarněná příležitost',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Začátečník',
+    confirme: 'Zkušený',
+  },
+
+  arbitrage: {
+    paceRapid: 'Rapid',
+    paceBlitz: 'Blitz',
+  },
+
+  meta: {
+    installDesktop: 'Nainstalovat do počítače',
+    about: 'O projektu',
+    admin: 'Správa',
+    friends: 'Přátelé',
+    analysis: 'Analyzovat partii',
+    learn: 'Učit se',
+    levelTest: 'Test úrovně',
+    career: 'Kariéra',
+    leaderboard: 'Žebříček',
+    community: 'Komunita',
+    signIn: 'Přihlášení',
+    correspondence: 'Korespondenční',
+    credits: 'Poděkování a licence',
+    studies: 'Studie',
+    endgames: 'Koncovky',
+    glossary: 'Slovníček',
+    play: 'Hrát',
+    computer: 'Proti počítači',
+    computerDesc: 'Dvacet pět úrovní, od úplně prvního tahu po velmistra.',
+    watch: 'Sledovat partii',
+    elo: 'Kalkulačka Elo',
+    tools: 'Nástroje',
+    draw: 'Losování',
+    openings: 'Zahájení',
+    more: 'Více',
+    settings: 'Nastavení',
+    puzzles: 'Úlohy',
+    rush: 'Puzzle rush',
+    stats: 'Statistiky',
+    tournaments: 'Turnaje',
+    vision: 'Pohled na šachovnici',
+  },
+
+  crash: {
+    retry: 'Zkusit znovu',
+  },
+
+  bits: {
+    analyse: 'Analýza',
+  },
+
+  rest: {
+    doorAnalyse: 'Analyzovat partii',
+    community: 'Komunita',
+    levelBeginner: 'Začátečník',
+    levelIntermediate: 'Pokročilý',
+    levelAdvanced: 'Zkušený',
+    white: 'Bílý',
+    black: 'Černý',
+  },
+
+  admin: {
+    title: 'Správa',
+    tabTools: 'Nástroje',
+    modeComputer: 'Proti počítači',
+    modeCorrespondence: 'Korespondenční',
+    paceRapid: 'Rapid',
+    paceClassical: 'Klasický šach',
+    puzzles: 'Úlohy',
+    statusCheckmate: 'Mat',
+    password: 'Heslo',
+    white: 'Bílý',
+    black: 'Černý',
+  },
+
+  parts: {
+    checkmate: 'Mat',
   },
 
   common: {
+    readMore: 'Číst dál',
+    moveNumber: 'Tah {n}',
+    moveNumberLower: 'tah {n}',
+    by: 'autor: {nom}',
+    white: 'Bílý',
+    black: 'Černý',
+    bullet: 'Bullet',
+    blitz: 'Blitz',
+    rapid: 'Rapid',
+    classical: 'Klasický šach',
+    correspondence: 'Korespondenční',
+    puzzle: 'Úlohy',
+    versus: 'soupeř: {nom}',
     loading: 'Načítání…',
     error: 'Chyba',
     retry: 'Zkusit znovu',

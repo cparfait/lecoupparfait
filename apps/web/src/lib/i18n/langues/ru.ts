@@ -21,6 +21,7 @@ export const ru: Traduction = {
   },
 
   nav: {
+    restOfSection: 'Остальное в разделе «{rubrique}»',
     home: 'Главная',
     play: 'Играть',
     career: 'Карьера',
@@ -31,6 +32,11 @@ export const ru: Traduction = {
     analysis: 'Анализ',
     vision: 'Видение доски',
     glossary: 'Словарь',
+    famRegles: 'Правила',
+    famPieces: 'Фигуры и материал',
+    famPhases: 'Стадии партии',
+    famEvaluation: 'Оценка и игра',
+    famMotifs: 'Тактические мотивы',
     leaderboard: 'Рейтинг',
     friends: 'Друзья',
     editor: 'Редактор',
@@ -40,7 +46,6 @@ export const ru: Traduction = {
     signUp: 'Создать аккаунт',
     signOut: 'Выйти',
     menu: 'Меню',
-
     community: 'Сообщество',
     tools: 'Инструменты',
     more: 'Ещё',
@@ -48,8 +53,10 @@ export const ru: Traduction = {
     account: 'Аккаунт',
     about: 'О проекте',
     credits: 'Благодарности и лицензии',
+    installDesktop: 'Установить на компьютер',
+    privacy: 'Конфиденциальность',
     admin: 'Администрирование',
-
+    updatesAvailable: 'Доступно обновлений: {n}',
     vsComputer: 'Против компьютера',
     vsFriend: 'Против человека',
     localGame: 'Вдвоём на этом экране',
@@ -68,7 +75,6 @@ export const ru: Traduction = {
     eloCalculator: 'Калькулятор Эло',
     draw: 'Жеребьёвка',
     arbiter: 'Памятка судьи',
-
     vsComputerHint: '20 уровней, 7 характеров',
     vsFriendHint: 'ссылка — или несколько дней на ход',
     localGameHint: 'вдвоём, на одном устройстве',
@@ -77,11 +83,11 @@ export const ru: Traduction = {
     drawHint: 'цвета, пары, порядок выхода',
     arbiterHint: 'спорные правила — на одной странице',
     correspondenceHint: 'партии, где твой ход',
-    watchHint: 'идущие партии',
     tournamentsHint: 'арена: приходишь и уходишь когда хочешь',
     leaderboardHint: 'кто здесь играет и насколько сильно',
     friendsHint: 'твой список и полученные вызовы',
     statsHint: 'что твои партии говорят о твоей игре',
+    watchHint: 'идущие партии',
     lessonsHint: '{n} уроков, от нуля до репертуара',
     palierHint: 'что стоит тебе очков на твоём уровне',
     principesHint: 'памятка перед каждым ходом и принципы',
@@ -95,9 +101,19 @@ export const ru: Traduction = {
     analyseGameHint: 'ход за ходом, с объяснениями',
     studiesHint: 'твои разобранные позиции',
     editorHint: 'составить позицию',
+    levelTest: 'Тест уровня',
+    levelTestHint: 'шесть минут, чтобы узнать свой уровень',
+    progress: 'Прогресс',
+    listen: 'Слушать курс',
+    listenHint: 'уроки, прочитанные вслух',
+    groupLearn: 'Учиться',
+    groupTrain: 'Тренироваться',
+    groupReference: 'Справка',
   },
 
   home: {
+    statsLevels: 'уровней соперников, от {min} до {max} Эло',
+    statsTablebase: 'фигур: эндшпили решены безупречно',
     heroTitle: 'Шахматы — наконец с объяснениями.',
     heroSubtitle:
       'Движок, который говорит не только какой ход сделать, но и **почему**. Голос, который ведёт тебя. И ноль рублей — навсегда.',
@@ -122,9 +138,31 @@ export const ru: Traduction = {
       freeBody:
         'Ни одной платной возможности, ни одного трекера, ни одной проданной записи. Код под лицензией AGPL: разверни его у себя, если хочешь.',
     },
+    badge: '100 % бесплатно · открытый код · без рекламы',
+    heroTitleTop: 'Шахматы —',
+    heroTitleBottom: 'наконец-то понятно.',
+    noSignup: 'Чтобы играть и учиться, регистрация не нужна.',
+    accountBefore: 'Аккаунт —',
+    accountLink: 'бесплатный, только имя и пароль',
+    accountAfter:
+      '— добавляет задачу дня, серию, рейтинг для каждого контроля времени и историю партий.',
+    goFurther: 'Дальше',
     statsGames: 'сыгранных партий',
     statsPuzzles: 'доступных задач',
     statsOpenings: 'дебютов в справочнике',
+    startTitle: 'С чего начать?',
+    discoverTitle: 'Я только знакомлюсь с шахматами',
+    discoverHint: 'Первый урок · {lecon} · {minutes} мин',
+    knowTitle: 'Я уже умею играть',
+    knowHint: 'Тест уровня · позиций: {n}',
+    playTitle: 'Я просто хочу играть',
+    playHint: 'Против компьютера · уровней: {n} · без аккаунта',
+    catalogTitle: 'Хватит, чтобы расти годами',
+    dailyNeedsAccount: 'Нужен бесплатный аккаунт: он хранит твою серию дней',
+  },
+
+  credits: {
+    title: 'Благодарности и лицензии',
   },
 
   play: {
@@ -138,17 +176,172 @@ export const ru: Traduction = {
     watchGame: 'Смотреть партию',
     watchBlurb: 'Следи в прямом эфире за чужими партиями, ход за ходом.',
     correspondence: 'По переписке',
+    correspondenceShort: 'ход, когда удобно, в течение нескольких дней',
     correspondenceBlurb: 'Ход, когда получится, в течение дней. Никто не ждёт у экрана.',
     arena: 'Арена',
     arenaBlurb:
       'Турнир, куда приходят и откуда уходят когда хотят, с новой парой после каждой партии.',
+    lobbyIntro:
+      'Против машины — тренироваться в своём темпе, против друга — для удовольствия, или вдвоём за одним экраном.',
+    vsComputerDetail: '20 уровней · 7 характеров · от 100 до 3200 Эло',
+    vsFriendDetail: 'От 15 секунд до 14 дней на ход · по ссылке или с другом',
+    correspondenceDetail: 'Ход, когда удобно · от 1 до 14 дней на ход',
+    localDetail: 'При желании доска переворачивается после каждого хода',
+    arenaDetail: 'Приходи и уходи, когда хочешь',
+    watchDetail: 'Текущие партии, ход за ходом',
+    opponentsTitle: 'Твои искусственные соперники',
+    opponentsHint:
+      'Каждый действительно играет по-своему: при выборе хода он склоняется к тому, что любит.',
+    allPortraits: 'Все портреты',
     white: 'белыми',
     black: 'чёрными',
     timeControl: 'Контроль времени',
     start: 'Начать партию',
   },
 
+  computer: {
+    back: 'Назад к выбору режима',
+    intro: 'Уровней: {n}, характеров: {p}. Выбирай соперника чуть сильнее себя.',
+    badFen: 'Эту позицию нельзя сыграть.',
+    resume: 'У тебя есть незаконченная партия',
+    resumeDetail: 'Против {moteur}, уровень {niveau} · {couleur} · полуходов: {coups}, {depuis}.',
+    forget: 'Забыть',
+    step1: 'С кем играешь?',
+    opponentGroup: 'Соперник',
+    noneBeaten: 'Пока не побеждён ни один уровень. Начни с первого — он учится вместе с тобой.',
+    bestBeaten: 'Высший побеждённый уровень:',
+    winsOf: 'Побед: {victoires}, партий: {parties}.',
+    oneWinOf: 'Побед: {victoires}, партий: {parties}.',
+    nextToBeat: 'Сыграть с уровнем {niveau} — следующим на очереди',
+    playStyle: 'Стиль игры',
+    styleHuman: 'Человек (Maia)',
+    styleHumanHint: 'Нейросеть, обученная на миллионах настоящих партий',
+    styleEngine: 'Движок (Stockfish)',
+    styleEngineHint: 'Сильнейший в мире, ограниченный до выбранного уровня',
+    step2: 'Твой цвет и контроль времени',
+    yourColour: 'Твой цвет',
+    colour: 'Цвет',
+    whiteStarts: 'Белые начинают. Чтобы учиться, чередуй.',
+    randomColour: 'Случайный цвет',
+    step3: 'Во время партии',
+    ratedNeedsAccount: 'Нужен аккаунт: рейтинг хранится в нём.',
+    ratedHint:
+      'Результат меняет твой рейтинг в этом контроле. Взамен: без возврата ходов, без подсказок, без комментариев.',
+    commentaryEach: 'Комментировать каждый ход',
+    commentaryRated: 'Недоступно в рейтинговой партии: комментарий показывает лучший ход.',
+    commentaryHint: 'Чего стоит твой ход, лучшие варианты и их причины — вслух. Советуем новичкам.',
+    commentaryOpponent: 'Комментировать и соперника',
+    commentaryOpponentHint: 'Вдвое больше комментариев. Чтобы разбирать партию, а не играть её.',
+    summaryRated: 'рейтинговая партия',
+    summaryCoach: 'тренер включён',
+    summaryPlain: 'без комментариев',
+    engineLoading: 'Загрузка движка…',
+    thinking: 'думает…',
+    engineLevel: 'Уровень {niveau}',
+    backToGame: 'Вернуться к партии',
+    continuePlays: 'Продолжить — ходит {adversaire}',
+    reviewingGame: 'Ты просматриваешь партию. Ничего не стирается.',
+    reviewingMove: 'Ты просматриваешь партию — ход {coup}. Ничего не стирается.',
+    shouldHavePlayed:
+      'Надо было играть {conseille}, а не {joue} — синяя стрелка показывает этот ход в предыдущей позиции, а не ход, который нужно сделать сейчас.',
+    enginePreferred:
+      'Твой ход хорош. Движок чуть больше предпочитал {conseille} — синяя стрелка показывает его в предыдущей позиции, а не как ход на сейчас.',
+    gameOptions: 'Настройки партии',
+    yourMove: 'Твой ход',
+    advisedMove: 'Рекомендуемый ход (№ {rang})',
+    evaluation: 'Оценка: {score}.',
+    hintFailed: 'Сейчас не удаётся вычислить подсказку.',
+    hintTitle: 'Спросить у движка лучший ход',
+    undoTitle: 'Отменяет твой последний ход и ответ компьютера',
+    undoAria: 'Отменить твой последний ход',
+    backToChapter: 'Назад к главе {n}',
+    backToTournament: 'Назад к турниру',
+    otherSession: 'Другое занятие',
+    tcUnlimited: 'Без ограничения',
+    opponentStrength: '≈ {elo} Эло · уровень {n} из {total}',
+    ladderLabel: 'Выбрать уровень соперника, от 1 до {n}',
+    ladderCard: 'Уровень {n}, {nom}, около {elo} Эло',
+    ladderLevel: 'Уровень {n}',
+    ladderBeaten: 'уже побеждён',
+    ladderTier: 'Ступень «{palier}». Не знаешь свой уровень?',
+    ladderTest: 'Тест уровня подскажет',
+    leaveTitle: 'Выйти из текущей партии?',
+    leaveHint: 'Ты вернёшься к настройкам, чтобы начать другую.',
+    leaveAction: 'Выйти из партии',
+  },
+
+  live: {
+    hintFailed: 'Сейчас не удаётся вычислить подсказку.',
+  },
+
+  appariement: {
+    back: 'Назад',
+    cancel: 'Отмена',
+  },
+
+  friendGame: {
+    timeControl: 'Контроль времени',
+    yourColour: 'Твой цвет',
+    colourRandom: 'Случайно',
+    colourWhite: 'Белые',
+    colourBlack: 'Чёрные',
+    copyFailed: 'Не удалось скопировать',
+  },
+
+  next: {
+    dailyWorth: 'Одна для всех на твоём уровне, приносит {xp} из {total} очков дня. ',
+    careerChapter: 'Карьера · глава {n}',
+    someoneWaits: 'Тебя ждут',
+    yourTurnAgainst: 'Твой ход в партии с {adversaire}',
+    opponentOnline: 'Соперник в сети, за доской.',
+    opponentOffline: 'Соперник отключился, но партия ещё идёт.',
+    playMyMove: 'Сделать ход',
+    gamesWaiting: 'Партий, где ждут твоего хода: {n}',
+    oneGameWaiting: 'Партия ждёт твоего хода',
+    correspondenceDetail: 'По переписке играют, когда хотят, — но играют.',
+    goThere: 'Перейти',
+    gameInProgress: 'Текущая партия',
+    gameContinues: 'Твоя партия с {adversaire} продолжается',
+    gameWaitsOpponent: 'Твоя партия ждёт соперника',
+    thinking: 'Соперник думает. Твоё место сохранено.',
+    nobodyOpened: 'Твою ссылку пока никто не открыл.',
+    backToBoard: 'Вернуться к доске',
+    gameLeftOpen: 'Незаконченная партия',
+    computerLeftOpen: 'Твоя партия с компьютером осталась открытой',
+    halfMovesPlayed: 'Сыграно полуходов: {n}. Партия ждёт тебя как была.',
+    oneHalfMovePlayed: 'Сыграно полуходов: {n}. Партия ждёт тебя как была.',
+    resume: 'Продолжить',
+    dailyChallenge: 'Задача дня',
+    onePositionOnly: 'Одна-единственная позиция до полуночи',
+    otherQuestsWait: 'Ниже ждут ещё задания: {n}.',
+    oneOtherQuestWaits: 'Ниже ждёт ещё {n} задание.',
+    lastQuest: 'Это твоё последнее задание на сегодня.',
+    findTheMove: 'Найти ход',
+    aDailyQuest: 'Задание дня',
+    pointsOfDay: '{xp} / {total} очков за сегодня.',
+    questsLeft: ' До полуночи осталось заданий: {n}.',
+    lastQuestBefore: ' Последнее задание до полуночи.',
+    careerResumes: 'Твой путь продолжается с того же места.',
+    nothingUrgent: 'Ничего срочного',
+    allUpToDate: 'Всё сделано',
+    allUpToDateDetail: 'Задача решена, ни одна партия не ждёт. Остаётся удовольствие от игры.',
+    playAGame: 'Сыграть партию',
+  },
+
+  myGames: {
+    vsComputer: 'Против компьютера',
+    vsSomeone: 'Против человека',
+  },
+
+  guided2: {
+    next: 'Дальше',
+  },
+
   game: {
+    timeLeftOf: 'Осталось времени: {nom}',
+    writesToYou: '{nom} пишет тебе',
+    unreadMessages: 'Непрочитанных сообщений: {n}',
+    unreadMessagesOne: 'Непрочитанных сообщений: {n}',
     yourTurn: 'Твой ход',
     opponentTurn: 'Соперник думает…',
     thinking: 'Думает…',
@@ -182,6 +375,48 @@ export const ru: Traduction = {
     byFiftyMoves: 'по правилу пятидесяти ходов',
     byInsufficientMaterial: 'недостаточно материала',
     ratingChange: 'Рейтинг',
+    over: {
+      whiteWins: 'Белые выиграли',
+      blackWins: 'Чёрные выиграли',
+      win: 'Победа!',
+      loss: 'Поражение',
+      draw: 'Ничья',
+      close: 'Закрыть',
+      against: 'против {adversaire}',
+      moveCount: 'ходов: {n}',
+      moveCountOne: 'ходов: {n}',
+      share: 'Поделиться',
+      shareWin: 'Победа в шахматах над {adversaire} ({coups}). Твоя очередь!',
+      shareLoss: '{adversaire} побеждает меня в шахматах ({coups}). Сможешь лучше?',
+      shareDraw: 'Ничья с {adversaire} ({coups}). Сможешь лучше?',
+      shareLocal: 'Шахматная партия окончена ({coups}). Сыграем?',
+      shareCopied: 'Результат скопирован',
+      shareCopiedHint: 'Вставь его куда хочешь.',
+      shareFailed: 'Не удалось скопировать',
+      notRated: 'Партия без рейтинга:',
+      timeoutNoMate: 'время вышло, но соперник уже не мог поставить мат',
+      questTitle: 'Задание дня',
+      questDone: '— выполнено',
+      questAllDone: 'Все задания дня выполнены.',
+      questRemaining: 'На сегодня осталось {n} задание.',
+      questRemainingPlural: 'На сегодня осталось заданий: {n}.',
+      questTodo: 'Ещё нет: нужна победа. Ещё одна партия — и готово.',
+      backToQuests: 'Назад к заданиям дня',
+      playAgain: 'Сыграть ещё',
+      backToMenu: 'Назад в меню',
+    },
+    reasons: {
+      checkmate: 'мат',
+      stalemate: 'пат — королю нет шаха, но ни один ход невозможен',
+      resign: 'сдача партии',
+      timeout: 'по времени',
+      draw: 'по соглашению',
+      insufficientMaterial: 'недостаточно материала для мата',
+      threefold: 'троекратное повторение позиции',
+      fiftyMoves: 'по правилу пятидесяти ходов',
+      aborted: 'партия отменена',
+      abandoned: 'партия брошена',
+    },
     view2D: 'Вид 2D',
     view3D: 'Вид 3D',
     switchView: 'Сменить вид',
@@ -189,26 +424,31 @@ export const ru: Traduction = {
 
   analysis: {
     title: 'Анализ',
+    analyseAGame: 'Разобрать партию',
+    summary: 'Итог партии',
+    accuracy: 'Точность',
+    keyMoments: 'Ключевые моменты',
     import: 'Импортировать партию',
     importPlaceholder: 'Вставь сюда PGN, FEN или список ходов…',
     analyse: 'Запустить анализ',
     analysing: 'Идёт анализ…',
     depth: 'Глубина',
-    accuracy: 'Точность',
     bestMove: 'Лучший ход',
     yourMove: 'Твой ход',
     evaluation: 'Оценка',
     evalBar: 'Шкала оценки',
     whyBetter: 'Почему так лучше',
     engineLines: 'Варианты движка',
-    summary: 'Итог партии',
-    keyMoments: 'Ключевые моменты',
     openingPlayed: 'Сыгранный дебют',
     estimatedLevel: 'Оценка уровня',
     averageLoss: 'Средняя потеря',
     exportPgn: 'Экспорт в PGN',
     speak: 'Прочитать вслух',
     stopSpeaking: 'Остановить чтение',
+  },
+
+  commentary: {
+    resumeShort: 'Продолжить',
   },
 
   quality: {
@@ -225,9 +465,15 @@ export const ru: Traduction = {
     miss: 'Упущенная возможность',
   },
 
+  legend: {
+    played: 'Твой ход',
+    hint: 'Подсказка',
+  },
+
   learn: {
     title: 'Учиться',
     subtitle: 'Уроки с сопровождением, в твоём темпе, с доской и голосом.',
+    ecouteTitle: 'Слушать курс',
     chapters: 'Главы',
     lessons: 'уроков',
     minutes: 'мин',
@@ -250,6 +496,36 @@ export const ru: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Задачи',
+    rush: 'Puzzle rush',
+    daily: 'Задача дня',
+    levelTest: 'Тест уровня',
+  },
+
+  progress: {
+    title: 'Прогресс',
+    levelTest: 'Тест уровня',
+    lessons: 'Уроки с сопровождением',
+    career: 'Карьера',
+    puzzles: 'Задачи',
+    daily: 'Задача дня',
+  },
+
+  level: {
+    title: 'Тест уровня',
+  },
+
+  elo: {
+    title: 'Калькулятор Эло',
+  },
+
+  listen: {
+    title: 'Слушать курс',
+    previousLesson: 'Предыдущий урок',
+    nextLesson: 'Следующий урок',
+  },
+
   puzzles: {
     title: 'Задачи',
     subtitle: 'Шесть миллионов тактических позиций, по темам и по уровню.',
@@ -269,7 +545,30 @@ export const ru: Traduction = {
     dailyPuzzle: 'Задача дня',
   },
 
+  session: {
+    commentEachMove: 'Комментировать каждый ход',
+  },
+
+  revoir: {
+    analyse: 'Разобрать партию',
+  },
+
+  rush: {
+    start: 'Начать',
+  },
+
+  correspondence: {
+    title: 'По переписке',
+    newGame: 'Новая партия',
+  },
+
+  errors: {
+    playAGame: 'Сыграть партию',
+  },
+
   openings: {
+    movesCount: 'ходов: {n}',
+    movesCountOne: 'ходов: {n}',
     title: 'Дебюты',
     subtitle: '3810 дебютов в справочнике, с объяснениями и на доске.',
     explorer: 'Обозреватель',
@@ -281,7 +580,14 @@ export const ru: Traduction = {
     whiteWins: 'Белые',
     draws: 'Ничьи',
     blackWins: 'Чёрные',
+    bandBeginner: 'Начинающий',
     masterGames: 'Партии мастеров',
+  },
+
+  friends: {
+    decline: 'Отклонить',
+    timeControl: 'Контроль времени',
+    play: 'Играть',
   },
 
   profile: {
@@ -291,16 +597,36 @@ export const ru: Traduction = {
     gamesPlayed: 'партий',
     winRate: 'Победы',
     bestWin: 'Лучшая победа',
-    recentGames: 'Последние партии',
     statistics: 'Статистика',
     ratingHistory: 'Динамика рейтинга',
     strengths: 'Сильные стороны',
     weaknesses: 'Над чем работать',
+    recentGames: 'Последние партии',
+    signOut: 'Выйти',
+    emailConfirm: 'Подтвердить',
     memberSince: 'С нами с',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Мат',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Друзья',
+    channelCorrespondence: 'По переписке',
+    channelDailyChallenge: 'Задача дня',
+    dailyChallenge: 'Задача дня',
   },
 
   settings: {
     title: 'Настройки',
+    tabs: {
+      apparence: 'Оформление',
+      echiquier: 'Доска',
+      son: 'Звук',
+    },
     appearance: 'Оформление',
     theme: 'Тема',
     themes: {
@@ -308,27 +634,39 @@ export const ru: Traduction = {
       clair: 'Светлая',
     },
     board: 'Доска',
-    pieceSet: 'Набор фигур',
     boardTexture: 'Рисунок доски',
+    pieceSet: 'Набор фигур',
     defaultView: 'Вид по умолчанию',
+    white: 'белые',
+    black: 'чёрные',
     coordinates: 'Показывать координаты',
-    lastMoveHighlight: 'Подсвечивать последний ход',
     legalMoveHints: 'Показывать возможные ходы',
+    lastMoveHighlight: 'Подсвечивать последний ход',
+    premove: 'Разрешить предварительные ходы',
     animationSpeed: 'Скорость анимации',
     effects: 'Визуальные эффекты',
     effectsHigh: 'Эффектные',
     effectsLow: 'Производительность',
     sound: 'Звук',
     soundEffects: 'Звуковые эффекты',
-    volume: 'Громкость',
     voiceEnabled: 'Голосовой комментарий',
+    volume: 'Громкость',
     voiceSelect: 'Голос',
     voiceRate: 'Скорость речи',
     voicePitch: 'Высота голоса',
     testVoice: 'Проверить голос',
     language: 'Язык',
     account: 'Аккаунт',
-    premove: 'Разрешить предварительные ходы',
+  },
+
+  homeIn: {
+    start: 'Начать',
+    analyseAGame: 'Разобрать партию',
+  },
+
+  chemin: {
+    daily: 'Задача дня',
+    streak: 'Серия',
   },
 
   auth: {
@@ -346,6 +684,8 @@ export const ru: Traduction = {
     emailOptional: 'необязательно — нужен только для восстановления пароля',
     usernameHint: 'От 3 до 20 символов: буквы, цифры, дефис и подчёркивание.',
     passwordHint: 'Минимум 8 символов.',
+    play: 'Играть',
+    language: 'Язык',
     errors: {
       usernameTaken: 'Это имя уже занято.',
       invalidCredentials: 'Неверное имя пользователя или пароль.',
@@ -354,9 +694,185 @@ export const ru: Traduction = {
       emailTaken: 'Этот адрес уже используется.',
       generic: 'Что-то пошло не так. Попробуй ещё раз.',
     },
+    google: {
+      chooseSubmit: 'Создать аккаунт',
+    },
+  },
+
+  lesson: {
+    previous: 'Назад',
+    nextLesson: 'Следующий урок',
+    trapResume: 'Продолжить',
+  },
+
+  lessonExtra: {
+    showMe: 'Покажи мне',
+  },
+
+  draw: {
+    title: 'Жеребьёвка',
+    white: 'Белые',
+    black: 'Чёрные',
+  },
+
+  studies: {
+    share: 'Поделиться',
+  },
+
+  tools: {
+    drawTitle: 'Жеребьёвка',
+    arbiterTitle: 'Памятка судьи',
+  },
+
+  community: {
+    title: 'Сообщество',
+  },
+
+  misc: {
+    readMore: 'Читать дальше',
+    dailyQuest: 'Задание дня',
+    yourTurn: 'Твой ход',
+    stopReading: 'Остановить чтение',
+  },
+
+  quests: {
+    left: 'На сегодня осталось заданий: {n}.',
+    leftOne: 'На сегодня осталось {n} задание.',
+    dailyAction: 'Найти ход',
+    play: 'Сыграть партию',
+  },
+
+  last: {
+    readMore: 'Читать дальше',
+    board: 'Доска',
+    gameInProgress: 'Текущая партия',
+  },
+
+  api: {
+    passwordTooShort: 'Пароль слишком короткий (минимум 8 символов).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Блестяще',
+    },
+    great: {
+      label: 'Единственный ход',
+    },
+    best: {
+      label: 'Лучший ход',
+    },
+    excellent: {
+      label: 'Отлично',
+    },
+    inaccuracy: {
+      label: 'Неточность',
+    },
+    mistake: {
+      label: 'Ошибка',
+    },
+    blunder: {
+      label: 'Зевок',
+    },
+    miss: {
+      label: 'Упущенная возможность',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Начинающий',
+    confirme: 'Опытный',
+  },
+
+  arbitrage: {
+    paceRapid: 'Рапид',
+    paceBlitz: 'Блиц',
+  },
+
+  meta: {
+    installDesktop: 'Установить на компьютер',
+    about: 'О проекте',
+    admin: 'Администрирование',
+    friends: 'Друзья',
+    analysis: 'Разобрать партию',
+    learn: 'Учиться',
+    levelTest: 'Тест уровня',
+    career: 'Карьера',
+    leaderboard: 'Рейтинг',
+    community: 'Сообщество',
+    signIn: 'Вход',
+    correspondence: 'По переписке',
+    credits: 'Благодарности и лицензии',
+    studies: 'Этюды',
+    endgames: 'Эндшпили',
+    glossary: 'Словарь',
+    play: 'Играть',
+    computer: 'Против компьютера',
+    computerDesc: 'Двадцать пять уровней: от самого первого хода до гроссмейстера.',
+    watch: 'Смотреть партию',
+    elo: 'Калькулятор Эло',
+    tools: 'Инструменты',
+    draw: 'Жеребьёвка',
+    openings: 'Дебюты',
+    more: 'Ещё',
+    settings: 'Настройки',
+    puzzles: 'Задачи',
+    rush: 'Puzzle rush',
+    stats: 'Статистика',
+    tournaments: 'Турниры',
+    vision: 'Видение доски',
+  },
+
+  crash: {
+    retry: 'Ещё раз',
+  },
+
+  bits: {
+    analyse: 'Анализ',
+  },
+
+  rest: {
+    doorAnalyse: 'Разобрать партию',
+    community: 'Сообщество',
+    levelBeginner: 'Начинающий',
+    levelIntermediate: 'Средний',
+    levelAdvanced: 'Опытный',
+    white: 'Белые',
+    black: 'Чёрные',
+  },
+
+  admin: {
+    title: 'Администрирование',
+    tabTools: 'Инструменты',
+    modeComputer: 'Против компьютера',
+    modeCorrespondence: 'По переписке',
+    paceRapid: 'Рапид',
+    paceClassical: 'Классика',
+    puzzles: 'Задачи',
+    statusCheckmate: 'Мат',
+    password: 'Пароль',
+    white: 'Белые',
+    black: 'Чёрные',
+  },
+
+  parts: {
+    checkmate: 'Мат',
   },
 
   common: {
+    readMore: 'Читать дальше',
+    moveNumber: 'Ход {n}',
+    moveNumberLower: 'ход {n}',
+    by: 'автор: {nom}',
+    white: 'Белые',
+    black: 'Чёрные',
+    bullet: 'Пуля',
+    blitz: 'Блиц',
+    rapid: 'Рапид',
+    classical: 'Классика',
+    correspondence: 'По переписке',
+    puzzle: 'Задачи',
+    versus: 'против {nom}',
     loading: 'Загрузка…',
     error: 'Ошибка',
     retry: 'Ещё раз',

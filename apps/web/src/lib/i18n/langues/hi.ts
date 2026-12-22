@@ -19,6 +19,7 @@ export const hi: Traduction = {
   },
 
   nav: {
+    restOfSection: '{rubrique} अनुभाग के बाकी पृष्ठ',
     home: 'मुख्य पृष्ठ',
     play: 'खेलें',
     career: 'कैरियर',
@@ -29,6 +30,11 @@ export const hi: Traduction = {
     analysis: 'विश्लेषण',
     vision: 'बोर्ड की नज़र',
     glossary: 'शब्दावली',
+    famRegles: 'नियम',
+    famPieces: 'मोहरे और सामग्री',
+    famPhases: 'बाज़ी के चरण',
+    famEvaluation: 'मूल्यांकन और खेल',
+    famMotifs: 'सामरिक पैटर्न',
     leaderboard: 'रैंकिंग',
     friends: 'मित्र',
     editor: 'संपादक',
@@ -38,7 +44,6 @@ export const hi: Traduction = {
     signUp: 'खाता बनाएँ',
     signOut: 'साइन आउट',
     menu: 'मेन्यू',
-
     community: 'समुदाय',
     tools: 'उपकरण',
     more: 'और',
@@ -46,8 +51,10 @@ export const hi: Traduction = {
     account: 'खाता',
     about: 'परिचय',
     credits: 'आभार और लाइसेंस',
+    installDesktop: 'कंप्यूटर पर इंस्टॉल करो',
+    privacy: 'गोपनीयता',
     admin: 'प्रशासन',
-
+    updatesAvailable: '{n} अपडेट उपलब्ध',
     vsComputer: 'कंप्यूटर के ख़िलाफ़',
     vsFriend: 'किसी के ख़िलाफ़',
     localGame: 'इसी स्क्रीन पर दो लोग',
@@ -66,7 +73,6 @@ export const hi: Traduction = {
     eloCalculator: 'एलो कैलकुलेटर',
     draw: 'ड्रॉ निकालना',
     arbiter: 'निर्णायक की पर्ची',
-
     vsComputerHint: '20 स्तर, 7 स्वभाव',
     vsFriendHint: 'एक लिंक, या हर चाल पर कई दिन',
     localGameHint: 'दो लोग, एक ही उपकरण',
@@ -75,11 +81,11 @@ export const hi: Traduction = {
     drawHint: 'रंग, जोड़ियाँ, क्रम',
     arbiterHint: 'जिन नियमों पर बहस होती है, एक पन्ने में',
     correspondenceHint: 'वे खेल जहाँ तुम्हारी बारी है',
-    watchHint: 'चल रहे खेल',
     tournamentsHint: 'अखाड़ा: जब चाहो आओ, जब चाहो जाओ',
     leaderboardHint: 'यहाँ कौन खेलता है, और किस स्तर पर',
     friendsHint: 'तुम्हारी सूची और मिली चुनौतियाँ',
     statsHint: 'तुम्हारे खेल तुम्हारे बारे में क्या कहते हैं',
+    watchHint: 'चल रहे खेल',
     lessonsHint: '{n} पाठ, शून्य से पूरे रेपर्टवार तक',
     palierHint: 'तुम्हारे स्तर पर जो अंक गँवाता है',
     principesHint: 'हर चाल से पहले की याददाश्त, और सिद्धांत',
@@ -93,9 +99,19 @@ export const hi: Traduction = {
     analyseGameHint: 'चाल दर चाल, वजह के साथ',
     studiesHint: 'तुम्हारी टिप्पणी वाली स्थितियाँ',
     editorHint: 'कोई स्थिति बनाना',
+    levelTest: 'स्तर परीक्षण',
+    levelTestHint: 'छह मिनट में जानो कि तुम कहाँ हो',
+    progress: 'सुधार करो',
+    listen: 'पाठ्यक्रम सुनो',
+    listenHint: 'ज़ोर से पढ़े गए पाठ',
+    groupLearn: 'सीखो',
+    groupTrain: 'अभ्यास करो',
+    groupReference: 'संदर्भ',
   },
 
   home: {
+    statsLevels: 'विरोधी स्तर, {min} से {max} Elo तक',
+    statsTablebase: 'मोहरे: पूरी तरह हल किए गए अंत-खेल',
     heroTitle: 'शतरंज, आख़िरकार समझाया हुआ।',
     heroSubtitle:
       'एक इंजन जो सिर्फ़ यह नहीं बताता कि कौन-सी चाल चलनी है, बल्कि यह भी कि **क्यों**। एक आवाज़ जो साथ चलती है। और हमेशा के लिए शून्य ख़र्च।',
@@ -120,9 +136,31 @@ export const hi: Traduction = {
       freeBody:
         'कोई सशुल्क सुविधा नहीं, कोई ट्रैकर नहीं, कोई डेटा बिकता नहीं। कोड AGPL लाइसेंस पर है: चाहो तो ख़ुद चलाओ।',
     },
+    badge: '100% मुफ़्त · ओपन सोर्स · बिना विज्ञापन',
+    heroTitleTop: 'शतरंज,',
+    heroTitleBottom: 'आख़िरकार समझाया गया।',
+    noSignup: 'खेलने या सीखने के लिए पंजीकरण ज़रूरी नहीं।',
+    accountBefore: 'एक खाता —',
+    accountLink: 'मुफ़्त, एक उपयोगकर्ता नाम और पासवर्ड',
+    accountAfter:
+      '— दिन की चुनौती, तुम्हारा सिलसिला, हर समय-सीमा की रेटिंग और बाज़ियों का इतिहास जोड़ता है।',
+    goFurther: 'और आगे बढ़ो',
     statsGames: 'खेले गए खेल',
     statsPuzzles: 'उपलब्ध पहेलियाँ',
     statsOpenings: 'दर्ज ओपनिंग',
+    startTitle: 'कहाँ से शुरू करें?',
+    discoverTitle: 'शतरंज मेरे लिए नया है',
+    discoverHint: 'पहला पाठ · {lecon} · {minutes} मिनट',
+    knowTitle: 'मुझे खेलना आता है',
+    knowHint: 'स्तर परीक्षण · {n} स्थितियाँ',
+    playTitle: 'मुझे बस खेलना है',
+    playHint: 'कंप्यूटर के ख़िलाफ़ · {n} स्तर · बिना खाते के',
+    catalogTitle: 'सालों तक सुधारने के लिए काफ़ी',
+    dailyNeedsAccount: 'मुफ़्त खाता चाहिए — वही तुम्हारे दिनों का सिलसिला रखता है',
+  },
+
+  credits: {
+    title: 'आभार और लाइसेंस',
   },
 
   play: {
@@ -136,16 +174,170 @@ export const hi: Traduction = {
     watchGame: 'कोई खेल देखें',
     watchBlurb: 'दूसरों के शुरू किए खेल सीधे देखो, चाल दर चाल।',
     correspondence: 'पत्राचार से',
+    correspondenceShort: 'जब समय मिले एक चाल, कई दिनों में',
     correspondenceBlurb: 'जब हो सके तब एक चाल, कई दिनों में। कोई स्क्रीन के सामने नहीं बैठा रहता।',
     arena: 'अखाड़ा',
     arenaBlurb: 'ऐसा टूर्नामेंट जिसमें जब चाहो आओ और जाओ, हर खेल के बाद नई जोड़ी।',
+    lobbyIntro:
+      'अपनी गति से अभ्यास के लिए मशीन के ख़िलाफ़, मज़े के लिए दोस्त के ख़िलाफ़, या एक ही स्क्रीन पर दो लोग।',
+    vsComputerDetail: '20 स्तर · 7 व्यक्तित्व · 100 से 3200 Elo तक',
+    vsFriendDetail: 'प्रति चाल 15 सेकंड से 14 दिन · एक लिंक या एक दोस्त',
+    correspondenceDetail: 'जब समय मिले एक चाल · प्रति चाल 1 से 14 दिन',
+    localDetail: 'चाहो तो हर चाल के बाद बिसात पलट जाती है',
+    arenaDetail: 'जब चाहो आओ, जब चाहो जाओ',
+    watchDetail: 'चल रही बाज़ियाँ, चाल दर चाल',
+    opponentsTitle: 'तुम्हारे कृत्रिम विरोधी',
+    opponentsHint: 'हर एक सचमुच अलग खेलता है: चाल चुनते समय वह अपनी पसंद की ओर झुकता है।',
+    allPortraits: 'सभी चित्र',
     white: 'सफ़ेद से',
     black: 'काले से',
     timeControl: 'समय',
     start: 'खेल शुरू करें',
   },
 
+  computer: {
+    back: 'मोड चुनने पर वापस',
+    intro: '{n} स्तर, {p} व्यक्तित्व। अपने से थोड़ा मज़बूत विरोधी चुनो।',
+    badFen: 'यह स्थिति खेली नहीं जा सकती।',
+    resume: 'तुम्हारी एक बाज़ी चल रही है',
+    resumeDetail: '{moteur} के ख़िलाफ़, स्तर {niveau} · {couleur} · {coups} अर्ध-चालें, {depuis}।',
+    forget: 'भूल जाओ',
+    step1: 'किससे खेलोगे?',
+    opponentGroup: 'विरोधी',
+    noneBeaten: 'अभी कोई स्तर नहीं जीता। पहले से शुरू करो — वह तुम्हारे साथ-साथ सीखता है।',
+    bestBeaten: 'सबसे ऊँचा जीता हुआ स्तर:',
+    winsOf: '{parties} बाज़ियों में {victoires} जीत।',
+    oneWinOf: '{parties} बाज़ियों में {victoires} जीत।',
+    nextToBeat: 'स्तर {niveau} का सामना करो, अगला लक्ष्य',
+    playStyle: 'खेल शैली',
+    styleHuman: 'मानवीय (Maia)',
+    styleHumanHint: 'लाखों असली बाज़ियों पर प्रशिक्षित नेटवर्क',
+    styleEngine: 'इंजन (Stockfish)',
+    styleEngineHint: 'दुनिया का सबसे मज़बूत, चुने गए स्तर तक सीमित',
+    step2: 'तुम्हारा रंग और समय-सीमा',
+    yourColour: 'तुम्हारा रंग',
+    colour: 'रंग',
+    whiteStarts: 'सफ़ेद पहले चलता है। सीखने के लिए रंग बदलते रहो।',
+    randomColour: 'कोई भी रंग',
+    step3: 'बाज़ी के दौरान',
+    ratedNeedsAccount: 'खाता चाहिए: रेटिंग उसी में रहती है।',
+    ratedHint: 'नतीजा इस समय-सीमा में तुम्हारी रेटिंग बदलता है। बदले में: चाल वापस नहीं, संकेत नहीं, टिप्पणी नहीं।',
+    commentaryEach: 'हर चाल पर टिप्पणी',
+    commentaryRated: 'रेटेड बाज़ी में उपलब्ध नहीं: टिप्पणी सबसे अच्छी चाल दिखाती है।',
+    commentaryHint:
+      'तुम्हारी चाल का मूल्य, सबसे अच्छे विकल्प और उनके कारण, ज़ोर से पढ़े जाते हैं। शुरुआत के लिए सुझाया गया।',
+    commentaryOpponent: 'विरोधी की चालों पर भी टिप्पणी',
+    commentaryOpponentHint: 'दोगुनी टिप्पणियाँ। खेलने से ज़्यादा बाज़ी को परखने के लिए।',
+    summaryRated: 'रेटेड बाज़ी',
+    summaryCoach: 'कोच चालू',
+    summaryPlain: 'बिना टिप्पणी',
+    engineLoading: 'इंजन लोड हो रहा है…',
+    thinking: 'सोच रहा है…',
+    engineLevel: 'स्तर {niveau}',
+    backToGame: 'बाज़ी पर वापस',
+    continuePlays: 'जारी रखो — {adversaire} की चाल',
+    reviewingGame: 'तुम बाज़ी दोबारा देख रहे हो। कुछ भी मिटता नहीं।',
+    reviewingMove: 'तुम बाज़ी दोबारा देख रहे हो — चाल {coup}। कुछ भी मिटता नहीं।',
+    shouldHavePlayed:
+      '{joue} की जगह {conseille} खेलना था — नीला तीर वह चाल पिछली स्थिति में दिखाता है, अभी खेलने की चाल नहीं।',
+    enginePreferred:
+      'तुम्हारी चाल ठीक है। इंजन को {conseille} थोड़ी बेहतर लगी — नीला तीर उसे पिछली स्थिति में दिखाता है, अभी खेलने की चाल नहीं।',
+    gameOptions: 'बाज़ी के विकल्प',
+    yourMove: 'तुम्हारी चाल',
+    advisedMove: 'सुझाई गई चाल (क्र. {rang})',
+    evaluation: 'मूल्यांकन: {score}।',
+    hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
+    hintTitle: 'इंजन से सबसे अच्छी चाल पूछो',
+    undoTitle: 'तुम्हारी पिछली चाल और कंप्यूटर का जवाब वापस लेता है',
+    undoAria: 'अपनी पिछली चाल वापस लो',
+    backToChapter: 'अध्याय {n} पर वापस',
+    backToTournament: 'टूर्नामेंट पर वापस',
+    otherSession: 'दूसरा सत्र',
+    tcUnlimited: 'असीमित',
+    opponentStrength: '≈ {elo} Elo · स्तर {n}/{total}',
+    ladderLabel: 'विरोधी का स्तर चुनो, 1 से {n} तक',
+    ladderCard: 'स्तर {n}, {nom}, लगभग {elo} Elo',
+    ladderLevel: 'स्तर {n}',
+    ladderBeaten: 'जीत चुके',
+    ladderTier: '“{palier}” पड़ाव। अपना स्तर नहीं पता?',
+    ladderTest: 'स्तर परीक्षण बता देगा',
+    leaveTitle: 'चल रही बाज़ी छोड़ें?',
+    leaveHint: 'तुम सेटिंग पर लौटोगे और नई बाज़ी शुरू कर सकोगे।',
+    leaveAction: 'बाज़ी छोड़ो',
+  },
+
+  live: {
+    hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
+  },
+
+  appariement: {
+    back: 'वापस',
+    cancel: 'रद्द करें',
+  },
+
+  friendGame: {
+    timeControl: 'समय',
+    yourColour: 'तुम्हारा रंग',
+    colourRandom: 'यादृच्छिक',
+    colourWhite: 'सफ़ेद',
+    colourBlack: 'काला',
+    copyFailed: 'कॉपी नहीं हो सका',
+  },
+
+  next: {
+    dailyWorth: 'तुम्हारे स्तर के सभी के लिए एक जैसी, और दिन के {total} में से {xp} अंक की। ',
+    careerChapter: 'करियर · अध्याय {n}',
+    someoneWaits: 'कोई तुम्हारा इंतज़ार कर रहा है',
+    yourTurnAgainst: '{adversaire} के ख़िलाफ़ तुम्हारी चाल है',
+    opponentOnline: 'विरोधी ऑनलाइन है, बिसात के सामने।',
+    opponentOffline: 'विरोधी का कनेक्शन टूट गया, पर बाज़ी अब भी जारी है।',
+    playMyMove: 'अपनी चाल चलो',
+    gamesWaiting: '{n} बाज़ियाँ तुम्हारी चाल का इंतज़ार कर रही हैं',
+    oneGameWaiting: 'एक बाज़ी तुम्हारी चाल का इंतज़ार कर रही है',
+    correspondenceDetail: 'पत्राचार में जब चाहो खेलो — पर खेलो ज़रूर।',
+    goThere: 'वहाँ जाओ',
+    gameInProgress: 'चल रही बाज़ी',
+    gameContinues: '{adversaire} के ख़िलाफ़ तुम्हारी बाज़ी जारी है',
+    gameWaitsOpponent: 'तुम्हारी बाज़ी विरोधी का इंतज़ार कर रही है',
+    thinking: 'विरोधी सोच रहा है। तुम्हारी जगह सुरक्षित है।',
+    nobodyOpened: 'अभी तक किसी ने तुम्हारा लिंक नहीं खोला।',
+    backToBoard: 'बिसात पर वापस',
+    gameLeftOpen: 'अधूरी बाज़ी',
+    computerLeftOpen: 'कंप्यूटर के ख़िलाफ़ तुम्हारी बाज़ी खुली रह गई',
+    halfMovesPlayed: '{n} अर्ध-चालें खेली गईं। बाज़ी वैसी ही तुम्हारा इंतज़ार कर रही है।',
+    oneHalfMovePlayed: '{n} अर्ध-चाल खेली गई। बाज़ी वैसी ही तुम्हारा इंतज़ार कर रही है।',
+    resume: 'फिर शुरू करो',
+    dailyChallenge: 'दिन की चुनौती',
+    onePositionOnly: 'आधी रात तक, बस एक ही स्थिति',
+    otherQuestsWait: 'नीचे {n} और लक्ष्य बाकी हैं।',
+    oneOtherQuestWaits: 'नीचे {n} और लक्ष्य बाकी है।',
+    lastQuest: 'यह आज का तुम्हारा आख़िरी लक्ष्य है।',
+    findTheMove: 'चाल खोजो',
+    aDailyQuest: 'आज का लक्ष्य',
+    pointsOfDay: 'आज के {xp} / {total} अंक।',
+    questsLeft: ' आधी रात से पहले {n} और लक्ष्य।',
+    lastQuestBefore: ' आधी रात से पहले आख़िरी लक्ष्य।',
+    careerResumes: 'तुम्हारा सफ़र वहीं से आगे बढ़ता है जहाँ छोड़ा था।',
+    nothingUrgent: 'कोई जल्दी नहीं',
+    allUpToDate: 'सब पूरा है',
+    allUpToDateDetail: 'चुनौती हल हो गई, कोई बाज़ी इंतज़ार में नहीं। बचा है खेलने का आनंद।',
+    playAGame: 'एक बाज़ी खेलो',
+  },
+
+  myGames: {
+    vsComputer: 'कंप्यूटर के ख़िलाफ़',
+    vsSomeone: 'किसी के ख़िलाफ़',
+  },
+
+  guided2: {
+    next: 'आगे',
+  },
+
   game: {
+    timeLeftOf: '{nom} का बचा हुआ समय',
+    writesToYou: '{nom} का संदेश',
+    unreadMessages: '{n} अपठित संदेश',
+    unreadMessagesOne: '{n} अपठित संदेश',
     yourTurn: 'तुम्हारी बारी',
     opponentTurn: 'प्रतिद्वंद्वी सोच रहा है…',
     thinking: 'सोच रहा है…',
@@ -179,6 +371,48 @@ export const hi: Traduction = {
     byFiftyMoves: 'पचास-चाल नियम से',
     byInsufficientMaterial: 'अपर्याप्त मोहरे',
     ratingChange: 'रेटिंग',
+    over: {
+      whiteWins: 'सफ़ेद जीता',
+      blackWins: 'काला जीता',
+      win: 'जीत!',
+      loss: 'हार',
+      draw: 'ड्रॉ',
+      close: 'बंद करो',
+      against: '{adversaire} के ख़िलाफ़',
+      moveCount: '{n} चालें',
+      moveCountOne: '{n} चाल',
+      share: 'साझा करो',
+      shareWin: 'शतरंज में मेरी जीत, विरोधी: {adversaire} ({coups})। अब तुम्हारी बारी!',
+      shareLoss: 'शतरंज में मेरी हार, विरोधी: {adversaire} ({coups})। क्या तुम बेहतर करोगे?',
+      shareDraw: '{adversaire} के साथ ड्रॉ ({coups})। क्या तुम बेहतर करोगे?',
+      shareLocal: 'शतरंज की एक बाज़ी पूरी हुई ({coups})। एक खेलें?',
+      shareCopied: 'नतीजा कॉपी हो गया',
+      shareCopiedHint: 'जहाँ चाहो पेस्ट करो।',
+      shareFailed: 'कॉपी नहीं हो सका',
+      notRated: 'बिना रेटिंग की बाज़ी:',
+      timeoutNoMate: 'समय ख़त्म हुआ, पर विरोधी अब मात नहीं दे सकता था',
+      questTitle: 'आज का लक्ष्य',
+      questDone: '— पूरा',
+      questAllDone: 'आज के सभी लक्ष्य पूरे हो गए।',
+      questRemaining: 'आज {n} लक्ष्य बाकी है।',
+      questRemainingPlural: 'आज {n} लक्ष्य बाकी हैं।',
+      questTodo: 'अभी नहीं: एक जीत चाहिए। एक और बाज़ी और काम पूरा।',
+      backToQuests: 'आज के लक्ष्यों पर वापस',
+      playAgain: 'एक और बाज़ी खेलो',
+      backToMenu: 'मेन्यू पर वापस',
+    },
+    reasons: {
+      checkmate: 'शह और मात से',
+      stalemate: 'गतिरोध से — राजा शह में नहीं है पर कोई चाल संभव नहीं',
+      resign: 'हार मानने से',
+      timeout: 'समय ख़त्म होने से',
+      draw: 'आपसी सहमति से',
+      insufficientMaterial: 'मात के लिए मोहरे काफ़ी नहीं',
+      threefold: 'स्थिति के तीन बार दोहराव से',
+      fiftyMoves: 'पचास चालों के नियम से',
+      aborted: 'बाज़ी रद्द',
+      abandoned: 'बाज़ी छोड़ दी गई',
+    },
     view2D: '2D दृश्य',
     view3D: '3D दृश्य',
     switchView: 'दृश्य बदलें',
@@ -186,26 +420,31 @@ export const hi: Traduction = {
 
   analysis: {
     title: 'विश्लेषण',
+    analyseAGame: 'किसी खेल का विश्लेषण',
+    summary: 'खेल का ब्योरा',
+    accuracy: 'सटीकता',
+    keyMoments: 'निर्णायक क्षण',
     import: 'कोई खेल आयात करें',
     importPlaceholder: 'यहाँ PGN, FEN या चालों की सूची चिपकाएँ…',
     analyse: 'विश्लेषण शुरू करें',
     analysing: 'विश्लेषण जारी…',
     depth: 'गहराई',
-    accuracy: 'सटीकता',
     bestMove: 'सबसे अच्छी चाल',
     yourMove: 'तुम्हारी चाल',
     evaluation: 'आकलन',
     evalBar: 'आकलन पट्टी',
     whyBetter: 'यह बेहतर क्यों है',
     engineLines: 'इंजन की पंक्तियाँ',
-    summary: 'खेल का ब्योरा',
-    keyMoments: 'निर्णायक क्षण',
     openingPlayed: 'खेली गई ओपनिंग',
     estimatedLevel: 'अनुमानित स्तर',
     averageLoss: 'औसत नुक़सान',
     exportPgn: 'PGN में निर्यात',
     speak: 'ज़ोर से पढ़ें',
     stopSpeaking: 'पढ़ना रोकें',
+  },
+
+  commentary: {
+    resumeShort: 'जारी रखें',
   },
 
   quality: {
@@ -222,9 +461,15 @@ export const hi: Traduction = {
     miss: 'चूका मौक़ा',
   },
 
+  legend: {
+    played: 'तुम्हारी चाल',
+    hint: 'संकेत',
+  },
+
   learn: {
     title: 'सीखें',
     subtitle: 'निर्देशित पाठ, तुम्हारी रफ़्तार से, बोर्ड और आवाज़ के साथ।',
+    ecouteTitle: 'पाठ्यक्रम सुनो',
     chapters: 'अध्याय',
     lessons: 'पाठ',
     minutes: 'मिनट',
@@ -247,6 +492,36 @@ export const hi: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'पहेलियाँ',
+    rush: 'पज़ल रश',
+    daily: 'आज की चुनौती',
+    levelTest: 'स्तर परीक्षण',
+  },
+
+  progress: {
+    title: 'सुधार करो',
+    levelTest: 'स्तर परीक्षण',
+    lessons: 'निर्देशित पाठ',
+    career: 'कैरियर',
+    puzzles: 'पहेलियाँ',
+    daily: 'आज की चुनौती',
+  },
+
+  level: {
+    title: 'स्तर परीक्षण',
+  },
+
+  elo: {
+    title: 'एलो कैलकुलेटर',
+  },
+
+  listen: {
+    title: 'पाठ्यक्रम सुनो',
+    previousLesson: 'पिछला पाठ',
+    nextLesson: 'अगला पाठ',
+  },
+
   puzzles: {
     title: 'पहेलियाँ',
     subtitle: 'साठ लाख रणनीतिक स्थितियाँ, विषय और स्तर के अनुसार।',
@@ -266,7 +541,30 @@ export const hi: Traduction = {
     dailyPuzzle: 'आज की पहेली',
   },
 
+  session: {
+    commentEachMove: 'हर चाल पर टिप्पणी',
+  },
+
+  revoir: {
+    analyse: 'किसी खेल का विश्लेषण',
+  },
+
+  rush: {
+    start: 'शुरू करें',
+  },
+
+  correspondence: {
+    title: 'पत्राचार',
+    newGame: 'नया खेल',
+  },
+
+  errors: {
+    playAGame: 'एक बाज़ी खेलो',
+  },
+
   openings: {
+    movesCount: '{n} चालें',
+    movesCountOne: '{n} चाल',
     title: 'ओपनिंग',
     subtitle: '3810 दर्ज ओपनिंग, समझाई हुई और खेलने योग्य।',
     explorer: 'खोजकर्ता',
@@ -278,7 +576,14 @@ export const hi: Traduction = {
     whiteWins: 'सफ़ेद',
     draws: 'बराबरी',
     blackWins: 'काला',
+    bandBeginner: 'शुरुआती',
     masterGames: 'उस्तादों के खेल',
+  },
+
+  friends: {
+    decline: 'अस्वीकार',
+    timeControl: 'समय',
+    play: 'खेलें',
   },
 
   profile: {
@@ -288,16 +593,36 @@ export const hi: Traduction = {
     gamesPlayed: 'खेल',
     winRate: 'जीत',
     bestWin: 'सबसे अच्छी जीत',
-    recentGames: 'हाल के खेल',
     statistics: 'आँकड़े',
     ratingHistory: 'रेटिंग का सफ़र',
     strengths: 'मज़बूत पक्ष',
     weaknesses: 'सुधारने योग्य',
+    recentGames: 'हाल के खेल',
+    signOut: 'साइन आउट',
+    emailConfirm: 'पुष्टि करें',
     memberSince: 'सदस्य कब से',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'शहमात',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'मित्र',
+    channelCorrespondence: 'पत्राचार',
+    channelDailyChallenge: 'आज की चुनौती',
+    dailyChallenge: 'आज की चुनौती',
   },
 
   settings: {
     title: 'सेटिंग्स',
+    tabs: {
+      apparence: 'रूप',
+      echiquier: 'बोर्ड',
+      son: 'ध्वनि',
+    },
     appearance: 'रूप',
     theme: 'थीम',
     themes: {
@@ -305,27 +630,39 @@ export const hi: Traduction = {
       clair: 'हल्का',
     },
     board: 'बोर्ड',
-    pieceSet: 'मोहरों का सेट',
     boardTexture: 'बोर्ड का नमूना',
+    pieceSet: 'मोहरों का सेट',
     defaultView: 'तयशुदा दृश्य',
+    white: 'सफ़ेद',
+    black: 'काला',
     coordinates: 'निर्देशांक दिखाएँ',
-    lastMoveHighlight: 'पिछली चाल उभारें',
     legalMoveHints: 'वैध चालें दिखाएँ',
+    lastMoveHighlight: 'पिछली चाल उभारें',
+    premove: 'पूर्व-चाल की अनुमति',
     animationSpeed: 'चलन की गति',
     effects: 'दृश्य प्रभाव',
     effectsHigh: 'भव्य',
     effectsLow: 'तेज़',
     sound: 'ध्वनि',
     soundEffects: 'ध्वनि प्रभाव',
-    volume: 'आवाज़',
     voiceEnabled: 'बोली हुई टिप्पणी',
+    volume: 'आवाज़',
     voiceSelect: 'आवाज़',
     voiceRate: 'बोलने की गति',
     voicePitch: 'स्वर',
     testVoice: 'आवाज़ आज़माएँ',
     language: 'भाषा',
     account: 'खाता',
-    premove: 'पूर्व-चाल की अनुमति',
+  },
+
+  homeIn: {
+    start: 'शुरू करें',
+    analyseAGame: 'किसी खेल का विश्लेषण',
+  },
+
+  chemin: {
+    daily: 'आज की चुनौती',
+    streak: 'लगातार',
   },
 
   auth: {
@@ -343,6 +680,8 @@ export const hi: Traduction = {
     emailOptional: 'वैकल्पिक — सिर्फ़ पासवर्ड वापस पाने के काम आता है',
     usernameHint: '3 से 20 अक्षर: अक्षर, अंक, हाइफ़न और अंडरस्कोर।',
     passwordHint: 'कम से कम 8 अक्षर।',
+    play: 'खेलें',
+    language: 'भाषा',
     errors: {
       usernameTaken: 'यह नाम पहले से लिया जा चुका है।',
       invalidCredentials: 'उपयोगकर्ता नाम या पासवर्ड ग़लत है।',
@@ -351,9 +690,185 @@ export const hi: Traduction = {
       emailTaken: 'यह पता पहले से इस्तेमाल में है।',
       generic: 'कुछ गड़बड़ हुई। फिर कोशिश करो।',
     },
+    google: {
+      chooseSubmit: 'मेरा खाता बनाएँ',
+    },
+  },
+
+  lesson: {
+    previous: 'पिछला',
+    nextLesson: 'अगला पाठ',
+    trapResume: 'जारी रखें',
+  },
+
+  lessonExtra: {
+    showMe: 'मुझे दिखाओ',
+  },
+
+  draw: {
+    title: 'ड्रॉ निकालना',
+    white: 'सफ़ेद',
+    black: 'काला',
+  },
+
+  studies: {
+    share: 'साझा करें',
+  },
+
+  tools: {
+    drawTitle: 'ड्रॉ निकालना',
+    arbiterTitle: 'निर्णायक की पर्ची',
+  },
+
+  community: {
+    title: 'समुदाय',
+  },
+
+  misc: {
+    readMore: 'और पढ़ो',
+    dailyQuest: 'आज का लक्ष्य',
+    yourTurn: 'तुम्हारी बारी',
+    stopReading: 'पढ़ना रोकें',
+  },
+
+  quests: {
+    left: 'आज {n} लक्ष्य बाकी हैं।',
+    leftOne: 'आज {n} लक्ष्य बाकी है।',
+    dailyAction: 'चाल खोजो',
+    play: 'एक बाज़ी खेलो',
+  },
+
+  last: {
+    readMore: 'और पढ़ो',
+    board: 'बोर्ड',
+    gameInProgress: 'चल रही बाज़ी',
+  },
+
+  api: {
+    passwordTooShort: 'पासवर्ड बहुत छोटा है (कम से कम 8 अक्षर)।',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'शानदार',
+    },
+    great: {
+      label: 'इकलौती चाल',
+    },
+    best: {
+      label: 'सबसे अच्छी चाल',
+    },
+    excellent: {
+      label: 'उत्कृष्ट',
+    },
+    inaccuracy: {
+      label: 'हल्की चूक',
+    },
+    mistake: {
+      label: 'ग़लती',
+    },
+    blunder: {
+      label: 'बड़ी भूल',
+    },
+    miss: {
+      label: 'चूका मौक़ा',
+    },
+  },
+
+  niveaux: {
+    debutant: 'शुरुआती',
+    confirme: 'उन्नत',
+  },
+
+  arbitrage: {
+    paceRapid: 'रैपिड',
+    paceBlitz: 'ब्लिट्ज़',
+  },
+
+  meta: {
+    installDesktop: 'कंप्यूटर पर इंस्टॉल करो',
+    about: 'परिचय',
+    admin: 'प्रशासन',
+    friends: 'मित्र',
+    analysis: 'किसी खेल का विश्लेषण',
+    learn: 'सीखो',
+    levelTest: 'स्तर परीक्षण',
+    career: 'कैरियर',
+    leaderboard: 'रैंकिंग',
+    community: 'समुदाय',
+    signIn: 'साइन इन',
+    correspondence: 'पत्राचार',
+    credits: 'आभार और लाइसेंस',
+    studies: 'अध्ययन',
+    endgames: 'एंडगेम',
+    glossary: 'शब्दावली',
+    play: 'खेलें',
+    computer: 'कंप्यूटर के ख़िलाफ़',
+    computerDesc: 'पच्चीस स्तर, पहली चाल से ग्रैंडमास्टर तक।',
+    watch: 'कोई खेल देखें',
+    elo: 'एलो कैलकुलेटर',
+    tools: 'उपकरण',
+    draw: 'ड्रॉ निकालना',
+    openings: 'ओपनिंग',
+    more: 'और',
+    settings: 'सेटिंग्स',
+    puzzles: 'पहेलियाँ',
+    rush: 'पज़ल रश',
+    stats: 'आँकड़े',
+    tournaments: 'टूर्नामेंट',
+    vision: 'बोर्ड की नज़र',
+  },
+
+  crash: {
+    retry: 'फिर कोशिश करें',
+  },
+
+  bits: {
+    analyse: 'विश्लेषण',
+  },
+
+  rest: {
+    doorAnalyse: 'किसी खेल का विश्लेषण',
+    community: 'समुदाय',
+    levelBeginner: 'शुरुआती',
+    levelIntermediate: 'मध्यम',
+    levelAdvanced: 'उन्नत',
+    white: 'सफ़ेद',
+    black: 'काला',
+  },
+
+  admin: {
+    title: 'प्रशासन',
+    tabTools: 'उपकरण',
+    modeComputer: 'कंप्यूटर के ख़िलाफ़',
+    modeCorrespondence: 'पत्राचार',
+    paceRapid: 'रैपिड',
+    paceClassical: 'क्लासिकल',
+    puzzles: 'पहेलियाँ',
+    statusCheckmate: 'शहमात',
+    password: 'पासवर्ड',
+    white: 'सफ़ेद',
+    black: 'काला',
+  },
+
+  parts: {
+    checkmate: 'शहमात',
   },
 
   common: {
+    readMore: 'और पढ़ो',
+    moveNumber: 'चाल {n}',
+    moveNumberLower: 'चाल {n}',
+    by: 'लेखक: {nom}',
+    white: 'सफ़ेद',
+    black: 'काला',
+    bullet: 'बुलेट',
+    blitz: 'ब्लिट्ज़',
+    rapid: 'रैपिड',
+    classical: 'क्लासिकल',
+    correspondence: 'पत्राचार',
+    puzzle: 'पहेलियाँ',
+    versus: 'बनाम {nom}',
     loading: 'लोड हो रहा है…',
     error: 'त्रुटि',
     retry: 'फिर कोशिश करें',

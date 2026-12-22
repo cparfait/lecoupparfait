@@ -20,6 +20,7 @@ export const ja: Traduction = {
   },
 
   nav: {
+    restOfSection: '「{rubrique}」のその他のページ',
     home: 'ホーム',
     play: '対局',
     career: 'キャリア',
@@ -30,6 +31,11 @@ export const ja: Traduction = {
     analysis: '解析',
     vision: '盤の見え方',
     glossary: '用語集',
+    famRegles: 'ルール',
+    famPieces: '駒と戦力',
+    famPhases: '対局の段階',
+    famEvaluation: '評価と指し方',
+    famMotifs: '戦術のモチーフ',
     leaderboard: 'ランキング',
     friends: 'フレンド',
     editor: 'エディター',
@@ -39,7 +45,6 @@ export const ja: Traduction = {
     signUp: 'アカウントを作成',
     signOut: 'ログアウト',
     menu: 'メニュー',
-
     community: 'コミュニティ',
     tools: 'ツール',
     more: 'その他',
@@ -47,8 +52,10 @@ export const ja: Traduction = {
     account: 'アカウント',
     about: 'このサイトについて',
     credits: 'クレジットとライセンス',
+    installDesktop: 'パソコンにインストール',
+    privacy: 'プライバシー',
     admin: '管理',
-
+    updatesAvailable: '{n} 件の更新があります',
     vsComputer: 'コンピューターと対局',
     vsFriend: '誰かと対局',
     localGame: 'この画面で二人で',
@@ -67,7 +74,6 @@ export const ja: Traduction = {
     eloCalculator: 'レーティング計算機',
     draw: '抽選',
     arbiter: '審判メモ',
-
     vsComputerHint: '20段階、7つの個性',
     vsFriendHint: 'リンク1本、または1手に数日',
     localGameHint: '二人で、1台の端末で',
@@ -76,11 +82,11 @@ export const ja: Traduction = {
     drawHint: '先後、組み合わせ、順番',
     arbiterHint: 'もめやすいルールを1ページに',
     correspondenceHint: 'あなたの手番の対局',
-    watchHint: '進行中の対局',
     tournamentsHint: 'アリーナ：好きなときに入り、好きなときに抜ける',
     leaderboardHint: '誰がどのくらいの強さで指しているか',
     friendsHint: 'フレンド一覧と届いた挑戦',
     statsHint: 'あなたの対局が語ること',
+    watchHint: '進行中の対局',
     lessonsHint: '{n}レッスン、ゼロからレパートリーまで',
     palierHint: 'いまのレベルで点を落としている原因',
     principesHint: '一手ごとのチェックリストと原則',
@@ -94,9 +100,19 @@ export const ja: Traduction = {
     analyseGameHint: '一手ごとに、理由つきで',
     studiesHint: '書き込んだ局面',
     editorHint: '局面をつくる',
+    levelTest: 'レベルテスト',
+    levelTestHint: '6分で今の実力がわかる',
+    progress: '上達する',
+    listen: 'カリキュラムを聴く',
+    listenHint: 'レッスンの読み上げ',
+    groupLearn: '学ぶ',
+    groupTrain: '練習する',
+    groupReference: '資料',
   },
 
   home: {
+    statsLevels: '段階の対戦相手（Elo {min}〜{max}）',
+    statsTablebase: '駒まで：終盤を完全解析',
     heroTitle: 'チェスを、ようやく説明してくれる場所。',
     heroSubtitle:
       'どの手を指すかだけでなく、**なぜ**かを教えてくれるエンジン。寄りそう声。そしてずっと無料。',
@@ -120,9 +136,30 @@ export const ja: Traduction = {
       freeBody:
         '有料機能なし、トラッカーなし、データの転売なし。コードは AGPL ライセンス。自分で運用してもかまいません。',
     },
+    badge: '100%無料 · オープンソース · 広告なし',
+    heroTitleTop: 'チェスが、',
+    heroTitleBottom: 'ついにわかる。',
+    noSignup: '対局にも学習にも登録は不要です。',
+    accountBefore: 'アカウントは —',
+    accountLink: '無料で、ユーザー名とパスワードだけ',
+    accountAfter: '— 今日のチャレンジ、連続記録、持ち時間別レーティング、対局履歴が加わります。',
+    goFurther: 'さらに先へ',
     statsGames: '指された対局',
     statsPuzzles: '利用できる問題',
     statsOpenings: '収録オープニング',
+    startTitle: 'どこから始める？',
+    discoverTitle: 'チェスは初めて',
+    discoverHint: '最初のレッスン · {lecon} · {minutes}分',
+    knowTitle: 'もう指せる',
+    knowHint: 'レベルテスト · {n} 局面',
+    playTitle: 'とにかく指したい',
+    playHint: 'コンピューター戦 · {n} レベル · アカウント不要',
+    catalogTitle: '何年も上達し続けられる内容',
+    dailyNeedsAccount: '無料アカウントが必要です。連続日数を記録します',
+  },
+
+  credits: {
+    title: 'クレジットとライセンス',
   },
 
   play: {
@@ -136,16 +173,172 @@ export const ja: Traduction = {
     watchGame: '対局を観る',
     watchBlurb: '他の人の対局を一手ずつ、リアルタイムで追えます。',
     correspondence: '通信対局',
+    correspondenceShort: '好きなときに一手、数日かけて',
     correspondenceBlurb: '指せるときに1手ずつ、何日もかけて。画面の前で待つ必要はありません。',
     arena: 'アリーナ',
     arenaBlurb: '好きなときに入って抜けられる大会。1局終わるたびに新しい相手と組まれます。',
+    lobbyIntro:
+      '自分のペースで練習するならコンピューターと、楽しむなら友達と、または一つの画面で二人で。',
+    vsComputerDetail: '20 レベル · 7 つの個性 · Elo 100〜3200',
+    vsFriendDetail: '一手15秒から14日まで · リンクまたは友達',
+    correspondenceDetail: '好きなときに一手 · 一手1〜14日',
+    localDetail: '希望すれば一手ごとに盤が回転します',
+    arenaDetail: '好きなときに来て、好きなときに抜ける',
+    watchDetail: '進行中の対局を一手ずつ観戦',
+    opponentsTitle: '人工の対戦相手たち',
+    opponentsHint: '指し方は本当にそれぞれ違います。手を選ぶとき、好みの手に傾くからです。',
+    allPortraits: 'すべての肖像',
     white: '白',
     black: '黒',
     timeControl: '持ち時間',
     start: '対局を始める',
   },
 
+  computer: {
+    back: 'モード選択に戻る',
+    intro: '{n} レベル、{p} つの個性。自分より少し強い相手を選びましょう。',
+    badFen: 'この局面では対局できません。',
+    resume: '進行中の対局があります',
+    resumeDetail: '相手 {moteur}、レベル {niveau} · {couleur} · {coups} 手、{depuis}。',
+    forget: '破棄する',
+    step1: '誰と対戦する？',
+    opponentGroup: '対戦相手',
+    noneBeaten:
+      'まだ勝ったレベルはありません。最初のレベルから始めましょう。相手もあなたと一緒に学びます。',
+    bestBeaten: '勝った最高レベル：',
+    winsOf: '{parties} 局中 {victoires} 勝。',
+    oneWinOf: '{parties} 局中 {victoires} 勝。',
+    nextToBeat: '次の目標、レベル {niveau} に挑む',
+    playStyle: '指し方のスタイル',
+    styleHuman: '人間風（Maia）',
+    styleHumanHint: '何百万もの実戦で学習したネットワーク',
+    styleEngine: 'エンジン（Stockfish）',
+    styleEngineHint: '世界最強を、選んだレベルまで抑えたもの',
+    step2: '手番の色と持ち時間',
+    yourColour: '手番の色',
+    colour: '色',
+    whiteStarts: '白が先手です。学ぶなら交互に持ちましょう。',
+    randomColour: 'ランダム',
+    step3: '対局中',
+    ratedNeedsAccount: 'アカウントが必要です。レーティングはそこに記録されます。',
+    ratedHint:
+      '結果がこの持ち時間のレーティングに反映されます。その代わり、待った、ヒント、解説はなしです。',
+    commentaryEach: '一手ごとに解説する',
+    commentaryRated: 'レーティング戦では使えません。解説が最善手を示すためです。',
+    commentaryHint: '指した手の価値、最善の候補とその理由を読み上げます。初心者におすすめです。',
+    commentaryOpponent: '相手の手も解説する',
+    commentaryOpponentHint: '解説が2倍に。指すより、対局を分析したいときに。',
+    summaryRated: 'レーティング戦',
+    summaryCoach: 'コーチあり',
+    summaryPlain: '解説なし',
+    engineLoading: 'エンジンを読み込み中…',
+    thinking: '考え中…',
+    engineLevel: 'レベル {niveau}',
+    backToGame: '対局に戻る',
+    continuePlays: '続ける — {adversaire} の番',
+    reviewingGame: '対局を見返しています。何も消えません。',
+    reviewingMove: '対局を見返しています（{coup} 手目）。何も消えません。',
+    shouldHavePlayed:
+      '{joue} ではなく {conseille} を指すべきでした。青い矢印は一つ前の局面での手で、今指す手ではありません。',
+    enginePreferred:
+      'あなたの手は悪くありません。エンジンはわずかに {conseille} を好みました。青い矢印は一つ前の局面での手で、今指す手ではありません。',
+    gameOptions: '対局オプション',
+    yourMove: 'あなたの手',
+    advisedMove: 'おすすめの手（{rang} 番目）',
+    evaluation: '評価：{score}。',
+    hintFailed: '今はヒントを計算できません。',
+    hintTitle: 'エンジンに最善手を聞く',
+    undoTitle: 'あなたの最後の手とコンピューターの応手を取り消します',
+    undoAria: '最後の手を取り消す',
+    backToChapter: '第 {n} 章に戻る',
+    backToTournament: 'トーナメントに戻る',
+    otherSession: '別のセッション',
+    tcUnlimited: '無制限',
+    opponentStrength: '≈ {elo} Elo · レベル {n}/{total}',
+    ladderLabel: '相手のレベルを 1〜{n} から選ぶ',
+    ladderCard: 'レベル {n}、{nom}、約 {elo} Elo',
+    ladderLevel: 'レベル {n}',
+    ladderBeaten: '勝利済み',
+    ladderTier: '「{palier}」の段階。自分のレベルがわからない？',
+    ladderTest: 'レベルテストでわかります',
+    leaveTitle: '進行中の対局を離れますか？',
+    leaveHint: '設定に戻り、別の対局を始められます。',
+    leaveAction: '対局を離れる',
+  },
+
+  live: {
+    hintFailed: '今はヒントを計算できません。',
+  },
+
+  appariement: {
+    back: '戻る',
+    cancel: 'キャンセル',
+  },
+
+  friendGame: {
+    timeControl: '持ち時間',
+    yourColour: '手番の色',
+    colourRandom: 'ランダム',
+    colourWhite: '白',
+    colourBlack: '黒',
+    copyFailed: 'コピーできませんでした',
+  },
+
+  next: {
+    dailyWorth:
+      '同じレベルの全員に共通の問題で、今日の {total} ポイント中 {xp} ポイントになります。 ',
+    careerChapter: 'キャリア · 第 {n} 章',
+    someoneWaits: '誰かが待っています',
+    yourTurnAgainst: 'あなたの番です（相手：{adversaire}）',
+    opponentOnline: '相手はオンラインで、盤の前にいます。',
+    opponentOffline: '相手の接続が切れましたが、対局は続いています。',
+    playMyMove: '自分の手を指す',
+    gamesWaiting: '{n} 局があなたの手を待っています',
+    oneGameWaiting: '1 局があなたの手を待っています',
+    correspondenceDetail: '通信対局は好きなときに指せます。でも、指しましょう。',
+    goThere: '移動する',
+    gameInProgress: '進行中の対局',
+    gameContinues: '{adversaire} との対局が続いています',
+    gameWaitsOpponent: '対局は相手を待っています',
+    thinking: '相手は考え中です。席は確保されています。',
+    nobodyOpened: 'まだ誰もリンクを開いていません。',
+    backToBoard: '盤に戻る',
+    gameLeftOpen: '途中の対局',
+    computerLeftOpen: 'コンピューターとの対局が途中のままです',
+    halfMovesPlayed: '{n} 手まで進んでいます。そのままの状態で待っています。',
+    oneHalfMovePlayed: '{n} 手まで進んでいます。そのままの状態で待っています。',
+    resume: '再開',
+    dailyChallenge: '今日のチャレンジ',
+    onePositionOnly: '真夜中まで、ただ一つの局面',
+    otherQuestsWait: '下にあと {n} 件のクエストがあります。',
+    oneOtherQuestWaits: '下にあと {n} 件のクエストがあります。',
+    lastQuest: '今日最後のクエストです。',
+    findTheMove: '手を探す',
+    aDailyQuest: '今日のクエスト',
+    pointsOfDay: '今日の {xp} / {total} ポイント。',
+    questsLeft: ' 真夜中まであと {n} 件のクエスト。',
+    lastQuestBefore: ' 真夜中までの最後のクエスト。',
+    careerResumes: '前回の続きから再開します。',
+    nothingUrgent: '急ぎはありません',
+    allUpToDate: 'すべて完了',
+    allUpToDateDetail: 'チャレンジは解決済み、待っている対局もありません。あとは指す楽しみだけ。',
+    playAGame: '対局する',
+  },
+
+  myGames: {
+    vsComputer: 'コンピューターと対局',
+    vsSomeone: '誰かと対局',
+  },
+
+  guided2: {
+    next: '次へ',
+  },
+
   game: {
+    timeLeftOf: '{nom} の残り時間',
+    writesToYou: '{nom} からメッセージ',
+    unreadMessages: '未読メッセージ {n} 件',
+    unreadMessagesOne: '未読メッセージ {n} 件',
     yourTurn: 'あなたの手番',
     opponentTurn: '相手が考えています…',
     thinking: '考え中…',
@@ -179,6 +372,48 @@ export const ja: Traduction = {
     byFiftyMoves: '50手ルールで',
     byInsufficientMaterial: '駒数不足',
     ratingChange: 'レーティング',
+    over: {
+      whiteWins: '白の勝ち',
+      blackWins: '黒の勝ち',
+      win: '勝利！',
+      loss: '敗北',
+      draw: '引き分け',
+      close: '閉じる',
+      against: '相手：{adversaire}',
+      moveCount: '{n} 手',
+      moveCountOne: '{n} 手',
+      share: '共有',
+      shareWin: 'チェスで {adversaire} に勝ちました（{coups}）。次はあなたの番！',
+      shareLoss: 'チェスで {adversaire} に負けました（{coups}）。あなたならどう？',
+      shareDraw: '{adversaire} と引き分けました（{coups}）。あなたならどう？',
+      shareLocal: 'チェスの対局が {coups} で終わりました。一局どうですか？',
+      shareCopied: '結果をコピーしました',
+      shareCopiedHint: '好きな場所に貼り付けてください。',
+      shareFailed: 'コピーできませんでした',
+      notRated: 'レーティング対象外：',
+      timeoutNoMate: '時間切れですが、相手はもうメイトできませんでした',
+      questTitle: '今日のクエスト',
+      questDone: '— 達成',
+      questAllDone: '今日のクエストはすべて達成しました。',
+      questRemaining: '今日はあと {n} 件です。',
+      questRemainingPlural: '今日はあと {n} 件です。',
+      questTodo: 'まだです。勝利が必要です。もう一局で達成できます。',
+      backToQuests: '今日のクエストに戻る',
+      playAgain: 'もう一局指す',
+      backToMenu: 'メニューに戻る',
+    },
+    reasons: {
+      checkmate: 'チェックメイト',
+      stalemate: 'ステイルメイト：チェックされていないが、指せる手がない',
+      resign: '投了',
+      timeout: '時間切れ',
+      draw: '合意',
+      insufficientMaterial: 'メイトに必要な駒が不足',
+      threefold: '同一局面3回',
+      fiftyMoves: '50手ルール',
+      aborted: '対局中止',
+      abandoned: '対局放棄',
+    },
     view2D: '2D表示',
     view3D: '3D表示',
     switchView: '表示を切り替え',
@@ -186,26 +421,31 @@ export const ja: Traduction = {
 
   analysis: {
     title: '解析',
+    analyseAGame: '対局を解析する',
+    summary: '対局のまとめ',
+    accuracy: '正確度',
+    keyMoments: '分かれ目',
     import: '対局を取り込む',
     importPlaceholder: 'PGN、FEN、または指し手の並びをここに貼りつけてください…',
     analyse: '解析を開始',
     analysing: '解析中…',
     depth: '深さ',
-    accuracy: '正確度',
     bestMove: '最善手',
     yourMove: 'あなたの手',
     evaluation: '評価',
     evalBar: '評価バー',
     whyBetter: 'なぜそのほうがよいか',
     engineLines: 'エンジンの読み筋',
-    summary: '対局のまとめ',
-    keyMoments: '分かれ目',
     openingPlayed: '指したオープニング',
     estimatedLevel: '推定レベル',
     averageLoss: '平均損失',
     exportPgn: 'PGNで書き出す',
     speak: '読み上げる',
     stopSpeaking: '読み上げを止める',
+  },
+
+  commentary: {
+    resumeShort: '再開',
   },
 
   quality: {
@@ -222,9 +462,15 @@ export const ja: Traduction = {
     miss: '見逃し',
   },
 
+  legend: {
+    played: 'あなたの手',
+    hint: 'ヒント',
+  },
+
   learn: {
     title: '学ぶ',
     subtitle: 'ガイド付きレッスン。自分のペースで、盤と声とともに。',
+    ecouteTitle: 'カリキュラムを聴く',
     chapters: '章',
     lessons: 'レッスン',
     minutes: '分',
@@ -247,6 +493,36 @@ export const ja: Traduction = {
     },
   },
 
+  train: {
+    puzzles: '戦術問題',
+    rush: 'パズルラッシュ',
+    daily: '今日の挑戦',
+    levelTest: 'レベルテスト',
+  },
+
+  progress: {
+    title: '上達する',
+    levelTest: 'レベルテスト',
+    lessons: 'ガイド付きレッスン',
+    career: 'キャリア',
+    puzzles: '戦術問題',
+    daily: '今日の挑戦',
+  },
+
+  level: {
+    title: 'レベルテスト',
+  },
+
+  elo: {
+    title: 'レーティング計算機',
+  },
+
+  listen: {
+    title: 'カリキュラムを聴く',
+    previousLesson: '前のレッスン',
+    nextLesson: '次のレッスン',
+  },
+
   puzzles: {
     title: '戦術問題',
     subtitle: '600万の戦術局面。テーマとレベルで整理されています。',
@@ -266,7 +542,30 @@ export const ja: Traduction = {
     dailyPuzzle: '今日の問題',
   },
 
+  session: {
+    commentEachMove: '一手ごとに解説する',
+  },
+
+  revoir: {
+    analyse: '対局を解析する',
+  },
+
+  rush: {
+    start: '始める',
+  },
+
+  correspondence: {
+    title: '通信対局',
+    newGame: '新しい対局',
+  },
+
+  errors: {
+    playAGame: '対局する',
+  },
+
   openings: {
+    movesCount: '{n} 手',
+    movesCountOne: '{n} 手',
     title: 'オープニング',
     subtitle: '収録3810。説明つきで、その場で指せます。',
     explorer: 'エクスプローラー',
@@ -278,7 +577,14 @@ export const ja: Traduction = {
     whiteWins: '白',
     draws: '引き分け',
     blackWins: '黒',
+    bandBeginner: '入門',
     masterGames: 'マスターの対局',
+  },
+
+  friends: {
+    decline: '断る',
+    timeControl: '持ち時間',
+    play: '対局',
   },
 
   profile: {
@@ -288,16 +594,36 @@ export const ja: Traduction = {
     gamesPlayed: '対局',
     winRate: '勝ち',
     bestWin: 'ベストな勝利',
-    recentGames: '最近の対局',
     statistics: '統計',
     ratingHistory: 'レーティングの推移',
     strengths: '強み',
     weaknesses: '課題',
+    recentGames: '最近の対局',
+    signOut: 'ログアウト',
+    emailConfirm: '確定',
     memberSince: '登録',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'チェックメイト',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'フレンド',
+    channelCorrespondence: '通信対局',
+    channelDailyChallenge: '今日の挑戦',
+    dailyChallenge: '今日の挑戦',
   },
 
   settings: {
     title: '設定',
+    tabs: {
+      apparence: '外観',
+      echiquier: '盤',
+      son: '音',
+    },
     appearance: '外観',
     theme: 'テーマ',
     themes: {
@@ -305,27 +631,39 @@ export const ja: Traduction = {
       clair: 'ライト',
     },
     board: '盤',
-    pieceSet: '駒のデザイン',
     boardTexture: '盤の模様',
+    pieceSet: '駒のデザイン',
     defaultView: '既定の表示',
+    white: '白',
+    black: '黒',
     coordinates: '座標を表示',
-    lastMoveHighlight: '直前の手を強調',
     legalMoveHints: '合法手を表示',
+    lastMoveHighlight: '直前の手を強調',
+    premove: 'プリムーブを許可',
     animationSpeed: 'アニメーション速度',
     effects: '視覚効果',
     effectsHigh: '華やかに',
     effectsLow: '軽快に',
     sound: '音',
     soundEffects: '効果音',
-    volume: '音量',
     voiceEnabled: '音声解説',
+    volume: '音量',
     voiceSelect: '声',
     voiceRate: '話す速さ',
     voicePitch: '声の高さ',
     testVoice: '声を試す',
     language: '言語',
     account: 'アカウント',
-    premove: 'プリムーブを許可',
+  },
+
+  homeIn: {
+    start: '始める',
+    analyseAGame: '対局を解析する',
+  },
+
+  chemin: {
+    daily: '今日の挑戦',
+    streak: '連続正解',
   },
 
   auth: {
@@ -343,6 +681,8 @@ export const ja: Traduction = {
     emailOptional: '任意——パスワードの再発行にだけ使います',
     usernameHint: '3〜20文字：英数字、ハイフン、アンダースコア。',
     passwordHint: '8文字以上。',
+    play: '対局',
+    language: '言語',
     errors: {
       usernameTaken: 'そのユーザー名はすでに使われています。',
       invalidCredentials: 'ユーザー名かパスワードが違います。',
@@ -351,9 +691,185 @@ export const ja: Traduction = {
       emailTaken: 'そのアドレスはすでに使われています。',
       generic: '問題が起きました。もう一度お試しください。',
     },
+    google: {
+      chooseSubmit: 'アカウントを作る',
+    },
+  },
+
+  lesson: {
+    previous: '前へ',
+    nextLesson: '次のレッスン',
+    trapResume: '再開',
+  },
+
+  lessonExtra: {
+    showMe: '見せて',
+  },
+
+  draw: {
+    title: '抽選',
+    white: '白',
+    black: '黒',
+  },
+
+  studies: {
+    share: '共有',
+  },
+
+  tools: {
+    drawTitle: '抽選',
+    arbiterTitle: '審判メモ',
+  },
+
+  community: {
+    title: 'コミュニティ',
+  },
+
+  misc: {
+    readMore: '続きを読む',
+    dailyQuest: '今日のクエスト',
+    yourTurn: 'あなたの手番',
+    stopReading: '読み上げを止める',
+  },
+
+  quests: {
+    left: '今日はあと {n} 件です。',
+    leftOne: '今日はあと {n} 件です。',
+    dailyAction: '手を探す',
+    play: '対局する',
+  },
+
+  last: {
+    readMore: '続きを読む',
+    board: '盤',
+    gameInProgress: '進行中の対局',
+  },
+
+  api: {
+    passwordTooShort: 'パスワードが短すぎます（8文字以上）。',
+  },
+
+  qualites: {
+    brilliant: {
+      label: '妙手',
+    },
+    great: {
+      label: '唯一の好手',
+    },
+    best: {
+      label: '最善手',
+    },
+    excellent: {
+      label: '優秀',
+    },
+    inaccuracy: {
+      label: '不正確',
+    },
+    mistake: {
+      label: 'ミス',
+    },
+    blunder: {
+      label: '大悪手',
+    },
+    miss: {
+      label: '見逃し',
+    },
+  },
+
+  niveaux: {
+    debutant: '入門',
+    confirme: '上級',
+  },
+
+  arbitrage: {
+    paceRapid: 'ラピッド',
+    paceBlitz: 'ブリッツ',
+  },
+
+  meta: {
+    installDesktop: 'パソコンにインストール',
+    about: 'このサイトについて',
+    admin: '管理',
+    friends: 'フレンド',
+    analysis: '対局を解析する',
+    learn: '学ぶ',
+    levelTest: 'レベルテスト',
+    career: 'キャリア',
+    leaderboard: 'ランキング',
+    community: 'コミュニティ',
+    signIn: 'ログイン',
+    correspondence: '通信対局',
+    credits: 'クレジットとライセンス',
+    studies: 'スタディ',
+    endgames: 'エンドゲーム',
+    glossary: '用語集',
+    play: '対局',
+    computer: 'コンピューターと対局',
+    computerDesc: '25段階。はじめの一手からグランドマスターまで。',
+    watch: '対局を観る',
+    elo: 'レーティング計算機',
+    tools: 'ツール',
+    draw: '抽選',
+    openings: 'オープニング',
+    more: 'その他',
+    settings: '設定',
+    puzzles: '戦術問題',
+    rush: 'パズルラッシュ',
+    stats: '統計',
+    tournaments: 'トーナメント',
+    vision: '盤の見え方',
+  },
+
+  crash: {
+    retry: 'もう一度',
+  },
+
+  bits: {
+    analyse: '解析',
+  },
+
+  rest: {
+    doorAnalyse: '対局を解析する',
+    community: 'コミュニティ',
+    levelBeginner: '入門',
+    levelIntermediate: '中級',
+    levelAdvanced: '上級',
+    white: '白',
+    black: '黒',
+  },
+
+  admin: {
+    title: '管理',
+    tabTools: 'ツール',
+    modeComputer: 'コンピューターと対局',
+    modeCorrespondence: '通信対局',
+    paceRapid: 'ラピッド',
+    paceClassical: 'クラシカル',
+    puzzles: '戦術問題',
+    statusCheckmate: 'チェックメイト',
+    password: 'パスワード',
+    white: '白',
+    black: '黒',
+  },
+
+  parts: {
+    checkmate: 'チェックメイト',
   },
 
   common: {
+    readMore: '続きを読む',
+    moveNumber: '{n} 手目',
+    moveNumberLower: '{n} 手目',
+    by: '作成：{nom}',
+    white: '白',
+    black: '黒',
+    bullet: 'ブレット',
+    blitz: 'ブリッツ',
+    rapid: 'ラピッド',
+    classical: 'クラシカル',
+    correspondence: '通信対局',
+    puzzle: '戦術問題',
+    versus: '相手：{nom}',
     loading: '読み込み中…',
     error: 'エラー',
     retry: 'もう一度',

@@ -17,6 +17,7 @@ export const tr: Traduction = {
   },
 
   nav: {
+    restOfSection: '{rubrique} bölümünün devamı',
     home: 'Ana sayfa',
     play: 'Oyna',
     career: 'Kariyer',
@@ -27,6 +28,11 @@ export const tr: Traduction = {
     analysis: 'Analiz',
     vision: 'Tahta görüşü',
     glossary: 'Sözlük',
+    famRegles: 'Kurallar',
+    famPieces: 'Taşlar ve materyal',
+    famPhases: 'Oyunun evreleri',
+    famEvaluation: 'Değerlendirme ve oyun',
+    famMotifs: 'Taktik motifler',
     leaderboard: 'Sıralama',
     friends: 'Arkadaşlar',
     editor: 'Düzenleyici',
@@ -36,7 +42,6 @@ export const tr: Traduction = {
     signUp: 'Hesap oluştur',
     signOut: 'Çıkış yap',
     menu: 'Menü',
-
     community: 'Topluluk',
     tools: 'Araçlar',
     more: 'Daha fazla',
@@ -44,8 +49,10 @@ export const tr: Traduction = {
     account: 'Hesap',
     about: 'Hakkında',
     credits: 'Katkılar ve lisanslar',
+    installDesktop: 'Bilgisayara yükle',
+    privacy: 'Gizlilik',
     admin: 'Yönetim',
-
+    updatesAvailable: '{n} güncelleme var',
     vsComputer: 'Bilgisayara karşı',
     vsFriend: 'Birine karşı',
     localGame: 'Bu ekranda iki kişi',
@@ -64,7 +71,6 @@ export const tr: Traduction = {
     eloCalculator: 'Elo hesaplayıcı',
     draw: 'Kura',
     arbiter: 'Hakemlik notları',
-
     vsComputerHint: '20 seviye, 7 karakter',
     vsFriendHint: 'bir bağlantı ya da hamle başına günler',
     localGameHint: 'iki kişi, tek cihaz',
@@ -73,11 +79,11 @@ export const tr: Traduction = {
     drawHint: 'renkler, eşleşmeler, sıra',
     arbiterHint: 'tartışılan kurallar, tek sayfada',
     correspondenceHint: 'sıranın sende olduğu oyunlar',
-    watchHint: 'devam eden oyunlar',
     tournamentsHint: 'arena: istediğin zaman gelir, istediğin zaman gidersin',
     leaderboardHint: 'burada kim oynuyor ve ne seviyede',
     friendsHint: 'listen ve gelen meydan okumalar',
     statsHint: 'oyunlarının oyununa dair söyledikleri',
+    watchHint: 'devam eden oyunlar',
     lessonsHint: '{n} ders, sıfırdan repertuvara',
     palierHint: 'senin seviyende sana puan kaybettiren şeyler',
     principesHint: 'her hamleden önceki hatırlatma ve ilkeler',
@@ -91,9 +97,19 @@ export const tr: Traduction = {
     analyseGameHint: 'hamle hamle, gerekçeleriyle',
     studiesHint: 'notlandırdığın konumlar',
     editorHint: 'bir konum kur',
+    levelTest: 'Seviye testi',
+    levelTestHint: 'nerede olduğunu öğrenmek için altı dakika',
+    progress: 'Geliş',
+    listen: 'Programı dinle',
+    listenHint: 'sesli okunan dersler',
+    groupLearn: 'Öğren',
+    groupTrain: 'Çalış',
+    groupReference: 'Başvuru',
   },
 
   home: {
+    statsLevels: 'rakip seviyesi, {min} ile {max} Elo arası',
+    statsTablebase: 'taş: kusursuz çözülmüş oyun sonları',
     heroTitle: 'Satranç, nihayet açıklanmış hâliyle.',
     heroSubtitle:
       'Sadece hangi hamlenin oynanacağını değil, **neden** oynanacağını da söyleyen bir motor. Sana eşlik eden bir ses. Ve sonsuza dek sıfır ücret.',
@@ -118,9 +134,30 @@ export const tr: Traduction = {
       freeBody:
         'Ücretli özellik yok, izleyici yok, satılan veri yok. Kod AGPL lisanslı: istersen kendi sunucunda çalıştır.',
     },
+    badge: '%100 ücretsiz · açık kaynak · reklamsız',
+    heroTitleTop: 'Satranç,',
+    heroTitleBottom: 'nihayet açıklandı.',
+    noSignup: 'Oynamak ya da öğrenmek için kayıt gerekmez.',
+    accountBefore: 'Bir hesap —',
+    accountLink: 'ücretsiz, bir kullanıcı adı ve bir parola',
+    accountAfter: '— günün görevini, serini, her tempo için puanını ve oyun geçmişini ekler.',
+    goFurther: 'Daha ileri git',
     statsGames: 'oynanan oyun',
     statsPuzzles: 'mevcut problem',
     statsOpenings: 'kayıtlı açılış',
+    startTitle: 'Nereden başlamalı?',
+    discoverTitle: 'Satrancı yeni keşfediyorum',
+    discoverHint: 'İlk ders · {lecon} · {minutes} dk',
+    knowTitle: 'Oynamayı zaten biliyorum',
+    knowHint: 'Seviye testi · {n} konum',
+    playTitle: 'Sadece oynamak istiyorum',
+    playHint: 'Bilgisayara karşı · {n} seviye · hesapsız',
+    catalogTitle: 'Yıllarca gelişmeye yetecek kadar',
+    dailyNeedsAccount: 'Ücretsiz hesap gerekir — gün serini o tutar',
+  },
+
+  credits: {
+    title: 'Katkılar ve lisanslar',
   },
 
   play: {
@@ -134,18 +171,173 @@ export const tr: Traduction = {
     watchGame: 'Bir oyun izle',
     watchBlurb: 'Başkalarının başladığı oyunları canlı takip et, hamle hamle.',
     correspondence: 'Yazışmalı',
+    correspondenceShort: 'vaktin oldukça bir hamle, günlere yayılmış',
     correspondenceBlurb:
       'Ne zaman uygunsa bir hamle, günler boyunca. Kimse ekran başında beklemez.',
     arena: 'Arena',
     arenaBlurb:
       'İstediğin zaman girip çıktığın, her oyun bitiminde yeniden eşleştirildiğin bir turnuva.',
+    lobbyIntro:
+      'Kendi temponda çalışmak için makineye karşı, keyif için bir arkadaşa karşı ya da aynı ekranda iki kişi.',
+    vsComputerDetail: '20 seviye · 7 karakter · 100 ile 3200 Elo arası',
+    vsFriendDetail: 'Hamle başına 15 saniyeden 14 güne · bir bağlantı ya da bir arkadaş',
+    correspondenceDetail: 'Vaktin oldukça bir hamle · hamle başına 1–14 gün',
+    localDetail: 'İstersen tahta her hamlede döner',
+    arenaDetail: 'İstediğin zaman gel, istediğin zaman git',
+    watchDetail: 'Süren oyunlar, hamle hamle',
+    opponentsTitle: 'Yapay rakiplerin',
+    opponentsHint: 'Her biri gerçekten farklı oynar: hamle seçerken sevdiği şeye yönelir.',
+    allPortraits: 'Tüm portreler',
     white: 'beyaz',
     black: 'siyah',
     timeControl: 'Süre',
     start: 'Oyuna başla',
   },
 
+  computer: {
+    back: 'Mod seçimine dön',
+    intro: '{n} seviye, {p} karakter. Kendinden biraz güçlü bir rakip seç.',
+    badFen: 'Bu konum oynanamaz.',
+    resume: 'Süren bir oyunun var',
+    resumeDetail: 'Rakip {moteur}, seviye {niveau} · {couleur} · {coups} yarım hamle, {depuis}.',
+    forget: 'Unut',
+    step1: 'Kiminle oynuyorsun?',
+    opponentGroup: 'Rakip',
+    noneBeaten: 'Henüz yenilen seviye yok. İlkiyle başla — o da seninle birlikte öğreniyor.',
+    bestBeaten: 'Yenilen en yüksek seviye:',
+    winsOf: '{parties} oyunda {victoires} galibiyet.',
+    oneWinOf: '{parties} oyunda {victoires} galibiyet.',
+    nextToBeat: 'Sıradaki rakiple oyna: seviye {niveau}',
+    playStyle: 'Oyun tarzı',
+    styleHuman: 'İnsan (Maia)',
+    styleHumanHint: 'Milyonlarca gerçek oyunla eğitilmiş bir ağ',
+    styleEngine: 'Motor (Stockfish)',
+    styleEngineHint: 'Dünyanın en güçlüsü, seçtiğin seviyeye indirilmiş',
+    step2: 'Rengin ve tempo',
+    yourColour: 'Rengin',
+    colour: 'Renk',
+    whiteStarts: 'Beyaz başlar. Öğrenmek için değiştirerek oyna.',
+    randomColour: 'Rastgele renk',
+    step3: 'Oyun sırasında',
+    ratedNeedsAccount: 'Hesap gerekir: puan orada tutulur.',
+    ratedHint:
+      'Sonuç bu tempodaki puanını günceller. Karşılığında: geri alma yok, ipucu yok, yorum yok.',
+    commentaryEach: 'Her hamleyi yorumla',
+    commentaryRated: 'Puanlı oyunda kullanılamaz: yorum en iyi hamleyi gösterir.',
+    commentaryHint:
+      'Hamlenin değeri, en iyi seçenekler ve nedenleri, sesli okunur. Başlangıç için önerilir.',
+    commentaryOpponent: 'Rakibi de yorumla',
+    commentaryOpponentHint: 'İki kat yorum. Oynamaktan çok bir oyunu incelemek için.',
+    summaryRated: 'puanlı oyun',
+    summaryCoach: 'koç açık',
+    summaryPlain: 'yorumsuz',
+    engineLoading: 'Motor yükleniyor…',
+    thinking: 'düşünüyor…',
+    engineLevel: 'Seviye {niveau}',
+    backToGame: 'Oyuna dön',
+    continuePlays: 'Devam — sıra {adversaire}',
+    reviewingGame: 'Oyunu yeniden izliyorsun. Hiçbir şey silinmez.',
+    reviewingMove: 'Oyunu yeniden izliyorsun — hamle {coup}. Hiçbir şey silinmez.',
+    shouldHavePlayed:
+      '{joue} yerine {conseille} oynanmalıydı — mavi ok o hamleyi önceki konumda gösterir, şimdi oynanacak bir hamle değildir.',
+    enginePreferred:
+      'Hamlen iyi. Motor az farkla {conseille} hamlesini yeğliyordu — mavi ok onu önceki konumda gösterir, şimdi oynanacak bir hamle değildir.',
+    gameOptions: 'Oyun seçenekleri',
+    yourMove: 'Senin hamlen',
+    advisedMove: 'Önerilen hamle (no. {rang})',
+    evaluation: 'Değerlendirme: {score}.',
+    hintFailed: 'Şu anda ipucu hesaplanamıyor.',
+    hintTitle: 'Motora en iyi hamleyi sor',
+    undoTitle: 'Son hamleni ve bilgisayarın yanıtını geri alır',
+    undoAria: 'Son hamleni geri al',
+    backToChapter: '{n}. bölüme dön',
+    backToTournament: 'Turnuvaya dön',
+    otherSession: 'Başka bir çalışma',
+    tcUnlimited: 'Sınırsız',
+    opponentStrength: '≈ {elo} Elo · seviye {n}/{total}',
+    ladderLabel: 'Rakibin seviyesini seç, 1 ile {n} arası',
+    ladderCard: 'Seviye {n}, {nom}, yaklaşık {elo} Elo',
+    ladderLevel: 'Seviye {n}',
+    ladderBeaten: 'yenildi',
+    ladderTier: '“{palier}” basamağı. Seviyeni bilmiyor musun?',
+    ladderTest: 'Seviye testi söyler',
+    leaveTitle: 'Süren oyundan çıkılsın mı?',
+    leaveHint: 'Yeni bir oyun başlatmak için ayarlara dönersin.',
+    leaveAction: 'Oyundan çık',
+  },
+
+  live: {
+    hintFailed: 'Şu anda ipucu hesaplanamıyor.',
+  },
+
+  appariement: {
+    back: 'Geri',
+    cancel: 'Vazgeç',
+  },
+
+  friendGame: {
+    timeControl: 'Süre',
+    yourColour: 'Rengin',
+    colourRandom: 'Rastgele',
+    colourWhite: 'Beyaz',
+    colourBlack: 'Siyah',
+    copyFailed: 'Kopyalanamadı',
+  },
+
+  next: {
+    dailyWorth: 'Seviyendeki herkes için aynı; günün {total} puanının {xp} puanı ondan gelir. ',
+    careerChapter: 'Kariyer · bölüm {n}',
+    someoneWaits: 'Biri seni bekliyor',
+    yourTurnAgainst: 'Hamle sırası sende, rakip: {adversaire}',
+    opponentOnline: 'Çevrimiçi, tahtanın başında.',
+    opponentOffline: 'Bağlantısı koptu ama oyun hâlâ geçerli.',
+    playMyMove: 'Hamlemi yap',
+    gamesWaiting: '{n} oyun hamleni bekliyor',
+    oneGameWaiting: 'Bir oyun hamleni bekliyor',
+    correspondenceDetail: 'Yazışmalıda istediğin zaman oynarsın — ama oynarsın.',
+    goThere: 'Oraya git',
+    gameInProgress: 'Süren oyun',
+    gameContinues: 'Oyunun sürüyor, rakip: {adversaire}',
+    gameWaitsOpponent: 'Oyunun bir rakip bekliyor',
+    thinking: 'Rakibin düşünüyor. Yerin korunuyor.',
+    nobodyOpened: 'Bağlantını henüz kimse açmadı.',
+    backToBoard: 'Tahtaya dön',
+    gameLeftOpen: 'Yarım kalan oyun',
+    computerLeftOpen: 'Bilgisayara karşı oyunun açık kaldı',
+    halfMovesPlayed: '{n} yarım hamle oynandı. Bıraktığın gibi seni bekliyor.',
+    oneHalfMovePlayed: '{n} yarım hamle oynandı. Bıraktığın gibi seni bekliyor.',
+    resume: 'Sürdür',
+    dailyChallenge: 'Günün görevi',
+    onePositionOnly: 'Gece yarısına kadar tek bir konum',
+    otherQuestsWait: 'Aşağıda {n} görev daha bekliyor.',
+    oneOtherQuestWaits: 'Aşağıda {n} görev daha bekliyor.',
+    lastQuest: 'Bugünkü son görevin bu.',
+    findTheMove: 'Hamleyi bul',
+    aDailyQuest: 'Bir günlük görev',
+    pointsOfDay: 'Bugün için {xp} / {total} puan.',
+    questsLeft: ' Gece yarısından önce {n} görev daha.',
+    lastQuestBefore: ' Gece yarısından önce son görev.',
+    careerResumes: 'Yolculuğun kaldığın yerden sürüyor.',
+    nothingUrgent: 'Acele yok',
+    allUpToDate: 'Her şey tamam',
+    allUpToDateDetail: 'Görev çözüldü, bekleyen oyun yok. Geriye oynamanın keyfi kaldı.',
+    playAGame: 'Bir oyun oyna',
+  },
+
+  myGames: {
+    vsComputer: 'Bilgisayara karşı',
+    vsSomeone: 'Birine karşı',
+  },
+
+  guided2: {
+    next: 'İleri',
+  },
+
   game: {
+    timeLeftOf: '{nom} için kalan süre',
+    writesToYou: '{nom} sana yazıyor',
+    unreadMessages: '{n} okunmamış mesaj',
+    unreadMessagesOne: '{n} okunmamış mesaj',
     yourTurn: 'Sıra sende',
     opponentTurn: 'Rakip düşünüyor…',
     thinking: 'Düşünüyor…',
@@ -179,6 +371,48 @@ export const tr: Traduction = {
     byFiftyMoves: 'elli hamle kuralıyla',
     byInsufficientMaterial: 'yetersiz materyal',
     ratingChange: 'Derece',
+    over: {
+      whiteWins: 'Beyaz kazandı',
+      blackWins: 'Siyah kazandı',
+      win: 'Kazandın!',
+      loss: 'Yenilgi',
+      draw: 'Berabere',
+      close: 'Kapat',
+      against: 'rakip: {adversaire}',
+      moveCount: '{n} hamle',
+      moveCountOne: '{n} hamle',
+      share: 'Paylaş',
+      shareWin: 'Satrançta kazandım, rakip: {adversaire} ({coups}). Sıra sende!',
+      shareLoss: '{adversaire} beni satrançta yendi ({coups}). Daha iyisini yapabilir misin?',
+      shareDraw: 'Berabere, rakip: {adversaire} ({coups}). Daha iyisini yapabilir misin?',
+      shareLocal: 'Bir satranç oyunu bitti ({coups}). Oynayalım mı?',
+      shareCopied: 'Sonuç kopyalandı',
+      shareCopiedHint: 'İstediğin yere yapıştır.',
+      shareFailed: 'Kopyalanamadı',
+      notRated: 'Puansız oyun:',
+      timeoutNoMate: 'süre bitti ama rakip artık mat edemezdi',
+      questTitle: 'Günlük görev',
+      questDone: '— tamam',
+      questAllDone: 'Tüm günlük görevler tamamlandı.',
+      questRemaining: 'Bugün {n} görevin kaldı.',
+      questRemainingPlural: 'Bugün {n} görevin kaldı.',
+      questTodo: 'Henüz değil: galibiyet gerekiyor. Bir oyun daha ve tamam.',
+      backToQuests: 'Günlük görevlere dön',
+      playAgain: 'Bir oyun daha oyna',
+      backToMenu: 'Menüye dön',
+    },
+    reasons: {
+      checkmate: 'şah mat',
+      stalemate: 'pat — şah tehdit altında değil ama oynanabilecek hamle yok',
+      resign: 'terk',
+      timeout: 'süre bitti',
+      draw: 'anlaşmayla',
+      insufficientMaterial: 'mat için yetersiz materyal',
+      threefold: 'üç kez konum tekrarı',
+      fiftyMoves: 'elli hamle kuralı',
+      aborted: 'oyun iptal edildi',
+      abandoned: 'oyun yarıda bırakıldı',
+    },
     view2D: '2B görünüm',
     view3D: '3B görünüm',
     switchView: 'Görünümü değiştir',
@@ -186,26 +420,31 @@ export const tr: Traduction = {
 
   analysis: {
     title: 'Analiz',
+    analyseAGame: 'Bir oyunu analiz et',
+    summary: 'Oyun değerlendirmesi',
+    accuracy: 'İsabet',
+    keyMoments: 'Kilit anlar',
     import: 'Bir oyun içe aktar',
     importPlaceholder: 'Buraya bir PGN, FEN ya da hamle listesi yapıştır…',
     analyse: 'Analizi başlat',
     analysing: 'Analiz ediliyor…',
     depth: 'Derinlik',
-    accuracy: 'İsabet',
     bestMove: 'En iyi hamle',
     yourMove: 'Senin hamlen',
     evaluation: 'Değerlendirme',
     evalBar: 'Değerlendirme çubuğu',
     whyBetter: 'Neden daha iyi',
     engineLines: 'Motor varyantları',
-    summary: 'Oyun değerlendirmesi',
-    keyMoments: 'Kilit anlar',
     openingPlayed: 'Oynanan açılış',
     estimatedLevel: 'Tahmini seviye',
     averageLoss: 'Ortalama kayıp',
     exportPgn: 'PGN olarak dışa aktar',
     speak: 'Sesli oku',
     stopSpeaking: 'Okumayı durdur',
+  },
+
+  commentary: {
+    resumeShort: 'Devam et',
   },
 
   quality: {
@@ -222,9 +461,15 @@ export const tr: Traduction = {
     miss: 'Kaçırılan fırsat',
   },
 
+  legend: {
+    played: 'Senin hamlen',
+    hint: 'İpucu',
+  },
+
   learn: {
     title: 'Öğren',
     subtitle: 'Rehberli dersler, kendi hızında, bir tahta ve bir sesle.',
+    ecouteTitle: 'Programı dinle',
     chapters: 'Bölümler',
     lessons: 'ders',
     minutes: 'dk',
@@ -247,6 +492,36 @@ export const tr: Traduction = {
     },
   },
 
+  train: {
+    puzzles: 'Problemler',
+    rush: 'Puzzle rush',
+    daily: 'Günün meydan okuması',
+    levelTest: 'Seviye testi',
+  },
+
+  progress: {
+    title: 'Geliş',
+    levelTest: 'Seviye testi',
+    lessons: 'Rehberli dersler',
+    career: 'Kariyer',
+    puzzles: 'Problemler',
+    daily: 'Günün meydan okuması',
+  },
+
+  level: {
+    title: 'Seviye testi',
+  },
+
+  elo: {
+    title: 'Elo hesaplayıcı',
+  },
+
+  listen: {
+    title: 'Programı dinle',
+    previousLesson: 'Önceki ders',
+    nextLesson: 'Sonraki ders',
+  },
+
   puzzles: {
     title: 'Problemler',
     subtitle: 'Altı milyon taktik konum, temaya ve seviyeye göre sıralanmış.',
@@ -266,7 +541,30 @@ export const tr: Traduction = {
     dailyPuzzle: 'Günün problemi',
   },
 
+  session: {
+    commentEachMove: 'Her hamleyi yorumla',
+  },
+
+  revoir: {
+    analyse: 'Bir oyunu analiz et',
+  },
+
+  rush: {
+    start: 'Başla',
+  },
+
+  correspondence: {
+    title: 'Yazışmalı',
+    newGame: 'Yeni oyun',
+  },
+
+  errors: {
+    playAGame: 'Bir oyun oyna',
+  },
+
   openings: {
+    movesCount: '{n} hamle',
+    movesCountOne: '{n} hamle',
     title: 'Açılışlar',
     subtitle: '3810 kayıtlı açılış, açıklamalı ve oynanabilir.',
     explorer: 'Gezgin',
@@ -278,7 +576,14 @@ export const tr: Traduction = {
     whiteWins: 'Beyaz',
     draws: 'Berabere',
     blackWins: 'Siyah',
+    bandBeginner: 'Başlangıç',
     masterGames: 'Usta oyunları',
+  },
+
+  friends: {
+    decline: 'Reddet',
+    timeControl: 'Süre',
+    play: 'Oyna',
   },
 
   profile: {
@@ -288,16 +593,36 @@ export const tr: Traduction = {
     gamesPlayed: 'oyun',
     winRate: 'Galibiyet',
     bestWin: 'En iyi galibiyet',
-    recentGames: 'Son oyunlar',
     statistics: 'İstatistikler',
     ratingHistory: 'Derece geçmişi',
     strengths: 'Güçlü yanlar',
     weaknesses: 'Geliştirilecekler',
+    recentGames: 'Son oyunlar',
+    signOut: 'Çıkış yap',
+    emailConfirm: 'Onayla',
     memberSince: 'Üyelik başlangıcı',
+  },
+
+  stats: {
+    endings: {
+      checkmate: 'Şah mat',
+    },
+  },
+
+  notifications: {
+    channelFriends: 'Arkadaşlar',
+    channelCorrespondence: 'Yazışmalı',
+    channelDailyChallenge: 'Günün meydan okuması',
+    dailyChallenge: 'Günün meydan okuması',
   },
 
   settings: {
     title: 'Tercihler',
+    tabs: {
+      apparence: 'Görünüm',
+      echiquier: 'Tahta',
+      son: 'Ses',
+    },
     appearance: 'Görünüm',
     theme: 'Tema',
     themes: {
@@ -305,27 +630,39 @@ export const tr: Traduction = {
       clair: 'Açık',
     },
     board: 'Tahta',
-    pieceSet: 'Taş takımı',
     boardTexture: 'Tahta deseni',
+    pieceSet: 'Taş takımı',
     defaultView: 'Varsayılan görünüm',
+    white: 'beyaz',
+    black: 'siyah',
     coordinates: 'Koordinatları göster',
-    lastMoveHighlight: 'Son hamleyi vurgula',
     legalMoveHints: 'Kurallı hamleleri göster',
+    lastMoveHighlight: 'Son hamleyi vurgula',
+    premove: 'Ön hamlelere izin ver',
     animationSpeed: 'Animasyon hızı',
     effects: 'Görsel efektler',
     effectsHigh: 'Gösterişli',
     effectsLow: 'Performans',
     sound: 'Ses',
     soundEffects: 'Ses efektleri',
-    volume: 'Ses düzeyi',
     voiceEnabled: 'Sesli yorum',
+    volume: 'Ses düzeyi',
     voiceSelect: 'Ses',
     voiceRate: 'Konuşma hızı',
     voicePitch: 'Ses tonu',
     testVoice: 'Sesi dene',
     language: 'Dil',
     account: 'Hesap',
-    premove: 'Ön hamlelere izin ver',
+  },
+
+  homeIn: {
+    start: 'Başla',
+    analyseAGame: 'Bir oyunu analiz et',
+  },
+
+  chemin: {
+    daily: 'Günün meydan okuması',
+    streak: 'Seri',
   },
 
   auth: {
@@ -343,6 +680,8 @@ export const tr: Traduction = {
     emailOptional: 'isteğe bağlı — yalnızca parolanı kurtarmak için kullanılır',
     usernameHint: '3 ila 20 karakter: harf, rakam, tire ve alt çizgi.',
     passwordHint: 'En az 8 karakter.',
+    play: 'Oyna',
+    language: 'Dil',
     errors: {
       usernameTaken: 'Bu kullanıcı adı alınmış.',
       invalidCredentials: 'Kullanıcı adı ya da parola hatalı.',
@@ -351,9 +690,185 @@ export const tr: Traduction = {
       emailTaken: 'Bu adres zaten kullanılıyor.',
       generic: 'Bir şeyler ters gitti. Tekrar dene.',
     },
+    google: {
+      chooseSubmit: 'Hesabımı oluştur',
+    },
+  },
+
+  lesson: {
+    previous: 'Önceki',
+    nextLesson: 'Sonraki ders',
+    trapResume: 'Devam et',
+  },
+
+  lessonExtra: {
+    showMe: 'Bana göster',
+  },
+
+  draw: {
+    title: 'Kura',
+    white: 'Beyaz',
+    black: 'Siyah',
+  },
+
+  studies: {
+    share: 'Paylaş',
+  },
+
+  tools: {
+    drawTitle: 'Kura',
+    arbiterTitle: 'Hakemlik notları',
+  },
+
+  community: {
+    title: 'Topluluk',
+  },
+
+  misc: {
+    readMore: 'Devamını oku',
+    dailyQuest: 'Günlük görev',
+    yourTurn: 'Sıra sende',
+    stopReading: 'Okumayı durdur',
+  },
+
+  quests: {
+    left: 'Bugün {n} görevin kaldı.',
+    leftOne: 'Bugün {n} görevin kaldı.',
+    dailyAction: 'Hamleyi bul',
+    play: 'Bir oyun oyna',
+  },
+
+  last: {
+    readMore: 'Devamını oku',
+    board: 'Tahta',
+    gameInProgress: 'Süren oyun',
+  },
+
+  api: {
+    passwordTooShort: 'Parola çok kısa (en az 8 karakter).',
+  },
+
+  qualites: {
+    brilliant: {
+      label: 'Parlak',
+    },
+    great: {
+      label: 'Tek hamle',
+    },
+    best: {
+      label: 'En iyi hamle',
+    },
+    excellent: {
+      label: 'Mükemmel',
+    },
+    inaccuracy: {
+      label: 'Küçük yanlış',
+    },
+    mistake: {
+      label: 'Hata',
+    },
+    blunder: {
+      label: 'Büyük hata',
+    },
+    miss: {
+      label: 'Kaçırılan fırsat',
+    },
+  },
+
+  niveaux: {
+    debutant: 'Başlangıç',
+    confirme: 'İleri',
+  },
+
+  arbitrage: {
+    paceRapid: 'Hızlı',
+    paceBlitz: 'Yıldırım',
+  },
+
+  meta: {
+    installDesktop: 'Bilgisayara yükle',
+    about: 'Hakkında',
+    admin: 'Yönetim',
+    friends: 'Arkadaşlar',
+    analysis: 'Bir oyunu analiz et',
+    learn: 'Öğren',
+    levelTest: 'Seviye testi',
+    career: 'Kariyer',
+    leaderboard: 'Sıralama',
+    community: 'Topluluk',
+    signIn: 'Giriş',
+    correspondence: 'Yazışmalı',
+    credits: 'Katkılar ve lisanslar',
+    studies: 'Etütler',
+    endgames: 'Oyun sonları',
+    glossary: 'Sözlük',
+    play: 'Oyna',
+    computer: 'Bilgisayara karşı',
+    computerDesc: 'Yirmi beş seviye: ilk hamleden büyükustaya.',
+    watch: 'Bir oyun izle',
+    elo: 'Elo hesaplayıcı',
+    tools: 'Araçlar',
+    draw: 'Kura',
+    openings: 'Açılışlar',
+    more: 'Daha fazla',
+    settings: 'Tercihler',
+    puzzles: 'Problemler',
+    rush: 'Puzzle rush',
+    stats: 'İstatistikler',
+    tournaments: 'Turnuvalar',
+    vision: 'Tahta görüşü',
+  },
+
+  crash: {
+    retry: 'Tekrar dene',
+  },
+
+  bits: {
+    analyse: 'Analiz',
+  },
+
+  rest: {
+    doorAnalyse: 'Bir oyunu analiz et',
+    community: 'Topluluk',
+    levelBeginner: 'Başlangıç',
+    levelIntermediate: 'Orta',
+    levelAdvanced: 'İleri',
+    white: 'Beyaz',
+    black: 'Siyah',
+  },
+
+  admin: {
+    title: 'Yönetim',
+    tabTools: 'Araçlar',
+    modeComputer: 'Bilgisayara karşı',
+    modeCorrespondence: 'Yazışmalı',
+    paceRapid: 'Hızlı',
+    paceClassical: 'Klasik',
+    puzzles: 'Problemler',
+    statusCheckmate: 'Şah mat',
+    password: 'Parola',
+    white: 'Beyaz',
+    black: 'Siyah',
+  },
+
+  parts: {
+    checkmate: 'Şah mat',
   },
 
   common: {
+    readMore: 'Devamını oku',
+    moveNumber: 'Hamle {n}',
+    moveNumberLower: 'hamle {n}',
+    by: 'yazan: {nom}',
+    white: 'Beyaz',
+    black: 'Siyah',
+    bullet: 'Bullet',
+    blitz: 'Yıldırım',
+    rapid: 'Hızlı',
+    classical: 'Klasik',
+    correspondence: 'Yazışmalı',
+    puzzle: 'Problemler',
+    versus: 'rakip: {nom}',
     loading: 'Yükleniyor…',
     error: 'Hata',
     retry: 'Tekrar dene',
