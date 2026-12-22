@@ -133,7 +133,7 @@ function Bienvenue({ reprendre }: { reprendre: boolean }) {
   const t = useT()
   return (
     <div
-      className={`${PLEIN} mx-auto grid w-full max-w-[1080px] content-center justify-items-center gap-7 px-5 py-6 lg:grid-cols-[auto_minmax(0,480px)] lg:justify-center lg:gap-x-20 paysage:grid-cols-[auto_minmax(0,1fr)] paysage:gap-x-8 paysage:py-3`}
+      className={`${PLEIN} mx-auto grid w-full max-w-[1080px] content-center justify-items-center gap-7 px-5 py-4 lg:grid-cols-[auto_minmax(0,480px)] lg:justify-center lg:gap-x-20 paysage:grid-cols-[auto_minmax(0,1fr)] paysage:gap-x-8 paysage:py-3`}
     >
       {/* Le logo, entier, sur sa nuit : dans le thème clair aussi, c'est son
           fond, et le verre ne se lit que là. */}

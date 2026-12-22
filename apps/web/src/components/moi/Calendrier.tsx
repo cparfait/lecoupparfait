@@ -78,7 +78,7 @@ export function Calendrier() {
               title={entree ? date.format(new Date(`${entree.jour}T00:00:00Z`)) : undefined}
               className={clsx(
                 'grid aspect-square place-items-center',
-                aujourdhui && 'outline-3 -outline-offset-3 outline-[var(--case-encre)]',
+                aujourdhui && 'outline-3 -outline-offset-3 outline-accent',
               )}
               style={{ background: foncee ? 'var(--case-foncee)' : 'var(--case-claire)' }}
             >

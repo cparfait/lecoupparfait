@@ -9,23 +9,21 @@
    provoque aucun re-rendu React.
 
    Thèmes :
-     aurora    (défaut)  sombre — la nuit du logo, action jaune
-     clair               clair — papier blanc, encre de nuit, action violette
+     aurora    (défaut)  sombre — nuit profonde, action violette
+     clair               clair — blanc teinté de lavande et encre
 
    ── Une couleur, un rôle ──────────────────────────────────────────────────
-   `--accent` est la couleur de l'action : bouton primaire, lien, curseur.
-   Jaune sur la nuit, violet profond sur le papier. Elle ne teinte aucune
-   carte. Les cases (`--case-*`) sont le motif de l'application : elles ne
+   `--accent` (le violet) est la couleur de l'action : bouton primaire, lien,
+   curseur. Elle ne teinte aucune carte. Chaque rubrique a sa teinte
+   (`--rub-*`), posée sur la seule pastille d'icône. Les cases (`--case-*`) sont
+   le motif de l'application et reprennent le damier « Aurore » : elles ne
    servent qu'à dessiner des cases. Les couleurs de qualité des coups
    (`--q-*`) restent réservées à l'analyse et aux états.
    ═══════════════════════════════════════════════════════════════════════════ */
 
 /* ───────────────────────────────────────────────────────────────────────────
-   Les valeurs partent toutes du logo : Cavale, le cheval de verre violet sur
-   fond de nuit. La nuit donne le fond du thème sombre et l'encre du clair ; le
-   violet profond du verre porte l'action en clair ; et le jaune des cases, son
-   complémentaire, est ce qui le fait ressortir — c'est lui qui porte l'action
-   sur la nuit, où le violet s'éteignait (3,3:1).
+   Les couleurs sont celles que l'application a toujours eues : la refonte
+   change l'organisation et retire les effets, pas la palette.
 
    Tout est à plat : ni dégradé, ni halo, ni verre dépoli. Une surface se
    détache par sa couleur et son trait, pas par un effet. Les jetons qui
@@ -37,84 +35,80 @@
 [data-theme='aurora'] {
   color-scheme: dark;
 
-  --bg: #14112a;
-  --bg-deep: #0d0b1e;
-  --bg-elev: #1b1737;
+  --bg: #0e0f1f;
+  --bg-deep: #08091a;
+  --bg-elev: #181a30;
   /* Menus, barre du haut, barre du bas : un cran au-dessus de la page. */
-  --flottant: #1b1737;
+  --flottant: #24263e;
 
   /* Surfaces opaques : le contraste du texte posé dessus est une propriété du
      thème, pas un accident de superposition. */
-  --surface: #1f1b3d;
-  --surface-hover: #292450;
-  --surface-strong: #322c5e;
-  --border: #37315f;
-  --border-strong: #5c548c;
+  --surface: #1c1e33;
+  --surface-hover: #23253d;
+  --surface-strong: #2c2f4a;
+  --border: rgb(255 255 255 / 0.14);
+  --border-strong: rgb(255 255 255 / 0.26);
 
-  --text: #f5f3ff;
-  --text-muted: #beb8dc;
+  --text: #f2f1f8;
+  --text-muted: #b4b2c8;
   /* Du texte de 12 px : il tient 4,9:1 sur une carte. */
-  --text-faint: #9a93bf;
-  --text-inverse: #14112a;
+  --text-faint: #8c8aa3;
+  --text-inverse: #0b0b14;
 
   /* L'action. */
-  --accent: #f0c043;
-  --accent-soft: #f7d67d;
-  --accent-deep: #d9a520;
-  --accent-contrast: #17122e;
-  --accent-text: #f5cd5f;
-  --accent-2: #a892ff;
-  --accent-3: #ff8f73;
+  --accent: #7c5cff;
+  --accent-soft: #9b83ff;
+  --accent-deep: #5b3ce0;
+  --accent-contrast: #ffffff;
+  --accent-text: #b7a8ff;
+  --accent-2: #00e5a8;
+  --accent-3: #ff7a59;
 
   /* Le fond de nuit du logo : le même dans les deux thèmes. */
-  --nuit: #14112a;
-  /* Le violet du logo, quand il faut le nommer. */
-  --marque: #a892ff;
+  --nuit: #0e0f1f;
 
   /* Le rouge des actions destructrices, et l'encre qu'on pose dessus. */
   --danger-strong: #d9301f;
   --on-danger: #ffffff;
   --q-inaccuracy-text: #f7c631;
 
-  /* Les rubriques ne se distinguent plus par leur couleur : cinq teintes pour
-     cinq tiroirs, c'était une légende à apprendre. Une seule, celle du logo ;
-     la série du jour garde le jaune. */
-  --rub-jouer: var(--marque);
-  --rub-apprendre: var(--marque);
-  --rub-entrainer: #f0c043;
-  --rub-analyser: var(--marque);
-  --rub-communaute: var(--marque);
-  --rub-outils: var(--marque);
+  /* Une teinte par rubrique, sur la pastille d'icône seulement. */
+  --rub-jouer: #5b8def;
+  --rub-apprendre: #00e5a8;
+  --rub-entrainer: #ff7a59;
+  --rub-analyser: #22c4d8;
+  --rub-communaute: #ef5da8;
+  --rub-outils: #f2c14e;
 
   /* L'échiquier de la maison : les pages qui dessinent des cases hors d'un
      vrai plateau (la colonne du jour, le calendrier) prennent les mêmes. */
-  --case-claire: #fbe7a1;
-  --case-foncee: #e9b62e;
-  --case-encre: #17122e;
-  --case-dame: #5a2fd6;
-  --case-dame-encre: #ffffff;
+  --case-claire: #ded6ea;
+  --case-foncee: #655a86;
+  /* L'encre posée sur chacune : la sombre se perdait sur la case foncée. */
+  --case-encre: #14141c;
+  --case-encre-foncee: #ffffff;
 
-  --etoile: #7a4cff;
-  --etoile-coeur: #cdbfff;
-  --etoile-bord: #2d0f86;
+  --etoile: #ffc93c;
+  --etoile-coeur: #fff0b3;
+  --etoile-bord: #a85f00;
 
   --shadow-sm: none;
-  --shadow: 0 12px 32px -12px rgb(6 4 18 / 0.8);
-  --shadow-lg: 0 24px 64px -20px rgb(6 4 18 / 0.9);
+  --shadow: 0 8px 30px -8px rgb(0 0 0 / 0.7);
+  --shadow-lg: 0 30px 80px -20px rgb(0 0 0 / 0.85);
 
-  --sq-light: #fbe7a1;
-  --sq-dark: #e9b62e;
-  --piece-white: #ffffff;
-  --piece-white-edge: #17122e;
-  --piece-black: #17122e;
+  --sq-light: #e2dbee;
+  --sq-dark: #6e628f;
+  --piece-white: #fbfaff;
+  --piece-white-edge: #b9b4cc;
+  --piece-black: #1a1726;
   --piece-black-edge: #4a4463;
 
   /* Matériaux 3D */
   --mat-white: #f4f1fa;
   --mat-black: #232032;
-  --mat-board-light: #fbe7a1;
-  --mat-board-dark: #e9b62e;
-  --mat-metal: #7a4cff;
+  --mat-board-light: #e0d8ec;
+  --mat-board-dark: #61548a;
+  --mat-metal: #7c5cff;
   --env-intensity: 0.9;
 }
 
@@ -125,43 +119,55 @@
 [data-theme='clair'] {
   color-scheme: light;
 
-  --bg: #ffffff;
-  --bg-deep: #f4f2fb;
+  --bg: #f3f2f8;
+  --bg-deep: #e9e8f1;
   --bg-elev: #ffffff;
   --flottant: #ffffff;
   --surface: #ffffff;
-  --surface-hover: #f4f2fb;
-  --surface-strong: #ece9f7;
-  --border: #dad5ea;
-  --border-strong: #a9a1c6;
+  --surface-hover: #ffffff;
+  --surface-strong: #f1f1f5;
+  --border: rgb(16 16 24 / 0.13);
+  --border-strong: rgb(16 16 24 / 0.24);
 
-  --text: #17122e;
-  --text-muted: #524b70;
-  --text-faint: #69628a;
+  --text: #14141c;
+  --text-muted: #55556a;
+  --text-faint: #66667a;
   --text-inverse: #ffffff;
 
-  --accent: #3b12a3;
-  --accent-soft: #5a2fd6;
-  --accent-deep: #2b0a7d;
+  --accent: #5b3ce0;
+  --accent-soft: #7c5cff;
+  --accent-deep: #4429b8;
   --accent-contrast: #ffffff;
-  --accent-text: #3b12a3;
-  --accent-2: #5a2fd6;
-  --accent-3: #b8431f;
-
-  --marque: #4a1fc0;
+  --accent-text: var(--accent);
+  --accent-2: #00926e;
+  --accent-3: #d4562f;
 
   --danger-strong: #cf2b18;
   --on-danger: #ffffff;
   --q-inaccuracy-text: #7a5e05;
 
-  --rub-entrainer: #8a5c00;
+  --rub-entrainer: #d4562f;
 
-  --shadow: 0 12px 32px -14px rgb(23 18 46 / 0.28);
-  --shadow-lg: 0 24px 64px -24px rgb(23 18 46 / 0.36);
+  --shadow: 0 6px 24px -8px rgb(16 16 24 / 0.16);
+  --shadow-lg: 0 24px 60px -20px rgb(16 16 24 / 0.22);
 
   --mat-white: #fbfbfe;
   --mat-black: #2a2a40;
   --env-intensity: 1.1;
+  --rub-jouer: #2f6ad9;
+  --rub-apprendre: #00926e;
+  --rub-analyser: #0e8fa3;
+  --rub-communaute: #c73d86;
+  --rub-outils: #a8790a;
+  --sq-light: #eeeef4;
+  --sq-dark: #8e93b8;
+  --piece-white: #ffffff;
+  --piece-white-edge: #9a9ab0;
+  --piece-black: #24243a;
+  --piece-black-edge: #6a6a88;
+  --mat-board-light: #eeeef4;
+  --mat-board-dark: #8e93b8;
+  --mat-metal: #5b3ce0;
 }
 
 /* Commun aux deux thèmes : les formes, les polices, et les effets éteints. */

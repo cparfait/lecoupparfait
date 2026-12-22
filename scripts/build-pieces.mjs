@@ -3,8 +3,8 @@
  * Dessine le jeu de pièces de la maison.
  *
  * Les dix jeux récupérés chez Lichess sont faits pour des damiers gris ou
- * bruns, avec des dégradés et des traits fins. Sur les cases jaunes, et à
- * quarante pixels sur un téléphone, on ne distinguait plus le fou du pion.
+ * bruns, avec des dégradés et des traits fins. À quarante pixels sur un
+ * téléphone, on ne distinguait plus le fou du pion.
  * Celui-ci tient en six silhouettes pleines : une forme par pièce, un trait,
  * rien d'autre.
  *

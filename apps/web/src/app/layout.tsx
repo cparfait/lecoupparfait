@@ -107,8 +107,8 @@ export const viewport: Viewport = {
   // Le fond de page de chaque thème (`--bg`), pour que la barre d'état se
   // fonde dans la page. Le manifeste dit la même chose pour le thème sombre.
   themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#14112a' },
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0e0f1f' },
+    { media: '(prefers-color-scheme: light)', color: '#f3f2f8' },
   ],
   width: 'device-width',
   initialScale: 1,

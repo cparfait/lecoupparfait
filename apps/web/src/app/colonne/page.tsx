@@ -163,10 +163,10 @@ function Barre({ faites }: { faites: number }) {
             className={clsx(
               'rounded-[4px] transition-colors duration-300',
               i < faites
-                ? 'bg-[var(--case-foncee)]'
+                ? 'bg-accent'
                 : i === faites
-                  ? 'bg-surface-strong ring-2 ring-inset ring-[var(--case-foncee)]'
-                  : 'bg-surface-strong',
+                  ? 'bg-surface-strong ring-2 ring-inset ring-accent'
+                  : 'bg-surface-strong ring-1 ring-inset ring-line',
             )}
           />
         ))}

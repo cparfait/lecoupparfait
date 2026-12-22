@@ -107,21 +107,6 @@ export interface BoardSkin {
  * un jaune qui ressort sur du noyer disparaît sur du papier.
  */
 export const BOARD_SKINS: Record<BoardStyleId, BoardSkin> = {
-  // Le damier de la maison : le jaune, complémentaire du violet du logo.
-  soleil: {
-    light: '#fbe7a1',
-    dark: '#e9b62e',
-    frame: 'transparent',
-    coordLight: 'rgb(23 18 46 / 0.7)',
-    coordDark: 'rgb(23 18 46 / 0.75)',
-    // Pas de vert ici : sur du jaune, il virait à l'olive et se perdait. Le
-    // violet du logo est ce qui tranche le plus.
-    lastMove: 'rgba(188, 160, 255, 0.78)',
-    selected: 'rgba(122, 76, 255, 0.55)',
-    hint: 'rgba(23, 18, 46, 0.34)',
-    capture: 'rgba(207, 43, 24, 0.85)',
-    check: 'rgba(207, 43, 24, 0.9)',
-  },
   aurore: {
     light: '#ded6ea',
     dark: '#655a86',

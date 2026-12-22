@@ -7741,7 +7741,6 @@ export const en: Dictionary = {
     setPixelHint: 'A tribute to 8-bit chessboards.',
     setLetter: 'Letters',
     setLetterHint: 'Initials alone — maximum legibility.',
-    boardSoleil: 'Sun',
     boardAurore: 'Aurora',
     boardNoyer: 'Walnut',
     boardMarbre: 'Marble',

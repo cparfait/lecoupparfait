@@ -7818,7 +7818,6 @@ export const fr = {
     setPixelHint: 'Hommage aux échiquiers 8 bits.',
     setLetter: 'Lettres',
     setLetterHint: 'Initiales seules — lisibilité maximale.',
-    boardSoleil: 'Soleil',
     boardAurore: 'Aurore',
     boardNoyer: 'Noyer',
     boardMarbre: 'Marbre',

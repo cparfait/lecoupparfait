@@ -54,7 +54,7 @@ export function Colonne({ faites, className }: { faites: number; className?: str
                 surLePlateau
                   ? ({
                       background: foncee ? 'var(--case-foncee)' : 'var(--case-claire)',
-                      color: 'var(--case-encre)',
+                      color: foncee ? 'var(--case-encre-foncee)' : 'var(--case-encre)',
                     } as CSSProperties)
                   : undefined
               }
@@ -65,13 +65,13 @@ export function Colonne({ faites, className }: { faites: number; className?: str
               )}
             >
               {chemin && surLePlateau && (
-                <span className="absolute start-[7%] top-[4%] text-[clamp(.75rem,.6rem+.7vw,1.1rem)] font-semibold leading-none opacity-70">
+                <span className="absolute start-[7%] top-[4%] text-[clamp(.75rem,.6rem+.7vw,1.1rem)] font-semibold leading-none opacity-80">
                   {rangee}
                 </span>
               )}
               {/* Les cases déjà gravies gardent une trace du passage. */}
               {chemin && surLePlateau && rangee < faites && (
-                <span className="h-[16%] w-[16%] rounded-full bg-[var(--case-encre)]" />
+                <span className="h-[16%] w-[16%] rounded-full bg-current" />
               )}
               {arrivee && <Piece type="q" className="opacity-30" />}
               {ici && (

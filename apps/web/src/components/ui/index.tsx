@@ -42,7 +42,8 @@ type ButtonSize = 'sm' | 'md' | 'lg'
  */
 const VARIANTS: Record<ButtonVariant, string> = {
   primary: 'bouton-lumineux',
-  secondary: 'bg-surface-strong text-ink hover:bg-[var(--border)]',
+  // Le trait, parce qu'en clair la surface a presque la couleur de la page.
+  secondary: 'border border-line-strong bg-surface-strong text-ink hover:bg-surface-hover',
   outline: 'border-2 border-ink text-ink hover:bg-surface-hover',
   ghost: 'text-muted hover:text-ink hover:bg-surface-hover',
   // `--danger-strong` et non `--q-blunder` : le rouge du barème est fait pour
