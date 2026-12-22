@@ -239,6 +239,9 @@ export const sk: Traduction = {
     unratedTooFast: 'prebehla priveľmi rýchlo na to, aby sa hrala.',
     unratedTooShort: 'má menej ako desať polťahov.',
     unratedTooSoon: 'len jedna hodnotená partia za minútu.',
+    unratedOpponentMoves:
+      'prijaté ťahy nie sú tie, ktoré zahral server. Partia ostáva v tvojej histórii.',
+    ratedServerLost: 'Server prestal odpovedať. Partia pokračuje, ale nebude hodnotená.',
     unratedUnavailable: 'služba hodnotenia nebola dostupná. Partia je uložená.',
     unratedUnknown: 'server ju nezarátal.',
     tcUnlimited: 'Bez obmedzenia',

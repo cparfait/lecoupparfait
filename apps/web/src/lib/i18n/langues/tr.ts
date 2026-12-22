@@ -267,6 +267,8 @@ export const tr: Traduction = {
     unratedTooFast: 'gerçekten oynanmış olamayacak kadar hızlı geçti.',
     unratedTooShort: 'on yarım hamleden kısa.',
     unratedTooSoon: 'dakikada yalnızca bir puanlı parti.',
+    unratedOpponentMoves: 'alınan hamleler sunucunun oynadıkları değil. Oyun geçmişinde kalıyor.',
+    ratedServerLost: 'Sunucu yanıt vermiyor. Oyun sürüyor ama puana sayılmayacak.',
     unratedUnavailable: 'puan hizmeti kullanılamıyordu. Parti arşivlendi.',
     unratedUnknown: 'sunucu saymadı.',
     tcUnlimited: 'Sınırsız',

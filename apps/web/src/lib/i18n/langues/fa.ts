@@ -240,6 +240,9 @@ export const fa: Traduction = {
     unratedTooFast: 'تندتر از آن گذشت که واقعاً بازی شده باشد.',
     unratedTooShort: 'کمتر از ده نیم‌حرکت است.',
     unratedTooSoon: 'در هر دقیقه تنها یک بازی رتبه‌ای.',
+    unratedOpponentMoves:
+      'حرکت‌های رسیده همان‌هایی نیستند که سرور بازی کرد. بازی در تاریخچه‌ات می‌ماند.',
+    ratedServerLost: 'سرور دیگر پاسخ نمی‌دهد. بازی ادامه دارد، ولی رتبه‌ای نخواهد بود.',
     unratedUnavailable: 'سرویس امتیاز در دسترس نبود. بازی بایگانی شد.',
     unratedUnknown: 'سرور آن را حساب نکرد.',
     tcUnlimited: 'بدون محدودیت',

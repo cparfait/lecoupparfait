@@ -267,6 +267,8 @@ export const hi: Traduction = {
     unratedTooFast: 'इतनी जल्दी पूरी हुई कि सचमुच खेली नहीं गई होगी।',
     unratedTooShort: 'दस अर्ध-चालों से कम है।',
     unratedTooSoon: 'प्रति मिनट केवल एक रेटेड बाज़ी।',
+    unratedOpponentMoves: 'मिली हुई चालें वे नहीं जो सर्वर ने चलीं। बाज़ी आपके इतिहास में रहेगी।',
+    ratedServerLost: 'सर्वर अब उत्तर नहीं दे रहा। बाज़ी जारी है, पर रेटेड नहीं होगी।',
     unratedUnavailable: 'रेटिंग सेवा उपलब्ध नहीं थी। बाज़ी सहेज ली गई है।',
     unratedUnknown: 'सर्वर ने इसे नहीं गिना।',
     tcUnlimited: 'असीमित',

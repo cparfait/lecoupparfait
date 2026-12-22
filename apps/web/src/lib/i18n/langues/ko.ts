@@ -238,6 +238,9 @@ export const ko: Traduction = {
     unratedTooFast: '실제로 두었다고 보기에는 너무 빨랐습니다.',
     unratedTooShort: '반수로 열 수가 안 됩니다.',
     unratedTooSoon: '레이팅 대국은 1분에 한 판만 가능합니다.',
+    unratedOpponentMoves: '받은 수가 서버가 둔 수와 다릅니다. 대국은 기록에 남습니다.',
+    ratedServerLost:
+      '서버가 더 이상 응답하지 않습니다. 대국은 계속되지만 레이팅에 반영되지 않습니다.',
     unratedUnavailable: '레이팅 서비스를 쓸 수 없었습니다. 대국은 저장되었습니다.',
     unratedUnknown: '서버가 반영하지 않았습니다.',
     tcUnlimited: '무제한',

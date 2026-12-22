@@ -272,6 +272,10 @@ export const pl: Traduction = {
     unratedTooFast: 'trwała zbyt krótko, by ją naprawdę rozegrać.',
     unratedTooShort: 'ma mniej niż dziesięć półruchów.',
     unratedTooSoon: 'tylko jedna partia rankingowa na minutę.',
+    unratedOpponentMoves:
+      'otrzymane ruchy nie są tymi, które zagrał serwer. Partia zostaje w twojej historii.',
+    ratedServerLost:
+      'Serwer przestał odpowiadać. Partia trwa dalej, ale nie będzie liczona do rankingu.',
     unratedUnavailable: 'usługa rankingu była niedostępna. Partia jest zapisana.',
     unratedUnknown: 'serwer jej nie zaliczył.',
     tcUnlimited: 'Bez limitu',

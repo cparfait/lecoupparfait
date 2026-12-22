@@ -242,6 +242,9 @@ export const lt: Traduction = {
     unratedTooFast: 'ji praėjo per greitai, kad būtų sužaista.',
     unratedTooShort: 'joje mažiau nei dešimt pusėjimių.',
     unratedTooSoon: 'tik viena reitinginė partija per minutę.',
+    unratedOpponentMoves:
+      'gauti ėjimai nėra tie, kuriuos sužaidė serveris. Partija lieka tavo istorijoje.',
+    ratedServerLost: 'Serveris nebeatsako. Partija tęsiasi, bet nebus reitinginė.',
     unratedUnavailable: 'reitingo paslauga buvo nepasiekiama. Partija išsaugota.',
     unratedUnknown: 'serveris jos neįskaitė.',
     tcUnlimited: 'Be apribojimo',

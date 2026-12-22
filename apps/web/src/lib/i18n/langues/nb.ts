@@ -244,6 +244,9 @@ export const nb: Traduction = {
     unratedTooFast: 'det gikk for fort til å ha blitt spilt.',
     unratedTooShort: 'det har under ti halvtrekk.',
     unratedTooSoon: 'bare ett ratet parti i minuttet.',
+    unratedOpponentMoves:
+      'de mottatte trekkene er ikke dem serveren spilte. Partiet blir liggende i historikken din.',
+    ratedServerLost: 'Serveren svarer ikke lenger. Partiet fortsetter, men blir ikke ratet.',
     unratedUnavailable: 'ratingtjenesten var ikke tilgjengelig. Partiet er lagret.',
     unratedUnknown: 'serveren telte det ikke.',
     tcUnlimited: 'Uten grense',

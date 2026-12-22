@@ -265,6 +265,8 @@ export const zh: Traduction = {
     unratedTooFast: '进行得太快，不像真正下过。',
     unratedTooShort: '不足十个半回合。',
     unratedTooSoon: '每分钟只能有一局计分对局。',
+    unratedOpponentMoves: '收到的着法不是服务器下的着法。对局仍保留在你的历史记录中。',
+    ratedServerLost: '服务器已停止响应。对局继续，但不会计分。',
     unratedUnavailable: '等级分服务当时不可用。对局已存档。',
     unratedUnknown: '服务器没有计入。',
     tcUnlimited: '不限时',

@@ -244,6 +244,9 @@ export const da: Traduction = {
     unratedTooFast: 'det gik for hurtigt til at være spillet.',
     unratedTooShort: 'det har under ti halvtræk.',
     unratedTooSoon: 'kun ét ratet parti i minuttet.',
+    unratedOpponentMoves:
+      'de modtagne træk er ikke dem, serveren spillede. Partiet bliver i din historik.',
+    ratedServerLost: 'Serveren svarer ikke længere. Partiet fortsætter, men bliver ikke ratet.',
     unratedUnavailable: 'ratingtjenesten var ikke tilgængelig. Partiet er gemt.',
     unratedUnknown: 'serveren talte det ikke med.',
     tcUnlimited: 'Uden grænse',

@@ -267,6 +267,8 @@ export const ar: Traduction = {
     unratedTooFast: 'مرّت أسرع من أن تكون قد لُعبت فعلًا.',
     unratedTooShort: 'أقل من عشر أنصاف نقلات.',
     unratedTooSoon: 'مباراة مقيّمة واحدة فقط في الدقيقة.',
+    unratedOpponentMoves: 'النقلات المستلمة ليست التي لعبها الخادم. تبقى المباراة في سجلك.',
+    ratedServerLost: 'توقف الخادم عن الاستجابة. تستمر المباراة لكنها لن تُقيَّم.',
     unratedUnavailable: 'كانت خدمة التقييم غير متاحة. المباراة محفوظة.',
     unratedUnknown: 'لم يحتسبها الخادم.',
     tcUnlimited: 'بلا حد',

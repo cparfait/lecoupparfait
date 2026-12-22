@@ -277,6 +277,9 @@ export const ro: Traduction = {
     unratedTooFast: 'a fost prea rapidă ca să fi fost jucată.',
     unratedTooShort: 'are sub zece semimutări.',
     unratedTooSoon: 'doar o partidă cu Elo pe minut.',
+    unratedOpponentMoves:
+      'mutările primite nu sunt cele jucate de server. Partida rămâne în istoricul tău.',
+    ratedServerLost: 'Serverul nu mai răspunde. Partida continuă, dar nu va conta la clasament.',
     unratedUnavailable: 'serviciul de Elo nu era disponibil. Partida e arhivată.',
     unratedUnknown: 'serverul nu a socotit-o.',
     tcUnlimited: 'Fără limită',

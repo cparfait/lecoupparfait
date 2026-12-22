@@ -235,6 +235,8 @@ export const he: Traduction = {
     unratedTooFast: 'הוא היה מהיר מכדי שישוחק באמת.',
     unratedTooShort: 'יש בו פחות מעשרה חצאי מסעים.',
     unratedTooSoon: 'רק משחק מדורג אחד בדקה.',
+    unratedOpponentMoves: 'המסעים שהתקבלו אינם אלה שהשרת שיחק. המשחק נשאר בהיסטוריה שלך.',
+    ratedServerLost: 'השרת הפסיק להגיב. המשחק ממשיך, אבל לא יהיה מדורג.',
     unratedUnavailable: 'שירות הדירוג לא היה זמין. המשחק נשמר.',
     unratedUnknown: 'השרת לא ספר אותו.',
     tcUnlimited: 'ללא הגבלה',

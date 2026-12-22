@@ -242,6 +242,9 @@ export const hr: Traduction = {
     unratedTooFast: 'prošla je prebrzo da bi bila odigrana.',
     unratedTooShort: 'ima manje od deset polupoteza.',
     unratedTooSoon: 'samo jedna rejting partija u minuti.',
+    unratedOpponentMoves:
+      'primljeni potezi nisu oni koje je poslužitelj odigrao. Partija ostaje u tvojoj povijesti.',
+    ratedServerLost: 'Poslužitelj više ne odgovara. Partija se nastavlja, ali neće biti rejting.',
     unratedUnavailable: 'služba rejtinga nije bila dostupna. Partija je spremljena.',
     unratedUnknown: 'poslužitelj je nije uračunao.',
     tcUnlimited: 'Bez ograničenja',

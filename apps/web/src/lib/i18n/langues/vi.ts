@@ -243,6 +243,9 @@ export const vi: Traduction = {
     unratedTooFast: 'ván diễn ra quá nhanh để là ván chơi thật.',
     unratedTooShort: 'ván chưa đủ mười nửa nước.',
     unratedTooSoon: 'mỗi phút chỉ một ván tính điểm.',
+    unratedOpponentMoves:
+      'các nước nhận được không phải nước máy chủ đã đi. Ván cờ vẫn nằm trong lịch sử của bạn.',
+    ratedServerLost: 'Máy chủ không còn trả lời. Ván cờ vẫn tiếp tục nhưng sẽ không tính điểm.',
     unratedUnavailable: 'dịch vụ tính điểm không khả dụng. Ván cờ đã được lưu.',
     unratedUnknown: 'máy chủ không tính ván này.',
     tcUnlimited: 'Không giới hạn',

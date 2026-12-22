@@ -243,6 +243,9 @@ export const lv: Traduction = {
     unratedTooFast: 'tā bija pārāk ātra, lai būtu izspēlēta.',
     unratedTooShort: 'tajā ir mazāk par desmit pusgājieniem.',
     unratedTooSoon: 'tikai viena reitinga partija minūtē.',
+    unratedOpponentMoves:
+      'saņemtie gājieni nav tie, ko izspēlēja serveris. Partija paliek tavā vēsturē.',
+    ratedServerLost: 'Serveris vairs neatbild. Partija turpinās, bet reitingā neskaitīsies.',
     unratedUnavailable: 'reitinga pakalpojums nebija pieejams. Partija ir saglabāta.',
     unratedUnknown: 'serveris to neieskaitīja.',
     tcUnlimited: 'Bez ierobežojuma',

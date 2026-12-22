@@ -276,6 +276,10 @@ export const pt: Traduction = {
     unratedTooFast: 'foi rápida demais para ter sido jogada.',
     unratedTooShort: 'tem menos de dez meios-lances.',
     unratedTooSoon: 'só uma partida valendo pontos por minuto.',
+    unratedOpponentMoves:
+      'os lances recebidos não são os que o servidor jogou. A partida fica no teu histórico.',
+    ratedServerLost:
+      'O servidor deixou de responder. A partida continua, mas não contará para a classificação.',
     unratedUnavailable: 'o serviço de pontuação estava indisponível. A partida fica arquivada.',
     unratedUnknown: 'o servidor não a contou.',
     tcUnlimited: 'Sem limite',

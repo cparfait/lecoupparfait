@@ -245,6 +245,9 @@ export const fi: Traduction = {
     unratedTooFast: 'se meni liian nopeasti ollakseen pelattu.',
     unratedTooShort: 'siinä on alle kymmenen puolisiirtoa.',
     unratedTooSoon: 'vain yksi pisteytetty peli minuutissa.',
+    unratedOpponentMoves:
+      'vastaanotetut siirrot eivät ole palvelimen pelaamia. Peli säilyy historiassasi.',
+    ratedServerLost: 'Palvelin ei enää vastaa. Peli jatkuu, mutta sitä ei pisteytetä.',
     unratedUnavailable: 'vahvuuslukupalvelu ei ollut käytettävissä. Peli on tallessa.',
     unratedUnknown: 'palvelin ei laskenut sitä.',
     tcUnlimited: 'Ei rajaa',

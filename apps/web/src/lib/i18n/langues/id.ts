@@ -247,6 +247,9 @@ export const id: Traduction = {
     unratedTooFast: 'partai terlalu cepat untuk benar-benar dimainkan.',
     unratedTooShort: 'kurang dari sepuluh setengah langkah.',
     unratedTooSoon: 'hanya satu partai berperingkat per menit.',
+    unratedOpponentMoves:
+      'langkah yang diterima bukan yang dimainkan server. Partai tetap ada di riwayatmu.',
+    ratedServerLost: 'Server berhenti merespons. Partai berlanjut, tetapi tidak akan berperingkat.',
     unratedUnavailable: 'layanan peringkat tidak tersedia. Partai tetap tersimpan.',
     unratedUnknown: 'server tidak menghitungnya.',
     tcUnlimited: 'Tanpa batas',

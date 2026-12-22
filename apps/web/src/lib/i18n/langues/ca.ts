@@ -246,6 +246,9 @@ export const ca: Traduction = {
     unratedTooFast: 'ha anat massa de pressa per haver-se jugat.',
     unratedTooShort: 'té menys de deu mitges jugades.',
     unratedTooSoon: 'només una partida puntuada per minut.',
+    unratedOpponentMoves:
+      'les jugades rebudes no són les que ha jugat el servidor. La partida queda al teu historial.',
+    ratedServerLost: 'El servidor ha deixat de respondre. La partida continua, però no puntuarà.',
     unratedUnavailable: 'el servei de puntuació no estava disponible. La partida queda arxivada.',
     unratedUnknown: "el servidor no l'ha comptada.",
     tcUnlimited: 'Sense límit',

@@ -266,6 +266,9 @@ export const cs: Traduction = {
     unratedTooFast: 'proběhla příliš rychle na to, aby se hrála.',
     unratedTooShort: 'má méně než deset půltahů.',
     unratedTooSoon: 'jen jedna hodnocená partie za minutu.',
+    unratedOpponentMoves:
+      'přijaté tahy nejsou ty, které zahrál server. Partie zůstává ve tvé historii.',
+    ratedServerLost: 'Server přestal odpovídat. Partie pokračuje, ale nebude se hodnotit.',
     unratedUnavailable: 'služba hodnocení nebyla dostupná. Partie je uložena.',
     unratedUnknown: 'server ji nezapočítal.',
     tcUnlimited: 'Bez omezení',

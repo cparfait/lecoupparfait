@@ -243,6 +243,9 @@ export const et: Traduction = {
     unratedTooFast: 'see läks liiga kiiresti, et olla päriselt mängitud.',
     unratedTooShort: 'selles on alla kümne poolkäigu.',
     unratedTooSoon: 'ainult üks reitinguga partii minutis.',
+    unratedOpponentMoves:
+      'saadud käigud pole need, mille server mängis. Partii jääb sinu ajalukku.',
+    ratedServerLost: 'Server ei vasta enam. Partii jätkub, kuid reitingut see ei anna.',
     unratedUnavailable: 'reitinguteenus polnud saadaval. Partii on salvestatud.',
     unratedUnknown: 'server ei arvestanud seda.',
     tcUnlimited: 'Piiranguta',

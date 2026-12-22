@@ -273,6 +273,10 @@ export const nl: Traduction = {
     unratedTooFast: 'ze ging te snel om echt gespeeld te zijn.',
     unratedTooShort: 'ze telt minder dan tien halve zetten.',
     unratedTooSoon: 'slechts één partij om rating per minuut.',
+    unratedOpponentMoves:
+      'de ontvangen zetten zijn niet die van de server. De partij blijft in je geschiedenis.',
+    ratedServerLost:
+      'De server reageert niet meer. De partij gaat door, maar telt niet voor je rating.',
     unratedUnavailable: 'de ratingdienst was niet beschikbaar. De partij is bewaard.',
     unratedUnknown: 'de server heeft haar niet geteld.',
     tcUnlimited: 'Zonder limiet',

@@ -279,6 +279,10 @@ export const de: Traduction = {
     unratedTooFast: 'sie ging zu schnell, um gespielt worden zu sein.',
     unratedTooShort: 'sie hat weniger als zehn Halbzüge.',
     unratedTooSoon: 'nur eine gewertete Partie pro Minute.',
+    unratedOpponentMoves:
+      'die empfangenen Züge sind nicht die, die der Server gespielt hat. Die Partie bleibt in deinem Verlauf.',
+    ratedServerLost:
+      'Der Server antwortet nicht mehr. Die Partie geht weiter, wird aber nicht gewertet.',
     unratedUnavailable: 'der Wertungsdienst war nicht erreichbar. Die Partie bleibt gespeichert.',
     unratedUnknown: 'der Server hat sie nicht gezählt.',
     tcUnlimited: 'Ohne Limit',

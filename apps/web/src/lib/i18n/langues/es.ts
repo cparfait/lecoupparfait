@@ -278,6 +278,10 @@ export const es: Traduction = {
     unratedTooFast: 'fue demasiado rápida para haberse jugado.',
     unratedTooShort: 'tiene menos de diez medias jugadas.',
     unratedTooSoon: 'solo una partida puntuada por minuto.',
+    unratedOpponentMoves:
+      'las jugadas recibidas no son las que jugó el servidor. La partida queda en tu historial.',
+    ratedServerLost:
+      'El servidor ha dejado de responder. La partida sigue, pero no contará para la clasificación.',
     unratedUnavailable:
       'el servicio de puntuación no estaba disponible. La partida queda guardada.',
     unratedUnknown: 'el servidor no la contó.',

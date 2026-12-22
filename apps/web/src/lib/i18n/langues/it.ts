@@ -275,6 +275,10 @@ export const it: Traduction = {
     unratedTooFast: 'è stata troppo veloce per essere giocata davvero.',
     unratedTooShort: 'ha meno di dieci semimosse.',
     unratedTooSoon: 'una sola partita classificata al minuto.',
+    unratedOpponentMoves:
+      'le mosse ricevute non sono quelle giocate dal server. La partita resta nella tua cronologia.',
+    ratedServerLost:
+      'Il server non risponde più. La partita continua, ma non varrà per la classifica.',
     unratedUnavailable:
       'il servizio dei punteggi non era disponibile. La partita resta archiviata.',
     unratedUnknown: "il server non l'ha contata.",

@@ -242,6 +242,9 @@ export const is: Traduction = {
     unratedTooFast: 'hún gekk of hratt til að hafa verið tefld.',
     unratedTooShort: 'hún er styttri en tíu hálfleikir.',
     unratedTooSoon: 'aðeins ein stigaskák á mínútu.',
+    unratedOpponentMoves:
+      'leikirnir sem bárust eru ekki þeir sem þjónninn lék. Skákin er áfram í sögunni þinni.',
+    ratedServerLost: 'Þjónninn svarar ekki lengur. Skákin heldur áfram en verður ekki til stiga.',
     unratedUnavailable: 'stigaþjónustan var ekki tiltæk. Skákin er geymd.',
     unratedUnknown: 'þjónninn taldi hana ekki.',
     tcUnlimited: 'Ótakmarkað',

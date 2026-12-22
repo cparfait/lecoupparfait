@@ -270,6 +270,8 @@ export const ja: Traduction = {
     unratedTooFast: '実際に指したにしては速すぎました。',
     unratedTooShort: '10手（片側）に足りません。',
     unratedTooSoon: 'レート戦は1分に1局までです。',
+    unratedOpponentMoves: '受け取った手が、サーバーの指した手と違います。対局は履歴に残ります。',
+    ratedServerLost: 'サーバーが応答しなくなりました。対局は続きますが、レートには入りません。',
     unratedUnavailable: 'レーティングのサービスが使えませんでした。対局は保存されています。',
     unratedUnknown: 'サーバーが数えませんでした。',
     tcUnlimited: '無制限',

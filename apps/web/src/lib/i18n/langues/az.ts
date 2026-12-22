@@ -243,6 +243,9 @@ export const az: Traduction = {
     unratedTooFast: 'həqiqətən oynanmaq üçün çox sürətli keçib.',
     unratedTooShort: 'on yarımgedişdən azdır.',
     unratedTooSoon: 'dəqiqədə yalnız bir reytinqli partiya.',
+    unratedOpponentMoves:
+      'alınan gedişlər serverin oynadığı gedişlər deyil. Partiya tarixçəndə qalır.',
+    ratedServerLost: 'Server artıq cavab vermir. Partiya davam edir, amma reytinqli olmayacaq.',
     unratedUnavailable: 'reytinq xidməti əlçatan deyildi. Partiya saxlanılıb.',
     unratedUnknown: 'server onu saymadı.',
     tcUnlimited: 'Limitsiz',

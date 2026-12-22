@@ -271,6 +271,9 @@ export const hu: Traduction = {
     unratedTooFast: 'túl gyors volt ahhoz, hogy valóban lejátsszák.',
     unratedTooShort: 'tíz fél-lépésnél rövidebb.',
     unratedTooSoon: 'percenként csak egy értékelt játszma lehet.',
+    unratedOpponentMoves:
+      'a kapott lépések nem azok, amelyeket a szerver játszott. A játszma megmarad az előzményeidben.',
+    ratedServerLost: 'A szerver nem válaszol. A játszma folytatódik, de nem lesz értékelt.',
     unratedUnavailable: 'az értékszám-szolgáltatás nem volt elérhető. A játszma megmaradt.',
     unratedUnknown: 'a szerver nem számította be.',
     tcUnlimited: 'Korlátlan',

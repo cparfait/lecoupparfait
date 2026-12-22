@@ -240,6 +240,9 @@ export const sl: Traduction = {
     unratedTooFast: 'minila je prehitro, da bi bila odigrana.',
     unratedTooShort: 'ima manj kot deset polpotez.',
     unratedTooSoon: 'le ena rating partija na minuto.',
+    unratedOpponentMoves:
+      'prejete poteze niso tiste, ki jih je odigral strežnik. Partija ostane v tvoji zgodovini.',
+    ratedServerLost: 'Strežnik se ne odziva več. Partija teče naprej, a ne bo štela za rating.',
     unratedUnavailable: 'storitev ratinga ni bila na voljo. Partija je shranjena.',
     unratedUnknown: 'strežnik je ni štel.',
     tcUnlimited: 'Brez omejitve',

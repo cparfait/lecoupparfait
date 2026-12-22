@@ -271,6 +271,9 @@ export const sv: Traduction = {
     unratedTooFast: 'det gick för fort för att ha spelats.',
     unratedTooShort: 'det är kortare än tio halvdrag.',
     unratedTooSoon: 'bara ett ratat parti per minut.',
+    unratedOpponentMoves:
+      'de mottagna dragen är inte de som servern spelade. Partiet finns kvar i din historik.',
+    ratedServerLost: 'Servern svarar inte längre. Partiet fortsätter men räknas inte för rating.',
     unratedUnavailable: 'ratingtjänsten var inte tillgänglig. Partiet är sparat.',
     unratedUnknown: 'servern räknade det inte.',
     tcUnlimited: 'Utan gräns',
