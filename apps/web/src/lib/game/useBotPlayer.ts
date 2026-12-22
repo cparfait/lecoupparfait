@@ -17,6 +17,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Color, PieceSymbol, Square } from 'chess.js'
 import { botLevelAvecStyle, botThinkDelayMs, pickBotMove, uciOptionsFor } from '@coupparfait/core'
 import type { BotLevel, BotPersonalityId } from '@coupparfait/core'
+import { demanderCoupClasse } from './coupClasse.ts'
 import { getEngine, messageMoteur } from '@/lib/engine/client.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 
@@ -55,6 +56,19 @@ export interface UseBotPlayerOptions {
    * dans le navigateur.
    */
   human?: boolean
+  /**
+   * Le serveur joue l'adversaire à la place du navigateur : partie classée.
+   *
+   * `null` ailleurs. Quand il passe à `null` en cours de route — le serveur ne
+   * répond plus —, l'ordinateur reprend ici même, dans la même position.
+   */
+  distant?: {
+    partie: string
+    /** Les coups joués, lus au moment de la demande. */
+    moves: () => readonly string[]
+    /** Le serveur a refusé ou s'est tu trop longtemps. */
+    onPerdu: () => void
+  } | null
   /** Nombre de demi-coups joués, pour savoir si l'on est encore dans le livre. */
   ply?: number
 }
@@ -79,7 +93,10 @@ export interface BotPlayerState {
 
 export function useBotPlayer(options: UseBotPlayerOptions): BotPlayerState {
   const t = useT()
-  const { fen, botColor, level, active, onMove, turn, instant, human, ply } = options
+  const { fen, botColor, level, active, onMove, turn, instant, human, ply, distant } = options
+  const distantRef = useRef(distant)
+  distantRef.current = distant
+  const partieDistante = distant?.partie ?? null
 
   /**
    * Le barème, éventuellement repeint aux couleurs d'un style imposé.
@@ -119,6 +136,39 @@ export function useBotPlayer(options: UseBotPlayerOptions): BotPlayerState {
       try {
         setThinking(true)
         setError(null)
+
+        // ── Partie classée : le serveur joue ───────────────────────────────
+        if (partieDistante !== null) {
+          const debut = Date.now()
+          const uci = await demanderCoupClasse({
+            partie: partieDistante,
+            moves: distantRef.current?.moves() ?? [],
+            signal: controller.signal,
+          })
+          if (cancelled) return
+          if (!uci) {
+            // L'effet repart de lui-même : `partieDistante` devient `null`.
+            distantRef.current?.onPerdu()
+            return
+          }
+          // La même réflexion simulée, dont on retranche le trajet : sur un
+          // réseau ordinaire, on ne voit pas de différence.
+          const attente = instant ? 0 : botThinkDelayMs(bot.level, 30) - (Date.now() - debut)
+          timerRef.current = setTimeout(
+            () => {
+              if (cancelled) return
+              played = true
+              setThinking(false)
+              onMove(
+                uci.slice(0, 2) as Square,
+                uci.slice(2, 4) as Square,
+                uci.length > 4 ? (uci[4] as PieceSymbol) : undefined,
+              )
+            },
+            Math.max(0, attente),
+          )
+          return
+        }
 
         // ── Maia ───────────────────────────────────────────────────────────
         //
@@ -235,7 +285,7 @@ export function useBotPlayer(options: UseBotPlayerOptions): BotPlayerState {
     // `onMove` est volontairement hors des dépendances : la page la recrée à
     // chaque rendu, ce qui relancerait la réflexion en boucle.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fen, turn, botColor, active, bot, instant])
+  }, [fen, turn, botColor, active, bot, instant, partieDistante])
 
   // Une nouvelle partie doit repartir d'un moteur vierge : sinon la table de
   // hachage garde des positions de la partie précédente.

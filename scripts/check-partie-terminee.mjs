@@ -67,7 +67,7 @@ function apres(coups, fen) {
 function decision(echiquier, declare, camp, startFen = null) {
   const impose = resultatImpose(echiquier)
   if (impose && impose !== declare) return 'refusé'
-  const verifiable = resultatVerifiable(impose, declare, camp)
+  const verifiable = resultatVerifiable(impose, declare, camp, echiquier)
   const depuisLeDebut = startFen ? memePosition(startFen, START_FEN) : true
   return verifiable && depuisLeDebut ? 'classée' : 'archivée'
 }
@@ -122,7 +122,18 @@ check(
   decision(vivante, '0-1', 'b') === 'archivée',
 )
 check('position vivante, défaite du joueur → classée', decision(vivante, '0-1', 'w') === 'classée')
-check('position vivante, nulle → classée', decision(vivante, '1/2-1/2', 'w') === 'classée')
+// Une nulle déclarée contre un adversaire plus fort fait monter la cote.
+check(
+  'position vivante, nulle déclarée → archivée sans classement',
+  decision(vivante, '1/2-1/2', 'w') === 'archivée',
+)
+// Article 6.9 : le drapeau des Blancs tombe, mais un roi nu ne mate personne.
+const roiNu = new Chess('7k/8/8/8/8/8/6Q1/6K1 w - - 0 1')
+check('drapeau face à un roi nu → nulle classée', decision(roiNu, '1/2-1/2', 'w') === 'classée')
+check(
+  'la même nulle réclamée par le roi nu → archivée sans classement',
+  decision(roiNu, '1/2-1/2', 'b') === 'archivée',
+)
 
 console.log('\n♟  D’où part une partie classée\n')
 

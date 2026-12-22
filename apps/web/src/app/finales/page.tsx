@@ -49,6 +49,7 @@ import { speak } from '@/lib/speech.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { VoiceQuickToggle } from '@/components/layout/VoiceQuickToggle.tsx'
 import { avecElements, langue, useI18n, useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 type Screen =
   | { kind: 'families' }
@@ -286,7 +287,7 @@ function GroupList({
                   <span className="block truncate text-[12px] text-faint">{group.name}</span>
                 </span>
                 <span className="shrink-0 text-xs tabular-nums text-muted">
-                  {solved.size} / {group.positions.length}
+                  {deGaucheADroite(`${solved.size} / ${group.positions.length}`)}
                 </span>
               </div>
 
@@ -467,7 +468,7 @@ function EndgameTrainer({
         </span>
         <span className="text-sm font-medium first-letter:uppercase">{group.nameFr}</span>
         <Chip className="ml-auto">
-          {index + 1} / {group.positions.length}
+          {deGaucheADroite(`${index + 1} / ${group.positions.length}`)}
         </Chip>
         {/* La consigne de l'exercice est lue à voix haute : le bouton qui la
             coupe se tient ici, à côté d'elle. */}

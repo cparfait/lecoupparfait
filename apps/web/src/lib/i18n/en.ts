@@ -336,7 +336,9 @@ export const en: Dictionary = {
     unratedTooShort: 'it is under ten half-moves.',
     unratedTooSoon: 'only one rated game per minute.',
     unratedOpponentMoves:
-      'the computer’s moves do not look like those of this level. The game stays in your history.',
+      'the moves received are not the ones the server played. The game stays in your history.',
+    ratedServerLost:
+      'The server has stopped responding. The game goes on, but it will not be rated.',
     unratedUnavailable:
       'the rating service was unavailable. The game is archived, it does not count.',
     unratedUnknown: 'the server did not count it.',

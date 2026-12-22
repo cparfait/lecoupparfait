@@ -6,7 +6,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 # ── Étape 1 : dépendances ────────────────────────────────────────────────────
-FROM node:22-bookworm-slim AS deps
+FROM node:24-bookworm-slim AS deps
 
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -18,7 +18,7 @@ COPY apps/server/package.json apps/server/
 RUN npm ci --ignore-scripts
 
 # ── Étape 2 : construction ───────────────────────────────────────────────────
-FROM node:22-bookworm-slim AS builder
+FROM node:24-bookworm-slim AS builder
 
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
@@ -76,7 +76,7 @@ RUN test -n "$NEXT_PUBLIC_SERVER_URL" || { \
 RUN npm run build -w @coupparfait/web
 
 # ── Étape 3 : exécution ──────────────────────────────────────────────────────
-FROM node:22-bookworm-slim AS runner
+FROM node:24-bookworm-slim AS runner
 
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates \
     && rm -rf /var/lib/apt/lists/* \

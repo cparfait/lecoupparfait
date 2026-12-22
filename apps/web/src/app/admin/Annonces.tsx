@@ -29,6 +29,7 @@ import {
 } from '@/components/ui/index.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
 import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 interface Annonce {
   id: string
@@ -337,7 +338,7 @@ export function Annonces() {
             />
             <span className="ml-auto flex items-center gap-3">
               <span className="text-[12px] tabular-nums text-faint">
-                {message.length} / {MAX_MESSAGE}
+                {deGaucheADroite(`${message.length} / ${MAX_MESSAGE}`)}
               </span>
               <Button
                 variant="primary"

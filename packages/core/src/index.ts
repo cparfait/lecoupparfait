@@ -39,7 +39,6 @@ export * from './uci.ts'
 
 // Adversaires artificiels
 export * from './bots.ts'
-export * from './plausibilite.ts'
 
 // Mode carrière : chapitres, expérience, rangs, hauts faits
 export * from './carriere.ts'

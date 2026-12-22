@@ -33,6 +33,7 @@ import {
 import { getEngine } from '@/lib/engine/client.ts'
 import { depuis, oublierPartieEnCours, type PartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useFetchJson } from '@/lib/useFetchJson.ts'
@@ -93,7 +94,7 @@ function libelleCadence(id: string, t: ReturnType<typeof useT>): string {
   if (cadence.initial <= 0) return t('computer.tcUnlimited')
   const minutes = Math.round(cadence.initial / 60)
   return cadence.increment > 0
-    ? t('computer.tcIncrement', { m: minutes, s: cadence.increment })
+    ? deGaucheADroite(t('computer.tcIncrement', { m: minutes, s: cadence.increment }))
     : t('computer.tcMinutes', { m: minutes })
 }
 
@@ -533,7 +534,11 @@ export function SetupScreen({
                     catégorie (⚡, 🐇, 🐢, ✉️) : il redisait la durée en image,
                     et quatre couleurs d'émoji sur une ligne faisaient plus de
                     bruit que tout le reste de l'écran. La phrase dessous dit
-                    ce que vaut la cadence choisie. */}
+                    ce que vaut la cadence choisie.
+
+                    Un libellé long passe à la ligne : « Sans limite » tient
+                    en français, « Без ограничений » non, et d'un seul tenant il
+                    poussait toute la page hors d'un téléphone de 360 px. */}
                 <div
                   role="radiogroup"
                   aria-label={t('friendGame.timeControl')}
@@ -549,7 +554,7 @@ export function SetupScreen({
                         aria-checked={choisie}
                         onClick={() => setTimeControlId(cadenceProposee.id)}
                         className={clsx(
-                          'min-h-11 whitespace-nowrap rounded-[var(--radius-sm)] border px-1 text-[13px] font-semibold tabular-nums transition-colors',
+                          'min-h-11 min-w-0 hyphens-auto break-words rounded-[var(--radius-sm)] border px-1 text-[13px] font-semibold leading-tight tabular-nums transition-colors',
                           choisie
                             ? 'border-accent bg-accent/15 text-ink ring-1 ring-accent'
                             : 'border-line bg-surface text-muted hover:bg-surface-hover hover:text-ink',

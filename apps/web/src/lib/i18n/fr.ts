@@ -344,7 +344,9 @@ export const fr = {
     unratedTooShort: 'elle fait moins de dix demi-coups.',
     unratedTooSoon: 'une seule partie classée par minute.',
     unratedOpponentMoves:
-      'les coups de l’ordinateur ne ressemblent pas à ceux de ce niveau. La partie reste dans ton historique.',
+      'les coups reçus ne sont pas ceux que le serveur a joués. La partie reste dans ton historique.',
+    ratedServerLost:
+      'Le serveur ne répond plus. La partie continue, mais elle ne comptera pas au classement.',
     unratedUnavailable:
       'le classement était indisponible. La partie est archivée, elle ne compte pas.',
     unratedUnknown: 'le serveur ne l’a pas comptée.',

@@ -9,11 +9,9 @@
  * donc choisir après coup la catégorie où l'on gagnait des points, le niveau
  * qu'on prétendait avoir battu, et envoyer deux fois la même partie.
  *
- * Le classement ne se prouve toujours pas — la partie se joue chez le joueur,
- * et nous n'en verrons jamais que le récit. Mais ce récit doit maintenant
- * coller à ce qui a été annoncé **avant** que le résultat ne soit connu, et
- * c'est une contrainte qu'aucune vérification de fin de partie ne pouvait
- * donner.
+ * L'annonce ouvre aussi la partie côté serveur : elle rend un identifiant, et
+ * c'est avec lui que l'écran demande les coups de l'ordinateur, un par un, à
+ * `POST /api/parties/classee/coup`.
  *
  * **Une seule annonce à la fois.** La ligne est remplacée : commencer une
  * deuxième partie classée abandonne la première, qui ne comptera pour rien.
@@ -45,6 +43,7 @@ export async function POST(request: Request) {
     playerColor?: string
     initialTime?: number
     increment?: number
+    human?: boolean
   }
   try {
     corps = await request.json()
@@ -72,6 +71,11 @@ export async function POST(request: Request) {
       initialTime: borne(corps.initialTime),
       increment: borne(corps.increment),
       playerColor: corps.playerColor === 'b' ? 'b' : 'w',
+      human: corps.human === true,
+      // Une nouvelle partie, donc un nouvel identifiant et aucun coup : sans
+      // cela la ligne remplacée garderait ceux de la précédente.
+      id: crypto.randomUUID(),
+      moves: '',
       openedAt: new Date(),
     }
 
@@ -80,7 +84,7 @@ export async function POST(request: Request) {
       .values(valeurs)
       .onConflictDoUpdate({ target: ratedIntents.userId, set: valeurs })
 
-    return NextResponse.json({ ok: true })
+    return NextResponse.json({ ok: true, partie: valeurs.id })
   } catch (error) {
     console.error('[parties/classee]', error)
     // Sans annonce, la partie se jouera et s'archivera — elle ne sera
