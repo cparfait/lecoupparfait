@@ -24,13 +24,12 @@ import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { Defilement } from '@/components/ui/Defilement.tsx'
 import { palierPour } from '@/lib/apprendre/palier.ts'
 import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
-import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
+import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 /** La carte de l'adversaire retenu : portrait, nom, force, et sa phrase. */
 export function AdversaireChoisi({ level }: { level: number }) {
   const t = useT()
-  const bcp47 = langue(useI18n().locale).bcp47
   const bot = botLevel(level)
   const personnalite = BOT_PERSONALITIES[bot.personality]
 
@@ -54,8 +53,11 @@ export function AdversaireChoisi({ level }: { level: number }) {
           {tCoeur(t, personnalite.name)}
         </h3>
         <span className="text-[13px] font-semibold text-[var(--accent-text)]">
+          {/* L'Elo sans séparateur de milliers, comme partout ailleurs. Mis en forme
+              par `Intl`, il différait entre le serveur et un navigateur qui ne
+              connaît pas l'arménien ou l'islandais, et la page se redessinait. */}
           {t('computer.opponentStrength', {
-            elo: bot.elo.toLocaleString(bcp47),
+            elo: bot.elo,
             n: bot.level,
             total: BOT_LEVELS.length,
           })}
@@ -79,7 +81,6 @@ export function EchelleDesAdversaires({
   battus?: readonly number[]
 }) {
   const t = useT()
-  const bcp47 = langue(useI18n().locale).bcp47
   const rangee = useRef<HTMLDivElement>(null)
   const cartes = useRef<Map<number, HTMLButtonElement>>(new Map())
   const monte = useRef(false)
@@ -223,7 +224,7 @@ export function EchelleDesAdversaires({
                   <span className="truncate text-[11px] leading-tight tabular-nums text-faint">
                     {t('computer.ladderNameElo', {
                       nom: tCoeur(t, personnalite.name),
-                      elo: echelon.elo.toLocaleString(bcp47),
+                      elo: echelon.elo,
                     })}
                   </span>
                 </span>
