@@ -97,6 +97,7 @@ export const de: Traduction = {
     glossaryHint: 'das Vokabular, erklärt',
     puzzlesHint: 'Taktik, auf deiner Stufe',
     puzzleRushHint: 'so viele wie möglich, gegen die Uhr',
+    puzzleDuel: 'Aufgabenduell',
     dailyChallengeHint: 'dieselbe Stellung für alle',
     analyseGameHint: 'Zug für Zug, mit Begründung',
     studiesHint: 'deine kommentierten Stellungen',
@@ -939,20 +940,85 @@ export const de: Traduction = {
   },
 
   session: {
+    badge: 'Training',
+    opponentLevel: '{elo} Elo · Stufe {niveau}',
+    atThisTier: 'auf dieser Stufe: {n}',
     title: 'Trainingspartie',
+    countOne: 'Trainings: {n}',
+    countMany: 'Trainings: {n}',
+    intro:
+      'Eine Partie gegen den Computer mit passendem Gegner, einem vorher genannten Thema und einer Nachbesprechung, die zeigt, wo das Thema vorkam.',
+    whichLevel: 'Auf welcher Stufe',
+    opponentBefore: 'Dein Gegner:',
+    opponentAfter:
+      ', rund {elo} Elo, also etwa dein Niveau. Ein Training ist keine Kraftprobe: Ist der Gegner zu stark, kommt das Thema nie vor.',
+    whichTheme: 'Zu welchem Thema',
+    pickForMe: 'Such mir eins aus',
     beforeStarting: 'Bevor du anfängst',
     commentEachMove: 'Jeden Zug kommentieren',
+    commentEachMoveHint:
+      'Nach jedem deiner Züge die drei besten Möglichkeiten mit Begründung und der Vorschlag als Pfeil. Es geht auch gut ohne.',
+    whatYouWatch: 'Worauf du achtest',
+    atTheEnd: 'Am Ende',
+    debriefPromise:
+      'Die Nachbesprechung zählt die Stellungen, in denen „{theme}“ vorkam, für dich und gegen dich, und nennt die Züge.',
+    start: 'Training starten',
+    pickTheme: 'Thema wählen',
   },
 
   coach: {
     opening: 'Eröffnung',
+    stop: 'Beenden',
   },
 
   revoir: {
     nav: 'Meine Fehler zum Wiederholen',
     navHint: 'Deine eigenen Fehler, im richtigen Moment wieder vorgelegt',
+    metaTitle: 'Meine Fehler zum Wiederholen',
+    metaDesc:
+      'Die Fehler aus deinen Analysen kommen in wachsenden Abständen wieder, bis du sie richtig spielst.',
+    title: 'Meine Fehler zum Wiederholen',
+    intro:
+      'Die Fehler aus deinen Analysen kommen hierher. Findest du den Zug, kommt die Stellung später wieder; sonst morgen.',
+    dueToday: 'Heute zu wiederholen: {n}',
+    box: 'Fach {n} von {max}',
+    findBetter: 'Finde etwas Besseres als {coup}',
+    findBetterHint: 'Das hast du in dieser Stellung gespielt. Es gab etwas Besseres.',
+    dontKnow: 'Ich sehe es nicht',
+    notThis: 'Der ist es nicht.',
+    foundTitle: 'Gefunden',
+    foundHint: 'Kommt wieder: {date}.',
+    missedTitle: 'Diesmal nicht',
+    missedHint: 'Kommt morgen wieder.',
+    bestWas: 'Bester Zug:',
+    youPlayed: 'In deiner Partie:',
+    why: 'Warum',
     next: 'Nächste Stellung',
+    finish: 'Fertig',
+    doneTitle: 'Wiederholung beendet',
+    doneScore: 'Heute gefunden: {ok} von {n}.',
+    doneHint: 'Verfehlte kommen morgen wieder, die anderen später.',
+    backToProgress: 'Zurück zu „Besser werden“',
+    nothingDue: 'Heute nichts zu wiederholen',
+    nothingDueHint: 'Nächste Wiederholung: {date}.',
+    noAnalysis: 'Noch keine Analyse',
+    noAnalysisHint:
+      'Analysiere angemeldet eine deiner Partien: Ihre Fehler kommen hierher, bis du sie richtig spielst.',
     analyse: 'Eine Partie analysieren',
+    noMistake: 'Kein Fehler gefunden',
+    noMistakeHint:
+      'Deine gespeicherten Analysen enthalten keinen Fehler von dir, oder deine Farbe war nicht bekannt.',
+    catchingUp: 'Fehler in deinen Analysen werden gesucht…',
+    loadFailed: 'Deine Fehler konnten nicht geladen werden.',
+    needsAccount: 'Fehler zu wiederholen braucht ein Konto',
+    needsAccountHint:
+      'Deine Fehler stammen aus deinen gespeicherten Analysen, und die Wiederholung muss dich am nächsten Tag wiederfinden.',
+    gateTitle: 'Fehler zu wiederholen braucht ein Konto',
+    gateWhy:
+      'Die Stellungen stammen aus deinen gespeicherten Analysen, und der Zeitplan muss sich an dich erinnern.',
+    gain1: 'Deine Fehler aus jeder Partie, die du analysierst',
+    gain2: 'Wieder nach 1, 2, 4, 8, dann 16 Tagen, solange du sie findest',
+    gain3: 'Die Erklärung zu jedem Fehler, sobald du die Stellung gespielt hast',
   },
 
   rush: {
@@ -983,6 +1049,35 @@ export const de: Traduction = {
     playAgain: 'Noch einmal spielen',
     changeMode: 'Modus wechseln',
     stopRun: 'Lauf beenden',
+  },
+
+  duel: {
+    title: 'Aufgabenduell',
+    hint: 'Dieselben Aufgaben, drei Minuten, höchstens drei Fehler. Wer mehr löst, gewinnt.',
+    challenge: 'Herausfordern',
+    challengeFriend: 'Freund herausfordern',
+    noFriends: 'Noch niemand zum Herausfordern',
+    noFriendsHint: 'Füge einen Freund hinzu und komm dann zurück.',
+    addFriend: 'Freund hinzufügen',
+    needsAccount: 'Ein Duell braucht ein Konto',
+    from: '{pseudo} fordert dich zum Aufgabenduell',
+    detail: '{n} Min. · dieselben Aufgaben',
+    waitingAnswer: 'Warten auf die Antwort von {pseudo}…',
+    waitingPlayer: 'Warten auf {pseudo}…',
+    waitingHint: 'Das Duell beginnt, sobald ihr beide da seid.',
+    declined: '{pseudo} hat abgelehnt.',
+    gone: 'Dieses Duell gibt es nicht mehr',
+    allDuels: 'Freund wählen',
+    getReady: 'Bereit?',
+    seriesOver: 'Du bist fertig!',
+    waitingEnd: '{pseudo} spielt noch.',
+    won: 'Du hast gewonnen!',
+    lost: 'Du hast verloren',
+    draw: 'Unentschieden',
+    fewerErrors: 'Die Fehler haben entschieden.',
+    rematch: 'Revanche',
+    stop: 'Beenden',
+    offline: 'Verbindung verloren. Neuer Versuch…',
   },
 
   correspondence: {
@@ -1024,7 +1119,27 @@ export const de: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Hier gespielte Partie',
+    sourceChesscom: 'Importiert von Chess.com',
+    sourceLichess: 'Importiert von Lichess',
+    sourcePgn: 'Eingefügtes PGN',
+    depth: 'Tiefe {n}',
+    accuracy: 'Genauigkeit: {n} %',
+    unshareAria: 'Analyse {blancs} – {noirs} nicht mehr teilen',
+    shareAria: 'Analyse {blancs} – {noirs} teilen',
+    title: 'Deine Analysen',
+    unshare: 'Nicht mehr teilen: Der Link funktioniert dann nicht mehr',
+    share: 'Per Link teilen, ohne Konto',
+    forget: 'Diese Analyse löschen',
+    forgetNamed: 'Analyse {blancs} – {noirs} löschen',
+    removeFailed: 'Konnte nicht zurückgezogen werden.',
+    linkRemoved: 'Link zurückgezogen',
+    linkRemovedHint: 'Die Analyse ist über diesen Link nicht mehr erreichbar.',
+    shareFailed: 'Konnte nicht geteilt werden.',
     linkCopied: 'Link kopiert',
+    shareLink: 'Link zum Teilen',
+    deleteFailed: 'Konnte nicht gelöscht werden.',
+    hint: 'Schon berechnet: Sie öffnen sich sofort, die Engine rechnet nicht noch einmal.',
   },
 
   streak: {
@@ -1165,6 +1280,7 @@ export const de: Traduction = {
     strengths: 'Stärken',
     weaknesses: 'Zu verbessern',
     memberSinceDate: 'Mitglied seit {date}',
+    deleteFailed: 'Konnte nicht gelöscht werden.',
     noSuchAccount: 'Kein Konto mit dem Namen „{pseudo}“.',
     serviceDown: 'Der Profildienst antwortet nicht. Versuch es gleich noch einmal.',
     seeLeaderboard: 'Rangliste ansehen',
@@ -1583,6 +1699,7 @@ export const de: Traduction = {
 
   lessonExtra: {
     showMe: 'Zeig es mir',
+    finish: 'Fertig',
     carryOn: 'Weiter',
   },
 
@@ -1815,27 +1932,48 @@ export const de: Traduction = {
   qualites: {
     brilliant: {
       label: 'Brillant',
+      description:
+        'Ein korrektes Opfer: Du gibst Material, und die Stellung zahlt es reichlich zurück.',
     },
     great: {
       label: 'Einziger Zug',
+      description: 'Der einzige Zug, der hielt: Alles andere gab einen Teil des Vorteils ab.',
     },
     best: {
       label: 'Bester Zug',
+      description: 'Die erste Wahl der Engine.',
     },
     excellent: {
       label: 'Ausgezeichnet',
+      description: 'So gut wie der beste, mit kaum spürbarem Abstand.',
+    },
+    good: {
+      label: 'Guter Zug',
+      description: 'Ein gesunder Zug, der fast nichts kostet.',
+    },
+    book: {
+      label: 'Buchzug',
+      description: 'Ein Zug der Eröffnungstheorie, seit Langem gespielt.',
+    },
+    forced: {
+      label: 'Erzwungener Zug',
+      description: 'Der einzige legale Zug: Es gab keine Wahl.',
     },
     inaccuracy: {
       label: 'Ungenauigkeit',
+      description: 'Spielbar, aber schwächer: Ein Teil des Vorteils geht verloren.',
     },
     mistake: {
       label: 'Fehler',
+      description: 'Ein klarer Fehler: Die Bewertung kippt spürbar.',
     },
     blunder: {
       label: 'Grober Fehler',
+      description: 'Material verloren oder die Stellung mit einem Zug ruiniert.',
     },
     miss: {
       label: 'Verpasste Gelegenheit',
+      description: 'Eine verpasste Chance: Ein Gewinn oder Matt war möglich.',
     },
   },
 
@@ -1891,6 +2029,7 @@ export const de: Traduction = {
     settings: 'Einstellungen',
     puzzles: 'Taktikaufgaben',
     rush: 'Puzzle Rush',
+    duel: 'Aufgabenduell',
     stats: 'Statistiken',
     tournaments: 'Turniere',
     computerTournament: 'Turnier gegen den Computer',

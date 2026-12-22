@@ -89,6 +89,7 @@ export const lt: Traduction = {
     glossaryHint: 'paaiškintos sąvokos',
     puzzlesHint: 'taktika pagal tavo lygį',
     puzzleRushHint: 'kiek tik gali, prieš laikrodį',
+    puzzleDuel: 'Uždavinių dvikova',
     dailyChallengeHint: 'ta pati pozicija visiems',
     analyseGameHint: 'ėjimas po ėjimo, su priežastimis',
     studiesHint: 'tavo pakomentuotos pozicijos',
@@ -592,6 +593,7 @@ export const lt: Traduction = {
     keyMoments: 'Svarbiausi momentai',
     analyse: 'Pradėti analizę',
     analysing: 'Analizuojama…',
+    bestMove: 'Geriausias ėjimas',
     yourMove: 'Tavo ėjimas',
   },
 
@@ -605,6 +607,17 @@ export const lt: Traduction = {
     whatYouCouldPlay: 'Ką buvo galima žaisti',
     played: 'žaistas',
     mode: 'Komentarų režimas',
+  },
+
+  quality: {
+    brilliant: 'Puikus',
+    great: 'Stiprus ėjimas',
+    best: 'Geriausias ėjimas',
+    excellent: 'Šaunus',
+    inaccuracy: 'Netikslumas',
+    mistake: 'Klaida',
+    blunder: 'Šiurkšti klaida',
+    miss: 'Praleista pergalė',
   },
 
   legend: {
@@ -826,20 +839,82 @@ export const lt: Traduction = {
   },
 
   session: {
+    badge: 'treniruotė',
+    opponentLevel: '{elo} Elo · {niveau} lygis',
+    atThisTier: 'šiame laiptelyje: {n}',
     title: 'Treniruočių partija',
+    countOne: 'treniruotės: {n}',
+    countMany: 'treniruotės: {n}',
+    intro:
+      'Partija su kompiuteriu: tavo lygio varžovas, iš anksto paskelbta tema ir apžvalga, kuri pasako, kur ji pasirodė.',
+    whichLevel: 'Kokiu lygiu',
+    opponentBefore: 'Tavo varžovas:',
+    opponentAfter:
+      ', apie {elo} Elo, tai yra maždaug tavo lygis. Treniruotė nėra jėgos išbandymas: su per stipriu varžovu tema niekada nepasirodo.',
+    whichTheme: 'Kokia tema',
+    pickForMe: 'Parink už mane',
     beforeStarting: 'Prieš pradedant',
     commentEachMove: 'Komentuoti kiekvieną ėjimą',
+    commentEachMoveHint:
+      'Po kiekvieno tavo ėjimo trys geriausi variantai su priežastimi, o siūlomas su rodykle. Gerai žaidžiama ir be to.',
+    whatYouWatch: 'Ką stebi',
+    atTheEnd: 'Pabaigoje',
+    debriefPromise:
+      'Apžvalga suskaičiuos pozicijas, kuriose pasirodė „{theme}“, tavo naudai ir prieš tave, ir nurodys ėjimus.',
+    start: 'Pradėti treniruotę',
+    pickTheme: 'Pasirink temą',
   },
 
   coach: {
     opening: 'Debiutas',
+    stop: 'Sustabdyti',
   },
 
   revoir: {
     nav: 'Mano klaidos kartojimui',
     navHint: 'Tavo paties klaidos, vėl tinkamu metu',
+    metaTitle: 'Mano klaidos kartojimui',
+    metaDesc: 'Tavo analizių klaidos grįžta vis ilgesniais tarpais, kol sužaisi jas teisingai.',
+    title: 'Mano klaidos kartojimui',
+    intro: 'Tavo analizių klaidos patenka čia. Rasi ėjimą, ir pozicija grįš vėliau, kitaip rytoj.',
+    dueToday: 'Šiandien kartoti: {n}',
+    box: '{n} dėžutė iš {max}',
+    findBetter: 'Rask geriau nei {coup}',
+    findBetterHint: 'Taip buvo sužaista tavo partijoje. Buvo geriau.',
+    dontKnow: 'Nematau',
+    notThis: 'Ne šis.',
+    foundTitle: 'Rasta',
+    foundHint: 'Grįš: {date}.',
+    missedTitle: 'Ne šį kartą',
+    missedHint: 'Grįš rytoj.',
+    bestWas: 'Geriausias ėjimas:',
+    youPlayed: 'Tavo partijoje:',
+    why: 'Kodėl',
     next: 'Kita pozicija',
+    finish: 'Baigti',
+    doneTitle: 'Kartojimas baigtas',
+    doneScore: 'Šiandien rasta: {ok} iš {n}.',
+    doneHint: 'Nerastos grįš rytoj, kitos vėliau.',
+    backToProgress: 'Atgal į pažangą',
+    nothingDue: 'Šiandien nėra ką kartoti',
+    nothingDueHint: 'Kitas kartojimas: {date}.',
+    noAnalysis: 'Analizių dar nėra',
+    noAnalysisHint:
+      'Išanalizuok savo partiją, kai prisijungsi: jos klaidos atsiras čia, kol sužaisi jas teisingai.',
     analyse: 'Analizuoti partiją',
+    noMistake: 'Klaidų nerasta',
+    noMistakeHint: 'Išsaugotose analizėse nėra tavo klaidų arba nebuvo žinoma tavo spalva.',
+    catchingUp: 'Ieškome klaidų tavo analizėse…',
+    loadFailed: 'Nepavyko įkelti tavo klaidų.',
+    needsAccount: 'Klaidoms kartoti reikia paskyros',
+    needsAccountHint:
+      'Klaidos ateina iš išsaugotų analizių, o kartojimas turi tave rasti kitą dieną: reikia žinoti, kieno jos.',
+    gateTitle: 'Klaidoms kartoti reikia paskyros',
+    gateWhy:
+      'Pozicijos ateina iš tavo išsaugotų analizių, o tvarkaraštis turi tave prisiminti diena iš dienos.',
+    gain1: 'Tavo klaidos iš kiekvienos analizuojamos partijos',
+    gain2: 'Grįžta po 1, 2, 4, 8 ir paskui 16 dienų, kol jas randi',
+    gain3: 'Kiekvienos klaidos paaiškinimas, kai sužaidi poziciją',
   },
 
   rush: {
@@ -870,6 +945,35 @@ export const lt: Traduction = {
     playAgain: 'Žaisti dar kartą',
     changeMode: 'Keisti režimą',
     stopRun: 'Sustabdyti',
+  },
+
+  duel: {
+    title: 'Uždavinių dvikova',
+    hint: 'Tie patys uždaviniai, trys minutės, daugiausia trys klaidos. Laimi tas, kas išsprendžia daugiau.',
+    challenge: 'Mesti iššūkį',
+    challengeFriend: 'Mesti iššūkį draugui',
+    noFriends: 'Dar nėra kam mesti iššūkio',
+    noFriendsHint: 'Pridėk draugą ir grįžk čia.',
+    addFriend: 'Pridėti draugą',
+    needsAccount: 'Dvikovai reikia paskyros',
+    from: '{pseudo} kviečia tave į dvikovą',
+    detail: '{n} min. · tie patys uždaviniai',
+    waitingAnswer: 'Laukiame atsakymo: {pseudo}…',
+    waitingPlayer: 'Laukiame: {pseudo}…',
+    waitingHint: 'Dvikova prasidės, kai tik abu būsite čia.',
+    declined: 'Iššūkis atmestas: {pseudo}.',
+    gone: 'Šios dvikovos nebėra',
+    allDuels: 'Pasirink draugą',
+    getReady: 'Pradedam?',
+    seriesOver: 'Serija baigta!',
+    waitingEnd: '{pseudo} dar žaidžia.',
+    won: 'Pergalė!',
+    lost: 'Pralaimėjimas',
+    draw: 'Lygiosios',
+    fewerErrors: 'Lėmė klaidos.',
+    rematch: 'Revanšas',
+    stop: 'Sustabdyti',
+    offline: 'Ryšys nutrūko. Bandome dar kartą…',
   },
 
   correspondence: {
@@ -911,7 +1015,27 @@ export const lt: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Čia žaista partija',
+    sourceChesscom: 'Importuota iš Chess.com',
+    sourceLichess: 'Importuota iš Lichess',
+    sourcePgn: 'Įklijuotas PGN',
+    depth: 'gylis {n}',
+    accuracy: 'tikslumas: {n} %',
+    unshareAria: 'Nebesidalyti analize {blancs} – {noirs}',
+    shareAria: 'Dalytis analize {blancs} – {noirs}',
+    title: 'Tavo analizės',
+    unshare: 'Nebesidalyti: nuoroda nustos veikti',
+    share: 'Dalytis nuoroda, be paskyros',
+    forget: 'Pamiršti šią analizę',
+    forgetNamed: 'Pamiršti analizę {blancs} – {noirs}',
+    removeFailed: 'Atšaukti nepavyko.',
+    linkRemoved: 'Nuoroda atšaukta',
+    linkRemovedHint: 'Analizės šia nuoroda atverti nebegalima.',
+    shareFailed: 'Pasidalyti nepavyko.',
     linkCopied: 'Nuoroda nukopijuota',
+    shareLink: 'Dalijimosi nuoroda',
+    deleteFailed: 'Ištrinti nepavyko.',
+    hint: 'Jau apskaičiuotos: atsiveria iš karto, variklis neskaičiuoja iš naujo.',
   },
 
   streak: {
@@ -1033,6 +1157,7 @@ export const lt: Traduction = {
     eloAndPeak: 'Elo {elo} · aukščiausias {record}',
     statistics: 'Statistika',
     memberSinceDate: 'Narys nuo {date}',
+    deleteFailed: 'Ištrinti nepavyko.',
     noSuchAccount: 'Nėra paskyros vardu „{pseudo}“.',
     serviceDown: 'Profilių paslauga neatsako. Bandyk po akimirkos.',
     seeLeaderboard: 'Žiūrėti lyderių lentelę',
@@ -1437,6 +1562,7 @@ export const lt: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Baigti',
     carryOn: 'Tęsti',
   },
 
@@ -1662,6 +1788,53 @@ export const lt: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Puikus',
+      description: 'Teisinga auka: atiduodi figūrą, ir pozicija atlygina su kaupu.',
+    },
+    great: {
+      label: 'Stiprus ėjimas',
+      description: 'Vienintelis ėjimas, kuris laikė: kiti atidavė dalį pranašumo.',
+    },
+    best: {
+      label: 'Geriausias ėjimas',
+      description: 'Pirmas variklio pasirinkimas.',
+    },
+    excellent: {
+      label: 'Šaunus',
+      description: 'Toks pat geras kaip geriausias, skirtumas nepastebimas.',
+    },
+    good: {
+      label: 'Geras ėjimas',
+      description: 'Sveikas ėjimas, beveik nieko nekainuojantis.',
+    },
+    book: {
+      label: 'Teorinis ėjimas',
+      description: 'Debiutų teorijos ėjimas, žaidžiamas labai seniai.',
+    },
+    forced: {
+      label: 'Priverstinis ėjimas',
+      description: 'Vienintelis leistinas ėjimas: pasirinkimo nebuvo.',
+    },
+    inaccuracy: {
+      label: 'Netikslumas',
+      description: 'Žaidžiamas, bet silpnesnis: dalis pranašumo dingsta.',
+    },
+    mistake: {
+      label: 'Klaida',
+      description: 'Aiški klaida: įvertinimas pastebimai pasikeičia.',
+    },
+    blunder: {
+      label: 'Šiurkšti klaida',
+      description: 'Prarasta medžiaga arba vienu ėjimu sugadinta pozicija.',
+    },
+    miss: {
+      label: 'Praleista pergalė',
+      description: 'Praleista proga: pergalė arba matas buvo ranka pasiekiami.',
+    },
+  },
+
   niveaux: {
     debutant: 'Pradedantysis',
     club: 'Klubas',
@@ -1714,6 +1887,7 @@ export const lt: Traduction = {
     settings: 'Nustatymai',
     puzzles: 'Uždaviniai',
     rush: 'Puzzle rush',
+    duel: 'Uždavinių dvikova',
     stats: 'Statistika',
     tournaments: 'Turnyrai',
     computerTournament: 'Turnyras su kompiuteriu',

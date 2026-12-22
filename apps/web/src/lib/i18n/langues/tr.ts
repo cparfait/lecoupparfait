@@ -93,6 +93,7 @@ export const tr: Traduction = {
     glossaryHint: 'terimler, açıklanmış',
     puzzlesHint: 'taktik, senin seviyende',
     puzzleRushHint: 'olabildiğince çok, süreye karşı',
+    puzzleDuel: 'Bulmaca düellosu',
     dailyChallengeHint: 'herkes için aynı konum',
     analyseGameHint: 'hamle hamle, gerekçeleriyle',
     studiesHint: 'notlandırdığın konumlar',
@@ -909,20 +910,82 @@ export const tr: Traduction = {
   },
 
   session: {
+    badge: 'seans',
+    opponentLevel: '{elo} Elo · seviye {niveau}',
+    atThisTier: 'bu basamakta: {n}',
     title: 'Antrenman oyunu',
+    countOne: '{n} seans',
+    countMany: '{n} seans',
+    intro:
+      'Bilgisayara karşı bir parti: seviyene uygun rakip, önceden söylenen bir tema ve temanın nerede çıktığını söyleyen bir özet.',
+    whichLevel: 'Hangi seviyede',
+    opponentBefore: 'Rakibin:',
+    opponentAfter:
+      ', yaklaşık {elo} Elo, yani aşağı yukarı senin seviyen. Seans bir güç sınavı değildir: rakip çok güçlüyse tema hiç çıkmaz.',
+    whichTheme: 'Hangi tema',
+    pickForMe: 'Benim için seç',
     beforeStarting: 'Başlamadan önce',
     commentEachMove: 'Her hamleyi yorumla',
+    commentEachMoveHint:
+      'Her hamlenden sonra nedenleriyle en iyi üç seçenek ve okla gösterilen öneri. Onsuz da güzel oynanır.',
+    whatYouWatch: 'Neye dikkat ediyorsun',
+    atTheEnd: 'Sonunda',
+    debriefPromise:
+      'Özet, “{theme}” temasının lehine ve aleyhine çıktığı konumları sayar ve hangi hamlelerde olduğunu söyler.',
+    start: 'Seansı başlat',
+    pickTheme: 'Bir tema seç',
   },
 
   coach: {
     opening: 'Açılış',
+    stop: 'Durdur',
   },
 
   revoir: {
     nav: 'Tekrar edilecek hatalarım',
     navHint: 'Kendi hataların, doğru zamanda yeniden karşında',
+    metaTitle: 'Tekrar edilecek hatalarım',
+    metaDesc: 'Analizlerindeki hatalar, doğru oynayana kadar artan aralıklarla geri gelir.',
+    title: 'Tekrar edilecek hatalarım',
+    intro:
+      'Analizlerindeki hatalar buraya gelir. Hamleyi bulursan konum daha sonra döner; bulamazsan yarın.',
+    dueToday: 'Bugün tekrar: {n}',
+    box: 'Kutu {n} / {max}',
+    findBetter: '{coup} hamlesinden iyisini bul',
+    findBetterHint: 'Bu konumda bunu oynadın. Daha iyisi vardı.',
+    dontKnow: 'Göremiyorum',
+    notThis: 'Bu değil.',
+    foundTitle: 'Buldun',
+    foundHint: 'Geri dönüş: {date}.',
+    missedTitle: 'Bu sefer olmadı',
+    missedHint: 'Yarın geri gelecek.',
+    bestWas: 'En iyi hamle:',
+    youPlayed: 'Senin partinde:',
+    why: 'Neden',
     next: 'Sonraki konum',
+    finish: 'Bitir',
+    doneTitle: 'Tekrar bitti',
+    doneScore: 'Bugün bulunan: {ok} / {n}.',
+    doneHint: 'Kaçırdıkların yarın, diğerleri daha sonra döner.',
+    backToProgress: 'Gelişim sayfasına dön',
+    nothingDue: 'Bugün tekrar yok',
+    nothingDueHint: 'Sonraki tekrar: {date}.',
+    noAnalysis: 'Henüz analiz yok',
+    noAnalysisHint:
+      'Giriş yapıp bir partini analiz et: hataları, doğru oynayana kadar tekrar etmen için buraya gelir.',
     analyse: 'Bir oyunu analiz et',
+    noMistake: 'Hata bulunmadı',
+    noMistakeHint: 'Kayıtlı analizlerinde sana ait hata yok ya da rengin bilinmiyordu.',
+    catchingUp: 'Analizlerindeki hatalar aranıyor…',
+    loadFailed: 'Hataların yüklenemedi.',
+    needsAccount: 'Hatalarını tekrar etmek için hesap gerekir',
+    needsAccountHint:
+      'Hataların kayıtlı analizlerinden gelir ve tekrar seni ertesi gün bulmalıdır: kimin olduklarını bilmemiz gerekir.',
+    gateTitle: 'Hatalarını tekrar etmek için hesap gerekir',
+    gateWhy: 'Konumlar kayıtlı analizlerinden gelir ve takvim seni günden güne hatırlamalıdır.',
+    gain1: 'Analiz ettiğin her partideki hataların',
+    gain2: 'Buldukça 1, 2, 4, 8, sonra 16 gün arayla döner',
+    gain3: 'Konumu oynadıktan sonra her hatanın açıklaması',
   },
 
   rush: {
@@ -953,6 +1016,35 @@ export const tr: Traduction = {
     playAgain: 'Tekrar oyna',
     changeMode: 'Modu değiştir',
     stopRun: 'Durdur',
+  },
+
+  duel: {
+    title: 'Bulmaca düellosu',
+    hint: 'Aynı bulmacalar, üç dakika, en çok üç hata. Daha çok çözen kazanır.',
+    challenge: 'Meydan oku',
+    challengeFriend: 'Bir arkadaşa meydan oku',
+    noFriends: 'Meydan okuyacak kimse yok',
+    noFriendsHint: 'Bir arkadaş ekle, sonra buraya dön.',
+    addFriend: 'Arkadaş ekle',
+    needsAccount: 'Düello için hesap gerekir',
+    from: '{pseudo} seni bulmaca düellosuna çağırıyor',
+    detail: '{n} dk · aynı bulmacalar',
+    waitingAnswer: '{pseudo} yanıtı bekleniyor…',
+    waitingPlayer: '{pseudo} bekleniyor…',
+    waitingHint: 'İkiniz de burada olunca düello başlar.',
+    declined: '{pseudo} kabul etmedi.',
+    gone: 'Bu düello artık yok',
+    allDuels: 'Bir arkadaş seç',
+    getReady: 'Hazır mısın?',
+    seriesOver: 'Bitirdin!',
+    waitingEnd: '{pseudo} hâlâ oynuyor.',
+    won: 'Kazandın!',
+    lost: 'Kaybettin',
+    draw: 'Berabere',
+    fewerErrors: 'Sonucu hatalar belirledi.',
+    rematch: 'Rövanş',
+    stop: 'Durdur',
+    offline: 'Bağlantı koptu. Yeniden deneniyor…',
   },
 
   correspondence: {
@@ -994,7 +1086,27 @@ export const tr: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Burada oynanan parti',
+    sourceChesscom: 'Chess.com’dan aktarıldı',
+    sourceLichess: 'Lichess’ten aktarıldı',
+    sourcePgn: 'Yapıştırılan PGN',
+    depth: 'derinlik {n}',
+    accuracy: 'isabet: %{n}',
+    unshareAria: '{blancs} – {noirs} analizinin paylaşımını durdur',
+    shareAria: '{blancs} – {noirs} analizini paylaş',
+    title: 'Analizlerin',
+    unshare: 'Paylaşımı durdur: bağlantı çalışmaz olur',
+    share: 'Bağlantıyla paylaş, hesap gerekmez',
+    forget: 'Bu analizi unut',
+    forgetNamed: '{blancs} – {noirs} analizini unut',
+    removeFailed: 'Geri çekilemedi.',
+    linkRemoved: 'Bağlantı kaldırıldı',
+    linkRemovedHint: 'Analize artık bu bağlantıyla ulaşılamaz.',
+    shareFailed: 'Paylaşılamadı.',
     linkCopied: 'Bağlantı kopyalandı',
+    shareLink: 'Paylaşım bağlantısı',
+    deleteFailed: 'Silinemedi.',
+    hint: 'Zaten hesaplandı: hemen açılırlar, motor yeniden çalışmaz.',
   },
 
   streak: {
@@ -1133,6 +1245,7 @@ export const tr: Traduction = {
     strengths: 'Güçlü yanlar',
     weaknesses: 'Geliştirilecekler',
     memberSinceDate: 'Üyelik: {date}',
+    deleteFailed: 'Silinemedi.',
     noSuchAccount: '“{pseudo}” adlı hesap yok.',
     serviceDown: 'Profil hizmeti yanıt vermiyor. Biraz sonra dene.',
     seeLeaderboard: 'Sıralamayı gör',
@@ -1542,6 +1655,7 @@ export const tr: Traduction = {
 
   lessonExtra: {
     showMe: 'Bana göster',
+    finish: 'Bitir',
     carryOn: 'Devam et',
   },
 
@@ -1769,27 +1883,47 @@ export const tr: Traduction = {
   qualites: {
     brilliant: {
       label: 'Parlak',
+      description: 'Doğru bir feda: malzeme verirsin, konum fazlasıyla geri öder.',
     },
     great: {
       label: 'Tek hamle',
+      description: 'Tutan tek hamle: diğerleri üstünlüğün bir kısmını veriyordu.',
     },
     best: {
       label: 'En iyi hamle',
+      description: 'Motorun ilk tercihi.',
     },
     excellent: {
       label: 'Mükemmel',
+      description: 'En iyisi kadar iyi, fark sezilmez.',
+    },
+    good: {
+      label: 'İyi hamle',
+      description: 'Neredeyse hiçbir şeye mal olmayan sağlam bir hamle.',
+    },
+    book: {
+      label: 'Kitap hamlesi',
+      description: 'Çok uzun zamandır oynanan bir açılış teorisi hamlesi.',
+    },
+    forced: {
+      label: 'Zorunlu hamle',
+      description: 'Tek yasal hamle: seçenek yoktu.',
     },
     inaccuracy: {
       label: 'Küçük yanlış',
+      description: 'Oynanır ama daha zayıf: üstünlüğün bir kısmı gider.',
     },
     mistake: {
       label: 'Hata',
+      description: 'Açık bir hata: değerlendirme belirgin biçimde değişir.',
     },
     blunder: {
       label: 'Büyük hata',
+      description: 'Malzeme kaybı ya da tek hamlede bozulan konum.',
     },
     miss: {
       label: 'Kaçırılan fırsat',
+      description: 'Kaçan fırsat: kazanç ya da mat elinin altındaydı.',
     },
   },
 
@@ -1845,6 +1979,7 @@ export const tr: Traduction = {
     settings: 'Tercihler',
     puzzles: 'Problemler',
     rush: 'Puzzle rush',
+    duel: 'Bulmaca düellosu',
     stats: 'İstatistikler',
     tournaments: 'Turnuvalar',
     computerTournament: 'Bilgisayara karşı turnuva',

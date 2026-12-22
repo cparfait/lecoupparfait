@@ -89,6 +89,7 @@ export const ko: Traduction = {
     glossaryHint: '쉽게 설명한 용어',
     puzzlesHint: '내 수준에 맞는 전술',
     puzzleRushHint: '시간 안에 최대한 많이',
+    puzzleDuel: '퍼즐 대결',
     dailyChallengeHint: '모두에게 같은 포지션',
     analyseGameHint: '한 수씩, 이유와 함께',
     studiesHint: '주석을 단 내 포지션',
@@ -589,6 +590,7 @@ export const ko: Traduction = {
     keyMoments: '결정적 순간',
     analyse: '분석 시작',
     analysing: '분석 중…',
+    bestMove: '최선의 수',
     yourMove: '내 수',
   },
 
@@ -602,6 +604,17 @@ export const ko: Traduction = {
     whatYouCouldPlay: '둘 수 있었던 수',
     played: '둔 수',
     mode: '해설 모드',
+  },
+
+  quality: {
+    brilliant: '탁월한 수',
+    great: '훌륭한 수',
+    best: '최선의 수',
+    excellent: '매우 좋은 수',
+    inaccuracy: '부정확한 수',
+    mistake: '실수',
+    blunder: '큰 실수',
+    miss: '놓친 승리',
   },
 
   legend: {
@@ -818,20 +831,81 @@ export const ko: Traduction = {
   },
 
   session: {
+    badge: '세션',
+    opponentLevel: '{elo} Elo · 레벨 {niveau}',
+    atThisTier: '이 단계에서: {n}',
     title: '훈련 대국',
+    countOne: '세션 {n}회',
+    countMany: '세션 {n}회',
+    intro:
+      '컴퓨터와 두는 한 판입니다. 비슷한 수준의 상대와 미리 정한 주제로 두고, 끝나면 그 주제가 어디서 나왔는지 알려 줍니다.',
+    whichLevel: '어떤 수준으로',
+    opponentBefore: '상대:',
+    opponentAfter:
+      ', 약 {elo} Elo로 내 수준과 비슷합니다. 실력 시험이 아닙니다. 상대가 너무 강하면 주제가 나올 기회가 없습니다.',
+    whichTheme: '어떤 주제로',
+    pickForMe: '대신 골라 주기',
     beforeStarting: '시작하기 전에',
     commentEachMove: '모든 수 해설',
+    commentEachMoveHint:
+      '내가 둘 때마다 이유와 함께 가장 좋은 세 가지 수를 보여 주고, 추천 수는 화살표로 표시합니다. 없어도 재미있습니다.',
+    whatYouWatch: '눈여겨볼 것',
+    atTheEnd: '끝나면',
+    debriefPromise:
+      '“{theme}”이(가) 나에게 유리하거나 불리하게 나온 포지션을 세고, 어떤 수였는지 알려 줍니다.',
+    start: '세션 시작',
+    pickTheme: '주제를 고르세요',
   },
 
   coach: {
     opening: '오프닝',
+    stop: '그만하기',
   },
 
   revoir: {
     nav: '복습할 내 실수',
     navHint: '내가 한 실수를 알맞은 때에 다시',
+    metaTitle: '복습할 내 실수',
+    metaDesc: '분석에서 찾은 실수가 바르게 둘 때까지 점점 긴 간격으로 돌아옵니다.',
+    title: '복습할 내 실수',
+    intro: '분석에서 찾은 실수가 여기로 돌아옵니다. 수를 찾으면 나중에, 놓치면 내일 다시 나옵니다.',
+    dueToday: '오늘 복습: {n}',
+    box: '상자 {n} / {max}',
+    findBetter: '{coup}보다 좋은 수 찾기',
+    findBetterHint: '이 포지션에서 둔 수입니다. 더 좋은 수가 있었습니다.',
+    dontKnow: '모르겠어요',
+    notThis: '그 수가 아닙니다.',
+    foundTitle: '찾았습니다',
+    foundHint: '다시 나오는 날: {date}',
+    missedTitle: '이번에는 아쉽네요',
+    missedHint: '내일 다시 나옵니다.',
+    bestWas: '최선의 수:',
+    youPlayed: '내 대국에서:',
+    why: '이유',
     next: '다음 포지션',
+    finish: '끝내기',
+    doneTitle: '복습 완료',
+    doneScore: '오늘 찾은 수: {ok} / {n}',
+    doneHint: '놓친 것은 내일, 나머지는 나중에 돌아옵니다.',
+    backToProgress: '성장 페이지로 돌아가기',
+    nothingDue: '오늘은 복습할 것이 없습니다',
+    nothingDueHint: '다음 복습: {date}',
+    noAnalysis: '아직 분석이 없습니다',
+    noAnalysisHint:
+      '로그인한 상태로 내 대국을 분석하면 실수가 여기로 오고, 바르게 둘 때까지 복습할 수 있습니다.',
     analyse: '대국 분석',
+    noMistake: '실수를 찾지 못했습니다',
+    noMistakeHint: '저장된 분석에 내 실수가 없거나 내 색을 알 수 없었습니다.',
+    catchingUp: '분석에서 실수를 찾는 중…',
+    loadFailed: '실수를 불러오지 못했습니다.',
+    needsAccount: '실수 복습에는 계정이 필요합니다',
+    needsAccountHint:
+      '실수는 저장된 분석에서 나오고, 다음 날에도 나를 찾아와야 하므로 누구의 것인지 알아야 합니다.',
+    gateTitle: '실수 복습에는 계정이 필요합니다',
+    gateWhy: '포지션은 저장된 분석에서 나오고, 일정은 날마다 나를 기억해야 합니다.',
+    gain1: '분석한 모든 대국에서 골라낸 내 실수',
+    gain2: '찾아내는 동안 1, 2, 4, 8, 16일 뒤에 다시 나옵니다',
+    gain3: '포지션을 두고 나면 실수마다 설명이 나옵니다',
   },
 
   rush: {
@@ -862,6 +936,35 @@ export const ko: Traduction = {
     playAgain: '다시 하기',
     changeMode: '모드 변경',
     stopRun: '그만하기',
+  },
+
+  duel: {
+    title: '퍼즐 대결',
+    hint: '같은 퍼즐, 3분, 실수는 세 번까지. 더 많이 푼 사람이 이깁니다.',
+    challenge: '도전',
+    challengeFriend: '친구에게 도전',
+    noFriends: '아직 도전할 상대가 없습니다',
+    noFriendsHint: '친구를 추가한 뒤 돌아오세요.',
+    addFriend: '친구 추가',
+    needsAccount: '대결에는 계정이 필요합니다',
+    from: '{pseudo}님이 퍼즐 대결을 신청했습니다',
+    detail: '{n}분 · 같은 퍼즐',
+    waitingAnswer: '{pseudo}님의 답을 기다리는 중…',
+    waitingPlayer: '{pseudo}님을 기다리는 중…',
+    waitingHint: '두 사람이 모두 오면 대결이 시작됩니다.',
+    declined: '{pseudo}님이 거절했습니다.',
+    gone: '이 대결은 더 이상 없습니다',
+    allDuels: '친구 고르기',
+    getReady: '준비됐나요?',
+    seriesOver: '끝냈습니다!',
+    waitingEnd: '{pseudo}님은 아직 푸는 중입니다.',
+    won: '이겼습니다!',
+    lost: '졌습니다',
+    draw: '무승부',
+    fewerErrors: '실수 수로 결정되었습니다.',
+    rematch: '다시 대결',
+    stop: '그만하기',
+    offline: '연결이 끊겼습니다. 다시 시도하는 중…',
   },
 
   correspondence: {
@@ -903,7 +1006,27 @@ export const ko: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: '여기서 둔 대국',
+    sourceChesscom: 'Chess.com에서 가져옴',
+    sourceLichess: 'Lichess에서 가져옴',
+    sourcePgn: '붙여 넣은 PGN',
+    depth: '깊이 {n}',
+    accuracy: '정확도: {n}%',
+    unshareAria: '{blancs} – {noirs} 분석 공유 중지',
+    shareAria: '{blancs} – {noirs} 분석 공유',
+    title: '내 분석',
+    unshare: '공유 중지: 링크가 작동하지 않게 됩니다',
+    share: '링크로 공유, 계정 불필요',
+    forget: '이 분석 지우기',
+    forgetNamed: '{blancs} – {noirs} 분석 지우기',
+    removeFailed: '취소하지 못했습니다.',
+    linkRemoved: '링크를 취소했습니다',
+    linkRemovedHint: '이 링크로는 더 이상 분석을 열 수 없습니다.',
+    shareFailed: '공유하지 못했습니다.',
     linkCopied: '링크를 복사했습니다',
+    shareLink: '공유 링크',
+    deleteFailed: '삭제하지 못했습니다.',
+    hint: '이미 계산되어 바로 열립니다. 엔진이 다시 계산하지 않습니다.',
   },
 
   streak: {
@@ -1023,6 +1146,7 @@ export const ko: Traduction = {
     eloAndPeak: 'Elo {elo} · 최고 {record}',
     statistics: '통계',
     memberSinceDate: '{date}부터 회원',
+    deleteFailed: '삭제하지 못했습니다.',
     noSuchAccount: '‘{pseudo}’ 계정이 없습니다.',
     serviceDown: '프로필 서비스가 응답하지 않습니다. 잠시 후 다시 시도하세요.',
     seeLeaderboard: '순위표 보기',
@@ -1424,6 +1548,7 @@ export const ko: Traduction = {
   },
 
   lessonExtra: {
+    finish: '끝내기',
     carryOn: '계속',
   },
 
@@ -1646,6 +1771,53 @@ export const ko: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: '탁월한 수',
+      description: '올바른 희생입니다. 기물을 내주면 포지션이 넉넉히 돌려줍니다.',
+    },
+    great: {
+      label: '훌륭한 수',
+      description: '버틸 수 있는 유일한 수입니다. 다른 수는 우위를 일부 잃었습니다.',
+    },
+    best: {
+      label: '최선의 수',
+      description: '엔진의 첫 번째 선택입니다.',
+    },
+    excellent: {
+      label: '매우 좋은 수',
+      description: '최선과 거의 같으며 차이를 느낄 수 없습니다.',
+    },
+    good: {
+      label: '좋은 수',
+      description: '거의 손해가 없는 건실한 수입니다.',
+    },
+    book: {
+      label: '이론 수',
+      description: '아주 오래전부터 두어 온 오프닝 이론의 수입니다.',
+    },
+    forced: {
+      label: '강제된 수',
+      description: '둘 수 있는 유일한 수입니다. 선택의 여지가 없었습니다.',
+    },
+    inaccuracy: {
+      label: '부정확한 수',
+      description: '둘 만하지만 조금 못합니다. 우위의 일부가 사라집니다.',
+    },
+    mistake: {
+      label: '실수',
+      description: '분명한 실수입니다. 평가가 눈에 띄게 바뀝니다.',
+    },
+    blunder: {
+      label: '큰 실수',
+      description: '한 수에 기물을 잃거나 포지션을 망쳤습니다.',
+    },
+    miss: {
+      label: '놓친 승리',
+      description: '놓친 기회입니다. 승리나 메이트가 가까이 있었습니다.',
+    },
+  },
+
   niveaux: {
     debutant: '초급',
     club: '클럽',
@@ -1698,6 +1870,7 @@ export const ko: Traduction = {
     settings: '설정',
     puzzles: '퍼즐',
     rush: 'Puzzle rush',
+    duel: '퍼즐 대결',
     stats: '통계',
     tournaments: '토너먼트',
     computerTournament: '컴퓨터와의 토너먼트',

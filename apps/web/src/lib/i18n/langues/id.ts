@@ -89,6 +89,7 @@ export const id: Traduction = {
     glossaryHint: 'istilah yang dijelaskan',
     puzzlesHint: 'taktik sesuai levelmu',
     puzzleRushHint: 'sebanyak mungkin, melawan waktu',
+    puzzleDuel: 'Duel teka-teki',
     dailyChallengeHint: 'posisi yang sama untuk semua',
     analyseGameHint: 'langkah demi langkah, beserta alasannya',
     studiesHint: 'posisi beranotasimu',
@@ -603,6 +604,7 @@ export const id: Traduction = {
     keyMoments: 'Momen penting',
     analyse: 'Mulai analisis',
     analysing: 'Menganalisis…',
+    bestMove: 'Langkah terbaik',
     yourMove: 'Langkahmu',
   },
 
@@ -616,6 +618,17 @@ export const id: Traduction = {
     whatYouCouldPlay: 'Yang bisa kamu mainkan',
     played: 'dimainkan',
     mode: 'Mode komentar',
+  },
+
+  quality: {
+    brilliant: 'Brilian',
+    great: 'Langkah hebat',
+    best: 'Langkah terbaik',
+    excellent: 'Sangat baik',
+    inaccuracy: 'Kurang akurat',
+    mistake: 'Kesalahan',
+    blunder: 'Blunder',
+    miss: 'Kemenangan terlewat',
   },
 
   legend: {
@@ -838,20 +851,84 @@ export const id: Traduction = {
   },
 
   session: {
+    badge: 'sesi',
+    opponentLevel: '{elo} Elo · level {niveau}',
+    atThisTier: 'di tingkat ini: {n}',
     title: 'Partai latihan',
+    countOne: '{n} sesi',
+    countMany: '{n} sesi',
+    intro:
+      'Satu partai lawan komputer: lawan setara, tema yang diumumkan lebih dulu, dan ringkasan yang memberi tahu di mana tema itu muncul.',
+    whichLevel: 'Di level berapa',
+    opponentBefore: 'Lawanmu:',
+    opponentAfter:
+      ', sekitar {elo} Elo, kira-kira setara denganmu. Sesi bukan uji kekuatan: kalau lawan terlalu kuat, temanya tidak pernah muncul.',
+    whichTheme: 'Tentang tema apa',
+    pickForMe: 'Pilihkan untukku',
     beforeStarting: 'Sebelum mulai',
     commentEachMove: 'Komentari setiap langkah',
+    commentEachMoveHint:
+      'Setelah tiap langkahmu, tiga pilihan terbaik beserta alasannya, dan yang disarankan diberi panah. Tanpa itu pun tetap enak dimainkan.',
+    whatYouWatch: 'Yang kamu perhatikan',
+    atTheEnd: 'Di akhir',
+    debriefPromise:
+      'Ringkasan akan menghitung posisi tempat “{theme}” muncul, untukmu dan melawanmu, dan menyebut langkahnya.',
+    start: 'Mulai sesi',
+    pickTheme: 'Pilih tema',
   },
 
   coach: {
     opening: 'Pembukaan',
+    stop: 'Berhenti',
   },
 
   revoir: {
     nav: 'Kesalahanku untuk diulang',
     navHint: 'Kesalahanmu sendiri, muncul lagi di saat yang tepat',
+    metaTitle: 'Kesalahanku untuk diulang',
+    metaDesc:
+      'Kesalahan dari analisismu kembali dengan jarak makin panjang sampai kamu memainkannya dengan benar.',
+    title: 'Kesalahanku untuk diulang',
+    intro:
+      'Kesalahan dari analisismu datang ke sini. Temukan langkahnya dan posisi kembali nanti; kalau tidak, besok.',
+    dueToday: 'Diulang hari ini: {n}',
+    box: 'Kotak {n} dari {max}',
+    findBetter: 'Temukan yang lebih baik dari {coup}',
+    findBetterHint: 'Itu yang kamu mainkan di posisi ini. Ada yang lebih baik.',
+    dontKnow: 'Aku tidak melihatnya',
+    notThis: 'Bukan yang itu.',
+    foundTitle: 'Ketemu',
+    foundHint: 'Kembali: {date}.',
+    missedTitle: 'Belum kali ini',
+    missedHint: 'Kembali besok.',
+    bestWas: 'Langkah terbaik:',
+    youPlayed: 'Di partaimu:',
+    why: 'Mengapa',
     next: 'Posisi berikutnya',
+    finish: 'Selesai',
+    doneTitle: 'Pengulangan selesai',
+    doneScore: 'Ditemukan hari ini: {ok} dari {n}.',
+    doneHint: 'Yang terlewat kembali besok, yang lain nanti.',
+    backToProgress: 'Kembali ke Kemajuan',
+    nothingDue: 'Tidak ada yang diulang hari ini',
+    nothingDueHint: 'Pengulangan berikutnya: {date}.',
+    noAnalysis: 'Belum ada analisis',
+    noAnalysisHint:
+      'Masuk lalu analisis salah satu partaimu: kesalahannya datang ke sini sampai kamu memainkannya dengan benar.',
     analyse: 'Analisis partai',
+    noMistake: 'Tidak ada kesalahan',
+    noMistakeHint: 'Analisis tersimpanmu tidak berisi kesalahanmu, atau warnamu tidak diketahui.',
+    catchingUp: 'Mencari kesalahan di analisismu…',
+    loadFailed: 'Kesalahanmu tidak bisa dimuat.',
+    needsAccount: 'Mengulang kesalahan membutuhkan akun',
+    needsAccountHint:
+      'Kesalahan diambil dari analisis tersimpanmu, dan pengulangan harus menemukanmu esok hari: perlu diketahui milik siapa.',
+    gateTitle: 'Mengulang kesalahan membutuhkan akun',
+    gateWhy:
+      'Posisinya diambil dari analisis tersimpanmu, dan jadwalnya harus mengingatmu dari hari ke hari.',
+    gain1: 'Kesalahanmu dari setiap partai yang kamu analisis',
+    gain2: 'Kembali setelah 1, 2, 4, 8, lalu 16 hari selama kamu menemukannya',
+    gain3: 'Penjelasan tiap kesalahan setelah posisinya kamu mainkan',
   },
 
   rush: {
@@ -882,6 +959,35 @@ export const id: Traduction = {
     playAgain: 'Main lagi',
     changeMode: 'Ganti mode',
     stopRun: 'Hentikan',
+  },
+
+  duel: {
+    title: 'Duel teka-teki',
+    hint: 'Teka-teki yang sama, tiga menit, paling banyak tiga kesalahan. Yang memecahkan lebih banyak menang.',
+    challenge: 'Tantang',
+    challengeFriend: 'Tantang teman',
+    noFriends: 'Belum ada yang bisa ditantang',
+    noFriendsHint: 'Tambahkan teman, lalu kembali ke sini.',
+    addFriend: 'Tambah teman',
+    needsAccount: 'Duel membutuhkan akun',
+    from: '{pseudo} menantangmu duel teka-teki',
+    detail: '{n} mnt · teka-teki yang sama',
+    waitingAnswer: 'Menunggu jawaban {pseudo}…',
+    waitingPlayer: 'Menunggu {pseudo}…',
+    waitingHint: 'Duel dimulai begitu kalian berdua hadir.',
+    declined: '{pseudo} menolak.',
+    gone: 'Duel ini sudah tidak ada',
+    allDuels: 'Pilih teman',
+    getReady: 'Siap?',
+    seriesOver: 'Kamu selesai!',
+    waitingEnd: '{pseudo} masih bermain.',
+    won: 'Kamu menang!',
+    lost: 'Kamu kalah',
+    draw: 'Seri',
+    fewerErrors: 'Ditentukan oleh kesalahan.',
+    rematch: 'Tanding ulang',
+    stop: 'Berhenti',
+    offline: 'Koneksi terputus. Mencoba lagi…',
   },
 
   correspondence: {
@@ -923,7 +1029,27 @@ export const id: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partai yang dimainkan di sini',
+    sourceChesscom: 'Diimpor dari Chess.com',
+    sourceLichess: 'Diimpor dari Lichess',
+    sourcePgn: 'PGN tempelan',
+    depth: 'kedalaman {n}',
+    accuracy: 'akurasi: {n}%',
+    unshareAria: 'Berhenti membagikan analisis {blancs} – {noirs}',
+    shareAria: 'Bagikan analisis {blancs} – {noirs}',
+    title: 'Analisismu',
+    unshare: 'Berhenti membagikan: tautannya tidak berfungsi lagi',
+    share: 'Bagikan lewat tautan, tanpa akun',
+    forget: 'Lupakan analisis ini',
+    forgetNamed: 'Lupakan analisis {blancs} – {noirs}',
+    removeFailed: 'Tidak bisa ditarik.',
+    linkRemoved: 'Tautan ditarik',
+    linkRemovedHint: 'Analisis tidak bisa dibuka lagi lewat tautan itu.',
+    shareFailed: 'Tidak bisa dibagikan.',
     linkCopied: 'Tautan disalin',
+    shareLink: 'Tautan berbagi',
+    deleteFailed: 'Tidak bisa dihapus.',
+    hint: 'Sudah dihitung: langsung terbuka, mesin tidak bekerja lagi.',
   },
 
   streak: {
@@ -1045,6 +1171,7 @@ export const id: Traduction = {
     eloAndPeak: 'Elo {elo} · tertinggi {record}',
     statistics: 'Statistik',
     memberSinceDate: 'Anggota sejak {date}',
+    deleteFailed: 'Tidak bisa dihapus.',
     noSuchAccount: 'Tidak ada akun bernama “{pseudo}”.',
     serviceDown: 'Layanan profil tidak merespons. Coba sebentar lagi.',
     seeLeaderboard: 'Lihat papan peringkat',
@@ -1452,6 +1579,7 @@ export const id: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Selesai',
     carryOn: 'Lanjutkan',
   },
 
@@ -1679,6 +1807,53 @@ export const id: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Brilian',
+      description: 'Pengorbanan yang benar: kamu memberi materi dan posisinya membayar berlipat.',
+    },
+    great: {
+      label: 'Langkah hebat',
+      description: 'Satu-satunya langkah yang bertahan: yang lain melepas sebagian keunggulan.',
+    },
+    best: {
+      label: 'Langkah terbaik',
+      description: 'Pilihan pertama mesin.',
+    },
+    excellent: {
+      label: 'Sangat baik',
+      description: 'Sebaik yang terbaik, selisihnya tidak terasa.',
+    },
+    good: {
+      label: 'Langkah bagus',
+      description: 'Langkah sehat yang hampir tidak merugikan.',
+    },
+    book: {
+      label: 'Langkah teori',
+      description: 'Langkah teori pembukaan, sudah sangat lama dimainkan.',
+    },
+    forced: {
+      label: 'Langkah terpaksa',
+      description: 'Satu-satunya langkah sah: tidak ada pilihan.',
+    },
+    inaccuracy: {
+      label: 'Kurang akurat',
+      description: 'Bisa dimainkan tetapi lebih lemah: sebagian keunggulan hilang.',
+    },
+    mistake: {
+      label: 'Kesalahan',
+      description: 'Kesalahan jelas: penilaian berubah nyata.',
+    },
+    blunder: {
+      label: 'Blunder',
+      description: 'Materi hilang atau posisi rusak dalam satu langkah.',
+    },
+    miss: {
+      label: 'Kemenangan terlewat',
+      description: 'Peluang terlewat: kemenangan atau mat sudah terjangkau.',
+    },
+  },
+
   niveaux: {
     debutant: 'Pemula',
     club: 'Klub',
@@ -1731,6 +1906,7 @@ export const id: Traduction = {
     settings: 'Pengaturan',
     puzzles: 'Teka-teki',
     rush: 'Puzzle rush',
+    duel: 'Duel teka-teki',
     stats: 'Statistik',
     tournaments: 'Turnamen',
     computerTournament: 'Turnamen melawan komputer',

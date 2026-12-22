@@ -89,6 +89,7 @@ export const vi: Traduction = {
     glossaryHint: 'thuật ngữ được giải thích',
     puzzlesHint: 'chiến thuật vừa sức bạn',
     puzzleRushHint: 'càng nhiều càng tốt, đua với đồng hồ',
+    puzzleDuel: 'Đấu câu đố',
     dailyChallengeHint: 'cùng một thế cờ cho mọi người',
     analyseGameHint: 'từng nước một, kèm lý do',
     studiesHint: 'các thế cờ có chú thích của bạn',
@@ -594,6 +595,7 @@ export const vi: Traduction = {
     keyMoments: 'Thời điểm then chốt',
     analyse: 'Bắt đầu phân tích',
     analysing: 'Đang phân tích…',
+    bestMove: 'Nước hay nhất',
     yourMove: 'Nước của bạn',
   },
 
@@ -607,6 +609,17 @@ export const vi: Traduction = {
     whatYouCouldPlay: 'Bạn đã có thể đi gì',
     played: 'đã đi',
     mode: 'Chế độ bình luận',
+  },
+
+  quality: {
+    brilliant: 'Xuất sắc',
+    great: 'Nước rất mạnh',
+    best: 'Nước hay nhất',
+    excellent: 'Tuyệt vời',
+    inaccuracy: 'Thiếu chính xác',
+    mistake: 'Sai lầm',
+    blunder: 'Sai lầm nghiêm trọng',
+    miss: 'Bỏ lỡ chiến thắng',
   },
 
   legend: {
@@ -828,20 +841,84 @@ export const vi: Traduction = {
   },
 
   session: {
+    badge: 'buổi tập',
+    opponentLevel: '{elo} Elo · cấp {niveau}',
+    atThisTier: 'ở bậc này: {n}',
     title: 'Ván luyện tập',
+    countOne: '{n} buổi tập',
+    countMany: '{n} buổi tập',
+    intro:
+      'Một ván với máy: đối thủ hợp trình độ, chủ đề báo trước, và phần tổng kết cho biết chủ đề đó xuất hiện ở đâu.',
+    whichLevel: 'Ở cấp nào',
+    opponentBefore: 'Đối thủ của bạn:',
+    opponentAfter:
+      ', khoảng {elo} Elo, tức gần bằng trình độ của bạn. Buổi tập không phải bài thử sức: đối thủ quá mạnh thì chủ đề không bao giờ xuất hiện.',
+    whichTheme: 'Về chủ đề nào',
+    pickForMe: 'Chọn giúp tôi',
     beforeStarting: 'Trước khi bắt đầu',
     commentEachMove: 'Bình luận từng nước đi',
+    commentEachMoveHint:
+      'Sau mỗi nước của bạn, ba lựa chọn tốt nhất kèm lý do, và nước gợi ý có mũi tên. Không bật vẫn chơi tốt.',
+    whatYouWatch: 'Điều cần để ý',
+    atTheEnd: 'Cuối buổi',
+    debriefPromise:
+      'Phần tổng kết sẽ đếm các thế cờ có “{theme}”, có lợi và bất lợi cho bạn, và cho biết ở nước nào.',
+    start: 'Bắt đầu buổi tập',
+    pickTheme: 'Chọn chủ đề',
   },
 
   coach: {
     opening: 'Khai cuộc',
+    stop: 'Dừng',
   },
 
   revoir: {
     nav: 'Lỗi của tôi cần ôn lại',
     navHint: 'Lỗi của chính bạn, trở lại đúng lúc',
+    metaTitle: 'Lỗi cần ôn của tôi',
+    metaDesc:
+      'Lỗi từ các phân tích của bạn trở lại với khoảng cách tăng dần cho đến khi bạn đi đúng.',
+    title: 'Lỗi cần ôn của tôi',
+    intro:
+      'Lỗi từ các phân tích của bạn quay về đây. Tìm ra nước đi thì thế cờ trở lại sau; bỏ lỡ thì ngày mai.',
+    dueToday: 'Cần ôn hôm nay: {n}',
+    box: 'Hộp {n} trên {max}',
+    findBetter: 'Tìm nước hay hơn {coup}',
+    findBetterHint: 'Đó là nước bạn đã đi ở thế này. Có nước hay hơn.',
+    dontKnow: 'Tôi không thấy',
+    notThis: 'Không phải nước đó.',
+    foundTitle: 'Đã tìm ra',
+    foundHint: 'Sẽ trở lại: {date}.',
+    missedTitle: 'Lần này chưa được',
+    missedHint: 'Sẽ trở lại ngày mai.',
+    bestWas: 'Nước hay nhất:',
+    youPlayed: 'Trong ván của bạn:',
+    why: 'Vì sao',
     next: 'Thế cờ tiếp theo',
+    finish: 'Kết thúc',
+    doneTitle: 'Ôn xong',
+    doneScore: 'Tìm ra hôm nay: {ok} trên {n}.',
+    doneHint: 'Câu bỏ lỡ trở lại ngày mai, các câu khác để sau.',
+    backToProgress: 'Về trang Tiến bộ',
+    nothingDue: 'Hôm nay không có gì để ôn',
+    nothingDueHint: 'Lần ôn tiếp theo: {date}.',
+    noAnalysis: 'Chưa có phân tích nào',
+    noAnalysisHint:
+      'Hãy đăng nhập và phân tích một ván của bạn: các lỗi sẽ đến đây để ôn cho đến khi bạn đi đúng.',
     analyse: 'Phân tích một ván',
+    noMistake: 'Không tìm thấy lỗi',
+    noMistakeHint: 'Các phân tích đã lưu không có lỗi nào của bạn, hoặc không rõ bạn cầm quân nào.',
+    catchingUp: 'Đang tìm lỗi trong các phân tích của bạn…',
+    loadFailed: 'Không tải được các lỗi của bạn.',
+    needsAccount: 'Ôn lỗi cần có tài khoản',
+    needsAccountHint:
+      'Lỗi lấy từ các phân tích đã lưu, và lịch ôn phải tìm lại bạn vào hôm sau: cần biết chúng là của ai.',
+    gateTitle: 'Ôn lỗi cần có tài khoản',
+    gateWhy:
+      'Các thế cờ lấy từ phân tích đã lưu của bạn, và lịch ôn phải nhớ bạn từ ngày này sang ngày khác.',
+    gain1: 'Lỗi của bạn từ mỗi ván bạn phân tích',
+    gain2: 'Trở lại sau 1, 2, 4, 8 rồi 16 ngày chừng nào bạn còn tìm ra',
+    gain3: 'Lời giải thích từng lỗi sau khi bạn chơi thế cờ',
   },
 
   rush: {
@@ -872,6 +949,35 @@ export const vi: Traduction = {
     playAgain: 'Chơi lại',
     changeMode: 'Đổi chế độ',
     stopRun: 'Dừng',
+  },
+
+  duel: {
+    title: 'Đấu câu đố',
+    hint: 'Cùng những câu đố, ba phút, tối đa ba lỗi. Ai giải nhiều hơn thì thắng.',
+    challenge: 'Thách đấu',
+    challengeFriend: 'Thách đấu một người bạn',
+    noFriends: 'Chưa có ai để thách đấu',
+    noFriendsHint: 'Hãy thêm một người bạn rồi quay lại đây.',
+    addFriend: 'Thêm bạn',
+    needsAccount: 'Đấu câu đố cần có tài khoản',
+    from: '{pseudo} thách bạn đấu câu đố',
+    detail: '{n} phút · cùng những câu đố',
+    waitingAnswer: 'Đang chờ {pseudo} trả lời…',
+    waitingPlayer: 'Đang chờ {pseudo}…',
+    waitingHint: 'Trận đấu bắt đầu khi cả hai đã có mặt.',
+    declined: '{pseudo} đã từ chối.',
+    gone: 'Trận đấu này không còn nữa',
+    allDuels: 'Chọn một người bạn',
+    getReady: 'Sẵn sàng chưa?',
+    seriesOver: 'Bạn đã xong!',
+    waitingEnd: '{pseudo} vẫn đang giải.',
+    won: 'Bạn thắng!',
+    lost: 'Bạn thua',
+    draw: 'Hòa',
+    fewerErrors: 'Phân định bằng số lỗi.',
+    rematch: 'Đấu lại',
+    stop: 'Dừng',
+    offline: 'Mất kết nối. Đang thử lại…',
   },
 
   correspondence: {
@@ -913,7 +1019,27 @@ export const vi: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Ván chơi tại đây',
+    sourceChesscom: 'Nhập từ Chess.com',
+    sourceLichess: 'Nhập từ Lichess',
+    sourcePgn: 'PGN đã dán',
+    depth: 'độ sâu {n}',
+    accuracy: 'độ chính xác: {n}%',
+    unshareAria: 'Ngừng chia sẻ phân tích {blancs} – {noirs}',
+    shareAria: 'Chia sẻ phân tích {blancs} – {noirs}',
+    title: 'Các phân tích của bạn',
+    unshare: 'Ngừng chia sẻ: liên kết sẽ không dùng được nữa',
+    share: 'Chia sẻ bằng liên kết, không cần tài khoản',
+    forget: 'Xóa phân tích này',
+    forgetNamed: 'Xóa phân tích {blancs} – {noirs}',
+    removeFailed: 'Không thu hồi được.',
+    linkRemoved: 'Đã thu hồi liên kết',
+    linkRemovedHint: 'Không thể mở phân tích bằng liên kết đó nữa.',
+    shareFailed: 'Không chia sẻ được.',
     linkCopied: 'Đã sao chép liên kết',
+    shareLink: 'Liên kết chia sẻ',
+    deleteFailed: 'Không xóa được.',
+    hint: 'Đã tính sẵn: mở lại ngay, máy không phải tính lại.',
   },
 
   streak: {
@@ -1034,6 +1160,7 @@ export const vi: Traduction = {
     eloAndPeak: 'Elo {elo} · cao nhất {record}',
     statistics: 'Thống kê',
     memberSinceDate: 'Thành viên từ {date}',
+    deleteFailed: 'Không xóa được.',
     noSuchAccount: 'Không có tài khoản tên “{pseudo}”.',
     serviceDown: 'Dịch vụ hồ sơ không trả lời. Hãy thử lại sau giây lát.',
     seeLeaderboard: 'Xem bảng xếp hạng',
@@ -1438,6 +1565,7 @@ export const vi: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Kết thúc',
     carryOn: 'Tiếp tục',
   },
 
@@ -1662,6 +1790,53 @@ export const vi: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Xuất sắc',
+      description: 'Thí quân đúng: bạn cho quân và thế cờ trả lại gấp bội.',
+    },
+    great: {
+      label: 'Nước rất mạnh',
+      description: 'Nước duy nhất giữ được: các nước khác đều mất một phần ưu thế.',
+    },
+    best: {
+      label: 'Nước hay nhất',
+      description: 'Lựa chọn đầu tiên của máy.',
+    },
+    excellent: {
+      label: 'Tuyệt vời',
+      description: 'Hay ngang nước tốt nhất, chênh lệch không đáng kể.',
+    },
+    good: {
+      label: 'Nước tốt',
+      description: 'Nước đi lành mạnh, gần như không mất gì.',
+    },
+    book: {
+      label: 'Nước lý thuyết',
+      description: 'Nước trong lý thuyết khai cuộc, được chơi từ rất lâu.',
+    },
+    forced: {
+      label: 'Nước bắt buộc',
+      description: 'Nước hợp lệ duy nhất: không có lựa chọn nào khác.',
+    },
+    inaccuracy: {
+      label: 'Thiếu chính xác',
+      description: 'Chơi được nhưng kém hơn: mất một phần ưu thế.',
+    },
+    mistake: {
+      label: 'Sai lầm',
+      description: 'Lỗi rõ ràng: đánh giá thay đổi thấy được.',
+    },
+    blunder: {
+      label: 'Sai lầm nghiêm trọng',
+      description: 'Mất quân hoặc hỏng thế cờ chỉ trong một nước.',
+    },
+    miss: {
+      label: 'Bỏ lỡ chiến thắng',
+      description: 'Cơ hội bị bỏ lỡ: chiến thắng hoặc chiếu hết đã trong tầm tay.',
+    },
+  },
+
   niveaux: {
     debutant: 'Mới chơi',
     club: 'Câu lạc bộ',
@@ -1714,6 +1889,7 @@ export const vi: Traduction = {
     settings: 'Cài đặt',
     puzzles: 'Câu đố',
     rush: 'Puzzle rush',
+    duel: 'Đấu câu đố',
     stats: 'Thống kê',
     tournaments: 'Giải đấu',
     computerTournament: 'Giải đấu với máy tính',

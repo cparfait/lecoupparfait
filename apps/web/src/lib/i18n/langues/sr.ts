@@ -89,6 +89,7 @@ export const sr: Traduction = {
     glossaryHint: 'објашњени појмови',
     puzzlesHint: 'тактика на твом нивоу',
     puzzleRushHint: 'што више можеш, против сата',
+    puzzleDuel: 'Двобој у задацима',
     dailyChallengeHint: 'иста позиција за све',
     analyseGameHint: 'потез по потез, с разлозима',
     studiesHint: 'твоје коментарисане позиције',
@@ -590,6 +591,7 @@ export const sr: Traduction = {
     keyMoments: 'Кључни тренуци',
     analyse: 'Покрени анализу',
     analysing: 'Анализирам…',
+    bestMove: 'Најбољи потез',
     yourMove: 'Твој потез',
   },
 
@@ -603,6 +605,17 @@ export const sr: Traduction = {
     whatYouCouldPlay: 'Шта се могло одиграти',
     played: 'одигран',
     mode: 'Режим коментара',
+  },
+
+  quality: {
+    brilliant: 'Бриљантан',
+    great: 'Сјајан потез',
+    best: 'Најбољи потез',
+    excellent: 'Одличан',
+    inaccuracy: 'Непрецизност',
+    mistake: 'Грешка',
+    blunder: 'Груба грешка',
+    miss: 'Пропуштена победа',
   },
 
   legend: {
@@ -821,20 +834,83 @@ export const sr: Traduction = {
   },
 
   session: {
+    badge: 'тренинг',
+    opponentLevel: '{elo} Ело · ниво {niveau}',
+    atThisTier: 'на овом степенику: {n}',
     title: 'Тренинг партија',
+    countOne: 'тренинзи: {n}',
+    countMany: 'тренинзи: {n}',
+    intro:
+      'Партија против рачунара: противник твог нивоа, тема најављена унапред и осврт који каже где се појавила.',
+    whichLevel: 'На ком нивоу',
+    opponentBefore: 'Твој противник:',
+    opponentAfter:
+      ', око {elo} Ело, дакле отприлике твој ниво. Тренинг није провера снаге: с прејаким противником тема се никад не појави.',
+    whichTheme: 'На коју тему',
+    pickForMe: 'Изабери уместо мене',
     beforeStarting: 'Пре почетка',
     commentEachMove: 'Коментариши сваки потез',
+    commentEachMoveHint:
+      'После сваког твог потеза три најбоље могућности с разлогом, а предложена са стрелицом. Добро се игра и без тога.',
+    whatYouWatch: 'На шта пазиш',
+    atTheEnd: 'На крају',
+    debriefPromise:
+      'Осврт ће избројати позиције у којима се појавило „{theme}“, за тебе и против тебе, и навести потезе.',
+    start: 'Почни тренинг',
+    pickTheme: 'Изабери тему',
   },
 
   coach: {
     opening: 'Отварање',
+    stop: 'Заустави',
   },
 
   revoir: {
     nav: 'Моје грешке за понављање',
     navHint: 'Твоје сопствене грешке, поново у правом тренутку',
+    metaTitle: 'Моје грешке за понављање',
+    metaDesc: 'Грешке из твојих анализа враћају се у све дужим размацима док их не одиграш тачно.',
+    title: 'Моје грешке за понављање',
+    intro:
+      'Грешке из твојих анализа долазе овде. Нађеш ли потез, позиција се враћа касније; ако не, сутра.',
+    dueToday: 'За данас: {n}',
+    box: 'Кутија {n} од {max}',
+    findBetter: 'Нађи боље од {coup}',
+    findBetterHint: 'То је одиграно у твојој партији. Постојало је боље.',
+    dontKnow: 'Не видим',
+    notThis: 'Није тај.',
+    foundTitle: 'Пронађено',
+    foundHint: 'Враћа се: {date}.',
+    missedTitle: 'Не овог пута',
+    missedHint: 'Враћа се сутра.',
+    bestWas: 'Најбољи потез:',
+    youPlayed: 'У твојој партији:',
+    why: 'Зашто',
     next: 'Следећа позиција',
+    finish: 'Заврши',
+    doneTitle: 'Понављање је готово',
+    doneScore: 'Пронађено данас: {ok} од {n}.',
+    doneHint: 'Промашене се враћају сутра, остале касније.',
+    backToProgress: 'Назад на Напредак',
+    nothingDue: 'Данас нема шта да се понавља',
+    nothingDueHint: 'Следеће понављање: {date}.',
+    noAnalysis: 'Још нема анализа',
+    noAnalysisHint:
+      'Анализирај своју партију док си на налогу: њене грешке ће доћи овде док их не одиграш тачно.',
     analyse: 'Анализирај партију',
+    noMistake: 'Нема грешака',
+    noMistakeHint: 'Твоје сачуване анализе немају твојих грешака или твоја боја није била позната.',
+    catchingUp: 'Тражимо грешке у твојим анализама…',
+    loadFailed: 'Твоје грешке нису учитане.',
+    needsAccount: 'За понављање грешака потребан је налог',
+    needsAccountHint:
+      'Грешке долазе из сачуваних анализа, а понављање мора да те нађе сутрадан: треба знати чије су.',
+    gateTitle: 'За понављање грешака потребан је налог',
+    gateWhy:
+      'Позиције долазе из твојих сачуваних анализа, а распоред мора да те памти из дана у дан.',
+    gain1: 'Твоје грешке из сваке партије коју анализираш',
+    gain2: 'Враћају се после 1, 2, 4, 8, па 16 дана док их налазиш',
+    gain3: 'Објашњење сваке грешке, кад одиграш позицију',
   },
 
   rush: {
@@ -865,6 +941,35 @@ export const sr: Traduction = {
     playAgain: 'Играј поново',
     changeMode: 'Промени режим',
     stopRun: 'Заустави',
+  },
+
+  duel: {
+    title: 'Двобој у задацима',
+    hint: 'Исти задаци, три минута, највише три грешке. Побеђује ко реши више.',
+    challenge: 'Изазови',
+    challengeFriend: 'Изазови пријатеља',
+    noFriends: 'Још нема кога да изазовеш',
+    noFriendsHint: 'Додај пријатеља, па се врати овде.',
+    addFriend: 'Додај пријатеља',
+    needsAccount: 'За двобој је потребан налог',
+    from: '{pseudo} те изазива на двобој',
+    detail: '{n} мин · исти задаци',
+    waitingAnswer: 'Чека се одговор: {pseudo}…',
+    waitingPlayer: 'Чека се: {pseudo}…',
+    waitingHint: 'Двобој почиње чим обоје будете ту.',
+    declined: 'Изазов је одбијен: {pseudo}.',
+    gone: 'Овај двобој више не постоји',
+    allDuels: 'Изабери пријатеља',
+    getReady: 'Може?',
+    seriesOver: 'Серија је готова!',
+    waitingEnd: '{pseudo} још игра.',
+    won: 'Победа!',
+    lost: 'Пораз',
+    draw: 'Нерешено',
+    fewerErrors: 'Одлучиле су грешке.',
+    rematch: 'Реванш',
+    stop: 'Заустави',
+    offline: 'Веза је прекинута. Покушавамо поново…',
   },
 
   correspondence: {
@@ -906,7 +1011,27 @@ export const sr: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Партија одиграна овде',
+    sourceChesscom: 'Увоз са Chess.com',
+    sourceLichess: 'Увоз са Lichess',
+    sourcePgn: 'Налепљен PGN',
+    depth: 'дубина {n}',
+    accuracy: 'прецизност: {n}%',
+    unshareAria: 'Престани да делиш анализу {blancs} – {noirs}',
+    shareAria: 'Подели анализу {blancs} – {noirs}',
+    title: 'Твоје анализе',
+    unshare: 'Престани да делиш: веза више неће радити',
+    share: 'Подели везом, без налога',
+    forget: 'Заборави ову анализу',
+    forgetNamed: 'Заборави анализу {blancs} – {noirs}',
+    removeFailed: 'Повлачење није успело.',
+    linkRemoved: 'Веза је повучена',
+    linkRemovedHint: 'Анализа више није доступна преко те везе.',
+    shareFailed: 'Дељење није успело.',
     linkCopied: 'Веза је копирана',
+    shareLink: 'Веза за дељење',
+    deleteFailed: 'Брисање није успело.',
+    hint: 'Већ израчунате: отварају се одмах, машина не ради поново.',
   },
 
   streak: {
@@ -1026,6 +1151,7 @@ export const sr: Traduction = {
     eloAndPeak: 'Ело {elo} · највише {record}',
     statistics: 'Статистика',
     memberSinceDate: 'Члан од {date}',
+    deleteFailed: 'Брисање није успело.',
     noSuchAccount: 'Нема налога с именом „{pseudo}“.',
     serviceDown: 'Служба профила не одговара. Покушај мало касније.',
     seeLeaderboard: 'Погледај ранг-листу',
@@ -1430,6 +1556,7 @@ export const sr: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Заврши',
     carryOn: 'Настави',
   },
 
@@ -1654,6 +1781,53 @@ export const sr: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Бриљантан',
+      description: 'Исправна жртва: дајеш материјал, а позиција га враћа с каматом.',
+    },
+    great: {
+      label: 'Сјајан потез',
+      description: 'Једини потез који је држао: остали су испуштали део предности.',
+    },
+    best: {
+      label: 'Најбољи потез',
+      description: 'Први избор машине.',
+    },
+    excellent: {
+      label: 'Одличан',
+      description: 'Једнако добар као најбољи, разлика је неприметна.',
+    },
+    good: {
+      label: 'Добар потез',
+      description: 'Здрав потез који не кошта скоро ништа.',
+    },
+    book: {
+      label: 'Теоријски потез',
+      description: 'Потез из теорије отварања, игра се одавно.',
+    },
+    forced: {
+      label: 'Изнуђен потез',
+      description: 'Једини могућ потез: није било избора.',
+    },
+    inaccuracy: {
+      label: 'Непрецизност',
+      description: 'Може да се игра, али је слабији: део предности одлази.',
+    },
+    mistake: {
+      label: 'Грешка',
+      description: 'Јасна грешка: процена се приметно мења.',
+    },
+    blunder: {
+      label: 'Груба грешка',
+      description: 'Изгубљен материјал или позиција покварена једним потезом.',
+    },
+    miss: {
+      label: 'Пропуштена победа',
+      description: 'Пропуштена прилика: победа или мат су били надохват руке.',
+    },
+  },
+
   niveaux: {
     debutant: 'Почетник',
     club: 'Клуб',
@@ -1706,6 +1880,7 @@ export const sr: Traduction = {
     settings: 'Подешавања',
     puzzles: 'Проблеми',
     rush: 'Puzzle rush',
+    duel: 'Двобој у задацима',
     stats: 'Статистика',
     tournaments: 'Турнири',
     computerTournament: 'Турнир против рачунара',

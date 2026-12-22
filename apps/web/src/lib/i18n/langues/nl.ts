@@ -93,6 +93,7 @@ export const nl: Traduction = {
     glossaryHint: 'het vakjargon, uitgelegd',
     puzzlesHint: 'tactiek, op jouw niveau',
     puzzleRushHint: 'zo veel mogelijk, tegen de klok',
+    puzzleDuel: 'Puzzelduel',
     dailyChallengeHint: 'dezelfde stelling voor iedereen',
     analyseGameHint: 'zet voor zet, met de redenen',
     studiesHint: 'jouw becommentarieerde stellingen',
@@ -927,20 +928,84 @@ export const nl: Traduction = {
   },
 
   session: {
+    badge: 'sessie',
+    opponentLevel: '{elo} Elo · niveau {niveau}',
+    atThisTier: 'op deze trede: {n}',
     title: 'Trainingspartij',
+    countOne: 'sessies: {n}',
+    countMany: 'sessies: {n}',
+    intro:
+      'Een partij tegen de computer met een passende tegenstander, een vooraf genoemd thema en een nabespreking die zegt waar dat thema opdook.',
+    whichLevel: 'Op welk niveau',
+    opponentBefore: 'Je tegenstander:',
+    opponentAfter:
+      ', ongeveer {elo} Elo, dus rond jouw niveau. Een sessie is geen krachtmeting: is de tegenstander te sterk, dan komt het thema nooit voor.',
+    whichTheme: 'Over welk thema',
+    pickForMe: 'Kies er een voor mij',
     beforeStarting: 'Voor je begint',
     commentEachMove: 'Elke zet becommentariëren',
+    commentEachMoveHint:
+      'Na elke zet van jou de drie beste mogelijkheden met de reden, en de aanbevolen zet met een pijl. Zonder speelt het ook goed.',
+    whatYouWatch: 'Waar je op let',
+    atTheEnd: 'Aan het eind',
+    debriefPromise:
+      'De nabespreking telt de stellingen waarin ‘{theme}’ voorkwam, voor en tegen je, en zegt bij welke zetten.',
+    start: 'Start de sessie',
+    pickTheme: 'Kies een thema',
   },
 
   coach: {
     opening: 'Opening',
+    stop: 'Stoppen',
   },
 
   revoir: {
     nav: 'Mijn fouten om te herhalen',
     navHint: 'Je eigen fouten, op het juiste moment terug',
+    metaTitle: 'Mijn fouten om te herhalen',
+    metaDesc:
+      'De fouten uit je analyses komen met groeiende tussenpozen terug tot je ze goed speelt.',
+    title: 'Mijn fouten om te herhalen',
+    intro:
+      'De fouten uit je analyses komen hier terug. Vind je de zet, dan komt de stelling later terug; anders morgen.',
+    dueToday: 'Vandaag te herhalen: {n}',
+    box: 'Vak {n} van {max}',
+    findBetter: 'Vind iets beters dan {coup}',
+    findBetterHint: 'Dat speelde je in deze stelling. Er was iets beters.',
+    dontKnow: 'Ik zie het niet',
+    notThis: 'Die is het niet.',
+    foundTitle: 'Gevonden',
+    foundHint: 'Komt terug: {date}.',
+    missedTitle: 'Deze keer niet',
+    missedHint: 'Komt morgen terug.',
+    bestWas: 'Beste zet:',
+    youPlayed: 'In je partij:',
+    why: 'Waarom',
     next: 'Volgende stelling',
+    finish: 'Klaar',
+    doneTitle: 'Herhaling klaar',
+    doneScore: 'Vandaag gevonden: {ok} van {n}.',
+    doneHint: 'De gemiste komen morgen terug, de andere later.',
+    backToProgress: 'Terug naar Beter worden',
+    nothingDue: 'Vandaag niets te herhalen',
+    nothingDueHint: 'Volgende herhaling: {date}.',
+    noAnalysis: 'Nog geen analyse',
+    noAnalysisHint:
+      'Analyseer ingelogd een van je partijen: de fouten komen hier, tot je ze goed speelt.',
     analyse: 'Een partij analyseren',
+    noMistake: 'Geen fout gevonden',
+    noMistakeHint: 'Je bewaarde analyses bevatten geen fout van jou, of je kleur was niet bekend.',
+    catchingUp: 'Fouten zoeken in je analyses…',
+    loadFailed: 'Je fouten konden niet worden geladen.',
+    needsAccount: 'Fouten herhalen vraagt een account',
+    needsAccountHint:
+      'Je fouten komen uit je bewaarde analyses, en de herhaling moet je de volgende dag terugvinden: we moeten weten van wie ze zijn.',
+    gateTitle: 'Fouten herhalen vraagt een account',
+    gateWhy:
+      'De stellingen komen uit je bewaarde analyses, en het schema moet je van dag tot dag onthouden.',
+    gain1: 'Je fouten, uit elke partij die je analyseert',
+    gain2: 'Terug na 1, 2, 4, 8 en dan 16 dagen zolang je ze vindt',
+    gain3: 'De uitleg bij elke fout, zodra je de stelling hebt gespeeld',
   },
 
   rush: {
@@ -971,6 +1036,35 @@ export const nl: Traduction = {
     playAgain: 'Nog een keer',
     changeMode: 'Andere modus',
     stopRun: 'Stoppen',
+  },
+
+  duel: {
+    title: 'Puzzelduel',
+    hint: 'Dezelfde puzzels, drie minuten, hoogstens drie fouten. Wie er het meest oplost, wint.',
+    challenge: 'Uitdagen',
+    challengeFriend: 'Daag een vriend uit',
+    noFriends: 'Nog niemand om uit te dagen',
+    noFriendsHint: 'Voeg een vriend toe en kom dan terug.',
+    addFriend: 'Vriend toevoegen',
+    needsAccount: 'Voor een duel is een account nodig',
+    from: '{pseudo} daagt je uit voor een puzzelduel',
+    detail: '{n} min · dezelfde puzzels',
+    waitingAnswer: 'Wachten op antwoord van {pseudo}…',
+    waitingPlayer: 'Wachten op {pseudo}…',
+    waitingHint: 'Het duel begint zodra jullie er allebei zijn.',
+    declined: '{pseudo} heeft geweigerd.',
+    gone: 'Dit duel bestaat niet meer',
+    allDuels: 'Kies een vriend',
+    getReady: 'Klaar?',
+    seriesOver: 'Je bent klaar!',
+    waitingEnd: '{pseudo} speelt nog.',
+    won: 'Je hebt gewonnen!',
+    lost: 'Je hebt verloren',
+    draw: 'Gelijkspel',
+    fewerErrors: 'Beslist op fouten.',
+    rematch: 'Revanche',
+    stop: 'Stoppen',
+    offline: 'Verbinding verbroken. Nieuwe poging…',
   },
 
   correspondence: {
@@ -1012,7 +1106,27 @@ export const nl: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Hier gespeelde partij',
+    sourceChesscom: 'Geïmporteerd van Chess.com',
+    sourceLichess: 'Geïmporteerd van Lichess',
+    sourcePgn: 'Geplakte PGN',
+    depth: 'diepte {n}',
+    accuracy: 'nauwkeurigheid: {n}%',
+    unshareAria: 'Analyse {blancs} – {noirs} niet meer delen',
+    shareAria: 'Analyse {blancs} – {noirs} delen',
+    title: 'Je analyses',
+    unshare: 'Niet meer delen: de link werkt dan niet meer',
+    share: 'Delen met een link, zonder account',
+    forget: 'Vergeet deze analyse',
+    forgetNamed: 'Vergeet de analyse {blancs} – {noirs}',
+    removeFailed: 'Intrekken is niet gelukt.',
+    linkRemoved: 'Link ingetrokken',
+    linkRemovedHint: 'De analyse is via die link niet meer bereikbaar.',
+    shareFailed: 'Delen is niet gelukt.',
     linkCopied: 'Link gekopieerd',
+    shareLink: 'Link om te delen',
+    deleteFailed: 'Verwijderen is niet gelukt.',
+    hint: 'Al berekend: ze openen meteen, de engine rekent niet opnieuw.',
   },
 
   streak: {
@@ -1153,6 +1267,7 @@ export const nl: Traduction = {
     strengths: 'Sterke punten',
     weaknesses: 'Te verbeteren',
     memberSinceDate: 'Lid sinds {date}',
+    deleteFailed: 'Verwijderen is niet gelukt.',
     noSuchAccount: 'Geen account met de naam “{pseudo}”.',
     serviceDown: 'De profieldienst antwoordt niet. Probeer het zo opnieuw.',
     seeLeaderboard: 'Bekijk de ranglijst',
@@ -1570,6 +1685,7 @@ export const nl: Traduction = {
 
   lessonExtra: {
     showMe: 'Laat het zien',
+    finish: 'Klaar',
     carryOn: 'Doorgaan',
   },
 
@@ -1802,27 +1918,47 @@ export const nl: Traduction = {
   qualites: {
     brilliant: {
       label: 'Briljant',
+      description: 'Een gezond offer: je geeft materiaal en de stelling betaalt het ruim terug.',
     },
     great: {
       label: 'Enige zet',
+      description: 'De enige zet die hield: al het andere gaf een deel van het voordeel weg.',
     },
     best: {
       label: 'Beste zet',
+      description: 'De eerste keus van de engine.',
     },
     excellent: {
       label: 'Uitstekend',
+      description: 'Zo goed als de beste, met een onmerkbaar verschil.',
+    },
+    good: {
+      label: 'Goede zet',
+      description: 'Een gezonde zet die bijna niets kost.',
+    },
+    book: {
+      label: 'Theoriezet',
+      description: 'Een zet uit de openingstheorie, al heel lang gespeeld.',
+    },
+    forced: {
+      label: 'Gedwongen zet',
+      description: 'De enige legale zet: er viel niets te kiezen.',
     },
     inaccuracy: {
       label: 'Onnauwkeurigheid',
+      description: 'Speelbaar, maar minder: een deel van het voordeel gaat weg.',
     },
     mistake: {
       label: 'Fout',
+      description: 'Een duidelijke fout: de beoordeling verschuift merkbaar.',
     },
     blunder: {
       label: 'Blunder',
+      description: 'Materiaal verloren of de stelling in één zet verknoeid.',
     },
     miss: {
       label: 'Gemiste kans',
+      description: 'Een gemiste kans: winst of mat lag binnen bereik.',
     },
   },
 
@@ -1878,6 +2014,7 @@ export const nl: Traduction = {
     settings: 'Voorkeuren',
     puzzles: 'Puzzels',
     rush: 'Puzzle rush',
+    duel: 'Puzzelduel',
     stats: 'Statistieken',
     tournaments: 'Toernooien',
     computerTournament: 'Toernooi tegen de computer',

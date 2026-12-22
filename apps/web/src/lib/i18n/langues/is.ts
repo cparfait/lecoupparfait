@@ -89,6 +89,7 @@ export const is: Traduction = {
     glossaryHint: 'orðaforðinn, útskýrður',
     puzzlesHint: 'taktík á þínu getustigi',
     puzzleRushHint: 'eins margar og þú getur, í kapp við klukkuna',
+    puzzleDuel: 'Þrautaeinvígi',
     dailyChallengeHint: 'sama staðan fyrir alla',
     analyseGameHint: 'leik fyrir leik, með rökum',
     studiesHint: 'stöðurnar þínar með skýringum',
@@ -595,6 +596,7 @@ export const is: Traduction = {
     keyMoments: 'Lykilaugnablik',
     analyse: 'Hefja greiningu',
     analysing: 'Greini…',
+    bestMove: 'Besti leikur',
     yourMove: 'Þinn leikur',
   },
 
@@ -608,6 +610,17 @@ export const is: Traduction = {
     whatYouCouldPlay: 'Það sem þú hefðir getað leikið',
     played: 'leikið',
     mode: 'Skýringahamur',
+  },
+
+  quality: {
+    brilliant: 'Snilld',
+    great: 'Frábær leikur',
+    best: 'Besti leikur',
+    excellent: 'Framúrskarandi',
+    inaccuracy: 'Ónákvæmni',
+    mistake: 'Mistök',
+    blunder: 'Afleikur',
+    miss: 'Misstur vinningur',
   },
 
   legend: {
@@ -828,20 +841,85 @@ export const is: Traduction = {
   },
 
   session: {
+    badge: 'æfing',
+    opponentLevel: '{elo} Elo · stig {niveau}',
+    atThisTier: 'á þessu þrepi: {n}',
     title: 'Æfingaskák',
+    countOne: 'æfingar: {n}',
+    countMany: 'æfingar: {n}',
+    intro:
+      'Skák við tölvuna: andstæðingur á þínu stigi, þema kynnt fyrir fram og samantekt sem segir hvar það birtist.',
+    whichLevel: 'Á hvaða stigi',
+    opponentBefore: 'Andstæðingur þinn:',
+    opponentAfter:
+      ', um {elo} Elo, eða nálægt þínu stigi. Æfing er ekki aflraun: ef andstæðingurinn er of sterkur birtist þemað aldrei.',
+    whichTheme: 'Um hvaða þema',
+    pickForMe: 'Veldu fyrir mig',
     beforeStarting: 'Áður en þú byrjar',
     commentEachMove: 'Skýra hvern leik',
+    commentEachMoveHint:
+      'Eftir hvern leik þinn þrír bestu kostirnir með ástæðu og tillagan með ör. Það gengur líka vel án þess.',
+    whatYouWatch: 'Eftir hverju þú horfir',
+    atTheEnd: 'Í lokin',
+    debriefPromise:
+      'Samantektin telur stöðurnar þar sem „{theme}“ birtist, þér í hag og í óhag, og segir í hvaða leikjum.',
+    start: 'Hefja æfingu',
+    pickTheme: 'Veldu þema',
   },
 
   coach: {
     opening: 'Byrjun',
+    stop: 'Hætta',
   },
 
   revoir: {
     nav: 'Mistökin mín til upprifjunar',
     navHint: 'Þín eigin mistök, aftur á réttum tíma',
+    metaTitle: 'Mistök mín til upprifjunar',
+    metaDesc:
+      'Mistökin úr greiningunum þínum koma aftur með vaxandi millibili þar til þú leikur þau rétt.',
+    title: 'Mistök mín til upprifjunar',
+    intro:
+      'Mistökin úr greiningunum þínum koma hingað. Finnir þú leikinn kemur staðan aftur síðar, annars á morgun.',
+    dueToday: 'Til upprifjunar í dag: {n}',
+    box: 'Kassi {n} af {max}',
+    findBetter: 'Finndu betra en {coup}',
+    findBetterHint: 'Þetta lékstu í stöðunni. Til var betra.',
+    dontKnow: 'Ég sé það ekki',
+    notThis: 'Ekki þessi.',
+    foundTitle: 'Fundið',
+    foundHint: 'Kemur aftur: {date}.',
+    missedTitle: 'Ekki í þetta sinn',
+    missedHint: 'Kemur aftur á morgun.',
+    bestWas: 'Besti leikur:',
+    youPlayed: 'Í skákinni þinni:',
+    why: 'Af hverju',
     next: 'Næsta staða',
+    finish: 'Ljúka',
+    doneTitle: 'Upprifjun lokið',
+    doneScore: 'Fundið í dag: {ok} af {n}.',
+    doneHint: 'Þau sem þú misstir af koma á morgun, hin síðar.',
+    backToProgress: 'Aftur í framfarir',
+    nothingDue: 'Ekkert til upprifjunar í dag',
+    nothingDueHint: 'Næsta upprifjun: {date}.',
+    noAnalysis: 'Engin greining enn',
+    noAnalysisHint:
+      'Greindu eina af skákum þínum eftir innskráningu: mistökin koma hingað þar til þú leikur þau rétt.',
     analyse: 'Greina skák',
+    noMistake: 'Engin mistök fundust',
+    noMistakeHint:
+      'Vistaðar greiningar þínar hafa engin mistök frá þér eða litur þinn var óþekktur.',
+    catchingUp: 'Leita að mistökum í greiningunum þínum…',
+    loadFailed: 'Ekki tókst að sækja mistökin þín.',
+    needsAccount: 'Upprifjun mistaka þarf aðgang',
+    needsAccountHint:
+      'Mistökin koma úr vistuðum greiningum og upprifjunin þarf að finna þig daginn eftir: vita þarf hver á þau.',
+    gateTitle: 'Upprifjun mistaka þarf aðgang',
+    gateWhy:
+      'Stöðurnar koma úr vistuðum greiningum þínum og áætlunin þarf að muna þig dag frá degi.',
+    gain1: 'Mistök þín úr hverri skák sem þú greinir',
+    gain2: 'Aftur eftir 1, 2, 4, 8 og svo 16 daga meðan þú finnur þau',
+    gain3: 'Skýring á hverjum mistökum þegar þú hefur leikið stöðuna',
   },
 
   rush: {
@@ -872,6 +950,35 @@ export const is: Traduction = {
     playAgain: 'Spila aftur',
     changeMode: 'Skipta um ham',
     stopRun: 'Stöðva',
+  },
+
+  duel: {
+    title: 'Þrautaeinvígi',
+    hint: 'Sömu þrautir, þrjár mínútur, í mesta lagi þrjár villur. Sá vinnur sem leysir fleiri.',
+    challenge: 'Skora á',
+    challengeFriend: 'Skora á vin',
+    noFriends: 'Enginn til að skora á enn',
+    noFriendsHint: 'Bættu við vini og komdu svo aftur.',
+    addFriend: 'Bæta við vini',
+    needsAccount: 'Einvígi þarf aðgang',
+    from: '{pseudo} skorar á þig í þrautaeinvígi',
+    detail: '{n} mín · sömu þrautir',
+    waitingAnswer: 'Beðið eftir svari frá {pseudo}…',
+    waitingPlayer: 'Beðið: {pseudo}…',
+    waitingHint: 'Einvígið hefst þegar þið eruð bæði komin.',
+    declined: '{pseudo} afþakkaði.',
+    gone: 'Þetta einvígi er ekki lengur til',
+    allDuels: 'Veldu vin',
+    getReady: 'Til í þetta?',
+    seriesOver: 'Þú kláraðir!',
+    waitingEnd: '{pseudo} er enn að.',
+    won: 'Þú vannst!',
+    lost: 'Þú tapaðir',
+    draw: 'Jafntefli',
+    fewerErrors: 'Villurnar réðu úrslitum.',
+    rematch: 'Annað einvígi',
+    stop: 'Hætta',
+    offline: 'Samband rofnaði. Reyni aftur…',
   },
 
   correspondence: {
@@ -913,7 +1020,27 @@ export const is: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Skák tefld hér',
+    sourceChesscom: 'Flutt inn frá Chess.com',
+    sourceLichess: 'Flutt inn frá Lichess',
+    sourcePgn: 'Límt PGN',
+    depth: 'dýpt {n}',
+    accuracy: 'nákvæmni: {n}%',
+    unshareAria: 'Hætta að deila greiningunni {blancs} – {noirs}',
+    shareAria: 'Deila greiningunni {blancs} – {noirs}',
+    title: 'Greiningarnar þínar',
+    unshare: 'Hætta að deila: tengillinn hættir að virka',
+    share: 'Deila með tengli, án aðgangs',
+    forget: 'Gleyma þessari greiningu',
+    forgetNamed: 'Gleyma greiningunni {blancs} – {noirs}',
+    removeFailed: 'Ekki tókst að afturkalla.',
+    linkRemoved: 'Tengill afturkallaður',
+    linkRemovedHint: 'Greiningin opnast ekki lengur með þessum tengli.',
+    shareFailed: 'Ekki tókst að deila.',
     linkCopied: 'Tengill afritaður',
+    shareLink: 'Tengill til að deila',
+    deleteFailed: 'Ekki tókst að eyða.',
+    hint: 'Þegar reiknað: opnast strax, vélin reiknar ekki aftur.',
   },
 
   streak: {
@@ -1035,6 +1162,7 @@ export const is: Traduction = {
     eloAndPeak: 'Elo {elo} · hæst {record}',
     statistics: 'Tölfræði',
     memberSinceDate: 'Meðlimur síðan {date}',
+    deleteFailed: 'Ekki tókst að eyða.',
     noSuchAccount: 'Enginn reikningur með nafninu „{pseudo}“.',
     serviceDown: 'Prófílþjónustan svarar ekki. Reyndu aftur eftir smá.',
     seeLeaderboard: 'Skoða stigatöfluna',
@@ -1443,6 +1571,7 @@ export const is: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Ljúka',
     carryOn: 'Halda áfram',
   },
 
@@ -1667,6 +1796,53 @@ export const is: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Snilld',
+      description: 'Rétt fórn: þú gefur lið og staðan borgar það margfalt til baka.',
+    },
+    great: {
+      label: 'Frábær leikur',
+      description: 'Eini leikurinn sem hélt: aðrir gáfu eftir hluta af forskotinu.',
+    },
+    best: {
+      label: 'Besti leikur',
+      description: 'Fyrsti kostur vélarinnar.',
+    },
+    excellent: {
+      label: 'Framúrskarandi',
+      description: 'Jafn góður og sá besti, með ómerkjanlegum mun.',
+    },
+    good: {
+      label: 'Góður leikur',
+      description: 'Heilbrigður leikur sem kostar næstum ekkert.',
+    },
+    book: {
+      label: 'Bókarleikur',
+      description: 'Leikur úr byrjanafræðum, leikinn í mjög langan tíma.',
+    },
+    forced: {
+      label: 'Þvingaður leikur',
+      description: 'Eini löglegi leikurinn: ekkert val var í boði.',
+    },
+    inaccuracy: {
+      label: 'Ónákvæmni',
+      description: 'Leikfær en lakari: hluti forskotsins hverfur.',
+    },
+    mistake: {
+      label: 'Mistök',
+      description: 'Skýr mistök: matið breytist greinilega.',
+    },
+    blunder: {
+      label: 'Afleikur',
+      description: 'Lið tapast eða staðan eyðileggst í einum leik.',
+    },
+    miss: {
+      label: 'Misstur vinningur',
+      description: 'Tækifæri sem fór forgörðum: vinningur eða mát var innan seilingar.',
+    },
+  },
+
   niveaux: {
     debutant: 'Byrjandi',
     club: 'Félag',
@@ -1719,6 +1895,7 @@ export const is: Traduction = {
     settings: 'Stillingar',
     puzzles: 'Skákþrautir',
     rush: 'Puzzle rush',
+    duel: 'Þrautaeinvígi',
     stats: 'Tölfræði',
     tournaments: 'Mót',
     computerTournament: 'Mót gegn tölvunni',

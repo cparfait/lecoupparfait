@@ -95,6 +95,7 @@ export const pl: Traduction = {
     glossaryHint: 'słownictwo, wyjaśnione',
     puzzlesHint: 'taktyka na twoim poziomie',
     puzzleRushHint: 'jak najwięcej, na czas',
+    puzzleDuel: 'Pojedynek na zadania',
     dailyChallengeHint: 'ta sama pozycja dla wszystkich',
     analyseGameHint: 'ruch po ruchu, z uzasadnieniem',
     studiesHint: 'twoje skomentowane pozycje',
@@ -921,20 +922,83 @@ export const pl: Traduction = {
   },
 
   session: {
+    badge: 'sesja',
+    opponentLevel: '{elo} Elo · poziom {niveau}',
+    atThisTier: 'na tym stopniu: {n}',
     title: 'Partia treningowa',
+    countOne: 'sesje: {n}',
+    countMany: 'sesje: {n}',
+    intro:
+      'Partia z komputerem: rywal na twoim poziomie, temat podany z góry i podsumowanie mówiące, gdzie się pojawił.',
+    whichLevel: 'Na jakim poziomie',
+    opponentBefore: 'Twój rywal:',
+    opponentAfter:
+      ', około {elo} Elo, czyli mniej więcej twój poziom. Sesja to nie próba sił: przy zbyt silnym rywalu temat nigdy się nie pojawi.',
+    whichTheme: 'Na jaki temat',
+    pickForMe: 'Wybierz za mnie',
     beforeStarting: 'Zanim zaczniesz',
     commentEachMove: 'Komentuj każdy ruch',
+    commentEachMoveHint:
+      'Po każdym twoim ruchu trzy najlepsze możliwości z powodem, a sugerowana ze strzałką. Bez tego też gra się dobrze.',
+    whatYouWatch: 'Na co zwracasz uwagę',
+    atTheEnd: 'Na końcu',
+    debriefPromise:
+      'Podsumowanie policzy pozycje, w których pojawiło się „{theme}”, za tobą i przeciw tobie, i poda ruchy.',
+    start: 'Zacznij sesję',
+    pickTheme: 'Wybierz temat',
   },
 
   coach: {
     opening: 'Otwarcie',
+    stop: 'Zatrzymaj',
   },
 
   revoir: {
     nav: 'Moje błędy do powtórki',
     navHint: 'Twoje własne błędy, przypomniane we właściwej chwili',
+    metaTitle: 'Moje błędy do powtórki',
+    metaDesc: 'Błędy z twoich analiz wracają w rosnących odstępach, aż zagrasz je dobrze.',
+    title: 'Moje błędy do powtórki',
+    intro:
+      'Błędy z twoich analiz trafiają tutaj. Znajdziesz ruch, pozycja wróci później; nie znajdziesz, wróci jutro.',
+    dueToday: 'Do powtórki dziś: {n}',
+    box: 'Przegródka {n} z {max}',
+    findBetter: 'Znajdź coś lepszego niż {coup}',
+    findBetterHint: 'Tak zagrano w twojej partii. Było coś lepszego.',
+    dontKnow: 'Nie widzę',
+    notThis: 'To nie ten.',
+    foundTitle: 'Znaleziono',
+    foundHint: 'Wróci: {date}.',
+    missedTitle: 'Nie tym razem',
+    missedHint: 'Wróci jutro.',
+    bestWas: 'Najlepszy ruch:',
+    youPlayed: 'W twojej partii:',
+    why: 'Dlaczego',
     next: 'Następna pozycja',
+    finish: 'Zakończ',
+    doneTitle: 'Powtórka skończona',
+    doneScore: 'Znalezione dziś: {ok} z {n}.',
+    doneHint: 'Pominięte wrócą jutro, pozostałe później.',
+    backToProgress: 'Wróć do postępów',
+    nothingDue: 'Dziś nic do powtórki',
+    nothingDueHint: 'Następna powtórka: {date}.',
+    noAnalysis: 'Nie ma jeszcze analiz',
+    noAnalysisHint:
+      'Przeanalizuj swoją partię po zalogowaniu: jej błędy trafią tutaj, aż zagrasz je dobrze.',
     analyse: 'Przeanalizuj partię',
+    noMistake: 'Nie znaleziono błędów',
+    noMistakeHint: 'W zapisanych analizach nie ma twoich błędów albo nie był znany twój kolor.',
+    catchingUp: 'Szukamy błędów w twoich analizach…',
+    loadFailed: 'Nie udało się wczytać twoich błędów.',
+    needsAccount: 'Powtarzanie błędów wymaga konta',
+    needsAccountHint:
+      'Błędy pochodzą z zapisanych analiz, a powtórka musi odnaleźć cię następnego dnia: trzeba wiedzieć, czyje są.',
+    gateTitle: 'Powtarzanie błędów wymaga konta',
+    gateWhy:
+      'Pozycje pochodzą z zapisanych analiz, a harmonogram musi cię pamiętać z dnia na dzień.',
+    gain1: 'Twoje błędy z każdej analizowanej partii',
+    gain2: 'Wracają po 1, 2, 4, 8 i 16 dniach, dopóki je znajdujesz',
+    gain3: 'Wyjaśnienie każdego błędu po rozegraniu pozycji',
   },
 
   rush: {
@@ -965,6 +1029,35 @@ export const pl: Traduction = {
     playAgain: 'Zagraj ponownie',
     changeMode: 'Zmień tryb',
     stopRun: 'Zatrzymaj',
+  },
+
+  duel: {
+    title: 'Pojedynek na zadania',
+    hint: 'Te same zadania, trzy minuty, najwyżej trzy błędy. Wygrywa ten, kto rozwiąże więcej.',
+    challenge: 'Wyzwij',
+    challengeFriend: 'Wyzwij znajomego',
+    noFriends: 'Nie ma jeszcze kogo wyzwać',
+    noFriendsHint: 'Dodaj znajomego i wróć tutaj.',
+    addFriend: 'Dodaj znajomego',
+    needsAccount: 'Pojedynek wymaga konta',
+    from: '{pseudo} wyzywa cię na pojedynek',
+    detail: '{n} min · te same zadania',
+    waitingAnswer: 'Czekamy na odpowiedź: {pseudo}…',
+    waitingPlayer: 'Czekamy na: {pseudo}…',
+    waitingHint: 'Pojedynek ruszy, gdy będziecie oboje.',
+    declined: 'Odmowa: {pseudo}.',
+    gone: 'Tego pojedynku już nie ma',
+    allDuels: 'Wybierz znajomego',
+    getReady: 'Gotowi?',
+    seriesOver: 'Koniec serii!',
+    waitingEnd: '{pseudo} jeszcze gra.',
+    won: 'Wygrana!',
+    lost: 'Przegrana',
+    draw: 'Remis',
+    fewerErrors: 'Zdecydowały błędy.',
+    rematch: 'Rewanż',
+    stop: 'Zatrzymaj',
+    offline: 'Utracono połączenie. Próbujemy ponownie…',
   },
 
   correspondence: {
@@ -1006,7 +1099,27 @@ export const pl: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partia rozegrana tutaj',
+    sourceChesscom: 'Import z Chess.com',
+    sourceLichess: 'Import z Lichess',
+    sourcePgn: 'Wklejony PGN',
+    depth: 'głębokość {n}',
+    accuracy: 'dokładność: {n}%',
+    unshareAria: 'Przestań udostępniać analizę {blancs} – {noirs}',
+    shareAria: 'Udostępnij analizę {blancs} – {noirs}',
+    title: 'Twoje analizy',
+    unshare: 'Przestań udostępniać: link przestanie działać',
+    share: 'Udostępnij linkiem, bez konta',
+    forget: 'Zapomnij tę analizę',
+    forgetNamed: 'Zapomnij analizę {blancs} – {noirs}',
+    removeFailed: 'Nie udało się wycofać.',
+    linkRemoved: 'Link wycofany',
+    linkRemovedHint: 'Analizy nie da się już otworzyć tym linkiem.',
+    shareFailed: 'Nie udało się udostępnić.',
     linkCopied: 'Link skopiowany',
+    shareLink: 'Link do udostępnienia',
+    deleteFailed: 'Nie udało się usunąć.',
+    hint: 'Już policzone: otwierają się od razu, silnik nie liczy ponownie.',
   },
 
   streak: {
@@ -1146,6 +1259,7 @@ export const pl: Traduction = {
     strengths: 'Mocne strony',
     weaknesses: 'Do poprawy',
     memberSinceDate: 'Na stronie od {date}',
+    deleteFailed: 'Nie udało się usunąć.',
     noSuchAccount: 'Nie ma konta o nazwie „{pseudo}”.',
     serviceDown: 'Usługa profili nie odpowiada. Spróbuj za chwilę.',
     seeLeaderboard: 'Zobacz ranking graczy',
@@ -1553,6 +1667,7 @@ export const pl: Traduction = {
 
   lessonExtra: {
     showMe: 'Pokaż mi',
+    finish: 'Zakończ',
     carryOn: 'Kontynuuj',
   },
 
@@ -1782,27 +1897,47 @@ export const pl: Traduction = {
   qualites: {
     brilliant: {
       label: 'Genialny',
+      description: 'Poprawne poświęcenie: oddajesz materiał, a pozycja zwraca go z nawiązką.',
     },
     great: {
       label: 'Jedyny ruch',
+      description: 'Jedyny ruch, który trzymał: inne oddawały część przewagi.',
     },
     best: {
       label: 'Najlepszy ruch',
+      description: 'Pierwszy wybór silnika.',
     },
     excellent: {
       label: 'Znakomity',
+      description: 'Równie dobry jak najlepszy, różnica niezauważalna.',
+    },
+    good: {
+      label: 'Dobry ruch',
+      description: 'Zdrowy ruch, który prawie nic nie kosztuje.',
+    },
+    book: {
+      label: 'Ruch książkowy',
+      description: 'Ruch z teorii otwarć, grany od bardzo dawna.',
+    },
+    forced: {
+      label: 'Ruch wymuszony',
+      description: 'Jedyny legalny ruch: nie było wyboru.',
     },
     inaccuracy: {
       label: 'Nieścisłość',
+      description: 'Grywalny, ale słabszy: część przewagi znika.',
     },
     mistake: {
       label: 'Błąd',
+      description: 'Wyraźny błąd: ocena zauważalnie się zmienia.',
     },
     blunder: {
       label: 'Gruby błąd',
+      description: 'Stracony materiał albo pozycja zepsuta jednym ruchem.',
     },
     miss: {
       label: 'Przegapiona okazja',
+      description: 'Stracona szansa: wygrana lub mat były w zasięgu.',
     },
   },
 
@@ -1858,6 +1993,7 @@ export const pl: Traduction = {
     settings: 'Ustawienia',
     puzzles: 'Zadania',
     rush: 'Puzzle rush',
+    duel: 'Pojedynek na zadania',
     stats: 'Statystyki',
     tournaments: 'Turnieje',
     computerTournament: 'Turniej z komputerem',

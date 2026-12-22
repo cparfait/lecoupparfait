@@ -89,6 +89,7 @@ export const sl: Traduction = {
     glossaryHint: 'razloženi pojmi',
     puzzlesHint: 'taktika na tvoji ravni',
     puzzleRushHint: 'čim več, proti uri',
+    puzzleDuel: 'Dvoboj v nalogah',
     dailyChallengeHint: 'ista pozicija za vse',
     analyseGameHint: 'poteza za potezo, z razlogi',
     studiesHint: 'tvoje komentirane pozicije',
@@ -591,6 +592,7 @@ export const sl: Traduction = {
     keyMoments: 'Ključni trenutki',
     analyse: 'Zaženi analizo',
     analysing: 'Analiziram…',
+    bestMove: 'Najboljša poteza',
     yourMove: 'Tvoja poteza',
   },
 
@@ -604,6 +606,17 @@ export const sl: Traduction = {
     whatYouCouldPlay: 'Kaj se je dalo odigrati',
     played: 'odigrana',
     mode: 'Način s komentarji',
+  },
+
+  quality: {
+    brilliant: 'Sijajna',
+    great: 'Odlična poteza',
+    best: 'Najboljša poteza',
+    excellent: 'Izvrstna',
+    inaccuracy: 'Nenatančnost',
+    mistake: 'Napaka',
+    blunder: 'Huda napaka',
+    miss: 'Zapravljena zmaga',
   },
 
   legend: {
@@ -821,20 +834,84 @@ export const sl: Traduction = {
   },
 
   session: {
+    badge: 'vadba',
+    opponentLevel: '{elo} Elo · stopnja {niveau}',
+    atThisTier: 'na tej stopnici: {n}',
     title: 'Vadbena partija',
+    countOne: 'vadbe: {n}',
+    countMany: 'vadbe: {n}',
+    intro:
+      'Partija proti računalniku: nasprotnik tvoje ravni, vnaprej napovedana tema in povzetek, ki pove, kje se je pojavila.',
+    whichLevel: 'Na kateri stopnji',
+    opponentBefore: 'Tvoj nasprotnik:',
+    opponentAfter:
+      ', približno {elo} Elo, torej nekako tvoja raven. Vadba ni preizkus moči: s premočnim nasprotnikom se tema nikoli ne pojavi.',
+    whichTheme: 'Na katero temo',
+    pickForMe: 'Izberi namesto mene',
     beforeStarting: 'Pred začetkom',
     commentEachMove: 'Komentiraj vsako potezo',
+    commentEachMoveHint:
+      'Po vsaki tvoji potezi tri najboljše možnosti z razlogom, predlagana s puščico. Dobro se igra tudi brez tega.',
+    whatYouWatch: 'Na kaj paziš',
+    atTheEnd: 'Na koncu',
+    debriefPromise:
+      'Povzetek bo preštel pozicije, kjer se je pojavilo »{theme}«, zate in proti tebi, in navedel poteze.',
+    start: 'Začni vadbo',
+    pickTheme: 'Izberi temo',
   },
 
   coach: {
     opening: 'Otvoritev',
+    stop: 'Ustavi',
   },
 
   revoir: {
     nav: 'Moje napake za ponavljanje',
     navHint: 'Tvoje lastne napake, znova ob pravem času',
+    metaTitle: 'Moje napake za ponavljanje',
+    metaDesc:
+      'Napake iz tvojih analiz se vračajo v vse daljših presledkih, dokler jih ne odigraš pravilno.',
+    title: 'Moje napake za ponavljanje',
+    intro:
+      'Napake iz tvojih analiz pridejo sem. Če najdeš potezo, se pozicija vrne pozneje, sicer jutri.',
+    dueToday: 'Za danes: {n}',
+    box: 'Predal {n} od {max}',
+    findBetter: 'Najdi boljše od {coup}',
+    findBetterHint: 'To je bilo odigrano v tvoji partiji. Bilo je boljše.',
+    dontKnow: 'Ne vidim',
+    notThis: 'Ni ta.',
+    foundTitle: 'Najdeno',
+    foundHint: 'Vrne se: {date}.',
+    missedTitle: 'Tokrat ne',
+    missedHint: 'Vrne se jutri.',
+    bestWas: 'Najboljša poteza:',
+    youPlayed: 'V tvoji partiji:',
+    why: 'Zakaj',
     next: 'Naslednja pozicija',
+    finish: 'Končaj',
+    doneTitle: 'Ponavljanje je končano',
+    doneScore: 'Danes najdeno: {ok} od {n}.',
+    doneHint: 'Zgrešene se vrnejo jutri, druge pozneje.',
+    backToProgress: 'Nazaj na Napredek',
+    nothingDue: 'Danes ni kaj ponavljati',
+    nothingDueHint: 'Naslednje ponavljanje: {date}.',
+    noAnalysis: 'Analiz še ni',
+    noAnalysisHint:
+      'Po prijavi analiziraj svojo partijo: njene napake pridejo sem, dokler jih ne odigraš pravilno.',
     analyse: 'Analiziraj partijo',
+    noMistake: 'Ni napak',
+    noMistakeHint: 'Tvoje shranjene analize nimajo tvojih napak ali pa tvoja barva ni bila znana.',
+    catchingUp: 'Iščemo napake v tvojih analizah…',
+    loadFailed: 'Tvojih napak ni bilo mogoče naložiti.',
+    needsAccount: 'Za ponavljanje napak je potreben račun',
+    needsAccountHint:
+      'Napake pridejo iz shranjenih analiz, ponavljanje pa te mora naslednji dan najti: vedeti je treba, čigave so.',
+    gateTitle: 'Za ponavljanje napak je potreben račun',
+    gateWhy:
+      'Pozicije pridejo iz tvojih shranjenih analiz, razpored pa si te mora zapomniti iz dneva v dan.',
+    gain1: 'Tvoje napake iz vsake partije, ki jo analiziraš',
+    gain2: 'Vračajo se po 1, 2, 4, 8 in nato 16 dneh, dokler jih najdeš',
+    gain3: 'Razlaga vsake napake, ko odigraš pozicijo',
   },
 
   rush: {
@@ -864,6 +941,35 @@ export const sl: Traduction = {
     playAgain: 'Igraj znova',
     changeMode: 'Spremeni način',
     stopRun: 'Ustavi',
+  },
+
+  duel: {
+    title: 'Dvoboj v nalogah',
+    hint: 'Iste naloge, tri minute, največ tri napake. Zmaga, kdor jih reši več.',
+    challenge: 'Izzovi',
+    challengeFriend: 'Izzovi prijatelja',
+    noFriends: 'Ni še koga izzvati',
+    noFriendsHint: 'Dodaj prijatelja in se vrni sem.',
+    addFriend: 'Dodaj prijatelja',
+    needsAccount: 'Za dvoboj je potreben račun',
+    from: '{pseudo} te izziva na dvoboj',
+    detail: '{n} min · iste naloge',
+    waitingAnswer: 'Čakamo na odgovor: {pseudo}…',
+    waitingPlayer: 'Čakamo: {pseudo}…',
+    waitingHint: 'Dvoboj se začne, ko bosta oba tukaj.',
+    declined: 'Izziv je zavrnjen: {pseudo}.',
+    gone: 'Tega dvoboja ni več',
+    allDuels: 'Izberi prijatelja',
+    getReady: 'Gremo?',
+    seriesOver: 'Serija je končana!',
+    waitingEnd: '{pseudo} še igra.',
+    won: 'Zmaga!',
+    lost: 'Poraz',
+    draw: 'Neodločeno',
+    fewerErrors: 'Odločile so napake.',
+    rematch: 'Povratni dvoboj',
+    stop: 'Ustavi',
+    offline: 'Povezava je prekinjena. Poskušamo znova…',
   },
 
   correspondence: {
@@ -905,7 +1011,27 @@ export const sl: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partija, odigrana tukaj',
+    sourceChesscom: 'Uvoz iz Chess.com',
+    sourceLichess: 'Uvoz iz Lichess',
+    sourcePgn: 'Prilepljen PGN',
+    depth: 'globina {n}',
+    accuracy: 'natančnost: {n} %',
+    unshareAria: 'Nehaj deliti analizo {blancs} – {noirs}',
+    shareAria: 'Deli analizo {blancs} – {noirs}',
+    title: 'Tvoje analize',
+    unshare: 'Nehaj deliti: povezava ne bo več delovala',
+    share: 'Deli s povezavo, brez računa',
+    forget: 'Pozabi to analizo',
+    forgetNamed: 'Pozabi analizo {blancs} – {noirs}',
+    removeFailed: 'Umik ni uspel.',
+    linkRemoved: 'Povezava umaknjena',
+    linkRemovedHint: 'Analiza po tej povezavi ni več dosegljiva.',
+    shareFailed: 'Deljenje ni uspelo.',
     linkCopied: 'Povezava kopirana',
+    shareLink: 'Povezava za deljenje',
+    deleteFailed: 'Brisanje ni uspelo.',
+    hint: 'Že izračunane: odprejo se takoj, motor ne računa znova.',
   },
 
   streak: {
@@ -1025,6 +1151,7 @@ export const sl: Traduction = {
     eloAndPeak: 'Elo {elo} · najvišji {record}',
     statistics: 'Statistika',
     memberSinceDate: 'Član od {date}',
+    deleteFailed: 'Brisanje ni uspelo.',
     noSuchAccount: 'Ni računa z imenom »{pseudo}«.',
     serviceDown: 'Storitev profilov se ne odziva. Poskusi čez trenutek.',
     seeLeaderboard: 'Poglej lestvico',
@@ -1427,6 +1554,7 @@ export const sl: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Končaj',
     carryOn: 'Nadaljuj',
   },
 
@@ -1651,6 +1779,53 @@ export const sl: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Sijajna',
+      description: 'Pravilna žrtev: daš material, pozicija pa ga bogato vrne.',
+    },
+    great: {
+      label: 'Odlična poteza',
+      description: 'Edina poteza, ki je držala: druge so izpustile del prednosti.',
+    },
+    best: {
+      label: 'Najboljša poteza',
+      description: 'Prva izbira motorja.',
+    },
+    excellent: {
+      label: 'Izvrstna',
+      description: 'Enako dobra kot najboljša, razlika je neopazna.',
+    },
+    good: {
+      label: 'Dobra poteza',
+      description: 'Zdrava poteza, ki ne stane skoraj nič.',
+    },
+    book: {
+      label: 'Teoretična poteza',
+      description: 'Poteza iz teorije otvoritev, igrana že zelo dolgo.',
+    },
+    forced: {
+      label: 'Izsiljena poteza',
+      description: 'Edina mogoča poteza: izbire ni bilo.',
+    },
+    inaccuracy: {
+      label: 'Nenatančnost',
+      description: 'Igralna, a slabša: del prednosti gre.',
+    },
+    mistake: {
+      label: 'Napaka',
+      description: 'Jasna napaka: ocena se opazno spremeni.',
+    },
+    blunder: {
+      label: 'Huda napaka',
+      description: 'Izgubljen material ali pozicija, pokvarjena z eno potezo.',
+    },
+    miss: {
+      label: 'Zapravljena zmaga',
+      description: 'Zamujena priložnost: zmaga ali mat sta bila na dosegu.',
+    },
+  },
+
   niveaux: {
     debutant: 'Začetnik',
     club: 'Klub',
@@ -1703,6 +1878,7 @@ export const sl: Traduction = {
     settings: 'Nastavitve',
     puzzles: 'Problemi',
     rush: 'Puzzle rush',
+    duel: 'Dvoboj v nalogah',
     stats: 'Statistika',
     tournaments: 'Turnirji',
     computerTournament: 'Turnir proti računalniku',

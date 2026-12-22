@@ -93,6 +93,7 @@ export const it: Traduction = {
     glossaryHint: 'il vocabolario, spiegato',
     puzzlesHint: 'tattica, al tuo livello',
     puzzleRushHint: 'più che puoi, a tempo',
+    puzzleDuel: 'Duello di puzzle',
     dailyChallengeHint: 'la stessa posizione per tutti',
     analyseGameHint: 'mossa per mossa, con le ragioni',
     studiesHint: 'le tue posizioni annotate',
@@ -933,20 +934,85 @@ export const it: Traduction = {
   },
 
   session: {
+    badge: 'seduta',
+    opponentLevel: '{elo} Elo · livello {niveau}',
+    atThisTier: 'a questo gradino: {n}',
     title: 'Sessione di allenamento',
+    countOne: 'sedute: {n}',
+    countMany: 'sedute: {n}',
+    intro:
+      'Una partita contro il computer con un avversario del tuo livello, un tema annunciato prima e un riepilogo che ti dice dove è comparso.',
+    whichLevel: 'A che livello',
+    opponentBefore: 'Il tuo avversario:',
+    opponentAfter:
+      ', circa {elo} Elo, più o meno il tuo livello. Una seduta non è una prova di forza: con un avversario troppo forte il tema non compare mai.',
+    whichTheme: 'Su quale tema',
+    pickForMe: 'Scegli per me',
     beforeStarting: 'Prima di iniziare',
     commentEachMove: 'Commenta ogni mossa',
+    commentEachMoveHint:
+      'Dopo ogni tua mossa, le tre opzioni migliori con il perché e quella consigliata con una freccia. Si gioca bene anche senza.',
+    whatYouWatch: 'Che cosa osservi',
+    atTheEnd: 'Alla fine',
+    debriefPromise:
+      'Il riepilogo conterà le posizioni in cui è comparso «{theme}», a tuo favore e contro, e dirà in quali mosse.',
+    start: 'Inizia la seduta',
+    pickTheme: 'Scegli un tema',
   },
 
   coach: {
     opening: 'Apertura',
+    stop: 'Ferma',
   },
 
   revoir: {
     nav: 'I miei errori da rivedere',
     navHint: 'I tuoi errori, riproposti al momento giusto',
+    metaTitle: 'I miei errori da ripassare',
+    metaDesc:
+      'Gli errori delle tue analisi tornano a intervalli crescenti finché non li giochi bene.',
+    title: 'I miei errori da ripassare',
+    intro:
+      'Gli errori delle tue analisi tornano qui. Se trovi la mossa, la posizione torna più avanti; altrimenti domani.',
+    dueToday: 'Da ripassare oggi: {n}',
+    box: 'Casella {n} di {max}',
+    findBetter: 'Trova di meglio di {coup}',
+    findBetterHint: "È quello che hai giocato in questa posizione. C'era di meglio.",
+    dontKnow: 'Non la vedo',
+    notThis: 'Non è questa.',
+    foundTitle: 'Trovata',
+    foundHint: 'Tornerà: {date}.',
+    missedTitle: 'Non stavolta',
+    missedHint: 'Tornerà domani.',
+    bestWas: 'Mossa migliore:',
+    youPlayed: 'Nella tua partita:',
+    why: 'Perché',
     next: 'Posizione successiva',
+    finish: 'Fine',
+    doneTitle: 'Ripasso finito',
+    doneScore: 'Trovate oggi: {ok} su {n}.',
+    doneHint: 'Quelle mancate tornano domani, le altre più avanti.',
+    backToProgress: 'Torna a Migliorare',
+    nothingDue: 'Niente da ripassare oggi',
+    nothingDueHint: 'Prossimo ripasso: {date}.',
+    noAnalysis: 'Ancora nessuna analisi',
+    noAnalysisHint:
+      "Analizza una tua partita dopo l'accesso: i suoi errori arriveranno qui, da ripassare finché li giochi bene.",
     analyse: 'Analizza una partita',
+    noMistake: 'Nessun errore trovato',
+    noMistakeHint:
+      'Le tue analisi salvate non contengono errori tuoi, oppure il tuo colore non era noto.',
+    catchingUp: 'Ricerca degli errori nelle tue analisi…',
+    loadFailed: 'Impossibile caricare i tuoi errori.',
+    needsAccount: 'Per ripassare gli errori serve un account',
+    needsAccountHint:
+      'I tuoi errori vengono dalle analisi salvate, e il ripasso deve ritrovarti il giorno dopo: bisogna sapere di chi sono.',
+    gateTitle: 'Per ripassare gli errori serve un account',
+    gateWhy:
+      "Le posizioni vengono dalle tue analisi salvate, e il calendario deve ricordarsi di te da un giorno all'altro.",
+    gain1: 'I tuoi errori, presi da ogni partita che analizzi',
+    gain2: 'Tornano dopo 1, 2, 4, 8 e poi 16 giorni finché li trovi',
+    gain3: 'La spiegazione di ogni errore, dopo aver giocato la posizione',
   },
 
   rush: {
@@ -977,6 +1043,35 @@ export const it: Traduction = {
     playAgain: 'Gioca ancora',
     changeMode: 'Cambia modalità',
     stopRun: 'Ferma la corsa',
+  },
+
+  duel: {
+    title: 'Duello di puzzle',
+    hint: 'Gli stessi puzzle, tre minuti, tre errori al massimo. Vince chi ne risolve di più.',
+    challenge: 'Sfida',
+    challengeFriend: 'Sfida un amico',
+    noFriends: 'Ancora nessuno da sfidare',
+    noFriendsHint: 'Aggiungi un amico, poi torna qui.',
+    addFriend: 'Aggiungi un amico',
+    needsAccount: 'Per un duello serve un account',
+    from: '{pseudo} ti sfida a un duello di puzzle',
+    detail: '{n} min · gli stessi puzzle',
+    waitingAnswer: 'In attesa della risposta di {pseudo}…',
+    waitingPlayer: 'In attesa di {pseudo}…',
+    waitingHint: 'Il duello parte appena ci siete entrambi.',
+    declined: '{pseudo} ha rifiutato.',
+    gone: 'Questo duello non esiste più',
+    allDuels: 'Scegli un amico',
+    getReady: 'Tutto pronto?',
+    seriesOver: 'Hai finito!',
+    waitingEnd: '{pseudo} sta ancora giocando.',
+    won: 'Hai vinto!',
+    lost: 'Hai perso',
+    draw: 'Parità',
+    fewerErrors: 'Hanno deciso gli errori.',
+    rematch: 'Rivincita',
+    stop: 'Ferma',
+    offline: 'Connessione persa. Nuovo tentativo…',
   },
 
   correspondence: {
@@ -1018,7 +1113,27 @@ export const it: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partita giocata qui',
+    sourceChesscom: 'Importata da Chess.com',
+    sourceLichess: 'Importata da Lichess',
+    sourcePgn: 'PGN incollato',
+    depth: 'profondità {n}',
+    accuracy: 'precisione: {n}%',
+    unshareAria: "Non condividere più l'analisi {blancs} – {noirs}",
+    shareAria: "Condividi l'analisi {blancs} – {noirs}",
+    title: 'Le tue analisi',
+    unshare: 'Non condividere più: il link smetterà di funzionare',
+    share: 'Condividi con un link, senza account',
+    forget: 'Dimentica questa analisi',
+    forgetNamed: "Dimentica l'analisi {blancs} – {noirs}",
+    removeFailed: 'Impossibile ritirarla.',
+    linkRemoved: 'Link ritirato',
+    linkRemovedHint: "L'analisi non è più raggiungibile da quel link.",
+    shareFailed: 'Impossibile condividerla.',
     linkCopied: 'Link copiato',
+    shareLink: 'Link di condivisione',
+    deleteFailed: 'Impossibile eliminarla.',
+    hint: 'Già calcolate: si riaprono subito, il motore non lavora di nuovo.',
   },
 
   streak: {
@@ -1158,6 +1273,7 @@ export const it: Traduction = {
     strengths: 'Punti di forza',
     weaknesses: 'Da migliorare',
     memberSinceDate: 'Membro dal {date}',
+    deleteFailed: 'Impossibile eliminarla.',
     noSuchAccount: 'Nessun account con il nome «{pseudo}».',
     serviceDown: 'Il servizio profili non risponde. Riprova tra poco.',
     seeLeaderboard: 'Vedi la classifica',
@@ -1573,6 +1689,7 @@ export const it: Traduction = {
 
   lessonExtra: {
     showMe: 'Mostramelo',
+    finish: 'Fine',
     carryOn: 'Continua',
   },
 
@@ -1805,27 +1922,48 @@ export const it: Traduction = {
   qualites: {
     brilliant: {
       label: 'Brillante',
+      description:
+        'Un sacrificio corretto: cedi materiale e la posizione lo restituisce con gli interessi.',
     },
     great: {
       label: 'Mossa unica',
+      description: "L'unica mossa che teneva: le altre cedevano parte del vantaggio.",
     },
     best: {
       label: 'Mossa migliore',
+      description: 'La prima scelta del motore.',
     },
     excellent: {
       label: 'Eccellente',
+      description: 'Buona quanto la migliore, con uno scarto impercettibile.',
+    },
+    good: {
+      label: 'Buona mossa',
+      description: 'Una mossa sana che non costa quasi nulla.',
+    },
+    book: {
+      label: 'Mossa di teoria',
+      description: 'Una mossa di teoria delle aperture, giocata da moltissimo tempo.',
+    },
+    forced: {
+      label: 'Mossa forzata',
+      description: "L'unica mossa legale: non c'era scelta.",
     },
     inaccuracy: {
       label: 'Imprecisione',
+      description: 'Giocabile, ma inferiore: parte del vantaggio se ne va.',
     },
     mistake: {
       label: 'Errore',
+      description: 'Un errore netto: la valutazione cambia in modo visibile.',
     },
     blunder: {
       label: 'Errore grave',
+      description: 'Materiale perso o posizione rovinata in una mossa.',
     },
     miss: {
       label: 'Occasione persa',
+      description: "Un'occasione mancata: una vittoria o un matto era a portata.",
     },
   },
 
@@ -1881,6 +2019,7 @@ export const it: Traduction = {
     settings: 'Preferenze',
     puzzles: 'Tattica',
     rush: 'Puzzle rush',
+    duel: 'Duello di puzzle',
     stats: 'Statistiche',
     tournaments: 'Tornei',
     computerTournament: 'Torneo contro il computer',

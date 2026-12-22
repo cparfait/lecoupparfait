@@ -92,6 +92,7 @@ export const cs: Traduction = {
     glossaryHint: 'názvosloví, vysvětlené',
     puzzlesHint: 'taktika na tvé úrovni',
     puzzleRushHint: 'co nejvíc, na čas',
+    puzzleDuel: 'Souboj v úlohách',
     dailyChallengeHint: 'stejná pozice pro všechny',
     analyseGameHint: 'tah po tahu, s důvody',
     studiesHint: 'tvoje okomentované pozice',
@@ -907,20 +908,83 @@ export const cs: Traduction = {
   },
 
   session: {
+    badge: 'lekce s partií',
+    opponentLevel: '{elo} Elo · úroveň {niveau}',
+    atThisTier: 'na tomto stupni: {n}',
     title: 'Tréninková partie',
+    countOne: 'lekcí: {n}',
+    countMany: 'lekcí: {n}',
+    intro:
+      'Partie s počítačem: soupeř na tvé úrovni, téma ohlášené předem a shrnutí, které řekne, kde se objevilo.',
+    whichLevel: 'Na jaké úrovni',
+    opponentBefore: 'Tvůj soupeř:',
+    opponentAfter:
+      ', asi {elo} Elo, tedy zhruba tvoje úroveň. Nejde o zkoušku síly: s příliš silným soupeřem se téma nikdy neobjeví.',
+    whichTheme: 'Na jaké téma',
+    pickForMe: 'Vyber za mě',
     beforeStarting: 'Než začneš',
     commentEachMove: 'Komentovat každý tah',
+    commentEachMoveHint:
+      'Po každém tvém tahu tři nejlepší možnosti s důvodem a doporučená se šipkou. Dobře se hraje i bez toho.',
+    whatYouWatch: 'Co sleduješ',
+    atTheEnd: 'Na konci',
+    debriefPromise:
+      'Shrnutí spočítá pozice, kde se objevilo „{theme}“, pro tebe i proti tobě, a uvede tahy.',
+    start: 'Začít',
+    pickTheme: 'Vyber téma',
   },
 
   coach: {
     opening: 'Zahájení',
+    stop: 'Zastavit',
   },
 
   revoir: {
     nav: 'Moje chyby k zopakování',
     navHint: 'Tvoje vlastní chyby, znovu a ve správnou chvíli',
+    metaTitle: 'Moje chyby k opakování',
+    metaDesc:
+      'Chyby z tvých analýz se vracejí ve stále delších odstupech, dokud je nezahraješ správně.',
+    title: 'Moje chyby k opakování',
+    intro:
+      'Chyby z tvých analýz přicházejí sem. Najdeš tah a pozice se vrátí později; nenajdeš a vrátí se zítra.',
+    dueToday: 'Dnes k opakování: {n}',
+    box: 'Přihrádka {n} z {max}',
+    findBetter: 'Najdi něco lepšího než {coup}',
+    findBetterHint: 'Tak se hrálo v tvé partii. Bylo i něco lepšího.',
+    dontKnow: 'Nevidím to',
+    notThis: 'Tenhle ne.',
+    foundTitle: 'Nalezeno',
+    foundHint: 'Vrátí se: {date}.',
+    missedTitle: 'Tentokrát ne',
+    missedHint: 'Vrátí se zítra.',
+    bestWas: 'Nejlepší tah:',
+    youPlayed: 'V tvé partii:',
+    why: 'Proč',
     next: 'Další pozice',
+    finish: 'Dokončit',
+    doneTitle: 'Opakování hotovo',
+    doneScore: 'Dnes nalezeno: {ok} z {n}.',
+    doneHint: 'Nenalezené se vrátí zítra, ostatní později.',
+    backToProgress: 'Zpět k pokroku',
+    nothingDue: 'Dnes není co opakovat',
+    nothingDueHint: 'Další opakování: {date}.',
+    noAnalysis: 'Zatím žádná analýza',
+    noAnalysisHint:
+      'Po přihlášení analyzuj svou partii: její chyby přijdou sem, dokud je nezahraješ správně.',
     analyse: 'Analyzovat partii',
+    noMistake: 'Žádná chyba nenalezena',
+    noMistakeHint: 'Uložené analýzy neobsahují tvoji chybu, nebo nebyla známa tvoje barva.',
+    catchingUp: 'Hledáme chyby v tvých analýzách…',
+    loadFailed: 'Tvoje chyby se nepodařilo načíst.',
+    needsAccount: 'K opakování chyb je potřeba účet',
+    needsAccountHint:
+      'Chyby pocházejí z uložených analýz a opakování tě musí další den najít: je třeba vědět, čí jsou.',
+    gateTitle: 'K opakování chyb je potřeba účet',
+    gateWhy: 'Pozice pocházejí z uložených analýz a plán si tě musí pamatovat ze dne na den.',
+    gain1: 'Tvoje chyby z každé analyzované partie',
+    gain2: 'Vracejí se po 1, 2, 4, 8 a pak 16 dnech, dokud je nacházíš',
+    gain3: 'Vysvětlení každé chyby, jakmile pozici sehraješ',
   },
 
   rush: {
@@ -950,6 +1014,35 @@ export const cs: Traduction = {
     playAgain: 'Hrát znovu',
     changeMode: 'Změnit režim',
     stopRun: 'Zastavit',
+  },
+
+  duel: {
+    title: 'Souboj v úlohách',
+    hint: 'Stejné úlohy, tři minuty, nejvýš tři chyby. Vyhrává, kdo jich vyřeší víc.',
+    challenge: 'Vyzvat',
+    challengeFriend: 'Vyzvat přítele',
+    noFriends: 'Zatím není koho vyzvat',
+    noFriendsHint: 'Přidej přítele a vrať se sem.',
+    addFriend: 'Přidat přítele',
+    needsAccount: 'K souboji je potřeba účet',
+    from: '{pseudo} tě vyzývá na souboj',
+    detail: '{n} min · stejné úlohy',
+    waitingAnswer: 'Čekáme na odpověď: {pseudo}…',
+    waitingPlayer: 'Čekáme na: {pseudo}…',
+    waitingHint: 'Souboj začne, jakmile tu budete oba.',
+    declined: 'Výzva odmítnuta: {pseudo}.',
+    gone: 'Tento souboj už neexistuje',
+    allDuels: 'Vybrat přítele',
+    getReady: 'Můžeme?',
+    seriesOver: 'Hotovo!',
+    waitingEnd: '{pseudo} ještě hraje.',
+    won: 'Výhra!',
+    lost: 'Prohra',
+    draw: 'Remíza',
+    fewerErrors: 'Rozhodly chyby.',
+    rematch: 'Odveta',
+    stop: 'Zastavit',
+    offline: 'Spojení přerušeno. Zkoušíme znovu…',
   },
 
   correspondence: {
@@ -991,7 +1084,27 @@ export const cs: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partie sehraná zde',
+    sourceChesscom: 'Import z Chess.com',
+    sourceLichess: 'Import z Lichess',
+    sourcePgn: 'Vložené PGN',
+    depth: 'hloubka {n}',
+    accuracy: 'přesnost: {n} %',
+    unshareAria: 'Přestat sdílet analýzu {blancs} – {noirs}',
+    shareAria: 'Sdílet analýzu {blancs} – {noirs}',
+    title: 'Tvoje analýzy',
+    unshare: 'Přestat sdílet: odkaz přestane fungovat',
+    share: 'Sdílet odkazem, bez účtu',
+    forget: 'Zapomenout tuto analýzu',
+    forgetNamed: 'Zapomenout analýzu {blancs} – {noirs}',
+    removeFailed: 'Nepodařilo se zrušit.',
+    linkRemoved: 'Odkaz zrušen',
+    linkRemovedHint: 'Analýzu už tímto odkazem nelze otevřít.',
+    shareFailed: 'Nepodařilo se sdílet.',
     linkCopied: 'Odkaz zkopírován',
+    shareLink: 'Odkaz ke sdílení',
+    deleteFailed: 'Nepodařilo se smazat.',
+    hint: 'Už spočítané: otevřou se hned, engine znovu nepracuje.',
   },
 
   streak: {
@@ -1128,6 +1241,7 @@ export const cs: Traduction = {
     strengths: 'Silné stránky',
     weaknesses: 'Ke zlepšení',
     memberSinceDate: 'Členem od {date}',
+    deleteFailed: 'Nepodařilo se smazat.',
     noSuchAccount: 'Účet se jménem „{pseudo}“ neexistuje.',
     serviceDown: 'Služba profilů neodpovídá. Zkus to za chvíli.',
     seeLeaderboard: 'Zobrazit žebříček',
@@ -1530,6 +1644,7 @@ export const cs: Traduction = {
 
   lessonExtra: {
     showMe: 'Ukaž mi to',
+    finish: 'Dokončit',
     carryOn: 'Pokračovat',
   },
 
@@ -1757,27 +1872,47 @@ export const cs: Traduction = {
   qualites: {
     brilliant: {
       label: 'Skvělé',
+      description: 'Správná oběť: dáš materiál a pozice ho bohatě vrátí.',
     },
     great: {
       label: 'Jediný tah',
+      description: 'Jediný tah, který držel: ostatní ztrácely část výhody.',
     },
     best: {
       label: 'Nejlepší tah',
+      description: 'První volba enginu.',
     },
     excellent: {
       label: 'Výborné',
+      description: 'Stejně dobrý jako nejlepší, rozdíl je neznatelný.',
+    },
+    good: {
+      label: 'Dobrý tah',
+      description: 'Zdravý tah, který nestojí skoro nic.',
+    },
+    book: {
+      label: 'Knižní tah',
+      description: 'Tah z teorie zahájení, hraje se velmi dlouho.',
+    },
+    forced: {
+      label: 'Vynucený tah',
+      description: 'Jediný možný tah: nebylo z čeho vybírat.',
     },
     inaccuracy: {
       label: 'Nepřesnost',
+      description: 'Hratelný, ale slabší: část výhody mizí.',
     },
     mistake: {
       label: 'Chyba',
+      description: 'Jasná chyba: hodnocení se znatelně změní.',
     },
     blunder: {
       label: 'Hrubá chyba',
+      description: 'Ztracený materiál nebo pozice zkažená jedním tahem.',
     },
     miss: {
       label: 'Promarněná příležitost',
+      description: 'Promarněná šance: výhra nebo mat byly na dosah.',
     },
   },
 
@@ -1833,6 +1968,7 @@ export const cs: Traduction = {
     settings: 'Nastavení',
     puzzles: 'Úlohy',
     rush: 'Puzzle rush',
+    duel: 'Souboj v úlohách',
     stats: 'Statistiky',
     tournaments: 'Turnaje',
     computerTournament: 'Turnaj proti počítači',

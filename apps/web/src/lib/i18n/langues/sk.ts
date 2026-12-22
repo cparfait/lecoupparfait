@@ -89,6 +89,7 @@ export const sk: Traduction = {
     glossaryHint: 'vysvetlené pojmy',
     puzzlesHint: 'taktika na tvojej úrovni',
     puzzleRushHint: 'čo najviac, proti hodinám',
+    puzzleDuel: 'Súboj v úlohách',
     dailyChallengeHint: 'rovnaká pozícia pre všetkých',
     analyseGameHint: 'ťah za ťahom, s dôvodmi',
     studiesHint: 'tvoje komentované pozície',
@@ -589,6 +590,7 @@ export const sk: Traduction = {
     keyMoments: 'Kľúčové momenty',
     analyse: 'Spustiť analýzu',
     analysing: 'Analyzuje sa…',
+    bestMove: 'Najlepší ťah',
     yourMove: 'Tvoj ťah',
   },
 
@@ -602,6 +604,17 @@ export const sk: Traduction = {
     whatYouCouldPlay: 'Čo sa dalo zahrať',
     played: 'zahraný',
     mode: 'Režim komentára',
+  },
+
+  quality: {
+    brilliant: 'Skvostný',
+    great: 'Skvelý ťah',
+    best: 'Najlepší ťah',
+    excellent: 'Výborný',
+    inaccuracy: 'Nepresnosť',
+    mistake: 'Chyba',
+    blunder: 'Hrubá chyba',
+    miss: 'Premárnená výhra',
   },
 
   legend: {
@@ -820,20 +833,83 @@ export const sk: Traduction = {
   },
 
   session: {
+    badge: 'tréning',
+    opponentLevel: '{elo} Elo · úroveň {niveau}',
+    atThisTier: 'na tomto stupni: {n}',
     title: 'Tréningová partia',
+    countOne: 'tréningy: {n}',
+    countMany: 'tréningy: {n}',
+    intro:
+      'Partia s počítačom: súper na tvojej úrovni, téma oznámená vopred a zhrnutie, ktoré povie, kde sa objavila.',
+    whichLevel: 'Na akej úrovni',
+    opponentBefore: 'Tvoj súper:',
+    opponentAfter:
+      ', asi {elo} Elo, teda zhruba tvoja úroveň. Tréning nie je skúška sily: s príliš silným súperom sa téma nikdy neobjaví.',
+    whichTheme: 'Na akú tému',
+    pickForMe: 'Vyber za mňa',
     beforeStarting: 'Skôr než začneš',
     commentEachMove: 'Komentovať každý ťah',
+    commentEachMoveHint:
+      'Po každom tvojom ťahu tri najlepšie možnosti s dôvodom a odporúčaná so šípkou. Dobre sa hrá aj bez toho.',
+    whatYouWatch: 'Čo sleduješ',
+    atTheEnd: 'Na konci',
+    debriefPromise:
+      'Zhrnutie spočíta pozície, kde sa objavilo „{theme}“, pre teba aj proti tebe, a uvedie ťahy.',
+    start: 'Začať tréning',
+    pickTheme: 'Vyber tému',
   },
 
   coach: {
     opening: 'Otvorenie',
+    stop: 'Zastaviť',
   },
 
   revoir: {
     nav: 'Moje chyby na zopakovanie',
     navHint: 'Tvoje vlastné chyby, znova a v správnej chvíli',
+    metaTitle: 'Moje chyby na opakovanie',
+    metaDesc:
+      'Chyby z tvojich analýz sa vracajú v čoraz dlhších odstupoch, kým ich nezahráš správne.',
+    title: 'Moje chyby na opakovanie',
+    intro:
+      'Chyby z tvojich analýz prichádzajú sem. Nájdeš ťah a pozícia sa vráti neskôr; nenájdeš a vráti sa zajtra.',
+    dueToday: 'Dnes na opakovanie: {n}',
+    box: 'Priehradka {n} z {max}',
+    findBetter: 'Nájdi niečo lepšie ako {coup}',
+    findBetterHint: 'Tak sa hralo v tvojej partii. Bolo aj niečo lepšie.',
+    dontKnow: 'Nevidím to',
+    notThis: 'Tento nie.',
+    foundTitle: 'Nájdené',
+    foundHint: 'Vráti sa: {date}.',
+    missedTitle: 'Tentoraz nie',
+    missedHint: 'Vráti sa zajtra.',
+    bestWas: 'Najlepší ťah:',
+    youPlayed: 'V tvojej partii:',
+    why: 'Prečo',
     next: 'Ďalšia pozícia',
+    finish: 'Dokončiť',
+    doneTitle: 'Opakovanie hotové',
+    doneScore: 'Dnes nájdené: {ok} z {n}.',
+    doneHint: 'Nenájdené sa vrátia zajtra, ostatné neskôr.',
+    backToProgress: 'Späť k pokroku',
+    nothingDue: 'Dnes niet čo opakovať',
+    nothingDueHint: 'Ďalšie opakovanie: {date}.',
+    noAnalysis: 'Zatiaľ žiadna analýza',
+    noAnalysisHint:
+      'Po prihlásení analyzuj svoju partiu: jej chyby prídu sem, kým ich nezahráš správne.',
     analyse: 'Analyzovať partiu',
+    noMistake: 'Žiadna chyba nenájdená',
+    noMistakeHint: 'Uložené analýzy neobsahujú tvoju chybu alebo nebola známa tvoja farba.',
+    catchingUp: 'Hľadáme chyby v tvojich analýzach…',
+    loadFailed: 'Tvoje chyby sa nepodarilo načítať.',
+    needsAccount: 'Na opakovanie chýb treba účet',
+    needsAccountHint:
+      'Chyby pochádzajú z uložených analýz a opakovanie ťa musí na ďalší deň nájsť: treba vedieť, čie sú.',
+    gateTitle: 'Na opakovanie chýb treba účet',
+    gateWhy: 'Pozície pochádzajú z uložených analýz a plán si ťa musí pamätať zo dňa na deň.',
+    gain1: 'Tvoje chyby z každej analyzovanej partie',
+    gain2: 'Vracajú sa po 1, 2, 4, 8 a potom 16 dňoch, kým ich nachádzaš',
+    gain3: 'Vysvetlenie každej chyby po odohraní pozície',
   },
 
   rush: {
@@ -863,6 +939,35 @@ export const sk: Traduction = {
     playAgain: 'Hrať znova',
     changeMode: 'Zmeniť režim',
     stopRun: 'Zastaviť',
+  },
+
+  duel: {
+    title: 'Súboj v úlohách',
+    hint: 'Rovnaké úlohy, tri minúty, najviac tri chyby. Vyhráva, kto ich vyrieši viac.',
+    challenge: 'Vyzvať',
+    challengeFriend: 'Vyzvať priateľa',
+    noFriends: 'Zatiaľ niet koho vyzvať',
+    noFriendsHint: 'Pridaj priateľa a vráť sa sem.',
+    addFriend: 'Pridať priateľa',
+    needsAccount: 'Na súboj treba účet',
+    from: '{pseudo} ťa vyzýva na súboj',
+    detail: '{n} min · rovnaké úlohy',
+    waitingAnswer: 'Čakáme na odpoveď: {pseudo}…',
+    waitingPlayer: 'Čakáme na: {pseudo}…',
+    waitingHint: 'Súboj sa začne, keď tu budete obaja.',
+    declined: 'Výzva odmietnutá: {pseudo}.',
+    gone: 'Tento súboj už neexistuje',
+    allDuels: 'Vybrať priateľa',
+    getReady: 'Môžeme?',
+    seriesOver: 'Hotovo!',
+    waitingEnd: '{pseudo} ešte hrá.',
+    won: 'Výhra!',
+    lost: 'Prehra',
+    draw: 'Remíza',
+    fewerErrors: 'Rozhodli chyby.',
+    rematch: 'Odveta',
+    stop: 'Zastaviť',
+    offline: 'Spojenie prerušené. Skúšame znova…',
   },
 
   correspondence: {
@@ -904,7 +1009,27 @@ export const sk: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partia odohraná tu',
+    sourceChesscom: 'Import z Chess.com',
+    sourceLichess: 'Import z Lichess',
+    sourcePgn: 'Vložené PGN',
+    depth: 'hĺbka {n}',
+    accuracy: 'presnosť: {n} %',
+    unshareAria: 'Prestať zdieľať analýzu {blancs} – {noirs}',
+    shareAria: 'Zdieľať analýzu {blancs} – {noirs}',
+    title: 'Tvoje analýzy',
+    unshare: 'Prestať zdieľať: odkaz prestane fungovať',
+    share: 'Zdieľať odkazom, bez účtu',
+    forget: 'Zabudnúť túto analýzu',
+    forgetNamed: 'Zabudnúť analýzu {blancs} – {noirs}',
+    removeFailed: 'Nepodarilo sa zrušiť.',
+    linkRemoved: 'Odkaz zrušený',
+    linkRemovedHint: 'Analýzu už týmto odkazom nemožno otvoriť.',
+    shareFailed: 'Nepodarilo sa zdieľať.',
     linkCopied: 'Odkaz skopírovaný',
+    shareLink: 'Odkaz na zdieľanie',
+    deleteFailed: 'Nepodarilo sa odstrániť.',
+    hint: 'Už vypočítané: otvoria sa hneď, engine znova nepracuje.',
   },
 
   streak: {
@@ -1024,6 +1149,7 @@ export const sk: Traduction = {
     eloAndPeak: 'Elo {elo} · maximum {record}',
     statistics: 'Štatistiky',
     memberSinceDate: 'Členom od {date}',
+    deleteFailed: 'Nepodarilo sa odstrániť.',
     noSuchAccount: 'Účet s menom „{pseudo}“ neexistuje.',
     serviceDown: 'Služba profilov neodpovedá. Skús to o chvíľu.',
     seeLeaderboard: 'Zobraziť rebríček',
@@ -1426,6 +1552,7 @@ export const sk: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Dokončiť',
     carryOn: 'Pokračovať',
   },
 
@@ -1649,6 +1776,53 @@ export const sk: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Skvostný',
+      description: 'Správna obeta: dáš materiál a pozícia ho bohato vráti.',
+    },
+    great: {
+      label: 'Skvelý ťah',
+      description: 'Jediný ťah, ktorý držal: ostatné strácali časť výhody.',
+    },
+    best: {
+      label: 'Najlepší ťah',
+      description: 'Prvá voľba enginu.',
+    },
+    excellent: {
+      label: 'Výborný',
+      description: 'Rovnako dobrý ako najlepší, rozdiel je nebadateľný.',
+    },
+    good: {
+      label: 'Dobrý ťah',
+      description: 'Zdravý ťah, ktorý nestojí skoro nič.',
+    },
+    book: {
+      label: 'Knižný ťah',
+      description: 'Ťah z teórie otvorení, hrá sa veľmi dlho.',
+    },
+    forced: {
+      label: 'Vynútený ťah',
+      description: 'Jediný možný ťah: nebolo z čoho vyberať.',
+    },
+    inaccuracy: {
+      label: 'Nepresnosť',
+      description: 'Hrateľný, ale slabší: časť výhody mizne.',
+    },
+    mistake: {
+      label: 'Chyba',
+      description: 'Jasná chyba: hodnotenie sa citeľne zmení.',
+    },
+    blunder: {
+      label: 'Hrubá chyba',
+      description: 'Stratený materiál alebo pozícia pokazená jedným ťahom.',
+    },
+    miss: {
+      label: 'Premárnená výhra',
+      description: 'Premárnená šanca: výhra alebo mat boli na dosah.',
+    },
+  },
+
   niveaux: {
     debutant: 'Začiatočník',
     club: 'Klub',
@@ -1701,6 +1875,7 @@ export const sk: Traduction = {
     settings: 'Nastavenia',
     puzzles: 'Úlohy',
     rush: 'Puzzle rush',
+    duel: 'Súboj v úlohách',
     stats: 'Štatistiky',
     tournaments: 'Turnaje',
     computerTournament: 'Turnaj proti počítaču',

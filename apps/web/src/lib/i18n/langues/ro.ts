@@ -96,6 +96,7 @@ export const ro: Traduction = {
     glossaryHint: 'vocabularul, explicat',
     puzzlesHint: 'tactică, la nivelul tău',
     puzzleRushHint: 'cât mai multe, contra cronometru',
+    puzzleDuel: 'Duel de probleme',
     dailyChallengeHint: 'aceeași poziție pentru toți',
     analyseGameHint: 'mutare cu mutare, cu motivele',
     studiesHint: 'pozițiile tale adnotate',
@@ -931,20 +932,84 @@ export const ro: Traduction = {
   },
 
   session: {
+    badge: 'ședință',
+    opponentLevel: '{elo} Elo · nivelul {niveau}',
+    atThisTier: 'la această treaptă: {n}',
     title: 'Partidă de antrenament',
+    countOne: 'ședințe: {n}',
+    countMany: 'ședințe: {n}',
+    intro:
+      'O partidă cu calculatorul: un adversar de nivelul tău, o temă anunțată dinainte și o recapitulare care îți spune unde a apărut.',
+    whichLevel: 'La ce nivel',
+    opponentBefore: 'Adversarul tău:',
+    opponentAfter:
+      ', cam {elo} Elo, adică aproximativ nivelul tău. O ședință nu e o probă de forță: cu un adversar prea puternic, tema nu apare niciodată.',
+    whichTheme: 'Pe ce temă',
+    pickForMe: 'Alege tu pentru mine',
     beforeStarting: 'Înainte de a începe',
     commentEachMove: 'Comentează fiecare mutare',
+    commentEachMoveHint:
+      'După fiecare mutare a ta, cele mai bune trei opțiuni cu motivul lor, iar cea sugerată cu săgeată. Se joacă bine și fără.',
+    whatYouWatch: 'Ce urmărești',
+    atTheEnd: 'La final',
+    debriefPromise:
+      'Recapitularea va număra pozițiile în care a apărut „{theme}”, pentru tine și împotriva ta, și va spune la ce mutări.',
+    start: 'Începe ședința',
+    pickTheme: 'Alege o temă',
   },
 
   coach: {
     opening: 'Deschidere',
+    stop: 'Oprește',
   },
 
   revoir: {
     nav: 'Greșelile mele de revăzut',
     navHint: 'Propriile tale greșeli, readuse la momentul potrivit',
+    metaTitle: 'Greșelile mele de revăzut',
+    metaDesc: 'Greșelile din analizele tale revin la intervale tot mai mari, până le joci corect.',
+    title: 'Greșelile mele de revăzut',
+    intro:
+      'Greșelile din analizele tale vin aici. Dacă găsești mutarea, poziția revine mai târziu; dacă nu, mâine.',
+    dueToday: 'De revăzut azi: {n}',
+    box: 'Cutia {n} din {max}',
+    findBetter: 'Găsește ceva mai bun decât {coup}',
+    findBetterHint: 'Asta ai jucat în această poziție. Exista ceva mai bun.',
+    dontKnow: 'Nu o văd',
+    notThis: 'Nu asta.',
+    foundTitle: 'Găsită',
+    foundHint: 'Revine: {date}.',
+    missedTitle: 'Nu de data asta',
+    missedHint: 'Revine mâine.',
+    bestWas: 'Cea mai bună mutare:',
+    youPlayed: 'În partida ta:',
+    why: 'De ce',
     next: 'Poziția următoare',
+    finish: 'Încheie',
+    doneTitle: 'Recapitulare terminată',
+    doneScore: 'Găsite azi: {ok} din {n}.',
+    doneHint: 'Cele ratate revin mâine, celelalte mai târziu.',
+    backToProgress: 'Înapoi la Progres',
+    nothingDue: 'Nimic de revăzut azi',
+    nothingDueHint: 'Următoarea recapitulare: {date}.',
+    noAnalysis: 'Încă nicio analiză',
+    noAnalysisHint:
+      'Analizează o partidă de-a ta, după autentificare: greșelile ei vor veni aici, până le joci corect.',
     analyse: 'Analizează o partidă',
+    noMistake: 'Nicio greșeală găsită',
+    noMistakeHint:
+      'Analizele tale salvate nu conțin greșeli de-ale tale sau culoarea ta nu era cunoscută.',
+    catchingUp: 'Se caută greșelile din analizele tale…',
+    loadFailed: 'Greșelile tale nu au putut fi încărcate.',
+    needsAccount: 'Pentru a revedea greșelile e nevoie de cont',
+    needsAccountHint:
+      'Greșelile vin din analizele salvate, iar recapitularea trebuie să te regăsească a doua zi: trebuie știut ale cui sunt.',
+    gateTitle: 'Pentru a revedea greșelile e nevoie de cont',
+    gateWhy:
+      'Pozițiile vin din analizele tale salvate, iar programul trebuie să te țină minte de la o zi la alta.',
+    gain1: 'Greșelile tale, din fiecare partidă pe care o analizezi',
+    gain2: 'Revin după 1, 2, 4, 8, apoi 16 zile cât timp le găsești',
+    gain3: 'Explicația fiecărei greșeli, după ce ai jucat poziția',
   },
 
   rush: {
@@ -975,6 +1040,35 @@ export const ro: Traduction = {
     playAgain: 'Joacă din nou',
     changeMode: 'Schimbă modul',
     stopRun: 'Oprește',
+  },
+
+  duel: {
+    title: 'Duel de probleme',
+    hint: 'Aceleași probleme, trei minute, cel mult trei greșeli. Câștigă cine rezolvă mai multe.',
+    challenge: 'Provoacă',
+    challengeFriend: 'Provoacă un prieten',
+    noFriends: 'Încă nimeni de provocat',
+    noFriendsHint: 'Adaugă un prieten, apoi revino aici.',
+    addFriend: 'Adaugă un prieten',
+    needsAccount: 'Pentru duel e nevoie de cont',
+    from: '{pseudo} te provoacă la un duel de probleme',
+    detail: '{n} min · aceleași probleme',
+    waitingAnswer: 'Se așteaptă răspunsul: {pseudo}…',
+    waitingPlayer: 'Se așteaptă: {pseudo}…',
+    waitingHint: 'Duelul începe imediat ce sunteți amândoi aici.',
+    declined: '{pseudo} a refuzat.',
+    gone: 'Acest duel nu mai există',
+    allDuels: 'Alege un prieten',
+    getReady: 'Gata?',
+    seriesOver: 'Ai terminat!',
+    waitingEnd: '{pseudo} încă joacă.',
+    won: 'Ai câștigat!',
+    lost: 'Ai pierdut',
+    draw: 'Egalitate',
+    fewerErrors: 'Greșelile au decis.',
+    rematch: 'Revanșă',
+    stop: 'Oprește',
+    offline: 'Conexiune pierdută. Se reîncearcă…',
   },
 
   correspondence: {
@@ -1017,7 +1111,27 @@ export const ro: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partidă jucată aici',
+    sourceChesscom: 'Importată de pe Chess.com',
+    sourceLichess: 'Importată de pe Lichess',
+    sourcePgn: 'PGN lipit',
+    depth: 'adâncime {n}',
+    accuracy: 'precizie: {n}%',
+    unshareAria: 'Nu mai partaja analiza {blancs} – {noirs}',
+    shareAria: 'Partajează analiza {blancs} – {noirs}',
+    title: 'Analizele tale',
+    unshare: 'Nu mai partaja: linkul nu va mai funcționa',
+    share: 'Partajează printr-un link, fără cont',
+    forget: 'Uită această analiză',
+    forgetNamed: 'Uită analiza {blancs} – {noirs}',
+    removeFailed: 'Nu a putut fi retrasă.',
+    linkRemoved: 'Link retras',
+    linkRemovedHint: 'Analiza nu mai poate fi deschisă prin acel link.',
+    shareFailed: 'Nu a putut fi partajată.',
     linkCopied: 'Link copiat',
+    shareLink: 'Link de partajare',
+    deleteFailed: 'Nu a putut fi ștearsă.',
+    hint: 'Deja calculate: se redeschid imediat, motorul nu mai lucrează o dată.',
   },
 
   streak: {
@@ -1158,6 +1272,7 @@ export const ro: Traduction = {
     strengths: 'Puncte forte',
     weaknesses: 'De îmbunătățit',
     memberSinceDate: 'Membru din {date}',
+    deleteFailed: 'Nu a putut fi ștearsă.',
     noSuchAccount: 'Niciun cont cu numele „{pseudo}”.',
     serviceDown: 'Serviciul de profiluri nu răspunde. Încearcă puțin mai târziu.',
     seeLeaderboard: 'Vezi clasamentul',
@@ -1568,6 +1683,7 @@ export const ro: Traduction = {
 
   lessonExtra: {
     showMe: 'Arată-mi',
+    finish: 'Încheie',
     carryOn: 'Continuă',
   },
 
@@ -1796,27 +1912,47 @@ export const ro: Traduction = {
   qualites: {
     brilliant: {
       label: 'Strălucit',
+      description: 'Un sacrificiu corect: dai material, iar poziția îl întoarce din plin.',
     },
     great: {
       label: 'Mutare unică',
+      description: 'Singura mutare care rezista: celelalte cedau o parte din avantaj.',
     },
     best: {
       label: 'Cea mai bună mutare',
+      description: 'Prima alegere a motorului.',
     },
     excellent: {
       label: 'Excelent',
+      description: 'La fel de bună ca cea mai bună, la o diferență imperceptibilă.',
+    },
+    good: {
+      label: 'Mutare bună',
+      description: 'O mutare sănătoasă, care nu costă aproape nimic.',
+    },
+    book: {
+      label: 'Mutare de carte',
+      description: 'O mutare din teoria deschiderilor, jucată de foarte mult timp.',
+    },
+    forced: {
+      label: 'Mutare forțată',
+      description: 'Singura mutare legală: nu era de ales.',
     },
     inaccuracy: {
       label: 'Imprecizie',
+      description: 'Jucabilă, dar mai slabă: o parte din avantaj se duce.',
     },
     mistake: {
       label: 'Greșeală',
+      description: 'O greșeală clară: evaluarea se schimbă vizibil.',
     },
     blunder: {
       label: 'Greșeală gravă',
+      description: 'Material pierdut sau poziție stricată dintr-o mutare.',
     },
     miss: {
       label: 'Ocazie ratată',
+      description: 'O ocazie ratată: o victorie sau un mat era la îndemână.',
     },
   },
 
@@ -1872,6 +2008,7 @@ export const ro: Traduction = {
     settings: 'Preferințe',
     puzzles: 'Probleme',
     rush: 'Puzzle rush',
+    duel: 'Duel de probleme',
     stats: 'Statistici',
     tournaments: 'Turnee',
     computerTournament: 'Turneu împotriva calculatorului',

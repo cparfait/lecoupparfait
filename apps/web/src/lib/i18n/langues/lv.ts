@@ -89,6 +89,7 @@ export const lv: Traduction = {
     glossaryHint: 'izskaidroti jēdzieni',
     puzzlesHint: 'taktika tavā līmenī',
     puzzleRushHint: 'cik vien vari, pret pulksteni',
+    puzzleDuel: 'Uzdevumu duelis',
     dailyChallengeHint: 'viena un tā pati pozīcija visiem',
     analyseGameHint: 'gājienu pa gājienam, ar pamatojumu',
     studiesHint: 'tavas komentētās pozīcijas',
@@ -593,6 +594,7 @@ export const lv: Traduction = {
     keyMoments: 'Izšķirīgie brīži',
     analyse: 'Sākt analīzi',
     analysing: 'Analizē…',
+    bestMove: 'Labākais gājiens',
     yourMove: 'Tavs gājiens',
   },
 
@@ -606,6 +608,17 @@ export const lv: Traduction = {
     whatYouCouldPlay: 'Ko varēja izspēlēt',
     played: 'izdarītais',
     mode: 'Komentāru režīms',
+  },
+
+  quality: {
+    brilliant: 'Spožs',
+    great: 'Lielisks gājiens',
+    best: 'Labākais gājiens',
+    excellent: 'Izcils',
+    inaccuracy: 'Neprecizitāte',
+    mistake: 'Kļūda',
+    blunder: 'Rupja kļūda',
+    miss: 'Palaista uzvara',
   },
 
   legend: {
@@ -826,20 +839,84 @@ export const lv: Traduction = {
   },
 
   session: {
+    badge: 'treniņš',
+    opponentLevel: '{elo} Elo · {niveau}. līmenis',
+    atThisTier: 'šajā pakāpienā: {n}',
     title: 'Treniņpartija',
+    countOne: 'treniņi: {n}',
+    countMany: 'treniņi: {n}',
+    intro:
+      'Partija pret datoru: tava līmeņa pretinieks, iepriekš paziņota tēma un pārskats, kas pasaka, kur tā parādījās.',
+    whichLevel: 'Kādā līmenī',
+    opponentBefore: 'Tavs pretinieks:',
+    opponentAfter:
+      ', ap {elo} Elo, tātad aptuveni tavs līmenis. Treniņš nav spēku pārbaude: ar pārāk stipru pretinieku tēma nekad neparādās.',
+    whichTheme: 'Par kādu tēmu',
+    pickForMe: 'Izvēlies manā vietā',
     beforeStarting: 'Pirms sākuma',
     commentEachMove: 'Komentēt katru gājienu',
+    commentEachMoveHint:
+      'Pēc katra tava gājiena trīs labākās iespējas ar pamatojumu un ieteiktā ar bultiņu. Labi spēlējas arī bez tā.',
+    whatYouWatch: 'Kam pievērs uzmanību',
+    atTheEnd: 'Beigās',
+    debriefPromise:
+      'Pārskats saskaitīs pozīcijas, kurās parādījās “{theme}”, tev par labu un pret tevi, un nosauks gājienus.',
+    start: 'Sākt treniņu',
+    pickTheme: 'Izvēlies tēmu',
   },
 
   coach: {
     opening: 'Atklātne',
+    stop: 'Apturēt',
   },
 
   revoir: {
     nav: 'Manas kļūdas atkārtošanai',
     navHint: 'Tavas paša kļūdas, atkal īstajā brīdī',
+    metaTitle: 'Manas kļūdas atkārtošanai',
+    metaDesc:
+      'Tavu analīžu kļūdas atgriežas arvien garākos starplaikos, līdz izspēlēsi tās pareizi.',
+    title: 'Manas kļūdas atkārtošanai',
+    intro:
+      'Tavu analīžu kļūdas nonāk šeit. Atradīsi gājienu, un pozīcija atgriezīsies vēlāk, citādi rīt.',
+    dueToday: 'Šodien jāatkārto: {n}',
+    box: '{n}. kaste no {max}',
+    findBetter: 'Atrodi labāku par {coup}',
+    findBetterHint: 'Tā tika spēlēts tavā partijā. Bija kas labāks.',
+    dontKnow: 'Es to neredzu',
+    notThis: 'Ne šis.',
+    foundTitle: 'Atrasts',
+    foundHint: 'Atgriezīsies: {date}.',
+    missedTitle: 'Šoreiz ne',
+    missedHint: 'Atgriezīsies rīt.',
+    bestWas: 'Labākais gājiens:',
+    youPlayed: 'Tavā partijā:',
+    why: 'Kāpēc',
     next: 'Nākamā pozīcija',
+    finish: 'Beigt',
+    doneTitle: 'Atkārtošana pabeigta',
+    doneScore: 'Šodien atrasti: {ok} no {n}.',
+    doneHint: 'Neatrastie atgriezīsies rīt, pārējie vēlāk.',
+    backToProgress: 'Atpakaļ uz progresu',
+    nothingDue: 'Šodien nav ko atkārtot',
+    nothingDueHint: 'Nākamā atkārtošana: {date}.',
+    noAnalysis: 'Analīžu vēl nav',
+    noAnalysisHint:
+      'Analizē savu partiju, pieslēdzoties kontam: tās kļūdas nonāks šeit, līdz izspēlēsi tās pareizi.',
     analyse: 'Analizēt partiju',
+    noMistake: 'Kļūdu nav',
+    noMistakeHint: 'Tavās saglabātajās analīzēs nav tavu kļūdu vai nebija zināma tava krāsa.',
+    catchingUp: 'Meklējam kļūdas tavās analīzēs…',
+    loadFailed: 'Neizdevās ielādēt tavas kļūdas.',
+    needsAccount: 'Kļūdu atkārtošanai vajadzīgs konts',
+    needsAccountHint:
+      'Kļūdas nāk no saglabātajām analīzēm, un atkārtošanai tevi jāatrod nākamajā dienā: jāzina, kam tās pieder.',
+    gateTitle: 'Kļūdu atkārtošanai vajadzīgs konts',
+    gateWhy:
+      'Pozīcijas nāk no tavām saglabātajām analīzēm, un grafikam tevi jāatceras no dienas uz dienu.',
+    gain1: 'Tavas kļūdas no katras partijas, ko analizē',
+    gain2: 'Atgriežas pēc 1, 2, 4, 8 un tad 16 dienām, kamēr tās atrodi',
+    gain3: 'Katras kļūdas skaidrojums, kad pozīcija izspēlēta',
   },
 
   rush: {
@@ -870,6 +947,35 @@ export const lv: Traduction = {
     playAgain: 'Spēlēt vēlreiz',
     changeMode: 'Mainīt režīmu',
     stopRun: 'Apturēt',
+  },
+
+  duel: {
+    title: 'Uzdevumu duelis',
+    hint: 'Tie paši uzdevumi, trīs minūtes, ne vairāk par trim kļūdām. Uzvar tas, kurš atrisina vairāk.',
+    challenge: 'Izaicināt',
+    challengeFriend: 'Izaicināt draugu',
+    noFriends: 'Vēl nav ko izaicināt',
+    noFriendsHint: 'Pievieno draugu un atgriezies šeit.',
+    addFriend: 'Pievienot draugu',
+    needsAccount: 'Duelim vajadzīgs konts',
+    from: '{pseudo} tevi izaicina uz dueli',
+    detail: '{n} min · tie paši uzdevumi',
+    waitingAnswer: 'Gaidām atbildi: {pseudo}…',
+    waitingPlayer: 'Gaidām: {pseudo}…',
+    waitingHint: 'Duelis sāksies, tiklīdz abi būsiet klāt.',
+    declined: 'Izaicinājums noraidīts: {pseudo}.',
+    gone: 'Šī dueļa vairs nav',
+    allDuels: 'Izvēlies draugu',
+    getReady: 'Sākam?',
+    seriesOver: 'Sērija pabeigta!',
+    waitingEnd: '{pseudo} vēl spēlē.',
+    won: 'Uzvara!',
+    lost: 'Zaudējums',
+    draw: 'Neizšķirts',
+    fewerErrors: 'Izšķīra kļūdas.',
+    rematch: 'Revanšs',
+    stop: 'Apturēt',
+    offline: 'Savienojums zudis. Mēģinām vēlreiz…',
   },
 
   correspondence: {
@@ -911,7 +1017,27 @@ export const lv: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Šeit spēlēta partija',
+    sourceChesscom: 'Importēta no Chess.com',
+    sourceLichess: 'Importēta no Lichess',
+    sourcePgn: 'Ielīmēts PGN',
+    depth: 'dziļums {n}',
+    accuracy: 'precizitāte: {n}%',
+    unshareAria: 'Pārtraukt kopīgot analīzi {blancs} – {noirs}',
+    shareAria: 'Kopīgot analīzi {blancs} – {noirs}',
+    title: 'Tavas analīzes',
+    unshare: 'Pārtraukt kopīgošanu: saite vairs nedarbosies',
+    share: 'Kopīgot ar saiti, bez konta',
+    forget: 'Aizmirst šo analīzi',
+    forgetNamed: 'Aizmirst analīzi {blancs} – {noirs}',
+    removeFailed: 'Neizdevās atsaukt.',
+    linkRemoved: 'Saite atsaukta',
+    linkRemovedHint: 'Analīzi ar šo saiti vairs nevar atvērt.',
+    shareFailed: 'Neizdevās kopīgot.',
     linkCopied: 'Saite nokopēta',
+    shareLink: 'Kopīgošanas saite',
+    deleteFailed: 'Neizdevās dzēst.',
+    hint: 'Jau aprēķinātas: atveras uzreiz, dzinējs nestrādā no jauna.',
   },
 
   streak: {
@@ -1033,6 +1159,7 @@ export const lv: Traduction = {
     eloAndPeak: 'Elo {elo} · augstākais {record}',
     statistics: 'Statistika',
     memberSinceDate: 'Dalībnieks kopš {date}',
+    deleteFailed: 'Neizdevās dzēst.',
     noSuchAccount: 'Nav konta ar vārdu “{pseudo}”.',
     serviceDown: 'Profilu pakalpojums neatbild. Mēģini pēc brīža.',
     seeLeaderboard: 'Skatīt līderu sarakstu',
@@ -1437,6 +1564,7 @@ export const lv: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Beigt',
     carryOn: 'Turpināt',
   },
 
@@ -1660,6 +1788,53 @@ export const lv: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Spožs',
+      description: 'Pareizs upuris: atdod materiālu, un pozīcija to atmaksā ar uzviju.',
+    },
+    great: {
+      label: 'Lielisks gājiens',
+      description: 'Vienīgais gājiens, kas turēja: citi atdeva daļu pārsvara.',
+    },
+    best: {
+      label: 'Labākais gājiens',
+      description: 'Dzinēja pirmā izvēle.',
+    },
+    excellent: {
+      label: 'Izcils',
+      description: 'Tikpat labs kā labākais, atšķirība nemanāma.',
+    },
+    good: {
+      label: 'Labs gājiens',
+      description: 'Veselīgs gājiens, kas gandrīz neko nemaksā.',
+    },
+    book: {
+      label: 'Teorijas gājiens',
+      description: 'Atklātņu teorijas gājiens, spēlēts ļoti sen.',
+    },
+    forced: {
+      label: 'Piespiedu gājiens',
+      description: 'Vienīgais atļautais gājiens: izvēles nebija.',
+    },
+    inaccuracy: {
+      label: 'Neprecizitāte',
+      description: 'Spēlējams, bet vājāks: daļa pārsvara pazūd.',
+    },
+    mistake: {
+      label: 'Kļūda',
+      description: 'Skaidra kļūda: vērtējums manāmi mainās.',
+    },
+    blunder: {
+      label: 'Rupja kļūda',
+      description: 'Zaudēts materiāls vai pozīcija sabojāta ar vienu gājienu.',
+    },
+    miss: {
+      label: 'Palaista uzvara',
+      description: 'Palaista iespēja: uzvara vai mats bija sasniedzams.',
+    },
+  },
+
   niveaux: {
     debutant: 'Iesācējs',
     club: 'Klubs',
@@ -1712,6 +1887,7 @@ export const lv: Traduction = {
     settings: 'Iestatījumi',
     puzzles: 'Uzdevumi',
     rush: 'Puzzle rush',
+    duel: 'Uzdevumu duelis',
     stats: 'Statistika',
     tournaments: 'Turnīri',
     computerTournament: 'Turnīrs pret datoru',

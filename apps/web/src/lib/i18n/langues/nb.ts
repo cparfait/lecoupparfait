@@ -89,6 +89,7 @@ export const nb: Traduction = {
     glossaryHint: 'ordforrådet, forklart',
     puzzlesHint: 'taktikk på ditt nivå',
     puzzleRushHint: 'så mange du klarer, mot klokken',
+    puzzleDuel: 'Oppgaveduell',
     dailyChallengeHint: 'samme stilling for alle',
     analyseGameHint: 'trekk for trekk, med begrunnelser',
     studiesHint: 'dine kommenterte stillinger',
@@ -597,6 +598,7 @@ export const nb: Traduction = {
     keyMoments: 'Nøkkeløyeblikk',
     analyse: 'Start analysen',
     analysing: 'Analyserer…',
+    bestMove: 'Beste trekk',
     yourMove: 'Ditt trekk',
   },
 
@@ -610,6 +612,17 @@ export const nb: Traduction = {
     whatYouCouldPlay: 'Hva du kunne ha spilt',
     played: 'spilt',
     mode: 'Kommentarmodus',
+  },
+
+  quality: {
+    brilliant: 'Genialt',
+    great: 'Sterkt trekk',
+    best: 'Beste trekk',
+    excellent: 'Utmerket',
+    inaccuracy: 'Unøyaktighet',
+    mistake: 'Feil',
+    blunder: 'Bukk',
+    miss: 'Tapt gevinst',
   },
 
   legend: {
@@ -831,20 +844,84 @@ export const nb: Traduction = {
   },
 
   session: {
+    badge: 'økt',
+    opponentLevel: '{elo} Elo · nivå {niveau}',
+    atThisTier: 'på dette trinnet: {n}',
     title: 'Treningsparti',
+    countOne: 'økter: {n}',
+    countMany: 'økter: {n}',
+    intro:
+      'Et parti mot datamaskinen med en motstander på ditt nivå, et tema nevnt på forhånd og en gjennomgang som viser hvor det dukket opp.',
+    whichLevel: 'På hvilket nivå',
+    opponentBefore: 'Motstanderen din:',
+    opponentAfter:
+      ', rundt {elo} Elo, altså omtrent ditt nivå. En økt er ingen styrkeprøve: er motstanderen for sterk, dukker temaet aldri opp.',
+    whichTheme: 'Om hvilket tema',
+    pickForMe: 'Velg for meg',
     beforeStarting: 'Før du begynner',
     commentEachMove: 'Kommenter hvert trekk',
+    commentEachMoveHint:
+      'Etter hvert av trekkene dine de tre beste mulighetene med begrunnelse, og forslaget med en pil. Det går fint uten også.',
+    whatYouWatch: 'Hva du følger med på',
+    atTheEnd: 'Til slutt',
+    debriefPromise:
+      'Gjennomgangen teller stillingene der «{theme}» dukket opp, for deg og mot deg, og sier ved hvilke trekk.',
+    start: 'Start økten',
+    pickTheme: 'Velg et tema',
   },
 
   coach: {
     opening: 'Åpning',
+    stop: 'Stopp',
   },
 
   revoir: {
     nav: 'Mine feil å repetere',
     navHint: 'Dine egne feil, tilbake til rett tid',
+    metaTitle: 'Feilene mine til repetisjon',
+    metaDesc:
+      'Feilene fra analysene dine kommer tilbake med økende mellomrom til du spiller dem riktig.',
+    title: 'Feilene mine til repetisjon',
+    intro:
+      'Feilene fra analysene dine kommer hit. Finner du trekket, kommer stillingen tilbake senere; ellers i morgen.',
+    dueToday: 'Til i dag: {n}',
+    box: 'Boks {n} av {max}',
+    findBetter: 'Finn noe bedre enn {coup}',
+    findBetterHint: 'Det spilte du i denne stillingen. Det fantes bedre.',
+    dontKnow: 'Jeg ser det ikke',
+    notThis: 'Ikke det.',
+    foundTitle: 'Funnet',
+    foundHint: 'Kommer tilbake: {date}.',
+    missedTitle: 'Ikke denne gangen',
+    missedHint: 'Kommer tilbake i morgen.',
+    bestWas: 'Beste trekk:',
+    youPlayed: 'I partiet ditt:',
+    why: 'Hvorfor',
     next: 'Neste stilling',
+    finish: 'Avslutt',
+    doneTitle: 'Repetisjonen er ferdig',
+    doneScore: 'Funnet i dag: {ok} av {n}.',
+    doneHint: 'De du bommet på, kommer i morgen, de andre senere.',
+    backToProgress: 'Tilbake til Bli bedre',
+    nothingDue: 'Ingenting å repetere i dag',
+    nothingDueHint: 'Neste repetisjon: {date}.',
+    noAnalysis: 'Ingen analyse ennå',
+    noAnalysisHint:
+      'Analyser et av partiene dine mens du er logget inn: feilene kommer hit til du spiller dem riktig.',
     analyse: 'Analyser et parti',
+    noMistake: 'Ingen feil funnet',
+    noMistakeHint: 'De lagrede analysene dine har ingen feil fra deg, eller fargen din var ukjent.',
+    catchingUp: 'Leter etter feilene i analysene dine…',
+    loadFailed: 'Feilene dine kunne ikke lastes.',
+    needsAccount: 'Å repetere feil krever en konto',
+    needsAccountHint:
+      'Feilene kommer fra de lagrede analysene dine, og repetisjonen må finne deg neste dag: vi må vite hvem de tilhører.',
+    gateTitle: 'Å repetere feil krever en konto',
+    gateWhy:
+      'Stillingene kommer fra de lagrede analysene dine, og planen må huske deg fra dag til dag.',
+    gain1: 'Feilene dine fra hvert parti du analyserer',
+    gain2: 'Tilbake etter 1, 2, 4, 8 og så 16 dager så lenge du finner dem',
+    gain3: 'Forklaringen på hver feil når du har spilt stillingen',
   },
 
   rush: {
@@ -875,6 +952,35 @@ export const nb: Traduction = {
     playAgain: 'Spill igjen',
     changeMode: 'Bytt modus',
     stopRun: 'Stopp',
+  },
+
+  duel: {
+    title: 'Oppgaveduell',
+    hint: 'De samme oppgavene, tre minutter, høyst tre feil. Den som løser flest, vinner.',
+    challenge: 'Utfordre',
+    challengeFriend: 'Utfordre en venn',
+    noFriends: 'Ingen å utfordre ennå',
+    noFriendsHint: 'Legg til en venn, og kom så tilbake.',
+    addFriend: 'Legg til en venn',
+    needsAccount: 'En duell krever en konto',
+    from: '{pseudo} utfordrer deg til oppgaveduell',
+    detail: '{n} min · de samme oppgavene',
+    waitingAnswer: 'Venter på svar fra {pseudo}…',
+    waitingPlayer: 'Venter på {pseudo}…',
+    waitingHint: 'Duellen starter så snart dere begge er her.',
+    declined: '{pseudo} takket nei.',
+    gone: 'Denne duellen finnes ikke lenger',
+    allDuels: 'Velg en venn',
+    getReady: 'Klar?',
+    seriesOver: 'Du er ferdig!',
+    waitingEnd: '{pseudo} spiller fortsatt.',
+    won: 'Du vant!',
+    lost: 'Du tapte',
+    draw: 'Uavgjort',
+    fewerErrors: 'Feilene avgjorde.',
+    rematch: 'Omkamp',
+    stop: 'Stopp',
+    offline: 'Forbindelsen ble brutt. Prøver igjen…',
   },
 
   correspondence: {
@@ -916,7 +1022,27 @@ export const nb: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Parti spilt her',
+    sourceChesscom: 'Importert fra Chess.com',
+    sourceLichess: 'Importert fra Lichess',
+    sourcePgn: 'Innlimt PGN',
+    depth: 'dybde {n}',
+    accuracy: 'presisjon: {n} %',
+    unshareAria: 'Slutt å dele analysen {blancs} – {noirs}',
+    shareAria: 'Del analysen {blancs} – {noirs}',
+    title: 'Analysene dine',
+    unshare: 'Slutt å dele: lenken slutter å virke',
+    share: 'Del med en lenke, uten konto',
+    forget: 'Glem denne analysen',
+    forgetNamed: 'Glem analysen {blancs} – {noirs}',
+    removeFailed: 'Kunne ikke trekkes tilbake.',
+    linkRemoved: 'Lenken er trukket tilbake',
+    linkRemovedHint: 'Analysen kan ikke lenger åpnes med den lenken.',
+    shareFailed: 'Kunne ikke deles.',
     linkCopied: 'Lenken er kopiert',
+    shareLink: 'Delingslenke',
+    deleteFailed: 'Kunne ikke slettes.',
+    hint: 'Allerede beregnet: de åpnes med en gang, motoren regner ikke på nytt.',
   },
 
   streak: {
@@ -1039,6 +1165,7 @@ export const nb: Traduction = {
     eloAndPeak: 'Elo {elo} · høyest {record}',
     statistics: 'Statistikk',
     memberSinceDate: 'Medlem siden {date}',
+    deleteFailed: 'Kunne ikke slettes.',
     noSuchAccount: 'Ingen konto med navnet «{pseudo}».',
     serviceDown: 'Profiltjenesten svarer ikke. Prøv igjen om litt.',
     seeLeaderboard: 'Se rangeringen',
@@ -1447,6 +1574,7 @@ export const nb: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Avslutt',
     carryOn: 'Fortsett',
   },
 
@@ -1673,6 +1801,53 @@ export const nb: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Genialt',
+      description: 'Et korrekt offer: du gir materiell, og stillingen betaler rikelig tilbake.',
+    },
+    great: {
+      label: 'Sterkt trekk',
+      description: 'Det eneste trekket som holdt: alt annet ga bort noe av fordelen.',
+    },
+    best: {
+      label: 'Beste trekk',
+      description: 'Motorens førstevalg.',
+    },
+    excellent: {
+      label: 'Utmerket',
+      description: 'Like bra som det beste, med umerkelig forskjell.',
+    },
+    good: {
+      label: 'Godt trekk',
+      description: 'Et sunt trekk som nesten ikke koster noe.',
+    },
+    book: {
+      label: 'Teoritrekk',
+      description: 'Et trekk fra åpningsteorien, spilt i svært lang tid.',
+    },
+    forced: {
+      label: 'Tvunget trekk',
+      description: 'Det eneste lovlige trekket: det var ikke noe valg.',
+    },
+    inaccuracy: {
+      label: 'Unøyaktighet',
+      description: 'Spillbart, men svakere: noe av fordelen forsvinner.',
+    },
+    mistake: {
+      label: 'Feil',
+      description: 'En klar feil: vurderingen flytter seg merkbart.',
+    },
+    blunder: {
+      label: 'Bukk',
+      description: 'Materiell tapt eller stillingen ødelagt i ett trekk.',
+    },
+    miss: {
+      label: 'Tapt gevinst',
+      description: 'En tapt sjanse: gevinst eller matt var innen rekkevidde.',
+    },
+  },
+
   niveaux: {
     debutant: 'Nybegynner',
     club: 'Klubb',
@@ -1725,6 +1900,7 @@ export const nb: Traduction = {
     settings: 'Innstillinger',
     puzzles: 'Sjakkoppgaver',
     rush: 'Puzzle rush',
+    duel: 'Oppgaveduell',
     stats: 'Statistikk',
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mot datamaskinen',

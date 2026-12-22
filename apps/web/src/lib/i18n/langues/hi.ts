@@ -95,6 +95,7 @@ export const hi: Traduction = {
     glossaryHint: 'शब्दावली, समझाई हुई',
     puzzlesHint: 'तुम्हारे स्तर की रणनीति',
     puzzleRushHint: 'तय समय में जितनी हो सकें',
+    puzzleDuel: 'पहेली मुक़ाबला',
     dailyChallengeHint: 'सबके लिए वही स्थिति',
     analyseGameHint: 'चाल दर चाल, वजह के साथ',
     studiesHint: 'तुम्हारी टिप्पणी वाली स्थितियाँ',
@@ -903,20 +904,81 @@ export const hi: Traduction = {
   },
 
   session: {
+    badge: 'सत्र',
+    opponentLevel: '{elo} Elo · स्तर {niveau}',
+    atThisTier: 'इस पायदान पर: {n}',
     title: 'अभ्यास बाज़ी',
+    countOne: 'सत्र: {n}',
+    countMany: 'सत्र: {n}',
+    intro:
+      'कंप्यूटर के साथ एक बाज़ी: आपके स्तर का प्रतिद्वंद्वी, पहले से बताया विषय, और अंत में यह कि वह विषय कहाँ दिखा।',
+    whichLevel: 'किस स्तर पर',
+    opponentBefore: 'आपका प्रतिद्वंद्वी:',
+    opponentAfter:
+      ', लगभग {elo} Elo, यानी क़रीब आपका स्तर। सत्र ताक़त की परीक्षा नहीं है: प्रतिद्वंद्वी बहुत मज़बूत हो तो विषय आता ही नहीं।',
+    whichTheme: 'किस विषय पर',
+    pickForMe: 'मेरे लिए चुनें',
     beforeStarting: 'शुरू करने से पहले',
     commentEachMove: 'हर चाल पर टिप्पणी',
+    commentEachMoveHint:
+      'आपकी हर चाल के बाद तीन सबसे अच्छे विकल्प कारण सहित, और सुझाई चाल तीर के साथ। इसके बिना भी अच्छा खेला जाता है।',
+    whatYouWatch: 'किस पर नज़र रखनी है',
+    atTheEnd: 'अंत में',
+    debriefPromise:
+      'समीक्षा गिनेगी कि “{theme}” आपके पक्ष में और विरुद्ध कितनी स्थितियों में आया, और किन चालों पर।',
+    start: 'सत्र शुरू करें',
+    pickTheme: 'विषय चुनें',
   },
 
   coach: {
     opening: 'ओपनिंग',
+    stop: 'रोकें',
   },
 
   revoir: {
     nav: 'दोहराने के लिए मेरी ग़लतियाँ',
     navHint: 'आपकी अपनी ग़लतियाँ, सही समय पर फिर से',
+    metaTitle: 'दोहराने के लिए मेरी ग़लतियाँ',
+    metaDesc: 'आपके विश्लेषणों की ग़लतियाँ बढ़ते अंतराल पर लौटती हैं, जब तक आप उन्हें सही न खेलें।',
+    title: 'दोहराने के लिए मेरी ग़लतियाँ',
+    intro: 'आपके विश्लेषणों की ग़लतियाँ यहाँ आती हैं। चाल मिल गई तो स्थिति बाद में लौटेगी, नहीं तो कल।',
+    dueToday: 'आज दोहराने को: {n}',
+    box: 'डिब्बा {n} / {max}',
+    findBetter: '{coup} से बेहतर चाल ढूँढें',
+    findBetterHint: 'इस स्थिति में आपने यही खेला था। इससे बेहतर था।',
+    dontKnow: 'नहीं दिख रही',
+    notThis: 'यह नहीं।',
+    foundTitle: 'मिल गई',
+    foundHint: 'फिर आएगी: {date}।',
+    missedTitle: 'इस बार नहीं',
+    missedHint: 'कल फिर आएगी।',
+    bestWas: 'सबसे अच्छी चाल:',
+    youPlayed: 'आपकी बाज़ी में:',
+    why: 'क्यों',
     next: 'अगली स्थिति',
+    finish: 'समाप्त करें',
+    doneTitle: 'दोहराव पूरा',
+    doneScore: 'आज मिलीं: {n} में से {ok}।',
+    doneHint: 'छूटी हुई कल लौटेंगी, बाक़ी बाद में।',
+    backToProgress: 'प्रगति पर लौटें',
+    nothingDue: 'आज दोहराने को कुछ नहीं',
+    nothingDueHint: 'अगला दोहराव: {date}।',
+    noAnalysis: 'अभी कोई विश्लेषण नहीं',
+    noAnalysisHint:
+      'साइन इन करके अपनी किसी बाज़ी का विश्लेषण करें: उसकी ग़लतियाँ यहाँ आएँगी, जब तक आप उन्हें सही न खेलें।',
     analyse: 'किसी खेल का विश्लेषण',
+    noMistake: 'कोई ग़लती नहीं मिली',
+    noMistakeHint: 'आपके सहेजे विश्लेषणों में आपकी कोई ग़लती नहीं, या आपका रंग पता नहीं था।',
+    catchingUp: 'आपके विश्लेषणों में ग़लतियाँ ढूँढी जा रही हैं…',
+    loadFailed: 'आपकी ग़लतियाँ लोड नहीं हुईं।',
+    needsAccount: 'ग़लतियाँ दोहराने के लिए खाता चाहिए',
+    needsAccountHint:
+      'ग़लतियाँ आपके सहेजे विश्लेषणों से आती हैं और अगले दिन आप तक पहुँचनी चाहिए: जानना ज़रूरी है कि वे किसकी हैं।',
+    gateTitle: 'ग़लतियाँ दोहराने के लिए खाता चाहिए',
+    gateWhy: 'स्थितियाँ आपके सहेजे विश्लेषणों से आती हैं, और कार्यक्रम को आपको रोज़ याद रखना होता है।',
+    gain1: 'आपकी हर विश्लेषित बाज़ी से चुनी ग़लतियाँ',
+    gain2: 'मिलती रहें तो 1, 2, 4, 8, फिर 16 दिन बाद लौटती हैं',
+    gain3: 'स्थिति खेलने के बाद हर ग़लती की व्याख्या',
   },
 
   rush: {
@@ -946,6 +1008,35 @@ export const hi: Traduction = {
     playAgain: 'फिर से खेलें',
     changeMode: 'मोड बदलें',
     stopRun: 'रोकें',
+  },
+
+  duel: {
+    title: 'पहेली मुक़ाबला',
+    hint: 'वही पहेलियाँ, तीन मिनट, ज़्यादा से ज़्यादा तीन ग़लतियाँ। जो ज़्यादा हल करे, वही जीते।',
+    challenge: 'चुनौती दें',
+    challengeFriend: 'दोस्त को चुनौती दें',
+    noFriends: 'अभी चुनौती देने के लिए कोई नहीं',
+    noFriendsHint: 'कोई दोस्त जोड़ें, फिर यहाँ लौटें।',
+    addFriend: 'दोस्त जोड़ें',
+    needsAccount: 'मुक़ाबले के लिए खाता चाहिए',
+    from: '{pseudo} की ओर से पहेली मुक़ाबले की चुनौती',
+    detail: '{n} मिनट · वही पहेलियाँ',
+    waitingAnswer: '{pseudo} के जवाब का इंतज़ार…',
+    waitingPlayer: '{pseudo} का इंतज़ार…',
+    waitingHint: 'आप दोनों के आते ही मुक़ाबला शुरू होगा।',
+    declined: '{pseudo} ने मना कर दिया।',
+    gone: 'यह मुक़ाबला अब नहीं है',
+    allDuels: 'दोस्त चुनें',
+    getReady: 'तैयार?',
+    seriesOver: 'आपका हिस्सा पूरा!',
+    waitingEnd: '{pseudo} का खेल अभी जारी है।',
+    won: 'आप जीत गए!',
+    lost: 'आप हार गए',
+    draw: 'बराबरी',
+    fewerErrors: 'फ़ैसला ग़लतियों से हुआ।',
+    rematch: 'फिर से मुक़ाबला',
+    stop: 'रोकें',
+    offline: 'कनेक्शन टूट गया। फिर कोशिश…',
   },
 
   correspondence: {
@@ -987,7 +1078,27 @@ export const hi: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'यहाँ खेली बाज़ी',
+    sourceChesscom: 'Chess.com से आयात',
+    sourceLichess: 'Lichess से आयात',
+    sourcePgn: 'चिपकाया PGN',
+    depth: 'गहराई {n}',
+    accuracy: 'सटीकता: {n}%',
+    unshareAria: 'विश्लेषण {blancs} – {noirs} साझा करना बंद करें',
+    shareAria: 'विश्लेषण {blancs} – {noirs} साझा करें',
+    title: 'आपके विश्लेषण',
+    unshare: 'साझा करना बंद करें: लिंक काम नहीं करेगा',
+    share: 'लिंक से साझा करें, खाता ज़रूरी नहीं',
+    forget: 'यह विश्लेषण हटाएँ',
+    forgetNamed: 'विश्लेषण {blancs} – {noirs} हटाएँ',
+    removeFailed: 'वापस नहीं लिया जा सका।',
+    linkRemoved: 'लिंक हटाया गया',
+    linkRemovedHint: 'इस लिंक से विश्लेषण अब नहीं खुलेगा।',
+    shareFailed: 'साझा नहीं हो सका।',
     linkCopied: 'लिंक कॉपी हुआ',
+    shareLink: 'साझा करने का लिंक',
+    deleteFailed: 'हटाया नहीं जा सका।',
+    hint: 'पहले से गणना हो चुकी है: तुरंत खुलते हैं, इंजन दोबारा काम नहीं करता।',
   },
 
   streak: {
@@ -1123,6 +1234,7 @@ export const hi: Traduction = {
     strengths: 'मज़बूत पक्ष',
     weaknesses: 'सुधारने योग्य',
     memberSinceDate: '{date} से सदस्य',
+    deleteFailed: 'हटाया नहीं जा सका।',
     noSuchAccount: '“{pseudo}” नाम का कोई खाता नहीं।',
     serviceDown: 'प्रोफ़ाइल सेवा उत्तर नहीं दे रही। थोड़ी देर में कोशिश करें।',
     seeLeaderboard: 'रैंकिंग देखें',
@@ -1522,6 +1634,7 @@ export const hi: Traduction = {
 
   lessonExtra: {
     showMe: 'मुझे दिखाओ',
+    finish: 'समाप्त करें',
     carryOn: 'जारी रखें',
   },
 
@@ -1748,27 +1861,47 @@ export const hi: Traduction = {
   qualites: {
     brilliant: {
       label: 'शानदार',
+      description: 'सही बलिदान: मोहरा दिया, और स्थिति उसे कई गुना लौटाती है।',
     },
     great: {
       label: 'इकलौती चाल',
+      description: 'टिकने वाली इकलौती चाल: बाक़ी सब बढ़त का हिस्सा गँवातीं।',
     },
     best: {
       label: 'सबसे अच्छी चाल',
+      description: 'इंजन की पहली पसंद।',
     },
     excellent: {
       label: 'उत्कृष्ट',
+      description: 'सबसे अच्छी जितनी अच्छी, फ़र्क़ न के बराबर।',
+    },
+    good: {
+      label: 'अच्छी चाल',
+      description: 'ठोस चाल, जिसकी क़ीमत लगभग कुछ नहीं।',
+    },
+    book: {
+      label: 'किताबी चाल',
+      description: 'ओपनिंग सिद्धांत की चाल, बहुत समय से खेली जाती है।',
+    },
+    forced: {
+      label: 'मजबूरी की चाल',
+      description: 'इकलौती वैध चाल: कोई विकल्प नहीं था।',
     },
     inaccuracy: {
       label: 'हल्की चूक',
+      description: 'खेली जा सकती है, पर कमज़ोर: बढ़त का हिस्सा जाता है।',
     },
     mistake: {
       label: 'ग़लती',
+      description: 'साफ़ ग़लती: मूल्यांकन साफ़ बदलता है।',
     },
     blunder: {
       label: 'बड़ी भूल',
+      description: 'एक चाल में मोहरा गया या स्थिति बिगड़ी।',
     },
     miss: {
       label: 'चूका मौक़ा',
+      description: 'छूटा मौक़ा: जीत या मात पहुँच में थी।',
     },
   },
 
@@ -1824,6 +1957,7 @@ export const hi: Traduction = {
     settings: 'सेटिंग्स',
     puzzles: 'पहेलियाँ',
     rush: 'पज़ल रश',
+    duel: 'पहेली मुक़ाबला',
     stats: 'आँकड़े',
     tournaments: 'टूर्नामेंट',
     computerTournament: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',

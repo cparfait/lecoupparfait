@@ -92,6 +92,7 @@ export const hu: Traduction = {
     glossaryHint: 'a szakszavak, elmagyarázva',
     puzzlesHint: 'taktika, a te szinteden',
     puzzleRushHint: 'amennyit csak bírsz, idő ellen',
+    puzzleDuel: 'Feladványpárbaj',
     dailyChallengeHint: 'ugyanaz az állás mindenkinek',
     analyseGameHint: 'lépésről lépésre, indoklással',
     studiesHint: 'a jegyzetelt állásaid',
@@ -921,20 +922,84 @@ export const hu: Traduction = {
   },
 
   session: {
+    badge: 'edzés',
+    opponentLevel: '{elo} Élő · {niveau}. szint',
+    atThisTier: 'ezen a fokon: {n}',
     title: 'Edzőjátszma',
+    countOne: '{n} edzés',
+    countMany: '{n} edzés',
+    intro:
+      'Játszma a gép ellen: a szintedhez illő ellenfél, előre bejelentett téma, és a végén kiderül, hol bukkant fel.',
+    whichLevel: 'Milyen szinten',
+    opponentBefore: 'Az ellenfeled:',
+    opponentAfter:
+      ', körülbelül {elo} Élő, vagyis nagyjából a te szinted. Az edzés nem erőpróba: túl erős ellenféllel a téma sosem jön elő.',
+    whichTheme: 'Milyen témában',
+    pickForMe: 'Válassz helyettem',
     beforeStarting: 'Mielőtt elkezded',
     commentEachMove: 'Minden lépés kommentálása',
+    commentEachMoveHint:
+      'Minden lépésed után a három legjobb lehetőség az okával, a javaslat nyíllal. Nélküle is jól játszható.',
+    whatYouWatch: 'Mire figyelsz',
+    atTheEnd: 'A végén',
+    debriefPromise:
+      'Az összegzés megszámolja, hány állásban bukkant fel ez: „{theme}”, melletted és ellened, és megmondja a lépéseket.',
+    start: 'Edzés indítása',
+    pickTheme: 'Válassz témát',
   },
 
   coach: {
     opening: 'Megnyitás',
+    stop: 'Leállítás',
   },
 
   revoir: {
     nav: 'Átnézendő hibáim',
     navHint: 'A saját hibáid, a megfelelő pillanatban újra',
+    metaTitle: 'Átnézendő hibáim',
+    metaDesc:
+      'Az elemzéseid hibái egyre hosszabb időközökkel térnek vissza, amíg jól nem játszod őket.',
+    title: 'Átnézendő hibáim',
+    intro:
+      'Az elemzéseid hibái ide kerülnek. Ha megtalálod a lépést, az állás később tér vissza; ha nem, holnap.',
+    dueToday: 'Mára: {n}',
+    box: '{n}. doboz / {max}',
+    findBetter: 'Találj jobbat ennél: {coup}',
+    findBetterHint: 'Ezt lépted ebben az állásban. Volt jobb.',
+    dontKnow: 'Nem látom',
+    notThis: 'Nem ez az.',
+    foundTitle: 'Megvan',
+    foundHint: 'Visszatér: {date}.',
+    missedTitle: 'Most nem sikerült',
+    missedHint: 'Holnap visszatér.',
+    bestWas: 'Legjobb lépés:',
+    youPlayed: 'A játszmádban:',
+    why: 'Miért',
     next: 'Következő állás',
+    finish: 'Befejezés',
+    doneTitle: 'Átnézés kész',
+    doneScore: 'Ma megtalált: {ok} / {n}.',
+    doneHint: 'Az elhibázottak holnap térnek vissza, a többi később.',
+    backToProgress: 'Vissza a fejlődéshez',
+    nothingDue: 'Ma nincs mit átnézni',
+    nothingDueHint: 'Következő átnézés: {date}.',
+    noAnalysis: 'Még nincs elemzés',
+    noAnalysisHint:
+      'Elemezd bejelentkezve egy játszmádat: a hibái ide kerülnek, amíg jól nem játszod őket.',
     analyse: 'Játszma elemzése',
+    noMistake: 'Nincs hiba',
+    noMistakeHint: 'A mentett elemzéseidben nincs hibád, vagy nem volt ismert a színed.',
+    catchingUp: 'Hibák keresése az elemzéseidben…',
+    loadFailed: 'Nem sikerült betölteni a hibáidat.',
+    needsAccount: 'A hibák átnézéséhez fiók kell',
+    needsAccountHint:
+      'A hibáid a mentett elemzésekből jönnek, és az átnézésnek másnap is rád kell találnia: tudnunk kell, kié.',
+    gateTitle: 'A hibák átnézéséhez fiók kell',
+    gateWhy:
+      'Az állások a mentett elemzéseidből jönnek, és az ütemezésnek napról napra emlékeznie kell rád.',
+    gain1: 'A hibáid minden elemzett játszmából',
+    gain2: 'Visszatérnek 1, 2, 4, 8, majd 16 nap múlva, amíg megtalálod őket',
+    gain3: 'Minden hiba magyarázata, miután lejátszottad az állást',
   },
 
   rush: {
@@ -965,6 +1030,35 @@ export const hu: Traduction = {
     playAgain: 'Újra',
     changeMode: 'Módváltás',
     stopRun: 'Leállítás',
+  },
+
+  duel: {
+    title: 'Feladványpárbaj',
+    hint: 'Ugyanazok a feladványok, három perc, legfeljebb három hiba. Az nyer, aki többet old meg.',
+    challenge: 'Kihívás',
+    challengeFriend: 'Hívj ki egy barátot',
+    noFriends: 'Még nincs kit kihívni',
+    noFriendsHint: 'Vegyél fel egy barátot, aztán gyere vissza.',
+    addFriend: 'Barát hozzáadása',
+    needsAccount: 'A párbajhoz fiók kell',
+    from: '{pseudo} feladványpárbajra hív',
+    detail: '{n} perc · ugyanazok a feladványok',
+    waitingAnswer: 'Várjuk {pseudo} válaszát…',
+    waitingPlayer: 'Várunk: {pseudo}…',
+    waitingHint: 'A párbaj akkor indul, amikor mindketten itt vagytok.',
+    declined: '{pseudo} nem fogadta el.',
+    gone: 'Ez a párbaj már nem létezik',
+    allDuels: 'Válassz barátot',
+    getReady: 'Kezdhetjük?',
+    seriesOver: 'Végeztél!',
+    waitingEnd: '{pseudo} még játszik.',
+    won: 'Nyertél!',
+    lost: 'Vesztettél',
+    draw: 'Döntetlen',
+    fewerErrors: 'A hibák döntöttek.',
+    rematch: 'Visszavágó',
+    stop: 'Leállítás',
+    offline: 'Megszakadt a kapcsolat. Újrapróbáljuk…',
   },
 
   correspondence: {
@@ -1006,7 +1100,27 @@ export const hu: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Itt játszott játszma',
+    sourceChesscom: 'Importálva: Chess.com',
+    sourceLichess: 'Importálva: Lichess',
+    sourcePgn: 'Beillesztett PGN',
+    depth: 'mélység: {n}',
+    accuracy: 'pontosság: {n}%',
+    unshareAria: 'A(z) {blancs} – {noirs} elemzés megosztásának leállítása',
+    shareAria: 'A(z) {blancs} – {noirs} elemzés megosztása',
+    title: 'Az elemzéseid',
+    unshare: 'Megosztás leállítása: a link nem működik tovább',
+    share: 'Megosztás linkkel, fiók nélkül',
+    forget: 'Elemzés elfelejtése',
+    forgetNamed: 'A(z) {blancs} – {noirs} elemzés elfelejtése',
+    removeFailed: 'Nem sikerült visszavonni.',
+    linkRemoved: 'Link visszavonva',
+    linkRemovedHint: 'Az elemzés ezen a linken már nem érhető el.',
+    shareFailed: 'Nem sikerült megosztani.',
     linkCopied: 'Link másolva',
+    shareLink: 'Megosztási link',
+    deleteFailed: 'Nem sikerült törölni.',
+    hint: 'Már kiszámolva: azonnal megnyílnak, a motor nem dolgozik újra.',
   },
 
   streak: {
@@ -1146,6 +1260,7 @@ export const hu: Traduction = {
     strengths: 'Erősségek',
     weaknesses: 'Fejlesztendő',
     memberSinceDate: 'Tag ettől: {date}',
+    deleteFailed: 'Nem sikerült törölni.',
     noSuchAccount: 'Nincs „{pseudo}” nevű fiók.',
     serviceDown: 'A profilszolgáltatás nem válaszol. Próbáld kicsit később.',
     seeLeaderboard: 'A ranglista megnyitása',
@@ -1554,6 +1669,7 @@ export const hu: Traduction = {
 
   lessonExtra: {
     showMe: 'Mutasd meg',
+    finish: 'Befejezés',
     carryOn: 'Folytatás',
   },
 
@@ -1783,27 +1899,47 @@ export const hu: Traduction = {
   qualites: {
     brilliant: {
       label: 'Ragyogó',
+      description: 'Helyes áldozat: anyagot adsz, és az állás bőven visszafizeti.',
     },
     great: {
       label: 'Egyetlen lépés',
+      description: 'Az egyetlen lépés, ami tartott: a többi az előny egy részét feladta.',
     },
     best: {
       label: 'Legjobb lépés',
+      description: 'A motor első választása.',
     },
     excellent: {
       label: 'Kiváló',
+      description: 'Olyan jó, mint a legjobb, észrevehetetlen különbséggel.',
+    },
+    good: {
+      label: 'Jó lépés',
+      description: 'Egészséges lépés, ami szinte semmibe sem kerül.',
+    },
+    book: {
+      label: 'Könyvlépés',
+      description: 'Megnyitáselméleti lépés, nagyon régóta játsszák.',
+    },
+    forced: {
+      label: 'Kényszerlépés',
+      description: 'Az egyetlen szabályos lépés: nem volt választás.',
     },
     inaccuracy: {
       label: 'Pontatlanság',
+      description: 'Játszható, de gyengébb: az előny egy része elszáll.',
     },
     mistake: {
       label: 'Hiba',
+      description: 'Egyértelmű hiba: az értékelés érezhetően elmozdul.',
     },
     blunder: {
       label: 'Baklövés',
+      description: 'Anyagvesztés, vagy egy lépéssel elrontott állás.',
     },
     miss: {
       label: 'Elszalasztott lehetőség',
+      description: 'Elszalasztott lehetőség: nyerés vagy matt volt elérhető.',
     },
   },
 
@@ -1859,6 +1995,7 @@ export const hu: Traduction = {
     settings: 'Beállítások',
     puzzles: 'Feladványok',
     rush: 'Puzzle rush',
+    duel: 'Feladványpárbaj',
     stats: 'Statisztikák',
     tournaments: 'Versenyek',
     computerTournament: 'Verseny a számítógép ellen',

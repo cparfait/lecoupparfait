@@ -89,6 +89,7 @@ export const az: Traduction = {
     glossaryHint: 'izahlı terminlər',
     puzzlesHint: 'səviyyənə uyğun taktika',
     puzzleRushHint: 'bacardığın qədər, saata qarşı',
+    puzzleDuel: 'Tapmaca dueli',
     dailyChallengeHint: 'hamı üçün eyni mövqe',
     analyseGameHint: 'gediş-gediş, səbəbləri ilə',
     studiesHint: 'şərhli mövqelərin',
@@ -593,6 +594,7 @@ export const az: Traduction = {
     keyMoments: 'Əsas anlar',
     analyse: 'Təhlilə başla',
     analysing: 'Təhlil edilir…',
+    bestMove: 'Ən yaxşı gediş',
     yourMove: 'Sənin gedişin',
   },
 
@@ -606,6 +608,17 @@ export const az: Traduction = {
     whatYouCouldPlay: 'Nə oynaya bilərdin',
     played: 'oynanan',
     mode: 'Şərh rejimi',
+  },
+
+  quality: {
+    brilliant: 'Parlaq',
+    great: 'Böyük gediş',
+    best: 'Ən yaxşı gediş',
+    excellent: 'Əla',
+    inaccuracy: 'Qeyri-dəqiqlik',
+    mistake: 'Səhv',
+    blunder: 'Kobud səhv',
+    miss: 'Qaçırılmış qələbə',
   },
 
   legend: {
@@ -824,20 +837,81 @@ export const az: Traduction = {
   },
 
   session: {
+    badge: 'məşq',
+    opponentLevel: '{elo} Elo · səviyyə {niveau}',
+    atThisTier: 'bu pillədə: {n}',
     title: 'Məşq partiyası',
+    countOne: '{n} məşq',
+    countMany: '{n} məşq',
+    intro:
+      'Kompüterlə partiya: səviyyənə uyğun rəqib, əvvəlcədən elan olunan mövzu və onun harada göründüyünü deyən xülasə.',
+    whichLevel: 'Hansı səviyyədə',
+    opponentBefore: 'Rəqibin:',
+    opponentAfter:
+      ', təxminən {elo} Elo, yəni aşağı-yuxarı sənin səviyyən. Məşq güc sınağı deyil: rəqib çox güclüdürsə, mövzu heç vaxt çıxmır.',
+    whichTheme: 'Hansı mövzuda',
+    pickForMe: 'Mənim yerimə seç',
     beforeStarting: 'Başlamazdan əvvəl',
     commentEachMove: 'Hər gedişi şərh et',
+    commentEachMoveHint:
+      'Hər gedişindən sonra səbəbi ilə ən yaxşı üç seçim, təklif olunan isə oxla. Onsuz da yaxşı oynanır.',
+    whatYouWatch: 'Nəyə fikir verirsən',
+    atTheEnd: 'Sonda',
+    debriefPromise:
+      'Xülasə “{theme}” mövzusunun lehinə və əleyhinə çıxdığı mövqeləri sayacaq və gedişləri deyəcək.',
+    start: 'Məşqə başla',
+    pickTheme: 'Mövzu seç',
   },
 
   coach: {
     opening: 'Debüt',
+    stop: 'Dayandır',
   },
 
   revoir: {
     nav: 'Təkrarlanacaq səhvlərim',
     navHint: 'Öz səhvlərin, doğru anda yenidən',
+    metaTitle: 'Təkrar ediləcək səhvlərim',
+    metaDesc: 'Təhlillərindəki səhvlər, düzgün oynayana qədər getdikcə uzanan aralıqlarla qayıdır.',
+    title: 'Təkrar ediləcək səhvlərim',
+    intro: 'Təhlillərindəki səhvlər bura gəlir. Gedişi tapsan mövqe sonra qayıdır, tapmasan sabah.',
+    dueToday: 'Bu gün təkrar: {n}',
+    box: 'Qutu {n} / {max}',
+    findBetter: '{coup} gedişindən yaxşısını tap',
+    findBetterHint: 'Bu mövqedə bunu oynamısan. Daha yaxşısı var idi.',
+    dontKnow: 'Görmürəm',
+    notThis: 'Bu deyil.',
+    foundTitle: 'Tapdın',
+    foundHint: 'Qayıdacaq: {date}.',
+    missedTitle: 'Bu dəfə yox',
+    missedHint: 'Sabah qayıdacaq.',
+    bestWas: 'Ən yaxşı gediş:',
+    youPlayed: 'Sənin partiyanda:',
+    why: 'Niyə',
     next: 'Növbəti mövqe',
+    finish: 'Bitir',
+    doneTitle: 'Təkrar bitdi',
+    doneScore: 'Bu gün tapılan: {ok} / {n}.',
+    doneHint: 'Buraxılanlar sabah, qalanları sonra qayıdır.',
+    backToProgress: 'İnkişafa qayıt',
+    nothingDue: 'Bu gün təkrar yoxdur',
+    nothingDueHint: 'Növbəti təkrar: {date}.',
+    noAnalysis: 'Hələ təhlil yoxdur',
+    noAnalysisHint:
+      'Hesabına girib bir partiyanı təhlil et: səhvləri düzgün oynayana qədər bura gələcək.',
     analyse: 'Oyunu təhlil et',
+    noMistake: 'Səhv tapılmadı',
+    noMistakeHint: 'Saxlanmış təhlillərində sənin səhvin yoxdur və ya rəngin məlum deyildi.',
+    catchingUp: 'Təhlillərindəki səhvlər axtarılır…',
+    loadFailed: 'Səhvlərin yüklənmədi.',
+    needsAccount: 'Səhvləri təkrar etmək üçün hesab lazımdır',
+    needsAccountHint:
+      'Səhvlər saxlanmış təhlillərindən gəlir və təkrar səni ertəsi gün tapmalıdır: kimin olduğunu bilmək lazımdır.',
+    gateTitle: 'Səhvləri təkrar etmək üçün hesab lazımdır',
+    gateWhy: 'Mövqelər saxlanmış təhlillərindən gəlir, cədvəl isə səni gündən-günə xatırlamalıdır.',
+    gain1: 'Təhlil etdiyin hər partiyadan səhvlərin',
+    gain2: 'Tapdıqca 1, 2, 4, 8, sonra 16 gündən sonra qayıdır',
+    gain3: 'Mövqeni oynadıqdan sonra hər səhvin izahı',
   },
 
   rush: {
@@ -868,6 +942,35 @@ export const az: Traduction = {
     playAgain: 'Yenidən oyna',
     changeMode: 'Rejimi dəyiş',
     stopRun: 'Dayandır',
+  },
+
+  duel: {
+    title: 'Tapmaca dueli',
+    hint: 'Eyni tapmacalar, üç dəqiqə, ən çoxu üç səhv. Daha çox həll edən qalib gəlir.',
+    challenge: 'Çağır',
+    challengeFriend: 'Dostunu duelə çağır',
+    noFriends: 'Hələ çağırmağa heç kim yoxdur',
+    noFriendsHint: 'Dost əlavə et, sonra bura qayıt.',
+    addFriend: 'Dost əlavə et',
+    needsAccount: 'Duel üçün hesab lazımdır',
+    from: '{pseudo} səni tapmaca duelinə çağırır',
+    detail: '{n} dəq · eyni tapmacalar',
+    waitingAnswer: 'Cavab gözlənilir: {pseudo}…',
+    waitingPlayer: 'Gözlənilir: {pseudo}…',
+    waitingHint: 'İkiniz də burada olan kimi duel başlayır.',
+    declined: '{pseudo} imtina etdi.',
+    gone: 'Bu duel artıq yoxdur',
+    allDuels: 'Dost seç',
+    getReady: 'Başlayaq?',
+    seriesOver: 'Bitirdin!',
+    waitingEnd: '{pseudo} hələ oynayır.',
+    won: 'Qalib gəldin!',
+    lost: 'Uduzdun',
+    draw: 'Heç-heçə',
+    fewerErrors: 'Səhvlər həll etdi.',
+    rematch: 'Revanş',
+    stop: 'Dayandır',
+    offline: 'Bağlantı kəsildi. Yenidən cəhd edilir…',
   },
 
   correspondence: {
@@ -909,7 +1012,27 @@ export const az: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Burada oynanan partiya',
+    sourceChesscom: 'Chess.com-dan gətirilib',
+    sourceLichess: 'Lichess-dən gətirilib',
+    sourcePgn: 'Yapışdırılmış PGN',
+    depth: 'dərinlik {n}',
+    accuracy: 'dəqiqlik: {n}%',
+    unshareAria: '{blancs} – {noirs} təhlilinin paylaşımını dayandır',
+    shareAria: '{blancs} – {noirs} təhlilini paylaş',
+    title: 'Təhlillərin',
+    unshare: 'Paylaşımı dayandır: keçid işləməyəcək',
+    share: 'Keçidlə paylaş, hesab lazım deyil',
+    forget: 'Bu təhlili unut',
+    forgetNamed: '{blancs} – {noirs} təhlilini unut',
+    removeFailed: 'Geri götürmək alınmadı.',
+    linkRemoved: 'Keçid geri götürüldü',
+    linkRemovedHint: 'Təhlil artıq bu keçidlə açılmır.',
+    shareFailed: 'Paylaşmaq alınmadı.',
     linkCopied: 'Link kopyalandı',
+    shareLink: 'Paylaşım keçidi',
+    deleteFailed: 'Silmək alınmadı.',
+    hint: 'Artıq hesablanıb: dərhal açılır, mühərrik yenidən işləmir.',
   },
 
   streak: {
@@ -1029,6 +1152,7 @@ export const az: Traduction = {
     eloAndPeak: 'Elo {elo} · ən yüksək {record}',
     statistics: 'Statistika',
     memberSinceDate: 'Üzvlük: {date}',
+    deleteFailed: 'Silmək alınmadı.',
     noSuchAccount: '“{pseudo}” adlı hesab yoxdur.',
     serviceDown: 'Profil xidməti cavab vermir. Bir azdan cəhd et.',
     seeLeaderboard: 'Liderlər cədvəlinə bax',
@@ -1436,6 +1560,7 @@ export const az: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Bitir',
     carryOn: 'Davam et',
   },
 
@@ -1660,6 +1785,53 @@ export const az: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Parlaq',
+      description: 'Düzgün qurban: material verirsən, mövqe onu artıqlaması ilə qaytarır.',
+    },
+    great: {
+      label: 'Böyük gediş',
+      description: 'Duruş gətirən yeganə gediş: qalanları üstünlüyün bir hissəsini verirdi.',
+    },
+    best: {
+      label: 'Ən yaxşı gediş',
+      description: 'Mühərrikin ilk seçimi.',
+    },
+    excellent: {
+      label: 'Əla',
+      description: 'Ən yaxşısı qədər yaxşı, fərq hiss olunmur.',
+    },
+    good: {
+      label: 'Yaxşı gediş',
+      description: 'Demək olar heç nəyə başa gəlməyən sağlam gediş.',
+    },
+    book: {
+      label: 'Kitab gedişi',
+      description: 'Çoxdan oynanan debüt nəzəriyyəsi gedişi.',
+    },
+    forced: {
+      label: 'Məcburi gediş',
+      description: 'Yeganə mümkün gediş: seçim yox idi.',
+    },
+    inaccuracy: {
+      label: 'Qeyri-dəqiqlik',
+      description: 'Oynamaq olar, amma zəifdir: üstünlüyün bir hissəsi gedir.',
+    },
+    mistake: {
+      label: 'Səhv',
+      description: 'Açıq səhv: qiymətləndirmə hiss olunacaq dərəcədə dəyişir.',
+    },
+    blunder: {
+      label: 'Kobud səhv',
+      description: 'İtirilmiş material və ya bir gedişlə korlanmış mövqe.',
+    },
+    miss: {
+      label: 'Qaçırılmış qələbə',
+      description: 'Qaçırılmış fürsət: qələbə və ya mat əlçatan idi.',
+    },
+  },
+
   niveaux: {
     debutant: 'Yeni başlayan',
     club: 'Klub',
@@ -1712,6 +1884,7 @@ export const az: Traduction = {
     settings: 'Ayarlar',
     puzzles: 'Tapşırıqlar',
     rush: 'Puzzle rush',
+    duel: 'Tapmaca dueli',
     stats: 'Statistika',
     tournaments: 'Turnirlər',
     computerTournament: 'Kompüterə qarşı turnir',

@@ -89,6 +89,7 @@ export const et: Traduction = {
     glossaryHint: 'mõisted lahti seletatud',
     puzzlesHint: 'taktika sinu tasemel',
     puzzleRushHint: 'nii palju kui jõuad, kella vastu',
+    puzzleDuel: 'Ülesannete duell',
     dailyChallengeHint: 'sama seis kõigile',
     analyseGameHint: 'käik käigu haaval, koos põhjendustega',
     studiesHint: 'sinu kommenteeritud seisud',
@@ -594,6 +595,7 @@ export const et: Traduction = {
     keyMoments: 'Võtmehetked',
     analyse: 'Käivita analüüs',
     analysing: 'Analüüsin…',
+    bestMove: 'Parim käik',
     yourMove: 'Sinu käik',
   },
 
@@ -607,6 +609,17 @@ export const et: Traduction = {
     whatYouCouldPlay: 'Mida oleksid võinud mängida',
     played: 'mängitud',
     mode: 'Kommentaarirežiim',
+  },
+
+  quality: {
+    brilliant: 'Hiilgav',
+    great: 'Suurepärane käik',
+    best: 'Parim käik',
+    excellent: 'Oivaline',
+    inaccuracy: 'Ebatäpsus',
+    mistake: 'Viga',
+    blunder: 'Jäme viga',
+    miss: 'Kasutamata võit',
   },
 
   legend: {
@@ -826,20 +839,82 @@ export const et: Traduction = {
   },
 
   session: {
+    badge: 'treening',
+    opponentLevel: '{elo} Elo · tase {niveau}',
+    atThisTier: 'sellel astmel: {n}',
     title: 'Treeningpartii',
+    countOne: 'treeninguid: {n}',
+    countMany: 'treeninguid: {n}',
+    intro:
+      'Partii arvuti vastu: sinu tasemel vastane, ette teatatud teema ja kokkuvõte, mis ütleb, kus see esines.',
+    whichLevel: 'Millisel tasemel',
+    opponentBefore: 'Sinu vastane:',
+    opponentAfter:
+      ', umbes {elo} Elo, seega enam-vähem sinu tase. Treening pole jõuproov: liiga tugeva vastasega ei tule teema kunagi ette.',
+    whichTheme: 'Mis teemal',
+    pickForMe: 'Vali minu eest',
     beforeStarting: 'Enne alustamist',
     commentEachMove: 'Kommenteeri iga käiku',
+    commentEachMoveHint:
+      'Pärast iga sinu käiku kolm parimat võimalust põhjusega ja soovitus noolega. Hästi saab mängida ka ilma.',
+    whatYouWatch: 'Mida jälgid',
+    atTheEnd: 'Lõpus',
+    debriefPromise:
+      'Kokkuvõte loeb seisud, kus esines „{theme}“, sinu kasuks ja kahjuks, ning nimetab käigud.',
+    start: 'Alusta treeningut',
+    pickTheme: 'Vali teema',
   },
 
   coach: {
     opening: 'Avang',
+    stop: 'Lõpeta',
   },
 
   revoir: {
     nav: 'Minu vead kordamiseks',
     navHint: 'Sinu enda vead, õigel hetkel uuesti',
+    metaTitle: 'Minu vead kordamiseks',
+    metaDesc: 'Sinu analüüside vead naasevad järjest pikemate vahedega, kuni mängid neid õigesti.',
+    title: 'Minu vead kordamiseks',
+    intro: 'Sinu analüüside vead tulevad siia. Kui leiad käigu, naaseb seis hiljem, muidu homme.',
+    dueToday: 'Täna korrata: {n}',
+    box: 'Kast {n} / {max}',
+    findBetter: 'Leia parem kui {coup}',
+    findBetterHint: 'Nii mängisid sa selles seisus. Oli paremat.',
+    dontKnow: 'Ma ei näe seda',
+    notThis: 'See mitte.',
+    foundTitle: 'Leitud',
+    foundHint: 'Naaseb: {date}.',
+    missedTitle: 'Seekord mitte',
+    missedHint: 'Naaseb homme.',
+    bestWas: 'Parim käik:',
+    youPlayed: 'Sinu partiis:',
+    why: 'Miks',
     next: 'Järgmine seis',
+    finish: 'Lõpeta',
+    doneTitle: 'Kordamine tehtud',
+    doneScore: 'Täna leitud: {ok} / {n}.',
+    doneHint: 'Leidmata jäänud naasevad homme, teised hiljem.',
+    backToProgress: 'Tagasi edenemise juurde',
+    nothingDue: 'Täna pole midagi korrata',
+    nothingDueHint: 'Järgmine kordamine: {date}.',
+    noAnalysis: 'Analüüse veel pole',
+    noAnalysisHint:
+      'Analüüsi sisselogituna oma partiid: selle vead tulevad siia, kuni mängid neid õigesti.',
     analyse: 'Analüüsi partiid',
+    noMistake: 'Vigu ei leitud',
+    noMistakeHint: 'Sinu salvestatud analüüsides pole sinu vigu või polnud su värv teada.',
+    catchingUp: 'Otsime vigu sinu analüüsidest…',
+    loadFailed: 'Sinu vigu ei õnnestunud laadida.',
+    needsAccount: 'Vigade kordamiseks on vaja kontot',
+    needsAccountHint:
+      'Vead tulevad salvestatud analüüsidest ja kordamine peab su järgmisel päeval üles leidma: peame teadma, kelle omad need on.',
+    gateTitle: 'Vigade kordamiseks on vaja kontot',
+    gateWhy:
+      'Seisud tulevad sinu salvestatud analüüsidest ja ajakava peab sind päevast päeva mäletama.',
+    gain1: 'Sinu vead igast partiist, mida analüüsid',
+    gain2: 'Naasevad 1, 2, 4, 8 ja siis 16 päeva pärast, kuni sa need leiad',
+    gain3: 'Iga vea selgitus, kui oled seisu mänginud',
   },
 
   rush: {
@@ -870,6 +945,35 @@ export const et: Traduction = {
     playAgain: 'Mängi uuesti',
     changeMode: 'Vaheta režiimi',
     stopRun: 'Peata',
+  },
+
+  duel: {
+    title: 'Ülesannete duell',
+    hint: 'Samad ülesanded, kolm minutit, kuni kolm viga. Võidab see, kes lahendab rohkem.',
+    challenge: 'Esita väljakutse',
+    challengeFriend: 'Kutsu sõber duellile',
+    noFriends: 'Pole veel kedagi kutsuda',
+    noFriendsHint: 'Lisa sõber ja tule siis tagasi.',
+    addFriend: 'Lisa sõber',
+    needsAccount: 'Duelliks on vaja kontot',
+    from: '{pseudo} kutsub sind ülesannete duellile',
+    detail: '{n} min · samad ülesanded',
+    waitingAnswer: 'Ootame vastust: {pseudo}…',
+    waitingPlayer: 'Ootame: {pseudo}…',
+    waitingHint: 'Duell algab kohe, kui olete mõlemad kohal.',
+    declined: '{pseudo} keeldus.',
+    gone: 'Seda duelli enam pole',
+    allDuels: 'Vali sõber',
+    getReady: 'Valmis?',
+    seriesOver: 'Oled lõpetanud!',
+    waitingEnd: '{pseudo} mängib veel.',
+    won: 'Sa võitsid!',
+    lost: 'Sa kaotasid',
+    draw: 'Viik',
+    fewerErrors: 'Otsustasid vead.',
+    rematch: 'Kordusduell',
+    stop: 'Lõpeta',
+    offline: 'Ühendus katkes. Proovime uuesti…',
   },
 
   correspondence: {
@@ -911,7 +1015,27 @@ export const et: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Siin mängitud partii',
+    sourceChesscom: 'Imporditud: Chess.com',
+    sourceLichess: 'Imporditud: Lichess',
+    sourcePgn: 'Kleebitud PGN',
+    depth: 'sügavus {n}',
+    accuracy: 'täpsus: {n}%',
+    unshareAria: 'Lõpeta analüüsi {blancs} – {noirs} jagamine',
+    shareAria: 'Jaga analüüsi {blancs} – {noirs}',
+    title: 'Sinu analüüsid',
+    unshare: 'Lõpeta jagamine: link lakkab töötamast',
+    share: 'Jaga lingiga, ilma kontota',
+    forget: 'Unusta see analüüs',
+    forgetNamed: 'Unusta analüüs {blancs} – {noirs}',
+    removeFailed: 'Tagasivõtmine ebaõnnestus.',
+    linkRemoved: 'Link tühistatud',
+    linkRemovedHint: 'Analüüs ei avane enam selle lingiga.',
+    shareFailed: 'Jagamine ebaõnnestus.',
     linkCopied: 'Link kopeeritud',
+    shareLink: 'Jagamislink',
+    deleteFailed: 'Kustutamine ebaõnnestus.',
+    hint: 'Juba arvutatud: avanevad kohe, mootor ei arvuta uuesti.',
   },
 
   streak: {
@@ -1033,6 +1157,7 @@ export const et: Traduction = {
     eloAndPeak: 'Elo {elo} · tipp {record}',
     statistics: 'Statistika',
     memberSinceDate: 'Liige alates {date}',
+    deleteFailed: 'Kustutamine ebaõnnestus.',
     noSuchAccount: 'Kontot nimega „{pseudo}“ pole.',
     serviceDown: 'Profiiliteenus ei vasta. Proovi veidi hiljem.',
     seeLeaderboard: 'Vaata edetabelit',
@@ -1437,6 +1562,7 @@ export const et: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Lõpeta',
     carryOn: 'Jätka',
   },
 
@@ -1661,6 +1787,53 @@ export const et: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Hiilgav',
+      description: 'Õige ohver: annad materjali ja seis maksab selle kuhjaga tagasi.',
+    },
+    great: {
+      label: 'Suurepärane käik',
+      description: 'Ainus käik, mis pidas: teised loovutasid osa eelisest.',
+    },
+    best: {
+      label: 'Parim käik',
+      description: 'Mootori esimene valik.',
+    },
+    excellent: {
+      label: 'Oivaline',
+      description: 'Sama hea kui parim, vahe on märkamatu.',
+    },
+    good: {
+      label: 'Hea käik',
+      description: 'Terve käik, mis ei maksa peaaegu midagi.',
+    },
+    book: {
+      label: 'Teooriakäik',
+      description: 'Avanguteooria käik, mida on mängitud väga kaua.',
+    },
+    forced: {
+      label: 'Sundkäik',
+      description: 'Ainus lubatud käik: valikut polnud.',
+    },
+    inaccuracy: {
+      label: 'Ebatäpsus',
+      description: 'Mängitav, aga nõrgem: osa eelisest kaob.',
+    },
+    mistake: {
+      label: 'Viga',
+      description: 'Selge viga: hinnang muutub märgatavalt.',
+    },
+    blunder: {
+      label: 'Jäme viga',
+      description: 'Kaotatud materjal või ühe käiguga rikutud seis.',
+    },
+    miss: {
+      label: 'Kasutamata võit',
+      description: 'Kasutamata võimalus: võit või matt oli käeulatuses.',
+    },
+  },
+
   niveaux: {
     debutant: 'Algaja',
     club: 'Klubi',
@@ -1713,6 +1886,7 @@ export const et: Traduction = {
     settings: 'Seaded',
     puzzles: 'Ülesanded',
     rush: 'Puzzle rush',
+    duel: 'Ülesannete duell',
     stats: 'Statistika',
     tournaments: 'Turniirid',
     computerTournament: 'Turniir arvuti vastu',

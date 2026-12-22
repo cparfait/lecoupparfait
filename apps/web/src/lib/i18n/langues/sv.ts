@@ -92,6 +92,7 @@ export const sv: Traduction = {
     glossaryHint: 'termerna, förklarade',
     puzzlesHint: 'taktik, på din nivå',
     puzzleRushHint: 'så många som möjligt, mot klockan',
+    puzzleDuel: 'Problemduell',
     dailyChallengeHint: 'samma ställning för alla',
     analyseGameHint: 'drag för drag, med skälen',
     studiesHint: 'dina kommenterade ställningar',
@@ -922,20 +923,85 @@ export const sv: Traduction = {
   },
 
   session: {
+    badge: 'träningspass',
+    opponentLevel: '{elo} Elo · nivå {niveau}',
+    atThisTier: 'på det här steget: {n}',
     title: 'Träningsparti',
+    countOne: 'pass: {n}',
+    countMany: 'pass: {n}',
+    intro:
+      'Ett parti mot datorn med en motståndare på din nivå, ett tema som sägs i förväg och en genomgång som berättar var det dök upp.',
+    whichLevel: 'På vilken nivå',
+    opponentBefore: 'Din motståndare:',
+    opponentAfter:
+      ', runt {elo} Elo, alltså ungefär din nivå. Ett pass är inget styrkeprov: är motståndaren för stark dyker temat aldrig upp.',
+    whichTheme: 'Om vilket tema',
+    pickForMe: 'Välj åt mig',
     beforeStarting: 'Innan du börjar',
     commentEachMove: 'Kommentera varje drag',
+    commentEachMoveHint:
+      'Efter varje drag du gör: de tre bästa möjligheterna med skäl, och förslaget med en pil. Det går bra att spela utan.',
+    whatYouWatch: 'Vad du håller koll på',
+    atTheEnd: 'I slutet',
+    debriefPromise:
+      'Genomgången räknar ställningarna där ”{theme}” dök upp, för dig och emot dig, och säger vid vilka drag.',
+    start: 'Starta passet',
+    pickTheme: 'Välj ett tema',
   },
 
   coach: {
     opening: 'Öppning',
+    stop: 'Stoppa',
   },
 
   revoir: {
     nav: 'Mina misstag att repetera',
     navHint: 'Dina egna misstag, tillbaka i rätt ögonblick',
+    metaTitle: 'Mina misstag att repetera',
+    metaDesc:
+      'Misstagen från dina analyser kommer tillbaka med växande mellanrum tills du spelar dem rätt.',
+    title: 'Mina misstag att repetera',
+    intro:
+      'Misstagen från dina analyser kommer hit. Hittar du draget kommer ställningen tillbaka senare, annars i morgon.',
+    dueToday: 'Att repetera i dag: {n}',
+    box: 'Låda {n} av {max}',
+    findBetter: 'Hitta något bättre än {coup}',
+    findBetterHint: 'Det spelade du i den här ställningen. Det fanns bättre.',
+    dontKnow: 'Jag ser det inte',
+    notThis: 'Inte det.',
+    foundTitle: 'Hittat',
+    foundHint: 'Kommer tillbaka: {date}.',
+    missedTitle: 'Inte den här gången',
+    missedHint: 'Kommer tillbaka i morgon.',
+    bestWas: 'Bästa drag:',
+    youPlayed: 'I ditt parti:',
+    why: 'Varför',
     next: 'Nästa ställning',
+    finish: 'Avsluta',
+    doneTitle: 'Repetitionen klar',
+    doneScore: 'Hittade i dag: {ok} av {n}.',
+    doneHint: 'De missade kommer tillbaka i morgon, de andra senare.',
+    backToProgress: 'Tillbaka till Utvecklas',
+    nothingDue: 'Inget att repetera i dag',
+    nothingDueHint: 'Nästa repetition: {date}.',
+    noAnalysis: 'Ingen analys än',
+    noAnalysisHint:
+      'Analysera ett av dina partier som inloggad: misstagen kommer hit tills du spelar dem rätt.',
     analyse: 'Analysera ett parti',
+    noMistake: 'Inget misstag hittat',
+    noMistakeHint:
+      'Dina sparade analyser innehåller inga misstag av dig, eller så var din färg okänd.',
+    catchingUp: 'Letar efter misstagen i dina analyser…',
+    loadFailed: 'Dina misstag kunde inte laddas.',
+    needsAccount: 'Att repetera misstag kräver ett konto',
+    needsAccountHint:
+      'Dina misstag kommer från sparade analyser, och repetitionen måste hitta dig nästa dag: vi måste veta vems de är.',
+    gateTitle: 'Att repetera misstag kräver ett konto',
+    gateWhy:
+      'Ställningarna kommer från dina sparade analyser, och schemat måste minnas dig från dag till dag.',
+    gain1: 'Dina misstag ur varje parti du analyserar',
+    gain2: 'Tillbaka efter 1, 2, 4, 8 och sedan 16 dagar så länge du hittar dem',
+    gain3: 'Förklaringen till varje misstag, när du har spelat ställningen',
   },
 
   rush: {
@@ -966,6 +1032,35 @@ export const sv: Traduction = {
     playAgain: 'Spela igen',
     changeMode: 'Byt läge',
     stopRun: 'Stoppa',
+  },
+
+  duel: {
+    title: 'Problemduell',
+    hint: 'Samma problem, tre minuter, högst tre fel. Den som löser flest vinner.',
+    challenge: 'Utmana',
+    challengeFriend: 'Utmana en vän',
+    noFriends: 'Ingen att utmana än',
+    noFriendsHint: 'Lägg till en vän och kom sedan tillbaka.',
+    addFriend: 'Lägg till en vän',
+    needsAccount: 'En duell kräver ett konto',
+    from: '{pseudo} utmanar dig på problemduell',
+    detail: '{n} min · samma problem',
+    waitingAnswer: 'Väntar på svar från {pseudo}…',
+    waitingPlayer: 'Väntar på {pseudo}…',
+    waitingHint: 'Duellen börjar så snart ni båda är här.',
+    declined: '{pseudo} tackade nej.',
+    gone: 'Den här duellen finns inte längre',
+    allDuels: 'Välj en vän',
+    getReady: 'Redo?',
+    seriesOver: 'Du är klar!',
+    waitingEnd: '{pseudo} spelar fortfarande.',
+    won: 'Du vann!',
+    lost: 'Du förlorade',
+    draw: 'Oavgjort',
+    fewerErrors: 'Felen avgjorde.',
+    rematch: 'Revansch',
+    stop: 'Stoppa',
+    offline: 'Anslutningen bröts. Försöker igen…',
   },
 
   correspondence: {
@@ -1007,7 +1102,27 @@ export const sv: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Parti spelat här',
+    sourceChesscom: 'Importerat från Chess.com',
+    sourceLichess: 'Importerat från Lichess',
+    sourcePgn: 'Inklistrad PGN',
+    depth: 'djup {n}',
+    accuracy: 'precision: {n} %',
+    unshareAria: 'Sluta dela analysen {blancs} – {noirs}',
+    shareAria: 'Dela analysen {blancs} – {noirs}',
+    title: 'Dina analyser',
+    unshare: 'Sluta dela: länken slutar fungera',
+    share: 'Dela med en länk, utan konto',
+    forget: 'Glöm den här analysen',
+    forgetNamed: 'Glöm analysen {blancs} – {noirs}',
+    removeFailed: 'Det gick inte att dra tillbaka.',
+    linkRemoved: 'Länken borttagen',
+    linkRemovedHint: 'Analysen går inte längre att nå via den länken.',
+    shareFailed: 'Det gick inte att dela.',
     linkCopied: 'Länken kopierad',
+    shareLink: 'Delningslänk',
+    deleteFailed: 'Det gick inte att ta bort.',
+    hint: 'Redan beräknade: de öppnas direkt, motorn räknar inte om.',
   },
 
   streak: {
@@ -1148,6 +1263,7 @@ export const sv: Traduction = {
     strengths: 'Styrkor',
     weaknesses: 'Att förbättra',
     memberSinceDate: 'Medlem sedan {date}',
+    deleteFailed: 'Det gick inte att ta bort.',
     noSuchAccount: 'Det finns inget konto med namnet ”{pseudo}”.',
     serviceDown: 'Profiltjänsten svarar inte. Försök igen om en stund.',
     seeLeaderboard: 'Visa topplistan',
@@ -1558,6 +1674,7 @@ export const sv: Traduction = {
 
   lessonExtra: {
     showMe: 'Visa mig',
+    finish: 'Avsluta',
     carryOn: 'Fortsätt',
   },
 
@@ -1786,27 +1903,47 @@ export const sv: Traduction = {
   qualites: {
     brilliant: {
       label: 'Briljant',
+      description: 'Ett korrekt offer: du ger material och ställningen betalar tillbaka med råge.',
     },
     great: {
       label: 'Enda draget',
+      description: 'Det enda draget som höll: alla andra gav bort en del av fördelen.',
     },
     best: {
       label: 'Bästa draget',
+      description: 'Motorns förstaval.',
     },
     excellent: {
       label: 'Utmärkt',
+      description: 'Lika bra som det bästa, med omärklig skillnad.',
+    },
+    good: {
+      label: 'Bra drag',
+      description: 'Ett sunt drag som nästan inte kostar något.',
+    },
+    book: {
+      label: 'Bokdrag',
+      description: 'Ett drag ur öppningsteorin, spelat sedan länge.',
+    },
+    forced: {
+      label: 'Tvingat drag',
+      description: 'Det enda lagliga draget: det fanns inget val.',
     },
     inaccuracy: {
       label: 'Onoggrannhet',
+      description: 'Spelbart men sämre: en del av fördelen går förlorad.',
     },
     mistake: {
       label: 'Misstag',
+      description: 'Ett tydligt misstag: bedömningen ändras märkbart.',
     },
     blunder: {
       label: 'Grovt fel',
+      description: 'Material förlorat eller ställningen förstörd i ett drag.',
     },
     miss: {
       label: 'Missad chans',
+      description: 'En missad chans: vinst eller matt fanns inom räckhåll.',
     },
   },
 
@@ -1862,6 +1999,7 @@ export const sv: Traduction = {
     settings: 'Inställningar',
     puzzles: 'Problem',
     rush: 'Puzzle rush',
+    duel: 'Problemduell',
     stats: 'Statistik',
     tournaments: 'Turneringar',
     computerTournament: 'Turnering mot datorn',

@@ -96,6 +96,7 @@ export const ja: Traduction = {
     glossaryHint: '用語を、ことばで',
     puzzlesHint: 'あなたのレベルの戦術',
     puzzleRushHint: '制限時間内にできるだけ多く',
+    puzzleDuel: 'パズル対決',
     dailyChallengeHint: '全員に同じ局面',
     analyseGameHint: '一手ごとに、理由つきで',
     studiesHint: '書き込んだ局面',
@@ -913,20 +914,80 @@ export const ja: Traduction = {
   },
 
   session: {
+    badge: 'セッション',
+    opponentLevel: '{elo} Elo · レベル {niveau}',
+    atThisTier: 'この段階：{n}',
     title: '練習対局',
+    countOne: '{n} 回',
+    countMany: '{n} 回',
+    intro:
+      'コンピューターとの一局です。同じくらいの強さの相手と、先に決めたテーマで指し、最後にそのテーマが出た場所を振り返ります。',
+    whichLevel: 'どのレベルで',
+    opponentBefore: '相手：',
+    opponentAfter:
+      '、約 {elo} Elo で、あなたとほぼ同じです。力試しではありません。相手が強すぎると、テーマは現れません。',
+    whichTheme: 'どのテーマで',
+    pickForMe: 'おまかせ',
     beforeStarting: '始める前に',
     commentEachMove: '一手ごとに解説する',
+    commentEachMoveHint:
+      '一手ごとに、理由つきの上位3手と、矢印つきのおすすめを表示します。なくても楽しめます。',
+    whatYouWatch: '注目すること',
+    atTheEnd: '最後に',
+    debriefPromise: '「{theme}」が有利・不利に現れた局面を数え、どの手だったかを示します。',
+    start: 'セッションを始める',
+    pickTheme: 'テーマを選ぶ',
   },
 
   coach: {
     opening: 'オープニング',
+    stop: 'やめる',
   },
 
   revoir: {
     nav: '復習するミス',
     navHint: '自分のミスが、ちょうどよい時期にもう一度',
+    metaTitle: '復習するミス',
+    metaDesc: '解析で見つかったミスが、正しく指せるまで間隔を広げながら戻ってきます。',
+    title: '復習するミス',
+    intro: '解析で見つかったミスがここに戻ってきます。正解すると後日、外すと明日また出ます。',
+    dueToday: '今日の復習：{n}',
+    box: 'ボックス {n} / {max}',
+    findBetter: '{coup} より良い手を探す',
+    findBetterHint: 'この局面で指した手です。もっと良い手がありました。',
+    dontKnow: 'わからない',
+    notThis: 'その手ではありません。',
+    foundTitle: '正解',
+    foundHint: '次回：{date}',
+    missedTitle: '今回は残念',
+    missedHint: '明日また出ます。',
+    bestWas: '最善手：',
+    youPlayed: 'あなたの対局：',
+    why: '理由',
     next: '次の局面',
+    finish: '終了',
+    doneTitle: '復習完了',
+    doneScore: '今日の正解：{ok} / {n}',
+    doneHint: '外した問題は明日、ほかは後日戻ってきます。',
+    backToProgress: '上達ページへ戻る',
+    nothingDue: '今日の復習はありません',
+    nothingDueHint: '次の復習：{date}',
+    noAnalysis: '解析はまだありません',
+    noAnalysisHint:
+      'ログインして自分の対局を解析すると、ミスがここに届き、正しく指せるまで復習できます。',
     analyse: '対局を解析する',
+    noMistake: 'ミスは見つかりませんでした',
+    noMistakeHint: '保存した解析にあなたのミスがないか、どちら側か不明でした。',
+    catchingUp: '解析からミスを探しています…',
+    loadFailed: 'ミスを読み込めませんでした。',
+    needsAccount: 'ミスの復習にはアカウントが必要です',
+    needsAccountHint:
+      'ミスは保存した解析から選ばれ、翌日もあなたに届ける必要があるため、誰のものか知る必要があります。',
+    gateTitle: 'ミスの復習にはアカウントが必要です',
+    gateWhy: '局面は保存した解析から選ばれ、日々の予定を覚えておく必要があります。',
+    gain1: '解析したすべての対局から選んだミス',
+    gain2: '正解が続くと 1、2、4、8、16 日後に再登場',
+    gain3: '局面を指した後に、ミスごとの解説',
   },
 
   rush: {
@@ -956,6 +1017,35 @@ export const ja: Traduction = {
     playAgain: 'もう一度',
     changeMode: 'モードを変更',
     stopRun: 'やめる',
+  },
+
+  duel: {
+    title: 'パズル対決',
+    hint: '同じパズルで3分、ミスは3回まで。多く解いた方の勝ちです。',
+    challenge: '挑戦する',
+    challengeFriend: 'フレンドに挑戦',
+    noFriends: '挑戦できる相手がまだいません',
+    noFriendsHint: 'フレンドを追加してから戻ってきてください。',
+    addFriend: 'フレンドを追加',
+    needsAccount: '対決にはアカウントが必要です',
+    from: '{pseudo} さんからパズル対決の挑戦です',
+    detail: '{n}分 · 同じパズル',
+    waitingAnswer: '{pseudo} さんの返事を待っています…',
+    waitingPlayer: '{pseudo} さんを待っています…',
+    waitingHint: '二人がそろうと始まります。',
+    declined: '{pseudo} さんは辞退しました。',
+    gone: 'この対決はもうありません',
+    allDuels: 'フレンドを選ぶ',
+    getReady: '準備はいい？',
+    seriesOver: '終わりました！',
+    waitingEnd: '{pseudo} さんはまだ解いています。',
+    won: '勝ちました！',
+    lost: '負けました',
+    draw: '引き分け',
+    fewerErrors: 'ミスの数で決まりました。',
+    rematch: 'もう一度',
+    stop: 'やめる',
+    offline: '接続が切れました。再試行中…',
   },
 
   correspondence: {
@@ -997,7 +1087,27 @@ export const ja: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'ここで指した対局',
+    sourceChesscom: 'Chess.com から取り込み',
+    sourceLichess: 'Lichess から取り込み',
+    sourcePgn: '貼り付けた PGN',
+    depth: '深さ {n}',
+    accuracy: '正確さ：{n}%',
+    unshareAria: '{blancs} – {noirs} の解析の共有をやめる',
+    shareAria: '{blancs} – {noirs} の解析を共有',
+    title: 'あなたの解析',
+    unshare: '共有をやめる：リンクは使えなくなります',
+    share: 'リンクで共有（アカウント不要）',
+    forget: 'この解析を消す',
+    forgetNamed: '{blancs} – {noirs} の解析を消す',
+    removeFailed: '取り消せませんでした。',
+    linkRemoved: 'リンクを取り消しました',
+    linkRemovedHint: 'このリンクでは解析を開けなくなりました。',
+    shareFailed: '共有できませんでした。',
     linkCopied: 'リンクをコピーしました',
+    shareLink: '共有リンク',
+    deleteFailed: '削除できませんでした。',
+    hint: '計算済みなのですぐに開きます。エンジンは動きません。',
   },
 
   streak: {
@@ -1135,6 +1245,7 @@ export const ja: Traduction = {
     strengths: '強み',
     weaknesses: '課題',
     memberSinceDate: '{date}から参加',
+    deleteFailed: '削除できませんでした。',
     noSuchAccount: '「{pseudo}」というアカウントはありません。',
     serviceDown: 'プロフィールのサービスが応答しません。少し待ってお試しください。',
     seeLeaderboard: 'ランキングを見る',
@@ -1539,6 +1650,7 @@ export const ja: Traduction = {
 
   lessonExtra: {
     showMe: '見せて',
+    finish: '終了',
     carryOn: '続ける',
   },
 
@@ -1765,27 +1877,47 @@ export const ja: Traduction = {
   qualites: {
     brilliant: {
       label: '妙手',
+      description: '正しいサクリファイス。駒を渡しても、局面が十分に返してくれます。',
     },
     great: {
       label: '唯一の好手',
+      description: 'これしかない一手。ほかの手は優位の一部を失いました。',
     },
     best: {
       label: '最善手',
+      description: 'エンジンの第一候補。',
     },
     excellent: {
       label: '優秀',
+      description: '最善手とほぼ変わらない良さです。',
+    },
+    good: {
+      label: '良い手',
+      description: '堅実な手で、ほとんど損がありません。',
+    },
+    book: {
+      label: '定跡手',
+      description: 'オープニング理論の手。長く指し継がれています。',
+    },
+    forced: {
+      label: '唯一の合法手',
+      description: '合法手はこれだけ。選択の余地はありませんでした。',
     },
     inaccuracy: {
       label: '不正確',
+      description: '指せますが少し劣り、優位の一部が消えます。',
     },
     mistake: {
       label: 'ミス',
+      description: 'はっきりしたミス。評価が目に見えて動きます。',
     },
     blunder: {
       label: '大悪手',
+      description: '一手で駒を失うか、局面を壊しました。',
     },
     miss: {
       label: '見逃し',
+      description: '逃したチャンス。勝ちかメイトが手の届く所にありました。',
     },
   },
 
@@ -1841,6 +1973,7 @@ export const ja: Traduction = {
     settings: '設定',
     puzzles: '戦術問題',
     rush: 'パズルラッシュ',
+    duel: 'パズル対決',
     stats: '統計',
     tournaments: 'トーナメント',
     computerTournament: 'コンピューターとのトーナメント',

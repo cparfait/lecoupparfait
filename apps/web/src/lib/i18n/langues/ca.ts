@@ -89,6 +89,7 @@ export const ca: Traduction = {
     glossaryHint: 'el vocabulari, explicat',
     puzzlesHint: 'tàctica al teu nivell',
     puzzleRushHint: 'tants com puguis, contra rellotge',
+    puzzleDuel: 'Duel de problemes',
     dailyChallengeHint: 'la mateixa posició per a tothom',
     analyseGameHint: 'jugada a jugada, amb els motius',
     studiesHint: 'les teves posicions comentades',
@@ -601,6 +602,7 @@ export const ca: Traduction = {
     keyMoments: 'Moments clau',
     analyse: 'Iniciar l’anàlisi',
     analysing: 'S’està analitzant…',
+    bestMove: 'Millor jugada',
     yourMove: 'La teva jugada',
   },
 
@@ -614,6 +616,17 @@ export const ca: Traduction = {
     whatYouCouldPlay: 'El que podies haver jugat',
     played: 'jugada',
     mode: 'Mode comentari',
+  },
+
+  quality: {
+    brilliant: 'Brillant',
+    great: 'Gran jugada',
+    best: 'Millor jugada',
+    excellent: 'Excel·lent',
+    inaccuracy: 'Imprecisió',
+    mistake: 'Error',
+    blunder: 'Error greu',
+    miss: 'Victòria perduda',
   },
 
   legend: {
@@ -835,20 +848,84 @@ export const ca: Traduction = {
   },
 
   session: {
+    badge: 'sessió',
+    opponentLevel: '{elo} Elo · nivell {niveau}',
+    atThisTier: 'en aquest esglaó: {n}',
     title: "Sessió d'entrenament",
+    countOne: 'sessions: {n}',
+    countMany: 'sessions: {n}',
+    intro:
+      "Una partida contra l'ordinador amb un rival del teu nivell, un tema anunciat abans i un balanç que et diu on ha aparegut.",
+    whichLevel: 'A quin nivell',
+    opponentBefore: 'El teu rival:',
+    opponentAfter:
+      ', uns {elo} Elo, més o menys el teu nivell. Una sessió no és una prova de força: amb un rival massa fort, el tema no surt mai.',
+    whichTheme: 'Sobre quin tema',
+    pickForMe: 'Tria per mi',
     beforeStarting: 'Abans de començar',
     commentEachMove: 'Comentar cada jugada',
+    commentEachMoveHint:
+      'Després de cada jugada teva, les tres millors opcions amb el motiu, i la suggerida amb una fletxa. També es juga bé sense.',
+    whatYouWatch: 'En què et fixes',
+    atTheEnd: 'Al final',
+    debriefPromise:
+      'El balanç comptarà les posicions on ha aparegut «{theme}», a favor teu i en contra, i dirà en quines jugades.',
+    start: 'Començar la sessió',
+    pickTheme: 'Tria un tema',
   },
 
   coach: {
     opening: 'Obertura',
+    stop: 'Aturar',
   },
 
   revoir: {
     nav: 'Els meus errors per repassar',
     navHint: 'Els teus propis errors, de nou en el moment just',
+    metaTitle: 'Els meus errors per repassar',
+    metaDesc:
+      'Els errors de les teves anàlisis tornen a intervals creixents fins que els juguis bé.',
+    title: 'Els meus errors per repassar',
+    intro:
+      'Els errors de les teves anàlisis tornen aquí. Si trobes la jugada, la posició torna més endavant; si no, demà.',
+    dueToday: 'Per repassar avui: {n}',
+    box: 'Caixa {n} de {max}',
+    findBetter: 'Troba millor que {coup}',
+    findBetterHint: 'És el que vas jugar en aquesta posició. Hi havia millor.',
+    dontKnow: 'No ho veig',
+    notThis: 'Aquesta no.',
+    foundTitle: 'Trobada',
+    foundHint: 'Tornarà: {date}.',
+    missedTitle: 'Aquest cop no',
+    missedHint: 'Tornarà demà.',
+    bestWas: 'Millor jugada:',
+    youPlayed: 'A la teva partida:',
+    why: 'Per què',
     next: 'Posició següent',
+    finish: 'Acabar',
+    doneTitle: 'Repàs acabat',
+    doneScore: 'Trobades avui: {ok} de {n}.',
+    doneHint: 'Les fallades tornen demà, les altres més endavant.',
+    backToProgress: 'Tornar a Progressar',
+    nothingDue: 'Res per repassar avui',
+    nothingDueHint: 'Proper repàs: {date}.',
+    noAnalysis: 'Encara cap anàlisi',
+    noAnalysisHint:
+      'Analitza una partida teva amb la sessió iniciada: els errors vindran aquí fins que els juguis bé.',
     analyse: 'Analitzar una partida',
+    noMistake: 'Cap error trobat',
+    noMistakeHint: 'Les teves anàlisis desades no tenen errors teus, o no se sabia el teu color.',
+    catchingUp: 'Buscant els errors a les teves anàlisis…',
+    loadFailed: "No s'han pogut carregar els teus errors.",
+    needsAccount: 'Repassar els errors necessita un compte',
+    needsAccountHint:
+      "Els teus errors surten de les anàlisis desades, i el repàs t'ha de trobar l'endemà: cal saber de qui són.",
+    gateTitle: 'Repassar els errors necessita un compte',
+    gateWhy:
+      "Les posicions surten de les teves anàlisis desades, i el calendari t'ha de recordar d'un dia per l'altre.",
+    gain1: 'Els teus errors, trets de cada partida que analitzes',
+    gain2: "Tornen al cap d'1, 2, 4, 8 i 16 dies mentre els trobis",
+    gain3: "L'explicació de cada error, un cop jugada la posició",
   },
 
   rush: {
@@ -879,6 +956,35 @@ export const ca: Traduction = {
     playAgain: 'Tornar a jugar',
     changeMode: 'Canviar de mode',
     stopRun: 'Aturar',
+  },
+
+  duel: {
+    title: 'Duel de problemes',
+    hint: 'Els mateixos problemes, tres minuts, tres errors com a màxim. Guanya qui en resol més.',
+    challenge: 'Reptar',
+    challengeFriend: 'Reptar un amic',
+    noFriends: 'Encara no hi ha ningú per reptar',
+    noFriendsHint: 'Afegeix un amic i torna aquí.',
+    addFriend: 'Afegir un amic',
+    needsAccount: 'Un duel necessita un compte',
+    from: '{pseudo} et repta a un duel de problemes',
+    detail: '{n} min · els mateixos problemes',
+    waitingAnswer: 'Esperant la resposta de {pseudo}…',
+    waitingPlayer: 'Esperant {pseudo}…',
+    waitingHint: 'El duel comença quan hi sigueu tots dos.',
+    declined: '{pseudo} no ho ha acceptat.',
+    gone: 'Aquest duel ja no existeix',
+    allDuels: 'Triar un amic',
+    getReady: 'A punt?',
+    seriesOver: 'Has acabat!',
+    waitingEnd: '{pseudo} encara juga.',
+    won: 'Has guanyat!',
+    lost: 'Has perdut',
+    draw: 'Empat',
+    fewerErrors: 'Decidit pels errors.',
+    rematch: 'Revenja',
+    stop: 'Aturar',
+    offline: 'Connexió perduda. Tornant-ho a provar…',
   },
 
   correspondence: {
@@ -920,7 +1026,27 @@ export const ca: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Partida jugada aquí',
+    sourceChesscom: 'Importada de Chess.com',
+    sourceLichess: 'Importada de Lichess',
+    sourcePgn: 'PGN enganxat',
+    depth: 'profunditat {n}',
+    accuracy: 'precisió: {n}%',
+    unshareAria: "Deixar de compartir l'anàlisi {blancs} – {noirs}",
+    shareAria: "Compartir l'anàlisi {blancs} – {noirs}",
+    title: 'Les teves anàlisis',
+    unshare: "Deixar de compartir: l'enllaç deixarà de funcionar",
+    share: 'Compartir amb un enllaç, sense compte',
+    forget: 'Oblidar aquesta anàlisi',
+    forgetNamed: "Oblidar l'anàlisi {blancs} – {noirs}",
+    removeFailed: "No s'ha pogut retirar.",
+    linkRemoved: 'Enllaç retirat',
+    linkRemovedHint: "L'anàlisi ja no es pot obrir amb aquest enllaç.",
+    shareFailed: "No s'ha pogut compartir.",
     linkCopied: 'Enllaç copiat',
+    shareLink: 'Enllaç per compartir',
+    deleteFailed: "No s'ha pogut esborrar.",
+    hint: "Ja calculades: s'obren a l'instant, el motor no torna a treballar.",
   },
 
   streak: {
@@ -1042,6 +1168,7 @@ export const ca: Traduction = {
     eloAndPeak: 'Elo {elo} · rècord {record}',
     statistics: 'Estadístiques',
     memberSinceDate: 'Membre des de {date}',
+    deleteFailed: "No s'ha pogut esborrar.",
     noSuchAccount: 'No hi ha cap compte amb el nom «{pseudo}».',
     serviceDown: "El servei de perfils no respon. Torna-ho a provar d'aquí a un moment.",
     seeLeaderboard: 'Veure la classificació',
@@ -1453,6 +1580,7 @@ export const ca: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Acabar',
     carryOn: 'Continuar',
   },
 
@@ -1679,6 +1807,53 @@ export const ca: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Brillant',
+      description: "Un sacrifici correcte: dones material i la posició te'l torna amb escreix.",
+    },
+    great: {
+      label: 'Gran jugada',
+      description: "L'única jugada que aguantava: les altres cedien part de l'avantatge.",
+    },
+    best: {
+      label: 'Millor jugada',
+      description: 'La primera opció del motor.',
+    },
+    excellent: {
+      label: 'Excel·lent',
+      description: 'Tan bona com la millor, per un marge imperceptible.',
+    },
+    good: {
+      label: 'Bona jugada',
+      description: 'Una jugada sana que no costa gairebé res.',
+    },
+    book: {
+      label: 'Jugada de llibre',
+      description: "Una jugada de la teoria d'obertures, jugada de fa molt temps.",
+    },
+    forced: {
+      label: 'Jugada forçada',
+      description: "L'única jugada legal: no hi havia elecció.",
+    },
+    inaccuracy: {
+      label: 'Imprecisió',
+      description: "Jugable, però inferior: es perd part de l'avantatge.",
+    },
+    mistake: {
+      label: 'Error',
+      description: "Un error clar: l'avaluació canvia visiblement.",
+    },
+    blunder: {
+      label: 'Error greu',
+      description: 'Material perdut o posició arruïnada en una jugada.',
+    },
+    miss: {
+      label: 'Victòria perduda',
+      description: "Una ocasió perduda: hi havia una victòria o un mat a l'abast.",
+    },
+  },
+
   niveaux: {
     debutant: 'Principiant',
     club: 'Club',
@@ -1731,6 +1906,7 @@ export const ca: Traduction = {
     settings: 'Preferències',
     puzzles: 'Problemes',
     rush: 'Puzzle rush',
+    duel: 'Duel de problemes',
     stats: 'Estadístiques',
     tournaments: 'Tornejos',
     computerTournament: "Torneig contra l'ordinador",

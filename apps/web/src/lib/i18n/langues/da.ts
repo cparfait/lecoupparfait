@@ -89,6 +89,7 @@ export const da: Traduction = {
     glossaryHint: 'ordforrådet, forklaret',
     puzzlesHint: 'taktik på dit niveau',
     puzzleRushHint: 'så mange som muligt, mod uret',
+    puzzleDuel: 'Opgaveduel',
     dailyChallengeHint: 'samme stilling for alle',
     analyseGameHint: 'træk for træk, med begrundelser',
     studiesHint: 'dine kommenterede stillinger',
@@ -597,6 +598,7 @@ export const da: Traduction = {
     keyMoments: 'Nøgleøjeblikke',
     analyse: 'Start analysen',
     analysing: 'Analyserer…',
+    bestMove: 'Bedste træk',
     yourMove: 'Dit træk',
   },
 
@@ -610,6 +612,17 @@ export const da: Traduction = {
     whatYouCouldPlay: 'Hvad du kunne have spillet',
     played: 'spillet',
     mode: 'Kommentartilstand',
+  },
+
+  quality: {
+    brilliant: 'Genialt',
+    great: 'Stærkt træk',
+    best: 'Bedste træk',
+    excellent: 'Fremragende',
+    inaccuracy: 'Unøjagtighed',
+    mistake: 'Fejl',
+    blunder: 'Bommert',
+    miss: 'Forpasset gevinst',
   },
 
   legend: {
@@ -830,20 +843,84 @@ export const da: Traduction = {
   },
 
   session: {
+    badge: 'træning',
+    opponentLevel: '{elo} Elo · niveau {niveau}',
+    atThisTier: 'på dette trin: {n}',
     title: 'Træningsparti',
+    countOne: 'træninger: {n}',
+    countMany: 'træninger: {n}',
+    intro:
+      'Et parti mod computeren med en modstander på dit niveau, et tema nævnt på forhånd og en gennemgang, der viser, hvor det dukkede op.',
+    whichLevel: 'På hvilket niveau',
+    opponentBefore: 'Din modstander:',
+    opponentAfter:
+      ', omkring {elo} Elo, altså cirka dit niveau. En træning er ikke en styrkeprøve: er modstanderen for stærk, dukker temaet aldrig op.',
+    whichTheme: 'Om hvilket tema',
+    pickForMe: 'Vælg for mig',
     beforeStarting: 'Før du begynder',
     commentEachMove: 'Kommentér hvert træk',
+    commentEachMoveHint:
+      'Efter hvert af dine træk de tre bedste muligheder med begrundelse og forslaget med en pil. Det går også fint uden.',
+    whatYouWatch: 'Hvad du holder øje med',
+    atTheEnd: 'Til sidst',
+    debriefPromise:
+      'Gennemgangen tæller stillingerne, hvor “{theme}” dukkede op, for dig og imod dig, og siger ved hvilke træk.',
+    start: 'Start træningen',
+    pickTheme: 'Vælg et tema',
   },
 
   coach: {
     opening: 'Åbning',
+    stop: 'Stop',
   },
 
   revoir: {
     nav: 'Mine fejl til genopfriskning',
     navHint: 'Dine egne fejl, tilbage på det rette tidspunkt',
+    metaTitle: 'Mine fejl til repetition',
+    metaDesc:
+      'Fejlene fra dine analyser vender tilbage med voksende mellemrum, til du spiller dem rigtigt.',
+    title: 'Mine fejl til repetition',
+    intro:
+      'Fejlene fra dine analyser kommer her. Finder du trækket, vender stillingen tilbage senere; ellers i morgen.',
+    dueToday: 'Til i dag: {n}',
+    box: 'Boks {n} af {max}',
+    findBetter: 'Find noget bedre end {coup}',
+    findBetterHint: 'Det spillede du i denne stilling. Der var bedre.',
+    dontKnow: 'Jeg kan ikke se det',
+    notThis: 'Ikke det.',
+    foundTitle: 'Fundet',
+    foundHint: 'Vender tilbage: {date}.',
+    missedTitle: 'Ikke denne gang',
+    missedHint: 'Vender tilbage i morgen.',
+    bestWas: 'Bedste træk:',
+    youPlayed: 'I dit parti:',
+    why: 'Hvorfor',
     next: 'Næste stilling',
+    finish: 'Afslut',
+    doneTitle: 'Repetitionen er færdig',
+    doneScore: 'Fundet i dag: {ok} af {n}.',
+    doneHint: 'De missede kommer igen i morgen, de andre senere.',
+    backToProgress: 'Tilbage til Bliv bedre',
+    nothingDue: 'Intet at repetere i dag',
+    nothingDueHint: 'Næste repetition: {date}.',
+    noAnalysis: 'Ingen analyse endnu',
+    noAnalysisHint:
+      'Analysér et af dine partier, mens du er logget ind: fejlene kommer her, til du spiller dem rigtigt.',
     analyse: 'Analysér et parti',
+    noMistake: 'Ingen fejl fundet',
+    noMistakeHint: 'Dine gemte analyser rummer ingen fejl fra dig, eller din farve var ukendt.',
+    catchingUp: 'Leder efter fejlene i dine analyser…',
+    loadFailed: 'Dine fejl kunne ikke hentes.',
+    needsAccount: 'At repetere fejl kræver en konto',
+    needsAccountHint:
+      'Dine fejl kommer fra dine gemte analyser, og repetitionen skal finde dig næste dag: vi skal vide, hvis de er.',
+    gateTitle: 'At repetere fejl kræver en konto',
+    gateWhy:
+      'Stillingerne kommer fra dine gemte analyser, og planen skal huske dig fra dag til dag.',
+    gain1: 'Dine fejl fra hvert parti, du analyserer',
+    gain2: 'Tilbage efter 1, 2, 4, 8 og så 16 dage, så længe du finder dem',
+    gain3: 'Forklaringen på hver fejl, når du har spillet stillingen',
   },
 
   rush: {
@@ -874,6 +951,35 @@ export const da: Traduction = {
     playAgain: 'Spil igen',
     changeMode: 'Skift tilstand',
     stopRun: 'Stop',
+  },
+
+  duel: {
+    title: 'Opgaveduel',
+    hint: 'De samme opgaver, tre minutter, højst tre fejl. Den, der løser flest, vinder.',
+    challenge: 'Udfordr',
+    challengeFriend: 'Udfordr en ven',
+    noFriends: 'Ingen at udfordre endnu',
+    noFriendsHint: 'Tilføj en ven, og kom så tilbage.',
+    addFriend: 'Tilføj en ven',
+    needsAccount: 'En duel kræver en konto',
+    from: '{pseudo} udfordrer dig til en opgaveduel',
+    detail: '{n} min · de samme opgaver',
+    waitingAnswer: 'Venter på svar fra {pseudo}…',
+    waitingPlayer: 'Venter på {pseudo}…',
+    waitingHint: 'Duellen starter, så snart I begge er her.',
+    declined: '{pseudo} takkede nej.',
+    gone: 'Denne duel findes ikke længere',
+    allDuels: 'Vælg en ven',
+    getReady: 'Klar?',
+    seriesOver: 'Du er færdig!',
+    waitingEnd: '{pseudo} spiller stadig.',
+    won: 'Du vandt!',
+    lost: 'Du tabte',
+    draw: 'Uafgjort',
+    fewerErrors: 'Fejlene afgjorde det.',
+    rematch: 'Revanche',
+    stop: 'Stop',
+    offline: 'Forbindelsen røg. Prøver igen…',
   },
 
   correspondence: {
@@ -915,7 +1021,27 @@ export const da: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Parti spillet her',
+    sourceChesscom: 'Importeret fra Chess.com',
+    sourceLichess: 'Importeret fra Lichess',
+    sourcePgn: 'Indsat PGN',
+    depth: 'dybde {n}',
+    accuracy: 'præcision: {n} %',
+    unshareAria: 'Stop deling af analysen {blancs} – {noirs}',
+    shareAria: 'Del analysen {blancs} – {noirs}',
+    title: 'Dine analyser',
+    unshare: 'Stop deling: linket holder op med at virke',
+    share: 'Del med et link, uden konto',
+    forget: 'Glem denne analyse',
+    forgetNamed: 'Glem analysen {blancs} – {noirs}',
+    removeFailed: 'Kunne ikke trækkes tilbage.',
+    linkRemoved: 'Link trukket tilbage',
+    linkRemovedHint: 'Analysen kan ikke længere åbnes via det link.',
+    shareFailed: 'Kunne ikke deles.',
     linkCopied: 'Link kopieret',
+    shareLink: 'Delingslink',
+    deleteFailed: 'Kunne ikke slettes.',
+    hint: 'Allerede beregnet: de åbner med det samme, motoren regner ikke igen.',
   },
 
   streak: {
@@ -1036,6 +1162,7 @@ export const da: Traduction = {
     eloAndPeak: 'Elo {elo} · højest {record}',
     statistics: 'Statistik',
     memberSinceDate: 'Medlem siden {date}',
+    deleteFailed: 'Kunne ikke slettes.',
     noSuchAccount: 'Ingen konto med navnet “{pseudo}”.',
     serviceDown: 'Profiltjenesten svarer ikke. Prøv igen om lidt.',
     seeLeaderboard: 'Se ranglisten',
@@ -1444,6 +1571,7 @@ export const da: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Afslut',
     carryOn: 'Fortsæt',
   },
 
@@ -1670,6 +1798,53 @@ export const da: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Genialt',
+      description: 'Et korrekt offer: du giver materiale, og stillingen betaler rigeligt tilbage.',
+    },
+    great: {
+      label: 'Stærkt træk',
+      description: 'Det eneste træk, der holdt: alt andet gav noget af fordelen væk.',
+    },
+    best: {
+      label: 'Bedste træk',
+      description: 'Motorens førstevalg.',
+    },
+    excellent: {
+      label: 'Fremragende',
+      description: 'Lige så godt som det bedste, med umærkelig forskel.',
+    },
+    good: {
+      label: 'Godt træk',
+      description: 'Et sundt træk, der næsten intet koster.',
+    },
+    book: {
+      label: 'Teoritræk',
+      description: 'Et træk fra åbningsteorien, spillet i meget lang tid.',
+    },
+    forced: {
+      label: 'Tvunget træk',
+      description: 'Det eneste lovlige træk: der var intet valg.',
+    },
+    inaccuracy: {
+      label: 'Unøjagtighed',
+      description: 'Spilbart, men ringere: noget af fordelen forsvinder.',
+    },
+    mistake: {
+      label: 'Fejl',
+      description: 'En klar fejl: vurderingen flytter sig mærkbart.',
+    },
+    blunder: {
+      label: 'Bommert',
+      description: 'Materiale tabt eller stillingen ødelagt i ét træk.',
+    },
+    miss: {
+      label: 'Forpasset gevinst',
+      description: 'En forpasset chance: gevinst eller mat var inden for rækkevidde.',
+    },
+  },
+
   niveaux: {
     debutant: 'Begynder',
     club: 'Klub',
@@ -1722,6 +1897,7 @@ export const da: Traduction = {
     settings: 'Indstillinger',
     puzzles: 'Skakopgaver',
     rush: 'Puzzle rush',
+    duel: 'Opgaveduel',
     stats: 'Statistik',
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mod computeren',

@@ -89,6 +89,7 @@ export const fi: Traduction = {
     glossaryHint: 'sanasto selitettynä',
     puzzlesHint: 'taktiikkaa tasollasi',
     puzzleRushHint: 'niin monta kuin ehdit, kelloa vastaan',
+    puzzleDuel: 'Tehtäväkaksintaistelu',
     dailyChallengeHint: 'sama asema kaikille',
     analyseGameHint: 'siirto siirrolta, perusteluineen',
     studiesHint: 'kommentoidut asemasi',
@@ -599,6 +600,7 @@ export const fi: Traduction = {
     keyMoments: 'Avainhetket',
     analyse: 'Aloita analyysi',
     analysing: 'Analysoidaan…',
+    bestMove: 'Paras siirto',
     yourMove: 'Sinun siirtosi',
   },
 
@@ -612,6 +614,17 @@ export const fi: Traduction = {
     whatYouCouldPlay: 'Mitä olisit voinut pelata',
     played: 'pelattu',
     mode: 'Kommenttitila',
+  },
+
+  quality: {
+    brilliant: 'Loistava',
+    great: 'Hieno siirto',
+    best: 'Paras siirto',
+    excellent: 'Erinomainen',
+    inaccuracy: 'Epätarkkuus',
+    mistake: 'Virhe',
+    blunder: 'Paha virhe',
+    miss: 'Menetetty voitto',
   },
 
   legend: {
@@ -832,20 +845,83 @@ export const fi: Traduction = {
   },
 
   session: {
+    badge: 'harjoitus',
+    opponentLevel: '{elo} Elo · taso {niveau}',
+    atThisTier: 'tällä portaalla: {n}',
     title: 'Harjoituspeli',
+    countOne: 'harjoituksia: {n}',
+    countMany: 'harjoituksia: {n}',
+    intro:
+      'Peli tietokonetta vastaan: tasoisesi vastustaja, etukäteen kerrottu teema ja lopuksi kooste siitä, missä teema näkyi.',
+    whichLevel: 'Millä tasolla',
+    opponentBefore: 'Vastustajasi:',
+    opponentAfter:
+      ', noin {elo} Elo, siis suunnilleen sinun tasosi. Harjoitus ei ole voimainkoetus: liian vahvaa vastaan teema ei koskaan tule esiin.',
+    whichTheme: 'Mistä teemasta',
+    pickForMe: 'Valitse puolestani',
     beforeStarting: 'Ennen kuin aloitat',
     commentEachMove: 'Kommentoi jokainen siirto',
+    commentEachMoveHint:
+      'Jokaisen siirtosi jälkeen kolme parasta vaihtoehtoa perusteluineen ja ehdotus nuolella. Ilmankin pelaa hyvin.',
+    whatYouWatch: 'Mitä tarkkailet',
+    atTheEnd: 'Lopuksi',
+    debriefPromise:
+      'Kooste laskee asemat, joissa ”{theme}” näkyi, sinun eduksesi ja sinua vastaan, ja kertoo siirrot.',
+    start: 'Aloita harjoitus',
+    pickTheme: 'Valitse teema',
   },
 
   coach: {
     opening: 'Avaus',
+    stop: 'Lopeta',
   },
 
   revoir: {
     nav: 'Kerrattavat virheeni',
     navHint: 'Omat virheesi, uudelleen oikealla hetkellä',
+    metaTitle: 'Kerrattavat virheeni',
+    metaDesc: 'Analyysiesi virheet palaavat yhä pidemmin välein, kunnes pelaat ne oikein.',
+    title: 'Kerrattavat virheeni',
+    intro:
+      'Analyysiesi virheet tulevat tänne. Jos löydät siirron, asema palaa myöhemmin, muuten huomenna.',
+    dueToday: 'Kerrattavaa tänään: {n}',
+    box: 'Lokero {n} / {max}',
+    findBetter: 'Löydä parempi kuin {coup}',
+    findBetterHint: 'Näin pelasit tässä asemassa. Parempaakin oli.',
+    dontKnow: 'En näe sitä',
+    notThis: 'Ei tuo.',
+    foundTitle: 'Löytyi',
+    foundHint: 'Palaa: {date}.',
+    missedTitle: 'Ei tällä kertaa',
+    missedHint: 'Palaa huomenna.',
+    bestWas: 'Paras siirto:',
+    youPlayed: 'Pelissäsi:',
+    why: 'Miksi',
     next: 'Seuraava asema',
+    finish: 'Lopeta',
+    doneTitle: 'Kertaus valmis',
+    doneScore: 'Löydetty tänään: {ok} / {n}.',
+    doneHint: 'Väliin jääneet palaavat huomenna, muut myöhemmin.',
+    backToProgress: 'Takaisin edistymiseen',
+    nothingDue: 'Ei kerrattavaa tänään',
+    nothingDueHint: 'Seuraava kertaus: {date}.',
+    noAnalysis: 'Ei vielä analyyseja',
+    noAnalysisHint:
+      'Analysoi oma pelisi kirjautuneena: sen virheet tulevat tänne, kunnes pelaat ne oikein.',
     analyse: 'Analysoi peli',
+    noMistake: 'Virheitä ei löytynyt',
+    noMistakeHint: 'Tallennetuissa analyyseissasi ei ole omia virheitäsi, tai väriäsi ei tiedetty.',
+    catchingUp: 'Etsitään virheitä analyyseistasi…',
+    loadFailed: 'Virheitäsi ei voitu ladata.',
+    needsAccount: 'Virheiden kertaus vaatii tilin',
+    needsAccountHint:
+      'Virheet tulevat tallennetuista analyyseista, ja kertauksen on löydettävä sinut seuraavana päivänä: on tiedettävä, kenen ne ovat.',
+    gateTitle: 'Virheiden kertaus vaatii tilin',
+    gateWhy:
+      'Asemat tulevat tallennetuista analyyseistasi, ja aikataulun on muistettava sinut päivästä toiseen.',
+    gain1: 'Virheesi jokaisesta analysoimastasi pelistä',
+    gain2: 'Palaavat 1, 2, 4, 8 ja 16 päivän päästä niin kauan kuin löydät ne',
+    gain3: 'Selitys jokaiseen virheeseen, kun olet pelannut aseman',
   },
 
   rush: {
@@ -876,6 +952,35 @@ export const fi: Traduction = {
     playAgain: 'Pelaa uudelleen',
     changeMode: 'Vaihda tilaa',
     stopRun: 'Lopeta',
+  },
+
+  duel: {
+    title: 'Tehtäväkaksintaistelu',
+    hint: 'Samat tehtävät, kolme minuuttia, enintään kolme virhettä. Eniten ratkaissut voittaa.',
+    challenge: 'Haasta',
+    challengeFriend: 'Haasta ystävä',
+    noFriends: 'Ei vielä ketään haastettavaksi',
+    noFriendsHint: 'Lisää ystävä ja palaa sitten tänne.',
+    addFriend: 'Lisää ystävä',
+    needsAccount: 'Kaksintaistelu vaatii tilin',
+    from: '{pseudo} haastaa sinut kaksintaisteluun',
+    detail: '{n} min · samat tehtävät',
+    waitingAnswer: 'Odotetaan vastausta: {pseudo}…',
+    waitingPlayer: 'Odotetaan: {pseudo}…',
+    waitingHint: 'Kaksintaistelu alkaa, kun olette molemmat paikalla.',
+    declined: '{pseudo} kieltäytyi.',
+    gone: 'Tätä kaksintaistelua ei enää ole',
+    allDuels: 'Valitse ystävä',
+    getReady: 'Valmiina?',
+    seriesOver: 'Olet valmis!',
+    waitingEnd: '{pseudo} pelaa vielä.',
+    won: 'Voitit!',
+    lost: 'Hävisit',
+    draw: 'Tasapeli',
+    fewerErrors: 'Virheet ratkaisivat.',
+    rematch: 'Uusinta',
+    stop: 'Lopeta',
+    offline: 'Yhteys katkesi. Yritetään uudelleen…',
   },
 
   correspondence: {
@@ -917,7 +1022,27 @@ export const fi: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'Täällä pelattu peli',
+    sourceChesscom: 'Tuotu: Chess.com',
+    sourceLichess: 'Tuotu: Lichess',
+    sourcePgn: 'Liitetty PGN',
+    depth: 'syvyys {n}',
+    accuracy: 'tarkkuus: {n} %',
+    unshareAria: 'Lopeta analyysin {blancs} – {noirs} jakaminen',
+    shareAria: 'Jaa analyysi {blancs} – {noirs}',
+    title: 'Analyysisi',
+    unshare: 'Lopeta jakaminen: linkki lakkaa toimimasta',
+    share: 'Jaa linkillä, ilman tiliä',
+    forget: 'Unohda tämä analyysi',
+    forgetNamed: 'Unohda analyysi {blancs} – {noirs}',
+    removeFailed: 'Peruminen ei onnistunut.',
+    linkRemoved: 'Linkki peruttu',
+    linkRemovedHint: 'Analyysi ei enää aukea tällä linkillä.',
+    shareFailed: 'Jakaminen ei onnistunut.',
     linkCopied: 'Linkki kopioitu',
+    shareLink: 'Jakolinkki',
+    deleteFailed: 'Poistaminen ei onnistunut.',
+    hint: 'Valmiiksi laskettuja: ne aukeavat heti, moottori ei laske uudelleen.',
   },
 
   streak: {
@@ -1039,6 +1164,7 @@ export const fi: Traduction = {
     eloAndPeak: 'Elo {elo} · huippu {record}',
     statistics: 'Tilastot',
     memberSinceDate: 'Jäsen alkaen {date}',
+    deleteFailed: 'Poistaminen ei onnistunut.',
     noSuchAccount: 'Tiliä ”{pseudo}” ei ole.',
     serviceDown: 'Profiilipalvelu ei vastaa. Yritä hetken päästä.',
     seeLeaderboard: 'Katso tulostaulu',
@@ -1446,6 +1572,7 @@ export const fi: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'Lopeta',
     carryOn: 'Jatka',
   },
 
@@ -1671,6 +1798,53 @@ export const fi: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'Loistava',
+      description: 'Oikea uhraus: annat materiaalia, ja asema maksaa sen korkoineen takaisin.',
+    },
+    great: {
+      label: 'Hieno siirto',
+      description: 'Ainoa siirto, joka piti: muut luopuivat osasta etua.',
+    },
+    best: {
+      label: 'Paras siirto',
+      description: 'Moottorin ykkösvalinta.',
+    },
+    excellent: {
+      label: 'Erinomainen',
+      description: 'Yhtä hyvä kuin paras, ero on huomaamaton.',
+    },
+    good: {
+      label: 'Hyvä siirto',
+      description: 'Terve siirto, joka ei maksa juuri mitään.',
+    },
+    book: {
+      label: 'Kirjasiirto',
+      description: 'Avausteorian siirto, jota on pelattu hyvin kauan.',
+    },
+    forced: {
+      label: 'Pakkosiirto',
+      description: 'Ainoa laillinen siirto: valinnanvaraa ei ollut.',
+    },
+    inaccuracy: {
+      label: 'Epätarkkuus',
+      description: 'Pelattava mutta heikompi: osa edusta katoaa.',
+    },
+    mistake: {
+      label: 'Virhe',
+      description: 'Selvä virhe: arvio muuttuu tuntuvasti.',
+    },
+    blunder: {
+      label: 'Paha virhe',
+      description: 'Materiaalia menetetty tai asema pilattu yhdellä siirrolla.',
+    },
+    miss: {
+      label: 'Menetetty voitto',
+      description: 'Hukattu tilaisuus: voitto tai matti oli ulottuvilla.',
+    },
+  },
+
   niveaux: {
     debutant: 'Aloittelija',
     club: 'Kerho',
@@ -1723,6 +1897,7 @@ export const fi: Traduction = {
     settings: 'Asetukset',
     puzzles: 'Tehtävät',
     rush: 'Puzzle rush',
+    duel: 'Tehtäväkaksintaistelu',
     stats: 'Tilastot',
     tournaments: 'Turnaukset',
     computerTournament: 'Turnaus tietokonetta vastaan',

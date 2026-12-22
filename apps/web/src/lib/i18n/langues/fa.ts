@@ -89,6 +89,7 @@ export const fa: Traduction = {
     glossaryHint: 'واژه‌ها به زبان ساده',
     puzzlesHint: 'تاکتیک در سطح تو',
     puzzleRushHint: 'هرچه بیشتر، در برابر ساعت',
+    puzzleDuel: 'دوئل معما',
     dailyChallengeHint: 'یک وضعیت برای همه',
     analyseGameHint: 'حرکت به حرکت، با دلیل',
     studiesHint: 'وضعیت‌های یادداشت‌دار تو',
@@ -590,6 +591,7 @@ export const fa: Traduction = {
     keyMoments: 'لحظه‌های کلیدی',
     analyse: 'شروع تحلیل',
     analysing: 'در حال تحلیل…',
+    bestMove: 'بهترین حرکت',
     yourMove: 'حرکت تو',
   },
 
@@ -603,6 +605,17 @@ export const fa: Traduction = {
     whatYouCouldPlay: 'آنچه می‌توانستی بازی کنی',
     played: 'بازی‌شده',
     mode: 'حالت تفسیر',
+  },
+
+  quality: {
+    brilliant: 'درخشان',
+    great: 'حرکت بزرگ',
+    best: 'بهترین حرکت',
+    excellent: 'عالی',
+    inaccuracy: 'بی‌دقتی',
+    mistake: 'اشتباه',
+    blunder: 'اشتباه فاحش',
+    miss: 'برد ازدست‌رفته',
   },
 
   legend: {
@@ -821,20 +834,82 @@ export const fa: Traduction = {
   },
 
   session: {
+    badge: 'جلسه',
+    opponentLevel: '{elo} الو · سطح {niveau}',
+    atThisTier: 'در این پله: {n}',
     title: 'بازی تمرینی',
+    countOne: '{n} جلسه',
+    countMany: '{n} جلسه',
+    intro:
+      'یک بازی با رایانه: حریفی هم‌سطح تو، موضوعی که از پیش گفته می‌شود و مروری که می‌گوید کجا پیدا شد.',
+    whichLevel: 'در چه سطحی',
+    opponentBefore: 'حریف تو:',
+    opponentAfter:
+      '، حدود {elo} الو، یعنی نزدیک به سطح تو. جلسه آزمون زور نیست: با حریف بیش از اندازه قوی، موضوع هرگز پیدا نمی‌شود.',
+    whichTheme: 'با چه موضوعی',
+    pickForMe: 'به جای من برگزین',
     beforeStarting: 'پیش از آغاز',
     commentEachMove: 'توضیح هر حرکت',
+    commentEachMoveHint:
+      'پس از هر حرکت تو، سه گزینهٔ برتر با دلیلشان، و پیشنهاد با پیکان. بدون آن هم خوب بازی می‌شود.',
+    whatYouWatch: 'به چه توجه می‌کنی',
+    atTheEnd: 'در پایان',
+    debriefPromise:
+      'مرور می‌شمارد که «{theme}» در چند وضعیت به سود و به زیان تو پیدا شد و حرکت‌ها را می‌گوید.',
+    start: 'آغاز جلسه',
+    pickTheme: 'موضوعی برگزین',
   },
 
   coach: {
     opening: 'گشایش',
+    stop: 'توقف',
   },
 
   revoir: {
     nav: 'اشتباه‌های من برای مرور',
     navHint: 'اشتباه‌های خودت، دوباره در زمان مناسب',
+    metaTitle: 'خطاهای من برای مرور',
+    metaDesc: 'خطاهای تحلیل‌هایت با فاصله‌های هرچه بلندتر برمی‌گردند تا وقتی درست بازی‌شان کنی.',
+    title: 'خطاهای من برای مرور',
+    intro: 'خطاهای تحلیل‌هایت به اینجا می‌آیند. حرکت را بیابی وضعیت دیرتر برمی‌گردد، وگرنه فردا.',
+    dueToday: 'مرور امروز: {n}',
+    box: 'جعبهٔ {n} از {max}',
+    findBetter: 'بهتر از {coup} پیدا کن',
+    findBetterHint: 'در این وضعیت این را بازی کردی. بهتر هم بود.',
+    dontKnow: 'نمی‌بینمش',
+    notThis: 'این نیست.',
+    foundTitle: 'پیدا شد',
+    foundHint: 'بازگشت: {date}.',
+    missedTitle: 'این بار نشد',
+    missedHint: 'فردا برمی‌گردد.',
+    bestWas: 'بهترین حرکت:',
+    youPlayed: 'در بازی تو:',
+    why: 'چرا',
     next: 'وضعیت بعدی',
+    finish: 'پایان',
+    doneTitle: 'مرور تمام شد',
+    doneScore: 'پیداشدهٔ امروز: {ok} از {n}.',
+    doneHint: 'ازدست‌رفته‌ها فردا برمی‌گردند، بقیه دیرتر.',
+    backToProgress: 'بازگشت به پیشرفت',
+    nothingDue: 'امروز چیزی برای مرور نیست',
+    nothingDueHint: 'مرور بعدی: {date}.',
+    noAnalysis: 'هنوز تحلیلی نیست',
+    noAnalysisHint:
+      'وارد حساب شو و یکی از بازی‌هایت را تحلیل کن: خطاهایش به اینجا می‌آیند تا وقتی درست بازی‌شان کنی.',
     analyse: 'تحلیل یک بازی',
+    noMistake: 'خطایی پیدا نشد',
+    noMistakeHint: 'تحلیل‌های ذخیره‌شده‌ات خطایی از تو ندارند، یا رنگ تو روشن نبود.',
+    catchingUp: 'جستجوی خطاها در تحلیل‌هایت…',
+    loadFailed: 'خطاهایت بارگذاری نشدند.',
+    needsAccount: 'مرور خطاها به حساب نیاز دارد',
+    needsAccountHint:
+      'خطاها از تحلیل‌های ذخیره‌شده‌ات می‌آیند و مرور باید روز بعد تو را بیابد: باید دانست از آنِ که‌اند.',
+    gateTitle: 'مرور خطاها به حساب نیاز دارد',
+    gateWhy:
+      'وضعیت‌ها از تحلیل‌های ذخیره‌شده‌ات می‌آیند و برنامه باید روز به روز تو را به یاد داشته باشد.',
+    gain1: 'خطاهای تو از هر بازی که تحلیل می‌کنی',
+    gain2: 'تا وقتی پیدایشان کنی پس از ۱، ۲، ۴، ۸ و سپس ۱۶ روز برمی‌گردند',
+    gain3: 'توضیح هر خطا، پس از آنکه وضعیت را بازی کردی',
   },
 
   rush: {
@@ -865,6 +940,35 @@ export const fa: Traduction = {
     playAgain: 'بازی دوباره',
     changeMode: 'تغییر حالت',
     stopRun: 'توقف',
+  },
+
+  duel: {
+    title: 'دوئل معما',
+    hint: 'همان معماها، سه دقیقه، حداکثر سه خطا. هر که بیشتر حل کند برنده است.',
+    challenge: 'دعوت به دوئل',
+    challengeFriend: 'یک دوست را به دوئل بخوان',
+    noFriends: 'هنوز کسی برای دوئل نیست',
+    noFriendsHint: 'دوستی اضافه کن و سپس به اینجا برگرد.',
+    addFriend: 'افزودن دوست',
+    needsAccount: 'دوئل به حساب نیاز دارد',
+    from: '{pseudo} تو را به دوئل معما می‌خواند',
+    detail: '{n} دقیقه · همان معماها',
+    waitingAnswer: 'در انتظار پاسخ {pseudo}…',
+    waitingPlayer: 'در انتظار {pseudo}…',
+    waitingHint: 'همین که هر دو اینجا باشید دوئل آغاز می‌شود.',
+    declined: '{pseudo} نپذیرفت.',
+    gone: 'این دوئل دیگر نیست',
+    allDuels: 'دوستی برگزین',
+    getReady: 'آماده‌ای؟',
+    seriesOver: 'تمام کردی!',
+    waitingEnd: '{pseudo} هنوز بازی می‌کند.',
+    won: 'بردی!',
+    lost: 'باختی',
+    draw: 'مساوی',
+    fewerErrors: 'خطاها تعیین کردند.',
+    rematch: 'دوئل دوباره',
+    stop: 'توقف',
+    offline: 'ارتباط قطع شد. تلاش دوباره…',
   },
 
   correspondence: {
@@ -906,7 +1010,27 @@ export const fa: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'بازی انجام‌شده در اینجا',
+    sourceChesscom: 'واردشده از Chess.com',
+    sourceLichess: 'واردشده از Lichess',
+    sourcePgn: 'PGN چسبانده‌شده',
+    depth: 'عمق {n}',
+    accuracy: 'دقت: {n}٪',
+    unshareAria: 'پایان اشتراک تحلیل {blancs} – {noirs}',
+    shareAria: 'اشتراک تحلیل {blancs} – {noirs}',
+    title: 'تحلیل‌های تو',
+    unshare: 'پایان اشتراک: پیوند دیگر کار نخواهد کرد',
+    share: 'اشتراک با پیوند، بدون حساب',
+    forget: 'پاک کردن این تحلیل',
+    forgetNamed: 'پاک کردن تحلیل {blancs} – {noirs}',
+    removeFailed: 'پس گرفته نشد.',
+    linkRemoved: 'پیوند پس گرفته شد',
+    linkRemovedHint: 'تحلیل دیگر با این پیوند باز نمی‌شود.',
+    shareFailed: 'به اشتراک گذاشته نشد.',
     linkCopied: 'پیوند رونوشت شد',
+    shareLink: 'پیوند اشتراک',
+    deleteFailed: 'پاک نشد.',
+    hint: 'از پیش محاسبه شده‌اند: بی‌درنگ باز می‌شوند و موتور دوباره کار نمی‌کند.',
   },
 
   streak: {
@@ -1026,6 +1150,7 @@ export const fa: Traduction = {
     eloAndPeak: 'الو {elo} · بیشترین {record}',
     statistics: 'آمار',
     memberSinceDate: 'عضو از {date}',
+    deleteFailed: 'پاک نشد.',
     noSuchAccount: 'حسابی با نام «{pseudo}» نیست.',
     serviceDown: 'سرویس نمایه پاسخ نمی‌دهد. کمی بعد تلاش کن.',
     seeLeaderboard: 'دیدن جدول برترین‌ها',
@@ -1428,6 +1553,7 @@ export const fa: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'پایان',
     carryOn: 'ادامه',
   },
 
@@ -1652,6 +1778,53 @@ export const fa: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'درخشان',
+      description: 'قربانی درست: مهره می‌دهی و وضعیت چند برابر پس می‌دهد.',
+    },
+    great: {
+      label: 'حرکت بزرگ',
+      description: 'تنها حرکتی که نگه می‌داشت: بقیه بخشی از برتری را می‌دادند.',
+    },
+    best: {
+      label: 'بهترین حرکت',
+      description: 'انتخاب نخست موتور.',
+    },
+    excellent: {
+      label: 'عالی',
+      description: 'به خوبی بهترین، با تفاوتی نامحسوس.',
+    },
+    good: {
+      label: 'حرکت خوب',
+      description: 'حرکتی سالم که تقریباً هزینه‌ای ندارد.',
+    },
+    book: {
+      label: 'حرکت کتابی',
+      description: 'حرکتی از نظریهٔ گشایش که بسیار دیر زمانی است بازی می‌شود.',
+    },
+    forced: {
+      label: 'حرکت اجباری',
+      description: 'تنها حرکت مجاز: چاره‌ای نبود.',
+    },
+    inaccuracy: {
+      label: 'بی‌دقتی',
+      description: 'بازی‌شدنی اما ضعیف‌تر: بخشی از برتری می‌رود.',
+    },
+    mistake: {
+      label: 'اشتباه',
+      description: 'اشتباهی روشن: ارزیابی آشکارا تغییر می‌کند.',
+    },
+    blunder: {
+      label: 'اشتباه فاحش',
+      description: 'مهره‌ای ازدست‌رفته یا وضعیتی که با یک حرکت خراب شد.',
+    },
+    miss: {
+      label: 'برد ازدست‌رفته',
+      description: 'فرصتی ازدست‌رفته: برد یا مات در دسترس بود.',
+    },
+  },
+
   niveaux: {
     debutant: 'مبتدی',
     club: 'باشگاه',
@@ -1704,6 +1877,7 @@ export const fa: Traduction = {
     settings: 'تنظیمات',
     puzzles: 'معماها',
     rush: 'Puzzle rush',
+    duel: 'دوئل معما',
     stats: 'آمار',
     tournaments: 'مسابقات',
     computerTournament: 'مسابقات با رایانه',

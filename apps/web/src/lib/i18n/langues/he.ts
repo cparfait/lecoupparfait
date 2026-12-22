@@ -89,6 +89,7 @@ export const he: Traduction = {
     glossaryHint: 'המונחים, מוסברים',
     puzzlesHint: 'טקטיקה ברמה שלך',
     puzzleRushHint: 'כמה שיותר, נגד השעון',
+    puzzleDuel: 'דו־קרב חידות',
     dailyChallengeHint: 'אותה עמדה לכולם',
     analyseGameHint: 'מסע אחר מסע, עם הסיבות',
     studiesHint: 'העמדות המוערות שלך',
@@ -583,6 +584,7 @@ export const he: Traduction = {
     keyMoments: 'רגעי מפתח',
     analyse: 'התחלת ניתוח',
     analysing: 'מנתח…',
+    bestMove: 'המסע הטוב ביותר',
     yourMove: 'המסע שלך',
   },
 
@@ -596,6 +598,17 @@ export const he: Traduction = {
     whatYouCouldPlay: 'מה היה אפשר לשחק',
     played: 'שוחק',
     mode: 'מצב פרשנות',
+  },
+
+  quality: {
+    brilliant: 'מבריק',
+    great: 'מסע גדול',
+    best: 'המסע הטוב ביותר',
+    excellent: 'מצוין',
+    inaccuracy: 'אי־דיוק',
+    mistake: 'טעות',
+    blunder: 'טעות גסה',
+    miss: 'ניצחון שהוחמץ',
   },
 
   legend: {
@@ -809,20 +822,78 @@ export const he: Traduction = {
   },
 
   session: {
+    badge: 'אימון',
+    opponentLevel: '{elo} אלו · רמה {niveau}',
+    atThisTier: 'במדרגה הזאת: {n}',
     title: 'משחק אימון',
+    countOne: 'אימונים: {n}',
+    countMany: 'אימונים: {n}',
+    intro: 'משחק נגד המחשב: יריב ברמה שלך, נושא שמוכרז מראש וסיכום שאומר איפה הוא הופיע.',
+    whichLevel: 'באיזו רמה',
+    opponentBefore: 'היריב שלך:',
+    opponentAfter:
+      ', בערך {elo} אלו, כלומר קרוב לרמה שלך. אימון אינו מבחן כוח: מול יריב חזק מדי הנושא אף פעם לא מופיע.',
+    whichTheme: 'באיזה נושא',
+    pickForMe: 'בחירה בשבילי',
     beforeStarting: 'לפני שמתחילים',
     commentEachMove: 'פרשנות לכל מסע',
+    commentEachMoveHint:
+      'אחרי כל מסע שלך, שלוש האפשרויות הטובות עם הסיבה, וההצעה מסומנת בחץ. אפשר ליהנות גם בלי זה.',
+    whatYouWatch: 'למה לשים לב',
+    atTheEnd: 'בסוף',
+    debriefPromise: 'הסיכום יספור את העמדות שבהן הופיע "{theme}", לטובתך ונגדך, ויגיד באילו מסעים.',
+    start: 'תחילת האימון',
+    pickTheme: 'בחירת נושא',
   },
 
   coach: {
     opening: 'פתיחה',
+    stop: 'עצירה',
   },
 
   revoir: {
     nav: 'הטעויות שלי לחזרה',
     navHint: 'הטעויות שלך, שוב ברגע הנכון',
+    metaTitle: 'הטעויות שלי לחזרה',
+    metaDesc: 'הטעויות מהניתוחים שלך חוזרות במרווחים הולכים וגדלים, עד שהמסע הנכון יימצא.',
+    title: 'הטעויות שלי לחזרה',
+    intro: 'הטעויות מהניתוחים שלך חוזרות לכאן. מסע שנמצא מחזיר את העמדה בהמשך; אחרת מחר.',
+    dueToday: 'לחזרה היום: {n}',
+    box: 'תיבה {n} מתוך {max}',
+    findBetter: 'למצוא טוב יותר מ־{coup}',
+    findBetterHint: 'זה המסע ששיחקת בעמדה הזאת. היה טוב יותר.',
+    dontKnow: 'אני לא רואה',
+    notThis: 'לא זה.',
+    foundTitle: 'נמצא',
+    foundHint: 'יחזור: {date}.',
+    missedTitle: 'לא הפעם',
+    missedHint: 'יחזור מחר.',
+    bestWas: 'המסע הטוב ביותר:',
+    youPlayed: 'במשחק שלך:',
+    why: 'למה',
     next: 'לעמדה הבאה',
+    finish: 'סיום',
+    doneTitle: 'החזרה הסתיימה',
+    doneScore: 'נמצאו היום: {ok} מתוך {n}.',
+    doneHint: 'מה שהוחמץ חוזר מחר, השאר בהמשך.',
+    backToProgress: 'חזרה להתקדמות',
+    nothingDue: 'אין מה לחזור היום',
+    nothingDueHint: 'החזרה הבאה: {date}.',
+    noAnalysis: 'עוד אין ניתוחים',
+    noAnalysisHint: 'אחרי התחברות מנתחים משחק שלך: הטעויות שלו יגיעו לכאן, עד שהמסע הנכון יימצא.',
     analyse: 'ניתוח משחק',
+    noMistake: 'לא נמצאו טעויות',
+    noMistakeHint: 'בניתוחים השמורים שלך אין טעויות שלך, או שהצבע שלך לא היה ידוע.',
+    catchingUp: 'חיפוש הטעויות בניתוחים שלך…',
+    loadFailed: 'לא ניתן לטעון את הטעויות שלך.',
+    needsAccount: 'לחזרה על טעויות צריך חשבון',
+    needsAccountHint:
+      'הטעויות באות מהניתוחים השמורים שלך, והחזרה צריכה למצוא אותך למחרת: צריך לדעת של מי הן.',
+    gateTitle: 'לחזרה על טעויות צריך חשבון',
+    gateWhy: 'העמדות באות מהניתוחים השמורים שלך, ולוח הזמנים צריך לזכור אותך מיום ליום.',
+    gain1: 'הטעויות שלך מכל משחק שמנתחים',
+    gain2: 'חוזרות אחרי 1, 2, 4, 8 ואז 16 ימים כל עוד הן נפתרות',
+    gain3: 'הסבר לכל טעות אחרי שמשחקים את העמדה',
   },
 
   rush: {
@@ -852,6 +923,35 @@ export const he: Traduction = {
     playAgain: 'לשחק שוב',
     changeMode: 'החלפת מצב',
     stopRun: 'עצירה',
+  },
+
+  duel: {
+    title: 'דו־קרב חידות',
+    hint: 'אותן חידות, שלוש דקות, שלוש טעויות לכל היותר. מי שפותר יותר מנצח.',
+    challenge: 'אתגר',
+    challengeFriend: 'אתגר לחבר',
+    noFriends: 'עוד אין את מי לאתגר',
+    noFriendsHint: 'כדאי להוסיף חבר ואז לחזור לכאן.',
+    addFriend: 'הוספת חבר',
+    needsAccount: 'לדו־קרב צריך חשבון',
+    from: 'אתגר מאת {pseudo}: דו־קרב חידות',
+    detail: '{n} דק׳ · אותן חידות',
+    waitingAnswer: 'בהמתנה לתשובה של {pseudo}…',
+    waitingPlayer: 'בהמתנה ל־{pseudo}…',
+    waitingHint: 'הדו־קרב מתחיל ברגע ששניכם כאן.',
+    declined: 'האתגר נדחה: {pseudo}.',
+    gone: 'הדו־קרב הזה כבר לא קיים',
+    allDuels: 'בחירת חבר',
+    getReady: 'מתחילים?',
+    seriesOver: 'סיימת!',
+    waitingEnd: '{pseudo} עוד באמצע.',
+    won: 'ניצחת!',
+    lost: 'הפסדת',
+    draw: 'תיקו',
+    fewerErrors: 'הטעויות הכריעו.',
+    rematch: 'קרב חוזר',
+    stop: 'עצירה',
+    offline: 'החיבור אבד. ניסיון נוסף…',
   },
 
   correspondence: {
@@ -893,7 +993,27 @@ export const he: Traduction = {
   },
 
   savedAnalyses: {
+    sourceLocal: 'משחק ששוחק כאן',
+    sourceChesscom: 'יובא מ־Chess.com',
+    sourceLichess: 'יובא מ־Lichess',
+    sourcePgn: 'PGN שהודבק',
+    depth: 'עומק {n}',
+    accuracy: 'דיוק: {n}%',
+    unshareAria: 'הפסקת השיתוף של הניתוח {blancs} – {noirs}',
+    shareAria: 'שיתוף הניתוח {blancs} – {noirs}',
+    title: 'הניתוחים שלך',
+    unshare: 'הפסקת השיתוף: הקישור יפסיק לעבוד',
+    share: 'שיתוף בקישור, בלי חשבון',
+    forget: 'מחיקת הניתוח הזה',
+    forgetNamed: 'מחיקת הניתוח {blancs} – {noirs}',
+    removeFailed: 'לא ניתן לבטל.',
+    linkRemoved: 'הקישור בוטל',
+    linkRemovedHint: 'כבר אי אפשר לפתוח את הניתוח בקישור הזה.',
+    shareFailed: 'לא ניתן לשתף.',
     linkCopied: 'הקישור הועתק',
+    shareLink: 'קישור לשיתוף',
+    deleteFailed: 'לא ניתן למחוק.',
+    hint: 'כבר חושבו: נפתחים מיד, והמנוע לא עובד שוב.',
   },
 
   streak: {
@@ -1010,6 +1130,7 @@ export const he: Traduction = {
     eloAndPeak: 'אלו {elo} · שיא {record}',
     statistics: 'סטטיסטיקה',
     memberSinceDate: 'חברות מאז {date}',
+    deleteFailed: 'לא ניתן למחוק.',
     noSuchAccount: 'אין חשבון בשם "{pseudo}".',
     serviceDown: 'שירות הפרופילים לא עונה. כדאי לנסות עוד רגע.',
     seeLeaderboard: 'לטבלת הדירוג',
@@ -1406,6 +1527,7 @@ export const he: Traduction = {
   },
 
   lessonExtra: {
+    finish: 'סיום',
     carryOn: 'המשך',
   },
 
@@ -1628,6 +1750,53 @@ export const he: Traduction = {
     },
   },
 
+  qualites: {
+    brilliant: {
+      label: 'מבריק',
+      description: 'הקרבה נכונה: נותנים חומר, והעמדה מחזירה אותו בריבית.',
+    },
+    great: {
+      label: 'מסע גדול',
+      description: 'המסע היחיד שהחזיק: כל האחרים ויתרו על חלק מהיתרון.',
+    },
+    best: {
+      label: 'המסע הטוב ביותר',
+      description: 'הבחירה הראשונה של המנוע.',
+    },
+    excellent: {
+      label: 'מצוין',
+      description: 'טוב כמו הטוב ביותר, בהפרש שלא מורגש.',
+    },
+    good: {
+      label: 'מסע טוב',
+      description: 'מסע בריא שכמעט לא עולה דבר.',
+    },
+    book: {
+      label: 'מסע תאוריה',
+      description: 'מסע מתאוריית הפתיחות, שמשוחק כבר זמן רב מאוד.',
+    },
+    forced: {
+      label: 'מסע כפוי',
+      description: 'המסע החוקי היחיד: לא הייתה ברירה.',
+    },
+    inaccuracy: {
+      label: 'אי־דיוק',
+      description: 'אפשרי אבל חלש יותר: חלק מהיתרון הולך.',
+    },
+    mistake: {
+      label: 'טעות',
+      description: 'טעות ברורה: ההערכה משתנה באופן ניכר.',
+    },
+    blunder: {
+      label: 'טעות גסה',
+      description: 'חומר שאבד או עמדה שנהרסה במסע אחד.',
+    },
+    miss: {
+      label: 'ניצחון שהוחמץ',
+      description: 'הזדמנות שהוחמצה: ניצחון או מט היו בהישג יד.',
+    },
+  },
+
   niveaux: {
     debutant: 'מתחילים',
     club: 'מועדון',
@@ -1680,6 +1849,7 @@ export const he: Traduction = {
     settings: 'הגדרות',
     puzzles: 'חידות',
     rush: 'Puzzle rush',
+    duel: 'דו־קרב חידות',
     stats: 'סטטיסטיקה',
     tournaments: 'טורנירים',
     computerTournament: 'טורניר נגד המחשב',
