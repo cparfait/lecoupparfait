@@ -309,8 +309,7 @@ chaque fusion, typecheck, tests, prettier et eslint passent.
 
 ### Ouvert
 
-- **L3** : les coups du bot ne sont pas vérifiés côté serveur ; limite
-  structurelle.
+- **L3** : traité en décembre, voir la fin de ce document.
 - **L8, L12** : dette (dictionnaires chargés à la demande, `useFetchJson`).
 - **À revoir sur un vrai écran** après le découpage de l'écran contre
   l'ordinateur : chute du drapeau, indice et annulation (partie « non
@@ -377,3 +376,15 @@ appliquer au déploiement. La carrière en profite : ses douze chapitres
 montent désormais strictement de 100 à 1850, et le chapitre 12 ne garde plus
 la force du 11 — la décision du 24 septembre sur ce point est dépassée.
 `check-elo` vérifie que les textes annoncent le bon nombre de niveaux.
+
+### Coups de l'ordinateur relus par le serveur — 22 décembre
+
+**L3 réduit, pas supprimé.** Avant de classer une victoire ou une nulle, la
+route `parties/terminee` fait relire les coups du bot par Stockfish
+(`/partie/verifier` du serveur d'analyse). Si leur perte moyenne dépasse ce que
+ce niveau a montré dans 873 parties mesurées, la partie s'archive sans compter.
+Seuils et mesures : `packages/core/src/plausibilite.ts`.
+
+Ce qui passe encore : un bot crédible qui ne fait qu'une grosse gaffe, un bot
+qui perd à petit feu, et un joueur qui se fait souffler ses coups par un moteur.
+Le fermer demanderait que le serveur joue lui-même les coups du bot.

@@ -58,6 +58,7 @@ import {
 } from '@coupparfait/core'
 import { FileSaturee, getPool, disposePool } from './engine/pool.ts'
 import { analyseGamePositions, analysePosition } from './engine/analysis.ts'
+import { adversaireVraisemblable, NOEUDS_PAR_POSITION } from './engine/verification.ts'
 import { isTablebaseEnabled } from './engine/tablebase.ts'
 import { isPiperAvailable, listPiperVoices, synthesise } from './tts/piper.ts'
 import { GameRoom, empreinte } from './realtime/gameRoom.ts'
@@ -102,6 +103,8 @@ const ENGINE_UNAVAILABLE = 'Moteur d’analyse indisponible sur le serveur.'
 const rythmes = {
   '/analyse': creerLimiteur(60_000, 30),
   '/analyse/partie': creerLimiteur(60_000, 3),
+  // Compté par compte et non par adresse : voir la route.
+  '/partie/verifier': creerLimiteur(60_000, 3),
   '/voix': creerLimiteur(60_000, 60),
   '/maia': creerLimiteur(60_000, 60),
   // Les routes des salons ne coûtent presque rien, mais elles parcourent tous
@@ -581,6 +584,52 @@ const httpServer = createServer(async (request, response) => {
       return
     }
 
+    // ── Les coups de l'ordinateur sont-ils les siens ? ─────────────────────
+    //
+    // Appelée par l'application Next avant de classer une partie, jamais par
+    // le navigateur. Le jeton est exigé et le rythme se compte **par compte** :
+    // par adresse, il suffirait d'épuiser le quota à la main pour que la
+    // vérification suivante soit refusée, et un collège derrière une seule
+    // adresse le ferait sans le vouloir.
+    if (url.pathname === '/partie/verifier' && request.method === 'POST') {
+      const body = await readJson<{
+        moves?: string[]
+        botColor?: string
+        level?: number
+        token?: string
+      }>(request)
+      const identity = await verifySessionToken(body.token)
+      if (!identity) return json(response, 401, { error: 'Connexion requise.' })
+      if (trop('/partie/verifier', identity.userId, response)) return
+
+      if (
+        !Array.isArray(body.moves) ||
+        body.moves.length === 0 ||
+        body.moves.length > 400 ||
+        typeof body.level !== 'number'
+      ) {
+        return json(response, 400, { error: 'Partie illisible.' })
+      }
+      if (!pool.usable) return json(response, 503, { error: ENGINE_UNAVAILABLE })
+
+      const vraisemblable = await adversaireVraisemblable(
+        {
+          moves: body.moves.map(String),
+          botColor: body.botColor === 'b' ? 'b' : 'w',
+          level: body.level,
+        },
+        {
+          // Directement à la réserve : ces évaluations rapides n'ont rien à
+          // faire dans le cache, où l'analyse les prendrait pour les siennes.
+          evaluer: async (fen) =>
+            (await pool.analyse({ fen, nodes: NOEUDS_PAR_POSITION }, 'interactive')).lines[0]
+              ?.score ?? null,
+          maia: maiaAvailable() ? (fen, elo) => maiaMove(fen, nearestRating(elo)) : undefined,
+        },
+      )
+      return json(response, 200, { vraisemblable })
+    }
+
     // ── Voix neuronale ─────────────────────────────────────────────────────
     // Optionnelle : sans Piper installé, la liste est vide et l'application
     // retombe sur la synthèse du navigateur sans rien signaler à l'utilisateur.
@@ -645,7 +694,7 @@ const httpServer = createServer(async (request, response) => {
     // réessayer. Voir `FileSaturee`.
     if (error instanceof FileSaturee) {
       response.setHeader('Retry-After', '5')
-      return json(response, 429, { error: error.message })
+      return json(response, 429, { error: error.message, saturee: true })
     }
     console.error('[http]', error)
     return json(response, 500, {

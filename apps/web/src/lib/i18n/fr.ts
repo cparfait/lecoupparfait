@@ -340,6 +340,8 @@ export const fr = {
     unratedTooFast: 'elle s’est déroulée trop vite pour avoir été jouée.',
     unratedTooShort: 'elle fait moins de dix demi-coups.',
     unratedTooSoon: 'une seule partie classée par minute.',
+    unratedOpponentMoves:
+      'les coups de l’ordinateur ne ressemblent pas à ceux de ce niveau. La partie reste dans ton historique.',
     unratedUnavailable:
       'le classement était indisponible. La partie est archivée, elle ne compte pas.',
     unratedUnknown: 'le serveur ne l’a pas comptée.',

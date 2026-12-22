@@ -27,6 +27,8 @@ export function motifDeRefus(t: ReturnType<typeof useT>, code: string): string {
       return t('computer.unratedTooShort')
     case 'trop-frequente':
       return t('computer.unratedTooSoon')
+    case 'adversaire-invraisemblable':
+      return t('computer.unratedOpponentMoves')
     case 'classement-indisponible':
       return t('computer.unratedUnavailable')
     default:
