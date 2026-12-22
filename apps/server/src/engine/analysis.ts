@@ -36,7 +36,8 @@ export interface AnalyseOptions {
 
 /** Analyse une position en passant par le cache et les tables de finales. */
 export async function analysePosition(options: AnalyseOptions): Promise<PositionAnalysis> {
-  const { fen, multiPv = 1, priority = 'interactive', fresh = false, signal, client } = options
+  const { fen, priority = 'interactive', fresh = false, signal, client } = options
+  const multiPv = Math.min(12, options.multiPv ?? 1)
   // Vingt-quatre demi-coups par défaut. Le moteur natif les atteint en une
   // fraction de seconde par position, et c'est à partir de là qu'il départage
   // deux bons coups plutôt que de se contenter de repérer les fautes.

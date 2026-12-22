@@ -470,6 +470,7 @@ comptent :
 | `NEXT_PUBLIC_SERVER_URL`                 | adresse publique du serveur temps réel                |
 | `STOCKFISH_PATH`                         | chemin du binaire Stockfish                           |
 | `ENGINE_POOL_SIZE` / `ENGINE_THREADS`    | processus moteur et fils par processus                |
+| `BOT_POOL_SIZE`                          | processus qui jouent l'ordinateur en partie classée   |
 | `ENGINE_MAX_DEPTH`                       | profondeur maximale autorisée (protège le processeur) |
 | `PUZZLE_IMPORT_LIMIT`                    | nombre de puzzles à importer (`0` = tous)             |
 | `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` | notifications — sans elles, le réglage n'apparaît pas |
