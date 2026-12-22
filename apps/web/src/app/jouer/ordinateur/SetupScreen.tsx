@@ -464,7 +464,9 @@ export function SetupScreen({
           </Etape>
         </div>
 
-        <div className="lg:col-span-5">
+        {/* Empilée sous `lg`, la deuxième colonne garde l'écart d'un pas à
+            l'autre : son titre collait au lien de la première. */}
+        <div className="max-lg:mt-7 max-lg:border-t max-lg:border-line/60 max-lg:pt-6 lg:col-span-5">
           {/* ── 2. Les conditions ──────────────────────────────────────────── */}
           <Etape numero={2} titre={t('computer.step2')}>
             <div className="flex flex-wrap gap-x-10 gap-y-5">
