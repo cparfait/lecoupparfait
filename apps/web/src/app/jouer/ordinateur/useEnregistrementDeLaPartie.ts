@@ -93,6 +93,7 @@ export function useArchivageDeFin({
   duel,
   tournoi,
   classee,
+  partieClassee,
   aideUtilisee,
   aideRef,
   playerColor,
@@ -106,7 +107,10 @@ export function useArchivageDeFin({
   state: Pick<GameState, 'moves' | 'result' | 'status'>
   duel: Chapitre | null
   tournoi: boolean
+  /** Demandée classée, et encore tenue par le serveur. */
   classee: boolean
+  /** L'identifiant de la partie classée. */
+  partieClassee: string | undefined
   aideUtilisee: AideDuMoteur | null
   aideRef: RefObject<AideDuMoteur | null>
   playerColor: Color
@@ -167,6 +171,7 @@ export function useArchivageDeFin({
         perdre à l'adversaire.
       */
       classee: classee && aideUtilisee === null,
+      partie: partieClassee,
       // Pour la coche « déjà battu » de l'échelle : une victoire aidée ne
       // la donne pas. Voir `/api/progression`.
       aidee: aideUtilisee !== null,

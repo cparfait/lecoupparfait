@@ -151,12 +151,12 @@ Autant le dire ici plutôt que de le laisser découvrir.
 
 ### Prérequis
 
-|                   | Version      | Pour quoi faire                                                                |
-| ----------------- | ------------ | ------------------------------------------------------------------------------ |
-| **Node.js**       | 22.3 ou plus | l'application ; le serveur exécute du TypeScript directement, sans compilation |
-| **Docker**        | récent       | PostgreSQL. Une base installée à la main convient aussi                        |
-| **Git**           | —            | récupérer le dépôt                                                             |
-| **Espace disque** | ~1,5 Go      | dont 1 Go de dépendances npm et 330 Mo de jeux de données                      |
+|                   | Version    | Pour quoi faire                                                                |
+| ----------------- | ---------- | ------------------------------------------------------------------------------ |
+| **Node.js**       | 24 ou plus | l'application ; le serveur exécute du TypeScript directement, sans compilation |
+| **Docker**        | récent     | PostgreSQL. Une base installée à la main convient aussi                        |
+| **Git**           | —          | récupérer le dépôt                                                             |
+| **Espace disque** | ~1,5 Go    | dont 1 Go de dépendances npm et 330 Mo de jeux de données                      |
 
 Aucune clé d'API, aucun compte à créer nulle part : tout ce que l'application
 utilise est libre et se télécharge sans identification. L'assistant IA est la
@@ -470,6 +470,7 @@ comptent :
 | `NEXT_PUBLIC_SERVER_URL`                 | adresse publique du serveur temps réel                |
 | `STOCKFISH_PATH`                         | chemin du binaire Stockfish                           |
 | `ENGINE_POOL_SIZE` / `ENGINE_THREADS`    | processus moteur et fils par processus                |
+| `BOT_POOL_SIZE`                          | processus qui jouent l'ordinateur en partie classée   |
 | `ENGINE_MAX_DEPTH`                       | profondeur maximale autorisée (protège le processeur) |
 | `PUZZLE_IMPORT_LIMIT`                    | nombre de puzzles à importer (`0` = tous)             |
 | `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` | notifications — sans elles, le réglage n'apparaît pas |

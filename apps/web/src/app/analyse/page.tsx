@@ -68,6 +68,7 @@ import {
 import { useOpeningBook } from '@/lib/game/useOpeningBook.ts'
 import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { messageMoteur } from '@/lib/engine/client.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { positionEnPng, telecharger } from '@/lib/board/imagePosition.ts'
@@ -571,6 +572,8 @@ function ImportScreen({
             </label>
             <textarea
               id="pgn"
+              // Une partie s'écrit de gauche à droite, même en arabe.
+              dir="ltr"
               value={input}
               onChange={(event) => setInput(event.target.value)}
               rows={8}
@@ -719,7 +722,7 @@ function ImportScreen({
                     : t('analysis.phaseWriting')}
                 </span>
                 <span className="tabular-nums">
-                  {progress.done} / {progress.total}
+                  {deGaucheADroite(`${progress.done} / ${progress.total}`)}
                 </span>
               </div>
               <div className="h-1.5 overflow-hidden rounded-full bg-surface-strong">

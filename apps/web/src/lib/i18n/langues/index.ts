@@ -39,6 +39,27 @@ import { zh } from './zh.ts'
 import { ja } from './ja.ts'
 import { hi } from './hi.ts'
 import { ar } from './ar.ts'
+import { ca } from './ca.ts'
+import { da } from './da.ts'
+import { nb } from './nb.ts'
+import { is } from './is.ts'
+import { sk } from './sk.ts'
+import { sr } from './sr.ts'
+import { hr } from './hr.ts'
+import { sl } from './sl.ts'
+import { bg } from './bg.ts'
+import { fi } from './fi.ts'
+import { et } from './et.ts'
+import { lv } from './lv.ts'
+import { lt } from './lt.ts'
+import { hy } from './hy.ts'
+import { az } from './az.ts'
+import { ka } from './ka.ts'
+import { ko } from './ko.ts'
+import { vi } from './vi.ts'
+import { id } from './id.ts'
+import { fa } from './fa.ts'
+import { he } from './he.ts'
 
 /**
  * Les langues traduites à ce jour.
@@ -67,4 +88,25 @@ export const TRADUCTIONS: Record<string, Traduction> = {
   ja,
   hi,
   ar,
+  ca,
+  da,
+  nb,
+  is,
+  sk,
+  sr,
+  hr,
+  sl,
+  bg,
+  fi,
+  et,
+  lv,
+  lt,
+  hy,
+  az,
+  ka,
+  ko,
+  vi,
+  id,
+  fa,
+  he,
 }

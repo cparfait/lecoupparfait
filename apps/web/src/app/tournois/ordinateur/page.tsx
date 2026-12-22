@@ -27,7 +27,6 @@ import {
   BOT_LEVELS,
   BOT_PERSONALITIES,
   HUMAIN,
-  SPEED_LABELS,
   TIME_CONTROLS,
   botLevel,
   classement,
@@ -50,8 +49,8 @@ import {
   oublierTournoi,
   reprendreResultat,
 } from '@/lib/game/tournoiSolo.ts'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
-import { usePreferences } from '@/lib/store/preferences.ts'
+import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 export default function TournoiOrdinateurPage() {
@@ -116,7 +115,6 @@ export default function TournoiOrdinateurPage() {
 
 function Composition({ onLancer }: { onLancer: (tournoi: TournoiSolo) => void }) {
   const t = useT()
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
   const [adversaires, setAdversaires] = useState(5)
   const [niveau, setNiveau] = useState(6)
   const [aleatoire, setAleatoire] = useState(true)
@@ -257,9 +255,9 @@ function Composition({ onLancer }: { onLancer: (tournoi: TournoiSolo) => void })
               )}
             >
               <span className="block text-[12px] font-normal leading-tight text-faint">
-                {SPEED_LABELS[tc.category][contenu]}
+                {t(`common.${tc.category}`)}
               </span>
-              <span className="mt-0.5 block text-sm">{tc.label}</span>
+              <span className="mt-0.5 block text-sm">{deGaucheADroite(tc.label)}</span>
             </button>
           ))}
         </div>
