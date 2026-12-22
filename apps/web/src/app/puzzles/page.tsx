@@ -778,7 +778,10 @@ export default function PuzzlesPage() {
             — une position unique, partagée, qui compte pour la série — d'une
             séance d'entraînement libre. C'est ce qui rendait « Puzzle suivant »
             crédible là où il n'y a pas de suivant. */}
-          <h1 className="font-display text-2xl font-bold tracking-tight">
+          {/* Sur téléphone, le titre et le haut-parleur tiennent la première
+              rangée, les pastilles la seconde : le bouton se retrouvait seul
+              sur sa ligne, à gauche. */}
+          <h1 className="font-display text-2xl font-bold tracking-tight max-sm:-order-2 max-sm:basis-[calc(100%-3.5rem)]">
             {t(modeDefi ? 'puzzles.dailyPuzzle' : 'puzzles.title')}
           </h1>
           {modeDefi ? (
@@ -827,7 +830,9 @@ export default function PuzzlesPage() {
               lui-même dans cet emplacement, plein écran compris. Masqué sous
               `sm`, où le plateau n'a de toute façon pas de rangée. */}
           <div ref={setEmplacementBascule} className="ml-auto hidden sm:block" />
-          <VoiceQuickToggle />
+          <div className="max-sm:-order-1 max-sm:ms-auto">
+            <VoiceQuickToggle />
+          </div>
         </div>
 
         {/* ── Les thèmes, sur une seule rangée ─────────────────────────────
