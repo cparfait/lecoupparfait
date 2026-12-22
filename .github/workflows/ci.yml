@@ -7,8 +7,8 @@
 # service PostgreSQL ajouterait une minute de démarrage à chaque exécution pour
 # ne rien couvrir de plus.
 #
-# Node 22 est le plancher : les tests des routes web ont besoin de
-# `mock.module` (`--experimental-test-module-mocks`, Node 22.3 et après).
+# Node 24, la même version que les images Docker : un contrôle vert sous une
+# autre version ne dirait rien de ce qui tourne en production.
 #
 # Le dépôt est privé et le flux est court : les minutes offertes suffisent
 # largement.
@@ -35,10 +35,9 @@ jobs:
 
       - uses: actions/setup-node@v5
         with:
-          # Le dépôt exige Node 22 ou plus — voir `engines` dans package.json.
-          # Les tests s'appuient sur `--experimental-strip-types`, qui n'existe
-          # pas avant.
-          node-version: 22
+          # Le dépôt exige Node 24 ou plus — voir `engines` dans package.json.
+          # À changer en même temps que les `FROM node:` des deux Dockerfile.
+          node-version: 24
           cache: npm
 
       # `npm ci` et non `npm install` : il installe exactement ce que le
