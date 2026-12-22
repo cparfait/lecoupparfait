@@ -129,7 +129,7 @@ COPY apps/server/package.json apps/server/
 COPY apps/web/package.json apps/web/
 
 # `--omit=dev` : le serveur exécute du TypeScript directement grâce à
-# l'effacement de types natif de Node, aucun compilateur n'est nécessaire.
+# l'effacement de types natif de Node 22, aucun compilateur n'est nécessaire.
 RUN npm ci --omit=dev --ignore-scripts
 
 # ── Étape 3 : image finale ───────────────────────────────────────────────────
