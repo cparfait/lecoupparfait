@@ -32,6 +32,8 @@ export const de: Traduction = {
     analysis: 'Analyse',
     vision: 'Brettblick',
     glossary: 'Glossar',
+    glossaryIntro:
+      '{n} Begriffe, einfach erklärt – die Regeln, das Material, die Partiephasen und die Motive, die der Coach in deinen Partien erkennt und benennt. {illustres} davon zeigen sich auf einem Brett: Ihr Name trägt einen Punkt. Der Lautsprecher rechts neben jedem Wort liest die Erklärung vor.',
     famRegles: 'Regeln',
     famPieces: 'Figuren und Material',
     famPhases: 'Partiephasen',
@@ -59,6 +61,7 @@ export const de: Traduction = {
     updatesAvailable: '{n} Update(s) verfügbar',
     vsComputer: 'Gegen den Computer',
     vsFriend: 'Gegen jemanden',
+    lichess: 'Gegen jemanden auf Lichess',
     localGame: 'Zu zweit an diesem Bildschirm',
     correspondence: 'Meine Fernpartien',
     tournaments: 'Turniere',
@@ -77,6 +80,7 @@ export const de: Traduction = {
     arbiter: 'Schiedsrichter-Spickzettel',
     vsComputerHint: '20 Stufen, 7 Persönlichkeiten',
     vsFriendHint: 'ein Link, oder mehrere Tage pro Zug',
+    lichessHint: 'echte Gegner, zu jeder Uhrzeit',
     localGameHint: 'zu zweit, an einem Gerät',
     clockHint: 'die Uhr für deine Partie am echten Brett',
     eloCalculatorHint: 'was ein Turnier dir bringt oder kostet',
@@ -98,6 +102,7 @@ export const de: Traduction = {
     puzzlesHint: 'Taktik, auf deiner Stufe',
     puzzleRushHint: 'so viele wie möglich, gegen die Uhr',
     puzzleDuel: 'Aufgabenduell',
+    puzzleDuelHint: 'gegen jemanden, den du kennst, in drei Minuten',
     dailyChallengeHint: 'dieselbe Stellung für alle',
     analyseGameHint: 'Zug für Zug, mit Begründung',
     studiesHint: 'deine kommentierten Stellungen',
@@ -629,9 +634,42 @@ export const de: Traduction = {
     level: '· Stufe {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'Analyse {n}/{total}',
+    centipawnsLost: '{n} Centibauern verloren',
+    title: 'Zugqualität',
+    acplTitle: 'Durchschnittlicher Verlust pro Zug in Centibauern: Ein Bauer ist hundert wert.',
+    hideDetail: 'Details ausblenden',
+    showDetail: 'Details Zug für Zug anzeigen',
+  },
+
   guided2: {
+    foundIt: 'Gefunden – das war der Zug.',
+    startPosition: 'Die Grundstellung. Drück auf „Weiter“, um zu beginnen.',
+    otherSide: 'Das Brett von der anderen Seite sehen',
+    seeAnswer: 'Antwort ansehen',
+    endOfGame: 'Ende der Partie',
     skip: 'Überspringen',
     next: 'Weiter',
+  },
+
+  next2: {
+    title: 'Und jetzt?',
+    andMistakes: ' und {n} schwere Fehler.',
+    andOneMistake: ' und {n} schwerer Fehler.',
+    noSeriousMistake: ' ohne schweren Fehler, aber auch ohne Genauigkeit.',
+    phaseLine: '{phase} – {taux} % Genauigkeit über {coups} Züge,{suite}',
+    costliestPhase: 'Diese Phase hat dich am meisten gekostet.',
+    whereItRecurs: 'Stellungen, in denen dieses Motiv wiederkehrt',
+    whatProgresses: 'Was dich auf deinem Niveau weiterbringt',
+  },
+
+  guided: {
+    lostGround: 'Hier hast du an Boden verloren. Finde etwas Besseres.',
+    tryFirst: 'Spiel den Zug, den du hättest spielen sollen, direkt auf dem Brett.',
+    trySecond: 'Der nicht. Schau, was dein Gegenüber droht und was ungedeckt ist.',
+    tryMore:
+      'Immer noch nicht – {n} Versuche. Die Antwort wartet, wenn du sie lieber sehen willst.',
   },
 
   moves: {
@@ -646,6 +684,12 @@ export const de: Traduction = {
     firstMove: 'Erster Zug (Pos1)',
     previousArrow: 'Vorheriger Zug (Pfeil links)',
     nextArrow: 'Nächster Zug (Pfeil rechts)',
+  },
+
+  gate: {
+    stillFree:
+      'Spielen, Lernen, Puzzles lösen und Partien analysieren bleibt alles frei, ohne dass du etwas anlegst. Das Konto ist kostenlos: ein Name, ein Passwort, die E-Mail-Adresse ist freiwillig.',
+    lookAnyway: 'Trotzdem ansehen',
   },
 
   appli: {
@@ -746,7 +790,10 @@ export const de: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Schon erledigt: Du liest das gerade in der installierten App.',
     ios: 'Auf iPhone und iPad: „Teilen“ antippen, dann „Zum Home-Bildschirm“. Das schaltet auch Mitteilungen frei.',
+    blurb:
+      'Ein Symbol auf dem Startbildschirm, Vollbild, keine Adressleiste – und nichts aus einem Store zu laden: Es ist dieselbe Website.',
     manual: 'Suche im Browsermenü nach „Installieren“ oder „Zum Startbildschirm“.',
   },
 
@@ -1078,6 +1125,7 @@ export const de: Traduction = {
     chaptersCount: 'Kapitel: {n}',
     chapterHeading: 'Kapitel {n}',
     palierTitle: 'Deine Stufe',
+    principesTitle: 'Grundsätze und Checkliste',
     ecouteTitle: 'Lehrgang anhören',
     seanceTitle: 'Trainingspartie',
     chapters: 'Kapitel',
@@ -1104,28 +1152,52 @@ export const de: Traduction = {
 
   train: {
     title: 'Trainieren',
+    intro:
+      'Dieselben Stellungen, vier Arten, sie zu nutzen: den richtigen Zug suchen, ihn schnell erkennen, täglich eine lösen – oder dein Niveau messen.',
     puzzles: 'Taktikaufgaben',
+    puzzlesBlurb:
+      'Eine Stellung, ein Zug zu finden. Die Schwierigkeit folgt deiner Stärke, und ein Fehler beendet die Aufgabe nicht.',
+    puzzlesDetail: '6 Millionen Stellungen · 12 Themen · eigene Wertung',
     rush: 'Puzzle Rush',
+    rushBlurb:
+      'So viele Stellungen wie möglich, bevor die Zeit abläuft. Hier wird nicht mehr gerechnet, sondern erkannt.',
+    rushDetail: '3 Minuten, 5 Minuten oder Überleben · nach drei Fehlern ist die Runde vorbei',
     daily: 'Tagesaufgabe',
+    dailyBlurb:
+      'Eine einzige Stellung, dieselbe für alle auf deinem Niveau. Die nächste kommt um Mitternacht.',
+    dailyDetail: 'Zählt für die Serie und die Tagesaufgaben',
     dailyDone: 'erledigt',
     levelTest: 'Einstufungstest',
+    levelTestBlurb:
+      'Zwölf Stellungen, je nach Antwort schwerer oder leichter. Am Ende ein geschätztes Niveau und das, woran du arbeiten solltest.',
+    levelTestDetail: 'Sechs Minuten · ändert weder deine Elo noch deine Puzzle-Wertung',
   },
 
   progress: {
     title: 'Besser werden',
+    intro:
+      'Lektionen und Karriere zum Lernen, Stellungen zum Üben, Nachschlagewerke griffbereit. Deine Stufe sagt dir, wo du anfängst.',
+    metaDesc:
+      'Deine Stufe, der Einstufungstest, geführte Lektionen, Karriere und Puzzles an einem Ort.',
     palier: 'Deine Stufe',
     palierBlurb: 'Was auf deinem Niveau am meisten Punkte kostet und welche Motive du übersiehst.',
+    palierDetail: 'Nach deiner Wertung oder dem Einstufungstest',
     levelTest: 'Einstufungstest',
     levelTestBlurb:
       'Stellungen, die sich deinen Antworten anpassen. Am Ende eine Stufe und was zu üben ist.',
+    levelTestDetail: 'Ändert weder deine Elo noch deine Puzzle-Wertung',
     lessons: 'Geführte Lektionen',
     lessonsBlurb: 'Ein Brett, eine Stimme, die jeden Zug erklärt, und nichts ist gesperrt.',
+    lessonsDetail: '{n} Lektionen, von den Regeln bis zum Eröffnungsrepertoire',
     career: 'Karriere',
     careerBlurb: 'Kapitel zum Durchspielen, jedes mit Lektion, Aufgaben und einem Duell.',
+    careerDetail: 'Braucht ein Konto, damit dein Fortschritt erhalten bleibt',
     puzzles: 'Taktikaufgaben',
     puzzlesBlurb: 'Eine Stellung, ein Zug zu finden. Die Schwierigkeit folgt dir.',
+    puzzlesDetail: 'Ein Fehler beendet die Aufgabe nicht',
     daily: 'Tagesaufgabe',
     dailyBlurb: 'Dieselbe Stellung für alle auf deinem Niveau. Die nächste kommt um Mitternacht.',
+    dailyDetail: 'Zählt für deine Serie',
     dailyDone: 'erledigt',
   },
 
@@ -1173,6 +1245,8 @@ export const de: Traduction = {
       'Die beiden Zahlen unterscheiden sich, und das ist normal: Ein Puzzle verrät, dass es etwas zu finden gibt, eine Partie nie. Nimm die erste für Gegner, die zweite für Übungen.',
     yourTier: 'Deine Stufe',
     firstOpponentBefore: 'Erster Vorschlag gegen den Computer:',
+    firstOpponentAfter:
+      'Alle {paliers} Stufen bleiben über den Regler erreichbar, in beide Richtungen, und deine Wertung ändert sich nur durchs Spielen.',
     whatProgresses: 'Was mich jetzt weiterbringt',
     playAtThisLevel: 'Auf diesem Niveau spielen',
     retake: 'Test wiederholen',
@@ -1220,8 +1294,28 @@ export const de: Traduction = {
   },
 
   principles: {
+    title: 'Grundsätze und Checkliste',
+    intro:
+      'Vier Fragen vor jedem Zug und {n} Leitsätze – jeder mit dem Fall, in dem er nicht gilt.',
+    theMemo: 'die Checkliste',
+    beforeEveryMove: 'Vor jedem Zug.',
+    memoHint:
+      'Zehn Sekunden, in dieser Reihenfolge. Die erste Frage ist die wichtigste und die am häufigsten vergessene: Auf niedrigem Niveau ist der häufigste Fehler, den eigenen Plan zu verfolgen, ohne den Zug gegenüber angesehen zu haben.',
+    showInGame: 'Checkliste während meiner Partien anzeigen',
+    showInGameHint:
+      'Eine einklappbare Leiste unter dem Brett, gegen den Computer. Schalte sie aus, sobald es zur Gewohnheit geworden ist – darum geht es bei jeder Hilfe.',
+    listTitle: 'Die Grundsätze und ihre Ausnahmen',
+    shownCount: '{n} angezeigt',
     opening: 'Eröffnung',
+    endgame: 'Endspiel',
+    positional: 'Positionsspiel',
+    phase: 'Partiephase',
     allPhases: 'Alle',
+    middlegameShort: 'Mittelspiel',
+    practise: 'In die Praxis umsetzen',
+    practiseHint:
+      'Ein gelesener Grundsatz ändert nichts; einer, den man zwanzigmal hintereinander anwenden musste, ändert alles. Genau dafür kündigen die Lehrpartien vorher ein Thema an.',
+    readAloud: 'Jeder Grundsatz lässt sich vorlesen – über den Lautsprecher rechts.',
   },
 
   elo: {
@@ -1256,10 +1350,30 @@ export const de: Traduction = {
   },
 
   listen: {
+    stepHeader: 'Schritt {n} / {total}',
+    playing: 'läuft',
+    paused: 'pausiert',
+    stepOf: 'Schritt {n} / {total}',
     title: 'Lehrgang anhören',
+    intro:
+      'Der Lehrgang, laut vorgelesen, ohne dass du etwas tun musst: Der Coach spricht, das Brett folgt, der nächste Schritt kommt, wenn der Satz zu Ende ist. Zum Wiederholen nebenbei.',
+    revisionBefore:
+      'Schritte, bei denen du sonst selbst ziehen müsstest, werden für dich gespielt: Du hörst die Lösung, statt sie zu suchen. Es ist also eine',
+    revisionStrong: 'Wiederholung',
+    revisionMiddle: ' und kein Lernen. Nimm',
+    revisionLink: 'die geführten Lektionen',
+    revisionAfter: 'für das erste Mal und hör sie dir danach an.',
+    wholeCurriculum: 'Der ganze Lehrgang',
+    wouldAskYou:
+      'In der Lektion würdest du hier gefragt: {consigne}. Der Zug wird für dich gespielt.',
+    previousStep: 'Voriger Schritt',
+    nextStep: 'Nächster Schritt',
     pause: 'Pause',
+    listen: 'Anhören',
     previousLesson: 'Vorige Lektion',
     nextLesson: 'Nächste Lektion',
+    doItForReal:
+      'Interessiert dich diese Lektion? Mach sie richtig: {lecon}. Hängen bleibt, was man gespielt hat, nicht, was man gehört hat.',
   },
 
   puzzles: {
@@ -1364,6 +1478,7 @@ export const de: Traduction = {
 
   coach: {
     opening: 'Eröffnung',
+    endgame: 'Endspiel',
     stop: 'Beenden',
   },
 
@@ -1598,7 +1713,12 @@ export const de: Traduction = {
 
   errors: {
     somethingWrong: 'Etwas ist schiefgelaufen',
+    somethingWrongHint:
+      'Der Bildschirm konnte nicht angezeigt werden. Das liegt nicht an dir und ist wohl nicht von Dauer: Meist genügt ein neuer Versuch.',
     notFound: 'Diese Seite gibt es nicht',
+    notFoundHint:
+      'Die Adresse ist vielleicht veraltet, oder die gesuchte Partie, das Profil oder die Studie wurde gelöscht.',
+    incidentRef: 'Vorfallnummer:',
     backHome: 'Zurück zur Startseite',
     playAGame: 'Partie spielen',
   },
@@ -1832,6 +1952,8 @@ export const de: Traduction = {
     scoreAgainst: '(gegen {heure} Uhr).',
     serverHour:
       'Serverzeit, nicht deine: Zeitzonen werden nicht gespeichert. Der Unterschied sagt trotzdem etwas aus, die genaue Stunde weniger.',
+    clickToExplain:
+      'Der Name einer Eröffnung, einer Bedenkzeit oder eines Endspiels lässt sich öffnen: Dort steht, was er bedeutet.',
     endings: {
       checkmate: 'Schachmatt',
       resigned: 'Aufgabe',
@@ -2334,6 +2456,7 @@ export const de: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Der Zug war {coup}. Spiel ihn, um weiterzumachen.',
     showMe: 'Zeig es mir',
     finish: 'Fertig',
     carryOn: 'Weiter',
@@ -2762,6 +2885,29 @@ export const de: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Was hat der letzte Zug geändert?',
+      comment:
+        'Ein freies Feld, eine offene Linie, eine Figur, die jetzt etwas angreift, was sie vorher nicht angriff. Ein Zug bewirkt immer etwas – auch ein schlechter.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Was wird angegriffen?',
+      comment:
+        'Geh deine Figuren durch: Welche sind angegriffen, welche gedeckt, und wovon? Eine Figur, die zweimal angegriffen und einmal gedeckt ist, geht verloren.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Was lässt mein Zug ungedeckt?',
+      comment:
+        'Die Figur, die du ziehst, deckt nicht mehr, was sie gedeckt hat, und ihr neues Feld kann angegriffen sein. Dieser Fehler kostet unter 1200 die meisten Punkte.',
+    },
+    's-il-joue-le': {
+      question: 'Hält es dem unangenehmsten Zug stand?',
+      comment:
+        'Nur ein Zug zu prüfen: der aggressivste, den es gibt. Ein Schach, ein Schlagen, eine Mattdrohung. Hält die Stellung dagegen, dann hält sie.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2781,6 +2927,7 @@ export const de: Traduction = {
     learn: 'Lernen',
     levelTest: 'Einstufungstest',
     tier: 'Deine Stufe',
+    principles: 'Grundsätze und Checkliste',
     career: 'Karriere',
     leaderboard: 'Rangliste',
     community: 'Gemeinschaft',
@@ -2815,7 +2962,10 @@ export const de: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait konnte nicht starten',
+    blurb: 'Die App selbst ist auf ein Problem gestoßen. Ein neuer Versuch lädt alles noch einmal.',
     retry: 'Noch einmal',
+    reference: 'Vorfallnummer:',
   },
 
   bits: {

@@ -24,6 +24,8 @@ export const et: Traduction = {
     analysis: 'Analüüsi',
     vision: 'Lauanägemine',
     glossary: 'Sõnastik',
+    glossaryIntro:
+      '{n} mõistet lihtsate sõnadega: reeglid, materjal, partii faasid ja motiivid, mida treener oskab sinu partiides ära tunda ja nimetada. Neist {illustres} on laual näha: nende nime juures on täpp. Sõnast paremal asuv kõlar loeb seletuse ette.',
     famRegles: 'Reeglid',
     famPieces: 'Malendid ja materjal',
     famPhases: 'Partii faasid',
@@ -51,6 +53,7 @@ export const et: Traduction = {
     updatesAvailable: 'Saadaval uuendusi: {n}',
     vsComputer: 'Arvuti vastu',
     vsFriend: 'Kellegi vastu',
+    lichess: 'Lichessi mängija vastu',
     localGame: 'Kahekesi ühel ekraanil',
     correspondence: 'Minu kirimalepartiid',
     tournaments: 'Turniirid',
@@ -69,6 +72,7 @@ export const et: Traduction = {
     arbiter: 'Kohtuniku spikker',
     vsComputerHint: '20 taset, 7 iseloomu',
     vsFriendHint: 'link või mitu päeva käigu kohta',
+    lichessHint: 'päris vastased igal kellaajal',
     localGameHint: 'kaks mängijat, üks seade',
     clockHint: 'kell sinu partiile päris laual',
     eloCalculatorHint: 'mida turniir sulle annab või võtab',
@@ -90,6 +94,7 @@ export const et: Traduction = {
     puzzlesHint: 'taktika sinu tasemel',
     puzzleRushHint: 'nii palju kui jõuad, kella vastu',
     puzzleDuel: 'Ülesannete duell',
+    puzzleDuelHint: 'sõbra vastu, kolme minutiga',
     dailyChallengeHint: 'sama seis kõigile',
     analyseGameHint: 'käik käigu haaval, koos põhjendustega',
     studiesHint: 'sinu kommenteeritud seisud',
@@ -580,9 +585,41 @@ export const et: Traduction = {
     level: '· tase {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analüüs {n}/{total}',
+    centipawnsLost: '{n} sentietturit kaotatud',
+    title: 'Käikude kvaliteet',
+    acplTitle: 'Keskmine kaotus käigu kohta sentietturites: ettur on väärt sada.',
+    hideDetail: 'Peida üksikasjad',
+    showDetail: 'Näita üksikasju käik käigu haaval',
+  },
+
   guided2: {
+    foundIt: 'Leitud: see oligi see käik.',
+    startPosition: 'Algseis. Alustamiseks vajuta „Edasi“.',
+    otherSide: 'Vaata lauda teiselt poolt',
+    seeAnswer: 'Vaata vastust',
+    endOfGame: 'Partii lõpp',
     skip: 'Jäta vahele',
     next: 'Edasi',
+  },
+
+  next2: {
+    title: 'Mis nüüd?',
+    andMistakes: ' ja {n} rasket viga.',
+    andOneMistake: ' ja {n} raske viga.',
+    noSeriousMistake: ' raskete vigadeta, kuid ka täpsuseta.',
+    phaseLine: '{phase}: täpsus {taux}%, käike {coups},{suite}',
+    costliestPhase: 'See faas läks sulle kõige rohkem maksma.',
+    whereItRecurs: 'Seisud, kus see motiiv kordub',
+    whatProgresses: 'Mis viib sind sinu tasemel edasi',
+  },
+
+  guided: {
+    lostGround: 'Siin sinu seis halvenes. Leia midagi paremat.',
+    tryFirst: 'Tee otse laual käik, mis oleks tulnud teha.',
+    trySecond: 'Mitte see. Vaata, millega vastane ähvardab ja mis on kaitseta.',
+    tryMore: 'Ikka veel mitte: {n} katset. Vastus ootab, kui tahad seda pigem näha.',
   },
 
   moves: {
@@ -597,6 +634,12 @@ export const et: Traduction = {
     firstMove: 'Esimene käik (Home)',
     previousArrow: 'Eelmine käik (vasaknool)',
     nextArrow: 'Järgmine käik (paremnool)',
+  },
+
+  gate: {
+    stillFree:
+      'Mängimine, õppimine, ülesanded ja partiide analüüs on täiesti vabad, midagi loomata. Konto on tasuta: nimi ja parool, aadress on vabatahtlik.',
+    lookAnyway: 'Vaata ikkagi',
   },
 
   appli: {
@@ -695,7 +738,10 @@ export const et: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Juba tehtud: loed seda paigaldatud rakendusest.',
     ios: "iPhone'is ja iPadis: jaga, siis „Lisa avakuvale“. See lülitab sisse ka teavitused.",
+    blurb:
+      'Ikoon avakuval, täisekraan, aadressiribata ja midagi pole vaja poest alla laadida: see on sama sait.',
     manual: 'Otsi brauseri menüüst „Paigalda“ või „Lisa avakuvale“.',
   },
 
@@ -992,12 +1038,14 @@ export const et: Traduction = {
     chaptersCount: 'peatükke: {n}',
     chapterHeading: 'Peatükk {n}',
     palierTitle: 'Sinu aste',
+    principesTitle: 'Põhimõtted ja meelespea',
     ecouteTitle: 'Kuula programmi',
     seanceTitle: 'Treeningpartii',
     chapters: 'Peatükid',
     start: 'Alusta',
     resume: 'Jätka',
     nextLesson: 'Järgmine õppetund',
+    previousLesson: 'Eelmine õppetund',
     correct: 'Õige!',
     showMe: 'Näita mulle',
     levels: {
@@ -1009,29 +1057,50 @@ export const et: Traduction = {
 
   train: {
     title: 'Treening',
+    intro:
+      'Samad seisud, neli viisi neid kasutada: otsi õiget käiku, tunne see kiiresti ära, lahenda üks päevas või mõõda oma taset.',
     puzzles: 'Ülesanded',
+    puzzlesBlurb: 'Üks seis, üks käik leida. Raskus kohandub sinuga ja viga ei sulge ülesannet.',
+    puzzlesDetail: '6 miljonit seisu · 12 teemat · isiklik reiting',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Nii palju seise kui võimalik enne aja lõppu. Siin enam ei arvutata, vaid tuntakse ära.',
+    rushDetail: '3 minutit, 5 minutit või ellujäämine · kolm viga ja voor on läbi',
     daily: 'Päeva väljakutse',
+    dailyBlurb: 'Üksainus seis, sama kõigile sinu tasemel. Järgmine tuleb keskööl.',
+    dailyDetail: 'Läheb arvesse seeriasse ja päeva ülesannetesse',
     dailyDone: 'tehtud',
     levelTest: 'Tasemetest',
+    levelTestBlurb:
+      'Kaksteist seisu, raskemad või kergemad vastavalt vastustele. Lõpus hinnanguline tase ja see, mida harjutada.',
+    levelTestDetail: 'Kuus minutit · ei muuda Elo ega ülesannete reitingut',
   },
 
   progress: {
     title: 'Arene',
+    intro:
+      'Õppetunnid ja karjäär õppimiseks, seisud harjutamiseks, teatmematerjal käepärast. Sinu aste ütleb, kust alustada.',
+    metaDesc: 'Sinu aste, tasemetest, juhendatud õppetunnid, karjäär ja ülesanded ühes kohas.',
     palier: 'Sinu aste',
     palierBlurb:
       'Mis maksab sinu tasemel kõige rohkem punkte ja millised motiivid jäävad märkamata.',
+    palierDetail: 'Reitingu või tasemetesti põhjal',
     levelTest: 'Tasemetest',
     levelTestBlurb:
       'Seisud, mis lähevad vastuste järgi raskemaks või kergemaks. Lõpuks aste ja mida harjutada.',
+    levelTestDetail: 'Ei muuda Elo ega ülesannete reitingut',
     lessons: 'Juhendatud õppetunnid',
     lessonsBlurb: 'Laud, hääl, mis selgitab iga käiku, ja miski pole lukus.',
+    lessonsDetail: '{n} õppetundi reeglitest avangurepertuaarini',
     career: 'Karjäär',
     careerBlurb: 'Peatükid, igaühes õppetund, ülesanded ja duell.',
+    careerDetail: 'Vajab kontot, et edenemine säiliks',
     puzzles: 'Ülesanded',
     puzzlesBlurb: 'Üks seis, üks käik leida. Raskus järgib sind.',
+    puzzlesDetail: 'Viga ei lõpeta ülesannet',
     daily: 'Päeva väljakutse',
     dailyBlurb: 'Sama seis kõigile sinu tasemel. Järgmine tuleb keskööl.',
+    dailyDetail: 'Läheb sinu seeriasse arvesse',
     dailyDone: 'tehtud',
   },
 
@@ -1077,6 +1146,8 @@ export const et: Traduction = {
       'Arvud erinevad ja see on tavaline: ülesanne ütleb, et midagi on leida, partii mitte kunagi. Esimese järgi vali vastaseid, teise järgi harjutusi.',
     yourTier: 'Sinu aste',
     firstOpponentBefore: 'Esimene soovitatud arvutivastane:',
+    firstOpponentAfter:
+      'Kõik {paliers} astet on liuguriga mõlemas suunas valitavad ja sinu reiting muutub ainult mängides.',
     whatProgresses: 'Mis mind praegu edasi viib',
     playAtThisLevel: 'Mängi sellel tasemel',
     retake: 'Tee test uuesti',
@@ -1124,8 +1195,28 @@ export const et: Traduction = {
   },
 
   principles: {
+    title: 'Põhimõtted ja meelespea',
+    intro:
+      'Neli küsimust enne käiku ja {n} juhtpõhimõtet, igaüks koos juhtumiga, kus see ei kehti.',
+    theMemo: 'meelespea',
+    beforeEveryMove: 'Enne iga käiku.',
+    memoHint:
+      'Kümme sekundit, selles järjekorras. Esimene küsimus on kõige tähtsam ja kõige rohkem unustatud: madalal tasemel on sagedaseim viga mängida oma plaani vastase käiku vaatamata.',
+    showInGame: 'Näita meelespead minu partiide ajal',
+    showInGameHint:
+      'Kokkupandav paneel laua all, arvuti vastu. Lülita see välja, kui harjumus on käes: see on iga abi eesmärk.',
+    listTitle: 'Põhimõtted ja nende erandid',
+    shownCount: 'Näha {n}',
     opening: 'Avang',
+    endgame: 'Lõppmäng',
+    positional: 'Positsioonimäng',
+    phase: 'Partii faas',
     allPhases: 'Kõik',
+    middlegameShort: 'Keskmäng',
+    practise: 'Praktikas',
+    practiseHint:
+      'Loetud põhimõte ei muuda midagi; kakskümmend korda järjest rakendatud põhimõte muudab kõik. Just selleks kuulutavad õppepartiid teema enne algust välja.',
+    readAloud: 'Iga põhimõtet saab kuulata: kõlar paremal.',
   },
 
   elo: {
@@ -1160,9 +1251,29 @@ export const et: Traduction = {
   },
 
   listen: {
+    stepHeader: 'samm {n} / {total}',
+    playing: 'mängib',
+    paused: 'peatatud',
+    stepOf: 'samm {n} / {total}',
     title: 'Kuula programmi',
+    intro:
+      'Programm ette loetuna, ilma midagi puudutamata: treener räägib, laud järgneb, järgmine samm tuleb, kui lause lõpeb. Kordamiseks muu tegevuse kõrvalt.',
+    revisionBefore:
+      'Sammud, kus tavaliselt tuleb käia, mängitakse sinu eest: kuulad lahendust, mitte ei otsi seda. See on seega',
+    revisionStrong: 'kordamine',
+    revisionMiddle: ', mitte õppimine. Tee esmalt läbi',
+    revisionLink: 'juhendatud õppetunnid',
+    revisionAfter: 'ja kuula neid alles pärast.',
+    wholeCurriculum: 'Kogu programm',
+    wouldAskYou: 'Õppetunnis palutaks siin: {consigne}. Käik tehakse sinu eest.',
+    previousStep: 'Eelmine samm',
+    nextStep: 'Järgmine samm',
     pause: 'Paus',
+    listen: 'Kuula',
+    previousLesson: 'Eelmine õppetund',
     nextLesson: 'Järgmine õppetund',
+    doItForReal:
+      'Kas see õppetund huvitab? Tee see päriselt läbi: {lecon}. Meelde jääb mängitu, mitte kuuldu.',
   },
 
   puzzles: {
@@ -1257,6 +1368,7 @@ export const et: Traduction = {
 
   coach: {
     opening: 'Avang',
+    endgame: 'Lõppmäng',
     stop: 'Lõpeta',
   },
 
@@ -1488,7 +1600,11 @@ export const et: Traduction = {
 
   errors: {
     somethingWrong: 'Midagi läks valesti',
+    somethingWrongHint:
+      'Ekraani ei õnnestunud kuvada. See pole sinu süü ega ilmselt püsiv: tavaliselt piisab uuest katsest.',
     notFound: 'Seda lehte pole olemas',
+    notFoundHint: 'Aadress võib olla vana või on otsitav partii, profiil või uurimus kustutatud.',
+    incidentRef: 'Tõrke tunnus:',
     backHome: 'Tagasi avalehele',
     playAGame: 'Mängi partii',
   },
@@ -1700,6 +1816,8 @@ export const et: Traduction = {
     scoreAgainst: '(umbes kell {heure}).',
     serverHour:
       'Serveri aeg, mitte sinu: ajavööndeid ei salvestata. Vahe ütleb siiski midagi, täpne tund vähem.',
+    clickToExplain:
+      'Avangu, ajakontrolli või lõppmängu nime saab avada: seal on kirjas, mida see tähendab.',
     endings: {
       checkmate: 'Matt',
       resigned: 'Alistumine',
@@ -2185,6 +2303,7 @@ export const et: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Käik oli {coup}. Jätkamiseks mängi see.',
     showMe: 'Näita mulle',
     finish: 'Lõpeta',
     carryOn: 'Jätka',
@@ -2603,6 +2722,29 @@ export const et: Traduction = {
     paceBlitz: 'Välkmale',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Mida vastase viimane käik muutis?',
+      comment:
+        'Vabanenud väli, avanenud liin, malend, mis ründab nüüd midagi uut. Käik teeb alati midagi, isegi halb.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Mida rünnatakse?',
+      comment:
+        'Vaata oma malendid üle: millised on löögi all, millised kaitstud ja millega. Kaks korda rünnatud ja üks kord kaitstud malend on kadunud.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Mille jätab minu käik kaitseta?',
+      comment:
+        'Malend, millega käid, ei kaitse enam seda, mida kaitses, ja tema uus väli võib olla löögi all. Alla 1200 maksab see viga kõige rohkem punkte.',
+    },
+    's-il-joue-le': {
+      question: 'Kas see peab vastu kõige ebameeldivamale käigule?',
+      comment:
+        'Uurida tuleb üht käiku: kõige agressiivsemat. Tuli, löömine, matiähvardus. Kui see peab sellele vastu, peab vastu.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2622,6 +2764,7 @@ export const et: Traduction = {
     learn: 'Õpi',
     levelTest: 'Tasemetest',
     tier: 'Sinu aste',
+    principles: 'Põhimõtted ja meelespea',
     career: 'Karjäär',
     leaderboard: 'Edetabel',
     community: 'Kogukond',
@@ -2656,7 +2799,10 @@ export const et: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait ei käivitunud',
+    blurb: 'Probleem tekkis rakenduses endas. Uus katse laadib kõik uuesti.',
     retry: 'Proovi uuesti',
+    reference: 'Tõrke tunnus:',
   },
 
   bits: {

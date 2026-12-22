@@ -24,6 +24,8 @@ export const he: Traduction = {
     analysis: 'ניתוח',
     vision: 'ראיית לוח',
     glossary: 'מילון מונחים',
+    glossaryIntro:
+      '{n} מונחים מוסברים במילים פשוטות: החוקים, החומר, שלבי המשחק והמוטיבים שהמאמן יודע לזהות ולקרוא בשם במשחקים שלך. {illustres} מהם מוצגים על לוח: ליד השם שלהם יש נקודה. הרמקול שליד כל מילה קורא את ההסבר בקול.',
     famRegles: 'חוקים',
     famPieces: 'כלים וחומר',
     famPhases: 'שלבי המשחק',
@@ -51,6 +53,7 @@ export const he: Traduction = {
     updatesAvailable: 'עדכונים זמינים: {n}',
     vsComputer: 'נגד המחשב',
     vsFriend: 'נגד מישהו',
+    lichess: 'נגד שחקן מ־Lichess',
     localGame: 'שניים על המסך הזה',
     correspondence: 'משחקי ההתכתבות שלי',
     tournaments: 'טורנירים',
@@ -69,6 +72,7 @@ export const he: Traduction = {
     arbiter: 'דף עזר לשופט',
     vsComputerHint: '20 רמות, 7 אישיויות',
     vsFriendHint: 'קישור, או כמה ימים למסע',
+    lichessHint: 'יריבים אמיתיים, בכל שעה',
     localGameHint: 'שני שחקנים, מכשיר אחד',
     clockHint: 'השעון למשחק שלך על לוח אמיתי',
     eloCalculatorHint: 'מה טורניר נותן לך או לוקח ממך',
@@ -90,6 +94,7 @@ export const he: Traduction = {
     puzzlesHint: 'טקטיקה ברמה שלך',
     puzzleRushHint: 'כמה שיותר, נגד השעון',
     puzzleDuel: 'דו־קרב חידות',
+    puzzleDuelHint: 'נגד חבר, בשלוש דקות',
     dailyChallengeHint: 'אותה עמדה לכולם',
     analyseGameHint: 'מסע אחר מסע, עם הסיבות',
     studiesHint: 'העמדות המוערות שלך',
@@ -565,9 +570,41 @@ export const he: Traduction = {
     level: '· רמה {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'ניתוח ⁦{n}/{total}⁩',
+    centipawnsLost: 'אבדו {n} מאיות רגלי',
+    title: 'איכות המסעים',
+    acplTitle: 'הפסד ממוצע למסע, במאיות רגלי: רגלי שווה מאה.',
+    hideDetail: 'להסתיר את הפירוט',
+    showDetail: 'להציג פירוט מסע אחר מסע',
+  },
+
   guided2: {
+    foundIt: 'נמצא: זה היה המסע.',
+    startPosition: 'עמדת הפתיחה. לחיצה על „הבא” מתחילה.',
+    otherSide: 'לראות את הלוח מהצד השני',
+    seeAnswer: 'לראות את התשובה',
+    endOfGame: 'סוף המשחק',
     skip: 'דילוג',
     next: 'הבא',
+  },
+
+  next2: {
+    title: 'מה עכשיו?',
+    andMistakes: ' ו־{n} טעויות חמורות.',
+    andOneMistake: ' וטעות חמורה: {n}.',
+    noSeriousMistake: ' בלי טעות חמורה, אבל גם בלי דיוק.',
+    phaseLine: '{phase}: דיוק {taux}% ב־{coups} מסעים,{suite}',
+    costliestPhase: 'זה השלב שעלה לך הכי ביוקר.',
+    whereItRecurs: 'עמדות שבהן המוטיב הזה חוזר',
+    whatProgresses: 'מה שמקדם ברמה שלך',
+  },
+
+  guided: {
+    lostGround: 'כאן העמדה שלך נחלשה. תורך למצוא משהו טוב יותר.',
+    tryFirst: 'אפשר לשחק ישר על הלוח את המסע שהיה צריך לשחק.',
+    trySecond: 'לא זה. כדאי לראות מה היריב מאיים ומה לא מוגן.',
+    tryMore: 'עדיין לא: {n} ניסיונות. התשובה מחכה למי שמעדיף לראות אותה.',
   },
 
   moves: {
@@ -582,6 +619,12 @@ export const he: Traduction = {
     firstMove: 'המסע הראשון (Home)',
     previousArrow: 'המסע הקודם (חץ שמאלה)',
     nextArrow: 'המסע הבא (חץ ימינה)',
+  },
+
+  gate: {
+    stillFree:
+      'לשחק, ללמוד, לפתור חידות ולנתח משחקים אפשר בחופשיות, בלי ליצור דבר. החשבון חינם: שם, סיסמה, והכתובת רשות.',
+    lookAnyway: 'להציץ בכל זאת',
   },
 
   appli: {
@@ -674,7 +717,9 @@ export const he: Traduction = {
   },
 
   install: {
+    alreadyDone: 'כבר נעשה: הטקסט הזה נקרא מהאפליקציה המותקנת.',
     ios: 'ב־iPhone וב־iPad: שיתוף, ואז "הוספה למסך הבית". זה מפעיל גם התראות.',
+    blurb: 'סמל במסך הבית, מסך מלא, בלי שורת כתובת, ואין מה להוריד מחנות: זה אותו אתר.',
     manual: 'כדאי לחפש "התקנה" או "הוספה למסך הבית" בתפריט הדפדפן.',
   },
 
@@ -965,12 +1010,14 @@ export const he: Traduction = {
     chaptersCount: 'פרקים: {n}',
     chapterHeading: 'פרק {n}',
     palierTitle: 'הדרגה שלך',
+    principesTitle: 'עקרונות ורשימת בדיקה',
     ecouteTitle: 'האזנה לתוכנית',
     seanceTitle: 'משחק אימון',
     chapters: 'פרקים',
     start: 'התחלה',
     resume: 'המשך',
     nextLesson: 'השיעור הבא',
+    previousLesson: 'השיעור הקודם',
     correct: 'נכון!',
     showMe: 'להראות לי',
     levels: {
@@ -982,27 +1029,47 @@ export const he: Traduction = {
 
   train: {
     title: 'אימון',
+    intro:
+      'אותן עמדות, ארבע דרכים להשתמש בהן: למצוא את המסע הנכון, לזהות אותו מהר, לפתור אחת ביום או למדוד את הרמה.',
     puzzles: 'חידות',
+    puzzlesBlurb: 'עמדה אחת, מסע אחד למצוא. הקושי מתאים את עצמו, וטעות לא סוגרת את התרגיל.',
+    puzzlesDetail: '6 מיליון עמדות · 12 נושאים · דירוג אישי',
     rush: 'Puzzle rush',
+    rushBlurb: 'כמה שיותר עמדות לפני שהזמן נגמר. כאן כבר לא מחשבים, כאן מזהים.',
+    rushDetail: '3 דקות, 5 דקות או הישרדות · שלוש טעויות והסיבוב נגמר',
     daily: 'האתגר היומי',
+    dailyBlurb: 'עמדה אחת בלבד, זהה לכל מי שברמה שלך. הבאה מגיעה בחצות.',
+    dailyDetail: 'נחשב לרצף ולמשימות היום',
     dailyDone: 'בוצע',
     levelTest: 'מבחן רמה',
+    levelTestBlurb:
+      'שתים־עשרה עמדות, קשות או קלות יותר לפי התשובות. בסוף, רמה משוערת ומה כדאי לתרגל.',
+    levelTestDetail: 'שש דקות · לא משנה את ה־Elo ולא את דירוג החידות',
   },
 
   progress: {
     title: 'התקדמות',
+    intro:
+      'שיעורים וקריירה ללמידה, עמדות לתרגול, מקורות עזר בהישג יד. הדרגה שלך אומרת מאיפה להתחיל.',
+    metaDesc: 'הדרגה שלך, מבחן הרמה, השיעורים, הקריירה והחידות, הכול במקום אחד.',
     palier: 'הדרגה שלך',
     palierBlurb: 'מה עולה הכי הרבה נקודות ברמה שלך ואילו מוטיבים חומקים ממך.',
+    palierDetail: 'לפי הדירוג שלך או מבחן הרמה',
     levelTest: 'מבחן רמה',
     levelTestBlurb: 'עמדות קשות או קלות יותר לפי התשובות. בסוף, דרגה ומה כדאי לתרגל.',
+    levelTestDetail: 'לא משנה את ה־Elo ולא את דירוג החידות',
     lessons: 'שיעורים מודרכים',
     lessonsBlurb: 'לוח, קול שמסביר כל מסע, ושום דבר לא נעול.',
+    lessonsDetail: '{n} שיעורים, מהחוקים ועד רפרטואר פתיחות',
     career: 'קריירה',
     careerBlurb: 'פרקים לעבור, בכל אחד שיעור, חידות ודו־קרב.',
+    careerDetail: 'דורש חשבון, כדי לשמור את ההתקדמות',
     puzzles: 'חידות',
     puzzlesBlurb: 'עמדה אחת, מסע אחד למצוא. הקושי מתאים את עצמו אליך.',
+    puzzlesDetail: 'טעות לא מסיימת את התרגיל',
     daily: 'האתגר היומי',
     dailyBlurb: 'אותה עמדה לכל מי שברמה שלך. הבאה מגיעה בחצות.',
+    dailyDetail: 'נחשב לרצף שלך',
     dailyDone: 'בוצע',
   },
 
@@ -1046,6 +1113,8 @@ export const he: Traduction = {
       'שני המספרים שונים, וזה טבעי: חידה מודיעה שיש מה למצוא, משחק אף פעם לא. הראשון לבחירת יריבים, השני לבחירת תרגילים.',
     yourTier: 'הדרגה שלך',
     firstOpponentBefore: 'היריב הראשון המוצע מול המחשב:',
+    firstOpponentAfter:
+      'כל {paliers} הדרגות נשארות נגישות במחוון, בשני הכיוונים, והדירוג משתנה רק כשמשחקים.',
     whatProgresses: 'מה מקדם אותי עכשיו',
     playAtThisLevel: 'לשחק ברמה הזאת',
     retake: 'לעשות שוב את המבחן',
@@ -1091,8 +1160,27 @@ export const he: Traduction = {
   },
 
   principles: {
+    title: 'עקרונות ורשימת בדיקה',
+    intro: 'ארבע שאלות לפני המסע ו־{n} עקרונות מנחים, כל אחד עם המקרה שבו הוא לא תקף.',
+    theMemo: 'רשימת הבדיקה',
+    beforeEveryMove: 'לפני כל מסע.',
+    memoHint:
+      'עשר שניות, בסדר הזה. השאלה הראשונה היא החשובה והמוזנחת ביותר: ברמות הנמוכות, הטעות הנפוצה ביותר היא לשחק את התוכנית שלך בלי להביט במסע שממול.',
+    showInGame: 'להציג את הרשימה במהלך המשחקים שלי',
+    showInGameHint:
+      'לוח מתקפל מתחת ללוח המשחק, נגד המחשב. כדאי לכבות אותו כשזה נעשה הרגל: זו המטרה של כל עזרה.',
+    listTitle: 'העקרונות והיוצאים מן הכלל',
+    shownCount: 'מוצגים: {n}',
     opening: 'פתיחה',
+    endgame: 'סיום',
+    positional: 'משחק עמדתי',
+    phase: 'שלב המשחק',
     allPhases: 'הכול',
+    middlegameShort: 'אמצע המשחק',
+    practise: 'ליישם אותם',
+    practiseHint:
+      'עיקרון שקוראים לא משנה דבר; עיקרון שמיישמים עשרים פעם ברצף משנה הכול. בדיוק לכן משחקי הלימוד מכריזים על נושא לפני שהם מתחילים.',
+    readAloud: 'אפשר להאזין לכל עיקרון: הרמקול שבצד.',
   },
 
   elo: {
@@ -1127,9 +1215,29 @@ export const he: Traduction = {
   },
 
   listen: {
+    stepHeader: 'שלב ⁦{n} / {total}⁩',
+    playing: 'מושמע',
+    paused: 'מושהה',
+    stepOf: 'שלב ⁦{n} / {total}⁩',
     title: 'האזנה לתוכנית',
+    intro:
+      'התוכנית בקריאה בקול, בלי לגעת בכלום: המאמן מדבר, הלוח עוקב, והשלב הבא מגיע כשהמשפט נגמר. לחזרה תוך כדי משהו אחר.',
+    revisionBefore:
+      'שלבים שבהם צריך בדרך כלל לשחק מסע משוחקים במקומך: את הפתרון שומעים ולא מחפשים. זו אם כן',
+    revisionStrong: 'חזרה',
+    revisionMiddle: ', לא למידה. קודם כדאי לעבור על',
+    revisionLink: 'השיעורים המודרכים',
+    revisionAfter: 'ורק אחר כך להאזין להם.',
+    wholeCurriculum: 'כל התוכנית',
+    wouldAskYou: 'בשיעור, כאן הייתה מופיעה המשימה: {consigne}. המסע משוחק במקומך.',
+    previousStep: 'השלב הקודם',
+    nextStep: 'השלב הבא',
     pause: 'השהיה',
+    listen: 'האזנה',
+    previousLesson: 'השיעור הקודם',
     nextLesson: 'השיעור הבא',
+    doItForReal:
+      'השיעור הזה מעניין? אפשר לעשות אותו באמת: {lecon}. זוכרים את מה ששיחקו, לא את מה ששמעו.',
   },
 
   puzzles: {
@@ -1222,6 +1330,7 @@ export const he: Traduction = {
 
   coach: {
     opening: 'פתיחה',
+    endgame: 'סיום',
     stop: 'עצירה',
   },
 
@@ -1449,7 +1558,11 @@ export const he: Traduction = {
 
   errors: {
     somethingWrong: 'משהו השתבש',
+    somethingWrongHint:
+      'לא ניתן היה להציג את המסך. זו לא אשמתך וכנראה לא לתמיד: בדרך כלל מספיק לנסות שוב.',
     notFound: 'הדף הזה לא קיים',
+    notFoundHint: 'אולי הכתובת ישנה, או שהמשחק, הפרופיל או המחקר נמחקו.',
+    incidentRef: 'מספר תקלה:',
     backHome: 'חזרה לדף הבית',
     playAGame: 'לשחק משחק',
   },
@@ -1652,6 +1765,7 @@ export const he: Traduction = {
     scoreAgainst: '(בסביבות {heure}:00).',
     serverHour:
       'זו שעת השרת, לא שלך: אזורי זמן לא נשמרים. ההפרש עדיין אומר משהו, השעה המדויקת פחות.',
+    clickToExplain: 'אפשר לפתוח שם של פתיחה, קצב או סיום: שם כתוב מה הוא אומר.',
     endings: {
       checkmate: 'מט',
       resigned: 'כניעה',
@@ -2127,6 +2241,7 @@ export const he: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'המסע היה ⁦{coup}⁩. צריך לשחק אותו כדי להמשיך.',
     showMe: 'להראות לי',
     finish: 'סיום',
     carryOn: 'המשך',
@@ -2540,6 +2655,28 @@ export const he: Traduction = {
     paceBlitz: 'בליץ',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'מה שינה המסע האחרון של היריב?',
+      comment: 'משבצת שהתפנתה, קו שנפתח, כלי שתוקף עכשיו משהו חדש. מסע תמיד עושה משהו, גם מסע רע.',
+    },
+    'qu-est-ce-qu': {
+      question: 'מה היריב תוקף?',
+      comment:
+        'כדאי לעבור על הכלים: מי מותקף, מי מוגן ועל ידי מה. כלי שמותקף פעמיים ומוגן פעם אחת אבוד.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'מה המסע שלי משאיר בלי הגנה?',
+      comment:
+        'הכלי שזז כבר לא מגן על מה שהגן עליו, והמשבצת החדשה שלו עלולה להיות מותקפת. מתחת ל־1200 זו הטעות שעולה הכי הרבה נקודות.',
+    },
+    's-il-joue-le': {
+      question: 'האם זה מחזיק מול המסע הכי מציק?',
+      comment:
+        'מסע אחד לבדוק: התוקפני ביותר האפשרי. שח, הכאה, איום מט. אם זה מחזיק מולו, זה מחזיק.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2559,6 +2696,7 @@ export const he: Traduction = {
     learn: 'לימוד',
     levelTest: 'מבחן רמה',
     tier: 'הדרגה שלך',
+    principles: 'עקרונות ורשימת בדיקה',
     career: 'קריירה',
     leaderboard: 'טבלת דירוג',
     community: 'קהילה',
@@ -2593,7 +2731,10 @@ export const he: Traduction = {
   },
 
   crash: {
+    title: '‏Le Coup Parfait לא הצליח להתחיל',
+    blurb: 'האפליקציה עצמה נתקלה בבעיה. ניסיון נוסף טוען הכול מחדש.',
     retry: 'ניסיון נוסף',
+    reference: 'מספר תקלה:',
   },
 
   bits: {

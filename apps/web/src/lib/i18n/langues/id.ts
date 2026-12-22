@@ -24,6 +24,8 @@ export const id: Traduction = {
     analysis: 'Analisis',
     vision: 'Visi papan',
     glossary: 'Glosarium',
+    glossaryIntro:
+      '{n} istilah dijelaskan dengan kata sederhana: aturan, materi, fase partai, dan pola yang bisa dikenali serta dinamai pelatih di partaimu. {illustres} di antaranya tampil di papan: namanya bertanda titik. Pengeras suara di kanan setiap kata membacakan penjelasannya.',
     famRegles: 'Aturan',
     famPieces: 'Buah catur dan materi',
     famPhases: 'Fase permainan',
@@ -51,6 +53,7 @@ export const id: Traduction = {
     updatesAvailable: '{n} pembaruan tersedia',
     vsComputer: 'Melawan komputer',
     vsFriend: 'Melawan seseorang',
+    lichess: 'Melawan pemain Lichess',
     localGame: 'Berdua di layar ini',
     correspondence: 'Catur korespondensiku',
     tournaments: 'Turnamen',
@@ -69,6 +72,7 @@ export const id: Traduction = {
     arbiter: 'Panduan wasit',
     vsComputerHint: '20 level, 7 kepribadian',
     vsFriendHint: 'tautan, atau beberapa hari per langkah',
+    lichessHint: 'lawan sungguhan, kapan saja',
     localGameHint: 'dua pemain, satu perangkat',
     clockHint: 'jam untuk partaimu di papan sungguhan',
     eloCalculatorHint: 'untung atau rugimu dari sebuah turnamen',
@@ -90,6 +94,7 @@ export const id: Traduction = {
     puzzlesHint: 'taktik sesuai levelmu',
     puzzleRushHint: 'sebanyak mungkin, melawan waktu',
     puzzleDuel: 'Duel teka-teki',
+    puzzleDuelHint: 'melawan teman, dalam tiga menit',
     dailyChallengeHint: 'posisi yang sama untuk semua',
     analyseGameHint: 'langkah demi langkah, beserta alasannya',
     studiesHint: 'posisi beranotasimu',
@@ -591,9 +596,41 @@ export const id: Traduction = {
     level: '· level {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analisis {n}/{total}',
+    centipawnsLost: '{n} sentipion hilang',
+    title: 'Mutu langkah',
+    acplTitle: 'Rata-rata kerugian per langkah, dalam sentipion: satu pion bernilai seratus.',
+    hideDetail: 'Sembunyikan rincian',
+    showDetail: 'Tampilkan rincian per langkah',
+  },
+
   guided2: {
+    foundIt: 'Ketemu: itulah langkahnya.',
+    startPosition: 'Posisi awal. Tekan “Berikutnya” untuk mulai.',
+    otherSide: 'Lihat papan dari sisi lain',
+    seeAnswer: 'Lihat jawabannya',
+    endOfGame: 'Akhir partai',
     skip: 'Lewati',
     next: 'Berikutnya',
+  },
+
+  next2: {
+    title: 'Sekarang apa?',
+    andMistakes: ' dan {n} kesalahan serius.',
+    andOneMistake: ' dan {n} kesalahan serius.',
+    noSeriousMistake: ' tanpa kesalahan serius, tapi juga tanpa ketepatan.',
+    phaseLine: '{phase}: akurasi {taux}% dalam {coups} langkah,{suite}',
+    costliestPhase: 'Inilah fase yang paling merugikanmu.',
+    whereItRecurs: 'Posisi tempat pola ini muncul lagi',
+    whatProgresses: 'Yang membuatmu maju di tingkatmu',
+  },
+
+  guided: {
+    lostGround: 'Di sini posisimu memburuk. Giliranmu mencari yang lebih baik.',
+    tryFirst: 'Mainkan langkah yang seharusnya dimainkan, langsung di papan.',
+    trySecond: 'Bukan yang itu. Lihat apa yang diancam lawan dan apa yang tidak dijaga.',
+    tryMore: 'Masih belum: {n} percobaan. Jawabannya siap kalau kamu lebih suka melihatnya.',
   },
 
   moves: {
@@ -608,6 +645,12 @@ export const id: Traduction = {
     firstMove: 'Langkah pertama (Home)',
     previousArrow: 'Langkah sebelumnya (panah kiri)',
     nextArrow: 'Langkah berikutnya (panah kanan)',
+  },
+
+  gate: {
+    stillFree:
+      'Bermain, belajar, memecahkan puzzle, dan menganalisis partai tetap bebas, tanpa membuat apa pun. Akunnya gratis: satu nama, satu kata sandi, dan alamat email opsional.',
+    lookAnyway: 'Tetap lihat',
   },
 
   appli: {
@@ -706,7 +749,10 @@ export const id: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Sudah beres: kamu membacanya di aplikasi yang terpasang.',
     ios: 'Di iPhone dan iPad: bagikan, lalu “Tambah ke Layar Utama”. Itu juga membuka notifikasi.',
+    blurb:
+      'Ikon di layar utama, layar penuh, tanpa bilah alamat, dan tidak ada yang perlu diunduh dari toko: situsnya sama.',
     manual: 'Cari “Pasang” atau “Tambahkan ke layar utama” di menu browser.',
   },
 
@@ -1007,12 +1053,14 @@ export const id: Traduction = {
     chaptersCount: 'bab: {n}',
     chapterHeading: 'Bab {n}',
     palierTitle: 'Tingkatmu',
+    principesTitle: 'Prinsip dan daftar periksa',
     ecouteTitle: 'Dengarkan programnya',
     seanceTitle: 'Partai latihan',
     chapters: 'Bab',
     start: 'Mulai',
     resume: 'Lanjutkan',
     nextLesson: 'Pelajaran berikutnya',
+    previousLesson: 'Pelajaran sebelumnya',
     correct: 'Benar!',
     showMe: 'Tunjukkan',
     levels: {
@@ -1024,28 +1072,51 @@ export const id: Traduction = {
 
   train: {
     title: 'Latihan',
+    intro:
+      'Posisi yang sama, empat cara memakainya: mencari langkah tepat, mengenalinya dengan cepat, memecahkan satu per hari, atau mengukur tingkatmu.',
     puzzles: 'Teka-teki',
+    puzzlesBlurb:
+      'Satu posisi, satu langkah yang harus ditemukan. Kesulitannya mengikutimu, dan kesalahan tidak menutup latihan.',
+    puzzlesDetail: '6 juta posisi · 12 tema · rating pribadi',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Sebanyak mungkin posisi sebelum waktu habis. Di sini tidak lagi menghitung, tapi mengenali.',
+    rushDetail: '3 menit, 5 menit, atau bertahan hidup · tiga kesalahan dan babak selesai',
     daily: 'Tantangan harian',
+    dailyBlurb:
+      'Hanya satu posisi, sama untuk semua orang di tingkatmu. Berikutnya datang tengah malam.',
+    dailyDetail: 'Dihitung untuk rangkaian dan misi harian',
     dailyDone: 'selesai',
     levelTest: 'Tes level',
+    levelTestBlurb:
+      'Dua belas posisi, lebih sulit atau lebih mudah sesuai jawabanmu. Di akhir, perkiraan tingkat dan apa yang perlu dilatih.',
+    levelTestDetail: 'Enam menit · tidak mengubah Elo maupun rating puzzlemu',
   },
 
   progress: {
     title: 'Berkembang',
+    intro:
+      'Pelajaran dan karier untuk belajar, posisi untuk berlatih, referensi di dekatmu. Tingkatmu memberi tahu harus mulai dari mana.',
+    metaDesc: 'Tingkatmu, tes level, pelajaran terpandu, karier, dan puzzle di satu tempat.',
     palier: 'Tingkatmu',
     palierBlurb: 'Yang paling banyak menghabiskan poin di levelmu dan pola yang kamu lewatkan.',
+    palierDetail: 'Berdasarkan ratingmu atau tes level',
     levelTest: 'Tes level',
     levelTestBlurb:
       'Posisi yang makin sulit atau mudah sesuai jawabanmu. Di akhir, tingkat dan apa yang perlu dilatih.',
+    levelTestDetail: 'Tidak mengubah Elo maupun rating puzzlemu',
     lessons: 'Pelajaran terpandu',
     lessonsBlurb: 'Papan, suara yang menjelaskan tiap langkah, dan tidak ada yang terkunci.',
+    lessonsDetail: '{n} pelajaran, dari aturan sampai repertoar pembukaan',
     career: 'Karier',
     careerBlurb: 'Bab untuk dilewati, masing-masing dengan pelajaran, teka-teki, dan duel.',
+    careerDetail: 'Perlu akun agar kemajuanmu tersimpan',
     puzzles: 'Teka-teki',
     puzzlesBlurb: 'Satu posisi, satu langkah untuk ditemukan. Kesulitannya mengikutimu.',
+    puzzlesDetail: 'Kesalahan tidak mengakhiri latihan',
     daily: 'Tantangan harian',
     dailyBlurb: 'Posisi yang sama untuk semua di levelmu. Berikutnya datang tengah malam.',
+    dailyDetail: 'Dihitung untuk rangkaianmu',
     dailyDone: 'selesai',
   },
 
@@ -1092,6 +1163,8 @@ export const id: Traduction = {
       'Kedua angka berbeda dan itu wajar: teka-teki memberi tahu ada yang harus dicari, partai tidak pernah. Pakai yang pertama untuk memilih lawan, yang kedua untuk latihan.',
     yourTier: 'Tingkatmu',
     firstOpponentBefore: 'Lawan komputer pertama yang disarankan:',
+    firstOpponentAfter:
+      'Semua {paliers} tingkat tetap bisa dipilih dengan penggeser ke dua arah, dan ratingmu hanya berubah dengan bermain.',
     whatProgresses: 'Yang membuatku maju sekarang',
     playAtThisLevel: 'Main di level ini',
     retake: 'Ulangi tes',
@@ -1139,8 +1212,28 @@ export const id: Traduction = {
   },
 
   principles: {
+    title: 'Prinsip dan daftar periksa',
+    intro:
+      'Empat pertanyaan sebelum melangkah dan {n} prinsip panduan, masing-masing dengan kasus saat tidak berlaku.',
+    theMemo: 'daftar periksa',
+    beforeEveryMove: 'Sebelum setiap langkah.',
+    memoHint:
+      'Sepuluh detik, dengan urutan ini. Pertanyaan pertama paling penting dan paling sering dilupakan: di tingkat rendah, kesalahan tersering adalah memainkan rencana sendiri tanpa melihat langkah lawan.',
+    showInGame: 'Tampilkan daftar selama partaiku',
+    showInGameHint:
+      'Panel lipat di bawah papan, saat melawan komputer. Matikan begitu sudah jadi kebiasaan: itulah tujuan setiap bantuan.',
+    listTitle: 'Prinsip dan pengecualiannya',
+    shownCount: '{n} ditampilkan',
     opening: 'Pembukaan',
+    endgame: 'Permainan akhir',
+    positional: 'Permainan posisional',
+    phase: 'Fase partai',
     allPhases: 'Semua',
+    middlegameShort: 'Permainan tengah',
+    practise: 'Mempraktikkannya',
+    practiseHint:
+      'Prinsip yang dibaca tidak mengubah apa pun; prinsip yang diterapkan dua puluh kali berturut-turut mengubah segalanya. Karena itulah partai latihan mengumumkan tema sebelum dimulai.',
+    readAloud: 'Setiap prinsip bisa didengarkan: pengeras suara di kanan.',
   },
 
   elo: {
@@ -1175,9 +1268,30 @@ export const id: Traduction = {
   },
 
   listen: {
+    stepHeader: 'langkah {n} / {total}',
+    playing: 'diputar',
+    paused: 'dijeda',
+    stepOf: 'langkah {n} / {total}',
     title: 'Dengarkan programnya',
+    intro:
+      'Program dibacakan, tanpa menyentuh apa pun: pelatih berbicara, papan mengikuti, langkah berikutnya datang saat kalimat selesai. Untuk mengulang sambil mengerjakan hal lain.',
+    revisionBefore:
+      'Bagian yang biasanya memintamu melangkah dimainkan untukmu: kamu mendengar solusinya, bukan mencarinya. Jadi ini',
+    revisionStrong: 'pengulangan',
+    revisionMiddle: ', bukan pembelajaran. Untuk pertama kali, kerjakan',
+    revisionLink: 'pelajaran terpandu',
+    revisionAfter: 'lalu dengarkan setelahnya.',
+    wholeCurriculum: 'Seluruh program',
+    wouldAskYou:
+      'Di pelajaran, di sini kamu akan diminta: {consigne}. Langkahnya dimainkan untukmu.',
+    previousStep: 'Langkah sebelumnya',
+    nextStep: 'Langkah berikutnya',
     pause: 'Jeda',
+    listen: 'Dengarkan',
+    previousLesson: 'Pelajaran sebelumnya',
     nextLesson: 'Pelajaran berikutnya',
+    doItForReal:
+      'Tertarik dengan pelajaran ini? Kerjakan sungguhan: {lecon}. Yang melekat adalah yang dimainkan, bukan yang didengar.',
   },
 
   puzzles: {
@@ -1275,6 +1389,7 @@ export const id: Traduction = {
 
   coach: {
     opening: 'Pembukaan',
+    endgame: 'Permainan akhir',
     stop: 'Berhenti',
   },
 
@@ -1508,7 +1623,12 @@ export const id: Traduction = {
 
   errors: {
     somethingWrong: 'Ada yang salah',
+    somethingWrongHint:
+      'Layar tidak bisa ditampilkan. Ini bukan salahmu dan mungkin tidak permanen: biasanya cukup coba lagi.',
     notFound: 'Halaman ini tidak ada',
+    notFoundHint:
+      'Alamatnya mungkin sudah lama, atau partai, profil, atau studi yang kamu cari sudah dihapus.',
+    incidentRef: 'Nomor insiden:',
     backHome: 'Kembali ke beranda',
     playAGame: 'Main satu partai',
   },
@@ -1719,6 +1839,8 @@ export const id: Traduction = {
     scoreAgainst: '(sekitar pukul {heure}).',
     serverHour:
       'Waktu server, bukan waktumu: zona waktu tidak disimpan. Selisihnya tetap berarti, jam persisnya kurang.',
+    clickToExplain:
+      'Nama pembukaan, kontrol waktu, atau permainan akhir bisa dibuka: di sana ada artinya.',
     endings: {
       checkmate: 'Skakmat',
       resigned: 'Menyerah',
@@ -2211,6 +2333,7 @@ export const id: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Langkahnya {coup}. Mainkan untuk melanjutkan.',
     showMe: 'Tunjukkan',
     finish: 'Selesai',
     carryOn: 'Lanjutkan',
@@ -2634,6 +2757,29 @@ export const id: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Apa yang diubah langkah terakhir lawan?',
+      comment:
+        'Petak yang kosong, garis yang terbuka, buah yang kini menyerang sesuatu yang baru. Langkah selalu melakukan sesuatu, bahkan yang buruk.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Apa yang sedang diserang lawan?',
+      comment:
+        'Periksa buah-buahmu: mana yang diserang, mana yang dijaga, dan oleh apa. Buah yang diserang dua kali dan dijaga sekali akan hilang.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Apa yang dibiarkan tanpa penjagaan oleh langkahku?',
+      comment:
+        'Buah yang kamu gerakkan tidak lagi menjaga yang tadi dijaganya, dan petak barunya bisa diserang. Di bawah 1200, inilah kesalahan yang paling banyak menghabiskan poin.',
+    },
+    's-il-joue-le': {
+      question: 'Tahankah terhadap langkah paling menyebalkan?',
+      comment:
+        'Satu langkah untuk diperiksa: yang paling agresif. Sekak, pemakanan, ancaman mat. Kalau tahan terhadap itu, berarti tahan.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2653,6 +2799,7 @@ export const id: Traduction = {
     learn: 'Belajar',
     levelTest: 'Tes level',
     tier: 'Tingkatmu',
+    principles: 'Prinsip dan daftar periksa',
     career: 'Karier',
     leaderboard: 'Papan peringkat',
     community: 'Komunitas',
@@ -2687,7 +2834,10 @@ export const id: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait tidak bisa dimulai',
+    blurb: 'Aplikasinya sendiri mengalami masalah. Mencoba lagi memuat ulang semuanya.',
     retry: 'Coba lagi',
+    reference: 'Nomor insiden:',
   },
 
   bits: {

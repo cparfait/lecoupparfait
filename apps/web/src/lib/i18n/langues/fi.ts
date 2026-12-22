@@ -24,6 +24,8 @@ export const fi: Traduction = {
     analysis: 'Analysoi',
     vision: 'Laudan hahmotus',
     glossary: 'Sanasto',
+    glossaryIntro:
+      '{n} käsitettä selitettynä yksinkertaisesti: säännöt, materiaali, pelin vaiheet ja kuviot, jotka valmentaja osaa tunnistaa ja nimetä peleistäsi. Niistä {illustres} näkyy laudalla: nimen vieressä on piste. Jokaisen sanan oikealla puolella oleva kaiutin lukee selityksen ääneen.',
     famRegles: 'Säännöt',
     famPieces: 'Nappulat ja materiaali',
     famPhases: 'Pelin vaiheet',
@@ -51,6 +53,7 @@ export const fi: Traduction = {
     updatesAvailable: 'Päivityksiä saatavilla: {n}',
     vsComputer: 'Tietokonetta vastaan',
     vsFriend: 'Toista pelaajaa vastaan',
+    lichess: 'Lichess-pelaajaa vastaan',
     localGame: 'Kaksi samalla näytöllä',
     correspondence: 'Kirjeshakkipelini',
     tournaments: 'Turnaukset',
@@ -69,6 +72,7 @@ export const fi: Traduction = {
     arbiter: 'Tuomarin muistilappu',
     vsComputerHint: '20 tasoa, 7 persoonaa',
     vsFriendHint: 'linkki tai useita päiviä siirtoa kohti',
+    lichessHint: 'oikeita vastustajia mihin aikaan tahansa',
     localGameHint: 'kaksi pelaajaa, yksi laite',
     clockHint: 'kello peliisi oikealla laudalla',
     eloCalculatorHint: 'mitä turnaus antaa tai maksaa',
@@ -90,6 +94,7 @@ export const fi: Traduction = {
     puzzlesHint: 'taktiikkaa tasollasi',
     puzzleRushHint: 'niin monta kuin ehdit, kelloa vastaan',
     puzzleDuel: 'Tehtäväkaksintaistelu',
+    puzzleDuelHint: 'kaveria vastaan kolmessa minuutissa',
     dailyChallengeHint: 'sama asema kaikille',
     analyseGameHint: 'siirto siirrolta, perusteluineen',
     studiesHint: 'kommentoidut asemasi',
@@ -586,9 +591,41 @@ export const fi: Traduction = {
     level: '· taso {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analyysi {n}/{total}',
+    centipawnsLost: '{n} senttisotilasta menetetty',
+    title: 'Siirtojen laatu',
+    acplTitle: 'Keskimääräinen menetys siirtoa kohti senttisotilaina: sotilas on sadan arvoinen.',
+    hideDetail: 'Piilota yksityiskohdat',
+    showDetail: 'Näytä yksityiskohdat siirto siirrolta',
+  },
+
   guided2: {
+    foundIt: 'Löytyi: se oli oikea siirto.',
+    startPosition: 'Alkuasema. Aloita painamalla ”Seuraava”.',
+    otherSide: 'Katso lautaa toiselta puolelta',
+    seeAnswer: 'Näytä vastaus',
+    endOfGame: 'Peli päättyi',
     skip: 'Ohita',
     next: 'Seuraava',
+  },
+
+  next2: {
+    title: 'Mitä seuraavaksi?',
+    andMistakes: ' ja {n} vakavaa virhettä.',
+    andOneMistake: ' ja {n} vakava virhe.',
+    noSeriousMistake: ' ei vakavia virheitä, mutta ei tarkkuuttakaan.',
+    phaseLine: '{phase}: tarkkuus {taux} %, siirtoja {coups},{suite}',
+    costliestPhase: 'Tämä vaihe tuli sinulle kalleimmaksi.',
+    whereItRecurs: 'Asemia, joissa tämä kuvio toistuu',
+    whatProgresses: 'Mikä vie sinua eteenpäin tasollasi',
+  },
+
+  guided: {
+    lostGround: 'Tässä asemasi heikkeni. Etsi parempi siirto.',
+    tryFirst: 'Pelaa siirto, joka olisi pitänyt pelata, suoraan laudalla.',
+    trySecond: 'Ei tuo. Katso, mitä vastustaja uhkaa ja mikä on suojaamatta.',
+    tryMore: 'Ei vieläkään: {n} yritystä. Vastaus odottaa, jos haluat mieluummin nähdä sen.',
   },
 
   moves: {
@@ -603,6 +640,12 @@ export const fi: Traduction = {
     firstMove: 'Ensimmäinen siirto (Home)',
     previousArrow: 'Edellinen siirto (vasen nuoli)',
     nextArrow: 'Seuraava siirto (oikea nuoli)',
+  },
+
+  gate: {
+    stillFree:
+      'Pelaaminen, oppiminen, tehtävät ja pelien analysointi ovat täysin vapaita, eikä mitään tarvitse luoda. Tili on ilmainen: nimi ja salasana, sähköposti on vapaaehtoinen.',
+    lookAnyway: 'Katso silti',
   },
 
   appli: {
@@ -702,7 +745,10 @@ export const fi: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Jo tehty: luet tätä asennetusta sovelluksesta.',
     ios: 'iPhonessa ja iPadissa: jaa, sitten ”Lisää Koti-valikkoon”. Se avaa myös ilmoitukset.',
+    blurb:
+      'Kuvake aloitusnäytöllä, koko näyttö, ei osoitepalkkia eikä mitään ladattavaa kaupasta: sama sivusto.',
     manual: 'Etsi selaimen valikosta ”Asenna” tai ”Lisää aloitusnäyttöön”.',
   },
 
@@ -999,12 +1045,14 @@ export const fi: Traduction = {
     chaptersCount: 'lukuja: {n}',
     chapterHeading: 'Luku {n}',
     palierTitle: 'Tasosi',
+    principesTitle: 'Periaatteet ja muistilista',
     ecouteTitle: 'Kuuntele ohjelma',
     seanceTitle: 'Harjoituspeli',
     chapters: 'Luvut',
     start: 'Aloita',
     resume: 'Jatka',
     nextLesson: 'Seuraava oppitunti',
+    previousLesson: 'Edellinen oppitunti',
     correct: 'Oikein!',
     showMe: 'Näytä se',
     levels: {
@@ -1016,29 +1064,51 @@ export const fi: Traduction = {
 
   train: {
     title: 'Harjoittele',
+    intro:
+      'Samat asemat, neljä tapaa käyttää niitä: etsi oikea siirto, tunnista se nopeasti, ratkaise yksi päivässä tai mittaa tasosi.',
     puzzles: 'Tehtävät',
+    puzzlesBlurb:
+      'Yksi asema, yksi löydettävä siirto. Vaikeus seuraa sinua, eikä virhe sulje tehtävää.',
+    puzzlesDetail: '6 miljoonaa asemaa · 12 teemaa · oma vahvuusluku',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Niin monta asemaa kuin ehdit ennen ajan loppumista. Tässä ei enää lasketa, vaan tunnistetaan.',
+    rushDetail: '3 minuuttia, 5 minuuttia tai selviytyminen · kolme virhettä, ja kierros päättyy',
     daily: 'Päivän haaste',
+    dailyBlurb: 'Yksi ainoa asema, sama kaikille tasollasi. Seuraava tulee keskiyöllä.',
+    dailyDetail: 'Lasketaan putkeen ja päivän tehtäviin',
     dailyDone: 'tehty',
     levelTest: 'Tasotesti',
+    levelTestBlurb:
+      'Kaksitoista asemaa, vaikeampia tai helpompia vastaustesi mukaan. Lopuksi arvioitu taso ja se, mitä kannattaa harjoitella.',
+    levelTestDetail: 'Kuusi minuuttia · ei vaikuta Eloon eikä tehtävälukuusi',
   },
 
   progress: {
     title: 'Kehity',
+    intro:
+      'Oppitunnit ja ura oppimiseen, asemat harjoitteluun, hakuteokset käden ulottuvilla. Tasosi kertoo, mistä aloittaa.',
+    metaDesc: 'Tasosi, tasotesti, ohjatut oppitunnit, ura ja tehtävät yhdessä paikassa.',
     palier: 'Tasosi',
     palierBlurb:
       'Mikä maksaa tasollasi eniten pisteitä ja mitkä kuviot jäävät sinulta huomaamatta.',
+    palierDetail: 'Vahvuuslukusi tai tasotestin perusteella',
     levelTest: 'Tasotesti',
     levelTestBlurb:
       'Asemia, jotka vaikeutuvat tai helpottuvat vastaustesi mukaan. Lopuksi taso ja harjoiteltavaa.',
+    levelTestDetail: 'Ei vaikuta Eloon eikä tehtävälukuusi',
     lessons: 'Ohjatut oppitunnit',
     lessonsBlurb: 'Lauta, ääni, joka selittää joka siirron, eikä mitään ole lukittu.',
+    lessonsDetail: '{n} oppituntia säännöistä avausvalikoimaan',
     career: 'Ura',
     careerBlurb: 'Lukuja läpäistäväksi: jokaisessa oppitunti, tehtäviä ja kaksintaistelu.',
+    careerDetail: 'Vaatii tilin, jotta edistyminen tallentuu',
     puzzles: 'Tehtävät',
     puzzlesBlurb: 'Yksi asema, yksi siirto löydettäväksi. Vaikeus seuraa sinua.',
+    puzzlesDetail: 'Virhe ei lopeta tehtävää',
     daily: 'Päivän haaste',
     dailyBlurb: 'Sama asema kaikille tasollasi. Seuraava tulee keskiyöllä.',
+    dailyDetail: 'Lasketaan putkeesi',
     dailyDone: 'tehty',
   },
 
@@ -1084,6 +1154,8 @@ export const fi: Traduction = {
       'Luvut eroavat, ja se on normaalia: tehtävä kertoo, että jotain on löydettävissä, peli ei koskaan. Käytä ensimmäistä vastustajiin, toista harjoituksiin.',
     yourTier: 'Tasosi',
     firstOpponentBefore: 'Ensimmäinen ehdotettu tietokonevastustaja:',
+    firstOpponentAfter:
+      'Kaikki {paliers} tasoa ovat valittavissa liukusäätimellä kumpaankin suuntaan, ja vahvuuslukusi muuttuu vain pelaamalla.',
     whatProgresses: 'Mikä vie minua nyt eteenpäin',
     playAtThisLevel: 'Pelaa tällä tasolla',
     retake: 'Tee testi uudelleen',
@@ -1131,8 +1203,28 @@ export const fi: Traduction = {
   },
 
   principles: {
+    title: 'Periaatteet ja muistilista',
+    intro:
+      'Neljä kysymystä ennen siirtoa ja {n} ohjaavaa periaatetta, joista jokaisen mukana on tapaus, johon se ei päde.',
+    theMemo: 'muistilista',
+    beforeEveryMove: 'Ennen jokaista siirtoa.',
+    memoHint:
+      'Kymmenen sekuntia, tässä järjestyksessä. Ensimmäinen kysymys on tärkein ja useimmin unohdettu: heikoilla tasoilla yleisin virhe on pelata omaa suunnitelmaa katsomatta vastapuolen siirtoa.',
+    showInGame: 'Näytä muistilista pelieni aikana',
+    showInGameHint:
+      'Taitettava paneeli laudan alla tietokonetta vastaan. Sulje se, kun tapa on opittu: se on jokaisen avun tarkoitus.',
+    listTitle: 'Periaatteet ja niiden poikkeukset',
+    shownCount: 'Näkyvissä {n}',
     opening: 'Avaus',
+    endgame: 'Loppupeli',
+    positional: 'Asemapeli',
+    phase: 'Pelin vaihe',
     allPhases: 'Kaikki',
+    middlegameShort: 'Keskipeli',
+    practise: 'Käytännössä',
+    practiseHint:
+      'Luettu periaate ei muuta mitään; kaksikymmentä kertaa peräkkäin käytetty periaate muuttaa kaiken. Juuri siksi opetuspelit ilmoittavat teeman ennen alkua.',
+    readAloud: 'Jokaisen periaatteen voi kuunnella: kaiutin oikealla.',
   },
 
   elo: {
@@ -1167,9 +1259,29 @@ export const fi: Traduction = {
   },
 
   listen: {
+    stepHeader: 'vaihe {n} / {total}',
+    playing: 'toistetaan',
+    paused: 'tauolla',
+    stepOf: 'vaihe {n} / {total}',
     title: 'Kuuntele ohjelma',
+    intro:
+      'Ohjelma ääneen luettuna, mihinkään koskematta: valmentaja puhuu, lauta seuraa, ja seuraava vaihe tulee, kun lause loppuu. Kertaamiseen muun tekemisen ohessa.',
+    revisionBefore:
+      'Vaiheet, joissa yleensä pyydetään siirtoa, pelataan puolestasi: kuuntelet ratkaisun etkä etsi sitä. Tämä on siis',
+    revisionStrong: 'kertausta',
+    revisionMiddle: ', ei oppimista. Käy ensin läpi',
+    revisionLink: 'ohjatut oppitunnit',
+    revisionAfter: 'ja kuuntele ne vasta sitten.',
+    wholeCurriculum: 'Koko ohjelma',
+    wouldAskYou: 'Oppitunnilla tässä pyydettäisiin: {consigne}. Siirto pelataan puolestasi.',
+    previousStep: 'Edellinen vaihe',
+    nextStep: 'Seuraava vaihe',
     pause: 'Tauko',
+    listen: 'Kuuntele',
+    previousLesson: 'Edellinen oppitunti',
     nextLesson: 'Seuraava oppitunti',
+    doItForReal:
+      'Kiinnostaako tämä oppitunti? Tee se oikeasti: {lecon}. Mieleen jää se, minkä pelasi, ei se, minkä kuuli.',
   },
 
   puzzles: {
@@ -1265,6 +1377,7 @@ export const fi: Traduction = {
 
   coach: {
     opening: 'Avaus',
+    endgame: 'Loppupeli',
     stop: 'Lopeta',
   },
 
@@ -1497,7 +1610,11 @@ export const fi: Traduction = {
 
   errors: {
     somethingWrong: 'Jokin meni pieleen',
+    somethingWrongHint:
+      'Näyttöä ei voitu näyttää. Vika ei ole sinussa eikä luultavasti pysyvä: uusi yritys yleensä riittää.',
     notFound: 'Tätä sivua ei ole',
+    notFoundHint: 'Osoite voi olla vanha, tai etsimäsi peli, profiili tai tutkielma on poistettu.',
+    incidentRef: 'Häiriön tunnus:',
     backHome: 'Takaisin etusivulle',
     playAGame: 'Pelaa peli',
   },
@@ -1709,6 +1826,8 @@ export const fi: Traduction = {
     scoreAgainst: '(noin klo {heure}).',
     serverHour:
       'Palvelimen aika, ei sinun: aikavyöhykkeitä ei tallenneta. Ero kertoo silti jotain, tarkka tunti vähemmän.',
+    clickToExplain:
+      'Avauksen, miettimisajan tai loppupelin nimen voi avata: sieltä näet, mitä se tarkoittaa.',
     endings: {
       checkmate: 'Matti',
       resigned: 'Luovutus',
@@ -2199,6 +2318,7 @@ export const fi: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Siirto oli {coup}. Jatka pelaamalla se.',
     showMe: 'Näytä se',
     finish: 'Lopeta',
     carryOn: 'Jatka',
@@ -2621,6 +2741,29 @@ export const fi: Traduction = {
     paceBlitz: 'Pikashakki',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Mitä vastustajan viime siirto muutti?',
+      comment:
+        'Vapautunut ruutu, avautunut linja, nappula, joka uhkaa nyt jotain uutta. Siirto tekee aina jotain, huonokin.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Mitä uhataan?',
+      comment:
+        'Käy nappulasi läpi: mitä uhataan, mitkä on suojattu ja millä. Kahdesti uhattu ja kerran suojattu nappula on menetetty.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Mitä siirtoni jättää suojatta?',
+      comment:
+        'Siirtämäsi nappula ei enää suojaa sitä, mitä se suojasi, ja sen uutta ruutua voidaan uhata. Alle 1200:n tasolla tämä virhe maksaa eniten pisteitä.',
+    },
+    's-il-joue-le': {
+      question: 'Kestääkö tämä ikävimmän siirron?',
+      comment:
+        'Yksi siirto tutkittavana: hyökkäävin mahdollinen. Shakki, lyönti, mattiuhka. Jos se kestetään, asema kestää.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2640,6 +2783,7 @@ export const fi: Traduction = {
     learn: 'Opi',
     levelTest: 'Tasotesti',
     tier: 'Tasosi',
+    principles: 'Periaatteet ja muistilista',
     career: 'Ura',
     leaderboard: 'Tulostaulukko',
     community: 'Yhteisö',
@@ -2674,7 +2818,10 @@ export const fi: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait ei käynnistynyt',
+    blurb: 'Ongelma syntyi itse sovelluksessa. Uusi yritys lataa kaiken alusta.',
     retry: 'Yritä uudelleen',
+    reference: 'Häiriön tunnus:',
   },
 
   bits: {

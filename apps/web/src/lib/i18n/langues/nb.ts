@@ -24,6 +24,8 @@ export const nb: Traduction = {
     analysis: 'Analyser',
     vision: 'Brettsyn',
     glossary: 'Ordliste',
+    glossaryIntro:
+      '{n} begreper forklart med enkle ord: reglene, materialet, fasene i partiet og motivene treneren kan kjenne igjen og navngi i partiene dine. {illustres} av dem vises på et brett: navnet har en prikk. Høyttaleren til høyre for hvert ord leser forklaringen høyt.',
     famRegles: 'Regler',
     famPieces: 'Brikker og materiell',
     famPhases: 'Partiets faser',
@@ -51,6 +53,7 @@ export const nb: Traduction = {
     updatesAvailable: '{n} oppdatering(er) tilgjengelig',
     vsComputer: 'Mot datamaskinen',
     vsFriend: 'Mot noen',
+    lichess: 'Mot en spiller på Lichess',
     localGame: 'To ved samme skjerm',
     correspondence: 'Mine korrespondansepartier',
     tournaments: 'Turneringer',
@@ -69,6 +72,7 @@ export const nb: Traduction = {
     arbiter: 'Dommerens huskelapp',
     vsComputerHint: '20 nivåer, 7 personligheter',
     vsFriendHint: 'en lenke, eller flere dager per trekk',
+    lichessHint: 'ekte motstandere, døgnet rundt',
     localGameHint: 'to spillere, én enhet',
     clockHint: 'klokken til partiet ditt på et ekte brett',
     eloCalculatorHint: 'hva en turnering gir eller koster deg',
@@ -90,6 +94,7 @@ export const nb: Traduction = {
     puzzlesHint: 'taktikk på ditt nivå',
     puzzleRushHint: 'så mange du klarer, mot klokken',
     puzzleDuel: 'Oppgaveduell',
+    puzzleDuelHint: 'mot en venn, på tre minutter',
     dailyChallengeHint: 'samme stilling for alle',
     analyseGameHint: 'trekk for trekk, med begrunnelser',
     studiesHint: 'dine kommenterte stillinger',
@@ -584,9 +589,41 @@ export const nb: Traduction = {
     level: '· nivå {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analyse {n}/{total}',
+    centipawnsLost: '{n} centibønder tapt',
+    title: 'Kvaliteten på trekkene',
+    acplTitle: 'Gjennomsnittlig tap per trekk i centibønder: en bonde er verdt hundre.',
+    hideDetail: 'Skjul detaljene',
+    showDetail: 'Vis detaljer trekk for trekk',
+  },
+
   guided2: {
+    foundIt: 'Funnet: det var trekket.',
+    startPosition: 'Utgangsstillingen. Trykk på «Neste» for å begynne.',
+    otherSide: 'Se brettet fra den andre siden',
+    seeAnswer: 'Se svaret',
+    endOfGame: 'Partiet er slutt',
     skip: 'Hopp over',
     next: 'Neste',
+  },
+
+  next2: {
+    title: 'Hva nå?',
+    andMistakes: ' og {n} alvorlige feil.',
+    andOneMistake: ' og {n} alvorlig feil.',
+    noSeriousMistake: ' uten alvorlige feil, men også uten presisjon.',
+    phaseLine: '{phase} – {taux} % presisjon over {coups} trekk,{suite}',
+    costliestPhase: 'Det er fasen som kostet deg mest.',
+    whereItRecurs: 'Stillinger der motivet går igjen',
+    whatProgresses: 'Det som fører deg videre på ditt nivå',
+  },
+
+  guided: {
+    lostGround: 'Her tapte du terreng. Din tur til å finne noe bedre.',
+    tryFirst: 'Spill trekket du burde ha spilt, rett på brettet.',
+    trySecond: 'Ikke det. Se hva motstanderen truer med, og hva som står udekket.',
+    tryMore: 'Fortsatt ikke: {n} forsøk. Svaret venter hvis du heller vil se det.',
   },
 
   moves: {
@@ -601,6 +638,12 @@ export const nb: Traduction = {
     firstMove: 'Første trekk (Home)',
     previousArrow: 'Forrige trekk (venstrepil)',
     nextArrow: 'Neste trekk (høyrepil)',
+  },
+
+  gate: {
+    stillFree:
+      'Å spille, lære, løse puzzles og analysere partiene dine er helt fritt, uten å opprette noe. Kontoen er gratis: et navn, et passord, og e-postadressen er valgfri.',
+    lookAnyway: 'Se likevel',
   },
 
   appli: {
@@ -700,7 +743,10 @@ export const nb: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Allerede gjort: du leser dette i den installerte appen.',
     ios: 'På iPhone og iPad: trykk på del, så «Legg til på Hjem-skjerm». Det slår også på varsler.',
+    blurb:
+      'Et ikon på hjemskjermen, fullskjerm, ingen adresselinje og ingenting å laste ned fra en butikk: det er samme nettsted.',
     manual: 'Se etter «Installer» eller «Legg til på startskjermen» i nettlesermenyen.',
   },
 
@@ -998,12 +1044,14 @@ export const nb: Traduction = {
     chaptersCount: 'kapitler: {n}',
     chapterHeading: 'Kapittel {n}',
     palierTitle: 'Trinnet ditt',
+    principesTitle: 'Prinsipper og huskeliste',
     ecouteTitle: 'Lytt til kurset',
     seanceTitle: 'Treningsparti',
     chapters: 'Kapitler',
     start: 'Begynn',
     resume: 'Fortsett',
     nextLesson: 'Neste leksjon',
+    previousLesson: 'Forrige leksjon',
     correct: 'Riktig!',
     showMe: 'Vis meg',
     levels: {
@@ -1015,28 +1063,52 @@ export const nb: Traduction = {
 
   train: {
     title: 'Trening',
+    intro:
+      'De samme stillingene, fire måter å bruke dem på: finn riktig trekk, kjenn det raskt igjen, løs én om dagen – eller mål nivået ditt.',
     puzzles: 'Sjakkoppgaver',
+    puzzlesBlurb:
+      'Én stilling, ett trekk å finne. Vanskelighetsgraden følger din, og en feil lukker ikke oppgaven.',
+    puzzlesDetail: '6 millioner stillinger · 12 temaer · personlig rating',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Så mange stillinger som mulig før tiden er ute. Her regner man ikke lenger, man kjenner igjen.',
+    rushDetail: '3 minutter, 5 minutter eller overlevelse · tre feil, og runden er over',
     daily: 'Dagens utfordring',
+    dailyBlurb:
+      'Én enkelt stilling, den samme for alle på ditt nivå. Den neste kommer ved midnatt.',
+    dailyDetail: 'Teller for rekken og dagens oppdrag',
     dailyDone: 'gjort',
     levelTest: 'Nivåtest',
+    levelTestBlurb:
+      'Tolv stillinger, vanskeligere eller lettere etter svarene dine. Til slutt et anslått nivå og hva du bør jobbe med.',
+    levelTestDetail: 'Seks minutter · rører verken Elo eller puzzleratingen din',
   },
 
   progress: {
     title: 'Bli bedre',
+    intro:
+      'Leksjoner og karriere for å lære, stillinger for å øve, oppslagsverk for hånden. Trinnet ditt sier hvor du skal begynne.',
+    metaDesc:
+      'Trinnet ditt, nivåtesten, veiledede leksjoner, karrieren og puzzles samlet på ett sted.',
     palier: 'Trinnet ditt',
     palierBlurb: 'Det som koster flest poeng på ditt nivå, og motivene du overser.',
+    palierDetail: 'Ut fra ratingen din eller nivåtesten',
     levelTest: 'Nivåtest',
     levelTestBlurb:
       'Stillinger som blir vanskeligere eller lettere etter svarene dine. Til slutt et trinn og hva du bør øve på.',
+    levelTestDetail: 'Rører verken Elo eller puzzleratingen din',
     lessons: 'Veiledede leksjoner',
     lessonsBlurb: 'Et brett, en stemme som forklarer hvert trekk, og ingenting er låst.',
+    lessonsDetail: '{n} leksjoner, fra reglene til et åpningsrepertoar',
     career: 'Karriere',
     careerBlurb: 'Kapitler å klare, hvert med en leksjon, oppgaver og en duell.',
+    careerDetail: 'Krever en konto, så fremgangen lagres',
     puzzles: 'Sjakkoppgaver',
     puzzlesBlurb: 'En stilling, ett trekk å finne. Vanskelighetsgraden følger deg.',
+    puzzlesDetail: 'En feil avslutter ikke oppgaven',
     daily: 'Dagens utfordring',
     dailyBlurb: 'Samme stilling for alle på ditt nivå. Den neste kommer ved midnatt.',
+    dailyDetail: 'Teller for rekken din',
     dailyDone: 'gjort',
   },
 
@@ -1083,6 +1155,8 @@ export const nb: Traduction = {
       'De to tallene er ulike, og det er normalt: en oppgave sier at det er noe å finne, et parti aldri. Bruk det første til motstandere, det andre til øvelser.',
     yourTier: 'Trinnet ditt',
     firstOpponentBefore: 'Første foreslåtte motstander mot datamaskinen:',
+    firstOpponentAfter:
+      'Alle {paliers} trinn kan nås med glidebryteren i begge retninger, og ratingen din endres bare når du spiller.',
     whatProgresses: 'Det som hjelper meg nå',
     playAtThisLevel: 'Spill på dette nivået',
     retake: 'Ta testen på nytt',
@@ -1130,8 +1204,28 @@ export const nb: Traduction = {
   },
 
   principles: {
+    title: 'Prinsipper og huskeliste',
+    intro:
+      'Fire spørsmål før du trekker, og {n} ledende prinsipper, hvert med tilfellet der det ikke gjelder.',
+    theMemo: 'huskelisten',
+    beforeEveryMove: 'Før hvert trekk.',
+    memoHint:
+      'Ti sekunder, i denne rekkefølgen. Det første spørsmålet er det viktigste og det mest oversette: på lave nivåer er den vanligste feilen å følge sin egen plan uten å ha sett på trekket til motstanderen.',
+    showInGame: 'Vis huskelisten under partiene mine',
+    showInGameHint:
+      'Et sammenleggbart panel under brettet, mot datamaskinen. Slå det av når det er blitt en vane: det er meningen med all hjelp.',
+    listTitle: 'Prinsippene og unntakene deres',
+    shownCount: '{n} vises',
     opening: 'Åpning',
+    endgame: 'Sluttspill',
+    positional: 'Posisjonsspill',
+    phase: 'Fase i partiet',
     allPhases: 'Alt',
+    middlegameShort: 'Midtspill',
+    practise: 'Bruk dem i praksis',
+    practiseHint:
+      'Et prinsipp man leser, endrer ingenting; et prinsipp man har brukt tjue ganger på rad, endrer alt. Nettopp derfor kunngjør undervisningspartiene et tema før de begynner.',
+    readAloud: 'Hvert prinsipp kan leses høyt: høyttaleren til høyre.',
   },
 
   elo: {
@@ -1166,9 +1260,29 @@ export const nb: Traduction = {
   },
 
   listen: {
+    stepHeader: 'trinn {n} / {total}',
+    playing: 'spiller av',
+    paused: 'satt på pause',
+    stepOf: 'trinn {n} / {total}',
     title: 'Lytt til kurset',
+    intro:
+      'Kurset lest høyt, uten at du rører noe: treneren snakker, brettet følger med, neste trinn kommer når setningen er slutt. For å repetere mens du gjør noe annet.',
+    revisionBefore:
+      'Trinnene der du vanligvis må trekke, spilles for deg: du hører løsningen i stedet for å lete etter den. Dette er altså',
+    revisionStrong: 'repetisjon',
+    revisionMiddle: ', ikke læring. Ta først',
+    revisionLink: 'de veiledede leksjonene',
+    revisionAfter: 'og lytt til dem etterpå.',
+    wholeCurriculum: 'Hele kurset',
+    wouldAskYou: 'I leksjonen ville du her blitt bedt om: {consigne}. Trekket spilles for deg.',
+    previousStep: 'Forrige trinn',
+    nextStep: 'Neste trinn',
     pause: 'Pause',
+    listen: 'Lytt',
+    previousLesson: 'Forrige leksjon',
     nextLesson: 'Neste leksjon',
+    doItForReal:
+      'Er leksjonen noe for deg? Ta den på ordentlig: {lecon}. Man husker det man har spilt, ikke det man har hørt.',
   },
 
   puzzles: {
@@ -1265,6 +1379,7 @@ export const nb: Traduction = {
 
   coach: {
     opening: 'Åpning',
+    endgame: 'Sluttspill',
     stop: 'Stopp',
   },
 
@@ -1498,7 +1613,12 @@ export const nb: Traduction = {
 
   errors: {
     somethingWrong: 'Noe gikk galt',
+    somethingWrongHint:
+      'Skjermen kunne ikke vises. Det er ikke din feil og sannsynligvis ikke varig: vanligvis er det nok å prøve igjen.',
     notFound: 'Denne siden finnes ikke',
+    notFoundHint:
+      'Adressen er kanskje gammel, eller partiet, profilen eller studien du leter etter, er slettet.',
+    incidentRef: 'Hendelsesnummer:',
     backHome: 'Tilbake til forsiden',
     playAGame: 'Spill et parti',
   },
@@ -1710,6 +1830,8 @@ export const nb: Traduction = {
     scoreAgainst: '(rundt kl. {heure}).',
     serverHour:
       'Tjenerens tid, ikke din: tidssoner lagres ikke. Forskjellen sier likevel noe, det nøyaktige klokkeslettet mindre.',
+    clickToExplain:
+      'Navnet på en åpning, en betenkningstid eller et sluttspill kan åpnes: der står det hva det betyr.',
     endings: {
       checkmate: 'Sjakkmatt',
       resigned: 'Oppgitt',
@@ -2203,6 +2325,7 @@ export const nb: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Trekket var {coup}. Spill det for å fortsette.',
     showMe: 'Vis meg',
     finish: 'Avslutt',
     carryOn: 'Fortsett',
@@ -2624,6 +2747,29 @@ export const nb: Traduction = {
     paceBlitz: 'Lynsjakk',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Hva endret motstanderens siste trekk?',
+      comment:
+        'Et ledig felt, en åpen linje, en brikke som nå angriper noe nytt. Et trekk gjør alltid noe, selv et dårlig.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Hva blir angrepet?',
+      comment:
+        'Gå gjennom brikkene dine: hvilke er angrepet, hvilke er dekket, og av hva. En brikke som er angrepet to ganger og dekket én, er tapt.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Hva etterlater trekket mitt udekket?',
+      comment:
+        'Brikken du flytter, dekker ikke lenger det den dekket, og det nye feltet kan være angrepet. Under 1200 er dette feilen som koster flest poeng.',
+    },
+    's-il-joue-le': {
+      question: 'Holder det mot det mest ubehagelige trekket?',
+      comment:
+        'Ett trekk å undersøke: det mest aggressive som finnes. En sjakk, et slag, en matt-trussel. Holder det mot det, så holder det.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2643,6 +2789,7 @@ export const nb: Traduction = {
     learn: 'Lær',
     levelTest: 'Nivåtest',
     tier: 'Trinnet ditt',
+    principles: 'Prinsipper og huskeliste',
     career: 'Karriere',
     leaderboard: 'Rangliste',
     community: 'Fellesskap',
@@ -2677,7 +2824,10 @@ export const nb: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait kunne ikke starte',
+    blurb: 'Selve appen støtte på et problem. Et nytt forsøk laster alt på nytt.',
     retry: 'Prøv igjen',
+    reference: 'Hendelsesnummer:',
   },
 
   bits: {

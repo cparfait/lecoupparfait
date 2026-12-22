@@ -24,6 +24,8 @@ export const vi: Traduction = {
     analysis: 'Phân tích',
     vision: 'Nhìn bàn cờ',
     glossary: 'Thuật ngữ',
+    glossaryIntro:
+      '{n} thuật ngữ giải thích bằng lời đơn giản: luật chơi, lực lượng, các giai đoạn ván cờ và những mẫu mà huấn luyện viên nhận ra và gọi tên được trong ván của bạn. {illustres} thuật ngữ có minh họa trên bàn cờ: tên có một dấu chấm. Loa bên phải mỗi từ đọc to phần giải thích.',
     famRegles: 'Luật chơi',
     famPieces: 'Quân cờ và lực lượng',
     famPhases: 'Các giai đoạn của ván cờ',
@@ -51,6 +53,7 @@ export const vi: Traduction = {
     updatesAvailable: 'Có {n} bản cập nhật',
     vsComputer: 'Đấu với máy',
     vsFriend: 'Đấu với người khác',
+    lichess: 'Với người chơi trên Lichess',
     localGame: 'Hai người trên màn hình này',
     correspondence: 'Ván cờ thư của tôi',
     tournaments: 'Giải đấu',
@@ -69,6 +72,7 @@ export const vi: Traduction = {
     arbiter: 'Sổ tay trọng tài',
     vsComputerHint: '20 cấp độ, 7 tính cách',
     vsFriendHint: 'một liên kết, hoặc nhiều ngày mỗi nước',
+    lichessHint: 'đối thủ thật, bất cứ giờ nào',
     localGameHint: 'hai người chơi, một thiết bị',
     clockHint: 'đồng hồ cho ván cờ trên bàn thật',
     eloCalculatorHint: 'một giải đấu cho hay lấy của bạn bao nhiêu',
@@ -90,6 +94,7 @@ export const vi: Traduction = {
     puzzlesHint: 'chiến thuật vừa sức bạn',
     puzzleRushHint: 'càng nhiều càng tốt, đua với đồng hồ',
     puzzleDuel: 'Đấu câu đố',
+    puzzleDuelHint: 'với bạn bè, trong ba phút',
     dailyChallengeHint: 'cùng một thế cờ cho mọi người',
     analyseGameHint: 'từng nước một, kèm lý do',
     studiesHint: 'các thế cờ có chú thích của bạn',
@@ -583,9 +588,41 @@ export const vi: Traduction = {
     level: '· cấp {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'phân tích {n}/{total}',
+    centipawnsLost: 'mất {n} phần trăm tốt',
+    title: 'Chất lượng nước đi',
+    acplTitle: 'Mức mất trung bình mỗi nước, tính bằng phần trăm tốt: một quân tốt là một trăm.',
+    hideDetail: 'Ẩn chi tiết',
+    showDetail: 'Hiện chi tiết từng nước',
+  },
+
   guided2: {
+    foundIt: 'Đúng rồi: chính là nước đó.',
+    startPosition: 'Thế ban đầu. Nhấn “Tiếp” để bắt đầu.',
+    otherSide: 'Xem bàn cờ từ phía bên kia',
+    seeAnswer: 'Xem đáp án',
+    endOfGame: 'Hết ván',
     skip: 'Bỏ qua',
     next: 'Tiếp',
+  },
+
+  next2: {
+    title: 'Giờ làm gì?',
+    andMistakes: ' và {n} lỗi nghiêm trọng.',
+    andOneMistake: ' và {n} lỗi nghiêm trọng.',
+    noSeriousMistake: ' không có lỗi nghiêm trọng nhưng cũng chưa chính xác.',
+    phaseLine: '{phase}: độ chính xác {taux}% trong {coups} nước,{suite}',
+    costliestPhase: 'Đây là giai đoạn khiến bạn mất nhiều nhất.',
+    whereItRecurs: 'Những thế cờ có lại mẫu này',
+    whatProgresses: 'Điều giúp bạn tiến bộ ở trình độ của mình',
+  },
+
+  guided: {
+    lostGround: 'Ở đây bạn mất ưu thế. Hãy tìm nước tốt hơn.',
+    tryFirst: 'Đi thẳng trên bàn cờ nước mà bạn nên đi.',
+    trySecond: 'Không phải nước đó. Xem đối phương đang dọa gì và quân nào chưa được bảo vệ.',
+    tryMore: 'Vẫn chưa đúng: đã thử {n} lần. Đáp án luôn sẵn nếu bạn muốn xem.',
   },
 
   moves: {
@@ -600,6 +637,12 @@ export const vi: Traduction = {
     firstMove: 'Nước đầu (Home)',
     previousArrow: 'Nước trước (mũi tên trái)',
     nextArrow: 'Nước sau (mũi tên phải)',
+  },
+
+  gate: {
+    stillFree:
+      'Chơi, học, giải câu đố và phân tích ván đều hoàn toàn tự do, không cần tạo gì. Tài khoản miễn phí: một tên, một mật khẩu, còn email thì tùy ý.',
+    lookAnyway: 'Vẫn xem',
   },
 
   appli: {
@@ -699,7 +742,10 @@ export const vi: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Đã xong: bạn đang đọc trong ứng dụng đã cài.',
     ios: 'Trên iPhone và iPad: chạm chia sẻ, rồi “Thêm vào MH chính”. Việc này cũng mở thông báo.',
+    blurb:
+      'Một biểu tượng trên màn hình chính, toàn màn hình, không thanh địa chỉ, và không cần tải gì từ cửa hàng: vẫn là trang này.',
     manual: 'Tìm “Cài đặt” hoặc “Thêm vào màn hình chính” trong menu trình duyệt.',
   },
 
@@ -994,12 +1040,14 @@ export const vi: Traduction = {
     chaptersCount: 'số chương: {n}',
     chapterHeading: 'Chương {n}',
     palierTitle: 'Bậc của bạn',
+    principesTitle: 'Nguyên tắc và danh sách kiểm tra',
     ecouteTitle: 'Nghe chương trình học',
     seanceTitle: 'Ván luyện tập',
     chapters: 'Chương',
     start: 'Bắt đầu',
     resume: 'Tiếp tục',
     nextLesson: 'Bài tiếp theo',
+    previousLesson: 'Bài trước',
     correct: 'Đúng rồi!',
     showMe: 'Chỉ cho tôi',
     levels: {
@@ -1011,28 +1059,51 @@ export const vi: Traduction = {
 
   train: {
     title: 'Luyện tập',
+    intro:
+      'Cùng những thế cờ đó, bốn cách dùng: tìm nước đúng, nhận ra thật nhanh, giải mỗi ngày một thế, hoặc đo trình độ của bạn.',
     puzzles: 'Câu đố',
+    puzzlesBlurb:
+      'Một thế cờ, một nước cần tìm. Độ khó theo sức của bạn, và đi sai không kết thúc bài tập.',
+    puzzlesDetail: '6 triệu thế cờ · 12 chủ đề · điểm số riêng',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Càng nhiều thế cờ càng tốt trước khi hết giờ. Ở đây không còn tính nữa, mà nhận ra.',
+    rushDetail: '3 phút, 5 phút hoặc sinh tồn · sai ba lần là hết lượt',
     daily: 'Thử thách trong ngày',
+    dailyBlurb:
+      'Chỉ một thế cờ, giống nhau cho mọi người cùng trình độ. Thế tiếp theo đến lúc nửa đêm.',
+    dailyDetail: 'Tính vào chuỗi và nhiệm vụ trong ngày',
     dailyDone: 'xong',
     levelTest: 'Kiểm tra trình độ',
+    levelTestBlurb:
+      'Mười hai thế cờ, khó hơn hay dễ hơn tùy câu trả lời. Cuối cùng là trình độ ước tính và những gì cần luyện.',
+    levelTestDetail: 'Sáu phút · không đổi Elo hay điểm câu đố của bạn',
   },
 
   progress: {
     title: 'Tiến bộ',
+    intro:
+      'Bài học và sự nghiệp để học, thế cờ để luyện, tài liệu trong tầm tay. Bậc của bạn cho biết nên bắt đầu từ đâu.',
+    metaDesc: 'Bậc của bạn, bài kiểm tra trình độ, bài học, sự nghiệp và câu đố, tất cả ở một nơi.',
     palier: 'Bậc của bạn',
     palierBlurb: 'Điều gì khiến bạn mất nhiều điểm nhất ở trình độ này và những mẫu bạn hay bỏ lỡ.',
+    palierDetail: 'Dựa trên điểm số hoặc bài kiểm tra trình độ',
     levelTest: 'Kiểm tra trình độ',
     levelTestBlurb:
       'Các thế cờ khó hơn hoặc dễ hơn tùy câu trả lời. Cuối cùng là bậc và điều cần luyện.',
+    levelTestDetail: 'Không đổi Elo hay điểm câu đố của bạn',
     lessons: 'Bài học có hướng dẫn',
     lessonsBlurb: 'Một bàn cờ, một giọng nói giải thích từng nước và không gì bị khóa.',
+    lessonsDetail: '{n} bài học, từ luật chơi đến bộ khai cuộc',
     career: 'Sự nghiệp',
     careerBlurb: 'Các chương cần vượt qua, mỗi chương có bài học, câu đố và một trận đấu.',
+    careerDetail: 'Cần tài khoản để lưu tiến độ',
     puzzles: 'Câu đố',
     puzzlesBlurb: 'Một thế cờ, một nước cần tìm. Độ khó theo bạn.',
+    puzzlesDetail: 'Đi sai không kết thúc bài tập',
     daily: 'Thử thách trong ngày',
     dailyBlurb: 'Cùng một thế cờ cho mọi người ở trình độ của bạn. Thế tiếp theo có lúc nửa đêm.',
+    dailyDetail: 'Tính vào chuỗi của bạn',
     dailyDone: 'xong',
   },
 
@@ -1079,6 +1150,8 @@ export const vi: Traduction = {
       'Hai con số khác nhau là bình thường: câu đố báo rằng có gì đó để tìm, ván cờ thì không. Dùng số đầu để chọn đối thủ, số sau để chọn bài tập.',
     yourTier: 'Bậc của bạn',
     firstOpponentBefore: 'Đối thủ máy đầu tiên được gợi ý:',
+    firstOpponentAfter:
+      'Cả {paliers} cấp vẫn chọn được bằng thanh trượt theo hai chiều, còn điểm số chỉ thay đổi khi chơi.',
     whatProgresses: 'Điều giúp tôi tiến bộ lúc này',
     playAtThisLevel: 'Chơi ở trình độ này',
     retake: 'Làm lại bài kiểm tra',
@@ -1126,8 +1199,28 @@ export const vi: Traduction = {
   },
 
   principles: {
+    title: 'Nguyên tắc và danh sách kiểm tra',
+    intro:
+      'Bốn câu hỏi trước khi đi và {n} nguyên tắc chỉ đạo, mỗi nguyên tắc kèm trường hợp không áp dụng.',
+    theMemo: 'danh sách kiểm tra',
+    beforeEveryMove: 'Trước mỗi nước đi.',
+    memoHint:
+      'Mười giây, theo thứ tự này. Câu hỏi đầu quan trọng nhất và hay bị quên nhất: ở trình độ thấp, lỗi thường gặp nhất là theo kế hoạch của mình mà không nhìn nước của đối phương.',
+    showInGame: 'Hiện danh sách trong các ván của tôi',
+    showInGameHint:
+      'Một khung gập được dưới bàn cờ, khi chơi với máy. Tắt đi khi đã thành thói quen: đó là mục đích của mọi sự trợ giúp.',
+    listTitle: 'Các nguyên tắc và ngoại lệ',
+    shownCount: 'Đang hiện: {n}',
     opening: 'Khai cuộc',
+    endgame: 'Tàn cuộc',
+    positional: 'Lối chơi thế trận',
+    phase: 'Giai đoạn ván cờ',
     allPhases: 'Tất cả',
+    middlegameShort: 'Trung cuộc',
+    practise: 'Áp dụng vào thực tế',
+    practiseHint:
+      'Một nguyên tắc chỉ đọc thì không thay đổi gì; một nguyên tắc áp dụng hai mươi lần liên tiếp thay đổi tất cả. Chính vì thế các ván hướng dẫn báo trước một chủ đề.',
+    readAloud: 'Mỗi nguyên tắc đều có thể nghe đọc: loa ở bên phải.',
   },
 
   elo: {
@@ -1162,9 +1255,30 @@ export const vi: Traduction = {
   },
 
   listen: {
+    stepHeader: 'bước {n} / {total}',
+    playing: 'đang phát',
+    paused: 'tạm dừng',
+    stepOf: 'bước {n} / {total}',
     title: 'Nghe chương trình học',
+    intro:
+      'Chương trình được đọc to, không cần chạm gì: huấn luyện viên nói, bàn cờ theo sau, bước tiếp theo đến khi hết câu. Để ôn lại trong lúc làm việc khác.',
+    revisionBefore:
+      'Những bước thường yêu cầu bạn đi một nước sẽ được đi thay: bạn nghe lời giải thay vì tự tìm. Vậy đây là',
+    revisionStrong: 'ôn tập',
+    revisionMiddle: ', không phải học mới. Lần đầu hãy làm',
+    revisionLink: 'các bài học có hướng dẫn',
+    revisionAfter: 'rồi mới nghe lại sau.',
+    wholeCurriculum: 'Toàn bộ chương trình',
+    wouldAskYou:
+      'Trong bài học, tại đây bạn sẽ được yêu cầu: {consigne}. Nước cờ được đi thay bạn.',
+    previousStep: 'Bước trước',
+    nextStep: 'Bước sau',
     pause: 'Tạm dừng',
+    listen: 'Nghe',
+    previousLesson: 'Bài trước',
     nextLesson: 'Bài tiếp theo',
+    doItForReal:
+      'Bạn thích bài này? Hãy làm thật: {lecon}. Điều còn lại là nước mình đã đi, không phải lời mình đã nghe.',
   },
 
   puzzles: {
@@ -1261,6 +1375,7 @@ export const vi: Traduction = {
 
   coach: {
     opening: 'Khai cuộc',
+    endgame: 'Tàn cuộc',
     stop: 'Dừng',
   },
 
@@ -1494,7 +1609,11 @@ export const vi: Traduction = {
 
   errors: {
     somethingWrong: 'Đã có lỗi xảy ra',
+    somethingWrongHint:
+      'Không hiển thị được màn hình. Đây không phải lỗi của bạn và có lẽ chỉ tạm thời: thường chỉ cần thử lại.',
     notFound: 'Trang này không tồn tại',
+    notFoundHint: 'Địa chỉ có thể đã cũ, hoặc ván cờ, hồ sơ hay nghiên cứu bạn tìm đã bị xóa.',
+    incidentRef: 'Mã sự cố:',
     backHome: 'Về trang chủ',
     playAGame: 'Chơi một ván',
   },
@@ -1704,6 +1823,8 @@ export const vi: Traduction = {
     scoreAgainst: '(khoảng {heure} giờ).',
     serverHour:
       'Giờ của máy chủ, không phải giờ của bạn: múi giờ không được lưu. Khoảng chênh vẫn có ý nghĩa, giờ chính xác thì ít hơn.',
+    clickToExplain:
+      'Có thể mở tên một khai cuộc, một thể thức thời gian hay một tàn cuộc: ở đó giải thích ý nghĩa.',
     endings: {
       checkmate: 'Chiếu hết',
       resigned: 'Xin thua',
@@ -2192,6 +2313,7 @@ export const vi: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Nước đúng là {coup}. Hãy đi nước đó để tiếp tục.',
     showMe: 'Chỉ cho tôi',
     finish: 'Kết thúc',
     carryOn: 'Tiếp tục',
@@ -2610,6 +2732,29 @@ export const vi: Traduction = {
     paceBlitz: 'Cờ chớp',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Nước vừa rồi của đối phương thay đổi điều gì?',
+      comment:
+        'Một ô trống ra, một đường mở ra, một quân giờ tấn công mục tiêu mới. Nước đi nào cũng có tác dụng, kể cả nước dở.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Đối phương đang tấn công gì?',
+      comment:
+        'Điểm qua các quân của bạn: quân nào bị tấn công, quân nào được bảo vệ, bởi quân nào. Quân bị tấn công hai lần mà chỉ được bảo vệ một lần là mất.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Nước của tôi bỏ trống gì?',
+      comment:
+        'Quân bạn đi không còn bảo vệ thứ nó từng bảo vệ, và ô mới có thể bị tấn công. Dưới 1200, đây là lỗi mất nhiều điểm nhất.',
+    },
+    's-il-joue-le': {
+      question: 'Có chịu được nước khó chịu nhất không?',
+      comment:
+        'Chỉ cần xét một nước: nước hung hăng nhất của đối phương. Chiếu, bắt quân, dọa chiếu hết. Chịu được nước đó là chịu được.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2629,6 +2774,7 @@ export const vi: Traduction = {
     learn: 'Học',
     levelTest: 'Kiểm tra trình độ',
     tier: 'Bậc của bạn',
+    principles: 'Nguyên tắc và danh sách kiểm tra',
     career: 'Sự nghiệp',
     leaderboard: 'Bảng xếp hạng',
     community: 'Cộng đồng',
@@ -2663,7 +2809,10 @@ export const vi: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait không khởi động được',
+    blurb: 'Chính ứng dụng gặp sự cố. Thử lại sẽ tải lại mọi thứ.',
     retry: 'Thử lại',
+    reference: 'Mã sự cố:',
   },
 
   bits: {

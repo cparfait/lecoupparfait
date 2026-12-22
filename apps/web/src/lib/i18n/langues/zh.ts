@@ -32,6 +32,8 @@ export const zh: Traduction = {
     analysis: '分析',
     vision: '棋盘视野',
     glossary: '术语表',
+    glossaryIntro:
+      '{n} 个用简单语言解释的术语：规则、子力、对局的各个阶段，以及教练能在你的对局中识别并命名的主题。其中 {illustres} 个会在棋盘上演示：名称旁有一个圆点。每个词右侧的喇叭会朗读释义。',
     famRegles: '规则',
     famPieces: '棋子与子力',
     famPhases: '对局阶段',
@@ -59,6 +61,7 @@ export const zh: Traduction = {
     updatesAvailable: '有 {n} 个更新',
     vsComputer: '与电脑对弈',
     vsFriend: '与他人对弈',
+    lichess: '与 Lichess 棋手对局',
     localGame: '两人共用此屏幕',
     correspondence: '我的通信对局',
     tournaments: '比赛',
@@ -77,6 +80,7 @@ export const zh: Traduction = {
     arbiter: '裁判备忘',
     vsComputerHint: '20 个等级，7 种性格',
     vsFriendHint: '一个链接，或每步数天',
+    lichessHint: '真实的对手，随时都有',
     localGameHint: '两人，一台设备',
     clockHint: '为你的实体棋盘对局计时',
     eloCalculatorHint: '一场比赛能给你或拿走多少分',
@@ -98,6 +102,7 @@ export const zh: Traduction = {
     puzzlesHint: '适合你水平的战术',
     puzzleRushHint: '限时内尽可能多解',
     puzzleDuel: '解题对决',
+    puzzleDuelHint: '三分钟，与好友对战',
     dailyChallengeHint: '所有人同一个局面',
     analyseGameHint: '逐步讲解，附上理由',
     studiesHint: '你标注过的局面',
@@ -592,9 +597,41 @@ export const zh: Traduction = {
     level: '· 第 {n} 级',
   },
 
+  moveReport: {
+    analysingProgress: '分析 {n}/{total}',
+    centipawnsLost: '损失 {n} 厘兵',
+    title: '着法质量',
+    acplTitle: '每步平均损失，以厘兵计：一个兵值一百。',
+    hideDetail: '隐藏详情',
+    showDetail: '逐步显示详情',
+  },
+
   guided2: {
+    foundIt: '找到了，就是这步。',
+    startPosition: '初始局面。点“下一步”开始。',
+    otherSide: '从另一边看棋盘',
+    seeAnswer: '查看答案',
+    endOfGame: '对局结束',
     skip: '跳过',
     next: '下一步',
+  },
+
+  next2: {
+    title: '接下来呢？',
+    andMistakes: ' 并有 {n} 个严重失误。',
+    andOneMistake: ' 并有 {n} 个严重失误。',
+    noSeriousMistake: ' 没有严重失误，但也不够精确。',
+    phaseLine: '{phase}：{coups} 步棋准确率 {taux}%，{suite}',
+    costliestPhase: '这是让你损失最多的阶段。',
+    whereItRecurs: '这个主题反复出现的局面',
+    whatProgresses: '在你的水平上能让你进步的内容',
+  },
+
+  guided: {
+    lostGround: '这里你失去了优势。轮到你找出更好的走法。',
+    tryFirst: '直接在棋盘上走出你本该走的那步。',
+    trySecond: '不是这步。看看对手在威胁什么，什么没有保护。',
+    tryMore: '还不对，已尝试 {n} 次。如果想看，答案就在这里。',
   },
 
   moves: {
@@ -609,6 +646,12 @@ export const zh: Traduction = {
     firstMove: '第一步（Home）',
     previousArrow: '上一步（左箭头）',
     nextArrow: '下一步（右箭头）',
+  },
+
+  gate: {
+    stillFree:
+      '下棋、学习、解题和分析对局全部自由使用，无需创建任何东西。账号免费：一个用户名、一个密码，邮箱可不填。',
+    lookAnyway: '仍然查看',
   },
 
   appli: {
@@ -697,7 +740,9 @@ export const zh: Traduction = {
   },
 
   install: {
+    alreadyDone: '已经完成：你正在已安装的应用中阅读。',
     ios: '在 iPhone 和 iPad 上：点分享按钮，再选“添加到主屏幕”。这也会开启通知。',
+    blurb: '主屏幕上的图标，全屏显示，没有地址栏，也不用从应用商店下载：就是同一个网站。',
     manual: '在浏览器菜单中找“安装”或“添加到主屏幕”。',
   },
 
@@ -1014,6 +1059,7 @@ export const zh: Traduction = {
     chaptersCount: '章节：{n}',
     chapterHeading: '第 {n} 章',
     palierTitle: '你的段位',
+    principesTitle: '原则与检查清单',
     ecouteTitle: '收听课程',
     seanceTitle: '训练对局',
     chapters: '章节',
@@ -1040,27 +1086,44 @@ export const zh: Traduction = {
 
   train: {
     title: '训练',
+    intro: '同样的局面，四种用法：寻找正确着法、快速识别、每天解一题，或者测量你的水平。',
     puzzles: '战术题',
+    puzzlesBlurb: '一个局面，一步要找到的棋。难度随你的水平变化，走错也不会结束练习。',
+    puzzlesDetail: '600 万个局面 · 12 个主题 · 个人等级分',
     rush: '战术冲刺',
+    rushBlurb: '在时间用完之前解出尽可能多的局面。这里不再计算，而是识别。',
+    rushDetail: '3 分钟、5 分钟或生存模式 · 错三次本轮结束',
     daily: '每日挑战',
+    dailyBlurb: '只有一个局面，与你水平相同的人看到的都一样。下一个在午夜到来。',
+    dailyDetail: '计入连续记录和每日任务',
     dailyDone: '已完成',
     levelTest: '水平测试',
+    levelTestBlurb: '十二个局面，根据你的回答变难或变易。最后给出估计水平和需要练习的内容。',
+    levelTestDetail: '六分钟 · 不影响你的 Elo 和战术题等级分',
   },
 
   progress: {
     title: '提高',
+    intro: '课程和生涯用来学习，局面用来练习，参考资料随手可查。你的段位告诉你从哪里开始。',
+    metaDesc: '你的段位、水平测试、引导课程、生涯和战术题，都在一处。',
     palier: '你的段位',
     palierBlurb: '在你的水平上最丢分的地方，以及你常漏看的棋形。',
+    palierDetail: '根据你的等级分或水平测试',
     levelTest: '水平测试',
     levelTestBlurb: '局面会根据你的回答变难或变易。最后给出段位和练习方向。',
+    levelTestDetail: '不影响你的 Elo 和战术题等级分',
     lessons: '引导课程',
     lessonsBlurb: '一个棋盘，一个讲解每步棋的声音，全部开放。',
+    lessonsDetail: '{n} 节课，从规则到开局体系',
     career: '生涯',
     careerBlurb: '逐章闯关，每章有课程、棋题和一场对决。',
+    careerDetail: '需要账号，以保存进度',
     puzzles: '战术题',
     puzzlesBlurb: '一个局面，找出一步棋。难度随你调整。',
+    puzzlesDetail: '走错不会结束练习',
     daily: '每日挑战',
     dailyBlurb: '同水平的人都做同一个局面，下一个在午夜到来。',
+    dailyDetail: '计入你的连续记录',
     dailyDone: '已完成',
   },
 
@@ -1104,6 +1167,8 @@ export const zh: Traduction = {
       '两个数字不同是正常的：谜题会提示你有东西可找，对局从不提示。前者用来选对手，后者用来选练习。',
     yourTier: '你的段位',
     firstOpponentBefore: '推荐的第一个电脑对手：',
+    firstOpponentAfter:
+      '全部 {paliers} 个等级都可以用滑块向两个方向选择，而你的等级分只会因下棋而变化。',
     whatProgresses: '现在什么能让我进步',
     playAtThisLevel: '以此水平下棋',
     retake: '重新测试',
@@ -1145,8 +1210,26 @@ export const zh: Traduction = {
   },
 
   principles: {
+    title: '原则与检查清单',
+    intro: '走棋前的四个问题和 {n} 条指导原则，每条都附有不适用的情况。',
+    theMemo: '检查清单',
+    beforeEveryMove: '每走一步之前。',
+    memoHint:
+      '十秒钟，按这个顺序。第一个问题最重要，也最常被忽略：在较低水平，最常见的错误是只顾自己的计划，而没有看对方刚走的棋。',
+    showInGame: '对局时显示清单',
+    showInGameHint: '与电脑对局时，棋盘下方的可折叠面板。养成习惯后就关掉它：这是所有辅助的目的。',
+    listTitle: '原则及其例外',
+    shownCount: '显示 {n} 条',
     opening: '开局',
+    endgame: '残局',
+    positional: '局面型下法',
+    phase: '对局阶段',
     allPhases: '全部',
+    middlegameShort: '中局',
+    practise: '付诸实践',
+    practiseHint:
+      '读到的原则改变不了什么；连续运用二十次的原则会改变一切。教学对局正是为此在开始前宣布一个主题。',
+    readAloud: '每条原则都可以朗读：点右侧的喇叭。',
   },
 
   elo: {
@@ -1181,10 +1264,27 @@ export const zh: Traduction = {
   },
 
   listen: {
+    stepHeader: '第 {n} / {total} 步',
+    playing: '播放中',
+    paused: '已暂停',
+    stepOf: '第 {n} / {total} 步',
     title: '收听课程',
+    intro:
+      '朗读整个课程，什么都不用碰：教练讲解，棋盘跟随，一句话说完就进入下一步。适合边做别的事边复习。',
+    revisionBefore: '平时需要你走棋的步骤会替你走好：你听到答案，而不是自己寻找。所以这是',
+    revisionStrong: '复习',
+    revisionMiddle: '，不是学习。第一次请先做',
+    revisionLink: '引导课程',
+    revisionAfter: '，之后再来听。',
+    wholeCurriculum: '全部课程',
+    wouldAskYou: '在课程中，这里会要求你：{consigne}。这步棋已替你走好。',
+    previousStep: '上一步',
+    nextStep: '下一步',
     pause: '暂停',
+    listen: '收听',
     previousLesson: '上一课',
     nextLesson: '下一课',
+    doItForReal: '对这一课感兴趣？认真做一遍：{lecon}。记得住的是自己走过的，而不是听过的。',
   },
 
   puzzles: {
@@ -1282,6 +1382,7 @@ export const zh: Traduction = {
 
   coach: {
     opening: '开局',
+    endgame: '残局',
     stop: '停止',
   },
 
@@ -1507,7 +1608,10 @@ export const zh: Traduction = {
 
   errors: {
     somethingWrong: '出了点问题',
+    somethingWrongHint: '无法显示此画面。这不是你的错，多半也不是永久的：通常重试一下就好。',
     notFound: '此页面不存在',
+    notFoundHint: '地址可能已过期，或者你要找的对局、个人主页或研究已被删除。',
+    incidentRef: '事件编号：',
     backHome: '返回首页',
     playAGame: '下一盘棋',
   },
@@ -1728,6 +1832,7 @@ export const zh: Traduction = {
     scoreAround: '（{heure} 点左右）。最低：',
     scoreAgainst: '（{heure} 点左右）。',
     serverHour: '这是服务器时间，不是你的时间：我们不保存时区。差距仍有参考价值，具体钟点则不然。',
+    clickToExplain: '开局、时限或残局的名称可以点开：里面说明了它的含义。',
     endings: {
       checkmate: '将死',
       resigned: '认输',
@@ -2199,6 +2304,7 @@ export const zh: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: '正确的着法是 {coup}。走出它以继续。',
     showMe: '给我看',
     finish: '完成',
     carryOn: '继续',
@@ -2607,6 +2713,28 @@ export const zh: Traduction = {
     paceBlitz: '闪电棋',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: '对方上一步改变了什么？',
+      comment:
+        '空出的格子、打开的线路、一个现在攻击到新目标的棋子。每步棋总会做点什么，哪怕是坏棋。',
+    },
+    'qu-est-ce-qu': {
+      question: '对方在攻击什么？',
+      comment:
+        '检查一遍你的棋子：哪些受到攻击，哪些有保护，由谁保护。受到两次攻击而只有一次保护的棋子会丢。',
+    },
+    'qu-est-ce-que-mon': {
+      question: '我这步棋会让什么失去保护？',
+      comment:
+        '你移动的棋子不再保护原来保护的东西，而它的新格子可能受到攻击。在 1200 分以下，这是丢分最多的错误。',
+    },
+    's-il-joue-le': {
+      question: '面对对方最难缠的一步，顶得住吗？',
+      comment: '只需检查一步：对方最有攻击性的那步。将军、吃子或杀棋威胁。顶得住它，就顶得住。',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2626,6 +2754,7 @@ export const zh: Traduction = {
     learn: '学习',
     levelTest: '水平测试',
     tier: '你的段位',
+    principles: '原则与检查清单',
     career: '生涯',
     leaderboard: '排行榜',
     community: '社区',
@@ -2660,7 +2789,10 @@ export const zh: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait 无法启动',
+    blurb: '应用本身出了问题。重试会重新加载全部内容。',
     retry: '再试一次',
+    reference: '事件编号：',
   },
 
   bits: {

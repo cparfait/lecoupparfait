@@ -24,6 +24,8 @@ export const is: Traduction = {
     analysis: 'Greina',
     vision: 'Borðsýn',
     glossary: 'Orðasafn',
+    glossaryIntro:
+      'Hugtök útskýrð á einföldu máli ({n}): reglurnar, liðsaflinn, hlutar skákarinnar og stefin sem þjálfarinn getur þekkt og nefnt í skákum þínum. Sum þeirra ({illustres}) sjást á borði: nafnið er með punkti. Hátalarinn hægra megin við hvert orð les skýringuna.',
     famRegles: 'Reglur',
     famPieces: 'Menn og liðsafli',
     famPhases: 'Stig skákarinnar',
@@ -51,6 +53,7 @@ export const is: Traduction = {
     updatesAvailable: 'Uppfærslur í boði: {n}',
     vsComputer: 'Gegn tölvunni',
     vsFriend: 'Gegn öðrum',
+    lichess: 'Gegn skákmanni á Lichess',
     localGame: 'Tvö við sama skjá',
     correspondence: 'Bréfskákirnar mínar',
     tournaments: 'Mót',
@@ -69,6 +72,7 @@ export const is: Traduction = {
     arbiter: 'Minnisblað skákdómara',
     vsComputerHint: '20 stig, 7 persónuleikar',
     vsFriendHint: 'hlekkur, eða nokkrir dagar á leik',
+    lichessHint: 'alvöru mótherjar, hvenær sem er',
     localGameHint: 'tveir spilarar, eitt tæki',
     clockHint: 'klukka fyrir skák á alvöru borði',
     eloCalculatorHint: 'hvað mót gefur þér eða kostar þig',
@@ -90,6 +94,7 @@ export const is: Traduction = {
     puzzlesHint: 'taktík á þínu getustigi',
     puzzleRushHint: 'eins margar og þú getur, í kapp við klukkuna',
     puzzleDuel: 'Þrautaeinvígi',
+    puzzleDuelHint: 'gegn vini, á þremur mínútum',
     dailyChallengeHint: 'sama staðan fyrir alla',
     analyseGameHint: 'leik fyrir leik, með rökum',
     studiesHint: 'stöðurnar þínar með skýringum',
@@ -579,9 +584,41 @@ export const is: Traduction = {
     level: '· stig {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'greining {n}/{total}',
+    centipawnsLost: 'Töpuð centipeð: {n}',
+    title: 'Gæði leikja',
+    acplTitle: 'Meðaltap á leik í centipeðum: peð er hundrað virði.',
+    hideDetail: 'Fela smáatriði',
+    showDetail: 'Sýna smáatriði leik fyrir leik',
+  },
+
   guided2: {
+    foundIt: 'Fundið: þetta var leikurinn.',
+    startPosition: 'Upphafsstaðan. Ýttu á „Næsta“ til að byrja.',
+    otherSide: 'Sjá borðið frá hinni hliðinni',
+    seeAnswer: 'Sjá svarið',
+    endOfGame: 'Skák lokið',
     skip: 'Sleppa',
     next: 'Næsta',
+  },
+
+  next2: {
+    title: 'Hvað nú?',
+    andMistakes: ' og alvarleg mistök: {n}.',
+    andOneMistake: ' og alvarleg mistök: {n}.',
+    noSeriousMistake: ' án alvarlegra mistaka en líka án nákvæmni.',
+    phaseLine: '{phase}: {taux}% nákvæmni, leikir: {coups},{suite}',
+    costliestPhase: 'Þetta er hlutinn sem kostaði þig mest.',
+    whereItRecurs: 'Stöður þar sem þemað kemur aftur',
+    whatProgresses: 'Það sem eflir þig á þínu stigi',
+  },
+
+  guided: {
+    lostGround: 'Hér versnaði staðan. Finndu eitthvað betra.',
+    tryFirst: 'Leiktu leiknum sem þú hefðir átt að leika, beint á borðinu.',
+    trySecond: 'Ekki þessi. Sjáðu hverju mótherjinn hótar og hvað er óvaldað.',
+    tryMore: 'Ekki enn, tilraunir: {n}. Svarið bíður ef þú vilt heldur sjá það.',
   },
 
   moves: {
@@ -596,6 +633,12 @@ export const is: Traduction = {
     firstMove: 'Fyrsti leikur (Home)',
     previousArrow: 'Fyrri leikur (vinstri ör)',
     nextArrow: 'Næsti leikur (hægri ör)',
+  },
+
+  gate: {
+    stillFree:
+      'Að tefla, læra, leysa þrautir og greina skákir er alveg frjálst, án þess að stofna neitt. Reikningurinn er ókeypis: nafn, lykilorð og netfangið er valfrjálst.',
+    lookAnyway: 'Skoða samt',
   },
 
   appli: {
@@ -695,7 +738,10 @@ export const is: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Þegar gert: þú lest þetta í uppsetta appinu.',
     ios: 'Á iPhone og iPad: deila, svo „Bæta við heimaskjá“. Það kveikir líka á tilkynningum.',
+    blurb:
+      'Tákn á heimaskjánum, fullur skjár, engin veffangastika og ekkert að sækja úr verslun: þetta er sami vefurinn.',
     manual: 'Leitaðu að „Setja upp“ eða „Bæta við heimaskjá“ í valmynd vafrans.',
   },
 
@@ -993,12 +1039,14 @@ export const is: Traduction = {
     chaptersCount: 'kaflar: {n}',
     chapterHeading: 'Kafli {n}',
     palierTitle: 'Þrepið þitt',
+    principesTitle: 'Meginreglur og gátlisti',
     ecouteTitle: 'Hlusta á námsefnið',
     seanceTitle: 'Æfingaskák',
     chapters: 'Kaflar',
     start: 'Byrja',
     resume: 'Halda áfram',
     nextLesson: 'Næsta kennsla',
+    previousLesson: 'Fyrri kennslustund',
     correct: 'Rétt!',
     showMe: 'Sýndu mér',
     levels: {
@@ -1010,28 +1058,50 @@ export const is: Traduction = {
 
   train: {
     title: 'Þjálfun',
+    intro:
+      'Sömu stöður, fjórar leiðir til að nota þær: finna rétta leikinn, þekkja hann hratt, leysa eina á dag eða mæla styrk þinn.',
     puzzles: 'Skákþrautir',
+    puzzlesBlurb:
+      'Ein staða, einn leikur til að finna. Þyngdin fylgir þér og mistök loka ekki æfingunni.',
+    puzzlesDetail: '6 milljón stöður · 12 þemu · eigin stig',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Eins margar stöður og hægt er áður en tíminn rennur út. Hér er ekki lengur reiknað, heldur þekkt.',
+    rushDetail: '3 mínútur, 5 mínútur eða úthald · við þriðju mistök lýkur lotunni',
     daily: 'Áskorun dagsins',
+    dailyBlurb: 'Ein staða, sú sama fyrir alla á þínu stigi. Sú næsta kemur á miðnætti.',
+    dailyDetail: 'Telur í röðina og verkefni dagsins',
     dailyDone: 'lokið',
     levelTest: 'Getupróf',
+    levelTestBlurb:
+      'Tólf stöður, þyngri eða léttari eftir svörum þínum. Í lokin áætlað stig og hvað þarf að æfa.',
+    levelTestDetail: 'Sex mínútur · snertir hvorki Elo né þrautastig',
   },
 
   progress: {
     title: 'Taka framförum',
+    intro:
+      'Kennslustundir og ferill til að læra, stöður til að æfa, uppflettiefni við höndina. Þrepið þitt segir hvar á að byrja.',
+    metaDesc: 'Þrepið þitt, getuprófið, kennslustundir, ferillinn og þrautirnar á einum stað.',
     palier: 'Þrepið þitt',
     palierBlurb: 'Það sem kostar flest stig á þínu stigi og mynstrin sem þér sést yfir.',
+    palierDetail: 'Eftir stigum þínum eða getuprófinu',
     levelTest: 'Getupróf',
     levelTestBlurb:
       'Stöður sem þyngjast eða léttast eftir svörunum. Í lokin þrep og hvað þarf að æfa.',
+    levelTestDetail: 'Snertir hvorki Elo né þrautastig',
     lessons: 'Kennslustundir með leiðsögn',
     lessonsBlurb: 'Borð, rödd sem skýrir hvern leik og ekkert er læst.',
+    lessonsDetail: 'Kennslustundir: {n}, frá reglum að byrjanasafni',
     career: 'Ferill',
     careerBlurb: 'Kaflar til að ljúka, hver með kennslu, þrautum og einvígi.',
+    careerDetail: 'Krefst reiknings, til að geyma framvinduna',
     puzzles: 'Skákþrautir',
     puzzlesBlurb: 'Ein staða, einn leikur að finna. Erfiðleikinn fylgir þér.',
+    puzzlesDetail: 'Mistök ljúka ekki æfingunni',
     daily: 'Áskorun dagsins',
     dailyBlurb: 'Sama staða fyrir alla á þínu stigi. Sú næsta kemur á miðnætti.',
+    dailyDetail: 'Telur í röðina þína',
     dailyDone: 'lokið',
   },
 
@@ -1078,6 +1148,8 @@ export const is: Traduction = {
       'Tölurnar eru ólíkar og það er eðlilegt: þraut segir að eitthvað sé að finna, skák aldrei. Notaðu þá fyrri til að velja mótherja, þá seinni til að velja æfingar.',
     yourTier: 'Þrepið þitt',
     firstOpponentBefore: 'Fyrsti mótherji sem lagður er til gegn tölvunni:',
+    firstOpponentAfter:
+      'Öll þrepin ({paliers}) eru áfram aðgengileg með sleðanum í báðar áttir og stigin þín breytast aðeins þegar þú teflir.',
     whatProgresses: 'Það sem hjálpar mér núna',
     playAtThisLevel: 'Tefla á þessu stigi',
     retake: 'Taka prófið aftur',
@@ -1124,8 +1196,28 @@ export const is: Traduction = {
   },
 
   principles: {
+    title: 'Meginreglur og gátlisti',
+    intro:
+      'Fjórar spurningar áður en þú leikur og meginreglur ({n}), hver með tilvikinu þar sem hún gildir ekki.',
+    theMemo: 'gátlistinn',
+    beforeEveryMove: 'Fyrir hvern leik.',
+    memoHint:
+      'Tíu sekúndur, í þessari röð. Fyrsta spurningin er mikilvægust og oftast vanrækt: á lægri stigum eru algengustu mistökin að fylgja eigin áætlun án þess að skoða leik mótherjans.',
+    showInGame: 'Sýna gátlistann í skákunum mínum',
+    showInGameHint:
+      'Samanbrjótanlegt spjald undir borðinu, gegn tölvunni. Slökktu á því þegar það er orðið að vana: það er tilgangur allrar hjálpar.',
+    listTitle: 'Meginreglurnar og undantekningar þeirra',
+    shownCount: 'Birtar: {n}',
     opening: 'Byrjun',
+    endgame: 'Endatafl',
+    positional: 'Stöðubarátta',
+    phase: 'Hluti skákar',
     allPhases: 'Allt',
+    middlegameShort: 'Miðtafl',
+    practise: 'Að nota þær í verki',
+    practiseHint:
+      'Regla sem þú lest breytir engu; regla sem þú beitir tuttugu sinnum í röð breytir öllu. Þess vegna tilkynna kennsluskákir þema áður en þær hefjast.',
+    readAloud: 'Hægt er að hlusta á hverja reglu: hátalarinn til hægri.',
   },
 
   elo: {
@@ -1160,9 +1252,30 @@ export const is: Traduction = {
   },
 
   listen: {
+    stepHeader: 'skref {n} / {total}',
+    playing: 'í spilun',
+    paused: 'í bið',
+    stepOf: 'skref {n} / {total}',
     title: 'Hlusta á námsefnið',
+    intro:
+      'Námsefnið lesið upphátt, án þess að snerta neitt: þjálfarinn talar, borðið fylgir og næsta skref kemur þegar setningunni lýkur. Til að rifja upp meðan þú gerir annað.',
+    revisionBefore:
+      'Skref þar sem þú ættir venjulega að leika eru leikin fyrir þig: þú hlustar á lausnina í stað þess að leita. Þetta er því',
+    revisionStrong: 'upprifjun',
+    revisionMiddle: ', ekki nám. Farðu fyrst í',
+    revisionLink: 'kennslustundirnar',
+    revisionAfter: 'og hlustaðu á þær á eftir.',
+    wholeCurriculum: 'Allt námsefnið',
+    wouldAskYou:
+      'Í kennslustundinni kæmi þetta verkefni hér: {consigne}. Leikurinn er leikinn fyrir þig.',
+    previousStep: 'Fyrra skref',
+    nextStep: 'Næsta skref',
     pause: 'Hlé',
+    listen: 'Hlusta',
+    previousLesson: 'Fyrri kennslustund',
     nextLesson: 'Næsta kennsla',
+    doItForReal:
+      'Vekur þessi kennslustund áhuga? Gerðu hana í alvöru: {lecon}. Það situr eftir sem maður lék, ekki það sem maður heyrði.',
   },
 
   puzzles: {
@@ -1259,6 +1372,7 @@ export const is: Traduction = {
 
   coach: {
     opening: 'Byrjun',
+    endgame: 'Endatafl',
     stop: 'Hætta',
   },
 
@@ -1493,7 +1607,12 @@ export const is: Traduction = {
 
   errors: {
     somethingWrong: 'Eitthvað fór úrskeiðis',
+    somethingWrongHint:
+      'Ekki tókst að sýna skjáinn. Það er ekki þér að kenna og líklega ekki varanlegt: yfirleitt nægir að reyna aftur.',
     notFound: 'Þessi síða er ekki til',
+    notFoundHint:
+      'Slóðin gæti verið gömul, eða skákinni, prófílnum eða rannsókninni sem þú leitar að hefur verið eytt.',
+    incidentRef: 'Tilvísun atviks:',
     backHome: 'Aftur á forsíðu',
     playAGame: 'Tefla skák',
   },
@@ -1705,6 +1824,8 @@ export const is: Traduction = {
     scoreAgainst: '(um kl. {heure}).',
     serverHour:
       'Tími þjónsins, ekki þinn: tímabelti eru ekki vistuð. Munurinn segir samt eitthvað, nákvæmi tíminn minna.',
+    clickToExplain:
+      'Hægt er að opna nafn byrjunar, tímamarka eða endatafls: þar sérðu hvað það þýðir.',
     endings: {
       checkmate: 'Mát',
       resigned: 'Uppgjöf',
@@ -2193,6 +2314,7 @@ export const is: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Leikurinn var {coup}. Leiktu honum til að halda áfram.',
     showMe: 'Sýndu mér',
     finish: 'Ljúka',
     carryOn: 'Halda áfram',
@@ -2613,6 +2735,29 @@ export const is: Traduction = {
     paceBlitz: 'Hraðskák',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Hverju breytti síðasti leikur mótherjans?',
+      comment:
+        'Reitur losnaði, lína opnaðist, maður ræðst nú á eitthvað nýtt. Leikur gerir alltaf eitthvað, jafnvel slæmur.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Á hvað er ráðist?',
+      comment:
+        'Farðu yfir mennina þína: á hverja er ráðist, hverjir eru valdaðir og af hverju. Maður sem ráðist er á tvisvar og valdaður er einu sinni er tapaður.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Hvað skilur leikurinn minn eftir óvaldað?',
+      comment:
+        'Maðurinn sem þú færir valdar ekki lengur það sem hann valdaði, og ráðist gæti verið á nýja reitinn. Undir 1200 kosta þessi mistök flest stig.',
+    },
+    's-il-joue-le': {
+      question: 'Heldur þetta gegn óþægilegasta leiknum?',
+      comment:
+        'Einn leikur til að skoða: sá árásargjarnasti. Skák, dráp eða máthótun. Haldi þetta gegn honum, þá heldur það.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2632,6 +2777,7 @@ export const is: Traduction = {
     learn: 'Læra',
     levelTest: 'Getupróf',
     tier: 'Þrepið þitt',
+    principles: 'Meginreglur og gátlisti',
     career: 'Ferill',
     leaderboard: 'Stigatafla',
     community: 'Samfélag',
@@ -2666,7 +2812,10 @@ export const is: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait gat ekki ræst sig',
+    blurb: 'Appið sjálft lenti í vanda. Ný tilraun hleður öllu aftur.',
     retry: 'Reyna aftur',
+    reference: 'Tilvísun atviks:',
   },
 
   bits: {

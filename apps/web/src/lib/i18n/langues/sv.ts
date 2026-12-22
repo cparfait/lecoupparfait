@@ -27,6 +27,8 @@ export const sv: Traduction = {
     analysis: 'Analys',
     vision: 'Brädblick',
     glossary: 'Ordlista',
+    glossaryIntro:
+      '{n} termer förklarade med enkla ord: reglerna, materialet, partiets faser och de motiv som coachen kan känna igen och namnge i dina partier. {illustres} av dem visas på ett bräde: deras namn har en prick. Högtalaren till höger om varje ord läser upp förklaringen.',
     famRegles: 'Regler',
     famPieces: 'Pjäser och material',
     famPhases: 'Partiets faser',
@@ -54,6 +56,7 @@ export const sv: Traduction = {
     updatesAvailable: '{n} uppdatering(ar) tillgänglig(a)',
     vsComputer: 'Mot datorn',
     vsFriend: 'Mot någon',
+    lichess: 'Mot någon på Lichess',
     localGame: 'Två på den här skärmen',
     correspondence: 'Mina korrespondenspartier',
     tournaments: 'Turneringar',
@@ -72,6 +75,7 @@ export const sv: Traduction = {
     arbiter: 'Domarlathund',
     vsComputerHint: '20 nivåer, 7 personligheter',
     vsFriendHint: 'en länk, eller flera dagar per drag',
+    lichessHint: 'riktiga motståndare, dygnet runt',
     localGameHint: 'två personer, en enhet',
     clockHint: 'klockan till ditt parti på riktigt bräde',
     eloCalculatorHint: 'vad en turnering ger eller kostar dig',
@@ -93,6 +97,7 @@ export const sv: Traduction = {
     puzzlesHint: 'taktik, på din nivå',
     puzzleRushHint: 'så många som möjligt, mot klockan',
     puzzleDuel: 'Problemduell',
+    puzzleDuelHint: 'mot en vän, på tre minuter',
     dailyChallengeHint: 'samma ställning för alla',
     analyseGameHint: 'drag för drag, med skälen',
     studiesHint: 'dina kommenterade ställningar',
@@ -611,9 +616,41 @@ export const sv: Traduction = {
     level: '· nivå {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analys {n}/{total}',
+    centipawnsLost: '{n} centibönder förlorade',
+    title: 'Dragens kvalitet',
+    acplTitle: 'Genomsnittlig förlust per drag, i centibönder: en bonde är värd hundra.',
+    hideDetail: 'Dölj detaljerna',
+    showDetail: 'Visa detaljer drag för drag',
+  },
+
   guided2: {
+    foundIt: 'Hittat: det var draget.',
+    startPosition: 'Utgångsställningen. Tryck på ”Nästa” för att börja.',
+    otherSide: 'Se brädet från andra sidan',
+    seeAnswer: 'Visa svaret',
+    endOfGame: 'Partiets slut',
     skip: 'Hoppa över',
     next: 'Nästa',
+  },
+
+  next2: {
+    title: 'Och nu?',
+    andMistakes: ' och {n} allvarliga fel.',
+    andOneMistake: ' och {n} allvarligt fel.',
+    noSeriousMistake: ' utan allvarliga fel men också utan precision.',
+    phaseLine: '{phase} – {taux} % precision över {coups} drag,{suite}',
+    costliestPhase: 'Det är fasen som kostade dig mest.',
+    whereItRecurs: 'Ställningar där motivet återkommer',
+    whatProgresses: 'Vad som för dig framåt på din nivå',
+  },
+
+  guided: {
+    lostGround: 'Här tappade du mark. Din tur att hitta något bättre.',
+    tryFirst: 'Gör draget du borde ha gjort, direkt på brädet.',
+    trySecond: 'Inte det. Se vad motståndaren hotar med och vad som står ogarderat.',
+    tryMore: 'Fortfarande inte: {n} försök. Svaret väntar om du hellre vill se det.',
   },
 
   moves: {
@@ -628,6 +665,12 @@ export const sv: Traduction = {
     firstMove: 'Första draget (Home)',
     previousArrow: 'Föregående drag (vänsterpil)',
     nextArrow: 'Nästa drag (högerpil)',
+  },
+
+  gate: {
+    stillFree:
+      'Att spela, lära, lösa puzzel och analysera dina partier är helt fritt, utan att skapa något. Kontot är gratis: ett namn, ett lösenord, och adressen är frivillig.',
+    lookAnyway: 'Titta ändå',
   },
 
   appli: {
@@ -727,7 +770,10 @@ export const sv: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Redan klart: du läser det här i den installerade appen.',
     ios: 'På iPhone och iPad: tryck på dela, sedan ”Lägg till på hemskärmen”. Det aktiverar även aviseringar.',
+    blurb:
+      'En ikon på hemskärmen, helskärm, utan adressfält, och inget att ladda ner från en butik: det är samma webbplats.',
     manual: 'Leta efter ”Installera” eller ”Lägg till på hemskärmen” i webbläsarens meny.',
   },
 
@@ -1057,6 +1103,7 @@ export const sv: Traduction = {
     chaptersCount: 'kapitel: {n}',
     chapterHeading: 'Kapitel {n}',
     palierTitle: 'Din nivå',
+    principesTitle: 'Principer och checklista',
     ecouteTitle: 'Lyssna på kursen',
     seanceTitle: 'Träningsparti',
     chapters: 'Kapitel',
@@ -1083,28 +1130,50 @@ export const sv: Traduction = {
 
   train: {
     title: 'Träna',
+    intro:
+      'Samma ställningar, fyra sätt att använda dem: hitta rätt drag, känna igen det snabbt, lösa en om dagen – eller mäta din nivå.',
     puzzles: 'Problem',
+    puzzlesBlurb:
+      'En ställning, ett drag att hitta. Svårigheten följer din, och ett fel stänger inte övningen.',
+    puzzlesDetail: '6 miljoner ställningar · 12 teman · eget rating',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Så många ställningar som möjligt innan tiden är slut. Här räknar man inte längre, man känner igen.',
+    rushDetail: '3 minuter, 5 minuter eller överlevnad · tre fel och rundan är slut',
     daily: 'Dagens utmaning',
+    dailyBlurb: 'En enda ställning, samma för alla på din nivå. Nästa kommer vid midnatt.',
+    dailyDetail: 'Räknas till sviten och dagens uppdrag',
     dailyDone: 'klart',
     levelTest: 'Nivåtest',
+    levelTestBlurb:
+      'Tolv ställningar, svårare eller lättare beroende på dina svar. På slutet en uppskattad nivå och vad du bör öva på.',
+    levelTestDetail: 'Sex minuter · rör varken din Elo eller din puzzelrating',
   },
 
   progress: {
     title: 'Bli bättre',
+    intro:
+      'Lektioner och karriär för att lära, ställningar att öva på, uppslagsverk nära till hands. Din nivå säger var du ska börja.',
+    metaDesc: 'Din nivå, nivåtestet, guidade lektioner, karriären och puzzlen, allt på ett ställe.',
     palier: 'Din nivå',
     palierBlurb: 'Det som kostar mest poäng på din nivå, och motiven du missar.',
+    palierDetail: 'Utifrån din rating eller nivåtestet',
     levelTest: 'Nivåtest',
     levelTestBlurb:
       'Ställningar som blir svårare eller lättare efter dina svar. Till slut en nivå och vad du bör öva på.',
+    levelTestDetail: 'Rör varken din Elo eller din puzzelrating',
     lessons: 'Guidade lektioner',
     lessonsBlurb: 'Ett bräde, en röst som förklarar varje drag, och inget är låst.',
+    lessonsDetail: '{n} lektioner, från reglerna till en öppningsrepertoar',
     career: 'Karriär',
     careerBlurb: 'Kapitel att klara, vart och ett med lektion, problem och en duell.',
+    careerDetail: 'Kräver ett konto, för att spara dina framsteg',
     puzzles: 'Problem',
     puzzlesBlurb: 'En ställning, ett drag att hitta. Svårigheten följer din.',
+    puzzlesDetail: 'Ett fel avslutar inte övningen',
     daily: 'Dagens utmaning',
     dailyBlurb: 'Samma ställning för alla på din nivå. Nästa kommer vid midnatt.',
+    dailyDetail: 'Räknas till din svit',
     dailyDone: 'klart',
   },
 
@@ -1151,6 +1220,8 @@ export const sv: Traduction = {
       'Siffrorna skiljer sig, och det är normalt: ett pussel säger att det finns något att hitta, ett parti aldrig. Använd den första för motståndare, den andra för övningar.',
     yourTier: 'Din nivå',
     firstOpponentBefore: 'Första föreslagna motståndare mot datorn:',
+    firstOpponentAfter:
+      'Alla {paliers} nivåer går att nå med reglaget, åt båda håll, och din rating ändras bara när du spelar.',
     whatProgresses: 'Vad som hjälper mig nu',
     playAtThisLevel: 'Spela på den här nivån',
     retake: 'Gör om testet',
@@ -1198,8 +1269,28 @@ export const sv: Traduction = {
   },
 
   principles: {
+    title: 'Principer och checklista',
+    intro:
+      'Fyra frågor innan du drar och {n} vägledande principer, var och en med fallet där den inte gäller.',
+    theMemo: 'checklistan',
+    beforeEveryMove: 'Före varje drag.',
+    memoHint:
+      'Tio sekunder, i den här ordningen. Den första frågan är viktigast och mest försummad: på lägre nivåer är det vanligaste felet att följa sin egen plan utan att ha tittat på motståndarens drag.',
+    showInGame: 'Visa checklistan under mina partier',
+    showInGameHint:
+      'En hopfällbar panel under brädet, mot datorn. Stäng av den när det blivit en vana: det är meningen med all hjälp.',
+    listTitle: 'Principerna och deras undantag',
+    shownCount: '{n} visas',
     opening: 'Öppning',
+    endgame: 'Slutspel',
+    positional: 'Positionsspel',
+    phase: 'Fas i partiet',
     allPhases: 'Allt',
+    middlegameShort: 'Mittspel',
+    practise: 'Omsätt i praktiken',
+    practiseHint:
+      'En princip man läst ändrar ingenting; en princip man tillämpat tjugo gånger i rad ändrar allt. Just därför tillkännager lärpartierna ett tema innan de börjar.',
+    readAloud: 'Varje princip kan läsas upp: högtalaren till höger.',
   },
 
   elo: {
@@ -1234,10 +1325,29 @@ export const sv: Traduction = {
   },
 
   listen: {
+    stepHeader: 'steg {n} / {total}',
+    playing: 'spelas upp',
+    paused: 'pausad',
+    stepOf: 'steg {n} / {total}',
     title: 'Lyssna på kursen',
+    intro:
+      'Kursen uppläst, utan att du rör något: coachen talar, brädet följer, nästa steg kommer när meningen är slut. För att repetera medan du gör något annat.',
+    revisionBefore:
+      'Steg som normalt ber dig göra ett drag spelas åt dig: du hör lösningen i stället för att leta efter den. Det är alltså',
+    revisionStrong: 'repetition',
+    revisionMiddle: ', inte inlärning. Gå först igenom',
+    revisionLink: 'de guidade lektionerna',
+    revisionAfter: 'och lyssna på dem efteråt.',
+    wholeCurriculum: 'Hela kursen',
+    wouldAskYou: 'I lektionen skulle du här få frågan: {consigne}. Draget görs åt dig.',
+    previousStep: 'Föregående steg',
+    nextStep: 'Nästa steg',
     pause: 'Paus',
+    listen: 'Lyssna',
     previousLesson: 'Föregående lektion',
     nextLesson: 'Nästa lektion',
+    doItForReal:
+      'Intresserad av lektionen? Gör den på riktigt: {lecon}. Det man har spelat sitter kvar, inte det man har hört.',
   },
 
   puzzles: {
@@ -1341,6 +1451,7 @@ export const sv: Traduction = {
 
   coach: {
     opening: 'Öppning',
+    endgame: 'Slutspel',
     stop: 'Stoppa',
   },
 
@@ -1575,7 +1686,12 @@ export const sv: Traduction = {
 
   errors: {
     somethingWrong: 'Något gick fel',
+    somethingWrongHint:
+      'Skärmen kunde inte visas. Det är inte ditt fel och troligen inte bestående: oftast räcker det att försöka igen.',
     notFound: 'Den här sidan finns inte',
+    notFoundHint:
+      'Adressen kan vara gammal, eller så har partiet, profilen eller studien du söker tagits bort.',
+    incidentRef: 'Incidentnummer:',
     backHome: 'Tillbaka till startsidan',
     playAGame: 'Spela ett parti',
   },
@@ -1806,6 +1922,8 @@ export const sv: Traduction = {
     scoreAgainst: '(runt kl. {heure}).',
     serverHour:
       'Serverns tid, inte din: tidszoner sparas inte. Skillnaden säger ändå något, det exakta klockslaget mindre.',
+    clickToExplain:
+      'Namnet på en öppning, en betänketid eller ett slutspel går att öppna: där står vad det betyder.',
     endings: {
       checkmate: 'Schackmatt',
       resigned: 'Uppgivet',
@@ -2297,6 +2415,7 @@ export const sv: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Draget var {coup}. Spela det för att fortsätta.',
     showMe: 'Visa mig',
     finish: 'Avsluta',
     carryOn: 'Fortsätt',
@@ -2716,6 +2835,29 @@ export const sv: Traduction = {
     paceBlitz: 'Blixt',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Vad ändrade motståndarens senaste drag?',
+      comment:
+        'En ledig ruta, en öppen linje, en pjäs som nu angriper något den inte angrep förut. Ett drag gör alltid något, även ett dåligt.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Vad angriper motståndaren?',
+      comment:
+        'Gå igenom dina pjäser: vilka är hotade, vilka är garderade och av vad. En pjäs som är hotad två gånger och garderad en är förlorad.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Vad lämnar mitt drag ogarderat?',
+      comment:
+        'Pjäsen du flyttar garderar inte längre det den garderade, och dess nya ruta kan vara angripen. Under 1200 är det felet som kostar flest poäng.',
+    },
+    's-il-joue-le': {
+      question: 'Håller det mot det otrevligaste draget?',
+      comment:
+        'Ett enda drag att granska: det mest aggressiva som finns. En schack, ett slag, ett matthot. Håller det mot det, så håller det.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2735,6 +2877,7 @@ export const sv: Traduction = {
     learn: 'Lär dig',
     levelTest: 'Nivåtest',
     tier: 'Din nivå',
+    principles: 'Principer och checklista',
     career: 'Karriär',
     leaderboard: 'Rankning',
     community: 'Gemenskap',
@@ -2769,7 +2912,10 @@ export const sv: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait kunde inte starta',
+    blurb: 'Själva appen stötte på ett problem. Ett nytt försök laddar om allt.',
     retry: 'Försök igen',
+    reference: 'Incidentnummer:',
   },
 
   bits: {

@@ -24,6 +24,8 @@ export const az: Traduction = {
     analysis: 'Təhlil et',
     vision: 'Lövhə görümü',
     glossary: 'Lüğət',
+    glossaryIntro:
+      'Sadə sözlərlə izah edilən {n} termin: qaydalar, material, oyunun mərhələləri və məşqçinin oyunlarında tanıyıb adlandıra bildiyi motivlər. Onlardan {illustres} lövhədə göstərilir: adının yanında nöqtə var. Hər sözün sağındakı dinamik izahı ucadan oxuyur.',
     famRegles: 'Qaydalar',
     famPieces: 'Fiqurlar və material',
     famPhases: 'Oyunun mərhələləri',
@@ -51,6 +53,7 @@ export const az: Traduction = {
     updatesAvailable: '{n} yeniləmə var',
     vsComputer: 'Kompüterə qarşı',
     vsFriend: 'Kiməsə qarşı',
+    lichess: 'Lichess oyunçusuna qarşı',
     localGame: 'Bu ekranda iki nəfər',
     correspondence: 'Yazışma oyunlarım',
     tournaments: 'Turnirlər',
@@ -69,6 +72,7 @@ export const az: Traduction = {
     arbiter: 'Hakim yaddaşı',
     vsComputerHint: '20 səviyyə, 7 xarakter',
     vsFriendHint: 'keçid və ya gedişə bir neçə gün',
+    lichessHint: 'həqiqi rəqiblər, istənilən saatda',
     localGameHint: 'iki oyunçu, bir cihaz',
     clockHint: 'real lövhədə oyunun üçün saat',
     eloCalculatorHint: 'turnir sənə nə qazandırır və ya itirir',
@@ -90,6 +94,7 @@ export const az: Traduction = {
     puzzlesHint: 'səviyyənə uyğun taktika',
     puzzleRushHint: 'bacardığın qədər, saata qarşı',
     puzzleDuel: 'Tapmaca dueli',
+    puzzleDuelHint: 'dosta qarşı, üç dəqiqədə',
     dailyChallengeHint: 'hamı üçün eyni mövqe',
     analyseGameHint: 'gediş-gediş, səbəbləri ilə',
     studiesHint: 'şərhli mövqelərin',
@@ -582,9 +587,41 @@ export const az: Traduction = {
     level: '· səviyyə {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'təhlil {n}/{total}',
+    centipawnsLost: '{n} santipiyada itki',
+    title: 'Gedişlərin keyfiyyəti',
+    acplTitle: 'Bir gedişə düşən orta itki, santipiyada ilə: bir piyada yüzə bərabərdir.',
+    hideDetail: 'Təfərrüatı gizlət',
+    showDetail: 'Təfərrüatı gediş-gediş göstər',
+  },
+
   guided2: {
+    foundIt: 'Tapıldı: gediş bu idi.',
+    startPosition: 'Başlanğıc mövqe. Başlamaq üçün “Növbəti”yə bas.',
+    otherSide: 'Lövhəyə o biri tərəfdən bax',
+    seeAnswer: 'Cavaba bax',
+    endOfGame: 'Oyunun sonu',
     skip: 'Keç',
     next: 'Növbəti',
+  },
+
+  next2: {
+    title: 'Bəs indi?',
+    andMistakes: ' və {n} ciddi səhv.',
+    andOneMistake: ' və {n} ciddi səhv.',
+    noSeriousMistake: ' ciddi səhv yoxdur, amma dəqiqlik də yoxdur.',
+    phaseLine: '{phase}: {coups} gedişdə {taux}% dəqiqlik,{suite}',
+    costliestPhase: 'Sənə ən baha başa gələn mərhələ budur.',
+    whereItRecurs: 'Bu motivin təkrarlandığı mövqelər',
+    whatProgresses: 'Səviyyəndə səni irəli aparan',
+  },
+
+  guided: {
+    lostGround: 'Burada mövqeyin pisləşdi. Daha yaxşısını tap.',
+    tryFirst: 'Oynamalı olduğun gedişi birbaşa lövhədə et.',
+    trySecond: 'Bu deyil. Rəqibin nə ilə hədələdiyinə və nəyin müdafiəsiz qaldığına bax.',
+    tryMore: 'Hələ də yox: {n} cəhd. Görmək istəsən, cavab hazırdır.',
   },
 
   moves: {
@@ -599,6 +636,12 @@ export const az: Traduction = {
     firstMove: 'İlk gediş (Home)',
     previousArrow: 'Əvvəlki gediş (sol ox)',
     nextArrow: 'Növbəti gediş (sağ ox)',
+  },
+
+  gate: {
+    stillFree:
+      'Oynamaq, öyrənmək, tapşırıq həll etmək və oyunları təhlil etmək tam sərbəstdir, heç nə yaratmadan. Hesab pulsuzdur: ad, parol; e-poçt istəyə bağlıdır.',
+    lookAnyway: 'Yenə də bax',
   },
 
   appli: {
@@ -698,7 +741,10 @@ export const az: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Artıq edilib: bunu quraşdırılmış tətbiqdə oxuyursan.',
     ios: 'iPhone və iPad-də: paylaş, sonra “Əsas ekrana əlavə et”. Bu, bildirişləri də açır.',
+    blurb:
+      'Əsas ekranda ikon, tam ekran, ünvan sətri yoxdur və mağazadan heç nə endirmək lazım deyil: eyni saytdır.',
     manual: 'Brauzer menyusunda “Quraşdır” və ya “Əsas ekrana əlavə et” axtar.',
   },
 
@@ -994,12 +1040,14 @@ export const az: Traduction = {
     chaptersCount: 'fəsil: {n}',
     chapterHeading: 'Fəsil {n}',
     palierTitle: 'Sənin pillən',
+    principesTitle: 'Prinsiplər və yaddaş siyahısı',
     ecouteTitle: 'Proqramı dinlə',
     seanceTitle: 'Məşq partiyası',
     chapters: 'Fəsillər',
     start: 'Başla',
     resume: 'Davam et',
     nextLesson: 'Növbəti dərs',
+    previousLesson: 'Əvvəlki dərs',
     correct: 'Düzdür!',
     showMe: 'Göstər',
     levels: {
@@ -1011,28 +1059,49 @@ export const az: Traduction = {
 
   train: {
     title: 'Məşq',
+    intro:
+      'Eyni mövqelər, onlardan istifadənin dörd yolu: düzgün gedişi axtarmaq, onu tez tanımaq, gündə birini həll etmək və ya səviyyəni ölçmək.',
     puzzles: 'Tapşırıqlar',
+    puzzlesBlurb:
+      'Bir mövqe, tapılacaq bir gediş. Çətinlik sənə uyğunlaşır və səhv tapşırığı bağlamır.',
+    puzzlesDetail: '6 milyon mövqe · 12 mövzu · şəxsi reytinq',
     rush: 'Puzzle rush',
+    rushBlurb: 'Vaxt bitənə qədər mümkün qədər çox mövqe. Burada artıq hesablanmır, tanınır.',
+    rushDetail: '3 dəqiqə, 5 dəqiqə və ya sağ qalma · üç səhv və raund bitir',
     daily: 'Günün çağırışı',
+    dailyBlurb: 'Tək bir mövqe, sənin səviyyəndə hamı üçün eyni. Növbətisi gecə yarısı gəlir.',
+    dailyDetail: 'Seriyaya və günün tapşırıqlarına sayılır',
     dailyDone: 'edildi',
     levelTest: 'Səviyyə testi',
+    levelTestBlurb:
+      'Cavablarına görə çətinləşən və ya asanlaşan on iki mövqe. Sonda təxmini səviyyə və nə üzərində işləmək lazımdır.',
+    levelTestDetail: 'Altı dəqiqə · nə Elo, nə də tapşırıq reytinqin dəyişir',
   },
 
   progress: {
     title: 'İnkişaf et',
+    intro:
+      'Öyrənmək üçün dərslər və karyera, məşq üçün mövqelər, əlinin altında məlumat. Pillən haradan başlamağı deyir.',
+    metaDesc: 'Pillən, səviyyə testi, bələdçili dərslər, karyera və tapşırıqlar bir yerdə.',
     palier: 'Sənin pillən',
     palierBlurb: 'Səviyyəndə ən çox xal itirən şeylər və gözündən qaçan motivlər.',
+    palierDetail: 'Reytinqinə və ya səviyyə testinə görə',
     levelTest: 'Səviyyə testi',
     levelTestBlurb:
       'Cavablarına görə çətinləşən və ya asanlaşan mövqelər. Sonda pillə və nəyi məşq etməli.',
+    levelTestDetail: 'Nə Elo, nə də tapşırıq reytinqin dəyişir',
     lessons: 'Bələdçili dərslər',
     lessonsBlurb: 'Lövhə, hər gedişi izah edən səs və heç nə kilidli deyil.',
+    lessonsDetail: '{n} dərs: qaydalardan debüt repertuarına qədər',
     career: 'Karyera',
     careerBlurb: 'Keçiləcək fəsillər: hər birində dərs, tapşırıqlar və duel.',
+    careerDetail: 'İrəliləyişi saxlamaq üçün hesab lazımdır',
     puzzles: 'Tapşırıqlar',
     puzzlesBlurb: 'Bir mövqe, tapılacaq bir gediş. Çətinlik sənə uyğunlaşır.',
+    puzzlesDetail: 'Səhv tapşırığı bitirmir',
     daily: 'Günün çağırışı',
     dailyBlurb: 'Səviyyəndəki hər kəs üçün eyni mövqe. Növbətisi gecə yarısı gəlir.',
+    dailyDetail: 'Seriyana sayılır',
     dailyDone: 'edildi',
   },
 
@@ -1079,6 +1148,8 @@ export const az: Traduction = {
       'İki rəqəm fərqlidir və bu normaldır: tapmaca tapılası nəsə olduğunu deyir, partiya heç vaxt. Birinci ilə rəqib, ikinci ilə məşq seç.',
     yourTier: 'Sənin pillən',
     firstOpponentBefore: 'Kompüterə qarşı ilk təklif olunan rəqib:',
+    firstOpponentAfter:
+      'Bütün {paliers} pillə sürgü ilə hər iki istiqamətdə əlçatandır, reytinqin isə yalnız oynadıqca dəyişir.',
     whatProgresses: 'İndi məni nə irəli aparır',
     playAtThisLevel: 'Bu səviyyədə oyna',
     retake: 'Testi təkrarla',
@@ -1124,8 +1195,28 @@ export const az: Traduction = {
   },
 
   principles: {
+    title: 'Prinsiplər və yaddaş siyahısı',
+    intro:
+      'Gedişdən əvvəl dörd sual və {n} əsas prinsip, hər biri keçərli olmadığı halla birlikdə.',
+    theMemo: 'yaddaş siyahısı',
+    beforeEveryMove: 'Hər gedişdən əvvəl.',
+    memoHint:
+      'On saniyə, bu ardıcıllıqla. Birinci sual ən vacib və ən çox unudulandır: zəif səviyyələrdə ən tez-tez edilən səhv rəqibin gedişinə baxmadan öz planını oynamaqdır.',
+    showInGame: 'Oyunlarım zamanı siyahını göstər',
+    showInGameHint:
+      'Kompüterə qarşı, lövhənin altında bükülən panel. Vərdişə çevriləndə söndür: hər köməyin məqsədi budur.',
+    listTitle: 'Prinsiplər və istisnaları',
+    shownCount: 'Göstərilir: {n}',
     opening: 'Debüt',
+    endgame: 'Endşpil',
+    positional: 'Mövqe oyunu',
+    phase: 'Oyunun mərhələsi',
     allPhases: 'Hamısı',
+    middlegameShort: 'Mittelşpil',
+    practise: 'Praktikada tətbiq et',
+    practiseHint:
+      'Oxunan prinsip heç nəyi dəyişmir; iyirmi dəfə dalbadal tətbiq edilən prinsip hər şeyi dəyişir. Tədris oyunları məhz buna görə başlamazdan əvvəl mövzu elan edir.',
+    readAloud: 'Hər prinsipi dinləmək olar: sağdakı dinamik.',
   },
 
   elo: {
@@ -1160,9 +1251,29 @@ export const az: Traduction = {
   },
 
   listen: {
+    stepHeader: 'addım {n} / {total}',
+    playing: 'səslənir',
+    paused: 'dayandırılıb',
+    stepOf: 'addım {n} / {total}',
     title: 'Proqramı dinlə',
+    intro:
+      'Proqram ucadan oxunur, heç nəyə toxunmaq lazım deyil: məşqçi danışır, lövhə izləyir, cümlə bitəndə növbəti addım gəlir. Başqa iş görərkən təkrar etmək üçün.',
+    revisionBefore:
+      'Adətən səndən gediş istəyən addımlar sənin yerinə oynanır: həlli axtarmırsan, dinləyirsən. Deməli, bu,',
+    revisionStrong: 'təkrardır',
+    revisionMiddle: ', öyrənmə deyil. Əvvəlcə',
+    revisionLink: 'bələdçili dərsləri',
+    revisionAfter: 'keç, sonra onları dinlə.',
+    wholeCurriculum: 'Bütün proqram',
+    wouldAskYou: 'Dərsdə burada səndən istənilərdi: {consigne}. Gediş sənin yerinə edilir.',
+    previousStep: 'Əvvəlki addım',
+    nextStep: 'Növbəti addım',
     pause: 'Fasilə',
+    listen: 'Dinlə',
+    previousLesson: 'Əvvəlki dərs',
     nextLesson: 'Növbəti dərs',
+    doItForReal:
+      'Bu dərs maraqlıdır? Onu həqiqətən keç: {lecon}. Yadda qalan eşitdiyin yox, oynadığındır.',
   },
 
   puzzles: {
@@ -1258,6 +1369,7 @@ export const az: Traduction = {
 
   coach: {
     opening: 'Debüt',
+    endgame: 'Endşpil',
     stop: 'Dayandır',
   },
 
@@ -1488,7 +1600,11 @@ export const az: Traduction = {
 
   errors: {
     somethingWrong: 'Nəsə səhv getdi',
+    somethingWrongHint:
+      'Ekranı göstərmək alınmadı. Günah səndə deyil və yəqin ki, daimi deyil: adətən yenidən cəhd etmək kifayətdir.',
     notFound: 'Belə səhifə yoxdur',
+    notFoundHint: 'Ünvan köhnə ola bilər, ya da axtardığın oyun, profil və ya araşdırma silinib.',
+    incidentRef: 'Hadisənin nömrəsi:',
     backHome: 'Ana səhifəyə qayıt',
     playAGame: 'Bir oyun oyna',
   },
@@ -1695,6 +1811,8 @@ export const az: Traduction = {
     scoreAgainst: '(saat {heure} radələri).',
     serverHour:
       'Serverin saatıdır, sənin yox: saat qurşaqları saxlanmır. Fərq yenə nəsə deyir, dəqiq saat isə az.',
+    clickToExplain:
+      'Debütün, vaxt nəzarətinin və ya endşpilin adını açmaq olar: orada nə demək olduğu yazılıb.',
     endings: {
       checkmate: 'Mat',
       resigned: 'Təslim',
@@ -2185,6 +2303,7 @@ export const az: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Gediş {coup} idi. Davam etmək üçün onu oyna.',
     showMe: 'Göstər',
     finish: 'Bitir',
     carryOn: 'Davam et',
@@ -2604,6 +2723,29 @@ export const az: Traduction = {
     paceBlitz: 'Blits',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Rəqibin son gedişi nəyi dəyişdi?',
+      comment:
+        'Boşalan xana, açılan xətt, indi yeni bir şeyə hücum edən fiqur. Gediş həmişə nəsə edir, pisi də.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Rəqib nəyə hücum edir?',
+      comment:
+        'Fiqurlarını nəzərdən keçir: hansılar hücum altındadır, hansılar qorunur və nə ilə. İki dəfə hücuma məruz qalan və bir dəfə qorunan fiqur itirilib.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Gedişim nəyi müdafiəsiz qoyur?',
+      comment:
+        'Oynadığın fiqur əvvəl qoruduğunu artıq qorumur və yeni xanası hücum altında ola bilər. 1200-dən aşağıda ən çox xal aparan səhv budur.',
+    },
+    's-il-joue-le': {
+      question: 'Ən xoşagəlməz gedişə dözürmü?',
+      comment:
+        'Yoxlanacaq bir gediş var: ən aqressivi. Şah, alma, mat təhlükəsi. Ona dözürsə, dözür.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2623,6 +2765,7 @@ export const az: Traduction = {
     learn: 'Öyrən',
     levelTest: 'Səviyyə testi',
     tier: 'Sənin pillən',
+    principles: 'Prinsiplər və yaddaş siyahısı',
     career: 'Karyera',
     leaderboard: 'Reytinq cədvəli',
     community: 'İcma',
@@ -2657,7 +2800,10 @@ export const az: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait başlaya bilmədi',
+    blurb: 'Problem tətbiqin özündə baş verdi. Yeni cəhd hər şeyi yenidən yükləyir.',
     retry: 'Yenidən cəhd et',
+    reference: 'Hadisənin nömrəsi:',
   },
 
   bits: {

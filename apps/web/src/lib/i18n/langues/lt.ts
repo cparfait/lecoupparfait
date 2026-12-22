@@ -24,6 +24,8 @@ export const lt: Traduction = {
     analysis: 'Analizuoti',
     vision: 'Lentos matymas',
     glossary: 'Žodynėlis',
+    glossaryIntro:
+      'Sąvokos paprastais žodžiais ({n}): taisyklės, materialas, partijos stadijos ir motyvai, kuriuos treneris moka atpažinti ir įvardyti tavo partijose. Dalis jų ({illustres}) parodoma lentoje: jų pavadinimas turi tašką. Garsiakalbis kiekvieno žodžio dešinėje perskaito paaiškinimą.',
     famRegles: 'Taisyklės',
     famPieces: 'Figūros ir medžiaga',
     famPhases: 'Partijos stadijos',
@@ -51,6 +53,7 @@ export const lt: Traduction = {
     updatesAvailable: 'Galimi atnaujinimai: {n}',
     vsComputer: 'Prieš kompiuterį',
     vsFriend: 'Prieš ką nors',
+    lichess: 'Prieš „Lichess“ žaidėją',
     localGame: 'Dviese prie vieno ekrano',
     correspondence: 'Mano korespondencinės partijos',
     tournaments: 'Turnyrai',
@@ -69,6 +72,7 @@ export const lt: Traduction = {
     arbiter: 'Teisėjo atmintinė',
     vsComputerHint: '20 lygių, 7 charakteriai',
     vsFriendHint: 'nuoroda arba kelios dienos ėjimui',
+    lichessHint: 'tikri varžovai bet kuriuo metu',
     localGameHint: 'du žaidėjai, vienas įrenginys',
     clockHint: 'laikrodis tavo partijai ant tikros lentos',
     eloCalculatorHint: 'ką turnyras tau duoda ar atima',
@@ -90,6 +94,7 @@ export const lt: Traduction = {
     puzzlesHint: 'taktika pagal tavo lygį',
     puzzleRushHint: 'kiek tik gali, prieš laikrodį',
     puzzleDuel: 'Uždavinių dvikova',
+    puzzleDuelHint: 'prieš draugą, per tris minutes',
     dailyChallengeHint: 'ta pati pozicija visiems',
     analyseGameHint: 'ėjimas po ėjimo, su priežastimis',
     studiesHint: 'tavo pakomentuotos pozicijos',
@@ -580,9 +585,41 @@ export const lt: Traduction = {
     level: '· {n} lygis',
   },
 
+  moveReport: {
+    analysingProgress: 'analizė {n}/{total}',
+    centipawnsLost: 'Prarasti centipėstininkai: {n}',
+    title: 'Ėjimų kokybė',
+    acplTitle: 'Vidutinis nuostolis per ėjimą centipėstininkais: pėstininkas vertas šimto.',
+    hideDetail: 'Slėpti detales',
+    showDetail: 'Rodyti detales ėjimas po ėjimo',
+  },
+
   guided2: {
+    foundIt: 'Rasta: tai ir buvo tas ėjimas.',
+    startPosition: 'Pradinė pozicija. Spausk „Toliau“ ir pradėk.',
+    otherSide: 'Žiūrėti lentą iš kitos pusės',
+    seeAnswer: 'Žiūrėti atsakymą',
+    endOfGame: 'Partijos pabaiga',
     skip: 'Praleisti',
     next: 'Toliau',
+  },
+
+  next2: {
+    title: 'O kas dabar?',
+    andMistakes: ' rimtos klaidos: {n}.',
+    andOneMistake: ' rimtos klaidos: {n}.',
+    noSeriousMistake: ' be rimtų klaidų, bet ir be tikslumo.',
+    phaseLine: '{phase}: tikslumas {taux} %, ėjimai: {coups},{suite}',
+    costliestPhase: 'Ši stadija tau kainavo brangiausiai.',
+    whereItRecurs: 'Pozicijos, kuriose šis motyvas kartojasi',
+    whatProgresses: 'Kas tavo lygyje veda pirmyn',
+  },
+
+  guided: {
+    lostGround: 'Čia tavo pozicija pablogėjo. Rask ką nors geresnio.',
+    tryFirst: 'Padaryk tiesiai lentoje ėjimą, kurį reikėjo padaryti.',
+    trySecond: 'Ne šis. Pažiūrėk, kuo grasina varžovas ir kas neapsaugota.',
+    tryMore: 'Vis dar ne, bandymai: {n}. Atsakymas laukia, jei verčiau nori jį pamatyti.',
   },
 
   moves: {
@@ -597,6 +634,12 @@ export const lt: Traduction = {
     firstMove: 'Pirmas ėjimas (Home)',
     previousArrow: 'Ankstesnis ėjimas (rodyklė kairėn)',
     nextArrow: 'Kitas ėjimas (rodyklė dešinėn)',
+  },
+
+  gate: {
+    stillFree:
+      'Žaisti, mokytis, spręsti užduotis ir analizuoti partijas galima visiškai laisvai, nieko nekuriant. Paskyra nemokama: vardas, slaptažodis, o adresas neprivalomas.',
+    lookAnyway: 'Vis tiek pažiūrėti',
   },
 
   appli: {
@@ -696,7 +739,10 @@ export const lt: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Jau padaryta: skaitai tai įdiegtoje programoje.',
     ios: '„iPhone“ ir „iPad“: bendrinti, tada „Pridėti prie pradžios ekrano“. Tai įjungia ir pranešimus.',
+    blurb:
+      'Piktograma pradžios ekrane, visas ekranas, be adreso juostos ir nieko nereikia siųstis iš parduotuvės: tai ta pati svetainė.',
     manual: 'Naršyklės meniu ieškok „Įdiegti“ arba „Pridėti prie pradžios ekrano“.',
   },
 
@@ -992,12 +1038,14 @@ export const lt: Traduction = {
     chaptersCount: 'skyriai: {n}',
     chapterHeading: '{n} skyrius',
     palierTitle: 'Tavo pakopa',
+    principesTitle: 'Principai ir atmintinė',
     ecouteTitle: 'Klausytis programos',
     seanceTitle: 'Treniruočių partija',
     chapters: 'Skyriai',
     start: 'Pradėti',
     resume: 'Tęsti',
     nextLesson: 'Kita pamoka',
+    previousLesson: 'Ankstesnė pamoka',
     correct: 'Teisingai!',
     showMe: 'Parodyk',
     levels: {
@@ -1009,28 +1057,50 @@ export const lt: Traduction = {
 
   train: {
     title: 'Treniruotė',
+    intro:
+      'Tos pačios pozicijos, keturi būdai jas naudoti: ieškoti tikslaus ėjimo, greitai jį atpažinti, spręsti po vieną per dieną arba išmatuoti savo lygį.',
     puzzles: 'Uždaviniai',
+    puzzlesBlurb:
+      'Viena pozicija, vienas ėjimas, kurį reikia rasti. Sunkumas taikosi prie tavęs, o klaida užduoties neužbaigia.',
+    puzzlesDetail: '6 milijonai pozicijų · 12 temų · asmeninis reitingas',
     rush: 'Puzzle rush',
+    rushBlurb: 'Kuo daugiau pozicijų, kol baigsis laikas. Čia nebeskaičiuojama, čia atpažįstama.',
+    rushDetail: '3 minutės, 5 minutės arba išlikimas · trys klaidos ir raundas baigtas',
     daily: 'Dienos iššūkis',
+    dailyBlurb:
+      'Viena vienintelė pozicija, ta pati visiems tavo lygio žaidėjams. Kita ateina vidurnaktį.',
+    dailyDetail: 'Įskaitoma į seriją ir dienos užduotis',
     dailyDone: 'atlikta',
     levelTest: 'Lygio testas',
+    levelTestBlurb:
+      'Dvylika pozicijų, sunkesnių ar lengvesnių pagal atsakymus. Pabaigoje – apytikris lygis ir tai, ką verta lavinti.',
+    levelTestDetail: 'Šešios minutės · nekeičia nei Elo, nei užduočių reitingo',
   },
 
   progress: {
     title: 'Tobulėti',
+    intro:
+      'Pamokos ir karjera mokytis, pozicijos treniruotis, žinynai po ranka. Tavo pakopa pasako, nuo ko pradėti.',
+    metaDesc: 'Tavo pakopa, lygio testas, pamokos su vadovu, karjera ir užduotys vienoje vietoje.',
     palier: 'Tavo pakopa',
     palierBlurb: 'Kas tavo lygyje kainuoja daugiausia taškų ir kokių motyvų nepastebi.',
+    palierDetail: 'Pagal tavo reitingą arba lygio testą',
     levelTest: 'Lygio testas',
     levelTestBlurb:
       'Pozicijos, sunkesnės ar lengvesnės pagal atsakymus. Pabaigoje pakopa ir ką treniruoti.',
+    levelTestDetail: 'Nekeičia nei Elo, nei užduočių reitingo',
     lessons: 'Pamokos su vadovu',
     lessonsBlurb: 'Lenta, balsas, paaiškinantis kiekvieną ėjimą, ir niekas neužrakinta.',
+    lessonsDetail: 'Pamokos ({n}): nuo taisyklių iki debiutų repertuaro',
     career: 'Karjera',
     careerBlurb: 'Skyriai, kiekviename pamoka, uždaviniai ir dvikova.',
+    careerDetail: 'Reikia paskyros, kad išliktų pažanga',
     puzzles: 'Uždaviniai',
     puzzlesBlurb: 'Viena pozicija, vienas ėjimas. Sunkumas prisitaiko prie tavęs.',
+    puzzlesDetail: 'Klaida užduoties neužbaigia',
     daily: 'Dienos iššūkis',
     dailyBlurb: 'Ta pati pozicija visiems tavo lygyje. Kita bus vidurnaktį.',
+    dailyDetail: 'Įskaitoma į tavo seriją',
     dailyDone: 'atlikta',
   },
 
@@ -1076,6 +1146,8 @@ export const lt: Traduction = {
       'Skaičiai skiriasi, ir tai normalu: uždavinys pasako, kad yra ką rasti, partija niekada. Pirmasis skirtas varžovams, antrasis pratimams.',
     yourTier: 'Tavo pakopa',
     firstOpponentBefore: 'Pirmas siūlomas kompiuterio varžovas:',
+    firstOpponentAfter:
+      'Visos pakopos ({paliers}) pasiekiamos slankikliu į abi puses, o reitingas keičiasi tik žaidžiant.',
     whatProgresses: 'Kas man dabar padeda tobulėti',
     playAtThisLevel: 'Žaisti šiuo lygiu',
     retake: 'Kartoti testą',
@@ -1122,8 +1194,28 @@ export const lt: Traduction = {
   },
 
   principles: {
+    title: 'Principai ir atmintinė',
+    intro:
+      'Keturi klausimai prieš ėjimą ir pagrindiniai principai ({n}), kiekvienas su atveju, kai jis negalioja.',
+    theMemo: 'atmintinė',
+    beforeEveryMove: 'Prieš kiekvieną ėjimą.',
+    memoHint:
+      'Dešimt sekundžių, šia tvarka. Pirmasis klausimas svarbiausias ir labiausiai pamirštamas: žemesniuose lygiuose dažniausia klaida – žaisti savo planą nepažiūrėjus į varžovo ėjimą.',
+    showInGame: 'Rodyti atmintinę per mano partijas',
+    showInGameHint:
+      'Suskleidžiamas skydelis po lenta, žaidžiant su kompiuteriu. Išjunk jį, kai tai taps įpročiu: toks yra kiekvienos pagalbos tikslas.',
+    listTitle: 'Principai ir jų išimtys',
+    shownCount: 'Rodoma: {n}',
     opening: 'Debiutas',
+    endgame: 'Endšpilis',
+    positional: 'Pozicinis žaidimas',
+    phase: 'Partijos stadija',
     allPhases: 'Viskas',
+    middlegameShort: 'Mitelšpilis',
+    practise: 'Pritaikyti praktikoje',
+    practiseHint:
+      'Perskaitytas principas nieko nekeičia; dvidešimt kartų iš eilės pritaikytas principas keičia viską. Būtent todėl mokomosios partijos prieš pradžią paskelbia temą.',
+    readAloud: 'Kiekvieną principą galima išklausyti: garsiakalbis dešinėje.',
   },
 
   elo: {
@@ -1158,9 +1250,29 @@ export const lt: Traduction = {
   },
 
   listen: {
+    stepHeader: 'žingsnis {n} / {total}',
+    playing: 'skaitoma',
+    paused: 'pristabdyta',
+    stepOf: 'žingsnis {n} / {total}',
     title: 'Klausytis programos',
+    intro:
+      'Programa, skaitoma balsu, nieko neliečiant: treneris kalba, lenta seka, kitas žingsnis ateina pasibaigus sakiniui. Kartoti darant ką nors kita.',
+    revisionBefore:
+      'Žingsniai, kuriuose paprastai reikia padaryti ėjimą, sužaidžiami už tave: sprendimo klausaisi, o ne ieškai. Taigi tai',
+    revisionStrong: 'kartojimas',
+    revisionMiddle: ', o ne mokymasis. Pirmiausia pereik',
+    revisionLink: 'pamokas su vadovu',
+    revisionAfter: 'ir tik tada jų klausykis.',
+    wholeCurriculum: 'Visa programa',
+    wouldAskYou: 'Pamokoje čia būtų prašoma: {consigne}. Ėjimas padaromas už tave.',
+    previousStep: 'Ankstesnis žingsnis',
+    nextStep: 'Kitas žingsnis',
     pause: 'Pauzė',
+    listen: 'Klausytis',
+    previousLesson: 'Ankstesnė pamoka',
     nextLesson: 'Kita pamoka',
+    doItForReal:
+      'Sudomino ši pamoka? Atlik ją iš tikrųjų: {lecon}. Įsimena tai, kas sužaista, o ne tai, kas išgirsta.',
   },
 
   puzzles: {
@@ -1259,6 +1371,7 @@ export const lt: Traduction = {
 
   coach: {
     opening: 'Debiutas',
+    endgame: 'Endšpilis',
     stop: 'Sustabdyti',
   },
 
@@ -1490,7 +1603,11 @@ export const lt: Traduction = {
 
   errors: {
     somethingWrong: 'Kažkas nepavyko',
+    somethingWrongHint:
+      'Ekrano nepavyko parodyti. Tai ne tavo kaltė ir tikriausiai ne visam laikui: paprastai užtenka pabandyti dar kartą.',
     notFound: 'Tokio puslapio nėra',
+    notFoundHint: 'Adresas gali būti senas arba ieškoma partija, profilis ar studija ištrinta.',
+    incidentRef: 'Incidento numeris:',
     backHome: 'Grįžti į pradžią',
     playAGame: 'Žaisti partiją',
   },
@@ -1700,6 +1817,8 @@ export const lt: Traduction = {
     scoreAgainst: '(apie {heure} val.).',
     serverHour:
       'Serverio laikas, ne tavo: laiko juostos nesaugomos. Skirtumas vis tiek ką nors sako, tiksli valanda mažiau.',
+    clickToExplain:
+      'Debiuto, laiko kontrolės ar endšpilio pavadinimą galima atverti: ten parašyta, ką jis reiškia.',
     endings: {
       checkmate: 'Matas',
       resigned: 'Pasidavimas',
@@ -2188,6 +2307,7 @@ export const lt: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Ėjimas buvo {coup}. Padaryk jį ir tęsk.',
     showMe: 'Parodyk',
     finish: 'Baigti',
     carryOn: 'Tęsti',
@@ -2607,6 +2727,29 @@ export const lt: Traduction = {
     paceBlitz: 'Žaibo',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Ką pakeitė paskutinis varžovo ėjimas?',
+      comment:
+        'Atsilaisvinęs langelis, atsivėrusi linija, figūra, kuri dabar puola ką nors naujo. Ėjimas visada ką nors daro, net ir blogas.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Ką puola varžovas?',
+      comment:
+        'Peržvelk savo figūras: kurios puolamos, kurios ginamos ir kuo. Du kartus puolama ir kartą ginama figūra yra prarasta.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Ką mano ėjimas palieka be apsaugos?',
+      comment:
+        'Figūra, kuria eini, nebegina to, ką gynė, o jos naujas langelis gali būti puolamas. Žemiau 1200 ši klaida kainuoja daugiausia taškų.',
+    },
+    's-il-joue-le': {
+      question: 'Ar atlaikys nemaloniausią ėjimą?',
+      comment:
+        'Reikia patikrinti tik vieną ėjimą: agresyviausią iš visų. Šachas, kirtimas, mato grėsmė. Jei atlaiko jį, tai atlaiko.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2626,6 +2769,7 @@ export const lt: Traduction = {
     learn: 'Mokytis',
     levelTest: 'Lygio testas',
     tier: 'Tavo pakopa',
+    principles: 'Principai ir atmintinė',
     career: 'Karjera',
     leaderboard: 'Lyderių lentelė',
     community: 'Bendruomenė',
@@ -2660,7 +2804,10 @@ export const lt: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait nepavyko paleisti',
+    blurb: 'Problema kilo pačioje programoje. Naujas bandymas viską įkelia iš naujo.',
     retry: 'Bandyti dar kartą',
+    reference: 'Incidento numeris:',
   },
 
   bits: {

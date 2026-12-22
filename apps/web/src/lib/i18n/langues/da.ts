@@ -24,6 +24,8 @@ export const da: Traduction = {
     analysis: 'Analysér',
     vision: 'Brætsyn',
     glossary: 'Ordliste',
+    glossaryIntro:
+      '{n} begreber forklaret med enkle ord: reglerne, materialet, partiets faser og de motiver, træneren kan genkende og navngive i dine partier. {illustres} af dem vises på et bræt: deres navn har en prik. Højttaleren til højre for hvert ord læser forklaringen højt.',
     famRegles: 'Regler',
     famPieces: 'Brikker og materiale',
     famPhases: 'Partiets faser',
@@ -51,6 +53,7 @@ export const da: Traduction = {
     updatesAvailable: '{n} opdatering(er) tilgængelig(e)',
     vsComputer: 'Mod computeren',
     vsFriend: 'Mod en anden',
+    lichess: 'Mod en spiller på Lichess',
     localGame: 'To ved samme skærm',
     correspondence: 'Mine korrespondancepartier',
     tournaments: 'Turneringer',
@@ -69,6 +72,7 @@ export const da: Traduction = {
     arbiter: 'Dommerens huskeseddel',
     vsComputerHint: '20 niveauer, 7 personligheder',
     vsFriendHint: 'et link, eller flere dage pr. træk',
+    lichessHint: 'rigtige modstandere, døgnet rundt',
     localGameHint: 'to spillere, én enhed',
     clockHint: 'uret til dit parti på et rigtigt bræt',
     eloCalculatorHint: 'hvad en turnering giver eller koster dig',
@@ -90,6 +94,7 @@ export const da: Traduction = {
     puzzlesHint: 'taktik på dit niveau',
     puzzleRushHint: 'så mange som muligt, mod uret',
     puzzleDuel: 'Opgaveduel',
+    puzzleDuelHint: 'mod en ven, på tre minutter',
     dailyChallengeHint: 'samme stilling for alle',
     analyseGameHint: 'træk for træk, med begrundelser',
     studiesHint: 'dine kommenterede stillinger',
@@ -585,9 +590,41 @@ export const da: Traduction = {
     level: '· niveau {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analyse {n}/{total}',
+    centipawnsLost: '{n} centibønder tabt',
+    title: 'Trækkenes kvalitet',
+    acplTitle: 'Gennemsnitligt tab pr. træk i centibønder: en bonde er hundrede værd.',
+    hideDetail: 'Skjul detaljerne',
+    showDetail: 'Vis detaljer træk for træk',
+  },
+
   guided2: {
+    foundIt: 'Fundet: det var trækket.',
+    startPosition: 'Startstillingen. Tryk på »Næste« for at begynde.',
+    otherSide: 'Se brættet fra den anden side',
+    seeAnswer: 'Se svaret',
+    endOfGame: 'Partiet er slut',
     skip: 'Spring over',
     next: 'Næste',
+  },
+
+  next2: {
+    title: 'Hvad nu?',
+    andMistakes: ' og {n} alvorlige fejl.',
+    andOneMistake: ' og {n} alvorlig fejl.',
+    noSeriousMistake: ' uden alvorlige fejl, men også uden præcision.',
+    phaseLine: '{phase} – {taux} % præcision over {coups} træk,{suite}',
+    costliestPhase: 'Det er den fase, der kostede dig mest.',
+    whereItRecurs: 'Stillinger, hvor motivet går igen',
+    whatProgresses: 'Det, der flytter dig på dit niveau',
+  },
+
+  guided: {
+    lostGround: 'Her tabte du terræn. Din tur til at finde noget bedre.',
+    tryFirst: 'Spil det træk, du burde have spillet, direkte på brættet.',
+    trySecond: 'Ikke det. Se, hvad modstanderen truer med, og hvad der står udækket.',
+    tryMore: 'Stadig ikke: {n} forsøg. Svaret venter, hvis du hellere vil se det.',
   },
 
   moves: {
@@ -602,6 +639,12 @@ export const da: Traduction = {
     firstMove: 'Første træk (Home)',
     previousArrow: 'Forrige træk (venstre pil)',
     nextArrow: 'Næste træk (højre pil)',
+  },
+
+  gate: {
+    stillFree:
+      'At spille, lære, løse puzzles og analysere dine partier er helt frit, uden at oprette noget. Kontoen er gratis: et navn, en adgangskode, og mailadressen er valgfri.',
+    lookAnyway: 'Se alligevel',
   },
 
   appli: {
@@ -701,7 +744,10 @@ export const da: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Allerede gjort: du læser dette i den installerede app.',
     ios: 'På iPhone og iPad: tryk på del, derefter “Føj til hjemmeskærm”. Det slår også notifikationer til.',
+    blurb:
+      'Et ikon på startskærmen, fuld skærm, ingen adresselinje og intet at hente i en butik: det er det samme websted.',
     manual: 'Find “Installér” eller “Føj til startskærm” i browserens menu.',
   },
 
@@ -999,12 +1045,14 @@ export const da: Traduction = {
     chaptersCount: 'kapitler: {n}',
     chapterHeading: 'Kapitel {n}',
     palierTitle: 'Dit trin',
+    principesTitle: 'Principper og huskeliste',
     ecouteTitle: 'Lyt til kurset',
     seanceTitle: 'Træningsparti',
     chapters: 'Kapitler',
     start: 'Begynd',
     resume: 'Fortsæt',
     nextLesson: 'Næste lektion',
+    previousLesson: 'Forrige lektion',
     correct: 'Rigtigt!',
     showMe: 'Vis mig det',
     levels: {
@@ -1016,28 +1064,51 @@ export const da: Traduction = {
 
   train: {
     title: 'Træn',
+    intro:
+      'De samme stillinger, fire måder at bruge dem på: find det rigtige træk, genkend det hurtigt, løs én om dagen – eller mål dit niveau.',
     puzzles: 'Skakopgaver',
+    puzzlesBlurb:
+      'Én stilling, ét træk at finde. Sværhedsgraden følger din, og en fejl lukker ikke opgaven.',
+    puzzlesDetail: '6 millioner stillinger · 12 temaer · personlig rating',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Så mange stillinger som muligt, før tiden er gået. Her regner man ikke længere, man genkender.',
+    rushDetail: '3 minutter, 5 minutter eller overlevelse · tre fejl, og runden er slut',
     daily: 'Dagens udfordring',
+    dailyBlurb:
+      'Én enkelt stilling, den samme for alle på dit niveau. Den næste kommer ved midnat.',
+    dailyDetail: 'Tæller med i stimen og dagens opgaver',
     dailyDone: 'klaret',
     levelTest: 'Niveautest',
+    levelTestBlurb:
+      'Tolv stillinger, sværere eller lettere efter dine svar. Til sidst et anslået niveau, og hvad du bør arbejde med.',
+    levelTestDetail: 'Seks minutter · rører hverken din Elo eller din puzzlerating',
   },
 
   progress: {
     title: 'Bliv bedre',
+    intro:
+      'Lektioner og karriere til at lære, stillinger til at øve, opslagsværker ved hånden. Dit trin fortæller, hvor du skal begynde.',
+    metaDesc: 'Dit trin, niveautesten, guidede lektioner, karrieren og puzzles samlet ét sted.',
     palier: 'Dit trin',
     palierBlurb: 'Det, der koster flest point på dit niveau, og de motiver, du overser.',
+    palierDetail: 'Ud fra din rating eller niveautesten',
     levelTest: 'Niveautest',
     levelTestBlurb:
       'Stillinger, der bliver sværere eller lettere efter dine svar. Til sidst et trin og hvad du skal øve.',
+    levelTestDetail: 'Rører hverken din Elo eller din puzzlerating',
     lessons: 'Guidede lektioner',
     lessonsBlurb: 'Et bræt, en stemme, der forklarer hvert træk, og intet er låst.',
+    lessonsDetail: '{n} lektioner, fra reglerne til et åbningsrepertoire',
     career: 'Karriere',
     careerBlurb: 'Kapitler at klare, hvert med en lektion, opgaver og en duel.',
+    careerDetail: 'Kræver en konto, så dine fremskridt gemmes',
     puzzles: 'Skakopgaver',
     puzzlesBlurb: 'En stilling, ét træk at finde. Sværhedsgraden følger dig.',
+    puzzlesDetail: 'En fejl afslutter ikke opgaven',
     daily: 'Dagens udfordring',
     dailyBlurb: 'Samme stilling for alle på dit niveau. Den næste kommer ved midnat.',
+    dailyDetail: 'Tæller med i din stime',
     dailyDone: 'klaret',
   },
 
@@ -1083,6 +1154,8 @@ export const da: Traduction = {
       'De to tal er forskellige, og det er normalt: en opgave siger, at der er noget at finde, et parti aldrig. Brug det første til modstandere, det andet til øvelser.',
     yourTier: 'Dit trin',
     firstOpponentBefore: 'Første foreslåede modstander mod computeren:',
+    firstOpponentAfter:
+      'Alle {paliers} trin kan nås med skyderen i begge retninger, og din rating ændrer sig kun, når du spiller.',
     whatProgresses: 'Det bringer mig videre nu',
     playAtThisLevel: 'Spil på dette niveau',
     retake: 'Tag testen igen',
@@ -1130,8 +1203,28 @@ export const da: Traduction = {
   },
 
   principles: {
+    title: 'Principper og huskeliste',
+    intro:
+      'Fire spørgsmål, før du trækker, og {n} ledende principper, hvert med det tilfælde, hvor det ikke gælder.',
+    theMemo: 'huskelisten',
+    beforeEveryMove: 'Før hvert træk.',
+    memoHint:
+      'Ti sekunder, i denne rækkefølge. Det første spørgsmål er det vigtigste og det mest oversete: på lave niveauer er den hyppigste fejl at følge sin egen plan uden at have set på modstanderens træk.',
+    showInGame: 'Vis huskelisten under mine partier',
+    showInGameHint:
+      'Et panel under brættet, der kan foldes sammen, mod computeren. Slå det fra, når det er blevet en vane: det er meningen med al hjælp.',
+    listTitle: 'Principperne og deres undtagelser',
+    shownCount: '{n} vises',
     opening: 'Åbning',
+    endgame: 'Slutspil',
+    positional: 'Positionsspil',
+    phase: 'Fase i partiet',
     allPhases: 'Alt',
+    middlegameShort: 'Midtspil',
+    practise: 'Brug dem i praksis',
+    practiseHint:
+      'Et princip, man læser, ændrer intet; et princip, man har brugt tyve gange i træk, ændrer alt. Netop derfor melder træningspartierne et tema ud, før de begynder.',
+    readAloud: 'Hvert princip kan læses højt: højttaleren til højre.',
   },
 
   elo: {
@@ -1166,9 +1259,29 @@ export const da: Traduction = {
   },
 
   listen: {
+    stepHeader: 'trin {n} / {total}',
+    playing: 'afspiller',
+    paused: 'på pause',
+    stepOf: 'trin {n} / {total}',
     title: 'Lyt til kurset',
+    intro:
+      'Kurset læst højt, uden at du rører noget: træneren taler, brættet følger med, næste trin kommer, når sætningen er slut. Til at repetere, mens du laver noget andet.',
+    revisionBefore:
+      'De trin, hvor du normalt skal trække, spilles for dig: du hører løsningen i stedet for at lede efter den. Det er altså',
+    revisionStrong: 'repetition',
+    revisionMiddle: ', ikke indlæring. Tag først',
+    revisionLink: 'de guidede lektioner',
+    revisionAfter: 'og lyt til dem bagefter.',
+    wholeCurriculum: 'Hele kurset',
+    wouldAskYou: 'I lektionen ville du her blive bedt om: {consigne}. Trækket spilles for dig.',
+    previousStep: 'Forrige trin',
+    nextStep: 'Næste trin',
     pause: 'Pause',
+    listen: 'Lyt',
+    previousLesson: 'Forrige lektion',
     nextLesson: 'Næste lektion',
+    doItForReal:
+      'Er lektionen noget for dig? Tag den rigtigt: {lecon}. Man husker det, man har spillet, ikke det, man har hørt.',
   },
 
   puzzles: {
@@ -1265,6 +1378,7 @@ export const da: Traduction = {
 
   coach: {
     opening: 'Åbning',
+    endgame: 'Slutspil',
     stop: 'Stop',
   },
 
@@ -1498,7 +1612,12 @@ export const da: Traduction = {
 
   errors: {
     somethingWrong: 'Noget gik galt',
+    somethingWrongHint:
+      'Skærmen kunne ikke vises. Det er ikke din skyld og sandsynligvis ikke varigt: som regel er det nok at prøve igen.',
     notFound: 'Denne side findes ikke',
+    notFoundHint:
+      'Adressen er måske gammel, eller partiet, profilen eller studiet, du leder efter, er slettet.',
+    incidentRef: 'Hændelsesnummer:',
     backHome: 'Tilbage til forsiden',
     playAGame: 'Spil et parti',
   },
@@ -1708,6 +1827,8 @@ export const da: Traduction = {
     scoreAgainst: '(omkring kl. {heure}).',
     serverHour:
       'Serverens tid, ikke din: tidszoner gemmes ikke. Forskellen siger stadig noget, det præcise klokkeslæt mindre.',
+    clickToExplain:
+      'Navnet på en åbning, en betænkningstid eller et slutspil kan åbnes: der står, hvad det betyder.',
     endings: {
       checkmate: 'Skakmat',
       resigned: 'Opgivet',
@@ -2201,6 +2322,7 @@ export const da: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Trækket var {coup}. Spil det for at fortsætte.',
     showMe: 'Vis mig det',
     finish: 'Afslut',
     carryOn: 'Fortsæt',
@@ -2622,6 +2744,29 @@ export const da: Traduction = {
     paceBlitz: 'Lynskak',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Hvad ændrede modstanderens sidste træk?',
+      comment:
+        'Et frit felt, en åben linje, en brik, der nu angriber noget nyt. Et træk gør altid noget, selv et dårligt.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Hvad bliver angrebet?',
+      comment:
+        'Gå dine brikker igennem: hvilke er angrebet, hvilke er dækket, og af hvad. En brik, der er angrebet to gange og dækket én, er tabt.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Hvad efterlader mit træk udækket?',
+      comment:
+        'Brikken, du flytter, dækker ikke længere det, den dækkede, og dens nye felt kan være angrebet. Under 1200 er det den fejl, der koster flest point.',
+    },
+    's-il-joue-le': {
+      question: 'Holder det mod det mest ubehagelige træk?',
+      comment:
+        'Ét træk at undersøge: det mest aggressive, der findes. En skak, et slag, en mattrussel. Holder det mod det, så holder det.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2641,6 +2786,7 @@ export const da: Traduction = {
     learn: 'Lær',
     levelTest: 'Niveautest',
     tier: 'Dit trin',
+    principles: 'Principper og huskeliste',
     career: 'Karriere',
     leaderboard: 'Rangliste',
     community: 'Fællesskab',
@@ -2675,7 +2821,10 @@ export const da: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait kunne ikke starte',
+    blurb: 'Selve appen løb ind i et problem. Et nyt forsøg indlæser det hele igen.',
     retry: 'Prøv igen',
+    reference: 'Hændelsesnummer:',
   },
 
   bits: {

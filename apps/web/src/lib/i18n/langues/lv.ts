@@ -24,6 +24,8 @@ export const lv: Traduction = {
     analysis: 'Analizēt',
     vision: 'Galdiņa redzējums',
     glossary: 'Vārdnīca',
+    glossaryIntro:
+      'Jēdzieni vienkāršos vārdos ({n}): noteikumi, materiāls, partijas posmi un motīvi, ko treneris prot atpazīt un nosaukt tavās partijās. Daļa no tiem ({illustres}) redzami uz galdiņa: to nosaukumam ir punkts. Skaļrunis pa labi no katra vārda nolasa skaidrojumu.',
     famRegles: 'Noteikumi',
     famPieces: 'Figūras un materiāls',
     famPhases: 'Partijas fāzes',
@@ -51,6 +53,7 @@ export const lv: Traduction = {
     updatesAvailable: 'Pieejamie atjauninājumi: {n}',
     vsComputer: 'Pret datoru',
     vsFriend: 'Pret kādu',
+    lichess: 'Pret Lichess spēlētāju',
     localGame: 'Divatā pie viena ekrāna',
     correspondence: 'Manas korespondences partijas',
     tournaments: 'Turnīri',
@@ -69,6 +72,7 @@ export const lv: Traduction = {
     arbiter: 'Tiesneša špikeris',
     vsComputerHint: '20 līmeņi, 7 personības',
     vsFriendHint: 'saite vai vairākas dienas gājienam',
+    lichessHint: 'īsti pretinieki jebkurā laikā',
     localGameHint: 'divi spēlētāji, viena ierīce',
     clockHint: 'pulkstenis tavai partijai uz īsta galdiņa',
     eloCalculatorHint: 'ko turnīrs tev dod vai atņem',
@@ -90,6 +94,7 @@ export const lv: Traduction = {
     puzzlesHint: 'taktika tavā līmenī',
     puzzleRushHint: 'cik vien vari, pret pulksteni',
     puzzleDuel: 'Uzdevumu duelis',
+    puzzleDuelHint: 'pret draugu, trīs minūtēs',
     dailyChallengeHint: 'viena un tā pati pozīcija visiem',
     analyseGameHint: 'gājienu pa gājienam, ar pamatojumu',
     studiesHint: 'tavas komentētās pozīcijas',
@@ -580,9 +585,41 @@ export const lv: Traduction = {
     level: '· {n}. līmenis',
   },
 
+  moveReport: {
+    analysingProgress: 'analīze {n}/{total}',
+    centipawnsLost: 'Zaudētie centibandinieki: {n}',
+    title: 'Gājienu kvalitāte',
+    acplTitle: 'Vidējais zaudējums gājienā centibandiniekos: bandinieks ir simts vērts.',
+    hideDetail: 'Slēpt detaļas',
+    showDetail: 'Rādīt detaļas gājienu pa gājienam',
+  },
+
   guided2: {
+    foundIt: 'Atrasts: tas bija īstais gājiens.',
+    startPosition: 'Sākuma pozīcija. Nospied “Tālāk”, lai sāktu.',
+    otherSide: 'Skatīt galdiņu no otras puses',
+    seeAnswer: 'Skatīt atbildi',
+    endOfGame: 'Partijas beigas',
     skip: 'Izlaist',
     next: 'Tālāk',
+  },
+
+  next2: {
+    title: 'Un tagad?',
+    andMistakes: ' nopietnas kļūdas: {n}.',
+    andOneMistake: ' nopietnas kļūdas: {n}.',
+    noSeriousMistake: ' bez nopietnām kļūdām, bet arī bez precizitātes.',
+    phaseLine: '{phase}: precizitāte {taux} %, gājieni: {coups},{suite}',
+    costliestPhase: 'Šis posms tev maksāja visdārgāk.',
+    whereItRecurs: 'Pozīcijas, kur šis motīvs atkārtojas',
+    whatProgresses: 'Kas tavā līmenī virza uz priekšu',
+  },
+
+  guided: {
+    lostGround: 'Šeit tava pozīcija pasliktinājās. Atrodi ko labāku.',
+    tryFirst: 'Izdari tieši uz galdiņa gājienu, ko vajadzēja izdarīt.',
+    trySecond: 'Ne šo. Paskaties, ar ko pretinieks draud un kas ir neaizsargāts.',
+    tryMore: 'Vēl nē, mēģinājumi: {n}. Atbilde gaida, ja labāk gribi to redzēt.',
   },
 
   moves: {
@@ -597,6 +634,12 @@ export const lv: Traduction = {
     firstMove: 'Pirmais gājiens (Home)',
     previousArrow: 'Iepriekšējais gājiens (bultiņa pa kreisi)',
     nextArrow: 'Nākamais gājiens (bultiņa pa labi)',
+  },
+
+  gate: {
+    stillFree:
+      'Spēlēt, mācīties, risināt uzdevumus un analizēt partijas var pilnīgi brīvi, neko neveidojot. Konts ir bezmaksas: vārds, parole, bet adrese nav obligāta.',
+    lookAnyway: 'Tomēr paskatīties',
   },
 
   appli: {
@@ -695,7 +738,10 @@ export const lv: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Jau izdarīts: tu to lasi instalētajā lietotnē.',
     ios: 'iPhone un iPad: kopīgot, tad “Pievienot sākuma ekrānam”. Tas ieslēdz arī paziņojumus.',
+    blurb:
+      'Ikona sākuma ekrānā, pilnekrāns, bez adreses joslas un bez lejupielādes no veikala: tā ir tā pati vietne.',
     manual: 'Pārlūka izvēlnē meklē “Instalēt” vai “Pievienot sākuma ekrānam”.',
   },
 
@@ -989,12 +1035,14 @@ export const lv: Traduction = {
     chaptersCount: 'nodaļas: {n}',
     chapterHeading: '{n}. nodaļa',
     palierTitle: 'Tava pakāpe',
+    principesTitle: 'Principi un atgādne',
     ecouteTitle: 'Klausīties programmu',
     seanceTitle: 'Treniņpartija',
     chapters: 'Nodaļas',
     start: 'Sākt',
     resume: 'Turpināt',
     nextLesson: 'Nākamā mācība',
+    previousLesson: 'Iepriekšējā nodarbība',
     correct: 'Pareizi!',
     showMe: 'Parādi man',
     levels: {
@@ -1006,28 +1054,50 @@ export const lv: Traduction = {
 
   train: {
     title: 'Treniņš',
+    intro:
+      'Tās pašas pozīcijas, četri veidi, kā tās izmantot: meklēt pareizo gājienu, ātri to pazīt, risināt vienu dienā vai izmērīt savu līmeni.',
     puzzles: 'Uzdevumi',
+    puzzlesBlurb:
+      'Viena pozīcija, viens gājiens, kas jāatrod. Grūtība pielāgojas tev, un kļūda uzdevumu nenoslēdz.',
+    puzzlesDetail: '6 miljoni pozīciju · 12 tēmas · personīgais reitings',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Pēc iespējas vairāk pozīciju, pirms beidzas laiks. Šeit vairs nerēķina, bet atpazīst.',
+    rushDetail: '3 minūtes, 5 minūtes vai izdzīvošana · trīs kļūdas, un kārta beigusies',
     daily: 'Dienas izaicinājums',
+    dailyBlurb: 'Viena vienīga pozīcija, visiem tavā līmenī tā pati. Nākamā pienāk pusnaktī.',
+    dailyDetail: 'Skaitās sērijai un dienas uzdevumiem',
     dailyDone: 'izdarīts',
     levelTest: 'Līmeņa tests',
+    levelTestBlurb:
+      'Divpadsmit pozīcijas, grūtākas vai vieglākas atkarībā no atbildēm. Beigās aptuvens līmenis un tas, pie kā strādāt.',
+    levelTestDetail: 'Sešas minūtes · nemaina ne Elo, ne uzdevumu reitingu',
   },
 
   progress: {
     title: 'Pilnveidojies',
+    intro:
+      'Nodarbības un karjera mācībām, pozīcijas treniņam, uzziņas pa rokai. Tava pakāpe pasaka, ar ko sākt.',
+    metaDesc: 'Tava pakāpe, līmeņa tests, vadītas nodarbības, karjera un uzdevumi vienuviet.',
     palier: 'Tava pakāpe',
     palierBlurb: 'Kas tavā līmenī maksā visvairāk punktu un kurus motīvus tu palaid garām.',
+    palierDetail: 'Pēc tava reitinga vai līmeņa testa',
     levelTest: 'Līmeņa tests',
     levelTestBlurb:
       'Pozīcijas, grūtākas vai vieglākas atkarībā no atbildēm. Beigās pakāpe un ko trenēt.',
+    levelTestDetail: 'Nemaina ne Elo, ne uzdevumu reitingu',
     lessons: 'Vadītas nodarbības',
     lessonsBlurb: 'Galdiņš, balss, kas izskaidro katru gājienu, un nekas nav slēgts.',
+    lessonsDetail: 'Nodarbības ({n}): no noteikumiem līdz atklātņu repertuāram',
     career: 'Karjera',
     careerBlurb: 'Nodaļas, katrā mācība, uzdevumi un duelis.',
+    careerDetail: 'Vajadzīgs konts, lai saglabātu progresu',
     puzzles: 'Uzdevumi',
     puzzlesBlurb: 'Viena pozīcija, viens gājiens. Grūtība pielāgojas tev.',
+    puzzlesDetail: 'Kļūda uzdevumu nebeidz',
     daily: 'Dienas izaicinājums',
     dailyBlurb: 'Tā pati pozīcija visiem tavā līmenī. Nākamā būs pusnaktī.',
+    dailyDetail: 'Skaitās tavai sērijai',
     dailyDone: 'izdarīts',
   },
 
@@ -1073,6 +1143,8 @@ export const lv: Traduction = {
       'Skaitļi atšķiras, un tas ir normāli: uzdevums pasaka, ka ir ko meklēt, partija nekad. Pirmais ir pretinieku izvēlei, otrais vingrinājumiem.',
     yourTier: 'Tava pakāpe',
     firstOpponentBefore: 'Pirmais ieteiktais datora pretinieks:',
+    firstOpponentAfter:
+      'Visas pakāpes ({paliers}) ir pieejamas ar slīdni abos virzienos, un reitings mainās tikai spēlējot.',
     whatProgresses: 'Kas man tagad palīdz augt',
     playAtThisLevel: 'Spēlēt šajā līmenī',
     retake: 'Atkārtot testu',
@@ -1120,8 +1192,28 @@ export const lv: Traduction = {
   },
 
   principles: {
+    title: 'Principi un atgādne',
+    intro:
+      'Četri jautājumi pirms gājiena un vadošie principi ({n}), katrs ar gadījumu, kad tas neder.',
+    theMemo: 'atgādne',
+    beforeEveryMove: 'Pirms katra gājiena.',
+    memoHint:
+      'Desmit sekundes, šādā secībā. Pirmais jautājums ir vissvarīgākais un visbiežāk aizmirstais: zemākos līmeņos biežākā kļūda ir spēlēt savu plānu, neapskatot pretinieka gājienu.',
+    showInGame: 'Rādīt atgādni manu partiju laikā',
+    showInGameHint:
+      'Salokāms panelis zem galdiņa, pret datoru. Izslēdz to, tiklīdz tas kļuvis par ieradumu: tāds ir jebkuras palīdzības mērķis.',
+    listTitle: 'Principi un to izņēmumi',
+    shownCount: 'Redzami: {n}',
     opening: 'Atklātne',
+    endgame: 'Galotne',
+    positional: 'Pozicionālā spēle',
+    phase: 'Partijas posms',
     allPhases: 'Viss',
+    middlegameShort: 'Vidusspēle',
+    practise: 'Pielieto praksē',
+    practiseHint:
+      'Izlasīts princips neko nemaina; princips, kas lietots divdesmit reizes pēc kārtas, maina visu. Tieši tāpēc mācību partijas pirms sākuma paziņo tēmu.',
+    readAloud: 'Katru principu var noklausīties: skaļrunis pa labi.',
   },
 
   elo: {
@@ -1156,9 +1248,29 @@ export const lv: Traduction = {
   },
 
   listen: {
+    stepHeader: 'solis {n} / {total}',
+    playing: 'atskaņo',
+    paused: 'pauzēts',
+    stepOf: 'solis {n} / {total}',
     title: 'Klausīties programmu',
+    intro:
+      'Programma, nolasīta balsī, neko neaiztiekot: treneris runā, galdiņš seko, nākamais solis nāk, kad teikums beidzas. Atkārtošanai, darot ko citu.',
+    revisionBefore:
+      'Soļi, kuros parasti jāizdara gājiens, tiek izspēlēti tavā vietā: tu klausies risinājumu, nevis meklē to. Tātad tā ir',
+    revisionStrong: 'atkārtošana',
+    revisionMiddle: ', nevis mācīšanās. Vispirms izej',
+    revisionLink: 'vadītās nodarbības',
+    revisionAfter: 'un tikai tad tās klausies.',
+    wholeCurriculum: 'Visa programma',
+    wouldAskYou: 'Nodarbībā šeit tiktu prasīts: {consigne}. Gājiens tiek izdarīts tavā vietā.',
+    previousStep: 'Iepriekšējais solis',
+    nextStep: 'Nākamais solis',
     pause: 'Pauze',
+    listen: 'Klausīties',
+    previousLesson: 'Iepriekšējā nodarbība',
     nextLesson: 'Nākamā mācība',
+    doItForReal:
+      'Vai šī nodarbība interesē? Izej to pa īstam: {lecon}. Atmiņā paliek izspēlētais, nevis dzirdētais.',
   },
 
   puzzles: {
@@ -1255,6 +1367,7 @@ export const lv: Traduction = {
 
   coach: {
     opening: 'Atklātne',
+    endgame: 'Galotne',
     stop: 'Apturēt',
   },
 
@@ -1488,7 +1601,11 @@ export const lv: Traduction = {
 
   errors: {
     somethingWrong: 'Kaut kas nogāja greizi',
+    somethingWrongHint:
+      'Ekrānu neizdevās parādīt. Tā nav tava vaina un, visticamāk, nav uz visiem laikiem: parasti pietiek mēģināt vēlreiz.',
     notFound: 'Šādas lapas nav',
+    notFoundHint: 'Adrese var būt veca, vai arī meklētā partija, profils vai studija ir dzēsta.',
+    incidentRef: 'Incidenta numurs:',
     backHome: 'Uz sākumlapu',
     playAGame: 'Spēlēt partiju',
   },
@@ -1699,6 +1816,8 @@ export const lv: Traduction = {
     scoreAgainst: '(ap plkst. {heure}).',
     serverHour:
       'Servera laiks, nevis tavs: laika joslas netiek glabātas. Atšķirība tomēr kaut ko pasaka, precīza stunda mazāk.',
+    clickToExplain:
+      'Atklātnes, laika kontroles vai galotnes nosaukumu var atvērt: tur rakstīts, ko tas nozīmē.',
     endings: {
       checkmate: 'Mats',
       resigned: 'Padošanās',
@@ -2186,6 +2305,7 @@ export const lv: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Gājiens bija {coup}. Izdari to, lai turpinātu.',
     showMe: 'Parādi man',
     finish: 'Beigt',
     carryOn: 'Turpināt',
@@ -2602,6 +2722,29 @@ export const lv: Traduction = {
     paceBlitz: 'Zibensšahs',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Ko mainīja pretinieka pēdējais gājiens?',
+      comment:
+        'Atbrīvots lauciņš, atvērta līnija, figūra, kas tagad uzbrūk kam jaunam. Gājiens vienmēr kaut ko dara, pat slikts.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Kam uzbrūk pretinieks?',
+      comment:
+        'Pārskati savas figūras: kurām uzbrūk, kuras ir aizsargātas un ar ko. Figūra, kurai uzbrūk divreiz un kuru aizsargā vienreiz, ir zaudēta.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Ko mans gājiens atstāj neaizsargātu?',
+      comment:
+        'Figūra, ar kuru ej, vairs neaizsargā to, ko aizsargāja, un tās jaunajam lauciņam var uzbrukt. Zem 1200 šī kļūda maksā visvairāk punktu.',
+    },
+    's-il-joue-le': {
+      question: 'Vai tas iztur nepatīkamāko gājienu?',
+      comment:
+        'Jāpārbauda tikai viens gājiens: agresīvākais iespējamais. Šahs, sitiens, mata draudi. Ja iztur to, tad iztur.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2621,6 +2764,7 @@ export const lv: Traduction = {
     learn: 'Mācīties',
     levelTest: 'Līmeņa tests',
     tier: 'Tava pakāpe',
+    principles: 'Principi un atgādne',
     career: 'Karjera',
     leaderboard: 'Līderu saraksts',
     community: 'Kopiena',
@@ -2655,7 +2799,10 @@ export const lv: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait neizdevās palaist',
+    blurb: 'Problēma radās pašā lietotnē. Jauns mēģinājums visu ielādē no jauna.',
     retry: 'Mēģināt vēlreiz',
+    reference: 'Incidenta numurs:',
   },
 
   bits: {

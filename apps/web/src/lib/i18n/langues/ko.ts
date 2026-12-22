@@ -24,6 +24,8 @@ export const ko: Traduction = {
     analysis: '분석',
     vision: '보드 시야',
     glossary: '용어집',
+    glossaryIntro:
+      '쉬운 말로 설명한 용어 {n}개: 규칙, 기물 가치, 대국 단계, 그리고 코치가 내 대국에서 알아보고 이름 붙일 수 있는 패턴. 그중 {illustres}개는 보드로 볼 수 있으며 이름에 점이 있습니다. 단어 오른쪽의 스피커가 설명을 읽어 줍니다.',
     famRegles: '규칙',
     famPieces: '기물과 전력',
     famPhases: '대국 단계',
@@ -51,6 +53,7 @@ export const ko: Traduction = {
     updatesAvailable: '업데이트 {n}개',
     vsComputer: '컴퓨터와 대국',
     vsFriend: '상대와 대국',
+    lichess: 'Lichess 플레이어와 두기',
     localGame: '한 화면에서 둘이',
     correspondence: '내 통신 대국',
     tournaments: '토너먼트',
@@ -69,6 +72,7 @@ export const ko: Traduction = {
     arbiter: '심판 요약표',
     vsComputerHint: '20개 레벨, 7가지 성격',
     vsFriendHint: '링크로, 또는 한 수에 며칠씩',
+    lichessHint: '언제든 진짜 상대와',
     localGameHint: '두 사람, 기기 하나',
     clockHint: '실제 보드에서 쓰는 대국 시계',
     eloCalculatorHint: '토너먼트로 얻거나 잃는 점수',
@@ -90,6 +94,7 @@ export const ko: Traduction = {
     puzzlesHint: '내 수준에 맞는 전술',
     puzzleRushHint: '시간 안에 최대한 많이',
     puzzleDuel: '퍼즐 대결',
+    puzzleDuelHint: '친구와 3분 대결',
     dailyChallengeHint: '모두에게 같은 포지션',
     analyseGameHint: '한 수씩, 이유와 함께',
     studiesHint: '주석을 단 내 포지션',
@@ -574,9 +579,41 @@ export const ko: Traduction = {
     level: '· 레벨 {n}',
   },
 
+  moveReport: {
+    analysingProgress: '분석 {n}/{total}',
+    centipawnsLost: '{n}센티폰 손실',
+    title: '수의 질',
+    acplTitle: '한 수당 평균 손실(센티폰): 폰 하나가 100입니다.',
+    hideDetail: '자세히 숨기기',
+    showDetail: '한 수씩 자세히 보기',
+  },
+
   guided2: {
+    foundIt: '찾았습니다. 바로 그 수입니다.',
+    startPosition: '시작 포지션입니다. “다음”을 눌러 시작하세요.',
+    otherSide: '보드를 반대편에서 보기',
+    seeAnswer: '답 보기',
+    endOfGame: '대국 끝',
     skip: '건너뛰기',
     next: '다음',
+  },
+
+  next2: {
+    title: '이제 무엇을 할까요?',
+    andMistakes: ' 심각한 실수 {n}개.',
+    andOneMistake: ' 심각한 실수 {n}개.',
+    noSeriousMistake: ' 심각한 실수는 없지만 정확하지도 않았습니다.',
+    phaseLine: '{phase}: {coups}수 정확도 {taux}%,{suite}',
+    costliestPhase: '가장 많이 잃은 단계입니다.',
+    whereItRecurs: '이 패턴이 다시 나오는 포지션',
+    whatProgresses: '지금 실력에서 늘게 해 주는 것',
+  },
+
+  guided: {
+    lostGround: '여기서 형세가 나빠졌습니다. 더 좋은 수를 찾아보세요.',
+    tryFirst: '두었어야 할 수를 보드에서 바로 두어 보세요.',
+    trySecond: '그 수는 아닙니다. 상대의 위협과 지켜지지 않은 기물을 보세요.',
+    tryMore: '아직 아닙니다. {n}번 시도했습니다. 답을 보고 싶으면 볼 수 있습니다.',
   },
 
   moves: {
@@ -591,6 +628,12 @@ export const ko: Traduction = {
     firstMove: '첫 수 (Home)',
     previousArrow: '이전 수 (왼쪽 화살표)',
     nextArrow: '다음 수 (오른쪽 화살표)',
+  },
+
+  gate: {
+    stillFree:
+      '두기, 배우기, 퍼즐 풀기, 대국 분석은 아무것도 만들지 않아도 자유롭게 쓸 수 있습니다. 계정은 무료입니다. 이름과 비밀번호만 있으면 되고 이메일은 선택입니다.',
+    lookAnyway: '그래도 보기',
   },
 
   appli: {
@@ -688,7 +731,10 @@ export const ko: Traduction = {
   },
 
   install: {
+    alreadyDone: '이미 되어 있습니다. 설치된 앱에서 보고 있습니다.',
     ios: 'iPhone과 iPad: 공유를 누른 뒤 ‘홈 화면에 추가’. 알림도 켤 수 있게 됩니다.',
+    blurb:
+      '홈 화면 아이콘, 전체 화면, 주소창 없음. 스토어에서 내려받을 것도 없습니다. 같은 사이트니까요.',
     manual: '브라우저 메뉴에서 ‘설치’나 ‘홈 화면에 추가’를 찾으세요.',
   },
 
@@ -983,12 +1029,14 @@ export const ko: Traduction = {
     chaptersCount: '챕터: {n}',
     chapterHeading: '챕터 {n}',
     palierTitle: '내 단계',
+    principesTitle: '원칙과 점검표',
     ecouteTitle: '과정 듣기',
     seanceTitle: '훈련 대국',
     chapters: '장',
     start: '시작',
     resume: '이어하기',
     nextLesson: '다음 레슨',
+    previousLesson: '이전 레슨',
     correct: '정답!',
     showMe: '보여 주기',
     levels: {
@@ -1000,28 +1048,49 @@ export const ko: Traduction = {
 
   train: {
     title: '훈련',
+    intro:
+      '같은 포지션을 쓰는 네 가지 방법: 정확한 수 찾기, 빠르게 알아보기, 하루에 하나 풀기, 또는 내 실력 재기.',
     puzzles: '퍼즐',
+    puzzlesBlurb:
+      '포지션 하나, 찾을 수 하나. 난이도는 실력에 맞춰 바뀌고, 틀려도 문제가 끝나지 않습니다.',
+    puzzlesDetail: '포지션 600만 개 · 주제 12개 · 개인 레이팅',
     rush: 'Puzzle rush',
+    rushBlurb: '시간이 끝나기 전에 최대한 많은 포지션을. 여기서는 계산하지 않고 알아봅니다.',
+    rushDetail: '3분, 5분 또는 서바이벌 · 세 번 틀리면 끝',
     daily: '오늘의 도전',
+    dailyBlurb: '단 하나의 포지션, 같은 실력이면 모두 같습니다. 다음 포지션은 자정에 나옵니다.',
+    dailyDetail: '연속 기록과 오늘의 임무에 포함됩니다',
     dailyDone: '완료',
     levelTest: '레벨 테스트',
+    levelTestBlurb:
+      '답에 따라 어려워지거나 쉬워지는 포지션 열두 개. 끝나면 추정 실력과 연습할 내용이 나옵니다.',
+    levelTestDetail: '6분 · Elo와 퍼즐 레이팅에 영향 없음',
   },
 
   progress: {
     title: '실력 향상',
+    intro:
+      '배우기 위한 레슨과 커리어, 연습할 포지션, 가까이 있는 참고 자료. 어디서 시작할지는 내 단계가 알려 줍니다.',
+    metaDesc: '내 단계, 레벨 테스트, 안내 레슨, 커리어, 퍼즐을 한곳에.',
     palier: '내 단계',
     palierBlurb: '내 수준에서 점수를 가장 많이 잃는 부분과 자주 놓치는 패턴.',
+    palierDetail: '레이팅 또는 레벨 테스트 기준',
     levelTest: '레벨 테스트',
     levelTestBlurb:
       '답에 따라 어려워지거나 쉬워지는 포지션. 끝나면 단계와 연습할 점을 알려 줍니다.',
+    levelTestDetail: 'Elo와 퍼즐 레이팅에 영향 없음',
     lessons: '안내 레슨',
     lessonsBlurb: '체스판과 매 수를 설명하는 목소리. 모두 열려 있습니다.',
+    lessonsDetail: '규칙부터 오프닝 레퍼토리까지 레슨 {n}개',
     career: '커리어',
     careerBlurb: '레슨, 퍼즐, 대결이 있는 장을 하나씩 통과합니다.',
+    careerDetail: '진행 상황을 저장하려면 계정이 필요합니다',
     puzzles: '퍼즐',
     puzzlesBlurb: '포지션 하나, 찾을 수 하나. 난이도는 나에게 맞춰집니다.',
+    puzzlesDetail: '틀려도 문제가 끝나지 않습니다',
     daily: '오늘의 도전',
     dailyBlurb: '같은 수준의 모두에게 같은 포지션. 다음 문제는 자정에 나옵니다.',
+    dailyDetail: '연속 기록에 포함됩니다',
     dailyDone: '완료',
   },
 
@@ -1067,6 +1136,8 @@ export const ko: Traduction = {
       '두 숫자가 다른 것은 정상입니다. 퍼즐은 찾을 것이 있다고 알려 주지만 대국은 그렇지 않습니다. 첫째는 상대를, 둘째는 연습 문제를 고를 때 쓰세요.',
     yourTier: '내 단계',
     firstOpponentBefore: '컴퓨터 대국 첫 추천 상대:',
+    firstOpponentAfter:
+      '{paliers}개 단계 모두 슬라이더로 양쪽으로 고를 수 있고, 레이팅은 대국으로만 바뀝니다.',
     whatProgresses: '지금 실력을 키워 주는 것',
     playAtThisLevel: '이 레벨로 두기',
     retake: '테스트 다시 보기',
@@ -1112,8 +1183,28 @@ export const ko: Traduction = {
   },
 
   principles: {
+    title: '원칙과 점검표',
+    intro:
+      '두기 전에 물을 네 가지 질문과 {n}개의 원칙. 각 원칙에는 적용되지 않는 경우도 함께 있습니다.',
+    theMemo: '점검표',
+    beforeEveryMove: '매번 두기 전에.',
+    memoHint:
+      '이 순서로 10초. 첫 번째 질문이 가장 중요하고 가장 자주 잊힙니다. 낮은 실력에서 가장 흔한 실수는 상대의 수를 보지 않고 자기 계획만 두는 것입니다.',
+    showInGame: '내 대국 중에 점검표 표시',
+    showInGameHint:
+      '컴퓨터와 둘 때 보드 아래에 나오는 접이식 패널입니다. 습관이 되면 끄세요. 모든 도움의 목적이 그것입니다.',
+    listTitle: '원칙과 예외',
+    shownCount: '{n}개 표시',
     opening: '오프닝',
+    endgame: '엔드게임',
+    positional: '포지션 플레이',
+    phase: '대국 단계',
     allPhases: '전체',
+    middlegameShort: '미들게임',
+    practise: '실전에 써 보기',
+    practiseHint:
+      '읽기만 한 원칙은 아무것도 바꾸지 않습니다. 스무 번 연속으로 써 본 원칙은 모든 것을 바꿉니다. 그래서 학습 대국은 시작하기 전에 주제를 알려 줍니다.',
+    readAloud: '모든 원칙은 소리로 들을 수 있습니다. 오른쪽 스피커를 누르세요.',
   },
 
   elo: {
@@ -1148,9 +1239,29 @@ export const ko: Traduction = {
   },
 
   listen: {
+    stepHeader: '단계 {n} / {total}',
+    playing: '재생 중',
+    paused: '일시 정지',
+    stepOf: '단계 {n} / {total}',
     title: '과정 듣기',
+    intro:
+      '아무것도 누르지 않고 듣는 과정입니다. 코치가 말하면 보드가 따라가고, 문장이 끝나면 다음 단계로 넘어갑니다. 다른 일을 하면서 복습할 때 쓰세요.',
+    revisionBefore:
+      '평소에 수를 두라고 하는 단계는 대신 두어 드립니다. 답을 찾는 대신 듣게 됩니다. 그러니 이것은',
+    revisionStrong: '복습',
+    revisionMiddle: '이지 학습이 아닙니다. 처음에는 이것부터 하세요:',
+    revisionLink: '안내 레슨',
+    revisionAfter: '– 듣기는 그다음입니다.',
+    wholeCurriculum: '전체 과정',
+    wouldAskYou: '레슨이라면 여기서 이렇게 묻습니다: {consigne}. 수는 대신 두어 드립니다.',
+    previousStep: '이전 단계',
+    nextStep: '다음 단계',
     pause: '일시정지',
+    listen: '듣기',
+    previousLesson: '이전 레슨',
     nextLesson: '다음 레슨',
+    doItForReal:
+      '이 레슨이 궁금한가요? 직접 해 보세요: {lecon}. 들은 것이 아니라 둔 것이 남습니다.',
   },
 
   puzzles: {
@@ -1245,6 +1356,7 @@ export const ko: Traduction = {
 
   coach: {
     opening: '오프닝',
+    endgame: '엔드게임',
     stop: '그만하기',
   },
 
@@ -1473,7 +1585,11 @@ export const ko: Traduction = {
 
   errors: {
     somethingWrong: '문제가 생겼습니다',
+    somethingWrongHint:
+      '화면을 표시하지 못했습니다. 사용자 잘못이 아니며 아마 일시적일 것입니다. 보통 다시 시도하면 됩니다.',
     notFound: '없는 페이지입니다',
+    notFoundHint: '주소가 오래되었거나, 찾는 대국, 프로필, 연구가 삭제되었을 수 있습니다.',
+    incidentRef: '사고 번호:',
     backHome: '홈으로 돌아가기',
     playAGame: '대국하기',
   },
@@ -1681,6 +1797,7 @@ export const ko: Traduction = {
     scoreAgainst: '({heure}시쯤).',
     serverHour:
       '서버 시간이며 내 시간이 아닙니다. 시간대는 저장하지 않습니다. 차이는 의미가 있지만 정확한 시각은 덜합니다.',
+    clickToExplain: '오프닝, 시간 방식, 엔드게임 이름을 누르면 무슨 뜻인지 볼 수 있습니다.',
     endings: {
       checkmate: '체크메이트',
       resigned: '기권',
@@ -2162,6 +2279,7 @@ export const ko: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: '정답은 {coup}였습니다. 그 수를 두고 계속하세요.',
     showMe: '보여 주기',
     finish: '끝내기',
     carryOn: '계속',
@@ -2576,6 +2694,29 @@ export const ko: Traduction = {
     paceBlitz: '블리츠',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: '상대의 마지막 수가 무엇을 바꿨나요?',
+      comment:
+        '비워진 칸, 열린 라인, 이제 새로운 것을 공격하는 기물. 수는 언제나 무언가를 합니다. 나쁜 수라도요.',
+    },
+    'qu-est-ce-qu': {
+      question: '상대가 무엇을 공격하나요?',
+      comment:
+        '내 기물을 하나씩 살펴보세요. 무엇이 공격받고, 무엇이 무엇으로 지켜지는지. 두 번 공격받고 한 번 지켜지는 기물은 잃습니다.',
+    },
+    'qu-est-ce-que-mon': {
+      question: '내 수가 무엇을 무방비로 남기나요?',
+      comment:
+        '움직인 기물은 지키던 것을 더는 지키지 못하고, 새 칸이 공격받을 수도 있습니다. 1200 아래에서 점수를 가장 많이 잃는 실수입니다.',
+    },
+    's-il-joue-le': {
+      question: '가장 까다로운 수에도 버티나요?',
+      comment:
+        '살펴볼 수는 하나, 상대의 가장 공격적인 수입니다. 체크, 잡기, 메이트 위협. 그 수에 버티면 괜찮습니다.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2595,6 +2736,7 @@ export const ko: Traduction = {
     learn: '배우기',
     levelTest: '레벨 테스트',
     tier: '내 단계',
+    principles: '원칙과 점검표',
     career: '커리어',
     leaderboard: '순위표',
     community: '커뮤니티',
@@ -2629,7 +2771,10 @@ export const ko: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait을 시작하지 못했습니다',
+    blurb: '앱 자체에 문제가 생겼습니다. 다시 시도하면 모두 새로 불러옵니다.',
     retry: '다시 시도',
+    reference: '사고 번호:',
   },
 
   bits: {

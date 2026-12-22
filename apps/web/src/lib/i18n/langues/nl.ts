@@ -28,6 +28,8 @@ export const nl: Traduction = {
     analysis: 'Analyse',
     vision: 'Bordblik',
     glossary: 'Woordenlijst',
+    glossaryIntro:
+      '{n} termen in gewone woorden uitgelegd: de regels, het materiaal, de fasen van de partij en de motieven die de coach in je partijen herkent en benoemt. {illustres} ervan zijn op een bord te zien: hun naam heeft een stip. De luidspreker rechts van elk woord leest de uitleg voor.',
     famRegles: 'Regels',
     famPieces: 'Stukken en materiaal',
     famPhases: 'Fasen van de partij',
@@ -55,6 +57,7 @@ export const nl: Traduction = {
     updatesAvailable: '{n} update(s) beschikbaar',
     vsComputer: 'Tegen de computer',
     vsFriend: 'Tegen iemand',
+    lichess: 'Tegen iemand op Lichess',
     localGame: 'Met z’n tweeën op dit scherm',
     correspondence: 'Mijn correspondentiepartijen',
     tournaments: 'Toernooien',
@@ -73,6 +76,7 @@ export const nl: Traduction = {
     arbiter: 'Arbitragehulp',
     vsComputerHint: '20 niveaus, 7 persoonlijkheden',
     vsFriendHint: 'een link, of meerdere dagen per zet',
+    lichessHint: 'echte tegenstanders, op elk uur',
     localGameHint: 'met z’n tweeën, op één apparaat',
     clockHint: 'de klok voor je partij op een echt bord',
     eloCalculatorHint: 'wat een toernooi je oplevert of kost',
@@ -94,6 +98,7 @@ export const nl: Traduction = {
     puzzlesHint: 'tactiek, op jouw niveau',
     puzzleRushHint: 'zo veel mogelijk, tegen de klok',
     puzzleDuel: 'Puzzelduel',
+    puzzleDuelHint: 'tegen iemand die je kent, in drie minuten',
     dailyChallengeHint: 'dezelfde stelling voor iedereen',
     analyseGameHint: 'zet voor zet, met de redenen',
     studiesHint: 'jouw becommentarieerde stellingen',
@@ -622,9 +627,41 @@ export const nl: Traduction = {
     level: '· niveau {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analyse {n}/{total}',
+    centipawnsLost: '{n} centipionnen verloren',
+    title: 'Kwaliteit van de zetten',
+    acplTitle: 'Gemiddeld verlies per zet, in centipionnen: een pion is honderd waard.',
+    hideDetail: 'Details verbergen',
+    showDetail: 'Details per zet tonen',
+  },
+
   guided2: {
+    foundIt: 'Gevonden: dat was de zet.',
+    startPosition: 'De beginstelling. Tik op ‘Volgende’ om te beginnen.',
+    otherSide: 'Het bord van de andere kant bekijken',
+    seeAnswer: 'Antwoord bekijken',
+    endOfGame: 'Einde van de partij',
     skip: 'Overslaan',
     next: 'Volgende',
+  },
+
+  next2: {
+    title: 'En nu?',
+    andMistakes: ' en {n} zware fouten.',
+    andOneMistake: ' en {n} zware fout.',
+    noSeriousMistake: ' zonder zware fout, maar ook zonder nauwkeurigheid.',
+    phaseLine: '{phase} – {taux}% nauwkeurigheid over {coups} zetten,{suite}',
+    costliestPhase: 'Deze fase heeft je het meest gekost.',
+    whereItRecurs: 'Stellingen waarin dit motief terugkomt',
+    whatProgresses: 'Wat je op jouw niveau vooruithelpt',
+  },
+
+  guided: {
+    lostGround: 'Hier verloor je terrein. Aan jou om beter te vinden.',
+    tryFirst: 'Speel de zet die je had moeten spelen, direct op het bord.',
+    trySecond: 'Die niet. Kijk wat je tegenstander dreigt en wat er ongedekt staat.',
+    tryMore: 'Nog steeds niet: {n} pogingen. Het antwoord ligt klaar als je het liever ziet.',
   },
 
   moves: {
@@ -639,6 +676,12 @@ export const nl: Traduction = {
     firstMove: 'Eerste zet (Home)',
     previousArrow: 'Vorige zet (pijl links)',
     nextArrow: 'Volgende zet (pijl rechts)',
+  },
+
+  gate: {
+    stillFree:
+      'Spelen, leren, puzzels oplossen en je partijen analyseren blijft helemaal vrij, zonder iets aan te maken. Het account is gratis: een naam, een wachtwoord, en het e-mailadres is optioneel.',
+    lookAnyway: 'Toch kijken',
   },
 
   appli: {
@@ -739,7 +782,10 @@ export const nl: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Al gedaan: je leest dit in de geïnstalleerde app.',
     ios: 'Op iPhone en iPad: tik op delen, dan “Zet op beginscherm”. Dat schakelt ook meldingen in.',
+    blurb:
+      'Een pictogram op je beginscherm, schermvullend, zonder adresbalk, en niets te downloaden uit een store: het is dezelfde site.',
     manual: 'Zoek “Installeren” of “Toevoegen aan startscherm” in het menu van je browser.',
   },
 
@@ -1069,6 +1115,7 @@ export const nl: Traduction = {
     chaptersCount: 'hoofdstukken: {n}',
     chapterHeading: 'Hoofdstuk {n}',
     palierTitle: 'Jouw niveau',
+    principesTitle: 'Principes en checklist',
     ecouteTitle: 'Het programma beluisteren',
     seanceTitle: 'Trainingspartij',
     chapters: 'Hoofdstukken',
@@ -1095,28 +1142,51 @@ export const nl: Traduction = {
 
   train: {
     title: 'Trainen',
+    intro:
+      'Dezelfde stellingen, vier manieren om ze te gebruiken: de juiste zet zoeken, hem snel herkennen, er elke dag één oplossen – of je niveau meten.',
     puzzles: 'Puzzels',
+    puzzlesBlurb:
+      'Eén stelling, één zet om te vinden. De moeilijkheid volgt jouw niveau, en een fout sluit de oefening niet af.',
+    puzzlesDetail: "6 miljoen stellingen · 12 thema's · eigen rating",
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Zo veel mogelijk stellingen voordat de tijd op is. Je rekent niet meer, je herkent.',
+    rushDetail: '3 minuten, 5 minuten of overleven · na drie fouten is de ronde voorbij',
     daily: 'Dagelijkse uitdaging',
+    dailyBlurb:
+      'Eén stelling, dezelfde voor iedereen van jouw niveau. De volgende komt om middernacht.',
+    dailyDetail: 'Telt mee voor de reeks en de dagopdrachten',
     dailyDone: 'gedaan',
     levelTest: 'Niveautest',
+    levelTestBlurb:
+      'Twaalf stellingen, moeilijker of makkelijker naargelang je antwoorden. Aan het eind een geschat niveau en waaraan je kunt werken.',
+    levelTestDetail: 'Zes minuten · raakt noch je Elo noch je puzzelrating',
   },
 
   progress: {
     title: 'Beter worden',
+    intro:
+      'Lessen en de carrière om te leren, stellingen om te oefenen, naslagwerk bij de hand. Je niveau zegt waar je begint.',
+    metaDesc: 'Je niveau, de niveautest, begeleide lessen, de carrière en de puzzels op één plek.',
     palier: 'Jouw niveau',
     palierBlurb: 'Wat op jouw niveau de meeste punten kost, en de motieven die je mist.',
+    palierDetail: 'Op basis van je rating of de niveautest',
     levelTest: 'Niveautest',
     levelTestBlurb:
       'Stellingen die moeilijker of makkelijker worden met je antwoorden. Aan het eind een niveau en wat je kunt oefenen.',
+    levelTestDetail: 'Raakt noch je Elo noch je puzzelrating',
     lessons: 'Begeleide lessen',
     lessonsBlurb: 'Een bord, een stem die elke zet uitlegt, en niets zit op slot.',
+    lessonsDetail: '{n} lessen, van de regels tot een openingsrepertoire',
     career: 'Carrière',
     careerBlurb: 'Hoofdstukken om te halen, elk met een les, puzzels en een duel.',
+    careerDetail: 'Vereist een account, om je voortgang te bewaren',
     puzzles: 'Puzzels',
     puzzlesBlurb: 'Een stelling, één zet om te vinden. De moeilijkheid volgt die van jou.',
+    puzzlesDetail: 'Een fout beëindigt de oefening niet',
     daily: 'Dagelijkse uitdaging',
     dailyBlurb: 'Dezelfde stelling voor iedereen op jouw niveau. De volgende komt om middernacht.',
+    dailyDetail: 'Telt mee voor je reeks',
     dailyDone: 'gedaan',
   },
 
@@ -1162,6 +1232,8 @@ export const nl: Traduction = {
       'De twee getallen verschillen, en dat is normaal: een puzzel zegt dat er iets te vinden is, een partij nooit. Gebruik het eerste voor tegenstanders, het tweede voor oefeningen.',
     yourTier: 'Jouw niveau',
     firstOpponentBefore: 'Eerste voorgestelde tegenstander tegen de computer:',
+    firstOpponentAfter:
+      'Alle {paliers} niveaus blijven bereikbaar met de schuifregelaar, in beide richtingen, en je rating verandert alleen door te spelen.',
     whatProgresses: 'Wat mij nu vooruithelpt',
     playAtThisLevel: 'Op dit niveau spelen',
     retake: 'Test opnieuw doen',
@@ -1208,8 +1280,28 @@ export const nl: Traduction = {
   },
 
   principles: {
+    title: 'Principes en checklist',
+    intro:
+      'Vier vragen voordat je speelt en {n} leidende principes, elk met het geval waarin het niet geldt.',
+    theMemo: 'de checklist',
+    beforeEveryMove: 'Voor elke zet.',
+    memoHint:
+      'Tien seconden, in deze volgorde. De eerste vraag is de belangrijkste en de meest vergeten: op lagere niveaus is de vaakst gemaakte fout je eigen plan volgen zonder naar de zet van de ander te kijken.',
+    showInGame: 'Checklist tonen tijdens mijn partijen',
+    showInGameHint:
+      'Een inklapbaar paneel onder het bord, tegen de computer. Zet het uit zodra het een gewoonte is: dat is het doel van elk hulpmiddel.',
+    listTitle: 'De principes en hun uitzonderingen',
+    shownCount: '{n} getoond',
     opening: 'Opening',
+    endgame: 'Eindspel',
+    positional: 'Positiespel',
+    phase: 'Fase van de partij',
     allPhases: 'Alles',
+    middlegameShort: 'Middenspel',
+    practise: 'In praktijk brengen',
+    practiseHint:
+      'Een gelezen principe verandert niets; een principe dat je twintig keer achter elkaar moest toepassen verandert alles. Lessessies kondigen daarom vooraf een thema aan.',
+    readAloud: 'Elk principe kan worden voorgelezen: de luidspreker rechts.',
   },
 
   elo: {
@@ -1244,10 +1336,30 @@ export const nl: Traduction = {
   },
 
   listen: {
+    stepHeader: 'stap {n} / {total}',
+    playing: 'speelt af',
+    paused: 'gepauzeerd',
+    stepOf: 'stap {n} / {total}',
     title: 'Het programma beluisteren',
+    intro:
+      'Het programma voorgelezen, zonder iets aan te raken: de coach praat, het bord volgt, de volgende stap komt als de zin klaar is. Om te herhalen terwijl je iets anders doet.',
+    revisionBefore:
+      'Stappen waarin je normaal zelf een zet doet, worden voor je gespeeld: je hoort de oplossing in plaats van haar te zoeken. Dit is dus',
+    revisionStrong: 'herhaling',
+    revisionMiddle: ' en geen leren. Begin met',
+    revisionLink: 'de begeleide lessen',
+    revisionAfter: 'en beluister ze daarna.',
+    wholeCurriculum: 'Het hele programma',
+    wouldAskYou:
+      'In de les zou je hier gevraagd worden: {consigne}. De zet wordt voor je gespeeld.',
+    previousStep: 'Vorige stap',
+    nextStep: 'Volgende stap',
     pause: 'Pauze',
+    listen: 'Luisteren',
     previousLesson: 'Vorige les',
     nextLesson: 'Volgende les',
+    doItForReal:
+      'Interesse in deze les? Doe hem echt: {lecon}. Je onthoudt wat je speelde, niet wat je hoorde.',
   },
 
   puzzles: {
@@ -1352,6 +1464,7 @@ export const nl: Traduction = {
 
   coach: {
     opening: 'Opening',
+    endgame: 'Eindspel',
     stop: 'Stoppen',
   },
 
@@ -1585,7 +1698,12 @@ export const nl: Traduction = {
 
   errors: {
     somethingWrong: 'Er ging iets mis',
+    somethingWrongHint:
+      'Het scherm kon niet worden getoond. Het ligt niet aan jou en het is waarschijnlijk niet blijvend: opnieuw proberen is meestal genoeg.',
     notFound: 'Deze pagina bestaat niet',
+    notFoundHint:
+      'Het adres is misschien oud, of de partij, het profiel of de studie die je zoekt is verwijderd.',
+    incidentRef: 'Incidentnummer:',
     backHome: 'Terug naar de startpagina',
     playAGame: 'Een partij spelen',
   },
@@ -1819,6 +1937,8 @@ export const nl: Traduction = {
     scoreAgainst: '(rond {heure} uur).',
     serverHour:
       'Servertijd, niet de jouwe: tijdzones worden niet bewaard. Het verschil zegt nog iets, het precieze uur minder.',
+    clickToExplain:
+      'De naam van een opening, een speeltempo of een eindspel kun je openen: daar staat wat het betekent.',
     endings: {
       checkmate: 'Schaakmat',
       resigned: 'Opgave',
@@ -2320,6 +2440,7 @@ export const nl: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'De zet was {coup}. Speel hem om verder te gaan.',
     showMe: 'Laat het zien',
     finish: 'Klaar',
     carryOn: 'Doorgaan',
@@ -2745,6 +2866,29 @@ export const nl: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Wat veranderde de laatste zet van de ander?',
+      comment:
+        'Een vrij veld, een open lijn, een stuk dat nu aanvalt wat het eerst niet aanviel. Een zet doet altijd iets, ook een slechte.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Wat wordt er aangevallen?',
+      comment:
+        'Ga je stukken langs: welke staan aangevallen, welke gedekt, en waardoor. Een stuk dat twee keer aangevallen en één keer gedekt is, gaat verloren.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Wat laat mijn zet ongedekt?',
+      comment:
+        'Het stuk dat je verzet dekt niet meer wat het dekte, en het nieuwe veld kan aangevallen zijn. Deze fout kost onder 1200 de meeste punten.',
+    },
+    's-il-joue-le': {
+      question: 'Houdt het stand tegen de vervelendste zet?',
+      comment:
+        'Eén zet om te bekijken: de agressiefste die er is. Een schaak, een slagzet, een matdreiging. Houdt het daartegen stand, dan houdt het.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2764,6 +2908,7 @@ export const nl: Traduction = {
     learn: 'Leren',
     levelTest: 'Niveautest',
     tier: 'Jouw niveau',
+    principles: 'Principes en checklist',
     career: 'Carrière',
     leaderboard: 'Ranglijst',
     community: 'Gemeenschap',
@@ -2798,7 +2943,10 @@ export const nl: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait kon niet starten',
+    blurb: 'De app zelf liep tegen een probleem aan. Opnieuw proberen laadt alles opnieuw.',
     retry: 'Opnieuw proberen',
+    reference: 'Incidentnummer:',
   },
 
   bits: {

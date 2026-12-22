@@ -27,6 +27,8 @@ export const cs: Traduction = {
     analysis: 'Analýza',
     vision: 'Pohled na šachovnici',
     glossary: 'Slovníček',
+    glossaryIntro:
+      'Pojmy vysvětlené jednoduše ({n}): pravidla, materiál, fáze partie a motivy, které trenér umí v tvých partiích poznat a pojmenovat. Některé ({illustres}) se ukážou na šachovnici: jejich název má tečku. Reproduktor vpravo od slova přečte definici nahlas.',
     famRegles: 'Pravidla',
     famPieces: 'Figury a materiál',
     famPhases: 'Fáze partie',
@@ -54,6 +56,7 @@ export const cs: Traduction = {
     updatesAvailable: 'Dostupné aktualizace: {n}',
     vsComputer: 'Proti počítači',
     vsFriend: 'Proti někomu',
+    lichess: 'Proti někomu z Lichess',
     localGame: 'Ve dvou na této obrazovce',
     correspondence: 'Moje korespondenční partie',
     tournaments: 'Turnaje',
@@ -72,6 +75,7 @@ export const cs: Traduction = {
     arbiter: 'Rozhodcovský tahák',
     vsComputerHint: '20 úrovní, 7 povah',
     vsFriendHint: 'odkaz, nebo několik dní na tah',
+    lichessHint: 'skuteční soupeři v kteroukoli hodinu',
     localGameHint: 've dvou, na jednom zařízení',
     clockHint: 'hodiny pro partii na skutečné šachovnici',
     eloCalculatorHint: 'co ti turnaj přinese nebo vezme',
@@ -93,6 +97,7 @@ export const cs: Traduction = {
     puzzlesHint: 'taktika na tvé úrovni',
     puzzleRushHint: 'co nejvíc, na čas',
     puzzleDuel: 'Souboj v úlohách',
+    puzzleDuelHint: 'proti někomu známému, za tři minuty',
     dailyChallengeHint: 'stejná pozice pro všechny',
     analyseGameHint: 'tah po tahu, s důvody',
     studiesHint: 'tvoje okomentované pozice',
@@ -600,9 +605,41 @@ export const cs: Traduction = {
     level: '· úroveň {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analýza {n}/{total}',
+    centipawnsLost: 'Ztracené centipěšce: {n}',
+    title: 'Kvalita tahů',
+    acplTitle: 'Průměrná ztráta na tah v centipěšcích: pěšec má hodnotu sto.',
+    hideDetail: 'Skrýt podrobnosti',
+    showDetail: 'Zobrazit podrobnosti tah po tahu',
+  },
+
   guided2: {
+    foundIt: 'Nalezeno: tohle byl ten tah.',
+    startPosition: 'Základní postavení. Začni tlačítkem „Další“.',
+    otherSide: 'Zobrazit šachovnici z druhé strany',
+    seeAnswer: 'Zobrazit odpověď',
+    endOfGame: 'Konec partie',
     skip: 'Přeskočit',
     next: 'Dál',
+  },
+
+  next2: {
+    title: 'A co teď?',
+    andMistakes: ' vážné chyby: {n}.',
+    andOneMistake: ' vážné chyby: {n}.',
+    noSeriousMistake: ' bez vážné chyby, ale i bez přesnosti.',
+    phaseLine: '{phase}: přesnost {taux} %, tahy: {coups},{suite}',
+    costliestPhase: 'Tahle fáze tě stála nejvíc.',
+    whereItRecurs: 'Pozice, kde se tenhle motiv vrací',
+    whatProgresses: 'Co tě na tvé úrovni posune',
+  },
+
+  guided: {
+    lostGround: 'Tady se pozice zhoršila. Najdi něco lepšího.',
+    tryFirst: 'Zahraj přímo na šachovnici tah, který měl přijít.',
+    trySecond: 'Tenhle ne. Podívej se, čím soupeř hrozí a co je nekryté.',
+    tryMore: 'Pořád ne, pokusy: {n}. Odpověď čeká, pokud ji chceš raději vidět.',
   },
 
   moves: {
@@ -617,6 +654,12 @@ export const cs: Traduction = {
     firstMove: 'První tah (Home)',
     previousArrow: 'Předchozí tah (šipka vlevo)',
     nextArrow: 'Další tah (šipka vpravo)',
+  },
+
+  gate: {
+    stillFree:
+      'Hrát, učit se, řešit úlohy a analyzovat partie můžeš úplně volně, bez zakládání čehokoli. Účet je zdarma: jméno, heslo a adresa je nepovinná.',
+    lookAnyway: 'Přesto se podívat',
   },
 
   appli: {
@@ -715,7 +758,10 @@ export const cs: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Už hotovo: čteš to v nainstalované aplikaci.',
     ios: 'Na iPhonu a iPadu: sdílení, pak „Přidat na plochu“. Zapne to i oznámení.',
+    blurb:
+      'Ikona na ploše, celá obrazovka, žádný adresní řádek a nic ke stažení z obchodu: je to stejný web.',
     manual: 'Hledej „Nainstalovat“ nebo „Přidat na plochu“ v nabídce prohlížeče.',
   },
 
@@ -1040,6 +1086,7 @@ export const cs: Traduction = {
     chaptersCount: 'kapitoly: {n}',
     chapterHeading: 'Kapitola {n}',
     palierTitle: 'Tvůj stupeň',
+    principesTitle: 'Zásady a tahák',
     ecouteTitle: 'Poslouchat kurz',
     seanceTitle: 'Tréninková partie',
     chapters: 'Kapitoly',
@@ -1066,27 +1113,48 @@ export const cs: Traduction = {
 
   train: {
     title: 'Trénink',
+    intro:
+      'Stejné pozice, čtyři způsoby použití: hledat správný tah, rychle ho poznat, vyřešit jednu denně, nebo si změřit úroveň.',
     puzzles: 'Úlohy',
+    puzzlesBlurb:
+      'Jedna pozice, jeden tah k nalezení. Obtížnost se řídí tebou a chyba úlohu neukončí.',
+    puzzlesDetail: '6 milionů pozic · 12 témat · osobní rating',
     rush: 'Puzzle rush',
+    rushBlurb: 'Co nejvíc pozic, než vyprší čas. Tady se už nepočítá, tady se poznává.',
+    rushDetail: '3 minuty, 5 minut nebo přežití · tři chyby a kolo končí',
     daily: 'Výzva dne',
+    dailyBlurb: 'Jediná pozice, stejná pro všechny na tvé úrovni. Další přijde o půlnoci.',
+    dailyDetail: 'Počítá se do série a do denních úkolů',
     dailyDone: 'hotovo',
     levelTest: 'Test úrovně',
+    levelTestBlurb:
+      'Dvanáct pozic, těžších nebo lehčích podle odpovědí. Na konci odhad úrovně a to, na čem pracovat.',
+    levelTestDetail: 'Šest minut · nemění tvé Elo ani rating úloh',
   },
 
   progress: {
     title: 'Zlepšit se',
+    intro:
+      'Lekce a kariéra k učení, pozice k procvičování, příručky po ruce. Tvůj stupeň napoví, kde začít.',
+    metaDesc: 'Tvůj stupeň, test úrovně, vedené lekce, kariéra a úlohy na jednom místě.',
     palier: 'Tvůj stupeň',
     palierBlurb: 'Co na tvé úrovni stojí nejvíc bodů a které motivy ti unikají.',
+    palierDetail: 'Podle tvého ratingu nebo testu úrovně',
     levelTest: 'Test úrovně',
     levelTestBlurb: 'Pozice těžší nebo lehčí podle tvých odpovědí. Na konci stupeň a co trénovat.',
+    levelTestDetail: 'Nemění tvé Elo ani rating úloh',
     lessons: 'Vedené lekce',
     lessonsBlurb: 'Šachovnice, hlas, který vysvětlí každý tah, a nic není zamčené.',
+    lessonsDetail: 'Lekce ({n}): od pravidel po repertoár zahájení',
     career: 'Kariéra',
     careerBlurb: 'Kapitoly k projití, každá s lekcí, úlohami a soubojem.',
+    careerDetail: 'Vyžaduje účet, aby se uložil tvůj pokrok',
     puzzles: 'Úlohy',
     puzzlesBlurb: 'Jedna pozice, jeden tah k nalezení. Obtížnost se přizpůsobí tobě.',
+    puzzlesDetail: 'Chyba úlohu neukončí',
     daily: 'Výzva dne',
     dailyBlurb: 'Stejná pozice pro všechny na tvé úrovni. Další přijde o půlnoci.',
+    dailyDetail: 'Počítá se do tvé série',
     dailyDone: 'hotovo',
   },
 
@@ -1131,6 +1199,8 @@ export const cs: Traduction = {
       'Čísla se liší a je to normální: úloha prozradí, že je co hledat, partie nikdy. První slouží k výběru soupeřů, druhé k výběru cvičení.',
     yourTier: 'Tvůj stupeň',
     firstOpponentBefore: 'První navržený soupeř proti počítači:',
+    firstOpponentAfter:
+      'Všechny stupně ({paliers}) zůstávají dostupné posuvníkem oběma směry a rating se mění jen hraním.',
     whatProgresses: 'Co mě teď posune',
     playAtThisLevel: 'Hrát na této úrovni',
     retake: 'Zopakovat test',
@@ -1177,8 +1247,27 @@ export const cs: Traduction = {
   },
 
   principles: {
+    title: 'Zásady a tahák',
+    intro: 'Čtyři otázky před tahem a vůdčí zásady ({n}), každá s případem, kdy neplatí.',
+    theMemo: 'tahák',
+    beforeEveryMove: 'Před každým tahem.',
+    memoHint:
+      'Deset vteřin, v tomto pořadí. První otázka je nejdůležitější a nejopomíjenější: na nižších úrovních je nejčastější chybou hrát svůj plán bez pohledu na soupeřův tah.',
+    showInGame: 'Zobrazovat tahák při mých partiích',
+    showInGameHint:
+      'Sbalitelný panel pod šachovnicí, proti počítači. Vypni ho, jakmile se z toho stane zvyk: to je cíl každé pomůcky.',
+    listTitle: 'Zásady a jejich výjimky',
+    shownCount: 'Zobrazeno: {n}',
     opening: 'Zahájení',
+    endgame: 'Koncovka',
+    positional: 'Poziční hra',
+    phase: 'Fáze partie',
     allPhases: 'Vše',
+    middlegameShort: 'Střední hra',
+    practise: 'Vyzkoušet v praxi',
+    practiseHint:
+      'Přečtená zásada nic nezmění; zásada použitá dvacetkrát za sebou změní všechno. Proto výukové partie předem oznamují téma.',
+    readAloud: 'Každou zásadu si lze poslechnout: reproduktor vpravo.',
   },
 
   elo: {
@@ -1213,10 +1302,29 @@ export const cs: Traduction = {
   },
 
   listen: {
+    stepHeader: 'krok {n} / {total}',
+    playing: 'přehrává se',
+    paused: 'pozastaveno',
+    stepOf: 'krok {n} / {total}',
     title: 'Poslouchat kurz',
+    intro:
+      'Kurz čtený nahlas, bez dotyku: trenér mluví, šachovnice ho sleduje, další krok přijde, až věta skončí. Na opakování při jiné činnosti.',
+    revisionBefore:
+      'Kroky, kde se obvykle táhne, se odehrají za tebe: řešení jen posloucháš a nehledáš. Je to tedy',
+    revisionStrong: 'opakování',
+    revisionMiddle: ', ne učení. Nejdřív projdi',
+    revisionLink: 'vedené lekce',
+    revisionAfter: 'a teprve potom je poslouchej.',
+    wholeCurriculum: 'Celý kurz',
+    wouldAskYou: 'V lekci by tady zazněl úkol: {consigne}. Tah se odehraje za tebe.',
+    previousStep: 'Předchozí krok',
+    nextStep: 'Další krok',
     pause: 'Pauza',
+    listen: 'Poslouchat',
     previousLesson: 'Předchozí lekce',
     nextLesson: 'Další lekce',
+    doItForReal:
+      'Zajímá tě tahle lekce? Projdi ji doopravdy: {lecon}. Pamatujeme si to, co jsme zahráli, ne to, co jsme slyšeli.',
   },
 
   puzzles: {
@@ -1319,6 +1427,7 @@ export const cs: Traduction = {
 
   coach: {
     opening: 'Zahájení',
+    endgame: 'Koncovka',
     stop: 'Zastavit',
   },
 
@@ -1549,7 +1658,11 @@ export const cs: Traduction = {
 
   errors: {
     somethingWrong: 'Něco se pokazilo',
+    somethingWrongHint:
+      'Obrazovku se nepodařilo zobrazit. Není to tvoje chyba a nejspíš to není natrvalo: většinou stačí to zkusit znovu.',
     notFound: 'Tato stránka neexistuje',
+    notFoundHint: 'Adresa může být stará, nebo byla hledaná partie, profil či studie smazána.',
+    incidentRef: 'Číslo incidentu:',
     backHome: 'Zpět na úvod',
     playAGame: 'Zahrát partii',
   },
@@ -1775,6 +1888,7 @@ export const cs: Traduction = {
     scoreAgainst: '(kolem {heure} h).',
     serverHour:
       'Čas serveru, ne tvůj: časová pásma neukládáme. Rozdíl přesto něco říká, přesná hodina méně.',
+    clickToExplain: 'Název zahájení, tempa nebo koncovky se dá otevřít: tam zjistíš, co znamená.',
     endings: {
       checkmate: 'Mat',
       resigned: 'Vzdání',
@@ -2255,6 +2369,7 @@ export const cs: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Správný tah byl {coup}. Zahraj ho a pokračuj.',
     showMe: 'Ukaž mi to',
     finish: 'Dokončit',
     carryOn: 'Pokračovat',
@@ -2673,6 +2788,29 @@ export const cs: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Co změnil poslední soupeřův tah?',
+      comment:
+        'Uvolněné pole, otevřená linie, figura, která teď napadá něco, co dřív nenapadala. Tah vždycky něco dělá, i ten špatný.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Co soupeř napadá?',
+      comment:
+        'Projdi své figury: které jsou napadené, které kryté a čím. Figura dvakrát napadená a jednou krytá je ztracená.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Co můj tah nechává nekryté?',
+      comment:
+        'Figura, kterou táhneš, už nekryje to, co kryla, a její nové pole může být napadené. Pod 1200 stojí tahle chyba nejvíc bodů.',
+    },
+    's-il-joue-le': {
+      question: 'Obstojí to proti nejnepříjemnějšímu tahu?',
+      comment:
+        'Stačí prověřit jeden tah: ten nejútočnější. Šach, braní, hrozba matu. Obstojí-li to proti němu, obstojí to.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2692,6 +2830,7 @@ export const cs: Traduction = {
     learn: 'Učit se',
     levelTest: 'Test úrovně',
     tier: 'Tvůj stupeň',
+    principles: 'Zásady a tahák',
     career: 'Kariéra',
     leaderboard: 'Žebříček',
     community: 'Komunita',
@@ -2726,7 +2865,10 @@ export const cs: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait se nepodařilo spustit',
+    blurb: 'Problém nastal v samotné aplikaci. Nový pokus načte všechno znovu.',
     retry: 'Zkusit znovu',
+    reference: 'Číslo incidentu:',
   },
 
   bits: {

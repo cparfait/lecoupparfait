@@ -32,6 +32,8 @@ export const pt: Traduction = {
     analysis: 'Análise',
     vision: 'Visão',
     glossary: 'Glossário',
+    glossaryIntro:
+      '{n} termos explicados com palavras simples: as regras, o material, as fases da partida e os motivos que o treinador sabe reconhecer e nomear nas suas partidas. {illustres} deles aparecem em um tabuleiro: o nome leva um ponto. O alto-falante, à direita de cada palavra, lê a definição em voz alta.',
     famRegles: 'Regras',
     famPieces: 'Peças e material',
     famPhases: 'Fases da partida',
@@ -59,6 +61,7 @@ export const pt: Traduction = {
     updatesAvailable: '{n} atualização(ões) disponível(is)',
     vsComputer: 'Contra o computador',
     vsFriend: 'Contra alguém',
+    lichess: 'Contra alguém do Lichess',
     localGame: 'Dois nesta tela',
     correspondence: 'Minhas partidas por correspondência',
     tournaments: 'Torneios',
@@ -77,6 +80,7 @@ export const pt: Traduction = {
     arbiter: 'Guia de arbitragem',
     vsComputerHint: '20 níveis, 7 personalidades',
     vsFriendHint: 'um link, ou vários dias por lance',
+    lichessHint: 'adversários reais, a qualquer hora',
     localGameHint: 'dois jogadores, um só aparelho',
     clockHint: 'o relógio da sua partida em tabuleiro real',
     eloCalculatorHint: 'o que um torneio lhe dá ou lhe tira',
@@ -98,6 +102,7 @@ export const pt: Traduction = {
     puzzlesHint: 'tática, no seu nível',
     puzzleRushHint: 'o máximo possível, contra o relógio',
     puzzleDuel: 'Duelo de puzzles',
+    puzzleDuelHint: 'contra alguém que você conhece, em três minutos',
     dailyChallengeHint: 'a mesma posição para todos',
     analyseGameHint: 'lance a lance, com as razões',
     studiesHint: 'suas posições anotadas',
@@ -621,9 +626,41 @@ export const pt: Traduction = {
     level: '· nível {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'análise {n}/{total}',
+    centipawnsLost: '{n} centipeões perdidos',
+    title: 'Qualidade dos lances',
+    acplTitle: 'Perda média por lance, em centipeões: um peão vale cem.',
+    hideDetail: 'Ocultar os detalhes',
+    showDetail: 'Mostrar os detalhes lance a lance',
+  },
+
   guided2: {
+    foundIt: 'Encontrado: era esse o lance.',
+    startPosition: 'A posição inicial. Toque em “Próximo” para começar.',
+    otherSide: 'Ver o tabuleiro do outro lado',
+    seeAnswer: 'Ver a resposta',
+    endOfGame: 'Fim da partida',
     skip: 'Pular',
     next: 'Próximo',
+  },
+
+  next2: {
+    title: 'E agora?',
+    andMistakes: ' e {n} erros graves.',
+    andOneMistake: ' e {n} erro grave.',
+    noSeriousMistake: ' sem erro grave, mas sem precisão.',
+    phaseLine: '{phase}: {taux}% de precisão em {coups} lances,{suite}',
+    costliestPhase: 'Foi a fase que mais lhe custou.',
+    whereItRecurs: 'As posições em que este motivo volta',
+    whatProgresses: 'O que faz você progredir no seu nível',
+  },
+
+  guided: {
+    lostGround: 'Aqui você perdeu terreno. Sua vez de achar algo melhor.',
+    tryFirst: 'Jogue o lance que deveria ter jogado, direto no tabuleiro.',
+    trySecond: 'Esse não. Veja o que o adversário ameaça e o que está pendurado.',
+    tryMore: 'Ainda não: {n} tentativas. A resposta está à espera, se você preferir vê-la.',
   },
 
   moves: {
@@ -638,6 +675,12 @@ export const pt: Traduction = {
     firstMove: 'Primeiro lance (Home)',
     previousArrow: 'Lance anterior (seta esquerda)',
     nextArrow: 'Próximo lance (seta direita)',
+  },
+
+  gate: {
+    stillFree:
+      'Jogar, aprender, resolver puzzles e analisar suas partidas continua livre, sem criar nada. A conta é gratuita: um nome, uma senha, e o e-mail é opcional.',
+    lookAnyway: 'Ver mesmo assim',
   },
 
   appli: {
@@ -737,7 +780,10 @@ export const pt: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Já está feito: você está lendo no aplicativo instalado.',
     ios: 'No iPhone e iPad: toque em compartilhar e depois em “Adicionar à Tela de Início”. Isso também libera as notificações.',
+    blurb:
+      'Um ícone na tela inicial, tela cheia, sem barra de endereço, e nada para baixar de uma loja: é o mesmo site.',
     manual: 'Procure “Instalar” ou “Adicionar à tela inicial” no menu do navegador.',
   },
 
@@ -1064,6 +1110,7 @@ export const pt: Traduction = {
     chaptersCount: 'capítulos: {n}',
     chapterHeading: 'Capítulo {n}',
     palierTitle: 'Seu nível',
+    principesTitle: 'Princípios e lembrete',
     ecouteTitle: 'Ouvir o programa',
     seanceTitle: 'Sessão de treino',
     chapters: 'Capítulos',
@@ -1090,28 +1137,51 @@ export const pt: Traduction = {
 
   train: {
     title: 'Treinar',
+    intro:
+      'As mesmas posições, quatro formas de usá-las: procurar o lance certo, reconhecê-lo rápido, resolver uma por dia ou medir seu nível.',
     puzzles: 'Táticas',
+    puzzlesBlurb:
+      'Uma posição, um lance para encontrar. A dificuldade acompanha a sua, e um erro não encerra o exercício.',
+    puzzlesDetail: '6 milhões de posições · 12 temas · rating pessoal',
     rush: 'Puzzle rush',
+    rushBlurb: 'O máximo de posições antes que o tempo acabe. Não se calcula mais, se reconhece.',
+    rushDetail: '3 minutos, 5 minutos ou sobrevivência · três erros e a rodada acaba',
     daily: 'Desafio do dia',
+    dailyBlurb:
+      'Uma única posição, a mesma para todo mundo do seu nível. A próxima chega à meia-noite.',
+    dailyDetail: 'Conta para a sequência e para as missões do dia',
     dailyDone: 'feito',
     levelTest: 'Teste de nível',
+    levelTestBlurb:
+      'Doze posições, mais difíceis ou mais fáceis conforme suas respostas. No fim, um nível estimado e o que treinar.',
+    levelTestDetail: 'Seis minutos · não mexe no seu Elo nem no seu rating de puzzles',
   },
 
   progress: {
     title: 'Evoluir',
+    intro:
+      'As lições e a carreira para aprender, as posições para praticar, as referências à mão. Seu nível diz por onde começar.',
+    metaDesc:
+      'Seu nível, o teste, as lições guiadas, a carreira e os puzzles, tudo em um só lugar.',
     palier: 'Seu nível',
     palierBlurb: 'O que mais custa pontos no seu nível e os padrões que você deixa passar.',
+    palierDetail: 'Com base no seu rating ou no teste de nível',
     levelTest: 'Teste de nível',
     levelTestBlurb:
       'Posições mais ou menos difíceis conforme suas respostas. No fim, um nível e o que treinar.',
+    levelTestDetail: 'Não mexe no seu Elo nem no seu rating de puzzles',
     lessons: 'Lições guiadas',
     lessonsBlurb: 'Um tabuleiro, uma voz que explica cada lance e nada bloqueado.',
+    lessonsDetail: '{n} lições, das regras ao repertório de aberturas',
     career: 'Carreira',
     careerBlurb: 'Capítulos para vencer, cada um com uma lição, problemas e um duelo.',
+    careerDetail: 'Precisa de uma conta, para guardar seu progresso',
     puzzles: 'Táticas',
     puzzlesBlurb: 'Uma posição, um lance a encontrar. A dificuldade acompanha a sua.',
+    puzzlesDetail: 'Um erro não encerra o exercício',
     daily: 'Desafio do dia',
     dailyBlurb: 'A mesma posição para todos do seu nível. A próxima chega à meia-noite.',
+    dailyDetail: 'Conta para sua sequência',
     dailyDone: 'feito',
   },
 
@@ -1158,6 +1228,8 @@ export const pt: Traduction = {
       'Os dois números são diferentes, e é normal: um puzzle avisa que há algo a achar; uma partida, nunca. Use o primeiro para escolher adversários e o segundo para exercícios.',
     yourTier: 'Seu nível',
     firstOpponentBefore: 'Primeiro adversário proposto contra o computador:',
+    firstOpponentAfter:
+      'Os {paliers} níveis continuam acessíveis pelo controle deslizante, nos dois sentidos, e seu rating só muda jogando.',
     whatProgresses: 'O que me faz progredir agora',
     playAtThisLevel: 'Jogar neste nível',
     retake: 'Refazer o teste',
@@ -1205,8 +1277,28 @@ export const pt: Traduction = {
   },
 
   principles: {
+    title: 'Princípios e lembrete',
+    intro:
+      'Quatro perguntas antes de jogar e {n} princípios de conduta, cada um com o caso em que não se aplica.',
+    theMemo: 'o lembrete',
+    beforeEveryMove: 'Antes de cada lance.',
+    memoHint:
+      'Dez segundos, nesta ordem. A primeira pergunta é a mais importante e a mais esquecida: nos níveis baixos, o erro mais comum é seguir o próprio plano sem ter olhado o lance do outro lado.',
+    showInGame: 'Mostrar o lembrete durante minhas partidas',
+    showInGameHint:
+      'Um painel recolhível abaixo do tabuleiro, contra o computador. Desligue assim que virar reflexo: é o objetivo de toda ajuda.',
+    listTitle: 'Os princípios e suas exceções',
+    shownCount: 'Exibidos: {n}',
     opening: 'Abertura',
+    endgame: 'Final',
+    positional: 'Jogo posicional',
+    phase: 'Fase da partida',
     allPhases: 'Tudo',
+    middlegameShort: 'Meio-jogo',
+    practise: 'Colocar em prática',
+    practiseHint:
+      'Um princípio lido não muda nada; um princípio aplicado vinte vezes seguidas muda tudo. As sessões de ensino anunciam um tema antes de começar, justamente para isso.',
+    readAloud: 'Cada princípio pode ser ouvido: o alto-falante, à direita.',
   },
 
   elo: {
@@ -1241,10 +1333,29 @@ export const pt: Traduction = {
   },
 
   listen: {
+    stepHeader: 'etapa {n} / {total}',
+    playing: 'tocando',
+    paused: 'em pausa',
+    stepOf: 'etapa {n} / {total}',
     title: 'Ouvir o programa',
+    intro:
+      'O programa lido em voz alta, sem tocar em nada: o treinador fala, o tabuleiro acompanha, a próxima etapa vem quando a frase termina. Para revisar fazendo outra coisa.',
+    revisionBefore:
+      'As etapas que normalmente pedem um lance são jogadas por você: você ouve a solução em vez de procurá-la. É, portanto, uma',
+    revisionStrong: 'revisão',
+    revisionMiddle: ' e não um aprendizado. Faça primeiro',
+    revisionLink: 'as lições guiadas',
+    revisionAfter: 'e ouça-as depois.',
+    wholeCurriculum: 'O programa inteiro',
+    wouldAskYou: 'Na lição, aqui você teria de responder: {consigne}. O lance é jogado por você.',
+    previousStep: 'Etapa anterior',
+    nextStep: 'Próxima etapa',
     pause: 'Pausa',
+    listen: 'Ouvir',
     previousLesson: 'Lição anterior',
     nextLesson: 'Próxima lição',
+    doItForReal:
+      'Gostou desta lição? Faça de verdade: {lecon}. Fica o que se jogou, não o que se ouviu.',
   },
 
   puzzles: {
@@ -1349,6 +1460,7 @@ export const pt: Traduction = {
 
   coach: {
     opening: 'Abertura',
+    endgame: 'Final',
     stop: 'Parar',
   },
 
@@ -1582,7 +1694,12 @@ export const pt: Traduction = {
 
   errors: {
     somethingWrong: 'Algo deu errado',
+    somethingWrongHint:
+      'Não foi possível mostrar a tela. Não é culpa sua e provavelmente não é definitivo: tentar de novo costuma bastar.',
     notFound: 'Esta página não existe',
+    notFoundHint:
+      'O endereço pode ser antigo, ou a partida, o perfil ou o estudo que você procura foi apagado.',
+    incidentRef: 'Referência do incidente:',
     backHome: 'Voltar ao início',
     playAGame: 'Jogar uma partida',
   },
@@ -1814,6 +1931,8 @@ export const pt: Traduction = {
     scoreAgainst: '(por volta das {heure}h).',
     serverHour:
       'Hora do servidor, não a sua: os fusos não são guardados. A diferença ainda diz algo; a hora exata, menos.',
+    clickToExplain:
+      'O nome de uma abertura, de um ritmo ou de um final pode ser aberto: ali você descobre o que significa.',
     endings: {
       checkmate: 'Xeque-mate',
       resigned: 'Abandono',
@@ -2308,6 +2427,7 @@ export const pt: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'O lance era {coup}. Jogue-o para continuar.',
     showMe: 'Mostre-me',
     finish: 'Terminar',
     carryOn: 'Continuar',
@@ -2733,6 +2853,29 @@ export const pt: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'O que o último lance do outro lado mudou?',
+      comment:
+        'Uma casa livre, uma linha aberta, uma peça que agora ataca o que não atacava antes. Um lance sempre faz algo, mesmo um ruim.',
+    },
+    'qu-est-ce-qu': {
+      question: 'O que está sendo atacado?',
+      comment:
+        'Percorra suas peças: quais estão atacadas, quais defendidas, e por quê. Uma peça atacada duas vezes e defendida uma está perdida.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'O que meu lance deixa pendurado?',
+      comment:
+        'A peça que você move não defende mais o que defendia, e a casa onde você a põe pode estar atacada. É o erro que mais custa pontos abaixo de 1200.',
+    },
+    's-il-joue-le': {
+      question: 'Se vier o lance mais incômodo, aguenta?',
+      comment:
+        'Um só lance para examinar: o mais agressivo possível. Um xeque, uma captura, uma ameaça de mate. Se aguenta esse, aguenta.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2752,6 +2895,7 @@ export const pt: Traduction = {
     learn: 'Aprender',
     levelTest: 'Teste de nível',
     tier: 'Seu nível',
+    principles: 'Princípios e lembrete',
     career: 'Carreira',
     leaderboard: 'Classificação',
     community: 'Comunidade',
@@ -2786,7 +2930,10 @@ export const pt: Traduction = {
   },
 
   crash: {
+    title: 'O Le Coup Parfait não conseguiu iniciar',
+    blurb: 'O próprio aplicativo teve um problema. Tentar de novo recarrega tudo.',
     retry: 'Tentar de novo',
+    reference: 'Referência do incidente:',
   },
 
   bits: {

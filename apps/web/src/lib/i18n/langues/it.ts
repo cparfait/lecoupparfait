@@ -28,6 +28,8 @@ export const it: Traduction = {
     analysis: 'Analisi',
     vision: 'Colpo d’occhio',
     glossary: 'Glossario',
+    glossaryIntro:
+      "{n} termini spiegati con parole semplici: le regole, il materiale, le fasi della partita e i motivi che il coach sa riconoscere e nominare nelle tue partite. {illustres} si mostrano su una scacchiera: il loro nome porta un punto. L'altoparlante, a destra di ogni parola, legge la definizione ad alta voce.",
     famRegles: 'Regole',
     famPieces: 'Pezzi e materiale',
     famPhases: 'Fasi della partita',
@@ -55,6 +57,7 @@ export const it: Traduction = {
     updatesAvailable: '{n} aggiornamento/i disponibile/i',
     vsComputer: 'Contro il computer',
     vsFriend: 'Contro qualcuno',
+    lichess: 'Contro qualcuno su Lichess',
     localGame: 'In due su questo schermo',
     correspondence: 'Le mie partite per corrispondenza',
     tournaments: 'Tornei',
@@ -73,6 +76,7 @@ export const it: Traduction = {
     arbiter: 'Promemoria d’arbitraggio',
     vsComputerHint: '20 livelli, 7 personalità',
     vsFriendHint: 'un link, o più giorni per mossa',
+    lichessHint: 'avversari veri, a qualsiasi ora',
     localGameHint: 'in due, su un solo dispositivo',
     clockHint: 'l’orologio della tua partita su scacchiera vera',
     eloCalculatorHint: 'quello che un torneo ti dà o ti toglie',
@@ -94,6 +98,7 @@ export const it: Traduction = {
     puzzlesHint: 'tattica, al tuo livello',
     puzzleRushHint: 'più che puoi, a tempo',
     puzzleDuel: 'Duello di puzzle',
+    puzzleDuelHint: 'contro una persona amica, in tre minuti',
     dailyChallengeHint: 'la stessa posizione per tutti',
     analyseGameHint: 'mossa per mossa, con le ragioni',
     studiesHint: 'le tue posizioni annotate',
@@ -623,9 +628,41 @@ export const it: Traduction = {
     level: '· livello {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analisi {n}/{total}',
+    centipawnsLost: '{n} centesimi di pedone persi',
+    title: 'Qualità delle mosse',
+    acplTitle: 'Perdita media per mossa, in centesimi di pedone: un pedone vale cento.',
+    hideDetail: 'Nascondi il dettaglio',
+    showDetail: 'Mostra il dettaglio mossa per mossa',
+  },
+
   guided2: {
+    foundIt: 'Trovata: era quella la mossa.',
+    startPosition: 'La posizione iniziale. Premi «Avanti» per cominciare.',
+    otherSide: "Guarda la scacchiera dall'altro lato",
+    seeAnswer: 'Vedi la risposta',
+    endOfGame: 'Fine della partita',
     skip: 'Salta',
     next: 'Avanti',
+  },
+
+  next2: {
+    title: 'E adesso?',
+    andMistakes: ' e {n} errori gravi.',
+    andOneMistake: ' e {n} errore grave.',
+    noSeriousMistake: ' senza errori gravi, ma senza precisione.',
+    phaseLine: '{phase}: {taux}% di precisione su {coups} mosse,{suite}',
+    costliestPhase: 'È la fase che ti è costata di più.',
+    whereItRecurs: 'Le posizioni in cui torna questo motivo',
+    whatProgresses: 'Che cosa ti fa progredire al tuo livello',
+  },
+
+  guided: {
+    lostGround: 'Qui hai perso terreno. Tocca a te trovare di meglio.',
+    tryFirst: 'Gioca la mossa che avresti dovuto giocare, direttamente sulla scacchiera.',
+    trySecond: "Non quella. Guarda che cosa minaccia l'avversario e che cosa è in presa.",
+    tryMore: 'Ancora no: {n} tentativi. La risposta ti aspetta, se preferisci vederla.',
   },
 
   moves: {
@@ -640,6 +677,12 @@ export const it: Traduction = {
     firstMove: 'Prima mossa (Home)',
     previousArrow: 'Mossa precedente (freccia sinistra)',
     nextArrow: 'Mossa successiva (freccia destra)',
+  },
+
+  gate: {
+    stillFree:
+      "Giocare, imparare, risolvere puzzle e analizzare le tue partite resta libero, senza creare nulla. L'account è gratuito: un nome, una password, e l'indirizzo è facoltativo.",
+    lookAnyway: 'Guarda lo stesso',
   },
 
   appli: {
@@ -740,7 +783,10 @@ export const it: Traduction = {
   },
 
   install: {
+    alreadyDone: "Già fatto: stai leggendo dall'app installata.",
     ios: 'Su iPhone e iPad: tocca condividi, poi «Aggiungi alla schermata Home». Sblocca anche le notifiche.',
+    blurb:
+      "Un'icona nella schermata Home, a tutto schermo, senza barra degli indirizzi, e niente da scaricare da uno store: è lo stesso sito.",
     manual: 'Cerca «Installa» o «Aggiungi alla schermata Home» nel menu del browser.',
   },
 
@@ -1071,6 +1117,7 @@ export const it: Traduction = {
     chaptersCount: 'capitoli: {n}',
     chapterHeading: 'Capitolo {n}',
     palierTitle: 'Il tuo livello',
+    principesTitle: 'Principi e promemoria',
     ecouteTitle: 'Ascolta il programma',
     seanceTitle: 'Sessione di allenamento',
     chapters: 'Capitoli',
@@ -1097,29 +1144,53 @@ export const it: Traduction = {
 
   train: {
     title: 'Allenarsi',
+    intro:
+      'Le stesse posizioni, quattro modi di usarle: cercare la mossa giusta, riconoscerla in fretta, risolverne una al giorno o misurare il tuo livello.',
     puzzles: 'Tattica',
+    puzzlesBlurb:
+      "Una posizione, una mossa da trovare. La difficoltà segue la tua, e un errore non chiude l'esercizio.",
+    puzzlesDetail: '6 milioni di posizioni · 12 temi · punteggio personale',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Più posizioni possibili prima che finisca il tempo. Non si calcola più, si riconosce.',
+    rushDetail: '3 minuti, 5 minuti o sopravvivenza · al terzo errore il giro finisce',
     daily: 'Sfida del giorno',
+    dailyBlurb:
+      'Una sola posizione, la stessa per tutte le persone del tuo livello. La prossima arriva a mezzanotte.',
+    dailyDetail: 'Conta per la serie e per le missioni del giorno',
     dailyDone: 'fatto',
     levelTest: 'Test di livello',
+    levelTestBlurb:
+      'Dodici posizioni, più difficili o più facili secondo le tue risposte. Alla fine, un livello stimato e cosa allenare.',
+    levelTestDetail: 'Sei minuti · non tocca né il tuo Elo né il tuo punteggio puzzle',
   },
 
   progress: {
     title: 'Migliorare',
+    intro:
+      'Le lezioni e la carriera per imparare, le posizioni per esercitarsi, i riferimenti a portata di mano. Il tuo livello ti dice da dove cominciare.',
+    metaDesc:
+      'Il tuo livello, il test, le lezioni guidate, la carriera e i puzzle, tutto in un posto.',
     palier: 'Il tuo livello',
     palierBlurb: 'Ciò che costa più punti al tuo livello e i motivi che ti sfuggono.',
+    palierDetail: 'In base al tuo punteggio o al test di livello',
     levelTest: 'Test di livello',
     levelTestBlurb:
       'Posizioni più o meno difficili secondo le tue risposte. Alla fine, un livello e che cosa allenare.',
+    levelTestDetail: 'Non tocca né il tuo Elo né il tuo punteggio puzzle',
     lessons: 'Lezioni guidate',
     lessonsBlurb: 'Una scacchiera, una voce che spiega ogni mossa e niente di bloccato.',
+    lessonsDetail: '{n} lezioni, dalle regole al repertorio di aperture',
     career: 'Carriera',
     careerBlurb: 'Capitoli da superare, ognuno con una lezione, problemi e un duello.',
+    careerDetail: 'Serve un account, per conservare i progressi',
     puzzles: 'Tattica',
     puzzlesBlurb: 'Una posizione, una mossa da trovare. La difficoltà segue la tua.',
+    puzzlesDetail: "Un errore non chiude l'esercizio",
     daily: 'Sfida del giorno',
     dailyBlurb:
       'La stessa posizione per tutti quelli del tuo livello. La prossima arriva a mezzanotte.',
+    dailyDetail: 'Conta per la tua serie',
     dailyDone: 'fatto',
   },
 
@@ -1167,6 +1238,8 @@ export const it: Traduction = {
       "I due numeri sono diversi, ed è normale: un puzzle annuncia che c'è qualcosa da trovare, una partita mai. Usa il primo per scegliere gli avversari, il secondo per gli esercizi.",
     yourTier: 'Il tuo livello',
     firstOpponentBefore: 'Primo avversario proposto contro il computer:',
+    firstOpponentAfter:
+      'I {paliers} livelli restano raggiungibili con il cursore, in entrambi i sensi, e il tuo punteggio cambia solo giocando.',
     whatProgresses: 'Che cosa mi fa migliorare ora',
     playAtThisLevel: 'Gioca a questo livello',
     retake: 'Rifai il test',
@@ -1214,8 +1287,28 @@ export const it: Traduction = {
   },
 
   principles: {
+    title: 'Principi e promemoria',
+    intro:
+      'Quattro domande da farsi prima di giocare e {n} principi guida, ognuno con il caso in cui non vale.',
+    theMemo: 'il promemoria',
+    beforeEveryMove: 'Prima di ogni mossa.',
+    memoHint:
+      "Dieci secondi, in quest'ordine. La prima domanda è la più importante e la più trascurata: ai livelli bassi, l'errore più comune è seguire il proprio piano senza aver guardato la mossa di fronte.",
+    showInGame: 'Mostra il promemoria durante le mie partite',
+    showInGameHint:
+      "Un pannello richiudibile sotto la scacchiera, contro il computer. Toglilo appena è diventata un'abitudine: è lo scopo di ogni aiuto.",
+    listTitle: 'I principi e le loro eccezioni',
+    shownCount: 'Mostrati: {n}',
     opening: 'Apertura',
+    endgame: 'Finale',
+    positional: 'Gioco posizionale',
+    phase: 'Fase della partita',
     allPhases: 'Tutto',
+    middlegameShort: 'Mediogioco',
+    practise: 'Metterli in pratica',
+    practiseHint:
+      'Un principio letto non cambia nulla; un principio applicato venti volte di fila cambia tutto. Le sessioni didattiche annunciano un tema prima di cominciare, proprio per questo.',
+    readAloud: "Ogni principio si può ascoltare: l'altoparlante, a destra.",
   },
 
   elo: {
@@ -1250,10 +1343,30 @@ export const it: Traduction = {
   },
 
   listen: {
+    stepHeader: 'passo {n} / {total}',
+    playing: 'in riproduzione',
+    paused: 'in pausa',
+    stepOf: 'passo {n} / {total}',
     title: 'Ascolta il programma',
+    intro:
+      'Il programma letto ad alta voce, senza toccare nulla: il coach parla, la scacchiera segue, il passo successivo arriva quando finisce la frase. Per ripassare facendo altro.',
+    revisionBefore:
+      'I passi che di solito chiedono una mossa vengono giocati per te: ascolti la soluzione invece di cercarla. È quindi un',
+    revisionStrong: 'ripasso',
+    revisionMiddle: ' e non un apprendimento. Passa prima per',
+    revisionLink: 'le lezioni guidate',
+    revisionAfter: 'e ascoltale solo dopo.',
+    wholeCurriculum: 'Tutto il programma',
+    wouldAskYou:
+      'Nella lezione, qui ti verrebbe chiesto: {consigne}. La mossa viene giocata per te.',
+    previousStep: 'Passo precedente',
+    nextStep: 'Passo successivo',
     pause: 'Pausa',
+    listen: 'Ascolta',
     previousLesson: 'Lezione precedente',
     nextLesson: 'Lezione successiva',
+    doItForReal:
+      'Ti interessa questa lezione? Falla davvero: {lecon}. Resta ciò che si è giocato, non ciò che si è sentito.',
   },
 
   puzzles: {
@@ -1359,6 +1472,7 @@ export const it: Traduction = {
 
   coach: {
     opening: 'Apertura',
+    endgame: 'Finale',
     stop: 'Ferma',
   },
 
@@ -1593,7 +1707,12 @@ export const it: Traduction = {
 
   errors: {
     somethingWrong: 'Qualcosa è andato storto',
+    somethingWrongHint:
+      'Non è stato possibile mostrare la schermata. Non è colpa tua e probabilmente non è definitivo: di solito basta riprovare.',
     notFound: 'Questa pagina non esiste',
+    notFoundHint:
+      "L'indirizzo può essere vecchio, oppure la partita, il profilo o lo studio che cerchi è stato eliminato.",
+    incidentRef: "Riferimento dell'incidente:",
     backHome: 'Torna alla pagina iniziale',
     playAGame: 'Gioca una partita',
   },
@@ -1825,6 +1944,8 @@ export const it: Traduction = {
     scoreAgainst: '(verso le {heure}).',
     serverHour:
       "Ora del server, non la tua: i fusi orari non vengono salvati. La differenza resta utile, l'ora esatta meno.",
+    clickToExplain:
+      "Il nome di un'apertura, di una cadenza o di un finale si può aprire: lì trovi che cosa significa.",
     endings: {
       checkmate: 'Scacco matto',
       resigned: 'Abbandono',
@@ -2323,6 +2444,7 @@ export const it: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'La mossa era {coup}. Giocala per continuare.',
     showMe: 'Mostramelo',
     finish: 'Fine',
     carryOn: 'Continua',
@@ -2748,6 +2870,29 @@ export const it: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: "Che cosa ha cambiato l'ultima mossa avversaria?",
+      comment:
+        'Una casa libera, una linea aperta, un pezzo che ora attacca ciò che prima non attaccava. Una mossa fa sempre qualcosa, anche una brutta.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Che cosa sta attaccando?',
+      comment:
+        'Passa in rassegna i tuoi pezzi: quali sono attaccati, quali difesi, e da che cosa. Un pezzo attaccato due volte e difeso una è perso.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Che cosa lascia in presa la mia mossa?',
+      comment:
+        "Il pezzo che muovi non difende più ciò che difendeva, e la casa dove lo metti può essere attaccata. È l'errore che costa più punti sotto i 1200.",
+    },
+    's-il-joue-le': {
+      question: 'Se arriva la mossa più fastidiosa, tiene?',
+      comment:
+        'Una sola mossa da esaminare: la più aggressiva che ha. Uno scacco, una presa, una minaccia di matto. Se regge quella, regge.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2767,6 +2912,7 @@ export const it: Traduction = {
     learn: 'Imparare',
     levelTest: 'Test di livello',
     tier: 'Il tuo livello',
+    principles: 'Principi e promemoria',
     career: 'Carriera',
     leaderboard: 'Classifica',
     community: 'Comunità',
@@ -2801,7 +2947,10 @@ export const it: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait non è riuscito ad avviarsi',
+    blurb: "L'applicazione stessa ha avuto un problema. Riprovando si ricarica tutto.",
     retry: 'Riprova',
+    reference: "Riferimento dell'incidente:",
   },
 
   bits: {

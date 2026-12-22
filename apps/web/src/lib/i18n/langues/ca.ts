@@ -24,6 +24,8 @@ export const ca: Traduction = {
     analysis: 'Analitzar',
     vision: 'Visió',
     glossary: 'Glossari',
+    glossaryIntro:
+      "{n} termes explicats amb paraules senzilles: les regles, el material, les fases de la partida i els motius que l'entrenador sap reconèixer i anomenar a les teves partides. {illustres} es mostren en un tauler: el seu nom porta un punt. L'altaveu, a la dreta de cada paraula, llegeix la definició en veu alta.",
     famRegles: 'Regles',
     famPieces: 'Peces i material',
     famPhases: 'Fases de la partida',
@@ -51,6 +53,7 @@ export const ca: Traduction = {
     updatesAvailable: 'Actualitzacions disponibles: {n}',
     vsComputer: 'Contra l’ordinador',
     vsFriend: 'Contra algú',
+    lichess: 'Contra algú de Lichess',
     localGame: 'Dos en aquesta pantalla',
     correspondence: 'Les meves partides per correspondència',
     tournaments: 'Tornejos',
@@ -69,6 +72,7 @@ export const ca: Traduction = {
     arbiter: 'Guia d’arbitratge',
     vsComputerHint: '20 nivells, 7 personalitats',
     vsFriendHint: 'un enllaç, o diversos dies per jugada',
+    lichessHint: 'rivals reals, a qualsevol hora',
     localGameHint: 'dues persones, un sol dispositiu',
     clockHint: 'el rellotge de la teva partida en un tauler real',
     eloCalculatorHint: 'el que un torneig et dona o et treu',
@@ -90,6 +94,7 @@ export const ca: Traduction = {
     puzzlesHint: 'tàctica al teu nivell',
     puzzleRushHint: 'tants com puguis, contra rellotge',
     puzzleDuel: 'Duel de problemes',
+    puzzleDuelHint: 'contra una amistat, en tres minuts',
     dailyChallengeHint: 'la mateixa posició per a tothom',
     analyseGameHint: 'jugada a jugada, amb els motius',
     studiesHint: 'les teves posicions comentades',
@@ -589,9 +594,41 @@ export const ca: Traduction = {
     level: '· nivell {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'anàlisi {n}/{total}',
+    centipawnsLost: '{n} centipeons perduts',
+    title: 'Qualitat de les jugades',
+    acplTitle: 'Pèrdua mitjana per jugada, en centipeons: un peó val cent.',
+    hideDetail: 'Amaga el detall',
+    showDetail: 'Mostra el detall jugada a jugada',
+  },
+
   guided2: {
+    foundIt: 'Trobada: era aquesta la jugada.',
+    startPosition: 'La posició inicial. Prem «Següent» per començar.',
+    otherSide: "Mira el tauler des de l'altre costat",
+    seeAnswer: 'Mira la resposta',
+    endOfGame: 'Final de la partida',
     skip: 'Saltar',
     next: 'Següent',
+  },
+
+  next2: {
+    title: 'I ara què?',
+    andMistakes: ' i {n} errors greus.',
+    andOneMistake: ' i {n} error greu.',
+    noSeriousMistake: ' sense cap error greu, però sense precisió.',
+    phaseLine: '{phase}: {taux}% de precisió en {coups} jugades,{suite}',
+    costliestPhase: "És la fase que t'ha costat més.",
+    whereItRecurs: 'Posicions on torna aquest motiu',
+    whatProgresses: 'El que et fa progressar al teu nivell',
+  },
+
+  guided: {
+    lostGround: 'Aquí has perdut terreny. Et toca trobar una cosa millor.',
+    tryFirst: "Fes la jugada que hauries d'haver fet, directament al tauler.",
+    trySecond: 'Aquesta no. Mira què amenaça el rival i què està penjat.',
+    tryMore: "Encara no: {n} intents. La resposta t'espera si prefereixes veure-la.",
   },
 
   moves: {
@@ -606,6 +643,12 @@ export const ca: Traduction = {
     firstMove: 'Primera jugada (Inici)',
     previousArrow: 'Jugada anterior (fletxa esquerra)',
     nextArrow: 'Jugada següent (fletxa dreta)',
+  },
+
+  gate: {
+    stillFree:
+      "Jugar, aprendre, resoldre puzles i analitzar les teves partides continua sent lliure, sense crear res. El compte és gratuït: un nom, una contrasenya, i l'adreça és opcional.",
+    lookAnyway: 'Mira-ho igualment',
   },
 
   appli: {
@@ -706,7 +749,10 @@ export const ca: Traduction = {
   },
 
   install: {
+    alreadyDone: "Ja està fet: ho llegeixes des de l'aplicació instal·lada.",
     ios: "A iPhone i iPad: compartir, després «Afegeix a la pantalla d'inici». També activa les notificacions.",
+    blurb:
+      "Una icona a la pantalla d'inici, a pantalla completa, sense barra d'adreces, i res per baixar d'una botiga: és el mateix lloc.",
     manual: "Busca «Instal·la» o «Afegeix a la pantalla d'inici» al menú del navegador.",
   },
 
@@ -1008,12 +1054,14 @@ export const ca: Traduction = {
     chaptersCount: 'capítols: {n}',
     chapterHeading: 'Capítol {n}',
     palierTitle: 'El teu nivell',
+    principesTitle: 'Principis i llista de control',
     ecouteTitle: 'Escoltar el programa',
     seanceTitle: "Sessió d'entrenament",
     chapters: 'Capítols',
     start: 'Començar',
     resume: 'Reprendre',
     nextLesson: 'Lliçó següent',
+    previousLesson: 'Lliçó anterior',
     correct: 'Correcte!',
     showMe: "Mostra-m'ho",
     levels: {
@@ -1025,28 +1073,52 @@ export const ca: Traduction = {
 
   train: {
     title: 'Entrenar',
+    intro:
+      "Les mateixes posicions, quatre maneres d'usar-les: buscar la jugada justa, reconèixer-la de pressa, resoldre'n una al dia o mesurar el teu nivell.",
     puzzles: 'Problemes',
+    puzzlesBlurb:
+      "Una posició, una jugada per trobar. La dificultat segueix la teva, i un error no tanca l'exercici.",
+    puzzlesDetail: '6 milions de posicions · 12 temes · puntuació personal',
     rush: 'Puzzle rush',
+    rushBlurb:
+      "Tantes posicions com puguis abans que s'acabi el temps. Ja no es calcula, es reconeix.",
+    rushDetail: "3 minuts, 5 minuts o supervivència · al tercer error s'acaba la ronda",
     daily: 'Repte del dia',
+    dailyBlurb:
+      'Una sola posició, la mateixa per a tothom del teu nivell. La següent arriba a mitjanit.',
+    dailyDetail: 'Compta per a la ratxa i per a les missions del dia',
     dailyDone: 'fet',
     levelTest: 'Prova de nivell',
+    levelTestBlurb:
+      'Dotze posicions, més difícils o més fàcils segons les teves respostes. Al final, un nivell estimat i què cal treballar.',
+    levelTestDetail: 'Sis minuts · no toca ni el teu Elo ni la teva puntuació de puzles',
   },
 
   progress: {
     title: 'Progressar',
+    intro:
+      'Les lliçons i la carrera per aprendre, les posicions per practicar, les referències a mà. El teu nivell et diu per on començar.',
+    metaDesc:
+      'El teu nivell, la prova, les lliçons guiades, la carrera i els puzles, tot en un sol lloc.',
     palier: 'El teu nivell',
     palierBlurb: "El que costa més punts al teu nivell i els motius que se t'escapen.",
+    palierDetail: 'Segons la teva puntuació o la prova de nivell',
     levelTest: 'Prova de nivell',
     levelTestBlurb:
       'Posicions més o menys difícils segons les teves respostes. Al final, un nivell i què cal treballar.',
+    levelTestDetail: 'No toca ni el teu Elo ni la teva puntuació de puzles',
     lessons: 'Lliçons guiades',
     lessonsBlurb: 'Un tauler, una veu que explica cada jugada i res bloquejat.',
+    lessonsDetail: "{n} lliçons, de les regles a un repertori d'obertures",
     career: 'Carrera',
     careerBlurb: 'Capítols per superar, cadascun amb una lliçó, problemes i un duel.',
+    careerDetail: 'Cal un compte, per desar el teu progrés',
     puzzles: 'Problemes',
     puzzlesBlurb: 'Una posició, una jugada per trobar. La dificultat segueix la teva.',
+    puzzlesDetail: "Un error no acaba l'exercici",
     daily: 'Repte del dia',
     dailyBlurb: 'La mateixa posició per a tothom del teu nivell. La següent arriba a mitjanit.',
+    dailyDetail: 'Compta per a la teva ratxa',
     dailyDone: 'fet',
   },
 
@@ -1093,6 +1165,8 @@ export const ca: Traduction = {
       'Els dos números són diferents, i és normal: un problema avisa que hi ha alguna cosa a trobar; una partida, mai. El primer és per triar rivals, el segon per triar exercicis.',
     yourTier: 'El teu nivell',
     firstOpponentBefore: "Primer rival proposat contra l'ordinador:",
+    firstOpponentAfter:
+      'Els {paliers} nivells continuen accessibles amb el control lliscant, en tots dos sentits, i la teva puntuació només canvia jugant.',
     whatProgresses: 'Què em fa progressar ara',
     playAtThisLevel: 'Juga a aquest nivell',
     retake: 'Repeteix el test',
@@ -1140,8 +1214,28 @@ export const ca: Traduction = {
   },
 
   principles: {
+    title: 'Principis i llista de control',
+    intro:
+      "Quatre preguntes abans de jugar i {n} principis de conducta, cadascun amb el cas en què no s'aplica.",
+    theMemo: 'la llista de control',
+    beforeEveryMove: 'Abans de cada jugada.',
+    memoHint:
+      "Deu segons, en aquest ordre. La primera pregunta és la més important i la més oblidada: als nivells baixos, l'error més freqüent és seguir el propi pla sense haver mirat la jugada de l'altre costat.",
+    showInGame: 'Mostra la llista durant les meves partides',
+    showInGameHint:
+      "Un tauler plegable sota l'escaquer, contra l'ordinador. Treu-lo quan ja sigui un hàbit: és la finalitat de tota ajuda.",
+    listTitle: 'Els principis i les seves excepcions',
+    shownCount: 'Es mostren: {n}',
     opening: 'Obertura',
+    endgame: 'Final',
+    positional: 'Joc posicional',
+    phase: 'Fase de la partida',
     allPhases: 'Tot',
+    middlegameShort: 'Mig joc',
+    practise: 'Posar-los en pràctica',
+    practiseHint:
+      'Un principi llegit no canvia res; un principi aplicat vint vegades seguides ho canvia tot. Les sessions didàctiques anuncien un tema abans de començar, justament per això.',
+    readAloud: "Cada principi es pot escoltar: l'altaveu, a la dreta.",
   },
 
   elo: {
@@ -1176,9 +1270,29 @@ export const ca: Traduction = {
   },
 
   listen: {
+    stepHeader: 'pas {n} / {total}',
+    playing: 'reproduint',
+    paused: 'en pausa',
+    stepOf: 'pas {n} / {total}',
     title: 'Escoltar el programa',
+    intro:
+      "El programa llegit en veu alta, sense tocar res: l'entrenador parla, el tauler el segueix i el pas següent arriba quan s'acaba la frase. Per repassar mentre fas una altra cosa.",
+    revisionBefore:
+      'Els passos que normalment et demanen una jugada es juguen sols: escoltes la solució en comptes de buscar-la. És, doncs, un',
+    revisionStrong: 'repàs',
+    revisionMiddle: ' i no un aprenentatge. Fes primer',
+    revisionLink: 'les lliçons guiades',
+    revisionAfter: 'i escolta-les després.',
+    wholeCurriculum: 'Tot el programa',
+    wouldAskYou: "A la lliçó, aquí se't demanaria: {consigne}. La jugada es fa per tu.",
+    previousStep: 'Pas anterior',
+    nextStep: 'Pas següent',
     pause: 'Pausa',
+    listen: 'Escolta',
+    previousLesson: 'Lliçó anterior',
     nextLesson: 'Lliçó següent',
+    doItForReal:
+      "T'interessa aquesta lliçó? Fes-la de debò: {lecon}. Es recorda el que s'ha jugat, no el que s'ha sentit.",
   },
 
   puzzles: {
@@ -1275,6 +1389,7 @@ export const ca: Traduction = {
 
   coach: {
     opening: 'Obertura',
+    endgame: 'Final',
     stop: 'Aturar',
   },
 
@@ -1508,7 +1623,12 @@ export const ca: Traduction = {
 
   errors: {
     somethingWrong: 'Alguna cosa ha fallat',
+    somethingWrongHint:
+      "No s'ha pogut mostrar la pantalla. No és culpa teva i segurament no és definitiu: normalment n'hi ha prou de tornar-ho a provar.",
     notFound: 'Aquesta pàgina no existeix',
+    notFoundHint:
+      "L'adreça pot ser antiga, o la partida, el perfil o l'estudi que busques s'ha eliminat.",
+    incidentRef: "Referència de l'incident:",
     backHome: "Tornar a l'inici",
     playAGame: 'Jugar una partida',
   },
@@ -1721,6 +1841,8 @@ export const ca: Traduction = {
     scoreAgainst: '(cap a les {heure} h).',
     serverHour:
       "Hora del servidor, no la teva: no desem els fusos horaris. La diferència encara diu alguna cosa; l'hora exacta, menys.",
+    clickToExplain:
+      "El nom d'una obertura, d'un ritme o d'un final es pot obrir: allà veuràs què vol dir.",
     endings: {
       checkmate: 'Escac i mat',
       resigned: 'Abandonament',
@@ -2218,6 +2340,7 @@ export const ca: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'La jugada era {coup}. Fes-la per continuar.',
     showMe: "Mostra-m'ho",
     finish: 'Acabar',
     carryOn: 'Continuar',
@@ -2639,6 +2762,29 @@ export const ca: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: "Què ha canviat l'última jugada del rival?",
+      comment:
+        'Una casella lliure, una línia oberta, una peça que ara ataca el que abans no atacava. Una jugada sempre fa alguna cosa, fins i tot una de dolenta.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Què està atacant?',
+      comment:
+        'Repassa les teves peces: quines estan atacades, quines defensades i per què. Una peça atacada dos cops i defensada un està perduda.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Què deixa penjat la meva jugada?',
+      comment:
+        "La peça que mous ja no defensa el que defensava, i la casella on la poses pot estar atacada. És l'error que costa més punts per sota de 1200.",
+    },
+    's-il-joue-le': {
+      question: 'Si fa la jugada més molesta, aguanta?',
+      comment:
+        'Una sola jugada per examinar: la més agressiva que tingui. Un escac, una captura, una amenaça de mat. Si aguanta aquesta, aguanta.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2658,6 +2804,7 @@ export const ca: Traduction = {
     learn: 'Aprendre',
     levelTest: 'Prova de nivell',
     tier: 'El teu nivell',
+    principles: 'Principis i llista de control',
     career: 'Carrera',
     leaderboard: 'Classificació',
     community: 'Comunitat',
@@ -2692,7 +2839,10 @@ export const ca: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait no ha pogut arrencar',
+    blurb: 'La mateixa aplicació ha tingut un problema. Tornar-ho a provar ho carrega tot de nou.',
     retry: 'Torna-ho a provar',
+    reference: "Referència de l'incident:",
   },
 
   bits: {

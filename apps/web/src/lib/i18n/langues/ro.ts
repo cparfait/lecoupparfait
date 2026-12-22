@@ -31,6 +31,8 @@ export const ro: Traduction = {
     analysis: 'Analiză',
     vision: 'Vederea tablei',
     glossary: 'Glosar',
+    glossaryIntro:
+      '{n} termeni explicați pe înțelesul tuturor: regulile, materialul, fazele partidei și motivele pe care antrenorul le recunoaște și le numește în partidele tale. {illustres} dintre ei se văd pe o tablă: numele lor are un punct. Difuzorul din dreapta fiecărui cuvânt citește definiția cu voce tare.',
     famRegles: 'Reguli',
     famPieces: 'Piese și material',
     famPhases: 'Fazele partidei',
@@ -58,6 +60,7 @@ export const ro: Traduction = {
     updatesAvailable: 'Actualizări disponibile: {n}',
     vsComputer: 'Împotriva calculatorului',
     vsFriend: 'Împotriva cuiva',
+    lichess: 'Împotriva cuiva de pe Lichess',
     localGame: 'În doi pe acest ecran',
     correspondence: 'Partidele mele prin corespondență',
     tournaments: 'Turnee',
@@ -76,6 +79,7 @@ export const ro: Traduction = {
     arbiter: 'Memento de arbitraj',
     vsComputerHint: '20 de niveluri, 7 personalități',
     vsFriendHint: 'un link, sau mai multe zile pe mutare',
+    lichessHint: 'adversari reali, la orice oră',
     localGameHint: 'în doi, pe un singur dispozitiv',
     clockHint: 'ceasul pentru partida ta pe tablă reală',
     eloCalculatorHint: 'ce îți aduce sau îți ia un turneu',
@@ -97,6 +101,7 @@ export const ro: Traduction = {
     puzzlesHint: 'tactică, la nivelul tău',
     puzzleRushHint: 'cât mai multe, contra cronometru',
     puzzleDuel: 'Duel de probleme',
+    puzzleDuelHint: 'împotriva cuiva cunoscut, în trei minute',
     dailyChallengeHint: 'aceeași poziție pentru toți',
     analyseGameHint: 'mutare cu mutare, cu motivele',
     studiesHint: 'pozițiile tale adnotate',
@@ -622,9 +627,41 @@ export const ro: Traduction = {
     level: '· nivelul {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analiză {n}/{total}',
+    centipawnsLost: '{n} sutimi de pion pierdute',
+    title: 'Calitatea mutărilor',
+    acplTitle: 'Pierderea medie pe mutare, în sutimi de pion: un pion valorează o sută.',
+    hideDetail: 'Ascunde detaliile',
+    showDetail: 'Arată detaliile mutare cu mutare',
+  },
+
   guided2: {
+    foundIt: 'Găsit: asta era mutarea.',
+    startPosition: 'Poziția inițială. Apasă „Înainte” ca să începi.',
+    otherSide: 'Vezi tabla din cealaltă parte',
+    seeAnswer: 'Vezi răspunsul',
+    endOfGame: 'Sfârșitul partidei',
     skip: 'Sari peste',
     next: 'Înainte',
+  },
+
+  next2: {
+    title: 'Și acum?',
+    andMistakes: ' și {n} greșeli grave.',
+    andOneMistake: ' și {n} greșeală gravă.',
+    noSeriousMistake: ' fără greșeli grave, dar fără precizie.',
+    phaseLine: '{phase}: {taux}% precizie în {coups} mutări,{suite}',
+    costliestPhase: 'E faza care te-a costat cel mai mult.',
+    whereItRecurs: 'Pozițiile în care revine motivul acesta',
+    whatProgresses: 'Ce te face să progresezi la nivelul tău',
+  },
+
+  guided: {
+    lostGround: 'Aici ai pierdut teren. E rândul tău să găsești ceva mai bun.',
+    tryFirst: 'Joacă direct pe tablă mutarea pe care ar fi trebuit s-o joci.',
+    trySecond: 'Nu asta. Uită-te ce amenință adversarul și ce e neapărat.',
+    tryMore: 'Încă nu: {n} încercări. Răspunsul te așteaptă, dacă preferi să-l vezi.',
   },
 
   moves: {
@@ -639,6 +676,12 @@ export const ro: Traduction = {
     firstMove: 'Prima mutare (Home)',
     previousArrow: 'Mutarea anterioară (săgeată stânga)',
     nextArrow: 'Mutarea următoare (săgeată dreapta)',
+  },
+
+  gate: {
+    stillFree:
+      'Să joci, să înveți, să rezolvi puzzle-uri și să-ți analizezi partidele rămâne liber, fără să creezi nimic. Contul e gratuit: un nume, o parolă, iar adresa e opțională.',
+    lookAnyway: 'Vezi oricum',
   },
 
   appli: {
@@ -738,7 +781,10 @@ export const ro: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Deja făcut: citești asta din aplicația instalată.',
     ios: 'Pe iPhone și iPad: atinge distribuire, apoi „Adaugă pe ecranul principal”. Activează și notificările.',
+    blurb:
+      'O pictogramă pe ecranul principal, ecran complet, fără bară de adrese și nimic de descărcat dintr-un magazin: e același site.',
     manual: 'Caută „Instalează” sau „Adaugă pe ecranul principal” în meniul browserului.',
   },
 
@@ -1067,6 +1113,7 @@ export const ro: Traduction = {
     chaptersCount: 'capitole: {n}',
     chapterHeading: 'Capitolul {n}',
     palierTitle: 'Treapta ta',
+    principesTitle: 'Principii și listă de verificare',
     ecouteTitle: 'Ascultă programa',
     seanceTitle: 'Partidă de antrenament',
     chapters: 'Capitole',
@@ -1093,29 +1140,52 @@ export const ro: Traduction = {
 
   train: {
     title: 'Antrenament',
+    intro:
+      'Aceleași poziții, patru moduri de a le folosi: să cauți mutarea bună, s-o recunoști repede, să rezolvi una pe zi sau să-ți măsori nivelul.',
     puzzles: 'Probleme',
+    puzzlesBlurb:
+      'O poziție, o mutare de găsit. Dificultatea te urmează, iar o greșeală nu închide exercițiul.',
+    puzzlesDetail: '6 milioane de poziții · 12 teme · rating personal',
     rush: 'Puzzle rush',
+    rushBlurb: 'Cât mai multe poziții până expiră timpul. Nu mai calculezi, recunoști.',
+    rushDetail: '3 minute, 5 minute sau supraviețuire · trei greșeli și runda se termină',
     daily: 'Provocarea zilei',
+    dailyBlurb:
+      'O singură poziție, aceeași pentru toată lumea de nivelul tău. Următoarea vine la miezul nopții.',
+    dailyDetail: 'Contează pentru serie și pentru misiunile zilei',
     dailyDone: 'gata',
     levelTest: 'Test de nivel',
+    levelTestBlurb:
+      'Douăsprezece poziții, mai grele sau mai ușoare după răspunsurile tale. La final, un nivel estimat și ce ai de lucrat.',
+    levelTestDetail: 'Șase minute · nu-ți schimbă nici Elo, nici ratingul de puzzle-uri',
   },
 
   progress: {
     title: 'Progres',
+    intro:
+      'Lecțiile și cariera pentru învățat, pozițiile pentru exersat, referințele la îndemână. Treapta ta îți spune de unde să începi.',
+    metaDesc:
+      'Treapta ta, testul de nivel, lecțiile ghidate, cariera și puzzle-urile, toate la un loc.',
     palier: 'Treapta ta',
     palierBlurb: 'Ce costă cele mai multe puncte la nivelul tău și motivele care îți scapă.',
+    palierDetail: 'După ratingul tău sau testul de nivel',
     levelTest: 'Test de nivel',
     levelTestBlurb:
       'Poziții mai grele sau mai ușoare, după răspunsuri. La final, o treaptă și ce ai de lucrat.',
+    levelTestDetail: 'Nu-ți schimbă nici Elo, nici ratingul de puzzle-uri',
     lessons: 'Lecții ghidate',
     lessonsBlurb: 'O tablă, o voce care explică fiecare mutare și nimic blocat.',
+    lessonsDetail: '{n} lecții, de la reguli la un repertoriu de deschideri',
     career: 'Carieră',
     careerBlurb: 'Capitole de trecut, fiecare cu o lecție, probleme și un duel.',
+    careerDetail: 'Cere un cont, ca să-ți păstrezi progresul',
     puzzles: 'Probleme',
     puzzlesBlurb: 'O poziție, o mutare de găsit. Dificultatea o urmează pe a ta.',
+    puzzlesDetail: 'O greșeală nu închide exercițiul',
     daily: 'Provocarea zilei',
     dailyBlurb:
       'Aceeași poziție pentru toți cei de la nivelul tău. Următoarea vine la miezul nopții.',
+    dailyDetail: 'Contează pentru seria ta',
     dailyDone: 'gata',
   },
 
@@ -1161,6 +1231,8 @@ export const ro: Traduction = {
       'Cele două numere diferă, și e normal: o problemă îți spune că e ceva de găsit, o partidă niciodată. Primul e pentru adversari, al doilea pentru exerciții.',
     yourTier: 'Treapta ta',
     firstOpponentBefore: 'Primul adversar propus contra calculatorului:',
+    firstOpponentAfter:
+      'Toate cele {paliers} trepte rămân accesibile din cursor, în ambele sensuri, iar ratingul tău se schimbă doar jucând.',
     whatProgresses: 'Ce mă ajută să progresez acum',
     playAtThisLevel: 'Joacă la acest nivel',
     retake: 'Refă testul',
@@ -1208,8 +1280,28 @@ export const ro: Traduction = {
   },
 
   principles: {
+    title: 'Principii și listă de verificare',
+    intro:
+      'Patru întrebări înainte de a muta și {n} principii de conduită, fiecare cu situația în care nu se aplică.',
+    theMemo: 'lista de verificare',
+    beforeEveryMove: 'Înainte de fiecare mutare.',
+    memoHint:
+      'Zece secunde, în ordinea asta. Prima întrebare e cea mai importantă și cea mai neglijată: la nivelurile slabe, cea mai frecventă greșeală e să-ți urmezi planul fără să te fi uitat la mutarea adversă.',
+    showInGame: 'Afișează lista în timpul partidelor mele',
+    showInGameHint:
+      'Un panou pliabil sub tablă, împotriva calculatorului. Oprește-l când devine reflex: ăsta e scopul oricărui ajutor.',
+    listTitle: 'Principiile și excepțiile lor',
+    shownCount: 'Afișate: {n}',
     opening: 'Deschidere',
+    endgame: 'Final',
+    positional: 'Joc pozițional',
+    phase: 'Faza partidei',
     allPhases: 'Tot',
+    middlegameShort: 'Joc de mijloc',
+    practise: 'Punerea în practică',
+    practiseHint:
+      'Un principiu citit nu schimbă nimic; unul aplicat de douăzeci de ori la rând schimbă tot. Tocmai de aceea ședințele didactice anunță o temă înainte de a începe.',
+    readAloud: 'Fiecare principiu poate fi ascultat: difuzorul, în dreapta.',
   },
 
   elo: {
@@ -1244,10 +1336,29 @@ export const ro: Traduction = {
   },
 
   listen: {
+    stepHeader: 'pasul {n} / {total}',
+    playing: 'se redă',
+    paused: 'în pauză',
+    stepOf: 'pasul {n} / {total}',
     title: 'Ascultă programa',
+    intro:
+      'Programa citită cu voce tare, fără să atingi nimic: antrenorul vorbește, tabla îl urmează, pasul următor vine când se termină fraza. Pentru recapitulat în timp ce faci altceva.',
+    revisionBefore:
+      'Pașii care cer de obicei o mutare sunt jucați în locul tău: asculți soluția în loc s-o cauți. Este deci o',
+    revisionStrong: 'recapitulare',
+    revisionMiddle: ', nu o învățare. Parcurge întâi',
+    revisionLink: 'lecțiile ghidate',
+    revisionAfter: 'și ascultă-le după aceea.',
+    wholeCurriculum: 'Toată programa',
+    wouldAskYou: 'În lecție, aici ți s-ar cere: {consigne}. Mutarea e jucată în locul tău.',
+    previousStep: 'Pasul anterior',
+    nextStep: 'Pasul următor',
     pause: 'Pauză',
+    listen: 'Ascultă',
     previousLesson: 'Lecția anterioară',
     nextLesson: 'Lecția următoare',
+    doItForReal:
+      'Te interesează lecția asta? Fă-o pe bune: {lecon}. Rămâne ce ai jucat, nu ce ai auzit.',
   },
 
   puzzles: {
@@ -1353,6 +1464,7 @@ export const ro: Traduction = {
 
   coach: {
     opening: 'Deschidere',
+    endgame: 'Final',
     stop: 'Oprește',
   },
 
@@ -1587,7 +1699,11 @@ export const ro: Traduction = {
 
   errors: {
     somethingWrong: 'Ceva nu a mers bine',
+    somethingWrongHint:
+      'Ecranul nu a putut fi afișat. Nu e vina ta și probabil nu e definitiv: de obicei ajunge să încerci din nou.',
     notFound: 'Această pagină nu există',
+    notFoundHint: 'Adresa poate fi veche sau partida, profilul ori studiul căutat a fost șters.',
+    incidentRef: 'Referința incidentului:',
     backHome: 'Înapoi la pagina principală',
     playAGame: 'Joacă o partidă',
   },
@@ -1819,6 +1935,8 @@ export const ro: Traduction = {
     scoreAgainst: '(pe la ora {heure}).',
     serverHour:
       'Ora serverului, nu a ta: fusurile orare nu se salvează. Diferența tot spune ceva, ora exactă mai puțin.',
+    clickToExplain:
+      'Numele unei deschideri, al unui ritm sau al unui final se poate deschide: acolo afli ce înseamnă.',
     endings: {
       checkmate: 'Șah mat',
       resigned: 'Abandon',
@@ -2312,6 +2430,7 @@ export const ro: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Mutarea era {coup}. Joac-o ca să continui.',
     showMe: 'Arată-mi',
     finish: 'Încheie',
     carryOn: 'Continuă',
@@ -2732,6 +2851,29 @@ export const ro: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Ce a schimbat ultima mutare adversă?',
+      comment:
+        'Un câmp eliberat, o linie deschisă, o piesă care atacă acum ce nu ataca înainte. O mutare face mereu ceva, chiar și una proastă.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Ce atacă adversarul?',
+      comment:
+        'Treci-ți piesele în revistă: care sunt atacate, care apărate și de ce anume. O piesă atacată de două ori și apărată o dată e pierdută.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Ce lasă mutarea mea neapărat?',
+      comment:
+        'Piesa pe care o muți nu mai apără ce apăra, iar câmpul unde o pui poate fi atacat. Sub 1200, greșeala asta costă cele mai multe puncte.',
+    },
+    's-il-joue-le': {
+      question: 'Rezistă la cea mai neplăcută mutare?',
+      comment:
+        'O singură mutare de examinat: cea mai agresivă posibilă. Un șah, o captură, o amenințare cu mat. Dacă rezistă la ea, rezistă.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2751,6 +2893,7 @@ export const ro: Traduction = {
     learn: 'Învață',
     levelTest: 'Test de nivel',
     tier: 'Treapta ta',
+    principles: 'Principii și listă de verificare',
     career: 'Carieră',
     leaderboard: 'Clasament',
     community: 'Comunitate',
@@ -2785,7 +2928,10 @@ export const ro: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait nu a putut porni',
+    blurb: 'Aplicația însăși a întâmpinat o problemă. O nouă încercare reîncarcă totul.',
     retry: 'Mai încearcă',
+    reference: 'Referința incidentului:',
   },
 
   bits: {

@@ -27,6 +27,8 @@ export const hu: Traduction = {
     analysis: 'Elemzés',
     vision: 'Tábla-látás',
     glossary: 'Szószedet',
+    glossaryIntro:
+      '{n} fogalom közérthetően: a szabályok, az anyag, a játszma szakaszai és azok a motívumok, amelyeket az edző felismer és megnevez a játszmáidban. Közülük {illustres} táblán is látható: a nevük mellett pont áll. A szavak jobb oldalán a hangszóró felolvassa a magyarázatot.',
     famRegles: 'Szabályok',
     famPieces: 'Bábok és anyag',
     famPhases: 'A játszma szakaszai',
@@ -54,6 +56,7 @@ export const hu: Traduction = {
     updatesAvailable: '{n} frissítés érhető el',
     vsComputer: 'A gép ellen',
     vsFriend: 'Valaki ellen',
+    lichess: 'Valaki ellen a Lichessről',
     localGame: 'Ketten ezen a képernyőn',
     correspondence: 'Levelezési játszmáim',
     tournaments: 'Versenyek',
@@ -72,6 +75,7 @@ export const hu: Traduction = {
     arbiter: 'Bírói emlékeztető',
     vsComputerHint: '20 szint, 7 jellem',
     vsFriendHint: 'egy link, vagy több nap lépésenként',
+    lichessHint: 'igazi ellenfelek, bármikor',
     localGameHint: 'ketten, egyetlen készüléken',
     clockHint: 'óra a valódi táblán zajló játszmádhoz',
     eloCalculatorHint: 'mit hoz vagy visz egy verseny',
@@ -93,6 +97,7 @@ export const hu: Traduction = {
     puzzlesHint: 'taktika, a te szinteden',
     puzzleRushHint: 'amennyit csak bírsz, idő ellen',
     puzzleDuel: 'Feladványpárbaj',
+    puzzleDuelHint: 'egy ismerős ellen, három perc alatt',
     dailyChallengeHint: 'ugyanaz az állás mindenkinek',
     analyseGameHint: 'lépésről lépésre, indoklással',
     studiesHint: 'a jegyzetelt állásaid',
@@ -613,9 +618,41 @@ export const hu: Traduction = {
     level: '· {n}. szint',
   },
 
+  moveReport: {
+    analysingProgress: 'elemzés {n}/{total}',
+    centipawnsLost: '{n} centigyalog veszteség',
+    title: 'A lépések minősége',
+    acplTitle: 'Átlagos veszteség lépésenként, centigyalogban: egy gyalog száz.',
+    hideDetail: 'Részletek elrejtése',
+    showDetail: 'Részletek lépésről lépésre',
+  },
+
   guided2: {
+    foundIt: 'Megvan: ez volt az a lépés.',
+    startPosition: 'A kezdőállás. A kezdéshez nyomd meg a „Tovább” gombot.',
+    otherSide: 'A tábla a másik oldalról',
+    seeAnswer: 'Válasz megtekintése',
+    endOfGame: 'A játszma vége',
     skip: 'Kihagyás',
     next: 'Tovább',
+  },
+
+  next2: {
+    title: 'És most?',
+    andMistakes: ' és {n} súlyos hiba.',
+    andOneMistake: ' és {n} súlyos hiba.',
+    noSeriousMistake: ' súlyos hiba nélkül, de pontosság nélkül is.',
+    phaseLine: '{phase}: {taux}% pontosság {coups} lépésben,{suite}',
+    costliestPhase: 'Ez a szakasz került neked a legtöbbe.',
+    whereItRecurs: 'Állások, ahol ez a motívum visszatér',
+    whatProgresses: 'Ami a te szinteden előrevisz',
+  },
+
+  guided: {
+    lostGround: 'Itt romlott az állásod. Találj jobbat.',
+    tryFirst: 'Lépd meg közvetlenül a táblán azt, amit lépned kellett volna.',
+    trySecond: 'Nem ez. Nézd meg, mivel fenyeget az ellenfél, és mi áll védtelenül.',
+    tryMore: 'Még mindig nem: {n} próbálkozás. A válasz vár, ha inkább megnéznéd.',
   },
 
   moves: {
@@ -630,6 +667,12 @@ export const hu: Traduction = {
     firstMove: 'Első lépés (Home)',
     previousArrow: 'Előző lépés (bal nyíl)',
     nextArrow: 'Következő lépés (jobb nyíl)',
+  },
+
+  gate: {
+    stillFree:
+      'Játszani, tanulni, feladványt fejteni és játszmát elemezni teljesen szabadon lehet, bármit létrehozása nélkül. A fiók ingyenes: egy név, egy jelszó, az e-mail-cím nem kötelező.',
+    lookAnyway: 'Megnézem így is',
   },
 
   appli: {
@@ -729,7 +772,10 @@ export const hu: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Már kész: a telepített alkalmazásban olvasod ezt.',
     ios: 'iPhone-on és iPaden: megosztás, majd „Főképernyőhöz adás”. Ez az értesítéseket is bekapcsolja.',
+    blurb:
+      'Ikon a kezdőképernyőn, teljes képernyő, címsor nélkül, és semmit sem kell áruházból letölteni: ugyanaz az oldal.',
     manual:
       'Keresd a „Telepítés” vagy a „Hozzáadás a kezdőképernyőhöz” pontot a böngésző menüjében.',
   },
@@ -1060,6 +1106,7 @@ export const hu: Traduction = {
     chaptersCount: '{n} fejezet',
     chapterHeading: '{n}. fejezet',
     palierTitle: 'A szinted',
+    principesTitle: 'Alapelvek és emlékeztető',
     ecouteTitle: 'A tananyag meghallgatása',
     seanceTitle: 'Edzőjátszma',
     chapters: 'Fejezetek',
@@ -1086,29 +1133,51 @@ export const hu: Traduction = {
 
   train: {
     title: 'Edzés',
+    intro:
+      'Ugyanazok az állások, négyféle használat: megkeresni a jó lépést, gyorsan felismerni, naponta egyet megoldani, vagy megmérni a szintedet.',
     puzzles: 'Feladványok',
+    puzzlesBlurb:
+      'Egy állás, egy megtalálandó lépés. A nehézség hozzád igazodik, és egy hiba nem zárja le a feladatot.',
+    puzzlesDetail: '6 millió állás · 12 téma · saját értékszám',
     rush: 'Puzzle rush',
+    rushBlurb: 'Minél több állás, mielőtt lejár az idő. Itt már nem számolunk, hanem felismerünk.',
+    rushDetail: '3 perc, 5 perc vagy túlélés · három hibánál vége a körnek',
     daily: 'A nap kihívása',
+    dailyBlurb: 'Egyetlen állás, ugyanaz mindenkinek a te szinteden. A következő éjfélkor érkezik.',
+    dailyDetail: 'Beleszámít a sorozatba és a napi küldetésekbe',
     dailyDone: 'kész',
     levelTest: 'Szintfelmérő',
+    levelTestBlurb:
+      'Tizenkét állás, a válaszaidtól függően nehezebb vagy könnyebb. A végén becsült szint, és hogy min érdemes dolgozni.',
+    levelTestDetail: 'Hat perc · sem az Élődet, sem a feladvány-értékszámodat nem érinti',
   },
 
   progress: {
     title: 'Fejlődés',
+    intro:
+      'Leckék és karrier a tanuláshoz, állások a gyakorláshoz, segédanyagok kéznél. A szinted megmutatja, hol kezdj.',
+    metaDesc:
+      'A szinted, a szintfelmérő, a vezetett leckék, a karrier és a feladványok egy helyen.',
     palier: 'A szinted',
     palierBlurb:
       'Ami a szinteden a legtöbb pontba kerül, és a motívumok, amelyek elkerülik a figyelmed.',
+    palierDetail: 'Az értékszámod vagy a szintfelmérő alapján',
     levelTest: 'Szintfelmérő',
     levelTestBlurb:
       'A válaszaidtól függően nehezebb vagy könnyebb állások. A végén egy szint és a gyakorolnivaló.',
+    levelTestDetail: 'Sem az Élődet, sem a feladvány-értékszámodat nem érinti',
     lessons: 'Vezetett leckék',
     lessonsBlurb: 'Egy tábla, egy hang, amely minden lépést elmagyaráz, és semmi sincs lezárva.',
+    lessonsDetail: '{n} lecke, a szabályoktól a megnyitási repertoárig',
     career: 'Karrier',
     careerBlurb: 'Fejezetek, mindegyikben lecke, feladványok és egy párbaj.',
+    careerDetail: 'Fiók kell hozzá, hogy megmaradjon a haladásod',
     puzzles: 'Feladványok',
     puzzlesBlurb: 'Egy állás, egy megtalálandó lépés. A nehézség hozzád igazodik.',
+    puzzlesDetail: 'Egy hiba nem zárja le a feladatot',
     daily: 'A nap kihívása',
     dailyBlurb: 'Ugyanaz az állás mindenkinek a szinteden. A következő éjfélkor érkezik.',
+    dailyDetail: 'Beleszámít a sorozatodba',
     dailyDone: 'kész',
   },
 
@@ -1154,6 +1223,8 @@ export const hu: Traduction = {
       'A két szám eltér, és ez normális: a feladvány elárulja, hogy van mit találni, a játszma soha. Az elsővel ellenfelet, a másodikkal gyakorlatot válassz.',
     yourTier: 'A szinted',
     firstOpponentBefore: 'Első javasolt gépi ellenfél:',
+    firstOpponentAfter:
+      'Mind a {paliers} szint elérhető a csúszkával, mindkét irányban, az értékszámod pedig csak játékkal változik.',
     whatProgresses: 'Ami most előrevisz',
     playAtThisLevel: 'Játék ezen a szinten',
     retake: 'Teszt újra',
@@ -1200,8 +1271,28 @@ export const hu: Traduction = {
   },
 
   principles: {
+    title: 'Alapelvek és emlékeztető',
+    intro:
+      'Négy kérdés lépés előtt és {n} vezérelv, mindegyik azzal az esettel, amikor nem érvényes.',
+    theMemo: 'az emlékeztető',
+    beforeEveryMove: 'Minden lépés előtt.',
+    memoHint:
+      'Tíz másodperc, ebben a sorrendben. Az első kérdés a legfontosabb és a leginkább elhanyagolt: alacsonyabb szinteken a leggyakoribb hiba a saját terv követése az ellenfél lépésének megnézése nélkül.',
+    showInGame: 'Emlékeztető megjelenítése a játszmáim alatt',
+    showInGameHint:
+      'Összecsukható panel a tábla alatt, gép ellen. Kapcsold ki, amint szokássá vált: minden segítségnek ez a célja.',
+    listTitle: 'Az alapelvek és kivételeik',
+    shownCount: 'Látható: {n}',
     opening: 'Megnyitás',
+    endgame: 'Végjáték',
+    positional: 'Pozíciós játék',
+    phase: 'A játszma szakasza',
     allPhases: 'Mind',
+    middlegameShort: 'Középjáték',
+    practise: 'Gyakorlatba ültetve',
+    practiseHint:
+      'Egy elolvasott elv semmin nem változtat; egy húszszor egymás után alkalmazott elv mindenen. A tanító játszmák épp ezért jelentenek be előre egy témát.',
+    readAloud: 'Minden alapelv felolvasható: a hangszóró jobbra.',
   },
 
   elo: {
@@ -1236,10 +1327,30 @@ export const hu: Traduction = {
   },
 
   listen: {
+    stepHeader: '{n}. lépés / {total}',
+    playing: 'lejátszás',
+    paused: 'szünet',
+    stepOf: '{n}. lépés / {total}',
     title: 'A tananyag meghallgatása',
+    intro:
+      'A tananyag felolvasva, érintés nélkül: az edző beszél, a tábla követi, a következő lépés a mondat végén jön. Ismétléshez, más tevékenység közben.',
+    revisionBefore:
+      'Azokat a lépéseket, ahol neked kellene húznod, a program játssza le: hallod a megoldást ahelyett, hogy keresnéd. Ez tehát',
+    revisionStrong: 'ismétlés',
+    revisionMiddle: ', nem tanulás. Először végezd el',
+    revisionLink: 'a vezetett leckéket',
+    revisionAfter: 'és csak utána hallgasd meg őket.',
+    wholeCurriculum: 'A teljes tananyag',
+    wouldAskYou:
+      'A leckében itt ez lenne a feladat: {consigne}. A lépést a program teszi meg helyetted.',
+    previousStep: 'Előző lépés',
+    nextStep: 'Következő lépés',
     pause: 'Szünet',
+    listen: 'Hallgatás',
     previousLesson: 'Előző lecke',
     nextLesson: 'Következő lecke',
+    doItForReal:
+      'Érdekel ez a lecke? Csináld meg igazán: {lecon}. Az marad meg, amit lejátszottál, nem az, amit hallottál.',
   },
 
   puzzles: {
@@ -1343,6 +1454,7 @@ export const hu: Traduction = {
 
   coach: {
     opening: 'Megnyitás',
+    endgame: 'Végjáték',
     stop: 'Leállítás',
   },
 
@@ -1576,7 +1688,12 @@ export const hu: Traduction = {
 
   errors: {
     somethingWrong: 'Valami elromlott',
+    somethingWrongHint:
+      'A képernyőt nem sikerült megjeleníteni. Nem a te hibád, és valószínűleg nem végleges: általában elég újra megpróbálni.',
     notFound: 'Ez az oldal nem létezik',
+    notFoundHint:
+      'Lehet, hogy a cím régi, vagy a keresett játszmát, profilt vagy tanulmányt törölték.',
+    incidentRef: 'Hibaazonosító:',
     backHome: 'Vissza a kezdőlapra',
     playAGame: 'Játszma indítása',
   },
@@ -1807,6 +1924,8 @@ export const hu: Traduction = {
     scoreAgainst: '({heure} óra körül).',
     serverHour:
       'A szerver ideje, nem a tiéd: az időzónákat nem tároljuk. A különbség így is beszédes, a pontos óra kevésbé.',
+    clickToExplain:
+      'Egy megnyitás, tempó vagy végjáték neve megnyitható: ott megtudod, mit jelent.',
     endings: {
       checkmate: 'Sakkmatt',
       resigned: 'Feladás',
@@ -2298,6 +2417,7 @@ export const hu: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'A lépés {coup} volt. Lépd meg a folytatáshoz.',
     showMe: 'Mutasd meg',
     finish: 'Befejezés',
     carryOn: 'Folytatás',
@@ -2718,6 +2838,29 @@ export const hu: Traduction = {
     paceBlitz: 'Villám',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Mit változtatott az ellenfél utolsó lépése?',
+      comment:
+        'Felszabadult mező, megnyílt vonal, egy figura, amely most olyat támad, amit eddig nem. Egy lépés mindig csinál valamit, még egy rossz is.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Mit támad az ellenfél?',
+      comment:
+        'Nézd végig a figuráidat: melyiket támadják, melyik védett, és mi védi. Egy kétszer támadott és egyszer védett figura elveszett.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Mit hagy védtelenül a lépésem?',
+      comment:
+        'A figura, amellyel lépsz, már nem védi, amit addig védett, és az új mezője támadás alatt állhat. 1200 alatt ez a hiba kerül a legtöbb pontba.',
+    },
+    's-il-joue-le': {
+      question: 'Kibírja a legkellemetlenebb lépést?',
+      comment:
+        'Egyetlen lépést kell megvizsgálni: a legagresszívabbat. Sakk, ütés, mattfenyegetés. Ha azt kibírja, kibírja.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2737,6 +2880,7 @@ export const hu: Traduction = {
     learn: 'Tanulás',
     levelTest: 'Szintfelmérő',
     tier: 'A szinted',
+    principles: 'Alapelvek és emlékeztető',
     career: 'Karrier',
     leaderboard: 'Ranglista',
     community: 'Közösség',
@@ -2771,7 +2915,10 @@ export const hu: Traduction = {
   },
 
   crash: {
+    title: 'A Le Coup Parfait nem tudott elindulni',
+    blurb: 'Magában az alkalmazásban történt hiba. Az újrapróbálás mindent újratölt.',
     retry: 'Újra',
+    reference: 'Hibaazonosító:',
   },
 
   bits: {

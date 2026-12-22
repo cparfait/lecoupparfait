@@ -30,6 +30,8 @@ export const pl: Traduction = {
     analysis: 'Analiza',
     vision: 'Wzrok szachisty',
     glossary: 'Słowniczek',
+    glossaryIntro:
+      'Pojęcia wyjaśnione prostymi słowami ({n}): zasady, materiał, fazy partii i motywy, które trener potrafi rozpoznać i nazwać w twoich partiach. Część z nich ({illustres}) pokazuje się na szachownicy: ich nazwa ma kropkę. Głośnik po prawej stronie każdego słowa czyta definicję na głos.',
     famRegles: 'Zasady',
     famPieces: 'Figury i materiał',
     famPhases: 'Fazy partii',
@@ -57,6 +59,7 @@ export const pl: Traduction = {
     updatesAvailable: 'Dostępne aktualizacje: {n}',
     vsComputer: 'Z komputerem',
     vsFriend: 'Z kimś',
+    lichess: 'Przeciwko komuś z Lichess',
     localGame: 'We dwoje na tym ekranie',
     correspondence: 'Moje partie korespondencyjne',
     tournaments: 'Turnieje',
@@ -75,6 +78,7 @@ export const pl: Traduction = {
     arbiter: 'Ściąga sędziowska',
     vsComputerHint: '20 poziomów, 7 osobowości',
     vsFriendHint: 'link albo kilka dni na ruch',
+    lichessHint: 'prawdziwi przeciwnicy o każdej porze',
     localGameHint: 'we dwoje, na jednym urządzeniu',
     clockHint: 'zegar do partii na prawdziwej szachownicy',
     eloCalculatorHint: 'co turniej ci da albo zabierze',
@@ -96,6 +100,7 @@ export const pl: Traduction = {
     puzzlesHint: 'taktyka na twoim poziomie',
     puzzleRushHint: 'jak najwięcej, na czas',
     puzzleDuel: 'Pojedynek na zadania',
+    puzzleDuelHint: 'przeciwko komuś znajomemu, w trzy minuty',
     dailyChallengeHint: 'ta sama pozycja dla wszystkich',
     analyseGameHint: 'ruch po ruchu, z uzasadnieniem',
     studiesHint: 'twoje skomentowane pozycje',
@@ -614,9 +619,41 @@ export const pl: Traduction = {
     level: '· poziom {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analiza {n}/{total}',
+    centipawnsLost: 'Stracone centypiony: {n}',
+    title: 'Jakość ruchów',
+    acplTitle: 'Średnia strata na ruch w centypionach: pion jest wart sto.',
+    hideDetail: 'Ukryj szczegóły',
+    showDetail: 'Pokaż szczegóły ruch po ruchu',
+  },
+
   guided2: {
+    foundIt: 'Znalezione: to był ten ruch.',
+    startPosition: 'Pozycja początkowa. Naciśnij „Dalej”, żeby zacząć.',
+    otherSide: 'Zobacz szachownicę z drugiej strony',
+    seeAnswer: 'Zobacz odpowiedź',
+    endOfGame: 'Koniec partii',
     skip: 'Pomiń',
     next: 'Dalej',
+  },
+
+  next2: {
+    title: 'I co teraz?',
+    andMistakes: ' poważne błędy: {n}.',
+    andOneMistake: ' poważne błędy: {n}.',
+    noSeriousMistake: ' bez poważnego błędu, ale i bez dokładności.',
+    phaseLine: '{phase}: dokładność {taux}%, ruchy: {coups},{suite}',
+    costliestPhase: 'Ta faza kosztowała cię najwięcej.',
+    whereItRecurs: 'Pozycje, w których ten motyw wraca',
+    whatProgresses: 'Co pozwala robić postępy na twoim poziomie',
+  },
+
+  guided: {
+    lostGround: 'Tutaj pozycja się pogorszyła. Znajdź coś lepszego.',
+    tryFirst: 'Zagraj wprost na szachownicy ruch, który należało zagrać.',
+    trySecond: 'Nie ten. Zobacz, czym grozi przeciwnik i co jest bez obrony.',
+    tryMore: 'Wciąż nie, próby: {n}. Odpowiedź czeka, jeśli wolisz ją zobaczyć.',
   },
 
   moves: {
@@ -631,6 +668,12 @@ export const pl: Traduction = {
     firstMove: 'Pierwszy ruch (Home)',
     previousArrow: 'Poprzedni ruch (strzałka w lewo)',
     nextArrow: 'Następny ruch (strzałka w prawo)',
+  },
+
+  gate: {
+    stillFree:
+      'Gra, nauka, zadania i analiza partii pozostają całkowicie wolne, bez zakładania czegokolwiek. Konto jest darmowe: nazwa, hasło, a adres e-mail jest opcjonalny.',
+    lookAnyway: 'I tak zobacz',
   },
 
   appli: {
@@ -730,7 +773,10 @@ export const pl: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Już zrobione: czytasz to w zainstalowanej aplikacji.',
     ios: 'Na iPhonie i iPadzie: „Udostępnij”, potem „Do ekranu początkowego”. To włącza też powiadomienia.',
+    blurb:
+      'Ikona na ekranie głównym, pełny ekran, bez paska adresu i bez pobierania ze sklepu: to ta sama strona.',
     manual: 'Poszukaj „Zainstaluj” lub „Dodaj do ekranu głównego” w menu przeglądarki.',
   },
 
@@ -1058,6 +1104,7 @@ export const pl: Traduction = {
     chaptersCount: 'rozdziały: {n}',
     chapterHeading: 'Rozdział {n}',
     palierTitle: 'Twój poziom',
+    principesTitle: 'Zasady i ściągawka',
     ecouteTitle: 'Słuchaj programu',
     seanceTitle: 'Partia treningowa',
     chapters: 'Rozdziały',
@@ -1084,28 +1131,51 @@ export const pl: Traduction = {
 
   train: {
     title: 'Trening',
+    intro:
+      'Te same pozycje, cztery sposoby użycia: szukać właściwego ruchu, szybko go rozpoznawać, rozwiązywać jedną dziennie albo zmierzyć swój poziom.',
     puzzles: 'Zadania',
+    puzzlesBlurb:
+      'Jedna pozycja, jeden ruch do znalezienia. Trudność dopasowuje się do ciebie, a błąd nie zamyka zadania.',
+    puzzlesDetail: '6 milionów pozycji · 12 motywów · własny ranking',
     rush: 'Puzzle rush',
+    rushBlurb:
+      'Jak najwięcej pozycji, zanim skończy się czas. Tu już się nie liczy, tu się rozpoznaje.',
+    rushDetail: '3 minuty, 5 minut lub przetrwanie · trzy błędy i koniec rundy',
     daily: 'Wyzwanie dnia',
+    dailyBlurb:
+      'Jedna pozycja, ta sama dla wszystkich na twoim poziomie. Następna pojawi się o północy.',
+    dailyDetail: 'Liczy się do serii i do zadań dnia',
     dailyDone: 'gotowe',
     levelTest: 'Test poziomu',
+    levelTestBlurb:
+      'Dwanaście pozycji, trudniejszych lub łatwiejszych zależnie od odpowiedzi. Na koniec szacowany poziom i to, nad czym pracować.',
+    levelTestDetail: 'Sześć minut · nie zmienia ani Elo, ani rankingu zadań',
   },
 
   progress: {
     title: 'Postępy',
+    intro:
+      'Lekcje i kariera do nauki, pozycje do ćwiczeń, materiały pod ręką. Twój poziom podpowie, od czego zacząć.',
+    metaDesc: 'Twój poziom, test, lekcje prowadzone, kariera i zadania, wszystko w jednym miejscu.',
     palier: 'Twój poziom',
     palierBlurb: 'Co na twoim poziomie kosztuje najwięcej punktów i jakie motywy ci umykają.',
+    palierDetail: 'Na podstawie rankingu albo testu poziomu',
     levelTest: 'Test poziomu',
     levelTestBlurb:
       'Pozycje trudniejsze lub łatwiejsze, zależnie od odpowiedzi. Na końcu poziom i co ćwiczyć.',
+    levelTestDetail: 'Nie zmienia ani Elo, ani rankingu zadań',
     lessons: 'Lekcje prowadzone',
     lessonsBlurb: 'Szachownica, głos, który wyjaśnia każdy ruch, i nic nie jest zablokowane.',
+    lessonsDetail: 'Lekcje ({n}): od zasad po repertuar otwarć',
     career: 'Kariera',
     careerBlurb: 'Rozdziały do przejścia, każdy z lekcją, zadaniami i pojedynkiem.',
+    careerDetail: 'Wymaga konta, żeby zachować postępy',
     puzzles: 'Zadania',
     puzzlesBlurb: 'Jedna pozycja, jeden ruch do znalezienia. Trudność dopasowuje się do ciebie.',
+    puzzlesDetail: 'Błąd nie kończy zadania',
     daily: 'Wyzwanie dnia',
     dailyBlurb: 'Ta sama pozycja dla wszystkich na twoim poziomie. Następna pojawi się o północy.',
+    dailyDetail: 'Liczy się do twojej serii',
     dailyDone: 'gotowe',
   },
 
@@ -1151,6 +1221,8 @@ export const pl: Traduction = {
       'Te liczby się różnią i to normalne: zadanie zdradza, że jest co znaleźć, partia nigdy. Pierwsza służy do wyboru przeciwników, druga do ćwiczeń.',
     yourTier: 'Twój poziom',
     firstOpponentBefore: 'Pierwszy proponowany rywal z komputera:',
+    firstOpponentAfter:
+      'Wszystkie poziomy ({paliers}) są dostępne suwakiem w obie strony, a ranking zmienia się tylko przez grę.',
     whatProgresses: 'Co teraz da mi postęp',
     playAtThisLevel: 'Graj na tym poziomie',
     retake: 'Powtórz test',
@@ -1197,8 +1269,28 @@ export const pl: Traduction = {
   },
 
   principles: {
+    title: 'Zasady i ściągawka',
+    intro:
+      'Cztery pytania przed ruchem i zasady gry ({n}), każda z przypadkiem, w którym nie obowiązuje.',
+    theMemo: 'ściągawka',
+    beforeEveryMove: 'Przed każdym ruchem.',
+    memoHint:
+      'Dziesięć sekund, w tej kolejności. Pierwsze pytanie jest najważniejsze i najczęściej pomijane: na niskich poziomach najczęstszy błąd to granie własnego planu bez spojrzenia na ruch przeciwnika.',
+    showInGame: 'Pokazuj ściągawkę podczas moich partii',
+    showInGameHint:
+      'Zwijany panel pod szachownicą, w grze z komputerem. Wyłącz go, gdy wejdzie w nawyk: taki jest cel każdej pomocy.',
+    listTitle: 'Zasady i ich wyjątki',
+    shownCount: 'Widoczne: {n}',
     opening: 'Otwarcie',
+    endgame: 'Końcówka',
+    positional: 'Gra pozycyjna',
+    phase: 'Faza partii',
     allPhases: 'Wszystko',
+    middlegameShort: 'Gra środkowa',
+    practise: 'Zastosuj w praktyce',
+    practiseHint:
+      'Przeczytana zasada niczego nie zmienia; zasada zastosowana dwadzieścia razy z rzędu zmienia wszystko. Właśnie po to sesje szkoleniowe zapowiadają temat przed startem.',
+    readAloud: 'Każdej zasady można posłuchać: głośnik po prawej.',
   },
 
   elo: {
@@ -1233,10 +1325,30 @@ export const pl: Traduction = {
   },
 
   listen: {
+    stepHeader: 'krok {n} / {total}',
+    playing: 'odtwarzanie',
+    paused: 'pauza',
+    stepOf: 'krok {n} / {total}',
     title: 'Słuchaj programu',
+    intro:
+      'Program czytany na głos, bez dotykania czegokolwiek: trener mówi, szachownica podąża, następny krok przychodzi, gdy zdanie się skończy. Do powtórek przy innych zajęciach.',
+    revisionBefore:
+      'Kroki, w których zwykle trzeba wykonać ruch, są rozgrywane za ciebie: słuchasz rozwiązania, zamiast go szukać. To więc',
+    revisionStrong: 'powtórka',
+    revisionMiddle: ', a nie nauka. Najpierw przejdź',
+    revisionLink: 'lekcje prowadzone',
+    revisionAfter: 'i dopiero potem ich słuchaj.',
+    wholeCurriculum: 'Cały program',
+    wouldAskYou:
+      'W lekcji w tym miejscu trzeba by odpowiedzieć: {consigne}. Ruch jest wykonywany za ciebie.',
+    previousStep: 'Poprzedni krok',
+    nextStep: 'Następny krok',
     pause: 'Pauza',
+    listen: 'Słuchaj',
     previousLesson: 'Poprzednia lekcja',
     nextLesson: 'Następna lekcja',
+    doItForReal:
+      'Interesuje cię ta lekcja? Zrób ją naprawdę: {lecon}. Pamięta się to, co się zagrało, a nie to, co się usłyszało.',
   },
 
   puzzles: {
@@ -1340,6 +1452,7 @@ export const pl: Traduction = {
 
   coach: {
     opening: 'Otwarcie',
+    endgame: 'Końcówka',
     stop: 'Zatrzymaj',
   },
 
@@ -1572,7 +1685,11 @@ export const pl: Traduction = {
 
   errors: {
     somethingWrong: 'Coś poszło nie tak',
+    somethingWrongHint:
+      'Nie udało się wyświetlić ekranu. To nie twoja wina i zapewne nie na stałe: zwykle wystarczy spróbować ponownie.',
     notFound: 'Ta strona nie istnieje',
+    notFoundHint: 'Adres może być stary albo szukana partia, profil lub studium zostały usunięte.',
+    incidentRef: 'Numer zdarzenia:',
     backHome: 'Wróć na stronę główną',
     playAGame: 'Zagraj partię',
   },
@@ -1801,6 +1918,8 @@ export const pl: Traduction = {
     scoreAgainst: '(około {heure}:00).',
     serverHour:
       'Czas serwera, nie twój: stref czasowych nie zapisujemy. Różnica nadal coś mówi, dokładna godzina mniej.',
+    clickToExplain:
+      'Nazwę otwarcia, tempa lub końcówki można otworzyć: tam jest napisane, co znaczy.',
     endings: {
       checkmate: 'Mat',
       resigned: 'Poddanie',
@@ -2289,6 +2408,7 @@ export const pl: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Ten ruch to {coup}. Zagraj go, żeby iść dalej.',
     showMe: 'Pokaż mi',
     finish: 'Zakończ',
     carryOn: 'Kontynuuj',
@@ -2710,6 +2830,29 @@ export const pl: Traduction = {
     paceBlitz: 'Blitz',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Co zmienił ostatni ruch przeciwnika?',
+      comment:
+        'Zwolnione pole, otwarta linia, figura, która teraz atakuje coś, czego wcześniej nie atakowała. Ruch zawsze coś robi, nawet zły.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Co atakuje przeciwnik?',
+      comment:
+        'Przejrzyj swoje figury: które są atakowane, które bronione i przez co. Figura atakowana dwa razy i broniona raz jest stracona.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Co mój ruch zostawia bez obrony?',
+      comment:
+        'Figura, którą ruszasz, nie broni już tego, co broniła, a jej nowe pole może być atakowane. Poniżej 1200 ten błąd kosztuje najwięcej punktów.',
+    },
+    's-il-joue-le': {
+      question: 'Czy wytrzymam najbardziej uciążliwy ruch?',
+      comment:
+        'Do sprawdzenia jest jeden ruch: najbardziej agresywny z możliwych. Szach, bicie, groźba mata. Jeśli jego wytrzymasz, wytrzymasz.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2729,6 +2872,7 @@ export const pl: Traduction = {
     learn: 'Nauka',
     levelTest: 'Test poziomu',
     tier: 'Twój poziom',
+    principles: 'Zasady i ściągawka',
     career: 'Kariera',
     leaderboard: 'Ranking',
     community: 'Społeczność',
@@ -2763,7 +2907,10 @@ export const pl: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait nie mógł się uruchomić',
+    blurb: 'Problem wystąpił w samej aplikacji. Ponowna próba wczyta wszystko od nowa.',
     retry: 'Spróbuj jeszcze raz',
+    reference: 'Numer zdarzenia:',
   },
 
   bits: {

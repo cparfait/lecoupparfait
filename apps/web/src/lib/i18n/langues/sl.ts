@@ -24,6 +24,8 @@ export const sl: Traduction = {
     analysis: 'Analiziraj',
     vision: 'Vid šahovnice',
     glossary: 'Slovarček',
+    glossaryIntro:
+      'Pojmi, razloženi s preprostimi besedami ({n}): pravila, material, faze partije in motivi, ki jih trener zna prepoznati in poimenovati v tvojih partijah. Nekateri ({illustres}) se pokažejo na šahovnici: njihovo ime ima piko. Zvočnik desno od besede prebere razlago na glas.',
     famRegles: 'Pravila',
     famPieces: 'Figure in material',
     famPhases: 'Faze partije',
@@ -51,6 +53,7 @@ export const sl: Traduction = {
     updatesAvailable: 'Razpoložljive posodobitve: {n}',
     vsComputer: 'Proti računalniku',
     vsFriend: 'Proti nekomu',
+    lichess: 'Proti igralcu z Lichessa',
     localGame: 'V dvoje na tem zaslonu',
     correspondence: 'Moje dopisne partije',
     tournaments: 'Turnirji',
@@ -69,6 +72,7 @@ export const sl: Traduction = {
     arbiter: 'Sodniški opomnik',
     vsComputerHint: '20 ravni, 7 osebnosti',
     vsFriendHint: 'povezava ali več dni na potezo',
+    lichessHint: 'pravi nasprotniki ob vsaki uri',
     localGameHint: 'dva igralca, ena naprava',
     clockHint: 'ura za tvojo partijo na pravi šahovnici',
     eloCalculatorHint: 'kaj ti turnir prinese ali odnese',
@@ -90,6 +94,7 @@ export const sl: Traduction = {
     puzzlesHint: 'taktika na tvoji ravni',
     puzzleRushHint: 'čim več, proti uri',
     puzzleDuel: 'Dvoboj v nalogah',
+    puzzleDuelHint: 'proti prijatelju, v treh minutah',
     dailyChallengeHint: 'ista pozicija za vse',
     analyseGameHint: 'poteza za potezo, z razlogi',
     studiesHint: 'tvoje komentirane pozicije',
@@ -580,9 +585,41 @@ export const sl: Traduction = {
     level: '· raven {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analiza {n}/{total}',
+    centipawnsLost: 'Izgubljeni centikmeti: {n}',
+    title: 'Kakovost potez',
+    acplTitle: 'Povprečna izguba na potezo v centikmetih: kmet je vreden sto.',
+    hideDetail: 'Skrij podrobnosti',
+    showDetail: 'Prikaži podrobnosti potezo za potezo',
+  },
+
   guided2: {
+    foundIt: 'Najdeno: to je bila ta poteza.',
+    startPosition: 'Začetni položaj. Za začetek pritisni »Naprej«.',
+    otherSide: 'Poglej šahovnico z druge strani',
+    seeAnswer: 'Poglej odgovor',
+    endOfGame: 'Konec partije',
     skip: 'Preskoči',
     next: 'Naprej',
+  },
+
+  next2: {
+    title: 'In zdaj?',
+    andMistakes: ' resne napake: {n}.',
+    andOneMistake: ' resne napake: {n}.',
+    noSeriousMistake: ' brez resne napake, a tudi brez natančnosti.',
+    phaseLine: '{phase}: natančnost {taux} %, poteze: {coups},{suite}',
+    costliestPhase: 'Ta faza te je stala največ.',
+    whereItRecurs: 'Položaji, kjer se ta motiv vrača',
+    whatProgresses: 'Kaj te na tvoji ravni pelje naprej',
+  },
+
+  guided: {
+    lostGround: 'Tu se je tvoj položaj poslabšal. Najdi nekaj boljšega.',
+    tryFirst: 'Odigraj neposredno na šahovnici potezo, ki bi jo bilo treba odigrati.',
+    trySecond: 'Ta ni prava. Poglej, s čim nasprotnik grozi in kaj je brez obrambe.',
+    tryMore: 'Še vedno ne, poskusi: {n}. Odgovor čaka, če ga raje pogledaš.',
   },
 
   moves: {
@@ -597,6 +634,12 @@ export const sl: Traduction = {
     firstMove: 'Prva poteza (Home)',
     previousArrow: 'Prejšnja poteza (puščica levo)',
     nextArrow: 'Naslednja poteza (puščica desno)',
+  },
+
+  gate: {
+    stillFree:
+      'Igranje, učenje, reševanje ugank in analiza partij so popolnoma prosti, brez ustvarjanja česar koli. Račun je brezplačen: ime, geslo, naslov pa ni obvezen.',
+    lookAnyway: 'Vseeno poglej',
   },
 
   appli: {
@@ -695,7 +738,10 @@ export const sl: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Že opravljeno: to bereš v nameščeni aplikaciji.',
     ios: 'Na iPhonu in iPadu: deljenje, nato »Dodaj na začetni zaslon«. To vklopi tudi obvestila.',
+    blurb:
+      'Ikona na začetnem zaslonu, cel zaslon, brez naslovne vrstice in brez prenosa iz trgovine: to je ista stran.',
     manual: 'V meniju brskalnika poišči »Namesti« ali »Dodaj na začetni zaslon«.',
   },
 
@@ -990,12 +1036,14 @@ export const sl: Traduction = {
     chaptersCount: 'poglavja: {n}',
     chapterHeading: 'Poglavje {n}',
     palierTitle: 'Tvoja stopnja',
+    principesTitle: 'Načela in opomnik',
     ecouteTitle: 'Poslušaj program',
     seanceTitle: 'Vadbena partija',
     chapters: 'Poglavja',
     start: 'Začni',
     resume: 'Nadaljuj',
     nextLesson: 'Naslednja lekcija',
+    previousLesson: 'Prejšnja lekcija',
     correct: 'Pravilno!',
     showMe: 'Pokaži mi',
     levels: {
@@ -1007,27 +1055,48 @@ export const sl: Traduction = {
 
   train: {
     title: 'Trening',
+    intro:
+      'Isti položaji, štirje načini uporabe: išči pravo potezo, jo hitro prepoznaj, reši eno na dan ali izmeri svojo raven.',
     puzzles: 'Problemi',
+    puzzlesBlurb:
+      'En položaj, ena poteza, ki jo je treba najti. Težavnost sledi tebi, napaka pa naloge ne konča.',
+    puzzlesDetail: '6 milijonov položajev · 12 tem · osebni rating',
     rush: 'Puzzle rush',
+    rushBlurb: 'Čim več položajev, preden poteče čas. Tu se ne računa več, tu se prepoznava.',
+    rushDetail: '3 minute, 5 minut ali preživetje · tri napake in krog je končan',
     daily: 'Izziv dneva',
+    dailyBlurb: 'En sam položaj, enak za vse na tvoji ravni. Naslednji pride opolnoči.',
+    dailyDetail: 'Šteje za niz in za naloge dneva',
     dailyDone: 'opravljeno',
     levelTest: 'Preizkus ravni',
+    levelTestBlurb:
+      'Dvanajst položajev, težjih ali lažjih glede na odgovore. Na koncu ocenjena raven in to, kaj je treba vaditi.',
+    levelTestDetail: 'Šest minut · ne spremeni ne Ela ne ratinga ugank',
   },
 
   progress: {
     title: 'Napreduj',
+    intro:
+      'Lekcije in kariera za učenje, položaji za vajo, priročniki pri roki. Tvoja stopnja pove, kje začeti.',
+    metaDesc: 'Tvoja stopnja, preizkus ravni, vodene lekcije, kariera in uganke na enem mestu.',
     palier: 'Tvoja stopnja',
     palierBlurb: 'Kaj na tvoji ravni stane največ točk in katere motive spregledaš.',
+    palierDetail: 'Glede na tvoj rating ali preizkus ravni',
     levelTest: 'Preizkus ravni',
     levelTestBlurb: 'Pozicije težje ali lažje glede na odgovore. Na koncu stopnja in kaj vaditi.',
+    levelTestDetail: 'Ne spremeni ne Ela ne ratinga ugank',
     lessons: 'Vodene lekcije',
     lessonsBlurb: 'Šahovnica, glas, ki razloži vsako potezo, in nič ni zaklenjeno.',
+    lessonsDetail: 'Lekcije ({n}): od pravil do repertoarja otvoritev',
     career: 'Kariera',
     careerBlurb: 'Poglavja, vsako z lekcijo, nalogami in dvobojem.',
+    careerDetail: 'Potreben je račun, da se napredek shrani',
     puzzles: 'Problemi',
     puzzlesBlurb: 'Ena pozicija, ena poteza. Težavnost sledi tebi.',
+    puzzlesDetail: 'Napaka naloge ne konča',
     daily: 'Izziv dneva',
     dailyBlurb: 'Ista pozicija za vse na tvoji ravni. Naslednja pride opolnoči.',
+    dailyDetail: 'Šteje za tvoj niz',
     dailyDone: 'opravljeno',
   },
 
@@ -1073,6 +1142,8 @@ export const sl: Traduction = {
       'Številki se razlikujeta in to je običajno: naloga pove, da je kaj najti, partija nikoli. Prva je za izbiro nasprotnikov, druga za vaje.',
     yourTier: 'Tvoja stopnja',
     firstOpponentBefore: 'Prvi predlagani nasprotnik proti računalniku:',
+    firstOpponentAfter:
+      'Vse stopnje ({paliers}) so z drsnikom dosegljive v obe smeri, rating pa se spreminja le z igranjem.',
     whatProgresses: 'Kaj mi zdaj pomaga',
     playAtThisLevel: 'Igraj na tej ravni',
     retake: 'Ponovi test',
@@ -1118,8 +1189,27 @@ export const sl: Traduction = {
   },
 
   principles: {
+    title: 'Načela in opomnik',
+    intro: 'Štiri vprašanja pred potezo in vodilna načela ({n}), vsako s primerom, ko ne velja.',
+    theMemo: 'opomnik',
+    beforeEveryMove: 'Pred vsako potezo.',
+    memoHint:
+      'Deset sekund, v tem vrstnem redu. Prvo vprašanje je najpomembnejše in najbolj zanemarjeno: na nižjih ravneh je najpogostejša napaka igrati svoj načrt brez pogleda na nasprotnikovo potezo.',
+    showInGame: 'Prikaži opomnik med mojimi partijami',
+    showInGameHint:
+      'Zložljiva plošča pod šahovnico, proti računalniku. Izklopi jo, ko postane navada: to je namen vsake pomoči.',
+    listTitle: 'Načela in njihove izjeme',
+    shownCount: 'Prikazano: {n}',
     opening: 'Otvoritev',
+    endgame: 'Končnica',
+    positional: 'Pozicijska igra',
+    phase: 'Faza partije',
     allPhases: 'Vse',
+    middlegameShort: 'Središčnica',
+    practise: 'Uporaba v praksi',
+    practiseHint:
+      'Prebrano načelo ne spremeni ničesar; načelo, uporabljeno dvajsetkrat zapored, spremeni vse. Zato učne partije vnaprej napovejo temo.',
+    readAloud: 'Vsako načelo je mogoče poslušati: zvočnik na desni.',
   },
 
   elo: {
@@ -1154,9 +1244,29 @@ export const sl: Traduction = {
   },
 
   listen: {
+    stepHeader: 'korak {n} / {total}',
+    playing: 'predvajanje',
+    paused: 'zaustavljeno',
+    stepOf: 'korak {n} / {total}',
     title: 'Poslušaj program',
+    intro:
+      'Program, prebran na glas, brez dotikanja: trener govori, šahovnica mu sledi, naslednji korak pride, ko se stavek konča. Za ponavljanje ob drugem delu.',
+    revisionBefore:
+      'Koraki, kjer je običajno treba povleči potezo, se odigrajo namesto tebe: rešitev poslušaš, ne iščeš je. To je torej',
+    revisionStrong: 'ponavljanje',
+    revisionMiddle: ', ne učenje. Najprej opravi',
+    revisionLink: 'vodene lekcije',
+    revisionAfter: 'in jih poslušaj šele potem.',
+    wholeCurriculum: 'Celoten program',
+    wouldAskYou: 'V lekciji bi bila tu naloga: {consigne}. Poteza se odigra namesto tebe.',
+    previousStep: 'Prejšnji korak',
+    nextStep: 'Naslednji korak',
     pause: 'Premor',
+    listen: 'Poslušaj',
+    previousLesson: 'Prejšnja lekcija',
     nextLesson: 'Naslednja lekcija',
+    doItForReal:
+      'Te ta lekcija zanima? Opravi jo zares: {lecon}. Ostane tisto, kar odigramo, ne tisto, kar slišimo.',
   },
 
   puzzles: {
@@ -1253,6 +1363,7 @@ export const sl: Traduction = {
 
   coach: {
     opening: 'Otvoritev',
+    endgame: 'Končnica',
     stop: 'Ustavi',
   },
 
@@ -1484,7 +1595,12 @@ export const sl: Traduction = {
 
   errors: {
     somethingWrong: 'Nekaj je šlo narobe',
+    somethingWrongHint:
+      'Zaslona ni bilo mogoče prikazati. Ni tvoja krivda in verjetno ni trajno: običajno zadostuje nov poskus.',
     notFound: 'Ta stran ne obstaja',
+    notFoundHint:
+      'Naslov je morda star ali pa je bila iskana partija, profil ali študija izbrisana.',
+    incidentRef: 'Številka dogodka:',
     backHome: 'Nazaj na začetek',
     playAGame: 'Odigraj partijo',
   },
@@ -1692,6 +1808,7 @@ export const sl: Traduction = {
     scoreAgainst: '(okoli {heure}. ure).',
     serverHour:
       'Čas strežnika, ne tvoj: časovnih pasov ne shranjujemo. Razlika vseeno nekaj pove, natančna ura manj.',
+    clickToExplain: 'Ime otvoritve, tempa ali končnice je mogoče odpreti: tam piše, kaj pomeni.',
     endings: {
       checkmate: 'Mat',
       resigned: 'Predaja',
@@ -2179,6 +2296,7 @@ export const sl: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Prava poteza je bila {coup}. Odigraj jo za nadaljevanje.',
     showMe: 'Pokaži mi',
     finish: 'Končaj',
     carryOn: 'Nadaljuj',
@@ -2597,6 +2715,29 @@ export const sl: Traduction = {
     paceBlitz: 'Hitropotezni',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Kaj je spremenila zadnja nasprotnikova poteza?',
+      comment:
+        'Sproščeno polje, odprta linija, figura, ki zdaj napada nekaj novega. Poteza vedno nekaj naredi, tudi slaba.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Kaj je napadeno?',
+      comment:
+        'Preglej svoje figure: katere so napadene, katere branjene in s čim. Figura, dvakrat napadena in enkrat branjena, je izgubljena.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Kaj moja poteza pusti brez obrambe?',
+      comment:
+        'Figura, ki jo premakneš, ne brani več tistega, kar je branila, njeno novo polje pa je lahko napadeno. Pod 1200 ta napaka stane največ točk.',
+    },
+    's-il-joue-le': {
+      question: 'Ali zdrži proti najbolj neprijetni potezi?',
+      comment:
+        'Preveriti je treba eno samo potezo: najbolj napadalno. Šah, jemanje, grožnja z matom. Če zdrži proti njej, zdrži.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2616,6 +2757,7 @@ export const sl: Traduction = {
     learn: 'Uči se',
     levelTest: 'Preizkus ravni',
     tier: 'Tvoja stopnja',
+    principles: 'Načela in opomnik',
     career: 'Kariera',
     leaderboard: 'Lestvica',
     community: 'Skupnost',
@@ -2650,7 +2792,10 @@ export const sl: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait se ni mogel zagnati',
+    blurb: 'Težava je v sami aplikaciji. Nov poskus vse naloži znova.',
     retry: 'Poskusi znova',
+    reference: 'Številka dogodka:',
   },
 
   bits: {

@@ -31,6 +31,8 @@ export const ja: Traduction = {
     analysis: '解析',
     vision: '盤の見え方',
     glossary: '用語集',
+    glossaryIntro:
+      'やさしい言葉で説明した{n}語。ルール、駒の価値、対局の段階、そしてコーチがあなたの対局で見つけて名前を言えるパターン。うち{illustres}語は盤上で見られ、名前に点が付いています。各語の右のスピーカーが説明を読み上げます。',
     famRegles: 'ルール',
     famPieces: '駒と戦力',
     famPhases: '対局の段階',
@@ -58,6 +60,7 @@ export const ja: Traduction = {
     updatesAvailable: '{n} 件の更新があります',
     vsComputer: 'コンピューターと対局',
     vsFriend: '誰かと対局',
+    lichess: 'Lichess のプレーヤーと対局',
     localGame: 'この画面で二人で',
     correspondence: '通信対局',
     tournaments: 'トーナメント',
@@ -76,6 +79,7 @@ export const ja: Traduction = {
     arbiter: '審判メモ',
     vsComputerHint: '20段階、7つの個性',
     vsFriendHint: 'リンク1本、または1手に数日',
+    lichessHint: '本物の相手と、いつでも',
     localGameHint: '二人で、1台の端末で',
     clockHint: '実際の盤で指す対局用の時計',
     eloCalculatorHint: '大会で得られる点、失う点',
@@ -97,6 +101,7 @@ export const ja: Traduction = {
     puzzlesHint: 'あなたのレベルの戦術',
     puzzleRushHint: '制限時間内にできるだけ多く',
     puzzleDuel: 'パズル対決',
+    puzzleDuelHint: 'フレンドと3分間の勝負',
     dailyChallengeHint: '全員に同じ局面',
     analyseGameHint: '一手ごとに、理由つきで',
     studiesHint: '書き込んだ局面',
@@ -609,9 +614,41 @@ export const ja: Traduction = {
     level: '・レベル{n}',
   },
 
+  moveReport: {
+    analysingProgress: '分析 {n}/{total}',
+    centipawnsLost: '{n}センチポーンの損',
+    title: '手の質',
+    acplTitle: '1手あたりの平均損失（センチポーン）。ポーン1つが100です。',
+    hideDetail: '詳細を隠す',
+    showDetail: '1手ごとの詳細を表示',
+  },
+
   guided2: {
+    foundIt: '正解です。その手でした。',
+    startPosition: '初期局面。「次へ」を押して始めてください。',
+    otherSide: '反対側から盤を見る',
+    seeAnswer: '答えを見る',
+    endOfGame: '対局終了',
     skip: 'スキップ',
     next: '次へ',
+  },
+
+  next2: {
+    title: '次は何をする？',
+    andMistakes: ' 重大なミス {n}回。',
+    andOneMistake: ' 重大なミス {n}回。',
+    noSeriousMistake: ' 重大なミスはないものの、正確さに欠けます。',
+    phaseLine: '{phase}：{coups}手で精度 {taux}%、{suite}',
+    costliestPhase: '最も損をしたのはこの段階です。',
+    whereItRecurs: 'このパターンがまた現れる局面',
+    whatProgresses: '今のレベルで上達につながること',
+  },
+
+  guided: {
+    lostGround: 'ここで形勢が悪くなりました。もっと良い手を見つけましょう。',
+    tryFirst: '指すべきだった手を、盤上で直接指してください。',
+    trySecond: 'その手ではありません。相手の狙いと、守られていない駒を見てください。',
+    tryMore: 'まだ違います（{n}回目）。答えを見たければ、いつでも見られます。',
   },
 
   moves: {
@@ -626,6 +663,12 @@ export const ja: Traduction = {
     firstMove: '最初の手（Home）',
     previousArrow: '前の手（左矢印）',
     nextArrow: '次の手（右矢印）',
+  },
+
+  gate: {
+    stillFree:
+      '対局、学習、パズル、対局の分析は、何も作らずに自由に使えます。アカウントは無料です。ユーザー名とパスワードだけで、メールアドレスは任意です。',
+    lookAnyway: 'それでも見る',
   },
 
   appli: {
@@ -727,7 +770,10 @@ export const ja: Traduction = {
   },
 
   install: {
+    alreadyDone: '設定済みです。インストールしたアプリで見ています。',
     ios: 'iPhoneとiPad：共有ボタンから「ホーム画面に追加」。通知も使えるようになります。',
+    blurb:
+      'ホーム画面のアイコンから全画面で、アドレスバーなし。ストアからのダウンロードも不要です。同じサイトですから。',
     manual: 'ブラウザーのメニューで「インストール」か「ホーム画面に追加」を探してください。',
   },
 
@@ -1053,6 +1099,7 @@ export const ja: Traduction = {
     chaptersCount: '章：{n}',
     chapterHeading: '第 {n} 章',
     palierTitle: 'あなたの段階',
+    principesTitle: '原則とチェックリスト',
     ecouteTitle: 'カリキュラムを聴く',
     seanceTitle: '練習対局',
     chapters: '章',
@@ -1079,27 +1126,48 @@ export const ja: Traduction = {
 
   train: {
     title: 'トレーニング',
+    intro:
+      '同じ局面を、4通りに使います。正しい手を探す、すばやく見抜く、1日1問解く、または自分のレベルを測る。',
     puzzles: '戦術問題',
+    puzzlesBlurb:
+      '1つの局面、見つけるのは1手。難しさはあなたに合わせて変わり、間違えても問題は終わりません。',
+    puzzlesDetail: '600万の局面 · 12のテーマ · 個人レーティング',
     rush: 'パズルラッシュ',
+    rushBlurb: '時間切れまでにできるだけ多くの局面を。ここでは計算ではなく、見抜く力です。',
+    rushDetail: '3分、5分、またはサバイバル · 3回間違えると終了',
     daily: '今日の挑戦',
+    dailyBlurb: '1つだけの局面。同じレベルの人には全員同じです。次は午前0時に届きます。',
+    dailyDetail: '連続記録と今日のクエストに数えられます',
     dailyDone: '完了',
     levelTest: 'レベルテスト',
+    levelTestBlurb:
+      '答えに応じて難しくも易しくもなる12の局面。最後に推定レベルと取り組むべき内容が出ます。',
+    levelTestDetail: '6分 · Elo にもパズルのレーティングにも影響しません',
   },
 
   progress: {
     title: '上達する',
+    intro:
+      '学ぶためのレッスンとキャリア、練習用の局面、すぐ手に取れる資料。どこから始めるかは、あなたの段階が教えます。',
+    metaDesc: 'あなたの段階、レベルテスト、ガイド付きレッスン、キャリア、パズルを1か所に。',
     palier: 'あなたの段階',
     palierBlurb: 'あなたのレベルで最も点を失う点と、見落としているパターン。',
+    palierDetail: 'レーティングまたはレベルテストに基づく',
     levelTest: 'レベルテスト',
     levelTestBlurb: '答えに合わせて難しさが変わる局面。最後に段階と練習すべき点が分かります。',
+    levelTestDetail: 'Elo にもパズルのレーティングにも影響しません',
     lessons: 'ガイド付きレッスン',
     lessonsBlurb: '盤と、一手ずつ説明する声。すべて自由に使えます。',
+    lessonsDetail: 'ルールからオープニングのレパートリーまで、{n}レッスン',
     career: 'キャリア',
     careerBlurb: 'レッスン、問題、対決のある章を進みます。',
+    careerDetail: '進み具合を保存するにはアカウントが必要です',
     puzzles: '戦術問題',
     puzzlesBlurb: '1つの局面、見つける手は1つ。難しさはあなたに合わせます。',
+    puzzlesDetail: '間違えても問題は終わりません',
     daily: '今日の挑戦',
     dailyBlurb: '同じレベルの全員に同じ局面。次は午前0時に届きます。',
+    dailyDetail: '連続記録に数えられます',
     dailyDone: '完了',
   },
 
@@ -1145,6 +1213,8 @@ export const ja: Traduction = {
       '2つの数字が違うのは普通です。パズルは何かがあると教えてくれますが、対局は教えてくれません。相手選びには前者、練習選びには後者を使いましょう。',
     yourTier: 'あなたの段階',
     firstOpponentBefore: 'コンピューター戦の最初のおすすめ：',
+    firstOpponentAfter:
+      '{paliers}段階すべてをスライダーでどちら向きにも選べます。レーティングは対局でのみ変わります。',
     whatProgresses: 'いま上達に役立つこと',
     playAtThisLevel: 'このレベルで対局',
     retake: 'テストをやり直す',
@@ -1190,8 +1260,27 @@ export const ja: Traduction = {
   },
 
   principles: {
+    title: '原則とチェックリスト',
+    intro: '指す前の4つの質問と、{n}の指針。それぞれに当てはまらない場合も添えています。',
+    theMemo: 'チェックリスト',
+    beforeEveryMove: '毎回、指す前に。',
+    memoHint:
+      'この順番で10秒。最初の質問が最も大切で、最も忘れられがちです。初級者に一番多い失敗は、相手の手を見ずに自分の計画だけを進めることです。',
+    showInGame: '対局中にチェックリストを表示する',
+    showInGameHint:
+      'コンピューター戦で盤の下に出る、折りたためるパネル。習慣になったら消しましょう。すべての補助はそのためにあります。',
+    listTitle: '原則とその例外',
+    shownCount: '{n}件を表示',
     opening: 'オープニング',
+    endgame: 'エンドゲーム',
+    positional: 'ポジショナルプレー',
+    phase: '対局の段階',
     allPhases: 'すべて',
+    middlegameShort: 'ミドルゲーム',
+    practise: '実際に使ってみる',
+    practiseHint:
+      '読んだだけの原則は何も変えません。20回続けて使った原則はすべてを変えます。だからこそ、指導対局は始める前にテーマを告げます。',
+    readAloud: 'どの原則も読み上げできます。右のスピーカーから。',
   },
 
   elo: {
@@ -1226,10 +1315,29 @@ export const ja: Traduction = {
   },
 
   listen: {
+    stepHeader: 'ステップ {n} / {total}',
+    playing: '再生中',
+    paused: '一時停止中',
+    stepOf: 'ステップ {n} / {total}',
     title: 'カリキュラムを聴く',
+    intro:
+      '何も触らずに聴けるカリキュラム。コーチが話し、盤が動き、文が終わると次のステップに進みます。ほかのことをしながらの復習に。',
+    revisionBefore:
+      'ふだんは手を指すステップも、代わりに指されます。答えを探すのではなく、聴くのです。つまりこれは',
+    revisionStrong: '復習',
+    revisionMiddle: 'であって、学習ではありません。初めてなら、まずはこちら：',
+    revisionLink: 'ガイド付きレッスン',
+    revisionAfter: '（聴くのはそのあとで）。',
+    wholeCurriculum: 'カリキュラム全体',
+    wouldAskYou: 'レッスンなら、ここで「{consigne}」と求められます。手は代わりに指されます。',
+    previousStep: '前のステップ',
+    nextStep: '次のステップ',
     pause: '一時停止',
+    listen: '聴く',
     previousLesson: '前のレッスン',
     nextLesson: '次のレッスン',
+    doItForReal:
+      'このレッスンが気になりますか？実際にやってみましょう：{lecon}。身につくのは聴いたことではなく、指したことです。',
   },
 
   puzzles: {
@@ -1331,6 +1439,7 @@ export const ja: Traduction = {
 
   coach: {
     opening: 'オープニング',
+    endgame: 'エンドゲーム',
     stop: 'やめる',
   },
 
@@ -1559,7 +1668,12 @@ export const ja: Traduction = {
 
   errors: {
     somethingWrong: '問題が発生しました',
+    somethingWrongHint:
+      '画面を表示できませんでした。あなたのせいではなく、おそらく一時的なものです。もう一度試せばたいてい直ります。',
     notFound: 'このページは存在しません',
+    notFoundHint:
+      'アドレスが古いか、お探しの対局、プロフィール、研究が削除された可能性があります。',
+    incidentRef: '問題の参照番号：',
     backHome: 'ホームに戻る',
     playAGame: '対局する',
   },
@@ -1786,6 +1900,8 @@ export const ja: Traduction = {
     scoreAgainst: '（{heure}時ごろ）。',
     serverHour:
       'サーバーの時刻です。時間帯は保存していません。差には意味がありますが、時刻そのものは目安です。',
+    clickToExplain:
+      'オープニング、持ち時間、エンドゲームの名前は開くことができ、意味が分かります。',
     endings: {
       checkmate: 'チェックメイト',
       resigned: '投了',
@@ -2274,6 +2390,7 @@ export const ja: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: '正解は {coup}。続けるにはその手を指してください。',
     showMe: '見せて',
     finish: '終了',
     carryOn: '続ける',
@@ -2691,6 +2808,29 @@ export const ja: Traduction = {
     paceBlitz: 'ブリッツ',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: '相手の最後の手で何が変わった？',
+      comment:
+        '空いたマス、開いたライン、これまで狙っていなかったものを狙う駒。どんな手にも必ず意味があります。悪い手でさえも。',
+    },
+    'qu-est-ce-qu': {
+      question: '相手は何を攻めている？',
+      comment:
+        '自分の駒を見て回りましょう。どれが攻められ、どれが何に守られているか。2回攻められ1回しか守られていない駒は失われます。',
+    },
+    'qu-est-ce-que-mon': {
+      question: '自分の手で何が浮き駒になる？',
+      comment:
+        '動かす駒は、それまで守っていたものを守れなくなり、移動先のマスが攻められていることもあります。1200以下で最も点を失うミスです。',
+    },
+    's-il-joue-le': {
+      question: '一番嫌な手を指されても耐えられる？',
+      comment:
+        '調べるのは1手だけ、相手の最も攻撃的な手です。チェック、駒取り、メイトの脅し。それに耐えられれば大丈夫です。',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2710,6 +2850,7 @@ export const ja: Traduction = {
     learn: '学ぶ',
     levelTest: 'レベルテスト',
     tier: 'あなたの段階',
+    principles: '原則とチェックリスト',
     career: 'キャリア',
     leaderboard: 'ランキング',
     community: 'コミュニティ',
@@ -2744,7 +2885,10 @@ export const ja: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait を起動できませんでした',
+    blurb: 'アプリ自体に問題が起きました。もう一度試すと、すべて読み込み直します。',
     retry: 'もう一度',
+    reference: '問題の参照番号：',
   },
 
   bits: {

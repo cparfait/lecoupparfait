@@ -28,6 +28,8 @@ export const tr: Traduction = {
     analysis: 'Analiz',
     vision: 'Tahta görüşü',
     glossary: 'Sözlük',
+    glossaryIntro:
+      'Sade sözlerle açıklanan {n} terim: kurallar, materyal, oyunun evreleri ve koçun oyunlarında tanıyıp adlandırabildiği motifler. {illustres} tanesi tahtada gösterilir: adlarında bir nokta vardır. Her kelimenin sağındaki hoparlör açıklamayı sesli okur.',
     famRegles: 'Kurallar',
     famPieces: 'Taşlar ve materyal',
     famPhases: 'Oyunun evreleri',
@@ -55,6 +57,7 @@ export const tr: Traduction = {
     updatesAvailable: '{n} güncelleme var',
     vsComputer: 'Bilgisayara karşı',
     vsFriend: 'Birine karşı',
+    lichess: "Lichess'ten birine karşı",
     localGame: 'Bu ekranda iki kişi',
     correspondence: 'Yazışmalı oyunlarım',
     tournaments: 'Turnuvalar',
@@ -73,6 +76,7 @@ export const tr: Traduction = {
     arbiter: 'Hakemlik notları',
     vsComputerHint: '20 seviye, 7 karakter',
     vsFriendHint: 'bir bağlantı ya da hamle başına günler',
+    lichessHint: 'gerçek rakipler, günün her saati',
     localGameHint: 'iki kişi, tek cihaz',
     clockHint: 'gerçek tahtadaki oyunun için saat',
     eloCalculatorHint: 'bir turnuvanın sana kazandırdığı ya da kaybettirdiği',
@@ -94,6 +98,7 @@ export const tr: Traduction = {
     puzzlesHint: 'taktik, senin seviyende',
     puzzleRushHint: 'olabildiğince çok, süreye karşı',
     puzzleDuel: 'Bulmaca düellosu',
+    puzzleDuelHint: 'bir arkadaşa karşı, üç dakikada',
     dailyChallengeHint: 'herkes için aynı konum',
     analyseGameHint: 'hamle hamle, gerekçeleriyle',
     studiesHint: 'notlandırdığın konumlar',
@@ -602,9 +607,41 @@ export const tr: Traduction = {
     level: '· seviye {n}',
   },
 
+  moveReport: {
+    analysingProgress: 'analiz {n}/{total}',
+    centipawnsLost: '{n} santipiyon kayıp',
+    title: 'Hamle kalitesi',
+    acplTitle: 'Hamle başına ortalama kayıp, santipiyon olarak: bir piyon yüz eder.',
+    hideDetail: 'Ayrıntıyı gizle',
+    showDetail: 'Hamle hamle ayrıntıyı göster',
+  },
+
   guided2: {
+    foundIt: 'Bulundu: hamle buydu.',
+    startPosition: 'Başlangıç konumu. Başlamak için “Sonraki”ye bas.',
+    otherSide: 'Tahtayı diğer taraftan gör',
+    seeAnswer: 'Cevabı gör',
+    endOfGame: 'Oyunun sonu',
     skip: 'Atla',
     next: 'İleri',
+  },
+
+  next2: {
+    title: 'Şimdi ne olacak?',
+    andMistakes: ' ve {n} ciddi hata.',
+    andOneMistake: ' ve {n} ciddi hata.',
+    noSeriousMistake: ' ciddi hata yok ama isabet de yok.',
+    phaseLine: '{phase}: {coups} hamlede %{taux} isabet,{suite}',
+    costliestPhase: 'Sana en pahalıya mal olan evre bu.',
+    whereItRecurs: 'Bu motifin tekrarlandığı konumlar',
+    whatProgresses: 'Seviyende seni ilerleten şeyler',
+  },
+
+  guided: {
+    lostGround: 'Burada konumun kötüleşti. Sıra sende, daha iyisini bul.',
+    tryFirst: 'Oynaman gereken hamleyi doğrudan tahtada oyna.',
+    trySecond: 'Bu değil. Rakibin neyle tehdit ettiğine ve neyin korumasız olduğuna bak.',
+    tryMore: 'Hâlâ değil: {n} deneme. Görmek istersen cevap hazır.',
   },
 
   moves: {
@@ -619,6 +656,12 @@ export const tr: Traduction = {
     firstMove: 'İlk hamle (Home)',
     previousArrow: 'Önceki hamle (sol ok)',
     nextArrow: 'Sonraki hamle (sağ ok)',
+  },
+
+  gate: {
+    stillFree:
+      'Oynamak, öğrenmek, puzzle çözmek ve oyunlarını analiz etmek tamamen serbest, hiçbir şey açmadan. Hesap ücretsiz: bir kullanıcı adı, bir şifre; e-posta isteğe bağlı.',
+    lookAnyway: 'Yine de bak',
   },
 
   appli: {
@@ -717,7 +760,10 @@ export const tr: Traduction = {
   },
 
   install: {
+    alreadyDone: 'Zaten tamam: bunu yüklü uygulamadan okuyorsun.',
     ios: "iPhone ve iPad'de paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun. Bildirimleri de açar.",
+    blurb:
+      'Ana ekranında bir simge, tam ekran, adres çubuğu yok ve mağazadan indirilecek bir şey yok: aynı site.',
     manual: 'Tarayıcı menüsünde “Yükle” veya “Ana ekrana ekle” seçeneğini ara.',
   },
 
@@ -1044,6 +1090,7 @@ export const tr: Traduction = {
     chaptersCount: 'bölüm: {n}',
     chapterHeading: 'Bölüm {n}',
     palierTitle: 'Kademen',
+    principesTitle: 'İlkeler ve kontrol listesi',
     ecouteTitle: 'Programı dinle',
     seanceTitle: 'Antrenman oyunu',
     chapters: 'Bölümler',
@@ -1070,28 +1117,49 @@ export const tr: Traduction = {
 
   train: {
     title: 'Antrenman',
+    intro:
+      'Aynı konumlar, dört farklı kullanım: doğru hamleyi aramak, onu çabuk tanımak, günde bir tane çözmek ya da seviyeni ölçmek.',
     puzzles: 'Problemler',
+    puzzlesBlurb:
+      'Bir konum, bulunacak bir hamle. Zorluk sana göre ayarlanır ve hata alıştırmayı kapatmaz.',
+    puzzlesDetail: '6 milyon konum · 12 tema · kişisel puan',
     rush: 'Puzzle rush',
+    rushBlurb: 'Süre bitmeden olabildiğince çok konum. Artık hesaplanmaz, tanınır.',
+    rushDetail: '3 dakika, 5 dakika ya da hayatta kalma · üç hatada tur biter',
     daily: 'Günün meydan okuması',
+    dailyBlurb: 'Tek bir konum, senin seviyendeki herkes için aynı. Sıradaki gece yarısı gelir.',
+    dailyDetail: 'Seriye ve günün görevlerine sayılır',
     dailyDone: 'tamam',
     levelTest: 'Seviye testi',
+    levelTestBlurb:
+      'Cevaplarına göre zorlaşan ya da kolaylaşan on iki konum. Sonunda tahmini bir seviye ve çalışman gerekenler.',
+    levelTestDetail: "Altı dakika · ne Elo'na ne de puzzle puanına dokunur",
   },
 
   progress: {
     title: 'Geliş',
+    intro:
+      'Öğrenmek için dersler ve kariyer, çalışmak için konumlar, elinin altında başvuru kaynakları. Kademen nereden başlayacağını söyler.',
+    metaDesc: "Kademen, seviye testi, rehberli dersler, kariyer ve puzzle'lar tek yerde.",
     palier: 'Kademen',
     palierBlurb: 'Seviyende en çok puan kaybettiren şeyler ve kaçırdığın motifler.',
+    palierDetail: 'Puanına ya da seviye testine göre',
     levelTest: 'Seviye testi',
     levelTestBlurb:
       'Yanıtlarına göre zorlaşan ya da kolaylaşan konumlar. Sonunda bir kademe ve çalışılacaklar.',
+    levelTestDetail: "Ne Elo'na ne de puzzle puanına dokunur",
     lessons: 'Rehberli dersler',
     lessonsBlurb: 'Bir tahta, her hamleyi açıklayan bir ses ve kilitli hiçbir şey yok.',
+    lessonsDetail: '{n} ders: kurallardan açılış repertuarına',
     career: 'Kariyer',
     careerBlurb: 'Geçilecek bölümler: her birinde ders, bulmacalar ve bir düello.',
+    careerDetail: 'İlerlemeni saklamak için hesap gerekir',
     puzzles: 'Problemler',
     puzzlesBlurb: 'Bir konum, bulunacak bir hamle. Zorluk sana göre ayarlanır.',
+    puzzlesDetail: 'Hata alıştırmayı bitirmez',
     daily: 'Günün meydan okuması',
     dailyBlurb: 'Seviyendeki herkes için aynı konum. Sıradaki gece yarısı geliyor.',
+    dailyDetail: 'Serine sayılır',
     dailyDone: 'tamam',
   },
 
@@ -1137,6 +1205,8 @@ export const tr: Traduction = {
       'İki sayı farklıdır ve bu normaldir: bulmaca bulunacak bir şey olduğunu söyler, oyun asla söylemez. İlkini rakip, ikincisini alıştırma seçmek için kullan.',
     yourTier: 'Kademen',
     firstOpponentBefore: 'Bilgisayara karşı önerilen ilk rakip:',
+    firstOpponentAfter:
+      '{paliers} kademenin hepsine kaydırıcıyla iki yönde de ulaşılır; puanın ise yalnızca oynayarak değişir.',
     whatProgresses: 'Beni şimdi ne geliştirir',
     playAtThisLevel: 'Bu seviyede oyna',
     retake: 'Testi tekrarla',
@@ -1182,8 +1252,28 @@ export const tr: Traduction = {
   },
 
   principles: {
+    title: 'İlkeler ve kontrol listesi',
+    intro:
+      'Oynamadan önce sorulacak dört soru ve {n} temel ilke; her biri geçerli olmadığı durumla birlikte.',
+    theMemo: 'kontrol listesi',
+    beforeEveryMove: 'Her hamleden önce.',
+    memoHint:
+      'On saniye, bu sırayla. İlk soru en önemlisi ve en çok unutulanı: düşük seviyelerde en sık hata, karşı tarafın hamlesine bakmadan kendi planını oynamaktır.',
+    showInGame: 'Listeyi oyunlarım sırasında göster',
+    showInGameHint:
+      'Bilgisayara karşı, tahtanın altında kapanabilir bir panel. Alışkanlık oluşunca kapat: her yardımın amacı budur.',
+    listTitle: 'İlkeler ve istisnaları',
+    shownCount: '{n} tanesi gösteriliyor',
     opening: 'Açılış',
+    endgame: 'Oyun sonu',
+    positional: 'Konumsal oyun',
+    phase: 'Oyunun evresi',
     allPhases: 'Tümü',
+    middlegameShort: 'Oyun ortası',
+    practise: 'Uygulamaya geçirmek',
+    practiseHint:
+      'Okunan bir ilke hiçbir şeyi değiştirmez; art arda yirmi kez uygulanan bir ilke her şeyi değiştirir. Öğretici oyunlar tam da bu yüzden başlamadan önce bir tema duyurur.',
+    readAloud: 'Her ilke sesli okunabilir: sağdaki hoparlör.',
   },
 
   elo: {
@@ -1218,10 +1308,29 @@ export const tr: Traduction = {
   },
 
   listen: {
+    stepHeader: 'adım {n} / {total}',
+    playing: 'çalıyor',
+    paused: 'duraklatıldı',
+    stepOf: 'adım {n} / {total}',
     title: 'Programı dinle',
+    intro:
+      'Program sesli okunur, hiçbir şeye dokunman gerekmez: koç konuşur, tahta izler, cümle bitince sonraki adım gelir. Başka bir iş yaparken tekrar etmek için.',
+    revisionBefore:
+      'Normalde senden hamle isteyen adımlar senin yerine oynanır: çözümü aramak yerine dinlersin. Yani bu bir',
+    revisionStrong: 'tekrardır',
+    revisionMiddle: ', öğrenme değil. İlk seferde',
+    revisionLink: 'rehberli dersleri',
+    revisionAfter: 'yap, sonra onları dinle.',
+    wholeCurriculum: 'Programın tamamı',
+    wouldAskYou: 'Derste burada sana şu sorulurdu: {consigne}. Hamle senin yerine oynanıyor.',
+    previousStep: 'Önceki adım',
+    nextStep: 'Sonraki adım',
     pause: 'Duraklat',
+    listen: 'Dinle',
     previousLesson: 'Önceki ders',
     nextLesson: 'Sonraki ders',
+    doItForReal:
+      'Bu ders ilgini mi çekti? Gerçekten yap: {lecon}. Akılda kalan duyduğun değil, oynadığındır.',
   },
 
   puzzles: {
@@ -1324,6 +1433,7 @@ export const tr: Traduction = {
 
   coach: {
     opening: 'Açılış',
+    endgame: 'Oyun sonu',
     stop: 'Durdur',
   },
 
@@ -1555,7 +1665,11 @@ export const tr: Traduction = {
 
   errors: {
     somethingWrong: 'Bir şeyler ters gitti',
+    somethingWrongHint:
+      'Ekran gösterilemedi. Senin hatan değil ve büyük olasılıkla kalıcı değil: genellikle yeniden denemek yeter.',
     notFound: 'Bu sayfa yok',
+    notFoundHint: 'Adres eski olabilir ya da aradığın oyun, profil veya çalışma silinmiş olabilir.',
+    incidentRef: 'Olay numarası:',
     backHome: 'Ana sayfaya dön',
     playAGame: 'Bir oyun oyna',
   },
@@ -1784,6 +1898,8 @@ export const tr: Traduction = {
     scoreAgainst: '(saat {heure} civarı).',
     serverHour:
       'Sunucu saati, seninki değil: saat dilimleri kaydedilmez. Fark yine de anlamlı, tam saat daha az.',
+    clickToExplain:
+      'Bir açılışın, bir temponun ya da bir oyun sonunun adı açılabilir: ne anlama geldiğini orada bulursun.',
     endings: {
       checkmate: 'Şah mat',
       resigned: 'Terk',
@@ -2272,6 +2388,7 @@ export const tr: Traduction = {
   },
 
   lessonExtra: {
+    theMoveWas: 'Hamle {coup} idi. Devam etmek için onu oyna.',
     showMe: 'Bana göster',
     finish: 'Bitir',
     carryOn: 'Devam et',
@@ -2690,6 +2807,29 @@ export const tr: Traduction = {
     paceBlitz: 'Yıldırım',
   },
 
+  memo: {
+    'qu-est-ce-que': {
+      question: 'Rakibin son hamlesi neyi değiştirdi?',
+      comment:
+        'Boşalan bir kare, açılan bir hat, önceden saldırmadığına şimdi saldıran bir taş. Bir hamle her zaman bir şey yapar, kötüsü bile.',
+    },
+    'qu-est-ce-qu': {
+      question: 'Rakip neye saldırıyor?',
+      comment:
+        'Taşlarını gözden geçir: hangileri saldırı altında, hangileri korunuyor ve neyle. İki kez saldırılan ve bir kez korunan taş kaybedilir.',
+    },
+    'qu-est-ce-que-mon': {
+      question: 'Hamlem neyi korumasız bırakıyor?',
+      comment:
+        "Oynadığın taş artık önceden koruduğunu korumaz ve yeni karesi saldırı altında olabilir. 1200'ün altında en çok puan kaybettiren hata budur.",
+    },
+    's-il-joue-le': {
+      question: 'En can sıkıcı hamleye dayanır mı?',
+      comment:
+        'İncelenecek tek hamle: eldeki en saldırgan olanı. Bir şah, bir alış, bir mat tehdidi. Ona dayanıyorsa dayanır.',
+    },
+  },
+
   lecons: {
     pieges: {
       'piege-arche-de-noe': {
@@ -2709,6 +2849,7 @@ export const tr: Traduction = {
     learn: 'Öğren',
     levelTest: 'Seviye testi',
     tier: 'Kademen',
+    principles: 'İlkeler ve kontrol listesi',
     career: 'Kariyer',
     leaderboard: 'Sıralama',
     community: 'Topluluk',
@@ -2743,7 +2884,10 @@ export const tr: Traduction = {
   },
 
   crash: {
+    title: 'Le Coup Parfait başlatılamadı',
+    blurb: 'Sorun uygulamanın kendisinde çıktı. Yeniden denemek her şeyi baştan yükler.',
     retry: 'Tekrar dene',
+    reference: 'Olay numarası:',
   },
 
   bits: {
