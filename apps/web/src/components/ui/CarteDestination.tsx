@@ -19,10 +19,13 @@
  *     ce qui en tient sur deux, et les huit portes de « Jouer » ne rentraient
  *     plus dans un écran. Sur téléphone, une rangée — icône, texte, flèche ;
  *   - compacte : toujours une rangée. Pour les listes longues et « Plus ».
+ *
+ * Sur téléphone, les cartes d'une même grille se fondent en une seule liste :
+ * voir `.grille-cartes` dans `globals.css`.
  */
 
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { MouseEventHandler, ReactNode } from 'react'
 import clsx from 'clsx'
@@ -86,8 +89,8 @@ export function CarteDestination({
     >
       <span
         className={clsx(
-          'relative grid h-12 w-12 shrink-0 place-items-center rounded-[14px] transition-transform duration-300 group-hover:scale-105',
-          !compacte && 'md:h-14 md:w-14 md:rounded-[16px]',
+          'relative grid h-10 w-10 shrink-0 place-items-center rounded-[12px] transition-transform duration-300 group-hover:scale-105',
+          compacte ? 'md:h-12 md:w-12 md:rounded-[14px]' : 'md:h-14 md:w-14 md:rounded-[16px]',
         )}
         style={pastille}
         aria-hidden
@@ -116,7 +119,7 @@ export function CarteDestination({
         {phrase && (
           <span
             className={clsx(
-              'mt-0.5 line-clamp-2 block text-[14px] leading-snug text-muted',
+              'mt-0.5 line-clamp-2 block text-[13px] leading-snug text-muted md:text-[14px]',
               !compacte && 'md:mt-1.5 md:line-clamp-none md:leading-relaxed',
             )}
           >
@@ -134,6 +137,9 @@ export function CarteDestination({
           l'œil cherche où appuyer. */}
       <span
         className={clsx(
+          /* Au téléphone, un chevron nu : dans une liste, un disque par ligne
+             fait une colonne de boutons à côté de la vraie cible. */
+          'max-md:hidden',
           'absolute right-4 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full',
           'bg-surface-strong text-muted ring-1 ring-line transition-all duration-300',
           'group-hover:translate-x-0.5 group-hover:bg-accent group-hover:text-[var(--accent-contrast)] group-hover:ring-transparent group-hover:shadow-[0_6px_18px_-6px_var(--accent)]',
@@ -145,6 +151,11 @@ export function CarteDestination({
       >
         <ArrowRight size={16} strokeWidth={2.2} />
       </span>
+      <ChevronRight
+        size={18}
+        className="absolute end-3 top-1/2 -translate-y-1/2 text-faint rtl:-scale-x-100 md:hidden"
+        aria-hidden
+      />
     </Link>
   )
 }

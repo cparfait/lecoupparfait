@@ -309,9 +309,16 @@ export function TitreDePage({
   const parent = retour && retour.href !== rubrique?.sommaire ? retour : undefined
 
   return (
-    <header className="mb-6">
+    <header className="mb-5 md:mb-6">
       {rubrique && Icone && (
-        <div className="mb-2 flex flex-wrap items-center gap-x-2 text-[13px] font-semibold text-muted print:hidden">
+        <div
+          className={clsx(
+            'mb-2 flex flex-wrap items-center gap-x-2 text-[13px] font-semibold text-muted print:hidden',
+            // Seule au-dessus du titre, la pastille prenait une ligne pour
+            // répéter l'onglet allumé en bas de l'écran.
+            surLeSommaire && 'max-lg:hidden',
+          )}
+        >
           <span
             className="grid h-6 w-6 shrink-0 place-items-center rounded-[7px]"
             style={{
