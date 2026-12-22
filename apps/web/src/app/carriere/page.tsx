@@ -48,6 +48,7 @@ import { recommencerCarriere, useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { detailDEtape, libelleDeSuite, titreDEtape } from '@/lib/carriere/textes.ts'
 import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 export default function CarrierePage() {
@@ -278,14 +279,14 @@ function Bandeau({
           className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
         >
           <Star size={13} className="text-[var(--q-inaccuracy)]" aria-hidden />
-          {etoiles} / {CHAPITRES.length * 3}
+          {deGaucheADroite(`${etoiles} / ${CHAPITRES.length * 3}`)}
         </span>
         <span
           title={t('career.badgesTitle')}
           className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
         >
           <Medal size={13} className="text-[var(--accent-text)]" aria-hidden />
-          {progression.badges.length} / {HAUTS_FAITS.length}
+          {deGaucheADroite(`${progression.badges.length} / ${HAUTS_FAITS.length}`)}
         </span>
         <button
           type="button"
@@ -581,7 +582,7 @@ function CarteCourante({
               </span>
               {etape.total > 1 && (
                 <span className="shrink-0 text-[12px] tabular-nums text-faint">
-                  {etape.fait} / {etape.total}
+                  {deGaucheADroite(`${etape.fait} / ${etape.total}`)}
                 </span>
               )}
             </li>

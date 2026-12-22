@@ -180,7 +180,15 @@ export function GameScreen({
 
   // L'annonce de la partie classée, à l'ouverture de l'écran : voir
   // `useAnnonceClassee`.
-  const annonceManquee = useAnnonceClassee({ classee, level, playerColor, timeControl })
+  const { suivi: suiviClasse, perdre: perdreLeClassement } = useAnnonceClassee({
+    classee,
+    level,
+    playerColor,
+    timeControl,
+    human,
+  })
+  /** Le serveur tient encore la partie, ou s'apprête à la tenir. */
+  const compteAuClassement = suiviClasse.etat === 'tenue' || suiviClasse.etat === 'attente'
 
   const [outcome, setOutcome] = useState<{
     status: GameStatus
@@ -464,6 +472,10 @@ export function GameScreen({
   const playRef = useRef(play)
   playRef.current = play
 
+  /** Les coups du moment, pour la demande au serveur. */
+  const sansRef = useRef<string[]>([])
+  sansRef.current = state.moves.map((coup) => coup.san)
+
   const botPlayer = useBotPlayer({
     fen: state.currentFen,
     botColor,
@@ -474,12 +486,23 @@ export function GameScreen({
     turn: state.turn,
     human,
     ply: state.moves.length,
+    // Classée : c'est le serveur qui joue l'adversaire. Plus après une reprise,
+    // qui se joue pour voir et que le serveur a déjà close.
+    distant:
+      suiviClasse.etat === 'tenue' && !prolongation
+        ? {
+            partie: suiviClasse.partie,
+            moves: () => sansRef.current,
+            onPerdu: perdreLeClassement,
+          }
+        : null,
     // En pause de lecture — ou tant que le coach a la parole — l'ordinateur
     // patiente : on veut pouvoir lire *et* entendre le commentaire avant que la
     // position ne change.
     active:
       !state.isGameOver &&
       outcome === null &&
+      suiviClasse.etat !== 'attente' &&
       !commentaryPaused &&
       !coachBusy &&
       !awaitingReview &&
@@ -840,7 +863,8 @@ export function GameScreen({
     state,
     duel,
     tournoi,
-    classee,
+    classee: compteAuClassement,
+    partieClassee: suiviClasse.etat === 'tenue' ? suiviClasse.partie : undefined,
     aideUtilisee,
     aideRef,
     playerColor,
@@ -1548,7 +1572,7 @@ export function GameScreen({
               {/* Plus d'indicateur de trait ici : le bandeau du joueur dit
                   déjà « À toi de jouer », juste au-dessus. Deux fois la même
                   phrase à trois centimètres d'écart, c'est une de trop. */}
-              <span className="mr-auto">{classee && pastilleClassee}</span>
+              <span className="mr-auto">{compteAuClassement && pastilleClassee}</span>
 
               {navigation}
 
@@ -1579,7 +1603,7 @@ export function GameScreen({
               finie. */}
           <div className="mt-2 sm:hidden">
             <div className="flex items-center gap-2 px-1">
-              {classee && (
+              {compteAuClassement && (
                 <Chip tone="accent">
                   <Trophy size={11} aria-hidden />
                   {t('friendGame.rated')}
@@ -1794,7 +1818,7 @@ export function GameScreen({
               {grandEcran && (
                 <div className="flex items-center gap-2 border-b border-line/60 px-3 py-2">
                   <span className="text-[12px] font-semibold text-faint">{t('game.moves')}</span>
-                  {classee && pastilleClassee}
+                  {compteAuClassement && pastilleClassee}
                   <div ref={setEmplacementBascule} className="ml-auto" />
                 </div>
               )}
@@ -1889,9 +1913,11 @@ export function GameScreen({
                   : t('computer.usedTakeback')
                 : refusClassement
                   ? motifDeRefus(t, refusClassement)
-                  : annonceManquee && classee
-                    ? t('computer.ratedAnnounceFailed')
-                    : null
+                  : suiviClasse.etat === 'perdue'
+                    ? t('computer.ratedServerLost')
+                    : suiviClasse.etat === 'manquee'
+                      ? t('computer.ratedAnnounceFailed')
+                      : null
           }
           seance={
             seance && releveDeSeance

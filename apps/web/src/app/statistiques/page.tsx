@@ -15,11 +15,10 @@ import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import { BarChart3, HelpCircle, TrendingDown } from 'lucide-react'
 import clsx from 'clsx'
-import { SPEED_LABELS } from '@coupparfait/core'
+import { SPEED_LABELS, type SpeedCategory } from '@coupparfait/core'
 import { Button, Card, EmptyState, Spinner, TitreDePage } from '@/components/ui/index.tsx'
 import { BoiteExplication, type DemandeExplication } from '@/components/stats/BoiteExplication.tsx'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
-import { usePreferences } from '@/lib/store/preferences.ts'
+import { useT } from '@/lib/i18n/index.tsx'
 
 interface Stats {
   days: number
@@ -118,8 +117,10 @@ function MotExplique({
 
 export default function StatsPage() {
   const t = useT()
-  /* Les noms de cadence viennent du cœur : voir `localeDuContenu`. */
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
+  /* Le nom d'une cadence vient du dictionnaire : le cœur ne l'écrit qu'en
+     français et en anglais. Une catégorie inconnue s'affiche telle quelle. */
+  const nomDeCadence = (cadence: string) =>
+    cadence in SPEED_LABELS ? t(`common.${cadence as SpeedCategory}`) : cadence
 
   /* Le libellé d'une fin de partie, ou son identifiant brut si le dictionnaire
      ne la connaît pas — ce qui reste lisible et signale l'oubli. */
@@ -345,9 +346,7 @@ export default function StatsPage() {
             {stats.speeds.map((entry) => (
               <div key={entry.speed} className="flex items-center gap-2">
                 <MotExplique
-                  aide={
-                    SPEED_LABELS[entry.speed as keyof typeof SPEED_LABELS]?.[contenu] ?? entry.speed
-                  }
+                  aide={nomDeCadence(entry.speed)}
                   onClick={() =>
                     setExplication({
                       type: 'cadence',
@@ -358,7 +357,7 @@ export default function StatsPage() {
                   }
                   className="w-24 shrink-0 text-[14px]"
                 >
-                  {SPEED_LABELS[entry.speed as keyof typeof SPEED_LABELS]?.[contenu] ?? entry.speed}
+                  {nomDeCadence(entry.speed)}
                 </MotExplique>
                 <span className="min-w-0 flex-1">
                   <Bar rate={entry.rate} />

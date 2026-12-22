@@ -52,6 +52,7 @@ import { iosSansInstallation, useNotifications } from '@/lib/notifications.ts'
 import { useInstallation } from '@/lib/pwa.ts'
 import { THEME_LIST, usePreferences } from '@/lib/store/preferences.ts'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 /**
  * Les mêmes clés que le bandeau de mise en route.
@@ -178,7 +179,7 @@ export function BienvenueCompte({
             <p className="text-[14px] text-muted">{t('auth.welcomeHint')}</p>
           </div>
           <span className="shrink-0 pt-1 text-[12px] tabular-nums text-faint">
-            {index + 1} / {etapes.length}
+            {deGaucheADroite(`${index + 1} / ${etapes.length}`)}
           </span>
         </div>
 
@@ -194,7 +195,7 @@ export function BienvenueCompte({
             <Button
               variant="ghost"
               size="sm"
-              icon={<ArrowLeft size={14} />}
+              icon={<ArrowLeft size={14} className="rtl:-scale-x-100" />}
               onClick={() => setIndex((valeur) => Math.max(0, valeur - 1))}
             >
               {t('common.back')}
@@ -204,7 +205,7 @@ export function BienvenueCompte({
             variant="primary"
             size="lg"
             className="ml-auto"
-            icon={<ArrowRight size={16} />}
+            icon={<ArrowRight size={16} className="rtl:-scale-x-100" />}
             onClick={suivant}
           >
             {index + 1 >= etapes.length ? t('nav.play') : t('common.next')}
