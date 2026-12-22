@@ -931,7 +931,8 @@ export const fr = {
     ratedNeedsNetwork: 'Il faut du réseau pour une partie classée.',
     engineTakesOver: 'Pas de réseau : l’ordinateur continue avec le moteur de ton appareil.',
     settingTitle: 'Sans réseau',
-    settingBlurb: 'Les leçons et les parties contre l’ordinateur, même dans le train.',
+    settingBlurb:
+      'Les leçons, tes ouvertures et les parties contre l’ordinateur, même dans le train.',
     ready: 'Prêt',
     downloading: 'Téléchargement… {n} %',
     failed: 'Le téléchargement s’est arrêté. Réessaie.',

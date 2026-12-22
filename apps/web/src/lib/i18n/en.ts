@@ -903,7 +903,7 @@ export const en: Dictionary = {
     ratedNeedsNetwork: 'Rated games need a connection.',
     engineTakesOver: 'No connection: the computer carries on with your device’s own engine.',
     settingTitle: 'Offline',
-    settingBlurb: 'Lessons and games against the computer, even on the train.',
+    settingBlurb: 'Lessons, your openings and games against the computer, even on the train.',
     ready: 'Ready',
     downloading: 'Downloading… {n}%',
     failed: 'The download stopped. Try again.',

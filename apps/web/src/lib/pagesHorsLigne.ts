@@ -1,9 +1,10 @@
 /**
  * Les pages qui s'ouvrent sans réseau.
  *
- * Les cinq onglets de la barre du bas, les leçons, et les parties qui se
- * jouent sur l'appareil. Le reste a besoin du serveur — puzzles, amis,
- * classement — et mène, sans réseau, à la page `/hors-ligne`.
+ * Les cinq onglets de la barre du bas, les leçons, les ouvertures à rejouer et
+ * les parties qui se jouent sur l'appareil. Le reste a besoin du serveur —
+ * puzzles, duels, amis, Lichess, classement — et mène, sans réseau, à la page
+ * `/hors-ligne`.
  *
  * Sans `'use client'` : `scripts/build-hors-ligne.mjs` lit aussi cette liste.
  */
@@ -22,6 +23,7 @@ export const PAGES_HORS_LIGNE: readonly string[] = [
   '/analyse',
   '/plus',
   '/preferences',
+  '/ouvertures/entrainement',
   PAGE_DE_REPLI,
   ...ALL_LESSONS.map((lecon) => `/apprendre/${lecon.id}`),
 ]

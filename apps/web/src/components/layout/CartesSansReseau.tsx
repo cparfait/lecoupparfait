@@ -1,8 +1,8 @@
 'use client'
 
-/** Ce qui marche tout de suite quand le réseau manque : trois portes, sans phrase. */
+/** Ce qui marche tout de suite quand le réseau manque : quatre portes, sans phrase. */
 
-import { GraduationCap, Swords, Users } from 'lucide-react'
+import { GraduationCap, Repeat, Swords, Users } from 'lucide-react'
 import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 
@@ -30,6 +30,13 @@ export function CartesSansReseau() {
         icon={Users}
         teinte="var(--rub-jouer)"
         titre={t('nav.localGame')}
+      />
+      <CarteDestination
+        compacte
+        href="/ouvertures/entrainement"
+        icon={Repeat}
+        teinte="var(--rub-entrainer)"
+        titre={t('mesOuvertures.nav')}
       />
     </nav>
   )

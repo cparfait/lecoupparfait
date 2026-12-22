@@ -127,12 +127,12 @@ endroit. Par défaut, c'est éteint.
 
 Autant le dire ici plutôt que de le laisser découvrir.
 
-- **Tout ne marche pas sans réseau.** Les leçons, les parties contre
-  l'ordinateur, les parties à deux sur le même écran et l'analyse, oui :
+- **Tout ne marche pas sans réseau.** Les leçons, les ouvertures à
+  rejouer, les parties contre l'ordinateur, les parties à deux sur le même écran et l'analyse, oui :
   l'appareil en garde une copie d'environ 4 Mo, téléchargée toute seule en Wi-Fi
   et mise à jour à chaque version du site (**Préférences → Notifications → Sans
-  réseau** dit si elle est prête). Les puzzles, les parties en ligne et le
-  classement ont besoin du serveur. Une partie jouée sans réseau rejoint
+  réseau** dit si elle est prête). Les puzzles, les duels, Lichess, les
+  parties en ligne et le classement ont besoin du serveur. Une partie jouée sans réseau rejoint
   l'historique au retour, mais n'est jamais classée. La mécanique est décrite
   dans `apps/web/src/lib/horsLigne.ts` et `apps/web/public/sw.js`.
 - **Ça ne tient pas la charge à plusieurs instances.** Une seule instance du
