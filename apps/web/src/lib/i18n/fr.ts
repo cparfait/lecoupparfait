@@ -114,6 +114,8 @@ export const fr = {
     editorHint: 'composer une position',
     levelTest: 'Test de niveau',
     levelTestHint: 'six minutes pour savoir où tu en es',
+    firstWin: 'Première victoire',
+    firstWinHint: 'les pièces et le mat, en jouant',
 
     // La rubrique qui réunit « Apprendre » et « S’entraîner ».
     progress: 'Progresser',
@@ -169,12 +171,52 @@ export const fr = {
     startTitle: 'Par où commencer ?',
     discoverTitle: 'Je découvre les échecs',
     discoverHint: 'Première leçon · {lecon} · {minutes} min',
+    discoverWin: 'Gagne ta première partie',
+    resumeTitle: 'Reprendre où j’en étais',
+    resumeHint: '{etape} · {n} / {total}',
     knowTitle: 'Je sais déjà jouer',
     knowHint: 'Test de niveau · {n} positions',
     playTitle: 'Je veux juste jouer',
     playHint: 'Contre l’ordinateur · {n} niveaux · sans compte',
     catalogTitle: 'De quoi progresser pendant des années',
     dailyNeedsAccount: 'Demande un compte gratuit — il tient ta série de jours',
+  },
+
+  /** « Ta première victoire » : une ligne par écran, lue aussi à voix haute. */
+  debut: {
+    accueilTitre: 'Gagne ta première partie.',
+    accueilPhrase: 'Jamais joué ? Parfait. On commence ensemble.',
+    commencer: 'C’est parti',
+    saitDeja: 'Je sais déjà jouer',
+    chemin: 'Étape {n} sur {total}',
+    etoiles: 'Étoiles à attraper : {cases}',
+    montre: 'Montre-moi',
+    bravo: 'Bravo !',
+    pat: 'Son roi serait coincé sans être attaqué : match nul. Essaie autre chose.',
+    tourPerdue: 'Attention, son roi prendrait ta tour. Essaie autre chose.',
+    pasMat: 'Pas encore : il peut s’échapper. Essaie autre chose.',
+    finTitre: 'Échec et mat !',
+    finPhrase: 'Ta première victoire.',
+    vraiePartie: 'Jouer une partie entière',
+    lecons: 'Voir les leçons',
+    recommencer: 'Recommencer',
+    tour: { titre: 'La tour', phrase: 'Elle va tout droit. Attrape les étoiles !' },
+    fou: { titre: 'Le fou', phrase: 'Il file en diagonale.' },
+    dame: { titre: 'La dame', phrase: 'Tout droit ou en diagonale : la plus forte.' },
+    cavalier: { titre: 'Le cavalier', phrase: 'Il saute : deux cases, puis une sur le côté.' },
+    roi: { titre: 'Le roi', phrase: 'Une seule case à la fois. Il faut le protéger.' },
+    pion: {
+      titre: 'Le pion',
+      phrase: 'Il avance tout droit et prend en biais. Au bout, il devient dame !',
+    },
+    mat: {
+      titre: 'Échec et mat',
+      phrase: 'Une tour barre la route au roi. Attaque avec l’autre !',
+    },
+    victoire: {
+      titre: 'À toi de jouer',
+      phrase: 'Il n’a plus que son roi. Repousse-le au bord, une tour après l’autre.',
+    },
   },
 
   opponent: {
@@ -7408,6 +7450,9 @@ export const fr = {
     listenDesc:
       'Les leçons lues à voix haute, sans rien à toucher : le coach parle, l’échiquier suit. Pour réviser en faisant autre chose.',
     learn: 'Apprendre',
+    debut: 'Ta première victoire',
+    debutDesc:
+      'Jamais joué aux échecs ? Les pièces, le mat et une première partie gagnée, en quelques minutes.',
     learnDesc: 'Les leçons guidées, de la règle du jeu aux finales.',
     levelTest: 'Test de niveau',
     levelTestDesc:

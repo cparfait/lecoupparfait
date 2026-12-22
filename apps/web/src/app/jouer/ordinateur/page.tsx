@@ -12,7 +12,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
 import type { Color } from 'chess.js'
-import { BOT_PERSONALITIES, maiaCouvre, botLevel, normalizeTimeControlId } from '@coupparfait/core'
+import {
+  BOT_LEVELS,
+  BOT_PERSONALITIES,
+  maiaCouvre,
+  botLevel,
+  normalizeTimeControlId,
+} from '@coupparfait/core'
 import { seanceDeLUrl } from '@/lib/game/seance.ts'
 import { lireNiveauEstime, niveauBotPour } from '@/lib/apprendre/palier.ts'
 import { toast } from '@/components/ui/Toast.tsx'
@@ -146,11 +152,17 @@ export default function PlayComputerPage() {
    * 2 250 Elo qui joue comme Mirage.
    */
   const [persoDemande, setPersoDemande] = useState<BotPersonalityId | null>(null)
+  /** `?niveau=1` : l'échelon exact, pour qui sort du parcours des débutants. */
+  const [niveauDemande, setNiveauDemande] = useState<number | null>(null)
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
     if (params.get('tournoi') === '1') return
     const perso = params.get('perso')
     if (perso && perso in BOT_PERSONALITIES) setPersoDemande(perso as BotPersonalityId)
+    const niveau = Number(params.get('niveau'))
+    if (Number.isInteger(niveau) && niveau >= 1 && niveau <= BOT_LEVELS.length) {
+      setNiveauDemande(niveau)
+    }
   }, [])
   const tournoiLance = useRef(false)
   useEffect(() => {
@@ -388,6 +400,7 @@ export default function PlayComputerPage() {
         onReprendre={reprendre}
         suggererNiveau={!niveauArbitre.current}
         personnaliteVoulue={persoDemande}
+        niveauVoulu={niveauDemande}
       />
     )
   }

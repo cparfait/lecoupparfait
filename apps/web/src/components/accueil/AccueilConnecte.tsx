@@ -40,7 +40,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import Link from 'next/link'
-import { ChevronRight, Flame, Gauge, Map, Radar, Sun, Zap } from 'lucide-react'
+import { ChevronRight, Flame, Gauge, Map, Radar, Star, Sun, Zap } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { rangPour, type Progression } from '@coupparfait/core'
 import { Board2D } from '@/components/board/Board2D.tsx'
@@ -51,6 +51,7 @@ import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { chargerPartieEnCours, type PartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { QUETES_HORS_DEFI, XP_TOTAL, quetePar } from '@/lib/daily/quetes.ts'
+import { lireDebut } from '@/lib/debut/progression.ts'
 import { lireLeCoach } from '@/lib/coach/coach.ts'
 import { jourLocal, queteFaite } from '@/lib/daily/quotidien.ts'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
@@ -234,6 +235,16 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
       icone: Gauge,
       teinte: 'var(--rub-analyser)',
       onClick: () => analyser(derniere),
+    })
+  } else if (derniere === null && !lireDebut().fini) {
+    // Aucune partie jouée : il n'a rien à analyser, mais peut-être tout à
+    // découvrir. Lu ici sans risque, `derniere` n'est connue qu'au navigateur.
+    liens.push({
+      cle: 'debuter',
+      libelle: t('meta.debut'),
+      icone: Star,
+      teinte: 'var(--rub-apprendre)',
+      href: '/debuter',
     })
   } else if (derniere === null) {
     liens.push({

@@ -146,6 +146,12 @@
   --rub-communaute: #ef5da8;
   --rub-outils: #f2c14e;
 
+  /* Les étoiles du parcours des débutants : de l'or, sur cases claires et
+     sombres, d'où un cœur et un bord. */
+  --etoile: #ffc93c;
+  --etoile-coeur: #fff0b3;
+  --etoile-bord: #a85f00;
+
   /* Halo lumineux caractéristique du thème */
   /* Un liseré net plutôt qu'un halo.
 
@@ -2154,6 +2160,37 @@ select option:hover {
   animation: carriere-confetti var(--duree) cubic-bezier(0.3, 0.4, 0.6, 1) var(--retard) forwards;
 }
 
+/* Les étoiles à attraper respirent, décalées par `--retard`. */
+@keyframes debut-etoile {
+  0%,
+  100% {
+    transform: scale(0.92) rotate(-5deg);
+  }
+  50% {
+    transform: scale(1.08) rotate(5deg);
+  }
+}
+
+.animate-debut-etoile {
+  animation: debut-etoile 2.2s ease-in-out var(--retard, 0s) infinite;
+}
+
+/* Attrapée, l'étoile gonfle et s'efface. */
+@keyframes debut-prise {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(2.4) rotate(70deg);
+    opacity: 0;
+  }
+}
+
+.animate-debut-prise {
+  animation: debut-prise 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+
 /* Le bandeau de récompense entre en glissant et en grossissant légèrement. */
 @keyframes carriere-tampon {
   0% {
@@ -2190,8 +2227,12 @@ select option:hover {
   .animate-carriere-halo,
   .animate-carriere-etoile,
   .animate-carriere-onde,
-  .animate-carriere-tampon {
+  .animate-carriere-tampon,
+  .animate-debut-etoile {
     animation: none;
+  }
+  .animate-debut-prise {
+    display: none;
   }
   .animate-carriere-trace {
     stroke-dashoffset: 0;

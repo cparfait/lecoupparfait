@@ -15,6 +15,7 @@
  * qu'un visiteur doit voir : la marque, et par où entrer.
  */
 
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, GraduationCap, Swords, Target } from 'lucide-react'
 import { BOT_LEVELS, PAS_DU_TEST } from '@coupparfait/core'
@@ -23,6 +24,8 @@ import { DefiDuJour } from '@/components/daily/DefiDuJour.tsx'
 import { Skeleton } from '@/components/ui/index.tsx'
 import { AccueilConnecte } from '@/components/accueil/AccueilConnecte.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
+import { ETAPES } from '@/lib/debut/parcours.ts'
+import { lireDebut, type Debut } from '@/lib/debut/progression.ts'
 import { basicsChapter } from '@/lib/lessons/basics.ts'
 import { renderEmphasis, useI18n } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
@@ -34,7 +37,7 @@ const PORTES = [
   { href: '/jouer/ordinateur', labelKey: 'rest.doorComputer' },
 ] as const satisfies ReadonlyArray<{ href: string; labelKey: TranslationKey }>
 
-/** La première leçon du programme : celle qu'on propose à qui n'a jamais joué. */
+/** La première leçon du programme : la suite, une fois la première partie gagnée. */
 const PREMIERE_LECON = basicsChapter.lessons[0]!
 
 /**
@@ -97,8 +100,9 @@ function SqueletteAccueil() {
  * quelle — « Par où commencer ? » — et l'on y répond par ce que le visiteur
  * sait de lui-même :
  *
- *  - il découvre : la première leçon, et c'est le seul bouton plein de
- *    l'écran, parce que c'est le seul chemin qui ne demande rien ;
+ *  - il découvre : sa première victoire (`/debuter`), et c'est le seul bouton
+ *    plein de l'écran, parce que c'est le seul chemin qui ne demande rien. Le
+ *    bouton le reprend où il s'était arrêté, puis mène à la première leçon ;
  *  - il sait déjà jouer : le test de niveau, qui le placera sur l'échelle ;
  *  - il veut juste jouer : l'ordinateur, sans compte.
  *
@@ -115,6 +119,11 @@ function SqueletteAccueil() {
  */
 function PremierEcran() {
   const { t } = useI18n()
+
+  // Lu après le montage : le stockage n'existe pas au rendu du serveur.
+  const [debut, setDebut] = useState<Debut>({ etape: 0, fini: false })
+  useEffect(() => setDebut(lireDebut()), [])
+  const enCours = debut.etape > 0 ? ETAPES[debut.etape] : undefined
 
   return (
     <section className="relative overflow-hidden">
@@ -159,7 +168,7 @@ function PremierEcran() {
 
             <div className="mt-3 flex flex-col gap-2.5">
               <Link
-                href={`/apprendre/${PREMIERE_LECON.id}`}
+                href={debut.fini && !enCours ? `/apprendre/${PREMIERE_LECON.id}` : '/debuter'}
                 className="bouton-lumineux flex min-h-[76px] items-center gap-3.5 rounded-[var(--radius)] px-4 py-3.5"
               >
                 <span
@@ -169,12 +178,22 @@ function PremierEcran() {
                   <GraduationCap size={22} />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-[16px] font-semibold">{t('home.discoverTitle')}</span>
+                  <span className="block text-[16px] font-semibold">
+                    {t(enCours ? 'home.resumeTitle' : 'home.discoverTitle')}
+                  </span>
                   <span className="block text-[13px] opacity-90">
-                    {t('home.discoverHint', {
-                      lecon: t(PREMIERE_LECON.title),
-                      minutes: PREMIERE_LECON.minutes,
-                    })}
+                    {enCours
+                      ? t('home.resumeHint', {
+                          etape: t(enCours.titre),
+                          n: debut.etape + 1,
+                          total: ETAPES.length,
+                        })
+                      : debut.fini
+                        ? t('home.discoverHint', {
+                            lecon: t(PREMIERE_LECON.title),
+                            minutes: PREMIERE_LECON.minutes,
+                          })
+                        : t('home.discoverWin')}
                   </span>
                 </span>
                 <ArrowRight size={20} className="shrink-0 rtl:-scale-x-100" aria-hidden />

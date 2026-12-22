@@ -19,6 +19,7 @@ export const PAGES_HORS_LIGNE: readonly string[] = [
   '/jouer/ordinateur',
   '/jouer/local',
   '/progresser',
+  '/debuter',
   '/apprendre',
   '/analyse',
   '/plus',

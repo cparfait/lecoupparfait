@@ -108,7 +108,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   // Seulement celles où l'on joue : le choix d'une cadence et la liste des
   // parties à regarder sont des écrans de navigation, qui la perdaient aussi.
   const immersive =
-    /^\/(jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/[^/]+)/.test(pathname)
+    /^\/(debuter|jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/[^/]+)/.test(
+      pathname,
+    )
 
   return (
     <div className="flex min-h-dvh flex-col">

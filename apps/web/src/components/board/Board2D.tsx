@@ -60,6 +60,13 @@ export interface Board2DProps {
    * préférence : contre un joueur de Lichess, toute aide est interdite.
    */
   sansAide?: boolean
+  /**
+   * Promeut en dame sans rien demander.
+   *
+   * Pour le parcours des débutants seulement : quatre pièces à choisir n'ont
+   * aucun sens pour qui vient d'apprendre que le pion devient dame.
+   */
+  promotionEnDame?: boolean
   /** Coups légaux, indexés par case de départ. */
   legalMoves?: Map<Square, Square[]>
   /** Appelé quand l'utilisateur veut jouer un coup. */
@@ -191,6 +198,7 @@ export const Board2D = memo(function Board2D({
   orientation = 'w',
   playable = null,
   sansAide = false,
+  promotionEnDame = false,
   legalMoves,
   onMove,
   onPremove,
@@ -405,12 +413,17 @@ export const Board2D = memo(function Board2D({
       if (!piece) return
       const lastRank = piece.color === 'w' ? '8' : '1'
       if (piece.type === 'p' && to[1] === lastRank) {
+        if (promotionEnDame) {
+          onMove?.(from, to, 'q')
+          setSelected(null)
+          return
+        }
         setPromotion({ from, to, color: piece.color })
         return
       }
       onMove?.(from, to)
     },
-    [onMove, pieces],
+    [onMove, pieces, promotionEnDame],
   )
 
   /**

@@ -48,6 +48,7 @@ import {
   Scale,
   Settings,
   ShieldCheck,
+  Star,
   Swords,
   Target,
   Timer,
@@ -251,6 +252,14 @@ export const SECTIONS: SectionNav[] = [
       { id: 'consulter', labelKey: 'nav.groupReference' },
     ],
     entrees: [
+      // En tête : c'est la seule porte qui ne suppose rien de connu.
+      {
+        href: '/debuter',
+        labelKey: 'nav.firstWin',
+        icon: Star,
+        hintKey: 'nav.firstWinHint',
+        groupe: 'apprendre',
+      },
       {
         href: '/apprendre',
         labelKey: 'nav.lessons',
@@ -542,6 +551,7 @@ export const RACCOURCIS_MOBILES: EntreeNav[] = [
     labelKey: 'nav.progress',
     icon: TrendingUp,
     actifSur: [
+      '/debuter',
       '/apprendre',
       '/entrainer',
       '/carriere',
