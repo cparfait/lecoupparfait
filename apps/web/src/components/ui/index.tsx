@@ -647,7 +647,9 @@ export function SegmentedControl<T extends string>({
     <div
       role="radiogroup"
       aria-label={label}
-      className="inline-flex w-full gap-0.5 rounded-full border border-line bg-surface p-1 shadow-[inset_0_1px_2px_rgb(0_0_0/.12)]"
+      // Les libellés ne se plient pas : quand ils ne tiennent pas, la rangée
+      // défile dans son cadre au lieu d'en sortir et d'élargir la page.
+      className="sans-barre inline-flex w-full gap-0.5 overflow-x-auto rounded-full border border-line bg-surface p-1 shadow-[inset_0_1px_2px_rgb(0_0_0/.12)]"
     >
       {options.map((option) => (
         <button
@@ -666,7 +668,7 @@ export function SegmentedControl<T extends string>({
             // Quarante-quatre points au doigt, quelle que soit la taille : un
             // segment de 26 px de haut se rate une fois sur cinq au pouce.
             'pointer-coarse:min-h-11',
-            size === 'sm' ? 'px-2 py-1 text-xs' : 'px-2 py-1.5 text-sm sm:px-3',
+            size === 'sm' ? 'px-1.5 py-1 text-xs sm:px-2' : 'px-2 py-1.5 text-sm sm:px-3',
             value === option.value
               ? 'bg-surface-strong text-ink shadow-[var(--shadow-sm),inset_0_1px_0_var(--inner-edge)] ring-1 ring-line-strong'
               : 'text-muted hover:bg-surface-hover hover:text-ink',
