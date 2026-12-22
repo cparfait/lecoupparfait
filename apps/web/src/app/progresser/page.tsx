@@ -95,10 +95,10 @@ export default function ProgresserPage() {
       <TitreDePage intro={t('progress.intro')}>{t('progress.title')}</TitreDePage>
 
       {GROUPES.map(({ groupe, portes, reste }, rang) => (
-        <section key={groupe.id} className={clsx(rang > 0 && 'mt-10')}>
+        <section key={groupe.id} className={clsx(rang > 0 && 'mt-7 md:mt-10')}>
           <TitreDeSection>{t(groupe.labelKey)}</TitreDeSection>
           {portes.length > 0 && (
-            <div className="grille-cartes">
+            <div className="grille-cartes grille-tuiles">
               {portes.map(({ href, icon, titreKey, phraseKey, detailKey }, index) => (
                 <CarteDestination
                   key={href}
@@ -123,7 +123,7 @@ export default function ProgresserPage() {
             </div>
           )}
           {reste.length > 0 && (
-            <div className={clsx('grille-cartes', portes.length > 0 && 'mt-4')}>
+            <div className={clsx('grille-cartes', portes.length > 0 && 'mt-2.5 md:mt-4')}>
               {reste.map((entree) => (
                 <CarteDestination
                   key={entree.href}

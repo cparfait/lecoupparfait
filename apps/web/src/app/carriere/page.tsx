@@ -18,7 +18,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
-import { Lock, RefreshCw, Sparkles, TriangleAlert } from 'lucide-react'
+import { Lock, Medal, RefreshCw, Star, Sparkles, TriangleAlert } from 'lucide-react'
 import clsx from 'clsx'
 import { IconeCarriere } from '@/components/ui/IconeCarriere.tsx'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
@@ -46,6 +46,7 @@ import { BoiteConfirmation } from '@/components/ui/BoiteConfirmation.tsx'
 import { Celebration, type Gains } from '@/components/carriere/Celebration.tsx'
 import { recommencerCarriere, useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { detailDEtape, libelleDeSuite, titreDEtape } from '@/lib/carriere/textes.ts'
+import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
@@ -239,14 +240,20 @@ function Bandeau({
   return (
     <Card className="mb-4 overflow-hidden p-4">
       <div className="flex items-center gap-3">
+        {/* L'anneau est la jauge du rang : elle se lit là où l'œil va d'abord. */}
         <span
-          className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[color-mix(in_oklab,var(--accent)_16%,transparent)] text-[var(--accent-text)]"
+          className="grid h-16 w-16 shrink-0 place-items-center rounded-full p-[5px]"
+          style={{
+            background: `conic-gradient(var(--accent) ${rang.fraction * 360}deg, var(--surface-strong) 0deg)`,
+          }}
           aria-hidden
         >
-          <IconeCarriere nom={rang.rang.icone} size={24} />
+          <span className="grid h-full w-full place-items-center rounded-full bg-bg-elev text-[var(--accent-text)]">
+            <IconeCarriere nom={rang.rang.icone} size={26} />
+          </span>
         </span>
         <div className="min-w-0 flex-1">
-          <p className="truncate font-display text-lg font-bold leading-tight">
+          <p className="truncate font-display text-[1.35rem] font-bold leading-tight tracking-tight">
             {tCoeur(t, rang.rang.nom)}
           </p>
           <p className="text-[12px] text-faint">
@@ -265,24 +272,25 @@ function Bandeau({
         </div>
       </div>
 
-      <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface-strong">
-        <div
-          className="carriere-jauge h-full rounded-full bg-accent"
-          style={{ width: `${Math.round(rang.fraction * 100)}%` }}
-        />
-      </div>
-
       <div className="mt-3 flex items-center justify-between gap-2 text-[12px] text-faint">
-        <span title={t('career.starsTitle')}>
-          ★ {etoiles} / {CHAPITRES.length * 3}
+        <span
+          title={t('career.starsTitle')}
+          className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
+        >
+          <Star size={13} className="text-[var(--q-inaccuracy)]" aria-hidden />
+          {etoiles} / {CHAPITRES.length * 3}
         </span>
-        <span title={t('career.badgesTitle')}>
-          🏅 {progression.badges.length} / {HAUTS_FAITS.length}
+        <span
+          title={t('career.badgesTitle')}
+          className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
+        >
+          <Medal size={13} className="text-[var(--accent-text)]" aria-hidden />
+          {progression.badges.length} / {HAUTS_FAITS.length}
         </span>
         <button
           type="button"
           onClick={onRecommencer}
-          className="ml-auto rounded-[var(--radius-sm)] px-1.5 py-0.5 transition-colors hover:bg-surface-hover hover:text-muted"
+          className="-my-1 ml-auto min-h-11 rounded-[var(--radius-sm)] px-2 transition-colors hover:bg-surface-hover hover:text-muted"
         >
           {t('career.restart')}
         </button>
@@ -461,7 +469,16 @@ function LigneRepliee({
       </div>
 
       {verrouille ? (
-        <span className="shrink-0 text-[12px] text-faint">{t('career.comingUp')}</span>
+        /* Le visage de celui qu'on affrontera, encore dans l'ombre : onze fois
+           « à venir » ne donnaient envie de rien. */
+        <>
+          <span className="sr-only">{t('career.comingUp')}</span>
+          <PortraitAdversaire
+            personality={personnalite}
+            size={44}
+            className="-my-1 opacity-45 grayscale-[.6]"
+          />
+        </>
       ) : (
         <span className="shrink-0 text-sm" aria-label={t('career.starsOf3', { n: etoiles })}>
           {[1, 2, 3].map((rang) => (
@@ -502,7 +519,14 @@ function CarteCourante({
           carte : sans lui, la teinte ne servirait à rien. */}
       <div className="h-1" style={{ background: chapitre.teinte }} aria-hidden />
 
-      <div className="p-4">
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background: `radial-gradient(80% 45% at 100% 0%, color-mix(in oklab, ${chapitre.teinte} 34%, transparent), transparent 75%)`,
+        }}
+        aria-hidden
+      />
+      <div className="relative p-4">
         <div className="flex items-start gap-3">
           <span
             className="animate-carriere-halo z-[1] grid h-11 w-11 shrink-0 place-items-center rounded-full text-white"
@@ -518,7 +542,9 @@ function CarteCourante({
             <p className="text-[12px] font-semibold text-faint">
               {t('career.chapterOf', { n: chapitre.numero, total: CHAPITRES.length })}
             </p>
-            <h2 className="font-display text-lg font-bold leading-tight">{chapitre.titre}</h2>
+            <h2 className="font-display text-[1.35rem] font-bold leading-tight tracking-tight">
+              {chapitre.titre}
+            </h2>
             <p className="mt-1 text-[14px] leading-snug text-muted">{chapitre.objectif}</p>
           </div>
         </div>
@@ -562,15 +588,18 @@ function CarteCourante({
           ))}
         </ul>
 
-        <div className="mt-3 flex items-center gap-2 rounded-[var(--radius-sm)] border border-line bg-bg px-2.5 py-2">
+        <div
+          className="mt-3 flex items-center gap-2 rounded-[var(--radius-sm)] px-3 py-2"
+          style={cadreDuPortrait(TEINTES_ADVERSAIRES[personnalite.id])}
+        >
           {/* Le portrait, comme sur l'écran de partie et la fiche : l'emoji
               n'est plus qu'un secours, quand l'image manque. */}
-          <PortraitAdversaire personality={personnalite} size={28} />
+          <PortraitAdversaire personality={personnalite} size={64} className="-my-1" />
           <span className="min-w-0 flex-1">
             <span className="block truncate text-[14px] font-medium">
               {tCoeur(t, personnalite.name)} · {elo} Elo
             </span>
-            <span className="block truncate text-[12px] text-faint">
+            <span className="line-clamp-2 text-[12px] leading-snug text-muted max-md:hidden">
               {tCoeur(t, personnalite.blurb)}
             </span>
           </span>

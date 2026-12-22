@@ -141,13 +141,13 @@ export function CartePalier() {
         ))}
       </div>
 
-      <div className="flex items-center justify-between gap-2 lg:hidden">
+      <div className="flex flex-wrap items-center justify-between gap-x-3 lg:hidden">
         <span className="text-[13px] text-muted">
           {bornes(palier, t)} · {t('chemin.estimatedAt', { elo: niveau.elo })}
         </span>
         <Link
           href="/apprendre/palier"
-          className="-my-3 inline-flex min-h-11 items-center gap-0.5 text-end text-[13px] font-semibold text-[var(--accent-text)]"
+          className="-mb-3 inline-flex min-h-11 items-center gap-0.5 text-end text-[13px] font-semibold text-[var(--accent-text)]"
         >
           {t('chemin.whatCostsPoints')}
           <ChevronRight size={14} className="shrink-0 rtl:-scale-x-100" aria-hidden />

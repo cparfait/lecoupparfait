@@ -23,7 +23,7 @@ import { BOT_LEVELS, BOT_PERSONALITIES, botLevel, niveauxDe } from '@coupparfait
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { Defilement } from '@/components/ui/Defilement.tsx'
 import { palierPour } from '@/lib/apprendre/palier.ts'
-import { TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
+import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
@@ -35,21 +35,25 @@ export function AdversaireChoisi({ level }: { level: number }) {
   const personnalite = BOT_PERSONALITIES[bot.personality]
 
   return (
-    <div className="flex items-center gap-3.5 rounded-[var(--radius)] border border-line bg-surface p-3.5">
-      <span
-        className="grid h-[4.75rem] w-[4.75rem] shrink-0 place-items-center rounded-[var(--radius-sm)] bg-surface-strong"
-        aria-hidden
-      >
-        <PortraitAdversaire personality={personnalite} size={64} />
-      </span>
+    /* Toute la carte prend la teinte de la sculpture : changer d'adversaire se
+       voit avant de se lire. */
+    <div
+      className="flex items-center gap-4 rounded-[var(--radius)] p-4 transition-colors duration-300"
+      style={cadreDuPortrait(TEINTES_ADVERSAIRES[personnalite.id])}
+    >
+      <PortraitAdversaire
+        personality={personnalite}
+        size={118}
+        className="drop-shadow-[0_10px_14px_rgb(0_0_0/.3)]"
+      />
       {/* La phrase réserve ses lignes : sa longueur varie d'un adversaire à
           l'autre, et l'échelle juste en dessous ne doit pas sauter d'un cran
           à chaque choix — le pouce perdrait sa cible. */}
       <div className="flex min-w-0 flex-col gap-1">
-        <h3 className="font-display text-xl font-bold leading-tight tracking-tight">
+        <h3 className="font-display text-[1.5rem] font-bold leading-tight tracking-tight">
           {tCoeur(t, personnalite.name)}
         </h3>
-        <span className="text-[13px] font-semibold text-accent">
+        <span className="text-[13px] font-semibold text-[var(--accent-text)]">
           {t('computer.opponentStrength', {
             elo: bot.elo.toLocaleString(bcp47),
             n: bot.level,

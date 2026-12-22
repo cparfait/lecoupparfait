@@ -222,6 +222,7 @@ export const fr = {
     watchGame: 'Regarder une partie',
     watchBlurb: 'Suis en direct les parties commencées par d’autres, coup par coup.',
     correspondence: 'Par correspondance',
+    correspondenceShort: 'un coup quand tu peux, sur plusieurs jours',
     correspondenceBlurb:
       'Un coup quand tu peux, sur des jours. Personne n’attend devant son écran.',
     arena: 'Arène',
@@ -1327,6 +1328,7 @@ export const fr = {
       'Les leçons lues à voix haute, sans rien à toucher. Pour réviser en faisant autre chose.',
     ecouteDetail: '{etapes} étapes, enchaînées tout seul',
     seanceTitle: 'Séance pédagogique',
+    seanceShort: 'une partie autour d’un seul thème',
     seanceBlurb:
       'Une partie avec un thème annoncé avant de commencer, et un bilan qui dit où ce thème est apparu.',
     seanceDetail: 'Adversaire calibré sur ton palier',
@@ -7953,6 +7955,7 @@ export const fr = {
     iaNoProvider: 'Aucun fournisseur configuré.',
   },
   common: {
+    readMore: 'Lire la suite',
     moveNumber: 'Coup {n}',
     moveNumberLower: 'coup {n}',
     by: 'par {nom}',

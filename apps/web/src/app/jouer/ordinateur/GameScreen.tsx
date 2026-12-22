@@ -1780,37 +1780,43 @@ export function GameScreen({
               La liste s'allongeait à chaque coup, et le panneau rétrécissait
               d'autant. Quatre rangées y tiennent ; au-delà, elle défile et se
               cale d'elle-même sur le coup courant. */}
-          <Card
-            className={clsx(
-              'flex max-h-[45vh] flex-col overflow-hidden lg:max-h-none lg:overflow-visible',
-              commentaryMode && 'lg:h-[min(19rem,30dvh)] lg:shrink-0',
-            )}
-          >
-            {grandEcran && (
-              <div className="flex items-center gap-2 border-b border-line/60 px-3 py-2">
-                <span className="text-[12px] font-semibold text-faint">{t('game.moves')}</span>
-                {classee && pastilleClassee}
-                <div ref={setEmplacementBascule} className="ml-auto" />
-              </div>
-            )}
-            <MoveList
-              moves={state.moves}
-              cursor={state.cursor}
-              onSeek={goTo}
-              qualities={qualites}
-              maxRows={12}
-              className="min-h-0 flex-1"
-              controls={!grandEcran}
-            />
-            {grandEcran && (
-              <div className="border-t border-line/60 p-2.5">
-                <div className="flex justify-center">{navigation}</div>
-                <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">
-                  {actions}
+          {/* Pas sur téléphone tant qu'on joue : le ruban, sous le plateau, porte
+              déjà les coups et leurs deux flèches, et la page montrait deux fois
+              « Les coups joués apparaîtront ici ». Elle revient à la fin, pour
+              relire la partie d'un bloc. */}
+          {(!telephone || gameOver) && (
+            <Card
+              className={clsx(
+                'flex max-h-[45vh] flex-col overflow-hidden lg:max-h-none lg:overflow-visible',
+                commentaryMode && 'lg:h-[min(19rem,30dvh)] lg:shrink-0',
+              )}
+            >
+              {grandEcran && (
+                <div className="flex items-center gap-2 border-b border-line/60 px-3 py-2">
+                  <span className="text-[12px] font-semibold text-faint">{t('game.moves')}</span>
+                  {classee && pastilleClassee}
+                  <div ref={setEmplacementBascule} className="ml-auto" />
                 </div>
-              </div>
-            )}
-          </Card>
+              )}
+              <MoveList
+                moves={state.moves}
+                cursor={state.cursor}
+                onSeek={goTo}
+                qualities={qualites}
+                maxRows={12}
+                className="min-h-0 flex-1"
+                controls={!grandEcran}
+              />
+              {grandEcran && (
+                <div className="border-t border-line/60 p-2.5">
+                  <div className="flex justify-center">{navigation}</div>
+                  <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">
+                    {actions}
+                  </div>
+                </div>
+              )}
+            </Card>
+          )}
 
           {botPlayer.error && (
             <Card className="border-[var(--q-blunder)]/50 p-3 text-sm text-[var(--q-blunder)]">

@@ -385,35 +385,39 @@ export function SetupScreen({
             />
 
             {progress && progress.tracked && (
-              <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-[14px] text-muted">
-                <Trophy size={15} className="shrink-0 text-accent" aria-hidden />
-                {progress.defeated === 0 ? (
-                  <span>{t('computer.noneBeaten')}</span>
-                ) : (
-                  <span>
-                    {t('computer.bestBeaten')}{' '}
-                    <strong className="font-semibold text-ink">{progress.defeated}</strong> (
-                    {botLevel(progress.defeated).elo} Elo) ·{' '}
-                    {t(progress.wins > 1 ? 'computer.winsOf' : 'computer.oneWinOf', {
-                      victoires: progress.wins,
-                      parties: progress.attempts,
-                    })}
-                  </span>
-                )}
-                {progress.defeated < BOT_LEVELS.length && (
-                  <button
-                    type="button"
-                    onClick={() =>
-                      choisirNiveau(Math.min(BOT_LEVELS.length, progress.defeated + 1))
-                    }
-                    className="font-semibold text-accent hover:underline"
-                  >
-                    {t('computer.nextToBeat', {
-                      niveau: Math.min(BOT_LEVELS.length, progress.defeated + 1),
-                    })}
-                  </button>
-                )}
-              </p>
+              <div className="mt-4 flex items-start gap-2 text-[14px] text-muted">
+                {/* Hors du texte : dans la même rangée repliable, la coupe
+                    restait seule sur sa ligne au téléphone. */}
+                <Trophy size={15} className="mt-[3px] shrink-0 text-accent" aria-hidden />
+                <p className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1">
+                  {progress.defeated === 0 ? (
+                    <span className="max-md:hidden">{t('computer.noneBeaten')}</span>
+                  ) : (
+                    <span>
+                      {t('computer.bestBeaten')}{' '}
+                      <strong className="font-semibold text-ink">{progress.defeated}</strong> (
+                      {botLevel(progress.defeated).elo} Elo) ·{' '}
+                      {t(progress.wins > 1 ? 'computer.winsOf' : 'computer.oneWinOf', {
+                        victoires: progress.wins,
+                        parties: progress.attempts,
+                      })}
+                    </span>
+                  )}
+                  {progress.defeated < BOT_LEVELS.length && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        choisirNiveau(Math.min(BOT_LEVELS.length, progress.defeated + 1))
+                      }
+                      className="font-semibold text-accent hover:underline"
+                    >
+                      {t('computer.nextToBeat', {
+                        niveau: Math.min(BOT_LEVELS.length, progress.defeated + 1),
+                      })}
+                    </button>
+                  )}
+                </p>
+              </div>
             )}
 
             {/* ── Le style de jeu, en second ──────────────────────────────────
@@ -464,7 +468,9 @@ export function SetupScreen({
           </Etape>
         </div>
 
-        <div className="lg:col-span-5">
+        {/* Empilée sous `lg`, la deuxième colonne garde l'écart d'un pas à
+            l'autre : son titre collait au lien de la première. */}
+        <div className="max-lg:mt-7 max-lg:border-t max-lg:border-line/60 max-lg:pt-6 lg:col-span-5">
           {/* ── 2. Les conditions ──────────────────────────────────────────── */}
           <Etape numero={2} titre={t('computer.step2')}>
             <div className="flex flex-wrap gap-x-10 gap-y-5">

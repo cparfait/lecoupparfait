@@ -128,20 +128,24 @@ function PremierEcran() {
       />
 
       <div className="relative mx-auto grid w-full max-w-[1400px] gap-8 px-4 pb-10 pt-8 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:gap-16 lg:pb-16 lg:pt-16">
-        <div className="animate-slide-up">
+        {/* Sur téléphone, Cavale se tient à droite du titre : le premier
+            écran n'était que du texte, et la marque un timbre dans l'en-tête.
+            L'image est déjà téléchargée, elle ne coûte rien de plus. */}
+        <CavalePortrait className="absolute -end-2 top-1.5 h-[158px] w-[124px] sm:end-6 lg:hidden" />
+        <div className="relative animate-slide-up">
           {/* Une mention, pas une pastille : un badge violet en haut de page
               était une deuxième tache d'accent avant même le titre. */}
           <p className="text-[12px] font-semibold text-faint">{t('home.badge')}</p>
 
           {/* Deux lignes, deux encres : la première en pleine encre, la
               seconde en retrait. Pas de dégradé de couleur sur le titre. */}
-          <h1 className="titre-affiche mt-3 text-[clamp(2.5rem,6vw,4.6rem)]">
+          <h1 className="titre-affiche mt-3 text-[2.2rem] sm:text-[clamp(2.5rem,6vw,4.6rem)]">
             {t('home.heroTitleTop')}
             <br />
             <span className="text-muted">{t('home.heroTitleBottom')}</span>
           </h1>
 
-          <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted lg:text-[18px]">
+          <p className="mt-7 max-w-xl text-[16px] sm:mt-4 leading-relaxed text-muted lg:text-[18px]">
             {renderEmphasis(t('home.heroSubtitle'))}
           </p>
 

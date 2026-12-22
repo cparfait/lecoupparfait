@@ -264,7 +264,15 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
           className="flex scroll-mt-20 flex-col gap-3.5 lg:gap-4 lg:pt-[68px]"
         >
           <div className="grid grid-cols-2 gap-2.5 lg:gap-3">
-            <div className="glass flex flex-col gap-1.5 p-3.5 lg:col-span-2 lg:p-4">
+            <div className="glass relative flex flex-col gap-1.5 overflow-hidden p-3.5 lg:col-span-2 lg:p-4">
+              {/* En filigrane sur téléphone : deux petites cartes grises côte à
+                  côte ne se distinguaient que par leur texte. */}
+              <Flame
+                size={68}
+                strokeWidth={1.5}
+                className="pointer-events-none absolute -end-3 -top-2 text-[var(--rub-entrainer)] opacity-20 lg:hidden"
+                aria-hidden
+              />
               <span className="flex items-center gap-1.5 text-[12px] font-semibold text-faint">
                 <Flame size={15} className="shrink-0 text-[var(--rub-entrainer)]" aria-hidden />
                 {t('chemin.streak')}
@@ -292,8 +300,14 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
                 ne rapporte rien. */}
             <CarteDuDefi
               href={defiFait ? null : lienDuDefi}
-              className="glass flex flex-col gap-1.5 p-3.5 lg:order-first lg:col-span-2 lg:gap-3 lg:p-5"
+              className="glass relative flex flex-col gap-1.5 overflow-hidden p-3.5 lg:order-first lg:col-span-2 lg:gap-3 lg:p-5"
             >
+              <Zap
+                size={68}
+                strokeWidth={1.5}
+                className="pointer-events-none absolute -end-3 -top-2 text-[var(--rub-entrainer)] opacity-20 lg:hidden"
+                aria-hidden
+              />
               <span className="flex items-center gap-1.5 text-[12px] font-semibold text-faint lg:text-[15px] lg:text-ink">
                 <Zap size={15} className="shrink-0 text-[var(--rub-entrainer)]" aria-hidden />
                 {t('chemin.daily')}

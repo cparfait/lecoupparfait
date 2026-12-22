@@ -8,7 +8,7 @@
  * connaisse une seule couleur littérale.
  */
 
-import { forwardRef } from 'react'
+import { forwardRef, useState } from 'react'
 import type {
   ButtonHTMLAttributes,
   CSSProperties,
@@ -309,9 +309,16 @@ export function TitreDePage({
   const parent = retour && retour.href !== rubrique?.sommaire ? retour : undefined
 
   return (
-    <header className="mb-6">
+    <header className="mb-5 md:mb-6">
       {rubrique && Icone && (
-        <div className="mb-2 flex flex-wrap items-center gap-x-2 text-[13px] font-semibold text-muted print:hidden">
+        <div
+          className={clsx(
+            'mb-2 flex flex-wrap items-center gap-x-2 text-[13px] font-semibold text-muted print:hidden',
+            // Seule au-dessus du titre, la pastille prenait une ligne pour
+            // répéter l'onglet allumé en bas de l'écran.
+            surLeSommaire && 'max-lg:hidden',
+          )}
+        >
           <span
             className="grid h-6 w-6 shrink-0 place-items-center rounded-[7px]"
             style={{
@@ -355,8 +362,63 @@ export function TitreDePage({
         <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem]">{children}</h1>
         {action && <div className="shrink-0">{action}</div>}
       </div>
-      {intro && <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-muted">{intro}</p>}
+      {/* Sur le sommaire d'une rubrique, l'onglet allumé et les cartes disent
+          déjà tout : au téléphone, la phrase ne faisait que les repousser. */}
+      {intro && (
+        <Intro className={surLeSommaire && typeof intro === 'string' ? 'max-md:hidden' : undefined}>
+          {intro}
+        </Intro>
+      )}
     </header>
+  )
+}
+
+/** Au-delà, une phrase d'introduction dépasse deux lignes au téléphone. */
+const INTRO_LONGUE = 110
+
+/**
+ * La phrase sous le titre : courte au téléphone, le reste à la demande.
+ *
+ * Certaines pages en écrivent cinq lignes, et l'on défilait un tiers d'écran
+ * avant d'arriver à ce qu'on venait faire. On montre alors celle du menu, déjà
+ * courte et déjà traduite, ou à défaut les deux premières lignes. Rien n'est
+ * supprimé : qui veut comprendre touche « Lire la suite ».
+ */
+function Intro({ children, className }: { children: ReactNode; className?: string }) {
+  const t = useT()
+  const pathname = usePathname()
+  const [ouvert, setOuvert] = useState(false)
+  const longue = typeof children === 'string' && children.length > INTRO_LONGUE
+  const entree = longue
+    ? SECTIONS.flatMap((section) => section.entrees).find(({ href }) => href === pathname)
+    : undefined
+  const courte = entree?.hintKey ? t(entree.hintKey, entree.hintVars) : undefined
+  const repliee = longue && !ouvert
+
+  return (
+    <div className={clsx('mt-2 max-w-2xl text-[15px] leading-relaxed text-muted', className)}>
+      {repliee && courte && (
+        // `inline` et non `inline-block` : « Lire la suite » doit suivre le
+        // dernier mot. `first-letter` ne vaut que pour un bloc, d'où la
+        // majuscule posée ici.
+        <span className="me-2 md:hidden">
+          {courte.charAt(0).toLocaleUpperCase() + courte.slice(1)}
+        </span>
+      )}
+      <p className={clsx(repliee && (courte ? 'max-md:hidden' : 'max-md:line-clamp-2'))}>
+        {children}
+      </p>
+      {repliee && (
+        <button
+          type="button"
+          onClick={() => setOuvert(true)}
+          // La cible fait 44 px, la ligne reste une ligne de texte.
+          className="-my-2.5 inline-flex min-h-11 items-center text-[13px] font-semibold text-[var(--accent-text)] md:hidden"
+        >
+          {t('common.readMore')}
+        </button>
+      )}
+    </div>
   )
 }
 

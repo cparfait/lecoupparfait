@@ -17,7 +17,7 @@
 import { useEffect, useState } from 'react'
 import type { Color } from 'chess.js'
 import { Bot, ChevronDown, ChevronUp, Loader2, Swords, Users } from 'lucide-react'
-import { SectionTitle } from '@/components/ui/index.tsx'
+import { SectionTitle, Skeleton } from '@/components/ui/index.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 
@@ -99,12 +99,16 @@ export function MesParties({
     }
   }, [identite])
 
+  // La place de la liste est tenue pendant qu'on la lit : tout le reste de la
+  // page descendait d'un coup quand elle arrivait.
+  if (identite !== null && parties === null)
+    return <Skeleton className="h-[322px] w-full max-md:h-[280px]" />
   if (!identite || parties === null || parties.length === 0) return null
 
   return (
     <div className="space-y-2">
       <SectionTitle>{t('myGames.title')}</SectionTitle>
-      <p className="text-xs text-muted">{t('myGames.hint')}</p>
+      <p className="text-xs text-muted max-md:hidden">{t('myGames.hint')}</p>
 
       {/* Plus de cadre à défilement : la liste tient en trois lignes, et se
           déplie sur place quand on cherche une partie plus ancienne. Un

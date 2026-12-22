@@ -53,6 +53,9 @@ export function BarreDuPouce({
         largeur="w-60"
         label={t('computer.gameOptions')}
         className="flex-1"
+        // La même case que ses voisines : cernée, elle passait pour l'onglet
+        // ouvert de la barre.
+        boutonClassName="flex w-full items-center rounded-[var(--radius-sm)] px-1 py-1.5 text-muted transition-colors hover:bg-surface-hover hover:text-ink"
         declencheur={() => (
           <span className="flex min-h-11 w-full flex-col items-center justify-center gap-0.5">
             <MoreHorizontal size={19} aria-hidden />

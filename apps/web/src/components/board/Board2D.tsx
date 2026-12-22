@@ -1370,9 +1370,11 @@ const Coordinates = memo(function Coordinates({
       {[...ranks].map((rank, index) => (
         <span
           key={rank}
-          className="absolute left-[0.45cqw]"
+          // Le premier repère recule de quelques points : le coin arrondi du
+          // plateau coupait le « 8 », et de même le « H » à l'opposé.
+          className={index === 0 ? 'absolute left-[5px]' : 'absolute left-[0.45cqw]'}
           style={{
-            top: `${index * 12.5 + 0.5}%`,
+            top: index === 0 ? '4px' : `${index * 12.5 + 0.5}%`,
             color: index % 2 === 0 ? skin.coordLight : skin.coordDark,
           }}
         >
@@ -1382,13 +1384,13 @@ const Coordinates = memo(function Coordinates({
       {[...files].map((file, index) => (
         <span
           key={file}
-          className="absolute bottom-[0.45cqw]"
+          className={index === 7 ? 'absolute bottom-[4px]' : 'absolute bottom-[0.45cqw]'}
           style={{
             // Calé sur le bord droit de la case, comme dans les diagrammes
             // imprimés : le chiffre en haut à gauche, la lettre en bas à droite,
             // sans jamais se gêner l'un l'autre.
             left: `${index * 12.5 + 12.5}%`,
-            transform: 'translateX(calc(-100% - 0.45cqw))',
+            transform: `translateX(calc(-100% - ${index === 7 ? '5px' : '0.45cqw'}))`,
             color: index % 2 === 0 ? skin.coordDark : skin.coordLight,
           }}
         >
