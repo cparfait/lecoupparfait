@@ -14,6 +14,7 @@
  */
 
 import { moduleNatif } from '@/lib/appliAndroid.ts'
+import { RETOUR_LICHESS_APPLI } from '@/lib/lichess/compte.ts'
 
 /** L'extension `@capacitor/browser`. */
 interface PluginNavigateur {
@@ -106,6 +107,14 @@ export function brancherRetourGoogle() {
       .catch(() => {
         // Déjà refermé : rien à faire.
       })
+    // Même porte d'entrée, autre maison : le retour de Lichess porte sa réponse
+    // dans l'adresse, et c'est la page qui l'a demandée qui sait la lire.
+    if (url.startsWith(RETOUR_LICHESS_APPLI)) {
+      const question = url.indexOf('?')
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- Hors de React, sans routeur ; et la page doit se monter à neuf pour lire sa réponse.
+      window.location.assign(`/jouer/lichess${question === -1 ? '' : url.slice(question)}`)
+      return
+    }
     allerALIssue()
   }
   void app.addListener('appUrlOpen', ({ url }) => surLien(url))

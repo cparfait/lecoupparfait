@@ -23,6 +23,7 @@ import {
   purgeExpiredChallenges,
   respondToChallenge,
 } from '@coupparfait/db/friends'
+import { duelsAGuetter } from '@coupparfait/db/duels'
 import { creerLimiteur } from '@/lib/server/limiteur.ts'
 import { ipClient } from '@/lib/server/ip.ts'
 import { getCurrentUser } from '@/lib/server/session.ts'
@@ -82,9 +83,12 @@ export async function GET(request: Request) {
   const me = await getCurrentUser()
   if (!me) return NextResponse.json({ error: t('api.signInRequired') }, { status: 401 })
 
-  const [incoming, outgoing] = await Promise.all([
+  const [incoming, outgoing, duels] = await Promise.all([
     listIncomingChallenges(me.userId),
     listOutgoingChallenges(me.userId),
+    // Les duels de puzzles voyagent avec les défis : le guetteur interroge déjà
+    // cette route toutes les quatre secondes, une seconde route doublerait tout.
+    duelsAGuetter(me.userId),
   ])
 
   // Au fil de l'eau plutôt que par tâche planifiée : quelques lignes mortes ne
@@ -93,7 +97,7 @@ export async function GET(request: Request) {
     // La purge est un confort : son échec ne doit rien empêcher.
   })
 
-  return NextResponse.json({ incoming, outgoing })
+  return NextResponse.json({ incoming, outgoing, duels })
 }
 
 /**

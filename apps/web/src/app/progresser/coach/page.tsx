@@ -48,7 +48,7 @@ const PHASES: Record<
     nom: 'coach.opening',
     conseil: 'coach.adviceOpening',
     action: 'coach.trainOpening',
-    lien: '/ouvertures',
+    lien: '/ouvertures/entrainement',
   },
   middlegame: {
     nom: 'coach.middlegame',

@@ -67,6 +67,9 @@ export * from './revision.ts'
 // Le bilan du coach sur les parties jouées ailleurs
 export * from './coach.ts'
 
+// Duel de puzzles : phases, jugement, vainqueur
+export * from './duel.ts'
+
 // Position de départ standard.
 export const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
 

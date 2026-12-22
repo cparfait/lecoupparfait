@@ -17,22 +17,16 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react'
+import type { PuzzleDeDuel } from '@coupparfait/core'
 import Link from 'next/link'
-import { Chess } from 'chess.js'
-import type { Color, Square } from 'chess.js'
-import { Check, Flame, RotateCcw, Timer, X } from 'lucide-react'
+import { Check, Flame, RotateCcw, Swords, Timer, X } from 'lucide-react'
 import clsx from 'clsx'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
-import { Button, Card, Spinner, TitreDePage } from '@/components/ui/index.tsx'
-import { playMoveFor, playSound } from '@/lib/sound.ts'
-
-interface Puzzle {
-  id: string
-  fen: string
-  moves: string[]
-  rating: number
-}
+import { Button, ButtonLink, Card, Spinner, TitreDePage } from '@/components/ui/index.tsx'
+import { useLegalMoves } from '@/lib/game/useLegalMoves.ts'
+import { useManche } from '@/lib/puzzles/useManche.ts'
+import { playSound } from '@/lib/sound.ts'
 
 type Mode = '3min' | '5min' | 'survie'
 
@@ -75,16 +69,9 @@ export default function RushPage() {
   const [mode, setMode] = useState<Mode>('3min')
   const [phase, setPhase] = useState<'choix' | 'chargement' | 'jeu' | 'fin'>('choix')
 
-  const [series, setSeries] = useState<Puzzle[]>([])
-  const [index, setIndex] = useState(0)
-  const [board, setBoard] = useState(() => new Chess())
-  const [moveIndex, setMoveIndex] = useState(0)
-  const [, force] = useState(0)
-
   const [solved, setSolved] = useState(0)
   const [errors, setErrors] = useState(0)
   const [left, setLeft] = useState(0)
-  const [flash, setFlash] = useState<'bon' | 'faux' | null>(null)
   const [best, setBest] = useState(0)
 
   const deadline = useRef<number | null>(null)
@@ -134,46 +121,34 @@ export default function RushPage() {
     }
   }, [phase, solved, best])
 
-  /** Prépare le puzzle : la position part du coup adverse, comme d'habitude. */
-  const load = useCallback((puzzle: Puzzle) => {
-    const next = new Chess(puzzle.fen)
-    const opening = puzzle.moves[0]
-    if (opening) {
-      const coup = next.move({
-        from: opening.slice(0, 2) as Square,
-        to: opening.slice(2, 4) as Square,
-        promotion: opening.length > 4 ? (opening[4] as never) : undefined,
-      })
-      /*
-        Le coup d'ouverture s'entend.
-
-        La manche était muette : seuls l'erreur et la réussite faisaient du
-        bruit, et les pièces se déplaçaient en silence — celles de l'adversaire
-        comme les siennes. Or c'est ici que le son sert le plus : on enchaîne
-        quarante positions les yeux sur l'échiquier, et le « clac » d'une prise
-        dit ce qui vient de se passer sans qu'on ait à relire la position.
-      */
-      playMoveFor(coup)
-    }
-    setBoard(next)
-    setMoveIndex(1)
-    force((n) => n + 1)
-  }, [])
+  const { fen, camp, jouable, eclat, lancer, onMove } = useManche({
+    actif: phase === 'jeu',
+    onReponse: ({ juste }) => {
+      if (juste) {
+        setSolved(solved + 1)
+        return true
+      }
+      setErrors(errors + 1)
+      if (errors + 1 < MAX_ERRORS) return true
+      setPhase('fin')
+      return false
+    },
+    onEpuisee: () => setPhase('fin'),
+  })
+  const legalMoves = useLegalMoves(fen, jouable !== null)
 
   const start = useCallback(async () => {
     setPhase('chargement')
     try {
       const response = await fetch(`/api/puzzles?rush=${SERIES}`)
-      const data: { puzzles?: Puzzle[] } = await response.json()
+      const data: { puzzles?: PuzzleDeDuel[] } = await response.json()
       if (!data.puzzles || data.puzzles.length === 0) {
         setPhase('choix')
         return
       }
-      setSeries(data.puzzles)
-      setIndex(0)
       setSolved(0)
       setErrors(0)
-      load(data.puzzles[0]!)
+      lancer(data.puzzles)
 
       const seconds = MODES.find((entry) => entry.id === mode)!.seconds
       deadline.current = seconds ? Date.now() + seconds * 1000 : null
@@ -185,91 +160,7 @@ export default function RushPage() {
     } catch {
       setPhase('choix')
     }
-  }, [mode, load])
-
-  const nextPuzzle = useCallback(() => {
-    const next = index + 1
-    if (next >= series.length) {
-      setPhase('fin')
-      return
-    }
-    setIndex(next)
-    load(series[next]!)
-  }, [index, series, load])
-
-  const onMove = useCallback(
-    (from: Square, to: Square, promotion?: string) => {
-      const puzzle = series[index]
-      if (!puzzle || phase !== 'jeu') return
-
-      const expected = puzzle.moves[moveIndex]
-      /*
-        La pièce de promotion compte, quand la solution en désigne une.
-
-        La seconde branche de la comparaison — les quatre premiers caractères —
-        annulait la première : elle acceptait n'importe quelle promotion sur les
-        bonnes cases, y compris sur un puzzle de sous-promotion où le choix de
-        la pièce est tout l'exercice. Même correction que sur l'écran de puzzles
-        ordinaire.
-      */
-      const promotionAttendue = expected && expected.length > 4 ? expected[4] : null
-      const played = `${from}${to}${promotionAttendue ? (promotion ?? 'q') : ''}`
-
-      // Un mat par un autre chemin reste un mat : on essaie le coup avant de
-      // le refuser sur la seule comparaison de chaînes.
-      const probe = new Chess(board.fen())
-      let ok = played === expected
-      if (!ok) {
-        try {
-          probe.move({ from, to, promotion: (promotion ?? 'q') as never })
-          ok = probe.isCheckmate()
-        } catch {
-          ok = false
-        }
-      }
-
-      if (!ok) {
-        setFlash('faux')
-        setTimeout(() => setFlash(null), 350)
-        playSound('error')
-        const count = errors + 1
-        setErrors(count)
-        if (count >= MAX_ERRORS) setPhase('fin')
-        else nextPuzzle()
-        return
-      }
-
-      const next = new Chess(board.fen())
-      playMoveFor(next.move({ from, to, promotion: (promotion ?? 'q') as never }))
-      setBoard(next)
-
-      const after = moveIndex + 1
-      if (after >= puzzle.moves.length || next.isCheckmate()) {
-        setFlash('bon')
-        setTimeout(() => setFlash(null), 250)
-        playSound('confirm')
-        setSolved((value) => value + 1)
-        nextPuzzle()
-        return
-      }
-
-      // Réponse adverse, puis c'est de nouveau à nous.
-      const reply = puzzle.moves[after]!
-      setTimeout(() => {
-        const withReply = new Chess(next.fen())
-        playMoveFor(
-          withReply.move({
-            from: reply.slice(0, 2) as Square,
-            to: reply.slice(2, 4) as Square,
-            promotion: reply.length > 4 ? (reply[4] as never) : undefined,
-          }),
-        )
-        setBoard(withReply)
-        setMoveIndex(after + 1)
-      }, 180)
-    },
-    [series, index, moveIndex, board, errors, phase, nextPuzzle],
-  )
+  }, [mode, lancer])
 
   // ── Écrans ──────────────────────────────────────────────────────────────
   if (phase === 'choix' || phase === 'chargement') {
@@ -316,6 +207,16 @@ export default function RushPage() {
           {t(phase === 'chargement' ? 'rush.preparing' : 'rush.start')}
         </Button>
 
+        <ButtonLink
+          href="/puzzles/duel"
+          size="lg"
+          fullWidth
+          className="mt-2"
+          icon={<Swords size={16} />}
+        >
+          {t('duel.challengeFriend')}
+        </ButtonLink>
+
         <p className="mt-4 text-center text-xs text-faint">
           {t('rush.footer')}{' '}
           <Link href="/puzzles" className="text-accent hover:underline">
@@ -361,7 +262,6 @@ export default function RushPage() {
     )
   }
 
-  const turn: Color = board.turn()
   const modeCourant = MODES.find((entry) => entry.id === mode)
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-4">
@@ -426,15 +326,15 @@ export default function RushPage() {
       <div
         className={clsx(
           'rounded-[var(--radius)] transition-shadow',
-          flash === 'bon' && 'shadow-[0_0_0_3px_var(--q-best)]',
-          flash === 'faux' && 'shadow-[0_0_0_3px_var(--q-blunder)]',
+          eclat === 'bon' && 'shadow-[0_0_0_3px_var(--q-best)]',
+          eclat === 'faux' && 'shadow-[0_0_0_3px_var(--q-blunder)]',
         )}
       >
         <ChessBoard
-          fen={board.fen()}
-          orientation={turn}
-          playable={turn}
-          legalMoves={undefined}
+          fen={fen}
+          orientation={camp}
+          playable={jouable}
+          legalMoves={legalMoves}
           onMove={onMove}
           showViewToggle={false}
           reservedHeight={12}
@@ -443,7 +343,7 @@ export default function RushPage() {
 
       <p className="mt-2 flex items-center justify-center gap-1.5 text-[14px] text-muted">
         <Check size={14} className="text-accent" aria-hidden />
-        {t(turn === 'w' ? 'rush.whiteToPlay' : 'rush.blackToPlay')}
+        {t(camp === 'w' ? 'rush.whiteToPlay' : 'rush.blackToPlay')}
       </p>
     </div>
   )
