@@ -101,12 +101,40 @@ services:
       PGPASSWORD: ${POSTGRES_PASSWORD}
     volumes:
       - ./backups:/backups
-    entrypoint: >
-      sh -c "while true; do
-        pg_dump -h db -U ${POSTGRES_USER:-coupparfait} -d ${POSTGRES_DB:-coupparfait} -Fc -f /backups/coupparfait-$$(date +%Y%m%d-%H%M%S).dump &&
-        find /backups -name 'coupparfait-*.dump' -mtime +14 -delete;
-        sleep 86400;
-      done"
+      # La date et la taille de la dernière sauvegarde réussie, que `web` relit
+      # pour la page d'administration. Un volume à part, et non `backups` :
+      # l'interface n'a aucune raison d'atteindre les dumps eux-mêmes.
+      - etat-sauvegarde:/etat
+    # `|` et non `>`, et ce n'est pas cosmétique. Le bloc replié gardait le saut
+    # de ligne devant une ligne plus indentée : `-f /backups/…` devenait une
+    # commande à part, la base partait dans le journal du conteneur, et aucun
+    # fichier n'était écrit. Ici le shell reçoit le texte tel qu'on le lit.
+    #
+    # Le dump s'écrit sous un nom provisoire, toujours le même, est relu en
+    # entier par `pg_restore`, et ne prend son vrai nom qu'ensuite : un `.dump`
+    # présent est donc un `.dump` lisible. Le ménage ne vient qu'après — une
+    # sauvegarde qui échoue n'efface jamais les précédentes. En cas d'échec, on
+    # réessaie dans l'heure au lieu d'attendre le lendemain.
+    entrypoint:
+      - sh
+      - -c
+      - |
+        while true; do
+          fichier=/backups/coupparfait-$$(date +%Y%m%d-%H%M%S).dump
+          if pg_dump -h db -U ${POSTGRES_USER:-coupparfait} -d ${POSTGRES_DB:-coupparfait} -Fc -f /backups/en-cours.partiel &&
+            pg_restore -f /dev/null /backups/en-cours.partiel &&
+            mv /backups/en-cours.partiel "$$fichier"
+          then
+            printf '{"date":"%s","octets":%s}\n' "$$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$$(stat -c %s "$$fichier")" > /etat/derniere.tmp &&
+              mv /etat/derniere.tmp /etat/derniere.json
+            echo "sauvegarde relue : $$fichier"
+            find /backups -name 'coupparfait-*.dump' -mtime +14 -delete
+            sleep 86400
+          else
+            echo "sauvegarde en échec, nouvel essai dans une heure" >&2
+            sleep 3600
+          fi
+        done
     networks:
       - internal
 
@@ -325,8 +353,12 @@ services:
       CONTACT_EMAIL: ${CONTACT_EMAIL:-}
       AUTH_GOOGLE_ID: ${AUTH_GOOGLE_ID:-}
       AUTH_GOOGLE_SECRET: ${AUTH_GOOGLE_SECRET:-}
+      # Écrit par le service `backup`, relu par la page d'administration.
+      SAUVEGARDE_ETAT: /etat-sauvegarde/derniere.json
       PORT: 3000
       HOSTNAME: 0.0.0.0
+    volumes:
+      - etat-sauvegarde:/etat-sauvegarde:ro
     # Aucun port publié : voir la remarque du service `server`.
     # ports:
     #   - '127.0.0.1:3000:3000'
@@ -352,6 +384,10 @@ services:
 
 volumes:
   db-data:
+    driver: local
+
+  # Un seul petit fichier : quand la dernière sauvegarde a réussi, et son poids.
+  etat-sauvegarde:
     driver: local
 
   # La paire DKIM, fabriquée au premier démarrage du MTA. À conserver : la

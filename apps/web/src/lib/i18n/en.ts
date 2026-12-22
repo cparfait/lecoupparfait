@@ -7496,6 +7496,7 @@ export const en: Dictionary = {
 
   admin: {
     gigabytes: '{n} GB',
+    megabytes: '{n} MB',
     hourOfDay: '{n}:00',
     title: 'Administration',
     blurb:
@@ -7697,6 +7698,10 @@ export const en: Dictionary = {
     puzzlesInStock: '{n} puzzles in stock',
     services: 'Services',
     database: 'Database',
+    backup: 'Backup',
+    backupLast: 'checked on {date}, {taille}',
+    backupLate: 'last one: {date}, {taille}',
+    backupNone: 'no backup found',
     analysisEngine: 'Analysis engine',
     engineAnswers: 'answers the diagnostic',
     engineDown: 'unreachable — analyses fall back to the browser',
@@ -7717,6 +7722,7 @@ export const en: Dictionary = {
     sizeWithTables: '{taille} in total, of which {tables} of tables ({part} %)',
     ok: 'ok',
     missing: 'missing',
+    late: 'late',
     toolsTracked: 'Tools tracked',
     toolsTrackedNote: 'engines, data, assets, libraries',
     libraries: 'Libraries',
