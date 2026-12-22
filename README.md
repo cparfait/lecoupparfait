@@ -68,6 +68,10 @@ entièrement navigable au clavier.
 | **Voix du coach**      | narration de toutes les explications, avec réécoute. Voix neuronale Piper si elle est installée, sinon celle du navigateur.                                                                                                                                                                                                |
 | **Mémo avant le coup** | quatre questions sous l'échiquier : ce que son coup a changé, ce qu'il attaque, ce que ton coup laisse en prise, ce que tient son coup le plus méchant. C'est la seule aide qui **ne consulte pas le moteur** — elle ne répond à aucune question, elle les pose — et donc la seule qui reste disponible en partie classée. |
 
+Et le **coach** (`/progresser/coach`) suit tes comptes Chess.com et Lichess : il
+lit tes nouvelles parties, les analyse même quand le site est fermé, range tes
+fautes dans les erreurs à revoir et te dit quoi travailler d'abord.
+
 Chacune se coupe d'un clic depuis les préférences ou depuis la partie. C'est
 le but : on s'en sert le temps d'acquérir le réflexe, puis on s'en passe.
 

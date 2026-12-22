@@ -41,6 +41,7 @@ import {
   Monitor,
   MonitorDown,
   Puzzle,
+  Radar,
   RotateCcw,
   Scale,
   Settings,
@@ -293,6 +294,15 @@ export const SECTIONS: SectionNav[] = [
         labelKey: 'nav.puzzleRush',
         icon: Timer,
         hintKey: 'nav.puzzleRushHint',
+        groupe: 'entrainer',
+      },
+      // Avant les erreurs à revoir, qu'il remplit : il lit les parties jouées
+      // sur Chess.com et Lichess et dit quoi travailler.
+      {
+        href: '/progresser/coach',
+        labelKey: 'coach.nav',
+        icon: Radar,
+        hintKey: 'coach.navHint',
         groupe: 'entrainer',
       },
       // Ses propres fautes, après les positions des autres : même geste que

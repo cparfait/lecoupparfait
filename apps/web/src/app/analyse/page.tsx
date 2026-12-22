@@ -375,6 +375,24 @@ function ImportScreen({
     [book, locale, notation, onStart, onDone, onError, onSide, t],
   )
 
+  /*
+    `?enregistree=<id>` rouvre une analyse du compte : c'est le lien que donne
+    la page du coach. On attend le livre d'ouvertures et les réglages, sans quoi
+    le rapport serait rédigé sans nom d'ouverture et dans la langue par défaut.
+  */
+  const reglagesLus = usePreferences((state) => state.hydrated)
+  const enregistreeOuverte = useRef(false)
+  useEffect(() => {
+    if (enregistreeOuverte.current || !book || !reglagesLus) return
+    const id = new URLSearchParams(window.location.search).get('enregistree')
+    if (!id) return
+    enregistreeOuverte.current = true
+    // Retiré de l'adresse : recharger, ou revenir à l'accueil de l'analyse, ne
+    // doit pas rouvrir la partie qu'on vient de fermer.
+    window.history.replaceState(window.history.state, '', window.location.pathname)
+    void ouvrirEnregistree(id)
+  }, [book, reglagesLus, ouvrirEnregistree])
+
   /**
    * L'analyse ne part plus toute seule.
    *

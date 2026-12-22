@@ -65,6 +65,9 @@ export * from './notifications.ts'
 // Erreurs à revoir : relevé et boîtes de Leitner
 export * from './revision.ts'
 
+// Le bilan du coach sur les parties jouées ailleurs
+export * from './coach.ts'
+
 // Position de départ standard.
 export const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
 

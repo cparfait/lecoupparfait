@@ -573,12 +573,22 @@ const GRADE_THRESHOLDS: Record<GamePhase, [number, number, number]> = {
   endgame: [82, 68, 54],
 }
 
-function gradeOf(phase: GamePhase, accuracy: number): PhaseGrade['grade'] {
+/** La note d'une précision, au barème de sa phase. */
+export function gradeOf(phase: GamePhase, accuracy: number): PhaseGrade['grade'] {
   const [a, b, c] = GRADE_THRESHOLDS[phase]
   if (accuracy >= a) return 'A'
   if (accuracy >= b) return 'B'
   if (accuracy >= c) return 'C'
   return 'D'
+}
+
+/**
+ * De combien une précision dépasse ce qu'on attend dans sa phase — négatif
+ * quand elle reste en dessous. C'est ce qui permet de comparer une ouverture à
+ * une finale.
+ */
+export function ecartALaPhase(phase: GamePhase, accuracy: number): number {
+  return accuracy - GRADE_THRESHOLDS[phase][1]
 }
 
 /**

@@ -232,6 +232,7 @@ services:
       ENGINE_DEFAULT_DEPTH: ${ENGINE_DEFAULT_DEPTH:-24}
       ENGINE_MAX_DEPTH: ${ENGINE_MAX_DEPTH:-34}
       ENGINE_MAX_QUEUE: ${ENGINE_MAX_QUEUE:-16}
+      COACH_PROFONDEUR: ${COACH_PROFONDEUR:-16}
       # Le serveur compte ses requêtes par adresse, et il n'en voit jamais une
       # vraie : il y a toujours quelque chose devant lui — la passerelle
       # `/api/analyse` du conteneur web, et le relais d'entrée. Sans ce

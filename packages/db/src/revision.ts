@@ -2,25 +2,30 @@
  * Les erreurs à revoir, côté serveur : relever les fautes d'une analyse et
  * les ranger dans `mistake_reviews`.
  *
- * Deux portes y mènent, et elles appellent la même fonction :
+ * Trois portes y mènent, et elles rangent de la même façon :
  *
  *  - l'enregistrement d'une analyse (`POST /api/analyses`), au moment où les
  *    évaluations arrivent ;
  *  - le rattrapage (`GET /api/revoir`), pour les analyses rangées avant que
- *    cette fonction existe, ou dont le relevé a échoué.
+ *    cette fonction existe, ou dont le relevé a échoué ;
+ *  - le coach (`apps/server/src/coach.ts`), qui analyse seul les parties jouées
+ *    ailleurs. Il relève dans un fil à part et n'appelle ici que le rangement.
  *
  * Le relevé lui-même est dans le cœur (`releverLesErreurs`) : ici, on ne fait
  * que lire et écrire.
  */
 
-import { and, eq, mistakeReviews, savedAnalyses, type Database } from '@coupparfait/db'
+import { and, eq } from 'drizzle-orm'
 import {
   ajouterJours,
   premiereEcheance,
   releverLesErreurs,
   type Jour,
+  type PositionARevoir,
   type PositionAnalysis,
 } from '@coupparfait/core'
+import type { Database } from './index.ts'
+import { mistakeReviews, savedAnalyses } from './schema.ts'
 
 /**
  * Le jour du serveur, en UTC.
@@ -41,15 +46,7 @@ export interface AnalyseARelever {
   lecteur: string | null
 }
 
-/**
- * Relève les fautes d'une analyse, les range, et marque l'analyse comme lue.
- *
- * Une position déjà connue — la même faute dans une autre partie, ou la même
- * partie réanalysée plus profond — n'est pas réécrite : elle garde sa boîte.
- * Réanalyser ne doit pas remettre à zéro ce qu'on a déjà appris.
- *
- * Rend le nombre de fautes relevées.
- */
+/** Relève les fautes d'une analyse, puis les range. Rend leur nombre. */
 export async function releverEtRanger(
   database: Database,
   userId: string,
@@ -61,7 +58,23 @@ export async function releverEtRanger(
     positions: (Array.isArray(analyse.positions) ? analyse.positions : []) as PositionAnalysis[],
     lecteur: analyse.lecteur === 'w' || analyse.lecteur === 'b' ? analyse.lecteur : null,
   })
+  await rangerLeReleve(database, userId, analyse.id, releve)
+  return releve.length
+}
 
+/**
+ * Range des fautes déjà relevées, et marque leur analyse comme lue.
+ *
+ * Une position déjà connue — la même faute dans une autre partie, ou la même
+ * partie réanalysée plus profond — n'est pas réécrite : elle garde sa boîte.
+ * Réanalyser ne doit pas remettre à zéro ce qu'on a déjà appris.
+ */
+export async function rangerLeReleve(
+  database: Database,
+  userId: string,
+  analysisId: string,
+  releve: readonly PositionARevoir[],
+): Promise<void> {
   if (releve.length > 0) {
     // La veille du jour du serveur, et non le jour même : le joueur est
     // peut-être encore la veille chez lui, à l'ouest de Greenwich. Une
@@ -72,7 +85,7 @@ export async function releverEtRanger(
       .values(
         releve.map((faute) => ({
           userId,
-          analysisId: analyse.id,
+          analysisId,
           ply: faute.ply,
           fen: faute.fen,
           playedSan: faute.joueSan,
@@ -92,9 +105,7 @@ export async function releverEtRanger(
   await database
     .update(savedAnalyses)
     .set({ revisionsExtraites: true })
-    .where(and(eq(savedAnalyses.id, analyse.id), eq(savedAnalyses.userId, userId)))
-
-  return releve.length
+    .where(and(eq(savedAnalyses.id, analysisId), eq(savedAnalyses.userId, userId)))
 }
 
 /**
