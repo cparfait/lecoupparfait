@@ -17,7 +17,7 @@
 import { useEffect, useState } from 'react'
 import type { Color } from 'chess.js'
 import { Bot, ChevronDown, ChevronUp, Loader2, Swords, Users } from 'lucide-react'
-import { SectionTitle } from '@/components/ui/index.tsx'
+import { SectionTitle, Skeleton } from '@/components/ui/index.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 
@@ -99,6 +99,9 @@ export function MesParties({
     }
   }, [identite])
 
+  // La place de la liste est tenue pendant qu'on la lit : tout le reste de la
+  // page descendait d'un coup quand elle arrivait.
+  if (identite !== null && parties === null) return <Skeleton className="h-[322px] w-full" />
   if (!identite || parties === null || parties.length === 0) return null
 
   return (

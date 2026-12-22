@@ -640,7 +640,9 @@ function ImportScreen({
           </div>
         )}
 
-        <div className="border-t border-line/60 px-5 py-4">
+        {/* Sur téléphone, la profondeur et le bouton attendent une partie : un
+            réglage sans objet et un bouton éteint prenaient un tiers d'écran. */}
+        <div className={clsx('border-t border-line/60 px-5 py-4', !parsed && 'max-md:hidden')}>
           <label htmlFor="depth" className="mb-2 flex items-baseline justify-between text-sm">
             <span className="font-medium">{t('analysis.depthLabel')}</span>
             <span className="tabular-nums text-muted">{t('analysis.halfMoves', { n: depth })}</span>
@@ -660,7 +662,12 @@ function ImportScreen({
           <p className="mt-1.5 text-xs text-faint">{t('analysis.depthHint')}</p>
         </div>
 
-        <div className="border-t border-line/60 p-5">
+        <div
+          className={clsx(
+            'border-t border-line/60 p-5',
+            !parsed && !running && !input.trim() && 'max-md:hidden',
+          )}
+        >
           {/* La partie transmise s'annonce, puisqu'elle ne se lance plus seule.
               Sans cette ligne, on arrive sur un champ pré-rempli sans savoir
               d'où il sort ni ce qu'on attend de nous. */}
