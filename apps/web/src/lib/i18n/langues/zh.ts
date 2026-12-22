@@ -372,6 +372,43 @@ export const zh: Traduction = {
     cancel: '取消',
   },
 
+  lichess: {
+    title: '在 Lichess 上下棋',
+    intro: '不离开这个棋盘，就能与真人对弈。',
+    blurb: '用免费的 Lichess 账号，随时与真人对弈。',
+    detail: '10 到 30 分钟 · 休闲或计分',
+    link: '关联我的 Lichess 账号',
+    linkHint: 'Lichess 免费且无广告，只会请求一次授权。',
+    signUp: '还没有账号？注册一个',
+    linkedAs: '已关联 {pseudo}',
+    unlink: '取消关联',
+    linkErrors: {
+      refusee: '你拒绝了授权，账号未关联。',
+      echec: '关联没有成功，请重试。',
+      expiree: '授权已过期，请重新关联账号。',
+      appli: '请更新应用后再关联账号。',
+    },
+    ongoing: '你正在进行的对局',
+    stakes: '对局类型',
+    ratedHint: '计入你的 Lichess 等级分。',
+    noHelp: '没有教练和提示：这是 Lichess 的规则。',
+    searchErrors: {
+      reseau: 'Lichess 没有响应，请检查网络。',
+      attendre: 'Lichess 要求暂停，请一分钟后再试。',
+      refus: 'Lichess 拒绝了匹配。你可能还有别的对局在进行。',
+      personne: '暂时没有对手。请重试，或换个时间设置。',
+    },
+    newSearch: '重新匹配',
+    notFound: '这局棋无法在这里进行。',
+    firstMove: '轮到你了：请尽快走棋',
+    reconnecting: '正在重新连接 Lichess…',
+    moveFailed: '你的着法没有送达，请再走一次。',
+    actionFailed: 'Lichess 没有接受，请重试。',
+    claimWin: '宣布获胜',
+    abort: '取消对局',
+    aborted: '对局已取消，没有影响。',
+  },
+
   friendGame: {
     title: '与人对弈',
     spectating: '你正在观看这局棋。可以在聊天中发言，但不能走棋。',
@@ -496,6 +533,11 @@ export const zh: Traduction = {
       '每步之后棋盘会翻转，让双方都从自己一侧看。翻转前停一秒，好看清刚走的棋。手机放在两人中间时很方便。',
   },
 
+  today: {
+    title: '今天',
+    pointsAria: '今日得分',
+  },
+
   myGames: {
     yourUsernameOn: '你的 {service} 用户名',
     vsComputer: '与电脑对弈',
@@ -546,8 +588,17 @@ export const zh: Traduction = {
 
   leaderboard: {
     unavailable: '排行榜不可用',
+    unavailableHint: '稍后恢复。网站其他部分正常。',
     empty: '排行榜上还没有人',
+    intro: '采用 Glicko-2 等级分，与大型平台相同。至少下 {n} 局才会上榜。',
     gamesAndWinRate: '{n} 盘 · 胜率 {taux}%',
+    emptyHint: '用这种时间设置下 {n} 局计分对局即可上榜。双方都需要账号。',
+    conservativeBefore: '排名使用',
+    conservativeStrong: '保守等级分',
+    conservativeAfter:
+      ' — 会减去两个标准差。刚赢三局的棋手水平还很难确定，不会马上排到第一。经常下棋能降低不确定性，名次也会上升。',
+    provisionalNote:
+      '问号表示等级分还是暂定的，变动较大。大约十局后会更准确；如果对手与你水平相差很远，则需要更多。',
   },
 
   verify: {
@@ -787,6 +838,8 @@ export const zh: Traduction = {
   learn: {
     title: '学习',
     subtitle: '引导课程，按你的节奏，配棋盘与语音。',
+    chaptersCount: '章节：{n}',
+    chapterHeading: '第 {n} 章',
     palierTitle: '你的段位',
     ecouteTitle: '收听课程',
     seanceTitle: '训练对局',
@@ -1317,7 +1370,23 @@ export const zh: Traduction = {
   },
 
   password: {
+    title: '忘记密码',
+    disabled: '此服务器未开启邮件找回。',
+    intro: '输入账号邮箱，我们会发送链接供你设置新密码。',
+    notPossible: '这里暂时无法使用',
+    notPossibleHint: '此服务器目前不发送邮件，因此无法给你发链接。',
+    askTheHost: '请联系本站的管理者，对方可以帮你恢复登录。你的密码没有改变。',
+    backToSignIn: '返回登录',
+    sent: '已发送',
+    sentBody: '如果该地址属于某个账号，链接已在路上。有效期一小时。',
+    checkSpam: '几分钟后还没收到？看看垃圾邮件。',
+    emailLabel: '邮箱地址',
+    emailHint: '你注册时填写的地址。',
+    sending: '正在发送…',
+    sendLink: '发送链接',
+    requestFailed: '请求失败。',
     serverUnreachable: '无法连接服务器。',
+    noEmailNote: '只有邮箱已确认的账号才能找回。',
   },
 
   profile: {
@@ -1583,6 +1652,30 @@ export const zh: Traduction = {
     reviewLastGame: '复盘上一盘棋',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} 分',
+    title: '今天',
+    questsDone: '任务：{faites} / {total} · {xp} / {max} 分 · 下一个局面午夜到来',
+    oneQuestDone: '任务：{faites} / {total} · {xp} / {max} 分 · 下一个局面午夜到来',
+    drawing: '正在抽取今天的局面…',
+    unavailable: '每日挑战不可用：题库可能尚未导入。',
+    hint: '一道与你水平相当的共同挑战和三项任务，午夜截止。',
+    doneToday: '每日挑战已完成',
+    harder: '更难：',
+    otherQuests: '今天的其他任务',
+    pointsAria: '今日得分',
+    collapse: '收起每日挑战',
+    done: '挑战完成',
+    findTheMove: '找出制胜的一步',
+    tierLevel: '{tranche} · {cote} 级',
+    levelOnly: '{cote} 级',
+    comeBackTomorrow: ' · 明天再来',
+    onePosition: ' · 只有一个局面',
+    needsAccount: '每日挑战需要账号，免费且无广告。',
+    needsAccountHint:
+      '所有人都是同一题，并计入你的连续天数：没有账号就无法记录。下棋、学习和分析不需要账号。',
+  },
+
   auth: {
     signIn: '登录',
     signUp: '创建账号',
@@ -1805,10 +1898,43 @@ export const zh: Traduction = {
   },
 
   studies: {
+    noChapterShort: '没有章节',
+    defaultChapterTitle: '第 {n} 章',
+    title: '我的研究',
+    hint: '保存带笔记的局面：你的开局、想弄懂的一局棋、一个残局主题。',
+    needsAccount: '研究功能需要账号',
+    needsAccountHint: '研究属于你，下次还要能找到，所以需要知道是谁的。',
     createFailed: '无法创建。',
+    newTitlePlaceholder: '研究标题：“我对付 1.e4 的防御”',
+    newTitleAria: '新研究的标题',
     create: '创建',
+    empty: '还没有研究。从最有用的开始：你在下却还没弄懂的开局。',
+    chapters: '章节：{n}',
+    oneChapter: '章节：{n}',
+    updatedOn: ' · 更新于： ',
+    shareable: '通过链接分享',
+    private: '私密',
+    shareableShort: '已分享',
+    linkCopied: '链接已复制。',
+    linkCopiedHint: '打开链接的人现在可以看到这份研究。',
+    copyRefused: '复制被拒绝。',
+    copyRefusedHint: '请手动选择地址。',
+    notFound: '找不到研究',
+    notFoundHint: '它不存在，或者作者没有分享。',
+    noMoveYet: '还没有着法。',
+    noNoteOnMove: '这步棋没有笔记。',
     copiedShort: '链接已复制',
     share: '分享',
+    playMoves: '在棋盘上走棋，着法会加入本章。',
+    browseMoves: '浏览本章的着法。',
+    addChapter: '先添加一章：一个局面及其后续。',
+    noChapter: '这份研究还没有章节。',
+    commentedMove: '这步棋有笔记',
+    noteOnStart: '起始局面的笔记',
+    noteOnMove: '这步棋的笔记',
+    notePlaceholder: '为什么走这步？它在准备什么？',
+    noteAria: '着法笔记',
+    deleteChapter: '删除本章',
   },
 
   reset: {
@@ -2050,6 +2176,7 @@ export const zh: Traduction = {
     computer: '与电脑对弈',
     computerDesc: '二十五个等级，从最初一步到特级大师。',
     watch: '观看一局',
+    forgotten: '忘记密码',
     elo: '等级分计算器',
     tools: '工具',
     draw: '抽签',

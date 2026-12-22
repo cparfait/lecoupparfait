@@ -352,6 +352,43 @@ export const is: Traduction = {
     cancel: 'Hætta við',
   },
 
+  lichess: {
+    title: 'Tefla á Lichess',
+    intro: 'Alvöru andstæðingar án þess að yfirgefa þetta borð.',
+    blurb: 'Alvöru andstæðingar allan sólarhringinn, með ókeypis Lichess-aðgangi.',
+    detail: '10 til 30 mínútur · vináttuskák eða stigaskák',
+    link: 'Tengja Lichess-aðganginn minn',
+    linkHint: 'Lichess er ókeypis og án auglýsinga. Það biður um leyfi aðeins einu sinni.',
+    signUp: 'Ekki með aðgang? Stofnaðu hann',
+    linkedAs: 'Tengt við {pseudo}',
+    unlink: 'Aftengja',
+    linkErrors: {
+      refusee: 'Þú hafnaðir aðgangi. Aðgangurinn þinn er ekki tengdur.',
+      echec: 'Tengingin tókst ekki. Reyndu aftur.',
+      expiree: 'Leyfið er útrunnið. Tengdu aðganginn aftur.',
+      appli: 'Uppfærðu forritið til að tengja aðganginn.',
+    },
+    ongoing: 'Skákir þínar í gangi',
+    stakes: 'Tegund skákar',
+    ratedHint: 'Telur í Lichess-stigin þín.',
+    noHelp: 'Engin þjálfun eða vísbendingar: svona eru reglur Lichess.',
+    searchErrors: {
+      reseau: 'Lichess svarar ekki. Athugaðu tenginguna.',
+      attendre: 'Lichess biður um hlé. Reyndu eftir mínútu.',
+      refus: 'Lichess hafnaði leitinni. Þú ert kannski með aðra skák í gangi.',
+      personne: 'Enginn í bili. Reyndu aftur eða breyttu tímamörkum.',
+    },
+    newSearch: 'Ný leit',
+    notFound: 'Ekki er hægt að tefla þessa skák hér.',
+    firstMove: 'Þú átt leik: leiktu fljótlega',
+    reconnecting: 'Tengist Lichess aftur…',
+    moveFailed: 'Leikurinn barst ekki. Leiktu hann aftur.',
+    actionFailed: 'Lichess samþykkti þetta ekki. Reyndu aftur.',
+    claimWin: 'Krefjast sigurs',
+    abort: 'Hætta við skákina',
+    aborted: 'Hætt var við skákina, án afleiðinga.',
+  },
+
   friendGame: {
     title: 'Tefla við einhvern',
     spectating: 'Þú horfir á þessa skák. Þú getur skrifað í spjallið en ekki leikið.',
@@ -479,6 +516,11 @@ export const is: Traduction = {
       'Borðið snýst eftir hvern leik svo hver sjái það frá sinni hlið. Það bíður í sekúndu svo leikurinn sjáist. Hentugt með síma á milli ykkar.',
   },
 
+  today: {
+    title: 'Í dag',
+    pointsAria: 'Stig dagsins',
+  },
+
   myGames: {
     yourUsernameOn: 'nafnið þitt á {service}',
     vsComputer: 'Gegn tölvunni',
@@ -529,8 +571,18 @@ export const is: Traduction = {
 
   leaderboard: {
     unavailable: 'Stigataflan er ekki tiltæk',
+    unavailableHint: 'Kemur aftur rétt strax. Annað á síðunni virkar.',
     empty: 'Enginn á stigatöflunni enn',
+    intro: 'Glicko-2 stig eins og á stóru síðunum. Þú þarft minnst {n} skákir til að birtast.',
     gamesAndWinRate: 'Skákir: {n} · sigrar: {taux}%',
+    emptyHint:
+      'Tefldu {n} stigaskákir með þessum tímamörkum til að birtast hér. Báðir þurfa aðgang.',
+    conservativeBefore: 'Röðin notar',
+    conservativeStrong: 'varfærin stig',
+    conservativeAfter:
+      ' — tvö staðalfrávik eru dregin frá. Styrkur þess sem hefur nýlega unnið þrjár skákir er enn óviss og fyrsta sætið kemur ekki strax. Regluleg taflmennska minnkar óvissuna og færir þig upp.',
+    provisionalNote:
+      'Spurningarmerkið þýðir bráðabirgðastig: þau hreyfast enn mikið. Um tíu skákir þarf til að festa þau, fleiri við andstæðinga fjarri þínu stigi.',
   },
 
   verify: {
@@ -747,6 +799,8 @@ export const is: Traduction = {
 
   learn: {
     title: 'Læra',
+    chaptersCount: 'kaflar: {n}',
+    chapterHeading: 'Kafli {n}',
     palierTitle: 'Þrepið þitt',
     ecouteTitle: 'Hlusta á námsefnið',
     seanceTitle: 'Æfingaskák',
@@ -1276,7 +1330,24 @@ export const is: Traduction = {
   },
 
   password: {
+    title: 'Gleymt lykilorð',
+    disabled: 'Endurheimt með tölvupósti er ekki virk á þessum þjóni.',
+    intro: 'Skrifaðu netfang aðgangsins: við sendum tengil til að velja nýtt lykilorð.',
+    notPossible: 'Ekki hægt hér enn',
+    notPossibleHint: 'Þjónninn sendir ekki tölvupóst núna og getur því ekki sent tengil.',
+    askTheHost:
+      'Skrifaðu þeim sem hýsir síðuna: hægt er að veita þér aðgang á ný. Lykilorðið þitt er óbreytt.',
+    backToSignIn: 'Aftur í innskráningu',
+    sent: 'Sent',
+    sentBody: 'Ef netfangið tilheyrir aðgangi er tengill á leiðinni. Hann gildir í klukkustund.',
+    checkSpam: 'Ekkert eftir nokkrar mínútur? Kíktu í ruslpóstinn.',
+    emailLabel: 'Netfang',
+    emailHint: 'Það sem þú gafst upp við skráningu.',
+    sending: 'Sendi…',
+    sendLink: 'Senda tengilinn',
+    requestFailed: 'Beiðnin mistókst.',
     serverUnreachable: 'Ekki næst í þjóninn.',
+    noEmailNote: 'Aðeins er hægt að endurheimta aðgang með staðfestu netfangi.',
   },
 
   profile: {
@@ -1543,6 +1614,30 @@ export const is: Traduction = {
     reviewLastGame: 'Fara yfir síðustu skákina',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} stig',
+    title: 'Í dag',
+    questsDone: 'Verkefni: {faites} / {total} · {xp} / {max} stig · næsta staða kemur á miðnætti',
+    oneQuestDone: 'Verkefni: {faites} / {total} · {xp} / {max} stig · næsta staða kemur á miðnætti',
+    drawing: 'Dreg stöðu dagsins…',
+    unavailable: 'Þraut dagsins er ekki tiltæk: þrautasafnið er kannski ekki komið inn.',
+    hint: 'Ein sameiginleg þraut á þínu stigi og þrjú verkefni, til miðnættis.',
+    doneToday: 'Þraut dagsins lokið',
+    harder: 'Erfiðara:',
+    otherQuests: 'Önnur verkefni dagsins',
+    pointsAria: 'Stig dagsins',
+    collapse: 'Fella saman þraut dagsins',
+    done: 'Þraut lokið',
+    findTheMove: 'Finndu vinningsleikinn',
+    tierLevel: '{tranche} · stig {cote}',
+    levelOnly: 'Stig {cote}',
+    comeBackTomorrow: ' · komdu aftur á morgun',
+    onePosition: ' · ein staða',
+    needsAccount: 'Þraut dagsins þarf aðgang, ókeypis og án auglýsinga.',
+    needsAccountHint:
+      'Hún er sú sama fyrir alla og telur í rununa þína: án aðgangs er engum hægt að eigna hana. Tafl, nám og greining eru áfram opin.',
+  },
+
   auth: {
     signIn: 'Innskráning',
     signUp: 'Nýskráning',
@@ -1767,10 +1862,44 @@ export const is: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Enginn kafli',
+    defaultChapterTitle: 'Kafli {n}',
+    title: 'Rannsóknir mínar',
+    hint: 'Geymdu skýrðar stöður: byrjanir þínar, skák til að skilja, endataflsþema.',
+    needsAccount: 'Rannsóknir þurfa aðgang',
+    needsAccountHint: 'Rannsókn er þín og á að vera hér næst: við þurfum að vita hver á hana.',
     createFailed: 'Ekki tókst að búa til.',
+    newTitlePlaceholder: 'Titill: „Vörnin mín gegn 1.e4“',
+    newTitleAria: 'Titill nýrrar rannsóknar',
     create: 'Búa til',
+    empty:
+      'Engin rannsókn enn. Byrjaðu á þeirri gagnlegustu: byrjuninni sem þú teflir en skilur ekki enn.',
+    chapters: 'kaflar: {n}',
+    oneChapter: 'kaflar: {n}',
+    updatedOn: ' · uppfært: ',
+    shareable: 'Deilt með tengli',
+    private: 'Einka',
+    shareableShort: 'Deilt',
+    linkCopied: 'Tengill afritaður.',
+    linkCopiedHint: 'Sá sem opnar tengilinn sér nú rannsóknina.',
+    copyRefused: 'Afritun hafnað.',
+    copyRefusedHint: 'Veldu slóðina handvirkt.',
+    notFound: 'Rannsókn fannst ekki',
+    notFoundHint: 'Hún er ekki til eða höfundur hefur ekki deilt henni.',
+    noMoveYet: 'Enginn leikur enn.',
+    noNoteOnMove: 'Engin athugasemd við þennan leik.',
     copiedShort: 'Tengill afritaður',
     share: 'Deila',
+    playMoves: 'Leiktu á borðinu: leikirnir bætast við kaflann.',
+    browseMoves: 'Flettu leikjum kaflans.',
+    addChapter: 'Bættu við kafla til að byrja: staða og það sem á eftir kemur.',
+    noChapter: 'Enginn kafli er enn í þessari rannsókn.',
+    commentedMove: 'Athugasemd er við þennan leik',
+    noteOnStart: 'Athugasemd við upphafsstöðuna',
+    noteOnMove: 'Athugasemd við þennan leik',
+    notePlaceholder: 'Hvers vegna þessi leikur? Hvað undirbýr hann?',
+    noteAria: 'Athugasemd við leikinn',
+    deleteChapter: 'Eyða þessum kafla',
   },
 
   reset: {
@@ -2013,6 +2142,7 @@ export const is: Traduction = {
     computer: 'Gegn tölvunni',
     computerDesc: 'Stilltir andstæðingar, frá allra fyrsta leik upp í stórmeistara.',
     watch: 'Horfa á skák',
+    forgotten: 'Gleymt lykilorð',
     elo: 'Elo-reiknivél',
     tools: 'Verkfæri',
     draw: 'Hlutkesti',

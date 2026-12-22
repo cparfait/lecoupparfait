@@ -381,6 +381,43 @@ export const hu: Traduction = {
     cancel: 'Mégse',
   },
 
+  lichess: {
+    title: 'Játék a Lichessen',
+    intro: 'Valódi ellenfelek, anélkül hogy elhagynád ezt a táblát.',
+    blurb: 'Valódi ellenfelek bármikor, ingyenes Lichess-fiókkal.',
+    detail: '10–30 perc · barátságos vagy értékelt',
+    link: 'Lichess-fiókom összekapcsolása',
+    linkHint: 'A Lichess ingyenes és reklámmentes. Egyszer kér engedélyt.',
+    signUp: 'Még nincs fiókod? Hozz létre egyet',
+    linkedAs: 'Összekapcsolva: {pseudo}',
+    unlink: 'Leválasztás',
+    linkErrors: {
+      refusee: 'Elutasítottad a hozzáférést. A fiókod nincs összekapcsolva.',
+      echec: 'Az összekapcsolás nem sikerült. Próbáld újra.',
+      expiree: 'Az engedély lejárt. Kapcsold össze újra a fiókodat.',
+      appli: 'Frissítsd az alkalmazást a fiókod összekapcsolásához.',
+    },
+    ongoing: 'Folyamatban lévő játszmáid',
+    stakes: 'A játszma típusa',
+    ratedHint: 'Beleszámít a Lichess-értékszámodba.',
+    noHelp: 'Nincs edző és tipp: ezek a Lichess szabályai.',
+    searchErrors: {
+      reseau: 'A Lichess nem válaszol. Ellenőrizd a kapcsolatot.',
+      attendre: 'A Lichess szünetet kér. Próbáld egy perc múlva.',
+      refus: 'A Lichess elutasította a keresést. Talán fut egy másik játszmád.',
+      personne: 'Most senki sincs. Próbáld újra, vagy válts időbeosztást.',
+    },
+    newSearch: 'Új keresés',
+    notFound: 'Ez a játszma itt nem játszható.',
+    firstMove: 'Te jössz: lépj hamar',
+    reconnecting: 'Újracsatlakozás a Lichesshez…',
+    moveFailed: 'A lépésed nem ért célba. Lépd meg újra.',
+    actionFailed: 'A Lichess nem fogadta el. Próbáld újra.',
+    claimWin: 'Győzelem igénylése',
+    abort: 'Játszma törlése',
+    aborted: 'Játszma törölve, következmény nélkül.',
+  },
+
   friendGame: {
     title: 'Játék valaki ellen',
     spectating: 'Ezt a játszmát nézed. Írhatsz a csevegésbe, de nem játszhatsz.',
@@ -510,6 +547,11 @@ export const hu: Traduction = {
       'A tábla minden lépés után megfordul, hogy mindenki a saját oldaláról lássa. Egy másodpercet vár, hogy látszódjon a lépés. Hasznos, ha a telefon köztetek fekszik.',
   },
 
+  today: {
+    title: 'Ma',
+    pointsAria: 'A mai pontok',
+  },
+
   myGames: {
     yourUsernameOn: 'a neved itt: {service}',
     vsComputer: 'A gép ellen',
@@ -561,8 +603,19 @@ export const hu: Traduction = {
 
   leaderboard: {
     unavailable: 'A ranglista nem érhető el',
+    unavailableHint: 'Hamarosan visszatér. Az oldal többi része működik.',
     empty: 'Még senki sincs a ranglistán',
+    intro:
+      'Glicko-2 értékszám, mint a nagy platformokon. Legalább {n} játszma kell, hogy megjelenj itt.',
     gamesAndWinRate: '{n} játszma · {taux}% győzelem',
+    emptyHint:
+      'Játssz {n} értékelt játszmát ezzel az időbeosztással, hogy megjelenj itt. Mindkét játékosnak fiók kell.',
+    conservativeBefore: 'A sorrend alapja egy',
+    conservativeStrong: 'óvatos értékszám',
+    conservativeAfter:
+      ' — két szórást levonunk belőle. Aki épp három játszmát nyert, annak a szintje még bizonytalan, ezért nem kerül rögtön az élre. A rendszeres játék csökkenti a bizonytalanságot, és feljebb visz.',
+    provisionalNote:
+      'A kérdőjel ideiglenes értékszámot jelez: még sokat mozog. Körülbelül tíz játszma pontosítja, a szintedtől távoli ellenfelekkel több.',
   },
 
   verify: {
@@ -811,6 +864,8 @@ export const hu: Traduction = {
   learn: {
     title: 'Tanulás',
     subtitle: 'Vezetett leckék, a te tempódban, táblával és hanggal.',
+    chaptersCount: '{n} fejezet',
+    chapterHeading: '{n}. fejezet',
     palierTitle: 'A szinted',
     ecouteTitle: 'A tananyag meghallgatása',
     seanceTitle: 'Edzőjátszma',
@@ -1367,7 +1422,24 @@ export const hu: Traduction = {
   },
 
   password: {
+    title: 'Elfelejtett jelszó',
+    disabled: 'Az e-mailes helyreállítás ezen a szerveren nincs bekapcsolva.',
+    intro: 'Add meg a fiókod címét: küldünk egy linket az új jelszóhoz.',
+    notPossible: 'Itt még nem lehetséges',
+    notPossibleHint: 'Ez a szerver most nem küld e-mailt, így linket sem tud küldeni.',
+    askTheHost:
+      'Írj annak, aki az oldalt üzemelteti: vissza tudja adni a hozzáférést. A jelszavad nem változott.',
+    backToSignIn: 'Vissza a bejelentkezéshez',
+    sent: 'Elküldve',
+    sentBody: 'Ha a cím egy fiókhoz tartozik, a link úton van. Egy óráig érvényes.',
+    checkSpam: 'Pár perc után sincs semmi? Nézd meg a levélszemetet.',
+    emailLabel: 'E-mail-cím',
+    emailHint: 'Amit a regisztrációkor megadtál.',
+    sending: 'Küldés…',
+    sendLink: 'Link küldése',
+    requestFailed: 'A kérés nem sikerült.',
     serverUnreachable: 'A szerver nem érhető el.',
+    noEmailNote: 'Csak megerősített című fiók állítható helyre.',
   },
 
   profile: {
@@ -1642,6 +1714,32 @@ export const hu: Traduction = {
     reviewLastGame: 'Az utolsó játszmád átnézése',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} pont',
+    title: 'Ma',
+    questsDone:
+      'Feladatok: {faites} / {total} · {xp} / {max} pont · a következő állás éjfélkor jön',
+    oneQuestDone:
+      'Feladatok: {faites} / {total} · {xp} / {max} pont · a következő állás éjfélkor jön',
+    drawing: 'A mai állás sorsolása…',
+    unavailable: 'A napi feladvány nem érhető el: talán még nincs betöltve a feladványtár.',
+    hint: 'Egy közös feladvány a szinteden és három feladat, éjfélig.',
+    doneToday: 'A napi feladvány kész',
+    harder: 'Nehezebb:',
+    otherQuests: 'A nap többi feladata',
+    pointsAria: 'A mai pontok',
+    collapse: 'Napi feladvány összecsukása',
+    done: 'A feladvány kész',
+    findTheMove: 'Találd meg a nyerő lépést',
+    tierLevel: '{tranche} · {cote}. szint',
+    levelOnly: '{cote}. szint',
+    comeBackTomorrow: ' · gyere vissza holnap',
+    onePosition: ' · egyetlen állás',
+    needsAccount: 'A napi feladványhoz fiók kell, ingyenes és reklámmentes.',
+    needsAccountHint:
+      'Mindenkinek ugyanaz, és beleszámít a sorozatodba: fiók nélkül nincs kihez rendelni. Játszani, tanulni és elemezni fiók nélkül is lehet.',
+  },
+
   auth: {
     signIn: 'Bejelentkezés',
     signUp: 'Fiók létrehozása',
@@ -1868,10 +1966,44 @@ export const hu: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Nincs fejezet',
+    defaultChapterTitle: '{n}. fejezet',
+    title: 'Tanulmányaim',
+    hint: 'Őrizz meg jegyzetelt állásokat: megnyitásaidat, egy megértendő játszmát, egy végjátéktémát.',
+    needsAccount: 'A tanulmányokhoz fiók kell',
+    needsAccountHint: 'A tanulmány a tiéd, és legközelebb is meg kell lennie: tudnunk kell, kié.',
     createFailed: 'Nem sikerült létrehozni.',
+    newTitlePlaceholder: 'A tanulmány címe: „Védelmem az 1.e4 ellen”',
+    newTitleAria: 'Az új tanulmány címe',
     create: 'Létrehozás',
+    empty:
+      'Még nincs tanulmány. Kezdd a leghasznosabbal: a megnyitással, amit játszol, de még nem értesz.',
+    chapters: '{n} fejezet',
+    oneChapter: '{n} fejezet',
+    updatedOn: ' · frissítve: ',
+    shareable: 'Linkkel megosztva',
+    private: 'Privát',
+    shareableShort: 'Megosztva',
+    linkCopied: 'Link másolva.',
+    linkCopiedHint: 'Aki megnyitja a linket, látja a tanulmányt.',
+    copyRefused: 'A másolás megtagadva.',
+    copyRefusedHint: 'Jelöld ki kézzel a címet.',
+    notFound: 'A tanulmány nem található',
+    notFoundHint: 'Nem létezik, vagy a szerzője nem osztotta meg.',
+    noMoveYet: 'Még nincs lépés.',
+    noNoteOnMove: 'Ehhez a lépéshez nincs jegyzet.',
     copiedShort: 'Link másolva',
     share: 'Megosztás',
+    playMoves: 'Lépj a táblán: a lépések a fejezetbe kerülnek.',
+    browseMoves: 'Lapozd végig a fejezet lépéseit.',
+    addChapter: 'Kezdésnek adj hozzá egy fejezetet: egy állást és a folytatását.',
+    noChapter: 'Ebben a tanulmányban még nincs fejezet.',
+    commentedMove: 'Ehhez a lépéshez van jegyzet',
+    noteOnStart: 'Jegyzet a kiinduló álláshoz',
+    noteOnMove: 'Jegyzet ehhez a lépéshez',
+    notePlaceholder: 'Miért ez a lépés? Mit készít elő?',
+    noteAria: 'Jegyzet a lépéshez',
+    deleteChapter: 'Fejezet törlése',
   },
 
   reset: {
@@ -2115,6 +2247,7 @@ export const hu: Traduction = {
     computer: 'A gép ellen',
     computerDesc: 'Huszonöt szint, a legelső lépéstől a nagymesterig.',
     watch: 'Játszma megtekintése',
+    forgotten: 'Elfelejtett jelszó',
     elo: 'Élő-kalkulátor',
     tools: 'Eszközök',
     draw: 'Sorsolás',

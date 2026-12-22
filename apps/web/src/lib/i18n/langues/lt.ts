@@ -352,6 +352,43 @@ export const lt: Traduction = {
     cancel: 'Atšaukti',
   },
 
+  lichess: {
+    title: 'Žaisti Lichess',
+    intro: 'Tikri varžovai nepaliekant šios lentos.',
+    blurb: 'Tikri varžovai bet kuriuo metu su nemokama Lichess paskyra.',
+    detail: '10–30 minučių · draugiška arba reitinginė',
+    link: 'Susieti mano Lichess paskyrą',
+    linkHint: 'Lichess nemokamas ir be reklamų. Leidimo paprašys tik kartą.',
+    signUp: 'Dar neturi paskyros? Susikurk',
+    linkedAs: 'Susieta: {pseudo}',
+    unlink: 'Atsieti',
+    linkErrors: {
+      refusee: 'Prieiga atmesta. Tavo paskyra nesusieta.',
+      echec: 'Susieti nepavyko. Bandyk dar kartą.',
+      expiree: 'Leidimas nebegalioja. Susiek paskyrą iš naujo.',
+      appli: 'Kad susietum paskyrą, atnaujink programėlę.',
+    },
+    ongoing: 'Tavo vykstančios partijos',
+    stakes: 'Partijos tipas',
+    ratedHint: 'Įskaitoma į tavo Lichess reitingą.',
+    noHelp: 'Be trenerio ir užuominų: tokios Lichess taisyklės.',
+    searchErrors: {
+      reseau: 'Lichess neatsako. Patikrink ryšį.',
+      attendre: 'Lichess prašo pertraukos. Bandyk po minutės.',
+      refus: 'Lichess atmetė paiešką. Galbūt vyksta kita tavo partija.',
+      personne: 'Kol kas nieko. Bandyk dar kartą arba pakeisk laiką.',
+    },
+    newSearch: 'Nauja paieška',
+    notFound: 'Šios partijos čia žaisti negalima.',
+    firstMove: 'Tavo ėjimas: eik netrukus',
+    reconnecting: 'Vėl jungiamasi prie Lichess…',
+    moveFailed: 'Ėjimas nepasiekė tikslo. Žaisk jį dar kartą.',
+    actionFailed: 'Lichess to nepriėmė. Bandyk dar kartą.',
+    claimWin: 'Reikalauti pergalės',
+    abort: 'Atšaukti partiją',
+    aborted: 'Partija atšaukta, be pasekmių.',
+  },
+
   friendGame: {
     title: 'Žaisti su kuo nors',
     spectating: 'Stebi šią partiją. Gali rašyti pokalbyje, bet ne žaisti.',
@@ -479,6 +516,11 @@ export const lt: Traduction = {
       'Lenta pasisuka po kiekvieno ėjimo, kad kiekvienas ją matytų iš savo pusės. Ji palaukia sekundę, kad ėjimas spėtų pasimatyti. Patogu, kai telefonas guli tarp jūsų.',
   },
 
+  today: {
+    title: 'Šiandien',
+    pointsAria: 'Šiandienos taškai',
+  },
+
   myGames: {
     yourUsernameOn: 'tavo vardas {service}',
     vsComputer: 'Prieš kompiuterį',
@@ -529,8 +571,19 @@ export const lt: Traduction = {
 
   leaderboard: {
     unavailable: 'Lyderių lentelė nepasiekiama',
+    unavailableHint: 'Netrukus grįš. Likusi svetainė veikia.',
     empty: 'Lyderių lentelėje dar nieko nėra',
+    intro:
+      'Glicko-2 reitingas, kaip didžiosiose platformose. Kad čia būtum, reikia bent tiek partijų: {n}.',
     gamesAndWinRate: 'Partijos: {n} · pergalės: {taux} %',
+    emptyHint:
+      'Kad čia būtum, sužaisk tiek reitinginių partijų su šia laiko kontrole: {n}. Paskyros reikia abiem žaidėjams.',
+    conservativeBefore: 'Tvarką lemia',
+    conservativeStrong: 'atsargus reitingas',
+    conservativeAfter:
+      ' — iš jo atimami du standartiniai nuokrypiai. Po trijų pergalių žaidėjo lygis dar neaiškus, todėl pirma vieta neateina iškart. Reguliarus žaidimas mažina neapibrėžtumą ir kelia tave aukštyn.',
+    provisionalNote:
+      'Klaustukas reiškia laikiną reitingą: jis dar labai kinta. Jam patikslinti reikia apie dešimties partijų, o su tolimo lygio varžovais daugiau.',
   },
 
   verify: {
@@ -745,6 +798,8 @@ export const lt: Traduction = {
 
   learn: {
     title: 'Mokytis',
+    chaptersCount: 'skyriai: {n}',
+    chapterHeading: '{n} skyrius',
     palierTitle: 'Tavo pakopa',
     ecouteTitle: 'Klausytis programos',
     seanceTitle: 'Treniruočių partija',
@@ -1272,7 +1327,24 @@ export const lt: Traduction = {
   },
 
   password: {
+    title: 'Pamirštas slaptažodis',
+    disabled: 'Atkūrimas el. paštu šiame serveryje neįjungtas.',
+    intro: 'Įrašyk savo paskyros adresą: atsiųsime nuorodą naujam slaptažodžiui.',
+    notPossible: 'Čia dar negalima',
+    notPossibleHint: 'Šis serveris dabar nesiunčia laiškų, todėl negali atsiųsti nuorodos.',
+    askTheHost:
+      'Rašyk šios svetainės prižiūrėtojui: prieigą galima grąžinti. Tavo slaptažodis nepakeistas.',
+    backToSignIn: 'Atgal į prisijungimą',
+    sent: 'Išsiųsta',
+    sentBody: 'Jei adresas priklauso paskyrai, nuoroda jau pakeliui. Ji galioja valandą.',
+    checkSpam: 'Po kelių minučių nieko? Patikrink brukalą.',
+    emailLabel: 'El. pašto adresas',
+    emailHint: 'Nurodytas registracijos metu.',
+    sending: 'Siunčiama…',
+    sendLink: 'Siųsti nuorodą',
+    requestFailed: 'Užklausa nepavyko.',
     serverUnreachable: 'Serveris nepasiekiamas.',
+    noEmailNote: 'Atkurti galima tik paskyrą su patvirtintu adresu.',
   },
 
   profile: {
@@ -1536,6 +1608,31 @@ export const lt: Traduction = {
     reviewLastGame: 'Peržiūrėti paskutinę partiją',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} tašk.',
+    title: 'Šiandien',
+    questsDone: 'Užduotys: {faites} / {total} · {xp} / {max} tašk. · kita pozicija bus vidurnaktį',
+    oneQuestDone:
+      'Užduotys: {faites} / {total} · {xp} / {max} tašk. · kita pozicija bus vidurnaktį',
+    drawing: 'Traukiama dienos pozicija…',
+    unavailable: 'Dienos iššūkis nepasiekiamas: galbūt uždavinių bazė dar neįkelta.',
+    hint: 'Vienas bendras tavo lygio iššūkis ir trys užduotys, iki vidurnakčio.',
+    doneToday: 'Dienos iššūkis atliktas',
+    harder: 'Sunkiau:',
+    otherQuests: 'Kitos dienos užduotys',
+    pointsAria: 'Šiandienos taškai',
+    collapse: 'Suskleisti dienos iššūkį',
+    done: 'Iššūkis atliktas',
+    findTheMove: 'Rask laimintį ėjimą',
+    tierLevel: '{tranche} · lygis {cote}',
+    levelOnly: 'Lygis {cote}',
+    comeBackTomorrow: ' · grįžk rytoj',
+    onePosition: ' · viena pozicija',
+    needsAccount: 'Dienos iššūkiui reikia paskyros, nemokamos ir be reklamų.',
+    needsAccountHint:
+      'Jis visiems vienodas ir įskaitomas į tavo seriją: be paskyros nėra kam jo priskirti. Žaisti, mokytis ir analizuoti galima ir be jos.',
+  },
+
   auth: {
     signIn: 'Prisijungti',
     signUp: 'Sukurti paskyrą',
@@ -1760,10 +1857,43 @@ export const lt: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Skyrių nėra',
+    defaultChapterTitle: '{n} skyrius',
+    title: 'Mano studijos',
+    hint: 'Saugok pozicijas su pastabomis: savo debiutus, partiją, kurią nori suprasti, endšpilio temą.',
+    needsAccount: 'Studijoms reikia paskyros',
+    needsAccountHint: 'Studija yra tavo ir turi čia būti kitą kartą: reikia žinoti, kieno ji.',
     createFailed: 'Sukurti nepavyko.',
+    newTitlePlaceholder: 'Studijos pavadinimas: „Mano gynyba prieš 1.e4“',
+    newTitleAria: 'Naujos studijos pavadinimas',
     create: 'Sukurti',
+    empty: 'Studijų dar nėra. Pradėk nuo naudingiausios: debiuto, kurį žaidi, bet dar nesupranti.',
+    chapters: 'skyriai: {n}',
+    oneChapter: 'skyriai: {n}',
+    updatedOn: ' · atnaujinta: ',
+    shareable: 'Bendrinama nuoroda',
+    private: 'Privati',
+    shareableShort: 'Bendrinama',
+    linkCopied: 'Nuoroda nukopijuota.',
+    linkCopiedHint: 'Atvėręs nuorodą žmogus dabar mato studiją.',
+    copyRefused: 'Kopijuoti neleista.',
+    copyRefusedHint: 'Pažymėk adresą ranka.',
+    notFound: 'Studija nerasta',
+    notFoundHint: 'Jos nėra arba autorius jos nebendrina.',
+    noMoveYet: 'Ėjimų dar nėra.',
+    noNoteOnMove: 'Šis ėjimas neturi pastabos.',
     copiedShort: 'Nuoroda nukopijuota',
     share: 'Bendrinti',
+    playMoves: 'Žaisk lentoje: ėjimai pridedami prie skyriaus.',
+    browseMoves: 'Peržiūrėk skyriaus ėjimus.',
+    addChapter: 'Pradžiai pridėk skyrių: poziciją ir tai, kas po jos.',
+    noChapter: 'Šioje studijoje dar nėra skyrių.',
+    commentedMove: 'Šis ėjimas turi pastabą',
+    noteOnStart: 'Pastaba apie pradinę poziciją',
+    noteOnMove: 'Pastaba apie šį ėjimą',
+    notePlaceholder: 'Kodėl šis ėjimas? Ką jis ruošia?',
+    noteAria: 'Ėjimo pastaba',
+    deleteChapter: 'Ištrinti šį skyrių',
   },
 
   reset: {
@@ -2006,6 +2136,7 @@ export const lt: Traduction = {
     computer: 'Prieš kompiuterį',
     computerDesc: 'Pamatuoti varžovai, nuo pat pirmo ėjimo iki didmeistrio.',
     watch: 'Stebėti partiją',
+    forgotten: 'Pamirštas slaptažodis',
     elo: 'Elo skaičiuoklė',
     tools: 'Įrankiai',
     draw: 'Burtai',

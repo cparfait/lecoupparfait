@@ -376,6 +376,43 @@ export const tr: Traduction = {
     cancel: 'Vazgeç',
   },
 
+  lichess: {
+    title: 'Lichess’te oyna',
+    intro: 'Bu tahtadan ayrılmadan gerçek rakipler.',
+    blurb: 'Ücretsiz Lichess hesabınla her saat gerçek rakipler.',
+    detail: '10–30 dakika · dostluk ya da puanlı',
+    link: 'Lichess hesabımı bağla',
+    linkHint: 'Lichess ücretsiz ve reklamsızdır. Yalnızca bir kez izin ister.',
+    signUp: 'Hesabın yok mu? Oluştur',
+    linkedAs: '{pseudo} hesabına bağlı',
+    unlink: 'Bağlantıyı kes',
+    linkErrors: {
+      refusee: 'Erişimi reddettin. Hesabın bağlı değil.',
+      echec: 'Bağlama başarısız. Yeniden dene.',
+      expiree: 'İzin süresi doldu. Hesabını yeniden bağla.',
+      appli: 'Hesabını bağlamak için uygulamayı güncelle.',
+    },
+    ongoing: 'Süren partilerin',
+    stakes: 'Partinin türü',
+    ratedHint: 'Lichess puanına sayılır.',
+    noHelp: 'Koç ve ipucu yok: Lichess kuralları böyle.',
+    searchErrors: {
+      reseau: 'Lichess yanıt vermiyor. Bağlantını kontrol et.',
+      attendre: 'Lichess ara istiyor. Bir dakika sonra dene.',
+      refus: 'Lichess aramayı reddetti. Süren başka partin olabilir.',
+      personne: 'Şimdilik kimse yok. Yeniden dene ya da tempoyu değiştir.',
+    },
+    newSearch: 'Yeni arama',
+    notFound: 'Bu parti burada oynanamaz.',
+    firstMove: 'Sıra sende: çabuk oyna',
+    reconnecting: 'Lichess’e yeniden bağlanılıyor…',
+    moveFailed: 'Hamlen ulaşmadı. Yeniden oyna.',
+    actionFailed: 'Lichess kabul etmedi. Yeniden dene.',
+    claimWin: 'Galibiyet iste',
+    abort: 'Partiyi iptal et',
+    aborted: 'Parti iptal edildi, sonucu yok.',
+  },
+
   friendGame: {
     title: 'Biriyle oyna',
     spectating: 'Bu partiyi izliyorsun. Sohbete yazabilirsin ama oynayamazsın.',
@@ -501,6 +538,11 @@ export const tr: Traduction = {
       'Tahta her hamleden sonra döner, herkes kendi tarafından görür. Hamleyi görebilmen için bir saniye bekler. Telefon aranızdayken kullanışlı.',
   },
 
+  today: {
+    title: 'Bugün',
+    pointsAria: 'Bugünün puanları',
+  },
+
   myGames: {
     yourUsernameOn: '{service} kullanıcı adın',
     vsComputer: 'Bilgisayara karşı',
@@ -551,8 +593,19 @@ export const tr: Traduction = {
 
   leaderboard: {
     unavailable: 'Sıralama kullanılamıyor',
+    unavailableHint: 'Birazdan döner. Sitenin geri kalanı çalışıyor.',
     empty: 'Sıralamada henüz kimse yok',
+    intro:
+      'Büyük platformlardaki gibi Glicko-2 puanı. Burada görünmek için en az {n} parti gerekir.',
     gamesAndWinRate: '{n} oyun · %{taux} galibiyet',
+    emptyHint:
+      'Burada görünmek için bu tempoda {n} puanlı parti oyna. İki oyuncunun da hesabı olmalı.',
+    conservativeBefore: 'Sıralamada kullanılan',
+    conservativeStrong: 'temkinli puan',
+    conservativeAfter:
+      ' — iki standart sapma çıkarılır. Üç parti yeni kazanmış birinin düzeyi hâlâ belirsizdir, hemen birinci olmaz. Düzenli oynamak belirsizliği azaltır ve seni yükseltir.',
+    provisionalNote:
+      'Soru işareti puanın geçici olduğunu gösterir: hâlâ çok oynar. Netleşmesi yaklaşık on parti sürer, rakipler seviyenden uzaksa daha çok.',
   },
 
   verify: {
@@ -798,6 +851,8 @@ export const tr: Traduction = {
   learn: {
     title: 'Öğren',
     subtitle: 'Rehberli dersler, kendi hızında, bir tahta ve bir sesle.',
+    chaptersCount: 'bölüm: {n}',
+    chapterHeading: 'Bölüm {n}',
     palierTitle: 'Kademen',
     ecouteTitle: 'Programı dinle',
     seanceTitle: 'Antrenman oyunu',
@@ -1348,7 +1403,23 @@ export const tr: Traduction = {
   },
 
   password: {
+    title: 'Unutulan parola',
+    disabled: 'Bu sunucuda e-postayla kurtarma açık değil.',
+    intro: 'Hesabının adresini yaz: yeni parola seçmen için bağlantı göndeririz.',
+    notPossible: 'Burada henüz mümkün değil',
+    notPossibleHint: 'Bu sunucu şu an e-posta göndermiyor, bu yüzden bağlantı yollayamaz.',
+    askTheHost: 'Bu siteyi barındırana yaz: erişimini geri verebilir. Parolan değişmedi.',
+    backToSignIn: 'Girişe dön',
+    sent: 'Gönderildi',
+    sentBody: 'Bu adres bir hesaba aitse bağlantı yolda. Bir saat geçerlidir.',
+    checkSpam: 'Birkaç dakikada gelmedi mi? İstenmeyen klasörüne bak.',
+    emailLabel: 'E-posta adresi',
+    emailHint: 'Kaydolurken verdiğin adres.',
+    sending: 'Gönderiliyor…',
+    sendLink: 'Bağlantıyı gönder',
+    requestFailed: 'İstek başarısız.',
     serverUnreachable: 'Sunucuya ulaşılamıyor.',
+    noEmailNote: 'Yalnızca adresi onaylanmış hesap kurtarılabilir.',
   },
 
   profile: {
@@ -1626,6 +1697,32 @@ export const tr: Traduction = {
     reviewLastGame: 'Son oyununu gözden geçir',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} puan',
+    title: 'Bugün',
+    questsDone:
+      'Görevler: {faites} / {total} · {xp} / {max} puan · sonraki konum gece yarısı gelir',
+    oneQuestDone:
+      'Görevler: {faites} / {total} · {xp} / {max} puan · sonraki konum gece yarısı gelir',
+    drawing: 'Günün konumu seçiliyor…',
+    unavailable: 'Günün görevi şu an yok: bulmaca veritabanı henüz yüklenmemiş olabilir.',
+    hint: 'Seviyende ortak bir bulmaca ve üç görev, gece yarısına kadar.',
+    doneToday: 'Günün bulmacası tamam',
+    harder: 'Daha zor:',
+    otherQuests: 'Günün diğer görevleri',
+    pointsAria: 'Bugünün puanları',
+    collapse: 'Günün bulmacasını kapat',
+    done: 'Bulmaca tamam',
+    findTheMove: 'Kazandıran hamleyi bul',
+    tierLevel: '{tranche} · seviye {cote}',
+    levelOnly: 'Seviye {cote}',
+    comeBackTomorrow: ' · yarın yine gel',
+    onePosition: ' · tek bir konum',
+    needsAccount: 'Günün bulmacası için hesap gerekir, ücretsiz ve reklamsız.',
+    needsAccountHint:
+      'Herkes için aynıdır ve serine sayılır: hesap yoksa kimseye yazılamaz. Oynamak, öğrenmek ve analiz etmek hesapsız da açıktır.',
+  },
+
   auth: {
     signIn: 'Giriş',
     signUp: 'Hesap oluştur',
@@ -1850,10 +1947,44 @@ export const tr: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Bölüm yok',
+    defaultChapterTitle: 'Bölüm {n}',
+    title: 'Etütlerim',
+    hint: 'Notlu konumlar sakla: açılışların, anlamak istediğin bir parti, bir oyunsonu teması.',
+    needsAccount: 'Etütler için hesap gerekir',
+    needsAccountHint:
+      'Etüt sana aittir ve bir dahaki sefere yerinde olmalı: kime ait olduğunu bilmeliyiz.',
     createFailed: 'Oluşturulamadı.',
+    newTitlePlaceholder: 'Etüdün adı: “1.e4’e karşı savunmam”',
+    newTitleAria: 'Yeni etüdün adı',
     create: 'Oluştur',
+    empty: 'Henüz etüt yok. En yararlısıyla başla: oynadığın ama henüz anlamadığın açılış.',
+    chapters: 'bölüm: {n}',
+    oneChapter: 'bölüm: {n}',
+    updatedOn: ' · güncelleme: ',
+    shareable: 'Bağlantıyla paylaşılıyor',
+    private: 'Özel',
+    shareableShort: 'Paylaşılan',
+    linkCopied: 'Bağlantı kopyalandı.',
+    linkCopiedHint: 'Bağlantıyı açan artık etüdü görebilir.',
+    copyRefused: 'Kopyalama reddedildi.',
+    copyRefusedHint: 'Adresi elle seç.',
+    notFound: 'Etüt bulunamadı',
+    notFoundHint: 'Yok ya da yazarı paylaşmamış.',
+    noMoveYet: 'Henüz hamle yok.',
+    noNoteOnMove: 'Bu hamlede not yok.',
     copiedShort: 'Bağlantı kopyalandı',
     share: 'Paylaş',
+    playMoves: 'Tahtada oyna: hamleler bölüme eklenir.',
+    browseMoves: 'Bölümün hamlelerinde gezin.',
+    addChapter: 'Başlamak için bölüm ekle: bir konum ve devamı.',
+    noChapter: 'Bu etütte henüz bölüm yok.',
+    commentedMove: 'Bu hamlenin notu var',
+    noteOnStart: 'Başlangıç konumu notu',
+    noteOnMove: 'Bu hamlenin notu',
+    notePlaceholder: 'Neden bu hamle? Neyi hazırlıyor?',
+    noteAria: 'Hamle notu',
+    deleteChapter: 'Bu bölümü sil',
   },
 
   reset: {
@@ -2095,6 +2226,7 @@ export const tr: Traduction = {
     computer: 'Bilgisayara karşı',
     computerDesc: 'Yirmi beş seviye: ilk hamleden büyükustaya.',
     watch: 'Bir oyun izle',
+    forgotten: 'Unutulan parola',
     elo: 'Elo hesaplayıcı',
     tools: 'Araçlar',
     draw: 'Kura',

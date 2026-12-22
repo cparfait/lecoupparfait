@@ -353,6 +353,43 @@ export const et: Traduction = {
     cancel: 'Loobu',
   },
 
+  lichess: {
+    title: 'Mängi Lichessis',
+    intro: 'Päris vastased ilma sellelt laualt lahkumata.',
+    blurb: 'Päris vastased igal kellaajal, sinu tasuta Lichessi kontoga.',
+    detail: '10–30 minutit · sõprus- või reitingupartii',
+    link: 'Seo minu Lichessi konto',
+    linkHint: 'Lichess on tasuta ja reklaamita. See küsib luba ainult ühe korra.',
+    signUp: 'Kontot veel pole? Loo see',
+    linkedAs: 'Seotud: {pseudo}',
+    unlink: 'Katkesta seos',
+    linkErrors: {
+      refusee: 'Keeldusid ligipääsust. Sinu konto pole seotud.',
+      echec: 'Sidumine ei õnnestunud. Proovi uuesti.',
+      expiree: 'Luba on aegunud. Seo konto uuesti.',
+      appli: 'Konto sidumiseks uuenda rakendust.',
+    },
+    ongoing: 'Sinu käimasolevad partiid',
+    stakes: 'Partii liik',
+    ratedHint: 'Läheb sinu Lichessi reitingusse arvesse.',
+    noHelp: 'Treenerit ja vihjeid pole: sellised on Lichessi reeglid.',
+    searchErrors: {
+      reseau: 'Lichess ei vasta. Kontrolli ühendust.',
+      attendre: 'Lichess palub pausi. Proovi minuti pärast.',
+      refus: 'Lichess keeldus otsingust. Võib-olla on sul teine partii pooleli.',
+      personne: 'Praegu pole kedagi. Proovi uuesti või muuda ajakontrolli.',
+    },
+    newSearch: 'Uus otsing',
+    notFound: 'Seda partiid ei saa siin mängida.',
+    firstMove: 'Sinu käik: käi varsti',
+    reconnecting: 'Taastame ühendust Lichessiga…',
+    moveFailed: 'Sinu käik ei jõudnud kohale. Mängi see uuesti.',
+    actionFailed: 'Lichess ei võtnud seda vastu. Proovi uuesti.',
+    claimWin: 'Nõua võitu',
+    abort: 'Tühista partii',
+    aborted: 'Partii tühistatud, tagajärgedeta.',
+  },
+
   friendGame: {
     title: 'Mängi kellegagi',
     spectating: 'Vaatad seda partiid. Võid vestluses kirjutada, aga mitte mängida.',
@@ -479,6 +516,11 @@ export const et: Traduction = {
       'Laud pöördub pärast iga käiku, et kumbki näeks seda oma poolt. See ootab sekundi, et käik jõuaks paista. Mugav, kui telefon on teie vahel.',
   },
 
+  today: {
+    title: 'Täna',
+    pointsAria: 'Tänased punktid',
+  },
+
   myGames: {
     yourUsernameOn: 'sinu nimi: {service}',
     vsComputer: 'Arvuti vastu',
@@ -529,8 +571,19 @@ export const et: Traduction = {
 
   leaderboard: {
     unavailable: 'Edetabel pole saadaval',
+    unavailableHint: 'Tuleb varsti tagasi. Ülejäänud sait töötab.',
     empty: 'Edetabelis pole veel kedagi',
+    intro:
+      'Glicko-2 reiting nagu suurtel platvormidel. Siia pääsemiseks on vaja vähemalt {n} partiid.',
     gamesAndWinRate: '{n} partiid · {taux}% võite',
+    emptyHint:
+      'Siia pääsemiseks mängi selle ajakontrolliga {n} reitingupartiid. Konto peab olema mõlemal mängijal.',
+    conservativeBefore: 'Järjestuse alus on',
+    conservativeStrong: 'ettevaatlik reiting',
+    conservativeAfter:
+      ' — sellest lahutatakse kaks standardhälvet. Kes on just võitnud kolm partiid, selle tase on veel ebaselge ja esikohta kohe ei saa. Regulaarne mäng vähendab ebakindlust ja tõstab sind.',
+    provisionalNote:
+      'Küsimärk tähendab esialgset reitingut: see liigub veel palju. Täpsustumiseks kulub umbes kümme partiid, sinu tasemest kaugete vastastega rohkem.',
   },
 
   verify: {
@@ -745,6 +798,8 @@ export const et: Traduction = {
 
   learn: {
     title: 'Õpi',
+    chaptersCount: 'peatükke: {n}',
+    chapterHeading: 'Peatükk {n}',
     palierTitle: 'Sinu aste',
     ecouteTitle: 'Kuula programmi',
     seanceTitle: 'Treeningpartii',
@@ -1270,7 +1325,24 @@ export const et: Traduction = {
   },
 
   password: {
+    title: 'Unustatud parool',
+    disabled: 'Taastamine e-kirjaga pole selles serveris sisse lülitatud.',
+    intro: 'Kirjuta oma konto aadress: saadame lingi uue parooli valimiseks.',
+    notPossible: 'Siin pole see veel võimalik',
+    notPossibleHint: 'See server praegu e-kirju ei saada ega saa seega linki saata.',
+    askTheHost:
+      'Kirjuta selle saidi haldajale: ta saab sulle ligipääsu tagasi anda. Sinu parool pole muutunud.',
+    backToSignIn: 'Tagasi sisselogimisele',
+    sent: 'Saadetud',
+    sentBody: 'Kui aadress kuulub kontole, on link teel. See kehtib tunni.',
+    checkSpam: 'Mõne minuti pärast ikka midagi pole? Vaata rämpsposti.',
+    emailLabel: 'E-posti aadress',
+    emailHint: 'See, mille andsid registreerimisel.',
+    sending: 'Saadame…',
+    sendLink: 'Saada link',
+    requestFailed: 'Päring ebaõnnestus.',
     serverUnreachable: 'Serveriga ei saa ühendust.',
+    noEmailNote: 'Taastada saab ainult kinnitatud aadressiga kontot.',
   },
 
   profile: {
@@ -1535,6 +1607,31 @@ export const et: Traduction = {
     reviewLastGame: 'Vaata üle viimane partii',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} punkti',
+    title: 'Täna',
+    questsDone: 'Ülesanded: {faites} / {total} · {xp} / {max} punkti · järgmine seis tuleb keskööl',
+    oneQuestDone:
+      'Ülesanded: {faites} / {total} · {xp} / {max} punkti · järgmine seis tuleb keskööl',
+    drawing: 'Loosime päeva seisu…',
+    unavailable: 'Päeva väljakutse pole saadaval: ülesannete kogu pole võib-olla veel laaditud.',
+    hint: 'Üks ühine väljakutse sinu tasemel ja kolm ülesannet, keskööni.',
+    doneToday: 'Päeva väljakutse tehtud',
+    harder: 'Raskem:',
+    otherQuests: 'Päeva teised ülesanded',
+    pointsAria: 'Tänased punktid',
+    collapse: 'Ahenda päeva väljakutse',
+    done: 'Väljakutse tehtud',
+    findTheMove: 'Leia võidukäik',
+    tierLevel: '{tranche} · tase {cote}',
+    levelOnly: 'Tase {cote}',
+    comeBackTomorrow: ' · tule homme tagasi',
+    onePosition: ' · üksainus seis',
+    needsAccount: 'Päeva väljakutse vajab kontot, tasuta ja reklaamita.',
+    needsAccountHint:
+      'See on kõigile sama ja läheb sinu seeriasse arvesse: kontota pole seda kellelegi omistada. Mängimine, õppimine ja analüüs jäävad avatuks.',
+  },
+
   auth: {
     signIn: 'Logi sisse',
     signUp: 'Loo konto',
@@ -1758,10 +1855,45 @@ export const et: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Peatükke pole',
+    defaultChapterTitle: 'Peatükk {n}',
+    title: 'Minu uuringud',
+    hint: 'Hoia alles märkustega seisud: oma avangud, partii mõistmiseks, lõppmängu teema.',
+    needsAccount: 'Uuringud vajavad kontot',
+    needsAccountHint:
+      'Uuring on sinu oma ja peab ka järgmisel korral alles olema: peame teadma, kelle oma see on.',
     createFailed: 'Loomine ebaõnnestus.',
+    newTitlePlaceholder: 'Uuringu pealkiri: „Minu kaitse 1.e4 vastu“',
+    newTitleAria: 'Uue uuringu pealkiri',
     create: 'Loo',
+    empty:
+      'Uuringuid veel pole. Alusta kõige kasulikumast: avangust, mida mängid, aga veel ei mõista.',
+    chapters: 'peatükke: {n}',
+    oneChapter: 'peatükke: {n}',
+    updatedOn: ' · uuendatud: ',
+    shareable: 'Jagatud lingiga',
+    private: 'Privaatne',
+    shareableShort: 'Jagatud',
+    linkCopied: 'Link kopeeritud.',
+    linkCopiedHint: 'Lingi avaja näeb nüüd uuringut.',
+    copyRefused: 'Kopeerimine keelatud.',
+    copyRefusedHint: 'Vali aadress käsitsi.',
+    notFound: 'Uuringut ei leitud',
+    notFoundHint: 'Seda pole olemas või pole seda jagatud.',
+    noMoveYet: 'Käike veel pole.',
+    noNoteOnMove: 'Selle käigu juures märkust pole.',
     copiedShort: 'Link kopeeritud',
     share: 'Jaga',
+    playMoves: 'Mängi laual: käigud lisatakse peatükki.',
+    browseMoves: 'Sirvi peatüki käike.',
+    addChapter: 'Lisa alustuseks peatükk: seis ja selle jätk.',
+    noChapter: 'Selles uuringus pole veel peatükke.',
+    commentedMove: 'Selle käigu juures on märkus',
+    noteOnStart: 'Märkus algseisu kohta',
+    noteOnMove: 'Märkus selle käigu kohta',
+    notePlaceholder: 'Miks see käik? Mida see ette valmistab?',
+    noteAria: 'Käigu märkus',
+    deleteChapter: 'Kustuta see peatükk',
   },
 
   reset: {
@@ -2003,6 +2135,7 @@ export const et: Traduction = {
     computer: 'Arvuti vastu',
     computerDesc: 'Astmeliselt tugevnevad vastased, esimesest käigust suurmeistrini.',
     watch: 'Vaata partiid',
+    forgotten: 'Unustatud parool',
     elo: 'Elo kalkulaator',
     tools: 'Tööriistad',
     draw: 'Loosimine',

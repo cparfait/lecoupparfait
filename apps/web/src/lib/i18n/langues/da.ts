@@ -354,6 +354,43 @@ export const da: Traduction = {
     cancel: 'Annullér',
   },
 
+  lichess: {
+    title: 'Spil på Lichess',
+    intro: 'Rigtige modstandere uden at forlade dette bræt.',
+    blurb: 'Rigtige modstandere døgnet rundt, med din gratis Lichess-konto.',
+    detail: '10 til 30 minutter · venskabeligt eller ratet',
+    link: 'Forbind min Lichess-konto',
+    linkHint: 'Lichess er gratis og uden reklamer. Du bliver spurgt om tilladelse én gang.',
+    signUp: 'Ingen konto endnu? Opret en',
+    linkedAs: 'Forbundet med {pseudo}',
+    unlink: 'Afbryd forbindelsen',
+    linkErrors: {
+      refusee: 'Du afviste adgangen. Din konto er ikke forbundet.',
+      echec: 'Forbindelsen lykkedes ikke. Prøv igen.',
+      expiree: 'Tilladelsen er udløbet. Forbind kontoen igen.',
+      appli: 'Opdatér appen for at forbinde kontoen.',
+    },
+    ongoing: 'Dine igangværende partier',
+    stakes: 'Partiets type',
+    ratedHint: 'Tæller i din Lichess-rating.',
+    noHelp: 'Ingen træner og ingen hints: sådan er reglerne på Lichess.',
+    searchErrors: {
+      reseau: 'Lichess svarer ikke. Tjek din forbindelse.',
+      attendre: 'Lichess beder om en pause. Prøv om et minut.',
+      refus: 'Lichess afviste søgningen. Du har måske et andet parti i gang.',
+      personne: 'Ingen lige nu. Prøv igen, eller skift betænkningstid.',
+    },
+    newSearch: 'Ny søgning',
+    notFound: 'Dette parti kan ikke spilles her.',
+    firstMove: 'Din tur: ryk snart',
+    reconnecting: 'Forbinder til Lichess igen…',
+    moveFailed: 'Dit træk kom ikke frem. Spil det igen.',
+    actionFailed: 'Lichess godtog det ikke. Prøv igen.',
+    claimWin: 'Kræv gevinsten',
+    abort: 'Annullér partiet',
+    aborted: 'Partiet er annulleret, uden følger.',
+  },
+
   friendGame: {
     title: 'Spil mod nogen',
     spectating: 'Du ser dette parti. Du kan skrive i chatten, men ikke spille.',
@@ -484,6 +521,11 @@ export const da: Traduction = {
       'Brættet vender efter hvert træk, så hver især ser det fra sin side. Det venter et sekund, så trækket kan ses. Praktisk med en telefon mellem jer.',
   },
 
+  today: {
+    title: 'I dag',
+    pointsAria: 'Dagens point',
+  },
+
   myGames: {
     yourUsernameOn: 'dit navn på {service}',
     vsComputer: 'Mod computeren',
@@ -534,8 +576,19 @@ export const da: Traduction = {
 
   leaderboard: {
     unavailable: 'Ranglisten er ikke tilgængelig',
+    unavailableHint: 'Tilbage om lidt. Resten af siden virker.',
     empty: 'Ingen på ranglisten endnu',
+    intro:
+      'Glicko-2-rating som på de store platforme. Du skal have mindst {n} partier for at stå her.',
     gamesAndWinRate: '{n} partier · {taux} % sejre',
+    emptyHint:
+      'Spil {n} ratede partier med denne betænkningstid for at stå her. Begge spillere skal have en konto.',
+    conservativeBefore: 'Rækkefølgen bruger en',
+    conservativeStrong: 'forsigtig rating',
+    conservativeAfter:
+      ' — to standardafvigelser trækkes fra. Den, der lige har vundet tre partier, er stadig svær at bedømme og ryger ikke straks på førstepladsen. Spiller du jævnligt, falder usikkerheden, og du stiger.',
+    provisionalNote:
+      'Spørgsmålstegnet betyder foreløbig rating: den rykker sig stadig meget. Det tager cirka ti partier at præcisere den, flere mod modstandere langt fra dit niveau.',
   },
 
   verify: {
@@ -751,6 +804,8 @@ export const da: Traduction = {
 
   learn: {
     title: 'Lær',
+    chaptersCount: 'kapitler: {n}',
+    chapterHeading: 'Kapitel {n}',
     palierTitle: 'Dit trin',
     ecouteTitle: 'Lyt til kurset',
     seanceTitle: 'Træningsparti',
@@ -1278,7 +1333,24 @@ export const da: Traduction = {
   },
 
   password: {
+    title: 'Glemt adgangskode',
+    disabled: 'Gendannelse via e-mail er ikke slået til på denne server.',
+    intro: 'Skriv din kontos adresse: vi sender et link, så du kan vælge en ny adgangskode.',
+    notPossible: 'Ikke muligt her endnu',
+    notPossibleHint: 'Serveren sender ikke e-mail lige nu og kan derfor ikke sende dig et link.',
+    askTheHost:
+      'Skriv til den, der driver siden: du kan få adgangen tilbage. Din adgangskode er ikke ændret.',
+    backToSignIn: 'Tilbage til login',
+    sent: 'Sendt',
+    sentBody: 'Hører adressen til en konto, er et link på vej. Det gælder i en time.',
+    checkSpam: 'Intet efter et par minutter? Se i spam.',
+    emailLabel: 'E-mailadresse',
+    emailHint: 'Den, du oplyste ved tilmeldingen.',
+    sending: 'Sender…',
+    sendLink: 'Send linket',
+    requestFailed: 'Forespørgslen mislykkedes.',
     serverUnreachable: 'Serveren kan ikke nås.',
+    noEmailNote: 'Kun en konto med bekræftet adresse kan gendannes.',
   },
 
   profile: {
@@ -1544,6 +1616,32 @@ export const da: Traduction = {
     reviewLastGame: 'Gennemgå dit seneste parti',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} point',
+    title: 'I dag',
+    questsDone:
+      'Opgaver: {faites} / {total} · {xp} / {max} point · næste stilling kommer ved midnat',
+    oneQuestDone:
+      'Opgaver: {faites} / {total} · {xp} / {max} point · næste stilling kommer ved midnat',
+    drawing: 'Trækker dagens stilling…',
+    unavailable: 'Dagens udfordring er ikke tilgængelig: opgavebasen er måske ikke indlæst endnu.',
+    hint: 'Én fælles udfordring på dit niveau og tre mål, indtil midnat.',
+    doneToday: 'Dagens udfordring er klaret',
+    harder: 'Sværere:',
+    otherQuests: 'Dagens andre mål',
+    pointsAria: 'Dagens point',
+    collapse: 'Fold dagens udfordring sammen',
+    done: 'Udfordringen er klaret',
+    findTheMove: 'Find det vindende træk',
+    tierLevel: '{tranche} · niveau {cote}',
+    levelOnly: 'Niveau {cote}',
+    comeBackTomorrow: ' · kom igen i morgen',
+    onePosition: ' · én stilling',
+    needsAccount: 'Dagens udfordring kræver en konto, gratis og uden reklamer.',
+    needsAccountHint:
+      'Den er ens for alle og tæller i din stime: uden konto er der ingen at give den til. At spille, lære og analysere er stadig frit.',
+  },
+
   auth: {
     signIn: 'Log ind',
     signUp: 'Opret konto',
@@ -1771,10 +1869,44 @@ export const da: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Intet kapitel',
+    defaultChapterTitle: 'Kapitel {n}',
+    title: 'Mine studier',
+    hint: 'Gem kommenterede stillinger: dine åbninger, et parti at forstå, et slutspilstema.',
+    needsAccount: 'Studier kræver en konto',
+    needsAccountHint: 'Et studie er dit og skal være her næste gang: vi skal vide, hvis det er.',
     createFailed: 'Kunne ikke oprettes.',
+    newTitlePlaceholder: 'Studiets titel: “Mit forsvar mod 1.e4”',
+    newTitleAria: 'Titel på det nye studie',
     create: 'Opret',
+    empty:
+      'Intet studie endnu. Begynd med det mest nyttige: åbningen, du spiller, men ikke forstår endnu.',
+    chapters: 'kapitler: {n}',
+    oneChapter: 'kapitler: {n}',
+    updatedOn: ' · opdateret: ',
+    shareable: 'Deles med et link',
+    private: 'Privat',
+    shareableShort: 'Delt',
+    linkCopied: 'Link kopieret.',
+    linkCopiedHint: 'Den, der åbner linket, kan nu se studiet.',
+    copyRefused: 'Kopiering afvist.',
+    copyRefusedHint: 'Markér adressen manuelt.',
+    notFound: 'Studiet blev ikke fundet',
+    notFoundHint: 'Det findes ikke, eller det er ikke blevet delt.',
+    noMoveYet: 'Intet træk endnu.',
+    noNoteOnMove: 'Ingen note til dette træk.',
     copiedShort: 'Link kopieret',
     share: 'Del',
+    playMoves: 'Spil på brættet: trækkene føjes til kapitlet.',
+    browseMoves: 'Gennemse kapitlets træk.',
+    addChapter: 'Tilføj et kapitel for at begynde: en stilling og det, der følger.',
+    noChapter: 'Studiet har endnu intet kapitel.',
+    commentedMove: 'Dette træk har en note',
+    noteOnStart: 'Note til udgangsstillingen',
+    noteOnMove: 'Note til dette træk',
+    notePlaceholder: 'Hvorfor dette træk? Hvad forbereder det?',
+    noteAria: 'Note til trækket',
+    deleteChapter: 'Slet dette kapitel',
   },
 
   reset: {
@@ -2017,6 +2149,7 @@ export const da: Traduction = {
     computer: 'Mod computeren',
     computerDesc: 'Afstemte modstandere, fra det allerførste træk til stormester.',
     watch: 'Se et parti',
+    forgotten: 'Glemt adgangskode',
     elo: 'Elo-beregner',
     tools: 'Værktøjer',
     draw: 'Lodtrækning',

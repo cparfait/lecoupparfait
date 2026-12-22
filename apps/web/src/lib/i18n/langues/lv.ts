@@ -353,6 +353,43 @@ export const lv: Traduction = {
     cancel: 'Atcelt',
   },
 
+  lichess: {
+    title: 'Spēlēt Lichess',
+    intro: 'Īsti pretinieki, neatstājot šo galdiņu.',
+    blurb: 'Īsti pretinieki jebkurā laikā ar tavu bezmaksas Lichess kontu.',
+    detail: '10 līdz 30 minūtes · draudzības vai reitinga',
+    link: 'Piesaistīt manu Lichess kontu',
+    linkHint: 'Lichess ir bezmaksas un bez reklāmām. Tas lūgs atļauju tikai vienreiz.',
+    signUp: 'Vēl nav konta? Izveido to',
+    linkedAs: 'Piesaistīts: {pseudo}',
+    unlink: 'Atsaistīt',
+    linkErrors: {
+      refusee: 'Piekļuve tika noraidīta. Tavs konts nav piesaistīts.',
+      echec: 'Piesaiste neizdevās. Mēģini vēlreiz.',
+      expiree: 'Atļauja beigusies. Piesaisti kontu no jauna.',
+      appli: 'Atjaunini lietotni, lai piesaistītu kontu.',
+    },
+    ongoing: 'Tavas aktīvās partijas',
+    stakes: 'Partijas veids',
+    ratedHint: 'Skaitās tavā Lichess reitingā.',
+    noHelp: 'Bez trenera un padomiem: tādi ir Lichess noteikumi.',
+    searchErrors: {
+      reseau: 'Lichess neatbild. Pārbaudi savienojumu.',
+      attendre: 'Lichess lūdz pauzi. Mēģini pēc minūtes.',
+      refus: 'Lichess noraidīja meklēšanu. Varbūt tev jau notiek cita partija.',
+      personne: 'Pagaidām neviena. Mēģini vēlreiz vai maini laiku.',
+    },
+    newSearch: 'Jauna meklēšana',
+    notFound: 'Šo partiju šeit nevar spēlēt.',
+    firstMove: 'Tavs gājiens: izdari to drīz',
+    reconnecting: 'Atjaunojam savienojumu ar Lichess…',
+    moveFailed: 'Gājiens nenonāca galā. Izspēlē to vēlreiz.',
+    actionFailed: 'Lichess to nepieņēma. Mēģini vēlreiz.',
+    claimWin: 'Pieprasīt uzvaru',
+    abort: 'Atcelt partiju',
+    aborted: 'Partija atcelta, bez sekām.',
+  },
+
   friendGame: {
     title: 'Spēlēt pret kādu',
     spectating: 'Tu skaties šo partiju. Vari rakstīt tērzēšanā, bet ne spēlēt.',
@@ -479,6 +516,11 @@ export const lv: Traduction = {
       'Galdiņš pagriežas pēc katra gājiena, lai katrs to redz no savas puses. Tas pagaida sekundi, lai gājienu paspētu redzēt. Ērti, ja tālrunis ir starp jums.',
   },
 
+  today: {
+    title: 'Šodien',
+    pointsAria: 'Šodienas punkti',
+  },
+
   myGames: {
     yourUsernameOn: 'tavs vārds vietnē {service}',
     vsComputer: 'Pret datoru',
@@ -529,8 +571,18 @@ export const lv: Traduction = {
 
   leaderboard: {
     unavailable: 'Līderu saraksts nav pieejams',
+    unavailableHint: 'Drīz atgriezīsies. Pārējā vietne darbojas.',
     empty: 'Līderu sarakstā vēl neviena nav',
+    intro: 'Glicko-2 reitings kā lielajās platformās. Lai būtu šeit, vajag vismaz partijas: {n}.',
     gamesAndWinRate: 'Partijas: {n} · uzvaras: {taux}%',
+    emptyHint:
+      'Lai būtu šeit, izspēlē reitinga partijas ar šo laiku: {n}. Konts vajadzīgs abiem spēlētājiem.',
+    conservativeBefore: 'Secību nosaka',
+    conservativeStrong: 'piesardzīgs reitings',
+    conservativeAfter:
+      ' — no tā atņem divas standartnovirzes. Pēc trim uzvarām spēlētāja līmenis vēl nav skaidrs, tāpēc pirmā vieta nenāk uzreiz. Regulāra spēle mazina neskaidrību un ceļ tevi augšup.',
+    provisionalNote:
+      'Jautājuma zīme nozīmē pagaidu reitingu: tas vēl stipri mainās. Vajag ap desmit partijām, lai to precizētu, bet ar pretiniekiem tālu no tava līmeņa vairāk.',
   },
 
   verify: {
@@ -744,6 +796,8 @@ export const lv: Traduction = {
 
   learn: {
     title: 'Mācīties',
+    chaptersCount: 'nodaļas: {n}',
+    chapterHeading: '{n}. nodaļa',
     palierTitle: 'Tava pakāpe',
     ecouteTitle: 'Klausīties programmu',
     seanceTitle: 'Treniņpartija',
@@ -1272,7 +1326,24 @@ export const lv: Traduction = {
   },
 
   password: {
+    title: 'Aizmirsta parole',
+    disabled: 'Atjaunošana pa e-pastu šajā serverī nav ieslēgta.',
+    intro: 'Ieraksti sava konta adresi: nosūtīsim saiti jaunas paroles izvēlei.',
+    notPossible: 'Šeit tas vēl nav iespējams',
+    notPossibleHint: 'Šis serveris pašlaik nesūta e-pastu, tāpēc nevar nosūtīt saiti.',
+    askTheHost:
+      'Raksti šīs vietnes uzturētājam: tev var atjaunot piekļuvi. Tava parole nav mainīta.',
+    backToSignIn: 'Atpakaļ uz pieteikšanos',
+    sent: 'Nosūtīts',
+    sentBody: 'Ja adrese pieder kontam, saite ir ceļā. Tā der vienu stundu.',
+    checkSpam: 'Pēc dažām minūtēm nekā? Paskaties mēstulēs.',
+    emailLabel: 'E-pasta adrese',
+    emailHint: 'Tā, ko norādīji reģistrējoties.',
+    sending: 'Sūtām…',
+    sendLink: 'Nosūtīt saiti',
+    requestFailed: 'Pieprasījums neizdevās.',
     serverUnreachable: 'Serveris nav sasniedzams.',
+    noEmailNote: 'Atjaunot var tikai kontu ar apstiprinātu adresi.',
   },
 
   profile: {
@@ -1537,6 +1608,31 @@ export const lv: Traduction = {
     reviewLastGame: 'Pārskatīt pēdējo partiju',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} punkti',
+    title: 'Šodien',
+    questsDone: 'Uzdevumi: {faites} / {total} · {xp} / {max} punkti · nākamā pozīcija būs pusnaktī',
+    oneQuestDone:
+      'Uzdevumi: {faites} / {total} · {xp} / {max} punkti · nākamā pozīcija būs pusnaktī',
+    drawing: 'Izlozējam dienas pozīciju…',
+    unavailable: 'Dienas izaicinājums nav pieejams: varbūt uzdevumu bāze vēl nav ielādēta.',
+    hint: 'Viens kopīgs izaicinājums tavā līmenī un trīs uzdevumi, līdz pusnaktij.',
+    doneToday: 'Dienas izaicinājums paveikts',
+    harder: 'Grūtāk:',
+    otherQuests: 'Pārējie dienas uzdevumi',
+    pointsAria: 'Šodienas punkti',
+    collapse: 'Sakļaut dienas izaicinājumu',
+    done: 'Izaicinājums paveikts',
+    findTheMove: 'Atrodi uzvarošo gājienu',
+    tierLevel: '{tranche} · līmenis {cote}',
+    levelOnly: 'Līmenis {cote}',
+    comeBackTomorrow: ' · atgriezies rīt',
+    onePosition: ' · viena pozīcija',
+    needsAccount: 'Dienas izaicinājumam vajag kontu, bezmaksas un bez reklāmām.',
+    needsAccountHint:
+      'Tas visiem ir vienāds un skaitās tavā sērijā: bez konta to nav kam piešķirt. Spēlēt, mācīties un analizēt var arī bez tā.',
+  },
+
   auth: {
     signIn: 'Pieslēgties',
     signUp: 'Izveidot kontu',
@@ -1759,10 +1855,43 @@ export const lv: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Nav nodaļu',
+    defaultChapterTitle: '{n}. nodaļa',
+    title: 'Manas studijas',
+    hint: 'Glabā pozīcijas ar piezīmēm: savas atklātnes, partiju izpratnei, galotnes tēmu.',
+    needsAccount: 'Studijām vajag kontu',
+    needsAccountHint: 'Studija ir tava, un tai jābūt te arī nākamreiz: jāzina, kam tā pieder.',
     createFailed: 'Neizdevās izveidot.',
+    newTitlePlaceholder: 'Studijas nosaukums: “Mana aizsardzība pret 1.e4”',
+    newTitleAria: 'Jaunās studijas nosaukums',
     create: 'Izveidot',
+    empty: 'Studiju vēl nav. Sāc ar noderīgāko: atklātni, ko spēlē, bet vēl nesaproti.',
+    chapters: 'nodaļas: {n}',
+    oneChapter: 'nodaļas: {n}',
+    updatedOn: ' · atjaunināts: ',
+    shareable: 'Kopīgots ar saiti',
+    private: 'Privāta',
+    shareableShort: 'Kopīgota',
+    linkCopied: 'Saite nokopēta.',
+    linkCopiedHint: 'Kas atvērs saiti, tagad redzēs studiju.',
+    copyRefused: 'Kopēšana atteikta.',
+    copyRefusedHint: 'Iezīmē adresi ar roku.',
+    notFound: 'Studija nav atrasta',
+    notFoundHint: 'Tās nav, vai autors to nav kopīgojis.',
+    noMoveYet: 'Gājienu vēl nav.',
+    noNoteOnMove: 'Šim gājienam nav piezīmes.',
     copiedShort: 'Saite nokopēta',
     share: 'Kopīgot',
+    playMoves: 'Spēlē uz galdiņa: gājieni pievienojas nodaļai.',
+    browseMoves: 'Šķirsti nodaļas gājienus.',
+    addChapter: 'Sākumam pievieno nodaļu: pozīcija un tas, kas seko.',
+    noChapter: 'Šai studijai vēl nav nodaļu.',
+    commentedMove: 'Šim gājienam ir piezīme',
+    noteOnStart: 'Piezīme par sākuma pozīciju',
+    noteOnMove: 'Piezīme par šo gājienu',
+    notePlaceholder: 'Kāpēc šis gājiens? Ko tas gatavo?',
+    noteAria: 'Gājiena piezīme',
+    deleteChapter: 'Dzēst šo nodaļu',
   },
 
   reset: {
@@ -2004,6 +2133,7 @@ export const lv: Traduction = {
     computer: 'Pret datoru',
     computerDesc: 'Pakāpeniski pretinieki, no pirmā gājiena līdz lielmeistaram.',
     watch: 'Skatīties partiju',
+    forgotten: 'Aizmirsta parole',
     elo: 'Elo kalkulators',
     tools: 'Rīki',
     draw: 'Izloze',

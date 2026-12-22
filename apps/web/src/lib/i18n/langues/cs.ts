@@ -375,6 +375,43 @@ export const cs: Traduction = {
     cancel: 'Zrušit',
   },
 
+  lichess: {
+    title: 'Hrát na Lichess',
+    intro: 'Skuteční soupeři, a neopustíš tuto šachovnici.',
+    blurb: 'Skuteční soupeři v kteroukoli hodinu, s tvým bezplatným účtem Lichess.',
+    detail: '10 až 30 minut · přátelská nebo hodnocená',
+    link: 'Propojit můj účet Lichess',
+    linkHint: 'Lichess je zdarma a bez reklam. O svolení požádá jen jednou.',
+    signUp: 'Ještě nemáš účet? Vytvoř si ho',
+    linkedAs: 'Propojeno s {pseudo}',
+    unlink: 'Odpojit',
+    linkErrors: {
+      refusee: 'Přístup byl odmítnut. Účet není propojen.',
+      echec: 'Propojení se nezdařilo. Zkus to znovu.',
+      expiree: 'Svolení vypršelo. Propoj účet znovu.',
+      appli: 'Pro propojení účtu aktualizuj aplikaci.',
+    },
+    ongoing: 'Tvé rozehrané partie',
+    stakes: 'Druh partie',
+    ratedHint: 'Počítá se do ratingu na Lichess.',
+    noHelp: 'Bez trenéra a nápověd: taková jsou pravidla Lichess.',
+    searchErrors: {
+      reseau: 'Lichess neodpovídá. Zkontroluj připojení.',
+      attendre: 'Lichess žádá o pauzu. Zkus to za minutu.',
+      refus: 'Lichess hledání odmítl. Možná máš rozehranou jinou partii.',
+      personne: 'Zatím nikdo. Zkus to znovu nebo změň tempo.',
+    },
+    newSearch: 'Nové hledání',
+    notFound: 'Tuto partii zde nelze hrát.',
+    firstMove: 'Jsi na tahu: táhni brzy',
+    reconnecting: 'Obnovujeme spojení s Lichess…',
+    moveFailed: 'Tah nedorazil. Zahraj ho znovu.',
+    actionFailed: 'Lichess to nepřijal. Zkus to znovu.',
+    claimWin: 'Nárokovat výhru',
+    abort: 'Zrušit partii',
+    aborted: 'Partie zrušena, bez následků.',
+  },
+
   friendGame: {
     title: 'Hrát s někým',
     spectating: 'Sleduješ tuto partii. Můžeš psát do chatu, ale ne hrát.',
@@ -500,6 +537,11 @@ export const cs: Traduction = {
       'Šachovnice se po každém tahu otočí, aby ji každý viděl ze své strany. Vteřinu počká, ať je tah vidět. Hodí se, když telefon leží mezi vámi.',
   },
 
+  today: {
+    title: 'Dnes',
+    pointsAria: 'Dnešní body',
+  },
+
   myGames: {
     yourUsernameOn: 'tvé jméno na {service}',
     vsComputer: 'Proti počítači',
@@ -550,8 +592,18 @@ export const cs: Traduction = {
 
   leaderboard: {
     unavailable: 'Žebříček není dostupný',
+    unavailableHint: 'Za chvíli bude zpět. Zbytek webu funguje.',
     empty: 'V žebříčku zatím nikdo není',
+    intro: 'Rating Glicko-2 jako na velkých platformách. K zařazení je potřeba partií: {n}.',
     gamesAndWinRate: 'Partie: {n} · výhry: {taux} %',
+    emptyHint:
+      'K zařazení je potřeba hodnocených partií v tomto tempu: {n}. Účet musí mít oba hráči.',
+    conservativeBefore: 'Pořadí určuje',
+    conservativeStrong: 'opatrný rating',
+    conservativeAfter:
+      ' — odečítají se dvě směrodatné odchylky. Po třech výhrách je úroveň hráče stále nejistá, a tak hned nezíská první místo. Pravidelné hraní nejistotu snižuje a posouvá tě nahoru.',
+    provisionalNote:
+      'Otazník znamená předběžný rating: ještě se hodně hýbe. Zpřesní se asi po deseti partiích, se soupeři daleko od tvé úrovně po více.',
   },
 
   verify: {
@@ -797,6 +849,8 @@ export const cs: Traduction = {
   learn: {
     title: 'Učit se',
     subtitle: 'Vedené lekce, tvým tempem, se šachovnicí a hlasem.',
+    chaptersCount: 'kapitoly: {n}',
+    chapterHeading: 'Kapitola {n}',
     palierTitle: 'Tvůj stupeň',
     ecouteTitle: 'Poslouchat kurz',
     seanceTitle: 'Tréninková partie',
@@ -1344,7 +1398,24 @@ export const cs: Traduction = {
   },
 
   password: {
+    title: 'Zapomenuté heslo',
+    disabled: 'Obnovení e-mailem není na tomto serveru zapnuté.',
+    intro: 'Zadej adresu svého účtu: pošleme ti odkaz pro nové heslo.',
+    notPossible: 'Tady to zatím nejde',
+    notPossibleHint: 'Tento server teď neposílá e-maily, a tak ti nemůže poslat odkaz.',
+    askTheHost:
+      'Napiš tomu, kdo tento web provozuje: může ti vrátit přístup. Tvé heslo se nezměnilo.',
+    backToSignIn: 'Zpět na přihlášení',
+    sent: 'Odesláno',
+    sentBody: 'Patří-li adresa k účtu, odkaz je na cestě. Platí hodinu.',
+    checkSpam: 'Po pár minutách nic? Podívej se do spamu.',
+    emailLabel: 'E-mailová adresa',
+    emailHint: 'Ta, kterou znáš z registrace.',
+    sending: 'Odesíláme…',
+    sendLink: 'Poslat odkaz',
+    requestFailed: 'Požadavek se nezdařil.',
     serverUnreachable: 'Server je nedostupný.',
+    noEmailNote: 'Obnovit lze jen účet s potvrzenou adresou.',
   },
 
   profile: {
@@ -1615,6 +1686,30 @@ export const cs: Traduction = {
     reviewLastGame: 'Projít poslední partii',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} bodů',
+    title: 'Dnes',
+    questsDone: 'Úkoly: {faites} / {total} · {xp} / {max} bodů · další pozice přijde o půlnoci',
+    oneQuestDone: 'Úkoly: {faites} / {total} · {xp} / {max} bodů · další pozice přijde o půlnoci',
+    drawing: 'Losujeme pozici dne…',
+    unavailable: 'Úloha dne není dostupná: možná ještě není načtená databáze úloh.',
+    hint: 'Jedna společná úloha na tvé úrovni a tři úkoly, do půlnoci.',
+    doneToday: 'Úloha dne splněna',
+    harder: 'Těžší:',
+    otherQuests: 'Další úkoly dne',
+    pointsAria: 'Dnešní body',
+    collapse: 'Sbalit úlohu dne',
+    done: 'Úloha splněna',
+    findTheMove: 'Najdi vítězný tah',
+    tierLevel: '{tranche} · úroveň {cote}',
+    levelOnly: 'Úroveň {cote}',
+    comeBackTomorrow: ' · vrať se zítra',
+    onePosition: ' · jediná pozice',
+    needsAccount: 'Úloha dne vyžaduje účet, zdarma a bez reklam.',
+    needsAccountHint:
+      'Je stejná pro všechny a počítá se do tvé série: bez účtu ji nelze nikomu připsat. Hrát, učit se a analyzovat jde i bez něj.',
+  },
+
   auth: {
     signIn: 'Přihlášení',
     signUp: 'Vytvořit účet',
@@ -1838,10 +1933,44 @@ export const cs: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Žádná kapitola',
+    defaultChapterTitle: 'Kapitola {n}',
+    title: 'Moje studie',
+    hint: 'Uchovávej pozice s poznámkami: svá zahájení, partii k pochopení, téma koncovky.',
+    needsAccount: 'Studie vyžadují účet',
+    needsAccountHint: 'Studie je tvoje a má tu být i příště: musíme vědět, čí je.',
     createFailed: 'Nepodařilo se vytvořit.',
+    newTitlePlaceholder: 'Název studie: „Moje obrana proti 1.e4“',
+    newTitleAria: 'Název nové studie',
     create: 'Vytvořit',
+    empty:
+      'Zatím žádná studie. Začni tou nejužitečnější: zahájením, které hraješ a ještě mu nerozumíš.',
+    chapters: 'kapitoly: {n}',
+    oneChapter: 'kapitoly: {n}',
+    updatedOn: ' · aktualizace: ',
+    shareable: 'Sdíleno odkazem',
+    private: 'Soukromá',
+    shareableShort: 'Sdílená',
+    linkCopied: 'Odkaz zkopírován.',
+    linkCopiedHint: 'Kdo odkaz otevře, uvidí teď studii.',
+    copyRefused: 'Kopírování odmítnuto.',
+    copyRefusedHint: 'Označ adresu ručně.',
+    notFound: 'Studie nenalezena',
+    notFoundHint: 'Neexistuje, nebo ji autor nesdílí.',
+    noMoveYet: 'Zatím žádný tah.',
+    noNoteOnMove: 'K tomuto tahu není poznámka.',
     copiedShort: 'Odkaz zkopírován',
     share: 'Sdílet',
+    playMoves: 'Hraj na šachovnici: tahy se přidají do kapitoly.',
+    browseMoves: 'Procházej tahy kapitoly.',
+    addChapter: 'Pro začátek přidej kapitolu: je to pozice a to, co následuje.',
+    noChapter: 'Tato studie zatím nemá kapitolu.',
+    commentedMove: 'K tomuto tahu je poznámka',
+    noteOnStart: 'Poznámka k výchozí pozici',
+    noteOnMove: 'Poznámka k tomuto tahu',
+    notePlaceholder: 'Proč tento tah? Co připravuje?',
+    noteAria: 'Poznámka k tahu',
+    deleteChapter: 'Smazat tuto kapitolu',
   },
 
   reset: {
@@ -2084,6 +2213,7 @@ export const cs: Traduction = {
     computer: 'Proti počítači',
     computerDesc: 'Dvacet pět úrovní, od úplně prvního tahu po velmistra.',
     watch: 'Sledovat partii',
+    forgotten: 'Zapomenuté heslo',
     elo: 'Kalkulačka Elo',
     tools: 'Nástroje',
     draw: 'Losování',

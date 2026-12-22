@@ -385,6 +385,43 @@ export const nl: Traduction = {
     cancel: 'Annuleren',
   },
 
+  lichess: {
+    title: 'Spelen op Lichess',
+    intro: 'Echte tegenstanders, zonder dit bord te verlaten.',
+    blurb: 'Echte tegenstanders op elk uur, met je gratis Lichess-account.',
+    detail: '10 tot 30 minuten · vriendschappelijk of met rating',
+    link: 'Mijn Lichess-account koppelen',
+    linkHint: 'Lichess is gratis en zonder reclame. Het vraagt je één keer om toestemming.',
+    signUp: 'Nog geen account? Maak er een',
+    linkedAs: 'Gekoppeld aan {pseudo}',
+    unlink: 'Ontkoppelen',
+    linkErrors: {
+      refusee: 'Je hebt de toegang geweigerd. Je account is niet gekoppeld.',
+      echec: 'Het koppelen is niet gelukt. Probeer het opnieuw.',
+      expiree: 'De toestemming is verlopen. Koppel je account opnieuw.',
+      appli: 'Werk de app bij om je account te koppelen.',
+    },
+    ongoing: 'Je lopende partijen',
+    stakes: 'Inzet van de partij',
+    ratedHint: 'Telt mee voor je Lichess-rating.',
+    noHelp: 'Geen coach en geen hints: zo zijn de regels van Lichess.',
+    searchErrors: {
+      reseau: 'Lichess antwoordt niet. Controleer je verbinding.',
+      attendre: 'Lichess vraagt om een pauze. Probeer het over een minuut.',
+      refus: 'Lichess weigerde de zoekopdracht. Misschien loopt er al een partij.',
+      personne: 'Nu niemand. Probeer het opnieuw of kies een ander tempo.',
+    },
+    newSearch: 'Opnieuw zoeken',
+    notFound: 'Deze partij kan hier niet worden gespeeld.',
+    firstMove: 'Jij bent aan zet: zet snel',
+    reconnecting: 'Opnieuw verbinden met Lichess…',
+    moveFailed: 'Je zet kwam niet aan. Speel hem opnieuw.',
+    actionFailed: 'Lichess accepteerde het niet. Probeer het opnieuw.',
+    claimWin: 'Winst opeisen',
+    abort: 'Partij afbreken',
+    aborted: 'Partij afgebroken, zonder gevolgen.',
+  },
+
   friendGame: {
     title: 'Speel tegen iemand',
     spectating: 'Je kijkt naar deze partij. Je kunt in de chat schrijven, maar niet spelen.',
@@ -520,6 +557,11 @@ export const nl: Traduction = {
       'Het bord draait na elke zet, zodat ieder het van zijn kant ziet. Het wacht een seconde, zodat je de zet nog ziet. Handig met een telefoon tussen jullie in.',
   },
 
+  today: {
+    title: 'Vandaag',
+    pointsAria: 'Punten van vandaag',
+  },
+
   myGames: {
     yourUsernameOn: 'je naam op {service}',
     vsComputer: 'Tegen de computer',
@@ -570,8 +612,19 @@ export const nl: Traduction = {
 
   leaderboard: {
     unavailable: 'Ranglijst niet beschikbaar',
+    unavailableHint: 'Zo weer terug. De rest van de site werkt.',
     empty: 'Nog niemand op de ranglijst',
+    intro:
+      'Glicko-2-rating, zoals op de grote platforms. Je hebt minstens {n} partijen nodig om hier te staan.',
     gamesAndWinRate: '{n} partijen · {taux}% gewonnen',
+    emptyHint:
+      'Speel {n} partijen met rating in dit tempo om hier te staan. Beide spelers hebben een account nodig.',
+    conservativeBefore: 'De volgorde gebruikt een',
+    conservativeStrong: 'voorzichtige rating',
+    conservativeAfter:
+      ' — er gaan twee standaardafwijkingen af. Wie net drie partijen won, is nog moeilijk in te schatten en staat niet meteen bovenaan. Regelmatig spelen verkleint de twijfel en laat je stijgen.',
+    provisionalNote:
+      "Het vraagteken betekent een voorlopige rating: die schommelt nog sterk. Zo'n tien partijen maken hem preciezer, meer bij tegenstanders ver van jouw niveau.",
   },
 
   verify: {
@@ -820,6 +873,8 @@ export const nl: Traduction = {
   learn: {
     title: 'Leren',
     subtitle: 'Begeleide lessen, in jouw tempo, met een bord en een stem.',
+    chaptersCount: 'hoofdstukken: {n}',
+    chapterHeading: 'Hoofdstuk {n}',
     palierTitle: 'Jouw niveau',
     ecouteTitle: 'Het programma beluisteren',
     seanceTitle: 'Trainingspartij',
@@ -1377,7 +1432,26 @@ export const nl: Traduction = {
   },
 
   password: {
+    title: 'Wachtwoord vergeten',
+    disabled: 'Herstel per e-mail staat op deze server niet aan.',
+    intro:
+      'Vul het adres van je account in: we sturen je een link om een nieuw wachtwoord te kiezen.',
+    notPossible: 'Hier nog niet mogelijk',
+    notPossibleHint: 'Deze server verstuurt nu geen e-mail en kan je dus geen link sturen.',
+    askTheHost:
+      'Schrijf naar de beheerder van deze site: die kan je weer toegang geven. Je wachtwoord is niet veranderd.',
+    backToSignIn: 'Terug naar inloggen',
+    sent: 'Verstuurd',
+    sentBody:
+      'Hoort dit adres bij een account, dan is er een link onderweg. Hij is een uur geldig.',
+    checkSpam: 'Na een paar minuten niets? Kijk bij de spam.',
+    emailLabel: 'E-mailadres',
+    emailHint: 'Het adres dat je bij de aanmelding gaf.',
+    sending: 'Versturen…',
+    sendLink: 'Link versturen',
+    requestFailed: 'Verzoek mislukt.',
     serverUnreachable: 'De server is niet bereikbaar.',
+    noEmailNote: 'Alleen een account met een bevestigd adres kan worden hersteld.',
   },
 
   profile: {
@@ -1657,6 +1731,33 @@ export const nl: Traduction = {
     reviewLastGame: 'Bekijk je laatste partij',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} punten',
+    title: 'Vandaag',
+    questsDone:
+      'Doelen: {faites} / {total} · {xp} / {max} punten · de volgende stelling komt om middernacht',
+    oneQuestDone:
+      'Doelen: {faites} / {total} · {xp} / {max} punten · de volgende stelling komt om middernacht',
+    drawing: 'De stelling van vandaag wordt getrokken…',
+    unavailable:
+      'De dagopgave is niet beschikbaar: misschien is de puzzelverzameling nog niet geladen.',
+    hint: 'Eén gezamenlijke opgave op jouw niveau en drie dagdoelen, tot middernacht.',
+    doneToday: 'Dagopgave gedaan',
+    harder: 'Moeilijker:',
+    otherQuests: 'De andere dagdoelen',
+    pointsAria: 'Punten van vandaag',
+    collapse: 'Dagopgave inklappen',
+    done: 'Opgave gedaan',
+    findTheMove: 'Vind de winnende zet',
+    tierLevel: '{tranche} · niveau {cote}',
+    levelOnly: 'Niveau {cote}',
+    comeBackTomorrow: ' · kom morgen terug',
+    onePosition: ' · één stelling',
+    needsAccount: 'De dagopgave vraagt een account, gratis en zonder reclame.',
+    needsAccountHint:
+      'Ze is voor iedereen gelijk en telt mee voor je reeks: zonder account hoort ze bij niemand. Spelen, leren en analyseren blijven vrij.',
+  },
+
   auth: {
     signIn: 'Inloggen',
     signUp: 'Account aanmaken',
@@ -1889,10 +1990,45 @@ export const nl: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Geen hoofdstuk',
+    defaultChapterTitle: 'Hoofdstuk {n}',
+    title: 'Mijn studies',
+    hint: 'Bewaar stellingen met aantekeningen: je openingen, een partij, een eindspelthema.',
+    needsAccount: 'Studies vragen een account',
+    needsAccountHint:
+      'Een studie is van jou en moet er de volgende keer nog zijn: we moeten weten van wie ze is.',
     createFailed: 'Maken is niet gelukt.',
+    newTitlePlaceholder: 'Titel van de studie: ‘Mijn verdediging tegen 1.e4’',
+    newTitleAria: 'Titel van de nieuwe studie',
     create: 'Maken',
+    empty:
+      'Nog geen studie. Begin met de nuttigste: de opening die je speelt en nog niet begrijpt.',
+    chapters: 'hoofdstukken: {n}',
+    oneChapter: 'hoofdstukken: {n}',
+    updatedOn: ' · bijgewerkt: ',
+    shareable: 'Gedeeld via een link',
+    private: 'Privé',
+    shareableShort: 'Gedeeld',
+    linkCopied: 'Link gekopieerd.',
+    linkCopiedHint: 'Wie de link opent, kan de studie nu zien.',
+    copyRefused: 'Kopiëren geweigerd.',
+    copyRefusedHint: 'Selecteer het adres met de hand.',
+    notFound: 'Studie niet gevonden',
+    notFoundHint: 'Ze bestaat niet, of de auteur heeft haar niet gedeeld.',
+    noMoveYet: 'Nog geen zet.',
+    noNoteOnMove: 'Geen aantekening bij deze zet.',
     copiedShort: 'Link gekopieerd',
     share: 'Delen',
+    playMoves: 'Zet op het bord: de zetten komen in het hoofdstuk.',
+    browseMoves: 'Loop door de zetten van het hoofdstuk.',
+    addChapter: 'Voeg een hoofdstuk toe om te beginnen: een stelling en wat erop volgt.',
+    noChapter: 'Deze studie heeft nog geen hoofdstuk.',
+    commentedMove: 'Bij deze zet staat een aantekening',
+    noteOnStart: 'Aantekening bij de beginstelling',
+    noteOnMove: 'Aantekening bij deze zet',
+    notePlaceholder: 'Waarom deze zet? Wat bereidt hij voor?',
+    noteAria: 'Aantekening bij de zet',
+    deleteChapter: 'Verwijder dit hoofdstuk',
   },
 
   reset: {
@@ -2137,6 +2273,7 @@ export const nl: Traduction = {
     computer: 'Tegen de computer',
     computerDesc: 'Vijfentwintig niveaus, van de allereerste zet tot grootmeester.',
     watch: 'Een partij bekijken',
+    forgotten: 'Wachtwoord vergeten',
     elo: 'Elo-calculator',
     tools: 'Hulpmiddelen',
     draw: 'Loting',

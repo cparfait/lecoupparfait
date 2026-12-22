@@ -381,6 +381,43 @@ export const sv: Traduction = {
     cancel: 'Avbryt',
   },
 
+  lichess: {
+    title: 'Spela på Lichess',
+    intro: 'Riktiga motståndare utan att lämna det här brädet.',
+    blurb: 'Riktiga motståndare dygnet runt, med ditt gratiskonto på Lichess.',
+    detail: '10 till 30 minuter · vänskapligt eller rankat',
+    link: 'Koppla mitt Lichess-konto',
+    linkHint: 'Lichess är gratis och reklamfritt. Du får frågan om tillåtelse en enda gång.',
+    signUp: 'Inget konto än? Skapa ett',
+    linkedAs: 'Kopplat till {pseudo}',
+    unlink: 'Koppla från',
+    linkErrors: {
+      refusee: 'Du nekade åtkomst. Ditt konto är inte kopplat.',
+      echec: 'Kopplingen gick inte igenom. Försök igen.',
+      expiree: 'Tillåtelsen har gått ut. Koppla kontot igen.',
+      appli: 'Uppdatera appen för att koppla kontot.',
+    },
+    ongoing: 'Dina pågående partier',
+    stakes: 'Typ av parti',
+    ratedHint: 'Räknas i din Lichess-rating.',
+    noHelp: 'Ingen tränare och inga tips: så är reglerna på Lichess.',
+    searchErrors: {
+      reseau: 'Lichess svarar inte. Kontrollera anslutningen.',
+      attendre: 'Lichess ber om en paus. Försök om en minut.',
+      refus: 'Lichess nekade sökningen. Du kanske har ett annat parti igång.',
+      personne: 'Ingen just nu. Försök igen eller byt betänketid.',
+    },
+    newSearch: 'Ny sökning',
+    notFound: 'Det här partiet kan inte spelas här.',
+    firstMove: 'Din tur: dra snart',
+    reconnecting: 'Återansluter till Lichess…',
+    moveFailed: 'Draget kom inte fram. Spela det igen.',
+    actionFailed: 'Lichess godkände det inte. Försök igen.',
+    claimWin: 'Begär vinsten',
+    abort: 'Avbryt partiet',
+    aborted: 'Partiet avbrutet, utan följder.',
+  },
+
   friendGame: {
     title: 'Spela mot någon',
     spectating: 'Du tittar på det här partiet. Du kan skriva i chatten men inte spela.',
@@ -510,6 +547,11 @@ export const sv: Traduction = {
       'Brädet vänds efter varje drag så att var och en ser det från sin sida. Det väntar en sekund så att draget hinner synas. Bra när telefonen ligger mellan er.',
   },
 
+  today: {
+    title: 'I dag',
+    pointsAria: 'Dagens poäng',
+  },
+
   myGames: {
     yourUsernameOn: 'ditt namn på {service}',
     vsComputer: 'Mot datorn',
@@ -560,8 +602,19 @@ export const sv: Traduction = {
 
   leaderboard: {
     unavailable: 'Topplistan är inte tillgänglig',
+    unavailableHint: 'Snart tillbaka. Resten av sidan fungerar.',
     empty: 'Ingen på topplistan än',
+    intro:
+      'Glicko-2-rating som på de stora plattformarna. Det krävs minst {n} partier för att synas här.',
     gamesAndWinRate: '{n} partier · {taux} % vinster',
+    emptyHint:
+      'Spela {n} rankade partier med den här betänketiden för att synas här. Båda spelarna behöver konto.',
+    conservativeBefore: 'Ordningen bygger på en',
+    conservativeStrong: 'försiktig rating',
+    conservativeAfter:
+      ' — två standardavvikelser dras av. Den som just vunnit tre partier är fortfarande svårbedömd och går inte direkt upp i topp. Regelbundet spel minskar osäkerheten och får dig att klättra.',
+    provisionalNote:
+      'Frågetecknet betyder preliminär rating: den rör sig fortfarande mycket. Det tar ungefär tio partier att få den säkrare, fler om motståndarna är långt från din nivå.',
   },
 
   verify: {
@@ -810,6 +863,8 @@ export const sv: Traduction = {
   learn: {
     title: 'Lär dig',
     subtitle: 'Guidade lektioner, i din takt, med ett bräde och en röst.',
+    chaptersCount: 'kapitel: {n}',
+    chapterHeading: 'Kapitel {n}',
     palierTitle: 'Din nivå',
     ecouteTitle: 'Lyssna på kursen',
     seanceTitle: 'Träningsparti',
@@ -1369,7 +1424,24 @@ export const sv: Traduction = {
   },
 
   password: {
+    title: 'Glömt lösenord',
+    disabled: 'Återställning via e-post är inte påslagen på den här servern.',
+    intro: 'Skriv kontots adress: vi skickar en länk så att du kan välja ett nytt lösenord.',
+    notPossible: 'Inte möjligt här än',
+    notPossibleHint: 'Servern skickar ingen e-post just nu och kan därför inte skicka någon länk.',
+    askTheHost:
+      'Skriv till den som driver sidan: du kan få tillbaka åtkomsten. Ditt lösenord är oförändrat.',
+    backToSignIn: 'Tillbaka till inloggningen',
+    sent: 'Skickat',
+    sentBody: 'Hör adressen till ett konto är en länk på väg. Den gäller i en timme.',
+    checkSpam: 'Inget efter några minuter? Titta i skräpposten.',
+    emailLabel: 'E-postadress',
+    emailHint: 'Den du angav när du registrerade dig.',
+    sending: 'Skickar…',
+    sendLink: 'Skicka länken',
+    requestFailed: 'Begäran misslyckades.',
     serverUnreachable: 'Servern går inte att nå.',
+    noEmailNote: 'Bara ett konto med bekräftad adress kan återställas.',
   },
 
   profile: {
@@ -1646,6 +1718,32 @@ export const sv: Traduction = {
     reviewLastGame: 'Gå igenom ditt senaste parti',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} poäng',
+    title: 'I dag',
+    questsDone:
+      'Uppdrag: {faites} / {total} · {xp} / {max} poäng · nästa ställning kommer vid midnatt',
+    oneQuestDone:
+      'Uppdrag: {faites} / {total} · {xp} / {max} poäng · nästa ställning kommer vid midnatt',
+    drawing: 'Dagens ställning lottas…',
+    unavailable: 'Dagens problem är inte tillgängligt: problemdatabasen kanske inte är inläst än.',
+    hint: 'Ett gemensamt problem på din nivå och tre uppdrag, till midnatt.',
+    doneToday: 'Dagens problem klart',
+    harder: 'Svårare:',
+    otherQuests: 'Dagens andra uppdrag',
+    pointsAria: 'Dagens poäng',
+    collapse: 'Fäll ihop dagens problem',
+    done: 'Problemet klart',
+    findTheMove: 'Hitta vinstdraget',
+    tierLevel: '{tranche} · nivå {cote}',
+    levelOnly: 'Nivå {cote}',
+    comeBackTomorrow: ' · kom tillbaka i morgon',
+    onePosition: ' · en enda ställning',
+    needsAccount: 'Dagens problem kräver ett konto, gratis och utan reklam.',
+    needsAccountHint:
+      'Det är samma för alla och räknas i din svit: utan konto finns ingen att ge det till. Spela, lära och analysera går bra ändå.',
+  },
+
   auth: {
     signIn: 'Inloggning',
     signUp: 'Skapa konto',
@@ -1872,10 +1970,44 @@ export const sv: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Inget kapitel',
+    defaultChapterTitle: 'Kapitel {n}',
+    title: 'Mina studier',
+    hint: 'Spara kommenterade ställningar: dina öppningar, ett parti att förstå, ett slutspelstema.',
+    needsAccount: 'Studier kräver ett konto',
+    needsAccountHint: 'En studie är din och ska finnas kvar nästa gång: vi måste veta vems den är.',
     createFailed: 'Kunde inte skapas.',
+    newTitlePlaceholder: 'Studiens titel: ”Mitt försvar mot 1.e4”',
+    newTitleAria: 'Den nya studiens titel',
     create: 'Skapa',
+    empty:
+      'Ingen studie än. Börja med den mest användbara: öppningen du spelar men inte förstår än.',
+    chapters: 'kapitel: {n}',
+    oneChapter: 'kapitel: {n}',
+    updatedOn: ' · uppdaterad: ',
+    shareable: 'Delas med länk',
+    private: 'Privat',
+    shareableShort: 'Delad',
+    linkCopied: 'Länken kopierad.',
+    linkCopiedHint: 'Den som öppnar länken kan nu se studien.',
+    copyRefused: 'Kopieringen nekades.',
+    copyRefusedHint: 'Markera adressen för hand.',
+    notFound: 'Studien hittades inte',
+    notFoundHint: 'Den finns inte, eller så har den inte delats.',
+    noMoveYet: 'Inget drag än.',
+    noNoteOnMove: 'Ingen anteckning till det här draget.',
     copiedShort: 'Länken kopierad',
     share: 'Dela',
+    playMoves: 'Spela på brädet: dragen läggs till i kapitlet.',
+    browseMoves: 'Bläddra bland kapitlets drag.',
+    addChapter: 'Lägg till ett kapitel för att börja: en ställning och det som följer.',
+    noChapter: 'Studien har inget kapitel än.',
+    commentedMove: 'Det här draget har en anteckning',
+    noteOnStart: 'Anteckning till utgångsställningen',
+    noteOnMove: 'Anteckning till det här draget',
+    notePlaceholder: 'Varför det här draget? Vad förbereder det?',
+    noteAria: 'Anteckning till draget',
+    deleteChapter: 'Ta bort kapitlet',
   },
 
   reset: {
@@ -2118,6 +2250,7 @@ export const sv: Traduction = {
     computer: 'Mot datorn',
     computerDesc: 'Tjugofem nivåer, från allra första draget till stormästare.',
     watch: 'Se ett parti',
+    forgotten: 'Glömt lösenord',
     elo: 'Elo-räknare',
     tools: 'Verktyg',
     draw: 'Lottning',

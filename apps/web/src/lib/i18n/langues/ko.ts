@@ -348,6 +348,43 @@ export const ko: Traduction = {
     cancel: '취소',
   },
 
+  lichess: {
+    title: 'Lichess에서 대국',
+    intro: '이 보드를 떠나지 않고 진짜 상대와 둡니다.',
+    blurb: '무료 Lichess 계정으로 언제든 진짜 상대와 둡니다.',
+    detail: '10~30분 · 친선 또는 레이팅',
+    link: '내 Lichess 계정 연결',
+    linkHint: 'Lichess는 무료이고 광고가 없습니다. 허락은 한 번만 묻습니다.',
+    signUp: '아직 계정이 없나요? 만들기',
+    linkedAs: '{pseudo} 계정에 연결됨',
+    unlink: '연결 해제',
+    linkErrors: {
+      refusee: '접근을 거부했습니다. 계정이 연결되지 않았습니다.',
+      echec: '연결하지 못했습니다. 다시 시도하세요.',
+      expiree: '허가가 만료되었습니다. 계정을 다시 연결하세요.',
+      appli: '계정을 연결하려면 앱을 업데이트하세요.',
+    },
+    ongoing: '진행 중인 내 대국',
+    stakes: '대국 종류',
+    ratedHint: 'Lichess 레이팅에 반영됩니다.',
+    noHelp: '코치도 힌트도 없습니다. Lichess의 규칙입니다.',
+    searchErrors: {
+      reseau: 'Lichess가 응답하지 않습니다. 연결을 확인하세요.',
+      attendre: 'Lichess가 잠시 멈춰 달라고 합니다. 1분 뒤 시도하세요.',
+      refus: 'Lichess가 검색을 거부했습니다. 다른 대국이 진행 중일 수 있습니다.',
+      personne: '지금은 상대가 없습니다. 다시 시도하거나 시간을 바꾸세요.',
+    },
+    newSearch: '새 검색',
+    notFound: '이 대국은 여기서 둘 수 없습니다.',
+    firstMove: '내 차례: 곧 두세요',
+    reconnecting: 'Lichess에 다시 연결하는 중…',
+    moveFailed: '수가 전달되지 않았습니다. 다시 두세요.',
+    actionFailed: 'Lichess가 받아들이지 않았습니다. 다시 시도하세요.',
+    claimWin: '승리 요청',
+    abort: '대국 취소',
+    aborted: '대국이 취소되었습니다. 불이익은 없습니다.',
+  },
+
   friendGame: {
     title: '다른 사람과 두기',
     spectating: '이 대국을 관전하고 있습니다. 채팅은 할 수 있지만 둘 수는 없습니다.',
@@ -474,6 +511,11 @@ export const ko: Traduction = {
       '수마다 보드가 돌아가 각자 자기 쪽에서 봅니다. 방금 둔 수가 보이도록 1초 기다립니다. 두 사람 사이에 휴대폰을 둘 때 편합니다.',
   },
 
+  today: {
+    title: '오늘',
+    pointsAria: '오늘의 점수',
+  },
+
   myGames: {
     yourUsernameOn: '{service} 사용자 이름',
     vsComputer: '컴퓨터와 대국',
@@ -524,8 +566,18 @@ export const ko: Traduction = {
 
   leaderboard: {
     unavailable: '순위표를 볼 수 없습니다',
+    unavailableHint: '곧 돌아옵니다. 사이트의 나머지는 작동합니다.',
     empty: '순위표에 아직 아무도 없습니다',
+    intro: '큰 플랫폼과 같은 Glicko-2 레이팅입니다. 여기에 오르려면 최소 {n}국이 필요합니다.',
     gamesAndWinRate: '{n}국 · 승률 {taux}%',
+    emptyHint:
+      '이 시간으로 레이팅 대국 {n}국을 두면 여기에 오릅니다. 두 사람 모두 계정이 있어야 합니다.',
+    conservativeBefore: '순위 기준은',
+    conservativeStrong: '보수적 레이팅',
+    conservativeAfter:
+      ' — 표준편차의 두 배를 뺀 값입니다. 방금 세 판을 이긴 사람은 실력이 아직 불확실해 바로 1위가 되지 않습니다. 꾸준히 두면 불확실성이 줄고 순위가 오릅니다.',
+    provisionalNote:
+      '물음표는 임시 레이팅이라는 뜻으로 아직 많이 움직입니다. 약 열 판이면 안정되고, 수준이 먼 상대와 두면 더 걸립니다.',
   },
 
   verify: {
@@ -740,6 +792,8 @@ export const ko: Traduction = {
 
   learn: {
     title: '배우기',
+    chaptersCount: '챕터: {n}',
+    chapterHeading: '챕터 {n}',
     palierTitle: '내 단계',
     ecouteTitle: '과정 듣기',
     seanceTitle: '훈련 대국',
@@ -1259,7 +1313,24 @@ export const ko: Traduction = {
   },
 
   password: {
+    title: '비밀번호 찾기',
+    disabled: '이 서버에서는 이메일 복구가 켜져 있지 않습니다.',
+    intro: '계정 주소를 적으면 새 비밀번호를 정할 링크를 보내 드립니다.',
+    notPossible: '여기서는 아직 안 됩니다',
+    notPossibleHint: '이 서버는 지금 이메일을 보내지 않아 링크를 보낼 수 없습니다.',
+    askTheHost:
+      '이 사이트 운영자에게 연락하면 다시 들어올 수 있습니다. 비밀번호는 바뀌지 않았습니다.',
+    backToSignIn: '로그인으로 돌아가기',
+    sent: '보냈습니다',
+    sentBody: '이 주소의 계정이 있다면 링크가 가는 중입니다. 한 시간 동안 유효합니다.',
+    checkSpam: '몇 분이 지나도 오지 않았나요? 스팸함을 확인하세요.',
+    emailLabel: '이메일 주소',
+    emailHint: '가입할 때 적은 주소입니다.',
+    sending: '보내는 중…',
+    sendLink: '링크 보내기',
+    requestFailed: '요청에 실패했습니다.',
     serverUnreachable: '서버에 연결할 수 없습니다.',
+    noEmailNote: '주소가 확인된 계정만 복구할 수 있습니다.',
   },
 
   profile: {
@@ -1520,6 +1591,30 @@ export const ko: Traduction = {
     reviewLastGame: '지난 대국 복기하기',
   },
 
+  daily: {
+    pointsOf: '{n} / {total}점',
+    title: '오늘',
+    questsDone: '미션: {faites} / {total} · {xp} / {max}점 · 다음 포지션은 자정에 나옵니다',
+    oneQuestDone: '미션: {faites} / {total} · {xp} / {max}점 · 다음 포지션은 자정에 나옵니다',
+    drawing: '오늘의 포지션을 뽑는 중…',
+    unavailable: '오늘의 도전을 이용할 수 없습니다. 퍼즐이 아직 등록되지 않았을 수 있습니다.',
+    hint: '내 수준에 맞는 공통 도전 하나와 미션 셋, 자정까지입니다.',
+    doneToday: '오늘의 도전 완료',
+    harder: '더 어렵게:',
+    otherQuests: '오늘의 다른 미션',
+    pointsAria: '오늘의 점수',
+    collapse: '오늘의 도전 접기',
+    done: '도전 완료',
+    findTheMove: '이기는 수를 찾으세요',
+    tierLevel: '{tranche} · 레벨 {cote}',
+    levelOnly: '레벨 {cote}',
+    comeBackTomorrow: ' · 내일 다시 오세요',
+    onePosition: ' · 포지션 하나뿐',
+    needsAccount: '오늘의 도전에는 계정이 필요합니다. 무료이고 광고도 없습니다.',
+    needsAccountHint:
+      '모두에게 같은 문제이며 연속 기록에 들어갑니다. 계정이 없으면 기록할 수 없습니다. 대국, 학습, 분석은 계정 없이도 됩니다.',
+  },
+
   auth: {
     signIn: '로그인',
     signUp: '계정 만들기',
@@ -1743,10 +1838,44 @@ export const ko: Traduction = {
   },
 
   studies: {
+    noChapterShort: '챕터 없음',
+    defaultChapterTitle: '챕터 {n}',
+    title: '내 연구',
+    hint: '메모를 단 포지션을 보관하세요. 내 오프닝, 이해하고 싶은 대국, 엔드게임 주제.',
+    needsAccount: '연구에는 계정이 필요합니다',
+    needsAccountHint: '연구는 내 것이고 다음에도 있어야 하므로 누구의 것인지 알아야 합니다.',
     createFailed: '만들지 못했습니다.',
+    newTitlePlaceholder: '연구 제목: “1.e4에 맞서는 나의 수비”',
+    newTitleAria: '새 연구 제목',
     create: '만들기',
+    empty:
+      '아직 연구가 없습니다. 가장 쓸모 있는 것부터 시작하세요. 두고는 있지만 아직 이해하지 못한 오프닝입니다.',
+    chapters: '챕터: {n}',
+    oneChapter: '챕터: {n}',
+    updatedOn: ' · 업데이트: ',
+    shareable: '링크로 공유 중',
+    private: '비공개',
+    shareableShort: '공유됨',
+    linkCopied: '링크를 복사했습니다.',
+    linkCopiedHint: '링크를 여는 사람은 이제 연구를 볼 수 있습니다.',
+    copyRefused: '복사가 거부되었습니다.',
+    copyRefusedHint: '주소를 직접 선택하세요.',
+    notFound: '연구를 찾을 수 없습니다',
+    notFoundHint: '없는 연구이거나 작성자가 공유하지 않았습니다.',
+    noMoveYet: '아직 수가 없습니다.',
+    noNoteOnMove: '이 수에는 메모가 없습니다.',
     copiedShort: '링크를 복사했습니다',
     share: '공유',
+    playMoves: '보드에서 두면 수가 챕터에 추가됩니다.',
+    browseMoves: '챕터의 수를 넘겨 보세요.',
+    addChapter: '먼저 챕터를 추가하세요. 포지션 하나와 그다음 수들입니다.',
+    noChapter: '이 연구에는 아직 챕터가 없습니다.',
+    commentedMove: '이 수에 메모가 있습니다',
+    noteOnStart: '시작 포지션 메모',
+    noteOnMove: '이 수의 메모',
+    notePlaceholder: '왜 이 수인가요? 무엇을 준비하나요?',
+    noteAria: '수 메모',
+    deleteChapter: '이 챕터 삭제',
   },
 
   reset: {
@@ -1987,6 +2116,7 @@ export const ko: Traduction = {
     computer: '컴퓨터와 대국',
     computerDesc: '첫 수를 두는 사람부터 그랜드마스터까지, 단계별 상대.',
     watch: '대국 관전',
+    forgotten: '비밀번호 찾기',
     elo: 'Elo 계산기',
     tools: '도구',
     draw: '추첨',

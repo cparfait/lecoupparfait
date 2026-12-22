@@ -354,6 +354,43 @@ export const nb: Traduction = {
     cancel: 'Avbryt',
   },
 
+  lichess: {
+    title: 'Spill på Lichess',
+    intro: 'Ekte motstandere uten å forlate dette brettet.',
+    blurb: 'Ekte motstandere døgnet rundt, med gratiskontoen din på Lichess.',
+    detail: '10 til 30 minutter · vennskapelig eller ratet',
+    link: 'Koble til Lichess-kontoen min',
+    linkHint: 'Lichess er gratis og uten reklame. Du blir spurt om tillatelse én gang.',
+    signUp: 'Ingen konto ennå? Lag en',
+    linkedAs: 'Koblet til {pseudo}',
+    unlink: 'Koble fra',
+    linkErrors: {
+      refusee: 'Du avslo tilgangen. Kontoen din er ikke koblet til.',
+      echec: 'Tilkoblingen gikk ikke. Prøv igjen.',
+      expiree: 'Tillatelsen er utløpt. Koble til kontoen på nytt.',
+      appli: 'Oppdater appen for å koble til kontoen.',
+    },
+    ongoing: 'Pågående partier',
+    stakes: 'Type parti',
+    ratedHint: 'Teller i Lichess-ratingen din.',
+    noHelp: 'Ingen trener og ingen hint: slik er reglene på Lichess.',
+    searchErrors: {
+      reseau: 'Lichess svarer ikke. Sjekk forbindelsen.',
+      attendre: 'Lichess ber om en pause. Prøv om et minutt.',
+      refus: 'Lichess avviste søket. Du har kanskje et annet parti i gang.',
+      personne: 'Ingen akkurat nå. Prøv igjen eller bytt betenkningstid.',
+    },
+    newSearch: 'Nytt søk',
+    notFound: 'Dette partiet kan ikke spilles her.',
+    firstMove: 'Din tur: trekk snart',
+    reconnecting: 'Kobler til Lichess igjen…',
+    moveFailed: 'Trekket kom ikke fram. Spill det på nytt.',
+    actionFailed: 'Lichess godtok det ikke. Prøv igjen.',
+    claimWin: 'Krev seieren',
+    abort: 'Avbryt partiet',
+    aborted: 'Partiet er avbrutt, uten følger.',
+  },
+
   friendGame: {
     title: 'Spill mot noen',
     spectating: 'Du ser på dette partiet. Du kan skrive i chatten, men ikke spille.',
@@ -483,6 +520,11 @@ export const nb: Traduction = {
       'Brettet snus etter hvert trekk, så hver ser det fra sin side. Det venter et sekund, så trekket rekker å vises. Praktisk med en telefon mellom dere.',
   },
 
+  today: {
+    title: 'I dag',
+    pointsAria: 'Dagens poeng',
+  },
+
   myGames: {
     yourUsernameOn: 'navnet ditt på {service}',
     vsComputer: 'Mot datamaskinen',
@@ -533,8 +575,19 @@ export const nb: Traduction = {
 
   leaderboard: {
     unavailable: 'Rangeringen er ikke tilgjengelig',
+    unavailableHint: 'Tilbake om litt. Resten av siden virker.',
     empty: 'Ingen på rangeringen ennå',
+    intro:
+      'Glicko-2-rating som på de store plattformene. Du trenger minst {n} partier for å stå her.',
     gamesAndWinRate: '{n} partier · {taux} % seire',
+    emptyHint:
+      'Spill {n} ratede partier med denne betenkningstiden for å stå her. Begge spillerne må ha konto.',
+    conservativeBefore: 'Rekkefølgen bruker en',
+    conservativeStrong: 'forsiktig rating',
+    conservativeAfter:
+      ' — to standardavvik trekkes fra. Den som nettopp har vunnet tre partier, er fortsatt vanskelig å bedømme og går ikke rett til førsteplass. Spiller du jevnlig, synker usikkerheten og du stiger.',
+    provisionalNote:
+      'Spørsmålstegnet betyr foreløpig rating: den beveger seg fortsatt mye. Det tar rundt ti partier å gjøre den sikrere, flere mot motstandere langt fra ditt nivå.',
   },
 
   verify: {
@@ -750,6 +803,8 @@ export const nb: Traduction = {
 
   learn: {
     title: 'Lær',
+    chaptersCount: 'kapitler: {n}',
+    chapterHeading: 'Kapittel {n}',
     palierTitle: 'Trinnet ditt',
     ecouteTitle: 'Lytt til kurset',
     seanceTitle: 'Treningsparti',
@@ -1280,7 +1335,24 @@ export const nb: Traduction = {
   },
 
   password: {
+    title: 'Glemt passord',
+    disabled: 'Gjenoppretting via e-post er ikke slått på her.',
+    intro: 'Skriv adressen til kontoen din: vi sender en lenke så du kan velge nytt passord.',
+    notPossible: 'Ikke mulig her ennå',
+    notPossibleHint: 'Serveren sender ikke e-post nå og kan derfor ikke sende deg en lenke.',
+    askTheHost:
+      'Skriv til den som driver siden: du kan få tilgangen tilbake. Passordet ditt er ikke endret.',
+    backToSignIn: 'Tilbake til innlogging',
+    sent: 'Sendt',
+    sentBody: 'Hører adressen til en konto, er en lenke på vei. Den gjelder i en time.',
+    checkSpam: 'Ingenting etter noen minutter? Se i søppelposten.',
+    emailLabel: 'E-postadresse',
+    emailHint: 'Den du oppga ved registreringen.',
+    sending: 'Sender…',
+    sendLink: 'Send lenken',
+    requestFailed: 'Forespørselen mislyktes.',
     serverUnreachable: 'Får ikke kontakt med serveren.',
+    noEmailNote: 'Bare en konto med bekreftet adresse kan gjenopprettes.',
   },
 
   profile: {
@@ -1547,6 +1619,33 @@ export const nb: Traduction = {
     reviewLastGame: 'Gå gjennom det siste partiet ditt',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} poeng',
+    title: 'I dag',
+    questsDone:
+      'Oppdrag: {faites} / {total} · {xp} / {max} poeng · neste stilling kommer ved midnatt',
+    oneQuestDone:
+      'Oppdrag: {faites} / {total} · {xp} / {max} poeng · neste stilling kommer ved midnatt',
+    drawing: 'Trekker dagens stilling…',
+    unavailable:
+      'Dagens utfordring er ikke tilgjengelig: oppgavebasen er kanskje ikke lastet inn ennå.',
+    hint: 'Én felles utfordring på ditt nivå og tre oppdrag, til midnatt.',
+    doneToday: 'Dagens utfordring er klar',
+    harder: 'Vanskeligere:',
+    otherQuests: 'Dagens andre oppdrag',
+    pointsAria: 'Dagens poeng',
+    collapse: 'Slå sammen dagens utfordring',
+    done: 'Utfordringen er klart',
+    findTheMove: 'Finn vinnertrekket',
+    tierLevel: '{tranche} · nivå {cote}',
+    levelOnly: 'Nivå {cote}',
+    comeBackTomorrow: ' · kom tilbake i morgen',
+    onePosition: ' · én stilling',
+    needsAccount: 'Dagens utfordring krever en konto, gratis og uten reklame.',
+    needsAccountHint:
+      'Den er lik for alle og teller i rekken din: uten konto er det ingen å gi den til. Å spille, lære og analysere er fortsatt fritt.',
+  },
+
   auth: {
     signIn: 'Logg inn',
     signUp: 'Opprett konto',
@@ -1773,10 +1872,44 @@ export const nb: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Ingen kapitler',
+    defaultChapterTitle: 'Kapittel {n}',
+    title: 'Mine studier',
+    hint: 'Ta vare på kommenterte stillinger: åpningene dine, et parti å forstå, et sluttspilltema.',
+    needsAccount: 'Studier krever en konto',
+    needsAccountHint: 'En studie er din og skal være her neste gang: vi må vite hvem den tilhører.',
     createFailed: 'Kunne ikke opprettes.',
+    newTitlePlaceholder: 'Tittel på studien: «Forsvaret mitt mot 1.e4»',
+    newTitleAria: 'Tittel på den nye studien',
     create: 'Opprett',
+    empty:
+      'Ingen studie ennå. Begynn med den nyttigste: åpningen du spiller, men ikke forstår ennå.',
+    chapters: 'kapitler: {n}',
+    oneChapter: 'kapitler: {n}',
+    updatedOn: ' · oppdatert: ',
+    shareable: 'Deles med lenke',
+    private: 'Privat',
+    shareableShort: 'Delt',
+    linkCopied: 'Lenken er kopiert.',
+    linkCopiedHint: 'Den som åpner lenken, kan nå se studien.',
+    copyRefused: 'Kopiering avvist.',
+    copyRefusedHint: 'Merk adressen for hånd.',
+    notFound: 'Fant ikke studien',
+    notFoundHint: 'Den finnes ikke, eller den er ikke delt.',
+    noMoveYet: 'Ingen trekk ennå.',
+    noNoteOnMove: 'Ingen notat til dette trekket.',
     copiedShort: 'Lenken er kopiert',
     share: 'Del',
+    playMoves: 'Spill på brettet: trekkene legges til i kapitlet.',
+    browseMoves: 'Bla gjennom trekkene i kapitlet.',
+    addChapter: 'Legg til et kapittel for å begynne: en stilling og det som følger.',
+    noChapter: 'Studien har ingen kapitler ennå.',
+    commentedMove: 'Dette trekket har et notat',
+    noteOnStart: 'Notat til utgangsstillingen',
+    noteOnMove: 'Notat til dette trekket',
+    notePlaceholder: 'Hvorfor dette trekket? Hva forbereder det?',
+    noteAria: 'Notat til trekket',
+    deleteChapter: 'Slett dette kapitlet',
   },
 
   reset: {
@@ -2019,6 +2152,7 @@ export const nb: Traduction = {
     computer: 'Mot datamaskinen',
     computerDesc: 'Tilpassede motstandere, fra det aller første trekket til stormester.',
     watch: 'Se et parti',
+    forgotten: 'Glemt passord',
     elo: 'Elo-kalkulator',
     tools: 'Verktøy',
     draw: 'Loddtrekning',

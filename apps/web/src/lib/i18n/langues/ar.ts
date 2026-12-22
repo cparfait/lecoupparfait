@@ -376,6 +376,43 @@ export const ar: Traduction = {
     cancel: 'إلغاء',
   },
 
+  lichess: {
+    title: 'العب على Lichess',
+    intro: 'خصوم حقيقيون من دون مغادرة هذه الرقعة.',
+    blurb: 'خصوم حقيقيون في كل وقت، بحسابك المجاني على Lichess.',
+    detail: 'من 10 إلى 30 دقيقة · ودية أو مصنفة',
+    link: 'ربط حسابي على Lichess',
+    linkHint: '‏Lichess مجاني وبلا إعلانات. سيطلب إذنك مرة واحدة.',
+    signUp: 'لا حساب بعد؟ أنشئ واحدًا',
+    linkedAs: 'مرتبط بحساب {pseudo}',
+    unlink: 'إلغاء الربط',
+    linkErrors: {
+      refusee: 'رفضتَ الوصول. حسابك غير مرتبط.',
+      echec: 'لم ينجح الربط. أعد المحاولة.',
+      expiree: 'انتهت صلاحية الإذن. اربط حسابك من جديد.',
+      appli: 'حدّث التطبيق لربط حسابك.',
+    },
+    ongoing: 'مبارياتك الجارية',
+    stakes: 'نوع المباراة',
+    ratedHint: 'تُحسب في تصنيفك على Lichess.',
+    noHelp: 'لا مدرب ولا تلميحات: هذه قواعد Lichess.',
+    searchErrors: {
+      reseau: '‏Lichess لا يستجيب. تحقق من اتصالك.',
+      attendre: '‏Lichess يطلب استراحة. أعد المحاولة بعد دقيقة.',
+      refus: 'رفض Lichess البحث. ربما لديك مباراة أخرى جارية.',
+      personne: 'لا أحد الآن. أعد المحاولة أو غيّر الوقت.',
+    },
+    newSearch: 'بحث جديد',
+    notFound: 'لا يمكن لعب هذه المباراة هنا.',
+    firstMove: 'دورك: العب قريبًا',
+    reconnecting: 'إعادة الاتصال بـ Lichess…',
+    moveFailed: 'لم تصل نقلتك. العبها ثانية.',
+    actionFailed: 'لم يقبل Lichess. أعد المحاولة.',
+    claimWin: 'المطالبة بالفوز',
+    abort: 'إلغاء المباراة',
+    aborted: 'أُلغيت المباراة بلا عواقب.',
+  },
+
   friendGame: {
     title: 'العب ضد شخص',
     spectating: 'أنت تشاهد هذه المباراة. يمكنك الكتابة في الدردشة لا اللعب.',
@@ -501,6 +538,11 @@ export const ar: Traduction = {
       'تدور الرقعة بعد كل نقلة ليراها كل لاعب من جهته. تنتظر ثانية ليظهر ما لُعب. مفيد مع هاتف موضوع بينكما.',
   },
 
+  today: {
+    title: 'اليوم',
+    pointsAria: 'نقاط اليوم',
+  },
+
   myGames: {
     yourUsernameOn: 'اسمك على {service}',
     vsComputer: 'ضد الحاسوب',
@@ -551,8 +593,17 @@ export const ar: Traduction = {
 
   leaderboard: {
     unavailable: 'الترتيب غير متاح',
+    unavailableHint: 'سيعود بعد لحظة. بقية الموقع تعمل.',
     empty: 'لا أحد في الترتيب بعد',
+    intro: 'تصنيف Glicko-2 كما في المنصات الكبرى. يلزم {n} مباريات على الأقل للظهور.',
     gamesAndWinRate: 'المباريات: {n} · الفوز: {taux}%',
+    emptyHint: 'للظهور هنا، عدد المباريات المصنفة المطلوب بهذا الوقت: {n}. يلزم حساب للاعبَين.',
+    conservativeBefore: 'يعتمد الترتيب على',
+    conservativeStrong: 'تصنيف متحفظ',
+    conservativeAfter:
+      ' — يُطرح منه انحرافان معياريان. من فاز للتو بثلاث مباريات ما زال مستواه غير مؤكد فلا يقفز إلى المركز الأول. اللعب بانتظام يقلل الشك ويرفعك.',
+    provisionalNote:
+      'علامة الاستفهام تعني تصنيفًا مؤقتًا: ما زال يتغير كثيرًا. يلزم نحو عشر مباريات ليستقر، وأكثر مع خصوم بعيدين عن مستواك.',
   },
 
   verify: {
@@ -794,6 +845,8 @@ export const ar: Traduction = {
   learn: {
     title: 'تعلَّم',
     subtitle: 'دروس موجَّهة، على إيقاعك، مع رقعة وصوت.',
+    chaptersCount: 'الفصول: {n}',
+    chapterHeading: 'الفصل {n}',
     palierTitle: 'مرحلتك',
     ecouteTitle: 'الاستماع إلى البرنامج',
     seanceTitle: 'مباراة تدريب',
@@ -1332,7 +1385,23 @@ export const ar: Traduction = {
   },
 
   password: {
+    title: 'كلمة مرور منسية',
+    disabled: 'الاستعادة بالبريد غير مفعّلة على هذا الخادم.',
+    intro: 'اكتب عنوان حسابك: سنرسل رابطًا لاختيار كلمة مرور جديدة.',
+    notPossible: 'غير ممكن هنا بعد',
+    notPossibleHint: 'هذا الخادم لا يرسل بريدًا حاليًا، فلا يمكنه إرسال رابط.',
+    askTheHost: 'اكتب إلى من يستضيف هذا الموقع: يمكنه أن يعيد لك الوصول. كلمة مرورك لم تتغير.',
+    backToSignIn: 'العودة إلى تسجيل الدخول',
+    sent: 'أُرسل',
+    sentBody: 'إن كان العنوان يخص حسابًا فالرابط في الطريق. وهو صالح لساعة.',
+    checkSpam: 'لا شيء بعد دقائق؟ انظر في البريد المزعج.',
+    emailLabel: 'البريد الإلكتروني',
+    emailHint: 'العنوان الذي قدمته عند التسجيل.',
+    sending: 'جارٍ الإرسال…',
+    sendLink: 'أرسل الرابط',
+    requestFailed: 'فشل الطلب.',
     serverUnreachable: 'تعذّر الوصول إلى الخادم.',
+    noEmailNote: 'لا يمكن استعادة إلا حساب ذي عنوان مؤكد.',
   },
 
   profile: {
@@ -1600,6 +1669,32 @@ export const ar: Traduction = {
     reviewLastGame: 'راجع مباراتك الأخيرة',
   },
 
+  daily: {
+    pointsOf: '⁦{n} / {total}⁩ نقطة',
+    title: 'اليوم',
+    questsDone:
+      'المهام: ⁦{faites} / {total}⁩ · ⁦{xp} / {max}⁩ نقطة · الوضعية التالية عند منتصف الليل',
+    oneQuestDone:
+      'المهام: ⁦{faites} / {total}⁩ · ⁦{xp} / {max}⁩ نقطة · الوضعية التالية عند منتصف الليل',
+    drawing: 'سحب وضعية اليوم…',
+    unavailable: 'تحدي اليوم غير متاح: ربما لم تُستورد قاعدة الألغاز بعد.',
+    hint: 'تحدٍّ مشترك في مستواك وثلاث مهام، حتى منتصف الليل.',
+    doneToday: 'أُنجز تحدي اليوم',
+    harder: 'أصعب:',
+    otherQuests: 'مهام اليوم الأخرى',
+    pointsAria: 'نقاط اليوم',
+    collapse: 'طي تحدي اليوم',
+    done: 'أُنجز التحدي',
+    findTheMove: 'جد النقلة الرابحة',
+    tierLevel: '{tranche} · المستوى {cote}',
+    levelOnly: 'المستوى {cote}',
+    comeBackTomorrow: ' · عد غدًا',
+    onePosition: ' · وضعية واحدة',
+    needsAccount: 'تحدي اليوم يحتاج إلى حساب مجاني وبلا إعلانات.',
+    needsAccountHint:
+      'هو نفسه للجميع ويُحسب في سلسلتك: من دون حساب لا يمكن نسبته إلى أحد. اللعب والتعلم والتحليل متاحة من دونه.',
+  },
+
   auth: {
     signIn: 'تسجيل الدخول',
     signUp: 'إنشاء حساب',
@@ -1822,10 +1917,43 @@ export const ar: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'لا فصول',
+    defaultChapterTitle: 'الفصل {n}',
+    title: 'دراساتي',
+    hint: 'احفظ وضعيات مشروحة: افتتاحياتك، ومباراة تريد فهمها، وموضوع نهاية.',
+    needsAccount: 'الدراسات تحتاج إلى حساب',
+    needsAccountHint: 'الدراسة ملكك ويجب أن تجدها في المرة القادمة: لا بد من معرفة صاحبها.',
     createFailed: 'تعذر الإنشاء.',
+    newTitlePlaceholder: 'عنوان الدراسة: «دفاعي ضد ⁦1.e4⁩»',
+    newTitleAria: 'عنوان الدراسة الجديدة',
     create: 'إنشاء',
+    empty: 'لا دراسات بعد. ابدأ بالأنفع: الافتتاحية التي تلعبها ولا تفهمها بعد.',
+    chapters: 'الفصول: {n}',
+    oneChapter: 'الفصول: {n}',
+    updatedOn: ' · آخر تحديث: ',
+    shareable: 'متاحة برابط',
+    private: 'خاصة',
+    shareableShort: 'مشتركة',
+    linkCopied: 'نُسخ الرابط.',
+    linkCopiedHint: 'من يفتح الرابط يمكنه الآن رؤية الدراسة.',
+    copyRefused: 'رُفض النسخ.',
+    copyRefusedHint: 'حدد العنوان يدويًا.',
+    notFound: 'الدراسة غير موجودة',
+    notFoundHint: 'غير موجودة، أو لم يشاركها صاحبها.',
+    noMoveYet: 'لا نقلات بعد.',
+    noNoteOnMove: 'لا ملاحظة على هذه النقلة.',
     copiedShort: 'تم نسخ الرابط',
     share: 'مشاركة',
+    playMoves: 'العب على الرقعة: تُضاف النقلات إلى الفصل.',
+    browseMoves: 'تصفح نقلات الفصل.',
+    addChapter: 'أضف فصلًا للبدء: وضعية وما يليها.',
+    noChapter: 'لا فصول في هذه الدراسة بعد.',
+    commentedMove: 'على هذه النقلة ملاحظة',
+    noteOnStart: 'ملاحظة على الوضعية الأولى',
+    noteOnMove: 'ملاحظة على هذه النقلة',
+    notePlaceholder: 'لماذا هذه النقلة؟ ماذا تُعد؟',
+    noteAria: 'ملاحظة النقلة',
+    deleteChapter: 'حذف هذا الفصل',
   },
 
   reset: {
@@ -2067,6 +2195,7 @@ export const ar: Traduction = {
     computer: 'ضد الحاسوب',
     computerDesc: 'خمسة وعشرون مستوى، من أول نقلة إلى الأستاذ الكبير.',
     watch: 'شاهد مباراة',
+    forgotten: 'كلمة مرور منسية',
     elo: 'حاسبة إيلو',
     tools: 'الأدوات',
     draw: 'القرعة',

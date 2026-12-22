@@ -349,6 +349,43 @@ export const sk: Traduction = {
     cancel: 'Zrušiť',
   },
 
+  lichess: {
+    title: 'Hrať na Lichess',
+    intro: 'Skutoční súperi, a neopustíš túto šachovnicu.',
+    blurb: 'Skutoční súperi v každú hodinu, s tvojím bezplatným účtom Lichess.',
+    detail: '10 až 30 minút · priateľská alebo hodnotená',
+    link: 'Prepojiť môj účet Lichess',
+    linkHint: 'Lichess je zadarmo a bez reklám. O povolenie požiada len raz.',
+    signUp: 'Ešte nemáš účet? Vytvor si ho',
+    linkedAs: 'Prepojené s {pseudo}',
+    unlink: 'Odpojiť',
+    linkErrors: {
+      refusee: 'Prístup bol odmietnutý. Účet nie je prepojený.',
+      echec: 'Prepojenie sa nepodarilo. Skús to znova.',
+      expiree: 'Povolenie vypršalo. Prepoj účet znova.',
+      appli: 'Na prepojenie účtu aktualizuj aplikáciu.',
+    },
+    ongoing: 'Tvoje rozohrané partie',
+    stakes: 'Druh partie',
+    ratedHint: 'Počíta sa do ratingu na Lichess.',
+    noHelp: 'Bez trénera a nápovied: také sú pravidlá Lichess.',
+    searchErrors: {
+      reseau: 'Lichess neodpovedá. Skontroluj pripojenie.',
+      attendre: 'Lichess žiada o prestávku. Skús to o minútu.',
+      refus: 'Lichess vyhľadávanie odmietol. Možno máš rozohranú inú partiu.',
+      personne: 'Zatiaľ nikto. Skús to znova alebo zmeň tempo.',
+    },
+    newSearch: 'Nové hľadanie',
+    notFound: 'Túto partiu tu nemožno hrať.',
+    firstMove: 'Si na ťahu: ťahaj skoro',
+    reconnecting: 'Obnovujeme spojenie s Lichess…',
+    moveFailed: 'Ťah nedorazil. Zahraj ho znova.',
+    actionFailed: 'Lichess to neprijal. Skús to znova.',
+    claimWin: 'Nárokovať výhru',
+    abort: 'Zrušiť partiu',
+    aborted: 'Partia zrušená, bez následkov.',
+  },
+
   friendGame: {
     title: 'Hrať s niekým',
     spectating: 'Sleduješ túto partiu. Môžeš písať do chatu, ale nie hrať.',
@@ -475,6 +512,11 @@ export const sk: Traduction = {
       'Šachovnica sa po každom ťahu otočí, aby ju každý videl zo svojej strany. Sekundu počká, nech je ťah vidno. Hodí sa, keď telefón leží medzi vami.',
   },
 
+  today: {
+    title: 'Dnes',
+    pointsAria: 'Dnešné body',
+  },
+
   myGames: {
     yourUsernameOn: 'tvoje meno na {service}',
     vsComputer: 'Proti počítaču',
@@ -525,8 +567,18 @@ export const sk: Traduction = {
 
   leaderboard: {
     unavailable: 'Rebríček nie je dostupný',
+    unavailableHint: 'O chvíľu bude späť. Zvyšok stránky funguje.',
     empty: 'V rebríčku zatiaľ nikto nie je',
+    intro: 'Rating Glicko-2 ako na veľkých platformách. Na zaradenie treba partií: {n}.',
     gamesAndWinRate: 'Partie: {n} · výhry: {taux} %',
+    emptyHint:
+      'Na zaradenie treba hodnotených partií v tomto tempe: {n}. Účet musia mať obaja hráči.',
+    conservativeBefore: 'Poradie určuje',
+    conservativeStrong: 'opatrný rating',
+    conservativeAfter:
+      ' — odčítavajú sa dve smerodajné odchýlky. Po troch výhrach je úroveň hráča stále neistá, preto prvé miesto nepríde hneď. Pravidelné hranie neistotu znižuje a posúva ťa hore.',
+    provisionalNote:
+      'Otáznik znamená predbežný rating: ešte sa veľmi hýbe. Spresní sa asi po desiatich partiách, so súpermi ďaleko od tvojej úrovne po viacerých.',
   },
 
   verify: {
@@ -740,6 +792,8 @@ export const sk: Traduction = {
 
   learn: {
     title: 'Učiť sa',
+    chaptersCount: 'kapitoly: {n}',
+    chapterHeading: 'Kapitola {n}',
     palierTitle: 'Tvoj stupeň',
     ecouteTitle: 'Počúvať kurz',
     seanceTitle: 'Tréningová partia',
@@ -1262,7 +1316,24 @@ export const sk: Traduction = {
   },
 
   password: {
+    title: 'Zabudnuté heslo',
+    disabled: 'Obnovenie e-mailom nie je na tomto serveri zapnuté.',
+    intro: 'Zadaj adresu svojho účtu: pošleme ti odkaz na nové heslo.',
+    notPossible: 'Tu to zatiaľ nejde',
+    notPossibleHint: 'Tento server teraz neposiela e-maily, a tak ti nemôže poslať odkaz.',
+    askTheHost:
+      'Napíš tomu, kto túto stránku prevádzkuje: môže ti vrátiť prístup. Tvoje heslo sa nezmenilo.',
+    backToSignIn: 'Späť na prihlásenie',
+    sent: 'Odoslané',
+    sentBody: 'Ak adresa patrí k účtu, odkaz je na ceste. Platí hodinu.',
+    checkSpam: 'Po pár minútach nič? Pozri sa do spamu.',
+    emailLabel: 'E-mailová adresa',
+    emailHint: 'Tá, ktorú poznáš z registrácie.',
+    sending: 'Odosielame…',
+    sendLink: 'Poslať odkaz',
+    requestFailed: 'Požiadavka zlyhala.',
     serverUnreachable: 'Server je nedostupný.',
+    noEmailNote: 'Obnoviť možno len účet s potvrdenou adresou.',
   },
 
   profile: {
@@ -1526,6 +1597,30 @@ export const sk: Traduction = {
     reviewLastGame: 'Prejsť si poslednú partiu',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} bodov',
+    title: 'Dnes',
+    questsDone: 'Úlohy: {faites} / {total} · {xp} / {max} bodov · ďalšia pozícia príde o polnoci',
+    oneQuestDone: 'Úlohy: {faites} / {total} · {xp} / {max} bodov · ďalšia pozícia príde o polnoci',
+    drawing: 'Žrebujeme pozíciu dňa…',
+    unavailable: 'Výzva dňa nie je dostupná: databáza úloh možno ešte nie je načítaná.',
+    hint: 'Jedna spoločná výzva na tvojej úrovni a tri úlohy, do polnoci.',
+    doneToday: 'Výzva dňa splnená',
+    harder: 'Ťažšie:',
+    otherQuests: 'Ďalšie úlohy dňa',
+    pointsAria: 'Dnešné body',
+    collapse: 'Zbaliť výzvu dňa',
+    done: 'Výzva splnená',
+    findTheMove: 'Nájdi víťazný ťah',
+    tierLevel: '{tranche} · úroveň {cote}',
+    levelOnly: 'Úroveň {cote}',
+    comeBackTomorrow: ' · vráť sa zajtra',
+    onePosition: ' · jediná pozícia',
+    needsAccount: 'Výzva dňa vyžaduje účet, zadarmo a bez reklám.',
+    needsAccountHint:
+      'Je rovnaká pre všetkých a počíta sa do tvojej série: bez účtu ju nemožno nikomu pripísať. Hrať, učiť sa a analyzovať možno aj bez neho.',
+  },
+
   auth: {
     signIn: 'Prihlásiť sa',
     signUp: 'Vytvoriť účet',
@@ -1747,10 +1842,44 @@ export const sk: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Žiadna kapitola',
+    defaultChapterTitle: 'Kapitola {n}',
+    title: 'Moje štúdie',
+    hint: 'Uchovávaj pozície s poznámkami: svoje otvorenia, partiu na pochopenie, tému koncovky.',
+    needsAccount: 'Štúdie vyžadujú účet',
+    needsAccountHint: 'Štúdia je tvoja a má tu byť aj nabudúce: musíme vedieť, čia je.',
     createFailed: 'Nepodarilo sa vytvoriť.',
+    newTitlePlaceholder: 'Názov štúdie: „Moja obrana proti 1.e4“',
+    newTitleAria: 'Názov novej štúdie',
     create: 'Vytvoriť',
+    empty:
+      'Zatiaľ žiadna štúdia. Začni tou najužitočnejšou: otvorením, ktoré hráš a ešte mu nerozumieš.',
+    chapters: 'kapitoly: {n}',
+    oneChapter: 'kapitoly: {n}',
+    updatedOn: ' · aktualizácia: ',
+    shareable: 'Zdieľané odkazom',
+    private: 'Súkromná',
+    shareableShort: 'Zdieľaná',
+    linkCopied: 'Odkaz skopírovaný.',
+    linkCopiedHint: 'Kto odkaz otvorí, uvidí teraz štúdiu.',
+    copyRefused: 'Kopírovanie odmietnuté.',
+    copyRefusedHint: 'Označ adresu ručne.',
+    notFound: 'Štúdia sa nenašla',
+    notFoundHint: 'Neexistuje alebo ju autor nezdieľa.',
+    noMoveYet: 'Zatiaľ žiadny ťah.',
+    noNoteOnMove: 'K tomuto ťahu nie je poznámka.',
     copiedShort: 'Odkaz skopírovaný',
     share: 'Zdieľať',
+    playMoves: 'Hraj na šachovnici: ťahy sa pridajú do kapitoly.',
+    browseMoves: 'Prechádzaj ťahy kapitoly.',
+    addChapter: 'Na začiatok pridaj kapitolu: je to pozícia a to, čo nasleduje.',
+    noChapter: 'Táto štúdia zatiaľ nemá kapitolu.',
+    commentedMove: 'K tomuto ťahu je poznámka',
+    noteOnStart: 'Poznámka k východiskovej pozícii',
+    noteOnMove: 'Poznámka k tomuto ťahu',
+    notePlaceholder: 'Prečo tento ťah? Čo pripravuje?',
+    noteAria: 'Poznámka k ťahu',
+    deleteChapter: 'Odstrániť túto kapitolu',
   },
 
   reset: {
@@ -1992,6 +2121,7 @@ export const sk: Traduction = {
     computer: 'Proti počítaču',
     computerDesc: 'Odstupňovaní súperi, od úplne prvého ťahu po veľmajstra.',
     watch: 'Sledovať partiu',
+    forgotten: 'Zabudnuté heslo',
     elo: 'Kalkulačka Elo',
     tools: 'Nástroje',
     draw: 'Žrebovanie',

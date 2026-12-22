@@ -356,6 +356,43 @@ export const ca: Traduction = {
     cancel: 'Cancel·lar',
   },
 
+  lichess: {
+    title: 'Jugar a Lichess',
+    intro: "Rivals reals, sense sortir d'aquest tauler.",
+    blurb: 'Rivals reals a qualsevol hora, amb el teu compte gratuït de Lichess.',
+    detail: 'De 10 a 30 minuts · amistosa o puntuada',
+    link: 'Vincular el meu compte de Lichess',
+    linkHint: 'Lichess és gratuït i sense publicitat. Et demanarà permís una sola vegada.',
+    signUp: "Encara sense compte? Crea'n un",
+    linkedAs: 'Vinculat a {pseudo}',
+    unlink: 'Desvincular',
+    linkErrors: {
+      refusee: "Has rebutjat l'accés. El teu compte no està vinculat.",
+      echec: 'La vinculació no ha funcionat. Torna-ho a provar.',
+      expiree: "L'autorització ha caducat. Torna a vincular el compte.",
+      appli: "Actualitza l'aplicació per vincular el compte.",
+    },
+    ongoing: 'Les teves partides en curs',
+    stakes: 'Tipus de partida',
+    ratedHint: 'Compta per a la teva puntuació de Lichess.',
+    noHelp: 'Sense entrenador ni pistes: són les regles de Lichess.',
+    searchErrors: {
+      reseau: 'Lichess no respon. Revisa la connexió.',
+      attendre: "Lichess demana una pausa. Prova-ho d'aquí a un minut.",
+      refus: 'Lichess ha rebutjat la cerca. Potser tens una altra partida en curs.',
+      personne: 'Ningú per ara. Torna-ho a provar o canvia el ritme.',
+    },
+    newSearch: 'Nova cerca',
+    notFound: 'Aquesta partida no es pot jugar aquí.',
+    firstMove: 'Et toca: juga aviat',
+    reconnecting: 'Tornant a connectar amb Lichess…',
+    moveFailed: 'La teva jugada no ha arribat. Torna-la a jugar.',
+    actionFailed: 'Lichess no ho ha acceptat. Torna-ho a provar.',
+    claimWin: 'Reclamar la victòria',
+    abort: 'Cancel·lar la partida',
+    aborted: 'Partida cancel·lada, sense conseqüències.',
+  },
+
   friendGame: {
     title: 'Jugar contra algú',
     spectating: 'Estàs mirant aquesta partida. Pots escriure al xat, però no jugar.',
@@ -487,6 +524,11 @@ export const ca: Traduction = {
       "El tauler gira després de cada jugada perquè cadascú el vegi des del seu costat. S'espera un segon, el temps de veure la jugada. Pràctic amb un telèfon entre tots dos.",
   },
 
+  today: {
+    title: 'Avui',
+    pointsAria: "Punts d'avui",
+  },
+
   myGames: {
     yourUsernameOn: 'el teu usuari de {service}',
     vsComputer: 'Contra l’ordinador',
@@ -537,8 +579,19 @@ export const ca: Traduction = {
 
   leaderboard: {
     unavailable: 'Classificació no disponible',
+    unavailableHint: "Torna d'aquí a un moment. La resta del lloc funciona.",
     empty: 'Encara no hi ha ningú a la classificació',
+    intro:
+      'Puntuació Glicko-2, com a les grans plataformes. Calen almenys {n} partides per sortir-hi.',
     gamesAndWinRate: '{n} partides · {taux}% de victòries',
+    emptyHint:
+      'Juga {n} partides puntuades a aquest ritme per sortir aquí. Tots dos jugadors necessiten compte.',
+    conservativeBefore: "L'ordre fa servir una",
+    conservativeStrong: 'puntuació prudent',
+    conservativeAfter:
+      " — se'n resten dues desviacions típiques. Qui acaba de guanyar tres partides encara és una incògnita i no passa de seguida al primer lloc. Jugar sovint redueix el dubte i fa pujar.",
+    provisionalNote:
+      "L'interrogant indica una puntuació provisional: encara es mou molt. Calen unes deu partides per afinar-la, més amb rivals lluny del teu nivell.",
   },
 
   verify: {
@@ -758,6 +811,8 @@ export const ca: Traduction = {
 
   learn: {
     title: 'Aprendre',
+    chaptersCount: 'capítols: {n}',
+    chapterHeading: 'Capítol {n}',
     palierTitle: 'El teu nivell',
     ecouteTitle: 'Escoltar el programa',
     seanceTitle: "Sessió d'entrenament",
@@ -1287,7 +1342,25 @@ export const ca: Traduction = {
   },
 
   password: {
+    title: 'Contrasenya oblidada',
+    disabled: 'La recuperació per correu no està activada en aquest servidor.',
+    intro: "Escriu l'adreça del teu compte: t'enviarem un enllaç per triar una altra contrasenya.",
+    notPossible: 'Aquí encara no és possible',
+    notPossibleHint:
+      'Aquest servidor ara no envia correus, i per tant no et pot enviar cap enllaç.',
+    askTheHost:
+      "Escriu a qui allotja aquest lloc: et pot tornar l'accés. La teva contrasenya no ha canviat.",
+    backToSignIn: "Tornar a l'inici de sessió",
+    sent: 'Enviat',
+    sentBody: "Si aquesta adreça és d'un compte, l'enllaç està en camí. Val una hora.",
+    checkSpam: "Res al cap d'uns minuts? Mira el correu brossa.",
+    emailLabel: 'Adreça electrònica',
+    emailHint: 'La que vas donar en registrar-te.',
+    sending: 'Enviant…',
+    sendLink: "Enviar l'enllaç",
+    requestFailed: 'La petició ha fallat.',
     serverUnreachable: 'No es pot contactar amb el servidor.',
+    noEmailNote: "Només es pot recuperar un compte amb l'adreça confirmada.",
   },
 
   profile: {
@@ -1555,6 +1628,33 @@ export const ca: Traduction = {
     reviewLastGame: "Repassar l'última partida",
   },
 
+  daily: {
+    pointsOf: '{n} / {total} punts',
+    title: 'Avui',
+    questsDone:
+      'Missions: {faites} / {total} · {xp} / {max} punts · la propera posició arriba a mitjanit',
+    oneQuestDone:
+      'Missions: {faites} / {total} · {xp} / {max} punts · la propera posició arriba a mitjanit',
+    drawing: "Sortejant la posició d'avui…",
+    unavailable:
+      "El repte diari no està disponible: potser encara no s'ha importat la base de problemes.",
+    hint: 'Un repte comú al teu nivell i tres missions, fins a mitjanit.',
+    doneToday: 'Repte diari fet',
+    harder: 'Més difícil:',
+    otherQuests: 'Les altres missions del dia',
+    pointsAria: "Punts d'avui",
+    collapse: 'Plegar el repte diari',
+    done: 'Repte fet',
+    findTheMove: 'Troba la jugada guanyadora',
+    tierLevel: '{tranche} · nivell {cote}',
+    levelOnly: 'Nivell {cote}',
+    comeBackTomorrow: ' · torna demà',
+    onePosition: ' · una sola posició',
+    needsAccount: 'El repte diari necessita un compte, gratuït i sense publicitat.',
+    needsAccountHint:
+      'És el mateix per a tothom i compta per a la teva ratxa: sense compte no es pot atribuir a ningú. Jugar, aprendre i analitzar continuen oberts.',
+  },
+
   auth: {
     signIn: 'Inicia la sessió',
     signUp: 'Crea un compte',
@@ -1782,10 +1882,44 @@ export const ca: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Cap capítol',
+    defaultChapterTitle: 'Capítol {n}',
+    title: 'Els meus estudis',
+    hint: 'Guarda posicions anotades: les teves obertures, una partida per entendre, un tema de finals.',
+    needsAccount: 'Els estudis necessiten un compte',
+    needsAccountHint: 'Un estudi és teu i ha de ser aquí la pròxima vegada: cal saber de qui és.',
     createFailed: "No s'ha pogut crear.",
+    newTitlePlaceholder: "Títol de l'estudi: «La meva defensa contra 1.e4»",
+    newTitleAria: 'Títol del nou estudi',
     create: 'Crea',
+    empty:
+      "Encara no hi ha estudis. Comença pel més útil: l'obertura que jugues i encara no entens.",
+    chapters: 'capítols: {n}',
+    oneChapter: 'capítols: {n}',
+    updatedOn: ' · actualitzat: ',
+    shareable: 'Compartit amb un enllaç',
+    private: 'Privat',
+    shareableShort: 'Compartit',
+    linkCopied: 'Enllaç copiat.',
+    linkCopiedHint: "Qui obri l'enllaç ja pot veure l'estudi.",
+    copyRefused: 'Còpia rebutjada.',
+    copyRefusedHint: "Selecciona l'adreça a mà.",
+    notFound: 'Estudi no trobat',
+    notFoundHint: "No existeix, o el seu autor no l'ha compartit.",
+    noMoveYet: 'Encara no hi ha jugades.',
+    noNoteOnMove: 'Aquesta jugada no té nota.',
     copiedShort: 'Enllaç copiat',
     share: 'Compartir',
+    playMoves: "Juga al tauler: les jugades s'afegeixen al capítol.",
+    browseMoves: 'Recorre les jugades del capítol.',
+    addChapter: 'Afegeix un capítol per començar: una posició i el que segueix.',
+    noChapter: 'Aquest estudi encara no té capítols.',
+    commentedMove: 'Aquesta jugada té una nota',
+    noteOnStart: 'Nota sobre la posició inicial',
+    noteOnMove: 'Nota sobre aquesta jugada',
+    notePlaceholder: 'Per què aquesta jugada? Què prepara?',
+    noteAria: 'Nota de la jugada',
+    deleteChapter: 'Esborrar aquest capítol',
   },
 
   reset: {
@@ -2029,6 +2163,7 @@ export const ca: Traduction = {
     computer: 'Contra l’ordinador',
     computerDesc: 'Rivals calibrats, des de la primera jugada fins a gran mestre.',
     watch: 'Mirar una partida',
+    forgotten: 'Contrasenya oblidada',
     elo: 'Calculadora Elo',
     tools: 'Eines',
     draw: 'Sorteig',

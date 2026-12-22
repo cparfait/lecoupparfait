@@ -353,6 +353,43 @@ export const vi: Traduction = {
     cancel: 'Hủy',
   },
 
+  lichess: {
+    title: 'Chơi trên Lichess',
+    intro: 'Đối thủ thật mà không rời bàn cờ này.',
+    blurb: 'Đối thủ thật mọi lúc, với tài khoản Lichess miễn phí của bạn.',
+    detail: '10 đến 30 phút · giao hữu hoặc tính điểm',
+    link: 'Liên kết tài khoản Lichess của tôi',
+    linkHint: 'Lichess miễn phí và không quảng cáo. Trang chỉ xin phép bạn một lần.',
+    signUp: 'Chưa có tài khoản? Tạo ngay',
+    linkedAs: 'Đã liên kết với {pseudo}',
+    unlink: 'Hủy liên kết',
+    linkErrors: {
+      refusee: 'Bạn đã từ chối quyền truy cập. Tài khoản chưa được liên kết.',
+      echec: 'Liên kết không thành công. Hãy thử lại.',
+      expiree: 'Quyền truy cập đã hết hạn. Hãy liên kết lại tài khoản.',
+      appli: 'Cập nhật ứng dụng để liên kết tài khoản.',
+    },
+    ongoing: 'Các ván đang chơi của bạn',
+    stakes: 'Loại ván',
+    ratedHint: 'Tính vào điểm Lichess của bạn.',
+    noHelp: 'Không huấn luyện viên, không gợi ý: đó là luật của Lichess.',
+    searchErrors: {
+      reseau: 'Lichess không phản hồi. Kiểm tra kết nối của bạn.',
+      attendre: 'Lichess yêu cầu tạm nghỉ. Thử lại sau một phút.',
+      refus: 'Lichess từ chối tìm đối thủ. Có thể bạn đang có ván khác.',
+      personne: 'Hiện chưa có ai. Thử lại hoặc đổi thời gian.',
+    },
+    newSearch: 'Tìm lại',
+    notFound: 'Không thể chơi ván này ở đây.',
+    firstMove: 'Đến lượt bạn: hãy đi sớm',
+    reconnecting: 'Đang kết nối lại với Lichess…',
+    moveFailed: 'Nước đi chưa đến nơi. Hãy đi lại.',
+    actionFailed: 'Lichess không chấp nhận. Hãy thử lại.',
+    claimWin: 'Yêu cầu xử thắng',
+    abort: 'Hủy ván',
+    aborted: 'Đã hủy ván, không ảnh hưởng gì.',
+  },
+
   friendGame: {
     title: 'Chơi với ai đó',
     spectating:
@@ -482,6 +519,11 @@ export const vi: Traduction = {
       'Bàn cờ xoay sau mỗi nước để mỗi người nhìn từ phía mình. Nó chờ một giây để kịp thấy nước vừa đi. Tiện khi điện thoại đặt giữa hai người.',
   },
 
+  today: {
+    title: 'Hôm nay',
+    pointsAria: 'Điểm hôm nay',
+  },
+
   myGames: {
     yourUsernameOn: 'tên của bạn trên {service}',
     vsComputer: 'Đấu với máy',
@@ -532,8 +574,18 @@ export const vi: Traduction = {
 
   leaderboard: {
     unavailable: 'Bảng xếp hạng không khả dụng',
+    unavailableHint: 'Sẽ trở lại ngay. Phần còn lại của trang vẫn chạy.',
     empty: 'Chưa có ai trên bảng xếp hạng',
+    intro: 'Điểm Glicko-2, như trên các nền tảng lớn. Cần ít nhất {n} ván để xuất hiện.',
     gamesAndWinRate: '{n} ván · thắng {taux}%',
+    emptyHint:
+      'Chơi {n} ván tính điểm ở thời gian này để xuất hiện ở đây. Cả hai người chơi đều cần tài khoản.',
+    conservativeBefore: 'Thứ hạng dựa trên',
+    conservativeStrong: 'điểm thận trọng',
+    conservativeAfter:
+      ' — trừ đi hai độ lệch chuẩn. Người vừa thắng ba ván vẫn còn là ẩn số nên không lên ngay hạng nhất. Chơi đều đặn làm giảm độ bất định và giúp bạn đi lên.',
+    provisionalNote:
+      'Dấu hỏi nghĩa là điểm tạm thời: còn thay đổi nhiều. Cần khoảng mười ván để chính xác hơn, và nhiều hơn nếu đối thủ quá chênh trình độ.',
   },
 
   verify: {
@@ -747,6 +799,8 @@ export const vi: Traduction = {
 
   learn: {
     title: 'Học',
+    chaptersCount: 'số chương: {n}',
+    chapterHeading: 'Chương {n}',
     palierTitle: 'Bậc của bạn',
     ecouteTitle: 'Nghe chương trình học',
     seanceTitle: 'Ván luyện tập',
@@ -1275,7 +1329,25 @@ export const vi: Traduction = {
   },
 
   password: {
+    title: 'Quên mật khẩu',
+    disabled: 'Khôi phục qua email chưa bật trên máy chủ này.',
+    intro: 'Nhập địa chỉ của tài khoản: chúng tôi sẽ gửi liên kết để chọn mật khẩu mới.',
+    notPossible: 'Ở đây chưa làm được',
+    notPossibleHint: 'Máy chủ này hiện không gửi email nên không thể gửi liên kết.',
+    askTheHost:
+      'Hãy viết cho người quản lý trang này: họ có thể trả lại quyền truy cập. Mật khẩu của bạn không đổi.',
+    backToSignIn: 'Quay lại đăng nhập',
+    sent: 'Đã gửi',
+    sentBody:
+      'Nếu địa chỉ thuộc về một tài khoản, liên kết đang đến. Liên kết có hiệu lực một giờ.',
+    checkSpam: 'Vài phút rồi chưa thấy gì? Xem trong thư rác.',
+    emailLabel: 'Địa chỉ email',
+    emailHint: 'Địa chỉ bạn đã dùng khi đăng ký.',
+    sending: 'Đang gửi…',
+    sendLink: 'Gửi liên kết',
+    requestFailed: 'Yêu cầu không thành công.',
     serverUnreachable: 'Không kết nối được máy chủ.',
+    noEmailNote: 'Chỉ khôi phục được tài khoản có địa chỉ đã xác nhận.',
   },
 
   profile: {
@@ -1539,6 +1611,32 @@ export const vi: Traduction = {
     reviewLastGame: 'Xem lại ván gần nhất',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} điểm',
+    title: 'Hôm nay',
+    questsDone:
+      'Nhiệm vụ: {faites} / {total} · {xp} / {max} điểm · thế cờ tiếp theo đến lúc nửa đêm',
+    oneQuestDone:
+      'Nhiệm vụ: {faites} / {total} · {xp} / {max} điểm · thế cờ tiếp theo đến lúc nửa đêm',
+    drawing: 'Đang chọn thế cờ hôm nay…',
+    unavailable: 'Thử thách hằng ngày chưa có: có thể kho câu đố chưa được nạp.',
+    hint: 'Một thử thách chung đúng trình độ của bạn và ba nhiệm vụ, đến nửa đêm.',
+    doneToday: 'Đã xong thử thách hằng ngày',
+    harder: 'Khó hơn:',
+    otherQuests: 'Các nhiệm vụ khác hôm nay',
+    pointsAria: 'Điểm hôm nay',
+    collapse: 'Thu gọn thử thách hằng ngày',
+    done: 'Đã xong thử thách',
+    findTheMove: 'Tìm nước thắng',
+    tierLevel: '{tranche} · cấp {cote}',
+    levelOnly: 'Cấp {cote}',
+    comeBackTomorrow: ' · mai quay lại nhé',
+    onePosition: ' · chỉ một thế cờ',
+    needsAccount: 'Thử thách hằng ngày cần tài khoản, miễn phí và không quảng cáo.',
+    needsAccountHint:
+      'Thử thách giống nhau cho mọi người và tính vào chuỗi ngày của bạn: không có tài khoản thì không ghi cho ai được. Chơi, học và phân tích vẫn mở.',
+  },
+
   auth: {
     signIn: 'Đăng nhập',
     signUp: 'Tạo tài khoản',
@@ -1763,10 +1861,44 @@ export const vi: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Chưa có chương',
+    defaultChapterTitle: 'Chương {n}',
+    title: 'Nghiên cứu của tôi',
+    hint: 'Lưu các thế cờ có ghi chú: khai cuộc của bạn, một ván cần hiểu, một chủ đề tàn cuộc.',
+    needsAccount: 'Nghiên cứu cần tài khoản',
+    needsAccountHint: 'Nghiên cứu là của bạn và phải còn đó lần sau: cần biết nó của ai.',
     createFailed: 'Không tạo được.',
+    newTitlePlaceholder: 'Tên nghiên cứu: “Cách tôi chống 1.e4”',
+    newTitleAria: 'Tên nghiên cứu mới',
     create: 'Tạo',
+    empty:
+      'Chưa có nghiên cứu nào. Bắt đầu từ cái hữu ích nhất: khai cuộc bạn hay chơi mà chưa hiểu.',
+    chapters: 'số chương: {n}',
+    oneChapter: 'số chương: {n}',
+    updatedOn: ' · cập nhật: ',
+    shareable: 'Chia sẻ bằng liên kết',
+    private: 'Riêng tư',
+    shareableShort: 'Đã chia sẻ',
+    linkCopied: 'Đã sao chép liên kết.',
+    linkCopiedHint: 'Ai mở liên kết giờ đều xem được nghiên cứu.',
+    copyRefused: 'Sao chép bị từ chối.',
+    copyRefusedHint: 'Hãy tự chọn địa chỉ.',
+    notFound: 'Không tìm thấy nghiên cứu',
+    notFoundHint: 'Nó không tồn tại, hoặc tác giả chưa chia sẻ.',
+    noMoveYet: 'Chưa có nước đi nào.',
+    noNoteOnMove: 'Nước này không có ghi chú.',
     copiedShort: 'Đã sao chép liên kết',
     share: 'Chia sẻ',
+    playMoves: 'Đi trên bàn cờ: các nước được thêm vào chương.',
+    browseMoves: 'Xem lần lượt các nước của chương.',
+    addChapter: 'Thêm một chương để bắt đầu: một thế cờ và phần tiếp theo.',
+    noChapter: 'Nghiên cứu này chưa có chương nào.',
+    commentedMove: 'Nước này có ghi chú',
+    noteOnStart: 'Ghi chú về thế cờ ban đầu',
+    noteOnMove: 'Ghi chú về nước này',
+    notePlaceholder: 'Vì sao đi nước này? Nó chuẩn bị điều gì?',
+    noteAria: 'Ghi chú nước đi',
+    deleteChapter: 'Xóa chương này',
   },
 
   reset: {
@@ -2008,6 +2140,7 @@ export const vi: Traduction = {
     computer: 'Đấu với máy',
     computerDesc: 'Các đối thủ được cân chỉnh, từ nước đi đầu tiên đến đại kiện tướng.',
     watch: 'Xem một ván',
+    forgotten: 'Quên mật khẩu',
     elo: 'Máy tính Elo',
     tools: 'Công cụ',
     draw: 'Bốc thăm',

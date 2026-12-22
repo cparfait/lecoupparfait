@@ -358,6 +358,43 @@ export const id: Traduction = {
     cancel: 'Batal',
   },
 
+  lichess: {
+    title: 'Bermain di Lichess',
+    intro: 'Lawan sungguhan tanpa meninggalkan papan ini.',
+    blurb: 'Lawan sungguhan kapan saja, dengan akun Lichess gratismu.',
+    detail: '10 sampai 30 menit · persahabatan atau berperingkat',
+    link: 'Hubungkan akun Lichess saya',
+    linkHint: 'Lichess gratis dan tanpa iklan. Izinmu hanya diminta satu kali.',
+    signUp: 'Belum punya akun? Buat dulu',
+    linkedAs: 'Terhubung ke {pseudo}',
+    unlink: 'Putuskan',
+    linkErrors: {
+      refusee: 'Kamu menolak akses. Akunmu tidak terhubung.',
+      echec: 'Penghubungan gagal. Coba lagi.',
+      expiree: 'Izin sudah kedaluwarsa. Hubungkan lagi akunmu.',
+      appli: 'Perbarui aplikasi untuk menghubungkan akunmu.',
+    },
+    ongoing: 'Partaimu yang berjalan',
+    stakes: 'Jenis partai',
+    ratedHint: 'Masuk ke rating Lichess-mu.',
+    noHelp: 'Tanpa pelatih dan petunjuk: itulah aturan Lichess.',
+    searchErrors: {
+      reseau: 'Lichess tidak menjawab. Periksa koneksimu.',
+      attendre: 'Lichess meminta jeda. Coba satu menit lagi.',
+      refus: 'Lichess menolak pencarian. Mungkin ada partai lain yang berjalan.',
+      personne: 'Belum ada siapa pun. Coba lagi atau ganti waktu.',
+    },
+    newSearch: 'Pencarian baru',
+    notFound: 'Partai ini tidak bisa dimainkan di sini.',
+    firstMove: 'Giliranmu: segera melangkah',
+    reconnecting: 'Menghubungkan kembali ke Lichess…',
+    moveFailed: 'Langkahmu tidak sampai. Mainkan lagi.',
+    actionFailed: 'Lichess tidak menerimanya. Coba lagi.',
+    claimWin: 'Klaim kemenangan',
+    abort: 'Batalkan partai',
+    aborted: 'Partai dibatalkan, tanpa akibat.',
+  },
+
   friendGame: {
     title: 'Main melawan seseorang',
     spectating: 'Kamu menonton partai ini. Kamu bisa menulis di obrolan, tetapi tidak bermain.',
@@ -489,6 +526,11 @@ export const id: Traduction = {
       'Papan berputar setelah tiap langkah agar setiap pemain melihat dari sisinya. Papan menunggu sedetik supaya langkahnya terlihat. Praktis saat ponsel ada di antara kalian.',
   },
 
+  today: {
+    title: 'Hari ini',
+    pointsAria: 'Poin hari ini',
+  },
+
   myGames: {
     yourUsernameOn: 'namamu di {service}',
     vsComputer: 'Melawan komputer',
@@ -539,8 +581,18 @@ export const id: Traduction = {
 
   leaderboard: {
     unavailable: 'Papan peringkat tidak tersedia',
+    unavailableHint: 'Segera kembali. Bagian lain situs tetap berjalan.',
     empty: 'Belum ada siapa pun di papan peringkat',
+    intro: 'Rating Glicko-2, seperti di platform besar. Perlu minimal {n} partai untuk muncul.',
     gamesAndWinRate: '{n} partai · {taux}% menang',
+    emptyHint:
+      'Mainkan {n} partai berperingkat dengan waktu ini untuk muncul di sini. Kedua pemain perlu akun.',
+    conservativeBefore: 'Urutannya memakai',
+    conservativeStrong: 'rating hati-hati',
+    conservativeAfter:
+      ' — dikurangi dua simpangan baku. Pemain yang baru menang tiga partai masih belum pasti kekuatannya, jadi tidak langsung ke posisi pertama. Bermain rutin mengurangi ketidakpastian dan menaikkanmu.',
+    provisionalNote:
+      'Tanda tanya berarti rating sementara: masih banyak berubah. Perlu sekitar sepuluh partai agar lebih tepat, lebih banyak jika lawan jauh dari levelmu.',
   },
 
   verify: {
@@ -759,6 +811,8 @@ export const id: Traduction = {
 
   learn: {
     title: 'Belajar',
+    chaptersCount: 'bab: {n}',
+    chapterHeading: 'Bab {n}',
     palierTitle: 'Tingkatmu',
     ecouteTitle: 'Dengarkan programnya',
     seanceTitle: 'Partai latihan',
@@ -1289,7 +1343,24 @@ export const id: Traduction = {
   },
 
   password: {
+    title: 'Lupa kata sandi',
+    disabled: 'Pemulihan lewat email tidak aktif di server ini.',
+    intro: 'Tulis alamat akunmu: kami kirim tautan untuk memilih kata sandi baru.',
+    notPossible: 'Belum bisa di sini',
+    notPossibleHint: 'Server ini sedang tidak mengirim email, jadi tidak bisa mengirim tautan.',
+    askTheHost:
+      'Tulis ke pengelola situs ini: aksesmu bisa dikembalikan. Kata sandimu tidak berubah.',
+    backToSignIn: 'Kembali ke halaman masuk',
+    sent: 'Terkirim',
+    sentBody: 'Jika alamat ini milik sebuah akun, tautannya sedang dikirim. Berlaku satu jam.',
+    checkSpam: 'Belum ada setelah beberapa menit? Periksa folder spam.',
+    emailLabel: 'Alamat email',
+    emailHint: 'Alamat yang kamu berikan saat mendaftar.',
+    sending: 'Mengirim…',
+    sendLink: 'Kirim tautan',
+    requestFailed: 'Permintaan gagal.',
     serverUnreachable: 'Server tidak bisa dihubungi.',
+    noEmailNote: 'Hanya akun dengan alamat terkonfirmasi yang bisa dipulihkan.',
   },
 
   profile: {
@@ -1555,6 +1626,32 @@ export const id: Traduction = {
     reviewLastGame: 'Tinjau partai terakhirmu',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} poin',
+    title: 'Hari ini',
+    questsDone:
+      'Misi: {faites} / {total} · {xp} / {max} poin · posisi berikutnya datang tengah malam',
+    oneQuestDone:
+      'Misi: {faites} / {total} · {xp} / {max} poin · posisi berikutnya datang tengah malam',
+    drawing: 'Mengundi posisi hari ini…',
+    unavailable: 'Tantangan harian tidak tersedia: mungkin kumpulan teka-teki belum dimuat.',
+    hint: 'Satu tantangan bersama di levelmu dan tiga misi, sampai tengah malam.',
+    doneToday: 'Tantangan harian selesai',
+    harder: 'Lebih sulit:',
+    otherQuests: 'Misi lain hari ini',
+    pointsAria: 'Poin hari ini',
+    collapse: 'Ciutkan tantangan harian',
+    done: 'Tantangan selesai',
+    findTheMove: 'Temukan langkah yang menang',
+    tierLevel: '{tranche} · level {cote}',
+    levelOnly: 'Level {cote}',
+    comeBackTomorrow: ' · kembali besok',
+    onePosition: ' · satu posisi saja',
+    needsAccount: 'Tantangan harian perlu akun, gratis dan tanpa iklan.',
+    needsAccountHint:
+      'Tantangannya sama untuk semua dan masuk ke rentetanmu: tanpa akun, tidak ada yang bisa dicatat. Bermain, belajar, dan menganalisis tetap terbuka.',
+  },
+
   auth: {
     signIn: 'Masuk',
     signUp: 'Buat akun',
@@ -1780,10 +1877,45 @@ export const id: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Belum ada bab',
+    defaultChapterTitle: 'Bab {n}',
+    title: 'Studi saya',
+    hint: 'Simpan posisi bercatatan: pembukaanmu, partai yang ingin dipahami, tema permainan akhir.',
+    needsAccount: 'Studi perlu akun',
+    needsAccountHint:
+      'Studi itu milikmu dan harus tetap ada lain kali: perlu diketahui siapa pemiliknya.',
     createFailed: 'Gagal dibuat.',
+    newTitlePlaceholder: 'Judul studi: “Pertahananku melawan 1.e4”',
+    newTitleAria: 'Judul studi baru',
     create: 'Buat',
+    empty:
+      'Belum ada studi. Mulai dari yang paling berguna: pembukaan yang kamu mainkan tetapi belum kamu pahami.',
+    chapters: 'bab: {n}',
+    oneChapter: 'bab: {n}',
+    updatedOn: ' · diperbarui: ',
+    shareable: 'Dibagikan lewat tautan',
+    private: 'Pribadi',
+    shareableShort: 'Dibagikan',
+    linkCopied: 'Tautan disalin.',
+    linkCopiedHint: 'Siapa pun yang membuka tautan kini bisa melihat studi ini.',
+    copyRefused: 'Penyalinan ditolak.',
+    copyRefusedHint: 'Pilih alamatnya secara manual.',
+    notFound: 'Studi tidak ditemukan',
+    notFoundHint: 'Tidak ada, atau penulisnya belum membagikannya.',
+    noMoveYet: 'Belum ada langkah.',
+    noNoteOnMove: 'Tidak ada catatan pada langkah ini.',
     copiedShort: 'Tautan disalin',
     share: 'Bagikan',
+    playMoves: 'Mainkan di papan: langkah masuk ke bab.',
+    browseMoves: 'Telusuri langkah di bab ini.',
+    addChapter: 'Tambahkan bab untuk memulai: sebuah posisi dan kelanjutannya.',
+    noChapter: 'Studi ini belum punya bab.',
+    commentedMove: 'Langkah ini punya catatan',
+    noteOnStart: 'Catatan posisi awal',
+    noteOnMove: 'Catatan langkah ini',
+    notePlaceholder: 'Mengapa langkah ini? Apa yang disiapkan?',
+    noteAria: 'Catatan langkah',
+    deleteChapter: 'Hapus bab ini',
   },
 
   reset: {
@@ -2028,6 +2160,7 @@ export const id: Traduction = {
     computer: 'Melawan komputer',
     computerDesc: 'Lawan terkalibrasi, dari langkah pertama hingga grandmaster.',
     watch: 'Tonton partai',
+    forgotten: 'Lupa kata sandi',
     elo: 'Kalkulator Elo',
     tools: 'Alat',
     draw: 'Undian',

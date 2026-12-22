@@ -387,6 +387,43 @@ export const ro: Traduction = {
     cancel: 'Anulează',
   },
 
+  lichess: {
+    title: 'Joacă pe Lichess',
+    intro: 'Adversari reali, fără să părăsești această tablă.',
+    blurb: 'Adversari reali la orice oră, cu contul tău Lichess gratuit.',
+    detail: '10 – 30 de minute · amicală sau cu rating',
+    link: 'Leagă contul meu Lichess',
+    linkHint: 'Lichess e gratuit și fără reclame. Îți va cere permisiunea o singură dată.',
+    signUp: 'Încă nu ai cont? Creează unul',
+    linkedAs: 'Legat de {pseudo}',
+    unlink: 'Dezleagă',
+    linkErrors: {
+      refusee: 'Ai refuzat accesul. Contul tău nu e legat.',
+      echec: 'Legarea nu a reușit. Încearcă din nou.',
+      expiree: 'Permisiunea a expirat. Leagă din nou contul.',
+      appli: 'Actualizează aplicația ca să legi contul.',
+    },
+    ongoing: 'Partidele tale în curs',
+    stakes: 'Tipul partidei',
+    ratedHint: 'Contează pentru ratingul tău Lichess.',
+    noHelp: 'Fără antrenor și indicii: așa sunt regulile Lichess.',
+    searchErrors: {
+      reseau: 'Lichess nu răspunde. Verifică conexiunea.',
+      attendre: 'Lichess cere o pauză. Încearcă peste un minut.',
+      refus: 'Lichess a refuzat căutarea. Poate ai altă partidă în curs.',
+      personne: 'Nimeni deocamdată. Încearcă din nou sau schimbă ritmul.',
+    },
+    newSearch: 'Căutare nouă',
+    notFound: 'Partida nu se poate juca aici.',
+    firstMove: 'E rândul tău: mută curând',
+    reconnecting: 'Reconectare la Lichess…',
+    moveFailed: 'Mutarea nu a ajuns. Joac-o din nou.',
+    actionFailed: 'Lichess nu a acceptat. Încearcă din nou.',
+    claimWin: 'Revendică victoria',
+    abort: 'Anulează partida',
+    aborted: 'Partidă anulată, fără urmări.',
+  },
+
   friendGame: {
     title: 'Joacă împotriva cuiva',
     spectating: 'Privești această partidă. Poți scrie în chat, dar nu poți juca.',
@@ -520,6 +557,11 @@ export const ro: Traduction = {
       'Tabla se întoarce după fiecare mutare, ca fiecare s-o vadă din partea sa. Așteaptă o secundă, cât să se vadă mutarea. Util cu telefonul așezat între voi.',
   },
 
+  today: {
+    title: 'Azi',
+    pointsAria: 'Punctele de azi',
+  },
+
   myGames: {
     yourUsernameOn: 'numele tău pe {service}',
     vsComputer: 'Împotriva calculatorului',
@@ -570,8 +612,19 @@ export const ro: Traduction = {
 
   leaderboard: {
     unavailable: 'Clasament indisponibil',
+    unavailableHint: 'Revine imediat. Restul site-ului funcționează.',
     empty: 'Încă nimeni în clasament',
+    intro:
+      'Rating Glicko-2, ca pe marile platforme. Ai nevoie de cel puțin {n} partide ca să apari aici.',
     gamesAndWinRate: 'Partide: {n} · victorii: {taux}%',
+    emptyHint:
+      'Joacă {n} partide cu rating în acest ritm ca să apari aici. Ambii jucători au nevoie de cont.',
+    conservativeBefore: 'Ordinea folosește un',
+    conservativeStrong: 'rating prudent',
+    conservativeAfter:
+      ' — se scad două abateri standard. Cine tocmai a câștigat trei partide e încă o necunoscută și nu trece direct pe primul loc. Jocul regulat reduce îndoiala și te face să urci.',
+    provisionalNote:
+      'Semnul întrebării arată un rating provizoriu: încă se mișcă mult. E nevoie de vreo zece partide ca să se precizeze, mai multe cu adversari departe de nivelul tău.',
   },
 
   verify: {
@@ -819,6 +872,8 @@ export const ro: Traduction = {
   learn: {
     title: 'Învață',
     subtitle: 'Lecții ghidate, în ritmul tău, cu o tablă și o voce.',
+    chaptersCount: 'capitole: {n}',
+    chapterHeading: 'Capitolul {n}',
     palierTitle: 'Treapta ta',
     ecouteTitle: 'Ascultă programa',
     seanceTitle: 'Partidă de antrenament',
@@ -1380,7 +1435,24 @@ export const ro: Traduction = {
   },
 
   password: {
+    title: 'Parolă uitată',
+    disabled: 'Recuperarea prin e-mail nu e activată pe acest server.',
+    intro: 'Scrie adresa contului tău: îți trimitem un link ca să alegi altă parolă.',
+    notPossible: 'Aici nu e încă posibil',
+    notPossibleHint: 'Serverul nu trimite e-mailuri acum, deci nu îți poate trimite un link.',
+    askTheHost:
+      'Scrie celor care găzduiesc acest site: îți pot reda accesul. Parola ta nu s-a schimbat.',
+    backToSignIn: 'Înapoi la conectare',
+    sent: 'Trimis',
+    sentBody: 'Dacă adresa aparține unui cont, linkul e pe drum. E valabil o oră.',
+    checkSpam: 'Nimic după câteva minute? Verifică în spam.',
+    emailLabel: 'Adresă de e-mail',
+    emailHint: 'Cea dată la înscriere.',
+    sending: 'Se trimite…',
+    sendLink: 'Trimite linkul',
+    requestFailed: 'Cererea a eșuat.',
     serverUnreachable: 'Serverul nu poate fi contactat.',
+    noEmailNote: 'Se poate recupera doar un cont cu adresa confirmată.',
   },
 
   profile: {
@@ -1657,6 +1729,33 @@ export const ro: Traduction = {
     reviewLastGame: 'Revezi ultima ta partidă',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} puncte',
+    title: 'Azi',
+    questsDone:
+      'Misiuni: {faites} / {total} · {xp} / {max} puncte · următoarea poziție vine la miezul nopții',
+    oneQuestDone:
+      'Misiuni: {faites} / {total} · {xp} / {max} puncte · următoarea poziție vine la miezul nopții',
+    drawing: 'Se trage la sorți poziția de azi…',
+    unavailable:
+      'Provocarea zilei nu e disponibilă: poate baza de probleme nu a fost încă importată.',
+    hint: 'O provocare comună la nivelul tău și trei misiuni, până la miezul nopții.',
+    doneToday: 'Provocarea zilei făcută',
+    harder: 'Mai greu:',
+    otherQuests: 'Celelalte misiuni ale zilei',
+    pointsAria: 'Punctele de azi',
+    collapse: 'Restrânge provocarea zilei',
+    done: 'Provocare făcută',
+    findTheMove: 'Găsește mutarea câștigătoare',
+    tierLevel: '{tranche} · nivel {cote}',
+    levelOnly: 'Nivel {cote}',
+    comeBackTomorrow: ' · revino mâine',
+    onePosition: ' · o singură poziție',
+    needsAccount: 'Provocarea zilei cere un cont, gratuit și fără reclame.',
+    needsAccountHint:
+      'E aceeași pentru toți și contează pentru seria ta: fără cont nu are cui să fie atribuită. Jocul, învățarea și analiza rămân libere.',
+  },
+
   auth: {
     signIn: 'Autentificare',
     signUp: 'Creează un cont',
@@ -1883,10 +1982,45 @@ export const ro: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Niciun capitol',
+    defaultChapterTitle: 'Capitolul {n}',
+    title: 'Studiile mele',
+    hint: 'Păstrează poziții adnotate: deschiderile tale, o partidă de înțeles, o temă de final.',
+    needsAccount: 'Studiile cer un cont',
+    needsAccountHint:
+      'Un studiu e al tău și trebuie să fie aici și data viitoare: trebuie știut al cui e.',
     createFailed: 'Nu s-a putut crea.',
+    newTitlePlaceholder: 'Titlul studiului: „Apărarea mea contra 1.e4”',
+    newTitleAria: 'Titlul noului studiu',
     create: 'Creează',
+    empty:
+      'Încă niciun studiu. Începe cu cel mai util: deschiderea pe care o joci și încă nu o înțelegi.',
+    chapters: 'capitole: {n}',
+    oneChapter: 'capitole: {n}',
+    updatedOn: ' · actualizat: ',
+    shareable: 'Partajat prin link',
+    private: 'Privat',
+    shareableShort: 'Partajat',
+    linkCopied: 'Link copiat.',
+    linkCopiedHint: 'Cine deschide linkul poate vedea acum studiul.',
+    copyRefused: 'Copiere refuzată.',
+    copyRefusedHint: 'Selectează adresa manual.',
+    notFound: 'Studiul nu a fost găsit',
+    notFoundHint: 'Nu există sau autorul nu l-a partajat.',
+    noMoveYet: 'Încă nicio mutare.',
+    noNoteOnMove: 'Nicio notă la această mutare.',
     copiedShort: 'Link copiat',
     share: 'Distribuie',
+    playMoves: 'Mută pe tablă: mutările se adaugă la capitol.',
+    browseMoves: 'Parcurge mutările capitolului.',
+    addChapter: 'Adaugă un capitol ca să începi: o poziție și ce urmează.',
+    noChapter: 'Acest studiu nu are încă niciun capitol.',
+    commentedMove: 'Această mutare are o notă',
+    noteOnStart: 'Notă la poziția inițială',
+    noteOnMove: 'Notă la această mutare',
+    notePlaceholder: 'De ce această mutare? Ce pregătește?',
+    noteAria: 'Nota mutării',
+    deleteChapter: 'Șterge acest capitol',
   },
 
   reset: {
@@ -2129,6 +2263,7 @@ export const ro: Traduction = {
     computer: 'Împotriva calculatorului',
     computerDesc: 'Douăzeci și cinci de niveluri, de la prima mutare până la mare maestru.',
     watch: 'Urmărește o partidă',
+    forgotten: 'Parolă uitată',
     elo: 'Calculator Elo',
     tools: 'Unelte',
     draw: 'Tragere la sorți',

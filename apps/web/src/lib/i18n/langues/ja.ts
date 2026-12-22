@@ -379,6 +379,43 @@ export const ja: Traduction = {
     cancel: 'キャンセル',
   },
 
+  lichess: {
+    title: 'Lichess で対局',
+    intro: 'この盤のまま、本物の相手と。',
+    blurb: '無料の Lichess アカウントで、いつでも本物の相手と。',
+    detail: '10～30分 · 親善またはレート戦',
+    link: 'Lichess アカウントを連携',
+    linkHint: 'Lichess は無料で広告もありません。許可を求められるのは一度だけです。',
+    signUp: 'アカウントがない？作成する',
+    linkedAs: '{pseudo} と連携中',
+    unlink: '連携を解除',
+    linkErrors: {
+      refusee: 'アクセスを拒否したため、連携されていません。',
+      echec: '連携できませんでした。もう一度お試しください。',
+      expiree: '許可の期限が切れました。もう一度連携してください。',
+      appli: '連携するにはアプリを更新してください。',
+    },
+    ongoing: '進行中の対局',
+    stakes: '対局の種類',
+    ratedHint: 'Lichess のレーティングに反映されます。',
+    noHelp: 'コーチとヒントは使えません。Lichess の規則です。',
+    searchErrors: {
+      reseau: 'Lichess が応答しません。接続を確認してください。',
+      attendre: 'Lichess が休止を求めています。1分後にお試しください。',
+      refus: 'Lichess が検索を拒否しました。ほかの対局が進行中かもしれません。',
+      personne: '今は相手がいません。もう一度試すか、持ち時間を変えてください。',
+    },
+    newSearch: '新しく探す',
+    notFound: 'この対局はここでは指せません。',
+    firstMove: 'あなたの番です。早めに指してください',
+    reconnecting: 'Lichess に再接続中…',
+    moveFailed: '手が届きませんでした。もう一度指してください。',
+    actionFailed: 'Lichess が受け付けませんでした。もう一度お試しください。',
+    claimWin: '勝ちを申請',
+    abort: '対局を取り消す',
+    aborted: '対局を取り消しました。影響はありません。',
+  },
+
   friendGame: {
     title: '誰かと対局',
     spectating: 'この対局を観戦中です。チャットには書けますが、指すことはできません。',
@@ -507,6 +544,11 @@ export const ja: Traduction = {
       '一手ごとに盤が回り、それぞれが自分の側から見られます。直前の手が見えるよう1秒待ちます。間にスマートフォンを置くときに便利です。',
   },
 
+  today: {
+    title: '今日',
+    pointsAria: '今日のポイント',
+  },
+
   myGames: {
     yourUsernameOn: '{service}のユーザー名',
     vsComputer: 'コンピューターと対局',
@@ -557,8 +599,18 @@ export const ja: Traduction = {
 
   leaderboard: {
     unavailable: 'ランキングを表示できません',
+    unavailableHint: 'まもなく戻ります。サイトのほかの部分は使えます。',
     empty: 'ランキングにはまだ誰もいません',
+    intro: '大手サイトと同じ Glicko-2 レーティングです。載るには最低 {n} 局が必要です。',
     gamesAndWinRate: '{n}局・勝率{taux}%',
+    emptyHint:
+      'この持ち時間でレート戦を {n} 局指すと、ここに載ります。二人ともアカウントが必要です。',
+    conservativeBefore: '順位の基準は',
+    conservativeStrong: '控えめなレーティング',
+    conservativeAfter:
+      ' — 標準偏差の2倍を引いた値です。3局勝ったばかりの人は実力がまだ読めないため、すぐには1位になりません。続けて指すと不確かさが減り、順位が上がります。',
+    provisionalNote:
+      '疑問符は暫定レーティングの印で、まだ大きく動きます。10局ほどで定まり、実力の離れた相手ばかりだともっとかかります。',
   },
 
   verify: {
@@ -805,6 +857,8 @@ export const ja: Traduction = {
   learn: {
     title: '学ぶ',
     subtitle: 'ガイド付きレッスン。自分のペースで、盤と声とともに。',
+    chaptersCount: '章：{n}',
+    chapterHeading: '第 {n} 章',
     palierTitle: 'あなたの段階',
     ecouteTitle: 'カリキュラムを聴く',
     seanceTitle: '練習対局',
@@ -1350,7 +1404,24 @@ export const ja: Traduction = {
   },
 
   password: {
+    title: 'パスワードを忘れた',
+    disabled: 'このサーバーではメールでの再設定が有効になっていません。',
+    intro: 'アカウントのアドレスを入力すると、新しいパスワードを決めるリンクを送ります。',
+    notPossible: 'ここではまだできません',
+    notPossibleHint: 'このサーバーは今メールを送れないため、リンクを届けられません。',
+    askTheHost:
+      'このサイトの運営者に連絡すると、アクセスを戻してもらえます。パスワードは変わっていません。',
+    backToSignIn: 'ログインへ戻る',
+    sent: '送信しました',
+    sentBody: 'このアドレスのアカウントがあれば、リンクが届きます。有効期限は1時間です。',
+    checkSpam: '数分待っても届かないときは、迷惑メールを確認してください。',
+    emailLabel: 'メールアドレス',
+    emailHint: '登録時に入力したアドレスです。',
+    sending: '送信中…',
+    sendLink: 'リンクを送る',
+    requestFailed: 'リクエストに失敗しました。',
     serverUnreachable: 'サーバーに接続できません。',
+    noEmailNote: '再設定できるのは、アドレスを確認済みのアカウントだけです。',
   },
 
   profile: {
@@ -1621,6 +1692,31 @@ export const ja: Traduction = {
     reviewLastGame: '最後の対局を振り返る',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} ポイント',
+    title: '今日',
+    questsDone: 'クエスト：{faites} / {total} · {xp} / {max} ポイント · 次の局面は真夜中に届きます',
+    oneQuestDone:
+      'クエスト：{faites} / {total} · {xp} / {max} ポイント · 次の局面は真夜中に届きます',
+    drawing: '今日の局面を選んでいます…',
+    unavailable: '今日のチャレンジは利用できません。問題がまだ読み込まれていない可能性があります。',
+    hint: 'あなたのレベルの共通問題と三つのクエスト。真夜中まで。',
+    doneToday: '今日のチャレンジ完了',
+    harder: 'もっと難しく：',
+    otherQuests: '今日のほかのクエスト',
+    pointsAria: '今日のポイント',
+    collapse: '今日のチャレンジを閉じる',
+    done: 'チャレンジ完了',
+    findTheMove: '勝ちにつながる手を見つける',
+    tierLevel: '{tranche} · レベル {cote}',
+    levelOnly: 'レベル {cote}',
+    comeBackTomorrow: ' · また明日',
+    onePosition: ' · 一局面だけ',
+    needsAccount: '今日のチャレンジにはアカウントが必要です。無料で広告もありません。',
+    needsAccountHint:
+      '全員に同じ問題で、連続記録に数えられます。アカウントがないと記録できません。対局、学習、解析はアカウントなしで使えます。',
+  },
+
   auth: {
     signIn: 'ログイン',
     signUp: 'アカウントを作成',
@@ -1846,10 +1942,45 @@ export const ja: Traduction = {
   },
 
   studies: {
+    noChapterShort: '章なし',
+    defaultChapterTitle: '第 {n} 章',
+    title: '私のスタディ',
+    hint: '注釈つきの局面を残せます。オープニング、理解したい対局、終盤のテーマなど。',
+    needsAccount: 'スタディにはアカウントが必要です',
+    needsAccountHint:
+      'スタディはあなたのもので、次回も見つかる必要があるため、だれのものか知る必要があります。',
     createFailed: '作成できませんでした。',
+    newTitlePlaceholder: 'スタディの題名：「1.e4 への守り方」',
+    newTitleAria: '新しいスタディの題名',
     create: '作成',
+    empty:
+      'スタディはまだありません。いちばん役立つものから始めましょう。指しているのにまだよくわからないオープニングです。',
+    chapters: '章：{n}',
+    oneChapter: '章：{n}',
+    updatedOn: ' · 更新： ',
+    shareable: 'リンクで共有',
+    private: '非公開',
+    shareableShort: '共有中',
+    linkCopied: 'リンクをコピーしました。',
+    linkCopiedHint: 'リンクを開いた人がスタディを見られるようになりました。',
+    copyRefused: 'コピーが拒否されました。',
+    copyRefusedHint: 'アドレスを手で選択してください。',
+    notFound: 'スタディが見つかりません',
+    notFoundHint: '存在しないか、作者が共有していません。',
+    noMoveYet: 'まだ手がありません。',
+    noNoteOnMove: 'この手に注釈はありません。',
     copiedShort: 'リンクをコピーしました',
     share: '共有',
+    playMoves: '盤で指すと、手が章に加わります。',
+    browseMoves: '章の手をたどれます。',
+    addChapter: 'まず章を加えてください。章は局面とその続きです。',
+    noChapter: 'このスタディにはまだ章がありません。',
+    commentedMove: 'この手には注釈があります',
+    noteOnStart: '開始局面への注釈',
+    noteOnMove: 'この手への注釈',
+    notePlaceholder: 'なぜこの手？何を準備している？',
+    noteAria: '手の注釈',
+    deleteChapter: 'この章を削除',
   },
 
   reset: {
@@ -2091,6 +2222,7 @@ export const ja: Traduction = {
     computer: 'コンピューターと対局',
     computerDesc: '25段階。はじめの一手からグランドマスターまで。',
     watch: '対局を観る',
+    forgotten: 'パスワードを忘れた',
     elo: 'レーティング計算機',
     tools: 'ツール',
     draw: '抽選',

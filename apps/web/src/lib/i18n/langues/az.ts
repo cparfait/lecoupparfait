@@ -353,6 +353,43 @@ export const az: Traduction = {
     cancel: 'Ləğv et',
   },
 
+  lichess: {
+    title: 'Lichess-də oyna',
+    intro: 'Bu lövhədən ayrılmadan real rəqiblər.',
+    blurb: 'Pulsuz Lichess hesabınla istənilən saatda real rəqiblər.',
+    detail: '10–30 dəqiqə · dostluq və ya reytinqli',
+    link: 'Lichess hesabımı bağla',
+    linkHint: 'Lichess pulsuz və reklamsızdır. İcazəni yalnız bir dəfə istəyəcək.',
+    signUp: 'Hələ hesabın yoxdur? Yarat',
+    linkedAs: '{pseudo} hesabına bağlıdır',
+    unlink: 'Bağlantını kəs',
+    linkErrors: {
+      refusee: 'Girişi rədd etdin. Hesabın bağlanmayıb.',
+      echec: 'Bağlamaq alınmadı. Yenidən cəhd et.',
+      expiree: 'İcazənin vaxtı bitib. Hesabını yenidən bağla.',
+      appli: 'Hesabını bağlamaq üçün tətbiqi yenilə.',
+    },
+    ongoing: 'Davam edən partiyaların',
+    stakes: 'Partiyanın növü',
+    ratedHint: 'Lichess reytinqinə sayılır.',
+    noHelp: 'Məşqçi və ipucu yoxdur: Lichess qaydaları belədir.',
+    searchErrors: {
+      reseau: 'Lichess cavab vermir. Bağlantını yoxla.',
+      attendre: 'Lichess fasilə istəyir. Bir dəqiqədən sonra cəhd et.',
+      refus: 'Lichess axtarışı rədd etdi. Ola bilsin, başqa partiyan davam edir.',
+      personne: 'Hələlik heç kim yoxdur. Yenidən cəhd et və ya vaxtı dəyiş.',
+    },
+    newSearch: 'Yeni axtarış',
+    notFound: 'Bu partiyanı burada oynamaq olmur.',
+    firstMove: 'Sənin növbəndir: tezliklə oyna',
+    reconnecting: 'Lichess ilə bağlantı bərpa olunur…',
+    moveFailed: 'Gedişin çatmadı. Onu yenidən oyna.',
+    actionFailed: 'Lichess qəbul etmədi. Yenidən cəhd et.',
+    claimWin: 'Qələbə tələb et',
+    abort: 'Partiyanı ləğv et',
+    aborted: 'Partiya nəticəsiz ləğv edildi.',
+  },
+
   friendGame: {
     title: 'Kiminləsə oyna',
     spectating: 'Bu partiyanı izləyirsən. Çatda yaza bilərsən, amma oynaya bilməzsən.',
@@ -480,6 +517,11 @@ export const az: Traduction = {
       'Taxta hər gedişdən sonra çevrilir ki, hər kəs onu öz tərəfindən görsün. Gediş görünsün deyə bir saniyə gözləyir. Telefon aranızda olanda rahatdır.',
   },
 
+  today: {
+    title: 'Bu gün',
+    pointsAria: 'Bugünkü xallar',
+  },
+
   myGames: {
     yourUsernameOn: '{service} adın',
     vsComputer: 'Kompüterə qarşı',
@@ -530,8 +572,19 @@ export const az: Traduction = {
 
   leaderboard: {
     unavailable: 'Liderlər cədvəli əlçatan deyil',
+    unavailableHint: 'Tezliklə qayıdacaq. Saytın qalan hissəsi işləyir.',
     empty: 'Cədvəldə hələ heç kim yoxdur',
+    intro:
+      'Böyük platformalardakı kimi Glicko-2 reytinqi. Burada görünmək üçün ən azı {n} partiya lazımdır.',
     gamesAndWinRate: '{n} partiya · {taux}% qələbə',
+    emptyHint:
+      'Burada görünmək üçün bu vaxtla {n} reytinqli partiya oyna. Hər iki oyunçunun hesabı olmalıdır.',
+    conservativeBefore: 'Sıralamanın əsası:',
+    conservativeStrong: 'ehtiyatlı reytinq',
+    conservativeAfter:
+      ' — ondan iki standart kənarlaşma çıxılır. Üç partiyanı təzəcə udmuş oyunçunun səviyyəsi hələ aydın deyil, ona görə dərhal birinci olmur. Müntəzəm oynamaq qeyri-müəyyənliyi azaldır və səni yüksəldir.',
+    provisionalNote:
+      'Sual işarəsi müvəqqəti reytinq deməkdir: o, hələ çox dəyişir. Dəqiqləşməsi üçün təxminən on partiya, səviyyənə uzaq rəqiblərlə isə daha çox lazımdır.',
   },
 
   verify: {
@@ -745,6 +798,8 @@ export const az: Traduction = {
 
   learn: {
     title: 'Öyrən',
+    chaptersCount: 'fəsil: {n}',
+    chapterHeading: 'Fəsil {n}',
     palierTitle: 'Sənin pillən',
     ecouteTitle: 'Proqramı dinlə',
     seanceTitle: 'Məşq partiyası',
@@ -1266,7 +1321,23 @@ export const az: Traduction = {
   },
 
   password: {
+    title: 'Unudulmuş parol',
+    disabled: 'Bu serverdə e-poçtla bərpa aktiv deyil.',
+    intro: 'Hesabının ünvanını yaz: yeni parol seçmək üçün keçid göndərəcəyik.',
+    notPossible: 'Burada hələ mümkün deyil',
+    notPossibleHint: 'Bu server hazırda e-poçt göndərmir, ona görə keçid göndərə bilmir.',
+    askTheHost: 'Bu saytı idarə edənə yaz: girişini qaytara bilər. Parolun dəyişməyib.',
+    backToSignIn: 'Girişə qayıt',
+    sent: 'Göndərildi',
+    sentBody: 'Bu ünvan bir hesaba aiddirsə, keçid yoldadır. Bir saat etibarlıdır.',
+    checkSpam: 'Bir neçə dəqiqəyə gəlmədi? Spam qovluğuna bax.',
+    emailLabel: 'E-poçt ünvanı',
+    emailHint: 'Qeydiyyatda verdiyin ünvan.',
+    sending: 'Göndərilir…',
+    sendLink: 'Keçidi göndər',
+    requestFailed: 'Sorğu alınmadı.',
     serverUnreachable: 'Serverə qoşulmaq olmur.',
+    noEmailNote: 'Yalnız ünvanı təsdiqlənmiş hesab bərpa oluna bilər.',
   },
 
   profile: {
@@ -1532,6 +1603,32 @@ export const az: Traduction = {
     reviewLastGame: 'Son partiyana bax',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} xal',
+    title: 'Bu gün',
+    questsDone:
+      'Tapşırıqlar: {faites} / {total} · {xp} / {max} xal · növbəti mövqe gecə yarısı gələcək',
+    oneQuestDone:
+      'Tapşırıqlar: {faites} / {total} · {xp} / {max} xal · növbəti mövqe gecə yarısı gələcək',
+    drawing: 'Günün mövqeyi seçilir…',
+    unavailable: 'Günün çağırışı əlçatan deyil: ola bilsin, tapmacalar bazası hələ yüklənməyib.',
+    hint: 'Səviyyənə uyğun bir ortaq çağırış və üç tapşırıq, gecə yarısına qədər.',
+    doneToday: 'Günün çağırışı tamamdır',
+    harder: 'Daha çətin:',
+    otherQuests: 'Günün digər tapşırıqları',
+    pointsAria: 'Bugünkü xallar',
+    collapse: 'Günün çağırışını yığ',
+    done: 'Çağırış tamamdır',
+    findTheMove: 'Qalib gedişi tap',
+    tierLevel: '{tranche} · səviyyə {cote}',
+    levelOnly: 'Səviyyə {cote}',
+    comeBackTomorrow: ' · sabah qayıt',
+    onePosition: ' · yalnız bir mövqe',
+    needsAccount: 'Günün çağırışı üçün hesab lazımdır, pulsuz və reklamsız.',
+    needsAccountHint:
+      'O, hamı üçün eynidir və seriyana sayılır: hesabsız onu heç kimə yazmaq olmur. Oynamaq, öyrənmək və təhlil etmək açıq qalır.',
+  },
+
   auth: {
     signIn: 'Daxil ol',
     signUp: 'Hesab yarat',
@@ -1757,10 +1854,45 @@ export const az: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Fəsil yoxdur',
+    defaultChapterTitle: 'Fəsil {n}',
+    title: 'Araşdırmalarım',
+    hint: 'Qeydli mövqeləri saxla: debütlərin, anlamaq istədiyin partiya, endşpil mövzusu.',
+    needsAccount: 'Araşdırmalar üçün hesab lazımdır',
+    needsAccountHint:
+      'Araşdırma sənindir və növbəti dəfə də burada olmalıdır: kimə aid olduğunu bilməliyik.',
     createFailed: 'Yaratmaq alınmadı.',
+    newTitlePlaceholder: 'Araşdırmanın adı: “1.e4-ə qarşı müdafiəm”',
+    newTitleAria: 'Yeni araşdırmanın adı',
     create: 'Yarat',
+    empty:
+      'Hələ araşdırma yoxdur. Ən faydalısından başla: oynadığın, amma hələ anlamadığın debütdən.',
+    chapters: 'fəsil: {n}',
+    oneChapter: 'fəsil: {n}',
+    updatedOn: ' · yenilənib: ',
+    shareable: 'Keçidlə paylaşılır',
+    private: 'Şəxsi',
+    shareableShort: 'Paylaşılan',
+    linkCopied: 'Keçid kopyalandı.',
+    linkCopiedHint: 'Keçidi açan indi araşdırmanı görə bilər.',
+    copyRefused: 'Kopyalama rədd edildi.',
+    copyRefusedHint: 'Ünvanı əl ilə seç.',
+    notFound: 'Araşdırma tapılmadı',
+    notFoundHint: 'O yoxdur, ya da müəllif onu paylaşmayıb.',
+    noMoveYet: 'Hələ gediş yoxdur.',
+    noNoteOnMove: 'Bu gedişdə qeyd yoxdur.',
     copiedShort: 'Link kopyalandı',
     share: 'Paylaş',
+    playMoves: 'Lövhədə oyna: gedişlər fəslə əlavə olunur.',
+    browseMoves: 'Fəslin gedişlərinə bax.',
+    addChapter: 'Başlamaq üçün fəsil əlavə et: mövqe və onun davamı.',
+    noChapter: 'Bu araşdırmada hələ fəsil yoxdur.',
+    commentedMove: 'Bu gedişdə qeyd var',
+    noteOnStart: 'Başlanğıc mövqe haqqında qeyd',
+    noteOnMove: 'Bu gediş haqqında qeyd',
+    notePlaceholder: 'Niyə bu gediş? Nəyi hazırlayır?',
+    noteAria: 'Gedişin qeydi',
+    deleteChapter: 'Bu fəsli sil',
   },
 
   reset: {
@@ -2002,6 +2134,7 @@ export const az: Traduction = {
     computer: 'Kompüterə qarşı',
     computerDesc: 'İlk gedişdən qrossmeysterə qədər ölçülmüş rəqiblər.',
     watch: 'Oyuna bax',
+    forgotten: 'Unudulmuş parol',
     elo: 'Elo kalkulyatoru',
     tools: 'Alətlər',
     draw: 'Püşkatma',

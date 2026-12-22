@@ -343,6 +343,43 @@ export const he: Traduction = {
     cancel: 'ביטול',
   },
 
+  lichess: {
+    title: 'משחק ב־Lichess',
+    intro: 'יריבים אמיתיים, בלי לעזוב את הלוח הזה.',
+    blurb: 'יריבים אמיתיים בכל שעה, עם חשבון Lichess חינמי.',
+    detail: '10 עד 30 דקות · ידידותי או מדורג',
+    link: 'קישור חשבון ה־Lichess שלי',
+    linkHint: '‏Lichess חינמי ובלי פרסומות. האישור יתבקש פעם אחת בלבד.',
+    signUp: 'עוד אין חשבון? אפשר לפתוח',
+    linkedAs: 'מקושר אל {pseudo}',
+    unlink: 'ניתוק',
+    linkErrors: {
+      refusee: 'הגישה נדחתה. החשבון שלך אינו מקושר.',
+      echec: 'הקישור לא הצליח. כדאי לנסות שוב.',
+      expiree: 'תוקף ההרשאה פג. יש לקשר שוב את החשבון.',
+      appli: 'יש לעדכן את האפליקציה כדי לקשר את החשבון.',
+    },
+    ongoing: 'המשחקים הפעילים שלך',
+    stakes: 'סוג המשחק',
+    ratedHint: 'נספר בדירוג ה־Lichess שלך.',
+    noHelp: 'בלי מאמן ובלי רמזים: אלה הכללים של Lichess.',
+    searchErrors: {
+      reseau: '‏Lichess אינו עונה. כדאי לבדוק את החיבור.',
+      attendre: '‏Lichess מבקש הפסקה. כדאי לנסות בעוד דקה.',
+      refus: '‏Lichess דחה את החיפוש. אולי יש לך משחק פעיל אחר.',
+      personne: 'אין אף אחד כרגע. אפשר לנסות שוב או לשנות את הזמן.',
+    },
+    newSearch: 'חיפוש חדש',
+    notFound: 'אי אפשר לשחק את המשחק הזה כאן.',
+    firstMove: 'תורך: כדאי לשחק בקרוב',
+    reconnecting: 'מתחברים מחדש ל־Lichess…',
+    moveFailed: 'המסע לא הגיע. יש לשחק אותו שוב.',
+    actionFailed: '‏Lichess לא קיבל את זה. כדאי לנסות שוב.',
+    claimWin: 'דרישת ניצחון',
+    abort: 'ביטול המשחק',
+    aborted: 'המשחק בוטל, בלי השלכות.',
+  },
+
   friendGame: {
     title: 'לשחק נגד מישהו',
     spectating: "זו צפייה במשחק. אפשר לכתוב בצ'אט, אבל לא לשחק.",
@@ -467,6 +504,11 @@ export const he: Traduction = {
       'הלוח מסתובב אחרי כל מסע, כך שכל אחד רואה אותו מהצד שלו. הוא מחכה שנייה כדי שהמסע ייראה. נוח כשהטלפון מונח ביניכם.',
   },
 
+  today: {
+    title: 'היום',
+    pointsAria: 'הנקודות של היום',
+  },
+
   myGames: {
     yourUsernameOn: 'השם שלך ב־{service}',
     vsComputer: 'נגד המחשב',
@@ -517,8 +559,17 @@ export const he: Traduction = {
 
   leaderboard: {
     unavailable: 'טבלת הדירוג אינה זמינה',
+    unavailableHint: 'נחזור בקרוב. שאר האתר פועל.',
     empty: 'עדיין אין אף אחד בטבלה',
+    intro: 'דירוג Glicko-2, כמו בפלטפורמות הגדולות. צריך לפחות {n} משחקים כדי להופיע.',
     gamesAndWinRate: '{n} משחקים · {taux}% ניצחונות',
+    emptyHint: 'צריך {n} משחקים מדורגים בזמן הזה כדי להופיע כאן. לשני השחקנים צריך להיות חשבון.',
+    conservativeBefore: 'הסדר מבוסס על',
+    conservativeStrong: 'דירוג זהיר',
+    conservativeAfter:
+      ' — מפחיתים ממנו שתי סטיות תקן. הרמה של מי שניצח זה עתה שלושה משחקים עוד לא ברורה, ולכן המקום הראשון לא מגיע מיד. משחק קבוע מקטין את הספק ומעלה בדירוג.',
+    provisionalNote:
+      'סימן השאלה מציין דירוג זמני: הוא עוד זז הרבה. צריך כעשרה משחקים כדי לדייק אותו, ויותר מול יריבים הרחוקים מהרמה שלך.',
   },
 
   verify: {
@@ -730,6 +781,8 @@ export const he: Traduction = {
 
   learn: {
     title: 'לימוד',
+    chaptersCount: 'פרקים: {n}',
+    chapterHeading: 'פרק {n}',
     palierTitle: 'הדרגה שלך',
     ecouteTitle: 'האזנה לתוכנית',
     seanceTitle: 'משחק אימון',
@@ -1239,7 +1292,23 @@ export const he: Traduction = {
   },
 
   password: {
+    title: 'סיסמה שנשכחה',
+    disabled: 'שחזור בדוא״ל אינו פעיל בשרת הזה.',
+    intro: 'יש להזין את כתובת החשבון: נשלח קישור לבחירת סיסמה חדשה.',
+    notPossible: 'כאן זה עוד לא אפשרי',
+    notPossibleHint: 'השרת הזה אינו שולח דוא״ל כרגע, ולכן אינו יכול לשלוח קישור.',
+    askTheHost: 'אפשר לכתוב למי שמפעיל את האתר כדי לקבל שוב גישה. הסיסמה שלך לא השתנתה.',
+    backToSignIn: 'חזרה לכניסה',
+    sent: 'נשלח',
+    sentBody: 'אם הכתובת שייכת לחשבון, הקישור בדרך. הוא תקף לשעה.',
+    checkSpam: 'אין כלום אחרי כמה דקות? כדאי לבדוק בדואר הזבל.',
+    emailLabel: 'כתובת דוא״ל',
+    emailHint: 'הכתובת שנמסרה בהרשמה.',
+    sending: 'שולחים…',
+    sendLink: 'שליחת הקישור',
+    requestFailed: 'הבקשה נכשלה.',
     serverUnreachable: 'השרת לא זמין.',
+    noEmailNote: 'אפשר לשחזר רק חשבון עם כתובת מאומתת.',
   },
 
   profile: {
@@ -1498,6 +1567,30 @@ export const he: Traduction = {
     reviewLastGame: 'לעבור על המשחק האחרון',
   },
 
+  daily: {
+    pointsOf: '⁦{n} / {total}⁩ נקודות',
+    title: 'היום',
+    questsDone: 'משימות: ⁦{faites} / {total}⁩ · ⁦{xp} / {max}⁩ נקודות · העמדה הבאה מגיעה בחצות',
+    oneQuestDone: 'משימות: ⁦{faites} / {total}⁩ · ⁦{xp} / {max}⁩ נקודות · העמדה הבאה מגיעה בחצות',
+    drawing: 'מגרילים את העמדה של היום…',
+    unavailable: 'האתגר היומי אינו זמין: ייתכן שמאגר החידות עוד לא נטען.',
+    hint: 'אתגר משותף אחד ברמה שלך ושלוש משימות, עד חצות.',
+    doneToday: 'האתגר היומי הושלם',
+    harder: 'קשה יותר:',
+    otherQuests: 'שאר משימות היום',
+    pointsAria: 'הנקודות של היום',
+    collapse: 'כיווץ האתגר היומי',
+    done: 'האתגר הושלם',
+    findTheMove: 'איזה מסע מנצח?',
+    tierLevel: '{tranche} · רמה {cote}',
+    levelOnly: 'רמה {cote}',
+    comeBackTomorrow: ' · מחר יש אתגר חדש',
+    onePosition: ' · עמדה אחת בלבד',
+    needsAccount: 'לאתגר היומי צריך חשבון, חינם ובלי פרסומות.',
+    needsAccountHint:
+      'הוא זהה לכולם ונספר ברצף שלך: בלי חשבון אין למי לשייך אותו. משחק, לימוד וניתוח נשארים פתוחים.',
+  },
+
   auth: {
     signIn: 'כניסה',
     signUp: 'יצירת חשבון',
@@ -1718,10 +1811,43 @@ export const he: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'אין פרקים',
+    defaultChapterTitle: 'פרק {n}',
+    title: 'הלימודים שלי',
+    hint: 'מקום לשמור עמדות עם הערות: הפתיחות שלך, משחק שכדאי להבין, נושא בסיומים.',
+    needsAccount: 'ללימודים צריך חשבון',
+    needsAccountHint: 'הלימוד הוא שלך וצריך להישאר כאן גם בפעם הבאה: צריך לדעת של מי הוא.',
     createFailed: 'היצירה לא הצליחה.',
+    newTitlePlaceholder: 'כותרת הלימוד: ”ההגנה שלי נגד ⁦1.e4⁩”',
+    newTitleAria: 'כותרת הלימוד החדש',
     create: 'יצירה',
+    empty: 'עוד אין לימודים. כדאי להתחיל בשימושי ביותר: הפתיחה המוכרת לך שעוד לא ברורה עד הסוף.',
+    chapters: 'פרקים: {n}',
+    oneChapter: 'פרקים: {n}',
+    updatedOn: ' · עודכן: ',
+    shareable: 'משותף בקישור',
+    private: 'פרטי',
+    shareableShort: 'משותף',
+    linkCopied: 'הקישור הועתק.',
+    linkCopiedHint: 'מי שיפתח את הקישור יוכל עכשיו לראות את הלימוד.',
+    copyRefused: 'ההעתקה נדחתה.',
+    copyRefusedHint: 'יש לסמן את הכתובת ידנית.',
+    notFound: 'הלימוד לא נמצא',
+    notFoundHint: 'הוא לא קיים, או שלא שותף.',
+    noMoveYet: 'עוד אין מסעים.',
+    noNoteOnMove: 'אין הערה למסע הזה.',
     copiedShort: 'הקישור הועתק',
     share: 'שיתוף',
+    playMoves: 'משחקים על הלוח: המסעים מתווספים לפרק.',
+    browseMoves: 'דפדוף במסעי הפרק.',
+    addChapter: 'להתחלה יש להוסיף פרק: עמדה ומה שבא אחריה.',
+    noChapter: 'בלימוד הזה עוד אין פרקים.',
+    commentedMove: 'יש הערה למסע הזה',
+    noteOnStart: 'הערה לעמדת הפתיחה',
+    noteOnMove: 'הערה למסע הזה',
+    notePlaceholder: 'למה המסע הזה? מה הוא מכין?',
+    noteAria: 'הערה למסע',
+    deleteChapter: 'מחיקת הפרק',
   },
 
   reset: {
@@ -1962,6 +2088,7 @@ export const he: Traduction = {
     computer: 'נגד המחשב',
     computerDesc: 'יריבים מכוילים, מהמסע הראשון ועד רב-אמן.',
     watch: 'צפייה במשחק',
+    forgotten: 'סיסמה שנשכחה',
     elo: 'מחשבון Elo',
     tools: 'כלים',
     draw: 'הגרלה',

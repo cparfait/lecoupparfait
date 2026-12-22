@@ -392,6 +392,43 @@ export const es: Traduction = {
     cancel: 'Cancelar',
   },
 
+  lichess: {
+    title: 'Jugar en Lichess',
+    intro: 'Rivales reales sin salir de este tablero.',
+    blurb: 'Rivales reales a cualquier hora, con tu cuenta gratuita de Lichess.',
+    detail: '10 a 30 minutos · amistosa o puntuada',
+    link: 'Vincular mi cuenta de Lichess',
+    linkHint: 'Lichess es gratis y sin publicidad. Te pedirá permiso una sola vez.',
+    signUp: '¿Aún sin cuenta? Crea una',
+    linkedAs: 'Vinculado a {pseudo}',
+    unlink: 'Desvincular',
+    linkErrors: {
+      refusee: 'Has rechazado el acceso. Tu cuenta no está vinculada.',
+      echec: 'La vinculación no ha funcionado. Inténtalo de nuevo.',
+      expiree: 'La autorización ha caducado. Vuelve a vincular tu cuenta.',
+      appli: 'Actualiza la aplicación para vincular tu cuenta.',
+    },
+    ongoing: 'Tus partidas en curso',
+    stakes: 'Tipo de partida',
+    ratedHint: 'Cuenta para tu clasificación de Lichess.',
+    noHelp: 'Sin entrenador ni pistas: son las reglas de Lichess.',
+    searchErrors: {
+      reseau: 'Lichess no responde. Revisa tu conexión.',
+      attendre: 'Lichess pide una pausa. Inténtalo en un minuto.',
+      refus: 'Lichess ha rechazado la búsqueda. Quizá tienes otra partida en curso.',
+      personne: 'Nadie por ahora. Inténtalo de nuevo o cambia el ritmo.',
+    },
+    newSearch: 'Nueva búsqueda',
+    notFound: 'Esta partida no se puede jugar aquí.',
+    firstMove: 'Te toca: mueve pronto',
+    reconnecting: 'Reconectando con Lichess…',
+    moveFailed: 'Tu jugada no ha llegado. Repítela.',
+    actionFailed: 'Lichess no lo ha aceptado. Inténtalo de nuevo.',
+    claimWin: 'Reclamar la victoria',
+    abort: 'Cancelar la partida',
+    aborted: 'Partida cancelada, sin consecuencias.',
+  },
+
   friendGame: {
     title: 'Jugar contra alguien',
     spectating: 'Estás viendo esta partida. Puedes escribir en el chat, pero no jugar.',
@@ -522,6 +559,11 @@ export const es: Traduction = {
       'El tablero gira tras cada jugada para que cada cual lo vea desde su lado. Espera un segundo, lo justo para ver la jugada. Práctico con un teléfono entre los dos.',
   },
 
+  today: {
+    title: 'Hoy',
+    pointsAria: 'Puntos de hoy',
+  },
+
   myGames: {
     yourUsernameOn: 'tu usuario de {service}',
     vsComputer: 'Contra el ordenador',
@@ -572,8 +614,19 @@ export const es: Traduction = {
 
   leaderboard: {
     unavailable: 'Clasificación no disponible',
+    unavailableHint: 'Vuelve en un momento. El resto del sitio funciona.',
     empty: 'Todavía no hay nadie en la clasificación',
+    intro:
+      'Clasificación Glicko-2, como en las grandes plataformas. Hacen falta al menos {n} partidas para aparecer.',
     gamesAndWinRate: '{n} partidas · {taux} % de victorias',
+    emptyHint:
+      'Juega {n} partidas puntuadas a este ritmo para aparecer aquí. Ambos jugadores necesitan cuenta.',
+    conservativeBefore: 'El orden usa una',
+    conservativeStrong: 'puntuación prudente',
+    conservativeAfter:
+      ' — se restan dos desviaciones típicas. Quien acaba de ganar tres partidas aún es una incógnita y no pasa al primer puesto. Jugar con regularidad reduce la duda y te hace subir.',
+    provisionalNote:
+      'El signo de interrogación indica una puntuación provisional: todavía se mueve mucho. Hacen falta unas diez partidas para afinarla, más si los rivales están lejos de tu nivel.',
   },
 
   verify: {
@@ -823,6 +876,8 @@ export const es: Traduction = {
   learn: {
     title: 'Aprender',
     subtitle: 'Lecciones guiadas, a tu ritmo, con un tablero y una voz.',
+    chaptersCount: 'capítulos: {n}',
+    chapterHeading: 'Capítulo {n}',
     palierTitle: 'Tu nivel',
     ecouteTitle: 'Escuchar el programa',
     seanceTitle: 'Sesión de entrenamiento',
@@ -1381,7 +1436,26 @@ export const es: Traduction = {
   },
 
   password: {
+    title: 'Contraseña olvidada',
+    disabled: 'La recuperación por correo no está activada en este servidor.',
+    intro:
+      'Escribe la dirección de tu cuenta: te enviaremos un enlace para elegir otra contraseña.',
+    notPossible: 'Aún no es posible aquí',
+    notPossibleHint:
+      'Este servidor no envía correos por ahora, así que no puede mandarte un enlace.',
+    askTheHost:
+      'Escribe a quien aloja este sitio: puede devolverte el acceso. Tu contraseña no ha cambiado.',
+    backToSignIn: 'Volver al inicio de sesión',
+    sent: 'Enviado',
+    sentBody: 'Si esta dirección pertenece a una cuenta, el enlace va en camino. Vale una hora.',
+    checkSpam: '¿Nada en unos minutos? Mira en el correo no deseado.',
+    emailLabel: 'Correo electrónico',
+    emailHint: 'La que diste al registrarte.',
+    sending: 'Enviando…',
+    sendLink: 'Enviar el enlace',
+    requestFailed: 'La petición ha fallado.',
     serverUnreachable: 'No se puede contactar con el servidor.',
+    noEmailNote: 'Solo se puede recuperar una cuenta con la dirección confirmada.',
   },
 
   profile: {
@@ -1661,6 +1735,32 @@ export const es: Traduction = {
     reviewLastGame: 'Repasar tu última partida',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} puntos',
+    title: 'Hoy',
+    questsDone:
+      'Misiones: {faites} / {total} · {xp} / {max} puntos · la próxima posición llega a medianoche',
+    oneQuestDone:
+      'Misiones: {faites} / {total} · {xp} / {max} puntos · la próxima posición llega a medianoche',
+    drawing: 'Sorteando la posición de hoy…',
+    unavailable: 'El reto diario no está disponible: quizá falta importar la base de puzles.',
+    hint: 'Un reto común a tu nivel y tres misiones, hasta medianoche.',
+    doneToday: 'Reto diario hecho',
+    harder: 'Más difícil:',
+    otherQuests: 'Las otras misiones del día',
+    pointsAria: 'Puntos de hoy',
+    collapse: 'Plegar el reto diario',
+    done: 'Reto hecho',
+    findTheMove: 'Encuentra la jugada ganadora',
+    tierLevel: '{tranche} · nivel {cote}',
+    levelOnly: 'Nivel {cote}',
+    comeBackTomorrow: ' · vuelve mañana',
+    onePosition: ' · una sola posición',
+    needsAccount: 'El reto diario necesita una cuenta, gratis y sin publicidad.',
+    needsAccountHint:
+      'Es el mismo para todos y cuenta para tu racha: sin cuenta no hay a quién atribuirlo. Jugar, aprender y analizar siguen abiertos sin crear nada.',
+  },
+
   auth: {
     signIn: 'Iniciar sesión',
     signUp: 'Crear una cuenta',
@@ -1892,10 +1992,45 @@ export const es: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Sin capítulos',
+    defaultChapterTitle: 'Capítulo {n}',
+    title: 'Mis estudios',
+    hint: 'Guarda posiciones anotadas: tus aperturas, una partida por entender, un tema de finales.',
+    needsAccount: 'Los estudios necesitan una cuenta',
+    needsAccountHint:
+      'Un estudio es tuyo y debe seguir ahí la próxima vez: hay que saber de quién es.',
     createFailed: 'No se pudo crear.',
+    newTitlePlaceholder: 'Título del estudio: «Mi defensa contra 1.e4»',
+    newTitleAria: 'Título del nuevo estudio',
     create: 'Crear',
+    empty:
+      'Aún no hay estudios. Empieza por el más útil: la apertura que juegas y todavía no entiendes.',
+    chapters: 'capítulos: {n}',
+    oneChapter: 'capítulos: {n}',
+    updatedOn: ' · actualizado: ',
+    shareable: 'Se comparte por enlace',
+    private: 'Privado',
+    shareableShort: 'Compartido',
+    linkCopied: 'Enlace copiado.',
+    linkCopiedHint: 'Quien abra el enlace podrá ver el estudio.',
+    copyRefused: 'Copia rechazada.',
+    copyRefusedHint: 'Selecciona la dirección a mano.',
+    notFound: 'Estudio no encontrado',
+    notFoundHint: 'No existe, o su autor no lo ha compartido.',
+    noMoveYet: 'Aún no hay jugadas.',
+    noNoteOnMove: 'Esta jugada no tiene nota.',
     copiedShort: 'Enlace copiado',
     share: 'Compartir',
+    playMoves: 'Mueve en el tablero: las jugadas se añaden al capítulo.',
+    browseMoves: 'Recorre las jugadas del capítulo.',
+    addChapter: 'Añade un capítulo para empezar: cada uno es una posición y lo que sigue.',
+    noChapter: 'Este estudio aún no tiene capítulos.',
+    commentedMove: 'Esta jugada tiene una nota',
+    noteOnStart: 'Nota sobre la posición inicial',
+    noteOnMove: 'Nota sobre esta jugada',
+    notePlaceholder: '¿Por qué esta jugada? ¿Qué prepara?',
+    noteAria: 'Nota de la jugada',
+    deleteChapter: 'Borrar este capítulo',
   },
 
   reset: {
@@ -2143,6 +2278,7 @@ export const es: Traduction = {
     computer: 'Contra el ordenador',
     computerDesc: 'Veinticinco niveles, desde la primera jugada hasta el gran maestro.',
     watch: 'Ver una partida',
+    forgotten: 'Contraseña olvidada',
     elo: 'Calculadora Elo',
     tools: 'Herramientas',
     draw: 'Sorteo',

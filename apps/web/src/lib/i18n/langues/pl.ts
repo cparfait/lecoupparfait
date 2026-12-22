@@ -384,6 +384,43 @@ export const pl: Traduction = {
     cancel: 'Anuluj',
   },
 
+  lichess: {
+    title: 'Graj na Lichess',
+    intro: 'Prawdziwi rywale bez opuszczania tej szachownicy.',
+    blurb: 'Prawdziwi rywale o każdej porze, z darmowym kontem Lichess.',
+    detail: '10 do 30 minut · towarzyska lub rankingowa',
+    link: 'Połącz moje konto Lichess',
+    linkHint: 'Lichess jest darmowy i bez reklam. Zapyta o zgodę tylko raz.',
+    signUp: 'Nie masz konta? Załóż je',
+    linkedAs: 'Połączono z {pseudo}',
+    unlink: 'Odłącz',
+    linkErrors: {
+      refusee: 'Odmówiono dostępu. Konto nie jest połączone.',
+      echec: 'Połączenie się nie udało. Spróbuj ponownie.',
+      expiree: 'Zgoda wygasła. Połącz konto ponownie.',
+      appli: 'Zaktualizuj aplikację, aby połączyć konto.',
+    },
+    ongoing: 'Twoje trwające partie',
+    stakes: 'Rodzaj partii',
+    ratedHint: 'Liczy się do rankingu Lichess.',
+    noHelp: 'Bez trenera i podpowiedzi: takie są zasady Lichess.',
+    searchErrors: {
+      reseau: 'Lichess nie odpowiada. Sprawdź połączenie.',
+      attendre: 'Lichess prosi o przerwę. Spróbuj za minutę.',
+      refus: 'Lichess odrzucił wyszukiwanie. Może trwa inna twoja partia.',
+      personne: 'Na razie nikogo. Spróbuj ponownie albo zmień tempo.',
+    },
+    newSearch: 'Nowe wyszukiwanie',
+    notFound: 'Tej partii nie da się tu rozegrać.',
+    firstMove: 'Twój ruch: zagraj wkrótce',
+    reconnecting: 'Ponowne łączenie z Lichess…',
+    moveFailed: 'Ruch nie dotarł. Zagraj go jeszcze raz.',
+    actionFailed: 'Lichess tego nie przyjął. Spróbuj ponownie.',
+    claimWin: 'Zażądaj wygranej',
+    abort: 'Anuluj partię',
+    aborted: 'Partia anulowana, bez konsekwencji.',
+  },
+
   friendGame: {
     title: 'Zagraj z kimś',
     spectating: 'Oglądasz tę partię. Możesz pisać na czacie, ale nie grać.',
@@ -513,6 +550,11 @@ export const pl: Traduction = {
       'Szachownica obraca się po każdym ruchu, by każdy widział ją ze swojej strony. Czeka sekundę, żeby zdążyć zobaczyć ruch. Wygodne, gdy telefon leży między wami.',
   },
 
+  today: {
+    title: 'Dziś',
+    pointsAria: 'Punkty z dziś',
+  },
+
   myGames: {
     yourUsernameOn: 'twoja nazwa na {service}',
     vsComputer: 'Z komputerem',
@@ -563,8 +605,19 @@ export const pl: Traduction = {
 
   leaderboard: {
     unavailable: 'Ranking niedostępny',
+    unavailableHint: 'Zaraz wróci. Reszta strony działa.',
     empty: 'W rankingu nie ma jeszcze nikogo',
+    intro:
+      'Ranking Glicko-2, jak na dużych platformach. Aby się tu znaleźć, potrzebujesz partii: {n}.',
     gamesAndWinRate: 'Partie: {n} · wygrane: {taux}%',
+    emptyHint:
+      'Aby się tu znaleźć, rozegraj partii rankingowych w tym tempie: {n}. Konto muszą mieć obaj gracze.',
+    conservativeBefore: 'Kolejność ustala',
+    conservativeStrong: 'ostrożny ranking',
+    conservativeAfter:
+      ' — odejmuje się dwa odchylenia standardowe. Po trzech wygranych poziom gracza jest wciąż niepewny, więc pierwsze miejsce nie przychodzi od razu. Regularna gra zmniejsza niepewność i pozwala awansować.',
+    provisionalNote:
+      'Znak zapytania oznacza ranking tymczasowy: jeszcze mocno się zmienia. Potrzeba około dziesięciu partii, a z rywalami dalekimi od twojego poziomu więcej.',
   },
 
   verify: {
@@ -811,6 +864,8 @@ export const pl: Traduction = {
   learn: {
     title: 'Ucz się',
     subtitle: 'Lekcje prowadzone, w twoim tempie, z szachownicą i głosem.',
+    chaptersCount: 'rozdziały: {n}',
+    chapterHeading: 'Rozdział {n}',
     palierTitle: 'Twój poziom',
     ecouteTitle: 'Słuchaj programu',
     seanceTitle: 'Partia treningowa',
@@ -1365,7 +1420,24 @@ export const pl: Traduction = {
   },
 
   password: {
+    title: 'Zapomniane hasło',
+    disabled: 'Odzyskiwanie przez e-mail nie jest włączone na tym serwerze.',
+    intro: 'Podaj adres swojego konta: wyślemy link do ustawienia nowego hasła.',
+    notPossible: 'Tutaj jeszcze niemożliwe',
+    notPossibleHint: 'Ten serwer nie wysyła teraz e-maili, więc nie może przesłać linku.',
+    askTheHost:
+      'Napisz do osoby prowadzącej tę stronę: może przywrócić ci dostęp. Twoje hasło się nie zmieniło.',
+    backToSignIn: 'Wróć do logowania',
+    sent: 'Wysłano',
+    sentBody: 'Jeśli adres należy do konta, link jest w drodze. Jest ważny godzinę.',
+    checkSpam: 'Po kilku minutach nic? Sprawdź spam.',
+    emailLabel: 'Adres e-mail',
+    emailHint: 'Ten podany przy rejestracji.',
+    sending: 'Wysyłanie…',
+    sendLink: 'Wyślij link',
+    requestFailed: 'Żądanie nie powiodło się.',
     serverUnreachable: 'Serwer jest niedostępny.',
+    noEmailNote: 'Odzyskać można tylko konto z potwierdzonym adresem.',
   },
 
   profile: {
@@ -1639,6 +1711,30 @@ export const pl: Traduction = {
     reviewLastGame: 'Przejrzyj ostatnią partię',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} pkt',
+    title: 'Dziś',
+    questsDone: 'Zadania: {faites} / {total} · {xp} / {max} pkt · następna pozycja o północy',
+    oneQuestDone: 'Zadania: {faites} / {total} · {xp} / {max} pkt · następna pozycja o północy',
+    drawing: 'Losowanie pozycji dnia…',
+    unavailable: 'Zadanie dnia jest niedostępne: może baza zadań nie jest jeszcze wczytana.',
+    hint: 'Jedno wspólne zadanie na twoim poziomie i trzy cele, do północy.',
+    doneToday: 'Zadanie dnia zrobione',
+    harder: 'Trudniej:',
+    otherQuests: 'Pozostałe cele dnia',
+    pointsAria: 'Punkty z dziś',
+    collapse: 'Zwiń zadanie dnia',
+    done: 'Zadanie zrobione',
+    findTheMove: 'Znajdź wygrywający ruch',
+    tierLevel: '{tranche} · poziom {cote}',
+    levelOnly: 'Poziom {cote}',
+    comeBackTomorrow: ' · wróć jutro',
+    onePosition: ' · jedna pozycja',
+    needsAccount: 'Zadanie dnia wymaga konta, darmowego i bez reklam.',
+    needsAccountHint:
+      'Jest takie samo dla wszystkich i liczy się do twojej serii: bez konta nie ma komu go przypisać. Gra, nauka i analiza są dostępne bez konta.',
+  },
+
   auth: {
     signIn: 'Logowanie',
     signUp: 'Załóż konto',
@@ -1865,10 +1961,45 @@ export const pl: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Brak rozdziałów',
+    defaultChapterTitle: 'Rozdział {n}',
+    title: 'Moje studia',
+    hint: 'Zachowaj pozycje z notatkami: swoje otwarcia, partię do zrozumienia, temat końcówki.',
+    needsAccount: 'Studia wymagają konta',
+    needsAccountHint:
+      'Studium jest twoje i ma czekać następnym razem: trzeba wiedzieć, czyje jest.',
     createFailed: 'Nie udało się utworzyć.',
+    newTitlePlaceholder: 'Tytuł studium: „Moja obrona przeciw 1.e4”',
+    newTitleAria: 'Tytuł nowego studium',
     create: 'Utwórz',
+    empty:
+      'Nie ma jeszcze studiów. Zacznij od najbardziej przydatnego: otwarcia, które grasz i jeszcze nie rozumiesz.',
+    chapters: 'rozdziały: {n}',
+    oneChapter: 'rozdziały: {n}',
+    updatedOn: ' · aktualizacja: ',
+    shareable: 'Udostępnione linkiem',
+    private: 'Prywatne',
+    shareableShort: 'Udostępnione',
+    linkCopied: 'Link skopiowany.',
+    linkCopiedHint: 'Każdy, kto otworzy link, zobaczy studium.',
+    copyRefused: 'Odmowa kopiowania.',
+    copyRefusedHint: 'Zaznacz adres ręcznie.',
+    notFound: 'Nie znaleziono studium',
+    notFoundHint: 'Nie istnieje albo autor go nie udostępnił.',
+    noMoveYet: 'Nie ma jeszcze ruchów.',
+    noNoteOnMove: 'Brak notatki do tego ruchu.',
     copiedShort: 'Link skopiowany',
     share: 'Udostępnij',
+    playMoves: 'Graj na szachownicy: ruchy trafią do rozdziału.',
+    browseMoves: 'Przeglądaj ruchy rozdziału.',
+    addChapter: 'Dodaj rozdział na początek: to pozycja i jej ciąg dalszy.',
+    noChapter: 'To studium nie ma jeszcze rozdziałów.',
+    commentedMove: 'Ten ruch ma notatkę',
+    noteOnStart: 'Notatka do pozycji wyjściowej',
+    noteOnMove: 'Notatka do tego ruchu',
+    notePlaceholder: 'Dlaczego ten ruch? Co przygotowuje?',
+    noteAria: 'Notatka do ruchu',
+    deleteChapter: 'Usuń ten rozdział',
   },
 
   reset: {
@@ -2112,6 +2243,7 @@ export const pl: Traduction = {
     computer: 'Z komputerem',
     computerDesc: 'Dwadzieścia pięć poziomów, od pierwszego ruchu po arcymistrza.',
     watch: 'Obejrzyj partię',
+    forgotten: 'Zapomniane hasło',
     elo: 'Kalkulator Elo',
     tools: 'Narzędzia',
     draw: 'Losowanie',

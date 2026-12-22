@@ -355,6 +355,43 @@ export const fi: Traduction = {
     cancel: 'Peruuta',
   },
 
+  lichess: {
+    title: 'Pelaa Lichessissä',
+    intro: 'Oikeita vastustajia tältä laudalta poistumatta.',
+    blurb: 'Oikeita vastustajia kellon ympäri, ilmaisella Lichess-tililläsi.',
+    detail: '10–30 minuuttia · ystävyyspeli tai luokiteltu',
+    link: 'Yhdistä Lichess-tilini',
+    linkHint: 'Lichess on ilmainen ja mainokseton. Se kysyy lupaasi vain kerran.',
+    signUp: 'Ei vielä tiliä? Luo sellainen',
+    linkedAs: 'Yhdistetty: {pseudo}',
+    unlink: 'Katkaise yhteys',
+    linkErrors: {
+      refusee: 'Hylkäsit pääsyn. Tiliäsi ei ole yhdistetty.',
+      echec: 'Yhdistäminen ei onnistunut. Yritä uudelleen.',
+      expiree: 'Lupa on vanhentunut. Yhdistä tilisi uudelleen.',
+      appli: 'Päivitä sovellus yhdistääksesi tilisi.',
+    },
+    ongoing: 'Käynnissä olevat pelisi',
+    stakes: 'Pelin tyyppi',
+    ratedHint: 'Vaikuttaa Lichess-vahvuuslukuusi.',
+    noHelp: 'Ei valmentajaa eikä vihjeitä: ne ovat Lichessin säännöt.',
+    searchErrors: {
+      reseau: 'Lichess ei vastaa. Tarkista yhteytesi.',
+      attendre: 'Lichess pyytää taukoa. Yritä minuutin päästä.',
+      refus: 'Lichess hylkäsi haun. Sinulla voi olla toinen peli kesken.',
+      personne: 'Ei ketään juuri nyt. Yritä uudelleen tai vaihda aikaa.',
+    },
+    newSearch: 'Uusi haku',
+    notFound: 'Tätä peliä ei voi pelata täällä.',
+    firstMove: 'Sinun vuorosi: siirrä pian',
+    reconnecting: 'Yhdistetään Lichessiin uudelleen…',
+    moveFailed: 'Siirtosi ei mennyt perille. Pelaa se uudelleen.',
+    actionFailed: 'Lichess ei hyväksynyt sitä. Yritä uudelleen.',
+    claimWin: 'Vaadi voitto',
+    abort: 'Peruuta peli',
+    aborted: 'Peli peruttu, ei seurauksia.',
+  },
+
   friendGame: {
     title: 'Pelaa jotakuta vastaan',
     spectating: 'Katsot tätä peliä. Voit kirjoittaa keskusteluun, mutta et pelata.',
@@ -484,6 +521,11 @@ export const fi: Traduction = {
       'Lauta kääntyy joka siirron jälkeen, joten kumpikin näkee sen omalta puoleltaan. Se odottaa sekunnin, jotta siirto ehtii näkyä. Kätevä, kun puhelin on välissänne.',
   },
 
+  today: {
+    title: 'Tänään',
+    pointsAria: 'Tämän päivän pisteet',
+  },
+
   myGames: {
     yourUsernameOn: 'nimesi palvelussa {service}',
     vsComputer: 'Tietokonetta vastaan',
@@ -534,8 +576,19 @@ export const fi: Traduction = {
 
   leaderboard: {
     unavailable: 'Tulostaulu ei ole käytettävissä',
+    unavailableHint: 'Palaa pian. Muu sivusto toimii.',
     empty: 'Tulostaululla ei ole vielä ketään',
+    intro:
+      'Glicko-2-vahvuusluku kuten suurilla alustoilla. Listalle pääsyyn tarvitaan vähintään {n} peliä.',
     gamesAndWinRate: '{n} peliä · {taux} % voittoja',
+    emptyHint:
+      'Pelaa {n} luokiteltua peliä tällä ajalla päästäksesi listalle. Kummallakin pelaajalla on oltava tili.',
+    conservativeBefore: 'Järjestyksen perusteena on',
+    conservativeStrong: 'varovainen vahvuusluku',
+    conservativeAfter:
+      ' — siitä vähennetään kaksi keskihajontaa. Juuri kolme peliä voittaneen taso on vielä epäselvä, joten ykköspaikka ei tule heti. Säännöllinen pelaaminen vähentää epävarmuutta ja nostaa sijoitustasi.',
+    provisionalNote:
+      'Kysymysmerkki tarkoittaa alustavaa vahvuuslukua: se liikkuu vielä paljon. Tarkentumiseen menee noin kymmenen peliä, enemmän jos vastustajat ovat kaukana tasostasi.',
   },
 
   verify: {
@@ -750,6 +803,8 @@ export const fi: Traduction = {
 
   learn: {
     title: 'Opi',
+    chaptersCount: 'lukuja: {n}',
+    chapterHeading: 'Luku {n}',
     palierTitle: 'Tasosi',
     ecouteTitle: 'Kuuntele ohjelma',
     seanceTitle: 'Harjoituspeli',
@@ -1277,7 +1332,24 @@ export const fi: Traduction = {
   },
 
   password: {
+    title: 'Unohtunut salasana',
+    disabled: 'Palautus sähköpostilla ei ole käytössä tällä palvelimella.',
+    intro: 'Kirjoita tilisi osoite: lähetämme linkin uuden salasanan valintaan.',
+    notPossible: 'Ei vielä mahdollista täällä',
+    notPossibleHint: 'Palvelin ei nyt lähetä sähköpostia, joten se ei voi lähettää linkkiä.',
+    askTheHost:
+      'Kirjoita sivuston ylläpitäjälle: hän voi palauttaa pääsysi. Salasanasi ei ole muuttunut.',
+    backToSignIn: 'Takaisin kirjautumiseen',
+    sent: 'Lähetetty',
+    sentBody: 'Jos osoite kuuluu tilille, linkki on matkalla. Se on voimassa tunnin.',
+    checkSpam: 'Eikö mitään muutamassa minuutissa? Katso roskapostista.',
+    emailLabel: 'Sähköpostiosoite',
+    emailHint: 'Rekisteröityessäsi antamasi osoite.',
+    sending: 'Lähetetään…',
+    sendLink: 'Lähetä linkki',
+    requestFailed: 'Pyyntö epäonnistui.',
     serverUnreachable: 'Palvelimeen ei saada yhteyttä.',
+    noEmailNote: 'Vain tili, jonka osoite on vahvistettu, voidaan palauttaa.',
   },
 
   profile: {
@@ -1543,6 +1615,32 @@ export const fi: Traduction = {
     reviewLastGame: 'Käy läpi viimeisin pelisi',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} pistettä',
+    title: 'Tänään',
+    questsDone:
+      'Tehtävät: {faites} / {total} · {xp} / {max} pistettä · seuraava asema tulee keskiyöllä',
+    oneQuestDone:
+      'Tehtävät: {faites} / {total} · {xp} / {max} pistettä · seuraava asema tulee keskiyöllä',
+    drawing: 'Arvotaan päivän asemaa…',
+    unavailable: 'Päivän haaste ei ole saatavilla: tehtäväkantaa ei ehkä ole vielä ladattu.',
+    hint: 'Yksi yhteinen haaste sinun tasollasi ja kolme tehtävää, keskiyöhön asti.',
+    doneToday: 'Päivän haaste tehty',
+    harder: 'Vaikeampi:',
+    otherQuests: 'Päivän muut tehtävät',
+    pointsAria: 'Tämän päivän pisteet',
+    collapse: 'Pienennä päivän haaste',
+    done: 'Haaste tehty',
+    findTheMove: 'Löydä voittosiirto',
+    tierLevel: '{tranche} · taso {cote}',
+    levelOnly: 'Taso {cote}',
+    comeBackTomorrow: ' · palaa huomenna',
+    onePosition: ' · vain yksi asema',
+    needsAccount: 'Päivän haaste vaatii tilin, ilmaisen ja mainoksettoman.',
+    needsAccountHint:
+      'Se on kaikille sama ja kasvattaa putkeasi: ilman tiliä sitä ei voi merkitä kenellekään. Pelaaminen, oppiminen ja analysointi ovat yhä vapaita.',
+  },
+
   auth: {
     signIn: 'Kirjaudu',
     signUp: 'Luo tili',
@@ -1768,10 +1866,45 @@ export const fi: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Ei lukuja',
+    defaultChapterTitle: 'Luku {n}',
+    title: 'Omat tutkielmat',
+    hint: 'Säilytä kommentoituja asemia: avauksiasi, peli jonka haluat ymmärtää, loppupelin teema.',
+    needsAccount: 'Tutkielmat vaativat tilin',
+    needsAccountHint:
+      'Tutkielma on sinun, ja sen pitää löytyä ensi kerrallakin: on tiedettävä, kenen se on.',
     createFailed: 'Luominen ei onnistunut.',
+    newTitlePlaceholder: 'Tutkielman otsikko: ”Puolustukseni 1.e4:ää vastaan”',
+    newTitleAria: 'Uuden tutkielman otsikko',
     create: 'Luo',
+    empty:
+      'Ei vielä tutkielmia. Aloita hyödyllisimmästä: avauksesta, jota pelaat mutta et vielä ymmärrä.',
+    chapters: 'lukuja: {n}',
+    oneChapter: 'lukuja: {n}',
+    updatedOn: ' · päivitetty: ',
+    shareable: 'Jaettu linkillä',
+    private: 'Yksityinen',
+    shareableShort: 'Jaettu',
+    linkCopied: 'Linkki kopioitu.',
+    linkCopiedHint: 'Linkin avaaja näkee nyt tutkielman.',
+    copyRefused: 'Kopiointi estettiin.',
+    copyRefusedHint: 'Valitse osoite käsin.',
+    notFound: 'Tutkielmaa ei löytynyt',
+    notFoundHint: 'Sitä ei ole, tai sitä ei ole jaettu.',
+    noMoveYet: 'Ei vielä siirtoja.',
+    noNoteOnMove: 'Tästä siirrosta ei ole huomautusta.',
     copiedShort: 'Linkki kopioitu',
     share: 'Jaa',
+    playMoves: 'Pelaa laudalla: siirrot lisätään lukuun.',
+    browseMoves: 'Selaa luvun siirtoja.',
+    addChapter: 'Aloita lisäämällä luku: asema ja sen jatko.',
+    noChapter: 'Tutkielmassa ei ole vielä lukuja.',
+    commentedMove: 'Tästä siirrosta on huomautus',
+    noteOnStart: 'Huomautus alkuasemasta',
+    noteOnMove: 'Huomautus tästä siirrosta',
+    notePlaceholder: 'Miksi tämä siirto? Mitä se valmistelee?',
+    noteAria: 'Siirron huomautus',
+    deleteChapter: 'Poista tämä luku',
   },
 
   reset: {
@@ -2014,6 +2147,7 @@ export const fi: Traduction = {
     computer: 'Tietokonetta vastaan',
     computerDesc: 'Porrastetut vastustajat, ensimmäisestä siirrosta suurmestariin.',
     watch: 'Katso peliä',
+    forgotten: 'Unohtunut salasana',
     elo: 'Elo-laskuri',
     tools: 'Työkalut',
     draw: 'Arvonta',

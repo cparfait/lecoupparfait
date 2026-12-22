@@ -350,6 +350,43 @@ export const sl: Traduction = {
     cancel: 'Prekliči',
   },
 
+  lichess: {
+    title: 'Igraj na Lichessu',
+    intro: 'Pravi nasprotniki, ne da bi zapustili to šahovnico.',
+    blurb: 'Pravi nasprotniki ob vsaki uri, z brezplačnim računom Lichess.',
+    detail: '10 do 30 minut · prijateljska ali ratingirana',
+    link: 'Poveži moj račun Lichess',
+    linkHint: 'Lichess je brezplačen in brez oglasov. Za dovoljenje vpraša samo enkrat.',
+    signUp: 'Še nimaš računa? Ustvari ga',
+    linkedAs: 'Povezano: {pseudo}',
+    unlink: 'Prekini povezavo',
+    linkErrors: {
+      refusee: 'Dostop je bil zavrnjen. Račun ni povezan.',
+      echec: 'Povezava ni uspela. Poskusi znova.',
+      expiree: 'Dovoljenje je poteklo. Znova poveži račun.',
+      appli: 'Za povezavo računa posodobi aplikacijo.',
+    },
+    ongoing: 'Tvoje partije v teku',
+    stakes: 'Vrsta partije',
+    ratedHint: 'Šteje v tvoj rating na Lichessu.',
+    noHelp: 'Brez trenerja in namigov: taka so pravila Lichessa.',
+    searchErrors: {
+      reseau: 'Lichess ne odgovarja. Preveri povezavo.',
+      attendre: 'Lichess prosi za premor. Poskusi čez minuto.',
+      refus: 'Lichess je zavrnil iskanje. Morda imaš v teku drugo partijo.',
+      personne: 'Trenutno nikogar. Poskusi znova ali spremeni tempo.',
+    },
+    newSearch: 'Novo iskanje',
+    notFound: 'Te partije tu ni mogoče igrati.',
+    firstMove: 'Na potezi si: igraj kmalu',
+    reconnecting: 'Znova se povezujemo z Lichessom…',
+    moveFailed: 'Poteza ni prispela. Odigraj jo znova.',
+    actionFailed: 'Lichess tega ni sprejel. Poskusi znova.',
+    claimWin: 'Zahtevaj zmago',
+    abort: 'Prekliči partijo',
+    aborted: 'Partija preklicana, brez posledic.',
+  },
+
   friendGame: {
     title: 'Igraj proti nekomu',
     spectating: 'Gledaš to partijo. Lahko pišeš v klepet, ne moreš pa igrati.',
@@ -479,6 +516,11 @@ export const sl: Traduction = {
       'Šahovnica se po vsaki potezi obrne, da jo vsak vidi s svoje strani. Počaka sekundo, da se poteza vidi. Priročno, ko telefon leži med vama.',
   },
 
+  today: {
+    title: 'Danes',
+    pointsAria: 'Današnje točke',
+  },
+
   myGames: {
     yourUsernameOn: 'tvoje ime na {service}',
     vsComputer: 'Proti računalniku',
@@ -529,8 +571,18 @@ export const sl: Traduction = {
 
   leaderboard: {
     unavailable: 'Lestvica ni na voljo',
+    unavailableHint: 'Kmalu bo nazaj. Preostanek strani deluje.',
     empty: 'Na lestvici še ni nikogar',
+    intro: 'Rating Glicko-2, kot na velikih platformah. Za uvrstitev je treba partij: {n}.',
     gamesAndWinRate: 'Partije: {n} · zmage: {taux} %',
+    emptyHint:
+      'Za uvrstitev je treba ratingiranih partij v tem tempu: {n}. Račun morata imeti oba igralca.',
+    conservativeBefore: 'Vrstni red uporablja',
+    conservativeStrong: 'previden rating',
+    conservativeAfter:
+      ' — odštejeta se dva standardna odklona. Po treh zmagah je raven igralca še negotova, zato prvo mesto ne pride takoj. Redno igranje zmanjša negotovost in te dvigne.',
+    provisionalNote:
+      'Vprašaj pomeni začasen rating: še močno se premika. Ustali se po približno desetih partijah, z nasprotniki daleč od tvoje ravni pa po več.',
   },
 
   verify: {
@@ -745,6 +797,8 @@ export const sl: Traduction = {
 
   learn: {
     title: 'Uči se',
+    chaptersCount: 'poglavja: {n}',
+    chapterHeading: 'Poglavje {n}',
     palierTitle: 'Tvoja stopnja',
     ecouteTitle: 'Poslušaj program',
     seanceTitle: 'Vadbena partija',
@@ -1267,7 +1321,24 @@ export const sl: Traduction = {
   },
 
   password: {
+    title: 'Pozabljeno geslo',
+    disabled: 'Obnovitev po e-pošti na tem strežniku ni vklopljena.',
+    intro: 'Vpiši naslov svojega računa: poslali bomo povezavo za novo geslo.',
+    notPossible: 'Tu še ni mogoče',
+    notPossibleHint: 'Ta strežnik trenutno ne pošilja e-pošte, zato ne more poslati povezave.',
+    askTheHost:
+      'Piši tistemu, ki vodi to stran: lahko ti povrne dostop. Tvoje geslo se ni spremenilo.',
+    backToSignIn: 'Nazaj na prijavo',
+    sent: 'Poslano',
+    sentBody: 'Če naslov pripada računu, je povezava na poti. Velja eno uro.',
+    checkSpam: 'Po nekaj minutah še nič? Poglej med neželeno pošto.',
+    emailLabel: 'E-poštni naslov',
+    emailHint: 'Tisti, ki je bil vpisan ob registraciji.',
+    sending: 'Pošiljanje…',
+    sendLink: 'Pošlji povezavo',
+    requestFailed: 'Zahteva ni uspela.',
     serverUnreachable: 'Strežnik ni dosegljiv.',
+    noEmailNote: 'Obnoviti je mogoče le račun s potrjenim naslovom.',
   },
 
   profile: {
@@ -1530,6 +1601,32 @@ export const sl: Traduction = {
     reviewLastGame: 'Preglej zadnjo partijo',
   },
 
+  daily: {
+    pointsOf: '{n} / {total} točk',
+    title: 'Danes',
+    questsDone:
+      'Naloge: {faites} / {total} · {xp} / {max} točk · naslednja pozicija pride opolnoči',
+    oneQuestDone:
+      'Naloge: {faites} / {total} · {xp} / {max} točk · naslednja pozicija pride opolnoči',
+    drawing: 'Žrebamo pozicijo dneva…',
+    unavailable: 'Izziv dneva ni na voljo: morda zbirka nalog še ni uvožena.',
+    hint: 'En skupen izziv na tvoji ravni in tri naloge, do polnoči.',
+    doneToday: 'Izziv dneva opravljen',
+    harder: 'Težje:',
+    otherQuests: 'Druge naloge dneva',
+    pointsAria: 'Današnje točke',
+    collapse: 'Strni izziv dneva',
+    done: 'Izziv opravljen',
+    findTheMove: 'Najdi zmagovalno potezo',
+    tierLevel: '{tranche} · stopnja {cote}',
+    levelOnly: 'Stopnja {cote}',
+    comeBackTomorrow: ' · vrni se jutri',
+    onePosition: ' · ena sama pozicija',
+    needsAccount: 'Izziv dneva zahteva račun, brezplačen in brez oglasov.',
+    needsAccountHint:
+      'Za vse je enak in šteje v tvoj niz: brez računa ga ni mogoče nikomur pripisati. Igranje, učenje in analiza ostajajo odprti.',
+  },
+
   auth: {
     signIn: 'Prijava',
     signUp: 'Ustvari račun',
@@ -1753,10 +1850,43 @@ export const sl: Traduction = {
   },
 
   studies: {
+    noChapterShort: 'Ni poglavij',
+    defaultChapterTitle: 'Poglavje {n}',
+    title: 'Moje študije',
+    hint: 'Shrani pozicije z opombami: svoje otvoritve, partijo za razumevanje, temo končnice.',
+    needsAccount: 'Študije zahtevajo račun',
+    needsAccountHint: 'Študija je tvoja in mora biti tu tudi naslednjič: vedeti moramo, čigava je.',
     createFailed: 'Ni bilo mogoče ustvariti.',
+    newTitlePlaceholder: 'Naslov študije: »Moja obramba proti 1.e4«',
+    newTitleAria: 'Naslov nove študije',
     create: 'Ustvari',
+    empty: 'Študij še ni. Začni z najkoristnejšo: z otvoritvijo, ki jo igraš, a je še ne razumeš.',
+    chapters: 'poglavja: {n}',
+    oneChapter: 'poglavja: {n}',
+    updatedOn: ' · posodobljeno: ',
+    shareable: 'Deljeno s povezavo',
+    private: 'Zasebna',
+    shareableShort: 'Deljena',
+    linkCopied: 'Povezava kopirana.',
+    linkCopiedHint: 'Kdor odpre povezavo, zdaj vidi študijo.',
+    copyRefused: 'Kopiranje zavrnjeno.',
+    copyRefusedHint: 'Naslov označi ročno.',
+    notFound: 'Študije ni mogoče najti',
+    notFoundHint: 'Ne obstaja ali pa je avtor ni delil.',
+    noMoveYet: 'Potez še ni.',
+    noNoteOnMove: 'Pri tej potezi ni opombe.',
     copiedShort: 'Povezava kopirana',
     share: 'Deli',
+    playMoves: 'Igraj na šahovnici: poteze se dodajo v poglavje.',
+    browseMoves: 'Prelistaj poteze poglavja.',
+    addChapter: 'Za začetek dodaj poglavje: pozicija in tisto, kar sledi.',
+    noChapter: 'Ta študija še nima poglavij.',
+    commentedMove: 'Pri tej potezi je opomba',
+    noteOnStart: 'Opomba k začetni poziciji',
+    noteOnMove: 'Opomba k tej potezi',
+    notePlaceholder: 'Zakaj ta poteza? Kaj pripravlja?',
+    noteAria: 'Opomba k potezi',
+    deleteChapter: 'Izbriši to poglavje',
   },
 
   reset: {
@@ -1998,6 +2128,7 @@ export const sl: Traduction = {
     computer: 'Proti računalniku',
     computerDesc: 'Umerjeni nasprotniki, od prve poteze do velemojstra.',
     watch: 'Glej partijo',
+    forgotten: 'Pozabljeno geslo',
     elo: 'Računalo Elo',
     tools: 'Orodja',
     draw: 'Žreb',
