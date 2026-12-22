@@ -1,7 +1,8 @@
 /** Les vibrations des coups et les langues proposées. */
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { languesProposees } from '../src/lib/i18n/langues.ts'
+import { CODES_LANGUES, languesProposees } from '../src/lib/i18n/langues.ts'
+import { CHARGEURS } from '../src/lib/i18n/langues/chargeurs.ts'
 import { contexteDuSan } from '../src/lib/sound.ts'
 import { motifDuCoup } from '../src/lib/vibration.ts'
 
@@ -17,9 +18,9 @@ test('une prise qui donne échec se sent comme un échec', () => {
   assert.deepEqual(motifDuCoup(contexteDuSan('Bxf7+')), motifDuCoup(contexteDuSan('Bb5+')))
 })
 
-test('une langue sans traduction ne se propose pas, sauf à qui l’a déjà choisie', () => {
-  const codes = (courante?: string) => languesProposees(courante).map((langue) => langue.code)
-  assert.ok(codes().includes('fr') && codes().includes('en') && codes().includes('ar'))
-  assert.ok(!codes().includes('ko'))
-  assert.ok(codes('ko').includes('ko'))
+test('chaque langue proposée est traduite, et aucune du registre ne manque', () => {
+  const proposees = languesProposees().map((langue) => langue.code)
+  // Le français et l'anglais vivent hors de `langues/` : ils n'ont pas de chargeur.
+  for (const code of proposees) assert.ok(code === 'fr' || code === 'en' || code in CHARGEURS)
+  assert.deepEqual(proposees, CODES_LANGUES)
 })

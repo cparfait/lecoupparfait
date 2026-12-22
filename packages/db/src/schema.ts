@@ -1172,12 +1172,16 @@ export const activeGames = pgTable('active_games', {
  * la suppression par `DELETE ... RETURNING` fait office de jeton — une seconde
  * arrivée ne trouve plus rien à consommer.
  *
- * Ce n'est pas une preuve que la partie a eu lieu : elle se joue chez le
- * joueur, et rien de ce qu'il envoie n'est vérifiable au sens fort. C'est une
- * contrainte de cohérence — niveau, cadence, camp et heure de départ sont
- * arrêtés avant que le résultat ne soit connu.
+ * Depuis que l'ordinateur joue ses coups classés depuis le serveur, la ligne
+ * porte aussi la partie elle-même (`moves`). Les coups d'en face ne viennent
+ * donc plus du navigateur : on ne peut ni les écrire, ni les reprendre.
  */
 export const ratedIntents = pgTable('rated_intents', {
+  /**
+   * Cette partie-là, et non « la partie du joueur » : la ligne est remplacée à
+   * chaque annonce, et un vieil onglet ne doit pas jouer dans la nouvelle.
+   */
+  id: uuid('id').notNull().defaultRandom(),
   userId: uuid('user_id')
     .primaryKey()
     .references(() => users.id, { onDelete: 'cascade' }),
@@ -1188,6 +1192,15 @@ export const ratedIntents = pgTable('rated_intents', {
   increment: integer('increment').notNull().default(0),
   /** Camp annoncé du joueur, `w` ou `b`. */
   playerColor: varchar('player_color', { length: 1 }).notNull(),
+  /** Maia plutôt que Stockfish bridé : c'est le serveur qui la fait jouer. */
+  human: boolean('human').notNull().default(false),
+  /**
+   * Les coups joués, en notation algébrique, séparés par des espaces.
+   *
+   * C'est **la** partie : l'ordinateur y répond depuis le serveur, coup par
+   * coup, et la fin de partie se compare à cette liste.
+   */
+  moves: text('moves').notNull().default(''),
   /** L'heure du serveur, seule date de début qui ne se déclare pas. */
   openedAt: timestamp('opened_at', { withTimezone: true }).notNull().defaultNow(),
 })

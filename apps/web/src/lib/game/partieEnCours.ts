@@ -84,23 +84,27 @@ export function enregistrerPartieEnCours(moves: string[], state: EtatPartieEnCou
  * que l'annonce a échoué, et doit le dire : jouer vingt minutes une partie
  * qu'on croit classée pour découvrir à la fin qu'elle ne l'est pas est pire que
  * de l'apprendre au premier coup, où il est encore temps de recommencer.
+ *
+ * Rend l'identifiant de la partie, avec lequel l'écran demande les coups de
+ * l'ordinateur (`demanderCoupClasse`) ; `null` si l'annonce a échoué.
  */
 export async function annoncerPartieClassee(annonce: {
   botLevel: number
   playerColor: Color
   initialTime: number
   increment: number
-}): Promise<boolean> {
+  human: boolean
+}): Promise<string | null> {
   try {
     const reponse = await fetch('/api/parties/classee', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(annonce),
     })
-    const donnees = (await reponse.json()) as { ok?: boolean }
-    return donnees.ok === true
+    const donnees = (await reponse.json()) as { ok?: boolean; partie?: string }
+    return donnees.ok === true ? (donnees.partie ?? null) : null
   } catch {
-    return false
+    return null
   }
 }
 
@@ -150,6 +154,8 @@ export interface PartieTerminee {
   eco?: string | null
   opening?: string | null
   startedAt?: string
+  /** L'identifiant rendu par l'annonce d'une partie classée. */
+  partie?: string
   /** Partie annoncée classée avant de commencer — voir l'écran de réglages. */
   classee?: boolean
   /** Une aide du moteur a servi : la victoire ne coche pas le niveau. */

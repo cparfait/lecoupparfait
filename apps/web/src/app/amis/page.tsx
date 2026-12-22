@@ -30,7 +30,7 @@ import {
   X,
 } from 'lucide-react'
 import clsx from 'clsx'
-import { SPEED_LABELS, TIME_CONTROLS } from '@coupparfait/core'
+import { TIME_CONTROLS } from '@coupparfait/core'
 import {
   Button,
   ButtonLink,
@@ -42,8 +42,8 @@ import {
 } from '@/components/ui/index.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
-import { usePreferences } from '@/lib/store/preferences.ts'
+import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 interface Friend {
   id: string
@@ -115,8 +115,6 @@ export default function FriendsPage() {
 
 function FriendsBook() {
   const t = useT()
-  /* Les noms de catégorie de cadence viennent du cœur : voir `localeDuContenu`. */
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
   const router = useRouter()
   const params = useSearchParams()
 
@@ -475,7 +473,7 @@ function FriendsBook() {
             >
               {TIME_CONTROLS.map((control) => (
                 <option key={control.id} value={control.id}>
-                  {control.label} · {SPEED_LABELS[control.category]?.[contenu] ?? ''}
+                  {deGaucheADroite(control.label)} · {t(`common.${control.category}`)}
                 </option>
               ))}
             </select>
