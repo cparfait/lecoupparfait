@@ -3,9 +3,10 @@
  *
  * L'option qui déclare les exports d'un module simulé a changé de nom :
  * `namedExports` jusqu'à Node 22, `exports` ensuite — l'ancienne marche
- * encore mais avertit à chaque fichier. La CI tourne sous Node 22, les postes
- * sous Node 24 : on sonde donc une fois laquelle la version courante comprend,
- * plutôt que de deviner d'après le numéro de version.
+ * encore mais avertit à chaque fichier. Le dépôt demande Node 24, mais rien
+ * n'empêche de lancer les tests sous une version plus ancienne : on sonde donc
+ * une fois laquelle la version courante comprend, plutôt que de deviner d'après
+ * son numéro.
  */
 
 import { mock } from 'node:test'

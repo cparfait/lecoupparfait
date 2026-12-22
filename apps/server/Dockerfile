@@ -119,7 +119,7 @@ RUN meson setup build --buildtype=release -Ddnnl=false -Dgtest=false     && ninj
 RUN mkdir -p /opt/maia     && for elo in ${MAIA_RATINGS}; do          curl -fsSL -o "/opt/maia/maia-${elo}.pb.gz"            "https://github.com/CSSLab/maia-chess/raw/master/maia_weights/maia-${elo}.pb.gz";        done     && ls -lh /opt/maia
 
 # ── Étape 2 : dépendances Node ───────────────────────────────────────────────
-FROM node:22-bookworm-slim AS deps
+FROM node:24-bookworm-slim AS deps
 
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -139,7 +139,7 @@ RUN npm ci --omit=dev --ignore-scripts \
     && ls node_modules/stockfish/bin/stockfish-*-lite-single.wasm
 
 # ── Étape 3 : image finale ───────────────────────────────────────────────────
-FROM node:22-bookworm-slim AS runner
+FROM node:24-bookworm-slim AS runner
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates \
