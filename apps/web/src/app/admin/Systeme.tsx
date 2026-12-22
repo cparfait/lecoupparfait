@@ -10,10 +10,10 @@
  */
 
 import { useCallback, useEffect, useState } from 'react'
-import { Database, Eraser, Gauge, Mail, RefreshCw } from 'lucide-react'
+import { Archive, Database, Eraser, Gauge, Mail, RefreshCw } from 'lucide-react'
 import { Button, Card, Chip, SectionTitle, Skeleton } from '@/components/ui/index.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
-import { useT } from '@/lib/i18n/index.tsx'
+import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
 import { Mesure, nombre } from './graphiques.tsx'
 
@@ -34,6 +34,7 @@ interface Sante {
     octetsTables: number | null
   }
   moteur: { joignable: boolean; detail: unknown }
+  sauvegarde: { recente: boolean; date: string | null; octets: number | null }
   courriel: { configure: boolean; expediteur: string | null }
   administration: { parEnvironnement: boolean; pseudosPrivilegies: string[] }
 }
@@ -69,6 +70,7 @@ const PURGES = [
 
 export function Systeme() {
   const t = useT()
+  const bcp47 = langue(useI18n().locale).bcp47
   const [sante, setSante] = useState<Sante | null>(null)
   const [occupe, setOccupe] = useState<string | null>(null)
 
@@ -153,6 +155,14 @@ export function Systeme() {
             titre={t('admin.database')}
             ok={sante.base.joignable}
             detail={detailBase(sante, t)}
+          />
+          <Etat
+            icone={<Archive size={15} />}
+            titre={t('admin.backup')}
+            ok={sante.sauvegarde.recente}
+            // Une vieille sauvegarde n'est pas « absente » : elle est en retard.
+            defaut={sante.sauvegarde.date ? 'admin.late' : 'admin.missing'}
+            detail={detailSauvegarde(sante, t, bcp47)}
           />
           <Etat
             icone={<Gauge size={15} />}
@@ -250,16 +260,29 @@ function detailBase(sante: Sante, t: ReturnType<typeof useT>): string {
   })
 }
 
+/** Quand, et combien : une taille qui s'effondre se voit aussi vite qu'une date. */
+function detailSauvegarde(sante: Sante, t: ReturnType<typeof useT>, bcp47: string): string {
+  const { recente, date, octets } = sante.sauvegarde
+  if (date == null || octets == null) return t('admin.backupNone')
+  return t(recente ? 'admin.backupLast' : 'admin.backupLate', {
+    date: new Date(date).toLocaleString(bcp47, { dateStyle: 'medium', timeStyle: 'short' }),
+    taille: t('admin.megabytes', { n: (octets / 1024 ** 2).toFixed(1) }),
+  })
+}
+
 function Etat({
   icone,
   titre,
   ok,
   detail,
+  defaut = 'admin.missing',
 }: {
   icone: React.ReactNode
   titre: string
   ok: boolean
   detail: string
+  /** Ce que dit la pastille quand `ok` est faux. */
+  defaut?: TranslationKey
 }) {
   const t = useT()
   return (
@@ -280,7 +303,7 @@ function Etat({
         <span className="block text-[14px] font-medium">{titre}</span>
         <span className="block truncate text-[12px] text-faint">{detail}</span>
       </span>
-      <Chip tone={ok ? 'success' : 'danger'}>{t(ok ? 'admin.ok' : 'admin.missing')}</Chip>
+      <Chip tone={ok ? 'success' : 'danger'}>{t(ok ? 'admin.ok' : defaut)}</Chip>
     </div>
   )
 }

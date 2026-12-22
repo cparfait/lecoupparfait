@@ -28,6 +28,7 @@ import {
 } from '@coupparfait/db'
 import { PRESENCE_MS } from '@coupparfait/db/auth'
 import { getAdmin } from '@/lib/server/admin.ts'
+import { lireSauvegarde } from '@/lib/server/sauvegarde.ts'
 import { tDeLaRequete } from '@/lib/i18n/serveur.ts'
 
 export const runtime = 'nodejs'
@@ -48,7 +49,7 @@ export async function GET(request: Request) {
   const ilYaUnJour = new Date(maintenant.getTime() - 24 * 3600 * 1000)
   const ilYaUneSemaine = new Date(maintenant.getTime() - 7 * 24 * 3600 * 1000)
 
-  const [compteurs, poids, moteur] = await Promise.all([
+  const [compteurs, poids, moteur, sauvegarde] = await Promise.all([
     Promise.all([
       base.select({ n: count() }).from(users),
       base.select({ n: count() }).from(games),
@@ -89,6 +90,8 @@ export async function GET(request: Request) {
     })
       .then((reponse) => (reponse.ok ? reponse.json() : null))
       .catch(() => null),
+
+    lireSauvegarde(),
   ])
 
   const nombre = (index: number): number | null =>
@@ -118,6 +121,7 @@ export async function GET(request: Request) {
       // dernier informé d'un changement de format.
       detail: moteur,
     },
+    sauvegarde,
     courriel: {
       configure: Boolean(process.env.SMTP_URL),
       expediteur: process.env.MAIL_FROM ?? null,

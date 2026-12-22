@@ -305,6 +305,8 @@ leur par la façade — elles en ont besoin pour les tables de finales de Liches
 l'import chess.com et Lichess, et l'assistant s'il est configuré.
 
 **Une sauvegarde par jour**, quinze jours de conservation, dans `./backups`.
+Chacune est relue en entier avant de compter, et `/admin` affiche la date de la
+dernière, en rouge passé 26 heures.
 Attention : ces fichiers vivent sur la machine qu'ils sauvegardent. Tant qu'ils
 n'ont pas été recopiés ailleurs, ils protègent d'une fausse manœuvre, pas d'une
 perte du serveur.

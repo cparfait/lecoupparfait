@@ -7579,6 +7579,7 @@ export const fr = {
 
   admin: {
     gigabytes: '{n} Go',
+    megabytes: '{n} Mo',
     hourOfDay: '{n} h',
     title: 'Administration',
     blurb:
@@ -7782,6 +7783,10 @@ export const fr = {
     puzzlesInStock: '{n} puzzles en réserve',
     services: 'Services',
     database: 'Base de données',
+    backup: 'Sauvegarde',
+    backupLast: 'relue le {date}, {taille}',
+    backupLate: 'dernière : {date}, {taille}',
+    backupNone: 'aucune sauvegarde constatée',
     analysisEngine: 'Moteur d’analyse',
     engineAnswers: 'répond au diagnostic',
     engineDown: 'injoignable — les analyses repassent par le navigateur',
@@ -7802,6 +7807,7 @@ export const fr = {
     sizeWithTables: '{taille} au total, dont {tables} de tables ({part} %)',
     ok: 'ok',
     missing: 'absent',
+    late: 'en retard',
     toolsTracked: 'Outils suivis',
     toolsTrackedNote: 'moteurs, données, ressources, bibliothèques',
     libraries: 'Bibliothèques',
