@@ -269,6 +269,12 @@ trap '[[ $? -ne 0 && ${BASCULE_ENGAGEE:-0} -eq 1 ]] && printf "\n\033[1;31m  La 
 
 docker compose up -d --no-build --wait --wait-timeout 180 "${SERVICES[@]}"
 
+# La sauvegarde, à chaque fois et même avec `--web-seul`. Elle n'était dans
+# aucune liste : un correctif de son service arrivait dans le dépôt sans jamais
+# atteindre le conteneur. Compose ne le recrée que si sa définition a changé,
+# et `--no-deps` garantit qu'on ne touche pas à la base au passage.
+docker compose up -d --no-deps backup
+
 # ── 5. Vérifications ─────────────────────────────────────────────────────────
 
 titre "5/5  Vérifications"

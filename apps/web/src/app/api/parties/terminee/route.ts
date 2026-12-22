@@ -22,11 +22,12 @@
  * reste une approximation, et l'incertitude doit se voir dans le calcul plutôt
  * que d'être passée sous silence.
  *
- * On fait confiance au client pour les coups, et il n'y a pas de moyen de faire
- * autrement — la partie s'est jouée chez lui. Mais on ne le croit plus sur le
- * *résultat* : un `fetch` fabriqué à la main annonçait une victoire contre le
- * niveau 25 sans avoir joué la moindre partie, et le classement l'enregistrait.
- * Voir `coherent()` plus bas.
+ * La partie s'est jouée chez le client, et ses coups ne se prouvent pas. Ceux
+ * de l'ordinateur se jugent tout de même : le serveur vérifie qu'ils sont
+ * plausibles pour le niveau annoncé (`adversaireVerifie`). Et l'on ne croit
+ * pas le client sur le *résultat* : un `fetch` fabriqué à la main annonçait
+ * une victoire contre le niveau 25 sans avoir joué la moindre partie, et le
+ * classement l'enregistrait. Voir `resultatImpose()` plus bas.
  */
 
 import { NextResponse } from 'next/server'
@@ -44,6 +45,7 @@ import { creerLimiteur } from '@/lib/server/limiteur.ts'
 // Importées, et non écrites ici : `scripts/check-partie-terminee.mjs` teste
 // ces deux fonctions-là, et une copie locale pourrait s'en écarter en silence.
 import { memePosition, resultatVerifiable } from '@/lib/server/regle-partie-terminee.ts'
+import { adversaireVerifie } from '@/lib/server/verification-adversaire.ts'
 import { getCurrentUser } from '@/lib/server/session.ts'
 
 export const runtime = 'nodejs'
@@ -294,7 +296,7 @@ export async function POST(request: Request) {
     annonce !== null &&
     Date.now() - annonce.openedAt.getTime() >= moves.length * MS_MIN_PAR_DEMI_COUP
 
-  const classee =
+  const recevable =
     body.classee === true &&
     body.mode === 'computer' &&
     niveau !== null &&
@@ -307,6 +309,28 @@ export async function POST(request: Request) {
     // Compté en dernier : le limiteur consomme un jeton dès qu'on l'interroge,
     // et une partie recalée pour une autre raison n'a pas à en brûler un.
     !partiesClassees.depasse(user.userId)
+
+  /*
+    Les coups de l'ordinateur sont-ils ceux de l'adversaire annoncé ?
+
+    Tout ce qui précède laissait passer une partie écrite à la main où le bot
+    joue les pires coups : légale, matée, annoncée. Le moteur du serveur les
+    relit donc — en dernier, parce que c'est la seule vérification qui coûte.
+
+    Une défaite n'est pas relue : personne ne fabrique une partie pour perdre.
+    Et une relecture impossible (moteur absent ou débordé) vaut accord : le
+    joueur n'a pas à payer notre panne. Voir `verification-adversaire.ts`.
+  */
+  const perdue = result !== '1/2-1/2' && (result === '1-0') !== (camp === 'w')
+  const adversaireReconnu =
+    !recevable ||
+    perdue ||
+    (await adversaireVerifie(request, {
+      moves,
+      botColor: camp === 'w' ? 'b' : 'w',
+      level: niveauRetenu!,
+    }))
+  const classee = recevable && adversaireReconnu
 
   /*
     Pourquoi une partie annoncée classée ne l'est pas.
@@ -339,7 +363,9 @@ export async function POST(request: Request) {
                   ? 'trop-rapide'
                   : moves.length < MIN_COUPS_CLASSEE
                     ? 'trop-courte'
-                    : 'trop-frequente'
+                    : !recevable
+                      ? 'trop-frequente'
+                      : 'adversaire-invraisemblable'
 
   try {
     const rangee = await getDb()

@@ -567,23 +567,27 @@ export default function LessonPage() {
   }
 
   return (
-    <div className="etude mx-auto w-full max-w-[1200px] px-3 py-4 sm:px-5 lg:py-8">
+    <div className="etude mx-auto [--reserve-portrait:23rem] w-full max-w-[1200px] px-3 py-4 sm:px-5 lg:py-8">
       <div className="etude-tete">
         {/* ── En-tête ────────────────────────────────────────────────── */}
-        <div className="mb-4 flex flex-wrap items-center gap-2">
+        {/* Une seule ligne sur téléphone : le titre se coupe plutôt que de
+            renvoyer le compteur d'étapes sur une deuxième rangée, prise au
+            plateau et à la consigne. */}
+        <div className="mb-3 flex items-center gap-2 sm:mb-4 sm:flex-wrap">
           <Link
             href="/apprendre"
-            className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
+            className="cible-doigt inline-flex shrink-0 items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
           >
             <ArrowLeft size={15} aria-hidden />
-            {t('bits.syllabus')}
+            {/* Sur téléphone, la flèche seule : la place va au titre de la leçon. */}
+            <span className="max-sm:sr-only">{t('bits.syllabus')}</span>
           </Link>
-          <span className="text-faint" aria-hidden>
+          <span className="text-faint max-sm:hidden" aria-hidden>
             /
           </span>
-          <span className="inline-flex items-center gap-1.5 text-sm font-medium">
+          <span className="inline-flex min-w-0 items-center gap-1.5 text-sm font-medium">
             <lesson.icon size={15} className="shrink-0 text-[var(--rub-apprendre)]" aria-hidden />
-            {t(lesson.title)}
+            <span className="truncate">{t(lesson.title)}</span>
           </span>
           {/* Le haut-parleur n'est plus ici — il est dans le panneau du coach,
               c'est-à-dire à côté du texte qu'il fait lire. Sur téléphone,
@@ -599,13 +603,13 @@ export default function LessonPage() {
                 stopSpeaking()
                 setScreen('brief')
               }}
-              className="text-sm text-muted underline-offset-2 transition-colors hover:text-ink hover:underline"
+              className="shrink-0 text-sm text-muted underline-offset-2 transition-colors hover:text-ink hover:underline"
             >
               {t('lesson.trapBackToBrief')}
             </button>
           )}
           {revision && <Chip className="text-accent">{t('lesson.revisionBadge')}</Chip>}
-          <Chip className="ml-auto">
+          <Chip className="ml-auto shrink-0">
             {t('lesson.stepOf', { n: stepIndex + 1, total: lesson.steps.length })}
           </Chip>
           {/* La bascule de vue, en tête plutôt que sous le plateau, qui
@@ -613,7 +617,7 @@ export default function LessonPage() {
           <div ref={setEmplacementBascule} className="hidden sm:block" />
         </div>
 
-        <div className="mb-4 h-1 overflow-hidden rounded-full bg-surface-strong">
+        <div className="mb-3 h-1 overflow-hidden rounded-full bg-surface-strong">
           <div
             className="h-full rounded-full bg-accent transition-[width] duration-400"
             style={{ width: `${((stepIndex + 1) / lesson.steps.length) * 100}%` }}
@@ -682,7 +686,7 @@ export default function LessonPage() {
 
         {/* ── Panneau du coach ─────────────────────────────────────── */}
         <div className="etude-aside flex flex-col gap-3">
-          <Card glow className="p-5">
+          <Card glow className="p-4 sm:p-5">
             <div className="mb-3 flex items-center gap-2">
               <span
                 className="grid h-8 w-8 place-items-center rounded-full"
@@ -736,9 +740,11 @@ export default function LessonPage() {
           {/* Collées en bas sur téléphone, comme dans les puzzles et la
               relecture guidée : « Continuer » est le geste qu'on répète à
               chaque étape, et il se trouvait sous la ligne de flottaison dès
-              que la consigne dépassait trois lignes. `bottom-16` dégage la
-              barre de navigation basse. */}
-          <div className="sticky bottom-16 z-10 -mx-1 flex gap-2 rounded-[var(--radius)] bg-bg/85 px-1 py-2 backdrop-blur-sm lg:static lg:mx-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+              que la consigne dépassait trois lignes. Au ras du bas, sans la
+              réserve de `bottom-16` : la barre de navigation est masquée
+              pendant une leçon, et cette réserve posait les boutons sur la
+              consigne. */}
+          <div className="sticky bottom-[env(safe-area-inset-bottom)] z-10 -mx-1 flex gap-2 rounded-[var(--radius)] bg-bg/85 px-1 py-2 backdrop-blur-sm lg:static lg:mx-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
             <Button
               variant="ghost"
               onClick={goPrevious}

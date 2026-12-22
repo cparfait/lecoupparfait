@@ -227,7 +227,9 @@ export function AccueilConnecte({ pseudo }: { pseudo: string }) {
 
   return (
     <div className="entree mx-auto w-full max-w-[1200px] px-4 py-4 sm:px-6 lg:py-9">
-      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-7">
+      {/* `grid-cols-1` borne la colonne à l'écran : sans lui, elle prenait la
+          largeur de sa ligne la plus longue et mangeait la marge de droite. */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-7">
         {/* ── Le chemin ─────────────────────────────────────────────── */}
         <div className="flex min-w-0 flex-col gap-3.5 lg:gap-5">
           <header className="flex flex-col gap-1.5 lg:flex-row lg:items-end lg:justify-between lg:gap-6">

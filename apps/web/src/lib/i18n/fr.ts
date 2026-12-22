@@ -341,6 +341,8 @@ export const fr = {
     unratedTooFast: 'elle s’est déroulée trop vite pour avoir été jouée.',
     unratedTooShort: 'elle fait moins de dix demi-coups.',
     unratedTooSoon: 'une seule partie classée par minute.',
+    unratedOpponentMoves:
+      'les coups de l’ordinateur ne ressemblent pas à ceux de ce niveau. La partie reste dans ton historique.',
     unratedUnavailable:
       'le classement était indisponible. La partie est archivée, elle ne compte pas.',
     unratedUnknown: 'le serveur ne l’a pas comptée.',
@@ -7579,6 +7581,7 @@ export const fr = {
 
   admin: {
     gigabytes: '{n} Go',
+    megabytes: '{n} Mo',
     hourOfDay: '{n} h',
     title: 'Administration',
     blurb:
@@ -7782,6 +7785,10 @@ export const fr = {
     puzzlesInStock: '{n} puzzles en réserve',
     services: 'Services',
     database: 'Base de données',
+    backup: 'Sauvegarde',
+    backupLast: 'relue le {date}, {taille}',
+    backupLate: 'dernière : {date}, {taille}',
+    backupNone: 'aucune sauvegarde constatée',
     analysisEngine: 'Moteur d’analyse',
     engineAnswers: 'répond au diagnostic',
     engineDown: 'injoignable — les analyses repassent par le navigateur',
@@ -7802,6 +7809,7 @@ export const fr = {
     sizeWithTables: '{taille} au total, dont {tables} de tables ({part} %)',
     ok: 'ok',
     missing: 'absent',
+    late: 'en retard',
     toolsTracked: 'Outils suivis',
     toolsTrackedNote: 'moteurs, données, ressources, bibliothèques',
     libraries: 'Bibliothèques',

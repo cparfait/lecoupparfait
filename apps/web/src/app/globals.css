@@ -1777,7 +1777,11 @@ button.glass:hover {
 }
 @media (max-width: 1023px) and (orientation: portrait) {
   .colonne-plateau {
-    --reserve-plateau: max(var(--reserve-demandee, 17rem), 20rem);
+    /* `--reserve-portrait` : une page qui montre davantage que des pendules
+       autour du plateau — la consigne d'une leçon, les actions d'un puzzle —
+       annonce ici ce qu'il lui faut. Sans elle, sur un écran de 640 px, le
+       plateau prenait toute la largeur et la consigne passait dessous. */
+    --reserve-plateau: max(var(--reserve-demandee, 17rem), var(--reserve-portrait, 20rem));
   }
 }
 

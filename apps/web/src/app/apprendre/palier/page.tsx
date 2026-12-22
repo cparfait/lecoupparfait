@@ -521,7 +521,7 @@ function CarteLevier({
         <span className="mt-1 block text-[14px] leading-relaxed text-muted">{pourquoi}</span>
         <span className="mt-2 flex items-center gap-1.5 text-[12px] font-medium text-accent">
           <Icone size={12} aria-hidden />
-          {libelleDeLaCible(cible, lecon?.title ?? null, t)}
+          {libelleDeLaCible(cible, lecon ? t(lecon.title) : null, t)}
         </span>
       </span>
 

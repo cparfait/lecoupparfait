@@ -25,6 +25,11 @@ toutes les parties en direct, les salons vivant en mémoire. La grande majorité
 des livraisons ne touchent qu'à l'interface et n'ont aucune raison
 d'interrompre qui que ce soit.
 
+**Le service de sauvegarde suit à chaque fois**, `--web-seul` compris : Compose
+ne le recrée que si sa définition a changé, et ni la base ni les parties n'en
+souffrent. Une sauvegarde part alors aussitôt ; quand elle a été relue, la ligne
+« Sauvegarde » de `/admin`, onglet système, passe au vert avec sa date.
+
 ---
 
 ## Où passe la coupure

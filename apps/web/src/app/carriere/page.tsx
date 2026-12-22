@@ -550,7 +550,7 @@ function CarteCourante({
         </div>
 
         <ul className="mt-4 space-y-1.5">
-          {etapes.map((etape) => (
+          {etapes.map((etape, rang) => (
             <li
               key={etape.cle}
               className={clsx(
@@ -567,7 +567,9 @@ function CarteCourante({
                 )}
                 aria-hidden
               >
-                {etape.termine ? '✓' : etape.fait}
+                {/* Le rang de l'étape, comme sur l'accueil. L'avancement est déjà
+                    écrit à droite : ici, il donnait trois « 0 » de suite. */}
+                {etape.termine ? '✓' : rang + 1}
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[14px] font-medium">
