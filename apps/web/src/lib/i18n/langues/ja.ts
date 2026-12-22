@@ -583,13 +583,72 @@ export const ja: Traduction = {
 
   appli: {
     title: 'Androidアプリ',
+    intro:
+      'スマホで Le Coup Parfait を。ホーム画面のアイコンから全画面で開き、ブラウザは要りません。',
     download: 'アプリをダウンロード',
+    fileLine: 'バージョン {version} · Android 用 APK ファイル',
+    installTitle: 'インストール方法',
+    step1:
+      'Android のスマホで「アプリをダウンロード」をタップします。この種のファイルは有害な可能性があるとブラウザが警告したら、ダウンロードを承認してください。',
+    step2:
+      'ダウンロードの通知、または「ファイル」アプリの「ダウンロード」から le-coup-parfait.apk を開きます。',
+    step3:
+      '初回は、Play ストア以外のアプリを Android がブロックします。「設定」をタップし、この提供元を許可してから戻ってください。',
+    step4: '「インストール」をタップします。ナイトがホーム画面に現れます。',
+    fromComputer: 'パソコンですか？スマホでこのページを開いてください。',
+    iphone:
+      'iPhone と iPad にはファイルがありません。Safari の共有ボタンから「ホーム画面に追加」を選んでください。',
+    updatesTitle: 'アップデート',
+    updatesContent:
+      '内容は自動で新しくなります。アプリは現在のサイトをそのまま表示し、新機能も同時に届きます。',
+    updatesShell:
+      'アプリ本体の変更はまれです。新しい版が出ると案内があり、上書きで入ります。アカウント、対局、設定はそのままです。',
+    notificationsTitle: '通知',
+    notificationsInApp:
+      'ほかのアプリと同じように知らせます。対局の招待、友達申請、通信戦の手、今日のチャレンジ。設定の「通知」タブで有効にしてください。',
+    yourApp: 'あなたのアプリ',
+    installedVersion: 'バージョン {version}',
     upToDate: '最新です',
+    newVersion: 'バージョン {version} の準備ができました。',
     update: '更新',
+    auto: '自動アップデート',
+    updatesByPlay: 'アップデートは、ほかのアプリと同じく Play ストアから届きます。',
+    autoHint:
+      '新しい版が出ると、アプリが自分でダウンロードしてインストール画面を開きます。Android は必ず確認を求めます。',
+    stepAuthorize:
+      '「Le Coup Parfait」によるアプリのインストールを許可して、ここへ戻ってください。アップデートは自動で続きます。',
+    stepDownload: 'アップデートをダウンロード中…',
+    stepDownloadPercent: 'アップデートをダウンロード中… {pourcentage}%',
+    stepInstaller: 'Android の画面でアップデートを承認してください。',
+    stepError:
+      'アップデートをダウンロードできませんでした。接続を確認して、もう一度お試しください。',
+    signInTitle: 'このスマホで通知を受け取る',
+    signInBlurb:
+      'アプリでログインすると、招待、通信戦の手、今日のチャレンジのお知らせを受け取れます。',
+    bannerTitle: 'アプリの新しい版',
+    bannerBlurb: 'バージョン {version} は上書きで入ります。アカウントと対局はそのままです。',
+  },
+
+  suppressionCompte: {
+    title: 'アカウントを削除',
+    intro: '元に戻すことはできません。',
+    erased:
+      '消えるもの：メールアドレス、パスワード、進み具合、解析とスタディ、友達、挑戦、通知、レーティングとその履歴。',
+    kept: '残るもの：対局は匿名（joueur-…）で残ります。相手のものでもあるからです。あなたのアカウントを示すものは何も残りません。',
+    password: 'パスワード',
+    confirmName: '確認のためユーザー名 {pseudo} を入力',
+    button: 'アカウントを完全に削除',
+    done: 'アカウントを削除しました。さようなら！',
+    signedOut: '先にログインしてください。削除にはパスワードの確認が必要です。',
+    admin:
+      '管理者アカウントはここでは削除できません。名前に権限があり、次に使う人へ渡ってしまうためです。',
+    forgot: 'パスワードを忘れましたか？先に再設定して、ここへ戻ってください。',
+    link: 'アカウントを削除',
   },
 
   confidentialite: {
     notificationsTitle: '通知',
+    deleteTitle: 'アカウントを削除',
   },
 
   install: {
@@ -1003,8 +1062,33 @@ export const ja: Traduction = {
 
   elo: {
     title: 'レーティング計算機',
+    intro:
+      'レーティング、K 係数、対局から、大会での増減を一局ごとに計算し、パフォーマンスも出します。計算式は FIDE のものです。',
+    yourRating: 'あなたのレーティング',
+    ratingRange: '1000 から 3500 まで。',
+    coefficient: 'K 係数',
+    k40: 'レート戦が 30 局未満、または 18 歳未満で 2300 未満',
+    k20: '一般の場合、2400 未満',
+    k10: '一度 2400 に達したら、その後下がっても',
+    win: '勝ち',
     drawResult: '引き分け',
+    loss: '負け',
+    gamesHint: '相手のレーティング、次に結果',
     yourGames: 'あなたの対局',
+    opponentRating: '相手 {n} のレーティング',
+    gameResult: '第 {n} 局の結果',
+    removeGame: '第 {n} 局を外す',
+    addGame: '対局を追加',
+    summary: 'まとめ',
+    change: '増減',
+    newRating: '新レーティング',
+    score: '得点',
+    expected: '期待値',
+    performance: 'パフォーマンス',
+    opponentsAt: '相手は',
+    onAverage: '（平均）',
+    formulaNote:
+      '期待得点はロジスティック式で計算し、差は FIDE と同じく 400 点まで。パフォーマンスは FIDE の換算表により ±800 まで。フランス連盟も国内レーティングに同じ式を使います。',
   },
 
   listen: {
@@ -1740,18 +1824,27 @@ export const ja: Traduction = {
     passwordHintLong: '8文字以上。記号よりも長さが大切です。',
     forgotPassword: 'パスワードを忘れましたか？',
     emailHint: '任意。パスワードの復旧にだけ使い、誰にも渡しません。',
+    emailHintNoMail:
+      '任意で、今は使われません。このサーバーはまだメールを送れないため、パスワードを忘れると再設定できません。覚えやすいものを選んでください。',
     trySuggestion: '「{pseudo}」はいかがですか',
     continueWithout: 'またはアカウントなしで続ける →',
     whatAccountAdds:
       '対局、学習、パズル、解析はアカウントなしで使えます。アカウントがあれば、キャリア、解析の保存、今日の挑戦、連続記録、レーティング、履歴が加わります。',
     invitesYou: '{pseudo}さんから対局の招待です',
+    pickNameAndPlay: '名前を決めて対局へ。アカウントは不要です。',
     yourName: 'あなたの名前',
     play: '対局',
+    orSignUpBelow:
+      'または下でアカウントを作成。{pseudo} が友達リストに入り、レーティングも対局ごとに残ります。',
     gameFailed: '対局を開始できませんでした。',
     serverUnreachable: 'サーバーに接続できません。',
+    accountsUnreachable:
+      'アカウントのサービスに接続できません。アカウントなしで対局を続けられます。',
     welcome: 'ようこそ、{pseudo}さん。',
     welcomeBack: 'おかえりなさい、{pseudo}さん。',
     language: '言語',
+    languageHint:
+      'アカウントの言語です。ログインしたどの端末でも同じになり、設定でいつでも変えられます。',
     welcomeHint: 'アカウントができました。いくつか設定したら対局です。',
     skipAll: 'スキップして後で設定',
     nothingFinal: 'すべて設定とプロフィールにあります。いつでも変えられます。',
@@ -1777,6 +1870,7 @@ export const ja: Traduction = {
     eloField: '自分のElo',
     orPlaceYourself: 'またはおおよそで選ぶ',
     orYourRating: 'またはElo：',
+    yourEloAria: 'あなたの Elo レーティング',
     dontKnow: 'わからないので測る',
     dontKnowHint: '12の局面、6分。レーティングは変わりません。',
     firstOpponentBefore: '最初の相手：',
@@ -1797,8 +1891,11 @@ export const ja: Traduction = {
     notificationsEnable: '通知をオンにする',
     notificationsRefused:
       'ブラウザーがこのサイトの通知を拒否しています。アドレスの横で許可できます。',
+    installManualTitle: 'ホーム画面に置く',
     installManualHint:
       'ブラウザーの共有ボタンから「ホーム画面に追加」をタップ。iPhoneとiPadでは通知も使えるようになります。',
+    installNoStore:
+      'ストアからのダウンロードは不要です。同じサイトが、ほかのアプリの隣に並びます。',
     installTitle: 'アプリをインストール',
     installHint: 'ホーム画面のアイコンから全画面で。ストアでのダウンロードは不要です。',
     install: 'インストール',
@@ -1808,21 +1905,47 @@ export const ja: Traduction = {
       invalidCredentials: 'ユーザー名かパスワードが違います。',
       weakPassword: 'パスワードが短すぎます（8文字以上）。',
       invalidUsername: '無効な名前です：3〜20文字の英数字。',
+      usernameTooShort: 'ユーザー名が短すぎます。3文字以上にしてください。',
+      usernameTooLong: 'ユーザー名が長すぎます。20文字までです。',
+      usernameCharacters:
+        'ユーザー名に空白やアクセント記号は使えません。プロフィールのアドレスにもなるためです。英字、数字、ハイフン、下線だけです。',
+      linkExpired: 'このリンクは期限切れか、無効です。新しいリンクを請求してください。',
       emailTaken: 'そのアドレスはすでに使われています。',
       generic: '問題が起きました。もう一度お試しください。',
     },
     google: {
       button: 'Googleで続ける',
       or: 'または',
+      expired: '時間切れです。「Googleで続ける」からやり直してください。',
+      alreadyUsed: 'この Google アカウントは、すでにこのサイトの別のアカウントと連携しています。',
       failCancelled: 'Googleログインを取り消しました。',
       failRefused: 'Googleで本人確認ができませんでした。もう一度お試しください。',
+      failUnavailable: 'このサーバーでは Google でのログインを提供していません。',
+      failKnownEmail:
+        'この Google アカウントのアドレスは、すでにこのサイトのアカウントで使われており、連携できません。ユーザー名でログインしてください。',
       chooseTitle: 'あとはユーザー名だけ',
       chooseHello: 'こんにちは、{nom}さん！',
       chooseBlurb:
         'Googleアカウントを確認しました。対局やランキングに表示する名前を選んでください。',
       chooseSubmit: 'アカウントを作る',
+      chooseExpired: 'この登録は期限切れです。',
+      chooseRestart: 'Google でやり直す',
+      mergeTitle: 'すでにアカウントがありますか？',
+      mergeBlurb:
+        'アカウント「{pseudo}」が、すでに Google アカウントのアドレスを使っています。あなたのものなら、そのパスワードを入力してください。以後は Google でログインできます。',
+      mergeSubmit: '自分のアカウントに連携',
+      mergeOtherQuestion: 'あなたのアカウントではない？',
+      mergeOtherLink: '新しく作成',
+      mergeWrongPassword: 'このアカウントのパスワードではありません。',
+      mergeDone:
+        'Google をアカウント {pseudo} に連携しました。これからは Google でログインできます。',
       link: 'Googleアカウントを連携',
       linked: 'Googleログインが有効です',
+      linkedNow: 'Google アカウントを連携しました。これからは Google でログインできます。',
+      linkedElsewhere:
+        'この Google アカウントは、すでにこのサイトの別のアカウントと連携しています。',
+      noPasswordDelete:
+        'このアカウントは Google で作成され、パスワードがありません。確認にはユーザー名だけで十分です。',
     },
   },
 
@@ -2200,6 +2323,7 @@ export const ja: Traduction = {
 
   meta: {
     androidApp: 'Androidアプリ',
+    deleteAccount: 'アカウントを削除',
     installDesktop: 'パソコンにインストール',
     about: 'このサイトについて',
     admin: '管理',

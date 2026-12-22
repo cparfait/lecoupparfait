@@ -550,13 +550,69 @@ export const ko: Traduction = {
 
   appli: {
     title: 'Android 앱',
+    intro:
+      '휴대폰에서 즐기는 Le Coup Parfait: 홈 화면 아이콘으로 전체 화면으로 열리며, 브라우저가 필요 없습니다.',
     download: '앱 다운로드',
+    fileLine: '버전 {version} · Android용 APK 파일',
+    installTitle: '설치하기',
+    step1:
+      'Android 휴대폰에서 “앱 다운로드”를 누르세요. 이런 파일이 해로울 수 있다고 브라우저가 경고하면 다운로드를 확인하세요.',
+    step2: '다운로드 알림이나 파일 앱의 다운로드 폴더에서 le-coup-parfait.apk 파일을 여세요.',
+    step3:
+      '처음에는 Android가 Play 스토어 외의 앱을 막습니다. “설정”을 눌러 이 출처를 허용한 뒤 돌아오세요.',
+    step4: '“설치”를 누르세요. 나이트가 홈 화면에 나타납니다.',
+    fromComputer: '컴퓨터를 쓰고 있나요? 휴대폰에서 이 페이지를 여세요.',
+    iphone:
+      'iPhone과 iPad에는 설치할 파일이 없습니다. Safari의 공유 버튼에서 “홈 화면에 추가”를 고르세요.',
+    updatesTitle: '업데이트',
+    updatesContent:
+      '내용은 저절로 업데이트됩니다. 앱은 사이트를 그대로 보여 주므로 새 기능도 동시에 나옵니다.',
+    updatesShell:
+      '앱 자체는 덜 바뀝니다. 새 버전이 나오면 앱이 알려 주고 이전 버전 위에 설치됩니다. 계정, 대국, 설정은 그대로입니다.',
+    notificationsTitle: '알림',
+    notificationsInApp:
+      '다른 앱처럼 알려 줍니다. 대국 초대, 친구 요청, 통신 대국의 수, 오늘의 도전. 설정의 알림 탭에서 켜세요.',
+    yourApp: '내 앱',
+    installedVersion: '버전 {version}',
     upToDate: '최신 상태',
+    newVersion: '버전 {version}이 준비되었습니다.',
     update: '업데이트',
+    auto: '자동 업데이트',
+    updatesByPlay: '업데이트는 다른 앱처럼 Play 스토어로 옵니다.',
+    autoHint:
+      '새 버전이 나오면 앱이 스스로 내려받아 설치 화면을 엽니다. Android는 항상 확인을 요청합니다.',
+    stepAuthorize:
+      '“Le Coup Parfait”가 앱을 설치하도록 허용하고 여기로 돌아오세요. 업데이트가 저절로 이어집니다.',
+    stepDownload: '업데이트 다운로드 중…',
+    stepDownloadPercent: '업데이트 다운로드 중… {pourcentage}%',
+    stepInstaller: 'Android 창에서 업데이트를 확인하세요.',
+    stepError: '업데이트를 내려받지 못했습니다. 연결을 확인하고 다시 시도하세요.',
+    signInTitle: '이 휴대폰으로 알림 받기',
+    signInBlurb: '앱에서 로그인하면 초대, 통신 대국의 수, 오늘의 도전 알림을 받을 수 있습니다.',
+    bannerTitle: '앱의 새 버전',
+    bannerBlurb: '버전 {version}은 이 버전 위에 설치됩니다. 계정과 대국은 그대로입니다.',
+  },
+
+  suppressionCompte: {
+    title: '계정 삭제',
+    intro: '되돌릴 수 없습니다.',
+    erased:
+      '지워지는 것: 이메일 주소, 비밀번호, 진행 상황, 분석과 연구, 친구, 도전, 알림, 레이팅과 그 기록.',
+    kept: '남는 것: 내 대국은 익명(joueur-…)으로 남습니다. 상대의 것이기도 하기 때문입니다. 그 안에 내 계정을 가리키는 것은 없습니다.',
+    password: '비밀번호',
+    confirmName: '확인하려면 사용자 이름 {pseudo}을(를) 입력하세요',
+    button: '내 계정 영구 삭제',
+    done: '계정이 삭제되었습니다. 안녕히 가세요!',
+    signedOut: '먼저 로그인하세요. 삭제는 비밀번호로 확인합니다.',
+    admin:
+      '관리자 계정은 여기서 삭제할 수 없습니다. 이름에 권한이 있어 다음에 쓰는 사람에게 넘어가기 때문입니다.',
+    forgot: '비밀번호를 잊었나요? 먼저 복구한 뒤 여기로 돌아오세요.',
+    link: '내 계정 삭제',
   },
 
   confidentialite: {
     notificationsTitle: '알림',
+    deleteTitle: '계정 삭제',
   },
 
   install: {
@@ -929,8 +985,33 @@ export const ko: Traduction = {
 
   elo: {
     title: 'Elo 계산기',
+    intro:
+      '레이팅, K 계수, 대국으로 대회의 득실을 한 판씩 계산하고 퍼포먼스도 보여 줍니다. 공식은 FIDE의 것입니다.',
+    yourRating: '내 레이팅',
+    ratingRange: '1000에서 3500 사이.',
+    coefficient: 'K 계수',
+    k40: '레이팅 대국 30국 미만, 또는 18세 미만이며 2300 미만',
+    k20: '일반적인 경우, 2400 미만',
+    k10: '2400에 한 번 도달한 뒤, 내려가더라도',
+    win: '승',
     drawResult: '무승부',
+    loss: '패',
+    gamesHint: '상대 레이팅, 그다음 결과',
     yourGames: '내 대국',
+    opponentRating: '상대 {n}의 레이팅',
+    gameResult: '{n}번째 대국의 결과',
+    removeGame: '{n}번째 대국 빼기',
+    addGame: '대국 추가',
+    summary: '요약',
+    change: '변화',
+    newRating: '새 레이팅',
+    score: '점수',
+    expected: '기대값',
+    performance: '퍼포먼스',
+    opponentsAt: '상대',
+    onAverage: '평균',
+    formulaNote:
+      '기대 점수는 로지스틱 공식으로 계산하며 차이는 FIDE처럼 400점까지입니다. 퍼포먼스는 FIDE 환산표에서 읽고 ±800까지입니다. 프랑스 연맹도 국내 레이팅에 같은 공식을 씁니다.',
   },
 
   listen: {
@@ -1638,18 +1719,26 @@ export const ko: Traduction = {
     passwordHintLong: '최소 8자. 기호보다 길이가 중요합니다.',
     forgotPassword: '비밀번호를 잊으셨나요?',
     emailHint: '선택 사항입니다. 비밀번호를 찾을 때만 쓰며 누구에게도 넘기지 않습니다.',
+    emailHintNoMail:
+      '선택 사항이며 지금은 쓸모가 없습니다. 이 서버는 아직 이메일을 보내지 않아 잃어버린 비밀번호를 복구할 수 없습니다. 기억할 만한 것을 고르세요.',
     trySuggestion: '‘{pseudo}’은 어떠세요',
     continueWithout: '또는 계정 없이 계속하기 →',
     whatAccountAdds:
       '대국, 학습, 퍼즐, 분석은 계정 없이도 됩니다. 계정이 있으면 커리어, 분석 저장, 오늘의 도전, 연속 기록, 레이팅, 기록이 더해집니다.',
     invitesYou: '{pseudo}님이 대국에 초대했습니다',
+    pickNameAndPlay: '이름을 정하고 대국에 들어가세요. 계정은 필요 없습니다.',
     yourName: '이름',
     play: '대국',
+    orSignUpBelow:
+      '아니면 아래에서 계정을 만드세요. {pseudo} 님이 내 목록에 들어오고 레이팅도 대국마다 이어집니다.',
     gameFailed: '대국을 시작할 수 없습니다.',
     serverUnreachable: '서버에 연결할 수 없습니다.',
+    accountsUnreachable: '계정 서비스에 연결할 수 없습니다. 계정 없이 계속 둘 수 있습니다.',
     welcome: '환영합니다, {pseudo}님.',
     welcomeBack: '다시 만나서 반가워요, {pseudo}님.',
     language: '언어',
+    languageHint:
+      '계정의 언어입니다. 로그인하는 모든 기기에서 같습니다. 설정에서 언제든 바꿀 수 있습니다.',
     welcomeHint: '계정이 만들어졌습니다. 몇 가지만 설정하면 바로 둘 수 있습니다.',
     skipAll: '건너뛰고 나중에 하기',
     nothingFinal: '모두 설정과 프로필에 있습니다. 언제든 바꿀 수 있습니다.',
@@ -1676,6 +1765,7 @@ export const ko: Traduction = {
     eloField: '내 Elo',
     orPlaceYourself: '또는 대략 고르기',
     orYourRating: '또는 내 Elo:',
+    yourEloAria: '내 Elo 레이팅',
     dontKnow: '모르겠어요, 측정하기',
     dontKnowHint: '열두 포지션, 6분. 레이팅은 바뀌지 않습니다.',
     firstOpponentBefore: '첫 추천 상대:',
@@ -1696,8 +1786,10 @@ export const ko: Traduction = {
     notificationsEnable: '알림 켜기',
     notificationsRefused:
       '브라우저가 이 사이트의 알림을 거부했습니다. 주소 옆에서 허용할 수 있습니다.',
+    installManualTitle: '홈 화면에 두기',
     installManualHint:
       '브라우저의 공유 버튼을 누른 뒤 ‘홈 화면에 추가’를 누르세요. iPhone과 iPad에서는 알림도 켤 수 있게 됩니다.',
+    installNoStore: '스토어에서 받을 것은 없습니다. 같은 사이트가 다른 앱 옆에 놓입니다.',
     installTitle: '앱 설치',
     installHint: '홈 화면 아이콘으로 전체 화면 실행. 스토어에서 받을 것이 없습니다.',
     install: '설치',
@@ -1706,20 +1798,44 @@ export const ko: Traduction = {
       usernameTaken: '이미 사용 중인 사용자 이름입니다.',
       invalidCredentials: '사용자 이름 또는 비밀번호가 틀렸습니다.',
       weakPassword: '비밀번호가 너무 짧습니다(최소 8자).',
+      usernameTooShort: '이름이 너무 짧습니다. 세 글자 이상이어야 합니다.',
+      usernameTooLong: '이름이 너무 깁니다. 스무 글자까지입니다.',
+      usernameCharacters:
+        '사용자 이름에는 공백과 악센트를 쓸 수 없습니다. 프로필 주소이기도 하기 때문입니다. 영문자, 숫자, 하이픈, 밑줄만 됩니다.',
+      linkExpired: '이 링크는 만료되었거나 맞는 것이 없습니다. 새로 요청하세요.',
       emailTaken: '이미 사용 중인 주소입니다.',
       generic: '문제가 생겼습니다. 다시 시도해 주세요.',
     },
     google: {
       button: 'Google로 계속',
       or: '또는',
+      expired: '시간이 지났습니다. “Google로 계속”부터 다시 시작하세요.',
+      alreadyUsed: '이 Google 계정은 이미 이 사이트의 다른 계정에 연결되어 있습니다.',
       failCancelled: 'Google 로그인이 취소되었습니다.',
       failRefused: 'Google에서 본인 확인을 하지 못했습니다. 다시 시도하세요.',
+      failUnavailable: '이 서버는 Google 로그인을 제공하지 않습니다.',
+      failKnownEmail:
+        '이 사이트의 한 계정이 이미 이 Google 계정의 주소를 쓰고 있어 연결할 수 없습니다. 사용자 이름으로 로그인하세요.',
       chooseTitle: '사용자 이름만 정하면 됩니다',
       chooseHello: '{nom}님, 안녕하세요!',
       chooseBlurb: 'Google 계정이 확인되었습니다. 대국과 순위표에 표시할 이름을 고르세요.',
       chooseSubmit: '내 계정 만들기',
+      chooseExpired: '이 가입은 만료되었습니다.',
+      chooseRestart: 'Google로 다시 시작',
+      mergeTitle: '이미 계정이 있나요?',
+      mergeBlurb:
+        '“{pseudo}” 계정이 이미 이 Google 계정의 주소를 쓰고 있습니다. 내 계정이라면 비밀번호를 입력하세요. 이후 Google로 로그인할 수 있습니다.',
+      mergeSubmit: '내 계정에 연결',
+      mergeOtherQuestion: '내 계정이 아닌가요?',
+      mergeOtherLink: '새로 만들기',
+      mergeWrongPassword: '이 계정의 비밀번호가 아닙니다.',
+      mergeDone: 'Google이 {pseudo} 계정에 연결되었습니다. 이제 Google로 로그인할 수 있습니다.',
       link: '내 Google 계정 연결',
       linked: 'Google 로그인 사용 중',
+      linkedNow: 'Google 계정이 연결되었습니다. 이제 Google로 로그인할 수 있습니다.',
+      linkedElsewhere: '이 Google 계정은 이미 이 사이트의 다른 계정에 연결되어 있습니다.',
+      noPasswordDelete:
+        'Google로 만든 계정이라 비밀번호가 없습니다. 확인에는 사용자 이름이면 됩니다.',
     },
   },
 
@@ -2094,6 +2210,7 @@ export const ko: Traduction = {
 
   meta: {
     androidApp: 'Android 앱',
+    deleteAccount: '계정 삭제',
     installDesktop: '컴퓨터에 설치',
     about: '소개',
     admin: '관리',

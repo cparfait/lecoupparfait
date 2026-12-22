@@ -560,13 +560,71 @@ export const fi: Traduction = {
 
   appli: {
     title: 'Android-sovellus',
+    intro:
+      'Le Coup Parfait puhelimessasi: kuvake aloitusnäytöllä, koko näyttö eikä selainta avattavaksi.',
     download: 'Lataa sovellus',
+    fileLine: 'Versio {version} · APK-tiedosto Androidille',
+    installTitle: 'Asennus',
+    step1:
+      'Napauta Android-puhelimessa ”Lataa sovellus”. Jos selain varoittaa, että tällainen tiedosto voi olla haitallinen, vahvista lataus.',
+    step2:
+      'Avaa tiedosto le-coup-parfait.apk latausilmoituksesta tai Tiedostot-sovelluksen Lataukset-kansiosta.',
+    step3:
+      'Ensimmäisellä kerralla Android estää sovellukset, jotka eivät tule Play Kaupasta: napauta ”Asetukset”, salli tämä lähde ja palaa takaisin.',
+    step4: 'Napauta ”Asenna”. Ratsu ilmestyy aloitusnäytölle.',
+    fromComputer: 'Tietokoneella? Avaa tämä sivu puhelimella.',
+    iphone:
+      'iPhonessa ja iPadissa ei ole asennettavaa tiedostoa: lisää sivusto Safarista jakopainikkeella ja valitse ”Lisää Koti-valikkoon”.',
+    updatesTitle: 'Päivitykset',
+    updatesContent:
+      'Sisältö päivittyy itsestään: sovellus näyttää sivuston suorana, ja jokainen uutuus tulee heti.',
+    updatesShell:
+      'Itse sovellus muuttuu harvemmin. Kun uusi versio ilmestyy, se tarjotaan sinulle ja asentuu vanhan päälle: tili, pelit ja asetukset säilyvät.',
+    notificationsTitle: 'Ilmoitukset',
+    notificationsInApp:
+      'Sovellus ilmoittaa kuten muutkin: kutsu peliin, kaveripyyntö, kirjeshakin siirto, päivän haaste. Ota ne käyttöön Asetusten Ilmoitukset-välilehdellä.',
+    yourApp: 'Sovelluksesi',
+    installedVersion: 'Versio {version}',
     upToDate: 'Ajan tasalla',
+    newVersion: 'Versio {version} on valmis.',
     update: 'Päivitä',
+    auto: 'Automaattinen päivitys',
+    updatesByPlay: 'Päivitykset tulevat Play Kaupasta kuten muillekin sovelluksillesi.',
+    autoHint:
+      'Kun uusi versio ilmestyy, sovellus lataa sen itse ja avaa asennuksen. Android pyytää aina vahvistuksen.',
+    stepAuthorize:
+      'Salli ”Le Coup Parfait” -sovelluksen asentaa sovelluksia ja palaa tänne: päivitys jatkuu itsestään.',
+    stepDownload: 'Ladataan päivitystä…',
+    stepDownloadPercent: 'Ladataan päivitystä… {pourcentage} %',
+    stepInstaller: 'Vahvista päivitys Androidin ikkunassa.',
+    stepError: 'Päivitystä ei voitu ladata. Tarkista yhteys ja yritä uudelleen.',
+    signInTitle: 'Saa ilmoitukset tähän puhelimeen',
+    signInBlurb:
+      'Kirjaudu sovelluksessa: saat kutsut, kirjeshakin siirrot ja muistutuksen päivän haasteesta.',
+    bannerTitle: 'Sovelluksen uusi versio',
+    bannerBlurb: 'Versio {version} asentuu tämän päälle: tili ja pelit säilyvät.',
+  },
+
+  suppressionCompte: {
+    title: 'Poista tilisi',
+    intro: 'Tämä on lopullista: paluuta ei ole.',
+    erased:
+      'Mitä poistetaan: sähköpostiosoite, salasana, edistyminen, analyysit ja tutkielmat, kaverit, haasteet, ilmoitukset, vahvuusluku ja sen historia.',
+    kept: 'Mitä jää: pelisi nimettöminä (joueur-…), koska ne ovat myös vastustajiesi. Mikään niissä ei enää viittaa tiliisi.',
+    password: 'Salasanasi',
+    confirmName: 'Vahvista kirjoittamalla käyttäjänimesi {pseudo}',
+    button: 'Poista tilini lopullisesti',
+    done: 'Tilisi on poistettu. Näkemiin!',
+    signedOut: 'Kirjaudu ensin: poisto vahvistetaan salasanalla.',
+    admin:
+      'Ylläpitäjän tiliä ei voi poistaa täältä: sen nimi antaa oikeuksia, ja ne saisi se, joka nimen seuraavaksi ottaa.',
+    forgot: 'Unohtuiko salasana? Palauta se ensin ja tule sitten takaisin.',
+    link: 'Poista tilini',
   },
 
   confidentialite: {
     notificationsTitle: 'Ilmoitukset',
+    deleteTitle: 'Poista tilisi',
   },
 
   install: {
@@ -943,8 +1001,33 @@ export const fi: Traduction = {
 
   elo: {
     title: 'Elo-laskuri',
+    intro:
+      'Vahvuuslukusi, kertoimesi ja pelisi: mitä turnaus antaa tai vie peli peliltä, ja suorituslukusi. Kaava on FIDEn.',
+    yourRating: 'Vahvuuslukusi',
+    ratingRange: 'Väliltä 1000–3500.',
+    coefficient: 'K-kerroin',
+    k40: 'alle 30 luokiteltua peliä, tai alle 18-vuotias ja alle 2300',
+    k20: 'yleinen tapaus, alle 2400',
+    k10: 'kun 2400 on kerran saavutettu, myös laskun jälkeen',
+    win: 'Voitto',
     drawResult: 'Tasapeli',
+    loss: 'Tappio',
+    gamesHint: 'vastustajan vahvuusluku, sitten tulos',
     yourGames: 'Pelisi',
+    opponentRating: 'Vastustajan {n} vahvuusluku',
+    gameResult: 'Pelin {n} tulos',
+    removeGame: 'Poista peli {n}',
+    addGame: 'Lisää peli',
+    summary: 'Yhteenveto',
+    change: 'Muutos',
+    newRating: 'uusi vahvuusluku',
+    score: 'Pisteet',
+    expected: 'odotus',
+    performance: 'Suoritusluku',
+    opponentsAt: 'vastustajat:',
+    onAverage: 'keskimäärin',
+    formulaNote:
+      'Odotuspisteet logistisella kaavalla, ero rajattu 400 pisteeseen kuten FIDEllä; suoritusluku sen muuntotaulukosta, enintään ±800. Ranskan liitto laskee kansallisen lukunsa samoin.',
   },
 
   listen: {
@@ -1664,18 +1747,26 @@ export const fi: Traduction = {
     passwordHintLong: 'Vähintään 8 merkkiä. Pituus merkitsee enemmän kuin erikoismerkit.',
     forgotPassword: 'Unohditko salasanasi?',
     emailHint: 'Valinnainen. Vain salasanan palauttamiseen. Ei koskaan luovuteta kenellekään.',
+    emailHintNoMail:
+      'Vapaaehtoinen ja toistaiseksi hyödytön: palvelin ei vielä lähetä sähköpostia, joten unohtunutta salasanaa ei voi palauttaa. Valitse sellainen, jonka muistat.',
     trySuggestion: 'Kokeile ”{pseudo}”',
     continueWithout: 'tai jatka ilman tiliä →',
     whatAccountAdds:
       'Pelaaminen, oppiminen, tehtävät ja analyysi toimivat ilman tiliä. Tili tuo uratilan, tallennetut analyysit, päivän haasteen, putken, vahvuusluvun ja historian.',
     invitesYou: '{pseudo} kutsuu sinut pelaamaan',
+    pickNameAndPlay: 'Valitse nimi ja astu peliin. Tiliä ei tarvita.',
     yourName: 'Nimesi',
     play: 'Pelaa',
+    orSignUpBelow:
+      'Tai luo tili alla: {pseudo} tulee listallesi, ja vahvuuslukusi säilyy pelistä toiseen.',
     gameFailed: 'Peliä ei voitu aloittaa.',
     serverUnreachable: 'Palvelimeen ei saada yhteyttä.',
+    accountsUnreachable: 'Tilipalveluun ei saada yhteyttä. Voit jatkaa pelaamista ilman tiliä.',
     welcome: 'Tervetuloa, {pseudo}.',
     welcomeBack: 'Mukava nähdä taas, {pseudo}.',
     language: 'Kieli',
+    languageHint:
+      'Tilisi kieli: se odottaa sinua jokaisella laitteella, jolla kirjaudut. Voit vaihtaa sen asetuksista milloin vain.',
     welcomeHint: 'Tilisi on luotu. Muutama asetus, ja pelaat.',
     skipAll: 'Ohita, teen sen myöhemmin',
     nothingFinal: 'Kaikki löytyy asetuksista ja profiilista. Mikään ei ole lopullista.',
@@ -1701,6 +1792,7 @@ export const fi: Traduction = {
     eloField: 'Eloni',
     orPlaceYourself: 'Tai arvioi itse',
     orYourRating: 'Tai Elosi:',
+    yourEloAria: 'Elo-lukusi',
     dontKnow: 'En tiedä: mittaa se',
     dontKnowHint: 'Kaksitoista asemaa, kuusi minuuttia. Vahvuuslukusi ei muutu.',
     firstOpponentBefore: 'Ensimmäinen vastustaja:',
@@ -1722,8 +1814,11 @@ export const fi: Traduction = {
     notificationsEnable: 'Ota ilmoitukset käyttöön',
     notificationsRefused:
       'Selain on estänyt ne tältä sivustolta. Voit sallia ne osoitteen vierestä.',
+    installManualTitle: 'Lisää se aloitusnäytölle',
     installManualHint:
       'Napauta selaimen jakopainiketta ja sitten ”Lisää Koti-valikkoon”. iPhonessa ja iPadissa se avaa myös ilmoitukset.',
+    installNoStore:
+      'Kaupasta ei tarvitse ladata mitään: sama sivusto muiden sovellustesi vieressä.',
     installTitle: 'Asenna sovellus',
     installHint: 'Kuvake aloitusnäytölle, koko näyttö. Mitään ei ladata kaupasta.',
     install: 'Asenna',
@@ -1732,21 +1827,45 @@ export const fi: Traduction = {
       usernameTaken: 'Käyttäjänimi on varattu.',
       invalidCredentials: 'Väärä käyttäjänimi tai salasana.',
       weakPassword: 'Salasana on liian lyhyt (vähintään 8 merkkiä).',
+      usernameTooShort: 'Nimi on liian lyhyt: vähintään kolme merkkiä.',
+      usernameTooLong: 'Nimi on liian pitkä: enintään kaksikymmentä merkkiä.',
+      usernameCharacters:
+        'Käyttäjänimessä ei ole välilyöntejä eikä aksentteja: se on myös profiilisi osoite. Vain kirjaimia, numeroita, yhdys- ja alaviiva.',
+      linkExpired: 'Linkki on vanhentunut tai ei vastaa mitään. Pyydä uusi.',
       emailTaken: 'Osoite on jo käytössä.',
       generic: 'Jokin meni pieleen. Yritä uudelleen.',
     },
     google: {
       button: 'Jatka Googlella',
       or: 'tai',
+      expired: 'Aika loppui: aloita alusta kohdasta ”Jatka Googlella”.',
+      alreadyUsed: 'Tämä Google-tili on jo yhdistetty sivuston toiseen tiliin.',
       failCancelled: 'Google-kirjautuminen peruttiin.',
       failRefused: 'Google ei voinut vahvistaa henkilöllisyyttäsi. Yritä uudelleen.',
+      failUnavailable: 'Tällä palvelimella ei voi kirjautua Googlella.',
+      failKnownEmail:
+        'Eräs sivuston tili käyttää jo tämän Google-tilin osoitetta, eikä sitä voi yhdistää siihen. Kirjaudu käyttäjänimelläsi.',
       chooseTitle: 'Enää käyttäjänimi puuttuu',
       chooseHello: 'Hei {nom}!',
       chooseBlurb:
         'Google-tilisi on vahvistettu. Valitse nimi, joka näkyy peleissä ja tulostaululla.',
       chooseSubmit: 'Luo tilini',
+      chooseExpired: 'Tämä rekisteröinti on vanhentunut.',
+      chooseRestart: 'Aloita alusta Googlella',
+      mergeTitle: 'Onko sinulla jo tili?',
+      mergeBlurb:
+        'Tili ”{pseudo}” käyttää jo Google-tilisi osoitetta. Jos se on sinun, kirjoita sen salasana: sen jälkeen voit kirjautua sille Googlella.',
+      mergeSubmit: 'Yhdistä tiliini',
+      mergeOtherQuestion: 'Eikö se ole sinun tilisi?',
+      mergeOtherLink: 'Luo uusi',
+      mergeWrongPassword: 'Se ei ole tämän tilin salasana.',
+      mergeDone: 'Google on yhdistetty tiliisi {pseudo}: voit nyt kirjautua sillä.',
       link: 'Yhdistä Google-tilini',
       linked: 'Google-kirjautuminen käytössä',
+      linkedNow: 'Google-tilisi on yhdistetty: voit nyt kirjautua sillä.',
+      linkedElsewhere: 'Tämä Google-tili on jo yhdistetty sivuston toiseen tiliin.',
+      noPasswordDelete:
+        'Tilisi luotiin Googlella, eikä sillä ole salasanaa: käyttäjänimesi riittää vahvistukseksi.',
     },
   },
 
@@ -2125,6 +2244,7 @@ export const fi: Traduction = {
 
   meta: {
     androidApp: 'Android-sovellus',
+    deleteAccount: 'Poista tilisi',
     installDesktop: 'Asenna tietokoneelle',
     about: 'Tietoja',
     admin: 'Ylläpito',

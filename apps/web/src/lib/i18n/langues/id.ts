@@ -565,13 +565,70 @@ export const id: Traduction = {
 
   appli: {
     title: 'Aplikasi Android',
+    intro: 'Le Coup Parfait di ponselmu: ikon di layar utama, layar penuh, tanpa membuka browser.',
     download: 'Unduh aplikasi',
+    fileLine: 'Versi {version} · berkas APK untuk Android',
+    installTitle: 'Cara memasang',
+    step1:
+      'Di ponsel Android, ketuk “Unduh aplikasi”. Jika browser memperingatkan bahwa jenis berkas ini bisa berbahaya, konfirmasi unduhannya.',
+    step2:
+      'Buka berkas le-coup-parfait.apk dari notifikasi unduhan atau di aplikasi File, bagian Download.',
+    step3:
+      'Pertama kali, Android memblokir aplikasi yang bukan dari Play Store: ketuk “Setelan”, aktifkan “Izinkan dari sumber ini”, lalu kembali.',
+    step4: 'Ketuk “Instal”. Kuda muncul di layar utamamu.',
+    fromComputer: 'Di komputer? Buka halaman ini di ponselmu.',
+    iphone:
+      'Di iPhone atau iPad tidak ada berkas: tambahkan situs dari Safari dengan tombol bagikan, lalu “Tambah ke Layar Utama”.',
+    updatesTitle: 'Pembaruan',
+    updatesContent:
+      'Isinya diperbarui sendiri: aplikasi menampilkan situs langsung, dan setiap hal baru tiba saat itu juga.',
+    updatesShell:
+      'Aplikasinya sendiri lebih jarang berubah. Saat ada versi baru, kamu akan ditawari dan versi itu dipasang di atas yang lama: akun, partai, dan pengaturan tetap ada.',
+    notificationsTitle: 'Notifikasi',
+    notificationsInApp:
+      'Aplikasi memberi tahu seperti aplikasi lain: undangan bermain, permintaan pertemanan, langkah korespondensi, tantangan harian. Aktifkan di Pengaturan, tab Notifikasi.',
+    yourApp: 'Aplikasimu',
+    installedVersion: 'Versi {version}',
     upToDate: 'Terbaru',
+    newVersion: 'Versi {version} sudah siap.',
     update: 'Perbarui',
+    auto: 'Pembaruan otomatis',
+    updatesByPlay: 'Pembaruan datang lewat Play Store, seperti aplikasimu yang lain.',
+    autoHint:
+      'Saat ada versi baru, aplikasi mengunduhnya sendiri dan membuka pemasang. Android selalu meminta konfirmasimu.',
+    stepAuthorize:
+      'Izinkan “Le Coup Parfait” memasang aplikasi, lalu kembali ke sini: pembaruan akan berlanjut sendiri.',
+    stepDownload: 'Mengunduh pembaruan…',
+    stepDownloadPercent: 'Mengunduh pembaruan… {pourcentage}%',
+    stepInstaller: 'Konfirmasi pembaruan di jendela Android.',
+    stepError: 'Pembaruan tidak bisa diunduh. Periksa koneksimu, lalu coba lagi.',
+    signInTitle: 'Dapatkan kabar di ponsel ini',
+    signInBlurb:
+      'Masuk di aplikasi: kamu bisa menerima undangan, langkah korespondensi, dan pengingat tantangan harian.',
+    bannerTitle: 'Versi baru aplikasi',
+    bannerBlurb: 'Versi {version} dipasang di atas versi ini: akun dan partaimu tetap ada.',
+  },
+
+  suppressionCompte: {
+    title: 'Hapus akunmu',
+    intro: 'Ini permanen: tidak bisa dibatalkan.',
+    erased:
+      'Yang dihapus: alamat email, kata sandi, kemajuan, analisis dan studi, teman, tantangan, notifikasi, rating, dan riwayatnya.',
+    kept: 'Yang tetap ada: partaimu, dengan nama anonim (joueur-…), karena juga milik lawanmu. Tidak ada lagi yang menunjuk ke akunmu.',
+    password: 'Kata sandimu',
+    confirmName: 'Ketik nama penggunamu, {pseudo}, untuk konfirmasi',
+    button: 'Hapus akun saya selamanya',
+    done: 'Akunmu sudah dihapus. Sampai jumpa!',
+    signedOut: 'Masuk dulu: penghapusan dikonfirmasi dengan kata sandimu.',
+    admin:
+      'Akun administrator tidak bisa dihapus dari sini: namanya memberi hak, dan orang yang memakainya kemudian akan mendapatkannya.',
+    forgot: 'Lupa kata sandi? Pulihkan dulu, lalu kembali ke sini.',
+    link: 'Hapus akun saya',
   },
 
   confidentialite: {
     notificationsTitle: 'Notifikasi',
+    deleteTitle: 'Hapus akunmu',
   },
 
   install: {
@@ -951,8 +1008,33 @@ export const id: Traduction = {
 
   elo: {
     title: 'Kalkulator Elo',
+    intro:
+      'Ratingmu, faktor K, partaimu: apa yang diberikan atau diambil turnamen, partai demi partai, dan performamu. Rumusnya milik FIDE.',
+    yourRating: 'Ratingmu',
+    ratingRange: 'Antara 1000 dan 3500.',
+    coefficient: 'Faktor K',
+    k40: 'kurang dari 30 partai berperingkat, atau di bawah 18 tahun dan di bawah 2300',
+    k20: 'kasus umum, di bawah 2400',
+    k10: 'setelah pernah mencapai 2400, meski kemudian turun',
+    win: 'Menang',
     drawResult: 'Remis',
+    loss: 'Kalah',
+    gamesHint: 'rating lawan, lalu hasilnya',
     yourGames: 'Partaimu',
+    opponentRating: 'Rating lawan {n}',
+    gameResult: 'Hasil partai {n}',
+    removeGame: 'Hapus partai {n}',
+    addGame: 'Tambah partai',
+    summary: 'Ringkasan',
+    change: 'Perubahan',
+    newRating: 'rating baru',
+    score: 'Skor',
+    expected: 'harapan',
+    performance: 'Performa',
+    opponentsAt: 'lawan di',
+    onAverage: 'rata-rata',
+    formulaNote:
+      'Skor harapan dari rumus logistik, selisih dibatasi 400 poin seperti di FIDE; performa dari tabel konversinya, dibatasi ±800. Federasi Prancis memakai rumus yang sama untuk rating nasionalnya.',
   },
 
   listen: {
@@ -1675,18 +1757,26 @@ export const id: Traduction = {
     passwordHintLong: 'Minimal 8 karakter. Panjang lebih penting daripada simbol.',
     forgotPassword: 'Lupa kata sandi?',
     emailHint: 'Opsional. Hanya untuk memulihkan kata sandi. Tidak diberikan kepada siapa pun.',
+    emailHintNoMail:
+      'Opsional, dan untuk sekarang tidak berguna: server ini belum mengirim email, jadi kata sandi yang hilang tidak bisa dipulihkan. Pilih yang akan kamu ingat.',
     trySuggestion: 'Coba “{pseudo}”',
     continueWithout: 'atau lanjut tanpa akun →',
     whatAccountAdds:
       'Bermain, belajar, teka-teki, dan analisis bisa tanpa akun. Akun menambahkan karier, analisis tersimpan, tantangan harian, rentetan, peringkat, dan riwayat.',
     invitesYou: '{pseudo} mengajakmu bermain',
+    pickNameAndPlay: 'Pilih nama dan masuk ke partai. Tanpa akun.',
     yourName: 'Namamu',
     play: 'Main',
+    orSignUpBelow:
+      'Atau buat akun di bawah: {pseudo} masuk ke daftarmu, dan ratingmu tersimpan dari partai ke partai.',
     gameFailed: 'Partai tidak bisa dimulai.',
     serverUnreachable: 'Server tidak dapat dijangkau.',
+    accountsUnreachable: 'Layanan akun tidak terjangkau. Kamu bisa terus bermain tanpa akun.',
     welcome: 'Selamat datang, {pseudo}.',
     welcomeBack: 'Senang bertemu lagi, {pseudo}.',
     language: 'Bahasa',
+    languageHint:
+      'Bahasa akunmu: tersedia di setiap perangkat tempat kamu masuk. Bisa diganti kapan saja di pengaturan.',
     welcomeHint: 'Akunmu sudah dibuat. Beberapa pengaturan, lalu main.',
     skipAll: 'Lewati, nanti saja',
     nothingFinal: 'Semuanya ada di pengaturan dan profil. Tidak ada yang permanen.',
@@ -1713,6 +1803,7 @@ export const id: Traduction = {
     eloField: 'Elo-ku',
     orPlaceYourself: 'Atau perkirakan sendiri',
     orYourRating: 'Atau Elo-mu:',
+    yourEloAria: 'Rating Elo-mu',
     dontKnow: 'Tidak tahu: ukur saja',
     dontKnowHint: 'Dua belas posisi, enam menit. Peringkatmu tidak berubah.',
     firstOpponentBefore: 'Lawan pertama:',
@@ -1733,8 +1824,11 @@ export const id: Traduction = {
     notificationsEnable: 'Nyalakan notifikasi',
     notificationsRefused:
       'Browser menolaknya untuk situs ini. Kamu bisa mengizinkannya di samping alamat.',
+    installManualTitle: 'Taruh di layar utama',
     installManualHint:
       'Sentuh tombol bagikan di browser, lalu “Tambah ke Layar Utama”. Di iPhone dan iPad, itu juga membuka notifikasi.',
+    installNoStore:
+      'Tidak ada yang perlu diunduh dari toko: ini situs yang sama, di samping aplikasimu yang lain.',
     installTitle: 'Pasang aplikasi',
     installHint: 'Ikon di layar utama, layar penuh. Tidak perlu unduh dari toko.',
     install: 'Pasang',
@@ -1743,21 +1837,45 @@ export const id: Traduction = {
       usernameTaken: 'Nama pengguna itu sudah dipakai.',
       invalidCredentials: 'Nama pengguna atau kata sandi salah.',
       weakPassword: 'Kata sandi terlalu pendek (minimal 8 karakter).',
+      usernameTooShort: 'Nama terlalu pendek: minimal tiga karakter.',
+      usernameTooLong: 'Nama terlalu panjang: maksimal dua puluh karakter.',
+      usernameCharacters:
+        'Nama pengguna tidak memakai spasi atau aksen: itu juga alamat profilmu. Hanya huruf, angka, tanda hubung, dan garis bawah.',
+      linkExpired: 'Tautan ini kedaluwarsa atau tidak cocok dengan apa pun. Minta yang baru.',
       emailTaken: 'Alamat itu sudah digunakan.',
       generic: 'Terjadi kesalahan. Coba lagi.',
     },
     google: {
       button: 'Lanjutkan dengan Google',
       or: 'atau',
+      expired: 'Waktu habis: mulai lagi dari “Lanjutkan dengan Google”.',
+      alreadyUsed: 'Akun Google ini sudah terhubung ke akun lain di situs ini.',
       failCancelled: 'Masuk dengan Google dibatalkan.',
       failRefused: 'Google tidak dapat memastikan identitasmu. Coba lagi.',
+      failUnavailable: 'Masuk dengan Google tidak tersedia di server ini.',
+      failKnownEmail:
+        'Sebuah akun di situs ini sudah memakai alamat akun Google ini dan tidak bisa dihubungkan. Masuk dengan nama penggunamu.',
       chooseTitle: 'Tinggal nama pengguna',
       chooseHello: 'Halo {nom}!',
       chooseBlurb:
         'Akun Google-mu terverifikasi. Pilih nama yang tampil di partai dan papan peringkat.',
       chooseSubmit: 'Buat akunku',
+      chooseExpired: 'Pendaftaran ini sudah kedaluwarsa.',
+      chooseRestart: 'Mulai lagi dengan Google',
+      mergeTitle: 'Sudah punya akun?',
+      mergeBlurb:
+        'Akun “{pseudo}” sudah memakai alamat akun Google-mu. Jika itu milikmu, tulis kata sandinya: setelah itu kamu bisa masuk dengan Google.',
+      mergeSubmit: 'Hubungkan ke akun saya',
+      mergeOtherQuestion: 'Bukan akunmu?',
+      mergeOtherLink: 'Buat yang baru',
+      mergeWrongPassword: 'Itu bukan kata sandi akun ini.',
+      mergeDone: 'Google terhubung ke akunmu {pseudo}: sekarang kamu bisa masuk dengannya.',
       link: 'Hubungkan akun Google-ku',
       linked: 'Masuk dengan Google aktif',
+      linkedNow: 'Akun Google-mu terhubung: sekarang kamu bisa masuk dengannya.',
+      linkedElsewhere: 'Akun Google ini sudah terhubung ke akun lain di situs ini.',
+      noPasswordDelete:
+        'Akunmu dibuat dengan Google dan tidak punya kata sandi: nama penggunamu cukup untuk konfirmasi.',
     },
   },
 
@@ -2138,6 +2256,7 @@ export const id: Traduction = {
 
   meta: {
     androidApp: 'Aplikasi Android',
+    deleteAccount: 'Hapus akunmu',
     installDesktop: 'Pasang di komputer',
     about: 'Tentang',
     admin: 'Administrasi',

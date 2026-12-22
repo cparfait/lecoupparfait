@@ -555,13 +555,71 @@ export const is: Traduction = {
 
   appli: {
     title: 'Android-forritið',
+    intro:
+      'Le Coup Parfait í símanum: tákn á heimaskjánum, allur skjárinn og enginn vafri að opna.',
     download: 'Sækja forritið',
+    fileLine: 'Útgáfa {version} · APK-skrá fyrir Android',
+    installTitle: 'Uppsetning',
+    step1:
+      'Í Android-símanum skaltu smella á „Sækja forritið“. Ef vafrinn varar við að svona skrá geti verið skaðleg skaltu staðfesta niðurhalið.',
+    step2:
+      'Opnaðu skrána le-coup-parfait.apk úr tilkynningu um niðurhal eða í forritinu Skrár, undir Niðurhal.',
+    step3:
+      'Í fyrsta sinn lokar Android á forrit sem koma ekki úr Play Store: smelltu á „Stillingar“, leyfðu þennan uppruna og farðu til baka.',
+    step4: 'Smelltu á „Setja upp“. Riddarinn birtist á heimaskjánum.',
+    fromComputer: 'Við tölvu? Opnaðu síðuna í símanum.',
+    iphone:
+      'Á iPhone og iPad er engin skrá: bættu síðunni við úr Safari með deilihnappnum og svo „Bæta á heimaskjá“.',
+    updatesTitle: 'Uppfærslur',
+    updatesContent:
+      'Efnið uppfærist sjálft: forritið sýnir vefinn beint og allt nýtt kemur um leið.',
+    updatesShell:
+      'Forritið sjálft breytist sjaldnar. Þegar ný útgáfa kemur býður það þér hana og hún leggst yfir þá gömlu: aðgangur, skákir og stillingar haldast.',
+    notificationsTitle: 'Tilkynningar',
+    notificationsInApp:
+      'Forritið lætur vita eins og önnur: boð í skák, vinabeiðni, leikur í bréfskák, þraut dagsins. Kveiktu á þeim í Stillingum, flipanum Tilkynningar.',
+    yourApp: 'Forritið þitt',
+    installedVersion: 'Útgáfa {version}',
     upToDate: 'Uppfært',
+    newVersion: 'Útgáfa {version} er tilbúin.',
     update: 'Uppfæra',
+    auto: 'Sjálfvirk uppfærsla',
+    updatesByPlay: 'Uppfærslur koma úr Play Store eins og fyrir önnur forrit.',
+    autoHint:
+      'Þegar ný útgáfa kemur sækir forritið hana sjálft og opnar uppsetninguna. Android biður þig alltaf um staðfestingu.',
+    stepAuthorize:
+      'Leyfðu „Le Coup Parfait“ að setja upp forrit og komdu svo aftur: uppfærslan heldur sjálf áfram.',
+    stepDownload: 'Sæki uppfærsluna…',
+    stepDownloadPercent: 'Sæki uppfærsluna… {pourcentage}%',
+    stepInstaller: 'Staðfestu uppfærsluna í glugga Android.',
+    stepError: 'Ekki tókst að sækja uppfærsluna. Athugaðu tenginguna og reyndu aftur.',
+    signInTitle: 'Fáðu tilkynningar í þennan síma',
+    signInBlurb:
+      'Skráðu þig inn í forritinu: þá geturðu fengið boð, leiki í bréfskák og áminningu um þraut dagsins.',
+    bannerTitle: 'Ný útgáfa af forritinu',
+    bannerBlurb: 'Útgáfa {version} leggst yfir þessa: aðgangur og skákir haldast.',
+  },
+
+  suppressionCompte: {
+    title: 'Eyða aðganginum þínum',
+    intro: 'Þetta er endanlegt: ekki er aftur snúið.',
+    erased:
+      'Þessu er eytt: netfangi, lykilorði, framvindu, greiningum og rannsóknum, vinum, áskorunum, tilkynningum, stigum og sögu þeirra.',
+    kept: 'Þetta verður eftir: skákirnar þínar undir nafnlausu heiti (joueur-…), því andstæðingarnir eiga þær líka. Ekkert í þeim bendir lengur á aðganginn þinn.',
+    password: 'Lykilorðið þitt',
+    confirmName: 'Skrifaðu notandanafnið þitt, {pseudo}, til að staðfesta',
+    button: 'Eyða aðganginum mínum fyrir fullt og allt',
+    done: 'Aðganginum þínum hefur verið eytt. Bless!',
+    signedOut: 'Skráðu þig fyrst inn: eyðingin er staðfest með lykilorðinu.',
+    admin:
+      'Stjórnandaaðgangi er ekki eytt héðan: nafnið veitir réttindi og sá næsti sem tæki það fengi þau.',
+    forgot: 'Gleymt lykilorð? Endurheimtu það fyrst og komdu svo aftur.',
+    link: 'Eyða aðganginum mínum',
   },
 
   confidentialite: {
     notificationsTitle: 'Tilkynningar',
+    deleteTitle: 'Eyða aðganginum þínum',
   },
 
   install: {
@@ -938,8 +996,33 @@ export const is: Traduction = {
 
   elo: {
     title: 'Elo-reiknivél',
+    intro:
+      'Stigin þín, stuðullinn og skákirnar: hvað mótið gefur eða kostar þig, skák fyrir skák, og frammistaðan. Reiknað er eins og hjá FIDE.',
+    yourRating: 'Stigin þín',
+    ratingRange: 'Milli 1000 og 3500.',
+    coefficient: 'K-stuðull',
+    k40: 'færri en 30 stigaskákir, eða yngri en 18 ára og undir 2300',
+    k20: 'almenna tilvikið, undir 2400',
+    k10: 'þegar 2400 hefur verið náð, líka eftir lækkun',
+    win: 'Sigur',
     drawResult: 'Jafntefli',
+    loss: 'Tap',
+    gamesHint: 'stig andstæðings, svo úrslitin',
     yourGames: 'Skákirnar þínar',
+    opponentRating: 'Stig andstæðings {n}',
+    gameResult: 'Úrslit skákar {n}',
+    removeGame: 'Fjarlægja skák {n}',
+    addGame: 'Bæta við skák',
+    summary: 'Samantekt',
+    change: 'Breyting',
+    newRating: 'ný stig',
+    score: 'Vinningar',
+    expected: 'væntir',
+    performance: 'Frammistaða',
+    opponentsAt: 'andstæðingar með',
+    onAverage: 'að meðaltali',
+    formulaNote:
+      'Væntir vinningar samkvæmt lógistísku formúlunni, munur mest 400 stig eins og hjá FIDE; frammistaða úr umreikningstöflu þess, mest ±800. Franska sambandið reiknar landsstig sín eins.',
   },
 
   listen: {
@@ -1661,18 +1744,27 @@ export const is: Traduction = {
     passwordHintLong: 'Minnst 8 stafir. Lengdin skiptir meira máli en táknin.',
     forgotPassword: 'Gleymdirðu lykilorðinu?',
     emailHint: 'Valfrjálst. Aðeins til að endurheimta lykilorðið. Aldrei afhent öðrum.',
+    emailHintNoMail:
+      'Valfrjálst og gagnslaust í bili: þjónninn sendir ekki tölvupóst enn, svo glatað lykilorð er ekki hægt að endurheimta. Veldu eitt sem þú manst.',
     trySuggestion: 'Prófaðu „{pseudo}“',
     continueWithout: 'eða haltu áfram án aðgangs →',
     whatAccountAdds:
       'Tafl, nám, þrautir og greining virka án reiknings. Reikningur bætir við ferli, vistuðum greiningum, áskorun dagsins, röð, stigum og sögu.',
     invitesYou: '{pseudo} býður þér að tefla',
+    pickNameAndPlay: 'Veldu nafn og komdu í skákina. Enginn aðgangur nauðsynlegur.',
     yourName: 'Nafnið þitt',
     play: 'Tefla',
+    orSignUpBelow:
+      'Eða stofnaðu aðgang hér að neðan: {pseudo} bætist á listann þinn og stigin haldast milli skáka.',
     gameFailed: 'Ekki tókst að hefja skákina.',
     serverUnreachable: 'Ekki næst samband við þjóninn.',
+    accountsUnreachable:
+      'Ekki næst í aðgangsþjónustuna. Þú getur haldið áfram að tefla án aðgangs.',
     welcome: 'Velkomin(n), {pseudo}.',
     welcomeBack: 'Gaman að sjá þig aftur, {pseudo}.',
     language: 'Tungumál',
+    languageHint:
+      'Tungumál aðgangsins: það fylgir þér á öll tæki þar sem þú skráir þig inn. Þú getur alltaf breytt því í stillingum.',
     welcomeHint: 'Reikningurinn er tilbúinn. Fáeinar stillingar og svo teflirðu.',
     skipAll: 'Sleppa, geri þetta síðar',
     nothingFinal: 'Allt er í stillingum og prófíl. Ekkert er endanlegt.',
@@ -1699,6 +1791,7 @@ export const is: Traduction = {
     eloField: 'Mín Elo-stig',
     orPlaceYourself: 'Eða áætlaðu gróflega',
     orYourRating: 'Eða Elo-stigin þín:',
+    yourEloAria: 'Elo-stigin þín',
     dontKnow: 'Veit ekki: mæla',
     dontKnowHint: 'Tólf stöður, sex mínútur. Stigin þín breytast ekki.',
     firstOpponentBefore: 'Fyrsti mótherji:',
@@ -1719,8 +1812,10 @@ export const is: Traduction = {
     notificationsEnable: 'Kveikja á tilkynningum',
     notificationsRefused:
       'Vafrinn hafnaði þeim fyrir þessa síðu. Þú getur leyft þær við hlið slóðarinnar.',
+    installManualTitle: 'Settu það á heimaskjáinn',
     installManualHint:
       'Snertu deilingarhnappinn í vafranum og svo „Bæta við heimaskjá“. Á iPhone og iPad kveikir það líka á tilkynningum.',
+    installNoStore: 'Ekkert að sækja í verslun: þetta er sama síðan, við hlið hinna forritanna.',
     installTitle: 'Setja upp appið',
     installHint: 'Tákn á heimaskjánum, á öllum skjánum. Ekkert að sækja í verslun.',
     install: 'Setja upp',
@@ -1729,21 +1824,45 @@ export const is: Traduction = {
       usernameTaken: 'Notandanafnið er frátekið.',
       invalidCredentials: 'Rangt notandanafn eða lykilorð.',
       weakPassword: 'Lykilorðið er of stutt (minnst 8 stafir).',
+      usernameTooShort: 'Of stutt nafn: minnst þrír stafir.',
+      usernameTooLong: 'Of langt nafn: mest tuttugu stafir.',
+      usernameCharacters:
+        'Notandanafn hefur hvorki bil né kommustafi: það er líka slóð prófílsins þíns. Aðeins stafir, tölur, bandstrik og undirstrik.',
+      linkExpired: 'Tengillinn er útrunninn eða á ekki við neitt. Biddu um nýjan.',
       emailTaken: 'Netfangið er þegar í notkun.',
       generic: 'Eitthvað fór úrskeiðis. Reyndu aftur.',
     },
     google: {
       button: 'Halda áfram með Google',
       or: 'eða',
+      expired: 'Tíminn er liðinn: byrjaðu aftur með „Halda áfram með Google“.',
+      alreadyUsed: 'Þessi Google-aðgangur er þegar tengdur öðrum aðgangi á síðunni.',
       failCancelled: 'Hætt við innskráningu með Google.',
       failRefused: 'Google gat ekki staðfest hver þú ert. Reyndu aftur.',
+      failUnavailable: 'Innskráning með Google er ekki í boði á þessum þjóni.',
+      failKnownEmail:
+        'Aðgangur á síðunni notar þegar netfang þessa Google-aðgangs og er ekki hægt að tengja við hann. Skráðu þig inn með notandanafni.',
       chooseTitle: 'Aðeins notandanafn eftir',
       chooseHello: 'Halló {nom}!',
       chooseBlurb:
         'Google-reikningurinn er staðfestur. Veldu nafnið sem birtist í skákum og á stigatöflu.',
       chooseSubmit: 'Stofna aðganginn minn',
+      chooseExpired: 'Þessi skráning er útrunnin.',
+      chooseRestart: 'Byrja aftur með Google',
+      mergeTitle: 'Ertu þegar með aðgang?',
+      mergeBlurb:
+        'Aðgangurinn „{pseudo}“ notar þegar netfang Google-aðgangsins þíns. Ef þú átt hann skaltu skrifa lykilorð hans: síðan geturðu skráð þig inn með Google.',
+      mergeSubmit: 'Tengja við aðganginn minn',
+      mergeOtherQuestion: 'Ekki þinn aðgangur?',
+      mergeOtherLink: 'Stofna nýjan',
+      mergeWrongPassword: 'Þetta er ekki lykilorð þessa aðgangs.',
+      mergeDone: 'Google er tengt aðganginum þínum {pseudo}: nú geturðu skráð þig inn með því.',
       link: 'Tengja Google-reikninginn minn',
       linked: 'Innskráning með Google virk',
+      linkedNow: 'Google-aðgangurinn þinn er tengdur: nú geturðu skráð þig inn með honum.',
+      linkedElsewhere: 'Þessi Google-aðgangur er þegar tengdur öðrum aðgangi á síðunni.',
+      noPasswordDelete:
+        'Aðgangurinn var stofnaður með Google og hefur ekkert lykilorð: notandanafnið nægir til að staðfesta.',
     },
   },
 
@@ -2120,6 +2239,7 @@ export const is: Traduction = {
 
   meta: {
     androidApp: 'Android-forritið',
+    deleteAccount: 'Eyða aðganginum þínum',
     installDesktop: 'Setja upp á tölvunni',
     about: 'Um vefinn',
     admin: 'Stjórnun',

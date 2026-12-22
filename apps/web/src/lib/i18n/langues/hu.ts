@@ -586,13 +586,71 @@ export const hu: Traduction = {
 
   appli: {
     title: 'Az androidos alkalmazás',
+    intro:
+      'Le Coup Parfait a telefonodon: ikon a kezdőképernyőn, teljes képernyő, böngésző nélkül.',
     download: 'Az alkalmazás letöltése',
+    fileLine: '{version} verzió · APK-fájl Androidra',
+    installTitle: 'Telepítés',
+    step1:
+      'Androidos telefonodon koppints „Az alkalmazás letöltése” gombra. Ha a böngésző figyelmeztet, hogy az ilyen fájl káros lehet, erősítsd meg a letöltést.',
+    step2:
+      'Nyisd meg a le-coup-parfait.apk fájlt a letöltési értesítésből vagy a Fájlok alkalmazás Letöltések mappájából.',
+    step3:
+      'Első alkalommal az Android letiltja a nem Play Áruházból származó alkalmazásokat: koppints a „Beállítások” gombra, engedélyezd ezt a forrást, majd lépj vissza.',
+    step4: 'Koppints a „Telepítés” gombra. A huszár megjelenik a kezdőképernyőn.',
+    fromComputer: 'Számítógépnél ülsz? Nyisd meg ezt az oldalt a telefonodon.',
+    iphone:
+      'iPhone-on és iPaden nincs telepítendő fájl: add hozzá az oldalt Safariban a megosztás gombbal, majd „Hozzáadás a Főképernyőhöz”.',
+    updatesTitle: 'Frissítések',
+    updatesContent:
+      'A tartalom magától frissül: az alkalmazás az élő oldalt mutatja, minden újdonság azonnal megjelenik.',
+    updatesShell:
+      'Maga az alkalmazás ritkábban változik. Ha új verzió jön, felajánlja, és a régire telepíti: a fiókod, a játszmáid és a beállításaid megmaradnak.',
+    notificationsTitle: 'Értesítések',
+    notificationsInApp:
+      'Az alkalmazás úgy értesít, mint bármelyik másik: meghívás játszmára, barátkérés, levelezési lépés, napi feladvány. Kapcsold be a Beállítások Értesítések lapján.',
+    yourApp: 'Az alkalmazásod',
+    installedVersion: '{version} verzió',
     upToDate: 'Naprakész',
+    newVersion: 'A(z) {version} verzió készen áll.',
     update: 'Frissítés',
+    auto: 'Automatikus frissítés',
+    updatesByPlay: 'A frissítések a Play Áruházból jönnek, mint a többi alkalmazásnál.',
+    autoHint:
+      'Ha új verzió jön, az alkalmazás magától letölti, és megnyitja a telepítőt. Az Android mindig megerősítést kér.',
+    stepAuthorize:
+      'Engedélyezd, hogy a „Le Coup Parfait” alkalmazásokat telepítsen, majd gyere vissza: a frissítés magától folytatódik.',
+    stepDownload: 'Frissítés letöltése…',
+    stepDownloadPercent: 'Frissítés letöltése… {pourcentage}%',
+    stepInstaller: 'Erősítsd meg a frissítést az Android ablakában.',
+    stepError: 'A frissítést nem sikerült letölteni. Ellenőrizd a kapcsolatot, és próbáld újra.',
+    signInTitle: 'Értesítések ezen a telefonon',
+    signInBlurb:
+      'Jelentkezz be az alkalmazásban: így megkapod a meghívásokat, a levelezési lépéseket és a napi feladvány emlékeztetőjét.',
+    bannerTitle: 'Új verzió érhető el',
+    bannerBlurb: 'A(z) {version} verzió erre települ: a fiókod és a játszmáid megmaradnak.',
+  },
+
+  suppressionCompte: {
+    title: 'Fiók törlése',
+    intro: 'Ez végleges: nincs visszaút.',
+    erased:
+      'Ami törlődik: e-mail-címed, jelszavad, haladásod, elemzéseid és tanulmányaid, barátaid, kihívásaid, értesítéseid, értékszámod és annak története.',
+    kept: 'Ami marad: játszmáid névtelenül (joueur-…), mert az ellenfeleidéi is. Semmi sem utal többé a fiókodra.',
+    password: 'A jelszavad',
+    confirmName: 'Megerősítéshez írd be a felhasználóneved: {pseudo}',
+    button: 'Fiókom végleges törlése',
+    done: 'A fiókod törölve. Viszlát!',
+    signedOut: 'Előbb jelentkezz be: a törlést a jelszavad erősíti meg.',
+    admin:
+      'Rendszergazdai fiók innen nem törölhető: a neve jogokat ad, és aki később felveszi, megkapná őket.',
+    forgot: 'Elfelejtetted a jelszavad? Előbb állítsd helyre, aztán gyere vissza.',
+    link: 'Fiókom törlése',
   },
 
   confidentialite: {
     notificationsTitle: 'Értesítések',
+    deleteTitle: 'Fiók törlése',
   },
 
   install: {
@@ -1013,8 +1071,33 @@ export const hu: Traduction = {
 
   elo: {
     title: 'Élő-kalkulátor',
+    intro:
+      'Értékszámod, K-tényeződ, játszmáid: mit hoz vagy visz a verseny játszmáról játszmára, és a teljesítményértéked. A számítás a FIDE-é.',
+    yourRating: 'Az értékszámod',
+    ratingRange: '1000 és 3500 között.',
+    coefficient: 'K-tényező',
+    k40: '30-nál kevesebb értékelt játszma, vagy 18 év és 2300 alatt',
+    k20: 'az általános eset, 2400 alatt',
+    k10: 'ha egyszer elérted a 2400-at, visszaesés után is',
+    win: 'Győzelem',
     drawResult: 'Döntetlen',
+    loss: 'Vereség',
+    gamesHint: 'az ellenfél értékszáma, majd az eredmény',
     yourGames: 'Játszmáid',
+    opponentRating: '{n}. ellenfél értékszáma',
+    gameResult: '{n}. játszma eredménye',
+    removeGame: '{n}. játszma törlése',
+    addGame: 'Játszma hozzáadása',
+    summary: 'Összegzés',
+    change: 'Változás',
+    newRating: 'új értékszám',
+    score: 'Pont',
+    expected: 'várható',
+    performance: 'Teljesítmény',
+    opponentsAt: 'ellenfelek:',
+    onAverage: 'átlagosan',
+    formulaNote:
+      'Várható pont a logisztikus képlettel, az eltérés 400 pontra korlátozva, mint a FIDE-nél; a teljesítmény az átváltási táblázatából, legfeljebb ±800. A francia szövetség ugyanígy számolja a nemzeti értékszámát.',
   },
 
   listen: {
@@ -1763,18 +1846,26 @@ export const hu: Traduction = {
     passwordHintLong: 'Legalább 8 karakter. A hossz többet számít, mint a jelek.',
     forgotPassword: 'Elfelejtetted a jelszavad?',
     emailHint: 'Nem kötelező. Csak a jelszó visszaszerzéséhez. Senkinek nem adjuk át.',
+    emailHintNoMail:
+      'Nem kötelező, és egyelőre haszontalan: ez a szerver még nem küld e-mailt, így az elveszett jelszó nem állítható helyre. Olyat válassz, amire emlékszel.',
     trySuggestion: 'Próbáld: „{pseudo}”',
     continueWithout: 'vagy folytasd fiók nélkül →',
     whatAccountAdds:
       'Játék, tanulás, feladványok és elemzés fiók nélkül is megy. A fiókkal jön a karrier, a mentett elemzések, a napi kihívás, a sorozat, az értékszám és az előzmények.',
     invitesYou: '{pseudo} játszani hív',
+    pickNameAndPlay: 'Válassz nevet, és lépj be a játszmába. Fiók nem kell.',
     yourName: 'A neved',
     play: 'Játék',
+    orSignUpBelow:
+      'Vagy hozz létre fiókot lent: {pseudo} bekerül a listádba, és az értékszámod játszmáról játszmára megmarad.',
     gameFailed: 'Nem sikerült elindítani a játszmát.',
     serverUnreachable: 'A szerver nem érhető el.',
+    accountsUnreachable: 'A fiókszolgáltatás nem érhető el. Fiók nélkül tovább játszhatsz.',
     welcome: 'Üdv, {pseudo}.',
     welcomeBack: 'Jó újra látni, {pseudo}.',
     language: 'Nyelv',
+    languageHint:
+      'A fiókod nyelve: minden eszközön ez vár, ahol bejelentkezel. A beállításokban bármikor módosíthatod.',
     welcomeHint: 'A fiókod elkészült. Pár beállítás, és játszhatsz.',
     skipAll: 'Kihagyom, majd később',
     nothingFinal: 'Minden ott van a beállításokban és a profilodban. Semmi sem végleges.',
@@ -1801,6 +1892,7 @@ export const hu: Traduction = {
     eloField: 'Az Élőm',
     orPlaceYourself: 'Vagy becsüld meg',
     orYourRating: 'Vagy az Élőd:',
+    yourEloAria: 'Élő-pontszámod',
     dontKnow: 'Nem tudom: mérjük meg',
     dontKnowHint: 'Tizenkét állás, hat perc. Az értékszámod nem változik.',
     firstOpponentBefore: 'Első ellenfél:',
@@ -1821,8 +1913,11 @@ export const hu: Traduction = {
     notificationsEnable: 'Értesítések bekapcsolása',
     notificationsRefused:
       'A böngésződ elutasította ezen az oldalon. A cím mellett engedélyezheted.',
+    installManualTitle: 'Tedd a kezdőképernyőre',
     installManualHint:
       'Koppints a böngésző megosztás gombjára, majd a „Főképernyőhöz adás” pontra. iPhone-on és iPaden ez az értesítéseket is bekapcsolja.',
+    installNoStore:
+      'Nincs mit letölteni áruházból: ugyanaz az oldal, a többi alkalmazásod mellett.',
     installTitle: 'Alkalmazás telepítése',
     installHint: 'Ikon a kezdőképernyőn, teljes képernyőn. Áruházból nem kell letölteni.',
     install: 'Telepítés',
@@ -1832,20 +1927,45 @@ export const hu: Traduction = {
       invalidCredentials: 'Hibás felhasználónév vagy jelszó.',
       weakPassword: 'A jelszó túl rövid (legalább 8 karakter).',
       invalidUsername: 'Érvénytelen név: 3–20 alfanumerikus karakter.',
+      usernameTooShort: 'Túl rövid név: legalább három karakter.',
+      usernameTooLong: 'Túl hosszú név: legfeljebb húsz karakter.',
+      usernameCharacters:
+        'A felhasználónévben nincs szóköz és ékezet: ez a profilod címe is. Csak betű, szám, kötőjel és aláhúzás.',
+      linkExpired: 'Ez a link lejárt, vagy nem tartozik semmihez. Kérj újat.',
       emailTaken: 'Ez a cím már használatban van.',
       generic: 'Valami félresikerült. Próbáld újra.',
     },
     google: {
       button: 'Folytatás Google-lal',
       or: 'vagy',
+      expired: 'Lejárt az idő: kezdd újra a „Folytatás Google-lal” gombbal.',
+      alreadyUsed: 'Ez a Google-fiók már egy másik itteni fiókhoz van kapcsolva.',
       failCancelled: 'Google-bejelentkezés megszakítva.',
       failRefused: 'A Google nem tudta igazolni, ki vagy. Próbáld újra.',
+      failUnavailable: 'Ezen a szerveren nincs Google-bejelentkezés.',
+      failKnownEmail:
+        'Egy itteni fiók már használja ennek a Google-fióknak a címét, és nem kapcsolható hozzá. Jelentkezz be a felhasználóneveddel.',
       chooseTitle: 'Már csak egy felhasználónév kell',
       chooseHello: 'Szia, {nom}!',
       chooseBlurb: 'A Google-fiókod igazolva. Válassz nevet a játszmákhoz és a ranglistához.',
       chooseSubmit: 'Fiókom létrehozása',
+      chooseExpired: 'Ez a regisztráció lejárt.',
+      chooseRestart: 'Újrakezdés Google-lal',
+      mergeTitle: 'Van már fiókod?',
+      mergeBlurb:
+        'A(z) „{pseudo}” fiók már használja a Google-fiókod címét. Ha a tiéd, írd be a jelszavát: utána Google-lal is bejelentkezhetsz.',
+      mergeSubmit: 'Csatolás a fiókomhoz',
+      mergeOtherQuestion: 'Nem a te fiókod?',
+      mergeOtherLink: 'Új létrehozása',
+      mergeWrongPassword: 'Nem ez a fiók jelszava.',
+      mergeDone:
+        'A Google össze van kapcsolva a(z) {pseudo} fiókoddal: mostantól így is bejelentkezhetsz.',
       link: 'Google-fiókom összekapcsolása',
       linked: 'Google-bejelentkezés bekapcsolva',
+      linkedNow: 'A Google-fiókod össze van kapcsolva: mostantól így is bejelentkezhetsz.',
+      linkedElsewhere: 'Ez a Google-fiók már egy másik itteni fiókhoz van kapcsolva.',
+      noPasswordDelete:
+        'A fiókod Google-lal készült, és nincs jelszava: a megerősítéshez elég a felhasználóneved.',
     },
   },
 
@@ -2225,6 +2345,7 @@ export const hu: Traduction = {
 
   meta: {
     androidApp: 'Az androidos alkalmazás',
+    deleteAccount: 'Fiók törlése',
     installDesktop: 'Telepítés számítógépre',
     about: 'Névjegy',
     admin: 'Adminisztráció',

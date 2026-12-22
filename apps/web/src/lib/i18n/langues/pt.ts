@@ -596,13 +596,71 @@ export const pt: Traduction = {
 
   appli: {
     title: 'O aplicativo Android',
+    intro:
+      'Le Coup Parfait no seu celular: um ícone na tela inicial, tela cheia e nenhum navegador para abrir.',
     download: 'Baixar o aplicativo',
+    fileLine: 'Versão {version} · arquivo APK para Android',
+    installTitle: 'Como instalar',
+    step1:
+      'No seu celular Android, toque em “Baixar o aplicativo”. Se o navegador avisar que esse tipo de arquivo pode ser perigoso, confirme o download.',
+    step2:
+      'Abra o arquivo le-coup-parfait.apk pela notificação de download ou no app Arquivos, em Downloads.',
+    step3:
+      'Na primeira vez, o Android bloqueia aplicativos que não vêm da Play Store: toque em “Configurações”, ative “Permitir desta fonte” e volte.',
+    step4: 'Toque em “Instalar”. O cavalo aparece na sua tela inicial.',
+    fromComputer: 'No computador? Abra esta página no celular.',
+    iphone:
+      'No iPhone ou iPad não há arquivo para instalar: adicione o site à tela de início pelo Safari, com o botão de compartilhar e depois “Adicionar à Tela de Início”.',
+    updatesTitle: 'Atualizações',
+    updatesContent:
+      'O conteúdo se atualiza sozinho: o aplicativo mostra o site ao vivo, e cada novidade chega na hora.',
+    updatesShell:
+      'O aplicativo em si muda menos. Quando sai uma versão nova, ele a oferece e a instala por cima da antiga: sua conta, suas partidas e seus ajustes ficam.',
+    notificationsTitle: 'Notificações',
+    notificationsInApp:
+      'O aplicativo avisa você como qualquer outro: um convite para jogar, um pedido de amizade, um lance por correspondência, o desafio do dia. Ative em Preferências, aba Notificações.',
+    yourApp: 'Seu aplicativo',
+    installedVersion: 'Versão {version}',
     upToDate: 'Atualizado',
+    newVersion: 'A versão {version} está pronta.',
     update: 'Atualizar',
+    auto: 'Atualização automática',
+    updatesByPlay: 'As atualizações chegam pela Play Store, como nos seus outros aplicativos.',
+    autoHint:
+      'Quando sai uma versão nova, o aplicativo baixa sozinho e abre o instalador. O Android sempre pede sua confirmação.',
+    stepAuthorize:
+      'Permita que “Le Coup Parfait” instale aplicativos e volte aqui: a atualização vai continuar sozinha.',
+    stepDownload: 'Baixando a atualização…',
+    stepDownloadPercent: 'Baixando a atualização… {pourcentage}%',
+    stepInstaller: 'Confirme a atualização na janela do Android.',
+    stepError: 'Não foi possível baixar a atualização. Verifique a conexão e tente de novo.',
+    signInTitle: 'Receba avisos neste celular',
+    signInBlurb:
+      'Entre no aplicativo: você poderá receber convites, lances por correspondência e o lembrete do desafio do dia.',
+    bannerTitle: 'Nova versão do aplicativo',
+    bannerBlurb: 'A versão {version} é instalada por cima desta: sua conta e suas partidas ficam.',
+  },
+
+  suppressionCompte: {
+    title: 'Excluir sua conta',
+    intro: 'É definitivo: não dá para voltar atrás.',
+    erased:
+      'O que é apagado: seu e-mail, sua senha, seu progresso, suas análises e estudos, seus amigos, seus desafios, suas notificações, sua pontuação e o histórico dela.',
+    kept: 'O que fica: suas partidas, com um nome anônimo (joueur-…), porque também são dos seus adversários. Nada nelas aponta mais para sua conta.',
+    password: 'Sua senha',
+    confirmName: 'Digite seu nome de usuário, {pseudo}, para confirmar',
+    button: 'Excluir minha conta definitivamente',
+    done: 'Sua conta foi excluída. Até mais!',
+    signedOut: 'Entre primeiro: a exclusão é confirmada com sua senha.',
+    admin:
+      'Uma conta de administração não pode ser excluída aqui: o nome dela dá direitos, e liberá-lo os entregaria a quem o pegasse depois.',
+    forgot: 'Esqueceu a senha? Recupere-a primeiro e volte aqui.',
+    link: 'Excluir minha conta',
   },
 
   confidentialite: {
     notificationsTitle: 'Notificações',
+    deleteTitle: 'Excluir sua conta',
   },
 
   install: {
@@ -1020,8 +1078,33 @@ export const pt: Traduction = {
 
   elo: {
     title: 'Calculadora de Elo',
+    intro:
+      'Seu rating, seu fator K, suas partidas: o que o torneio dá ou custa a você, partida a partida, e sua performance. A fórmula é a da FIDE.',
+    yourRating: 'Seu rating',
+    ratingRange: 'Entre 1000 e 3500.',
+    coefficient: 'Fator K',
+    k40: 'menos de 30 partidas válidas, ou menos de 18 anos e abaixo de 2300',
+    k20: 'o caso geral, abaixo de 2400',
+    k10: 'depois de atingir 2400, mesmo que caia',
+    win: 'Vitória',
     drawResult: 'Empate',
+    loss: 'Derrota',
+    gamesHint: 'rating do adversário, depois o resultado',
     yourGames: 'Suas partidas',
+    opponentRating: 'Rating do adversário {n}',
+    gameResult: 'Resultado da partida {n}',
+    removeGame: 'Remover a partida {n}',
+    addGame: 'Adicionar uma partida',
+    summary: 'Balanço',
+    change: 'Variação',
+    newRating: 'novo rating',
+    score: 'Pontos',
+    expected: 'esperados',
+    performance: 'Performance',
+    opponentsAt: 'adversários de',
+    onAverage: 'em média',
+    formulaNote:
+      'Pontos esperados pela fórmula logística, com a diferença limitada a 400 pontos como faz a FIDE; performance lida na tabela de conversão dela, limitada a ±800. A federação francesa aplica a mesma fórmula ao seu rating nacional.',
   },
 
   listen: {
@@ -1774,18 +1857,26 @@ export const pt: Traduction = {
     passwordHintLong: 'Mínimo de 8 caracteres. O tamanho conta mais que os símbolos.',
     forgotPassword: 'Esqueceu a senha?',
     emailHint: 'Opcional. Só para recuperar a senha. Nunca é repassado a ninguém.',
+    emailHintNoMail:
+      'Opcional, e por enquanto sem uso: este servidor ainda não envia e-mails, então uma senha perdida não pode ser recuperada. Escolha uma de que você se lembre.',
     trySuggestion: 'Tente “{pseudo}”',
     continueWithout: 'ou continue sem conta →',
     whatAccountAdds:
       'Jogar, aprender, resolver puzzles e analisar funciona sem conta. A conta acrescenta a carreira, análises salvas, o desafio do dia, sua sequência, seu Elo e o histórico.',
     invitesYou: '{pseudo} convida você para jogar',
+    pickNameAndPlay: 'Escolha um nome e entre na partida. Sem conta.',
     yourName: 'Seu nome',
     play: 'Jogar',
+    orSignUpBelow:
+      'Ou crie uma conta abaixo: {pseudo} entra na sua lista e você mantém sua pontuação de uma partida para outra.',
     gameFailed: 'Não foi possível iniciar a partida.',
     serverUnreachable: 'O servidor está inacessível.',
+    accountsUnreachable: 'O serviço de contas não responde. Você pode continuar jogando sem conta.',
     welcome: 'Boas-vindas, {pseudo}.',
     welcomeBack: 'Que bom ver você de novo, {pseudo}.',
     language: 'Idioma',
+    languageHint:
+      'O idioma da sua conta: ele vale em qualquer aparelho em que você entrar. Mude quando quiser nas preferências.',
     welcomeHint: 'Sua conta foi criada. Alguns ajustes e vamos jogar.',
     skipAll: 'Pular, faço isso depois',
     nothingFinal: 'Tudo fica nas configurações e no perfil. Nada é definitivo.',
@@ -1812,6 +1903,7 @@ export const pt: Traduction = {
     eloField: 'Meu Elo',
     orPlaceYourself: 'Ou estime seu nível',
     orYourRating: 'Ou seu Elo:',
+    yourEloAria: 'Seu rating Elo',
     dontKnow: 'Não sei: medir',
     dontKnowHint: 'Doze posições, seis minutos. Sua pontuação não muda.',
     firstOpponentBefore: 'Primeiro adversário proposto:',
@@ -1833,8 +1925,11 @@ export const pt: Traduction = {
     notificationsEnable: 'Ativar as notificações',
     notificationsRefused:
       'Seu navegador recusou as notificações deste site. Você pode permiti-las ao lado do endereço.',
+    installManualTitle: 'Coloque na sua tela inicial',
     installManualHint:
       'Toque em compartilhar no navegador e depois em “Adicionar à Tela de Início”. No iPhone e iPad, isso também libera as notificações.',
+    installNoStore:
+      'Nada para baixar de uma loja: é o mesmo site, ao lado dos seus outros aplicativos.',
     installTitle: 'Instalar o aplicativo',
     installHint: 'Um ícone na tela inicial, em tela cheia. Nada para baixar de uma loja.',
     install: 'Instalar',
@@ -1844,21 +1939,45 @@ export const pt: Traduction = {
       invalidCredentials: 'Nome de usuário ou senha incorretos.',
       weakPassword: 'Senha curta demais (mínimo de 8 caracteres).',
       invalidUsername: 'Nome inválido: de 3 a 20 caracteres alfanuméricos.',
+      usernameTooShort: 'Nome curto demais: no mínimo três caracteres.',
+      usernameTooLong: 'Nome longo demais: no máximo vinte caracteres.',
+      usernameCharacters:
+        'Um nome de usuário não tem espaço nem acento: ele também é o endereço do seu perfil. Só letras, números, hífen e sublinhado.',
+      linkExpired: 'Este link expirou ou não corresponde a nada. Peça outro.',
       emailTaken: 'Esse endereço já está em uso.',
       generic: 'Algo deu errado. Tente de novo.',
     },
     google: {
       button: 'Continuar com o Google',
       or: 'ou',
+      expired: 'O tempo acabou: comece de novo em “Continuar com o Google”.',
+      alreadyUsed: 'Esta conta Google já está vinculada a outra conta deste site.',
       failCancelled: 'Entrada com o Google cancelada.',
       failRefused: 'O Google não conseguiu confirmar quem você é. Tente de novo.',
+      failUnavailable: 'A entrada com Google não é oferecida neste servidor.',
+      failKnownEmail:
+        'Uma conta deste site já usa o endereço desta conta Google e não pode ser vinculada a ela. Entre com seu nome de usuário.',
       chooseTitle: 'Só falta um nome de usuário',
       chooseHello: 'Olá, {nom}!',
       chooseBlurb:
         'Sua conta Google está verificada. Escolha o nome que aparecerá nas partidas e na classificação.',
       chooseSubmit: 'Criar minha conta',
+      chooseExpired: 'Este cadastro expirou.',
+      chooseRestart: 'Recomeçar com o Google',
+      mergeTitle: 'Já tem uma conta?',
+      mergeBlurb:
+        'A conta “{pseudo}” já usa o endereço da sua conta Google. Se ela for sua, digite a senha dela: depois você poderá entrar nela com o Google.',
+      mergeSubmit: 'Unir à minha conta',
+      mergeOtherQuestion: 'Não é sua conta?',
+      mergeOtherLink: 'Criar uma nova',
+      mergeWrongPassword: 'Essa não é a senha desta conta.',
+      mergeDone: 'O Google está vinculado à sua conta {pseudo}: agora você pode entrar com ele.',
       link: 'Vincular minha conta Google',
       linked: 'Entrada com o Google ativada',
+      linkedNow: 'Sua conta Google está vinculada: agora você pode entrar com ela.',
+      linkedElsewhere: 'Esta conta Google já está vinculada a outra conta deste site.',
+      noPasswordDelete:
+        'Sua conta foi criada com o Google e não tem senha: seu nome de usuário basta para confirmar.',
     },
   },
 
@@ -2243,6 +2362,7 @@ export const pt: Traduction = {
 
   meta: {
     androidApp: 'O aplicativo Android',
+    deleteAccount: 'Excluir sua conta',
     installDesktop: 'Instalar no computador',
     about: 'Sobre',
     admin: 'Administração',

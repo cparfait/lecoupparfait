@@ -576,13 +576,70 @@ export const cs: Traduction = {
 
   appli: {
     title: 'Aplikace pro Android',
+    intro: 'Le Coup Parfait v telefonu: ikona na ploše, celá obrazovka a žádný prohlížeč.',
     download: 'Stáhnout aplikaci',
+    fileLine: 'Verze {version} · soubor APK pro Android',
+    installTitle: 'Instalace',
+    step1:
+      'Na telefonu s Androidem klepni na „Stáhnout aplikaci“. Pokud prohlížeč varuje, že takový soubor může být škodlivý, stažení potvrď.',
+    step2:
+      'Otevři soubor le-coup-parfait.apk z oznámení o stažení nebo v aplikaci Soubory, ve složce Stažené.',
+    step3:
+      'Poprvé Android blokuje aplikace mimo Obchod Play: klepni na „Nastavení“, povol tento zdroj a vrať se zpět.',
+    step4: 'Klepni na „Instalovat“. Na ploše se objeví jezdec.',
+    fromComputer: 'U počítače? Otevři tuto stránku v telefonu.',
+    iphone:
+      'Na iPhonu a iPadu není co instalovat: přidej web na plochu v Safari tlačítkem sdílení a pak „Přidat na plochu“.',
+    updatesTitle: 'Aktualizace',
+    updatesContent:
+      'Obsah se aktualizuje sám: aplikace ukazuje živý web a každá novinka je tu hned.',
+    updatesShell:
+      'Samotná aplikace se mění méně často. Když vyjde nová verze, nabídne ti ji a nainstaluje přes starou: účet, partie i nastavení zůstanou.',
+    notificationsTitle: 'Oznámení',
+    notificationsInApp:
+      'Aplikace tě upozorní jako každá jiná: pozvánka ke hře, žádost o přátelství, korespondenční tah, úloha dne. Zapni je v Nastavení, na kartě Oznámení.',
+    yourApp: 'Tvá aplikace',
+    installedVersion: 'Verze {version}',
     upToDate: 'Aktuální',
+    newVersion: 'Verze {version} je připravena.',
     update: 'Aktualizovat',
+    auto: 'Automatická aktualizace',
+    updatesByPlay: 'Aktualizace přicházejí přes Obchod Play, jako u ostatních aplikací.',
+    autoHint:
+      'Když vyjde nová verze, aplikace ji sama stáhne a otevře instalaci. Android vždy žádá o potvrzení.',
+    stepAuthorize:
+      'Povol aplikaci „Le Coup Parfait“ instalovat aplikace a vrať se sem: aktualizace bude pokračovat sama.',
+    stepDownload: 'Stahování aktualizace…',
+    stepDownloadPercent: 'Stahování aktualizace… {pourcentage} %',
+    stepInstaller: 'Potvrď aktualizaci v okně Androidu.',
+    stepError: 'Aktualizaci se nepodařilo stáhnout. Zkontroluj připojení a zkus to znovu.',
+    signInTitle: 'Oznámení na tomto telefonu',
+    signInBlurb:
+      'Přihlas se v aplikaci: pak budeš dostávat pozvánky, korespondenční tahy a připomínku úlohy dne.',
+    bannerTitle: 'Nová verze aplikace',
+    bannerBlurb: 'Verze {version} se nainstaluje přes tuto: účet a partie zůstanou.',
+  },
+
+  suppressionCompte: {
+    title: 'Smazat účet',
+    intro: 'Je to natrvalo: cesta zpět není.',
+    erased:
+      'Co se smaže: e-mailová adresa, heslo, postup, analýzy a studie, přátelé, výzvy, oznámení, rating a jeho historie.',
+    kept: 'Co zůstane: tvé partie pod anonymním jménem (joueur-…), protože patří i soupeřům. Nic v nich už neukazuje na tvůj účet.',
+    password: 'Tvé heslo',
+    confirmName: 'Pro potvrzení napiš své jméno {pseudo}',
+    button: 'Natrvalo smazat můj účet',
+    done: 'Tvůj účet je smazaný. Na shledanou!',
+    signedOut: 'Nejdřív se přihlas: smazání se potvrzuje heslem.',
+    admin:
+      'Účet správce odtud smazat nelze: jeho jméno dává práva a získal by je ten, kdo by si ho pak vzal.',
+    forgot: 'Zapomenuté heslo? Nejdřív ho obnov a pak se sem vrať.',
+    link: 'Smazat můj účet',
   },
 
   confidentialite: {
     notificationsTitle: 'Oznámení',
+    deleteTitle: 'Smazat účet',
   },
 
   install: {
@@ -995,8 +1052,33 @@ export const cs: Traduction = {
 
   elo: {
     title: 'Kalkulačka Elo',
+    intro:
+      'Tvůj rating, koeficient a partie: co ti turnaj dá nebo vezme, partii po partii, a tvá performance. Výpočet je jako u FIDE.',
+    yourRating: 'Tvůj rating',
+    ratingRange: 'Od 1000 do 3500.',
+    coefficient: 'Koeficient K',
+    k40: 'méně než 30 hodnocených partií, nebo do 18 let a pod 2300',
+    k20: 'obecný případ, pod 2400',
+    k10: 'po dosažení 2400, i po poklesu',
+    win: 'Výhra',
     drawResult: 'Remíza',
+    loss: 'Prohra',
+    gamesHint: 'rating soupeře, pak výsledek',
     yourGames: 'Tvé partie',
+    opponentRating: 'Rating soupeře {n}',
+    gameResult: 'Výsledek partie {n}',
+    removeGame: 'Odebrat partii {n}',
+    addGame: 'Přidat partii',
+    summary: 'Souhrn',
+    change: 'Změna',
+    newRating: 'nový rating',
+    score: 'Body',
+    expected: 'očekávané',
+    performance: 'Performance',
+    opponentsAt: 'soupeři:',
+    onAverage: 'v průměru',
+    formulaNote:
+      'Očekávané body podle logistického vzorce, rozdíl omezen na 400 bodů jako u FIDE; performance z její převodní tabulky, nejvýš ±800. Francouzská federace počítá svůj národní rating stejně.',
   },
 
   listen: {
@@ -1733,18 +1815,26 @@ export const cs: Traduction = {
     passwordHintLong: 'Nejméně 8 znaků. Délka znamená víc než symboly.',
     forgotPassword: 'Nepamatuješ si heslo?',
     emailHint: 'Nepovinné. Jen pro obnovu hesla. Nikomu se nepředává.',
+    emailHintNoMail:
+      'Nepovinné a zatím bez užitku: server ještě neposílá e-maily, takže ztracené heslo nelze obnovit. Vyber si takové, které si zapamatuješ.',
     trySuggestion: 'Zkus „{pseudo}“',
     continueWithout: 'nebo pokračuj bez účtu →',
     whatAccountAdds:
       'Hrát, učit se, řešit úlohy a analyzovat lze bez účtu. Účet přidá kariéru, uložené analýzy, denní výzvu, sérii, hodnocení a historii.',
     invitesYou: '{pseudo} tě zve ke hře',
+    pickNameAndPlay: 'Vyber si jméno a vstup do hry. Bez účtu.',
     yourName: 'Tvé jméno',
     play: 'Hrát',
+    orSignUpBelow:
+      'Nebo si níže vytvoř účet: {pseudo} přibude do tvého seznamu a rating ti zůstane z partie na partii.',
     gameFailed: 'Partii se nepodařilo spustit.',
     serverUnreachable: 'Server je nedostupný.',
+    accountsUnreachable: 'Služba účtů není dostupná. Můžeš hrát dál bez účtu.',
     welcome: 'Vítej, {pseudo}.',
     welcomeBack: 'Rádi tě zase vidíme, {pseudo}.',
     language: 'Jazyk',
+    languageHint:
+      'Jazyk tvého účtu: najdeš ho na každém zařízení, kde se přihlásíš. Kdykoli ho změníš v nastavení.',
     welcomeHint: 'Účet je vytvořen. Pár nastavení a hrajeme.',
     skipAll: 'Přeskočit, udělám to později',
     nothingFinal: 'Vše najdeš v nastavení a v profilu. Nic není definitivní.',
@@ -1770,6 +1860,7 @@ export const cs: Traduction = {
     eloField: 'Moje Elo',
     orPlaceYourself: 'Nebo se zhruba zařaď',
     orYourRating: 'Nebo tvé Elo:',
+    yourEloAria: 'Tvůj rating Elo',
     dontKnow: 'Nevím, změřit',
     dontKnowHint: 'Dvanáct pozic, šest minut. Hodnocení se nezmění.',
     firstOpponentBefore: 'První soupeř:',
@@ -1789,8 +1880,10 @@ export const cs: Traduction = {
     notificationsOn: 'Na tomto zařízení zapnuto.',
     notificationsEnable: 'Zapnout oznámení',
     notificationsRefused: 'Prohlížeč je pro tento web odmítl. Povolit je lze vedle adresy.',
+    installManualTitle: 'Přidej si ji na plochu',
     installManualHint:
       'Klepni v prohlížeči na sdílení a pak na „Přidat na plochu“. Na iPhonu a iPadu to zapne i oznámení.',
+    installNoStore: 'Z obchodu není co stahovat: je to stejný web vedle ostatních aplikací.',
     installTitle: 'Nainstalovat aplikaci',
     installHint: 'Ikona na ploše, celá obrazovka. Nic nestahuješ z obchodu.',
     install: 'Nainstalovat',
@@ -1800,20 +1893,43 @@ export const cs: Traduction = {
       invalidCredentials: 'Nesprávné jméno nebo heslo.',
       weakPassword: 'Heslo je příliš krátké (nejméně 8 znaků).',
       invalidUsername: 'Neplatné jméno: 3 až 20 alfanumerických znaků.',
+      usernameTooShort: 'Jméno je příliš krátké: aspoň tři znaky.',
+      usernameTooLong: 'Jméno je příliš dlouhé: nejvýš dvacet znaků.',
+      usernameCharacters:
+        'Uživatelské jméno nemá mezery ani diakritiku: je to i adresa tvého profilu. Jen písmena, číslice, pomlčka a podtržítko.',
+      linkExpired: 'Odkaz vypršel nebo k ničemu nepatří. Požádej o nový.',
       emailTaken: 'Tato adresa se už používá.',
       generic: 'Něco se pokazilo. Zkus to znovu.',
     },
     google: {
       button: 'Pokračovat přes Google',
       or: 'nebo',
+      expired: 'Čas vypršel: začni znovu přes „Pokračovat přes Google“.',
+      alreadyUsed: 'Tento účet Google je už propojen s jiným účtem na tomto webu.',
       failCancelled: 'Přihlášení přes Google zrušeno.',
       failRefused: 'Google nemohl potvrdit totožnost. Zkus to znovu.',
+      failUnavailable: 'Přihlášení přes Google tento server nenabízí.',
+      failKnownEmail:
+        'Účet na tomto webu už používá adresu tohoto účtu Google a nelze ho s ním propojit. Přihlas se svým jménem.',
       chooseTitle: 'Už jen uživatelské jméno',
       chooseHello: 'Ahoj, {nom}!',
       chooseBlurb: 'Účet Google je ověřen. Vyber jméno pro partie a žebříček.',
       chooseSubmit: 'Vytvořit můj účet',
+      chooseExpired: 'Tato registrace vypršela.',
+      chooseRestart: 'Začít znovu s Google',
+      mergeTitle: 'Už máš účet?',
+      mergeBlurb:
+        'Účet „{pseudo}“ už používá adresu tvého účtu Google. Je-li tvůj, zadej jeho heslo: pak se do něj přihlásíš přes Google.',
+      mergeSubmit: 'Připojit k mému účtu',
+      mergeOtherQuestion: 'Není to tvůj účet?',
+      mergeOtherLink: 'Vytvořit nový',
+      mergeWrongPassword: 'To není heslo k tomuto účtu.',
+      mergeDone: 'Google je propojen s tvým účtem {pseudo}: teď se jím můžeš přihlašovat.',
       link: 'Propojit můj účet Google',
       linked: 'Přihlášení přes Google zapnuto',
+      linkedNow: 'Tvůj účet Google je propojen: teď se jím můžeš přihlašovat.',
+      linkedElsewhere: 'Tento účet Google je už propojen s jiným účtem na tomto webu.',
+      noPasswordDelete: 'Tvůj účet vznikl přes Google a nemá heslo: k potvrzení stačí jméno.',
     },
   },
 
@@ -2191,6 +2307,7 @@ export const cs: Traduction = {
 
   meta: {
     androidApp: 'Aplikace pro Android',
+    deleteAccount: 'Smazat účet',
     installDesktop: 'Nainstalovat do počítače',
     about: 'O projektu',
     admin: 'Správa',

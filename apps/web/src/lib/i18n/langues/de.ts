@@ -603,13 +603,72 @@ export const de: Traduction = {
 
   appli: {
     title: 'Die Android-App',
+    intro:
+      'Le Coup Parfait auf deinem Handy: ein Symbol auf dem Startbildschirm, Vollbild und kein Browser mehr.',
     download: 'App herunterladen',
+    fileLine: 'Version {version} · APK-Datei für Android',
+    installTitle: 'Installation',
+    step1:
+      'Tippe auf deinem Android-Handy auf „App herunterladen“. Warnt der Browser, dass solche Dateien schädlich sein können, bestätige den Download.',
+    step2:
+      'Öffne die Datei le-coup-parfait.apk über die Download-Mitteilung oder in der Dateien-App unter Downloads.',
+    step3:
+      'Beim ersten Mal blockiert Android Apps, die nicht aus dem Play Store kommen: Tippe auf „Einstellungen“, erlaube diese Quelle und geh zurück.',
+    step4: 'Tippe auf „Installieren“. Der Springer erscheint auf deinem Startbildschirm.',
+    fromComputer: 'Am Computer? Öffne diese Seite auf deinem Handy.',
+    iphone:
+      'Auf iPhone oder iPad gibt es keine Datei: Füge die Seite in Safari über „Teilen“ und „Zum Home-Bildschirm“ hinzu.',
+    updatesTitle: 'Updates',
+    updatesContent:
+      'Die Inhalte aktualisieren sich selbst: Die App zeigt die Website live, jede Neuerung ist sofort da.',
+    updatesShell:
+      'Die App selbst ändert sich seltener. Kommt eine neue Version, bietet sie sie dir an und installiert sie über die alte: Konto, Partien und Einstellungen bleiben.',
+    notificationsTitle: 'Mitteilungen',
+    notificationsInApp:
+      'Die App meldet sich wie jede andere: Einladung zu einer Partie, Freundschaftsanfrage, Fernschachzug, Tagesaufgabe. Schalte sie in den Einstellungen unter Mitteilungen ein.',
+    yourApp: 'Deine App',
+    installedVersion: 'Version {version}',
     upToDate: 'Aktuell',
+    newVersion: 'Version {version} ist bereit.',
     update: 'Aktualisieren',
+    auto: 'Automatische Updates',
+    updatesByPlay: 'Updates kommen über den Play Store, wie bei deinen anderen Apps.',
+    autoHint:
+      'Kommt eine neue Version, lädt die App sie selbst herunter und öffnet die Installation. Android fragt dich immer nach einer Bestätigung.',
+    stepAuthorize:
+      'Erlaube „Le Coup Parfait“, Apps zu installieren, und komm zurück: Das Update läuft dann von selbst weiter.',
+    stepDownload: 'Update wird heruntergeladen…',
+    stepDownloadPercent: 'Update wird heruntergeladen… {pourcentage} %',
+    stepInstaller: 'Bestätige das Update im Android-Fenster.',
+    stepError:
+      'Das Update konnte nicht geladen werden. Prüfe deine Verbindung und versuch es noch einmal.',
+    signInTitle: 'Mitteilungen auf diesem Handy',
+    signInBlurb:
+      'Melde dich in der App an: Dann bekommst du Einladungen, Fernschachzüge und die Erinnerung an die Tagesaufgabe.',
+    bannerTitle: 'Neue Version der App',
+    bannerBlurb: 'Version {version} wird über diese installiert: Konto und Partien bleiben.',
+  },
+
+  suppressionCompte: {
+    title: 'Dein Konto löschen',
+    intro: 'Das ist endgültig: Es gibt kein Zurück.',
+    erased:
+      'Gelöscht werden: E-Mail-Adresse, Passwort, Fortschritt, Analysen und Studien, Freunde, Herausforderungen, Mitteilungen, deine Wertung und ihr Verlauf.',
+    kept: 'Es bleiben: deine Partien unter einem anonymen Namen (joueur-…), weil sie auch deinen Gegnern gehören. Nichts darin verweist noch auf dein Konto.',
+    password: 'Dein Passwort',
+    confirmName: 'Gib zur Bestätigung deinen Benutzernamen {pseudo} ein',
+    button: 'Mein Konto endgültig löschen',
+    done: 'Dein Konto ist gelöscht. Mach’s gut!',
+    signedOut: 'Melde dich zuerst an: Das Löschen wird mit deinem Passwort bestätigt.',
+    admin:
+      'Ein Admin-Konto lässt sich hier nicht löschen: Der Name verleiht Rechte, und wer ihn danach nimmt, bekäme sie geschenkt.',
+    forgot: 'Passwort vergessen? Stell es zuerst wieder her und komm dann zurück.',
+    link: 'Mein Konto löschen',
   },
 
   confidentialite: {
     notificationsTitle: 'Mitteilungen',
+    deleteTitle: 'Dein Konto löschen',
   },
 
   install: {
@@ -1033,8 +1092,33 @@ export const de: Traduction = {
 
   elo: {
     title: 'Elo-Rechner',
+    intro:
+      'Deine Elo-Zahl, dein K-Faktor, deine Partien: was dir das Turnier bringt oder kostet, Partie für Partie, dazu deine Leistung. Gerechnet wird wie bei der FIDE.',
+    yourRating: 'Deine Elo-Zahl',
+    ratingRange: 'Zwischen 1000 und 3500.',
+    coefficient: 'K-Faktor',
+    k40: 'weniger als 30 gewertete Partien, oder unter 18 Jahren und unter 2300',
+    k20: 'der Normalfall, unter 2400',
+    k10: 'sobald 2400 erreicht wurde, auch nach einem Rückgang',
+    win: 'Sieg',
     drawResult: 'Remis',
+    loss: 'Niederlage',
+    gamesHint: 'Elo des Gegners, dann das Ergebnis',
     yourGames: 'Deine Partien',
+    opponentRating: 'Elo von Gegner {n}',
+    gameResult: 'Ergebnis von Partie {n}',
+    removeGame: 'Partie {n} entfernen',
+    addGame: 'Partie hinzufügen',
+    summary: 'Bilanz',
+    change: 'Änderung',
+    newRating: 'neue Elo-Zahl',
+    score: 'Punkte',
+    expected: 'erwartet',
+    performance: 'Leistung',
+    opponentsAt: 'Gegner mit',
+    onAverage: 'im Schnitt',
+    formulaNote:
+      'Erwartete Punkte nach der logistischen Formel, Abstand wie bei der FIDE auf 400 Punkte begrenzt; Leistung aus ihrer Umrechnungstabelle, begrenzt auf ±800. Der französische Verband rechnet für seine nationale Wertung genauso.',
   },
 
   listen: {
@@ -1795,18 +1879,27 @@ export const de: Traduction = {
     passwordHintLong: 'Mindestens 8 Zeichen. Länge zählt mehr als Sonderzeichen.',
     forgotPassword: 'Passwort vergessen?',
     emailHint: 'Optional. Nur um dein Passwort wiederzubekommen. Wird nie weitergegeben.',
+    emailHintNoMail:
+      'Freiwillig und zurzeit ohne Nutzen: Dieser Server verschickt noch keine E-Mails, ein verlorenes Passwort ist also nicht zu retten. Nimm eins, das du dir merkst.',
     trySuggestion: 'Versuch „{pseudo}“',
     continueWithout: 'oder ohne Konto weitermachen →',
     whatAccountAdds:
       'Spielen, Lernen, Puzzles und Analyse gehen ohne Konto. Mit Konto kommen Karriere, gespeicherte Analysen, Tagesaufgabe, Serie, Wertung und Verlauf dazu.',
     invitesYou: '{pseudo} lädt dich zu einer Partie ein',
+    pickNameAndPlay: 'Wähle einen Namen und spiel mit. Kein Konto nötig.',
     yourName: 'Dein Name',
     play: 'Spielen',
+    orSignUpBelow:
+      'Oder erstelle unten ein Konto: {pseudo} kommt in deine Liste, und deine Wertung bleibt von Partie zu Partie.',
     gameFailed: 'Die Partie konnte nicht gestartet werden.',
     serverUnreachable: 'Der Server ist nicht erreichbar.',
+    accountsUnreachable:
+      'Der Kontodienst ist nicht erreichbar. Du kannst ohne Konto weiterspielen.',
     welcome: 'Willkommen, {pseudo}.',
     welcomeBack: 'Schön, dich wiederzusehen, {pseudo}.',
     language: 'Sprache',
+    languageHint:
+      'Die Sprache deines Kontos: Sie gilt auf jedem Gerät, auf dem du dich anmeldest. In den Einstellungen kannst du sie jederzeit ändern.',
     welcomeHint: 'Dein Konto ist erstellt. Noch ein paar Einstellungen, dann geht es los.',
     skipAll: 'Überspringen, das mache ich später',
     nothingFinal: 'Alles steht in den Einstellungen und im Profil. Nichts ist endgültig.',
@@ -1834,6 +1927,7 @@ export const de: Traduction = {
     eloField: 'Meine Elo',
     orPlaceYourself: 'Oder schätze dich ein',
     orYourRating: 'Oder deine Elo:',
+    yourEloAria: 'Deine Elo-Zahl',
     dontKnow: 'Weiß ich nicht: messen',
     dontKnowHint: 'Zwölf Stellungen, sechs Minuten. Deine Wertung bleibt unverändert.',
     firstOpponentBefore: 'Erster Gegner:',
@@ -1855,8 +1949,11 @@ export const de: Traduction = {
     notificationsEnable: 'Mitteilungen aktivieren',
     notificationsRefused:
       'Dein Browser hat sie für diese Seite abgelehnt. Neben der Adresse kannst du sie erlauben.',
+    installManualTitle: 'Auf den Startbildschirm legen',
     installManualHint:
       'Tippe im Browser auf „Teilen“, dann auf „Zum Home-Bildschirm“. Auf iPhone und iPad schaltet das auch Mitteilungen frei.',
+    installNoStore:
+      'Nichts aus einem Store laden: Es ist dieselbe Seite, neben deinen anderen Apps.',
     installTitle: 'App installieren',
     installHint: 'Ein Symbol auf dem Startbildschirm, im Vollbild. Kein Store nötig.',
     install: 'Installieren',
@@ -1866,21 +1963,47 @@ export const de: Traduction = {
       invalidCredentials: 'Benutzername oder Passwort falsch.',
       weakPassword: 'Passwort zu kurz (mindestens 8 Zeichen).',
       invalidUsername: 'Ungültiger Name: 3 bis 20 alphanumerische Zeichen.',
+      usernameTooShort: 'Name zu kurz: mindestens drei Zeichen.',
+      usernameTooLong: 'Name zu lang: höchstens zwanzig Zeichen.',
+      usernameCharacters:
+        'Ein Benutzername hat weder Leerzeichen noch Akzente: Er ist auch die Adresse deines Profils. Nur Buchstaben, Ziffern, Binde- und Unterstrich.',
+      linkExpired: 'Dieser Link ist abgelaufen oder passt zu nichts. Fordere einen neuen an.',
       emailTaken: 'Diese Adresse wird bereits verwendet.',
       generic: 'Etwas ist schiefgelaufen. Versuch es noch einmal.',
     },
     google: {
       button: 'Weiter mit Google',
       or: 'oder',
+      expired: 'Die Zeit ist um: Beginne neu mit „Weiter mit Google“.',
+      alreadyUsed: 'Dieses Google-Konto ist schon mit einem anderen Konto dieser Seite verbunden.',
       failCancelled: 'Google-Anmeldung abgebrochen.',
       failRefused: 'Google konnte dich nicht bestätigen. Versuch es noch einmal.',
+      failUnavailable: 'Die Anmeldung mit Google gibt es auf diesem Server nicht.',
+      failKnownEmail:
+        'Ein Konto dieser Seite nutzt schon die Adresse dieses Google-Kontos und lässt sich nicht damit verbinden. Melde dich mit deinem Benutzernamen an.',
       chooseTitle: 'Nur noch ein Benutzername',
       chooseHello: 'Hallo {nom}!',
       chooseBlurb:
         'Dein Google-Konto ist bestätigt. Wähle den Namen für deine Partien und die Rangliste.',
       chooseSubmit: 'Mein Konto erstellen',
+      chooseExpired: 'Diese Anmeldung ist abgelaufen.',
+      chooseRestart: 'Neu beginnen mit Google',
+      mergeTitle: 'Hast du schon ein Konto?',
+      mergeBlurb:
+        'Das Konto „{pseudo}“ nutzt schon die Adresse deines Google-Kontos. Ist es deins, gib sein Passwort ein: Danach kannst du dich dort mit Google anmelden.',
+      mergeSubmit: 'Mit meinem Konto verbinden',
+      mergeOtherQuestion: 'Nicht dein Konto?',
+      mergeOtherLink: 'Neues erstellen',
+      mergeWrongPassword: 'Das ist nicht das Passwort dieses Kontos.',
+      mergeDone:
+        'Google ist mit deinem Konto {pseudo} verbunden: Du kannst dich jetzt damit anmelden.',
       link: 'Mein Google-Konto verknüpfen',
       linked: 'Google-Anmeldung aktiv',
+      linkedNow: 'Dein Google-Konto ist verbunden: Du kannst dich jetzt damit anmelden.',
+      linkedElsewhere:
+        'Dieses Google-Konto ist schon mit einem anderen Konto dieser Seite verbunden.',
+      noPasswordDelete:
+        'Dein Konto wurde mit Google erstellt und hat kein Passwort: Dein Benutzername genügt zur Bestätigung.',
     },
   },
 
@@ -2265,6 +2388,7 @@ export const de: Traduction = {
 
   meta: {
     androidApp: 'Die Android-App',
+    deleteAccount: 'Dein Konto löschen',
     installDesktop: 'Auf dem Computer installieren',
     about: 'Über',
     admin: 'Verwaltung',

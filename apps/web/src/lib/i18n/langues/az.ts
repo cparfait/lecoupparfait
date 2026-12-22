@@ -556,13 +556,71 @@ export const az: Traduction = {
 
   appli: {
     title: 'Android tətbiqi',
+    intro:
+      'Le Coup Parfait telefonunda: ana ekranda nişan, tam ekran, brauzer açmağa ehtiyac yoxdur.',
     download: 'Tətbiqi yüklə',
+    fileLine: 'Versiya {version} · Android üçün APK faylı',
+    installTitle: 'Quraşdırma',
+    step1:
+      'Android telefonunda “Tətbiqi yüklə”yə toxun. Brauzer belə faylın zərərli ola biləcəyini desə, yükləməni təsdiqlə.',
+    step2:
+      'le-coup-parfait.apk faylını yükləmə bildirişindən və ya Fayllar tətbiqində, Yükləmələr bölməsindən aç.',
+    step3:
+      'İlk dəfə Android Play Store-dan gəlməyən tətbiqləri bloklayır: “Ayarlar”a toxun, bu mənbəyə icazə ver və geri qayıt.',
+    step4: '“Quraşdır”a toxun. At ana ekranda görünür.',
+    fromComputer: 'Kompüterdəsən? Bu səhifəni telefonda aç.',
+    iphone:
+      'iPhone və iPad-də fayl yoxdur: saytı Safari-dən paylaşma düyməsi, sonra “Ana ekrana əlavə et” ilə əlavə et.',
+    updatesTitle: 'Yeniləmələr',
+    updatesContent:
+      'Məzmun özü yenilənir: tətbiq saytı canlı göstərir və hər yenilik dərhal gəlir.',
+    updatesShell:
+      'Tətbiqin özü daha az dəyişir. Yeni versiya çıxanda sənə təklif olunur və köhnənin üstünə qurulur: hesabın, partiyaların və ayarların qalır.',
+    notificationsTitle: 'Bildirişlər',
+    notificationsInApp:
+      'Tətbiq başqaları kimi xəbər verir: oyun dəvəti, dostluq istəyi, yazışma gedişi, günün çağırışı. Ayarların Bildirişlər bölməsində aç.',
+    yourApp: 'Tətbiqin',
+    installedVersion: 'Versiya {version}',
     upToDate: 'Yenidir',
+    newVersion: '{version} versiyası hazırdır.',
     update: 'Yenilə',
+    auto: 'Avtomatik yeniləmə',
+    updatesByPlay: 'Yeniləmələr digər tətbiqlərdə olduğu kimi Play Store-dan gəlir.',
+    autoHint:
+      'Yeni versiya çıxanda tətbiq onu özü yükləyir və quraşdırıcını açır. Android həmişə təsdiq istəyir.',
+    stepAuthorize:
+      '“Le Coup Parfait”ə tətbiq quraşdırmağa icazə ver, sonra bura qayıt: yeniləmə özü davam edəcək.',
+    stepDownload: 'Yeniləmə yüklənir…',
+    stepDownloadPercent: 'Yeniləmə yüklənir… {pourcentage}%',
+    stepInstaller: 'Yeniləməni Android pəncərəsində təsdiqlə.',
+    stepError: 'Yeniləmə yüklənmədi. Bağlantını yoxla və yenidən cəhd et.',
+    signInTitle: 'Bu telefonda xəbər al',
+    signInBlurb:
+      'Tətbiqdə daxil ol: dəvətləri, yazışma gedişlərini və günün çağırışı xatırlatmasını ala bilərsən.',
+    bannerTitle: 'Tətbiqin yeni versiyası',
+    bannerBlurb: '{version} versiyası bunun üstünə qurulur: hesabın və partiyaların qalır.',
+  },
+
+  suppressionCompte: {
+    title: 'Hesabını sil',
+    intro: 'Bu, həmişəlikdir: geri yol yoxdur.',
+    erased:
+      'Nə silinir: e-poçt ünvanın, parolun, irəliləyişin, təhlillərin və araşdırmaların, dostların, çağırışların, bildirişlərin, reytinqin və tarixçəsi.',
+    kept: 'Nə qalır: partiyaların, anonim adla (joueur-…), çünki onlar rəqiblərinə də aiddir. Onlarda daha heç nə hesabını göstərmir.',
+    password: 'Parolun',
+    confirmName: 'Təsdiq üçün istifadəçi adını yaz: {pseudo}',
+    button: 'Hesabımı həmişəlik sil',
+    done: 'Hesabın silindi. Sağ ol!',
+    signedOut: 'Əvvəlcə daxil ol: silmə parolla təsdiqlənir.',
+    admin:
+      'İnzibatçı hesabı buradan silinmir: onun adı hüquq verir və onları adı sonra götürən alardı.',
+    forgot: 'Parolu unutmusan? Əvvəlcə onu bərpa et, sonra bura qayıt.',
+    link: 'Hesabımı sil',
   },
 
   confidentialite: {
     notificationsTitle: 'Bildirişlər',
+    deleteTitle: 'Hesabını sil',
   },
 
   install: {
@@ -936,8 +994,33 @@ export const az: Traduction = {
 
   elo: {
     title: 'Elo kalkulyatoru',
+    intro:
+      'Reytinqin, əmsalın, partiyaların: turnirin partiya-partiya nə verdiyi və ya apardığı və performansın. Düstur FİDE-nindir.',
+    yourRating: 'Reytinqin',
+    ratingRange: '1000 ilə 3500 arasında.',
+    coefficient: 'K əmsalı',
+    k40: '30-dan az reytinqli partiya, ya da 18 yaşdan kiçik və 2300-dən aşağı',
+    k20: 'ümumi hal, 2400-dən aşağı',
+    k10: '2400-ə bir dəfə çatandan sonra, düşsə belə',
+    win: 'Qələbə',
     drawResult: 'Heç-heçə',
+    loss: 'Məğlubiyyət',
+    gamesHint: 'rəqibin reytinqi, sonra nəticə',
     yourGames: 'Partiyaların',
+    opponentRating: '{n}-ci rəqibin reytinqi',
+    gameResult: '{n}-ci partiyanın nəticəsi',
+    removeGame: '{n}-ci partiyanı çıxar',
+    addGame: 'Partiya əlavə et',
+    summary: 'Yekun',
+    change: 'Dəyişmə',
+    newRating: 'yeni reytinq',
+    score: 'Xal',
+    expected: 'gözlənilən',
+    performance: 'Performans',
+    opponentsAt: 'rəqiblər:',
+    onAverage: 'orta hesabla',
+    formulaNote:
+      'Gözlənilən xal logistik düsturla, fərq FİDE-də olduğu kimi 400 xalla məhduddur; performans onun çevirmə cədvəlindəndir, ən çoxu ±800. Fransa federasiyası milli reytinqini eyni cür hesablayır.',
   },
 
   listen: {
@@ -1652,18 +1735,26 @@ export const az: Traduction = {
     passwordHintLong: 'Ən azı 8 simvol. Uzunluq işarələrdən daha vacibdir.',
     forgotPassword: 'Parolu unutmusan?',
     emailHint: 'İstəyə bağlı. Yalnız parolu bərpa etmək üçün. Heç kimə verilmir.',
+    emailHintNoMail:
+      'Məcburi deyil və hələlik faydasızdır: server hələ e-poçt göndərmir, ona görə itən parol bərpa olunmur. Yadında qalanı seç.',
     trySuggestion: '“{pseudo}” yoxla',
     continueWithout: 'və ya hesabsız davam et →',
     whatAccountAdds:
       'Oynamaq, öyrənmək, tapmaca həll etmək və təhlil hesabsız işləyir. Hesab karyera, saxlanan təhlillər, günün çağırışı, seriya, reytinq və tarixçə əlavə edir.',
     invitesYou: '{pseudo} səni oynamağa dəvət edir',
+    pickNameAndPlay: 'Ad seç və partiyaya gir. Hesab lazım deyil.',
     yourName: 'Adın',
     play: 'Oyna',
+    orSignUpBelow:
+      'Ya da aşağıda hesab yarat: {pseudo} siyahına düşəcək, reytinqin isə partiyadan partiyaya qalacaq.',
     gameFailed: 'Partiyanı başlatmaq olmadı.',
     serverUnreachable: 'Serverə qoşulmaq olmur.',
+    accountsUnreachable: 'Hesab xidməti əlçatan deyil. Hesabsız oynamağa davam edə bilərsən.',
     welcome: 'Xoş gəldin, {pseudo}.',
     welcomeBack: 'Səni yenidən görmək xoşdur, {pseudo}.',
     language: 'Dil',
+    languageHint:
+      'Hesabının dili: daxil olduğun hər cihazda onu tapacaqsan. İstədiyin vaxt ayarlarda dəyişə bilərsən.',
     welcomeHint: 'Hesabın yarandı. Bir neçə ayar və oynayırsan.',
     skipAll: 'Keç, sonra edərəm',
     nothingFinal: 'Hər şey ayarlarda və profildədir. Heç nə qəti deyil.',
@@ -1690,6 +1781,7 @@ export const az: Traduction = {
     eloField: 'Mənim Elom',
     orPlaceYourself: 'Və ya təxmini seç',
     orYourRating: 'Və ya Elon:',
+    yourEloAria: 'Elo reytinqin',
     dontKnow: 'Bilmirəm: ölç',
     dontKnowHint: 'On iki mövqe, altı dəqiqə. Reytinqin dəyişmir.',
     firstOpponentBefore: 'İlk rəqib:',
@@ -1710,8 +1802,11 @@ export const az: Traduction = {
     notificationsEnable: 'Bildirişləri aç',
     notificationsRefused:
       'Brauzer bu sayt üçün onları rədd edib. Ünvanın yanından icazə verə bilərsən.',
+    installManualTitle: 'Ana ekrana qoy',
     installManualHint:
       'Brauzerdə paylaş düyməsinə, sonra “Əsas ekrana əlavə et”ə toxun. iPhone və iPad-də bu, bildirişləri də açır.',
+    installNoStore:
+      'Mağazadan yükləməyə heç nə yoxdur: bu, digər tətbiqlərinin yanında həmin saytdır.',
     installTitle: 'Tətbiqi quraşdır',
     installHint: 'Əsas ekranda ikon, tam ekran. Mağazadan heç nə yükləmirsən.',
     install: 'Quraşdır',
@@ -1720,21 +1815,45 @@ export const az: Traduction = {
       usernameTaken: 'Bu istifadəçi adı tutulub.',
       invalidCredentials: 'İstifadəçi adı və ya parol səhvdir.',
       weakPassword: 'Parol çox qısadır (ən azı 8 simvol).',
+      usernameTooShort: 'Ad çox qısadır: ən azı üç işarə.',
+      usernameTooLong: 'Ad çox uzundur: ən çoxu iyirmi işarə.',
+      usernameCharacters:
+        'İstifadəçi adında boşluq və xüsusi hərf olmur: o həm də profilinin ünvanıdır. Yalnız hərf, rəqəm, defis və alt xətt.',
+      linkExpired: 'Bu keçidin vaxtı bitib və ya heç nəyə uyğun deyil. Yenisini istə.',
       emailTaken: 'Bu ünvan artıq istifadə olunur.',
       generic: 'Nəsə səhv getdi. Yenidən cəhd et.',
     },
     google: {
       button: 'Google ilə davam et',
       or: 'və ya',
+      expired: 'Vaxt bitdi: “Google ilə davam et” ilə yenidən başla.',
+      alreadyUsed: 'Bu Google hesabı artıq saytın başqa hesabına bağlıdır.',
       failCancelled: 'Google ilə giriş ləğv edildi.',
       failRefused: 'Google kimliyini təsdiqləyə bilmədi. Yenidən cəhd et.',
+      failUnavailable: 'Bu serverdə Google ilə giriş yoxdur.',
+      failKnownEmail:
+        'Saytdakı bir hesab artıq bu Google hesabının ünvanından istifadə edir və ona bağlana bilmir. İstifadəçi adınla daxil ol.',
       chooseTitle: 'Yalnız istifadəçi adı qalıb',
       chooseHello: 'Salam, {nom}!',
       chooseBlurb:
         'Google hesabın təsdiqləndi. Partiyalarda və liderlər cədvəlində görünəcək adı seç.',
       chooseSubmit: 'Hesabımı yarat',
+      chooseExpired: 'Bu qeydiyyatın vaxtı bitib.',
+      chooseRestart: 'Google ilə yenidən başla',
+      mergeTitle: 'Artıq hesabın var?',
+      mergeBlurb:
+        '“{pseudo}” hesabı artıq Google hesabının ünvanından istifadə edir. Sənindirsə, parolunu yaz: sonra ona Google ilə daxil ola bilərsən.',
+      mergeSubmit: 'Hesabıma bağla',
+      mergeOtherQuestion: 'Sənin hesabın deyil?',
+      mergeOtherLink: 'Yenisini yarat',
+      mergeWrongPassword: 'Bu hesabın parolu bu deyil.',
+      mergeDone: 'Google {pseudo} hesabına bağlandı: indi onunla daxil ola bilərsən.',
       link: 'Google hesabımı bağla',
       linked: 'Google ilə giriş aktivdir',
+      linkedNow: 'Google hesabın bağlandı: indi onunla daxil ola bilərsən.',
+      linkedElsewhere: 'Bu Google hesabı artıq saytın başqa hesabına bağlıdır.',
+      noPasswordDelete:
+        'Hesabın Google ilə yaradılıb və parolu yoxdur: təsdiq üçün istifadəçi adın kifayətdir.',
     },
   },
 
@@ -2112,6 +2231,7 @@ export const az: Traduction = {
 
   meta: {
     androidApp: 'Android tətbiqi',
+    deleteAccount: 'Hesabını sil',
     installDesktop: 'Kompüterə quraşdır',
     about: 'Haqqında',
     admin: 'İdarəetmə',

@@ -596,13 +596,72 @@ export const nl: Traduction = {
 
   appli: {
     title: 'De Android-app',
+    intro:
+      'Le Coup Parfait op je telefoon: een pictogram op je startscherm, volledig scherm en geen browser meer.',
     download: 'App downloaden',
+    fileLine: 'Versie {version} · APK-bestand voor Android',
+    installTitle: 'Installeren',
+    step1:
+      "Tik op je Android-telefoon op ‘App downloaden’. Waarschuwt de browser dat zo'n bestand schadelijk kan zijn, bevestig dan de download.",
+    step2:
+      'Open het bestand le-coup-parfait.apk via de downloadmelding of in de app Bestanden, onder Downloads.',
+    step3:
+      'De eerste keer blokkeert Android apps die niet uit de Play Store komen: tik op ‘Instellingen’, zet ‘Toestaan van deze bron’ aan en ga terug.',
+    step4: 'Tik op ‘Installeren’. Het paard verschijnt op je startscherm.',
+    fromComputer: 'Op een computer? Open deze pagina op je telefoon.',
+    iphone:
+      'Op iPhone of iPad is er geen bestand: zet de site op je beginscherm via Safari, met de deelknop en dan ‘Zet op beginscherm’.',
+    updatesTitle: 'Updates',
+    updatesContent:
+      'De inhoud werkt zichzelf bij: de app toont de site live, en elk nieuwtje staat er meteen.',
+    updatesShell:
+      'De app zelf verandert minder vaak. Komt er een nieuwe versie, dan biedt ze die aan en installeert ze die over de oude: je account, partijen en voorkeuren blijven.',
+    notificationsTitle: 'Meldingen',
+    notificationsInApp:
+      'De app waarschuwt je zoals elke andere app: een uitnodiging, een vriendschapsverzoek, een correspondentiezet, de dagopgave. Zet ze aan in Voorkeuren, tabblad Meldingen.',
+    yourApp: 'Jouw app',
+    installedVersion: 'Versie {version}',
     upToDate: 'Bijgewerkt',
+    newVersion: 'Versie {version} staat klaar.',
     update: 'Bijwerken',
+    auto: 'Automatisch bijwerken',
+    updatesByPlay: 'Updates komen via de Play Store, net als voor je andere apps.',
+    autoHint:
+      'Komt er een nieuwe versie, dan downloadt de app die zelf en opent ze de installatie. Android vraagt je altijd om bevestiging.',
+    stepAuthorize:
+      'Sta ‘Le Coup Parfait’ toe apps te installeren en kom terug: de update gaat dan vanzelf verder.',
+    stepDownload: 'Update downloaden…',
+    stepDownloadPercent: 'Update downloaden… {pourcentage}%',
+    stepInstaller: 'Bevestig de update in het venster van Android.',
+    stepError:
+      'De update kon niet worden gedownload. Controleer je verbinding en probeer het opnieuw.',
+    signInTitle: 'Krijg meldingen op deze telefoon',
+    signInBlurb:
+      'Log in via de app: dan krijg je uitnodigingen, correspondentiezetten en de herinnering aan de dagopgave.',
+    bannerTitle: 'Nieuwe versie van de app',
+    bannerBlurb: 'Versie {version} komt over deze heen: je account en partijen blijven.',
+  },
+
+  suppressionCompte: {
+    title: 'Je account verwijderen',
+    intro: 'Dit is definitief: er is geen weg terug.',
+    erased:
+      'Wat wordt gewist: je e-mailadres, wachtwoord, voortgang, analyses en studies, vrienden, uitdagingen, meldingen, je rating en de geschiedenis ervan.',
+    kept: 'Wat blijft: je partijen, onder een anonieme naam (joueur-…), omdat ze ook van je tegenstanders zijn. Niets verwijst nog naar je account.',
+    password: 'Je wachtwoord',
+    confirmName: 'Typ je gebruikersnaam, {pseudo}, ter bevestiging',
+    button: 'Mijn account definitief verwijderen',
+    done: 'Je account is verwijderd. Tot ziens!',
+    signedOut: 'Log eerst in: verwijderen bevestig je met je wachtwoord.',
+    admin:
+      'Een beheerdersaccount verwijder je niet hier: de naam geeft rechten, en wie hem daarna neemt zou die cadeau krijgen.',
+    forgot: 'Wachtwoord vergeten? Herstel het eerst en kom dan terug.',
+    link: 'Mijn account verwijderen',
   },
 
   confidentialite: {
     notificationsTitle: 'Meldingen',
+    deleteTitle: 'Je account verwijderen',
   },
 
   install: {
@@ -1021,8 +1080,33 @@ export const nl: Traduction = {
 
   elo: {
     title: 'Elo-calculator',
+    intro:
+      'Je rating, je K-factor, je partijen: wat het toernooi je oplevert of kost, partij voor partij, en je prestatie. De formule is die van de FIDE.',
+    yourRating: 'Je rating',
+    ratingRange: 'Tussen 1000 en 3500.',
+    coefficient: 'K-factor',
+    k40: 'minder dan 30 partijen met rating, of jonger dan 18 en onder 2300',
+    k20: 'het gewone geval, onder 2400',
+    k10: 'zodra 2400 is bereikt, ook na een daling',
+    win: 'Winst',
     drawResult: 'Remise',
+    loss: 'Verlies',
+    gamesHint: 'rating van de tegenstander, dan de uitslag',
     yourGames: 'Je partijen',
+    opponentRating: 'Rating van tegenstander {n}',
+    gameResult: 'Uitslag van partij {n}',
+    removeGame: 'Partij {n} verwijderen',
+    addGame: 'Partij toevoegen',
+    summary: 'Balans',
+    change: 'Verandering',
+    newRating: 'nieuwe rating',
+    score: 'Score',
+    expected: 'verwacht',
+    performance: 'Prestatie',
+    opponentsAt: 'tegenstanders van',
+    onAverage: 'gemiddeld',
+    formulaNote:
+      'Verwachte score volgens de logistische formule, verschil begrensd op 400 punten zoals bij de FIDE; prestatie uit haar omrekentabel, begrensd op ±800. De Franse bond gebruikt dezelfde formule voor zijn nationale rating.',
   },
 
   listen: {
@@ -1781,18 +1865,27 @@ export const nl: Traduction = {
     passwordHintLong: 'Minstens 8 tekens. Lengte telt meer dan symbolen.',
     forgotPassword: 'Wachtwoord vergeten?',
     emailHint: 'Optioneel. Alleen om je wachtwoord terug te krijgen. Wordt nooit doorgegeven.',
+    emailHintNoMail:
+      'Niet verplicht en nu nog zonder nut: deze server verstuurt nog geen e-mail, dus een vergeten wachtwoord is niet te herstellen. Kies er een die je onthoudt.',
     trySuggestion: 'Probeer “{pseudo}”',
     continueWithout: 'of ga verder zonder account →',
     whatAccountAdds:
       'Spelen, leren, puzzels en analyse werken zonder account. Een account voegt carrière, bewaarde analyses, daguitdaging, reeks, rating en geschiedenis toe.',
     invitesYou: '{pseudo} nodigt je uit om te spelen',
+    pickNameAndPlay: 'Kies een naam en speel mee. Geen account nodig.',
     yourName: 'Je naam',
     play: 'Spelen',
+    orSignUpBelow:
+      'Of maak hieronder een account: {pseudo} komt in je lijst en je houdt je rating van partij tot partij.',
     gameFailed: 'De partij kon niet worden gestart.',
     serverUnreachable: 'De server is onbereikbaar.',
+    accountsUnreachable:
+      'De accountdienst is niet bereikbaar. Je kunt zonder account verder spelen.',
     welcome: 'Welkom, {pseudo}.',
     welcomeBack: 'Fijn je weer te zien, {pseudo}.',
     language: 'Taal',
+    languageHint:
+      'De taal van je account: je vindt haar terug op elk apparaat waarop je inlogt. Je kunt haar altijd wijzigen in de voorkeuren.',
     welcomeHint: 'Je account is klaar. Nog een paar instellingen en je speelt.',
     skipAll: 'Overslaan, dat doe ik later',
     nothingFinal: 'Alles staat in je instellingen en profiel. Niets ligt vast.',
@@ -1821,6 +1914,7 @@ export const nl: Traduction = {
     eloField: 'Mijn Elo',
     orPlaceYourself: 'Of schat jezelf in',
     orYourRating: 'Of je Elo:',
+    yourEloAria: 'Je Elo-rating',
     dontKnow: 'Weet ik niet: meten',
     dontKnowHint: 'Twaalf stellingen, zes minuten. Je rating verandert niet.',
     firstOpponentBefore: 'Eerste tegenstander:',
@@ -1842,8 +1936,11 @@ export const nl: Traduction = {
     notificationsEnable: 'Meldingen inschakelen',
     notificationsRefused:
       'Je browser heeft ze geweigerd voor deze site. Naast het adres kun je ze toestaan.',
+    installManualTitle: 'Zet hem op je startscherm',
     installManualHint:
       'Tik op delen in je browser en dan op “Zet op beginscherm”. Op iPhone en iPad schakelt dat ook meldingen in.',
+    installNoStore:
+      'Niets te downloaden uit een winkel: het is dezelfde site, naast je andere apps.',
     installTitle: 'De app installeren',
     installHint:
       'Een pictogram op je beginscherm, op volledig scherm. Niets te downloaden uit een winkel.',
@@ -1854,20 +1951,44 @@ export const nl: Traduction = {
       invalidCredentials: 'Gebruikersnaam of wachtwoord onjuist.',
       weakPassword: 'Wachtwoord te kort (minstens 8 tekens).',
       invalidUsername: 'Ongeldige naam: 3 tot 20 alfanumerieke tekens.',
+      usernameTooShort: 'Naam te kort: minstens drie tekens.',
+      usernameTooLong: 'Naam te lang: hoogstens twintig tekens.',
+      usernameCharacters:
+        'Een gebruikersnaam heeft geen spaties of accenten: het is ook het adres van je profiel. Alleen letters, cijfers, streepje en liggend streepje.',
+      linkExpired: 'Deze link is verlopen of hoort nergens bij. Vraag een nieuwe aan.',
       emailTaken: 'Dit adres is al in gebruik.',
       generic: 'Er ging iets mis. Probeer het nog eens.',
     },
     google: {
       button: 'Doorgaan met Google',
       or: 'of',
+      expired: 'De tijd is om: begin opnieuw met ‘Doorgaan met Google’.',
+      alreadyUsed: 'Dit Google-account is al gekoppeld aan een ander account op deze site.',
       failCancelled: 'Inloggen met Google geannuleerd.',
       failRefused: 'Google kon je identiteit niet bevestigen. Probeer opnieuw.',
+      failUnavailable: 'Inloggen met Google kan niet op deze server.',
+      failKnownEmail:
+        'Een account op deze site gebruikt al het adres van dit Google-account en kan er niet aan worden gekoppeld. Log in met je gebruikersnaam.',
       chooseTitle: 'Alleen nog een gebruikersnaam',
       chooseHello: 'Hallo {nom}!',
       chooseBlurb: 'Je Google-account is bevestigd. Kies de naam voor je partijen en de ranglijst.',
       chooseSubmit: 'Mijn account aanmaken',
+      chooseExpired: 'Deze aanmelding is verlopen.',
+      chooseRestart: 'Opnieuw beginnen met Google',
+      mergeTitle: 'Heb je al een account?',
+      mergeBlurb:
+        'Het account ‘{pseudo}’ gebruikt al het adres van je Google-account. Is het van jou, vul dan het wachtwoord in: daarna kun je er met Google inloggen.',
+      mergeSubmit: 'Koppelen aan mijn account',
+      mergeOtherQuestion: 'Niet jouw account?',
+      mergeOtherLink: 'Maak een nieuw account',
+      mergeWrongPassword: 'Dat is niet het wachtwoord van dit account.',
+      mergeDone: 'Google is gekoppeld aan je account {pseudo}: je kunt er nu mee inloggen.',
       link: 'Mijn Google-account koppelen',
       linked: 'Inloggen met Google staat aan',
+      linkedNow: 'Je Google-account is gekoppeld: je kunt er nu mee inloggen.',
+      linkedElsewhere: 'Dit Google-account is al gekoppeld aan een ander account op deze site.',
+      noPasswordDelete:
+        'Je account is met Google gemaakt en heeft geen wachtwoord: je gebruikersnaam volstaat ter bevestiging.',
     },
   },
 
@@ -2251,6 +2372,7 @@ export const nl: Traduction = {
 
   meta: {
     androidApp: 'De Android-app',
+    deleteAccount: 'Je account verwijderen',
     installDesktop: 'Op de computer installeren',
     about: 'Over',
     admin: 'Beheer',

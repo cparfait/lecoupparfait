@@ -555,13 +555,70 @@ export const lv: Traduction = {
 
   appli: {
     title: 'Android lietotne',
+    intro: 'Le Coup Parfait tavā telefonā: ikona sākuma ekrānā, pilnekrāns un nekāda pārlūka.',
     download: 'Lejupielādēt lietotni',
+    fileLine: 'Versija {version} · APK fails Android ierīcēm',
+    installTitle: 'Uzstādīšana',
+    step1:
+      'Android telefonā pieskaries “Lejupielādēt lietotni”. Ja pārlūks brīdina, ka šāds fails var būt kaitīgs, apstiprini lejupielādi.',
+    step2:
+      'Atver failu le-coup-parfait.apk no lejupielādes paziņojuma vai lietotnē Faili, mapē Lejupielādes.',
+    step3:
+      'Pirmoreiz Android bloķē lietotnes, kas nav no Play veikala: pieskaries “Iestatījumi”, atļauj šo avotu un atgriezies.',
+    step4: 'Pieskaries “Instalēt”. Sākuma ekrānā parādās zirdziņš.',
+    fromComputer: 'Pie datora? Atver šo lapu telefonā.',
+    iphone:
+      'iPhone un iPad ierīcēs faila nav: pievieno vietni no Safari ar kopīgošanas pogu un tad “Pievienot sākuma ekrānam”.',
+    updatesTitle: 'Atjauninājumi',
+    updatesContent:
+      'Saturs atjaunojas pats: lietotne rāda vietni tiešraidē, un katrs jaunums parādās uzreiz.',
+    updatesShell:
+      'Pati lietotne mainās retāk. Kad iznāk jauna versija, tā tiek piedāvāta un uzstādīta pāri vecajai: konts, partijas un iestatījumi paliek.',
+    notificationsTitle: 'Paziņojumi',
+    notificationsInApp:
+      'Lietotne ziņo kā jebkura cita: uzaicinājums uz partiju, draudzības pieprasījums, korespondences gājiens, dienas izaicinājums. Ieslēdz tos Iestatījumos, cilnē Paziņojumi.',
+    yourApp: 'Tava lietotne',
+    installedVersion: 'Versija {version}',
     upToDate: 'Atjaunināta',
+    newVersion: 'Versija {version} ir gatava.',
     update: 'Atjaunināt',
+    auto: 'Automātiska atjaunināšana',
+    updatesByPlay: 'Atjauninājumi nāk no Play veikala, tāpat kā citām lietotnēm.',
+    autoHint:
+      'Kad iznāk jauna versija, lietotne to lejupielādē pati un atver uzstādīšanu. Android vienmēr lūdz apstiprinājumu.',
+    stepAuthorize:
+      'Atļauj “Le Coup Parfait” uzstādīt lietotnes un atgriezies šeit: atjaunināšana turpināsies pati.',
+    stepDownload: 'Lejupielādē atjauninājumu…',
+    stepDownloadPercent: 'Lejupielādē atjauninājumu… {pourcentage}%',
+    stepInstaller: 'Apstiprini atjauninājumu Android logā.',
+    stepError: 'Atjauninājumu neizdevās lejupielādēt. Pārbaudi savienojumu un mēģini vēlreiz.',
+    signInTitle: 'Saņem paziņojumus šajā telefonā',
+    signInBlurb:
+      'Piesakies lietotnē: tad varēsi saņemt uzaicinājumus, korespondences gājienus un dienas izaicinājuma atgādinājumu.',
+    bannerTitle: 'Jauna lietotnes versija',
+    bannerBlurb: 'Versija {version} tiek uzstādīta pāri šai: konts un partijas paliek.',
+  },
+
+  suppressionCompte: {
+    title: 'Dzēst savu kontu',
+    intro: 'Tas ir neatgriezeniski.',
+    erased:
+      'Kas tiek dzēsts: e-pasta adrese, parole, progress, analīzes un studijas, draugi, izaicinājumi, paziņojumi, reitings un tā vēsture.',
+    kept: 'Kas paliek: tavas partijas ar anonīmu vārdu (joueur-…), jo tās pieder arī pretiniekiem. Nekas tajās vairs nenorāda uz tavu kontu.',
+    password: 'Tava parole',
+    confirmName: 'Lai apstiprinātu, ieraksti savu lietotājvārdu {pseudo}',
+    button: 'Neatgriezeniski dzēst manu kontu',
+    done: 'Tavs konts ir dzēsts. Uz redzēšanos!',
+    signedOut: 'Vispirms piesakies: dzēšanu apstiprina ar paroli.',
+    admin:
+      'Administratora kontu no šejienes dzēst nevar: tā vārds dod tiesības, un tās iegūtu nākamais, kas to paņem.',
+    forgot: 'Aizmirsta parole? Vispirms atjauno to, tad atgriezies šeit.',
+    link: 'Dzēst manu kontu',
   },
 
   confidentialite: {
     notificationsTitle: 'Paziņojumi',
+    deleteTitle: 'Dzēst savu kontu',
   },
 
   install: {
@@ -935,8 +992,33 @@ export const lv: Traduction = {
 
   elo: {
     title: 'Elo kalkulators',
+    intro:
+      'Tavs reitings, koeficients un partijas: ko turnīrs dod vai atņem, partiju pēc partijas, un tavs sniegums. Formula ir FIDE.',
+    yourRating: 'Tavs reitings',
+    ratingRange: 'No 1000 līdz 3500.',
+    coefficient: 'K koeficients',
+    k40: 'mazāk nekā 30 reitinga partijas vai jaunāks par 18 gadiem un zem 2300',
+    k20: 'vispārīgais gadījums, zem 2400',
+    k10: 'kad 2400 reiz sasniegts, arī pēc krituma',
+    win: 'Uzvara',
     drawResult: 'Neizšķirts',
+    loss: 'Zaudējums',
+    gamesHint: 'pretinieka reitings, tad rezultāts',
     yourGames: 'Tavas partijas',
+    opponentRating: '{n}. pretinieka reitings',
+    gameResult: '{n}. partijas rezultāts',
+    removeGame: 'Noņemt {n}. partiju',
+    addGame: 'Pievienot partiju',
+    summary: 'Kopsavilkums',
+    change: 'Izmaiņa',
+    newRating: 'jaunais reitings',
+    score: 'Punkti',
+    expected: 'gaidāmie',
+    performance: 'Sniegums',
+    opponentsAt: 'pretinieki:',
+    onAverage: 'vidēji',
+    formulaNote:
+      'Gaidāmie punkti pēc loģistiskās formulas, starpība ierobežota līdz 400 punktiem kā FIDE; sniegums no tās pārrēķina tabulas, līdz ±800. Francijas federācija savu nacionālo reitingu rēķina tāpat.',
   },
 
   listen: {
@@ -1656,18 +1738,26 @@ export const lv: Traduction = {
     passwordHintLong: 'Vismaz 8 zīmes. Garums ir svarīgāks par simboliem.',
     forgotPassword: 'Aizmirsi paroli?',
     emailHint: 'Neobligāti. Tikai paroles atgūšanai. Netiek nodots nevienam.',
+    emailHintNoMail:
+      'Neobligāti un pagaidām bez jēgas: serveris vēl nesūta e-pastu, tāpēc pazaudētu paroli atjaunot nevar. Izvēlies tādu, ko atcerēsies.',
     trySuggestion: 'Pamēģini “{pseudo}”',
     continueWithout: 'vai turpini bez konta →',
     whatAccountAdds:
       'Spēlēt, mācīties, risināt uzdevumus un analizēt var bez konta. Konts pievieno karjeru, saglabātas analīzes, dienas izaicinājumu, sēriju, reitingu un vēsturi.',
     invitesYou: '{pseudo} aicina tevi spēlēt',
+    pickNameAndPlay: 'Izvēlies vārdu un ienāc partijā. Konts nav vajadzīgs.',
     yourName: 'Tavs vārds',
     play: 'Spēlēt',
+    orSignUpBelow:
+      'Vai izveido kontu zemāk: {pseudo} nonāks tavā sarakstā, un reitings saglabāsies no partijas uz partiju.',
     gameFailed: 'Neizdevās sākt partiju.',
     serverUnreachable: 'Serveris nav sasniedzams.',
+    accountsUnreachable: 'Kontu pakalpojums nav sasniedzams. Vari turpināt spēlēt bez konta.',
     welcome: 'Laipni lūdzam, {pseudo}.',
     welcomeBack: 'Prieks tevi atkal redzēt, {pseudo}.',
     language: 'Valoda',
+    languageHint:
+      'Tava konta valoda: tā būs katrā ierīcē, kurā piesakies. To vienmēr var mainīt iestatījumos.',
     welcomeHint: 'Konts ir izveidots. Daži iestatījumi, un spēlē.',
     skipAll: 'Izlaist, izdarīšu vēlāk',
     nothingFinal: 'Viss ir iestatījumos un profilā. Nekas nav galīgs.',
@@ -1693,6 +1783,7 @@ export const lv: Traduction = {
     eloField: 'Mans Elo',
     orPlaceYourself: 'Vai novērtē aptuveni',
     orYourRating: 'Vai tavs Elo:',
+    yourEloAria: 'Tavs Elo reitings',
     dontKnow: 'Nezinu: izmērīt',
     dontKnowHint: 'Divpadsmit pozīcijas, sešas minūtes. Reitings nemainās.',
     firstOpponentBefore: 'Pirmais pretinieks:',
@@ -1712,8 +1803,11 @@ export const lv: Traduction = {
     notificationsOn: 'Šajā ierīcē ieslēgts.',
     notificationsEnable: 'Ieslēgt paziņojumus',
     notificationsRefused: 'Pārlūks tos šai vietnei ir liedzis. Atļaut var blakus adresei.',
+    installManualTitle: 'Novieto to sākuma ekrānā',
     installManualHint:
       'Pārlūkā pieskaries kopīgošanai, tad “Pievienot sākuma ekrānam”. iPhone un iPad tas ieslēdz arī paziņojumus.',
+    installNoStore:
+      'No veikala nekas nav jālejupielādē: tā ir tā pati vietne blakus citām lietotnēm.',
     installTitle: 'Instalēt lietotni',
     installHint: 'Ikona sākuma ekrānā, pilnekrānā. No veikala nekas nav jālejupielādē.',
     install: 'Instalēt',
@@ -1722,21 +1816,45 @@ export const lv: Traduction = {
       usernameTaken: 'Šis lietotājvārds ir aizņemts.',
       invalidCredentials: 'Nepareizs lietotājvārds vai parole.',
       weakPassword: 'Parole ir pārāk īsa (vismaz 8 rakstzīmes).',
+      usernameTooShort: 'Vārds pārāk īss: vismaz trīs zīmes.',
+      usernameTooLong: 'Vārds pārāk garš: ne vairāk kā divdesmit zīmes.',
+      usernameCharacters:
+        'Lietotājvārdā nav atstarpju un garumzīmju: tas ir arī tava profila adrese. Tikai burti, cipari, defise un pasvītra.',
+      linkExpired: 'Saite ir beigusies vai neatbilst nekam. Palūdz jaunu.',
       emailTaken: 'Šī adrese jau tiek izmantota.',
       generic: 'Kaut kas nogāja greizi. Mēģini vēlreiz.',
     },
     google: {
       button: 'Turpināt ar Google',
       or: 'vai',
+      expired: 'Laiks beidzies: sāc no jauna ar “Turpināt ar Google”.',
+      alreadyUsed: 'Šis Google konts jau ir piesaistīts citam šīs vietnes kontam.',
       failCancelled: 'Pieslēgšanās ar Google atcelta.',
       failRefused: 'Google nevarēja apstiprināt tavu identitāti. Mēģini vēlreiz.',
+      failUnavailable: 'Šajā serverī pieteikšanās ar Google nav pieejama.',
+      failKnownEmail:
+        'Kāds vietnes konts jau izmanto šī Google konta adresi un to nevar tam piesaistīt. Piesakies ar savu lietotājvārdu.',
       chooseTitle: 'Atlicis tikai lietotājvārds',
       chooseHello: 'Sveiki, {nom}!',
       chooseBlurb:
         'Tavs Google konts ir apstiprināts. Izvēlies vārdu, ko rādīs partijās un līderu sarakstā.',
       chooseSubmit: 'Izveidot manu kontu',
+      chooseExpired: 'Šī reģistrācija ir beigusies.',
+      chooseRestart: 'Sākt no jauna ar Google',
+      mergeTitle: 'Vai tev jau ir konts?',
+      mergeBlurb:
+        'Konts “{pseudo}” jau izmanto tava Google konta adresi. Ja tas ir tavs, ieraksti tā paroli: pēc tam varēsi tajā pieteikties ar Google.',
+      mergeSubmit: 'Piesaistīt manam kontam',
+      mergeOtherQuestion: 'Nav tavs konts?',
+      mergeOtherLink: 'Izveidot jaunu',
+      mergeWrongPassword: 'Tā nav šī konta parole.',
+      mergeDone: 'Google ir piesaistīts tavam kontam {pseudo}: tagad vari ar to pieteikties.',
       link: 'Saistīt manu Google kontu',
       linked: 'Pieslēgšanās ar Google ieslēgta',
+      linkedNow: 'Tavs Google konts ir piesaistīts: tagad vari ar to pieteikties.',
+      linkedElsewhere: 'Šis Google konts jau ir piesaistīts citam šīs vietnes kontam.',
+      noPasswordDelete:
+        'Tavs konts izveidots ar Google, un tam nav paroles: apstiprinājumam pietiek ar lietotājvārdu.',
     },
   },
 
@@ -2111,6 +2229,7 @@ export const lv: Traduction = {
 
   meta: {
     androidApp: 'Android lietotne',
+    deleteAccount: 'Dzēst savu kontu',
     installDesktop: 'Instalēt datorā',
     about: 'Par lietotni',
     admin: 'Pārvaldība',

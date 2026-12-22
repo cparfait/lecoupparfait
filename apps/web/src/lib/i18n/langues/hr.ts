@@ -555,13 +555,71 @@ export const hr: Traduction = {
 
   appli: {
     title: 'Aplikacija za Android',
+    intro:
+      'Le Coup Parfait na tvom telefonu: ikona na početnom zaslonu, cijeli zaslon i bez preglednika.',
     download: 'Preuzmi aplikaciju',
+    fileLine: 'Verzija {version} · APK datoteka za Android',
+    installTitle: 'Instalacija',
+    step1:
+      'Na Android telefonu dodirni „Preuzmi aplikaciju”. Ako preglednik upozori da takva datoteka može biti štetna, potvrdi preuzimanje.',
+    step2:
+      'Otvori datoteku le-coup-parfait.apk iz obavijesti o preuzimanju ili u aplikaciji Datoteke, pod Preuzimanja.',
+    step3:
+      'Prvi put Android blokira aplikacije koje nisu iz Trgovine Play: dodirni „Postavke”, dopusti ovaj izvor i vrati se.',
+    step4: 'Dodirni „Instaliraj”. Skakač se pojavljuje na početnom zaslonu.',
+    fromComputer: 'Za računalom? Otvori ovu stranicu na telefonu.',
+    iphone:
+      'Na iPhoneu i iPadu nema datoteke: dodaj stranicu iz Safarija gumbom za dijeljenje, pa „Dodaj na početni zaslon”.',
+    updatesTitle: 'Ažuriranja',
+    updatesContent:
+      'Sadržaj se ažurira sam: aplikacija prikazuje stranicu uživo i svaka novost stiže odmah.',
+    updatesShell:
+      'Sama aplikacija mijenja se rjeđe. Kad izađe nova verzija, ponudi ti je i instalira preko stare: račun, partije i postavke ostaju.',
+    notificationsTitle: 'Obavijesti',
+    notificationsInApp:
+      'Aplikacija te obavještava kao svaka druga: poziv na partiju, zahtjev za prijateljstvo, dopisni potez, izazov dana. Uključi ih u Postavkama, kartica Obavijesti.',
+    yourApp: 'Tvoja aplikacija',
+    installedVersion: 'Verzija {version}',
     upToDate: 'Ažurno',
+    newVersion: 'Verzija {version} je spremna.',
     update: 'Ažuriraj',
+    auto: 'Automatsko ažuriranje',
+    updatesByPlay: 'Ažuriranja stižu preko Trgovine Play, kao i za druge aplikacije.',
+    autoHint:
+      'Kad izađe nova verzija, aplikacija je sama preuzme i otvori instalaciju. Android uvijek traži potvrdu.',
+    stepAuthorize:
+      'Dopusti da „Le Coup Parfait” instalira aplikacije, pa se vrati ovamo: ažuriranje će se samo nastaviti.',
+    stepDownload: 'Preuzimanje ažuriranja…',
+    stepDownloadPercent: 'Preuzimanje ažuriranja… {pourcentage}%',
+    stepInstaller: 'Potvrdi ažuriranje u prozoru Androida.',
+    stepError: 'Ažuriranje nije preuzeto. Provjeri vezu i pokušaj ponovno.',
+    signInTitle: 'Obavijesti na ovom telefonu',
+    signInBlurb:
+      'Prijavi se u aplikaciji: tada možeš primati pozive, dopisne poteze i podsjetnik na izazov dana.',
+    bannerTitle: 'Nova verzija aplikacije',
+    bannerBlurb: 'Verzija {version} instalira se preko ove: račun i partije ostaju.',
+  },
+
+  suppressionCompte: {
+    title: 'Izbriši svoj račun',
+    intro: 'Ovo je trajno: nema povratka.',
+    erased:
+      'Što se briše: adresa e-pošte, lozinka, napredak, analize i studije, prijatelji, izazovi, obavijesti, rejting i njegova povijest.',
+    kept: 'Što ostaje: tvoje partije pod anonimnim imenom (joueur-…), jer pripadaju i protivnicima. Ništa u njima više ne upućuje na tvoj račun.',
+    password: 'Tvoja lozinka',
+    confirmName: 'Upiši svoje korisničko ime, {pseudo}, za potvrdu',
+    button: 'Trajno izbriši moj račun',
+    done: 'Tvoj račun je izbrisan. Doviđenja!',
+    signedOut: 'Prvo se prijavi: brisanje se potvrđuje lozinkom.',
+    admin:
+      'Administratorski račun ne briše se odavde: njegovo ime daje prava, a dobio bi ih onaj tko ga sljedeći uzme.',
+    forgot: 'Zaboravljena lozinka? Prvo je oporavi, pa se vrati ovamo.',
+    link: 'Izbriši moj račun',
   },
 
   confidentialite: {
     notificationsTitle: 'Obavijesti',
+    deleteTitle: 'Izbriši svoj račun',
   },
 
   install: {
@@ -936,8 +994,33 @@ export const hr: Traduction = {
 
   elo: {
     title: 'Elo kalkulator',
+    intro:
+      'Tvoj rejting, koeficijent i partije: što ti turnir donosi ili odnosi, partiju po partiju, i tvoj performans. Računa se kao u FIDE-u.',
+    yourRating: 'Tvoj rejting',
+    ratingRange: 'Između 1000 i 3500.',
+    coefficient: 'K-faktor',
+    k40: 'manje od 30 rejtingiranih partija, ili ispod 18 godina i ispod 2300',
+    k20: 'opći slučaj, ispod 2400',
+    k10: 'kad se jednom dosegne 2400, i nakon pada',
+    win: 'Pobjeda',
     drawResult: 'Remi',
+    loss: 'Poraz',
+    gamesHint: 'rejting protivnika, pa rezultat',
     yourGames: 'Tvoje partije',
+    opponentRating: 'Rejting protivnika {n}',
+    gameResult: 'Rezultat partije {n}',
+    removeGame: 'Ukloni partiju {n}',
+    addGame: 'Dodaj partiju',
+    summary: 'Bilanca',
+    change: 'Promjena',
+    newRating: 'novi rejting',
+    score: 'Bodovi',
+    expected: 'očekivano',
+    performance: 'Performans',
+    opponentsAt: 'protivnici:',
+    onAverage: 'u prosjeku',
+    formulaNote:
+      'Očekivani bodovi po logističkoj formuli, razlika ograničena na 400 bodova kao u FIDE-u; performans iz njezine tablice, najviše ±800. Francuski savez jednako računa svoj nacionalni rejting.',
   },
 
   listen: {
@@ -1656,18 +1739,26 @@ export const hr: Traduction = {
     passwordHintLong: 'Najmanje 8 znakova. Duljina vrijedi više od simbola.',
     forgotPassword: 'Ne sjećaš se lozinke?',
     emailHint: 'Neobavezno. Samo za povrat lozinke. Nikome se ne daje.',
+    emailHintNoMail:
+      'Neobavezno i zasad bez koristi: poslužitelj još ne šalje e-poštu, pa se izgubljena lozinka ne može oporaviti. Odaberi onu koju ćeš zapamtiti.',
     trySuggestion: 'Probaj „{pseudo}”',
     continueWithout: 'ili nastavi bez računa →',
     whatAccountAdds:
       'Igra, učenje, zadaci i analiza rade bez računa. Račun dodaje karijeru, spremljene analize, dnevni izazov, niz, rejting i povijest.',
     invitesYou: '{pseudo} te poziva na partiju',
+    pickNameAndPlay: 'Odaberi ime i uđi u partiju. Račun nije potreban.',
     yourName: 'Tvoje ime',
     play: 'Igraj',
+    orSignUpBelow:
+      'Ili otvori račun u nastavku: {pseudo} ulazi na tvoj popis, a rejting ti ostaje iz partije u partiju.',
     gameFailed: 'Partija se nije mogla pokrenuti.',
     serverUnreachable: 'Poslužitelj nije dostupan.',
+    accountsUnreachable: 'Usluga računa nije dostupna. Možeš nastaviti igrati bez računa.',
     welcome: 'Dobro došli, {pseudo}.',
     welcomeBack: 'Drago nam je što te opet vidimo, {pseudo}.',
     language: 'Jezik',
+    languageHint:
+      'Jezik tvog računa: naći ćeš ga na svakom uređaju na kojem se prijaviš. Mijenjaš ga kad želiš u postavkama.',
     welcomeHint: 'Račun je napravljen. Nekoliko postavki i igramo.',
     skipAll: 'Preskoči, učinit ću to kasnije',
     nothingFinal: 'Sve je u postavkama i profilu. Ništa nije konačno.',
@@ -1694,6 +1785,7 @@ export const hr: Traduction = {
     eloField: 'Moj Elo',
     orPlaceYourself: 'Ili procijeni otprilike',
     orYourRating: 'Ili tvoj Elo:',
+    yourEloAria: 'Tvoj Elo rejting',
     dontKnow: 'Ne znam: izmjeri',
     dontKnowHint: 'Dvanaest pozicija, šest minuta. Rejting se ne mijenja.',
     firstOpponentBefore: 'Prvi protivnik:',
@@ -1714,8 +1806,10 @@ export const hr: Traduction = {
     notificationsEnable: 'Uključi obavijesti',
     notificationsRefused:
       'Preglednik ih je odbio za ovu stranicu. Možeš ih dopustiti pokraj adrese.',
+    installManualTitle: 'Stavi je na početni zaslon',
     installManualHint:
       'Dodirni dijeljenje u pregledniku, pa „Dodaj na početni zaslon”. Na iPhoneu i iPadu to uključuje i obavijesti.',
+    installNoStore: 'Ništa se ne preuzima iz trgovine: to je ista stranica, uz druge aplikacije.',
     installTitle: 'Instaliraj aplikaciju',
     installHint: 'Ikona na početnom zaslonu, cijeli zaslon. Ništa se ne preuzima iz trgovine.',
     install: 'Instaliraj',
@@ -1724,20 +1818,44 @@ export const hr: Traduction = {
       usernameTaken: 'To je korisničko ime zauzeto.',
       invalidCredentials: 'Pogrešno korisničko ime ili lozinka.',
       weakPassword: 'Lozinka je prekratka (najmanje 8 znakova).',
+      usernameTooShort: 'Ime je prekratko: najmanje tri znaka.',
+      usernameTooLong: 'Ime je predugo: najviše dvadeset znakova.',
+      usernameCharacters:
+        'Korisničko ime nema razmake ni dijakritike: to je i adresa tvog profila. Samo slova, znamenke, crtica i podvlaka.',
+      linkExpired: 'Poveznica je istekla ili ne odgovara ničemu. Zatraži novu.',
       emailTaken: 'Ta se adresa već koristi.',
       generic: 'Nešto je pošlo po zlu. Pokušaj ponovno.',
     },
     google: {
       button: 'Nastavi s Googleom',
       or: 'ili',
+      expired: 'Vrijeme je isteklo: počni ponovno preko „Nastavi s Googleom”.',
+      alreadyUsed: 'Ovaj Google račun već je povezan s drugim računom na stranici.',
       failCancelled: 'Prijava s Googleom je otkazana.',
       failRefused: 'Google nije mogao potvrditi tko si. Pokušaj ponovno.',
+      failUnavailable: 'Prijava Googleom nije dostupna na ovom poslužitelju.',
+      failKnownEmail:
+        'Račun na ovoj stranici već koristi adresu ovog Google računa i ne može se povezati s njim. Prijavi se korisničkim imenom.',
       chooseTitle: 'Ostalo je samo korisničko ime',
       chooseHello: 'Bok, {nom}!',
       chooseBlurb: 'Google račun je potvrđen. Odaberi ime za partije i ljestvicu.',
       chooseSubmit: 'Izradi moj račun',
+      chooseExpired: 'Ova je registracija istekla.',
+      chooseRestart: 'Počni ponovno s Googleom',
+      mergeTitle: 'Već imaš račun?',
+      mergeBlurb:
+        'Račun „{pseudo}” već koristi adresu tvog Google računa. Ako je tvoj, upiši njegovu lozinku: poslije možeš ulaziti Googleom.',
+      mergeSubmit: 'Poveži s mojim računom',
+      mergeOtherQuestion: 'Nije tvoj račun?',
+      mergeOtherLink: 'Otvori novi',
+      mergeWrongPassword: 'To nije lozinka ovog računa.',
+      mergeDone: 'Google je povezan s tvojim računom {pseudo}: sada se možeš tako prijaviti.',
       link: 'Poveži moj Google račun',
       linked: 'Prijava s Googleom je uključena',
+      linkedNow: 'Tvoj Google račun je povezan: sada se možeš tako prijaviti.',
+      linkedElsewhere: 'Ovaj Google račun već je povezan s drugim računom na stranici.',
+      noPasswordDelete:
+        'Tvoj je račun otvoren Googleom i nema lozinku: za potvrdu je dovoljno korisničko ime.',
     },
   },
 
@@ -2113,6 +2231,7 @@ export const hr: Traduction = {
 
   meta: {
     androidApp: 'Aplikacija za Android',
+    deleteAccount: 'Izbriši svoj račun',
     installDesktop: 'Instaliraj na računalo',
     about: 'O aplikaciji',
     admin: 'Administracija',

@@ -586,13 +586,71 @@ export const sv: Traduction = {
 
   appli: {
     title: 'Android-appen',
+    intro:
+      'Le Coup Parfait i din telefon: en ikon på hemskärmen, helskärm och ingen webbläsare att öppna.',
     download: 'Ladda ner appen',
+    fileLine: 'Version {version} · APK-fil för Android',
+    installTitle: 'Installera',
+    step1:
+      'Tryck på ”Ladda ner appen” i din Android-telefon. Om webbläsaren varnar för att sådana filer kan vara skadliga, bekräfta nedladdningen.',
+    step2:
+      'Öppna filen le-coup-parfait.apk från nedladdningsaviseringen eller i appen Filer, under Nedladdningar.',
+    step3:
+      'Första gången blockerar Android appar som inte kommer från Play Butik: tryck på ”Inställningar”, slå på ”Tillåt från den här källan” och gå tillbaka.',
+    step4: 'Tryck på ”Installera”. Springaren dyker upp på hemskärmen.',
+    fromComputer: 'Vid en dator? Öppna sidan i telefonen.',
+    iphone:
+      'På iPhone och iPad finns ingen fil: lägg till sidan från Safari med delningsknappen och sedan ”Lägg till på hemskärmen”.',
+    updatesTitle: 'Uppdateringar',
+    updatesContent:
+      'Innehållet uppdaterar sig självt: appen visar sidan direkt, och alla nyheter kommer på en gång.',
+    updatesShell:
+      'Själva appen ändras mer sällan. När en ny version kommer erbjuds den och läggs över den gamla: konto, partier och inställningar finns kvar.',
+    notificationsTitle: 'Aviseringar',
+    notificationsInApp:
+      'Appen hör av sig som andra appar: en inbjudan, en vänförfrågan, ett drag i korrespondensschack, dagens problem. Slå på dem i Inställningar, fliken Aviseringar.',
+    yourApp: 'Din app',
+    installedVersion: 'Version {version}',
     upToDate: 'Uppdaterad',
+    newVersion: 'Version {version} är klar.',
     update: 'Uppdatera',
+    auto: 'Automatisk uppdatering',
+    updatesByPlay: 'Uppdateringar kommer via Play Butik, som för dina andra appar.',
+    autoHint:
+      'När en ny version kommer laddar appen ner den själv och öppnar installationen. Android ber dig alltid bekräfta.',
+    stepAuthorize:
+      'Tillåt ”Le Coup Parfait” att installera appar och kom tillbaka hit: uppdateringen fortsätter av sig själv.',
+    stepDownload: 'Laddar ner uppdateringen…',
+    stepDownloadPercent: 'Laddar ner uppdateringen… {pourcentage} %',
+    stepInstaller: 'Bekräfta uppdateringen i Androids fönster.',
+    stepError: 'Uppdateringen kunde inte laddas ner. Kontrollera anslutningen och försök igen.',
+    signInTitle: 'Få aviseringar i den här telefonen',
+    signInBlurb:
+      'Logga in i appen: då kan du få inbjudningar, drag i korrespondensschack och påminnelsen om dagens problem.',
+    bannerTitle: 'Ny version av appen',
+    bannerBlurb: 'Version {version} läggs över den här: konto och partier finns kvar.',
+  },
+
+  suppressionCompte: {
+    title: 'Radera ditt konto',
+    intro: 'Det är för alltid: det går inte att ångra.',
+    erased:
+      'Det som raderas: din e-postadress, ditt lösenord, dina framsteg, analyser och studier, vänner, utmaningar, aviseringar, din rating och dess historik.',
+    kept: 'Det som finns kvar: dina partier, under ett anonymt namn (joueur-…), eftersom de också är dina motståndares. Inget i dem pekar längre på ditt konto.',
+    password: 'Ditt lösenord',
+    confirmName: 'Skriv ditt användarnamn, {pseudo}, för att bekräfta',
+    button: 'Radera mitt konto för alltid',
+    done: 'Ditt konto är raderat. Hej då!',
+    signedOut: 'Logga in först: raderingen bekräftas med ditt lösenord.',
+    admin:
+      'Ett administratörskonto kan inte raderas härifrån: namnet ger rättigheter, och den som tog det sedan skulle få dem.',
+    forgot: 'Glömt lösenordet? Återställ det först och kom sedan tillbaka.',
+    link: 'Radera mitt konto',
   },
 
   confidentialite: {
     notificationsTitle: 'Aviseringar',
+    deleteTitle: 'Radera ditt konto',
   },
 
   install: {
@@ -1013,8 +1071,33 @@ export const sv: Traduction = {
 
   elo: {
     title: 'Elo-räknare',
+    intro:
+      'Din rating, din K-faktor, dina partier: vad turneringen ger eller kostar dig, parti för parti, och din prestation. Formeln är FIDE:s.',
+    yourRating: 'Din rating',
+    ratingRange: 'Mellan 1000 och 3500.',
+    coefficient: 'K-faktor',
+    k40: 'färre än 30 rankade partier, eller under 18 år och under 2300',
+    k20: 'det vanliga fallet, under 2400',
+    k10: 'när 2400 har nåtts, även efter en nedgång',
+    win: 'Vinst',
     drawResult: 'Remi',
+    loss: 'Förlust',
+    gamesHint: 'motståndarens rating, sedan resultatet',
     yourGames: 'Dina partier',
+    opponentRating: 'Rating för motståndare {n}',
+    gameResult: 'Resultat i parti {n}',
+    removeGame: 'Ta bort parti {n}',
+    addGame: 'Lägg till ett parti',
+    summary: 'Sammanfattning',
+    change: 'Ändring',
+    newRating: 'ny rating',
+    score: 'Poäng',
+    expected: 'väntat',
+    performance: 'Prestation',
+    opponentsAt: 'motståndare på',
+    onAverage: 'i snitt',
+    formulaNote:
+      'Väntad poäng enligt den logistiska formeln, skillnaden begränsad till 400 poäng som hos FIDE; prestationen ur dess omräkningstabell, högst ±800. Franska förbundet räknar sin nationella rating på samma sätt.',
   },
 
   listen: {
@@ -1767,18 +1850,26 @@ export const sv: Traduction = {
     passwordHintLong: 'Minst 8 tecken. Längden betyder mer än symbolerna.',
     forgotPassword: 'Glömt lösenordet?',
     emailHint: 'Valfritt. Bara för att få tillbaka lösenordet. Lämnas aldrig vidare.',
+    emailHintNoMail:
+      'Frivilligt, och tills vidare utan nytta: servern skickar ingen e-post än, så ett glömt lösenord går inte att återställa. Välj ett du kommer ihåg.',
     trySuggestion: 'Prova ”{pseudo}”',
     continueWithout: 'eller fortsätt utan konto →',
     whatAccountAdds:
       'Att spela, lära, lösa pussel och analysera fungerar utan konto. Kontot ger karriär, sparade analyser, dagens utmaning, svit, rating och historik.',
     invitesYou: '{pseudo} bjuder in dig att spela',
+    pickNameAndPlay: 'Välj ett namn och kliv in i partiet. Inget konto krävs.',
     yourName: 'Ditt namn',
     play: 'Spela',
+    orSignUpBelow:
+      'Eller skapa ett konto nedan: {pseudo} hamnar i din lista och du behåller din rating från parti till parti.',
     gameFailed: 'Partiet kunde inte startas.',
     serverUnreachable: 'Servern går inte att nå.',
+    accountsUnreachable: 'Kontotjänsten går inte att nå. Du kan spela vidare utan konto.',
     welcome: 'Välkommen, {pseudo}.',
     welcomeBack: 'Kul att se dig igen, {pseudo}.',
     language: 'Språk',
+    languageHint:
+      'Kontots språk: det följer med till varje enhet där du loggar in. Du kan byta när du vill i inställningarna.',
     welcomeHint: 'Ditt konto är skapat. Några inställningar, sedan spelar du.',
     skipAll: 'Hoppa över, jag gör det senare',
     nothingFinal: 'Allt finns i inställningarna och profilen. Inget är slutgiltigt.',
@@ -1804,6 +1895,7 @@ export const sv: Traduction = {
     eloField: 'Min Elo',
     orPlaceYourself: 'Eller uppskatta själv',
     orYourRating: 'Eller din Elo:',
+    yourEloAria: 'Din Elo-rating',
     dontKnow: 'Vet inte: mät den',
     dontKnowHint: 'Tolv ställningar, sex minuter. Din rating ändras inte.',
     firstOpponentBefore: 'Första motståndaren:',
@@ -1824,8 +1916,10 @@ export const sv: Traduction = {
     notificationsEnable: 'Slå på aviseringar',
     notificationsRefused:
       'Webbläsaren har nekat dem för sajten. Du kan tillåta dem bredvid adressen.',
+    installManualTitle: 'Lägg den på hemskärmen',
     installManualHint:
       'Tryck på dela i webbläsaren och sedan ”Lägg till på hemskärmen”. På iPhone och iPad aktiverar det även aviseringar.',
+    installNoStore: 'Inget att hämta i en butik: det är samma sida, bredvid dina andra appar.',
     installTitle: 'Installera appen',
     installHint: 'En ikon på hemskärmen, i helskärm. Inget att hämta från en butik.',
     install: 'Installera',
@@ -1835,21 +1929,45 @@ export const sv: Traduction = {
       invalidCredentials: 'Fel användarnamn eller lösenord.',
       weakPassword: 'Lösenordet är för kort (minst 8 tecken).',
       invalidUsername: 'Ogiltigt namn: 3 till 20 alfanumeriska tecken.',
+      usernameTooShort: 'För kort namn: minst tre tecken.',
+      usernameTooLong: 'För långt namn: högst tjugo tecken.',
+      usernameCharacters:
+        'Ett användarnamn har varken mellanslag eller accenter: det är också adressen till din profil. Bara bokstäver, siffror, bindestreck och understreck.',
+      linkExpired: 'Länken har gått ut eller hör inte till något. Be om en ny.',
       emailTaken: 'Den adressen används redan.',
       generic: 'Något gick fel. Försök igen.',
     },
     google: {
       button: 'Fortsätt med Google',
       or: 'eller',
+      expired: 'Tiden är ute: börja om med ”Fortsätt med Google”.',
+      alreadyUsed: 'Det här Google-kontot är redan kopplat till ett annat konto på sidan.',
       failCancelled: 'Google-inloggningen avbröts.',
       failRefused: 'Google kunde inte bekräfta vem du är. Försök igen.',
+      failUnavailable: 'Inloggning med Google finns inte på den här servern.',
+      failKnownEmail:
+        'Ett konto på sidan använder redan Google-kontots adress och kan inte kopplas till det. Logga in med ditt användarnamn.',
       chooseTitle: 'Bara ett användarnamn kvar',
       chooseHello: 'Hej {nom}!',
       chooseBlurb:
         'Ditt Google-konto är verifierat. Välj namnet som syns i partier och topplistan.',
       chooseSubmit: 'Skapa mitt konto',
+      chooseExpired: 'Registreringen har gått ut.',
+      chooseRestart: 'Börja om med Google',
+      mergeTitle: 'Har du redan ett konto?',
+      mergeBlurb:
+        'Kontot ”{pseudo}” använder redan ditt Google-kontos adress. Är det ditt, skriv dess lösenord: sedan kan du logga in med Google.',
+      mergeSubmit: 'Koppla till mitt konto',
+      mergeOtherQuestion: 'Inte ditt konto?',
+      mergeOtherLink: 'Skapa ett nytt',
+      mergeWrongPassword: 'Det är inte kontots lösenord.',
+      mergeDone: 'Google är kopplat till ditt konto {pseudo}: nu kan du logga in med det.',
       link: 'Länka mitt Google-konto',
       linked: 'Google-inloggning aktiverad',
+      linkedNow: 'Ditt Google-konto är kopplat: nu kan du logga in med det.',
+      linkedElsewhere: 'Det här Google-kontot är redan kopplat till ett annat konto på sidan.',
+      noPasswordDelete:
+        'Ditt konto skapades med Google och har inget lösenord: ditt användarnamn räcker för att bekräfta.',
     },
   },
 
@@ -2228,6 +2346,7 @@ export const sv: Traduction = {
 
   meta: {
     androidApp: 'Android-appen',
+    deleteAccount: 'Radera ditt konto',
     installDesktop: 'Installera på datorn',
     about: 'Om',
     admin: 'Administration',

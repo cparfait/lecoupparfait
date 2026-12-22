@@ -555,13 +555,70 @@ export const et: Traduction = {
 
   appli: {
     title: 'Androidi rakendus',
+    intro:
+      'Le Coup Parfait sinu telefonis: ikoon avakuval, täisekraan ja brauserit pole vaja avada.',
     download: 'Laadi rakendus alla',
+    fileLine: 'Versioon {version} · APK-fail Androidile',
+    installTitle: 'Paigaldamine',
+    step1:
+      'Puuduta Androidi telefonis „Laadi rakendus alla“. Kui brauser hoiatab, et selline fail võib olla kahjulik, kinnita allalaadimine.',
+    step2:
+      'Ava fail le-coup-parfait.apk allalaadimise teavitusest või rakendusest Failid, kaustast Allalaadimised.',
+    step3:
+      'Esimesel korral blokeerib Android rakendused, mis ei tule Play poest: puuduta „Seaded“, luba see allikas ja mine tagasi.',
+    step4: 'Puuduta „Installi“. Ratsu ilmub avakuvale.',
+    fromComputer: 'Arvutis? Ava see leht telefonis.',
+    iphone:
+      "iPhone'is ja iPadis paigaldatavat faili pole: lisa sait Safarist jagamisnupu abil ja vali „Lisa avakuvale“.",
+    updatesTitle: 'Uuendused',
+    updatesContent: 'Sisu uueneb ise: rakendus näitab saiti otse ja iga uuendus jõuab kohale kohe.',
+    updatesShell:
+      'Rakendus ise muutub harvem. Kui tuleb uus versioon, pakutakse seda sulle ja see paigaldub vana peale: konto, partiid ja seaded jäävad alles.',
+    notificationsTitle: 'Teavitused',
+    notificationsInApp:
+      'Rakendus teavitab nagu iga teine: mängukutse, sõbrakutse, kirimale käik, päeva väljakutse. Lülita need sisse Seadete vahekaardil Teavitused.',
+    yourApp: 'Sinu rakendus',
+    installedVersion: 'Versioon {version}',
     upToDate: 'Ajakohane',
+    newVersion: 'Versioon {version} on valmis.',
     update: 'Uuenda',
+    auto: 'Automaatne uuendamine',
+    updatesByPlay: 'Uuendused tulevad Play poe kaudu nagu teistelgi rakendustel.',
+    autoHint:
+      'Kui tuleb uus versioon, laadib rakendus selle ise alla ja avab paigaldaja. Android küsib alati kinnitust.',
+    stepAuthorize:
+      'Luba rakendusel „Le Coup Parfait“ rakendusi paigaldada ja tule siia tagasi: uuendamine jätkub ise.',
+    stepDownload: 'Uuenduse allalaadimine…',
+    stepDownloadPercent: 'Uuenduse allalaadimine… {pourcentage}%',
+    stepInstaller: 'Kinnita uuendus Androidi aknas.',
+    stepError: 'Uuendust ei saanud alla laadida. Kontrolli ühendust ja proovi uuesti.',
+    signInTitle: 'Saa teavitusi sellesse telefoni',
+    signInBlurb:
+      'Logi rakenduses sisse: siis saad kutseid, kirimale käike ja päeva väljakutse meeldetuletuse.',
+    bannerTitle: 'Rakenduse uus versioon',
+    bannerBlurb: 'Versioon {version} paigaldub selle peale: konto ja partiid jäävad alles.',
+  },
+
+  suppressionCompte: {
+    title: 'Kustuta oma konto',
+    intro: 'See on lõplik: tagasiteed pole.',
+    erased:
+      'Mis kustub: e-posti aadress, parool, edenemine, analüüsid ja uuringud, sõbrad, väljakutsed, teavitused, reiting ja selle ajalugu.',
+    kept: 'Mis jääb: sinu partiid anonüümse nimega (joueur-…), sest need kuuluvad ka vastastele. Miski neis ei viita enam sinu kontole.',
+    password: 'Sinu parool',
+    confirmName: 'Kinnitamiseks kirjuta oma kasutajanimi {pseudo}',
+    button: 'Kustuta minu konto lõplikult',
+    done: 'Sinu konto on kustutatud. Nägemist!',
+    signedOut: 'Logi kõigepealt sisse: kustutamine kinnitatakse parooliga.',
+    admin:
+      'Administraatori kontot siit kustutada ei saa: selle nimi annab õigused ja need saaks järgmine, kes nime võtab.',
+    forgot: 'Parool ununes? Taasta see enne ja tule siis tagasi.',
+    link: 'Kustuta minu konto',
   },
 
   confidentialite: {
     notificationsTitle: 'Teavitused',
+    deleteTitle: 'Kustuta oma konto',
   },
 
   install: {
@@ -938,8 +995,33 @@ export const et: Traduction = {
 
   elo: {
     title: 'Elo kalkulaator',
+    intro:
+      'Sinu reiting, kordaja ja partiid: mida turniir partii haaval annab või võtab, ja sinu sooritus. Valem on FIDE oma.',
+    yourRating: 'Sinu reiting',
+    ratingRange: 'Vahemikus 1000 kuni 3500.',
+    coefficient: 'K-kordaja',
+    k40: 'alla 30 reitingupartii või alla 18-aastane ja alla 2300',
+    k20: 'üldjuht, alla 2400',
+    k10: 'kui 2400 on kord saavutatud, ka pärast langust',
+    win: 'Võit',
     drawResult: 'Viik',
+    loss: 'Kaotus',
+    gamesHint: 'vastase reiting, siis tulemus',
     yourGames: 'Sinu partiid',
+    opponentRating: 'Vastase {n} reiting',
+    gameResult: 'Partii {n} tulemus',
+    removeGame: 'Eemalda partii {n}',
+    addGame: 'Lisa partii',
+    summary: 'Kokkuvõte',
+    change: 'Muutus',
+    newRating: 'uus reiting',
+    score: 'Punktid',
+    expected: 'oodatud',
+    performance: 'Sooritus',
+    opponentsAt: 'vastased:',
+    onAverage: 'keskmiselt',
+    formulaNote:
+      'Oodatud punktid logistilise valemiga, vahe piiratud 400 punktiga nagu FIDE-s; sooritus selle teisendustabelist, kuni ±800. Prantsuse liit arvutab oma riiklikku reitingut samamoodi.',
   },
 
   listen: {
@@ -1655,18 +1737,26 @@ export const et: Traduction = {
     passwordHintLong: 'Vähemalt 8 märki. Pikkus loeb rohkem kui sümbolid.',
     forgotPassword: 'Kas unustasid parooli?',
     emailHint: 'Valikuline. Ainult parooli taastamiseks. Kellelegi ei anta.',
+    emailHintNoMail:
+      'Vabatahtlik ja praegu kasutu: server veel e-kirju ei saada, seega kadunud parooli taastada ei saa. Vali selline, mis meelde jääb.',
     trySuggestion: 'Proovi „{pseudo}“',
     continueWithout: 'või jätka ilma kontota →',
     whatAccountAdds:
       'Mängida, õppida, ülesandeid lahendada ja analüüsida saab kontota. Konto lisab karjääri, salvestatud analüüsid, päeva väljakutse, seeria, reitingu ja ajaloo.',
     invitesYou: '{pseudo} kutsub sind mängima',
+    pickNameAndPlay: 'Vali nimi ja astu mängu. Kontot pole vaja.',
     yourName: 'Sinu nimi',
     play: 'Mängi',
+    orSignUpBelow:
+      'Või loo allpool konto: {pseudo} lisandub sinu nimekirja ja reiting säilib partiist partiisse.',
     gameFailed: 'Partiid ei õnnestunud alustada.',
     serverUnreachable: 'Server pole kättesaadav.',
+    accountsUnreachable: 'Kontoteenus pole kättesaadav. Võid mängida edasi ilma kontota.',
     welcome: 'Tere tulemast, {pseudo}.',
     welcomeBack: 'Tore sind jälle näha, {pseudo}.',
     language: 'Keel',
+    languageHint:
+      'Sinu konto keel: see ootab sind igas seadmes, kus sisse logid. Seda saab igal ajal seadetes muuta.',
     welcomeHint: 'Konto on loodud. Paar seadet ja mängid.',
     skipAll: 'Jäta vahele, teen hiljem',
     nothingFinal: 'Kõik on seadetes ja profiilis. Miski pole lõplik.',
@@ -1692,6 +1782,7 @@ export const et: Traduction = {
     eloField: 'Minu Elo',
     orPlaceYourself: 'Või hinda ise',
     orYourRating: 'Või sinu Elo:',
+    yourEloAria: 'Sinu Elo reiting',
     dontKnow: 'Ei tea: mõõda ära',
     dontKnowHint: 'Kaksteist seisu, kuus minutit. Reiting ei muutu.',
     firstOpponentBefore: 'Esimene vastane:',
@@ -1711,8 +1802,11 @@ export const et: Traduction = {
     notificationsOn: 'Selles seadmes sees.',
     notificationsEnable: 'Lülita teavitused sisse',
     notificationsRefused: 'Brauser on need sellel saidil keelanud. Saad lubada aadressi kõrvalt.',
+    installManualTitle: 'Pane see avakuvale',
     installManualHint:
       "Puuduta brauseris jagamisnuppu, siis „Lisa avakuvale“. iPhone'is ja iPadis lülitab see sisse ka teavitused.",
+    installNoStore:
+      'Poest pole midagi alla laadida: see on sama sait sinu teiste rakenduste kõrval.',
     installTitle: 'Paigalda rakendus',
     installHint: 'Ikoon avakuval, täisekraan. Poest pole midagi alla laadida.',
     install: 'Paigalda',
@@ -1721,21 +1815,45 @@ export const et: Traduction = {
       usernameTaken: 'See kasutajanimi on võetud.',
       invalidCredentials: 'Vale kasutajanimi või parool.',
       weakPassword: 'Parool on liiga lühike (vähemalt 8 märki).',
+      usernameTooShort: 'Nimi on liiga lühike: vähemalt kolm märki.',
+      usernameTooLong: 'Nimi on liiga pikk: kõige rohkem kakskümmend märki.',
+      usernameCharacters:
+        'Kasutajanimes pole tühikuid ega rõhumärke: see on ka sinu profiili aadress. Ainult tähed, numbrid, side- ja allkriips.',
+      linkExpired: 'Link on aegunud või ei vasta millelegi. Küsi uus.',
       emailTaken: 'See aadress on juba kasutusel.',
       generic: 'Midagi läks valesti. Proovi uuesti.',
     },
     google: {
       button: "Jätka Google'iga",
       or: 'või',
+      expired: "Aeg sai läbi: alusta uuesti nupust „Jätka Google'iga“.",
+      alreadyUsed: "See Google'i konto on juba seotud saidi teise kontoga.",
       failCancelled: "Google'iga sisselogimine katkestati.",
       failRefused: 'Google ei saanud sind kinnitada. Proovi uuesti.',
+      failUnavailable: "Selles serveris ei saa Google'iga sisse logida.",
+      failKnownEmail:
+        "Üks saidi konto juba kasutab selle Google'i konto aadressi ja seda ei saa sellega siduda. Logi sisse oma kasutajanimega.",
       chooseTitle: 'Jäänud on ainult kasutajanimi',
       chooseHello: 'Tere, {nom}!',
       chooseBlurb:
         "Su Google'i konto on kinnitatud. Vali nimi, mis paistab partiides ja edetabelis.",
       chooseSubmit: 'Loo minu konto',
+      chooseExpired: 'See registreerimine on aegunud.',
+      chooseRestart: "Alusta Google'iga uuesti",
+      mergeTitle: 'Kas sul on juba konto?',
+      mergeBlurb:
+        "Konto „{pseudo}“ juba kasutab sinu Google'i konto aadressi. Kui see on sinu oma, sisesta selle parool: seejärel saad sinna Google'iga sisse logida.",
+      mergeSubmit: 'Seo minu kontoga',
+      mergeOtherQuestion: 'Pole sinu konto?',
+      mergeOtherLink: 'Loo uus',
+      mergeWrongPassword: 'See pole selle konto parool.',
+      mergeDone: 'Google on seotud sinu kontoga {pseudo}: nüüd saad sellega sisse logida.',
       link: "Seo minu Google'i konto",
       linked: "Google'iga sisselogimine on sees",
+      linkedNow: "Sinu Google'i konto on seotud: nüüd saad sellega sisse logida.",
+      linkedElsewhere: "See Google'i konto on juba seotud saidi teise kontoga.",
+      noPasswordDelete:
+        "Sinu konto loodi Google'iga ja sellel pole parooli: kinnituseks piisab kasutajanimest.",
     },
   },
 
@@ -2113,6 +2231,7 @@ export const et: Traduction = {
 
   meta: {
     androidApp: 'Androidi rakendus',
+    deleteAccount: 'Kustuta oma konto',
     installDesktop: 'Paigalda arvutisse',
     about: 'Teave',
     admin: 'Haldus',

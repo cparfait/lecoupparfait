@@ -558,13 +558,71 @@ export const vi: Traduction = {
 
   appli: {
     title: 'Ứng dụng Android',
+    intro:
+      'Le Coup Parfait trên điện thoại: một biểu tượng ở màn hình chính, toàn màn hình, không cần mở trình duyệt.',
     download: 'Tải ứng dụng',
+    fileLine: 'Phiên bản {version} · tệp APK cho Android',
+    installTitle: 'Cài đặt',
+    step1:
+      'Trên điện thoại Android, chạm “Tải ứng dụng”. Nếu trình duyệt cảnh báo loại tệp này có thể gây hại, hãy xác nhận tải xuống.',
+    step2:
+      'Mở tệp le-coup-parfait.apk từ thông báo tải xuống hoặc trong ứng dụng Tệp, mục Tệp tải xuống.',
+    step3:
+      'Lần đầu, Android chặn ứng dụng không đến từ Play Store: chạm “Cài đặt”, bật “Cho phép từ nguồn này” rồi quay lại.',
+    step4: 'Chạm “Cài đặt”. Quân mã xuất hiện trên màn hình chính.',
+    fromComputer: 'Đang dùng máy tính? Mở trang này trên điện thoại.',
+    iphone:
+      'Trên iPhone hoặc iPad không có tệp để cài: thêm trang từ Safari bằng nút chia sẻ, rồi “Thêm vào Màn hình chính”.',
+    updatesTitle: 'Cập nhật',
+    updatesContent:
+      'Nội dung tự cập nhật: ứng dụng hiển thị trực tiếp trang web, mọi điều mới đến cùng lúc.',
+    updatesShell:
+      'Bản thân ứng dụng ít thay đổi hơn. Khi có phiên bản mới, ứng dụng đề nghị bạn và cài đè lên bản cũ: tài khoản, ván cờ và cài đặt vẫn còn.',
+    notificationsTitle: 'Thông báo',
+    notificationsInApp:
+      'Ứng dụng báo cho bạn như mọi ứng dụng khác: lời mời chơi, lời mời kết bạn, nước đi cờ thư, thử thách hằng ngày. Bật trong Cài đặt, thẻ Thông báo.',
+    yourApp: 'Ứng dụng của bạn',
+    installedVersion: 'Phiên bản {version}',
     upToDate: 'Đã mới nhất',
+    newVersion: 'Phiên bản {version} đã sẵn sàng.',
     update: 'Cập nhật',
+    auto: 'Tự động cập nhật',
+    updatesByPlay: 'Bản cập nhật đến qua Play Store, như các ứng dụng khác của bạn.',
+    autoHint:
+      'Khi có phiên bản mới, ứng dụng tự tải về và mở trình cài đặt. Android luôn hỏi bạn xác nhận.',
+    stepAuthorize:
+      'Cho phép “Le Coup Parfait” cài ứng dụng rồi quay lại đây: việc cập nhật sẽ tự tiếp tục.',
+    stepDownload: 'Đang tải bản cập nhật…',
+    stepDownloadPercent: 'Đang tải bản cập nhật… {pourcentage}%',
+    stepInstaller: 'Xác nhận cập nhật trong cửa sổ của Android.',
+    stepError: 'Không tải được bản cập nhật. Kiểm tra kết nối rồi thử lại.',
+    signInTitle: 'Nhận thông báo trên điện thoại này',
+    signInBlurb:
+      'Đăng nhập trong ứng dụng: bạn sẽ nhận được lời mời, nước đi cờ thư và lời nhắc thử thách hằng ngày.',
+    bannerTitle: 'Phiên bản mới của ứng dụng',
+    bannerBlurb: 'Phiên bản {version} cài đè lên bản này: tài khoản và ván cờ vẫn còn.',
+  },
+
+  suppressionCompte: {
+    title: 'Xóa tài khoản của bạn',
+    intro: 'Việc này là vĩnh viễn: không thể quay lại.',
+    erased:
+      'Những gì bị xóa: email, mật khẩu, tiến độ, các phân tích và nghiên cứu, bạn bè, lời thách đấu, thông báo, điểm và lịch sử điểm.',
+    kept: 'Những gì còn lại: các ván của bạn, dưới tên ẩn danh (joueur-…), vì chúng cũng thuộc về đối thủ. Không còn gì trong đó chỉ đến tài khoản của bạn.',
+    password: 'Mật khẩu của bạn',
+    confirmName: 'Nhập tên người dùng {pseudo} để xác nhận',
+    button: 'Xóa vĩnh viễn tài khoản của tôi',
+    done: 'Tài khoản đã được xóa. Tạm biệt!',
+    signedOut: 'Hãy đăng nhập trước: việc xóa được xác nhận bằng mật khẩu.',
+    admin:
+      'Không thể xóa tài khoản quản trị ở đây: tên của nó có quyền hạn, và người lấy tên đó sau này sẽ có chúng.',
+    forgot: 'Quên mật khẩu? Hãy khôi phục trước rồi quay lại đây.',
+    link: 'Xóa tài khoản của tôi',
   },
 
   confidentialite: {
     notificationsTitle: 'Thông báo',
+    deleteTitle: 'Xóa tài khoản của bạn',
   },
 
   install: {
@@ -939,8 +997,33 @@ export const vi: Traduction = {
 
   elo: {
     title: 'Máy tính Elo',
+    intro:
+      'Điểm của bạn, hệ số K, các ván đấu: giải mang lại hay lấy đi bao nhiêu, từng ván một, và hiệu suất của bạn. Công thức là của FIDE.',
+    yourRating: 'Điểm của bạn',
+    ratingRange: 'Từ 1000 đến 3500.',
+    coefficient: 'Hệ số K',
+    k40: 'dưới 30 ván tính điểm, hoặc dưới 18 tuổi và dưới 2300',
+    k20: 'trường hợp chung, dưới 2400',
+    k10: 'khi đã đạt 2400, kể cả sau đó tụt xuống',
+    win: 'Thắng',
     drawResult: 'Hòa',
+    loss: 'Thua',
+    gamesHint: 'điểm của đối thủ, rồi kết quả',
     yourGames: 'Các ván của bạn',
+    opponentRating: 'Điểm của đối thủ {n}',
+    gameResult: 'Kết quả ván {n}',
+    removeGame: 'Bỏ ván {n}',
+    addGame: 'Thêm một ván',
+    summary: 'Tổng kết',
+    change: 'Thay đổi',
+    newRating: 'điểm mới',
+    score: 'Điểm số',
+    expected: 'kỳ vọng',
+    performance: 'Hiệu suất',
+    opponentsAt: 'đối thủ mức',
+    onAverage: 'trung bình',
+    formulaNote:
+      'Điểm kỳ vọng theo công thức logistic, chênh lệch giới hạn ở 400 điểm như FIDE; hiệu suất tra từ bảng quy đổi của FIDE, giới hạn ±800. Liên đoàn Pháp áp dụng cùng công thức cho điểm quốc gia.',
   },
 
   listen: {
@@ -1660,18 +1743,27 @@ export const vi: Traduction = {
     passwordHintLong: 'Tối thiểu 8 ký tự. Độ dài quan trọng hơn ký hiệu.',
     forgotPassword: 'Quên mật khẩu?',
     emailHint: 'Không bắt buộc. Chỉ để lấy lại mật khẩu. Không bao giờ chuyển cho ai.',
+    emailHintNoMail:
+      'Không bắt buộc, và hiện chưa dùng đến: máy chủ chưa gửi email, nên mật khẩu bị quên sẽ không khôi phục được. Hãy chọn mật khẩu dễ nhớ.',
     trySuggestion: 'Thử “{pseudo}”',
     continueWithout: 'hoặc tiếp tục không cần tài khoản →',
     whatAccountAdds:
       'Chơi, học, giải câu đố và phân tích đều không cần tài khoản. Tài khoản thêm sự nghiệp, phân tích đã lưu, thử thách trong ngày, chuỗi, điểm số và lịch sử.',
     invitesYou: '{pseudo} mời bạn chơi',
+    pickNameAndPlay: 'Chọn một tên và vào ván. Không cần tài khoản.',
     yourName: 'Tên của bạn',
     play: 'Chơi',
+    orSignUpBelow:
+      'Hoặc tạo tài khoản bên dưới: {pseudo} vào danh sách của bạn, và điểm của bạn được giữ từ ván này sang ván khác.',
     gameFailed: 'Không thể bắt đầu ván cờ.',
     serverUnreachable: 'Không kết nối được máy chủ.',
+    accountsUnreachable:
+      'Không kết nối được dịch vụ tài khoản. Bạn vẫn có thể chơi tiếp mà không cần tài khoản.',
     welcome: 'Chào mừng, {pseudo}.',
     welcomeBack: 'Rất vui được gặp lại, {pseudo}.',
     language: 'Ngôn ngữ',
+    languageHint:
+      'Ngôn ngữ của tài khoản: có trên mọi thiết bị bạn đăng nhập. Bạn có thể đổi bất cứ lúc nào trong cài đặt.',
     welcomeHint: 'Tài khoản đã được tạo. Vài cài đặt nữa là chơi.',
     skipAll: 'Bỏ qua, tôi sẽ làm sau',
     nothingFinal: 'Mọi thứ nằm trong cài đặt và hồ sơ. Không có gì là cố định.',
@@ -1697,6 +1789,7 @@ export const vi: Traduction = {
     eloField: 'Elo của tôi',
     orPlaceYourself: 'Hoặc tự ước lượng',
     orYourRating: 'Hoặc Elo của bạn:',
+    yourEloAria: 'Điểm Elo của bạn',
     dontKnow: 'Tôi không biết: đo thử',
     dontKnowHint: 'Mười hai thế cờ, sáu phút. Điểm của bạn không đổi.',
     firstOpponentBefore: 'Đối thủ đầu tiên:',
@@ -1717,8 +1810,10 @@ export const vi: Traduction = {
     notificationsEnable: 'Bật thông báo',
     notificationsRefused:
       'Trình duyệt đã từ chối cho trang này. Bạn có thể cho phép lại ở cạnh địa chỉ.',
+    installManualTitle: 'Đặt lên màn hình chính',
     installManualHint:
       'Chạm nút chia sẻ của trình duyệt, rồi “Thêm vào MH chính”. Trên iPhone và iPad, việc này cũng mở thông báo.',
+    installNoStore: 'Không cần tải gì từ cửa hàng: vẫn là trang này, nằm cạnh các ứng dụng khác.',
     installTitle: 'Cài ứng dụng',
     installHint: 'Biểu tượng trên màn hình chính, toàn màn hình. Không cần tải từ cửa hàng.',
     install: 'Cài đặt',
@@ -1727,21 +1822,45 @@ export const vi: Traduction = {
       usernameTaken: 'Tên người dùng này đã có người dùng.',
       invalidCredentials: 'Sai tên người dùng hoặc mật khẩu.',
       weakPassword: 'Mật khẩu quá ngắn (ít nhất 8 ký tự).',
+      usernameTooShort: 'Tên quá ngắn: ít nhất ba ký tự.',
+      usernameTooLong: 'Tên quá dài: nhiều nhất hai mươi ký tự.',
+      usernameCharacters:
+        'Tên người dùng không có dấu cách và dấu tiếng Việt: đó cũng là địa chỉ hồ sơ của bạn. Chỉ dùng chữ cái, chữ số, gạch nối và gạch dưới.',
+      linkExpired: 'Liên kết đã hết hạn hoặc không khớp với gì cả. Hãy yêu cầu liên kết mới.',
       emailTaken: 'Địa chỉ này đã được sử dụng.',
       generic: 'Đã có lỗi. Hãy thử lại.',
     },
     google: {
       button: 'Tiếp tục với Google',
       or: 'hoặc',
+      expired: 'Hết thời gian: hãy bắt đầu lại từ “Tiếp tục với Google”.',
+      alreadyUsed: 'Tài khoản Google này đã liên kết với một tài khoản khác trên trang.',
       failCancelled: 'Đã hủy đăng nhập bằng Google.',
       failRefused: 'Google không xác nhận được danh tính của bạn. Hãy thử lại.',
+      failUnavailable: 'Máy chủ này không hỗ trợ đăng nhập bằng Google.',
+      failKnownEmail:
+        'Một tài khoản trên trang đã dùng địa chỉ của tài khoản Google này và không thể liên kết. Hãy đăng nhập bằng tên người dùng.',
       chooseTitle: 'Chỉ còn thiếu tên người dùng',
       chooseHello: 'Xin chào {nom}!',
       chooseBlurb:
         'Tài khoản Google đã được xác minh. Chọn tên hiện trong các ván và bảng xếp hạng.',
       chooseSubmit: 'Tạo tài khoản của tôi',
+      chooseExpired: 'Lượt đăng ký này đã hết hạn.',
+      chooseRestart: 'Bắt đầu lại với Google',
+      mergeTitle: 'Đã có tài khoản?',
+      mergeBlurb:
+        'Tài khoản “{pseudo}” đã dùng địa chỉ của tài khoản Google của bạn. Nếu là của bạn, hãy nhập mật khẩu của nó: sau đó bạn có thể đăng nhập bằng Google.',
+      mergeSubmit: 'Nối vào tài khoản của tôi',
+      mergeOtherQuestion: 'Không phải tài khoản của bạn?',
+      mergeOtherLink: 'Tạo tài khoản mới',
+      mergeWrongPassword: 'Đó không phải mật khẩu của tài khoản này.',
+      mergeDone: 'Google đã liên kết với tài khoản {pseudo}: giờ bạn có thể đăng nhập bằng Google.',
       link: 'Liên kết tài khoản Google của tôi',
       linked: 'Đã bật đăng nhập bằng Google',
+      linkedNow: 'Tài khoản Google đã được liên kết: giờ bạn có thể đăng nhập bằng nó.',
+      linkedElsewhere: 'Tài khoản Google này đã liên kết với một tài khoản khác trên trang.',
+      noPasswordDelete:
+        'Tài khoản của bạn được tạo bằng Google và không có mật khẩu: chỉ cần tên người dùng để xác nhận.',
     },
   },
 
@@ -2118,6 +2237,7 @@ export const vi: Traduction = {
 
   meta: {
     androidApp: 'Ứng dụng Android',
+    deleteAccount: 'Xóa tài khoản của bạn',
     installDesktop: 'Cài trên máy tính',
     about: 'Giới thiệu',
     admin: 'Quản trị',

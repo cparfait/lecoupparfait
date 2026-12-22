@@ -563,13 +563,72 @@ export const ca: Traduction = {
 
   appli: {
     title: "L'aplicació Android",
+    intro:
+      "Le Coup Parfait al teu telèfon: una icona a la pantalla d'inici, pantalla completa i cap navegador per obrir.",
     download: "Baixar l'aplicació",
+    fileLine: 'Versió {version} · fitxer APK per a Android',
+    installTitle: 'Instal·lar-la',
+    step1:
+      "Al teu telèfon Android, toca «Baixar l'aplicació». Si el navegador avisa que aquest tipus de fitxer pot ser perillós, confirma la baixada.",
+    step2:
+      "Obre el fitxer le-coup-parfait.apk des de la notificació de baixada o a l'aplicació Fitxers, a Baixades.",
+    step3:
+      "La primera vegada, Android bloqueja les aplicacions que no venen de Play Store: toca «Configuració», activa «Permet des d'aquesta font» i torna enrere.",
+    step4: "Toca «Instal·la». El cavall apareix a la pantalla d'inici.",
+    fromComputer: 'En un ordinador? Obre aquesta pàgina al telèfon.',
+    iphone:
+      "A l'iPhone o l'iPad no hi ha cap fitxer: afegeix el lloc des de Safari, amb el botó de compartir i després «Afegir a la pantalla d'inici».",
+    updatesTitle: 'Actualitzacions',
+    updatesContent:
+      "El contingut s'actualitza sol: l'aplicació mostra el lloc en directe i cada novetat hi arriba alhora.",
+    updatesShell:
+      "L'aplicació en si canvia menys. Quan surt una versió nova, te la proposa i s'instal·la sobre l'antiga: el compte, les partides i les preferències es queden.",
+    notificationsTitle: 'Notificacions',
+    notificationsInApp:
+      "L'aplicació t'avisa com qualsevol altra: una invitació, una sol·licitud d'amistat, una jugada per correspondència, el repte diari. Activa-les a Preferències, pestanya Notificacions.",
+    yourApp: 'La teva aplicació',
+    installedVersion: 'Versió {version}',
     upToDate: 'Al dia',
+    newVersion: 'La versió {version} està a punt.',
     update: 'Actualitzar',
+    auto: 'Actualització automàtica',
+    updatesByPlay: 'Les actualitzacions arriben per Play Store, com les de les altres aplicacions.',
+    autoHint:
+      "Quan surt una versió nova, l'aplicació la baixa sola i obre l'instal·lador. Android sempre et demana confirmació.",
+    stepAuthorize:
+      "Permet que «Le Coup Parfait» instal·li aplicacions i torna aquí: l'actualització continuarà sola.",
+    stepDownload: "Baixant l'actualització…",
+    stepDownloadPercent: "Baixant l'actualització… {pourcentage}%",
+    stepInstaller: "Confirma l'actualització a la finestra d'Android.",
+    stepError: "No s'ha pogut baixar l'actualització. Revisa la connexió i torna-ho a provar.",
+    signInTitle: 'Rep avisos en aquest telèfon',
+    signInBlurb:
+      "Inicia sessió a l'aplicació: podràs rebre invitacions, jugades per correspondència i el recordatori del repte diari.",
+    bannerTitle: "Nova versió de l'aplicació",
+    bannerBlurb:
+      "La versió {version} s'instal·la sobre aquesta: el compte i les partides es queden.",
+  },
+
+  suppressionCompte: {
+    title: 'Eliminar el teu compte',
+    intro: 'És definitiu: no es pot tornar enrere.',
+    erased:
+      "Què s'esborra: el correu, la contrasenya, el progrés, les anàlisis i els estudis, els amics, els reptes, les notificacions, la puntuació i el seu historial.",
+    kept: 'Què queda: les teves partides, amb un nom anònim (joueur-…), perquè també són dels teus rivals. Res no hi assenyala ja el teu compte.',
+    password: 'La teva contrasenya',
+    confirmName: "Escriu el teu nom d'usuari, {pseudo}, per confirmar",
+    button: 'Eliminar el meu compte definitivament',
+    done: "El teu compte s'ha eliminat. A reveure!",
+    signedOut: "Primer inicia sessió: l'eliminació es confirma amb la contrasenya.",
+    admin:
+      "Un compte d'administració no s'elimina des d'aquí: el seu nom dona drets, i qui l'agafés després els rebria.",
+    forgot: 'Has oblidat la contrasenya? Recupera-la primer i torna aquí.',
+    link: 'Eliminar el meu compte',
   },
 
   confidentialite: {
     notificationsTitle: 'Notificacions',
+    deleteTitle: 'Eliminar el teu compte',
   },
 
   install: {
@@ -951,8 +1010,33 @@ export const ca: Traduction = {
 
   elo: {
     title: 'Calculadora Elo',
+    intro:
+      'El teu Elo, el teu coeficient, les teves partides: què et dona o et costa el torneig, partida a partida, i el teu rendiment. La fórmula és la de la FIDE.',
+    yourRating: 'El teu Elo',
+    ratingRange: 'Entre 1000 i 3500.',
+    coefficient: 'Coeficient K',
+    k40: 'menys de 30 partides puntuades, o menys de 18 anys i per sota de 2300',
+    k20: 'el cas general, per sota de 2400',
+    k10: 'un cop assolit 2400, encara que després es baixi',
+    win: 'Victòria',
     drawResult: 'Taules',
+    loss: 'Derrota',
+    gamesHint: 'Elo del rival i després el resultat',
     yourGames: 'Les teves partides',
+    opponentRating: 'Elo del rival {n}',
+    gameResult: 'Resultat de la partida {n}',
+    removeGame: 'Treure la partida {n}',
+    addGame: 'Afegir una partida',
+    summary: 'Balanç',
+    change: 'Variació',
+    newRating: 'nou Elo',
+    score: 'Punts',
+    expected: 'esperats',
+    performance: 'Rendiment',
+    opponentsAt: 'rivals de',
+    onAverage: 'de mitjana',
+    formulaNote:
+      'Punts esperats segons la fórmula logística, amb la diferència limitada a 400 punts com fa la FIDE; rendiment llegit a la seva taula de conversió, limitat a ±800. La federació francesa aplica la mateixa fórmula al seu Elo nacional.',
   },
 
   listen: {
@@ -1678,18 +1762,26 @@ export const ca: Traduction = {
     passwordHintLong: 'Mínim 8 caràcters. La llargada compta més que els símbols.',
     forgotPassword: 'Has oblidat la contrasenya?',
     emailHint: 'Opcional. Només per recuperar la contrasenya. No es dona a ningú.',
+    emailHintNoMail:
+      "Opcional, i per ara sense ús: aquest servidor encara no envia correus, i una contrasenya perduda no es recupera. Tria'n una que recordis.",
     trySuggestion: 'Prova «{pseudo}»',
     continueWithout: 'o continua sense compte →',
     whatAccountAdds:
       "Jugar, aprendre, resoldre puzles i analitzar funciona sense compte. El compte afegeix la carrera, les anàlisis desades, el repte del dia, la ratxa, l'Elo i l'historial.",
     invitesYou: '{pseudo} et convida a jugar',
+    pickNameAndPlay: 'Tria un nom i entra a la partida. Sense compte.',
     yourName: 'El teu nom',
     play: 'Jugar',
+    orSignUpBelow:
+      "O crea un compte aquí sota: {pseudo} entra a la teva llista i conserves la puntuació d'una partida a l'altra.",
     gameFailed: "No s'ha pogut iniciar la partida.",
     serverUnreachable: 'No es pot connectar amb el servidor.',
+    accountsUnreachable: 'El servei de comptes no respon. Pots continuar jugant sense compte.',
     welcome: 'Et donem la benvinguda, {pseudo}.',
     welcomeBack: 'Quina alegria tornar-te a veure, {pseudo}.',
     language: 'Idioma',
+    languageHint:
+      "L'idioma del teu compte: el trobaràs a qualsevol dispositiu on iniciïs sessió. El pots canviar quan vulguis a les preferències.",
     welcomeHint: 'El compte està creat. Uns quants ajustos i a jugar.',
     skipAll: 'Omet-ho, ja ho faré',
     nothingFinal: 'Tot és a la configuració i al perfil. Res no és definitiu.',
@@ -1716,6 +1808,7 @@ export const ca: Traduction = {
     eloField: 'El meu Elo',
     orPlaceYourself: "O situa't a ull",
     orYourRating: 'O el teu Elo:',
+    yourEloAria: 'El teu Elo',
     dontKnow: "No ho sé: mesura'l",
     dontKnowHint: 'Dotze posicions, sis minuts. La teva puntuació no canvia.',
     firstOpponentBefore: 'Primer rival proposat:',
@@ -1737,8 +1830,11 @@ export const ca: Traduction = {
     notificationsEnable: 'Activar les notificacions',
     notificationsRefused:
       "El navegador les ha rebutjat per a aquest lloc. Les pots permetre al costat de l'adreça.",
+    installManualTitle: "Posa-la a la pantalla d'inici",
     installManualHint:
       "Toca el botó de compartir del navegador i després «Afegeix a la pantalla d'inici». A iPhone i iPad també activa les notificacions.",
+    installNoStore:
+      'Res per baixar de cap botiga: és el mateix lloc, al costat de les altres aplicacions.',
     installTitle: "Instal·la l'aplicació",
     installHint:
       "Una icona a la pantalla d'inici, a pantalla completa. Res per baixar d'una botiga.",
@@ -1748,21 +1844,45 @@ export const ca: Traduction = {
       usernameTaken: 'Aquest nom d’usuari ja està agafat.',
       invalidCredentials: 'Nom d’usuari o contrasenya incorrectes.',
       weakPassword: 'Contrasenya massa curta (8 caràcters com a mínim).',
+      usernameTooShort: 'Nom massa curt: tres caràcters com a mínim.',
+      usernameTooLong: 'Nom massa llarg: vint caràcters com a màxim.',
+      usernameCharacters:
+        "Un nom d'usuari no té espais ni accents: també és l'adreça del teu perfil. Només lletres, xifres, guionet i guió baix.",
+      linkExpired: "Aquest enllaç ha caducat o no correspon a res. Demana'n un altre.",
       emailTaken: 'Aquesta adreça ja s’utilitza.',
       generic: 'Alguna cosa ha fallat. Torna-ho a provar.',
     },
     google: {
       button: 'Continua amb Google',
       or: 'o',
+      expired: "S'ha acabat el temps: torna a començar amb «Continua amb Google».",
+      alreadyUsed: "Aquest compte de Google ja està vinculat a un altre compte d'aquest lloc.",
       failCancelled: "S'ha cancel·lat l'inici amb Google.",
       failRefused: 'Google no ha pogut confirmar qui ets. Torna-ho a provar.',
+      failUnavailable: "Aquest servidor no ofereix l'accés amb Google.",
+      failKnownEmail:
+        "Un compte d'aquest lloc ja fa servir l'adreça d'aquest compte de Google i no s'hi pot vincular. Entra amb el teu nom d'usuari.",
       chooseTitle: "Només falta un nom d'usuari",
       chooseHello: 'Hola, {nom}!',
       chooseBlurb:
         'El compte de Google està verificat. Tria el nom que es veurà a les partides i a la classificació.',
       chooseSubmit: 'Crea el meu compte',
+      chooseExpired: 'Aquest registre ha caducat.',
+      chooseRestart: 'Tornar a començar amb Google',
+      mergeTitle: 'Ja tens compte?',
+      mergeBlurb:
+        "El compte «{pseudo}» ja fa servir l'adreça del teu compte de Google. Si és teu, escriu-ne la contrasenya: després hi podràs entrar amb Google.",
+      mergeSubmit: 'Unir al meu compte',
+      mergeOtherQuestion: 'No és el teu compte?',
+      mergeOtherLink: 'Crear-ne un de nou',
+      mergeWrongPassword: "Aquesta no és la contrasenya d'aquest compte.",
+      mergeDone: 'Google està vinculat al teu compte {pseudo}: ja hi pots entrar amb ell.',
       link: 'Vincula el meu compte de Google',
       linked: 'Inici amb Google activat',
+      linkedNow: 'El teu compte de Google està vinculat: ja hi pots entrar.',
+      linkedElsewhere: "Aquest compte de Google ja està vinculat a un altre compte d'aquest lloc.",
+      noPasswordDelete:
+        "El teu compte es va crear amb Google i no té contrasenya: n'hi ha prou amb el nom d'usuari per confirmar.",
     },
   },
 
@@ -2141,6 +2261,7 @@ export const ca: Traduction = {
 
   meta: {
     androidApp: "L'aplicació Android",
+    deleteAccount: 'Eliminar el teu compte',
     installDesktop: 'Instal·lar a l’ordinador',
     about: 'Quant a',
     admin: 'Administració',

@@ -597,13 +597,71 @@ export const it: Traduction = {
 
   appli: {
     title: "L'app Android",
+    intro:
+      "Le Coup Parfait sul tuo telefono: un'icona nella schermata Home, lo schermo intero e nessun browser da aprire.",
     download: "Scarica l'app",
+    fileLine: 'Versione {version} · file APK per Android',
+    installTitle: 'Installarla',
+    step1:
+      "Sul tuo telefono Android tocca «Scarica l'app». Se il browser avvisa che questo tipo di file può essere dannoso, conferma il download.",
+    step2:
+      "Apri il file le-coup-parfait.apk dalla notifica del download o nell'app File, sotto Download.",
+    step3:
+      'La prima volta Android blocca le app che non vengono dal Play Store: tocca «Impostazioni», attiva «Consenti da questa origine», poi torna indietro.',
+    step4: 'Tocca «Installa». Il cavallo compare nella schermata Home.',
+    fromComputer: 'Al computer? Apri questa pagina sul telefono.',
+    iphone:
+      "Su iPhone o iPad non c'è un file da installare: aggiungi il sito alla schermata Home da Safari, con il pulsante di condivisione e poi «Aggiungi alla schermata Home».",
+    updatesTitle: 'Aggiornamenti',
+    updatesContent:
+      "I contenuti si aggiornano da soli: l'app mostra il sito in diretta e ogni novità arriva subito.",
+    updatesShell:
+      "L'app in sé cambia meno spesso. Quando esce una nuova versione te la propone e si installa sopra la vecchia: account, partite e preferenze restano.",
+    notificationsTitle: 'Notifiche',
+    notificationsInApp:
+      "L'app ti avvisa come ogni altra app del telefono: un invito a giocare, una richiesta di amicizia, una mossa per corrispondenza, la sfida del giorno. Attivale in Preferenze, scheda Notifiche.",
+    yourApp: 'La tua app',
+    installedVersion: 'Versione {version}',
     upToDate: 'Aggiornata',
+    newVersion: 'La versione {version} è pronta.',
     update: 'Aggiorna',
+    auto: 'Aggiornamento automatico',
+    updatesByPlay: 'Gli aggiornamenti arrivano dal Play Store, come per le altre app.',
+    autoHint:
+      "Quando esce una nuova versione, l'app la scarica da sola e apre l'installazione. Android ti chiede sempre conferma.",
+    stepAuthorize:
+      "Consenti a «Le Coup Parfait» di installare app, poi torna qui: l'aggiornamento riprenderà da solo.",
+    stepDownload: "Download dell'aggiornamento…",
+    stepDownloadPercent: "Download dell'aggiornamento… {pourcentage}%",
+    stepInstaller: "Conferma l'aggiornamento nella finestra di Android.",
+    stepError: "Impossibile scaricare l'aggiornamento. Controlla la connessione e riprova.",
+    signInTitle: 'Ricevi avvisi su questo telefono',
+    signInBlurb:
+      "Accedi nell'app: potrai ricevere gli inviti, le mosse per corrispondenza e il promemoria della sfida del giorno.",
+    bannerTitle: "Nuova versione dell'app",
+    bannerBlurb: 'La versione {version} si installa sopra questa: account e partite restano.',
+  },
+
+  suppressionCompte: {
+    title: 'Elimina il tuo account',
+    intro: 'È definitivo: non si può tornare indietro.',
+    erased:
+      'Che cosa si cancella: email, password, progressi, analisi e studi, amici, sfide, notifiche, punteggio e la sua cronologia.',
+    kept: 'Che cosa resta: le tue partite, con un nome anonimo (joueur-…), perché sono anche dei tuoi avversari. Nulla in esse indica più il tuo account.',
+    password: 'La tua password',
+    confirmName: 'Scrivi il tuo nome utente, {pseudo}, per confermare',
+    button: 'Elimina definitivamente il mio account',
+    done: 'Il tuo account è stato eliminato. Arrivederci!',
+    signedOut: "Prima accedi: l'eliminazione si conferma con la password.",
+    admin:
+      'Un account di amministrazione non si elimina da qui: il suo nome dà dei diritti, e liberarlo li regalerebbe a chi lo prendesse dopo.',
+    forgot: 'Password dimenticata? Prima recuperala, poi torna qui.',
+    link: 'Elimina il mio account',
   },
 
   confidentialite: {
     notificationsTitle: 'Notifiche',
+    deleteTitle: 'Elimina il tuo account',
   },
 
   install: {
@@ -1027,8 +1085,33 @@ export const it: Traduction = {
 
   elo: {
     title: 'Calcolatore Elo',
+    intro:
+      'Il tuo Elo, il tuo coefficiente, le tue partite: quanto il torneo ti dà o ti costa, partita per partita, e la tua performance. La formula è quella della FIDE.',
+    yourRating: 'Il tuo Elo',
+    ratingRange: 'Tra 1000 e 3500.',
+    coefficient: 'Coefficiente K',
+    k40: "meno di 30 partite valide per l'Elo, o meno di 18 anni sotto 2300",
+    k20: 'il caso generale, sotto 2400',
+    k10: 'una volta raggiunto 2400, anche dopo essere scesi',
+    win: 'Vittoria',
     drawResult: 'Patta',
+    loss: 'Sconfitta',
+    gamesHint: "Elo dell'avversario, poi il risultato",
     yourGames: 'Le tue partite',
+    opponentRating: "Elo dell'avversario {n}",
+    gameResult: 'Risultato della partita {n}',
+    removeGame: 'Togli la partita {n}',
+    addGame: 'Aggiungi una partita',
+    summary: 'Bilancio',
+    change: 'Variazione',
+    newRating: 'nuovo Elo',
+    score: 'Punti',
+    expected: 'attesi',
+    performance: 'Performance',
+    opponentsAt: 'avversari a',
+    onAverage: 'in media',
+    formulaNote:
+      'Punti attesi secondo la formula logistica, con la differenza limitata a 400 punti come fa la FIDE; performance letta nella sua tabella di conversione, limitata a ±800. La federazione francese usa la stessa formula per il suo Elo nazionale.',
   },
 
   listen: {
@@ -1786,18 +1869,26 @@ export const it: Traduction = {
     passwordHintLong: 'Almeno 8 caratteri. La lunghezza conta più dei simboli.',
     forgotPassword: 'Password dimenticata?',
     emailHint: 'Facoltativa. Solo per recuperare la password. Mai ceduta a nessuno.',
+    emailHintNoMail:
+      'Facoltativo, e per ora inutile: questo server non invia ancora email, quindi una password persa non si recupera. Scegline una che ricorderai.',
     trySuggestion: 'Prova «{pseudo}»',
     continueWithout: 'oppure continua senza account →',
     whatAccountAdds:
       "Giocare, imparare, risolvere puzzle e analizzare funziona senza account. L'account aggiunge carriera, analisi salvate, sfida del giorno, serie, Elo e cronologia.",
     invitesYou: '{pseudo} ti invita a giocare',
+    pickNameAndPlay: 'Scegli un nome ed entra in partita. Nessun account richiesto.',
     yourName: 'Il tuo nome',
     play: 'Gioca',
+    orSignUpBelow:
+      "Oppure crea un account qui sotto: {pseudo} entra nella tua lista e conservi il punteggio da una partita all'altra.",
     gameFailed: 'Impossibile avviare la partita.',
     serverUnreachable: 'Il server non è raggiungibile.',
+    accountsUnreachable: 'Il servizio account non risponde. Puoi continuare a giocare senza.',
     welcome: 'Ti diamo il benvenuto, {pseudo}.',
     welcomeBack: 'Che bello rivederti, {pseudo}.',
     language: 'Lingua',
+    languageHint:
+      'La lingua del tuo account: la ritrovi su ogni dispositivo da cui accedi. Puoi cambiarla quando vuoi nelle preferenze.',
     welcomeHint: 'Il tuo account è creato. Qualche impostazione e si gioca.',
     skipAll: 'Salta, lo farò dopo',
     nothingFinal: 'Tutto resta nelle impostazioni e nel profilo. Niente è definitivo.',
@@ -1824,6 +1915,7 @@ export const it: Traduction = {
     eloField: 'Il mio Elo',
     orPlaceYourself: 'O valuta a occhio',
     orYourRating: 'O il tuo Elo:',
+    yourEloAria: 'Il tuo Elo',
     dontKnow: 'Non lo so: misuralo',
     dontKnowHint: 'Dodici posizioni, sei minuti. Il tuo punteggio non cambia.',
     firstOpponentBefore: 'Primo avversario proposto:',
@@ -1845,8 +1937,11 @@ export const it: Traduction = {
     notificationsEnable: 'Attiva le notifiche',
     notificationsRefused:
       "Il browser le ha rifiutate per questo sito. Puoi consentirle accanto all'indirizzo.",
+    installManualTitle: 'Mettila nella schermata Home',
     installManualHint:
       'Tocca il pulsante di condivisione del browser, poi «Aggiungi alla schermata Home». Su iPhone e iPad sblocca anche le notifiche.',
+    installNoStore:
+      'Niente da scaricare da uno store: è lo stesso sito, accanto alle tue altre app.',
     installTitle: "Installa l'app",
     installHint:
       "Un'icona sulla schermata Home, a tutto schermo. Niente da scaricare da uno store.",
@@ -1857,21 +1952,45 @@ export const it: Traduction = {
       invalidCredentials: 'Nome utente o password errati.',
       weakPassword: 'Password troppo corta (almeno 8 caratteri).',
       invalidUsername: 'Nome non valido: da 3 a 20 caratteri alfanumerici.',
+      usernameTooShort: 'Nome troppo corto: almeno tre caratteri.',
+      usernameTooLong: 'Nome troppo lungo: al massimo venti caratteri.',
+      usernameCharacters:
+        "Un nome utente non ha spazi né accenti: è anche l'indirizzo del tuo profilo. Solo lettere, cifre, trattino e trattino basso.",
+      linkExpired: 'Questo link è scaduto o non corrisponde a nulla. Chiedine uno nuovo.',
       emailTaken: 'Questo indirizzo è già in uso.',
       generic: 'Qualcosa è andato storto. Riprova.',
     },
     google: {
       button: 'Continua con Google',
       or: 'o',
+      expired: 'Tempo scaduto: ricomincia da «Continua con Google».',
+      alreadyUsed: 'Questo account Google è già collegato a un altro account di questo sito.',
       failCancelled: 'Accesso con Google annullato.',
       failRefused: 'Google non ha potuto confermare chi sei. Riprova.',
+      failUnavailable: "L'accesso con Google non è disponibile su questo server.",
+      failKnownEmail:
+        "Un account di questo sito usa già l'indirizzo di questo account Google e non può essere collegato. Accedi con il tuo nome utente.",
       chooseTitle: 'Manca solo un nome utente',
       chooseHello: 'Ciao {nom}!',
       chooseBlurb:
         'Il tuo account Google è verificato. Scegli il nome che apparirà nelle partite e in classifica.',
       chooseSubmit: 'Crea il mio account',
+      chooseExpired: 'Questa iscrizione è scaduta.',
+      chooseRestart: 'Ricomincia con Google',
+      mergeTitle: 'Hai già un account?',
+      mergeBlurb:
+        "L'account «{pseudo}» usa già l'indirizzo del tuo account Google. Se è tuo, scrivi la sua password: poi potrai accedervi con Google.",
+      mergeSubmit: 'Unisci al mio account',
+      mergeOtherQuestion: 'Non è il tuo account?',
+      mergeOtherLink: 'Creane uno nuovo',
+      mergeWrongPassword: 'Non è la password di questo account.',
+      mergeDone: 'Google è collegato al tuo account {pseudo}: ora puoi usarlo per accedere.',
       link: 'Collega il mio account Google',
       linked: 'Accesso con Google attivo',
+      linkedNow: 'Il tuo account Google è collegato: ora puoi usarlo per accedere.',
+      linkedElsewhere: 'Questo account Google è già collegato a un altro account di questo sito.',
+      noPasswordDelete:
+        'Il tuo account è stato creato con Google e non ha password: basta il nome utente per confermare.',
     },
   },
 
@@ -2256,6 +2375,7 @@ export const it: Traduction = {
 
   meta: {
     androidApp: "L'app Android",
+    deleteAccount: 'Elimina il tuo account',
     installDesktop: 'Installa sul computer',
     about: 'Informazioni',
     admin: 'Amministrazione',

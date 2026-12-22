@@ -555,13 +555,71 @@ export const lt: Traduction = {
 
   appli: {
     title: '„Android“ programėlė',
+    intro:
+      '„Le Coup Parfait“ tavo telefone: piktograma pradžios ekrane, visas ekranas ir jokios naršyklės.',
     download: 'Atsisiųsti programėlę',
+    fileLine: 'Versija {version} · APK failas „Android“',
+    installTitle: 'Diegimas',
+    step1:
+      '„Android“ telefone paliesk „Atsisiųsti programėlę“. Jei naršyklė įspėja, kad toks failas gali būti kenksmingas, patvirtink atsisiuntimą.',
+    step2:
+      'Atverk failą le-coup-parfait.apk iš atsisiuntimo pranešimo arba programėlėje „Failai“, aplanke „Atsisiuntimai“.',
+    step3:
+      'Pirmą kartą „Android“ blokuoja programėles ne iš „Play“ parduotuvės: paliesk „Nustatymai“, leisk šį šaltinį ir grįžk.',
+    step4: 'Paliesk „Įdiegti“. Pradžios ekrane atsiras žirgas.',
+    fromComputer: 'Prie kompiuterio? Atverk šį puslapį telefone.',
+    iphone:
+      '„iPhone“ ir „iPad“ failo nėra: pridėk svetainę iš „Safari“ bendrinimo mygtuku, tada „Įtraukti į pradžios ekraną“.',
+    updatesTitle: 'Atnaujinimai',
+    updatesContent:
+      'Turinys atsinaujina pats: programėlė rodo svetainę tiesiogiai, ir kiekviena naujovė atsiranda iškart.',
+    updatesShell:
+      'Pati programėlė keičiasi rečiau. Išėjus naujai versijai, ji pasiūloma ir įdiegiama ant senosios: paskyra, partijos ir nustatymai lieka.',
+    notificationsTitle: 'Pranešimai',
+    notificationsInApp:
+      'Programėlė praneša kaip bet kuri kita: kvietimas žaisti, draugystės prašymas, korespondencinis ėjimas, dienos iššūkis. Įjunk juos Nustatymų skirtuke „Pranešimai“.',
+    yourApp: 'Tavo programėlė',
+    installedVersion: 'Versija {version}',
     upToDate: 'Atnaujinta',
+    newVersion: 'Versija {version} paruošta.',
     update: 'Atnaujinti',
+    auto: 'Automatinis atnaujinimas',
+    updatesByPlay: 'Atnaujinimai ateina per „Play“ parduotuvę, kaip ir kitoms programėlėms.',
+    autoHint:
+      'Išėjus naujai versijai, programėlė pati ją atsisiunčia ir atveria diegimą. „Android“ visada prašo patvirtinti.',
+    stepAuthorize:
+      'Leisk „Le Coup Parfait“ diegti programėles ir grįžk čia: atnaujinimas tęsis pats.',
+    stepDownload: 'Atsisiunčiamas atnaujinimas…',
+    stepDownloadPercent: 'Atsisiunčiamas atnaujinimas… {pourcentage} %',
+    stepInstaller: 'Patvirtink atnaujinimą „Android“ lange.',
+    stepError: 'Atnaujinimo atsisiųsti nepavyko. Patikrink ryšį ir bandyk dar kartą.',
+    signInTitle: 'Gauk pranešimus šiame telefone',
+    signInBlurb:
+      'Prisijunk programėlėje: galėsi gauti kvietimus, korespondencinius ėjimus ir dienos iššūkio priminimą.',
+    bannerTitle: 'Nauja programėlės versija',
+    bannerBlurb: 'Versija {version} įdiegiama ant šios: paskyra ir partijos lieka.',
+  },
+
+  suppressionCompte: {
+    title: 'Ištrinti savo paskyrą',
+    intro: 'Tai galutina: kelio atgal nėra.',
+    erased:
+      'Kas ištrinama: el. pašto adresas, slaptažodis, pažanga, analizės ir studijos, draugai, iššūkiai, pranešimai, reitingas ir jo istorija.',
+    kept: 'Kas lieka: tavo partijos anoniminiu vardu (joueur-…), nes jos priklauso ir varžovams. Niekas jose neberodo į tavo paskyrą.',
+    password: 'Tavo slaptažodis',
+    confirmName: 'Kad patvirtintum, įrašyk savo vardą {pseudo}',
+    button: 'Ištrinti mano paskyrą visam laikui',
+    done: 'Tavo paskyra ištrinta. Viso gero!',
+    signedOut: 'Pirmiausia prisijunk: ištrynimas patvirtinamas slaptažodžiu.',
+    admin:
+      'Administratoriaus paskyros iš čia ištrinti negalima: jos vardas suteikia teises, ir jas gautų tas, kas jį paimtų vėliau.',
+    forgot: 'Pamiršai slaptažodį? Pirmiausia jį atkurk, tada grįžk čia.',
+    link: 'Ištrinti mano paskyrą',
   },
 
   confidentialite: {
     notificationsTitle: 'Pranešimai',
+    deleteTitle: 'Ištrinti savo paskyrą',
   },
 
   install: {
@@ -936,8 +994,33 @@ export const lt: Traduction = {
 
   elo: {
     title: 'Elo skaičiuoklė',
+    intro:
+      'Tavo reitingas, koeficientas ir partijos: ką turnyras duoda ar atima, partija po partijos, ir tavo rezultatyvumas. Formulė yra FIDE.',
+    yourRating: 'Tavo reitingas',
+    ratingRange: 'Nuo 1000 iki 3500.',
+    coefficient: 'K koeficientas',
+    k40: 'mažiau nei 30 reitinginių partijų arba iki 18 metų ir žemiau 2300',
+    k20: 'bendras atvejis, žemiau 2400',
+    k10: 'kartą pasiekus 2400, net ir nukritus',
+    win: 'Pergalė',
     drawResult: 'Lygiosios',
+    loss: 'Pralaimėjimas',
+    gamesHint: 'varžovo reitingas, tada rezultatas',
     yourGames: 'Tavo partijos',
+    opponentRating: '{n} varžovo reitingas',
+    gameResult: '{n} partijos rezultatas',
+    removeGame: 'Pašalinti {n} partiją',
+    addGame: 'Pridėti partiją',
+    summary: 'Suvestinė',
+    change: 'Pokytis',
+    newRating: 'naujas reitingas',
+    score: 'Taškai',
+    expected: 'tikėtasi',
+    performance: 'Rezultatyvumas',
+    opponentsAt: 'varžovai:',
+    onAverage: 'vidutiniškai',
+    formulaNote:
+      'Tikėtini taškai pagal logistinę formulę, skirtumas ribojamas iki 400 taškų, kaip FIDE; rezultatyvumas iš jos perskaičiavimo lentelės, iki ±800. Prancūzijos federacija taip pat skaičiuoja savo nacionalinį reitingą.',
   },
 
   listen: {
@@ -1656,18 +1739,26 @@ export const lt: Traduction = {
     passwordHintLong: 'Bent 8 ženklai. Ilgis svarbiau už simbolius.',
     forgotPassword: 'Pamiršai slaptažodį?',
     emailHint: 'Neprivaloma. Tik slaptažodžiui susigrąžinti. Niekam neperduodama.',
+    emailHintNoMail:
+      'Neprivaloma ir kol kas nenaudinga: serveris dar nesiunčia laiškų, todėl pamiršto slaptažodžio atkurti nepavyks. Pasirink tokį, kurį prisiminsi.',
     trySuggestion: 'Išbandyk „{pseudo}“',
     continueWithout: 'arba tęsk be paskyros →',
     whatAccountAdds:
       'Žaisti, mokytis, spręsti uždavinius ir analizuoti galima be paskyros. Paskyra prideda karjerą, išsaugotas analizes, dienos iššūkį, seriją, reitingą ir istoriją.',
     invitesYou: '{pseudo} kviečia tave žaisti',
+    pickNameAndPlay: 'Pasirink vardą ir ženk į partiją. Paskyros nereikia.',
     yourName: 'Tavo vardas',
     play: 'Žaisti',
+    orSignUpBelow:
+      'Arba žemiau susikurk paskyrą: {pseudo} pateks į tavo sąrašą, o reitingas išliks nuo partijos iki partijos.',
     gameFailed: 'Nepavyko pradėti partijos.',
     serverUnreachable: 'Serveris nepasiekiamas.',
+    accountsUnreachable: 'Paskyrų tarnyba nepasiekiama. Gali žaisti toliau be paskyros.',
     welcome: 'Sveiki, {pseudo}.',
     welcomeBack: 'Malonu vėl tave matyti, {pseudo}.',
     language: 'Kalba',
+    languageHint:
+      'Tavo paskyros kalba: ją rasi kiekviename įrenginyje, kuriame prisijungsi. Ją visada gali pakeisti nustatymuose.',
     welcomeHint: 'Paskyra sukurta. Keli nustatymai ir žaidi.',
     skipAll: 'Praleisti, padarysiu vėliau',
     nothingFinal: 'Viskas yra nustatymuose ir profilyje. Nieko galutinio.',
@@ -1693,6 +1784,7 @@ export const lt: Traduction = {
     eloField: 'Mano Elo',
     orPlaceYourself: 'Arba įvertink apytiksliai',
     orYourRating: 'Arba tavo Elo:',
+    yourEloAria: 'Tavo Elo reitingas',
     dontKnow: 'Nežinau: išmatuoti',
     dontKnowHint: 'Dvylika pozicijų, šešios minutės. Reitingas nesikeičia.',
     firstOpponentBefore: 'Pirmas varžovas:',
@@ -1712,8 +1804,11 @@ export const lt: Traduction = {
     notificationsOn: 'Šiame įrenginyje įjungta.',
     notificationsEnable: 'Įjungti pranešimus',
     notificationsRefused: 'Naršyklė juos šioje svetainėje atmetė. Leisti gali šalia adreso.',
+    installManualTitle: 'Padėk ją pradžios ekrane',
     installManualHint:
       'Naršyklėje paliesk bendrinimą, tada „Pridėti prie pradžios ekrano“. „iPhone“ ir „iPad“ tai įjungia ir pranešimus.',
+    installNoStore:
+      'Iš parduotuvės nieko siųstis nereikia: tai ta pati svetainė šalia kitų programėlių.',
     installTitle: 'Įdiegti programėlę',
     installHint:
       'Piktograma pradžios ekrane, visas ekranas. Nieko nereikia siųstis iš parduotuvės.',
@@ -1723,21 +1818,45 @@ export const lt: Traduction = {
       usernameTaken: 'Šis naudotojo vardas užimtas.',
       invalidCredentials: 'Neteisingas naudotojo vardas arba slaptažodis.',
       weakPassword: 'Slaptažodis per trumpas (bent 8 ženklai).',
+      usernameTooShort: 'Vardas per trumpas: bent trys ženklai.',
+      usernameTooLong: 'Vardas per ilgas: daugiausia dvidešimt ženklų.',
+      usernameCharacters:
+        'Vardas neturi tarpų ir diakritinių ženklų: tai ir tavo profilio adresas. Tik raidės, skaitmenys, brūkšnelis ir pabraukimas.',
+      linkExpired: 'Nuoroda nebegalioja arba niekam neatitinka. Paprašyk naujos.',
       emailTaken: 'Šis adresas jau naudojamas.',
       generic: 'Kažkas nepavyko. Bandyk dar kartą.',
     },
     google: {
       button: 'Tęsti su „Google“',
       or: 'arba',
+      expired: 'Laikas baigėsi: pradėk iš naujo nuo „Tęsti su „Google““.',
+      alreadyUsed: 'Ši „Google“ paskyra jau susieta su kita svetainės paskyra.',
       failCancelled: 'Prisijungimas su „Google“ atšauktas.',
       failRefused: '„Google“ negalėjo patvirtinti tapatybės. Bandyk dar kartą.',
+      failUnavailable: 'Šiame serveryje prisijungti su „Google“ negalima.',
+      failKnownEmail:
+        'Svetainės paskyra jau naudoja šios „Google“ paskyros adresą ir negali būti su ja susieta. Prisijunk savo vardu.',
       chooseTitle: 'Liko tik naudotojo vardas',
       chooseHello: 'Labas, {nom}!',
       chooseBlurb:
         'Tavo „Google“ paskyra patvirtinta. Pasirink vardą, rodomą partijose ir lyderių lentelėje.',
       chooseSubmit: 'Sukurti mano paskyrą',
+      chooseExpired: 'Ši registracija nebegalioja.',
+      chooseRestart: 'Pradėti iš naujo su „Google“',
+      mergeTitle: 'Jau turi paskyrą?',
+      mergeBlurb:
+        'Paskyra „{pseudo}“ jau naudoja tavo „Google“ paskyros adresą. Jei ji tavo, įrašyk jos slaptažodį: tada galėsi prie jos jungtis su „Google“.',
+      mergeSubmit: 'Susieti su mano paskyra',
+      mergeOtherQuestion: 'Ne tavo paskyra?',
+      mergeOtherLink: 'Sukurti naują',
+      mergeWrongPassword: 'Tai ne šios paskyros slaptažodis.',
+      mergeDone: '„Google“ susieta su tavo paskyra {pseudo}: dabar gali taip prisijungti.',
       link: 'Susieti mano „Google“ paskyrą',
       linked: 'Prisijungimas su „Google“ įjungtas',
+      linkedNow: 'Tavo „Google“ paskyra susieta: dabar gali taip prisijungti.',
+      linkedElsewhere: 'Ši „Google“ paskyra jau susieta su kita svetainės paskyra.',
+      noPasswordDelete:
+        'Tavo paskyra sukurta su „Google“ ir neturi slaptažodžio: patvirtinti pakanka vardo.',
     },
   },
 
@@ -2114,6 +2233,7 @@ export const lt: Traduction = {
 
   meta: {
     androidApp: '„Android“ programėlė',
+    deleteAccount: 'Ištrinti savo paskyrą',
     installDesktop: 'Įdiegti kompiuteryje',
     about: 'Apie',
     admin: 'Administravimas',

@@ -596,13 +596,71 @@ export const ro: Traduction = {
 
   appli: {
     title: 'Aplicația Android',
+    intro:
+      'Le Coup Parfait pe telefonul tău: o pictogramă pe ecranul principal, ecran complet și niciun browser de deschis.',
     download: 'Descarcă aplicația',
+    fileLine: 'Versiunea {version} · fișier APK pentru Android',
+    installTitle: 'Instalare',
+    step1:
+      'Pe telefonul Android, atinge „Descarcă aplicația”. Dacă browserul avertizează că acest tip de fișier poate fi dăunător, confirmă descărcarea.',
+    step2:
+      'Deschide fișierul le-coup-parfait.apk din notificarea de descărcare sau din aplicația Fișiere, la Descărcări.',
+    step3:
+      'Prima dată, Android blochează aplicațiile care nu vin din Magazin Play: atinge „Setări”, permite această sursă, apoi revino.',
+    step4: 'Atinge „Instalează”. Calul apare pe ecranul principal.',
+    fromComputer: 'La calculator? Deschide pagina pe telefon.',
+    iphone:
+      'Pe iPhone sau iPad nu e niciun fișier de instalat: adaugă site-ul din Safari, cu butonul de partajare, apoi „Adaugă la ecranul principal”.',
+    updatesTitle: 'Actualizări',
+    updatesContent:
+      'Conținutul se actualizează singur: aplicația arată site-ul în direct și fiecare noutate apare imediat.',
+    updatesShell:
+      'Aplicația în sine se schimbă mai rar. Când apare o versiune nouă, ți-o propune și se instalează peste cea veche: contul, partidele și preferințele rămân.',
+    notificationsTitle: 'Notificări',
+    notificationsInApp:
+      'Aplicația te anunță ca oricare alta: o invitație la joc, o cerere de prietenie, o mutare prin corespondență, provocarea zilei. Activează-le în Preferințe, fila Notificări.',
+    yourApp: 'Aplicația ta',
+    installedVersion: 'Versiunea {version}',
     upToDate: 'La zi',
+    newVersion: 'Versiunea {version} e gata.',
     update: 'Actualizează',
+    auto: 'Actualizare automată',
+    updatesByPlay: 'Actualizările vin prin Magazin Play, ca la celelalte aplicații.',
+    autoHint:
+      'Când apare o versiune nouă, aplicația o descarcă singură și deschide instalarea. Android îți cere mereu confirmarea.',
+    stepAuthorize:
+      'Permite ca „Le Coup Parfait” să instaleze aplicații, apoi revino aici: actualizarea va continua singură.',
+    stepDownload: 'Se descarcă actualizarea…',
+    stepDownloadPercent: 'Se descarcă actualizarea… {pourcentage}%',
+    stepInstaller: 'Confirmă actualizarea în fereastra Android.',
+    stepError: 'Actualizarea nu s-a putut descărca. Verifică conexiunea, apoi încearcă din nou.',
+    signInTitle: 'Primește notificări pe acest telefon',
+    signInBlurb:
+      'Conectează-te în aplicație: vei putea primi invitații, mutări prin corespondență și amintirea provocării zilei.',
+    bannerTitle: 'Versiune nouă a aplicației',
+    bannerBlurb: 'Versiunea {version} se instalează peste aceasta: contul și partidele rămân.',
+  },
+
+  suppressionCompte: {
+    title: 'Șterge-ți contul',
+    intro: 'E definitiv: nu există cale de întoarcere.',
+    erased:
+      'Ce se șterge: adresa de e-mail, parola, progresul, analizele și studiile, prietenii, provocările, notificările, ratingul și istoricul lui.',
+    kept: 'Ce rămâne: partidele tale, sub un nume anonim (joueur-…), pentru că aparțin și adversarilor. Nimic din ele nu mai arată spre contul tău.',
+    password: 'Parola ta',
+    confirmName: 'Scrie numele tău de utilizator, {pseudo}, ca să confirmi',
+    button: 'Șterge-mi contul definitiv',
+    done: 'Contul tău a fost șters. La revedere!',
+    signedOut: 'Conectează-te întâi: ștergerea se confirmă cu parola.',
+    admin:
+      'Un cont de administrator nu se șterge de aici: numele lui dă drepturi, iar cine l-ar lua apoi le-ar primi.',
+    forgot: 'Ai uitat parola? Recupereaz-o întâi, apoi revino aici.',
+    link: 'Șterge-mi contul',
   },
 
   confidentialite: {
     notificationsTitle: 'Notificări',
+    deleteTitle: 'Șterge-ți contul',
   },
 
   install: {
@@ -1022,8 +1080,33 @@ export const ro: Traduction = {
 
   elo: {
     title: 'Calculator Elo',
+    intro:
+      'Ratingul tău, coeficientul, partidele: ce îți aduce sau te costă turneul, partidă cu partidă, și performanța ta. Formula e cea a FIDE.',
+    yourRating: 'Ratingul tău',
+    ratingRange: 'Între 1000 și 3500.',
+    coefficient: 'Coeficient K',
+    k40: 'sub 30 de partide cu rating, sau sub 18 ani și sub 2300',
+    k20: 'cazul general, sub 2400',
+    k10: 'odată atins 2400, chiar și după o scădere',
+    win: 'Victorie',
     drawResult: 'Remiză',
+    loss: 'Înfrângere',
+    gamesHint: 'ratingul adversarului, apoi rezultatul',
     yourGames: 'Partidele tale',
+    opponentRating: 'Ratingul adversarului {n}',
+    gameResult: 'Rezultatul partidei {n}',
+    removeGame: 'Scoate partida {n}',
+    addGame: 'Adaugă o partidă',
+    summary: 'Bilanț',
+    change: 'Variație',
+    newRating: 'rating nou',
+    score: 'Scor',
+    expected: 'așteptat',
+    performance: 'Performanță',
+    opponentsAt: 'adversari de',
+    onAverage: 'în medie',
+    formulaNote:
+      'Scor așteptat după formula logistică, cu diferența limitată la 400 de puncte, ca la FIDE; performanța citită în tabelul ei de conversie, limitată la ±800. Federația franceză aplică aceeași formulă ratingului național.',
   },
 
   listen: {
@@ -1779,18 +1862,26 @@ export const ro: Traduction = {
     passwordHintLong: 'Minimum 8 caractere. Lungimea contează mai mult decât simbolurile.',
     forgotPassword: 'Ai uitat parola?',
     emailHint: 'Opțional. Doar pentru recuperarea parolei. Nu e dat nimănui.',
+    emailHintNoMail:
+      'Opțional, și deocamdată fără folos: serverul nu trimite încă e-mailuri, deci o parolă pierdută nu se recuperează. Alege una pe care o ții minte.',
     trySuggestion: 'Încearcă „{pseudo}”',
     continueWithout: 'sau continuă fără cont →',
     whatAccountAdds:
       'Jocul, lecțiile, problemele și analiza merg fără cont. Contul adaugă cariera, analizele salvate, provocarea zilei, seria, Elo și istoricul.',
     invitesYou: '{pseudo} te invită la joc',
+    pickNameAndPlay: 'Alege un nume și intră în partidă. Fără cont.',
     yourName: 'Numele tău',
     play: 'Joacă',
+    orSignUpBelow:
+      'Sau creează un cont mai jos: {pseudo} intră în lista ta, iar ratingul rămâne de la o partidă la alta.',
     gameFailed: 'Partida nu a putut fi pornită.',
     serverUnreachable: 'Serverul nu poate fi contactat.',
+    accountsUnreachable: 'Serviciul de conturi nu răspunde. Poți juca în continuare fără cont.',
     welcome: 'Bun venit, {pseudo}.',
     welcomeBack: 'Ne bucurăm să te revedem, {pseudo}.',
     language: 'Limbă',
+    languageHint:
+      'Limba contului tău: o regăsești pe orice dispozitiv pe care te conectezi. O poți schimba oricând din preferințe.',
     welcomeHint: 'Contul tău e gata. Câteva setări și joci.',
     skipAll: 'Sari peste, fac asta mai târziu',
     nothingFinal: 'Totul e în setări și în profil. Nimic nu e definitiv.',
@@ -1817,6 +1908,7 @@ export const ro: Traduction = {
     eloField: 'Elo-ul meu',
     orPlaceYourself: 'Sau estimează-te',
     orYourRating: 'Sau Elo-ul tău:',
+    yourEloAria: 'Ratingul tău Elo',
     dontKnow: 'Nu știu: măsoară',
     dontKnowHint: 'Douăsprezece poziții, șase minute. Punctajul tău nu se schimbă.',
     firstOpponentBefore: 'Primul adversar propus:',
@@ -1836,8 +1928,11 @@ export const ro: Traduction = {
     notificationsOn: 'Activat pe acest dispozitiv.',
     notificationsEnable: 'Activează notificările',
     notificationsRefused: 'Browserul le-a refuzat pentru acest site. Le poți permite lângă adresă.',
+    installManualTitle: 'Pune-o pe ecranul principal',
     installManualHint:
       'Atinge butonul de distribuire al browserului, apoi „Adaugă pe ecranul principal”. Pe iPhone și iPad activează și notificările.',
+    installNoStore:
+      'Nimic de descărcat dintr-un magazin: e același site, lângă celelalte aplicații.',
     installTitle: 'Instalează aplicația',
     installHint:
       'O pictogramă pe ecranul principal, pe tot ecranul. Nimic de descărcat din magazin.',
@@ -1848,20 +1943,44 @@ export const ro: Traduction = {
       invalidCredentials: 'Nume de utilizator sau parolă incorecte.',
       weakPassword: 'Parolă prea scurtă (minimum 8 caractere).',
       invalidUsername: 'Nume invalid: de la 3 la 20 de caractere alfanumerice.',
+      usernameTooShort: 'Nume prea scurt: minimum trei caractere.',
+      usernameTooLong: 'Nume prea lung: maximum douăzeci de caractere.',
+      usernameCharacters:
+        'Un nume de utilizator nu are spații sau diacritice: e și adresa profilului tău. Doar litere, cifre, cratimă și liniuță de subliniere.',
+      linkExpired: 'Linkul a expirat sau nu corespunde la nimic. Cere altul.',
       emailTaken: 'Această adresă este deja folosită.',
       generic: 'Ceva n-a mers. Mai încearcă.',
     },
     google: {
       button: 'Continuă cu Google',
       or: 'sau',
+      expired: 'Timpul a expirat: ia-o de la capăt cu „Continuă cu Google”.',
+      alreadyUsed: 'Acest cont Google e deja legat de alt cont de pe acest site.',
       failCancelled: 'Conectarea cu Google a fost anulată.',
       failRefused: 'Google nu ți-a putut confirma identitatea. Încearcă din nou.',
+      failUnavailable: 'Conectarea cu Google nu e oferită pe acest server.',
+      failKnownEmail:
+        'Un cont de pe acest site folosește deja adresa acestui cont Google și nu poate fi legat de el. Conectează-te cu numele de utilizator.',
       chooseTitle: 'Mai lipsește doar un nume',
       chooseHello: 'Salut, {nom}!',
       chooseBlurb: 'Contul tău Google e verificat. Alege numele afișat în partide și în clasament.',
       chooseSubmit: 'Creează-mi contul',
+      chooseExpired: 'Această înscriere a expirat.',
+      chooseRestart: 'Ia-o de la capăt cu Google',
+      mergeTitle: 'Ai deja un cont?',
+      mergeBlurb:
+        'Contul „{pseudo}” folosește deja adresa contului tău Google. Dacă e al tău, scrie-i parola: apoi te vei putea conecta la el cu Google.',
+      mergeSubmit: 'Leagă de contul meu',
+      mergeOtherQuestion: 'Nu e contul tău?',
+      mergeOtherLink: 'Creează altul',
+      mergeWrongPassword: 'Nu asta e parola acestui cont.',
+      mergeDone: 'Google e legat de contul tău {pseudo}: acum te poți conecta cu el.',
       link: 'Asociază contul meu Google',
       linked: 'Conectare cu Google activată',
+      linkedNow: 'Contul tău Google e legat: acum te poți conecta cu el.',
+      linkedElsewhere: 'Acest cont Google e deja legat de alt cont de pe acest site.',
+      noPasswordDelete:
+        'Contul tău a fost creat cu Google și nu are parolă: numele de utilizator ajunge ca să confirmi.',
     },
   },
 
@@ -2241,6 +2360,7 @@ export const ro: Traduction = {
 
   meta: {
     androidApp: 'Aplicația Android',
+    deleteAccount: 'Șterge-ți contul',
     installDesktop: 'Instalează pe calculator',
     about: 'Despre',
     admin: 'Administrare',

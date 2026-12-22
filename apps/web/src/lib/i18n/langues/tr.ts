@@ -577,13 +577,70 @@ export const tr: Traduction = {
 
   appli: {
     title: 'Android uygulaması',
+    intro: 'Le Coup Parfait telefonunda: ana ekranda bir simge, tam ekran, tarayıcı açmak yok.',
     download: 'Uygulamayı indir',
+    fileLine: 'Sürüm {version} · Android için APK dosyası',
+    installTitle: 'Kurulum',
+    step1:
+      'Android telefonunda “Uygulamayı indir”e dokun. Tarayıcı bu tür dosyaların zararlı olabileceğini söylerse indirmeyi onayla.',
+    step2:
+      'le-coup-parfait.apk dosyasını indirme bildiriminden ya da Dosyalar uygulamasında İndirilenler’den aç.',
+    step3:
+      'İlk seferde Android, Play Store’dan gelmeyen uygulamaları engeller: “Ayarlar”a dokun, “Bu kaynaktan izin ver”i aç, sonra geri dön.',
+    step4: '“Yükle”ye dokun. At, ana ekranında belirir.',
+    fromComputer: 'Bilgisayarda mısın? Bu sayfayı telefonunda aç.',
+    iphone:
+      'iPhone ya da iPad’de yüklenecek dosya yok: siteyi Safari’de paylaş düğmesi, sonra “Ana Ekrana Ekle” ile ekle.',
+    updatesTitle: 'Güncellemeler',
+    updatesContent:
+      'İçerik kendiliğinden güncellenir: uygulama canlı siteyi gösterir, her yenilik aynı anda gelir.',
+    updatesShell:
+      'Uygulamanın kendisi daha seyrek değişir. Yeni sürüm çıkınca sana önerir ve eskisinin üstüne kurulur: hesabın, oyunların ve tercihlerin kalır.',
+    notificationsTitle: 'Bildirimler',
+    notificationsInApp:
+      'Uygulama seni telefondaki diğerleri gibi uyarır: oyun daveti, arkadaşlık isteği, yazışmalı hamle, günün bulmacası. Tercihler’de Bildirimler sekmesinden aç.',
+    yourApp: 'Uygulaman',
+    installedVersion: 'Sürüm {version}',
     upToDate: 'Güncel',
+    newVersion: '{version} sürümü hazır.',
     update: 'Güncelle',
+    auto: 'Otomatik güncelleme',
+    updatesByPlay: 'Güncellemeler öbür uygulamaların gibi Play Store’dan gelir.',
+    autoHint:
+      'Yeni sürüm çıkınca uygulama onu kendisi indirir ve kurulumu açar. Android her zaman onayını ister.',
+    stepAuthorize:
+      '“Le Coup Parfait”nin uygulama yüklemesine izin ver, sonra buraya dön: güncelleme kendiliğinden sürer.',
+    stepDownload: 'Güncelleme indiriliyor…',
+    stepDownloadPercent: 'Güncelleme indiriliyor… %{pourcentage}',
+    stepInstaller: 'Güncellemeyi Android penceresinde onayla.',
+    stepError: 'Güncelleme indirilemedi. Bağlantını kontrol et, sonra yeniden dene.',
+    signInTitle: 'Bu telefonda haberdar ol',
+    signInBlurb:
+      'Uygulamada giriş yap: davetleri, yazışmalı hamleleri ve günün bulmacası hatırlatmasını alabilirsin.',
+    bannerTitle: 'Uygulamanın yeni sürümü',
+    bannerBlurb: '{version} sürümü bunun üstüne kurulur: hesabın ve oyunların kalır.',
+  },
+
+  suppressionCompte: {
+    title: 'Hesabını sil',
+    intro: 'Bu kalıcıdır: geri dönüşü yok.',
+    erased:
+      'Silinenler: e-posta adresin, parolan, ilerlemen, analizlerin ve etütlerin, arkadaşların, meydan okumaların, bildirimlerin, puanın ve geçmişi.',
+    kept: 'Kalanlar: oyunların, anonim bir adla (joueur-…), çünkü rakiplerine de aittir. İçlerinde artık hesabını gösteren bir şey yoktur.',
+    password: 'Parolan',
+    confirmName: 'Onaylamak için kullanıcı adını yaz: {pseudo}',
+    button: 'Hesabımı kalıcı olarak sil',
+    done: 'Hesabın silindi. Hoşça kal!',
+    signedOut: 'Önce giriş yap: silme, parolanla onaylanır.',
+    admin:
+      'Yönetici hesabı buradan silinemez: adı yetki verir ve onu sonra alan kişi bu yetkileri de almış olur.',
+    forgot: 'Parolanı mı unuttun? Önce kurtar, sonra buraya dön.',
+    link: 'Hesabımı sil',
   },
 
   confidentialite: {
     notificationsTitle: 'Bildirimler',
+    deleteTitle: 'Hesabını sil',
   },
 
   install: {
@@ -998,8 +1055,33 @@ export const tr: Traduction = {
 
   elo: {
     title: 'Elo hesaplayıcı',
+    intro:
+      'Puanın, K katsayın, oyunların: turnuvanın sana oyun oyun ne kazandırdığı ya da kaybettirdiği ve performansın. Hesap FIDE’ninkidir.',
+    yourRating: 'Puanın',
+    ratingRange: '1000 ile 3500 arası.',
+    coefficient: 'K katsayısı',
+    k40: '30’dan az puanlı oyun ya da 18 yaş altı ve 2300’ün altı',
+    k20: 'genel durum, 2400’ün altı',
+    k10: '2400’e bir kez ulaşınca, sonra düşse bile',
+    win: 'Galibiyet',
     drawResult: 'Beraberlik',
+    loss: 'Yenilgi',
+    gamesHint: 'rakibin puanı, sonra sonuç',
     yourGames: 'Oyunların',
+    opponentRating: '{n}. rakibin puanı',
+    gameResult: '{n}. oyunun sonucu',
+    removeGame: '{n}. oyunu çıkar',
+    addGame: 'Oyun ekle',
+    summary: 'Özet',
+    change: 'Değişim',
+    newRating: 'yeni puan',
+    score: 'Skor',
+    expected: 'beklenen',
+    performance: 'Performans',
+    opponentsAt: 'rakipler:',
+    onAverage: 'ortalama',
+    formulaNote:
+      'Beklenen skor lojistik formülle hesaplanır, fark FIDE’deki gibi 400 puanla sınırlıdır; performans onun dönüşüm tablosundan okunur, en çok ±800. Fransa federasyonu ulusal puanında aynı formülü kullanır.',
   },
 
   listen: {
@@ -1746,18 +1828,26 @@ export const tr: Traduction = {
     passwordHintLong: 'En az 8 karakter. Uzunluk, sembollerden daha önemlidir.',
     forgotPassword: 'Parolanı mı unuttun?',
     emailHint: 'İsteğe bağlı. Yalnızca şifreni kurtarmak için. Kimseyle paylaşılmaz.',
+    emailHintNoMail:
+      'İsteğe bağlı ve şimdilik işe yaramaz: bu sunucu henüz e-posta göndermiyor, kaybolan parola kurtarılamaz. Aklında kalacak birini seç.',
     trySuggestion: '“{pseudo}” adını dene',
     continueWithout: 'veya hesapsız devam et →',
     whatAccountAdds:
       'Oynamak, öğrenmek, bulmaca çözmek ve analiz hesapsız çalışır. Hesap; kariyeri, kayıtlı analizleri, günün görevini, serini, puanını ve geçmişini ekler.',
     invitesYou: '{pseudo} seni oynamaya davet ediyor',
+    pickNameAndPlay: 'Bir ad seç ve oyuna gir. Hesap gerekmez.',
     yourName: 'Adın',
     play: 'Oyna',
+    orSignUpBelow:
+      'Ya da aşağıda hesap oluştur: {pseudo} listene katılır, puanın oyundan oyuna kalır.',
     gameFailed: 'Oyun başlatılamadı.',
     serverUnreachable: 'Sunucuya ulaşılamıyor.',
+    accountsUnreachable: 'Hesap hizmetine ulaşılamıyor. Hesapsız oynamayı sürdürebilirsin.',
     welcome: 'Hoş geldin, {pseudo}.',
     welcomeBack: 'Seni yeniden görmek güzel, {pseudo}.',
     language: 'Dil',
+    languageHint:
+      'Hesabının dili: giriş yaptığın her cihazda onu bulursun. Tercihlerden istediğin zaman değiştirebilirsin.',
     welcomeHint: 'Hesabın hazır. Birkaç ayar, sonra oyun.',
     skipAll: 'Atla, sonra yaparım',
     nothingFinal: 'Hepsi ayarlarında ve profilinde. Hiçbiri kesin değil.',
@@ -1783,6 +1873,7 @@ export const tr: Traduction = {
     eloField: "Elo'm",
     orPlaceYourself: 'Ya da kabaca seç',
     orYourRating: "Ya da Elo'n:",
+    yourEloAria: 'Elo puanın',
     dontKnow: 'Bilmiyorum, ölç',
     dontKnowHint: 'On iki konum, altı dakika. Puanın değişmez.',
     firstOpponentBefore: 'Önerilen ilk rakip:',
@@ -1802,8 +1893,10 @@ export const tr: Traduction = {
     notificationsOn: 'Bu cihazda açık.',
     notificationsEnable: 'Bildirimleri aç',
     notificationsRefused: 'Tarayıcın bu site için reddetti. Adresin yanından izin verebilirsin.',
+    installManualTitle: 'Ana ekranına koy',
     installManualHint:
       "Tarayıcının paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun. iPhone ve iPad'de bildirimleri de açar.",
+    installNoStore: 'Mağazadan indirilecek bir şey yok: aynı site, öbür uygulamalarının yanında.',
     installTitle: 'Uygulamayı yükle',
     installHint: 'Ana ekranında bir simge, tam ekran. Mağazadan indirecek bir şey yok.',
     install: 'Yükle',
@@ -1813,20 +1906,44 @@ export const tr: Traduction = {
       invalidCredentials: 'Kullanıcı adı ya da parola hatalı.',
       weakPassword: 'Parola çok kısa (en az 8 karakter).',
       invalidUsername: 'Geçersiz ad: 3 ila 20 alfanümerik karakter.',
+      usernameTooShort: 'Ad çok kısa: en az üç karakter.',
+      usernameTooLong: 'Ad çok uzun: en çok yirmi karakter.',
+      usernameCharacters:
+        'Kullanıcı adında boşluk ve özel harf olmaz: aynı zamanda profilinin adresidir. Yalnızca harf, rakam, tire ve alt çizgi.',
+      linkExpired: 'Bu bağlantının süresi doldu ya da hiçbir şeye ait değil. Yenisini iste.',
       emailTaken: 'Bu adres zaten kullanılıyor.',
       generic: 'Bir şeyler ters gitti. Tekrar dene.',
     },
     google: {
       button: 'Google ile devam et',
       or: 'veya',
+      expired: 'Süre doldu: “Google ile devam et” ile baştan başla.',
+      alreadyUsed: 'Bu Google hesabı bu sitede başka bir hesaba bağlı.',
       failCancelled: 'Google ile giriş iptal edildi.',
       failRefused: 'Google kimliğini doğrulayamadı. Tekrar dene.',
+      failUnavailable: 'Bu sunucuda Google ile giriş yok.',
+      failKnownEmail:
+        'Bu sitedeki bir hesap bu Google hesabının adresini zaten kullanıyor ve ona bağlanamaz. Kullanıcı adınla gir.',
       chooseTitle: 'Geriye bir kullanıcı adı kaldı',
       chooseHello: 'Merhaba {nom}!',
       chooseBlurb: 'Google hesabın doğrulandı. Oyunlarda ve sıralamada görünecek adı seç.',
       chooseSubmit: 'Hesabımı oluştur',
+      chooseExpired: 'Bu kaydın süresi doldu.',
+      chooseRestart: 'Google ile baştan başla',
+      mergeTitle: 'Zaten hesabın var mı?',
+      mergeBlurb:
+        '“{pseudo}” hesabı Google hesabının adresini zaten kullanıyor. Seninse parolasını yaz: sonra ona Google ile girebilirsin.',
+      mergeSubmit: 'Hesabıma bağla',
+      mergeOtherQuestion: 'Senin hesabın değil mi?',
+      mergeOtherLink: 'Yeni bir tane oluştur',
+      mergeWrongPassword: 'Bu hesabın parolası bu değil.',
+      mergeDone: 'Google, {pseudo} hesabına bağlandı: artık onunla girebilirsin.',
       link: 'Google hesabımı bağla',
       linked: 'Google ile giriş açık',
+      linkedNow: 'Google hesabın bağlandı: artık onunla girebilirsin.',
+      linkedElsewhere: 'Bu Google hesabı bu sitede başka bir hesaba bağlı.',
+      noPasswordDelete:
+        'Hesabın Google ile oluşturuldu ve parolası yok: onay için kullanıcı adın yeter.',
     },
   },
 
@@ -2204,6 +2321,7 @@ export const tr: Traduction = {
 
   meta: {
     androidApp: 'Android uygulaması',
+    deleteAccount: 'Hesabını sil',
     installDesktop: 'Bilgisayara yükle',
     about: 'Hakkında',
     admin: 'Yönetim',
