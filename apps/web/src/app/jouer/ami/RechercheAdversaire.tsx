@@ -20,6 +20,7 @@ import clsx from 'clsx'
 import { SPEED_LABELS, TIME_CONTROLS } from '@coupparfait/core'
 import { Button, Card, SectionTitle } from '@/components/ui/index.tsx'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useAppariement } from '@/lib/game/useAppariement.ts'
 
@@ -38,7 +39,7 @@ function libelleCadence(id: string, t: ReturnType<typeof useT>): string {
   if (!cadence) return id
   const minutes = Math.round(cadence.initial / 60)
   return cadence.increment > 0
-    ? t('computer.tcIncrement', { m: minutes, s: cadence.increment })
+    ? deGaucheADroite(t('computer.tcIncrement', { m: minutes, s: cadence.increment }))
     : t('computer.tcMinutes', { m: minutes })
 }
 
