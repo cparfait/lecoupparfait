@@ -36,7 +36,7 @@ export interface PartieJouee {
 }
 
 /** De quoi lire la provenance d'un coup d'œil, sans phrase. */
-const ORIGINE: Record<string, { Icone: typeof Bot; nom: string }> = {
+const ORIGINE: Record<string, { Icone: typeof Bot; nom: TranslationKey }> = {
   computer: { Icone: Bot, nom: 'myGames.vsComputer' as const },
   local: { Icone: Users, nom: 'myGames.local' as const },
 }
@@ -129,7 +129,7 @@ export function MesParties({
                   style={{ background: TEINTE[partie.issue] }}
                   aria-hidden
                 />
-                <Icone size={15} className="shrink-0 text-faint" aria-label={origine.nom} />
+                <Icone size={15} className="shrink-0 text-faint" aria-label={t(origine.nom)} />
 
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[14px] font-medium">
@@ -145,9 +145,9 @@ export function MesParties({
                   </span>
                   <span className="block truncate text-[12px] text-faint">
                     {[
-                      ISSUE[partie.issue],
+                      t(ISSUE[partie.issue]),
                       partie.opening,
-                      `${partie.coups} demi-coups`,
+                      t('analysis.halfMoves', { n: partie.coups }),
                       dateCourte(partie.jouee),
                     ]
                       .filter(Boolean)
