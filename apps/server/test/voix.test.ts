@@ -1,12 +1,12 @@
 /**
- * Le choix de la voix.
+ * Le choix de la voix, et la liste des voix installées.
  *
  * Piper n'est pas lancé : ce qui se trompe sans bruit, c'est quelle voix lit
  * quel texte. Un accent allemand sur une phrase turque ne lève aucune erreur.
  */
 
 import { strict as assert } from 'node:assert'
-import { mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
@@ -51,4 +51,21 @@ test('le nom d’une voix se lit dans sa langue', async () => {
   const noms = (await listPiperVoices()).map((voix) => voix.label)
   assert.ok(noms.includes('Siwis (français, medium)'), noms.join())
   assert.ok(noms.includes('Davefx (español, medium)'), noms.join())
+})
+
+test('l’image et le script installent les mêmes voix, à la même révision', () => {
+  const lire = (chemin: string) => readFileSync(new URL(chemin, import.meta.url), 'utf8')
+  const voix = (texte: string) =>
+    [...texte.matchAll(/\b[a-z]{2}\/[a-z]{2}_[A-Z]{2}\/\w+\/medium\/[\w-]+-medium\b/g)].map(
+      ([chemin]) => chemin,
+    )
+  const image = lire('../Dockerfile')
+  const script = lire('../../../scripts/install-piper.mjs')
+
+  assert.ok(voix(image).length >= 11)
+  assert.deepEqual(voix(image), voix(script))
+
+  const revision = image.match(/PIPER_VOICES_REVISION=([0-9a-f]{40})/)?.[1]
+  assert.ok(revision, 'la révision doit être un commit, jamais une branche')
+  assert.ok(script.includes(revision))
 })

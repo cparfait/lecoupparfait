@@ -4500,7 +4500,19 @@ export const en: Dictionary = {
       note: 'Perfect play in every endgame of seven pieces or fewer. A certainty, not an evaluation.',
     },
     'voix-piper': {
-      note: 'The French and English voice models of the coach.',
+      note: 'The coach’s voices in Spanish, German, Italian, Portuguese, Dutch, Polish and Russian.',
+    },
+    'voix-siwis': {
+      note: 'The coach’s female voice in French.',
+    },
+    'voix-tom': {
+      note: 'The coach’s male voice in French.',
+    },
+    'voix-alba': {
+      note: 'The coach’s voice in English.',
+    },
+    'voix-rohan': {
+      note: 'The coach’s voice in Hindi. COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A Murthy & S Umesh.',
     },
     'pieces-staunton-cburnett': {
       note: 'The most widely used vector piece set in the free software world.',
