@@ -571,6 +571,8 @@ function ImportScreen({
             </label>
             <textarea
               id="pgn"
+              // Une partie s'écrit de gauche à droite, même en arabe.
+              dir="ltr"
               value={input}
               onChange={(event) => setInput(event.target.value)}
               rows={8}

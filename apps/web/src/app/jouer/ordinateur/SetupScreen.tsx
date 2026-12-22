@@ -33,6 +33,7 @@ import {
 import { getEngine } from '@/lib/engine/client.ts'
 import { depuis, oublierPartieEnCours, type PartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useFetchJson } from '@/lib/useFetchJson.ts'
@@ -93,7 +94,7 @@ function libelleCadence(id: string, t: ReturnType<typeof useT>): string {
   if (cadence.initial <= 0) return t('computer.tcUnlimited')
   const minutes = Math.round(cadence.initial / 60)
   return cadence.increment > 0
-    ? t('computer.tcIncrement', { m: minutes, s: cadence.increment })
+    ? deGaucheADroite(t('computer.tcIncrement', { m: minutes, s: cadence.increment }))
     : t('computer.tcMinutes', { m: minutes })
 }
 
