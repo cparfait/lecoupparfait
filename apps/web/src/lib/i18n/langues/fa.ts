@@ -250,9 +250,47 @@ export const fa: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'کارهای زیادی هم‌زمان انجام شد. کمی صبر کن.',
+      linkUsed: 'این پیوند برای بازی پایان‌یافته‌ای است. بازی تازه بساز.',
+      notYourTurn: 'نوبت تو نیست.',
+      flagged: 'زمان تمام شد.',
+      illegal: 'حرکت غیرمجاز.',
+      unknown: 'سرور درخواست را رد کرد.',
+    },
+    connecting: 'در حال اتصال به بازی…',
+    serverDown: 'سرور بازی در دسترس نیست',
+    reconnecting:
+      'ارتباط قطع شد، در حال اتصال دوباره. جایت محفوظ است: تنها اگر حریف منتظر باشد می‌بازی، و نه پیش از گذشت نیمی از زمان.',
+    waitingPlayer: 'در انتظار…',
+    disconnected: 'قطع ارتباط',
+    reviewOver: 'حرکتی پیشین را می‌بینی. بازی تمام شده، عجله‌ای نیست.',
+    reviewLive: 'حرکتی پیشین را می‌بینی. اما ساعت همچنان کار می‌کند.',
+    backToLive: 'بازگشت به بازی',
     hintFailed: 'اکنون نمی‌توان راهنمایی را محاسبه کرد.',
+    hintAlreadyTold: 'حریف از پیش خبر دارد. راهنمایی دیگری بخواه.',
+    hintWillTell: 'بهترین حرکت را از موتور بپرس. به حریف خبر داده می‌شود.',
+    hintAria: 'درخواست راهنمایی',
     resignConfirm: 'تسلیم می‌شوی؟',
+    resignAria: 'تسلیم شدن',
+    drawOffered: 'حریف پیشنهاد تساوی داده است.',
+    drawOfferedHint: 'در پایین بپذیر یا رد کن.',
+    chat: 'گفت‌وگو',
+    chatEmpty: 'به حریفت سلام کن.',
+    report: 'گزارش',
+    reported: 'گزارش شد',
+    block: 'مسدود کردن {nom}',
+    reportedToast: 'پیام گزارش شد. سپاس: مدیر آن را می‌خواند.',
+    reportFailed: 'گزارش فرستاده نشد. دوباره تلاش کن.',
+    blockedToast: 'دیگر پیام‌های {nom} را نمی‌بینی.',
+    blockedLine: '{nom} مسدود است: پیام‌ها پنهان‌اند.',
+    unblock: 'رفع انسداد',
+    chatPlaceholder: 'پیام…',
     chatSend: 'ارسال',
+    waitingOpponent: 'در انتظار حریف…',
+    waitingOpponentHint: 'نشانی این صفحه را بفرست. بازی با رسیدن حریف آغاز می‌شود.',
+    copyLink: 'رونوشت پیوند',
+    coachPanel: 'مربی',
   },
 
   appariement: {
@@ -262,15 +300,32 @@ export const fa: Traduction = {
 
   friendGame: {
     title: 'بازی با کسی',
+    introLive: 'زمان را انتخاب کن، سپس پیوند بفرست یا یکی از مخاطبان را به چالش بکش.',
     timeControl: 'زمان بازی',
+    orOverDays: 'یا در چند روز',
+    sendLink: 'فرستادن پیوند بازی',
+    sendLinkDetail: 'بازی با هر کسی. حریف به حساب نیاز ندارد: کلیک می‌کند و بازی می‌کند.',
+    yourFriends: 'دوستان تو',
+    nobodyYet: 'هنوز هیچ‌کس',
+    online: 'آنلاین',
+    offline: 'آفلاین',
+    challenge: 'چالش',
     yourColour: 'رنگ تو',
     colourRandom: 'تصادفی',
     colourWhite: 'سفید',
     colourBlack: 'سیاه',
     ratedLabel: 'بازی رتبه‌ای',
+    ready: 'بازی آماده است',
+    readyHint: 'این پیوند را برای حریف بفرست. بازی با باز شدن آن آغاز می‌شود.',
+    enterGame: 'ورود به بازی',
     rated: 'رتبه‌ای',
+    casual: 'دوستانه',
+    shareText: 'بیا یک دست بازی کنیم!',
+    linkCopied: 'پیوند رونوشت شد',
+    linkCopiedHint: 'آن را برای حریفت بفرست.',
     copyFailed: 'رونوشت ممکن نشد',
     challengeSent: 'چالش برای {pseudo} فرستاده شد.',
+    started: 'بازی آغاز شد.',
   },
 
   next: {
@@ -513,13 +568,36 @@ export const fa: Traduction = {
 
   level: {
     title: 'آزمون سطح',
+    intro:
+      'دوازده وضعیت، دشوارتر یا آسان‌تر بسته به پاسخ‌هایت. در پایان، سطح تقریبی و آنچه تو را پیش می‌برد.',
+    howItWorks: 'چگونه کار می‌کند',
+    how1: 'یک وضعیت، یک حرکت، سپس بعدی. اگر بیابی بعدی دشوارتر است، وگرنه آسان‌تر. بدون راهنمایی و بدون تلاش دوباره.',
+    how3: 'این آزمون نه امتیاز معماها را تغییر می‌دهد نه الو را. شش دقیقه زمان می‌برد.',
+    start: 'آغاز آزمون',
     seeMyTier: 'دیدن پلهٔ من',
+    loadFailed: 'وضعیت بارگذاری نشد.',
+    positionOf: 'وضعیت {n} از {total}',
+    whiteToPlay: 'نوبت سفید: بهترین حرکت را بیاب.',
+    blackToPlay: 'نوبت سیاه: بهترین حرکت را بیاب.',
+    found: 'پیدا شد',
     missed: 'از دست رفت',
+    theMoveWas: 'حرکت درست:',
+    nextPosition: 'وضعیت بعدی',
+    seeMyLevel: 'دیدن سطح من',
+    whereWeAre: 'روند سنجش',
+    yourLevel: 'سطح تقریبی تو',
+    foundOf: '{reussies} / {total} درست',
+    range: 'بین {bas} و {haut}',
     yourTier: 'پلهٔ تو',
+    firstOpponentBefore: 'نخستین حریف پیشنهادی رایانه:',
+    whatProgresses: 'آنچه اکنون مرا پیش می‌برد',
+    playAtThisLevel: 'بازی در این سطح',
+    retake: 'تکرار آزمون',
   },
 
   tier: {
     title: 'پلهٔ تو',
+    retake: 'تکرار آزمون',
   },
 
   principles: {
@@ -573,6 +651,7 @@ export const fa: Traduction = {
   revoir: {
     nav: 'اشتباه‌های من برای مرور',
     navHint: 'اشتباه‌های خودت، دوباره در زمان مناسب',
+    next: 'وضعیت بعدی',
     analyse: 'تحلیل یک بازی',
   },
 
@@ -610,6 +689,10 @@ export const fa: Traduction = {
     resignConfirm: 'در این بازی تسلیم می‌شوی؟',
     versus: 'حریف: {nom}',
     gameOver: 'بازی پایان یافت: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'پیوند رونوشت شد',
   },
 
   streak: {
@@ -881,7 +964,12 @@ export const fa: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'چگونه کار می‌کند',
+  },
+
   lesson: {
+    coach: 'مربی',
     muteCoach: 'بی‌صدا کردن مربی',
     unmuteCoach: 'روشن کردن صدای مربی',
     previous: 'قبلی',
@@ -918,6 +1006,7 @@ export const fa: Traduction = {
   },
 
   studies: {
+    copiedShort: 'پیوند رونوشت شد',
     share: 'هم‌رسانی',
   },
 
@@ -931,6 +1020,7 @@ export const fa: Traduction = {
   watch: {
     join: 'پیوستن',
     intro: 'بازی‌های در جریان، بازی‌های در جست‌وجوی حریف و بازی دوستانت با رایانه.',
+    serverDown: 'سرور بازی در دسترس نیست',
     noFriendPlaying: 'اکنون هیچ‌یک از دوستانت بازی نمی‌کند',
     seeAllGames: 'دیدن همهٔ بازی‌ها',
     nobodyPlaying: 'اکنون کسی بازی نمی‌کند',
@@ -1000,6 +1090,7 @@ export const fa: Traduction = {
 
   api: {
     passwordTooShort: 'گذرواژه خیلی کوتاه است (دست‌کم 8 نویسه).',
+    illegalMove: 'حرکت غیرمجاز.',
   },
 
   niveaux: {
@@ -1131,6 +1222,7 @@ export const fa: Traduction = {
     paceClassical: 'کلاسیک',
     puzzles: 'معماها',
     filterOnline: 'آنلاین',
+    online: 'آنلاین',
     gamesCount: '{n} بازی',
     password: 'گذرواژه',
     onlineMeasure: 'آنلاین',

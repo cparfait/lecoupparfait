@@ -250,9 +250,47 @@ export const az: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Eyni anda həddən çox əməliyyat. Bir az gözlə.',
+      linkUsed: 'Bu link bitmiş partiyaya aiddir. Yenisini yarat.',
+      notYourTurn: 'Növbə səndə deyil.',
+      flagged: 'Vaxt bitdi.',
+      illegal: 'Qaydasız gediş.',
+      unknown: 'Server sorğunu rədd etdi.',
+    },
+    connecting: 'Partiyaya qoşulur…',
+    serverDown: 'Oyun serveri əlçatan deyil',
+    reconnecting:
+      'Bağlantı kəsildi, yenidən qoşulur. Yerin saxlanılıb: yalnız rəqib gözləyirsə uduzursan, o da vaxtın yarısından tez olmur.',
+    waitingPlayer: 'Gözlənilir…',
+    disconnected: 'bağlantı yoxdur',
+    reviewOver: 'Əvvəlki gedişə baxırsan. Partiya bitib, tələsmə.',
+    reviewLive: 'Əvvəlki gedişə baxırsan. Saat isə işləyir.',
+    backToLive: 'Partiyaya qayıt',
     hintFailed: 'Hazırda ipucu hesablana bilmir.',
+    hintAlreadyTold: 'Rəqib artıq bilir. Daha bir ipucu istə.',
+    hintWillTell: 'Mühərrikdən ən yaxşı gedişi soruş. Rəqibə xəbər veriləcək.',
+    hintAria: 'İpucu istə',
     resignConfirm: 'Partiyanı təslim edirsən?',
+    resignAria: 'Təslim ol',
+    drawOffered: 'Rəqib heç-heçə təklif edir.',
+    drawOfferedHint: 'Aşağıda qəbul və ya rədd et.',
+    chat: 'Söhbət',
+    chatEmpty: 'Rəqibini salamla.',
+    report: 'Şikayət et',
+    reported: 'Şikayət edildi',
+    block: 'Blokla: {nom}',
+    reportedToast: 'Mesajdan şikayət edildi. Təşəkkürlər: administrator oxuyacaq.',
+    reportFailed: 'Şikayət göndərilmədi. Yenidən cəhd et.',
+    blockedToast: 'Bu oyunçunun mesajlarını daha görməyəcəksən: {nom}.',
+    blockedLine: 'Bloklandı: {nom}. Mesajlar gizlədilib.',
+    unblock: 'Bloku aç',
+    chatPlaceholder: 'Mesaj…',
     chatSend: 'Göndər',
+    waitingOpponent: 'Rəqib gözlənilir…',
+    waitingOpponentHint: 'Bu səhifənin ünvanını paylaş. Rəqib gələn kimi partiya başlayır.',
+    copyLink: 'Linki kopyala',
+    coachPanel: 'Məşqçi',
   },
 
   appariement: {
@@ -262,15 +300,32 @@ export const az: Traduction = {
 
   friendGame: {
     title: 'Kiminləsə oyna',
+    introLive: 'Vaxtı seç, sonra link göndər və ya kontaktını çağır.',
     timeControl: 'Vaxt nəzarəti',
+    orOverDays: 'Və ya bir neçə gün ərzində',
+    sendLink: 'Partiya linki göndər',
+    sendLinkDetail: 'İstədiyin adamla partiya. Rəqibə hesab lazım deyil: klikləyir və oynayır.',
+    yourFriends: 'Dostların',
+    nobodyYet: 'hələ heç kim',
+    online: 'onlayn',
+    offline: 'oflayn',
+    challenge: 'Çağır',
     yourColour: 'Rəngin',
     colourRandom: 'Təsadüfi',
     colourWhite: 'Ağlar',
     colourBlack: 'Qaralar',
     ratedLabel: 'Reytinqli partiya',
+    ready: 'Partiya hazırdır',
+    readyHint: 'Bu linki rəqibinə göndər. Açan kimi partiya başlayır.',
+    enterGame: 'Partiyaya gir',
     rated: 'Reytinqli',
+    casual: 'Dostluq',
+    shareText: 'Gəl bir partiya oynayaq!',
+    linkCopied: 'Link kopyalandı',
+    linkCopiedHint: 'Onu rəqibinə göndər.',
     copyFailed: 'Kopyalamaq alınmadı',
     challengeSent: 'Çağırış göndərildi: {pseudo}.',
+    started: 'Partiya başladı.',
   },
 
   next: {
@@ -513,13 +568,36 @@ export const az: Traduction = {
 
   level: {
     title: 'Səviyyə testi',
+    intro:
+      'Cavablarına görə çətinləşən və ya asanlaşan on iki mövqe. Sonda təxmini səviyyən və səni irəli aparan mövzular.',
+    howItWorks: 'Necə işləyir',
+    how1: 'Bir mövqe, bir gediş, sonra növbəti. Tapsan, növbəti çətin olur, tapmasan, asan. İpucu və ikinci cəhd yoxdur.',
+    how3: 'Test nə tapmaca reytinqini, nə də Elonu dəyişir. Altı dəqiqə çəkir.',
+    start: 'Testə başla',
     seeMyTier: 'Pilləmə bax',
+    loadFailed: 'Mövqe yüklənmədi.',
+    positionOf: 'Mövqe {n} / {total}',
+    whiteToPlay: 'Ağların gedişi: ən yaxşısını tap.',
+    blackToPlay: 'Qaraların gedişi: ən yaxşısını tap.',
+    found: 'Tapıldı',
     missed: 'Alınmadı',
+    theMoveWas: 'Düzgün gediş:',
+    nextPosition: 'Növbəti mövqe',
+    seeMyLevel: 'Səviyyəmə bax',
+    whereWeAre: 'Ölçmə necə gedir',
+    yourLevel: 'Təxmini səviyyən',
+    foundOf: '{reussies} / {total} tapıldı',
+    range: '{bas} ilə {haut} arası',
     yourTier: 'Sənin pillən',
+    firstOpponentBefore: 'Kompüterə qarşı ilk təklif olunan rəqib:',
+    whatProgresses: 'İndi məni nə irəli aparır',
+    playAtThisLevel: 'Bu səviyyədə oyna',
+    retake: 'Testi təkrarla',
   },
 
   tier: {
     title: 'Sənin pillən',
+    retake: 'Testi təkrarla',
   },
 
   principles: {
@@ -573,6 +651,7 @@ export const az: Traduction = {
   revoir: {
     nav: 'Təkrarlanacaq səhvlərim',
     navHint: 'Öz səhvlərin, doğru anda yenidən',
+    next: 'Növbəti mövqe',
     analyse: 'Oyunu təhlil et',
   },
 
@@ -610,6 +689,10 @@ export const az: Traduction = {
     resignConfirm: 'Bu partiyanı təslim edirsən?',
     versus: 'rəqib: {nom}',
     gameOver: 'Partiya bitdi: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link kopyalandı',
   },
 
   streak: {
@@ -881,7 +964,12 @@ export const az: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Necə işləyir',
+  },
+
   lesson: {
+    coach: 'Məşqçi',
     muteCoach: 'Məşqçini səssiz et',
     unmuteCoach: 'Məşqçinin səsini aç',
     previous: 'Əvvəlki',
@@ -918,6 +1006,7 @@ export const az: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link kopyalandı',
     share: 'Paylaş',
   },
 
@@ -931,6 +1020,7 @@ export const az: Traduction = {
   watch: {
     join: 'qoşul',
     intro: 'Gedən partiyalar, rəqib axtaranlar və dostlarının kompüterlə oyunları.',
+    serverDown: 'Oyun serveri əlçatan deyil',
     noFriendPlaying: 'İndi heç bir dostun oynamır',
     seeAllGames: 'Bütün partiyalara bax',
     nobodyPlaying: 'İndi heç kim oynamır',
@@ -1000,6 +1090,7 @@ export const az: Traduction = {
 
   api: {
     passwordTooShort: 'Parol çox qısadır (ən azı 8 simvol).',
+    illegalMove: 'Qaydasız gediş.',
   },
 
   niveaux: {
@@ -1131,6 +1222,7 @@ export const az: Traduction = {
     paceClassical: 'Klassik',
     puzzles: 'Tapşırıqlar',
     filterOnline: 'Onlayn',
+    online: 'onlayn',
     gamesCount: '{n} partiya',
     password: 'Parol',
     onlineMeasure: 'Onlayn',

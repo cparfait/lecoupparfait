@@ -280,9 +280,47 @@ export const nl: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Te veel acties tegelijk. Wacht even.',
+      linkUsed: 'Deze link hoort bij een afgelopen partij. Maak een nieuwe.',
+      notYourTurn: 'Je bent niet aan zet.',
+      flagged: 'De tijd is om.',
+      illegal: 'Ongeldige zet.',
+      unknown: 'De server weigerde het verzoek.',
+    },
+    connecting: 'Verbinden met de partij…',
+    serverDown: 'Spelserver onbereikbaar',
+    reconnecting:
+      'Verbinding verbroken, opnieuw verbinden. Je plek blijft vrij: je verliest alleen als je tegenstander wacht, en nooit vóór de helft van de tijd.',
+    waitingPlayer: 'Wachten…',
+    disconnected: 'verbinding verbroken',
+    reviewOver: 'Je bekijkt een eerdere zet. De partij is voorbij, geen haast.',
+    reviewLive: 'Je bekijkt een eerdere zet. De klok loopt wel door.',
+    backToLive: 'Terug naar live',
     hintFailed: 'Er kan nu geen hint worden berekend.',
+    hintAlreadyTold: 'Je tegenstander weet het al. Vraag nog een hint.',
+    hintWillTell: 'Vraag de engine om de beste zet. Je tegenstander krijgt bericht.',
+    hintAria: 'Hint vragen',
     resignConfirm: 'De partij opgeven?',
+    resignAria: 'Partij opgeven',
+    drawOffered: 'Je tegenstander biedt remise aan.',
+    drawOfferedHint: 'Accepteer of weiger hieronder.',
+    chat: 'Chat',
+    chatEmpty: 'Zeg hallo tegen je tegenstander.',
+    report: 'Melden',
+    reported: 'Gemeld',
+    block: '{nom} blokkeren',
+    reportedToast: 'Bericht gemeld. Bedankt: de beheerder leest het.',
+    reportFailed: 'De melding is niet verstuurd. Probeer opnieuw.',
+    blockedToast: 'Je ziet geen berichten van {nom} meer.',
+    blockedLine: 'Je hebt {nom} geblokkeerd: de berichten zijn verborgen.',
+    unblock: 'Deblokkeren',
+    chatPlaceholder: 'Bericht…',
     chatSend: 'Versturen',
+    waitingOpponent: 'Wachten op je tegenstander…',
+    waitingOpponentHint: 'Deel het adres van deze pagina. De partij begint zodra iemand er is.',
+    copyLink: 'Link kopiëren',
+    coachPanel: 'De coach',
   },
 
   appariement: {
@@ -292,15 +330,33 @@ export const nl: Traduction = {
 
   friendGame: {
     title: 'Speel tegen iemand',
+    introLive: 'Kies een tempo en stuur een link of daag een contact uit.',
     timeControl: 'Speeltempo',
+    orOverDays: 'Of over meerdere dagen',
+    sendLink: 'Partijlink sturen',
+    sendLinkDetail:
+      'Een partij met wie je wilt. Je tegenstander heeft geen account nodig: klikken en spelen.',
+    yourFriends: 'Je vrienden',
+    nobodyYet: 'nog niemand',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Uitdagen',
     yourColour: 'Je kleur',
     colourRandom: 'Willekeurig',
     colourWhite: 'Wit',
     colourBlack: 'Zwart',
     ratedLabel: 'Partij met rating',
+    ready: 'De partij staat klaar',
+    readyHint: 'Stuur deze link naar je tegenstander. De partij begint zodra die hem opent.',
+    enterGame: 'Naar de partij',
     rated: 'Met rating',
+    casual: 'Vriendschappelijk',
+    shareText: 'Kom een partij spelen!',
+    linkCopied: 'Link gekopieerd',
+    linkCopiedHint: 'Stuur hem naar je tegenstander.',
     copyFailed: 'Kopiëren mislukt',
     challengeSent: 'Uitdaging verstuurd naar {pseudo}.',
+    started: 'Partij begonnen.',
   },
 
   next: {
@@ -602,13 +658,36 @@ export const nl: Traduction = {
 
   level: {
     title: 'Niveautest',
+    intro:
+      'Twaalf stellingen, moeilijker of makkelijker naargelang je antwoorden. Aan het eind een geschat niveau en wat je vooruithelpt.',
+    howItWorks: 'Hoe het werkt',
+    how1: 'Eén stelling, één zet, en door. Gevonden? Dan wordt de volgende moeilijker, anders makkelijker. Geen hint, geen tweede poging.',
+    how3: 'Deze test verandert je puzzelrating en je Elo niet. Reken op zes minuten.',
+    start: 'Test starten',
     seeMyTier: 'Mijn niveau bekijken',
+    loadFailed: 'Kan de stelling niet laden.',
+    positionOf: 'Stelling {n} van {total}',
+    whiteToPlay: 'Wit aan zet: vind de beste zet.',
+    blackToPlay: 'Zwart aan zet: vind de beste zet.',
+    found: 'Gevonden',
     missed: 'Gemist',
+    theMoveWas: 'De zet was',
+    nextPosition: 'Volgende stelling',
+    seeMyLevel: 'Mijn niveau bekijken',
+    whereWeAre: 'Stand van de meting',
+    yourLevel: 'Je geschatte niveau',
+    foundOf: '{reussies} / {total} gevonden',
+    range: 'tussen {bas} en {haut}',
     yourTier: 'Jouw niveau',
+    firstOpponentBefore: 'Eerste voorgestelde tegenstander tegen de computer:',
+    whatProgresses: 'Wat mij nu vooruithelpt',
+    playAtThisLevel: 'Op dit niveau spelen',
+    retake: 'Test opnieuw doen',
   },
 
   tier: {
     title: 'Jouw niveau',
+    retake: 'Test opnieuw doen',
   },
 
   principles: {
@@ -672,6 +751,7 @@ export const nl: Traduction = {
   revoir: {
     nav: 'Mijn fouten om te herhalen',
     navHint: 'Je eigen fouten, op het juiste moment terug',
+    next: 'Volgende stelling',
     analyse: 'Een partij analyseren',
   },
 
@@ -709,6 +789,10 @@ export const nl: Traduction = {
     resignConfirm: 'Deze partij opgeven?',
     versus: 'tegen {nom}',
     gameOver: 'Partij afgelopen: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link gekopieerd',
   },
 
   streak: {
@@ -1014,7 +1098,12 @@ export const nl: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Hoe het werkt',
+  },
+
   lesson: {
+    coach: 'De coach',
     muteCoach: 'Coach dempen',
     unmuteCoach: 'Stem van de coach aanzetten',
     previous: 'Vorige',
@@ -1053,6 +1142,7 @@ export const nl: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link gekopieerd',
     share: 'Delen',
   },
 
@@ -1067,6 +1157,7 @@ export const nl: Traduction = {
     join: 'meedoen',
     intro:
       'Lopende partijen, partijen die een tegenstander zoeken en wat je vrienden tegen de computer spelen.',
+    serverDown: 'Spelserver onbereikbaar',
     noFriendPlaying: 'Geen van je vrienden speelt nu',
     seeAllGames: 'Bekijk alle partijen',
     nobodyPlaying: 'Er speelt nu niemand',
@@ -1137,6 +1228,7 @@ export const nl: Traduction = {
 
   api: {
     passwordTooShort: 'Wachtwoord te kort (minstens 8 tekens).',
+    illegalMove: 'Ongeldige zet.',
   },
 
   qualites: {
@@ -1301,6 +1393,7 @@ export const nl: Traduction = {
     puzzles: 'Puzzels',
     statusCheckmate: 'Schaakmat',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: '{n} partijen',
     password: 'Wachtwoord',
     onlineMeasure: 'Online',

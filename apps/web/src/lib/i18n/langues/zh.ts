@@ -275,9 +275,47 @@ export const zh: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: '操作过于频繁，请稍等。',
+      linkUsed: '该链接属于已结束的对局，请新建一局。',
+      notYourTurn: '还没轮到你。',
+      flagged: '时间到。',
+      illegal: '不合规则的着法。',
+      unknown: '服务器拒绝了请求。',
+    },
+    connecting: '正在连接对局…',
+    serverDown: '无法连接对局服务器',
+    reconnecting:
+      '连接中断，正在重连。你的位置会保留：只有对手在等待时才会判负，且不会早于用时的一半。',
+    waitingPlayer: '等待中…',
+    disconnected: '已断开',
+    reviewOver: '你正在查看之前的着法。对局已结束，不用着急。',
+    reviewLive: '你正在查看之前的着法，但棋钟仍在走。',
+    backToLive: '回到实时',
     hintFailed: '暂时无法计算提示。',
+    hintAlreadyTold: '对手已经知道了，可以再要一个提示。',
+    hintWillTell: '向引擎询问最佳着法，对手会收到通知。',
+    hintAria: '请求提示',
     resignConfirm: '要认输吗？',
+    resignAria: '认输',
+    drawOffered: '对手提议和棋。',
+    drawOfferedHint: '请在下方接受或拒绝。',
+    chat: '聊天',
+    chatEmpty: '跟对手打个招呼吧。',
+    report: '举报',
+    reported: '已举报',
+    block: '屏蔽 {nom}',
+    reportedToast: '消息已举报。谢谢，管理员会查看。',
+    reportFailed: '举报未能发送，请重试。',
+    blockedToast: '你不会再看到 {nom} 的消息。',
+    blockedLine: '你已屏蔽 {nom}，其消息已隐藏。',
+    unblock: '取消屏蔽',
+    chatPlaceholder: '消息…',
     chatSend: '发送',
+    waitingOpponent: '正在等待对手…',
+    waitingOpponentHint: '分享本页地址，对手一到对局就开始。',
+    copyLink: '复制链接',
+    coachPanel: '教练',
   },
 
   appariement: {
@@ -287,15 +325,32 @@ export const zh: Traduction = {
 
   friendGame: {
     title: '与人对弈',
+    introLive: '选择用时，然后发送链接或向联系人发起挑战。',
     timeControl: '时限',
+    orOverDays: '或者分几天下',
+    sendLink: '发送对局链接',
+    sendLinkDetail: '和任何人下一局。对手无需账号，点开即可下棋。',
+    yourFriends: '你的朋友',
+    nobodyYet: '还没有人',
+    online: '在线',
+    offline: '离线',
+    challenge: '挑战',
     yourColour: '执棋颜色',
     colourRandom: '随机',
     colourWhite: '白方',
     colourBlack: '黑方',
     ratedLabel: '等级分对局',
+    ready: '对局已就绪',
+    readyHint: '把链接发给对手，对方打开后对局就开始。',
+    enterGame: '进入对局',
     rated: '计等级分',
+    casual: '友谊赛',
+    shareText: '来下一局棋吧！',
+    linkCopied: '链接已复制',
+    linkCopiedHint: '发给你的对手吧。',
     copyFailed: '无法复制',
     challengeSent: '已向 {pseudo} 发起挑战。',
+    started: '对局开始。',
   },
 
   next: {
@@ -592,13 +647,35 @@ export const zh: Traduction = {
 
   level: {
     title: '水平测试',
+    intro: '十二个局面，难度随你的回答而变。最后给出估计水平和最能帮你进步的内容。',
+    howItWorks: '测试方式',
+    how1: '一个局面，一步棋，然后下一个。找到了，下一个更难；没找到，下一个更容易。没有提示，也没有第二次机会。',
+    how3: '测试不会影响你的谜题分或 Elo，大约六分钟。',
+    start: '开始测试',
     seeMyTier: '查看我的段位',
+    loadFailed: '无法加载局面。',
+    positionOf: '第 {n} 个局面，共 {total} 个',
+    whiteToPlay: '白方走棋：找出最佳着法。',
+    blackToPlay: '黑方走棋：找出最佳着法。',
+    found: '找到了',
     missed: '没找到',
+    theMoveWas: '正确着法是',
+    nextPosition: '下一个局面',
+    seeMyLevel: '查看我的水平',
+    whereWeAre: '测量进展',
+    yourLevel: '你的估计水平',
+    foundOf: '找到 {reussies} / {total}',
+    range: '{bas} 到 {haut} 之间',
     yourTier: '你的段位',
+    firstOpponentBefore: '推荐的第一个电脑对手：',
+    whatProgresses: '现在什么能让我进步',
+    playAtThisLevel: '以此水平下棋',
+    retake: '重新测试',
   },
 
   tier: {
     title: '你的段位',
+    retake: '重新测试',
   },
 
   principles: {
@@ -662,6 +739,7 @@ export const zh: Traduction = {
   revoir: {
     nav: '待复习的错误',
     navHint: '你自己的错误，在合适的时候再次出现',
+    next: '下一个局面',
     analyse: '分析一局棋',
   },
 
@@ -699,6 +777,10 @@ export const zh: Traduction = {
     resignConfirm: '要认输吗？',
     versus: '对手：{nom}',
     gameOver: '对局结束：{resultat}。',
+  },
+
+  savedAnalyses: {
+    linkCopied: '链接已复制',
   },
 
   streak: {
@@ -1000,7 +1082,12 @@ export const zh: Traduction = {
     },
   },
 
+  about: {
+    howTitle: '测试方式',
+  },
+
   lesson: {
+    coach: '教练',
     muteCoach: '教练静音',
     unmuteCoach: '开启教练语音',
     previous: '上一步',
@@ -1039,6 +1126,7 @@ export const zh: Traduction = {
   },
 
   studies: {
+    copiedShort: '链接已复制',
     share: '分享',
   },
 
@@ -1052,6 +1140,7 @@ export const zh: Traduction = {
   watch: {
     join: '加入',
     intro: '正在进行的对局、寻找对手的对局，以及好友与电脑的对局。',
+    serverDown: '无法连接对局服务器',
     noFriendPlaying: '现在没有好友在下棋',
     seeAllGames: '查看所有对局',
     nobodyPlaying: '现在没有人在下棋',
@@ -1122,6 +1211,7 @@ export const zh: Traduction = {
 
   api: {
     passwordTooShort: '密码太短（至少 8 个字符）。',
+    illegalMove: '不合规则的着法。',
   },
 
   qualites: {
@@ -1286,6 +1376,7 @@ export const zh: Traduction = {
     puzzles: '战术题',
     statusCheckmate: '将死',
     filterOnline: '在线',
+    online: '在线',
     gamesCount: '{n} 盘',
     password: '密码',
     onlineMeasure: '在线',

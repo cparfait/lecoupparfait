@@ -249,9 +249,47 @@ export const sr: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Превише радњи одједном. Сачекај мало.',
+      linkUsed: 'Ова веза је од завршене партије. Направи нову.',
+      notYourTurn: 'Ниси на потезу.',
+      flagged: 'Време је истекло.',
+      illegal: 'Недозвољен потез.',
+      unknown: 'Сервер је одбио захтев.',
+    },
+    connecting: 'Повезивање са партијом…',
+    serverDown: 'Сервер за игру није доступан',
+    reconnecting:
+      'Веза је прекинута, поновно повезивање. Место ти је сачувано: губиш само ако противник чека, и не пре половине времена.',
+    waitingPlayer: 'Чекање…',
+    disconnected: 'није на мрежи',
+    reviewOver: 'Гледаш ранији потез. Партија је готова, нема журбе.',
+    reviewLive: 'Гледаш ранији потез. Сат ипак и даље тече.',
+    backToLive: 'Назад на партију',
     hintFailed: 'Тренутно није могуће израчунати савет.',
+    hintAlreadyTold: 'Противник већ зна. Затражи још једну помоћ.',
+    hintWillTell: 'Питај мотор за најбољи потез. Противник ће бити обавештен.',
+    hintAria: 'Затражи помоћ',
     resignConfirm: 'Предати партију?',
+    resignAria: 'Предај партију',
+    drawOffered: 'Противник нуди реми.',
+    drawOfferedHint: 'Прихвати или одбиј испод.',
+    chat: 'Ћаскање',
+    chatEmpty: 'Поздрави противника.',
+    report: 'Пријави',
+    reported: 'Пријављено',
+    block: 'Блокирај: {nom}',
+    reportedToast: 'Порука је пријављена. Хвала: администратор ће је прочитати.',
+    reportFailed: 'Пријава није послата. Покушај поново.',
+    blockedToast: 'Више нећеш видети поруке од: {nom}.',
+    blockedLine: 'Блокирано: {nom}. Поруке су скривене.',
+    unblock: 'Одблокирај',
+    chatPlaceholder: 'Порука…',
     chatSend: 'Пошаљи',
+    waitingOpponent: 'Чека се противник…',
+    waitingOpponentHint: 'Подели адресу ове странице. Партија почиње чим противник стигне.',
+    copyLink: 'Копирај везу',
+    coachPanel: 'Тренер',
   },
 
   appariement: {
@@ -261,15 +299,32 @@ export const sr: Traduction = {
 
   friendGame: {
     title: 'Играј против некога',
+    introLive: 'Изабери темпо, па пошаљи везу или изазови некога из контаката.',
     timeControl: 'Темпо игре',
+    orOverDays: 'Или током више дана',
+    sendLink: 'Пошаљи везу за партију',
+    sendLinkDetail: 'Партија са било ким. Противнику не треба налог: кликне и игра.',
+    yourFriends: 'Твоји пријатељи',
+    nobodyYet: 'још никог',
+    online: 'на мрежи',
+    offline: 'ван мреже',
+    challenge: 'Изазови',
     yourColour: 'Твоја боја',
     colourRandom: 'Насумично',
     colourWhite: 'Бели',
     colourBlack: 'Црни',
     ratedLabel: 'Рејтингована партија',
+    ready: 'Партија је спремна',
+    readyHint: 'Пошаљи ову везу противнику. Партија почиње чим је отвори.',
+    enterGame: 'Уђи у партију',
     rated: 'Рејтингована',
+    casual: 'Пријатељска',
+    shareText: 'Дођи да одиграмо партију!',
+    linkCopied: 'Веза је копирана',
+    linkCopiedHint: 'Пошаљи је противнику.',
     copyFailed: 'Копирање није успело',
     challengeSent: 'Изазов је послат: {pseudo}.',
+    started: 'Партија је почела.',
   },
 
   next: {
@@ -512,13 +567,36 @@ export const sr: Traduction = {
 
   level: {
     title: 'Тест нивоа',
+    intro:
+      'Дванаест позиција, тежих или лакших према одговорима. На крају процењени ниво и оно што ти помаже да напредујеш.',
+    howItWorks: 'Како функционише',
+    how1: 'Једна позиција, један потез, па следећа. Ако га нађеш, следећа је тежа, иначе лакша. Без помоћи и другог покушаја.',
+    how3: 'Тест не мења ни рејтинг проблема ни твој Ело. Траје шест минута.',
+    start: 'Почни тест',
     seeMyTier: 'Погледај мој степен',
+    loadFailed: 'Позиција није учитана.',
+    positionOf: 'Позиција {n} од {total}',
+    whiteToPlay: 'Бели је на потезу: нађи најбољи потез.',
+    blackToPlay: 'Црни је на потезу: нађи најбољи потез.',
+    found: 'Пронађено',
     missed: 'Промашај',
+    theMoveWas: 'Тачан потез:',
+    nextPosition: 'Следећа позиција',
+    seeMyLevel: 'Погледај мој ниво',
+    whereWeAre: 'Како иде мерење',
+    yourLevel: 'Твој процењени ниво',
+    foundOf: '{reussies} / {total} пронађено',
+    range: 'између {bas} и {haut}',
     yourTier: 'Твој степен',
+    firstOpponentBefore: 'Први предложени противник против рачунара:',
+    whatProgresses: 'Шта ми сада помаже',
+    playAtThisLevel: 'Играј на овом нивоу',
+    retake: 'Понови тест',
   },
 
   tier: {
     title: 'Твој степен',
+    retake: 'Понови тест',
   },
 
   principles: {
@@ -572,6 +650,7 @@ export const sr: Traduction = {
   revoir: {
     nav: 'Моје грешке за понављање',
     navHint: 'Твоје сопствене грешке, поново у правом тренутку',
+    next: 'Следећа позиција',
     analyse: 'Анализирај партију',
   },
 
@@ -609,6 +688,10 @@ export const sr: Traduction = {
     resignConfirm: 'Предати ову партију?',
     versus: 'противник: {nom}',
     gameOver: 'Партија је завршена: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Веза је копирана',
   },
 
   streak: {
@@ -880,7 +963,12 @@ export const sr: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Како функционише',
+  },
+
   lesson: {
+    coach: 'Тренер',
     muteCoach: 'Утишај тренера',
     unmuteCoach: 'Укључи глас тренера',
     previous: 'Претходно',
@@ -917,6 +1005,7 @@ export const sr: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Веза је копирана',
     share: 'Подели',
   },
 
@@ -930,6 +1019,7 @@ export const sr: Traduction = {
   watch: {
     join: 'придружи се',
     intro: 'Партије у току, партије које траже противника и игре пријатеља против рачунара.',
+    serverDown: 'Сервер за игру није доступан',
     noFriendPlaying: 'Нико од пријатеља сада не игра',
     seeAllGames: 'Погледај све партије',
     nobodyPlaying: 'Сада нико не игра',
@@ -999,6 +1089,7 @@ export const sr: Traduction = {
 
   api: {
     passwordTooShort: 'Лозинка је прекратка (најмање 8 знакова).',
+    illegalMove: 'Недозвољен потез.',
   },
 
   niveaux: {
@@ -1130,6 +1221,7 @@ export const sr: Traduction = {
     paceClassical: 'Класични',
     puzzles: 'Проблеми',
     filterOnline: 'На мрежи',
+    online: 'на мрежи',
     gamesCount: 'Партије: {n}',
     password: 'Лозинка',
     onlineMeasure: 'На мрежи',

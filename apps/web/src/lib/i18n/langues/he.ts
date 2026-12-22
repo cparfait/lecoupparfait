@@ -245,9 +245,47 @@ export const he: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'יותר מדי פעולות בבת אחת. צריך לחכות רגע.',
+      linkUsed: 'הקישור שייך למשחק שנגמר. צריך ליצור חדש.',
+      notYourTurn: 'זה לא תורך.',
+      flagged: 'הזמן נגמר.',
+      illegal: 'מסע לא חוקי.',
+      unknown: 'השרת דחה את הבקשה.',
+    },
+    connecting: 'מתחברים למשחק…',
+    serverDown: 'שרת המשחק אינו זמין',
+    reconnecting:
+      'החיבור אבד, מתחברים מחדש. המקום שלך שמור: מפסידים רק אם היריב מחכה, ולא לפני מחצית הזמן.',
+    waitingPlayer: 'ממתינים…',
+    disconnected: 'מנותק',
+    reviewOver: 'זה מסע קודם. המשחק נגמר, אין מה למהר.',
+    reviewLive: 'זה מסע קודם. השעון ממשיך לרוץ.',
+    backToLive: 'חזרה למשחק',
     hintFailed: 'אי אפשר לחשב רמז כרגע.',
+    hintAlreadyTold: 'היריב כבר יודע. אפשר לבקש רמז נוסף.',
+    hintWillTell: 'לשאול את המנוע מה המסע הטוב ביותר. היריב יקבל הודעה.',
+    hintAria: 'בקשת רמז',
     resignConfirm: 'להיכנע במשחק?',
+    resignAria: 'כניעה',
+    drawOffered: 'היריב מציע תיקו.',
+    drawOfferedHint: 'אפשר לקבל או לדחות למטה.',
+    chat: "צ'אט",
+    chatEmpty: 'כדאי לומר שלום ליריב.',
+    report: 'דיווח',
+    reported: 'דווח',
+    block: 'חסימת {nom}',
+    reportedToast: 'ההודעה דווחה. תודה: המנהל יקרא אותה.',
+    reportFailed: 'הדיווח לא נשלח. כדאי לנסות שוב.',
+    blockedToast: 'ההודעות של {nom} לא יוצגו יותר.',
+    blockedLine: 'חסמת את {nom}: ההודעות מוסתרות.',
+    unblock: 'ביטול החסימה',
+    chatPlaceholder: 'הודעה…',
     chatSend: 'שליחה',
+    waitingOpponent: 'ממתינים ליריב…',
+    waitingOpponentHint: 'אפשר לשתף את כתובת הדף. המשחק יתחיל ברגע שהיריב יגיע.',
+    copyLink: 'העתקת הקישור',
+    coachPanel: 'המאמן',
   },
 
   appariement: {
@@ -257,15 +295,32 @@ export const he: Traduction = {
 
   friendGame: {
     title: 'לשחק נגד מישהו',
+    introLive: 'בוחרים קצב, ואז שולחים קישור או אתגר לאיש קשר.',
     timeControl: 'קצב זמן',
+    orOverDays: 'או לאורך כמה ימים',
+    sendLink: 'שליחת קישור למשחק',
+    sendLinkDetail: 'משחק עם כל אחד. היריב לא צריך חשבון: לוחצים ומשחקים.',
+    yourFriends: 'החברים שלך',
+    nobodyYet: 'עדיין אין',
+    online: 'בחיבור',
+    offline: 'לא בחיבור',
+    challenge: 'אתגר',
     yourColour: 'הצבע שלך',
     colourRandom: 'אקראי',
     colourWhite: 'לבן',
     colourBlack: 'שחור',
     ratedLabel: 'משחק מדורג',
+    ready: 'המשחק מוכן',
+    readyHint: 'לשלוח את הקישור ליריב. המשחק יתחיל ברגע שייפתח.',
+    enterGame: 'כניסה למשחק',
     rated: 'מדורג',
+    casual: 'ידידותי',
+    shareText: 'בואו לשחק!',
+    linkCopied: 'הקישור הועתק',
+    linkCopiedHint: 'אפשר לשלוח אותו ליריב.',
     copyFailed: 'ההעתקה נכשלה',
     challengeSent: 'נשלח אתגר אל {pseudo}.',
+    started: 'המשחק התחיל.',
   },
 
   next: {
@@ -507,13 +562,35 @@ export const he: Traduction = {
 
   level: {
     title: 'מבחן רמה',
+    intro: 'שתים־עשרה עמדות, קשות או קלות יותר לפי התשובות. בסוף, רמה משוערת ומה יקדם אותך.',
+    howItWorks: 'איך זה עובד',
+    how1: 'עמדה אחת, מסע אחד, והלאה. אם מצאת, הבאה קשה יותר; אם לא, קלה יותר. בלי רמזים ובלי ניסיון שני.',
+    how3: 'המבחן לא משנה את דירוג החידות ולא את האלו. הוא נמשך שש דקות.',
+    start: 'התחלת המבחן',
     seeMyTier: 'לצפייה בדרגה שלי',
+    loadFailed: 'לא ניתן לטעון את העמדה.',
+    positionOf: 'עמדה {n} מתוך {total}',
+    whiteToPlay: 'תור הלבן: מהו המסע הטוב ביותר?',
+    blackToPlay: 'תור השחור: מהו המסע הטוב ביותר?',
+    found: 'נמצא',
     missed: 'החטאה',
+    theMoveWas: 'המסע היה',
+    nextPosition: 'לעמדה הבאה',
+    seeMyLevel: 'הצגת הרמה שלי',
+    whereWeAre: 'מצב המדידה',
+    yourLevel: 'הרמה המשוערת שלך',
+    foundOf: 'נמצאו {reussies} / {total}',
+    range: 'בין {bas} ל־{haut}',
     yourTier: 'הדרגה שלך',
+    firstOpponentBefore: 'היריב הראשון המוצע מול המחשב:',
+    whatProgresses: 'מה מקדם אותי עכשיו',
+    playAtThisLevel: 'לשחק ברמה הזאת',
+    retake: 'לעשות שוב את המבחן',
   },
 
   tier: {
     title: 'הדרגה שלך',
+    retake: 'לעשות שוב את המבחן',
   },
 
   principles: {
@@ -567,6 +644,7 @@ export const he: Traduction = {
   revoir: {
     nav: 'הטעויות שלי לחזרה',
     navHint: 'הטעויות שלך, שוב ברגע הנכון',
+    next: 'לעמדה הבאה',
     analyse: 'ניתוח משחק',
   },
 
@@ -604,6 +682,10 @@ export const he: Traduction = {
     resignConfirm: 'להיכנע במשחק הזה?',
     versus: 'נגד {nom}',
     gameOver: 'המשחק נגמר: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'הקישור הועתק',
   },
 
   streak: {
@@ -874,7 +956,12 @@ export const he: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'איך זה עובד',
+  },
+
   lesson: {
+    coach: 'המאמן',
     muteCoach: 'השתקת המאמן',
     unmuteCoach: 'הפעלת קול המאמן',
     previous: 'הקודם',
@@ -911,6 +998,7 @@ export const he: Traduction = {
   },
 
   studies: {
+    copiedShort: 'הקישור הועתק',
     share: 'שיתוף',
   },
 
@@ -924,6 +1012,7 @@ export const he: Traduction = {
   watch: {
     join: 'הצטרפות',
     intro: 'המשחקים הפעילים, אלה שמחפשים יריב, ומה שהחברים משחקים נגד המחשב.',
+    serverDown: 'שרת המשחק אינו זמין',
     noFriendPlaying: 'אף חבר שלך לא משחק עכשיו',
     seeAllGames: 'לכל המשחקים',
     nobodyPlaying: 'אף אחד לא משחק עכשיו',
@@ -993,6 +1082,7 @@ export const he: Traduction = {
 
   api: {
     passwordTooShort: 'הסיסמה קצרה מדי (לפחות 8 תווים).',
+    illegalMove: 'מסע לא חוקי.',
   },
 
   niveaux: {
@@ -1124,6 +1214,7 @@ export const he: Traduction = {
     paceClassical: 'קלאסי',
     puzzles: 'חידות',
     filterOnline: 'בחיבור',
+    online: 'בחיבור',
     gamesCount: '{n} משחקים',
     password: 'סיסמה',
     onlineMeasure: 'בחיבור',

@@ -275,9 +275,47 @@ export const cs: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Příliš mnoho akcí najednou. Chvíli počkej.',
+      linkUsed: 'Tento odkaz patří ke skončené partii. Vytvoř novou.',
+      notYourTurn: 'Nejsi na tahu.',
+      flagged: 'Čas vypršel.',
+      illegal: 'Neplatný tah.',
+      unknown: 'Server požadavek odmítl.',
+    },
+    connecting: 'Připojování k partii…',
+    serverDown: 'Herní server je nedostupný',
+    reconnecting:
+      'Spojení přerušeno, připojujeme se znovu. Místo ti zůstává: prohraješ jen tehdy, když soupeř čeká, a ne před polovinou času.',
+    waitingPlayer: 'Čekání…',
+    disconnected: 'odpojeno',
+    reviewOver: 'Prohlížíš si dřívější tah. Partie skončila, není kam spěchat.',
+    reviewLive: 'Prohlížíš si dřívější tah. Hodiny ale běží dál.',
+    backToLive: 'Zpět k partii',
     hintFailed: 'Nápovědu teď nelze spočítat.',
+    hintAlreadyTold: 'Soupeř už to ví. Požádej o další nápovědu.',
+    hintWillTell: 'Zeptej se enginu na nejlepší tah. Soupeř se to dozví.',
+    hintAria: 'Požádat o nápovědu',
     resignConfirm: 'Vzdát partii?',
+    resignAria: 'Vzdát partii',
+    drawOffered: 'Soupeř nabízí remízu.',
+    drawOfferedHint: 'Přijmi nebo odmítni níže.',
+    chat: 'Chat',
+    chatEmpty: 'Pozdrav soupeře.',
+    report: 'Nahlásit',
+    reported: 'Nahlášeno',
+    block: 'Blokovat: {nom}',
+    reportedToast: 'Zpráva nahlášena. Děkujeme: správce si ji přečte.',
+    reportFailed: 'Nahlášení se nepodařilo odeslat. Zkus to znovu.',
+    blockedToast: 'Zprávy od {nom} už neuvidíš.',
+    blockedLine: 'Blokováno: {nom}. Zprávy jsou skryté.',
+    unblock: 'Odblokovat',
+    chatPlaceholder: 'Zpráva…',
     chatSend: 'Odeslat',
+    waitingOpponent: 'Čeká se na soupeře…',
+    waitingOpponentHint: 'Pošli adresu této stránky. Partie začne, jakmile soupeř dorazí.',
+    copyLink: 'Kopírovat odkaz',
+    coachPanel: 'Trenér',
   },
 
   appariement: {
@@ -287,15 +325,32 @@ export const cs: Traduction = {
 
   friendGame: {
     title: 'Hrát s někým',
+    introLive: 'Vyber tempo a pošli odkaz nebo vyzvi někoho z kontaktů.',
     timeControl: 'Tempo hry',
+    orOverDays: 'Nebo na několik dní',
+    sendLink: 'Poslat odkaz na partii',
+    sendLinkDetail: 'Partie s kýmkoli. Soupeř nepotřebuje účet: klikne a hraje.',
+    yourFriends: 'Tvoji přátelé',
+    nobodyYet: 'zatím nikdo',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Vyzvat',
     yourColour: 'Tvá barva',
     colourRandom: 'Náhodně',
     colourWhite: 'Bílý',
     colourBlack: 'Černý',
     ratedLabel: 'Hodnocená partie',
+    ready: 'Partie je připravena',
+    readyHint: 'Pošli tento odkaz soupeři. Partie začne, jakmile ho otevře.',
+    enterGame: 'Vstoupit do partie',
     rated: 'Hodnocená',
+    casual: 'Přátelská',
+    shareText: 'Pojď si zahrát partii!',
+    linkCopied: 'Odkaz zkopírován',
+    linkCopiedHint: 'Pošli ho soupeři.',
     copyFailed: 'Nelze zkopírovat',
     challengeSent: 'Výzva odeslána: {pseudo}.',
+    started: 'Partie začala.',
   },
 
   next: {
@@ -593,13 +648,36 @@ export const cs: Traduction = {
 
   level: {
     title: 'Test úrovně',
+    intro:
+      'Dvanáct pozic, těžších nebo lehčích podle tvých odpovědí. Na konci odhad úrovně a to, co tě posune.',
+    howItWorks: 'Jak to funguje',
+    how1: 'Jedna pozice, jeden tah a dál. Když ho najdeš, další bude těžší, jinak lehčí. Bez nápovědy a druhého pokusu.',
+    how3: 'Test nemění hodnocení úloh ani tvé Elo. Počítej se šesti minutami.',
+    start: 'Spustit test',
     seeMyTier: 'Zobrazit můj stupeň',
+    loadFailed: 'Pozici se nepodařilo načíst.',
+    positionOf: 'Pozice {n} z {total}',
+    whiteToPlay: 'Bílý na tahu: najdi nejlepší tah.',
+    blackToPlay: 'Černý na tahu: najdi nejlepší tah.',
+    found: 'Nalezeno',
     missed: 'Vedle',
+    theMoveWas: 'Správný tah:',
+    nextPosition: 'Další pozice',
+    seeMyLevel: 'Zobrazit mou úroveň',
+    whereWeAre: 'Jak je na tom měření',
+    yourLevel: 'Tvá odhadovaná úroveň',
+    foundOf: '{reussies} / {total} nalezeno',
+    range: 'mezi {bas} a {haut}',
     yourTier: 'Tvůj stupeň',
+    firstOpponentBefore: 'První navržený soupeř proti počítači:',
+    whatProgresses: 'Co mě teď posune',
+    playAtThisLevel: 'Hrát na této úrovni',
+    retake: 'Zopakovat test',
   },
 
   tier: {
     title: 'Tvůj stupeň',
+    retake: 'Zopakovat test',
   },
 
   principles: {
@@ -663,6 +741,7 @@ export const cs: Traduction = {
   revoir: {
     nav: 'Moje chyby k zopakování',
     navHint: 'Tvoje vlastní chyby, znovu a ve správnou chvíli',
+    next: 'Další pozice',
     analyse: 'Analyzovat partii',
   },
 
@@ -700,6 +779,10 @@ export const cs: Traduction = {
     resignConfirm: 'Vzdát tuto partii?',
     versus: 'soupeř: {nom}',
     gameOver: 'Konec partie: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Odkaz zkopírován',
   },
 
   streak: {
@@ -1001,7 +1084,12 @@ export const cs: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Jak to funguje',
+  },
+
   lesson: {
+    coach: 'Trenér',
     muteCoach: 'Ztlumit trenéra',
     unmuteCoach: 'Zapnout hlas trenéra',
     previous: 'Předchozí',
@@ -1040,6 +1128,7 @@ export const cs: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Odkaz zkopírován',
     share: 'Sdílet',
   },
 
@@ -1053,6 +1142,7 @@ export const cs: Traduction = {
   watch: {
     join: 'připojit se',
     intro: 'Probíhající partie, partie hledající soupeře a hry přátel proti počítači.',
+    serverDown: 'Herní server je nedostupný',
     noFriendPlaying: 'Nikdo z přátel teď nehraje',
     seeAllGames: 'Zobrazit všechny partie',
     nobodyPlaying: 'Teď nikdo nehraje',
@@ -1123,6 +1213,7 @@ export const cs: Traduction = {
 
   api: {
     passwordTooShort: 'Heslo je příliš krátké (nejméně 8 znaků).',
+    illegalMove: 'Neplatný tah.',
   },
 
   qualites: {
@@ -1287,6 +1378,7 @@ export const cs: Traduction = {
     puzzles: 'Úlohy',
     statusCheckmate: 'Mat',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: 'Partie: {n}',
     password: 'Heslo',
     onlineMeasure: 'Online',

@@ -278,9 +278,47 @@ export const hu: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Túl sok művelet egyszerre. Várj egy kicsit.',
+      linkUsed: 'Ez a link egy befejezett játszmáé. Hozz létre újat.',
+      notYourTurn: 'Nem te jössz.',
+      flagged: 'Lejárt az idő.',
+      illegal: 'Szabálytalan lépés.',
+      unknown: 'A szerver elutasította a kérést.',
+    },
+    connecting: 'Csatlakozás a játszmához…',
+    serverDown: 'A játékszerver nem érhető el',
+    reconnecting:
+      'Megszakadt a kapcsolat, újracsatlakozás. A helyed megmarad: csak akkor veszítesz, ha az ellenfeled vár, és nem az idő fele előtt.',
+    waitingPlayer: 'Várakozás…',
+    disconnected: 'nincs kapcsolat',
+    reviewOver: 'Egy korábbi lépést nézel. A játszma véget ért, ráérsz.',
+    reviewLive: 'Egy korábbi lépést nézel. Az óra közben tovább jár.',
+    backToLive: 'Vissza az élő állásra',
     hintFailed: 'Most nem sikerült tippet számolni.',
+    hintAlreadyTold: 'Az ellenfeled már tud róla. Kérj még egy tippet.',
+    hintWillTell: 'Kérd a motortól a legjobb lépést. Az ellenfeled értesül róla.',
+    hintAria: 'Tipp kérése',
     resignConfirm: 'Feladod a játszmát?',
+    resignAria: 'Játszma feladása',
+    drawOffered: 'Ellenfeled döntetlent ajánl.',
+    drawOfferedHint: 'Fogadd el vagy utasítsd el lent.',
+    chat: 'Csevegés',
+    chatEmpty: 'Köszönj az ellenfelednek.',
+    report: 'Jelentés',
+    reported: 'Jelentve',
+    block: '{nom} letiltása',
+    reportedToast: 'Üzenet jelentve. Köszönjük: az adminisztrátor elolvassa.',
+    reportFailed: 'A jelentést nem sikerült elküldeni. Próbáld újra.',
+    blockedToast: 'Nem látod többé {nom} üzeneteit.',
+    blockedLine: 'Letiltottad: {nom}. Az üzenetei rejtve vannak.',
+    unblock: 'Feloldás',
+    chatPlaceholder: 'Üzenet…',
     chatSend: 'Küldés',
+    waitingOpponent: 'Várakozás az ellenfeledre…',
+    waitingOpponentHint: 'Oszd meg ennek az oldalnak a címét. A játszma az érkezésekor indul.',
+    copyLink: 'Link másolása',
+    coachPanel: 'Az edző',
   },
 
   appariement: {
@@ -290,15 +328,32 @@ export const hu: Traduction = {
 
   friendGame: {
     title: 'Játék valaki ellen',
+    introLive: 'Válassz időt, majd küldj linket, vagy hívj ki valakit az ismerőseid közül.',
     timeControl: 'Időbeosztás',
+    orOverDays: 'Vagy több napon át',
+    sendLink: 'Játszmalink küldése',
+    sendLinkDetail: 'Játszma bárkivel. Az ellenfélnek nem kell fiók: kattint és játszik.',
+    yourFriends: 'Barátaid',
+    nobodyYet: 'még senki',
+    online: 'elérhető',
+    offline: 'nem elérhető',
+    challenge: 'Kihívás',
     yourColour: 'A színed',
     colourRandom: 'Véletlen',
     colourWhite: 'Világos',
     colourBlack: 'Sötét',
     ratedLabel: 'Értékelt játszma',
+    ready: 'A játszma készen áll',
+    readyHint: 'Küldd el ezt a linket az ellenfelednek. A játszma a megnyitásakor indul.',
+    enterGame: 'Belépés a játszmába',
     rated: 'Értékelt',
+    casual: 'Barátságos',
+    shareText: 'Gyere, játsszunk egyet!',
+    linkCopied: 'Link másolva',
+    linkCopiedHint: 'Küldd el az ellenfelednek.',
     copyFailed: 'Nem sikerült kimásolni',
     challengeSent: 'Kihívás elküldve: {pseudo}.',
+    started: 'A játszma elindult.',
   },
 
   next: {
@@ -598,13 +653,36 @@ export const hu: Traduction = {
 
   level: {
     title: 'Szintfelmérő',
+    intro:
+      'Tizenkét állás, a válaszaidtól függően nehezebb vagy könnyebb. A végén becsült szint és az, ami előrevisz.',
+    howItWorks: 'Hogyan működik',
+    how1: 'Egy állás, egy lépés, és tovább. Ha megtalálod, a következő nehezebb, ha nem, könnyebb. Nincs tipp, nincs második próba.',
+    how3: 'A teszt nem érinti sem a feladványpontszámodat, sem az Élődet. Hat perc az egész.',
+    start: 'Teszt indítása',
     seeMyTier: 'A szintem megnézése',
+    loadFailed: 'Az állást nem sikerült betölteni.',
+    positionOf: '{n}. állás / {total}',
+    whiteToPlay: 'Világos lép: találd meg a legjobb lépést.',
+    blackToPlay: 'Sötét lép: találd meg a legjobb lépést.',
+    found: 'Megvan',
     missed: 'Nem talált',
+    theMoveWas: 'A lépés ez volt:',
+    nextPosition: 'Következő állás',
+    seeMyLevel: 'Szintem megtekintése',
+    whereWeAre: 'Hol tart a mérés',
+    yourLevel: 'Becsült szinted',
+    foundOf: '{reussies} / {total} megtalálva',
+    range: '{bas} és {haut} között',
     yourTier: 'A szinted',
+    firstOpponentBefore: 'Első javasolt gépi ellenfél:',
+    whatProgresses: 'Ami most előrevisz',
+    playAtThisLevel: 'Játék ezen a szinten',
+    retake: 'Teszt újra',
   },
 
   tier: {
     title: 'A szinted',
+    retake: 'Teszt újra',
   },
 
   principles: {
@@ -668,6 +746,7 @@ export const hu: Traduction = {
   revoir: {
     nav: 'Átnézendő hibáim',
     navHint: 'A saját hibáid, a megfelelő pillanatban újra',
+    next: 'Következő állás',
     analyse: 'Játszma elemzése',
   },
 
@@ -705,6 +784,10 @@ export const hu: Traduction = {
     resignConfirm: 'Feladod ezt a játszmát?',
     versus: 'ellenfél: {nom}',
     gameOver: 'A játszma véget ért: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link másolva',
   },
 
   streak: {
@@ -1007,7 +1090,12 @@ export const hu: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Hogyan működik',
+  },
+
   lesson: {
+    coach: 'Az edző',
     muteCoach: 'Az edző némítása',
     unmuteCoach: 'Az edző hangjának bekapcsolása',
     previous: 'Előző',
@@ -1046,6 +1134,7 @@ export const hu: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link másolva',
     share: 'Megosztás',
   },
 
@@ -1059,6 +1148,7 @@ export const hu: Traduction = {
   watch: {
     join: 'csatlakozás',
     intro: 'Folyó játszmák, ellenfélre váró játszmák és a barátaid gép elleni játszmái.',
+    serverDown: 'A játékszerver nem érhető el',
     noFriendPlaying: 'Most egyik barátod sem játszik',
     seeAllGames: 'Minden játszma',
     nobodyPlaying: 'Most senki sem játszik',
@@ -1129,6 +1219,7 @@ export const hu: Traduction = {
 
   api: {
     passwordTooShort: 'A jelszó túl rövid (legalább 8 karakter).',
+    illegalMove: 'Szabálytalan lépés.',
   },
 
   qualites: {
@@ -1293,6 +1384,7 @@ export const hu: Traduction = {
     puzzles: 'Feladványok',
     statusCheckmate: 'Sakkmatt',
     filterOnline: 'Online',
+    online: 'elérhető',
     gamesCount: '{n} játszma',
     password: 'Jelszó',
     onlineMeasure: 'Online',

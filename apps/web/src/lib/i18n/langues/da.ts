@@ -251,9 +251,47 @@ export const da: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'For mange handlinger på én gang. Vent lidt.',
+      linkUsed: 'Linket hører til et afsluttet parti. Opret et nyt.',
+      notYourTurn: 'Det er ikke din tur.',
+      flagged: 'Tiden er gået.',
+      illegal: 'Ulovligt træk.',
+      unknown: 'Serveren afviste anmodningen.',
+    },
+    connecting: 'Forbinder til partiet…',
+    serverDown: 'Spilserveren kan ikke nås',
+    reconnecting:
+      'Forbindelsen blev afbrudt, forbinder igen. Din plads er reserveret: du taber kun, hvis modstanderen venter, og aldrig før halvdelen af tiden.',
+    waitingPlayer: 'Venter…',
+    disconnected: 'ikke forbundet',
+    reviewOver: 'Du ser på et tidligere træk. Partiet er slut, ingen hast.',
+    reviewLive: 'Du ser på et tidligere træk. Uret går dog videre.',
+    backToLive: 'Tilbage til partiet',
     hintFailed: 'Der kan ikke beregnes et hint lige nu.',
+    hintAlreadyTold: 'Modstanderen ved det allerede. Bed om et hint mere.',
+    hintWillTell: 'Spørg motoren om det bedste træk. Modstanderen får besked.',
+    hintAria: 'Bed om et hint',
     resignConfirm: 'Vil du opgive partiet?',
+    resignAria: 'Opgiv partiet',
+    drawOffered: 'Modstanderen tilbyder remis.',
+    drawOfferedHint: 'Accepter eller afslå nedenfor.',
+    chat: 'Chat',
+    chatEmpty: 'Sig hej til din modstander.',
+    report: 'Anmeld',
+    reported: 'Anmeldt',
+    block: 'Blokér {nom}',
+    reportedToast: 'Beskeden er anmeldt. Tak: administratoren læser den.',
+    reportFailed: 'Anmeldelsen kunne ikke sendes. Prøv igen.',
+    blockedToast: 'Du ser ikke længere beskeder fra {nom}.',
+    blockedLine: 'Du har blokeret {nom}: beskederne er skjult.',
+    unblock: 'Fjern blokering',
+    chatPlaceholder: 'Besked…',
     chatSend: 'Send',
+    waitingOpponent: 'Venter på modstanderen…',
+    waitingOpponentHint: 'Del sidens adresse. Partiet starter, så snart nogen kommer.',
+    copyLink: 'Kopiér linket',
+    coachPanel: 'Træneren',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const da: Traduction = {
 
   friendGame: {
     title: 'Spil mod nogen',
+    introLive: 'Vælg en betænkningstid, og send et link eller udfordr en kontakt.',
     timeControl: 'Betænkningstid',
+    orOverDays: 'Eller over flere dage',
+    sendLink: 'Send et partilink',
+    sendLinkDetail: 'Et parti med hvem som helst. Modstanderen behøver ingen konto: klik og spil.',
+    yourFriends: 'Dine venner',
+    nobodyYet: 'ingen endnu',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Udfordr',
     yourColour: 'Din farve',
     colourRandom: 'Tilfældig',
     colourWhite: 'Hvid',
     colourBlack: 'Sort',
     ratedLabel: 'Ratet parti',
+    ready: 'Partiet er klar',
+    readyHint: 'Send linket til modstanderen. Partiet starter, når det åbnes.',
+    enterGame: 'Gå til partiet',
     rated: 'Ratet',
+    casual: 'Venskabeligt',
+    shareText: 'Kom og spil et parti!',
+    linkCopied: 'Link kopieret',
+    linkCopiedHint: 'Send det til din modstander.',
     copyFailed: 'Kunne ikke kopiere',
     challengeSent: 'Udfordring sendt til {pseudo}.',
+    started: 'Partiet er startet.',
   },
 
   next: {
@@ -515,13 +570,36 @@ export const da: Traduction = {
 
   level: {
     title: 'Niveautest',
+    intro:
+      'Tolv stillinger, sværere eller lettere efter dine svar. Til sidst et anslået niveau og det, der bringer dig videre.',
+    howItWorks: 'Sådan virker det',
+    how1: 'Én stilling, ét træk og så den næste. Finder du det, bliver den næste sværere, ellers lettere. Intet hint og intet andet forsøg.',
+    how3: 'Testen ændrer hverken din opgaverating eller din Elo. Regn med seks minutter.',
+    start: 'Start testen',
     seeMyTier: 'Se mit trin',
+    loadFailed: 'Stillingen kunne ikke indlæses.',
+    positionOf: 'Stilling {n} af {total}',
+    whiteToPlay: 'Hvid trækker: find det bedste træk.',
+    blackToPlay: 'Sort trækker: find det bedste træk.',
+    found: 'Fundet',
     missed: 'Forbi',
+    theMoveWas: 'Trækket var',
+    nextPosition: 'Næste stilling',
+    seeMyLevel: 'Se mit niveau',
+    whereWeAre: 'Sådan går målingen',
+    yourLevel: 'Dit anslåede niveau',
+    foundOf: '{reussies} / {total} fundet',
+    range: 'mellem {bas} og {haut}',
     yourTier: 'Dit trin',
+    firstOpponentBefore: 'Første foreslåede modstander mod computeren:',
+    whatProgresses: 'Det bringer mig videre nu',
+    playAtThisLevel: 'Spil på dette niveau',
+    retake: 'Tag testen igen',
   },
 
   tier: {
     title: 'Dit trin',
+    retake: 'Tag testen igen',
   },
 
   principles: {
@@ -575,6 +653,7 @@ export const da: Traduction = {
   revoir: {
     nav: 'Mine fejl til genopfriskning',
     navHint: 'Dine egne fejl, tilbage på det rette tidspunkt',
+    next: 'Næste stilling',
     analyse: 'Analysér et parti',
   },
 
@@ -612,6 +691,10 @@ export const da: Traduction = {
     resignConfirm: 'Vil du opgive dette parti?',
     versus: 'mod {nom}',
     gameOver: 'Partiet er slut: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link kopieret',
   },
 
   streak: {
@@ -883,7 +966,12 @@ export const da: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Sådan virker det',
+  },
+
   lesson: {
+    coach: 'Træneren',
     muteCoach: 'Slå trænerens stemme fra',
     unmuteCoach: 'Slå trænerens stemme til',
     previous: 'Forrige',
@@ -920,6 +1008,7 @@ export const da: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link kopieret',
     share: 'Del',
   },
 
@@ -934,6 +1023,7 @@ export const da: Traduction = {
     join: 'deltag',
     intro:
       'Igangværende partier, partier der søger modstander, og det dine venner spiller mod computeren.',
+    serverDown: 'Spilserveren kan ikke nås',
     noFriendPlaying: 'Ingen af dine venner spiller lige nu',
     seeAllGames: 'Se alle partier',
     nobodyPlaying: 'Ingen spiller lige nu',
@@ -1003,6 +1093,7 @@ export const da: Traduction = {
 
   api: {
     passwordTooShort: 'Adgangskoden er for kort (mindst 8 tegn).',
+    illegalMove: 'Ulovligt træk.',
   },
 
   niveaux: {
@@ -1134,6 +1225,7 @@ export const da: Traduction = {
     paceClassical: 'Klassisk',
     puzzles: 'Skakopgaver',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: '{n} partier',
     password: 'Adgangskode',
     onlineMeasure: 'Online',

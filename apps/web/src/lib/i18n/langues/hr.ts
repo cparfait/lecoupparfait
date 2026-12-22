@@ -251,9 +251,47 @@ export const hr: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Previše radnji odjednom. Pričekaj malo.',
+      linkUsed: 'Ova je poveznica od završene partije. Napravi novu.',
+      notYourTurn: 'Nisi na potezu.',
+      flagged: 'Vrijeme je isteklo.',
+      illegal: 'Nedopušten potez.',
+      unknown: 'Poslužitelj je odbio zahtjev.',
+    },
+    connecting: 'Povezivanje s partijom…',
+    serverDown: 'Poslužitelj igre nije dostupan',
+    reconnecting:
+      'Veza je prekinuta, ponovno povezivanje. Mjesto ti je sačuvano: gubiš samo ako protivnik čeka, i ne prije polovice vremena.',
+    waitingPlayer: 'Čekanje…',
+    disconnected: 'nije na mreži',
+    reviewOver: 'Gledaš raniji potez. Partija je gotova, nema žurbe.',
+    reviewLive: 'Gledaš raniji potez. Sat ipak i dalje teče.',
+    backToLive: 'Natrag na partiju',
     hintFailed: 'Trenutačno nije moguće izračunati savjet.',
+    hintAlreadyTold: 'Protivnik već zna. Zatraži još jednu pomoć.',
+    hintWillTell: 'Pitaj motor za najbolji potez. Protivnik će dobiti obavijest.',
+    hintAria: 'Zatraži pomoć',
     resignConfirm: 'Predati partiju?',
+    resignAria: 'Predaj partiju',
+    drawOffered: 'Protivnik nudi remi.',
+    drawOfferedHint: 'Prihvati ili odbij ispod.',
+    chat: 'Razgovor',
+    chatEmpty: 'Pozdravi protivnika.',
+    report: 'Prijavi',
+    reported: 'Prijavljeno',
+    block: 'Blokiraj: {nom}',
+    reportedToast: 'Poruka je prijavljena. Hvala: administrator će je pročitati.',
+    reportFailed: 'Prijava nije poslana. Pokušaj ponovno.',
+    blockedToast: 'Više nećeš vidjeti poruke od: {nom}.',
+    blockedLine: 'Blokirano: {nom}. Poruke su skrivene.',
+    unblock: 'Odblokiraj',
+    chatPlaceholder: 'Poruka…',
     chatSend: 'Pošalji',
+    waitingOpponent: 'Čeka se protivnik…',
+    waitingOpponentHint: 'Podijeli adresu ove stranice. Partija počinje čim protivnik stigne.',
+    copyLink: 'Kopiraj poveznicu',
+    coachPanel: 'Trener',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const hr: Traduction = {
 
   friendGame: {
     title: 'Igraj protiv nekoga',
+    introLive: 'Odaberi tempo pa pošalji poveznicu ili izazovi nekoga iz kontakata.',
     timeControl: 'Tempo igre',
+    orOverDays: 'Ili tijekom više dana',
+    sendLink: 'Pošalji poveznicu za partiju',
+    sendLinkDetail: 'Partija s bilo kim. Protivniku ne treba račun: klikne i igra.',
+    yourFriends: 'Tvoji prijatelji',
+    nobodyYet: 'još nikog',
+    online: 'na mreži',
+    offline: 'izvan mreže',
+    challenge: 'Izazovi',
     yourColour: 'Tvoja boja',
     colourRandom: 'Nasumično',
     colourWhite: 'Bijeli',
     colourBlack: 'Crni',
     ratedLabel: 'Rejtingirana partija',
+    ready: 'Partija je spremna',
+    readyHint: 'Pošalji ovu poveznicu protivniku. Partija počinje čim je otvori.',
+    enterGame: 'Uđi u partiju',
     rated: 'Rejtingirana',
+    casual: 'Prijateljska',
+    shareText: 'Dođi odigrati partiju!',
+    linkCopied: 'Poveznica je kopirana',
+    linkCopiedHint: 'Pošalji je protivniku.',
     copyFailed: 'Kopiranje nije uspjelo',
     challengeSent: 'Izazov je poslan: {pseudo}.',
+    started: 'Partija je počela.',
   },
 
   next: {
@@ -514,13 +569,36 @@ export const hr: Traduction = {
 
   level: {
     title: 'Test razine',
+    intro:
+      'Dvanaest pozicija, težih ili lakših prema odgovorima. Na kraju procijenjena razina i ono što ti pomaže napredovati.',
+    howItWorks: 'Kako funkcionira',
+    how1: 'Jedna pozicija, jedan potez, pa sljedeća. Ako ga nađeš, sljedeća je teža, inače lakša. Bez pomoći i drugog pokušaja.',
+    how3: 'Test ne mijenja ni rejting zadataka ni tvoj Elo. Traje šest minuta.',
+    start: 'Započni test',
     seeMyTier: 'Pogledaj moj stupanj',
+    loadFailed: 'Pozicija se nije učitala.',
+    positionOf: 'Pozicija {n} od {total}',
+    whiteToPlay: 'Bijeli je na potezu: nađi najbolji potez.',
+    blackToPlay: 'Crni je na potezu: nađi najbolji potez.',
+    found: 'Pronađeno',
     missed: 'Promašaj',
+    theMoveWas: 'Točan potez:',
+    nextPosition: 'Sljedeća pozicija',
+    seeMyLevel: 'Pogledaj moju razinu',
+    whereWeAre: 'Kako ide mjerenje',
+    yourLevel: 'Tvoja procijenjena razina',
+    foundOf: '{reussies} / {total} pronađeno',
+    range: 'između {bas} i {haut}',
     yourTier: 'Tvoj stupanj',
+    firstOpponentBefore: 'Prvi predloženi protivnik protiv računala:',
+    whatProgresses: 'Što mi sada pomaže',
+    playAtThisLevel: 'Igraj na ovoj razini',
+    retake: 'Ponovi test',
   },
 
   tier: {
     title: 'Tvoj stupanj',
+    retake: 'Ponovi test',
   },
 
   principles: {
@@ -574,6 +652,7 @@ export const hr: Traduction = {
   revoir: {
     nav: 'Moje pogreške za ponavljanje',
     navHint: 'Tvoje vlastite pogreške, ponovno u pravom trenutku',
+    next: 'Sljedeća pozicija',
     analyse: 'Analiziraj partiju',
   },
 
@@ -611,6 +690,10 @@ export const hr: Traduction = {
     resignConfirm: 'Predati ovu partiju?',
     versus: 'protivnik: {nom}',
     gameOver: 'Partija je završena: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Poveznica je kopirana',
   },
 
   streak: {
@@ -882,7 +965,12 @@ export const hr: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Kako funkcionira',
+  },
+
   lesson: {
+    coach: 'Trener',
     muteCoach: 'Utišaj trenera',
     unmuteCoach: 'Uključi glas trenera',
     previous: 'Prethodno',
@@ -919,6 +1007,7 @@ export const hr: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Poveznica je kopirana',
     share: 'Podijeli',
   },
 
@@ -932,6 +1021,7 @@ export const hr: Traduction = {
   watch: {
     join: 'pridruži se',
     intro: 'Partije u tijeku, partije koje traže protivnika i igre prijatelja protiv računala.',
+    serverDown: 'Poslužitelj igre nije dostupan',
     noFriendPlaying: 'Nitko od prijatelja sada ne igra',
     seeAllGames: 'Pogledaj sve partije',
     nobodyPlaying: 'Sada nitko ne igra',
@@ -1001,6 +1091,7 @@ export const hr: Traduction = {
 
   api: {
     passwordTooShort: 'Lozinka je prekratka (najmanje 8 znakova).',
+    illegalMove: 'Nedopušten potez.',
   },
 
   niveaux: {
@@ -1132,6 +1223,7 @@ export const hr: Traduction = {
     paceClassical: 'Klasični',
     puzzles: 'Problemi',
     filterOnline: 'Na mreži',
+    online: 'na mreži',
     gamesCount: 'Partije: {n}',
     password: 'Lozinka',
     onlineMeasure: 'Na mreži',

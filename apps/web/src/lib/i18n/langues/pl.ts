@@ -280,9 +280,48 @@ export const pl: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Za dużo działań naraz. Poczekaj chwilę.',
+      linkUsed: 'Ten link należy do zakończonej partii. Utwórz nową.',
+      notYourTurn: 'To nie twój ruch.',
+      flagged: 'Czas minął.',
+      illegal: 'Niedozwolony ruch.',
+      unknown: 'Serwer odrzucił żądanie.',
+    },
+    connecting: 'Łączenie z partią…',
+    serverDown: 'Serwer gry nieosiągalny',
+    reconnecting:
+      'Utracono połączenie, łączymy ponownie. Twoje miejsce czeka: przegrasz tylko, gdy rywal czeka, i nie przed połową czasu.',
+    waitingPlayer: 'Oczekiwanie…',
+    disconnected: 'rozłączono',
+    reviewOver: 'Oglądasz wcześniejszy ruch. Partia się skończyła, bez pośpiechu.',
+    reviewLive: 'Oglądasz wcześniejszy ruch. Zegar jednak dalej chodzi.',
+    backToLive: 'Wróć na żywo',
     hintFailed: 'Nie można teraz obliczyć podpowiedzi.',
+    hintAlreadyTold: 'Rywal już o tym wie. Poproś o kolejną podpowiedź.',
+    hintWillTell: 'Zapytaj silnik o najlepszy ruch. Rywal się o tym dowie.',
+    hintAria: 'Poproś o podpowiedź',
     resignConfirm: 'Poddać partię?',
+    resignAria: 'Poddaj partię',
+    drawOffered: 'Rywal proponuje remis.',
+    drawOfferedHint: 'Przyjmij lub odrzuć poniżej.',
+    chat: 'Czat',
+    chatEmpty: 'Przywitaj się z rywalem.',
+    report: 'Zgłoś',
+    reported: 'Zgłoszono',
+    block: 'Zablokuj: {nom}',
+    reportedToast: 'Wiadomość zgłoszona. Dziękujemy: administrator ją przeczyta.',
+    reportFailed: 'Nie udało się wysłać zgłoszenia. Spróbuj ponownie.',
+    blockedToast: 'Nie zobaczysz już wiadomości od: {nom}.',
+    blockedLine: 'Blokada: {nom}. Wiadomości są ukryte.',
+    unblock: 'Odblokuj',
+    chatPlaceholder: 'Wiadomość…',
     chatSend: 'Wyślij',
+    waitingOpponent: 'Czekamy na rywala…',
+    waitingOpponentHint:
+      'Udostępnij adres tej strony. Partia zacznie się, gdy tylko rywal dołączy.',
+    copyLink: 'Skopiuj link',
+    coachPanel: 'Trener',
   },
 
   appariement: {
@@ -292,15 +331,32 @@ export const pl: Traduction = {
 
   friendGame: {
     title: 'Zagraj z kimś',
+    introLive: 'Wybierz tempo, a potem wyślij link lub rzuć wyzwanie komuś z kontaktów.',
     timeControl: 'Tempo gry',
+    orOverDays: 'Albo przez kilka dni',
+    sendLink: 'Wyślij link do partii',
+    sendLinkDetail: 'Partia z kimkolwiek. Rywal nie potrzebuje konta: klika i gra.',
+    yourFriends: 'Twoi znajomi',
+    nobodyYet: 'jeszcze nikogo',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Wyzwij',
     yourColour: 'Twój kolor',
     colourRandom: 'Losowo',
     colourWhite: 'Białe',
     colourBlack: 'Czarne',
     ratedLabel: 'Partia rankingowa',
+    ready: 'Partia jest gotowa',
+    readyHint: 'Wyślij ten link rywalowi. Partia zacznie się, gdy go otworzy.',
+    enterGame: 'Wejdź do partii',
     rated: 'Rankingowa',
+    casual: 'Towarzyska',
+    shareText: 'Zagrajmy partię!',
+    linkCopied: 'Link skopiowany',
+    linkCopiedHint: 'Wyślij go rywalowi.',
     copyFailed: 'Nie udało się skopiować',
     challengeSent: 'Wysłano wyzwanie: {pseudo}.',
+    started: 'Partia rozpoczęta.',
   },
 
   next: {
@@ -599,13 +655,36 @@ export const pl: Traduction = {
 
   level: {
     title: 'Test poziomu',
+    intro:
+      'Dwanaście pozycji, trudniejszych lub łatwiejszych zależnie od odpowiedzi. Na końcu szacowany poziom i to, co ci pomoże.',
+    howItWorks: 'Jak to działa',
+    how1: 'Jedna pozycja, jeden ruch i dalej. Trafisz: następna będzie trudniejsza, inaczej łatwiejsza. Bez podpowiedzi i drugiej próby.',
+    how3: 'Test nie zmienia rankingu zadań ani Elo. Zajmie sześć minut.',
+    start: 'Zacznij test',
     seeMyTier: 'Zobacz mój poziom',
+    loadFailed: 'Nie udało się wczytać pozycji.',
+    positionOf: 'Pozycja {n} z {total}',
+    whiteToPlay: 'Ruch białych: znajdź najlepszy ruch.',
+    blackToPlay: 'Ruch czarnych: znajdź najlepszy ruch.',
+    found: 'Znaleziono',
     missed: 'Pudło',
+    theMoveWas: 'Właściwy ruch:',
+    nextPosition: 'Następna pozycja',
+    seeMyLevel: 'Zobacz mój poziom',
+    whereWeAre: 'Jak idzie pomiar',
+    yourLevel: 'Twój szacowany poziom',
+    foundOf: '{reussies} / {total} znalezionych',
+    range: 'między {bas} a {haut}',
     yourTier: 'Twój poziom',
+    firstOpponentBefore: 'Pierwszy proponowany rywal z komputera:',
+    whatProgresses: 'Co teraz da mi postęp',
+    playAtThisLevel: 'Graj na tym poziomie',
+    retake: 'Powtórz test',
   },
 
   tier: {
     title: 'Twój poziom',
+    retake: 'Powtórz test',
   },
 
   principles: {
@@ -669,6 +748,7 @@ export const pl: Traduction = {
   revoir: {
     nav: 'Moje błędy do powtórki',
     navHint: 'Twoje własne błędy, przypomniane we właściwej chwili',
+    next: 'Następna pozycja',
     analyse: 'Przeanalizuj partię',
   },
 
@@ -706,6 +786,10 @@ export const pl: Traduction = {
     resignConfirm: 'Poddać tę partię?',
     versus: 'przeciwnik: {nom}',
     gameOver: 'Koniec partii: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link skopiowany',
   },
 
   streak: {
@@ -1007,7 +1091,12 @@ export const pl: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Jak to działa',
+  },
+
   lesson: {
+    coach: 'Trener',
     muteCoach: 'Wycisz trenera',
     unmuteCoach: 'Włącz głos trenera',
     previous: 'Poprzedni',
@@ -1046,6 +1135,7 @@ export const pl: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link skopiowany',
     share: 'Udostępnij',
   },
 
@@ -1059,6 +1149,7 @@ export const pl: Traduction = {
   watch: {
     join: 'dołącz',
     intro: 'Trwające partie, partie szukające przeciwnika i gry znajomych z komputerem.',
+    serverDown: 'Serwer gry nieosiągalny',
     noFriendPlaying: 'Nikt ze znajomych teraz nie gra',
     seeAllGames: 'Zobacz wszystkie partie',
     nobodyPlaying: 'Nikt teraz nie gra',
@@ -1129,6 +1220,7 @@ export const pl: Traduction = {
 
   api: {
     passwordTooShort: 'Hasło za krótkie (minimum 8 znaków).',
+    illegalMove: 'Niedozwolony ruch.',
   },
 
   qualites: {
@@ -1293,6 +1385,7 @@ export const pl: Traduction = {
     puzzles: 'Zadania',
     statusCheckmate: 'Mat',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: 'Partie: {n}',
     password: 'Hasło',
     onlineMeasure: 'Online',

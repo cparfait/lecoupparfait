@@ -277,9 +277,47 @@ export const ar: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'إجراءات كثيرة دفعة واحدة. انتظر قليلًا.',
+      linkUsed: 'هذا الرابط لمباراة منتهية. أنشئ مباراة جديدة.',
+      notYourTurn: 'ليس دورك.',
+      flagged: 'انتهى الوقت.',
+      illegal: 'نقلة غير قانونية.',
+      unknown: 'رفض الخادم الطلب.',
+    },
+    connecting: 'جارٍ الاتصال بالمباراة…',
+    serverDown: 'خادم اللعب غير متاح',
+    reconnecting:
+      'انقطع الاتصال، جارٍ إعادة الاتصال. مكانك محفوظ: لا تخسر إلا إذا كان الخصم ينتظر، وليس قبل نصف الوقت.',
+    waitingPlayer: 'في الانتظار…',
+    disconnected: 'غير متصل',
+    reviewOver: 'أنت تشاهد نقلة سابقة. انتهت المباراة، لا داعي للعجلة.',
+    reviewLive: 'أنت تشاهد نقلة سابقة. لكن الساعة مستمرة.',
+    backToLive: 'العودة إلى المباشر',
     hintFailed: 'يتعذّر حساب تلميح الآن.',
+    hintAlreadyTold: 'خصمك على علم بذلك. اطلب تلميحًا آخر.',
+    hintWillTell: 'اسأل المحرك عن أفضل نقلة. سيتم إعلام خصمك.',
+    hintAria: 'طلب تلميح',
     resignConfirm: 'هل تريد الانسحاب من المباراة؟',
+    resignAria: 'الاستسلام',
+    drawOffered: 'الخصم يعرض التعادل.',
+    drawOfferedHint: 'اقبل أو ارفض أدناه.',
+    chat: 'الدردشة',
+    chatEmpty: 'ألقِ التحية على خصمك.',
+    report: 'إبلاغ',
+    reported: 'تم الإبلاغ',
+    block: 'حظر {nom}',
+    reportedToast: 'تم الإبلاغ عن الرسالة. شكرًا: سيقرؤها المشرف.',
+    reportFailed: 'تعذر إرسال البلاغ. حاول مجددًا.',
+    blockedToast: 'لن ترى رسائل {nom} بعد الآن.',
+    blockedLine: 'حظرت {nom}: الرسائل مخفية.',
+    unblock: 'إلغاء الحظر',
+    chatPlaceholder: 'رسالة…',
     chatSend: 'إرسال',
+    waitingOpponent: 'في انتظار الخصم…',
+    waitingOpponentHint: 'شارك عنوان هذه الصفحة. تبدأ المباراة فور وصول الخصم.',
+    copyLink: 'نسخ الرابط',
+    coachPanel: 'المدرب',
   },
 
   appariement: {
@@ -289,15 +327,32 @@ export const ar: Traduction = {
 
   friendGame: {
     title: 'العب ضد شخص',
+    introLive: 'اختر الوقت ثم أرسل رابطًا أو تحدَّ أحد جهات الاتصال.',
     timeControl: 'التوقيت',
+    orOverDays: 'أو على عدة أيام',
+    sendLink: 'إرسال رابط مباراة',
+    sendLinkDetail: 'مباراة مع أي شخص. لا يحتاج الخصم إلى حساب: ينقر ويلعب.',
+    yourFriends: 'أصدقاؤك',
+    nobodyYet: 'لا أحد بعد',
+    online: 'متصل',
+    offline: 'غير متصل',
+    challenge: 'تحدٍّ',
     yourColour: 'لونك',
     colourRandom: 'عشوائي',
     colourWhite: 'الأبيض',
     colourBlack: 'الأسود',
     ratedLabel: 'مباراة مصنّفة',
+    ready: 'المباراة جاهزة',
+    readyHint: 'أرسل هذا الرابط إلى خصمك. تبدأ المباراة فور فتحه.',
+    enterGame: 'دخول المباراة',
     rated: 'مصنّفة',
+    casual: 'ودية',
+    shareText: 'تعال نلعب مباراة!',
+    linkCopied: 'تم نسخ الرابط',
+    linkCopiedHint: 'أرسله إلى خصمك.',
     copyFailed: 'تعذّر النسخ',
     challengeSent: 'أُرسل التحدي إلى {pseudo}.',
+    started: 'بدأت المباراة.',
   },
 
   next: {
@@ -594,13 +649,36 @@ export const ar: Traduction = {
 
   level: {
     title: 'اختبار المستوى',
+    intro:
+      'اثنا عشر وضعًا، أصعب أو أسهل حسب إجاباتك. وفي النهاية مستوى تقديري وما يساعدك على التقدم.',
+    howItWorks: 'كيف يعمل',
+    how1: 'وضع واحد ونقلة واحدة ثم التالي. إن وجدتها كان التالي أصعب، وإلا أسهل. بلا تلميح ولا محاولة ثانية.',
+    how3: 'لا يغيّر الاختبار تقييم الألغاز ولا إيلو. يستغرق ست دقائق.',
+    start: 'بدء الاختبار',
     seeMyTier: 'عرض مرحلتي',
+    loadFailed: 'تعذر تحميل الوضع.',
+    positionOf: 'الوضع {n} من {total}',
+    whiteToPlay: 'الدور للأبيض: جد أفضل نقلة.',
+    blackToPlay: 'الدور للأسود: جد أفضل نقلة.',
+    found: 'وجدتها',
     missed: 'لم تُصب',
+    theMoveWas: 'النقلة كانت',
+    nextPosition: 'الوضع التالي',
+    seeMyLevel: 'عرض مستواي',
+    whereWeAre: 'سير القياس',
+    yourLevel: 'مستواك التقديري',
+    foundOf: '{reussies} / {total} صحيحة',
+    range: 'بين {bas} و{haut}',
     yourTier: 'مرحلتك',
+    firstOpponentBefore: 'أول خصم مقترح ضد الحاسوب:',
+    whatProgresses: 'ما يساعدني على التقدم الآن',
+    playAtThisLevel: 'اللعب بهذا المستوى',
+    retake: 'إعادة الاختبار',
   },
 
   tier: {
     title: 'مرحلتك',
+    retake: 'إعادة الاختبار',
   },
 
   principles: {
@@ -664,6 +742,7 @@ export const ar: Traduction = {
   revoir: {
     nav: 'أخطائي للمراجعة',
     navHint: 'أخطاؤك أنت، تعود في الوقت المناسب',
+    next: 'الوضع التالي',
     analyse: 'حلّل مباراة',
   },
 
@@ -701,6 +780,10 @@ export const ar: Traduction = {
     resignConfirm: 'هل تنسحب من هذه المباراة؟',
     versus: 'ضد {nom}',
     gameOver: 'انتهت المباراة: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'تم نسخ الرابط',
   },
 
   streak: {
@@ -1002,7 +1085,12 @@ export const ar: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'كيف يعمل',
+  },
+
   lesson: {
+    coach: 'المدرب',
     muteCoach: 'كتم صوت المدرب',
     unmuteCoach: 'تشغيل صوت المدرب',
     previous: 'السابق',
@@ -1041,6 +1129,7 @@ export const ar: Traduction = {
   },
 
   studies: {
+    copiedShort: 'تم نسخ الرابط',
     share: 'مشاركة',
   },
 
@@ -1054,6 +1143,7 @@ export const ar: Traduction = {
   watch: {
     join: 'انضمام',
     intro: 'المباريات الجارية، والتي تبحث عن خصم، وما يلعبه أصدقاؤك ضد الحاسوب.',
+    serverDown: 'خادم اللعب غير متاح',
     noFriendPlaying: 'لا أحد من أصدقائك يلعب الآن',
     seeAllGames: 'عرض كل المباريات',
     nobodyPlaying: 'لا أحد يلعب الآن',
@@ -1124,6 +1214,7 @@ export const ar: Traduction = {
 
   api: {
     passwordTooShort: 'كلمة السر قصيرة جدًا (8 محارف على الأقل).',
+    illegalMove: 'نقلة غير قانونية.',
   },
 
   qualites: {
@@ -1288,6 +1379,7 @@ export const ar: Traduction = {
     puzzles: 'الألغاز',
     statusCheckmate: 'كش مات',
     filterOnline: 'متصل',
+    online: 'متصل',
     gamesCount: 'المباريات: {n}',
     password: 'كلمة السر',
     onlineMeasure: 'متصل',

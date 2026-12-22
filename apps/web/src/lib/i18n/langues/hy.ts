@@ -251,9 +251,47 @@ export const hy: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Չափազանց շատ գործողություն միանգամից։ Մի փոքր սպասիր։',
+      linkUsed: 'Այս հղումը ավարտված պարտիայի է։ Ստեղծիր նորը։',
+      notYourTurn: 'Քո հերթը չէ։',
+      flagged: 'Ժամանակը սպառվեց։',
+      illegal: 'Անթույլատրելի քայլ։',
+      unknown: 'Սերվերը մերժեց հարցումը։',
+    },
+    connecting: 'Միացում պարտիային…',
+    serverDown: 'Խաղի սերվերը հասանելի չէ',
+    reconnecting:
+      'Կապն ընդհատվեց, վերամիանում ենք։ Տեղդ պահված է․ պարտվում ես միայն, եթե մրցակիցը սպասում է, և ոչ շուտ, քան ժամանակի կեսը։',
+    waitingPlayer: 'Սպասում…',
+    disconnected: 'կապ չկա',
+    reviewOver: 'Դու նայում ես նախորդ քայլերից մեկին։ Պարտիան ավարտված է, շտապելու կարիք չկա։',
+    reviewLive: 'Դու նայում ես նախորդ քայլերից մեկին։ Ժամացույցը շարունակում է աշխատել։',
+    backToLive: 'Վերադառնալ պարտիային',
     hintFailed: 'Այս պահին հնարավոր չէ հուշում հաշվարկել։',
+    hintAlreadyTold: 'Մրցակիցն արդեն գիտի։ Եվս մեկ հուշում խնդրիր։',
+    hintWillTell: 'Շարժիչից հարցրու լավագույն քայլը։ Մրցակիցը կտեղեկացվի։',
+    hintAria: 'Հուշում խնդրել',
     resignConfirm: 'Հանձնե՞լ պարտիան',
+    resignAria: 'Հանձնվել',
+    drawOffered: 'Մրցակիցը ոչ-ոքի է առաջարկում։',
+    drawOfferedHint: 'Ընդունիր կամ մերժիր ներքևում։',
+    chat: 'Զրույց',
+    chatEmpty: 'Բարևիր մրցակցիդ։',
+    report: 'Բողոքել',
+    reported: 'Բողոքն ուղարկված է',
+    block: 'Արգելափակել՝ {nom}',
+    reportedToast: 'Բողոքն ուղարկված է։ Շնորհակալություն, ադմինիստրատորը կկարդա այն։',
+    reportFailed: 'Բողոքը չուղարկվեց։ Նորից փորձիր։',
+    blockedToast: 'Այլևս չես տեսնի հաղորդագրություններ՝ {nom}։',
+    blockedLine: 'Արգելափակված է՝ {nom}։ Հաղորդագրությունները թաքցված են։',
+    unblock: 'Ապաարգելափակել',
+    chatPlaceholder: 'Հաղորդագրություն…',
     chatSend: 'Ուղարկել',
+    waitingOpponent: 'Սպասում ենք մրցակցին…',
+    waitingOpponentHint: 'Կիսվիր այս էջի հասցեով։ Պարտիան կսկսվի, հենց որ մրցակիցը գա։',
+    copyLink: 'Պատճենել հղումը',
+    coachPanel: 'Մարզիչը',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const hy: Traduction = {
 
   friendGame: {
     title: 'Խաղալ մեկի դեմ',
+    introLive: 'Ընտրիր ժամանակը, ապա ուղարկիր հղում կամ մարտահրավեր նետիր կոնտակտիդ։',
     timeControl: 'Ժամանակի հսկողություն',
+    orOverDays: 'Կամ մի քանի օրում',
+    sendLink: 'Ուղարկել պարտիայի հղում',
+    sendLinkDetail: 'Պարտիա ում հետ ուզես։ Մրցակցին հաշիվ պետք չէ․ սեղմում է և խաղում։',
+    yourFriends: 'Քո ընկերները',
+    nobodyYet: 'դեռ ոչ ոք',
+    online: 'առցանց',
+    offline: 'անցանց',
+    challenge: 'Մարտահրավեր',
     yourColour: 'Քո գույնը',
     colourRandom: 'Վիճակով',
     colourWhite: 'Սպիտակ',
     colourBlack: 'Սև',
     ratedLabel: 'Վարկանիշային պարտիա',
+    ready: 'Պարտիան պատրաստ է',
+    readyHint: 'Ուղարկիր այս հղումը մրցակցիդ։ Պարտիան կսկսվի, երբ նա բացի այն։',
+    enterGame: 'Մտնել պարտիա',
     rated: 'Վարկանիշային',
+    casual: 'Ընկերական',
+    shareText: 'Արի մի պարտիա խաղանք։',
+    linkCopied: 'Հղումը պատճենված է',
+    linkCopiedHint: 'Ուղարկիր այն մրցակցիդ։',
     copyFailed: 'Չհաջողվեց պատճենել',
     challengeSent: 'Մարտահրավերն ուղարկված է՝ {pseudo}։',
+    started: 'Պարտիան սկսվեց։',
   },
 
   next: {
@@ -513,13 +568,36 @@ export const hy: Traduction = {
 
   level: {
     title: 'Մակարդակի թեստ',
+    intro:
+      'Տասներկու դիրք՝ ավելի բարդ կամ հեշտ, ըստ պատասխաններիդ։ Վերջում՝ մոտավոր մակարդակ և այն, ինչ կօգնի առաջադիմել։',
+    howItWorks: 'Ինչպես է աշխատում',
+    how1: 'Մեկ դիրք, մեկ քայլ, և հաջորդը։ Եթե գտնես, հաջորդն ավելի բարդ է, եթե ոչ՝ ավելի հեշտ։ Առանց հուշման և երկրորդ փորձի։',
+    how3: 'Թեստը չի փոխում ո՛չ խնդիրների վարկանիշը, ո՛չ Էլոն։ Տևում է վեց րոպե։',
+    start: 'Սկսել թեստը',
     seeMyTier: 'Տեսնել իմ աստիճանը',
+    loadFailed: 'Դիրքը չբեռնվեց։',
+    positionOf: 'Դիրք {n}՝ {total}-ից',
+    whiteToPlay: 'Սպիտակների քայլն է․ գտիր լավագույնը։',
+    blackToPlay: 'Սևերի քայլն է․ գտիր լավագույնը։',
+    found: 'Գտնված է',
     missed: 'Վրիպում',
+    theMoveWas: 'Ճիշտ քայլը՝',
+    nextPosition: 'Հաջորդ դիրքը',
+    seeMyLevel: 'Տեսնել իմ մակարդակը',
+    whereWeAre: 'Չափման ընթացքը',
+    yourLevel: 'Քո մոտավոր մակարդակը',
+    foundOf: '{reussies} / {total} գտնված',
+    range: '{bas}–{haut} միջակայքում',
     yourTier: 'Քո աստիճանը',
+    firstOpponentBefore: 'Համակարգչի առաջին առաջարկվող մրցակիցը՝',
+    whatProgresses: 'Ինչն է հիմա ինձ օգնում',
+    playAtThisLevel: 'Խաղալ այս մակարդակով',
+    retake: 'Կրկնել թեստը',
   },
 
   tier: {
     title: 'Քո աստիճանը',
+    retake: 'Կրկնել թեստը',
   },
 
   principles: {
@@ -573,6 +651,7 @@ export const hy: Traduction = {
   revoir: {
     nav: 'Կրկնելու իմ սխալները',
     navHint: 'Քո սեփական սխալները՝ նորից ճիշտ պահին',
+    next: 'Հաջորդ դիրքը',
     analyse: 'Վերլուծել պարտիա',
   },
 
@@ -610,6 +689,10 @@ export const hy: Traduction = {
     resignConfirm: 'Հանձնե՞լ այս պարտիան',
     versus: 'մրցակից՝ {nom}',
     gameOver: 'Պարտիան ավարտված է՝ {resultat}։',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Հղումը պատճենված է',
   },
 
   streak: {
@@ -883,7 +966,12 @@ export const hy: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Ինչպես է աշխատում',
+  },
+
   lesson: {
+    coach: 'Մարզիչը',
     muteCoach: 'Լռեցնել մարզիչին',
     unmuteCoach: 'Միացնել մարզչի ձայնը',
     previous: 'Նախորդը',
@@ -920,6 +1008,7 @@ export const hy: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Հղումը պատճենված է',
     share: 'Կիսվել',
   },
 
@@ -933,6 +1022,7 @@ export const hy: Traduction = {
   watch: {
     join: 'միանալ',
     intro: 'Ընթացիկ պարտիաները, մրցակից փնտրողները և ընկերներիդ խաղերը համակարգչի դեմ։',
+    serverDown: 'Խաղի սերվերը հասանելի չէ',
     noFriendPlaying: 'Ընկերներիցդ ոչ ոք հիմա չի խաղում',
     seeAllGames: 'Տեսնել բոլոր պարտիաները',
     nobodyPlaying: 'Հիմա ոչ ոք չի խաղում',
@@ -1002,6 +1092,7 @@ export const hy: Traduction = {
 
   api: {
     passwordTooShort: 'Գաղտնաբառը շատ կարճ է (առնվազն 8 նիշ)։',
+    illegalMove: 'Անթույլատրելի քայլ։',
   },
 
   niveaux: {
@@ -1133,6 +1224,7 @@ export const hy: Traduction = {
     paceClassical: 'Դասական',
     puzzles: 'Խնդիրներ',
     filterOnline: 'Առցանց',
+    online: 'առցանց',
     gamesCount: '{n} պարտիա',
     password: 'Գաղտնաբառ',
     onlineMeasure: 'Առցանց',

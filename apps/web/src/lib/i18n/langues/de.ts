@@ -284,9 +284,48 @@ export const de: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Zu viele Aktionen auf einmal. Warte kurz.',
+      linkUsed: 'Dieser Link gehört zu einer beendeten Partie. Erstelle eine neue.',
+      notYourTurn: 'Du bist nicht am Zug.',
+      flagged: 'Die Zeit ist abgelaufen.',
+      illegal: 'Unzulässiger Zug.',
+      unknown: 'Der Server hat die Anfrage abgelehnt.',
+    },
+    connecting: 'Verbindung zur Partie…',
+    serverDown: 'Spielserver nicht erreichbar',
+    reconnecting:
+      'Verbindung verloren, neuer Versuch. Dein Platz bleibt frei: Du verlierst nur, wenn dein Gegenüber wartet, und nie vor der halben Bedenkzeit.',
+    waitingPlayer: 'Warten…',
+    disconnected: 'getrennt',
+    reviewOver: 'Du siehst einen früheren Zug. Die Partie ist vorbei, keine Eile.',
+    reviewLive: 'Du siehst einen früheren Zug. Die Uhr läuft weiter.',
+    backToLive: 'Zurück zur Partie',
     hintFailed: 'Gerade lässt sich kein Tipp berechnen.',
+    hintAlreadyTold: 'Dein Gegenüber weiß schon Bescheid. Fordere einen weiteren Tipp an.',
+    hintWillTell: 'Frag die Engine nach dem besten Zug. Dein Gegenüber wird informiert.',
+    hintAria: 'Tipp anfordern',
     resignConfirm: 'Partie aufgeben?',
+    resignAria: 'Partie aufgeben',
+    drawOffered: 'Dein Gegenüber bietet Remis an.',
+    drawOfferedHint: 'Unten annehmen oder ablehnen.',
+    chat: 'Chat',
+    chatEmpty: 'Sag deinem Gegenüber Hallo.',
+    report: 'Melden',
+    reported: 'Gemeldet',
+    block: '{nom} blockieren',
+    reportedToast: 'Nachricht gemeldet. Danke: Die Verwaltung liest sie.',
+    reportFailed: 'Die Meldung konnte nicht gesendet werden. Versuch es noch einmal.',
+    blockedToast: 'Du siehst keine Nachrichten von {nom} mehr.',
+    blockedLine: '{nom} ist blockiert: Die Nachrichten sind ausgeblendet.',
+    unblock: 'Freigeben',
+    chatPlaceholder: 'Nachricht…',
     chatSend: 'Senden',
+    waitingOpponent: 'Warten auf dein Gegenüber…',
+    waitingOpponentHint:
+      'Teile die Adresse dieser Seite. Die Partie beginnt, sobald jemand dazukommt.',
+    copyLink: 'Link kopieren',
+    coachPanel: 'Der Trainer',
   },
 
   appariement: {
@@ -296,15 +335,33 @@ export const de: Traduction = {
 
   friendGame: {
     title: 'Gegen jemanden spielen',
+    introLive: 'Wähle eine Bedenkzeit, dann sende einen Link oder fordere einen Kontakt heraus.',
     timeControl: 'Bedenkzeit',
+    orOverDays: 'Oder über mehrere Tage',
+    sendLink: 'Partie-Link senden',
+    sendLinkDetail:
+      'Eine Partie mit wem du willst. Ein Konto ist nicht nötig: klicken und spielen.',
+    yourFriends: 'Deine Freunde',
+    nobodyYet: 'noch niemand',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Herausfordern',
     yourColour: 'Deine Farbe',
     colourRandom: 'Zufall',
     colourWhite: 'Weiß',
     colourBlack: 'Schwarz',
     ratedLabel: 'Gewertete Partie',
+    ready: 'Die Partie ist bereit',
+    readyHint: 'Sende diesen Link. Die Partie beginnt, sobald er geöffnet wird.',
+    enterGame: 'Zur Partie',
     rated: 'Gewertet',
+    casual: 'Freie Partie',
+    shareText: 'Komm, spiel eine Partie!',
+    linkCopied: 'Link kopiert',
+    linkCopiedHint: 'Sende ihn deinem Gegenüber.',
     copyFailed: 'Kopieren nicht möglich',
     challengeSent: 'Herausforderung an {pseudo} gesendet.',
+    started: 'Partie gestartet.',
   },
 
   next: {
@@ -604,13 +661,36 @@ export const de: Traduction = {
 
   level: {
     title: 'Einstufungstest',
+    intro:
+      'Zwölf Stellungen, je nach Antwort schwerer oder leichter. Am Ende stehen ein geschätztes Niveau und das, was dich weiterbringt.',
+    howItWorks: 'So funktioniert es',
+    how1: 'Eine Stellung, ein Zug, dann die nächste. Gefunden: Die nächste ist schwerer, sonst leichter. Keine Tipps, kein zweiter Versuch.',
+    how3: 'Dieser Test ändert weder deine Puzzle-Wertung noch deine Elo. Plane sechs Minuten ein.',
+    start: 'Test starten',
     seeMyTier: 'Meine Stufe ansehen',
+    loadFailed: 'Die Stellung konnte nicht geladen werden.',
+    positionOf: 'Stellung {n} von {total}',
+    whiteToPlay: 'Weiß am Zug: Finde den besten Zug.',
+    blackToPlay: 'Schwarz am Zug: Finde den besten Zug.',
+    found: 'Gefunden',
     missed: 'Verfehlt',
+    theMoveWas: 'Der Zug war',
+    nextPosition: 'Nächste Stellung',
+    seeMyLevel: 'Mein Niveau ansehen',
+    whereWeAre: 'Stand der Messung',
+    yourLevel: 'Dein geschätztes Niveau',
+    foundOf: '{reussies} / {total} gefunden',
+    range: 'zwischen {bas} und {haut}',
     yourTier: 'Deine Stufe',
+    firstOpponentBefore: 'Erster Vorschlag gegen den Computer:',
+    whatProgresses: 'Was mich jetzt weiterbringt',
+    playAtThisLevel: 'Auf diesem Niveau spielen',
+    retake: 'Test wiederholen',
   },
 
   tier: {
     title: 'Deine Stufe',
+    retake: 'Test wiederholen',
   },
 
   principles: {
@@ -674,6 +754,7 @@ export const de: Traduction = {
   revoir: {
     nav: 'Meine Fehler zum Wiederholen',
     navHint: 'Deine eigenen Fehler, im richtigen Moment wieder vorgelegt',
+    next: 'Nächste Stellung',
     analyse: 'Eine Partie analysieren',
   },
 
@@ -711,6 +792,10 @@ export const de: Traduction = {
     resignConfirm: 'Diese Partie aufgeben?',
     versus: 'gegen {nom}',
     gameOver: 'Partie beendet: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link kopiert',
   },
 
   streak: {
@@ -1016,7 +1101,12 @@ export const de: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'So funktioniert es',
+  },
+
   lesson: {
+    coach: 'Der Trainer',
     muteCoach: 'Trainer stumm schalten',
     unmuteCoach: 'Stimme des Trainers einschalten',
     previous: 'Zurück',
@@ -1055,6 +1145,7 @@ export const de: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link kopiert',
     share: 'Teilen',
   },
 
@@ -1068,6 +1159,7 @@ export const de: Traduction = {
   watch: {
     join: 'beitreten',
     intro: 'Laufende Partien, offene Partien und was deine Freunde gegen den Computer spielen.',
+    serverDown: 'Spielserver nicht erreichbar',
     noFriendPlaying: 'Keiner deiner Freunde spielt gerade',
     seeAllGames: 'Alle Partien ansehen',
     nobodyPlaying: 'Gerade spielt niemand',
@@ -1138,6 +1230,7 @@ export const de: Traduction = {
 
   api: {
     passwordTooShort: 'Passwort zu kurz (mindestens 8 Zeichen).',
+    illegalMove: 'Unzulässiger Zug.',
   },
 
   qualites: {
@@ -1303,6 +1396,7 @@ export const de: Traduction = {
     puzzles: 'Taktikaufgaben',
     statusCheckmate: 'Schachmatt',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: '{n} Partien',
     password: 'Passwort',
     onlineMeasure: 'Online',

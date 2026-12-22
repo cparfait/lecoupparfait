@@ -251,9 +251,47 @@ export const et: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Liiga palju tegevusi korraga. Oota veidi.',
+      linkUsed: 'See link kuulub lõppenud partiile. Loo uus.',
+      notYourTurn: 'Pole sinu käik.',
+      flagged: 'Aeg sai läbi.',
+      illegal: 'Lubamatu käik.',
+      unknown: 'Server lükkas päringu tagasi.',
+    },
+    connecting: 'Ühendamine partiiga…',
+    serverDown: 'Mänguserver pole kättesaadav',
+    reconnecting:
+      'Ühendus katkes, ühendame uuesti. Sinu koht jääb alles: kaotad vaid siis, kui vastane ootab, ja mitte enne poolt aega.',
+    waitingPlayer: 'Ootel…',
+    disconnected: 'ühenduseta',
+    reviewOver: 'Vaatad varasemat käiku. Partii on läbi, kiiret pole.',
+    reviewLive: 'Vaatad varasemat käiku. Kell aga käib edasi.',
+    backToLive: 'Tagasi partii juurde',
     hintFailed: 'Praegu ei saa vihjet arvutada.',
+    hintAlreadyTold: 'Vastane juba teab. Küsi veel üks vihje.',
+    hintWillTell: 'Küsi mootorilt parimat käiku. Vastasele antakse teada.',
+    hintAria: 'Küsi vihjet',
     resignConfirm: 'Kas annad partii alla?',
+    resignAria: 'Alistu',
+    drawOffered: 'Vastane pakub viiki.',
+    drawOfferedHint: 'Võta vastu või keeldu allpool.',
+    chat: 'Vestlus',
+    chatEmpty: 'Tervita vastast.',
+    report: 'Teata',
+    reported: 'Teatatud',
+    block: 'Blokeeri {nom}',
+    reportedToast: 'Sõnumist teatatud. Aitäh: administraator loeb selle läbi.',
+    reportFailed: 'Teadet ei saanud saata. Proovi uuesti.',
+    blockedToast: 'Sa ei näe enam sõnumeid kasutajalt {nom}.',
+    blockedLine: 'Blokeeritud: {nom}. Sõnumid on peidetud.',
+    unblock: 'Tühista blokeering',
+    chatPlaceholder: 'Sõnum…',
     chatSend: 'Saada',
+    waitingOpponent: 'Vastase ootel…',
+    waitingOpponentHint: 'Jaga selle lehe aadressi. Partii algab kohe, kui keegi tuleb.',
+    copyLink: 'Kopeeri link',
+    coachPanel: 'Treener',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const et: Traduction = {
 
   friendGame: {
     title: 'Mängi kellegagi',
+    introLive: 'Vali ajakontroll ja saada link või kutsu kontakt välja.',
     timeControl: 'Ajakontroll',
+    orOverDays: 'Või mitme päeva jooksul',
+    sendLink: 'Saada partii link',
+    sendLinkDetail: 'Partii kellega tahes. Vastasel pole kontot vaja: klõpsab ja mängib.',
+    yourFriends: 'Sinu sõbrad',
+    nobodyYet: 'veel pole kedagi',
+    online: 'võrgus',
+    offline: 'võrgust väljas',
+    challenge: 'Kutsu välja',
     yourColour: 'Sinu värv',
     colourRandom: 'Juhuslik',
     colourWhite: 'Valge',
     colourBlack: 'Must',
     ratedLabel: 'Reitinguga partii',
+    ready: 'Partii on valmis',
+    readyHint: 'Saada see link vastasele. Partii algab, kui ta selle avab.',
+    enterGame: 'Sisene partiisse',
     rated: 'Reitinguga',
+    casual: 'Sõpruspartii',
+    shareText: 'Tule mängime ühe partii!',
+    linkCopied: 'Link kopeeritud',
+    linkCopiedHint: 'Saada see vastasele.',
     copyFailed: 'Kopeerimine ebaõnnestus',
     challengeSent: 'Väljakutse saadetud: {pseudo}.',
+    started: 'Partii algas.',
   },
 
   next: {
@@ -515,13 +570,36 @@ export const et: Traduction = {
 
   level: {
     title: 'Tasemetest',
+    intro:
+      'Kaksteist seisu, vastuste järgi raskemad või kergemad. Lõpus hinnanguline tase ja see, mis sind edasi viib.',
+    howItWorks: 'Kuidas see töötab',
+    how1: 'Üks seis, üks käik ja edasi. Kui leiad, on järgmine raskem, muidu kergem. Vihjeid ega teist katset pole.',
+    how3: 'Test ei muuda ülesannete reitingut ega Elo. Varu kuus minutit.',
+    start: 'Alusta testi',
     seeMyTier: 'Vaata minu astet',
+    loadFailed: 'Seisu ei saanud laadida.',
+    positionOf: 'Seis {n}/{total}',
+    whiteToPlay: 'Valge käik: leia parim käik.',
+    blackToPlay: 'Musta käik: leia parim käik.',
+    found: 'Leitud',
     missed: 'Mööda',
+    theMoveWas: 'Õige käik oli',
+    nextPosition: 'Järgmine seis',
+    seeMyLevel: 'Vaata minu taset',
+    whereWeAre: 'Mõõtmise seis',
+    yourLevel: 'Sinu hinnanguline tase',
+    foundOf: '{reussies} / {total} leitud',
+    range: 'vahemikus {bas}–{haut}',
     yourTier: 'Sinu aste',
+    firstOpponentBefore: 'Esimene soovitatud arvutivastane:',
+    whatProgresses: 'Mis mind praegu edasi viib',
+    playAtThisLevel: 'Mängi sellel tasemel',
+    retake: 'Tee test uuesti',
   },
 
   tier: {
     title: 'Sinu aste',
+    retake: 'Tee test uuesti',
   },
 
   principles: {
@@ -575,6 +653,7 @@ export const et: Traduction = {
   revoir: {
     nav: 'Minu vead kordamiseks',
     navHint: 'Sinu enda vead, õigel hetkel uuesti',
+    next: 'Järgmine seis',
     analyse: 'Analüüsi partiid',
   },
 
@@ -612,6 +691,10 @@ export const et: Traduction = {
     resignConfirm: 'Kas annad selle partii alla?',
     versus: 'vastane: {nom}',
     gameOver: 'Partii läbi: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link kopeeritud',
   },
 
   streak: {
@@ -882,7 +965,12 @@ export const et: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Kuidas see töötab',
+  },
+
   lesson: {
+    coach: 'Treener',
     muteCoach: 'Vaigista treener',
     unmuteCoach: 'Lülita treeneri hääl sisse',
     previous: 'Eelmine',
@@ -919,6 +1007,7 @@ export const et: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link kopeeritud',
     share: 'Jaga',
   },
 
@@ -932,6 +1021,7 @@ export const et: Traduction = {
   watch: {
     join: 'liitu',
     intro: 'Käimasolevad partiid, vastast otsivad partiid ja sõprade mängud arvutiga.',
+    serverDown: 'Mänguserver pole kättesaadav',
     noFriendPlaying: 'Ükski sõber praegu ei mängi',
     seeAllGames: 'Vaata kõiki partiisid',
     nobodyPlaying: 'Praegu ei mängi keegi',
@@ -1001,6 +1091,7 @@ export const et: Traduction = {
 
   api: {
     passwordTooShort: 'Parool on liiga lühike (vähemalt 8 märki).',
+    illegalMove: 'Lubamatu käik.',
   },
 
   niveaux: {
@@ -1132,6 +1223,7 @@ export const et: Traduction = {
     paceClassical: 'Klassikaline',
     puzzles: 'Ülesanded',
     filterOnline: 'Võrgus',
+    online: 'võrgus',
     gamesCount: '{n} partiid',
     password: 'Parool',
     onlineMeasure: 'Võrgus',

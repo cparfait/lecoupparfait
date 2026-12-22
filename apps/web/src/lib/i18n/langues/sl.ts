@@ -248,9 +248,47 @@ export const sl: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Preveč dejanj naenkrat. Malo počakaj.',
+      linkUsed: 'Ta povezava je od končane partije. Ustvari novo.',
+      notYourTurn: 'Nisi na potezi.',
+      flagged: 'Čas je potekel.',
+      illegal: 'Nedovoljena poteza.',
+      unknown: 'Strežnik je zavrnil zahtevo.',
+    },
+    connecting: 'Povezovanje s partijo…',
+    serverDown: 'Igralni strežnik ni dosegljiv',
+    reconnecting:
+      'Povezava prekinjena, ponovno povezovanje. Tvoje mesto ostane: izgubiš le, če nasprotnik čaka, in ne pred polovico časa.',
+    waitingPlayer: 'Čakanje…',
+    disconnected: 'brez povezave',
+    reviewOver: 'Gledaš prejšnjo potezo. Partija je končana, ne mudi se.',
+    reviewLive: 'Gledaš prejšnjo potezo. Ura pa teče naprej.',
+    backToLive: 'Nazaj na partijo',
     hintFailed: 'Namiga trenutno ni mogoče izračunati.',
+    hintAlreadyTold: 'Nasprotnik že ve. Prosi za še en namig.',
+    hintWillTell: 'Vprašaj motor za najboljšo potezo. Nasprotnik bo obveščen.',
+    hintAria: 'Prosi za namig',
     resignConfirm: 'Predaš partijo?',
+    resignAria: 'Predaj partijo',
+    drawOffered: 'Nasprotnik ponuja remi.',
+    drawOfferedHint: 'Sprejmi ali zavrni spodaj.',
+    chat: 'Klepet',
+    chatEmpty: 'Pozdravi nasprotnika.',
+    report: 'Prijavi',
+    reported: 'Prijavljeno',
+    block: 'Blokiraj: {nom}',
+    reportedToast: 'Sporočilo prijavljeno. Hvala: skrbnik ga bo prebral.',
+    reportFailed: 'Prijave ni bilo mogoče poslati. Poskusi znova.',
+    blockedToast: 'Sporočil od {nom} se ti ne bodo več prikazala.',
+    blockedLine: 'Blokirano: {nom}. Sporočila so skrita.',
+    unblock: 'Odblokiraj',
+    chatPlaceholder: 'Sporočilo…',
     chatSend: 'Pošlji',
+    waitingOpponent: 'Čakanje na nasprotnika…',
+    waitingOpponentHint: 'Deli naslov te strani. Partija se začne, ko nasprotnik prispe.',
+    copyLink: 'Kopiraj povezavo',
+    coachPanel: 'Trener',
   },
 
   appariement: {
@@ -260,15 +298,32 @@ export const sl: Traduction = {
 
   friendGame: {
     title: 'Igraj proti nekomu',
+    introLive: 'Izberi tempo, nato pošlji povezavo ali izzovi koga med stiki.',
     timeControl: 'Igralni čas',
+    orOverDays: 'Ali več dni',
+    sendLink: 'Pošlji povezavo do partije',
+    sendLinkDetail: 'Partija s komer koli. Nasprotnik ne potrebuje računa: klikne in igra.',
+    yourFriends: 'Tvoji prijatelji',
+    nobodyYet: 'še nihče',
+    online: 'na spletu',
+    offline: 'brez povezave',
+    challenge: 'Izzovi',
     yourColour: 'Tvoja barva',
     colourRandom: 'Naključno',
     colourWhite: 'Beli',
     colourBlack: 'Črni',
     ratedLabel: 'Partija za rating',
+    ready: 'Partija je pripravljena',
+    readyHint: 'Pošlji to povezavo nasprotniku. Partija se začne, ko jo odpre.',
+    enterGame: 'Vstopi v partijo',
     rated: 'Za rating',
+    casual: 'Prijateljska',
+    shareText: 'Pridi odigrat partijo!',
+    linkCopied: 'Povezava kopirana',
+    linkCopiedHint: 'Pošlji jo nasprotniku.',
     copyFailed: 'Kopiranje ni uspelo',
     challengeSent: 'Izziv poslan: {pseudo}.',
+    started: 'Partija se je začela.',
   },
 
   next: {
@@ -510,13 +565,36 @@ export const sl: Traduction = {
 
   level: {
     title: 'Preizkus ravni',
+    intro:
+      'Dvanajst pozicij, težjih ali lažjih glede na odgovore. Na koncu ocenjena raven in tisto, kar ti pomaga napredovati.',
+    howItWorks: 'Kako deluje',
+    how1: 'Ena pozicija, ena poteza in naprej. Če jo najdeš, je naslednja težja, sicer lažja. Brez namigov in drugega poskusa.',
+    how3: 'Test ne spremeni ratinga ugank ne tvojega Ela. Traja šest minut.',
+    start: 'Začni test',
     seeMyTier: 'Poglej mojo stopnjo',
+    loadFailed: 'Pozicije ni bilo mogoče naložiti.',
+    positionOf: 'Pozicija {n} od {total}',
+    whiteToPlay: 'Beli je na potezi: najdi najboljšo potezo.',
+    blackToPlay: 'Črni je na potezi: najdi najboljšo potezo.',
+    found: 'Najdeno',
     missed: 'Zgrešeno',
+    theMoveWas: 'Prava poteza:',
+    nextPosition: 'Naslednja pozicija',
+    seeMyLevel: 'Poglej mojo raven',
+    whereWeAre: 'Kako poteka meritev',
+    yourLevel: 'Tvoja ocenjena raven',
+    foundOf: '{reussies} / {total} najdenih',
+    range: 'med {bas} in {haut}',
     yourTier: 'Tvoja stopnja',
+    firstOpponentBefore: 'Prvi predlagani nasprotnik proti računalniku:',
+    whatProgresses: 'Kaj mi zdaj pomaga',
+    playAtThisLevel: 'Igraj na tej ravni',
+    retake: 'Ponovi test',
   },
 
   tier: {
     title: 'Tvoja stopnja',
+    retake: 'Ponovi test',
   },
 
   principles: {
@@ -570,6 +648,7 @@ export const sl: Traduction = {
   revoir: {
     nav: 'Moje napake za ponavljanje',
     navHint: 'Tvoje lastne napake, znova ob pravem času',
+    next: 'Naslednja pozicija',
     analyse: 'Analiziraj partijo',
   },
 
@@ -607,6 +686,10 @@ export const sl: Traduction = {
     resignConfirm: 'Predaš to partijo?',
     versus: 'nasprotnik: {nom}',
     gameOver: 'Partija je končana: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Povezava kopirana',
   },
 
   streak: {
@@ -877,7 +960,12 @@ export const sl: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Kako deluje',
+  },
+
   lesson: {
+    coach: 'Trener',
     muteCoach: 'Utišaj trenerja',
     unmuteCoach: 'Vklopi glas trenerja',
     previous: 'Prejšnje',
@@ -914,6 +1002,7 @@ export const sl: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Povezava kopirana',
     share: 'Deli',
   },
 
@@ -927,6 +1016,7 @@ export const sl: Traduction = {
   watch: {
     join: 'pridruži se',
     intro: 'Partije v teku, partije, ki iščejo nasprotnika, in igre prijateljev proti računalniku.',
+    serverDown: 'Igralni strežnik ni dosegljiv',
     noFriendPlaying: 'Nihče od prijateljev zdaj ne igra',
     seeAllGames: 'Poglej vse partije',
     nobodyPlaying: 'Zdaj nihče ne igra',
@@ -996,6 +1086,7 @@ export const sl: Traduction = {
 
   api: {
     passwordTooShort: 'Geslo je prekratko (najmanj 8 znakov).',
+    illegalMove: 'Nedovoljena poteza.',
   },
 
   niveaux: {
@@ -1127,6 +1218,7 @@ export const sl: Traduction = {
     paceClassical: 'Klasični',
     puzzles: 'Problemi',
     filterOnline: 'Na spletu',
+    online: 'na spletu',
     gamesCount: 'Partije: {n}',
     password: 'Geslo',
     onlineMeasure: 'Na spletu',

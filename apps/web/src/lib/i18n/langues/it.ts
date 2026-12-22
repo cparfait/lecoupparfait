@@ -282,9 +282,47 @@ export const it: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Troppe azioni insieme. Aspetta un momento.',
+      linkUsed: "Questo link è già servito per una partita finita. Creane un'altra.",
+      notYourTurn: 'Non tocca a te.',
+      flagged: 'Tempo scaduto.',
+      illegal: 'Mossa illegale.',
+      unknown: 'Il server ha rifiutato la richiesta.',
+    },
+    connecting: 'Connessione alla partita…',
+    serverDown: 'Server di gioco irraggiungibile',
+    reconnecting:
+      "Connessione persa, riconnessione in corso. Il tuo posto è tenuto: perdi solo se l'avversario aspetta, e mai prima di metà del tempo.",
+    waitingPlayer: 'In attesa…',
+    disconnected: 'disconnesso',
+    reviewOver: "Stai guardando una mossa precedente. La partita è finita, non c'è fretta.",
+    reviewLive: "Stai guardando una mossa precedente. L'orologio continua a correre.",
+    backToLive: 'Torna alla diretta',
     hintFailed: 'Impossibile calcolare un suggerimento in questo momento.',
+    hintAlreadyTold: "L'avversario è già avvisato. Chiedi un altro aiuto.",
+    hintWillTell: "Chiedi al motore la mossa migliore. L'avversario sarà avvisato.",
+    hintAria: 'Chiedi un aiuto',
     resignConfirm: 'Abbandonare la partita?',
+    resignAria: 'Abbandona la partita',
+    drawOffered: "L'avversario propone patta.",
+    drawOfferedHint: 'Accetta o rifiuta qui sotto.',
+    chat: 'Chat',
+    chatEmpty: 'Saluta il tuo avversario.',
+    report: 'Segnala',
+    reported: 'Segnalato',
+    block: 'Blocca {nom}',
+    reportedToast: "Messaggio segnalato. Grazie: l'amministratore lo leggerà.",
+    reportFailed: 'Segnalazione non inviata. Riprova.',
+    blockedToast: 'Non vedrai più i messaggi di {nom}.',
+    blockedLine: 'Hai bloccato {nom}: i suoi messaggi sono nascosti.',
+    unblock: 'Sblocca',
+    chatPlaceholder: 'Messaggio…',
     chatSend: 'Invia',
+    waitingOpponent: "In attesa dell'avversario…",
+    waitingOpponentHint: "Condividi l'indirizzo di questa pagina. La partita inizia appena arriva.",
+    copyLink: 'Copia il link',
+    coachPanel: "L'allenatore",
   },
 
   appariement: {
@@ -294,15 +332,33 @@ export const it: Traduction = {
 
   friendGame: {
     title: 'Gioca contro qualcuno',
+    introLive: 'Scegli una cadenza, poi invia un link o sfida un contatto.',
     timeControl: 'Cadenza',
+    orOverDays: 'O su più giorni',
+    sendLink: 'Invia un link di partita',
+    sendLinkDetail:
+      "Una partita con chiunque. All'avversario non serve un account: clicca e gioca.",
+    yourFriends: 'I tuoi amici',
+    nobodyYet: 'ancora nessuno',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Sfida',
     yourColour: 'Il tuo colore',
     colourRandom: 'Casuale',
     colourWhite: 'Bianco',
     colourBlack: 'Nero',
     ratedLabel: 'Partita classificata',
+    ready: 'La partita è pronta',
+    readyHint: "Invia questo link all'avversario. La partita inizia appena lo apre.",
+    enterGame: 'Entra nella partita',
     rated: 'Classificata',
+    casual: 'Amichevole',
+    shareText: 'Vieni a giocare una partita!',
+    linkCopied: 'Link copiato',
+    linkCopiedHint: 'Invialo al tuo avversario.',
     copyFailed: 'Copia non riuscita',
     challengeSent: 'Sfida inviata a {pseudo}.',
+    started: 'Partita iniziata.',
   },
 
   next: {
@@ -603,13 +659,36 @@ export const it: Traduction = {
 
   level: {
     title: 'Test di livello',
+    intro:
+      'Dodici posizioni, più o meno difficili secondo le tue risposte. Alla fine, un livello stimato e ciò che ti farà migliorare.',
+    howItWorks: 'Come funziona',
+    how1: 'Una posizione, una mossa, e si passa oltre. Se la trovi, la prossima è più difficile; altrimenti più facile. Nessun aiuto né secondo tentativo.',
+    how3: 'Il test non tocca né il punteggio dei puzzle né il tuo Elo. Bastano sei minuti.',
+    start: 'Inizia il test',
     seeMyTier: 'Vedi il mio livello',
+    loadFailed: 'Impossibile caricare la posizione.',
+    positionOf: 'Posizione {n} di {total}',
+    whiteToPlay: 'Muove il Bianco: trova la mossa migliore.',
+    blackToPlay: 'Muove il Nero: trova la mossa migliore.',
+    found: 'Trovata',
     missed: 'Sbagliato',
+    theMoveWas: 'La mossa era',
+    nextPosition: 'Posizione successiva',
+    seeMyLevel: 'Vedi il mio livello',
+    whereWeAre: 'A che punto è la misura',
+    yourLevel: 'Il tuo livello stimato',
+    foundOf: '{reussies} / {total} trovate',
+    range: 'tra {bas} e {haut}',
     yourTier: 'Il tuo livello',
+    firstOpponentBefore: 'Primo avversario proposto contro il computer:',
+    whatProgresses: 'Che cosa mi fa migliorare ora',
+    playAtThisLevel: 'Gioca a questo livello',
+    retake: 'Rifai il test',
   },
 
   tier: {
     title: 'Il tuo livello',
+    retake: 'Rifai il test',
   },
 
   principles: {
@@ -673,6 +752,7 @@ export const it: Traduction = {
   revoir: {
     nav: 'I miei errori da rivedere',
     navHint: 'I tuoi errori, riproposti al momento giusto',
+    next: 'Posizione successiva',
     analyse: 'Analizza una partita',
   },
 
@@ -710,6 +790,10 @@ export const it: Traduction = {
     resignConfirm: 'Abbandonare questa partita?',
     versus: 'contro {nom}',
     gameOver: 'Partita finita: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link copiato',
   },
 
   streak: {
@@ -1014,7 +1098,12 @@ export const it: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Come funziona',
+  },
+
   lesson: {
+    coach: "L'allenatore",
     muteCoach: "Silenzia l'allenatore",
     unmuteCoach: "Attiva la voce dell'allenatore",
     previous: 'Precedente',
@@ -1053,6 +1142,7 @@ export const it: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link copiato',
     share: 'Condividi',
   },
 
@@ -1067,6 +1157,7 @@ export const it: Traduction = {
     join: 'unisciti',
     intro:
       'Le partite in corso, quelle in cerca di avversario e ciò che i tuoi amici giocano contro il computer.',
+    serverDown: 'Server di gioco irraggiungibile',
     noFriendPlaying: 'Nessuno dei tuoi amici sta giocando ora',
     seeAllGames: 'Vedi tutte le partite',
     nobodyPlaying: 'Nessuno sta giocando ora',
@@ -1138,6 +1229,7 @@ export const it: Traduction = {
 
   api: {
     passwordTooShort: 'Password troppo corta (almeno 8 caratteri).',
+    illegalMove: 'Mossa illegale.',
   },
 
   qualites: {
@@ -1302,6 +1394,7 @@ export const it: Traduction = {
     puzzles: 'Tattica',
     statusCheckmate: 'Scacco matto',
     filterOnline: 'In linea',
+    online: 'online',
     gamesCount: '{n} partite',
     password: 'Password',
     onlineMeasure: 'In linea',

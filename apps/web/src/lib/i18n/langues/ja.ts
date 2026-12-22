@@ -277,9 +277,47 @@ export const ja: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: '操作が多すぎます。少しお待ちください。',
+      linkUsed: 'このリンクは終了した対局のものです。新しい対局を作ってください。',
+      notYourTurn: 'あなたの手番ではありません。',
+      flagged: '時間切れです。',
+      illegal: '反則手です。',
+      unknown: 'サーバーが要求を拒否しました。',
+    },
+    connecting: '対局に接続中…',
+    serverDown: '対局サーバーに接続できません',
+    reconnecting:
+      '接続が切れました。再接続中です。席は確保されています。負けになるのは相手が待っている場合だけで、持ち時間の半分が過ぎるまではありません。',
+    waitingPlayer: '待機中…',
+    disconnected: '切断中',
+    reviewOver: '前の手を見ています。対局は終わっているので、ゆっくりどうぞ。',
+    reviewLive: '前の手を見ています。時計は進み続けています。',
+    backToLive: '現在の局面に戻る',
     hintFailed: '今はヒントを計算できません。',
+    hintAlreadyTold: '相手にはすでに伝わっています。もう一つヒントをどうぞ。',
+    hintWillTell: 'エンジンに最善手を尋ねます。相手に通知されます。',
+    hintAria: 'ヒントを求める',
     resignConfirm: '投了しますか？',
+    resignAria: '投了する',
+    drawOffered: '相手がドローを提案しています。',
+    drawOfferedHint: '下で承諾か拒否を選んでください。',
+    chat: 'チャット',
+    chatEmpty: '相手にあいさつしましょう。',
+    report: '報告',
+    reported: '報告済み',
+    block: '{nom}をブロック',
+    reportedToast: 'メッセージを報告しました。ありがとうございます。管理者が確認します。',
+    reportFailed: '報告を送信できませんでした。もう一度お試しください。',
+    blockedToast: '{nom}のメッセージは今後表示されません。',
+    blockedLine: '{nom}をブロック中です。メッセージは非表示です。',
+    unblock: 'ブロックを解除',
+    chatPlaceholder: 'メッセージ…',
     chatSend: '送信',
+    waitingOpponent: '相手を待っています…',
+    waitingOpponentHint: 'このページのアドレスを共有してください。相手が来たらすぐに始まります。',
+    copyLink: 'リンクをコピー',
+    coachPanel: 'コーチ',
   },
 
   appariement: {
@@ -289,15 +327,32 @@ export const ja: Traduction = {
 
   friendGame: {
     title: '誰かと対局',
+    introLive: '持ち時間を選び、リンクを送るか連絡先の人に挑戦しましょう。',
     timeControl: '持ち時間',
+    orOverDays: 'または数日かけて',
+    sendLink: '対局リンクを送る',
+    sendLinkDetail: '誰とでも対局できます。相手にアカウントは不要で、クリックするだけです。',
+    yourFriends: '友だち',
+    nobodyYet: 'まだいません',
+    online: 'オンライン',
+    offline: 'オフライン',
+    challenge: '挑戦',
     yourColour: '手番の色',
     colourRandom: 'ランダム',
     colourWhite: '白',
     colourBlack: '黒',
     ratedLabel: 'レート戦',
+    ready: '対局の準備ができました',
+    readyHint: 'このリンクを相手に送ってください。開いた時点で始まります。',
+    enterGame: '対局に入る',
     rated: 'レートあり',
+    casual: 'フレンドリー',
+    shareText: '一局指しませんか！',
+    linkCopied: 'リンクをコピーしました',
+    linkCopiedHint: '相手に送ってください。',
     copyFailed: 'コピーできませんでした',
     challengeSent: '{pseudo}さんに挑戦を送りました。',
+    started: '対局が始まりました。',
   },
 
   next: {
@@ -596,13 +651,36 @@ export const ja: Traduction = {
 
   level: {
     title: 'レベルテスト',
+    intro:
+      '12の局面で、難しさは答えに応じて変わります。最後に推定レベルと、上達に役立つことがわかります。',
+    howItWorks: 'しくみ',
+    how1: '1局面に1手、そして次へ。正解なら次は難しく、不正解なら易しくなります。ヒントもやり直しもありません。',
+    how3: 'パズルのレーティングにもEloにも影響しません。所要時間は6分です。',
+    start: 'テストを始める',
     seeMyTier: '自分の段階を見る',
+    loadFailed: '局面を読み込めませんでした。',
+    positionOf: '局面 {n} / {total}',
+    whiteToPlay: '白番：最善手を見つけましょう。',
+    blackToPlay: '黒番：最善手を見つけましょう。',
+    found: '正解',
     missed: '不正解',
+    theMoveWas: '正解の手は',
+    nextPosition: '次の局面',
+    seeMyLevel: '自分のレベルを見る',
+    whereWeAre: '測定の状況',
+    yourLevel: '推定レベル',
+    foundOf: '{reussies} / {total} 正解',
+    range: '{bas}から{haut}の間',
     yourTier: 'あなたの段階',
+    firstOpponentBefore: 'コンピューター戦の最初のおすすめ：',
+    whatProgresses: 'いま上達に役立つこと',
+    playAtThisLevel: 'このレベルで対局',
+    retake: 'テストをやり直す',
   },
 
   tier: {
     title: 'あなたの段階',
+    retake: 'テストをやり直す',
   },
 
   principles: {
@@ -666,6 +744,7 @@ export const ja: Traduction = {
   revoir: {
     nav: '復習するミス',
     navHint: '自分のミスが、ちょうどよい時期にもう一度',
+    next: '次の局面',
     analyse: '対局を解析する',
   },
 
@@ -703,6 +782,10 @@ export const ja: Traduction = {
     resignConfirm: 'この対局を投了しますか？',
     versus: '相手：{nom}',
     gameOver: '対局終了：{resultat}。',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'リンクをコピーしました',
   },
 
   streak: {
@@ -1004,7 +1087,12 @@ export const ja: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'しくみ',
+  },
+
   lesson: {
+    coach: 'コーチ',
     muteCoach: 'コーチを消音',
     unmuteCoach: 'コーチの声をオン',
     previous: '前へ',
@@ -1043,6 +1131,7 @@ export const ja: Traduction = {
   },
 
   studies: {
+    copiedShort: 'リンクをコピーしました',
     share: '共有',
   },
 
@@ -1056,6 +1145,7 @@ export const ja: Traduction = {
   watch: {
     join: '参加',
     intro: '進行中の対局、相手を募集中の対局、友達とコンピューターの対局。',
+    serverDown: '対局サーバーに接続できません',
     noFriendPlaying: '今、対局中の友達はいません',
     seeAllGames: 'すべての対局を見る',
     nobodyPlaying: '今は誰も対局していません',
@@ -1126,6 +1216,7 @@ export const ja: Traduction = {
 
   api: {
     passwordTooShort: 'パスワードが短すぎます（8文字以上）。',
+    illegalMove: '反則手です。',
   },
 
   qualites: {
@@ -1291,6 +1382,7 @@ export const ja: Traduction = {
     puzzles: '戦術問題',
     statusCheckmate: 'チェックメイト',
     filterOnline: 'オンライン',
+    online: 'オンライン',
     gamesCount: '{n}局',
     password: 'パスワード',
     onlineMeasure: 'オンライン',

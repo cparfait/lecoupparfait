@@ -250,9 +250,47 @@ export const vi: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Quá nhiều thao tác cùng lúc. Hãy chờ một chút.',
+      linkUsed: 'Liên kết này thuộc về ván đã kết thúc. Hãy tạo ván mới.',
+      notYourTurn: 'Chưa đến lượt bạn.',
+      flagged: 'Hết giờ.',
+      illegal: 'Nước đi không hợp lệ.',
+      unknown: 'Máy chủ đã từ chối yêu cầu.',
+    },
+    connecting: 'Đang kết nối với ván cờ…',
+    serverDown: 'Không kết nối được máy chủ',
+    reconnecting:
+      'Mất kết nối, đang kết nối lại. Chỗ của bạn vẫn được giữ: bạn chỉ thua nếu đối thủ đang chờ, và không trước nửa thời gian.',
+    waitingPlayer: 'Đang chờ…',
+    disconnected: 'mất kết nối',
+    reviewOver: 'Bạn đang xem một nước đi trước đó. Ván cờ đã xong, không cần vội.',
+    reviewLive: 'Bạn đang xem một nước đi trước đó. Đồng hồ vẫn chạy.',
+    backToLive: 'Quay lại trực tiếp',
     hintFailed: 'Hiện không tính được gợi ý.',
+    hintAlreadyTold: 'Đối thủ đã được báo. Hãy xin thêm gợi ý.',
+    hintWillTell: 'Hỏi máy nước đi tốt nhất. Đối thủ sẽ được báo.',
+    hintAria: 'Xin gợi ý',
     resignConfirm: 'Xin thua ván này?',
+    resignAria: 'Xin thua',
+    drawOffered: 'Đối thủ đề nghị hòa.',
+    drawOfferedHint: 'Chấp nhận hoặc từ chối bên dưới.',
+    chat: 'Trò chuyện',
+    chatEmpty: 'Hãy chào đối thủ của bạn.',
+    report: 'Báo cáo',
+    reported: 'Đã báo cáo',
+    block: 'Chặn {nom}',
+    reportedToast: 'Đã báo cáo tin nhắn. Cảm ơn: quản trị viên sẽ đọc.',
+    reportFailed: 'Không gửi được báo cáo. Hãy thử lại.',
+    blockedToast: 'Bạn sẽ không còn thấy tin nhắn của {nom}.',
+    blockedLine: 'Bạn đã chặn {nom}: tin nhắn đã bị ẩn.',
+    unblock: 'Bỏ chặn',
+    chatPlaceholder: 'Tin nhắn…',
     chatSend: 'Gửi',
+    waitingOpponent: 'Đang chờ đối thủ…',
+    waitingOpponentHint: 'Chia sẻ địa chỉ trang này. Ván cờ bắt đầu ngay khi đối thủ đến.',
+    copyLink: 'Sao chép liên kết',
+    coachPanel: 'Huấn luyện viên',
   },
 
   appariement: {
@@ -262,15 +300,32 @@ export const vi: Traduction = {
 
   friendGame: {
     title: 'Chơi với ai đó',
+    introLive: 'Chọn thời gian, rồi gửi liên kết hoặc thách đấu một người trong danh bạ.',
     timeControl: 'Thời gian',
+    orOverDays: 'Hoặc trong nhiều ngày',
+    sendLink: 'Gửi liên kết ván cờ',
+    sendLinkDetail: 'Chơi với bất kỳ ai. Đối thủ không cần tài khoản: nhấp là chơi.',
+    yourFriends: 'Bạn bè của bạn',
+    nobodyYet: 'chưa có ai',
+    online: 'trực tuyến',
+    offline: 'ngoại tuyến',
+    challenge: 'Thách đấu',
     yourColour: 'Màu quân của bạn',
     colourRandom: 'Ngẫu nhiên',
     colourWhite: 'Trắng',
     colourBlack: 'Đen',
     ratedLabel: 'Ván tính điểm',
+    ready: 'Ván cờ đã sẵn sàng',
+    readyHint: 'Gửi liên kết này cho đối thủ. Ván cờ bắt đầu khi họ mở.',
+    enterGame: 'Vào ván cờ',
     rated: 'Tính điểm',
+    casual: 'Giao hữu',
+    shareText: 'Vào chơi một ván nào!',
+    linkCopied: 'Đã sao chép liên kết',
+    linkCopiedHint: 'Gửi cho đối thủ của bạn.',
     copyFailed: 'Không sao chép được',
     challengeSent: 'Đã gửi thách đấu đến {pseudo}.',
+    started: 'Ván cờ đã bắt đầu.',
   },
 
   next: {
@@ -514,13 +569,36 @@ export const vi: Traduction = {
 
   level: {
     title: 'Kiểm tra trình độ',
+    intro:
+      'Mười hai thế cờ, khó hơn hoặc dễ hơn tùy câu trả lời. Cuối cùng là trình độ ước tính và điều giúp bạn tiến bộ.',
+    howItWorks: 'Cách hoạt động',
+    how1: 'Một thế cờ, một nước đi, rồi sang thế tiếp. Tìm ra thì thế sau khó hơn, không thì dễ hơn. Không gợi ý, không thử lại.',
+    how3: 'Bài kiểm tra không đổi điểm câu đố hay Elo của bạn. Mất khoảng sáu phút.',
+    start: 'Bắt đầu kiểm tra',
     seeMyTier: 'Xem bậc của tôi',
+    loadFailed: 'Không tải được thế cờ.',
+    positionOf: 'Thế cờ {n}/{total}',
+    whiteToPlay: 'Trắng đi: tìm nước tốt nhất.',
+    blackToPlay: 'Đen đi: tìm nước tốt nhất.',
+    found: 'Đã tìm ra',
     missed: 'Trượt',
+    theMoveWas: 'Nước đúng là',
+    nextPosition: 'Thế cờ tiếp theo',
+    seeMyLevel: 'Xem trình độ của tôi',
+    whereWeAre: 'Tiến trình đo',
+    yourLevel: 'Trình độ ước tính của bạn',
+    foundOf: 'Tìm ra {reussies} / {total}',
+    range: 'từ {bas} đến {haut}',
     yourTier: 'Bậc của bạn',
+    firstOpponentBefore: 'Đối thủ máy đầu tiên được gợi ý:',
+    whatProgresses: 'Điều giúp tôi tiến bộ lúc này',
+    playAtThisLevel: 'Chơi ở trình độ này',
+    retake: 'Làm lại bài kiểm tra',
   },
 
   tier: {
     title: 'Bậc của bạn',
+    retake: 'Làm lại bài kiểm tra',
   },
 
   principles: {
@@ -574,6 +652,7 @@ export const vi: Traduction = {
   revoir: {
     nav: 'Lỗi của tôi cần ôn lại',
     navHint: 'Lỗi của chính bạn, trở lại đúng lúc',
+    next: 'Thế cờ tiếp theo',
     analyse: 'Phân tích một ván',
   },
 
@@ -611,6 +690,10 @@ export const vi: Traduction = {
     resignConfirm: 'Xin thua ván này?',
     versus: 'đối thủ: {nom}',
     gameOver: 'Ván cờ kết thúc: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Đã sao chép liên kết',
   },
 
   streak: {
@@ -882,7 +965,12 @@ export const vi: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Cách hoạt động',
+  },
+
   lesson: {
+    coach: 'Huấn luyện viên',
     muteCoach: 'Tắt tiếng huấn luyện viên',
     unmuteCoach: 'Bật giọng huấn luyện viên',
     previous: 'Trước',
@@ -919,6 +1007,7 @@ export const vi: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Đã sao chép liên kết',
     share: 'Chia sẻ',
   },
 
@@ -932,6 +1021,7 @@ export const vi: Traduction = {
   watch: {
     join: 'tham gia',
     intro: 'Các ván đang diễn ra, ván đang tìm đối thủ và ván bạn bè chơi với máy.',
+    serverDown: 'Không kết nối được máy chủ',
     noFriendPlaying: 'Hiện không có bạn nào đang chơi',
     seeAllGames: 'Xem mọi ván',
     nobodyPlaying: 'Hiện không có ai đang chơi',
@@ -1001,6 +1091,7 @@ export const vi: Traduction = {
 
   api: {
     passwordTooShort: 'Mật khẩu quá ngắn (ít nhất 8 ký tự).',
+    illegalMove: 'Nước đi không hợp lệ.',
   },
 
   niveaux: {
@@ -1132,6 +1223,7 @@ export const vi: Traduction = {
     paceClassical: 'Cờ tiêu chuẩn',
     puzzles: 'Câu đố',
     filterOnline: 'Trực tuyến',
+    online: 'trực tuyến',
     gamesCount: '{n} ván',
     password: 'Mật khẩu',
     onlineMeasure: 'Trực tuyến',

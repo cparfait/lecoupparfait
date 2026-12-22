@@ -285,9 +285,47 @@ export const ro: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Prea multe acțiuni deodată. Așteaptă puțin.',
+      linkUsed: 'Linkul aparține unei partide terminate. Creează alta.',
+      notYourTurn: 'Nu este rândul tău.',
+      flagged: 'Timpul a expirat.',
+      illegal: 'Mutare ilegală.',
+      unknown: 'Serverul a refuzat cererea.',
+    },
+    connecting: 'Conectare la partidă…',
+    serverDown: 'Serverul de joc nu răspunde',
+    reconnecting:
+      'Conexiune pierdută, se reconectează. Locul tău e păstrat: pierzi doar dacă adversarul așteaptă, și nu înainte de jumătate din timp.',
+    waitingPlayer: 'Așteptare…',
+    disconnected: 'deconectat',
+    reviewOver: 'Privești o mutare anterioară. Partida s-a terminat, nu e grabă.',
+    reviewLive: 'Privești o mutare anterioară. Ceasul merge însă mai departe.',
+    backToLive: 'Înapoi la direct',
     hintFailed: 'Nu se poate calcula un indiciu acum.',
+    hintAlreadyTold: 'Adversarul știe deja. Cere alt indiciu.',
+    hintWillTell: 'Cere motorului cea mai bună mutare. Adversarul va fi anunțat.',
+    hintAria: 'Cere un indiciu',
     resignConfirm: 'Cedezi partida?',
+    resignAria: 'Abandonează partida',
+    drawOffered: 'Adversarul propune remiză.',
+    drawOfferedHint: 'Acceptă sau refuză mai jos.',
+    chat: 'Chat',
+    chatEmpty: 'Salută-ți adversarul.',
+    report: 'Raportează',
+    reported: 'Raportat',
+    block: 'Blochează: {nom}',
+    reportedToast: 'Mesaj raportat. Mulțumim: administratorul îl va citi.',
+    reportFailed: 'Raportul nu a putut fi trimis. Încearcă din nou.',
+    blockedToast: 'Nu vei mai vedea mesajele de la {nom}.',
+    blockedLine: 'Ai blocat: {nom}. Mesajele sunt ascunse.',
+    unblock: 'Deblochează',
+    chatPlaceholder: 'Mesaj…',
     chatSend: 'Trimite',
+    waitingOpponent: 'Se așteaptă adversarul…',
+    waitingOpponentHint: 'Distribuie adresa acestei pagini. Partida începe imediat ce sosește.',
+    copyLink: 'Copiază linkul',
+    coachPanel: 'Antrenorul',
   },
 
   appariement: {
@@ -297,15 +335,32 @@ export const ro: Traduction = {
 
   friendGame: {
     title: 'Joacă împotriva cuiva',
+    introLive: 'Alege un ritm, apoi trimite un link sau provoacă pe cineva din contacte.',
     timeControl: 'Ritm',
+    orOverDays: 'Sau pe mai multe zile',
+    sendLink: 'Trimite un link de partidă',
+    sendLinkDetail: 'O partidă cu oricine. Adversarul nu are nevoie de cont: apasă și joacă.',
+    yourFriends: 'Prietenii tăi',
+    nobodyYet: 'încă nimeni',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Provoacă',
     yourColour: 'Culoarea ta',
     colourRandom: 'Aleatoriu',
     colourWhite: 'Alb',
     colourBlack: 'Negru',
     ratedLabel: 'Partidă cu rating',
+    ready: 'Partida e gata',
+    readyHint: 'Trimite linkul adversarului. Partida începe imediat ce îl deschide.',
+    enterGame: 'Intră în partidă',
     rated: 'Cu rating',
+    casual: 'Amicală',
+    shareText: 'Hai la o partidă!',
+    linkCopied: 'Link copiat',
+    linkCopiedHint: 'Trimite-l adversarului.',
     copyFailed: 'Nu s-a putut copia',
     challengeSent: 'Provocare trimisă către {pseudo}.',
+    started: 'Partida a început.',
   },
 
   next: {
@@ -607,13 +662,36 @@ export const ro: Traduction = {
 
   level: {
     title: 'Test de nivel',
+    intro:
+      'Douăsprezece poziții, mai grele sau mai ușoare după răspunsuri. La final, un nivel estimat și ce te ajută să progresezi.',
+    howItWorks: 'Cum funcționează',
+    how1: 'O poziție, o mutare, apoi următoarea. Dacă o găsești, urmează una mai grea; altfel, mai ușoară. Fără indicii, fără a doua încercare.',
+    how3: 'Testul nu îți schimbă nici punctajul la probleme, nici Elo. Durează șase minute.',
+    start: 'Începe testul',
     seeMyTier: 'Vezi treapta mea',
+    loadFailed: 'Poziția nu a putut fi încărcată.',
+    positionOf: 'Poziția {n} din {total}',
+    whiteToPlay: 'Albul mută: găsește cea mai bună mutare.',
+    blackToPlay: 'Negrul mută: găsește cea mai bună mutare.',
+    found: 'Găsită',
     missed: 'Ratat',
+    theMoveWas: 'Mutarea era',
+    nextPosition: 'Poziția următoare',
+    seeMyLevel: 'Vezi nivelul meu',
+    whereWeAre: 'Stadiul măsurării',
+    yourLevel: 'Nivelul tău estimat',
+    foundOf: '{reussies} / {total} găsite',
+    range: 'între {bas} și {haut}',
     yourTier: 'Treapta ta',
+    firstOpponentBefore: 'Primul adversar propus contra calculatorului:',
+    whatProgresses: 'Ce mă ajută să progresez acum',
+    playAtThisLevel: 'Joacă la acest nivel',
+    retake: 'Refă testul',
   },
 
   tier: {
     title: 'Treapta ta',
+    retake: 'Refă testul',
   },
 
   principles: {
@@ -677,6 +755,7 @@ export const ro: Traduction = {
   revoir: {
     nav: 'Greșelile mele de revăzut',
     navHint: 'Propriile tale greșeli, readuse la momentul potrivit',
+    next: 'Poziția următoare',
     analyse: 'Analizează o partidă',
   },
 
@@ -714,6 +793,10 @@ export const ro: Traduction = {
     resignConfirm: 'Cedezi această partidă?',
     versus: 'contra: {nom}',
     gameOver: 'Partidă încheiată: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link copiat',
   },
 
   streak: {
@@ -1017,7 +1100,12 @@ export const ro: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Cum funcționează',
+  },
+
   lesson: {
+    coach: 'Antrenorul',
     muteCoach: 'Oprește vocea antrenorului',
     unmuteCoach: 'Pornește vocea antrenorului',
     previous: 'Anterior',
@@ -1056,6 +1144,7 @@ export const ro: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link copiat',
     share: 'Distribuie',
   },
 
@@ -1069,6 +1158,7 @@ export const ro: Traduction = {
   watch: {
     join: 'intră',
     intro: 'Partidele în curs, cele care caută adversar și ce joacă prietenii tăi cu calculatorul.',
+    serverDown: 'Serverul de joc nu răspunde',
     noFriendPlaying: 'Niciun prieten nu joacă acum',
     seeAllGames: 'Vezi toate partidele',
     nobodyPlaying: 'Nimeni nu joacă acum',
@@ -1139,6 +1229,7 @@ export const ro: Traduction = {
 
   api: {
     passwordTooShort: 'Parolă prea scurtă (minimum 8 caractere).',
+    illegalMove: 'Mutare ilegală.',
   },
 
   qualites: {
@@ -1303,6 +1394,7 @@ export const ro: Traduction = {
     puzzles: 'Probleme',
     statusCheckmate: 'Șah mat',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: 'Partide: {n}',
     password: 'Parolă',
     onlineMeasure: 'Online',

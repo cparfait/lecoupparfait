@@ -253,9 +253,47 @@ export const id: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Terlalu banyak tindakan sekaligus. Tunggu sebentar.',
+      linkUsed: 'Tautan ini milik partai yang sudah selesai. Buat yang baru.',
+      notYourTurn: 'Bukan giliranmu.',
+      flagged: 'Waktu habis.',
+      illegal: 'Langkah tidak sah.',
+      unknown: 'Server menolak permintaan.',
+    },
+    connecting: 'Menghubungkan ke partai…',
+    serverDown: 'Server permainan tidak terjangkau',
+    reconnecting:
+      'Koneksi terputus, menyambung lagi. Tempatmu aman: kamu hanya kalah jika lawan menunggu, dan tidak sebelum separuh waktu.',
+    waitingPlayer: 'Menunggu…',
+    disconnected: 'terputus',
+    reviewOver: 'Kamu melihat langkah sebelumnya. Partai sudah selesai, santai saja.',
+    reviewLive: 'Kamu melihat langkah sebelumnya. Jam tetap berjalan.',
+    backToLive: 'Kembali ke partai',
     hintFailed: 'Petunjuk tidak dapat dihitung saat ini.',
+    hintAlreadyTold: 'Lawanmu sudah tahu. Minta petunjuk lagi.',
+    hintWillTell: 'Tanyakan langkah terbaik pada mesin. Lawanmu akan diberi tahu.',
+    hintAria: 'Minta petunjuk',
     resignConfirm: 'Menyerah di partai ini?',
+    resignAria: 'Menyerah',
+    drawOffered: 'Lawanmu menawarkan remis.',
+    drawOfferedHint: 'Terima atau tolak di bawah.',
+    chat: 'Obrolan',
+    chatEmpty: 'Sapa lawanmu.',
+    report: 'Laporkan',
+    reported: 'Dilaporkan',
+    block: 'Blokir {nom}',
+    reportedToast: 'Pesan dilaporkan. Terima kasih: administrator akan membacanya.',
+    reportFailed: 'Laporan gagal dikirim. Coba lagi.',
+    blockedToast: 'Kamu tidak akan melihat pesan {nom} lagi.',
+    blockedLine: 'Kamu memblokir {nom}: pesannya disembunyikan.',
+    unblock: 'Buka blokir',
+    chatPlaceholder: 'Pesan…',
     chatSend: 'Kirim',
+    waitingOpponent: 'Menunggu lawanmu…',
+    waitingOpponentHint: 'Bagikan alamat halaman ini. Partai mulai begitu lawan datang.',
+    copyLink: 'Salin tautan',
+    coachPanel: 'Pelatih',
   },
 
   appariement: {
@@ -265,15 +303,32 @@ export const id: Traduction = {
 
   friendGame: {
     title: 'Main melawan seseorang',
+    introLive: 'Pilih waktu, lalu kirim tautan atau tantang kontakmu.',
     timeControl: 'Kontrol waktu',
+    orOverDays: 'Atau selama beberapa hari',
+    sendLink: 'Kirim tautan partai',
+    sendLinkDetail: 'Partai dengan siapa saja. Lawan tidak perlu akun: klik lalu main.',
+    yourFriends: 'Temanmu',
+    nobodyYet: 'belum ada',
+    online: 'daring',
+    offline: 'luring',
+    challenge: 'Tantang',
     yourColour: 'Warnamu',
     colourRandom: 'Acak',
     colourWhite: 'Putih',
     colourBlack: 'Hitam',
     ratedLabel: 'Partai berperingkat',
+    ready: 'Partai siap',
+    readyHint: 'Kirim tautan ini ke lawanmu. Partai mulai begitu dibuka.',
+    enterGame: 'Masuk ke partai',
     rated: 'Berperingkat',
+    casual: 'Persahabatan',
+    shareText: 'Ayo main satu partai!',
+    linkCopied: 'Tautan disalin',
+    linkCopiedHint: 'Kirim ke lawanmu.',
     copyFailed: 'Gagal menyalin',
     challengeSent: 'Tantangan dikirim ke {pseudo}.',
+    started: 'Partai dimulai.',
   },
 
   next: {
@@ -517,13 +572,36 @@ export const id: Traduction = {
 
   level: {
     title: 'Tes level',
+    intro:
+      'Dua belas posisi, lebih sulit atau mudah sesuai jawabanmu. Di akhir, perkiraan level dan hal yang membuatmu maju.',
+    howItWorks: 'Cara kerjanya',
+    how1: 'Satu posisi, satu langkah, lalu berikutnya. Jika ketemu, berikutnya lebih sulit; jika tidak, lebih mudah. Tanpa petunjuk atau percobaan kedua.',
+    how3: 'Tes ini tidak mengubah peringkat teka-teki maupun Elo-mu. Perlu enam menit.',
+    start: 'Mulai tes',
     seeMyTier: 'Lihat tingkatku',
+    loadFailed: 'Posisi gagal dimuat.',
+    positionOf: 'Posisi {n} dari {total}',
+    whiteToPlay: 'Giliran Putih: temukan langkah terbaik.',
+    blackToPlay: 'Giliran Hitam: temukan langkah terbaik.',
+    found: 'Ditemukan',
     missed: 'Meleset',
+    theMoveWas: 'Langkahnya adalah',
+    nextPosition: 'Posisi berikutnya',
+    seeMyLevel: 'Lihat levelku',
+    whereWeAre: 'Perkembangan pengukuran',
+    yourLevel: 'Perkiraan levelmu',
+    foundOf: '{reussies} / {total} ditemukan',
+    range: 'antara {bas} dan {haut}',
     yourTier: 'Tingkatmu',
+    firstOpponentBefore: 'Lawan komputer pertama yang disarankan:',
+    whatProgresses: 'Yang membuatku maju sekarang',
+    playAtThisLevel: 'Main di level ini',
+    retake: 'Ulangi tes',
   },
 
   tier: {
     title: 'Tingkatmu',
+    retake: 'Ulangi tes',
   },
 
   principles: {
@@ -577,6 +655,7 @@ export const id: Traduction = {
   revoir: {
     nav: 'Kesalahanku untuk diulang',
     navHint: 'Kesalahanmu sendiri, muncul lagi di saat yang tepat',
+    next: 'Posisi berikutnya',
     analyse: 'Analisis partai',
   },
 
@@ -614,6 +693,10 @@ export const id: Traduction = {
     resignConfirm: 'Menyerah di partai ini?',
     versus: 'melawan {nom}',
     gameOver: 'Partai selesai: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Tautan disalin',
   },
 
   streak: {
@@ -885,7 +968,12 @@ export const id: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Cara kerjanya',
+  },
+
   lesson: {
+    coach: 'Pelatih',
     muteCoach: 'Bisukan pelatih',
     unmuteCoach: 'Nyalakan suara pelatih',
     previous: 'Sebelumnya',
@@ -922,6 +1010,7 @@ export const id: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Tautan disalin',
     share: 'Bagikan',
   },
 
@@ -936,6 +1025,7 @@ export const id: Traduction = {
     join: 'gabung',
     intro:
       'Partai yang berlangsung, yang mencari lawan, dan yang dimainkan temanmu melawan komputer.',
+    serverDown: 'Server permainan tidak terjangkau',
     noFriendPlaying: 'Tidak ada temanmu yang bermain sekarang',
     seeAllGames: 'Lihat semua partai',
     nobodyPlaying: 'Tidak ada yang bermain sekarang',
@@ -1005,6 +1095,7 @@ export const id: Traduction = {
 
   api: {
     passwordTooShort: 'Kata sandi terlalu pendek (minimal 8 karakter).',
+    illegalMove: 'Langkah tidak sah.',
   },
 
   niveaux: {
@@ -1136,6 +1227,7 @@ export const id: Traduction = {
     paceClassical: 'Klasik',
     puzzles: 'Teka-teki',
     filterOnline: 'Daring',
+    online: 'daring',
     gamesCount: '{n} partai',
     password: 'Kata sandi',
     onlineMeasure: 'Daring',

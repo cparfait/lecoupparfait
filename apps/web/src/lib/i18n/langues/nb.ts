@@ -251,9 +251,47 @@ export const nb: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'For mange handlinger på én gang. Vent litt.',
+      linkUsed: 'Lenken hører til et avsluttet parti. Lag et nytt.',
+      notYourTurn: 'Det er ikke din tur.',
+      flagged: 'Tiden er ute.',
+      illegal: 'Ulovlig trekk.',
+      unknown: 'Serveren avviste forespørselen.',
+    },
+    connecting: 'Kobler til partiet…',
+    serverDown: 'Spillserveren svarer ikke',
+    reconnecting:
+      'Mistet forbindelsen, kobler til igjen. Plassen din er holdt av: du taper bare hvis motstanderen venter, og aldri før halve tiden.',
+    waitingPlayer: 'Venter…',
+    disconnected: 'frakoblet',
+    reviewOver: 'Du ser på et tidligere trekk. Partiet er over, ingen hast.',
+    reviewLive: 'Du ser på et tidligere trekk. Klokken går likevel videre.',
+    backToLive: 'Tilbake til partiet',
     hintFailed: 'Kan ikke beregne et hint akkurat nå.',
+    hintAlreadyTold: 'Motstanderen vet det allerede. Be om et hint til.',
+    hintWillTell: 'Spør motoren om det beste trekket. Motstanderen får beskjed.',
+    hintAria: 'Be om et hint',
     resignConfirm: 'Vil du gi opp partiet?',
+    resignAria: 'Gi opp partiet',
+    drawOffered: 'Motstanderen tilbyr remis.',
+    drawOfferedHint: 'Godta eller avslå nedenfor.',
+    chat: 'Chat',
+    chatEmpty: 'Si hei til motstanderen.',
+    report: 'Rapporter',
+    reported: 'Rapportert',
+    block: 'Blokker {nom}',
+    reportedToast: 'Meldingen er rapportert. Takk: administratoren leser den.',
+    reportFailed: 'Rapporten kunne ikke sendes. Prøv igjen.',
+    blockedToast: 'Du ser ikke lenger meldinger fra {nom}.',
+    blockedLine: 'Du har blokkert {nom}: meldingene er skjult.',
+    unblock: 'Opphev blokkering',
+    chatPlaceholder: 'Melding…',
     chatSend: 'Send',
+    waitingOpponent: 'Venter på motstanderen…',
+    waitingOpponentHint: 'Del adressen til denne siden. Partiet starter så snart noen kommer.',
+    copyLink: 'Kopier lenken',
+    coachPanel: 'Treneren',
   },
 
   appariement: {
@@ -263,15 +301,33 @@ export const nb: Traduction = {
 
   friendGame: {
     title: 'Spill mot noen',
+    introLive: 'Velg betenkningstid, og send en lenke eller utfordre en kontakt.',
     timeControl: 'Betenkningstid',
+    orOverDays: 'Eller over flere dager',
+    sendLink: 'Send en partilenke',
+    sendLinkDetail:
+      'Et parti med hvem som helst. Motstanderen trenger ingen konto: klikk og spill.',
+    yourFriends: 'Vennene dine',
+    nobodyYet: 'ingen ennå',
+    online: 'pålogget',
+    offline: 'frakoblet',
+    challenge: 'Utfordre',
     yourColour: 'Fargen din',
     colourRandom: 'Tilfeldig',
     colourWhite: 'Hvit',
     colourBlack: 'Svart',
     ratedLabel: 'Ratet parti',
+    ready: 'Partiet er klart',
+    readyHint: 'Send lenken til motstanderen. Partiet starter når den åpnes.',
+    enterGame: 'Gå til partiet',
     rated: 'Ratet',
+    casual: 'Vennskapelig',
+    shareText: 'Kom og spill et parti!',
+    linkCopied: 'Lenken er kopiert',
+    linkCopiedHint: 'Send den til motstanderen.',
     copyFailed: 'Kunne ikke kopiere',
     challengeSent: 'Utfordring sendt til {pseudo}.',
+    started: 'Partiet er i gang.',
   },
 
   next: {
@@ -514,13 +570,36 @@ export const nb: Traduction = {
 
   level: {
     title: 'Nivåtest',
+    intro:
+      'Tolv stillinger, vanskeligere eller lettere etter svarene dine. Til slutt et anslått nivå og det som hjelper deg videre.',
+    howItWorks: 'Slik fungerer det',
+    how1: 'Én stilling, ett trekk, så den neste. Finner du det, blir neste vanskeligere, ellers lettere. Ingen hint og ikke noe nytt forsøk.',
+    how3: 'Testen endrer verken oppgaveratingen eller Eloen din. Regn med seks minutter.',
+    start: 'Start testen',
     seeMyTier: 'Se trinnet mitt',
+    loadFailed: 'Stillingen kunne ikke lastes.',
+    positionOf: 'Stilling {n} av {total}',
+    whiteToPlay: 'Hvit trekker: finn det beste trekket.',
+    blackToPlay: 'Svart trekker: finn det beste trekket.',
+    found: 'Funnet',
     missed: 'Bom',
+    theMoveWas: 'Trekket var',
+    nextPosition: 'Neste stilling',
+    seeMyLevel: 'Se nivået mitt',
+    whereWeAre: 'Slik går målingen',
+    yourLevel: 'Ditt anslåtte nivå',
+    foundOf: '{reussies} / {total} funnet',
+    range: 'mellom {bas} og {haut}',
     yourTier: 'Trinnet ditt',
+    firstOpponentBefore: 'Første foreslåtte motstander mot datamaskinen:',
+    whatProgresses: 'Det som hjelper meg nå',
+    playAtThisLevel: 'Spill på dette nivået',
+    retake: 'Ta testen på nytt',
   },
 
   tier: {
     title: 'Trinnet ditt',
+    retake: 'Ta testen på nytt',
   },
 
   principles: {
@@ -574,6 +653,7 @@ export const nb: Traduction = {
   revoir: {
     nav: 'Mine feil å repetere',
     navHint: 'Dine egne feil, tilbake til rett tid',
+    next: 'Neste stilling',
     analyse: 'Analyser et parti',
   },
 
@@ -611,6 +691,10 @@ export const nb: Traduction = {
     resignConfirm: 'Vil du gi opp dette partiet?',
     versus: 'mot {nom}',
     gameOver: 'Partiet er over: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Lenken er kopiert',
   },
 
   streak: {
@@ -884,7 +968,12 @@ export const nb: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Slik fungerer det',
+  },
+
   lesson: {
+    coach: 'Treneren',
     muteCoach: 'Slå av trenerens stemme',
     unmuteCoach: 'Slå på trenerens stemme',
     previous: 'Forrige',
@@ -921,6 +1010,7 @@ export const nb: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Lenken er kopiert',
     share: 'Del',
   },
 
@@ -935,6 +1025,7 @@ export const nb: Traduction = {
     join: 'bli med',
     intro:
       'Pågående partier, partier som søker motstander, og det vennene dine spiller mot datamaskinen.',
+    serverDown: 'Spillserveren svarer ikke',
     noFriendPlaying: 'Ingen av vennene dine spiller nå',
     seeAllGames: 'Se alle partier',
     nobodyPlaying: 'Ingen spiller nå',
@@ -1004,6 +1095,7 @@ export const nb: Traduction = {
 
   api: {
     passwordTooShort: 'Passordet er for kort (minst 8 tegn).',
+    illegalMove: 'Ulovlig trekk.',
   },
 
   niveaux: {
@@ -1135,6 +1227,7 @@ export const nb: Traduction = {
     paceClassical: 'Klassisk',
     puzzles: 'Sjakkoppgaver',
     filterOnline: 'På nett',
+    online: 'pålogget',
     gamesCount: '{n} partier',
     password: 'Passord',
     onlineMeasure: 'På nett',

@@ -276,9 +276,47 @@ export const uk: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Забагато дій одразу. Зачекай трохи.',
+      linkUsed: 'Це посилання вже від завершеної партії. Створи нову.',
+      notYourTurn: 'Зараз не твій хід.',
+      flagged: 'Час вийшов.',
+      illegal: 'Неприпустимий хід.',
+      unknown: 'Сервер відхилив запит.',
+    },
+    connecting: 'Підключення до партії…',
+    serverDown: 'Ігровий сервер недоступний',
+    reconnecting:
+      "Зв'язок втрачено, підключаємося знову. Місце за тобою: поразка можлива, лише якщо суперник чекає, і не раніше половини часу.",
+    waitingPlayer: 'Очікування…',
+    disconnected: 'не в мережі',
+    reviewOver: 'Ти дивишся один із попередніх ходів. Партію завершено, поспішати нікуди.',
+    reviewLive: 'Ти дивишся один із попередніх ходів. Годинник далі йде.',
+    backToLive: 'Назад до партії',
     hintFailed: 'Зараз не вдається обчислити підказку.',
+    hintAlreadyTold: 'Суперник уже знає. Попроси ще підказку.',
+    hintWillTell: 'Запитай у рушія найкращий хід. Суперник про це дізнається.',
+    hintAria: 'Попросити підказку',
     resignConfirm: 'Здати партію?',
+    resignAria: 'Здати партію',
+    drawOffered: 'Суперник пропонує нічию.',
+    drawOfferedHint: 'Прийми або відхили нижче.',
+    chat: 'Чат',
+    chatEmpty: 'Привітайся із суперником.',
+    report: 'Поскаржитися',
+    reported: 'Скаргу надіслано',
+    block: 'Заблокувати {nom}',
+    reportedToast: 'Скаргу надіслано. Дякуємо: адміністратор її прочитає.',
+    reportFailed: 'Не вдалося надіслати скаргу. Спробуй ще раз.',
+    blockedToast: 'Повідомлень від {nom} більше не буде видно.',
+    blockedLine: '{nom} заблоковано: повідомлення приховано.',
+    unblock: 'Розблокувати',
+    chatPlaceholder: 'Повідомлення…',
     chatSend: 'Надіслати',
+    waitingOpponent: 'Чекаємо на суперника…',
+    waitingOpponentHint: 'Поділися адресою цієї сторінки. Партія почнеться, щойно суперник прийде.',
+    copyLink: 'Скопіювати посилання',
+    coachPanel: 'Тренер',
   },
 
   appariement: {
@@ -288,15 +326,32 @@ export const uk: Traduction = {
 
   friendGame: {
     title: 'Зіграти з кимось',
+    introLive: 'Вибери контроль часу, потім надішли посилання або виклич когось із контактів.',
     timeControl: 'Контроль часу',
+    orOverDays: 'Або на кілька днів',
+    sendLink: 'Надіслати посилання на партію',
+    sendLinkDetail: 'Партія з ким завгодно. Акаунт супернику не потрібен: одне натискання — і гра.',
+    yourFriends: 'Твої друзі',
+    nobodyYet: 'поки нікого',
+    online: 'у мережі',
+    offline: 'не в мережі',
+    challenge: 'Викликати',
     yourColour: 'Твій колір',
     colourRandom: 'Випадково',
     colourWhite: 'Білі',
     colourBlack: 'Чорні',
     ratedLabel: 'Рейтингова партія',
+    ready: 'Партія готова',
+    readyHint: 'Надішли це посилання супернику. Партія почнеться, щойно його відкриють.',
+    enterGame: 'Увійти в партію',
     rated: 'Рейтингова',
+    casual: 'Товариська',
+    shareText: 'Зіграймо партію!',
+    linkCopied: 'Посилання скопійовано',
+    linkCopiedHint: 'Надішли його супернику.',
     copyFailed: 'Не вдалося скопіювати',
     challengeSent: 'Виклик надіслано: {pseudo}.',
+    started: 'Партія почалася.',
   },
 
   next: {
@@ -595,13 +650,36 @@ export const uk: Traduction = {
 
   level: {
     title: 'Тест рівня',
+    intro:
+      'Дванадцять позицій, складніших або легших залежно від відповідей. Наприкінці — приблизний рівень і те, що допоможе рости.',
+    howItWorks: 'Як це працює',
+    how1: 'Одна позиція, один хід — і далі. Хід знайдено — наступна складніша, ні — легша. Без підказок і другої спроби.',
+    how3: 'Тест не змінює ні рейтинг задач, ні Ело. Триває шість хвилин.',
+    start: 'Почати тест',
     seeMyTier: 'Мій щабель',
+    loadFailed: 'Не вдалося завантажити позицію.',
+    positionOf: 'Позиція {n} з {total}',
+    whiteToPlay: 'Хід білих: знайди найкращий хід.',
+    blackToPlay: 'Хід чорних: знайди найкращий хід.',
+    found: 'Знайдено',
     missed: 'Повз',
+    theMoveWas: 'Правильний хід:',
+    nextPosition: 'Наступна позиція',
+    seeMyLevel: 'Мій рівень',
+    whereWeAre: 'Як іде вимірювання',
+    yourLevel: 'Твій приблизний рівень',
+    foundOf: '{reussies} / {total} знайдено',
+    range: 'від {bas} до {haut}',
     yourTier: 'Твій щабель',
+    firstOpponentBefore: "Перший суперник проти комп'ютера:",
+    whatProgresses: 'Що допоможе мені рости зараз',
+    playAtThisLevel: 'Грати на цьому рівні',
+    retake: 'Пройти тест знову',
   },
 
   tier: {
     title: 'Твій щабель',
+    retake: 'Пройти тест знову',
   },
 
   principles: {
@@ -665,6 +743,7 @@ export const uk: Traduction = {
   revoir: {
     nav: 'Мої помилки на повторення',
     navHint: 'Твої власні помилки, знову і в потрібний момент',
+    next: 'Наступна позиція',
     analyse: 'Розібрати партію',
   },
 
@@ -702,6 +781,10 @@ export const uk: Traduction = {
     resignConfirm: 'Здати цю партію?',
     versus: 'суперник: {nom}',
     gameOver: 'Партію закінчено: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Посилання скопійовано',
   },
 
   streak: {
@@ -1003,7 +1086,12 @@ export const uk: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Як це працює',
+  },
+
   lesson: {
+    coach: 'Тренер',
     muteCoach: 'Вимкнути голос тренера',
     unmuteCoach: 'Увімкнути голос тренера',
     previous: 'Назад',
@@ -1042,6 +1130,7 @@ export const uk: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Посилання скопійовано',
     share: 'Поділитися',
   },
 
@@ -1055,6 +1144,7 @@ export const uk: Traduction = {
   watch: {
     join: 'приєднатися',
     intro: "Поточні партії, партії в пошуку суперника та ігри друзів із комп'ютером.",
+    serverDown: 'Ігровий сервер недоступний',
     noFriendPlaying: 'Ніхто з друзів зараз не грає',
     seeAllGames: 'Усі партії',
     nobodyPlaying: 'Зараз ніхто не грає',
@@ -1125,6 +1215,7 @@ export const uk: Traduction = {
 
   api: {
     passwordTooShort: 'Пароль надто короткий (щонайменше 8 символів).',
+    illegalMove: 'Неприпустимий хід.',
   },
 
   qualites: {
@@ -1289,6 +1380,7 @@ export const uk: Traduction = {
     puzzles: 'Задачі',
     statusCheckmate: 'Мат',
     filterOnline: 'У мережі',
+    online: 'у мережі',
     gamesCount: 'Партій: {n}',
     password: 'Пароль',
     onlineMeasure: 'У мережі',

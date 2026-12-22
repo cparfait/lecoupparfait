@@ -251,9 +251,47 @@ export const lv: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Pārāk daudz darbību reizē. Mazliet pagaidi.',
+      linkUsed: 'Šī saite ir no pabeigtas partijas. Izveido jaunu.',
+      notYourTurn: 'Nav tavs gājiens.',
+      flagged: 'Laiks beidzies.',
+      illegal: 'Neatļauts gājiens.',
+      unknown: 'Serveris noraidīja pieprasījumu.',
+    },
+    connecting: 'Savienojas ar partiju…',
+    serverDown: 'Spēles serveris nav pieejams',
+    reconnecting:
+      'Savienojums zudis, savienojas no jauna. Tava vieta saglabāta: zaudēsi tikai tad, ja pretinieks gaida, un ne pirms puses laika.',
+    waitingPlayer: 'Gaida…',
+    disconnected: 'nav savienojuma',
+    reviewOver: 'Tu skaties agrāku gājienu. Partija beigusies, nav kur steigties.',
+    reviewLive: 'Tu skaties agrāku gājienu. Pulkstenis tomēr iet.',
+    backToLive: 'Atpakaļ uz partiju',
     hintFailed: 'Pašlaik padomu nevar aprēķināt.',
+    hintAlreadyTold: 'Pretinieks jau zina. Palūdz vēl vienu padomu.',
+    hintWillTell: 'Jautā dzinējam labāko gājienu. Pretiniekam par to paziņos.',
+    hintAria: 'Lūgt padomu',
     resignConfirm: 'Vai padoties?',
+    resignAria: 'Padoties',
+    drawOffered: 'Pretinieks piedāvā neizšķirtu.',
+    drawOfferedHint: 'Pieņem vai noraidi zemāk.',
+    chat: 'Tērzēšana',
+    chatEmpty: 'Sasveicinies ar pretinieku.',
+    report: 'Ziņot',
+    reported: 'Ziņots',
+    block: 'Bloķēt: {nom}',
+    reportedToast: 'Par ziņu paziņots. Paldies: administrators to izlasīs.',
+    reportFailed: 'Neizdevās nosūtīt ziņojumu. Mēģini vēlreiz.',
+    blockedToast: 'Tu vairs neredzēsi ziņas no: {nom}.',
+    blockedLine: 'Bloķēts: {nom}. Ziņas ir paslēptas.',
+    unblock: 'Atbloķēt',
+    chatPlaceholder: 'Ziņa…',
     chatSend: 'Sūtīt',
+    waitingOpponent: 'Gaida pretinieku…',
+    waitingOpponentHint: 'Padalies ar šīs lapas adresi. Partija sāksies, tiklīdz kāds ieradīsies.',
+    copyLink: 'Kopēt saiti',
+    coachPanel: 'Treneris',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const lv: Traduction = {
 
   friendGame: {
     title: 'Spēlēt pret kādu',
+    introLive: 'Izvēlies laiku, tad nosūti saiti vai izaicini kādu no kontaktiem.',
     timeControl: 'Laika kontrole',
+    orOverDays: 'Vai vairāku dienu garumā',
+    sendLink: 'Nosūtīt partijas saiti',
+    sendLinkDetail: 'Partija ar jebkuru. Pretiniekam konts nav vajadzīgs: noklikšķina un spēlē.',
+    yourFriends: 'Tavi draugi',
+    nobodyYet: 'vēl neviena',
+    online: 'tiešsaistē',
+    offline: 'bezsaistē',
+    challenge: 'Izaicināt',
     yourColour: 'Tava krāsa',
     colourRandom: 'Nejauši',
     colourWhite: 'Baltie',
     colourBlack: 'Melnie',
     ratedLabel: 'Reitinga partija',
+    ready: 'Partija ir gatava',
+    readyHint: 'Nosūti šo saiti pretiniekam. Partija sāksies, kad to atvērs.',
+    enterGame: 'Ieiet partijā',
     rated: 'Ar reitingu',
+    casual: 'Draudzības',
+    shareText: 'Nāc uzspēlēt partiju!',
+    linkCopied: 'Saite nokopēta',
+    linkCopiedHint: 'Nosūti to pretiniekam.',
     copyFailed: 'Neizdevās nokopēt',
     challengeSent: 'Izaicinājums nosūtīts: {pseudo}.',
+    started: 'Partija sākusies.',
   },
 
   next: {
@@ -514,13 +569,36 @@ export const lv: Traduction = {
 
   level: {
     title: 'Līmeņa tests',
+    intro:
+      'Divpadsmit pozīcijas, grūtākas vai vieglākas pēc tavām atbildēm. Beigās aptuvenais līmenis un tas, kas palīdzēs augt.',
+    howItWorks: 'Kā tas darbojas',
+    how1: 'Viena pozīcija, viens gājiens un tālāk. Ja atrodi, nākamā ir grūtāka, ja ne — vieglāka. Bez padomiem un otra mēģinājuma.',
+    how3: 'Tests nemaina ne uzdevumu reitingu, ne tavu Elo. Tas ilgst sešas minūtes.',
+    start: 'Sākt testu',
     seeMyTier: 'Skatīt manu pakāpi',
+    loadFailed: 'Neizdevās ielādēt pozīciju.',
+    positionOf: '{n}. pozīcija no {total}',
+    whiteToPlay: 'Baltie izdara gājienu: atrodi labāko.',
+    blackToPlay: 'Melnie izdara gājienu: atrodi labāko.',
+    found: 'Atrasts',
     missed: 'Garām',
+    theMoveWas: 'Pareizais gājiens:',
+    nextPosition: 'Nākamā pozīcija',
+    seeMyLevel: 'Skatīt manu līmeni',
+    whereWeAre: 'Kā veicas mērījumam',
+    yourLevel: 'Tavs aptuvenais līmenis',
+    foundOf: 'Atrasti {reussies} / {total}',
+    range: 'no {bas} līdz {haut}',
     yourTier: 'Tava pakāpe',
+    firstOpponentBefore: 'Pirmais ieteiktais datora pretinieks:',
+    whatProgresses: 'Kas man tagad palīdz augt',
+    playAtThisLevel: 'Spēlēt šajā līmenī',
+    retake: 'Atkārtot testu',
   },
 
   tier: {
     title: 'Tava pakāpe',
+    retake: 'Atkārtot testu',
   },
 
   principles: {
@@ -574,6 +652,7 @@ export const lv: Traduction = {
   revoir: {
     nav: 'Manas kļūdas atkārtošanai',
     navHint: 'Tavas paša kļūdas, atkal īstajā brīdī',
+    next: 'Nākamā pozīcija',
     analyse: 'Analizēt partiju',
   },
 
@@ -611,6 +690,10 @@ export const lv: Traduction = {
     resignConfirm: 'Padoties šajā partijā?',
     versus: 'pretinieks: {nom}',
     gameOver: 'Partija beigusies: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Saite nokopēta',
   },
 
   streak: {
@@ -881,7 +964,12 @@ export const lv: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Kā tas darbojas',
+  },
+
   lesson: {
+    coach: 'Treneris',
     muteCoach: 'Izslēgt trenera balsi',
     unmuteCoach: 'Ieslēgt trenera balsi',
     previous: 'Iepriekšējais',
@@ -918,6 +1006,7 @@ export const lv: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Saite nokopēta',
     share: 'Kopīgot',
   },
 
@@ -931,6 +1020,7 @@ export const lv: Traduction = {
   watch: {
     join: 'pievienoties',
     intro: 'Notiekošās partijas, partijas, kas meklē pretinieku, un draugu spēles pret datoru.',
+    serverDown: 'Spēles serveris nav pieejams',
     noFriendPlaying: 'Neviens no draugiem tagad nespēlē',
     seeAllGames: 'Skatīt visas partijas',
     nobodyPlaying: 'Tagad neviens nespēlē',
@@ -1000,6 +1090,7 @@ export const lv: Traduction = {
 
   api: {
     passwordTooShort: 'Parole ir pārāk īsa (vismaz 8 rakstzīmes).',
+    illegalMove: 'Neatļauts gājiens.',
   },
 
   niveaux: {
@@ -1131,6 +1222,7 @@ export const lv: Traduction = {
     paceClassical: 'Klasiskais',
     puzzles: 'Uzdevumi',
     filterOnline: 'Tiešsaistē',
+    online: 'tiešsaistē',
     gamesCount: 'Partijas: {n}',
     password: 'Parole',
     onlineMeasure: 'Tiešsaistē',

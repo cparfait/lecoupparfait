@@ -252,9 +252,47 @@ export const ca: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Massa accions alhora. Espera un moment.',
+      linkUsed: "Aquest enllaç és d'una partida acabada. Crea'n una altra.",
+      notYourTurn: 'No és el teu torn.',
+      flagged: "S'ha acabat el temps.",
+      illegal: 'Jugada il·legal.',
+      unknown: 'El servidor ha rebutjat la petició.',
+    },
+    connecting: 'Connectant amb la partida…',
+    serverDown: 'Servidor de joc inaccessible',
+    reconnecting:
+      'Connexió perduda, reconnectant. Et guardem el lloc: només perds si el rival espera, i mai abans de la meitat del temps.',
+    waitingPlayer: 'Esperant…',
+    disconnected: 'desconnectat',
+    reviewOver: "Mires una jugada anterior. La partida s'ha acabat, no hi ha pressa.",
+    reviewLive: 'Mires una jugada anterior. El rellotge continua corrent.',
+    backToLive: 'Torna al directe',
     hintFailed: 'Ara mateix no es pot calcular cap pista.',
+    hintAlreadyTold: 'El rival ja ho sap. Demana una altra pista.',
+    hintWillTell: 'Demana la millor jugada al motor. El rival en serà avisat.',
+    hintAria: 'Demana una pista',
     resignConfirm: 'Vols abandonar la partida?',
+    resignAria: 'Abandona la partida',
+    drawOffered: 'El rival ofereix taules.',
+    drawOfferedHint: 'Accepta o rebutja a sota.',
+    chat: 'Xat',
+    chatEmpty: 'Saluda el teu rival.',
+    report: 'Denuncia',
+    reported: 'Denunciat',
+    block: 'Bloqueja {nom}',
+    reportedToast: "Missatge denunciat. Gràcies: l'administrador el llegirà.",
+    reportFailed: "No s'ha pogut enviar la denúncia. Torna-ho a provar.",
+    blockedToast: 'Ja no veuràs els missatges de {nom}.',
+    blockedLine: 'Has bloquejat {nom}: els missatges estan amagats.',
+    unblock: 'Desbloqueja',
+    chatPlaceholder: 'Missatge…',
     chatSend: 'Enviar',
+    waitingOpponent: 'Esperant el rival…',
+    waitingOpponentHint: "Comparteix l'adreça d'aquesta pàgina. La partida comença quan arribi.",
+    copyLink: "Copia l'enllaç",
+    coachPanel: "L'entrenador",
   },
 
   appariement: {
@@ -264,15 +302,32 @@ export const ca: Traduction = {
 
   friendGame: {
     title: 'Jugar contra algú',
+    introLive: 'Tria un ritme i envia un enllaç o repta un contacte.',
     timeControl: 'Ritme de joc',
+    orOverDays: 'O durant uns quants dies',
+    sendLink: 'Envia un enllaç de partida',
+    sendLinkDetail: 'Una partida amb qui vulguis. El rival no necessita compte: clica i juga.',
+    yourFriends: 'Els teus amics',
+    nobodyYet: 'ningú encara',
+    online: 'en línia',
+    offline: 'desconnectat',
+    challenge: 'Repta',
     yourColour: 'El teu color',
     colourRandom: 'Atzar',
     colourWhite: 'Blanques',
     colourBlack: 'Negres',
     ratedLabel: 'Partida puntuada',
+    ready: 'La partida està a punt',
+    readyHint: "Envia aquest enllaç al rival. La partida comença quan l'obri.",
+    enterGame: 'Entra a la partida',
     rated: 'Puntuada',
+    casual: 'Amistosa',
+    shareText: 'Vine a jugar una partida!',
+    linkCopied: 'Enllaç copiat',
+    linkCopiedHint: "Envia'l al teu rival.",
     copyFailed: 'No s’ha pogut copiar',
     challengeSent: 'Desafiament enviat a {pseudo}.',
+    started: 'Partida començada.',
   },
 
   next: {
@@ -515,13 +570,36 @@ export const ca: Traduction = {
 
   level: {
     title: 'Prova de nivell',
+    intro:
+      'Dotze posicions, més o menys difícils segons les respostes. Al final, un nivell estimat i allò que et farà progressar.',
+    howItWorks: 'Com funciona',
+    how1: "Una posició, una jugada, i a la següent. Si l'encertes, la pròxima és més difícil; si no, més fàcil. Sense pistes ni segon intent.",
+    how3: "El test no canvia ni la puntuació de puzles ni l'Elo. Calcula sis minuts.",
+    start: 'Comença el test',
     seeMyTier: 'Veure el meu nivell',
+    loadFailed: "No s'ha pogut carregar la posició.",
+    positionOf: 'Posició {n} de {total}',
+    whiteToPlay: 'Juguen blanques: troba la millor jugada.',
+    blackToPlay: 'Juguen negres: troba la millor jugada.',
+    found: 'Trobada',
     missed: 'Fallat',
+    theMoveWas: 'La jugada era',
+    nextPosition: 'Posició següent',
+    seeMyLevel: 'Mostra el meu nivell',
+    whereWeAre: 'Com va la mesura',
+    yourLevel: 'El teu nivell estimat',
+    foundOf: '{reussies} / {total} trobades',
+    range: 'entre {bas} i {haut}',
     yourTier: 'El teu nivell',
+    firstOpponentBefore: "Primer rival proposat contra l'ordinador:",
+    whatProgresses: 'Què em fa progressar ara',
+    playAtThisLevel: 'Juga a aquest nivell',
+    retake: 'Repeteix el test',
   },
 
   tier: {
     title: 'El teu nivell',
+    retake: 'Repeteix el test',
   },
 
   principles: {
@@ -575,6 +653,7 @@ export const ca: Traduction = {
   revoir: {
     nav: 'Els meus errors per repassar',
     navHint: 'Els teus propis errors, de nou en el moment just',
+    next: 'Posició següent',
     analyse: 'Analitzar una partida',
   },
 
@@ -612,6 +691,10 @@ export const ca: Traduction = {
     resignConfirm: 'Vols abandonar aquesta partida?',
     versus: 'contra {nom}',
     gameOver: 'Partida acabada: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Enllaç copiat',
   },
 
   streak: {
@@ -884,7 +967,12 @@ export const ca: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Com funciona',
+  },
+
   lesson: {
+    coach: "L'entrenador",
     muteCoach: "Silenciar l'entrenador",
     unmuteCoach: "Activar la veu de l'entrenador",
     previous: 'Anterior',
@@ -921,6 +1009,7 @@ export const ca: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Enllaç copiat',
     share: 'Compartir',
   },
 
@@ -935,6 +1024,7 @@ export const ca: Traduction = {
     join: 'unir-se',
     intro:
       "Les partides en curs, les que busquen rival i el que els teus amics juguen contra l'ordinador.",
+    serverDown: 'Servidor de joc inaccessible',
     noFriendPlaying: 'Cap amic teu està jugant ara',
     seeAllGames: 'Veure totes les partides',
     nobodyPlaying: 'Ningú està jugant ara',
@@ -1005,6 +1095,7 @@ export const ca: Traduction = {
 
   api: {
     passwordTooShort: 'Contrasenya massa curta (8 caràcters com a mínim).',
+    illegalMove: 'Jugada il·legal.',
   },
 
   niveaux: {
@@ -1136,6 +1227,7 @@ export const ca: Traduction = {
     paceClassical: 'Clàssica',
     puzzles: 'Problemes',
     filterOnline: 'En línia',
+    online: 'en línia',
     gamesCount: '{n} partides',
     password: 'Contrasenya',
     onlineMeasure: 'En línia',

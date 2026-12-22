@@ -248,9 +248,47 @@ export const sk: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Priveľa akcií naraz. Chvíľu počkaj.',
+      linkUsed: 'Tento odkaz patrí skončenej partii. Vytvor novú.',
+      notYourTurn: 'Nie si na ťahu.',
+      flagged: 'Čas vypršal.',
+      illegal: 'Neplatný ťah.',
+      unknown: 'Server požiadavku odmietol.',
+    },
+    connecting: 'Pripájanie k partii…',
+    serverDown: 'Herný server je nedostupný',
+    reconnecting:
+      'Spojenie sa prerušilo, pripájame sa znova. Miesto ti ostáva: prehráš, len ak súper čaká, a nie pred polovicou času.',
+    waitingPlayer: 'Čakanie…',
+    disconnected: 'odpojené',
+    reviewOver: 'Pozeráš si skorší ťah. Partia sa skončila, niet sa kam ponáhľať.',
+    reviewLive: 'Pozeráš si skorší ťah. Hodiny však bežia ďalej.',
+    backToLive: 'Späť k partii',
     hintFailed: 'Nápovedu teraz nemožno vypočítať.',
+    hintAlreadyTold: 'Súper to už vie. Požiadaj o ďalšiu nápovedu.',
+    hintWillTell: 'Opýtaj sa enginu na najlepší ťah. Súper sa to dozvie.',
+    hintAria: 'Požiadať o nápovedu',
     resignConfirm: 'Vzdať partiu?',
+    resignAria: 'Vzdať partiu',
+    drawOffered: 'Súper ponúka remízu.',
+    drawOfferedHint: 'Prijmi alebo odmietni nižšie.',
+    chat: 'Chat',
+    chatEmpty: 'Pozdrav súpera.',
+    report: 'Nahlásiť',
+    reported: 'Nahlásené',
+    block: 'Blokovať: {nom}',
+    reportedToast: 'Správa nahlásená. Ďakujeme: správca si ju prečíta.',
+    reportFailed: 'Nahlásenie sa nepodarilo odoslať. Skús to znova.',
+    blockedToast: 'Správy od {nom} už neuvidíš.',
+    blockedLine: 'Blokované: {nom}. Správy sú skryté.',
+    unblock: 'Odblokovať',
+    chatPlaceholder: 'Správa…',
     chatSend: 'Odoslať',
+    waitingOpponent: 'Čaká sa na súpera…',
+    waitingOpponentHint: 'Pošli adresu tejto stránky. Partia sa začne, keď súper príde.',
+    copyLink: 'Kopírovať odkaz',
+    coachPanel: 'Tréner',
   },
 
   appariement: {
@@ -260,15 +298,32 @@ export const sk: Traduction = {
 
   friendGame: {
     title: 'Hrať s niekým',
+    introLive: 'Vyber tempo a pošli odkaz alebo vyzvi niekoho z kontaktov.',
     timeControl: 'Tempo hry',
+    orOverDays: 'Alebo na niekoľko dní',
+    sendLink: 'Poslať odkaz na partiu',
+    sendLinkDetail: 'Partia s kýmkoľvek. Súper nepotrebuje účet: klikne a hrá.',
+    yourFriends: 'Tvoji priatelia',
+    nobodyYet: 'zatiaľ nikto',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Vyzvať',
     yourColour: 'Tvoja farba',
     colourRandom: 'Náhodne',
     colourWhite: 'Biely',
     colourBlack: 'Čierny',
     ratedLabel: 'Hodnotená partia',
+    ready: 'Partia je pripravená',
+    readyHint: 'Pošli tento odkaz súperovi. Partia sa začne, keď ho otvorí.',
+    enterGame: 'Vstúpiť do partie',
     rated: 'Hodnotená',
+    casual: 'Priateľská',
+    shareText: 'Poď si zahrať partiu!',
+    linkCopied: 'Odkaz skopírovaný',
+    linkCopiedHint: 'Pošli ho súperovi.',
     copyFailed: 'Nedá sa skopírovať',
     challengeSent: 'Výzva odoslaná: {pseudo}.',
+    started: 'Partia sa začala.',
   },
 
   next: {
@@ -511,13 +566,36 @@ export const sk: Traduction = {
 
   level: {
     title: 'Test úrovne',
+    intro:
+      'Dvanásť pozícií, ťažších alebo ľahších podľa odpovedí. Na konci odhad úrovne a to, čo ťa posunie.',
+    howItWorks: 'Ako to funguje',
+    how1: 'Jedna pozícia, jeden ťah a ďalej. Ak ho nájdeš, ďalšia bude ťažšia, inak ľahšia. Bez nápovedy a druhého pokusu.',
+    how3: 'Test nemení hodnotenie úloh ani tvoje Elo. Rátaj so šiestimi minútami.',
+    start: 'Spustiť test',
     seeMyTier: 'Zobraziť môj stupeň',
+    loadFailed: 'Pozíciu sa nepodarilo načítať.',
+    positionOf: 'Pozícia {n} z {total}',
+    whiteToPlay: 'Biely na ťahu: nájdi najlepší ťah.',
+    blackToPlay: 'Čierny na ťahu: nájdi najlepší ťah.',
+    found: 'Nájdené',
     missed: 'Vedľa',
+    theMoveWas: 'Správny ťah:',
+    nextPosition: 'Ďalšia pozícia',
+    seeMyLevel: 'Zobraziť moju úroveň',
+    whereWeAre: 'Ako pokračuje meranie',
+    yourLevel: 'Tvoja odhadovaná úroveň',
+    foundOf: '{reussies} / {total} nájdených',
+    range: 'medzi {bas} a {haut}',
     yourTier: 'Tvoj stupeň',
+    firstOpponentBefore: 'Prvý navrhnutý súper proti počítaču:',
+    whatProgresses: 'Čo ma teraz posunie',
+    playAtThisLevel: 'Hrať na tejto úrovni',
+    retake: 'Zopakovať test',
   },
 
   tier: {
     title: 'Tvoj stupeň',
+    retake: 'Zopakovať test',
   },
 
   principles: {
@@ -571,6 +649,7 @@ export const sk: Traduction = {
   revoir: {
     nav: 'Moje chyby na zopakovanie',
     navHint: 'Tvoje vlastné chyby, znova a v správnej chvíli',
+    next: 'Ďalšia pozícia',
     analyse: 'Analyzovať partiu',
   },
 
@@ -608,6 +687,10 @@ export const sk: Traduction = {
     resignConfirm: 'Vzdať túto partiu?',
     versus: 'súper: {nom}',
     gameOver: 'Koniec partie: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Odkaz skopírovaný',
   },
 
   streak: {
@@ -878,7 +961,12 @@ export const sk: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Ako to funguje',
+  },
+
   lesson: {
+    coach: 'Tréner',
     muteCoach: 'Stlmiť trénera',
     unmuteCoach: 'Zapnúť hlas trénera',
     previous: 'Predchádzajúce',
@@ -915,6 +1003,7 @@ export const sk: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Odkaz skopírovaný',
     share: 'Zdieľať',
   },
 
@@ -928,6 +1017,7 @@ export const sk: Traduction = {
   watch: {
     join: 'pripojiť sa',
     intro: 'Prebiehajúce partie, partie hľadajúce súpera a hry priateľov proti počítaču.',
+    serverDown: 'Herný server je nedostupný',
     noFriendPlaying: 'Nikto z priateľov teraz nehrá',
     seeAllGames: 'Zobraziť všetky partie',
     nobodyPlaying: 'Teraz nikto nehrá',
@@ -997,6 +1087,7 @@ export const sk: Traduction = {
 
   api: {
     passwordTooShort: 'Heslo je príliš krátke (aspoň 8 znakov).',
+    illegalMove: 'Neplatný ťah.',
   },
 
   niveaux: {
@@ -1128,6 +1219,7 @@ export const sk: Traduction = {
     paceClassical: 'Klasický šach',
     puzzles: 'Úlohy',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: 'Partie: {n}',
     password: 'Heslo',
     onlineMeasure: 'Online',

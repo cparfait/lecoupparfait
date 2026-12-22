@@ -250,9 +250,47 @@ export const ka: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'ძალიან ბევრი მოქმედება ერთად. ცოტა მოიცადე.',
+      linkUsed: 'ეს ბმული დასრულებული პარტიისაა. შექმენი ახალი.',
+      notYourTurn: 'შენი სვლა არ არის.',
+      flagged: 'დრო ამოიწურა.',
+      illegal: 'დაუშვებელი სვლა.',
+      unknown: 'სერვერმა მოთხოვნა უარყო.',
+    },
+    connecting: 'პარტიასთან დაკავშირება…',
+    serverDown: 'თამაშის სერვერი მიუწვდომელია',
+    reconnecting:
+      'კავშირი გაწყდა, ვცდილობთ აღდგენას. ადგილი შენახულია: აგებ მხოლოდ მაშინ, თუ მეტოქე გელოდება, და არა დროის ნახევრამდე.',
+    waitingPlayer: 'მოლოდინი…',
+    disconnected: 'კავშირი არ არის',
+    reviewOver: 'წინა სვლას უყურებ. პარტია დასრულდა, ნუ იჩქარებ.',
+    reviewLive: 'წინა სვლას უყურებ. საათი კი მიდის.',
+    backToLive: 'პარტიაზე დაბრუნება',
     hintFailed: 'მინიშნების გამოთვლა ახლა ვერ ხერხდება.',
+    hintAlreadyTold: 'მეტოქემ უკვე იცის. სთხოვე კიდევ ერთი მინიშნება.',
+    hintWillTell: 'ჰკითხე ძრავას საუკეთესო სვლა. მეტოქეს ეცნობება.',
+    hintAria: 'მინიშნების თხოვნა',
     resignConfirm: 'ნებდები?',
+    resignAria: 'დანებება',
+    drawOffered: 'მეტოქე ფრეს გთავაზობს.',
+    drawOfferedHint: 'მიიღე ან უარყავი ქვემოთ.',
+    chat: 'ჩატი',
+    chatEmpty: 'მიესალმე მეტოქეს.',
+    report: 'გასაჩივრება',
+    reported: 'გასაჩივრებულია',
+    block: 'დაბლოკვა: {nom}',
+    reportedToast: 'შეტყობინება გასაჩივრდა. მადლობა: ადმინისტრატორი წაიკითხავს.',
+    reportFailed: 'საჩივარი ვერ გაიგზავნა. სცადე თავიდან.',
+    blockedToast: 'აღარ დაინახავ შეტყობინებებს: {nom}.',
+    blockedLine: 'დაბლოკილია: {nom}. შეტყობინებები დამალულია.',
+    unblock: 'განბლოკვა',
+    chatPlaceholder: 'შეტყობინება…',
     chatSend: 'გაგზავნა',
+    waitingOpponent: 'ველოდებით მეტოქეს…',
+    waitingOpponentHint: 'გააზიარე ამ გვერდის მისამართი. პარტია მეტოქის მოსვლისთანავე დაიწყება.',
+    copyLink: 'ბმულის კოპირება',
+    coachPanel: 'მწვრთნელი',
   },
 
   appariement: {
@@ -262,15 +300,32 @@ export const ka: Traduction = {
 
   friendGame: {
     title: 'ვინმესთან თამაში',
+    introLive: 'აირჩიე დრო, მერე გაგზავნე ბმული ან გამოიწვიე კონტაქტი.',
     timeControl: 'დროის კონტროლი',
+    orOverDays: 'ან რამდენიმე დღეში',
+    sendLink: 'პარტიის ბმულის გაგზავნა',
+    sendLinkDetail: 'პარტია ვისთანაც გინდა. მეტოქეს ანგარიში არ სჭირდება: აჭერს და თამაშობს.',
+    yourFriends: 'შენი მეგობრები',
+    nobodyYet: 'ჯერ არავინ',
+    online: 'ხაზზე',
+    offline: 'ხაზგარეშე',
+    challenge: 'გამოწვევა',
     yourColour: 'შენი ფერი',
     colourRandom: 'შემთხვევითი',
     colourWhite: 'თეთრები',
     colourBlack: 'შავები',
     ratedLabel: 'სარეიტინგო პარტია',
+    ready: 'პარტია მზადაა',
+    readyHint: 'გაუგზავნე ეს ბმული მეტოქეს. პარტია გახსნისთანავე დაიწყება.',
+    enterGame: 'პარტიაში შესვლა',
     rated: 'სარეიტინგო',
+    casual: 'მეგობრული',
+    shareText: 'მოდი, ვითამაშოთ!',
+    linkCopied: 'ბმული დაკოპირდა',
+    linkCopiedHint: 'გაუგზავნე მეტოქეს.',
     copyFailed: 'კოპირება ვერ მოხერხდა',
     challengeSent: 'გამოწვევა გაიგზავნა: {pseudo}.',
+    started: 'პარტია დაიწყო.',
   },
 
   next: {
@@ -514,13 +569,36 @@ export const ka: Traduction = {
 
   level: {
     title: 'დონის ტესტი',
+    intro:
+      'თორმეტი პოზიცია, პასუხების მიხედვით უფრო რთული ან ადვილი. ბოლოს სავარაუდო დონე და ის, რაც წინ წაგწევს.',
+    howItWorks: 'როგორ მუშაობს',
+    how1: 'ერთი პოზიცია, ერთი სვლა და შემდეგი. თუ იპოვი, შემდეგი უფრო რთულია, თუ არა — უფრო ადვილი. მინიშნებისა და მეორე ცდის გარეშე.',
+    how3: 'ტესტი არ ცვლის არც ამოცანების რეიტინგს, არც ელოს. გრძელდება ექვსი წუთი.',
+    start: 'ტესტის დაწყება',
     seeMyTier: 'ჩემი საფეხურის ნახვა',
+    loadFailed: 'პოზიცია ვერ ჩაიტვირთა.',
+    positionOf: 'პოზიცია {n} / {total}',
+    whiteToPlay: 'თეთრების სვლაა: იპოვე საუკეთესო.',
+    blackToPlay: 'შავების სვლაა: იპოვე საუკეთესო.',
+    found: 'ნაპოვნია',
     missed: 'აცდენა',
+    theMoveWas: 'სწორი სვლა:',
+    nextPosition: 'შემდეგი პოზიცია',
+    seeMyLevel: 'ჩემი დონის ნახვა',
+    whereWeAre: 'როგორ მიდის გაზომვა',
+    yourLevel: 'შენი სავარაუდო დონე',
+    foundOf: 'ნაპოვნია {reussies} / {total}',
+    range: '{bas}-დან {haut}-მდე',
     yourTier: 'შენი საფეხური',
+    firstOpponentBefore: 'პირველი შემოთავაზებული კომპიუტერული მეტოქე:',
+    whatProgresses: 'რა მწევს წინ ახლა',
+    playAtThisLevel: 'ამ დონეზე თამაში',
+    retake: 'ტესტის გამეორება',
   },
 
   tier: {
     title: 'შენი საფეხური',
+    retake: 'ტესტის გამეორება',
   },
 
   principles: {
@@ -574,6 +652,7 @@ export const ka: Traduction = {
   revoir: {
     nav: 'გასამეორებელი შეცდომები',
     navHint: 'შენი საკუთარი შეცდომები, ისევ საჭირო დროს',
+    next: 'შემდეგი პოზიცია',
     analyse: 'პარტიის ანალიზი',
   },
 
@@ -611,6 +690,10 @@ export const ka: Traduction = {
     resignConfirm: 'ნებდები ამ პარტიაში?',
     versus: 'მეტოქე: {nom}',
     gameOver: 'პარტია დასრულდა: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'ბმული დაკოპირდა',
   },
 
   streak: {
@@ -882,7 +965,12 @@ export const ka: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'როგორ მუშაობს',
+  },
+
   lesson: {
+    coach: 'მწვრთნელი',
     muteCoach: 'მწვრთნელის დადუმება',
     unmuteCoach: 'მწვრთნელის ხმის ჩართვა',
     previous: 'წინა',
@@ -919,6 +1007,7 @@ export const ka: Traduction = {
   },
 
   studies: {
+    copiedShort: 'ბმული დაკოპირდა',
     share: 'გაზიარება',
   },
 
@@ -932,6 +1021,7 @@ export const ka: Traduction = {
   watch: {
     join: 'შეერთება',
     intro: 'მიმდინარე პარტიები, მეტოქის მაძიებლები და მეგობრების თამაშები კომპიუტერთან.',
+    serverDown: 'თამაშის სერვერი მიუწვდომელია',
     noFriendPlaying: 'არცერთი მეგობარი ახლა არ თამაშობს',
     seeAllGames: 'ყველა პარტიის ნახვა',
     nobodyPlaying: 'ახლა არავინ თამაშობს',
@@ -1001,6 +1091,7 @@ export const ka: Traduction = {
 
   api: {
     passwordTooShort: 'პაროლი ძალიან მოკლეა (მინიმუმ 8 სიმბოლო).',
+    illegalMove: 'დაუშვებელი სვლა.',
   },
 
   niveaux: {
@@ -1132,6 +1223,7 @@ export const ka: Traduction = {
     paceClassical: 'კლასიკური',
     puzzles: 'ამოცანები',
     filterOnline: 'ონლაინ',
+    online: 'ხაზზე',
     gamesCount: '{n} პარტია',
     password: 'პაროლი',
     onlineMeasure: 'ონლაინ',

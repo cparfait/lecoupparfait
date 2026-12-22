@@ -281,9 +281,48 @@ export const ru: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Слишком много действий сразу. Подожди немного.',
+      linkUsed: 'Эта ссылка уже от завершённой партии. Создай новую.',
+      notYourTurn: 'Сейчас не твой ход.',
+      flagged: 'Время вышло.',
+      illegal: 'Недопустимый ход.',
+      unknown: 'Сервер отклонил запрос.',
+    },
+    connecting: 'Подключение к партии…',
+    serverDown: 'Игровой сервер недоступен',
+    reconnecting:
+      'Связь потеряна, переподключаемся. Место за тобой: поражение возможно, только если соперник ждёт, и не раньше половины времени.',
+    waitingPlayer: 'Ожидание…',
+    disconnected: 'не в сети',
+    reviewOver: 'Ты смотришь один из прошлых ходов. Партия окончена, спешить некуда.',
+    reviewLive: 'Ты смотришь один из прошлых ходов. Часы продолжают идти.',
+    backToLive: 'Вернуться к партии',
     hintFailed: 'Сейчас не удаётся вычислить подсказку.',
+    hintAlreadyTold: 'Соперник уже знает. Попроси ещё подсказку.',
+    hintWillTell: 'Спроси у движка лучший ход. Соперник узнает об этом.',
+    hintAria: 'Попросить подсказку',
     resignConfirm: 'Сдать партию?',
+    resignAria: 'Сдать партию',
+    drawOffered: 'Соперник предлагает ничью.',
+    drawOfferedHint: 'Прими или отклони ниже.',
+    chat: 'Чат',
+    chatEmpty: 'Поздоровайся с соперником.',
+    report: 'Пожаловаться',
+    reported: 'Жалоба отправлена',
+    block: 'Заблокировать {nom}',
+    reportedToast: 'Жалоба отправлена. Спасибо: администратор её прочитает.',
+    reportFailed: 'Не удалось отправить жалобу. Попробуй ещё раз.',
+    blockedToast: 'Сообщения {nom} больше не будут видны.',
+    blockedLine: '{nom} в блокировке: сообщения скрыты.',
+    unblock: 'Разблокировать',
+    chatPlaceholder: 'Сообщение…',
     chatSend: 'Отправить',
+    waitingOpponent: 'Ждём соперника…',
+    waitingOpponentHint:
+      'Поделись адресом этой страницы. Партия начнётся, как только соперник придёт.',
+    copyLink: 'Скопировать ссылку',
+    coachPanel: 'Тренер',
   },
 
   appariement: {
@@ -293,15 +332,32 @@ export const ru: Traduction = {
 
   friendGame: {
     title: 'Сыграть с кем-то',
+    introLive: 'Выбери контроль времени и отправь ссылку или вызови кого-то из контактов.',
     timeControl: 'Контроль времени',
+    orOverDays: 'Или на несколько дней',
+    sendLink: 'Отправить ссылку на партию',
+    sendLinkDetail: 'Партия с кем угодно. Аккаунт сопернику не нужен: нажал ссылку — и в игре.',
+    yourFriends: 'Твои друзья',
+    nobodyYet: 'пока никого',
+    online: 'в сети',
+    offline: 'не в сети',
+    challenge: 'Вызвать',
     yourColour: 'Твой цвет',
     colourRandom: 'Случайно',
     colourWhite: 'Белые',
     colourBlack: 'Чёрные',
     ratedLabel: 'Рейтинговая партия',
+    ready: 'Партия готова',
+    readyHint: 'Отправь эту ссылку сопернику. Партия начнётся, как только её откроют.',
+    enterGame: 'Войти в партию',
     rated: 'Рейтинговая',
+    casual: 'Товарищеская',
+    shareText: 'Сыграем партию!',
+    linkCopied: 'Ссылка скопирована',
+    linkCopiedHint: 'Отправь её сопернику.',
     copyFailed: 'Не удалось скопировать',
     challengeSent: 'Вызов отправлен: {pseudo}.',
+    started: 'Партия началась.',
   },
 
   next: {
@@ -600,13 +656,36 @@ export const ru: Traduction = {
 
   level: {
     title: 'Тест уровня',
+    intro:
+      'Двенадцать позиций, сложнее или легче в зависимости от ответов. В конце — примерный уровень и то, что поможет расти.',
+    howItWorks: 'Как это работает',
+    how1: 'Одна позиция, один ход — и дальше. Нашёлся ход — следующая сложнее, нет — легче. Без подсказок и второй попытки.',
+    how3: 'Тест не меняет ни рейтинг задач, ни Эло. Займёт шесть минут.',
+    start: 'Начать тест',
     seeMyTier: 'Моя ступень',
+    loadFailed: 'Не удалось загрузить позицию.',
+    positionOf: 'Позиция {n} из {total}',
+    whiteToPlay: 'Ход белых: найди лучший ход.',
+    blackToPlay: 'Ход чёрных: найди лучший ход.',
+    found: 'Найдено',
     missed: 'Мимо',
+    theMoveWas: 'Верный ход:',
+    nextPosition: 'Следующая позиция',
+    seeMyLevel: 'Узнать мой уровень',
+    whereWeAre: 'Как идёт измерение',
+    yourLevel: 'Твой примерный уровень',
+    foundOf: '{reussies} / {total} найдено',
+    range: 'от {bas} до {haut}',
     yourTier: 'Твоя ступень',
+    firstOpponentBefore: 'Первый соперник против компьютера:',
+    whatProgresses: 'Что поможет мне расти сейчас',
+    playAtThisLevel: 'Играть на этом уровне',
+    retake: 'Пройти тест снова',
   },
 
   tier: {
     title: 'Твоя ступень',
+    retake: 'Пройти тест снова',
   },
 
   principles: {
@@ -670,6 +749,7 @@ export const ru: Traduction = {
   revoir: {
     nav: 'Мои ошибки на повторение',
     navHint: 'Твои собственные ошибки, снова и в нужный момент',
+    next: 'Следующая позиция',
     analyse: 'Разобрать партию',
   },
 
@@ -707,6 +787,10 @@ export const ru: Traduction = {
     resignConfirm: 'Сдать эту партию?',
     versus: 'соперник: {nom}',
     gameOver: 'Партия окончена: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Ссылка скопирована',
   },
 
   streak: {
@@ -1008,7 +1092,12 @@ export const ru: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Как это работает',
+  },
+
   lesson: {
+    coach: 'Тренер',
     muteCoach: 'Выключить голос тренера',
     unmuteCoach: 'Включить голос тренера',
     previous: 'Назад',
@@ -1047,6 +1136,7 @@ export const ru: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Ссылка скопирована',
     share: 'Поделиться',
   },
 
@@ -1060,6 +1150,7 @@ export const ru: Traduction = {
   watch: {
     join: 'войти',
     intro: 'Идущие партии, партии в поиске соперника и игры друзей с компьютером.',
+    serverDown: 'Игровой сервер недоступен',
     noFriendPlaying: 'Никто из друзей сейчас не играет',
     seeAllGames: 'Все партии',
     nobodyPlaying: 'Сейчас никто не играет',
@@ -1130,6 +1221,7 @@ export const ru: Traduction = {
 
   api: {
     passwordTooShort: 'Пароль слишком короткий (минимум 8 символов).',
+    illegalMove: 'Недопустимый ход.',
   },
 
   qualites: {
@@ -1294,6 +1386,7 @@ export const ru: Traduction = {
     puzzles: 'Задачи',
     statusCheckmate: 'Мат',
     filterOnline: 'В сети',
+    online: 'в сети',
     gamesCount: 'Партий: {n}',
     password: 'Пароль',
     onlineMeasure: 'В сети',

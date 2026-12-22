@@ -251,9 +251,47 @@ export const bg: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Твърде много действия наведнъж. Изчакай малко.',
+      linkUsed: 'Тази връзка е от завършила партия. Създай нова.',
+      notYourTurn: 'Не е твой ред.',
+      flagged: 'Времето изтече.',
+      illegal: 'Невалиден ход.',
+      unknown: 'Сървърът отказа заявката.',
+    },
+    connecting: 'Свързване с партията…',
+    serverDown: 'Сървърът за игра е недостъпен',
+    reconnecting:
+      'Връзката прекъсна, свързваме се отново. Мястото ти е запазено: губиш само ако съперникът чака, и не преди половината време.',
+    waitingPlayer: 'Изчакване…',
+    disconnected: 'без връзка',
+    reviewOver: 'Гледаш по-ранен ход. Партията свърши, няма бързане.',
+    reviewLive: 'Гледаш по-ранен ход. Часовникът обаче продължава.',
+    backToLive: 'Към партията',
     hintFailed: 'В момента не може да се изчисли подсказка.',
+    hintAlreadyTold: 'Съперникът вече знае. Поискай още една подсказка.',
+    hintWillTell: 'Попитай двигателя за най-добрия ход. Съперникът ще бъде уведомен.',
+    hintAria: 'Поискай подсказка',
     resignConfirm: 'Да предадеш ли партията?',
+    resignAria: 'Предай партията',
+    drawOffered: 'Съперникът предлага реми.',
+    drawOfferedHint: 'Приеми или откажи по-долу.',
+    chat: 'Чат',
+    chatEmpty: 'Поздрави съперника.',
+    report: 'Докладвай',
+    reported: 'Докладвано',
+    block: 'Блокирай {nom}',
+    reportedToast: 'Съобщението е докладвано. Благодарим: администраторът ще го прочете.',
+    reportFailed: 'Докладът не беше изпратен. Опитай пак.',
+    blockedToast: 'Няма да виждаш повече съобщения от {nom}.',
+    blockedLine: '{nom} е в блокирани: съобщенията са скрити.',
+    unblock: 'Отблокирай',
+    chatPlaceholder: 'Съобщение…',
     chatSend: 'Изпрати',
+    waitingOpponent: 'Изчакване на съперника…',
+    waitingOpponentHint: 'Сподели адреса на тази страница. Партията започва, щом съперникът дойде.',
+    copyLink: 'Копирай връзката',
+    coachPanel: 'Треньорът',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const bg: Traduction = {
 
   friendGame: {
     title: 'Играй срещу някого',
+    introLive: 'Избери време, после изпрати връзка или предизвикай някого от контактите.',
     timeControl: 'Контрола на времето',
+    orOverDays: 'Или за няколко дни',
+    sendLink: 'Изпрати връзка за партия',
+    sendLinkDetail: 'Партия с когото искаш. Съперникът няма нужда от профил: натиска и играе.',
+    yourFriends: 'Твоите приятели',
+    nobodyYet: 'още никой',
+    online: 'на линия',
+    offline: 'извън линия',
+    challenge: 'Предизвикай',
     yourColour: 'Твоят цвят',
     colourRandom: 'Случайно',
     colourWhite: 'Белите',
     colourBlack: 'Черните',
     ratedLabel: 'Партия за рейтинг',
+    ready: 'Партията е готова',
+    readyHint: 'Изпрати тази връзка на съперника. Партията започва, щом я отвори.',
+    enterGame: 'Влез в партията',
     rated: 'За рейтинг',
+    casual: 'Приятелска',
+    shareText: 'Ела да изиграем партия!',
+    linkCopied: 'Връзката е копирана',
+    linkCopiedHint: 'Изпрати я на съперника.',
     copyFailed: 'Неуспешно копиране',
     challengeSent: 'Изпратено предизвикателство: {pseudo}.',
+    started: 'Партията започна.',
   },
 
   next: {
@@ -515,13 +570,36 @@ export const bg: Traduction = {
 
   level: {
     title: 'Тест за ниво',
+    intro:
+      'Дванадесет позиции, по-трудни или по-лесни според отговорите. Накрая примерно ниво и това, което ще ти помогне да напреднеш.',
+    howItWorks: 'Как работи',
+    how1: 'Една позиция, един ход и напред. Намериш ли го, следващата е по-трудна, иначе по-лесна. Без подсказка и втори опит.',
+    how3: 'Тестът не променя нито рейтинга на задачите, нито твоето Ело. Отнема шест минути.',
+    start: 'Започни теста',
     seeMyTier: 'Виж моето стъпало',
+    loadFailed: 'Позицията не се зареди.',
+    positionOf: 'Позиция {n} от {total}',
+    whiteToPlay: 'Белите са на ход: намери най-добрия ход.',
+    blackToPlay: 'Черните са на ход: намери най-добрия ход.',
+    found: 'Намерено',
     missed: 'Пропуск',
+    theMoveWas: 'Верният ход:',
+    nextPosition: 'Следваща позиция',
+    seeMyLevel: 'Виж нивото ми',
+    whereWeAre: 'Как върви измерването',
+    yourLevel: 'Твоето примерно ниво',
+    foundOf: '{reussies} / {total} намерени',
+    range: 'между {bas} и {haut}',
     yourTier: 'Твоето стъпало',
+    firstOpponentBefore: 'Първи предложен съперник срещу компютъра:',
+    whatProgresses: 'Какво ми помага сега',
+    playAtThisLevel: 'Играй на това ниво',
+    retake: 'Направи теста пак',
   },
 
   tier: {
     title: 'Твоето стъпало',
+    retake: 'Направи теста пак',
   },
 
   principles: {
@@ -575,6 +653,7 @@ export const bg: Traduction = {
   revoir: {
     nav: 'Моите грешки за преговор',
     navHint: 'Твоите собствени грешки, отново в точния момент',
+    next: 'Следваща позиция',
     analyse: 'Анализирай партия',
   },
 
@@ -612,6 +691,10 @@ export const bg: Traduction = {
     resignConfirm: 'Да предадеш ли тази партия?',
     versus: 'противник: {nom}',
     gameOver: 'Край на партията: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Връзката е копирана',
   },
 
   streak: {
@@ -883,7 +966,12 @@ export const bg: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Как работи',
+  },
+
   lesson: {
+    coach: 'Треньорът',
     muteCoach: 'Заглуши треньора',
     unmuteCoach: 'Включи гласа на треньора',
     previous: 'Предишно',
@@ -920,6 +1008,7 @@ export const bg: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Връзката е копирана',
     share: 'Сподели',
   },
 
@@ -933,6 +1022,7 @@ export const bg: Traduction = {
   watch: {
     join: 'включи се',
     intro: 'Текущите партии, тези, които търсят противник, и игрите на приятелите ти с компютъра.',
+    serverDown: 'Сървърът за игра е недостъпен',
     noFriendPlaying: 'Никой от приятелите ти не играе сега',
     seeAllGames: 'Виж всички партии',
     nobodyPlaying: 'Никой не играе сега',
@@ -1002,6 +1092,7 @@ export const bg: Traduction = {
 
   api: {
     passwordTooShort: 'Паролата е твърде кратка (поне 8 знака).',
+    illegalMove: 'Невалиден ход.',
   },
 
   niveaux: {
@@ -1133,6 +1224,7 @@ export const bg: Traduction = {
     paceClassical: 'Класически',
     puzzles: 'Задачи',
     filterOnline: 'На линия',
+    online: 'на линия',
     gamesCount: '{n} партии',
     password: 'Парола',
     onlineMeasure: 'На линия',

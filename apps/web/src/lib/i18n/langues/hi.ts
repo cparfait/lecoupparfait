@@ -277,9 +277,47 @@ export const hi: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'एक साथ बहुत सारी क्रियाएँ। थोड़ा रुकें।',
+      linkUsed: 'यह लिंक समाप्त बाज़ी का है। नई बाज़ी बनाएँ।',
+      notYourTurn: 'अभी आपकी चाल नहीं है।',
+      flagged: 'समय समाप्त।',
+      illegal: 'अवैध चाल।',
+      unknown: 'सर्वर ने अनुरोध अस्वीकार किया।',
+    },
+    connecting: 'बाज़ी से जुड़ रहे हैं…',
+    serverDown: 'गेम सर्वर उपलब्ध नहीं',
+    reconnecting:
+      'कनेक्शन टूट गया, फिर जुड़ रहे हैं। आपकी जगह सुरक्षित है: हार तभी होगी जब प्रतिद्वंद्वी प्रतीक्षा करे, और आधे समय से पहले नहीं।',
+    waitingPlayer: 'प्रतीक्षा…',
+    disconnected: 'डिस्कनेक्ट',
+    reviewOver: 'आप पिछली चाल देख रहे हैं। बाज़ी खत्म हो चुकी है, कोई जल्दी नहीं।',
+    reviewLive: 'आप पिछली चाल देख रहे हैं। घड़ी चलती रहती है।',
+    backToLive: 'लाइव पर लौटें',
     hintFailed: 'अभी संकेत नहीं निकाला जा सकता।',
+    hintAlreadyTold: 'प्रतिद्वंद्वी को पहले ही पता है। एक और संकेत माँगें।',
+    hintWillTell: 'इंजन से सबसे अच्छी चाल पूछें। प्रतिद्वंद्वी को बताया जाएगा।',
+    hintAria: 'संकेत माँगें',
     resignConfirm: 'बाज़ी छोड़ दें?',
+    resignAria: 'बाज़ी छोड़ें',
+    drawOffered: 'प्रतिद्वंद्वी ने ड्रॉ का प्रस्ताव दिया है।',
+    drawOfferedHint: 'नीचे स्वीकार या अस्वीकार करें।',
+    chat: 'चैट',
+    chatEmpty: 'प्रतिद्वंद्वी को नमस्ते कहें।',
+    report: 'रिपोर्ट करें',
+    reported: 'रिपोर्ट किया गया',
+    block: '{nom} को ब्लॉक करें',
+    reportedToast: 'संदेश की रिपोर्ट हो गई। धन्यवाद: व्यवस्थापक इसे पढ़ेंगे।',
+    reportFailed: 'रिपोर्ट नहीं भेजी जा सकी। फिर कोशिश करें।',
+    blockedToast: 'अब आपको {nom} के संदेश नहीं दिखेंगे।',
+    blockedLine: '{nom} ब्लॉक है: संदेश छिपे हुए हैं।',
+    unblock: 'अनब्लॉक करें',
+    chatPlaceholder: 'संदेश…',
     chatSend: 'भेजें',
+    waitingOpponent: 'प्रतिद्वंद्वी की प्रतीक्षा…',
+    waitingOpponentHint: 'इस पेज का पता साझा करें। प्रतिद्वंद्वी के आते ही बाज़ी शुरू होगी।',
+    copyLink: 'लिंक कॉपी करें',
+    coachPanel: 'कोच',
   },
 
   appariement: {
@@ -289,15 +327,32 @@ export const hi: Traduction = {
 
   friendGame: {
     title: 'किसी के साथ खेलें',
+    introLive: 'समय चुनें, फिर लिंक भेजें या किसी संपर्क को चुनौती दें।',
     timeControl: 'समय',
+    orOverDays: 'या कई दिनों में',
+    sendLink: 'बाज़ी का लिंक भेजें',
+    sendLinkDetail: 'किसी के भी साथ बाज़ी। प्रतिद्वंद्वी को खाता नहीं चाहिए: क्लिक करें और खेलें।',
+    yourFriends: 'आपके मित्र',
+    nobodyYet: 'अभी कोई नहीं',
+    online: 'ऑनलाइन',
+    offline: 'ऑफ़लाइन',
+    challenge: 'चुनौती दें',
     yourColour: 'तुम्हारा रंग',
     colourRandom: 'यादृच्छिक',
     colourWhite: 'सफ़ेद',
     colourBlack: 'काला',
     ratedLabel: 'रेटेड बाज़ी',
+    ready: 'बाज़ी तैयार है',
+    readyHint: 'यह लिंक प्रतिद्वंद्वी को भेजें। खोलते ही बाज़ी शुरू होगी।',
+    enterGame: 'बाज़ी में जाएँ',
     rated: 'रेटेड',
+    casual: 'दोस्ताना',
+    shareText: 'आओ, एक बाज़ी खेलें!',
+    linkCopied: 'लिंक कॉपी हुआ',
+    linkCopiedHint: 'इसे प्रतिद्वंद्वी को भेजें।',
     copyFailed: 'कॉपी नहीं हो सका',
     challengeSent: '{pseudo} को चुनौती भेजी गई।',
+    started: 'बाज़ी शुरू हुई।',
   },
 
   next: {
@@ -595,13 +650,36 @@ export const hi: Traduction = {
 
   level: {
     title: 'स्तर परीक्षण',
+    intro:
+      'बारह स्थितियाँ, आपके उत्तरों के अनुसार कठिन या आसान। अंत में अनुमानित स्तर और वह जो आपको आगे बढ़ाएगा।',
+    howItWorks: 'यह कैसे काम करता है',
+    how1: 'एक स्थिति, एक चाल, फिर अगली। मिल जाए तो अगली कठिन, नहीं तो आसान। न संकेत, न दूसरा मौका।',
+    how3: 'यह टेस्ट न आपकी पहेली रेटिंग बदलता है, न Elo। छह मिनट लगेंगे।',
+    start: 'टेस्ट शुरू करें',
     seeMyTier: 'मेरा चरण देखें',
+    loadFailed: 'स्थिति लोड नहीं हो सकी।',
+    positionOf: 'स्थिति {n} / {total}',
+    whiteToPlay: 'सफ़ेद की चाल: सबसे अच्छी चाल खोजें।',
+    blackToPlay: 'काले की चाल: सबसे अच्छी चाल खोजें।',
+    found: 'मिल गई',
     missed: 'चूक गए',
+    theMoveWas: 'सही चाल थी',
+    nextPosition: 'अगली स्थिति',
+    seeMyLevel: 'मेरा स्तर देखें',
+    whereWeAre: 'माप की प्रगति',
+    yourLevel: 'आपका अनुमानित स्तर',
+    foundOf: '{reussies} / {total} मिलीं',
+    range: '{bas} और {haut} के बीच',
     yourTier: 'आपका चरण',
+    firstOpponentBefore: 'कंप्यूटर के विरुद्ध पहला सुझाया प्रतिद्वंद्वी:',
+    whatProgresses: 'अभी मुझे क्या आगे बढ़ाएगा',
+    playAtThisLevel: 'इस स्तर पर खेलें',
+    retake: 'टेस्ट फिर दें',
   },
 
   tier: {
     title: 'आपका चरण',
+    retake: 'टेस्ट फिर दें',
   },
 
   principles: {
@@ -665,6 +743,7 @@ export const hi: Traduction = {
   revoir: {
     nav: 'दोहराने के लिए मेरी ग़लतियाँ',
     navHint: 'आपकी अपनी ग़लतियाँ, सही समय पर फिर से',
+    next: 'अगली स्थिति',
     analyse: 'किसी खेल का विश्लेषण',
   },
 
@@ -702,6 +781,10 @@ export const hi: Traduction = {
     resignConfirm: 'यह बाज़ी छोड़ दें?',
     versus: 'प्रतिद्वंद्वी: {nom}',
     gameOver: 'बाज़ी ख़त्म: {resultat}।',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'लिंक कॉपी हुआ',
   },
 
   streak: {
@@ -1003,7 +1086,12 @@ export const hi: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'यह कैसे काम करता है',
+  },
+
   lesson: {
+    coach: 'कोच',
     muteCoach: 'कोच की आवाज़ बंद करें',
     unmuteCoach: 'कोच की आवाज़ चालू करें',
     previous: 'पिछला',
@@ -1042,6 +1130,7 @@ export const hi: Traduction = {
   },
 
   studies: {
+    copiedShort: 'लिंक कॉपी हुआ',
     share: 'साझा करें',
   },
 
@@ -1055,6 +1144,7 @@ export const hi: Traduction = {
   watch: {
     join: 'शामिल हों',
     intro: 'चल रही बाज़ियाँ, प्रतिद्वंद्वी खोजती बाज़ियाँ और कंप्यूटर के ख़िलाफ़ दोस्तों की बाज़ियाँ।',
+    serverDown: 'गेम सर्वर उपलब्ध नहीं',
     noFriendPlaying: 'अभी आपका कोई दोस्त नहीं खेल रहा',
     seeAllGames: 'सारी बाज़ियाँ देखें',
     nobodyPlaying: 'अभी कोई नहीं खेल रहा',
@@ -1125,6 +1215,7 @@ export const hi: Traduction = {
 
   api: {
     passwordTooShort: 'पासवर्ड बहुत छोटा है (कम से कम 8 अक्षर)।',
+    illegalMove: 'अवैध चाल।',
   },
 
   qualites: {
@@ -1289,6 +1380,7 @@ export const hi: Traduction = {
     puzzles: 'पहेलियाँ',
     statusCheckmate: 'शहमात',
     filterOnline: 'ऑनलाइन',
+    online: 'ऑनलाइन',
     gamesCount: '{n} बाज़ियाँ',
     password: 'पासवर्ड',
     onlineMeasure: 'ऑनलाइन',

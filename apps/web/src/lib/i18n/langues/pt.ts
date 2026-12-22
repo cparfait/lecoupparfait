@@ -285,9 +285,48 @@ export const pt: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Ações demais ao mesmo tempo. Espere um instante.',
+      linkUsed: 'Este link já serviu para uma partida encerrada. Crie outra.',
+      notYourTurn: 'Não é a sua vez.',
+      flagged: 'O tempo acabou.',
+      illegal: 'Lance ilegal.',
+      unknown: 'O servidor recusou o pedido.',
+    },
+    connecting: 'Conectando à partida…',
+    serverDown: 'Servidor de jogo inacessível',
+    reconnecting:
+      'Conexão perdida, reconectando. Seu lugar está guardado: você só perde se o adversário esperar, e nunca antes da metade do tempo.',
+    waitingPlayer: 'Aguardando…',
+    disconnected: 'desconectado',
+    reviewOver: 'Você está vendo um lance anterior. A partida acabou, sem pressa.',
+    reviewLive: 'Você está vendo um lance anterior. O relógio continua correndo.',
+    backToLive: 'Voltar ao vivo',
     hintFailed: 'Não foi possível calcular uma dica agora.',
+    hintAlreadyTold: 'Seu adversário já foi avisado. Peça outra dica.',
+    hintWillTell: 'Peça o melhor lance ao motor. Seu adversário será avisado.',
+    hintAria: 'Pedir uma dica',
     resignConfirm: 'Abandonar a partida?',
+    resignAria: 'Abandonar a partida',
+    drawOffered: 'Seu adversário propõe empate.',
+    drawOfferedHint: 'Aceite ou recuse abaixo.',
+    chat: 'Chat',
+    chatEmpty: 'Diga olá ao seu adversário.',
+    report: 'Denunciar',
+    reported: 'Denunciado',
+    block: 'Bloquear {nom}',
+    reportedToast: 'Mensagem denunciada. Obrigado: o administrador vai ler.',
+    reportFailed: 'Não foi possível enviar a denúncia. Tente de novo.',
+    blockedToast: 'Você não verá mais as mensagens de {nom}.',
+    blockedLine: 'Você bloqueou {nom}: as mensagens estão ocultas.',
+    unblock: 'Desbloquear',
+    chatPlaceholder: 'Mensagem…',
     chatSend: 'Enviar',
+    waitingOpponent: 'Aguardando seu adversário…',
+    waitingOpponentHint:
+      'Compartilhe o endereço desta página. A partida começa assim que alguém chegar.',
+    copyLink: 'Copiar o link',
+    coachPanel: 'O treinador',
   },
 
   appariement: {
@@ -297,15 +336,33 @@ export const pt: Traduction = {
 
   friendGame: {
     title: 'Jogar com alguém',
+    introLive: 'Escolha um ritmo, depois envie um link ou desafie um contato.',
     timeControl: 'Ritmo',
+    orOverDays: 'Ou ao longo de vários dias',
+    sendLink: 'Enviar um link de partida',
+    sendLinkDetail:
+      'Uma partida com qualquer pessoa. O adversário não precisa de conta: clica e joga.',
+    yourFriends: 'Seus amigos',
+    nobodyYet: 'ninguém ainda',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Desafiar',
     yourColour: 'Sua cor',
     colourRandom: 'Aleatório',
     colourWhite: 'Brancas',
     colourBlack: 'Pretas',
     ratedLabel: 'Partida ranqueada',
+    ready: 'A partida está pronta',
+    readyHint: 'Envie este link ao adversário. A partida começa assim que for aberto.',
+    enterGame: 'Entrar na partida',
     rated: 'Ranqueada',
+    casual: 'Amistosa',
+    shareText: 'Venha jogar uma partida!',
+    linkCopied: 'Link copiado',
+    linkCopiedHint: 'Envie ao seu adversário.',
     copyFailed: 'Não foi possível copiar',
     challengeSent: 'Desafio enviado a {pseudo}.',
+    started: 'Partida iniciada.',
   },
 
   next: {
@@ -604,13 +661,36 @@ export const pt: Traduction = {
 
   level: {
     title: 'Teste de nível',
+    intro:
+      'Doze posições, mais ou menos difíceis conforme suas respostas. No fim, um nível estimado e o que fará você progredir.',
+    howItWorks: 'Como funciona',
+    how1: 'Uma posição, um lance, e a próxima. Se acertar, a seguinte é mais difícil; senão, mais fácil. Sem dicas nem segunda tentativa.',
+    how3: 'O teste não muda sua pontuação de puzzles nem seu Elo. Reserve seis minutos.',
+    start: 'Começar o teste',
     seeMyTier: 'Ver meu nível',
+    loadFailed: 'Não foi possível carregar a posição.',
+    positionOf: 'Posição {n} de {total}',
+    whiteToPlay: 'Brancas jogam: encontre o melhor lance.',
+    blackToPlay: 'Pretas jogam: encontre o melhor lance.',
+    found: 'Encontrado',
     missed: 'Errou',
+    theMoveWas: 'O lance era',
+    nextPosition: 'Próxima posição',
+    seeMyLevel: 'Ver meu nível',
+    whereWeAre: 'Como está a medição',
+    yourLevel: 'Seu nível estimado',
+    foundOf: '{reussies} / {total} encontrados',
+    range: 'entre {bas} e {haut}',
     yourTier: 'Seu nível',
+    firstOpponentBefore: 'Primeiro adversário proposto contra o computador:',
+    whatProgresses: 'O que me faz progredir agora',
+    playAtThisLevel: 'Jogar neste nível',
+    retake: 'Refazer o teste',
   },
 
   tier: {
     title: 'Seu nível',
+    retake: 'Refazer o teste',
   },
 
   principles: {
@@ -674,6 +754,7 @@ export const pt: Traduction = {
   revoir: {
     nav: 'Meus erros para rever',
     navHint: 'Seus próprios erros, de volta na hora certa',
+    next: 'Próxima posição',
     analyse: 'Analisar uma partida',
   },
 
@@ -711,6 +792,10 @@ export const pt: Traduction = {
     resignConfirm: 'Abandonar esta partida?',
     versus: 'contra {nom}',
     gameOver: 'Partida encerrada: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Link copiado',
   },
 
   streak: {
@@ -1013,7 +1098,12 @@ export const pt: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Como funciona',
+  },
+
   lesson: {
+    coach: 'O treinador',
     muteCoach: 'Silenciar o treinador',
     unmuteCoach: 'Ligar a voz do treinador',
     previous: 'Anterior',
@@ -1052,6 +1142,7 @@ export const pt: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Link copiado',
     share: 'Compartilhar',
   },
 
@@ -1066,6 +1157,7 @@ export const pt: Traduction = {
     join: 'entrar',
     intro:
       'As partidas em andamento, as que procuram adversário e o que seus amigos jogam contra o computador.',
+    serverDown: 'Servidor de jogo inacessível',
     noFriendPlaying: 'Nenhum dos seus amigos está jogando agora',
     seeAllGames: 'Ver todas as partidas',
     nobodyPlaying: 'Ninguém está jogando agora',
@@ -1136,6 +1228,7 @@ export const pt: Traduction = {
 
   api: {
     passwordTooShort: 'Senha curta demais (mínimo de 8 caracteres).',
+    illegalMove: 'Lance ilegal.',
   },
 
   qualites: {
@@ -1300,6 +1393,7 @@ export const pt: Traduction = {
     puzzles: 'Táticas',
     statusCheckmate: 'Xeque-mate',
     filterOnline: 'On-line',
+    online: 'online',
     gamesCount: '{n} partidas',
     password: 'Senha',
     onlineMeasure: 'On-line',

@@ -253,9 +253,47 @@ export const fi: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Liian monta toimintoa kerralla. Odota hetki.',
+      linkUsed: 'Linkki kuuluu päättyneeseen peliin. Luo uusi.',
+      notYourTurn: 'Ei ole sinun vuorosi.',
+      flagged: 'Aika loppui.',
+      illegal: 'Sääntöjen vastainen siirto.',
+      unknown: 'Palvelin hylkäsi pyynnön.',
+    },
+    connecting: 'Yhdistetään peliin…',
+    serverDown: 'Pelipalvelin ei vastaa',
+    reconnecting:
+      'Yhteys katkesi, yhdistetään uudelleen. Paikkasi säilyy: häviät vain, jos vastustaja odottaa, eikä ennen kuin puolet ajasta on kulunut.',
+    waitingPlayer: 'Odotetaan…',
+    disconnected: 'ei yhteyttä',
+    reviewOver: 'Katsot aiempaa siirtoa. Peli on päättynyt, ei kiirettä.',
+    reviewLive: 'Katsot aiempaa siirtoa. Kello käy silti.',
+    backToLive: 'Takaisin peliin',
     hintFailed: 'Vihjettä ei voi laskea juuri nyt.',
+    hintAlreadyTold: 'Vastustaja tietää jo. Pyydä toinen vihje.',
+    hintWillTell: 'Kysy moottorilta parasta siirtoa. Vastustajalle kerrotaan.',
+    hintAria: 'Pyydä vihje',
     resignConfirm: 'Luovutatko pelin?',
+    resignAria: 'Luovuta peli',
+    drawOffered: 'Vastustaja tarjoaa tasapeliä.',
+    drawOfferedHint: 'Hyväksy tai hylkää alla.',
+    chat: 'Keskustelu',
+    chatEmpty: 'Tervehdi vastustajaasi.',
+    report: 'Ilmoita',
+    reported: 'Ilmoitettu',
+    block: 'Estä {nom}',
+    reportedToast: 'Viestistä ilmoitettu. Kiitos: ylläpitäjä lukee sen.',
+    reportFailed: 'Ilmoitusta ei voitu lähettää. Yritä uudelleen.',
+    blockedToast: 'Et enää näe viestejä käyttäjältä {nom}.',
+    blockedLine: 'Esto: {nom}. Viestit on piilotettu.',
+    unblock: 'Poista esto',
+    chatPlaceholder: 'Viesti…',
     chatSend: 'Lähetä',
+    waitingOpponent: 'Odotetaan vastustajaa…',
+    waitingOpponentHint: 'Jaa tämän sivun osoite. Peli alkaa heti, kun joku saapuu.',
+    copyLink: 'Kopioi linkki',
+    coachPanel: 'Valmentaja',
   },
 
   appariement: {
@@ -265,15 +303,33 @@ export const fi: Traduction = {
 
   friendGame: {
     title: 'Pelaa jotakuta vastaan',
+    introLive: 'Valitse miettimisaika ja lähetä linkki tai haasta yhteystieto.',
     timeControl: 'Miettimisaika',
+    orOverDays: 'Tai usean päivän aikana',
+    sendLink: 'Lähetä pelilinkki',
+    sendLinkDetail:
+      'Peli kenen tahansa kanssa. Vastustaja ei tarvitse tiliä: hän napsauttaa ja pelaa.',
+    yourFriends: 'Ystäväsi',
+    nobodyYet: 'ei vielä ketään',
+    online: 'paikalla',
+    offline: 'poissa',
+    challenge: 'Haasta',
     yourColour: 'Värisi',
     colourRandom: 'Satunnainen',
     colourWhite: 'Valkea',
     colourBlack: 'Musta',
     ratedLabel: 'Pisteytetty peli',
+    ready: 'Peli on valmis',
+    readyHint: 'Lähetä linkki vastustajalle. Peli alkaa, kun hän avaa sen.',
+    enterGame: 'Siirry peliin',
     rated: 'Pisteytetty',
+    casual: 'Ystävyyspeli',
+    shareText: 'Tule pelaamaan!',
+    linkCopied: 'Linkki kopioitu',
+    linkCopiedHint: 'Lähetä se vastustajallesi.',
     copyFailed: 'Kopiointi ei onnistunut',
     challengeSent: 'Haaste lähetetty: {pseudo}.',
+    started: 'Peli alkoi.',
   },
 
   next: {
@@ -518,13 +574,36 @@ export const fi: Traduction = {
 
   level: {
     title: 'Tasotesti',
+    intro:
+      'Kaksitoista asemaa, vastaustesi mukaan vaikeampia tai helpompia. Lopuksi arvioitu taso ja se, mikä vie sinua eteenpäin.',
+    howItWorks: 'Näin se toimii',
+    how1: 'Yksi asema, yksi siirto, sitten seuraava. Jos löydät sen, seuraava on vaikeampi, muuten helpompi. Ei vihjeitä eikä toista yritystä.',
+    how3: 'Testi ei muuta tehtävälukuasi eikä Eloasi. Varaa kuusi minuuttia.',
+    start: 'Aloita testi',
     seeMyTier: 'Katso tasoni',
+    loadFailed: 'Asemaa ei voitu ladata.',
+    positionOf: 'Asema {n}/{total}',
+    whiteToPlay: 'Valkean siirto: etsi paras siirto.',
+    blackToPlay: 'Mustan siirto: etsi paras siirto.',
+    found: 'Löytyi',
     missed: 'Ohi',
+    theMoveWas: 'Siirto oli',
+    nextPosition: 'Seuraava asema',
+    seeMyLevel: 'Näytä tasoni',
+    whereWeAre: 'Mittauksen tilanne',
+    yourLevel: 'Arvioitu tasosi',
+    foundOf: '{reussies} / {total} löydetty',
+    range: 'välillä {bas}–{haut}',
     yourTier: 'Tasosi',
+    firstOpponentBefore: 'Ensimmäinen ehdotettu tietokonevastustaja:',
+    whatProgresses: 'Mikä vie minua nyt eteenpäin',
+    playAtThisLevel: 'Pelaa tällä tasolla',
+    retake: 'Tee testi uudelleen',
   },
 
   tier: {
     title: 'Tasosi',
+    retake: 'Tee testi uudelleen',
   },
 
   principles: {
@@ -578,6 +657,7 @@ export const fi: Traduction = {
   revoir: {
     nav: 'Kerrattavat virheeni',
     navHint: 'Omat virheesi, uudelleen oikealla hetkellä',
+    next: 'Seuraava asema',
     analyse: 'Analysoi peli',
   },
 
@@ -615,6 +695,10 @@ export const fi: Traduction = {
     resignConfirm: 'Luovutatko tämän pelin?',
     versus: 'vastustaja: {nom}',
     gameOver: 'Peli päättyi: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Linkki kopioitu',
   },
 
   streak: {
@@ -885,7 +969,12 @@ export const fi: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Näin se toimii',
+  },
+
   lesson: {
+    coach: 'Valmentaja',
     muteCoach: 'Mykistä valmentaja',
     unmuteCoach: 'Valmentajan ääni päälle',
     previous: 'Edellinen',
@@ -922,6 +1011,7 @@ export const fi: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Linkki kopioitu',
     share: 'Jaa',
   },
 
@@ -936,6 +1026,7 @@ export const fi: Traduction = {
     join: 'liity',
     intro:
       'Käynnissä olevat pelit, vastustajaa etsivät pelit ja ystäviesi pelit tietokonetta vastaan.',
+    serverDown: 'Pelipalvelin ei vastaa',
     noFriendPlaying: 'Kukaan ystävistäsi ei pelaa nyt',
     seeAllGames: 'Katso kaikki pelit',
     nobodyPlaying: 'Kukaan ei pelaa nyt',
@@ -1005,6 +1096,7 @@ export const fi: Traduction = {
 
   api: {
     passwordTooShort: 'Salasana on liian lyhyt (vähintään 8 merkkiä).',
+    illegalMove: 'Sääntöjen vastainen siirto.',
   },
 
   niveaux: {
@@ -1136,6 +1228,7 @@ export const fi: Traduction = {
     paceClassical: 'Klassinen',
     puzzles: 'Tehtävät',
     filterOnline: 'Paikalla',
+    online: 'paikalla',
     gamesCount: '{n} peliä',
     password: 'Salasana',
     onlineMeasure: 'Paikalla',

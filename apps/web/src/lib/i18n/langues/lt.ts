@@ -250,9 +250,47 @@ export const lt: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Per daug veiksmų vienu metu. Truputį palauk.',
+      linkUsed: 'Ši nuoroda jau iš baigtos partijos. Sukurk naują.',
+      notYourTurn: 'Ne tavo ėjimas.',
+      flagged: 'Laikas baigėsi.',
+      illegal: 'Neleistinas ėjimas.',
+      unknown: 'Serveris atmetė užklausą.',
+    },
+    connecting: 'Jungiamasi prie partijos…',
+    serverDown: 'Žaidimo serveris nepasiekiamas',
+    reconnecting:
+      'Ryšys nutrūko, jungiamasi iš naujo. Tavo vieta išsaugota: pralaimi tik jei varžovas laukia, ir ne anksčiau nei po pusės laiko.',
+    waitingPlayer: 'Laukiama…',
+    disconnected: 'neprisijungęs',
+    reviewOver: 'Žiūri ankstesnį ėjimą. Partija baigta, neskubėk.',
+    reviewLive: 'Žiūri ankstesnį ėjimą. Laikrodis vis tiek eina.',
+    backToLive: 'Grįžti į partiją',
     hintFailed: 'Šiuo metu užuominos apskaičiuoti nepavyksta.',
+    hintAlreadyTold: 'Varžovas jau žino. Paprašyk dar vienos užuominos.',
+    hintWillTell: 'Paklausk variklio geriausio ėjimo. Varžovui bus pranešta.',
+    hintAria: 'Prašyti užuominos',
     resignConfirm: 'Pasiduoti?',
+    resignAria: 'Pasiduoti',
+    drawOffered: 'Varžovas siūlo lygiąsias.',
+    drawOfferedHint: 'Priimk arba atmesk žemiau.',
+    chat: 'Pokalbis',
+    chatEmpty: 'Pasisveikink su varžovu.',
+    report: 'Pranešti',
+    reported: 'Pranešta',
+    block: 'Blokuoti: {nom}',
+    reportedToast: 'Apie žinutę pranešta. Ačiū: administratorius ją perskaitys.',
+    reportFailed: 'Pranešimo išsiųsti nepavyko. Bandyk dar kartą.',
+    blockedToast: 'Nebematysi žinučių iš: {nom}.',
+    blockedLine: 'Užblokuota: {nom}. Žinutės paslėptos.',
+    unblock: 'Atblokuoti',
+    chatPlaceholder: 'Žinutė…',
     chatSend: 'Siųsti',
+    waitingOpponent: 'Laukiama varžovo…',
+    waitingOpponentHint: 'Pasidalyk šio puslapio adresu. Partija prasidės, kai tik kas nors ateis.',
+    copyLink: 'Kopijuoti nuorodą',
+    coachPanel: 'Treneris',
   },
 
   appariement: {
@@ -262,15 +300,32 @@ export const lt: Traduction = {
 
   friendGame: {
     title: 'Žaisti su kuo nors',
+    introLive: 'Pasirink laiką, tada siųsk nuorodą arba mesk iššūkį kontaktui.',
     timeControl: 'Laiko kontrolė',
+    orOverDays: 'Arba per kelias dienas',
+    sendLink: 'Siųsti partijos nuorodą',
+    sendLinkDetail: 'Partija su bet kuo. Varžovui nereikia paskyros: spusteli ir žaidžia.',
+    yourFriends: 'Tavo draugai',
+    nobodyYet: 'dar nieko',
+    online: 'prisijungęs',
+    offline: 'neprisijungęs',
+    challenge: 'Mesti iššūkį',
     yourColour: 'Tavo spalva',
     colourRandom: 'Atsitiktinai',
     colourWhite: 'Baltieji',
     colourBlack: 'Juodieji',
     ratedLabel: 'Reitinginė partija',
+    ready: 'Partija paruošta',
+    readyHint: 'Nusiųsk šią nuorodą varžovui. Partija prasidės, kai ją atvers.',
+    enterGame: 'Eiti į partiją',
     rated: 'Reitinginė',
+    casual: 'Draugiška',
+    shareText: 'Ateik sužaisti partijos!',
+    linkCopied: 'Nuoroda nukopijuota',
+    linkCopiedHint: 'Nusiųsk ją varžovui.',
     copyFailed: 'Nepavyko nukopijuoti',
     challengeSent: 'Iššūkis išsiųstas: {pseudo}.',
+    started: 'Partija prasidėjo.',
   },
 
   next: {
@@ -513,13 +568,36 @@ export const lt: Traduction = {
 
   level: {
     title: 'Lygio testas',
+    intro:
+      'Dvylika pozicijų, sunkesnių arba lengvesnių pagal atsakymus. Pabaigoje – apytikris lygis ir tai, kas padės tobulėti.',
+    howItWorks: 'Kaip tai veikia',
+    how1: 'Viena pozicija, vienas ėjimas ir toliau. Radus kita bus sunkesnė, neradus – lengvesnė. Be užuominų ir antro bandymo.',
+    how3: 'Testas nekeičia nei uždavinių reitingo, nei Elo. Skirk šešias minutes.',
+    start: 'Pradėti testą',
     seeMyTier: 'Žiūrėti mano pakopą',
+    loadFailed: 'Nepavyko įkelti pozicijos.',
+    positionOf: '{n} pozicija iš {total}',
+    whiteToPlay: 'Baltųjų ėjimas: rask geriausią.',
+    blackToPlay: 'Juodųjų ėjimas: rask geriausią.',
+    found: 'Rasta',
     missed: 'Pro šalį',
+    theMoveWas: 'Teisingas ėjimas:',
+    nextPosition: 'Kita pozicija',
+    seeMyLevel: 'Žiūrėti mano lygį',
+    whereWeAre: 'Kaip sekasi matavimas',
+    yourLevel: 'Tavo apytikris lygis',
+    foundOf: 'Rasta {reussies} / {total}',
+    range: 'nuo {bas} iki {haut}',
     yourTier: 'Tavo pakopa',
+    firstOpponentBefore: 'Pirmas siūlomas kompiuterio varžovas:',
+    whatProgresses: 'Kas man dabar padeda tobulėti',
+    playAtThisLevel: 'Žaisti šiuo lygiu',
+    retake: 'Kartoti testą',
   },
 
   tier: {
     title: 'Tavo pakopa',
+    retake: 'Kartoti testą',
   },
 
   principles: {
@@ -573,6 +651,7 @@ export const lt: Traduction = {
   revoir: {
     nav: 'Mano klaidos kartojimui',
     navHint: 'Tavo paties klaidos, vėl tinkamu metu',
+    next: 'Kita pozicija',
     analyse: 'Analizuoti partiją',
   },
 
@@ -610,6 +689,10 @@ export const lt: Traduction = {
     resignConfirm: 'Pasiduoti šioje partijoje?',
     versus: 'varžovas: {nom}',
     gameOver: 'Partija baigta: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Nuoroda nukopijuota',
   },
 
   streak: {
@@ -880,7 +963,12 @@ export const lt: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Kaip tai veikia',
+  },
+
   lesson: {
+    coach: 'Treneris',
     muteCoach: 'Nutildyti trenerį',
     unmuteCoach: 'Įjungti trenerio balsą',
     previous: 'Ankstesnis',
@@ -917,6 +1005,7 @@ export const lt: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Nuoroda nukopijuota',
     share: 'Bendrinti',
   },
 
@@ -930,6 +1019,7 @@ export const lt: Traduction = {
   watch: {
     join: 'prisijungti',
     intro: 'Vykstančios partijos, varžovo ieškančios partijos ir draugų žaidimai su kompiuteriu.',
+    serverDown: 'Žaidimo serveris nepasiekiamas',
     noFriendPlaying: 'Nė vienas draugas dabar nežaidžia',
     seeAllGames: 'Žiūrėti visas partijas',
     nobodyPlaying: 'Dabar niekas nežaidžia',
@@ -999,6 +1089,7 @@ export const lt: Traduction = {
 
   api: {
     passwordTooShort: 'Slaptažodis per trumpas (bent 8 ženklai).',
+    illegalMove: 'Neleistinas ėjimas.',
   },
 
   niveaux: {
@@ -1131,6 +1222,7 @@ export const lt: Traduction = {
     paceClassical: 'Klasikiniai',
     puzzles: 'Uždaviniai',
     filterOnline: 'Prisijungę',
+    online: 'prisijungęs',
     gamesCount: 'Partijos: {n}',
     password: 'Slaptažodis',
     onlineMeasure: 'Prisijungę',

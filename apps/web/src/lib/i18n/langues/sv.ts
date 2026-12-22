@@ -278,9 +278,47 @@ export const sv: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'För många åtgärder på en gång. Vänta lite.',
+      linkUsed: 'Länken hör till ett avslutat parti. Skapa ett nytt.',
+      notYourTurn: 'Det är inte din tur.',
+      flagged: 'Tiden är ute.',
+      illegal: 'Ogiltigt drag.',
+      unknown: 'Servern nekade begäran.',
+    },
+    connecting: 'Ansluter till partiet…',
+    serverDown: 'Spelservern kan inte nås',
+    reconnecting:
+      'Anslutningen bröts, ansluter igen. Din plats är kvar: du förlorar bara om motståndaren väntar, och aldrig före halva tiden.',
+    waitingPlayer: 'Väntar…',
+    disconnected: 'frånkopplad',
+    reviewOver: 'Du tittar på ett tidigare drag. Partiet är slut, ingen brådska.',
+    reviewLive: 'Du tittar på ett tidigare drag. Klockan går dock vidare.',
+    backToLive: 'Tillbaka till partiet',
     hintFailed: 'Det går inte att räkna ut ett tips just nu.',
+    hintAlreadyTold: 'Motståndaren vet redan. Be om en ledtråd till.',
+    hintWillTell: 'Fråga motorn efter bästa draget. Motståndaren får veta det.',
+    hintAria: 'Be om en ledtråd',
     resignConfirm: 'Ge upp partiet?',
+    resignAria: 'Ge upp partiet',
+    drawOffered: 'Motståndaren erbjuder remi.',
+    drawOfferedHint: 'Acceptera eller avböj nedan.',
+    chat: 'Chatt',
+    chatEmpty: 'Säg hej till din motståndare.',
+    report: 'Anmäl',
+    reported: 'Anmält',
+    block: 'Blockera {nom}',
+    reportedToast: 'Meddelandet är anmält. Tack: administratören läser det.',
+    reportFailed: 'Anmälan kunde inte skickas. Försök igen.',
+    blockedToast: 'Du ser inte längre meddelanden från {nom}.',
+    blockedLine: 'Du har blockerat {nom}: meddelandena är dolda.',
+    unblock: 'Avblockera',
+    chatPlaceholder: 'Meddelande…',
     chatSend: 'Skicka',
+    waitingOpponent: 'Väntar på motståndaren…',
+    waitingOpponentHint: 'Dela sidans adress. Partiet börjar så fort någon kommer.',
+    copyLink: 'Kopiera länken',
+    coachPanel: 'Tränaren',
   },
 
   appariement: {
@@ -290,15 +328,33 @@ export const sv: Traduction = {
 
   friendGame: {
     title: 'Spela mot någon',
+    introLive: 'Välj betänketid och skicka en länk eller utmana en kontakt.',
     timeControl: 'Betänketid',
+    orOverDays: 'Eller över flera dagar',
+    sendLink: 'Skicka en partilänk',
+    sendLinkDetail:
+      'Ett parti med vem som helst. Motståndaren behöver inget konto: klicka och spela.',
+    yourFriends: 'Dina vänner',
+    nobodyYet: 'ingen än',
+    online: 'online',
+    offline: 'offline',
+    challenge: 'Utmana',
     yourColour: 'Din färg',
     colourRandom: 'Slump',
     colourWhite: 'Vit',
     colourBlack: 'Svart',
     ratedLabel: 'Rankat parti',
+    ready: 'Partiet är klart',
+    readyHint: 'Skicka länken till motståndaren. Partiet börjar när den öppnas.',
+    enterGame: 'Gå till partiet',
     rated: 'Rankat',
+    casual: 'Vänskapsparti',
+    shareText: 'Kom och spela ett parti!',
+    linkCopied: 'Länken kopierad',
+    linkCopiedHint: 'Skicka den till motståndaren.',
     copyFailed: 'Kunde inte kopiera',
     challengeSent: 'Utmaning skickad till {pseudo}.',
+    started: 'Partiet har börjat.',
   },
 
   next: {
@@ -597,13 +653,36 @@ export const sv: Traduction = {
 
   level: {
     title: 'Nivåtest',
+    intro:
+      'Tolv ställningar, svårare eller lättare beroende på dina svar. Till sist en uppskattad nivå och vad som hjälper dig framåt.',
+    howItWorks: 'Så fungerar det',
+    how1: 'En ställning, ett drag, sedan nästa. Hittar du det blir nästa svårare, annars lättare. Ingen ledtråd och inget andra försök.',
+    how3: 'Testet ändrar varken din pusselrating eller din Elo. Räkna med sex minuter.',
+    start: 'Starta testet',
     seeMyTier: 'Visa min nivå',
+    loadFailed: 'Ställningen kunde inte laddas.',
+    positionOf: 'Ställning {n} av {total}',
+    whiteToPlay: 'Vit vid draget: hitta bästa draget.',
+    blackToPlay: 'Svart vid draget: hitta bästa draget.',
+    found: 'Hittat',
     missed: 'Miss',
+    theMoveWas: 'Draget var',
+    nextPosition: 'Nästa ställning',
+    seeMyLevel: 'Se min nivå',
+    whereWeAre: 'Så går mätningen',
+    yourLevel: 'Din uppskattade nivå',
+    foundOf: '{reussies} / {total} hittade',
+    range: 'mellan {bas} och {haut}',
     yourTier: 'Din nivå',
+    firstOpponentBefore: 'Första föreslagna motståndare mot datorn:',
+    whatProgresses: 'Vad som hjälper mig nu',
+    playAtThisLevel: 'Spela på den här nivån',
+    retake: 'Gör om testet',
   },
 
   tier: {
     title: 'Din nivå',
+    retake: 'Gör om testet',
   },
 
   principles: {
@@ -667,6 +746,7 @@ export const sv: Traduction = {
   revoir: {
     nav: 'Mina misstag att repetera',
     navHint: 'Dina egna misstag, tillbaka i rätt ögonblick',
+    next: 'Nästa ställning',
     analyse: 'Analysera ett parti',
   },
 
@@ -704,6 +784,10 @@ export const sv: Traduction = {
     resignConfirm: 'Ge upp det här partiet?',
     versus: 'mot {nom}',
     gameOver: 'Partiet är slut: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Länken kopierad',
   },
 
   streak: {
@@ -1007,7 +1091,12 @@ export const sv: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Så fungerar det',
+  },
+
   lesson: {
+    coach: 'Tränaren',
     muteCoach: 'Stäng av tränarens röst',
     unmuteCoach: 'Slå på tränarens röst',
     previous: 'Föregående',
@@ -1046,6 +1135,7 @@ export const sv: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Länken kopierad',
     share: 'Dela',
   },
 
@@ -1059,6 +1149,7 @@ export const sv: Traduction = {
   watch: {
     join: 'gå med',
     intro: 'Pågående partier, partier som söker motståndare och vad dina vänner spelar mot datorn.',
+    serverDown: 'Spelservern kan inte nås',
     noFriendPlaying: 'Ingen av dina vänner spelar just nu',
     seeAllGames: 'Visa alla partier',
     nobodyPlaying: 'Ingen spelar just nu',
@@ -1129,6 +1220,7 @@ export const sv: Traduction = {
 
   api: {
     passwordTooShort: 'Lösenordet är för kort (minst 8 tecken).',
+    illegalMove: 'Ogiltigt drag.',
   },
 
   qualites: {
@@ -1293,6 +1385,7 @@ export const sv: Traduction = {
     puzzles: 'Problem',
     statusCheckmate: 'Schackmatt',
     filterOnline: 'Online',
+    online: 'online',
     gamesCount: '{n} partier',
     password: 'Lösenord',
     onlineMeasure: 'Online',

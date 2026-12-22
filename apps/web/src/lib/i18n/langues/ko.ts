@@ -246,9 +246,47 @@ export const ko: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: '한 번에 너무 많은 동작입니다. 잠시 기다리세요.',
+      linkUsed: '이미 끝난 대국의 링크입니다. 새 대국을 만드세요.',
+      notYourTurn: '내 차례가 아닙니다.',
+      flagged: '시간 초과입니다.',
+      illegal: '둘 수 없는 수입니다.',
+      unknown: '서버가 요청을 거부했습니다.',
+    },
+    connecting: '대국에 연결하는 중…',
+    serverDown: '대국 서버에 연결할 수 없습니다',
+    reconnecting:
+      '연결이 끊겨 다시 연결하는 중입니다. 자리는 유지됩니다. 상대가 기다리고 있을 때만 패배하며, 제한 시간의 절반이 지나기 전에는 패배하지 않습니다.',
+    waitingPlayer: '대기 중…',
+    disconnected: '연결 끊김',
+    reviewOver: '이전 수를 보고 있습니다. 대국이 끝났으니 천천히 보세요.',
+    reviewLive: '이전 수를 보고 있습니다. 시계는 계속 갑니다.',
+    backToLive: '현재 국면으로 돌아가기',
     hintFailed: '지금은 힌트를 계산할 수 없습니다.',
+    hintAlreadyTold: '상대는 이미 알고 있습니다. 힌트를 하나 더 요청하세요.',
+    hintWillTell: '엔진에 최선의 수를 물어봅니다. 상대에게 알려집니다.',
+    hintAria: '힌트 요청',
     resignConfirm: '기권할까요?',
+    resignAria: '기권하기',
+    drawOffered: '상대가 무승부를 제안했습니다.',
+    drawOfferedHint: '아래에서 수락하거나 거절하세요.',
+    chat: '채팅',
+    chatEmpty: '상대에게 인사해 보세요.',
+    report: '신고',
+    reported: '신고됨',
+    block: '{nom}님 차단',
+    reportedToast: '메시지를 신고했습니다. 감사합니다. 관리자가 확인합니다.',
+    reportFailed: '신고를 보내지 못했습니다. 다시 시도하세요.',
+    blockedToast: '이제 {nom}님의 메시지가 보이지 않습니다.',
+    blockedLine: '{nom}님을 차단했습니다. 메시지가 숨겨집니다.',
+    unblock: '차단 해제',
+    chatPlaceholder: '메시지…',
     chatSend: '보내기',
+    waitingOpponent: '상대를 기다리는 중…',
+    waitingOpponentHint: '이 페이지 주소를 공유하세요. 상대가 오면 바로 시작합니다.',
+    copyLink: '링크 복사',
+    coachPanel: '코치',
   },
 
   appariement: {
@@ -258,15 +296,32 @@ export const ko: Traduction = {
 
   friendGame: {
     title: '다른 사람과 두기',
+    introLive: '시간을 고른 뒤 링크를 보내거나 연락처의 사람에게 도전하세요.',
     timeControl: '제한 시간',
+    orOverDays: '또는 며칠에 걸쳐',
+    sendLink: '대국 링크 보내기',
+    sendLinkDetail: '누구와도 둘 수 있습니다. 상대는 계정 없이 클릭만 하면 됩니다.',
+    yourFriends: '내 친구',
+    nobodyYet: '아직 없음',
+    online: '온라인',
+    offline: '오프라인',
+    challenge: '도전',
     yourColour: '내 색',
     colourRandom: '무작위',
     colourWhite: '백',
     colourBlack: '흑',
     ratedLabel: '레이팅 대국',
+    ready: '대국이 준비되었습니다',
+    readyHint: '이 링크를 상대에게 보내세요. 상대가 열면 바로 시작합니다.',
+    enterGame: '대국 입장',
     rated: '레이팅',
+    casual: '친선',
+    shareText: '체스 한 판 두자!',
+    linkCopied: '링크를 복사했습니다',
+    linkCopiedHint: '상대에게 보내세요.',
     copyFailed: '복사할 수 없음',
     challengeSent: '{pseudo}님에게 도전을 보냈습니다.',
+    started: '대국이 시작되었습니다.',
   },
 
   next: {
@@ -509,13 +564,36 @@ export const ko: Traduction = {
 
   level: {
     title: '레벨 테스트',
+    intro:
+      '열두 개의 포지션이 답에 따라 어려워지거나 쉬워집니다. 마지막에 예상 레벨과 실력 향상에 도움이 될 내용을 알려 드립니다.',
+    howItWorks: '진행 방식',
+    how1: '포지션 하나에 한 수, 그리고 다음으로. 맞히면 다음이 어려워지고 틀리면 쉬워집니다. 힌트도 재시도도 없습니다.',
+    how3: '테스트는 퍼즐 레이팅이나 Elo에 영향을 주지 않습니다. 약 6분 걸립니다.',
+    start: '테스트 시작',
     seeMyTier: '내 단계 보기',
+    loadFailed: '포지션을 불러오지 못했습니다.',
+    positionOf: '포지션 {n} / {total}',
+    whiteToPlay: '백 차례: 최선의 수를 찾으세요.',
+    blackToPlay: '흑 차례: 최선의 수를 찾으세요.',
+    found: '정답',
     missed: '실패',
+    theMoveWas: '정답은',
+    nextPosition: '다음 포지션',
+    seeMyLevel: '내 레벨 보기',
+    whereWeAre: '측정 진행 상황',
+    yourLevel: '예상 레벨',
+    foundOf: '{reussies} / {total} 정답',
+    range: '{bas}~{haut} 사이',
     yourTier: '내 단계',
+    firstOpponentBefore: '컴퓨터 대국 첫 추천 상대:',
+    whatProgresses: '지금 실력을 키워 주는 것',
+    playAtThisLevel: '이 레벨로 두기',
+    retake: '테스트 다시 보기',
   },
 
   tier: {
     title: '내 단계',
+    retake: '테스트 다시 보기',
   },
 
   principles: {
@@ -569,6 +647,7 @@ export const ko: Traduction = {
   revoir: {
     nav: '복습할 내 실수',
     navHint: '내가 한 실수를 알맞은 때에 다시',
+    next: '다음 포지션',
     analyse: '대국 분석',
   },
 
@@ -606,6 +685,10 @@ export const ko: Traduction = {
     resignConfirm: '이 대국을 기권할까요?',
     versus: '상대: {nom}',
     gameOver: '대국 종료: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: '링크를 복사했습니다',
   },
 
   streak: {
@@ -876,7 +959,12 @@ export const ko: Traduction = {
     },
   },
 
+  about: {
+    howTitle: '진행 방식',
+  },
+
   lesson: {
+    coach: '코치',
     muteCoach: '코치 음소거',
     unmuteCoach: '코치 음성 켜기',
     previous: '이전',
@@ -913,6 +1001,7 @@ export const ko: Traduction = {
   },
 
   studies: {
+    copiedShort: '링크를 복사했습니다',
     share: '공유',
   },
 
@@ -926,6 +1015,7 @@ export const ko: Traduction = {
   watch: {
     join: '참가',
     intro: '진행 중인 대국, 상대를 찾는 대국, 친구들이 컴퓨터와 두는 대국.',
+    serverDown: '대국 서버에 연결할 수 없습니다',
     noFriendPlaying: '지금 대국 중인 친구가 없습니다',
     seeAllGames: '모든 대국 보기',
     nobodyPlaying: '지금은 아무도 두고 있지 않습니다',
@@ -995,6 +1085,7 @@ export const ko: Traduction = {
 
   api: {
     passwordTooShort: '비밀번호가 너무 짧습니다(최소 8자).',
+    illegalMove: '둘 수 없는 수입니다.',
   },
 
   niveaux: {
@@ -1126,6 +1217,7 @@ export const ko: Traduction = {
     paceClassical: '클래식',
     puzzles: '퍼즐',
     filterOnline: '온라인',
+    online: '온라인',
     gamesCount: '{n}국',
     password: '비밀번호',
     onlineMeasure: '온라인',

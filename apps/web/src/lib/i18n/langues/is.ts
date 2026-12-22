@@ -251,9 +251,47 @@ export const is: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Of margar aðgerðir í einu. Bíddu aðeins.',
+      linkUsed: 'Tengillinn tilheyrir skák sem er lokið. Búðu til nýja.',
+      notYourTurn: 'Þú átt ekki leik.',
+      flagged: 'Tíminn er búinn.',
+      illegal: 'Ólöglegur leikur.',
+      unknown: 'Þjónninn hafnaði beiðninni.',
+    },
+    connecting: 'Tengist skákinni…',
+    serverDown: 'Leikjaþjónn svarar ekki',
+    reconnecting:
+      'Samband rofnaði, tengist aftur. Sætið þitt bíður: þú tapar aðeins ef mótherjinn bíður, og aldrei fyrr en helmingur tímans er liðinn.',
+    waitingPlayer: 'Bíð…',
+    disconnected: 'ótengt',
+    reviewOver: 'Þú ert að skoða fyrri leik. Skákinni er lokið, ekkert liggur á.',
+    reviewLive: 'Þú ert að skoða fyrri leik. Klukkan gengur samt áfram.',
+    backToLive: 'Aftur í beina skák',
     hintFailed: 'Ekki er hægt að reikna vísbendingu núna.',
+    hintAlreadyTold: 'Mótherjinn veit það þegar. Biddu um aðra vísbendingu.',
+    hintWillTell: 'Spurðu vélina um besta leikinn. Mótherjinn fær að vita það.',
+    hintAria: 'Biðja um vísbendingu',
     resignConfirm: 'Viltu gefa skákina?',
+    resignAria: 'Gefa skákina',
+    drawOffered: 'Mótherjinn býður jafntefli.',
+    drawOfferedHint: 'Samþykktu eða hafnaðu hér að neðan.',
+    chat: 'Spjall',
+    chatEmpty: 'Heilsaðu mótherjanum.',
+    report: 'Tilkynna',
+    reported: 'Tilkynnt',
+    block: 'Loka á {nom}',
+    reportedToast: 'Skilaboðin voru tilkynnt. Takk: stjórnandinn les þau.',
+    reportFailed: 'Ekki tókst að senda tilkynninguna. Reyndu aftur.',
+    blockedToast: 'Þú sérð ekki lengur skilaboð frá: {nom}.',
+    blockedLine: 'Lokað á: {nom}. Skilaboðin eru falin.',
+    unblock: 'Aflétta lokun',
+    chatPlaceholder: 'Skilaboð…',
     chatSend: 'Senda',
+    waitingOpponent: 'Beðið eftir mótherja…',
+    waitingOpponentHint: 'Deildu slóð þessarar síðu. Skákin hefst um leið og einhver mætir.',
+    copyLink: 'Afrita tengil',
+    coachPanel: 'Þjálfarinn',
   },
 
   appariement: {
@@ -263,15 +301,32 @@ export const is: Traduction = {
 
   friendGame: {
     title: 'Tefla við einhvern',
+    introLive: 'Veldu tíma, sendu svo tengil eða skoraðu á tengilið.',
     timeControl: 'Umhugsunartími',
+    orOverDays: 'Eða á nokkrum dögum',
+    sendLink: 'Senda skáktengil',
+    sendLinkDetail: 'Skák við hvern sem er. Mótherjinn þarf engan reikning: smellir og teflir.',
+    yourFriends: 'Vinir þínir',
+    nobodyYet: 'enginn enn',
+    online: 'tengdur',
+    offline: 'ótengdur',
+    challenge: 'Skora á',
     yourColour: 'Liturinn þinn',
     colourRandom: 'Af handahófi',
     colourWhite: 'Hvítur',
     colourBlack: 'Svartur',
     ratedLabel: 'Skák til stiga',
+    ready: 'Skákin er tilbúin',
+    readyHint: 'Sendu mótherjanum tengilinn. Skákin hefst þegar hann er opnaður.',
+    enterGame: 'Fara í skákina',
     rated: 'Til stiga',
+    casual: 'Vináttuskák',
+    shareText: 'Komdu að tefla!',
+    linkCopied: 'Tengill afritaður',
+    linkCopiedHint: 'Sendu mótherjanum hann.',
     copyFailed: 'Ekki tókst að afrita',
     challengeSent: 'Áskorun send: {pseudo}.',
+    started: 'Skákin er hafin.',
   },
 
   next: {
@@ -514,13 +569,36 @@ export const is: Traduction = {
 
   level: {
     title: 'Getupróf',
+    intro:
+      'Tólf stöður, erfiðari eða léttari eftir svörunum. Í lokin áætlað stig og það sem hjálpar þér áfram.',
+    howItWorks: 'Hvernig þetta virkar',
+    how1: 'Ein staða, einn leikur og svo næsta. Ef þú finnur hann verður sú næsta erfiðari, annars léttari. Engin vísbending og engin önnur tilraun.',
+    how3: 'Prófið breytir hvorki þrautastigum né Elo. Það tekur sex mínútur.',
+    start: 'Byrja prófið',
     seeMyTier: 'Skoða þrepið mitt',
+    loadFailed: 'Ekki tókst að hlaða stöðunni.',
+    positionOf: 'Staða {n} af {total}',
+    whiteToPlay: 'Hvítur á leik: finndu besta leikinn.',
+    blackToPlay: 'Svartur á leik: finndu besta leikinn.',
+    found: 'Fundið',
     missed: 'Framhjá',
+    theMoveWas: 'Leikurinn var',
+    nextPosition: 'Næsta staða',
+    seeMyLevel: 'Sjá stigið mitt',
+    whereWeAre: 'Hvernig mælingin gengur',
+    yourLevel: 'Áætlað stig þitt',
+    foundOf: '{reussies} / {total} fundnar',
+    range: 'milli {bas} og {haut}',
     yourTier: 'Þrepið þitt',
+    firstOpponentBefore: 'Fyrsti mótherji sem lagður er til gegn tölvunni:',
+    whatProgresses: 'Það sem hjálpar mér núna',
+    playAtThisLevel: 'Tefla á þessu stigi',
+    retake: 'Taka prófið aftur',
   },
 
   tier: {
     title: 'Þrepið þitt',
+    retake: 'Taka prófið aftur',
   },
 
   principles: {
@@ -574,6 +652,7 @@ export const is: Traduction = {
   revoir: {
     nav: 'Mistökin mín til upprifjunar',
     navHint: 'Þín eigin mistök, aftur á réttum tíma',
+    next: 'Næsta staða',
     analyse: 'Greina skák',
   },
 
@@ -611,6 +690,10 @@ export const is: Traduction = {
     resignConfirm: 'Viltu gefa þessa skák?',
     versus: 'gegn: {nom}',
     gameOver: 'Skákinni er lokið: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Tengill afritaður',
   },
 
   streak: {
@@ -882,7 +965,12 @@ export const is: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Hvernig þetta virkar',
+  },
+
   lesson: {
+    coach: 'Þjálfarinn',
     muteCoach: 'Þagga niður í þjálfaranum',
     unmuteCoach: 'Kveikja á rödd þjálfarans',
     previous: 'Fyrra',
@@ -919,6 +1007,7 @@ export const is: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Tengill afritaður',
     share: 'Deila',
   },
 
@@ -932,6 +1021,7 @@ export const is: Traduction = {
   watch: {
     join: 'taka þátt',
     intro: 'Skákir í gangi, skákir sem vantar andstæðing og skákir vina þinna við tölvuna.',
+    serverDown: 'Leikjaþjónn svarar ekki',
     noFriendPlaying: 'Enginn vina þinna er að tefla núna',
     seeAllGames: 'Skoða allar skákir',
     nobodyPlaying: 'Enginn er að tefla núna',
@@ -1001,6 +1091,7 @@ export const is: Traduction = {
 
   api: {
     passwordTooShort: 'Lykilorðið er of stutt (minnst 8 stafir).',
+    illegalMove: 'Ólöglegur leikur.',
   },
 
   niveaux: {
@@ -1132,6 +1223,7 @@ export const is: Traduction = {
     paceClassical: 'Kappskák',
     puzzles: 'Skákþrautir',
     filterOnline: 'Á netinu',
+    online: 'tengdur',
     gamesCount: 'Skákir: {n}',
     password: 'Lykilorð',
     onlineMeasure: 'Á netinu',

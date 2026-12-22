@@ -277,9 +277,47 @@ export const tr: Traduction = {
   },
 
   live: {
+    errors: {
+      tooFast: 'Aynı anda çok fazla işlem. Biraz bekle.',
+      linkUsed: 'Bu bağlantı bitmiş bir partiye ait. Yeni bir parti oluştur.',
+      notYourTurn: 'Sıra sende değil.',
+      flagged: 'Süre doldu.',
+      illegal: 'Geçersiz hamle.',
+      unknown: 'Sunucu isteği reddetti.',
+    },
+    connecting: 'Partiye bağlanılıyor…',
+    serverDown: 'Oyun sunucusuna ulaşılamıyor',
+    reconnecting:
+      'Bağlantı koptu, yeniden bağlanılıyor. Yerin saklı: yalnızca rakibin beklerse kaybedersin, o da sürenin yarısından önce olmaz.',
+    waitingPlayer: 'Bekleniyor…',
+    disconnected: 'bağlantı kesildi',
+    reviewOver: 'Önceki bir hamleye bakıyorsun. Parti bitti, acele yok.',
+    reviewLive: 'Önceki bir hamleye bakıyorsun. Saat ise işlemeye devam ediyor.',
+    backToLive: 'Canlıya dön',
     hintFailed: 'Şu anda ipucu hesaplanamıyor.',
+    hintAlreadyTold: 'Rakibinin zaten haberi var. Bir ipucu daha iste.',
+    hintWillTell: 'Motordan en iyi hamleyi iste. Rakibine haber verilir.',
+    hintAria: 'İpucu iste',
     resignConfirm: 'Oyunu terk etmek istiyor musun?',
+    resignAria: 'Partiyi terk et',
+    drawOffered: 'Rakibin beraberlik öneriyor.',
+    drawOfferedHint: 'Aşağıdan kabul et veya reddet.',
+    chat: 'Sohbet',
+    chatEmpty: 'Rakibine merhaba de.',
+    report: 'Bildir',
+    reported: 'Bildirildi',
+    block: 'Engelle: {nom}',
+    reportedToast: 'Mesaj bildirildi. Teşekkürler: yönetici okuyacak.',
+    reportFailed: 'Bildirim gönderilemedi. Tekrar dene.',
+    blockedToast: '{nom} adlı oyuncunun mesajlarını artık görmeyeceksin.',
+    blockedLine: '{nom} engellendi: mesajları gizli.',
+    unblock: 'Engeli kaldır',
+    chatPlaceholder: 'Mesaj…',
     chatSend: 'Gönder',
+    waitingOpponent: 'Rakibin bekleniyor…',
+    waitingOpponentHint: 'Bu sayfanın adresini paylaş. Rakibin gelir gelmez parti başlar.',
+    copyLink: 'Bağlantıyı kopyala',
+    coachPanel: 'Koç',
   },
 
   appariement: {
@@ -289,15 +327,32 @@ export const tr: Traduction = {
 
   friendGame: {
     title: 'Biriyle oyna',
+    introLive: 'Bir süre seç, sonra bağlantı gönder veya kişilerinden birine meydan oku.',
     timeControl: 'Süre',
+    orOverDays: 'Ya da birkaç güne yayılan',
+    sendLink: 'Parti bağlantısı gönder',
+    sendLinkDetail: 'İstediğin kişiyle parti. Rakibine hesap gerekmez: tıklar ve oynar.',
+    yourFriends: 'Arkadaşların',
+    nobodyYet: 'henüz kimse yok',
+    online: 'çevrimiçi',
+    offline: 'çevrimdışı',
+    challenge: 'Meydan oku',
     yourColour: 'Rengin',
     colourRandom: 'Rastgele',
     colourWhite: 'Beyaz',
     colourBlack: 'Siyah',
     ratedLabel: 'Puanlı oyun',
+    ready: 'Parti hazır',
+    readyHint: 'Bu bağlantıyı rakibine gönder. Açar açmaz parti başlar.',
+    enterGame: 'Partiye gir',
     rated: 'Puanlı',
+    casual: 'Dostluk',
+    shareText: 'Gel, bir parti oynayalım!',
+    linkCopied: 'Bağlantı kopyalandı',
+    linkCopiedHint: 'Rakibine gönder.',
     copyFailed: 'Kopyalanamadı',
     challengeSent: '{pseudo} için meydan okuma gönderildi.',
+    started: 'Parti başladı.',
   },
 
   next: {
@@ -596,13 +651,36 @@ export const tr: Traduction = {
 
   level: {
     title: 'Seviye testi',
+    intro:
+      'Cevaplarına göre zorlaşan veya kolaylaşan on iki konum. Sonunda tahmini seviyen ve seni geliştirecek konular.',
+    howItWorks: 'Nasıl işliyor',
+    how1: 'Bir konum, bir hamle, sonra diğeri. Bulursan sıradaki zorlaşır, yoksa kolaylaşır. İpucu ve ikinci deneme yok.',
+    how3: "Bu test ne bulmaca puanını ne de Elo'nu değiştirir. Altı dakika sürer.",
+    start: 'Testi başlat',
     seeMyTier: 'Kadememe bak',
+    loadFailed: 'Konum yüklenemedi.',
+    positionOf: 'Konum {n} / {total}',
+    whiteToPlay: 'Sıra beyazda: en iyi hamleyi bul.',
+    blackToPlay: 'Sıra siyahta: en iyi hamleyi bul.',
+    found: 'Buldun',
     missed: 'Kaçtı',
+    theMoveWas: 'Doğru hamle:',
+    nextPosition: 'Sonraki konum',
+    seeMyLevel: 'Seviyemi gör',
+    whereWeAre: 'Ölçüm ne durumda',
+    yourLevel: 'Tahmini seviyen',
+    foundOf: '{reussies} / {total} bulundu',
+    range: '{bas} ile {haut} arası',
     yourTier: 'Kademen',
+    firstOpponentBefore: 'Bilgisayara karşı önerilen ilk rakip:',
+    whatProgresses: 'Beni şimdi ne geliştirir',
+    playAtThisLevel: 'Bu seviyede oyna',
+    retake: 'Testi tekrarla',
   },
 
   tier: {
     title: 'Kademen',
+    retake: 'Testi tekrarla',
   },
 
   principles: {
@@ -666,6 +744,7 @@ export const tr: Traduction = {
   revoir: {
     nav: 'Tekrar edilecek hatalarım',
     navHint: 'Kendi hataların, doğru zamanda yeniden karşında',
+    next: 'Sonraki konum',
     analyse: 'Bir oyunu analiz et',
   },
 
@@ -703,6 +782,10 @@ export const tr: Traduction = {
     resignConfirm: 'Bu oyun terk edilsin mi?',
     versus: 'rakip: {nom}',
     gameOver: 'Oyun bitti: {resultat}.',
+  },
+
+  savedAnalyses: {
+    linkCopied: 'Bağlantı kopyalandı',
   },
 
   streak: {
@@ -1006,7 +1089,12 @@ export const tr: Traduction = {
     },
   },
 
+  about: {
+    howTitle: 'Nasıl işliyor',
+  },
+
   lesson: {
+    coach: 'Koç',
     muteCoach: 'Koçu sustur',
     unmuteCoach: 'Koçun sesini aç',
     previous: 'Önceki',
@@ -1045,6 +1133,7 @@ export const tr: Traduction = {
   },
 
   studies: {
+    copiedShort: 'Bağlantı kopyalandı',
     share: 'Paylaş',
   },
 
@@ -1058,6 +1147,7 @@ export const tr: Traduction = {
   watch: {
     join: 'katıl',
     intro: 'Süren oyunlar, rakip arayanlar ve arkadaşlarının bilgisayarla oynadıkları.',
+    serverDown: 'Oyun sunucusuna ulaşılamıyor',
     noFriendPlaying: 'Şu an hiçbir arkadaşın oynamıyor',
     seeAllGames: 'Tüm oyunları gör',
     nobodyPlaying: 'Şu an kimse oynamıyor',
@@ -1128,6 +1218,7 @@ export const tr: Traduction = {
 
   api: {
     passwordTooShort: 'Parola çok kısa (en az 8 karakter).',
+    illegalMove: 'Geçersiz hamle.',
   },
 
   qualites: {
@@ -1292,6 +1383,7 @@ export const tr: Traduction = {
     puzzles: 'Problemler',
     statusCheckmate: 'Şah mat',
     filterOnline: 'Çevrimiçi',
+    online: 'çevrimiçi',
     gamesCount: '{n} oyun',
     password: 'Parola',
     onlineMeasure: 'Çevrimiçi',
