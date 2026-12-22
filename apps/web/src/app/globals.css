@@ -1764,6 +1764,12 @@ button.glass:hover {
    tiers. La variante s'écrit `paysage:` dans les classes. */
 @custom-variant paysage (@media (orientation: landscape) and (max-height: 540px));
 
+/* Le contraire, écrit en toutes lettres. `not-paysage:` donnait
+   `@media not (orientation: landscape) and (max-height: 540px)`, que le
+   serveur de développement refuse de lire : il affichait une erreur à la place
+   de toutes les pages. */
+@custom-variant hors-paysage (@media (orientation: portrait) or (min-height: 541px));
+
 /* ── Réserve de hauteur du plateau en portrait ───────────────────────────
    La page dit ce qu'elle occupe autour du plateau (`--reserve-demandee`,
    posée en ligne par `ChessBoard`), et elle le dit pour le paysage sur grand
