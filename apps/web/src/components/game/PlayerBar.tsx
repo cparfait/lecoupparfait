@@ -82,7 +82,7 @@ export const PlayerBar = memo(function PlayerBar({
     return (
       <div
         className={clsx(
-          'shrink-0 rounded-[var(--radius-sm)] px-2.5 py-1 font-mono text-xl font-bold tabular-nums leading-none transition-colors',
+          'shrink-0 rounded-[var(--radius-sm)] px-2.5 py-1.5 font-mono text-2xl font-bold sm:py-1 sm:text-xl tabular-nums leading-none transition-colors',
           // La pendule de celui qui attend garde une surface, elle aussi : sans
           // fond, deux chiffres blancs sur la page ne se lisaient pas comme une
           // pendule mais comme du texte.
@@ -161,7 +161,9 @@ export const PlayerBar = memo(function PlayerBar({
           className={clsx(
             // L'anneau de l'avatar ne s'allume plus non plus : c'était le
             // même clignotement, en plus petit. Le filet du bord suffit.
-            'grid h-10 w-10 place-items-center rounded-[var(--radius-sm)] text-lg',
+            // Plus grand sur téléphone : l'écran y est libre, et c'est lui qui
+            // dit contre qui l'on joue.
+            'grid h-13 w-13 place-items-center rounded-[var(--radius-sm)] text-2xl sm:h-10 sm:w-10 sm:text-lg',
             'bg-surface-strong ring-1 ring-line',
           )}
         >
@@ -190,9 +192,24 @@ export const PlayerBar = memo(function PlayerBar({
           */}
           {avatar && (avatar.startsWith('/') || avatar.startsWith('http')) ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={avatar} alt="" className="h-9 w-9 rounded-[inherit] object-contain" />
+            <img
+              src={avatar}
+              alt=""
+              className="h-12 w-12 rounded-[inherit] object-contain sm:h-9 sm:w-9"
+            />
+          ) : avatar ? (
+            <span aria-hidden>{avatar}</span>
           ) : (
-            <span aria-hidden>{avatar ?? (color === 'w' ? '♔' : '♚')}</span>
+            // Sans portrait, le roi du jeu de pièces choisi — le même dessin
+            // que sur l'échiquier, là où le glyphe Unicode changeait d'allure
+            // d'un téléphone à l'autre.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={pieceUrl(pieceSet, color, 'k')}
+              alt=""
+              className="h-10 w-10 sm:h-8 sm:w-8"
+              style={{ filter: lisere(color) }}
+            />
           )}
         </div>
         {/* `role="img"` : un `aria-label` sur un `span` sans rôle n'est
@@ -210,7 +227,12 @@ export const PlayerBar = memo(function PlayerBar({
       {/* Identité et matériel */}
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline gap-1.5">
-          <span className={clsx('truncate text-sm', active ? 'font-bold' : 'font-semibold')}>
+          <span
+            className={clsx(
+              'truncate text-base sm:text-sm',
+              active ? 'font-bold' : 'font-semibold',
+            )}
+          >
             {name}
           </span>
           {rating != null && (
@@ -268,6 +290,27 @@ export const PlayerBar = memo(function PlayerBar({
 })
 
 /**
+ * Un liseré de la couleur opposée à la pièce.
+ *
+ * Les silhouettes sont peintes dans les deux seules couleurs que prennent
+ * aussi nos fonds : un pion noir sur le fond nuit du thème par défaut, c'est
+ * du noir sur du noir — la prise du joueur noir ne se voyait tout simplement
+ * pas. Le trait que portent les SVG ne sauve rien : à seize pixels, ses 1,5
+ * unités sur 45 retombent sous le demi-pixel.
+ *
+ * On cerne donc chaque pièce de son propre contraire, et non d'une couleur
+ * de thème : le liseré ne sert qu'au camp qui se confond avec le fond, et
+ * l'autre le porte sans qu'on le remarque. La règle vaut donc telle quelle
+ * sur les quatre thèmes, clair compris, où ce sont les blancs qui
+ * s'effacent.
+ */
+function lisere(color: Color): string {
+  return color === 'b'
+    ? 'drop-shadow(0 0 1px rgb(255 255 255 / .95)) drop-shadow(0 0 1.5px rgb(255 255 255 / .6))'
+    : 'drop-shadow(0 0 1px rgb(0 0 0 / .95)) drop-shadow(0 0 1.5px rgb(0 0 0 / .6))'
+}
+
+/**
  * Pièces capturées, groupées par type et légèrement chevauchées.
  * Le chevauchement évite qu'une file de huit pions ne déborde de la ligne.
  */
@@ -284,26 +327,6 @@ function CapturedRow({
   const order: PieceSymbol[] = ['q', 'r', 'b', 'n', 'p']
   const sorted = [...pieces].sort((a, b) => order.indexOf(a) - order.indexOf(b))
 
-  /*
-    Un liseré de la couleur opposée à la pièce.
-
-    Les silhouettes sont peintes dans les deux seules couleurs que prennent
-    aussi nos fonds : un pion noir sur le fond nuit du thème par défaut, c'est
-    du noir sur du noir — la prise du joueur noir ne se voyait tout simplement
-    pas. Le trait que portent les SVG ne sauve rien : à seize pixels, ses 1,5
-    unités sur 45 retombent sous le demi-pixel.
-
-    On cerne donc chaque pièce de son propre contraire, et non d'une couleur
-    de thème : le liseré ne sert qu'au camp qui se confond avec le fond, et
-    l'autre le porte sans qu'on le remarque. La règle vaut donc telle quelle
-    sur les quatre thèmes, clair compris, où ce sont les blancs qui
-    s'effacent.
-  */
-  const lisere =
-    color === 'b'
-      ? 'drop-shadow(0 0 1px rgb(255 255 255 / .95)) drop-shadow(0 0 1.5px rgb(255 255 255 / .6))'
-      : 'drop-shadow(0 0 1px rgb(0 0 0 / .95)) drop-shadow(0 0 1.5px rgb(0 0 0 / .6))'
-
   return (
     <span className="flex items-center" role="img" aria-label={t('bits.capturedPieces')}>
       {sorted.map((type, index) => (
@@ -315,7 +338,7 @@ function CapturedRow({
           // Dix-huit pixels et pleine opacité : le voile à 75 % achevait
           // d'effacer ce que le fond mangeait déjà.
           className="h-[18px] w-[18px]"
-          style={{ marginLeft: index === 0 ? 0 : -6, filter: lisere }}
+          style={{ marginLeft: index === 0 ? 0 : -6, filter: lisere(color) }}
         />
       ))}
     </span>

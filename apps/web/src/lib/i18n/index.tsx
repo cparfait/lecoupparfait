@@ -167,4 +167,4 @@ export function avecElements(texte: string, elements: Record<string, ReactNode>)
 
 export { DEFAULT_LOCALE, LOCALES, LOCALE_LABELS, localeDuContenu } from './dictionary.ts'
 export type { Locale, LocaleDuContenu } from './dictionary.ts'
-export { LANGUES, langue } from './langues.ts'
+export { langue, languesProposees } from './langues.ts'

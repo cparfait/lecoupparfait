@@ -44,6 +44,7 @@ import {
 import { MoveList } from '@/components/game/MoveList.tsx'
 import { PourquoiPanel } from '@/components/game/PourquoiPanel.tsx'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
+import { SortieDePartie } from '@/components/game/SortieDePartie.tsx'
 import { PlayerBar } from '@/components/game/PlayerBar.tsx'
 import { useQualitesDesCoups } from '@/lib/game/useQualitesDesCoups.ts'
 import { GameOverDialog } from '@/components/game/GameOverDialog.tsx'
@@ -54,6 +55,7 @@ import { useEcranAllume } from '@/lib/ecranAllume.ts'
 import { useChessGame } from '@/lib/game/useChessGame.ts'
 import { useCurrentOpening, useOpeningBook } from '@/lib/game/useOpeningBook.ts'
 import { playMoveSound, playResultSound } from '@/lib/sound.ts'
+import { vibrerPourLeCoup } from '@/lib/vibration.ts'
 import { localeDuContenu } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useGrandEcran } from '@/lib/useMediaQuery.ts'
@@ -103,6 +105,7 @@ export default function LocalGamePage() {
   const game = useChessGame({
     onMove: (move) => {
       playMoveSound(move)
+      vibrerPourLeCoup(move)
       if (!autoFlip) return
       // Le plateau reste du côté de celui qui vient de jouer, le temps qu'il
       // voie son coup — voir `PAUSE_AVANT_ROTATION`. Pendant cette pause,
@@ -285,7 +288,7 @@ export default function LocalGamePage() {
         })
 
   return (
-    <div className="mx-auto w-full max-w-[1300px] px-2 py-3 sm:px-4 lg:py-6">
+    <div className="ecran-de-partie mx-auto w-full max-w-[1300px] px-2 py-3 sm:px-4 lg:py-6">
       {/* Les zones sont placées par nom : voir `.grille-partie` dans
           `globals.css`. Même grille que la partie contre l'ordinateur — en
           paysage, le plateau à gauche et tout le reste à droite. */}
@@ -301,7 +304,6 @@ export default function LocalGamePage() {
           className="[grid-area:pion]"
           name={t(orientation === 'w' ? 'common.black' : 'common.white')}
           color={orientation === 'w' ? 'b' : 'w'}
-          avatar={orientation === 'w' ? '♚' : '♔'}
           active={state.turn !== orientation && !state.isGameOver}
           status={
             state.turn !== orientation && !state.isGameOver && !rotationEnAttente
@@ -348,7 +350,6 @@ export default function LocalGamePage() {
           className="[grid-area:moi]"
           name={t(orientation === 'w' ? 'common.white' : 'common.black')}
           color={orientation}
-          avatar={orientation === 'w' ? '♔' : '♚'}
           active={state.turn === orientation && !state.isGameOver}
           status={
             state.turn === orientation && !state.isGameOver && !rotationEnAttente
@@ -472,6 +473,8 @@ export default function LocalGamePage() {
           </Card>
         </div>
       </div>
+
+      <SortieDePartie />
 
       {finished && (
         <GameOverDialog

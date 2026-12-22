@@ -121,6 +121,8 @@ export interface Preferences {
   // Son
   soundEnabled: boolean
   volume: number
+  /** Fait vibrer le téléphone aux coups d'une partie. */
+  hapticsEnabled: boolean
 
   // Voix
   voiceEnabled: boolean
@@ -262,6 +264,7 @@ const DEFAULTS: Preferences = {
 
   soundEnabled: true,
   volume: 0.55,
+  hapticsEnabled: true,
 
   voiceEnabled: true,
   // On préfère la voix neuronale par défaut : quand elle est là, l'écart de

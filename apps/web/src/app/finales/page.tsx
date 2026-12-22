@@ -80,11 +80,6 @@ export default function EndgamesPage() {
             title={t('endgames.missingBase')}
             description={t('endgames.missingBaseHint')}
           />
-          <div className="border-t border-line/60 px-5 py-4">
-            <code className="block rounded bg-surface px-2 py-1.5 font-mono text-[12px]">
-              node scripts/build-endgames.mjs
-            </code>
-          </div>
         </Card>
       </div>
     )

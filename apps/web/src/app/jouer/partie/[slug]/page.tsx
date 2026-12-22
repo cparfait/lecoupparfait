@@ -47,6 +47,7 @@ import { PANNEAU_PLATEAU_ID, useBranchementPlateau } from '@/lib/board/useBranch
 import { useEcranAllume } from '@/lib/ecranAllume.ts'
 import { MoveList } from '@/components/game/MoveList.tsx'
 import { RubanCoups, rubanDepuisLesCoups } from '@/components/game/RubanCoups.tsx'
+import { SortieDePartie } from '@/components/game/SortieDePartie.tsx'
 import { PlayerBar } from '@/components/game/PlayerBar.tsx'
 import { GameOverDialog } from '@/components/game/GameOverDialog.tsx'
 import { MessageDuTchat } from '@/components/game/MessageDuTchat.tsx'
@@ -56,7 +57,8 @@ import { useLiveGame } from '@/lib/game/useLiveGame.ts'
 import { texteDuMessage } from '@/lib/game/annoncesDuSalon.ts'
 import { oublierPartieEnLigne, retenirPartieEnLigne } from '@/lib/game/partieEnLigne.ts'
 import { usePrecoup } from '@/lib/game/usePrecoup.ts'
-import { playMoveForSan, playResultSound, playSound } from '@/lib/sound.ts'
+import { contexteDuSan, playMoveForSan, playResultSound, playSound } from '@/lib/sound.ts'
+import { vibrerPourLeCoup } from '@/lib/vibration.ts'
 import { useCurrentOpening, useOpeningBook } from '@/lib/game/useOpeningBook.ts'
 import { useQualitesDesCoups } from '@/lib/game/useQualitesDesCoups.ts'
 import { useGrandEcran } from '@/lib/useMediaQuery.ts'
@@ -289,6 +291,7 @@ export default function LiveGamePage() {
     if (snapshot.moves.length > lastMoveCount.current) {
       const last = snapshot.moves[snapshot.moves.length - 1] ?? ''
       playMoveForSan(last)
+      vibrerPourLeCoup(contexteDuSan(last))
     }
     lastMoveCount.current = snapshot.moves.length
   }, [snapshot])
@@ -899,7 +902,7 @@ export default function LiveGamePage() {
   )
 
   return (
-    <div className="mx-auto w-full max-w-[1400px] px-2 py-3 sm:px-4 lg:py-6">
+    <div className="ecran-de-partie mx-auto w-full max-w-[1400px] px-2 py-3 sm:px-4 lg:py-6">
       {connection === 'disconnected' && (
         <div className="mb-3 flex items-center gap-2 rounded-[var(--radius-sm)] bg-[color-mix(in_oklab,var(--q-inaccuracy)_16%,transparent)] px-3 py-2 text-sm text-[var(--q-inaccuracy)]">
           <Loader2 size={14} className="animate-spin" aria-hidden />
@@ -1323,6 +1326,8 @@ export default function LiveGamePage() {
           </div>
         </div>
       )}
+
+      <SortieDePartie />
 
       {over && (
         <GameOverDialog

@@ -55,6 +55,8 @@
  * d'affichage plutôt qu'à un choix.
  */
 
+import { CHARGEURS } from './langues/chargeurs.ts'
+
 export interface Langue {
   /** Code ISO 639-1, qui sert de clé partout. */
   code: string
@@ -153,6 +155,24 @@ export const LANGUES: Langue[] = [
   { code: 'fa', nom: 'فارسی', drapeau: 'ir', bcp47: 'fa-IR', rtl: true },
   { code: 'he', nom: 'עברית', drapeau: 'il', bcp47: 'he-IL', rtl: true },
 ]
+
+/**
+ * Les langues qu'on propose de choisir : celles qui ont au moins une traduction.
+ *
+ * Vingt et une langues du registre n'en ont aucune. Les choisir affichait une
+ * interface anglaise sous un drapeau coréen : une promesse non tenue. Elles
+ * restent dans `LANGUES`, parce que le registre sert aussi à reconnaître la
+ * langue d'un navigateur ou d'un compte, et chacune reparaîtra d'elle-même ici
+ * dès que son fichier de traduction existera.
+ *
+ * `courante` garde sa ligne à qui en avait déjà choisi une : une grille où rien
+ * n'est coché se lirait comme une panne.
+ */
+export function languesProposees(courante?: string): Langue[] {
+  return LANGUES.filter(
+    ({ code }) => code === 'fr' || code === 'en' || code in CHARGEURS || code === courante,
+  )
+}
 
 /** Les codes, dans l'ordre de la liste. */
 export const CODES_LANGUES = LANGUES.map((langue) => langue.code)

@@ -35,12 +35,10 @@ eux — fourchette, clouage, mat du couloir — et il te le dit à voix haute.
 
 ### Les langues
 
-L'interface est proposée en **41 langues** — celles où l'on joue : les grandes
-langues européennes, le Caucase (arménien, azerbaïdjanais, géorgien), l'Asie et
-les écritures de droite à gauche. Deux sont complètes, le français et
-l'anglais ; dix-huit ont leurs premiers écrans traduits, et les vingt et une
-autres sont proposées sans traduction encore. Toutes fonctionnent, et
-affichent en anglais ce qui n'est pas encore traduit — **phrase par phrase**,
+L'interface est proposée en **20 langues**. Deux sont complètes, le français et
+l'anglais ; dix-huit ont leurs premiers écrans traduits. Vingt et une autres sont
+déclarées dans le registre sans traduction encore : elles ne sont pas proposées,
+et chacune apparaîtra dès que son fichier existera. Toutes affichent en anglais ce qui n'est pas encore traduit — **phrase par phrase**,
 pas écran par écran. Les préférences le disent aussi. `npm run check:langues`
 affiche la couverture de chacune.
 

@@ -46,7 +46,10 @@ export function BarreDuPouce({
   const t = useT()
 
   return (
-    <div className="mt-1 flex items-stretch justify-around gap-1 border-t border-line/60 pt-1">
+    // Fixée au bas de la fenêtre, à la place de la barre d'onglets : les actions
+    // restent sous le pouce quand on descend lire les coups. L'écran de jeu
+    // réserve sa hauteur en bas de page.
+    <div className="fixed inset-x-0 bottom-0 z-40 flex items-stretch justify-around gap-1 border-t border-line bg-[var(--flottant)] px-2 pt-1 pb-[calc(0.25rem+env(safe-area-inset-bottom,0px))]">
       <Menu
         align="right"
         sens="haut"

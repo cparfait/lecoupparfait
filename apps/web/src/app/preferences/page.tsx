@@ -39,7 +39,7 @@ import {
 } from '@/lib/store/preferences.ts'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
-import { LANGUES } from '@/lib/i18n/langues.ts'
+import { languesProposees } from '@/lib/i18n/langues.ts'
 import { enregistrerLangueDuCompte } from '@/lib/auth/langueDuCompte.ts'
 import { Drapeau } from '@/components/ui/Drapeau.tsx'
 import {
@@ -51,6 +51,7 @@ import {
 } from '@/lib/speech.ts'
 import { toast } from '@/components/ui/Toast.tsx'
 import { playSound } from '@/lib/sound.ts'
+import { vibrer } from '@/lib/vibration.ts'
 
 /** Position de démonstration : quelques pièces variées, pas l'échiquier initial. */
 const DEMO_FEN = 'r2q1rk1/pp2bppp/2n1bn2/2pp4/3P4/2N1PN2/PP2BPPP/R1BQ1RK1 w - - 0 1'
@@ -555,6 +556,15 @@ export default function PreferencesPage() {
                   }}
                 />
                 <Toggle
+                  label={t('settings.haptics')}
+                  description={t('settings.hapticsHint')}
+                  checked={prefs.hapticsEnabled}
+                  onChange={(value) => {
+                    set('hapticsEnabled', value)
+                    if (value) vibrer(30)
+                  }}
+                />
+                <Toggle
                   label={t('settings.voiceEnabled')}
                   description={t('settings.voiceEnabledHint')}
                   checked={prefs.voiceEnabled}
@@ -708,11 +718,7 @@ export default function PreferencesPage() {
                   {/* État de la voix neuronale, toujours visible : une panne
                     silencieuse se confond avec un défaut de qualité. */}
                   {neuralProbed && neuralForLocale.length === 0 && (
-                    <p className="mt-2 text-xs text-faint">
-                      {t('settings.neuralUnavailable')}{' '}
-                      <code className="rounded bg-surface px-1 py-0.5">npm run voice:install</code>{' '}
-                      {t('settings.neuralUnavailableAfter')}
-                    </p>
+                    <p className="mt-2 text-xs text-faint">{t('settings.neuralUnavailable')}</p>
                   )}
                 </>
               )}
@@ -754,7 +760,7 @@ export default function PreferencesPage() {
                 aria-label={t('settings.languageGroupLabel')}
                 className="grid grid-cols-2 gap-1 sm:grid-cols-3"
               >
-                {LANGUES.map((langue) => {
+                {languesProposees(prefs.locale).map((langue) => {
                   const choisie = prefs.locale === langue.code
                   return (
                     <button
