@@ -155,6 +155,13 @@
       "when": 1797961943813,
       "tag": "0021_rated_moves",
       "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1797968598129,
+      "tag": "0022_duels_de_puzzles",
+      "breakpoints": true
     }
   ]
 }

@@ -704,6 +704,49 @@ export const challenges = pgTable(
 )
 
 /**
+ * Un duel de puzzles entre deux amis.
+ *
+ * La série est figée à la création : les deux joueurs doivent recevoir
+ * exactement les mêmes positions, même si le catalogue est réimporté entre
+ * l'invitation et le départ. Rien ici ne dit « en cours » ou « fini » : cela se
+ * déduit des dates, voir `phaseDeDuel` dans `packages/core/src/duel.ts`.
+ */
+export const puzzleDuels = pgTable(
+  'puzzle_duels',
+  {
+    slug: varchar('slug', { length: 12 }).primaryKey(),
+    hostId: uuid('host_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    guestId: uuid('guest_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    /** `pending`, `accepted` ou `declined`. */
+    status: varchar('status', { length: 12 }).notNull().default('pending'),
+    /** La série : identifiant, position, solution et cote de chaque puzzle. */
+    puzzles: jsonb('puzzles').notNull(),
+    /** Départ commun, posé quand les deux joueurs sont devant l'écran. */
+    startsAt: timestamp('starts_at', { withTimezone: true }),
+    hostAnswered: smallint('host_answered').notNull().default(0),
+    hostSolved: smallint('host_solved').notNull().default(0),
+    hostErrors: smallint('host_errors').notNull().default(0),
+    hostSeenAt: timestamp('host_seen_at', { withTimezone: true }),
+    hostFinishedAt: timestamp('host_finished_at', { withTimezone: true }),
+    guestAnswered: smallint('guest_answered').notNull().default(0),
+    guestSolved: smallint('guest_solved').notNull().default(0),
+    guestErrors: smallint('guest_errors').notNull().default(0),
+    guestSeenAt: timestamp('guest_seen_at', { withTimezone: true }),
+    guestFinishedAt: timestamp('guest_finished_at', { withTimezone: true }),
+    createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+    expiresAt: timestamp('expires_at', { withTimezone: true }).notNull(),
+  },
+  (table) => [
+    index('puzzle_duels_host_idx').on(table.hostId, table.expiresAt),
+    index('puzzle_duels_guest_idx').on(table.guestId, table.expiresAt),
+  ],
+)
+
+/**
  * Progression contre l'ordinateur.
  *
  * Une ligne par joueur, qui dit jusqu'où il est monté. Les niveaux de l'ordinateur
@@ -1400,6 +1443,7 @@ export type NewGame = typeof games.$inferInsert
 export type Puzzle = typeof puzzles.$inferSelect
 export type PuzzleAttempt = typeof puzzleAttempts.$inferSelect
 export type Opening = typeof openings.$inferSelect
+export type PuzzleDuel = typeof puzzleDuels.$inferSelect
 export type Challenge = typeof challenges.$inferSelect
 export type Evaluation = typeof evaluations.$inferSelect
 export type DailyProgress = typeof dailyProgress.$inferSelect

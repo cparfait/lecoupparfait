@@ -23,6 +23,7 @@
 /** Ce qu'une notification annonce, avec ce qu'il faut pour l'écrire. */
 export type SujetDeNotification =
   | { sujet: 'defi'; auteur: string; minutes: number; increment: number }
+  | { sujet: 'duel'; auteur: string }
   | { sujet: 'amiDemande'; auteur: string }
   | { sujet: 'amiAccepte'; auteur: string }
   | { sujet: 'correspondance'; auteur: string; jours: number }
@@ -62,6 +63,10 @@ const TEXTES: Record<
       titre: `${s.auteur} te propose une partie`,
       corps: `${cadence(s.minutes, s.increment)} — l’invitation expire dans cinq minutes.`,
     }),
+    duel: (s) => ({
+      titre: `${s.auteur} te défie aux puzzles`,
+      corps: 'Trois minutes, les mêmes puzzles — l’invitation expire dans cinq minutes.',
+    }),
     amiDemande: (s) => ({
       titre: `${s.auteur} veut t’ajouter`,
       corps: 'Ouvre ton carnet pour accepter ou refuser.',
@@ -87,6 +92,10 @@ const TEXTES: Record<
     defi: (s) => ({
       titre: `${s.auteur} wants to play`,
       corps: `${cadence(s.minutes, s.increment)} — the invitation expires in five minutes.`,
+    }),
+    duel: (s) => ({
+      titre: `${s.auteur} challenges you to a puzzle duel`,
+      corps: 'Three minutes, the same puzzles — the invitation expires in five minutes.',
     }),
     amiDemande: (s) => ({
       titre: `${s.auteur} wants to add you`,
