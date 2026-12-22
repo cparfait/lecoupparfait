@@ -13,7 +13,7 @@
 
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
-import { sanToSpeech } from '../src/explain.ts'
+import { sanToSpeech } from '../src/parole.ts'
 
 test('la notation anglaise se lit comme telle', () => {
   assert.equal(sanToSpeech('Rxd5', 'fr'), 'tour prend en d 5')

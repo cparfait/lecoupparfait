@@ -61,7 +61,7 @@ import { FileSaturee, getPool, disposePool } from './engine/pool.ts'
 import { analyseGamePositions, analysePosition } from './engine/analysis.ts'
 import { coupDuBot, disposeBots } from './engine/bot.ts'
 import { isTablebaseEnabled } from './engine/tablebase.ts'
-import { isPiperAvailable, listPiperVoices, synthesise } from './tts/piper.ts'
+import { isPiperAvailable, listPiperVoices, synthesise, voixPour } from './tts/piper.ts'
 import { GameRoom, empreinte } from './realtime/gameRoom.ts'
 import { persistFinishedGame } from './persistence.ts'
 import { pruneSessions } from '@coupparfait/db/auth'
@@ -632,12 +632,16 @@ const httpServer = createServer(async (request, response) => {
       const body = await readJson<{
         text?: string
         voice?: string
-        language?: 'fr' | 'en'
+        language?: string
         rate?: number
       }>(request)
 
       if (!body.text?.trim()) {
         return json(response, 400, { error: 'Le champ « text » est requis.' })
+      }
+      // Pas une panne : le navigateur lira cette langue avec sa propre voix.
+      if (!(await voixPour(body))) {
+        return json(response, 404, { error: 'Aucune voix neuronale pour cette langue.' })
       }
 
       const wav = await synthesise({

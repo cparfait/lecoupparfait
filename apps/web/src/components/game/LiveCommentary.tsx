@@ -59,8 +59,8 @@ import { ANNOTATION_COLORS } from '@/components/board/boardKit.ts'
 import { Card, Chip } from '@/components/ui/index.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
 import { analyserAvecLeNavigateur } from '@/lib/analysis/runner.ts'
-import { speak, stopSpeaking } from '@/lib/speech.ts'
-import { localeDuContenu } from '@/lib/i18n/dictionary.ts'
+import { langueDuTexte, speak, stopSpeaking } from '@/lib/speech.ts'
+import { localeDuContenu, type Locale } from '@/lib/i18n/dictionary.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useSan } from '@/lib/notation.ts'
@@ -85,6 +85,11 @@ export interface Alternative {
   played: boolean
   /** Ce que ce coup crée sur l'échiquier, en une phrase. */
   reason: string | null
+  /**
+   * La langue de `reason`, pour la voix. Absente, c'est celle du contenu : la
+   * phrase vient alors du cœur et non du dictionnaire.
+   */
+  reasonLangue?: Locale
   /**
    * Le coup en notation anglaise.
    *
@@ -353,6 +358,7 @@ function buildAlternatives(
 
     // Ce que ce coup produit : on regarde la position qui en résulte.
     let reason: string | null = null
+    let reasonLangue: Locale | undefined
     try {
       const probe = new Chess(fenBefore, { skipValidation: true })
       probe.move({
@@ -363,6 +369,7 @@ function buildAlternatives(
 
       if (probe.isCheckmate()) {
         reason = t('commentary.mate')
+        reasonLangue = langueDuTexte('commentary.mate')
       } else {
         /*
           La phrase avant le mot.
@@ -385,9 +392,13 @@ function buildAlternatives(
           if (mine) {
             const copy = motifCopy(mine.id as MotifId, locale)
             reason = copy ? tCoeur(t, copy.name) : null
+            reasonLangue = copy ? langueDuTexte(copy.name) : undefined
           }
         }
-        if (!reason && probe.inCheck()) reason = t('commentary.check')
+        if (!reason && probe.inCheck()) {
+          reason = t('commentary.check')
+          reasonLangue = langueDuTexte('commentary.check')
+        }
       }
     } catch {
       // Ligne moteur incohérente : on l'affiche sans justification plutôt que
@@ -404,6 +415,7 @@ function buildAlternatives(
       line: uciLineToSan(fenBefore, line.pv.slice(0, 5)),
       played: uci === playedUci,
       reason,
+      reasonLangue,
     })
   }
 

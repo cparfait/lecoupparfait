@@ -57,7 +57,7 @@ import {
   type PlayedByStep,
 } from '@/lib/lessons/playback.ts'
 import { playMoveFor, playMoveSound, playSound } from '@/lib/sound.ts'
-import { prefetchSpeech, speak, stopSpeaking } from '@/lib/speech.ts'
+import { langueDuTexte, prefetchSpeech, speak, stopSpeaking } from '@/lib/speech.ts'
 import { useSan } from '@/lib/notation.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import type { Arrow, CircleMark } from '@/components/board/boardKit.ts'
@@ -180,12 +180,13 @@ export default function LessonPage() {
   // était prononcée, aussitôt coupée par le démontage, puis considérée comme
   // « déjà lue » au remontage. Résultat : le message d'introduction restait muet
   // alors que les suivants passaient.
+  const cleParlee = step && !revision ? step.say : ''
   const spoken = step && !revision ? t(step.say) : ''
   useEffect(() => {
     if (!spoken || !voiceEnabled) return
-    speak(spoken)
+    speak(spoken, { langue: langueDuTexte(cleParlee) })
     return () => stopSpeaking()
-  }, [spoken, voiceEnabled])
+  }, [spoken, cleParlee, voiceEnabled])
 
   // Progression réelle, pour que la fiche propose « Reprendre » plutôt que
   // « Découvrir » à celui qui a déjà commencé. Lue au montage seulement : la
@@ -200,11 +201,12 @@ export default function LessonPage() {
   // l'étape suivante pendant qu'on écoute celle-ci : au moment de cliquer sur
   // « Continuer », la phrase est déjà prête et part sans attente.
   const suivante = lesson?.steps[stepIndex + 1]
+  const cleSuivante = suivante && !revision ? suivante.say : ''
   const upcomingSay = suivante && !revision ? t(suivante.say) : ''
   useEffect(() => {
     if (!upcomingSay || !voiceEnabled) return
-    prefetchSpeech(upcomingSay)
-  }, [upcomingSay, voiceEnabled])
+    prefetchSpeech(upcomingSay, langueDuTexte(cleSuivante))
+  }, [upcomingSay, cleSuivante, voiceEnabled])
 
   /**
    * Cases citées par le coach, à montrer sur l'échiquier.
@@ -721,7 +723,7 @@ export default function LessonPage() {
               </button>
               <button
                 type="button"
-                onClick={() => speak(t(step.say))}
+                onClick={() => speak(t(step.say), { langue: langueDuTexte(step.say) })}
                 className="grid h-8 w-8 place-items-center rounded-[var(--radius-sm)] text-faint transition-colors hover:bg-surface-hover hover:text-ink"
                 aria-label={t('lesson.replay')}
                 title={t('lesson.replay')}
