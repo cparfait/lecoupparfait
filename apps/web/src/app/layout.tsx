@@ -63,6 +63,9 @@ export async function generateMetadata(): Promise<Metadata> {
  */
 function metadonneesRacine(t: Traducteur): Metadata {
   return {
+    // L'adresse publique, pour que l'image d'aperçu parte en lien absolu : une
+    // messagerie n'affiche pas une adresse relative.
+    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL?.trim() || 'http://localhost:3000'),
     title: {
       default: t('meta.rootTitle'),
       template: '%s · Le Coup Parfait',
@@ -87,7 +90,10 @@ function metadonneesRacine(t: Traducteur): Metadata {
       title: t('meta.ogTitle'),
       description: t('meta.ogDesc'),
       type: 'website',
+      siteName: 'Le Coup Parfait',
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Le Coup Parfait' }],
     },
+    twitter: { card: 'summary_large_image', images: ['/og-image.png'] },
   }
 }
 

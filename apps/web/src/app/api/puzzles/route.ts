@@ -166,9 +166,11 @@ export async function GET(request: Request) {
     }
 
     if (!puzzle) {
+      // La marche à suivre va au journal : le joueur, lui, n'y peut rien.
+      console.warn('[puzzles] aucun puzzle en base — npm run data:puzzles')
       return NextResponse.json(
         {
-          error: t('api.noPuzzleNode'),
+          error: t('api.noPuzzle'),
         },
         { status: 404 },
       )
@@ -352,7 +354,8 @@ async function rushSeries(count: number, t: ReturnType<typeof tDeLaRequete>): Pr
 
   const found = series.filter((puzzle) => puzzle !== null)
   if (found.length === 0) {
-    return NextResponse.json({ error: t('api.noPuzzleNode') }, { status: 404 })
+    console.warn('[puzzles] aucun puzzle en base — npm run data:puzzles')
+    return NextResponse.json({ error: t('api.noPuzzle') }, { status: 404 })
   }
 
   return NextResponse.json({

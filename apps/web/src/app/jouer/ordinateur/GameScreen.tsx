@@ -79,8 +79,10 @@ import { usePrecoup } from '@/lib/game/usePrecoup.ts'
 import { type BotPersonalityId, type Chapitre } from '@coupparfait/core'
 import { useCurrentOpening, useOpeningBook } from '@/lib/game/useOpeningBook.ts'
 import { playMoveSound, playResultSound, playSound } from '@/lib/sound.ts'
+import { vibrerPourLeCoup } from '@/lib/vibration.ts'
 import { localeDuContenu } from '@/lib/i18n/dictionary.ts'
 import { avecElements } from '@/lib/i18n/index.tsx'
+import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferencesDe } from '@/lib/store/preferences.ts'
 import { speak } from '@/lib/speech.ts'
@@ -164,6 +166,7 @@ export function GameScreen({
     'whiteAlwaysBottom',
   )
   const t = useT()
+  const identite = useIdentite()
   const { book } = useOpeningBook()
   const botColor: Color = playerColor === 'w' ? 'b' : 'w'
 
@@ -298,6 +301,7 @@ export function GameScreen({
     initialMoves,
     onMove: (move) => {
       playMoveSound(move)
+      vibrerPourLeCoup(move)
       setHintArrow(null)
       if (penduleRef.current) {
         setClock((current) => applyMove(current, move.color, Date.now(), current.running === null))
@@ -1333,7 +1337,7 @@ export function GameScreen({
   )
 
   return (
-    <div className="mx-auto w-full max-w-[1500px] px-2 py-3 sm:px-4 lg:py-6">
+    <div className="ecran-de-partie mx-auto w-full max-w-[1500px] px-2 py-3 max-sm:pb-24 sm:px-4 lg:py-6">
       {/*
         Les zones de la grille — pendule adverse, plateau, pendule, barre,
         colonne — sont placées par nom : voir `.grille-partie` dans
@@ -1370,13 +1374,9 @@ export function GameScreen({
               ? t('computer.engineLoading')
               : botPlayer.thinking
                 ? t('computer.thinking')
-                : // Le moteur reste affiché pendant toute la partie :
-                  // choisi une fois à la configuration, on l'oublie
-                  // aussitôt, et l'on ne sait plus qui l'on affronte.
-                  t('computer.engineLevel', {
-                    moteur: human ? 'Maia' : 'Stockfish',
-                    niveau: bot.level,
-                  })
+                : // Le niveau, et pas le nom du moteur : on affronte Rempart,
+                  // pas un programme.
+                  t('computer.engineLevel', { niveau: bot.level })
           }
         />
         <div className="[grid-area:plateau] flex min-h-0 min-w-0 gap-2">
@@ -1520,7 +1520,7 @@ export function GameScreen({
           className="[grid-area:moi]"
           name={t('common.you')}
           color={playerColor}
-          avatar="🙂"
+          avatar={identite?.avatar ?? undefined}
           clock={pendule ? clock : null}
           timeControl={timeControl}
           active={state.turn === playerColor && !gameOver}
@@ -1865,6 +1865,7 @@ export function GameScreen({
           }
           playerColor={playerColor}
           opponentName={tCoeur(t, personality.name)}
+          portrait={personality.portrait}
           moves={state.moves}
           bilan={bilan}
           // Dit seulement si l'on attendait des points : une partie

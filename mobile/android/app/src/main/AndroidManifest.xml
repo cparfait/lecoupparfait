@@ -64,6 +64,8 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Sans elle, la WebView ignore en silence les vibrations des coups. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Android 13 et plus : la permission que le site demande dans le clic. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- REQUEST_INSTALL_PACKAGES, pour la mise à jour par l'appli elle-même,

@@ -116,7 +116,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {/* Zone sûre en haut : `viewport-fit=cover` fait passer la page sous la
           barre d'état et l'encoche en mode installé, et l'en-tête collant
           commençait là-dessous. Le rembourrage vaut zéro partout ailleurs. */}
-      <header className="sticky top-0 z-50 border-b border-line/80 backdrop-blur-2xl pt-[env(safe-area-inset-top)]">
+      <header className="entete-site sticky top-0 z-50 border-b border-line/80 backdrop-blur-2xl pt-[env(safe-area-inset-top)]">
         {/* La barre se peignait avec la couleur de la page à 72 % : sur trois
             thèmes sur quatre, elle avait donc exactement la teinte de ce qu'elle
             surplombe, et l'on ne voyait ni où elle commençait ni ce qui passait

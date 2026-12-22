@@ -297,7 +297,7 @@ export const fr = {
     summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Chargement du moteur…',
     thinking: 'réfléchit…',
-    engineLevel: '{moteur} · niveau {niveau}',
+    engineLevel: 'Niveau {niveau}',
     backToGame: 'Retour à la partie',
     continuePlays: 'Continuer — {adversaire} joue',
     reviewingGame: 'Tu revois la partie. Rien n’est effacé.',
@@ -900,8 +900,7 @@ export const fr = {
 
   leaderboard: {
     unavailable: 'Classement indisponible',
-    unavailableHint:
-      'La base de données n’est pas joignable. Le reste de la plateforme fonctionne normalement.',
+    unavailableHint: 'Il revient dans un instant. Le reste du site fonctionne normalement.',
     empty: 'Personne au classement pour l’instant',
     intro:
       'Classement Glicko-2, comme sur les grandes plateformes. Il faut au moins {n} parties pour y figurer.',
@@ -992,7 +991,17 @@ export const fr = {
       loss: 'Défaite',
       draw: 'Partie nulle',
       close: 'Fermer',
-      halfMoves: '{n} demi-coups joués',
+      against: 'contre {adversaire}',
+      moveCount: '{n} coups',
+      moveCountOne: '{n} coup',
+      share: 'Partager',
+      shareWin: 'J’ai battu {adversaire} aux échecs en {coups}. À toi d’essayer !',
+      shareLoss: '{adversaire} m’a battu aux échecs en {coups}. Tu feras mieux ?',
+      shareDraw: 'Partie nulle contre {adversaire} en {coups}. Tu feras mieux ?',
+      shareLocal: 'Une partie d’échecs finie en {coups}. On en joue une ?',
+      shareCopied: 'Résultat copié',
+      shareCopiedHint: 'Colle-le où tu veux.',
+      shareFailed: 'Copie impossible',
       notRated: 'Partie non classée :',
       timeoutNoMate: 'temps écoulé, mais l’adversaire ne pouvait plus mater',
       continueUntimed: 'Continuer sans pendule',
@@ -1422,8 +1431,7 @@ export const fr = {
     seeMyTier: 'Voir mon palier',
     loadFailed: 'Impossible de charger une position.',
     serviceDown: 'Le service de puzzles est injoignable.',
-    needsCatalogue:
-      'Le test a besoin du catalogue de puzzles. S’il n’est pas encore importé, la commande est dans le fichier README.',
+    needsCatalogue: 'Le test revient bientôt. Tu peux jouer une partie en attendant.',
     levelSetFailed: 'Ton niveau est mesuré, mais l’adversaire de départ n’a pas pu être réglé.',
     positionOf: 'Position {n} sur {total}',
     positionRating: 'cote {cote}',
@@ -1613,8 +1621,7 @@ export const fr = {
     unusableHint:
       'La position de ce puzzle ne correspond pas à sa solution — il est inutilisable. Le suivant sera bon.',
     noneAvailable: 'Aucun puzzle disponible',
-    emptyBase:
-      'La base de puzzles est vide. Lance l’import depuis le serveur pour récupérer les six millions de positions de Lichess.',
+    emptyBase: 'Les puzzles reviennent bientôt. Réessaie dans un instant.',
     serviceDown: 'Le service de puzzles est injoignable.',
     spokenWhite: 'Les Blancs jouent. Trouve le meilleur coup.',
     spokenBlack: 'Les Noirs jouent. Trouve le meilleur coup.',
@@ -1804,10 +1811,9 @@ export const fr = {
     configurations: '{n} configurations',
     solvedOf: '{n} / {total} réussies',
     drawHeld: 'Nulle tenue !',
-    missingBase: 'Base de finales absente',
+    missingBase: 'Finales indisponibles',
     source: 'Positions issues de {depot}, sous licence GPL-3.0.',
-    missingBaseHint:
-      'Le fichier des positions n’a pas été trouvé. Lance la compilation depuis le dépôt.',
+    missingBaseHint: 'Les finales reviennent bientôt. Réessaie dans un instant.',
     title: 'Entraînement aux finales',
     intro:
       '{n} positions classées. On te donne un objectif — gagner ou tenir la nulle — et l’ordinateur défend au mieux. Il faut jouer jusqu’au bout : aucune solution à réciter.',
@@ -2366,6 +2372,8 @@ export const fr = {
     sound: 'Son et voix',
     soundEffects: 'Bruitages',
     soundEffectsHint: 'Un son différent selon qu’on déplace, capture ou donne échec.',
+    haptics: 'Vibrations',
+    hapticsHint: 'Le téléphone vibre aux coups, aux prises et au mat.',
     voiceEnabled: 'Commentaire vocal',
     voiceEnabledHint: 'Le coach lit ses explications à voix haute pendant les leçons et l’analyse.',
     volume: 'Volume',
@@ -2390,9 +2398,7 @@ export const fr = {
     testVoice: 'Tester la voix',
     testVoiceNeural: 'Voix neuronale',
     testVoiceBrowser: 'Voix du navigateur',
-    neuralUnavailable:
-      'Voix neuronale indisponible : le serveur ne propose aucune voix installée. Lance',
-    neuralUnavailableAfter: 'puis redémarre le serveur.',
+    neuralUnavailable: 'La voix naturelle est indisponible : c’est celle du téléphone qui parle.',
 
     language: 'Langue',
     languageHint:
@@ -3243,8 +3249,7 @@ export const fr = {
     notInYourList: 'Cette personne n’est pas dans ton carnet.',
     playerNotFound: 'Joueur introuvable.',
     dailyUnavailable: 'Le défi du jour est indisponible.',
-    noPuzzleNpm: 'Aucun puzzle en base. Lance l’import :  npm run data:puzzles',
-    noPuzzleNode: 'Aucun puzzle en base. Lance l’import :  node scripts/import-puzzles.mjs',
+    noPuzzle: 'Les puzzles reviennent bientôt. Réessaie dans un instant.',
     pickAName: 'Choisis un pseudo.',
     inviteMatchesNobody: 'Ce lien d’invitation ne correspond à personne.',
     gameNotSaved: 'Partie non enregistrée.',
@@ -7472,7 +7477,6 @@ export const fr = {
     cannotFetchGames: 'Impossible de récupérer les parties.',
     explorer: 'L’explorateur',
     openingExplorer: 'Explorateur d’ouvertures',
-    importCommand: 'Commande d’import :',
     computerTournament: 'Tournoi contre l’ordinateur',
     today: 'aujourd’hui,',
     ratingCurveAria:

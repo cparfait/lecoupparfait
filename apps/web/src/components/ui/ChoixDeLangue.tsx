@@ -25,7 +25,7 @@ import { Check, ChevronDown } from 'lucide-react'
 import clsx from 'clsx'
 import { Menu } from '@/components/ui/Menu.tsx'
 import { Drapeau } from '@/components/ui/Drapeau.tsx'
-import { LANGUES, langue } from '@/lib/i18n/langues.ts'
+import { langue, languesProposees } from '@/lib/i18n/langues.ts'
 
 export function ChoixDeLangue({
   valeur,
@@ -86,7 +86,7 @@ export function ChoixDeLangue({
           alors sous le bas de l'écran, et il fallait faire défiler la page pour
           atteindre le défilement de la liste. */}
       <div id={id} className="flex max-h-64 flex-col overflow-y-auto">
-        {LANGUES.map((entree) => {
+        {languesProposees(valeur).map((entree) => {
           const choisie = entree.code === valeur
           return (
             <button
