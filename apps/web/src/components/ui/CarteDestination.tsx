@@ -24,7 +24,7 @@
  * voir `.grille-cartes` dans `globals.css`.
  */
 
-import Link from 'next/link'
+import Link, { useLinkStatus } from 'next/link'
 import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { MouseEventHandler, ReactNode } from 'react'
@@ -156,6 +156,27 @@ export function CarteDestination({
         className="absolute end-3 top-1/2 -translate-y-1/2 text-faint rtl:-scale-x-100 md:hidden"
         aria-hidden
       />
+      <EnRoute />
     </Link>
+  )
+}
+
+/**
+ * Un voile de la teinte, le temps que la page arrive.
+ *
+ * Sur un réseau lent, on touchait une carte et rien ne bougeait : on la
+ * touchait donc une seconde fois. Le voile attend un instant avant de paraître,
+ * pour ne pas clignoter quand la page est déjà là.
+ */
+function EnRoute() {
+  const { pending } = useLinkStatus()
+  return (
+    <span
+      className={clsx(
+        'pointer-events-none absolute inset-0 bg-[color-mix(in_oklab,var(--teinte-porte,var(--accent))_16%,transparent)] transition-opacity duration-200',
+        pending ? 'opacity-100 delay-75' : 'opacity-0',
+      )}
+      aria-hidden
+    />
   )
 }

@@ -703,7 +703,7 @@ function BottomBar({ pathname }: { pathname: string }) {
       // couleur de la page, et sur un écran sombre elle ne se détachait que par
       // un filet à 9 % de blanc. Une barre de navigation posée par-dessus le
       // contenu doit se voir comme posée.
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-line-strong bg-[var(--flottant)]/95 backdrop-blur-xl safe-bottom lg:hidden paysage:hidden"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-line-strong bg-[var(--flottant)] safe-bottom lg:hidden paysage:hidden"
       aria-label={t('bits.quickNav')}
     >
       <div className="mx-auto flex max-w-md items-stretch justify-around px-1 pt-1.5">
@@ -730,9 +730,13 @@ function BottomBar({ pathname }: { pathname: string }) {
             <Link
               key={entree.href}
               href={entree.href}
+              // Chargé d'avance, en entier. La langue se lit dans un témoin,
+              // donc toutes les pages sont rendues à la demande : sans cela,
+              // Next ne prépare rien et chaque onglet attendait le réseau.
+              prefetch
               aria-current={active ? 'page' : undefined}
               className={clsx(
-                'flex min-w-0 flex-1 flex-col items-center gap-1 rounded-[var(--radius-sm)] pb-1.5 pt-1 transition-colors',
+                'touche flex min-w-0 flex-1 flex-col items-center gap-1 rounded-[var(--radius-sm)] pb-1.5 pt-1 transition-colors',
                 // Pas de marge intérieure horizontale : l'onglet est en
                 // `flex-1`, donc ses huit points de `px-1` ne changeaient rien
                 // à la cible du doigt — ils les prenaient au seul libellé.

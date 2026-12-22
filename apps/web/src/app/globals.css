@@ -1073,6 +1073,80 @@ button.glass:hover {
     padding-top: 1.25rem;
   }
 }
+
+/* ── Au doigt : fluide avant tout ─────────────────────────────────────────
+
+   Chaque carte de verre floutait ce qu'elle recouvre. Sur téléphone, elle ne
+   recouvre que le fond de la page, déjà flou : l'effet ne se voyait pas, mais
+   le processeur graphique le recalculait pour chaque carte à chaque image de
+   défilement. L'en-tête garde le sien, il passe vraiment sur du contenu. */
+@media (max-width: 1023px) {
+  .glass {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  /* Le grain se mélange à tout l'écran en `overlay`, et ne se distingue pas
+     sur une dalle de téléphone. */
+  .ambient-backdrop::after {
+    display: none;
+  }
+  /* L'entrée d'une page, en un seul geste court. La séquence de bureau dure
+     presque une seconde : d'un onglet à l'autre, on attendait l'animation. */
+  .page > *,
+  .page-etroite > *,
+  .entree > * {
+    animation: entree-au-doigt 220ms cubic-bezier(0.2, 0.8, 0.3, 1) both !important;
+    animation-delay: 0ms !important;
+  }
+  /* Et rien à l'intérieur : deux entrées superposées se voyaient trembler. */
+  .page .animate-slide-up,
+  .page-etroite .animate-slide-up,
+  .entree .animate-slide-up {
+    animation: none;
+  }
+}
+@keyframes entree-au-doigt {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* Ce qu'on touche répond tout de suite, avant que la page suivante n'arrive. */
+@media (pointer: coarse) {
+  a.glass,
+  button.glass,
+  a.bouton-lumineux,
+  .carte-porte,
+  .touche {
+    transition:
+      transform 160ms cubic-bezier(0.2, 0.8, 0.3, 1),
+      background-color 160ms ease;
+  }
+  a.glass:active,
+  button.glass:active,
+  a.bouton-lumineux:active,
+  .touche:active {
+    transform: scale(0.975);
+    transition-duration: 60ms;
+  }
+  /* Un doigt ne survole pas : le soulèvement restait collé après l'appui. */
+  a.glass:hover:not(:active),
+  button.glass:hover:not(:active) {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  a.glass:active,
+  button.glass:active,
+  a.bouton-lumineux:active,
+  .touche:active {
+    transform: none;
+  }
+}
 /* Trois colonnes dès qu'il y a la place, quatre quand le compte s'y prête.
 
    La refonte plafonne une page à six cartes pleines : sur quatre colonnes,
@@ -2072,12 +2146,6 @@ select option:hover {
   animation: carriere-tampon 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
 }
 
-/* La barre d'expérience se remplit avec un léger dépassement, ce qui donne au
-   gain la sensation d'un élan plutôt que d'un incrément. */
-.carriere-jauge {
-  transition: width 0.9s cubic-bezier(0.34, 1.4, 0.64, 1);
-}
-
 @media (prefers-reduced-motion: reduce) {
   /* Une entrée en fondu ne doit jamais être ce qui rend un contenu visible.
      `slide-up` et `slide-down` partent d'une opacité nulle et la remontent en
@@ -2102,9 +2170,6 @@ select option:hover {
   }
   .animate-carriere-confetti {
     display: none;
-  }
-  .carriere-jauge {
-    transition: none;
   }
 }
 
