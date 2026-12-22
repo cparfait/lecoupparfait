@@ -58,6 +58,7 @@ import clsx from 'clsx'
 import { QUETES_HORS_DEFI } from '@/lib/daily/quetes.ts'
 import { queteFaite, type EtatQuotidien } from '@/lib/daily/quotidien.ts'
 import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 export function ListeDesQuetes({
   etat,
@@ -116,7 +117,7 @@ export function ListeDesQuetes({
               <span className="min-w-0 flex-1 truncate">{t(quete.label)}</span>
               {!faite && quete.objectif > 1 && (
                 <span className="shrink-0 text-[12px] tabular-nums text-faint">
-                  {avancement} / {quete.objectif}
+                  {deGaucheADroite(`${avancement} / ${quete.objectif}`)}
                 </span>
               )}
               {/* Le chevron ne dit pas seulement « c'est un lien » : sans lui,
