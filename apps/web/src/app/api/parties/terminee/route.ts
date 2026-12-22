@@ -22,10 +22,11 @@
  * reste une approximation, et l'incertitude doit se voir dans le calcul plutôt
  * que d'être passée sous silence.
  *
- * La partie s'est jouée chez le client, et ses coups ne se prouvent pas. Ceux
- * de l'ordinateur se jugent tout de même : le serveur vérifie qu'ils sont
- * plausibles pour le niveau annoncé (`adversaireVerifie`). Et l'on ne croit
- * pas le client sur le *résultat* : un `fetch` fabriqué à la main annonçait
+ * Une partie classée se joue coup par coup avec le serveur, qui fait jouer
+ * l'ordinateur et tient la liste des coups (`/api/parties/classee/coup`) : on
+ * la compare ici à celle qui arrive. Les autres parties se jouent entièrement
+ * chez le client, et l'on y fait confiance pour les coups. On ne croit en
+ * revanche jamais le client sur le *résultat* : un `fetch` fabriqué à la main annonçait
  * une victoire contre le niveau 25 sans avoir joué la moindre partie, et le
  * classement l'enregistrait. Voir `resultatImpose()` plus bas.
  */
@@ -44,8 +45,7 @@ import { applyGameResult } from '@coupparfait/db/ratings'
 import { creerLimiteur } from '@/lib/server/limiteur.ts'
 // Importées, et non écrites ici : `scripts/check-partie-terminee.mjs` teste
 // ces deux fonctions-là, et une copie locale pourrait s'en écarter en silence.
-import { memePosition, resultatVerifiable } from '@/lib/server/regle-partie-terminee.ts'
-import { adversaireVerifie } from '@/lib/server/verification-adversaire.ts'
+import { memePosition, memesCoups, resultatVerifiable } from '@/lib/server/regle-partie-terminee.ts'
 import { getCurrentUser } from '@/lib/server/session.ts'
 
 export const runtime = 'nodejs'
@@ -79,6 +79,7 @@ const MIN_COUPS_CLASSEE = 10
 const partiesClassees = creerLimiteur(60 * 1000, 1)
 /** Durée plancher d'un demi-coup dans une partie classée — voir `assezLente`. */
 const MS_MIN_PAR_DEMI_COUP = 100
+const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i
 const ALPHABET = 'abcdefghijkmnopqrstuvwxyz23456789'
 const MODES = new Set(['computer', 'local'])
 const RESULTATS = new Set(['1-0', '0-1', '1/2-1/2'])
@@ -109,6 +110,8 @@ export async function POST(request: Request) {
     eco?: string | null
     opening?: string | null
     startedAt?: string
+    /** L'identifiant rendu par l'annonce d'une partie classée. */
+    partie?: string
     /** Le joueur a demandé une partie classée avant de commencer. */
     classee?: boolean
     /** Une aide du moteur a servi pendant la partie. */
@@ -224,7 +227,7 @@ export async function POST(request: Request) {
     La partie, elle, s'archive quand même, avec son vrai résultat : c'est son
     historique. Seul le drapeau `rated` tombe.
   */
-  const verifiable = resultatVerifiable(impose, result, camp)
+  const verifiable = resultatVerifiable(impose, result, camp, echiquier)
 
   /*
     Une partie classée part de la position initiale.
@@ -276,13 +279,21 @@ export async function POST(request: Request) {
     classement est demandé — l'archivage ordinaire n'a pas à brûler l'annonce
     d'une partie encore en cours dans un autre onglet.
   */
-  const annonce = body.classee === true ? await consommerAnnonce(user.userId) : null
+  const annonce = body.classee === true ? await consommerAnnonce(user.userId, body.partie) : null
   const conforme =
     annonce !== null &&
     annonce.botLevel === niveauRetenu &&
     annonce.playerColor === camp &&
     annonce.initialTime === initialTime &&
     annonce.increment === increment
+  /*
+    Les coups sont-ils ceux que le serveur a joués ?
+
+    C'est ce qui remplace la relecture par Stockfish : on n'estime plus si
+    l'adversaire est crédible, on sait ce qu'il a joué.
+  */
+  const perdue = result !== '1/2-1/2' && (result === '1-0') !== (camp === 'w')
+  const authentique = annonce !== null && memesCoups(annonce.moves, moves, camp, perdue)
   /*
     Le temps réellement écoulé depuis l'annonce.
 
@@ -296,7 +307,7 @@ export async function POST(request: Request) {
     annonce !== null &&
     Date.now() - annonce.openedAt.getTime() >= moves.length * MS_MIN_PAR_DEMI_COUP
 
-  const recevable =
+  const classee =
     body.classee === true &&
     body.mode === 'computer' &&
     niveau !== null &&
@@ -304,33 +315,12 @@ export async function POST(request: Request) {
     verifiable &&
     depuisLeDebut &&
     conforme &&
+    authentique &&
     assezLente &&
     moves.length >= MIN_COUPS_CLASSEE &&
     // Compté en dernier : le limiteur consomme un jeton dès qu'on l'interroge,
     // et une partie recalée pour une autre raison n'a pas à en brûler un.
     !partiesClassees.depasse(user.userId)
-
-  /*
-    Les coups de l'ordinateur sont-ils ceux de l'adversaire annoncé ?
-
-    Tout ce qui précède laissait passer une partie écrite à la main où le bot
-    joue les pires coups : légale, matée, annoncée. Le moteur du serveur les
-    relit donc — en dernier, parce que c'est la seule vérification qui coûte.
-
-    Une défaite n'est pas relue : personne ne fabrique une partie pour perdre.
-    Et une relecture impossible (moteur absent ou débordé) vaut accord : le
-    joueur n'a pas à payer notre panne. Voir `verification-adversaire.ts`.
-  */
-  const perdue = result !== '1/2-1/2' && (result === '1-0') !== (camp === 'w')
-  const adversaireReconnu =
-    !recevable ||
-    perdue ||
-    (await adversaireVerifie(request, {
-      moves,
-      botColor: camp === 'w' ? 'b' : 'w',
-      level: niveauRetenu!,
-    }))
-  const classee = recevable && adversaireReconnu
 
   /*
     Pourquoi une partie annoncée classée ne l'est pas.
@@ -359,13 +349,13 @@ export async function POST(request: Request) {
               ? 'non-annoncee'
               : !conforme
                 ? 'annonce-differente'
-                : !assezLente
-                  ? 'trop-rapide'
-                  : moves.length < MIN_COUPS_CLASSEE
-                    ? 'trop-courte'
-                    : !recevable
-                      ? 'trop-frequente'
-                      : 'adversaire-invraisemblable'
+                : !authentique
+                  ? 'coups-differents'
+                  : !assezLente
+                    ? 'trop-rapide'
+                    : moves.length < MIN_COUPS_CLASSEE
+                      ? 'trop-courte'
+                      : 'trop-frequente'
 
   try {
     const rangee = await getDb()
@@ -687,11 +677,14 @@ function enPgn(
  * Une panne de base rend `null` : la partie s'archivera sans être classée, ce
  * qui est le bon sens de l'échec pour tout ce fichier.
  */
-async function consommerAnnonce(userId: string): Promise<RatedIntent | null> {
+async function consommerAnnonce(userId: string, partie: unknown): Promise<RatedIntent | null> {
+  // Un onglet d'avant la mise à jour, ou une requête écrite à la main : sans
+  // identifiant, rien à classer — et surtout rien à effacer.
+  if (typeof partie !== 'string' || !UUID.test(partie)) return null
   try {
     const lignes = await getDb()
       .delete(ratedIntents)
-      .where(eq(ratedIntents.userId, userId))
+      .where(and(eq(ratedIntents.userId, userId), eq(ratedIntents.id, partie)))
       .returning()
     return lignes[0] ?? null
   } catch (error) {
