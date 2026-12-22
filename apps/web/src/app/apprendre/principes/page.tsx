@@ -94,6 +94,11 @@ export default function PrincipesPage() {
                   comment: t(entree.comment),
                 }),
               ).join(' ')}`}
+              cles={[
+                'principles.beforeEveryMove',
+                'principles.spokenMemo',
+                ...MEMO_AVANT_COUP.flatMap((entree) => [entree.question, entree.comment]),
+              ]}
             />
           }
         />
@@ -185,6 +190,12 @@ export default function PrincipesPage() {
                     pourquoi: t(principe.pourquoi),
                     sauf: t(principe.sauf),
                   })}
+                  cles={[
+                    'principles.spokenPrinciple',
+                    principe.regle,
+                    principe.pourquoi,
+                    principe.sauf,
+                  ]}
                   className="-mr-1 -mt-1"
                 />
               </div>

@@ -53,7 +53,7 @@ export async function GET(request: Request) {
       {
         text,
         voice: url.searchParams.get('voix') ?? undefined,
-        language: (url.searchParams.get('langue') as 'fr' | 'en' | null) ?? undefined,
+        language: url.searchParams.get('langue') ?? undefined,
         rate: Number(url.searchParams.get('debit') ?? 1),
       },
       request.headers.get('range'),
@@ -76,7 +76,7 @@ export async function GET(request: Request) {
 
 export async function POST(request: Request) {
   const t = tDeLaRequete(request)
-  let body: { text?: string; voice?: string; language?: 'fr' | 'en'; rate?: number }
+  let body: { text?: string; voice?: string; language?: string; rate?: number }
 
   try {
     body = await request.json()
@@ -120,7 +120,7 @@ async function synthesise(
   options: {
     text: string
     voice?: string
-    language?: 'fr' | 'en'
+    language?: string
     rate?: number
   },
   range: string | null,

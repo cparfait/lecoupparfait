@@ -4572,7 +4572,19 @@ export const fr = {
       note: 'Le jeu parfait dans toutes les finales à sept pièces ou moins. Une certitude, pas une évaluation.',
     },
     'voix-piper': {
-      note: 'Les modèles de voix française et anglaise du coach.',
+      note: 'Les voix du coach en espagnol, allemand, italien, portugais, néerlandais, polonais et russe.',
+    },
+    'voix-siwis': {
+      note: 'La voix féminine du coach en français.',
+    },
+    'voix-tom': {
+      note: 'La voix masculine du coach en français.',
+    },
+    'voix-alba': {
+      note: 'La voix du coach en anglais.',
+    },
+    'voix-rohan': {
+      note: 'La voix du coach en hindi. COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A Murthy & S Umesh.',
     },
     'pieces-staunton-cburnett': {
       note: 'Le jeu de pièces vectoriel le plus utilisé du monde libre.',

@@ -33,6 +33,7 @@ import {
   explainRecommendedMove,
   formatScore,
   meriteUnMeilleurCoup,
+  estParlee,
   sanToSpeech,
   remainingAt,
   stopClock,
@@ -85,7 +86,7 @@ import { avecElements } from '@/lib/i18n/index.tsx'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferencesDe } from '@/lib/store/preferences.ts'
-import { speak } from '@/lib/speech.ts'
+import { langueDuTexte, speak, speakMove } from '@/lib/speech.ts'
 import type { Arrow } from '@/components/board/boardKit.ts'
 import { useGrandEcran, useMediaQuery } from '@/lib/useMediaQuery.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -1041,7 +1042,16 @@ export function GameScreen({
 
       toast.info(`${san} — ${role}`, parts.join(' '))
       // La voix épelle le coup : un glyphe de figurine ne se prononce pas.
-      speak(`${sanToSpeech(alternative.san, localeDuContenu(prefs.locale))}. ${parts[0]}`)
+      // Dans la langue de la raison, que le cœur écrit ou que le dictionnaire
+      // traduit ; faute de savoir y nommer les pièces, le coup seul.
+      const langue = alternative.reason
+        ? (alternative.reasonLangue ?? localeDuContenu(prefs.locale))
+        : langueDuTexte('computer.engineTop')
+      if (estParlee(langue)) {
+        speak(`${sanToSpeech(alternative.san, langue)}. ${parts[0]}`, { langue })
+      } else {
+        speakMove(alternative.san)
+      }
     },
     [reviewedMove, reviewedCommentary, commentary, prefs.locale, playerColor, formatMove, t],
   )
