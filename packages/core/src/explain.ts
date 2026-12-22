@@ -24,6 +24,7 @@ import {
   SIMPLE_VALUES,
 } from './board.ts'
 import { VERDICT_PHRASE } from './classify.ts'
+import { pieceEnTete, sanToSpeech } from './parole.ts'
 import { detectMoveMotifs, detectPositionMotifs } from './motifs.ts'
 import { advantageLabel } from './eval.ts'
 import type { CleDeTexte, DetectedMotif, MotifId, MoveQuality, Score } from './types.ts'
@@ -204,70 +205,6 @@ function majuscule(texte: string): string {
 }
 
 /**
- * Notation d'origine d'un coup à prononcer.
- *
- * Les deux alphabets ne se recouvrent que sur une lettre, et c'est justement
- * celle du roi : `R` est la **tour** en anglais et le **roi** en français. Toutes
- * les autres — `N B Q K` d'un côté, `C F T D` de l'autre — sont sans ambiguïté
- * et se reconnaissent quelle que soit la valeur donnée ici.
- *
- * D'où ce paramètre : sur un `R`, il n'existe aucun moyen de deviner, et se
- * tromper s'entend immédiatement.
- *  - `'en'` — le coup vient de chess.js ou du moteur, format d'échange du
- *    projet. C'est le cas courant, donc la valeur par défaut.
- *  - `'fr'` — le coup a déjà été traduit pour l'affichage, et on relit du texte
- *    écrit pour un lecteur français.
- */
-export type SanDialect = 'en' | 'fr'
-
-/**
- * Notation épelée pour la synthèse vocale.
- * `Cf3` devient « cavalier f 3 », `O-O` devient « petit roque ».
- */
-export function sanToSpeech(san: string, locale: Locale, dialect: SanDialect = 'en'): string {
-  const fr = locale === 'fr'
-  if (san.startsWith('O-O-O')) return fr ? 'grand roque' : 'queenside castles'
-  if (san.startsWith('O-O')) return fr ? 'petit roque' : 'kingside castles'
-
-  // On essaie d'abord l'alphabet annoncé, l'autre ensuite : un `Nf3` anglais
-  // resté dans un texte français se lit toujours « cavalier », puisque `N`
-  // n'existe pas en notation française. Seul le `R` dépend vraiment du dialecte.
-  const [premier, second] =
-    dialect === 'fr' ? [SAN_LETTER_FR, SAN_LETTER_EN] : [SAN_LETTER_EN, SAN_LETTER_FR]
-  const found = matchPiece(san, premier) ?? matchPiece(san, second)
-
-  let rest = san
-  let spoken = ''
-  if (found) {
-    spoken = PIECE_NAMES[found.piece][locale]
-    rest = san.slice(found.length)
-  } else {
-    spoken = fr ? 'pion' : 'pawn'
-  }
-
-  const capture = rest.includes('x')
-  rest = rest.replace('x', '')
-
-  const check = rest.endsWith('+')
-  const mate = rest.endsWith('#')
-  rest = rest.replace(/[+#]/g, '')
-
-  const promotion = rest.match(/=([QRBNDTFC])/)
-  rest = rest.replace(/=[QRBNDTFC]/, '')
-
-  const target = rest.slice(-2)
-  const parts = [spoken]
-  if (capture) parts.push(fr ? 'prend en' : 'takes on')
-  parts.push(spellSquare(target, locale))
-  if (promotion) {
-    parts.push(fr ? 'promu en dame' : 'promotes to queen')
-  }
-  if (mate) parts.push(fr ? 'échec et mat' : 'checkmate')
-  else if (check) parts.push(fr ? 'échec' : 'check')
-  return parts.join(' ')
-}
-
-/**
  * Traduit un coup en français ordinaire.
  *
  * `Tg2+` devient « la tour va en g2, avec échec ». La notation algébrique est
@@ -295,7 +232,7 @@ export function describeMoveInWords(san: string, locale: Locale): string {
       : 'kingside castling: the king tucks away on the king’s side'
   }
 
-  const found = matchPiece(san, SAN_LETTER_EN) ?? (fr ? matchPiece(san, SAN_LETTER_FR) : null)
+  const found = pieceEnTete(san, SAN_LETTER_EN) ?? (fr ? pieceEnTete(san, SAN_LETTER_FR) : null)
   const piece = found ? PIECE_NAMES[found.piece][locale] : fr ? 'pion' : 'pawn'
   const feminine = found?.piece === 'r' || found?.piece === 'q'
 
@@ -358,27 +295,6 @@ function promotedPiece(letter: string): PieceSymbol {
     default:
       return 'q'
   }
-}
-
-/** Reconnaît la lettre de pièce en tête d'un coup, dans une notation donnée. */
-function matchPiece(
-  san: string,
-  letters: Record<PieceSymbol, string>,
-): { piece: PieceSymbol; length: number } | null {
-  for (const [piece, letter] of Object.entries(letters) as Array<[PieceSymbol, string]>) {
-    if (letter !== '' && san.startsWith(letter)) return { piece, length: letter.length }
-  }
-  return null
-}
-
-/** Épelle une case : `f3` → « f 3 ». */
-export function spellSquare(square: string, locale: Locale): string {
-  if (square.length !== 2) return square
-  const file = square[0]!
-  const rank = square[1]!
-  // En français on épelle la lettre telle quelle ; l'accent tonique du moteur
-  // vocal la rend correctement.
-  return locale === 'fr' ? `${file} ${rank}` : `${file} ${rank}`
 }
 
 /** « le cavalier », « la dame » — accord de l'article français. */

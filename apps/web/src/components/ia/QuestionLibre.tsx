@@ -84,6 +84,8 @@ export function QuestionLibre({
   const t = useT()
   const assistant = useAssistant()
   const voiceEnabled = usePreferences((state) => state.voiceEnabled)
+  // Le modèle répond dans la langue de l'interface : voir `lib/ia/coach.ts`.
+  const locale = usePreferences((state) => state.locale)
 
   const [question, setQuestion] = useState('')
   const [reponse, setReponse] = useState('')
@@ -147,7 +149,8 @@ export function QuestionLibre({
         if (!visible()) return
         setReponse(complete.texte)
         setCoupee(complete.coupee)
-        if (voiceEnabled && lectureAuto) speak(enTexte(complete.texte).replaceAll('**', ''))
+        if (voiceEnabled && lectureAuto)
+          speak(enTexte(complete.texte).replaceAll('**', ''), { langue: locale })
       } catch (echec) {
         // On retire la question restée sans réponse : la laisser fausserait le
         // fil de la conversation au prochain essai.
@@ -159,7 +162,7 @@ export function QuestionLibre({
         if (visible()) setEncours(false)
       }
     },
-    [assistant, contexte, encours, voiceEnabled, lectureAuto, maxTokens, t],
+    [assistant, contexte, encours, voiceEnabled, lectureAuto, maxTokens, locale, t],
   )
 
   if (!assistant.disponible) return null
@@ -187,7 +190,7 @@ export function QuestionLibre({
             {!encours && reponse && voiceEnabled && (
               <button
                 type="button"
-                onClick={() => speak(enTexte(reponse).replaceAll('**', ''))}
+                onClick={() => speak(enTexte(reponse).replaceAll('**', ''), { langue: locale })}
                 aria-label={t('rest.replayAnswer')}
                 className="ms-auto text-muted transition-colors hover:text-ink"
               >

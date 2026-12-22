@@ -81,6 +81,15 @@ export function CarteEnjeux({
               planNoirs: t(fiche.planNoirs),
               piege: t(fiche.piege),
             })}
+            cles={[
+              'stakes.spoken',
+              fiche.nom,
+              fiche.idee,
+              fiche.structure,
+              fiche.planBlancs,
+              fiche.planNoirs,
+              fiche.piege,
+            ]}
           />
         }
       />

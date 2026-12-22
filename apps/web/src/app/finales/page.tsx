@@ -45,10 +45,10 @@ import { useChessGame } from '@/lib/game/useChessGame.ts'
 import { useBotPlayer } from '@/lib/game/useBotPlayer.ts'
 import { BOT_LEVELS } from '@coupparfait/core'
 import { playResultSound, playSound } from '@/lib/sound.ts'
-import { speak } from '@/lib/speech.ts'
+import { langueDuTexte, speak } from '@/lib/speech.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { VoiceQuickToggle } from '@/components/layout/VoiceQuickToggle.tsx'
-import { avecElements, langue, useI18n, useT } from '@/lib/i18n/index.tsx'
+import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
 import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 type Screen =
@@ -329,11 +329,20 @@ function consigneParlee(
   position: EndgamePosition,
   camp: Color,
   t: ReturnType<typeof useT>,
-): string {
-  const couleur = t(camp === 'w' ? 'settings.white' : 'settings.black')
-  if (position.target === 'draw') return t('endgames.spokenDraw', { couleur })
+): { texte: string; cles: TranslationKey[] } {
+  const nomDuCamp = camp === 'w' ? 'settings.white' : 'settings.black'
+  const couleur = t(nomDuCamp)
+  if (position.target === 'draw') {
+    return {
+      texte: t('endgames.spokenDraw', { couleur }),
+      cles: [nomDuCamp, 'endgames.spokenDraw'],
+    }
+  }
   const mat = position.mateIn ? t('endgames.spokenMate', { n: position.mateIn }) : ''
-  return t('endgames.playAndWin', { couleur, mat })
+  return {
+    texte: t('endgames.playAndWin', { couleur, mat }),
+    cles: [nomDuCamp, 'endgames.playAndWin', ...(mat ? ['endgames.spokenMate' as const] : [])],
+  }
 }
 
 function describePosition(position: EndgamePosition, t: ReturnType<typeof useT>): string {
@@ -394,9 +403,9 @@ function EndgameTrainer({
         onSolved()
         playResultSound('win')
         if (voiceEnabled) {
-          speak(
-            t(position.target === 'checkmate' ? 'endgames.wonMessage' : 'endgames.drawnMessage'),
-          )
+          const cle =
+            position.target === 'checkmate' ? 'endgames.wonMessage' : 'endgames.drawnMessage'
+          speak(t(cle), { langue: langueDuTexte(cle) })
         }
       } else {
         playResultSound('loss')
@@ -429,7 +438,8 @@ function EndgameTrainer({
    * position qu'on vient d'entendre.
    */
   useEffect(() => {
-    speak(consigneParlee(position, playerColor, t))
+    const { texte, cles } = consigneParlee(position, playerColor, t)
+    speak(texte, { langue: langueDuTexte(...cles) })
   }, [position, playerColor, t])
 
   // L'adversaire défend au maximum de ses moyens : une finale ne s'apprend pas
@@ -504,7 +514,8 @@ function EndgameTrainer({
               <BoutonEcouter
                 quoi={t('endgames.thisExercise')}
                 annonce={t('endgames.listenInstruction')}
-                texte={voix}
+                texte={voix.texte}
+                cles={voix.cles}
                 className="-mr-1 -mt-1.5"
               />
             </div>

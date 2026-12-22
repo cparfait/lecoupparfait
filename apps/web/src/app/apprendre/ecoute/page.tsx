@@ -46,7 +46,7 @@ import { Button, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { CHAPTERS, type Lesson } from '@/lib/lessons/index.ts'
 import { positionAtStep } from '@/lib/lessons/playback.ts'
-import { speak, stopSpeaking } from '@/lib/speech.ts'
+import { langueDuTexte, speak, stopSpeaking } from '@/lib/speech.ts'
 import { useEcranAllume } from '@/lib/ecranAllume.ts'
 
 const TEINTE = 'var(--rub-apprendre)'
@@ -193,7 +193,11 @@ export default function EcoutePage() {
     // phrase — « Mieux valait Cf3 » devient « cavalier f 3 » — et applique la
     // table des prononciations. Le refaire ici serait une seconde version de la
     // même règle, qui divergerait.
-    speak(t(etape.say), { force: true, onEnd: () => passerALaSuite(SILENCE_MS) })
+    speak(t(etape.say), {
+      force: true,
+      langue: langueDuTexte(etape.say),
+      onEnd: () => passerALaSuite(SILENCE_MS),
+    })
 
     /*
       Le filet de sécurité, et il n'est pas théorique.

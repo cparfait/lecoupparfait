@@ -66,6 +66,32 @@ rejoue à l’identique, et rien n’est téléversé nulle part.
 | Base d’évaluations (394 M positions) | [database.lichess.org](https://database.lichess.org/)                       | CC0-1.0       |
 | Tables de finales Syzygy (API)       | [tablebase.lichess.ovh](https://tablebase.lichess.ovh/)                     | libre d’accès |
 
+## Voix du coach
+
+Modèles [Piper](https://huggingface.co/rhasspy/piper-voices), installés par
+`apps/server/Dockerfile` et `scripts/install-piper.mjs` à une révision fixe.
+
+| Voix     | Langue      | Source                                                                                                                  | Licence          |
+| -------- | ----------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| Siwis    | français    | [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353), Idiap et Université d’Édimbourg | CC-BY-4.0        |
+| Tom      | français    | [Tjiho](https://git.bksp.space/Tjiho/French-tts-model-piper)                                                            | AGPL-3.0         |
+| Alba     | anglais     | [Université d’Édimbourg](https://datashare.ed.ac.uk/handle/10283/3270)                                                  | CC-BY-4.0        |
+| Davefx   | espagnol    | [OHF-Voice](https://github.com/OHF-Voice/voice-datasets)                                                                | CC0-1.0          |
+| Thorsten | allemand    | [Thorsten Müller](https://github.com/thorstenMueller/Thorsten-Voice)                                                    | CC0-1.0          |
+| Paola    | italien     | [Paola Persico](https://huggingface.co/datasets/paolapersico1/Voice-Dataset-Italian)                                    | CC0-1.0          |
+| Faber    | portugais   | [OHF-Voice](https://github.com/OHF-Voice/voice-datasets)                                                                | CC0-1.0          |
+| Ronnie   | néerlandais | [OHF-Voice](https://github.com/OHF-Voice/voice-datasets)                                                                | CC0-1.0          |
+| Gosia    | polonais    | [OHF-Voice](https://github.com/OHF-Voice/voice-datasets)                                                                | CC0-1.0          |
+| Dmitri   | russe       | [OHF-Voice](https://github.com/OHF-Voice/voice-datasets)                                                                | CC0-1.0          |
+| Rohan    | hindi       | [IndicTTS](https://www.iitm.ac.in/donlab/indictts), IIT Madras                                                          | licence IndicTTS |
+
+> Rohan : COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A
+> Murthy & S Umesh. Cette licence autorise la copie, la modification et la
+> redistribution, à condition de garder cette mention.
+>
+> Le turc et le chinois n’ont pas de voix : `scripts/install-piper.mjs` dit
+> lesquelles ont été écartées, et pourquoi.
+
 ## Drapeaux
 
 | Fichiers                | Auteur                                                                   | Licence |

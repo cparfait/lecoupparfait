@@ -9,7 +9,7 @@
  * ou un damier de façon éclairée.
  */
 
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Bell, BrainCircuit, Grid3x3, Palette, RotateCcw, Volume2, Zap } from 'lucide-react'
 import clsx from 'clsx'
 import { Board2D } from '@/components/board/Board2D.tsx'
@@ -82,15 +82,20 @@ export default function PreferencesPage() {
   const reset = usePreferences((state) => state.reset)
   const t = useT()
 
+  const languesEntendues = useMemo(
+    () => [...new Set([prefs.locale, localeDuContenu(prefs.locale)])],
+    [prefs.locale],
+  )
+
   const [voices, setVoices] = useState<VoiceOption[]>([])
   const [neural, setNeural] = useState<NeuralVoice[]>([])
 
   useEffect(() => {
-    // Les voix du système, pour la langue du contenu : la synthèse ne parle
-    // que ce que le cœur écrit, et proposer une voix polonaise pour lire une
-    // phrase anglaise ne servirait personne.
-    void listVoices(localeDuContenu(prefs.locale)).then(setVoices)
-  }, [prefs.locale])
+    // Les voix de l'interface **et** celles du contenu : le site se lit en
+    // polonais, et le coach y commente encore en anglais. Chacune ne sert que
+    // pour sa langue — voir `pickVoice`.
+    void Promise.all(languesEntendues.map(listVoices)).then((listes) => setVoices(listes.flat()))
+  }, [languesEntendues])
 
   // Voix neuronales servies par le serveur. Leur absence est le cas normal sur
   // une installation minimale : on n'en fait pas un incident, mais on le dit.
@@ -102,7 +107,7 @@ export default function PreferencesPage() {
     })
   }, [])
 
-  const neuralForLocale = neural.filter((voice) => voice.language === prefs.locale)
+  const neuralForLocale = neural.filter((voice) => languesEntendues.includes(voice.language))
 
   /**
    * Onglet affiché, reflété dans l'adresse.
@@ -693,7 +698,7 @@ export default function PreferencesPage() {
                     onClick={() => {
                       // On annonce qui parle : c'est la seule façon de savoir si
                       // l'on écoute vraiment la voix qu'on a choisie.
-                      void testVoice(localeDuContenu(prefs.locale)).then((result) => {
+                      void testVoice().then((result) => {
                         if (result.engine === 'neural') {
                           toast.success(
                             t('settings.testVoiceNeural'),
