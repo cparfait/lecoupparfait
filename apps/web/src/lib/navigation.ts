@@ -41,6 +41,7 @@ import {
   Monitor,
   MonitorDown,
   Puzzle,
+  Repeat,
   RotateCcw,
   Scale,
   Settings,
@@ -304,6 +305,15 @@ export const SECTIONS: SectionNav[] = [
         labelKey: 'revoir.nav',
         icon: RotateCcw,
         hintKey: 'revoir.navHint',
+        groupe: 'entrainer',
+      },
+      // Ses ouvertures, choisies puis rejouées de mémoire. L'explorateur et les
+      // fiches, qui se lisent, restent dans « Consulter ».
+      {
+        href: '/ouvertures/entrainement',
+        labelKey: 'mesOuvertures.nav',
+        icon: Repeat,
+        hintKey: 'mesOuvertures.navHint',
         groupe: 'entrainer',
       },
       // Les finales se pratiquent — on les joue contre le moteur —, et la
