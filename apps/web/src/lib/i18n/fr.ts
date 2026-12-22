@@ -1295,6 +1295,8 @@ export const fr = {
     keyIsBilled: 'Gratuit sans clé. Si tu en saisis une, l’usage est facturé.',
     emptyAnswer:
       'Le modèle n’a rien répondu. Réessaie, ou choisis-en un autre dans les réglages de l’assistant.',
+    freeLimit:
+      'La limite gratuite de ce service est atteinte. Choisis un autre fournisseur gratuit, ou réessaie plus tard.',
     cutShort: 'La réponse s’est arrêtée avant la fin.',
     gameTitle: 'Le bilan par une IA',
     gameInvite:

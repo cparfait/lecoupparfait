@@ -110,7 +110,7 @@ export function useAssistant(): Assistant {
           onFragment,
         })
       } catch (erreur) {
-        throw new Error(messageErreur(erreur, t))
+        throw new Error(messageErreur(erreur, t, courant))
       }
     },
     [providerId, model, locale, maxTokens, t],

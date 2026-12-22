@@ -30,7 +30,11 @@ import { systemPrompt } from './prompts.ts'
  * un `catch`, et `useT` est un crochet. Sans lui, les neuf phrases de ce
  * traducteur restaient en français dans les quarante autres langues.
  */
-export function messageErreur(erreur: unknown, t: ReturnType<typeof useT>): string {
+export function messageErreur(
+  erreur: unknown,
+  t: ReturnType<typeof useT>,
+  provider?: AIProvider,
+): string {
   const message = erreur instanceof Error ? erreur.message : String(erreur)
 
   // Modèle inconnu, retiré, ou hors du périmètre de la clé. Les fournisseurs
@@ -53,6 +57,10 @@ export function messageErreur(erreur: unknown, t: ReturnType<typeof useT>): stri
     return t('parts.iaNoSuchModel')
   }
   if (code === '429') {
+    // Sans clé, le quota se compte par adresse, et tous les joueurs de
+    // l'instance partagent celle du serveur : « réessaie dans une minute »
+    // enverrait dans le mur, changer de service débloque tout de suite.
+    if (provider?.gratuit && !provider.gratuit.partielle) return t('ia.freeLimit')
     return t('parts.iaTooMany')
   }
   if (code && code.startsWith('5')) {
@@ -178,6 +186,6 @@ export async function testerConnexion(
     }
     return { ok: true }
   } catch (erreur) {
-    return { ok: false, erreur: messageErreur(erreur, t) }
+    return { ok: false, erreur: messageErreur(erreur, t, provider) }
   }
 }

@@ -31,7 +31,8 @@ interface OAModelsResponse {
 }
 
 /** Exclut les modèles non conversationnels (plongements, audio, image…). */
-const NON_CHAT = /embedding|whisper|tts|dall|moderation|audio|realtime|image|vision-?embed|rerank/i
+const NON_CHAT =
+  /embedding|^bge-|guard|stable-diffusion|solaria|whisper|tts|dall|moderation|audio|realtime|image|vision-?embed|rerank/i
 
 /**
  * Marge ajoutée au plafond de sortie pour les tokens de raisonnement.

@@ -1260,6 +1260,8 @@ export const en: Dictionary = {
     keyIsBilled: 'Free without a key. If you enter one, usage is billed.',
     emptyAnswer:
       'The model answered nothing. Try again, or pick another one in the assistant settings.',
+    freeLimit:
+      'This service’s free limit has been reached. Pick another free provider, or try again later.',
     cutShort: 'The answer stopped before the end.',
     gameTitle: 'Game review by an AI',
     gameInvite:

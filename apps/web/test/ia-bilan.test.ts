@@ -9,7 +9,7 @@ import { analyseGame, summariseForCoach, type PositionAnalysis } from '@coupparf
 import { contexteDeLaPartie } from '../src/lib/ia/partie.ts'
 import { FiltreDeReflexion, sansReflexion } from '../src/lib/ia/reflexion.ts'
 import { appelChatFlux, PANNES_IA } from '../src/lib/ia/transport.ts'
-import { demanderEnFlux } from '../src/lib/ia/coach.ts'
+import { demanderEnFlux, messageErreur } from '../src/lib/ia/coach.ts'
 import { estGratuit, getProvider, PROVIDERS } from '../src/lib/ia/providers/index.ts'
 import type { AIProvider } from '../src/lib/ia/types.ts'
 
@@ -154,6 +154,13 @@ test('un modèle Ollama qui tient à réfléchir est rappelé sans l’option', 
   assert.ok(!('think' in (corps[1] ?? {})))
 })
 
+test('la limite gratuite atteinte invite à changer de service', () => {
+  const t = ((cle: string) => cle) as never
+  const erreur = new Error('HTTP 429: quota')
+  assert.equal(messageErreur(erreur, t, fournisseur('ovhcloud')), 'ia.freeLimit')
+  assert.equal(messageErreur(erreur, t, fournisseur('openai')), 'parts.iaTooMany')
+})
+
 test('sans clé, aucun en-tête d’autorisation ne part', () => {
   const entetes = (cle: string) =>
     fournisseur('ovhcloud')
@@ -165,6 +172,6 @@ test('sans clé, aucun en-tête d’autorisation ne part', () => {
 
 test('« gratuit » ne se dit que de ce qui l’est quel que soit le modèle', () => {
   const gratuits = PROVIDERS.filter(estGratuit).map((provider) => provider.id)
-  assert.deepEqual(gratuits, ['ollama', 'ovhcloud', 'kilo', 'llm7', 'groq', 'nvidia', 'cohere'])
+  assert.deepEqual(gratuits, ['ollama', 'kilo', 'ovhcloud', 'llm7', 'groq', 'nvidia', 'cohere'])
   assert.equal(new Set(PROVIDERS.map((provider) => provider.id)).size, PROVIDERS.length)
 })

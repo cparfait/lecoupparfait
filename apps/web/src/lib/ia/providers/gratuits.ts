@@ -7,6 +7,8 @@
  *
  * Trois répondent **sans compte ni clé** : OVHcloud, Kilo et LLM7. C'est la
  * seule façon d'essayer l'analyse par IA en deux clics, d'où leur place en tête.
+ * Leur quota se compte par adresse : celle du serveur, donc partagée entre tous
+ * les joueurs de l'instance. Kilo passe devant, c'est le plus large des trois.
  *
  * Les modèles listés ici ne servent que de repli : la vraie liste vient du
  * fournisseur dès qu'il répond.
@@ -139,8 +141,8 @@ export const huggingfaceProvider = makeOpenAICompatProvider({
 
 /** Entièrement gratuits, ceux qui se passent de clé d'abord. */
 export const FOURNISSEURS_GRATUITS: AIProvider[] = [
-  ovhcloudProvider,
   kiloProvider,
+  ovhcloudProvider,
   llm7Provider,
   groqProvider,
   nvidiaProvider,
