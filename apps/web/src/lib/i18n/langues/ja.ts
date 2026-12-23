@@ -1389,6 +1389,12 @@ export const ja: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '対局レーティングから',
+      puzzle: 'パズルのレーティングから推定',
+      test: 'レベルテストから',
+      declare: '登録時の申告から',
+    },
     title: 'あなたの段階',
     intro:
       '章の順ではなく、今のレベルで最も点を失っている順に並べた課程です。新しく覚えることはなく、取り組む順番だけがあります。',
@@ -2379,6 +2385,7 @@ export const ja: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}、空き',
     pieces: {
       wp: '白のポーン',
       wn: '白のナイト',

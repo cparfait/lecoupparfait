@@ -1328,6 +1328,12 @@ export const lt: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'pagal tavo partijų reitingą',
+      puzzle: 'įvertinta pagal uždavinių reitingą',
+      test: 'pagal tavo lygio testą',
+      declare: 'pagal tai, ką nurodei registruodamasis',
+    },
     title: 'Tavo pakopa',
     intro:
       'Programa, sudėliota ne pagal skyrius, o pagal tai, kas tavo lygyje kainuoja daugiausia taškų. Nieko naujo mokytis nereikia, tik eilės tvarka.',
@@ -2309,6 +2315,7 @@ export const lt: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tuščia',
     pieces: {
       wp: 'Baltųjų pėstininkas',
       wn: 'Baltųjų žirgas',

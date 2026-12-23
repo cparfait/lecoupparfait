@@ -28,8 +28,8 @@ import { usePreferences } from './store/preferences.ts'
  * ```
  */
 export function useSan(): (san: string) => string {
-  // Le cœur écrit les coups en français ou en anglais ; les trente-quatre
-  // autres langues de l'interface lisent l'anglais. Voir `localeDuContenu`.
+  // Le cœur ne sait pas écrire dans toutes les langues de l'interface ; celles
+  // qui lui manquent lisent l'anglais. Voir `localeDuContenu`.
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const notation = usePreferences((state) => state.notation)
   const rtl = usePreferences((state) => langue(state.locale).rtl === true)
@@ -57,8 +57,8 @@ export function useSan(): (san: string) => string {
  * ```
  */
 export function useMoveWords(): (san: string) => string {
-  // Le cœur écrit les coups en français ou en anglais ; les trente-quatre
-  // autres langues de l'interface lisent l'anglais. Voir `localeDuContenu`.
+  // Le cœur ne sait pas écrire dans toutes les langues de l'interface ; celles
+  // qui lui manquent lisent l'anglais. Voir `localeDuContenu`.
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   return useCallback((san: string) => describeMoveInWords(san, locale), [locale])
 }

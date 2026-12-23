@@ -1347,6 +1347,12 @@ export const id: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'dari rating permainanmu',
+      puzzle: 'perkiraan dari rating teka-tekimu',
+      test: 'dari tes levelmu',
+      declare: 'dari keteranganmu saat mendaftar',
+    },
     title: 'Tingkatmu',
     intro:
       'Program yang disusun bukan per bab, tetapi menurut hal yang paling banyak merugikan poinmu di levelmu. Tidak ada materi baru, hanya urutannya.',
@@ -2335,6 +2341,7 @@ export const id: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, kosong',
     pieces: {
       wp: 'Pion putih',
       wn: 'Kuda putih',

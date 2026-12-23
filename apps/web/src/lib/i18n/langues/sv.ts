@@ -1404,6 +1404,12 @@ export const sv: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'enligt din partirating',
+      puzzle: 'uppskattat från din problemrating',
+      test: 'enligt ditt nivåtest',
+      declare: 'enligt det du angav vid registreringen',
+    },
     title: 'Din nivå',
     intro:
       'Programmet, ordnat inte efter kapitel utan efter vad som kostar dig flest poäng på din nivå. Inget nytt att lära här, bara ordningen.',
@@ -2416,6 +2422,7 @@ export const sv: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tom',
     pieces: {
       wp: 'Vit bonde',
       wn: 'Vit springare',

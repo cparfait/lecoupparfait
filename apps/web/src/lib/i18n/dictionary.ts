@@ -27,6 +27,7 @@
  * `langues/<code>.ts`, un fichier par langue.
  */
 
+import { LANGUES_A_TABLE, type Locale as LocaleDuCoeur } from '@coupparfait/core/phrases'
 import { LANGUES } from './langues.ts'
 
 export { fr } from './fr.ts'
@@ -81,17 +82,29 @@ export const DEFAULT_LOCALE: Locale = 'fr'
  *
  *  - l'**interface** — les boutons, les titres, les messages — qui vit dans ce
  *    dictionnaire et peut exister dans autant de langues qu'on en traduit ;
- *  - le **contenu** — les explications de coups, les définitions de motifs, les
- *    leçons, les fiches d'ouverture — qui est rédigé, pas traduit, et que le
- *    cœur ne sait produire qu'en français et en anglais.
+ *  - les phrases que le **cœur compose** — les explications de coups, le bilan
+ *    d'une partie, l'écriture des coups —, qu'il sait produire en français, en
+ *    anglais, et dans les langues dotées d'une table (`core/src/phrases.ts`).
  *
  * Les confondre donnerait un écran en polonais où le coach commenterait en
  * polonais des phrases qui n'existent pas. Toute frontière vers le cœur passe
  * donc par ici, et une langue non couverte lit le contenu en anglais.
  */
-export type LocaleDuContenu = 'fr' | 'en'
+export type LocaleDuContenu = LocaleDuCoeur
 
 export function localeDuContenu(locale: Locale): LocaleDuContenu {
+  if (locale === 'fr') return 'fr'
+  return LANGUES_A_TABLE.find((code) => code === locale) ?? 'en'
+}
+
+/**
+ * Le français, ou l'anglais pour toutes les autres.
+ *
+ * Pour les rares textes qui n'existent qu'en ces deux langues-là : la consigne
+ * donnée à l'assistant, et l'explication des erreurs à revoir, rangée en base
+ * au moment de l'analyse.
+ */
+export function localeBilingue(locale: Locale): 'fr' | 'en' {
   return locale === 'fr' ? 'fr' : 'en'
 }
 

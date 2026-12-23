@@ -1325,6 +1325,12 @@ export const hr: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'prema tvojem rejtingu u partijama',
+      puzzle: 'procjena prema rejtingu u zadacima',
+      test: 'prema tvojem testu razine',
+      declare: 'prema podacima s registracije',
+    },
     title: 'Tvoj stupanj',
     intro:
       'Program složen ne po poglavljima, nego po onome što te na tvojoj razini stoji najviše bodova. Nema novog gradiva, samo redoslijed.',
@@ -2300,6 +2306,7 @@ export const hr: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, prazno',
     pieces: {
       wp: 'Bijeli pješak',
       wn: 'Bijeli skakač',

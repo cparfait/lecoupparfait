@@ -1469,6 +1469,12 @@ export const tr: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'oyun puanına göre',
+      puzzle: 'bulmaca puanından tahmin',
+      test: 'seviye testine göre',
+      declare: 'kayıtta belirttiğine göre',
+    },
     title: 'Kademen',
     intro:
       'Bölümlere göre değil, seviyende sana en çok puan kaybettiren şeylere göre sıralanmış program. Burada yeni bir şey yok, yalnızca sıra var.',
@@ -2059,6 +2065,28 @@ export const tr: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Kanat açılışları',
+        texte: '1.e4 ya da 1.d4 d5 ile başlamayan her şey: İngiliz, Réti, Hollanda, Benoni.',
+      },
+      B: {
+        nom: 'Yarı açık oyunlar',
+        texte: '1.e4 ve ardından 1…e5 dışında bir hamle: Sicilya, Caro-Kann, Pirc, İskandinav.',
+      },
+      C: {
+        nom: 'Açık oyunlar ve Fransız',
+        texte: '1.e4 e5: İspanyol, İtalyan, şah gambiti ve ayrıca Fransız savunması.',
+      },
+      D: {
+        nom: 'Kapalı oyunlar ve Grünfeld',
+        texte: '1.d4 d5: vezir gambiti ve sayısız kolu, ayrıca Grünfeld.',
+      },
+      E: {
+        nom: 'Hint savunmaları',
+        texte: '2…d5 olmadan 1.d4 Af6: Nimzo-Hint, Vezir Hint, Şah Hint, Katalan.',
+      },
+    },
     englishName: 'İngilizce adı: {nom}',
     movesCount: '{n} hamle',
     movesCountOne: '{n} hamle',
@@ -2477,6 +2505,7 @@ export const tr: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, boş',
     pieces: {
       wp: 'Beyaz piyon',
       wn: 'Beyaz at',

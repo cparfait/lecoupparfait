@@ -12,7 +12,7 @@
  * seulement à reformuler et à répondre à la question posée.
  */
 
-import { formatScore, localiseSan, VERDICT_PHRASE } from '@coupparfait/core'
+import { formatScore, lettresDeLaTable, localiseSan, VERDICT_PHRASE } from '@coupparfait/core'
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
 import type {
   AnalysedMove,
@@ -58,14 +58,18 @@ export interface ContexteOptions {
  * de détail qui fait douter d'une explication juste.
  */
 export function ligneDeNotation(locale: Locale, notation: Notation): string | null {
-  const fr = locale !== 'en'
+  const fr = locale === 'fr'
   if (notation === 'figurine') {
     return fr
       ? 'Notation : symboles de pièces (♘ cavalier, ♗ fou, ♖ tour, ♕ dame, ♔ roi). Réutilise cette écriture.'
       : 'Notation: piece symbols (♘ knight, ♗ bishop, ♖ rook, ♕ queen, ♔ king). Reuse this writing.'
   }
-  return fr
-    ? 'Notation française : C cavalier, F fou, T tour, D dame, R roi. Écris les coups exactement ainsi.'
+  if (fr) {
+    return 'Notation française : C cavalier, F fou, T tour, D dame, R roi. Écris les coups exactement ainsi.'
+  }
+  const lettres = lettresDeLaTable(locale)
+  return lettres
+    ? `Notation: ${lettres.N} knight, ${lettres.B} bishop, ${lettres.R} rook, ${lettres.Q} queen, ${lettres.K} king. Write the moves exactly like this.`
     : null
 }
 
@@ -78,7 +82,7 @@ export function ligneDeNotation(locale: Locale, notation: Notation): string | nu
  */
 export function contexteDuCoup(coup: CoupCommente, options: ContexteOptions): string {
   const { locale, notation } = options
-  const fr = locale !== 'en'
+  const fr = locale === 'fr'
   const san = (valeur: string) => localiseSan(valeur, locale, notation)
   const camp = coup.color === 'w' ? (fr ? 'les Blancs' : 'White') : fr ? 'les Noirs' : 'Black'
 

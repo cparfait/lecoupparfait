@@ -1350,6 +1350,12 @@ export const ca: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'segons la teva classificació en partides',
+      puzzle: 'estimat segons la teva classificació de puzles',
+      test: 'segons la teva prova de nivell',
+      declare: 'segons el que vas indicar en registrar-te',
+    },
     title: 'El teu nivell',
     intro:
       "El programa ordenat no per capítols, sinó pel que et costa més punts al teu nivell. Res de nou per aprendre: només l'ordre en què fer-ho.",
@@ -2339,6 +2345,7 @@ export const ca: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, buida',
     pieces: {
       wp: 'Peó blanc',
       wn: 'Cavall blanc',

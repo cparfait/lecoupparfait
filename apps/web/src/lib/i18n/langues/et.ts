@@ -1328,6 +1328,12 @@ export const et: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'sinu partiireitingu järgi',
+      puzzle: 'hinnanguline, ülesannete reitingu järgi',
+      test: 'sinu tasemetesti järgi',
+      declare: 'registreerumisel öeldu järgi',
+    },
     title: 'Sinu aste',
     intro:
       'Programm, mis ei käi peatükkide järgi, vaid selle järgi, mis sinu tasemel kõige rohkem punkte maksab. Midagi uut siin õppida pole, ainult järjekord.',
@@ -2304,6 +2310,7 @@ export const et: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tühi',
     pieces: {
       wp: 'Valge ettur',
       wn: 'Valge ratsu',

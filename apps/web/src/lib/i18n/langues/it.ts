@@ -1504,6 +1504,12 @@ export const it: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'dal tuo punteggio in partita',
+      puzzle: 'stimato dal tuo punteggio nei puzzle',
+      test: 'dal tuo test di livello',
+      declare: 'da quanto indicato all’iscrizione',
+    },
     title: 'Il tuo livello',
     intro:
       "Il programma ordinato non per capitoli, ma per ciò che ti costa più punti al tuo livello. Niente di nuovo da imparare qui: solo l'ordine in cui farlo.",
@@ -2104,6 +2110,29 @@ export const it: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Aperture di fianco',
+        texte:
+          'Tutto ciò che non comincia né con 1.e4 né con 1.d4 d5: inglese, Réti, olandese, Benoni.',
+      },
+      B: {
+        nom: 'Semiaperte',
+        texte: '1.e4 seguito da altro che 1…e5: siciliana, Caro-Kann, Pirc, scandinava.',
+      },
+      C: {
+        nom: 'Aperte e francese',
+        texte: '1.e4 e5: spagnola, italiana, gambetto di re, oltre alla difesa francese.',
+      },
+      D: {
+        nom: 'Chiuse e Grünfeld',
+        texte: '1.d4 d5: il gambetto di donna e le sue innumerevoli varianti, più la Grünfeld.',
+      },
+      E: {
+        nom: 'Indiane',
+        texte: '1.d4 Cf6 senza 2…d5: nimzoindiana, ovest-indiana, est-indiana, catalana.',
+      },
+    },
     englishName: 'Nome inglese: {nom}',
     movesCount: '{n} mosse',
     movesCountOne: '{n} mossa',
@@ -2531,6 +2560,7 @@ export const it: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, vuota',
     pieces: {
       wp: 'Pedone bianco',
       wn: 'Cavallo bianco',

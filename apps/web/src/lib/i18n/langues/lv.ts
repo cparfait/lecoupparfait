@@ -1324,6 +1324,12 @@ export const lv: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'pēc tava partiju reitinga',
+      puzzle: 'aplēse pēc uzdevumu reitinga',
+      test: 'pēc tava līmeņa testa',
+      declare: 'pēc reģistrējoties norādītā',
+    },
     title: 'Tava pakāpe',
     intro:
       'Programma, kas sakārtota nevis pa nodaļām, bet pēc tā, kas tavā līmenī maksā visvairāk punktu. Nekā jauna, tikai secība.',
@@ -2306,6 +2312,7 @@ export const lv: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tukšs',
     pieces: {
       wp: 'Baltais bandinieks',
       wn: 'Baltais zirgs',

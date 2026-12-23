@@ -1414,6 +1414,12 @@ export const zh: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '根据你的对局等级分',
+      puzzle: '根据你的战术题等级分估算',
+      test: '根据你的水平测试',
+      declare: '根据你注册时填写的信息',
+    },
     title: '你的段位',
     intro: '这份计划不按章节排列，而是按你当前水平最丢分的地方排列。这里没有新内容，只有学习顺序。',
     yourLevel: '你的水平',
@@ -1978,6 +1984,28 @@ export const zh: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: '侧翼开局',
+        texte: '既不以 1.e4 也不以 1.d4 d5 开始的一切：英国式、列蒂、荷兰防御、别诺尼。',
+      },
+      B: {
+        nom: '半开放性开局',
+        texte: '1.e4 之后不走 1…e5：西西里、卡罗-卡恩、皮尔茨、斯堪的纳维亚。',
+      },
+      C: {
+        nom: '开放性开局与法兰西',
+        texte: '1.e4 e5：西班牙、意大利、王翼弃兵，以及法兰西防御。',
+      },
+      D: {
+        nom: '封闭性开局与格林菲尔德',
+        texte: '1.d4 d5：后翼弃兵及其无数分支，加上格林菲尔德。',
+      },
+      E: {
+        nom: '印度防御',
+        texte: '1.d4 Nf6 而没有 2…d5：尼姆佐-印度、后翼印度、王翼印度、卡塔兰。',
+      },
+    },
     englishName: '英文名称：{nom}',
     movesCount: '{n} 步',
     movesCountOne: '{n} 步',
@@ -2376,6 +2404,7 @@ export const zh: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}，空',
     pieces: {
       wp: '白兵',
       wn: '白马',

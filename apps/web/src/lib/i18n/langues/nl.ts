@@ -1501,6 +1501,12 @@ export const nl: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'volgens je partijrating',
+      puzzle: 'geschat op basis van je puzzelrating',
+      test: 'volgens je niveautest',
+      declare: 'volgens wat je bij je aanmelding opgaf',
+    },
     title: 'Jouw niveau',
     intro:
       'Het programma, niet op hoofdstuk geordend maar op wat je op jouw niveau de meeste punten kost. Hier leer je niets nieuws, alleen de volgorde.',
@@ -2099,6 +2105,29 @@ export const nl: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Flankopeningen',
+        texte: 'Alles wat niet met 1.e4 of 1.d4 d5 begint: Engels, Réti, Hollands, Benoni.',
+      },
+      B: {
+        nom: 'Halfopen spelen',
+        texte:
+          '1.e4 gevolgd door iets anders dan 1…e5: Siciliaans, Caro-Kann, Pirc, Scandinavisch.',
+      },
+      C: {
+        nom: 'Open spelen en Frans',
+        texte: '1.e4 e5: Spaans, Italiaans, koningsgambiet, en daarbij de Franse verdediging.',
+      },
+      D: {
+        nom: 'Gesloten spelen en Grünfeld',
+        texte: '1.d4 d5: het damegambiet en zijn ontelbare vertakkingen, plus Grünfeld.',
+      },
+      E: {
+        nom: 'Indische verdedigingen',
+        texte: '1.d4 Pf6 zonder 2…d5: Nimzo-Indisch, Dame-Indisch, Konings-Indisch, Catalaans.',
+      },
+    },
     englishName: 'Engelse naam: {nom}',
     movesCount: '{n} zetten',
     movesCountOne: '{n} zet',
@@ -2525,6 +2554,7 @@ export const nl: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, leeg',
     pieces: {
       wp: 'Witte pion',
       wn: 'Wit paard',

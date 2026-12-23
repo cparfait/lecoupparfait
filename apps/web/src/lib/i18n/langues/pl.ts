@@ -1488,6 +1488,12 @@ export const pl: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'według twojego rankingu w partiach',
+      puzzle: 'szacunkowo, według rankingu z zadań',
+      test: 'według testu poziomu',
+      declare: 'według informacji z rejestracji',
+    },
     title: 'Twój poziom',
     intro:
       'Program ułożony nie według rozdziałów, lecz według tego, co na twoim poziomie kosztuje cię najwięcej punktów. Nic nowego do nauki, tylko kolejność.',
@@ -2081,6 +2087,30 @@ export const pl: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Debiuty flankowe',
+        texte:
+          'Wszystko, co nie zaczyna się od 1.e4 ani 1.d4 d5: partia angielska, Réti, obrona holenderska, Benoni.',
+      },
+      B: {
+        nom: 'Debiuty półotwarte',
+        texte: '1.e4 i coś innego niż 1…e5: sycylijska, Caro-Kann, Pirc, skandynawska.',
+      },
+      C: {
+        nom: 'Debiuty otwarte i francuska',
+        texte: '1.e4 e5: hiszpańska, włoska, gambit królewski oraz obrona francuska.',
+      },
+      D: {
+        nom: 'Debiuty zamknięte i Grünfeld',
+        texte: '1.d4 d5: gambit hetmański z niezliczonymi odgałęzieniami oraz obrona Grünfelda.',
+      },
+      E: {
+        nom: 'Obrony indyjskie',
+        texte:
+          '1.d4 Sf6 bez 2…d5: Nimzowitscha, hetmańsko-indyjska, królewsko-indyjska, katalońska.',
+      },
+    },
     englishName: 'Nazwa angielska: {nom}',
     movesCount: 'ruchów: {n}',
     movesCountOne: 'ruchów: {n}',
@@ -2499,6 +2529,7 @@ export const pl: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, puste',
     pieces: {
       wp: 'Biały pion',
       wn: 'Biały skoczek',

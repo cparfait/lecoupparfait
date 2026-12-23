@@ -184,12 +184,9 @@ function Ouverture({ demande }: { demande: Extract<DemandeExplication, { type: '
   /*
     La langue du **contenu**, et non celle de l'interface.
 
-    L'interface existe dans trente-six langues ; les explications de coups, les
-    définitions de motifs et les noms d'ouvertures sont rédigés, pas traduits,
-    et le cœur ne les produit qu'en français et en anglais. Toute frontière vers
-    le cœur passe donc par `localeDuContenu`, qui ramène les trente-quatre
-    autres à l'anglais. Sans cela, choisir le polonais produirait des phrases
-    qui n'existent pas.
+    Le cœur compose ses phrases dans une douzaine de langues ; l'interface en a
+    trois fois plus. Toute frontière vers le cœur passe donc par
+    `localeDuContenu`, qui ramène les autres à l'anglais.
   */
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const [ligne, setLigne] = useState<string[] | null>(null)
@@ -226,8 +223,8 @@ function Ouverture({ demande }: { demande: Extract<DemandeExplication, { type: '
 
       {volume && (
         <p className="mt-3 text-[14px] leading-relaxed text-muted">
-          <strong className="font-semibold text-ink">{volume.name.fr}</strong> ({volume.range}) —{' '}
-          {volume.description.fr}
+          <strong className="font-semibold text-ink">{t(volume.name)}</strong> ({volume.range}) —{' '}
+          {t(volume.description)}
         </p>
       )}
 

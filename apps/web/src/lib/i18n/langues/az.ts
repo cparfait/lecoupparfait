@@ -1328,6 +1328,12 @@ export const az: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'oyun reytinqinə görə',
+      puzzle: 'tapmaca reytinqinə əsasən təxmini',
+      test: 'səviyyə testinə görə',
+      declare: 'qeydiyyatda bildirdiyinə görə',
+    },
     title: 'Sənin pillən',
     intro:
       'Fəsillərə görə yox, səviyyəndə sənə ən çox xal itirdən şeylərə görə düzülmüş proqram. Burada yeni heç nə yoxdur, yalnız ardıcıllıq.',
@@ -2300,6 +2306,7 @@ export const az: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, boş',
     pieces: {
       wp: 'Ağ piyada',
       wn: 'Ağ at',

@@ -557,9 +557,9 @@ export function aujourdhui(): string {
 }
 
 /** Comment on nomme la source à l'écran. */
-export const LIBELLE_SOURCE: Record<SourceNiveau, string> = {
-  partie: 'd’après ton classement en partie',
-  puzzle: 'estimé d’après ton classement de puzzles',
-  test: 'd’après ton test de niveau',
-  declare: 'd’après ce que tu as déclaré à l’inscription',
-}
+export const LIBELLE_SOURCE = {
+  partie: 'tier.sources.partie',
+  puzzle: 'tier.sources.puzzle',
+  test: 'tier.sources.test',
+  declare: 'tier.sources.declare',
+} as const satisfies Record<SourceNiveau, string>

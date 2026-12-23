@@ -1320,6 +1320,12 @@ export const sl: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'po tvojem ratingu v partijah',
+      puzzle: 'ocena po ratingu pri nalogah',
+      test: 'po tvojem preizkusu ravni',
+      declare: 'po podatkih ob registraciji',
+    },
     title: 'Tvoja stopnja',
     intro:
       'Program, urejen ne po poglavjih, ampak po tem, kar te na tvoji ravni stane največ točk. Nič novega za učenje, le vrstni red.',
@@ -2292,6 +2298,7 @@ export const sl: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, prazno',
     pieces: {
       wp: 'Beli kmet',
       wn: 'Beli skakač',

@@ -1329,6 +1329,12 @@ export const vi: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'theo điểm xếp hạng ván đấu của bạn',
+      puzzle: 'ước tính từ điểm xếp hạng câu đố',
+      test: 'theo bài kiểm tra trình độ',
+      declare: 'theo thông tin lúc đăng ký',
+    },
     title: 'Bậc của bạn',
     intro:
       'Chương trình không xếp theo chương mà theo những gì khiến bạn mất nhiều điểm nhất ở trình độ của mình. Không có gì mới, chỉ là thứ tự nên làm.',
@@ -2310,6 +2316,7 @@ export const vi: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, trống',
     pieces: {
       wp: 'Tốt trắng',
       wn: 'Mã trắng',
