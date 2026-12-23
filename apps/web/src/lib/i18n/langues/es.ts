@@ -4402,14 +4402,214 @@ export const es: Traduction = {
       },
     },
     tactique: {
+      title: 'La táctica',
+      description:
+        'Los motivos que ganan material. Es el capítulo que más hace progresar por debajo de 1500: la mayoría de las partidas se pierden por una de estas cosas.',
+      'piece-en-prise': {
+        title: 'La pieza colgada',
+        summary: 'La primera causa de partidas perdidas. Basta un reflejo de dos segundos.',
+        e1: {
+          say: 'Una pieza colgada es una pieza atacada que nadie defiende. Aquí, el peón negro de e5 está atacado por el caballo, y ninguna pieza negra lo protege.',
+        },
+        e2: {
+          say: 'Tómalo. Es gratis.',
+          instruction: 'Captura el peón de e5',
+          hint: 'El caballo salta de f3 a e5.',
+        },
+        e3: {
+          say: 'Ese es el reflejo que hay que adquirir. Antes de **cada** jugada, hazte dos preguntas. Una: ¿qué ataca mi rival? Dos: ¿qué deja sin defender?',
+        },
+        e4: {
+          say: 'Cuidado, eso sí: aquí las negras han defendido el peón con el caballo de c6. Tomar sería ahora un simple cambio, no un regalo. Una pieza atacada **y defendida** no está colgada.',
+        },
+      },
+      fourchette: {
+        title: 'La horquilla',
+        summary: 'Una pieza, dos blancos. No se puede salvar todo.',
+        e1: {
+          say: 'Una horquilla es una pieza que ataca a dos a la vez. El caballo es el campeón absoluto, porque salta y cuesta verlo venir.',
+        },
+        e2: {
+          say: 'Mira: si el caballo llega a c7, ataca al mismo tiempo al rey de e8 y a la torre de a8.',
+        },
+        e3: {
+          say: 'Te toca. El caballo está ahora en b5, a un salto de c7. Ponlo en esa casilla y observa lo que les pasa a las negras.',
+          instruction: 'Juega el caballo a c7',
+          hint: 'Desde b5 el caballo salta a c7: jaque al rey, y la torre queda atacada a la vez.',
+        },
+        e4: {
+          say: 'El rey negro ha tenido que responder al jaque: no tenía elección, y esa es toda la fuerza de la horquilla real. Mientras se salva, abandona la torre. Tómala.',
+          instruction: 'Toma la torre de a8',
+          hint: 'El caballo de c7 va a comerse la torre de a8.',
+        },
+        e5: {
+          say: 'Esta es la otra situación: la horquilla que **sufres**. Ese caballo negro de c6 está a un salto de e5 y de d4. Cada vez que un caballo enemigo se acerque a tus piezas, busca las casillas desde las que podría tocar dos.',
+        },
+        e6: {
+          say: 'La horquilla más rentable es la que toca al rey: tu rival está **obligado** a responder al jaque, y la otra pieza cae. Es lo que se llama una horquilla real.',
+        },
+      },
       clouage: {
         title: 'La clavada',
+        summary: 'Una pieza atrapada delante de otra más valiosa ya no puede moverse.',
+        e1: {
+          say: 'La clavada. Una pieza está atrapada delante de otra más valiosa: si se mueve, cae la otra.',
+        },
+        e2: {
+          say: 'Juega el alfil a g5. Apunta al caballo de f6, y justo detrás de ese caballo está la dama negra en d8.',
+          instruction: 'Juega el alfil a g5',
+          hint: 'El alfil de c1 sube por la diagonal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Ahí está la clavada. El caballo de f6 ya no puede moverse sin entregar la dama. Se ha convertido en un blanco inmóvil: puedes atacarlo cuantas veces quieras, no se escapará.',
+        },
+        e4: {
+          say: 'Hay dos clases de clavada. La **relativa**, como el caballo delante de la dama: la pieza puede moverse legalmente, pero sale caro.',
+        },
+        e5: {
+          say: 'Y la clavada **absoluta**: cuando detrás está el rey. Entonces la pieza no puede moverse en absoluto, sería ilegal. Aquí el caballo de c3 está clavado por la dama negra de b4.',
+        },
+        e6: {
+          say: 'Un reflejo que conviene adquirir: cuando una pieza enemiga está clavada, atácala una vez más. No puede huir, y acabará cayendo.',
+        },
+      },
+      enfilade: {
+        title: 'La enfilada',
+        summary: 'La clavada al revés: la pieza valiosa está delante, y tiene que moverse.',
+        e1: {
+          say: 'La enfilada es la clavada invertida: la pieza valiosa está delante y la menos valiosa detrás. Atacas la primera, tiene que apartarse, y te llevas la segunda.',
+        },
+        e2: {
+          say: 'Aquí, rey negro en e8 y torre negra en d8, los dos en la misma fila. Una torre blanca que llega a esa fila da jaque al rey… y apunta a la torre de detrás.',
+        },
+        e3: {
+          say: 'Lo mismo en una línea. La torre blanca de a1 apunta a la torre negra de d1, pero detrás está el rey blanco. Esto es lo que nunca debes permitir.',
+        },
+        e4: {
+          say: 'En la práctica, se busca una enfilada siempre que dos piezas enemigas están alineadas: misma fila, misma columna, misma diagonal. Acostúmbrate a comprobar esas alineaciones en cada jugada.',
+        },
       },
       decouverte: {
         title: 'El ataque a la descubierta',
+        summary: 'Una pieza se aparta y destapa a otra. Dos amenazas en una jugada.',
+        e1: {
+          say: 'Mira esta alineación: la torre blanca en e1, el caballo en e5 y el rey negro en e8. Los tres en la columna e.',
+        },
+        e2: {
+          say: 'El caballo tapa la línea de la torre. Pero si se aparta, la torre da jaque al instante. Y el caballo va adonde quiere: puede ir a capturar algo mientras tu rival se ocupa del jaque.',
+        },
+        e3: {
+          say: 'Manda el caballo a c6: da jaque a la descubierta y además ataca desde su nueva casilla.',
+          instruction: 'Juega el caballo a c6',
+          hint: 'Cualquier salto del caballo libera la columna. Elige uno.',
+        },
+        e4: {
+          say: 'Es la táctica más rentable del juego, porque tu rival solo puede responder a una amenaza a la vez, y un jaque siempre va primero.',
+        },
+        e5: {
+          say: 'La cumbre del género es el jaque doble: el caballo da jaque **y** destapa la torre. Ahí ya no funciona ninguna defensa. Ni capturar ni interponer: el rey tiene que moverse, y punto.',
+        },
       },
       'elimination-defenseur': {
         title: 'Eliminar al defensor',
+        summary: '¿Una pieza bien defendida? Empieza por quitarle a su guardián.',
+        e1: {
+          say: 'El peón de e5 está defendido por el caballo de c6. Así que no puedes tomarlo sin más. Pero ¿qué pasa si ese caballo desaparece?',
+        },
+        e2: {
+          say: 'Esa es toda la idea: en vez de atacar el blanco, vas a por su defensor. Cuando el guardián se ha ido, el blanco cae solo.',
+        },
+        e3: {
+          say: 'Por eso la apertura española empieza con el alfil a b5: ataca al caballo de c6, que defiende el peón de e5. Es una amenaza indirecta, y da forma a toda la apertura.',
+        },
+        e4: {
+          say: 'Cuando una pieza enemiga te estorbe, no te empeñes contra ella. Pregúntate más bien: ¿quién la protege? Y ataca a ese.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Jaques, capturas, amenazas',
+        summary:
+          'La rutina de tres preguntas que encuentra las jugadas ganadoras. Hazla antes de cada jugada.',
+        e1: {
+          say: 'Ya conoces los motivos. Lo difícil es verlos en una partida, donde nadie te avisa de que hay uno. Para eso existe una rutina de tres palabras: **jaques**, **capturas**, **amenazas**. En ese orden, de la jugada más forzada a la menos.',
+        },
+        e2: {
+          say: 'Primera palabra: jaques. Enuméralos todos, incluso los que parecen absurdos. Tu dama tiene tres: en b3, en d5 y en d8. En d8 la capturan. En b3 no gana nada. ¿Y en d5?',
+          instruction: 'Da el jaque que gana algo',
+          hint: 'En d5, la dama toca al rey de g8 y, por la otra diagonal, a la torre de a8.',
+        },
+        e3: {
+          say: 'El rey ha tenido que apartarse. Segunda palabra: capturas. ¿Qué está atacado y sin defender? La torre. Es tuya.',
+          instruction: 'Toma la torre de a8',
+          hint: 'La dama sube por la diagonal, de d5 a a8.',
+        },
+        e4: {
+          say: 'Nueva posición. Haz la rutina. ¿Jaques? Ninguno. ¿Capturas? Tampoco. Queda la tercera palabra: amenazas. Busca la jugada que ataca dos cosas a la vez. Mira el alfil y el caballo negros, uno al lado del otro en la misma fila.',
+        },
+        e5: {
+          say: 'Un simple peón puede atacarlos a los dos. ¿Cuál, y dónde?',
+          instruction: 'Ataca el alfil y el caballo con un peón',
+          hint: 'El peón de e4 avanza a e5: toca d6 y f6, y el peón de d4 lo protege.',
+        },
+        e6: {
+          say: 'El caballo se ha salvado. El alfil no podía salvarse al mismo tiempo. Es tuyo.',
+          instruction: 'Toma el alfil de d6',
+          hint: 'El peón de e5 captura en diagonal, en d6.',
+        },
+        e7: {
+          say: 'Esa es la rutina: jaques, capturas, amenazas. Primero las tuyas, luego las de tu rival. Al principio es lenta. A las pocas semanas lleva dos segundos, y dejan de escaparse las horquillas, a favor y en contra.',
+        },
+      },
+      defendre: {
+        title: 'Defenderse',
+        summary: '¿Te atacan una pieza? Cuatro respuestas, para probar en orden.',
+        e1: {
+          say: 'Tu rival amenaza algo. Tienes cuatro formas de responder: tomar al atacante, tapar la línea, huir o contraatacar. Pruébalas en ese orden. Aquí, el caballo negro de c2 da jaque a tu rey y ataca tu torre de a1.',
+        },
+        e2: {
+          say: 'Primera pregunta: ¿puedes tomar al atacante? Si tu rey huye, cae la torre. Pero tu dama toca al caballo.',
+          instruction: 'Toma el caballo',
+          hint: 'La dama de d1 está justo al lado del caballo de c2.',
+        },
+        e3: {
+          say: 'Segunda respuesta: tapar. La torre negra te da jaque por tu primera fila. No puedes tomarla, y tu rey no tiene casilla. Hay que poner una pieza en medio.',
+          instruction: 'Interpón el alfil en f1',
+          hint: 'El alfil de d3 retrocede a f1. Si la torre lo toma, tu rey toma la torre.',
+        },
+        e4: {
+          say: 'Tercera respuesta: huir. El peón de h6 ataca tu alfil de g5. Un peón vale un punto: defender el alfil no sirve, el cambio te costaría igualmente dos puntos. Ponlo a salvo.',
+          instruction: 'Pon el alfil a salvo',
+          hint: 'Retira el alfil, a h4 o f4 por ejemplo, o cámbialo por el caballo de f6. Pero no en h6: el peón de g7 lo tomaría.',
+        },
+        e5: {
+          say: 'Cuarta respuesta, la más bonita: el contraataque. La dama negra ataca tu torre de a4. Podrías moverla. Pero busca antes una amenaza mayor que la suya: un jaque que además ataque otra cosa.',
+          instruction: 'Contraataca con jaque',
+          hint: 'El caballo salta a f6: jaque al rey, y toca la dama de d7.',
+        },
+        e6: {
+          say: 'El rey ha tenido que ocuparse del jaque. La dama no ha tenido tiempo de tomar tu torre. Es tuya.',
+          instruction: 'Toma la dama de d7',
+          hint: 'El caballo de f6 salta a d7.',
+        },
+        e7: {
+          say: 'Recuerda el orden: tomar, tapar, huir, contraatacar. Y sobre todo, ver la amenaza antes de que caiga. Es la rutina de la lección anterior, aplicada a tu rival: antes de cada jugada, pregúntate qué quiere hacer.',
+        },
+      },
+      sacrifice: {
+        title: 'El sacrificio',
+        summary: 'Entregar material para obtener algo mejor: tiempo, líneas, un rey desnudo.',
+        e1: {
+          say: 'Un sacrificio es entregar material a propósito para conseguir otra cosa: abrir una línea, exponer a un rey, ganar tres tiempos de desarrollo.',
+        },
+        e2: {
+          say: 'El sacrificio clásico en f7: el alfil se entrega para sacar al rey negro de su refugio. Tres puntos por un peón, pero el rey va a acabar en medio del tablero.',
+        },
+        e3: {
+          say: '¿Cómo saber si un sacrificio es bueno? Cuenta lo que obtienes **en jugadas**, no en puntos. Si tu rival tiene que gastar tres jugadas en devolver su rey a casa, tienes tres jugadas de ventaja para acercar tus piezas.',
+        },
+        e4: {
+          say: 'Una regla de prudencia para empezar: sacrifica solo si ves la continuación hasta el final. Un sacrificio que no puedes justificar no es un sacrificio, es una pieza de menos.',
+        },
       },
     },
   },

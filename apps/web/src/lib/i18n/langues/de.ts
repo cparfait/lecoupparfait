@@ -4426,14 +4426,215 @@ export const de: Traduction = {
       },
     },
     tactique: {
+      title: 'Taktik',
+      description:
+        'Die Motive, die Material gewinnen. Kein Kapitel bringt unter 1500 so viel: Die meisten Partien gehen durch eines dieser Dinge verloren.',
+      'piece-en-prise': {
+        title: 'Die hängende Figur',
+        summary: 'Der Hauptgrund für verlorene Partien. Ein Reflex von zwei Sekunden genügt.',
+        e1: {
+          say: 'Eine hängende Figur ist eine angegriffene Figur, die niemand deckt. Hier wird der schwarze Bauer auf e5 vom Springer angegriffen, und keine schwarze Figur schützt ihn.',
+        },
+        e2: {
+          say: 'Schlag ihn. Er ist umsonst.',
+          instruction: 'Schlag den Bauern auf e5',
+          hint: 'Der Springer springt von f3 nach e5.',
+        },
+        e3: {
+          say: 'Diesen Reflex musst du aufbauen. Stell dir vor **jedem** Zug zwei Fragen. Erstens: Was greift die andere Seite an? Zweitens: Was lässt sie ungedeckt?',
+        },
+        e4: {
+          say: 'Trotzdem Vorsicht: Hier hat Schwarz den Bauern mit dem Springer auf c6 gedeckt. Schlagen wäre jetzt ein normaler Tausch, kein Geschenk. Eine Figur, die angegriffen **und gedeckt** ist, hängt nicht.',
+        },
+      },
+      fourchette: {
+        title: 'Die Gabel',
+        summary: 'Eine Figur, zwei Ziele. Alles lässt sich nicht retten.',
+        e1: {
+          say: 'Eine Gabel ist eine Figur, die zwei zugleich angreift. Der Springer ist darin unschlagbar, weil er springt und man ihn schlecht kommen sieht.',
+        },
+        e2: {
+          say: 'Schau: Erreicht der Springer c7, greift er gleichzeitig den König auf e8 und den Turm auf a8 an.',
+        },
+        e3: {
+          say: 'Du bist dran. Der Springer steht jetzt auf b5, einen Sprung von c7 entfernt. Stell ihn auf das Feld und sieh, was mit Schwarz passiert.',
+          instruction: 'Spiel den Springer nach c7',
+          hint: 'Von b5 springt der Springer nach c7: Schach dem König, und der Turm ist zugleich getroffen.',
+        },
+        e4: {
+          say: 'Der schwarze König musste auf das Schach reagieren. Er hatte keine Wahl, und genau das ist die Stärke der Königsgabel: Während er sich rettet, lässt er den Turm im Stich. Schlag ihn.',
+          instruction: 'Schlag den Turm auf a8',
+          hint: 'Der Springer auf c7 holt sich den Turm auf a8.',
+        },
+        e5: {
+          say: 'Das ist die andere Lage: die Gabel, die dich **trifft**. Der schwarze Springer auf c6 ist einen Sprung von e5 und d4 entfernt. Jedes Mal, wenn sich ein gegnerischer Springer deinen Figuren nähert, such die Felder, von denen aus er zwei davon treffen könnte.',
+        },
+        e6: {
+          say: 'Am meisten bringt die Gabel, die den König trifft: Die andere Seite **muss** auf das Schach reagieren, und die zweite Figur fällt. Das nennt man Königsgabel.',
+        },
+      },
       clouage: {
         title: 'Die Fesselung',
+        summary: 'Eine Figur, die vor einer wertvolleren feststeckt, kann nicht mehr ziehen.',
+        e1: {
+          say: 'Die Fesselung. Eine Figur steckt vor einer wertvolleren fest: Zieht sie weg, fällt die andere.',
+        },
+        e2: {
+          say: 'Spiel den Läufer nach g5. Er zielt auf den Springer auf f6, und direkt hinter dem Springer steht die schwarze Dame auf d8.',
+          instruction: 'Spiel den Läufer nach g5',
+          hint: 'Der Läufer auf c1 geht die Diagonale hinauf: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Da ist die Fesselung. Der Springer auf f6 kann nicht mehr ziehen, ohne die Dame herzugeben. Er ist ein unbewegliches Ziel geworden: Du kannst ihn angreifen, sooft du willst, er entkommt nicht.',
+        },
+        e4: {
+          say: 'Es gibt zwei Arten von Fesselung. Die **relative**, wie beim Springer vor der Dame: Die Figur darf ziehen, aber es kommt teuer.',
+        },
+        e5: {
+          say: 'Und die **absolute**: wenn dahinter der König steht. Dann kann die Figur gar nicht ziehen, es wäre regelwidrig. Hier ist der Springer auf c3 durch die schwarze Dame auf b4 gefesselt.',
+        },
+        e6: {
+          say: 'Ein Reflex, den du dir angewöhnen solltest: Ist eine gegnerische Figur gefesselt, greif sie noch einmal an. Sie kann nicht fliehen, und am Ende fällt sie.',
+        },
+      },
+      enfilade: {
+        title: 'Der Spieß',
+        summary: 'Die umgekehrte Fesselung: Die wertvolle Figur steht vorn, und sie muss weg.',
+        e1: {
+          say: 'Der Spieß ist die umgedrehte Fesselung: vorn die wertvolle Figur, dahinter die weniger wertvolle. Du greifst die erste an, sie muss ausweichen, und du nimmst die zweite.',
+        },
+        e2: {
+          say: 'Hier steht der schwarze König auf e8 und der schwarze Turm auf d8, beide auf derselben Reihe. Ein weißer Turm, der auf diese Reihe kommt, gibt dem König Schach … und schielt auf den Turm dahinter.',
+        },
+        e3: {
+          say: 'Dasselbe auf einer Linie. Der weiße Turm auf a1 zielt auf den schwarzen Turm auf d1, aber dahinter steht der weiße König. Genau das darfst du nie zulassen.',
+        },
+        e4: {
+          say: 'In der Praxis suchst du einen Spieß, sobald zwei gegnerische Figuren in einer Flucht stehen: gleiche Reihe, gleiche Linie, gleiche Diagonale. Gewöhn dir an, das bei jedem Zug zu prüfen.',
+        },
       },
       decouverte: {
         title: 'Der Abzugsangriff',
+        summary:
+          'Eine Figur geht zur Seite und gibt einer anderen den Weg frei. Zwei Drohungen in einem Zug.',
+        e1: {
+          say: 'Schau dir diese Aufstellung an: der weiße Turm auf e1, der Springer auf e5 und der schwarze König auf e8. Alle drei auf der e-Linie.',
+        },
+        e2: {
+          say: 'Der Springer versperrt dem Turm die Linie. Geht er aber weg, gibt der Turm sofort Schach. Und der Springer geht, wohin er will: Er kann etwas schlagen, während sich die andere Seite um das Schach kümmert.',
+        },
+        e3: {
+          say: 'Schick den Springer nach c6: Er gibt Abzugsschach und greift zugleich von seinem neuen Feld aus an.',
+          instruction: 'Spiel den Springer nach c6',
+          hint: 'Jeder Springerzug macht die Linie frei. Such dir einen aus.',
+        },
+        e4: {
+          say: 'Es ist die lohnendste Taktik des Spiels, denn abwehren lässt sich immer nur eine Drohung auf einmal, und ein Schach geht immer vor.',
+        },
+        e5: {
+          say: 'Der Gipfel ist das Doppelschach: Der Springer gibt Schach **und** gibt dem Turm die Linie frei. Dagegen hilft keine Verteidigung mehr. Kein Schlagen, kein Dazwischenstellen: Der König muss ziehen, fertig.',
+        },
       },
       'elimination-defenseur': {
         title: 'Den Verteidiger beseitigen',
+        summary: 'Eine gut gedeckte Figur? Schaff zuerst ihren Wächter aus dem Weg.',
+        e1: {
+          say: 'Der Bauer auf e5 wird vom Springer auf c6 gedeckt. Du kannst ihn also nicht einfach schlagen. Aber was, wenn dieser Springer verschwindet?',
+        },
+        e2: {
+          say: 'Das ist die ganze Idee: Statt das Ziel anzugreifen, gehst du auf seinen Verteidiger los. Ist der Wächter weg, fällt das Ziel von allein.',
+        },
+        e3: {
+          say: 'Darum beginnt die Spanische Partie mit dem Läufer nach b5: Er greift den Springer auf c6 an, der den Bauern auf e5 deckt. Eine indirekte Drohung, die die ganze Eröffnung prägt.',
+        },
+        e4: {
+          say: 'Steht dir eine gegnerische Figur im Weg, renn nicht gegen sie an. Frag dich lieber: Wer deckt sie? Und greif den an.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Schachs, Schläge, Drohungen',
+        summary: 'Die Routine aus drei Fragen, die Gewinnzüge findet. Mach sie vor jedem Zug.',
+        e1: {
+          say: 'Die Motive kennst du jetzt. Schwer ist es, sie in der Partie zu sehen, wo dich niemand vorwarnt. Dafür gibt es eine Routine aus drei Wörtern: **Schachs**, **Schläge**, **Drohungen**. In dieser Reihenfolge, vom zwingendsten Zug zum am wenigsten zwingenden.',
+        },
+        e2: {
+          say: 'Erstes Wort: Schachs. Zähl alle auf, auch die, die unsinnig aussehen. Deine Dame hat drei: auf b3, auf d5 und auf d8. Auf d8 wird sie geschlagen. Auf b3 gewinnt sie nichts. Und auf d5?',
+          instruction: 'Gib das Schach, das etwas gewinnt',
+          hint: 'Auf d5 trifft die Dame den König auf g8 und auf der anderen Diagonale den Turm auf a8.',
+        },
+        e3: {
+          say: 'Der König musste zur Seite. Zweites Wort: Schläge. Was ist angegriffen und ungedeckt? Der Turm. Er gehört dir.',
+          instruction: 'Schlag den Turm auf a8',
+          hint: 'Die Dame geht die Diagonale hinauf, von d5 nach a8.',
+        },
+        e4: {
+          say: 'Neue Stellung. Mach die Routine. Schachs? Keine. Schläge? Auch keine. Bleibt das dritte Wort: Drohungen. Such den Zug, der zwei Dinge zugleich angreift. Schau auf den schwarzen Läufer und den Springer, nebeneinander auf derselben Reihe.',
+        },
+        e5: {
+          say: 'Ein einfacher Bauer kann beide angreifen. Welcher, und wo?',
+          instruction: 'Greif Läufer und Springer mit einem Bauern an',
+          hint: 'Der Bauer auf e4 geht nach e5: Er trifft d6 und f6, und der Bauer auf d4 deckt ihn.',
+        },
+        e6: {
+          say: 'Der Springer ist entkommen. Der Läufer konnte nicht gleichzeitig fliehen. Er gehört dir.',
+          instruction: 'Schlag den Läufer auf d6',
+          hint: 'Der Bauer auf e5 schlägt schräg, auf d6.',
+        },
+        e7: {
+          say: 'Das ist die Routine: Schachs, Schläge, Drohungen. Erst deine, dann die der anderen Seite. Anfangs dauert sie. Nach ein paar Wochen braucht sie zwei Sekunden, und du übersiehst keine Gabeln mehr, weder für dich noch gegen dich.',
+        },
+      },
+      defendre: {
+        title: 'Verteidigen',
+        summary: 'Eine Figur wird angegriffen? Vier Antworten, der Reihe nach zu prüfen.',
+        e1: {
+          say: 'Die andere Seite droht etwas. Du hast vier Antworten: den Angreifer schlagen, die Linie sperren, weglaufen oder zurückschlagen mit einem Gegenangriff. Prüf sie in dieser Reihenfolge. Hier gibt der schwarze Springer auf c2 deinem König Schach und greift deinen Turm auf a1 an.',
+        },
+        e2: {
+          say: 'Erste Frage: Kannst du den Angreifer schlagen? Läuft dein König weg, fällt der Turm. Aber deine Dame trifft den Springer.',
+          instruction: 'Schlag den Springer',
+          hint: 'Die Dame auf d1 steht direkt neben dem Springer auf c2.',
+        },
+        e3: {
+          say: 'Zweite Antwort: sperren. Der schwarze Turm gibt dir Schach auf deiner ersten Reihe. Du kannst ihn nicht schlagen, und dein König hat kein Feld. Du musst eine Figur dazwischenstellen.',
+          instruction: 'Stell den Läufer auf f1 dazwischen',
+          hint: 'Der Läufer auf d3 geht zurück nach f1. Schlägt ihn der Turm, schlägt dein König den Turm.',
+        },
+        e4: {
+          say: 'Dritte Antwort: weglaufen. Der Bauer auf h6 greift deinen Läufer auf g5 an. Ein Bauer ist einen Punkt wert: Den Läufer zu decken bringt nichts, der Tausch würde dich trotzdem zwei Punkte kosten. Bring ihn in Sicherheit.',
+          instruction: 'Bring den Läufer in Sicherheit',
+          hint: 'Zieh den Läufer zurück, etwa nach h4 oder f4, oder tausch ihn gegen den Springer auf f6. Aber nicht auf h6: Der Bauer auf g7 würde ihn schlagen.',
+        },
+        e5: {
+          say: 'Vierte Antwort, die schönste: der Gegenangriff. Die schwarze Dame greift deinen Turm auf a4 an. Du könntest ihn wegziehen. Aber such erst eine größere Drohung als ihre: ein Schach, das noch etwas anderes angreift.',
+          instruction: 'Greif zurück an, mit Schach',
+          hint: 'Der Springer springt nach f6: Schach dem König, und er trifft die Dame auf d7.',
+        },
+        e6: {
+          say: 'Der König musste sich um das Schach kümmern. Die Dame kam nicht dazu, deinen Turm zu schlagen. Sie gehört dir.',
+          instruction: 'Schlag die Dame auf d7',
+          hint: 'Der Springer auf f6 springt nach d7.',
+        },
+        e7: {
+          say: 'Merk dir die Reihenfolge: schlagen, sperren, weglaufen, Gegenangriff. Und vor allem: Sieh die Drohung, bevor sie einschlägt. Es ist die Routine der vorigen Lektion, auf die andere Seite angewandt: Frag dich vor jedem Zug, was sie vorhat.',
+        },
+      },
+      sacrifice: {
+        title: 'Das Opfer',
+        summary:
+          'Material geben, um etwas Besseres zu bekommen: Zeit, Linien, einen nackten König.',
+        e1: {
+          say: 'Ein Opfer heißt, absichtlich Material zu geben, um etwas anderes zu bekommen: eine Linie öffnen, einen König bloßstellen, drei Tempi Entwicklung gewinnen.',
+        },
+        e2: {
+          say: 'Das klassische Opfer auf f7: Der Läufer gibt sich her, um den schwarzen König aus seinem Schutz zu locken. Drei Punkte für einen Bauern, aber der König landet mitten auf dem Brett.',
+        },
+        e3: {
+          say: 'Woran erkennst du, ob ein Opfer gut ist? Zähl, was du **in Zügen** bekommst, nicht in Punkten. Braucht der König drei Züge zurück nach Hause, hast du drei Züge Vorsprung, um deine Figuren heranzubringen.',
+        },
+        e4: {
+          say: 'Eine Vorsichtsregel für den Anfang: Opfere nur, wenn du die Fortsetzung bis zum Ende siehst. Ein Opfer, das du nicht begründen kannst, ist kein Opfer, sondern eine Figur weniger.',
+        },
       },
     },
   },

@@ -4399,14 +4399,215 @@ export const nl: Traduction = {
       },
     },
     tactique: {
+      title: 'Tactiek',
+      description:
+        'De motieven die materiaal winnen. Dit hoofdstuk levert onder de 1500 het meeste op: de meeste partijen gaan verloren door een van deze dingen.',
+      'piece-en-prise': {
+        title: 'Het hangende stuk',
+        summary:
+          'De belangrijkste oorzaak van verloren partijen. Een reflex van twee seconden is genoeg.',
+        e1: {
+          say: 'Een hangend stuk is een aangevallen stuk dat door niemand wordt gedekt. Hier wordt de zwarte pion op e5 aangevallen door het paard, en geen zwart stuk beschermt hem.',
+        },
+        e2: {
+          say: 'Sla hem. Hij is gratis.',
+          instruction: 'Sla de pion op e5',
+          hint: 'Het paard springt van f3 naar e5.',
+        },
+        e3: {
+          say: 'Die reflex moet je opbouwen. Stel jezelf vóór **elke** zet twee vragen. Eén: wat valt mijn tegenstander aan? Twee: wat laat die ongedekt?',
+        },
+        e4: {
+          say: 'Toch opletten: hier heeft zwart de pion gedekt met het paard op c6. Slaan zou nu een gewone ruil zijn, geen cadeau. Een stuk dat aangevallen **en gedekt** is, hangt niet.',
+        },
+      },
+      fourchette: {
+        title: 'De vork',
+        summary: 'Eén stuk, twee doelwitten. Je kunt niet alles redden.',
+        e1: {
+          say: 'Een vork is één stuk dat er twee tegelijk aanvalt. Het paard is er de absolute kampioen in, omdat het springt en je het slecht ziet aankomen.',
+        },
+        e2: {
+          say: 'Kijk: komt het paard op c7, dan valt het tegelijk de koning op e8 en de toren op a8 aan.',
+        },
+        e3: {
+          say: 'Jouw beurt. Het paard staat nu op b5, één sprong van c7. Zet het op dat veld en kijk wat er met zwart gebeurt.',
+          instruction: 'Speel het paard naar c7',
+          hint: 'Van b5 springt het paard naar c7: schaak aan de koning, en de toren wordt tegelijk geraakt.',
+        },
+        e4: {
+          say: 'De zwarte koning moest op het schaak reageren. Hij had geen keus, en dat is precies de kracht van de koningsvork: terwijl hij zichzelf redt, laat hij de toren in de steek. Sla hem.',
+          instruction: 'Sla de toren op a8',
+          hint: 'Het paard op c7 slaat de toren op a8.',
+        },
+        e5: {
+          say: 'Dit is de andere situatie: de vork die je **ondergaat**. Dat zwarte paard op c6 is één sprong van e5 en d4 verwijderd. Komt een vijandelijk paard bij je stukken in de buurt, zoek dan altijd de velden vanwaar het er twee kan raken.',
+        },
+        e6: {
+          say: 'De meest lonende vork is die op de koning: je tegenstander is **verplicht** op het schaak te reageren, en het andere stuk valt. Dat noemen we een koningsvork.',
+        },
+      },
       clouage: {
         title: 'De penning',
+        summary: 'Een stuk dat vastzit voor een waardevoller stuk, kan niet meer weg.',
+        e1: {
+          say: 'De penning. Een stuk zit vast voor een waardevoller stuk: gaat het weg, dan valt het andere.',
+        },
+        e2: {
+          say: 'Speel de loper naar g5. Hij mikt op het paard op f6, en vlak achter dat paard staat de zwarte dame op d8.',
+          instruction: 'Speel de loper naar g5',
+          hint: 'De loper op c1 gaat omhoog over de diagonaal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Daar is de penning. Het paard op f6 kan niet meer weg zonder de dame weg te geven. Het is een stilstaand doelwit geworden: je kunt het zo vaak aanvallen als je wilt, het ontsnapt niet.',
+        },
+        e4: {
+          say: 'Er zijn twee soorten penning. De **relatieve**, zoals het paard voor de dame: het stuk mag wel zetten, maar dat kost veel.',
+        },
+        e5: {
+          say: 'En de **absolute** penning: als de koning erachter staat. Dan kan het stuk helemaal niet weg, dat zou tegen de regels zijn. Hier is het paard op c3 gepend door de zwarte dame op b4.',
+        },
+        e6: {
+          say: 'Een reflex om aan te leren: is een vijandelijk stuk gepend, val het dan nog een keer aan. Het kan niet vluchten, en uiteindelijk valt het.',
+        },
+      },
+      enfilade: {
+        title: 'De röntgenaanval',
+        summary: 'De omgekeerde penning: het waardevolle stuk staat vooraan, en moet weg.',
+        e1: {
+          say: 'De röntgenaanval is een omgekeerde penning: vooraan het waardevolle stuk, erachter het minder waardevolle. Je valt het eerste aan, het moet opzij, en je slaat het tweede.',
+        },
+        e2: {
+          say: 'Hier staan de zwarte koning op e8 en de zwarte toren op d8 op dezelfde rij. Een witte toren die op die rij komt, geeft schaak aan de koning… en loert op de toren erachter.',
+        },
+        e3: {
+          say: 'Hetzelfde op een lijn. De witte toren op a1 mikt op de zwarte toren op d1, maar erachter staat de witte koning. Dit moet je nooit laten gebeuren.',
+        },
+        e4: {
+          say: 'In de praktijk zoek je hiernaar zodra twee vijandelijke stukken op één lijn staan: zelfde rij, zelfde lijn, zelfde diagonaal. Maak er een gewoonte van om dat bij elke zet na te gaan.',
+        },
       },
       decouverte: {
         title: 'De aftrekaanval',
+        summary:
+          'Eén stuk stapt opzij en maakt de weg vrij voor een ander. Twee dreigingen in één zet.',
+        e1: {
+          say: 'Kijk naar deze opstelling: de witte toren op e1, het paard op e5 en de zwarte koning op e8. Alle drie op de e-lijn.',
+        },
+        e2: {
+          say: 'Het paard staat in de lijn van de toren. Maar stapt het opzij, dan geeft de toren meteen schaak. En het paard gaat waarheen het wil: het kan iets gaan slaan terwijl je tegenstander met het schaak bezig is.',
+        },
+        e3: {
+          say: 'Stuur het paard naar c6: het geeft aftrekschaak en valt tegelijk aan vanaf zijn nieuwe veld.',
+          instruction: 'Speel het paard naar c6',
+          hint: 'Elke zet van het paard maakt de lijn vrij. Kies er een.',
+        },
+        e4: {
+          say: 'Het is de lonendste tactiek van het spel, want je tegenstander kan maar één dreiging tegelijk beantwoorden, en een schaak gaat altijd voor.',
+        },
+        e5: {
+          say: 'Het toppunt is het dubbelschaak: het paard geeft schaak **en** maakt de lijn van de toren vrij. Daar helpt geen enkele verdediging tegen. Niet slaan, niet ertussen zetten: de koning moet weg, en daarmee uit.',
+        },
       },
       'elimination-defenseur': {
         title: 'De verdediger uitschakelen',
+        summary: 'Een goed gedekt stuk? Begin met het wegwerken van zijn bewaker.',
+        e1: {
+          say: 'De pion op e5 wordt gedekt door het paard op c6. Je kunt hem dus niet zomaar slaan. Maar wat gebeurt er als dat paard verdwijnt?',
+        },
+        e2: {
+          say: 'Dat is het hele idee: in plaats van het doelwit aan te vallen, pak je zijn verdediger aan. Is de bewaker weg, dan valt het doelwit vanzelf.',
+        },
+        e3: {
+          say: 'Daarom begint het Spaans met de loper naar b5: hij valt het paard op c6 aan, dat de pion op e5 dekt. Het is een indirecte dreiging, en ze bepaalt de hele opening.',
+        },
+        e4: {
+          say: 'Zit een vijandelijk stuk je in de weg, blijf er dan niet tegenaan beuken. Vraag je liever af: wie dekt het? En val dat stuk aan.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Schaaks, slagzetten, dreigingen',
+        summary: 'De routine van drie vragen die winnende zetten vindt. Doe haar vóór elke zet.',
+        e1: {
+          say: 'De motieven ken je nu. Het moeilijke is ze in een partij te zien, waar niemand je waarschuwt dat er een is. Daarvoor bestaat een routine van drie woorden: **schaaks**, **slagzetten**, **dreigingen**. In die volgorde, van de meest dwingende zet naar de minst dwingende.',
+        },
+        e2: {
+          say: 'Eerste woord: schaaks. Som ze allemaal op, ook die er dom uitzien. Je dame heeft er drie: op b3, op d5 en op d8. Op d8 wordt ze geslagen. Op b3 wint ze niets. En op d5?',
+          instruction: 'Geef het schaak dat iets wint',
+          hint: 'Op d5 raakt de dame de koning op g8 en, over de andere diagonaal, de toren op a8.',
+        },
+        e3: {
+          say: 'De koning moest opzij. Tweede woord: slagzetten. Wat is aangevallen en ongedekt? De toren. Hij is van jou.',
+          instruction: 'Sla de toren op a8',
+          hint: 'De dame gaat over de diagonaal omhoog, van d5 naar a8.',
+        },
+        e4: {
+          say: 'Nieuwe stelling. Doe de routine. Schaaks? Geen. Slagzetten? Ook niet. Blijft het derde woord over: dreigingen. Zoek de zet die twee dingen tegelijk aanvalt. Kijk naar de zwarte loper en het zwarte paard, naast elkaar op dezelfde rij.',
+        },
+        e5: {
+          say: 'Een gewone pion kan ze allebei aanvallen. Welke, en waar?',
+          instruction: 'Val de loper en het paard aan met een pion',
+          hint: 'De pion op e4 gaat naar e5: hij raakt d6 en f6, en de pion op d4 dekt hem.',
+        },
+        e6: {
+          say: 'Het paard is ontsnapt. De loper kon niet tegelijk weg. Hij is van jou.',
+          instruction: 'Sla de loper op d6',
+          hint: 'De pion op e5 slaat schuin, op d6.',
+        },
+        e7: {
+          say: 'Dat is de routine: schaaks, slagzetten, dreigingen. Eerst die van jou, dan die van je tegenstander. In het begin is het traag. Na een paar weken kost het twee seconden, en mis je geen vorken meer, voor of tegen je.',
+        },
+      },
+      defendre: {
+        title: 'Verdedigen',
+        summary: 'Een stuk aangevallen? Vier antwoorden, om op volgorde te proberen.',
+        e1: {
+          say: 'Je tegenstander dreigt iets. Je hebt vier manieren om te antwoorden: de aanvaller slaan, de lijn blokkeren, weglopen of een tegenaanval. Probeer ze in die volgorde. Hier geeft het zwarte paard op c2 schaak aan je koning, en het valt je toren op a1 aan.',
+        },
+        e2: {
+          say: 'Eerste vraag: kun je de aanvaller slaan? Loopt je koning weg, dan valt de toren. Maar je dame raakt het paard.',
+          instruction: 'Sla het paard',
+          hint: 'De dame op d1 staat vlak naast het paard op c2.',
+        },
+        e3: {
+          say: 'Tweede antwoord: blokkeren. De zwarte toren geeft je schaak over je eerste rij. Je kunt hem niet slaan, en je koning heeft geen veld. Je moet er een stuk tussen zetten.',
+          instruction: 'Zet de loper ertussen op f1',
+          hint: 'De loper op d3 gaat terug naar f1. Slaat de toren hem, dan slaat je koning de toren.',
+        },
+        e4: {
+          say: 'Derde antwoord: weglopen. De pion op h6 valt je loper op g5 aan. Een pion is één punt waard: de loper dekken heeft geen zin, de ruil zou je nog steeds twee punten kosten. Breng hem in veiligheid.',
+          instruction: 'Breng de loper in veiligheid',
+          hint: 'Trek de loper terug, bijvoorbeeld naar h4 of f4, of ruil hem tegen het paard op f6. Maar niet op h6: de pion op g7 zou hem slaan.',
+        },
+        e5: {
+          say: 'Vierde antwoord, het mooiste: de tegenaanval. De zwarte dame valt je toren op a4 aan. Je zou hem kunnen verzetten. Maar zoek eerst een grotere dreiging dan de hare: een schaak dat ook iets anders aanvalt.',
+          instruction: 'Ga in de tegenaanval met schaak',
+          hint: 'Het paard springt naar f6: schaak aan de koning, en het raakt de dame op d7.',
+        },
+        e6: {
+          say: 'De koning moest met het schaak afrekenen. De dame kreeg geen tijd om je toren te slaan. Ze is van jou.',
+          instruction: 'Sla de dame op d7',
+          hint: 'Het paard op f6 springt naar d7.',
+        },
+        e7: {
+          say: 'Onthoud de volgorde: slaan, blokkeren, weglopen, tegenaanval. En vooral: zie de dreiging voordat ze toeslaat. Het is de routine van de vorige les, gericht op je tegenstander: vraag je vóór elke zet af wat die van plan is.',
+        },
+      },
+      sacrifice: {
+        title: 'Het offer',
+        summary: 'Materiaal geven om iets beters te krijgen: tijd, lijnen, een kale koning.',
+        e1: {
+          say: "Een offer is met opzet materiaal geven om iets anders te krijgen: een lijn openen, een koning blootleggen, drie tempo's ontwikkeling winnen.",
+        },
+        e2: {
+          say: 'Het klassieke offer op f7: de loper geeft zich om de zwarte koning uit zijn schuilplaats te lokken. Drie punten tegen een pion, maar de koning belandt midden op het bord.',
+        },
+        e3: {
+          say: 'Hoe weet je of een offer goed is? Tel wat je krijgt **in zetten**, niet in punten. Moet je tegenstander drie zetten besteden om de koning thuis te brengen, dan heb jij drie zetten voorsprong om je stukken aan te voeren.',
+        },
+        e4: {
+          say: 'Een voorzichtige regel voor het begin: offer alleen als je het vervolg tot het einde ziet. Een offer dat je niet kunt verantwoorden is geen offer, het is een stuk minder.',
+        },
       },
     },
   },

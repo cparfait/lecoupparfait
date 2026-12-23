@@ -4405,14 +4405,214 @@ export const it: Traduction = {
       },
     },
     tactique: {
+      title: 'La tattica',
+      description:
+        'I motivi che guadagnano materiale. È il capitolo che fa migliorare di più sotto i 1500: la maggior parte delle partite si perde per una di queste cose.',
+      'piece-en-prise': {
+        title: 'Il pezzo in presa',
+        summary: 'La prima causa di partite perse. Basta un riflesso di due secondi.',
+        e1: {
+          say: 'Un pezzo in presa è un pezzo attaccato che nessuno difende. Qui il pedone nero in e5 è attaccato dal cavallo, e nessun pezzo nero lo protegge.',
+        },
+        e2: {
+          say: 'Prendilo. È gratis.',
+          instruction: 'Cattura il pedone in e5',
+          hint: 'Il cavallo salta da f3 a e5.',
+        },
+        e3: {
+          say: 'È questo il riflesso da costruire. Prima di **ogni** mossa, fatti due domande. Uno: cosa attacca chi ho di fronte? Due: cosa lascia indifeso?',
+        },
+        e4: {
+          say: 'Attenzione però: qui il Nero ha difeso il pedone con il cavallo in c6. Prendere ora sarebbe un semplice cambio, non un regalo. Un pezzo attaccato **e difeso** non è in presa.',
+        },
+      },
+      fourchette: {
+        title: 'La forchetta',
+        summary: 'Un pezzo, due bersagli. Non si può salvare tutto.',
+        e1: {
+          say: 'Una forchetta è un pezzo che ne attacca due insieme. Il cavallo è il campione assoluto, perché salta e si fatica a vederlo arrivare.',
+        },
+        e2: {
+          say: 'Guarda: se il cavallo arriva in c7, attacca nello stesso momento il re in e8 e la torre in a8.',
+        },
+        e3: {
+          say: 'Tocca a te. Il cavallo ora è in b5, a un salto da c7. Mettilo su quella casa e guarda cosa succede al Nero.',
+          instruction: 'Gioca il cavallo in c7',
+          hint: 'Da b5 il cavallo salta in c7: scacco al re, e la torre è colpita nello stesso momento.',
+        },
+        e4: {
+          say: 'Il re nero ha dovuto rispondere allo scacco: non aveva scelta, ed è tutta qui la forza della forchetta reale. Mentre si salva, abbandona la torre. Prendila.',
+          instruction: 'Prendi la torre in a8',
+          hint: 'Il cavallo in c7 va a mangiare la torre in a8.',
+        },
+        e5: {
+          say: "Ecco l'altra situazione: la forchetta che **subisci**. Quel cavallo nero in c6 è a un salto da e5 e d4. Ogni volta che un cavallo nemico si avvicina ai tuoi pezzi, cerca le case da cui potrebbe toccarne due.",
+        },
+        e6: {
+          say: "La forchetta più redditizia è quella che colpisce il re: allo scacco si è **obbligati** a rispondere, e l'altro pezzo cade. Si chiama forchetta reale.",
+        },
+      },
       clouage: {
         title: "L'inchiodatura",
+        summary: 'Un pezzo bloccato davanti a uno più prezioso non può più muoversi.',
+        e1: {
+          say: "L'inchiodatura. Un pezzo è bloccato davanti a uno più prezioso: se si muove, cade l'altro.",
+        },
+        e2: {
+          say: "Gioca l'alfiere in g5. Punta il cavallo in f6, e proprio dietro quel cavallo c'è la donna nera in d8.",
+          instruction: "Gioca l'alfiere in g5",
+          hint: "L'alfiere in c1 sale lungo la diagonale: d2, e3, f4, g5.",
+        },
+        e3: {
+          say: "Ecco l'inchiodatura. Il cavallo in f6 non può più muoversi senza consegnare la donna. È diventato un bersaglio immobile: puoi attaccarlo quante volte vuoi, non scapperà.",
+        },
+        e4: {
+          say: 'Ci sono due tipi di inchiodatura. Quella **relativa**, come il cavallo davanti alla donna: il pezzo può muoversi secondo le regole, ma costa caro.',
+        },
+        e5: {
+          say: "E quella **assoluta**: quando dietro c'è il re. Allora il pezzo non può muoversi affatto, sarebbe illegale. Qui il cavallo in c3 è inchiodato dalla donna nera in b4.",
+        },
+        e6: {
+          say: 'Un riflesso da acquisire: quando un pezzo nemico è inchiodato, attaccalo ancora una volta. Non può fuggire, e finirà per cadere.',
+        },
+      },
+      enfilade: {
+        title: "L'infilata",
+        summary: "L'inchiodatura al contrario: il pezzo prezioso è davanti, e deve spostarsi.",
+        e1: {
+          say: "L'infilata è l'inchiodatura rovesciata: davanti il pezzo prezioso, dietro quello che vale meno. Attacchi il primo, deve spostarsi, e prendi il secondo.",
+        },
+        e2: {
+          say: "Qui, re nero in e8 e torre nera in d8, sulla stessa traversa. Una torre bianca che arriva su quella traversa dà scacco al re… e punta la torre che c'è dietro.",
+        },
+        e3: {
+          say: "La stessa cosa su una linea. La torre bianca in a1 punta la torre nera in d1, ma dietro c'è il re bianco. Questo non devi mai permetterlo.",
+        },
+        e4: {
+          say: "In pratica, cerchi un'infilata ogni volta che due pezzi nemici sono allineati: stessa traversa, stessa colonna, stessa diagonale. Prendi l'abitudine di controllare questi allineamenti a ogni mossa.",
+        },
       },
       decouverte: {
         title: "L'attacco di scoperta",
+        summary: 'Un pezzo si sposta e ne scopre un altro. Due minacce in una mossa.',
+        e1: {
+          say: 'Guarda questo allineamento: la torre bianca in e1, il cavallo in e5 e il re nero in e8. Tutti e tre sulla colonna e.',
+        },
+        e2: {
+          say: "Il cavallo copre la linea della torre. Ma se si sposta, la torre dà subito scacco. E il cavallo va dove vuole: può andare a catturare qualcosa mentre dall'altra parte si pensa allo scacco.",
+        },
+        e3: {
+          say: 'Manda il cavallo in c6: dà scacco di scoperta e intanto attacca dalla sua nuova casa.',
+          instruction: 'Gioca il cavallo in c6',
+          hint: 'Qualsiasi mossa di cavallo libera la colonna. Scegline una.',
+        },
+        e4: {
+          say: 'È la tattica più redditizia del gioco, perché si può rispondere a una sola minaccia alla volta, e uno scacco viene sempre prima.',
+        },
+        e5: {
+          say: 'Il vertice del genere è lo scacco doppio: il cavallo dà scacco **e** scopre la torre. Lì nessuna difesa funziona. Niente cattura, niente pezzi in mezzo: il re deve muoversi, punto.',
+        },
       },
       'elimination-defenseur': {
         title: 'Eliminare il difensore',
+        summary: 'Un pezzo ben difeso? Comincia togliendo di mezzo la sua guardia.',
+        e1: {
+          say: 'Il pedone in e5 è difeso dal cavallo in c6. Quindi non puoi prenderlo e basta. Ma cosa succede se quel cavallo sparisce?',
+        },
+        e2: {
+          say: "L'idea è tutta qui: invece di attaccare il bersaglio, te la prendi con il suo difensore. Sparita la guardia, il bersaglio cade da solo.",
+        },
+        e3: {
+          say: "Per questo la Spagnola comincia con l'alfiere in b5: attacca il cavallo in c6, che difende il pedone in e5. È una minaccia indiretta, e dà forma a tutta l'apertura.",
+        },
+        e4: {
+          say: 'Quando un pezzo nemico ti blocca, non accanirti contro di lui. Chiediti piuttosto: chi lo protegge? E attacca quello.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Scacchi, catture, minacce',
+        summary:
+          'La routine in tre domande che trova le mosse vincenti. Falla prima di ogni mossa.',
+        e1: {
+          say: "I motivi ora li conosci. Il difficile è vederli in partita, dove nessuno ti avvisa che ce n'è uno. Per questo esiste una routine in tre parole: **scacchi**, **catture**, **minacce**. In quest'ordine, dalla mossa più forzante alla meno forzante.",
+        },
+        e2: {
+          say: 'Prima parola: scacchi. Elencali tutti, anche quelli che sembrano sciocchi. La tua donna ne ha tre: in b3, in d5 e in d8. In d8 viene presa. In b3 non guadagna nulla. E in d5?',
+          instruction: 'Dai lo scacco che guadagna qualcosa',
+          hint: "In d5 la donna colpisce il re in g8 e, sull'altra diagonale, la torre in a8.",
+        },
+        e3: {
+          say: 'Il re ha dovuto spostarsi. Seconda parola: catture. Cosa è attaccato e indifeso? La torre. È tua.',
+          instruction: 'Prendi la torre in a8',
+          hint: 'La donna sale lungo la diagonale, da d5 ad a8.',
+        },
+        e4: {
+          say: "Nuova posizione. Fai la routine. Scacchi? Nessuno. Catture? Nemmeno. Resta la terza parola: minacce. Cerca la mossa che attacca due cose insieme. Guarda l'alfiere e il cavallo neri, uno accanto all'altro sulla stessa traversa.",
+        },
+        e5: {
+          say: 'Un semplice pedone può attaccarli entrambi. Quale, e dove?',
+          instruction: "Attacca l'alfiere e il cavallo con un pedone",
+          hint: 'Il pedone in e4 va in e5: tocca d6 e f6, e il pedone in d4 lo protegge.',
+        },
+        e6: {
+          say: "Il cavallo si è salvato. L'alfiere non poteva salvarsi nello stesso momento. È tuo.",
+          instruction: "Prendi l'alfiere in d6",
+          hint: 'Il pedone in e5 cattura in diagonale, in d6.',
+        },
+        e7: {
+          say: "Ecco la routine: scacchi, catture, minacce. Prima le tue, poi quelle avversarie. All'inizio è lenta. Dopo qualche settimana richiede due secondi, e smetti di non vedere le forchette, a tuo favore o contro.",
+        },
+      },
+      defendre: {
+        title: 'Difendersi',
+        summary: 'Un pezzo sotto attacco? Quattro risposte, da provare in ordine.',
+        e1: {
+          say: "C'è una minaccia contro di te. Hai quattro modi di rispondere: prendere l'attaccante, bloccare la linea, scappare o contrattaccare. Provali in quest'ordine. Qui il cavallo nero in c2 dà scacco al tuo re e attacca la tua torre in a1.",
+        },
+        e2: {
+          say: "Prima domanda: puoi prendere l'attaccante? Se il re scappa, la torre cade. Ma la tua donna tocca il cavallo.",
+          instruction: 'Prendi il cavallo',
+          hint: 'La donna in d1 è proprio accanto al cavallo in c2.',
+        },
+        e3: {
+          say: 'Seconda risposta: bloccare. La torre nera ti dà scacco sulla tua prima traversa. Non puoi prenderla, e il tuo re non ha case. Devi mettere un pezzo in mezzo.',
+          instruction: "Metti in mezzo l'alfiere in f1",
+          hint: "L'alfiere in d3 torna in f1. Se la torre lo prende, il tuo re prende la torre.",
+        },
+        e4: {
+          say: "Terza risposta: scappare. Il pedone in h6 attacca il tuo alfiere in g5. Un pedone vale un punto: difendere l'alfiere è inutile, il cambio ti costerebbe comunque due punti. Mettilo al sicuro.",
+          instruction: "Metti l'alfiere al sicuro",
+          hint: "Ritira l'alfiere, in h4 o f4 per esempio, oppure cambialo con il cavallo in f6. Ma non in h6: il pedone in g7 lo prenderebbe.",
+        },
+        e5: {
+          say: "Quarta risposta, la più bella: il contrattacco. La donna nera attacca la tua torre in a4. Potresti spostarla. Ma prima cerca una minaccia più grande della sua: uno scacco che attacchi anche qualcos'altro.",
+          instruction: 'Contrattacca con scacco',
+          hint: 'Il cavallo salta in f6: scacco al re, e colpisce la donna in d7.',
+        },
+        e6: {
+          say: 'Il re ha dovuto occuparsi dello scacco. La donna non ha avuto il tempo di prendere la tua torre. È tua.',
+          instruction: 'Prendi la donna in d7',
+          hint: 'Il cavallo in f6 salta in d7.',
+        },
+        e7: {
+          say: "Ricorda l'ordine: prendere, bloccare, scappare, contrattaccare. E soprattutto, vedere la minaccia prima che arrivi. È la routine della lezione precedente, rivolta all'altra parte: prima di ogni mossa, chiediti cosa vuole fare.",
+        },
+      },
+      sacrifice: {
+        title: 'Il sacrificio',
+        summary: 'Dare materiale per ottenere qualcosa di meglio: tempo, linee, un re scoperto.',
+        e1: {
+          say: 'Un sacrificio è dare materiale di proposito per ottenere altro: aprire una linea, esporre un re, guadagnare tre tempi di sviluppo.',
+        },
+        e2: {
+          say: "Il sacrificio classico in f7: l'alfiere si dà per trascinare il re nero fuori dal suo riparo. Tre punti contro un pedone, ma il re finirà in mezzo alla scacchiera.",
+        },
+        e3: {
+          say: 'Come sapere se un sacrificio è buono? Conta quello che ottieni **in mosse**, non in punti. Se servono tre mosse per riportare il re a casa, hai tre mosse di vantaggio per portare avanti i tuoi pezzi.',
+        },
+        e4: {
+          say: 'Una regola di prudenza per chi comincia: sacrifica solo se vedi il seguito fino in fondo. Un sacrificio che non sai giustificare non è un sacrificio, è un pezzo in meno.',
+        },
       },
     },
   },

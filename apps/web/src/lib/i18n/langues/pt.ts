@@ -4385,14 +4385,214 @@ export const pt: Traduction = {
       },
     },
     tactique: {
+      title: 'A tática',
+      description:
+        'Os motivos que ganham material. É o capítulo que mais faz progredir abaixo de 1500: a maioria das partidas se perde por uma destas coisas.',
+      'piece-en-prise': {
+        title: 'A peça pendurada',
+        summary: 'A causa número um de partidas perdidas. Basta um reflexo de dois segundos.',
+        e1: {
+          say: 'Uma peça pendurada é uma peça atacada que ninguém defende. Aqui, o peão preto em e5 é atacado pelo cavalo, e nenhuma peça preta o protege.',
+        },
+        e2: {
+          say: 'Tome. É de graça.',
+          instruction: 'Capture o peão em e5',
+          hint: 'O cavalo pula de f3 para e5.',
+        },
+        e3: {
+          say: 'É esse o reflexo a construir. Antes de **cada** lance, faça duas perguntas. Um: o que o outro lado está atacando? Dois: o que está deixando sem defesa?',
+        },
+        e4: {
+          say: 'Mas cuidado: aqui as pretas defenderam o peão com o cavalo em c6. Tomar agora seria uma simples troca, não um presente. Uma peça atacada **e defendida** não está pendurada.',
+        },
+      },
+      fourchette: {
+        title: 'O garfo',
+        summary: 'Uma peça, dois alvos. Não dá para salvar tudo.',
+        e1: {
+          say: 'Um garfo é uma peça atacando duas ao mesmo tempo. O cavalo é o campeão em todas as categorias, porque ele pula e é difícil vê-lo chegar.',
+        },
+        e2: {
+          say: 'Olhe: se o cavalo chega a c7, ataca ao mesmo tempo o rei em e8 e a torre em a8.',
+        },
+        e3: {
+          say: 'Sua vez. O cavalo agora está em b5, a um salto de c7. Coloque-o nessa casa e veja o que acontece com as pretas.',
+          instruction: 'Jogue o cavalo em c7',
+          hint: 'De b5 o cavalo pula para c7: xeque no rei, e a torre é atingida ao mesmo tempo.',
+        },
+        e4: {
+          say: 'O rei preto teve que responder ao xeque: não tinha escolha, e essa é toda a força do garfo real. Enquanto se salva, ele abandona a torre. Tome.',
+          instruction: 'Tome a torre em a8',
+          hint: 'O cavalo em c7 vai comer a torre em a8.',
+        },
+        e5: {
+          say: 'Esta é a outra situação: o garfo que você **sofre**. Aquele cavalo preto em c6 está a um salto de e5 e d4. Toda vez que um cavalo inimigo se aproximar das suas peças, procure as casas de onde ele poderia tocar duas delas.',
+        },
+        e6: {
+          say: 'O garfo mais lucrativo é o que atinge o rei: o outro lado é **obrigado** a responder ao xeque, e a outra peça cai. É o que se chama garfo real.',
+        },
+      },
       clouage: {
         title: 'A cravada',
+        summary: 'Uma peça presa na frente de outra mais valiosa não pode mais se mover.',
+        e1: {
+          say: 'A cravada. Uma peça está presa na frente de outra mais valiosa: se ela se move, a outra cai.',
+        },
+        e2: {
+          say: 'Jogue o bispo em g5. Ele mira o cavalo em f6, e logo atrás desse cavalo está a dama preta em d8.',
+          instruction: 'Jogue o bispo em g5',
+          hint: 'O bispo de c1 sobe pela diagonal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Aí está a cravada. O cavalo em f6 não pode mais se mover sem entregar a dama. Virou um alvo imóvel: você pode atacá-lo quantas vezes quiser, ele não vai escapar.',
+        },
+        e4: {
+          say: 'Existem dois tipos de cravada. A **relativa**, como o cavalo na frente da dama: a peça pode se mover pelas regras, mas custa caro.',
+        },
+        e5: {
+          say: 'E a cravada **absoluta**: quando atrás está o rei. Aí a peça não pode se mover de jeito nenhum, seria ilegal. Aqui o cavalo em c3 está cravado pela dama preta em b4.',
+        },
+        e6: {
+          say: 'Um reflexo a adquirir: quando uma peça inimiga está cravada, ataque-a mais uma vez. Ela não pode fugir, e vai acabar caindo.',
+        },
+      },
+      enfilade: {
+        title: 'O espeto',
+        summary: 'A cravada ao contrário: a peça valiosa está na frente, e precisa sair.',
+        e1: {
+          say: 'O espeto é a cravada invertida: a peça valiosa na frente, a menos valiosa atrás. Você ataca a primeira, ela tem que sair, e você toma a segunda.',
+        },
+        e2: {
+          say: 'Aqui, rei preto em e8 e torre preta em d8, os dois na mesma fileira. Uma torre branca que chega a essa fileira dá xeque no rei… e mira a torre atrás dele.',
+        },
+        e3: {
+          say: 'A mesma coisa numa linha. A torre branca em a1 mira a torre preta em d1, mas quem está atrás é o rei branco. É isso que você nunca deve deixar acontecer.',
+        },
+        e4: {
+          say: 'Na prática, procure um espeto sempre que duas peças inimigas estiverem alinhadas: mesma fileira, mesma coluna, mesma diagonal. Crie o hábito de verificar esses alinhamentos a cada lance.',
+        },
       },
       decouverte: {
         title: 'O ataque descoberto',
+        summary: 'Uma peça sai da frente e revela outra. Duas ameaças num lance.',
+        e1: {
+          say: 'Olhe este alinhamento: a torre branca em e1, o cavalo em e5 e o rei preto em e8. Os três na coluna e.',
+        },
+        e2: {
+          say: 'O cavalo bloqueia a linha da torre. Mas se ele sai, a torre dá xeque na hora. E o cavalo vai aonde quiser: pode ir capturar alguma coisa enquanto o outro lado cuida do xeque.',
+        },
+        e3: {
+          say: 'Mande o cavalo para c6: ele dá xeque descoberto e ainda ataca da nova casa.',
+          instruction: 'Jogue o cavalo em c6',
+          hint: 'Qualquer lance de cavalo libera a coluna. Escolha um.',
+        },
+        e4: {
+          say: 'É a tática mais lucrativa do jogo, porque só dá para responder a uma ameaça de cada vez, e um xeque sempre vem primeiro.',
+        },
+        e5: {
+          say: 'O auge do gênero é o xeque duplo: o cavalo dá xeque **e** descobre a torre. Aí nenhuma defesa funciona. Nem capturar, nem interpor: o rei tem que se mover, e pronto.',
+        },
       },
       'elimination-defenseur': {
         title: 'Eliminar o defensor',
+        summary: 'Uma peça bem defendida? Comece tirando o guarda dela.',
+        e1: {
+          say: 'O peão em e5 é defendido pelo cavalo em c6. Então você não pode simplesmente tomá-lo. Mas o que acontece se esse cavalo desaparece?',
+        },
+        e2: {
+          say: 'Essa é toda a ideia: em vez de atacar o alvo, você vai atrás do defensor. Sem o guarda, o alvo cai sozinho.',
+        },
+        e3: {
+          say: 'É por isso que a Ruy López começa com o bispo em b5: ele ataca o cavalo em c6, que defende o peão em e5. É uma ameaça indireta, e molda toda a abertura.',
+        },
+        e4: {
+          say: 'Quando uma peça inimiga bloquear você, não insista contra ela. Pergunte antes: quem a protege? E ataque esse.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Xeques, capturas, ameaças',
+        summary:
+          'A rotina de três perguntas que encontra os lances vencedores. Faça antes de cada lance.',
+        e1: {
+          say: 'Os motivos você já conhece. O difícil é enxergá-los numa partida, onde ninguém avisa que há um. Para isso existe uma rotina de três palavras: **xeques**, **capturas**, **ameaças**. Nessa ordem, do lance mais forçado ao menos forçado.',
+        },
+        e2: {
+          say: 'Primeira palavra: xeques. Liste todos, até os que parecem bobos. Sua dama tem três: em b3, em d5 e em d8. Em d8 ela é tomada. Em b3 não ganha nada. E em d5?',
+          instruction: 'Dê o xeque que ganha alguma coisa',
+          hint: 'Em d5, a dama atinge o rei em g8 e, na outra diagonal, a torre em a8.',
+        },
+        e3: {
+          say: 'O rei teve que sair. Segunda palavra: capturas. O que está atacado e sem defesa? A torre. É sua.',
+          instruction: 'Tome a torre em a8',
+          hint: 'A dama sobe pela diagonal, de d5 a a8.',
+        },
+        e4: {
+          say: 'Nova posição. Faça a rotina. Xeques? Nenhum. Capturas? Também não. Resta a terceira palavra: ameaças. Procure o lance que ataca duas coisas ao mesmo tempo. Olhe o bispo e o cavalo pretos, lado a lado na mesma fileira.',
+        },
+        e5: {
+          say: 'Um simples peão pode atacar os dois. Qual, e onde?',
+          instruction: 'Ataque o bispo e o cavalo com um peão',
+          hint: 'O peão de e4 vai para e5: ele atinge d6 e f6, e o peão em d4 o protege.',
+        },
+        e6: {
+          say: 'O cavalo escapou. O bispo não podia escapar ao mesmo tempo. É seu.',
+          instruction: 'Tome o bispo em d6',
+          hint: 'O peão em e5 captura na diagonal, em d6.',
+        },
+        e7: {
+          say: 'Essa é a rotina: xeques, capturas, ameaças. Primeiro as suas, depois as do outro lado. No começo é lenta. Depois de algumas semanas leva dois segundos, e você para de deixar passar garfos, a favor ou contra.',
+        },
+      },
+      defendre: {
+        title: 'Defender-se',
+        summary: 'Uma peça atacada? Quatro respostas, para tentar em ordem.',
+        e1: {
+          say: 'O outro lado ameaça alguma coisa. Você tem quatro maneiras de responder: tomar o atacante, bloquear a linha, fugir ou contra-atacar. Tente nessa ordem. Aqui, o cavalo preto em c2 dá xeque no seu rei e ataca sua torre em a1.',
+        },
+        e2: {
+          say: 'Primeira pergunta: dá para tomar o atacante? Se seu rei foge, a torre cai. Mas sua dama toca o cavalo.',
+          instruction: 'Tome o cavalo',
+          hint: 'A dama em d1 está bem ao lado do cavalo em c2.',
+        },
+        e3: {
+          say: 'Segunda resposta: bloquear. A torre preta dá xeque pela sua primeira fileira. Você não pode tomá-la, e seu rei não tem casa. É preciso colocar uma peça no meio.',
+          instruction: 'Interponha o bispo em f1',
+          hint: 'O bispo de d3 volta para f1. Se a torre o toma, seu rei toma a torre.',
+        },
+        e4: {
+          say: 'Terceira resposta: fugir. O peão em h6 ataca seu bispo em g5. Um peão vale um ponto: defender o bispo não adianta, a troca ainda custaria dois pontos. Coloque-o em segurança.',
+          instruction: 'Coloque o bispo em segurança',
+          hint: 'Recue o bispo, para h4 ou f4 por exemplo, ou troque-o pelo cavalo em f6. Mas não em h6: o peão de g7 o tomaria.',
+        },
+        e5: {
+          say: 'Quarta resposta, a mais bonita: o contra-ataque. A dama preta ataca sua torre em a4. Você poderia movê-la. Mas antes procure uma ameaça maior que a dela: um xeque que também ataque outra coisa.',
+          instruction: 'Contra-ataque com xeque',
+          hint: 'O cavalo pula para f6: xeque no rei, e atinge a dama em d7.',
+        },
+        e6: {
+          say: 'O rei teve que cuidar do xeque. A dama não teve tempo de tomar sua torre. É sua.',
+          instruction: 'Tome a dama em d7',
+          hint: 'O cavalo em f6 pula para d7.',
+        },
+        e7: {
+          say: 'Lembre-se da ordem: tomar, bloquear, fugir, contra-atacar. E, acima de tudo, ver a ameaça antes que ela caia. É a rotina da lição anterior, voltada para o outro lado: antes de cada lance, pergunte o que ele quer fazer.',
+        },
+      },
+      sacrifice: {
+        title: 'O sacrifício',
+        summary: 'Entregar material para conseguir algo melhor: tempo, linhas, um rei exposto.',
+        e1: {
+          say: 'Um sacrifício é entregar material de propósito para conseguir outra coisa: abrir uma linha, expor um rei, ganhar três tempos de desenvolvimento.',
+        },
+        e2: {
+          say: 'O sacrifício clássico em f7: o bispo se entrega para arrancar o rei preto do abrigo. Três pontos por um peão, mas o rei vai parar no meio do tabuleiro.',
+        },
+        e3: {
+          say: 'Como saber se um sacrifício é bom? Conte o que você ganha **em lances**, não em pontos. Se o outro lado precisa gastar três lances para trazer o rei de volta, você tem três lances de vantagem para trazer suas peças.',
+        },
+        e4: {
+          say: 'Uma regra de prudência para quem está começando: só sacrifique se você enxerga a sequência até o fim. Um sacrifício que você não sabe justificar não é um sacrifício, é uma peça a menos.',
+        },
       },
     },
   },

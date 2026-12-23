@@ -4354,14 +4354,213 @@ export const pl: Traduction = {
       },
     },
     tactique: {
+      title: 'Taktyka',
+      description:
+        'Motywy, które dają materiał. To rozdział, który poniżej 1500 daje najwięcej: większość partii przegrywa się przez jedną z tych rzeczy.',
+      'piece-en-prise': {
+        title: 'Wisząca figura',
+        summary: 'Najczęstsza przyczyna przegranych partii. Wystarczy odruch na dwie sekundy.',
+        e1: {
+          say: 'Wisząca figura to figura atakowana, której nikt nie broni. Tutaj czarny pion na e5 jest atakowany przez skoczka i nie broni go żadna czarna figura.',
+        },
+        e2: {
+          say: 'Zbij go. Jest za darmo.',
+          instruction: 'Zbij piona na e5',
+          hint: 'Skoczek skacze z f3 na e5.',
+        },
+        e3: {
+          say: 'Oto odruch, który trzeba w sobie wyrobić. Przed **każdym** ruchem zadaj sobie dwa pytania. Pierwsze: co atakuje przeciwnik? Drugie: co zostawia bez obrony?',
+        },
+        e4: {
+          say: 'Trzeba jednak uważać: tutaj czarne obroniły piona skoczkiem z c6. Bicie byłoby teraz zwykłą wymianą, a nie prezentem. Figura atakowana **i broniona** nie wisi.',
+        },
+      },
+      fourchette: {
+        title: 'Widełki',
+        summary: 'Jedna figura, dwa cele. Nie da się uratować wszystkiego.',
+        e1: {
+          say: 'Widełki to jedna figura atakująca dwie naraz. Skoczek jest w tym mistrzem nad mistrzami, bo skacze i trudno zauważyć, że nadchodzi.',
+        },
+        e2: {
+          say: 'Zobacz: jeśli skoczek dotrze na c7, zaatakuje jednocześnie króla na e8 i wieżę na a8.',
+        },
+        e3: {
+          say: 'Twoja kolej. Skoczek jest teraz na b5, o jeden skok od c7. Postaw go na tym polu i zobacz, co się stanie z czarnymi.',
+          instruction: 'Zagraj skoczkiem na c7',
+          hint: 'Z b5 skoczek skacze na c7: szach królowi, a wieża zostaje zaatakowana jednocześnie.',
+        },
+        e4: {
+          say: 'Czarny król musiał odpowiedzieć na szacha: nie miał wyboru i na tym polega cała siła widełek królewskich. Ratując siebie, porzuca wieżę. Zbij ją.',
+          instruction: 'Zbij wieżę na a8',
+          hint: 'Skoczek z c7 idzie zbić wieżę na a8.',
+        },
+        e5: {
+          say: 'Oto druga sytuacja: widełki, które **spadają na ciebie**. Ten czarny skoczek na c6 jest o jeden skok od e5 i d4. Za każdym razem, gdy skoczek przeciwnika zbliża się do twoich figur, szukaj pól, z których mógłby dosięgnąć dwóch z nich.',
+        },
+        e6: {
+          say: 'Najwięcej dają widełki, które trafiają króla: przeciwnik **musi** odpowiedzieć na szacha, a druga figura pada. To się nazywa widełki królewskie.',
+        },
+      },
       clouage: {
         title: 'Związanie',
+        summary: 'Figura, która utknęła przed cenniejszą, nie może się już ruszyć.',
+        e1: {
+          say: 'Związanie. Figura utknęła przed cenniejszą: jeśli się ruszy, padnie ta druga.',
+        },
+        e2: {
+          say: 'Zagraj gońcem na g5. Celuje w skoczka na f6, a tuż za tym skoczkiem stoi czarny hetman na d8.',
+          instruction: 'Zagraj gońcem na g5',
+          hint: 'Goniec z c1 idzie w górę po przekątnej: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Oto związanie. Skoczek na f6 nie może się już ruszyć, nie oddając hetmana. Stał się nieruchomym celem: możesz go atakować, ile razy chcesz, nie ucieknie.',
+        },
+        e4: {
+          say: 'Są dwa rodzaje związania. **Względne**, jak skoczek przed hetmanem: figurze wolno się ruszyć, ale to drogo kosztuje.',
+        },
+        e5: {
+          say: 'I związanie **bezwzględne**: gdy z tyłu stoi król. Wtedy figura w ogóle nie może się ruszyć, byłoby to niezgodne z zasadami. Tutaj skoczek na c3 jest związany przez czarnego hetmana na b4.',
+        },
+        e6: {
+          say: 'Odruch, który warto wyrobić: gdy figura przeciwnika jest związana, zaatakuj ją jeszcze raz. Nie może uciec i w końcu padnie.',
+        },
+      },
+      enfilade: {
+        title: 'Rożen',
+        summary: 'Odwrócone związanie: cenna figura stoi z przodu i musi się ruszyć.',
+        e1: {
+          say: 'Rożen to związanie na odwrót: cenna figura z przodu, mniej cenna za nią. Atakujesz pierwszą, musi odejść, a ty bijesz drugą.',
+        },
+        e2: {
+          say: 'Tutaj czarny król na e8 i czarna wieża na d8 stoją w tym samym rzędzie. Biała wieża, która wejdzie do tego rzędu, da szacha królowi… i będzie celować w wieżę za nim.',
+        },
+        e3: {
+          say: 'To samo na linii. Biała wieża na a1 celuje w czarną wieżę na d1, ale za nią stoi biały król. Do tego nigdy nie wolno dopuścić.',
+        },
+        e4: {
+          say: 'W praktyce szukasz rożna, gdy tylko dwie figury przeciwnika stoją w jednej linii: ten sam rząd, ta sama kolumna, ta sama przekątna. Wyrób sobie nawyk sprawdzania tego w każdym ruchu.',
+        },
       },
       decouverte: {
         title: 'Atak z odsłony',
+        summary: 'Jedna figura odchodzi i odsłania drugą. Dwie groźby w jednym ruchu.',
+        e1: {
+          say: 'Spójrz na to ustawienie: biała wieża na e1, skoczek na e5 i czarny król na e8. Wszystkie trzy w kolumnie e.',
+        },
+        e2: {
+          say: 'Skoczek zasłania linię wieży. Ale gdy odejdzie, wieża od razu daje szacha. A skoczek idzie, dokąd chce: może coś zbić, gdy przeciwnik zajmuje się szachem.',
+        },
+        e3: {
+          say: 'Wyślij skoczka na c6: daje szacha z odsłony i jednocześnie atakuje z nowego pola.',
+          instruction: 'Zagraj skoczkiem na c6',
+          hint: 'Każdy ruch skoczka otwiera kolumnę. Wybierz jeden.',
+        },
+        e4: {
+          say: 'To najbardziej opłacalna taktyka w tej grze, bo naraz da się odpowiedzieć tylko na jedną groźbę, a szach zawsze ma pierwszeństwo.',
+        },
+        e5: {
+          say: 'Szczyt gatunku to podwójny szach: skoczek daje szacha **i** odsłania wieżę. Wtedy nie działa żadna obrona. Ani bicie, ani zasłona: król musi się ruszyć i koniec.',
+        },
       },
       'elimination-defenseur': {
         title: 'Usunięcie obrońcy',
+        summary: 'Figura jest dobrze broniona? Zacznij od pozbycia się jej strażnika.',
+        e1: {
+          say: 'Piona na e5 broni skoczek na c6. Nie możesz więc go po prostu zbić. Ale co się stanie, gdy ten skoczek zniknie?',
+        },
+        e2: {
+          say: 'Na tym polega cały pomysł: zamiast atakować cel, bierzesz się za jego obrońcę. Gdy strażnika już nie ma, cel pada sam.',
+        },
+        e3: {
+          say: 'Dlatego partia hiszpańska zaczyna się od gońca na b5: atakuje skoczka na c6, który broni piona na e5. To pośrednia groźba i ona kształtuje całe otwarcie.',
+        },
+        e4: {
+          say: 'Gdy przeszkadza ci figura przeciwnika, nie wal w nią głową. Zapytaj raczej: kto jej broni? I zaatakuj właśnie jego.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Szachy, bicia, groźby',
+        summary: 'Trzy pytania, które znajdują wygrywające ruchy. Zadaj je przed każdym ruchem.',
+        e1: {
+          say: 'Motywy już znasz. Trudno je dostrzec w partii, gdzie nikt cię nie ostrzega, że jakiś jest. Służy do tego schemat z trzech słów: **szachy**, **bicia**, **groźby**. W tej kolejności, od ruchu najbardziej wymuszającego do najmniej.',
+        },
+        e2: {
+          say: 'Pierwsze słowo: szachy. Wymień wszystkie, nawet te, które wyglądają głupio. Twój hetman ma trzy: na b3, na d5 i na d8. Na d8 zostaje zbity. Na b3 nic nie zyskuje. A na d5?',
+          instruction: 'Daj szacha, który coś zdobywa',
+          hint: 'Na d5 hetman trafia króla na g8, a po drugiej przekątnej wieżę na a8.',
+        },
+        e3: {
+          say: 'Król musiał odejść. Drugie słowo: bicia. Co jest atakowane i niebronione? Wieża. Jest twoja.',
+          instruction: 'Zbij wieżę na a8',
+          hint: 'Hetman idzie w górę po przekątnej, z d5 na a8.',
+        },
+        e4: {
+          say: 'Nowa pozycja. Przejdź przez schemat. Szachy? Żadnych. Bicia? Też żadnych. Zostaje trzecie słowo: groźby. Szukaj ruchu, który atakuje dwie rzeczy naraz. Spójrz na czarnego gońca i skoczka, obok siebie w tym samym rzędzie.',
+        },
+        e5: {
+          say: 'Zwykły pion może zaatakować je oba. Który i gdzie?',
+          instruction: 'Zaatakuj gońca i skoczka pionem',
+          hint: 'Pion z e4 idzie na e5: trafia d6 i f6, a pion na d4 go broni.',
+        },
+        e6: {
+          say: 'Skoczek uciekł. Goniec nie mógł uciec jednocześnie. Jest twój.',
+          instruction: 'Zbij gońca na d6',
+          hint: 'Pion z e5 bije na ukos, na d6.',
+        },
+        e7: {
+          say: 'To jest ten schemat: szachy, bicia, groźby. Najpierw twoje, potem przeciwnika. Na początku idzie powoli. Po kilku tygodniach zajmuje dwie sekundy i przestają ci umykać widełki, twoje i cudze.',
+        },
+      },
+      defendre: {
+        title: 'Obrona',
+        summary: 'Figura zaatakowana? Cztery odpowiedzi, sprawdzane po kolei.',
+        e1: {
+          say: 'Przeciwnik czymś grozi. Masz cztery odpowiedzi: zbić atakującego, zasłonić linię, uciec albo kontratakować. Sprawdzaj je w tej kolejności. Tutaj czarny skoczek na c2 szachuje twojego króla i atakuje twoją wieżę na a1.',
+        },
+        e2: {
+          say: 'Pierwsze pytanie: czy możesz zbić atakującego? Jeśli król ucieknie, wieża padnie. Ale twój hetman dosięga skoczka.',
+          instruction: 'Zbij skoczka',
+          hint: 'Hetman na d1 stoi tuż obok skoczka na c2.',
+        },
+        e3: {
+          say: 'Druga odpowiedź: zasłonić. Czarna wieża szachuje cię w twoim pierwszym rzędzie. Nie możesz jej zbić, a król nie ma pola. Trzeba postawić figurę pomiędzy.',
+          instruction: 'Zasłoń się gońcem na f1',
+          hint: 'Goniec z d3 cofa się na f1. Jeśli wieża go zbije, twój król zbije wieżę.',
+        },
+        e4: {
+          say: 'Trzecia odpowiedź: uciec. Pion na h6 atakuje twojego gońca na g5. Pion jest wart jeden punkt: bronienie gońca nic nie da, wymiana i tak kosztowałaby cię dwa punkty. Przenieś go w bezpieczne miejsce.',
+          instruction: 'Przenieś gońca w bezpieczne miejsce',
+          hint: 'Cofnij gońca, na przykład na h4 albo f4, lub wymień go na skoczka na f6. Tylko nie na h6: zbiłby go pion z g7.',
+        },
+        e5: {
+          say: 'Czwarta odpowiedź, najpiękniejsza: kontratak. Czarny hetman atakuje twoją wieżę na a4. Można nią odejść. Ale najpierw poszukaj większej groźby niż jego: szacha, który atakuje jeszcze coś.',
+          instruction: 'Kontratakuj z szachem',
+          hint: 'Skoczek skacze na f6: szach królowi, a przy tym trafia hetmana na d7.',
+        },
+        e6: {
+          say: 'Król musiał zająć się szachem. Hetman nie zdążył zbić twojej wieży. Jest twój.',
+          instruction: 'Zbij hetmana na d7',
+          hint: 'Skoczek z f6 skacze na d7.',
+        },
+        e7: {
+          say: 'Zapamiętaj kolejność: zbić, zasłonić, uciec, kontratakować. A przede wszystkim zobaczyć groźbę, zanim spadnie. To schemat z poprzedniej lekcji, zwrócony ku przeciwnikowi: przed każdym ruchem zapytaj, co on chce zrobić.',
+        },
+      },
+      sacrifice: {
+        title: 'Poświęcenie',
+        summary: 'Oddać materiał, by dostać coś lepszego: czas, linie, odsłoniętego króla.',
+        e1: {
+          say: 'Poświęcenie to celowe oddanie materiału, by dostać coś innego: otworzyć linię, odsłonić króla, zyskać trzy tempa rozwoju.',
+        },
+        e2: {
+          say: 'Klasyczne poświęcenie na f7: goniec oddaje się, by wyciągnąć czarnego króla z kryjówki. Trzy punkty za piona, ale król skończy na środku szachownicy.',
+        },
+        e3: {
+          say: 'Skąd wiadomo, czy poświęcenie jest dobre? Policz, co dostajesz **w ruchach**, a nie w punktach. Jeśli przeciwnik musi stracić trzy ruchy na powrót króla, masz trzy ruchy zapasu, by podciągnąć figury.',
+        },
+        e4: {
+          say: 'Zasada ostrożności na początek: poświęcaj tylko wtedy, gdy widzisz ciąg dalszy do końca. Poświęcenie, którego nie umiesz uzasadnić, to nie poświęcenie, tylko figura mniej.',
+        },
       },
     },
   },

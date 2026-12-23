@@ -4329,14 +4329,213 @@ export const tr: Traduction = {
       },
     },
     tactique: {
+      title: 'Taktik',
+      description:
+        'Malzeme kazandıran motifler. 1500’ün altında en çok ilerleten bölüm budur: oyunların çoğu bunlardan biri yüzünden kaybedilir.',
+      'piece-en-prise': {
+        title: 'Asılı taş',
+        summary: 'Kaybedilen oyunların bir numaralı nedeni. İki saniyelik bir refleks yeter.',
+        e1: {
+          say: 'Asılı taş, saldırı altında olup kimsenin korumadığı taştır. Burada e5’teki siyah piyona at saldırıyor ve onu hiçbir siyah taş korumuyor.',
+        },
+        e2: {
+          say: 'Al onu. Bedava.',
+          instruction: 'e5’teki piyonu al',
+          hint: 'At f3’ten e5’e atlar.',
+        },
+        e3: {
+          say: 'Kazanman gereken refleks bu. **Her** hamleden önce kendine iki soru sor. Bir: rakibim neye saldırıyor? İki: neyi korumasız bırakıyor?',
+        },
+        e4: {
+          say: 'Yine de dikkat: burada siyah, piyonu c6’daki atla korumuş. Şimdi almak hediye değil, düz bir değişim olur. Saldırı altında **ve korunan** bir taş asılı değildir.',
+        },
+      },
+      fourchette: {
+        title: 'Çatal',
+        summary: 'Bir taş, iki hedef. Her şeyi kurtaramazsın.',
+        e1: {
+          say: 'Çatal, bir taşın aynı anda iki taşa saldırmasıdır. Bunun tartışmasız şampiyonu attır, çünkü atlar ve gelişi zor görülür.',
+        },
+        e2: {
+          say: 'Bak: at c7’ye ulaşırsa e8’deki şaha ve a8’deki kaleye aynı anda saldırır.',
+        },
+        e3: {
+          say: 'Sıra sende. At şimdi b5’te, c7’ye bir sıçrayış uzakta. Onu o kareye koy ve siyahın başına ne geldiğini gör.',
+          instruction: 'Atı c7’ye oyna',
+          hint: 'At b5’ten c7’ye atlar: şaha şah çeker, kale de aynı anda vurulur.',
+        },
+        e4: {
+          say: 'Siyah şah, şah çekişe cevap vermek zorundaydı: seçeneği yoktu ve şah çatalının bütün gücü burada. Kendini kurtarırken kaleyi terk ediyor. Al onu.',
+          instruction: 'a8’deki kaleyi al',
+          hint: 'c7’deki at a8’deki kaleyi almaya gider.',
+        },
+        e5: {
+          say: 'Bir de öbür durum var: **sana atılan** çatal. c6’daki o siyah at e5 ve d4’e bir sıçrayış uzakta. Bir rakip at taşlarına yaklaştığında, ikisine birden dokunabileceği kareleri ara.',
+        },
+        e6: {
+          say: 'En kazançlı çatal şahı vurandır: rakibin şah çekişe cevap vermek **zorundadır** ve öbür taş düşer. Buna şah çatalı denir.',
+        },
+      },
       clouage: {
         title: 'Açmaz',
+        summary: 'Daha değerli bir taşın önünde sıkışmış taş artık oynayamaz.',
+        e1: {
+          say: 'Açmaz. Bir taş daha değerli bir taşın önünde sıkışmıştır: oynarsa öbürü düşer.',
+        },
+        e2: {
+          say: 'Fili g5’e oyna. f6’daki atı hedef alır ve o atın hemen arkasında d8’deki siyah vezir durur.',
+          instruction: 'Fili g5’e oyna',
+          hint: 'c1’deki fil çapraz boyunca yukarı çıkar: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'İşte açmaz. f6’daki at artık veziri vermeden oynayamaz. Hareketsiz bir hedef oldu: istediğin kadar saldırabilirsin, kaçamaz.',
+        },
+        e4: {
+          say: 'İki tür açmaz vardır. **Göreli** açmaz, vezirin önündeki at gibi: taş kurala göre oynayabilir ama pahalıya patlar.',
+        },
+        e5: {
+          say: 'Ve **mutlak** açmaz: arkada şah olduğunda. O zaman taş hiç oynayamaz, bu kurallara aykırı olur. Burada c3’teki at, b4’teki siyah vezir yüzünden açmazda.',
+        },
+        e6: {
+          say: 'Edinmen gereken bir refleks: bir rakip taş açmazdaysa ona bir kez daha saldır. Kaçamaz ve sonunda düşer.',
+        },
+      },
+      enfilade: {
+        title: 'Şiş',
+        summary: 'Açmazın tersi: değerli taş öndedir ve oynamak zorundadır.',
+        e1: {
+          say: 'Şiş, ters çevrilmiş açmazdır: değerli taş önde, daha az değerlisi arkada. Birincisine saldırırsın, kenara çekilmek zorunda kalır ve ikincisini alırsın.',
+        },
+        e2: {
+          say: 'Burada e8’deki siyah şah ve d8’deki siyah kale aynı yatayda. O yataya gelen bir beyaz kale şaha şah çeker… ve arkasındaki kaleye göz diker.',
+        },
+        e3: {
+          say: 'Aynı şey bir hat üzerinde. a1’deki beyaz kale d1’deki siyah kaleyi hedef alıyor ama arkada duran beyaz şah. Buna asla izin vermemelisin.',
+        },
+        e4: {
+          say: 'Pratikte iki rakip taş aynı hizadaysa şiş ararsın: aynı yatay, aynı dikey, aynı çapraz. Bu hizaları her hamlede yoklama refleksini kazan.',
+        },
       },
       decouverte: {
         title: 'Açarak saldırı',
+        summary: 'Bir taş kenara çekilir ve öbürünün önünü açar. Bir hamlede iki tehdit.',
+        e1: {
+          say: 'Şu hizaya bak: e1’deki beyaz kale, e5’teki at ve e8’deki siyah şah. Üçü de e dikeyinde.',
+        },
+        e2: {
+          say: 'At kalenin hattını kapatıyor. Ama kenara çekilirse kale hemen şah çeker. At da istediği yere gider: rakibin şahla uğraşırken bir şey almaya bile gidebilir.',
+        },
+        e3: {
+          say: 'Atı c6’ya gönder: hem açarak şah çeker hem de yeni karesinden saldırır.',
+          instruction: 'Atı c6’ya oyna',
+          hint: 'Atın her hamlesi dikeyi açar. Birini seç.',
+        },
+        e4: {
+          say: 'Oyunun en kazançlı taktiği budur, çünkü rakibin aynı anda yalnızca bir tehdide cevap verebilir ve şah her zaman önce gelir.',
+        },
+        e5: {
+          say: 'Türün doruğu çifte şahtır: at şah çeker **ve** kalenin önünü açar. Orada hiçbir savunma işe yaramaz. Ne almak ne araya girmek: şah oynamak zorundadır, o kadar.',
+        },
       },
       'elimination-defenseur': {
         title: 'Savunanı ortadan kaldırmak',
+        summary: 'İyi korunan bir taş mı var? Önce bekçisinden kurtul.',
+        e1: {
+          say: 'e5’teki piyonu c6’daki at koruyor. Yani onu öylece alamazsın. Peki o at ortadan kalkarsa ne olur?',
+        },
+        e2: {
+          say: 'Bütün fikir bu: hedefe saldırmak yerine onu savunana yönelirsin. Bekçi gidince hedef kendiliğinden düşer.',
+        },
+        e3: {
+          say: 'İspanyol Açılışı bu yüzden filin b5’e çıkmasıyla başlar: e5’teki piyonu koruyan c6’daki ata saldırır. Bu dolaylı bir tehdittir ve bütün açılışa biçim verir.',
+        },
+        e4: {
+          say: 'Bir rakip taş yolunu kesiyorsa ona yüklenip durma. Onun yerine kendine sor: onu kim koruyor? Ve ona saldır.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Şahlar, alışlar, tehditler',
+        summary: 'Kazandıran hamleleri bulan üç soruluk düzen. Her hamleden önce uygula.',
+        e1: {
+          say: 'Motifleri artık biliyorsun. Zor olan, onları kimsenin seni uyarmadığı bir oyunda görmek. Bunun için üç sözcüklük bir düzen var: **şahlar**, **alışlar**, **tehditler**. Bu sırayla, en zorlayıcı hamleden en azına.',
+        },
+        e2: {
+          say: 'Birinci sözcük: şahlar. Hepsini say, saçma görünenleri bile. Vezirinin üç şahı var: b3’te, d5’te ve d8’de. d8’de alınır. b3’te hiçbir şey kazanmaz. Peki ya d5’te?',
+          instruction: 'Bir şey kazandıran şahı çek',
+          hint: 'Vezir d5’te g8’deki şahı ve öbür çaprazda a8’deki kaleyi vurur.',
+        },
+        e3: {
+          say: 'Şah kenara çekilmek zorunda kaldı. İkinci sözcük: alışlar. Ne saldırı altında ve korumasız? Kale. O senin.',
+          instruction: 'a8’deki kaleyi al',
+          hint: 'Vezir çapraz boyunca d5’ten a8’e çıkar.',
+        },
+        e4: {
+          say: 'Yeni konum. Düzeni uygula. Şah var mı? Yok. Alış var mı? O da yok. Geriye üçüncü sözcük kalıyor: tehditler. Aynı anda iki şeye saldıran hamleyi ara. Aynı yatayda yan yana duran siyah fil ile ata bak.',
+        },
+        e5: {
+          say: 'Sıradan bir piyon ikisine de saldırabilir. Hangisi ve nerede?',
+          instruction: 'File ve ata bir piyonla saldır',
+          hint: 'e4’teki piyon e5’e gider: d6 ve f6’yı vurur, d4’teki piyon da onu korur.',
+        },
+        e6: {
+          say: 'At kaçtı. Fil aynı anda kaçamadı. O senin.',
+          instruction: 'd6’daki fili al',
+          hint: 'e5’teki piyon çapraz alır, d6’da.',
+        },
+        e7: {
+          say: 'Düzen bu: şahlar, alışlar, tehditler. Önce seninkiler, sonra rakibininkiler. Başta yavaştır. Birkaç hafta sonra iki saniye sürer ve ne kendi çatallarını ne de sana atılanları kaçırırsın.',
+        },
+      },
+      defendre: {
+        title: 'Savunma',
+        summary: 'Bir taşın mı saldırı altında? Sırayla denenecek dört cevap.',
+        e1: {
+          say: 'Rakibin bir şey tehdit ediyor. Dört cevabın var: saldıranı almak, hattı kapatmak, kaçmak ya da karşı saldırı. Bu sırayla dene. Burada c2’deki siyah at şahına şah çekiyor ve a1’deki kalene saldırıyor.',
+        },
+        e2: {
+          say: 'İlk soru: saldıranı alabilir misin? Şahın kaçarsa kale düşer. Ama vezirin ata değiyor.',
+          instruction: 'Atı al',
+          hint: 'd1’deki vezir, c2’deki atın hemen yanında.',
+        },
+        e3: {
+          say: 'İkinci cevap: kapatmak. Siyah kale birinci yatayında sana şah çekiyor. Onu alamazsın ve şahının karesi yok. Araya bir taş koyman gerek.',
+          instruction: 'Fili araya, f1’e koy',
+          hint: 'd3’teki fil f1’e geri çekilir. Kale onu alırsa şahın kaleyi alır.',
+        },
+        e4: {
+          say: 'Üçüncü cevap: kaçmak. h6’daki piyon g5’teki filine saldırıyor. Piyon bir puan eder: fili korumak anlamsız, değişim sana yine iki puana mal olur. Onu güvene al.',
+          instruction: 'Fili güvene al',
+          hint: 'Fili geri çek, örneğin h4’e ya da f4’e, ya da f6’daki atla değiş. Ama h6’da değil: g7’deki piyon onu alır.',
+        },
+        e5: {
+          say: 'Dördüncü cevap, en güzeli: karşı saldırı. Siyah vezir a4’teki kalene saldırıyor. Kaleyi oynayabilirsin. Ama önce onunkinden büyük bir tehdit ara: başka bir şeye de saldıran bir şah.',
+          instruction: 'Şah çekerek karşı saldır',
+          hint: 'At f6’ya atlar: şaha şah çeker ve d7’deki veziri vurur.',
+        },
+        e6: {
+          say: 'Şah, şah çekişle ilgilenmek zorunda kaldı. Vezirin kaleni almaya hiç vakti olmadı. O senin.',
+          instruction: 'd7’deki veziri al',
+          hint: 'f6’daki at d7’ye atlar.',
+        },
+        e7: {
+          say: 'Sırayı aklında tut: al, kapat, kaç, karşı saldır. En önemlisi de tehdidi inmeden görmek. Bu, önceki dersteki düzenin rakibine çevrilmiş hali: her hamleden önce onun ne yapmak istediğini sor.',
+        },
+      },
+      sacrifice: {
+        title: 'Feda',
+        summary: 'Daha iyi bir şey için malzeme vermek: zaman, hatlar, çıplak bir şah.',
+        e1: {
+          say: 'Feda, başka bir şey elde etmek için bilerek malzeme vermektir: bir hat açmak, bir şahı açığa çıkarmak, gelişimde üç tempo kazanmak.',
+        },
+        e2: {
+          say: 'f7’deki klasik feda: fil, siyah şahı sığınağından çıkarmak için kendini verir. Bir piyona karşı üç puan; ama şah tahtanın ortasında kalacak.',
+        },
+        e3: {
+          say: 'Bir fedanın sağlam olup olmadığı nasıl anlaşılır? Kazandığını puanla değil, **hamleyle** say. Rakibin şahını geri getirmek için üç hamle harcamak zorundaysa, taşlarını yaklaştırmak için üç hamlen var demektir.',
+        },
+        e4: {
+          say: 'Yeni başlayanlar için bir ihtiyat kuralı: yalnızca devamını sonuna kadar görüyorsan feda et. Haklı çıkaramadığın bir feda, feda değildir; eksik bir taştır.',
+        },
       },
     },
   },
