@@ -98,7 +98,9 @@ export function CarteEnjeux({
         <div className="flex flex-wrap items-center gap-1.5">
           <Chip tone="accent">{fiche.eco}</Chip>
           <Chip>{t(fiche.pour === 'Blancs' ? 'stakes.forWhite' : 'stakes.forBlack')}</Chip>
-          <span className="font-mono text-[12px] text-muted">{suite}</span>
+          <bdi dir="ltr" className="font-mono text-[12px] text-muted">
+            {suite}
+          </bdi>
         </div>
 
         <p className="mt-3 text-[15px] leading-relaxed">{t(fiche.idee)}</p>

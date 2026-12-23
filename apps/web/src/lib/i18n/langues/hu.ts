@@ -182,6 +182,25 @@ export const hu: Traduction = {
 
   credits: {
     title: 'Köszönetnyilvánítás és licencek',
+    engines: 'Motorok és szabályok',
+    datasets: 'Adatok',
+    assets: 'Grafika és hangok',
+    libraries: 'Könyvtárak',
+    intro:
+      'A Le Coup Parfait nem létezne mások szabad munkája nélkül. Minden alábbit a licence szerint használunk, és ez az oldal is ennek része: több licenc kifejezetten kéri a szerzők megnevezését.',
+    licenceTitle: 'A Le Coup Parfait licence',
+    licenceBefore: 'A Le Coup Parfait licence:',
+    licenceStrong: 'GNU Affero General Public License v3 vagy újabb',
+    licenceAfter:
+      '. Ez nem véletlen: a Stockfish GPL alatt áll, és minden mű, amely tartalmazza, összeférő licencet kell válasszon. Az AGPL egy online szolgáltatásnál döntő feltételt ad hozzá: aki módosított változatot futtat, közzé kell tennie a forráskódját.',
+    licenceConcretely:
+      'A gyakorlatban: használhatod, módosíthatod, futtathatod a barátaidnak, továbbadhatod. Az egyetlen kötelesség, hogy a következők is ezt tehessék.',
+    nonCommercialBefore: 'A következő licencű bábukészleteket:',
+    nonCommercialAfter:
+      '(nem kereskedelmi használat) szándékosan kihagytuk, bármilyen szépek: a feltételük lehetetlenné tenné a szabad terjesztést.',
+    moreAboutProject: 'Még a projektről',
+    by: 'szerző: {auteur}',
+    librariesCount: 'Az alkalmazásba épített {n} könyvtár.',
   },
 
   play: {
@@ -607,15 +626,19 @@ export const hu: Traduction = {
 
   myGames: {
     yourUsernameOn: 'a neved itt: {service}',
+    usernameOn: '{service} felhasználónév',
     vsComputer: 'A gép ellen',
+    local: 'Ketten egy képernyőn',
     vsSomeone: 'Valaki ellen',
     won: 'Győzelem',
     lost: 'Vereség',
     title: 'Játszmáid',
+    hint: 'Az itt játszott partijaid. Egy kattintás betölti, már csak az elemzést kell elindítani.',
     collapse: 'Lista összecsukása',
     versus: 'ellenfél: {nom}',
     someOpponent: 'ismeretlen',
     level: '· {n}. szint',
+    showOthers: 'A többi {n} parti mutatása',
   },
 
   moveReport: {
@@ -718,6 +741,7 @@ export const hu: Traduction = {
     firstMove: 'Első lépés (Home)',
     previousArrow: 'Előző lépés (bal nyíl)',
     nextArrow: 'Következő lépés (jobb nyíl)',
+    lastMove: 'Utolsó lépés (End)',
   },
 
   gate: {
@@ -791,8 +815,59 @@ export const hu: Traduction = {
   },
 
   confidentialite: {
+    title: 'Adatvédelmi szabályzat',
+    intro:
+      'Mit tud rólad a Le Coup Parfait, miért, meddig, és hogyan törölhető minden. Nincs hirdetés, nincs látogatottságmérés, nincs továbbadás: ilyesmi itt nem létezik.',
+    updated: 'Frissítve: {date}',
+    whoTitle: 'Ki a felelős',
+    who: 'Ez az oldal a Le Coup Parfait nevű szabad szoftver egy példánya. Az üzemeltetője működteti, és csak ő fér hozzá a szerverhez és az adatbázishoz.',
+    contact: 'Az adataiddal kapcsolatos bármely kérdésben: {contact}.',
+    contactUnknown:
+      'Az adataiddal kapcsolatos bármely kérdésben írj ennek a példánynak az üzemeltetőjének.',
+    withoutAccountTitle: 'Fiók nélkül',
+    withoutAccount:
+      'Fiók nélkül is játszhatsz, tanulhatsz és elemezhetsz. A beállításaid és a haladásod ilyenkor a böngésződben maradnak: a szerver nem látja őket. Egyetlen süti kerül mentésre, a nyelvhez, hogy a szerver üzenetei a megfelelőn szóljanak (egy év).',
+    accountTitle: 'Fiókkal',
+    accountPublic:
+      'A felhasználóneved, az avatárod, a pontszámaid, a statisztikáid és a legutóbbi játszmáid. Nyilvánosak: így működik egy ranglista.',
+    accountPassword: 'A jelszavad lenyomata (hash), soha nem maga a jelszó.',
+    accountGoogle:
+      'Ha Google-lel lépsz be: a Google-fiókod azonosítója és, ha igazolt, az e-mail-címed. A Google pedig megtudja, hogy belépsz a Le Coup Parfait-ra.',
+    accountEmail: 'Az e-mail-címed, ha megadod: csak a jelszó visszaállítására szolgál.',
+    accountProgress:
+      'A játszmáid, a haladásod (leckék, feladványok, karrier, napi kihívás), a mentett elemzéseid és tanulmányaid, az edződ által követett fiókok, a barátaid és a kihívásaid.',
+    accountSessions:
+      'A munkameneteid a böngésző nevével, hogy felismerd az eszközeidet, és a süti, amely bejelentkezve tart (30 nap).',
     notificationsTitle: 'Értesítések',
+    notifications:
+      'Ha bekapcsolod őket, az eszköz az időzónáddal együtt kerül regisztrálásra, hogy a napi emlékeztető jókor érkezzen. Böngészőben a tartalom csak annak a böngészőnek van titkosítva: a Google, a Mozilla vagy az Apple úgy továbbítja, hogy nem tudja elolvasni. Az Android-alkalmazásban a Google Firebase Cloud Messaging szolgáltatásán megy át, amely olvashatja a címet és a szöveget, például: „Valaki játszani hív”. A(z) „Ne kapjak többet” törli a regisztrációt.',
+    outsideTitle: 'Mi hagyja el a szervert',
+    outsideTablebase:
+      'Legfeljebb hét bábos végjátékok: csak az állás megy a Lichess végjáték-adatbázisaihoz.',
+    outsideImport:
+      'Játszmáid importálása: a beírt felhasználónév a chess.com-hoz vagy a Lichesshez kerül.',
+    outsideLichess:
+      'Játék a Lichessen, ha összekapcsolod a fiókod: a böngésződ közvetlenül a Lichess-szel beszél, amely látja a játszmáidat és az IP-címedet. Az engedély az eszközödön marad, és soha nem jut el erre a szerverre. A(z) „Leválasztás” visszavonja.',
+    outsideCoach:
+      'Az edződ, ha engeded, hogy kövessen egy fiókot: a Chess.com- vagy Lichess-felhasználóneved itt tárolódik, és a szerverünk rendszeresen olvassa ott a játszmáidat, amíg le nem állítod.',
+    outsideAi:
+      'Az MI-asszisztens, ha beállítod: az állás vagy a lépések, az elemzés és a kérdésed a választott szolgáltatóhoz megy (OpenAI, Anthropic, Google, Mistral, OVHcloud…), a játékosok neve nélkül. A kulcsod, ha kell, ezen a szerveren halad át, amely nem tárolja, és semmilyen naplóba nem írja be. Helyi modellt, például az Ollamát, közvetlenül a böngésződ hívja.',
+    outsideEmail: 'A jelszó-visszaállító e-mailek, a címedre.',
+    outsideVoice:
+      'A böngésződ beszédszintézise a rendszertől függően online szolgáltatást használhat. A szerver saját hangja a szerveren marad.',
+    outsideNothingElse:
+      'Semmi más: sem betűtípus, sem szkript, sem kép nem töltődik be más oldalról.',
+    chatTitle: 'Csevegés a játszmákban',
+    chat: 'Az élő játszma üzenetei csak a játszma idejére maradnak meg. Ha jelentesz egyet, a szerzője felhasználónevével együtt mentésre kerül, hogy az üzemeltető elolvashassa, majd legkésőbb 90 nap múlva törlődik. A letiltott játékosok listája a böngésződben marad.',
+    retentionTitle: 'Meddig',
+    retention:
+      'Az adataid addig maradnak, amíg a fiókod létezik. A munkamenetek 30 nap után lejárnak. Az adatbázisról naponta készül mentés, amely 14 napig marad meg: a törölt adatok tehát két hét után teljesen eltűnnek.',
     deleteTitle: 'Fiók törlése',
+    delete:
+      'A fiókodat bármikor törölheted, a profilodból vagy a külön oldalról, az alkalmazásban és a böngészőben is. Minden törlődik, ami csak a tiéd. A játszmáid, amelyek az ellenfeleidé is, névtelenül maradnak meg, semmi nem utal rád.',
+    rightsTitle: 'A jogaid',
+    rights:
+      'A fenti elérhetőségen kérheted az adataid másolatát, javítását vagy törlését. Ha nem értesz egyet, az adatvédelmi hatósághoz is fordulhatsz.',
   },
 
   horsLigne: {
@@ -857,6 +932,25 @@ export const hu: Traduction = {
     alreadyDone: 'Ez már megtörtént',
     confirmed: 'Cím megerősítve',
     accountWorks: 'A fiókod működik: már csak a címet kell megerősíteni.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} megnyitás a céljukkal magyarázva, nem változatokkal: az ötlet, a gyalogszerkezet, mindkét fél terve és az első tíz lépés csapdája.',
+    afterE4: '1.e4 után',
+    afterE4Sub: 'A centrum rögtön elfoglalva, és hat válasz rá.',
+    afterD4: '1.d4 után',
+    afterD4Sub: 'Lassabb, zártabb, harminc lépésre szóló tervekkel.',
+    noCentrePawn: 'Gyalog nélkül a centrumban',
+    noCentrePawnSub: 'Az angol és a Réti: a centrumot távolról, tisztekkel ellenőrzöd.',
+    title: 'Miről szólnak a megnyitások',
+    intro:
+      'Nincs bemagolandó változat. Tíz lépés elmélet mit sem ér, ha a tizenegyediknél nem tudod, mit akarsz, az ellenfél pedig szinte mindig a negyediknél tér el a könyvtől. Marad a terv: megnyitásonként három mondat, és az egész játszmára érvényes.',
+    searchPlaceholder: 'Megnyitás, ECO-kód vagy csapda keresése…',
+    searchAria: 'Keresés a megnyitáslapok között',
+    noMatch: 'Nincs lap erre: „{recherche}”. A böngésző mind a 3810 elnevezett megnyitást ismeri.',
+    explorerNote:
+      'Nincs itt a megnyitásod? A böngésző 3810-et ismer, átmenettel is felismeri őket, és szintenként ad statisztikát.',
   },
 
   game: {
@@ -924,6 +1018,7 @@ export const hu: Traduction = {
       rewindMate: 'Vissza a matt elé',
       rewindMateHint:
         'A vereség továbbra is számít. Játszd újra a végét, és nézd meg, mit lehetett tenni. A „Visszavonás” még hátrébb megy.',
+      pgnEvent: 'Le Coup Parfait parti',
       seanceTheme: 'A foglalkozás témája',
       seanceNever:
         'A téma nem fordult elő ebben a játszmában. Van ilyen: próbáld ugyanezt egy másikban.',
@@ -1310,6 +1405,12 @@ export const hu: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'a játszmapontszámod alapján',
+      puzzle: 'a feladványpontszámod alapján becsülve',
+      test: 'a szintfelmérőd alapján',
+      declare: 'a regisztrációkor megadottak alapján',
+    },
     title: 'A szinted',
     intro:
       'A tananyag nem fejezetek szerint, hanem aszerint, mi kerül a te szinteden a legtöbb pontba. Itt nincs új tudnivaló, csak a sorrend.',
@@ -1333,6 +1434,7 @@ export const hu: Traduction = {
     bestReturn: 'Ami most a legtöbbet hozza',
     tierNamed: 'Fokozat',
     eloAndAbove: '{min} Élő vagy több',
+    eloRange: '{min} – {max} Élő',
     leversCount: '{n} fogás, haszon szerint',
     practise: 'A gyakorlatban',
     practiseHint:
@@ -1347,6 +1449,7 @@ export const hu: Traduction = {
     inGameSpeed: '({cadence}, játszma: {parties})',
     inGameSpeedOne: '({cadence}, játszma: {parties})',
     provisionalLeft: '— még ideiglenes: legalább {n} játszma kell a véglegeshez',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1850,6 +1953,18 @@ export const hu: Traduction = {
     otherQuests: 'A többi {n} küldetés',
   },
 
+  stakes: {
+    listenStakes: 'Hallgasd meg, miről szól: {nom}',
+    forWhite: 'világosnak',
+    forBlack: 'sötétnek',
+    whitePlan: 'Világos terve',
+    blackPlan: 'Sötét terve',
+    structure: 'A szerkezet',
+    trap: 'A csapda',
+    guidedLesson: 'A vezetett lecke',
+    seeOnBoard: 'Megnézem a táblán',
+  },
+
   errors: {
     somethingWrong: 'Valami elromlott',
     somethingWrongHint:
@@ -1880,12 +1995,16 @@ export const hu: Traduction = {
     none: 'Nincs aréna',
     noneSignedIn: 'Hozz létre egyet: öt perc múlva indul, a többiek is odaérnek.',
     noneSignedOut: 'Jelentkezz be, hogy létrehozz egyet.',
+    footer:
+      'Az aréna tömeggel jó: hárman csak álcázott váróterem. Szólj a barátaidnak, mielőtt nyitsz egyet.',
   },
 
   openings: {
+    englishName: 'Angol név: {nom}',
     movesCount: '{n} lépés',
     movesCountOne: '{n} lépés',
     gamesCount: '{n} játszma',
+    moveGames: '{coup}: {n} parti',
     title: 'Megnyitások',
     subtitle: '3810 nyilvántartott megnyitás, elmagyarázva és lejátszhatóan.',
     explorer: 'Böngésző',
@@ -1902,14 +2021,29 @@ export const hu: Traduction = {
     bothColoursAfter:
       '— ez tanulótábla, senki nem válaszol. Haladj lépésenként, és nézd, hová vezetnek az ágak.',
     stakesLink: 'Miről szól a {n} klubszintű megnyitás',
+    exactlyListed: 'Az állás pontosan szerepel.',
+    lastKnown: 'Utolsó ismert állás: {n}. lépés. Kiléptél az elméletből.',
+    startHint:
+      'Lépj egyet a táblán, vagy válassz megnyitást a listából. Minden ágnak neve és kódja van: látni fogod, ahogy a megnyitás kirajzolódik.',
     unlisted: 'Ez az állás nincs a katalógusban. Lépj ismertet, vagy válassz megnyitást.',
     continuations: 'Elméleti folytatások',
     searchOpening: 'Megnyitás vagy ECO-kód keresése…',
+    searchAria: 'Megnyitás keresése',
     searchTitle: 'Megnyitás keresése',
+    searchHint:
+      'Írj be egy nevet (szicíliai, francia, vezércsel), vagy válassz fent egy ECO-kötetet.',
+    datasetNote: 'Adatkészlet: {source}, közkincs (CC0).',
     bandBeginner: 'Kezdő',
     bandClub: 'Klub',
     bandStrong: 'Erős',
     whatIsPlayed: 'Mit játszanak itt',
+    coverageBefore: 'A statisztika az első',
+    coverageStrong: '{n} lépést fedi le',
+    coverageAfter: '. Azon túl minden állás túl ritka ahhoz, hogy egy százalék jelentsen valamit.',
+    tooRare:
+      'Negyvennél kevesebb parti ezen a szinten ebből az állásból: túl kevés ahhoz, hogy őszintén mondjunk bármit. Már letértél a kitaposott útról.',
+    footer:
+      '{parties} parti · lefedett {total} lépésből a(z) {coup}. · a második százalék a lépésen lévő fél eredménye, a döntetlen fél pont.',
     masterGames: 'Mesterjátszmák',
   },
 
@@ -1991,6 +2125,7 @@ export const hu: Traduction = {
     ratedSuffix: ' · értékelt',
     join: 'Csatlakozás',
     deleteGame: 'A játszma törlése',
+    expired: 'lejárt',
     expiresIn: 'lejár: {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2023,6 +2158,9 @@ export const hu: Traduction = {
     title: 'Profil',
     rating: 'Értékszám',
     eloAndPeak: 'Élő {elo} · csúcs {record}',
+    winsShort: '{n} Gy',
+    drawsShort: '{n} D',
+    lossesShort: '{n} V',
     provisional: 'ideiglenes',
     gamesPlayed: 'játszma',
     winRate: 'Győzelmek',
@@ -2271,6 +2409,7 @@ export const hu: Traduction = {
     neuralUnavailable: 'A természetes hang nem elérhető: az eszközöd hangja szól.',
     language: 'Nyelv',
     languageHint: 'A felület nyelve. A leckék és magyarázatok franciául vagy angolul maradnak.',
+    languageGroupLabel: 'A felület nyelve',
     languageCoverage:
       'A francia és az angol teljes. A többi nyelvben a hiányzó szöveg angolul jelenik meg.',
     account: 'Fiók',
@@ -2281,6 +2420,7 @@ export const hu: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, üres',
     pieces: {
       wp: 'Világos gyalog',
       wn: 'Világos huszár',
@@ -2321,6 +2461,8 @@ export const hu: Traduction = {
     pieceRook: 'Bástya',
     pieceBishop: 'Futó',
     pieceKnight: 'Huszár',
+    pieceKing: 'Király',
+    piecePawn: 'Gyalog',
     disconnect: 'Leválasztás',
     upsideDown: 'A tábla fordítva áll: figyelembe vesszük, ne változtass semmin.',
     noLeds: 'Ezen a táblán nincsenek fények: a javítandó mezőket itt soroljuk fel.',
@@ -2354,6 +2496,7 @@ export const hu: Traduction = {
     seeTheMap: 'A térkép megnyitása',
     hello: 'Szia, {pseudo}',
     startCareer: 'Kezdd el a karriered',
+    reviewPath: 'A megtett út újranézése',
     start: 'Kezdés',
     analyseAGame: 'Játszma elemzése',
   },
@@ -2389,6 +2532,7 @@ export const hu: Traduction = {
     daysOne: '{n} nap',
     alsoForYou: 'Neked is',
     reviewLastGame: 'Az utolsó játszmád átnézése',
+    reviewLastGameAgainst: 'A partid átnézése: {adversaire}',
   },
 
   daily: {
@@ -2564,7 +2708,43 @@ export const hu: Traduction = {
   },
 
   about: {
+    licence: 'Szabad szoftver · AGPL-3.0',
+    title: 'A Le Coup Parfait névjegye',
+    whatBefore: 'A Le Coup Parfait sakkplatform, amelynek célja a',
+    whatStrong: 'tanulás',
+    whatAfter:
+      ', nem csak a játék. A különbség egyetlen dologban rejlik: ha hibázol, az eszköz nem csupán egy számot mutat, hanem elmondja, mi kerülte el a figyelmed, a sakkozók szavaival.',
+    freeTitle: 'Miért ingyenes',
+    free1:
+      'Mert itt semmi sem drága. A motor, a Stockfish, szabad és ingyenes. A megnyitások és feladványok adatai közkincsek, a Lichess ajándékai. A bábuk és a hangok szabad licencűek. A beszédhang egy ezen a szerveren futó szabad modelltől vagy az operációs rendszeredtől jön: egyik sem fizetős szolgáltatás.',
+    free2:
+      'Csak a tárhely marad, és ez az alkalmazás szerény gépen is elfut. Nincs tehát fizetős funkció, előfizetés vagy napi korlát, és később sem tervezünk ilyet.',
+    dataTitle: 'Mi történik az adataiddal',
+    data1:
+      'Nincs követés, nincs reklám, nincs látogatottságmérés. A betűtípusokat ez a szerver adja, éppen azért, hogy az IP-címed ne kerüljön máshová. Ami mégis kimegy, és csak akkor, ha használod (végjátékok a Lichess tábláihoz, játszmák importja, MI-asszisztens, értesítések), azt az adatvédelmi szabályzat részletezi.',
+    data2:
+      'A beállításaid a böngésződben vannak. Ha fiókot hozol létre, tároljuk a felhasználóneved, a jelszavad lenyomatát, az értékszámaid, a játszmáid és a haladásod. Az e-mail-cím nem kötelező, csak az elfelejtett jelszó visszaállítására való. A fiókodat bármikor törölheted.',
+    privacyLink: 'Az adatvédelmi szabályzat elolvasása',
     howTitle: 'Hogyan működik',
+    how1: 'Két motor dolgozik együtt. A böngésződben a Stockfish WebAssembly változata minden lépés után azonnal véleményt mond, és semmit sem küld sehová. A szerveren egy natív változat teljes erővel fut a teljes játszmák elemzéséhez.',
+    how2Before: 'A magyarázatokat nem nyelvi modell írja, hanem egy',
+    how2Strong: 'geometriai elemző,',
+    how2After:
+      'amely ehhez a projekthez készült: felismeri a táblán a villákat, kötéseket, nyársakat, szabadgyalogokat és előőrsöket, mintegy negyven motívumot, és ezekből ír. Ezért amit állít, az mindig ellenőrizhető a táblán, és ugyanaz az állás mindig ugyanazt a magyarázatot adja.',
+    selfHostTitle: 'Futtasd magad',
+    selfHostBefore: 'A kód AGPL licencű. Letöltheted, módosíthatod és otthon futtathatod: egyetlen',
+    selfHostAfter:
+      'elég. Így is terveztük: egy saját példány neked és a barátaidnak, senkitől sem függve.',
+    numbersTitle: 'Néhány számban',
+    openings: 'elnevezett megnyitás',
+    puzzles: 'taktikai feladvány',
+    lessons: 'vezetett lecke',
+    levels: 'ellenfélszint',
+    personalities: 'személyiség, mind saját stílussal',
+    chapters: 'karrierfejezet',
+    words: 'közérthetően elmagyarázott szó',
+    tablebases: 'bábu: tökéletesen játszott végjátékok',
+    credits: 'A felhasznált források szerzői és licencei',
   },
 
   lesson: {
@@ -2601,6 +2781,11 @@ export const hu: Traduction = {
     revisionBadge: 'Ismétlés',
     revisionSilent: 'Az edző hallgat. Játszd le a változatot fejből.',
     revisionWatch: 'Figyelj: ez a lépés magától megtörténik.',
+  },
+
+  lessonNew: {
+    appendixHeading: 'Függelék',
+    appendixInline: 'függelék',
   },
 
   lessonExtra: {
@@ -2677,6 +2862,7 @@ export const hu: Traduction = {
     abandon: 'A verseny feladása',
     playThisGame: 'A játszma lejátszása',
     results: 'Eredmények',
+    simulatedTitle: 'Az Élő-különbség alapján sorsolt eredmény; a partit nem játszották le.',
     simulated: 'szimulált',
   },
 
@@ -2757,6 +2943,8 @@ export const hu: Traduction = {
     registered: 'Jelentkezés kész. Az aréna a megadott időben kezdődik.',
     takeABreak: 'Szünet',
     paused: 'Szünetel. A pontjaid megmaradnak.',
+    scoring:
+      'Két pont a győzelemért, egy a döntetlenért. A második egymás utáni győzelemtől a pontok duplázódnak: így az aréna a legvégéig megnyerhető.',
   },
 
   watch: {
@@ -2792,13 +2980,32 @@ export const hu: Traduction = {
     readOnly: '. Csak megtekintés: más helyett nem léphetsz.',
   },
 
+  entetes: {
+    tournois: 'A gép ellen, azonnal, vagy arénában azokkal, akik online vannak.',
+  },
+
   tools: {
+    clockBlurb:
+      'Két óra, többletidő, lépés után mindenki a saját oldalát érinti. Elektronikus táblához kötve leírja a partit.',
+    eloBlurb:
+      'Az Élőd, a K-tényeződ, a partijaid: mennyit hoz vagy visz a verseny, és a teljesítményértéked. A FIDE képletével.',
     drawTitle: 'Sorsolás',
+    drawBlurb:
+      'Kié a világos, ki kivel játszik, milyen sorrendben. Sorsolás mindenki szeme láttára.',
     arbiterTitle: 'Bírói emlékeztető',
+    arbiterBlurb:
+      'Érintett figura, szabálytalan lépés, zászló, döntetlenigény: mit mond a FIDE szabályzata, egyetlen oldalon.',
+    intro: 'Ami a tábla körül hasznos: valódi figurákkal, valakivel szemben játszott partihoz.',
   },
 
   community: {
     title: 'Közösség',
+    leaderboardBlurb:
+      'Ki játszik itt, és milyen szinten. Minden játékidőnek külön ranglistája van, a feladványok külön számítanak.',
+    statsBlurb:
+      'Amit a partijaid a játékodról mondanak: a leggyengébb megnyitásod, a hozzád illő játékidő, az óra, amikor rosszul játszol.',
+    intro:
+      'A többi játékos, és amit velük csinálsz: összehasonlítás, találkozás, és hogy mit mondanak a partijaid a játékodról.',
   },
 
   misc: {
@@ -2809,6 +3016,7 @@ export const hu: Traduction = {
     alsoIn: 'Itt is: {rubrique}',
     glossaryNotOurWord: 'A(z) „{mot}” szót itt nem használjuk. Amit keresel: {termes}.',
     glossaryNoMatch: 'Nincs találat erre: „{mot}”.',
+    loading3d: '3D betöltése…',
     exitFullscreen: 'Kilépés a teljes képernyőből',
     fullscreen: 'Teljes képernyő',
     dailyQuest: 'Napi küldetés',
@@ -2847,16 +3055,20 @@ export const hu: Traduction = {
     undetailed: 'részletezés nélkül',
     footer:
       'Le Coup Parfait – szabad szoftver AGPL-3.0 licenc alatt. Nincs reklám, nincs nyomkövetés, nincs adateladás.',
+    wholeSection: 'az egész rovat, nagyban',
   },
 
   quests: {
     left: 'Mára még {n} küldetésed maradt.',
     leftOne: 'Mára még {n} küldetésed maradt.',
+    doneToast: '+{xp} pont',
+    doneToastStreak: '+{xp} pont · sorozat: {jours}',
     daily: 'Oldd meg a napi kihívást',
     dailyAction: 'Lépés keresése',
     play: 'Játszma indítása',
     win: 'Nyerj meg egy játszmát',
     threePuzzles: '3 feladvány egymás után',
+    threePuzzlesDetail: 'három megoldva egy nap alatt',
     solvePuzzles: 'Oldj meg feladványokat',
   },
 
@@ -2866,6 +3078,7 @@ export const hu: Traduction = {
     lastMoveSecondsAgo: 'utolsó lépés {n} mp-e',
     lastMoveMinutesAgo: 'utolsó lépés {n} perce',
     readMore: 'Bővebben',
+    wholeSection: 'az egész rovat, nagyban',
     installTitle: 'A Le Coup Parfait telepítése',
     installIos:
       'Koppints a megosztás gombra, majd a „Főképernyőhöz adás” lehetőségre. Ez iPhone-on az értesítéseket is elérhetővé teszi.',
@@ -2934,10 +3147,70 @@ export const hu: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Rendszergazdai fiók innen nem törölhető.',
+    deleteAccountWrongName: 'A felhasználónév nem egyezik.',
+    deleteAccountWrongPassword: 'Hibás jelszó.',
+    unreadable: 'Olvashatatlan kérés.',
+    signInRequired: 'Bejelentkezés szükséges.',
+    notFound: 'Nem található.',
+    unavailable: 'Nem érhető el.',
+    actionFailed: 'A művelet nem lehetséges.',
+    saveFailed: 'Nem menthető.',
+    accountNotFound: 'A fiók nem található.',
     passwordTooShort: 'A jelszó túl rövid (legalább 8 karakter).',
+    gameNotFoundOrRated: 'A parti nem található vagy értékelt: értékelt parti nem törölhető.',
+    noMoveToAnalyse: 'Nincs elemezhető lépés.',
+    gameTooLongAnalysis: 'Túl hosszú parti (legfeljebb 300 féllépés).',
+    tooManyRequests: 'Túl sok kérés. Próbáld újra néhány perc múlva.',
+    tooManyResends: 'Túl sok újraküldés. Próbáld újra néhány perc múlva.',
+    tooManyAttempts: 'Túl sok próbálkozás. Próbáld újra néhány perc múlva.',
+    tooManyInvites: 'Túl sok elküldött meghívó. Próbáld újra néhány perc múlva.',
+    noAddressOnFile: 'Nincs megadott cím.',
+    noMailYet: 'Ez a szerver még nem küld e-mailt.',
+    nameAndPasswordRequired: 'Felhasználónév és jelszó szükséges.',
+    accountsDown: 'A fiókszolgáltatás nem érhető el. Fiók nélkül tovább játszhatsz.',
+    leaderboardDown: 'A ranglista most nem érhető el.',
     gameNotFound: 'A játszma nem található.',
+    notYourTurn: 'Nem te következel.',
     illegalMove: 'Szabálytalan lépés.',
+    gameFinished: 'Ez a parti véget ért.',
+    gameCorrupt: 'Ez a parti már nem olvasható: a mentett lépések sérültek.',
+    gameChanged: 'A parti közben megváltozott. Töltsd be újra, mielőtt lépsz.',
+    friendUnknownUser: 'Itt senkit sem hívnak így.',
+    friendSelf: 'Önmagaddal nehéz barátkozni.',
+    friendAlready: 'Már kapcsolatban vagytok.',
+    analysisRefused: 'Az elemzőszerver elutasította a kérést.',
+    analysisTimeout: 'Az elemzés kifutott az időből.',
+    analysisUnreachable:
+      'Az elemzőszerver nem érhető el. Az elemzés a böngésződben folytatódik, kisebb mélységgel.',
+    verifyLinkExpired: 'Ez a link lejárt. Kérj újat a profilodból.',
+    verifyLinkUnknown: 'Ez a link semmihez sem tartozik. Talán már felhasználták.',
+    providerRefused: 'A szolgáltató elutasította a kérést.',
+    notInYourList: 'Ez a személy nincs a címtáradban.',
+    playerNotFound: 'A játékos nem található.',
+    dailyUnavailable: 'A nap kihívása nem érhető el.',
     noPuzzle: 'A feladványok hamarosan visszatérnek. Próbáld újra kicsit később.',
+    pickAName: 'Válassz felhasználónevet.',
+    inviteMatchesNobody: 'Ez a meghívólink senkihez sem tartozik.',
+    gameNotSaved: 'A parti nincs mentve.',
+    challengeGoneOrExpired: 'A kihívás nem található vagy lejárt.',
+    challengeNotFound: 'A kihívás nem található.',
+    chapterNotFound: 'A fejezet nem található.',
+    studyNotFound: 'A tanulmány nem található.',
+    requestTooLarge: 'Túl nagy kérés.',
+    invalidName: 'Érvénytelen név: csak betűk, számok, kötőjel és aláhúzás.',
+    directoryDown: 'A névjegyzék nem érhető el.',
+    gameServerDown: 'A játékszerver nem érhető el.',
+    pushFailed: 'A küldés nem sikerült. Ellenőrizd az értesítéseket a telefonod beállításaiban.',
+    notificationsUnconfigured: 'Ezen a szerveren nincsenek beállítva értesítések.',
+    deviceNotSubscribed: 'Ez az eszköz nincs feliratkozva.',
+    gameTooLong: 'Túl hosszú parti.',
+    profilesDown: 'A profilszolgáltatás nem érhető el.',
+    puzzlesDown: 'A feladványszolgáltatás nem érhető el.',
+    statsUnavailable: 'A statisztika nem érhető el.',
+    tournamentNotFound: 'A verseny nem található.',
+    tournamentGoneOrOver: 'A verseny nem található vagy véget ért.',
+    neuralVoiceUnavailable: 'A neurális hang nem érhető el.',
   },
 
   motifs: {
@@ -3016,14 +3289,391 @@ export const hu: Traduction = {
 
   niveaux: {
     debutant: 'Kezdő',
+    apprenti: 'Tanonc',
     club: 'Klub',
     confirme: 'Gyakorlott',
     fort: 'Erős',
+    expert: 'Szakértő',
+  },
+
+  rangs: {
+    poulain: 'Csikó',
+    cavale: 'Harci mén',
+    eclaireur: 'Felderítő',
+    francTireur: 'Szabadlövész',
+    stratege: 'Stratéga',
+    maitre: 'A Harci mén mestere',
+  },
+
+  axes: {
+    capture: {
+      attire: 'anyagot ütni',
+      repousse: 'kihagyni az ütést',
+    },
+    check: {
+      attire: 'sakkot adni',
+      repousse: 'kerülni a sakkokat',
+    },
+    pawnPush: {
+      attire: 'előretolni a gyalogokat',
+      repousse: 'helyükön hagyni a gyalogokat',
+    },
+    development: {
+      attire: 'kifejleszteni a tiszteket',
+      repousse: 'elhanyagolni a fejlődést',
+    },
+    sacrifice: {
+      attire: 'anyagot áldozni',
+      repousse: 'minden áldozatot elutasítani',
+    },
+    quiet: {
+      attire: 'csendes lépéseket játszani',
+      repousse: 'soha nem nyugodni',
+    },
   },
 
   arbitrage: {
+    title: 'Versenybírói segédlet',
+    intro:
+      'Versenyeken előforduló helyzetek, és amit a FIDE sakkszabályainak 2023-as kiadása mond róluk. A versenykiírás pontosíthat egyes pontokat: az az elsődleges. Kétség esetén állítsd meg az órát, és hívd a bírót.',
+    sections: 'Szakaszok',
+    disclaimer:
+      'Összefoglaló, nem a hivatalos szöveg: a FIDE hatályos sakkszabályai az irányadók, és minden verseny hozzáteheti a saját előírásait.',
+    paceSlow: 'Hosszú',
     paceRapid: 'Rapid',
     paceBlitz: 'Villám',
+    'touche-joue': {
+      titre: 'Fogott báb lép',
+      p1: 'A szándékosan megérintett saját bábbal lépni kell, az ellenfélét ütni kell, ha ezt szabályos lépés lehetővé teszi.',
+      p2: 'Ha igazítani akarsz egy bábot, érintés előtt mondd: „igazítok”, és csak akkor, ha te jössz.',
+      p3: 'A lépés megtörtént, ha a bábot elengedted a mezőjén, és befejezett, ha megnyomtad az órát. A kettő között nincs visszaút.',
+      p4: 'Sáncoláskor előbb a királyt érinted, vagy a királyt és a bástyát együtt. Ha a bástyát fogtad meg előbb, azzal ebben a lépésben már nem sáncolhatsz: lépned kell vele.',
+      p5: 'Egy kézzel lépsz, és ugyanazzal a kézzel nyomod meg az órát.',
+    },
+    'coup-illegal': {
+      titre: 'Szabálytalan lépés',
+      p1: 'Sakkban hagyott király, vonaláról letért báb, tiltott sáncolás, elfelejtett átváltozás: vissza a lépés előtti állásba, és a megérintett bábra a „fogott báb lép” érvényes.',
+      p2: 'Első befejezett szabálytalan lépés: két perc az ellenfélnek. Ugyanannak a játékosnak a másodiknál: vesztett játszma, vagy döntetlen, ha az ellenfél nem tud mattot adni.',
+      p3: 'Amint észreveszik, akár több lépéssel később is: vissza az előtte lévő állásba.',
+      p4: 'Csak addig, amíg az ellenfél nem tette meg a következő lépését. Utána a szabálytalan lépés marad, és a játszma folytatódik.',
+      p5: 'A királyt soha nem ütjük: a király leütése szabálytalan lépés, nem győzelem.',
+      p6: 'Két kézzel játszani vagy lépés nélkül megnyomni az órát szabálytalan lépésnek számít.',
+    },
+    pendule: {
+      titre: 'Óra és zászló',
+      p1: 'Leesett a zászló, elveszett a játszma, kivéve, ha az ellenfél semmilyen szabályos lépéssorral nem tud mattot adni: döntetlen.',
+      p2: 'A bíró megállapítja a zászlóesést, és bejelenti.',
+      p3: 'Ha nincs bíró minden táblánál, a játékosnak kell igényelnie; a bíró nem szól.',
+      p4: 'Mindkét zászló leesett, és nem tudni, melyik előbb: döntetlen az utolsó szakaszban, rapidban és villámban mindig.',
+      p5: 'Az órát nem nyomjuk meg lépés előtt, nem tartjuk rajta az ujjunkat, nem emeljük fel és nem ütjük meg.',
+      p6: 'A bíró hívásához mindkét órát megállítjuk. Más ok nem engedi.',
+    },
+    nulle: {
+      titre: 'Döntetlen: ajánlani, igényelni, megállapítani',
+      p1: 'Döntetlent a saját lépésed után, az óra megnyomása előtt ajánlasz. Az ellenfél szóval fogadja el, lépéssel utasítja el. Az állandó ajánlgatás zavaró, és büntetik.',
+      p2: 'Háromszori ismétlés: ugyanaz az állás, ugyanaz a fél lép, ugyanazok a sáncolási és en passant jogok, háromszor, nem feltétlenül egymás után.',
+      p3: 'Ötven lépés: mindkét oldalon ötven, ütés és gyaloglépés nélkül.',
+      p4: 'Igényléshez a soron lévő játékos leírja az állást létrehozó lépést, nem lépi meg, megállítja az órákat, és hívja a bírót. Helyes: döntetlen. Téves: két perc az ellenfélnek, és a leírt lépést meg kell lépni.',
+      p5: 'Igény nélkül a bíró az ötödik ismétlésnél vagy hetvenöt ütés és gyaloglépés nélküli lépés után döntetlent hirdet.',
+      p6: 'Holt állás: már senki nem adhat mattot (egyedül a király, király és futó, király és huszár). Azonnal döntetlen, akkor is, ha utána leesik egy zászló.',
+      p7: 'Itt, online: a háromszori ismétlés és az ötvenlépéses szabály magától érvényesül. Zászlóesésnél a 6.9. cikk kivétele él: döntetlen, ha az ellenfél már nem adhatott mattot.',
+    },
+    'coups-speciaux': {
+      titre: 'Sáncolás, átváltozás, en passant',
+      p1: 'Nincs sáncolás, ha a király vagy a bástya már lépett, ha a király sakkban áll, támadott mezőn halad át vagy oda érkezik. A bástya viszont állhat támadásban, és áthaladhat támadott mezőn.',
+      p2: 'Az átváltozás kötelező, a báb szabadon választható, nem csak vezér lehet. A választás akkor végleges, amikor az új báb a mezőhöz ér.',
+      p3: 'A fejjel lefelé álló bástya bástya. Ha hiányzik a kívánt báb, megállítod az órákat, és kéred a bírótól.',
+      p4: 'En passant ütni csak közvetlenül a gyalog kettős lépése után lehet.',
+    },
+    notation: {
+      titre: 'A játszma írása',
+      p1: 'Lépésről lépésre, olvashatóan, algebrai jelöléssel írod a sajátodat és az ellenfélét. Előre leírni a lépést tilos, kivéve döntetlen igénylésekor.',
+      p2: 'Öt perc alatt, legalább harminc másodperces többletidő nélkül abbahagyhatod az írást. Az időellenőrzés után pótolod.',
+      p3: 'Írni nem kötelező.',
+      p4: 'A játszmalap a szervezőé. A végén mindkét játékos ráírja az eredményt, és aláírja.',
+    },
+    telephone: {
+      titre: 'Telefon, távozás, viselkedés',
+      p1: 'Telefon és minden kommunikáló eszköz tilos a játéktérben. A kiírás engedhet kikapcsolt eszközt, táskában, elérhetetlen helyen.',
+      p2: 'Megszólaló vagy kézbe vett telefon: vesztett játszma, ha a kiírás nem enyhébb. Az ellenfél nyer, vagy döntetlen, ha nem adhat mattot.',
+      p3: 'Aki lépésre következik, nem hagyja el a játékteret. A bíró engedélye nélkül senki sem hagyja el.',
+      p4: 'Se jegyzet, se elemzés a teremben, se tanács mástól, se bármi, ami zavarja az ellenfelet. A bírónak nem engedelmeskedni már maga is vétség.',
+    },
+    resultat: {
+      titre: 'Késés, feladás, eredmény',
+      p1: 'Késés: a türelmi idő a versenykiírás szerinti, a FIDE-nél alapból nulla, a francia kiírásokban gyakran harminc perc vagy egy óra. Azon túl vesztes játszma, ha a bíró másként nem dönt.',
+      p2: 'A matt a lépés pillanatában lezárja a játszmát, ha szabályos: az utána leeső zászló nem számít.',
+      p3: 'Feladni szóval kell. A király eldöntése vagy a kéznyújtás nem eredmény: bejelented, majd leírod.',
+      p4: 'A bíró büntetései az enyhétől a súlyosig: figyelmeztetés, többletidő az ellenfélnek, időlevonás, vesztett játszma, kizárás a versenyből.',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Végigjátszani egy játszmát',
+      promesse:
+        'Tudod, hogyan lépnek a bábok. Még nem a stratégia miatt vesztesz, hanem egy elfelejtett szabály vagy egy nyert játszma miatt, amelyet nem tudsz befejezni.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Három szabály, amelyet mindenki elfelejt',
+          pourquoi:
+            'A sáncolás, az en passant és az átváltozás ezen a szinten több játszmát dönt el, mint minden más együtt. Aki szabálytalannak hiszi az en passant ütést, gyalogot veszít, és azt gondolja, az ellenfél csalt.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt királlyal és bástyával',
+          pourquoi:
+            'Ehhez a végjátékhoz jutsz a leggyakrabban úgy, hogy nem tudod megnyerni. Döntetlen az ötvenlépéses szabállyal ekkora előnyben: megesik, és tíz perc megelőzi.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt vezérrel, patt nélkül',
+          pourquoi:
+            'A patt a klasszikus csalódás vezérelőnyben. Egy módszer elkerüli, mindig ugyanaz.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Mennyit ér egy-egy báb',
+          pourquoi:
+            'Bástyát adni huszárért, „mert ez csere”, két gyalogba kerül. Az értékeket nem kitalálni kell, hanem egyszer megtanulni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Egylépéses matt felismerése',
+          pourquoi:
+            'Mielőtt tervet keresel, látnod kell a mattot, ha ott van. Ez gyakorolható a leggyorsabban: ötven állás, és a szemed magától megtalálja.',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: 'Nem ajándékozni több bábut',
+      promesse:
+        'Be tudsz fejezni egy játszmát, és tudsz mattot adni. Most egy egyszerű dolog viszi el a legtöbb pontot: egy támadott mezőn hagyott báb, és fordul a játszma.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Látni, mi lóg',
+          pourquoi:
+            'Ezen a fokon a játszmák többségét egy védtelen báb dönti el, nem kombináció. Ez az egyetlen reflex, amely több száz pontot ér.',
+        },
+        'la-fourchette-de': {
+          titre: 'A huszárvilla',
+          pourquoi:
+            'A kezdők a huszár lépéseit látják a legrosszabbul, és az büntet a legjobban. Itt minden harmadik játszmát villa dönt el.',
+        },
+        'les-quatre-mats': {
+          titre: 'A négy matt, amelybe belesétálsz',
+          pourquoi:
+            'Susztermatt, bolondmatt, Légal, Shilling: az első tíz játszmádban mindet megkapod, és nem érted, mi történt. Aki ismeri, gondolkodás nélkül kivédi.',
+        },
+        'le-mat-du': {
+          titre: 'Alapsori matt',
+          pourquoi:
+            'Három gyalog a sáncolt király előtt, és egy bástya az utolsó soron. Minden szinten ez a leggyakoribb matt.',
+        },
+        'les-trois-principes': {
+          titre: 'A megnyitás három elve',
+          pourquoi:
+            'Semmi elmélet: gyalog a centrumba, bábok a játékba, király biztonságban. Három gondolat elég, hogy a tizedik lépésnél már ne állj vesztésre.',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: 'Látni, mire készül az ellenfél',
+      promesse:
+        'Már nem ajándékozol el bábokat. Az fog vissza, hogy a saját lépéseidet nézed, nem az övéit: az a taktika kerül a legtöbbe, amelyet nem láttál jönni.',
+      leviers: {
+        'le-clouage': {
+          titre: 'A kötés',
+          pourquoi:
+            'A király előtt álló báb nem mozdulhat, és bárki támadhatja. 1000 pont körül ezt a motívumot szenvedik el a legtöbbször, név nélkül.',
+        },
+        'l-attaque-a': {
+          titre: 'A felfedett támadás',
+          pourquoi:
+            'Lépés, amely egy másik báb vonalát nyitja meg: két fenyegetés egyszerre. Kivédhetetlen, ha sosem láttad.',
+        },
+        'le-memo-avant': {
+          titre: 'Ellenőrző lista minden lépés előtt',
+          pourquoi:
+            'Négy kérdés, tíz másodperc: mi változott, mit támad, mit hagyok lógva, jó-e a lépésem. Ez a mérhető különbség 1000 és 1300 között.',
+        },
+        'le-mat-en': {
+          titre: 'Kétlépéses matt',
+          pourquoi:
+            'Két kényszerített lépés előre. Ez a gyakorlat tanít meg számolni, és matt nélküli állásokban is segít.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'A négy klasszikus megnyitási hiba',
+          pourquoi:
+            'Korai vezér, ugyanaz a báb kétszer, szélső gyalogok, elfelejtett sáncolás. Mindegyik szokás egy tempóba kerül játszmánként.',
+        },
+      },
+    },
+    'un-plan': {
+      nom: 'Tervvel játszani',
+      promesse:
+        'Mindkét oldalon látod a taktikát. Máshol a gond: ha nincs mit ütni, nem tudod, mit tegyél, és az ellenfél hibájára vársz.',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Nyílt vonalak',
+          pourquoi:
+            'Egy nyugodt középjáték első kérdése: hová menjenek a bástyáim? A válasz szinte mindig ugyanaz, és a gyalogszerkezetből olvasható ki.',
+        },
+        'l-avant-poste': {
+          titre: 'Az előőrs',
+          pourquoi:
+            'Az a huszár, amelyet egyetlen gyalog sem támadhat, többet ér egy rosszul álló bástyánál. Az első pozíciós gondolat, amely tényleg változtat.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mit akar a megnyitásod',
+          pourquoi:
+            'Tíz lépés elmélet semmit sem ér, ha a tizenegyediknél nem tudod, mit keresel. A terv megnyitásonként három mondat.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'A védő eltávolítása',
+          pourquoi:
+            'Taktika egy terv szolgálatában: elveszed azt a bábot, amely mindent tart, és az állás magától összeomlik.',
+        },
+        'la-securite-du': {
+          titre: 'Mindkét király biztonsága',
+          pourquoi:
+            'Tudni, mikor támadd az ellenfél királyát, és mikor a tiéd van veszélyben. A korai támadás többe kerül, mint az elmulasztott.',
+        },
+      },
+    },
+    technique: {
+      nom: 'Értékesíteni és kitartani',
+      promesse:
+        'Tervvel játszol, és már nem lepnek meg. A technika hiányzik: döntetlenre végződő nyert állások és ösztönből játszott végjátékok.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Az oppozíció',
+          pourquoi:
+            'E nélkül egyetlen gyalogvégjáték sem nyerhető vagy tartható. Egy lecke alatt megtanulható, és egy életre szól.',
+        },
+        'la-regle-du': {
+          titre: 'A négyzetszabály',
+          pourquoi:
+            'Egy pillantással tudni, hogy a király utoléri-e a gyalogot. Hat lépés számolását váltja ki, és sosem téved.',
+        },
+        'les-finales-objectif': {
+          titre: 'Végjátékok megadott céllal',
+          pourquoi:
+            '3568 rendezett állás megadott céllal (nyerni vagy döntetlent tartani) és egy géppel, amely a lehető legjobban védekezik. E fok leghasznosabb edzése.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'A kiszámítható áldozat',
+          pourquoi:
+            '1600 körül kevesebb áldozatot hagynak ki, mint ahány rosszat játszanak. A gyakorlat arra tanít, hogy adás előtt ellenőrizz.',
+        },
+        'le-roi-devient': {
+          titre: 'A király bábbá válik',
+          pourquoi:
+            'A végjátékban a király támad. Aki itt megreked, megszokásból elrejti, és minden lépéssel tempót veszít.',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: 'Előbb megelőzni, aztán előretörni',
+      promesse:
+        'Megvan a technika és a terv. A 2200-hoz az kell, hogy az ellenfél elképzelései ellen is játssz, ne csak a sajátjaidért, és többé ne veszíts el nyert játszmát.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Nyársak és röntgentámadások',
+          pourquoi:
+            'Magas szinten is drága motívumok, mert bábokon át hatnak, és időzavarban nehéz ellenőrizni őket.',
+        },
+        'le-zugzwang': {
+          titre: 'Lépéskényszer',
+          pourquoi:
+            'Sok végjátékban az egyetlen út a nyeréshez: az ellenfélnek lépnie kell, és minden lépés ront. Ezt előkészíteni kell, nem megtalálni.',
+        },
+        'relire-ses-propres': {
+          titre: 'A saját játszmáid újraolvasása',
+          pourquoi:
+            'Itt az általános leckék keveset adnak: ami javítanivaló maradt, személyes, és csak egy helyen olvasható, a saját játszmáidban.',
+        },
+        'les-positions-ou': {
+          titre: 'Állások, ahol minden védve van',
+          pourquoi:
+            'A pozíciós áldozat és a hosszú távú támadás: ami marad, ha nincs taktika. Ott szerezhetők az 1900 fölötti pontok.',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Semmit nem hagyni lógni',
+      consigne:
+        'Minden lépés előtt nézd végig a bábuidat: melyiket támadják, és mi. Ne lépj, amíg nincs válaszod.',
+      aRegarder:
+        'Valahányszor a magyarázat lógó bábut említ, a tiédet vagy az ellenfélét, a téma jelentkezik.',
+    },
+    fourchettes: {
+      nom: 'Villák',
+      consigne:
+        'Keresd azokat a mezőket, ahonnan egy huszár egyszerre két bábut ér el, a tiédet vagy az ellenfélét. Vezér és gyalog is adhat villát.',
+      aRegarder: 'Figyeld az azonos színű mezőn álló bábupárokat, egy huszárugrásnyira egymástól.',
+    },
+    clouages: {
+      nom: 'Kötések és nyársak',
+      consigne:
+        'Állítsd a nehéztisztjeidet egy vonalba az ellenfél bábuival, a sajátjaidat pedig ne sorakoztasd a királyod vagy a vezéred elé.',
+      aRegarder:
+        'Az átlók és vonalak, ahol az ellenfél királya és vezére áll: ott születnek a kötések.',
+    },
+    couloir: {
+      nom: 'Az alapsor',
+      consigne:
+        'Figyeld mindkét alapsort: az övét, hogy betörj, a tiédet, hogy be ne zárjanak. Korán nyiss szellőzőt a királynak.',
+      aRegarder: 'Minden nehéztisztcsere után kérdezd meg, ki uralja a nyolcadik sort.',
+    },
+    developpement: {
+      nom: 'Minden bábut fejleszteni',
+      consigne:
+        'Egy gyalog a centrumba, aztán minden lépéssel új bábu, amíg minden kint nincs és a király biztonságban. Egyik bábu se lépjen kétszer.',
+      aRegarder:
+        'A tizedik lépésnél számold meg a kifejlesztett bábukat. Nyolc kiváló; négynél a következő alkalomnak is ez a témája.',
+    },
+    colonnes: {
+      nom: 'Nyílt vonalak',
+      consigne:
+        'Keresd meg a gyalog nélküli vonalat, és tegyél rá bástyát. Aztán a másodikat mögé, és törj be a hetedik sorra.',
+      aRegarder: 'A gyalogszerkezet: a nyílt vonal már látszik rajta, nincs mit számolni.',
+    },
+    'avant-poste': {
+      nom: 'Az előőrs',
+      consigne:
+        'Keress egy előretolt mezőt, amelyet egyetlen ellenséges gyalog sem támadhat, és tegyél oda huszárt. A végéig ott marad.',
+      aRegarder:
+        'Az elmaradt gyalogok előtti mezők, és azok, amelyeket az ellenfél szerkezete végleg feladott.',
+    },
+    'roi-expose': {
+      nom: 'A király támadása',
+      consigne:
+        'Támadás előtt számold meg a támadókat és a védőket. Három kettő ellen elég; kettő három ellen sosem működik.',
+      aRegarder: 'A gyalogfedezék: amint mező nyílik a király előtt, a téma ott van.',
+    },
+    'pion-passe': {
+      nom: 'A szabadgyalog',
+      consigne:
+        'Teremts szabadgyalogot ott, ahol többségben vagy, told előre, és tedd mögé a bástyát. Az ellenfélét huszárral állítsd meg.',
+      aRegarder:
+        'Amint a vezérek lekerülnek, számold meg a gyalogokat mindkét szárnyon: a többség megmondja, hol játssz.',
+    },
+    'deux-faiblesses': {
+      nom: 'A két gyengeség elve',
+      consigne:
+        'Rögzíts egy első gyengeséget, majd nyiss második frontot a másik végen. A védelem nem fedezheti mindkettőt.',
+      aRegarder:
+        'Mindkét fél elszigetelt, dupla és elmaradt gyalogjai: ezek a rögzítendő gyengeségek.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Letisztult és mai.',
+    },
+    'pieces-rhos': {
+      note: 'Sík színek, közkincs.',
+    },
   },
 
   memo: {
@@ -3050,21 +3700,69 @@ export const hu: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Mennyit ér egy-egy báb',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Alapsori matt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Csapdába esett bábu',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Nyílt vonalak',
+      },
+      'avant-poste': {
+        title: 'Az előőrs',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: 'A király bábbá válik',
+      },
+      opposition: {
+        title: 'Az oppozíció',
+      },
+      'regle-du-carre': {
+        title: 'A négyzetszabály',
+      },
+      'pion-passe': {
+        title: 'A szabadgyalog',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'A kötés',
+      },
+      decouverte: {
+        title: 'A felfedett támadás',
+      },
+      'elimination-defenseur': {
+        title: 'A védő eltávolítása',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — sakkot tanulni, játszani, fejlődni',
+    ogTitle: 'Le Coup Parfait — a sakk, végre elmagyarázva',
     androidApp: 'Az androidos alkalmazás',
+    privacy: 'Adatvédelmi szabályzat',
     deleteAccount: 'Fiók törlése',
     installDesktop: 'Telepítés számítógépre',
     about: 'Névjegy',
     admin: 'Adminisztráció',
     friends: 'Barátok',
     analysis: 'Játszma elemzése',
+    sharedAnalysis: 'Egy elemzett játszma',
+    listen: 'A tananyag meghallgatása',
     learn: 'Tanulás',
     levelTest: 'Szintfelmérő',
     tier: 'A szinted',
@@ -3077,17 +3775,27 @@ export const hu: Traduction = {
     credits: 'Köszönetnyilvánítás és licencek',
     editor: 'Állásszerkesztő',
     train: 'Edzés',
+    study: 'Tanulmány',
     studies: 'Tanulmányok',
     endgames: 'Végjátékok',
     glossary: 'Szószedet',
+    opponents: 'A mesterséges ellenfelek',
+    playFriend: 'Játék valaki ellen',
+    playLichess: 'Valaki ellen a Lichessről',
     play: 'Játék',
+    local: 'Ugyanazon a képernyőn',
     computer: 'A gép ellen',
     computerDesc: 'Huszonöt szint, a legelső lépéstől a nagymesterig.',
+    liveGame: 'Élő játszma',
+    lesson: 'Tanító játszma',
     watch: 'Játszma megtekintése',
+    watchSomeone: 'Játszma: {pseudo}',
     forgotten: 'Elfelejtett jelszó',
     elo: 'Élő-kalkulátor',
+    arbitration: 'Versenybírói segédlet',
     tools: 'Eszközök',
     draw: 'Sorsolás',
+    stakes: 'Miről szólnak a megnyitások',
     openings: 'Megnyitások',
     more: 'Több',
     settings: 'Beállítások',
@@ -3096,8 +3804,10 @@ export const hu: Traduction = {
     duel: 'Feladványpárbaj',
     reset: 'Új jelszó',
     stats: 'Statisztikák',
+    tournament: 'Verseny',
     tournaments: 'Versenyek',
     computerTournament: 'Verseny a számítógép ellen',
+    verify: 'A cím megerősítése',
     vision: 'Tábla-látás',
     lessonNotFound: 'A lecke nem található',
   },
@@ -3111,31 +3821,48 @@ export const hu: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} játszmára hív ki',
+    unrecognisedFormat: 'Ismeretlen formátum',
     paste: 'Beillesztés',
     asImage: 'Kép',
     flip: 'Fordítás',
     clear: 'Kiürítés',
     remove: 'Eltávolítás',
+    toMove: 'Lépésen',
+    beforeEachMove: 'Minden lépés előtt',
+    except: 'Kivéve',
+    syllabus: 'Tananyag',
     refresh: 'Frissítés',
     chapter: 'Fejezet',
     undo: 'Visszavonás',
     options: 'Beállítások',
     seeMyTier: 'A szintem megnézése',
+    whichGames: 'Mely partik látsszanak',
     watch: 'Nézés',
     back: 'Vissza',
     startPosition: 'Alapállás',
+    aNameAndPassword: 'egy felhasználónév és egy jelszó',
+    freeNoEmail: 'ingyenes, e-mail nem kötelező',
+    playArrow: 'Játék →',
     nextMove: 'Következő lépés',
     toEnd: 'Vége',
     capturedPieces: 'Leütött bábuk',
     send: 'Küldés',
     goDeeper: 'Elmélyedés',
+    service: 'Szolgáltatás',
     load: 'Betöltés',
+    mainNav: 'Fő navigáció',
     sections: 'Részlegek',
     needsAccount: 'fiók szükséges',
+    quickNav: 'Gyors navigáció',
+    secondaryLinks: 'További linkek',
+    erase: 'Törlés',
     invitation: 'Meghívó',
+    notification: 'Értesítés',
     giveUp: 'Feladás',
     reset: 'Visszaállítás',
     analyse: 'Elemzés',
+    goPlay: 'Játsszunk',
+    deadLinkShort: 'Használhatatlan link',
     newRecord: 'Új rekord!',
     show: 'Mutatás',
     hide: 'Elrejtés',
@@ -3148,6 +3875,14 @@ export const hu: Traduction = {
     doorComputer: 'Játék a számítógép ellen',
     createAccount: 'Fiók létrehozása',
     community: 'Közösség',
+    communityIntro:
+      'A többi játékos, és amit velük csinálsz: összehasonlítás, találkozás, és hogy mit mondanak a partijaid a játékodról.',
+    leaderboardBlurb:
+      'Ki játszik itt, és milyen szinten. Minden játékidőnek külön ranglistája van, a feladványok külön számítanak.',
+    friendsBlurb:
+      'A címtárad: ki van online, ki hívott ki, és a meghívólink annak, akinek még nincs fiókja.',
+    statsBlurb:
+      'Amit a partijaid a játékodról mondanak: a leggyengébb megnyitásod, a hozzád illő játékidő, az óra, amikor rosszul játszol.',
     serverDown: 'A szerver nem érhető el.',
     changeAvatar: 'Avatár cseréje',
     pickAvatar: 'Avatár választása',
@@ -3160,10 +3895,18 @@ export const hu: Traduction = {
     replayAnswer: 'Válasz újbóli meghallgatása',
     askPlaceholder: 'Tedd fel a kérdésed…',
     askAboutPosition: 'Kérdezz erről az állásról',
+    driverChessnutUsb: 'Chessnut kábelen',
+    driverChessnutUsbModels: 'Air, Air+, Pro (kísérleti)',
+    driverMillenniumUsb: 'Millennium kábelen',
+    driverMillenniumUsbModels: 'ChessLink USB-n',
+    driverPegasusModels: 'jelenlétérzékelés, LED-ekkel',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (LED nélkül)',
     noBluetooth: 'Ez a böngésző nem támogatja a Bluetootht.',
     noHid: 'Ez a böngésző nem támogatja a WebHID-et.',
     noSerial: 'Ez a böngésző nem támogatja a Web Serialt.',
+    noStreams: 'A soros port sem olvasást, sem írást nem ad.',
     connectFailed: 'Nem lehet csatlakozni.',
+    gattFailed: 'A GATT-kapcsolat nem sikerült.',
     noCardChosen: 'Nincs tábla kiválasztva.',
     cardDisconnected: 'A tábla lecsatlakozott.',
     cardDisconnectedWhy: 'A tábla lecsatlakozott: {raison}',
@@ -3197,6 +3940,8 @@ export const hu: Traduction = {
     rowNext: 'A sor folytatása',
     maiaDown: 'A Maia nem érhető el.',
     engineCouldntPlay: 'A motor nem tudott lépni. Próbáld újra, vagy töltsd újra az oldalt.',
+    unreadableResponse: 'Olvashatatlan válasz a szolgáltatótól.',
+    noStream: 'A szolgáltató nem küldött adatfolyamot.',
     evalOverTime: 'Az értékelés alakulása a játszma során',
     previousMove: 'Előző lépés',
     seeYouSoon: 'Viszlát hamarosan!',
@@ -3215,6 +3960,92 @@ export const hu: Traduction = {
       'Megkérdezed a motortól a legjobb lépést?\n\nAz ellenfeled értesítést kap a játszma csevegésében.',
   },
 
+  catalog: {
+    setStauntonHint: 'A versenyek szabványa 1849 óta.',
+    setMeridaHint: 'Éles körvonalak, kicsiben is jól olvasható.',
+    setAlphaHint: 'Tömör sziluettek, fölösleges részletek nélkül.',
+    setChessnutHint: 'Letisztult és mai.',
+    setFantasy: 'Fantázia',
+    setFantasyHint: 'Faragott formák, lágy árnyékok.',
+    setCeltic: 'Kelta',
+    setCelticHint: 'Fonatok és vésett vonalak.',
+    setSpatial: 'Űr',
+    setSpatialHint: 'Futurisztikus formák perspektívában.',
+    setRhosHint: 'Sík színek, közkincs.',
+    setPixelHint: 'Tisztelgés a 8 bites sakktáblák előtt.',
+    setLetter: 'Betűk',
+    setLetterHint: 'Csak a kezdőbetűk: a legjobb olvashatóság.',
+    boardAurore: 'Sarki fény',
+    boardNoyer: 'Dió',
+    boardMarbre: 'Márvány',
+    boardArdoise: 'Pala',
+    boardMousse: 'Moha',
+    boardPapier: 'Papír',
+    boardNeon: 'Neon',
+    boardSepia: 'Szépia',
+    matIvory: 'Elefántcsont',
+    matMarble: 'Márvány',
+    matGlass: 'Üveg',
+    colClassic: 'Elefántcsont és ébenfa',
+    colClassicHint: 'Egy igazi versenykészlet színei.',
+    colPure: 'Fehér és fekete',
+    colPureHint: 'Legnagyobb kontraszt, semmi kétség.',
+    colWood: 'Juhar és dió',
+    colWoodHint: 'Kétféle fa, melegen.',
+    colMarble: 'Márvány',
+    colMarbleHint: 'Hűvös, mint a kő.',
+    colTheme: 'A téma szerint',
+    colThemeHint: 'A figurák a tábla színeit veszik fel.',
+    colCustom: 'Egyéni',
+    colCustomHint: 'Válaszd ki te a két színt.',
+    careerGate: 'A karrierhez fiók kell',
+    careerGateWhy:
+      'Tizenkét fejezet és megőrzött haladás: semmi értelme nem lenne, ha a lap bezárásával eltűnne.',
+    careerGain1: 'A csillagaid, a rangod és az eredményeid megmaradnak',
+    careerGain2: 'Folytatás ott, ahol abbahagytad, bármely eszközön',
+    careerGain3: 'A valódi szintedhez mért ellenfél, fejezetről fejezetre',
+    tourneyGate: 'A versenyekhez fiók kell',
+    tourneyGateWhy:
+      'Az aréna több fordulón át párosít: a partik között is meg kell találnia téged.',
+    tourneyGain1: 'Aréna létrehozása és más játékosok beírása',
+    tourneyGain2: 'Fordulóról fordulóra vezetett állás',
+    tourneyGain3: 'Egyéni versenyek a gép ellen, táblázattal',
+    friendsGate: 'A barátlistához fiók kell',
+    friendsGateWhy: 'A barátok felhasználónév alapján találnak egymásra: kell hát egy.',
+    friendsGain1: 'Kihívás egy kattintással, link nélkül',
+    friendsGain2: 'Látszik, ki van online, és ki vár a lépésedre',
+    friendsGain3: 'Meghívólink a te neveden',
+    corrGate: 'A levelezési játékhoz fiók kell',
+    corrGateWhy:
+      'Egy napokig tartó partinak minden visszatéréskor meg kell ismernie, különben az első bezárt lappal elvész.',
+    corrGain1: 'Több parti egyszerre, a saját tempódban',
+    corrGain2: 'Számláló, amely megmondja, hol te jössz',
+    corrGain3: 'Két lépés között semmit sem kell nyitva hagyni',
+    statsGate: 'A statisztikához fiók kell',
+    statsGateWhy:
+      'A mentett partijaidból számoljuk: fiók nélkül egyik parti sem tartozik senkihez.',
+    statsGain1: 'Pontosságod és becsült Élőd, partiról partira',
+    statsGain2: 'A leggyakoribb megnyitásaid és eredményeik',
+    statsGain3: 'A partinak az a szakasza, amely a legtöbb pontodba kerül',
+    studiesGate: 'A tanulmányokhoz fiók kell',
+    studiesGateWhy: 'A tanulmány a tiéd, és legközelebb is megtalálod: tudni kell, kié.',
+    studiesGain1: 'Jegyzetelt állások, megőrizve és folytatva',
+    studiesGain2: 'A változataid a megjegyzéseikkel együtt',
+    dailyGate: 'A nap kihívásához fiók kell',
+    dailyGateWhy:
+      'Mindenkinek ugyanaz az állás, naponta egyszer: ez sorozat, és a sorozatot időben számoljuk.',
+    dailyGain1: 'Az egymást követő napjaid és a rekordod',
+    dailyGain2: 'A nap céljai és pontjaik',
+    dailyGain3: 'A rendes feladványok szabadok és korlátlanok maradnak',
+  },
+
+  announce: {
+    fromTeam: 'Üzenet a csapattól',
+    forYou: 'Üzenet neked',
+    signed: 'tőle: {auteur}',
+    dismiss: 'Üzenet bezárása',
+  },
+
   admin: {
     title: 'Adminisztráció',
     tabTools: 'Eszközök',
@@ -3224,6 +4055,7 @@ export const hu: Traduction = {
     tryAgain: 'Próbáld újra kicsit később.',
     serverDown: 'A szerver nem érhető el.',
     modeComputer: 'A gép ellen',
+    modeTournament: 'Verseny',
     modeCorrespondence: 'Levelezési',
     paceRapid: 'Rapid',
     paceClassical: 'Klasszikus',
@@ -3234,6 +4066,7 @@ export const hu: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Mind',
     filterOnline: 'Online',
+    actionImpossible: 'A művelet nem lehetséges.',
     search: 'Keresés',
     online: 'elérhető',
     gamesCount: '{n} játszma',
@@ -3247,9 +4080,47 @@ export const hu: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Sakk',
+    avatarChessHint: 'A játék figurái, hogy a témánál maradjunk.',
+    avatarAnimals: 'Állatok',
+    avatarAnimalsHint: 'Kicsiben ezek a legfelismerhetőbbek.',
+    avatarCreatures: 'Lények',
+    avatarCreaturesHint: 'Azoknak, akik a képzeletet kedvelik.',
+    avatarNature: 'Természet',
+    avatarNatureHint: 'Egyszerű, olvasható, szerény.',
+    avatarObjects: 'Tárgyak',
+    avatarObjectsHint: 'Egy kis karakter, kabala nélkül.',
     checkmate: 'Sakkmatt',
+    gains: '{n} pontot nyer',
+    gainsOne: '{n} pontot nyer',
+    loses: '{n} pontot veszít',
+    losesOne: '{n} pontot veszít',
     evenTrade: 'Egyenlő csere',
     safeSquare: 'Biztonságos mező',
+    withCheck: ' · sakk',
+    defaultVoice: 'alapértelmezett hang',
+    systemDefaultVoice: 'a rendszer alapértelmezett hangja',
+    neuralDown: 'A neurális hangszerver nem válaszol.',
+    engineSlow: 'A motor túl lassan indul.',
+    engineStopped: 'A motor leállt',
+    engineNotStarted: 'A motor nem indult el',
+    analysisCancelled: 'Elemzés megszakítva',
+    positionRejected: 'Érvénytelen állás: a motor nem tudja elemezni.',
+    iaUnreadable: 'Olvashatatlan válasz a szolgáltatótól.',
+    iaNoStream: 'A szolgáltató nem küldött adatfolyamot.',
+    loading3d: '3D betöltése…',
+    iaModelUnavailable: 'Ez a modell nem érhető el a kulcsodhoz. Válassz másikat a listából.',
+    iaKeyRefused: 'A kulcsodat elutasították. Ellenőrizd a beállításokban.',
+    iaOutOfCredit: 'Elfogyott a kereted ennél a szolgáltatónál.',
+    iaNoSuchModel: 'Ez a modell nem létezik ennél a szolgáltatónál. Válassz másikat.',
+    iaTooMany: 'Túl sok kérés egymás után. Várj néhány másodpercet.',
+    iaUnreachable:
+      'A szolgáltatás nem érhető el. Ha a saját gépeden fut, engedélyezd, hogy weboldalaknak válaszoljon (Ollama esetén az OLLAMA_ORIGINS változó).',
+    iaTimeout: 'A szolgáltató túl sokáig válaszolt.',
+    iaPickModel: 'Először válassz modellt.',
+    iaEnterKey: 'Először add meg a kulcsodat.',
+    iaServerError: 'A szolgáltatónak gondja van ({code}. hiba). Próbáld újra kicsit később.',
+    iaNoProvider: 'Nincs beállított szolgáltató.',
   },
 
   common: {
@@ -3257,6 +4128,9 @@ export const hu: Traduction = {
     moveNumber: '{n}. lépés',
     moveNumberLower: '{n}. lépés',
     by: 'szerző: {nom}',
+    assistant: 'Asszisztens',
+    evaluation: 'Értékelés: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Világos',
     black: 'Sötét',
     bullet: 'Bullet',

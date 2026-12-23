@@ -17,7 +17,7 @@
 
 import Link from 'next/link'
 import { Card, TitreDePage } from '@/components/ui/index.tsx'
-import { TITRES_CATEGORIE, creditsDe, type Credit } from '@/lib/credits/catalogue.ts'
+import { creditsDe, type Credit } from '@/lib/credits/catalogue.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 
 export default function CreditsPage() {
@@ -27,9 +27,9 @@ export default function CreditsPage() {
     <div className="page-etroite">
       <TitreDePage intro={t('credits.intro')}>{t('credits.title')}</TitreDePage>
 
-      <Section titre={TITRES_CATEGORIE.moteur} credits={creditsDe('moteur')} />
-      <Section titre={TITRES_CATEGORIE.donnees} credits={creditsDe('donnees')} />
-      <Section titre={TITRES_CATEGORIE.ressources} credits={creditsDe('ressources')} />
+      <Section titre={t('credits.engines')} credits={creditsDe('moteur')} />
+      <Section titre={t('credits.datasets')} credits={creditsDe('donnees')} />
+      <Section titre={t('credits.assets')} credits={creditsDe('ressources')} />
       {/* Les bibliothèques en compact : quinze cartes de plus feraient de cette
           page un inventaire, alors qu'elle raconte sur quoi le projet est bâti.
           Une ligne chacune suffit à porter l'attribution que leurs licences
@@ -59,6 +59,14 @@ export default function CreditsPage() {
   )
 }
 
+/**
+ * Une empreinte de commit compte quarante caractères sans une coupure possible :
+ * elle élargissait toute la page sur un téléphone. Sept suffisent à la désigner.
+ */
+function versionLisible(version: string): string {
+  return /^[0-9a-f]{40}$/.test(version) ? version.slice(0, 7) : version
+}
+
 function Section({ titre, credits }: { titre: string; credits: Credit[] }) {
   const t = useT()
 
@@ -76,7 +84,7 @@ function Section({ titre, credits }: { titre: string; credits: Credit[] }) {
                 className="font-semibold text-accent hover:underline"
               >
                 {credit.nom}
-                {credit.version ? ` ${credit.version}` : ''}
+                {credit.version ? ` ${versionLisible(credit.version)}` : ''}
               </a>
               <span className="text-xs text-muted">
                 {t('credits.by', { auteur: credit.auteur })}
@@ -99,7 +107,7 @@ function Bibliotheques({ credits }: { credits: Credit[] }) {
   return (
     <section className="mt-8">
       <h2 className="font-display text-xl font-semibold tracking-tight">
-        {TITRES_CATEGORIE.bibliotheque}
+        {t('credits.libraries')}
       </h2>
       <p className="mt-1 text-[14px] text-muted">
         {t('credits.librariesCount', { n: credits.length })}

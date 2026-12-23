@@ -34,6 +34,7 @@
 
 import { fr } from './fr.ts'
 import type { Dictionary, Locale, Traduction } from './dictionary.ts'
+import { chargerLeCoach } from './coach.ts'
 import { CHARGEURS } from './langues/chargeurs.ts'
 
 export type Dictionnaires = Readonly<Record<Locale, Dictionary | Traduction | undefined>>
@@ -113,6 +114,7 @@ export function chargerLangue(locale: Locale): Promise<void> {
   const promesse: Suivie = Promise.all([
     charges.en ? Promise.resolve(charges.en) : import('./en.ts').then((m) => m.en),
     locale === 'en' ? Promise.resolve(undefined) : (CHARGEURS[locale]?.() ?? Promise.resolve({})),
+    chargerLeCoach(locale),
   ]).then(
     ([anglais, traduction]) => {
       charges.en ??= anglais

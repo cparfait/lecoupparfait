@@ -184,6 +184,25 @@ export const ja: Traduction = {
 
   credits: {
     title: 'クレジットとライセンス',
+    engines: 'エンジンとルール',
+    datasets: 'データ',
+    assets: '画像と音',
+    libraries: 'ライブラリ',
+    intro:
+      'Le Coup Parfait は、ほかの人たちの自由な仕事なしには存在しませんでした。以下はすべてライセンスに従って利用しています。このページもその一部で、いくつかのライセンスは表示を明確に求めています。',
+    licenceTitle: 'Le Coup Parfait のライセンス',
+    licenceBefore: 'Le Coup Parfait のライセンスは',
+    licenceStrong: 'GNU Affero General Public License v3 以降',
+    licenceAfter:
+      'です。偶然の選択ではありません。Stockfish は GPL で、それを含む作品は互換性のあるライセンスが必要です。AGPL はオンラインサービスに決定的な条項を加えます。変更版をホストする人は、ソースコードを公開しなければなりません。',
+    licenceConcretely:
+      'つまり、使うことも、変えることも、友だちのためにホストすることも、再配布することもできます。義務はひとつ、次の人にも同じ自由を残すことです。',
+    nonCommercialBefore: '次のライセンスの駒セットは',
+    nonCommercialAfter:
+      '（非営利）、どんなに美しくても意図的に外しました。その条項があると自由な再配布ができなくなるためです。',
+    moreAboutProject: 'プロジェクトの詳細',
+    by: '作者：{auteur}',
+    librariesCount: 'アプリに含まれる{n}のライブラリ。',
   },
 
   play: {
@@ -603,15 +622,19 @@ export const ja: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service}のユーザー名',
+    usernameOn: '{service} のユーザー名',
     vsComputer: 'コンピューターと対局',
+    local: '1つの画面で2人',
     vsSomeone: '誰かと対局',
     won: '勝ち',
     lost: '負け',
     title: 'あなたの対局',
+    hint: 'ここで指した対局です。クリックすると読み込まれ、あとは解析を始めるだけです。',
     collapse: '一覧をたたむ',
     versus: '相手：{nom}',
     someOpponent: '不明',
     level: '・レベル{n}',
+    showOthers: 'ほかの{n}局を表示',
   },
 
   moveReport: {
@@ -713,6 +736,7 @@ export const ja: Traduction = {
     firstMove: '最初の手（Home）',
     previousArrow: '前の手（左矢印）',
     nextArrow: '次の手（右矢印）',
+    lastMove: '最後の手（End）',
   },
 
   gate: {
@@ -787,8 +811,56 @@ export const ja: Traduction = {
   },
 
   confidentialite: {
+    title: 'プライバシーポリシー',
+    intro:
+      'Le Coup Parfait があなたについて何を、なぜ、どのくらいの期間保存し、どうすればすべて消せるか。広告も、アクセス解析も、データの転売も、ここには一切ない。',
+    updated: '更新日：{date}',
+    whoTitle: '管理者',
+    who: 'このサイトは、自由ソフトウェア Le Coup Parfait を動かしている一つのサイト。運営は管理者が行い、サーバーとデータベースに入れるのも管理者だけ。',
+    contact: 'データについての質問はこちらへ：{contact}',
+    contactUnknown: 'データについての質問は、このサイトの管理者へ。',
+    withoutAccountTitle: 'アカウントなしの場合',
+    withoutAccount:
+      'アカウントがなくても、対局、学習、解析ができる。設定と進み具合はブラウザーに残り、サーバーからは見えない。保存される Cookie は言語用の1つだけで、サーバーからのメッセージを正しい言語で出すため（1年間）。',
+    accountTitle: 'アカウントがある場合',
+    accountPublic:
+      'ユーザー名、アバター、レーティング、統計、最近の対局。ランキングのために公開される。',
+    accountPassword: 'パスワードのハッシュ。パスワードそのものは保存しない。',
+    accountGoogle:
+      'Google でログインする場合は、Google アカウントの識別子と、確認済みならメールアドレス。Google 側にも、Le Coup Parfait にログインしたことが伝わる。',
+    accountEmail: 'メールアドレス（登録した場合）。使うのはパスワードの再設定だけ。',
+    accountProgress:
+      '対局、進み具合（レッスン、パズル、キャリア、今日のチャレンジ）、保存した解析とスタディ、コーチが見守るアカウント、友だち、対戦の申し込み。',
+    accountSessions:
+      'ログイン中のセッション（端末を見分けるためのブラウザー名つき）と、ログインを保つ Cookie（30日間）。',
     notificationsTitle: '通知',
+    notifications:
+      'オンにすると、毎日のお知らせが正しい時刻に届くよう、端末がタイムゾーンとともに登録される。ブラウザーでは、内容はそのブラウザーだけが読めるよう暗号化され、Google、Mozilla、Apple は中身を読めないまま届ける。Android アプリでは Google の Firebase Cloud Messaging を通り、「対局に招待されています」のような題名と本文を Google が読める。「受け取りをやめる」で登録は消える。',
+    outsideTitle: 'サーバーの外に出るもの',
+    outsideTablebase: '駒が7つ以下の終盤：局面だけを Lichess の終盤データベースに送る。',
+    outsideImport: '対局の取り込み：入力したユーザー名を chess.com か Lichess に送る。',
+    outsideLichess:
+      'アカウントを連携して Lichess で指す場合：ブラウザーが Lichess と直接通信し、Lichess には対局と IP アドレスが見える。許可は端末に残り、このサーバーには届かない。「連携を解除」で取り消せる。',
+    outsideCoach:
+      'コーチにアカウントを見守らせる場合：Chess.com か Lichess のユーザー名をここに保存し、止めるまで、サーバーがそこの対局を定期的に読む。',
+    outsideAi:
+      'AI アシスタントを設定した場合：局面か手順、解析、質問が、選んだ事業者（OpenAI、Anthropic、Google、Mistral、OVHcloud など）に送られる。対局者の名前は含まない。キーが必要なら、このサーバーを通るが、保存も記録もしない。Ollama のようなローカルモデルは、ブラウザーが直接呼び出す。',
+    outsideEmail: 'パスワード再設定のメールを、登録したアドレスに送る。',
+    outsideVoice:
+      'ブラウザーの音声合成は、環境によってはオンラインサービスを使うことがある。サーバー自身の音声はサーバーの外に出ない。',
+    outsideNothingElse:
+      'ほかにはない。フォントもスクリプトも画像も、ほかのサイトからは読み込まない。',
+    chatTitle: '対局中のチャット',
+    chat: 'ライブ対局のメッセージは、対局中だけ保存される。通報したメッセージは、管理者が読めるよう書いた人のユーザー名とともに保存され、遅くとも90日後に消える。ブロックした相手の一覧はブラウザーに残る。',
+    retentionTitle: '保存期間',
+    retention:
+      'データはアカウントがある間だけ残る。セッションは30日で切れる。データベースは毎日バックアップされ、それぞれ14日間保存される。消したデータは2週間で完全になくなる。',
     deleteTitle: 'アカウントを削除',
+    delete:
+      'アカウントは、プロフィールか専用ページから、アプリでもブラウザーでもいつでも削除できる。自分だけのデータはすべて消える。対局は相手のものでもあるため、本人につながるものを残さず、匿名で残る。',
+    rightsTitle: 'あなたの権利',
+    rights:
+      '上の連絡先に書けば、データの写し、訂正、削除を求められる。納得できない場合は、データ保護機関に相談することもできる。',
   },
 
   horsLigne: {
@@ -852,6 +924,26 @@ export const ja: Traduction = {
     alreadyDone: 'すでに完了しています',
     confirmed: 'アドレスを確認しました',
     accountWorks: 'アカウントは使えます。あとはアドレスの確認だけです。',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n}のオープニングを、変化ではなく狙いで説明します。考え方、ポーン構造、それぞれの計画、最初の10手の罠。',
+    afterE4: '1.e4 のあと',
+    afterE4Sub: 'すぐに中央を取る手と、6つの答え方。',
+    afterD4: '1.d4 のあと',
+    afterD4Sub: 'よりゆっくり、より閉じた展開。計画は30手続きます。',
+    noCentrePawn: '中央にポーンなし',
+    noCentrePawnSub: 'イングリッシュとレティ。離れた駒で中央を支配します。',
+    title: 'オープニングの狙い',
+    intro:
+      '暗記する変化はありません。11手目に何を目指すのかわからなければ、10手の定跡は役に立ちません。しかも相手はたいてい4手目で定跡を外れます。残るのは計画です。オープニングごとに3文、そして対局全体に通用します。',
+    searchPlaceholder: 'オープニング、ECOコード、罠を検索…',
+    searchAria: 'オープニングのページを検索',
+    noMatch:
+      '「{recherche}」に合うページはありません。エクスプローラーは名前のある3,810のオープニングをすべて収録しています。',
+    explorerNote:
+      '自分のオープニングがない？ エクスプローラーは3,810を収録し、手順前後でも見分け、レベル別の統計を示します。',
   },
 
   game: {
@@ -918,6 +1010,7 @@ export const ja: Traduction = {
       rewindMate: 'メイトの前に戻る',
       rewindMateHint:
         '負けは負けのままです。終わりを指し直し、何ができたか見てみましょう。「戻す」でさらに前へ戻れます。',
+      pgnEvent: 'Le Coup Parfait の対局',
       seanceTheme: '今回のテーマ',
       seanceNever:
         'この対局ではテーマが一度も現れませんでした。よくあることです。同じ練習を別の対局でどうぞ。',
@@ -1296,6 +1389,12 @@ export const ja: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '対局レーティングから',
+      puzzle: 'パズルのレーティングから推定',
+      test: 'レベルテストから',
+      declare: '登録時の申告から',
+    },
     title: 'あなたの段階',
     intro:
       '章の順ではなく、今のレベルで最も点を失っている順に並べた課程です。新しく覚えることはなく、取り組む順番だけがあります。',
@@ -1318,6 +1417,7 @@ export const ja: Traduction = {
     bestReturn: '今いちばん伸びるもの',
     tierNamed: '段階：',
     eloAndAbove: '{min} Elo以上',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n}個の要点、効果の大きい順',
     practise: '実戦で試す',
     practiseHint:
@@ -1332,6 +1432,7 @@ export const ja: Traduction = {
     inGameSpeed: '（{cadence}、対局数：{parties}）',
     inGameSpeedOne: '（{cadence}、対局数：{parties}）',
     provisionalLeft: '— まだ暫定：確定まで最低{n}局',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1825,6 +1926,18 @@ export const ja: Traduction = {
     otherQuests: 'ほかの{n}個のクエストを見る',
   },
 
+  stakes: {
+    listenStakes: '要点を聴く：{nom}',
+    forWhite: '白向け',
+    forBlack: '黒向け',
+    whitePlan: '白のプラン',
+    blackPlan: '黒のプラン',
+    structure: '形',
+    trap: '罠',
+    guidedLesson: 'ガイド付きレッスン',
+    seeOnBoard: '盤で見る',
+  },
+
   errors: {
     somethingWrong: '問題が発生しました',
     somethingWrongHint:
@@ -1854,12 +1967,16 @@ export const ja: Traduction = {
     none: 'アリーナはありません',
     noneSignedIn: '作ってみましょう。5分後に始まるので、ほかの人も間に合います。',
     noneSignedOut: '作るにはログインしてください。',
+    footer:
+      'アリーナは人が多いほど楽しいもの。3人では待合室と変わりません。始める前に友だちに声をかけましょう。',
   },
 
   openings: {
+    englishName: '英語名：{nom}',
     movesCount: '{n} 手',
     movesCountOne: '{n} 手',
     gamesCount: '{n}局',
+    moveGames: '{coup}：{n}局',
     title: 'オープニング',
     subtitle: '収録3810。説明つきで、その場で指せます。',
     explorer: 'エクスプローラー',
@@ -1876,14 +1993,29 @@ export const ja: Traduction = {
     bothColoursAfter:
       '— 研究用の盤なので、相手は応じません。一手ずつ進めて、それぞれの枝の行き先を見ましょう。',
     stakesLink: 'クラブでよく指される{n}のオープニングの要点',
+    exactlyListed: 'この局面はそのまま登録されています。',
+    lastKnown: '最後に登録のある局面は{n}手目。定跡を外れました。',
+    startHint:
+      '盤上で最初の一手を指すか、一覧からオープニングを選んでください。どの枝にも名前とコードがあり、オープニングがはっきりしていくのが見えます。',
     unlisted: 'この局面は登録されていません。知られた手を指すか、オープニングを選んでください。',
     continuations: '定跡の続き',
     searchOpening: 'オープニングまたはECOコードを検索…',
+    searchAria: 'オープニングを検索',
     searchTitle: 'オープニングを検索',
+    searchHint:
+      '名前（シシリアン、フレンチ、クイーンズギャンビット）を入力するか、上でECOの巻を選んでください。',
+    datasetNote: 'データセット {source}、パブリックドメイン（CC0）。',
     bandBeginner: '入門',
     bandClub: 'クラブ',
     bandStrong: '強豪',
     whatIsPlayed: 'ここで指される手',
+    coverageBefore: '統計の対象は最初の',
+    coverageStrong: '{n}手',
+    coverageAfter: 'です。それ以降は局面がまれになりすぎ、割合に意味がなくなります。',
+    tooRare:
+      'このレベルでこの局面からの対局は40局未満。確かなことを言うには少なすぎます。もう踏みならされた道の外です。',
+    footer:
+      '{parties}局 · 対象{total}手のうち{coup}手目 · 2つ目の割合は手番側の得点率で、引き分けは0.5点。',
     masterGames: 'マスターの対局',
   },
 
@@ -1963,6 +2095,7 @@ export const ja: Traduction = {
     ratedSuffix: ' · レート戦',
     join: '参加',
     deleteGame: 'この対局を削除',
+    expired: '期限切れ',
     expiresIn: 'あと{temps}で期限切れ',
     online: 'オンライン',
     offline: 'オフライン',
@@ -1995,6 +2128,9 @@ export const ja: Traduction = {
     title: 'プロフィール',
     rating: 'レーティング',
     eloAndPeak: 'レート{elo}・最高{record}',
+    winsShort: '{n}勝',
+    drawsShort: '{n}分',
+    lossesShort: '{n}敗',
     provisional: '暫定',
     gamesPlayed: '対局',
     winRate: '勝ち',
@@ -2239,6 +2375,7 @@ export const ja: Traduction = {
     neuralUnavailable: '自然な音声が使えないため、端末の音声で読んでいます。',
     language: '言語',
     languageHint: '画面の言語です。レッスンと解説はフランス語か英語のままです。',
+    languageGroupLabel: '表示言語',
     languageCoverage: 'フランス語と英語は完全です。ほかの言語では、未訳の部分が英語で出ます。',
     account: 'アカウント',
     reset: '初期設定に戻す',
@@ -2248,6 +2385,7 @@ export const ja: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}、空き',
     pieces: {
       wp: '白のポーン',
       wn: '白のナイト',
@@ -2288,6 +2426,8 @@ export const ja: Traduction = {
     pieceRook: 'ルーク',
     pieceBishop: 'ビショップ',
     pieceKnight: 'ナイト',
+    pieceKing: 'キング',
+    piecePawn: 'ポーン',
     disconnect: '切断',
     upsideDown: '盤が逆向きですが、対応済みなのでそのままで大丈夫です。',
     noLeds: 'この盤にはライトがないため、直すマスをここに表示します。',
@@ -2320,6 +2460,7 @@ export const ja: Traduction = {
     seeTheMap: 'マップを見る',
     hello: 'こんにちは、{pseudo}さん',
     startCareer: 'キャリアを始める',
+    reviewPath: '歩んだ道を見直す',
     start: '始める',
     analyseAGame: '対局を解析する',
   },
@@ -2355,6 +2496,7 @@ export const ja: Traduction = {
     daysOne: '{n}日',
     alsoForYou: 'こちらもおすすめ',
     reviewLastGame: '最後の対局を振り返る',
+    reviewLastGameAgainst: '{adversaire} との対局を見直す',
   },
 
   daily: {
@@ -2531,7 +2673,43 @@ export const ja: Traduction = {
   },
 
   about: {
+    licence: '自由ソフトウェア · AGPL-3.0',
+    title: 'Le Coup Parfait について',
+    whatBefore: 'Le Coup Parfait は、指すためだけでなく',
+    whatStrong: '学ぶ',
+    whatAfter:
+      'ためのチェスのプラットフォームです。違いはひとつ。間違えたとき、数字を見せるだけでなく、何を見落としたかをチェスプレーヤーの言葉で伝えます。',
+    freeTitle: '無料の理由',
+    free1:
+      'ここには高くつくものがないからです。エンジンの Stockfish は自由で無料。オープニングとパズルのデータは Lichess が提供するパブリックドメイン。駒と音は自由なライセンス。音声はこのサーバーで動く自由なモデルか、お使いのOSのもので、有料サービスは通りません。',
+    free2:
+      '残るのはホスティングだけで、このアプリは控えめなマシンで動くように作られています。有料機能も、定額制も、1日の制限もありません。今後の予定もありません。',
+    dataTitle: 'データの扱い',
+    data1:
+      '追跡も、広告も、アクセス解析もありません。フォントはこのサーバーから配信します。IPアドレスをよそへ渡さないためです。それでも外に出るもの（Lichess のテーブルベースに送るエンドゲーム、対局の取り込み、AIアシスタント、通知）は使ったときだけで、詳細はプライバシーポリシーにあります。',
+    data2:
+      '設定はブラウザーに保存されます。アカウントを作ると、ユーザー名、パスワードのハッシュ、レーティング、対局、進み具合を保存します。メールアドレスは任意で、忘れたパスワードの再設定にだけ使います。アカウントはいつでも削除できます。',
+    privacyLink: 'プライバシーポリシーを読む',
     howTitle: 'しくみ',
+    how1: '2つのエンジンが協力します。ブラウザーでは WebAssembly 版の Stockfish が毎手すぐに意見を出し、どこにも何も送りません。サーバーではネイティブ版が全力で対局全体を解析します。',
+    how2Before: '解説は言語モデルではなく、',
+    how2Strong: '幾何学的アナライザー',
+    how2After:
+      'が書いています。このプロジェクトのために作られ、盤上のフォーク、ピン、スキュア、パスポーン、アウトポストなど約40のモチーフを見分けて文章にします。だから内容はいつも盤上で確かめられ、同じ局面なら必ず同じ解説になります。',
+    selfHostTitle: '自分でホストする',
+    selfHostBefore: 'コードは AGPL です。ダウンロードも、変更も、自宅での実行もできます。',
+    selfHostAfter:
+      'だけで動きます。むしろそれが想定した使い方です。自分と友だちのための、誰にも頼らない場所を。',
+    numbersTitle: '数字で見る',
+    openings: '名前のあるオープニング',
+    puzzles: 'タクティクスのパズル',
+    lessons: 'ガイドつきレッスン',
+    levels: '対戦相手のレベル',
+    personalities: '個性、それぞれの棋風',
+    chapters: 'キャリアの章',
+    words: 'やさしく説明した用語',
+    tablebases: '駒まで：完璧なエンドゲーム',
+    credits: '使用リソースのクレジットとライセンス',
   },
 
   lesson: {
@@ -2568,6 +2746,11 @@ export const ja: Traduction = {
     revisionBadge: '復習',
     revisionSilent: 'コーチは黙っています。記憶だけで手順を指しましょう。',
     revisionWatch: '見ていてください。この手は自動で進みます。',
+  },
+
+  lessonNew: {
+    appendixHeading: '付録',
+    appendixInline: '付録',
   },
 
   lessonExtra: {
@@ -2643,6 +2826,7 @@ export const ja: Traduction = {
     abandon: 'このトーナメントをやめる',
     playThisGame: 'この対局を指す',
     results: '結果',
+    simulatedTitle: '結果はレーティング差による抽選で決めました。対局は行われていません。',
     simulated: 'シミュレーション',
   },
 
@@ -2724,6 +2908,8 @@ export const ja: Traduction = {
     registered: '登録しました。予定の時刻に始まります。',
     takeABreak: '休憩する',
     paused: '休憩中。ポイントは残ります。',
+    scoring:
+      '勝ちは2点、引き分けは1点。2連勝目からは点が2倍。だから最後まで優勝のチャンスがあります。',
   },
 
   watch: {
@@ -2757,13 +2943,29 @@ export const ja: Traduction = {
     readOnly: '。観戦のみ：代わりに指すことはできません。',
   },
 
+  entetes: {
+    tournois: '今すぐコンピューターと。または、オンラインの人たちとアリーナで。',
+  },
+
   tools: {
+    clockBlurb: '2つの時計と加算時間。指したら自分の側をタップ。電子盤につなぐと棋譜も記録します。',
+    eloBlurb:
+      'レーティング、K係数、対局結果から、大会での増減とパフォーマンスを計算。FIDEの計算式です。',
     drawTitle: '抽選',
+    drawBlurb: '誰が白か、誰と誰が、どの順で指すか。みんなに見える抽選です。',
     arbiterTitle: '審判メモ',
+    arbiterBlurb: '触った駒、反則手、時間切れ、引き分けの申し出。FIDE規則の内容を1ページに。',
+    intro: '盤のまわりで役立つもの。本物の駒で、誰かと向かい合う対局のおともに。',
   },
 
   community: {
     title: 'コミュニティ',
+    leaderboardBlurb:
+      '誰がどのくらいの強さで指しているか。持ち時間ごとに順位があり、パズルは別に数えます。',
+    statsBlurb:
+      '対局が語るあなたの指し方。成績の悪いオープニング、合っている持ち時間、調子の悪い時間帯。',
+    intro:
+      'ほかのプレイヤーと、一緒にすること。比べたり、再会したり、対局があなたの指し方について語ることを見たり。',
   },
 
   misc: {
@@ -2774,6 +2976,7 @@ export const ja: Traduction = {
     alsoIn: '「{rubrique}」の他のページ',
     glossaryNotOurWord: 'ここでは「{mot}」という言葉は使いません。お探しの用語は{termes}です。',
     glossaryNoMatch: '「{mot}」に一致する用語はありません。',
+    loading3d: '3Dを読み込み中…',
     exitFullscreen: '全画面を終了',
     fullscreen: '全画面',
     dailyQuest: '今日のクエスト',
@@ -2812,16 +3015,20 @@ export const ja: Traduction = {
     undetailed: '内訳なし',
     footer:
       'Le Coup Parfait：AGPL-3.0 ライセンスのフリーソフトウェア。広告なし、追跡なし、データ販売なし。',
+    wholeSection: 'セクション全体を大きく表示',
   },
 
   quests: {
     left: '今日はあと {n} 件です。',
     leftOne: '今日はあと {n} 件です。',
+    doneToast: '+{xp} ポイント',
+    doneToastStreak: '+{xp} ポイント · 連続：{jours}',
     daily: '今日のチャレンジを解く',
     dailyAction: '手を探す',
     play: '対局する',
     win: '対局に勝つ',
     threePuzzles: '3問連続で解く',
+    threePuzzlesDetail: '1日に3問正解',
     solvePuzzles: '問題を解く',
   },
 
@@ -2831,6 +3038,7 @@ export const ja: Traduction = {
     lastMoveSecondsAgo: '最後の手は{n}秒前',
     lastMoveMinutesAgo: '最後の手は{n}分前',
     readMore: '続きを読む',
+    wholeSection: 'セクション全体を大きく表示',
     installTitle: 'Le Coup Parfaitをインストール',
     installIos:
       '共有ボタンをタップし、「ホーム画面に追加」を選びます。iPhone ではこれで通知も使えるようになります。',
@@ -2898,10 +3106,69 @@ export const ja: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: '管理者アカウントはここからは削除できません。',
+    deleteAccountWrongName: 'ユーザー名が一致しません。',
+    deleteAccountWrongPassword: 'パスワードが違います。',
+    unreadable: 'リクエストを読み取れません。',
+    signInRequired: 'ログインが必要です。',
+    notFound: '見つかりません。',
+    unavailable: '利用できません。',
+    actionFailed: '操作できません。',
+    saveFailed: '保存できません。',
+    accountNotFound: 'アカウントが見つかりません。',
     passwordTooShort: 'パスワードが短すぎます（8文字以上）。',
+    gameNotFoundOrRated: '対局が見つからないか、レート対局です。レート対局は消せません。',
+    noMoveToAnalyse: '解析する手がありません。',
+    gameTooLongAnalysis: '対局が長すぎます（最大300プライ）。',
+    tooManyRequests: 'リクエストが多すぎます。数分後にもう一度お試しください。',
+    tooManyResends: '再送が多すぎます。数分後にもう一度お試しください。',
+    tooManyAttempts: '試行回数が多すぎます。数分後にもう一度お試しください。',
+    tooManyInvites: '招待の送信が多すぎます。数分後にもう一度お試しください。',
+    noAddressOnFile: '登録されたアドレスがありません。',
+    noMailYet: 'このサーバーはまだメールを送れません。',
+    nameAndPasswordRequired: 'ユーザー名とパスワードが必要です。',
+    accountsDown: 'アカウントのサービスが利用できません。アカウントなしで対局を続けられます。',
+    leaderboardDown: 'ランキングは一時的に利用できません。',
     gameNotFound: '対局が見つかりません。',
+    notYourTurn: 'あなたの番ではありません。',
     illegalMove: '反則手です。',
+    gameFinished: 'この対局は終わっています。',
+    gameCorrupt: 'この対局はもう読み込めません。保存された手が壊れています。',
+    gameChanged: 'その間に対局が変わりました。指す前に再読み込みしてください。',
+    friendUnknownUser: 'この名前の人はいません。',
+    friendSelf: '自分と友だちになるのは難しいです。',
+    friendAlready: 'すでにつながっています。',
+    analysisRefused: '解析サーバーがリクエストを拒否しました。',
+    analysisTimeout: '解析が時間切れになりました。',
+    analysisUnreachable: '解析サーバーに接続できません。解析はブラウザーで、浅めの深さで続きます。',
+    verifyLinkExpired: 'リンクの期限が切れています。プロフィールから新しいものを申請してください。',
+    verifyLinkUnknown: 'このリンクに対応するものがありません。すでに使われたのかもしれません。',
+    providerRefused: '提供元がリクエストを拒否しました。',
+    notInYourList: 'この人はアドレス帳にいません。',
+    playerNotFound: 'プレイヤーが見つかりません。',
+    dailyUnavailable: '今日の挑戦は利用できません。',
     noPuzzle: 'パズルはまもなく戻ります。少し待ってお試しください。',
+    pickAName: 'ユーザー名を選んでください。',
+    inviteMatchesNobody: 'この招待リンクは誰のものでもありません。',
+    gameNotSaved: '対局は保存されていません。',
+    challengeGoneOrExpired: '挑戦が見つからないか、期限切れです。',
+    challengeNotFound: '挑戦が見つかりません。',
+    chapterNotFound: '章が見つかりません。',
+    studyNotFound: 'スタディが見つかりません。',
+    requestTooLarge: 'リクエストが大きすぎます。',
+    invalidName: '無効な名前です。使えるのは文字、数字、ハイフン、アンダースコアだけです。',
+    directoryDown: '名簿が利用できません。',
+    gameServerDown: '対局サーバーに接続できません。',
+    pushFailed: '送信できませんでした。スマートフォンの設定で通知を確認してください。',
+    notificationsUnconfigured: 'このサーバーでは通知が設定されていません。',
+    deviceNotSubscribed: 'この端末は登録されていません。',
+    gameTooLong: '対局が長すぎます。',
+    profilesDown: 'プロフィールのサービスが利用できません。',
+    puzzlesDown: 'パズルのサービスが利用できません。',
+    statsUnavailable: '統計は利用できません。',
+    tournamentNotFound: 'トーナメントが見つかりません。',
+    tournamentGoneOrOver: 'トーナメントが見つからないか、終了しています。',
+    neuralVoiceUnavailable: 'ニューラル音声は利用できません。',
   },
 
   motifs: {
@@ -2980,14 +3247,379 @@ export const ja: Traduction = {
 
   niveaux: {
     debutant: '入門',
+    apprenti: '見習い',
     club: 'クラブ',
     confirme: '上級',
     fort: '強豪',
+    expert: 'エキスパート',
+  },
+
+  rangs: {
+    poulain: '子馬',
+    cavale: '駿馬',
+    eclaireur: '斥候',
+    francTireur: '狙撃手',
+    stratege: '戦略家',
+    maitre: '駿馬の達人',
+  },
+
+  axes: {
+    capture: {
+      attire: '駒を取ること',
+      repousse: '取れる駒を見送ること',
+    },
+    check: {
+      attire: 'チェックをかけること',
+      repousse: 'チェックを避けること',
+    },
+    pawnPush: {
+      attire: 'ポーンを進めること',
+      repousse: 'ポーンを動かさないこと',
+    },
+    development: {
+      attire: '駒を展開すること',
+      repousse: '展開をおろそかにすること',
+    },
+    sacrifice: {
+      attire: '駒を捨てること',
+      repousse: '捨て駒をすべて断ること',
+    },
+    quiet: {
+      attire: '静かな手を指すこと',
+      repousse: '決して静かにしないこと',
+    },
   },
 
   arbitrage: {
+    title: '審判の早見表',
+    intro:
+      '大会で起こる場面と、FIDEチェス競技規則2023年版の定め。大会規定が細部を決めている場合はそちらが優先。迷ったら時計を止めて審判を呼ぶこと。',
+    sections: '項目',
+    disclaimer:
+      'これは要約で、正式な文章ではない。効力があるのは現行のFIDE競技規則で、各大会が独自の規定を加えることもある。',
+    paceSlow: '長時間',
     paceRapid: 'ラピッド',
     paceBlitz: 'ブリッツ',
+    'touche-joue': {
+      titre: 'タッチムーブ',
+      p1: '意図して触れた駒は、自分の駒なら動かし、相手の駒なら取らなければならない。合法手がある場合に限る。',
+      p2: '駒を直すときは、触る前に「直します」と言う。自分の手番のときだけ。',
+      p3: '駒をマスに置いて手を離すと着手、時計を押すと完了。その間も取り消しはできない。',
+      p4: 'キャスリングはキングから触るか、キングとルークを同時に触る。先にルークに触れたら、その手ではそのルークでキャスリングできず、動かすことになる。',
+      p5: '着手は片手で行い、同じ手で時計を押す。',
+    },
+    'coup-illegal': {
+      titre: '反則手',
+      p1: 'チェックの放置、駒の動きの誤り、できないキャスリング、忘れたプロモーション。着手前の局面に戻し、触れた駒にはタッチムーブを適用する。',
+      p2: '完了した反則手の1回目は、相手に2分追加。同じ対局者の2回目は負け。相手がメイトできないなら引き分け。',
+      p3: '気づいた時点で、数手あとでも、その前の局面に戻す。',
+      p4: '相手が次の手を指すまでに限る。その後は反則手が有効となり、対局は続く。',
+      p5: 'キングは決して取れない。キングを取るのは勝ちではなく反則手。',
+      p6: '両手で指すことや、指さずに時計を押すことは、反則手として罰せられる。',
+    },
+    pendule: {
+      titre: '時計と時間切れ',
+      p1: '時間切れは負け。ただし相手がどんな合法手の連続でもメイトできないなら引き分け。',
+      p2: '審判が時間切れを確認し、宣言する。',
+      p3: '各盤に審判がいない場合は対局者が申し立てる。審判からは指摘しない。',
+      p4: '両者とも時間切れで、どちらが先か不明なら、最後の時間帯では引き分け。ラピッドとブリッツでは常に引き分け。',
+      p5: '指す前に時計を押さない。指を置いたままにしない。持ち上げない。たたかない。',
+      p6: '審判を呼ぶときは両方の時計を止める。ほかの理由では止められない。',
+    },
+    nulle: {
+      titre: '引き分け：提案、申請、確認',
+      p1: '提案は、自分の手を指したあと、時計を押す前に。相手は口頭で受け、指せば拒否。くり返しの提案は妨害として罰せられる。',
+      p2: '3回同形：同じ局面、同じ手番、同じキャスリングとアンパッサンの権利が3回。連続でなくてよい。',
+      p3: '50手：両者50手ずつ、駒を取らず、ポーンも動かさない。',
+      p4: '申請は、手番の対局者がその局面になる手を書き、指さずに時計を止め、審判を呼ぶ。正しければ引き分け。誤りなら相手に2分、書いた手を指すこと。',
+      p5: '申請がなくても、5回目の同形、または駒取りもポーンの手もない75手で、審判が引き分けを宣言する。',
+      p6: 'デッドポジション：もうだれもメイトできない（キングのみ、キングとビショップ、キングとナイト）。その場で引き分け。あとで時間切れになっても同じ。',
+      p7: 'ここオンラインでは、3回同形と50手ルールは申請なしで自動的に適用。時間切れには6.9条の例外があり、相手がもうメイトできないなら引き分け。',
+    },
+    'coups-speciaux': {
+      titre: 'キャスリング、プロモーション、アンパッサン',
+      p1: 'キングかルークがすでに動いた場合、キングがチェックされている場合、攻撃されたマスを通るか、そこに着く場合はできない。ルークは攻撃されていても、攻撃されたマスを通ってもよい。',
+      p2: 'プロモーションは必須で、駒は自由。クイーンとは限らない。新しい駒がマスに触れた時点で決まる。',
+      p3: '逆さのルークはルーク。欲しい駒がなければ、時計を止めて審判に頼む。',
+      p4: 'アンパッサンは、ポーンが2マス進んだ直後の手でだけできる。',
+    },
+    notation: {
+      titre: '棋譜を書く',
+      p1: '1手ごとに、読みやすく、代数式で、自分と相手の手を書く。指す前に書くのは禁止。引き分けの申請は例外。',
+      p2: '残り5分未満で、30秒以上の加算がなければ、書くのをやめてよい。時間制限を過ぎたら棋譜を埋める。',
+      p3: '棋譜を書く義務はない。',
+      p4: '棋譜用紙は主催者のもの。終局後、両者が結果を書いて署名する。',
+    },
+    telephone: {
+      titre: '電話、退席、ふるまい',
+      p1: '電話や通信できる機器は対局場で禁止。電源を切り、かばんに入れ、手の届かない所なら認める規定もある。',
+      p2: '電話が鳴る、または触ると負け。より軽い罰則があればそれに従う。相手の勝ち、メイトできないなら引き分け。',
+      p3: '手番の対局者は対局場を離れない。審判の許可なしにはだれも離れない。',
+      p4: 'メモ、会場での検討、第三者の助言、相手の妨害はすべて禁止。審判に従わないこと自体が違反。',
+    },
+    resultat: {
+      titre: '遅刻、投了、結果',
+      p1: '遅刻の許容時間は大会規定による。FIDEの標準は0分、フランスの規定では30分か1時間が多い。過ぎれば、審判が別に決めないかぎり不戦敗。',
+      p2: '合法手なら、メイトは指した瞬間に対局を終える。その後の時間切れは影響しない。',
+      p3: '投了は口で言う。キングを倒す、手を差し出すだけでは結果にならない。告げてから書く。',
+      p4: '審判の罰則、軽い順に：警告、相手への時間追加、時間の減算、負け、大会からの除外。',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: '1局を最後まで指す',
+      promesse:
+        '駒の動かし方はもう知っている。負ける原因はまだ戦略ではなく、忘れたルールや、勝っているのに決めきれない対局だ。',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'みんなが忘れる3つのルール',
+          pourquoi:
+            'キャスリング、アンパッサン、プロモーションは、このレベルではほかのすべてを合わせたより多くの対局を決める。アンパッサンを反則だと思うと、ポーンを失い、相手がずるをしたと思い込む。',
+        },
+        'mater-avec-roi': {
+          titre: 'キングとルークでメイト',
+          pourquoi:
+            'いちばんよく出てくるのに、勝ち方を知らない終盤。大差なのに50手ルールで引き分け、は実際に起こる。10分で防げる。',
+        },
+        'mater-avec-la': {
+          titre: 'ステイルメイトにせずクイーンでメイト',
+          pourquoi: 'クイーン得からのステイルメイトは定番の失敗。避ける方法は1つ、いつも同じ。',
+        },
+        'combien-vaut-chaque': {
+          titre: '駒の価値',
+          pourquoi:
+            '「交換だから」とルークをナイトに換えると、ポーン2つの損。点数は勘ではなく、一度覚えるもの。',
+        },
+        'reconnaitre-un-mat': {
+          titre: '1手メイトを見つける',
+          pourquoi:
+            '計画を探す前に、そこにあるメイトを見つけること。いちばん早く身につく練習でもある。50局面で、目が勝手に見つける。',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: 'もう駒をただで渡さない',
+      promesse:
+        '対局を最後まで指せて、メイトもできる。いま点を失う原因は単純だ。攻撃されているマスに駒を残し、形勢がひっくり返る。',
+      leviers: {
+        'voir-ce-qui': {
+          titre: '取られそうな駒を見る',
+          pourquoi:
+            'この段階では、対局の多くを決めるのはコンビネーションではなく守りのない駒だ。数百点の価値がある唯一の反射。',
+        },
+        'la-fourchette-de': {
+          titre: 'ナイトのフォーク',
+          pourquoi:
+            '初心者がいちばん見落とすのがナイトの動きで、罰もいちばん重い。このレベルでは3局に1局をフォークが決める。',
+        },
+        'les-quatre-mats': {
+          titre: 'はまりやすい4つのメイト',
+          pourquoi:
+            'スカラーズ、フールズ、レガル、シリング。最初の10局で全部食らい、何が起きたか分からない。知っていれば考えずに防げる。',
+        },
+        'le-mat-du': {
+          titre: 'バックランクメイト',
+          pourquoi:
+            'キャスリングしたキングの前にポーンが3つ、最下段に入るルーク。どのレベルでもいちばん多いメイト。',
+        },
+        'les-trois-principes': {
+          titre: 'オープニングの3原則',
+          pourquoi:
+            '定跡は不要。ポーンを中央へ、駒を外へ、キングを安全に。この3つで、10手目に負けていることはなくなる。',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: '相手の準備を見抜く',
+      promesse:
+        'もう駒をただで渡さない。足を引っぱるのは、自分の手ばかり見て相手の手を見ないこと。いちばん高くつくのは、来るのが見えなかった戦術だ。',
+      leviers: {
+        'le-clouage': {
+          titre: 'ピン',
+          pourquoi:
+            'キングの前の駒は動けず、だれからも攻撃される。1000点前後で、名前も知らないままいちばん食らうモチーフ。',
+        },
+        'l-attaque-a': {
+          titre: 'ディスカバードアタック',
+          pourquoi: '別の駒のラインを開く手。1手で2つの狙い。見たことがなければ防げない。',
+        },
+        'le-memo-avant': {
+          titre: '毎手の前の確認',
+          pourquoi:
+            '4つの質問、10秒。何が変わったか、何を狙われているか、何を浮かせるか、この手は成り立つか。1000と1300の測れる差がこれ。',
+        },
+        'le-mat-en': {
+          titre: '2手メイト',
+          pourquoi: '強制された2手先を読む。計算を教える練習で、メイトのない局面でも役に立つ。',
+        },
+        'les-quatre-erreurs': {
+          titre: 'オープニングの4つの定番ミス',
+          pourquoi:
+            '早すぎるクイーン、同じ駒を2回、端のポーン、忘れたキャスリング。どの癖も1局につき1テンポの損。',
+        },
+      },
+    },
+    'un-plan': {
+      nom: '計画を持って指す',
+      promesse:
+        '戦術は両者の分まで見えている。問題は別だ。取るものがないと何をすべきか分からず、相手のミスを待ってしまう。',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'オープンファイル',
+          pourquoi:
+            '静かな中盤の最初の問い、ルークはどこへ？ 答えはほぼいつも同じで、ポーンの形から読み取れる。',
+        },
+        'l-avant-poste': {
+          titre: 'アウトポスト',
+          pourquoi:
+            'どのポーンにも攻撃されないマスのナイトは、位置の悪いルークより価値がある。対局を本当に変える最初の戦略的な考え。',
+        },
+        'les-enjeux-de': {
+          titre: 'オープニングの狙い',
+          pourquoi:
+            '11手目に何を目指すか分からなければ、10手の定跡は役に立たない。計画は1つのオープニングにつき3文で足りる。',
+        },
+        'eliminer-le-defenseur': {
+          titre: '守りの駒を消す',
+          pourquoi: '計画のための戦術。すべてを支える駒を取り除けば、陣形は勝手に崩れる。',
+        },
+        'la-securite-du': {
+          titre: '両者のキングの安全',
+          pourquoi:
+            '相手のキングをいつ攻めるか、自分のキングがいつ危ないかを知ること。早すぎる攻めは、逃した攻めより高くつく。',
+        },
+      },
+    },
+    technique: {
+      nom: '勝ち切る、守り切る',
+      promesse:
+        '計画をもって指し、不意も打たれない。足りないのは技術だ。勝ちの局面が引き分けになり、終盤は勘で指している。',
+      leviers: {
+        'l-opposition': {
+          titre: 'オポジション',
+          pourquoi: 'これなしでは、どのポーン終盤も勝てず守れない。1レッスンで覚え、一生使える。',
+        },
+        'la-regle-du': {
+          titre: '正方形のルール',
+          pourquoi:
+            'キングがポーンに追いつくか、ひと目で分かる。6手の計算の代わりになり、絶対に外れない。',
+        },
+        'les-finales-objectif': {
+          titre: '目標つきの終盤',
+          pourquoi:
+            '分類された3568局面。目標（勝つ、または引き分けを守る）が示され、コンピューターが最善で守る。この段階でいちばん効く練習。',
+        },
+        'le-sacrifice-qui': {
+          titre: '計算できるサクリファイス',
+          pourquoi:
+            '1600前後では、見逃すサクリファイスより、悪いサクリファイスのほうが多い。捨てる前に確かめることを学ぶ。',
+        },
+        'le-roi-devient': {
+          titre: 'キングも戦力になる',
+          pourquoi: '終盤ではキングが攻める。ここで止まる人は癖でキングを隠し、毎手テンポを失う。',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: '進む前に防ぐ',
+      promesse:
+        '技術も計画もある。2200までに足りないのは、自分の狙いだけでなく相手の狙いに対しても指すこと、そして勝ちの対局を二度と落とさないこと。',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'スキュアとX線攻撃',
+          pourquoi:
+            '上のレベルでも高くつくモチーフ。駒越しに効くので、時間に追われると確かめにくい。',
+        },
+        'le-zugzwang': {
+          titre: 'ツークツワンク',
+          pourquoi:
+            '多くの終盤で唯一の勝ち方。相手は指さなければならず、どの手も悪くなる。偶然見つけるものではなく、準備するもの。',
+        },
+        'relire-ses-propres': {
+          titre: '自分の対局を読み返す',
+          pourquoi:
+            'ここでは一般的なレッスンの効果は小さい。直すべきことは人それぞれで、読める場所は自分の対局だけだ。',
+        },
+        'les-positions-ou': {
+          titre: 'すべてが守られた局面',
+          pourquoi:
+            '戦略的なサクリファイスと長期の攻め。戦術がないときに残るもの。1900より上の点はそこで取る。',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: '駒を浮かせない',
+      consigne:
+        '毎手の前に自分の駒を見回しましょう。どれが、何に攻撃されているか。答えが出るまで指しません。',
+      aRegarder: '解説が浮き駒の話をするたび、自分のでも相手のでも、テーマが現れています。',
+    },
+    fourchettes: {
+      nom: 'フォーク',
+      consigne:
+        'ナイトが2つの駒を同時に狙えるマスを探しましょう。自分の駒も相手の駒も。クイーンやポーンもフォークをします。',
+      aRegarder: '同じ色のマスにいて、ナイトの一跳びの距離にある駒のペアを見つけましょう。',
+    },
+    clouages: {
+      nom: 'ピンとスキュア',
+      consigne:
+        '自分の大駒を相手の駒と同じ線に並べ、自分のキングやクイーンの前に駒を並べるのは避けます。',
+      aRegarder: '相手のキングとクイーンがいる斜めと縦の線。ピンはそこで生まれます。',
+    },
+    couloir: {
+      nom: '最下段',
+      consigne:
+        '両方の最下段を見張りましょう。相手側は侵入のため、自分側は閉じ込められないため。早めにキングの逃げ道を。',
+      aRegarder: '大駒の交換のたびに、8段目を支配しているのは誰か考えましょう。',
+    },
+    developpement: {
+      nom: 'すべての駒を出す',
+      consigne:
+        '中央にポーンを1つ、それから毎手新しい駒を。全部が出て、キングが安全になるまで。同じ駒は2度動かしません。',
+      aRegarder:
+        '10手目に展開した駒を数えましょう。8つなら上出来。4つなら、次回のテーマもこれです。',
+    },
+    colonnes: {
+      nom: 'オープンファイル',
+      consigne:
+        'ポーンのない縦の線を見つけてルークを置きます。次に2つ目をその後ろに置き、7段目へ侵入します。',
+      aRegarder: 'ポーン構造。オープンファイルはもうそこに描かれていて、計算はいりません。',
+    },
+    'avant-poste': {
+      nom: 'アウトポスト',
+      consigne:
+        '相手のポーンが攻撃できない前方のマスを探し、ナイトを据えます。最後までそこに残ります。',
+      aRegarder: '相手の遅れたポーンの前のマスと、相手の構造が完全に手放したマス。',
+    },
+    'roi-expose': {
+      nom: 'キングを攻める',
+      consigne:
+        '攻める前に、攻め駒と守り駒を数えましょう。3対2なら十分、2対3は決してうまくいきません。',
+      aRegarder: 'ポーンの囲い。キングの前にマスが開いた瞬間、テーマが現れます。',
+    },
+    'pion-passe': {
+      nom: 'パスポーン',
+      consigne:
+        '多数のある側でパスポーンを作り、進め、後ろにルークを置きます。相手のパスポーンはナイトで止めましょう。',
+      aRegarder: 'クイーンが消えたら、両翼のポーンを数えましょう。多いほうが、指すべき側です。',
+    },
+    'deux-faiblesses': {
+      nom: '2つの弱点の原則',
+      consigne: 'まず1つ目の弱点を固定し、反対側に2つ目の戦線を開きます。相手は両方を守れません。',
+      aRegarder: '両者の孤立ポーン、ダブルポーン、遅れたポーン。固定すべき弱点はこれです。',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: '簡素で現代的。',
+    },
+    'pieces-rhos': {
+      note: '平塗りの色、パブリックドメイン。',
+    },
   },
 
   memo: {
@@ -3014,21 +3646,69 @@ export const ja: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: '駒の価値',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'バックランクメイト',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: '捕まった駒',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'オープンファイル',
+      },
+      'avant-poste': {
+        title: 'アウトポスト',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: 'キングも戦力になる',
+      },
+      opposition: {
+        title: 'オポジション',
+      },
+      'regle-du-carre': {
+        title: '正方形のルール',
+      },
+      'pion-passe': {
+        title: 'パスポーン',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'ピン',
+      },
+      decouverte: {
+        title: 'ディスカバードアタック',
+      },
+      'elimination-defenseur': {
+        title: '守りの駒を消す',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — チェスを学び、指し、上達する',
+    ogTitle: 'Le Coup Parfait — ようやくわかるチェス',
     androidApp: 'Androidアプリ',
+    privacy: 'プライバシーポリシー',
     deleteAccount: 'アカウントを削除',
     installDesktop: 'パソコンにインストール',
     about: 'このサイトについて',
     admin: '管理',
     friends: 'フレンド',
     analysis: '対局を解析する',
+    sharedAnalysis: '解析済みの対局',
+    listen: 'カリキュラムを聴く',
     learn: '学ぶ',
     levelTest: 'レベルテスト',
     tier: 'あなたの段階',
@@ -3041,17 +3721,27 @@ export const ja: Traduction = {
     credits: 'クレジットとライセンス',
     editor: '局面エディター',
     train: 'トレーニング',
+    study: 'スタディ',
     studies: 'スタディ',
     endgames: 'エンドゲーム',
     glossary: '用語集',
+    opponents: '人工の対戦相手',
+    playFriend: '誰かと対局',
+    playLichess: 'Lichess のプレーヤーと対局',
     play: '対局',
+    local: '同じ画面で',
     computer: 'コンピューターと対局',
     computerDesc: '25段階。はじめの一手からグランドマスターまで。',
+    liveGame: 'ライブ対局',
+    lesson: '指導対局',
     watch: '対局を観る',
+    watchSomeone: '{pseudo}の対局',
     forgotten: 'パスワードを忘れた',
     elo: 'レーティング計算機',
+    arbitration: '審判の早見表',
     tools: 'ツール',
     draw: '抽選',
+    stakes: 'オープニングの狙い',
     openings: 'オープニング',
     more: 'その他',
     settings: '設定',
@@ -3060,8 +3750,10 @@ export const ja: Traduction = {
     duel: 'パズル対決',
     reset: '新しいパスワード',
     stats: '統計',
+    tournament: 'トーナメント',
     tournaments: 'トーナメント',
     computerTournament: 'コンピューターとのトーナメント',
+    verify: 'アドレスの確認',
     vision: '盤の見え方',
     lessonNotFound: 'レッスンが見つかりません',
   },
@@ -3075,31 +3767,48 @@ export const ja: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo}さんから挑戦です',
+    unrecognisedFormat: '形式を認識できません',
     paste: '貼り付け',
     asImage: '画像',
     flip: '反転',
     clear: '空にする',
     remove: '削除',
+    toMove: '手番',
+    beforeEachMove: '毎回指す前に',
+    except: '例外：',
+    syllabus: 'カリキュラム',
     refresh: '更新',
     chapter: '章',
     undo: '元に戻す',
     options: 'オプション',
     seeMyTier: '自分の段階を見る',
+    whichGames: '表示する対局',
     watch: '観戦',
     back: '戻る',
     startPosition: '初期局面',
+    aNameAndPassword: 'ユーザー名とパスワード',
+    freeNoEmail: '無料、メール不要',
+    playArrow: 'プレイ →',
     nextMove: '次の手',
     toEnd: '最後',
     capturedPieces: '取った駒',
     send: '送信',
     goDeeper: 'もっと詳しく',
+    service: 'サービス',
     load: '読み込む',
+    mainNav: 'メインナビゲーション',
     sections: 'セクション',
     needsAccount: 'アカウントが必要',
+    quickNav: 'クイックナビゲーション',
+    secondaryLinks: 'その他のリンク',
+    erase: '消去',
     invitation: '招待',
+    notification: '通知',
     giveUp: 'あきらめる',
     reset: 'リセット',
     analyse: '解析',
+    goPlay: '対局へ',
+    deadLinkShort: '使えないリンク',
     newRecord: '新記録！',
     show: '表示',
     hide: '隠す',
@@ -3112,6 +3821,14 @@ export const ja: Traduction = {
     doorComputer: 'コンピューターと対戦',
     createAccount: 'アカウントを作成',
     community: 'コミュニティ',
+    communityIntro:
+      'ほかのプレイヤーと、一緒にすること。比べたり、再会したり、対局があなたの指し方について語ることを見たり。',
+    leaderboardBlurb:
+      '誰がどのくらいの強さで指しているか。持ち時間ごとに順位があり、パズルは別に数えます。',
+    friendsBlurb:
+      'あなたのアドレス帳。オンラインの人、挑戦してきた人、まだアカウントのない人に送る招待リンク。',
+    statsBlurb:
+      '対局が語るあなたの指し方。成績の悪いオープニング、合っている持ち時間、調子の悪い時間帯。',
     serverDown: 'サーバーに接続できません。',
     changeAvatar: 'アバターを変更',
     pickAvatar: 'アバターを選ぶ',
@@ -3124,10 +3841,18 @@ export const ja: Traduction = {
     replayAnswer: '回答をもう一度聞く',
     askPlaceholder: '質問を入力…',
     askAboutPosition: 'この局面について質問する',
+    driverChessnutUsb: 'Chessnut（ケーブル接続）',
+    driverChessnutUsbModels: 'Air, Air+, Pro（試験的）',
+    driverMillenniumUsb: 'Millennium（ケーブル接続）',
+    driverMillenniumUsbModels: 'ChessLink（USB接続）',
+    driverPegasusModels: '駒の有無を検知、LED付き',
+    driverDgtModels: 'e-Board, Smart Board, USB-C（LEDなし）',
     noBluetooth: 'このブラウザーは Bluetooth に対応していません。',
     noHid: 'このブラウザーは WebHID に対応していません。',
     noSerial: 'このブラウザーは Web Serial に対応していません。',
+    noStreams: 'シリアルポートで読み書きができません。',
     connectFailed: '接続できません。',
+    gattFailed: 'GATT接続に失敗しました。',
     noCardChosen: '盤が選ばれていません。',
     cardDisconnected: '盤の接続が切れました。',
     cardDisconnectedWhy: '盤の接続が切れました：{raison}',
@@ -3162,6 +3887,8 @@ export const ja: Traduction = {
     maiaDown: 'Maia に接続できません。',
     engineCouldntPlay:
       'エンジンが指せませんでした。もう一度試すか、ページを再読み込みしてください。',
+    unreadableResponse: '提供元の応答を読み取れません。',
+    noStream: '提供元からストリームが返りませんでした。',
     evalOverTime: '対局中の評価の推移',
     previousMove: '前の手',
     seeYouSoon: 'またね！',
@@ -3178,6 +3905,91 @@ export const ja: Traduction = {
     askEngineConfirm: 'エンジンに最善手を尋ねますか？\n\n相手には対局チャットで通知されます。',
   },
 
+  catalog: {
+    setStauntonHint: '1849年からの大会標準。',
+    setMeridaHint: 'くっきりした輪郭で、小さくても見やすい。',
+    setAlphaHint: 'どっしりした形。余計な飾りはなし。',
+    setChessnutHint: '簡素で現代的。',
+    setFantasy: '幻想',
+    setFantasyHint: '彫刻のような立体感、やわらかな影。',
+    setCeltic: 'ケルト',
+    setCelticHint: '組みひも模様と彫り線。',
+    setSpatial: 'スペース',
+    setSpatialHint: '遠近感のある未来的な形。',
+    setRhosHint: '平塗りの色、パブリックドメイン。',
+    setPixelHint: '8ビットの盤へのオマージュ。',
+    setLetter: '文字',
+    setLetterHint: '頭文字だけ。最高の見やすさ。',
+    boardAurore: 'オーロラ',
+    boardNoyer: 'ウォールナット',
+    boardMarbre: '大理石',
+    boardArdoise: 'スレート',
+    boardMousse: '苔',
+    boardPapier: '紙',
+    boardNeon: 'ネオン',
+    boardSepia: 'セピア',
+    matIvory: '象牙',
+    matMarble: '大理石',
+    matGlass: 'ガラス',
+    colClassic: '象牙と黒檀',
+    colClassicHint: '本物の大会用セットの色。',
+    colPure: '白と黒',
+    colPureHint: '最大のコントラストで、迷いなし。',
+    colWood: 'メープルとウォールナット',
+    colWoodHint: '2種類の木、あたたかい色。',
+    colMarble: '大理石',
+    colMarbleHint: '冷たく石のように。',
+    colTheme: 'テーマに合わせる',
+    colThemeHint: '駒が盤の色になります。',
+    colCustom: 'カスタム',
+    colCustomHint: '2つの色を自分で選びます。',
+    careerGate: 'キャリアにはアカウントが必要です',
+    careerGateWhy: '12の章と、残り続ける進み具合。タブを閉じて消えてしまっては意味がありません。',
+    careerGain1: '星、階級、実績が残ります',
+    careerGain2: 'どの端末でも前回の続きから',
+    careerGain3: '章ごとに、本当の実力に合わせた相手',
+    tourneyGate: 'トーナメントにはアカウントが必要です',
+    tourneyGateWhy:
+      'アリーナは何ラウンドも組み合わせを作ります。対局の合間にあなたを見つけられなければなりません。',
+    tourneyGain1: 'アリーナを作り、ほかのプレイヤーを登録',
+    tourneyGain2: 'ラウンドをまたいで続く順位',
+    tourneyGain3: 'コンピューター相手のひとり大会、順位表つき',
+    friendsGate: '友だちリストにはアカウントが必要です',
+    friendsGateWhy: '友だちはユーザー名で見つけ合います。まず名前が必要です。',
+    friendsGain1: 'リンクなしで、ワンクリックで挑戦',
+    friendsGain2: '誰がオンラインで、誰が手を待っているかがわかる',
+    friendsGain3: 'あなたの名前の招待リンク',
+    corrGate: '通信対局にはアカウントが必要です',
+    corrGateWhy:
+      '何日も続く対局は、戻るたびにあなたを見分けなければなりません。でないと最初にタブを閉じた時点で失われます。',
+    corrGain1: '自分のペースで、いくつもの対局を同時に',
+    corrGain2: 'どこで自分の番かを教えるカウンター',
+    corrGain3: '手と手の間に何も開いておかなくていい',
+    statsGate: '統計にはアカウントが必要です',
+    statsGateWhy:
+      '保存した対局から計算します。アカウントがなければ、どの対局も誰のものでもありません。',
+    statsGain1: '対局ごとの正確度と推定レーティング',
+    statsGain2: 'よく指すオープニングとその成績',
+    statsGain3: '一番点を失っている局面の段階',
+    studiesGate: 'スタディにはアカウントが必要です',
+    studiesGateWhy:
+      'スタディはあなたのもので、次に来たときも残っています。持ち主がわからなければなりません。',
+    studiesGain1: '注釈つきの局面を保存して続きから',
+    studiesGain2: '変化をコメントごと保存',
+    dailyGate: '今日の挑戦にはアカウントが必要です',
+    dailyGateWhy: '全員に同じ局面、1日1回。連続記録は時間をかけて数えるものです。',
+    dailyGain1: '連続日数と自己記録',
+    dailyGain2: 'その日の目標とポイント',
+    dailyGain3: 'ふつうのパズルは、これまでどおり自由で無制限',
+  },
+
+  announce: {
+    fromTeam: 'チームからひとこと',
+    forYou: 'あなたへのメッセージ',
+    signed: '{auteur} より',
+    dismiss: 'このメッセージを閉じる',
+  },
+
   admin: {
     title: '管理',
     tabTools: 'ツール',
@@ -3187,6 +3999,7 @@ export const ja: Traduction = {
     tryAgain: '少し後でもう一度お試しください。',
     serverDown: 'サーバーに接続できません。',
     modeComputer: 'コンピューターと対局',
+    modeTournament: 'トーナメント',
     modeCorrespondence: '通信対局',
     paceRapid: 'ラピッド',
     paceClassical: 'クラシカル',
@@ -3197,6 +4010,7 @@ export const ja: Traduction = {
     statusStalemate: 'ステイルメイト',
     filterAll: 'すべて',
     filterOnline: 'オンライン',
+    actionImpossible: '操作できません。',
     search: '探す',
     online: 'オンライン',
     gamesCount: '{n}局',
@@ -3210,9 +4024,49 @@ export const ja: Traduction = {
   },
 
   parts: {
+    avatarChess: 'チェス',
+    avatarChessHint: 'ゲームの駒。テーマに合わせて。',
+    avatarAnimals: '動物',
+    avatarAnimalsHint: '小さくしても一番見分けやすい。',
+    avatarCreatures: '空想の生き物',
+    avatarCreaturesHint: '空想が好きな方に。',
+    avatarNature: '自然',
+    avatarNatureHint: 'シンプルで見やすく、控えめ。',
+    avatarObjects: 'もの',
+    avatarObjectsHint: 'マスコットではない、ちょっとした個性。',
     checkmate: 'チェックメイト',
+    gains: '{n}点の得',
+    gainsOne: '{n}点の得',
+    loses: '{n}点の損',
+    losesOne: '{n}点の損',
     evenTrade: '対等な交換',
     safeSquare: '安全なマス',
+    withCheck: ' · チェック',
+    defaultVoice: '標準の音声',
+    systemDefaultVoice: 'システム標準の音声',
+    neuralDown: 'ニューラル音声サーバーが応答しません。',
+    engineSlow: 'エンジンの起動に時間がかかりすぎています。',
+    engineStopped: 'エンジン停止',
+    engineNotStarted: 'エンジン未起動',
+    analysisCancelled: '解析を中止しました',
+    positionRejected: '無効な局面です。エンジンで解析できません。',
+    iaUnreadable: '提供元の応答を読み取れません。',
+    iaNoStream: '提供元からストリームが返りませんでした。',
+    loading3d: '3Dを読み込み中…',
+    iaModelUnavailable:
+      'このモデルはお使いのキーでは利用できません。一覧から別のものを選んでください。',
+    iaKeyRefused: 'キーが拒否されました。設定で確認してください。',
+    iaOutOfCredit: 'この提供元の利用枠を使い切りました。',
+    iaNoSuchModel: 'このモデルは提供元にありません。別のものを選んでください。',
+    iaTooMany: 'リクエストが続きすぎています。数秒お待ちください。',
+    iaUnreachable:
+      'サービスに接続できません。お使いのコンピューターで動かしている場合は、ウェブページへの応答を許可してください（Ollama では OLLAMA_ORIGINS 変数）。',
+    iaTimeout: '提供元の応答に時間がかかりすぎました。',
+    iaPickModel: '先にモデルを選んでください。',
+    iaEnterKey: '先にキーを入力してください。',
+    iaServerError:
+      '提供元で問題が起きています（エラー {code}）。少ししてからもう一度お試しください。',
+    iaNoProvider: '提供元が設定されていません。',
   },
 
   common: {
@@ -3220,6 +4074,9 @@ export const ja: Traduction = {
     moveNumber: '{n} 手目',
     moveNumberLower: '{n} 手目',
     by: '作成：{nom}',
+    assistant: 'アシスタント',
+    evaluation: '評価値：{valeur}',
+    gamesShort: '{n}局',
     white: '白',
     black: '黒',
     bullet: 'ブレット',

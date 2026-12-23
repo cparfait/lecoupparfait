@@ -60,7 +60,7 @@ import { Card, Chip } from '@/components/ui/index.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
 import { analyserAvecLeNavigateur } from '@/lib/analysis/runner.ts'
 import { langueDuTexte, speak, stopSpeaking } from '@/lib/speech.ts'
-import { localeDuContenu, type Locale } from '@/lib/i18n/dictionary.ts'
+import { localeDuContenu, type Locale, type LocaleDuContenu } from '@/lib/i18n/dictionary.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useSan } from '@/lib/notation.ts'
@@ -184,8 +184,8 @@ export function useLiveCommentary({
 }: UseLiveCommentaryOptions) {
   const prefs = usePreferences()
   const t = useT()
-  // Le commentaire est rédigé par le cœur : français ou anglais, jamais l'une
-  // des trente-quatre autres langues de l'interface.
+  // Le commentaire est rédigé par le cœur, qui n'a pas toutes les langues de
+  // l'interface. Voir `localeDuContenu`.
   const locale = localeDuContenu(prefs.locale)
   const [commentary, setCommentary] = useState<Commentary | null>(null)
   // Commentaires déjà produits, indexés par la position obtenue après le coup.
@@ -344,7 +344,7 @@ function buildAlternatives(
   mover: Color,
   lines: EngineLine[],
   limit: number,
-  locale: 'fr' | 'en',
+  locale: LocaleDuContenu,
   t: Traducteur,
 ): Alternative[] {
   const out: Alternative[] = []

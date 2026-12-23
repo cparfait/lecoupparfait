@@ -38,7 +38,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { Eye, Swords, Users } from 'lucide-react'
 import clsx from 'clsx'
-import { SPEED_LABELS, speedCategory, type TimeControl } from '@coupparfait/core'
+import { speedCategory, type TimeControl } from '@coupparfait/core'
 import { IconeCadence } from '@/components/ui/IconeCadence.tsx'
 import {
   Card,
@@ -49,8 +49,7 @@ import {
   TitreDePage,
 } from '@/components/ui/index.tsx'
 import { PartiesDAmis, type PartieDAmi } from '@/components/social/PartiesDAmis.tsx'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
-import { usePreferences } from '@/lib/store/preferences.ts'
+import { useT } from '@/lib/i18n/index.tsx'
 
 interface LiveGame {
   slug: string
@@ -80,8 +79,6 @@ const POLL_MS = 6000
 
 export default function WatchPage() {
   const t = useT()
-  /* Les noms de cadence viennent du cœur : voir `localeDuContenu`. */
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
   const [games, setGames] = useState<LiveGame[] | null>(null)
   const [offline, setOffline] = useState(false)
   /**
@@ -286,7 +283,7 @@ export default function WatchPage() {
                       </span>
                       <span className="mt-0.5 block text-[12px] text-faint">
                         <IconeCadence categorie={speed} className="-mt-px me-1 inline" />
-                        {SPEED_LABELS[speed]?.[contenu]}
+                        {t(`common.${speed}`)}
                         {game.statut === 'waiting' ? (
                           t('watch.freeSeat')
                         ) : (

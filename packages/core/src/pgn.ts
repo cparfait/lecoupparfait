@@ -14,6 +14,7 @@
 import { Chess } from 'chess.js'
 import { QUALITY_STYLES } from './classify.ts'
 import { sanToFrench } from './explain.ts'
+import type { Locale } from './phrases.ts'
 import type { AnalysedMove, GameResult, TimeControl } from './types.ts'
 
 export interface PgnHeaders {
@@ -181,7 +182,7 @@ export interface PgnExportOptions {
   /** Insère l'explication rédigée en commentaire. */
   comments?: Record<number, string>
   /** Notation française (`Cf3`) plutôt qu'anglaise (`Nf3`). */
-  locale?: 'fr' | 'en'
+  locale?: Locale
   /** Largeur de retour à la ligne. */
   maxWidth?: number
 }

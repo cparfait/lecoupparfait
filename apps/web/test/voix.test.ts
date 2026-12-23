@@ -62,8 +62,14 @@ beforeEach(() => {
   })
 })
 
-test('une explication restée en anglais garde une voix anglaise', () => {
-  speak('Mistake. You lose a rook.')
+test('le coach parle espagnol avec une voix espagnole', () => {
+  speak('Error. Pierdes una torre.')
+  assert.equal(dits[0]?.lang, 'es-ES')
+  assert.equal(dits[0]?.voice?.name, 'Jorge')
+})
+
+test('une phrase restée en anglais garde une voix anglaise', () => {
+  speak('Mistake. You lose a rook.', { langue: 'en' })
   assert.equal(dits[0]?.lang, 'en-GB')
   assert.equal(dits[0]?.voice?.name, 'Kate')
 })
@@ -76,7 +82,7 @@ test('un coup annoncé se dit dans la langue de l’interface', () => {
 
 test('la voix choisie ne lit pas une autre langue que la sienne', () => {
   usePreferences.setState({ voiceName: 'Jorge' })
-  speak('Mistake.')
+  speak('Mistake.', { langue: 'en' })
   assert.equal(dits[0]?.voice?.name, 'Kate')
 })
 

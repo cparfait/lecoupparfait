@@ -156,6 +156,25 @@ export const vi: Traduction = {
 
   credits: {
     title: 'Ghi công và giấy phép',
+    engines: 'Động cơ và luật chơi',
+    datasets: 'Dữ liệu',
+    assets: 'Hình ảnh và âm thanh',
+    libraries: 'Thư viện',
+    intro:
+      'Le Coup Parfait sẽ không tồn tại nếu thiếu công sức tự do của người khác. Mọi thứ dưới đây được dùng theo đúng giấy phép, và trang này là một phần của điều đó: nhiều giấy phép yêu cầu rõ ràng phải ghi công.',
+    licenceTitle: 'Giấy phép của Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait được phát hành theo',
+    licenceStrong: 'GNU Affero General Public License v3 hoặc mới hơn',
+    licenceAfter:
+      '. Lựa chọn này không ngẫu nhiên: Stockfish dùng GPL, và mọi tác phẩm chứa nó phải chọn giấy phép tương thích. AGPL thêm một điều khoản quyết định cho dịch vụ trực tuyến: ai chạy phiên bản đã sửa phải công bố mã nguồn.',
+    licenceConcretely:
+      'Trên thực tế: bạn có thể dùng, sửa, chạy cho bạn bè và phân phối lại. Nghĩa vụ duy nhất là để người sau cũng được làm như vậy.',
+    nonCommercialBefore: 'Các bộ quân có giấy phép',
+    nonCommercialAfter:
+      '(phi thương mại) đã được cố ý bỏ ra, dù đẹp đến đâu: điều khoản đó khiến việc phân phối tự do trở nên bất khả thi.',
+    moreAboutProject: 'Thêm về dự án',
+    by: 'tác giả: {auteur}',
+    librariesCount: '{n} thư viện có trong ứng dụng.',
   },
 
   play: {
@@ -577,15 +596,19 @@ export const vi: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tên của bạn trên {service}',
+    usernameOn: 'Tên người dùng {service}',
     vsComputer: 'Đấu với máy',
+    local: 'Hai người trên một màn hình',
     vsSomeone: 'Đấu với người khác',
     won: 'Thắng',
     lost: 'Thua',
     title: 'Các ván của bạn',
+    hint: 'Những ván bạn đã chơi ở đây. Một lần bấm là tải, chỉ còn chạy phân tích.',
     collapse: 'Thu gọn danh sách',
     versus: 'đối thủ: {nom}',
     someOpponent: 'không rõ',
     level: '· cấp {n}',
+    showOthers: 'Hiện {n} ván khác',
   },
 
   moveReport: {
@@ -687,6 +710,7 @@ export const vi: Traduction = {
     firstMove: 'Nước đầu (Home)',
     previousArrow: 'Nước trước (mũi tên trái)',
     nextArrow: 'Nước sau (mũi tên phải)',
+    lastMove: 'Nước cuối (End)',
   },
 
   gate: {
@@ -760,8 +784,57 @@ export const vi: Traduction = {
   },
 
   confidentialite: {
+    title: 'Chính sách quyền riêng tư',
+    intro:
+      'Le Coup Parfait biết gì về bạn, vì sao, trong bao lâu và cách xóa tất cả. Không quảng cáo, không đo lượt truy cập, không bán lại dữ liệu: ở đây không có những thứ đó.',
+    updated: 'Cập nhật: {date}',
+    whoTitle: 'Ai chịu trách nhiệm',
+    who: 'Trang này là một bản cài đặt của Le Coup Parfait, một phần mềm tự do. Trang do quản trị viên vận hành, và chỉ người đó truy cập được máy chủ và cơ sở dữ liệu.',
+    contact: 'Mọi câu hỏi về dữ liệu của bạn: {contact}.',
+    contactUnknown: 'Mọi câu hỏi về dữ liệu của bạn, hãy viết cho quản trị viên của trang này.',
+    withoutAccountTitle: 'Khi không có tài khoản',
+    withoutAccount:
+      'Bạn có thể chơi, học và phân tích mà không cần tài khoản. Khi đó cài đặt và tiến độ nằm trong trình duyệt của bạn: máy chủ không thấy. Chỉ lưu một cookie, cho ngôn ngữ, để thông báo của máy chủ đúng thứ tiếng (một năm).',
+    accountTitle: 'Khi có tài khoản',
+    accountPublic:
+      'Tên người dùng, ảnh đại diện, điểm rating, thống kê và các ván gần đây. Chúng công khai: bảng xếp hạng hoạt động như vậy.',
+    accountPassword: 'Mã băm (hash) của mật khẩu, không bao giờ là chính mật khẩu.',
+    accountGoogle:
+      'Nếu bạn đăng nhập bằng Google: mã định danh tài khoản Google và địa chỉ email nếu đã xác minh. Về phía mình, Google biết bạn đăng nhập vào Le Coup Parfait.',
+    accountEmail: 'Địa chỉ email, nếu bạn cung cấp: chỉ dùng để khôi phục mật khẩu.',
+    accountProgress:
+      'Các ván cờ, tiến độ (bài học, câu đố, sự nghiệp, thử thách trong ngày), phân tích và bài nghiên cứu đã lưu, các tài khoản mà huấn luyện viên theo dõi, bạn bè và lời thách đấu.',
+    accountSessions:
+      'Các phiên đăng nhập, kèm tên trình duyệt để bạn nhận ra thiết bị của mình, và cookie giữ bạn đăng nhập (30 ngày).',
     notificationsTitle: 'Thông báo',
+    notifications:
+      'Nếu bật, thiết bị được đăng ký cùng múi giờ của bạn để lời nhắc hằng ngày đến đúng giờ. Trong trình duyệt, nội dung được mã hóa chỉ cho trình duyệt đó: Google, Mozilla hay Apple chuyển đi mà không đọc được. Trong ứng dụng Android, nội dung đi qua Firebase Cloud Messaging của Google, dịch vụ này đọc được tiêu đề và nội dung, ví dụ “Có người mời bạn chơi”. “Ngừng nhận” xóa đăng ký.',
+    outsideTitle: 'Những gì rời khỏi máy chủ',
+    outsideTablebase:
+      'Tàn cuộc từ bảy quân trở xuống: chỉ thế cờ được gửi đến cơ sở dữ liệu tàn cuộc của Lichess.',
+    outsideImport: 'Nhập các ván cờ: tên người dùng bạn gõ được gửi đến chess.com hoặc Lichess.',
+    outsideLichess:
+      'Chơi trên Lichess, nếu bạn liên kết tài khoản: trình duyệt nói chuyện trực tiếp với Lichess, nơi thấy các ván cờ và địa chỉ IP của bạn. Quyền truy cập nằm trên thiết bị của bạn và không bao giờ đến máy chủ này. “Hủy liên kết” thu hồi quyền đó.',
+    outsideCoach:
+      'Huấn luyện viên, nếu bạn cho theo dõi một tài khoản: tên của bạn trên Chess.com hoặc Lichess được lưu ở đây, và máy chủ của chúng tôi đọc các ván của bạn ở đó đều đặn cho đến khi bạn dừng lại.',
+    outsideAi:
+      'Trợ lý AI, nếu bạn thiết lập: thế cờ hoặc nước đi, phân tích và câu hỏi của bạn được gửi đến nhà cung cấp bạn chọn (OpenAI, Anthropic, Google, Mistral, OVHcloud…), không kèm tên người chơi. Khóa của bạn, nếu cần, đi qua máy chủ này nhưng không được lưu hay ghi vào nhật ký nào. Mô hình cục bộ như Ollama được trình duyệt gọi trực tiếp.',
+    outsideEmail: 'Email khôi phục mật khẩu, gửi đến địa chỉ của bạn.',
+    outsideVoice:
+      'Bộ tổng hợp giọng nói của trình duyệt có thể dùng dịch vụ trực tuyến, tùy hệ thống. Giọng của chính máy chủ ở lại trên máy chủ.',
+    outsideNothingElse:
+      'Không còn gì khác: không phông chữ, tập lệnh hay hình ảnh nào được tải từ trang khác.',
+    chatTitle: 'Trò chuyện trong ván',
+    chat: 'Tin nhắn trong ván trực tiếp chỉ được giữ trong lúc chơi. Nếu bạn báo cáo một tin, tin đó được lưu cùng tên người viết để quản trị viên đọc, và bị xóa chậm nhất sau 90 ngày. Danh sách người bạn chặn nằm trong trình duyệt của bạn.',
+    retentionTitle: 'Trong bao lâu',
+    retention:
+      'Dữ liệu còn lại chừng nào tài khoản còn. Phiên đăng nhập hết hạn sau 30 ngày. Cơ sở dữ liệu được sao lưu mỗi ngày, mỗi bản giữ 14 ngày: vì vậy dữ liệu đã xóa biến mất hoàn toàn sau hai tuần.',
     deleteTitle: 'Xóa tài khoản của bạn',
+    delete:
+      'Bạn có thể xóa tài khoản bất cứ lúc nào, từ hồ sơ hoặc trang riêng, trong ứng dụng và trình duyệt. Mọi thứ chỉ thuộc về bạn đều bị xóa. Các ván cờ, vốn cũng là của đối thủ, được giữ dưới tên ẩn danh, không còn gì chỉ đến bạn.',
+    rightsTitle: 'Quyền của bạn',
+    rights:
+      'Bạn có thể yêu cầu bản sao dữ liệu, sửa hoặc xóa chúng bằng cách viết đến liên hệ ở trên. Nếu không đồng ý, bạn cũng có thể liên hệ cơ quan bảo vệ dữ liệu.',
   },
 
   horsLigne: {
@@ -826,6 +899,26 @@ export const vi: Traduction = {
     accountWorks: 'Tài khoản của bạn dùng được: chỉ còn xác nhận địa chỉ.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} khai cuộc được giải thích bằng mục tiêu, không phải bằng biến: ý tưởng, cấu trúc tốt, kế hoạch mỗi bên và cái bẫy trong mười nước đầu.',
+    afterE4: 'Sau 1.e4',
+    afterE4Sub: 'Chiếm trung tâm ngay, và sáu cách đáp lại.',
+    afterD4: 'Sau 1.d4',
+    afterD4Sub: 'Chậm hơn, đóng hơn, với những kế hoạch dài ba mươi nước.',
+    noCentrePawn: 'Không có tốt ở trung tâm',
+    noCentrePawnSub: 'Khai cuộc Anh và Réti: kiểm soát trung tâm từ xa bằng quân.',
+    title: 'Điều cốt lõi trong khai cuộc',
+    intro:
+      'Không có biến nào phải học thuộc. Biết mười nước lý thuyết cũng vô ích nếu đến nước mười một bạn không biết mình muốn gì, và đối thủ hầu như luôn rời sách ở nước thứ tư. Còn lại là kế hoạch: ba câu cho mỗi khai cuộc, đúng cho cả ván.',
+    searchPlaceholder: 'Tìm khai cuộc, mã ECO, cái bẫy…',
+    searchAria: 'Tìm trong các thẻ khai cuộc',
+    noMatch:
+      'Không có thẻ nào khớp với “{recherche}”. Trình khám phá biết đủ 3.810 khai cuộc có tên.',
+    explorerNote:
+      'Không thấy khai cuộc của bạn? Trình khám phá biết 3.810 khai cuộc, nhận ra cả khi đổi thứ tự nước đi và cho thống kê theo trình độ.',
+  },
+
   game: {
     timeLeftOf: 'Thời gian còn lại của {nom}',
     writesToYou: '{nom} nhắn cho bạn',
@@ -876,6 +969,7 @@ export const vi: Traduction = {
       rewindMate: 'Quay lại trước chiếu hết',
       rewindMateHint:
         'Trận thua vẫn được tính. Hãy chơi lại phần cuối để xem có thể làm gì. “Đi lại” lùi xa hơn.',
+      pgnEvent: 'Ván đấu Le Coup Parfait',
       seanceTheme: 'Chủ đề buổi tập',
       seanceNever: 'Chủ đề không xuất hiện trong ván này. Chuyện thường: hãy thử lại ở ván khác.',
       seanceFor: 'có lợi cho bạn',
@@ -1235,6 +1329,12 @@ export const vi: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'theo điểm xếp hạng ván đấu của bạn',
+      puzzle: 'ước tính từ điểm xếp hạng câu đố',
+      test: 'theo bài kiểm tra trình độ',
+      declare: 'theo thông tin lúc đăng ký',
+    },
     title: 'Bậc của bạn',
     intro:
       'Chương trình không xếp theo chương mà theo những gì khiến bạn mất nhiều điểm nhất ở trình độ của mình. Không có gì mới, chỉ là thứ tự nên làm.',
@@ -1259,6 +1359,7 @@ export const vi: Traduction = {
     bestReturn: 'Điều đáng làm nhất lúc này',
     tierNamed: 'Bậc',
     eloAndAbove: '{min} Elo trở lên',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} điểm mấu chốt, theo lợi ích',
     practise: 'Đưa vào thực hành',
     practiseHint:
@@ -1273,6 +1374,7 @@ export const vi: Traduction = {
     inGameSpeed: '({cadence}, số ván: {parties})',
     inGameSpeedOne: '({cadence}, số ván: {parties})',
     provisionalLeft: '— còn tạm thời: cần ít nhất {n} ván nữa',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1769,6 +1871,18 @@ export const vi: Traduction = {
     otherQuests: 'Xem {n} nhiệm vụ còn lại',
   },
 
+  stakes: {
+    listenStakes: 'Nghe điều cốt yếu: {nom}',
+    forWhite: 'cho trắng',
+    forBlack: 'cho đen',
+    whitePlan: 'Kế hoạch của trắng',
+    blackPlan: 'Kế hoạch của đen',
+    structure: 'Cấu trúc',
+    trap: 'Cái bẫy',
+    guidedLesson: 'Bài học có hướng dẫn',
+    seeOnBoard: 'Xem trên bàn cờ',
+  },
+
   errors: {
     somethingWrong: 'Đã có lỗi xảy ra',
     somethingWrongHint:
@@ -1798,12 +1912,16 @@ export const vi: Traduction = {
     none: 'Chưa có đấu trường',
     noneSignedIn: 'Hãy tạo một đấu trường: năm phút nữa bắt đầu, đủ để người khác kịp đến.',
     noneSignedOut: 'Đăng nhập để tạo.',
+    footer:
+      'Đấu trường chỉ vui khi đông: ba người thì chỉ là phòng chờ trá hình. Hãy báo bạn bè trước khi mở.',
   },
 
   openings: {
+    englishName: 'Tên tiếng Anh: {nom}',
     movesCount: '{n} nước',
     movesCountOne: '{n} nước',
     gamesCount: '{n} ván',
+    moveGames: '{coup}: {n} ván',
     title: 'Khai cuộc',
     whiteWins: 'Trắng',
     blackWins: 'Đen',
@@ -1812,14 +1930,28 @@ export const vi: Traduction = {
     bothColoursAfter:
       '— đây là bàn cờ học tập, không ai trả lời. Đi từng nước và xem mỗi nhánh dẫn đến đâu.',
     stakesLink: 'Điều cốt yếu trong {n} khai cuộc ở câu lạc bộ',
+    exactlyListed: 'Thế cờ có đúng trong danh mục.',
+    lastKnown: 'Thế cờ đã biết cuối cùng ở nước {n}. Bạn đã ra khỏi lý thuyết.',
+    startHint:
+      'Đi nước đầu tiên trên bàn cờ hoặc chọn khai cuộc trong danh sách. Mỗi nhánh có tên và mã: bạn sẽ thấy khai cuộc rõ dần.',
     unlisted: 'Thế cờ này chưa có trong danh mục. Hãy đi một nước quen thuộc hoặc chọn khai cuộc.',
     continuations: 'Các biến lý thuyết',
     searchOpening: 'Tìm khai cuộc hoặc mã ECO…',
+    searchAria: 'Tìm khai cuộc',
     searchTitle: 'Tìm khai cuộc',
+    searchHint: 'Nhập tên (Sicilia, Pháp, Gambit hậu) hoặc chọn một tập ECO ở trên.',
+    datasetNote: 'Dữ liệu {source}, thuộc phạm vi công cộng (CC0).',
     bandBeginner: 'Mới chơi',
     bandClub: 'Câu lạc bộ',
     bandStrong: 'Mạnh',
     whatIsPlayed: 'Người ta chơi gì ở đây',
+    coverageBefore: 'Thống kê bao gồm',
+    coverageStrong: '{n} nước đầu',
+    coverageAfter: '. Sau đó, mỗi thế cờ quá hiếm để tỷ lệ phần trăm có ý nghĩa.',
+    tooRare:
+      'Chưa đến bốn mươi ván ở trình độ này từ thế cờ này: quá ít để nói điều gì trung thực. Bạn đã ra ngoài lối mòn.',
+    footer:
+      '{parties} ván · nước {coup} trong {total} nước có số liệu · tỷ lệ thứ hai là kết quả của bên đến lượt, hòa tính nửa điểm.',
   },
 
   career: {
@@ -1899,6 +2031,7 @@ export const vi: Traduction = {
     ratedSuffix: ' · tính điểm',
     join: 'Tham gia',
     deleteGame: 'Xóa ván này',
+    expired: 'hết hạn',
     expiresIn: 'hết hạn sau {temps}',
     online: 'Trực tuyến',
     offline: 'Ngoại tuyến',
@@ -1930,6 +2063,9 @@ export const vi: Traduction = {
     unavailable: 'Không xem được hồ sơ',
     addressConfirmed: 'Địa chỉ đã xác nhận: {adresse}',
     eloAndPeak: 'Elo {elo} · cao nhất {record}',
+    winsShort: '{n} T',
+    drawsShort: '{n} H',
+    lossesShort: '{n} B',
     statistics: 'Thống kê',
     weaknesses: 'Cần luyện',
     memberSinceDate: 'Thành viên từ {date}',
@@ -2169,6 +2305,7 @@ export const vi: Traduction = {
     neuralUnavailable: 'Giọng tự nhiên không khả dụng: đang dùng giọng của thiết bị.',
     language: 'Ngôn ngữ',
     languageHint: 'Ngôn ngữ giao diện. Bài học và giải thích vẫn bằng tiếng Pháp hoặc tiếng Anh.',
+    languageGroupLabel: 'Ngôn ngữ giao diện',
     languageCoverage:
       'Tiếng Pháp và tiếng Anh đã đầy đủ. Ở ngôn ngữ khác, phần còn thiếu hiện bằng tiếng Anh.',
     account: 'Tài khoản',
@@ -2179,6 +2316,7 @@ export const vi: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, trống',
     pieces: {
       wp: 'Tốt trắng',
       wn: 'Mã trắng',
@@ -2219,6 +2357,8 @@ export const vi: Traduction = {
     pieceRook: 'Xe',
     pieceBishop: 'Tượng',
     pieceKnight: 'Mã',
+    pieceKing: 'Vua',
+    piecePawn: 'Tốt',
     disconnect: 'Ngắt kết nối',
     upsideDown: 'Bàn cờ đặt ngược: đã được tính đến, bạn không cần đổi gì.',
     noLeds: 'Bàn cờ này không có đèn: các ô cần sửa được ghi ở đây.',
@@ -2251,6 +2391,7 @@ export const vi: Traduction = {
     seeTheMap: 'Xem bản đồ',
     hello: 'Xin chào {pseudo}',
     startCareer: 'Bắt đầu sự nghiệp',
+    reviewPath: 'Xem lại chặng đường',
     start: 'Bắt đầu',
     analyseAGame: 'Phân tích một ván',
   },
@@ -2286,6 +2427,7 @@ export const vi: Traduction = {
     daysOne: '{n} ngày',
     alsoForYou: 'Cũng dành cho bạn',
     reviewLastGame: 'Xem lại ván gần nhất',
+    reviewLastGameAgainst: 'Xem lại ván với {adversaire}',
   },
 
   daily: {
@@ -2459,7 +2601,44 @@ export const vi: Traduction = {
   },
 
   about: {
+    licence: 'Phần mềm tự do · AGPL-3.0',
+    title: 'Giới thiệu Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait là nền tảng cờ vua được làm ra để',
+    whatStrong: 'học',
+    whatAfter:
+      ', không chỉ để chơi. Khác biệt nằm ở một điều: khi bạn mắc lỗi, công cụ không chỉ hiện một con số mà nói cho bạn biết đã bỏ lỡ điều gì, bằng chính lời của người chơi cờ.',
+    freeTitle: 'Vì sao miễn phí',
+    free1:
+      'Vì ở đây chẳng có gì đắt đỏ. Động cơ Stockfish tự do và miễn phí. Dữ liệu khai cuộc và câu đố thuộc phạm vi công cộng, do Lichess tặng. Quân cờ và âm thanh có giấy phép tự do. Giọng nói đến từ một mô hình tự do chạy trên máy chủ này hoặc từ hệ điều hành của bạn: không cái nào đi qua dịch vụ trả phí.',
+    free2:
+      'Chỉ còn chi phí máy chủ, mà ứng dụng này chạy được trên một máy khiêm tốn. Vì vậy không có tính năng trả phí, không gói thuê bao, không giới hạn mỗi ngày, và sau này cũng không có kế hoạch đó.',
+    dataTitle: 'Dữ liệu của bạn ra sao',
+    data1:
+      'Không theo dõi, không quảng cáo, không đo lượt truy cập. Phông chữ do máy chủ này cung cấp, chính là để địa chỉ IP của bạn không đi nơi khác. Những gì vẫn được gửi ra, và chỉ khi bạn dùng đến (tàn cuộc gửi tới bảng của Lichess, nhập ván cờ, trợ lý AI, thông báo), được nêu rõ trong chính sách quyền riêng tư.',
+    data2:
+      'Các tùy chọn nằm trong trình duyệt của bạn. Nếu tạo tài khoản, chúng tôi giữ tên người dùng, mã băm mật khẩu, điểm số, ván cờ và tiến độ. Email là tùy chọn, chỉ dùng để khôi phục mật khẩu đã quên. Bạn có thể xóa tài khoản bất cứ lúc nào.',
+    privacyLink: 'Đọc chính sách quyền riêng tư',
     howTitle: 'Cách hoạt động',
+    how1: 'Hai động cơ làm việc cùng nhau. Trong trình duyệt, bản WebAssembly của Stockfish cho ý kiến ngay sau mỗi nước đi mà không gửi gì đi đâu. Trên máy chủ, bản gốc chạy hết công suất để phân tích trọn ván.',
+    how2Before: 'Lời giải thích không đến từ mô hình ngôn ngữ mà từ một',
+    how2Strong: 'bộ phân tích hình học',
+    how2After:
+      'viết riêng cho dự án này: nó nhận ra trên bàn cờ đòn đôi, ghim, xiên, tốt thông và tiền đồn, khoảng bốn mươi mô típ, rồi viết dựa trên đó. Vì vậy mọi điều nó nói đều kiểm chứng được trên bàn cờ, và cùng một thế cờ luôn cho cùng một lời giải thích.',
+    selfHostTitle: 'Tự cài đặt',
+    selfHostBefore:
+      'Mã nguồn dùng giấy phép AGPL. Bạn có thể tải về, chỉnh sửa và chạy tại nhà: chỉ cần một lệnh',
+    selfHostAfter:
+      'là đủ. Đó cũng chính là ý định: một bản riêng cho bạn và bạn bè, không phụ thuộc vào ai.',
+    numbersTitle: 'Vài con số',
+    openings: 'khai cuộc có tên',
+    puzzles: 'câu đố chiến thuật',
+    lessons: 'bài học có hướng dẫn',
+    levels: 'trình độ đối thủ',
+    personalities: 'tính cách, mỗi người một phong cách',
+    chapters: 'chương sự nghiệp',
+    words: 'từ được giải thích dễ hiểu',
+    tablebases: 'quân: tàn cuộc chơi hoàn hảo',
+    credits: 'Ghi công và giấy phép của các tài nguyên',
   },
 
   lesson: {
@@ -2496,6 +2675,11 @@ export const vi: Traduction = {
     revisionBadge: 'Ôn tập',
     revisionSilent: 'Huấn luyện viên im lặng. Hãy đi phương án theo trí nhớ.',
     revisionWatch: 'Hãy xem: nước này tự đi.',
+  },
+
+  lessonNew: {
+    appendixHeading: 'Phụ lục',
+    appendixInline: 'phụ lục',
   },
 
   lessonExtra: {
@@ -2572,6 +2756,7 @@ export const vi: Traduction = {
     abandon: 'Bỏ giải đấu này',
     playThisGame: 'Chơi ván này',
     results: 'Kết quả',
+    simulatedTitle: 'Kết quả bốc thăm theo chênh lệch điểm số; ván này không được chơi.',
     simulated: 'mô phỏng',
   },
 
@@ -2652,6 +2837,8 @@ export const vi: Traduction = {
     registered: 'Đã đăng ký. Đấu trường bắt đầu đúng giờ.',
     takeABreak: 'Nghỉ một chút',
     paused: 'Đang tạm dừng. Điểm của bạn được giữ.',
+    scoring:
+      'Thắng hai điểm, hòa một điểm. Từ ván thắng liên tiếp thứ hai, điểm nhân đôi: nhờ vậy đấu trường còn cơ hội đến phút cuối.',
   },
 
   watch: {
@@ -2686,13 +2873,30 @@ export const vi: Traduction = {
     readOnly: '. Chỉ xem: bạn không thể đi thay người khác.',
   },
 
+  entetes: {
+    tournois: 'Đấu với máy ngay bây giờ, hoặc trong đấu trường với người đang trực tuyến.',
+  },
+
   tools: {
+    clockBlurb:
+      'Hai đồng hồ, một khoản cộng giờ, mỗi người chạm bên mình sau khi đi. Nối với bàn cờ điện tử, nó ghi lại ván đấu.',
+    eloBlurb:
+      'Điểm số, hệ số K, các ván: giải đấu cho hay lấy của bạn bao nhiêu, và hiệu suất. Theo công thức FIDE.',
     drawTitle: 'Bốc thăm',
+    drawBlurb: 'Ai cầm trắng, ai gặp ai, theo thứ tự nào. Bốc thăm trước mắt mọi người.',
     arbiterTitle: 'Sổ tay trọng tài',
+    arbiterBlurb: 'Chạm quân, nước sai luật, hết giờ, đòi hòa: Luật FIDE nói gì, trong một trang.',
+    intro: 'Những thứ hữu ích quanh bàn cờ: cho ván đấu bằng quân thật, đối mặt với một người.',
   },
 
   community: {
     title: 'Cộng đồng',
+    leaderboardBlurb:
+      'Ai chơi ở đây và trình độ nào. Mỗi thể thức thời gian có bảng riêng, câu đố tính riêng.',
+    statsBlurb:
+      'Các ván nói gì về lối chơi của bạn: khai cuộc kém nhất, thể thức hợp với bạn, giờ bạn chơi dở.',
+    intro:
+      'Những người chơi khác và những gì bạn làm cùng họ: so sánh, gặp lại nhau và xem các ván nói gì về lối chơi của bạn.',
   },
 
   misc: {
@@ -2703,6 +2907,7 @@ export const vi: Traduction = {
     alsoIn: 'Cũng trong {rubrique}',
     glossaryNotOurWord: 'Ở đây không dùng từ “{mot}”. Thứ bạn tìm gọi là {termes}.',
     glossaryNoMatch: 'Không có thuật ngữ nào khớp với “{mot}”.',
+    loading3d: 'Đang tải 3D…',
     exitFullscreen: 'Thoát toàn màn hình',
     fullscreen: 'Toàn màn hình',
     dailyQuest: 'Nhiệm vụ trong ngày',
@@ -2741,16 +2946,20 @@ export const vi: Traduction = {
     undetailed: 'không có chi tiết',
     footer:
       'Le Coup Parfait: phần mềm tự do theo giấy phép AGPL-3.0. Không quảng cáo, không theo dõi, không bán dữ liệu.',
+    wholeSection: 'cả mục, cỡ lớn',
   },
 
   quests: {
     left: 'Hôm nay bạn còn {n} nhiệm vụ.',
     leftOne: 'Hôm nay bạn còn {n} nhiệm vụ.',
+    doneToast: '+{xp} điểm',
+    doneToastStreak: '+{xp} điểm · chuỗi: {jours}',
     daily: 'Giải thử thách hằng ngày',
     dailyAction: 'Tìm nước đi',
     play: 'Chơi một ván',
     win: 'Thắng một ván',
     threePuzzles: 'Giải 3 câu đố liên tiếp',
+    threePuzzlesDetail: 'giải ba câu trong ngày',
     solvePuzzles: 'Giải câu đố',
   },
 
@@ -2760,6 +2969,7 @@ export const vi: Traduction = {
     lastMoveSecondsAgo: 'nước cuối cách đây {n} giây',
     lastMoveMinutesAgo: 'nước cuối cách đây {n} phút',
     readMore: 'Đọc thêm',
+    wholeSection: 'cả mục, cỡ lớn',
     installTitle: 'Cài đặt Le Coup Parfait',
     installIos:
       'Chạm nút chia sẻ, rồi “Thêm vào MH chính”. Cách này cũng bật được thông báo trên iPhone.',
@@ -2827,10 +3037,71 @@ export const vi: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Không thể xóa tài khoản quản trị từ đây.',
+    deleteAccountWrongName: 'Tên người dùng không khớp.',
+    deleteAccountWrongPassword: 'Sai mật khẩu.',
+    unreadable: 'Không đọc được yêu cầu.',
+    signInRequired: 'Cần đăng nhập.',
+    notFound: 'Không tìm thấy.',
+    unavailable: 'Không khả dụng.',
+    actionFailed: 'Không thể thực hiện.',
+    saveFailed: 'Không thể lưu.',
+    accountNotFound: 'Không tìm thấy tài khoản.',
     passwordTooShort: 'Mật khẩu quá ngắn (ít nhất 8 ký tự).',
+    gameNotFoundOrRated:
+      'Không tìm thấy ván cờ, hoặc ván có tính điểm: ván tính điểm không thể xóa.',
+    noMoveToAnalyse: 'Không có nước đi nào để phân tích.',
+    gameTooLongAnalysis: 'Ván cờ quá dài (tối đa 300 nửa nước).',
+    tooManyRequests: 'Quá nhiều yêu cầu. Thử lại sau vài phút.',
+    tooManyResends: 'Gửi lại quá nhiều lần. Thử lại sau vài phút.',
+    tooManyAttempts: 'Quá nhiều lần thử. Thử lại sau vài phút.',
+    tooManyInvites: 'Đã gửi quá nhiều lời mời. Thử lại sau vài phút.',
+    noAddressOnFile: 'Chưa có địa chỉ nào được lưu.',
+    noMailYet: 'Máy chủ này chưa gửi được thư.',
+    nameAndPasswordRequired: 'Cần có tên người dùng và mật khẩu.',
+    accountsDown: 'Dịch vụ tài khoản không khả dụng. Bạn vẫn chơi được mà không cần tài khoản.',
+    leaderboardDown: 'Bảng xếp hạng tạm thời không khả dụng.',
     gameNotFound: 'Không tìm thấy ván.',
+    notYourTurn: 'Chưa đến lượt bạn.',
     illegalMove: 'Nước đi không hợp lệ.',
+    gameFinished: 'Ván cờ này đã kết thúc.',
+    gameCorrupt: 'Không còn đọc được ván cờ này: các nước đã lưu bị hỏng.',
+    gameChanged: 'Ván cờ đã thay đổi trong lúc đó. Tải lại trước khi đi.',
+    friendUnknownUser: 'Không ai ở đây có tên này.',
+    friendSelf: 'Khó mà kết bạn với chính mình.',
+    friendAlready: 'Hai bạn đã kết nối rồi.',
+    analysisRefused: 'Máy chủ phân tích từ chối yêu cầu.',
+    analysisTimeout: 'Phân tích đã hết thời gian.',
+    analysisUnreachable:
+      'Không kết nối được máy chủ phân tích. Phân tích sẽ tiếp tục trong trình duyệt, với độ sâu thấp hơn.',
+    verifyLinkExpired: 'Liên kết đã hết hạn. Yêu cầu liên kết mới từ hồ sơ.',
+    verifyLinkUnknown: 'Liên kết này không khớp với gì cả. Có thể nó đã được dùng.',
+    providerRefused: 'Nhà cung cấp từ chối yêu cầu.',
+    notInYourList: 'Người này không có trong danh bạ của bạn.',
+    playerNotFound: 'Không tìm thấy người chơi.',
+    dailyUnavailable: 'Thử thách trong ngày không khả dụng.',
     noPuzzle: 'Câu đố sẽ sớm trở lại. Hãy thử lại sau giây lát.',
+    pickAName: 'Hãy chọn tên người dùng.',
+    inviteMatchesNobody: 'Liên kết mời này không thuộc về ai.',
+    gameNotSaved: 'Ván cờ chưa được lưu.',
+    challengeGoneOrExpired: 'Lời thách đấu không tồn tại hoặc đã hết hạn.',
+    challengeNotFound: 'Không tìm thấy lời thách đấu.',
+    chapterNotFound: 'Không tìm thấy chương.',
+    studyNotFound: 'Không tìm thấy nghiên cứu.',
+    requestTooLarge: 'Yêu cầu quá lớn.',
+    invalidName: 'Tên không hợp lệ: chỉ dùng chữ cái, chữ số, dấu gạch nối và gạch dưới.',
+    directoryDown: 'Danh bạ không khả dụng.',
+    gameServerDown: 'Không kết nối được máy chủ trò chơi.',
+    pushFailed: 'Gửi không thành công. Kiểm tra thông báo trong cài đặt điện thoại.',
+    notificationsUnconfigured: 'Máy chủ này chưa thiết lập thông báo.',
+    deviceNotSubscribed: 'Thiết bị này chưa đăng ký.',
+    gameTooLong: 'Ván cờ quá dài.',
+    profilesDown: 'Dịch vụ hồ sơ không khả dụng.',
+    puzzlesDown: 'Dịch vụ câu đố không khả dụng.',
+    statsUnavailable: 'Thống kê không khả dụng.',
+    tournamentNotFound: 'Không tìm thấy giải đấu.',
+    tournamentGoneOrOver: 'Giải đấu không tồn tại hoặc đã kết thúc.',
+    neuralVoiceUnavailable: 'Giọng nói nơ-ron không khả dụng.',
   },
 
   motifs: {
@@ -2909,14 +3180,387 @@ export const vi: Traduction = {
 
   niveaux: {
     debutant: 'Mới chơi',
+    apprenti: 'Học việc',
     club: 'Câu lạc bộ',
     confirme: 'Nâng cao',
     fort: 'Mạnh',
+    expert: 'Chuyên gia',
+  },
+
+  rangs: {
+    poulain: 'Ngựa non',
+    cavale: 'Tuấn mã',
+    eclaireur: 'Trinh sát',
+    francTireur: 'Xạ thủ',
+    stratege: 'Chiến lược gia',
+    maitre: 'Bậc thầy Tuấn mã',
+  },
+
+  axes: {
+    capture: {
+      attire: 'ăn quân',
+      repousse: 'bỏ qua nước ăn quân',
+    },
+    check: {
+      attire: 'chiếu',
+      repousse: 'tránh các nước chiếu',
+    },
+    pawnPush: {
+      attire: 'đẩy tốt',
+      repousse: 'giữ tốt tại chỗ',
+    },
+    development: {
+      attire: 'triển khai quân',
+      repousse: 'lơ là việc triển khai',
+    },
+    sacrifice: {
+      attire: 'thí quân',
+      repousse: 'từ chối mọi nước thí',
+    },
+    quiet: {
+      attire: 'đi những nước êm',
+      repousse: 'không bao giờ chơi êm',
+    },
   },
 
   arbitrage: {
+    title: 'Ghi nhớ cho trọng tài',
+    intro:
+      'Các tình huống gặp ở giải đấu và những gì Luật Cờ vua FIDE, bản 2023, nói về chúng. Điều lệ giải có thể quy định rõ thêm một số điểm và được ưu tiên. Khi nghi ngờ, hãy dừng đồng hồ và gọi trọng tài.',
+    sections: 'Các phần',
+    disclaimer:
+      'Đây là bản tóm tắt, không phải văn bản chính thức: Luật Cờ vua FIDE hiện hành là căn cứ, và mỗi giải có thể thêm quy định riêng.',
+    paceSlow: 'Cờ chậm',
     paceRapid: 'Cờ nhanh',
     paceBlitz: 'Cờ chớp',
+    'touche-joue': {
+      titre: 'Chạm quân phải đi',
+      p1: 'Quân cố ý chạm vào thì phải đi nếu là của mình, phải ăn nếu là của đối thủ, miễn là có nước hợp lệ cho phép.',
+      p2: 'Để sửa quân cho ngay ngắn, nói “j’adoube” trước khi chạm, và chỉ khi đến lượt mình.',
+      p3: 'Nước đi được thực hiện khi buông quân ở ô của nó, và hoàn tất khi bấm đồng hồ. Giữa hai lúc đó không được đi lại.',
+      p4: 'Khi nhập thành, chạm vua trước, hoặc chạm vua và xe cùng lúc. Nếu chạm xe trước thì nước này không nhập thành với xe đó được nữa: phải đi xe.',
+      p5: 'Đi quân bằng một tay, và chính tay đó bấm đồng hồ.',
+    },
+    'coup-illegal': {
+      titre: 'Nước đi sai luật',
+      p1: 'Vua vẫn bị chiếu, quân đi chệch đường, nhập thành trái phép, quên phong cấp: trở về thế cờ trước nước đó, và quân đã chạm áp dụng luật chạm quân.',
+      p2: 'Nước sai luật đã hoàn tất lần đầu: đối thủ được thêm hai phút. Lần thứ hai của cùng người chơi: thua, hoặc hòa nếu đối thủ không thể chiếu hết.',
+      p3: 'Ngay khi phát hiện, dù đã qua vài nước: trở về thế cờ trước đó.',
+      p4: 'Chỉ khi đối thủ chưa đi nước tiếp theo. Sau đó nước sai luật vẫn có hiệu lực và ván cờ tiếp tục.',
+      p5: 'Không bao giờ được ăn vua: ăn vua là nước sai luật, không phải chiến thắng.',
+      p6: 'Đi bằng hai tay, hoặc bấm đồng hồ khi chưa đi, bị phạt như nước sai luật.',
+    },
+    pendule: {
+      titre: 'Đồng hồ và hết giờ',
+      p1: 'Hết giờ là thua, trừ khi đối thủ không thể chiếu hết bằng bất kỳ chuỗi nước hợp lệ nào: hòa.',
+      p2: 'Trọng tài xác nhận hết giờ và thông báo.',
+      p3: 'Nếu không có trọng tài ở từng bàn, người chơi phải tự khiếu nại; trọng tài không nhắc.',
+      p4: 'Cả hai cùng hết giờ mà không rõ ai trước: hòa ở giai đoạn cuối, và luôn hòa trong cờ nhanh và cờ chớp.',
+      p5: 'Không bấm đồng hồ trước khi đi, không để ngón tay trên đó, không nhấc lên, không đập.',
+      p6: 'Để gọi trọng tài, dừng cả hai đồng hồ. Không lý do nào khác được phép dừng.',
+    },
+    nulle: {
+      titre: 'Hòa cờ: đề nghị, yêu cầu, xác nhận',
+      p1: 'Đề nghị hòa sau khi đi và trước khi bấm đồng hồ. Đối thủ đồng ý bằng lời, từ chối bằng cách đi quân. Đề nghị liên tục là quấy rầy và bị phạt.',
+      p2: 'Lặp lại ba lần: cùng thế cờ, cùng bên đến lượt, cùng quyền nhập thành và bắt tốt qua đường, ba lần, không cần liên tiếp.',
+      p3: 'Năm mươi nước: mỗi bên năm mươi nước không ăn quân và không đi tốt.',
+      p4: 'Để yêu cầu, người đến lượt ghi nước tạo ra thế cờ đó, không đi, dừng đồng hồ và gọi trọng tài. Đúng: hòa. Sai: đối thủ thêm hai phút, và phải đi nước đã ghi.',
+      p5: 'Không có yêu cầu, trọng tài tuyên bố hòa khi lặp lại lần thứ năm hoặc sau 75 nước không ăn quân và không đi tốt.',
+      p6: 'Thế cờ chết: không ai còn chiếu hết được (chỉ còn vua, vua và tượng, vua và mã). Hòa ngay, dù sau đó có người hết giờ.',
+      p7: 'Ở đây, trực tuyến: lặp lại ba lần và luật năm mươi nước tự động áp dụng, không cần yêu cầu. Khi hết giờ, áp dụng ngoại lệ của điều 6.9: hòa nếu đối thủ không còn chiếu hết được.',
+    },
+    'coups-speciaux': {
+      titre: 'Nhập thành, phong cấp, bắt tốt qua đường',
+      p1: 'Không được nhập thành nếu vua hoặc xe đã đi, nếu vua đang bị chiếu, đi qua ô bị tấn công hoặc dừng ở đó. Xe thì có thể đang bị tấn công hoặc đi qua ô bị tấn công.',
+      p2: 'Phong cấp là bắt buộc và quân do bạn chọn, không nhất thiết là hậu. Lựa chọn đã xong khi quân mới chạm ô.',
+      p3: 'Xe lật ngược vẫn là xe. Nếu thiếu quân bạn muốn, dừng đồng hồ và xin trọng tài.',
+      p4: 'Chỉ bắt tốt qua đường được ở nước ngay sau khi tốt tiến hai ô.',
+    },
+    notation: {
+      titre: 'Ghi biên bản',
+      p1: 'Ghi từng nước, dễ đọc, bằng ký hiệu đại số, cả của mình và của đối thủ. Cấm ghi nước trước khi đi, trừ khi yêu cầu hòa.',
+      p2: 'Còn dưới năm phút và không được cộng ít nhất ba mươi giây: bạn có thể ngừng ghi. Bổ sung biên bản sau khi qua mốc thời gian.',
+      p3: 'Không bắt buộc ghi.',
+      p4: 'Biên bản thuộc về ban tổ chức. Cuối ván, cả hai ghi kết quả và ký tên.',
+    },
+    telephone: {
+      titre: 'Điện thoại, rời chỗ, ứng xử',
+      p1: 'Điện thoại và mọi thiết bị liên lạc: bị cấm trong khu vực thi đấu. Điều lệ có thể cho phép thiết bị đã tắt, để trong túi, ngoài tầm tay.',
+      p2: 'Điện thoại reo hoặc bị sử dụng: thua, trừ khi điều lệ quy định mức phạt nhẹ hơn. Đối thủ thắng, hoặc hòa nếu không thể chiếu hết.',
+      p3: 'Người đến lượt không rời khu vực thi đấu. Không ai rời khỏi đó nếu trọng tài không đồng ý.',
+      p4: 'Không ghi chú, không phân tích trong phòng đấu, không nhận lời khuyên, không làm gì gây phiền đối thủ. Không nghe trọng tài đã là vi phạm.',
+    },
+    resultat: {
+      titre: 'Đi muộn, đầu hàng, kết quả',
+      p1: 'Đi muộn: thời gian cho phép theo điều lệ giải, FIDE mặc định là không phút, điều lệ của Pháp thường là ba mươi phút hoặc một giờ. Quá hạn thì xử thua, trừ khi trọng tài quyết định khác.',
+      p2: 'Chiếu hết kết thúc ván cờ ngay lúc đi, nếu nước đi hợp lệ: hết giờ sau đó không thay đổi gì.',
+      p3: 'Đầu hàng bằng lời nói. Đặt vua nằm xuống hay chìa tay ra không phải là kết quả: nói ra rồi ghi lại.',
+      p4: 'Các mức phạt của trọng tài, từ nhẹ đến nặng: nhắc nhở, cộng giờ cho đối thủ, trừ giờ, xử thua, loại khỏi giải.',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Chơi trọn một ván cờ',
+      promesse:
+        'Bạn đã biết cách đi quân. Thứ khiến bạn thua chưa phải là chiến lược, mà là một luật bị quên hoặc một ván thắng mà bạn không biết kết thúc.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Ba luật mà ai cũng quên',
+          pourquoi:
+            'Nhập thành, bắt tốt qua đường và phong cấp quyết định ở trình độ này nhiều ván hơn mọi thứ khác cộng lại. Tưởng bắt tốt qua đường là sai luật thì mất một tốt và tin rằng đối thủ gian lận.',
+        },
+        'mater-avec-roi': {
+          titre: 'Chiếu hết bằng vua và xe',
+          pourquoi:
+            'Tàn cuộc hay gặp nhất mà lại không biết cách thắng. Hòa vì luật năm mươi nước khi đang hơn nhiều: có xảy ra, và mười phút là tránh được.',
+        },
+        'mater-avec-la': {
+          titre: 'Chiếu hết bằng hậu mà không bí nước',
+          pourquoi:
+            'Hòa do hết nước đi là nỗi thất vọng kinh điển khi hơn một hậu. Có một cách để tránh, lúc nào cũng vậy.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Giá trị từng quân',
+          pourquoi:
+            'Đổi xe lấy mã “vì đó là đổi quân” là mất hai tốt. Thang điểm không đoán được, chỉ cần học một lần.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Nhận ra chiếu hết trong một nước',
+          pourquoi:
+            'Trước khi tìm kế hoạch, phải thấy nước chiếu hết khi nó ở đó. Đây cũng là thứ luyện nhanh nhất: năm mươi thế cờ, rồi mắt tự thấy.',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: 'Không còn biếu quân',
+      promesse:
+        'Bạn biết kết thúc ván cờ và chiếu hết. Điều làm mất nhiều điểm nhất bây giờ rất đơn giản: một quân để ở ô bị tấn công, và ván cờ đảo chiều.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Thấy quân đang treo',
+          pourquoi:
+            'Ở bậc này, phần lớn ván cờ do một quân không được bảo vệ quyết định, không phải đòn phối hợp. Đó là phản xạ duy nhất đáng giá hàng trăm điểm.',
+        },
+        'la-fourchette-de': {
+          titre: 'Đòn bắt đôi của mã',
+          pourquoi:
+            'Nước đi của mã là thứ người mới khó thấy nhất, và nó cũng trừng phạt nặng nhất. Ở đây cứ ba ván thì một ván do bắt đôi quyết định.',
+        },
+        'les-quatre-mats': {
+          titre: 'Bốn kiểu chiếu hết hay mắc',
+          pourquoi:
+            'Scholar, Fool, Légal, Shilling: bạn sẽ gặp đủ trong mười ván đầu mà không hiểu chuyện gì xảy ra. Biết rồi thì chống được mà không cần nghĩ.',
+        },
+        'le-mat-du': {
+          titre: 'Chiếu hết hàng cuối',
+          pourquoi:
+            'Ba tốt trước vua đã nhập thành và một xe xuống hàng cuối. Kiểu chiếu hết phổ biến nhất ở mọi trình độ.',
+        },
+        'les-trois-principes': {
+          titre: 'Ba nguyên tắc khai cuộc',
+          pourquoi:
+            'Không cần lý thuyết: một tốt ở trung tâm, đưa quân ra, vua an toàn. Ba ý là đủ để không còn thua ngay ở nước thứ mười.',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: 'Thấy điều đối thủ đang chuẩn bị',
+      promesse:
+        'Bạn không còn cho không quân nữa. Điều kìm bạn lại là nhìn nước của mình mà không nhìn nước của đối thủ: đắt nhất là đòn bạn không thấy trước.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Ghim quân',
+          pourquoi:
+            'Quân đứng trước vua không đi được nữa, và ai cũng tấn công được nó. Quanh mức 1000 điểm, đây là mô típ hay dính nhất mà không biết tên.',
+        },
+        'l-attaque-a': {
+          titre: 'Tấn công mở',
+          pourquoi:
+            'Một nước mở đường cho quân khác: hai mối đe dọa cùng lúc. Không chống được nếu chưa từng thấy.',
+        },
+        'le-memo-avant': {
+          titre: 'Danh sách kiểm tra trước mỗi nước',
+          pourquoi:
+            'Bốn câu hỏi, mười giây: điều gì vừa đổi, đối thủ đang tấn công gì, mình để treo gì, nước của mình có vững không. Đó là khác biệt đo được giữa 1000 và 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Chiếu hết trong hai nước',
+          pourquoi:
+            'Tính trước hai nước bắt buộc. Bài tập này dạy cách tính, và có ích cả khi không có chiếu hết.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Bốn lỗi khai cuộc kinh điển',
+          pourquoi:
+            'Ra hậu quá sớm, đi một quân hai lần, đẩy tốt biên, quên nhập thành. Mỗi thói quen làm mất một nhịp mỗi ván.',
+        },
+      },
+    },
+    'un-plan': {
+      nom: 'Chơi có kế hoạch',
+      promesse:
+        'Bạn thấy đòn chiến thuật của cả hai bên. Vấn đề ở chỗ khác: khi không có gì để ăn, bạn không biết làm gì và chờ đối thủ sai.',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Cột mở',
+          pourquoi:
+            'Câu hỏi đầu tiên của trung cuộc yên tĩnh: xe đi đâu? Câu trả lời gần như luôn giống nhau và đọc được từ cấu trúc tốt.',
+        },
+        'l-avant-poste': {
+          titre: 'Tiền đồn',
+          pourquoi:
+            'Một mã ở ô không tốt nào tấn công được đáng giá hơn một xe đứng sai chỗ. Ý tưởng thế trận đầu tiên thật sự thay đổi ván cờ.',
+        },
+        'les-enjeux-de': {
+          titre: 'Khai cuộc của bạn muốn gì',
+          pourquoi:
+            'Mười nước lý thuyết chẳng ích gì nếu đến nước mười một không biết mình tìm gì. Kế hoạch gói trong ba câu cho mỗi khai cuộc.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Loại bỏ quân bảo vệ',
+          pourquoi: 'Chiến thuật phục vụ kế hoạch: bỏ quân đang giữ tất cả, và thế cờ tự sụp đổ.',
+        },
+        'la-securite-du': {
+          titre: 'An toàn của cả hai vua',
+          pourquoi:
+            'Biết khi nào tấn công vua đối phương và khi nào vua mình gặp nguy. Tấn công quá sớm đắt hơn tấn công bị bỏ lỡ.',
+        },
+      },
+    },
+    technique: {
+      nom: 'Chuyển hóa và cầm cự',
+      promesse:
+        'Bạn chơi có kế hoạch và không còn bị bất ngờ. Điều còn thiếu là kỹ thuật: thế thắng kết thúc hòa và tàn cuộc chơi theo cảm tính.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Đối vua',
+          pourquoi:
+            'Thiếu ý này thì không tàn cuộc tốt nào thắng hay giữ được. Học trong một bài, dùng cả đời.',
+        },
+        'la-regle-du': {
+          titre: 'Quy tắc hình vuông',
+          pourquoi:
+            'Liếc một cái là biết vua có đuổi kịp tốt không. Nó thay cho việc tính sáu nước và không bao giờ sai.',
+        },
+        'les-finales-objectif': {
+          titre: 'Tàn cuộc có mục tiêu rõ ràng',
+          pourquoi:
+            '3568 thế cờ được sắp xếp, có mục tiêu cho sẵn (thắng hoặc giữ hòa) và máy tính phòng thủ tốt nhất có thể. Bài luyện có lợi nhất ở bậc này.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Đòn thí quân tính được',
+          pourquoi:
+            'Quanh mức 1600, số lần bỏ lỡ thí quân ít hơn số lần thí sai. Bài tập dạy kiểm tra trước khi cho.',
+        },
+        'le-roi-devient': {
+          titre: 'Vua trở thành quân chiến đấu',
+          pourquoi:
+            'Ở tàn cuộc, vua tấn công. Ai mắc lại ở đây thường giấu vua theo thói quen và mất nhịp ở từng nước.',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: 'Phòng ngừa trước khi tiến',
+      promesse:
+        'Bạn có kỹ thuật và kế hoạch. Khoảng cách tới 2200 là chơi chống lại ý tưởng của đối thủ, không chỉ vì ý tưởng của mình, và không bao giờ thua một ván đã thắng nữa.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Đòn xiên và tia X',
+          pourquoi:
+            'Những mô típ vẫn đắt giá ở trình độ cao, vì chúng tác động xuyên qua quân và khó kiểm tra khi thiếu thời gian.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Con đường thắng duy nhất trong nhiều tàn cuộc: đối thủ buộc phải đi và nước nào cũng làm mọi thứ tệ hơn. Nó được chuẩn bị, không phải tình cờ gặp.',
+        },
+        'relire-ses-propres': {
+          titre: 'Đọc lại ván cờ của mình',
+          pourquoi:
+            'Đến đây bài học chung ít tác dụng: điều còn phải sửa là của riêng bạn và chỉ đọc được ở một nơi, trong các ván của bạn.',
+        },
+        'les-positions-ou': {
+          titre: 'Những thế cờ mà mọi quân đều được bảo vệ',
+          pourquoi:
+            'Thí quân thế trận và tấn công dài hạn: thứ còn lại khi không có chiến thuật. Điểm trên 1900 nằm ở đó.',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Không để quân nào treo',
+      consigne:
+        'Trước mỗi nước, hãy điểm lại các quân của bạn: quân nào bị tấn công, và bởi quân gì? Chưa có câu trả lời thì chưa đi.',
+      aRegarder:
+        'Mỗi khi lời bình nhắc đến một quân treo, của bạn hay của đối thủ, chủ đề đang xuất hiện.',
+    },
+    fourchettes: {
+      nom: 'Đòn đôi',
+      consigne:
+        'Tìm những ô mà mã chạm được hai quân cùng lúc, của bạn hay của đối thủ. Hậu và tốt cũng tạo đòn đôi.',
+      aRegarder: 'Để ý các cặp quân trên những ô cùng màu, cách nhau một bước mã.',
+    },
+    clouages: {
+      nom: 'Ghim và xiên',
+      consigne:
+        'Đặt các quân nặng của bạn thẳng hàng với quân đối thủ, và tránh xếp quân mình trước vua hay hậu của mình.',
+      aRegarder: 'Các đường chéo và cột nơi vua và hậu đối thủ đứng: đòn ghim sinh ra ở đó.',
+    },
+    couloir: {
+      nom: 'Hàng cuối',
+      consigne:
+        'Canh cả hai hàng cuối: của đối thủ để đột nhập, của bạn để không bị nhốt. Sớm mở một ô thoát cho vua.',
+      aRegarder: 'Sau mỗi lần đổi quân nặng, hãy hỏi ai đang kiểm soát hàng tám.',
+    },
+    developpement: {
+      nom: 'Đưa hết quân ra',
+      consigne:
+        'Một tốt vào trung tâm, rồi mỗi nước một quân mới cho đến khi tất cả đã ra và vua an toàn. Không quân nào đi hai lần.',
+      aRegarder:
+        'Đếm số quân đã phát triển ở nước mười. Tám là tuyệt vời; nếu là bốn, lần sau vẫn chủ đề này.',
+    },
+    colonnes: {
+      nom: 'Cột mở',
+      consigne:
+        'Tìm cột không có tốt và đặt một xe vào đó. Rồi xe thứ hai phía sau, và tiến vào hàng bảy.',
+      aRegarder: 'Cấu trúc tốt: cột mở đã hiện sẵn ở đó, không cần tính toán gì.',
+    },
+    'avant-poste': {
+      nom: 'Tiền đồn',
+      consigne:
+        'Tìm một ô phía trước mà không tốt nào của đối thủ tấn công được, và đặt mã vào đó. Nó sẽ ở lại đến cuối.',
+      aRegarder: 'Những ô trước tốt lạc hậu của đối thủ, và những ô mà cấu trúc của họ đã bỏ hẳn.',
+    },
+    'roi-expose': {
+      nom: 'Tấn công vua',
+      consigne:
+        'Trước khi tấn công, đếm quân công và quân thủ. Ba chọi hai là đủ; hai chọi ba không bao giờ thành công.',
+      aRegarder: 'Hàng tốt che vua: ngay khi một ô mở ra trước vua, chủ đề đã ở đó.',
+    },
+    'pion-passe': {
+      nom: 'Tốt thông',
+      consigne:
+        'Tạo tốt thông ở bên bạn có đa số, đẩy nó lên và đặt xe phía sau. Chặn tốt thông của đối thủ bằng mã.',
+      aRegarder: 'Ngay khi hai hậu rời bàn, đếm tốt ở mỗi cánh: bên đa số cho biết nên chơi ở đâu.',
+    },
+    'deux-faiblesses': {
+      nom: 'Nguyên tắc hai điểm yếu',
+      consigne:
+        'Cố định điểm yếu thứ nhất, rồi mở mặt trận thứ hai ở đầu kia. Hàng thủ không thể giữ cả hai.',
+      aRegarder:
+        'Tốt cô lập, tốt chồng và tốt lạc hậu của cả hai bên: đó là những điểm yếu cần cố định.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Giản dị và hiện đại.',
+    },
+    'pieces-rhos': {
+      note: 'Màu phẳng, thuộc phạm vi công cộng.',
+    },
   },
 
   memo: {
@@ -2943,21 +3587,69 @@ export const vi: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Giá trị từng quân',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Chiếu hết hàng cuối',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Quân bị bẫy',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Cột mở',
+      },
+      'avant-poste': {
+        title: 'Tiền đồn',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: 'Vua trở thành quân chiến đấu',
+      },
+      opposition: {
+        title: 'Đối vua',
+      },
+      'regle-du-carre': {
+        title: 'Quy tắc hình vuông',
+      },
+      'pion-passe': {
+        title: 'Tốt thông',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Ghim quân',
+      },
+      decouverte: {
+        title: 'Tấn công mở',
+      },
+      'elimination-defenseur': {
+        title: 'Loại bỏ quân bảo vệ',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — học, chơi và tiến bộ trong cờ vua',
+    ogTitle: 'Le Coup Parfait — cờ vua, cuối cùng cũng được giải thích',
     androidApp: 'Ứng dụng Android',
+    privacy: 'Chính sách quyền riêng tư',
     deleteAccount: 'Xóa tài khoản của bạn',
     installDesktop: 'Cài trên máy tính',
     about: 'Giới thiệu',
     admin: 'Quản trị',
     friends: 'Bạn bè',
     analysis: 'Phân tích một ván',
+    sharedAnalysis: 'Một ván cờ đã phân tích',
+    listen: 'Nghe chương trình học',
     learn: 'Học',
     levelTest: 'Kiểm tra trình độ',
     tier: 'Bậc của bạn',
@@ -2970,17 +3662,27 @@ export const vi: Traduction = {
     credits: 'Ghi công và giấy phép',
     editor: 'Trình sửa thế cờ',
     train: 'Luyện tập',
+    study: 'Nghiên cứu',
     studies: 'Nghiên cứu',
     endgames: 'Tàn cuộc',
     glossary: 'Thuật ngữ',
+    opponents: 'Các đối thủ nhân tạo',
+    playFriend: 'Chơi với ai đó',
+    playLichess: 'Với người chơi trên Lichess',
     play: 'Chơi',
+    local: 'Cùng màn hình',
     computer: 'Đấu với máy',
     computerDesc: 'Các đối thủ được cân chỉnh, từ nước đi đầu tiên đến đại kiện tướng.',
+    liveGame: 'Ván cờ trực tiếp',
+    lesson: 'Ván cờ luyện tập',
     watch: 'Xem một ván',
+    watchSomeone: 'Ván cờ của {pseudo}',
     forgotten: 'Quên mật khẩu',
     elo: 'Máy tính Elo',
+    arbitration: 'Ghi nhớ cho trọng tài',
     tools: 'Công cụ',
     draw: 'Bốc thăm',
+    stakes: 'Điều cốt lõi trong khai cuộc',
     openings: 'Khai cuộc',
     more: 'Thêm',
     settings: 'Cài đặt',
@@ -2989,8 +3691,10 @@ export const vi: Traduction = {
     duel: 'Đấu câu đố',
     reset: 'Mật khẩu mới',
     stats: 'Thống kê',
+    tournament: 'Giải đấu',
     tournaments: 'Giải đấu',
     computerTournament: 'Giải đấu với máy tính',
+    verify: 'Xác nhận địa chỉ',
     vision: 'Nhìn bàn cờ',
     lessonNotFound: 'Không tìm thấy bài học',
   },
@@ -3004,31 +3708,48 @@ export const vi: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} thách đấu bạn',
+    unrecognisedFormat: 'Không nhận ra định dạng',
     paste: 'Dán',
     asImage: 'Hình ảnh',
     flip: 'Lật',
     clear: 'Làm trống',
     remove: 'Xóa',
+    toMove: 'Lượt đi',
+    beforeEachMove: 'Trước mỗi nước',
+    except: 'Trừ khi',
+    syllabus: 'Chương trình',
     refresh: 'Làm mới',
     chapter: 'Chương',
     undo: 'Hoàn tác',
     options: 'Tùy chọn',
     seeMyTier: 'Xem bậc của tôi',
+    whichGames: 'Hiện những ván nào',
     watch: 'Xem',
     back: 'Quay lại',
     startPosition: 'Thế cờ ban đầu',
+    aNameAndPassword: 'một tên người dùng và một mật khẩu',
+    freeNoEmail: 'miễn phí, không bắt buộc email',
+    playArrow: 'Chơi →',
     nextMove: 'Nước tiếp',
     toEnd: 'Cuối',
     capturedPieces: 'Quân đã bắt',
     send: 'Gửi',
     goDeeper: 'Tìm hiểu sâu hơn',
+    service: 'Dịch vụ',
     load: 'Tải',
+    mainNav: 'Điều hướng chính',
     sections: 'Các mục',
     needsAccount: 'cần có tài khoản',
+    quickNav: 'Điều hướng nhanh',
+    secondaryLinks: 'Liên kết khác',
+    erase: 'Xóa',
     invitation: 'Lời mời',
+    notification: 'Thông báo',
     giveUp: 'Bỏ cuộc',
     reset: 'Đặt lại',
     analyse: 'Phân tích',
+    goPlay: 'Đi chơi',
+    deadLinkShort: 'Liên kết không dùng được',
     newRecord: 'Kỷ lục mới!',
     show: 'Hiện',
     hide: 'Ẩn',
@@ -3041,6 +3762,14 @@ export const vi: Traduction = {
     doorComputer: 'Chơi với máy tính',
     createAccount: 'Tạo tài khoản',
     community: 'Cộng đồng',
+    communityIntro:
+      'Những người chơi khác và những gì bạn làm cùng họ: so sánh, gặp lại nhau và xem các ván nói gì về lối chơi của bạn.',
+    leaderboardBlurb:
+      'Ai chơi ở đây và trình độ nào. Mỗi thể thức thời gian có bảng riêng, câu đố tính riêng.',
+    friendsBlurb:
+      'Sổ địa chỉ: ai đang trực tuyến, ai thách đấu bạn và liên kết mời cho người chưa có tài khoản.',
+    statsBlurb:
+      'Các ván nói gì về lối chơi của bạn: khai cuộc kém nhất, thể thức hợp với bạn, giờ bạn chơi dở.',
     serverDown: 'Không kết nối được máy chủ.',
     changeAvatar: 'Đổi ảnh đại diện',
     pickAvatar: 'Chọn ảnh đại diện',
@@ -3053,10 +3782,18 @@ export const vi: Traduction = {
     replayAnswer: 'Nghe lại câu trả lời',
     askPlaceholder: 'Đặt câu hỏi…',
     askAboutPosition: 'Đặt câu hỏi về thế cờ này',
+    driverChessnutUsb: 'Chessnut qua cáp',
+    driverChessnutUsbModels: 'Air, Air+, Pro (thử nghiệm)',
+    driverMillenniumUsb: 'Millennium qua cáp',
+    driverMillenniumUsbModels: 'ChessLink qua USB',
+    driverPegasusModels: 'phát hiện quân, có đèn LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (không đèn LED)',
     noBluetooth: 'Trình duyệt này không hỗ trợ Bluetooth.',
     noHid: 'Trình duyệt này không hỗ trợ WebHID.',
     noSerial: 'Trình duyệt này không hỗ trợ Web Serial.',
+    noStreams: 'Cổng nối tiếp không cho đọc lẫn ghi.',
     connectFailed: 'Không kết nối được.',
+    gattFailed: 'Kết nối GATT thất bại.',
     noCardChosen: 'Chưa chọn bàn cờ.',
     cardDisconnected: 'Bàn cờ đã ngắt kết nối.',
     cardDisconnectedWhy: 'Bàn cờ đã ngắt kết nối: {raison}',
@@ -3090,6 +3827,8 @@ export const vi: Traduction = {
     rowNext: 'Xem phần còn lại của hàng',
     maiaDown: 'Không kết nối được với Maia.',
     engineCouldntPlay: 'Máy không đi được. Hãy thử lại hoặc tải lại trang.',
+    unreadableResponse: 'Không đọc được phản hồi của nhà cung cấp.',
+    noStream: 'Nhà cung cấp không trả về luồng dữ liệu.',
     evalOverTime: 'Diễn biến đánh giá trong ván',
     previousMove: 'Nước trước',
     seeYouSoon: 'Hẹn gặp lại!',
@@ -3107,6 +3846,90 @@ export const vi: Traduction = {
       'Hỏi máy nước đi tốt nhất?\n\nĐối thủ sẽ được báo trong phần trò chuyện của ván.',
   },
 
+  catalog: {
+    setStauntonHint: 'Chuẩn thi đấu từ năm 1849.',
+    setMeridaHint: 'Đường nét rõ, rất dễ đọc khi nhỏ.',
+    setAlphaHint: 'Dáng chắc nịch, không chi tiết thừa.',
+    setChessnutHint: 'Giản dị và hiện đại.',
+    setFantasy: 'Kỳ ảo',
+    setFantasyHint: 'Khối chạm khắc, bóng đổ mềm.',
+    setCeltic: 'Celtic',
+    setCelticHint: 'Hoa văn đan và nét khắc.',
+    setSpatial: 'Không gian',
+    setSpatialHint: 'Hình khối tương lai có phối cảnh.',
+    setRhosHint: 'Màu phẳng, thuộc phạm vi công cộng.',
+    setPixelHint: 'Lời chào tới những bàn cờ 8 bit.',
+    setLetter: 'Chữ cái',
+    setLetterHint: 'Chỉ chữ cái đầu: dễ đọc nhất.',
+    boardAurore: 'Cực quang',
+    boardNoyer: 'Óc chó',
+    boardMarbre: 'Cẩm thạch',
+    boardArdoise: 'Đá phiến',
+    boardMousse: 'Rêu',
+    boardPapier: 'Giấy',
+    boardNeon: 'Neon',
+    boardSepia: 'Nâu đỏ',
+    matIvory: 'Ngà',
+    matMarble: 'Cẩm thạch',
+    matGlass: 'Thủy tinh',
+    colClassic: 'Ngà và gỗ mun',
+    colClassicHint: 'Màu của một bộ cờ thi đấu thật.',
+    colPure: 'Trắng và đen',
+    colPureHint: 'Tương phản tối đa, không thể nhầm.',
+    colWood: 'Gỗ phong và óc chó',
+    colWoodHint: 'Hai loại gỗ ấm.',
+    colMarble: 'Cẩm thạch',
+    colMarbleHint: 'Lạnh như đá.',
+    colTheme: 'Theo chủ đề',
+    colThemeHint: 'Quân cờ lấy màu của bàn cờ.',
+    colCustom: 'Tùy chỉnh',
+    colCustomHint: 'Tự chọn cả hai màu.',
+    careerGate: 'Sự nghiệp cần tài khoản',
+    careerGateWhy: 'Mười hai chương và tiến độ được giữ lại: sẽ vô nghĩa nếu nó mất khi đóng thẻ.',
+    careerGain1: 'Sao, cấp bậc và thành tích được lưu',
+    careerGain2: 'Tiếp tục từ chỗ dừng, trên mọi thiết bị',
+    careerGain3: 'Đối thủ theo đúng trình độ của bạn, từng chương một',
+    tourneyGate: 'Giải đấu cần tài khoản',
+    tourneyGateWhy:
+      'Đấu trường ghép cặp người chơi qua nhiều vòng: nó phải tìm được bạn giữa các ván.',
+    tourneyGain1: 'Tạo đấu trường và ghi tên người chơi khác',
+    tourneyGain2: 'Bảng xếp hạng nối tiếp từ vòng này sang vòng khác',
+    tourneyGain3: 'Giải đơn với máy tính, kèm bảng điểm',
+    friendsGate: 'Danh sách bạn bè cần tài khoản',
+    friendsGateWhy: 'Bạn bè tìm nhau bằng tên người dùng: vì vậy cần có một tên.',
+    friendsGain1: 'Thách đấu chỉ với một cú nhấp, không cần liên kết',
+    friendsGain2: 'Xem ai đang trực tuyến và ai đang chờ nước đi của bạn',
+    friendsGain3: 'Liên kết mời mang tên bạn',
+    corrGate: 'Cờ thư cần tài khoản',
+    corrGateWhy:
+      'Ván cờ kéo dài nhiều ngày phải nhận ra bạn mỗi lần quay lại, nếu không nó mất ngay khi đóng thẻ.',
+    corrGain1: 'Nhiều ván cùng lúc, theo nhịp của bạn',
+    corrGain2: 'Bộ đếm cho biết ván nào đến lượt bạn',
+    corrGain3: 'Không cần để gì mở giữa hai nước đi',
+    statsGate: 'Thống kê cần tài khoản',
+    statsGateWhy: 'Được tính từ các ván đã lưu: không có tài khoản, ván cờ không thuộc về ai.',
+    statsGain1: 'Độ chính xác và Elo ước tính, từng ván một',
+    statsGain2: 'Những khai cuộc bạn chơi nhiều nhất và kết quả',
+    statsGain3: 'Giai đoạn khiến bạn mất nhiều điểm nhất',
+    studiesGate: 'Nghiên cứu cần tài khoản',
+    studiesGateWhy: 'Nghiên cứu là của bạn và vẫn còn đó lần sau: cần biết nó thuộc về ai.',
+    studiesGain1: 'Các thế cờ có chú giải, được lưu và tiếp tục',
+    studiesGain2: 'Các biến được lưu cùng chú giải',
+    dailyGate: 'Thử thách trong ngày cần tài khoản',
+    dailyGateWhy:
+      'Cùng một thế cờ cho mọi người, mỗi ngày một lần: đó là chuỗi, và chuỗi được đếm theo thời gian.',
+    dailyGain1: 'Số ngày liên tiếp và kỷ lục của bạn',
+    dailyGain2: 'Mục tiêu trong ngày và điểm thưởng',
+    dailyGain3: 'Các câu đố thường vẫn tự do và không giới hạn',
+  },
+
+  announce: {
+    fromTeam: 'Đôi lời từ đội ngũ',
+    forYou: 'Tin nhắn cho bạn',
+    signed: 'từ {auteur}',
+    dismiss: 'Đóng tin nhắn',
+  },
+
   admin: {
     title: 'Quản trị',
     tabTools: 'Công cụ',
@@ -3116,6 +3939,7 @@ export const vi: Traduction = {
     tryAgain: 'Hãy thử lại sau giây lát.',
     serverDown: 'Không kết nối được máy chủ.',
     modeComputer: 'Đấu với máy',
+    modeTournament: 'Giải đấu',
     modeCorrespondence: 'Cờ thư',
     paceRapid: 'Cờ nhanh',
     paceClassical: 'Cờ tiêu chuẩn',
@@ -3126,6 +3950,7 @@ export const vi: Traduction = {
     statusStalemate: 'Hết nước đi',
     filterAll: 'Tất cả',
     filterOnline: 'Trực tuyến',
+    actionImpossible: 'Không thể thực hiện.',
     search: 'Tìm',
     online: 'trực tuyến',
     gamesCount: '{n} ván',
@@ -3139,9 +3964,48 @@ export const vi: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Cờ vua',
+    avatarChessHint: 'Các quân cờ, cho đúng chủ đề.',
+    avatarAnimals: 'Động vật',
+    avatarAnimalsHint: 'Dễ nhận ra nhất khi thu nhỏ.',
+    avatarCreatures: 'Sinh vật',
+    avatarCreaturesHint: 'Cho ai thích trí tưởng tượng.',
+    avatarNature: 'Thiên nhiên',
+    avatarNatureHint: 'Đơn giản, dễ nhìn, khiêm tốn.',
+    avatarObjects: 'Đồ vật',
+    avatarObjectsHint: 'Một chút cá tính, không cần linh vật.',
     checkmate: 'Chiếu hết',
+    gains: 'Được {n} điểm',
+    gainsOne: 'Được {n} điểm',
+    loses: 'Mất {n} điểm',
+    losesOne: 'Mất {n} điểm',
     evenTrade: 'Đổi ngang',
     safeSquare: 'Ô an toàn',
+    withCheck: ' · chiếu',
+    defaultVoice: 'giọng mặc định',
+    systemDefaultVoice: 'giọng mặc định của hệ thống',
+    neuralDown: 'Máy chủ giọng nói nơ-ron không phản hồi.',
+    engineSlow: 'Động cơ khởi động quá lâu.',
+    engineStopped: 'Động cơ đã dừng',
+    engineNotStarted: 'Động cơ chưa khởi động',
+    analysisCancelled: 'Đã hủy phân tích',
+    positionRejected: 'Thế cờ không hợp lệ: động cơ không phân tích được.',
+    iaUnreadable: 'Không đọc được phản hồi của nhà cung cấp.',
+    iaNoStream: 'Nhà cung cấp không trả về luồng dữ liệu.',
+    loading3d: 'Đang tải 3D…',
+    iaModelUnavailable:
+      'Mô hình này không dùng được với khóa của bạn. Hãy chọn mô hình khác trong danh sách.',
+    iaKeyRefused: 'Khóa của bạn bị từ chối. Hãy kiểm tra trong cài đặt.',
+    iaOutOfCredit: 'Bạn đã hết hạn mức ở nhà cung cấp này.',
+    iaNoSuchModel: 'Nhà cung cấp này không có mô hình đó. Hãy chọn mô hình khác.',
+    iaTooMany: 'Quá nhiều yêu cầu liên tiếp. Hãy đợi vài giây.',
+    iaUnreachable:
+      'Không kết nối được dịch vụ. Nếu nó chạy trên máy bạn, hãy cho phép nó trả lời trang web (biến OLLAMA_ORIGINS với Ollama).',
+    iaTimeout: 'Nhà cung cấp phản hồi quá lâu.',
+    iaPickModel: 'Hãy chọn mô hình trước.',
+    iaEnterKey: 'Hãy nhập khóa trước.',
+    iaServerError: 'Nhà cung cấp đang gặp sự cố (lỗi {code}). Hãy thử lại sau giây lát.',
+    iaNoProvider: 'Chưa cấu hình nhà cung cấp nào.',
   },
 
   common: {
@@ -3149,6 +4013,9 @@ export const vi: Traduction = {
     moveNumber: 'Nước {n}',
     moveNumberLower: 'nước {n}',
     by: 'bởi {nom}',
+    assistant: 'Trợ lý',
+    evaluation: 'Đánh giá: {valeur}',
+    gamesShort: '{n} v.',
     white: 'Trắng',
     black: 'Đen',
     bullet: 'Bullet',

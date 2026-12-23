@@ -86,7 +86,7 @@ export function QueteTerminee({
           {t(quete.label)}
         </h2>
         <p className="mt-1.5 text-sm font-semibold text-[var(--q-best)]">
-          +{quete.xp} points
+          +{t('last.pointsCount', { n: quete.xp })}
           {serie != null && serie > 0 && (
             <span className="ml-2 inline-flex items-center gap-1 text-[var(--q-inaccuracy)]">
               <Flame size={13} aria-hidden />

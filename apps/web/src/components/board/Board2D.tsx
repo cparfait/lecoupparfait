@@ -41,7 +41,7 @@ import {
   squareCentre,
   squarePosition,
 } from './boardKit.ts'
-import { PIECE_ARTICLE, PIECE_NAMES, QUALITY_STYLES, type MoveQuality } from '@coupparfait/core'
+import { QUALITY_STYLES, type MoveQuality } from '@coupparfait/core'
 import { PromotionPicker } from './PromotionPicker.tsx'
 import { SAFETY_COLOURS, evaluateMoveSafety, type SafetyVerdict } from './moveSafety.ts'
 import { playSound } from '@/lib/sound.ts'
@@ -889,7 +889,7 @@ export const Board2D = memo(function Board2D({
                 <Case
                   key={square}
                   square={square}
-                  libelle={libelleDeCase(square, parCase.get(square))}
+                  libelle={libelleDeCase(t, square, parCase.get(square))}
                   selectionnee={selected === square}
                   skin={skin}
                   spotlit={spotlightSet ? spotlightSet.has(square) : true}
@@ -1566,15 +1566,17 @@ function shift(file: number, rank: number): Square | null {
  * « e4, pion blanc » ou « e4, vide » : le nom de la case ne suffisait pas.
  *
  * Un lecteur d'écran lisait soixante-quatre coordonnées et rien d'autre : on
- * ne pouvait pas savoir ce qu'il y avait dessus sans regarder. L'adjectif
- * s'accorde — « tour blanche », « pion blanc » — grâce à l'article du cœur.
+ * ne pouvait pas savoir ce qu'il y avait dessus sans regarder. Le nom de la
+ * pièce vient de l'éditeur de position, qui l'a déjà dans toutes les langues.
  */
-function libelleDeCase(square: Square, piece: BoardPiece | undefined): string {
-  if (!piece) return `${square}, vide`
+function libelleDeCase(
+  t: ReturnType<typeof useT>,
+  square: Square,
+  piece: BoardPiece | undefined,
+): string {
+  if (!piece) return t('editor.emptySquare', { c: square })
   const type = piece.type as PieceSymbol
-  const feminin = PIECE_ARTICLE[type] === 'la'
-  const couleur = piece.color === 'w' ? (feminin ? 'blanche' : 'blanc') : feminin ? 'noire' : 'noir'
-  return `${square}, ${PIECE_NAMES[type].fr} ${couleur}`
+  return `${square}, ${t(`editor.pieces.${piece.color}${type}`)}`
 }
 
 /** Retracer la même flèche l'efface — c'est le comportement attendu. */

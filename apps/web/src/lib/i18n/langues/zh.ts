@@ -184,6 +184,25 @@ export const zh: Traduction = {
 
   credits: {
     title: '鸣谢与许可',
+    engines: '引擎与规则',
+    datasets: '数据集',
+    assets: '图像与音效',
+    libraries: '程序库',
+    intro:
+      '没有他人的自由劳动，就没有 Le Coup Parfait。以下内容均按其许可使用，本页面也是其中一部分：好几项许可明确要求署名。',
+    licenceTitle: 'Le Coup Parfait 的许可',
+    licenceBefore: 'Le Coup Parfait 的许可是',
+    licenceStrong: 'GNU Affero General Public License v3 或更高版本',
+    licenceAfter:
+      '。这并非随意选择：Stockfish 采用 GPL，任何包含它的作品都必须采用兼容的许可。AGPL 为在线服务增加了关键条款：托管修改版的人必须公开其源代码。',
+    licenceConcretely:
+      '实际上：你可以使用、修改、为朋友托管、再分发。唯一的义务是让后来者也能这样做。',
+    nonCommercialBefore: '采用以下许可的棋子套装：',
+    nonCommercialAfter:
+      '（非商业用途）。它们再漂亮也被有意排除，因为该条款会使自由再分发无法实现。',
+    moreAboutProject: '更多项目信息',
+    by: '作者：{auteur}',
+    librariesCount: '应用中包含的 {n} 个库。',
   },
 
   play: {
@@ -257,6 +276,7 @@ export const zh: Traduction = {
     summaryRated: '等级分对局',
     summaryCoach: '教练已开启',
     summaryPlain: '无讲解',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: '正在加载引擎…',
     thinking: '思考中…',
     engineLevel: '等级 {niveau}',
@@ -298,6 +318,7 @@ export const zh: Traduction = {
     unratedUnavailable: '等级分服务当时不可用。对局已存档。',
     unratedUnknown: '服务器没有计入。',
     tcMinutes: '{m} 分钟',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: '不限时',
     tcHelp3: '每方三分钟，不加秒。锻炼反应。',
     tcHelp5: '每方五分钟，不加秒。',
@@ -311,6 +332,7 @@ export const zh: Traduction = {
     ladderLabel: '选择对手等级，1 至 {n}',
     ladderCard: '等级 {n}，{nom}，约 {elo} Elo',
     ladderLevel: '等级 {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: '已战胜',
     ladderTier: '“{palier}”阶段。不确定自己的水平？',
     ladderTest: '水平测试会告诉你',
@@ -586,15 +608,19 @@ export const zh: Traduction = {
 
   myGames: {
     yourUsernameOn: '你的 {service} 用户名',
+    usernameOn: '{service} 用户名',
     vsComputer: '与电脑对弈',
+    local: '两人同屏',
     vsSomeone: '与他人对弈',
     won: '胜',
     lost: '负',
     title: '你的对局',
+    hint: '你在这里下过的对局。点一下即可载入，然后只需开始分析。',
     collapse: '收起列表',
     versus: '对手：{nom}',
     someOpponent: '未知',
     level: '· 第 {n} 级',
+    showOthers: '显示其他 {n} 局',
   },
 
   moveReport: {
@@ -696,6 +722,7 @@ export const zh: Traduction = {
     firstMove: '第一步（Home）',
     previousArrow: '上一步（左箭头）',
     nextArrow: '下一步（右箭头）',
+    lastMove: '最后一步（End）',
   },
 
   gate: {
@@ -759,8 +786,55 @@ export const zh: Traduction = {
   },
 
   confidentialite: {
+    title: '隐私政策',
+    intro:
+      'Le Coup Parfait 了解你的哪些信息、原因、保存多久，以及如何全部删除。没有广告，没有访问量统计，也不转卖：这些在这里都不存在。',
+    updated: '更新日期：{date}',
+    whoTitle: '由谁负责',
+    who: '本网站是自由软件 Le Coup Parfait 的一个实例，由其管理员运营，只有管理员能访问服务器和数据库。',
+    contact: '有关你数据的任何问题：{contact}。',
+    contactUnknown: '有关你数据的任何问题，请写信给本实例的管理员。',
+    withoutAccountTitle: '没有账号时',
+    withoutAccount:
+      '没有账号也可以下棋、学习和分析。这时你的设置和进度只留在浏览器里，服务器看不到。只保存一个语言 Cookie，让服务器的消息使用正确的语言（一年）。',
+    accountTitle: '有账号时',
+    accountPublic:
+      '你的用户名、头像、等级分、统计和最近的对局。它们是公开的：排行榜就是这样运作的。',
+    accountPassword: '你密码的哈希值，绝不是密码本身。',
+    accountGoogle:
+      '如果用 Google 登录：你的 Google 账号标识，以及已验证的电子邮箱。Google 一方也会知道你登录了 Le Coup Parfait。',
+    accountEmail: '你提供的电子邮箱：仅用于找回密码。',
+    accountProgress:
+      '你的对局、进度（课程、战术题、生涯、每日挑战）、保存的分析和研究、教练跟踪的账号、你的好友和挑战。',
+    accountSessions:
+      '你的登录会话，附浏览器名称以便你认出自己的设备，以及保持登录的 Cookie（30天）。',
     notificationsTitle: '通知',
+    notifications:
+      '如果开启，设备会连同你的时区一起登记，使每日提醒准时到达。在浏览器中，内容只为该浏览器加密：Google、Mozilla 或 Apple 只负责转发，无法阅读。在 Android 应用中，通知经过 Google 的 Firebase Cloud Messaging，它可以读到标题和正文，例如“有人邀请你下棋”。“不再接收”会删除登记。',
+    outsideTitle: '哪些数据会离开服务器',
+    outsideTablebase: '不超过七个棋子的残局：只把局面发送到 Lichess 残局库。',
+    outsideImport: '导入对局：你输入的用户名会发送到 chess.com 或 Lichess。',
+    outsideLichess:
+      '如果关联账号在 Lichess 上下棋：你的浏览器直接与 Lichess 通信，Lichess 能看到你的对局和 IP 地址。授权保存在你的设备上，从不到达本服务器。“取消关联”会撤销授权。',
+    outsideCoach:
+      '如果让教练跟踪某个账号：你的 Chess.com 或 Lichess 用户名保存在这里，我们的服务器会定期读取你在那里的对局，直到你停止为止。',
+    outsideAi:
+      '如果设置了 AI 助手：局面或着法、分析和你的问题会发送给你选择的服务商（OpenAI、Anthropic、Google、Mistral、OVHcloud……），不含棋手姓名。如需密钥，它会经过本服务器，但不会被保存，也不会写入任何日志。Ollama 等本地模型由你的浏览器直接调用。',
+    outsideEmail: '找回密码的邮件，发送到你的邮箱。',
+    outsideVoice:
+      '浏览器的语音合成可能会使用在线服务，取决于你的系统。服务器自带的语音留在服务器上。',
+    outsideNothingElse: '除此之外没有别的：没有任何字体、脚本或图片从其他网站加载。',
+    chatTitle: '对局中的聊天',
+    chat: '实时对局中的消息只在对局期间保留。如果你举报某条消息，它会连同作者的用户名保存，供管理员查看，最迟90天后删除。你屏蔽的棋手名单留在你的浏览器里。',
+    retentionTitle: '保存多久',
+    retention:
+      '只要账号存在，数据就会保留。会话在30天后过期。数据库每天备份，每份备份保留14天：因此已删除的数据在两周后彻底消失。',
     deleteTitle: '删除你的账号',
+    delete:
+      '你可以随时在个人资料或专门页面删除账号，应用和浏览器中都可以。只属于你的一切都会删除。对局也属于你的对手，因此以匿名保留，不会指向你。',
+    rightsTitle: '你的权利',
+    rights:
+      '你可以写信给上述联系人，索取数据副本，或要求更正、删除。如有异议，也可以联系你所在地的数据保护机构。',
   },
 
   horsLigne: {
@@ -819,6 +893,23 @@ export const zh: Traduction = {
     alreadyDone: '之前已完成',
     confirmed: '地址已确认',
     accountWorks: '账号可以使用：只差确认地址。',
+  },
+
+  stakesList: {
+    pageIntro: '用目标而不是变例来讲解 {n} 个开局：思路、兵形结构、双方的计划，以及前十步的陷阱。',
+    afterE4: '1.e4 之后',
+    afterE4Sub: '立即占领中心，以及六种应对方式。',
+    afterD4: '1.d4 之后',
+    afterD4Sub: '更慢、更封闭，计划可延续三十步。',
+    noCentrePawn: '中心无兵',
+    noCentrePawnSub: '英国式开局和列蒂开局：用棋子从远处控制中心。',
+    title: '开局的要点',
+    intro:
+      '没有变例要背。如果第十一步不知道自己要什么，记住十步理论也没用，而对手几乎总在第四步就脱谱。剩下的是计划：每个开局三句话，整盘棋都适用。',
+    searchPlaceholder: '搜索开局、ECO 代码、陷阱……',
+    searchAria: '在开局卡片中搜索',
+    noMatch: '没有与“{recherche}”匹配的卡片。浏览器收录了全部 3,810 个有名称的开局。',
+    explorerNote: '没有你的开局？浏览器收录 3,810 个，能识别换序，并按水平提供统计。',
   },
 
   game: {
@@ -884,6 +975,7 @@ export const zh: Traduction = {
       continuedUntimed: '对局在结束后继续：此结果不计入统计。',
       rewindMate: '回到将杀之前',
       rewindMateHint: '这局仍算输。换种方式重下结尾，看看还能怎么办。“悔棋”可以退得更远。',
+      pgnEvent: 'Le Coup Parfait 对局',
       seanceTheme: '本次训练的主题',
       seanceNever: '这局棋没有出现该主题。这很正常：换一局再试同样的训练。',
       seanceFor: '对你有利',
@@ -1021,7 +1113,80 @@ export const zh: Traduction = {
   },
 
   ia: {
+    title: 'AI 助手',
+    optional: '可选。没有它，应用的其他功能照常使用。',
+    blurbBefore:
+      '每步棋的讲解都由应用自己撰写，离线运行，不需要任何密钥。接入你自己的账号，可以再多一项功能：',
+    blurbStrong: '让 AI 复盘整盘棋，并提出你自己的问题',
+    blurbAfter: '：“如果我走别的呢？”、“那个格子为什么弱？”。',
+    enable: '启用助手',
+    enableHint: '使用自己的账号，或者不需要账号的免费服务。',
+    provider: '服务商',
+    onYourMachine: '在你的电脑上',
+    keyRequired: '需要密钥',
+    keyOptional: '密钥可选',
+    apiKey: 'API 密钥',
+    pasteKey: '在此粘贴你的密钥',
+    keyOptionalPlaceholder: '如果服务不要求，就留空',
+    keyStorage: '只保存在这个浏览器里：绝不会存到我们的服务器，也不会与你的账号关联。',
+    model: '模型',
+    refreshList: '刷新列表',
+    pickModel: '— 选择模型 —',
+    savedModel: '{modele}（已保存）',
+    noModelLocal: '没有检测到模型。请启动服务，下载一个模型，然后刷新。',
+    noModelRemote: '输入密钥查看列表，或者填写你的服务商使用的模型名称。',
+    retiredModel: '这个模型属于已停用的一代，第一次调用就会失败：请选择更新的模型。',
+    seeModels: '查看 {fournisseur} 提供的模型 ↗',
+    answerLength: '回答长度',
+    lengthShort: '很短',
+    lengthMedium: '适中',
+    lengthLong: '详细',
+    testConnection: '测试连接',
+    testOk: '有回应',
+    testKo: '失败',
+    answers: '助手有回应。',
+    noAnswer: '助手没有回应。',
+    remoteKeyBefore: '你的密钥保存在这个浏览器里，只会发送给',
+    remoteKeyMiddle: '。由于浏览器禁止直接调用这些服务，请求会',
+    remoteKeyStrong: '经过这台服务器',
+    remoteKeyAfter:
+      '，它只负责转发，不保留任何内容。如果站点不是你自己托管的，就需要信任托管者；本地服务没有这个问题。',
+    localKeyBefore: '这项服务在你的电脑上运行：浏览器直接与它通信，',
+    localKeyStrong: '没有任何内容经过我们的服务器',
+    localKeyAfter: '。如果调用失败，通常需要允许它响应网页（Ollama 的变量',
+    localKeyEnd: '）。',
+    keysCleared: '已从这个浏览器清除密钥。',
+    clearKeys: '从这个浏览器清除我的所有密钥',
+    otherService: '其他服务',
+    removeProvider: '移除 {nom}',
+    customName: '名称',
+    customUrl: 'API 地址',
+    customUrlHint: '兼容 OpenAI 的根地址，不含“/chat/completions”。',
     customAdd: '添加',
+    addOpenAiService: '添加兼容 OpenAI 的服务',
+    badAddress: '地址无效。',
+    badAddressHint: '例如：https://api.groq.com/openai/v1',
+    defaultCustomName: '兼容 OpenAI 的服务',
+    groupFree: '免费',
+    groupAccount: '使用你的账号',
+    noKeyNeeded: '无需密钥',
+    freeKey: '免费密钥',
+    someModelsFree: '部分免费',
+    getKey: '在 {fournisseur} 创建密钥 ↗',
+    mayLog: '该服务商可能会保留免费请求。',
+    nonCommercial: '免费服务仅限非商业用途。',
+    keyIsBilled: '不填密钥则免费。填写密钥后，使用会计费。',
+    emptyAnswer: '模型没有回答。请重试，或在助手设置里选择另一个。',
+    freeLimit: '该服务的免费额度已用完。请选择其他免费服务商，或稍后再试。',
+    cutShort: '回答没有说完就中断了。',
+    gameTitle: 'AI 复盘',
+    gameInvite: 'AI 根据引擎的分析复盘你的棋局：胜负由什么决定，应该练习什么。',
+    gameConnect: '接入 AI',
+    gameStart: '复盘这盘棋',
+    gameWarning: '由 AI 撰写，可能出错。以引擎的数据为准。',
+    gameSettings: 'AI 助手设置',
+    askHabit: '哪种错误最常重复？',
+    askTraining: '这周应该练习什么？',
   },
 
   commentary: {
@@ -1249,6 +1414,12 @@ export const zh: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '根据你的对局等级分',
+      puzzle: '根据你的战术题等级分估算',
+      test: '根据你的水平测试',
+      declare: '根据你注册时填写的信息',
+    },
     title: '你的段位',
     intro: '这份计划不按章节排列，而是按你当前水平最丢分的地方排列。这里没有新内容，只有学习顺序。',
     yourLevel: '你的水平',
@@ -1267,6 +1438,7 @@ export const zh: Traduction = {
     bestReturn: '现在最值得练的',
     tierNamed: '阶段',
     eloAndAbove: '{min} Elo 以上',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} 个要点，按收益排序',
     practise: '付诸实践',
     practiseHint:
@@ -1281,6 +1453,7 @@ export const zh: Traduction = {
     inGameSpeed: '（{cadence}，对局：{parties}）',
     inGameSpeedOne: '（{cadence}，对局：{parties}）',
     provisionalLeft: '— 仍为暂定：至少还需 {n} 局才能稳定',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1300,6 +1473,8 @@ export const zh: Traduction = {
     phase: '对局阶段',
     allPhases: '全部',
     middlegameShort: '中局',
+    spokenPrinciple: '{regle} {pourquoi} 例外： {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: '付诸实践',
     practiseHint:
       '读到的原则改变不了什么；连续运用二十次的原则会改变一切。教学对局正是为此在开始前宣布一个主题。',
@@ -1487,6 +1662,7 @@ export const zh: Traduction = {
     drawn: '和',
     lost: '负',
     accuracy: '准确率',
+    percent: '{n}%',
     lastGames: '最近的对局',
     noMistake: '没有失误',
     mistakes: '{n} 个失误',
@@ -1668,6 +1844,44 @@ export const zh: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: '基本杀法',
+        texte:
+          '将死孤王：用后、用车、用双车、用双象，最后是用象和马，只有这一种需要真正的方法。没有这些技术，多吃子也没有用。',
+      },
+      pawn: {
+        nom: '兵类残局',
+        texte:
+          '只有王和兵。看起来最简单，实际上最无情：一步不准，胜局就变和局。对王和方形区法则就在这里学。',
+      },
+      bishop: {
+        nom: '象类残局',
+        texte:
+          '象在开放局面中很强，但只能控制一半的格子。错色象的陷阱由此而来：多一个兵的残局也会下成和棋。',
+      },
+      knight: {
+        nom: '马类残局',
+        texte: '马走得慢：要好几步才能横穿棋盘。这类残局里，王的位置远比马的位置重要。',
+      },
+      'knight-bishop': {
+        nom: '象对马',
+        texte: '经典的较量。局面开放、两翼都有兵：象占优。局面封闭、兵被堵住：马更好。',
+      },
+      'rook-pawn': {
+        nom: '车兵残局',
+        texte:
+          '实战中最常见的残局。卢塞纳、菲利多尔、通路兵后面的车：几个关键局面就足以挽救或赢下成百上千盘棋。',
+      },
+      'rook-pieces': {
+        nom: '车对轻子',
+        texte: '车对象，车对马，车对两个轻子。子力不平衡，数分几乎说明不了什么。',
+      },
+      queen: {
+        nom: '后类残局',
+        texte: '后可以不停地将军：这类残局如走刀锋，一边是强制取胜，一边是长将。',
+      },
+    },
     configurations: '{n} 种配置',
     solvedOf: '已解决 {n} / {total}',
     drawHeld: '守住和棋！',
@@ -1704,6 +1918,7 @@ export const zh: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: '没有记录着法。',
     noMoveHint: '连接电子棋盘，对局会自动记录。',
     intro:
@@ -1762,6 +1977,20 @@ export const zh: Traduction = {
     otherQuests: '查看其他 {n} 个任务',
   },
 
+  stakes: {
+    listenStakes: '听听要点：{nom}',
+    spoken:
+      '{nom}. {idee} 结构： {structure} 白方计划： {planBlancs} 黑方计划： {planNoirs} 陷阱： {piege}',
+    forWhite: '白方',
+    forBlack: '黑方',
+    whitePlan: '白方计划',
+    blackPlan: '黑方计划',
+    structure: '结构',
+    trap: '陷阱',
+    guidedLesson: '引导课程',
+    seeOnBoard: '在棋盘上查看',
+  },
+
   errors: {
     somethingWrong: '出了点问题',
     somethingWrongHint: '无法显示此画面。这不是你的错，多半也不是永久的：通常重试一下就好。',
@@ -1789,12 +2018,37 @@ export const zh: Traduction = {
     none: '没有竞技场',
     noneSignedIn: '创建一个：五分钟后开始，其他人来得及加入。',
     noneSignedOut: '登录后即可创建。',
+    footer: '竞技场要人多才有意思：只有三个人就像伪装的候诊室。开始前先告诉朋友。',
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: '侧翼开局',
+        texte: '既不以 1.e4 也不以 1.d4 d5 开始的一切：英国式、列蒂、荷兰防御、别诺尼。',
+      },
+      B: {
+        nom: '半开放性开局',
+        texte: '1.e4 之后不走 1…e5：西西里、卡罗-卡恩、皮尔茨、斯堪的纳维亚。',
+      },
+      C: {
+        nom: '开放性开局与法兰西',
+        texte: '1.e4 e5：西班牙、意大利、王翼弃兵，以及法兰西防御。',
+      },
+      D: {
+        nom: '封闭性开局与格林菲尔德',
+        texte: '1.d4 d5：后翼弃兵及其无数分支，加上格林菲尔德。',
+      },
+      E: {
+        nom: '印度防御',
+        texte: '1.d4 Nf6 而没有 2…d5：尼姆佐-印度、后翼印度、王翼印度、卡塔兰。',
+      },
+    },
+    englishName: '英文名称：{nom}',
     movesCount: '{n} 步',
     movesCountOne: '{n} 步',
     gamesCount: '{n} 盘',
+    moveGames: '{coup}：{n} 局',
     title: '开局',
     subtitle: '3810 个收录开局，有讲解，可上手。',
     explorer: '浏览器',
@@ -1810,15 +2064,126 @@ export const zh: Traduction = {
     bothColours: '双方都由你来走',
     bothColoursAfter: '— 这是研究用棋盘，没有人应着。一步步走，看看每条分支通向哪里。',
     stakesLink: '{n} 个俱乐部常见开局的要点',
+    exactlyListed: '该局面有精确收录。',
+    lastKnown: '最后已知局面在第 {n} 步。你已走出理论。',
+    startHint:
+      '在棋盘上走第一步，或从列表中选择开局。每个分支都有名称和编号：你会看到开局逐渐明确。',
     unlisted: '此局面未收录。请走一步已知的棋，或选择一个开局。',
     continuations: '理论后续',
     searchOpening: '搜索开局或 ECO 代码…',
+    searchAria: '搜索开局',
     searchTitle: '搜索开局',
+    searchHint: '输入名称（西西里、法兰西、后翼弃兵），或在上方选择一卷 ECO。',
+    datasetNote: '数据集 {source}，公有领域（CC0）。',
     bandBeginner: '入门',
     bandClub: '俱乐部',
     bandStrong: '强手',
     whatIsPlayed: '这里常走什么',
+    coverageBefore: '统计数据涵盖最初的',
+    coverageStrong: '{n} 步',
+    coverageAfter: '。再往后，每个局面都太少见，百分比没有意义。',
+    tooRare: '在这个水平上，该局面不足四十局：太少，无法给出可靠结论。你已经离开常见路线。',
+    footer:
+      '{parties} 局 · 涵盖 {total} 步中的第 {coup} 步 · 第二个百分比是行棋方的得分率，和棋算半分。',
     masterGames: '大师对局',
+  },
+
+  chapitres: {
+    c1: {
+      titre: '棋子与走法',
+      objectif: '会走每一种棋子，并认得出将死。',
+    },
+    c2: {
+      titre: '不留悬子',
+      objectif: '每走一步之前，先看对手能吃什么。',
+    },
+    c3: {
+      titre: '出动棋子',
+      objectif: '出子、易位、占中心，按这个顺序。',
+    },
+    c4: {
+      titre: '捉双与牵制',
+      objectif: '认出赢棋最多的两种战术。',
+    },
+    c5: {
+      titre: '拿下胜局',
+      objectif: '先用后将死，再用车将死，毫不犹豫。',
+    },
+    c6: {
+      titre: '顶住进攻',
+      objectif: '不要慌：先防守，再在中心反击。',
+    },
+    c7: {
+      titre: '计算子力',
+      objectif: '在兑换之前就知道它划不划算。',
+    },
+    c8: {
+      titre: '自己的开局',
+      objectif: '执白执黑，前八步都能不假思索地走出来。',
+    },
+    c9: {
+      titre: '接受还是拒绝弃兵',
+      objectif: '在送上门的兵和它耗费的时间之间做选择。',
+    },
+    c10: {
+      titre: '兵类残局',
+      objectif: '赢下人人都会输的残局：王和兵。',
+    },
+    c11: {
+      titre: '看计划，不只看一步',
+      objectif: '选定对手的一个弱点，朝它走三步。',
+    },
+    c12: {
+      titre: '没有保护网',
+      objectif: '完整的一盘棋，没有提示，没有讲解，只有你。',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: '第一步',
+      condition: '完成第 1 章',
+    },
+    'sans-faute': {
+      nom: '零失误',
+      condition: '在一章中拿到三颗星',
+    },
+    triplette: {
+      nom: '三连星',
+      condition: '在三章中都拿到三颗星',
+    },
+    tacticien: {
+      nom: '战术眼光',
+      condition: '解出 25 道生涯谜题',
+    },
+    erudit: {
+      nom: '博学',
+      condition: '看完生涯的十二节课',
+    },
+    revanche: {
+      nom: '复仇',
+      condition: '连输三盘后取胜',
+    },
+    expeditif: {
+      nom: '快车',
+      condition: '25 步以内赢下一盘棋',
+    },
+    chirurgien: {
+      nom: '稳健之手',
+      condition: '不求助赢下一场对决',
+    },
+    'mi-chemin': {
+      nom: '半程',
+      condition: '到达第 7 章',
+    },
+    'sans-filet': {
+      nom: '没有保护网',
+      condition: '完成第 12 章',
+    },
+    couronne: {
+      nom: '王冠',
+      condition: '完成整个生涯',
+    },
   },
 
   career: {
@@ -1894,6 +2259,7 @@ export const zh: Traduction = {
     ratedSuffix: ' · 计分',
     join: '加入',
     deleteGame: '删除此对局',
+    expired: '已过期',
     expiresIn: '{temps}后过期',
     online: '在线',
     offline: '离线',
@@ -1925,6 +2291,9 @@ export const zh: Traduction = {
     title: '个人资料',
     rating: '等级分',
     eloAndPeak: '等级分 {elo} · 最高 {record}',
+    winsShort: '{n} 胜',
+    drawsShort: '{n} 和',
+    lossesShort: '{n} 负',
     provisional: '临时',
     gamesPlayed: '对局',
     winRate: '胜局',
@@ -2161,6 +2530,7 @@ export const zh: Traduction = {
     neuralUnavailable: '自然语音不可用，改用设备自带的语音。',
     language: '语言',
     languageHint: '界面语言。课程和讲解仍为法语或英语。',
+    languageGroupLabel: '界面语言',
     languageCoverage: '法语和英语已完整。其他语言中尚未翻译的内容以英语显示。',
     account: '账号',
     reset: '恢复默认设置',
@@ -2170,6 +2540,7 @@ export const zh: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}，空',
     pieces: {
       wp: '白兵',
       wn: '白马',
@@ -2210,6 +2581,8 @@ export const zh: Traduction = {
     pieceRook: '车',
     pieceBishop: '象',
     pieceKnight: '马',
+    pieceKing: '王',
+    piecePawn: '兵',
     disconnect: '断开连接',
     upsideDown: '棋盘方向相反：已自动处理，无需改动。',
     noLeds: '这块棋盘没有指示灯：需要纠正的格子列在这里。',
@@ -2242,6 +2615,7 @@ export const zh: Traduction = {
     seeTheMap: '查看地图',
     hello: '你好，{pseudo}',
     startCareer: '开始生涯',
+    reviewPath: '回顾走过的路',
     start: '开始',
     analyseAGame: '分析一局棋',
   },
@@ -2253,6 +2627,7 @@ export const zh: Traduction = {
     rankAria: '生涯等级：{rang}，{xp} 分。查看生涯',
     tierOf: '你的阶段 · {n} / {total}',
     tierUnknown: '你的段位',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: '{min} 以上',
     estimatedAt: '估计 {elo}',
     tierAria: '第 {n} 阶段，共 {total} 个，距下一阶段已完成 {pct}%',
@@ -2264,6 +2639,7 @@ export const zh: Traduction = {
     chaptersAria: '第 {n} 章，共 {total} 章',
     stepDone: '已完成',
     duelAgainst: '对决 {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: '继续',
     careerDone: '生涯已完成',
     careerBlurb: '共 {n} 章，从第一步棋到第一场干净的胜利。',
@@ -2277,6 +2653,7 @@ export const zh: Traduction = {
     daysOne: '{n} 天',
     alsoForYou: '也推荐给你',
     reviewLastGame: '复盘上一盘棋',
+    reviewLastGameAgainst: '回顾你与 {adversaire} 的对局',
   },
 
   daily: {
@@ -2441,7 +2818,42 @@ export const zh: Traduction = {
   },
 
   about: {
+    licence: '自由软件 · AGPL-3.0',
+    title: '关于 Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait 是一个国际象棋平台，目的是',
+    whatStrong: '学习',
+    whatAfter:
+      '，而不只是下棋。区别只有一点：当你走错时，它不只显示一个数字，而是用棋手之间的语言告诉你错过了什么。',
+    freeTitle: '为什么免费',
+    free1:
+      '因为这里没有什么是昂贵的。引擎 Stockfish 自由且免费。开局和战术题数据属于公有领域，由 Lichess 提供。棋子和音效采用自由许可。语音来自运行在本服务器上的自由模型，或来自你的操作系统：都不经过付费服务。',
+    free2:
+      '剩下的只有托管费用，而这个应用在普通机器上就能运行。所以没有付费功能，没有订阅，没有每日限制，将来也不打算有。',
+    dataTitle: '你的数据会怎样',
+    data1:
+      '没有跟踪器，没有广告，没有访问统计。字体由本服务器提供，正是为了不让你的 IP 地址流向别处。仍会发出的内容，而且只在你使用时（提交给 Lichess 残局库的残局、导入对局、AI 助手、通知），在隐私政策中有详细说明。',
+    data2:
+      '你的偏好保存在浏览器中。如果创建账号，我们会保存用户名、密码的散列值、等级分、对局和进度。电子邮箱是可选的，只用于找回密码。你可以随时删除账号。',
+    privacyLink: '阅读隐私政策',
     howTitle: '测试方式',
+    how1: '两个引擎协同工作。在浏览器中，WebAssembly 版 Stockfish 在每步棋后立即给出意见，不向任何地方发送数据。在服务器上，原生版本全力运行，完成整局分析。',
+    how2Before: '讲解不是来自语言模型，而是来自',
+    how2Strong: '几何分析器',
+    how2After:
+      '，它专为本项目编写：能识别棋盘上的捉双、牵制、串击、通路兵和前哨等约四十种主题，并据此写出文字。因此它说的内容总能在棋盘上验证，同一局面永远得到同样的讲解。',
+    selfHostTitle: '自行托管',
+    selfHostBefore: '代码采用 AGPL 许可。你可以下载、修改并在家中运行：只需一条',
+    selfHostAfter: '即可。这正是设计初衷：为你和朋友提供一个独立的实例，不依赖任何人。',
+    numbersTitle: '几个数字',
+    openings: '个有名称的开局',
+    puzzles: '道战术题',
+    lessons: '节引导课程',
+    levels: '级对手',
+    personalities: '种个性，各有风格',
+    chapters: '个生涯章节',
+    words: '个用浅显语言解释的词',
+    tablebases: '子以内：完美残局',
+    credits: '所用资源的致谢与许可',
   },
 
   lesson: {
@@ -2480,6 +2892,11 @@ export const zh: Traduction = {
     revisionWatch: '看：这步会自动走出。',
   },
 
+  lessonNew: {
+    appendixHeading: '附录',
+    appendixInline: '附录',
+  },
+
   lessonExtra: {
     theMoveWas: '正确的着法是 {coup}。走出它以继续。',
     showMe: '给我看',
@@ -2488,6 +2905,7 @@ export const zh: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: '小明\n小红\n小刚\n小丽',
     title: '抽签',
     intro: '对局的颜色、一轮的配对、出场顺序。人人可见、无人争议的抽签。',
     what: '抽什么',
@@ -2553,6 +2971,7 @@ export const zh: Traduction = {
     abandon: '放弃此锦标赛',
     playThisGame: '下这盘棋',
     results: '结果',
+    simulatedTitle: '结果按等级分差距抽签得出；对局并未进行。',
     simulated: '模拟',
   },
 
@@ -2631,6 +3050,7 @@ export const zh: Traduction = {
     registered: '报名成功。竞技场会准时开始。',
     takeABreak: '休息一下',
     paused: '已暂停，积分会保留。',
+    scoring: '胜得两分，和得一分。从连胜第二局起分数翻倍：因此直到最后都有机会赢得竞技场。',
   },
 
   watch: {
@@ -2663,13 +3083,26 @@ export const zh: Traduction = {
     readOnly: '。仅供观看：你不能替别人走棋。',
   },
 
+  entetes: {
+    tournois: '马上与电脑对战，或在竞技场里与在线的人对战。',
+  },
+
   tools: {
+    clockBlurb: '两个时钟、一个加时，各自走完后点自己的一侧。连接电子棋盘后会自动记谱。',
+    eloBlurb:
+      '你的等级分、K 系数、对局：比赛让你得到或失去多少，以及你的表现分。采用国际棋联公式。',
     drawTitle: '抽签',
+    drawBlurb: '谁执白、谁对谁、什么顺序。人人可见的抽签。',
     arbiterTitle: '裁判备忘',
+    arbiterBlurb: '触子、违规着法、超时、申请和棋：国际棋联规则怎么说，尽在一页。',
+    intro: '棋盘周边的实用工具：陪伴你用真实棋子与人面对面的对局。',
   },
 
   community: {
     title: '社区',
+    leaderboardBlurb: '谁在这里下棋，水平如何。每种用时都有自己的排行，战术题单独计算。',
+    statsBlurb: '你的对局说明了什么：得分最低的开局、适合你的用时、状态不佳的时段。',
+    intro: '其他棋手，以及你和他们一起做的事：比较、重逢，并看看你的对局说明了什么。',
   },
 
   misc: {
@@ -2680,6 +3113,7 @@ export const zh: Traduction = {
     alsoIn: '“{rubrique}”中还有',
     glossaryNotOurWord: '这里不使用“{mot}”这个词。你要找的是：{termes}。',
     glossaryNoMatch: '没有与“{mot}”匹配的术语。',
+    loading3d: '正在加载 3D…',
     exitFullscreen: '退出全屏',
     fullscreen: '全屏',
     dailyQuest: '每日任务',
@@ -2717,16 +3151,20 @@ export const zh: Traduction = {
     whereTheyComeFrom: '来源',
     undetailed: '未列明细',
     footer: 'Le Coup Parfait：基于 AGPL-3.0 许可证的自由软件。无广告、无跟踪、不出售数据。',
+    wholeSection: '整个版块，大图显示',
   },
 
   quests: {
     left: '今天还剩 {n} 个任务。',
     leftOne: '今天还剩 {n} 个任务。',
+    doneToast: '+{xp} 分',
+    doneToastStreak: '+{xp} 分 · 连续：{jours}',
     daily: '完成每日挑战',
     dailyAction: '寻找着法',
     play: '下一盘棋',
     win: '赢一盘棋',
     threePuzzles: '连续解出 3 道棋题',
+    threePuzzlesDetail: '当天解出三题',
     solvePuzzles: '解棋题',
   },
 
@@ -2736,6 +3174,7 @@ export const zh: Traduction = {
     lastMoveSecondsAgo: '{n} 秒前走了最后一步',
     lastMoveMinutesAgo: '{n} 分钟前走了最后一步',
     readMore: '阅读更多',
+    wholeSection: '整个版块，大图显示',
     installTitle: '安装 Le Coup Parfait',
     installIos: '点击分享按钮，然后选择“添加到主屏幕”。在 iPhone 上，这样也才能启用通知。',
     installBlurb: '主屏幕图标，全屏显示，无需应用商店。',
@@ -2799,36 +3238,248 @@ export const zh: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: '管理员账号不能在这里删除。',
+    deleteAccountWrongName: '用户名不一致。',
+    deleteAccountWrongPassword: '密码错误。',
+    unreadable: '请求无法读取。',
+    signInRequired: '需要登录。',
+    notFound: '未找到。',
+    unavailable: '不可用。',
+    actionFailed: '无法执行该操作。',
+    saveFailed: '无法保存。',
+    accountNotFound: '未找到账号。',
     passwordTooShort: '密码太短（至少 8 个字符）。',
+    gameNotFoundOrRated: '未找到对局，或该对局计分：计分对局不能删除。',
+    noMoveToAnalyse: '没有可分析的着法。',
+    gameTooLongAnalysis: '对局过长（最多 300 个半回合）。',
+    tooManyRequests: '请求过多。请过几分钟再试。',
+    tooManyResends: '重发次数过多。请过几分钟再试。',
+    tooManyAttempts: '尝试次数过多。请过几分钟再试。',
+    tooManyInvites: '发送的邀请过多。请过几分钟再试。',
+    noAddressOnFile: '没有登记地址。',
+    noMailYet: '此服务器尚不能发送邮件。',
+    nameAndPasswordRequired: '用户名和密码为必填项。',
+    accountsDown: '账号服务不可用。你可以继续不用账号下棋。',
+    leaderboardDown: '排行榜暂时不可用。',
     gameNotFound: '未找到对局。',
+    notYourTurn: '还没轮到你。',
     illegalMove: '不合规则的着法。',
+    gameFinished: '这局棋已结束。',
+    gameCorrupt: '这局棋已无法读取：保存的着法已损坏。',
+    gameChanged: '对局在此期间发生了变化。走棋前请重新加载。',
+    friendUnknownUser: '这里没有人用这个名字。',
+    friendSelf: '和自己交朋友可不容易。',
+    friendAlready: '你们已经是好友。',
+    analysisRefused: '分析服务器拒绝了请求。',
+    analysisTimeout: '分析超时。',
+    analysisUnreachable: '无法连接分析服务器。分析将在你的浏览器中继续，深度较低。',
+    verifyLinkExpired: '链接已过期。请在个人资料中重新申请。',
+    verifyLinkUnknown: '此链接没有对应内容。也许已经用过了。',
+    providerRefused: '提供商拒绝了请求。',
+    notInYourList: '此人不在你的通讯录中。',
+    playerNotFound: '未找到棋手。',
+    dailyUnavailable: '每日挑战不可用。',
     noPuzzle: '谜题很快恢复，请稍后再试。',
+    pickAName: '请选择一个用户名。',
+    inviteMatchesNobody: '此邀请链接不属于任何人。',
+    gameNotSaved: '对局未保存。',
+    challengeGoneOrExpired: '挑战不存在或已过期。',
+    challengeNotFound: '未找到挑战。',
+    chapterNotFound: '未找到章节。',
+    studyNotFound: '未找到研究。',
+    requestTooLarge: '请求过大。',
+    invalidName: '用户名无效：只能使用字母、数字、连字符和下划线。',
+    directoryDown: '目录不可用。',
+    gameServerDown: '无法连接对局服务器。',
+    pushFailed: '发送失败。请检查手机设置中的通知。',
+    notificationsUnconfigured: '此服务器未配置通知。',
+    deviceNotSubscribed: '此设备未订阅。',
+    gameTooLong: '对局过长。',
+    profilesDown: '个人资料服务不可用。',
+    puzzlesDown: '战术题服务不可用。',
+    statsUnavailable: '统计不可用。',
+    tournamentNotFound: '未找到比赛。',
+    tournamentGoneOrOver: '比赛不存在或已结束。',
+    neuralVoiceUnavailable: '神经语音不可用。',
   },
 
   motifs: {
     hangingPiece: {
       name: '悬子',
+      definition: '受到攻击而保护不足的棋子：对手可以吃掉它，赢得子力。',
     },
     fork: {
       name: '捉双',
+      definition: '一个棋子同时攻击两个或更多目标。只能救一个，另一个就归你了。',
     },
     pin: {
       name: '牵制',
+      definition: '棋子一动，就会暴露身后更有价值的棋子。如果身后是王，它根本不能动。',
     },
     skewer: {
       name: '串击',
+      definition: '反过来的牵制：有价值的棋子在前面。它必须逃开，身后的棋子就被丢下了。',
+    },
+    discoveredAttack: {
+      name: '闪击',
+      definition: '一个棋子走开，打开另一个棋子的线路，后者突然击中目标。一步棋产生两个威胁。',
+    },
+    doubleCheck: {
+      name: '双将',
+      definition: '两个棋子同时将军。挡住没有用：王必须走开。',
+    },
+    removingTheDefender: {
+      name: '消除保护',
+      definition: '你吃掉或赶走保护目标的棋子，下一步目标就保不住了。',
+    },
+    overloadedPiece: {
+      name: '过载的棋子',
+      definition: '一个棋子独自承担两项防守任务。把它从一边引开，另一边就会崩溃。',
+    },
+    trappedPiece: {
+      name: '被困的棋子',
+      definition: '受到攻击又没有安全格子的棋子：虽然还没被吃，但已经丢了。',
     },
     backRankMate: {
       name: '底线杀',
+      definition: '易位后的王被自己的兵关在底线上。车或后到达底线就能将死它。',
+    },
+    smotheredMate: {
+      name: '闷杀',
+      definition: '王被自己的棋子完全围住；这时只有马能将死它，因为只有马能跳过去。',
+    },
+    mateIn1: {
+      name: '一步杀',
+      definition: '一步棋就结束对局。',
+    },
+    mateIn2: {
+      name: '两步杀',
+      definition: '无论怎样应对，两步之内必然将死。',
+    },
+    mateIn3: {
+      name: '三步杀',
+      definition: '三步之内必然将死：没有任何防守能挡住。',
+    },
+    mateThreat: {
+      name: '将杀威胁',
+      definition: '如果什么都不做，下一步就会被将死。',
     },
     sacrifice: {
       name: '弃子',
+      definition: '故意放弃子力来换取别的东西：一次进攻、一条开放的线路、一个暴露的王。',
     },
     promotion: {
       name: '升变',
+      definition: '到达最后一条横线的兵变成别的棋子，几乎总是后。',
+    },
+    underPromotion: {
+      name: '低升变',
+      definition: '升变成后以外的棋子：常常是马，用来给出决定性的将军；或者是车，用来避免逼和。',
+    },
+    enPassant: {
+      name: '吃过路兵',
+      definition: '前进两格的兵，可以被对方的兵当作只走了一格那样吃掉，而且只能在紧接着的下一步。',
+    },
+    passedPawn: {
+      name: '通路兵',
+      definition: '无论在自己的直线还是相邻的直线上，对方都没有兵能挡住的兵。残局里价值千金。',
+    },
+    protectedPassedPawn: {
+      name: '有保护的通路兵',
+      definition: '由另一个兵支撑的通路兵：对手连用王去封锁它都会输。',
+    },
+    isolatedPawn: {
+      name: '孤兵',
+      definition: '相邻直线上没有己方兵的兵：没有兵能保护它，只好由棋子来保护。',
+    },
+    doubledPawns: {
+      name: '叠兵',
+      definition: '同一条直线上的两个兵：互相妨碍，难以前进，防守也更差。',
+    },
+    backwardPawn: {
+      name: '落后兵',
+      definition: '落在后面的兵，旁边的兵已无法支撑它，它前面的格子又被对手控制。',
+    },
+    outpost: {
+      name: '前哨',
+      definition: '由兵保护、对方的兵攻击不到的靠前格子。马站在那里几乎动不得。',
+    },
+    bishopPair: {
+      name: '双象',
+      definition: '你有两个象，而对手只有一个：它们覆盖所有格子，在开放局面里十分可怕。',
+    },
+    badBishop: {
+      name: '坏象',
+      definition: '被自己的兵堵住的象，这些兵都在它那种颜色的格子上。',
+    },
+    openFile: {
+      name: '开放线',
+      definition: '没有任何兵的直线：车的高速公路，由此进入对方阵地。',
+    },
+    semiOpenFile: {
+      name: '半开放线',
+      definition: '没有你的兵、但有对方兵的直线：一个可以攻击的目标。',
+    },
+    seventhRank: {
+      name: '车占第七横线',
+      definition: '第 7 横线上的车（黑方是第 2 横线）吃掉兵，关住王。两个车在那里往往自己就能赢。',
+    },
+    exposedKing: {
+      name: '暴露的王',
+      definition: '没有兵保护、周围格子被对手控制的王：进攻正在路上。',
+    },
+    kingSafety: {
+      name: '王的安全',
+      definition: '已经易位、有兵保护、远离所有开放线路的王。',
+    },
+    development: {
+      name: '出子落后',
+      definition: '棋子还在初始格子上。开局的每一步都应该出动一个新棋子。',
+    },
+    centreControl: {
+      name: '控制中心',
+      definition: '中间的四个格子：谁控制它们，谁就主导棋局，因为棋子从那里可以向四面八方发力。',
+    },
+    oppositeCastling: {
+      name: '异侧易位',
+      definition:
+        '双方的王向不同的一侧易位：各自可以用兵冲击对方的王，而不暴露自己的王。棋局变得非常激烈。',
+    },
+    fianchetto: {
+      name: '侧翼出象',
+      definition: '象出动到 b2/g2（或 b7/g7），在推进过的兵后面，扫射长斜线。',
+    },
+    opposition: {
+      name: '对王',
+      definition: '在王兵残局里，双方的王隔一格相对。不用走棋的一方能争得地盘，这往往决定整盘棋。',
+    },
+    rookBehindPasser: {
+      name: '车在通路兵后面',
+      definition: '塔拉什法则：车要放在通路兵后面，在自己的兵后面推动它，在对手的兵后面拖住它。',
+    },
+    wrongBishop: {
+      name: '错色象',
+      definition: '有一个边线兵，而象控制不了升变格时，即使多一个兵，残局也是和棋。',
+    },
+    kingActivity: {
+      name: '活跃的王',
+      definition: '在残局里，王成为进攻的棋子。让它走到中心，往往比一个兵更有价值。',
     },
     zugzwang: {
       name: '楚茨文克',
+      definition: '必须走棋，而走哪一步都会让局面变坏。不走就能得救，但规则不允许。',
+    },
+    blockade: {
+      name: '封锁',
+      definition: '把棋子放在对手通路兵的正前方，让它动弹不得。马是最好的封锁者。',
+    },
+    spaceAdvantage: {
+      name: '空间优势',
+      definition: '控制的格子比对手多：对方的棋子挤在一起，你的棋子可以自由调动。',
+    },
+    xRayAttack: {
+      name: 'X 光攻击',
+      definition: '远程棋子隔着另一个棋子发挥作用：线路还没打开，威胁就已经存在。',
     },
   },
 
@@ -2879,16 +3530,778 @@ export const zh: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: '这个我能吃吗？',
+      contre:
+        '在下一步能吃回来的地方给他留点子力：他几乎每次都上钩。趁他忙着收集，赶快出动你的棋子，这正是他唯一会忘记做的事。',
+      lore1:
+        '这个系列的第一件雕刻，也是唯一从未返工的一件。椴木上还看得到凿子的痕迹，耳朵比脖子显得太大，整个身子向前倾。什么都没有修正：正是这种不平衡，让他看上去总想往前冲。',
+      lore2:
+        '在棋盘上，他就是看到能吃的棋子就吃的那种人。不是贪心，而是信任。他还没学会，棋子可能是故意放在那里的。他是你最初几盘棋的对手，会和你一起学习。',
+      name: '小卒',
+      blurb: '和你一起学。最爱吃子，不该吃的时候也吃。',
+    },
+    prudent: {
+      devise: '您先请。',
+      contre:
+        '不要给他等待的兑换：留住棋子，争取空间，再开辟第二条战线。只有一处要守时，他的坚固才撑得住。',
+      lore1:
+        '用一块在室外过了冬的蓝灰色花岗岩凿成；凹处的青苔没有清掉。铆在脖子上的铁板从来没派上用场：还没有什么能走到那么远。',
+      lore2:
+        '他早早易位，有兑换就换，凡是像冒险的一律拒绝。输给壁垒不是因为一个组合，而是因为疲惫：花了四十步去找一个并不存在的缺口。',
+      name: '壁垒',
+      blurb: '坚固而有耐心。早早易位，乐于兑换，从不冒险。',
+    },
+    fonceur: {
+      devise: '后面的事后面再说。',
+      contre:
+        '面对推上来的兵不要后退：每个推出去的兵都不会再回来防守。换掉他的进攻子，守住中心，他的冲锋就会变成一排弱点。',
+      lore1:
+        '浇铸时太热，冷却得太快。青铜凝固时裂开了，光至今仍从裂缝里透出来。这件失败品被留了下来：后来的没有一件有这样的动势，耳朵向后，鼻孔张开，已经冲了出去。',
+      lore2:
+        '他把兵推向你的王，从不问身后留下了什么。这常常奏效，因为来得快的进攻很少碰上准备好的防守。不奏效的时候，他就什么局面都不剩了。',
+      name: '烈火',
+      blurb: '先进攻，后思考。头也不回地把兵推向你的王。',
+    },
+    tacticien: {
+      devise: '你看到自己刚刚留下什么了吗？',
+      contre:
+        '一条纪律就够了：他每走一步，都看看什么悬着、什么瞄准着什么。裂缝不是他造成的，他只是去捡。',
+      lore1:
+        '磨砂水晶，切出干净的棱面。一道裂纹贯穿脖子：它在模具里产生，并不在计划之中，却是人们第一眼看到的东西。',
+      lore2:
+        '他并不设法把棋子摆得更好，他在等。一个没有保护的棋子，同一条斜线上的两个棋子，一个多走了一步的王：他会找到，而且比你先找到。面对健康的局面，他没什么特别的话可说；他以混乱为食。',
+      name: '闪电',
+      blurb: '到处都能看到组合。留下一个悬子，你就会后悔。',
+    },
+    positionnel: {
+      devise: '不着急。',
+      contre:
+        '别让他安安稳稳地整理。早早争取空间，趁他还在出子时打破平衡：在理不出头绪的局面里，他下得很差。',
+      lore1:
+        '带铜绿的黄铜和深色紫檀，用铅垂校得笔直。脖子一侧刻着罗盘玫瑰；它所指的方向，雕塑里没有任何东西跟随。它是仪器，不是旅人。',
+      lore2:
+        '他不会进攻你。他会改善一个棋子，再改善一个，然后占住一个你没看出用处的格子。三十步之后，你想找一步棋走，却一步也没有了。',
+      name: '罗盘',
+      blurb: '下得很慢，一个一个地改善棋子，不知不觉就让你窒息。',
+    },
+    gambiteur: {
+      devise: '来吧，吃掉它。',
+      contre:
+        '可以接受，但有一个条件：一旦它开始让你损失先手，就把子力还回去。面对三个已出动的棋子和一条通向你王的开放线，多一个兵一文不值。',
+      lore1:
+        '烟熏色的树脂，浇了两遍：轮廓重影，颜色偏了一丝，后颈消散在空气里。从来没人说得清它究竟在哪里结束，连自动抠图也不行。',
+      lore2:
+        '开局时他会送一个兵，有时送一个子。这不是慷慨：他买的是开放线路和两先，而且知道怎么用。拒绝往往是对的选择，却很少有人这样选。',
+      name: '幻影',
+      blurb: '开局送子来打开线路。接受与否，后果自负。',
+    },
+    machine: {
+      devise: '无需多言。',
+      contre:
+        '没有风格上的缺陷可以利用，这正是关键：想赢就把级别调低，想知道自己的水平就留在最高。输给神谕，说明不了你什么。',
+      lore1:
+        '抛光的黑曜石，没有纹理，也没有一点工具的痕迹。它是系列中唯一直视前方的，也是唯一严格对称的：从哪个角度看都不会更好看。',
+      lore2:
+        '没有偏向，没有喜好，没有状态不好的日子。它走引擎找到的最佳着法，不多也不少，对你和对任何人都一样。另外六位都被放慢了，好让他们有点像你。这一位没有。',
+      name: '神谕',
+      blurb: '没有风格，也不留情。每一步都是最佳着法。祝你好运。',
+    },
+  },
+
   niveaux: {
     debutant: '入门',
+    apprenti: '学徒',
     club: '俱乐部',
     confirme: '熟练',
     fort: '强手',
+    expert: '专家',
+  },
+
+  rangs: {
+    poulain: '小马驹',
+    cavale: '骏马',
+    eclaireur: '侦察兵',
+    francTireur: '神枪手',
+    stratege: '战略家',
+    maitre: '骏马大师',
+  },
+
+  axes: {
+    capture: {
+      attire: '吃子',
+      repousse: '放过吃子机会',
+    },
+    check: {
+      attire: '将军',
+      repousse: '避免将军',
+    },
+    pawnPush: {
+      attire: '推进兵',
+      repousse: '让兵留在原位',
+    },
+    development: {
+      attire: '出动棋子',
+      repousse: '忽视出子',
+    },
+    sacrifice: {
+      attire: '弃子',
+      repousse: '拒绝一切弃子',
+    },
+    quiet: {
+      attire: '走安静的着法',
+      repousse: '从不安静',
+    },
   },
 
   arbitrage: {
+    title: '裁判备忘',
+    intro:
+      '比赛中会遇到的情况，以及国际棋联《国际象棋规则》2023年版的规定。比赛规程可以补充细则，并且优先适用。有疑问时，停钟并请裁判。',
+    sections: '章节',
+    disclaimer:
+      '这是摘要，不是正式文本：以国际棋联现行《国际象棋规则》为准，各项比赛的规程可以另作规定。',
+    paceSlow: '慢棋',
     paceRapid: '快棋',
     paceBlitz: '闪电棋',
+    'touche-joue': {
+      titre: '摸子走子',
+      p1: '有意触摸的棋子，若是自己的就必须走，若是对方的就必须吃，前提是有合规的走法。',
+      p2: '要摆正棋子，须在触摸前说“摆正”，而且只能在轮到自己走时。',
+      p3: '棋子在格子上松手，这步棋就走定了；按钟后才算完成。两者之间也不能反悔。',
+      p4: '王车易位要先摸王，或同时摸王和车。先摸了车，这一步就不能再用它易位，必须走这个车。',
+      p5: '用一只手走棋，并用同一只手按钟。',
+    },
+    'coup-illegal': {
+      titre: '违规着法',
+      p1: '王仍被将军、棋子走错线路、不允许的易位、忘记升变：恢复到走棋前的局面，被触摸的棋子适用摸子走子规则。',
+      p2: '第一次完成违规着法：对手加两分钟。同一棋手第二次：判负；若对手无法将杀则为和棋。',
+      p3: '一经发现，即使已过数步，也要恢复到之前的局面。',
+      p4: '只有对手还没走下一步时才行。之后违规着法有效，棋局继续。',
+      p5: '王永远不能被吃：吃王是违规着法，不是胜利。',
+      p6: '用双手走棋，或没走棋就按钟，按违规着法处罚。',
+    },
+    pendule: {
+      titre: '棋钟与超时',
+      p1: '超时判负；若对手用任何合规着法都无法将杀，则为和棋。',
+      p2: '由裁判确认超时并宣布。',
+      p3: '如果不是每张棋盘都有裁判，超时须由棋手提出；裁判不会提醒。',
+      p4: '双方都超时又不知谁先：最后时段为和棋，快棋和超快棋一律和棋。',
+      p5: '走棋前不按钟，不把手指放在钟上，不拿起钟，也不拍打。',
+      p6: '请裁判时，把双方的钟都停下。其他任何理由都不允许停钟。',
+    },
+    nulle: {
+      titre: '和棋：提和、申请、判定',
+      p1: '走完自己的棋、按钟之前提和。对手口头接受，走棋即为拒绝。反复提和属于干扰，会受处罚。',
+      p2: '三次重复：同一局面、同一方走棋、相同的易位权和吃过路兵权，出现三次，不必连续。',
+      p3: '五十回合：双方各走五十步，没有吃子也没有走兵。',
+      p4: '申请时，轮到走棋的一方写下将形成该局面的着法，不走，停钟并请裁判。成立：和棋。不成立：对手加两分钟，并且必须走写下的那步。',
+      p5: '没有人申请时，第五次重复，或七十五回合没有吃子也没有走兵，由裁判判和。',
+      p6: '死局：谁都无法再将杀（单王、王和象、王和马）。棋局立即和棋，即使之后有人超时。',
+      p7: '在这里线上对局：三次重复和五十回合自动生效，无需申请。超时适用第6.9条的例外：若对手已无法将杀，则为和棋。',
+    },
+    'coups-speciaux': {
+      titre: '易位、升变、吃过路兵',
+      p1: '王或车已经走过、王正被将军、王经过或到达受攻击的格子时，不能易位。车则可以受到攻击，也可以经过受攻击的格子。',
+      p2: '升变是强制的，棋子自选，不一定是后。新棋子一碰到格子，选择即告确定。',
+      p3: '倒置的车就是车。缺少想要的棋子时，停钟并向裁判索取。',
+      p4: '吃过路兵只能在对方兵走两格后的紧接着一步进行。',
+    },
+    notation: {
+      titre: '记录棋局',
+      p1: '逐步记录自己和对手的着法，清晰可读，使用代数记谱法。禁止先记后走，申请和棋除外。',
+      p2: '剩余不足五分钟且每步加时少于三十秒时，可以停止记录。过了时限后再补全记录纸。',
+      p3: '没有记录义务。',
+      p4: '记录纸归主办方所有。终局后双方写上结果并签名。',
+    },
+    telephone: {
+      titre: '手机、离场、举止',
+      p1: '手机及任何通讯设备在比赛区域内禁止。规程可以允许关机、放在包里且拿不到的设备。',
+      p2: '手机响起或被使用：判负，除非规程规定较轻的处罚。对手获胜；若无法将杀则为和棋。',
+      p3: '轮到走棋的一方不得离开比赛区域。未经裁判同意，任何人都不得离开。',
+      p4: '不得使用笔记，不得在赛场分析，不得接受他人建议，不得干扰对手。不服从裁判本身就是违规。',
+    },
+    resultat: {
+      titre: '迟到、认输、结果',
+      p1: '迟到：容许时间由比赛规程决定，国际棋联默认为零，法国的规程常为三十分钟或一小时。超过即判负，除非裁判另有决定。',
+      p2: '只要着法合规，将杀在走出的瞬间结束棋局：之后的超时不改变结果。',
+      p3: '认输要说出来。放倒王或伸手并不是结果：先宣布，再写下。',
+      p4: '裁判的处罚由轻到重：警告、给对手加时、扣时、判负、取消比赛资格。',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: '时限',
+      definition:
+        '每位棋手拥有的时间，用两个数字表示：**“3 | 2” 表示开始时有 3 分钟，每走一步再给你的棋钟加 2 秒**。只有一个数字，如 “5 分钟”，表示不加时：时间一到就输，哪怕多一个后。时限还决定对局的类别，每一类有自己的等级分：3 分钟以内是子弹棋，10 分钟以内是超快棋，60 分钟以内是快棋，再长就是慢棋。下慢一点，进步会快得多。',
+    },
+    increment: {
+      name: '加秒',
+      definition:
+        '每走一步返还的秒数，也就是时限里的第二个数字。它的用处很明确：不让你在赢定的局面里，因为缺少走完最后几步明显着法所需的几秒而超时输棋。每步加 2 秒，一盘三十步的棋一路上会还给你一分钟。',
+    },
+    roque: {
+      name: '易位',
+      definition:
+        '唯一一步移动两个棋子的着法：王向车走两格，车从王身上跳过。两者都不能动过，中间的格子必须是空的，王不能正被将军，也不能经过受攻击的格子。王翼为短易位，后翼为长易位。',
+    },
+    'prise-en-passant': {
+      name: '吃过路兵',
+      definition:
+        '当一个兵前进两格，落在对方兵的旁边时，对方的兵可以把它当作只走了一格那样吃掉。必须在**紧接着的下一步**吃，否则权利就没了。这是初学者最常忽略的规则。',
+    },
+    promotion: {
+      name: '升变',
+      definition:
+        '到达最后一条横线的兵必须变成后、车、象或马，由你选择，不受已经被吃的棋子限制。几乎人人都选后；另外只有马有时有用，因为它能走后走不了的着法。',
+    },
+    'echec-et-mat': {
+      name: '将死',
+      definition:
+        '王受到攻击，而且没有任何合法着法可以解救：不能逃，不能吃掉攻击者，也不能挡住。棋局立即结束。这是下棋唯一的目标，其余都是手段。',
+    },
+    pat: {
+      name: '逼和',
+      definition:
+        '轮到走棋的一方**没有任何合法着法**，但它的王并没有被将军。无论子力相差多少，都是和棋。这是多一个后的初学者最常见的遗憾：逼和是输棋一方的救生圈。',
+    },
+    'nulle-par-repetition': {
+      name: '重复局面和棋',
+      definition:
+        '同一局面，轮到同一方走，易位权也相同，出现三次：和棋。常常来自长将，一方不停地将军，因为不这样就会输。',
+    },
+    'regle-des-cinquante': {
+      name: '五十步规则',
+      definition:
+        '双方各走五十步，没有吃子也没有动兵：和棋。这样，谁也不会赢的残局就不会永远下去。',
+    },
+    'valeur-des-pieces': {
+      name: '棋子的价值',
+      definition:
+        '通用的尺度：兵 1，马和象 3，车 5，后 9。王没有分值，因为它不能交换。这些数字是有用的近似，不是真理：位置好的马往往比被困住的车更有价值。',
+    },
+    'paire-de-fous': {
+      name: '双象',
+      definition:
+        '你有两个象，而对手只有一个。每个象只看得到一种颜色的格子，两个合起来覆盖整个棋盘。这个优势约值半个兵，开放局面里更多。',
+    },
+    'mauvais-fou': {
+      name: '坏象',
+      definition:
+        '自己的兵都在它那种颜色格子上的象。它既不能好好保护它们，也绕不过去：花三分得来的棋子，现在只值一分。在残局里，错色象会让多一个兵的局面变成和棋。',
+    },
+    qualite: {
+      name: '子力差',
+      definition:
+        '车和轻子之间的差距，大约两个兵。“得子力差”就是用象或马换来一个车。“弃子力差”是故意的，为了换取更好的局面。',
+    },
+    'pion-passe': {
+      name: '通路兵',
+      definition:
+        '对方任何兵都挡不住的兵：它所在的直线和相邻两条直线上都没有。它威胁要升变，对手只好看着它。在残局里，它往往是唯一决定胜负的因素。',
+    },
+    'pions-doubles': {
+      name: '叠兵',
+      definition:
+        '同一方的两个兵在同一条直线上，是吃子造成的。它们不能互相保护，也很难前进。缺陷确实存在，但很少致命：随之而来的开放线往往能弥补。',
+    },
+    'pion-isole': {
+      name: '孤兵',
+      definition:
+        '相邻直线上没有己方兵的兵：没有兵能保护它。残局里是弱点，但它在中局带来的空间和格子，会让它成为善于进攻的人的武器。',
+    },
+    ouverture: {
+      name: '开局',
+      definition:
+        '最初的十到十五步，与其说在计算，不如说在运用三条原则：占据中心、出动棋子、让王安全。开局有名字，是因为人们研究了几百年。',
+    },
+    developpement: {
+      name: '出子',
+      definition:
+        '把棋子从初始格子走到能发挥作用的格子。留在后面的棋子不算数，尽管它还在棋盘上。开局浪费时间，等于三个棋子打五个。',
+    },
+    'milieu-de-partie': {
+      name: '中局',
+      definition:
+        '理论到此为止，计划要靠自己去找。几乎所有战术都发生在这里，初学者做题在这里收获也最大。',
+    },
+    finale: {
+      name: '残局',
+      definition:
+        '棋子所剩不多，王不再是目标，而成为要走向中心的强子。中局的规则反了过来：精确取代了主动。',
+    },
+    transposition: {
+      name: '转换次序',
+      definition:
+        '用不同于平常的着法顺序走到一个已知局面。所以辨认开局要看走到的局面，而不是着法的先后。',
+    },
+    evaluation: {
+      name: '评估',
+      definition:
+        '引擎给出的分数，以兵为单位：+1.0 表示“白方相当于多一个兵”。正数对白方有利，负数对黑方有利。“M3” 表示三步杀。不到半个兵的差距没有意义。',
+    },
+    centipion: {
+      name: '厘兵',
+      definition:
+        '百分之一个兵，引擎内部使用的单位。“平均损失 40 厘兵”表示每一步与最佳着法相比，平均损失十分之四个兵。',
+    },
+    precision: {
+      name: '准确率',
+      definition:
+        '概括一盘棋的百分比：所走的着法离最佳着法有多近。它按胜率计算，而不是按原始评估：在赢定的局面丢一个兵，和在均势时丢一个兵不一样。',
+    },
+    elo: {
+      name: '等级分',
+      definition:
+        '棋手的排名分数。赢了更强的对手得分很多，输给更弱的对手扣分也一样多。初学者在 400 到 800 之间，俱乐部棋手约 1600，特级大师在 2500 以上。',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        '等级分的一个更精细的版本，还会跟踪你水平的**不确定度**。长时间没下棋后，分数变化更快：系统知道自己对你没那么了解了。这里用的就是它。',
+    },
+    zugzwang: {
+      name: '楚茨文克',
+      definition:
+        '必须走棋，而走哪一步都会让局面变坏：不走反而更好，但规则不允许。残局里很常见，往往正是取胜的手段。',
+    },
+    initiative: {
+      name: '主动权',
+      definition:
+        '主导棋局：迫使对手应付你的威胁，而不是去制造自己的威胁。它不按子力计算，但常常会变成子力。',
+    },
+    tempo: {
+      name: '先手',
+      definition:
+        '把一步棋看作时间单位。“赢得一先”是推进自己的计划，同时迫使对手走一步对它没有帮助的棋，比如在出子的同时攻击对方的棋子。',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: '下完一整盘棋',
+      promesse:
+        '你已经知道棋子怎么走。让你输棋的还不是战略，而是忘记的规则，或赢定却收不了尾的棋局。',
+      leviers: {
+        'les-trois-regles': {
+          titre: '人人都会忘的三条规则',
+          pourquoi:
+            '在这个水平，王车易位、吃过路兵和升变决定的棋局比其他一切加起来还多。以为吃过路兵不合规，会丢掉一个兵，还认定对手作弊。',
+        },
+        'mater-avec-roi': {
+          titre: '用王和车将杀',
+          pourquoi:
+            '最常走到却不会赢的残局。优势巨大却因五十回合规则和棋：这种事会发生，花十分钟就能避免。',
+        },
+        'mater-avec-la': {
+          titre: '用后将杀而不逼和',
+          pourquoi: '多一个后却下成逼和，是最典型的遗憾。有一种方法可以避免，永远是同一种。',
+        },
+        'combien-vaut-chaque': {
+          titre: '每个棋子值多少',
+          pourquoi: '“反正是交换”就拿车换马，要亏两个兵。分值不是猜的，学一次就会。',
+        },
+        'reconnaitre-un-mat': {
+          titre: '认出一步杀',
+          pourquoi:
+            '寻找计划之前，先要看见眼前的将杀。这也是练得最快的：五十个局面，眼睛就会自己找到。',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: '不再白送棋子',
+      promesse:
+        '你能下完一盘棋，也会将杀。现在最丢分的并不复杂：把棋子留在受攻击的格子上，棋局就此翻转。',
+      leviers: {
+        'voir-ce-qui': {
+          titre: '看见没有保护的棋子',
+          pourquoi:
+            '在这个阶段，决定多数棋局的是一个无保护的棋子，而不是组合。这是唯一值几百分的本能反应。',
+        },
+        'la-fourchette-de': {
+          titre: '马的捉双',
+          pourquoi:
+            '初学者最看不清马的走法，而它的惩罚也最重。在这个水平，每三盘就有一盘由捉双决定。',
+        },
+        'les-quatre-mats': {
+          titre: '容易中招的四种杀法',
+          pourquoi:
+            '学者杀、愚人杀、莱加尔杀、先令杀：头十盘里你会全部碰上，却不明白发生了什么。认识它们，就能不假思索地化解。',
+        },
+        'le-mat-du': {
+          titre: '底线杀',
+          pourquoi: '易位后的王前有三个兵，一个车冲到底线。各个水平最常见的将杀。',
+        },
+        'les-trois-principes': {
+          titre: '开局三原则',
+          pourquoi:
+            '不用背理论：兵占中心，棋子出动，王要安全。三个想法就足以让你在第十步时不再输定。',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: '看出对手在准备什么',
+      promesse:
+        '你不再白送棋子。拖住你的是只看自己的棋，不看对方的：最贵的战术，是你没看到它来的那些。',
+      leviers: {
+        'le-clouage': {
+          titre: '牵制',
+          pourquoi:
+            '王前面的棋子动弹不得，谁都可以攻击它。1000分左右，这是吃亏最多却叫不出名字的主题。',
+        },
+        'l-attaque-a': {
+          titre: '闪击',
+          pourquoi: '一步棋打开另一个棋子的线路：一着两个威胁。没见过就挡不住。',
+        },
+        'le-memo-avant': {
+          titre: '每步棋前的检查清单',
+          pourquoi:
+            '四个问题，十秒钟：什么变了，对方在攻击什么，我留下了什么没保护，这步棋站得住吗。这就是1000与1300之间可以衡量的差别。',
+        },
+        'le-mat-en': {
+          titre: '两步杀',
+          pourquoi: '向前看两步强制着法。这个练习教你计算，在没有将杀的局面里也有用。',
+        },
+        'les-quatre-erreurs': {
+          titre: '开局的四个经典错误',
+          pourquoi: '后出动太早、同一个棋子走两次、乱推边兵、忘记易位。每个习惯每盘都要丢一先。',
+        },
+      },
+    },
+    'un-plan': {
+      nom: '有计划地下棋',
+      promesse:
+        '双方的战术你都看得到。问题在别处：没有东西可吃时，你不知道该做什么，只等对手犯错。',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: '开放线',
+          pourquoi: '平静中局的第一个问题：我的车该去哪里？答案几乎总是一样，看兵形就知道。',
+        },
+        'l-avant-poste': {
+          titre: '前哨',
+          pourquoi:
+            '马站在任何兵都攻不到的格子上，比位置不好的车更值钱。这是第一个真正改变棋局的局面思想。',
+        },
+        'les-enjeux-de': {
+          titre: '你的开局想要什么',
+          pourquoi: '如果第十一步不知道自己在找什么，背十步理论也没用。每个开局的计划只需三句话。',
+        },
+        'eliminer-le-defenseur': {
+          titre: '消除保护',
+          pourquoi: '为计划服务的战术：拿掉支撑一切的棋子，局面就自己垮掉。',
+        },
+        'la-securite-du': {
+          titre: '双方王的安全',
+          pourquoi: '知道何时进攻对方的王，何时危险的是自己的王。过早的进攻比错过的进攻代价更大。',
+        },
+      },
+    },
+    technique: {
+      nom: '转化优势与坚守',
+      promesse: '你按计划下棋，不再被打个措手不及。缺的是技术：赢定的局面下成和棋，残局全凭感觉。',
+      leviers: {
+        'l-opposition': {
+          titre: '对王',
+          pourquoi: '不懂这个概念，任何兵残局都赢不了也守不住。一课就能学会，终身受用。',
+        },
+        'la-regle-du': {
+          titre: '正方形法则',
+          pourquoi: '一眼看出王能不能追上兵。它代替六步的计算，而且从不出错。',
+        },
+        'les-finales-objectif': {
+          titre: '有明确目标的残局',
+          pourquoi:
+            '3568个分类局面，目标写明（取胜或守和），由电脑以最佳方式防守。这是本阶段收益最高的训练。',
+        },
+        'le-sacrifice-qui': {
+          titre: '可以算清的弃子',
+          pourquoi: '1600分左右，错过的弃子比下错的弃子少。这个练习教你先验证再弃。',
+        },
+        'le-roi-devient': {
+          titre: '王成为战斗力',
+          pourquoi: '残局中王要进攻。停在这一阶段的人习惯把王藏起来，每步都在丢先。',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: '先预防，再推进',
+      promesse:
+        '你有技术，也有计划。离2200还差的是：不只为自己的想法下棋，也要对抗对方的想法，并且不再输掉赢定的棋。',
+      leviers: {
+        'les-enfilades-et': {
+          titre: '串击与透视攻击',
+          pourquoi: '高水平中依然代价很高的主题，因为它们隔着棋子起作用，时间紧张时很难查清。',
+        },
+        'le-zugzwang': {
+          titre: '楚茨文克',
+          pourquoi:
+            '许多残局中唯一的取胜手段：对手必须走棋，而每一步都让局面更糟。它要靠准备，不是碰巧遇到。',
+        },
+        'relire-ses-propres': {
+          titre: '重读自己的对局',
+          pourquoi:
+            '到了这里，通用课程帮助不大：剩下要改的是你个人的问题，只能在一个地方读到，就是你自己的对局。',
+        },
+        'les-positions-ou': {
+          titre: '一切都有保护的局面',
+          pourquoi: '局面性弃子和长期进攻：没有战术时剩下的东西。1900以上的分数就在那里取得。',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: '不留悬子',
+      consigne: '每步棋之前检查自己的棋子：哪些被攻击、被什么攻击。找到答案之前先别走。',
+      aRegarder: '每当评注提到悬子，无论是你的还是对方的，就是主题出现了。',
+    },
+    fourchettes: {
+      nom: '捉双',
+      consigne: '寻找一匹马能同时攻击两个棋子的格子，你的和对方的都看。后和兵也能捉双。',
+      aRegarder: '留意处在同色格上、相距一个马步的成对棋子。',
+    },
+    clouages: {
+      nom: '牵制与串击',
+      consigne: '让你的重子与对方的棋子处在同一条线上，避免把自己的棋子排在自己的王或后前面。',
+      aRegarder: '对方王和后所在的斜线和直线：牵制就在那里产生。',
+    },
+    couloir: {
+      nom: '底线',
+      consigne: '盯住两条底线：对方的用来突入，自己的要防止被困。早点给王留一个透气格。',
+      aRegarder: '每次兑换重子之后，问问自己谁控制着第八横线。',
+    },
+    developpement: {
+      nom: '出动全部棋子',
+      consigne: '中心走一个兵，然后每步出一个新子，直到全部出动、王也安全。同一个子不走两次。',
+      aRegarder: '第十步时数一数已出动的棋子。八个非常好；如果只有四个，下次训练还是这个主题。',
+    },
+    colonnes: {
+      nom: '开放线',
+      consigne: '找到没有兵的直线，放上一个车。再把第二个车放在后面，然后侵入第七横线。',
+      aRegarder: '兵形结构：开放线已经画在上面，不需要计算。',
+    },
+    'avant-poste': {
+      nom: '前哨',
+      consigne: '找一个对方的兵都攻击不到的前沿格子，把马安置在那里。它会一直留到最后。',
+      aRegarder: '对方落后兵前面的格子，以及其兵形永远放弃的格子。',
+    },
+    'roi-expose': {
+      nom: '攻王',
+      consigne: '发动进攻前，数一数进攻子和防守子。三对二足够；二对三从来行不通。',
+      aRegarder: '对方的兵形掩护：王前一旦出现空格，主题就来了。',
+    },
+    'pion-passe': {
+      nom: '通路兵',
+      consigne: '在你占多数的一侧制造通路兵，向前推进，把车放在它后面。用马封锁对方的通路兵。',
+      aRegarder: '后一离开棋盘，就数数两翼的兵：多数的一侧就是你该下的地方。',
+    },
+    'deux-faiblesses': {
+      nom: '两个弱点原则',
+      consigne: '先固定第一个弱点，再在另一端开辟第二战场。对方无法同时防守两处。',
+      aRegarder: '双方的孤兵、叠兵和落后兵：这些就是要固定的弱点。',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende: '白方短易位：王从 e1 走到 g1，h1 的车从王身上跳过，落在 f1。一步棋，两个棋子。',
+    },
+    'prise-en-passant': {
+      legende:
+        '黑兵刚刚前进两格，想从白兵旁边溜过去。白兵照样吃掉它：落在它跳过的那一格上，就像它只走了一格。',
+    },
+    promotion: {
+      legende:
+        '兵到达最后一条横线，变成别的棋子。几乎总是变后，但选择是自由的，有时只有变马才能赢。',
+    },
+    'echec-et-mat': {
+      legende: '底线杀：黑王被自己的兵关住，车到达第八横线，逃不了，挡不住，也吃不掉。',
+    },
+    pat: {
+      legende:
+        '轮到黑方走，却没有任何合法着法，而黑王又没有被将军。和棋：白后亲手夺走了自己的胜利。',
+    },
+    'pion-passe': {
+      legende:
+        '再没有黑兵能挡住它：前面没有，相邻的直线上也没有。通往升变的路畅通无阻，这正是它在残局里珍贵的原因。',
+    },
+    'pions-doubles': {
+      legende:
+        '同一条直线上的两个兵：后面的永远保护不了前面的，只能一前一后地走。这是向中心吃子的寻常代价。',
+    },
+    'pion-isole': {
+      legende:
+        '相邻直线上没有己方的兵：永远没有兵能保护它。只能由棋子来守，而忙着防守的棋子什么别的也做不了。',
+    },
+    'mauvais-fou': {
+      legende:
+        '这个象走浅色格，而它自己的兵正占着前面的浅色格。它隔着自己的栏杆往外看：半个棋盘都被自己人堵住了。',
+    },
+    zugzwang: {
+      legende:
+        '黑方输不是因为局面，而是因为必须走棋：王随便怎么走，都会放白兵过去。要是能不走，就得救了。',
+    },
+    'paire-de-fous': {
+      legende:
+        '一个象走浅色格，一个象走深色格：两个合起来，没有哪个格子逃得掉。所以在开放局面里，它们胜过一象一马。',
+    },
+    fork: {
+      legende: '一个棋子，同时两个目标：马将军，同时攻击车。王必须应对，下一步车就丢了。',
+    },
+    pin: {
+      legende: '马再也动不了：一动就会暴露自己的王。它停在那里，没有保护，你可以从容地攻击它。',
+    },
+    skewer: {
+      legende: '反过来的牵制：有价值的棋子在前面，必须躲开将军，它身后遮挡的棋子就被吃掉。',
+    },
+    discoveredAttack: {
+      legende: '马一让开，车就露出来将军。马顺势攻击后：将军必须应对，而后没人能救。',
+    },
+    doubleCheck: {
+      legende: '两个棋子同时将军。吃子或者挡住都不能同时应付两个：无论代价多大，王都必须走开。',
+    },
+    smotheredMate: {
+      legende: '王被自己的棋子关住，而唯一会跳的马来到角落将死它。没有棋子能吃掉马。',
+    },
+    backRankMate: {
+      legende:
+        '三个兵从没动过，王没有透气的口子：车一到这条横线，棋局就结束了。这是初学者之间最常见的杀法。',
+    },
+    mateIn1: {
+      legende: '走一步，就结束了。找一步杀的练习，能让你最快学会看出对方的王缺少哪些格子。',
+    },
+    removingTheDefender: {
+      legende:
+        '黑车守着底线：你把它换掉，马吃回时离开了关键的格子，第二个车就杀了进来。攻击的不是目标，而是守护目标的棋子。',
+    },
+    hangingPiece: {
+      legende: '马受到象的攻击，又没有人保护：白白被吃掉。这是每一步、对双方都要首先寻找的主题。',
+    },
+    xRayAttack: {
+      legende: '两个车隔着直线对望：谁走到中间，就会从两边受到攻击，攻击会“穿过”那个棋子。',
+    },
+    underPromotion: {
+      legende:
+        '升变成马而不是后：在这里，只有马能将军。很少见，但规则把选择权留给你，正是为了这种情形。',
+    },
+    opposition: {
+      legende: '双方的王隔一格相对，轮到黑方走：它必须让开，白王就能前进。对王属于不用走棋的一方。',
+    },
+    fianchetto: {
+      legende:
+        '象落在长斜线上，站在前进一格的兵后面。它在那里控制着棋盘上最长的线，也陪伴着易位后的王。',
+    },
+    outpost: {
+      legende:
+        '马深入对方阵地，有兵保护，对方又没有兵能赶走它。在那里，它远比一个位置不好的车有价值。',
+    },
+    openFile: {
+      legende:
+        '这条直线上再没有兵：车能从一头看到另一头。车就该在这里，这也往往是进入对方阵地的通道。',
+    },
+    seventhRank: {
+      legende:
+        '车占住对方兵所在的横线：同时攻击所有的兵，还把王关在底线上。第七横线上的车往往值一个兵。',
+    },
+    protectedPassedPawn: {
+      legende:
+        '由另一个兵保护的通路兵：对方的王既吃不掉它，也离不开它。这是兵残局里最具决定性的优势。',
+    },
+    rookBehindPasser: {
+      legende:
+        '车从后面推着自己的兵：兵越往前，车的活动范围越大，而对方的车则越来越小。这是塔拉什法则，而且确实管用。',
+    },
+    backwardPawn: {
+      legende:
+        'c3 的兵落在旁边的兵后面，一前进就会丢：再也没有己方的兵能保护它。它前面的格子等于白送的前哨。',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: '将死',
+      texte:
+        '王受到攻击，而且没有任何合法着法可以解救：不能逃，不能吃掉攻击者，也不能挡住。棋局立即结束。',
+      terme: '将死',
+    },
+    stalemate: {
+      titre: '逼和',
+      texte:
+        '轮到走棋的一方**没有任何合法着法**，但它的王并没有被将军：无论子力相差多少，都是和棋。在你的统计里，这一行值得留意：逼和几乎总是最后关头溜走的胜利，只因为没给对方的王留一个格子。',
+      terme: '逼和',
+    },
+    resigned: {
+      titre: '认输',
+      texte:
+        '一方认为棋已经输了，在被将死之前结束了对局。这是有经验的棋手之间最常见的结局：局面毫无希望时，走完剩下的二十步谁也学不到什么。**不过，过早认输是个代价高昂的习惯**：许多“输定”的局面，面对与你水平相当的对手还能救回来。',
+    },
+    timeout: {
+      titre: '超时',
+      texte:
+        '时间到了。哪怕多一个后也算输，除非对手剩下的子力不足以将死，那就是和棋。**同一栏里超时输棋很多，说明时限对你的下法来说太短**，而不是你不够快：时间不是靠走得更快省出来的，而是靠少犹豫。',
+      terme: '时限',
+    },
+    draw: {
+      titre: '和棋',
+      texte:
+        '谁也没赢：双方同意，同一局面出现三次，五十步没有吃子也没有动兵，或者子力不足以将死。双方各得半分。',
+      terme: '重复局面和棋',
+    },
+    abandoned: {
+      titre: '对手离开',
+      texte:
+        '有一方没下完就离开了，等待时间已到。结果取决于局面和游戏规则：**所以并不总是胜利**，这一行也因此把对局数和胜局数分开计算。',
+    },
+    aborted: {
+      titre: '已取消',
+      texte:
+        '对局还没真正开始就停止了：步数太少，不计入。它不影响等级分，也不影响比分，放在这里只是留个记录。',
+    },
+    ultraBullet: {
+      titre: '极速子弹棋',
+      texte: '整盘棋不到 30 秒。与其说是下棋，不如说是比手快：靠熟悉的模式和手感来走，从不计算。',
+      terme: '时限',
+    },
+    bullet: {
+      titre: '子弹棋',
+      texte:
+        '每方不到 3 分钟。这时不再计算，而是辨认：它最能回报你做题的功夫，却最不适合学习开局。',
+      terme: '时限',
+    },
+    blitz: {
+      titre: '超快棋',
+      texte:
+        '每方 3 到 10 分钟。够想出计划，不够去检验它。这是网上下得最多的时限，也是你所知道的和你所走出的差距最大的时限。',
+      terme: '时限',
+    },
+    rapid: {
+      titre: '快棋',
+      texte:
+        '每方 10 到 60 分钟。第一个有时间把一条线路算到底的时限。**在这里进步最快**：一盘棋里经过思考的决定，比十盘子弹棋还多。',
+      terme: '时限',
+    },
+    classical: {
+      titre: '慢棋',
+      texte: '每方超过一小时。面对面比赛的时限：下得不多，但每一盘之后都会逐行分析。',
+      terme: '时限',
+    },
+    correspondence: {
+      titre: '通信赛',
+      texte: '每步一到十四天。你可以在忙别的事时下棋，还可以移动棋子看看：这种形式最能教会你残局。',
+      terme: '时限',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: '简洁而现代。',
+    },
+    'pieces-rhos': {
+      note: '平涂色彩，公有领域。',
+    },
   },
 
   memo: {
@@ -2913,22 +4326,2573 @@ export const zh: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: '用一个兵占据中心。',
+      pourquoi: '中心兵争得空间，为棋子打开线路，带给它们的格子是边线兵的两倍。',
+      sauf: '从远处控制中心的开局（古印度防御、西西里防御）是故意让出中心，之后再去打击它。',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: '先出马，后出象。',
+      pourquoi: '在大多数开局里，马只有一个好格子，象有三四个。先走已经确定的，把选择留到后面。',
+      sauf: '先出象的体系正是为此而设：伦敦体系、侧翼出象。',
+    },
+    'ne-bouge-pas-deux': {
+      regle: '没有理由，不要把同一个棋子走两次。',
+      pourquoi: '每浪费一步，就是白送一步。八步出动八个棋子，进入中局时就有一支完整的军队。',
+      sauf: '如果对手的一步攻击了这个棋子，而退回损失最小，那就退。',
+    },
+    'roque-tot-et-du': {
+      regle: '尽早易位，并且选对方向。',
+      pourquoi: '王在中心，每条打开的线路都会瞄准它。易位一步就让王安全，也让车投入工作。',
+      sauf: '如果对手已经向另一侧易位，兵的赛跑也已开始，王可以留在中心，不给对方目标。',
+    },
+    'ne-sors-pas-la': {
+      regle: '不要过早出后。',
+      pourquoi: '后值九分：凡是攻击它的都能赢得一先。第三步就出动的后，接下来十步都在逃。',
+      sauf: '有些开局一开始就出后，并且心甘情愿：比如斯堪的纳维亚防御，后带着计划落在 a5。',
+    },
+    'ne-pousse-pas-les': {
+      regle: '出子完成之前，不要推侧翼的兵。',
+      pourquoi: '兵走出去就回不来，身后留下的格子再也没人防守。',
+      sauf: '明确赢得时间或空间的一步（h3 防止牵制，a4 遏制对手扩张）是值得的。',
+    },
+    'connecte-tes-tours': {
+      regle: '让双车相连。',
+      pourquoi: '当两车之间再没有棋子时，出子就完成了：这是可以开始争胜的信号。',
+      sauf: '没有，或者几乎没有。这是清单里最可靠的一条。',
+    },
+    'ne-cherche-pas-le': {
+      regle: '不要追求四步杀。',
+      pourquoi: '学者杀和它的近亲，碰上懂的人就会输，还要赔上三步出子的时间。',
+      sauf: '但要防住它们就得认识它们：“开局杀法”一章正是为此准备的。',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: '改善你最差的棋子。',
+      pourquoi: '想不出计划时，问一句“我的哪个棋子干活最少？”，每次都能得到一个。',
+      sauf: '如果有战术机会，战术优先：再好的计划，也补不回一个到手却没拿的棋子。',
+    },
+    'les-tours-vont-sur': {
+      regle: '车要放在开放线上。',
+      pourquoi: '车只有看得远，才值那五分。在封闭的直线上，它只能盯着自己的兵。',
+      sauf: '半开放线上有对手的弱兵，胜过一条哪儿也去不了的开放线。',
+    },
+    'attaque-du-cote-ou': {
+      regle: '在你空间更大的一侧进攻。',
+      pourquoi: '空间要按推进的兵来数。在局促的地方进攻，等于用两个棋子打四个。',
+      sauf: '对手的王暴露时，在哪里进攻都有理由，哪怕一个打三个。',
+    },
+    'avant-d-attaquer-sur': {
+      regle: '侧翼进攻之前，先稳住中心。',
+      pourquoi: '侧翼进攻会被中心的一步棋反驳：线路在你的王所在的地方打开，进攻就来不及了。',
+      sauf: '双方异侧易位时，赛跑已经开始，这条原则让位于数先手。',
+    },
+    'n-echange-pas-sans': {
+      regle: '不清楚换完剩下什么，就不要换子。',
+      pourquoi: '每次兑换都会简化局面，而简化有利于子力多的一方。如果那是对方，代价由你来付。',
+      sauf: '换掉正在攻击你的王的棋子，几乎总是好事，即使你处于劣势。',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: '两个弱点胜过一个。',
+      pourquoi: '局面几乎不会因为一个弱点就垮掉：在另一头再制造一个，防守方就无法两头兼顾。',
+      sauf: '如果第一个弱点已经足够立刻得子，就不必找第二个。',
+    },
+    'regarde-le-coup-le': {
+      regle: '走棋之前，先看对手最狠的一步。',
+      pourquoi: '这是检查清单的精简版。只看一步，对手最具攻击性的那一步，就能避免几乎所有漏着。',
+      sauf: '没有。这一条不容例外。',
+    },
+    'quand-tu-as-gagne': {
+      regle: '得子之后，就简化局面。',
+      pourquoi: '棋盘空了，多一个棋子就能决定胜负；在复杂局面里，同一个棋子一步就会丢掉。',
+      sauf: '不要简化到本来就是和棋的残局：错色象、孤单的边线兵。',
+    },
+    'active-ton-roi': {
+      regle: '让王活跃起来。',
+      pourquoi: '没有了后，王就成为一个强大而自由的棋子。把它留在后方，等于少一个棋子作战。',
+      sauf: '只要后还在，或者双方各有两个车，王就仍是目标。',
+    },
+    'la-tour-se-place': {
+      regle: '车要放在通路兵后面。',
+      pourquoi:
+        '在后面，兵越往前走，车的空间越大，无论是你的兵还是对手的兵。在前面，车只会被赶走。',
+      sauf: '在第七横线上，吃兵的车往往比这条规则更管用。',
+    },
+    'cree-un-pion-passe': {
+      regle: '在你兵多的一侧制造通路兵。',
+      pourquoi: '两个兵对一个兵，必然能产生一个通路兵。这是所有残局里最机械的计划。',
+      sauf: '如果你的多数兵在对手王的一侧，只会产生一个被它立刻拦住的通路兵。',
+    },
+    'prends-l-opposition': {
+      regle: '占据对王。',
+      pourquoi: '在王兵残局里，能迫使对方让路的一方获胜。看对王就能提前知道结果。',
+      sauf: '多兵的局面先靠数先手决定；对王只能解决简单的情况。',
+    },
+    'compte-avant-de-courir': {
+      regle: '先数，再冲。',
+      pourquoi: '正方形法则，或者两列计算：五秒钟就知道王能不能追上兵。这比任何直觉都可靠。',
+      sauf: '互相妨碍的兵会破坏正方形：这时就得真正计算。',
+    },
+    'ne-te-precipite-pas': {
+      regle: '不要着急。',
+      pourquoi: '赢定的残局，要一步一步改善局面来赢。心急是赢棋下成和棋的头号原因。',
+      sauf: '有五十步规则：如果什么都不动，最终总得推一个兵。',
+    },
+    'cherche-le-pat-quand': {
+      regle: '要输的时候，寻找逼和。',
+      pourquoi: '这是落后一方的救生圈，对方越以为自己赢定了，它就越管用。',
+      sauf: '如果局面还守得住，就不要为了逼和放弃它：不要拿很可能的和棋去换奇迹般的和棋。',
+    },
+    'echange-les-pieces-pas': {
+      regle: '换子，不换兵。',
+      pourquoi: '多一个兵时，每换一个棋子就离胜利更近，每换一个兵就离胜利更远。',
+      sauf: '少一个兵时正好相反：换兵，留子。',
+    },
+    'un-cavalier-veut-un': {
+      regle: '马想要一个前哨。',
+      pourquoi: '一个靠前的格子，对方的兵都攻击不到，又有你的兵保护：马落在那里就不走了。',
+      sauf: '前哨如果看不到任何要紧的东西，也只是一个好看的格子。',
+    },
+    'un-fou-veut-des': {
+      regle: '象想要开放的斜线。',
+      pourquoi: '把它放上去不费什么，想让它脱困却要付出一切：要动的是兵，不是象。',
+      sauf: '象可以待在自己的兵后面支撑它们，直到局面打开。',
+    },
+    'la-paire-de-fous': {
+      regle: '双象喜欢开放局面。',
+      pourquoi: '两个象合起来覆盖两种颜色的格子：这个优势约值半个兵，局面越开放越重要。',
+      sauf: '在封闭的局面里，一个好马胜过两个什么都看不见的象。',
+    },
+    'ne-cree-pas-de': {
+      regle: '没有补偿，就不要造成兵的弱点。',
+      pourquoi: '孤兵、叠兵或落后兵是永久的目标：它再也动不了，还得派人看守。',
+      sauf: '孤兵在中局提供空间和格子。它是残局里的缺陷，要用活跃度来补偿。',
+    },
+    'les-cases-faibles-se': {
+      regle: '弱格是用来占的，不是用来惋惜的。',
+      pourquoi: '对方的兵再也守不到的格子，要用棋子去占，而不是看着它。',
+      sauf: '如果把唯一活跃的棋子放到弱格上，它自己也可能变得被动。',
+    },
+    'empeche-avant-de-faire': {
+      regle: '先阻止，再行动。',
+      pourquoi: '预防：看出对手想做什么，并让它做不成。这正是 1900 分和 2200 分的差别。',
+      sauf: '阻止得太多，就什么也没做。你也需要自己的计划。',
+    },
+    'le-pion-passe-protege': {
+      regle: '有保护的通路兵是持久的优势。',
+      pourquoi: '它吃不掉，必须看守，整盘棋都会拴住对方一个棋子。',
+      sauf: '单靠它赢不了什么：别处还需要第二个弱点。',
+    },
+    'une-colonne-se-prend': {
+      regle: '一条直线要用两个车来占。',
+      pourquoi: '第一个车占住，第二个车叠上。开放线就这样变成杀入第七横线的通道。',
+      sauf: '如果对手控制了入口的格子，在你去争夺它之前，叠车没有用。',
+    },
+    'les-pions-ne-reviennent': {
+      regle: '兵不会后退。',
+      pourquoi: '每次推兵都无法收回。所以兵形比棋子的位置更能说明后面的棋局。',
+      sauf: '没有。这是游戏规则，不是原则。',
+    },
+    'bloque-le-pion-passe': {
+      regle: '封锁对手的通路兵，最好用马。',
+      pourquoi: '被封锁的兵无法升变，而封锁它的马仍保持全部活力，车就做不到。',
+      sauf: '如果能吃掉它，就不要只是封锁。',
+    },
+    'un-roi-expose-change': {
+      regle: '王暴露了，所有计算都会改变。',
+      pourquoi: '面对没有掩护的王，子力多少不如瞄准它的棋子数量重要。这是唯一凭直觉弃子的情形。',
+      sauf: '王虽暴露但防守充分时，完全守得住：弃任何东西之前，先数清攻守双方。',
+    },
+    'les-roques-opposes-veulent': {
+      regle: '异侧易位需要的是兵，不是子。',
+      pourquoi: '双方各攻一侧时，兵冲上去也不会削弱自己的王。快的一方获胜。',
+      sauf: '如果对手的进攻比你快，就必须防守，而这要一步一步地算。',
+    },
+    'echange-le-fou-qui': {
+      regle: '换掉守护你所攻颜色格子的象。',
+      pourquoi: '除掉守护王周围黑格的棋子，你所有走黑格的棋子就突然都有了用处。',
+      sauf: '如果进攻是一场赛跑，就不要为此花掉两步。',
+    },
+    'quand-tu-ne-sais': {
+      regle: '不知道该做什么时，看看兵。',
+      pourquoi: '兵形会告诉你该攻哪里、空间在哪一侧、会走向怎样的残局。别的都没有答案时，它有。',
+      sauf: '没有：这是备用原则，正是为其他原则都沉默的时候准备的。',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: '意大利开局',
+      alias: '意大利开局, 意大利',
+      idee: '最直接的出子方式：中心放兵，出马，出象，象盯着 f7，这是黑王易位之前最弱的格子。',
+      structure:
+        'e4 对 e5，一个对称的中心，在有人走 d4 或 d5 之前一直封闭。一切都取决于中心打开的那一刻。',
+      planBlancs:
+        '先易位，再用 c3 和 d4 建立强大的兵中心。如果走不成，就用慢的走法：d3、Nbd2、Nf1-g3，再在王翼推兵进攻。',
+      planNoirs: '镜像着做同样的事，c6 和 d5；或者用 ...Nf6 进入更激烈的双马防御。',
+      piege: '千万不要为了学者杀而走 Qh5：黑方一边出子一边就防住了，而你要花三步把后带回家。',
+    },
+    espagnole: {
+      nom: '西班牙开局',
+      alias: '西班牙开局, 西班牙, 鲁伊·洛佩斯',
+      idee: '攻击保护者，而不是兵：b5 的象并不吃 e5，而是让保护它的马失去作用。',
+      structure: 'e4 对 e5 的中心，白方常用 d3 和 c3 再次封住。这类对局可以很久都不换一个兵。',
+      planBlancs: 'c3、d3、Nbd2，然后把马调往 f1，再到 g3 或 e3。慢慢重新布子，之后在王翼进攻。',
+      planNoirs: '用 a6 赶走象，然后 d6、Be7、0-0，再推 ...b5 在后翼争得空间。',
+      piege: '诺亚方舟：a6、b5 和 c4 之后，黑兵把白象关在 b3，直接得象。',
+    },
+    'deux-cavaliers': {
+      nom: '双马防御',
+      alias: '双马防御, 双马',
+      idee: '黑方不理会对 f7 的威胁，继续出子。这是对计算力的押注：局面立刻变得激烈。',
+      structure: '一旦走出 d4 或 d5，中心就打开了。在最初十步里，兵不如时间重要。',
+      planBlancs: '用 Ng5 立刻攻击 f7，或者走平稳的 d4。前者通向炸肝攻击，后者是普通的对局。',
+      planNoirs: '对 Ng5 的回答是 d5，最要紧的是不要用马在 d5 吃回。',
+      piege:
+        '炸肝攻击：4.Ng5 d5 5.exd5 Nxd5 会因 6.Nxf7 Kxf7 7.Qf3+ 而输。正确的着法是 5…Na5，赶走象，什么也不丢。',
+    },
+    ecossaise: {
+      nom: '苏格兰开局',
+      alias: '苏格兰开局, 苏格兰',
+      idee: '趁黑方还没布好阵，第三步就打开中心。没有什么要背的：棋子都走到明显的格子上。',
+      structure: '中心马上打开。黑白兵在 d4 兑换，双方都剩下灵活的棋子。',
+      planBlancs: '用马在 d4 吃回，然后快速出子，占据开放线。局面简单，陷阱很少。',
+      planNoirs: '用 ...Bc5 或 ...Nf6 攻击 d4 的马，得到同样自由的出子。',
+      piege: '4…Bc5 之后不要习惯性地走 Nxc6：黑方用 dxc6 吃回，c5 的象在斜线上变得很强。',
+    },
+    'gambit-roi': {
+      nom: '王翼弃兵',
+      alias: '王翼弃兵',
+      idee: '送一个兵，换取整个中心，并朝黑王打开 f 线。这是最浪漫也最冒险的开局。',
+      structure: '白方有开放的 f 线，黑方多一个兵，而 e1-h4 斜线危险地空着。',
+      planBlancs: 'Nf3、d4、Bc4，趁黑方还没巩固多出的兵，沿 f 线进攻。',
+      planNoirs: '在适当的时候还回兵，瞄准白王：g3 格和通往 e1 的斜线是弱点。',
+      piege: '2.f4 exf4 之后，不清楚你的车要去哪里，就不要走 3.Nf3 g5 4.h4：h 线对双方都会打开。',
+    },
+    petroff: {
+      nom: '俄罗斯防御',
+      alias: '俄罗斯防御, 彼得罗夫防御',
+      idee: '用对称的攻击回应攻击。这是应对 1.e4 最稳固的开局，也是和棋最多的开局。',
+      structure: '常常兑换中心兵，形成几乎对称的局面，一点点优势只能在一条直线上发挥。',
+      planBlancs: 'Nxe5 然后 d4，或者平稳的 Nc3。优势很小，要花很长时间去经营。',
+      planNoirs: '3.Nxe5 之后，先走 d6 赶走马，再吃 e4。绝不要马上走 3…Nxe4。',
+      piege: '3.Nxe5 Nxe4 会因 4.Qe2 丢子：黑马受到攻击，e 线也变得对它不利。',
+    },
+    philidor: {
+      nom: '菲利多尔防御',
+      alias: '菲利多尔防御, 菲利多尔',
+      idee: '用兵而不是用子来守 e5。稳固，而且有意被动：以后需要一个积极的计划。',
+      structure: 'e5 和 d6 的黑兵关住了 f8 的象。白方空间更大，却没有付出任何代价。',
+      planBlancs: '用 d4 打开局面，Nc3、Bc4，趁黑方处理象的问题时利用空间。',
+      planNoirs: 'Nf6、Be7、0-0，然后争取 ...c6 和 ...d5 来解放自己。没有这一推，局面会一直局促。',
+      piege:
+        '莱加尔杀：3…d6 4.Bc4 Bg4 5.h3 Bh5 之后，吃掉 f3 的马会送出三步杀。拴不住的马，就不要去牵制。',
+    },
+    sicilienne: {
+      nom: '西西里防御',
+      alias: '西西里防御, 西西里',
+      idee: '从第一步起就拒绝对称。黑方用侧翼的兵换中心的兵，并得到 c 线。',
+      structure: '在 d4 兑换之后，白方有 e4 兵和 d 线；黑方有开放的 c 线和中心多数兵。',
+      planBlancs: '王翼进攻：f4、g4，常常长易位以便推兵。赛跑就是这个开局的主题。',
+      planNoirs: '利用通向白王的 c 线，推 ...b5，把马放到 c4 或 d4。防守之前先数先手。',
+      piege: '不计算清楚就不要用后吃 b2 兵：后常常被困住，白方用一个兵换来了进攻。',
+    },
+    najdorf: {
+      nom: '西西里防御纳伊道尔夫变例',
+      alias: '纳伊道尔夫',
+      idee: '先走 a6：它不让白子占 b5 格，并且毫无让步地准备 ...b5 和 ...e5。',
+      structure: '开放的中心，黑兵在 d6 和 e6 或 e5，d5 有一个永久的弱格，白方一直盯着它。',
+      planBlancs: 'Be3、f3、Qd2，长易位，然后 g4 和 h4。或者经典的 Bg5，立刻进攻。',
+      planNoirs: '...e5 或 ...e6、...b5，再沿 c 线反击。d5 格要用子来守，而不是用兵。',
+      piege: '英国式进攻来得很快：如果放任 g4 和 h4 而什么都不做，你易位后的王十步之内就会倒下。',
+    },
+    francaise: {
+      nom: '法兰西防御',
+      alias: '法兰西防御, 法兰西',
+      idee: '准备 ...d5，下一步打击 e4，同时接受一个众所周知的缺点：c8 的象会长期被关住。',
+      structure:
+        'e6-d5 对 e4-d4 的兵链，e5 之后常常封闭。白方在王翼有空间，黑方有 c 线，并可以攻击根部 d4。',
+      planBlancs: '用 e5 封闭中心，然后攻王：f4、Nf3，把棋子调向 h5 和 g5。',
+      planNoirs: '用 ...c5 打击兵链的根部，并给 c8 的象找个位置：...b6 之后的 b7，或者 a6。',
+      piege:
+        '2.d4 d5 3.Nc3 Nf6 4.e5 之后，别让 f6 的马没有去处：它会落到 d7，黑方的局面就透不过气来。',
+    },
+    'caro-kann': {
+      nom: '卡罗-卡恩防御',
+      alias: '卡罗-卡恩防御, 卡罗-卡恩, 卡罗卡恩',
+      idee: '没有缺陷的法兰西防御：用 c6 兵而不是 e6 来准备 ...d5，c8 的象保住了斜线。',
+      structure: '黑方 d5 的兵常常与 e4 兑换，结构健康，没有弱点。残局对黑方有利。',
+      planBlancs:
+        '推进变例是 e5 和推 c4；兑换变例是 exd5 和争夺空间。无论哪种，都要走得快，不让黑方巩固。',
+      planNoirs: '在走 e6 之前把 c8 的象出到 f5 或 g4，干净地出子，瞄准残局。',
+      piege: '2.d4 d5 3.exd5 cxd5 4.Bd3 之后，不要用 Bg4 回应：f3 会赶走象，你刚赢得的一先又丢了。',
+    },
+    scandinave: {
+      nom: '斯堪的纳维亚防御',
+      alias: '斯堪的纳维亚防御, 斯堪的纳维亚',
+      idee: '立刻兑换中心兵，代价是心甘情愿地早早出后。这是应对 1.e4 最容易学的防御。',
+      structure: '白兵在 d4，中心没有黑兵，黑后活跃在 a5 或 d6。',
+      planBlancs: '用 Nc3 攻后赢得一先，然后 d4、Nf3、Bc4 和易位：全部的优势就在于出子更快。',
+      planNoirs:
+        '后走到 a5 或 d6，在那里不再被追赶，然后 Nf6、c6、Bf5、e6 和易位。每盘棋的计划都一样。',
+      piege: '3.Nc3 之后把后退回 d8，白白送出两先。如果后去了 a5，要当心 Bd2 之后的 Nd5。',
+    },
+    pirc: {
+      nom: '皮尔茨防御',
+      alias: '皮尔茨防御, 皮尔茨',
+      idee: '让白方占据整个中心，等它大到守不住时，再用 ...e5 或 ...c5 去打击它。',
+      structure: '白方在 e4-d4 有强大的中心，黑象在 g7 的长斜线上，黑王稳固。',
+      planBlancs: 'f4 即奥地利攻击，或者平稳的 Be2 和 0-0。守住中心是唯一的任务。',
+      planNoirs: 'Bg7、0-0，然后根据白方的走法选择 ...c5 或 ...e5。g7 的象最终必须看得到 d4。',
+      piege: '如果忘了打击中心，白方走 e5，你 g7 的象就会一直盯着自己的马到最后。',
+    },
+    alekhine: {
+      nom: '阿廖欣防御',
+      alias: '阿廖欣防御, 阿廖欣',
+      idee: '引诱 e5，让白兵推进到一个需要保护的位置，再用 ...d6 骚扰它。',
+      structure: '白兵推进得很远，常常是 e5 和 d4，甚至还有 c4：空间很大，要守的点也同样多。',
+      planBlancs: '喜欢冒险就走四兵攻击，即 e5、d4、c4、f4；否则 Nf3、Be2，平稳地利用空间。',
+      planNoirs: '用 ...d6 攻击 e5，进行兑换，并利用白兵身后留下的格子。',
+      piege: '开局时黑马会连续三次被驱赶：派它出去之前，先仔细数清它的退路。',
+    },
+    'gambit-dame': {
+      nom: '后翼弃兵',
+      alias: '后翼弃兵',
+      idee: '它不是真正的弃兵：如果黑方在 c4 吃兵，白方随时可以用 e3 或 Qa4 把兵吃回来。',
+      structure: '中心 c4 与 d5 之间的紧张。一切取决于谁先吃，用什么吃。',
+      planBlancs: 'Nc3、Nf3、Bg5、e3：出子，保持紧张，之后再在后翼发动少数兵进攻。',
+      planNoirs: '用 e6 或 c6 守住 d5，或者在 c4 吃兵，把中心还回去换取出子。',
+      piege:
+        '象陷阱：Bg5 Nbd7 之后，走 Nxd5 会因 Nxd5 Bxd8 Bb4+ 丢掉一子。看似“被牵制”而其实没有被牵制的兵，不要去吃。',
+    },
+    'gambit-dame-accepte': {
+      nom: '接受后翼弃兵',
+      alias: '接受后翼弃兵',
+      idee: '立刻交还中心，争取时间安放棋子。黑方保不住这个兵，重点也不在这里。',
+      structure: '白兵在 e3-d4，对着 c 线上某处的一个黑兵；白方有灵活的中心，黑方有 c 线。',
+      planBlancs: 'e3 或 e4，在 c4 吃回，并在适当的时候推 d4-d5。由此产生的孤兵是武器，不是缺陷。',
+      planNoirs: '用 ...e6、...c5 和 ...Nc6 攻击 d4。c8 的象要在被关住之前出来。',
+      piege: '不要试图用 ...b5 保住 c4 兵：白方走 a4，你后翼的结构就垮了。',
+    },
+    slave: {
+      nom: '斯拉夫防御',
+      alias: '斯拉夫防御, 斯拉夫',
+      idee: '用 c6 而不是 e6 来保护 d5：c8 的象保留了出路，这就是与普通后翼弃兵的全部区别。',
+      structure:
+        'c6 和 d5 的兵非常稳固。黑方没有弱点，但在走出 ...dxc4 或 ...e6 之前也没有什么棋可下。',
+      planBlancs: 'Nf3、Nc3、e3，然后 Bd3 和 0-0；之后争取 e4 来打开中心。',
+      planNoirs: '...dxc4，接着 ...Bf5 或 ...b5；或者慢的计划：...e6、...Nbd7，以后再 ...dxc4。',
+      piege:
+        '兑换的陷阱：3…c6 4.cxd5 cxd5 之后局面完全对称，白方一无所得。只有想要和棋时才这样兑换。',
+    },
+    londres: {
+      nom: '伦敦体系',
+      alias: '伦敦体系, 伦敦',
+      idee: '走 e3 之前先出象，以免把它关住。这是一套体系：不管黑方怎么走，都是同样的六步。',
+      structure: '白兵在 d4 和 e3，黑兵在 d5，中心封闭。争夺的是 e5 格和王翼。',
+      planBlancs: 'e3、Bd3、Nbd2、c3，然后 Ne5，慢慢进攻黑王。没有什么要背，一切都要理解。',
+      planNoirs:
+        '用 ...Nbd7 和 ...c5 争夺 e5，或者用 ...Bd6 换掉 f4 的象。没有了这个象，这套体系就失去锋芒。',
+      piege: 'c8 的象还没出来之前，不要走 Bd3：黑方用 Bf5 回应，换掉你最好的进攻子。',
+    },
+    'nimzo-indienne': {
+      nom: '尼姆佐-印度防御',
+      alias: '尼姆佐-印度防御, 尼姆佐-印度, 尼姆佐',
+      idee: '牵制 c3 的马，阻止 e4。黑方用象换马，得到对浅色格的控制。',
+      structure: '...Bxc3 之后，白方 c 线常有叠兵：以弱点换取双象。整盘棋都从这次兑换开始。',
+      planBlancs: '用 a3 迫使兑换，或用 Qc2 避免叠兵。之后不惜代价走 e4，在开放局面里发挥双象。',
+      planNoirs: '尽可能长时间阻止 e4，固定 c 线的叠兵，走 ...c5、...d6、...Nc6。',
+      piege: '不要白白交出 b4 的象：如果它没有引出 a3，也没有造成叠兵就离开，黑方等于白丢了双象。',
+    },
+    'est-indienne': {
+      nom: '古印度防御',
+      alias: '古印度防御, 古印度',
+      idee: '让白方占据整个中心，在 g7 象的后面易位，然后用 ...e5 把一切炸开。',
+      structure: '白方强大的中心，一条兵链，两翼的战斗：白方攻后翼，黑方攻王翼。',
+      planBlancs: 'e4、Be2、0-0，然后 d5，再在后翼推 c5。守住中心，不要过早担心黑方的进攻。',
+      planNoirs: '...e5，然后 ...f5、...g4，用兵冲击白王。这是应对 1.d4 最激烈的开局。',
+      piege: '如果中心被 d5 封闭，而你还没走 ...f5，你的进攻就没有弹药：赛跑还没开始就输了。',
+    },
+    grunfeld: {
+      nom: '格林菲尔德防御',
+      alias: '格林菲尔德防御, 格林菲尔德',
+      idee: '还没易位就打击中心。黑方让出中心，好用棋子去攻击它：最典型的超现代开局。',
+      structure:
+        '白方在 c3-d4-e4 有强大的兵中心，对抗 g7 的象和 ...c5 兵。一切取决于这个中心有多稳固。',
+      planBlancs: '建立 e4-d4-c3 并向前推进：中心守得住，就能压垮对方。Be3、Nf3、Be2、0-0。',
+      planNoirs: '...Bg7、...c5、...Nc6，对 d4 施压。整盘棋都围绕 g7 的象。',
+      piege: '不要过早用后吃 d4 兵：白方赢得两先，而你的王还没有易位。',
+    },
+    catalane: {
+      nom: '加泰罗尼亚开局',
+      alias: '加泰罗尼亚开局, 加泰罗尼亚',
+      idee: 'g2 的象隔着整个棋盘盯住 d5。压力缓慢而没有风险，没有计划就很难应付。',
+      structure: '白兵在 d4，d5 的黑兵常常在 c4 兑换，白方有一条开放的长斜线。',
+      planBlancs: 'Bg2、0-0，用 Qc2 或 Qa4 夺回 c4，然后 e4，或沿 c 线并对 d5 施压。',
+      planNoirs: '用 ...b5 和 ...Bb7 守住 c4，或者还回兵，走 ...c5 打开自己象的斜线。',
+      piege: '还回 c4 兵却没有换来 ...c5，黑方会有二十步完全无棋可下。',
+    },
+    hollandaise: {
+      nom: '荷兰防御',
+      alias: '荷兰防御, 荷兰',
+      idee: '从第一步起就为 ...e5 而下，并得到王翼的进攻。代价是已知的：e6 格和通向王的斜线被削弱。',
+      structure: '黑兵在 f5 和 e6 或 g6，中心封闭，f 线对双方都有用。',
+      planBlancs: '用 g3 和 Bg2 利用浅色格，或者用斯汤顿弃兵 e4 立刻打开局面。',
+      planNoirs: '...Nf6、...e6、...Be7、0-0，然后 ...Qe8 和 ...e5。推 e5 正是这个开局的全部意义。',
+      piege: '最初几步要当心 Qh5+ 和 g5 的象：e6 的弱格和 h5-e8 斜线是第一步棋的缺陷。',
+    },
+    anglaise: {
+      nom: '英国式开局',
+      alias: '英国式开局, 英国式',
+      idee: '颜色互换的西西里防御，还多一先。不动用任何中心兵就控制了 d5。',
+      structure:
+        '变化极多：几乎可以转入任何开局。这是它的长处，也是人们按体系而不是按理论来下它的原因。',
+      planBlancs: 'Nc3、g3、Bg2、Nf3、0-0，然后根据黑方的布置推 d4 或 b4。',
+      planNoirs: '用 ...e5 保持对称，用 ...Nf6 和 ...e6 转入后翼弃兵，或者用 ...c5 在后翼作战。',
+      piege: '不要过早走 d4：转入后翼弃兵会让这个开局失去意义，把你带进它本来要避开的理论。',
+    },
+    reti: {
+      nom: '列蒂开局',
+      alias: '列蒂开局, 列蒂',
+      idee: '从远处攻击 d5 兵，不在中心放一个兵。中心要用子来占，而不是用兵。',
+      structure: '开始时中心没有白兵，象在 g2，对 d5 和 c6 保持持久的压力。',
+      planBlancs: 'g3、Bg2、0-0、b3 和 Bb2：两个象都在长斜线上，等局面成熟再走 d4 或 e4。',
+      planNoirs: '用 ...c6 和 ...e6 守住 d5，或者在 c4 吃兵并走 ...Bf5，在封闭之前把象出来。',
+      piege: '在 c4 吃兵又想保住它，会赔上后翼：白方走 a4，黑方的结构就散了。',
+    },
+  },
+
   lecons: {
+    bases: {
+      title: '基础',
+      description:
+        '棋盘、六种棋子、三条特殊规则。一小时后，你就能下完一整局，再也不用琢磨某步棋能不能走。',
+      echiquier: {
+        title: '棋盘和格子',
+        summary: '六十四个格子，每个都有名字。这就是国际象棋的语言。',
+        e1: {
+          say: '这是国际象棋棋盘。六十四个格子，八条直线，八条横线。先记住一条规则：右下角的格子必须是浅色。',
+        },
+        e2: {
+          say: '直线用字母表示，从左边开始，从 a 到 h。横线用数字表示，从下面开始，从 1 到 8。',
+        },
+        e3: {
+          say: '所以每个格子都有名字：先是直线的字母，再是横线的数字。这是 e4，在棋盘的中心。',
+        },
+        e4: {
+          say: '中心这四个格子 — d4、d5、e4、e5 — 是棋盘上最重要的格子。放在中心的棋子控制的格子，比放在角落的多得多。记住：这是战略的第一条规则。',
+        },
+        e5: {
+          say: '这是初始局面。白方在下，黑方在上。有个小窍门让你永远不会摆错：后放在与自己同色的格子上。白后在浅色格，黑后在深色格。',
+        },
+      },
+      tour: {
+        title: '车',
+        summary: '走直线，想走多远就走多远。最简单，也很厉害。',
+        e1: {
+          say: '车走直线：沿着直线或沿着横线。只要路上没有阻挡，想走多远就走多远。',
+        },
+        e2: {
+          say: '轮到你了。把车走到这条直线的最上面，d8。',
+          instruction: '把车走到 d8',
+          hint: '拿起车，向上一直滑到 d8。',
+        },
+        e3: {
+          say: '车不能跳过别的棋子。这里 g4 的黑兵挡住了路：车可以走到 g4 把它吃掉，但不能再往前。',
+        },
+        e4: {
+          say: '吃掉那个兵。要吃一个棋子，只需把你的棋子放到它的位置上。',
+          instruction: '吃掉 g4 的兵',
+          hint: '把车从 d4 滑到 g4，落在兵上。',
+        },
+        e5: {
+          say: '很好。车值五个兵：它是重子，很宝贵。到了残局，直线打开时，它会变得非常强。',
+        },
+      },
+      fou: {
+        title: '象',
+        summary: '它沿斜线奔跑，一辈子都待在同一种颜色的格子上。',
+        e1: {
+          say: '象沿斜线走，想走多远就走多远。它也不能跳过任何棋子。',
+        },
+        e2: {
+          say: '仔细看：这个象在深色格上，它能到的每个格子也都是深色。象永远不会换格子的颜色，整局棋一次也不会。',
+        },
+        e3: {
+          say: '所以人们常说“双象”：有两个象，你能控制棋盘上所有的格子。只剩一个，就有一半永远够不着。',
+        },
+        e4: {
+          say: '轮到你了。吃掉 f6 的黑兵。',
+          instruction: '吃掉 f6 的兵',
+          hint: '沿斜线向右上走：d4、e5、f6。',
+        },
+        e5: {
+          say: '象大约值三个兵，和马一样。在中心兵少的开放局面里，它往往是两者中更强的那个。',
+        },
+      },
+      dame: {
+        title: '后',
+        summary: '车和象合为一体。最强大的棋子，所以也最怕丢。',
+        e1: {
+          say: '后兼有车和象的走法：直线和斜线，想走多远就走多远。在中心，她控制二十七个格子。',
+        },
+        e2: {
+          say: '她值九个兵。这非常多，问题也正在这里：对方任何棋子都能吃她，一丢就等于输棋。后必须好好保护。',
+        },
+        e3: {
+          say: 'd8 的黑车没有任何棋子保护，而且就在你的后所在的直线上。吃掉它。',
+          instruction: '吃掉 d8 的车',
+          hint: '后沿 d 线一直向上。',
+        },
+        e4: {
+          say: '初学者很常见的错误：头几步就把后走出来。这样她会被对方价值更低的棋子追着跑，你就要浪费时间救她。晚一点再出后。',
+        },
+      },
+      cavalier: {
+        title: '马',
+        summary: '唯一能跳的棋子。起初让人摸不着头脑，驯服之后很厉害。',
+        e1: {
+          say: '马走 L 形：朝一个方向走两格，再拐直角走一格。从 d4 它能到八个格子。',
+        },
+        e2: {
+          say: '永远不会走错的窍门：马每走一步都会换格子的颜色。从深色格到浅色格，从浅色格到深色格，总是这样。',
+        },
+        e3: {
+          say: '最重要的是：它是唯一能跳过别的棋子的棋子。这里马被团团围住，却照样能出来。看好。',
+        },
+        e4: {
+          say: '轮到你了。让它跳出这道墙：把马从兵的上方走到 c6。',
+          instruction: '把马走到 c6',
+          hint: '向上两格，向左一格。马能越过一切。',
+        },
+        e5: {
+          say: '马值三个兵。在挤满兵的封闭局面里它非常出色，而象和车在那里施展不开。',
+        },
+      },
+      pion: {
+        title: '兵',
+        summary: '它直着走，却斜着吃，而且从不后退。',
+        e1: {
+          say: '兵是最奇怪的棋子。它一次走一格，笔直向前，从不后退。走出去的兵不会回来。',
+        },
+        e2: {
+          say: '有一个例外：在起始格时，它可以一次前进两格。只有一次，就是它的第一步。',
+        },
+        e3: {
+          say: '把兵前进两格，到 d4。',
+          instruction: '把兵走到 d4',
+          hint: '拿起兵，放到上面第二格。',
+        },
+        e4: {
+          say: '一开始人人都会被这一点弄糊涂：兵直着走，却**斜着**吃。这两个黑兵都在它的攻击范围内。',
+        },
+        e5: {
+          say: '看：d2 的白兵可以吃 c3 或 e3 上的棋子，但不能吃正前方 d3 上的棋子。那个棋子只会挡住它。',
+        },
+        e6: {
+          say: '吃掉两个兵中的一个。',
+          instruction: '斜着吃掉一个兵',
+          hint: '兵斜着吃，只能吃一格远。',
+        },
+        e7: {
+          say: '兵值一分，它是整个棋局的计量单位。但走到棋盘另一端的兵会变成后，两课之后我们再讲。',
+        },
+      },
+      roi: {
+        title: '王',
+        summary: '它只走一格，但整局棋都围着它转。',
+        e1: {
+          say: '王只走一格，但任何方向都可以。在中心时有八个格子可选。',
+        },
+        e2: {
+          say: '王永远不会被吃掉。王受到攻击时叫“被将军”，必须应将。有三种办法：移动王、吃掉攻击者，或者用棋子挡在中间。',
+        },
+        e3: {
+          say: '如果三种办法都没有，就是将死：棋局结束。这就是国际象棋唯一的目标。',
+        },
+        e4: {
+          say: '最后一条规则：两个王永远不能相邻。它们之间至少要隔一格，否则就会互相将军。',
+        },
+      },
+      roque: {
+        title: '王车易位',
+        summary: '一步棋走两个棋子：整个国际象棋里只有这一种。',
+        e1: {
+          say: '易位能把王送到安全的地方。这是唯一一种同时走两个棋子的着法：王和一个车。',
+        },
+        e2: {
+          say: '短易位：王朝车走两格，车越过王，落在它旁边。看好。',
+        },
+        e3: {
+          say: '进行短易位。拿起王，放到 g1：车会自己跟过来。',
+          instruction: '进行短易位',
+          hint: '拿起 e1 的王，放到 g1。',
+        },
+        e4: {
+          say: '漂亮。现在你的王躲在三个没动过的兵后面，车也走出了角落。一步棋解决两个问题。',
+        },
+        e5: {
+          say: '易位有四个条件。王从未走过。那个车从未走过。它们之间的格子是空的。而且王没有被将军，不经过受攻击的格子，也不落在受攻击的格子上。',
+        },
+        e6: {
+          say: '还有长易位：王走到 c1，a1 的车来到 d1。王的掩护稍弱一些，但车能更早投入战斗。',
+        },
+      },
+      'regles-speciales': {
+        title: '吃过路兵和升变',
+        summary: '没有人能自己猜出来的两条规则。',
+        e1: {
+          say: '吃过路兵。黑兵刚刚一次前进了两格，从你的兵旁边经过。规则说，你可以当它只走了一格那样把它吃掉。',
+        },
+        e2: {
+          say: '所以你 e5 的兵吃到 d6，黑兵从 d5 消失。试试看。',
+          instruction: '吃过路兵：把兵走到 d6',
+          hint: '把你 e5 的兵放到 d6，就在黑兵的后面。',
+        },
+        e3: {
+          say: '注意：这种吃法只能**立即**进行。如果走了别的棋，机会就永远没有了。',
+        },
+        e4: {
+          say: '现在讲升变。走到最后一条横线的兵会变成别的棋子。你来选：后、车、象或马。',
+        },
+        e5: {
+          say: '把兵走到 d8，选一个后：百分之九十九以上的情况都会这样选。',
+          instruction: '把兵升变为后',
+          hint: '把兵前进一格，然后在菜单中选择后。',
+        },
+        e6: {
+          say: '值一分的兵变成了值九分的棋子。所以在残局里每个兵都非常重要：它是未来的后。',
+        },
+      },
+      'echec-mat-pat': {
+        title: '将军、将死和逼和',
+        summary: '怎样赢棋，以及胜利怎样只差一点就溜走。',
+        e1: {
+          say: '车在对方王的直线上：这就是将军。黑王受到攻击，必须应对。',
+        },
+        e2: {
+          say: '用两个车可以强制将死对方。这是“阶梯”技巧：h7 的车已经切断了第七横线，只差在最后一条横线上将军。',
+        },
+        e3: {
+          say: '把车走到 a8：它在最后一条横线上将军，另一个车不让王下来。',
+          instruction: '把车走到 a8',
+          hint: 'a1 的车走到这条直线的最上面。',
+        },
+        e4: {
+          say: '将死。黑王受到攻击，不能逃到第七横线，因为另一个车控制着那里，也没有棋子可吃、可挡。棋局结束。',
+        },
+        e5: {
+          say: '现在来看让每个初学者都抓狂的陷阱：逼和。这里轮到黑方走。黑王**没有**被将军。但它周围的每个格子都被控制了，而且黑方没有别的棋子。',
+        },
+        e6: {
+          say: '没有合法的着法，也没有被将军：这就是逼和，棋局算和棋。白方多了整整一个后，却什么也没赢到。好好记住：对方几乎什么都不剩时，一定要给对方留一个格子。',
+        },
+      },
+      valeurs: {
+        title: '每个棋子值多少',
+        summary: '一个简单的尺度，每次兑换时都能告诉你是赚还是亏。',
+        e1: {
+          say: '通用的尺度。兵值一分。马和象值三分。车值五分。后值九分。王没有分值：它高于一切，也永远不会被兑换。',
+        },
+        e2: {
+          say: '有什么用？一秒钟就能判断一次兑换好不好。用马换车是三分换五分：非常好。这叫“赢得半子”。',
+        },
+        e3: {
+          say: '但这些数字只是起点。中心位置好的马，比困在角落里的车更有价值。而如果你能将死对方，子力就完全不重要了。',
+        },
+        e4: {
+          say: '举个例子：白方刚刚用一个象，也就是三分，只换来一个兵。乍一看很荒唐。但黑王被拖出了掩体，接下来的进攻远远不止三分。',
+        },
+        e5: {
+          say: '这正是国际象棋的美妙之处：子力是指南针，不是法律。你会学到什么时候跟着它走，什么时候不跟。',
+        },
+      },
+    },
+    mats: {
+      title: '学会将死',
+      description: '如果不会收尾，赢了一个后也没有用。结束棋局的五种技巧，从底线杀到双象杀。',
+      'mat-couloir': {
+        title: '底线杀',
+        summary: '最常见的杀法，也是最容易中招的杀法。',
+        e1: {
+          say: '看黑王。它已经易位，躲得好好的……只是自己的兵把所有出路都堵住了。它被困在自己的底线上。',
+        },
+        e2: {
+          say: '车一到那条横线就立刻将死。来吧。',
+          instruction: '找出一步杀',
+          hint: '车走到这条直线的最上面。',
+        },
+        e3: {
+          say: '将死。王不能向上，它已经在最上面；也不能向下，格子被自己的兵占着。这就叫底线杀。',
+        },
+        e4: {
+          say: '补救只需一步：推进一个兵，开出逃跑的格子。这里黑方走了 h6，现在黑王可以从 h7 溜走。',
+        },
+        e5: {
+          say: '车一离开底线，就要养成习惯：给你的王透透气。这会救下你本来已经赢了的棋。',
+        },
+      },
+      'mat-escalier': {
+        title: '阶梯杀',
+        summary: '两个车，不用计算：重复同样的技巧直到将死。',
+        e1: {
+          say: '两个车就足以将死一个孤王，甚至不需要你的王帮忙。原理是：一个车把王往后赶，另一个车不让它回来。',
+        },
+        e2: {
+          say: '先用 a2 的车在第七横线上将军。黑王只能往上走。',
+          instruction: '把车走到 a7',
+          hint: 'a2 的车向上走到 a7。',
+        },
+        e3: {
+          say: '黑王别无选择，只能走上第八横线。a7 的车现在不让它再下来。',
+        },
+        e4: {
+          say: '现在另一个车来到第八横线将军。这就是将死。',
+          instruction: '把车走到 b8',
+          hint: 'b1 的车一直走到最上面。',
+        },
+        e5: {
+          say: '这就是阶梯：两个车轮流各上一级，王不断后退，最后被逼到边上。不用计算，只要方法。王靠近某个车时，就把那个车调到同一横线的另一头。',
+        },
+      },
+      'mat-tour-roi': {
+        title: '王车杀王',
+        summary: '最常见的残局。车从来不能单独将死：关键在于王。',
+        e1: {
+          say: '王和车对孤王。车单靠自己永远将不死：你怎么试都会差一个格子。真正干活的是你的王，车只负责最后一击。',
+        },
+        e2: {
+          say: '方法分三步。车切断一条横线，不让黑王下来。你的王往上走去会合。两个王面对面时，车将死。',
+        },
+        e3: {
+          say: '这就是要认出来的局面，也是唯一需要记住的局面。两个王面对面，中间隔一格。你的王独自封锁了前面的三个格子：d7、e7 和 f7。黑王在自己的横线上只剩下 d8 和 f8。',
+        },
+        e4: {
+          say: '而车一步就能占领整条横线。来吧。',
+          instruction: '找出一步杀',
+          hint: '车走到这条直线的最上面，离黑王越远越好。',
+        },
+        e5: {
+          say: '将死。车控制 d8、e8 和 f8；你的王控制 d7、e7 和 f7。两个棋子共六个格子，一个也不用多。',
+        },
+        e6: {
+          say: '第一个错误，也是最常见的错误：过早将军。这里两个王没有面对面，而是错开的。车到 h8 的确是将军，但黑王会跑到 c7，一切又得重来。',
+        },
+        e7: {
+          say: '所以不要急着将军。先把王走到位，再将死。在这个残局里，不能将死的将军毫无用处：只会把自由还给对方的王。',
+        },
+        e8: {
+          say: '第二个错误会赔上整局棋：把车放在王的旁边。看。黑王没有被将军，也没有棋可走。这是逼和。多了整整一个车，却只得和棋。',
+        },
+        e9: {
+          say: '规则由此而来：车要从棋盘的另一头将死，绝不能贴着王。离得远，谁也碰不到它，而且它控制整条横线。离得近，不是被吃就是和棋。',
+        },
+      },
+      'mat-dame-roi': {
+        title: '用后将死',
+        summary: '升变之后最常见的残局，必须完全掌握。',
+        e1: {
+          say: '王和后对孤王。方法是：用后不断缩小对方王周围的笼子，再把自己的王调过来完成最后一击。',
+        },
+        e2: {
+          say: '找格子有个窍门，名字容易误导人：**马步**。这里并没有马，说的是**走法的形状**，也就是 L 形。标出的八个格子都离黑王一个马步。后站在其中一格，几乎拿走黑王所有的去路，却从不把它完全困死：这样就避免了逼和。',
+        },
+        e3: {
+          say: '在这八个格子里，你在 d1 的后只能到四个：d3、f3、g4 和 d7。选 **d3**，就在她正前方两格。',
+          instruction: '把后走到 d3',
+          hint: '后沿直线向上走两格：从 d1 到 d3。',
+        },
+        e4: {
+          say: '看看结果：黑王原来有八个格子，现在只剩三个：e6、f6 和 f4。它没有被将军，也没有形成逼和。它每走一步，你就重复一次，笼子会自己关上。',
+        },
+        e5: {
+          say: '小心陷阱：这里 f2 的后紧贴着黑王，但轮到黑方走，而黑方没有任何棋可走。逼和，和棋。多了整整一个后，却赢不了。',
+        },
+        e6: {
+          say: '金科玉律：如果没有自己的王保护，绝不要把后放在对方王的旁边。先把王调过来，再将死。',
+        },
+      },
+      'mat-deux-fous': {
+        title: '双象杀王',
+        summary: '两个象并排，就是一堵没有王能穿过的墙。但你得看得出来。',
+        e1: {
+          say: '两个象能将死孤王，而且是唯一每次都能做到的一对轻子。原理是：每个象只看得见一种颜色的格子，合起来就什么都看得见。',
+        },
+        e2: {
+          say: '将死只会发生在角落或紧靠边线的地方。这里黑王已经在 h8，你在 g6 的王封住了 g7 和 h7。它只剩一个格子：g8。',
+        },
+        e3: {
+          say: '而这个格子已经被你 c4 的象从斜线另一头盯住了。所以黑王虽然没有被将军，却已经被困住。只差一次将军。',
+        },
+        e4: {
+          say: '你的第二个象，也就是黑格象，只要走上大斜线就能攻到 h8。',
+          instruction: '把象走到 c3',
+          hint: 'd2 的象沿斜线走一格，到 c3。',
+        },
+        e5: {
+          say: '将死。这就是那堵墙：一个象沿一条斜线将军，另一个象守住相邻斜线上的逃跑格，你的王控制剩下的两个格子。三个棋子缺一不可。',
+        },
+        e6: {
+          say: '一句话概括：让两个象并排，形成王无法越过的屏障，然后把屏障推向边线，自己的王跟在后面。永远不要把两个象分开：秘诀就在这里。',
+        },
+      },
+      'mat-etouffe': {
+        title: '闷杀',
+        summary: '马将死一个被自己棋子困住的王。国际象棋中最美的杀法。',
+        e1: {
+          say: '看黑王。它已经易位，很安全，但也被困住了：被 g8 自己的车，以及 g7 和 h7 自己的兵。它连一个空格都没有。',
+        },
+        e2: {
+          say: '对付这样的王，只有马才有用。车或后可以被吃掉，也可以用棋子垫将。马却不行：它会跳，它的将军永远无法垫挡。',
+        },
+        e3: {
+          say: '马跳到 f7。从那里它攻到 h8，谁也吃不到它，也挡不住它。',
+          instruction: '把马走到 f7',
+          hint: 'g5 的马走 L 形到 f7。',
+        },
+        e4: {
+          say: '只用一个马就将死了。这就叫闷杀：王被自己的守卫闷死。',
+        },
+        e5: {
+          say: '现在来看著名的版本，这里还缺一样东西。兵仍然困着王，但车在 f8：g8 是空的。马到 f7 只是将军。',
+        },
+        e6: {
+          say: '所以必须堵住 g8，而唯一能去那里的棋子就是你的后。我们要在那里弃掉她。',
+        },
+        e7: {
+          say: '后走到 g8，让对方吃掉。她不会白白丢掉：你 h6 的马盯着 g8，所以王不能吃她，只有车能吃。',
+          instruction: '把后走到 g8',
+          hint: 'b3 的后沿斜线走到 g8。',
+        },
+        e8: {
+          say: '车只能吃，这是唯一合法的着法。而一吃，它正好落在自己的王本来可以逃走的格子上。',
+        },
+        e9: {
+          say: '笼子是黑方自己关上的。结束它吧。',
+          instruction: '找出将死',
+          hint: 'h6 的马跳到 f7。',
+        },
+        e10: {
+          say: '用一个后换来将死。这叫“菲利道尔的遗产”，是国际象棋有记载的最古老的组合。要记住的反应是：对方的王一旦易位又没有逃跑的格子，就去找马。',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: '开局杀法',
+      description:
+        '前十步就会出现的杀法。每个都带变化：将杀的走法、破解它的应对，以及白试一场要付出的代价。',
+      'mat-imbecile': {
+        title: '愚人杀',
+        summary: '两步。现有最快的将杀，也是你必须会避免的那一个。',
+        opening: '巴恩斯开局',
+        risk: '没有',
+        theme: 'e1-h4 斜线',
+        caution:
+          '没有人会把它送给你：得连着走两步荒唐的棋。这一课是教你永远不中招，不是教你去尝试。',
+        e1: {
+          say: '国际象棋里最快的将杀只要两步。你大概永远下不出来，因为需要对手配合，但它让你认识棋盘上最危险的斜线。',
+        },
+        e2: {
+          say: '白方推了 f 兵。看看它刚刚打开了什么：一条从 h4 出发，经过 g3 和 f2，直通白王的斜线。',
+        },
+        e3: {
+          say: '你执黑。用 e5 回应，一步非常正常的棋：它占据中心，也让你的后在同一条斜线上获得自由。',
+          instruction: '把兵走到 e5',
+          hint: 'e7 的兵前进两格。',
+        },
+        e4: {
+          say: '白方又推了 g 兵。这是第二步致命的棋：g3 再也没有人保护，f2 是空的，从 h4 到白王的斜线完全敞开。',
+        },
+        e5: {
+          say: '轮到你了。你的后只要沿斜线走下去。',
+          instruction: '找出将死',
+          hint: 'd8 的后沿斜线走：e7、f6、g5、h4。',
+        },
+        e6: {
+          say: '两步将死。白王受到攻击，毫无办法：它周围唯一的空格是 f2，而你的后控制着它。g3 和 f2 都没有棋子能来垫，也没有什么能吃到你的后。',
+        },
+        e7: {
+          say: '变化都一样。先 f3 再 g4，先 f4 再 g4，或者先 g4 再 f3：将杀是同一个。重要的不是着法顺序，而是结果：f 兵和 g 兵都走了，王的斜线上一个棋子也没有。',
+        },
+        e8: {
+          say: '现在把棋盘转过来，这一课的收获就在这里。你执白，黑方刚走了 f6，然后 g5。犯的是完全相同的错误，只是晚了一步。',
+        },
+        e9: {
+          say: '惩罚它。',
+          instruction: '找出将死',
+          hint: 'd1 的后沿斜线走到 h5。',
+        },
+        e10: {
+          say: '这才是真正的一课，一句话就能说完：易位之前，绝不要把 f 兵和 g 兵一起推上去。守护你的王的正是它们，要么两个一起守，要么就守不住。',
+        },
+      },
+      'mat-berger': {
+        title: '学者杀',
+        summary: '四步，棋就结束了。学会它，主要是为了永远不中招。',
+        opening: '帕勒姆攻击',
+        risk: '你的后出得太早',
+        theme: '在 f7 将死',
+        caution: '第二步就出后是原则性错误。碰上懂得防守的人，你会把步数浪费在退后上，局面也更差。',
+        e1: {
+          say: '棋局一开始，有一个格子比其他所有格子都弱：f7。看看谁在保护它。除了王自己，没有别人。',
+        },
+        e2: {
+          say: '象出到 c4。它从那里沿斜线横穿棋盘，盯着 f7。',
+          instruction: '把象走到 c4',
+          hint: 'f1 的象沿斜线出来：e2、d3、c4。',
+        },
+        e3: {
+          say: '黑方出了一个马，但它不保护 f7。现在把你的后走到 h5：它也瞄准 f7。两个攻击者对一个防守者。',
+          instruction: '把后走到 h5',
+          hint: 'd1 的后沿斜线走到 h5。',
+        },
+        e4: {
+          say: '黑方出了第二个马。这步看起来很自然，既出子又攻击你的后，可是下一步就输了。',
+        },
+        e5: {
+          say: '轮到你了。后在 f7 吃，而象保护着它。',
+          instruction: '找出将死',
+          hint: 'h5 的后过去吃掉 f7 的兵。',
+        },
+        e6: {
+          say: '将死。王不能吃后，c4 的象保护着它。也逃不掉：后控制着 e7 和 d7，而 d8 和 f8 被它自己的棋子占着。',
+        },
+        e7: {
+          say: '第一个变化，也是主要的防守。黑方不出马，而是把兵推到 g6。一步就赶走了后，还挡住了它的斜线。将杀没有了。',
+        },
+        e8: {
+          say: '第二种防守，同样好：黑后到 e7。它再保护一次 f7，两个攻击者对两个防守者，什么也得不到。',
+        },
+        e9: {
+          say: '第三个变化，这个会惩罚你。如果黑方马上把马走到 f6，千万不要把后走到 h5：那个马控制着 h5，会直接把后吃掉。',
+        },
+        e10: {
+          say: '对方防住之后，等着你的就是这样。你的后只好退到 f3，浪费了两步，黑方出了两个马，还走了 g6。你落后三步，后还挡了自己马的路。',
+        },
+        e11: {
+          say: '所以两边都要记住。如果有后瞄准你的 f7，就用 g6 回应，或者把后走到 e7 来保护。你自己也别指望这个将杀：只要对手懂得它，你做的就只是把后出得太早，整盘棋都要带着它逃跑。',
+        },
+      },
+      'mat-shilling': {
+        title: '先令陷阱',
+        summary: '黑方送一个兵。谁吃了它，就会在七步内被将死，毁在自己的棋子手里。',
+        opening: '意大利开局',
+        risk: '一个兵',
+        theme: '闷杀',
+        caution: 'Nd4 这步客观上是可疑的。如果白方走 Nxd4 而不是在 e5 吃，你就白白少一个兵。',
+        e1: {
+          say: '意大利开局，下得最多的开局。你执黑。这个陷阱当年在伦敦的棋艺咖啡馆里卖一先令：你把那枚硬币押在棋局上，然后赢回来。',
+        },
+        e2: {
+          say: '把你的马走到 d4。它看起来孤零零地迷了路，这正是诱饵：它攻击 f3 的马，并让你 e5 的兵没有保护。',
+          instruction: '把马走到 d4',
+          hint: 'c6 的马走“日”字到 d4。',
+        },
+        e3: {
+          say: '白方吃了兵。这是很自然的一步：兵是白送的，而且白马本来就受到攻击。这也是输棋的一步。',
+        },
+        e4: {
+          say: '你的后出到 g5。它同时攻击 e5 的马和 g2 的兵，白方保护不了两个。',
+          instruction: '把后走到 g5',
+          hint: 'd8 的后沿斜线走：e7、f6、g5。',
+        },
+        e5: {
+          say: '白方想把局面搞乱：白马在 f7 吃，一步同时攻击你的后和车。两个都不要救。',
+        },
+        e6: {
+          say: '用后吃掉 g2 的兵。它现在威胁 h1 的车，而且已经深入白方阵营。',
+          instruction: '吃掉 g2 的兵',
+          hint: 'g5 的后沿直线一直走到 g2。',
+        },
+        e7: {
+          say: '白方把车走到 f1，由王保护着它。仔细看刚刚被占住的格子：f1。白王本来需要它。',
+        },
+        e8: {
+          say: '吃回 e4 的兵，同时将军。你的后落在白王所在的直线上。',
+          instruction: '吃掉 e4 的兵',
+          hint: 'g2 的后沿斜线吃：f3、e4。',
+        },
+        e9: {
+          say: '白方用象垫在 e2。而这个象被牵制了：它夹在你的后和白王之间，整盘棋再也动不了。',
+        },
+        e10: {
+          say: '你 d4 的马，那个人人以为是漏着的马，跳到 f3。',
+          instruction: '把马走到 f3',
+          hint: 'd4 的马走“日”字到 f3。',
+        },
+        e11: {
+          say: '将死。数一数白王周围的格子：d1 是它的后，d2 是它的兵，e2 是它的象，f1 是它的车，f2 是它的兵。全被自己人占着。而且谁也吃不了你的马：e2 的象被牵制，f1 的车被自己的兵挡住。',
+        },
+        e12: {
+          say: '这和闷杀是同一幅画面，只是从另一边看：王被自己的守卫害死，最后一击来自马。从现在起，两个方向你都能认出来。',
+        },
+        e13: {
+          say: '还有拒绝陷阱的变化，站在另一边时要知道：吃马，不吃兵。白方在 d4 兑换，没有后到 g5，没有将杀，反而是白方更好。',
+        },
+        e14: {
+          say: '带走两条规则。开局有人送兵给你，吃之前先问问为什么。如果已经掉进陷阱，马上还掉子力，象到 f7 将军，而不是去追对方的后。',
+        },
+      },
+      'mat-legal': {
+        title: '莱加尔杀法',
+        summary: '被牵制的棋子是可以走的。忘了这一点的人，七步就输。',
+        opening: '菲利道尔防御',
+        risk: '你的后',
+        theme: '闷杀',
+        caution:
+          '你是真的把后送出去。如果黑方不接受，把象退回去，你就白白弃了：走 Nxe5 之前，先确认将杀需要的棋子都到位了。',
+        e1: {
+          say: 'g4 的黑象瞄准你 f3 的马，而马的后面是你在 d1 的后。所以马被牵制了：它一动，你就丢后。',
+        },
+        e2: {
+          say: '不过，这个牵制不是绝对的。后面不是你的王，而是你的后：马完全有权离开。唯一的问题是，这值不值九分。',
+        },
+        e3: {
+          say: '被牵制的马吃掉 e5 的兵。同时它攻击 c6 的马，并为你的象打开通向 f7 的斜线。',
+          instruction: '用马吃掉 e5 的兵',
+          hint: 'f3 的马跳到 e5，吃掉那里的兵。',
+        },
+        e4: {
+          say: '黑方吃了后。多了九分，棋却在两步之内输掉。整个陷阱就是这样：贪吃的那步就是输棋的那步。',
+        },
+        e5: {
+          say: '象在 f7 牺牲自己。王不能吃它，你 e5 的马保护着这个格子。',
+          instruction: '用象吃掉 f7 的兵',
+          hint: 'c4 的象吃掉 f7 的兵。',
+        },
+        e6: {
+          say: '黑王只有一步合法的棋。它走到 e7，夹在自己的棋子中间，被关在那里。',
+        },
+        e7: {
+          say: '你的第三个攻击者来了。c3 的马落在 d5，谁也赶不走它。',
+          instruction: '把马走到 d5',
+          hint: 'c3 的马走“日”字到 d5。',
+        },
+        e8: {
+          say: '用一个象和两个马将死，对方还有一个后。黑王被自己人困住：它的后占着 d8，它的象占着 f8，其余的格子全由你的三个棋子控制。',
+        },
+        e9: {
+          say: '还有唯一能挽救一切的变化：吃回马，而不是吃后。黑方把子还回去，保住了王，棋局大致均势地继续。只要拒绝礼物就够了。',
+        },
+        e10: {
+          say: '记住两件事。对方的棋子如果是挡在王以外的棋子前面被牵制，它是可以走的：一定要检查它离开时会威胁什么。开局有人送后给你，吃之前先数数有多少棋子盯着你的王。',
+        },
+      },
+    },
     pieges: {
+      title: '设陷阱与避陷阱',
+      description:
+        '十四个开局陷阱，从两边来学：先由你设下，一直到取胜；再学会看出它，避开它。每个陷阱都出自人们真正在下的开局，每段简介都会告诉你，对方不上钩时要付出什么代价。',
+      'piege-fegatello': {
+        title: '炸肝攻击',
+        summary: '两个棋子瞄准 f7，弃掉一个马，第七步黑王就暴露在外。然后是破解这一切的唯一一步。',
+        opening: '意大利开局，双马防御',
+        risk: '一个马',
+        theme: '被拖出来的王',
+        caution:
+          '你弃子是为了进攻，不是为了子力。如果黑方知道 Na5 的防守，你就只是少了一个子，什么也没换来。',
+        e1: {
+          say: '炸肝攻击，意大利语叫 Fegatello，“煎肝”。白方在 f7 弃马，把黑王拖出来。我们先来设这个陷阱。',
+        },
+        e2: {
+          say: '王前兵，照旧。',
+          instruction: '走 e4',
+        },
+        e3: {
+          say: '马到 f3，攻击 e5。',
+          instruction: '把马走到 f3',
+        },
+        e4: {
+          say: '再把象走到 c4。仔细看它的斜线：终点是 f7。',
+          instruction: '把象走到 c4',
+        },
+        e5: {
+          say: '黑方出马，没有理会 f7。这样下是可以的，但得知道接下来会发生什么。',
+        },
+        e6: {
+          say: '马到 g5。现在两个棋子攻击 f7，而 f7 只有王在保护。',
+          instruction: '把马走到 g5',
+        },
+        e7: {
+          say: '黑方在中心反击。吃掉兵。',
+          instruction: '用 e 兵在 d5 吃',
+        },
+        e8: {
+          say: '错误就在这里。用马在 d5 吃回，f7 的保护就不够了。整个陷阱就靠这一步。',
+        },
+        e9: {
+          say: '马吃 f7。你弃掉一个子，而且知道为什么。',
+          instruction: '用马在 f7 吃',
+        },
+        e10: {
+          say: '后到 f3。将军，同时攻击 d5 被牵制的马。',
+          instruction: '把后走到 f3',
+        },
+        e11: {
+          say: '第八步，黑王就在棋盘中间，d5 的马受到两次攻击，而白方的棋子还都没出完。这远远抵得上一个子。',
+        },
+        e12: {
+          say: '现在换边。你执黑，要避开这一切。',
+        },
+        e13: {
+          say: '在中心回应。',
+          instruction: '走 e5',
+        },
+        e14: {
+          say: '保护你的兵。',
+          instruction: '把马走到 c6',
+        },
+        e15: {
+          say: '出王翼的马。',
+          instruction: '把马走到 f6',
+        },
+        e16: {
+          say: '马到了 g5。唯一的应对是在中心反击。',
+          instruction: '走 d5',
+          hint: 'd7 的兵前进两格：顺便攻击 c4 的象。',
+        },
+        e17: {
+          say: '这就是破解整个陷阱的一步：马到 a5。它攻击 c4 的象，而不是在 d5 吃回。',
+          instruction: '把马从 c6 走到 a5',
+          hint: '不要吃回那个兵：白方等的就是这个。去攻击象。',
+        },
+        e18: {
+          say: '象必须逃开，f7 现在只受一个棋子攻击，黑方最多还掉 d5 的兵。一步棋，炸肝攻击就不存在了。',
+        },
+      },
+      'piege-elephant': {
+        title: '大象陷阱',
+        summary: '一个看似白送的兵，和为了赢子而送出的后。后翼弃兵中收获最大的陷阱。',
+        opening: '后翼弃兵拒绝变例',
+        risk: '没有',
+        theme: '负担过重的保护者',
+        caution:
+          '你什么都不引诱：只是等白方在 d5 吃子，而白方并没有理由这样走。这个陷阱是拿来利用的，不是拿来设的。',
+        e1: {
+          say: '这个陷阱，中招的人比设它的人多。你执黑，要让白方去吃一个不能吃的兵。',
+        },
+        e2: {
+          say: '对称地回应。',
+          instruction: '走 d5',
+        },
+        e3: {
+          say: '后翼弃兵。用 e 兵支持你 d5 的兵。',
+          instruction: '走 e6',
+        },
+        e4: {
+          say: '出王翼的马。',
+          instruction: '把马走到 f6',
+        },
+        e5: {
+          say: '象把你 f6 的马牵制在后前面。白方会相信的正是这个牵制。',
+        },
+        e6: {
+          say: '马从 b8 到 d7。它给 f6 多加一个保护，也设下了陷阱。',
+          instruction: '把马从 b8 走到 d7',
+          hint: 'b8 的马去 d7，不去别的地方。',
+        },
+        e7: {
+          say: '用你的 e 兵吃回。',
+          instruction: '用 e6 的兵在 d5 吃',
+        },
+        e8: {
+          say: '来了。白方在 d5 吃，因为你 f6 的马被牵制。可它其实没有被真正牵制住：它后面的东西，还不如你马上要赢到的值钱。',
+        },
+        e9: {
+          say: '用你 f6 的马吃掉马。对，你会丢后。',
+          instruction: '用 f6 的马在 d5 吃',
+          hint: '被牵制的马照样走。就这么走。',
+        },
+        e10: {
+          say: '现在是整个陷阱的关键一步：象到 b4，将军。',
+          instruction: '把象从 f8 走到 b4',
+        },
+        e11: {
+          say: '白方只能用后来垫。吃掉它。',
+          instruction: '吃掉 d2 的后',
+        },
+        e12: {
+          say: '再收回占着你 d8 格的象。',
+          instruction: '用王在 d8 吃',
+        },
+        e13: {
+          say: '算一算：你送出一个后和一个象，收回一个后、一个马和一个象。多一个子，这盘棋赢定了。记住这个普遍的道理：后前面的牵制并不禁止走棋，它要求你计算。',
+        },
+      },
+      'piege-kieninger': {
+        title: '基宁格陷阱',
+        summary: '开局刚到第八步就闷杀，因为在侧翼吃掉的一个兵，打开了没有人留意的直线。',
+        opening: '布达佩斯弃兵',
+        risk: '一个兵',
+        theme: '闷杀',
+        caution:
+          '布达佩斯弃兵在第二步送出一个兵，不一定收得回来。对付正确的防守，你的局面会稍差一点。',
+        e1: {
+          say: '布达佩斯弃兵，以及开局里最漂亮的将杀。你执黑。',
+        },
+        e2: {
+          say: '先走马到 f6。',
+          instruction: '把马走到 f6',
+        },
+        e3: {
+          say: '现在是弃兵：e5。你送出一个兵，让棋子活跃起来。',
+          instruction: '走 e5',
+        },
+        e4: {
+          say: '马到 g4。它要去收回 e5 的兵。',
+          instruction: '把马从 f6 走到 g4',
+        },
+        e5: {
+          say: '白方保护兵。再调来第二个攻击者。',
+          instruction: '把马走到 c6',
+        },
+        e6: {
+          say: '象到 b4，将军。这不是随便走的：它会逼白方用 b1 的马来垫。',
+          instruction: '把象走到 b4',
+        },
+        e7: {
+          say: '后到 e7。它占住 e 线。记住这条线，整个将杀都在那里。',
+          instruction: '把后走到 e7',
+        },
+        e8: {
+          say: '白方用 a3 攻击你的象。很自然的一步，却是错误：王还在中心，白方却在侧翼忙活。',
+        },
+        e9: {
+          say: '别管象。用 g4 的马吃回 e5 的兵。',
+          instruction: '用 g4 的马在 e5 吃',
+          hint: '吃子的是 g4 的马，不是 c6 的那个。',
+        },
+        e10: {
+          say: '白方吃掉象。现在：马到 d3。将死。',
+          instruction: '把马从 e5 走到 d3',
+          hint: 'e5 的马跳到 d3。先看看 e 线，再怀疑也不迟。',
+        },
+        e11: {
+          say: '闷杀。王没有格子：它的后、象和马把它围住了。而 e2 的兵也不能吃马，因为它一离开 e2，就会向你 e7 的后打开直线。',
+        },
+      },
+      'piege-lasker': {
+        title: '拉斯克陷阱',
+        summary: '唯一一个升后会输、升马能赢的开局陷阱。第七步的低升变。',
+        opening: '后翼弃兵拒绝变例，阿尔宾反弃兵',
+        risk: '一个兵',
+        theme: '低升变',
+        caution:
+          '阿尔宾是弃兵开局：你送一个兵，没有任何保证。只有白方在第五步走出自然的 Bd2，陷阱才会触发。',
+        e1: {
+          say: '阿尔宾反弃兵。你执黑，最后会把一个兵升变成马，而不是后。',
+        },
+        e2: {
+          say: '用 d5 回应。',
+          instruction: '走 d5',
+        },
+        e3: {
+          say: '然后是阿尔宾：e5。',
+          instruction: '走 e5',
+        },
+        e4: {
+          say: '把 d 兵推到 d4。在那里很难把它赶走。',
+          instruction: '走 d4',
+        },
+        e5: {
+          say: '白方走 e3，想除掉 d4 的兵。这就是陷阱里的错误：这步打开了通向白王的斜线。',
+        },
+        e6: {
+          say: '象到 b4，将军。',
+          instruction: '把象走到 b4',
+        },
+        e7: {
+          say: '用你 d4 的兵在 e3 吃。',
+          instruction: '在 e3 吃',
+        },
+        e8: {
+          say: '白方吃掉你的象，以为自己形势不错。而你 e3 的兵离升变只有两格，f2 只有王在守。',
+        },
+        e9: {
+          say: '在 f2 吃，将军。',
+          instruction: '用 e3 的兵在 f2 吃',
+        },
+        e10: {
+          say: '现在是这一课的主角：吃掉 g1 的马，并升变为**马**。同时将军。',
+          instruction: '在 g1 吃，并升变为马',
+          hint: 'g1 格上是白马。升变时选马，不要选后。',
+        },
+        e11: {
+          say: '车吃回。象到 g4，将军，白后丢了。',
+          instruction: '把象走到 g4',
+        },
+        e12: {
+          say: '王在斜线上被将军，无论怎么走，象都会吃掉 d1 的后。升变为后同样也是将军，但白方会把它吃掉，就什么都不剩了。这是你唯一需要知道的开局低升变。',
+        },
+      },
       'piege-arche-de-noe': {
+        title: '诺亚方舟',
+        summary: '三个黑兵推进，白象连一个格子都没有了。西班牙开局里最古老的陷阱。',
+        opening: '西班牙开局',
+        risk: '没有',
         theme: '困子',
+        caution:
+          '它需要白象退到 b3，而且你的 a 兵和 b 兵能在没有反击的情况下推进。不是对谁都会出现。',
+        e1: {
+          say: '西班牙开局。你执黑，要用兵把白象关起来。它叫诺亚方舟，因为这个陷阱和大洪水一样古老。',
+        },
+        e2: {
+          say: '用 e5 回应。',
+          instruction: '走 e5',
+        },
+        e3: {
+          say: '保护你的兵。',
+          instruction: '把马走到 c6',
+        },
+        e4: {
+          say: 'b5 的象攻击 e5 的保护者。用 a6 赶走它。',
+          instruction: '走 a6',
+        },
+        e5: {
+          say: '再一次支持你 e5 的兵。',
+          instruction: '走 d6',
+        },
+        e6: {
+          say: '白方打开中心。用 b5 回应：象的格子已经不多了。',
+          instruction: '走 b5',
+        },
+        e7: {
+          say: '象躲到 b3。看看它的逃路：a2 和 c2 被自己的兵占着，a4 和 c4 会被你的兵控制。它什么都没有了。',
+        },
+        e8: {
+          say: '在中心兑换：马吃 d4。',
+          instruction: '用马在 d4 吃',
+        },
+        e9: {
+          say: '用你的兵吃回。',
+          instruction: '用 e5 的兵在 d4 吃',
+        },
+        e10: {
+          say: '错误就在这里：白方用后在 d4 吃回，而没有照顾象。现在你去追后，每一步追击都把你的兵推向那个象。',
+        },
+        e11: {
+          say: '兵到 c5：它攻击后。',
+          instruction: '走 c5',
+        },
+        e12: {
+          say: '象到 e6：你再次追赶后，同时出了子。',
+          instruction: '把象走到 e6',
+        },
+        e13: {
+          say: '用你的象垫将。',
+          instruction: '把象走到 d7',
+        },
+        e14: {
+          say: '最后一个兵：c4。b3 的象落网了。',
+          instruction: '走 c4',
+        },
+        e15: {
+          say: '象没有格子：自己的兵挡住 a2 和 c2，你的兵控制 a4 和 c4。下一步它就丢了。要记的是原理，不是着法顺序：兵可以困住棋子，而退到侧翼的象往往已经保不住了。',
+        },
+      },
+      'piege-englund': {
+        title: '恩格伦德陷阱',
+        summary: '第一步你就送一个兵，如果白方自然地出象，第八步就会被将死。',
+        opening: '恩格伦德弃兵',
+        risk: '一个兵',
+        theme: '底线杀',
+        caution:
+          '这个陷阱马上就要付出一个兵，下得好的人不会还给你。如果对方第六步走 Nc3，你的局面更差，什么也没换来。留到快棋里再用。',
+        e1: {
+          say: '白方用 d4 开局。恩格伦德弃兵立刻送上一个兵来回应，并设下以将杀收场的陷阱。',
+        },
+        e2: {
+          say: '推 e5。白方会吃，而我们要的正是这个。',
+          instruction: '走 e5',
+        },
+        e3: {
+          say: '兵没了。我们不去收回它：我们进攻。马到 c6，攻击 e5 的兵。',
+          instruction: '把马走到 c6',
+        },
+        e4: {
+          say: '对方用 f3 的马保护。再加一个攻击者：后到 e7。',
+          instruction: '把后走到 e7',
+        },
+        e5: {
+          say: '对方又用 f4 的象保护。现在后出击到 b4：将军，同时攻击 f4 的象和 b2 的兵。',
+          instruction: '把后走到 b4，将军',
+        },
+        e6: {
+          say: '对方用 d2 的象来垫。吃掉 b2 的兵：你的后进入了对方阵营。',
+          instruction: '用后在 b2 吃',
+        },
+        e7: {
+          say: '错误来了。象走到 c3，攻击你的后，并挡住直线。看起来很强。其实输棋。',
+        },
+        e8: {
+          say: '象到 b4。你把 c3 的象牵制在王前面：它动不了，你的后也安全。',
+          instruction: '把象走到 b4',
+          hint: 'f8 的象出到 b4，在通向 e1 白王的斜线上。',
+        },
+        e9: {
+          say: '对方用后保护象。照样吃掉它。',
+          instruction: '用象在 c3 吃',
+        },
+        e10: {
+          say: '对方用后吃回，c1 格就空了。后到 c1：将死。',
+          instruction: '把后走到 c1',
+          hint: '白方的底线被自己 b1 的马挡住了。a1 的车救不了驾。',
+        },
+        e11: {
+          say: '看看为什么是将死：b1 的马从来没动过，它挡住了自己 a1 的车去 c1 的路。王既没有逃路，也没有保护者。八步的底线杀。',
+        },
+        e12: {
+          say: '现在你执白，黑后在 b2。象到 c3 会输。有一步能守住。',
+        },
+        e13: {
+          say: '马到 c3。它和象一样挡住斜线，但不会以同样致命的方式被牵制在王前面。',
+          instruction: '把马走到 c3',
+          hint: '要有一个轻子来到 c3。不是你想的那一个。',
+        },
+        e14: {
+          say: '象还是会到 b4，但牵制不再致命：你 a1 的车守着底线，后也没有被困住。你仍然多一个兵。普遍的道理：有人很早就送兵给你时，危险的不是那个兵，而是对方引诱你去走的那个棋子。',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: '钓鱼竿',
+        summary: '你在 g4 挂一个马当诱饵，再加上 h5 的兵，谁上钩，谁就沿 h 线被将死。',
+        opening: '西班牙开局',
+        risk: '一个马',
+        theme: '对准易位后王的开放直线',
+        caution:
+          '如果白方不吃马，你就白白挂着一个马，还有一个推得太前的 h 兵。这个陷阱只对条件反射般吃子的人有效。',
+        e1: {
+          say: '钓鱼竿：停在 g4 的马是鱼饵，h5 的兵是鱼线。谁上钩，谁就为自己的王打开 h 线。',
+        },
+        e2: {
+          say: '我们从非常普通的西班牙开局开始。在中心回应。',
+          instruction: '走 e5',
+        },
+        e3: {
+          say: '用马保护你的兵。',
+          instruction: '把马走到 c6',
+        },
+        e4: {
+          say: '象来到 b5。出王翼的马。',
+          instruction: '把马走到 f6',
+        },
+        e5: {
+          say: '白方易位。现在下饵：马到 g4。它几乎没有威胁什么，而且会受到攻击。',
+          instruction: '把马走到 g4',
+        },
+        e6: {
+          say: 'h3 的兵攻击你的马。一般人会把它退回去。你要让它留在那里。',
+        },
+        e7: {
+          say: '推 h5。你保护了马一次，更重要的是准备打开 h 线。',
+          instruction: '走 h5',
+          hint: 'h7 的兵走两格。马留在原地。',
+        },
+        e8: {
+          say: '对方吃了马。用 h 兵吃回：h 线打开，你 h8 的车已经盯着白王。',
+          instruction: '用 h 兵在 g4 吃',
+        },
+        e9: {
+          say: '白马退到 e1，想守住 h4。照样把后走到 h4。',
+          instruction: '把后走到 h4',
+        },
+        e10: {
+          say: '对方走 f3 来赶你的兵。把它推到 g3：它攻击 h2，正是你的后想去的格子。',
+          instruction: '走 g3',
+          hint: 'g4 的兵走一格。它什么也不吃，它在保护。',
+        },
+        e11: {
+          say: '后到 h2。g3 的兵保护着它，王不能吃，也没有格子可走。将死。',
+          instruction: '把后走到 h2',
+        },
+        e12: {
+          say: '这个原理的用处远不止这个陷阱：兵保护着后要落下的格子，普通的将军就变成将杀。这里是 g3 的兵，而它来自三步前送出的马。',
+        },
+        e13: {
+          say: '你执白。g4 的马受到攻击，由 h5 保护。吃它就会打开你自己的 h 线。不要吃。',
+        },
+        e14: {
+          say: '在中心走 d4。你不理会诱饵，打开自己的局面：这永远是对付过早侧翼进攻的正确回应。',
+          instruction: '走 d4',
+          hint: '用中心的着法回应侧翼的进攻。',
+        },
+        e15: {
+          say: '马去 f2 捕猎，但那只是一个兵，而你的局面很稳。记住这条规则：侧翼进攻，中心回应。两边都适用。',
+        },
+      },
+      'piege-damiano': {
+        title: '达米亚诺防御',
+        summary: '黑方用 f6 保护兵。你送出一个马，四步之后收回一个车。',
+        opening: '开放性开局',
+        risk: '没有',
+        theme: '没有逃路的王',
+        caution: '这不是你设的陷阱：这是机会出现时你必须会执行的惩罚。f6 是坏棋，不是诱饵。',
+        e1: {
+          say: '达米亚诺防御不是防御，而是错误。但在1000分以下它太常见了，所以必须知道怎么惩罚它。',
+        },
+        e2: {
+          say: '王前兵。',
+          instruction: '走 e4',
+        },
+        e3: {
+          say: '马到 f3，攻击 e5。',
+          instruction: '把马走到 f3',
+        },
+        e4: {
+          say: 'f6 来了。黑方保护兵，用的偏偏是占掉自己王的 f6 格、又为你的后打开通向 e8 斜线的那一步。',
+        },
+        e5: {
+          say: '用马在 e5 吃。你是在送它，而且知道为什么。',
+          instruction: '用马在 e5 吃',
+          hint: 'f3 的马吃掉 e5 的兵。对，它马上会被吃回。',
+        },
+        e6: {
+          say: '对方吃回了。后到 h5，将军。王没有格子：f6 被自己的兵占着。',
+          instruction: '把后走到 h5，将军',
+        },
+        e7: {
+          say: '对方用 g6 来垫。吃掉 e5 的兵并将军，再看看斜线：你的后现在盯着 h8 的车。',
+          instruction: '用后在 e5 吃',
+        },
+        e8: {
+          say: '对方用后垫将。吃掉车。',
+          instruction: '用后在 h8 吃',
+          hint: 'e5 的后经过 f6 和 g7 走到 h8。',
+        },
+        e9: {
+          say: '算一算：你送了一个马，吃了两个兵和一个车。收获很明显，黑方的局面一塌糊涂。',
+        },
+        e10: {
+          say: '现在你执黑，对方的马刚在 e5 吃了子。用兵吃回会输。有一步能守住。',
+        },
+        e11: {
+          say: '后到 e7。你不吃回：你把马牵制在 e4 的兵前面来攻击它，同时让自己的王有掩护。',
+          instruction: '把后走到 e7',
+          hint: '不要吃马。攻击它。',
+        },
+        e12: {
+          say: '马必须离开，之后你会赢得 e4 的兵。你仍然稍差一点，但还活着。道理：有人在你的王附近送子给你时，先算清楚不吃会怎样。',
+        },
+      },
+      'piege-petroff': {
+        title: '俄罗斯防御陷阱',
+        summary: '黑方多模仿了你一步。一个闪将，对方的后就丢了。',
+        opening: '俄罗斯防御',
+        risk: '没有',
+        theme: '闪将',
+        caution:
+          '黑方有简单而常见的防守。碰上真正会下俄罗斯防御的人，不要指望它：这个陷阱对付的是模仿，不是理论。',
+        e1: {
+          say: '俄罗斯防御：黑方用马回应马。思路没错，但多模仿一步就要丢后。',
+        },
+        e2: {
+          say: '王前兵。',
+          instruction: '走 e4',
+        },
+        e3: {
+          say: '马到 f3。对方回应马到 f6：不保护自己的兵，而是攻击你的兵。',
+          instruction: '把马走到 f3',
+        },
+        e4: {
+          say: '在 e5 吃。对方会忍不住想对称地吃回。',
+          instruction: '用马在 e5 吃',
+        },
+        e5: {
+          say: '对方在 e4 吃了。这是经典的错误：两个马都在中心，但轮到你走。',
+        },
+        e6: {
+          say: '后到 e2。它来到黑王所在的直线，中间隔着你自己的马，这正是你想要的。',
+          instruction: '把后走到 e2',
+          hint: '让你的后和黑王在 e 线上排成一线。',
+        },
+        e7: {
+          say: '对方把马退到 f6。现在你的后和黑王之间，只剩你 e5 的马。它一走开，就是将军。',
+        },
+        e8: {
+          say: '马到 c6。闪将，而且马落下时还攻击对方的后。',
+          instruction: '把马走到 c6',
+          hint: 'e5 的马离开时攻击 d8 的后，并露出你的后的将军。',
+        },
+        e9: {
+          say: '对方必须应将。后仍然挂着。',
+          instruction: '吃掉 d8 的后',
+        },
+        e10: {
+          say: '一个马换一个后。要记住的原理：以闪将离开的棋子哪里都能去，连有保护的格子也行。',
+        },
+        e11: {
+          say: '你执黑。你的马在 e4，对方的后在 e2，后面是你的王。退马就会丢后。',
+        },
+        e12: {
+          say: '后到 e7。你把后放在王前面：现在对方的马离开，也不会闪将，只是兑后。',
+          instruction: '把后走到 e7',
+          hint: '不要动马。用别的办法守住 e 线。',
+        },
+        e13: {
+          say: '对方必须退，你收回那个兵，局面均势。记住：远处的后牵制你的棋子时，对策往往是用自己的后去挡，而不是逃跑。',
+        },
+      },
+      'piege-mortimer': {
+        title: '莫蒂默陷阱',
+        summary: '你故意把已经出动的马退回去，送出一个兵。谁吃它，谁就丢一个子。',
+        opening: '西班牙开局',
+        risk: '一个兵和一步棋',
+        theme: '带将军的双重攻击',
+        caution:
+          '把马退到 e7 客观上是坏棋：你浪费一步，还挡住自己的象。如果白方不接受，你就只是局面更差。',
+        e1: {
+          say: '莫蒂默陷阱要你走一步难看的棋：把已经出动的马退回去，送出一个不能吃的兵。',
+        },
+        e2: {
+          say: '普通的西班牙开局。在中心回应。',
+          instruction: '走 e5',
+        },
+        e3: {
+          say: '保护你的兵。',
+          instruction: '把马走到 c6',
+        },
+        e4: {
+          say: '象到 b5。出王翼的马。',
+          instruction: '把马走到 f6',
+        },
+        e5: {
+          say: '对方安静地走 d3。仔细看：d2 格现在空了，a5-e1 斜线一直通到白王。整个陷阱就在那里。',
+        },
+        e6: {
+          say: '把你 c6 的马退到 e7。你放弃 e5 的兵。这是故意的。',
+          instruction: '把马从 c6 走到 e7',
+          hint: '退回去的是 c6 的马，不是 f6 的那个。',
+        },
+        e7: {
+          say: '对方吃了兵。走 c6：你攻击对方的象，更重要的是为你的后腾出去 a5 的路。',
+          instruction: '走 c6',
+          hint: 'c7 的兵走一格，攻击 b5 的象。',
+        },
+        e8: {
+          say: '象退到 c4，b5 空了。后到 a5：将军，同时沿第五横线盯着 e5 的马。',
+          instruction: '把后走到 a5，将军',
+        },
+        e9: {
+          say: '对方用 c3 的马来垫。吃掉 e5 的马。',
+          instruction: '用后在 e5 吃',
+        },
+        e10: {
+          say: '一个兵换一个子。让这一切成为可能的，是对方的 d3：没有它，a5 就不是将军，陷阱也就不存在。',
+        },
+        e11: {
+          say: '你执白。黑马刚退到 e7，e5 的兵是白送的。不要吃。',
+        },
+        e12: {
+          say: '易位。你不理会有毒的兵，把王安顿好：黑方刚送给你的是一步棋，不是一个兵。',
+          instruction: '进行短易位',
+          hint: 'e5 的兵是诱饵。走局面里最稳妥的一步。',
+        },
+        e13: {
+          say: '你的王很安全，对方的马浪费了两步，而 e5 的兵以后会在有利的条件下丢掉。规则：用看起来很差的着法送出的兵，几乎总是有毒的。',
+        },
+      },
+      'piege-siberien': {
+        title: '西伯利亚陷阱',
+        summary: '对付史密斯-莫拉弃兵，你的后和一个马在 h2 会合。第十步将死。',
+        opening: '西西里防御，史密斯-莫拉弃兵',
+        risk: '没有：你已经多一个兵',
+        theme: '有支援的后杀',
+        caution:
+          '只有白方在第九步走 h3，陷阱才会触发。懂得史密斯-莫拉弃兵的人会走 g3，你什么也得不到，但兵还是你的。',
+        e1: {
+          say: '史密斯-莫拉弃兵：白方用一个兵换出子。西伯利亚陷阱惩罚的是不懂却硬下的人。',
+        },
+        e2: {
+          say: '西西里防御。',
+          instruction: '走 c5',
+        },
+        e3: {
+          say: '对方推 d4。吃。',
+          instruction: '用 c 兵在 d4 吃',
+        },
+        e4: {
+          say: '弃兵来了：c3，送出第二个兵来打开线路。我们接受。',
+        },
+        e5: {
+          say: '在 c3 吃。',
+          instruction: '用 d 兵在 c3 吃',
+        },
+        e6: {
+          say: '对方用马吃回。出你的马。',
+          instruction: '把马走到 c6',
+        },
+        e7: {
+          say: '走 e6。稳固，而且让王翼的象获得自由。',
+          instruction: '走 e6',
+        },
+        e8: {
+          say: '对方的象来到 c4。后到 c7：它占住直通 h2 的斜线，瞄准对方易位后王的旁边。',
+          instruction: '把后走到 c7',
+          hint: '后出到 c7，在 c7-h2 斜线上。',
+        },
+        e9: {
+          say: '对方易位。出王翼的马。',
+          instruction: '把马走到 f6',
+        },
+        e10: {
+          say: '对方把后走到 e2。现在下饵：马到 g4。它保护 h2 格，你的后正想去那里。',
+          instruction: '把马走到 g4',
+          hint: 'f6 的马跳到 g4。看看它落下后保护哪个格子。',
+        },
+        e11: {
+          say: '对方走 h3 来赶它。这就是错误：兵离开了 h2，你的后只要落在那里就行，前提是你赢得一步。',
+        },
+        e12: {
+          say: '马到 d4。你不退：你攻击对方的后，正好赢得你需要的那一步。',
+          instruction: '把马从 c6 走到 d4',
+          hint: 'c6 的马跳到 d4，攻击 e2 的后。',
+        },
+        e13: {
+          say: '对方吃了你的马。后到 h2：g4 的马保护着它，王不能吃。将死。',
+          instruction: '把后走到 h2',
+        },
+        e14: {
+          say: '只要两个棋子就够了，一个保护另一个要落下的格子。这是国际象棋里收获最大的模式，你到处都会看到它。',
+        },
+        e15: {
+          say: '你执白。对方的马刚落在 g4，对方的后盯着 h2。h3 立刻输棋。',
+        },
+        e16: {
+          say: '走 g3。兵挡进 c7-h2 斜线：后没有路了，陷阱也不存在了。',
+          instruction: '走 g3',
+          hint: '不要赶马。切断后的斜线。',
+        },
+        e17: {
+          say: '威胁没有了，你可以继续你的弃兵。记住通用的对策：对付后和棋子的叠加，挡住线路比追赶棋子更好。',
+        },
+      },
+      'piege-francaise-avance': {
+        title: '法兰西推进陷阱',
+        summary: '你三次攻击 d4 的兵。如果对方把象出到 d3，兵链就会垮掉，你赢一个兵。',
+        opening: '法兰西防御，推进变例',
+        risk: '没有',
+        theme: '负担过重的保护者',
+        caution: '这个陷阱赢的是一个兵，不是一个子。不过它经常出现，而且输棋的 Bd3 非常自然。',
+        e1: {
+          say: '法兰西推进变例。白方锁住中心，整盘棋都围绕着一个兵：d4 的那个。',
+        },
+        e2: {
+          say: '法兰西防御从 e6 开始。',
+          instruction: '走 e6',
+        },
+        e3: {
+          say: '然后是 d5，争夺中心。',
+          instruction: '走 d5',
+        },
+        e4: {
+          say: '对方推 e5，封闭中心。对方 e5 的兵由 d4 保护，而 d4 才是整个变例的真正目标。',
+        },
+        e5: {
+          say: '攻击根部：c5。',
+          instruction: '走 c5',
+        },
+        e6: {
+          say: '对方用 c3 保护。再加一个攻击者：马到 c6。',
+          instruction: '把马走到 c6',
+        },
+        e7: {
+          say: '第三个：后到 b6。d4 的兵受到三次攻击，有两次保护。',
+          instruction: '把后走到 b6',
+          hint: '后出到 b6，在瞄准 d4 和 f2 的斜线上。',
+        },
+        e8: {
+          say: '错误来了：象到 d3。看起来是出子，却占了 b1 马的格子，对 d4 也没有任何保护。',
+        },
+        e9: {
+          say: '在 d4 吃。',
+          instruction: '用 c 兵在 d4 吃',
+        },
+        e10: {
+          say: '对方用 c 兵吃回。再吃一次，用马。',
+          instruction: '用马在 d4 吃',
+          hint: 'c6 的马在 d4 吃，哪怕马上会被吃回。',
+        },
+        e11: {
+          say: '然后你用后吃回。它落在 d4，顺便攻击 d3 的象。',
+          instruction: '用后在 d4 吃',
+        },
+        e12: {
+          say: '干干净净赢一个兵，而且对方的象还得走开。原理：数一数一个兵的攻击者和保护者，数目一失衡就出手。',
+        },
+        e13: {
+          say: '你执白。d4 的兵受到三次攻击。Bd3 会丢一个兵。找出能维持数目的那一步。',
+        },
+        e14: {
+          say: '象到 e2。很朴素，但它把 d3 留给马，也没有减少 d4 的保护。',
+          instruction: '把象走到 e2',
+          hint: 'f1 的象出来，但不是去看起来最活跃的格子。',
+        },
+        e15: {
+          say: '数目平衡，局面仍然可以下。记住：在封闭的结构里，最活跃的格子不一定是正确的格子，决定的是保护者的数目。',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: '后翼弃兵接受变例陷阱',
+        summary: '黑方吃掉你 c4 的兵，还想用 b5 保住它。两步之后你吃掉对方的车。',
+        opening: '后翼弃兵接受变例',
+        risk: '一个兵',
+        theme: '开放的大斜线',
+        caution:
+          '只有黑方走 b5，然后在 b5 用 c 兵吃回，陷阱才会触发。下得正确的人会把兵还回来，什么事也没有。',
+        e1: {
+          say: '后翼弃兵：你送出 c4 的兵。吃掉它完全可以，想要保住它就不行了。',
+        },
+        e2: {
+          say: '我们从 d4 开始。',
+          instruction: '走 d4',
+        },
+        e3: {
+          say: '然后 c4，弃兵。对方吃了。',
+          instruction: '走 c4',
+        },
+        e4: {
+          say: '安静地走 e3。你准备用象收回那个兵，并等着看对方会不会去保它。',
+          instruction: '走 e3',
+          hint: '一步朴素的兵着，为 f1 的象打开斜线。',
+        },
+        e5: {
+          say: 'b5 来了。对方不惜一切要保住这个兵。看看这带来了什么：b7 格空了，大斜线直通 a8 的车。',
+        },
+        e6: {
+          say: 'a4。你从根部攻击兵链。',
+          instruction: '走 a4',
+        },
+        e7: {
+          say: '对方用 c6 保护。在 b5 吃。',
+          instruction: '用 a 兵在 b5 吃',
+        },
+        e8: {
+          say: '对方用 c 兵吃回，这就是决定性的错误。现在 c6 格也空了：f3-a8 斜线完全畅通。',
+        },
+        e9: {
+          say: '后到 f3。它横穿棋盘盯着 a8 的车。',
+          instruction: '把后走到 f3',
+          hint: '后出到 f3，在经过 e4、d5、c6 和 b7 的斜线上。',
+        },
+        e10: {
+          say: '对方用 c6 的马来垫，但没有任何棋子保护它。吃掉它，并将军。',
+          instruction: '用后在 c6 吃',
+        },
+        e11: {
+          say: '对方用 d7 的象来垫。吃掉车。',
+          instruction: '用后在 a8 吃',
+        },
+        e12: {
+          say: '一个兵换一个车。这个道理适用于所有弃兵：问题不在你吃的那个兵，而在你为了保住它而想出来的一连串兵着。',
+        },
+        e13: {
+          say: '你执黑，手里有 c4 的兵，白方走 a4。用 c6 保护会打开斜线。有好得多的走法。',
+        },
+        e14: {
+          say: '走 e6。你放弃那个兵，去出子：后翼弃兵接受变例一直就是这么下的。',
+          instruction: '走 e6',
+          hint: '别再保护兵了。为王翼的象打开路线。',
+        },
+        e15: {
+          say: '对方收回兵，你的局面很稳，a8 的车也还在。在合适的时候还掉的兵，胜过在错误的时候留着的兵。',
+        },
+      },
+      'piege-ecossaise': {
+        title: '苏格兰陷阱',
+        summary: '对方过早在 c6 兑换。你的后同时攻击 f2 和马，最后你多一个兵，而对方的王困在中间。',
+        opening: '苏格兰开局',
+        risk: '没有',
+        theme: '后的双重攻击',
+        caution:
+          '这个陷阱赢的是一个兵和对方的易位权，不是一个子。白方有比这里更好的防守：收获不大，但实实在在。',
+        e1: {
+          say: '苏格兰开局很早就打开中心。双方都有棋可下，也留下一个脆弱的格子：f2。',
+        },
+        e2: {
+          say: '在中心回应。',
+          instruction: '走 e5',
+        },
+        e3: {
+          say: '保护你的兵。',
+          instruction: '把马走到 c6',
+        },
+        e4: {
+          say: '对方推 d4，苏格兰开局。吃。',
+          instruction: '用 e 兵在 d4 吃',
+        },
+        e5: {
+          say: '对方用马吃回。象到 c5：它一出来就瞄准 f2，对方阵营里最弱的格子。',
+          instruction: '把象走到 c5',
+        },
+        e6: {
+          say: '错误来了：对方在 c6 兑换。看起来无害，却放弃了 f2 的保护，还让一个马没有保护。',
+        },
+        e7: {
+          say: '后到 f6。一步同时攻击 f2 和 c6 的马。',
+          instruction: '把后走到 f6',
+          hint: '后出到 f6：看看 f 线和第六横线。',
+        },
+        e8: {
+          say: '对方用 d2 的后保护 f2。c6 的马现在完全没有保护，但有比吃它更好的走法。',
+        },
+        e9: {
+          say: '在 f2 吃，并将军。你送出后，而且知道能换回什么。',
+          instruction: '用后在 f2 吃，将军',
+          hint: '评判这步之前，先数数接下来会丢掉哪些棋子。',
+        },
+        e10: {
+          say: '对方吃回。象到 f2，又是将军，这次你吃掉对方的后。',
+          instruction: '用象在 f2 吃',
+        },
+        e11: {
+          say: '王吃回。现在你收回 c6 的马。',
+          instruction: '用 d 兵在 c6 吃',
+        },
+        e12: {
+          say: '加起来：多一个兵，对方的王在中间，再也不能易位。说少也少，说多也多：在这个水平，从不易位的王往往自己就输了。',
+        },
+        e13: {
+          say: '你执白，马在 d4，黑象在 c5。在 c6 兑换等于送兵。应该出子。',
+        },
+        e14: {
+          say: '象到 e3。你保护 d4 的马，间接巩固 f2，还提出兑掉那个讨厌的象。',
+          instruction: '把象走到 e3',
+          hint: '出后翼的象，同时支持 d4 的马。',
+        },
+        e15: {
+          say: '黑后到 f6，但 f2 守得住，也没有棋子挂着。记住：“简化”的兑换往往是白送一步棋，看看它不再保护什么。',
+        },
+      },
+    },
+    repertoire: {
+      title: '理解开局',
+      description:
+        '你最常遇到的六种开局，讲的是思路而不是变化。目标：到第8步时知道该做什么，即使对手没有按书上的走。',
+      italienne: {
+        title: '意大利开局',
+        summary: '最古老，最自然。所有棋子都奔向中心，不绕路。',
+        e1: {
+          say: '意大利开局是最直接的出子方式。兵占中心，出马，出象。三步棋，遵守三条原则。',
+        },
+        e2: {
+          say: '先走王前兵。',
+          instruction: '走 e4',
+        },
+        e3: {
+          say: '马到 f3。它攻击 e5 的兵，并盯着中心。',
+          instruction: '把马走到 f3',
+        },
+        e4: {
+          say: '现在是让这个开局得名的一步：象到 c4。它瞄准 f7，在王易位之前，这是黑方阵营里最弱的格子。',
+          instruction: '把象走到 c4',
+          hint: 'f1 的象沿斜线出到 c4。',
+        },
+        e5: {
+          say: '这就是典型局面。双方在中心各有一个兵，马和象也各出了一个。这叫 Giuoco Piano，“安静的棋”。',
+        },
+        e6: {
+          say: '白方接下来的思路：易位，走 c3 和 d4，建立强大的兵中心。黑方的思路：镜像地做同样的事，用 c6 和 d5。',
+        },
+        e7: {
+          say: '要知道的陷阱：千万不要为了快速将杀而把后走到 h5。黑方会挡住，并在出子的同时追赶你的后。你丢三步，对方赚三步。',
+        },
+      },
+      espagnole: {
+        title: '西班牙开局',
+        summary: '一百五十年来最高水平对局中下得最多的开局。',
+        e1: {
+          say: '开头和意大利开局一样，但象走到 b5 而不是 c4。这个小小的变化改变了整盘棋。',
+        },
+        e2: {
+          say: '把象走到 b5。它攻击 c6 的马，而这个马保护着 e5 的兵。',
+          instruction: '把象走到 b5',
+        },
+        e3: {
+          say: '黑方几乎总是走 a6 来赶象。这是莫菲的着法，也是一个问题：象是吃，还是退？',
+        },
+        e4: {
+          say: '在 c6 吃，会让黑方出现叠兵，但保有双象：这是换子变例，可以下，也简单。退到 a4 保持紧张：这是主变，所有世界冠军都下过。',
+        },
+        e5: {
+          say: '西班牙开局的深层思路：对 c6 的威胁不会马上兑现，因为立刻吃 e5 的兵会在 d4 丢一个子。这是**长期**的压力，会让黑方难受二十步。',
+        },
+        e6: {
+          say: '最要记住的是：在西班牙开局里，白方下得很慢。c3、d3、Nbd2、Nf1、Ng3：马绕过整个棋盘来加入进攻。这叫西班牙调动。',
+        },
+      },
+      sicilienne: {
+        title: '西西里防御',
+        summary: '对 1.e4 最有斗志的回应。从第一步起就不平衡。',
+        e1: {
+          say: '对付 1.e4，西西里防御走 c5。不是走出对称局面的 e5，而是立刻制造不平衡的 c5。',
+        },
+        e2: {
+          say: '走 c5。这一步就打开了通往数千种变化的大门，但背后的思路始终相同。',
+          instruction: '把兵走到 c5',
+        },
+        e3: {
+          say: '为什么是 c5 而不是 e5？因为 c 兵攻击 d4 时不会挡住黑象的斜线，更重要的是，在 d4 兑换之后，黑方有两个中心兵对一个。',
+        },
+        e4: {
+          say: '在 d4 cxd4 之后，白方用马吃回。看看兵形：黑方用一个侧翼兵换了一个中心兵。这是小而持久的收获。',
+        },
+        e5: {
+          say: '作为交换，白方出子领先，还有开放的 d 线。西西里防御是一场赌注：兵形对时间。',
+        },
+        e6: {
+          say: '白方通常在王翼进攻，黑方沿 c 线在后翼进攻。这是两场平行的赛跑，所以这种对局特别尖锐。',
+        },
+        e7: {
+          say: '如果你刚起步，只要记住：走 c5、d6、Nf6、Nc6、e6，然后 Be7，再易位。这是舍维宁根阵形，对什么都站得住。',
+        },
+      },
+      francaise: {
+        title: '法兰西防御',
+        summary: '坚如磐石，只有一个缺点……以及弥补它的计划。',
+        e1: {
+          say: '法兰西防御用 e6 回应 1.e4。一步朴素的棋，为走 d5 立刻争夺中心做准备。',
+        },
+        e2: {
+          say: '走 e6。一步安静的棋，却为下一步真正的回应做好了准备。',
+          instruction: '把兵走到 e6',
+        },
+        e3: {
+          say: '现在是 d5，法兰西防御真正的着法：黑方正面攻击白方中心。',
+          instruction: '把兵走到 d5',
+        },
+        e4: {
+          say: '这个结构很坚固：两个兵互相保护。但它有一个出名的缺点：白格象被关在自己 e6 和 d5 的兵后面。',
+        },
+        e5: {
+          say: '它被称为“法兰西坏象”。黑方的整个计划就是给它找出路：要么走 b6 和 Ba6，要么推 f6 打开斜线。',
+        },
+        e6: {
+          say: '黑方的另一个常规计划：用 c5 攻击白方兵链的根部。在法兰西防御里，c5 几乎总会来，或早或晚。',
+        },
+      },
+      'gambit-dame': {
+        title: '后翼弃兵',
+        summary: '看似送出、其实没有送出的兵。1.d4 之后最稳固的开局。',
+        e1: {
+          say: '在 1.d4 d5 之后，白方走 c4。大家叫它弃兵，但这个说法不太准确：兵并没有真的送掉。',
+        },
+        e2: {
+          say: '走 c4，从侧面攻击 d5 的兵。这就是后翼弃兵。',
+          instruction: '把兵走到 c4',
+        },
+        e3: {
+          say: '如果黑方在 c4 吃，白方用 e3 再 Bxc4 就能轻松收回这个兵。同时白方已经占据了中心。所以吃掉它不是赚一个兵，而是让出中心。',
+        },
+        e4: {
+          say: '黑方真正要回答的问题是：怎么保护 d5？用 e6，就是后翼弃兵拒绝变例，稳固但会把象关住。用 c6，就是斯拉夫防御，象保持自由。',
+        },
+        e5: {
+          say: '白方在这些变化里的计划都一样：Nc3、Nf3、用 Bg5 牵制、e3、Bd3、易位，然后在合适的时候推 e4 打开中心。',
+        },
+        e6: {
+          say: '记住 1.d4 的总原则：这类对局比 1.e4 慢。你要调动，改善棋子的位置，优势是用二十步而不是十步建立起来的。',
+        },
+      },
+      'est-indienne': {
+        title: '古印度防御',
+        summary: '把中心让给对手……是为了之后更好地摧毁它。',
+        e1: {
+          say: '古印度防御把我们学到的一切都颠倒过来：黑方故意让白方占据整个中心。',
+        },
+        e2: {
+          say: '先走马到 f6。',
+          instruction: '把马走到 f6',
+        },
+        e3: {
+          say: '然后 g6，为象的侧翼出动做准备。',
+          instruction: '把兵走到 g6',
+        },
+        e4: {
+          say: '再把象走到 g7。它控制大斜线，直指中心和白方的后翼。',
+          instruction: '把象走到 g7',
+        },
+        e5: {
+          say: '思路就是这样：g7 的象和 f6 的马从远处对白方中心施压。黑方不占据它，而是瞄准它。',
+        },
+        e6: {
+          say: '黑方的经典计划：易位，走 d6，然后走 e5 冲击中心。如果白方用 d5 封闭，黑方就推 f5、f4、g5，进攻王。这是国际象棋里最激烈的对局之一。',
+        },
+        e7: {
+          say: '注意：这个开局要求很高。你得在对手布局时沉住气等待，不能慌。等你在封闭局面里感到自在了再用它。',
+        },
+      },
+    },
+    ouverture: {
+      title: '下好开局',
+      description: '三条原则就足以把任何一局的前十步棋走好，不用背任何一个变化。',
+      'principes-ouverture': {
+        title: '三条原则',
+        summary: '中心、出子、王的安全。其余一切都由此而来。',
+        e1: {
+          say: '开局有三个目标，只有三个。占领中心。出动棋子。把王安顿好。如果你的前十步都服务于这三个目标，你就下得很好。',
+        },
+        e2: {
+          say: '第一条原则：中心。把一个中心兵前进两格。走 e4。',
+          instruction: '把兵走到 e4',
+          hint: 'e2 的兵前进两格。',
+        },
+        e3: {
+          say: '非常好。这个兵控制 d5 和 f5，还打开了你的象和后的斜线。一步棋，三个好处。',
+        },
+        e4: {
+          say: '第二条原则：出子。把一个轻子朝中心出动。马到 f3 是最自然的一步：它马上就攻击 e5 的兵。',
+          instruction: '把马走到 f3',
+          hint: 'g1 的马跳到 f3。',
+        },
+        e5: {
+          say: '继续：出动你的象。它在 c4 瞄准 f7，那是开局时黑方阵营最薄弱的一点。',
+          instruction: '把象走到 c4',
+          hint: 'f1 的象沿斜线出动。',
+        },
+        e6: {
+          say: '第三条原则：安全。王翼的两个棋子都已出动，你可以易位了。现在就做。',
+          instruction: '进行短易位',
+          hint: '拿起王，放到 g1。',
+        },
+        e7: {
+          say: '四步棋之后，你在中心有一个兵，出动了两个棋子，王也安全了。这是完美的开局，而你什么都没有背。',
+        },
+      },
+      'erreurs-ouverture': {
+        title: '四个典型错误',
+        summary: '人人刚开始都会犯的错，以及为什么代价这么大。',
+        e1: {
+          say: '第一个错误：太早出后。这很诱人，因为她很强大。我们来看看会发生什么。',
+        },
+        e2: {
+          say: '白方把后走到 h5。她威胁在 f7 将死，但黑方轻松防住，然后一边出子一边追赶她，不断赚取先手。',
+        },
+        e3: {
+          say: '黑方在防守的同时出动了一个马。黑方在出子，白方没有。每一步追赶后的棋都赚到一个先手。',
+        },
+        e4: {
+          say: '第二个错误：开局时同一个棋子走两次。每一步都应该出动一个**新的**棋子。要出动的有八个棋子，而你只有大约十步棋。',
+        },
+        e5: {
+          say: '第三个错误：在两翼走没用的兵。a3 和 h3 没有出子，没有占中心，还稍微削弱了局面。白白浪费两步。',
+        },
+        e6: {
+          say: '第四个错误：走王。王不但留在中心，还永远失去了易位的权利。这盘棋会下得很难受。',
+        },
+        e7: {
+          say: '只要记住：每步出动一个新棋子，朝中心走，第十步之前易位。光是这样，就能让你避开百分之八十的糟糕开局。',
+        },
+      },
+    },
+    milieu: {
+      title: '中局',
+      description: '棋子出动了，王也安全了……接下来呢？这里教你怎样找到计划，而不是随便走。',
+      'colonnes-ouvertes': {
+        title: '开放线',
+        summary: '没有兵的直线就是高速公路。它属于车。',
+        e1: {
+          say: '开放线是指一条没有任何兵的直线，白兵黑兵都没有。这里 d 线刚刚打开：它就是通往对方阵营的路。',
+        },
+        e2: {
+          say: '把你的车放上去。在中局和残局里，开放线上的车比困在自己兵后面的车有价值得多。',
+          instruction: '把一个车走到 d1',
+          hint: '把你的一个车调到 d1，放在后的后面。',
+        },
+        e3: {
+          say: '这条原则还能更进一步：两个车叠在同一条开放线上，几乎无法抵挡。而走到第七横线的车，会把那里的兵吃个精光。',
+        },
+        e4: {
+          say: '没有开放线时，就找一条**半开放线**：没有你的兵，但有对方的兵。那个兵就成了固定的目标。',
+        },
+      },
+      'avant-poste': {
+        title: '前哨',
+        summary: '一个靠前的格子，你的马在那里谁也赶不走。每个棋子的梦想。',
+        e1: {
+          say: '前哨是对方阵营里一个靠前的格子，由你的一个兵保护，而对方的兵永远攻击不到它。',
+        },
+        e2: {
+          say: '这里 e5 的马就在前哨上：没有任何黑兵能赶走它，因为黑方 d 线和 f 线的兵不是已经走过去了，就是已经没有了。它会整局都待在那里。',
+        },
+        e3: {
+          say: '在对方阵营中心占据前哨的马，往往抵得上一个车。要养成习惯去找这样的格子：对手一推进兵，它们就会出现。',
+        },
+      },
+      'securite-roi': {
+        title: '王的安全',
+        summary: '王前要有三个没动过的兵，否则进攻就来了。',
+        e1: {
+          say: '易位后的王，前面三个兵都没动过，就非常难以攻击。这就是要保持的阵形。',
+        },
+        e2: {
+          say: '王前每走动一个兵，就会留下一个永久的弱点。这里 g6 削弱了 f6 和 h6，更重要的是削弱了大斜线。',
+        },
+        e3: {
+          say: '一条简单的规则：只有在被迫时，或者要开一个逃跑格时，才走动王前的兵。每推一步，就是打开一扇门。',
+        },
+        e4: {
+          say: '由此可以推出：进攻一个王时，数一数它的守卫。如果你的进攻棋子比它周围的守卫多，就发动进攻。否则，先改善自己的棋子。',
+        },
+      },
+    },
+    finale: {
+      title: '残局',
+      description:
+        '棋子不多，却要非常精确。均势的棋在这里分出胜负，而大多数俱乐部棋手在这里从没学过什么。',
+      'roi-actif': {
+        title: '王变成了战斗棋子',
+        summary: '整局棋它都在躲藏。到了残局，它要上前线。',
+        e1: {
+          say: '只要棋盘上还有后，王就得躲着。后一旦消失，一切都变了：王成了进攻的棋子，威力大约和马相当。',
+        },
+        e2: {
+          say: '在残局里，第一反应永远一样：把王走到中心。中心的王能照顾两翼；角落里的王总是迟到。',
+        },
+        e3: {
+          say: '把你的王走向中心。',
+          instruction: '让王前进',
+          hint: '王朝中心走一格。',
+        },
+        e4: {
+          say: '残局里忘记启用王的人，会输掉本来完全守得住的局面。从 1200 Elo 往上，这大概是代价最大的错误。',
+        },
+      },
+      opposition: {
+        title: '对王',
+        summary: '决定每个兵类残局的双王对决。',
+        e1: {
+          say: '两个王面对面，中间隔一格：这就是对王。奇妙的是：**必须**走棋的一方反而失去对王，因为它不得不让路。',
+        },
+        e2: {
+          say: '这里轮到白方走，所以对王在黑方手里。白王必须让开，黑王就会前进。',
+        },
+        e3: {
+          say: '所以它是决定性的。王和兵对王：如果防守的王在兵前保持对王，就是和棋。如果失去对王，兵就能通过。',
+        },
+        e4: {
+          say: '取胜的技巧：让你的**王**走在兵的前面。王开路，兵跟上。先推兵是典型的错误，会把胜局变成和棋。',
+        },
+        e5: {
+          say: '记住这个公式：兵类残局里，王先走。永远如此。',
+        },
+      },
+      'regle-du-carre': {
+        title: '正方形法则',
+        summary: '看一眼就知道王能不能追上兵。',
+        e1: {
+          say: '你 a2 的兵想要升变为后。h4 的黑王离得很远。它追得上吗？有个窍门，不用数，一秒钟就能回答。',
+        },
+        e2: {
+          say: '画一个正方形，一条边从兵一直到它的升变格。这里是从 a2 到 a8：六个格子。所以正方形是六乘六，从 a2 到 f8。',
+        },
+        e3: {
+          say: '规则是：如果对方的王在正方形**里面**，或者能走进去，它就追得上兵。如果它在外面，而且轮到你走，兵就能通过。',
+        },
+        e4: {
+          say: '这里黑王在 h4，在正方形外面。你一推兵，它就永远追不上。这是几何规则，不用计算。',
+        },
+        e5: {
+          say: '注意：兵每走一步，正方形就缩小一次，但从第二横线出发的兵可以前进两格，所以这时要从第三横线开始算正方形。',
+        },
+      },
+      'pion-passe': {
+        title: '通路兵',
+        summary: '对方的兵再也拦不住它。在残局里，它像金子一样宝贵。',
+        e1: {
+          say: '通路兵是指对方的兵再也拦不住的兵：无论在它自己的直线上，还是在相邻的直线上。它只管往前跑就行。',
+        },
+        e2: {
+          say: '在残局里，通路兵会迫使对手专门用一个棋子看住它。即使它永远升不了后，这也是巨大的优势。',
+        },
+        e3: {
+          say: '更好的是**有保护的**通路兵，由另一个兵支撑。对方的王既吃不掉它，也无法长久封锁它。',
+        },
+        e4: {
+          say: '还有一定要记住的塔拉什法则：车应该放在通路兵的**后面**。放在自己的兵后面推它，放在对手的兵后面拦它。',
+        },
+      },
+      'finales-de-tours': {
+        title: '车类残局',
+        summary: '用菲利道尔局面守和，用卢塞纳局面取胜。这两个局面要背下来。',
+        e1: {
+          say: '将近一半的残局是车类残局，而两个局面就能让你掌握要领。这是第一个，菲利道尔局面。你执黑防守，少一个兵。你的王站在兵的前面。你的车守住你的第三横线，这里是第六横线：白王无法前进。',
+        },
+        e2: {
+          say: '白方只有一种办法取得进展：推兵。可现在白王前面没有掩护了。这就是信号：你的车离开第六横线，一直退到底，从后面不断将军。',
+          instruction: '把车一直退到底',
+          hint: '车沿 b 线向下，离白王越远越好：到 b1。',
+        },
+        e3: {
+          say: '白王靠近了，威胁在 a8 将死。别慌：从后面将军。',
+          instruction: '在 f 线上将军',
+          hint: '车沿第一横线从 b1 滑到 f1：将白王的军。',
+        },
+        e4: {
+          say: '就这样继续：将军，将军，再将军。白王无处可躲，它的兵现在在它前面，而不在后面。如果它走开躲避将军，兵就会丢。这是和棋。记住：兵还没走到第六横线时，车就守在那里；兵一到，车就退到底。',
+        },
+        e5: {
+          say: '第二个局面，卢塞纳局面。这次你执白进攻。你的兵离升变只差一步，你的王在它前面。你的车不让黑王越过 f 线。问题是：你的王被困住了。它一出来，黑车就会不停地将军。',
+        },
+        e6: {
+          say: '解决办法叫“搭桥”。王出来之前，先把车调到第四横线。待会儿它就是掩护。',
+          instruction: '把车调到 f4',
+          hint: '车从 f1 走到 f4，留在 f 线上。',
+        },
+        e7: {
+          say: '现在王出来了。',
+          instruction: '把王走到 e7',
+          hint: '王走到 e7，在自己的兵旁边，兵仍然受到保护。',
+        },
+        e8: {
+          say: '将军。你的王曲折地朝车往下走，始终不丢下它的兵。',
+          instruction: '把王走到 d6',
+          hint: '王在 d6 仍然保护着 d7 的兵。',
+        },
+        e9: {
+          say: '又是将军。继续曲折地走。',
+          instruction: '把王走到 e6',
+          hint: '王在 e6 仍然保护着 d7 的兵。',
+        },
+        e10: {
+          say: '再来一次。只差一步了。',
+          instruction: '把王走到 d5',
+          hint: '王走到 d5。紧挨在后面的 d4，正好在你的车所在的横线上。',
+        },
+        e11: {
+          say: '所以你的车才在第四横线上等着。把它挡在中间：这就是桥。它有王的保护，将军到此为止。',
+          instruction: '把车挡在 d4',
+          hint: '车从 f4 滑到 d4，挡在你的王和黑车之间。',
+        },
+        e12: {
+          say: '再也没有将军了：兵升变为后。记住这两种方法。防守用菲利道尔：车守第六横线，兵一推进就退到底。进攻用卢塞纳：车到第四横线，然后王出来，由车搭桥。',
+        },
+      },
+    },
+    tactique: {
+      title: '战术',
+      description:
+        '能赢得子力的战术主题。对1500分以下的棋手来说，这一章进步最快：大多数棋都输在这几件事中的某一件上。',
+      'piece-en-prise': {
+        title: '悬子',
+        summary: '输棋的头号原因。只要养成一个两秒钟的习惯就够了。',
+        e1: {
+          say: '悬子是指受到攻击却没有保护的棋子。这里 e5 的黑兵正被马攻击，而没有任何黑棋保护它。',
+        },
+        e2: {
+          say: '吃掉它。白送的。',
+          instruction: '吃掉 e5 的兵',
+          hint: '马从 f3 跳到 e5。',
+        },
+        e3: {
+          say: '这就是要养成的习惯。走**每一步**之前，问自己两个问题。一：对手在攻击什么？二：对手把什么留着没有保护？',
+        },
+        e4: {
+          say: '不过要小心：这里黑方用 c6 的马保护了兵。现在去吃只是普通的兑换，不是礼物。受到攻击**但有保护**的棋子不是悬子。',
+        },
+      },
+      fourchette: {
+        title: '捉双',
+        summary: '一个棋子，两个目标。不可能全都救下来。',
+        e1: {
+          say: '捉双就是一个棋子同时攻击两个棋子。马在这方面是全能冠军，因为它会跳，很难提前看出来。',
+        },
+        e2: {
+          say: '看：如果马到了 c7，它就同时攻击 e8 的王和 a8 的车。',
+        },
+        e3: {
+          say: '轮到你了。马现在在 b5，跳一步就到 c7。把它放到那个格子上，看看黑方会怎样。',
+          instruction: '把马走到 c7',
+          hint: '马从 b5 跳到 c7：将军，同时攻击车。',
+        },
+        e4: {
+          say: '黑王必须应将：它别无选择，这正是捉王双的威力。它救自己的时候，就丢下了车。吃掉它。',
+          instruction: '吃掉 a8 的车',
+          hint: 'c7 的马去吃 a8 的车。',
+        },
+        e5: {
+          say: '这是另一种情况：**对方对你**的捉双。c6 的黑马离 e5 和 d4 都只有一跳。每当对方的马靠近你的棋子，就找一找它能同时攻到两个棋子的格子。',
+        },
+        e6: {
+          say: '收获最大的捉双是攻击王的那种：对手**必须**应将，另一个棋子就丢了。这就叫捉王双。',
+        },
+      },
+      clouage: {
+        title: '牵制',
+        summary: '挡在更有价值的棋子前面，就动弹不得了。',
+        e1: {
+          say: '牵制。一个棋子被卡在更有价值的棋子前面：它一走开，后面的就丢了。',
+        },
+        e2: {
+          say: '把象走到 g5。它瞄准 f6 的马，而马的正后方就是 d8 的黑后。',
+          instruction: '把象走到 g5',
+          hint: 'c1 的象沿斜线向上走：d2、e3、f4、g5。',
+        },
+        e3: {
+          say: '这就是牵制。f6 的马一动，就会把后送掉。它成了不能动的目标：你想攻击它多少次都行，它跑不掉。',
+        },
+        e4: {
+          say: '牵制有两种。**相对**牵制，比如挡在后前面的马：按规则可以走，但代价很大。',
+        },
+        e5: {
+          say: '还有**绝对**牵制：后面是王。这时棋子根本不能动，走了就违规。这里 c3 的马被 b4 的黑后牵制住了。',
+        },
+        e6: {
+          say: '要养成的习惯：对方棋子被牵制时，再多攻击它一次。它跑不掉，最后一定会丢。',
+        },
+      },
+      enfilade: {
+        title: '串击',
+        summary: '反过来的牵制：有价值的棋子在前面，它必须走开。',
+        e1: {
+          say: '串击是颠倒的牵制：有价值的棋子在前，价值较低的在后。你攻击前一个，它必须让开，你就吃掉后一个。',
+        },
+        e2: {
+          say: '这里黑王在 e8，黑车在 d8，在同一条横线上。白车一到这条横线，就将军……同时盯住王后面的车。',
+        },
+        e3: {
+          say: '在一条线上也一样。a1 的白车瞄准 d1 的黑车，但后面站着的是白王。这种情况绝对不能让它发生。',
+        },
+        e4: {
+          say: '实战中，只要对方有两个棋子排成一线，就去找串击：同一横线、同一直线、同一斜线。养成每步都检查这种排列的习惯。',
+        },
+      },
+      decouverte: {
+        title: '闪击',
+        summary: '一个棋子让开，露出另一个棋子。一步棋，两个威胁。',
+        e1: {
+          say: '看这个排列：白车在 e1，马在 e5，黑王在 e8。三个都在 e 线上。',
+        },
+        e2: {
+          say: '马挡住了车的路线。但它一让开，车就立刻将军。而马想去哪就去哪：对手忙着应将的时候，它可以去吃掉别的棋子。',
+        },
+        e3: {
+          say: '把马走到 c6：这是闪将，同时它还从新的格子发起攻击。',
+          instruction: '把马走到 c6',
+          hint: '马随便走一步都能让出直线。选一步吧。',
+        },
+        e4: {
+          say: '这是国际象棋里收获最大的战术，因为对手一次只能应对一个威胁，而将军永远排在第一位。',
+        },
+        e5: {
+          say: '最厉害的是双将：马将军，**同时**又露出了车。这时什么防守都没用。吃子不行，垫将也不行：王必须走，没有别的办法。',
+        },
+      },
+      'elimination-defenseur': {
+        title: '消除保护',
+        summary: '棋子保护得很好？先除掉它的守卫。',
+        e1: {
+          say: 'e5 的兵由 c6 的马保护。所以你不能直接吃它。但如果那个马消失了呢？',
+        },
+        e2: {
+          say: '全部思路就在这里：不攻击目标，而是对付它的保护者。守卫没了，目标自己就会丢。',
+        },
+        e3: {
+          say: '西班牙开局从象到 b5 开始，就是这个道理：它攻击 c6 的马，而这个马保护着 e5 的兵。这是间接的威胁，决定了整个开局的面貌。',
+        },
+        e4: {
+          say: '对方的棋子挡路时，别硬撞上去。问问自己：谁在保护它？然后去攻击那一个。',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: '将军、吃子、威胁',
+        summary: '能找出制胜着法的三问习惯。每走一步之前都做一遍。',
+        e1: {
+          say: '战术主题你已经认识了。难的是在对局中看出来，因为没有人会提醒你。为此有一个三个词的习惯：**将军**、**吃子**、**威胁**。按这个顺序，从最强制的着法到最不强制的。',
+        },
+        e2: {
+          say: '第一个词：将军。把所有的将军都列出来，连看起来很傻的也算。你的后有三个：在 b3、在 d5 和在 d8。在 d8 会被吃掉。在 b3 什么也得不到。那在 d5 呢？',
+          instruction: '走出能有收获的将军',
+          hint: '后在 d5 攻击 g8 的王，并沿另一条斜线攻击 a8 的车。',
+        },
+        e3: {
+          say: '王只好让开。第二个词：吃子。什么受到攻击又没有保护？车。它是你的了。',
+          instruction: '吃掉 a8 的车',
+          hint: '后沿斜线从 d5 走到 a8。',
+        },
+        e4: {
+          say: '新的局面。再做一遍。有将军吗？没有。有吃子吗？也没有。只剩第三个词：威胁。找出同时攻击两个目标的着法。看黑方的象和马，在同一条横线上，中间只隔一格。',
+        },
+        e5: {
+          say: '一个普通的兵就能同时攻击它们。是哪一个，走到哪里？',
+          instruction: '用兵同时攻击象和马',
+          hint: 'e4 的兵走到 e5：它攻击 d6 和 f6，而 d4 的兵保护着它。',
+        },
+        e6: {
+          say: '马跑掉了。象没法同时跑掉。它是你的了。',
+          instruction: '吃掉 d6 的象',
+          hint: 'e5 的兵斜着吃，吃到 d6。',
+        },
+        e7: {
+          say: '这就是那个习惯：将军、吃子、威胁。先看自己的，再看对手的。一开始很慢。几个星期后只要两秒钟，不管是你的捉双还是对方的捉双，你都不会再漏掉。',
+        },
+      },
+      defendre: {
+        title: '防守',
+        summary: '棋子受到攻击？四种应法，按顺序试。',
+        e1: {
+          say: '对手有威胁。你有四种应法：吃掉攻击者、挡住路线、逃开，或者反击。按这个顺序试。这里 c2 的黑马将了你的军，还攻击你 a1 的车。',
+        },
+        e2: {
+          say: '第一个问题：能吃掉攻击者吗？王一跑，车就丢了。但你的后能吃到马。',
+          instruction: '吃掉马',
+          hint: 'd1 的后就在 c2 的马旁边。',
+        },
+        e3: {
+          say: '第二种应法：挡住。黑车沿你的第一横线将军。你吃不到它，王也没有格子可走。必须在中间放一个棋子。',
+          instruction: '把象挡在 f1',
+          hint: 'd3 的象退回 f1。如果车吃它，你的王就吃掉车。',
+        },
+        e4: {
+          say: '第三种应法：逃开。h6 的兵攻击你 g5 的象。一个兵值一分：保护象没有用，兑换后你仍然亏两分。把它走到安全的地方。',
+          instruction: '把象走到安全的地方',
+          hint: '把象退回去，比如 h4 或 f4，或者用它换掉 f6 的马。但不要到 h6：g7 的兵会吃掉它。',
+        },
+        e5: {
+          say: '第四种应法，最漂亮的：反击。黑后攻击你 a4 的车。你可以把车走开。但先找找有没有比它更大的威胁：一个同时攻击别的棋子的将军。',
+          instruction: '用将军来反击',
+          hint: '马跳到 f6：将军，同时攻击 d7 的后。',
+        },
+        e6: {
+          say: '王必须先应将。后根本没有时间吃你的车。它是你的了。',
+          instruction: '吃掉 d7 的后',
+          hint: 'f6 的马跳到 d7。',
+        },
+        e7: {
+          say: '记住顺序：吃、挡、逃、反击。最重要的是在威胁落下之前就看到它。这就是上一课的习惯，只是用在对手身上：每走一步之前，问问自己对手想做什么。',
+        },
+      },
+      sacrifice: {
+        title: '弃子',
+        summary: '放弃子力来换取更好的东西：时间、线路、暴露的王。',
+        e1: {
+          say: '弃子就是故意放弃子力来换取别的：打开线路、暴露对方的王、赢得三步出子的时间。',
+        },
+        e2: {
+          say: '在 f7 的经典弃子：象牺牲自己，把黑王从掩体里拉出来。用三分换一个兵，但王最后会站在棋盘中间。',
+        },
+        e3: {
+          say: '怎么知道弃子好不好？要按**步数**来算收获，而不是按分数。如果对手得花三步把王走回去，你就多了三步来调动棋子。',
+        },
+        e4: {
+          say: '给初学者的一条谨慎规则：只有能一直看到底，才弃子。说不出理由的弃子不是弃子，只是少了一个子。',
+        },
       },
     },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — 学棋、下棋、进步',
+    ogTitle: 'Le Coup Parfait — 终于讲明白的国际象棋',
     androidApp: 'Android 应用',
+    privacy: '隐私政策',
     deleteAccount: '删除你的账号',
     installDesktop: '安装到电脑',
     about: '关于',
     admin: '管理',
     friends: '好友',
     analysis: '分析一局棋',
+    sharedAnalysis: '一局分析过的棋',
+    listen: '收听课程',
     learn: '学习',
     levelTest: '水平测试',
     tier: '你的段位',
@@ -2941,17 +6905,27 @@ export const zh: Traduction = {
     credits: '鸣谢与许可',
     editor: '局面编辑器',
     train: '训练',
+    study: '研究',
     studies: '研究',
     endgames: '残局',
     glossary: '术语表',
+    opponents: '人工对手',
+    playFriend: '与人对弈',
+    playLichess: '与 Lichess 棋手对局',
     play: '对弈',
+    local: '同一块屏幕',
     computer: '与电脑对弈',
     computerDesc: '二十五个等级，从最初一步到特级大师。',
+    liveGame: '实时对局',
+    lesson: '教学对局',
     watch: '观看一局',
+    watchSomeone: '{pseudo} 的对局',
     forgotten: '忘记密码',
     elo: '等级分计算器',
+    arbitration: '裁判备忘',
     tools: '工具',
     draw: '抽签',
+    stakes: '开局的要点',
     openings: '开局',
     more: '更多',
     settings: '偏好设置',
@@ -2960,8 +6934,10 @@ export const zh: Traduction = {
     duel: '解题对决',
     reset: '新密码',
     stats: '统计',
+    tournament: '比赛',
     tournaments: '比赛',
     computerTournament: '与电脑的锦标赛',
+    verify: '地址确认',
     vision: '棋盘视野',
     lessonNotFound: '找不到课程',
   },
@@ -2975,31 +6951,48 @@ export const zh: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} 向你发起挑战',
+    unrecognisedFormat: '无法识别的格式',
     paste: '粘贴',
     asImage: '图片',
     flip: '翻转',
     clear: '清空',
     remove: '移除',
+    toMove: '轮到',
+    beforeEachMove: '每步棋之前',
+    except: '例外：',
+    syllabus: '课程',
     refresh: '刷新',
     chapter: '章节',
     undo: '撤销',
     options: '选项',
     seeMyTier: '查看我的段位',
+    whichGames: '显示哪些对局',
     watch: '观看',
     back: '返回',
     startPosition: '初始局面',
+    aNameAndPassword: '一个用户名和一个密码',
+    freeNoEmail: '免费，无需邮箱',
+    playArrow: '开始 →',
     nextMove: '下一步',
     toEnd: '结尾',
     capturedPieces: '被吃的棋子',
     send: '发送',
     goDeeper: '深入了解',
+    service: '服务',
     load: '加载',
+    mainNav: '主导航',
     sections: '栏目',
     needsAccount: '需要账号',
+    quickNav: '快速导航',
+    secondaryLinks: '其他链接',
+    erase: '清除',
     invitation: '邀请',
+    notification: '通知',
     giveUp: '放弃',
     reset: '重置',
     analyse: '分析',
+    goPlay: '去下棋',
+    deadLinkShort: '链接无法使用',
     newRecord: '新纪录！',
     show: '显示',
     hide: '隐藏',
@@ -3012,6 +7005,10 @@ export const zh: Traduction = {
     doorComputer: '与电脑对弈',
     createAccount: '创建账号',
     community: '社区',
+    communityIntro: '其他棋手，以及你和他们一起做的事：比较、重逢，并看看你的对局说明了什么。',
+    leaderboardBlurb: '谁在这里下棋，水平如何。每种用时都有自己的排行，战术题单独计算。',
+    friendsBlurb: '你的通讯录：谁在线、谁向你挑战，以及发给还没有账号的人的邀请链接。',
+    statsBlurb: '你的对局说明了什么：得分最低的开局、适合你的用时、状态不佳的时段。',
     serverDown: '无法连接服务器。',
     changeAvatar: '更换头像',
     pickAvatar: '选择头像',
@@ -3024,10 +7021,18 @@ export const zh: Traduction = {
     replayAnswer: '重新听回答',
     askPlaceholder: '输入你的问题…',
     askAboutPosition: '就此局面提问',
+    driverChessnutUsb: 'Chessnut 有线连接',
+    driverChessnutUsbModels: 'Air, Air+, Pro（实验性）',
+    driverMillenniumUsb: 'Millennium 有线连接',
+    driverMillenniumUsbModels: 'ChessLink（USB）',
+    driverPegasusModels: '棋子存在检测，带 LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C（无 LED）',
     noBluetooth: '此浏览器不支持蓝牙。',
     noHid: '此浏览器不支持 WebHID。',
     noSerial: '此浏览器不支持 Web Serial。',
+    noStreams: '串口不支持读取和写入。',
     connectFailed: '无法连接。',
+    gattFailed: 'GATT 连接失败。',
     noCardChosen: '未选择棋盘。',
     cardDisconnected: '棋盘已断开。',
     cardDisconnectedWhy: '棋盘已断开：{raison}',
@@ -3061,6 +7066,8 @@ export const zh: Traduction = {
     rowNext: '查看本行后面的内容',
     maiaDown: '无法连接 Maia。',
     engineCouldntPlay: '引擎无法走棋，请重试或刷新页面。',
+    unreadableResponse: '提供商的回复无法读取。',
+    noStream: '提供商没有返回数据流。',
     evalOverTime: '对局中评估的变化',
     previousMove: '上一步',
     seeYouSoon: '回头见！',
@@ -3077,6 +7084,87 @@ export const zh: Traduction = {
     askEngineConfirm: '要向引擎询问最佳着法吗？\n\n对手会在对局聊天中收到提示。',
   },
 
+  catalog: {
+    setStauntonHint: '自 1849 年以来的比赛标准。',
+    setMeridaHint: '轮廓清晰，小尺寸也很好辨认。',
+    setAlphaHint: '厚实的剪影，没有多余细节。',
+    setChessnutHint: '简洁而现代。',
+    setFantasy: '奇幻',
+    setFantasyHint: '雕塑般的体积，柔和的阴影。',
+    setCeltic: '凯尔特',
+    setCelticHint: '交织纹样与刻线。',
+    setSpatial: '太空',
+    setSpatialHint: '带透视的未来造型。',
+    setRhosHint: '平涂色彩，公有领域。',
+    setPixelHint: '向 8 位棋盘致敬。',
+    setLetter: '字母',
+    setLetterHint: '只有首字母：最易辨认。',
+    boardAurore: '极光',
+    boardNoyer: '胡桃木',
+    boardMarbre: '大理石',
+    boardArdoise: '板岩',
+    boardMousse: '苔藓',
+    boardPapier: '纸',
+    boardNeon: '霓虹',
+    boardSepia: '棕褐',
+    matIvory: '象牙',
+    matMarble: '大理石',
+    matGlass: '玻璃',
+    colClassic: '象牙与乌木',
+    colClassicHint: '真正比赛用棋的颜色。',
+    colPure: '白与黑',
+    colPureHint: '最高对比度，毫不含糊。',
+    colWood: '枫木与胡桃木',
+    colWoodHint: '两种木材，色调温暖。',
+    colMarble: '大理石',
+    colMarbleHint: '冷峻如石。',
+    colTheme: '跟随主题',
+    colThemeHint: '棋子采用棋盘的颜色。',
+    colCustom: '自定义',
+    colCustomHint: '自己选择两种颜色。',
+    careerGate: '生涯模式需要账号',
+    careerGateWhy: '十二章，进度会保留：如果关掉标签页就消失，那就没有意义了。',
+    careerGain1: '保留你的星星、头衔和成就',
+    careerGain2: '在任何设备上从上次的地方继续',
+    careerGain3: '按你真实水平调整的对手，一章接一章',
+    tourneyGate: '比赛需要账号',
+    tourneyGateWhy: '竞技场会在多轮中配对棋手：它需要在各局之间找到你。',
+    tourneyGain1: '创建竞技场并为其他棋手报名',
+    tourneyGain2: '逐轮延续的排名',
+    tourneyGain3: '与电脑对战的单人比赛，附积分表',
+    friendsGate: '好友列表需要账号',
+    friendsGateWhy: '好友通过用户名互相找到：所以你需要一个。',
+    friendsGain1: '一键挑战，无需链接',
+    friendsGain2: '看到谁在线、谁在等你走棋',
+    friendsGain3: '以你名字命名的邀请链接',
+    corrGate: '通信对局需要账号',
+    corrGateWhy: '持续数天的对局必须在你每次回来时认出你，否则关掉一个标签页就丢了。',
+    corrGain1: '同时进行多局，按自己的节奏',
+    corrGain2: '计数器告诉你哪里轮到你',
+    corrGain3: '两步之间无需保持任何页面打开',
+    statsGate: '统计需要账号',
+    statsGateWhy: '统计根据你保存的对局计算：没有账号，对局就不属于任何人。',
+    statsGain1: '逐局的准确率和估计等级分',
+    statsGain2: '你最常下的开局及其成绩',
+    statsGain3: '最让你丢分的对局阶段',
+    studiesGate: '研究需要账号',
+    studiesGateWhy: '研究属于你，下次还能找到：必须知道它是谁的。',
+    studiesGain1: '带注释的局面，保存并可继续',
+    studiesGain2: '你的变化与评注一并保存',
+    dailyGate: '每日挑战需要账号',
+    dailyGateWhy: '所有人同一局面，每天一次：这是连续记录，要随时间累计。',
+    dailyGain1: '你的连续天数和最高纪录',
+    dailyGain2: '当日目标及其积分',
+    dailyGain3: '普通战术题仍然自由且不限量',
+  },
+
+  announce: {
+    fromTeam: '团队的话',
+    forYou: '给你的消息',
+    signed: '来自 {auteur}',
+    dismiss: '关闭此消息',
+  },
+
   admin: {
     title: '管理',
     tabTools: '工具',
@@ -3086,6 +7174,7 @@ export const zh: Traduction = {
     tryAgain: '请稍后再试。',
     serverDown: '无法连接服务器。',
     modeComputer: '与电脑对弈',
+    modeTournament: '比赛',
     modeCorrespondence: '通信棋',
     paceRapid: '快棋',
     paceClassical: '慢棋',
@@ -3096,6 +7185,7 @@ export const zh: Traduction = {
     statusStalemate: '逼和',
     filterAll: '全部',
     filterOnline: '在线',
+    actionImpossible: '无法执行该操作。',
     search: '搜索',
     online: '在线',
     gamesCount: '{n} 盘',
@@ -3109,9 +7199,47 @@ export const zh: Traduction = {
   },
 
   parts: {
+    avatarChess: '国际象棋',
+    avatarChessHint: '对局中的棋子，贴合主题。',
+    avatarAnimals: '动物',
+    avatarAnimalsHint: '缩小后最容易辨认。',
+    avatarCreatures: '奇幻生物',
+    avatarCreaturesHint: '献给喜欢想象的人。',
+    avatarNature: '自然',
+    avatarNatureHint: '简单、清晰、不张扬。',
+    avatarObjects: '物品',
+    avatarObjectsHint: '有点个性，但不是吉祥物。',
     checkmate: '将死',
+    gains: '得 {n} 分',
+    gainsOne: '得 {n} 分',
+    loses: '失 {n} 分',
+    losesOne: '失 {n} 分',
     evenTrade: '等价交换',
     safeSquare: '安全格',
+    withCheck: ' · 将军',
+    defaultVoice: '默认语音',
+    systemDefaultVoice: '系统默认语音',
+    neuralDown: '神经语音服务器没有响应。',
+    engineSlow: '引擎启动时间过长。',
+    engineStopped: '引擎已停止',
+    engineNotStarted: '引擎未启动',
+    analysisCancelled: '分析已取消',
+    positionRejected: '局面无效：引擎无法分析。',
+    iaUnreadable: '提供商的回复无法读取。',
+    iaNoStream: '提供商没有返回数据流。',
+    loading3d: '正在加载 3D…',
+    iaModelUnavailable: '你的密钥无法使用此模型。请从列表中另选一个。',
+    iaKeyRefused: '密钥被拒绝。请在设置中检查。',
+    iaOutOfCredit: '你在该提供商的额度已用完。',
+    iaNoSuchModel: '该提供商没有这个模型。请另选一个。',
+    iaTooMany: '连续请求过多。请稍等几秒。',
+    iaUnreachable:
+      '服务无法访问。如果它运行在你的电脑上，请允许它响应网页（Ollama 使用 OLLAMA_ORIGINS 变量）。',
+    iaTimeout: '提供商响应时间过长。',
+    iaPickModel: '请先选择一个模型。',
+    iaEnterKey: '请先输入密钥。',
+    iaServerError: '提供商出现故障（错误 {code}）。请稍后再试。',
+    iaNoProvider: '未配置提供商。',
   },
 
   common: {
@@ -3119,6 +7247,12 @@ export const zh: Traduction = {
     moveNumber: '第 {n} 步',
     moveNumberLower: '第 {n} 步',
     by: '作者：{nom}',
+    assistant: '助手',
+    evaluation: '评估：{valeur}',
+    minutes: '{n} 分钟',
+    minutesPlusSeconds: '{min} 分钟 + {s} 秒',
+    seconds: '{n} 秒',
+    gamesShort: '{n} 局',
     white: '白方',
     black: '黑方',
     bullet: '子弹棋',

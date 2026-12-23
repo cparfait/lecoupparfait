@@ -24,6 +24,7 @@ import {
   type LangueParlee,
 } from '@coupparfait/core'
 import { dictionnairesCharges } from './i18n/chargement.ts'
+import { langueDuCoach } from '@coupparfait/core/phrases'
 import { localeDuContenu, type Locale } from './i18n/dictionary.ts'
 import { LANGUES } from './i18n/langues.ts'
 import { langueDeLaCle } from './i18n/resoudre.ts'
@@ -304,7 +305,7 @@ function utterSystem(text: string, options: SpeakOptions): void {
   const prefs = getPreferences()
   if (!speech || (!prefs.voiceEnabled && !options.force)) return
 
-  const langue = options.langue ?? localeDuContenu(prefs.locale)
+  const langue = options.langue ?? langueDuCoach(localeDuContenu(prefs.locale))
   const utterance = new SpeechSynthesisUtterance(textePourLaVoix(text, langue))
   /*
     L'étiquette de langue de la voix : celle du texte, pas de l'interface.
@@ -506,7 +507,7 @@ async function speakNeural(text: string, options: SpeakOptions): Promise<void> {
 
   if (neuralState !== 'ready') await loadNeuralVoices()
   if (token !== speechToken) return
-  const langue = options.langue ?? localeDuContenu(getPreferences().locale)
+  const langue = options.langue ?? langueDuCoach(localeDuContenu(getPreferences().locale))
   if (neuralState !== 'ready' || !voixNeuronale(langue)) {
     utterSystem(text, options)
     return

@@ -97,7 +97,7 @@ export function ProchaineEtape({ progression }: { progression: Progression | nul
           id="prochaine-etape"
           className="mt-1 font-display text-[1.25rem] font-bold leading-tight tracking-tight lg:text-[1.6rem]"
         >
-          {chapitre.titre}
+          {tCoeur(t, chapitre.titre)}
         </h2>
       </div>
 

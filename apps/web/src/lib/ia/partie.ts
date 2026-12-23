@@ -48,7 +48,7 @@ export function contexteDeLaPartie(
   },
 ): string {
   const { locale, notation, camp, issue } = options
-  const fr = locale !== 'en'
+  const fr = locale === 'fr'
   const san = (coup: string) => localiseSan(coup, locale, notation)
   const nom = (couleur: Color) =>
     couleur === 'w' ? (fr ? 'Blancs' : 'White') : fr ? 'Noirs' : 'Black'

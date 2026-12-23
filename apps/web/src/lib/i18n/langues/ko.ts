@@ -155,6 +155,25 @@ export const ko: Traduction = {
 
   credits: {
     title: '출처 및 라이선스',
+    engines: '엔진과 규칙',
+    datasets: '데이터',
+    assets: '그래픽과 소리',
+    libraries: '라이브러리',
+    intro:
+      'Le Coup Parfait는 다른 사람들의 자유로운 작업 없이는 없었을 거예요. 아래의 모든 것은 라이선스에 따라 사용했고, 이 페이지도 그 일부예요. 여러 라이선스가 출처 표시를 분명히 요구해요.',
+    licenceTitle: 'Le Coup Parfait의 라이선스',
+    licenceBefore: 'Le Coup Parfait의 라이선스는',
+    licenceStrong: 'GNU Affero General Public License v3 이상',
+    licenceAfter:
+      '이에요. 우연한 선택이 아니에요. Stockfish는 GPL이고, 이를 포함하는 저작물은 호환되는 라이선스를 써야 해요. AGPL은 온라인 서비스에 결정적인 조항을 더해요. 수정판을 호스팅하는 사람은 소스 코드를 공개해야 해요.',
+    licenceConcretely:
+      '실제로는 쓰고, 고치고, 친구들을 위해 호스팅하고, 다시 배포할 수 있어요. 의무는 하나, 다음 사람도 똑같이 할 수 있게 하는 거예요.',
+    nonCommercialBefore: '다음 라이선스의 기물 세트는',
+    nonCommercialAfter:
+      '(비상업용) 아무리 아름다워도 일부러 뺐어요. 그 조항이 자유로운 재배포를 불가능하게 만들기 때문이에요.',
+    moreAboutProject: '프로젝트 더 알아보기',
+    by: '제작: {auteur}',
+    librariesCount: '앱에 포함된 라이브러리 {n}개.',
   },
 
   play: {
@@ -568,15 +587,19 @@ export const ko: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service} 사용자 이름',
+    usernameOn: '{service} 사용자 이름',
     vsComputer: '컴퓨터와 대국',
+    local: '한 화면에서 둘이',
     vsSomeone: '상대와 대국',
     won: '승리',
     lost: '패배',
     title: '내 대국',
+    hint: '여기서 둔 대국입니다. 한 번 누르면 불러오고, 분석만 시작하면 됩니다.',
     collapse: '목록 접기',
     versus: '상대: {nom}',
     someOpponent: '알 수 없음',
     level: '· 레벨 {n}',
+    showOthers: '다른 대국 {n}개 보기',
   },
 
   moveReport: {
@@ -678,6 +701,7 @@ export const ko: Traduction = {
     firstMove: '첫 수 (Home)',
     previousArrow: '이전 수 (왼쪽 화살표)',
     nextArrow: '다음 수 (오른쪽 화살표)',
+    lastMove: '마지막 수 (End)',
   },
 
   gate: {
@@ -749,8 +773,56 @@ export const ko: Traduction = {
   },
 
   confidentialite: {
+    title: '개인정보 처리방침',
+    intro:
+      'Le Coup Parfait가 나에 대해 무엇을, 왜, 얼마나 오래 알고 있는지, 그리고 모두 지우는 방법이에요. 광고도, 방문 측정도, 데이터 판매도 여기에는 없어요.',
+    updated: '업데이트: {date}',
+    whoTitle: '누가 책임지나요',
+    who: '이 사이트는 자유 소프트웨어 Le Coup Parfait를 설치해 운영하는 곳이에요. 관리자가 운영하고, 서버와 데이터베이스에는 관리자만 접근할 수 있어요.',
+    contact: '내 데이터에 대한 문의: {contact}',
+    contactUnknown: '내 데이터에 대해 궁금한 점은 이 사이트의 관리자에게 써 주세요.',
+    withoutAccountTitle: '계정이 없을 때',
+    withoutAccount:
+      '계정 없이도 두고, 배우고, 분석할 수 있어요. 이때 설정과 진도는 브라우저에만 남고 서버는 볼 수 없어요. 서버 메시지가 알맞은 언어로 나오도록 언어 쿠키 하나만 저장해요(1년).',
+    accountTitle: '계정이 있을 때',
+    accountPublic: '사용자 이름, 아바타, 레이팅, 통계, 최근 대국이에요. 순위표를 위해 공개돼요.',
+    accountPassword: '비밀번호의 해시만 저장하고, 비밀번호 자체는 절대 저장하지 않아요.',
+    accountGoogle:
+      'Google로 로그인하면 Google 계정 식별자와, 인증된 경우 이메일 주소를 저장해요. Google도 Le Coup Parfait에 로그인한다는 사실을 알게 돼요.',
+    accountEmail: '이메일 주소를 알려 준 경우, 비밀번호를 되찾을 때만 써요.',
+    accountProgress:
+      '대국, 진도(레슨, 퍼즐, 커리어, 오늘의 도전), 저장한 분석과 연구, 코치가 지켜보는 계정, 친구와 도전이에요.',
+    accountSessions:
+      '기기를 알아볼 수 있도록 브라우저 이름이 붙은 로그인 세션과, 로그인을 유지하는 쿠키예요(30일).',
     notificationsTitle: '알림',
+    notifications:
+      '알림을 켜면 매일 알림이 제때 오도록 기기가 시간대와 함께 등록돼요. 브라우저에서는 내용이 그 브라우저만 읽도록 암호화되어 Google, Mozilla, Apple은 읽지 못한 채 전달만 해요. Android 앱에서는 Google의 Firebase Cloud Messaging을 거치는데, ‘누군가 대국에 초대했어요’ 같은 제목과 본문을 읽을 수 있어요. ‘그만 받기’을(를) 누르면 등록이 지워져요.',
+    outsideTitle: '서버 밖으로 나가는 것',
+    outsideTablebase:
+      '기물이 일곱 개 이하인 엔드게임: 포지션만 Lichess 엔드게임 데이터베이스로 보내요.',
+    outsideImport: '대국 가져오기: 입력한 사용자 이름을 chess.com이나 Lichess로 보내요.',
+    outsideLichess:
+      '계정을 연결해 Lichess에서 두는 경우: 브라우저가 Lichess와 직접 통신하고, Lichess는 대국과 IP 주소를 볼 수 있어요. 허가는 내 기기에만 남고 이 서버에는 오지 않아요. ‘연결 해제’을(를) 누르면 취소돼요.',
+    outsideCoach:
+      '코치가 계정을 지켜보게 한 경우: Chess.com이나 Lichess 사용자 이름을 여기에 저장하고, 멈출 때까지 서버가 그곳의 대국을 정기적으로 읽어요.',
+    outsideAi:
+      'AI 도우미를 설정한 경우: 포지션이나 수순, 분석, 질문이 선택한 제공업체(OpenAI, Anthropic, Google, Mistral, OVHcloud 등)로 가요. 선수 이름은 빠져요. 키가 필요하면 이 서버를 거치지만 저장하지도, 기록에 남기지도 않아요. Ollama 같은 로컬 모델은 브라우저가 직접 호출해요.',
+    outsideEmail: '비밀번호 재설정 메일은 내 주소로 보내요.',
+    outsideVoice:
+      '브라우저의 음성 합성은 시스템에 따라 온라인 서비스를 쓸 수 있어요. 서버 자체 음성은 서버 밖으로 나가지 않아요.',
+    outsideNothingElse:
+      '그 밖에는 없어요. 글꼴, 스크립트, 이미지 어느 것도 다른 사이트에서 불러오지 않아요.',
+    chatTitle: '대국 중 채팅',
+    chat: '실시간 대국의 메시지는 대국 중에만 보관해요. 신고한 메시지는 관리자가 읽을 수 있게 작성자의 사용자 이름과 함께 저장되고, 늦어도 90일 뒤에 지워져요. 차단한 사람 목록은 브라우저에 남아요.',
+    retentionTitle: '얼마나 오래',
+    retention:
+      '데이터는 계정이 있는 동안 남아요. 세션은 30일 뒤 만료돼요. 데이터베이스는 매일 백업하고 백업마다 14일 동안 보관해요. 그래서 지운 데이터는 2주 뒤 완전히 사라져요.',
     deleteTitle: '계정 삭제',
+    delete:
+      '프로필이나 전용 페이지에서 앱과 브라우저 모두 언제든 계정을 삭제할 수 있어요. 나만의 데이터는 모두 지워져요. 상대의 것이기도 한 대국은 나를 가리키는 것 없이 익명으로 남아요.',
+    rightsTitle: '나의 권리',
+    rights:
+      '위 연락처로 써서 데이터 사본, 정정, 삭제를 요청할 수 있어요. 동의할 수 없다면 개인정보 보호 기관에도 문의할 수 있어요.',
   },
 
   horsLigne: {
@@ -814,6 +886,26 @@ export const ko: Traduction = {
     accountWorks: '계정은 잘 작동해요. 주소 확인만 남았어요.',
   },
 
+  stakesList: {
+    pageIntro:
+      '변화수가 아니라 목표로 설명하는 오프닝 {n}개: 아이디어, 폰 구조, 양쪽의 계획, 그리고 첫 10수의 함정.',
+    afterE4: '1.e4 이후',
+    afterE4Sub: '중앙을 바로 차지하고, 답하는 방법은 여섯 가지.',
+    afterD4: '1.d4 이후',
+    afterD4Sub: '더 느리고 더 닫혀 있으며, 계획이 서른 수씩 이어져요.',
+    noCentrePawn: '중앙에 폰 없이',
+    noCentrePawnSub: '잉글리시와 레티: 멀리서 기물로 중앙을 지배해요.',
+    title: '오프닝에서 중요한 것',
+    intro:
+      '외울 변화수는 없어요. 11수째에 무엇을 원하는지 모르면 10수의 이론은 소용없고, 상대는 거의 언제나 4수째에 책을 벗어나요. 남는 것은 계획이에요. 오프닝마다 세 문장이고, 대국 내내 통해요.',
+    searchPlaceholder: '오프닝, ECO 코드, 함정 검색…',
+    searchAria: '오프닝 카드에서 검색',
+    noMatch:
+      '“{recherche}”에 맞는 카드가 없어요. 탐색기에는 이름 있는 오프닝 3,810개가 모두 있어요.',
+    explorerNote:
+      '찾는 오프닝이 없나요? 탐색기는 3,810개를 알고, 수순이 바뀌어도 알아보며, 수준별 통계를 보여 줘요.',
+  },
+
   game: {
     timeLeftOf: '{nom} 남은 시간',
     writesToYou: '{nom} 님의 메시지',
@@ -864,6 +956,7 @@ export const ko: Traduction = {
       rewindMate: '메이트 전으로 돌아가기',
       rewindMateHint:
         '패배는 그대로 남습니다. 끝부분을 다시 두며 무엇이 가능했는지 보세요. ‘무르기’는 더 앞으로 돌아갑니다.',
+      pgnEvent: 'Le Coup Parfait 대국',
       seanceTheme: '이번 훈련 주제',
       seanceNever:
         '이 대국에는 주제가 나오지 않았습니다. 그럴 수 있습니다. 다른 대국에서 다시 해 보세요.',
@@ -1219,6 +1312,12 @@ export const ko: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '대국 레이팅 기준',
+      puzzle: '퍼즐 레이팅으로 추정',
+      test: '레벨 테스트 기준',
+      declare: '가입할 때 알려 준 내용 기준',
+    },
     title: '내 단계',
     intro:
       '장 순서가 아니라 지금 레벨에서 점수를 가장 많이 잃는 순서로 정리한 과정입니다. 새로 배울 내용은 없고 순서만 있습니다.',
@@ -1241,6 +1340,7 @@ export const ko: Traduction = {
     bestReturn: '지금 가장 효과가 큰 것',
     tierNamed: '단계:',
     eloAndAbove: '{min} Elo 이상',
+    eloRange: '{min} – {max} Elo',
     leversCount: '핵심 {n}가지, 효과순',
     practise: '실전에 적용하기',
     practiseHint:
@@ -1255,6 +1355,7 @@ export const ko: Traduction = {
     inGameSpeed: '({cadence}, 대국: {parties})',
     inGameSpeedOne: '({cadence}, 대국: {parties})',
     provisionalLeft: '— 아직 임시: 안정되려면 최소 {n}국 필요',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1742,6 +1843,18 @@ export const ko: Traduction = {
     otherQuests: '다른 임무 {n}개 보기',
   },
 
+  stakes: {
+    listenStakes: '핵심 듣기: {nom}',
+    forWhite: '백을 위해',
+    forBlack: '흑을 위해',
+    whitePlan: '백의 계획',
+    blackPlan: '흑의 계획',
+    structure: '구조',
+    trap: '함정',
+    guidedLesson: '안내 레슨',
+    seeOnBoard: '보드에서 보기',
+  },
+
   errors: {
     somethingWrong: '문제가 생겼습니다',
     somethingWrongHint:
@@ -1770,12 +1883,16 @@ export const ko: Traduction = {
     none: '아레나 없음',
     noneSignedIn: '하나 만들어 보세요. 5분 뒤 시작하니 다른 사람도 올 수 있습니다.',
     noneSignedOut: '만들려면 로그인하세요.',
+    footer:
+      '아레나는 사람이 많아야 재미있습니다. 셋이면 대기실이나 다름없습니다. 열기 전에 친구들에게 알리세요.',
   },
 
   openings: {
+    englishName: '영어 이름: {nom}',
     movesCount: '{n}수',
     movesCountOne: '{n}수',
     gamesCount: '{n}국',
+    moveGames: '{coup}: {n}국',
     title: '오프닝',
     whiteWins: '백',
     blackWins: '흑',
@@ -1784,14 +1901,28 @@ export const ko: Traduction = {
     bothColoursAfter:
       '— 연구용 보드라 상대가 응수하지 않습니다. 한 수씩 두며 각 갈래가 어디로 가는지 살펴보세요.',
     stakesLink: '클럽에서 두는 오프닝 {n}개의 핵심',
+    exactlyListed: '포지션이 정확히 등록되어 있습니다.',
+    lastKnown: '알려진 마지막 포지션은 {n}수입니다. 이론을 벗어났습니다.',
+    startHint:
+      '보드에서 첫 수를 두거나 목록에서 오프닝을 고르세요. 가지마다 이름과 코드가 있어 오프닝이 점점 뚜렷해집니다.',
     unlisted: '목록에 없는 포지션입니다. 알려진 수를 두거나 오프닝을 고르세요.',
     continuations: '이론상 이어지는 수',
     searchOpening: '오프닝 또는 ECO 코드 검색…',
+    searchAria: '오프닝 찾기',
     searchTitle: '오프닝 검색',
+    searchHint: '이름(시실리안, 프렌치, 퀸스 갬빗)을 입력하거나 위에서 ECO 권을 고르세요.',
+    datasetNote: '데이터 {source}, 퍼블릭 도메인(CC0).',
     bandBeginner: '초급',
     bandClub: '클럽',
     bandStrong: '강자',
     whatIsPlayed: '여기서 두는 수',
+    coverageBefore: '통계가 다루는 범위는 처음',
+    coverageStrong: '{n}수',
+    coverageAfter: '입니다. 그 뒤로는 포지션이 너무 드물어 비율에 의미가 없습니다.',
+    tooRare:
+      '이 수준에서 이 포지션으로 둔 대국이 마흔 국보다 적어 솔직하게 말할 수 있는 것이 없습니다. 이미 잘 알려진 길을 벗어났습니다.',
+    footer:
+      '{parties}국 · {total}수 중 {coup}수 · 두 번째 비율은 둘 차례인 쪽의 득점률이며 무승부는 0.5점입니다.',
   },
 
   career: {
@@ -1871,6 +2002,7 @@ export const ko: Traduction = {
     ratedSuffix: ' · 레이팅',
     join: '참가',
     deleteGame: '이 대국 삭제',
+    expired: '만료됨',
     expiresIn: '{temps} 후 만료',
     online: '온라인',
     offline: '오프라인',
@@ -1901,6 +2033,9 @@ export const ko: Traduction = {
     unavailable: '프로필을 볼 수 없어요',
     addressConfirmed: '확인된 주소: {adresse}',
     eloAndPeak: 'Elo {elo} · 최고 {record}',
+    winsShort: '{n}승',
+    drawsShort: '{n}무',
+    lossesShort: '{n}패',
     statistics: '통계',
     weaknesses: '연습할 것',
     memberSinceDate: '{date}부터 회원',
@@ -2135,6 +2270,7 @@ export const ko: Traduction = {
     neuralUnavailable: '자연스러운 음성을 쓸 수 없어 기기 음성으로 말합니다.',
     language: '언어',
     languageHint: '화면 언어입니다. 레슨과 설명은 프랑스어나 영어로 남습니다.',
+    languageGroupLabel: '화면 언어',
     languageCoverage:
       '프랑스어와 영어는 완성되었습니다. 다른 언어에서 아직 번역되지 않은 부분은 영어로 나옵니다.',
     account: '계정',
@@ -2145,6 +2281,7 @@ export const ko: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, 비어 있음',
     pieces: {
       wp: '백 폰',
       wn: '백 나이트',
@@ -2185,6 +2322,8 @@ export const ko: Traduction = {
     pieceRook: '룩',
     pieceBishop: '비숍',
     pieceKnight: '나이트',
+    pieceKing: '킹',
+    piecePawn: '폰',
     disconnect: '연결 끊기',
     upsideDown: '보드가 반대로 놓였지만 반영했으니 그대로 두세요.',
     noLeds: '이 보드에는 불빛이 없어 고칠 칸을 여기에 표시합니다.',
@@ -2217,6 +2356,7 @@ export const ko: Traduction = {
     seeTheMap: '지도 보기',
     hello: '안녕하세요, {pseudo}님',
     startCareer: '커리어 시작하기',
+    reviewPath: '지나온 길 다시 보기',
     start: '시작',
     analyseAGame: '대국 분석',
   },
@@ -2252,6 +2392,7 @@ export const ko: Traduction = {
     daysOne: '{n}일',
     alsoForYou: '추천',
     reviewLastGame: '지난 대국 복기하기',
+    reviewLastGameAgainst: '{adversaire} 상대 대국 다시 보기',
   },
 
   daily: {
@@ -2422,7 +2563,43 @@ export const ko: Traduction = {
   },
 
   about: {
+    licence: '자유 소프트웨어 · AGPL-3.0',
+    title: 'Le Coup Parfait 소개',
+    whatBefore: 'Le Coup Parfait는 체스 플랫폼이에요. 목적은',
+    whatStrong: '배우기',
+    whatAfter:
+      ', 두기만이 아니에요. 차이는 하나예요. 실수했을 때 숫자만 보여 주지 않고, 무엇을 놓쳤는지 체스 플레이어들이 쓰는 말로 알려 줘요.',
+    freeTitle: '왜 무료인가요',
+    free1:
+      '여기에는 비싼 것이 없으니까요. 엔진 Stockfish는 자유롭고 무료예요. 오프닝과 퍼즐 데이터는 Lichess가 제공한 퍼블릭 도메인이에요. 기물과 소리는 자유 라이선스예요. 음성은 이 서버의 자유 모델이나 운영체제에서 나와요. 어느 것도 유료 서비스를 거치지 않아요.',
+    free2:
+      '남는 것은 호스팅뿐이고, 이 앱은 소박한 컴퓨터에서도 돌아가도록 만들었어요. 그래서 유료 기능도, 구독도, 하루 제한도 없고, 앞으로도 계획이 없어요.',
+    dataTitle: '내 데이터는 어떻게 되나요',
+    data1:
+      '추적기도, 광고도, 방문자 측정도 없어요. 글꼴은 이 서버에서 보내요. IP 주소가 다른 곳으로 가지 않게 하려는 거예요. 그래도 나가는 것, 그것도 사용할 때만 나가는 것(Lichess 테이블베이스로 보내는 엔드게임, 대국 가져오기, AI 도우미, 알림)은 개인정보 처리방침에 자세히 있어요.',
+    data2:
+      '설정은 브라우저에 저장돼요. 계정을 만들면 사용자 이름, 비밀번호 해시, 레이팅, 대국, 진행 상황을 보관해요. 이메일은 선택이고 잊은 비밀번호를 되찾을 때만 써요. 계정은 언제든 삭제할 수 있어요.',
+    privacyLink: '개인정보 처리방침 읽기',
     howTitle: '진행 방식',
+    how1: '두 엔진이 함께 일해요. 브라우저에서는 WebAssembly판 Stockfish가 매 수 뒤 바로 의견을 내고, 어디에도 아무것도 보내지 않아요. 서버에서는 네이티브판이 전력을 다해 대국 전체를 분석해요.',
+    how2Before: '해설은 언어 모델이 쓰지 않아요. 쓰는 것은',
+    how2Strong: '기하학적 분석기',
+    how2After:
+      '예요. 이 프로젝트를 위해 만들었고, 체스판에서 포크, 핀, 스큐어, 통과한 폰, 전초기지 등 마흔 가지쯤의 모티프를 알아보고 그것으로 글을 써요. 그래서 하는 말은 언제나 체스판에서 확인할 수 있고, 같은 포지션은 늘 같은 해설이 나와요.',
+    selfHostTitle: '직접 호스팅하기',
+    selfHostBefore: '코드는 AGPL이에요. 내려받아 고치고 집에서 돌릴 수 있어요.',
+    selfHostAfter:
+      '하나면 충분해요. 원래 그렇게 쓰라고 만들었어요. 나와 친구들만의, 누구에게도 기대지 않는 서버로요.',
+    numbersTitle: '숫자로 보기',
+    openings: '이름 있는 오프닝',
+    puzzles: '전술 퍼즐',
+    lessons: '안내 레슨',
+    levels: '상대 레벨',
+    personalities: '저마다 스타일이 다른 성격',
+    chapters: '커리어 장',
+    words: '쉬운 말로 풀이한 용어',
+    tablebases: '기물 이하: 완벽하게 두는 엔드게임',
+    credits: '사용한 자료의 출처와 라이선스',
   },
 
   lesson: {
@@ -2459,6 +2636,11 @@ export const ko: Traduction = {
     revisionBadge: '복습',
     revisionSilent: '코치는 조용합니다. 기억으로 변화를 두세요.',
     revisionWatch: '보세요. 이 수는 저절로 둡니다.',
+  },
+
+  lessonNew: {
+    appendixHeading: '부록',
+    appendixInline: '부록',
   },
 
   lessonExtra: {
@@ -2534,6 +2716,7 @@ export const ko: Traduction = {
     abandon: '이 토너먼트 그만두기',
     playThisGame: '이 대국 두기',
     results: '결과',
+    simulatedTitle: '레이팅 차이에 따라 추첨한 결과이며, 실제로 두지 않은 대국입니다.',
     simulated: '모의',
   },
 
@@ -2614,6 +2797,8 @@ export const ko: Traduction = {
     registered: '등록되었습니다. 아레나는 예정된 시간에 시작합니다.',
     takeABreak: '잠시 쉬기',
     paused: '일시 정지. 점수는 유지됩니다.',
+    scoring:
+      '승리 2점, 무승부 1점. 두 번째 연승부터 점수가 두 배가 되어 끝까지 우승할 수 있습니다.',
   },
 
   watch: {
@@ -2646,13 +2831,30 @@ export const ko: Traduction = {
     readOnly: '. 보기 전용: 대신 둘 수는 없어요.',
   },
 
+  entetes: {
+    tournois: '지금 바로 컴퓨터와, 또는 접속 중인 사람들과 아레나에서.',
+  },
+
   tools: {
+    clockBlurb:
+      '시계 두 개와 추가 시간, 수를 둔 뒤 자기 쪽을 누릅니다. 전자 보드에 연결하면 기보도 적습니다.',
+    eloBlurb: '레이팅, K 계수, 대국: 대회에서 얻거나 잃는 점수와 퍼포먼스. FIDE 공식 기준입니다.',
     drawTitle: '추첨',
+    drawBlurb: '누가 백인지, 누가 누구와, 어떤 순서로 두는지. 모두가 보는 추첨입니다.',
     arbiterTitle: '심판 요약표',
+    arbiterBlurb:
+      '만진 기물, 규칙 위반 수, 시간 초과, 무승부 청구: FIDE 규정이 말하는 것을 한 페이지에.',
+    intro: '보드 주변에서 쓸모 있는 것들. 실제 기물로 마주 앉아 두는 대국을 위해.',
   },
 
   community: {
     title: '커뮤니티',
+    leaderboardBlurb:
+      '누가 어떤 실력으로 두는지. 시간 방식마다 순위가 따로 있고 퍼즐은 별도로 셉니다.',
+    statsBlurb:
+      '대국이 말해 주는 내 스타일. 성적이 가장 낮은 오프닝, 맞는 시간 방식, 잘 안 풀리는 시간대.',
+    intro:
+      '다른 플레이어와 함께하는 것들. 비교하고, 다시 만나고, 대국이 내 스타일에 대해 말해 주는 것을 봅니다.',
   },
 
   misc: {
@@ -2663,6 +2865,7 @@ export const ko: Traduction = {
     alsoIn: '{rubrique}의 다른 메뉴',
     glossaryNotOurWord: '여기서는 “{mot}”라는 말을 쓰지 않아요. 찾는 용어는 {termes}입니다.',
     glossaryNoMatch: '“{mot}”에 맞는 용어가 없어요.',
+    loading3d: '3D 불러오는 중…',
     exitFullscreen: '전체 화면 끝내기',
     fullscreen: '전체 화면',
     dailyQuest: '오늘의 퀘스트',
@@ -2701,16 +2904,20 @@ export const ko: Traduction = {
     undetailed: '세부 내역 없음',
     footer:
       'Le Coup Parfait: AGPL-3.0 라이선스의 자유 소프트웨어. 광고 없음, 추적 없음, 데이터 판매 없음.',
+    wholeSection: '섹션 전체를 크게',
   },
 
   quests: {
     left: '오늘 퀘스트가 {n}개 남았습니다.',
     leftOne: '오늘 퀘스트가 {n}개 남았습니다.',
+    doneToast: '+{xp}점',
+    doneToastStreak: '+{xp}점 · 연속: {jours}',
     daily: '오늘의 도전 풀기',
     dailyAction: '수 찾기',
     play: '대국하기',
     win: '대국 이기기',
     threePuzzles: '퍼즐 3개 연속 풀기',
+    threePuzzlesDetail: '하루에 세 개 해결',
     solvePuzzles: '퍼즐 풀기',
   },
 
@@ -2720,6 +2927,7 @@ export const ko: Traduction = {
     lastMoveSecondsAgo: '마지막 수 {n}초 전',
     lastMoveMinutesAgo: '마지막 수 {n}분 전',
     readMore: '더 읽기',
+    wholeSection: '섹션 전체를 크게',
     installTitle: 'Le Coup Parfait 설치',
     installIos:
       '공유 버튼을 누른 다음 “홈 화면에 추가”를 누르세요. iPhone에서는 이렇게 해야 알림도 쓸 수 있어요.',
@@ -2786,10 +2994,70 @@ export const ko: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: '관리자 계정은 여기서 삭제할 수 없어요.',
+    deleteAccountWrongName: '사용자 이름이 일치하지 않아요.',
+    deleteAccountWrongPassword: '비밀번호가 틀렸어요.',
+    unreadable: '요청을 읽을 수 없어요.',
+    signInRequired: '로그인이 필요해요.',
+    notFound: '찾을 수 없어요.',
+    unavailable: '이용할 수 없어요.',
+    actionFailed: '할 수 없는 작업이에요.',
+    saveFailed: '저장할 수 없어요.',
+    accountNotFound: '계정을 찾을 수 없어요.',
     passwordTooShort: '비밀번호가 너무 짧습니다(최소 8자).',
+    gameNotFoundOrRated: '대국을 찾을 수 없거나 레이팅 대국이에요: 레이팅 대국은 지울 수 없어요.',
+    noMoveToAnalyse: '분석할 기보가 없어요.',
+    gameTooLongAnalysis: '대국이 너무 길어요(최대 300플라이).',
+    tooManyRequests: '요청이 너무 많아요. 몇 분 뒤에 다시 시도하세요.',
+    tooManyResends: '다시 보내기가 너무 많아요. 몇 분 뒤에 다시 시도하세요.',
+    tooManyAttempts: '시도가 너무 많아요. 몇 분 뒤에 다시 시도하세요.',
+    tooManyInvites: '초대를 너무 많이 보냈어요. 몇 분 뒤에 다시 시도하세요.',
+    noAddressOnFile: '등록된 주소가 없어요.',
+    noMailYet: '이 서버는 아직 메일을 보내지 못해요.',
+    nameAndPasswordRequired: '사용자 이름과 비밀번호가 필요해요.',
+    accountsDown: '계정 서비스를 이용할 수 없어요. 계정 없이 계속 둘 수 있어요.',
+    leaderboardDown: '순위표를 잠시 이용할 수 없어요.',
     gameNotFound: '대국을 찾을 수 없어요.',
+    notYourTurn: '내 차례가 아니에요.',
     illegalMove: '둘 수 없는 수입니다.',
+    gameFinished: '이미 끝난 대국이에요.',
+    gameCorrupt: '이 대국은 더 이상 읽을 수 없어요: 저장된 수가 손상됐어요.',
+    gameChanged: '그사이 대국이 바뀌었어요. 두기 전에 다시 불러오세요.',
+    friendUnknownUser: '이 이름을 쓰는 사람이 없어요.',
+    friendSelf: '자기 자신과 친구가 되기는 어려워요.',
+    friendAlready: '이미 연결되어 있어요.',
+    analysisRefused: '분석 서버가 요청을 거절했어요.',
+    analysisTimeout: '분석 시간이 초과됐어요.',
+    analysisUnreachable:
+      '분석 서버에 연결할 수 없어요. 분석은 브라우저에서 더 얕은 깊이로 계속돼요.',
+    verifyLinkExpired: '링크가 만료됐어요. 프로필에서 새로 요청하세요.',
+    verifyLinkUnknown: '이 링크에 해당하는 것이 없어요. 이미 사용했을 수도 있어요.',
+    providerRefused: '제공업체가 요청을 거절했어요.',
+    notInYourList: '이 사람은 주소록에 없어요.',
+    playerNotFound: '플레이어를 찾을 수 없어요.',
+    dailyUnavailable: '오늘의 도전을 이용할 수 없어요.',
     noPuzzle: '퍼즐이 곧 돌아옵니다. 잠시 후 다시 시도하세요.',
+    pickAName: '사용자 이름을 고르세요.',
+    inviteMatchesNobody: '이 초대 링크는 누구의 것도 아니에요.',
+    gameNotSaved: '대국이 저장되지 않았어요.',
+    challengeGoneOrExpired: '도전을 찾을 수 없거나 만료됐어요.',
+    challengeNotFound: '도전을 찾을 수 없어요.',
+    chapterNotFound: '장을 찾을 수 없어요.',
+    studyNotFound: '연구를 찾을 수 없어요.',
+    requestTooLarge: '요청이 너무 커요.',
+    invalidName: '잘못된 이름이에요: 글자, 숫자, 하이픈, 밑줄만 쓸 수 있어요.',
+    directoryDown: '목록을 이용할 수 없어요.',
+    gameServerDown: '게임 서버에 연결할 수 없어요.',
+    pushFailed: '보내지 못했어요. 휴대폰 설정에서 알림을 확인하세요.',
+    notificationsUnconfigured: '이 서버에는 알림이 설정되지 않았어요.',
+    deviceNotSubscribed: '이 기기는 구독되어 있지 않아요.',
+    gameTooLong: '대국이 너무 길어요.',
+    profilesDown: '프로필 서비스를 이용할 수 없어요.',
+    puzzlesDown: '퍼즐 서비스를 이용할 수 없어요.',
+    statsUnavailable: '통계를 이용할 수 없어요.',
+    tournamentNotFound: '대회를 찾을 수 없어요.',
+    tournamentGoneOrOver: '대회를 찾을 수 없거나 끝났어요.',
+    neuralVoiceUnavailable: '신경망 음성을 이용할 수 없어요.',
   },
 
   motifs: {
@@ -2868,14 +3136,385 @@ export const ko: Traduction = {
 
   niveaux: {
     debutant: '초급',
+    apprenti: '견습생',
     club: '클럽',
     confirme: '고급',
     fort: '강자',
+    expert: '전문가',
+  },
+
+  rangs: {
+    poulain: '망아지',
+    cavale: '준마',
+    eclaireur: '정찰병',
+    francTireur: '저격수',
+    stratege: '전략가',
+    maitre: '준마의 대가',
+  },
+
+  axes: {
+    capture: {
+      attire: '기물 잡기',
+      repousse: '잡을 기회 흘려보내기',
+    },
+    check: {
+      attire: '체크 걸기',
+      repousse: '체크 피하기',
+    },
+    pawnPush: {
+      attire: '폰 밀기',
+      repousse: '폰 제자리에 두기',
+    },
+    development: {
+      attire: '기물 전개하기',
+      repousse: '전개 소홀히 하기',
+    },
+    sacrifice: {
+      attire: '기물 희생하기',
+      repousse: '모든 희생 거절하기',
+    },
+    quiet: {
+      attire: '조용한 수 두기',
+      repousse: '절대 조용히 있지 않기',
+    },
   },
 
   arbitrage: {
+    title: '심판 요약표',
+    intro:
+      '대회에서 생기는 상황과 FIDE 체스 규칙 2023년판의 내용이에요. 대회 규정이 세부 사항을 정할 수 있고, 그쪽이 우선이에요. 헷갈리면 시계를 멈추고 심판을 부르세요.',
+    sections: '항목',
+    disclaimer:
+      '공식 원문이 아닌 요약이에요. 현행 FIDE 체스 규칙이 기준이고, 대회마다 자체 규정을 더할 수 있어요.',
+    paceSlow: '클래식',
     paceRapid: '래피드',
     paceBlitz: '블리츠',
+    'touche-joue': {
+      titre: '터치 무브',
+      p1: '일부러 만진 기물은 내 것이면 움직이고 상대 것이면 잡아야 해요. 규칙에 맞는 수가 있을 때만요.',
+      p2: '기물을 바로 놓으려면 만지기 전에 “자두브”라고 말해요. 내 차례일 때만 가능해요.',
+      p3: '기물을 칸에 놓고 손을 떼면 수를 둔 것이고, 시계를 누르면 완료예요. 그 사이에도 되돌릴 수 없어요.',
+      p4: '캐슬링은 킹을 먼저 만지거나 킹과 룩을 동시에 만져요. 룩을 먼저 만졌다면 그 수에는 그 룩으로 캐슬링할 수 없고, 룩을 움직여야 해요.',
+      p5: '수는 한 손으로 두고, 같은 손으로 시계를 눌러요.',
+    },
+    'coup-illegal': {
+      titre: '반칙수',
+      p1: '체크를 그대로 둠, 기물이 길에서 벗어남, 허용되지 않는 캐슬링, 잊은 승진: 수를 두기 전 포지션으로 돌아가고, 만진 기물에는 터치 무브를 적용해요.',
+      p2: '완료된 첫 반칙수: 상대에게 2분 추가. 같은 선수의 두 번째: 패배, 상대가 체크메이트할 수 없으면 무승부.',
+      p3: '발견하는 즉시, 몇 수가 지났더라도 그 이전 포지션으로 돌아가요.',
+      p4: '상대가 다음 수를 두기 전까지만이에요. 그 뒤에는 반칙수가 유효하고 게임은 계속돼요.',
+      p5: '킹은 절대 잡지 않아요. 킹을 잡는 것은 승리가 아니라 반칙수예요.',
+      p6: '두 손으로 두거나 수를 두지 않고 시계를 누르면 반칙수로 처벌해요.',
+    },
+    pendule: {
+      titre: '시계와 시간 초과',
+      p1: '시간이 다 되면 패배예요. 단, 상대가 어떤 합법적인 수순으로도 체크메이트할 수 없으면 무승부예요.',
+      p2: '심판이 시간 초과를 확인하고 알려요.',
+      p3: '보드마다 심판이 있지 않으면 선수가 직접 주장해야 하고, 심판은 알려 주지 않아요.',
+      p4: '둘 다 시간이 다 됐는데 누가 먼저인지 모르면 마지막 구간에서는 무승부, 래피드와 블리츠에서는 항상 무승부예요.',
+      p5: '수를 두기 전에 시계를 누르지 않고, 손가락을 올려 두지 않고, 들지 않고, 내리치지 않아요.',
+      p6: '심판을 부르려면 양쪽 시계를 모두 멈춰요. 다른 이유로는 멈출 수 없어요.',
+    },
+    nulle: {
+      titre: '무승부: 제안, 주장, 확인',
+      p1: '무승부는 내 수를 둔 뒤, 시계를 누르기 전에 제안해요. 상대는 말로 받아들이고, 수를 두면 거절이에요. 계속 제안하는 것은 방해이고 처벌돼요.',
+      p2: '3회 반복: 같은 포지션, 같은 차례, 같은 캐슬링과 앙파상 권리가 세 번. 연속일 필요는 없어요.',
+      p3: '50수: 양쪽이 각각 50수 동안 잡기도 폰의 수도 없는 경우예요.',
+      p4: '주장하려면 차례인 선수가 그 포지션을 만드는 수를 적고, 두지 않고, 시계를 멈추고 심판을 불러요. 맞으면 무승부. 틀리면 상대에게 2분, 적은 수를 두어야 해요.',
+      p5: '주장이 없어도 다섯 번째 반복이나 잡기와 폰의 수가 없는 75수에서 심판이 무승부를 선언해요.',
+      p6: '죽은 포지션: 이제 누구도 체크메이트할 수 없어요(킹 하나, 킹과 비숍, 킹과 나이트). 나중에 시간이 다 돼도 즉시 무승부예요.',
+      p7: '이곳 온라인에서는 3회 반복과 50수 규칙이 주장 없이 자동으로 적용돼요. 시간 초과에는 6.9조의 예외가 적용돼요: 상대가 더는 체크메이트할 수 없었다면 무승부.',
+    },
+    'coups-speciaux': {
+      titre: '캐슬링, 승진, 앙파상',
+      p1: '킹이나 룩이 이미 움직였거나, 킹이 체크 상태이거나, 공격받는 칸을 지나거나 그 칸에 도착하면 캐슬링할 수 없어요. 룩은 공격받고 있어도, 공격받는 칸을 지나도 괜찮아요.',
+      p2: '승진은 의무이고 기물은 자유롭게 골라요. 꼭 퀸일 필요는 없어요. 새 기물이 칸에 닿으면 선택이 확정돼요.',
+      p3: '뒤집힌 룩은 룩이에요. 원하는 기물이 없으면 시계를 멈추고 심판에게 요청해요.',
+      p4: '앙파상은 폰이 두 칸 전진한 바로 다음 수에만 가능해요.',
+    },
+    notation: {
+      titre: '기보 적기',
+      p1: '한 수씩, 읽기 쉽게, 대수 기보법으로 내 수와 상대 수를 적어요. 두기 전에 적는 것은 금지예요. 무승부를 주장할 때는 예외예요.',
+      p2: '5분 미만이고 30초 이상의 추가 시간이 없으면 적지 않아도 돼요. 시간 제한이 지나면 기보를 채워요.',
+      p3: '기보를 적을 의무는 없어요.',
+      p4: '기보 용지는 주최 측의 것이에요. 끝나면 두 선수가 결과를 적고 서명해요.',
+    },
+    telephone: {
+      titre: '휴대폰, 자리 비움, 태도',
+      p1: '휴대폰과 통신 기기는 경기 구역에서 금지예요. 규정에 따라 꺼서 가방에 넣고 손이 닿지 않는 곳에 두면 허용될 수 있어요.',
+      p2: '휴대폰이 울리거나 만지면 패배예요. 규정에 더 가벼운 벌칙이 있으면 예외예요. 상대가 이기고, 체크메이트할 수 없으면 무승부예요.',
+      p3: '차례인 선수는 경기 구역을 떠나지 않아요. 심판의 허락 없이는 누구도 떠나지 않아요.',
+      p4: '메모, 경기장 안 분석, 다른 사람의 조언, 상대를 방해하는 행동은 모두 금지예요. 심판을 따르지 않는 것 자체가 위반이에요.',
+    },
+    resultat: {
+      titre: '지각, 기권, 결과',
+      p1: '지각 허용 시간은 대회 규정을 따라요. FIDE 기본값은 0분, 프랑스 규정은 보통 30분이나 1시간이에요. 넘으면 심판이 달리 정하지 않는 한 몰수패예요.',
+      p2: '수가 합법이면 체크메이트는 두는 순간 게임을 끝내요. 그 뒤의 시간 초과는 아무것도 바꾸지 않아요.',
+      p3: '기권은 말로 해요. 킹을 눕히거나 손을 내미는 것은 결과가 아니에요. 알린 다음 적어요.',
+      p4: '심판의 벌칙, 가벼운 것부터: 경고, 상대에게 시간 추가, 시간 차감, 패배, 대회 퇴출.',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: '한 판을 끝까지 두기',
+      promesse:
+        '기물이 어떻게 움직이는지는 알고 있어요. 아직 패인은 전략이 아니라 잊어버린 규칙이나 끝내지 못한 이긴 게임이에요.',
+      leviers: {
+        'les-trois-regles': {
+          titre: '모두가 잊는 세 가지 규칙',
+          pourquoi:
+            '이 수준에서는 캐슬링, 앙파상, 승진이 나머지를 모두 합친 것보다 많은 게임을 결정해요. 앙파상을 반칙으로 알면 폰 하나를 잃고 상대가 속였다고 믿게 돼요.',
+        },
+        'mater-avec-roi': {
+          titre: '킹과 룩으로 체크메이트',
+          pourquoi:
+            '가장 자주 나오지만 이기는 법을 모르는 엔드게임이에요. 크게 앞서고도 50수 규칙으로 무승부가 되는 일이 실제로 있고, 10분이면 막을 수 있어요.',
+        },
+        'mater-avec-la': {
+          titre: '스테일메이트 없이 퀸으로 체크메이트',
+          pourquoi:
+            '퀸 하나 앞선 채 나오는 스테일메이트는 대표적인 실망이에요. 피하는 방법은 하나, 언제나 같아요.',
+        },
+        'combien-vaut-chaque': {
+          titre: '기물의 가치',
+          pourquoi:
+            '“교환이니까” 하고 룩을 나이트와 바꾸면 폰 두 개를 손해 봐요. 점수는 짐작하는 게 아니라 한 번 배우는 거예요.',
+        },
+        'reconnaitre-un-mat': {
+          titre: '한 수 체크메이트 알아보기',
+          pourquoi:
+            '계획을 찾기 전에 눈앞의 메이트부터 보여야 해요. 가장 빨리 느는 연습이기도 해요. 50개 포지션이면 눈이 알아서 찾아요.',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: '기물을 공짜로 주지 않기',
+      promesse:
+        '게임을 끝까지 두고 체크메이트도 할 수 있어요. 지금 점수를 가장 많이 잃는 이유는 단순해요. 공격받는 칸에 기물을 두면 게임이 뒤집혀요.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: '잡힐 기물 보기',
+          pourquoi:
+            '이 단계에서 대부분의 게임은 콤비네이션이 아니라 지켜지지 않은 기물이 결정해요. 수백 점의 가치가 있는 유일한 반사 신경이에요.',
+        },
+        'la-fourchette-de': {
+          titre: '나이트 포크',
+          pourquoi:
+            '초보자가 가장 못 보는 것이 나이트의 수이고, 벌도 가장 커요. 이 수준에서는 세 판에 한 판을 포크가 결정해요.',
+        },
+        'les-quatre-mats': {
+          titre: '자주 걸리는 네 가지 메이트',
+          pourquoi:
+            '스콜라, 풀스, 레갈, 실링: 처음 열 판에서 모두 당하고도 이유를 몰라요. 알고 있으면 생각할 것도 없이 막아요.',
+        },
+        'le-mat-du': {
+          titre: '백 랭크 메이트',
+          pourquoi:
+            '캐슬링한 킹 앞의 폰 세 개와 마지막 줄에 도착한 룩. 모든 수준에서 가장 흔한 메이트예요.',
+        },
+        'les-trois-principes': {
+          titre: '오프닝의 세 가지 원칙',
+          pourquoi:
+            '이론은 필요 없어요. 폰은 중앙으로, 기물은 밖으로, 킹은 안전하게. 이 세 가지면 10수째에 지고 있지 않아요.',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: '상대의 준비를 알아보기',
+      promesse:
+        '이제 기물을 거저 주지 않아요. 발목을 잡는 건 자기 수만 보고 상대 수를 보지 않는 거예요. 가장 비싼 전술은 오는 줄 몰랐던 전술이에요.',
+      leviers: {
+        'le-clouage': {
+          titre: '핀',
+          pourquoi:
+            '킹 앞의 기물은 움직일 수 없고 누구나 공격할 수 있어요. 1000점 무렵 이름도 모른 채 가장 많이 당하는 모티프예요.',
+        },
+        'l-attaque-a': {
+          titre: '디스커버드 어택',
+          pourquoi:
+            '다른 기물의 길을 여는 수: 한 번에 두 가지 위협이에요. 본 적이 없으면 막을 수 없어요.',
+        },
+        'le-memo-avant': {
+          titre: '매 수 전의 점검 목록',
+          pourquoi:
+            '네 가지 질문, 10초. 무엇이 바뀌었나, 무엇을 노리나, 무엇을 그냥 두나, 내 수는 버티나. 1000과 1300의 측정 가능한 차이예요.',
+        },
+        'le-mat-en': {
+          titre: '두 수 체크메이트',
+          pourquoi:
+            '강제된 두 수 앞을 봐요. 계산을 가르치는 연습이고, 메이트가 없는 포지션에서도 도움이 돼요.',
+        },
+        'les-quatre-erreurs': {
+          titre: '오프닝의 네 가지 흔한 실수',
+          pourquoi:
+            '너무 이른 퀸, 같은 기물 두 번, 가장자리 폰, 잊은 캐슬링. 습관마다 한 판에 한 템포씩 손해예요.',
+        },
+      },
+    },
+    'un-plan': {
+      nom: '계획을 가지고 두기',
+      promesse:
+        '양쪽의 전술이 다 보여요. 문제는 다른 데 있어요. 잡을 것이 없으면 무엇을 할지 몰라 상대의 실수만 기다려요.',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: '열린 파일',
+          pourquoi:
+            '조용한 미들게임의 첫 질문: 룩은 어디로? 답은 거의 늘 같고, 폰 구조에서 읽을 수 있어요.',
+        },
+        'l-avant-poste': {
+          titre: '전초기지',
+          pourquoi:
+            '어떤 폰도 공격할 수 없는 칸의 나이트는 자리 나쁜 룩보다 가치 있어요. 게임을 정말로 바꾸는 첫 포지션 개념이에요.',
+        },
+        'les-enjeux-de': {
+          titre: '내 오프닝이 원하는 것',
+          pourquoi:
+            '11수째에 무엇을 찾는지 모르면 10수의 이론은 소용없어요. 계획은 오프닝마다 세 문장이면 돼요.',
+        },
+        'eliminer-le-defenseur': {
+          titre: '수비수 제거',
+          pourquoi:
+            '계획을 위한 전술이에요. 모든 것을 지탱하는 기물을 없애면 포지션이 저절로 무너져요.',
+        },
+        'la-securite-du': {
+          titre: '두 킹의 안전',
+          pourquoi:
+            '상대 킹을 언제 공격할지, 내 킹이 언제 위험한지 아는 것. 성급한 공격은 놓친 공격보다 비싸요.',
+        },
+      },
+    },
+    technique: {
+      nom: '이기고 지켜 내기',
+      promesse:
+        '계획을 갖고 두고, 더는 기습당하지 않아요. 부족한 것은 기술이에요. 이긴 포지션이 무승부로 끝나고 엔드게임은 감으로 둬요.',
+      leviers: {
+        'l-opposition': {
+          titre: '오포지션',
+          pourquoi:
+            '이 개념 없이는 어떤 폰 엔드게임도 이기거나 지킬 수 없어요. 레슨 하나로 배워 평생 써요.',
+        },
+        'la-regle-du': {
+          titre: '정사각형 규칙',
+          pourquoi:
+            '킹이 폰을 따라잡는지 한눈에 알아요. 여섯 수 계산을 대신하고 절대 틀리지 않아요.',
+        },
+        'les-finales-objectif': {
+          titre: '목표가 주어진 엔드게임',
+          pourquoi:
+            '정리된 3568개 포지션. 목표(승리 또는 무승부 지키기)가 제시되고 컴퓨터가 최선으로 수비해요. 이 단계에서 가장 효과적인 훈련이에요.',
+        },
+        'le-sacrifice-qui': {
+          titre: '계산할 수 있는 희생',
+          pourquoi:
+            '1600 무렵에는 놓친 희생보다 잘못 둔 희생이 더 많아요. 주기 전에 확인하는 법을 배워요.',
+        },
+        'le-roi-devient': {
+          titre: '킹도 싸우는 기물이 된다',
+          pourquoi:
+            '엔드게임에서는 킹이 공격해요. 여기서 멈춘 사람은 습관적으로 킹을 숨기고 매 수 템포를 잃어요.',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: '나아가기 전에 막기',
+      promesse:
+        '기술도 계획도 있어요. 2200까지 남은 것은 내 생각만이 아니라 상대의 생각에 맞서 두는 것, 그리고 이긴 게임을 다시는 지지 않는 것이에요.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: '스큐어와 엑스레이 공격',
+          pourquoi:
+            '높은 수준에서도 여전히 비싼 모티프예요. 기물 너머로 작용해서 시간에 쫓기면 확인하기 어려워요.',
+        },
+        'le-zugzwang': {
+          titre: '추크츠방',
+          pourquoi:
+            '많은 엔드게임에서 유일하게 이기는 길이에요. 상대는 반드시 두어야 하고 어떤 수든 상황이 나빠져요. 우연히 찾는 게 아니라 준비하는 거예요.',
+        },
+        'relire-ses-propres': {
+          titre: '내 게임 다시 읽기',
+          pourquoi:
+            '여기서는 일반 레슨의 효과가 작아요. 고칠 것은 개인적이고, 읽을 수 있는 곳은 내 게임뿐이에요.',
+        },
+        'les-positions-ou': {
+          titre: '모든 것이 지켜진 포지션',
+          pourquoi:
+            '포지션 희생과 장기 공격: 전술이 없을 때 남는 것이에요. 1900 위의 점수는 거기서 나와요.',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: '아무것도 걸어 두지 않기',
+      consigne:
+        '수를 두기 전마다 내 기물을 둘러보세요. 무엇이, 무엇에게 공격받고 있나요? 답을 찾기 전에는 두지 마세요.',
+      aRegarder: '해설이 무방비 기물을 말할 때마다, 내 것이든 상대 것이든 주제가 나타난 거예요.',
+    },
+    fourchettes: {
+      nom: '포크',
+      consigne:
+        '나이트가 두 기물에 동시에 닿는 칸을 찾으세요. 내 기물도 상대 기물도요. 퀸과 폰도 포크를 해요.',
+      aRegarder: '같은 색 칸에 있고 나이트 한 걸음 거리인 기물 쌍을 찾아보세요.',
+    },
+    clouages: {
+      nom: '핀과 스큐어',
+      consigne:
+        '내 룩과 퀸을 상대 기물과 같은 줄에 두고, 내 기물이 내 킹이나 퀸 앞에 늘어서지 않게 하세요.',
+      aRegarder: '상대 킹과 퀸이 있는 대각선과 파일: 핀은 거기서 생겨요.',
+    },
+    couloir: {
+      nom: '맨 뒷줄',
+      consigne:
+        '양쪽 맨 뒷줄을 지켜보세요. 상대 쪽은 들어가려고, 내 쪽은 갇히지 않으려고요. 킹에게 일찍 숨구멍을 내주세요.',
+      aRegarder: '룩이나 퀸을 교환할 때마다 8랭크를 누가 지배하는지 물어보세요.',
+    },
+    developpement: {
+      nom: '모든 기물 꺼내기',
+      consigne:
+        '중앙에 폰 하나, 그다음 매 수 새 기물. 모두 나오고 킹이 안전해질 때까지요. 같은 기물은 두 번 두지 않아요.',
+      aRegarder:
+        '10수째에 나온 기물을 세어 보세요. 여덟이면 훌륭해요. 넷이라면 다음 시간 주제도 이거예요.',
+    },
+    colonnes: {
+      nom: '열린 파일',
+      consigne:
+        '폰이 없는 파일을 찾아 룩을 놓으세요. 그다음 두 번째 룩을 뒤에 두고 7랭크로 들어가세요.',
+      aRegarder: '폰 구조: 열린 파일이 이미 그려져 있어요. 계산할 것이 없어요.',
+    },
+    'avant-poste': {
+      nom: '전초기지',
+      consigne:
+        '상대 폰이 공격할 수 없는 앞쪽 칸을 찾아 나이트를 앉히세요. 끝까지 거기 남을 거예요.',
+      aRegarder: '상대의 뒤처진 폰 앞 칸, 그리고 상대 구조가 완전히 포기한 칸.',
+    },
+    'roi-expose': {
+      nom: '킹 공격하기',
+      consigne:
+        '공격하기 전에 공격수와 수비수를 세세요. 셋 대 둘이면 충분하고, 둘 대 셋은 절대 통하지 않아요.',
+      aRegarder: '폰 방패: 킹 앞에 칸이 열리는 순간 주제가 거기 있어요.',
+    },
+    'pion-passe': {
+      nom: '통과한 폰',
+      consigne:
+        '수가 더 많은 쪽에서 통과한 폰을 만들고, 밀고, 뒤에 룩을 두세요. 상대 것은 나이트로 막으세요.',
+      aRegarder: '퀸이 사라지면 양쪽 날개의 폰을 세세요. 더 많은 쪽이 둘 곳을 알려 줘요.',
+    },
+    'deux-faiblesses': {
+      nom: '두 약점의 원칙',
+      consigne: '첫 약점을 고정한 뒤 반대편에 두 번째 전선을 여세요. 수비는 둘 다 막을 수 없어요.',
+      aRegarder: '양쪽의 고립된 폰, 겹친 폰, 뒤처진 폰: 고정해야 할 약점이 바로 이것들이에요.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: '간결하고 현대적이에요.',
+    },
+    'pieces-rhos': {
+      note: '평면 색상, 퍼블릭 도메인.',
+    },
   },
 
   memo: {
@@ -2902,21 +3541,69 @@ export const ko: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: '기물의 가치',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: '백 랭크 메이트',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: '갇힌 기물',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: '열린 파일',
+      },
+      'avant-poste': {
+        title: '전초기지',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: '킹도 싸우는 기물이 된다',
+      },
+      opposition: {
+        title: '오포지션',
+      },
+      'regle-du-carre': {
+        title: '정사각형 규칙',
+      },
+      'pion-passe': {
+        title: '통과한 폰',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: '핀',
+      },
+      decouverte: {
+        title: '디스커버드 어택',
+      },
+      'elimination-defenseur': {
+        title: '수비수 제거',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — 배우고, 두고, 느는 체스',
+    ogTitle: 'Le Coup Parfait — 드디어 설명된 체스',
     androidApp: 'Android 앱',
+    privacy: '개인정보 처리방침',
     deleteAccount: '계정 삭제',
     installDesktop: '컴퓨터에 설치',
     about: '소개',
     admin: '관리',
     friends: '친구',
     analysis: '대국 분석',
+    sharedAnalysis: '분석된 대국',
+    listen: '과정 듣기',
     learn: '배우기',
     levelTest: '레벨 테스트',
     tier: '내 단계',
@@ -2929,17 +3616,27 @@ export const ko: Traduction = {
     credits: '출처 및 라이선스',
     editor: '포지션 편집기',
     train: '훈련',
+    study: '연구',
     studies: '연구',
     endgames: '엔드게임',
     glossary: '용어집',
+    opponents: '인공지능 상대들',
+    playFriend: '누군가와 두기',
+    playLichess: 'Lichess 플레이어와 두기',
     play: '대국',
+    local: '같은 화면',
     computer: '컴퓨터와 대국',
     computerDesc: '첫 수를 두는 사람부터 그랜드마스터까지, 단계별 상대.',
+    liveGame: '실시간 대국',
+    lesson: '수업 대국',
     watch: '대국 관전',
+    watchSomeone: '{pseudo} 님의 대국',
     forgotten: '비밀번호 찾기',
     elo: 'Elo 계산기',
+    arbitration: '심판 요약표',
     tools: '도구',
     draw: '추첨',
+    stakes: '오프닝에서 중요한 것',
     openings: '오프닝',
     more: '더보기',
     settings: '설정',
@@ -2948,8 +3645,10 @@ export const ko: Traduction = {
     duel: '퍼즐 대결',
     reset: '새 비밀번호',
     stats: '통계',
+    tournament: '대회',
     tournaments: '토너먼트',
     computerTournament: '컴퓨터와의 토너먼트',
+    verify: '주소 확인',
     vision: '보드 시야',
     lessonNotFound: '레슨을 찾을 수 없습니다',
   },
@@ -2963,31 +3662,48 @@ export const ko: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo}님이 대국을 신청했습니다',
+    unrecognisedFormat: '인식할 수 없는 형식',
     paste: '붙여넣기',
     asImage: '이미지',
     flip: '뒤집기',
     clear: '비우기',
     remove: '제거',
+    toMove: '둘 차례',
+    beforeEachMove: '매번 두기 전에',
+    except: '예외:',
+    syllabus: '과정',
     refresh: '새로 고침',
     chapter: '장',
     undo: '되돌리기',
     options: '옵션',
     seeMyTier: '내 단계 보기',
+    whichGames: '표시할 대국',
     watch: '관전',
     back: '뒤로',
     startPosition: '시작 포지션',
+    aNameAndPassword: '사용자 이름과 비밀번호',
+    freeNoEmail: '무료, 이메일 불필요',
+    playArrow: '두기 →',
     nextMove: '다음 수',
     toEnd: '끝',
     capturedPieces: '잡은 기물',
     send: '보내기',
     goDeeper: '더 알아보기',
+    service: '서비스',
     load: '불러오기',
+    mainNav: '주 메뉴',
     sections: '섹션',
     needsAccount: '계정 필요',
+    quickNav: '빠른 메뉴',
+    secondaryLinks: '기타 링크',
+    erase: '지우기',
     invitation: '초대',
+    notification: '알림',
     giveUp: '포기',
     reset: '초기화',
     analyse: '분석',
+    goPlay: '두러 가기',
+    deadLinkShort: '사용할 수 없는 링크',
     newRecord: '신기록!',
     show: '보기',
     hide: '숨기기',
@@ -3000,6 +3716,14 @@ export const ko: Traduction = {
     doorComputer: '컴퓨터와 대국하기',
     createAccount: '계정 만들기',
     community: '커뮤니티',
+    communityIntro:
+      '다른 플레이어와 함께하는 것들. 비교하고, 다시 만나고, 대국이 내 스타일에 대해 말해 주는 것을 봅니다.',
+    leaderboardBlurb:
+      '누가 어떤 실력으로 두는지. 시간 방식마다 순위가 따로 있고 퍼즐은 별도로 셉니다.',
+    friendsBlurb:
+      '내 주소록. 접속 중인 사람, 도전해 온 사람, 아직 계정이 없는 사람에게 보낼 초대 링크.',
+    statsBlurb:
+      '대국이 말해 주는 내 스타일. 성적이 가장 낮은 오프닝, 맞는 시간 방식, 잘 안 풀리는 시간대.',
     serverDown: '서버에 연결할 수 없습니다.',
     changeAvatar: '아바타 바꾸기',
     pickAvatar: '아바타 고르기',
@@ -3012,10 +3736,18 @@ export const ko: Traduction = {
     replayAnswer: '답변 다시 듣기',
     askPlaceholder: '질문을 입력하세요…',
     askAboutPosition: '이 국면에 대해 질문하기',
+    driverChessnutUsb: 'Chessnut 케이블 연결',
+    driverChessnutUsbModels: 'Air, Air+, Pro (실험적)',
+    driverMillenniumUsb: 'Millennium 케이블 연결',
+    driverMillenniumUsbModels: 'ChessLink USB 연결',
+    driverPegasusModels: '기물 유무 감지, LED 있음',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (LED 없음)',
     noBluetooth: '이 브라우저는 Bluetooth를 지원하지 않아요.',
     noHid: '이 브라우저는 WebHID를 지원하지 않아요.',
     noSerial: '이 브라우저는 Web Serial을 지원하지 않아요.',
+    noStreams: '시리얼 포트가 읽기도 쓰기도 지원하지 않습니다.',
     connectFailed: '연결할 수 없어요.',
+    gattFailed: 'GATT 연결에 실패했습니다.',
     noCardChosen: '선택한 체스판이 없어요.',
     cardDisconnected: '체스판 연결이 끊겼어요.',
     cardDisconnectedWhy: '체스판 연결이 끊겼어요: {raison}',
@@ -3049,6 +3781,8 @@ export const ko: Traduction = {
     rowNext: '줄의 나머지 보기',
     maiaDown: 'Maia에 연결할 수 없어요.',
     engineCouldntPlay: '엔진이 수를 두지 못했습니다. 다시 시도하거나 페이지를 새로 고치세요.',
+    unreadableResponse: '제공업체의 응답을 읽을 수 없습니다.',
+    noStream: '제공업체가 스트림을 보내지 않았습니다.',
     evalOverTime: '대국 중 평가의 변화',
     previousMove: '이전 수',
     seeYouSoon: '또 만나요!',
@@ -3065,6 +3799,89 @@ export const ko: Traduction = {
     askEngineConfirm: '엔진에게 최선의 수를 물어볼까요?\n\n상대에게 대국 채팅으로 알려집니다.',
   },
 
+  catalog: {
+    setStauntonHint: '1849년부터 이어진 대회 표준.',
+    setMeridaHint: '또렷한 윤곽, 작아도 잘 보여요.',
+    setAlphaHint: '군더더기 없는 묵직한 실루엣.',
+    setChessnutHint: '간결하고 현대적이에요.',
+    setFantasy: '판타지',
+    setFantasyHint: '조각 같은 입체감, 부드러운 그림자.',
+    setCeltic: '켈트',
+    setCelticHint: '매듭 무늬와 새긴 선.',
+    setSpatial: '우주',
+    setSpatialHint: '원근감 있는 미래형 모양.',
+    setRhosHint: '평면 색상, 퍼블릭 도메인.',
+    setPixelHint: '8비트 체스판에 바치는 오마주.',
+    setLetter: '글자',
+    setLetterHint: '머리글자만: 가장 읽기 쉬워요.',
+    boardAurore: '오로라',
+    boardNoyer: '호두나무',
+    boardMarbre: '대리석',
+    boardArdoise: '점판암',
+    boardMousse: '이끼',
+    boardPapier: '종이',
+    boardNeon: '네온',
+    boardSepia: '세피아',
+    matIvory: '상아',
+    matMarble: '대리석',
+    matGlass: '유리',
+    colClassic: '상아와 흑단',
+    colClassicHint: '진짜 대회용 세트의 색.',
+    colPure: '흰색과 검은색',
+    colPureHint: '가장 큰 대비, 헷갈릴 일이 없어요.',
+    colWood: '단풍나무와 호두나무',
+    colWoodHint: '따뜻한 두 가지 나무.',
+    colMarble: '대리석',
+    colMarbleHint: '차갑고 돌 같은 느낌.',
+    colTheme: '테마 따르기',
+    colThemeHint: '기물이 체스판의 색을 띠어요.',
+    colCustom: '직접 고르기',
+    colCustomHint: '두 색을 직접 골라요.',
+    careerGate: '커리어에는 계정이 필요해요',
+    careerGateWhy: '열두 개의 장과 남아 있는 진행 상황: 탭을 닫을 때 사라진다면 의미가 없겠죠.',
+    careerGain1: '별, 등급, 업적이 저장돼요',
+    careerGain2: '어떤 기기에서든 멈춘 곳부터 이어서',
+    careerGain3: '장마다 실제 실력에 맞춘 상대',
+    tourneyGate: '대회에는 계정이 필요해요',
+    tourneyGateWhy:
+      '아레나는 여러 라운드 동안 상대를 짝지어요. 대국 사이에 회원님을 찾을 수 있어야 해요.',
+    tourneyGain1: '아레나를 만들고 다른 플레이어 등록하기',
+    tourneyGain2: '라운드마다 이어지는 순위',
+    tourneyGain3: '순위표가 있는 컴퓨터 상대 1인 대회',
+    friendsGate: '친구 목록에는 계정이 필요해요',
+    friendsGateWhy: '친구는 사용자 이름으로 서로를 찾아요. 그래서 이름이 필요해요.',
+    friendsGain1: '링크 없이 클릭 한 번으로 도전',
+    friendsGain2: '누가 접속 중인지, 누가 내 수를 기다리는지 보기',
+    friendsGain3: '내 이름으로 된 초대 링크',
+    corrGate: '통신 대국에는 계정이 필요해요',
+    corrGateWhy:
+      '며칠씩 이어지는 대국은 돌아올 때마다 알아봐야 해요. 아니면 탭을 처음 닫을 때 사라져요.',
+    corrGain1: '내 속도로 여러 대국을 동시에',
+    corrGain2: '어디가 내 차례인지 알려 주는 숫자',
+    corrGain3: '수와 수 사이에 아무것도 열어 둘 필요 없음',
+    statsGate: '통계에는 계정이 필요해요',
+    statsGateWhy: '저장된 대국으로 계산해요. 계정이 없으면 어떤 대국도 주인이 없어요.',
+    statsGain1: '대국마다 정확도와 예상 레이팅',
+    statsGain2: '가장 많이 둔 오프닝과 그 성적',
+    statsGain3: '점수를 가장 많이 잃는 대국 단계',
+    studiesGate: '연구에는 계정이 필요해요',
+    studiesGateWhy: '연구는 내 것이고 다음에도 남아 있어요. 누구 것인지 알아야 해요.',
+    studiesGain1: '해설을 단 포지션을 저장하고 이어서',
+    studiesGain2: '변화수를 해설과 함께 저장',
+    dailyGate: '오늘의 도전에는 계정이 필요해요',
+    dailyGateWhy: '모두에게 같은 포지션, 하루 한 번: 연속 기록은 시간을 두고 세는 거예요.',
+    dailyGain1: '연속 일수와 최고 기록',
+    dailyGain2: '그날의 목표와 점수',
+    dailyGain3: '일반 퍼즐은 계속 자유롭고 무제한이에요',
+  },
+
+  announce: {
+    fromTeam: '팀의 한마디',
+    forYou: '나에게 온 메시지',
+    signed: '{auteur} 보냄',
+    dismiss: '메시지 닫기',
+  },
+
   admin: {
     title: '관리',
     tabTools: '도구',
@@ -3074,6 +3891,7 @@ export const ko: Traduction = {
     tryAgain: '잠시 후 다시 시도하세요.',
     serverDown: '서버에 연결할 수 없습니다.',
     modeComputer: '컴퓨터와 대국',
+    modeTournament: '대회',
     modeCorrespondence: '통신 대국',
     paceRapid: '래피드',
     paceClassical: '클래식',
@@ -3084,6 +3902,7 @@ export const ko: Traduction = {
     statusStalemate: '스테일메이트',
     filterAll: '전체',
     filterOnline: '온라인',
+    actionImpossible: '할 수 없는 작업이에요.',
     search: '찾기',
     online: '온라인',
     gamesCount: '{n}국',
@@ -3097,9 +3916,47 @@ export const ko: Traduction = {
   },
 
   parts: {
+    avatarChess: '체스',
+    avatarChessHint: '주제에 맞게, 게임의 기물입니다.',
+    avatarAnimals: '동물',
+    avatarAnimalsHint: '작게 보여도 가장 알아보기 쉽습니다.',
+    avatarCreatures: '상상의 존재',
+    avatarCreaturesHint: '상상을 좋아하는 분께.',
+    avatarNature: '자연',
+    avatarNatureHint: '단순하고 알아보기 쉽고 소박합니다.',
+    avatarObjects: '사물',
+    avatarObjectsHint: '마스코트 없이 약간의 개성.',
     checkmate: '체크메이트',
+    gains: '{n}점 이득',
+    gainsOne: '{n}점 이득',
+    loses: '{n}점 손해',
+    losesOne: '{n}점 손해',
     evenTrade: '동등한 교환',
     safeSquare: '안전한 칸',
+    withCheck: ' · 체크',
+    defaultVoice: '기본 음성',
+    systemDefaultVoice: '시스템 기본 음성',
+    neuralDown: '신경망 음성 서버가 응답하지 않습니다.',
+    engineSlow: '엔진 시작이 너무 오래 걸립니다.',
+    engineStopped: '엔진 멈춤',
+    engineNotStarted: '엔진이 시작되지 않음',
+    analysisCancelled: '분석 취소됨',
+    positionRejected: '잘못된 포지션: 엔진이 분석할 수 없습니다.',
+    iaUnreadable: '제공업체의 응답을 읽을 수 없습니다.',
+    iaNoStream: '제공업체가 스트림을 보내지 않았습니다.',
+    loading3d: '3D 불러오는 중…',
+    iaModelUnavailable: '이 모델은 내 키로 쓸 수 없습니다. 목록에서 다른 것을 고르세요.',
+    iaKeyRefused: '키가 거부되었습니다. 설정에서 확인하세요.',
+    iaOutOfCredit: '이 제공업체의 크레딧을 모두 썼습니다.',
+    iaNoSuchModel: '이 제공업체에 없는 모델입니다. 다른 것을 고르세요.',
+    iaTooMany: '연속 요청이 너무 많습니다. 몇 초 기다리세요.',
+    iaUnreachable:
+      '서비스에 연결할 수 없습니다. 내 컴퓨터에서 실행 중이라면 웹 페이지에 응답하도록 허용하세요(Ollama의 OLLAMA_ORIGINS 변수).',
+    iaTimeout: '제공업체의 응답이 너무 오래 걸렸습니다.',
+    iaPickModel: '먼저 모델을 고르세요.',
+    iaEnterKey: '먼저 키를 입력하세요.',
+    iaServerError: '제공업체에 문제가 있습니다(오류 {code}). 잠시 후 다시 시도하세요.',
+    iaNoProvider: '설정된 제공업체가 없습니다.',
   },
 
   common: {
@@ -3107,6 +3964,9 @@ export const ko: Traduction = {
     moveNumber: '{n}번째 수',
     moveNumberLower: '{n}번째 수',
     by: '작성: {nom}',
+    assistant: '도우미',
+    evaluation: '평가: {valeur}',
+    gamesShort: '{n}국',
     white: '백',
     black: '흑',
     bullet: '불릿',

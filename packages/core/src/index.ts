@@ -28,6 +28,9 @@ export * from './classify.ts'
 // Explications en langue naturelle
 export * from './explain.ts'
 
+// Les mêmes phrases, dans les langues servies par une table
+export * from './phrases.ts'
+
 // Ce qui se dit à voix haute, langue par langue
 export * from './parole.ts'
 

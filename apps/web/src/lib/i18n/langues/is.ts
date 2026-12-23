@@ -156,6 +156,25 @@ export const is: Traduction = {
 
   credits: {
     title: 'Þakkir og leyfi',
+    engines: 'Vélar og reglur',
+    datasets: 'Gögn',
+    assets: 'Myndir og hljóð',
+    libraries: 'Forritasöfn',
+    intro:
+      'Le Coup Parfait væri ekki til án frjálsrar vinnu annarra. Allt hér að neðan er notað samkvæmt leyfi sínu, og þessi síða er hluti af því: nokkur leyfanna krefjast þess að höfunda sé getið.',
+    licenceTitle: 'Leyfi Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait er gefið út undir',
+    licenceStrong: 'GNU Affero General Public License v3 eða nýrri',
+    licenceAfter:
+      '. Valið er engin tilviljun: Stockfish er undir GPL og hvert verk sem inniheldur það þarf samhæft leyfi. AGPL bætir við ákvæði sem skiptir sköpum fyrir netþjónustu: sá sem hýsir breytta útgáfu verður að birta frumkóðann.',
+    licenceConcretely:
+      'Í reynd: þú mátt nota það, breyta því, hýsa það fyrir vini og dreifa því. Eina skyldan er að leyfa næstu að gera hið sama.',
+    nonCommercialBefore: 'Taflmannasett með leyfinu',
+    nonCommercialAfter:
+      '(ekki í hagnaðarskyni) voru viljandi skilin eftir, þótt falleg séu: ákvæðið myndi gera frjálsa dreifingu ómögulega.',
+    moreAboutProject: 'Meira um verkefnið',
+    by: 'eftir {auteur}',
+    librariesCount: 'Forritasöfn í appinu: {n}.',
   },
 
   play: {
@@ -573,15 +592,19 @@ export const is: Traduction = {
 
   myGames: {
     yourUsernameOn: 'nafnið þitt á {service}',
+    usernameOn: 'Notandanafn á {service}',
     vsComputer: 'Gegn tölvunni',
+    local: 'Tvö við sama skjá',
     vsSomeone: 'Gegn öðrum',
     won: 'Sigur',
     lost: 'Tap',
     title: 'Skákirnar þínar',
+    hint: 'Skákirnar sem þú tefldir hér. Einn smellur hleður skákinni og þá er bara að ræsa greininguna.',
     collapse: 'Fella listann saman',
     versus: 'gegn: {nom}',
     someOpponent: 'óþekktur',
     level: '· stig {n}',
+    showOthers: 'Sýna hinar skákirnar: {n}',
   },
 
   moveReport: {
@@ -683,6 +706,7 @@ export const is: Traduction = {
     firstMove: 'Fyrsti leikur (Home)',
     previousArrow: 'Fyrri leikur (vinstri ör)',
     nextArrow: 'Næsti leikur (hægri ör)',
+    lastMove: 'Síðasti leikur (End)',
   },
 
   gate: {
@@ -756,8 +780,59 @@ export const is: Traduction = {
   },
 
   confidentialite: {
+    title: 'Persónuverndarstefna',
+    intro:
+      'Hvað Le Coup Parfait veit um þig, hvers vegna, hve lengi og hvernig öllu er eytt. Engar auglýsingar, engar mælingar á heimsóknum, engin endursala: ekkert af þessu er hér.',
+    updated: 'Uppfært: {date}',
+    whoTitle: 'Hver ber ábyrgð',
+    who: 'Þessi vefur er uppsetning á Le Coup Parfait, sem er frjáls hugbúnaður. Umsjónaraðili hans rekur hann og hefur einn aðgang að þjóninum og gagnagrunninum.',
+    contact: 'Spurningar um gögnin þín: {contact}.',
+    contactUnknown: 'Ef þú hefur spurningar um gögnin þín skaltu skrifa umsjónaraðila þessa vefs.',
+    withoutAccountTitle: 'Án aðgangs',
+    withoutAccount:
+      'Þú getur teflt, lært og greint án aðgangs. Stillingar og framfarir eru þá í vafranum þínum: þjónninn sér þær ekki. Ein vefkaka er vistuð, fyrir tungumálið, svo skilaboð þjónsins séu á réttu máli (eitt ár).',
+    accountTitle: 'Með aðgangi',
+    accountPublic:
+      'Notandanafn, auðkennismynd, stig, tölfræði og nýlegar skákir. Þetta er opinbert: þannig virkar stigalisti.',
+    accountPassword: 'Tætigildi (hash) lykilorðsins, aldrei lykilorðið sjálft.',
+    accountGoogle:
+      'Ef þú skráir þig inn með Google: auðkenni Google-reikningsins og netfangið ef það er staðfest. Google fær á móti að vita að þú skráir þig inn á Le Coup Parfait.',
+    accountEmail:
+      'Netfangið þitt ef þú gefur það upp: það er aðeins notað til að endurheimta lykilorðið.',
+    accountProgress:
+      'Skákirnar þínar, framfarir (kennslustundir, þrautir, ferill, áskorun dagsins), vistaðar greiningar og rannsóknir, reikningar sem þjálfarinn fylgist með, vinir þínir og áskoranir.',
+    accountSessions:
+      'Innskráningar þínar með nafni vafrans svo þú þekkir tækin þín, og vefkakan sem heldur þér inni (30 dagar).',
     notificationsTitle: 'Tilkynningar',
+    notifications:
+      'Ef þú kveikir á þeim er tækið skráð með tímabeltinu þínu svo daglega áminningin berist á réttum tíma. Í vafra er innihaldið dulkóðað fyrir hann einan: Google, Mozilla eða Apple koma því áfram án þess að geta lesið það. Í Android-forritinu fer það um Firebase Cloud Messaging frá Google, sem getur lesið titil og texta, til dæmis „Einhver býður þér í skák“. „Hætta að fá þær“ eyðir skráningunni.',
+    outsideTitle: 'Hvað fer út af þjóninum',
+    outsideTablebase:
+      'Endatöfl með sjö mönnum eða færri: aðeins staðan er send í endataflagrunna Lichess.',
+    outsideImport:
+      'Að flytja inn skákir: notandanafnið sem þú slærð inn er sent til chess.com eða Lichess.',
+    outsideLichess:
+      'Að tefla á Lichess ef þú tengir reikninginn: vafrinn talar beint við Lichess, sem sér skákirnar þínar og IP-töluna. Heimildin er áfram í tækinu þínu og berst aldrei þessum þjóni. „Aftengja“ afturkallar hana.',
+    outsideCoach:
+      'Þjálfarinn ef þú leyfir honum að fylgjast með reikningi: notandanafn þitt á Chess.com eða Lichess er geymt hér og þjónninn okkar les skákirnar þínar þar reglulega þar til þú stöðvar það.',
+    outsideAi:
+      'Gervigreindaraðstoðin ef þú setur hana upp: staðan eða leikirnir, greiningin og spurningin fara til þess þjónustuaðila sem þú velur (OpenAI, Anthropic, Google, Mistral, OVHcloud…), án nafna skákmanna. Lykillinn þinn, ef hans er þörf, fer um þennan þjón sem hvorki geymir hann né skrifar í skrá. Vafrinn kallar beint á staðbundið líkan eins og Ollama.',
+    outsideEmail: 'Tölvupóstur til að endurheimta lykilorð, á netfangið þitt.',
+    outsideVoice:
+      'Talgerving vafrans getur notað netþjónustu, eftir kerfinu þínu. Eigin rödd þjónsins er áfram á þjóninum.',
+    outsideNothingElse:
+      'Ekkert annað: ekkert letur, engin skrifta og engin mynd er sótt af öðrum vef.',
+    chatTitle: 'Spjallið í skákum',
+    chat: 'Skilaboð í lifandi skák eru aðeins geymd á meðan á henni stendur. Ef þú tilkynnir skilaboð eru þau vistuð með notandanafni höfundar svo umsjónaraðilinn geti lesið þau, og þeim eytt eftir í mesta lagi 90 daga. Þeir sem þú lokar á eru geymdir í vafranum þínum.',
+    retentionTitle: 'Hve lengi',
+    retention:
+      'Gögnin eru geymd á meðan aðgangurinn er til. Innskráningar renna út eftir 30 daga. Gagnagrunnurinn er afritaður daglega og hvert afrit geymt í 14 daga: eydd gögn eru því alveg horfin eftir tvær vikur.',
     deleteTitle: 'Eyða aðganginum þínum',
+    delete:
+      'Þú getur eytt aðganginum hvenær sem er, í prófílnum eða á sérstakri síðu, í forritinu og í vafranum. Öllu sem er aðeins þitt er eytt. Skákirnar þínar, sem andstæðingarnir eiga líka, standa áfram undir nafnlausu heiti og ekkert bendir á þig.',
+    rightsTitle: 'Réttindi þín',
+    rights:
+      'Þú getur beðið um afrit af gögnunum þínum, leiðréttingu eða eyðingu með því að skrifa á tengiliðinn hér að ofan. Ef þú ert ósammála geturðu líka leitað til persónuverndar.',
   },
 
   horsLigne: {
@@ -822,6 +897,26 @@ export const is: Traduction = {
     accountWorks: 'Reikningurinn virkar: aðeins á eftir að staðfesta netfangið.',
   },
 
+  stakesList: {
+    pageIntro:
+      'Byrjanir ({n}) skýrðar út frá markmiði en ekki afbrigðum: hugmyndin, peðastaðan, áætlun beggja og gildran í fyrstu tíu leikjunum.',
+    afterE4: 'Eftir 1.e4',
+    afterE4Sub: 'Miðborðið tekið strax, og sex leiðir til að svara.',
+    afterD4: 'Eftir 1.d4',
+    afterD4Sub: 'Hægara, lokaðra, með áætlanir til þrjátíu leikja.',
+    noCentrePawn: 'Ekkert peð á miðborðinu',
+    noCentrePawnSub: 'Enski leikurinn og Réti: miðborðinu er stýrt úr fjarlægð með mönnum.',
+    title: 'Um hvað byrjanir snúast',
+    intro:
+      'Engin afbrigði til að læra utan að. Tíu leikir af fræðum gagnast ekki ef þú veist ekki hvað þú vilt í þeim ellefta, og mótherjinn yfirgefur bókina nær alltaf í þeim fjórða. Eftir stendur áætlunin: þrjár setningar á byrjun, og hún gildir alla skákina.',
+    searchPlaceholder: 'Leita að byrjun, ECO-kóða, gildru…',
+    searchAria: 'Leita í byrjanaspjöldum',
+    noMatch:
+      'Ekkert spjald passar við „{recherche}“. Könnuðurinn þekkir allar 3.810 nefndar byrjanir.',
+    explorerNote:
+      'Er byrjunin þín ekki hér? Könnuðurinn þekkir 3.810, ber kennsl á þær þótt leikjaröð breytist og sýnir tölfræði eftir styrkleika.',
+  },
+
   game: {
     timeLeftOf: 'Tími eftir hjá {nom}',
     writesToYou: '{nom} skrifar þér',
@@ -873,6 +968,7 @@ export const is: Traduction = {
       rewindMate: 'Til baka fyrir mátið',
       rewindMateHint:
         'Tapið telur áfram. Tefldu lokin aftur og sjáðu hvað hefði mátt gera. „Taka til baka“ fer lengra aftur.',
+      pgnEvent: 'Skák á Le Coup Parfait',
       seanceTheme: 'Þema æfingar',
       seanceNever:
         'Þemað kom ekki fyrir í þessari skák. Það gerist: prófaðu sömu æfingu í annarri.',
@@ -1235,6 +1331,12 @@ export const is: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'eftir skákstigum þínum',
+      puzzle: 'áætlað út frá þrautastigum þínum',
+      test: 'eftir stöðuprófinu þínu',
+      declare: 'eftir því sem þú gafst upp við skráningu',
+    },
     title: 'Þrepið þitt',
     intro:
       'Námsefnið, ekki raðað eftir köflum heldur eftir því sem kostar þig flest stig á þínu getustigi. Ekkert nýtt að læra hér, aðeins röðin.',
@@ -1258,6 +1360,7 @@ export const is: Traduction = {
     bestReturn: 'Það sem skilar mestu núna',
     tierNamed: 'Þrep',
     eloAndAbove: '{min} Elo og yfir',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} atriði, eftir ávinningi',
     practise: 'Í framkvæmd',
     practiseHint:
@@ -1272,6 +1375,7 @@ export const is: Traduction = {
     inGameSpeed: '({cadence}, skákir: {parties})',
     inGameSpeedOne: '({cadence}, skákir: {parties})',
     provisionalLeft: '— enn til bráðabirgða: minnst {n} skákir í viðbót',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1769,6 +1873,18 @@ export const is: Traduction = {
     otherQuests: 'Sjá hin verkefnin: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Hlusta á hvað er í húfi: {nom}',
+    forWhite: 'fyrir hvítan',
+    forBlack: 'fyrir svartan',
+    whitePlan: 'Áætlun hvíts',
+    blackPlan: 'Áætlun svarts',
+    structure: 'Uppbyggingin',
+    trap: 'Gildran',
+    guidedLesson: 'Kennslustund með leiðsögn',
+    seeOnBoard: 'Sjá á borðinu',
+  },
+
   errors: {
     somethingWrong: 'Eitthvað fór úrskeiðis',
     somethingWrongHint:
@@ -1799,12 +1915,16 @@ export const is: Traduction = {
     none: 'Enginn vettvangur',
     noneSignedIn: 'Búðu einn til: hann hefst eftir fimm mínútur, svo hinir nái að koma.',
     noneSignedOut: 'Skráðu þig inn til að búa til einn.',
+    footer:
+      'Leikvangur þarf fjölmenni: með þremur er hann biðstofa í dulargervi. Láttu vini vita áður en þú opnar einn.',
   },
 
   openings: {
+    englishName: 'Enskt heiti: {nom}',
     movesCount: 'leikir: {n}',
     movesCountOne: 'leikir: {n}',
     gamesCount: 'Skákir: {n}',
+    moveGames: '{coup}, skákir: {n}',
     title: 'Byrjanir',
     whiteWins: 'Hvítur',
     blackWins: 'Svartur',
@@ -1813,14 +1933,29 @@ export const is: Traduction = {
     bothColoursAfter:
       '— þetta er námsborð, enginn svarar. Farðu leik fyrir leik og sjáðu hvert hver grein leiðir.',
     stakesLink: 'Um hvað félagsbyrjanirnar {n} snúast',
+    exactlyListed: 'Staðan er skráð nákvæmlega.',
+    lastKnown: 'Síðasta þekkta staða í leik {n}. Þú ert utan fræðanna.',
+    startHint:
+      'Leiktu fyrsta leik á borðinu eða veldu byrjun af listanum. Hver grein ber heiti og kóða: þú sérð byrjunina skýrast.',
     unlisted: 'Þessi staða er ekki skráð. Leiktu þekktan leik eða veldu byrjun.',
     continuations: 'Fræðileg framhöld',
     searchOpening: 'Leita að byrjun eða ECO-kóða…',
+    searchAria: 'Leita að byrjun',
     searchTitle: 'Leita að byrjun',
+    searchHint:
+      'Sláðu inn heiti (Sikileyjarvörn, frönsk vörn, drottningarbragð) eða veldu ECO-bindi að ofan.',
+    datasetNote: 'Gögn {source}, í almannaeigu (CC0).',
     bandBeginner: 'Byrjandi',
     bandClub: 'Félag',
     bandStrong: 'Sterkir',
     whatIsPlayed: 'Það sem er leikið hér',
+    coverageBefore: 'Tölfræðin nær yfir fyrstu leikina:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Eftir það er hver staða of sjaldgæf til að hlutfall segi nokkuð.',
+    tooRare:
+      'Færri en fjörutíu skákir á þessu stigi úr þessari stöðu: of fáar til að segja nokkuð heiðarlegt. Þú ert utan alfaraleiðar.',
+    footer:
+      'Skákir: {parties} · leikur {coup} af {total} · seinna hlutfallið er árangur þess sem á leik, jafntefli gildir hálft stig.',
   },
 
   career: {
@@ -1901,6 +2036,7 @@ export const is: Traduction = {
     ratedSuffix: ' · til stiga',
     join: 'Taka þátt',
     deleteGame: 'Eyða þessari skák',
+    expired: 'útrunnið',
     expiresIn: 'rennur út eftir {temps}',
     online: 'Á netinu',
     offline: 'Ótengd(ur)',
@@ -1931,6 +2067,9 @@ export const is: Traduction = {
     unavailable: 'Prófíll ekki í boði',
     addressConfirmed: 'Staðfest netfang: {adresse}',
     eloAndPeak: 'Elo {elo} · hæst {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} J',
+    lossesShort: '{n} T',
     statistics: 'Tölfræði',
     weaknesses: 'Til að æfa',
     memberSinceDate: 'Meðlimur síðan {date}',
@@ -2172,6 +2311,7 @@ export const is: Traduction = {
     neuralUnavailable: 'Eðlilega röddin er ekki tiltæk: rödd tækisins talar.',
     language: 'Tungumál',
     languageHint: 'Tungumál viðmótsins. Kennsla og skýringar eru á frönsku eða ensku.',
+    languageGroupLabel: 'Tungumál viðmóts',
     languageCoverage:
       'Franska og enska eru fullkláruð. Í öðrum málum birtist það sem vantar á ensku.',
     account: 'Aðgangur',
@@ -2182,6 +2322,7 @@ export const is: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, autt',
     pieces: {
       wp: 'Hvítt peð',
       wn: 'Hvítur riddari',
@@ -2222,6 +2363,8 @@ export const is: Traduction = {
     pieceRook: 'Hrókur',
     pieceBishop: 'Biskup',
     pieceKnight: 'Riddari',
+    pieceKing: 'Kóngur',
+    piecePawn: 'Peð',
     disconnect: 'Aftengja',
     upsideDown: 'Borðið snýr öfugt: tekið er tillit til þess, breyttu engu.',
     noLeds: 'Borðið hefur engin ljós: reitirnir sem þarf að laga eru taldir upp hér.',
@@ -2254,6 +2397,7 @@ export const is: Traduction = {
     seeTheMap: 'Skoða kortið',
     hello: 'Hæ {pseudo}',
     startCareer: 'Hefja ferilinn þinn',
+    reviewPath: 'Líta yfir farinn veg',
     start: 'Byrja',
     analyseAGame: 'Greina skák',
   },
@@ -2290,6 +2434,7 @@ export const is: Traduction = {
     daysOne: '{n} dagur',
     alsoForYou: 'Líka fyrir þig',
     reviewLastGame: 'Fara yfir síðustu skákina',
+    reviewLastGameAgainst: 'Fara yfir skákina gegn: {adversaire}',
   },
 
   daily: {
@@ -2462,7 +2607,44 @@ export const is: Traduction = {
   },
 
   about: {
+    licence: 'Frjáls hugbúnaður · AGPL-3.0',
+    title: 'Um Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait er skákvettvangur gerður til að',
+    whatStrong: 'læra',
+    whatAfter:
+      ', ekki aðeins til að tefla. Munurinn er einn: þegar þú gerir mistök sýnir tólið ekki bara tölu heldur segir þér hverju þú misstir af, með orðum skákmanna.',
+    freeTitle: 'Af hverju það er ókeypis',
+    free1:
+      'Af því að ekkert hér er dýrt. Vélin, Stockfish, er frjáls og ókeypis. Gögn um byrjanir og þrautir eru almannaeign, gjöf frá Lichess. Menn og hljóð eru með frjálsum leyfum. Röddin kemur úr frjálsu líkani á þessum þjóni eða úr stýrikerfinu þínu: hvorugt fer um greidda þjónustu.',
+    free2:
+      'Eftir stendur aðeins hýsingin, og forritið er gert fyrir hóflega vél. Því er engin greidd virkni, engin áskrift, engin dagleg mörk, og ekkert slíkt er á döfinni.',
+    dataTitle: 'Hvað verður um gögnin þín',
+    data1:
+      'Engin rakning, engar auglýsingar, engin mæling á heimsóknum. Letrið kemur af þessum þjóni, einmitt svo IP-talan þín fari ekki annað. Það sem fer samt út, og aðeins þegar þú notar það (endatöfl í töflur Lichess, innflutningur skáka, gervigreindaraðstoð, tilkynningar), er útskýrt í persónuverndarstefnunni.',
+    data2:
+      'Stillingarnar þínar eru í vafranum. Ef þú stofnar reikning geymum við notandanafn, tætigildi lykilorðs, stig, skákir og framvindu. Netfang er valfrjálst og aðeins til að endurheimta gleymt lykilorð. Þú getur eytt reikningnum hvenær sem er.',
+    privacyLink: 'Lesa persónuverndarstefnuna',
     howTitle: 'Hvernig þetta virkar',
+    how1: 'Tvær vélar vinna saman. Í vafranum gefur WebAssembly-útgáfa af Stockfish álit strax eftir hvern leik, án þess að senda neitt. Á þjóninum keyrir önnur útgáfa á fullu afli fyrir heildargreiningu skáka.',
+    how2Before: 'Skýringarnar koma ekki úr mállíkani heldur frá',
+    how2Strong: 'rúmfræðilegum greini',
+    how2After:
+      'sem var skrifaður fyrir þetta verkefni: hann þekkir á borðinu gaffla, leppanir, teina, frípeð og framverði, um fjörutíu stef, og skrifar út frá þeim. Þess vegna er alltaf hægt að sannreyna orð hans á borðinu, og sama staða gefur alltaf sömu skýringu.',
+    selfHostTitle: 'Settu það upp heima',
+    selfHostBefore:
+      'Kóðinn er með AGPL-leyfi. Þú getur sótt hann, breytt honum og keyrt heima: ein skipun,',
+    selfHostAfter:
+      'nægir. Þannig er það raunar hugsað: eigin uppsetning fyrir þig og vini þína, engum háð.',
+    numbersTitle: 'Í tölum',
+    openings: 'nefndar byrjanir',
+    puzzles: 'taktískar þrautir',
+    lessons: 'kennslustundir með leiðsögn',
+    levels: 'styrkleikar mótherja',
+    personalities: 'persónuleikar, hver með sinn stíl',
+    chapters: 'kaflar ferilsins',
+    words: 'orð skýrð á mannamáli',
+    tablebases: 'menn: fullkomin endatöfl',
+    credits: 'Höfundar og leyfi þess sem notað er',
   },
 
   lesson: {
@@ -2499,6 +2681,11 @@ export const is: Traduction = {
     revisionBadge: 'Upprifjun',
     revisionSilent: 'Þjálfarinn þegir. Tefldu afbrigðið eftir minni.',
     revisionWatch: 'Fylgstu með: þessi leikur gerist sjálfur.',
+  },
+
+  lessonNew: {
+    appendixHeading: 'Viðauki',
+    appendixInline: 'viðauki',
   },
 
   lessonExtra: {
@@ -2574,6 +2761,7 @@ export const is: Traduction = {
     abandon: 'Hætta í þessu móti',
     playThisGame: 'Tefla þessa skák',
     results: 'Úrslit',
+    simulatedTitle: 'Úrslit dregin eftir stigamun; skákin var ekki tefld.',
     simulated: 'hermt',
   },
 
@@ -2655,6 +2843,8 @@ export const is: Traduction = {
     registered: 'Skráning komin. Vettvangurinn hefst á áætluðum tíma.',
     takeABreak: 'Taka hlé',
     paused: 'Í hléi. Stigin þín haldast.',
+    scoring:
+      'Tvö stig fyrir sigur, eitt fyrir jafntefli. Frá öðrum sigri í röð tvöfaldast stigin: þannig má vinna leikvanginn allt til loka.',
   },
 
   watch: {
@@ -2690,13 +2880,32 @@ export const is: Traduction = {
     readOnly: '. Aðeins til skoðunar: þú getur ekki leikið fyrir aðra.',
   },
 
+  entetes: {
+    tournois: 'Gegn tölvunni strax, eða á leikvangi með þeim sem eru á netinu.',
+  },
+
   tools: {
+    clockBlurb:
+      'Tvær klukkur, viðbótartími, og hvort um sig snertir sína hlið eftir leik. Tengd rafrænu borði skrifar hún skákina.',
+    eloBlurb:
+      'Stigin þín, K-stuðull, skákir: hvað mótið gefur eða kostar, og frammistaðan. Eftir formúlu FIDE.',
     drawTitle: 'Hlutkesti',
+    drawBlurb: 'Hver fær hvítt, hver mætir hverjum, í hvaða röð. Dráttur sem allir sjá.',
     arbiterTitle: 'Minnisblað skákdómara',
+    arbiterBlurb:
+      'Snertur maður, ólöglegur leikur, fall, krafa um jafntefli: hvað segja reglur FIDE, á einni síðu.',
+    intro:
+      'Það sem nýtist í kringum borðið: með skák þar sem teflt er með alvöru mönnum, augliti til auglitis.',
   },
 
   community: {
     title: 'Samfélag',
+    leaderboardBlurb:
+      'Hverjir tefla hér og á hvaða stigi. Hver umhugsunartími á sinn lista og þrautir teljast sér.',
+    statsBlurb:
+      'Hvað skákirnar segja um þig: slakasta byrjunin, tíminn sem hentar þér, stundin þegar illa gengur.',
+    intro:
+      'Aðrir skákmenn og það sem þú gerir með þeim: bera þig saman, finna hvert annað og sjá hvað skákirnar segja um taflmennsku þína.',
   },
 
   misc: {
@@ -2707,6 +2916,7 @@ export const is: Traduction = {
     alsoIn: 'Einnig í {rubrique}',
     glossaryNotOurWord: 'Við notum ekki orðið „{mot}“ hér. Það sem þú leitar að heitir {termes}.',
     glossaryNoMatch: 'Ekkert hugtak passar við „{mot}“.',
+    loading3d: 'Hleð 3D…',
     exitFullscreen: 'Hætta í öllum skjánum',
     fullscreen: 'Allur skjárinn',
     dailyQuest: 'Verkefni dagsins',
@@ -2745,16 +2955,20 @@ export const is: Traduction = {
     undetailed: 'án sundurliðunar',
     footer:
       'Le Coup Parfait – frjáls hugbúnaður með leyfinu AGPL-3.0. Engar auglýsingar, engin rakning, engin sala gagna.',
+    wholeSection: 'allur hlutinn, í stóru',
   },
 
   quests: {
     left: 'Verkefni eftir í dag: {n}.',
     leftOne: 'Verkefni eftir í dag: {n}.',
+    doneToast: 'Stig: +{xp}',
+    doneToastStreak: 'Stig: +{xp} · runa: {jours}',
     daily: 'Leysa áskorun dagsins',
     dailyAction: 'Finna leikinn',
     play: 'Tefla skák',
     win: 'Vinna skák',
     threePuzzles: 'Leysa 3 þrautir í röð',
+    threePuzzlesDetail: 'þrjár leystar sama dag',
     solvePuzzles: 'Leysa þrautir',
   },
 
@@ -2764,6 +2978,7 @@ export const is: Traduction = {
     lastMoveSecondsAgo: 'síðasti leikur fyrir {n} sek.',
     lastMoveMinutesAgo: 'síðasti leikur fyrir {n} mín.',
     readMore: 'Lesa meira',
+    wholeSection: 'allur hlutinn, í stóru',
     installTitle: 'Setja upp Le Coup Parfait',
     installIos:
       'Ýttu á deilihnappinn og svo „Bæta á heimaskjá“. Það opnar líka fyrir tilkynningar á iPhone.',
@@ -2832,10 +3047,70 @@ export const is: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Ekki er hægt að eyða stjórnandareikningi héðan.',
+    deleteAccountWrongName: 'Notandanafnið stemmir ekki.',
+    deleteAccountWrongPassword: 'Rangt lykilorð.',
+    unreadable: 'Ólæsileg beiðni.',
+    signInRequired: 'Innskráningar er krafist.',
+    notFound: 'Fannst ekki.',
+    unavailable: 'Ekki tiltækt.',
+    actionFailed: 'Aðgerð ekki möguleg.',
+    saveFailed: 'Ekki hægt að vista.',
+    accountNotFound: 'Reikningur fannst ekki.',
     passwordTooShort: 'Lykilorðið er of stutt (minnst 8 stafir).',
+    gameNotFoundOrRated: 'Skák fannst ekki eða er til stiga: slíkri skák er ekki hægt að eyða.',
+    noMoveToAnalyse: 'Enginn leikur til að greina.',
+    gameTooLongAnalysis: 'Skákin er of löng (mest 300 hálfleikir).',
+    tooManyRequests: 'Of margar beiðnir. Reyndu aftur eftir nokkrar mínútur.',
+    tooManyResends: 'Of margar endursendingar. Reyndu aftur eftir nokkrar mínútur.',
+    tooManyAttempts: 'Of margar tilraunir. Reyndu aftur eftir nokkrar mínútur.',
+    tooManyInvites: 'Of mörg boð send. Reyndu aftur eftir nokkrar mínútur.',
+    noAddressOnFile: 'Ekkert netfang skráð.',
+    noMailYet: 'Þessi þjónn sendir ekki póst enn.',
+    nameAndPasswordRequired: 'Notandanafn og lykilorð þarf.',
+    accountsDown: 'Reikningaþjónustan er ekki tiltæk. Þú getur teflt áfram án reiknings.',
+    leaderboardDown: 'Stigataflan er ekki tiltæk í augnablikinu.',
     gameNotFound: 'Skákin fannst ekki.',
+    notYourTurn: 'Þú átt ekki leik.',
     illegalMove: 'Ólöglegur leikur.',
+    gameFinished: 'Þessari skák er lokið.',
+    gameCorrupt: 'Ekki er lengur hægt að lesa þessa skák: vistaðir leikir eru ólæsilegir.',
+    gameChanged: 'Skákin breyttist í millitíðinni. Endurhladdu henni áður en þú leikur.',
+    friendUnknownUser: 'Enginn heitir þetta hér.',
+    friendSelf: 'Erfitt er að vingast við sjálfan sig.',
+    friendAlready: 'Þið eruð þegar tengd.',
+    analysisRefused: 'Greiningarþjónninn hafnaði beiðninni.',
+    analysisTimeout: 'Greiningin féll á tíma.',
+    analysisUnreachable:
+      'Ekki næst í greiningarþjóninn. Greiningin heldur áfram í vafranum, með minni dýpt.',
+    verifyLinkExpired: 'Tengillinn er útrunninn. Biddu um nýjan á prófílnum.',
+    verifyLinkUnknown: 'Tengillinn á ekki við neitt. Kannski hefur hann þegar verið notaður.',
+    providerRefused: 'Þjónustuaðilinn hafnaði beiðninni.',
+    notInYourList: 'Þessi manneskja er ekki meðal tengiliða þinna.',
+    playerNotFound: 'Skákmaður fannst ekki.',
+    dailyUnavailable: 'Áskorun dagsins er ekki tiltæk.',
     noPuzzle: 'Þrautirnar koma aftur bráðum. Reyndu eftir smástund.',
+    pickAName: 'Veldu notandanafn.',
+    inviteMatchesNobody: 'Þessi boðstengill er ekki í eigu neins.',
+    gameNotSaved: 'Skák ekki vistuð.',
+    challengeGoneOrExpired: 'Áskorun fannst ekki eða er útrunnin.',
+    challengeNotFound: 'Áskorun fannst ekki.',
+    chapterNotFound: 'Kafli fannst ekki.',
+    studyNotFound: 'Rannsókn fannst ekki.',
+    requestTooLarge: 'Beiðnin er of stór.',
+    invalidName: 'Ógilt nafn: aðeins stafir, tölur, bandstrik og undirstrik.',
+    directoryDown: 'Skráin er ekki tiltæk.',
+    gameServerDown: 'Ekki næst í leikjaþjóninn.',
+    pushFailed: 'Sending mistókst. Athugaðu tilkynningar í stillingum símans.',
+    notificationsUnconfigured: 'Tilkynningar eru ekki stilltar á þessum þjóni.',
+    deviceNotSubscribed: 'Þetta tæki er ekki skráð.',
+    gameTooLong: 'Skákin er of löng.',
+    profilesDown: 'Prófílþjónustan er ekki tiltæk.',
+    puzzlesDown: 'Þrautaþjónustan er ekki tiltæk.',
+    statsUnavailable: 'Tölfræði ekki tiltæk.',
+    tournamentNotFound: 'Mót fannst ekki.',
+    tournamentGoneOrOver: 'Mót fannst ekki eða er lokið.',
+    neuralVoiceUnavailable: 'Taugarödd ekki tiltæk.',
   },
 
   motifs: {
@@ -2914,14 +3189,390 @@ export const is: Traduction = {
 
   niveaux: {
     debutant: 'Byrjandi',
+    apprenti: 'Lærlingur',
     club: 'Félag',
     confirme: 'Lengra komnir',
     fort: 'Sterkir',
+    expert: 'Sérfræðingur',
+  },
+
+  rangs: {
+    poulain: 'Folald',
+    cavale: 'Fákur',
+    eclaireur: 'Njósnari',
+    francTireur: 'Leyniskytta',
+    stratege: 'Herstjórnandi',
+    maitre: 'Meistari Fáksins',
+  },
+
+  axes: {
+    capture: {
+      attire: 'að drepa menn',
+      repousse: 'að láta dráp fram hjá sér fara',
+    },
+    check: {
+      attire: 'að skáka',
+      repousse: 'að forðast skákir',
+    },
+    pawnPush: {
+      attire: 'að ýta peðunum fram',
+      repousse: 'að halda peðunum á sínum stað',
+    },
+    development: {
+      attire: 'að koma mönnum út',
+      repousse: 'að vanrækja liðsskipan',
+    },
+    sacrifice: {
+      attire: 'að fórna liði',
+      repousse: 'að hafna öllum fórnum',
+    },
+    quiet: {
+      attire: 'að leika rólega leiki',
+      repousse: 'að vera aldrei til friðs',
+    },
   },
 
   arbitrage: {
+    title: 'Minnisblað skákstjóra',
+    intro:
+      'Aðstæður sem koma upp á mótum og það sem skáklög FIDE, útgáfa 2023, segja um þær. Mótsreglur geta skýrt einstök atriði: þær ganga fyrir. Ef vafi leikur á, stöðvaðu klukkurnar og kallaðu á skákdómarann.',
+    sections: 'Kaflar',
+    disclaimer:
+      'Samantekt, ekki opinberi textinn: gildandi skáklög FIDE ráða, og hvert mót getur bætt við eigin ákvæðum.',
+    paceSlow: 'Löng',
     paceRapid: 'Atskák',
     paceBlitz: 'Hraðskák',
+    'touche-joue': {
+      titre: 'Snertur maður',
+      p1: 'Manni sem snertur er viljandi verður að leika ef hann er þinn og drepa hann ef hann er andstæðingsins, svo framarlega sem löglegur leikur leyfir það.',
+      p2: 'Til að laga mann á reitnum segirðu „laga“ áður en þú snertir hann, og aðeins þegar þú átt leik.',
+      p3: 'Leik er leikið þegar manninum er sleppt á reitnum og honum lokið þegar ýtt er á klukkuna. Þar á milli verður ekki aftur snúið.',
+      p4: 'Við hrókun snertirðu kónginn fyrst, eða kóng og hrók samtímis. Ef þú snertir hrókinn fyrst geturðu ekki hrókað með honum í þeim leik: þú verður að leika honum.',
+      p5: 'Leikið er með annarri hendi og sama hönd ýtir á klukkuna.',
+    },
+    'coup-illegal': {
+      titre: 'Ólöglegur leikur',
+      p1: 'Kóngur skilinn eftir í skák, maður utan línu sinnar, óleyfileg hrókun, gleymd uppvakning: farið er aftur í stöðuna á undan og reglan um snertan mann gildir.',
+      p2: 'Fyrsti ólöglegi leikurinn sem er lokið: tvær mínútur til andstæðingsins. Annar hjá sama skákmanni: tapað, eða jafntefli ef andstæðingurinn getur ekki mátað.',
+      p3: 'Um leið og það sést, jafnvel nokkrum leikjum síðar: farið er aftur í stöðuna á undan honum.',
+      p4: 'Aðeins á meðan andstæðingurinn hefur ekki leikið næsta leik. Eftir það stendur ólöglegi leikurinn og skákin heldur áfram.',
+      p5: 'Kóngurinn er aldrei drepinn: að drepa hann er ólöglegur leikur, ekki sigur.',
+      p6: 'Að tefla með báðum höndum eða ýta á klukkuna án þess að leika er refsivert eins og ólöglegur leikur.',
+    },
+    pendule: {
+      titre: 'Klukka og fall',
+      p1: 'Fallin á tíma, skákin töpuð, nema andstæðingurinn geti ekki mátað með neinni röð löglegra leikja: jafntefli.',
+      p2: 'Dómarinn staðfestir fallið og tilkynnir það.',
+      p3: 'Ef ekki er dómari við hvert borð þarf skákmaðurinn að gera kröfu; dómarinn bendir ekki á það.',
+      p4: 'Báðir fallnir og ekki vitað hvor var á undan: jafntefli í síðasta tímabili, og alltaf í atskák og hraðskák.',
+      p5: 'Ekki er ýtt á klukkuna fyrir leik, fingri ekki haldið á henni, henni ekki lyft og ekki slegið í hana.',
+      p6: 'Til að kalla á dómarann eru báðar klukkur stöðvaðar. Engin önnur ástæða leyfir það.',
+    },
+    nulle: {
+      titre: 'Jafntefli: bjóða, krefjast, staðfesta',
+      p1: 'Jafntefli er boðið eftir eigin leik og áður en ýtt er á klukkuna. Andstæðingurinn þiggur með orðum, hafnar með leik. Síendurtekin boð trufla og eru refsiverð.',
+      p2: 'Þreföld endurtekning: sama staða, sami á leik, sami réttur til hrókunar og framhjáhlaups, þrisvar, ekki endilega í röð.',
+      p3: 'Fimmtíu leikir: fimmtíu hjá hvorum án dráps og án peðsleiks.',
+      p4: 'Til að krefjast skrifar sá sem á leik niður leikinn sem gefur stöðuna, leikur honum ekki, stöðvar klukkurnar og kallar á dómarann. Rétt: jafntefli. Rangt: tvær mínútur til andstæðingsins og leiknum sem var skrifaður verður að leika.',
+      p5: 'Án kröfu lýsir dómarinn yfir jafntefli við fimmtu endurtekningu eða eftir 75 leiki án dráps og peðsleiks.',
+      p6: 'Dauð staða: enginn getur lengur mátað (kóngur einn, kóngur og biskup, kóngur og riddari). Jafntefli strax, jafnvel þótt einhver falli á tíma síðar.',
+      p7: 'Hér á netinu: þreföld endurtekning og fimmtíu leikja reglan gilda sjálfkrafa, án kröfu. Við fall á tíma gildir fyrirvari greinar 6.9: jafntefli ef andstæðingurinn gat ekki lengur mátað.',
+    },
+    'coups-speciaux': {
+      titre: 'Hrókun, uppvakning, framhjáhlaup',
+      p1: 'Engin hrókun ef kóngur eða hrókur hefur þegar hreyft sig, ef kóngurinn er í skák, fer yfir reit sem ráðist er á eða lendir á honum. Hrókurinn má hins vegar vera í uppnámi eða fara yfir slíkan reit.',
+      p2: 'Uppvakning er skylda og maðurinn frjáls, ekki endilega drottning. Valið er gert þegar nýi maðurinn snertir reitinn.',
+      p3: 'Hrókur á hvolfi er hrókur. Ef manninn sem þú vilt vantar stöðvarðu klukkurnar og biður dómarann um hann.',
+      p4: 'Framhjáhlaup er aðeins mögulegt í leiknum strax eftir tvöfalt skref peðsins.',
+    },
+    notation: {
+      titre: 'Að skrá skákina',
+      p1: 'Skráð er leik fyrir leik, læsilega, með algebruritun, eigin leiki og andstæðingsins. Bannað er að skrá leikinn áður en honum er leikið, nema til að krefjast jafnteflis.',
+      p2: 'Undir fimm mínútum og án að minnsta kosti þrjátíu sekúndna viðbótar máttu hætta að skrá. Blaðið er fyllt út eftir tímamörkin.',
+      p3: 'Engin skylda að skrá.',
+      p4: 'Skorblaðið er eign mótshaldara. Í lokin skrifa báðir úrslitin og undirrita.',
+    },
+    telephone: {
+      titre: 'Símar, útganga, framkoma',
+      p1: 'Símar og öll samskiptatæki: bönnuð á skáksvæðinu. Mótsreglur geta leyft slökkt tæki í tösku, utan seilingar.',
+      p2: 'Sími sem hringir eða er handleikinn: tapað, nema reglur kveði á um vægari refsingu. Andstæðingurinn vinnur, eða jafntefli ef hann getur ekki mátað.',
+      p3: 'Sá sem á leik yfirgefur ekki skáksvæðið. Enginn yfirgefur það án leyfis dómarans.',
+      p4: 'Engar glósur, engin greining í salnum, engin ráð frá öðrum, ekkert sem truflar andstæðinginn. Að hlýða ekki dómaranum er brot út af fyrir sig.',
+    },
+    resultat: {
+      titre: 'Seinkun, uppgjöf, úrslit',
+      p1: 'Seinkun: svigrúmið er það sem mótsreglur segja, sjálfgefið núll hjá FIDE, oft þrjátíu mínútur eða klukkustund í frönskum reglum. Eftir það tap, nema dómarinn ákveði annað.',
+      p2: 'Mát lýkur skákinni á því augnabliki, ef leikurinn er löglegur: fall á tíma eftir það breytir engu.',
+      p3: 'Maður gefst upp með því að segja það. Að leggja kónginn eða rétta fram höndina eru ekki úrslit: þau eru tilkynnt og síðan skrifuð.',
+      p4: 'Refsingar dómarans, frá vægustu: áminning, viðbótartími til andstæðings, tímafrádráttur, tap, brottvísun af móti.',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Komast í gegnum heila skák',
+      promesse:
+        'Þú veist hvernig mennirnir ganga. Það sem tapar skákum er ekki herfræðin enn: það er gleymd regla eða unnin skák sem þú kannt ekki að klára.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Reglurnar þrjár sem allir gleyma',
+          pourquoi:
+            'Hrókun, framhjáhlaup og uppvakning ráða fleiri skákum á þessu stigi en allt annað til samans. Sá sem heldur að framhjáhlaup sé ólöglegt missir peð og telur að andstæðingurinn hafi svindlað.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mát með kóngi og hrók',
+          pourquoi:
+            'Endataflið sem oftast kemur upp án þess að kunna að vinna það. Jafntefli eftir fimmtíu leikja reglunni með slíka yfirburði: það gerist, og tíu mínútur koma í veg fyrir það.',
+        },
+        'mater-avec-la': {
+          titre: 'Mát með drottningu án þess að patta',
+          pourquoi:
+            'Patt eru sígild vonbrigði með drottningu yfir. Ein aðferð kemur í veg fyrir það, alltaf sú sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hvers virði hver maður er',
+          pourquoi:
+            'Að láta hrók fyrir riddara „af því að það eru skipti“ kostar tvö peð. Kvarðann giskar maður ekki á, hann er lærður einu sinni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Sjáðu mát í einum leik',
+          pourquoi:
+            'Áður en þú leitar að áætlun þarftu að sjá mátið þegar það er þarna. Það er líka fljótlegast að æfa: fimmtíu stöður og augað gerir það sjálft.',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: 'Hætta að gefa menn',
+      promesse:
+        'Þú getur klárað skák og mátað. Það sem kostar flest stig núna er einfalt: maður á reit sem ráðist er á, og skákin snýst við.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Sjáðu hvað er óvaldað',
+          pourquoi:
+            'Á þessu þrepi ræður óvaldaður maður flestum skákum, ekki flétta. Þetta er eina viðbragðið sem er nokkur hundruð stiga virði.',
+        },
+        'la-fourchette-de': {
+          titre: 'Riddaragaffallinn',
+          pourquoi:
+            'Byrjendur sjá riddaraleikina verst og riddarinn refsar mest. Gaffall ræður hér þriðju hverri skák.',
+        },
+        'les-quatre-mats': {
+          titre: 'Mátin fjögur sem fólk gengur í',
+          pourquoi:
+            'Heimaskítsmát, fíflamát, Légal, Shilling: þú lendir í þeim öllum í fyrstu tíu skákunum án þess að skilja neitt. Sá sem þekkir þau verst án umhugsunar.',
+        },
+        'le-mat-du': {
+          titre: 'Borðmátið',
+          pourquoi:
+            'Þrjú peð fyrir framan hrókaðan kóng og hrókur sem kemst upp í borð. Algengasta mátið á öllum stigum.',
+        },
+        'les-trois-principes': {
+          titre: 'Þrjár meginreglur byrjunar',
+          pourquoi:
+            'Engin fræði: peð á miðborðið, mennina út, kónginn í öryggi. Þrjár hugmyndir nægja til að standa ekki lengur til taps í tíunda leik.',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: 'Sjá hvað mótherjinn undirbýr',
+      promesse:
+        'Þú gefur ekki lengur menn. Það sem heldur aftur af þér er að þú horfir á þína leiki en ekki hans: dýrust er taktíkin sem þú sást ekki koma.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Leppunin',
+          pourquoi:
+            'Maður fyrir framan kónginn getur ekki hreyft sig og allir mega ráðast á hann. Um 1000 stig er þetta stefið sem oftast bítur án þess að nafnið sé þekkt.',
+        },
+        'l-attaque-a': {
+          titre: 'Fráskákarárásin',
+          pourquoi:
+            'Leikur sem opnar línu fyrir annan mann: tvær hótanir í einni. Ómögulegt að verjast ef þú hefur aldrei séð það.',
+        },
+        'le-memo-avant': {
+          titre: 'Gátlistinn fyrir hvern leik',
+          pourquoi:
+            'Fjórar spurningar, tíu sekúndur: hvað breyttist, á hvað er ráðist, hvað skil ég eftir óvaldað, stenst leikurinn minn. Það er mælanlegi munurinn á 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mát í tveimur',
+          pourquoi:
+            'Tveir þvingaðir leikir fram í tímann. Æfingin kennir að reikna og hjálpar líka þar sem ekkert mát er.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Fjórar sígildar byrjanavillur',
+          pourquoi:
+            'Drottningin of snemma, sami maður tvisvar, jaðarpeð, gleymd hrókun. Hver venja kostar einn leik í skák.',
+        },
+      },
+    },
+    'un-plan': {
+      nom: 'Tefla með áætlun',
+      promesse:
+        'Þú sérð taktík beggja. Vandinn er annar: þegar ekkert er að drepa veistu ekki hvað þú átt að gera og bíður eftir mistökum.',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Opnar línur',
+          pourquoi:
+            'Fyrsta spurningin í rólegu miðtafli: hvert fara hrókarnir? Svarið er nær alltaf það sama og sést á peðastöðunni.',
+        },
+        'l-avant-poste': {
+          titre: 'Framvörðurinn',
+          pourquoi:
+            'Riddari á reit sem ekkert peð getur ráðist á er meira virði en illa staddur hrókur. Fyrsta stöðuhugmyndin sem breytir skákum í raun.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hvað byrjunin þín vill',
+          pourquoi:
+            'Tíu fræðileikir hjálpa ekki ef þú veist ekki í þeim ellefta að hverju þú leitar. Áætlunin er þrjár setningar á byrjun.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjarlægðu verjandann',
+          pourquoi:
+            'Taktík í þágu áætlunar: þú tekur manninn sem heldur öllu og staðan hrynur af sjálfu sér.',
+        },
+        'la-securite-du': {
+          titre: 'Öryggi beggja kónga',
+          pourquoi:
+            'Að vita hvenær á að sækja að kóngi hins og hvenær þinn er í hættu. Ótímabærar sóknir kosta meira en þær sem fórust fyrir.',
+        },
+      },
+    },
+    technique: {
+      nom: 'Nýta og verjast',
+      promesse:
+        'Þú teflir með áætlun og lætur ekki koma þér á óvart. Það vantar tækni: unnar stöður sem enda með jafntefli og endatöfl tefld af tilfinningu.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Andspænið',
+          pourquoi:
+            'Án þess vinnst hvorki né helst nokkurt peðsendatafl. Það lærist í einni kennslustund og endist ævina.',
+        },
+        'la-regle-du': {
+          titre: 'Ferningsreglan',
+          pourquoi:
+            'Að sjá í einni svipan hvort kóngurinn nær peðinu. Hún kemur í stað sex leikja útreiknings og bregst aldrei.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endatöfl með gefnu markmiði',
+          pourquoi:
+            '3568 flokkaðar stöður með gefnu markmiði (vinna eða halda jafntefli) og tölva sem verst eins vel og hægt er. Gagnlegasta æfing þessa þreps.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Fórnin sem má reikna',
+          pourquoi:
+            'Um 1600 fara færri fórnir forgörðum en tefldar eru rangt. Æfingin kennir að athuga áður en gefið er.',
+        },
+        'le-roi-devient': {
+          titre: 'Kóngurinn verður að manni',
+          pourquoi:
+            'Í endatafli sækir kóngurinn. Sá sem staðnar hér felur hann af vana og tapar tíma í hverjum leik.',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: 'Fyrirbyggja áður en sótt er',
+      promesse:
+        'Þú hefur tæknina og áætlanirnar. Það sem skilur þig frá 2200 er að tefla gegn hugmyndum hins, ekki aðeins fyrir þínar, og tapa aldrei aftur unninni skák.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Teinar og röntgenárásir',
+          pourquoi:
+            'Stef sem eru enn dýr á háu stigi, því þau virka í gegnum menn og eru illa skoðuð í tímahraki.',
+        },
+        'le-zugzwang': {
+          titre: 'Leikþröng',
+          pourquoi:
+            'Í mörgum endatöflum eina leiðin til vinnings: andstæðingurinn verður að leika og hver leikur gerir illt verra. Hún er undirbúin, ekki fundin.',
+        },
+        'relire-ses-propres': {
+          titre: 'Lestu þínar eigin skákir',
+          pourquoi:
+            'Hér gefa almennar kennslustundir lítið: það sem eftir er að laga er persónulegt og sést aðeins á einum stað, í skákunum þínum.',
+        },
+        'les-positions-ou': {
+          titre: 'Stöður þar sem allt er valdað',
+          pourquoi:
+            'Stöðufórnin og langtímasóknin: það sem eftir er þegar engin taktík er. Þar vinnast stigin yfir 1900.',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Skilja ekkert eftir óvaldað',
+      consigne:
+        'Farðu yfir mennina þína fyrir hvern leik: á hverja er ráðist, og með hverju? Ekki leika fyrr en svarið er komið.',
+      aRegarder:
+        'Í hvert sinn sem skýringin nefnir óvaldaðan mann, þinn eða mótherjans, birtist þemað.',
+    },
+    fourchettes: {
+      nom: 'Gafflar',
+      consigne:
+        'Leitaðu að reitum þar sem riddari nær tveimur mönnum í einu, þínum eða mótherjans. Drottningar og peð gera líka gaffla.',
+      aRegarder: 'Taktu eftir pörum manna á samlitum reitum með riddarastökk á milli.',
+    },
+    clouages: {
+      nom: 'Leppanir og teinar',
+      consigne:
+        'Stilltu þungu mönnunum þínum í línu við menn mótherjans og forðastu að raða þínum fyrir framan kónginn eða drottninguna þína.',
+      aRegarder:
+        'Skálínurnar og línurnar þar sem kóngur og drottning mótherjans standa: þar verða leppanir til.',
+    },
+    couloir: {
+      nom: 'Aftasta röðin',
+      consigne:
+        'Fylgstu með báðum öftustu röðunum: hans til að komast inn, þinni til að lokast ekki inni. Loftgat fyrir kónginn, snemma.',
+      aRegarder: 'Eftir hver uppskipti þungra manna skaltu spyrja hver ráði áttundu röðinni.',
+    },
+    developpement: {
+      nom: 'Koma öllum mönnum út',
+      consigne:
+        'Peð á miðborðið, svo nýr maður í hverjum leik þar til allt er komið út og kóngurinn öruggur. Enginn maður tvisvar.',
+      aRegarder:
+        'Teldu mennina sem eru komnir út í tíunda leik. Átta er frábært; séu þeir fjórir er þetta líka þema næsta tíma.',
+    },
+    colonnes: {
+      nom: 'Opnar línur',
+      consigne:
+        'Finndu línuna án peða og settu hrók þangað. Svo hinn á bak við, og farðu inn á sjöundu röðina.',
+      aRegarder: 'Peðastaðan: opna línan er þegar teiknuð þar, ekkert þarf að reikna.',
+    },
+    'avant-poste': {
+      nom: 'Framvörðurinn',
+      consigne:
+        'Finndu framskotinn reit sem ekkert peð mótherjans getur ráðist á og settu riddara þangað. Hann verður þar til loka.',
+      aRegarder:
+        'Reitirnir fyrir framan bakstæð peð mótherjans og þeir sem peðastaða hans hefur gefið eftir fyrir fullt og allt.',
+    },
+    'roi-expose': {
+      nom: 'Sókn að kóngi',
+      consigne:
+        'Teldu sóknarmenn og varnarmenn fyrir sóknina. Þrír gegn tveimur dugar; tveir gegn þremur gengur aldrei.',
+      aRegarder: 'Peðaskjólið: um leið og reitur opnast fyrir framan kónginn er þemað komið.',
+    },
+    'pion-passe': {
+      nom: 'Frípeðið',
+      consigne:
+        'Búðu til frípeð þar sem þú hefur meirihluta, ýttu því áfram og settu hrókinn fyrir aftan. Stöðvaðu hans með riddara.',
+      aRegarder:
+        'Þegar drottningarnar hverfa skaltu telja peðin á hvorum væng: meirihlutinn segir hvar á að tefla.',
+    },
+    'deux-faiblesses': {
+      nom: 'Reglan um tvo veikleika',
+      consigne:
+        'Festu fyrsta veikleikann og opnaðu svo aðra víglínu á hinum endanum. Vörnin ræður ekki við báða.',
+      aRegarder: 'Stök, tvípeð og bakstæð peð beggja: þetta eru veikleikarnir sem menn festa.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Látlaust og nútímalegt.',
+    },
+    'pieces-rhos': {
+      note: 'Flatir litir, almannaeign.',
+    },
   },
 
   memo: {
@@ -2948,21 +3599,69 @@ export const is: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hvers virði hver maður er',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Borðmátið',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Innilokaður maður',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Opnar línur',
+      },
+      'avant-poste': {
+        title: 'Framvörðurinn',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: 'Kóngurinn verður að manni',
+      },
+      opposition: {
+        title: 'Andspænið',
+      },
+      'regle-du-carre': {
+        title: 'Ferningsreglan',
+      },
+      'pion-passe': {
+        title: 'Frípeðið',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Leppunin',
+      },
+      decouverte: {
+        title: 'Fráskákarárásin',
+      },
+      'elimination-defenseur': {
+        title: 'Fjarlægðu verjandann',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lærðu, tefldu og bættu þig í skák',
+    ogTitle: 'Le Coup Parfait — skákin, loksins útskýrð',
     androidApp: 'Android-forritið',
+    privacy: 'Persónuverndarstefna',
     deleteAccount: 'Eyða aðganginum þínum',
     installDesktop: 'Setja upp á tölvunni',
     about: 'Um vefinn',
     admin: 'Stjórnun',
     friends: 'Vinir',
     analysis: 'Greina skák',
+    sharedAnalysis: 'Greind skák',
+    listen: 'Hlusta á námsefnið',
     learn: 'Læra',
     levelTest: 'Getupróf',
     tier: 'Þrepið þitt',
@@ -2975,17 +3674,27 @@ export const is: Traduction = {
     credits: 'Þakkir og leyfi',
     editor: 'Stöðuritill',
     train: 'Þjálfun',
+    study: 'Rannsókn',
     studies: 'Rannsóknir',
     endgames: 'Endatöfl',
     glossary: 'Orðasafn',
+    opponents: 'Gervimótherjarnir',
+    playFriend: 'Tefla við einhvern',
+    playLichess: 'Gegn skákmanni á Lichess',
     play: 'Tefla',
+    local: 'Sami skjár',
     computer: 'Gegn tölvunni',
     computerDesc: 'Stilltir andstæðingar, frá allra fyrsta leik upp í stórmeistara.',
+    liveGame: 'Skák í beinni',
+    lesson: 'Kennsluskák',
     watch: 'Horfa á skák',
+    watchSomeone: 'Skák: {pseudo}',
     forgotten: 'Gleymt lykilorð',
     elo: 'Elo-reiknivél',
+    arbitration: 'Minnisblað skákstjóra',
     tools: 'Verkfæri',
     draw: 'Hlutkesti',
+    stakes: 'Um hvað byrjanir snúast',
     openings: 'Byrjanir',
     more: 'Meira',
     settings: 'Stillingar',
@@ -2994,8 +3703,10 @@ export const is: Traduction = {
     duel: 'Þrautaeinvígi',
     reset: 'Nýtt lykilorð',
     stats: 'Tölfræði',
+    tournament: 'Mót',
     tournaments: 'Mót',
     computerTournament: 'Mót gegn tölvunni',
+    verify: 'Staðfesting netfangs',
     vision: 'Borðsýn',
     lessonNotFound: 'Kennslan fannst ekki',
   },
@@ -3009,31 +3720,48 @@ export const is: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} skorar á þig í skák',
+    unrecognisedFormat: 'Óþekkt snið',
     paste: 'Líma',
     asImage: 'Mynd',
     flip: 'Snúa',
     clear: 'Tæma',
     remove: 'Fjarlægja',
+    toMove: 'Á leik',
+    beforeEachMove: 'Fyrir hvern leik',
+    except: 'Nema',
+    syllabus: 'Námsefni',
     refresh: 'Endurnýja',
     chapter: 'Kafli',
     undo: 'Afturkalla',
     options: 'Valkostir',
     seeMyTier: 'Skoða þrepið mitt',
+    whichGames: 'Hvaða skákir á að sýna',
     watch: 'Horfa',
     back: 'Til baka',
     startPosition: 'Upphafsstaða',
+    aNameAndPassword: 'notandanafn og lykilorð',
+    freeNoEmail: 'ókeypis, ekkert netfang nauðsynlegt',
+    playArrow: 'Tefla →',
     nextMove: 'Næsti leikur',
     toEnd: 'Endir',
     capturedPieces: 'Drepnir menn',
     send: 'Senda',
     goDeeper: 'Kafa dýpra',
+    service: 'Þjónusta',
     load: 'Sækja',
+    mainNav: 'Aðalvalmynd',
     sections: 'Hlutar',
     needsAccount: 'krefst aðgangs',
+    quickNav: 'Flýtivalmynd',
+    secondaryLinks: 'Aðrir tenglar',
+    erase: 'Hreinsa',
     invitation: 'Boð',
+    notification: 'Tilkynning',
     giveUp: 'Gefast upp',
     reset: 'Endurstilla',
     analyse: 'Greina',
+    goPlay: 'Fara að tefla',
+    deadLinkShort: 'Ónothæfur tengill',
     newRecord: 'Nýtt met!',
     show: 'Sýna',
     hide: 'Fela',
@@ -3046,6 +3774,14 @@ export const is: Traduction = {
     doorComputer: 'Tefldu við tölvuna',
     createAccount: 'Stofna aðgang',
     community: 'Samfélag',
+    communityIntro:
+      'Aðrir skákmenn og það sem þú gerir með þeim: bera þig saman, finna hvert annað og sjá hvað skákirnar segja um taflmennsku þína.',
+    leaderboardBlurb:
+      'Hverjir tefla hér og á hvaða stigi. Hver umhugsunartími á sinn lista og þrautir teljast sér.',
+    friendsBlurb:
+      'Tengiliðirnir: hverjir eru á netinu, hverjir skoruðu á þig og boðstengill fyrir þau sem eiga ekki reikning.',
+    statsBlurb:
+      'Hvað skákirnar segja um þig: slakasta byrjunin, tíminn sem hentar þér, stundin þegar illa gengur.',
     serverDown: 'Ekki næst í þjóninn.',
     changeAvatar: 'Skipta um mynd',
     pickAvatar: 'Veldu auðkennismynd',
@@ -3058,10 +3794,18 @@ export const is: Traduction = {
     replayAnswer: 'Hlusta aftur á svarið',
     askPlaceholder: 'Spyrðu að vild…',
     askAboutPosition: 'Spurðu um þessa stöðu',
+    driverChessnutUsb: 'Chessnut með snúru',
+    driverChessnutUsbModels: 'Air, Air+, Pro (tilraun)',
+    driverMillenniumUsb: 'Millennium með snúru',
+    driverMillenniumUsbModels: 'ChessLink um USB',
+    driverPegasusModels: 'nemur menn, með ljósdíóðum',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (án ljósdíóða)',
     noBluetooth: 'Þessi vafri styður ekki Bluetooth.',
     noHid: 'Þessi vafri styður ekki WebHID.',
     noSerial: 'Þessi vafri styður ekki Web Serial.',
+    noStreams: 'Raðtengið leyfir hvorki lestur né skrif.',
     connectFailed: 'Ekki tókst að tengjast.',
+    gattFailed: 'GATT-tenging mistókst.',
     noCardChosen: 'Ekkert borð valið.',
     cardDisconnected: 'Borðið aftengdist.',
     cardDisconnectedWhy: 'Borðið aftengdist: {raison}',
@@ -3095,6 +3839,8 @@ export const is: Traduction = {
     rowNext: 'Sjá restina af röðinni',
     maiaDown: 'Ekki næst samband við Maia.',
     engineCouldntPlay: 'Vélin gat ekki leikið. Reyndu aftur eða endurhladdu síðuna.',
+    unreadableResponse: 'Ólæsilegt svar frá þjónustuaðilanum.',
+    noStream: 'Þjónustuaðilinn sendi engan gagnastraum.',
     evalOverTime: 'Hvernig matið breyttist í skákinni',
     previousMove: 'Fyrri leikur',
     seeYouSoon: 'Sjáumst fljótlega!',
@@ -3113,6 +3859,91 @@ export const is: Traduction = {
       'Spyrja vélina um besta leikinn?\n\nAndstæðingurinn fær að vita það í spjalli skákarinnar.',
   },
 
+  catalog: {
+    setStauntonHint: 'Mótsstaðallinn síðan 1849.',
+    setMeridaHint: 'Skýrar útlínur, mjög læsilegt í smáu.',
+    setAlphaHint: 'Þéttar skuggamyndir án óþarfa smáatriða.',
+    setChessnutHint: 'Látlaust og nútímalegt.',
+    setFantasy: 'Ævintýri',
+    setFantasyHint: 'Mótuð form, mjúkir skuggar.',
+    setCeltic: 'Keltneskt',
+    setCelticHint: 'Fléttur og grafnar línur.',
+    setSpatial: 'Geimur',
+    setSpatialHint: 'Framúrstefnuleg form í fjarvídd.',
+    setRhosHint: 'Flatir litir, almannaeign.',
+    setPixelHint: 'Kveðja til 8-bita skákborða.',
+    setLetter: 'Stafir',
+    setLetterHint: 'Aðeins upphafsstafir: mestur læsileiki.',
+    boardAurore: 'Norðurljós',
+    boardNoyer: 'Valhneta',
+    boardMarbre: 'Marmari',
+    boardArdoise: 'Flöguberg',
+    boardMousse: 'Mosi',
+    boardPapier: 'Pappír',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepía',
+    matIvory: 'Fílabein',
+    matMarble: 'Marmari',
+    matGlass: 'Gler',
+    colClassic: 'Fílabein og íbenholt',
+    colClassicHint: 'Litir á alvöru mótasetti.',
+    colPure: 'Hvítt og svart',
+    colPureHint: 'Mesta birtuskil, enginn vafi.',
+    colWood: 'Hlynur og valhneta',
+    colWoodHint: 'Tvær viðartegundir, hlýjar.',
+    colMarble: 'Marmari',
+    colMarbleHint: 'Kalt og steinkennt.',
+    colTheme: 'Fylgja þemanu',
+    colThemeHint: 'Mennirnir taka á sig liti borðsins.',
+    colCustom: 'Sérsniðið',
+    colCustomHint: 'Veldu báða litina.',
+    careerGate: 'Ferillinn þarf reikning',
+    careerGateWhy:
+      'Tólf kaflar og framvinda sem helst: það væri tilgangslaust ef hún hyrfi með flipanum.',
+    careerGain1: 'Stjörnur, tign og afrek varðveitt',
+    careerGain2: 'Haldið áfram þar sem frá var horfið, í hvaða tæki sem er',
+    careerGain3: 'Mótherji á þínu raunverulega stigi, kafla eftir kafla',
+    tourneyGate: 'Mót þurfa reikning',
+    tourneyGateWhy:
+      'Leikvangur parar skákmenn í margar umferðir: hann þarf að finna þig milli skáka.',
+    tourneyGain1: 'Stofna leikvang og skrá aðra til leiks',
+    tourneyGain2: 'Staða sem heldur áfram milli umferða',
+    tourneyGain3: 'Einmenningsmót gegn tölvunni, með töflu',
+    friendsGate: 'Vinalistinn þarf reikning',
+    friendsGateWhy: 'Vinir finna hvern annan eftir notandanafni: það þarf því að hafa eitt.',
+    friendsGain1: 'Skora á einhvern með einum smelli, án tengils',
+    friendsGain2: 'Sjá hver er á netinu og hver bíður eftir leik þínum',
+    friendsGain3: 'Boðstengill í þínu nafni',
+    corrGate: 'Bréfskák þarf reikning',
+    corrGateWhy:
+      'Skák sem tekur daga þarf að þekkja þig í hvert sinn, annars glatast hún með fyrsta flipanum sem lokast.',
+    corrGain1: 'Margar skákir í gangi, á þínum hraða',
+    corrGain2: 'Teljari sem segir hvar þú átt leik',
+    corrGain3: 'Ekkert þarf að vera opið milli leikja',
+    statsGate: 'Tölfræði þarf reikning',
+    statsGateWhy: 'Hún er reiknuð úr vistuðum skákum: án reiknings á enginn neina skák.',
+    statsGain1: 'Nákvæmni og áætluð Elo-stig, skák fyrir skák',
+    statsGain2: 'Mest tefldu byrjanirnar og árangur þeirra',
+    statsGain3: 'Sá hluti skákar sem kostar þig flest stig',
+    studiesGate: 'Rannsóknir þurfa reikning',
+    studiesGateWhy: 'Rannsókn er þín og finnst aftur næst: það þarf að vita hver á hana.',
+    studiesGain1: 'Stöður með athugasemdum, geymdar og teknar upp aftur',
+    studiesGain2: 'Afbrigðin þín geymd með athugasemdum',
+    dailyGate: 'Áskorun dagsins þarf reikning',
+    dailyGateWhy:
+      'Sama staða fyrir alla, einu sinni á dag: þetta er runa, og runa telst yfir tíma.',
+    dailyGain1: 'Dagar í röð og metið þitt',
+    dailyGain2: 'Markmið dagsins og stigin fyrir þau',
+    dailyGain3: 'Venjulegar þrautir eru áfram frjálsar og ótakmarkaðar',
+  },
+
+  announce: {
+    fromTeam: 'Orð frá teyminu',
+    forYou: 'Skilaboð til þín',
+    signed: 'frá {auteur}',
+    dismiss: 'Loka skilaboðunum',
+  },
+
   admin: {
     title: 'Stjórnun',
     tabTools: 'Verkfæri',
@@ -3122,6 +3953,7 @@ export const is: Traduction = {
     tryAgain: 'Reyndu aftur eftir smástund.',
     serverDown: 'Ekki næst í þjóninn.',
     modeComputer: 'Gegn tölvunni',
+    modeTournament: 'Mót',
     modeCorrespondence: 'Bréfskák',
     paceRapid: 'Atskák',
     paceClassical: 'Kappskák',
@@ -3132,6 +3964,7 @@ export const is: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Allt',
     filterOnline: 'Á netinu',
+    actionImpossible: 'Aðgerð ekki möguleg.',
     search: 'Leita',
     online: 'tengdur',
     gamesCount: 'Skákir: {n}',
@@ -3145,9 +3978,47 @@ export const is: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Skák',
+    avatarChessHint: 'Taflmennirnir sjálfir, til að halda sig við efnið.',
+    avatarAnimals: 'Dýr',
+    avatarAnimalsHint: 'Auðþekktust í smáu.',
+    avatarCreatures: 'Verur',
+    avatarCreaturesHint: 'Fyrir þau sem kjósa ímyndunaraflið.',
+    avatarNature: 'Náttúra',
+    avatarNatureHint: 'Einfalt, læsilegt, yfirlætislaust.',
+    avatarObjects: 'Hlutir',
+    avatarObjectsHint: 'Dálítill karakter, án lukkudýrs.',
     checkmate: 'Mát',
+    gains: 'Vinnur stig: {n}',
+    gainsOne: 'Vinnur stig: {n}',
+    loses: 'Tapar stigum: {n}',
+    losesOne: 'Tapar stigum: {n}',
     evenTrade: 'Jöfn skipti',
     safeSquare: 'Öruggur reitur',
+    withCheck: ' · skák',
+    defaultVoice: 'sjálfgefin rödd',
+    systemDefaultVoice: 'sjálfgefin rödd kerfisins',
+    neuralDown: 'Taugaraddþjónninn svarar ekki.',
+    engineSlow: 'Vélin er of lengi að ræsa sig.',
+    engineStopped: 'Vélin stöðvuð',
+    engineNotStarted: 'Vélin ekki ræst',
+    analysisCancelled: 'Hætt við greiningu',
+    positionRejected: 'Ógild staða: vélin getur ekki greint hana.',
+    iaUnreadable: 'Ólæsilegt svar frá þjónustuaðilanum.',
+    iaNoStream: 'Þjónustuaðilinn sendi engan gagnastraum.',
+    loading3d: 'Hleð 3D…',
+    iaModelUnavailable: 'Þetta líkan er ekki í boði fyrir lykilinn þinn. Veldu annað af listanum.',
+    iaKeyRefused: 'Lyklinum þínum var hafnað. Athugaðu hann í stillingunum.',
+    iaOutOfCredit: 'Inneign þín hjá þjónustuaðilanum er búin.',
+    iaNoSuchModel: 'Líkanið er ekki til hjá þjónustuaðilanum. Veldu annað.',
+    iaTooMany: 'Of margar beiðnir í röð. Bíddu í nokkrar sekúndur.',
+    iaUnreachable:
+      'Ekki næst í þjónustuna. Ef hún keyrir á tölvunni þinni skaltu leyfa henni að svara vefsíðum (breytan OLLAMA_ORIGINS fyrir Ollama).',
+    iaTimeout: 'Þjónustuaðilinn var of lengi að svara.',
+    iaPickModel: 'Veldu líkan fyrst.',
+    iaEnterKey: 'Sláðu lykilinn inn fyrst.',
+    iaServerError: 'Þjónustuaðilinn á í vandræðum (villa {code}). Reyndu aftur eftir smástund.',
+    iaNoProvider: 'Enginn þjónustuaðili stilltur.',
   },
 
   common: {
@@ -3155,6 +4026,9 @@ export const is: Traduction = {
     moveNumber: 'Leikur {n}',
     moveNumberLower: 'leikur {n}',
     by: 'eftir {nom}',
+    assistant: 'Aðstoðarmaður',
+    evaluation: 'Mat: {valeur}',
+    gamesShort: '{n} sk.',
     white: 'Hvítur',
     black: 'Svartur',
     bullet: 'Bullet',

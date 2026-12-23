@@ -31,7 +31,6 @@ import clsx from 'clsx'
 import {
   gradePhases,
   motifCopy,
-  PHASE_LABELS,
   weakestPhase,
   type Color,
   type FullGameReport,
@@ -120,11 +119,7 @@ export function EtMaintenant({
                       : t('next2.noSeriousMistake'),
                 }),
                 {
-                  phase: (
-                    <strong>
-                      {PHASE_LABELS[phaseANommer.phase][locale === 'en' ? 'en' : 'fr']}
-                    </strong>
-                  ),
+                  phase: <strong>{t(`coach.${phaseANommer.phase}`)}</strong>,
                 },
               )}{' '}
               <span className="text-muted">{t('next2.costliestPhase')}</span>

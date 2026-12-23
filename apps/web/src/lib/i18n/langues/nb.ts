@@ -156,6 +156,25 @@ export const nb: Traduction = {
 
   credits: {
     title: 'Kreditering og lisenser',
+    engines: 'Motorer og regler',
+    datasets: 'Data',
+    assets: 'Grafikk og lyder',
+    libraries: 'Biblioteker',
+    intro:
+      'Le Coup Parfait ville ikke finnes uten andres frie arbeid. Alt nedenfor brukes i tråd med sin lisens, og denne siden er en del av det: flere lisenser krever uttrykkelig at opphavet nevnes.',
+    licenceTitle: 'Lisensen til Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait utgis under',
+    licenceStrong: 'GNU Affero General Public License v3 eller nyere',
+    licenceAfter:
+      '. Valget er ikke tilfeldig: Stockfish er under GPL, og ethvert verk som inneholder det, må velge en forenlig lisens. AGPL legger til et avgjørende vilkår for en nettjeneste: den som drifter en endret utgave, må publisere kildekoden.',
+    licenceConcretely:
+      'I praksis: du kan bruke det, endre det, kjøre det for vennene dine og gi det videre. Den eneste plikten er å la de neste gjøre det samme.',
+    nonCommercialBefore: 'Brikkesett under lisensen',
+    nonCommercialAfter:
+      '(ikke-kommersiell bruk) er bevisst utelatt, uansett hvor vakre de er: vilkåret ville gjort fri videreformidling umulig.',
+    moreAboutProject: 'Mer om prosjektet',
+    by: 'av {auteur}',
+    librariesCount: 'De {n} bibliotekene som er bygd inn i appen.',
   },
 
   play: {
@@ -578,15 +597,19 @@ export const nb: Traduction = {
 
   myGames: {
     yourUsernameOn: 'navnet ditt på {service}',
+    usernameOn: 'Brukernavn på {service}',
     vsComputer: 'Mot datamaskinen',
+    local: 'To ved samme skjerm',
     vsSomeone: 'Mot noen',
     won: 'Vunnet',
     lost: 'Tapt',
     title: 'Partiene dine',
+    hint: 'De du har spilt her. Ett klikk laster partiet, så gjenstår bare analysen.',
     collapse: 'Fold sammen listen',
     versus: 'mot {nom}',
     someOpponent: 'en motstander',
     level: '· nivå {n}',
+    showOthers: 'Vis de {n} andre partiene',
   },
 
   moveReport: {
@@ -688,6 +711,7 @@ export const nb: Traduction = {
     firstMove: 'Første trekk (Home)',
     previousArrow: 'Forrige trekk (venstrepil)',
     nextArrow: 'Neste trekk (høyrepil)',
+    lastMove: 'Siste trekk (End)',
   },
 
   gate: {
@@ -761,8 +785,60 @@ export const nb: Traduction = {
   },
 
   confidentialite: {
+    title: 'Personvernerklæring',
+    intro:
+      'Hva Le Coup Parfait vet om deg, hvorfor, hvor lenge, og hvordan du sletter alt. Ingen reklame, ingen besøksmåling, ingen videresalg: ingenting av det finnes her.',
+    updated: 'Oppdatert: {date}',
+    whoTitle: 'Hvem som er ansvarlig',
+    who: 'Dette nettstedet er en installasjon av Le Coup Parfait, som er fri programvare. Det drives av administratoren, den eneste med tilgang til serveren og databasen.',
+    contact: 'Ved spørsmål om dataene dine: {contact}.',
+    contactUnknown:
+      'Ved spørsmål om dataene dine kan du skrive til administratoren for denne installasjonen.',
+    withoutAccountTitle: 'Uten konto',
+    withoutAccount:
+      'Du kan spille, lære og analysere uten konto. Innstillingene og framgangen blir da i nettleseren din: serveren ser dem ikke. Én informasjonskapsel lagres, for språket, slik at meldingene fra serveren kommer på riktig språk (ett år).',
+    accountTitle: 'Med konto',
+    accountPublic:
+      'Brukernavnet, avataren, ratingene, statistikken og de siste partiene dine. De er offentlige: slik fungerer en rangliste.',
+    accountPassword: 'En hash av passordet ditt, aldri selve passordet.',
+    accountGoogle:
+      'Hvis du logger inn med Google: id-en til Google-kontoen din og, hvis den er bekreftet, e-postadressen. Google får på sin side vite at du logger inn på Le Coup Parfait.',
+    accountEmail:
+      'E-postadressen din, hvis du oppgir den: den brukes bare til å gjenopprette passordet.',
+    accountProgress:
+      'Partiene dine, framgangen (leksjoner, oppgaver, karriere, dagens utfordring), lagrede analyser og studier, kontoene treneren din følger, vennene og utfordringene dine.',
+    accountSessions:
+      'Øktene dine, med navnet på nettleseren så du kjenner igjen enhetene, og informasjonskapselen som holder deg innlogget (30 dager).',
     notificationsTitle: 'Varsler',
+    notifications:
+      'Slår du dem på, registreres enheten med tidssonen din, slik at den daglige påminnelsen kommer til rett tid. I en nettleser er innholdet kryptert bare for den: Google, Mozilla eller Apple sender det videre uten å kunne lese det. I Android-appen går det gjennom Googles Firebase Cloud Messaging, som kan lese tittel og tekst, for eksempel «Noen inviterer deg til et parti». «Slutt å motta dem» sletter registreringen.',
+    outsideTitle: 'Hva som forlater serveren',
+    outsideTablebase:
+      'Sluttspill med høyst sju brikker: bare stillingen sendes til sluttspilltabellene til Lichess.',
+    outsideImport:
+      'Import av partier: brukernavnet du skriver, sendes til chess.com eller Lichess.',
+    outsideLichess:
+      'Spill på Lichess, hvis du kobler til kontoen din: nettleseren snakker direkte med Lichess, som ser partiene og IP-adressen din. Tillatelsen blir på enheten din og når aldri denne serveren. «Koble fra» trekker den tilbake.',
+    outsideCoach:
+      'Treneren din, hvis den får følge en konto: brukernavnet ditt på Chess.com eller Lichess lagres her, og serveren vår leser partiene dine der jevnlig til du stopper det.',
+    outsideAi:
+      'KI-assistenten, hvis du setter den opp: stillingen eller trekkene, analysen og spørsmålet ditt går til leverandøren du har valgt (OpenAI, Anthropic, Google, Mistral, OVHcloud…), uten navnene på spillerne. Nøkkelen din, hvis den trengs, går gjennom denne serveren, som verken lagrer den eller skriver den i noen logg. En lokal modell, som Ollama, kalles direkte fra nettleseren.',
+    outsideEmail: 'E-poster for å gjenopprette passordet, til adressen din.',
+    outsideVoice:
+      'Talesyntesen i nettleseren kan, avhengig av systemet, bruke en nettjeneste. Serverens egen stemme blir på serveren.',
+    outsideNothingElse:
+      'Ingenting annet: ingen skrifttype, intet skript og intet bilde lastes fra et annet nettsted.',
+    chatTitle: 'Chatten i partier',
+    chat: 'Meldinger i et direkteparti lagres bare så lenge partiet varer. Rapporterer du en, lagres den med brukernavnet til den som skrev den, slik at administratoren kan lese den, og slettes etter høyst 90 dager. Spillerne du blokkerer, blir i nettleseren din.',
+    retentionTitle: 'Hvor lenge',
+    retention:
+      'Dataene dine blir så lenge kontoen finnes. Økter utløper etter 30 dager. Databasen sikkerhetskopieres hver dag, og hver kopi oppbevares i 14 dager: slettede data er altså helt borte etter to uker.',
     deleteTitle: 'Slett kontoen din',
+    delete:
+      'Du kan slette kontoen når som helst, fra profilen eller den egne siden, i appen og i nettleseren. Alt som bare er ditt, slettes. Partiene dine, som også er motstandernes, blir under et anonymt navn, uten noe som peker på deg.',
+    rightsTitle: 'Rettighetene dine',
+    rights:
+      'Du kan be om en kopi av dataene dine, få dem rettet eller slettet ved å skrive til kontakten over. Er du uenig, kan du også henvende deg til datatilsynet.',
   },
 
   horsLigne: {
@@ -828,6 +904,26 @@ export const nb: Traduction = {
     accountWorks: 'Kontoen fungerer: bare adressen gjenstår å bekrefte.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} åpninger forklart ut fra hva de vil, ikke ut fra varianter: ideen, bondestrukturen, planen til hver side og fella i de ti første trekkene.',
+    afterE4: 'Etter 1.e4',
+    afterE4Sub: 'Sentrum tas med en gang, og de seks måtene å svare på.',
+    afterD4: 'Etter 1.d4',
+    afterD4Sub: 'Langsommere, mer lukket, med planer på tretti trekk.',
+    noCentrePawn: 'Ingen bonde i sentrum',
+    noCentrePawnSub: 'Engelsk og Réti: sentrum styres på avstand, med offiserer.',
+    title: 'Hva åpningene handler om',
+    intro:
+      'Ingen varianter å pugge. Ti trekk teori hjelper ikke hvis du ikke vet hva du vil i det ellevte, og motstanderen forlater nesten alltid boka i det fjerde. Igjen står planen: tre setninger per åpning, og den gjelder hele partiet.',
+    searchPlaceholder: 'Søk en åpning, en ECO-kode, en felle…',
+    searchAria: 'Søk i åpningsarkene',
+    noMatch:
+      'Ingen ark passer til «{recherche}». Utforskeren kan alle de 3810 navngitte åpningene.',
+    explorerNote:
+      'Er ikke åpningen din her? Utforskeren kan 3810, kjenner dem igjen ved trekkomstilling og viser statistikk etter nivå.',
+  },
+
   game: {
     timeLeftOf: 'Gjenværende tid for {nom}',
     writesToYou: '{nom} skriver til deg',
@@ -879,6 +975,7 @@ export const nb: Traduction = {
       rewindMate: 'Tilbake til før matten',
       rewindMateHint:
         'Tapet teller fortsatt. Spill slutten på nytt og se hva som var mulig. «Angre» går lenger tilbake.',
+      pgnEvent: 'Parti på Le Coup Parfait',
       seanceTheme: 'Øktens tema',
       seanceNever: 'Temaet dukket ikke opp i dette partiet. Det skjer: prøv samme økt i et annet.',
       seanceFor: 'for deg',
@@ -1242,6 +1339,12 @@ export const nb: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'ut fra partiratingen din',
+      puzzle: 'anslått fra oppgaveratingen din',
+      test: 'ut fra nivåtesten din',
+      declare: 'ut fra det du oppga ved registrering',
+    },
     title: 'Trinnet ditt',
     intro:
       'Programmet, ordnet ikke etter kapitler, men etter hva som koster deg flest poeng på ditt nivå. Ikke noe nytt å lære her, bare rekkefølgen.',
@@ -1266,6 +1369,7 @@ export const nb: Traduction = {
     bestReturn: 'Det som gir mest akkurat nå',
     tierNamed: 'Trinn',
     eloAndAbove: 'fra {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} grep, etter utbytte',
     practise: 'Bruk det i praksis',
     practiseHint:
@@ -1280,6 +1384,7 @@ export const nb: Traduction = {
     inGameSpeed: '({cadence}, partier: {parties})',
     inGameSpeedOne: '({cadence}, partier: {parties})',
     provisionalLeft: '— fortsatt foreløpig: minst {n} partier til',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1776,6 +1881,18 @@ export const nb: Traduction = {
     otherQuests: 'Se de {n} andre oppdragene',
   },
 
+  stakes: {
+    listenStakes: 'Hør hva det gjelder: {nom}',
+    forWhite: 'for hvit',
+    forBlack: 'for svart',
+    whitePlan: 'Hvits plan',
+    blackPlan: 'Svarts plan',
+    structure: 'Strukturen',
+    trap: 'Fellen',
+    guidedLesson: 'Den veiledede leksjonen',
+    seeOnBoard: 'Se det på brettet',
+  },
+
   errors: {
     somethingWrong: 'Noe gikk galt',
     somethingWrongHint:
@@ -1806,12 +1923,16 @@ export const nb: Traduction = {
     none: 'Ingen arena',
     noneSignedIn: 'Opprett en: den starter om fem minutter, så rekker de andre fram.',
     noneSignedOut: 'Logg inn for å opprette en.',
+    footer:
+      'En arena krever mange spillere: med tre er den et forkledd venterom. Si fra til vennene før du starter en.',
   },
 
   openings: {
+    englishName: 'Engelsk navn: {nom}',
     movesCount: '{n} trekk',
     movesCountOne: '{n} trekk',
     gamesCount: '{n} partier',
+    moveGames: '{coup}: {n} partier',
     title: 'Åpninger',
     whiteWins: 'Hvit',
     blackWins: 'Svart',
@@ -1820,15 +1941,29 @@ export const nb: Traduction = {
     bothColoursAfter:
       '— dette er et studiebrett, ingen svarer. Gå trekk for trekk og se hvor hver gren fører.',
     stakesLink: 'Hva det dreier seg om i de {n} klubbåpningene',
+    exactlyListed: 'Stillingen er registrert nøyaktig.',
+    lastKnown: 'Siste kjente stilling i trekk {n}. Du har forlatt teorien.',
+    startHint:
+      'Spill et første trekk på brettet, eller velg en åpning fra listen. Hver gren har navn og kode: du ser åpningen bli tydeligere.',
     unlisted:
       'Denne stillingen finnes ikke i katalogen. Spill et kjent trekk eller velg en åpning.',
     continuations: 'Teoretiske fortsettelser',
     searchOpening: 'Søk etter en åpning eller ECO-kode…',
+    searchAria: 'Søk etter en åpning',
     searchTitle: 'Søk etter en åpning',
+    searchHint: 'Skriv et navn (siciliansk, fransk, dronninggambit), eller velg et ECO-bind over.',
+    datasetNote: 'Data {source}, falt i det fri (CC0).',
     bandBeginner: 'Nybegynner',
     bandClub: 'Klubb',
     bandStrong: 'Sterk',
     whatIsPlayed: 'Hva som spilles her',
+    coverageBefore: 'Statistikken dekker de første',
+    coverageStrong: '{n} trekkene',
+    coverageAfter: '. Deretter er hver stilling for sjelden til at en prosent betyr noe.',
+    tooRare:
+      'Under førti partier på dette nivået fra stillingen: for få til å si noe ærlig. Du er allerede utenfor de opptråkkede stiene.',
+    footer:
+      '{parties} partier · trekk {coup} av {total} dekket · den andre prosenten er resultatet for den som er i trekket; remis teller et halvt poeng.',
   },
 
   career: {
@@ -1909,6 +2044,7 @@ export const nb: Traduction = {
     ratedSuffix: ' · ratet',
     join: 'Bli med',
     deleteGame: 'Slett dette partiet',
+    expired: 'utløpt',
     expiresIn: 'utløper om {temps}',
     online: 'På nett',
     offline: 'Frakoblet',
@@ -1939,6 +2075,9 @@ export const nb: Traduction = {
     unavailable: 'Profilen er ikke tilgjengelig',
     addressConfirmed: 'Bekreftet adresse: {adresse}',
     eloAndPeak: 'Elo {elo} · høyest {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} R',
+    lossesShort: '{n} T',
     statistics: 'Statistikk',
     weaknesses: 'Å jobbe med',
     memberSinceDate: 'Medlem siden {date}',
@@ -2181,6 +2320,7 @@ export const nb: Traduction = {
     neuralUnavailable: 'Den naturlige stemmen er ikke tilgjengelig: enhetens egen stemme snakker.',
     language: 'Språk',
     languageHint: 'Språket i appen. Leksjoner og forklaringer er på fransk eller engelsk.',
+    languageGroupLabel: 'Språk i grensesnittet',
     languageCoverage:
       'Fransk og engelsk er komplette. På andre språk vises det som mangler på engelsk.',
     account: 'Konto',
@@ -2191,6 +2331,7 @@ export const nb: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tomt',
     pieces: {
       wp: 'Hvit bonde',
       wn: 'Hvit springer',
@@ -2231,6 +2372,8 @@ export const nb: Traduction = {
     pieceRook: 'Tårn',
     pieceBishop: 'Løper',
     pieceKnight: 'Springer',
+    pieceKing: 'Konge',
+    piecePawn: 'Bonde',
     disconnect: 'Koble fra',
     upsideDown: 'Brettet står motsatt vei: det tar vi hensyn til, ikke endre noe.',
     noLeds: 'Brettet har ingen lys: feltene som må rettes, står her.',
@@ -2263,6 +2406,7 @@ export const nb: Traduction = {
     seeTheMap: 'Se kartet',
     hello: 'Hei {pseudo}',
     startCareer: 'Start karrieren din',
+    reviewPath: 'Se tilbake på veien',
     start: 'Begynn',
     analyseAGame: 'Analyser et parti',
   },
@@ -2299,6 +2443,7 @@ export const nb: Traduction = {
     daysOne: '{n} dag',
     alsoForYou: 'Også for deg',
     reviewLastGame: 'Gå gjennom det siste partiet ditt',
+    reviewLastGameAgainst: 'Gå gjennom partiet ditt mot {adversaire}',
   },
 
   daily: {
@@ -2474,7 +2619,44 @@ export const nb: Traduction = {
   },
 
   about: {
+    licence: 'Fri programvare · AGPL-3.0',
+    title: 'Om Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait er en sjakkplattform laget for å',
+    whatStrong: 'lære',
+    whatAfter:
+      ', ikke bare for å spille. Forskjellen er én ting: når du gjør en feil, viser verktøyet ikke bare et tall, det sier hva du overså, med ordene sjakkspillere bruker.',
+    freeTitle: 'Hvorfor det er gratis',
+    free1:
+      'Fordi ingenting her er dyrt. Motoren, Stockfish, er fri og gratis. Data om åpninger og oppgaver er allemannseie, en gave fra Lichess. Brikkene og lydene har frie lisenser. Stemmen kommer fra en fri modell på denne serveren eller fra operativsystemet ditt: ingen av dem går via en betalt tjeneste.',
+    free2:
+      'Bare driften gjenstår, og appen er laget for en beskjeden maskin. Derfor finnes det ingen betalte funksjoner, ikke noe abonnement og ingen daglig grense, og ingenting slikt er planlagt senere.',
+    dataTitle: 'Hva som skjer med dataene dine',
+    data1:
+      'Ingen sporing, ingen reklame, ingen besøksmåling. Skriftene kommer fra denne serveren, nettopp så IP-adressen din ikke havner andre steder. Det som likevel sendes ut, og bare når du bruker det (sluttspill til tabellene til Lichess, import av partier, KI-assistenten, varsler), er beskrevet i personvernerklæringen.',
+    data2:
+      'Innstillingene ligger i nettleseren din. Oppretter du en konto, lagrer vi brukernavn, en hash av passordet, ratinger, partier og fremgang. E-postadressen er valgfri og brukes bare til å gjenopprette et glemt passord. Du kan slette kontoen når som helst.',
+    privacyLink: 'Les personvernerklæringen',
     howTitle: 'Slik fungerer det',
+    how1: 'To motorer samarbeider. I nettleseren gir en WebAssembly-utgave av Stockfish en vurdering straks etter hvert trekk, uten å sende noe noe sted. På serveren går en lokal utgave for full kraft ved komplette partianalyser.',
+    how2Before: 'Forklaringene kommer ikke fra en språkmodell, men fra en',
+    how2Strong: 'geometrisk analysator',
+    how2After:
+      'skrevet for dette prosjektet: den kjenner igjen gafler, bindinger, spidd, fribønder og forposter på brettet, rundt førti motiver, og skriver ut fra dem. Derfor kan alt den sier etterprøves på brettet, og samme stilling gir alltid samme forklaring.',
+    selfHostTitle: 'Kjør det selv',
+    selfHostBefore:
+      'Koden har lisensen AGPL. Du kan laste den ned, endre den og kjøre den hjemme: én',
+    selfHostAfter:
+      'er nok. Slik er det til og med tenkt: din egen installasjon for deg og vennene dine, uavhengig av alle.',
+    numbersTitle: 'I tall',
+    openings: 'navngitte åpninger',
+    puzzles: 'taktiske oppgaver',
+    lessons: 'veiledede leksjoner',
+    levels: 'motstandernivåer',
+    personalities: 'personligheter, hver med sin stil',
+    chapters: 'karrierekapitler',
+    words: 'ord forklart i klart språk',
+    tablebases: 'brikker: perfekt spilte sluttspill',
+    credits: 'Krediteringer og lisenser for ressursene',
   },
 
   lesson: {
@@ -2511,6 +2693,11 @@ export const nb: Traduction = {
     revisionBadge: 'Repetisjon',
     revisionSilent: 'Treneren tier. Spill varianten fra hukommelsen.',
     revisionWatch: 'Se: dette trekket spiller seg selv.',
+  },
+
+  lessonNew: {
+    appendixHeading: 'Tillegg',
+    appendixInline: 'tillegg',
   },
 
   lessonExtra: {
@@ -2588,6 +2775,7 @@ export const nb: Traduction = {
     abandon: 'Forlat denne turneringen',
     playThisGame: 'Spill dette partiet',
     results: 'Resultater',
+    simulatedTitle: 'Resultatet er trukket etter ratingforskjellen; partiet ble ikke spilt.',
     simulated: 'simulert',
   },
 
@@ -2668,6 +2856,8 @@ export const nb: Traduction = {
     registered: 'Påmeldt. Arenaen starter til avtalt tid.',
     takeABreak: 'Ta en pause',
     paused: 'På pause. Poengene dine beholdes.',
+    scoring:
+      'To poeng for seier, ett for remis. Fra den andre seieren på rad dobles poengene: slik kan arenaen vinnes helt til slutt.',
   },
 
   watch: {
@@ -2703,13 +2893,31 @@ export const nb: Traduction = {
     readOnly: '. Bare visning: du kan ikke trekke for andre.',
   },
 
+  entetes: {
+    tournois: 'Mot datamaskinen med en gang, eller i en arena med dem som er på nett.',
+  },
+
   tools: {
+    clockBlurb:
+      'To klokker, et tillegg, og hver trykker på sin side etter trekket. Koblet til et elektronisk brett skriver den ned partiet.',
+    eloBlurb:
+      'Ratingen din, K-faktoren, partiene: hva turneringen gir eller koster, og prestasjonen din. Etter FIDEs formel.',
     drawTitle: 'Loddtrekning',
+    drawBlurb: 'Hvem har hvit, hvem møter hvem, i hvilken rekkefølge. En loddtrekning alle kan se.',
     arbiterTitle: 'Dommerens huskelapp',
+    arbiterBlurb:
+      'Berørt brikke, ulovlig trekk, flagg, krevd remis: hva FIDEs regler sier, på én side.',
+    intro: 'Det som er nyttig rundt brettet: til et parti med ekte brikker overfor et menneske.',
   },
 
   community: {
     title: 'Fellesskap',
+    leaderboardBlurb:
+      'Hvem som spiller her, og på hvilket nivå. Hver betenkningstid har sin egen liste, oppgaver telles for seg.',
+    statsBlurb:
+      'Hva partiene sier om spillet ditt: åpningen med dårligst resultat, betenkningstiden som passer deg, og timen da du spiller dårlig.',
+    intro:
+      'De andre spillerne og det du gjør med dem: sammenligner deg, finner hverandre og ser hva partiene sier om spillet ditt.',
   },
 
   misc: {
@@ -2720,6 +2928,7 @@ export const nb: Traduction = {
     alsoIn: 'Også i {rubrique}',
     glossaryNotOurWord: 'Vi bruker ikke ordet «{mot}» her. Det du leter etter, heter {termes}.',
     glossaryNoMatch: 'Ingen begreper passer til «{mot}».',
+    loading3d: 'Laster 3D…',
     exitFullscreen: 'Avslutt fullskjerm',
     fullscreen: 'Fullskjerm',
     dailyQuest: 'Dagsoppdrag',
@@ -2758,16 +2967,20 @@ export const nb: Traduction = {
     undetailed: 'ikke spesifisert',
     footer:
       'Le Coup Parfait – fri programvare under lisensen AGPL-3.0. Ingen reklame, ingen sporing, ikke noe salg av data.',
+    wholeSection: 'hele seksjonen, vist stort',
   },
 
   quests: {
     left: 'Du har {n} oppdrag igjen i dag.',
     leftOne: 'Du har {n} oppdrag igjen i dag.',
+    doneToast: '+{xp} poeng',
+    doneToastStreak: '+{xp} poeng · rekke: {jours}',
     daily: 'Løs dagens utfordring',
     dailyAction: 'Finn trekket',
     play: 'Spill et parti',
     win: 'Vinn et parti',
     threePuzzles: 'Løs 3 oppgaver på rad',
+    threePuzzlesDetail: 'tre løst på én dag',
     solvePuzzles: 'Løs oppgaver',
   },
 
@@ -2777,6 +2990,7 @@ export const nb: Traduction = {
     lastMoveSecondsAgo: 'siste trekk for {n} s siden',
     lastMoveMinutesAgo: 'siste trekk for {n} min siden',
     readMore: 'Les mer',
+    wholeSection: 'hele seksjonen, vist stort',
     installTitle: 'Installer Le Coup Parfait',
     installIos:
       'Trykk på deleknappen og så «Legg til på Hjem-skjerm». Det åpner også for varsler på iPhone.',
@@ -2845,10 +3059,70 @@ export const nb: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'En administratorkonto kan ikke slettes herfra.',
+    deleteAccountWrongName: 'Brukernavnet stemmer ikke.',
+    deleteAccountWrongPassword: 'Feil passord.',
+    unreadable: 'Uleselig forespørsel.',
+    signInRequired: 'Du må logge inn.',
+    notFound: 'Ikke funnet.',
+    unavailable: 'Ikke tilgjengelig.',
+    actionFailed: 'Handlingen er ikke mulig.',
+    saveFailed: 'Kan ikke lagres.',
+    accountNotFound: 'Fant ikke kontoen.',
     passwordTooShort: 'Passordet er for kort (minst 8 tegn).',
+    gameNotFoundOrRated: 'Partiet finnes ikke eller er ratet: et ratet parti kan ikke slettes.',
+    noMoveToAnalyse: 'Ingen trekk å analysere.',
+    gameTooLongAnalysis: 'Partiet er for langt (høyst 300 halvtrekk).',
+    tooManyRequests: 'For mange forespørsler. Prøv igjen om noen minutter.',
+    tooManyResends: 'For mange nye utsendelser. Prøv igjen om noen minutter.',
+    tooManyAttempts: 'For mange forsøk. Prøv igjen om noen minutter.',
+    tooManyInvites: 'For mange invitasjoner sendt. Prøv igjen om noen minutter.',
+    noAddressOnFile: 'Ingen adresse registrert.',
+    noMailYet: 'Denne serveren sender ikke e-post ennå.',
+    nameAndPasswordRequired: 'Brukernavn og passord er påkrevd.',
+    accountsDown: 'Kontotjenesten er ikke tilgjengelig. Du kan spille videre uten konto.',
+    leaderboardDown: 'Ranglisten er midlertidig utilgjengelig.',
     gameNotFound: 'Fant ikke partiet.',
+    notYourTurn: 'Det er ikke din tur.',
     illegalMove: 'Ulovlig trekk.',
+    gameFinished: 'Partiet er slutt.',
+    gameCorrupt: 'Partiet kan ikke lenger leses: de lagrede trekkene er uleselige.',
+    gameChanged: 'Partiet har endret seg i mellomtiden. Last det på nytt før du trekker.',
+    friendUnknownUser: 'Ingen heter dette her.',
+    friendSelf: 'Det er vanskelig å bli venn med seg selv.',
+    friendAlready: 'Dere er allerede forbundet.',
+    analysisRefused: 'Analyseserveren avviste forespørselen.',
+    analysisTimeout: 'Analysen gikk tom for tid.',
+    analysisUnreachable:
+      'Analyseserveren kan ikke nås. Analysen fortsetter i nettleseren din, med mindre dybde.',
+    verifyLinkExpired: 'Lenken er utløpt. Be om en ny fra profilen din.',
+    verifyLinkUnknown: 'Lenken passer ikke til noe. Kanskje den allerede er brukt.',
+    providerRefused: 'Leverandøren avviste forespørselen.',
+    notInYourList: 'Personen er ikke i adresseboken din.',
+    playerNotFound: 'Fant ikke spilleren.',
+    dailyUnavailable: 'Dagens utfordring er ikke tilgjengelig.',
     noPuzzle: 'Oppgavene er snart tilbake. Prøv igjen om litt.',
+    pickAName: 'Velg et brukernavn.',
+    inviteMatchesNobody: 'Invitasjonslenken tilhører ingen.',
+    gameNotSaved: 'Partiet ble ikke lagret.',
+    challengeGoneOrExpired: 'Utfordringen finnes ikke eller er utløpt.',
+    challengeNotFound: 'Fant ikke utfordringen.',
+    chapterNotFound: 'Fant ikke kapittelet.',
+    studyNotFound: 'Fant ikke studien.',
+    requestTooLarge: 'Forespørselen er for stor.',
+    invalidName: 'Ugyldig navn: bare bokstaver, tall, bindestreker og understreker.',
+    directoryDown: 'Oversikten er ikke tilgjengelig.',
+    gameServerDown: 'Spillserveren kan ikke nås.',
+    pushFailed: 'Sendingen mislyktes. Sjekk varsler i telefonens innstillinger.',
+    notificationsUnconfigured: 'Varsler er ikke satt opp på denne serveren.',
+    deviceNotSubscribed: 'Enheten er ikke påmeldt.',
+    gameTooLong: 'Partiet er for langt.',
+    profilesDown: 'Profiltjenesten er ikke tilgjengelig.',
+    puzzlesDown: 'Oppgavetjenesten er ikke tilgjengelig.',
+    statsUnavailable: 'Statistikk er ikke tilgjengelig.',
+    tournamentNotFound: 'Fant ikke turneringen.',
+    tournamentGoneOrOver: 'Turneringen finnes ikke eller er slutt.',
+    neuralVoiceUnavailable: 'Den nevrale stemmen er ikke tilgjengelig.',
   },
 
   motifs: {
@@ -2927,14 +3201,393 @@ export const nb: Traduction = {
 
   niveaux: {
     debutant: 'Nybegynner',
+    apprenti: 'Lærling',
     club: 'Klubb',
     confirme: 'Avansert',
     fort: 'Sterk',
+    expert: 'Ekspert',
+  },
+
+  rangs: {
+    poulain: 'Føll',
+    cavale: 'Ganger',
+    eclaireur: 'Speider',
+    francTireur: 'Friskytter',
+    stratege: 'Strateg',
+    maitre: 'Gangerens mester',
+  },
+
+  axes: {
+    capture: {
+      attire: 'å ta materiale',
+      repousse: 'å la et slag gå forbi',
+    },
+    check: {
+      attire: 'å gi sjakk',
+      repousse: 'å unngå sjakker',
+    },
+    pawnPush: {
+      attire: 'å skyve bøndene frem',
+      repousse: 'å holde bøndene på plass',
+    },
+    development: {
+      attire: 'å utvikle brikkene',
+      repousse: 'å forsømme utviklingen',
+    },
+    sacrifice: {
+      attire: 'å ofre materiale',
+      repousse: 'å avslå ethvert offer',
+    },
+    quiet: {
+      attire: 'å spille stille trekk',
+      repousse: 'aldri å holde seg i ro',
+    },
   },
 
   arbitrage: {
+    title: 'Dommerens huskeliste',
+    intro:
+      'Situasjoner som oppstår i turneringer, og hva FIDEs sjakkregler, utgave 2023, sier om dem. Turneringsreglementet kan presisere enkelte punkter: det går foran. Er du i tvil, stopp klokkene og tilkall dommeren.',
+    sections: 'Deler',
+    disclaimer:
+      'Et sammendrag, ikke den offisielle teksten: FIDEs gjeldende sjakkregler er det som teller, og hver turnering kan legge til egne bestemmelser.',
+    paceSlow: 'Lang',
     paceRapid: 'Hurtigsjakk',
     paceBlitz: 'Lynsjakk',
+    'touche-joue': {
+      titre: 'Rørt brikke',
+      p1: 'En brikke som røres med vilje må flyttes hvis den er din, og slås hvis den er motstanderens, forutsatt at et lovlig trekk tillater det.',
+      p2: 'For å rette på en brikke sier du «j’adoube» før du rører den, og bare når du er i trekket.',
+      p3: 'Trekket er utført når brikken er sluppet på feltet, og fullført når klokken er trykket. Imellom er det ingen vei tilbake.',
+      p4: 'Ved rokade rører du kongen først, eller konge og tårn samtidig. Rører du tårnet først, kan du ikke rokere med det i det trekket: du må flytte det.',
+      p5: 'Trekket gjøres med én hånd, og samme hånd trykker på klokken.',
+    },
+    'coup-illegal': {
+      titre: 'Ulovlig trekk',
+      p1: 'Kongen etterlatt i sjakk, en brikke utenfor linjen sin, ulovlig rokade, glemt forvandling: man går tilbake til stillingen før trekket, og regelen om rørt brikke gjelder.',
+      p2: 'Første fullførte ulovlige trekk: to minutter ekstra til motstanderen. Andre av samme spiller: tapt parti, eller remis hvis motstanderen ikke kan sette matt.',
+      p3: 'Så snart det oppdages, også flere trekk senere: man går tilbake til stillingen før det.',
+      p4: 'Bare så lenge motstanderen ikke har gjort sitt neste trekk. Deretter står det ulovlige trekket, og partiet fortsetter.',
+      p5: 'Kongen slås aldri: å slå den er et ulovlig trekk, ikke en seier.',
+      p6: 'Å spille med to hender eller trykke på klokken uten å ha trukket straffes som et ulovlig trekk.',
+    },
+    pendule: {
+      titre: 'Klokke og flagg',
+      p1: 'Flagget har falt, partiet er tapt, med mindre motstanderen ikke kan sette matt med noen rekke lovlige trekk: remis.',
+      p2: 'Dommeren konstaterer at flagget har falt, og sier fra om det.',
+      p3: 'Uten dommer ved hvert brett må spilleren kreve det; dommeren gjør ikke oppmerksom på det.',
+      p4: 'Begge flaggene har falt, og ingen vet hvilket først: remis i siste periode, og alltid i hurtigsjakk og lynsjakk.',
+      p5: 'Man trykker ikke på klokken før trekket, holder ikke fingeren på den, løfter den ikke og slår ikke på den.',
+      p6: 'For å tilkalle dommeren stopper man begge klokkene. Ingen annen grunn tillater det.',
+    },
+    nulle: {
+      titre: 'Remis: tilby, kreve, konstatere',
+      p1: 'Man tilbyr remis etter trekket sitt og før klokken trykkes. Motstanderen sier ja med ord, nei med et trekk. Gjentatte tilbud forstyrrer og straffes.',
+      p2: 'Trefoldig gjentakelse: samme stilling, samme side i trekket, samme rett til rokade og en passant, tre ganger, ikke nødvendigvis på rad.',
+      p3: 'Femti trekk: femti fra hver side uten slag og uten bondetrekk.',
+      p4: 'For å kreve remis skriver spilleren i trekket ned trekket som gir stillingen, utfører det ikke, stopper klokkene og tilkaller dommeren. Riktig: remis. Feil: to minutter til motstanderen, og det noterte trekket må spilles.',
+      p5: 'Uten krav erklærer dommeren remis ved femte gjentakelse eller etter 75 trekk uten slag og bondetrekk.',
+      p6: 'Død stilling: ingen kan lenger sette matt (konge alene, konge og løper, konge og springer). Partiet er remis med en gang, også om et flagg faller etterpå.',
+      p7: 'Her, på nett: trefoldig gjentakelse og femtitrekksregelen gjelder av seg selv, uten krav. Når flagget faller, gjelder forbeholdet i artikkel 6.9: remis hvis motstanderen ikke lenger kunne sette matt.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, forvandling, en passant',
+      p1: 'Ingen rokade hvis kongen eller tårnet allerede har flyttet, hvis kongen står i sjakk, passerer et angrepet felt eller havner på det. Tårnet kan derimot være angrepet eller passere et angrepet felt.',
+      p2: 'Forvandling er obligatorisk, og brikken velges fritt, ikke nødvendigvis en dronning. Valget er tatt når den nye brikken berører feltet.',
+      p3: 'Et tårn på hodet er et tårn. Mangler brikken du vil ha, stopper du klokkene og ber dommeren om den.',
+      p4: 'En passant er bare mulig i trekket rett etter bondens dobbeltsteg.',
+    },
+    notation: {
+      titre: 'Notere partiet',
+      p1: 'Man noterer trekk for trekk, leselig og i algebraisk notasjon, sine egne og motstanderens. Det er forbudt å skrive ned trekket før det spilles, unntatt for å kreve remis.',
+      p2: 'Under fem minutter og uten minst tretti sekunders tillegg kan du slutte å notere. Skjemaet fylles ut etter tidskontrollen.',
+      p3: 'Ingen plikt til å notere.',
+      p4: 'Noteringsskjemaet tilhører arrangøren. Til slutt skriver begge spillerne resultatet på det og signerer.',
+    },
+    telephone: {
+      titre: 'Telefoner, forlate salen, oppførsel',
+      p1: 'Telefoner og alt som kan kommunisere: forbudt i spilleområdet. Reglementet kan tillate et avslått apparat i en veske, utenfor rekkevidde.',
+      p2: 'En telefon som ringer eller brukes: tapt parti, med mindre reglementet har en mildere straff. Motstanderen vinner, eller remis hvis matt ikke er mulig.',
+      p3: 'Den som er i trekket, forlater ikke spilleområdet. Ingen forlater det uten dommerens tillatelse.',
+      p4: 'Ingen notater, ingen analyse i salen, ingen råd fra andre, ingenting som forstyrrer motstanderen. Å ikke følge dommeren er i seg selv en forseelse.',
+    },
+    resultat: {
+      titre: 'Forsinkelse, oppgivelse, resultat',
+      p1: 'Forsinkelse: toleransen står i turneringsreglementet, som standard null hos FIDE, ofte tretti minutter eller en time i franske reglementer. Deretter tap, med mindre dommeren bestemmer noe annet.',
+      p2: 'Matt avslutter partiet i samme øyeblikk, hvis trekket er lovlig: et flagg som faller etterpå endrer ingenting.',
+      p3: 'Man gir opp ved å si det. Å legge ned kongen eller rekke fram hånden er ikke et resultat: man sier det, og så skriver man det.',
+      p4: 'Dommerens straffer, fra mildest til strengest: advarsel, ekstra tid til motstanderen, tidsfratrekk, tapt parti, utestengning fra turneringen.',
+    },
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Komme gjennom et helt parti',
+      promesse:
+        'Du vet hvordan brikkene går. Det som får deg til å tape er ikke strategi ennå: det er en glemt regel eller et vunnet parti du ikke klarer å avslutte.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De tre reglene alle glemmer',
+          pourquoi:
+            'Rokade, en passant og forvandling avgjør flere partier på dette nivået enn alt annet til sammen. Å tro at en passant er ulovlig koster en bonde og troen på at motstanderen jukset.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt med konge og tårn',
+          pourquoi:
+            'Sluttspillet man oftest når uten å kunne vinne det. Remis etter femtitrekksregelen med så stor fordel: det skjer, og ti minutter hindrer det.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt med dronningen uten patt',
+          pourquoi:
+            'Patt er den klassiske skuffelsen med en dronning mer. Det finnes én metode som unngår det, alltid den samme.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hva hver brikke er verdt',
+          pourquoi:
+            'Å bytte et tårn mot en springer «fordi det er et bytte» koster to bønder. Skalaen gjetter man ikke, man lærer den én gang.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Kjenn igjen matt i ett trekk',
+          pourquoi:
+            'Før du leter etter en plan, må du se matten når den er der. Det er også raskest å øve på: femti stillinger, så gjør øyet det selv.',
+        },
+      },
+    },
+    'pieces-en-prise': {
+      nom: 'Slutte å gi bort brikker',
+      promesse:
+        'Du kan avslutte et parti og sette matt. Det som nå koster flest poeng er enkelt: en brikke på et angrepet felt, og partiet snur.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Se hva som henger',
+          pourquoi:
+            'På dette trinnet avgjøres de fleste partier av en udekket brikke, ikke en kombinasjon. Det er den ene refleksen som er verdt flere hundre poeng.',
+        },
+        'la-fourchette-de': {
+          titre: 'Springergaffelen',
+          pourquoi:
+            'Springerens trekk er de nybegynnere ser dårligst, og den straffer hardest. En gaffel avgjør her hvert tredje parti.',
+        },
+        'les-quatre-mats': {
+          titre: 'De fire mattene man går på',
+          pourquoi:
+            'Skolematt, narrematt, Légal, Shilling: du får alle i dine ti første partier uten å skjønne det. Kan du dem, avverger du dem uten å tenke.',
+        },
+        'le-mat-du': {
+          titre: 'Matt på bakerste rad',
+          pourquoi:
+            'Tre bønder foran den rokerte kongen og et tårn som når siste rad. Den vanligste matten på alle nivåer.',
+        },
+        'les-trois-principes': {
+          titre: 'De tre åpningsprinsippene',
+          pourquoi:
+            'Ingen teori: en bonde i sentrum, brikkene ut, kongen trygg. Tre ideer er nok til ikke lenger å stå tapt i trekk ti.',
+        },
+      },
+    },
+    'voir-ladversaire': {
+      nom: 'Se hva motstanderen forbereder',
+      promesse:
+        'Du gir ikke bort brikker lenger. Det som bremser deg er at du ser på dine egne trekk og ikke hans: dyrest er taktikken du ikke så komme.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bindingen',
+          pourquoi:
+            'En brikke foran kongen kan ikke flytte, og alle kan angripe den. Rundt 1000 poeng er dette motivet man oftest rammes av uten å kjenne navnet.',
+        },
+        'l-attaque-a': {
+          titre: 'Avdekkingsangrepet',
+          pourquoi:
+            'Et trekk som åpner linjen for en annen brikke: to trusler i én. Umulig å avverge hvis du aldri har sett det.',
+        },
+        'le-memo-avant': {
+          titre: 'Sjekklisten før hvert trekk',
+          pourquoi:
+            'Fire spørsmål, ti sekunder: hva er endret, hva angriper han, hva lar jeg henge, holder trekket mitt. Det er den målbare forskjellen mellom 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt i to trekk',
+          pourquoi:
+            'To tvungne trekk fram. Øvelsen lærer deg å regne, og hjelper også der det ikke er noen matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De fire klassiske åpningsfeilene',
+          pourquoi:
+            'Dronningen for tidlig, samme brikke to ganger, kantbønder, glemt rokade. Hver vane koster et tempo per parti.',
+        },
+      },
+    },
+    'un-plan': {
+      nom: 'Spille med en plan',
+      promesse:
+        'Du ser taktikken på begge sider. Problemet er et annet: når det ikke er noe å slå, vet du ikke hva du skal gjøre, og venter på en feil.',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Åpne linjer',
+          pourquoi:
+            'Første spørsmål i et rolig midtspill: hvor skal tårnene? Svaret er nesten alltid det samme og ses i bondestrukturen.',
+        },
+        'l-avant-poste': {
+          titre: 'Forposten',
+          pourquoi:
+            'En springer på et felt ingen bonde kan angripe er verdt mer enn et dårlig plassert tårn. Den første posisjonelle ideen som virkelig endrer partier.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hva åpningen din vil',
+          pourquoi:
+            'Ti trekk teori hjelper ikke hvis du i det ellevte ikke vet hva du leter etter. Planen er tre setninger per åpning.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjern forsvareren',
+          pourquoi:
+            'Taktikk i en plans tjeneste: du fjerner brikken som holder alt, og stillingen faller av seg selv.',
+        },
+        'la-securite-du': {
+          titre: 'Begge kongers sikkerhet',
+          pourquoi:
+            'Å vite når man angriper motstanderens konge, og når ens egen er i fare. For tidlige angrep koster mer enn tapte.',
+        },
+      },
+    },
+    technique: {
+      nom: 'Utnytte og holde stand',
+      promesse:
+        'Du spiller med planer og blir ikke lenger overrasket. Det som mangler er teknikk: vunne stillinger som ender i remis, og sluttspill på følelsen.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opposisjonen',
+          pourquoi:
+            'Uten den ideen vinnes eller holdes ikke noe bondesluttspill. Den læres på én leksjon og varer livet ut.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadratregelen',
+          pourquoi:
+            'Å se med ett blikk om kongen rekker bonden. Den erstatter en beregning på seks trekk og tar aldri feil.',
+        },
+        'les-finales-objectif': {
+          titre: 'Sluttspill med oppgitt mål',
+          pourquoi:
+            '3568 ordnede stillinger med målet oppgitt (vinn eller hold remis) og en datamaskin som forsvarer seg best mulig. Trinnets mest lønnsomme trening.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Offeret som kan regnes ut',
+          pourquoi:
+            'Rundt 1600 overses færre offer enn det spilles dårlige. Øvelsen lærer deg å sjekke før du gir.',
+        },
+        'le-roi-devient': {
+          titre: 'Kongen blir en brikke',
+          pourquoi:
+            'I sluttspillet angriper kongen. Den som står fast her, gjemmer den av vane og taper tempo i hvert trekk.',
+        },
+      },
+    },
+    prophylaxie: {
+      nom: 'Forebygge før fremstøtet',
+      promesse:
+        'Du har teknikken og planene. Det som skiller deg fra 2200 er å spille mot den andres ideer, ikke bare for dine egne, og aldri mer tape et vunnet parti.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spidd og røntgenangrep',
+          pourquoi:
+            'Motiver som fortsatt er dyre på høyt nivå, fordi de virker gjennom brikker og sjekkes dårlig i tidsnød.',
+        },
+        'le-zugzwang': {
+          titre: 'Trekktvang',
+          pourquoi:
+            'I mange sluttspill den eneste veien til seier: motstanderen må trekke, og hvert trekk gjør det verre. Den forberedes, den finnes ikke.',
+        },
+        'relire-ses-propres': {
+          titre: 'Les dine egne partier på nytt',
+          pourquoi:
+            'Her gir generelle leksjoner lite: det som gjenstår er personlig og kan bare leses ett sted, i partiene dine.',
+        },
+        'les-positions-ou': {
+          titre: 'Stillinger der alt er dekket',
+          pourquoi:
+            'Det posisjonelle offeret og det langsiktige angrepet: det som er igjen når det ikke finnes taktikk. Der hentes poengene over 1900.',
+        },
+      },
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Ingenting hengende',
+      consigne:
+        'Gå gjennom brikkene dine før hvert trekk: hvilke er angrepet, og av hva? Ikke trekk før du har svaret.',
+      aRegarder:
+        'Hver gang kommentaren nevner en hengende brikke, din eller motstanderens, viser temaet seg.',
+    },
+    fourchettes: {
+      nom: 'Gafler',
+      consigne:
+        'Let etter felter der en springer når to brikker samtidig, dine eller motstanderens. Dronninger og bønder lager også gafler.',
+      aRegarder:
+        'Legg merke til par av brikker på felter av samme farge, et springertrekk fra hverandre.',
+    },
+    clouages: {
+      nom: 'Bindinger og spidd',
+      consigne:
+        'Still de tunge offiserene på linje med motstanderens brikker, og unngå å stille dine egne foran kongen eller dronningen din.',
+      aRegarder:
+        'Diagonalene og linjene der motstanderens konge og dronning står: der oppstår bindingene.',
+    },
+    couloir: {
+      nom: 'Bakrekken',
+      consigne:
+        'Hold øye med begge bakrekkene: motstanderens for å trenge inn, din egen for ikke å bli stengt inne. Tidlig et luftehull til kongen.',
+      aRegarder: 'Spør etter hvert bytte av tunge offiserer hvem som styrer åttende rad.',
+    },
+    developpement: {
+      nom: 'Få ut alle brikkene',
+      consigne:
+        'En bonde i sentrum, så en ny brikke i hvert trekk til alt er ute og kongen er trygg. Ingen brikke to ganger.',
+      aRegarder:
+        'Tell de utviklede brikkene i trekk ti. Åtte er utmerket; ved fire er dette temaet neste gang også.',
+    },
+    colonnes: {
+      nom: 'Åpne linjer',
+      consigne:
+        'Finn linjen uten bønder og sett et tårn der. Så det andre bak det første, og treng inn på sjuende rad.',
+      aRegarder:
+        'Bondestrukturen: den åpne linjen er allerede tegnet der, det er ingenting å regne på.',
+    },
+    'avant-poste': {
+      nom: 'Forposten',
+      consigne:
+        'Finn et framskutt felt som ingen fiendtlig bonde kan angripe, og sett en springer der. Den blir stående til slutten.',
+      aRegarder:
+        'Feltene foran motstanderens tilbakestående bønder, og de som strukturen har gitt opp for godt.',
+    },
+    'roi-expose': {
+      nom: 'Angripe kongen',
+      consigne:
+        'Tell angripere og forsvarere før angrepet. Tre mot to er nok; to mot tre virker aldri.',
+      aRegarder: 'Bondeskjoldet: så snart et felt åpner seg foran kongen, er temaet der.',
+    },
+    'pion-passe': {
+      nom: 'Fribonden',
+      consigne:
+        'Skap en fribonde der du har flertall, skyv den fram og sett tårnet bak. Blokker motstanderens med en springer.',
+      aRegarder:
+        'Så snart dronningene er borte, tell bøndene på hver fløy: flertallet sier hvor du skal spille.',
+    },
+    'deux-faiblesses': {
+      nom: 'Prinsippet om to svakheter',
+      consigne:
+        'Lås fast en første svakhet, og åpne så en ny front i den andre enden. Forsvaret kan ikke dekke begge.',
+      aRegarder:
+        'Isolerte, doble og tilbakestående bønder på begge sider: det er svakhetene man låser fast.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Enkelt og moderne.',
+    },
+    'pieces-rhos': {
+      note: 'Flate farger, falt i det fri.',
+    },
   },
 
   memo: {
@@ -2961,21 +3614,69 @@ export const nb: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hva hver brikke er verdt',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Matt på bakerste rad',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Fanget brikke',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Åpne linjer',
+      },
+      'avant-poste': {
+        title: 'Forposten',
+      },
+    },
+    finale: {
+      'roi-actif': {
+        title: 'Kongen blir en brikke',
+      },
+      opposition: {
+        title: 'Opposisjonen',
+      },
+      'regle-du-carre': {
+        title: 'Kvadratregelen',
+      },
+      'pion-passe': {
+        title: 'Fribonden',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bindingen',
+      },
+      decouverte: {
+        title: 'Avdekkingsangrepet',
+      },
+      'elimination-defenseur': {
+        title: 'Fjern forsvareren',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lær, spill og bli bedre i sjakk',
+    ogTitle: 'Le Coup Parfait — sjakk, endelig forklart',
     androidApp: 'Android-appen',
+    privacy: 'Personvernerklæring',
     deleteAccount: 'Slett kontoen din',
     installDesktop: 'Installer på datamaskinen',
     about: 'Om',
     admin: 'Administrasjon',
     friends: 'Venner',
     analysis: 'Analyser et parti',
+    sharedAnalysis: 'Et analysert parti',
+    listen: 'Lytt til kurset',
     learn: 'Lær',
     levelTest: 'Nivåtest',
     tier: 'Trinnet ditt',
@@ -2988,17 +3689,27 @@ export const nb: Traduction = {
     credits: 'Kreditering og lisenser',
     editor: 'Stillingsredigering',
     train: 'Trening',
+    study: 'Studie',
     studies: 'Studier',
     endgames: 'Sluttspill',
     glossary: 'Ordliste',
+    opponents: 'De kunstige motstanderne',
+    playFriend: 'Spill mot noen',
+    playLichess: 'Mot en spiller på Lichess',
     play: 'Spill',
+    local: 'Samme skjerm',
     computer: 'Mot datamaskinen',
     computerDesc: 'Tilpassede motstandere, fra det aller første trekket til stormester.',
+    liveGame: 'Direkte parti',
+    lesson: 'Læreparti',
     watch: 'Se et parti',
+    watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glemt passord',
     elo: 'Elo-kalkulator',
+    arbitration: 'Dommerens huskeliste',
     tools: 'Verktøy',
     draw: 'Loddtrekning',
+    stakes: 'Hva åpningene handler om',
     openings: 'Åpninger',
     more: 'Mer',
     settings: 'Innstillinger',
@@ -3007,8 +3718,10 @@ export const nb: Traduction = {
     duel: 'Oppgaveduell',
     reset: 'Nytt passord',
     stats: 'Statistikk',
+    tournament: 'Turnering',
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mot datamaskinen',
+    verify: 'Bekreftelse av adressen',
     vision: 'Brettsyn',
     lessonNotFound: 'Fant ikke leksjonen',
   },
@@ -3022,31 +3735,48 @@ export const nb: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} utfordrer deg til et parti',
+    unrecognisedFormat: 'Ukjent format',
     paste: 'Lim inn',
     asImage: 'Bilde',
     flip: 'Snu',
     clear: 'Tøm',
     remove: 'Fjern',
+    toMove: 'I trekket',
+    beforeEachMove: 'Før hvert trekk',
+    except: 'Unntatt',
+    syllabus: 'Pensum',
     refresh: 'Oppdater',
     chapter: 'Kapittel',
     undo: 'Angre',
     options: 'Alternativer',
     seeMyTier: 'Se trinnet mitt',
+    whichGames: 'Hvilke partier som vises',
     watch: 'Se på',
     back: 'Tilbake',
     startPosition: 'Utgangsstilling',
+    aNameAndPassword: 'et brukernavn og et passord',
+    freeNoEmail: 'gratis og uten krav om e-post',
+    playArrow: 'Spill →',
     nextMove: 'Neste trekk',
     toEnd: 'Slutt',
     capturedPieces: 'Slåtte brikker',
     send: 'Send',
     goDeeper: 'Gå i dybden',
+    service: 'Tjeneste',
     load: 'Hent',
+    mainNav: 'Hovednavigasjon',
     sections: 'Seksjoner',
     needsAccount: 'krever en konto',
+    quickNav: 'Hurtignavigasjon',
+    secondaryLinks: 'Andre lenker',
+    erase: 'Tøm',
     invitation: 'Invitasjon',
+    notification: 'Varsel',
     giveUp: 'Gi opp',
     reset: 'Tilbakestill',
     analyse: 'Analyser',
+    goPlay: 'Gå og spill',
+    deadLinkShort: 'Ubrukelig lenke',
     newRecord: 'Ny rekord!',
     show: 'Vis',
     hide: 'Skjul',
@@ -3059,6 +3789,14 @@ export const nb: Traduction = {
     doorComputer: 'Spill mot datamaskinen',
     createAccount: 'Opprett en konto',
     community: 'Fellesskap',
+    communityIntro:
+      'De andre spillerne og det du gjør med dem: sammenligner deg, finner hverandre og ser hva partiene sier om spillet ditt.',
+    leaderboardBlurb:
+      'Hvem som spiller her, og på hvilket nivå. Hver betenkningstid har sin egen liste, oppgaver telles for seg.',
+    friendsBlurb:
+      'Adresseboken din: hvem som er på nett, hvem som har utfordret deg, og invitasjonslenken til dem uten konto.',
+    statsBlurb:
+      'Hva partiene sier om spillet ditt: åpningen med dårligst resultat, betenkningstiden som passer deg, og timen da du spiller dårlig.',
     serverDown: 'Får ikke kontakt med serveren.',
     changeAvatar: 'Bytt avatar',
     pickAvatar: 'Velg en avatar',
@@ -3071,10 +3809,18 @@ export const nb: Traduction = {
     replayAnswer: 'Hør svaret på nytt',
     askPlaceholder: 'Still spørsmålet ditt…',
     askAboutPosition: 'Still spørsmålet ditt om stillingen',
+    driverChessnutUsb: 'Chessnut med kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (eksperimentell)',
+    driverMillenniumUsb: 'Millennium med kabel',
+    driverMillenniumUsbModels: 'ChessLink via USB',
+    driverPegasusModels: 'registrerer brikker, med lysdioder',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (uten lysdioder)',
     noBluetooth: 'Nettleseren støtter ikke Bluetooth.',
     noHid: 'Nettleseren støtter ikke WebHID.',
     noSerial: 'Nettleseren støtter ikke Web Serial.',
+    noStreams: 'Den serielle porten gir verken lesing eller skriving.',
     connectFailed: 'Kan ikke koble til.',
+    gattFailed: 'GATT-tilkoblingen mislyktes.',
     noCardChosen: 'Ingen brett valgt.',
     cardDisconnected: 'Brettet er frakoblet.',
     cardDisconnectedWhy: 'Brettet er frakoblet: {raison}',
@@ -3108,6 +3854,8 @@ export const nb: Traduction = {
     rowNext: 'Vis resten av raden',
     maiaDown: 'Maia er utilgjengelig.',
     engineCouldntPlay: 'Motoren kunne ikke trekke. Prøv igjen eller last siden på nytt.',
+    unreadableResponse: 'Uleselig svar fra leverandøren.',
+    noStream: 'Leverandøren sendte ingen datastrøm.',
     evalOverTime: 'Hvordan vurderingen endret seg i partiet',
     previousMove: 'Forrige trekk',
     seeYouSoon: 'Ses snart!',
@@ -3126,6 +3874,93 @@ export const nb: Traduction = {
       'Spørre motoren om det beste trekket?\n\nMotstanderen får beskjed i chatten til partiet.',
   },
 
+  catalog: {
+    setStauntonHint: 'Turneringsstandarden siden 1849.',
+    setMeridaHint: 'Skarpe konturer, svært leselige i liten størrelse.',
+    setAlphaHint: 'Massive silhuetter uten overflødige detaljer.',
+    setChessnutHint: 'Enkelt og moderne.',
+    setFantasy: 'Fantasi',
+    setFantasyHint: 'Skulpturelle former, myke skygger.',
+    setCeltic: 'Keltisk',
+    setCelticHint: 'Flettverk og inngraverte linjer.',
+    setSpatial: 'Rommet',
+    setSpatialHint: 'Futuristiske former i perspektiv.',
+    setRhosHint: 'Flate farger, falt i det fri.',
+    setPixelHint: 'En hyllest til 8-bits-brettene.',
+    setLetter: 'Bokstaver',
+    setLetterHint: 'Bare forbokstaver: best leselighet.',
+    boardAurore: 'Nordlys',
+    boardNoyer: 'Valnøtt',
+    boardMarbre: 'Marmor',
+    boardArdoise: 'Skifer',
+    boardMousse: 'Mose',
+    boardPapier: 'Papir',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepia',
+    matIvory: 'Elfenben',
+    matMarble: 'Marmor',
+    matGlass: 'Glass',
+    colClassic: 'Elfenben og ibenholt',
+    colClassicHint: 'Fargene på et ekte turneringssett.',
+    colPure: 'Hvitt og svart',
+    colPureHint: 'Størst kontrast, ingen tvil.',
+    colWood: 'Lønn og valnøtt',
+    colWoodHint: 'To tresorter, varme.',
+    colMarble: 'Marmor',
+    colMarbleHint: 'Kaldt og mineralsk.',
+    colTheme: 'Følg temaet',
+    colThemeHint: 'Brikkene får brettets farger.',
+    colCustom: 'Tilpasset',
+    colCustomHint: 'Velg de to fargene selv.',
+    careerGate: 'Karrieren krever en konto',
+    careerGateWhy:
+      'Tolv kapitler og fremgang som blir værende: det ga ingen mening om den forsvant med fanen.',
+    careerGain1: 'Stjernene, rangen og bragdene dine lagres',
+    careerGain2: 'Fortsett der du slapp, på enhver enhet',
+    careerGain3: 'En motstander på ditt virkelige nivå, kapittel for kapittel',
+    tourneyGate: 'Turneringer krever en konto',
+    tourneyGateWhy:
+      'En arena setter opp spillere over flere runder: den må kunne finne deg mellom partiene.',
+    tourneyGain1: 'Opprett en arena og meld på andre spillere',
+    tourneyGain2: 'En stilling som løper fra runde til runde',
+    tourneyGain3: 'Soloturneringer mot datamaskinen, med tabell',
+    friendsGate: 'Vennelisten krever en konto',
+    friendsGateWhy: 'Venner finner hverandre på brukernavnet: derfor trenger du et.',
+    friendsGain1: 'Utfordre noen med ett klikk, uten lenke',
+    friendsGain2: 'Se hvem som er på nett, og hvem som venter på trekket ditt',
+    friendsGain3: 'En invitasjonslenke i ditt navn',
+    corrGate: 'Korrespondanse krever en konto',
+    corrGateWhy:
+      'Et parti som varer i dager, må kjenne deg igjen hver gang, ellers er det borte når den første fanen lukkes.',
+    corrGain1: 'Flere partier i gang, i ditt eget tempo',
+    corrGain2: 'En teller som viser hvor det er din tur',
+    corrGain3: 'Ingenting å la stå åpent mellom to trekk',
+    statsGate: 'Statistikk krever en konto',
+    statsGateWhy:
+      'Den beregnes fra de lagrede partiene dine: uten konto tilhører ingen partier noen.',
+    statsGain1: 'Presisjonen og den anslåtte Elo-en din, parti for parti',
+    statsGain2: 'De mest spilte åpningene dine og resultatene',
+    statsGain3: 'Fasen av partiet som koster deg flest poeng',
+    studiesGate: 'Studier krever en konto',
+    studiesGateWhy:
+      'En studie er din og finnes igjen fra gang til gang: vi må vite hvem som eier den.',
+    studiesGain1: 'Kommenterte stillinger, lagret og gjenopptatt',
+    studiesGain2: 'Variantene dine lagret med kommentarer',
+    dailyGate: 'Dagens utfordring krever en konto',
+    dailyGateWhy:
+      'Samme stilling for alle, én gang om dagen: det er en rekke, og en rekke telles over tid.',
+    dailyGain1: 'Dagene dine på rad og rekorden din',
+    dailyGain2: 'Dagens mål og poengene for dem',
+    dailyGain3: 'Vanlige oppgaver er fortsatt frie og ubegrensede',
+  },
+
+  announce: {
+    fromTeam: 'Et ord fra teamet',
+    forYou: 'Melding til deg',
+    signed: 'fra {auteur}',
+    dismiss: 'Lukk meldingen',
+  },
+
   admin: {
     title: 'Administrasjon',
     tabTools: 'Verktøy',
@@ -3135,6 +3970,7 @@ export const nb: Traduction = {
     tryAgain: 'Prøv igjen om litt.',
     serverDown: 'Får ikke kontakt med serveren.',
     modeComputer: 'Mot datamaskinen',
+    modeTournament: 'Turnering',
     modeCorrespondence: 'Korrespondanse',
     paceRapid: 'Hurtigsjakk',
     paceClassical: 'Klassisk',
@@ -3145,6 +3981,7 @@ export const nb: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Alle',
     filterOnline: 'På nett',
+    actionImpossible: 'Handlingen er ikke mulig.',
     search: 'Søk',
     online: 'pålogget',
     gamesCount: '{n} partier',
@@ -3158,9 +3995,47 @@ export const nb: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Sjakk',
+    avatarChessHint: 'Brikkene i spillet, for å holde oss til temaet.',
+    avatarAnimals: 'Dyr',
+    avatarAnimalsHint: 'Lettest å kjenne igjen i liten størrelse.',
+    avatarCreatures: 'Skapninger',
+    avatarCreaturesHint: 'For dem som liker fantasien.',
+    avatarNature: 'Natur',
+    avatarNatureHint: 'Enkelt, leselig, uten store ord.',
+    avatarObjects: 'Ting',
+    avatarObjectsHint: 'Litt karakter, uten maskot.',
     checkmate: 'Sjakkmatt',
+    gains: 'Vinner {n} poeng',
+    gainsOne: 'Vinner {n} poeng',
+    loses: 'Taper {n} poeng',
+    losesOne: 'Taper {n} poeng',
     evenTrade: 'Jevnt bytte',
     safeSquare: 'Trygt felt',
+    withCheck: ' · sjakk',
+    defaultVoice: 'standardstemme',
+    systemDefaultVoice: 'systemets standardstemme',
+    neuralDown: 'Den nevrale stemmeserveren svarer ikke.',
+    engineSlow: 'Motoren bruker for lang tid på å starte.',
+    engineStopped: 'Motoren er stoppet',
+    engineNotStarted: 'Motoren er ikke startet',
+    analysisCancelled: 'Analysen er avbrutt',
+    positionRejected: 'Ugyldig stilling: motoren kan ikke analysere den.',
+    iaUnreadable: 'Uleselig svar fra leverandøren.',
+    iaNoStream: 'Leverandøren sendte ingen datastrøm.',
+    loading3d: 'Laster 3D…',
+    iaModelUnavailable: 'Modellen er ikke tilgjengelig for nøkkelen din. Velg en annen fra listen.',
+    iaKeyRefused: 'Nøkkelen din ble avvist. Sjekk den i innstillingene.',
+    iaOutOfCredit: 'Kreditten din hos leverandøren er brukt opp.',
+    iaNoSuchModel: 'Modellen finnes ikke hos leverandøren. Velg en annen.',
+    iaTooMany: 'For mange forespørsler på rad. Vent noen sekunder.',
+    iaUnreachable:
+      'Tjenesten kan ikke nås. Kjører den på din egen maskin, så la den svare nettsider (variabelen OLLAMA_ORIGINS for Ollama).',
+    iaTimeout: 'Leverandøren brukte for lang tid på å svare.',
+    iaPickModel: 'Velg en modell først.',
+    iaEnterKey: 'Skriv inn nøkkelen din først.',
+    iaServerError: 'Leverandøren har problemer (feil {code}). Prøv igjen om litt.',
+    iaNoProvider: 'Ingen leverandør er satt opp.',
   },
 
   common: {
@@ -3168,6 +4043,9 @@ export const nb: Traduction = {
     moveNumber: 'Trekk {n}',
     moveNumberLower: 'trekk {n}',
     by: 'av {nom}',
+    assistant: 'Assistent',
+    evaluation: 'Vurdering: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Hvit',
     black: 'Svart',
     bullet: 'Bullet',
