@@ -118,6 +118,7 @@ export default function CorrespondencePage() {
   if (games === null) {
     return (
       <div className="page-etroite">
+        <TitreDePage>{t('correspondence.title')}</TitreDePage>
         <EmptyState
           icon={<Mailbox size={28} />}
           title={t('correspondence.needsAccount')}

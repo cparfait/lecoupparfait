@@ -235,6 +235,7 @@ export const en: Dictionary = {
   },
   /** Les écrans et leurs volets : voir `lib/navigation.ts`. */
   ecrans: {
+    quetes: 'Daily puzzle and quests',
     theme: 'Themed game',
     adversaires: 'The opponents',
     apprendre: 'Learn',

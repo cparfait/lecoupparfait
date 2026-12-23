@@ -768,61 +768,57 @@ export default function PuzzlesPage() {
   return (
     <div className="etude mx-auto w-full max-w-[1100px] px-3 py-4 [--reserve-portrait:23rem] sm:px-5 lg:py-8">
       <div className="etude-tete">
-        <Volets actif={modeDefi ? '/puzzles?defi=1' : '/puzzles'} className="mb-4 paysage:hidden" />
-        {/* ── Filtres et score ───────────────────────────────────────── */}
-        <div className="mb-4 flex flex-wrap items-center gap-2">
-          {/* Le titre dit où l'on est.
-
-            Il affichait « Puzzles » dans les deux cas, et proposait juste à
-            côté une manche chronométrée : rien ne distinguait le défi du jour
-            — une position unique, partagée, qui compte pour la série — d'une
-            séance d'entraînement libre. C'est ce qui rendait « Puzzle suivant »
-            crédible là où il n'y a pas de suivant. */}
-          {/* Sur téléphone, le titre et le haut-parleur tiennent la première
-              rangée, les pastilles la seconde : le bouton se retrouvait seul
-              sur sa ligne, à gauche. */}
-          <h1 className="font-display text-2xl font-bold tracking-tight max-sm:-order-2 max-sm:basis-[calc(100%-3.5rem)]">
-            {t(modeDefi ? 'puzzles.dailyPuzzle' : 'puzzles.title')}
+        <div className="flex items-center gap-3">
+          <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem] paysage:text-[1.4rem]">
+            {t('puzzles.title')}
+            {modeDefi && <span className="sr-only"> : {t('puzzles.dailyPuzzle')}</span>}
           </h1>
-          {modeDefi ? (
-            <Chip tone={defiDejaFait ? 'success' : 'accent'}>
-              {defiDejaFait ? <Check size={11} aria-hidden /> : <Swords size={11} aria-hidden />}
-              {t(defiDejaFait ? 'puzzles.dailyAlreadyDone' : 'puzzles.dailyOnlyOne')}
-            </Chip>
-          ) : null}
-          {playerRating !== null && (
-            <Chip tone="accent">
-              <Target size={11} aria-hidden />
-              {playerRating}
-              {ratingDelta !== null && (
-                <span
-                  className={ratingDelta >= 0 ? 'text-[var(--q-best)]' : 'text-[var(--q-blunder)]'}
-                >
-                  {ratingDelta >= 0 ? ' +' : ' '}
-                  {ratingDelta}
-                </span>
-              )}
-            </Chip>
-          )}
-          {streak > 1 && (
-            <Chip tone="warning">
-              <Flame size={11} aria-hidden />
-              {t('puzzles.streakChip', { n: streak })}
-            </Chip>
-          )}
-
-          {/* La voix annonce la position et lit la solution. Le bouton est ici,
-            à côté de ce qu'il fait taire, et non dans la barre de navigation
-            où un haut-parleur ne dit pas ce qu'il coupe. */}
           {/* La bascule de vue, en tête et non sous le plateau : la rangée
               qu'elle y prenait est rendue au plateau. Le plateau la dessine
               lui-même dans cet emplacement, plein écran compris. Masqué sous
               `sm`, où le plateau n'a de toute façon pas de rangée. */}
-          <div ref={setEmplacementBascule} className="ml-auto hidden sm:block" />
-          <div className="max-sm:-order-1 max-sm:ms-auto">
+          <div ref={setEmplacementBascule} className="ms-auto hidden sm:block" />
+          {/* La voix annonce la position et lit la solution. Le bouton est ici,
+              à côté de ce qu'il fait taire, et non dans la barre de navigation
+              où un haut-parleur ne dit pas ce qu'il coupe. */}
+          <div className="max-sm:ms-auto">
             <VoiceQuickToggle />
           </div>
         </div>
+        <Volets actif={modeDefi ? '/puzzles?defi=1' : '/puzzles'} className="mb-4 paysage:hidden" />
+        {/* ── Score ──────────────────────────────────────────────────── */}
+        {(modeDefi || playerRating !== null || streak > 1) && (
+          <div className="mb-4 flex flex-wrap items-center gap-2 paysage:shrink-0 paysage:flex-nowrap">
+            {modeDefi ? (
+              <Chip tone={defiDejaFait ? 'success' : 'accent'}>
+                {defiDejaFait ? <Check size={11} aria-hidden /> : <Swords size={11} aria-hidden />}
+                {t(defiDejaFait ? 'puzzles.dailyAlreadyDone' : 'puzzles.dailyOnlyOne')}
+              </Chip>
+            ) : null}
+            {playerRating !== null && (
+              <Chip tone="accent">
+                <Target size={11} aria-hidden />
+                {playerRating}
+                {ratingDelta !== null && (
+                  <span
+                    className={
+                      ratingDelta >= 0 ? 'text-[var(--q-best)]' : 'text-[var(--q-blunder)]'
+                    }
+                  >
+                    {ratingDelta >= 0 ? ' +' : ' '}
+                    {ratingDelta}
+                  </span>
+                )}
+              </Chip>
+            )}
+            {streak > 1 && (
+              <Chip tone="warning">
+                <Flame size={11} aria-hidden />
+                {t('puzzles.streakChip', { n: streak })}
+              </Chip>
+            )}
+          </div>
+        )}
 
         {/* ── Les thèmes, sur une seule rangée ─────────────────────────────
           Douze pastilles qui se replient, cela fait quatre rangées sur un

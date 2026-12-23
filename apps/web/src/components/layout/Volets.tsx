@@ -38,10 +38,12 @@ export function Volets({
 
   if (!ecran?.volets) return null
   return (
+    // -mx-3 : la plus petite marge de page. Plus large, la rangée débordait des
+    // écrans à plateau, dont la marge n'est que de 12 px.
     <nav
       aria-label={t(ecran.labelKey)}
       className={clsx(
-        'relative -mx-4 flex gap-1 overflow-x-auto border-b border-line px-4 [scrollbar-width:none] sm:mx-0 sm:px-0 print:hidden',
+        'relative -mx-3 flex gap-6 overflow-x-auto border-b border-line px-3 [scrollbar-width:none] sm:mx-0 sm:px-0 print:hidden',
         className,
       )}
     >
@@ -54,7 +56,7 @@ export function Volets({
             href={volet.href}
             aria-current={ici ? 'page' : undefined}
             className={clsx(
-              'flex min-h-12 shrink-0 items-center whitespace-nowrap border-b-[3px] px-3 text-[15px] font-semibold transition-colors',
+              'flex min-h-12 min-w-11 shrink-0 items-center justify-center whitespace-nowrap border-b-[3px] text-[15px] font-semibold transition-colors',
               ici
                 ? 'border-accent text-ink'
                 : 'border-transparent text-muted hover:border-line-strong hover:text-ink',

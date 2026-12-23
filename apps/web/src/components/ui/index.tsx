@@ -259,15 +259,16 @@ export function TitreDePage({
 
   if (ecran) {
     return (
-      <header className="mb-5 md:mb-7">
-        <div className="mb-1 flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
-          <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem]">
+      // Téléphone couché : titre et volets sur une ligne, la hauteur va au plateau.
+      <header className="mb-5 md:mb-7 paysage:mb-2 paysage:flex paysage:items-center paysage:gap-6">
+        <div className="mb-1 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 paysage:mb-0 paysage:shrink-0">
+          <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem] paysage:text-[1.4rem]">
             {t(ecran.labelKey)}
             <span className="sr-only"> : {children}</span>
           </h1>
           {action && <div className="shrink-0">{action}</div>}
         </div>
-        <Volets />
+        <Volets className="paysage:min-w-0 paysage:flex-1" />
       </header>
     )
   }

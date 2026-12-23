@@ -237,6 +237,7 @@ export const fr = {
   },
   /** Les écrans et leurs volets : voir `lib/navigation.ts`. */
   ecrans: {
+    quetes: 'Défi et quêtes du jour',
     theme: 'Partie à thème',
     adversaires: 'Les adversaires',
     apprendre: 'Apprendre',

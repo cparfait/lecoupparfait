@@ -310,6 +310,7 @@ function FriendsBook() {
   if (me === null) {
     return (
       <div className="page-etroite">
+        <TitreDePage>{t('friends.title')}</TitreDePage>
         <EmptyState
           icon={<Users size={28} />}
           title={t('friends.needsAccount')}

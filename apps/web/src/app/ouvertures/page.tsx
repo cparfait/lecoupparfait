@@ -319,7 +319,7 @@ export default function OpeningsPage() {
             elle, remonter au plateau le glisse sous la barre de navigation. */}
         <div
           ref={plateau}
-          className="etude-plateau min-w-0"
+          className="etude-plateau min-w-0 paysage:flex-row!"
           style={{ scrollMarginTop: 'calc(var(--entete) + 0.5rem)' }}
         >
           <div className="etude-cadre">
@@ -333,7 +333,9 @@ export default function OpeningsPage() {
             />
           </div>
 
-          <div className="mt-2 flex gap-1.5">
+          {/* Téléphone couché : les deux boutons passent à droite du plateau,
+              en icônes. Dessous, le plateau les recouvrait. */}
+          <div className="mt-2 flex gap-1.5 paysage:mt-0 paysage:flex-col">
             <Button
               size="sm"
               variant="ghost"
@@ -341,7 +343,7 @@ export default function OpeningsPage() {
               onClick={undo}
               disabled={history.length === 0}
             >
-              {t('bits.back')}
+              <span className="paysage:sr-only">{t('bits.back')}</span>
             </Button>
             <Button
               size="sm"
@@ -350,7 +352,7 @@ export default function OpeningsPage() {
               onClick={reset}
               disabled={history.length === 0}
             >
-              {t('bits.startPosition')}
+              <span className="paysage:sr-only">{t('bits.startPosition')}</span>
             </Button>
           </div>
 
@@ -576,7 +578,7 @@ export default function OpeningsPage() {
         </div>
       </div>
 
-      <p className="mt-6 text-center text-[12px] text-faint">
+      <p className="mt-6 text-center text-[12px] text-faint paysage:hidden">
         {t('openings.datasetNote', { source: 'lichess-org/chess-openings' })}
       </p>
     </div>

@@ -22,7 +22,7 @@ import { useLegalMoves } from '@/lib/game/useLegalMoves.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
 import { playMoveFor, playSound } from '@/lib/sound.ts'
-import { speak, stopSpeaking } from '@/lib/speech.ts'
+import { langueDuTexte, speak, stopSpeaking } from '@/lib/speech.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { vibrer } from '@/lib/vibration.ts'
 
@@ -89,12 +89,14 @@ export function Exercice({
   const jouable = etat === 'cherche'
   const coups = useLegalMoves(fen, jouable)
 
-  const question = t(`colonne.q.${donnee.question}`)
+  const cleDeLaQuestion: TranslationKey = `colonne.q.${donnee.question}`
+  const question = t(cleDeLaQuestion)
   useEffect(() => {
     if (!voix) return
-    speak(question)
+    // Une question restée en anglais se lit avec une voix anglaise.
+    speak(question, { langue: langueDuTexte(cleDeLaQuestion) })
     return () => stopSpeaking()
-  }, [question, voix])
+  }, [question, cleDeLaQuestion, voix])
 
   // Au clavier, la suite est sous la touche Entrée dès que c'est trouvé.
   useEffect(() => {
