@@ -19,6 +19,9 @@ test('un coup du moteur se dit dans chaque langue', () => {
   assert.equal(sanToSpeech('O-O-O+', 'pl'), 'długa roszada szach')
   assert.equal(sanToSpeech('Raxd1', 'it'), 'torre prende in d 1')
   assert.equal(sanToSpeech('e8=Q+', 'pt'), 'peão é 8 promove a dama xeque')
+  assert.equal(sanToSpeech('Nf3', 'uk'), 'кінь еф 3')
+  assert.equal(sanToSpeech('Bxc4', 'cs'), 'střelec bere na c 4')
+  assert.equal(sanToSpeech('Rd1', 'sv'), 'torn d 1')
 })
 
 test('la lettre locale passe avant la lettre anglaise', () => {
@@ -28,6 +31,10 @@ test('la lettre locale passe avant la lettre anglaise', () => {
   assert.equal(sanToSpeech('Ka1', 'tr', 'tr'), 'kale a 1')
   assert.equal(sanToSpeech('Крf1', 'ru', 'ru'), 'король эф 1')
   assert.equal(sanToSpeech('Кf3', 'ru', 'ru'), 'конь эф 3')
+  assert.equal(sanToSpeech('Крf1', 'uk', 'uk'), 'король еф 1')
+  // Le `S` tchèque est un fou, le `S` suédois un cavalier.
+  assert.equal(sanToSpeech('Sf3', 'cs', 'cs'), 'střelec f 3')
+  assert.equal(sanToSpeech('Sf3', 'sv', 'sv'), 'springare f 3')
 })
 
 test('un coup cité dans une phrase est épelé, dans toutes les écritures', () => {
@@ -46,7 +53,7 @@ test('aucun mot français ne passe dans une phrase étrangère', () => {
   )
   assert.equal(textePourLaVoix('Nf3?', 'en'), 'knight f 3, mistake,')
   // Une langue sans vocabulaire perd ses symboles, et n'emprunte aucun mot.
-  assert.equal(textePourLaVoix('**Bra** drag: e4!', 'sv'), 'Bra drag: e 4,')
+  assert.equal(textePourLaVoix('**Hyvä** siirto: e4!', 'fi'), 'Hyvä siirto: e 4,')
   // « pat » ne devient « patte » qu'en français.
   assert.equal(textePourLaVoix('Pat ist remis.', 'de'), 'Pat ist remis.')
   assert.equal(textePourLaVoix('Le pat est nul.', 'fr'), 'Le patte est nul.')

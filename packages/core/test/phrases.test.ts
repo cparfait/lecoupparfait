@@ -164,6 +164,8 @@ describe('les tables de phrases', () => {
     assert.equal(localiseSan('e8=Q', 'de'), 'e8=D')
     assert.equal(localiseSan('O-O-O', 'pl'), 'O-O-O')
     assert.equal(localiseSan('Nf3', 'zh'), 'Nf3')
+    assert.equal(localiseSan('Bc4', 'cs'), 'Sc4')
+    assert.equal(localiseSan('Kxd5+', 'uk'), 'Крxd5+')
     assert.equal(localiseSan('Nf3', 'es', 'figurine'), '♘f3')
   })
 

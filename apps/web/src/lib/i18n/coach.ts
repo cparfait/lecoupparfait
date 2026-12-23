@@ -20,6 +20,14 @@ const CHARGEURS_DU_COACH: Record<LangueATable, () => Promise<{ table: TableDePhr
   tr: () => import('@coupparfait/core/phrases/tr'),
   hi: () => import('@coupparfait/core/phrases/hi'),
   zh: () => import('@coupparfait/core/phrases/zh'),
+  ja: () => import('@coupparfait/core/phrases/ja'),
+  ar: () => import('@coupparfait/core/phrases/ar'),
+  ko: () => import('@coupparfait/core/phrases/ko'),
+  uk: () => import('@coupparfait/core/phrases/uk'),
+  vi: () => import('@coupparfait/core/phrases/vi'),
+  id: () => import('@coupparfait/core/phrases/id'),
+  cs: () => import('@coupparfait/core/phrases/cs'),
+  sv: () => import('@coupparfait/core/phrases/sv'),
 }
 
 function aUneTable(locale: string): locale is LangueATable {
