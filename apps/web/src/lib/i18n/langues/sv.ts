@@ -5743,8 +5743,903 @@ export const sv: Traduction = {
       },
     },
     pieges: {
+      title: 'Att gillra fällor och undvika dem',
+      description:
+        'Fjorton öppningsfällor, inlärda från båda sidor: först gillrar du fällan och för den till vinst, sedan ser du den komma och undviker den. Alla finns i öppningar som folk verkligen spelar, och varje genomgång säger vad det kostar när motståndaren inte nappar.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Två pjäser mot f7, en offrad springare och den svarta kungen ute i det fria i drag sju. Sedan det enda draget som vederlägger alltihop.',
+        opening: 'Italienskt parti, Tvåspringarspelet',
+        risk: 'En springare',
+        theme: 'Utdragen kung',
+        caution:
+          'Du ger en pjäs för ett angrepp, inte för material. Kan svart försvaret Sa5 har du helt enkelt en pjäs mindre och inget för den.',
+        e1: {
+          say: 'Fegatello, ”lever” på italienska. Vit offrar en springare på f7 för att dra ut den svarta kungen. Vi börjar med att gillra fällan.',
+        },
+        e2: {
+          say: 'Kungsbonden, som vanligt.',
+          instruction: 'Spela e4',
+        },
+        e3: {
+          say: 'Springare f3, som angriper e5.',
+          instruction: 'Spela springaren till f3',
+        },
+        e4: {
+          say: 'Och löparen till c4. Titta noga på diagonalen: den slutar på f7.',
+          instruction: 'Spela löparen till c4',
+        },
+        e5: {
+          say: 'Svart utvecklar springaren och bryr sig inte om f7. Det går att spela, men då måste man veta vad som kommer.',
+        },
+        e6: {
+          say: 'Springare g5. Nu angriper två pjäser f7, och f7 försvaras bara av kungen.',
+          instruction: 'Spela springaren till g5',
+        },
+        e7: {
+          say: 'Svart går till motangrepp i centrum. Ta bonden.',
+          instruction: 'Slå på d5 med e-bonden',
+        },
+        e8: {
+          say: 'Där är felet. Att slå tillbaka på d5 med springaren lämnar f7 utan tillräckligt försvar. Hela fällan vilar på det enda draget.',
+        },
+        e9: {
+          say: 'Springaren slår på f7. Du ger en pjäs, och du vet varför.',
+          instruction: 'Slå på f7 med springaren',
+        },
+        e10: {
+          say: 'Dam f3. Schack, och samtidigt angrips den bundna springaren på d5.',
+          instruction: 'Spela damen till f3',
+        },
+        e11: {
+          say: 'Den svarta kungen står mitt på brädet i drag åtta, springaren på d5 är angripen två gånger, och vit har fortfarande alla pjäser att utveckla. Det är mer än nog för en pjäs.',
+        },
+        e12: {
+          say: 'Nu byter vi sida. Du spelar svart och ska undvika allt det där.',
+        },
+        e13: {
+          say: 'Svara i centrum.',
+          instruction: 'Spela e5',
+        },
+        e14: {
+          say: 'Försvara din bonde.',
+          instruction: 'Spela springaren till c6',
+        },
+        e15: {
+          say: 'Utveckla kungsspringaren.',
+          instruction: 'Spela springaren till f6',
+        },
+        e16: {
+          say: 'Springaren kommer till g5. Enda svaret är att slå till i centrum.',
+          instruction: 'Spela d5',
+          hint: 'Bonden på d7 går två rutor och angriper i förbifarten löparen på c4.',
+        },
+        e17: {
+          say: 'Och här är draget som vederlägger hela fällan: springare a5. Den angriper löparen på c4 i stället för att slå tillbaka på d5.',
+          instruction: 'Spela springaren från c6 till a5',
+          hint: 'Ta inte tillbaka bonden: det är precis vad vit väntar på. Ge dig på löparen.',
+        },
+        e18: {
+          say: 'Löparen måste fly, f7 angrips nu bara av en pjäs, och i värsta fall ger svart tillbaka bonden på d5. Ett drag, och Fegatello finns inte längre.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Elefantfällan',
+        summary:
+          'En bonde som ser ut att falla av sig själv, och en dam som ges bort för att vinna en pjäs. Den lönsammaste fällan i Damgambit.',
+        opening: 'Avböjd damgambit',
+        risk: 'Ingenting',
+        theme: 'Överbelastad försvarare',
+        caution:
+          'Du provocerar ingenting: du väntar på ett slag på d5 som vit inte har någon anledning att spela. Det är en fälla man drar nytta av, inte en man gillrar.',
+        e1: {
+          say: 'Den här råkar man oftare ut för än gillrar. Du spelar svart, och du ska låta vit ta en bonde som inte går att ta.',
+        },
+        e2: {
+          say: 'Svara symmetriskt.',
+          instruction: 'Spela d5',
+        },
+        e3: {
+          say: 'Damgambit. Stöd bonden på d5 med e-bonden.',
+          instruction: 'Spela e6',
+        },
+        e4: {
+          say: 'Utveckla kungsspringaren.',
+          instruction: 'Spela springaren till f6',
+        },
+        e5: {
+          say: 'Löparen binder din springare på f6 mot damen. Det är den bindningen vit kommer att tro på.',
+        },
+        e6: {
+          say: 'Springaren från b8 till d7. Den ger f6 en försvarare till, och gillrar fällan.',
+          instruction: 'Spela springaren från b8 till d7',
+          hint: 'Springaren från b8 går till d7, ingen annanstans.',
+        },
+        e7: {
+          say: 'Slå tillbaka med e-bonden.',
+          instruction: 'Slå på d5 med bonden på e6',
+        },
+        e8: {
+          say: 'Där. Vit slår på d5 för att din springare på f6 är bunden. Fast den är inte bunden på riktigt: det som står bakom är värt mindre än det du strax vinner.',
+        },
+        e9: {
+          say: 'Slå springaren med din springare på f6. Ja, du förlorar damen.',
+          instruction: 'Slå på d5 med springaren på f6',
+          hint: 'Den bundna springaren flyttar ändå. Gör det.',
+        },
+        e10: {
+          say: 'Och nu draget som hela fällan handlar om: löpare b4, schack.',
+          instruction: 'Spela löparen från f8 till b4',
+        },
+        e11: {
+          say: 'Vit måste ställa damen emellan. Ta henne.',
+          instruction: 'Slå damen på d2',
+        },
+        e12: {
+          say: 'Och du tar tillbaka löparen som slagit läger på din ruta d8.',
+          instruction: 'Slå på d8 med kungen',
+        },
+        e13: {
+          say: 'Räkna: du gav en dam och en löpare och fick en dam, en springare och en löpare. En pjäs mer, och partiet är vunnet. Den allmänna lärdomen: en bindning mot damen förbjuder inte pjäsen att flytta, den kräver att man räknar.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Kieningerfällan',
+        summary:
+          'Kvävmatt i drag åtta, mitt i öppningen, för att en bonde som slås på kanten öppnar en linje som ingen tittat på.',
+        opening: 'Budapestgambit',
+        risk: 'En bonde',
+        theme: 'Kvävmatt',
+        caution:
+          'Budapestgambit ger en bonde i drag två och får inte alltid tillbaka den. Mot ett riktigt försvar spelar du en något sämre ställning.',
+        e1: {
+          say: 'Budapestgambit, och den vackraste öppningsmatten som finns. Du spelar svart.',
+        },
+        e2: {
+          say: 'Springare f6 först.',
+          instruction: 'Spela springaren till f6',
+        },
+        e3: {
+          say: 'Och nu gambiten: e5. Du erbjuder en bonde för att väcka liv i pjäserna.',
+          instruction: 'Spela e5',
+        },
+        e4: {
+          say: 'Springare g4. Den går tillbaka efter bonden på e5.',
+          instruction: 'Spela springaren från f6 till g4',
+        },
+        e5: {
+          say: 'Vit försvarar bonden. För fram en andra angripare.',
+          instruction: 'Spela springaren till c6',
+        },
+        e6: {
+          say: 'Löpare b4, schack. Det är inget tomt drag: vit tvingas ställa springaren från b1 emellan.',
+          instruction: 'Spela löparen till b4',
+        },
+        e7: {
+          say: 'Dam e7. Hon ställer sig på e-linjen. Minns den linjen, hela matten finns där.',
+          instruction: 'Spela damen till e7',
+        },
+        e8: {
+          say: 'Vit angriper löparen med a3. Ett naturligt drag, och det är felet: vit sysslar med kanten medan kungen fortfarande står i centrum.',
+        },
+        e9: {
+          say: 'Strunta i löparen. Ta tillbaka bonden på e5 med springaren från g4.',
+          instruction: 'Slå på e5 med springaren på g4',
+          hint: 'Det är springaren från g4 som slår, inte den på c6.',
+        },
+        e10: {
+          say: 'Vit tar löparen. Nu: springare d3. Schackmatt.',
+          instruction: 'Spela springaren från e5 till d3',
+          hint: 'Springaren på e5 hoppar till d3. Titta på e-linjen innan du tvivlar.',
+        },
+        e11: {
+          say: 'Kvävmatt. Kungen har ingen ruta: hans egen dam, löpare och springare omger honom. Och bonden på e2 kan inte slå springaren, för lämnar den e2 öppnas linjen för din dam på e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Laskerfällan',
+        summary:
+          'Den enda öppningsfällan där förvandling till dam förlorar och förvandling till springare vinner. En underförvandling i drag sju.',
+        opening: 'Avböjd damgambit, Albins motgambit',
+        risk: 'En bonde',
+        theme: 'Underförvandling',
+        caution:
+          'Albins är en gambit: du ger en bonde utan garanti. Fällan slår bara igen om vit spelar det naturliga Ld2 i drag fem.',
+        e1: {
+          say: 'Albins motgambit. Du spelar svart, och till slut förvandlar du en bonde till springare, inte till dam.',
+        },
+        e2: {
+          say: 'Svara d5.',
+          instruction: 'Spela d5',
+        },
+        e3: {
+          say: 'Och Albins drag: e5.',
+          instruction: 'Spela e5',
+        },
+        e4: {
+          say: 'Flytta d-bonden till d4. Därifrån blir den mycket svår att få bort.',
+          instruction: 'Spela d4',
+        },
+        e5: {
+          say: 'Vit spelar e3 för att bli av med bonden på d4. Det är felet: draget öppnar en diagonal mot kungen.',
+        },
+        e6: {
+          say: 'Löpare b4, schack.',
+          instruction: 'Spela löparen till b4',
+        },
+        e7: {
+          say: 'Slå på e3 med bonden på d4.',
+          instruction: 'Slå på e3',
+        },
+        e8: {
+          say: 'Vit tar löparen och tror att allt är bra. Din bonde på e3 är samtidigt två rutor från förvandling, och f2 hålls bara av kungen.',
+        },
+        e9: {
+          say: 'Slå på f2, schack.',
+          instruction: 'Slå på f2 med bonden på e3',
+        },
+        e10: {
+          say: 'Och nu draget som lektionen handlar om: slå springaren på g1 och förvandla till **springare**. Med schack.',
+          instruction: 'Slå på g1 och förvandla till springare',
+          hint: 'På g1 står den vita springaren. Välj springaren i förvandlingsmenyn, inte damen.',
+        },
+        e11: {
+          say: 'Tornet slår tillbaka. Löpare g4, schack, och den vita damen är förlorad.',
+          instruction: 'Spela löparen till g4',
+        },
+        e12: {
+          say: 'Kungen står i schack längs diagonalen, och vad han än gör tar löparen damen på d1. En förvandling till dam hade också gett schack, men vit hade tagit henne och inget hade blivit kvar. Det är den enda underförvandlingen i öppningen du behöver kunna.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Noas ark',
+        summary:
+          'Tre svarta bönder går fram, och den vita löparen står plötsligt utan en enda ruta. Den äldsta fällan i Spanskt parti.',
+        opening: 'Spanskt parti',
+        risk: 'Ingenting',
         theme: 'Fångad pjäs',
+        caution:
+          'Det krävs att den vita löparen går tillbaka till b3 och att dina a- och b-bönder får gå fram utan motspel. Så blir det inte mot alla.',
+        e1: {
+          say: 'Spanskt parti. Du spelar svart, och du ska stänga in den vita löparen med bönder. Det kallas Noas ark för att fällan är lika gammal som syndafloden.',
+        },
+        e2: {
+          say: 'Svara e5.',
+          instruction: 'Spela e5',
+        },
+        e3: {
+          say: 'Försvara din bonde.',
+          instruction: 'Spela springaren till c6',
+        },
+        e4: {
+          say: 'Löparen på b5 angriper försvararen av e5. Jaga bort den med a6.',
+          instruction: 'Spela a6',
+        },
+        e5: {
+          say: 'Stöd bonden på e5 en andra gång.',
+          instruction: 'Spela d6',
+        },
+        e6: {
+          say: 'Vit öppnar centrum. Svara b5: löparen börjar redan få ont om rutor.',
+          instruction: 'Spela b5',
+        },
+        e7: {
+          say: 'Löparen tar skydd på b3. Titta på flyktrutorna: a2 och c2 upptas av vits egna bönder, a4 och c4 kommer dina att hålla. Den har inget kvar.',
+        },
+        e8: {
+          say: 'Byt i centrum: springaren slår på d4.',
+          instruction: 'Slå på d4 med springaren',
+        },
+        e9: {
+          say: 'Slå tillbaka med bonden.',
+          instruction: 'Slå på d4 med bonden på e5',
+        },
+        e10: {
+          say: 'Där är felet: damen slår tillbaka på d4 i stället för att vit tar hand om löparen. Nu jagar du henne, och varje sådant drag för bönderna närmare löparen.',
+        },
+        e11: {
+          say: 'Bonde c5: den angriper damen.',
+          instruction: 'Spela c5',
+        },
+        e12: {
+          say: 'Löpare e6: du jagar henne igen och utvecklas samtidigt.',
+          instruction: 'Spela löparen till e6',
+        },
+        e13: {
+          say: 'Blockera schacken med löparen.',
+          instruction: 'Spela löparen till d7',
+        },
+        e14: {
+          say: 'Och sista bonden: c4. Löparen på b3 är fast i nätet.',
+          instruction: 'Spela c4',
+        },
+        e15: {
+          say: 'Löparen har ingen ruta: vits egna bönder blockerar a2 och c2, dina bönder håller a4 och c4. Den faller i nästa drag. Minns mekanismen snarare än dragföljden: bönder kan fånga en pjäs, och en löpare som drar sig undan på en flygel är ofta redan förlorad.',
+        },
+      },
+      'piege-englund': {
+        title: 'Englundfällan',
+        summary:
+          'Du ger en bonde i drag ett, och utvecklar vit löparen på naturligt sätt blir det matt i drag åtta.',
+        opening: 'Englundgambit',
+        risk: 'En bonde',
+        theme: 'Bakradsmatt',
+        caution:
+          'Fällan kostar en bonde direkt, och en bra spelare ger inte tillbaka den. Spelar vit Sc3 i drag sex har du en sämre ställning och inget i utbyte. Spara den till snabba partier.',
+        e1: {
+          say: 'Vit öppnar med d4. Englundgambit svarar med att genast erbjuda en bonde, och gillrar en fälla som slutar med matt.',
+        },
+        e2: {
+          say: 'Spela fram e5. Vit slår, och det är precis vad vi vill.',
+          instruction: 'Spela e5',
+        },
+        e3: {
+          say: 'Bonden är borta. Vi tar inte tillbaka den: vi anfaller. Springaren till c6, mot bonden på e5.',
+          instruction: 'Spela springaren till c6',
+        },
+        e4: {
+          say: 'Vit försvarar med springaren på f3. Lägg till en angripare: damen till e7.',
+          instruction: 'Spela damen till e7',
+        },
+        e5: {
+          say: 'Vit försvarar igen med löparen på f4. Nu slår damen till på b4: schack, och hon träffar löparen på f4 och bonden på b2 samtidigt.',
+          instruction: 'Spela damen till b4, schack',
+        },
+        e6: {
+          say: 'Vit blockerar med löparen på d2. Slå bonden på b2: damen kliver rakt in i vits läger.',
+          instruction: 'Slå på b2 med damen',
+        },
+        e7: {
+          say: 'Här är felet. Löparen går till c3 för att angripa damen och stänga linjen. Det ser starkt ut. Det förlorar.',
+        },
+        e8: {
+          say: 'Löpare b4. Du binder löparen på c3 mot kungen: den kan inte flytta, och din dam är säker.',
+          instruction: 'Spela löparen till b4',
+          hint: 'Löparen på f8 går ut till b4, på diagonalen som leder till den vita kungen på e1.',
+        },
+        e9: {
+          say: 'Vit försvarar löparen med damen. Slå den ändå.',
+          instruction: 'Slå på c3 med löparen',
+        },
+        e10: {
+          say: 'Vit slår tillbaka med damen, och rutan c1 är tom. Dam c1: schackmatt.',
+          instruction: 'Spela damen till c1',
+          hint: 'Vits bakrad blockeras av den egna springaren på b1. Tornet på a1 kan inte komma till undsättning.',
+        },
+        e11: {
+          say: 'Se varför det är matt: springaren på b1 har aldrig flyttat, och den hindrar det egna tornet på a1 från att nå c1. Kungen har varken flyktväg eller försvarare. En bakradsmatt på åtta drag.',
+        },
+        e12: {
+          say: 'Nu spelar du vit, med den svarta damen på b2. Löparen till c3 förlorar. Det finns ett drag som håller.',
+        },
+        e13: {
+          say: 'Springare c3. Den stänger diagonalen precis som löparen, men den kan inte bindas mot kungen på samma ödesdigra sätt.',
+          instruction: 'Spela springaren till c3',
+          hint: 'En lätt pjäs måste till c3. Inte den du tror.',
+        },
+        e14: {
+          say: 'Löparen kommer ändå till b4, men bindningen är inte längre dödlig: ditt torn på a1 vaktar bakraden och damen är inte instängd. Du har kvar en bonde mer. Den allmänna lärdomen: när någon erbjuder dig en bonde mycket tidigt är det inte bonden som är farlig, det är pjäsen de lockar dig att flytta.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Metspöet',
+        summary:
+          'Du hänger en springare på g4 som bete, lägger till bonden på h5, och den som nappar blir matt längs h-linjen.',
+        opening: 'Spanskt parti',
+        risk: 'En springare',
+        theme: 'Öppen linje mot den rockerade kungen',
+        caution:
+          'Slår vit inte springaren har du en hängande springare och en framskjuten h-bonde för ingenting. Fällan fungerar bara mot någon som slår på ren reflex.',
+        e1: {
+          say: 'Metspöet: springaren på g4 är betet och bonden på h5 är linan. Den som nappar öppnar h-linjen mot sin egen kung.',
+        },
+        e2: {
+          say: 'Vi börjar med ett helt vanligt Spanskt parti. Svara i centrum.',
+          instruction: 'Spela e5',
+        },
+        e3: {
+          say: 'Försvara bonden med springaren.',
+          instruction: 'Spela springaren till c6',
+        },
+        e4: {
+          say: 'Löparen kommer till b5. Utveckla kungsspringaren.',
+          instruction: 'Spela springaren till f6',
+        },
+        e5: {
+          say: 'Vit rockerar. Nu betet: springaren till g4. Den hotar nästan ingenting, och den kan angripas.',
+          instruction: 'Spela springaren till g4',
+        },
+        e6: {
+          say: 'Bonden på h3 angriper springaren. En vanlig spelare hade dragit tillbaka den. Du låter den stå.',
+        },
+        e7: {
+          say: 'Spela h5. Du försvarar springaren en gång, och framför allt förbereder du att öppna h-linjen.',
+          instruction: 'Spela h5',
+          hint: 'Bonden på h7 går två rutor. Springaren står kvar.',
+        },
+        e8: {
+          say: 'Vit slog springaren. Slå tillbaka med h-bonden: h-linjen öppnas, och ditt torn på h8 tittar redan på vits kung.',
+          instruction: 'Slå tillbaka på g4 med h-bonden',
+        },
+        e9: {
+          say: 'Vits springare går tillbaka till e1 för att täcka h4. För ändå damen till h4.',
+          instruction: 'Spela damen till h4',
+        },
+        e10: {
+          say: 'Vit spelar f3 för att jaga bort bonden. Flytta den till g3: den angriper h2, rutan din dam vill åt.',
+          instruction: 'Spela g3',
+          hint: 'Bonden på g4 går en ruta. Den slår ingenting, den försvarar.',
+        },
+        e11: {
+          say: 'Dam h2. Bonden på g3 försvarar henne, kungen kan inte slå, och han har ingen ruta. Matt.',
+          instruction: 'Spela damen till h2',
+        },
+        e12: {
+          say: 'Mekanismen är viktig långt utöver den här fällan: en bonde som försvarar rutan där damen landar gör en vanlig schack till matt. Här är det bonden på g3, och den kom ur en springare som offrades tre drag tidigare.',
+        },
+        e13: {
+          say: 'Du spelar vit. Springaren på g4 är angripen och försvaras av h5. Slår du den öppnar du din egen h-linje. Låt bli.',
+        },
+        e14: {
+          say: 'Spela d4, i centrum. Du struntar i betet och öppnar ställningen: alltid rätt svar på ett förhastat flygelangrepp.',
+          instruction: 'Spela d4',
+          hint: 'Svara på ett flygelangrepp med ett drag i centrum.',
+        },
+        e15: {
+          say: 'Springaren går på jakt på f2, men det är bara en bonde, och din ställning är sund. Minns regeln: svara på ett flygelangrepp i centrum. Den gäller åt båda håll.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Damianos försvar',
+        summary:
+          'Svart försvarar bonden med f6. Du ger en springare och får ett torn fyra drag senare.',
+        opening: 'Öppet spel',
+        risk: 'Ingenting',
+        theme: 'Kung utan flyktruta',
+        caution:
+          'Det här är ingen fälla du gillrar: det är ett straff du måste kunna utdela när tillfället kommer. f6 är ett dåligt drag, inget bete.',
+        e1: {
+          say: 'Damianos försvar är inget försvar, det är ett fel. Men under 1000 är det så vanligt att du måste kunna straffa det.',
+        },
+        e2: {
+          say: 'Kungsbonden.',
+          instruction: 'Spela e4',
+        },
+        e3: {
+          say: 'Springare f3, som angriper e5.',
+          instruction: 'Spela springaren till f3',
+        },
+        e4: {
+          say: 'Och där är f6. Svart försvarar bonden med just det drag som tar rutan f6 från de egna pjäserna och öppnar din dams diagonal mot e8.',
+        },
+        e5: {
+          say: 'Slå på e5 med springaren. Du offrar den, och du vet varför.',
+          instruction: 'Slå på e5 med springaren',
+          hint: 'Springaren på f3 slår bonden på e5. Ja, den blir genast slagen tillbaka.',
+        },
+        e6: {
+          say: 'Svart slog tillbaka. Dam h5, schack. Kungen har ingen bra tillflykt: bonden har lämnat f6 och diagonalen är öppen.',
+          instruction: 'Spela damen till h5, schack',
+        },
+        e7: {
+          say: 'Svart blockerar med g6. Slå bonden på e5 med schack, och titta på diagonalen: damen har nu ögonen på tornet på h8.',
+          instruction: 'Slå på e5 med damen',
+        },
+        e8: {
+          say: 'Svart blockerar schacken med damen. Slå tornet.',
+          instruction: 'Slå på h8 med damen',
+          hint: 'Damen på e5 löper via f6 och g7 till h8.',
+        },
+        e9: {
+          say: 'Räkna: du gav en springare, du tog två bönder och ett torn. En klar vinst, och svarts ställning ligger i spillror.',
+        },
+        e10: {
+          say: 'Nu spelar du svart, och springaren har just slagit på e5. Att slå tillbaka med bonden förlorar. Det finns ett drag som håller.',
+        },
+        e11: {
+          say: 'Dam e7. Du slår inte tillbaka: du angriper springaren, siktar också på bonden på e4 och håller kungen skyddad.',
+          instruction: 'Spela damen till e7',
+          hint: 'Slå inte springaren. Angrip den.',
+        },
+        e12: {
+          say: 'Springaren måste gå, och sedan vinner du bonden på e4. Du står fortfarande lite sämre, men du lever. Lärdomen: när någon räcker dig en pjäs nära din kung, räkna först ut vad som händer om du inte tar den.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Petrovfällan',
+        summary: 'Svart härmar dina drag ett drag för mycket. Avdragsschack, och damen faller.',
+        opening: 'Ryskt parti',
+        risk: 'Ingenting',
+        theme: 'Avdragsschack',
+        caution:
+          'Svart har ett enkelt och välkänt försvar. Räkna inte med det här mot någon som verkligen spelar Ryskt parti: fällan drabbar härmandet, inte teorin.',
+        e1: {
+          say: 'Ryskt parti: svart svarar på en springare med en springare. Idén är sund, men ett härmat drag för mycket kostar damen.',
+        },
+        e2: {
+          say: 'Kungsbonden.',
+          instruction: 'Spela e4',
+        },
+        e3: {
+          say: 'Springare f3. Svart svarar springare f6: den egna bonden försvaras inte, din angrips.',
+          instruction: 'Spela springaren till f3',
+        },
+        e4: {
+          say: 'Slå på e5. Svart frestas att slå tillbaka symmetriskt.',
+          instruction: 'Slå på e5 med springaren',
+        },
+        e5: {
+          say: 'Och svart slog på e4. Det är det klassiska felet: båda springarna står i centrum, men du är vid draget.',
+        },
+        e6: {
+          say: 'Dam e2. Hon ställer sig på den svarta kungens linje med din egen springare emellan: precis vad du vill.',
+          instruction: 'Spela damen till e2',
+          hint: 'Ställ damen i linje med motståndarkungen på e-linjen.',
+        },
+        e7: {
+          say: 'Svart drar tillbaka springaren till f6. Nu står bara din springare på e5 mellan damen och kungen. Flyttar den är det schack.',
+        },
+        e8: {
+          say: 'Springare c6. Avdragsschack, och när springaren landar angriper den damen.',
+          instruction: 'Spela springaren till c6',
+          hint: 'Springaren på e5 går iväg och angriper damen på d8, och öppnar för din dams schack.',
+        },
+        e9: {
+          say: 'Svart måste svara på schacken. Damen hänger fortfarande.',
+          instruction: 'Slå damen på d8',
+        },
+        e10: {
+          say: 'En dam för en springare. Mekanismen att minnas: en pjäs som går iväg med avdragsschack kan gå vart som helst, även till en försvarad ruta.',
+        },
+        e11: {
+          say: 'Du spelar svart. Din springare står på e4, motståndarens dam på e2, och din kung står bakom. Drar du tillbaka springaren förlorar du damen.',
+        },
+        e12: {
+          say: 'Dam e7. Du ställer damen framför kungen: går motståndarens springare nu blir det ingen avdragsschack mot kungen, bara ett dambyte.',
+          instruction: 'Spela damen till e7',
+          hint: 'Flytta inte springaren. Skydda e-linjen på ett annat sätt.',
+        },
+        e13: {
+          say: 'Motståndaren måste backa, du tar tillbaka bonden, och partiet är jämnt. Kom ihåg: när din pjäs är bunden av en dam på avstånd är svaret ofta att ställa din egen dam emellan, inte att fly.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Mortimerfällan',
+        summary:
+          'Du drar med flit tillbaka en utvecklad springare för att erbjuda en bonde. Den som tar den förlorar en pjäs.',
+        opening: 'Spanskt parti',
+        risk: 'En bonde och ett tempo',
+        theme: 'Dubbelangrepp med schack',
+        caution:
+          'Att dra tillbaka springaren till e7 är objektivt sett ett dåligt drag: du förlorar ett tempo och stänger för din egen löpare. Tackar vit nej står du helt enkelt sämre.',
+        e1: {
+          say: 'Mortimerfällan ber dig spela ett fult drag: dra tillbaka en utvecklad springare för att erbjuda en bonde som inte går att ta.',
+        },
+        e2: {
+          say: 'Ett vanligt Spanskt parti. Svara i centrum.',
+          instruction: 'Spela e5',
+        },
+        e3: {
+          say: 'Försvara din bonde.',
+          instruction: 'Spela springaren till c6',
+        },
+        e4: {
+          say: 'Löparen till b5. Utveckla kungsspringaren.',
+          instruction: 'Spela springaren till f6',
+        },
+        e5: {
+          say: 'Vit spelar d3, i lugn och ro. Titta noga: rutan d2 är nu tom, och diagonalen a5-e1 går hela vägen till kungen. Hela fällan finns där.',
+        },
+        e6: {
+          say: 'Dra tillbaka springaren från c6 till e7. Du ger upp bonden på e5. Det är med flit.',
+          instruction: 'Spela springaren från c6 till e7',
+          hint: 'Det är springaren på c6 som går tillbaka, inte den på f6.',
+        },
+        e7: {
+          say: 'Vit tog bonden. Spela c6: du angriper löparen, och framför allt öppnar du vägen till a5 för damen.',
+          instruction: 'Spela c6',
+          hint: 'Bonden på c7 går en ruta och angriper löparen på b5.',
+        },
+        e8: {
+          say: 'Löparen går tillbaka till c4, och b5 är fri. Dam a5: schack, och hon ser springaren på e5 längs femte raden.',
+          instruction: 'Spela damen till a5, schack',
+        },
+        e9: {
+          say: 'Vit blockerar med springaren på c3. Slå springaren på e5.',
+          instruction: 'Slå på e5 med damen',
+        },
+        e10: {
+          say: 'En pjäs för en bonde. Draget som gör allt möjligt är vits d3: utan det var a5 ingen schack, och fällan fanns inte.',
+        },
+        e11: {
+          say: 'Du spelar vit. Den svarta springaren har just gått tillbaka till e7, och bonden på e5 ser gratis ut. Ta den inte.',
+        },
+        e12: {
+          say: 'Rockera. Du struntar i den förgiftade bonden och gömmer kungen: det svart just har gett dig är ett tempo, inte en bonde.',
+          instruction: 'Rockera kort',
+          hint: 'Bonden på e5 är ett bete. Spela ställningens sundaste drag.',
+        },
+        e13: {
+          say: 'Din kung är säker, motståndarens springare har förlorat två drag, och bonden på e5 faller senare på goda villkor. Regeln: en bonde som erbjuds genom ett drag som ser dåligt ut är nästan alltid förgiftad.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Sibiriska fällan',
+        summary:
+          'Mot Smith-Morra-gambiten möts din dam och en springare på h2. Matten kommer i drag tio.',
+        opening: 'Sicilianskt, Smith-Morra-gambit',
+        risk: 'Ingenting: du har redan en bonde mer',
+        theme: 'Matt med understödd dam',
+        caution:
+          'Fällan slår bara igen om vit spelar h3 i drag nio. Den som kan Smith-Morra spelar g3 och du får ingenting, men bonden behåller du.',
+        e1: {
+          say: 'Smith-Morra-gambiten: vit ger en bonde för utveckling. Sibiriska fällan är straffet för att spela den utan att kunna den.',
+        },
+        e2: {
+          say: 'Sicilianskt försvar.',
+          instruction: 'Spela c5',
+        },
+        e3: {
+          say: 'Vit spelar d4. Slå.',
+          instruction: 'Slå på d4 med c-bonden',
+        },
+        e4: {
+          say: 'Och där är gambiten: c3, som erbjuder en andra bonde för att öppna linjer. Vi tackar ja.',
+        },
+        e5: {
+          say: 'Slå på c3.',
+          instruction: 'Slå på c3 med d-bonden',
+        },
+        e6: {
+          say: 'Vit slår tillbaka med springaren. Utveckla din.',
+          instruction: 'Spela springaren till c6',
+        },
+        e7: {
+          say: 'Spela e6. Stabilt, och det öppnar för kungslöparen.',
+          instruction: 'Spela e6',
+        },
+        e8: {
+          say: 'Vits löpare kommer till c4. Dam c7: hon ställer sig på diagonalen som går rakt mot h2, framför kungen när vit har rockerat.',
+          instruction: 'Spela damen till c7',
+          hint: 'Damen går ut till c7, på diagonalen c7-h2.',
+        },
+        e9: {
+          say: 'Vit rockerar. Utveckla kungsspringaren.',
+          instruction: 'Spela springaren till f6',
+        },
+        e10: {
+          say: 'Vit spelar dam e2. Nu betet: springaren till g4. Den försvarar rutan h2, dit din dam vill.',
+          instruction: 'Spela springaren till g4',
+          hint: 'Springaren på f6 hoppar till g4. Titta på vilken ruta den försvarar när den kommer fram.',
+        },
+        e11: {
+          say: 'Vit spelar h3 för att jaga bort den. Det är felet: bonden lämnar h2, och damen behöver bara landa där, förutsatt att du vinner ett tempo.',
+        },
+        e12: {
+          say: 'Springare d4. Du backar inte: du angriper vits dam och vinner precis det tempo du behöver.',
+          instruction: 'Spela springaren från c6 till d4',
+          hint: 'Springaren på c6 hoppar till d4 och angriper damen på e2.',
+        },
+        e13: {
+          say: 'Vit slår springaren. Dam h2: springaren på g4 försvarar henne, kungen kan inte slå. Matt.',
+          instruction: 'Spela damen till h2',
+        },
+        e14: {
+          say: 'Två pjäser räcker, om den ena försvarar rutan där den andra landar. Det är schackets lönsammaste mönster, och du kommer att se det överallt.',
+        },
+        e15: {
+          say: 'Du spelar vit. Motståndarens springare har just landat på g4, och damen siktar på h2. Draget h3 förlorar direkt.',
+        },
+        e16: {
+          say: 'Spela g3. Bonden kliver in i diagonalen c7-h2: damen har ingen väg kvar, och fällan finns inte längre.',
+          instruction: 'Spela g3',
+          hint: 'Jaga inte springaren. Skär av damens diagonal.',
+        },
+        e17: {
+          say: 'Hotet är borta och du kan fortsätta med din gambit. Minns det allmänna svaret: mot en dam och en pjäs i samverkan är det bättre att stänga linjen än att jaga pjäsen.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Fällan i Franskt avancemang',
+        summary:
+          'Du angriper bonden på d4 tre gånger. Utvecklar vit löparen till d3 rasar kedjan och du vinner en bonde.',
+        opening: 'Franskt försvar, avancemangsvarianten',
+        risk: 'Ingenting',
+        theme: 'Överbelastad försvarare',
+        caution:
+          'Fällan vinner en bonde, inte en pjäs. Däremot dyker den upp hela tiden, och förlustdraget Ld3 är fullkomligt naturligt.',
+        e1: {
+          say: 'Franskt avancemang. Vit låser centrum, och hela partiet kretsar kring en enda bonde: den på d4.',
+        },
+        e2: {
+          say: 'Franskt börjar med e6.',
+          instruction: 'Spela e6',
+        },
+        e3: {
+          say: 'Och d5, som utmanar centrum.',
+          instruction: 'Spela d5',
+        },
+        e4: {
+          say: 'Vit spelar e5 och stänger centrum. Bonden på e5 försvaras av d4, och d4 är hela variantens verkliga mål.',
+        },
+        e5: {
+          say: 'Angrip basen: c5.',
+          instruction: 'Spela c5',
+        },
+        e6: {
+          say: 'Vit försvarar med c3. Lägg till en angripare: springare c6.',
+          instruction: 'Spela springaren till c6',
+        },
+        e7: {
+          say: 'Och den tredje: dam b6. Bonden på d4 är angripen tre gånger och försvarad två.',
+          instruction: 'Spela damen till b6',
+          hint: 'Damen går ut till b6, på diagonalen som siktar på d4 och f2.',
+        },
+        e8: {
+          say: 'Här är felet: löparen till d3. Det ser ut som utveckling, men den skymmer den egna damens försvar av d4, och springaren står kvar på b1.',
+        },
+        e9: {
+          say: 'Slå på d4.',
+          instruction: 'Slå på d4 med c-bonden',
+        },
+        e10: {
+          say: 'Vit slår tillbaka med c-bonden. Slå igen, med springaren.',
+          instruction: 'Slå på d4 med springaren',
+          hint: 'Springaren på c6 slår på d4, även om den genast blir slagen.',
+        },
+        e11: {
+          say: 'Och du slår tillbaka med damen. Hon landar på d4 och träffar löparen på d3 i förbifarten.',
+          instruction: 'Slå tillbaka på d4 med damen',
+        },
+        e12: {
+          say: 'En ren bonde, och vits löpare måste fortfarande flytta. Mekanismen: räkna en bondes angripare och försvarare, och slå till i samma ögonblick som räkningen tippar över.',
+        },
+        e13: {
+          say: 'Du spelar vit. Bonden på d4 är angripen tre gånger. Ld3 förlorar en bonde. Hitta draget som håller räkningen.',
+        },
+        e14: {
+          say: 'Löpare e2. Blygsamt, men den blockerar inte d3 och tar ingen försvarare från d4.',
+          instruction: 'Spela löparen till e2',
+          hint: 'Löparen på f1 går ut, men inte till rutan som ser mest aktiv ut.',
+        },
+        e15: {
+          say: 'Räkningen går ihop och ställningen är spelbar. Kom ihåg: i en stängd struktur är den mest aktiva rutan inte alltid den rätta, det är antalet försvarare som avgör.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Fällan i antagen damgambit',
+        summary:
+          'Svart tar din bonde på c4 och försöker behålla den med b5. Två drag senare tar du tornet.',
+        opening: 'Antagen damgambit',
+        risk: 'En bonde',
+        theme: 'Öppen långdiagonal',
+        caution:
+          'Fällan slår bara igen om svart spelar b5 och sedan slår tillbaka på b5 med c-bonden. En noggrann spelare ger tillbaka bonden, och ingenting händer.',
+        e1: {
+          say: 'Damgambit: du erbjuder bonden på c4. Att ta den går utmärkt, att försöka behålla den gör det inte.',
+        },
+        e2: {
+          say: 'Vi börjar med d4.',
+          instruction: 'Spela d4',
+        },
+        e3: {
+          say: 'Och c4, gambiten. Svart slår.',
+          instruction: 'Spela c4',
+        },
+        e4: {
+          say: 'Spela e3, i lugn och ro. Du förbereder att ta tillbaka bonden med löparen, och väntar för att se om svart försöker behålla den.',
+          instruction: 'Spela e3',
+          hint: 'Ett blygsamt bondedrag som öppnar diagonalen för löparen på f1.',
+        },
+        e5: {
+          say: 'Och där är b5. Svart vill behålla bonden till varje pris. Titta på följden: rutan b7 är tom, och långdiagonalen går till tornet på a8.',
+        },
+        e6: {
+          say: 'a4. Du angriper kedjan vid basen.',
+          instruction: 'Spela a4',
+        },
+        e7: {
+          say: 'Svart försvarar med c6. Slå på b5.',
+          instruction: 'Slå på b5 med a-bonden',
+        },
+        e8: {
+          say: 'Svart slår tillbaka med c-bonden, och det är det avgörande felet. Nu är rutan c6 också tom: diagonalen f3-a8 är helt fri.',
+        },
+        e9: {
+          say: 'Dam f3. Hon ser tornet på a8 tvärs över brädet.',
+          instruction: 'Spela damen till f3',
+          hint: 'Damen går ut till f3, på diagonalen via e4, d5, c6 och b7.',
+        },
+        e10: {
+          say: 'Svart blockerar med springaren på c6, men ingen försvarar den. Slå den med schack.',
+          instruction: 'Slå på c6 med damen',
+        },
+        e11: {
+          say: 'Svart blockerar med löparen på d7. Slå tornet.',
+          instruction: 'Slå på a8 med damen',
+        },
+        e12: {
+          say: 'Ett torn för en bonde. Lärdomen gäller varje gambit: problemet är inte bonden du tog, det är raden av bondedrag du hittar på för att behålla den.',
+        },
+        e13: {
+          say: 'Du spelar svart, du har bonden på c4, och vit spelar a4. Att försvara med c6 öppnar diagonalen. Det finns något mycket bättre.',
+        },
+        e14: {
+          say: 'Spela e6. Du släpper bonden och utvecklar dig: så har antagen damgambit alltid spelats.',
+          instruction: 'Spela e6',
+          hint: 'Sluta försvara bonden. Öppna för kungslöparen.',
+        },
+        e15: {
+          say: 'Vit får tillbaka bonden, din ställning är sund, och tornet på a8 står kvar. En bonde som ges tillbaka i rätt ögonblick är bättre än en som behålls i fel.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Fällan i Skotskt parti',
+        summary:
+          'Vit byter på c6 för tidigt. Din dam träffar f2 och springaren samtidigt, och du kommer ut med en bonde mer medan vits kung sitter fast i mitten.',
+        opening: 'Skotskt parti',
+        risk: 'Ingenting',
+        theme: 'Dubbelangrepp med damen',
+        caution:
+          'Fällan vinner en bonde och tar ifrån vit rätten att rockera, men ingen pjäs. Vit har ett bättre försvar än det som visas här: vinsten är blygsam men verklig.',
+        e1: {
+          say: 'Skotskt öppnar centrum mycket tidigt. Det ger båda sidor spel, och det lämnar en ömtålig ruta: f2.',
+        },
+        e2: {
+          say: 'Svara i centrum.',
+          instruction: 'Spela e5',
+        },
+        e3: {
+          say: 'Försvara din bonde.',
+          instruction: 'Spela springaren till c6',
+        },
+        e4: {
+          say: 'Vit spelar d4, Skotskt parti. Slå.',
+          instruction: 'Slå på d4 med e-bonden',
+        },
+        e5: {
+          say: 'Vit slår tillbaka med springaren. Löpare c5: den går ut och siktar på f2, den svagaste rutan i vits läger.',
+          instruction: 'Spela löparen till c5',
+        },
+        e6: {
+          say: 'Och här är felet: vit byter på c6. Det ser harmlöst ut, men det försummar försvaret av f2 och lämnar en springare oskyddad.',
+        },
+        e7: {
+          say: 'Dam f6. Hon angriper f2 och springaren på c6 i ett drag.',
+          instruction: 'Spela damen till f6',
+          hint: 'Damen går ut till f6: titta på f-linjen och sjätte raden.',
+        },
+        e8: {
+          say: 'Vit försvarar f2 med damen på d2. Springaren på c6 är nu helt oskyddad, men det finns något bättre än att slå den.',
+        },
+        e9: {
+          say: 'Slå på f2 med schack. Du ger bort damen, och du vet vad du får tillbaka.',
+          instruction: 'Slå på f2 med damen, schack',
+          hint: 'Räkna pjäserna som kommer att falla innan du bedömer draget.',
+        },
+        e10: {
+          say: 'Vit slår tillbaka. Löpare f2, schack igen, och den här gången tar du vits dam.',
+          instruction: 'Slå på f2 med löparen',
+        },
+        e11: {
+          say: 'Kungen slår tillbaka. Och nu tar du tillbaka springaren på c6.',
+          instruction: 'Slå på c6 med d-bonden',
+        },
+        e12: {
+          say: 'Summera: en bonde mer, vits kung i mitten och aldrig mer någon rockad. Det är lite, och det är mycket: på den här nivån förlorar en orockerad kung ofta av sig själv.',
+        },
+        e13: {
+          say: 'Du spelar vit, springare på d4, svart löpare på c5. Att byta på c6 skänker bort en bonde. Utveckla i stället.',
+        },
+        e14: {
+          say: 'Löpare e3. Du försvarar springaren på d4, stärker indirekt f2 och erbjuder byte av löparen som stör dig.',
+          instruction: 'Spela löparen till e3',
+          hint: 'Utveckla damlöparen och stöd samtidigt springaren på d4.',
+        },
+        e15: {
+          say: 'Den svarta damen kommer till f6, men f2 är täckt och ingenting hänger. Kom ihåg: ett byte som ”förenklar” är ofta en tempogåva; kontrollera vad det slutar försvara.',
+        },
       },
     },
     repertoire: {

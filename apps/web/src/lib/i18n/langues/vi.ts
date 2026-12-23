@@ -5594,8 +5594,900 @@ export const vi: Traduction = {
       },
     },
     pieges: {
+      title: 'Giăng bẫy và tránh bẫy',
+      description:
+        'Mười bốn cái bẫy khai cuộc, học từ cả hai phía: bạn giăng bẫy cho đến khi thắng, rồi bạn nhận ra và tránh nó. Mỗi bẫy nằm trong một khai cuộc có người chơi thật, và phần giải thích cho biết bạn phải trả giá gì khi họ không mắc.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Hai quân nhắm vào f7, một mã đem thí, và vua đen lộ ra giữa bàn cờ ở nước thứ bảy. Rồi nước duy nhất bác bỏ tất cả.',
+        opening: 'Khai cuộc Ý, phòng thủ Hai Mã',
+        risk: 'Một mã',
+        theme: 'Vua bị kéo ra ngoài',
+        caution:
+          'Bạn cho một quân để lấy thế tấn công, không phải để lấy quân. Nếu Đen biết cách đỡ Na5, bạn chỉ đơn giản là kém một quân mà không được gì.',
+        e1: {
+          say: 'Fegatello, tiếng Ý nghĩa là “gan”. Trắng thí một mã ở f7 để kéo vua đen ra. Ta bắt đầu bằng việc giăng bẫy.',
+        },
+        e2: {
+          say: 'Tốt vua, như thường lệ.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3, tấn công e5.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Và tượng đến c4. Nhìn kỹ đường chéo của nó: nó kết thúc ở f7.',
+          instruction: 'Đi tượng đến c4',
+        },
+        e5: {
+          say: 'Đen phát triển mã và bỏ qua f7. Chơi được, nhưng phải biết điều gì đến tiếp theo.',
+        },
+        e6: {
+          say: 'Mã g5. Giờ hai quân tấn công f7, và f7 chỉ có vua bảo vệ.',
+          instruction: 'Đi mã đến g5',
+        },
+        e7: {
+          say: 'Đen phản công ở trung tâm. Hãy bắt tốt.',
+          instruction: 'Bắt ở d5 bằng tốt e',
+        },
+        e8: {
+          say: 'Đó là sai lầm. Bắt lại ở d5 bằng mã khiến f7 không đủ phòng thủ. Cả cái bẫy dựa vào đúng một nước này.',
+        },
+        e9: {
+          say: 'Mã bắt f7. Bạn cho đi một quân, và bạn biết vì sao.',
+          instruction: 'Bắt ở f7 bằng mã',
+        },
+        e10: {
+          say: 'Hậu f3. Chiếu, và cùng lúc tấn công mã bị ghim ở d5.',
+          instruction: 'Đi hậu đến f3',
+        },
+        e11: {
+          say: 'Vua đen ở giữa bàn cờ ở nước thứ tám, mã d5 bị tấn công hai lần, và Trắng còn mọi quân để phát triển. Đổi một quân lấy chừng đó là quá đủ.',
+        },
+        e12: {
+          say: 'Giờ ta đổi bên. Bạn cầm quân đen, và phải tránh tất cả những điều đó.',
+        },
+        e13: {
+          say: 'Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e14: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e15: {
+          say: 'Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e16: {
+          say: 'Mã đến g5. Câu trả lời duy nhất là đánh vào trung tâm.',
+          instruction: 'Đi d5',
+          hint: 'Tốt d7 tiến hai ô: tiện đường nó tấn công tượng c4.',
+        },
+        e17: {
+          say: 'Và đây là nước bác bỏ cả cái bẫy: mã a5. Nó tấn công tượng c4 thay vì bắt lại ở d5.',
+          instruction: 'Đi mã từ c6 đến a5',
+          hint: 'Đừng bắt lại tốt: đó chính là điều Trắng chờ. Hãy nhắm vào tượng.',
+        },
+        e18: {
+          say: 'Tượng phải chạy, f7 giờ chỉ còn một quân tấn công, và tệ nhất thì Đen trả lại tốt d5. Một nước, và Fegatello không còn nữa.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Bẫy Con Voi',
+        summary:
+          'Một tốt trông như sắp rơi, và một hậu đem cho để ăn một quân. Cái bẫy có lợi nhất trong Gambit Hậu.',
+        opening: 'Gambit Hậu bị từ chối',
+        risk: 'Không gì cả',
+        theme: 'Quân phòng thủ quá tải',
+        caution:
+          'Bạn không khiêu khích gì: bạn chờ Trắng bắt ở d5, một nước họ không có lý do để đi. Đây là cái bẫy để tận dụng, không phải để giăng.',
+        e1: {
+          say: 'Cái này người ta mắc nhiều hơn là giăng. Bạn cầm quân đen, và bạn sẽ để Trắng bắt một tốt mà họ không bắt được.',
+        },
+        e2: {
+          say: 'Đáp đối xứng.',
+          instruction: 'Đi d5',
+        },
+        e3: {
+          say: 'Gambit Hậu. Chống đỡ tốt d5 bằng tốt e.',
+          instruction: 'Đi e6',
+        },
+        e4: {
+          say: 'Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Tượng ghim mã f6 của bạn trước hậu. Trắng sẽ tin vào chính cái ghim đó.',
+        },
+        e6: {
+          say: 'Mã từ b8 đến d7. Nó thêm một quân bảo vệ f6, và giăng bẫy.',
+          instruction: 'Đi mã từ b8 đến d7',
+          hint: 'Mã ở b8 đi đến d7, không phải chỗ nào khác.',
+        },
+        e7: {
+          say: 'Bắt lại bằng tốt e.',
+          instruction: 'Bắt ở d5 bằng tốt e6',
+        },
+        e8: {
+          say: 'Đây rồi. Trắng bắt ở d5 vì mã f6 của bạn bị ghim. Có điều nó không thật sự bị ghim: thứ đứng sau nó kém giá trị hơn thứ bạn sắp ăn được.',
+        },
+        e9: {
+          say: 'Bắt mã đó bằng mã f6 của bạn. Đúng, bạn mất hậu.',
+          instruction: 'Bắt ở d5 bằng mã f6',
+          hint: 'Mã bị ghim vẫn đi được. Làm đi.',
+        },
+        e10: {
+          say: 'Và giờ là nước mà cả cái bẫy nhắm đến: tượng b4, chiếu.',
+          instruction: 'Đi tượng từ f8 đến b4',
+        },
+        e11: {
+          say: 'Trắng phải chắn bằng hậu. Bắt nó.',
+          instruction: 'Bắt hậu ở d2',
+        },
+        e12: {
+          say: 'Và bạn lấy lại con tượng đang đóng ở ô d8 của mình.',
+          instruction: 'Bắt ở d8 bằng vua',
+        },
+        e13: {
+          say: 'Tính lại: bạn cho một hậu và một tượng, bạn lấy một hậu, một mã và một tượng. Hơn một quân, và ván cờ đã thắng. Nhớ bài học chung: ghim trước hậu không cấm đi, nó đòi hỏi phải tính.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Bẫy Kieninger',
+        summary:
+          'Chiếu hết ngạt ở nước thứ tám, ngay giữa khai cuộc, vì một tốt bị bắt ở cánh mở ra một cột không ai để ý.',
+        opening: 'Gambit Budapest',
+        risk: 'Một tốt',
+        theme: 'Chiếu hết ngạt',
+        caution:
+          'Budapest cho đi một tốt ở nước thứ hai và không phải lúc nào cũng lấy lại được. Trước cách phòng thủ đúng, bạn chơi một thế hơi kém.',
+        e1: {
+          say: 'Gambit Budapest, và kiểu chiếu hết khai cuộc đẹp nhất. Bạn cầm quân đen.',
+        },
+        e2: {
+          say: 'Mã f6 trước.',
+          instruction: 'Đi mã đến f6',
+        },
+        e3: {
+          say: 'Và giờ là gambit: e5. Bạn mời một tốt để quân mình hoạt động.',
+          instruction: 'Đi e5',
+        },
+        e4: {
+          say: 'Mã g4. Nó quay lại đòi tốt e5.',
+          instruction: 'Đi mã từ f6 đến g4',
+        },
+        e5: {
+          say: 'Trắng bảo vệ tốt. Đưa thêm quân tấn công thứ hai.',
+          instruction: 'Đi mã đến c6',
+        },
+        e6: {
+          say: 'Tượng b4, chiếu. Không phải nước vô ích: nó sẽ buộc Trắng chắn bằng mã b1.',
+          instruction: 'Đi tượng đến b4',
+        },
+        e7: {
+          say: 'Hậu e7. Nó chiếm cột e. Hãy nhớ cột này, cả đòn chiếu hết nằm ở đó.',
+          instruction: 'Đi hậu đến e7',
+        },
+        e8: {
+          say: 'Trắng tấn công tượng của bạn bằng a3. Một nước tự nhiên, và là sai lầm: họ bận bịu ở cánh trong khi vua vẫn ở trung tâm.',
+        },
+        e9: {
+          say: 'Mặc kệ tượng. Bắt lại tốt e5 bằng mã g4.',
+          instruction: 'Bắt ở e5 bằng mã g4',
+          hint: 'Quân bắt là mã g4, không phải mã c6.',
+        },
+        e10: {
+          say: 'Trắng bắt tượng. Giờ thì: mã d3. Chiếu hết.',
+          instruction: 'Đi mã từ e5 đến d3',
+          hint: 'Mã ở e5 nhảy đến d3. Nhìn cột e trước khi nghi ngờ.',
+        },
+        e11: {
+          say: 'Chiếu hết ngạt. Vua không có ô nào: hậu, tượng và mã của nó vây quanh nó. Và tốt e2 không bắt được mã, vì rời e2 sẽ mở cột cho hậu của bạn ở e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Bẫy Lasker',
+        summary:
+          'Cái bẫy khai cuộc duy nhất mà phong hậu thì thua còn phong mã thì thắng. Phong cấp thấp, ở nước thứ bảy.',
+        opening: 'Gambit Hậu bị từ chối, phản gambit Albin',
+        risk: 'Một tốt',
+        theme: 'Phong cấp thấp',
+        caution:
+          'Albin là một gambit: bạn cho một tốt mà không có gì bảo đảm. Bẫy chỉ thành khi Trắng đi nước tự nhiên Bd2 ở nước thứ năm.',
+        e1: {
+          say: 'Phản gambit Albin. Bạn cầm quân đen, và cuối cùng sẽ phong một tốt thành mã, không phải thành hậu.',
+        },
+        e2: {
+          say: 'Đáp d5.',
+          instruction: 'Đi d5',
+        },
+        e3: {
+          say: 'Và Albin: e5.',
+          instruction: 'Đi e5',
+        },
+        e4: {
+          say: 'Đẩy tốt d đến d4. Rất khó đuổi nó khỏi đó.',
+          instruction: 'Đi d4',
+        },
+        e5: {
+          say: 'Trắng đi e3 để loại tốt d4. Đó là sai lầm: nước đi mở một đường chéo về phía vua của họ.',
+        },
+        e6: {
+          say: 'Tượng b4, chiếu.',
+          instruction: 'Đi tượng đến b4',
+        },
+        e7: {
+          say: 'Bắt ở e3 bằng tốt d4.',
+          instruction: 'Bắt ở e3',
+        },
+        e8: {
+          say: 'Trắng bắt tượng của bạn và tưởng mình đang ổn. Còn tốt e3 của bạn cách ô phong cấp hai ô, và f2 chỉ có vua giữ.',
+        },
+        e9: {
+          say: 'Bắt ở f2, chiếu.',
+          instruction: 'Bắt ở f2 bằng tốt e3',
+        },
+        e10: {
+          say: 'Và giờ là nước mà bài này nói đến: bắt mã ở g1 và phong thành **mã**. Kèm chiếu.',
+          instruction: 'Bắt ở g1 và phong thành mã',
+          hint: 'Ô g1 có mã trắng. Chọn mã trong bảng phong cấp, không phải hậu.',
+        },
+        e11: {
+          say: 'Xe bắt lại. Tượng g4, chiếu, và hậu trắng mất.',
+          instruction: 'Đi tượng đến g4',
+        },
+        e12: {
+          say: 'Vua bị chiếu trên đường chéo, và dù nó làm gì, tượng cũng bắt hậu ở d1. Phong hậu cũng là chiếu, nhưng Trắng sẽ bắt nó và chẳng còn gì. Đó là nước phong cấp thấp duy nhất trong khai cuộc mà bạn cần biết.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Con tàu Noah',
+        summary:
+          'Ba tốt đen tiến lên, và tượng trắng không còn ô nào. Cái bẫy cổ nhất của khai cuộc Tây Ban Nha.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Không gì cả',
         theme: 'Quân bị bẫy',
+        caution:
+          'Cần tượng trắng lùi về b3 và các tốt a, b của bạn tiến lên mà không bị phản công. Không phải ai cũng để bạn làm vậy.',
+        e1: {
+          say: 'Khai cuộc Tây Ban Nha. Bạn cầm quân đen, và bạn sẽ nhốt tượng trắng bằng tốt. Nó tên là Con tàu Noah vì cái bẫy cổ như trận đại hồng thủy.',
+        },
+        e2: {
+          say: 'Đáp e5.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng b5 tấn công quân bảo vệ e5. Đuổi nó bằng a6.',
+          instruction: 'Đi a6',
+        },
+        e5: {
+          say: 'Chống đỡ tốt e5 thêm lần nữa.',
+          instruction: 'Đi d6',
+        },
+        e6: {
+          say: 'Trắng mở trung tâm. Đáp b5: tượng đã bắt đầu thiếu ô.',
+          instruction: 'Đi b5',
+        },
+        e7: {
+          say: 'Tượng trú ở b3. Nhìn các ô thoát của nó: a2 và c2 do chính tốt của nó chiếm, a4 và c4 sẽ do tốt của bạn giữ. Nó không còn gì.',
+        },
+        e8: {
+          say: 'Đổi ở trung tâm: mã bắt d4.',
+          instruction: 'Bắt ở d4 bằng mã',
+        },
+        e9: {
+          say: 'Bắt lại bằng tốt.',
+          instruction: 'Bắt ở d4 bằng tốt e5',
+        },
+        e10: {
+          say: 'Đó là sai lầm: hậu bắt lại ở d4 thay vì lo cho tượng. Giờ bạn đuổi nó, và mỗi nước đuổi lại đẩy tốt của bạn về phía tượng.',
+        },
+        e11: {
+          say: 'Tốt c5: nó tấn công hậu.',
+          instruction: 'Đi c5',
+        },
+        e12: {
+          say: 'Tượng e6: bạn lại đuổi nó, vừa đuổi vừa phát triển.',
+          instruction: 'Đi tượng đến e6',
+        },
+        e13: {
+          say: 'Chắn nước chiếu bằng tượng.',
+          instruction: 'Đi tượng đến d7',
+        },
+        e14: {
+          say: 'Và tốt cuối cùng: c4. Tượng b3 đã mắc lưới.',
+          instruction: 'Đi c4',
+        },
+        e15: {
+          say: 'Tượng không có ô nào: tốt của nó chặn a2 và c2, tốt của bạn giữ a4 và c4. Nó sẽ mất ở nước sau. Hãy nhớ cơ chế hơn là thứ tự nước đi: tốt có thể bẫy được quân, và tượng lùi về cánh thường là đã mất.',
+        },
+      },
+      'piege-englund': {
+        title: 'Bẫy Englund',
+        summary:
+          'Bạn cho đi một tốt ở nước đầu, và nếu Trắng phát triển tượng một cách tự nhiên, họ bị chiếu hết ở nước thứ tám.',
+        opening: 'Gambit Englund',
+        risk: 'Một tốt',
+        theme: 'Chiếu hết hàng cuối',
+        caution:
+          'Bẫy này mất ngay một tốt, và người chơi giỏi không trả lại. Nếu họ đi Nc3 ở nước thứ sáu, bạn có thế kém hơn mà không được gì. Hãy để dành cho các ván nhanh.',
+        e1: {
+          say: 'Trắng mở đầu bằng d4. Gambit Englund đáp lại bằng cách mời ngay một tốt, và giăng một cái bẫy kết thúc bằng chiếu hết.',
+        },
+        e2: {
+          say: 'Đẩy e5. Trắng sẽ bắt, và đó chính là điều ta muốn.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Tốt đã mất. Ta không đòi lại: ta tấn công. Mã đến c6, nhắm vào tốt e5.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Họ bảo vệ bằng mã ở f3. Thêm một quân tấn công: hậu đến e7.',
+          instruction: 'Đi hậu đến e7',
+        },
+        e5: {
+          say: 'Họ lại bảo vệ bằng tượng ở f4. Giờ hậu đánh ở b4: chiếu, và đánh vào tượng f4 lẫn tốt b2 cùng lúc.',
+          instruction: 'Đi hậu đến b4, chiếu',
+        },
+        e6: {
+          say: 'Họ chắn bằng tượng ở d2. Bắt tốt b2: hậu của bạn bước vào trại của họ.',
+          instruction: 'Bắt ở b2 bằng hậu',
+        },
+        e7: {
+          say: 'Đây là sai lầm. Tượng đến c3 để tấn công hậu và chặn cột. Trông mạnh đấy. Nhưng thua.',
+        },
+        e8: {
+          say: 'Tượng b4. Bạn ghim tượng c3 trước vua: nó không đi được, và hậu của bạn an toàn.',
+          instruction: 'Đi tượng đến b4',
+          hint: 'Tượng f8 ra b4, trên đường chéo dẫn đến vua trắng ở e1.',
+        },
+        e9: {
+          say: 'Họ bảo vệ tượng bằng hậu. Cứ bắt.',
+          instruction: 'Bắt ở c3 bằng tượng',
+        },
+        e10: {
+          say: 'Họ bắt lại bằng hậu, và ô c1 trống. Hậu c1: chiếu hết.',
+          instruction: 'Đi hậu đến c1',
+          hint: 'Hàng cuối của Trắng bị chính mã b1 của họ chặn. Xe a1 không đến cứu được.',
+        },
+        e11: {
+          say: 'Nhìn xem vì sao đó là chiếu hết: mã b1 chưa hề đi, và nó chặn chính xe a1 của mình đến c1. Vua không có lối thoát cũng không có quân bảo vệ. Chiếu hết hàng cuối, trong tám nước.',
+        },
+        e12: {
+          say: 'Giờ bạn cầm quân trắng, hậu đen ở b2. Tượng đến c3 thì thua. Có một nước giữ được.',
+        },
+        e13: {
+          say: 'Mã c3. Nó chặn đường chéo giống như tượng, nhưng không thể bị ghim trước vua theo cách chết người đó.',
+          instruction: 'Đi mã đến c3',
+          hint: 'Phải có một quân nhẹ đến c3. Không phải quân mà bạn nghĩ.',
+        },
+        e14: {
+          say: 'Tượng vẫn đến b4, nhưng ghim không còn chết người: xe a1 của bạn giữ hàng cuối và hậu không bị nhốt. Bạn vẫn hơn một tốt. Bài học chung: khi ai đó mời bạn một tốt rất sớm, nguy hiểm không phải là tốt đó, mà là quân họ mời bạn di chuyển.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Cần câu',
+        summary:
+          'Bạn treo một mã ở g4 làm mồi, thêm tốt ở h5, và ai cắn câu sẽ bị chiếu hết trên cột h.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Một mã',
+        theme: 'Cột mở hướng vào vua đã nhập thành',
+        caution:
+          'Nếu Trắng không bắt mã, bạn có một mã treo và một tốt h đã tiến mà không được gì. Bẫy chỉ hiệu nghiệm với người bắt theo phản xạ.',
+        e1: {
+          say: 'Cần câu: mã đậu ở g4 là mồi, tốt h5 là dây. Ai cắn câu sẽ mở cột h vào chính vua của mình.',
+        },
+        e2: {
+          say: 'Ta bắt đầu bằng một khai cuộc Tây Ban Nha hết sức bình thường. Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt bằng mã.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng đến b5. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Trắng nhập thành. Giờ là mồi: mã đến g4. Nó hầu như không dọa gì, và có thể bị tấn công.',
+          instruction: 'Đi mã đến g4',
+        },
+        e6: {
+          say: 'Tốt h3 tấn công mã của bạn. Người chơi bình thường sẽ lùi nó. Bạn thì để nó ở đó.',
+        },
+        e7: {
+          say: 'Đẩy h5. Bạn bảo vệ mã một lần, và nhất là chuẩn bị mở cột h.',
+          instruction: 'Đi h5',
+          hint: 'Tốt h7 đi hai ô. Mã ở nguyên chỗ cũ.',
+        },
+        e8: {
+          say: 'Họ đã bắt mã. Bắt lại bằng tốt h: cột h mở ra, và xe h8 của bạn đã nhìn vào vua của họ.',
+          instruction: 'Bắt lại ở g4 bằng tốt h',
+        },
+        e9: {
+          say: 'Mã của họ lùi về e1 để giữ h4. Cứ đưa hậu đến h4.',
+          instruction: 'Đi hậu đến h4',
+        },
+        e10: {
+          say: 'Họ đi f3 để đuổi tốt của bạn. Đẩy nó đến g3: nó tấn công h2, ô mà hậu của bạn muốn.',
+          instruction: 'Đi g3',
+          hint: 'Tốt g4 đi một ô. Nó không bắt gì, nó bảo vệ.',
+        },
+        e11: {
+          say: 'Hậu h2. Tốt g3 bảo vệ nó, vua không bắt được và không có ô nào. Chiếu hết.',
+          instruction: 'Đi hậu đến h2',
+        },
+        e12: {
+          say: 'Cơ chế này quan trọng vượt xa cái bẫy này: một tốt bảo vệ ô mà hậu đáp xuống biến một nước chiếu bình thường thành chiếu hết. Ở đây là tốt g3, và nó có được nhờ con mã thí ba nước trước.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng. Mã ở g4 bị tấn công và được h5 bảo vệ. Bắt nó là mở cột h của chính mình. Đừng bắt.',
+        },
+        e14: {
+          say: 'Đi d4, ở trung tâm. Bạn mặc kệ mồi và mở thế cờ: luôn là câu trả lời đúng cho một đòn tấn công cánh quá sớm.',
+          instruction: 'Đi d4',
+          hint: 'Đáp đòn tấn công cánh bằng một nước ở trung tâm.',
+        },
+        e15: {
+          say: 'Mã đi săn ở f2, nhưng đó chỉ là một tốt, và thế của bạn vững. Nhớ quy tắc: đáp đòn tấn công cánh ở trung tâm. Nó đúng cho cả hai phía.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Phòng thủ Damiano',
+        summary: 'Đen bảo vệ tốt bằng f6. Bạn cho đi một mã và lấy được một xe bốn nước sau.',
+        opening: 'Khai cuộc mở',
+        risk: 'Không gì cả',
+        theme: 'Vua không có ô thoát',
+        caution:
+          'Đây không phải cái bẫy để giăng: đây là đòn trừng phạt bạn cần biết khi nó xuất hiện. f6 là nước tồi, không phải mồi.',
+        e1: {
+          say: 'Phòng thủ Damiano không phải phòng thủ, nó là sai lầm. Nhưng dưới 1000 nó phổ biến đến mức bạn phải biết cách trừng phạt.',
+        },
+        e2: {
+          say: 'Tốt vua.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3, tấn công e5.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Và f6 đây. Đen bảo vệ tốt bằng đúng nước duy nhất lấy mất ô f6 của quân mình và mở cho hậu của bạn đường chéo đến e8.',
+        },
+        e5: {
+          say: 'Bắt ở e5 bằng mã. Bạn thí nó, và bạn biết vì sao.',
+          instruction: 'Bắt ở e5 bằng mã',
+          hint: 'Mã f3 bắt tốt e5. Đúng, nó sẽ bị bắt lại ngay.',
+        },
+        e6: {
+          say: 'Họ đã bắt lại. Hậu h5, chiếu. Vua không có chỗ trốn tốt: tốt đã rời f6 và đường chéo mở toang.',
+          instruction: 'Đi hậu đến h5, chiếu',
+        },
+        e7: {
+          say: 'Họ chắn bằng g6. Bắt tốt e5 kèm chiếu, và nhìn đường chéo: hậu của bạn giờ để mắt đến xe h8.',
+          instruction: 'Bắt ở e5 bằng hậu',
+        },
+        e8: {
+          say: 'Họ chắn nước chiếu bằng hậu. Bắt xe.',
+          instruction: 'Bắt ở h8 bằng hậu',
+          hint: 'Hậu ở e5 chạy qua f6 và g7 đến h8.',
+        },
+        e9: {
+          say: 'Tính nhé: bạn cho một mã, bạn lấy hai tốt và một xe. Lời rõ ràng, và thế của Đen tan nát.',
+        },
+        e10: {
+          say: 'Giờ bạn cầm quân đen, và mã vừa bắt ở e5. Bắt lại bằng tốt thì thua. Có một nước giữ được.',
+        },
+        e11: {
+          say: 'Hậu e7. Bạn không bắt lại: bạn tấn công mã, nhắm luôn tốt e4, và vẫn che cho vua.',
+          instruction: 'Đi hậu đến e7',
+          hint: 'Đừng bắt mã. Hãy tấn công nó.',
+        },
+        e12: {
+          say: 'Mã phải rời đi, và sau đó bạn ăn tốt e4. Bạn vẫn hơi kém, nhưng còn sống. Bài học: khi ai đó dâng một quân gần vua bạn, trước hết hãy tính xem điều gì xảy ra nếu bạn không bắt.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Bẫy Petrov',
+        summary: 'Đen sao chép nước đi của bạn quá một nước. Chiếu mở, và hậu của họ mất.',
+        opening: 'Phòng thủ Petrov',
+        risk: 'Không gì cả',
+        theme: 'Chiếu mở',
+        caution:
+          'Đen có một cách phòng thủ đơn giản, ai cũng biết. Đừng trông vào nó trước người thật sự chơi Petrov: đây là bẫy dành cho sự bắt chước, không phải cho lý thuyết.',
+        e1: {
+          say: 'Petrov: Đen đáp mã bằng mã. Ý tưởng đúng, nhưng sao chép quá một nước thì mất hậu.',
+        },
+        e2: {
+          say: 'Tốt vua.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3. Họ đáp mã f6: họ không bảo vệ tốt của mình, họ tấn công tốt của bạn.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Bắt ở e5. Họ sẽ muốn bắt lại một cách đối xứng.',
+          instruction: 'Bắt ở e5 bằng mã',
+        },
+        e5: {
+          say: 'Và họ đã bắt ở e4. Đó là lỗi kinh điển: cả hai mã ở trung tâm, nhưng đến lượt bạn.',
+        },
+        e6: {
+          say: 'Hậu e2. Nó đứng vào cột của vua đen, với mã của bạn ở giữa: đúng điều bạn muốn.',
+          instruction: 'Đi hậu đến e2',
+          hint: 'Đặt hậu thẳng hàng với vua của họ trên cột e.',
+        },
+        e7: {
+          say: 'Họ lùi mã về f6. Giờ giữa hậu của bạn và vua của họ chỉ còn mã e5. Nếu nó đi, là chiếu.',
+        },
+        e8: {
+          say: 'Mã c6. Chiếu mở, và khi đến nơi mã tấn công hậu của họ.',
+          instruction: 'Đi mã đến c6',
+          hint: 'Mã e5 rời đi và tấn công hậu d8, đồng thời mở nước chiếu của hậu bạn.',
+        },
+        e9: {
+          say: 'Họ phải đáp nước chiếu. Hậu vẫn đang bị treo.',
+          instruction: 'Bắt hậu ở d8',
+        },
+        e10: {
+          say: 'Một hậu đổi một mã. Cơ chế cần nhớ: quân rời đi kèm chiếu có thể đến bất cứ đâu, kể cả ô được bảo vệ.',
+        },
+        e11: {
+          say: 'Bạn cầm quân đen. Mã của bạn ở e4, hậu của họ ở e2, và phía sau là vua bạn. Lùi mã là mất hậu.',
+        },
+        e12: {
+          say: 'Hậu e7. Bạn đặt hậu trước vua: giờ nếu mã của họ rời đi thì không có chiếu mở vào vua, chỉ có đổi hậu.',
+          instruction: 'Đi hậu đến e7',
+          hint: 'Đừng đi mã. Bảo vệ cột e theo cách khác.',
+        },
+        e13: {
+          say: 'Họ phải lùi, bạn lấy lại tốt, và ván cờ cân bằng. Hãy nhớ: khi quân của bạn bị một hậu ở xa ghim, câu trả lời thường là chen hậu của mình vào giữa, không phải chạy.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Bẫy Mortimer',
+        summary: 'Bạn cố ý lùi một mã đã phát triển để mời một tốt. Ai bắt sẽ mất một quân.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Một tốt và một nhịp',
+        theme: 'Tấn công đôi kèm chiếu',
+        caution:
+          'Lùi mã về e7 xét khách quan là nước tồi: bạn mất một nhịp và chặn tượng của mình. Nếu Trắng từ chối, bạn đơn giản là kém hơn.',
+        e1: {
+          say: 'Bẫy Mortimer đòi bạn đi một nước xấu xí: lùi một mã đã phát triển, để mời một tốt không bắt được.',
+        },
+        e2: {
+          say: 'Một khai cuộc Tây Ban Nha bình thường. Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng đến b5. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Họ đi d3, êm ả. Nhìn kỹ: ô d2 giờ trống, và đường chéo a5-e1 chạy thẳng đến vua của họ. Cả cái bẫy nằm ở đó.',
+        },
+        e6: {
+          say: 'Lùi mã c6 về e7. Bạn bỏ tốt e5. Đó là cố ý.',
+          instruction: 'Đi mã từ c6 đến e7',
+          hint: 'Mã lùi là mã c6, không phải mã f6.',
+        },
+        e7: {
+          say: 'Họ đã bắt tốt. Đi c6: bạn tấn công tượng của họ, và nhất là mở đường đến a5 cho hậu.',
+          instruction: 'Đi c6',
+          hint: 'Tốt c7 đi một ô và tấn công tượng b5.',
+        },
+        e8: {
+          say: 'Tượng lùi về c4, và b5 trống. Hậu a5: chiếu, và nó nhìn mã e5 dọc hàng năm.',
+          instruction: 'Đi hậu đến a5, chiếu',
+        },
+        e9: {
+          say: 'Họ chắn bằng mã ở c3. Bắt mã e5.',
+          instruction: 'Bắt ở e5 bằng hậu',
+        },
+        e10: {
+          say: 'Một quân đổi một tốt. Nước làm nên tất cả là d3 của họ: không có nó, a5 không phải là chiếu, và cái bẫy không tồn tại.',
+        },
+        e11: {
+          say: 'Bạn cầm quân trắng. Mã đen vừa lùi về e7 và tốt e5 trông như miễn phí. Đừng bắt.',
+        },
+        e12: {
+          say: 'Nhập thành. Bạn mặc kệ tốt có độc và cất vua đi: thứ Đen vừa cho bạn là một nhịp, không phải một tốt.',
+          instruction: 'Nhập thành ngắn',
+          hint: 'Tốt e5 là mồi. Hãy đi nước vững chắc nhất trong thế cờ.',
+        },
+        e13: {
+          say: 'Vua của bạn an toàn, mã của họ đã mất hai nước, và tốt e5 sẽ rơi sau này với điều kiện tốt. Quy tắc: một tốt được mời bằng nước trông tồi thì gần như luôn có độc.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Bẫy Siberia',
+        summary:
+          'Chống Gambit Smith-Morra, hậu và một mã của bạn gặp nhau ở h2. Chiếu hết đến ở nước thứ mười.',
+        opening: 'Sicilia, Gambit Smith-Morra',
+        risk: 'Không gì cả: bạn đã hơn một tốt rồi',
+        theme: 'Chiếu hết bằng hậu có quân đỡ',
+        caution:
+          'Bẫy chỉ thành nếu Trắng đi h3 ở nước thứ chín. Ai biết Smith-Morra sẽ đi g3 và bạn không được gì, nhưng bạn vẫn giữ tốt của mình.',
+        e1: {
+          say: 'Gambit Smith-Morra: Trắng cho một tốt để phát triển. Bẫy Siberia là đòn trừng phạt cho người chơi nó mà không hiểu nó.',
+        },
+        e2: {
+          say: 'Phòng thủ Sicilia.',
+          instruction: 'Đi c5',
+        },
+        e3: {
+          say: 'Họ đẩy d4. Bắt đi.',
+          instruction: 'Bắt ở d4 bằng tốt c',
+        },
+        e4: {
+          say: 'Và đây là gambit: c3, mời thêm tốt thứ hai để mở đường. Ta nhận.',
+        },
+        e5: {
+          say: 'Bắt ở c3.',
+          instruction: 'Bắt ở c3 bằng tốt d',
+        },
+        e6: {
+          say: 'Họ bắt lại bằng mã. Phát triển mã của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e7: {
+          say: 'Đi e6. Vững chắc, và mở đường cho tượng cánh vua.',
+          instruction: 'Đi e6',
+        },
+        e8: {
+          say: 'Tượng của họ đến c4. Hậu c7: nó đứng trên đường chéo chạy thẳng đến h2, trước vua sắp nhập thành của họ.',
+          instruction: 'Đi hậu đến c7',
+          hint: 'Hậu ra c7, trên đường chéo c7-h2.',
+        },
+        e9: {
+          say: 'Trắng nhập thành. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e10: {
+          say: 'Họ đi hậu e2. Giờ là mồi: mã đến g4. Nó bảo vệ ô h2, nơi hậu của bạn muốn đến.',
+          instruction: 'Đi mã đến g4',
+          hint: 'Mã f6 nhảy đến g4. Nhìn xem khi đến nơi nó bảo vệ ô nào.',
+        },
+        e11: {
+          say: 'Họ đi h3 để đuổi nó. Đó là sai lầm: tốt rời h2, và hậu của bạn chỉ còn việc đáp xuống đó, miễn là bạn được lợi một nhịp.',
+        },
+        e12: {
+          say: 'Mã d4. Bạn không lùi: bạn tấn công hậu của họ, và được đúng cái nhịp bạn cần.',
+          instruction: 'Đi mã từ c6 đến d4',
+          hint: 'Mã c6 nhảy đến d4 và tấn công hậu e2.',
+        },
+        e13: {
+          say: 'Họ bắt mã của bạn. Hậu h2: mã g4 bảo vệ nó, vua không bắt được. Chiếu hết.',
+          instruction: 'Đi hậu đến h2',
+        },
+        e14: {
+          say: 'Hai quân là đủ, nếu một quân bảo vệ ô mà quân kia đáp xuống. Đó là mô típ có lợi nhất trong cờ vua, và bạn sẽ thấy nó khắp nơi.',
+        },
+        e15: {
+          say: 'Bạn cầm quân trắng. Mã của họ vừa đến g4 và hậu của họ nhắm h2. Nước h3 thua ngay.',
+        },
+        e16: {
+          say: 'Đi g3. Tốt bước vào đường chéo c7-h2: hậu không còn đường, và cái bẫy không còn nữa.',
+          instruction: 'Đi g3',
+          hint: 'Đừng đuổi mã. Cắt đường chéo của hậu.',
+        },
+        e17: {
+          say: 'Mối đe dọa đã hết và bạn có thể tiếp tục gambit của mình. Hãy nhớ câu trả lời chung: trước một hậu phối hợp với một quân, chặn đường tốt hơn là đuổi quân.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Bẫy Pháp Tiến quân',
+        summary:
+          'Bạn tấn công tốt d4 ba lần. Nếu họ phát triển tượng đến d3, chuỗi tốt sụp đổ và bạn ăn được một tốt.',
+        opening: 'Phòng thủ Pháp, biến Tiến quân',
+        risk: 'Không gì cả',
+        theme: 'Quân phòng thủ quá tải',
+        caution:
+          'Bẫy này ăn một tốt, không phải một quân. Bù lại nó xuất hiện liên tục, và nước thua Bd3 hoàn toàn tự nhiên.',
+        e1: {
+          say: 'Biến Tiến quân của phòng thủ Pháp. Trắng khóa trung tâm, và cả ván xoay quanh một tốt duy nhất: tốt d4.',
+        },
+        e2: {
+          say: 'Phòng thủ Pháp bắt đầu bằng e6.',
+          instruction: 'Đi e6',
+        },
+        e3: {
+          say: 'Và d5, tranh trung tâm.',
+          instruction: 'Đi d5',
+        },
+        e4: {
+          say: 'Họ đẩy e5 và đóng trung tâm. Tốt e5 của họ được d4 bảo vệ, và d4 mới là mục tiêu thật của cả biến.',
+        },
+        e5: {
+          say: 'Tấn công chân chuỗi: c5.',
+          instruction: 'Đi c5',
+        },
+        e6: {
+          say: 'Họ bảo vệ bằng c3. Thêm một quân tấn công: mã c6.',
+          instruction: 'Đi mã đến c6',
+        },
+        e7: {
+          say: 'Và quân thứ ba: hậu b6. Tốt d4 bị tấn công ba lần và được bảo vệ hai lần.',
+          instruction: 'Đi hậu đến b6',
+          hint: 'Hậu ra b6, trên đường chéo nhắm vào d4 và f2.',
+        },
+        e8: {
+          say: 'Đây là sai lầm: tượng đến d3. Trông như phát triển quân, nhưng nó chắn mất sự bảo vệ của hậu cho d4, và mã vẫn còn ở b1.',
+        },
+        e9: {
+          say: 'Bắt ở d4.',
+          instruction: 'Bắt ở d4 bằng tốt c',
+        },
+        e10: {
+          say: 'Họ bắt lại bằng tốt c. Bắt nữa, bằng mã.',
+          instruction: 'Bắt ở d4 bằng mã',
+          hint: 'Mã c6 bắt ở d4, dù sẽ bị bắt lại ngay.',
+        },
+        e11: {
+          say: 'Và bạn bắt lại bằng hậu. Nó đứng ở d4 và tiện đường đánh vào tượng d3.',
+          instruction: 'Bắt lại ở d4 bằng hậu',
+        },
+        e12: {
+          say: 'Lời gọn một tốt, và tượng của họ vẫn phải đi. Cơ chế: đếm quân tấn công và quân bảo vệ một tốt, rồi ra đòn đúng lúc con số nghiêng về bạn.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng. Tốt d4 bị tấn công ba lần. Nước Bd3 mất một tốt. Tìm nước giữ được con số.',
+        },
+        e14: {
+          say: 'Tượng e2. Khiêm tốn, nhưng nó không chiếm ô d3 và không lấy đi quân nào đang bảo vệ d4.',
+          instruction: 'Đi tượng đến e2',
+          hint: 'Tượng f1 ra quân, nhưng không đến ô trông tích cực nhất.',
+        },
+        e15: {
+          say: 'Con số cân bằng và thế cờ vẫn chơi được. Hãy nhớ: trong cấu trúc đóng, ô tích cực nhất không phải lúc nào cũng đúng; số quân bảo vệ mới quyết định.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Bẫy Gambit Hậu được nhận',
+        summary: 'Đen bắt tốt c4 của bạn và cố giữ nó bằng b5. Hai nước sau bạn bắt xe của họ.',
+        opening: 'Gambit Hậu được nhận',
+        risk: 'Một tốt',
+        theme: 'Đường chéo dài mở',
+        caution:
+          'Bẫy chỉ thành nếu Đen đi b5 rồi bắt lại ở b5 bằng tốt c. Người chơi đúng sẽ trả lại tốt và không có gì xảy ra.',
+        e1: {
+          say: 'Gambit Hậu: bạn mời tốt c4. Bắt nó thì hoàn toàn được, cố giữ nó thì không.',
+        },
+        e2: {
+          say: 'Ta bắt đầu bằng d4.',
+          instruction: 'Đi d4',
+        },
+        e3: {
+          say: 'Và c4, gambit. Họ bắt.',
+          instruction: 'Đi c4',
+        },
+        e4: {
+          say: 'Đi e3, êm ả. Bạn chuẩn bị lấy lại tốt bằng tượng, và chờ xem họ có cố giữ nó không.',
+          instruction: 'Đi e3',
+          hint: 'Một nước tốt khiêm tốn mở đường chéo cho tượng f1.',
+        },
+        e5: {
+          say: 'Và b5 đây. Họ muốn giữ tốt bằng mọi giá. Nhìn hậu quả: ô b7 trống, và đường chéo dài chạy đến xe của họ ở a8.',
+        },
+        e6: {
+          say: 'Nước a4. Bạn tấn công chuỗi tốt từ gốc.',
+          instruction: 'Đi a4',
+        },
+        e7: {
+          say: 'Họ bảo vệ bằng c6. Bắt ở b5.',
+          instruction: 'Bắt ở b5 bằng tốt a',
+        },
+        e8: {
+          say: 'Họ bắt lại bằng tốt c, và đó là sai lầm quyết định. Ô c6 giờ cũng trống: đường chéo f3-a8 hoàn toàn thông.',
+        },
+        e9: {
+          say: 'Hậu f3. Nó nhìn xe a8 băng qua cả bàn cờ.',
+          instruction: 'Đi hậu đến f3',
+          hint: 'Hậu ra f3, trên đường chéo qua e4, d5, c6 và b7.',
+        },
+        e10: {
+          say: 'Họ chắn bằng mã ở c6, nhưng không có gì bảo vệ nó. Bắt nó kèm chiếu.',
+          instruction: 'Bắt ở c6 bằng hậu',
+        },
+        e11: {
+          say: 'Họ chắn bằng tượng ở d7. Bắt xe.',
+          instruction: 'Bắt ở a8 bằng hậu',
+        },
+        e12: {
+          say: 'Một xe đổi một tốt. Bài học đúng cho mọi gambit: vấn đề không phải là tốt bạn đã bắt, mà là loạt nước tốt bạn nghĩ ra để giữ nó.',
+        },
+        e13: {
+          say: 'Bạn cầm quân đen, bạn có tốt c4, và Trắng đi a4. Bảo vệ bằng c6 sẽ mở đường chéo. Có nước tốt hơn nhiều.',
+        },
+        e14: {
+          say: 'Đi e6. Bạn buông tốt và phát triển quân: Gambit Hậu được nhận xưa nay vẫn được chơi như vậy.',
+          instruction: 'Đi e6',
+          hint: 'Thôi bảo vệ tốt đó. Mở đường cho tượng cánh vua.',
+        },
+        e15: {
+          say: 'Họ lấy lại tốt, thế của bạn lành mạnh, và xe a8 vẫn còn đó. Một tốt trả lại đúng lúc hơn một tốt giữ không đúng lúc.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Bẫy Scotland',
+        summary:
+          'Họ đổi ở c6 quá sớm. Hậu của bạn đánh cùng lúc vào f2 và mã, và bạn ra khỏi đó hơn một tốt với vua của họ kẹt ở giữa.',
+        opening: 'Khai cuộc Scotland',
+        risk: 'Không gì cả',
+        theme: 'Hậu tấn công đôi',
+        caution:
+          'Bẫy này ăn một tốt và lấy đi quyền nhập thành của họ, không phải ăn một quân. Trắng có cách phòng thủ tốt hơn cách trình bày ở đây: cái lợi khiêm tốn, nhưng có thật.',
+        e1: {
+          say: 'Khai cuộc Scotland mở trung tâm rất sớm. Cả hai bên đều có cơ hội, và nó để lại một ô mong manh: f2.',
+        },
+        e2: {
+          say: 'Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Họ đẩy d4, khai cuộc Scotland. Bắt đi.',
+          instruction: 'Bắt ở d4 bằng tốt e',
+        },
+        e5: {
+          say: 'Họ bắt lại bằng mã. Tượng c5: nó ra quân và nhắm vào f2, ô yếu nhất trong trại của họ.',
+          instruction: 'Đi tượng đến c5',
+        },
+        e6: {
+          say: 'Và đây là sai lầm: họ đổi ở c6. Trông vô hại, nhưng nó bỏ quên việc phòng thủ f2 và để lại một mã không ai bảo vệ.',
+        },
+        e7: {
+          say: 'Hậu f6. Nó tấn công f2 và mã c6 trong một nước.',
+          instruction: 'Đi hậu đến f6',
+          hint: 'Hậu ra f6: nhìn cột f và hàng sáu.',
+        },
+        e8: {
+          say: 'Họ bảo vệ f2 bằng hậu ở d2. Mã c6 giờ hoàn toàn không được bảo vệ, nhưng có thứ tốt hơn là bắt nó.',
+        },
+        e9: {
+          say: 'Bắt ở f2 kèm chiếu. Bạn cho đi hậu, và bạn biết mình lấy lại được gì.',
+          instruction: 'Bắt ở f2 bằng hậu, chiếu',
+          hint: 'Hãy đếm những quân sắp mất trước khi đánh giá nước này.',
+        },
+        e10: {
+          say: 'Họ bắt lại. Tượng f2, lại chiếu, và lần này bạn bắt hậu của họ.',
+          instruction: 'Bắt ở f2 bằng tượng',
+        },
+        e11: {
+          say: 'Vua bắt lại. Và giờ bạn lấy lại mã ở c6.',
+          instruction: 'Bắt ở c6 bằng tốt d',
+        },
+        e12: {
+          say: 'Cộng lại: hơn một tốt, vua của họ ở giữa và không bao giờ nhập thành được nữa. Ít mà cũng nhiều: ở trình độ này, một vua không nhập thành thường tự thua.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng, mã ở d4, tượng đen ở c5. Đổi ở c6 là biếu một tốt. Hãy phát triển quân thay vì thế.',
+        },
+        e14: {
+          say: 'Tượng e3. Bạn bảo vệ mã d4, gián tiếp củng cố f2, và đề nghị đổi con tượng làm phiền bạn.',
+          instruction: 'Đi tượng đến e3',
+          hint: 'Phát triển tượng cánh hậu đồng thời đỡ mã d4.',
+        },
+        e15: {
+          say: 'Hậu đen đến f6, nhưng f2 được giữ và không quân nào bị treo. Hãy nhớ: nước đổi quân để “đơn giản hóa” thường là món quà về nhịp; hãy kiểm tra xem nó thôi bảo vệ cái gì.',
+        },
       },
     },
     repertoire: {
