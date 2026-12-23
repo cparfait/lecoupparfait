@@ -3731,51 +3731,2146 @@ export const es: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Las bases',
+      description:
+        'El tablero, las seis piezas, las tres reglas especiales. En una hora podrás jugar una partida entera sin preguntarte nunca si una jugada está permitida.',
+      echiquier: {
+        title: 'El tablero y sus casillas',
+        summary: 'Sesenta y cuatro casillas, y un nombre para cada una. Es el idioma del juego.',
+        e1: {
+          say: 'Este es un tablero de ajedrez. Sesenta y cuatro casillas, ocho columnas y ocho filas. Una regla antes que nada: la casilla de abajo a la derecha debe ser siempre clara.',
+        },
+        e2: {
+          say: 'Las columnas llevan letras, de la a a la h, empezando por la izquierda. Las filas llevan números, del 1 al 8, empezando por abajo.',
+        },
+        e3: {
+          say: 'Así, cada casilla tiene un nombre: la letra de su columna y el número de su fila. Esta es e4, en el corazón del tablero.',
+        },
+        e4: {
+          say: 'Estas cuatro casillas centrales — d4, d5, e4, e5 — son las más importantes del tablero. Una pieza en el centro controla muchas más casillas que una pieza en una esquina. Recuérdalo: es la primera regla de la estrategia.',
+        },
+        e5: {
+          say: 'Esta es la posición inicial. Las blancas abajo, las negras arriba. Un truco para no equivocarse nunca: la dama va en la casilla de su color. Dama blanca en casilla clara, dama negra en casilla oscura.',
+        },
+      },
+      tour: {
+        title: 'La torre',
+        summary: 'Va en línea recta, tan lejos como quiera. La más sencilla, y temible.',
+        e1: {
+          say: 'La torre se mueve en línea recta: por su columna o por su fila. Tan lejos como quiera, mientras el camino esté libre.',
+        },
+        e2: {
+          say: 'Te toca. Lleva la torre a lo alto de su columna, a d8.',
+          instruction: 'Juega la torre a d8',
+          hint: 'Toma la torre y deslízala hacia arriba, hasta d8.',
+        },
+        e3: {
+          say: 'La torre nunca salta por encima de una pieza. Aquí, ese peón negro de g4 le corta el paso: puede llegar hasta g4 para capturarlo, pero no más allá.',
+        },
+        e4: {
+          say: 'Captura ese peón. Para tomar una pieza, basta con poner la tuya en su lugar.',
+          instruction: 'Captura el peón de g4',
+          hint: 'Desliza la torre de d4 a g4, sobre el peón.',
+        },
+        e5: {
+          say: 'Eso es. La torre vale cinco peones: es una pieza pesada y valiosa. Se vuelve muy fuerte cuando se abren las columnas, en el final.',
+        },
+      },
+      fou: {
+        title: 'El alfil',
+        summary: 'Corre por las diagonales, y toda su vida se queda en casillas de un solo color.',
+        e1: {
+          say: 'El alfil se mueve por las diagonales, tan lejos como quiera. Tampoco salta nada.',
+        },
+        e2: {
+          say: 'Fíjate bien: este alfil está en una casilla oscura, y todas las casillas a las que puede llegar son oscuras. Un alfil nunca cambia de color de casilla. Ni una vez en toda la partida.',
+        },
+        e3: {
+          say: 'Por eso se habla de la pareja de alfiles: con los dos cubres todas las casillas del tablero. Con uno solo, la mitad se le escapa para siempre.',
+        },
+        e4: {
+          say: 'Te toca. Captura el peón negro de f6.',
+          instruction: 'Captura el peón de f6',
+          hint: 'Sigue la diagonal hacia arriba y a la derecha: d4, e5, f6.',
+        },
+        e5: {
+          say: 'El alfil vale unos tres peones, como el caballo. En una posición abierta, con pocos peones en el centro, suele ser el más fuerte de los dos.',
+        },
+      },
+      dame: {
+        title: 'La dama',
+        summary: 'Torre y alfil en una. La pieza más poderosa, y por eso la más frágil.',
+        e1: {
+          say: 'La dama une la torre y el alfil: líneas rectas y diagonales, tan lejos como quiera. Desde el centro controla veintisiete casillas.',
+        },
+        e2: {
+          say: 'Vale nueve peones. Es enorme, y ese es justo el problema: cualquier pieza enemiga puede tomarla, y la partida se pierde en el acto. A una dama hay que cuidarla.',
+        },
+        e3: {
+          say: 'Esa torre negra de d8 no la defiende nadie, y está en la columna de tu dama. Tómala.',
+          instruction: 'Captura la torre de d8',
+          hint: 'La dama sube recta por la columna d.',
+        },
+        e4: {
+          say: 'Un error muy común al empezar: sacar la dama en las primeras jugadas. Entonces la persiguen piezas enemigas de menos valor, y pierdes tiempo salvándola. Sácala tarde.',
+        },
+      },
+      cavalier: {
+        title: 'El caballo',
+        summary: 'El único que salta. Desconcierta al principio, y es temible cuando lo dominas.',
+        e1: {
+          say: 'El caballo se mueve en L: dos casillas en una dirección y luego una en ángulo recto. Desde d4 puede llegar a ocho casillas.',
+        },
+        e2: {
+          say: 'El truco para no equivocarse nunca: el caballo siempre cambia de color de casilla. De una oscura va a una clara, y al revés. Siempre.',
+        },
+        e3: {
+          say: 'Y sobre todo: es la única pieza que salta por encima de las demás. Aquí el caballo está completamente rodeado, y aun así puede salir. Mira.',
+        },
+        e4: {
+          say: 'Te toca. Sácalo de ese muro: lleva el caballo a c6, por encima de los peones.',
+          instruction: 'Juega el caballo a c6',
+          hint: 'Dos casillas hacia arriba, una a la izquierda. El caballo pasa por encima de todo.',
+        },
+        e5: {
+          say: 'El caballo vale tres peones. Es excelente en posiciones cerradas, llenas de peones, donde los alfiles y las torres se ahogan.',
+        },
+      },
+      pion: {
+        title: 'El peón',
+        summary: 'Avanza recto pero captura en diagonal. Y nunca retrocede.',
+        e1: {
+          say: 'El peón es la pieza más extraña. Avanza una casilla, recto, y nunca hacia atrás. Un peón que ha avanzado no vuelve.',
+        },
+        e2: {
+          say: 'Una excepción: desde su casilla inicial puede avanzar dos casillas de golpe. Solo una vez, en su primera jugada.',
+        },
+        e3: {
+          say: 'Avanza el peón dos casillas, hasta d4.',
+          instruction: 'Juega el peón a d4',
+          hint: 'Toma el peón y ponlo dos casillas más arriba.',
+        },
+        e4: {
+          say: 'Esto es lo que desconcierta a todo el mundo al principio: el peón avanza recto, pero captura **en diagonal**. Estos dos peones negros están a su alcance.',
+        },
+        e5: {
+          say: 'Mira: el peón blanco de d2 puede capturar en c3 o en e3, pero no puede capturar una pieza que tenga justo delante, en d3. Esa pieza simplemente lo bloquearía.',
+        },
+        e6: {
+          say: 'Captura uno de los dos peones.',
+          instruction: 'Captura un peón en diagonal',
+          hint: 'El peón toma en diagonal, una sola casilla.',
+        },
+        e7: {
+          say: 'El peón vale uno. Es la unidad de medida de todo el juego. Pero un peón que llega al otro extremo del tablero se convierte en dama: lo veremos dentro de dos lecciones.',
+        },
+      },
+      roi: {
+        title: 'El rey',
+        summary: 'Se mueve una sola casilla, pero toda la partida gira a su alrededor.',
+        e1: {
+          say: 'El rey se mueve una sola casilla, pero en todas las direcciones. Ocho casillas posibles desde el centro.',
+        },
+        e2: {
+          say: 'Al rey nunca se le captura. Cuando lo atacan se dice que está en jaque, y hay que resolverlo. Tres maneras: mover el rey, capturar al atacante o poner una pieza en medio.',
+        },
+        e3: {
+          say: 'Si ninguna de esas tres respuestas existe, es jaque mate: la partida ha terminado. Ese es el único objetivo del juego.',
+        },
+        e4: {
+          say: 'Una última regla: dos reyes nunca pueden tocarse. Siempre debe haber al menos una casilla entre ellos; si no, se pondrían en jaque el uno al otro.',
+        },
+      },
+      roque: {
+        title: 'El enroque',
+        summary: 'Dos piezas que se mueven en una jugada: la única así de todo el juego.',
+        e1: {
+          say: 'El enroque pone al rey a salvo. Es la única jugada en la que se mueven dos piezas a la vez: el rey y una torre.',
+        },
+        e2: {
+          say: 'Enroque corto: el rey da dos pasos hacia la torre, y la torre salta por encima de él para quedar justo a su lado. Mira.',
+        },
+        e3: {
+          say: 'Haz el enroque corto. Toma el rey y llévalo a g1: la torre lo seguirá sola.',
+          instruction: 'Haz el enroque corto',
+          hint: 'Toma el rey de e1 y ponlo en g1.',
+        },
+        e4: {
+          say: 'Perfecto. Tu rey está ahora detrás de tres peones intactos, y tu torre ha salido de su esquina. Dos problemas resueltos en una jugada.',
+        },
+        e5: {
+          say: 'Cuatro condiciones para enrocar. El rey no se ha movido nunca. La torre en cuestión no se ha movido nunca. Las casillas entre ellos están vacías. Y el rey no está en jaque, no cruza una casilla atacada y no llega a una casilla atacada.',
+        },
+        e6: {
+          say: 'También existe el enroque largo: el rey va a c1 y la torre de a1 llega a d1. Deja al rey un poco menos protegido, pero activa antes la torre.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Al paso y promoción',
+        summary: 'Las dos reglas que nadie adivina por su cuenta.',
+        e1: {
+          say: 'La captura al paso. El peón negro acaba de avanzar dos casillas de golpe, pasando junto a tu peón. La regla dice que puedes capturarlo como si hubiera avanzado solo una.',
+        },
+        e2: {
+          say: 'Así, tu peón de e5 captura en d6, y el peón negro desaparece de d5. Pruébalo.',
+          instruction: 'Captura al paso: juega el peón a d6',
+          hint: 'Pon tu peón de e5 en d6, justo detrás del peón negro.',
+        },
+        e3: {
+          say: 'Atención: esta captura solo es posible **de inmediato**. Si juegas otra cosa, la ocasión se pierde para siempre.',
+        },
+        e4: {
+          say: 'Ahora, la promoción. Un peón que llega a la última fila se convierte en otra pieza. Tú eliges: dama, torre, alfil o caballo.',
+        },
+        e5: {
+          say: 'Avanza el peón a d8 y pide una dama: es lo que se elige en más del noventa y nueve por ciento de los casos.',
+          instruction: 'Promociona el peón a dama',
+          hint: 'Avanza el peón una casilla y luego elige la dama en el menú.',
+        },
+        e6: {
+          say: 'Un peón que valía uno se convierte en una pieza que vale nueve. Por eso cada peón importa muchísimo en el final: es una dama en potencia.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Jaque, mate y ahogado',
+        summary: 'Cómo se gana, y cómo se escapa la victoria por un pelo.',
+        e1: {
+          say: 'Una torre en la columna del rey enemigo: eso es un jaque. El rey negro está atacado y tiene que reaccionar.',
+        },
+        e2: {
+          say: 'Con dos torres puedes forzar el mate. Esta es la técnica de la escalera: la de h7 ya corta la séptima fila, solo falta dar jaque en la última.',
+        },
+        e3: {
+          say: 'Juega la torre a a8: da jaque en la última fila, y la otra torre impide que el rey baje.',
+          instruction: 'Juega la torre a a8',
+          hint: 'La torre de a1 sube a lo alto de su columna.',
+        },
+        e4: {
+          say: 'Jaque mate. El rey negro está atacado, no puede huir a la séptima fila porque la otra torre la controla, y no tiene nada que capturar ni que interponer. Se acabó.',
+        },
+        e5: {
+          say: 'Ahora, la trampa que desespera a todo el que empieza: el ahogado. Aquí juegan las negras. Su rey **no** está en jaque. Pero todas las casillas a su alrededor están controladas, y no tienen otra pieza.',
+        },
+        e6: {
+          say: 'Ninguna jugada legal y ningún jaque: es ahogado, y la partida es tablas. Las blancas tenían una dama entera de más y no han ganado nada. Recuérdalo bien: cuando a tu rival no le quede casi nada, déjale siempre una casilla.',
+        },
+      },
       valeurs: {
-        title: 'Cuánto vale cada pieza',
+        title: 'Lo que vale cada pieza',
+        summary: 'Una escala sencilla que te dirá, en cada cambio, si sales ganando.',
+        e1: {
+          say: 'La escala universal. El peón vale uno. El caballo y el alfil valen tres. La torre vale cinco. La dama vale nueve. El rey no tiene valor: está por encima de todo y nunca se cambia.',
+        },
+        e2: {
+          say: '¿Para qué sirve? Para decidir en un segundo si un cambio es bueno. Dar un caballo por una torre es tres contra cinco: excelente. Eso se llama ganar la calidad.',
+        },
+        e3: {
+          say: 'Pero estos números son solo un punto de partida. Un caballo bien colocado en el centro vale más que una torre encerrada en una esquina. Y si puedes dar mate, el material deja de contar.',
+        },
+        e4: {
+          say: 'Un ejemplo: las blancas acaban de entregar un alfil, tres puntos, por un solo peón. A primera vista es absurdo. Pero el rey negro queda fuera de su refugio, y el ataque que sigue vale mucho más que tres puntos.',
+        },
+        e5: {
+          say: 'Ahí está toda la belleza del juego: el material es una brújula, no una ley. Aprenderás cuándo seguirla y cuándo traicionarla.',
+        },
       },
     },
     mats: {
+      title: 'Saber dar mate',
+      description:
+        'Ganar una dama no sirve de nada si no sabes rematar. Las cinco técnicas que terminan una partida, del mate del pasillo a los dos alfiles.',
       'mat-couloir': {
         title: 'El mate del pasillo',
+        summary: 'El mate más frecuente de todos. Y en el que es más fácil caer.',
+        e1: {
+          say: 'Mira el rey negro. Se ha enrocado, está bien resguardado… solo que sus propios peones le cierran todas las salidas. Está encerrado en su última fila.',
+        },
+        e2: {
+          say: 'Una torre que llega a esa fila da mate al instante. Adelante.',
+          instruction: 'Encuentra el mate en una',
+          hint: 'La torre va a lo alto de su columna.',
+        },
+        e3: {
+          say: 'Jaque mate. El rey no puede subir, ya está arriba del todo, y no puede bajar, sus peones ocupan las casillas. Eso se llama mate del pasillo.',
+        },
+        e4: {
+          say: 'El remedio cuesta una jugada: avanzar un peón para abrir una casilla de escape. Aquí las negras han jugado h6, y ahora su rey puede salir por h7.',
+        },
+        e5: {
+          say: 'Conviértelo en costumbre en cuanto tus torres dejen la última fila: dale aire a tu rey. Te salvará partidas que ya tenías ganadas.',
+        },
+      },
+      'mat-escalier': {
+        title: 'El mate de la escalera',
+        summary: 'Dos torres, ningún cálculo: la técnica se repite hasta el mate.',
+        e1: {
+          say: 'Dos torres bastan para dar mate a un rey solo, sin siquiera la ayuda del tuyo. El principio: una torre empuja al rey, la otra le impide volver.',
+        },
+        e2: {
+          say: 'Empieza dando jaque con la torre de a2, en la séptima fila. El rey negro tendrá que subir.',
+          instruction: 'Juega la torre a a7',
+          hint: 'La torre de a2 sube a a7.',
+        },
+        e3: {
+          say: 'El rey negro no tiene más remedio que subir a la octava fila. La torre de a7 ya le prohíbe bajar.',
+        },
+        e4: {
+          say: 'Ahora la otra torre viene a dar jaque en la octava fila. Es mate.',
+          instruction: 'Juega la torre a b8',
+          hint: 'La torre de b1 sube hasta arriba del todo.',
+        },
+        e5: {
+          say: 'Esa es la escalera: las torres suben un peldaño cada una por turno, el rey retrocede y acaba acorralado. Ningún cálculo, solo el método. Cuando el rey se acerca a una torre, la mandas al otro extremo de su fila.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mate con rey y torre',
+        summary: 'El final más frecuente. Una torre nunca da mate sola: todo depende del rey.',
+        e1: {
+          say: 'Rey y torre contra rey solo. Una torre nunca da mate por sí sola: por mucho que lo intentes, siempre te faltará una casilla. El trabajo lo hace tu rey; la torre solo da el golpe final.',
+        },
+        e2: {
+          say: 'El método tiene tres etapas. La torre corta una fila para que el rey negro no vuelva a bajar. Tu rey sube a reunirse con ella. Y cuando los dos reyes quedan frente a frente, la torre da mate.',
+        },
+        e3: {
+          say: 'Esta es la posición que hay que reconocer, y la única que hay que recordar. Los dos reyes están frente a frente, separados por una casilla. Tu rey solo ya prohíbe las tres casillas que tiene delante: d7, e7 y f7. Al rey negro solo le quedan d8 y f8, en su propia fila.',
+        },
+        e4: {
+          say: 'Y una torre toma una fila entera en una jugada. Adelante.',
+          instruction: 'Encuentra el mate en una',
+          hint: 'La torre va a lo alto de su columna, lo más lejos posible del rey negro.',
+        },
+        e5: {
+          say: 'Jaque mate. La torre controla d8, e8 y f8; tu rey controla d7, e7 y f7. Seis casillas entre los dos, y no hace falta ni una más.',
+        },
+        e6: {
+          say: 'El primer error, y con diferencia el más común: dar jaque demasiado pronto. Aquí los reyes no están frente a frente, están desplazados. La torre en h8 daría jaque, sí, pero el rey negro escaparía a c7 y habría que empezar de nuevo.',
+        },
+        e7: {
+          say: 'Así que no des ese jaque. Primero coloca tu rey, y luego da mate. En este final, un jaque que no es mate no consigue nada: solo le devuelve la libertad al rey enemigo.',
+        },
+        e8: {
+          say: 'El segundo error, y cuesta la partida entera: poner la torre justo al lado del rey. Mira. El rey negro no está en jaque y no tiene ninguna jugada. Es ahogado. Tablas, con una torre entera de más.',
+        },
+        e9: {
+          say: 'De ahí la regla: la torre da mate desde el otro lado del tablero, nunca pegada al rey. Lejos es intocable y controla toda la fila. Cerca, se la comen o hace tablas.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mate con la dama',
+        summary: 'El final más frecuente después de una promoción. Hay que dominarlo por completo.',
+        e1: {
+          say: 'Rey y dama contra rey solo. El método: con la dama vas encogiendo la jaula alrededor del rey enemigo, y luego acercas tu rey para dar el golpe final.',
+        },
+        e2: {
+          say: 'Un truco para encontrar la casilla, y su nombre engaña: **el salto de caballo**. Aquí no hay ningún caballo; hablamos de la **forma del movimiento**, la L. Las ocho casillas marcadas están a un salto de caballo del rey negro. Una dama en una de ellas le quita casi todo sin encerrarlo nunca del todo: eso es lo que evita el ahogado.',
+        },
+        e3: {
+          say: 'De esas ocho casillas, tu dama de d1 solo alcanza cuatro: d3, f3, g4 y d7. Elige **d3**, dos casillas justo delante de ella.',
+          instruction: 'Juega la dama a d3',
+          hint: 'La dama sube dos casillas por su columna: de d1 a d3.',
+        },
+        e4: {
+          say: 'Mira el resultado: el rey negro tenía ocho casillas y ahora solo tiene tres: e6, f6 y f4. Y no está en jaque, pero tampoco ahogado. Repites la operación cada vez que se mueve, y la jaula se cierra sola.',
+        },
+        e5: {
+          say: 'Cuidado con la trampa: aquí la dama en f2 está pegada al rey negro, pero juegan las negras y no tienen ninguna jugada. Ahogado. Tablas. Una dama entera de más, y ninguna victoria.',
+        },
+        e6: {
+          say: 'La regla de oro: nunca pongas tu dama junto al rey enemigo si tu propio rey no la defiende. Primero acércalo, después da mate.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mate con los dos alfiles',
+        summary:
+          'Dos alfiles, uno al lado del otro, forman un muro que ningún rey atraviesa. Pero hay que verlo.',
+        e1: {
+          say: 'Dos alfiles dan mate a un rey solo, y son la única pareja de piezas menores que lo consigue siempre. El principio: cada uno ve un solo color de casillas, pero juntos lo ven todo.',
+        },
+        e2: {
+          say: 'El mate solo llega en una esquina o pegado a un borde. Aquí el rey negro ya está en h8, y tu rey en g6 le prohíbe g7 y h7. Le queda una casilla: g8.',
+        },
+        e3: {
+          say: 'Y esa casilla ya la vigila tu alfil de c4, desde el otro extremo de su diagonal. Así que el rey negro está encerrado sin estar en jaque. Solo falta el jaque.',
+        },
+        e4: {
+          say: 'A tu segundo alfil, el de casillas oscuras, le basta con entrar en la gran diagonal para tocar h8.',
+          instruction: 'Juega el alfil a c3',
+          hint: 'El alfil de d2 retrocede una casilla en la diagonal, a c3.',
+        },
+        e5: {
+          say: 'Jaque mate. Ahí está el muro: un alfil da el jaque por una diagonal, el otro cubre la casilla de escape en la diagonal vecina, y tu rey controla las dos casillas que quedan. Las tres piezas son indispensables.',
+        },
+        e6: {
+          say: 'La técnica en una frase: pon los dos alfiles uno junto al otro, forman una barrera que el rey no puede cruzar, y haz avanzar la barrera hacia un borde con tu rey detrás. No separes nunca los alfiles: ahí está todo el secreto.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'El mate de la coz',
+        summary:
+          'Un caballo da mate a un rey encerrado por sus propias piezas. El más bonito del juego.',
+        e1: {
+          say: 'Mira el rey negro. Se ha enrocado, está a salvo, y está encerrado: por su propia torre en g8 y sus propios peones en g7 y h7. No tiene ni una casilla libre.',
+        },
+        e2: {
+          say: 'Contra un rey así, el caballo es la única pieza que cuenta. A una torre o a una dama se las puede capturar, o taparlas con una pieza en medio. A un caballo no: salta, y su jaque nunca se puede tapar.',
+        },
+        e3: {
+          say: 'El caballo salta a f7. Desde ahí toca h8, y nada puede capturarlo ni ponerse en medio.',
+          instruction: 'Juega el caballo a f7',
+          hint: 'El caballo de g5 hace una L hasta f7.',
+        },
+        e4: {
+          say: 'Jaque mate con un caballo y nada más. Eso es el mate de la coz, o mate ahogado: el rey muere asfixiado por sus propios defensores.',
+        },
+        e5: {
+          say: 'Ahora la versión famosa, a la que le falta una cosa. Los peones siguen encerrando al rey, pero la torre está en f8: la casilla g8 está libre. El caballo en f7 sería solo un jaque.',
+        },
+        e6: {
+          say: 'Así que hay que bloquear g8, y la única pieza que puede ir allí es tu dama. Vamos a sacrificarla.',
+        },
+        e7: {
+          say: 'La dama va a g8 y se deja tomar. No está perdida: tu caballo de h6 vigila g8, así que el rey no puede comérsela. Solo la torre puede.',
+          instruction: 'Juega la dama a g8',
+          hint: 'La dama de b3 recorre la diagonal hasta g8.',
+        },
+        e8: {
+          say: 'La torre ha tenido que tomar: era su única jugada legal. Y al tomar ha quedado justo en la casilla por la que su rey habría podido escapar.',
+        },
+        e9: {
+          say: 'Las propias negras han cerrado la jaula. Remata.',
+          instruction: 'Encuentra el mate',
+          hint: 'El caballo de h6 salta a f7.',
+        },
+        e10: {
+          say: 'Una dama a cambio de un mate. Se llama el legado de Philidor, y es la combinación más antigua registrada del juego. El reflejo que conviene guardar: en cuanto un rey enemigo está enrocado y sin casilla de escape, busca un caballo.',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: 'Los mates de apertura',
+      description:
+        'Los mates que caen en las diez primeras jugadas. Cada uno con sus variantes: la línea que da mate, las respuestas que la refutan y el precio que pagas cuando lo has intentado para nada.',
+      'mat-imbecile': {
+        title: 'El mate del loco',
+        summary: 'Dos jugadas. El mate más rápido que existe, y el que hay que saber evitar.',
+        opening: 'Apertura Barnes',
+        risk: 'Nada',
+        theme: 'La diagonal e1-h4',
+        caution:
+          'Nadie te lo va a regalar: hacen falta dos jugadas absurdas seguidas. Esta lección sirve para no sufrirlo nunca, no para intentarlo.',
+        e1: {
+          say: 'El mate más rápido del juego lleva dos jugadas. Seguramente nunca lo darás, porque el rival tiene que poner de su parte, pero te enseña la diagonal más peligrosa del tablero.',
+        },
+        e2: {
+          say: 'Las blancas han empujado el peón f. Mira lo que acaba de abrir: una diagonal que sale de h4 y va directa a su rey, pasando por g3 y f2.',
+        },
+        e3: {
+          say: 'Llevas las negras. Responde e5, una jugada perfectamente normal: ocupa el centro y libera a tu dama por esa misma diagonal.',
+          instruction: 'Juega el peón a e5',
+          hint: 'El peón de e7 avanza dos casillas.',
+        },
+        e4: {
+          say: 'Y las blancas empujan el peón g. Es la segunda jugada fatal: a g3 ya no la defiende nadie, f2 está vacía y la diagonal queda abierta de par en par desde h4 hasta el rey blanco.',
+        },
+        e5: {
+          say: 'Te toca. Tu dama solo tiene que bajar por la diagonal.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de d8 baja por la diagonal: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Jaque mate en dos jugadas. El rey blanco está atacado y no puede hacer nada: f2 es la única casilla libre a su alrededor, y tu dama la controla. Nada puede interponerse en g3 ni en f2, y nada llega hasta tu dama.',
+        },
+        e7: {
+          say: 'Las variantes no cambian nada. f3 y luego g4, f4 y luego g4, o g4 y luego f3: el mate es el mismo. Lo que importa no es el orden de las jugadas, sino el resultado: los peones f y g avanzados, y nadie en la diagonal del rey.',
+        },
+        e8: {
+          say: 'Ahora gira el tablero, porque ahí es donde la lección da fruto. Llevas las blancas, y las negras acaban de jugar f6 y luego g5. Han cometido exactamente el mismo error, una jugada más tarde.',
+        },
+        e9: {
+          say: 'Castígalo.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de d1 baja por la diagonal hasta h5.',
+        },
+        e10: {
+          say: 'Esa es la verdadera lección, y cabe en una frase: no empujes nunca los peones f y g juntos antes de enrocar. Son los que guardan a tu rey, y lo guardan los dos o no lo guarda ninguno.',
+        },
+      },
+      'mat-berger': {
+        title: 'El mate del pastor',
+        summary:
+          'Cuatro jugadas y se acabó la partida. Conocerlo sirve sobre todo para no caer nunca.',
+        opening: 'Ataque Parham',
+        risk: 'Tu dama sale demasiado pronto',
+        theme: 'Mate en f7',
+        caution:
+          'Sacar la dama en la jugada dos es un error de principio. Contra quien conoce la defensa, pierdes tiempos retirándola y juegas una posición peor.',
+        e1: {
+          say: 'Justo al empezar la partida, una casilla es más débil que todas las demás: f7. Mira quién la defiende. Nadie, salvo el propio rey.',
+        },
+        e2: {
+          say: 'El alfil sale a c4. Desde ahí mira a f7 por la diagonal, de un lado a otro del tablero.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Las negras han desarrollado un caballo, pero no defiende f7. Ahora lleva tu dama a h5: ella también apunta a f7. Dos atacantes contra un solo defensor.',
+          instruction: 'Juega la dama a h5',
+          hint: 'La dama de d1 baja por la diagonal hasta h5.',
+        },
+        e4: {
+          say: 'Las negras sacan su segundo caballo. La jugada parece natural, desarrolla una pieza y ataca a tu dama, y pierde la partida a la siguiente.',
+        },
+        e5: {
+          say: 'Te toca. La dama toma en f7, y el alfil la defiende.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de h5 baja a comerse el peón de f7.',
+        },
+        e6: {
+          say: 'Jaque mate. El rey no puede tomar la dama, la protege el alfil de c4. Tampoco puede huir: la dama le prohíbe e7 y d7, y sus propias piezas ocupan d8 y f8.',
+        },
+        e7: {
+          say: 'Primera variante, y es la defensa principal. En vez del caballo, las negras empujan el peón a g6. Echa a la dama y tapa su diagonal con una sola jugada. Ya no hay mate.',
+        },
+        e8: {
+          say: 'Segunda defensa, igual de buena: la dama negra a e7. Defiende f7 por segunda vez, y dos atacantes contra dos defensores no consiguen nada.',
+        },
+        e9: {
+          say: 'Tercera variante, y esta castiga. Si las negras han sacado enseguida el caballo a f6, sobre todo no juegues la dama a h5: ese caballo controla h5 y se la comería sin más.',
+        },
+        e10: {
+          say: 'Y esto es lo que te espera cuando llega la defensa. Tu dama ha tenido que retirarse a f3, ha perdido dos jugadas, las negras han desarrollado dos caballos y empujado g6. Vas tres tiempos por detrás, con una dama que estorba a tu propio caballo.',
+        },
+        e11: {
+          say: 'Así que recuerda los dos lados. Si una dama apunta a tu casilla f7, responde g6 o defiende con tu dama en e7. Y no cuentes tú con este mate: en cuanto el rival lo conoce, lo único que has hecho es sacar la dama demasiado pronto, y pasarás la partida huyendo con ella.',
+        },
+      },
+      'mat-shilling': {
+        title: 'La trampa del chelín',
+        summary:
+          'Las negras ofrecen un peón. Quien lo toma recibe mate en siete jugadas, por culpa de sus propias piezas.',
+        opening: 'Apertura Italiana',
+        risk: 'Un peón',
+        theme: 'Mate ahogado',
+        caution:
+          'La jugada Cd4 es objetivamente dudosa. Si las blancas juegan Cxd4 en vez de tomar en e5, tienes un peón menos a cambio de nada.',
+        e1: {
+          say: 'La Italiana, la más jugada de todas. Llevas las negras. Esta trampa se vendía por un chelín en los cafés de ajedrez de Londres: apostabas esa moneda a la partida, y la ganabas.',
+        },
+        e2: {
+          say: 'Juega tu caballo a d4. Parece perdido en medio de la nada, y ese es todo el cebo: ataca al caballo de f3 y deja tu peón de e5 sin defensa.',
+          instruction: 'Juega el caballo a d4',
+          hint: 'El caballo de c6 hace una L hasta d4.',
+        },
+        e3: {
+          say: 'Y las blancas toman el peón. Es la jugada natural: el peón es gratis, y su caballo estaba atacado de todos modos. También es la jugada que pierde.',
+        },
+        e4: {
+          say: 'Tu dama sale a g5. Ataca a la vez el caballo de e5 y el peón de g2, y las blancas no pueden defender los dos.',
+          instruction: 'Juega la dama a g5',
+          hint: 'La dama de d8 baja por la diagonal: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Las blancas buscan complicaciones: su caballo toma en f7 y ataca tu dama y tu torre en una sola jugada. No salves ninguna de las dos.',
+        },
+        e6: {
+          say: 'Toma el peón de g2 con tu dama. Ahora amenaza la torre de h1, y se ha instalado en el campo blanco.',
+          instruction: 'Toma el peón de g2',
+          hint: 'La dama de g5 baja por toda su columna hasta g2.',
+        },
+        e7: {
+          say: 'Las blancas llevan su torre a f1, donde la defiende su rey. Mira bien la casilla que acaban de tapar: f1. Su rey la necesitaba.',
+        },
+        e8: {
+          say: 'Recupera el peón de e4 con jaque. Tu dama aterriza en la columna del rey blanco.',
+          instruction: 'Toma el peón de e4',
+          hint: 'La dama de g2 toma por la diagonal: f3, e4.',
+        },
+        e9: {
+          say: 'Las blancas interponen su alfil en e2. Y ese alfil está clavado: queda entre tu dama y su rey, y ya no podrá moverse en toda la partida.',
+        },
+        e10: {
+          say: 'Tu caballo de d4, el que todos tomaban por un error, salta a f3.',
+          instruction: 'Juega el caballo a f3',
+          hint: 'El caballo de d4 hace una L hasta f3.',
+        },
+        e11: {
+          say: 'Jaque mate. Cuenta las casillas alrededor del rey blanco: d1 su dama, d2 su peón, e2 su alfil, f1 su torre, f2 su peón. Todas ocupadas por los suyos. Y nadie puede tomar tu caballo: el alfil de e2 está clavado, y a la torre de f1 la tapa su propio peón.',
+        },
+        e12: {
+          say: 'Es la misma imagen que el mate de la coz, vista desde el otro lado: un rey muerto por sus propios defensores, con un caballo. A partir de ahora la reconocerás en los dos sentidos.',
+        },
+        e13: {
+          say: 'Y la variante que rechaza la trampa, la que hay que conocer desde el otro lado: tomar el caballo en vez del peón. Las blancas cambian en d4, ya no hay dama en g5 ni mate, y son ellas las que están mejor.',
+        },
+        e14: {
+          say: 'Dos reglas para llevarte. Cuando te ofrecen un peón en la apertura, pregúntate por qué antes de tomarlo. Y cuando ya has caído en la trampa, devuelve material enseguida, con el alfil en f7 y jaque, en vez de perseguir a la dama rival.',
+        },
+      },
+      'mat-legal': {
+        title: 'El mate de Légal',
+        summary: 'Una pieza clavada puede moverse. Quien lo olvida pierde en siete jugadas.',
+        opening: 'Defensa Philidor',
+        risk: 'Tu dama',
+        theme: 'Mate ahogado',
+        caution:
+          'Entregas tu dama de verdad. Si las negras no aceptan y retiran el alfil, te has sacrificado para nada: comprueba que todas las piezas del mate están en su sitio antes de jugar Cxe5.',
+        e1: {
+          say: 'El alfil negro de g4 apunta a tu caballo de f3, y detrás de ese caballo está tu dama en d1. Así que el caballo está clavado: si se mueve, pierdes la dama.',
+        },
+        e2: {
+          say: 'Solo que esta clavada no es absoluta. Detrás no está tu rey, está tu dama: el caballo tiene todo el derecho a irse. La única pregunta es si vale nueve puntos.',
+        },
+        e3: {
+          say: 'El caballo clavado toma el peón de e5. A la vez ataca el caballo de c6 y abre la diagonal de tu alfil hacia f7.',
+          instruction: 'Toma el peón de e5 con el caballo',
+          hint: 'El caballo de f3 salta sobre el peón de e5.',
+        },
+        e4: {
+          say: 'Las negras han tomado la dama. Nueve puntos de más, y la partida perdida en dos jugadas. Esa es toda la trampa: la jugada golosa es la que pierde.',
+        },
+        e5: {
+          say: 'El alfil se entrega en f7. El rey no puede tomarlo, tu caballo de e5 defiende la casilla.',
+          instruction: 'Toma el peón de f7 con el alfil',
+          hint: 'El alfil de c4 se come el peón de f7.',
+        },
+        e6: {
+          say: 'El rey negro solo tenía una jugada legal. Sube a e7, en medio de sus propias piezas, y ahí queda encerrado.',
+        },
+        e7: {
+          say: 'Llega tu tercer atacante. El caballo de c3 aterriza en d5, y nadie puede echarlo.',
+          instruction: 'Juega el caballo a d5',
+          hint: 'El caballo de c3 hace una L hasta d5.',
+        },
+        e8: {
+          say: 'Jaque mate, con un alfil y dos caballos, contra una dama. Al rey negro lo ahogan los suyos: su dama ocupa d8, su alfil ocupa f8, y tus tres piezas controlan todo lo demás.',
+        },
+        e9: {
+          say: 'Y la variante que lo salva todo, la única: retomar el caballo en vez de tomar la dama. Las negras devuelven la pieza, conservan su rey y la partida sigue más o menos igualada. Bastaba con rechazar el regalo.',
+        },
+        e10: {
+          say: 'Dos cosas para guardar. Cuando una pieza rival está clavada contra algo que no es el rey, puede moverse: comprueba siempre qué amenaza al irse. Y cuando te ofrecen una dama en la apertura, cuenta las piezas que miran a tu rey antes de tomarla.',
+        },
       },
     },
     pieges: {
+      title: 'Tender y esquivar trampas',
+      description:
+        'Catorce trampas de apertura, aprendidas desde los dos lados: la tiendes hasta ganar, y luego la ves venir y la esquivas. Cada una vive en una apertura que la gente juega de verdad, y cada ficha te dice lo que cuesta si no pican.',
+      'piege-fegatello': {
+        title: 'El Fegatello',
+        summary:
+          'Dos piezas sobre f7, un caballo entregado y el rey negro a la intemperie en la jugada siete. Y luego, la única jugada que lo refuta todo.',
+        opening: 'Apertura Italiana, Defensa de los Dos Caballos',
+        risk: 'Un caballo',
+        theme: 'Rey sacado a la fuerza',
+        caution:
+          'Das una pieza por un ataque, no por material. Si las negras conocen la defensa Ca5, simplemente tienes una pieza menos sin nada a cambio.',
+        e1: {
+          say: 'El Fegatello, «hígado frito» en italiano. Las blancas entregan un caballo en f7 para sacar al rey negro. Empezamos por tenderla.',
+        },
+        e2: {
+          say: 'Peón de rey, como siempre.',
+          instruction: 'Juega e4',
+        },
+        e3: {
+          say: 'Caballo a f3, atacando e5.',
+          instruction: 'Juega el caballo a f3',
+        },
+        e4: {
+          say: 'Y el alfil a c4. Mira bien su diagonal: termina en f7.',
+          instruction: 'Juega el alfil a c4',
+        },
+        e5: {
+          say: 'Las negras desarrollan su caballo y se olvidan de f7. Se puede jugar, pero hay que saber lo que viene.',
+        },
+        e6: {
+          say: 'Caballo a g5. Ahora dos piezas atacan f7, y a f7 solo la defiende el rey.',
+          instruction: 'Juega el caballo a g5',
+        },
+        e7: {
+          say: 'Las negras contraatacan en el centro. Toma el peón.',
+          instruction: 'Toma en d5 con el peón e',
+        },
+        e8: {
+          say: 'Ahí está el error. Retomar en d5 con el caballo deja f7 sin defensa suficiente. Toda la trampa se apoya en esa jugada.',
+        },
+        e9: {
+          say: 'El caballo toma en f7. Entregas una pieza, y sabes por qué.',
+          instruction: 'Toma en f7 con el caballo',
+        },
+        e10: {
+          say: 'Dama a f3. Jaque, y a la vez ataca el caballo clavado de d5.',
+          instruction: 'Juega la dama a f3',
+        },
+        e11: {
+          say: 'El rey negro está en mitad del tablero en la jugada ocho, el caballo de d5 está atacado dos veces y a las blancas les quedan todas las piezas por desarrollar. Eso vale de sobra una pieza.',
+        },
+        e12: {
+          say: 'Ahora cambiamos de lado. Llevas las negras, y tienes que evitar todo eso.',
+        },
+        e13: {
+          say: 'Responde en el centro.',
+          instruction: 'Juega e5',
+        },
+        e14: {
+          say: 'Defiende tu peón.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e15: {
+          say: 'Desarrolla el caballo de rey.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e16: {
+          say: 'El caballo llega a g5. La única respuesta es golpear en el centro.',
+          instruction: 'Juega d5',
+          hint: 'El peón de d7 avanza dos casillas: de paso ataca al alfil de c4.',
+        },
+        e17: {
+          say: 'Y aquí está la jugada que refuta toda la trampa: caballo a a5. Ataca al alfil de c4 en vez de retomar en d5.',
+          instruction: 'Juega el caballo de c6 a a5',
+          hint: 'No retomes el peón: es justo lo que esperan las blancas. Ve a por el alfil.',
+        },
+        e18: {
+          say: 'El alfil tiene que huir, a f7 ya solo la ataca una pieza, y las negras como mucho devolverán el peón de d5. Una jugada, y el Fegatello deja de existir.',
+        },
+      },
+      'piege-elephant': {
+        title: 'La trampa del elefante',
+        summary:
+          'Un peón que parece caerse solo, y una dama entregada para ganar una pieza. La trampa más rentable del Gambito de Dama.',
+        opening: 'Gambito de Dama Rehusado',
+        risk: 'Nada',
+        theme: 'Defensor sobrecargado',
+        caution:
+          'No provocas nada: esperas una captura en d5 que las blancas no tienen ningún motivo para jugar. Es una trampa que se aprovecha, no que se tiende.',
+        e1: {
+          say: 'Esta se sufre más a menudo de lo que se tiende. Llevas las negras, y vas a dejar que las blancas tomen un peón que no pueden tomar.',
+        },
+        e2: {
+          say: 'Responde simétricamente.',
+          instruction: 'Juega d5',
+        },
+        e3: {
+          say: 'El Gambito de Dama. Apoya tu peón de d5 con el peón e.',
+          instruction: 'Juega e6',
+        },
+        e4: {
+          say: 'Desarrolla el caballo de rey.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e5: {
+          say: 'El alfil clava tu caballo de f6 contra tu dama. En esa clavada van a creer las blancas.',
+        },
+        e6: {
+          say: 'Caballo de b8 a d7. Añade un defensor a f6, y tiende la trampa.',
+          instruction: 'Juega el caballo de b8 a d7',
+          hint: 'El caballo de b8 va a d7, a ningún otro sitio.',
+        },
+        e7: {
+          say: 'Retoma con tu peón e.',
+          instruction: 'Toma en d5 con el peón de e6',
+        },
+        e8: {
+          say: 'Ahí está. Las blancas toman en d5 porque tu caballo de f6 está clavado. Solo que no lo está de verdad: lo que hay detrás vale menos que lo que vas a ganar.',
+        },
+        e9: {
+          say: 'Toma el caballo con tu caballo de f6. Sí, pierdes la dama.',
+          instruction: 'Toma en d5 con el caballo de f6',
+          hint: 'El caballo clavado se mueve igual. Hazlo.',
+        },
+        e10: {
+          say: 'Y ahora la jugada de la que trata toda la trampa: alfil a b4, jaque.',
+          instruction: 'Juega el alfil de f8 a b4',
+        },
+        e11: {
+          say: 'Las blancas tienen que interponer la dama. Tómala.',
+          instruction: 'Toma la dama de d2',
+        },
+        e12: {
+          say: 'Y recuperas el alfil instalado en tu casilla d8.',
+          instruction: 'Toma en d8 con el rey',
+        },
+        e13: {
+          say: 'Haz la cuenta: has dado una dama y un alfil, has recuperado una dama, un caballo y un alfil. Una pieza de más, y la partida está ganada. Quédate con la lección general: una clavada contra la dama no prohíbe moverse, obliga a calcular.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'La trampa Kieninger',
+        summary:
+          'Un mate de la coz en la jugada ocho, en plena apertura, porque un peón tomado en el flanco abre una columna que nadie había mirado.',
+        opening: 'Gambito Budapest',
+        risk: 'Un peón',
+        theme: 'Mate ahogado',
+        caution:
+          'El Budapest entrega un peón en la jugada dos y no siempre lo recupera. Contra una defensa correcta juegas una posición algo peor.',
+        e1: {
+          say: 'El Gambito Budapest, y el mate de apertura más bonito que existe. Llevas las negras.',
+        },
+        e2: {
+          say: 'Primero, caballo a f6.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e3: {
+          say: 'Y ahora el gambito: e5. Ofreces un peón para activar tus piezas.',
+          instruction: 'Juega e5',
+        },
+        e4: {
+          say: 'Caballo a g4. Vuelve a por el peón de e5.',
+          instruction: 'Juega el caballo de f6 a g4',
+        },
+        e5: {
+          say: 'Las blancas defienden su peón. Trae un segundo atacante.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e6: {
+          say: 'Alfil a b4, jaque. No es una jugada gratuita: va a obligar a las blancas a cubrirse con el caballo de b1.',
+          instruction: 'Juega el alfil a b4',
+        },
+        e7: {
+          say: 'Dama a e7. Se coloca en la columna e. Recuerda esa columna: todo el mate está ahí.',
+          instruction: 'Juega la dama a e7',
+        },
+        e8: {
+          say: 'Las blancas atacan tu alfil con a3. Una jugada natural, y es el error: se ocupan del flanco mientras su rey sigue en el centro.',
+        },
+        e9: {
+          say: 'Olvídate del alfil. Recupera el peón de e5 con el caballo de g4.',
+          instruction: 'Toma en e5 con el caballo de g4',
+          hint: 'Toma el caballo de g4, no el de c6.',
+        },
+        e10: {
+          say: 'Las blancas toman el alfil. Ahora: caballo a d3. Jaque mate.',
+          instruction: 'Juega el caballo de e5 a d3',
+          hint: 'El caballo de e5 salta a d3. Mira la columna e antes de dudar.',
+        },
+        e11: {
+          say: 'Mate de la coz. El rey no tiene ninguna casilla: lo rodean su dama, su alfil y su caballo. Y el peón de e2 no puede tomar el caballo, porque al salir de e2 abriría la columna hacia tu dama de e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'La trampa Lasker',
+        summary:
+          'La única trampa de apertura en la que coronar dama pierde y coronar caballo gana. Una subpromoción, en la jugada siete.',
+        opening: 'Gambito de Dama Rehusado, Contragambito Albin',
+        risk: 'Un peón',
+        theme: 'Subpromoción',
+        caution:
+          'El Albin es un gambito: das un peón sin ninguna garantía. La trampa solo salta si las blancas juegan el natural Ad2 en la jugada cinco.',
+        e1: {
+          say: 'El Contragambito Albin. Llevas las negras, y vas a acabar coronando un peón como caballo, no como dama.',
+        },
+        e2: {
+          say: 'Responde d5.',
+          instruction: 'Juega d5',
+        },
+        e3: {
+          say: 'Y el Albin: e5.',
+          instruction: 'Juega e5',
+        },
+        e4: {
+          say: 'Empuja tu peón d a d4. Allí será muy difícil desalojarlo.',
+          instruction: 'Juega d4',
+        },
+        e5: {
+          say: 'Las blancas juegan e3 para librarse del peón de d4. Es el error de la trampa: la jugada abre una diagonal hacia su rey.',
+        },
+        e6: {
+          say: 'Alfil a b4, jaque.',
+          instruction: 'Juega el alfil a b4',
+        },
+        e7: {
+          say: 'Toma en e3 con tu peón de d4.',
+          instruction: 'Toma en e3',
+        },
+        e8: {
+          say: 'Las blancas toman tu alfil y creen que les va bien. Mientras tanto, tu peón de e3 está a dos casillas de coronar, y a f2 solo la guarda el rey.',
+        },
+        e9: {
+          say: 'Toma en f2, jaque.',
+          instruction: 'Toma en f2 con el peón de e3',
+        },
+        e10: {
+          say: 'Y ahora la jugada de la que trata esta lección: toma el caballo de g1 y corona un **caballo**. Con jaque.',
+          instruction: 'Toma en g1 y corona un caballo',
+          hint: 'En la casilla g1 está el caballo blanco. Elige el caballo en el selector de coronación, no la dama.',
+        },
+        e11: {
+          say: 'La torre retoma. Alfil a g4, jaque, y la dama blanca está perdida.',
+          instruction: 'Juega el alfil a g4',
+        },
+        e12: {
+          say: 'El rey está en jaque por la diagonal y, haga lo que haga, el alfil toma la dama de d1. Coronar dama también habría dado jaque, pero las blancas la habrían tomado y no quedaría nada. Es la única subpromoción de apertura que necesitas conocer.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'El Arca de Noé',
+        summary:
+          'Tres peones negros avanzan, y el alfil blanco se queda sin una sola casilla. La trampa más antigua de la Española.',
+        opening: 'Apertura Española',
+        risk: 'Nada',
         theme: 'Pieza atrapada',
+        caution:
+          'Necesita que el alfil blanco se retire a b3 y que tus peones a y b avancen sin contrajuego. No pasa contra todo el mundo.',
+        e1: {
+          say: 'La Apertura Española. Llevas las negras, y vas a encerrar al alfil blanco con peones. Se llama Arca de Noé porque la trampa es tan vieja como el diluvio.',
+        },
+        e2: {
+          say: 'Responde e5.',
+          instruction: 'Juega e5',
+        },
+        e3: {
+          say: 'Defiende tu peón.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e4: {
+          say: 'El alfil de b5 ataca al defensor de e5. Échalo con a6.',
+          instruction: 'Juega a6',
+        },
+        e5: {
+          say: 'Apoya tu peón de e5 por segunda vez.',
+          instruction: 'Juega d6',
+        },
+        e6: {
+          say: 'Las blancas abren el centro. Responde b5: al alfil ya le faltan casillas.',
+          instruction: 'Juega b5',
+        },
+        e7: {
+          say: 'El alfil se refugia en b3. Mira sus casillas de huida: a2 y c2 están ocupadas por sus propios peones, a4 y c4 las van a controlar los tuyos. No le queda nada.',
+        },
+        e8: {
+          say: 'Cambia en el centro: el caballo toma en d4.',
+          instruction: 'Toma en d4 con el caballo',
+        },
+        e9: {
+          say: 'Retoma con tu peón.',
+          instruction: 'Toma en d4 con el peón de e5',
+        },
+        e10: {
+          say: 'Ahí está el error: la dama retoma en d4 en vez de ocuparse del alfil. Ahora la persigues, y cada jugada que la echa acerca tus peones al alfil.',
+        },
+        e11: {
+          say: 'Peón a c5: ataca a la dama.',
+          instruction: 'Juega c5',
+        },
+        e12: {
+          say: 'Alfil a e6: la echas otra vez, y de paso te desarrollas.',
+          instruction: 'Juega el alfil a e6',
+        },
+        e13: {
+          say: 'Tapa el jaque con tu alfil.',
+          instruction: 'Juega el alfil a d7',
+        },
+        e14: {
+          say: 'Y el último peón: c4. El alfil de b3 ha caído en la red.',
+          instruction: 'Juega c4',
+        },
+        e15: {
+          say: 'El alfil no tiene casillas: sus propios peones tapan a2 y c2, los tuyos controlan a4 y c4. Cae en la próxima jugada. Recuerda el mecanismo más que el orden: los peones pueden atrapar una pieza, y un alfil que se retira a un flanco muchas veces ya está perdido.',
+        },
+      },
+      'piege-englund': {
+        title: 'La trampa Englund',
+        summary:
+          'Das un peón en la primera jugada y, si las blancas desarrollan el alfil con naturalidad, reciben mate en la jugada ocho.',
+        opening: 'Gambito Englund',
+        risk: 'Un peón',
+        theme: 'Mate del pasillo',
+        caution:
+          'Esta trampa cuesta un peón de inmediato, y quien juega bien no lo devuelve. Si responden Cc3 en la jugada seis, tienes una posición peor y nada a cambio. Resérvala para partidas rápidas.',
+        e1: {
+          say: 'Las blancas abren con d4. El Gambito Englund responde ofreciendo un peón enseguida, y tendiendo una trampa que acaba en mate.',
+        },
+        e2: {
+          say: 'Empuja e5. Las blancas lo van a tomar, y es justo lo que queremos.',
+          instruction: 'Juega e5',
+        },
+        e3: {
+          say: 'El peón se ha ido. No lo recuperamos: atacamos. Caballo a c6, contra el peón de e5.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e4: {
+          say: 'Defienden con el caballo en f3. Añade otro atacante: dama a e7.',
+          instruction: 'Juega la dama a e7',
+        },
+        e5: {
+          say: 'Vuelven a defender con el alfil en f4. Ahora la dama golpea en b4: jaque, y toca a la vez el alfil de f4 y el peón de b2.',
+          instruction: 'Juega la dama a b4, con jaque',
+        },
+        e6: {
+          say: 'Se cubren con el alfil en d2. Toma el peón de b2: tu dama entra en su campo.',
+          instruction: 'Toma en b2 con la dama',
+        },
+        e7: {
+          say: 'Aquí está el error. El alfil viene a c3 para atacar a tu dama y tapar la columna. Parece fuerte. Pierde.',
+        },
+        e8: {
+          say: 'Alfil a b4. Clavas el alfil de c3 contra el rey: no puede moverse, y tu dama está a salvo.',
+          instruction: 'Juega el alfil a b4',
+          hint: 'El alfil de f8 sale a b4, en la diagonal que lleva al rey blanco de e1.',
+        },
+        e9: {
+          say: 'Defienden el alfil con la dama. Tómalo de todos modos.',
+          instruction: 'Toma en c3 con el alfil',
+        },
+        e10: {
+          say: 'Retoman con la dama, y la casilla c1 queda vacía. Dama a c1: jaque mate.',
+          instruction: 'Juega la dama a c1',
+          hint: 'La primera fila blanca está tapada por su propio caballo de b1. La torre de a1 no puede acudir.',
+        },
+        e11: {
+          say: 'Mira por qué es mate: el caballo de b1 no se ha movido nunca, y le impide a su propia torre de a1 llegar a c1. El rey no tiene ni salida ni defensor. Un mate del pasillo, en ocho jugadas.',
+        },
+        e12: {
+          say: 'Ahora llevas las blancas, con la dama negra en b2. El alfil a c3 pierde. Hay una jugada que aguanta.',
+        },
+        e13: {
+          say: 'Caballo a c3. Tapa la diagonal igual que el alfil, pero no se le puede clavar contra el rey de la misma forma mortal.',
+          instruction: 'Juega el caballo a c3',
+          hint: 'Tiene que venir una pieza menor a c3. No es la que piensas.',
+        },
+        e14: {
+          say: 'El alfil viene igual a b4, pero la clavada ya no es mortal: tu torre de a1 guarda la primera fila y tu dama no está encerrada. Te quedas con un peón de más. La lección general: cuando te ofrecen un peón muy pronto, el peligro no es el peón, es la pieza que te invitan a mover.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'La caña de pescar',
+        summary:
+          'Cuelgas un caballo en g4 como cebo, añades el peón en h5, y quien pica recibe mate por la columna h.',
+        opening: 'Apertura Española',
+        risk: 'Un caballo',
+        theme: 'Columna abierta hacia el rey enrocado',
+        caution:
+          'Si las blancas no toman el caballo, tienes un caballo colgado y un peón h avanzado a cambio de nada. La trampa solo funciona contra quien captura por reflejo.',
+        e1: {
+          say: 'La caña de pescar: un caballo plantado en g4 es el cebo, y el peón de h5 es el sedal. Quien pica abre la columna h hacia su propio rey.',
+        },
+        e2: {
+          say: 'Empezamos con una Española completamente normal. Responde en el centro.',
+          instruction: 'Juega e5',
+        },
+        e3: {
+          say: 'Defiende tu peón con el caballo.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e4: {
+          say: 'El alfil llega a b5. Desarrolla el caballo de rey.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e5: {
+          say: 'Las blancas enrocan. Ahora el cebo: caballo a g4. No amenaza casi nada, y se le puede atacar.',
+          instruction: 'Juega el caballo a g4',
+        },
+        e6: {
+          say: 'El peón de h3 ataca tu caballo. Lo normal sería retirarlo. Tú vas a dejarlo ahí.',
+        },
+        e7: {
+          say: 'Empuja h5. Defiendes el caballo una vez y, sobre todo, preparas la apertura de la columna h.',
+          instruction: 'Juega h5',
+          hint: 'El peón de h7 avanza dos casillas. El caballo se queda donde está.',
+        },
+        e8: {
+          say: 'Han tomado el caballo. Retoma con el peón h: se abre la columna h, y tu torre de h8 ya mira a su rey.',
+          instruction: 'Toma en g4 con el peón h',
+        },
+        e9: {
+          say: 'Su caballo se retira a e1 para cubrir h4. Lleva la dama a h4 de todos modos.',
+          instruction: 'Juega la dama a h4',
+        },
+        e10: {
+          say: 'Juegan f3 para echar a tu peón. Empújalo a g3: ataca h2, la casilla que quiere tu dama.',
+          instruction: 'Juega g3',
+          hint: 'El peón de g4 avanza una casilla. No captura nada: defiende.',
+        },
+        e11: {
+          say: 'Dama a h2. El peón de g3 la defiende, el rey no puede tomarla y no tiene casillas. Mate.',
+          instruction: 'Juega la dama a h2',
+        },
+        e12: {
+          say: 'El mecanismo vale mucho más allá de esta trampa: un peón que defiende la casilla donde aterriza la dama convierte un jaque cualquiera en mate. Aquí es el peón de g3, y salió de un caballo entregado tres jugadas antes.',
+        },
+        e13: {
+          say: 'Llevas las blancas. El caballo de g4 está atacado, y lo defiende h5. Tomarlo abre tu propia columna h. No lo tomes.',
+        },
+        e14: {
+          say: 'Juega d4, en el centro. Ignoras el cebo y abres tu posición: siempre es la buena respuesta a un ataque prematuro en el flanco.',
+          instruction: 'Juega d4',
+          hint: 'Responde a un ataque de flanco con una jugada en el centro.',
+        },
+        e15: {
+          say: 'El caballo se va de caza a f2, pero es solo un peón, y tu posición es sana. Recuerda la regla: a un ataque de flanco se responde en el centro. Vale en los dos sentidos.',
+        },
+      },
+      'piege-damiano': {
+        title: 'La Defensa Damiano',
+        summary:
+          'Las negras defienden el peón con f6. Entregas un caballo y recuperas una torre cuatro jugadas después.',
+        opening: 'Apertura abierta',
+        risk: 'Nada',
+        theme: 'Rey sin casilla de huida',
+        caution:
+          'No es una trampa que tiendes: es un castigo que hay que saber aplicar cuando se presenta. f6 es una mala jugada, no un cebo.',
+        e1: {
+          say: 'La Defensa Damiano no es una defensa, es un error. Pero es tan frecuente por debajo de 1000 que hay que saber castigarla.',
+        },
+        e2: {
+          say: 'Peón de rey.',
+          instruction: 'Juega e4',
+        },
+        e3: {
+          say: 'Caballo a f3, atacando e5.',
+          instruction: 'Juega el caballo a f3',
+        },
+        e4: {
+          say: 'Y ahí está f6. Las negras defienden el peón, con la única jugada que le quita f6 a su propio rey y abre la diagonal de tu dama hacia e8.',
+        },
+        e5: {
+          say: 'Toma en e5 con el caballo. Lo entregas, y sabes por qué.',
+          instruction: 'Toma en e5 con el caballo',
+          hint: 'El caballo de f3 captura el peón de e5. Sí, lo retoman enseguida.',
+        },
+        e6: {
+          say: 'Han retomado. Dama a h5, jaque. El rey no tiene casillas: f6 la ocupa su propio peón.',
+          instruction: 'Juega la dama a h5, con jaque',
+        },
+        e7: {
+          say: 'Se cubren con g6. Toma el peón de e5 con jaque, y mira la diagonal: tu dama apunta ahora a la torre de h8.',
+          instruction: 'Toma en e5 con la dama',
+        },
+        e8: {
+          say: 'Tapan el jaque con la dama. Toma la torre.',
+          instruction: 'Toma en h8 con la dama',
+          hint: 'La dama de e5 pasa por f6 y g7 hasta h8.',
+        },
+        e9: {
+          say: 'Haz la cuenta: has dado un caballo, has tomado dos peones y una torre. Es una ganancia clara, y la posición negra está en ruinas.',
+        },
+        e10: {
+          say: 'Ahora llevas las negras, y el caballo acaba de tomar en e5. Retomar con el peón pierde. Hay una jugada que aguanta.',
+        },
+        e11: {
+          say: 'Dama a e7. No retomas: atacas el caballo clavándolo contra el peón de e4, y mantienes a tu rey cubierto.',
+          instruction: 'Juega la dama a e7',
+          hint: 'No tomes el caballo. Atácalo.',
+        },
+        e12: {
+          say: 'El caballo tiene que irse, y después ganas el peón de e4. Sigues un poco peor, pero sigues con vida. La lección: cuando te regalan una pieza cerca de tu rey, calcula primero qué pasa si no la tomas.',
+        },
+      },
+      'piege-petroff': {
+        title: 'La trampa Petrov',
+        summary:
+          'Las negras copian tus jugadas una vez de más. Un jaque a la descubierta, y cae su dama.',
+        opening: 'Defensa Petrov',
+        risk: 'Nada',
+        theme: 'Jaque a la descubierta',
+        caution:
+          'Las negras tienen una defensa sencilla y conocida. No cuentes con esto contra quien juega de verdad la Petrov: es una trampa contra la imitación, no contra la teoría.',
+        e1: {
+          say: 'La Petrov: las negras responden a un caballo con un caballo. La idea es buena, pero copiar una jugada de más cuesta la dama.',
+        },
+        e2: {
+          say: 'Peón de rey.',
+          instruction: 'Juega e4',
+        },
+        e3: {
+          say: 'Caballo a f3. Responden caballo a f6: no defienden su peón, atacan el tuyo.',
+          instruction: 'Juega el caballo a f3',
+        },
+        e4: {
+          say: 'Toma en e5. Tendrán la tentación de retomar simétricamente.',
+          instruction: 'Toma en e5 con el caballo',
+        },
+        e5: {
+          say: 'Y han tomado en e4. Es el error clásico: los dos caballos están en el centro, pero te toca a ti.',
+        },
+        e6: {
+          say: 'Dama a e2. Se coloca en la columna del rey negro, con tu propio caballo en medio, que es justo lo que quieres.',
+          instruction: 'Juega la dama a e2',
+          hint: 'Alinea tu dama con su rey en la columna e.',
+        },
+        e7: {
+          say: 'Retiran el caballo a f6. Ahora lo único que hay entre tu dama y su rey es tu caballo de e5. Si se mueve, es jaque.',
+        },
+        e8: {
+          say: 'Caballo a c6. Jaque a la descubierta, y al llegar el caballo ataca a su dama.',
+          instruction: 'Juega el caballo a c6',
+          hint: 'El caballo de e5 se va atacando a la dama de d8 y descubre el jaque de tu dama.',
+        },
+        e9: {
+          say: 'Tienen que responder al jaque. La dama sigue colgada.',
+          instruction: 'Toma la dama de d8',
+        },
+        e10: {
+          say: 'Una dama por un caballo. El mecanismo que hay que recordar: una pieza que se va descubriendo jaque puede ir a cualquier sitio, incluso a una casilla defendida.',
+        },
+        e11: {
+          say: 'Llevas las negras. Tu caballo está en e4, su dama en e2, y tu rey está detrás. Retirar el caballo pierde la dama.',
+        },
+        e12: {
+          say: 'Dama a e7. Pones tu dama delante de tu rey: ahora, si su caballo se va, no hay descubierta sobre el rey, solo un cambio de damas.',
+          instruction: 'Juega la dama a e7',
+          hint: 'No muevas el caballo. Protege la columna e de otra manera.',
+        },
+        e13: {
+          say: 'Tienen que retirarse, recuperas el peón y la partida está igualada. Recuerda: cuando una dama lejana clava tu pieza, la respuesta suele ser interponer tu propia dama, no huir.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'La trampa Mortimer',
+        summary:
+          'Retiras a propósito un caballo desarrollado para ofrecer un peón. Quien lo toma pierde una pieza.',
+        opening: 'Apertura Española',
+        risk: 'Un peón y un tiempo',
+        theme: 'Ataque doble con jaque',
+        caution:
+          'Retirar el caballo a e7 es objetivamente una mala jugada: pierdes un tiempo y tapas tu propio alfil. Si las blancas no aceptan, simplemente estás peor.',
+        e1: {
+          say: 'La trampa Mortimer te pide una jugada fea: retirar un caballo desarrollado para ofrecer un peón que no se puede tomar.',
+        },
+        e2: {
+          say: 'Una Española normal. Responde en el centro.',
+          instruction: 'Juega e5',
+        },
+        e3: {
+          say: 'Defiende tu peón.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e4: {
+          say: 'Alfil a b5. Desarrolla el caballo de rey.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e5: {
+          say: 'Juegan d3, tranquilamente. Mira bien: la casilla d2 está vacía ahora, y la diagonal a5-e1 llega hasta su rey. Toda la trampa está ahí.',
+        },
+        e6: {
+          say: 'Retira tu caballo de c6 a e7. Abandonas el peón de e5. Es a propósito.',
+          instruction: 'Juega el caballo de c6 a e7',
+          hint: 'El caballo que se retira es el de c6, no el de f6.',
+        },
+        e7: {
+          say: 'Han tomado el peón. Juega c6: atacas su alfil y, sobre todo, abres el camino de tu dama a a5.',
+          instruction: 'Juega c6',
+          hint: 'El peón de c7 avanza una casilla y ataca al alfil de b5.',
+        },
+        e8: {
+          say: 'El alfil se retira a c4, y b5 queda libre. Dama a a5: jaque, y mira al caballo de e5 por la quinta fila.',
+          instruction: 'Juega la dama a a5, con jaque',
+        },
+        e9: {
+          say: 'Se cubren con el caballo en c3. Toma el caballo de e5.',
+          instruction: 'Toma en e5 con la dama',
+        },
+        e10: {
+          say: 'Una pieza por un peón. La jugada que lo hace posible es su d3: sin ella, a5 no daba jaque, y la trampa no existía.',
+        },
+        e11: {
+          say: 'Llevas las blancas. El caballo negro acaba de retirarse a e7 y el peón de e5 es gratis. No lo tomes.',
+        },
+        e12: {
+          say: 'Enroca. Ignoras el peón envenenado y pones a tu rey a salvo: lo que te acaban de regalar las negras es un tiempo, no un peón.',
+          instruction: 'Haz el enroque corto',
+          hint: 'El peón de e5 es un cebo. Haz la jugada más sana de la posición.',
+        },
+        e13: {
+          say: 'Tu rey está seguro, su caballo ha perdido dos jugadas, y el peón de e5 caerá más tarde en buenas condiciones. La regla: un peón ofrecido con una jugada que parece mala casi siempre está envenenado.',
+        },
+      },
+      'piege-siberien': {
+        title: 'La trampa siberiana',
+        summary:
+          'Contra el Gambito Smith-Morra, tu dama y un caballo se citan en h2. El mate llega en la jugada diez.',
+        opening: 'Siciliana, Gambito Smith-Morra',
+        risk: 'Nada: ya tienes un peón de más',
+        theme: 'Mate de dama apoyada',
+        caution:
+          'La trampa solo salta si las blancas juegan h3 en la jugada nueve. Quien conoce el Smith-Morra juega g3 y no consigues nada, pero conservas tu peón.',
+        e1: {
+          say: 'El Gambito Smith-Morra: las blancas dan un peón por desarrollo. La trampa siberiana castiga a quien lo juega sin conocerlo.',
+        },
+        e2: {
+          say: 'La Siciliana.',
+          instruction: 'Juega c5',
+        },
+        e3: {
+          say: 'Empujan d4. Toma.',
+          instruction: 'Toma en d4 con el peón c',
+        },
+        e4: {
+          say: 'Y ahí está el gambito: c3, que ofrece un segundo peón para abrir líneas. Lo aceptamos.',
+        },
+        e5: {
+          say: 'Toma en c3.',
+          instruction: 'Toma en c3 con el peón d',
+        },
+        e6: {
+          say: 'Retoman con el caballo. Desarrolla el tuyo.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e7: {
+          say: 'Juega e6. Sólido, y libera tu alfil de rey.',
+          instruction: 'Juega e6',
+        },
+        e8: {
+          say: 'Su alfil llega a c4. Dama a c7: se coloca en la diagonal que va directa a h2, detrás de su futuro rey enrocado.',
+          instruction: 'Juega la dama a c7',
+          hint: 'La dama sale a c7, en la diagonal c7-h2.',
+        },
+        e9: {
+          say: 'Enrocan. Desarrolla el caballo de rey.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e10: {
+          say: 'Dama a e2 para ellas. Ahora el cebo: caballo a g4. Defiende la casilla h2, adonde quiere ir tu dama.',
+          instruction: 'Juega el caballo a g4',
+          hint: 'El caballo de f6 salta a g4. Mira qué casilla defiende al llegar.',
+        },
+        e11: {
+          say: 'Juegan h3 para echarlo. Es el error: el peón deja h2, y a tu dama le basta con aterrizar ahí, siempre que ganes un tiempo.',
+        },
+        e12: {
+          say: 'Caballo a d4. No te retiras: atacas a su dama y ganas exactamente el tiempo que necesitas.',
+          instruction: 'Juega el caballo de c6 a d4',
+          hint: 'El caballo de c6 salta a d4 y ataca a la dama de e2.',
+        },
+        e13: {
+          say: 'Toman tu caballo. Dama a h2: el caballo de g4 la defiende, el rey no puede tomarla. Mate.',
+          instruction: 'Juega la dama a h2',
+        },
+        e14: {
+          say: 'Bastan dos piezas, si una defiende la casilla donde aterriza la otra. Es el patrón más rentable del ajedrez, y lo verás en todas partes.',
+        },
+        e15: {
+          say: 'Llevas las blancas. Su caballo acaba de caer en g4 y su dama mira a h2. h3 pierde en el acto.',
+        },
+        e16: {
+          say: 'Juega g3. El peón se mete en la diagonal c7-h2: la dama se queda sin camino, y la trampa deja de existir.',
+          instruction: 'Juega g3',
+          hint: 'No eches al caballo. Corta la diagonal de la dama.',
+        },
+        e17: {
+          say: 'La amenaza está muerta y puedes seguir con tu gambito. Recuerda la respuesta general: contra una batería de dama y pieza, tapar la línea es mejor que perseguir la pieza.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'La trampa de la Francesa del Avance',
+        summary:
+          'Atacas el peón de d4 tres veces. Si desarrollan el alfil a d3, la cadena se derrumba y ganas un peón.',
+        opening: 'Defensa Francesa, Variante del Avance',
+        risk: 'Nada',
+        theme: 'Defensor sobrecargado',
+        caution:
+          'Esta trampa gana un peón, no una pieza. A cambio aparece constantemente, y la jugada perdedora Ad3 es de lo más natural.',
+        e1: {
+          say: 'La Francesa del Avance. Las blancas cierran el centro, y toda la partida gira en torno a un solo peón: el de d4.',
+        },
+        e2: {
+          say: 'La Francesa empieza con e6.',
+          instruction: 'Juega e6',
+        },
+        e3: {
+          say: 'Y d5, para disputar el centro.',
+          instruction: 'Juega d5',
+        },
+        e4: {
+          say: 'Empujan e5 y cierran el centro. Su peón de e5 lo defiende d4, y d4 es el verdadero objetivo de toda la variante.',
+        },
+        e5: {
+          say: 'Ataca la base: c5.',
+          instruction: 'Juega c5',
+        },
+        e6: {
+          say: 'Defienden con c3. Añade un atacante: caballo a c6.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e7: {
+          say: 'Y el tercero: dama a b6. El peón de d4 está atacado tres veces y defendido dos.',
+          instruction: 'Juega la dama a b6',
+          hint: 'La dama sale a b6, en la diagonal que apunta a d4 y f2.',
+        },
+        e8: {
+          say: 'Aquí está el error: alfil a d3. Parece desarrollo, pero le quita la casilla al caballo de b1 y no defiende nada en d4.',
+        },
+        e9: {
+          say: 'Toma en d4.',
+          instruction: 'Toma en d4 con el peón c',
+        },
+        e10: {
+          say: 'Retoman con el peón c. Toma otra vez, con el caballo.',
+          instruction: 'Toma en d4 con el caballo',
+          hint: 'El caballo de c6 captura en d4, aunque lo retomen enseguida.',
+        },
+        e11: {
+          say: 'Y retomas con la dama. Aterriza en d4 y de paso ataca al alfil de d3.',
+          instruction: 'Toma en d4 con la dama',
+        },
+        e12: {
+          say: 'Un peón limpio, y su alfil todavía tiene que moverse. El mecanismo: cuenta los atacantes y los defensores de un peón, y golpea en cuanto la cuenta se incline.',
+        },
+        e13: {
+          say: 'Llevas las blancas. El peón de d4 está atacado tres veces. Ad3 pierde un peón. Encuentra la jugada que mantiene la cuenta.',
+        },
+        e14: {
+          say: 'Alfil a e2. Modesta, pero deja d3 para el caballo y no le quita ningún defensor a d4.',
+          instruction: 'Juega el alfil a e2',
+          hint: 'Sale el alfil de f1, pero no a la casilla que parece más activa.',
+        },
+        e15: {
+          say: 'La cuenta aguanta y la posición sigue siendo jugable. Recuerda: en una estructura cerrada, la casilla más activa no siempre es la buena; decide el número de defensores.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'La trampa del Gambito de Dama Aceptado',
+        summary:
+          'Las negras toman tu peón de c4 e intentan conservarlo con b5. Dos jugadas después tomas su torre.',
+        opening: 'Gambito de Dama Aceptado',
+        risk: 'Un peón',
+        theme: 'Gran diagonal abierta',
+        caution:
+          'La trampa solo salta si las negras juegan b5 y luego retoman en b5 con el peón c. Quien juega bien devuelve el peón y no pasa nada.',
+        e1: {
+          say: 'El Gambito de Dama: ofreces el peón de c4. Tomarlo es perfectamente jugable; intentar conservarlo, no.',
+        },
+        e2: {
+          say: 'Empezamos con d4.',
+          instruction: 'Juega d4',
+        },
+        e3: {
+          say: 'Y c4, el gambito. Lo toman.',
+          instruction: 'Juega c4',
+        },
+        e4: {
+          say: 'Juega e3, con calma. Preparas recuperar el peón con tu alfil, y esperas a ver si intentan conservarlo.',
+          instruction: 'Juega e3',
+          hint: 'Una modesta jugada de peón que abre la diagonal del alfil de f1.',
+        },
+        e5: {
+          say: 'Y ahí está b5. Quieren conservar el peón a toda costa. Mira lo que acaba de pasar: la casilla b7 está vacía, y la gran diagonal llega hasta su torre de a8.',
+        },
+        e6: {
+          say: 'a4. Atacas la cadena por la base.',
+          instruction: 'Juega a4',
+        },
+        e7: {
+          say: 'Defienden con c6. Toma en b5.',
+          instruction: 'Toma en b5 con el peón a',
+        },
+        e8: {
+          say: 'Retoman con el peón c, y ese es el error decisivo. Ahora también está vacía la casilla c6: la diagonal f3-a8 queda completamente despejada.',
+        },
+        e9: {
+          say: 'Dama a f3. Mira a la torre de a8 de una punta a otra del tablero.',
+          instruction: 'Juega la dama a f3',
+          hint: 'La dama sale a f3, en la diagonal que pasa por e4, d5, c6 y b7.',
+        },
+        e10: {
+          say: 'Se cubren con el caballo en c6, pero nada lo defiende. Tómalo con jaque.',
+          instruction: 'Toma en c6 con la dama',
+        },
+        e11: {
+          say: 'Se cubren con el alfil en d7. Toma la torre.',
+          instruction: 'Toma en a8 con la dama',
+        },
+        e12: {
+          say: 'Una torre por un peón. La lección vale para todos los gambitos: el problema no es el peón que has tomado, es la serie de jugadas de peón que inventas para conservarlo.',
+        },
+        e13: {
+          say: 'Llevas las negras, tienes el peón de c4, y las blancas juegan a4. Defender con c6 abrirá la diagonal. Hay algo mucho mejor.',
+        },
+        e14: {
+          say: 'Juega e6. Sueltas el peón y te desarrollas: así se ha jugado siempre el Gambito de Dama Aceptado.',
+          instruction: 'Juega e6',
+          hint: 'Deja de defender el peón. Abre tu alfil de rey.',
+        },
+        e15: {
+          say: 'Recuperan su peón, tú tienes una posición sana, y tu torre de a8 sigue ahí. Un peón devuelto en el momento justo vale más que un peón conservado en el equivocado.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'La trampa de la Escocesa',
+        summary:
+          'Cambian en c6 demasiado pronto. Tu dama ataca a la vez f2 y el caballo, y sales con un peón de más y su rey atascado en el centro.',
+        opening: 'Apertura Escocesa',
+        risk: 'Nada',
+        theme: 'Ataque doble de dama',
+        caution:
+          'Esta trampa gana un peón y les quita el enroque, no una pieza. Las blancas tienen una defensa mejor que la que se muestra aquí: la ganancia es modesta, pero real.',
+        e1: {
+          say: 'La Escocesa abre el centro muy pronto. Eso da juego a los dos bandos, y deja una casilla frágil: f2.',
+        },
+        e2: {
+          say: 'Responde en el centro.',
+          instruction: 'Juega e5',
+        },
+        e3: {
+          say: 'Defiende tu peón.',
+          instruction: 'Juega el caballo a c6',
+        },
+        e4: {
+          say: 'Empujan d4, la Escocesa. Toma.',
+          instruction: 'Toma en d4 con el peón e',
+        },
+        e5: {
+          say: 'Retoman con el caballo. Alfil a c5: sale apuntando a f2, la casilla más débil de su campo.',
+          instruction: 'Juega el alfil a c5',
+        },
+        e6: {
+          say: 'Y aquí está el error: cambian en c6. Parece inofensivo, pero abandona la defensa de f2 y deja un caballo sin protección.',
+        },
+        e7: {
+          say: 'Dama a f6. Ataca f2 y el caballo de c6 en una sola jugada.',
+          instruction: 'Juega la dama a f6',
+          hint: 'La dama sale a f6: mira la columna f y la sexta fila.',
+        },
+        e8: {
+          say: 'Defienden f2 con la dama en d2. El caballo de c6 se ha quedado sin ninguna defensa, pero hay algo mejor que tomarlo.',
+        },
+        e9: {
+          say: 'Toma en f2 con jaque. Entregas tu dama, y sabes lo que recuperas.',
+          instruction: 'Toma en f2 con la dama, con jaque',
+          hint: 'Cuenta las piezas que van a caer antes de juzgar la jugada.',
+        },
+        e10: {
+          say: 'Retoman. Alfil a f2, jaque otra vez, y esta vez te llevas su dama.',
+          instruction: 'Toma en f2 con el alfil',
+        },
+        e11: {
+          say: 'El rey retoma. Y ahora recuperas el caballo de c6.',
+          instruction: 'Toma en c6 con el peón d',
+        },
+        e12: {
+          say: 'Suma: un peón de más, y su rey en el centro, sin poder enrocar nunca más. Es poco y es mucho: a este nivel, un rey que no enroca a menudo pierde solo.',
+        },
+        e13: {
+          say: 'Llevas las blancas, con el caballo en d4 y el alfil negro en c5. Cambiar en c6 regala un peón. Mejor desarróllate.',
+        },
+        e14: {
+          say: 'Alfil a e3. Defiendes tu caballo de d4, refuerzas f2 indirectamente y ofreces cambiar el alfil que te molesta.',
+          instruction: 'Juega el alfil a e3',
+          hint: 'Desarrolla el alfil de dama apoyando el caballo de d4.',
+        },
+        e15: {
+          say: 'La dama negra llega a f6, pero f2 aguanta y no cuelga nada. Recuerda: un cambio que «simplifica» suele ser un tiempo regalado; mira qué deja de defender.',
+        },
+      },
+    },
+    repertoire: {
+      title: 'Entender las aperturas',
+      description:
+        'Las seis aperturas que más vas a encontrar, explicadas por sus ideas y no por sus variantes. El objetivo: saber qué hacer en la jugada 8, incluso si el rival no ha jugado lo del libro.',
+      italienne: {
+        title: 'La Apertura Italiana',
+        summary: 'La más antigua, la más natural. Todas las piezas hacia el centro, sin rodeos.',
+        e1: {
+          say: 'La Italiana es el desarrollo más directo que existe. Peón al centro, caballo, alfil. Tres jugadas, tres principios respetados.',
+        },
+        e2: {
+          say: 'Empieza por el peón de rey.',
+          instruction: 'Juega e4',
+        },
+        e3: {
+          say: 'Caballo a f3. Ataca el peón de e5 y apunta al centro.',
+          instruction: 'Juega el caballo a f3',
+        },
+        e4: {
+          say: 'Y ahora la jugada que da nombre a la apertura: alfil a c4. Apunta a f7, la casilla más débil del campo negro mientras el rey no se haya enrocado.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal hasta c4.',
+        },
+        e5: {
+          say: 'Esta es la posición típica. Los dos bandos tienen un peón en el centro, un caballo y un alfil fuera. Es el Giuoco Piano, «el juego tranquilo».',
+        },
+        e6: {
+          say: 'La idea de las blancas a partir de aquí: enrocar, jugar c3 y d4 para montar un gran centro de peones. La de las negras: lo mismo en espejo, con c6 y d5.',
+        },
+        e7: {
+          say: 'La trampa que hay que conocer: no juegues nunca la dama a h5 esperando un mate rápido. Las negras paran y persiguen a la dama mientras se desarrollan. Pierdes tres tiempos, ellas ganan tres.',
+        },
+      },
+      espagnole: {
+        title: 'La Apertura Española',
+        summary: 'La apertura más jugada al máximo nivel desde hace ciento cincuenta años.',
+        e1: {
+          say: 'El mismo comienzo que la Italiana, pero el alfil va a b5 en vez de a c4. Ese pequeño cambio transforma toda la partida.',
+        },
+        e2: {
+          say: 'Juega el alfil a b5. Ataca al caballo de c6, que defiende el peón de e5.',
+          instruction: 'Juega el alfil a b5',
+        },
+        e3: {
+          say: 'Las negras responden casi siempre a6 para echar al alfil. Es la jugada de Morphy, y es una pregunta: ¿el alfil toma o se retira?',
+        },
+        e4: {
+          say: 'Tomar en c6 deja a las negras con peones doblados, pero con la pareja de alfiles: es la Variante del Cambio, jugable y sencilla. Retirarse a a4 mantiene la tensión: es la línea principal, la que han jugado todos los campeones del mundo.',
+        },
+        e5: {
+          say: 'La idea profunda de la Española: la amenaza contra c6 no es inmediata, porque tomar enseguida el peón de e5 pierde una pieza en d4. Es una presión **a largo plazo** que incomoda a las negras durante veinte jugadas.',
+        },
+        e6: {
+          say: 'Quédate sobre todo con esto: en la Española, las blancas juegan despacio. c3, d3, Cbd2, Cf1, Cg3: el caballo da toda la vuelta al tablero para unirse al ataque. Se llama la maniobra española.',
+        },
+      },
+      sicilienne: {
+        title: 'La Defensa Siciliana',
+        summary: 'La respuesta más combativa a 1.e4. Desequilibrada desde la primera jugada.',
+        e1: {
+          say: 'Contra 1.e4, la Siciliana responde c5. No e5, que da un juego simétrico: c5, que crea un desequilibrio inmediato.',
+        },
+        e2: {
+          say: 'Juega c5. Esta sola jugada abre la puerta a miles de variantes, pero la idea de fondo es siempre la misma.',
+          instruction: 'Juega el peón a c5',
+        },
+        e3: {
+          say: '¿Por qué c5 y no e5? Porque el peón c ataca d4 sin tapar la diagonal del alfil negro, y sobre todo porque, tras el cambio en d4, las negras se quedan con dos peones centrales contra uno.',
+        },
+        e4: {
+          say: 'Después de d4 cxd4, las blancas retoman con el caballo. Mira la estructura: las negras han cambiado un peón de flanco por un peón central. Es una pequeña ganancia permanente.',
+        },
+        e5: {
+          say: 'A cambio, las blancas van por delante en desarrollo y tienen la columna d abierta. La Siciliana es una apuesta: material estructural contra tiempo.',
+        },
+        e6: {
+          say: 'Las blancas suelen atacar en el flanco de rey y las negras en el de dama, por la columna c. Son dos carreras paralelas, y por eso estas partidas son tan agudas.',
+        },
+        e7: {
+          say: 'Si estás empezando, recuerda solo esto: juega c5, d6, Cf6, Cc6, e6, luego Ae7 y enroca. Es el esquema Scheveningen, y aguanta contra todo.',
+        },
+      },
+      francaise: {
+        title: 'La Defensa Francesa',
+        summary: 'Sólida como una roca, con un único defecto… y un plan para corregirlo.',
+        e1: {
+          say: 'La Francesa responde e6 a 1.e4. Una jugada modesta, que prepara d5 para disputar el centro de inmediato.',
+        },
+        e2: {
+          say: 'Juega e6. Una jugada tranquila, pero que prepara la verdadera respuesta para la siguiente.',
+          instruction: 'Juega el peón a e6',
+        },
+        e3: {
+          say: 'Y ahora d5, la verdadera jugada de la Francesa: las negras atacan de frente el centro blanco.',
+          instruction: 'Juega el peón a d5',
+        },
+        e4: {
+          say: 'La estructura es muy sólida: dos peones que se defienden entre sí. Pero tiene un defecto famoso: el alfil de casillas blancas queda encerrado detrás de sus propios peones de e6 y d5.',
+        },
+        e5: {
+          say: 'Lo llaman el «alfil malo de la Francesa». Todo el plan de las negras consiste en encontrarle una salida: con b6 y Aa6, o empujando f6 para abrir la diagonal.',
+        },
+        e6: {
+          say: 'El otro plan de las negras, sistemático: atacar la base de la cadena de peones blanca con c5. En la Francesa, c5 llega tarde o temprano casi siempre.',
+        },
+      },
+      'gambit-dame': {
+        title: 'El Gambito de Dama',
+        summary:
+          'Un peón ofrecido que en realidad no se ofrece. La apertura más sólida después de 1.d4.',
+        e1: {
+          say: 'Después de 1.d4 d5, las blancas juegan c4. Se le llama gambito, pero es un abuso de lenguaje: el peón no se regala de verdad.',
+        },
+        e2: {
+          say: 'Juega c4, atacando el peón de d5 por el costado. Eso es el Gambito de Dama.',
+          instruction: 'Juega el peón a c4',
+        },
+        e3: {
+          say: 'Si las negras toman en c4, las blancas recuperan el peón sin esfuerzo con e3 y luego Axc4. Mientras tanto habrán ocupado el centro. Así que tomar no es ganar un peón, es ceder el centro.',
+        },
+        e4: {
+          say: 'La verdadera pregunta para las negras es: ¿cómo defender d5? Con e6 es el Gambito de Dama Rehusado, sólido pero que encierra al alfil. Con c6 es la Eslava, que mantiene libre al alfil.',
+        },
+        e5: {
+          say: 'El plan de las blancas en todas estas líneas es el mismo: Cc3, Cf3, Ag5 para clavar, e3, Ad3, enroque y luego empujar e4 en el momento justo para abrir el centro.',
+        },
+        e6: {
+          say: 'Recuerda el principio general de 1.d4: estas partidas son más lentas que las de 1.e4. Se maniobra, se mejoran las piezas y la ventaja se construye en veinte jugadas en vez de diez.',
+        },
+      },
+      'est-indienne': {
+        title: 'La Defensa India de Rey',
+        summary: 'Dejarle el centro al rival… para destruirlo mejor después.',
+        e1: {
+          say: 'La India de Rey pone del revés todo lo aprendido: las negras dejan a propósito que las blancas ocupen todo el centro.',
+        },
+        e2: {
+          say: 'Primero, caballo a f6.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e3: {
+          say: 'Luego g6, para preparar el fianchetto del alfil.',
+          instruction: 'Juega el peón a g6',
+        },
+        e4: {
+          say: 'Y el alfil a g7. Barre la gran diagonal, directo hacia el centro y el flanco de dama blanco.',
+          instruction: 'Juega el alfil a g7',
+        },
+        e5: {
+          say: 'Esta es la idea: el alfil de g7 y el caballo de f6 presionan el centro blanco a distancia. Las negras no lo ocupan, le apuntan.',
+        },
+        e6: {
+          say: 'El plan clásico de las negras: enrocar, jugar d6 y luego e5 para golpear el centro. Si las blancas cierran con d5, las negras lanzan f5, f4, g5 y atacan al rey. Son de las partidas más violentas del ajedrez.',
+        },
+        e7: {
+          say: 'Cuidado: es una apertura exigente. Te pide esperar mientras el rival construye, sin perder la calma. Tómala solo cuando te sientas a gusto en posiciones cerradas.',
+        },
+      },
+    },
+    ouverture: {
+      title: 'Abrir bien',
+      description:
+        'Bastan tres principios para jugar correctamente las diez primeras jugadas de cualquier partida, sin aprender ni una variante de memoria.',
+      'principes-ouverture': {
+        title: 'Los tres principios',
+        summary: 'Centro, desarrollo, seguridad del rey. Todo lo demás se deduce de ahí.',
+        e1: {
+          say: 'La apertura tiene tres objetivos, y solo tres. Ocupar el centro. Sacar las piezas. Poner al rey a salvo. Si tus diez primeras jugadas sirven a esos tres fines, estás jugando bien.',
+        },
+        e2: {
+          say: 'Primer principio: el centro. Avanza dos casillas un peón central. Juega e4.',
+          instruction: 'Juega el peón a e4',
+          hint: 'El peón de e2 avanza dos casillas.',
+        },
+        e3: {
+          say: 'Excelente. Ese peón controla d5 y f5, y libera la diagonal de tu alfil y la de tu dama. Una jugada, tres beneficios.',
+        },
+        e4: {
+          say: 'Segundo principio: el desarrollo. Saca una pieza menor hacia el centro. El caballo a f3 es la jugada más natural: ya ataca el peón de e5.',
+          instruction: 'Juega el caballo a f3',
+          hint: 'El caballo de g1 salta a f3.',
+        },
+        e5: {
+          say: 'Sigue así: saca el alfil. En c4 apunta a f7, el punto más débil del bando negro al principio de la partida.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal.',
+        },
+        e6: {
+          say: 'Tercer principio: la seguridad. Tus dos piezas del flanco de rey ya han salido, así que puedes enrocar. Hazlo ahora.',
+          instruction: 'Haz el enroque corto',
+          hint: 'Toma el rey y ponlo en g1.',
+        },
+        e7: {
+          say: 'En cuatro jugadas tienes un peón en el centro, dos piezas desarrolladas y el rey a salvo. Es una apertura perfecta, y no has aprendido nada de memoria.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Los cuatro errores clásicos',
+        summary: 'Lo que hace todo el mundo al empezar, y por qué sale tan caro.',
+        e1: {
+          say: 'Error número uno: sacar la dama demasiado pronto. Es tentador, es poderosa. Veamos qué pasa.',
+        },
+        e2: {
+          say: 'Las blancas juegan la dama a h5. Amenaza mate en f7, pero las negras lo paran fácilmente y luego la persiguen mientras desarrollan sus piezas ganando tiempo.',
+        },
+        e3: {
+          say: 'Las negras sacan un caballo a la vez que defienden. Ellas se desarrollan, las blancas no. Cada jugada que persigue a la dama les hace ganar un tiempo.',
+        },
+        e4: {
+          say: 'Error número dos: mover dos veces la misma pieza en la apertura. Cada jugada debería sacar una pieza **nueva**. Hay ocho piezas que desarrollar y solo unas diez jugadas para hacerlo.',
+        },
+        e5: {
+          say: 'Error número tres: jugadas de peón inútiles en los flancos. a3 y h3 no desarrollan nada, no ocupan el centro y debilitan un poco la posición. Dos jugadas perdidas.',
+        },
+        e6: {
+          say: 'Error número cuatro: mover el rey. No solo se queda en el centro, sino que pierde para siempre el derecho a enrocar. La partida será muy incómoda.',
+        },
+        e7: {
+          say: 'Recuerda solo esto: una pieza nueva en cada jugada, hacia el centro, y el enroque antes de la jugada diez. Con eso evitarás el ochenta por ciento de las malas aperturas.',
+        },
       },
     },
     milieu: {
+      title: 'El medio juego',
+      description:
+        'Las piezas están fuera, el rey está a salvo… ¿y ahora qué? Así se encuentra un plan en vez de jugar al azar.',
       'colonnes-ouvertes': {
         title: 'Las columnas abiertas',
+        summary: 'Una columna sin peones es una autopista. Pertenece a las torres.',
+        e1: {
+          say: 'Una columna abierta es una columna sin ningún peón, ni blanco ni negro. Aquí acaba de abrirse la columna d: es la vía de entrada al campo enemigo.',
+        },
+        e2: {
+          say: 'Pon ahí tu torre. En el medio juego y en el final, una torre en una columna abierta vale mucho más que una torre atascada detrás de sus peones.',
+          instruction: 'Juega una torre a d1',
+          hint: 'Lleva una de tus torres a d1, detrás de tu dama.',
+        },
+        e3: {
+          say: 'El principio va más lejos: dos torres dobladas en la misma columna abierta son casi irresistibles. Y una torre que llega a la séptima fila devora allí los peones.',
+        },
+        e4: {
+          say: 'Cuando no hay ninguna columna abierta, busca una **semiabierta**: sin ningún peón tuyo, pero con uno enemigo. Ese peón se convierte en un blanco fijo.',
+        },
       },
       'avant-poste': {
         title: 'El puesto avanzado',
+        summary: 'Una casilla avanzada donde tu caballo es intocable. El sueño de toda pieza.',
+        e1: {
+          say: 'Un puesto avanzado es una casilla en campo enemigo, protegida por uno de tus peones, que ningún peón enemigo podrá atacar jamás.',
+        },
+        e2: {
+          say: 'Aquí el caballo de e5 está en un puesto avanzado: ningún peón negro podrá echarlo nunca, porque los peones negros de las columnas d y f ya han pasado de largo o no están. Se quedará ahí toda la partida.',
+        },
+        e3: {
+          say: 'Un caballo en un puesto avanzado, en el corazón del campo enemigo, vale a menudo una torre. Busca esas casillas sistemáticamente: aparecen en cuanto un rival avanza sus peones.',
+        },
+      },
+      'securite-roi': {
+        title: 'La seguridad del rey',
+        summary: 'Tres peones intactos delante de él, o llega el ataque.',
+        e1: {
+          say: 'Un rey enrocado con sus tres peones intactos delante es muy difícil de atacar. Esa es la estructura que hay que conservar.',
+        },
+        e2: {
+          say: 'Cada peón que avanza delante del rey crea una debilidad permanente. Aquí g6 ha debilitado las casillas f6 y h6, y sobre todo la gran diagonal.',
+        },
+        e3: {
+          say: 'Una regla sencilla: no avances los peones de delante de tu rey salvo que te obliguen, o para abrir una casilla de escape. Cada avance es una puerta que abres.',
+        },
+        e4: {
+          say: 'Y su consecuencia: cuando ataques a un rey, cuenta sus defensores. Si tienes más piezas atacantes que defensores hay a su alrededor, lanza el ataque. Si no, mejora primero tus piezas.',
+        },
       },
     },
     finale: {
+      title: 'Los finales',
+      description:
+        'Pocas piezas, muchísima precisión. Aquí se ganan las partidas igualadas, y aquí la mayoría de los jugadores de club nunca ha aprendido nada.',
       'roi-actif': {
-        title: 'El rey se convierte en pieza',
+        title: 'El rey se convierte en una pieza',
+        summary: 'Se ha escondido toda la partida. En el final, va al frente.',
+        e1: {
+          say: 'Mientras haya damas en el tablero, el rey se esconde. En cuanto desaparecen, todo cambia: el rey se vuelve una pieza de ataque, más o menos tan fuerte como un caballo.',
+        },
+        e2: {
+          say: 'En el final, el primer reflejo es siempre el mismo: centraliza tu rey. Un rey en el centro llega a los dos flancos; un rey en su esquina siempre llega tarde.',
+        },
+        e3: {
+          say: 'Camina con tu rey hacia el centro.',
+          instruction: 'Avanza el rey',
+          hint: 'El rey da un paso hacia el centro.',
+        },
+        e4: {
+          say: 'Quien olvida activar su rey en el final pierde posiciones perfectamente defendibles. Es probablemente el error más caro a partir de 1200 Elo.',
+        },
       },
       opposition: {
         title: 'La oposición',
+        summary: 'El duelo de reyes que decide todos los finales de peones.',
+        e1: {
+          say: 'Dos reyes frente a frente, separados por una casilla: eso es la oposición. Y aquí está la paradoja: quien **tiene** que mover la pierde, porque está obligado a ceder terreno.',
+        },
+        e2: {
+          say: 'Aquí juegan las blancas, así que la oposición la tienen las negras. El rey blanco tendrá que apartarse, y el rey negro avanzará.',
+        },
+        e3: {
+          say: 'Por eso es decisiva. Rey y peón contra rey: si el rey que defiende mantiene la oposición delante del peón, la partida es tablas. Si la pierde, el peón pasa.',
+        },
+        e4: {
+          say: 'La técnica para ganar: avanza tu **rey** antes que tu peón. El rey abre camino, el peón lo sigue. Avanzar primero el peón es el error clásico que convierte una victoria en tablas.',
+        },
+        e5: {
+          say: 'Recuerda la fórmula: en un final de peones, el rey va primero. Siempre.',
+        },
       },
       'regle-du-carre': {
         title: 'La regla del cuadrado',
+        summary: 'Un vistazo basta para saber si un rey alcanza a un peón.',
+        e1: {
+          say: 'Tu peón de a2 quiere coronar. El rey negro de h4 está lejos. ¿Lo alcanza? Hay un truco para responder en un segundo, sin contar.',
+        },
+        e2: {
+          say: 'Dibuja un cuadrado con un lado que vaya del peón a su casilla de promoción. Aquí, de a2 a a8: seis casillas. El cuadrado es, pues, de seis por seis, de a2 a f8.',
+        },
+        e3: {
+          say: 'La regla: si el rey enemigo está **dentro** de ese cuadrado, o puede entrar en él, alcanza al peón. Si está fuera y te toca jugar, el peón pasa.',
+        },
+        e4: {
+          say: 'Aquí el rey negro está en h4, fuera del cuadrado. Si avanzas el peón, nunca lo alcanzará. Una regla geométrica, sin ningún cálculo.',
+        },
+        e5: {
+          say: 'Atención: el cuadrado se encoge con cada avance del peón, pero un peón que sale de su segunda fila puede avanzar dos casillas, así que entonces el cuadrado se cuenta desde la tercera fila.',
+        },
       },
       'pion-passe': {
         title: 'El peón pasado',
+        summary: 'Ya ningún peón enemigo puede detenerlo. En el final vale su peso en oro.',
+        e1: {
+          say: 'Un peón pasado es un peón que ningún peón enemigo puede ya detener: ni en su columna ni en las vecinas. Solo le queda correr.',
+        },
+        e2: {
+          say: 'En el final, un peón pasado obliga a tu rival a dedicar una pieza a vigilarlo. Es una ventaja enorme, aunque no llegue a coronar nunca.',
+        },
+        e3: {
+          say: 'Mejor todavía: el peón pasado **protegido**, apoyado por otro peón. Tu rival no puede ni capturarlo ni bloquearlo mucho tiempo con su rey.',
+        },
+        e4: {
+          say: 'Y la regla de Tarrasch, que hay que recordar sí o sí: las torres van **detrás** de los peones pasados. Detrás del tuyo para empujarlo, detrás del de tu rival para frenarlo.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Los finales de torres',
+        summary:
+          'Philidor para salvar las tablas, Lucena para ganar. Las dos posiciones que hay que saber de memoria.',
+        e1: {
+          say: 'Casi la mitad de los finales son de torres, y dos posiciones te dan lo esencial. Esta es la primera, la posición de Philidor. Defiendes con las negras, con un peón de menos. Tu rey está delante del peón. Tu torre controla tu tercera fila, aquí la sexta: el rey blanco no puede avanzar.',
+        },
+        e2: {
+          say: 'Las blancas solo tenían una forma de progresar: avanzar el peón. Pero ahora su rey ya no tiene refugio por delante. Es la señal: tu torre deja la sexta fila y baja hasta el fondo, para dar jaques por detrás.',
+          instruction: 'Baja la torre hasta el fondo',
+          hint: 'La torre baja por la columna b, lo más lejos posible del rey blanco: hasta b1.',
+        },
+        e3: {
+          say: 'El rey blanco se acerca y amenaza mate en a8. Sin pánico: jaque por detrás.',
+          instruction: 'Da jaque en la columna f',
+          hint: 'La torre se desliza por la primera fila, de b1 a f1: jaque al rey blanco.',
+        },
+        e4: {
+          say: 'Y sigues: jaque, jaque, jaque. El rey blanco no tiene dónde esconderse, su peón está ahora delante de él, no detrás. Si se aleja para huir de los jaques, el peón cae. Son tablas. Recuerda: tu torre en la sexta fila mientras el peón no haya llegado, y hasta el fondo en cuanto llegue.',
+        },
+        e5: {
+          say: 'Segunda posición, la de Lucena. Esta vez atacas tú, con blancas. Tu peón está a un paso de coronar, con tu rey delante. Tu torre impide que el rey negro cruce la columna f. El problema: tu rey está encerrado. Si sale, la torre negra lo acosa a jaques.',
+        },
+        e6: {
+          say: 'La respuesta se llama construir el puente. Antes de sacar el rey, sube la torre a la cuarta fila. Más tarde será un refugio.',
+          instruction: 'Sube la torre a f4',
+          hint: 'La torre va de f1 a f4, sin salir de la columna f.',
+        },
+        e7: {
+          say: 'Ahora sale el rey.',
+          instruction: 'Saca el rey a e7',
+          hint: 'El rey va a e7, al lado de su peón, que sigue protegido.',
+        },
+        e8: {
+          say: 'Jaque. Tu rey baja hacia tu torre, en zigzag, sin soltar nunca el peón.',
+          instruction: 'Juega el rey a d6',
+          hint: 'En d6, el rey sigue protegiendo el peón de d7.',
+        },
+        e9: {
+          say: 'Otro jaque. El zigzag continúa.',
+          instruction: 'Juega el rey a e6',
+          hint: 'En e6, el rey sigue protegiendo el peón de d7.',
+        },
+        e10: {
+          say: 'Uno más. Solo queda un paso.',
+          instruction: 'Juega el rey a d5',
+          hint: 'El rey va a d5. Justo detrás, la casilla d4 está en la fila de tu torre.',
+        },
+        e11: {
+          say: 'Por eso esperaba tu torre en la cuarta fila. Ponla en medio: ese es el puente. Protegida por tu rey, detiene los jaques para siempre.',
+          instruction: 'Interpón la torre en d4',
+          hint: 'La torre se desliza de f4 a d4, entre tu rey y la torre negra.',
+        },
+        e12: {
+          say: 'Se acabaron los jaques: el peón corona. Recuerda las dos ideas. Al defender, Philidor: torre en la sexta fila, y hasta el fondo en cuanto el peón avanza. Al atacar, Lucena: torre a la cuarta fila, luego sale el rey, y la torre hace el puente.',
+        },
       },
     },
     tactique: {
+      title: 'La táctica',
+      description:
+        'Los motivos que ganan material. Es el capítulo que más hace progresar por debajo de 1500: la mayoría de las partidas se pierden por una de estas cosas.',
+      'piece-en-prise': {
+        title: 'La pieza colgada',
+        summary: 'La primera causa de partidas perdidas. Basta un reflejo de dos segundos.',
+        e1: {
+          say: 'Una pieza colgada es una pieza atacada que nadie defiende. Aquí, el peón negro de e5 está atacado por el caballo, y ninguna pieza negra lo protege.',
+        },
+        e2: {
+          say: 'Tómalo. Es gratis.',
+          instruction: 'Captura el peón de e5',
+          hint: 'El caballo salta de f3 a e5.',
+        },
+        e3: {
+          say: 'Ese es el reflejo que hay que adquirir. Antes de **cada** jugada, hazte dos preguntas. Una: ¿qué ataca mi rival? Dos: ¿qué deja sin defender?',
+        },
+        e4: {
+          say: 'Cuidado, eso sí: aquí las negras han defendido el peón con el caballo de c6. Tomar sería ahora un simple cambio, no un regalo. Una pieza atacada **y defendida** no está colgada.',
+        },
+      },
+      fourchette: {
+        title: 'La horquilla',
+        summary: 'Una pieza, dos blancos. No se puede salvar todo.',
+        e1: {
+          say: 'Una horquilla es una pieza que ataca a dos a la vez. El caballo es el campeón absoluto, porque salta y cuesta verlo venir.',
+        },
+        e2: {
+          say: 'Mira: si el caballo llega a c7, ataca al mismo tiempo al rey de e8 y a la torre de a8.',
+        },
+        e3: {
+          say: 'Te toca. El caballo está ahora en b5, a un salto de c7. Ponlo en esa casilla y observa lo que les pasa a las negras.',
+          instruction: 'Juega el caballo a c7',
+          hint: 'Desde b5 el caballo salta a c7: jaque al rey, y la torre queda atacada a la vez.',
+        },
+        e4: {
+          say: 'El rey negro ha tenido que responder al jaque: no tenía elección, y esa es toda la fuerza de la horquilla real. Mientras se salva, abandona la torre. Tómala.',
+          instruction: 'Toma la torre de a8',
+          hint: 'El caballo de c7 va a comerse la torre de a8.',
+        },
+        e5: {
+          say: 'Esta es la otra situación: la horquilla que **sufres**. Ese caballo negro de c6 está a un salto de e5 y de d4. Cada vez que un caballo enemigo se acerque a tus piezas, busca las casillas desde las que podría tocar dos.',
+        },
+        e6: {
+          say: 'La horquilla más rentable es la que toca al rey: tu rival está **obligado** a responder al jaque, y la otra pieza cae. Es lo que se llama una horquilla real.',
+        },
+      },
       clouage: {
         title: 'La clavada',
+        summary: 'Una pieza atrapada delante de otra más valiosa ya no puede moverse.',
+        e1: {
+          say: 'La clavada. Una pieza está atrapada delante de otra más valiosa: si se mueve, cae la otra.',
+        },
+        e2: {
+          say: 'Juega el alfil a g5. Apunta al caballo de f6, y justo detrás de ese caballo está la dama negra en d8.',
+          instruction: 'Juega el alfil a g5',
+          hint: 'El alfil de c1 sube por la diagonal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Ahí está la clavada. El caballo de f6 ya no puede moverse sin entregar la dama. Se ha convertido en un blanco inmóvil: puedes atacarlo cuantas veces quieras, no se escapará.',
+        },
+        e4: {
+          say: 'Hay dos clases de clavada. La **relativa**, como el caballo delante de la dama: la pieza puede moverse legalmente, pero sale caro.',
+        },
+        e5: {
+          say: 'Y la clavada **absoluta**: cuando detrás está el rey. Entonces la pieza no puede moverse en absoluto, sería ilegal. Aquí el caballo de c3 está clavado por la dama negra de b4.',
+        },
+        e6: {
+          say: 'Un reflejo que conviene adquirir: cuando una pieza enemiga está clavada, atácala una vez más. No puede huir, y acabará cayendo.',
+        },
+      },
+      enfilade: {
+        title: 'La enfilada',
+        summary: 'La clavada al revés: la pieza valiosa está delante, y tiene que moverse.',
+        e1: {
+          say: 'La enfilada es la clavada invertida: la pieza valiosa está delante y la menos valiosa detrás. Atacas la primera, tiene que apartarse, y te llevas la segunda.',
+        },
+        e2: {
+          say: 'Aquí, rey negro en e8 y torre negra en d8, los dos en la misma fila. Una torre blanca que llega a esa fila da jaque al rey… y apunta a la torre de detrás.',
+        },
+        e3: {
+          say: 'Lo mismo en una línea. La torre blanca de a1 apunta a la torre negra de d1, pero detrás está el rey blanco. Esto es lo que nunca debes permitir.',
+        },
+        e4: {
+          say: 'En la práctica, se busca una enfilada siempre que dos piezas enemigas están alineadas: misma fila, misma columna, misma diagonal. Acostúmbrate a comprobar esas alineaciones en cada jugada.',
+        },
       },
       decouverte: {
         title: 'El ataque a la descubierta',
+        summary: 'Una pieza se aparta y destapa a otra. Dos amenazas en una jugada.',
+        e1: {
+          say: 'Mira esta alineación: la torre blanca en e1, el caballo en e5 y el rey negro en e8. Los tres en la columna e.',
+        },
+        e2: {
+          say: 'El caballo tapa la línea de la torre. Pero si se aparta, la torre da jaque al instante. Y el caballo va adonde quiere: puede ir a capturar algo mientras tu rival se ocupa del jaque.',
+        },
+        e3: {
+          say: 'Manda el caballo a c6: da jaque a la descubierta y además ataca desde su nueva casilla.',
+          instruction: 'Juega el caballo a c6',
+          hint: 'Cualquier salto del caballo libera la columna. Elige uno.',
+        },
+        e4: {
+          say: 'Es la táctica más rentable del juego, porque tu rival solo puede responder a una amenaza a la vez, y un jaque siempre va primero.',
+        },
+        e5: {
+          say: 'La cumbre del género es el jaque doble: el caballo da jaque **y** destapa la torre. Ahí ya no funciona ninguna defensa. Ni capturar ni interponer: el rey tiene que moverse, y punto.',
+        },
       },
       'elimination-defenseur': {
         title: 'Eliminar al defensor',
+        summary: '¿Una pieza bien defendida? Empieza por quitarle a su guardián.',
+        e1: {
+          say: 'El peón de e5 está defendido por el caballo de c6. Así que no puedes tomarlo sin más. Pero ¿qué pasa si ese caballo desaparece?',
+        },
+        e2: {
+          say: 'Esa es toda la idea: en vez de atacar el blanco, vas a por su defensor. Cuando el guardián se ha ido, el blanco cae solo.',
+        },
+        e3: {
+          say: 'Por eso la apertura española empieza con el alfil a b5: ataca al caballo de c6, que defiende el peón de e5. Es una amenaza indirecta, y da forma a toda la apertura.',
+        },
+        e4: {
+          say: 'Cuando una pieza enemiga te estorbe, no te empeñes contra ella. Pregúntate más bien: ¿quién la protege? Y ataca a ese.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Jaques, capturas, amenazas',
+        summary:
+          'La rutina de tres preguntas que encuentra las jugadas ganadoras. Hazla antes de cada jugada.',
+        e1: {
+          say: 'Ya conoces los motivos. Lo difícil es verlos en una partida, donde nadie te avisa de que hay uno. Para eso existe una rutina de tres palabras: **jaques**, **capturas**, **amenazas**. En ese orden, de la jugada más forzada a la menos.',
+        },
+        e2: {
+          say: 'Primera palabra: jaques. Enuméralos todos, incluso los que parecen absurdos. Tu dama tiene tres: en b3, en d5 y en d8. En d8 la capturan. En b3 no gana nada. ¿Y en d5?',
+          instruction: 'Da el jaque que gana algo',
+          hint: 'En d5, la dama toca al rey de g8 y, por la otra diagonal, a la torre de a8.',
+        },
+        e3: {
+          say: 'El rey ha tenido que apartarse. Segunda palabra: capturas. ¿Qué está atacado y sin defender? La torre. Es tuya.',
+          instruction: 'Toma la torre de a8',
+          hint: 'La dama sube por la diagonal, de d5 a a8.',
+        },
+        e4: {
+          say: 'Nueva posición. Haz la rutina. ¿Jaques? Ninguno. ¿Capturas? Tampoco. Queda la tercera palabra: amenazas. Busca la jugada que ataca dos cosas a la vez. Mira el alfil y el caballo negros, uno al lado del otro en la misma fila.',
+        },
+        e5: {
+          say: 'Un simple peón puede atacarlos a los dos. ¿Cuál, y dónde?',
+          instruction: 'Ataca el alfil y el caballo con un peón',
+          hint: 'El peón de e4 avanza a e5: toca d6 y f6, y el peón de d4 lo protege.',
+        },
+        e6: {
+          say: 'El caballo se ha salvado. El alfil no podía salvarse al mismo tiempo. Es tuyo.',
+          instruction: 'Toma el alfil de d6',
+          hint: 'El peón de e5 captura en diagonal, en d6.',
+        },
+        e7: {
+          say: 'Esa es la rutina: jaques, capturas, amenazas. Primero las tuyas, luego las de tu rival. Al principio es lenta. A las pocas semanas lleva dos segundos, y dejan de escaparse las horquillas, a favor y en contra.',
+        },
+      },
+      defendre: {
+        title: 'Defenderse',
+        summary: '¿Te atacan una pieza? Cuatro respuestas, para probar en orden.',
+        e1: {
+          say: 'Tu rival amenaza algo. Tienes cuatro formas de responder: tomar al atacante, tapar la línea, huir o contraatacar. Pruébalas en ese orden. Aquí, el caballo negro de c2 da jaque a tu rey y ataca tu torre de a1.',
+        },
+        e2: {
+          say: 'Primera pregunta: ¿puedes tomar al atacante? Si tu rey huye, cae la torre. Pero tu dama toca al caballo.',
+          instruction: 'Toma el caballo',
+          hint: 'La dama de d1 está justo al lado del caballo de c2.',
+        },
+        e3: {
+          say: 'Segunda respuesta: tapar. La torre negra te da jaque por tu primera fila. No puedes tomarla, y tu rey no tiene casilla. Hay que poner una pieza en medio.',
+          instruction: 'Interpón el alfil en f1',
+          hint: 'El alfil de d3 retrocede a f1. Si la torre lo toma, tu rey toma la torre.',
+        },
+        e4: {
+          say: 'Tercera respuesta: huir. El peón de h6 ataca tu alfil de g5. Un peón vale un punto: defender el alfil no sirve, el cambio te costaría igualmente dos puntos. Ponlo a salvo.',
+          instruction: 'Pon el alfil a salvo',
+          hint: 'Retira el alfil, a h4 o f4 por ejemplo, o cámbialo por el caballo de f6. Pero no en h6: el peón de g7 lo tomaría.',
+        },
+        e5: {
+          say: 'Cuarta respuesta, la más bonita: el contraataque. La dama negra ataca tu torre de a4. Podrías moverla. Pero busca antes una amenaza mayor que la suya: un jaque que además ataque otra cosa.',
+          instruction: 'Contraataca con jaque',
+          hint: 'El caballo salta a f6: jaque al rey, y toca la dama de d7.',
+        },
+        e6: {
+          say: 'El rey ha tenido que ocuparse del jaque. La dama no ha tenido tiempo de tomar tu torre. Es tuya.',
+          instruction: 'Toma la dama de d7',
+          hint: 'El caballo de f6 salta a d7.',
+        },
+        e7: {
+          say: 'Recuerda el orden: tomar, tapar, huir, contraatacar. Y sobre todo, ver la amenaza antes de que caiga. Es la rutina de la lección anterior, aplicada a tu rival: antes de cada jugada, pregúntate qué quiere hacer.',
+        },
+      },
+      sacrifice: {
+        title: 'El sacrificio',
+        summary: 'Entregar material para obtener algo mejor: tiempo, líneas, un rey desnudo.',
+        e1: {
+          say: 'Un sacrificio es entregar material a propósito para conseguir otra cosa: abrir una línea, exponer a un rey, ganar tres tiempos de desarrollo.',
+        },
+        e2: {
+          say: 'El sacrificio clásico en f7: el alfil se entrega para sacar al rey negro de su refugio. Tres puntos por un peón, pero el rey va a acabar en medio del tablero.',
+        },
+        e3: {
+          say: '¿Cómo saber si un sacrificio es bueno? Cuenta lo que obtienes **en jugadas**, no en puntos. Si tu rival tiene que gastar tres jugadas en devolver su rey a casa, tienes tres jugadas de ventaja para acercar tus piezas.',
+        },
+        e4: {
+          say: 'Una regla de prudencia para empezar: sacrifica solo si ves la continuación hasta el final. Un sacrificio que no puedes justificar no es un sacrificio, es una pieza de menos.',
+        },
       },
     },
   },

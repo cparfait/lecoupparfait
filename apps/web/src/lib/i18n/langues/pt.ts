@@ -3714,51 +3714,2146 @@ export const pt: Traduction = {
 
   lecons: {
     bases: {
+      title: 'O básico',
+      description:
+        'O tabuleiro, as seis peças, as três regras especiais. Em uma hora você vai jogar uma partida inteira sem nunca se perguntar se um lance é permitido.',
+      echiquier: {
+        title: 'O tabuleiro e suas casas',
+        summary: 'Sessenta e quatro casas, e um nome para cada uma. É a língua do jogo.',
+        e1: {
+          say: 'Este é um tabuleiro de xadrez. Sessenta e quatro casas, oito colunas e oito fileiras. Uma regra antes de tudo: a casa de baixo à direita deve ser sempre clara.',
+        },
+        e2: {
+          say: 'As colunas têm letras, de a até h, começando pela esquerda. As fileiras têm números, de 1 a 8, começando de baixo.',
+        },
+        e3: {
+          say: 'Assim, cada casa tem um nome: a letra da coluna e depois o número da fileira. Esta é e4, no coração do tabuleiro.',
+        },
+        e4: {
+          say: 'Estas quatro casas centrais — d4, d5, e4, e5 — são as mais importantes do tabuleiro. Uma peça no centro controla muito mais casas do que uma peça num canto. Lembre-se: é a primeira regra da estratégia.',
+        },
+        e5: {
+          say: 'Esta é a posição inicial. As brancas embaixo, as pretas em cima. Um truque para nunca errar: a dama fica na casa da sua cor. Dama branca em casa clara, dama preta em casa escura.',
+        },
+      },
+      tour: {
+        title: 'A torre',
+        summary: 'Anda em linha reta, tão longe quanto quiser. A mais simples, e temível.',
+        e1: {
+          say: 'A torre anda em linha reta: pela coluna ou pela fileira. Tão longe quanto quiser, enquanto o caminho estiver livre.',
+        },
+        e2: {
+          say: 'Sua vez. Leve a torre ao topo da coluna, em d8.',
+          instruction: 'Jogue a torre em d8',
+          hint: 'Pegue a torre e deslize para cima, até d8.',
+        },
+        e3: {
+          say: 'A torre nunca pula uma peça. Aqui, o peão preto em g4 fecha o caminho: ela pode ir até g4 para capturá-lo, mas não além.',
+        },
+        e4: {
+          say: 'Capture esse peão. Para tomar uma peça, basta colocar a sua no lugar dela.',
+          instruction: 'Capture o peão em g4',
+          hint: 'Deslize a torre de d4 até g4, sobre o peão.',
+        },
+        e5: {
+          say: 'Isso. A torre vale cinco peões: é uma peça pesada, preciosa. Fica muito forte quando as colunas se abrem, no final.',
+        },
+      },
+      fou: {
+        title: 'O bispo',
+        summary: 'Corre pelas diagonais, e passa a vida toda em casas de uma só cor.',
+        e1: {
+          say: 'O bispo anda pelas diagonais, tão longe quanto quiser. Ele também não pula nada.',
+        },
+        e2: {
+          say: 'Olhe bem: este bispo está numa casa escura, e todas as casas que ele alcança são escuras. Um bispo nunca muda de cor de casa. Nem uma vez na partida inteira.',
+        },
+        e3: {
+          say: 'Por isso se fala em par de bispos: com os dois você cobre todas as casas do tabuleiro. Com um só, metade escapa para sempre.',
+        },
+        e4: {
+          say: 'Sua vez. Capture o peão preto em f6.',
+          instruction: 'Capture o peão em f6',
+          hint: 'Siga a diagonal para cima e à direita: d4, e5, f6.',
+        },
+        e5: {
+          say: 'O bispo vale cerca de três peões, como o cavalo. Numa posição aberta, com poucos peões no centro, costuma ser o mais forte dos dois.',
+        },
+      },
+      dame: {
+        title: 'A dama',
+        summary: 'Torre e bispo em uma só peça. A mais poderosa, e por isso a mais frágil.',
+        e1: {
+          say: 'A dama junta a torre e o bispo: linhas retas e diagonais, tão longe quanto quiser. Do centro ela controla vinte e sete casas.',
+        },
+        e2: {
+          say: 'Ela vale nove peões. É enorme, e é justamente esse o problema: qualquer peça inimiga pode tomá-la, e a partida está perdida na hora. De uma dama é preciso cuidar.',
+        },
+        e3: {
+          say: 'Aquela torre preta em d8 não é defendida por ninguém, e está na coluna da sua dama. Tome.',
+          instruction: 'Capture a torre em d8',
+          hint: 'A dama sobe reto pela coluna d.',
+        },
+        e4: {
+          say: 'Um erro muito comum no começo: sair com a dama nos primeiros lances. Aí ela é perseguida por peças inimigas de menor valor, e você perde tempo para salvá-la. Saia com ela mais tarde.',
+        },
+      },
+      cavalier: {
+        title: 'O cavalo',
+        summary: 'O único que pula. Confunde no começo, e é temível depois de domado.',
+        e1: {
+          say: 'O cavalo anda em L: duas casas numa direção, depois uma em ângulo reto. De d4 ele alcança oito casas.',
+        },
+        e2: {
+          say: 'O truque para nunca errar: o cavalo sempre muda de cor de casa. De uma escura vai para uma clara, e vice-versa. Sempre.',
+        },
+        e3: {
+          say: 'E, acima de tudo: é a única peça que pula por cima das outras. Aqui o cavalo está completamente cercado, e mesmo assim consegue sair. Olhe.',
+        },
+        e4: {
+          say: 'Sua vez. Tire-o desse muro: jogue o cavalo em c6, por cima dos peões.',
+          instruction: 'Jogue o cavalo em c6',
+          hint: 'Duas casas para cima, uma para a esquerda. O cavalo passa por cima de tudo.',
+        },
+        e5: {
+          say: 'O cavalo vale três peões. É excelente em posições fechadas, cheias de peões, onde bispos e torres sufocam.',
+        },
+      },
+      pion: {
+        title: 'O peão',
+        summary: 'Anda para a frente mas captura na diagonal. E nunca volta.',
+        e1: {
+          say: 'O peão é a peça mais estranha. Anda uma casa, para a frente, e nunca para trás. Um peão que avançou não volta.',
+        },
+        e2: {
+          say: 'Uma exceção: da casa inicial ele pode avançar duas casas de uma vez. Só uma vez, no primeiro lance dele.',
+        },
+        e3: {
+          say: 'Avance o peão duas casas, até d4.',
+          instruction: 'Jogue o peão em d4',
+          hint: 'Pegue o peão e coloque duas casas acima.',
+        },
+        e4: {
+          say: 'É isto que confunde todo mundo no começo: o peão anda para a frente, mas captura **na diagonal**. Estes dois peões pretos estão ao alcance dele.',
+        },
+        e5: {
+          say: 'Olhe: o peão branco em d2 pode capturar em c3 ou em e3, mas não pode capturar uma peça bem à sua frente em d3. Essa peça simplesmente o bloquearia.',
+        },
+        e6: {
+          say: 'Capture um dos dois peões.',
+          instruction: 'Capture um peão na diagonal',
+          hint: 'O peão toma na diagonal, uma casa só.',
+        },
+        e7: {
+          say: 'O peão vale um. É a unidade de medida do jogo inteiro. Mas um peão que chega ao outro lado do tabuleiro vira dama: voltaremos a isso daqui a duas lições.',
+        },
+      },
+      roi: {
+        title: 'O rei',
+        summary: 'Anda uma casa só, mas a partida inteira gira em torno dele.',
+        e1: {
+          say: 'O rei anda uma casa só, mas em todas as direções. Oito casas possíveis a partir do centro.',
+        },
+        e2: {
+          say: 'O rei nunca é capturado. Quando é atacado, dizemos que está em xeque, e é preciso resolver. Três maneiras: mover o rei, capturar o atacante ou colocar uma peça no meio.',
+        },
+        e3: {
+          say: 'Se nenhuma dessas três respostas existe, é xeque-mate: a partida acabou. Esse é o único objetivo do jogo.',
+        },
+        e4: {
+          say: 'Uma última regra: dois reis nunca podem se tocar. Deve haver sempre pelo menos uma casa entre eles, senão um colocaria o outro em xeque.',
+        },
+      },
+      roque: {
+        title: 'O roque',
+        summary: 'Duas peças que se movem num só lance: o único assim em todo o jogo.',
+        e1: {
+          say: 'O roque põe o rei em segurança. É o único lance em que duas peças se movem ao mesmo tempo: o rei e uma torre.',
+        },
+        e2: {
+          say: 'Roque pequeno: o rei dá dois passos em direção à torre, e a torre pula por cima dele e para bem ao lado. Olhe.',
+        },
+        e3: {
+          say: 'Faça o roque pequeno. Pegue o rei e leve até g1: a torre vai atrás sozinha.',
+          instruction: 'Faça o roque pequeno',
+          hint: 'Pegue o rei em e1 e coloque em g1.',
+        },
+        e4: {
+          say: 'Perfeito. Agora seu rei está atrás de três peões intactos, e sua torre saiu do canto. Dois problemas resolvidos num lance.',
+        },
+        e5: {
+          say: 'Quatro condições para rocar. O rei nunca se moveu. A torre em questão nunca se moveu. As casas entre eles estão vazias. E o rei não está em xeque, não passa por uma casa atacada e não chega a uma casa atacada.',
+        },
+        e6: {
+          say: 'Existe também o roque grande: o rei vai para c1, a torre de a1 vem para d1. Deixa o rei um pouco menos protegido, mas ativa a torre mais cedo.',
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant e promoção',
+        summary: 'As duas regras que ninguém descobre sozinho.',
+        e1: {
+          say: 'A captura en passant. O peão preto acabou de avançar duas casas de uma vez, passando ao lado do seu peão. A regra diz que você pode capturá-lo como se tivesse avançado só uma.',
+        },
+        e2: {
+          say: 'Então seu peão em e5 captura em d6, e o peão preto some de d5. Experimente.',
+          instruction: 'Capture en passant: jogue o peão em d6',
+          hint: 'Coloque seu peão de e5 em d6, logo atrás do peão preto.',
+        },
+        e3: {
+          say: 'Atenção: essa captura só é possível **imediatamente**. Se você jogar outra coisa, a chance se perde para sempre.',
+        },
+        e4: {
+          say: 'Agora, a promoção. Um peão que chega à última fileira vira outra peça. Você escolhe: dama, torre, bispo ou cavalo.',
+        },
+        e5: {
+          say: 'Avance o peão até d8 e pegue uma dama: é a escolha em mais de noventa e nove por cento dos casos.',
+          instruction: 'Promova o peão a dama',
+          hint: 'Avance o peão uma casa e depois escolha a dama no menu.',
+        },
+        e6: {
+          say: 'Um peão que vale um vira uma peça que vale nove. Por isso cada peão importa muito no final: é uma futura dama.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Xeque, mate e afogamento',
+        summary: 'Como se vence, e como se perde a vitória por um triz.',
+        e1: {
+          say: 'Uma torre na coluna do rei inimigo: isso é um xeque. O rei preto está atacado e precisa reagir.',
+        },
+        e2: {
+          say: 'Com duas torres você pode forçar o mate. Esta é a técnica da escada: a de h7 já corta a sétima fileira, só falta dar xeque na última.',
+        },
+        e3: {
+          say: 'Jogue a torre em a8: ela dá xeque na última fileira, e a outra torre impede o rei de descer.',
+          instruction: 'Jogue a torre em a8',
+          hint: 'A torre de a1 vai ao topo da coluna.',
+        },
+        e4: {
+          say: 'Xeque-mate. O rei preto está atacado, não pode fugir para a sétima fileira porque a outra torre a controla, e não tem nada para capturar nem para interpor. Fim de jogo.',
+        },
+        e5: {
+          say: 'Agora a armadilha que irrita todo mundo no começo: o afogamento. Aqui é a vez das pretas. O rei delas **não** está em xeque. Mas todas as casas em volta estão controladas, e elas não têm outra peça.',
+        },
+        e6: {
+          say: 'Nenhum lance legal e nenhum xeque: é afogamento, e a partida empata. As brancas tinham uma dama inteira a mais e não ganharam nada. Lembre-se bem: quando não sobra quase nada do outro lado, deixe sempre uma casa livre.',
+        },
+      },
       valeurs: {
         title: 'Quanto vale cada peça',
+        summary: 'Uma escala simples que vai dizer, a cada troca, se você sai ganhando.',
+        e1: {
+          say: 'A escala universal. O peão vale um. O cavalo e o bispo valem três. A torre vale cinco. A dama vale nove. O rei não tem valor: está acima de tudo e nunca é trocado.',
+        },
+        e2: {
+          say: 'Para que serve? Para decidir em um segundo se uma troca é boa. Dar um cavalo por uma torre é três contra cinco: excelente. Isso se chama ganhar a qualidade.',
+        },
+        e3: {
+          say: 'Mas esses números são só um ponto de partida. Um cavalo bem colocado no centro vale mais do que uma torre presa num canto. E se você pode dar mate, o material deixa de contar.',
+        },
+        e4: {
+          say: 'Um exemplo: as brancas acabaram de entregar um bispo, três pontos, por um único peão. À primeira vista é absurdo. Mas o rei preto é arrancado do abrigo, e o ataque que vem depois vale muito mais do que três pontos.',
+        },
+        e5: {
+          say: 'Essa é toda a beleza do jogo: o material é uma bússola, não uma lei. Você vai aprender quando segui-la e quando traí-la.',
+        },
       },
     },
     mats: {
+      title: 'Saber dar mate',
+      description:
+        'Ganhar uma dama não adianta nada se você não sabe concluir. As cinco técnicas que encerram uma partida, do mate do corredor aos dois bispos.',
       'mat-couloir': {
         title: 'O mate do corredor',
+        summary: 'O mate mais frequente de todos. E aquele em que é mais fácil cair.',
+        e1: {
+          say: 'Olhe o rei preto. Ele rocou, está bem abrigado… só que os próprios peões fecham todas as saídas. Está preso na sua última fileira.',
+        },
+        e2: {
+          say: 'Uma torre que chega a essa fileira dá mate na hora. Vá em frente.',
+          instruction: 'Encontre o mate em um',
+          hint: 'A torre vai ao topo da coluna.',
+        },
+        e3: {
+          say: 'Xeque-mate. O rei não pode subir, já está no topo, e não pode descer, seus peões ocupam as casas. Isso se chama mate do corredor.',
+        },
+        e4: {
+          say: 'O remédio custa um lance: avançar um peão para abrir uma casa de fuga. Aqui as pretas jogaram h6, e agora o rei pode escapar por h7.',
+        },
+        e5: {
+          say: 'Faça disso um hábito assim que suas torres saírem da última fileira: dê ar ao seu rei. Isso vai salvar partidas que você já tinha ganho.',
+        },
+      },
+      'mat-escalier': {
+        title: 'O mate da escada',
+        summary: 'Duas torres, nenhum cálculo: a técnica se repete até o mate.',
+        e1: {
+          say: 'Duas torres bastam para dar mate a um rei sozinho, sem nem precisar da ajuda do seu. O princípio: uma torre empurra o rei, a outra impede que ele volte.',
+        },
+        e2: {
+          say: 'Comece dando xeque com a torre de a2, na sétima fileira. O rei preto vai ter que subir.',
+          instruction: 'Jogue a torre em a7',
+          hint: 'A torre de a2 sobe até a7.',
+        },
+        e3: {
+          say: 'O rei preto só pode subir para a oitava fileira. A torre em a7 agora o proíbe de descer de volta.',
+        },
+        e4: {
+          say: 'Agora a outra torre vem dar xeque na oitava fileira. É mate.',
+          instruction: 'Jogue a torre em b8',
+          hint: 'A torre de b1 vai até o topo.',
+        },
+        e5: {
+          say: 'Essa é a escada: as torres sobem um degrau de cada vez, em turnos, o rei recua e acaba encurralado. Nenhum cálculo, só o método. Quando o rei chega perto de uma torre, você a manda para a outra ponta da fileira.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mate com rei e torre',
+        summary: 'O final mais frequente. Uma torre nunca dá mate sozinha: tudo depende do rei.',
+        e1: {
+          say: 'Rei e torre contra rei sozinho. Uma torre nunca dá mate por conta própria: tente quanto quiser, sempre vai faltar uma casa. Quem faz o trabalho é o seu rei, a torre só dá o golpe final.',
+        },
+        e2: {
+          say: 'O método tem três etapas. A torre corta uma fileira para impedir o rei preto de descer de volta. Seu rei sobe até ela. E quando os dois reis ficam frente a frente, a torre dá mate.',
+        },
+        e3: {
+          say: 'Esta é a posição que você precisa reconhecer, e a única que precisa guardar. Os dois reis estão frente a frente, com uma casa entre eles. Seu rei sozinho proíbe as três casas à frente dele: d7, e7 e f7. Ao rei preto só restam d8 e f8, na própria fileira.',
+        },
+        e4: {
+          say: 'E uma torre toma uma fileira inteira num lance. Vá em frente.',
+          instruction: 'Encontre o mate em um',
+          hint: 'A torre vai ao topo da coluna, o mais longe possível do rei preto.',
+        },
+        e5: {
+          say: 'Xeque-mate. A torre controla d8, e8 e f8; seu rei controla d7, e7 e f7. Seis casas entre os dois, e não é preciso nem uma a mais.',
+        },
+        e6: {
+          say: 'O primeiro erro, e de longe o mais comum: dar xeque cedo demais. Aqui os reis não estão frente a frente, estão desencontrados. A torre em h8 daria xeque, sim, mas o rei preto fugiria para c7 e seria preciso refazer tudo.',
+        },
+        e7: {
+          say: 'Então não dê esse xeque. Primeiro coloque seu rei no lugar, depois dê mate. Neste final, um xeque que não é mate não consegue nada: só devolve a liberdade ao rei inimigo.',
+        },
+        e8: {
+          say: 'O segundo erro, e custa a partida inteira: colocar a torre bem ao lado do rei. Olhe. O rei preto não está em xeque e não tem nenhum lance. É afogamento. Empate, com uma torre inteira a mais.',
+        },
+        e9: {
+          say: 'Daí a regra: a torre dá mate do outro lado do tabuleiro, nunca ao lado do rei. De longe ela é intocável e controla a fileira toda. De perto, é comida ou empata.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mate com a dama',
+        summary:
+          'O final mais frequente depois de uma promoção. Precisa ser dominado por completo.',
+        e1: {
+          say: 'Rei e dama contra rei sozinho. O método: com a dama você encolhe a jaula em volta do rei inimigo, depois aproxima seu próprio rei para dar o golpe final.',
+        },
+        e2: {
+          say: 'Um truque para achar a casa, e o nome engana: **o salto do cavalo**. Não há cavalo nenhum aqui; estamos falando da **forma do movimento**, o L. As oito casas marcadas estão a um salto de cavalo do rei preto. Uma dama em uma delas tira quase tudo dele, sem nunca prendê-lo por completo: é isso que evita o afogamento.',
+        },
+        e3: {
+          say: 'Dessas oito casas, sua dama em d1 alcança só quatro: d3, f3, g4 e d7. Escolha **d3**, duas casas bem à frente dela.',
+          instruction: 'Jogue a dama em d3',
+          hint: 'A dama sobe duas casas na coluna: de d1 a d3.',
+        },
+        e4: {
+          say: 'Veja o resultado: o rei preto tinha oito casas, agora só tem três: e6, f6 e f4. E não está em xeque, mas também não é afogamento. Você repete a operação cada vez que ele se move, e a jaula se fecha sozinha.',
+        },
+        e5: {
+          say: 'Cuidado com a armadilha: aqui a dama em f2 está colada ao rei preto, mas é a vez das pretas e elas não têm nenhum lance. Afogamento. Empate. Uma dama inteira a mais, e nenhuma vitória.',
+        },
+        e6: {
+          say: 'A regra de ouro: nunca coloque sua dama ao lado do rei inimigo se o seu próprio rei não a defende. Aproxime-o primeiro, dê mate depois.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mate com os dois bispos',
+        summary:
+          'Dois bispos lado a lado formam um muro que nenhum rei atravessa. Mas é preciso enxergá-lo.',
+        e1: {
+          say: 'Dois bispos dão mate a um rei sozinho, e são a única dupla de peças menores que consegue isso sempre. O princípio: cada um vê uma só cor de casas, mas juntos veem tudo.',
+        },
+        e2: {
+          say: 'O mate só acontece num canto ou bem na borda. Aqui o rei preto já está em h8, e seu rei em g6 proíbe g7 e h7. Resta uma casa: g8.',
+        },
+        e3: {
+          say: 'E essa casa já é vigiada pelo seu bispo em c4, lá da outra ponta da diagonal. Então o rei preto está preso sem estar em xeque. Só falta o xeque.',
+        },
+        e4: {
+          say: 'Ao seu segundo bispo, o das casas escuras, basta entrar na grande diagonal para tocar h8.',
+          instruction: 'Jogue o bispo em c3',
+          hint: 'O bispo de d2 anda uma casa na diagonal, até c3.',
+        },
+        e5: {
+          say: 'Xeque-mate. Aí está o muro: um bispo dá o xeque por uma diagonal, o outro cobre a casa de fuga na diagonal vizinha, e seu rei controla as duas casas que restam. As três peças são indispensáveis.',
+        },
+        e6: {
+          say: 'A técnica em uma frase: coloque seus dois bispos lado a lado, eles formam uma barreira que o rei não atravessa, e depois avance a barreira até uma borda com seu rei atrás. Nunca separe os bispos: esse é todo o segredo.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'O mate sufocado',
+        summary: 'Um cavalo dá mate a um rei preso pelas próprias peças. O mais bonito do jogo.',
+        e1: {
+          say: 'Olhe o rei preto. Ele rocou, está seguro, e está preso: pela própria torre em g8 e pelos próprios peões em g7 e h7. Não tem uma única casa livre.',
+        },
+        e2: {
+          say: 'Contra um rei assim, o cavalo é a única peça que conta. Uma torre ou uma dama podem ser capturadas, ou bloqueadas por uma peça no meio. Um cavalo não: ele pula, e seu xeque nunca pode ser bloqueado.',
+        },
+        e3: {
+          say: 'O cavalo pula para f7. De lá ele toca h8, e nada pode capturá-lo nem entrar no meio.',
+          instruction: 'Jogue o cavalo em f7',
+          hint: 'O cavalo de g5 faz um L até f7.',
+        },
+        e4: {
+          say: 'Xeque-mate com um cavalo e mais nada. Isso se chama mate sufocado: o rei morre sufocado pelos próprios defensores.',
+        },
+        e5: {
+          say: 'Agora a versão famosa, à qual falta uma coisa. Os peões ainda prendem o rei, mas a torre está em f8: a casa g8 está livre. O cavalo em f7 seria só um xeque.',
+        },
+        e6: {
+          say: 'Então é preciso bloquear g8, e a única peça que pode ir lá é a sua dama. Vamos sacrificá-la ali.',
+        },
+        e7: {
+          say: 'A dama vai para g8 e se deixa tomar. Não é de graça: seu cavalo em h6 vigia g8, então o rei não pode comê-la. Só a torre pode.',
+          instruction: 'Jogue a dama em g8',
+          hint: 'A dama de b3 percorre a diagonal até g8.',
+        },
+        e8: {
+          say: 'A torre teve que tomar: era o único lance legal. E, ao tomar, foi parar exatamente na casa por onde o rei poderia escapar.',
+        },
+        e9: {
+          say: 'As próprias pretas fecharam a jaula. Conclua.',
+          instruction: 'Encontre o mate',
+          hint: 'O cavalo de h6 pula para f7.',
+        },
+        e10: {
+          say: 'Uma dama por um mate. Chama-se legado de Philidor, e é a combinação mais antiga registrada no jogo. O reflexo a guardar: assim que um rei inimigo rocou e não tem casa de fuga, procure um cavalo.',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: 'Os mates de abertura',
+      description:
+        'Os mates que caem nos dez primeiros lances. Cada um com suas variantes: a linha que dá mate, as respostas que a refutam e o preço que você paga quando tentou à toa.',
+      'mat-imbecile': {
+        title: 'O mate do louco',
+        summary: 'Dois lances. O mate mais rápido que existe, e o que você precisa saber evitar.',
+        opening: 'Abertura Barnes',
+        risk: 'Nada',
+        theme: 'A diagonal e1-h4',
+        caution:
+          'Ninguém vai dar isso de presente: são precisos dois lances absurdos seguidos. Esta lição serve para nunca sofrer esse mate, não para tentá-lo.',
+        e1: {
+          say: 'O mate mais rápido do jogo leva dois lances. Você provavelmente nunca vai aplicá-lo, porque o outro lado precisa colaborar, mas ele ensina a diagonal mais perigosa do tabuleiro.',
+        },
+        e2: {
+          say: 'As brancas avançaram o peão f. Veja o que isso acabou de abrir: uma diagonal que começa em h4 e vai direto ao rei delas, passando por g3 e f2.',
+        },
+        e3: {
+          say: 'Você está com as pretas. Responda e5, um lance perfeitamente normal: ocupa o centro e libera sua dama nessa mesma diagonal.',
+          instruction: 'Jogue o peão em e5',
+          hint: 'O peão de e7 avança duas casas.',
+        },
+        e4: {
+          say: 'E as brancas avançam o peão g. É o segundo lance fatal: ninguém mais defende g3, f2 está vazia, e a diagonal está escancarada de h4 até o rei branco.',
+        },
+        e5: {
+          say: 'Sua vez. Sua dama só precisa descer a diagonal.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de d8 desce a diagonal: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Xeque-mate em dois lances. O rei branco está atacado e não pode fazer nada: f2 é a única casa livre em volta dele, e sua dama a controla. Nada pode se interpor em g3 ou f2, e nada alcança sua dama.',
+        },
+        e7: {
+          say: 'As variantes não mudam nada. f3 e depois g4, f4 e depois g4, ou g4 e depois f3: o mate é o mesmo. O que importa não é a ordem dos lances, é o resultado: os peões f e g avançados, e ninguém mais na diagonal do rei.',
+        },
+        e8: {
+          say: 'Agora vire o tabuleiro, porque é aí que a lição compensa. Você está com as brancas, e as pretas acabaram de jogar f6 e depois g5. Cometeram exatamente o mesmo erro, um lance depois.',
+        },
+        e9: {
+          say: 'Castigue o erro.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de d1 desce a diagonal até h5.',
+        },
+        e10: {
+          say: 'Essa é a verdadeira lição, e cabe em uma frase: nunca avance juntos os peões f e g antes de rocar. São eles que guardam seu rei, e guardam em dupla ou não guardam nada.',
+        },
+      },
+      'mat-berger': {
+        title: 'O mate do pastor',
+        summary:
+          'Quatro lances e acabou a partida. Conhecê-lo serve principalmente para nunca cair nele.',
+        opening: 'Ataque Parham',
+        risk: 'Sua dama sai cedo demais',
+        theme: 'Mate em f7',
+        caution:
+          'Sair com a dama no segundo lance é um erro de princípio. Contra quem conhece a defesa, você perde tempos recuando a dama e joga uma posição pior.',
+        e1: {
+          say: 'Bem no começo da partida, uma casa é mais fraca que todas as outras: f7. Veja quem a defende. Ninguém, a não ser o próprio rei.',
+        },
+        e2: {
+          say: 'O bispo sai para c4. De lá ele olha para f7 pela diagonal, de um lado ao outro do tabuleiro.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal: e2, d3, c4.',
+        },
+        e3: {
+          say: 'As pretas desenvolveram um cavalo, mas ele não defende f7. Agora leve sua dama para h5: ela também aponta para f7. Dois atacantes contra um único defensor.',
+          instruction: 'Jogue a dama em h5',
+          hint: 'A dama de d1 desce a diagonal até h5.',
+        },
+        e4: {
+          say: 'As pretas tiram o segundo cavalo. O lance parece natural, desenvolve uma peça e ataca sua dama, e perde a partida no lance seguinte.',
+        },
+        e5: {
+          say: 'Sua vez. A dama captura em f7, e o bispo a defende.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de h5 desce para comer o peão de f7.',
+        },
+        e6: {
+          say: 'Xeque-mate. O rei não pode capturar a dama, o bispo de c4 a protege. Também não pode fugir: a dama lhe proíbe e7 e d7, e as próprias peças dele ocupam d8 e f8.',
+        },
+        e7: {
+          say: 'Primeira variante, e é a defesa principal. Em vez do cavalo, as pretas avançam o peão para g6. Ele expulsa a dama e fecha a diagonal dela em um só lance. Não há mais mate.',
+        },
+        e8: {
+          say: 'Uma segunda defesa, igualmente boa: a dama preta em e7. Ela defende f7 pela segunda vez, e dois atacantes contra dois defensores não conseguem nada.',
+        },
+        e9: {
+          say: 'Uma terceira variante, e esta castiga. Se as pretas saíram logo com o cavalo para f6, de jeito nenhum jogue a dama em h5: esse cavalo controla h5 e simplesmente a comeria.',
+        },
+        e10: {
+          say: 'E isto é o que espera você quando a defesa aparece. Sua dama teve que recuar para f3, perdeu dois lances, as pretas desenvolveram dois cavalos e jogaram g6. Você está três tempos atrás, com uma dama que atrapalha o seu próprio cavalo.',
+        },
+        e11: {
+          say: 'Então guarde os dois lados. Se uma dama aponta para a sua casa f7, responda g6 ou defenda com a dama em e7. E não conte com esse mate: assim que o outro lado o conhece, tudo o que você fez foi sair cedo demais com a dama, e vai passar a partida fugindo com ela.',
+        },
+      },
+      'mat-shilling': {
+        title: 'A armadilha do xelim',
+        summary:
+          'As pretas oferecem um peão. Quem o captura leva mate em sete lances, por culpa das próprias peças.',
+        opening: 'Abertura Italiana',
+        risk: 'Um peão',
+        theme: 'Mate sufocado',
+        caution:
+          'O lance Cd4 é objetivamente duvidoso. Se as brancas jogam Cxd4 em vez de capturar em e5, você fica com um peão a menos por nada.',
+        e1: {
+          say: 'A Italiana, a mais jogada de todas. Você está com as pretas. Esta armadilha era vendida por um xelim nos cafés de xadrez de Londres: você apostava essa moeda na partida, e ganhava.',
+        },
+        e2: {
+          say: 'Jogue seu cavalo em d4. Ele parece perdido no meio do nada, e essa é toda a isca: ataca o cavalo de f3 e deixa seu peão de e5 sem defesa.',
+          instruction: 'Jogue o cavalo em d4',
+          hint: 'O cavalo de c6 faz um L até d4.',
+        },
+        e3: {
+          say: 'E as brancas capturam o peão. É o lance natural: o peão é de graça, e o cavalo delas já estava atacado. É também o lance que perde.',
+        },
+        e4: {
+          say: 'Sua dama sai para g5. Ela ataca ao mesmo tempo o cavalo de e5 e o peão de g2, e as brancas não conseguem defender os dois.',
+          instruction: 'Jogue a dama em g5',
+          hint: 'A dama de d8 desce a diagonal: e7, f6, g5.',
+        },
+        e5: {
+          say: 'As brancas procuram complicações: o cavalo delas captura em f7 e ataca sua dama e sua torre em um só lance. Não salve nenhuma das duas.',
+        },
+        e6: {
+          say: 'Capture o peão de g2 com sua dama. Agora ela ameaça a torre de h1 e se instalou no campo branco.',
+          instruction: 'Capture o peão em g2',
+          hint: 'A dama de g5 desce toda a coluna até g2.',
+        },
+        e7: {
+          say: 'As brancas colocam a torre em f1, onde o rei a defende. Olhe bem a casa que elas acabaram de ocupar: f1. O rei delas precisava dessa casa.',
+        },
+        e8: {
+          say: 'Retome o peão de e4 com xeque. Sua dama cai na coluna do rei branco.',
+          instruction: 'Capture o peão em e4',
+          hint: 'A dama de g2 captura pela diagonal: f3, e4.',
+        },
+        e9: {
+          say: 'As brancas interpõem o bispo em e2. E esse bispo está cravado: fica entre a sua dama e o rei delas, e não vai mais poder se mexer na partida inteira.',
+        },
+        e10: {
+          say: 'Seu cavalo de d4, aquele que todos achavam um erro, salta para f3.',
+          instruction: 'Jogue o cavalo em f3',
+          hint: 'O cavalo de d4 faz um L até f3.',
+        },
+        e11: {
+          say: 'Xeque-mate. Conte as casas em volta do rei branco: d1 a dama, d2 o peão, e2 o bispo, f1 a torre, f2 o peão. Todas ocupadas pelos dele. E ninguém pode capturar seu cavalo: o bispo de e2 está cravado, e a torre de f1 está fechada pelo próprio peão.',
+        },
+        e12: {
+          say: 'É a mesma imagem do mate sufocado, vista do outro lado: um rei morto pelos próprios defensores, com um cavalo. Daqui em diante você vai reconhecê-la nos dois sentidos.',
+        },
+        e13: {
+          say: 'E a variante que recusa a armadilha, a que é preciso conhecer do outro lado: capturar o cavalo em vez do peão. As brancas trocam em d4, não há dama em g5, não há mate, e são as brancas que ficam melhor.',
+        },
+        e14: {
+          say: 'Duas regras para levar. Quando oferecem um peão na abertura, pergunte-se por quê antes de capturar. E quando você já está na armadilha, devolva material logo, com o bispo em f7 e xeque, em vez de perseguir a dama inimiga.',
+        },
+      },
+      'mat-legal': {
+        title: 'O mate de Légal',
+        summary: 'Uma peça cravada pode se mexer. Quem esquece isso perde em sete lances.',
+        opening: 'Defesa Philidor',
+        risk: 'Sua dama',
+        theme: 'Mate sufocado',
+        caution:
+          'Você entrega a dama de verdade. Se as pretas recusam e recuam o bispo, você sacrificou à toa: confira se todas as peças do mate estão no lugar antes de jogar Cxe5.',
+        e1: {
+          say: 'O bispo preto de g4 mira seu cavalo de f3, e atrás desse cavalo está sua dama em d1. Então o cavalo está cravado: se ele se mexer, você perde a dama.',
+        },
+        e2: {
+          say: 'Só que essa cravada não é absoluta. Atrás não está seu rei, está sua dama: o cavalo tem todo o direito de sair. A única pergunta é se isso vale nove pontos.',
+        },
+        e3: {
+          say: 'O cavalo cravado captura o peão de e5. Ao mesmo tempo, ataca o cavalo de c6 e abre a diagonal do seu bispo para f7.',
+          instruction: 'Capture o peão de e5 com o cavalo',
+          hint: 'O cavalo de f3 salta sobre o peão de e5.',
+        },
+        e4: {
+          say: 'As pretas capturaram a dama. Nove pontos a mais, e a partida perdida em dois lances. É essa a armadilha: o lance guloso é o que perde.',
+        },
+        e5: {
+          say: 'O bispo se entrega em f7. O rei não pode capturá-lo, seu cavalo de e5 defende a casa.',
+          instruction: 'Capture o peão de f7 com o bispo',
+          hint: 'O bispo de c4 come o peão de f7.',
+        },
+        e6: {
+          say: 'O rei preto só tinha um lance legal. Ele sobe para e7, no meio das próprias peças, e ali fica preso.',
+        },
+        e7: {
+          say: 'Chega seu terceiro atacante. O cavalo de c3 cai em d5, e ninguém consegue expulsá-lo.',
+          instruction: 'Jogue o cavalo em d5',
+          hint: 'O cavalo de c3 faz um L até d5.',
+        },
+        e8: {
+          say: 'Xeque-mate, com um bispo e dois cavalos, contra uma dama. O rei preto é sufocado pelos seus: a dama ocupa d8, o bispo ocupa f8, e suas três peças controlam todo o resto.',
+        },
+        e9: {
+          say: 'E a variante que salva tudo, a única: retomar o cavalo em vez de capturar a dama. As pretas devolvem a peça, mantêm o rei, e a partida segue mais ou menos igual. Bastava recusar o presente.',
+        },
+        e10: {
+          say: 'Duas coisas para guardar. Quando uma peça inimiga está cravada contra algo que não é o rei, ela pode se mexer: confira sempre o que ela ameaça ao sair. E quando oferecem uma dama na abertura, conte as peças que olham para o seu rei antes de capturá-la.',
+        },
       },
     },
     pieges: {
+      title: 'Armar e evitar armadilhas',
+      description:
+        'Catorze armadilhas de abertura, aprendidas dos dois lados: você arma até ganhar, depois vê a armadilha chegando e escapa. Cada uma vive em uma abertura que as pessoas jogam de verdade, e cada ficha diz quanto custa quando não mordem a isca.',
+      'piege-fegatello': {
+        title: 'O Fegatello',
+        summary:
+          'Duas peças sobre f7, um cavalo entregue e o rei preto exposto no lance sete. Depois, o único lance que refuta tudo.',
+        opening: 'Abertura Italiana, Defesa dos Dois Cavalos',
+        risk: 'Um cavalo',
+        theme: 'Rei arrastado para fora',
+        caution:
+          'Você dá uma peça por um ataque, não por material. Se as pretas conhecem a defesa Ca5, você fica simplesmente com uma peça a menos e nada em troca.',
+        e1: {
+          say: 'O Fegatello, “fígado frito” em italiano. As brancas entregam um cavalo em f7 para arrastar o rei preto para fora. Começamos armando.',
+        },
+        e2: {
+          say: 'Peão do rei, como sempre.',
+          instruction: 'Jogue e4',
+        },
+        e3: {
+          say: 'Cavalo em f3, atacando e5.',
+          instruction: 'Jogue o cavalo em f3',
+        },
+        e4: {
+          say: 'E o bispo em c4. Olhe bem a diagonal dele: ela termina em f7.',
+          instruction: 'Jogue o bispo em c4',
+        },
+        e5: {
+          say: 'As pretas desenvolvem o cavalo e ignoram f7. É jogável, mas é preciso saber o que vem.',
+        },
+        e6: {
+          say: 'Cavalo em g5. Agora duas peças atacam f7, e f7 só é defendida pelo rei.',
+          instruction: 'Jogue o cavalo em g5',
+        },
+        e7: {
+          say: 'As pretas contra-atacam no centro. Capture o peão.',
+          instruction: 'Capture em d5 com o peão e',
+        },
+        e8: {
+          say: 'Aí está o erro. Retomar em d5 com o cavalo deixa f7 sem defesa suficiente. A armadilha inteira se apoia nesse lance.',
+        },
+        e9: {
+          say: 'O cavalo captura f7. Você entrega uma peça, e sabe por quê.',
+          instruction: 'Capture em f7 com o cavalo',
+        },
+        e10: {
+          say: 'Dama em f3. Xeque, e ao mesmo tempo ataca o cavalo cravado de d5.',
+          instruction: 'Jogue a dama em f3',
+        },
+        e11: {
+          say: 'O rei preto está no meio do tabuleiro no lance oito, o cavalo de d5 está atacado duas vezes, e as brancas ainda têm todas as peças para desenvolver. Isso vale mais que uma peça.',
+        },
+        e12: {
+          say: 'Agora trocamos de lado. Você joga com as pretas, e precisa evitar tudo isso.',
+        },
+        e13: {
+          say: 'Responda no centro.',
+          instruction: 'Jogue e5',
+        },
+        e14: {
+          say: 'Defenda seu peão.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e15: {
+          say: 'Desenvolva o cavalo do rei.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e16: {
+          say: 'O cavalo chega a g5. A única resposta é golpear no centro.',
+          instruction: 'Jogue d5',
+          hint: 'O peão de d7 avança duas casas: de passagem, ataca o bispo de c4.',
+        },
+        e17: {
+          say: 'E aqui está o lance que refuta a armadilha inteira: cavalo em a5. Ele ataca o bispo de c4 em vez de retomar em d5.',
+          instruction: 'Jogue o cavalo de c6 para a5',
+          hint: 'Não retome o peão: é exatamente o que as brancas esperam. Vá atrás do bispo.',
+        },
+        e18: {
+          say: 'O bispo tem que fugir, f7 agora só é atacada por uma peça, e as pretas no pior dos casos devolvem o peão de d5. Um lance, e o Fegatello deixa de existir.',
+        },
+      },
+      'piege-elephant': {
+        title: 'A armadilha do elefante',
+        summary:
+          'Um peão que parece cair sozinho, e uma dama entregue para ganhar uma peça. A armadilha mais lucrativa do Gambito da Dama.',
+        opening: 'Gambito da Dama Recusado',
+        risk: 'Nada',
+        theme: 'Defensor sobrecarregado',
+        caution:
+          'Você não provoca nada: espera uma captura em d5 que as brancas não têm motivo para jogar. É uma armadilha que se aproveita, não que se arma.',
+        e1: {
+          say: 'Esta é mais sofrida do que armada. Você joga com as pretas, e vai deixar as brancas capturarem um peão que elas não podem capturar.',
+        },
+        e2: {
+          say: 'Responda simetricamente.',
+          instruction: 'Jogue d5',
+        },
+        e3: {
+          say: 'O Gambito da Dama. Apoie seu peão de d5 com o peão e.',
+          instruction: 'Jogue e6',
+        },
+        e4: {
+          say: 'Desenvolva o cavalo do rei.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e5: {
+          say: 'O bispo crava seu cavalo de f6 contra a dama. É nessa cravada que as brancas vão acreditar.',
+        },
+        e6: {
+          say: 'Cavalo de b8 para d7. Ele acrescenta um defensor a f6, e arma a armadilha.',
+          instruction: 'Jogue o cavalo de b8 para d7',
+          hint: 'O cavalo de b8 vai para d7, e nenhum outro lugar.',
+        },
+        e7: {
+          say: 'Retome com o peão e.',
+          instruction: 'Capture em d5 com o peão de e6',
+        },
+        e8: {
+          say: 'Pronto. As brancas capturam em d5 porque seu cavalo de f6 está cravado. Só que não está de verdade: o que há atrás dele vale menos do que você está para ganhar.',
+        },
+        e9: {
+          say: 'Capture o cavalo com seu cavalo de f6. Sim, você perde a dama.',
+          instruction: 'Capture em d5 com o cavalo de f6',
+          hint: 'O cavalo cravado se mexe mesmo assim. Jogue.',
+        },
+        e10: {
+          say: 'E agora o lance em torno do qual gira a armadilha toda: bispo em b4, xeque.',
+          instruction: 'Jogue o bispo de f8 para b4',
+        },
+        e11: {
+          say: 'As brancas têm que interpor a dama. Capture-a.',
+          instruction: 'Capture a dama em d2',
+        },
+        e12: {
+          say: 'E você recupera o bispo acampado na sua casa d8.',
+          instruction: 'Capture em d8 com o rei',
+        },
+        e13: {
+          say: 'Faça as contas: você deu uma dama e um bispo, recuperou uma dama, um cavalo e um bispo. Uma peça a mais, e a partida está ganha. Guarde a lição geral: uma cravada contra a dama não proíbe o lance, ela exige cálculo.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'A armadilha Kieninger',
+        summary:
+          'Um mate sufocado no lance oito, em plena abertura, porque um peão capturado no flanco abre uma coluna que ninguém tinha olhado.',
+        opening: 'Gambito Budapeste',
+        risk: 'Um peão',
+        theme: 'Mate sufocado',
+        caution:
+          'O Budapeste entrega um peão no segundo lance e nem sempre o recupera. Contra uma defesa correta você joga uma posição um pouco pior.',
+        e1: {
+          say: 'O Gambito Budapeste, e o mate de abertura mais bonito que existe. Você joga com as pretas.',
+        },
+        e2: {
+          say: 'Primeiro, cavalo em f6.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e3: {
+          say: 'E agora o gambito: e5. Você oferece um peão para ativar suas peças.',
+          instruction: 'Jogue e5',
+        },
+        e4: {
+          say: 'Cavalo em g4. Ele volta para buscar o peão de e5.',
+          instruction: 'Jogue o cavalo de f6 para g4',
+        },
+        e5: {
+          say: 'As brancas defendem o peão. Traga um segundo atacante.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e6: {
+          say: 'Bispo em b4, xeque. Não é um lance à toa: vai obrigar as brancas a cobrir com o cavalo de b1.',
+          instruction: 'Jogue o bispo em b4',
+        },
+        e7: {
+          say: 'Dama em e7. Ela ocupa a coluna e. Lembre-se dessa coluna, o mate todo está ali.',
+          instruction: 'Jogue a dama em e7',
+        },
+        e8: {
+          say: 'As brancas atacam seu bispo com a3. Um lance natural, e é o erro: elas se ocupam do flanco enquanto o rei delas ainda está no centro.',
+        },
+        e9: {
+          say: 'Ignore o bispo. Retome o peão de e5 com o cavalo de g4.',
+          instruction: 'Capture em e5 com o cavalo de g4',
+          hint: 'Quem captura é o cavalo de g4, não o de c6.',
+        },
+        e10: {
+          say: 'As brancas capturam o bispo. Agora: cavalo em d3. Xeque-mate.',
+          instruction: 'Jogue o cavalo de e5 para d3',
+          hint: 'O cavalo de e5 salta para d3. Olhe a coluna e antes de duvidar.',
+        },
+        e11: {
+          say: 'Mate sufocado. O rei não tem casa: a dama, o bispo e o cavalo dele o cercam. E o peão de e2 não pode capturar o cavalo, porque sair de e2 abriria a coluna para a sua dama em e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'A armadilha Lasker',
+        summary:
+          'A única armadilha de abertura em que promover a dama perde e promover a cavalo ganha. Uma subpromoção, no lance sete.',
+        opening: 'Gambito da Dama Recusado, Contragambito Albin',
+        risk: 'Um peão',
+        theme: 'Subpromoção',
+        caution:
+          'O Albin é um gambito: você dá um peão sem garantia. A armadilha só dispara se as brancas jogarem o natural Bd2 no lance cinco.',
+        e1: {
+          say: 'O Contragambito Albin. Você joga com as pretas, e vai acabar promovendo um peão a cavalo, não a dama.',
+        },
+        e2: {
+          say: 'Responda d5.',
+          instruction: 'Jogue d5',
+        },
+        e3: {
+          say: 'E o Albin: e5.',
+          instruction: 'Jogue e5',
+        },
+        e4: {
+          say: 'Avance o peão d para d4. Ali vai ser muito difícil desalojá-lo.',
+          instruction: 'Jogue d4',
+        },
+        e5: {
+          say: 'As brancas jogam e3 para se livrar do peão de d4. É o erro da armadilha: o lance abre uma diagonal para o rei delas.',
+        },
+        e6: {
+          say: 'Bispo em b4, xeque.',
+          instruction: 'Jogue o bispo em b4',
+        },
+        e7: {
+          say: 'Capture em e3 com seu peão de d4.',
+          instruction: 'Capture em e3',
+        },
+        e8: {
+          say: 'As brancas capturam seu bispo e acham que estão bem. Enquanto isso, seu peão de e3 está a duas casas da promoção, e f2 só é guardada pelo rei.',
+        },
+        e9: {
+          say: 'Capture em f2, xeque.',
+          instruction: 'Capture em f2 com o peão de e3',
+        },
+        e10: {
+          say: 'E agora o lance de que trata esta lição: capture o cavalo em g1 e promova a **cavalo**. Com xeque.',
+          instruction: 'Capture em g1 e promova a cavalo',
+          hint: 'Na casa g1 está o cavalo branco. Escolha o cavalo na promoção, não a dama.',
+        },
+        e11: {
+          say: 'A torre retoma. Bispo em g4, xeque, e a dama branca está perdida.',
+          instruction: 'Jogue o bispo em g4',
+        },
+        e12: {
+          say: 'O rei está em xeque pela diagonal e, faça o que fizer, o bispo captura a dama em d1. Promover a dama também teria dado xeque, mas as brancas a teriam capturado, e não sobraria nada. É a única subpromoção de abertura que você precisa conhecer.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'A Arca de Noé',
+        summary:
+          'Três peões pretos avançam, e o bispo branco fica sem uma única casa. A armadilha mais antiga da Espanhola.',
+        opening: 'Abertura Espanhola',
+        risk: 'Nada',
         theme: 'Peça presa',
+        caution:
+          'Ela precisa que o bispo branco recue para b3 e que seus peões a e b avancem sem contrajogo. Isso não acontece contra todo mundo.',
+        e1: {
+          say: 'A Abertura Espanhola. Você joga com as pretas, e vai trancar o bispo branco com peões. Chama-se Arca de Noé porque a armadilha é tão velha quanto o dilúvio.',
+        },
+        e2: {
+          say: 'Responda e5.',
+          instruction: 'Jogue e5',
+        },
+        e3: {
+          say: 'Defenda seu peão.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e4: {
+          say: 'O bispo de b5 ataca o defensor de e5. Expulse-o com a6.',
+          instruction: 'Jogue a6',
+        },
+        e5: {
+          say: 'Apoie seu peão de e5 uma segunda vez.',
+          instruction: 'Jogue d6',
+        },
+        e6: {
+          say: 'As brancas abrem o centro. Responda b5: já faltam casas para o bispo.',
+          instruction: 'Jogue b5',
+        },
+        e7: {
+          say: 'O bispo se abriga em b3. Olhe as casas de fuga dele: a2 e c2 estão ocupadas pelos próprios peões, a4 e c4 vão ser controladas pelos seus. Não lhe resta nada.',
+        },
+        e8: {
+          say: 'Troque no centro: o cavalo captura d4.',
+          instruction: 'Capture em d4 com o cavalo',
+        },
+        e9: {
+          say: 'Retome com seu peão.',
+          instruction: 'Capture em d4 com o peão de e5',
+        },
+        e10: {
+          say: 'Aí está o erro: a dama retoma em d4 em vez de cuidar do bispo. Agora você a persegue, e cada lance que a expulsa leva seus peões na direção do bispo.',
+        },
+        e11: {
+          say: 'Peão em c5: ele ataca a dama.',
+          instruction: 'Jogue c5',
+        },
+        e12: {
+          say: 'Bispo em e6: você a expulsa de novo, e se desenvolve ao mesmo tempo.',
+          instruction: 'Jogue o bispo em e6',
+        },
+        e13: {
+          say: 'Cubra o xeque com seu bispo.',
+          instruction: 'Jogue o bispo em d7',
+        },
+        e14: {
+          say: 'E o último peão: c4. O bispo de b3 caiu na rede.',
+          instruction: 'Jogue c4',
+        },
+        e15: {
+          say: 'O bispo não tem casa: os próprios peões bloqueiam a2 e c2, os seus controlam a4 e c4. Ele cai no próximo lance. Guarde o mecanismo mais do que a ordem dos lances: peões podem prender uma peça, e um bispo que recua para um flanco muitas vezes já está perdido.',
+        },
+      },
+      'piege-englund': {
+        title: 'A armadilha Englund',
+        summary:
+          'Você dá um peão no primeiro lance e, se as brancas desenvolvem o bispo naturalmente, levam mate no lance oito.',
+        opening: 'Gambito Englund',
+        risk: 'Um peão',
+        theme: 'Mate do corredor',
+        caution:
+          'Esta armadilha custa um peão na hora, e quem joga bem não o devolve. Se vier Cc3 no lance seis, você tem uma posição pior e nada em troca. Guarde-a para partidas rápidas.',
+        e1: {
+          say: 'As brancas abrem com d4. O Gambito Englund responde oferecendo um peão logo de cara, e armando uma armadilha que termina em mate.',
+        },
+        e2: {
+          say: 'Avance e5. As brancas vão capturar, e é exatamente o que queremos.',
+          instruction: 'Jogue e5',
+        },
+        e3: {
+          say: 'O peão se foi. Não vamos recuperá-lo: vamos atacar. Cavalo em c6, contra o peão de e5.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e4: {
+          say: 'As brancas defendem com o cavalo em f3. Acrescente outro atacante: dama em e7.',
+          instruction: 'Jogue a dama em e7',
+        },
+        e5: {
+          say: 'Elas defendem de novo com o bispo em f4. Agora a dama golpeia em b4: xeque, e atinge ao mesmo tempo o bispo de f4 e o peão de b2.',
+          instruction: 'Jogue a dama em b4, com xeque',
+        },
+        e6: {
+          say: 'Elas cobrem com o bispo em d2. Capture o peão de b2: sua dama entra no campo delas.',
+          instruction: 'Capture em b2 com a dama',
+        },
+        e7: {
+          say: 'Aqui está o erro. O bispo vem para c3 para atacar sua dama e fechar a coluna. Parece forte. Perde.',
+        },
+        e8: {
+          say: 'Bispo em b4. Você crava o bispo de c3 contra o rei: ele não pode se mexer, e sua dama está segura.',
+          instruction: 'Jogue o bispo em b4',
+          hint: 'O bispo de f8 sai para b4, na diagonal que leva ao rei branco em e1.',
+        },
+        e9: {
+          say: 'Elas defendem o bispo com a dama. Capture-o mesmo assim.',
+          instruction: 'Capture em c3 com o bispo',
+        },
+        e10: {
+          say: 'Elas retomam com a dama, e a casa c1 fica vazia. Dama em c1: xeque-mate.',
+          instruction: 'Jogue a dama em c1',
+          hint: 'A primeira fileira das brancas está bloqueada pelo próprio cavalo em b1. A torre de a1 não pode socorrer.',
+        },
+        e11: {
+          say: 'Veja por que é mate: o cavalo de b1 nunca se moveu, e impede a própria torre de a1 de chegar a c1. O rei não tem fuga nem defensor. Um mate do corredor, em oito lances.',
+        },
+        e12: {
+          say: 'Agora você joga com as brancas, com a dama preta em b2. O bispo em c3 perde. Há um lance que segura.',
+        },
+        e13: {
+          say: 'Cavalo em c3. Ele tapa a diagonal como o bispo, mas não pode ser cravado contra o rei do mesmo jeito fatal.',
+          instruction: 'Jogue o cavalo em c3',
+          hint: 'Uma peça menor precisa ir para c3. Não é a que você pensa.',
+        },
+        e14: {
+          say: 'O bispo vem para b4 do mesmo jeito, mas a cravada não é mais fatal: sua torre de a1 guarda a primeira fileira e sua dama não está encurralada. Você segue com um peão a mais. A lição geral: quando oferecem um peão muito cedo, o perigo não é o peão, é a peça que convidam você a mexer.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'A vara de pescar',
+        summary:
+          'Você pendura um cavalo em g4 como isca, acrescenta o peão em h5, e quem morde leva mate pela coluna h.',
+        opening: 'Abertura Espanhola',
+        risk: 'Um cavalo',
+        theme: 'Coluna aberta sobre o rei rocado',
+        caution:
+          'Se as brancas não capturam o cavalo, você tem um cavalo pendurado e um peão h avançado por nada. A armadilha só funciona contra quem captura por reflexo.',
+        e1: {
+          say: 'A vara de pescar: um cavalo plantado em g4 é a isca, e o peão de h5 é a linha. Quem morde abre a coluna h para o próprio rei.',
+        },
+        e2: {
+          say: 'Começamos com uma Espanhola perfeitamente normal. Responda no centro.',
+          instruction: 'Jogue e5',
+        },
+        e3: {
+          say: 'Defenda seu peão com o cavalo.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e4: {
+          say: 'O bispo vem para b5. Desenvolva o cavalo do rei.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e5: {
+          say: 'As brancas rocam. Agora a isca: cavalo em g4. Ele não ameaça quase nada, e pode ser atacado.',
+          instruction: 'Jogue o cavalo em g4',
+        },
+        e6: {
+          say: 'O peão de h3 ataca seu cavalo. O normal seria recuar. Você vai deixá-lo ali.',
+        },
+        e7: {
+          say: 'Avance h5. Você defende o cavalo uma vez e, principalmente, prepara a abertura da coluna h.',
+          instruction: 'Jogue h5',
+          hint: 'O peão de h7 avança duas casas. O cavalo fica onde está.',
+        },
+        e8: {
+          say: 'Capturaram o cavalo. Retome com o peão h: a coluna h se abre, e sua torre de h8 já olha para o rei delas.',
+          instruction: 'Capture em g4 com o peão h',
+        },
+        e9: {
+          say: 'O cavalo branco recua para e1 para cobrir h4. Leve a dama para h4 mesmo assim.',
+          instruction: 'Jogue a dama em h4',
+        },
+        e10: {
+          say: 'As brancas jogam f3 para expulsar seu peão. Avance para g3: ele ataca h2, a casa que sua dama quer.',
+          instruction: 'Jogue g3',
+          hint: 'O peão de g4 avança uma casa. Ele não captura nada: defende.',
+        },
+        e11: {
+          say: 'Dama em h2. O peão de g3 a defende, o rei não pode capturar e não tem casa. Mate.',
+          instruction: 'Jogue a dama em h2',
+        },
+        e12: {
+          say: 'O mecanismo vale muito além desta armadilha: um peão que defende a casa onde a dama pousa transforma um xeque comum em mate. Aqui é o peão de g3, e ele veio de um cavalo entregue três lances antes.',
+        },
+        e13: {
+          say: 'Você joga com as brancas. O cavalo de g4 está atacado, e h5 o defende. Capturá-lo abre a sua própria coluna h. Não capture.',
+        },
+        e14: {
+          say: 'Jogue d4, no centro. Você ignora a isca e abre sua posição: sempre a resposta certa a um ataque prematuro no flanco.',
+          instruction: 'Jogue d4',
+          hint: 'Responda a um ataque de flanco com um lance no centro.',
+        },
+        e15: {
+          say: 'O cavalo vai caçar em f2, mas é só um peão, e sua posição é sadia. Guarde a regra: a um ataque de flanco se responde no centro. Vale nos dois sentidos.',
+        },
+      },
+      'piege-damiano': {
+        title: 'A Defesa Damiano',
+        summary:
+          'As pretas defendem o peão com f6. Você entrega um cavalo e recupera uma torre quatro lances depois.',
+        opening: 'Jogo aberto',
+        risk: 'Nada',
+        theme: 'Rei sem casa de fuga',
+        caution:
+          'Não é uma armadilha que você arma: é uma punição que precisa saber aplicar quando aparece. f6 é um lance ruim, não uma isca.',
+        e1: {
+          say: 'A Defesa Damiano não é uma defesa, é um erro. Mas é tão comum abaixo de 1000 que é preciso saber puni-la.',
+        },
+        e2: {
+          say: 'Peão do rei.',
+          instruction: 'Jogue e4',
+        },
+        e3: {
+          say: 'Cavalo em f3, atacando e5.',
+          instruction: 'Jogue o cavalo em f3',
+        },
+        e4: {
+          say: 'E aí está f6. As pretas defendem o peão com o único lance que tira f6 do próprio rei e abre a diagonal da sua dama para e8.',
+        },
+        e5: {
+          say: 'Capture em e5 com o cavalo. Você o entrega, e sabe por quê.',
+          instruction: 'Capture em e5 com o cavalo',
+          hint: 'O cavalo de f3 captura o peão de e5. Sim, ele é retomado na hora.',
+        },
+        e6: {
+          say: 'Retomaram. Dama em h5, xeque. O rei não tem casa: f6 está ocupada pelo próprio peão.',
+          instruction: 'Jogue a dama em h5, com xeque',
+        },
+        e7: {
+          say: 'As pretas cobrem com g6. Capture o peão de e5 com xeque, e olhe a diagonal: sua dama agora mira a torre de h8.',
+          instruction: 'Capture em e5 com a dama',
+        },
+        e8: {
+          say: 'Elas cobrem o xeque com a dama. Capture a torre.',
+          instruction: 'Capture em h8 com a dama',
+          hint: 'A dama de e5 passa por f6 e g7 até h8.',
+        },
+        e9: {
+          say: 'Faça as contas: você deu um cavalo, pegou dois peões e uma torre. É um ganho claro, e a posição preta está em ruínas.',
+        },
+        e10: {
+          say: 'Agora você joga com as pretas, e o cavalo acabou de capturar em e5. Retomar com o peão perde. Há um lance que segura.',
+        },
+        e11: {
+          say: 'Dama em e7. Você não retoma: ataca o cavalo, cravando-o contra o peão de e4, e mantém seu rei coberto.',
+          instruction: 'Jogue a dama em e7',
+          hint: 'Não capture o cavalo. Ataque-o.',
+        },
+        e12: {
+          say: 'O cavalo tem que sair, e depois você ganha o peão de e4. Você ainda está um pouco pior, mas está em pé. A lição: quando dão uma peça de presente perto do seu rei, calcule primeiro o que acontece se você não capturar.',
+        },
+      },
+      'piege-petroff': {
+        title: 'A armadilha da Petrov',
+        summary:
+          'As pretas copiam seus lances uma vez a mais. Um xeque descoberto, e a dama delas cai.',
+        opening: 'Defesa Petrov',
+        risk: 'Nada',
+        theme: 'Xeque descoberto',
+        caution:
+          'As pretas têm uma defesa simples e conhecida. Não conte com isso contra quem joga a Petrov de verdade: é uma armadilha contra a imitação, não contra a teoria.',
+        e1: {
+          say: 'A Petrov: as pretas respondem a um cavalo com um cavalo. A ideia é boa, mas copiar um lance a mais custa a dama.',
+        },
+        e2: {
+          say: 'Peão do rei.',
+          instruction: 'Jogue e4',
+        },
+        e3: {
+          say: 'Cavalo em f3. A resposta é cavalo em f6: as pretas não defendem o peão delas, atacam o seu.',
+          instruction: 'Jogue o cavalo em f3',
+        },
+        e4: {
+          say: 'Capture em e5. A tentação vai ser retomar simetricamente.',
+          instruction: 'Capture em e5 com o cavalo',
+        },
+        e5: {
+          say: 'E capturaram em e4. É o erro clássico: os dois cavalos estão no centro, mas é a sua vez.',
+        },
+        e6: {
+          say: 'Dama em e2. Ela fica na coluna do rei preto, com seu próprio cavalo no meio, que é exatamente o que você quer.',
+          instruction: 'Jogue a dama em e2',
+          hint: 'Alinhe sua dama com o rei preto na coluna e.',
+        },
+        e7: {
+          say: 'O cavalo preto recua para f6. Agora a única coisa entre a sua dama e o rei preto é seu cavalo de e5. Se ele sair, é xeque.',
+        },
+        e8: {
+          say: 'Cavalo em c6. Xeque descoberto, e ao chegar o cavalo ataca a dama preta.',
+          instruction: 'Jogue o cavalo em c6',
+          hint: 'O cavalo de e5 sai atacando a dama de d8 e descobre o xeque da sua dama.',
+        },
+        e9: {
+          say: 'As pretas têm que responder ao xeque. A dama continua pendurada.',
+          instruction: 'Capture a dama em d8',
+        },
+        e10: {
+          say: 'Uma dama por um cavalo. O mecanismo para guardar: uma peça que sai descobrindo xeque pode ir a qualquer lugar, até para uma casa defendida.',
+        },
+        e11: {
+          say: 'Você joga com as pretas. Seu cavalo está em e4, a dama branca em e2, e seu rei está atrás. Recuar o cavalo perde a dama.',
+        },
+        e12: {
+          say: 'Dama em e7. Você põe a dama na frente do rei: agora, se o cavalo branco sair, não há descoberta sobre o rei, só uma troca de damas.',
+          instruction: 'Jogue a dama em e7',
+          hint: 'Não mexa o cavalo. Proteja a coluna e de outro jeito.',
+        },
+        e13: {
+          say: 'As brancas têm que recuar, você recupera o peão, e a partida está igual. Guarde: quando uma dama distante crava sua peça, a resposta costuma ser interpor a sua própria dama, não fugir.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'A armadilha Mortimer',
+        summary:
+          'Você recua de propósito um cavalo desenvolvido para oferecer um peão. Quem o captura perde uma peça.',
+        opening: 'Abertura Espanhola',
+        risk: 'Um peão e um tempo',
+        theme: 'Ataque duplo com xeque',
+        caution:
+          'Recuar o cavalo para e7 é objetivamente um lance ruim: você perde um tempo e bloqueia o próprio bispo. Se as brancas recusam, você simplesmente está pior.',
+        e1: {
+          say: 'A armadilha Mortimer pede um lance feio: recuar um cavalo desenvolvido, para oferecer um peão que não pode ser capturado.',
+        },
+        e2: {
+          say: 'Uma Espanhola normal. Responda no centro.',
+          instruction: 'Jogue e5',
+        },
+        e3: {
+          say: 'Defenda seu peão.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e4: {
+          say: 'Bispo em b5. Desenvolva o cavalo do rei.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e5: {
+          say: 'As brancas jogam d3, tranquilamente. Olhe bem: a casa d2 agora está vazia, e a diagonal a5-e1 vai até o rei delas. A armadilha inteira está bem ali.',
+        },
+        e6: {
+          say: 'Recue seu cavalo de c6 para e7. Você larga o peão de e5. É de propósito.',
+          instruction: 'Jogue o cavalo de c6 para e7',
+          hint: 'O cavalo que recua é o de c6, não o de f6.',
+        },
+        e7: {
+          say: 'Capturaram o peão. Jogue c6: você ataca o bispo delas e, principalmente, libera a casa a5 para a sua dama.',
+          instruction: 'Jogue c6',
+          hint: 'O peão de c7 avança uma casa e ataca o bispo de b5.',
+        },
+        e8: {
+          say: 'O bispo recua para c4, e b5 fica livre. Dama em a5: xeque, e ela olha para o cavalo de e5 pela quinta fileira.',
+          instruction: 'Jogue a dama em a5, com xeque',
+        },
+        e9: {
+          say: 'As brancas cobrem com o cavalo em c3. Capture o cavalo de e5.',
+          instruction: 'Capture em e5 com a dama',
+        },
+        e10: {
+          say: 'Uma peça por um peão. O lance que torna tudo possível é o d3 delas: sem ele, a5 não era xeque, e a armadilha não existia.',
+        },
+        e11: {
+          say: 'Você joga com as brancas. O cavalo preto acabou de recuar para e7 e o peão de e5 está de graça. Não capture.',
+        },
+        e12: {
+          say: 'Roque. Você ignora o peão envenenado e põe o rei em segurança: o que as pretas acabaram de dar é um tempo, não um peão.',
+          instruction: 'Faça o roque pequeno',
+          hint: 'O peão de e5 é isca. Jogue o lance mais sadio da posição.',
+        },
+        e13: {
+          say: 'Seu rei está seguro, o cavalo preto perdeu dois lances, e o peão de e5 vai cair mais tarde em boas condições. A regra: um peão oferecido por um lance que parece ruim quase sempre está envenenado.',
+        },
+      },
+      'piege-siberien': {
+        title: 'A armadilha siberiana',
+        summary:
+          'Contra o Gambito Smith-Morra, sua dama e um cavalo se encontram em h2. O mate chega no lance dez.',
+        opening: 'Siciliana, Gambito Smith-Morra',
+        risk: 'Nada: você já tem um peão a mais',
+        theme: 'Mate de dama apoiada',
+        caution:
+          'A armadilha só dispara se as brancas jogarem h3 no lance nove. Quem conhece o Smith-Morra joga g3, e você não ganha nada, mas fica com o peão.',
+        e1: {
+          say: 'O Gambito Smith-Morra: as brancas dão um peão por desenvolvimento. A armadilha siberiana é a punição para quem joga sem conhecer.',
+        },
+        e2: {
+          say: 'A Siciliana.',
+          instruction: 'Jogue c5',
+        },
+        e3: {
+          say: 'As brancas avançam d4. Capture.',
+          instruction: 'Capture em d4 com o peão c',
+        },
+        e4: {
+          say: 'E aí está o gambito: c3, oferecendo um segundo peão para abrir linhas. Aceitamos.',
+        },
+        e5: {
+          say: 'Capture em c3.',
+          instruction: 'Capture em c3 com o peão d',
+        },
+        e6: {
+          say: 'Elas retomam com o cavalo. Desenvolva o seu.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e7: {
+          say: 'Jogue e6. Sólido, e libera o bispo do rei.',
+          instruction: 'Jogue e6',
+        },
+        e8: {
+          say: 'O bispo delas chega a c4. Dama em c7: ela fica na diagonal que vai direto a h2, atrás do futuro rei rocado.',
+          instruction: 'Jogue a dama em c7',
+          hint: 'A dama sai para c7, na diagonal c7-h2.',
+        },
+        e9: {
+          say: 'Elas rocam. Desenvolva o cavalo do rei.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e10: {
+          say: 'Dama em e2 para as brancas. Agora a isca: cavalo em g4. Ele defende a casa h2, aonde sua dama quer ir.',
+          instruction: 'Jogue o cavalo em g4',
+          hint: 'O cavalo de f6 salta para g4. Olhe qual casa ele defende ao chegar.',
+        },
+        e11: {
+          say: 'Elas jogam h3 para expulsá-lo. É o erro: o peão sai de h2, e sua dama só precisa pousar ali, desde que você ganhe um tempo.',
+        },
+        e12: {
+          say: 'Cavalo em d4. Você não recua: ataca a dama delas e ganha exatamente o tempo de que precisa.',
+          instruction: 'Jogue o cavalo de c6 para d4',
+          hint: 'O cavalo de c6 salta para d4 e ataca a dama de e2.',
+        },
+        e13: {
+          say: 'Capturaram seu cavalo. Dama em h2: o cavalo de g4 a defende, o rei não pode capturar. Mate.',
+          instruction: 'Jogue a dama em h2',
+        },
+        e14: {
+          say: 'Bastam duas peças, se uma defende a casa onde a outra pousa. É o padrão mais lucrativo do xadrez, e você vai vê-lo em toda parte.',
+        },
+        e15: {
+          say: 'Você joga com as brancas. O cavalo preto acabou de cair em g4 e a dama preta mira h2. h3 perde na hora.',
+        },
+        e16: {
+          say: 'Jogue g3. O peão entra na diagonal c7-h2: a dama fica sem caminho, e a armadilha deixa de existir.',
+          instruction: 'Jogue g3',
+          hint: 'Não expulse o cavalo. Corte a diagonal da dama.',
+        },
+        e17: {
+          say: 'A ameaça morreu e você pode seguir com seu gambito. Guarde a resposta geral: contra uma bateria de dama e peça, fechar a linha é melhor do que perseguir a peça.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'A armadilha da Francesa do Avanço',
+        summary:
+          'Você ataca o peão de d4 três vezes. Se as brancas desenvolvem o bispo em d3, a cadeia desmorona e você ganha um peão.',
+        opening: 'Defesa Francesa, Variante do Avanço',
+        risk: 'Nada',
+        theme: 'Defensor sobrecarregado',
+        caution:
+          'Esta armadilha ganha um peão, não uma peça. Em compensação aparece o tempo todo, e o lance perdedor Bd3 é perfeitamente natural.',
+        e1: {
+          say: 'A Francesa do Avanço. As brancas trancam o centro, e a partida inteira gira em torno de um único peão: o de d4.',
+        },
+        e2: {
+          say: 'A Francesa começa com e6.',
+          instruction: 'Jogue e6',
+        },
+        e3: {
+          say: 'E d5, contestando o centro.',
+          instruction: 'Jogue d5',
+        },
+        e4: {
+          say: 'Elas avançam e5 e fecham o centro. O peão de e5 é defendido por d4, e d4 é o verdadeiro alvo da variante toda.',
+        },
+        e5: {
+          say: 'Ataque a base: c5.',
+          instruction: 'Jogue c5',
+        },
+        e6: {
+          say: 'Elas defendem com c3. Acrescente um atacante: cavalo em c6.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e7: {
+          say: 'E o terceiro: dama em b6. O peão de d4 está atacado três vezes e defendido duas.',
+          instruction: 'Jogue a dama em b6',
+          hint: 'A dama sai para b6, na diagonal que aponta para d4 e f2.',
+        },
+        e8: {
+          say: 'Aqui está o erro: bispo em d3. Parece desenvolvimento, mas tira a casa do cavalo de b1 e não defende nada em d4.',
+        },
+        e9: {
+          say: 'Capture em d4.',
+          instruction: 'Capture em d4 com o peão c',
+        },
+        e10: {
+          say: 'Elas retomam com o peão c. Capture de novo, com o cavalo.',
+          instruction: 'Capture em d4 com o cavalo',
+          hint: 'O cavalo de c6 captura em d4, mesmo sendo retomado na hora.',
+        },
+        e11: {
+          say: 'E você retoma com a dama. Ela pousa em d4 e de passagem ataca o bispo de d3.',
+          instruction: 'Capture em d4 com a dama',
+        },
+        e12: {
+          say: 'Um peão limpo, e o bispo delas ainda precisa sair. O mecanismo: conte os atacantes e os defensores de um peão, e golpeie assim que a conta pender.',
+        },
+        e13: {
+          say: 'Você joga com as brancas. O peão de d4 está atacado três vezes. Bd3 perde um peão. Ache o lance que mantém a conta.',
+        },
+        e14: {
+          say: 'Bispo em e2. Modesto, mas deixa d3 para o cavalo e não tira nenhum defensor de d4.',
+          instruction: 'Jogue o bispo em e2',
+          hint: 'O bispo de f1 sai, mas não para a casa que parece mais ativa.',
+        },
+        e15: {
+          say: 'A conta fecha e a posição continua jogável. Guarde: em uma estrutura fechada, a casa mais ativa nem sempre é a certa, quem decide é o número de defensores.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'A armadilha do Gambito da Dama Aceito',
+        summary:
+          'As pretas capturam seu peão de c4 e tentam mantê-lo com b5. Dois lances depois você captura a torre delas.',
+        opening: 'Gambito da Dama Aceito',
+        risk: 'Um peão',
+        theme: 'Grande diagonal aberta',
+        caution:
+          'A armadilha só dispara se as pretas jogarem b5 e depois retomarem em b5 com o peão c. Quem joga certo devolve o peão, e nada acontece.',
+        e1: {
+          say: 'O Gambito da Dama: você oferece o peão de c4. Capturá-lo é perfeitamente jogável, tentar mantê-lo não é.',
+        },
+        e2: {
+          say: 'Começamos com d4.',
+          instruction: 'Jogue d4',
+        },
+        e3: {
+          say: 'E c4, o gambito. Elas capturam.',
+          instruction: 'Jogue c4',
+        },
+        e4: {
+          say: 'Jogue e3, com calma. Você prepara a recuperação do peão com o bispo, e espera para ver se tentam segurá-lo.',
+          instruction: 'Jogue e3',
+          hint: 'Um lance modesto de peão que abre a diagonal do bispo de f1.',
+        },
+        e5: {
+          say: 'E aí está b5. As pretas querem ficar com o peão a todo custo. Veja o que isso acabou de fazer: a casa b7 está vazia, e a grande diagonal vai até a torre de a8.',
+        },
+        e6: {
+          say: 'a4. Você ataca a cadeia pela base.',
+          instruction: 'Jogue a4',
+        },
+        e7: {
+          say: 'Elas defendem com c6. Capture em b5.',
+          instruction: 'Capture em b5 com o peão a',
+        },
+        e8: {
+          say: 'Elas retomam com o peão c, e esse é o erro decisivo. Agora a casa c6 também está vazia: a diagonal f3-a8 está completamente livre.',
+        },
+        e9: {
+          say: 'Dama em f3. Ela olha para a torre de a8 de um lado ao outro do tabuleiro.',
+          instruction: 'Jogue a dama em f3',
+          hint: 'A dama sai para f3, na diagonal que passa por e4, d5, c6 e b7.',
+        },
+        e10: {
+          say: 'Elas cobrem com o cavalo em c6, mas nada o defende. Capture-o com xeque.',
+          instruction: 'Capture em c6 com a dama',
+        },
+        e11: {
+          say: 'Elas cobrem com o bispo em d7. Capture a torre.',
+          instruction: 'Capture em a8 com a dama',
+        },
+        e12: {
+          say: 'Uma torre por um peão. A lição vale para todo gambito: o problema não é o peão que você capturou, é a série de lances de peão que você inventa para mantê-lo.',
+        },
+        e13: {
+          say: 'Você joga com as pretas, tem o peão de c4, e as brancas jogam a4. Defender com c6 vai abrir a diagonal. Há coisa muito melhor.',
+        },
+        e14: {
+          say: 'Jogue e6. Você solta o peão e se desenvolve: é assim que o Gambito da Dama Aceito sempre foi jogado.',
+          instruction: 'Jogue e6',
+          hint: 'Pare de defender o peão. Abra o bispo do rei.',
+        },
+        e15: {
+          say: 'Elas recuperam o peão, você tem uma posição sadia, e sua torre de a8 continua lá. Um peão devolvido na hora certa vale mais do que um mantido na hora errada.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'A armadilha da Escocesa',
+        summary:
+          'As brancas trocam em c6 cedo demais. Sua dama atinge ao mesmo tempo f2 e o cavalo, e você sai com um peão a mais e o rei delas preso no meio.',
+        opening: 'Abertura Escocesa',
+        risk: 'Nada',
+        theme: 'Ataque duplo de dama',
+        caution:
+          'Esta armadilha ganha um peão e o direito de roque delas, não uma peça. As brancas têm uma defesa melhor que a mostrada aqui: o ganho é modesto, mas real.',
+        e1: {
+          say: 'A Escocesa abre o centro muito cedo. Isso dá jogo aos dois lados, e deixa uma casa frágil: f2.',
+        },
+        e2: {
+          say: 'Responda no centro.',
+          instruction: 'Jogue e5',
+        },
+        e3: {
+          say: 'Defenda seu peão.',
+          instruction: 'Jogue o cavalo em c6',
+        },
+        e4: {
+          say: 'Elas avançam d4, a Escocesa. Capture.',
+          instruction: 'Capture em d4 com o peão e',
+        },
+        e5: {
+          say: 'Elas retomam com o cavalo. Bispo em c5: ele sai mirando f2, a casa mais fraca do campo delas.',
+          instruction: 'Jogue o bispo em c5',
+        },
+        e6: {
+          say: 'E aqui está o erro: elas trocam em c6. Parece inofensivo, mas abandona a defesa de f2 e deixa um cavalo sem proteção.',
+        },
+        e7: {
+          say: 'Dama em f6. Ela ataca f2 e o cavalo de c6 em um só lance.',
+          instruction: 'Jogue a dama em f6',
+          hint: 'A dama sai para f6: olhe a coluna f e a sexta fileira.',
+        },
+        e8: {
+          say: 'Elas defendem f2 com a dama em d2. O cavalo de c6 agora está totalmente sem defesa, mas há algo melhor do que capturá-lo.',
+        },
+        e9: {
+          say: 'Capture em f2 com xeque. Você entrega sua dama, e sabe o que recebe de volta.',
+          instruction: 'Capture em f2 com a dama, com xeque',
+          hint: 'Conte as peças que vão cair antes de julgar o lance.',
+        },
+        e10: {
+          say: 'Elas retomam. Bispo em f2, xeque de novo, e desta vez você leva a dama delas.',
+          instruction: 'Capture em f2 com o bispo',
+        },
+        e11: {
+          say: 'O rei retoma. E agora você recupera o cavalo de c6.',
+          instruction: 'Capture em c6 com o peão d',
+        },
+        e12: {
+          say: 'Some: um peão a mais, e o rei delas no meio, sem nunca mais poder rocar. É pouco e é muito: neste nível, um rei que nunca roca costuma perder sozinho.',
+        },
+        e13: {
+          say: 'Você joga com as brancas, cavalo em d4, bispo preto em c5. Trocar em c6 dá um peão de graça. Desenvolva-se em vez disso.',
+        },
+        e14: {
+          say: 'Bispo em e3. Você defende seu cavalo de d4, reforça f2 indiretamente e oferece a troca do bispo que incomoda.',
+          instruction: 'Jogue o bispo em e3',
+          hint: 'Desenvolva o bispo da dama apoiando o cavalo de d4.',
+        },
+        e15: {
+          say: 'A dama preta vem para f6, mas f2 está guardada e nada está pendurado. Guarde: uma troca que “simplifica” muitas vezes é um tempo dado de presente, confira o que ela deixa de defender.',
+        },
+      },
+    },
+    repertoire: {
+      title: 'Entender as aberturas',
+      description:
+        'As seis aberturas que você mais vai encontrar, explicadas pelas ideias e não pelas variantes. O objetivo: saber o que fazer no lance 8, mesmo quando o outro lado não seguiu o livro.',
+      italienne: {
+        title: 'A Abertura Italiana',
+        summary: 'A mais antiga, a mais natural. Todas as peças rumo ao centro, sem desvios.',
+        e1: {
+          say: 'A Italiana é o desenvolvimento mais direto que existe. Peão no centro, cavalo, bispo. Três lances, três princípios respeitados.',
+        },
+        e2: {
+          say: 'Comece pelo peão do rei.',
+          instruction: 'Jogue e4',
+        },
+        e3: {
+          say: 'Cavalo em f3. Ele ataca o peão de e5 e mira o centro.',
+          instruction: 'Jogue o cavalo em f3',
+        },
+        e4: {
+          say: 'E agora o lance que dá nome à abertura: bispo em c4. Ele aponta para f7, a casa mais fraca do campo preto enquanto o rei não fez o roque.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal até c4.',
+        },
+        e5: {
+          say: 'Esta é a posição típica. Os dois lados têm um peão no centro, um cavalo e um bispo em jogo. É o Giuoco Piano, “o jogo tranquilo”.',
+        },
+        e6: {
+          say: 'A ideia das brancas daqui em diante: rocar, jogar c3 e d4 para montar um grande centro de peões. A das pretas: a mesma coisa espelhada, com c6 e d5.',
+        },
+        e7: {
+          say: 'A armadilha que você precisa conhecer: nunca jogue a dama em h5 esperando um mate rápido. As pretas defendem e perseguem a dama enquanto se desenvolvem. Você perde três tempos, elas ganham três.',
+        },
+      },
+      espagnole: {
+        title: 'A Abertura Espanhola',
+        summary: 'A abertura mais jogada no mais alto nível há cento e cinquenta anos.',
+        e1: {
+          say: 'O mesmo começo da Italiana, mas o bispo vai para b5 em vez de c4. Essa pequena mudança transforma a partida inteira.',
+        },
+        e2: {
+          say: 'Jogue o bispo em b5. Ele ataca o cavalo de c6, que defende o peão de e5.',
+          instruction: 'Jogue o bispo em b5',
+        },
+        e3: {
+          say: 'As pretas quase sempre respondem a6 para expulsar o bispo. É o lance de Morphy, e é uma pergunta: o bispo captura ou recua?',
+        },
+        e4: {
+          say: 'Capturar em c6 deixa as pretas com peões dobrados, mas com o par de bispos: é a Variante das Trocas, jogável e simples. Recuar para a4 mantém a tensão: é a linha principal, a que todos os campeões mundiais jogaram.',
+        },
+        e5: {
+          say: 'A ideia profunda da Espanhola: a ameaça contra c6 não é imediata, porque capturar logo o peão de e5 perde uma peça em d4. É uma pressão **de longo prazo** que incomoda as pretas por vinte lances.',
+        },
+        e6: {
+          say: 'Guarde principalmente isto: na Espanhola, as brancas jogam devagar. c3, d3, Cbd2, Cf1, Cg3: o cavalo dá a volta no tabuleiro inteiro para entrar no ataque. É a chamada manobra espanhola.',
+        },
+      },
+      sicilienne: {
+        title: 'A Defesa Siciliana',
+        summary: 'A resposta mais combativa a 1.e4. Desequilibrada desde o primeiro lance.',
+        e1: {
+          say: 'Contra 1.e4, a Siciliana responde c5. Não e5, que dá um jogo simétrico: c5, que cria um desequilíbrio imediato.',
+        },
+        e2: {
+          say: 'Jogue c5. Esse único lance abre a porta para milhares de variantes, mas a ideia por trás é sempre a mesma.',
+          instruction: 'Jogue o peão em c5',
+        },
+        e3: {
+          say: 'Por que c5 e não e5? Porque o peão c ataca d4 sem tapar a diagonal do bispo preto e, principalmente, porque depois da troca em d4 as pretas ficam com dois peões centrais contra um.',
+        },
+        e4: {
+          say: 'Depois de d4 cxd4, as brancas retomam com o cavalo. Veja a estrutura: as pretas trocaram um peão de flanco por um peão central. É um pequeno ganho permanente.',
+        },
+        e5: {
+          say: 'Em compensação, as brancas estão à frente no desenvolvimento e têm a coluna d aberta. A Siciliana é uma aposta: estrutura contra tempo.',
+        },
+        e6: {
+          say: 'As brancas costumam atacar na ala do rei, e as pretas na ala da dama, pela coluna c. São duas corridas paralelas, e é isso que deixa essas partidas tão afiadas.',
+        },
+        e7: {
+          say: 'Se você está começando, guarde só isto: jogue c5, d6, Cf6, Cc6, e6, depois Be7 e roque. É o esquema Scheveningen, e ele aguenta contra tudo.',
+        },
+      },
+      francaise: {
+        title: 'A Defesa Francesa',
+        summary: 'Sólida como uma rocha, com um único defeito… e um plano para corrigi-lo.',
+        e1: {
+          say: 'A Francesa responde e6 a 1.e4. Um lance modesto, que prepara d5 para contestar o centro de imediato.',
+        },
+        e2: {
+          say: 'Jogue e6. Um lance tranquilo, mas que prepara a verdadeira resposta no próximo.',
+          instruction: 'Jogue o peão em e6',
+        },
+        e3: {
+          say: 'E agora d5, o verdadeiro lance da Francesa: as pretas atacam de frente o centro branco.',
+          instruction: 'Jogue o peão em d5',
+        },
+        e4: {
+          say: 'A estrutura é muito sólida: dois peões que se defendem um ao outro. Mas ela tem um defeito famoso: o bispo das casas claras fica preso atrás dos próprios peões de e6 e d5.',
+        },
+        e5: {
+          say: 'É o chamado “bispo ruim da Francesa”. Todo o plano das pretas é achar uma saída para ele: com b6 e Ba6, ou avançando f6 para abrir a diagonal.',
+        },
+        e6: {
+          say: 'O outro plano das pretas, sistemático: atacar com c5 a base da cadeia de peões branca. Na Francesa, c5 aparece mais cedo ou mais tarde quase sempre.',
+        },
+      },
+      'gambit-dame': {
+        title: 'O Gambito da Dama',
+        summary:
+          'Um peão oferecido que na verdade não é oferecido. A abertura mais sólida depois de 1.d4.',
+        e1: {
+          say: 'Depois de 1.d4 d5, as brancas jogam c4. Chamam de gambito, mas é força de expressão: o peão não é realmente dado.',
+        },
+        e2: {
+          say: 'Jogue c4, atacando o peão de d5 pelo lado. É o Gambito da Dama.',
+          instruction: 'Jogue o peão em c4',
+        },
+        e3: {
+          say: 'Se as pretas capturam em c4, as brancas recuperam o peão sem esforço com e3 e depois Bxc4. Enquanto isso, terão ocupado o centro. Então capturar não é ganhar um peão, é ceder o centro.',
+        },
+        e4: {
+          say: 'A verdadeira pergunta para as pretas é: como defender d5? Com e6, é o Gambito da Dama Recusado, sólido, mas que prende o bispo. Com c6, é a Eslava, que mantém o bispo livre.',
+        },
+        e5: {
+          say: 'O plano das brancas em todas essas linhas é o mesmo: Cc3, Cf3, Bg5 para cravar, e3, Bd3, roque, e depois avançar e4 na hora certa para abrir o centro.',
+        },
+        e6: {
+          say: 'Guarde o princípio geral de 1.d4: essas partidas são mais lentas que as de 1.e4. Você manobra, melhora suas peças, e a vantagem se constrói em vinte lances em vez de dez.',
+        },
+      },
+      'est-indienne': {
+        title: 'A Defesa Índia do Rei',
+        summary: 'Deixar o centro para o outro lado… para destruí-lo melhor depois.',
+        e1: {
+          say: 'A Índia do Rei vira do avesso tudo o que aprendemos: as pretas deixam de propósito que as brancas ocupem o centro inteiro.',
+        },
+        e2: {
+          say: 'Primeiro, cavalo em f6.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e3: {
+          say: 'Depois g6, para preparar o fianqueto do bispo.',
+          instruction: 'Jogue o peão em g6',
+        },
+        e4: {
+          say: 'E o bispo em g7. Ele varre a grande diagonal, direto para o centro e a ala da dama branca.',
+          instruction: 'Jogue o bispo em g7',
+        },
+        e5: {
+          say: 'Esta é a ideia: o bispo de g7 e o cavalo de f6 pressionam o centro branco à distância. As pretas não o ocupam, elas o miram.',
+        },
+        e6: {
+          say: 'O plano clássico das pretas: rocar, jogar d6 e depois e5 para golpear o centro. Se as brancas fecham com d5, as pretas lançam f5, f4, g5 e atacam o rei. São algumas das partidas mais violentas do xadrez.',
+        },
+        e7: {
+          say: 'Cuidado: é uma abertura exigente. Ela pede que você espere enquanto o outro lado constrói, sem entrar em pânico. Só adote quando se sentir à vontade em posições fechadas.',
+        },
+      },
+    },
+    ouverture: {
+      title: 'Abrir bem',
+      description:
+        'Três princípios bastam para jogar direito os dez primeiros lances de qualquer partida, sem decorar uma única variante.',
+      'principes-ouverture': {
+        title: 'Os três princípios',
+        summary: 'Centro, desenvolvimento, segurança do rei. Todo o resto vem daí.',
+        e1: {
+          say: 'A abertura tem três objetivos, e só três. Ocupar o centro. Tirar as peças de casa. Colocar o rei em segurança. Se os seus dez primeiros lances servem a esses três fins, você está jogando bem.',
+        },
+        e2: {
+          say: 'Primeiro princípio: o centro. Avance um peão central duas casas. Jogue e4.',
+          instruction: 'Jogue o peão em e4',
+          hint: 'O peão de e2 avança duas casas.',
+        },
+        e3: {
+          say: 'Excelente. Esse peão controla d5 e f5, e libera a diagonal do seu bispo e a da sua dama. Um lance, três benefícios.',
+        },
+        e4: {
+          say: 'Segundo princípio: o desenvolvimento. Saia com uma peça menor em direção ao centro. O cavalo em f3 é o lance mais natural: ele já ataca o peão em e5.',
+          instruction: 'Jogue o cavalo em f3',
+          hint: 'O cavalo de g1 pula para f3.',
+        },
+        e5: {
+          say: 'Continue: saia com o bispo. Em c4 ele mira f7, o ponto mais fraco do lado das pretas no começo da partida.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal.',
+        },
+        e6: {
+          say: 'Terceiro princípio: a segurança. Suas duas peças da ala do rei já saíram, então você pode rocar. Faça isso agora.',
+          instruction: 'Faça o roque pequeno',
+          hint: 'Pegue o rei e coloque em g1.',
+        },
+        e7: {
+          say: 'Em quatro lances você tem um peão no centro, duas peças desenvolvidas e o rei em segurança. É uma abertura perfeita, e você não decorou nada.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Os quatro erros clássicos',
+        summary: 'O que todo mundo faz no começo, e por que custa tão caro.',
+        e1: {
+          say: 'Erro número um: sair com a dama cedo demais. É tentador, ela é poderosa. Vamos ver o que acontece.',
+        },
+        e2: {
+          say: 'As brancas jogam a dama em h5. Ela ameaça mate em f7, mas as pretas defendem com facilidade e depois a perseguem enquanto desenvolvem as peças ganhando tempo.',
+        },
+        e3: {
+          say: 'As pretas saem com um cavalo e ao mesmo tempo defendem. Elas se desenvolvem, as brancas não. Cada lance que persegue a dama faz ganhar um tempo.',
+        },
+        e4: {
+          say: 'Erro número dois: mover a mesma peça duas vezes na abertura. Cada lance deveria tirar uma peça **nova**. São oito peças para desenvolver e só uns dez lances para isso.',
+        },
+        e5: {
+          say: 'Erro número três: lances de peão inúteis nas alas. a3 e h3 não desenvolvem nada, não ocupam o centro e enfraquecem um pouco a posição. Dois lances desperdiçados.',
+        },
+        e6: {
+          say: 'Erro número quatro: mover o rei. Além de ficar no centro, ele perde para sempre o direito de rocar. A partida vai ser muito desconfortável.',
+        },
+        e7: {
+          say: 'Lembre-se só disto: uma peça nova a cada lance, em direção ao centro, e o roque antes do lance dez. Só isso já evita oitenta por cento das aberturas ruins.',
+        },
       },
     },
     milieu: {
+      title: 'O meio-jogo',
+      description:
+        'As peças saíram, o rei está seguro… e agora? Veja como encontrar um plano em vez de jogar ao acaso.',
       'colonnes-ouvertes': {
         title: 'As colunas abertas',
+        summary: 'Uma coluna sem peões é uma rodovia. Ela pertence às torres.',
+        e1: {
+          say: 'Uma coluna aberta é uma coluna sem nenhum peão, nem branco nem preto. Aqui a coluna d acabou de se abrir: é o caminho para o campo inimigo.',
+        },
+        e2: {
+          say: 'Coloque sua torre nela. No meio-jogo e no final, uma torre numa coluna aberta vale muito mais do que uma torre presa atrás dos seus peões.',
+          instruction: 'Jogue uma torre em d1',
+          hint: 'Leve uma das suas torres para d1, atrás da sua dama.',
+        },
+        e3: {
+          say: 'O princípio vai além: duas torres dobradas na mesma coluna aberta são quase irresistíveis. E uma torre que chega à sétima fileira devora os peões por lá.',
+        },
+        e4: {
+          say: 'Quando não há coluna aberta, procure uma **semiaberta**: sem nenhum peão seu, mas com um peão inimigo. Esse peão vira um alvo fixo.',
+        },
       },
       'avant-poste': {
         title: 'O posto avançado',
+        summary: 'Uma casa avançada onde seu cavalo é intocável. O sonho de toda peça.',
+        e1: {
+          say: 'Um posto avançado é uma casa no campo inimigo, protegida por um dos seus peões, que nenhum peão inimigo poderá atacar.',
+        },
+        e2: {
+          say: 'Aqui o cavalo em e5 está num posto avançado: nenhum peão preto vai conseguir expulsá-lo, porque os peões pretos das colunas d e f já passaram ou não estão mais lá. Ele vai ficar ali a partida toda.',
+        },
+        e3: {
+          say: 'Um cavalo num posto avançado no coração do campo inimigo muitas vezes vale uma torre. Procure essas casas sempre: elas aparecem assim que o adversário avança os peões.',
+        },
+      },
+      'securite-roi': {
+        title: 'A segurança do rei',
+        summary: 'Três peões intactos à frente dele, ou o ataque chega.',
+        e1: {
+          say: 'Um rei rocado com os três peões intactos à frente é muito difícil de atacar. É essa a formação a preservar.',
+        },
+        e2: {
+          say: 'Cada peão que avança na frente do rei cria uma fraqueza permanente. Aqui g6 enfraqueceu as casas f6 e h6, e principalmente a grande diagonal.',
+        },
+        e3: {
+          say: 'Uma regra simples: só avance os peões da frente do seu rei se for obrigado, ou para abrir uma casa de fuga. Cada avanço é uma porta que você abre.',
+        },
+        e4: {
+          say: 'E a consequência: quando atacar um rei, conte os defensores. Se você tem mais peças atacando do que há defensores em volta dele, lance o ataque. Senão, melhore suas peças primeiro.',
+        },
       },
     },
     finale: {
+      title: 'Os finais',
+      description:
+        'Poucas peças, muita precisão. É aqui que se ganham as partidas iguais, e é aqui que a maioria dos jogadores de clube nunca aprendeu nada.',
       'roi-actif': {
-        title: 'O rei vira peça',
+        title: 'O rei vira uma peça',
+        summary: 'A partida toda ele se escondeu. No final, vai para a linha de frente.',
+        e1: {
+          say: 'Enquanto há damas no tabuleiro, o rei se esconde. Assim que elas somem, tudo muda: o rei vira uma peça de ataque, mais ou menos tão forte quanto um cavalo.',
+        },
+        e2: {
+          say: 'No final, o primeiro reflexo é sempre o mesmo: centralize o rei. Um rei no centro alcança as duas alas; um rei no canto sempre chega tarde.',
+        },
+        e3: {
+          say: 'Caminhe com seu rei para o centro.',
+          instruction: 'Avance o rei',
+          hint: 'O rei dá um passo em direção ao centro.',
+        },
+        e4: {
+          say: 'Quem esquece de ativar o rei no final perde posições perfeitamente defensáveis. É provavelmente o erro mais caro a partir de 1200 Elo.',
+        },
       },
       opposition: {
         title: 'A oposição',
+        summary: 'O duelo de reis que decide todo final de peões.',
+        e1: {
+          say: 'Dois reis frente a frente, com uma casa entre eles: isso é a oposição. E aqui está o paradoxo: quem **tem** que jogar a perde, porque é obrigado a ceder terreno.',
+        },
+        e2: {
+          say: 'Aqui é a vez das brancas, então a oposição é das pretas. O rei branco vai ter que sair do caminho, e o rei preto vai avançar.',
+        },
+        e3: {
+          say: 'Por isso ela é decisiva. Rei e peão contra rei: se o rei que defende mantém a oposição na frente do peão, a partida empata. Se a perde, o peão passa.',
+        },
+        e4: {
+          say: 'A técnica para vencer: avance o **rei** antes do peão. O rei abre caminho, o peão vem atrás. Avançar o peão primeiro é o erro clássico que transforma uma vitória em empate.',
+        },
+        e5: {
+          say: 'Lembre-se da fórmula: num final de peões, o rei vai primeiro. Sempre.',
+        },
       },
       'regle-du-carre': {
         title: 'A regra do quadrado',
+        summary: 'Uma olhada diz se um rei alcança um peão.',
+        e1: {
+          say: 'Seu peão em a2 quer virar dama. O rei preto em h4 está longe. Ele alcança? Existe um truque para responder em um segundo, sem contar.',
+        },
+        e2: {
+          say: 'Desenhe um quadrado com um lado que vai do peão até a casa de promoção. Aqui, de a2 a a8: seis casas. O quadrado é então de seis por seis, de a2 a f8.',
+        },
+        e3: {
+          say: 'A regra: se o rei inimigo está **dentro** desse quadrado, ou pode entrar nele, ele alcança o peão. Se está fora e é a sua vez, o peão passa.',
+        },
+        e4: {
+          say: 'Aqui o rei preto está em h4, fora do quadrado. Se você avançar o peão, ele nunca o alcança. Uma regra geométrica, nenhum cálculo.',
+        },
+        e5: {
+          say: 'Atenção: o quadrado encolhe a cada avanço do peão, mas um peão que sai da segunda fileira pode avançar duas casas, então nesse caso o quadrado é contado a partir da terceira fileira.',
+        },
       },
       'pion-passe': {
         title: 'O peão passado',
+        summary: 'Nenhum peão inimigo pode mais detê-lo. No final, vale ouro.',
+        e1: {
+          say: 'Um peão passado é um peão que nenhum peão inimigo pode mais deter: nem na coluna dele, nem nas vizinhas. Só lhe resta correr.',
+        },
+        e2: {
+          say: 'No final, um peão passado obriga o adversário a prender uma peça para vigiá-lo. É uma vantagem enorme, mesmo que ele nunca vire dama.',
+        },
+        e3: {
+          say: 'Melhor ainda: o peão passado **protegido**, apoiado por outro peão. O rei adversário não consegue nem tomá-lo nem bloqueá-lo por muito tempo.',
+        },
+        e4: {
+          say: 'E a regra de Tarrasch, que você precisa guardar: as torres ficam **atrás** dos peões passados. Atrás do seu para empurrá-lo, atrás do peão adversário para segurá-lo.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Os finais de torres',
+        summary:
+          'Philidor para salvar o empate, Lucena para vencer. As duas posições para saber de cor.',
+        e1: {
+          say: 'Quase metade dos finais são de torres, e duas posições dão a você o essencial. Esta é a primeira, a posição de Philidor. Você defende com as pretas, com um peão a menos. Seu rei está na frente do peão. Sua torre controla a sua terceira fileira, aqui a sexta: o rei branco não consegue avançar.',
+        },
+        e2: {
+          say: 'As brancas só tinham um jeito de progredir: avançar o peão. Mas agora o rei delas não tem mais abrigo à frente. É o sinal: sua torre deixa a sexta fileira e desce até o fundo, para dar xeques por trás.',
+          instruction: 'Desça a torre até o fundo',
+          hint: 'A torre desce pela coluna b, o mais longe possível do rei branco: até b1.',
+        },
+        e3: {
+          say: 'O rei branco se aproxima e ameaça mate em a8. Sem pânico: xeque por trás.',
+          instruction: 'Dê xeque na coluna f',
+          hint: 'A torre desliza pela primeira fileira, de b1 a f1: xeque no rei branco.',
+        },
+        e4: {
+          say: 'E você continua: xeque, xeque, xeque. O rei branco não tem onde se esconder, o peão agora está na frente dele, não atrás. Se ele se afasta para fugir dos xeques, o peão cai. É empate. Lembre-se: torre na sexta fileira enquanto o peão não chegou lá, e até o fundo assim que ele chegar.',
+        },
+        e5: {
+          say: 'Segunda posição, a de Lucena. Desta vez é você quem ataca, com as brancas. Seu peão está a um passo de virar dama, com o rei na frente. Sua torre impede o rei preto de cruzar a coluna f. O problema: seu rei está preso. Se ele sai, a torre preta o persegue com xeques.',
+        },
+        e6: {
+          say: 'A resposta se chama construir a ponte. Antes de sair com o rei, suba a torre para a quarta fileira. Mais tarde ela será um abrigo.',
+          instruction: 'Suba a torre para f4',
+          hint: 'A torre vai de f1 a f4, sem sair da coluna f.',
+        },
+        e7: {
+          say: 'Agora o rei sai.',
+          instruction: 'Saia com o rei para e7',
+          hint: 'O rei vai para e7, ao lado do peão, que continua protegido.',
+        },
+        e8: {
+          say: 'Xeque. Seu rei desce em direção à torre, em zigue-zague, sem nunca largar o peão.',
+          instruction: 'Jogue o rei em d6',
+          hint: 'Em d6, o rei ainda protege o peão em d7.',
+        },
+        e9: {
+          say: 'Outro xeque. O zigue-zague continua.',
+          instruction: 'Jogue o rei em e6',
+          hint: 'Em e6, o rei ainda protege o peão em d7.',
+        },
+        e10: {
+          say: 'Mais um. Falta só um passo.',
+          instruction: 'Jogue o rei em d5',
+          hint: 'O rei vai para d5. Logo atrás, a casa d4 está na fileira da sua torre.',
+        },
+        e11: {
+          say: 'É por isso que sua torre esperava na quarta fileira. Coloque-a no meio: essa é a ponte. Protegida pelo rei, ela acaba com os xeques de vez.',
+          instruction: 'Interponha a torre em d4',
+          hint: 'A torre desliza de f4 a d4, entre seu rei e a torre preta.',
+        },
+        e12: {
+          say: 'Acabaram os xeques: o peão vira dama. Lembre-se dos dois métodos. Na defesa, Philidor: torre na sexta fileira, depois até o fundo assim que o peão avança. No ataque, Lucena: torre na quarta fileira, depois o rei sai, e a torre faz a ponte.',
+        },
       },
     },
     tactique: {
+      title: 'A tática',
+      description:
+        'Os motivos que ganham material. É o capítulo que mais faz progredir abaixo de 1500: a maioria das partidas se perde por uma destas coisas.',
+      'piece-en-prise': {
+        title: 'A peça pendurada',
+        summary: 'A causa número um de partidas perdidas. Basta um reflexo de dois segundos.',
+        e1: {
+          say: 'Uma peça pendurada é uma peça atacada que ninguém defende. Aqui, o peão preto em e5 é atacado pelo cavalo, e nenhuma peça preta o protege.',
+        },
+        e2: {
+          say: 'Tome. É de graça.',
+          instruction: 'Capture o peão em e5',
+          hint: 'O cavalo pula de f3 para e5.',
+        },
+        e3: {
+          say: 'É esse o reflexo a construir. Antes de **cada** lance, faça duas perguntas. Um: o que o outro lado está atacando? Dois: o que está deixando sem defesa?',
+        },
+        e4: {
+          say: 'Mas cuidado: aqui as pretas defenderam o peão com o cavalo em c6. Tomar agora seria uma simples troca, não um presente. Uma peça atacada **e defendida** não está pendurada.',
+        },
+      },
+      fourchette: {
+        title: 'O garfo',
+        summary: 'Uma peça, dois alvos. Não dá para salvar tudo.',
+        e1: {
+          say: 'Um garfo é uma peça atacando duas ao mesmo tempo. O cavalo é o campeão em todas as categorias, porque ele pula e é difícil vê-lo chegar.',
+        },
+        e2: {
+          say: 'Olhe: se o cavalo chega a c7, ataca ao mesmo tempo o rei em e8 e a torre em a8.',
+        },
+        e3: {
+          say: 'Sua vez. O cavalo agora está em b5, a um salto de c7. Coloque-o nessa casa e veja o que acontece com as pretas.',
+          instruction: 'Jogue o cavalo em c7',
+          hint: 'De b5 o cavalo pula para c7: xeque no rei, e a torre é atingida ao mesmo tempo.',
+        },
+        e4: {
+          say: 'O rei preto teve que responder ao xeque: não tinha escolha, e essa é toda a força do garfo real. Enquanto se salva, ele abandona a torre. Tome.',
+          instruction: 'Tome a torre em a8',
+          hint: 'O cavalo em c7 vai comer a torre em a8.',
+        },
+        e5: {
+          say: 'Esta é a outra situação: o garfo que você **sofre**. Aquele cavalo preto em c6 está a um salto de e5 e d4. Toda vez que um cavalo inimigo se aproximar das suas peças, procure as casas de onde ele poderia tocar duas delas.',
+        },
+        e6: {
+          say: 'O garfo mais lucrativo é o que atinge o rei: o outro lado é **obrigado** a responder ao xeque, e a outra peça cai. É o que se chama garfo real.',
+        },
+      },
       clouage: {
         title: 'A cravada',
+        summary: 'Uma peça presa na frente de outra mais valiosa não pode mais se mover.',
+        e1: {
+          say: 'A cravada. Uma peça está presa na frente de outra mais valiosa: se ela se move, a outra cai.',
+        },
+        e2: {
+          say: 'Jogue o bispo em g5. Ele mira o cavalo em f6, e logo atrás desse cavalo está a dama preta em d8.',
+          instruction: 'Jogue o bispo em g5',
+          hint: 'O bispo de c1 sobe pela diagonal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Aí está a cravada. O cavalo em f6 não pode mais se mover sem entregar a dama. Virou um alvo imóvel: você pode atacá-lo quantas vezes quiser, ele não vai escapar.',
+        },
+        e4: {
+          say: 'Existem dois tipos de cravada. A **relativa**, como o cavalo na frente da dama: a peça pode se mover pelas regras, mas custa caro.',
+        },
+        e5: {
+          say: 'E a cravada **absoluta**: quando atrás está o rei. Aí a peça não pode se mover de jeito nenhum, seria ilegal. Aqui o cavalo em c3 está cravado pela dama preta em b4.',
+        },
+        e6: {
+          say: 'Um reflexo a adquirir: quando uma peça inimiga está cravada, ataque-a mais uma vez. Ela não pode fugir, e vai acabar caindo.',
+        },
+      },
+      enfilade: {
+        title: 'O espeto',
+        summary: 'A cravada ao contrário: a peça valiosa está na frente, e precisa sair.',
+        e1: {
+          say: 'O espeto é a cravada invertida: a peça valiosa na frente, a menos valiosa atrás. Você ataca a primeira, ela tem que sair, e você toma a segunda.',
+        },
+        e2: {
+          say: 'Aqui, rei preto em e8 e torre preta em d8, os dois na mesma fileira. Uma torre branca que chega a essa fileira dá xeque no rei… e mira a torre atrás dele.',
+        },
+        e3: {
+          say: 'A mesma coisa numa linha. A torre branca em a1 mira a torre preta em d1, mas quem está atrás é o rei branco. É isso que você nunca deve deixar acontecer.',
+        },
+        e4: {
+          say: 'Na prática, procure um espeto sempre que duas peças inimigas estiverem alinhadas: mesma fileira, mesma coluna, mesma diagonal. Crie o hábito de verificar esses alinhamentos a cada lance.',
+        },
       },
       decouverte: {
         title: 'O ataque descoberto',
+        summary: 'Uma peça sai da frente e revela outra. Duas ameaças num lance.',
+        e1: {
+          say: 'Olhe este alinhamento: a torre branca em e1, o cavalo em e5 e o rei preto em e8. Os três na coluna e.',
+        },
+        e2: {
+          say: 'O cavalo bloqueia a linha da torre. Mas se ele sai, a torre dá xeque na hora. E o cavalo vai aonde quiser: pode ir capturar alguma coisa enquanto o outro lado cuida do xeque.',
+        },
+        e3: {
+          say: 'Mande o cavalo para c6: ele dá xeque descoberto e ainda ataca da nova casa.',
+          instruction: 'Jogue o cavalo em c6',
+          hint: 'Qualquer lance de cavalo libera a coluna. Escolha um.',
+        },
+        e4: {
+          say: 'É a tática mais lucrativa do jogo, porque só dá para responder a uma ameaça de cada vez, e um xeque sempre vem primeiro.',
+        },
+        e5: {
+          say: 'O auge do gênero é o xeque duplo: o cavalo dá xeque **e** descobre a torre. Aí nenhuma defesa funciona. Nem capturar, nem interpor: o rei tem que se mover, e pronto.',
+        },
       },
       'elimination-defenseur': {
         title: 'Eliminar o defensor',
+        summary: 'Uma peça bem defendida? Comece tirando o guarda dela.',
+        e1: {
+          say: 'O peão em e5 é defendido pelo cavalo em c6. Então você não pode simplesmente tomá-lo. Mas o que acontece se esse cavalo desaparece?',
+        },
+        e2: {
+          say: 'Essa é toda a ideia: em vez de atacar o alvo, você vai atrás do defensor. Sem o guarda, o alvo cai sozinho.',
+        },
+        e3: {
+          say: 'É por isso que a Ruy López começa com o bispo em b5: ele ataca o cavalo em c6, que defende o peão em e5. É uma ameaça indireta, e molda toda a abertura.',
+        },
+        e4: {
+          say: 'Quando uma peça inimiga bloquear você, não insista contra ela. Pergunte antes: quem a protege? E ataque esse.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Xeques, capturas, ameaças',
+        summary:
+          'A rotina de três perguntas que encontra os lances vencedores. Faça antes de cada lance.',
+        e1: {
+          say: 'Os motivos você já conhece. O difícil é enxergá-los numa partida, onde ninguém avisa que há um. Para isso existe uma rotina de três palavras: **xeques**, **capturas**, **ameaças**. Nessa ordem, do lance mais forçado ao menos forçado.',
+        },
+        e2: {
+          say: 'Primeira palavra: xeques. Liste todos, até os que parecem bobos. Sua dama tem três: em b3, em d5 e em d8. Em d8 ela é tomada. Em b3 não ganha nada. E em d5?',
+          instruction: 'Dê o xeque que ganha alguma coisa',
+          hint: 'Em d5, a dama atinge o rei em g8 e, na outra diagonal, a torre em a8.',
+        },
+        e3: {
+          say: 'O rei teve que sair. Segunda palavra: capturas. O que está atacado e sem defesa? A torre. É sua.',
+          instruction: 'Tome a torre em a8',
+          hint: 'A dama sobe pela diagonal, de d5 a a8.',
+        },
+        e4: {
+          say: 'Nova posição. Faça a rotina. Xeques? Nenhum. Capturas? Também não. Resta a terceira palavra: ameaças. Procure o lance que ataca duas coisas ao mesmo tempo. Olhe o bispo e o cavalo pretos, lado a lado na mesma fileira.',
+        },
+        e5: {
+          say: 'Um simples peão pode atacar os dois. Qual, e onde?',
+          instruction: 'Ataque o bispo e o cavalo com um peão',
+          hint: 'O peão de e4 vai para e5: ele atinge d6 e f6, e o peão em d4 o protege.',
+        },
+        e6: {
+          say: 'O cavalo escapou. O bispo não podia escapar ao mesmo tempo. É seu.',
+          instruction: 'Tome o bispo em d6',
+          hint: 'O peão em e5 captura na diagonal, em d6.',
+        },
+        e7: {
+          say: 'Essa é a rotina: xeques, capturas, ameaças. Primeiro as suas, depois as do outro lado. No começo é lenta. Depois de algumas semanas leva dois segundos, e você para de deixar passar garfos, a favor ou contra.',
+        },
+      },
+      defendre: {
+        title: 'Defender-se',
+        summary: 'Uma peça atacada? Quatro respostas, para tentar em ordem.',
+        e1: {
+          say: 'O outro lado ameaça alguma coisa. Você tem quatro maneiras de responder: tomar o atacante, bloquear a linha, fugir ou contra-atacar. Tente nessa ordem. Aqui, o cavalo preto em c2 dá xeque no seu rei e ataca sua torre em a1.',
+        },
+        e2: {
+          say: 'Primeira pergunta: dá para tomar o atacante? Se seu rei foge, a torre cai. Mas sua dama toca o cavalo.',
+          instruction: 'Tome o cavalo',
+          hint: 'A dama em d1 está bem ao lado do cavalo em c2.',
+        },
+        e3: {
+          say: 'Segunda resposta: bloquear. A torre preta dá xeque pela sua primeira fileira. Você não pode tomá-la, e seu rei não tem casa. É preciso colocar uma peça no meio.',
+          instruction: 'Interponha o bispo em f1',
+          hint: 'O bispo de d3 volta para f1. Se a torre o toma, seu rei toma a torre.',
+        },
+        e4: {
+          say: 'Terceira resposta: fugir. O peão em h6 ataca seu bispo em g5. Um peão vale um ponto: defender o bispo não adianta, a troca ainda custaria dois pontos. Coloque-o em segurança.',
+          instruction: 'Coloque o bispo em segurança',
+          hint: 'Recue o bispo, para h4 ou f4 por exemplo, ou troque-o pelo cavalo em f6. Mas não em h6: o peão de g7 o tomaria.',
+        },
+        e5: {
+          say: 'Quarta resposta, a mais bonita: o contra-ataque. A dama preta ataca sua torre em a4. Você poderia movê-la. Mas antes procure uma ameaça maior que a dela: um xeque que também ataque outra coisa.',
+          instruction: 'Contra-ataque com xeque',
+          hint: 'O cavalo pula para f6: xeque no rei, e atinge a dama em d7.',
+        },
+        e6: {
+          say: 'O rei teve que cuidar do xeque. A dama não teve tempo de tomar sua torre. É sua.',
+          instruction: 'Tome a dama em d7',
+          hint: 'O cavalo em f6 pula para d7.',
+        },
+        e7: {
+          say: 'Lembre-se da ordem: tomar, bloquear, fugir, contra-atacar. E, acima de tudo, ver a ameaça antes que ela caia. É a rotina da lição anterior, voltada para o outro lado: antes de cada lance, pergunte o que ele quer fazer.',
+        },
+      },
+      sacrifice: {
+        title: 'O sacrifício',
+        summary: 'Entregar material para conseguir algo melhor: tempo, linhas, um rei exposto.',
+        e1: {
+          say: 'Um sacrifício é entregar material de propósito para conseguir outra coisa: abrir uma linha, expor um rei, ganhar três tempos de desenvolvimento.',
+        },
+        e2: {
+          say: 'O sacrifício clássico em f7: o bispo se entrega para arrancar o rei preto do abrigo. Três pontos por um peão, mas o rei vai parar no meio do tabuleiro.',
+        },
+        e3: {
+          say: 'Como saber se um sacrifício é bom? Conte o que você ganha **em lances**, não em pontos. Se o outro lado precisa gastar três lances para trazer o rei de volta, você tem três lances de vantagem para trazer suas peças.',
+        },
+        e4: {
+          say: 'Uma regra de prudência para quem está começando: só sacrifique se você enxerga a sequência até o fim. Um sacrifício que você não sabe justificar não é um sacrifício, é uma peça a menos.',
+        },
       },
     },
   },
