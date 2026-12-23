@@ -3683,8 +3683,248 @@ export const pl: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Podstawy',
+      description:
+        'Szachownica, sześć figur, trzy szczególne zasady. Za godzinę rozegrasz całą partię, ani razu nie zastanawiając się, czy ruch jest dozwolony.',
+      echiquier: {
+        title: 'Szachownica i jej pola',
+        summary: 'Sześćdziesiąt cztery pola, a każde ma nazwę. To język tej gry.',
+        e1: {
+          say: 'Oto szachownica. Sześćdziesiąt cztery pola, osiem kolumn i osiem rzędów. Jedna zasada przede wszystkim: pole w prawym dolnym rogu musi być zawsze jasne.',
+        },
+        e2: {
+          say: 'Kolumny mają litery, od a do h, licząc od lewej. Rzędy mają cyfry, od 1 do 8, licząc od dołu.',
+        },
+        e3: {
+          say: 'Każde pole ma więc nazwę: literę kolumny, a potem cyfrę rzędu. Oto e4, w sercu szachownicy.',
+        },
+        e4: {
+          say: 'Te cztery pola centralne — d4, d5, e4, e5 — są najważniejsze na szachownicy. Figura w centrum kontroluje znacznie więcej pól niż figura w rogu. Zapamiętaj: to pierwsza zasada strategii.',
+        },
+        e5: {
+          say: 'Oto pozycja początkowa. Białe na dole, czarne na górze. Mała sztuczka, żeby nigdy się nie pomylić: hetman stoi na polu swojego koloru. Biały hetman na jasnym polu, czarny na ciemnym.',
+        },
+      },
+      tour: {
+        title: 'Wieża',
+        summary: 'Idzie prosto, tak daleko, jak chce. Najprostsza i groźna.',
+        e1: {
+          say: 'Wieża porusza się prosto: wzdłuż kolumny albo wzdłuż rzędu. Tak daleko, jak chce, dopóki droga jest wolna.',
+        },
+        e2: {
+          say: 'Twoja kolej. Przesuń wieżę na szczyt kolumny, na d8.',
+          instruction: 'Zagraj wieżą na d8',
+          hint: 'Weź wieżę i przesuń ją w górę, aż na d8.',
+        },
+        e3: {
+          say: 'Wieża nigdy nie przeskakuje przez figury. Tutaj czarny pion na g4 zagradza jej drogę: może dojść do g4 i go zbić, ale nie dalej.',
+        },
+        e4: {
+          say: 'Zbij tego piona. Żeby zbić figurę, wystarczy postawić swoją na jej miejscu.',
+          instruction: 'Zbij piona na g4',
+          hint: 'Przesuń wieżę z d4 na g4, na piona.',
+        },
+        e5: {
+          say: 'O to chodzi. Wieża jest warta pięć pionów: to figura ciężka i cenna. Staje się bardzo silna, gdy w końcówce otwierają się kolumny.',
+        },
+      },
+      fou: {
+        title: 'Goniec',
+        summary: 'Biega po przekątnych i przez całe życie zostaje na polach jednego koloru.',
+        e1: {
+          say: 'Goniec porusza się po przekątnych, tak daleko, jak chce. On też niczego nie przeskakuje.',
+        },
+        e2: {
+          say: 'Przyjrzyj się: ten goniec stoi na ciemnym polu i każde pole, na które może wejść, jest ciemne. Goniec nigdy nie zmienia koloru pola. Ani razu w całej partii.',
+        },
+        e3: {
+          say: 'Dlatego mówi się o parze gońców: z oboma masz pod kontrolą wszystkie pola szachownicy. Z jednym połowa wymyka się na zawsze.',
+        },
+        e4: {
+          say: 'Twoja kolej. Zbij czarnego piona na f6.',
+          instruction: 'Zbij piona na f6',
+          hint: 'Idź po przekątnej w górę i w prawo: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Goniec jest wart około trzech pionów, tak jak skoczek. W otwartej pozycji, gdy w centrum jest mało pionów, często jest silniejszy z nich dwóch.',
+        },
+      },
+      dame: {
+        title: 'Hetman',
+        summary: 'Wieża i goniec w jednym. Najpotężniejsza figura, a więc i najwrażliwsza.',
+        e1: {
+          say: 'Hetman łączy wieżę i gońca: linie proste i przekątne, tak daleko, jak chce. Z centrum kontroluje dwadzieścia siedem pól.',
+        },
+        e2: {
+          say: 'Jest wart dziewięć pionów. To ogromnie dużo i właśnie w tym problem: każda figura przeciwnika może go zbić, a wtedy partia jest od razu przegrana. O hetmana trzeba dbać.',
+        },
+        e3: {
+          say: 'Tej czarnej wieży na d8 nikt nie broni, a stoi w kolumnie twojego hetmana. Zbij ją.',
+          instruction: 'Zbij wieżę na d8',
+          hint: 'Hetman idzie prosto w górę kolumny d.',
+        },
+        e4: {
+          say: 'Bardzo częsty błąd na początku: wyprowadzenie hetmana w pierwszych ruchach. Potem gonią go mniej warte figury przeciwnika, a ty tracisz czas na ratowanie go. Wyprowadzaj go późno.',
+        },
+      },
+      cavalier: {
+        title: 'Skoczek',
+        summary: 'Jedyny, który skacze. Z początku zaskakuje, a oswojony jest groźny.',
+        e1: {
+          say: 'Skoczek porusza się w kształcie litery L: dwa pola w jedną stronę, potem jedno pod kątem prostym. Z d4 może wejść na osiem pól.',
+        },
+        e2: {
+          say: 'Sztuczka, żeby nigdy się nie pomylić: skoczek zawsze zmienia kolor pola. Z ciemnego idzie na jasne i odwrotnie. Zawsze.',
+        },
+        e3: {
+          say: 'A przede wszystkim: to jedyna figura, która przeskakuje inne. Tutaj skoczek jest całkiem otoczony, a mimo to może wyjść. Zobacz.',
+        },
+        e4: {
+          say: 'Twoja kolej. Wyprowadź go zza tego muru: zagraj skoczkiem na c6, nad pionami.',
+          instruction: 'Zagraj skoczkiem na c6',
+          hint: 'Dwa pola w górę, jedno w lewo. Skoczek przechodzi nad wszystkim.',
+        },
+        e5: {
+          say: 'Skoczek jest wart trzy piony. Świetnie sobie radzi w zamkniętych pozycjach, pełnych pionów, gdzie gońce i wieże się duszą.',
+        },
+      },
+      pion: {
+        title: 'Pion',
+        summary: 'Idzie prosto, ale bije na ukos. I nigdy się nie cofa.',
+        e1: {
+          say: 'Pion to najdziwniejsza bierka. Idzie o jedno pole, prosto, i nigdy do tyłu. Pion, który poszedł naprzód, już nie wraca.',
+        },
+        e2: {
+          say: 'Jeden wyjątek: ze swojego pola początkowego może pójść od razu o dwa pola. Tylko raz, w swoim pierwszym ruchu.',
+        },
+        e3: {
+          say: 'Przesuń piona o dwa pola, na d4.',
+          instruction: 'Zagraj pionem na d4',
+          hint: 'Weź piona i postaw go dwa pola wyżej.',
+        },
+        e4: {
+          say: 'Oto co z początku dziwi wszystkich: pion idzie prosto, ale bije **na ukos**. Te dwa czarne piony są w jego zasięgu.',
+        },
+        e5: {
+          say: 'Zobacz: biały pion na d2 może bić na c3 albo na e3, ale nie może zbić figury, która stoi tuż przed nim na d3. Taka figura po prostu by go zablokowała.',
+        },
+        e6: {
+          say: 'Zbij jednego z dwóch pionów.',
+          instruction: 'Zbij piona na ukos',
+          hint: 'Pion bije na ukos, tylko o jedno pole.',
+        },
+        e7: {
+          say: 'Pion jest wart jeden. To jednostka miary w całej grze. Ale pion, który dojdzie na drugi koniec szachownicy, zamienia się w hetmana — wrócimy do tego za dwie lekcje.',
+        },
+      },
+      roi: {
+        title: 'Król',
+        summary: 'Porusza się tylko o jedno pole, ale cała partia kręci się wokół niego.',
+        e1: {
+          say: 'Król porusza się tylko o jedno pole, za to w każdą stronę. Z centrum ma osiem możliwych pól.',
+        },
+        e2: {
+          say: 'Króla nigdy się nie bije. Gdy jest atakowany, mówimy, że jest szachowany, i trzeba temu zaradzić. Są trzy sposoby: ruszyć króla, zbić atakującego albo zasłonić się figurą.',
+        },
+        e3: {
+          say: 'Jeśli żadna z tych trzech odpowiedzi nie istnieje, to szach i mat: partia skończona. To jedyny cel gry.',
+        },
+        e4: {
+          say: 'Ostatnia zasada: dwa króle nigdy nie mogą się stykać. Musi je dzielić co najmniej jedno pole, inaczej szachowałyby się nawzajem.',
+        },
+      },
+      roque: {
+        title: 'Roszada',
+        summary: 'Dwie figury w jednym ruchu: jedyny taki ruch w całej grze.',
+        e1: {
+          say: 'Roszada chowa króla w bezpieczne miejsce. To jedyny ruch, w którym ruszają się naraz dwie figury: król i wieża.',
+        },
+        e2: {
+          say: 'Krótka roszada: król robi dwa kroki w stronę wieży, a wieża przeskakuje nad nim i staje tuż obok. Zobacz.',
+        },
+        e3: {
+          say: 'Zrób krótką roszadę. Weź króla i postaw go na g1: wieża ruszy za nim sama.',
+          instruction: 'Zrób krótką roszadę',
+          hint: 'Weź króla z e1 i postaw go na g1.',
+        },
+        e4: {
+          say: 'Doskonale. Twój król stoi teraz za trzema nietkniętymi pionami, a wieża wyszła z rogu. Dwa problemy rozwiązane jednym ruchem.',
+        },
+        e5: {
+          say: 'Cztery warunki roszady. Król jeszcze się nie ruszał. Ta wieża jeszcze się nie ruszała. Pola między nimi są puste. A król nie jest szachowany, nie przechodzi przez atakowane pole i na takim nie staje.',
+        },
+        e6: {
+          say: 'Jest też długa roszada: król idzie na c1, a wieża z a1 staje na d1. Król jest wtedy trochę słabiej osłonięty, ale wieża szybciej wchodzi do gry.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Bicie w przelocie i promocja',
+        summary: 'Dwie zasady, na które nikt nie wpada sam.',
+        e1: {
+          say: 'Bicie w przelocie. Czarny pion właśnie poszedł o dwa pola naraz i minął twojego piona. Zasada mówi, że możesz go zbić tak, jakby poszedł tylko o jedno.',
+        },
+        e2: {
+          say: 'Twój pion z e5 bije więc na d6, a czarny pion znika z d5. Spróbuj.',
+          instruction: 'Zbij w przelocie: zagraj pionem na d6',
+          hint: 'Postaw swojego piona z e5 na d6, tuż za czarnym pionem.',
+        },
+        e3: {
+          say: 'Uwaga: takie bicie jest możliwe tylko **od razu**. Jeśli zagrasz coś innego, okazja przepada na zawsze.',
+        },
+        e4: {
+          say: 'Teraz promocja. Pion, który dojdzie do ostatniego rzędu, zamienia się w inną figurę. Ty wybierasz: hetman, wieża, goniec albo skoczek.',
+        },
+        e5: {
+          say: 'Przesuń piona na d8 i weź hetmana — tak wybiera się w ponad dziewięćdziesięciu dziewięciu procentach przypadków.',
+          instruction: 'Zamień piona w hetmana',
+          hint: 'Przesuń piona o jedno pole, a potem wybierz z menu hetmana.',
+        },
+        e6: {
+          say: 'Pion wart jeden staje się figurą wartą dziewięć. Dlatego w końcówce każdy pion tak wiele znaczy: to przyszły hetman.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Szach, mat i pat',
+        summary: 'Jak się wygrywa i jak wygrana ucieka o włos.',
+        e1: {
+          say: 'Wieża w kolumnie króla przeciwnika: to szach. Czarny król jest atakowany i musi zareagować.',
+        },
+        e2: {
+          say: 'Dwiema wieżami można wymusić mata. Oto metoda schodków: ta na h7 już odcina siódmy rząd, zostało tylko dać szacha na ostatnim.',
+        },
+        e3: {
+          say: 'Zagraj wieżą na a8: daje szacha w ostatnim rzędzie, a druga wieża nie pozwala królowi zejść niżej.',
+          instruction: 'Zagraj wieżą na a8',
+          hint: 'Wieża z a1 idzie na szczyt swojej kolumny.',
+        },
+        e4: {
+          say: 'Szach i mat. Czarny król jest atakowany, nie może uciec na siódmy rząd, bo kontroluje go druga wieża, i nie ma czego zbić ani czym się zasłonić. Koniec partii.',
+        },
+        e5: {
+          say: 'A teraz pułapka, która na początku złości wszystkich: pat. Ruch mają czarne. Ich król **nie** jest szachowany. Ale każde pole wokół niego jest pod kontrolą, a czarne nie mają innej figury.',
+        },
+        e6: {
+          say: 'Żadnego dozwolonego ruchu i żadnego szacha: to pat, a partia kończy się remisem. Białe miały o całego hetmana więcej i nic nie wygrały. Zapamiętaj dobrze: gdy przeciwnikowi prawie nic nie zostało, zawsze zostaw mu wolne pole.',
+        },
+      },
       valeurs: {
         title: 'Ile warta jest każda figura',
+        summary: 'Prosta skala, która przy każdej wymianie powie ci, czy na niej zyskujesz.',
+        e1: {
+          say: 'Uniwersalna skala. Pion jest wart jeden. Skoczek i goniec są warte trzy. Wieża jest warta pięć. Hetman jest wart dziewięć. Król nie ma wartości: stoi ponad tym wszystkim i nigdy się go nie wymienia.',
+        },
+        e2: {
+          say: 'Do czego to służy? Żeby w sekundę ocenić, czy wymiana jest dobra. Skoczek za wieżę to trzy za pięć: świetnie. To się nazywa wygranie jakości.',
+        },
+        e3: {
+          say: 'Ale te liczby to tylko punkt wyjścia. Dobrze ustawiony skoczek w centrum jest wart więcej niż wieża zamknięta w rogu. A jeśli możesz dać mata, materiał w ogóle przestaje się liczyć.',
+        },
+        e4: {
+          say: 'Przykład: białe właśnie oddały gońca, trzy punkty, za jednego piona. Na pierwszy rzut oka to absurd. Ale czarny król zostaje wyciągnięty z kryjówki, a atak, który potem nadchodzi, jest wart dużo więcej niż trzy punkty.',
+        },
+        e5: {
+          say: 'Na tym polega całe piękno tej gry: materiał to kompas, a nie prawo. Nauczysz się, kiedy go słuchać, a kiedy nie.',
+        },
       },
     },
     mats: {

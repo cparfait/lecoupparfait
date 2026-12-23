@@ -3731,8 +3731,248 @@ export const es: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Las bases',
+      description:
+        'El tablero, las seis piezas, las tres reglas especiales. En una hora podrás jugar una partida entera sin preguntarte nunca si una jugada está permitida.',
+      echiquier: {
+        title: 'El tablero y sus casillas',
+        summary: 'Sesenta y cuatro casillas, y un nombre para cada una. Es el idioma del juego.',
+        e1: {
+          say: 'Este es un tablero de ajedrez. Sesenta y cuatro casillas, ocho columnas y ocho filas. Una regla antes que nada: la casilla de abajo a la derecha debe ser siempre clara.',
+        },
+        e2: {
+          say: 'Las columnas llevan letras, de la a a la h, empezando por la izquierda. Las filas llevan números, del 1 al 8, empezando por abajo.',
+        },
+        e3: {
+          say: 'Así, cada casilla tiene un nombre: la letra de su columna y el número de su fila. Esta es e4, en el corazón del tablero.',
+        },
+        e4: {
+          say: 'Estas cuatro casillas centrales — d4, d5, e4, e5 — son las más importantes del tablero. Una pieza en el centro controla muchas más casillas que una pieza en una esquina. Recuérdalo: es la primera regla de la estrategia.',
+        },
+        e5: {
+          say: 'Esta es la posición inicial. Las blancas abajo, las negras arriba. Un truco para no equivocarse nunca: la dama va en la casilla de su color. Dama blanca en casilla clara, dama negra en casilla oscura.',
+        },
+      },
+      tour: {
+        title: 'La torre',
+        summary: 'Va en línea recta, tan lejos como quiera. La más sencilla, y temible.',
+        e1: {
+          say: 'La torre se mueve en línea recta: por su columna o por su fila. Tan lejos como quiera, mientras el camino esté libre.',
+        },
+        e2: {
+          say: 'Te toca. Lleva la torre a lo alto de su columna, a d8.',
+          instruction: 'Juega la torre a d8',
+          hint: 'Toma la torre y deslízala hacia arriba, hasta d8.',
+        },
+        e3: {
+          say: 'La torre nunca salta por encima de una pieza. Aquí, ese peón negro de g4 le corta el paso: puede llegar hasta g4 para capturarlo, pero no más allá.',
+        },
+        e4: {
+          say: 'Captura ese peón. Para tomar una pieza, basta con poner la tuya en su lugar.',
+          instruction: 'Captura el peón de g4',
+          hint: 'Desliza la torre de d4 a g4, sobre el peón.',
+        },
+        e5: {
+          say: 'Eso es. La torre vale cinco peones: es una pieza pesada y valiosa. Se vuelve muy fuerte cuando se abren las columnas, en el final.',
+        },
+      },
+      fou: {
+        title: 'El alfil',
+        summary: 'Corre por las diagonales, y toda su vida se queda en casillas de un solo color.',
+        e1: {
+          say: 'El alfil se mueve por las diagonales, tan lejos como quiera. Tampoco salta nada.',
+        },
+        e2: {
+          say: 'Fíjate bien: este alfil está en una casilla oscura, y todas las casillas a las que puede llegar son oscuras. Un alfil nunca cambia de color de casilla. Ni una vez en toda la partida.',
+        },
+        e3: {
+          say: 'Por eso se habla de la pareja de alfiles: con los dos cubres todas las casillas del tablero. Con uno solo, la mitad se le escapa para siempre.',
+        },
+        e4: {
+          say: 'Te toca. Captura el peón negro de f6.',
+          instruction: 'Captura el peón de f6',
+          hint: 'Sigue la diagonal hacia arriba y a la derecha: d4, e5, f6.',
+        },
+        e5: {
+          say: 'El alfil vale unos tres peones, como el caballo. En una posición abierta, con pocos peones en el centro, suele ser el más fuerte de los dos.',
+        },
+      },
+      dame: {
+        title: 'La dama',
+        summary: 'Torre y alfil en una. La pieza más poderosa, y por eso la más frágil.',
+        e1: {
+          say: 'La dama une la torre y el alfil: líneas rectas y diagonales, tan lejos como quiera. Desde el centro controla veintisiete casillas.',
+        },
+        e2: {
+          say: 'Vale nueve peones. Es enorme, y ese es justo el problema: cualquier pieza enemiga puede tomarla, y la partida se pierde en el acto. A una dama hay que cuidarla.',
+        },
+        e3: {
+          say: 'Esa torre negra de d8 no la defiende nadie, y está en la columna de tu dama. Tómala.',
+          instruction: 'Captura la torre de d8',
+          hint: 'La dama sube recta por la columna d.',
+        },
+        e4: {
+          say: 'Un error muy común al empezar: sacar la dama en las primeras jugadas. Entonces la persiguen piezas enemigas de menos valor, y pierdes tiempo salvándola. Sácala tarde.',
+        },
+      },
+      cavalier: {
+        title: 'El caballo',
+        summary: 'El único que salta. Desconcierta al principio, y es temible cuando lo dominas.',
+        e1: {
+          say: 'El caballo se mueve en L: dos casillas en una dirección y luego una en ángulo recto. Desde d4 puede llegar a ocho casillas.',
+        },
+        e2: {
+          say: 'El truco para no equivocarse nunca: el caballo siempre cambia de color de casilla. De una oscura va a una clara, y al revés. Siempre.',
+        },
+        e3: {
+          say: 'Y sobre todo: es la única pieza que salta por encima de las demás. Aquí el caballo está completamente rodeado, y aun así puede salir. Mira.',
+        },
+        e4: {
+          say: 'Te toca. Sácalo de ese muro: lleva el caballo a c6, por encima de los peones.',
+          instruction: 'Juega el caballo a c6',
+          hint: 'Dos casillas hacia arriba, una a la izquierda. El caballo pasa por encima de todo.',
+        },
+        e5: {
+          say: 'El caballo vale tres peones. Es excelente en posiciones cerradas, llenas de peones, donde los alfiles y las torres se ahogan.',
+        },
+      },
+      pion: {
+        title: 'El peón',
+        summary: 'Avanza recto pero captura en diagonal. Y nunca retrocede.',
+        e1: {
+          say: 'El peón es la pieza más extraña. Avanza una casilla, recto, y nunca hacia atrás. Un peón que ha avanzado no vuelve.',
+        },
+        e2: {
+          say: 'Una excepción: desde su casilla inicial puede avanzar dos casillas de golpe. Solo una vez, en su primera jugada.',
+        },
+        e3: {
+          say: 'Avanza el peón dos casillas, hasta d4.',
+          instruction: 'Juega el peón a d4',
+          hint: 'Toma el peón y ponlo dos casillas más arriba.',
+        },
+        e4: {
+          say: 'Esto es lo que desconcierta a todo el mundo al principio: el peón avanza recto, pero captura **en diagonal**. Estos dos peones negros están a su alcance.',
+        },
+        e5: {
+          say: 'Mira: el peón blanco de d2 puede capturar en c3 o en e3, pero no puede capturar una pieza que tenga justo delante, en d3. Esa pieza simplemente lo bloquearía.',
+        },
+        e6: {
+          say: 'Captura uno de los dos peones.',
+          instruction: 'Captura un peón en diagonal',
+          hint: 'El peón toma en diagonal, una sola casilla.',
+        },
+        e7: {
+          say: 'El peón vale uno. Es la unidad de medida de todo el juego. Pero un peón que llega al otro extremo del tablero se convierte en dama: lo veremos dentro de dos lecciones.',
+        },
+      },
+      roi: {
+        title: 'El rey',
+        summary: 'Se mueve una sola casilla, pero toda la partida gira a su alrededor.',
+        e1: {
+          say: 'El rey se mueve una sola casilla, pero en todas las direcciones. Ocho casillas posibles desde el centro.',
+        },
+        e2: {
+          say: 'Al rey nunca se le captura. Cuando lo atacan se dice que está en jaque, y hay que resolverlo. Tres maneras: mover el rey, capturar al atacante o poner una pieza en medio.',
+        },
+        e3: {
+          say: 'Si ninguna de esas tres respuestas existe, es jaque mate: la partida ha terminado. Ese es el único objetivo del juego.',
+        },
+        e4: {
+          say: 'Una última regla: dos reyes nunca pueden tocarse. Siempre debe haber al menos una casilla entre ellos; si no, se pondrían en jaque el uno al otro.',
+        },
+      },
+      roque: {
+        title: 'El enroque',
+        summary: 'Dos piezas que se mueven en una jugada: la única así de todo el juego.',
+        e1: {
+          say: 'El enroque pone al rey a salvo. Es la única jugada en la que se mueven dos piezas a la vez: el rey y una torre.',
+        },
+        e2: {
+          say: 'Enroque corto: el rey da dos pasos hacia la torre, y la torre salta por encima de él para quedar justo a su lado. Mira.',
+        },
+        e3: {
+          say: 'Haz el enroque corto. Toma el rey y llévalo a g1: la torre lo seguirá sola.',
+          instruction: 'Haz el enroque corto',
+          hint: 'Toma el rey de e1 y ponlo en g1.',
+        },
+        e4: {
+          say: 'Perfecto. Tu rey está ahora detrás de tres peones intactos, y tu torre ha salido de su esquina. Dos problemas resueltos en una jugada.',
+        },
+        e5: {
+          say: 'Cuatro condiciones para enrocar. El rey no se ha movido nunca. La torre en cuestión no se ha movido nunca. Las casillas entre ellos están vacías. Y el rey no está en jaque, no cruza una casilla atacada y no llega a una casilla atacada.',
+        },
+        e6: {
+          say: 'También existe el enroque largo: el rey va a c1 y la torre de a1 llega a d1. Deja al rey un poco menos protegido, pero activa antes la torre.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Al paso y promoción',
+        summary: 'Las dos reglas que nadie adivina por su cuenta.',
+        e1: {
+          say: 'La captura al paso. El peón negro acaba de avanzar dos casillas de golpe, pasando junto a tu peón. La regla dice que puedes capturarlo como si hubiera avanzado solo una.',
+        },
+        e2: {
+          say: 'Así, tu peón de e5 captura en d6, y el peón negro desaparece de d5. Pruébalo.',
+          instruction: 'Captura al paso: juega el peón a d6',
+          hint: 'Pon tu peón de e5 en d6, justo detrás del peón negro.',
+        },
+        e3: {
+          say: 'Atención: esta captura solo es posible **de inmediato**. Si juegas otra cosa, la ocasión se pierde para siempre.',
+        },
+        e4: {
+          say: 'Ahora, la promoción. Un peón que llega a la última fila se convierte en otra pieza. Tú eliges: dama, torre, alfil o caballo.',
+        },
+        e5: {
+          say: 'Avanza el peón a d8 y pide una dama: es lo que se elige en más del noventa y nueve por ciento de los casos.',
+          instruction: 'Promociona el peón a dama',
+          hint: 'Avanza el peón una casilla y luego elige la dama en el menú.',
+        },
+        e6: {
+          say: 'Un peón que valía uno se convierte en una pieza que vale nueve. Por eso cada peón importa muchísimo en el final: es una dama en potencia.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Jaque, mate y ahogado',
+        summary: 'Cómo se gana, y cómo se escapa la victoria por un pelo.',
+        e1: {
+          say: 'Una torre en la columna del rey enemigo: eso es un jaque. El rey negro está atacado y tiene que reaccionar.',
+        },
+        e2: {
+          say: 'Con dos torres puedes forzar el mate. Esta es la técnica de la escalera: la de h7 ya corta la séptima fila, solo falta dar jaque en la última.',
+        },
+        e3: {
+          say: 'Juega la torre a a8: da jaque en la última fila, y la otra torre impide que el rey baje.',
+          instruction: 'Juega la torre a a8',
+          hint: 'La torre de a1 sube a lo alto de su columna.',
+        },
+        e4: {
+          say: 'Jaque mate. El rey negro está atacado, no puede huir a la séptima fila porque la otra torre la controla, y no tiene nada que capturar ni que interponer. Se acabó.',
+        },
+        e5: {
+          say: 'Ahora, la trampa que desespera a todo el que empieza: el ahogado. Aquí juegan las negras. Su rey **no** está en jaque. Pero todas las casillas a su alrededor están controladas, y no tienen otra pieza.',
+        },
+        e6: {
+          say: 'Ninguna jugada legal y ningún jaque: es ahogado, y la partida es tablas. Las blancas tenían una dama entera de más y no han ganado nada. Recuérdalo bien: cuando a tu rival no le quede casi nada, déjale siempre una casilla.',
+        },
+      },
       valeurs: {
-        title: 'Cuánto vale cada pieza',
+        title: 'Lo que vale cada pieza',
+        summary: 'Una escala sencilla que te dirá, en cada cambio, si sales ganando.',
+        e1: {
+          say: 'La escala universal. El peón vale uno. El caballo y el alfil valen tres. La torre vale cinco. La dama vale nueve. El rey no tiene valor: está por encima de todo y nunca se cambia.',
+        },
+        e2: {
+          say: '¿Para qué sirve? Para decidir en un segundo si un cambio es bueno. Dar un caballo por una torre es tres contra cinco: excelente. Eso se llama ganar la calidad.',
+        },
+        e3: {
+          say: 'Pero estos números son solo un punto de partida. Un caballo bien colocado en el centro vale más que una torre encerrada en una esquina. Y si puedes dar mate, el material deja de contar.',
+        },
+        e4: {
+          say: 'Un ejemplo: las blancas acaban de entregar un alfil, tres puntos, por un solo peón. A primera vista es absurdo. Pero el rey negro queda fuera de su refugio, y el ataque que sigue vale mucho más que tres puntos.',
+        },
+        e5: {
+          say: 'Ahí está toda la belleza del juego: el material es una brújula, no una ley. Aprenderás cuándo seguirla y cuándo traicionarla.',
+        },
       },
     },
     mats: {

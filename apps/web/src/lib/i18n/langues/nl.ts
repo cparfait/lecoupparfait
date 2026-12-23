@@ -3726,8 +3726,248 @@ export const nl: Traduction = {
 
   lecons: {
     bases: {
+      title: 'De basis',
+      description:
+        'Het bord, de zes stukken, de drie bijzondere regels. Over een uur kun je een hele partij spelen zonder je ooit af te vragen of een zet mag.',
+      echiquier: {
+        title: 'Het bord en zijn velden',
+        summary: 'Vierenzestig velden, en elk heeft een naam. Dat is de taal van het spel.',
+        e1: {
+          say: 'Dit is een schaakbord. Vierenzestig velden, acht lijnen en acht rijen. Eén regel vóór al het andere: het veld rechtsonder moet altijd licht zijn.',
+        },
+        e2: {
+          say: 'De lijnen hebben letters, van a tot h, te beginnen links. De rijen hebben cijfers, van 1 tot 8, te beginnen onderaan.',
+        },
+        e3: {
+          say: 'Zo heeft elk veld een naam: de letter van de lijn en dan het cijfer van de rij. Dit is e4, in het hart van het bord.',
+        },
+        e4: {
+          say: 'Deze vier centrumvelden — d4, d5, e4, e5 — zijn de belangrijkste van het bord. Een stuk in het centrum beheerst veel meer velden dan een stuk in een hoek. Onthoud het: dit is de eerste regel van de strategie.',
+        },
+        e5: {
+          say: 'Dit is de beginstelling. Wit onderaan, zwart bovenaan. Een trucje om je nooit te vergissen: de dame staat op een veld van haar eigen kleur. Witte dame op een licht veld, zwarte dame op een donker.',
+        },
+      },
+      tour: {
+        title: 'De toren',
+        summary: 'Hij gaat rechtdoor, zo ver hij wil. De eenvoudigste, en geducht.',
+        e1: {
+          say: 'De toren gaat rechtdoor: over zijn lijn of over zijn rij. Zo ver hij wil, zolang de weg vrij is.',
+        },
+        e2: {
+          say: 'Jouw beurt. Breng de toren naar het eind van zijn lijn, naar d8.',
+          instruction: 'Speel de toren naar d8',
+          hint: 'Pak de toren en schuif hem omhoog, helemaal tot d8.',
+        },
+        e3: {
+          say: 'De toren springt nooit over een stuk. Hier staat die zwarte pion op g4 in de weg: hij kan tot g4 gaan om hem te slaan, maar niet verder.',
+        },
+        e4: {
+          say: 'Sla die pion. Om een stuk te slaan zet je het jouwe gewoon op die plek.',
+          instruction: 'Sla de pion op g4',
+          hint: 'Schuif de toren van d4 naar g4, op de pion.',
+        },
+        e5: {
+          say: 'Precies. De toren is vijf pionnen waard: een zwaar en kostbaar stuk. Hij wordt heel sterk als de lijnen opengaan, in het eindspel.',
+        },
+      },
+      fou: {
+        title: 'De loper',
+        summary: 'Hij loopt over de diagonalen, en blijft zijn hele leven op velden van één kleur.',
+        e1: {
+          say: 'De loper gaat over de diagonalen, zo ver hij wil. Ook hij springt nergens overheen.',
+        },
+        e2: {
+          say: 'Kijk goed: deze loper staat op een donker veld, en elk veld dat hij kan bereiken is donker. Een loper wisselt nooit van veldkleur. Geen enkele keer in de hele partij.',
+        },
+        e3: {
+          say: 'Daarom spreekt men van het loperpaar: met allebei bestrijk je alle velden van het bord. Met maar één ontsnapt de helft je voorgoed.',
+        },
+        e4: {
+          say: 'Jouw beurt. Sla de zwarte pion op f6.',
+          instruction: 'Sla de pion op f6',
+          hint: 'Volg de diagonaal rechts omhoog: d4, e5, f6.',
+        },
+        e5: {
+          say: 'De loper is ongeveer drie pionnen waard, net als het paard. In een open stelling, met weinig pionnen in het centrum, is hij vaak de sterkste van de twee.',
+        },
+      },
+      dame: {
+        title: 'De dame',
+        summary: 'Toren en loper in één. Het machtigste stuk, en dus het kwetsbaarste.',
+        e1: {
+          say: 'De dame verenigt toren en loper: rechte lijnen en diagonalen, zo ver ze wil. Vanuit het centrum beheerst ze zevenentwintig velden.',
+        },
+        e2: {
+          say: 'Ze is negen pionnen waard. Dat is enorm, en precies daar zit het probleem: elk vijandelijk stuk kan haar slaan, en dan is de partij meteen verloren. Op een dame moet je passen.',
+        },
+        e3: {
+          say: 'Die zwarte toren op d8 wordt door niemand gedekt, en hij staat op de lijn van jouw dame. Sla hem.',
+          instruction: 'Sla de toren op d8',
+          hint: 'De dame gaat recht omhoog over de d-lijn.',
+        },
+        e4: {
+          say: 'Een veelgemaakte beginnersfout: de dame in de eerste zetten naar buiten brengen. Ze wordt dan opgejaagd door stukken die minder waard zijn, en jij verliest tijd om haar te redden. Breng haar pas laat in het spel.',
+        },
+      },
+      cavalier: {
+        title: 'Het paard',
+        summary: 'Het enige dat springt. Eerst verwarrend, geducht als je het beheerst.',
+        e1: {
+          say: 'Het paard gaat in een L: twee velden in één richting, dan één haaks daarop. Vanaf d4 kan het acht velden bereiken.',
+        },
+        e2: {
+          say: 'Het trucje om je nooit te vergissen: het paard wisselt altijd van veldkleur. Van een donker veld gaat het naar een licht, en omgekeerd. Altijd.',
+        },
+        e3: {
+          say: 'En vooral: het is het enige stuk dat over andere heen springt. Hier is het paard helemaal ingesloten, en toch kan het eruit. Kijk.',
+        },
+        e4: {
+          say: 'Jouw beurt. Haal het uit die muur: speel het paard naar c6, over de pionnen heen.',
+          instruction: 'Speel het paard naar c6',
+          hint: 'Twee velden omhoog, één naar links. Het paard gaat overal overheen.',
+        },
+        e5: {
+          say: 'Het paard is drie pionnen waard. Het is uitstekend in gesloten stellingen vol pionnen, waar lopers en torens stikken.',
+        },
+      },
+      pion: {
+        title: 'De pion',
+        summary: 'Hij gaat rechtdoor maar slaat schuin. En hij gaat nooit terug.',
+        e1: {
+          say: 'De pion is het vreemdste stuk. Hij gaat één veld vooruit, recht, en nooit achteruit. Een pion die is opgerukt, komt niet terug.',
+        },
+        e2: {
+          say: 'Eén uitzondering: vanaf zijn beginveld mag hij twee velden tegelijk vooruit. Maar één keer, bij zijn eerste zet.',
+        },
+        e3: {
+          say: 'Schuif de pion twee velden op, naar d4.',
+          instruction: 'Speel de pion naar d4',
+          hint: 'Pak de pion en zet hem twee velden hoger.',
+        },
+        e4: {
+          say: 'Dit verwart iedereen in het begin: de pion gaat rechtdoor, maar hij slaat **schuin**. Deze twee zwarte pionnen zijn binnen zijn bereik.',
+        },
+        e5: {
+          say: 'Kijk: de witte pion op d2 kan slaan op c3 of op e3, maar niet een stuk dat vlak voor hem op d3 staat. Dat stuk zou hem gewoon blokkeren.',
+        },
+        e6: {
+          say: 'Sla een van de twee pionnen.',
+          instruction: 'Sla schuin een pion',
+          hint: 'De pion slaat schuin, één veld ver.',
+        },
+        e7: {
+          say: 'De pion is één waard. Hij is de meeteenheid van het hele spel. Maar een pion die de overkant van het bord haalt, wordt een dame: daar komen we over twee lessen op terug.',
+        },
+      },
+      roi: {
+        title: 'De koning',
+        summary: 'Hij gaat maar één veld, maar de hele partij draait om hem.',
+        e1: {
+          say: 'De koning gaat maar één veld, maar in alle richtingen. Acht mogelijke velden vanuit het centrum.',
+        },
+        e2: {
+          say: 'De koning wordt nooit geslagen. Wordt hij aangevallen, dan staat hij schaak, en daar moet iets aan gebeuren. Drie manieren: de koning verzetten, de aanvaller slaan of er een stuk tussen zetten.',
+        },
+        e3: {
+          say: 'Bestaat geen van die drie antwoorden, dan is het schaakmat: de partij is voorbij. Dat is het enige doel van het spel.',
+        },
+        e4: {
+          say: 'Nog één regel: twee koningen mogen elkaar nooit raken. Er moet altijd minstens één veld tussen zitten, anders zouden ze elkaar schaak zetten.',
+        },
+      },
+      roque: {
+        title: 'De rokade',
+        summary: 'Twee stukken in één zet: de enige zet van dat soort in het hele spel.',
+        e1: {
+          say: 'De rokade brengt de koning in veiligheid. Het is de enige zet waarbij twee stukken tegelijk bewegen: de koning en een toren.',
+        },
+        e2: {
+          say: 'Korte rokade: de koning doet twee stappen naar de toren toe, en de toren springt over hem heen en landt vlak naast hem. Kijk.',
+        },
+        e3: {
+          say: 'Rokeer kort. Pak de koning en zet hem op g1: de toren volgt vanzelf.',
+          instruction: 'Rokeer kort',
+          hint: 'Pak de koning op e1 en zet hem op g1.',
+        },
+        e4: {
+          say: 'Perfect. Je koning staat nu achter drie onaangeroerde pionnen, en je toren is uit zijn hoek gekomen. Twee problemen opgelost in één zet.',
+        },
+        e5: {
+          say: 'Vier voorwaarden om te rokeren. De koning heeft nooit gespeeld. De toren in kwestie heeft nooit gespeeld. De velden ertussen zijn leeg. En de koning staat niet schaak, gaat niet over een aangevallen veld en komt er ook niet op terecht.',
+        },
+        e6: {
+          say: 'Er is ook de lange rokade: de koning gaat naar c1, de toren van a1 komt op d1. De koning staat dan iets minder veilig, maar de toren doet eerder mee.',
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant en promotie',
+        summary: 'De twee regels die niemand zelf bedenkt.',
+        e1: {
+          say: 'En passant slaan. De zwarte pion is net twee velden tegelijk opgerukt, langs jouw pion. De regel zegt dat je hem mag slaan alsof hij er maar één had gedaan.',
+        },
+        e2: {
+          say: 'Je pion op e5 slaat dus op d6, en de zwarte pion verdwijnt van d5. Probeer maar.',
+          instruction: 'Sla en passant: speel de pion naar d6',
+          hint: 'Zet je pion van e5 op d6, vlak achter de zwarte pion.',
+        },
+        e3: {
+          say: 'Let op: dit slaan kan alleen **meteen**. Speel je iets anders, dan is de kans voorgoed verkeken.',
+        },
+        e4: {
+          say: 'En nu de promotie. Een pion die de laatste rij haalt, verandert in een ander stuk. Jij kiest: dame, toren, loper of paard.',
+        },
+        e5: {
+          say: 'Schuif de pion op naar d8 en neem een dame: dat is de keuze in meer dan negenennegentig procent van de gevallen.',
+          instruction: 'Laat de pion promoveren tot dame',
+          hint: 'Schuif de pion één veld op en kies dan de dame in het menu.',
+        },
+        e6: {
+          say: 'Een pion die één waard is, wordt een stuk dat negen waard is. Daarom telt elke pion zo zwaar in het eindspel: het is een dame in wording.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Schaak, mat en pat',
+        summary: 'Hoe je wint, en hoe je de winst op een haar na mist.',
+        e1: {
+          say: 'Een toren op de lijn van de vijandelijke koning: dat is schaak. De zwarte koning wordt aangevallen en moet reageren.',
+        },
+        e2: {
+          say: 'Met twee torens kun je mat afdwingen. Dit is de traptechniek: die op h7 snijdt de zevende rij al af, je hoeft alleen nog schaak te geven op de laatste.',
+        },
+        e3: {
+          say: 'Speel de toren naar a8: hij geeft schaak op de laatste rij, en de andere toren houdt de koning tegen.',
+          instruction: 'Speel de toren naar a8',
+          hint: 'De toren op a1 gaat naar het eind van zijn lijn.',
+        },
+        e4: {
+          say: 'Schaakmat. De zwarte koning wordt aangevallen, hij kan niet naar de zevende rij vluchten omdat de andere toren die beheerst, en hij kan niets slaan of ertussen zetten. Partij voorbij.',
+        },
+        e5: {
+          say: 'Nu de val waar iedereen in het begin gek van wordt: pat. Hier is zwart aan zet. De koning staat **niet** schaak. Maar elk veld om hem heen wordt beheerst, en zwart heeft geen ander stuk.',
+        },
+        e6: {
+          say: 'Geen legale zet en geen schaak: dat is pat, en de partij is remise. Wit stond een hele dame voor en heeft niets gewonnen. Onthoud het goed: heeft je tegenstander bijna niets meer, laat dan altijd een veld vrij.',
+        },
+      },
       valeurs: {
         title: 'Wat elk stuk waard is',
+        summary: 'Een eenvoudige schaal die je bij elke ruil vertelt of je er beter van wordt.',
+        e1: {
+          say: 'De algemene schaal. De pion is één waard. Het paard en de loper zijn drie waard. De toren is vijf waard. De dame is negen waard. De koning heeft geen waarde: hij staat boven alles en wordt nooit geruild.',
+        },
+        e2: {
+          say: 'Waar is dat goed voor? Om in een seconde te beslissen of een ruil goed is. Een paard geven voor een toren is drie tegen vijf: uitstekend. Dat heet de kwaliteit winnen.',
+        },
+        e3: {
+          say: 'Maar deze getallen zijn maar een vertrekpunt. Een goed geplaatst paard in het centrum is meer waard dan een toren die vastzit in een hoek. En kun je mat geven, dan telt materiaal helemaal niet meer.',
+        },
+        e4: {
+          say: 'Een voorbeeld: wit heeft net een loper gegeven, drie punten, voor één pion. Op het eerste gezicht absurd. Maar de zwarte koning wordt uit zijn schuilplaats gesleurd, en de aanval die volgt is veel meer waard dan drie punten.',
+        },
+        e5: {
+          say: 'Dat is de hele schoonheid van het spel: materiaal is een kompas, geen wet. Je zult leren wanneer je het volgt en wanneer niet.',
+        },
       },
     },
     mats: {

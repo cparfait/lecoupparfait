@@ -3750,8 +3750,250 @@ export const de: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Die Grundlagen',
+      description:
+        'Das Brett, die sechs Figuren, die drei Sonderregeln. In einer Stunde kannst du eine ganze Partie spielen, ohne dich je zu fragen, ob ein Zug erlaubt ist.',
+      echiquier: {
+        title: 'Das Brett und seine Felder',
+        summary:
+          'Vierundsechzig Felder, und jedes hat einen Namen. Das ist die Sprache des Spiels.',
+        e1: {
+          say: 'Das ist ein Schachbrett. Vierundsechzig Felder, acht Linien und acht Reihen. Eine Regel vor allem anderen: Das Feld unten rechts muss immer hell sein.',
+        },
+        e2: {
+          say: 'Die Linien tragen Buchstaben, von a bis h, von links an. Die Reihen tragen Zahlen, von 1 bis 8, von unten an.',
+        },
+        e3: {
+          say: 'So hat jedes Feld einen Namen: den Buchstaben seiner Linie, dann die Zahl seiner Reihe. Hier ist e4, im Herzen des Bretts.',
+        },
+        e4: {
+          say: 'Diese vier Zentralfelder — d4, d5, e4, e5 — sind die wichtigsten des Bretts. Eine Figur im Zentrum beherrscht viel mehr Felder als eine Figur in der Ecke. Merk es dir: Das ist die erste Regel der Strategie.',
+        },
+        e5: {
+          say: 'Das ist die Grundstellung. Weiß unten, Schwarz oben. Ein kleiner Trick, damit es immer stimmt: Die Dame steht auf dem Feld ihrer Farbe. Weiße Dame auf hellem Feld, schwarze Dame auf dunklem.',
+        },
+      },
+      tour: {
+        title: 'Der Turm',
+        summary: 'Er zieht geradeaus, so weit er will. Die einfachste Figur, und eine gefürchtete.',
+        e1: {
+          say: 'Der Turm zieht geradeaus: auf seiner Linie oder auf seiner Reihe. So weit er will, solange der Weg frei ist.',
+        },
+        e2: {
+          say: 'Du bist dran. Bring den Turm ans obere Ende seiner Linie, nach d8.',
+          instruction: 'Spiel den Turm nach d8',
+          hint: 'Nimm den Turm und schieb ihn nach oben, bis d8.',
+        },
+        e3: {
+          say: 'Der Turm springt nie über eine Figur. Hier versperrt ihm der schwarze Bauer auf g4 den Weg: Er kann bis g4 ziehen und ihn schlagen, aber nicht weiter.',
+        },
+        e4: {
+          say: 'Schlag diesen Bauern. Um eine Figur zu schlagen, stellst du deine einfach an ihren Platz.',
+          instruction: 'Schlag den Bauern auf g4',
+          hint: 'Schieb den Turm von d4 nach g4, auf den Bauern.',
+        },
+        e5: {
+          say: 'Genau. Der Turm ist fünf Bauern wert: eine schwere, wertvolle Figur. Er wird sehr stark, wenn sich im Endspiel die Linien öffnen.',
+        },
+      },
+      fou: {
+        title: 'Der Läufer',
+        summary:
+          'Er läuft auf den Diagonalen — und bleibt sein Leben lang auf Feldern einer Farbe.',
+        e1: {
+          say: 'Der Läufer zieht auf den Diagonalen, so weit er will. Auch er springt über nichts.',
+        },
+        e2: {
+          say: 'Schau genau hin: Dieser Läufer steht auf einem dunklen Feld, und jedes Feld, das er erreicht, ist dunkel. Ein Läufer wechselt nie die Feldfarbe. In der ganzen Partie nicht ein Mal.',
+        },
+        e3: {
+          say: 'Darum spricht man vom Läuferpaar: Mit beiden deckst du alle Felder des Bretts ab. Mit nur einem entgeht dir die Hälfte für immer.',
+        },
+        e4: {
+          say: 'Du bist dran. Schlag den schwarzen Bauern auf f6.',
+          instruction: 'Schlag den Bauern auf f6',
+          hint: 'Folge der Diagonale nach rechts oben: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Der Läufer ist etwa drei Bauern wert, wie der Springer. In einer offenen Stellung mit wenigen Bauern im Zentrum ist er oft der stärkere von beiden.',
+        },
+      },
+      dame: {
+        title: 'Die Dame',
+        summary: 'Turm und Läufer in einem. Die mächtigste Figur — und deshalb die verletzlichste.',
+        e1: {
+          say: 'Die Dame vereint Turm und Läufer: Geraden und Diagonalen, so weit sie will. Vom Zentrum aus beherrscht sie siebenundzwanzig Felder.',
+        },
+        e2: {
+          say: 'Sie ist neun Bauern wert. Das ist enorm, und genau da liegt das Problem: Jede gegnerische Figur kann sie schlagen, und dann ist die Partie auf der Stelle verloren. Auf eine Dame muss man aufpassen.',
+        },
+        e3: {
+          say: 'Dieser schwarze Turm auf d8 ist von niemandem gedeckt, und er steht auf der Linie deiner Dame. Schlag ihn.',
+          instruction: 'Schlag den Turm auf d8',
+          hint: 'Die Dame geht auf der d-Linie geradewegs nach oben.',
+        },
+        e4: {
+          say: 'Ein sehr häufiger Anfängerfehler: die Dame in den ersten Zügen herauszubringen. Dann wird sie von weniger wertvollen Figuren gejagt, und du verlierst Zeit, um sie zu retten. Bring sie spät heraus.',
+        },
+      },
+      cavalier: {
+        title: 'Der Springer',
+        summary: 'Der Einzige, der springt. Anfangs verwirrend, gezähmt gefürchtet.',
+        e1: {
+          say: 'Der Springer zieht in L-Form: zwei Felder in eine Richtung, dann eins im rechten Winkel. Von d4 aus erreicht er acht Felder.',
+        },
+        e2: {
+          say: 'Der Trick, damit es immer stimmt: Der Springer wechselt jedes Mal die Feldfarbe. Von einem dunklen Feld geht er auf ein helles, und umgekehrt. Immer.',
+        },
+        e3: {
+          say: 'Und vor allem: Er ist die einzige Figur, die über andere springt. Hier ist der Springer völlig eingemauert, und doch kommt er heraus. Schau.',
+        },
+        e4: {
+          say: 'Du bist dran. Hol ihn aus dieser Mauer: Spiel den Springer nach c6, über die Bauern hinweg.',
+          instruction: 'Spiel den Springer nach c6',
+          hint: 'Zwei Felder nach oben, eins nach links. Der Springer kommt über alles hinweg.',
+        },
+        e5: {
+          say: 'Der Springer ist drei Bauern wert. Er ist hervorragend in geschlossenen Stellungen voller Bauern, wo Läufer und Türme keine Luft bekommen.',
+        },
+      },
+      pion: {
+        title: 'Der Bauer',
+        summary: 'Er zieht geradeaus, schlägt aber schräg. Und er geht nie zurück.',
+        e1: {
+          say: 'Der Bauer ist die seltsamste Figur. Er zieht ein Feld, geradeaus, und nie rückwärts. Ein vorgerückter Bauer kehrt nicht um.',
+        },
+        e2: {
+          say: 'Eine Ausnahme: Von seinem Ausgangsfeld darf er zwei Felder auf einmal vorrücken. Nur einmal, bei seinem ersten Zug.',
+        },
+        e3: {
+          say: 'Rück den Bauern zwei Felder vor, nach d4.',
+          instruction: 'Spiel den Bauern nach d4',
+          hint: 'Nimm den Bauern und stell ihn zwei Felder höher.',
+        },
+        e4: {
+          say: 'Das verwirrt am Anfang alle: Der Bauer zieht geradeaus, aber er schlägt **schräg**. Diese beiden schwarzen Bauern sind in seiner Reichweite.',
+        },
+        e5: {
+          say: 'Schau: Der weiße Bauer auf d2 kann auf c3 oder auf e3 schlagen, aber nicht eine Figur, die direkt vor ihm auf d3 steht. Die würde ihn einfach blockieren.',
+        },
+        e6: {
+          say: 'Schlag einen der beiden Bauern.',
+          instruction: 'Schlag schräg einen Bauern',
+          hint: 'Der Bauer schlägt schräg, nur ein Feld weit.',
+        },
+        e7: {
+          say: 'Der Bauer ist eins wert. Er ist die Maßeinheit des ganzen Spiels. Aber ein Bauer, der das andere Ende des Bretts erreicht, wird zur Dame — dazu kommen wir in zwei Lektionen.',
+        },
+      },
+      roi: {
+        title: 'Der König',
+        summary: 'Er zieht nur ein Feld — aber die ganze Partie dreht sich um ihn.',
+        e1: {
+          say: 'Der König zieht nur ein Feld, aber in jede Richtung. Acht mögliche Felder vom Zentrum aus.',
+        },
+        e2: {
+          say: 'Der König wird nie geschlagen. Wird er angegriffen, steht er im Schach, und das muss abgewehrt werden. Drei Wege: den König ziehen, den Angreifer schlagen oder eine Figur dazwischenstellen.',
+        },
+        e3: {
+          say: 'Gibt es keine dieser drei Antworten, ist es Schachmatt: Die Partie ist vorbei. Das ist das einzige Ziel des Spiels.',
+        },
+        e4: {
+          say: 'Eine letzte Regel: Zwei Könige dürfen sich nie berühren. Zwischen ihnen muss immer mindestens ein Feld liegen, sonst stünden sie sich gegenseitig im Schach.',
+        },
+      },
+      roque: {
+        title: 'Die Rochade',
+        summary: 'Zwei Figuren in einem Zug: der einzige solche Zug im ganzen Spiel.',
+        e1: {
+          say: 'Die Rochade bringt den König in Sicherheit. Es ist der einzige Zug, bei dem sich zwei Figuren zugleich bewegen: der König und ein Turm.',
+        },
+        e2: {
+          say: 'Kurze Rochade: Der König geht zwei Schritte auf den Turm zu, und der Turm springt über ihn und landet direkt neben ihm. Schau.',
+        },
+        e3: {
+          say: 'Rochiere kurz. Nimm den König und stell ihn nach g1: Der Turm folgt von selbst.',
+          instruction: 'Rochiere kurz',
+          hint: 'Nimm den König auf e1 und stell ihn auf g1.',
+        },
+        e4: {
+          say: 'Perfekt. Dein König steht jetzt hinter drei unberührten Bauern, und dein Turm ist aus seiner Ecke heraus. Zwei Probleme mit einem Zug gelöst.',
+        },
+        e5: {
+          say: 'Vier Bedingungen für die Rochade. Der König hat noch nie gezogen. Der betreffende Turm hat noch nie gezogen. Die Felder dazwischen sind leer. Und der König steht nicht im Schach, überquert kein angegriffenes Feld und landet auf keinem.',
+        },
+        e6: {
+          say: 'Es gibt auch die lange Rochade: Der König geht nach c1, der Turm von a1 kommt nach d1. Der König steht dann etwas weniger geschützt, aber der Turm wird früher aktiv.',
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant und Umwandlung',
+        summary: 'Die zwei Regeln, auf die niemand von allein kommt.',
+        e1: {
+          say: 'Das Schlagen en passant. Der schwarze Bauer ist gerade zwei Felder auf einmal vorgerückt, an deinem Bauern vorbei. Die Regel sagt: Du darfst ihn schlagen, als wäre er nur eins vorgerückt.',
+        },
+        e2: {
+          say: 'Dein Bauer auf e5 schlägt also auf d6, und der schwarze Bauer verschwindet von d5. Probier es.',
+          instruction: 'Schlag en passant: Spiel den Bauern nach d6',
+          hint: 'Stell deinen Bauern von e5 auf d6, direkt hinter den schwarzen Bauern.',
+        },
+        e3: {
+          say: 'Achtung: Dieses Schlagen ist nur **sofort** möglich. Spielst du etwas anderes, ist die Gelegenheit für immer vorbei.',
+        },
+        e4: {
+          say: 'Jetzt die Umwandlung. Ein Bauer, der die letzte Reihe erreicht, wird zu einer anderen Figur. Du wählst: Dame, Turm, Läufer oder Springer.',
+        },
+        e5: {
+          say: 'Rück den Bauern nach d8 vor und nimm eine Dame — das ist die Wahl in mehr als neunundneunzig Prozent der Fälle.',
+          instruction: 'Wandle den Bauern in eine Dame um',
+          hint: 'Rück den Bauern ein Feld vor und wähl dann im Menü die Dame.',
+        },
+        e6: {
+          say: 'Ein Bauer, der eins wert ist, wird zu einer Figur, die neun wert ist. Darum zählt im Endspiel jeder Bauer so viel: Er ist eine künftige Dame.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Schach, Matt und Patt',
+        summary: 'Wie man gewinnt, und wie man den Sieg um Haaresbreite verpasst.',
+        e1: {
+          say: 'Ein Turm auf der Linie des gegnerischen Königs: Das ist Schach. Der schwarze König ist angegriffen und muss reagieren.',
+        },
+        e2: {
+          say: 'Mit zwei Türmen kannst du das Matt erzwingen. Das ist die Treppentechnik: Der Turm auf h7 sperrt schon die siebte Reihe, es fehlt nur noch das Schach auf der letzten.',
+        },
+        e3: {
+          say: 'Spiel den Turm nach a8: Er gibt Schach auf der letzten Reihe, und der andere Turm lässt den König nicht herunter.',
+          instruction: 'Spiel den Turm nach a8',
+          hint: 'Der Turm auf a1 geht ans obere Ende seiner Linie.',
+        },
+        e4: {
+          say: 'Schachmatt. Der schwarze König ist angegriffen, er kann nicht auf die siebte Reihe fliehen, weil der andere Turm sie beherrscht, und er kann nichts schlagen und nichts dazwischenstellen. Die Partie ist vorbei.',
+        },
+        e5: {
+          say: 'Und nun die Falle, die am Anfang alle zur Verzweiflung bringt: das Patt. Hier ist Schwarz am Zug. Der König steht **nicht** im Schach. Aber jedes Feld um ihn herum ist beherrscht, und Schwarz hat keine andere Figur.',
+        },
+        e6: {
+          say: 'Kein legaler Zug und kein Schach: Das ist Patt, und die Partie ist remis. Weiß hatte eine ganze Dame mehr und hat nichts gewonnen. Merk dir gut: Wenn auf der anderen Seite fast nichts mehr steht, lass immer ein Feld frei.',
+        },
+      },
       valeurs: {
         title: 'Was jede Figur wert ist',
+        summary: 'Eine einfache Skala, die dir bei jedem Abtausch sagt, ob er sich für dich lohnt.',
+        e1: {
+          say: 'Die allgemeine Skala. Der Bauer ist eins wert. Springer und Läufer sind drei wert. Der Turm ist fünf wert. Die Dame ist neun wert. Der König hat keinen Wert: Er steht über allem und wird nie getauscht.',
+        },
+        e2: {
+          say: 'Wozu das gut ist? Um in einer Sekunde zu entscheiden, ob ein Tausch gut ist. Einen Springer für einen Turm geben heißt drei gegen fünf: hervorragend. Das nennt man die Qualität gewinnen.',
+        },
+        e3: {
+          say: 'Aber diese Zahlen sind nur ein Ausgangspunkt. Ein gut stehender Springer im Zentrum ist mehr wert als ein Turm, der in der Ecke festsitzt. Und wenn du mattsetzen kannst, zählt das Material gar nicht mehr.',
+        },
+        e4: {
+          say: 'Ein Beispiel: Weiß hat gerade einen Läufer gegeben, drei Punkte, für einen einzigen Bauern. Auf den ersten Blick absurd. Aber der schwarze König wird aus seinem Schutz gezerrt, und der folgende Angriff ist weit mehr als drei Punkte wert.',
+        },
+        e5: {
+          say: 'Das ist die ganze Schönheit des Spiels: Material ist ein Kompass, kein Gesetz. Du wirst lernen, wann du ihm folgst und wann nicht.',
+        },
       },
     },
     mats: {

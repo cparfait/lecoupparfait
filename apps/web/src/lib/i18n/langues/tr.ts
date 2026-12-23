@@ -3660,8 +3660,248 @@ export const tr: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Temeller',
+      description:
+        'Tahta, altı taş, üç özel kural. Bir saat sonra, bir hamlenin geçerli olup olmadığını hiç düşünmeden baştan sona bir oyun oynayabileceksin.',
+      echiquier: {
+        title: 'Tahta ve kareleri',
+        summary: 'Altmış dört kare ve her birinin bir adı var. Oyunun dili bu.',
+        e1: {
+          say: 'İşte bir satranç tahtası. Altmış dört kare, sekiz dikey ve sekiz yatay. Her şeyden önce bir kural: sağ alttaki kare her zaman açık renkli olmalı.',
+        },
+        e2: {
+          say: 'Dikeyler soldan başlayarak a’dan h’ye harflerle gösterilir. Yataylar alttan başlayarak 1’den 8’e sayılarla gösterilir.',
+        },
+        e3: {
+          say: 'Yani her karenin bir adı var: dikeyinin harfi, sonra yatayının sayısı. İşte e4, tahtanın tam kalbinde.',
+        },
+        e4: {
+          say: 'Bu dört merkez kare — d4, d5, e4, e5 — tahtanın en önemli kareleridir. Merkezdeki bir taş, köşedeki bir taştan çok daha fazla kareyi kontrol eder. Aklında tut: stratejinin ilk kuralı bu.',
+        },
+        e5: {
+          say: 'İşte başlangıç konumu. Beyaz altta, siyah üstte. Hiç şaşırmamak için küçük bir ipucu: vezir kendi renginin karesinde durur. Beyaz vezir açık karede, siyah vezir koyu karede.',
+        },
+      },
+      tour: {
+        title: 'Kale',
+        summary: 'Düz gider, istediği kadar uzağa. En basiti ve korkutucu olanı.',
+        e1: {
+          say: 'Kale düz gider: dikeyi boyunca ya da yatayı boyunca. Yol açık olduğu sürece istediği kadar uzağa.',
+        },
+        e2: {
+          say: 'Sıra sende. Kaleyi dikeyinin en üstüne, d8’e götür.',
+          instruction: 'Kaleyi d8’e oyna',
+          hint: 'Kaleyi al ve yukarıya, d8’e kadar kaydır.',
+        },
+        e3: {
+          say: 'Kale hiçbir taşın üstünden atlamaz. Burada g4’teki siyah piyon yolunu kesiyor: onu almak için g4’e kadar gidebilir, daha öteye gidemez.',
+        },
+        e4: {
+          say: 'O piyonu al. Bir taşı almak için kendi taşını onun yerine koyman yeter.',
+          instruction: 'g4’teki piyonu al',
+          hint: 'Kaleyi d4’ten g4’e, piyonun üstüne kaydır.',
+        },
+        e5: {
+          say: 'İşte bu. Kale beş piyon değerindedir: ağır ve kıymetli bir taş. Oyun sonunda dikeyler açılınca çok güçlenir.',
+        },
+      },
+      fou: {
+        title: 'Fil',
+        summary: 'Çaprazlarda koşar ve ömrü boyunca tek renkteki karelerde kalır.',
+        e1: {
+          say: 'Fil çaprazlarda gider, istediği kadar uzağa. O da hiçbir şeyin üstünden atlamaz.',
+        },
+        e2: {
+          say: 'Dikkatle bak: bu fil koyu bir karede ve ulaşabildiği her kare koyu. Fil hiçbir zaman kare rengi değiştirmez. Bütün oyun boyunca bir kez bile.',
+        },
+        e3: {
+          say: 'Fil çiftinden bu yüzden söz edilir: ikisiyle tahtanın bütün karelerine ulaşırsın. Tek fille karelerin yarısı sonsuza dek elinden kaçar.',
+        },
+        e4: {
+          say: 'Sıra sende. f6’daki siyah piyonu al.',
+          instruction: 'f6’daki piyonu al',
+          hint: 'Çaprazı sağ yukarı doğru izle: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Fil, at gibi yaklaşık üç piyon değerindedir. Merkezde az piyon olan açık bir konumda ikisinin çoğu zaman daha güçlüsüdür.',
+        },
+      },
+      dame: {
+        title: 'Vezir',
+        summary: 'Kale ile fil bir arada. En güçlü taş, bu yüzden de en hassası.',
+        e1: {
+          say: 'Vezir kaleyle fili birleştirir: düz çizgiler ve çaprazlar, istediği kadar uzağa. Merkezden yirmi yedi kareyi kontrol eder.',
+        },
+        e2: {
+          say: 'Dokuz piyon değerindedir. Bu çok büyük bir değer ve sorun tam da bu: herhangi bir rakip taş onu alabilir ve oyun o anda kaybedilir. Vezire iyi bakmak gerekir.',
+        },
+        e3: {
+          say: 'd8’deki siyah kaleyi kimse korumuyor ve kale senin vezirinin dikeyinde. Al onu.',
+          instruction: 'd8’deki kaleyi al',
+          hint: 'Vezir d dikeyinde dümdüz yukarı çıkar.',
+        },
+        e4: {
+          say: 'Yeni başlayanların çok sık yaptığı bir hata: veziri ilk hamlelerde çıkarmak. O zaman daha az değerli rakip taşlar onu kovalar ve sen onu kurtarmak için zaman kaybedersin. Onu geç çıkar.',
+        },
+      },
+      cavalier: {
+        title: 'At',
+        summary: 'Atlayan tek taş. Başta şaşırtır, alışınca korkutucudur.',
+        e1: {
+          say: 'At L çizerek gider: bir yönde iki kare, sonra dik açıyla bir kare. d4’ten sekiz kareye ulaşabilir.',
+        },
+        e2: {
+          say: 'Hiç şaşırmamak için ipucu: at her seferinde kare rengi değiştirir. Koyu kareden açığa, açıktan koyuya gider. Her zaman.',
+        },
+        e3: {
+          say: 'En önemlisi: diğer taşların üstünden atlayan tek taştır. Burada at tamamen çevrili ama yine de çıkabilir. Bak.',
+        },
+        e4: {
+          say: 'Sıra sende. Onu bu duvardan çıkar: atı piyonların üstünden c6’ya oyna.',
+          instruction: 'Atı c6’ya oyna',
+          hint: 'İki kare yukarı, bir kare sola. At her şeyin üstünden geçer.',
+        },
+        e5: {
+          say: 'At üç piyon değerindedir. Piyonlarla dolu kapalı konumlarda çok iyidir; oralarda filler ve kaleler boğulur.',
+        },
+      },
+      pion: {
+        title: 'Piyon',
+        summary: 'Düz gider ama çapraz alır. Ve asla geri dönmez.',
+        e1: {
+          say: 'Piyon en tuhaf taştır. Bir kare gider, dümdüz ileri, asla geri değil. İlerleyen piyon geri gelmez.',
+        },
+        e2: {
+          say: 'Bir istisna: başlangıç karesinden bir seferde iki kare ilerleyebilir. Yalnızca bir kez, ilk hamlesinde.',
+        },
+        e3: {
+          say: 'Piyonu iki kare ilerlet, d4’e.',
+          instruction: 'Piyonu d4’e oyna',
+          hint: 'Piyonu al ve iki kare yukarıya koy.',
+        },
+        e4: {
+          say: 'Başta herkesi şaşırtan şey şu: piyon düz gider ama **çapraz** alır. Bu iki siyah piyon onun erişiminde.',
+        },
+        e5: {
+          say: 'Bak: d2’deki beyaz piyon c3’te ya da e3’te alabilir ama tam önünde, d3’te duran bir taşı alamaz. O taş yalnızca yolunu keser.',
+        },
+        e6: {
+          say: 'İki piyondan birini al.',
+          instruction: 'Çapraz bir piyon al',
+          hint: 'Piyon çapraz alır, yalnızca bir kare.',
+        },
+        e7: {
+          say: 'Piyon bir değerindedir. Bütün oyunun ölçü birimidir. Ama tahtanın öbür ucuna varan piyon vezire dönüşür; buna iki ders sonra döneceğiz.',
+        },
+      },
+      roi: {
+        title: 'Şah',
+        summary: 'Yalnızca bir kare gider ama bütün oyun onun çevresinde döner.',
+        e1: {
+          say: 'Şah yalnızca bir kare gider ama her yöne. Merkezden sekiz olası kare.',
+        },
+        e2: {
+          say: 'Şah hiçbir zaman alınmaz. Saldırıya uğradığında şah çekildiği söylenir ve buna bir çare bulmak gerekir. Üç yol var: şahı oynamak, saldıranı almak ya da araya bir taş koymak.',
+        },
+        e3: {
+          say: 'Bu üç cevaptan hiçbiri yoksa şah mattır: oyun biter. Oyunun tek amacı budur.',
+        },
+        e4: {
+          say: 'Son bir kural: iki şah asla yan yana gelemez. Aralarında her zaman en az bir kare olmalı, yoksa birbirlerine şah çekmiş olurlardı.',
+        },
+      },
+      roque: {
+        title: 'Rok',
+        summary: 'Bir hamlede iki taş: bütün oyunda böyle tek hamle.',
+        e1: {
+          say: 'Rok şahı güvene alır. İki taşın aynı anda oynadığı tek hamledir: şah ve bir kale.',
+        },
+        e2: {
+          say: 'Kısa rok: şah kaleye doğru iki adım atar, kale de onun üstünden atlayıp hemen yanına konar. Bak.',
+        },
+        e3: {
+          say: 'Kısa rok yap. Şahı al ve g1’e götür: kale kendiliğinden gelir.',
+          instruction: 'Kısa rok yap',
+          hint: 'e1’deki şahı al ve g1’e koy.',
+        },
+        e4: {
+          say: 'Kusursuz. Şahın artık el değmemiş üç piyonun arkasında, kalen de köşesinden çıktı. Bir hamlede iki sorun çözüldü.',
+        },
+        e5: {
+          say: 'Rok için dört koşul var. Şah hiç oynamamış olmalı. O kale hiç oynamamış olmalı. Aralarındaki kareler boş olmalı. Ve şah tehdit altında olmamalı, saldırılan bir kareden geçmemeli, saldırılan bir kareye varmamalı.',
+        },
+        e6: {
+          say: 'Bir de uzun rok var: şah c1’e gider, a1’deki kale d1’e gelir. Şah biraz daha az korunur ama kale daha erken oyuna girer.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Geçerken alma ve terfi',
+        summary: 'Kimsenin kendi başına bulamadığı iki kural.',
+        e1: {
+          say: 'Geçerken alma. Siyah piyon az önce bir seferde iki kare ilerledi ve senin piyonunun yanından geçti. Kural der ki onu yalnızca bir kare ilerlemiş gibi alabilirsin.',
+        },
+        e2: {
+          say: 'Yani e5’teki piyonun d6’da alır ve siyah piyon d5’ten kaybolur. Dene.',
+          instruction: 'Geçerken al: piyonu d6’ya oyna',
+          hint: 'e5’teki piyonunu d6’ya, siyah piyonun hemen arkasına koy.',
+        },
+        e3: {
+          say: 'Dikkat: bu alış yalnızca **hemen** yapılabilir. Başka bir şey oynarsan fırsat sonsuza dek kaçar.',
+        },
+        e4: {
+          say: 'Şimdi terfi. Son yataya ulaşan piyon başka bir taşa dönüşür. Seçim senin: vezir, kale, fil ya da at.',
+        },
+        e5: {
+          say: 'Piyonu d8’e ilerlet ve bir vezir al; yüzde doksan dokuzdan fazlasında seçilen budur.',
+          instruction: 'Piyonu vezire terfi ettir',
+          hint: 'Piyonu bir kare ilerlet, sonra menüden veziri seç.',
+        },
+        e6: {
+          say: 'Bir değerindeki piyon, dokuz değerinde bir taş olur. Oyun sonunda her piyon bu yüzden çok önemlidir: geleceğin veziridir.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Şah, mat ve pat',
+        summary: 'Nasıl kazanılır ve kazanç nasıl kıl payı kaçar.',
+        e1: {
+          say: 'Rakip şahın dikeyinde bir kale: bu bir şah çekmedir. Siyah şah saldırı altında, karşılık vermek zorunda.',
+        },
+        e2: {
+          say: 'İki kaleyle matı zorlayabilirsin. Merdiven tekniği şöyle: h7’deki kale yedinci yatayı zaten kesiyor, geriye son yatayda şah çekmek kalıyor.',
+        },
+        e3: {
+          say: 'Kaleyi a8’e oyna: son yatayda şah çeker, öbür kale de şahın aşağı inmesini engeller.',
+          instruction: 'Kaleyi a8’e oyna',
+          hint: 'a1’deki kale dikeyinin en üstüne gider.',
+        },
+        e4: {
+          say: 'Şah mat. Siyah şah saldırı altında, yedinci yataya kaçamıyor çünkü orayı öbür kale kontrol ediyor, alacak ya da araya koyacak bir şeyi de yok. Oyun bitti.',
+        },
+        e5: {
+          say: 'Şimdi her yeni başlayanı çıldırtan tuzak: pat. Burada sıra siyahta. Şahı tehdit altında **değil**. Ama çevresindeki her kare kontrol ediliyor ve başka taşı yok.',
+        },
+        e6: {
+          say: 'Geçerli hamle yok, şah da yok: bu pattır ve oyun berabere biter. Beyazın koca bir vezir fazlası vardı ve hiçbir şey kazanamadı. İyi hatırla: rakibinde neredeyse hiçbir şey kalmadığında ona her zaman bir kare bırak.',
+        },
+      },
       valeurs: {
-        title: 'Her taşın değeri',
+        title: 'Her taş ne kadar eder',
+        summary: 'Her değişimde kârlı çıkıp çıkmadığını söyleyen basit bir ölçek.',
+        e1: {
+          say: 'Evrensel ölçek. Piyon bir değerindedir. At ve fil üç değerindedir. Kale beş değerindedir. Vezir dokuz değerindedir. Şahın değeri yoktur: hepsinin üstündedir ve asla değiştirilmez.',
+        },
+        e2: {
+          say: 'Ne işe yarar? Bir değişimin iyi olup olmadığına bir saniyede karar vermeye. Bir kale için bir at vermek üçe karşı beştir: çok iyi. Buna kalite kazanmak denir.',
+        },
+        e3: {
+          say: 'Ama bu sayılar yalnızca bir başlangıç noktası. Merkezde iyi duran bir at, köşede sıkışmış bir kaleden değerlidir. Mat edebiliyorsan malzemenin hiç önemi kalmaz.',
+        },
+        e4: {
+          say: 'Bir örnek: beyaz az önce tek bir piyon için bir fil verdi, yani üç puan. İlk bakışta saçma. Ama siyah şah sığınağından dışarı sürükleniyor ve ardından gelen saldırı üç puandan çok daha değerli.',
+        },
+        e5: {
+          say: 'Oyunun bütün güzelliği burada: malzeme bir pusuladır, yasa değil. Ona ne zaman uyacağını, ne zaman uymayacağını öğreneceksin.',
+        },
       },
     },
     mats: {

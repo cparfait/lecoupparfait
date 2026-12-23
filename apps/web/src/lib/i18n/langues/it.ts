@@ -3733,8 +3733,248 @@ export const it: Traduction = {
 
   lecons: {
     bases: {
+      title: 'Le basi',
+      description:
+        "La scacchiera, i sei pezzi, le tre regole speciali. In un'ora saprai giocare una partita intera senza chiederti mai se una mossa è permessa.",
+      echiquier: {
+        title: 'La scacchiera e le sue case',
+        summary: 'Sessantaquattro case, e un nome per ciascuna. È la lingua del gioco.',
+        e1: {
+          say: 'Questa è una scacchiera. Sessantaquattro case, otto colonne e otto traverse. Una regola prima di tutto: la casa in basso a destra deve essere sempre chiara.',
+        },
+        e2: {
+          say: 'Le colonne hanno una lettera, dalla a alla h, partendo da sinistra. Le traverse hanno un numero, da 1 a 8, partendo dal basso.',
+        },
+        e3: {
+          say: 'Così ogni casa ha un nome: la lettera della colonna, poi il numero della traversa. Questa è e4, nel cuore della scacchiera.',
+        },
+        e4: {
+          say: 'Queste quattro case centrali — d4, d5, e4, e5 — sono le più importanti della scacchiera. Un pezzo al centro controlla molte più case di un pezzo in un angolo. Ricordalo: è la prima regola della strategia.',
+        },
+        e5: {
+          say: 'Questa è la posizione iniziale. Il Bianco in basso, il Nero in alto. Un trucco per non sbagliare mai: la donna va sulla casa del suo colore. Donna bianca su casa chiara, donna nera su casa scura.',
+        },
+      },
+      tour: {
+        title: 'La torre',
+        summary: 'Va in linea retta, lontano quanto vuole. La più semplice, e temibile.',
+        e1: {
+          say: 'La torre si muove in linea retta: lungo la colonna o lungo la traversa. Lontano quanto vuole, finché la strada è libera.',
+        },
+        e2: {
+          say: 'Tocca a te. Porta la torre in cima alla sua colonna, in d8.',
+          instruction: 'Gioca la torre in d8',
+          hint: "Prendi la torre e falla scorrere verso l'alto, fino a d8.",
+        },
+        e3: {
+          say: 'La torre non salta mai un pezzo. Qui il pedone nero in g4 le sbarra la strada: può arrivare fino a g4 per catturarlo, ma non oltre.',
+        },
+        e4: {
+          say: 'Cattura quel pedone. Per prendere un pezzo basta mettere il tuo al suo posto.',
+          instruction: 'Cattura il pedone in g4',
+          hint: 'Fai scorrere la torre da d4 a g4, sul pedone.',
+        },
+        e5: {
+          say: 'Ecco. La torre vale cinque pedoni: è un pezzo pesante, prezioso. Diventa fortissima quando le colonne si aprono, nel finale.',
+        },
+      },
+      fou: {
+        title: "L'alfiere",
+        summary: 'Corre sulle diagonali, e per tutta la vita resta su case di un solo colore.',
+        e1: {
+          say: "L'alfiere si muove sulle diagonali, lontano quanto vuole. Neanche lui salta nulla.",
+        },
+        e2: {
+          say: 'Guarda bene: questo alfiere è su una casa scura, e tutte le case che può raggiungere sono scure. Un alfiere non cambia mai colore di casa. Nemmeno una volta in tutta la partita.',
+        },
+        e3: {
+          say: 'Per questo si parla di coppia degli alfieri: con tutti e due copri ogni casa della scacchiera. Con uno solo, metà ti sfugge per sempre.',
+        },
+        e4: {
+          say: 'Tocca a te. Cattura il pedone nero in f6.',
+          instruction: 'Cattura il pedone in f6',
+          hint: 'Segui la diagonale in alto a destra: d4, e5, f6.',
+        },
+        e5: {
+          say: "L'alfiere vale circa tre pedoni, come il cavallo. In una posizione aperta, con pochi pedoni al centro, è spesso il più forte dei due.",
+        },
+      },
+      dame: {
+        title: 'La donna',
+        summary: 'Torre e alfiere insieme. Il pezzo più potente, e quindi il più fragile.',
+        e1: {
+          say: 'La donna unisce torre e alfiere: linee rette e diagonali, lontano quanto vuole. Dal centro controlla ventisette case.',
+        },
+        e2: {
+          say: "Vale nove pedoni. È tantissimo, ed è proprio questo il problema: qualsiasi pezzo nemico può prenderla, e la partita è persa all'istante. Di una donna bisogna avere cura.",
+        },
+        e3: {
+          say: 'Quella torre nera in d8 non è difesa da nessuno, ed è sulla colonna della tua donna. Prendila.',
+          instruction: 'Cattura la torre in d8',
+          hint: 'La donna sale dritta lungo la colonna d.',
+        },
+        e4: {
+          say: "Un errore molto comune all'inizio: portare fuori la donna nelle prime mosse. Allora viene inseguita da pezzi nemici che valgono meno, e perdi tempo a salvarla. Falla uscire tardi.",
+        },
+      },
+      cavalier: {
+        title: 'Il cavallo',
+        summary: "L'unico che salta. Sconcertante all'inizio, temibile una volta domato.",
+        e1: {
+          say: 'Il cavallo si muove a L: due case in una direzione, poi una ad angolo retto. Da d4 può raggiungere otto case.',
+        },
+        e2: {
+          say: 'Il trucco per non sbagliare mai: il cavallo cambia sempre colore di casa. Da una scura va a una chiara, e viceversa. Sempre.',
+        },
+        e3: {
+          say: "E soprattutto: è l'unico pezzo che salta gli altri. Qui il cavallo è completamente circondato, eppure può uscire. Guarda.",
+        },
+        e4: {
+          say: 'Tocca a te. Fallo uscire da quel muro: gioca il cavallo in c6, sopra i pedoni.',
+          instruction: 'Gioca il cavallo in c6',
+          hint: 'Due case in su, una a sinistra. Il cavallo passa sopra a tutto.',
+        },
+        e5: {
+          say: 'Il cavallo vale tre pedoni. È eccellente nelle posizioni chiuse, piene di pedoni, dove alfieri e torri soffocano.',
+        },
+      },
+      pion: {
+        title: 'Il pedone',
+        summary: 'Avanza dritto ma cattura in diagonale. E non torna mai indietro.',
+        e1: {
+          say: "Il pedone è il pezzo più strano. Avanza di una casa, dritto, e mai all'indietro. Un pedone avanzato non torna.",
+        },
+        e2: {
+          say: "Un'eccezione: dalla casa di partenza può avanzare di due case in una volta. Solo una volta, alla sua prima mossa.",
+        },
+        e3: {
+          say: 'Avanza il pedone di due case, in d4.',
+          instruction: 'Gioca il pedone in d4',
+          hint: 'Prendi il pedone e mettilo due case più su.',
+        },
+        e4: {
+          say: "Ecco cosa sconcerta tutti all'inizio: il pedone avanza dritto, ma cattura **in diagonale**. Questi due pedoni neri sono alla sua portata.",
+        },
+        e5: {
+          say: 'Guarda: il pedone bianco in d2 può catturare in c3 o in e3, ma non può catturare un pezzo che gli sta proprio davanti in d3. Quel pezzo lo bloccherebbe e basta.',
+        },
+        e6: {
+          say: 'Cattura uno dei due pedoni.',
+          instruction: 'Cattura un pedone in diagonale',
+          hint: 'Il pedone prende in diagonale, di una sola casa.',
+        },
+        e7: {
+          say: "Il pedone vale uno. È l'unità di misura di tutto il gioco. Ma un pedone che arriva in fondo alla scacchiera diventa donna: ci torneremo fra due lezioni.",
+        },
+      },
+      roi: {
+        title: 'Il re',
+        summary: 'Si muove di una sola casa, ma tutta la partita gira intorno a lui.',
+        e1: {
+          say: 'Il re si muove di una sola casa, ma in tutte le direzioni. Otto case possibili dal centro.',
+        },
+        e2: {
+          say: "Il re non viene mai catturato. Quando è attaccato si dice che è sotto scacco, e bisogna rimediare. Tre modi: spostare il re, catturare l'attaccante o mettere un pezzo in mezzo.",
+        },
+        e3: {
+          say: "Se nessuna di queste tre risposte esiste, è scacco matto: la partita è finita. È l'unico scopo del gioco.",
+        },
+        e4: {
+          say: "Un'ultima regola: due re non possono mai toccarsi. Tra loro deve esserci sempre almeno una casa, altrimenti si darebbero scacco a vicenda.",
+        },
+      },
+      roque: {
+        title: "L'arrocco",
+        summary: "Due pezzi che si muovono in una mossa: l'unica così in tutto il gioco.",
+        e1: {
+          say: "L'arrocco mette il re al sicuro. È l'unica mossa in cui due pezzi si muovono insieme: il re e una torre.",
+        },
+        e2: {
+          say: 'Arrocco corto: il re fa due passi verso la torre, e la torre lo scavalca per fermarsi proprio accanto a lui. Guarda.',
+        },
+        e3: {
+          say: 'Arrocca corto. Prendi il re e portalo in g1: la torre lo seguirà da sola.',
+          instruction: 'Arrocca corto',
+          hint: 'Prendi il re in e1 e mettilo in g1.',
+        },
+        e4: {
+          say: 'Perfetto. Ora il tuo re è dietro tre pedoni intatti, e la torre è uscita dal suo angolo. Due problemi risolti in una mossa.',
+        },
+        e5: {
+          say: 'Quattro condizioni per arroccare. Il re non si è mai mosso. La torre in questione non si è mai mossa. Le case tra loro sono vuote. E il re non è sotto scacco, non attraversa una casa attaccata e non arriva su una casa attaccata.',
+        },
+        e6: {
+          say: "C'è anche l'arrocco lungo: il re va in c1, la torre da a1 arriva in d1. Lascia il re un po' meno protetto, ma attiva prima la torre.",
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant e promozione',
+        summary: 'Le due regole che nessuno indovina da solo.',
+        e1: {
+          say: 'La presa en passant. Il pedone nero è appena avanzato di due case in una volta, passando accanto al tuo. La regola dice che puoi catturarlo come se fosse avanzato di una sola.',
+        },
+        e2: {
+          say: 'Così il tuo pedone in e5 cattura in d6, e il pedone nero sparisce da d5. Prova.',
+          instruction: 'Cattura en passant: gioca il pedone in d6',
+          hint: 'Metti il tuo pedone da e5 in d6, proprio dietro il pedone nero.',
+        },
+        e3: {
+          say: "Attenzione: questa presa è possibile solo **subito**. Se giochi altro, l'occasione è persa per sempre.",
+        },
+        e4: {
+          say: "Ora la promozione. Un pedone che arriva all'ultima traversa si trasforma. Scegli tu: donna, torre, alfiere o cavallo.",
+        },
+        e5: {
+          say: 'Avanza il pedone in d8 e prendi una donna: è la scelta in più del novantanove per cento dei casi.',
+          instruction: 'Promuovi il pedone a donna',
+          hint: 'Avanza il pedone di una casa, poi scegli la donna nel menu.',
+        },
+        e6: {
+          say: 'Un pedone che vale uno diventa un pezzo che vale nove. Per questo nel finale ogni pedone conta tantissimo: è una futura donna.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Scacco, matto e stallo',
+        summary: 'Come si vince, e come si manca la vittoria per un soffio.',
+        e1: {
+          say: 'Una torre sulla colonna del re nemico: è uno scacco. Il re nero è attaccato e deve reagire.',
+        },
+        e2: {
+          say: "Con due torri puoi forzare il matto. Ecco la tecnica della scala: quella in h7 taglia già la settima traversa, resta solo da dare scacco sull'ultima.",
+        },
+        e3: {
+          say: "Gioca la torre in a8: dà scacco sull'ultima traversa, e l'altra torre impedisce al re di scendere.",
+          instruction: 'Gioca la torre in a8',
+          hint: 'La torre in a1 sale in cima alla sua colonna.',
+        },
+        e4: {
+          say: "Scacco matto. Il re nero è attaccato, non può fuggire sulla settima traversa perché l'altra torre la controlla, e non ha nulla da catturare o da interporre. Partita finita.",
+        },
+        e5: {
+          say: 'Ora la trappola che fa infuriare chi comincia: lo stallo. Qui tocca al Nero. Il suo re **non** è sotto scacco. Ma tutte le case intorno a lui sono controllate, e non ha altri pezzi.',
+        },
+        e6: {
+          say: "Nessuna mossa legale e nessuno scacco: è stallo, e la partita è patta. Il Bianco aveva una donna intera in più e non ha vinto niente. Ricordalo bene: quando all'altro non resta quasi nulla, lasciagli sempre una casa.",
+        },
+      },
       valeurs: {
         title: 'Quanto vale ogni pezzo',
+        summary: 'Una scala semplice che ti dirà, a ogni cambio, se ci guadagni.',
+        e1: {
+          say: "La scala universale. Il pedone vale uno. Il cavallo e l'alfiere valgono tre. La torre vale cinque. La donna vale nove. Il re non ha valore: sta sopra a tutto e non si cambia mai.",
+        },
+        e2: {
+          say: 'A cosa serve? A decidere in un secondo se un cambio è buono. Dare un cavallo per una torre è tre contro cinque: eccellente. Si chiama guadagnare la qualità.',
+        },
+        e3: {
+          say: 'Ma questi numeri sono solo un punto di partenza. Un cavallo ben piazzato al centro vale più di una torre bloccata in un angolo. E se puoi dare matto, il materiale non conta più.',
+        },
+        e4: {
+          say: "Un esempio: il Bianco ha appena dato un alfiere, tre punti, per un solo pedone. A prima vista è assurdo. Ma il re nero viene trascinato fuori dal suo riparo, e l'attacco che segue vale molto più di tre punti.",
+        },
+        e5: {
+          say: 'È tutta qui la bellezza del gioco: il materiale è una bussola, non una legge. Imparerai quando seguirla e quando tradirla.',
+        },
       },
     },
     mats: {

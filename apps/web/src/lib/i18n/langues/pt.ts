@@ -3714,8 +3714,248 @@ export const pt: Traduction = {
 
   lecons: {
     bases: {
+      title: 'O básico',
+      description:
+        'O tabuleiro, as seis peças, as três regras especiais. Em uma hora você vai jogar uma partida inteira sem nunca se perguntar se um lance é permitido.',
+      echiquier: {
+        title: 'O tabuleiro e suas casas',
+        summary: 'Sessenta e quatro casas, e um nome para cada uma. É a língua do jogo.',
+        e1: {
+          say: 'Este é um tabuleiro de xadrez. Sessenta e quatro casas, oito colunas e oito fileiras. Uma regra antes de tudo: a casa de baixo à direita deve ser sempre clara.',
+        },
+        e2: {
+          say: 'As colunas têm letras, de a até h, começando pela esquerda. As fileiras têm números, de 1 a 8, começando de baixo.',
+        },
+        e3: {
+          say: 'Assim, cada casa tem um nome: a letra da coluna e depois o número da fileira. Esta é e4, no coração do tabuleiro.',
+        },
+        e4: {
+          say: 'Estas quatro casas centrais — d4, d5, e4, e5 — são as mais importantes do tabuleiro. Uma peça no centro controla muito mais casas do que uma peça num canto. Lembre-se: é a primeira regra da estratégia.',
+        },
+        e5: {
+          say: 'Esta é a posição inicial. As brancas embaixo, as pretas em cima. Um truque para nunca errar: a dama fica na casa da sua cor. Dama branca em casa clara, dama preta em casa escura.',
+        },
+      },
+      tour: {
+        title: 'A torre',
+        summary: 'Anda em linha reta, tão longe quanto quiser. A mais simples, e temível.',
+        e1: {
+          say: 'A torre anda em linha reta: pela coluna ou pela fileira. Tão longe quanto quiser, enquanto o caminho estiver livre.',
+        },
+        e2: {
+          say: 'Sua vez. Leve a torre ao topo da coluna, em d8.',
+          instruction: 'Jogue a torre em d8',
+          hint: 'Pegue a torre e deslize para cima, até d8.',
+        },
+        e3: {
+          say: 'A torre nunca pula uma peça. Aqui, o peão preto em g4 fecha o caminho: ela pode ir até g4 para capturá-lo, mas não além.',
+        },
+        e4: {
+          say: 'Capture esse peão. Para tomar uma peça, basta colocar a sua no lugar dela.',
+          instruction: 'Capture o peão em g4',
+          hint: 'Deslize a torre de d4 até g4, sobre o peão.',
+        },
+        e5: {
+          say: 'Isso. A torre vale cinco peões: é uma peça pesada, preciosa. Fica muito forte quando as colunas se abrem, no final.',
+        },
+      },
+      fou: {
+        title: 'O bispo',
+        summary: 'Corre pelas diagonais, e passa a vida toda em casas de uma só cor.',
+        e1: {
+          say: 'O bispo anda pelas diagonais, tão longe quanto quiser. Ele também não pula nada.',
+        },
+        e2: {
+          say: 'Olhe bem: este bispo está numa casa escura, e todas as casas que ele alcança são escuras. Um bispo nunca muda de cor de casa. Nem uma vez na partida inteira.',
+        },
+        e3: {
+          say: 'Por isso se fala em par de bispos: com os dois você cobre todas as casas do tabuleiro. Com um só, metade escapa para sempre.',
+        },
+        e4: {
+          say: 'Sua vez. Capture o peão preto em f6.',
+          instruction: 'Capture o peão em f6',
+          hint: 'Siga a diagonal para cima e à direita: d4, e5, f6.',
+        },
+        e5: {
+          say: 'O bispo vale cerca de três peões, como o cavalo. Numa posição aberta, com poucos peões no centro, costuma ser o mais forte dos dois.',
+        },
+      },
+      dame: {
+        title: 'A dama',
+        summary: 'Torre e bispo em uma só peça. A mais poderosa, e por isso a mais frágil.',
+        e1: {
+          say: 'A dama junta a torre e o bispo: linhas retas e diagonais, tão longe quanto quiser. Do centro ela controla vinte e sete casas.',
+        },
+        e2: {
+          say: 'Ela vale nove peões. É enorme, e é justamente esse o problema: qualquer peça inimiga pode tomá-la, e a partida está perdida na hora. De uma dama é preciso cuidar.',
+        },
+        e3: {
+          say: 'Aquela torre preta em d8 não é defendida por ninguém, e está na coluna da sua dama. Tome.',
+          instruction: 'Capture a torre em d8',
+          hint: 'A dama sobe reto pela coluna d.',
+        },
+        e4: {
+          say: 'Um erro muito comum no começo: sair com a dama nos primeiros lances. Aí ela é perseguida por peças inimigas de menor valor, e você perde tempo para salvá-la. Saia com ela mais tarde.',
+        },
+      },
+      cavalier: {
+        title: 'O cavalo',
+        summary: 'O único que pula. Confunde no começo, e é temível depois de domado.',
+        e1: {
+          say: 'O cavalo anda em L: duas casas numa direção, depois uma em ângulo reto. De d4 ele alcança oito casas.',
+        },
+        e2: {
+          say: 'O truque para nunca errar: o cavalo sempre muda de cor de casa. De uma escura vai para uma clara, e vice-versa. Sempre.',
+        },
+        e3: {
+          say: 'E, acima de tudo: é a única peça que pula por cima das outras. Aqui o cavalo está completamente cercado, e mesmo assim consegue sair. Olhe.',
+        },
+        e4: {
+          say: 'Sua vez. Tire-o desse muro: jogue o cavalo em c6, por cima dos peões.',
+          instruction: 'Jogue o cavalo em c6',
+          hint: 'Duas casas para cima, uma para a esquerda. O cavalo passa por cima de tudo.',
+        },
+        e5: {
+          say: 'O cavalo vale três peões. É excelente em posições fechadas, cheias de peões, onde bispos e torres sufocam.',
+        },
+      },
+      pion: {
+        title: 'O peão',
+        summary: 'Anda para a frente mas captura na diagonal. E nunca volta.',
+        e1: {
+          say: 'O peão é a peça mais estranha. Anda uma casa, para a frente, e nunca para trás. Um peão que avançou não volta.',
+        },
+        e2: {
+          say: 'Uma exceção: da casa inicial ele pode avançar duas casas de uma vez. Só uma vez, no primeiro lance dele.',
+        },
+        e3: {
+          say: 'Avance o peão duas casas, até d4.',
+          instruction: 'Jogue o peão em d4',
+          hint: 'Pegue o peão e coloque duas casas acima.',
+        },
+        e4: {
+          say: 'É isto que confunde todo mundo no começo: o peão anda para a frente, mas captura **na diagonal**. Estes dois peões pretos estão ao alcance dele.',
+        },
+        e5: {
+          say: 'Olhe: o peão branco em d2 pode capturar em c3 ou em e3, mas não pode capturar uma peça bem à sua frente em d3. Essa peça simplesmente o bloquearia.',
+        },
+        e6: {
+          say: 'Capture um dos dois peões.',
+          instruction: 'Capture um peão na diagonal',
+          hint: 'O peão toma na diagonal, uma casa só.',
+        },
+        e7: {
+          say: 'O peão vale um. É a unidade de medida do jogo inteiro. Mas um peão que chega ao outro lado do tabuleiro vira dama: voltaremos a isso daqui a duas lições.',
+        },
+      },
+      roi: {
+        title: 'O rei',
+        summary: 'Anda uma casa só, mas a partida inteira gira em torno dele.',
+        e1: {
+          say: 'O rei anda uma casa só, mas em todas as direções. Oito casas possíveis a partir do centro.',
+        },
+        e2: {
+          say: 'O rei nunca é capturado. Quando é atacado, dizemos que está em xeque, e é preciso resolver. Três maneiras: mover o rei, capturar o atacante ou colocar uma peça no meio.',
+        },
+        e3: {
+          say: 'Se nenhuma dessas três respostas existe, é xeque-mate: a partida acabou. Esse é o único objetivo do jogo.',
+        },
+        e4: {
+          say: 'Uma última regra: dois reis nunca podem se tocar. Deve haver sempre pelo menos uma casa entre eles, senão um colocaria o outro em xeque.',
+        },
+      },
+      roque: {
+        title: 'O roque',
+        summary: 'Duas peças que se movem num só lance: o único assim em todo o jogo.',
+        e1: {
+          say: 'O roque põe o rei em segurança. É o único lance em que duas peças se movem ao mesmo tempo: o rei e uma torre.',
+        },
+        e2: {
+          say: 'Roque pequeno: o rei dá dois passos em direção à torre, e a torre pula por cima dele e para bem ao lado. Olhe.',
+        },
+        e3: {
+          say: 'Faça o roque pequeno. Pegue o rei e leve até g1: a torre vai atrás sozinha.',
+          instruction: 'Faça o roque pequeno',
+          hint: 'Pegue o rei em e1 e coloque em g1.',
+        },
+        e4: {
+          say: 'Perfeito. Agora seu rei está atrás de três peões intactos, e sua torre saiu do canto. Dois problemas resolvidos num lance.',
+        },
+        e5: {
+          say: 'Quatro condições para rocar. O rei nunca se moveu. A torre em questão nunca se moveu. As casas entre eles estão vazias. E o rei não está em xeque, não passa por uma casa atacada e não chega a uma casa atacada.',
+        },
+        e6: {
+          say: 'Existe também o roque grande: o rei vai para c1, a torre de a1 vem para d1. Deixa o rei um pouco menos protegido, mas ativa a torre mais cedo.',
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant e promoção',
+        summary: 'As duas regras que ninguém descobre sozinho.',
+        e1: {
+          say: 'A captura en passant. O peão preto acabou de avançar duas casas de uma vez, passando ao lado do seu peão. A regra diz que você pode capturá-lo como se tivesse avançado só uma.',
+        },
+        e2: {
+          say: 'Então seu peão em e5 captura em d6, e o peão preto some de d5. Experimente.',
+          instruction: 'Capture en passant: jogue o peão em d6',
+          hint: 'Coloque seu peão de e5 em d6, logo atrás do peão preto.',
+        },
+        e3: {
+          say: 'Atenção: essa captura só é possível **imediatamente**. Se você jogar outra coisa, a chance se perde para sempre.',
+        },
+        e4: {
+          say: 'Agora, a promoção. Um peão que chega à última fileira vira outra peça. Você escolhe: dama, torre, bispo ou cavalo.',
+        },
+        e5: {
+          say: 'Avance o peão até d8 e pegue uma dama: é a escolha em mais de noventa e nove por cento dos casos.',
+          instruction: 'Promova o peão a dama',
+          hint: 'Avance o peão uma casa e depois escolha a dama no menu.',
+        },
+        e6: {
+          say: 'Um peão que vale um vira uma peça que vale nove. Por isso cada peão importa muito no final: é uma futura dama.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Xeque, mate e afogamento',
+        summary: 'Como se vence, e como se perde a vitória por um triz.',
+        e1: {
+          say: 'Uma torre na coluna do rei inimigo: isso é um xeque. O rei preto está atacado e precisa reagir.',
+        },
+        e2: {
+          say: 'Com duas torres você pode forçar o mate. Esta é a técnica da escada: a de h7 já corta a sétima fileira, só falta dar xeque na última.',
+        },
+        e3: {
+          say: 'Jogue a torre em a8: ela dá xeque na última fileira, e a outra torre impede o rei de descer.',
+          instruction: 'Jogue a torre em a8',
+          hint: 'A torre de a1 vai ao topo da coluna.',
+        },
+        e4: {
+          say: 'Xeque-mate. O rei preto está atacado, não pode fugir para a sétima fileira porque a outra torre a controla, e não tem nada para capturar nem para interpor. Fim de jogo.',
+        },
+        e5: {
+          say: 'Agora a armadilha que irrita todo mundo no começo: o afogamento. Aqui é a vez das pretas. O rei delas **não** está em xeque. Mas todas as casas em volta estão controladas, e elas não têm outra peça.',
+        },
+        e6: {
+          say: 'Nenhum lance legal e nenhum xeque: é afogamento, e a partida empata. As brancas tinham uma dama inteira a mais e não ganharam nada. Lembre-se bem: quando não sobra quase nada do outro lado, deixe sempre uma casa livre.',
+        },
+      },
       valeurs: {
         title: 'Quanto vale cada peça',
+        summary: 'Uma escala simples que vai dizer, a cada troca, se você sai ganhando.',
+        e1: {
+          say: 'A escala universal. O peão vale um. O cavalo e o bispo valem três. A torre vale cinco. A dama vale nove. O rei não tem valor: está acima de tudo e nunca é trocado.',
+        },
+        e2: {
+          say: 'Para que serve? Para decidir em um segundo se uma troca é boa. Dar um cavalo por uma torre é três contra cinco: excelente. Isso se chama ganhar a qualidade.',
+        },
+        e3: {
+          say: 'Mas esses números são só um ponto de partida. Um cavalo bem colocado no centro vale mais do que uma torre presa num canto. E se você pode dar mate, o material deixa de contar.',
+        },
+        e4: {
+          say: 'Um exemplo: as brancas acabaram de entregar um bispo, três pontos, por um único peão. À primeira vista é absurdo. Mas o rei preto é arrancado do abrigo, e o ataque que vem depois vale muito mais do que três pontos.',
+        },
+        e5: {
+          say: 'Essa é toda a beleza do jogo: o material é uma bússola, não uma lei. Você vai aprender quando segui-la e quando traí-la.',
+        },
       },
     },
     mats: {
