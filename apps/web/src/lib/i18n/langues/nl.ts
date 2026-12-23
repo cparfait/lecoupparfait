@@ -3239,27 +3239,217 @@ export const nl: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Hangend stuk',
+      definition:
+        'Een stuk dat is aangevallen en niet genoeg gedekt: de tegenstander kan het slaan en materiaal winnen.',
     },
     fork: {
       name: 'Vork',
+      definition:
+        'Eén stuk valt twee of meer doelen tegelijk aan. Je kunt er maar één redden, dus het andere is gewonnen.',
     },
     pin: {
       name: 'Penning',
+      definition:
+        'Een stuk kan niet bewegen zonder een waardevoller stuk erachter bloot te geven. Staat de koning erachter, dan mag het helemaal niet bewegen.',
     },
     skewer: {
       name: 'Röntgenaanval',
+      definition:
+        'De omgekeerde penning: het waardevolle stuk staat vooraan. Het moet vluchten en laat zo het stuk erachter in de steek.',
+    },
+    discoveredAttack: {
+      name: 'Aftrekaanval',
+      definition:
+        'Een stuk gaat weg en maakt de lijn van een ander vrij, dat plotseling een doel raakt. Twee dreigingen uit één zet.',
+    },
+    doubleCheck: {
+      name: 'Dubbelschaak',
+      definition:
+        'Twee stukken geven tegelijk schaak. Ertussen zetten helpt niet: de koning moet bewegen.',
+    },
+    removingTheDefender: {
+      name: 'De verdediger uitschakelen',
+      definition:
+        'Je slaat of verjaagt het stuk dat een doel dekt, en op de volgende zet valt het.',
+    },
+    overloadedPiece: {
+      name: 'Overbelast stuk',
+      definition:
+        'Eén stuk doet in zijn eentje twee verdedigende taken. Leid het aan de ene kant af en de andere stort in.',
+    },
+    trappedPiece: {
+      name: 'Ingesloten stuk',
+      definition:
+        'Een aangevallen stuk zonder veilig veld: het is verloren, ook al heeft nog niemand het geslagen.',
     },
     backRankMate: {
       name: 'Mat op de onderste rij',
+      definition:
+        'De gerokeerde koning zit door zijn eigen pionnen opgesloten op de onderste rij. Een toren of dame die op die rij komt geeft mat.',
+    },
+    smotheredMate: {
+      name: 'Stikmat',
+      definition:
+        'De koning is helemaal omringd door zijn eigen stukken; dan kan alleen een paard mat geven, omdat alleen dat eroverheen springt.',
+    },
+    mateIn1: {
+      name: 'Mat in één',
+      definition: 'Eén zet beëindigt de partij.',
+    },
+    mateIn2: {
+      name: 'Mat in twee',
+      definition: 'Een gedwongen mat in twee zetten, wat het antwoord ook is.',
+    },
+    mateIn3: {
+      name: 'Mat in drie',
+      definition: 'Een gedwongen mat in drie zetten: geen verdediging houdt het tegen.',
+    },
+    mateThreat: {
+      name: 'Matdreiging',
+      definition: 'Op de volgende zet is het mat als er niets gebeurt.',
     },
     sacrifice: {
       name: 'Offer',
+      definition:
+        'Materiaal wordt expres weggegeven voor iets anders: een aanval, een open lijn, een blootstaande koning.',
     },
     promotion: {
       name: 'Promotie',
+      definition: 'Een pion die de laatste rij bereikt wordt iets anders, bijna altijd een dame.',
+    },
+    underPromotion: {
+      name: 'Minorpromotie',
+      definition:
+        'Promoveren tot iets anders dan een dame: vaak een paard voor een beslissend schaak, of een toren om pat te vermijden.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'Een pion die twee velden vooruitgaat kan door een vijandelijke pion worden geslagen alsof hij er maar één ging, en alleen op de eerstvolgende zet.',
+    },
+    passedPawn: {
+      name: 'Vrijpion',
+      definition:
+        'Een pion die geen vijandelijke pion kan tegenhouden, niet op zijn lijn en niet op die ernaast. In het eindspel is hij goud waard.',
+    },
+    protectedPassedPawn: {
+      name: 'Gedekte vrijpion',
+      definition:
+        'Een vrijpion die door een andere pion wordt gesteund: de tegenstander kan hem niet eens met de koning blokkeren zonder te verliezen.',
+    },
+    isolatedPawn: {
+      name: 'Geïsoleerde pion',
+      definition:
+        'Een pion zonder buur op de lijnen ernaast: geen pion kan hem dekken, dus moet een stuk dat doen.',
+    },
+    doubledPawns: {
+      name: 'Dubbelpionnen',
+      definition:
+        'Twee pionnen op dezelfde lijn: ze zitten elkaar in de weg, komen slecht vooruit en dekken minder goed.',
+    },
+    backwardPawn: {
+      name: 'Achtergebleven pion',
+      definition:
+        'Een pion die is achtergebleven, die zijn buren niet meer kunnen steunen en waarvan de tegenstander het veld ervoor beheerst.',
+    },
+    outpost: {
+      name: 'Voorpost',
+      definition:
+        'Een vooruitgeschoven veld, gedekt door een pion, dat geen vijandelijke pion kan aanvallen. Een paard daar is bijna onaantastbaar.',
+    },
+    bishopPair: {
+      name: 'Loperpaar',
+      definition:
+        'Beide lopers hebben terwijl de tegenstander er maar één heeft: ze bestrijken elk veld en zijn geducht in een open stelling.',
+    },
+    badBishop: {
+      name: 'Slechte loper',
+      definition:
+        'Een loper die vastzit achter zijn eigen pionnen, die allemaal op velden van zijn kleur staan.',
+    },
+    openFile: {
+      name: 'Open lijn',
+      definition:
+        'Een lijn zonder enige pion: de snelweg van de torens, waarover ze het vijandelijke kamp binnenkomen.',
+    },
+    semiOpenFile: {
+      name: 'Halfopen lijn',
+      definition:
+        'Een lijn zonder eigen pion maar met een vijandelijke: een doelwit om aan te vallen.',
+    },
+    seventhRank: {
+      name: 'Toren op de zevende',
+      definition:
+        'Een toren op de 7e rij (de 2e voor zwart) eet pionnen en sluit de koning in. Twee torens daar winnen vaak vanzelf.',
+    },
+    exposedKing: {
+      name: 'Blootstaande koning',
+      definition:
+        'Een koning zonder pionnenschild, omringd door velden die de tegenstander beheerst: de aanval is onderweg.',
+    },
+    kingSafety: {
+      name: 'Koningsveiligheid',
+      definition: 'Een gerokeerde koning, beschermd door zijn pionnen, ver van elke open lijn.',
+    },
+    development: {
+      name: 'Achterstand in ontwikkeling',
+      definition:
+        'Stukken die nog op hun beginveld staan. Elke openingszet zou een nieuw stuk in het spel moeten brengen.',
+    },
+    centreControl: {
+      name: 'Controle over het centrum',
+      definition:
+        'De vier centrumvelden: wie ze beheerst leidt de partij, omdat stukken van daaruit alle kanten op stralen.',
+    },
+    oppositeCastling: {
+      name: 'Tegengestelde rokades',
+      definition:
+        'De koningen hebben aan verschillende kanten gerokeerd: elk kan pionnen op de andere koning afsturen zonder de eigen bloot te geven. De partijen worden heel scherp.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Een loper ontwikkeld naar b2/g2 (of b7/g7), achter een opgespeelde pion, die de lange diagonaal bestrijkt.',
+    },
+    opposition: {
+      name: 'Oppositie',
+      definition:
+        'In pionneneindspelen staan de koningen tegenover elkaar met één veld ertussen. Wie niet aan zet is wint terrein, en dat beslist vaak de hele partij.',
+    },
+    rookBehindPasser: {
+      name: 'Toren achter de vrijpion',
+      definition:
+        'De regel van Tarrasch: torens horen achter vrijpionnen, achter je eigen om ze op te stuwen, achter die van de tegenstander om ze tegen te houden.',
+    },
+    wrongBishop: {
+      name: 'Loper van de verkeerde kleur',
+      definition:
+        'Met een randpion en een loper die het promotieveld niet bestrijkt is het eindspel remise, zelfs met een pion meer.',
+    },
+    kingActivity: {
+      name: 'Actieve koning',
+      definition:
+        'In het eindspel wordt de koning een aanvalsstuk. Hem naar het centrum brengen is vaak meer waard dan een pion.',
     },
     zugzwang: {
       name: 'Zetdwang',
+      definition:
+        'Moeten zetten terwijl elke zet je stelling slechter maakt. Passen zou je redden, maar dat mag niet.',
+    },
+    blockade: {
+      name: 'Blokkade',
+      definition:
+        'Een stuk recht voor een vijandelijke vrijpion zetten om hem vast te zetten. Het paard is de beste blokkeerder.',
+    },
+    spaceAdvantage: {
+      name: 'Ruimtevoordeel',
+      definition:
+        'Meer velden beheersen dan de tegenstander: hun stukken lopen elkaar voor de voeten, de jouwe kunnen manoeuvreren.',
+    },
+    xRayAttack: {
+      name: 'Aanval door een stuk heen',
+      definition:
+        'Een stuk met groot bereik werkt door een ander heen: de dreiging bestaat al, nog voordat de lijn vrij is.',
     },
   },
 
@@ -3428,6 +3618,154 @@ export const nl: Traduction = {
       p2: 'Mat beëindigt de partij op het moment van de zet, als die reglementair is: een vlag die later valt verandert niets.',
       p3: 'Je geeft op door het te zeggen. De koning omleggen of een hand geven is geen uitslag: je meldt het en schrijft het dan op.',
       p4: 'De straffen van de arbiter, van licht naar zwaar: waarschuwing, extra tijd voor de ander, tijdaftrek, partijverlies, uitsluiting van het toernooi.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Speeltempo',
+      definition:
+        'De tijd die elke speler heeft. Je schrijft het met twee getallen: **“3 | 2” betekent 3 minuten om te beginnen, plus 2 seconden erbij op je klok voor elke gespeelde zet**. Eén getal, “5 min”, betekent dat je niets terugkrijgt: valt de vlag, dan is de partij verloren, zelfs met een hele dame meer. Het tempo bepaalt ook de categorie, en elke categorie heeft een eigen rating: bullet onder 3 minuten, blitz tot 10, rapid tot 60, klassiek daarboven. Je gaat veel sneller vooruit door langzaam te spelen.',
+    },
+    increment: {
+      name: 'Increment',
+      definition:
+        'De seconden die je per zet terugkrijgt, het tweede getal van het tempo. Ze hebben één duidelijk doel: niet op tijd verliezen in een gewonnen stelling omdat je net die paar seconden mist voor de logische zetten aan het eind. Met 2 seconden increment krijg je in een partij van dertig zetten onderweg een minuut terug.',
+    },
+    roque: {
+      name: 'Rokade',
+      definition:
+        'De enige zet die twee stukken tegelijk verplaatst: de koning doet twee stappen naar een toren, die over hem heen springt. Geen van beide mag al bewogen hebben, de velden ertussen moeten leeg zijn, en de koning mag niet schaak staan of over een aangevallen veld gaan. Kort op de koningsvleugel, lang op de damevleugel.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'Gaat een pion twee velden vooruit en komt hij naast een vijandelijke pion te staan, dan mag die hem slaan alsof hij maar één veld was opgeschoven. Dat moet **meteen**, op de eerstvolgende zet, anders vervalt het recht. Het is de regel die beginners het vaakst over het hoofd zien.',
+    },
+    promotion: {
+      name: 'Promotie',
+      definition:
+        'Een pion die de laatste rij bereikt wordt verplicht een dame, toren, loper of paard, naar keuze en ongeacht de al geslagen stukken. Bijna iedereen kiest de dame; het paard is de enige andere keuze die soms nuttig is, omdat alleen dat zetten doet die een dame niet kan.',
+    },
+    'echec-et-mat': {
+      name: 'Schaakmat',
+      definition:
+        'De koning wordt aangevallen en geen enkele legale zet helpt: hij kan niet vluchten, de aanvaller niet slaan en niets ertussen zetten. De partij stopt meteen. Het is het enige doel van het spel, al het andere is een middel.',
+    },
+    pat: {
+      name: 'Pat',
+      definition:
+        'Wie aan zet is heeft **geen enkele legale zet**, maar de koning staat niet schaak. De partij is remise, hoe groot het materiaalverschil ook is. De klassieke teleurstelling van een beginner met een dame meer: pat is de reddingsboei van wie verliest.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remise door herhaling',
+      definition:
+        'Dezelfde stelling, met dezelfde speler aan zet en dezelfde rokaderechten, komt drie keer voor: de partij is remise. Vaak gebeurt dat door eeuwig schaak, als een kant eindeloos schaak geeft omdat die anders zou verliezen.',
+    },
+    'regle-des-cinquante': {
+      name: 'Vijftigzettenregel',
+      definition:
+        'Vijftig zetten van elke kant zonder slaan en zonder pionzet: de partij is remise. Zo duurt een eindspel dat niemand kan winnen niet eeuwig.',
+    },
+    'valeur-des-pieces': {
+      name: 'Waarde van de stukken',
+      definition:
+        'De algemene maatstaf: pion 1, paard en loper 3, toren 5, dame 9. De koning heeft geen waarde, want je kunt hem niet ruilen. De getallen zijn een nuttige benadering, geen waarheid: een goed geplaatst paard is vaak meer waard dan een opgesloten toren.',
+    },
+    'paire-de-fous': {
+      name: 'Loperpaar',
+      definition:
+        'Beide lopers hebben terwijl de tegenstander er maar één heeft. Elke loper ziet één veldkleur; samen bestrijken ze het hele bord. Het voordeel wordt geschat op ongeveer een halve pion, meer in een open stelling.',
+    },
+    'mauvais-fou': {
+      name: 'Slechte loper',
+      definition:
+        'Een loper waarvan de eigen pionnen op zijn veldkleur staan. Hij kan ze niet goed dekken en er niet langs: een stuk van drie punten dat er nu één waard is. In het eindspel maakt een loper van de verkeerde kleur stellingen met een pion meer remise.',
+    },
+    qualite: {
+      name: 'De kwaliteit',
+      definition:
+        'Het verschil tussen een toren en een licht stuk, ongeveer twee pionnen. “De kwaliteit winnen” is een toren slaan voor een loper of een paard. “De kwaliteit offeren” doe je expres, in ruil voor een betere stelling.',
+    },
+    'pion-passe': {
+      name: 'Vrijpion',
+      definition:
+        'Een pion die geen vijandelijke pion meer kan tegenhouden: niet op zijn lijn en niet op de twee ernaast. Hij dreigt te promoveren, dus de tegenstander moet hem bewaken. In het eindspel is hij vaak het enige dat beslist.',
+    },
+    'pions-doubles': {
+      name: 'Dubbelpionnen',
+      definition:
+        'Twee pionnen van dezelfde kant op dezelfde lijn, het gevolg van slaan. Ze kunnen elkaar niet dekken en komen slecht vooruit. Het gebrek is echt maar zelden beslissend: de open lijn die erbij hoort maakt het vaak goed.',
+    },
+    'pion-isole': {
+      name: 'Geïsoleerde pion',
+      definition:
+        'Een pion zonder buur op de lijnen ernaast: geen pion zal hem ooit kunnen dekken. Een zwakte in het eindspel, maar de ruimte en velden die hij in het middenspel geeft maken hem een wapen voor wie kan aanvallen.',
+    },
+    ouverture: {
+      name: 'Opening',
+      definition:
+        'De eerste tien tot vijftien zetten, waarin je eerder drie principes toepast dan rekent: het centrum bezetten, je stukken ontwikkelen, je koning veilig zetten. Openingen hebben namen omdat ze al eeuwen worden bestudeerd.',
+    },
+    developpement: {
+      name: 'Ontwikkeling',
+      definition:
+        'Je stukken van hun beginvelden naar velden brengen waar ze iets doen. Een stuk dat achterblijft telt niet, ook al staat het op het bord. Tijd verliezen in de opening is met drie stukken tegen vijf spelen.',
+    },
+    'milieu-de-partie': {
+      name: 'Middenspel',
+      definition:
+        'De fase waarin de theorie ophoudt en je zelf plannen moet vinden. Hier gebeurt bijna alle tactiek, en hier heeft een beginner het meeste aan puzzels.',
+    },
+    finale: {
+      name: 'Eindspel',
+      definition:
+        'Er zijn nog weinig stukken, en de koning is geen doelwit meer maar een sterk stuk dat je naar het centrum brengt. De regels van het middenspel draaien om: precisie vervangt initiatief.',
+    },
+    transposition: {
+      name: 'Zetverwisseling',
+      definition:
+        'Een bekende stelling bereiken via een andere zetvolgorde dan gewoonlijk. Daarom herken je een opening aan de bereikte stelling, nooit aan de volgorde van de zetten.',
+    },
+    evaluation: {
+      name: 'Evaluatie',
+      definition:
+        'Het cijfer van de engine, geteld in pionnen: +1.0 betekent “wit heeft het equivalent van een pion meer”. Positief is goed voor wit, negatief voor zwart. “M3” kondigt mat in drie aan. Onder een halve pion betekent het verschil niets.',
+    },
+    centipion: {
+      name: 'Centipion',
+      definition:
+        'Een honderdste pion, de interne eenheid van engines. Een “gemiddeld verlies van 40 centipionnen” betekent dat elke zet gemiddeld vier tiende pion kostte vergeleken met de beste.',
+    },
+    precision: {
+      name: 'Precisie',
+      definition:
+        'Een percentage dat een partij samenvat: hoe dicht de zetten bij de beste lagen. Het wordt berekend op winstkansen, niet op de ruwe evaluatie: een pion verliezen in een gewonnen stelling telt niet even zwaar als in een gelijke.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'De rating van spelers. Winnen van een sterkere levert veel op, verliezen van een zwakkere kost evenveel. Een beginner zit rond 400 tot 800, een clubspeler rond 1600, een grootmeester boven 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Een fijnere versie van Elo, die ook de **onzekerheid** over je niveau bijhoudt. Na lange afwezigheid beweegt de rating sneller: het systeem weet dat het je minder goed kent. Deze wordt hier gebruikt.',
+    },
+    zugzwang: {
+      name: 'Zetdwang',
+      definition:
+        'Een situatie waarin je moet zetten terwijl elke zet je stelling slechter maakt: je beurt overslaan zou beter zijn, maar dat verbieden de regels. Komt veel voor in het eindspel en is vaak juist het middel om te winnen.',
+    },
+    initiative: {
+      name: 'Initiatief',
+      definition:
+        'Het spel leiden: de tegenstander dwingen op jouw dreigingen te antwoorden in plaats van eigen dreigingen op te bouwen. Je telt het niet in materiaal, maar het wordt vaak materiaal.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Een zet, gezien als tijdseenheid. “Een tempo winnen” is je eigen spel vooruithelpen en de tegenstander dwingen tot een zet die het zijne niet vooruithelpt, bijvoorbeeld door een stuk aan te vallen terwijl je er zelf een ontwikkelt.',
     },
   },
 
@@ -3721,6 +4059,237 @@ export const nl: Traduction = {
       question: 'Houdt het stand tegen de vervelendste zet?',
       comment:
         'Eén zet om te bekijken: de agressiefste die er is. Een schaak, een slagzet, een matdreiging. Houdt het daartegen stand, dan houdt het.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Bezet het centrum met een pion.',
+      pourquoi:
+        'Een pion in het centrum wint ruimte, opent lijnen voor je stukken en geeft ze twee keer zoveel velden als een pion aan de rand.',
+      sauf: 'De openingen die het van een afstand controleren (Koningsindisch, Siciliaans) geven het expres op om er daarna op in te slaan.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Breng de paarden eerder in het spel dan de lopers.',
+      pourquoi:
+        'Een paard heeft in de meeste openingen maar één goed veld, een loper drie of vier. Je speelt eerst wat je weet en bewaart de keuze voor later.',
+      sauf: 'De systemen waarin de loper eerst komt zijn daar juist voor gebouwd: Londen, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Verzet hetzelfde stuk niet twee keer zonder reden.',
+      pourquoi:
+        'Elke verloren zet is een weggegeven zet. Acht stukken ontwikkelen in acht zetten betekent dat je het middenspel haalt met een heel leger.',
+      sauf: 'Valt een zet van de tegenstander dat stuk aan en is terugtrekken het minste kwaad, trek het dan terug.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rokeer vroeg, en aan de goede kant.',
+      pourquoi:
+        'Een koning in het centrum is het doelwit van elke lijn die opengaat. Rokeren zet in één zet de koning veilig en de toren aan het werk.',
+      sauf: 'Heeft de tegenstander al aan de andere kant gerokeerd en is de pionnenrace begonnen, dan kan de koning in het centrum blijven om geen doelwit te bieden.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Breng de dame niet te vroeg naar buiten.',
+      pourquoi:
+        'Ze is negen punten waard: alles wat haar aanvalt wint een tempo. Een dame die op zet drie komt, is de volgende tien op de vlucht.',
+      sauf: 'Een paar openingen brengen haar meteen en nemen dat voor lief: het Scandinavisch bijvoorbeeld, waar ze zich met een plan op a5 nestelt.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Speel de vleugelpionnen niet op voordat je ontwikkeld bent.',
+      pourquoi:
+        'Een pion die opschuift komt niet terug, en laat velden achter die niemand meer dekt.',
+      sauf: 'Duidelijke winst aan tijd of ruimte (h3 tegen een penning, a4 om de tegenstander af te remmen) is de zet waard.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Verbind je torens.',
+      pourquoi:
+        'Staat er niets meer tussen, dan is de ontwikkeling klaar: het teken dat je op winst kunt gaan spelen.',
+      sauf: 'Niets, of bijna niets. Het is het betrouwbaarste principe van de lijst.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Ga niet op zoek naar mat in vier.',
+      pourquoi:
+        'Het herdersmat en zijn neven verliezen tegen iedereen die ze kent, en het kost je drie tempo’s ontwikkeling.',
+      sauf: 'Je moet ze wel kennen om ze te pareren: daar is het hoofdstuk “De openingsmatten” voor.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Verbeter je slechtste stuk.',
+      pourquoi:
+        'Dient zich geen plan aan, dan levert de vraag “welk stuk van mij werkt het minst?” er altijd een op.',
+      sauf: 'Is er een tactiek, dan gaat die voor: een plan weegt niet op tegen een gewonnen stuk dat blijft liggen.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Torens horen op open lijnen.',
+      pourquoi:
+        'Een toren is zijn vijf punten alleen waard als hij ver kijkt. Op een gesloten lijn staart hij naar zijn eigen pion.',
+      sauf: 'Een halfopen lijn met een zwakke pion van de tegenstander is beter dan een open lijn die nergens heen leidt.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Val aan op de kant waar je meer ruimte hebt.',
+      pourquoi:
+        'Ruimte tel je in opgespeelde pionnen. Aanvallen waar je krap staat is aanvallen met twee stukken tegen vier.',
+      sauf: 'Een onbeschermde vijandelijke koning rechtvaardigt overal een aanval, zelfs één tegen drie.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Zet eerst het centrum vast voordat je op de vleugel aanvalt.',
+      pourquoi:
+        'Een vleugelaanval wordt weerlegd met een zet in het centrum: de lijnen gaan open waar jouw koning staat, en de aanval komt niet meer op tijd.',
+      sauf: 'Bij tegengestelde rokades is de race begonnen en vervangt het tellen van tempo’s het principe.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Ruil niet zonder te weten wat de ruil je overlaat.',
+      pourquoi:
+        'Elke ruil vereenvoudigt, en vereenvoudigen helpt wie materiaal voor staat. Is dat de ander, dan kost het jou.',
+      sauf: 'Het stuk ruilen dat je koning aanvalt is bijna altijd goed, ook als je slechter staat.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Twee zwaktes zijn beter dan één.',
+      pourquoi:
+        'Een stelling valt bijna nooit om één zwak punt: maak er een tweede aan de andere kant, en de verdediging kan ze niet meer allebei dekken.',
+      sauf: 'Is de eerste zwakte genoeg om nu materiaal te winnen, ga dan niet op zoek naar de tweede.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Kijk naar de gemeenste zet voordat je je eigen zet speelt.',
+      pourquoi:
+        'Dit is de korte versie van de checklist. Eén bekeken zet, de agressiefste van de tegenstander, sluit bijna elke blunder uit.',
+      sauf: 'Niets. Hier is geen uitzondering op.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Heb je materiaal gewonnen, vereenvoudig dan.',
+      pourquoi:
+        'Een extra stuk op een leeg bord beslist de partij; hetzelfde stuk ben je in een ingewikkelde stelling in één zet kwijt.',
+      sauf: 'Vereenvoudig niet naar een eindspel dat van nature remise is: loper van de verkeerde kleur, losse randpion.',
+    },
+    'active-ton-roi': {
+      regle: 'Activeer je koning.',
+      pourquoi:
+        'Zonder dames wordt de koning een sterk en vrij stuk. Wie hem achteraan houdt, speelt met een stuk minder.',
+      sauf: 'Zolang er dames of twee torens per kant over zijn, is de koning een doelwit.',
+    },
+    'la-tour-se-place': {
+      regle: 'De toren hoort achter de vrijpion.',
+      pourquoi:
+        'Erachter wint de toren ruimte naarmate de pion oprukt, of die nu van jou is of van de ander. Ervoor wordt hij teruggeduwd.',
+      sauf: 'Op de zevende rij doet een toren die pionnen eet het vaak beter dan de regel.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Maak een vrijpion op de kant waar je de meerderheid hebt.',
+      pourquoi:
+        'Twee pionnen tegen één leveren gedwongen een vrijpion op. Het is het meest mechanische plan van het hele eindspel.',
+      sauf: 'Ligt je meerderheid aan de kant van de vijandelijke koning, dan krijg je alleen een vrijpion die hij meteen tegenhoudt.',
+    },
+    'prends-l-opposition': {
+      regle: 'Neem de oppositie.',
+      pourquoi:
+        'In pionneneindspelen wint wie de ander dwingt te wijken. Aan de oppositie zie je dat van tevoren.',
+      sauf: 'Stellingen met meer pionnen worden eerst beslist door tempo’s te tellen; de oppositie regelt alleen de eenvoudige gevallen.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Tel voordat je gaat rennen.',
+      pourquoi:
+        'De kwadraatregel, of twee kolommen rekenwerk: in vijf seconden weet je of de koning de pion inhaalt. Dat is betrouwbaarder dan elk gevoel.',
+      sauf: 'Pionnen die elkaar in de weg staan breken het kwadraat: dan moet je echt rekenen.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Haast je niet.',
+      pourquoi:
+        'Een gewonnen eindspel win je door je stelling zet voor zet te verbeteren. Haast is de belangrijkste oorzaak van remises in gewonnen stellingen.',
+      sauf: 'De vijftigzettenregel bestaat: beweegt er niets, dan moet er uiteindelijk een pion op.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Zoek het pat als je verliest.',
+      pourquoi:
+        'Het is de reddingsboei van wie achter staat, en hij werkt des te beter als de ander denkt al gewonnen te hebben.',
+      sauf: 'Speel niet op pat ten koste van een stelling die nog te houden is: je ruilt geen waarschijnlijke remise voor een wonder.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Ruil stukken, geen pionnen.',
+      pourquoi:
+        'Met een pion meer brengt elk geruild stuk je dichter bij de winst, en elke geruilde pion er verder vandaan.',
+      sauf: 'Precies omgekeerd als je een pion achter staat: ruil pionnen en houd de stukken.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Een paard wil een voorpost.',
+      pourquoi:
+        'Een vooruitgeschoven veld dat geen pion kan aanvallen, gedekt door een van de jouwe: het paard dat zich daar nestelt gaat niet meer weg.',
+      sauf: 'Een voorpost die op niets belangrijks uitkijkt is gewoon een mooi veld.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Een loper wil open diagonalen.',
+      pourquoi:
+        'Hem neerzetten kost niets, hem bevrijden alles: je verzet de pionnen, niet de loper.',
+      sauf: 'Een loper mag achter zijn pionnen blijven om ze te steunen, tot de stelling opengaat.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Het loperpaar houdt van open stellingen.',
+      pourquoi:
+        'Samen bestrijken ze beide veldkleuren: het voordeel is ongeveer een halve pion waard, en hoe opener de stelling, hoe meer het telt.',
+      sauf: 'In een geblokkeerde stelling is een goed paard meer waard dan twee lopers die niets zien.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Maak geen pionzwakte zonder compensatie.',
+      pourquoi:
+        'Een geïsoleerde pion, dubbelpion of achtergebleven pion is een blijvend doelwit: hij beweegt niet meer en moet bewaakt worden.',
+      sauf: 'De geïsoleerde pion geeft ruimte en velden in het middenspel. Het is een eindspelgebrek dat je met activiteit betaalt.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Zwakke velden zijn om te nemen, niet om te betreuren.',
+      pourquoi:
+        'Een veld dat geen vijandelijke pion meer dekt bezet je met een stuk, je staart er niet naar.',
+      sauf: 'Zet je je enige actieve stuk op een zwak veld, dan kan dat stuk zelf passief worden.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Voorkom voordat je doet.',
+      pourquoi:
+        'Profylaxe: zien wat de tegenstander wil doen en het onmogelijk maken. Dat is wat 1900 van 2200 scheidt.',
+      sauf: 'Voorkom je te veel, dan doe je niets. Je hebt ook een eigen plan nodig.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'De gedekte vrijpion is een blijvend voordeel.',
+      pourquoi:
+        'Hij kan niet geslagen worden, hij moet bewaakt worden, en hij bindt de rest van de partij een vijandelijk stuk.',
+      sauf: 'In zijn eentje wint hij niets: je hebt elders een tweede zwakte nodig.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Een lijn verover je met twee torens.',
+      pourquoi:
+        'De eerste toren bezet, de tweede verdubbelt. Zo wordt een open lijn een inval op de zevende rij.',
+      sauf: 'Beheerst de tegenstander het invalsveld, dan levert verdubbelen niets op totdat je dat veld betwist.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Pionnen komen niet terug.',
+      pourquoi:
+        'Elke pionzet is definitief. Daarom vertelt een pionnenstructuur de rest van de partij beter dan de stand van de stukken.',
+      sauf: 'Niets. Het is een spelregel, geen principe.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Blokkeer de vrijpion van de tegenstander, het liefst met een paard.',
+      pourquoi:
+        'Een geblokkeerde pion promoveert niet meer, en het paard dat hem blokkeert houdt al zijn activiteit, anders dan een toren.',
+      sauf: 'Kun je hem winnen in plaats van blokkeren, win hem dan.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Een onbeschermde koning verandert elke berekening.',
+      pourquoi:
+        'Tegen een koning zonder beschutting telt materiaal minder dan het aantal stukken dat naar hem kijkt. Het is de enige situatie waarin je op gevoel offert.',
+      sauf: 'Een blootstaande maar goed verdedigde koning houdt prima stand: tel aanvallers en verdedigers voordat je iets weggeeft.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Tegengestelde rokades vragen om pionnen, niet om stukken.',
+      pourquoi:
+        'Valt elke kant op de eigen vleugel aan, dan komen de pionnen zonder je eigen koning te verzwakken. De snelste wint.',
+      sauf: 'Is hun aanval sneller dan de jouwe, dan moet je verdedigen, en dat reken je zet voor zet uit.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Ruil de loper die de veldkleur dekt die jij aanvalt.',
+      pourquoi:
+        'Haal je de verdediger van de zwarte velden rond de koning weg, dan worden al je stukken op die velden ineens nuttig.',
+      sauf: 'Niet ten koste van twee tempo’s als de aanval een race is.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Weet je niet wat je moet doen, kijk dan naar de pionnen.',
+      pourquoi:
+        'De structuur zegt waar je aanvalt, aan welke kant de ruimte is en welk eindspel je wacht. Ze antwoordt als niets anders dat doet.',
+      sauf: 'Niets: dit is het reserveprincipe, en het is er juist voor als de andere zwijgen.',
     },
   },
 

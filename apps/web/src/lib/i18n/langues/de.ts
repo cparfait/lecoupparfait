@@ -3262,27 +3262,219 @@ export const de: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Hängende Figur',
+      definition:
+        'Eine Figur, die angegriffen und nicht ausreichend gedeckt ist: Die Gegenseite kann sie schlagen und Material gewinnen.',
     },
     fork: {
       name: 'Gabel',
+      definition:
+        'Eine einzige Figur greift zwei oder mehr Ziele zugleich an. Da sich nur eins retten lässt, geht das andere verloren.',
     },
     pin: {
       name: 'Fesselung',
+      definition:
+        'Eine Figur kann nicht ziehen, ohne eine wertvollere dahinter freizugeben. Steht dahinter der König, darf sie gar nicht ziehen.',
     },
     skewer: {
       name: 'Spieß',
+      definition:
+        'Die umgekehrte Fesselung: Die wertvolle Figur steht vorn. Sie muss fliehen und lässt dabei die hinter ihr im Stich.',
+    },
+    discoveredAttack: {
+      name: 'Abzugsangriff',
+      definition:
+        'Eine Figur zieht und öffnet die Linie einer anderen, die plötzlich ein Ziel trifft. Zwei Drohungen aus einem einzigen Zug.',
+    },
+    doubleCheck: {
+      name: 'Doppelschach',
+      definition:
+        'Zwei Figuren geben gleichzeitig Schach. Dazwischenziehen hilft nicht: Der König muss ziehen.',
+    },
+    removingTheDefender: {
+      name: 'Beseitigung des Verteidigers',
+      definition:
+        'Du schlägst oder vertreibst die Figur, die ein Ziel deckt, und im nächsten Zug fällt es.',
+    },
+    overloadedPiece: {
+      name: 'Überlastete Figur',
+      definition:
+        'Eine Figur erledigt allein zwei Verteidigungsaufgaben. Lenk sie auf einer Seite ab, und die andere bricht zusammen.',
+    },
+    trappedPiece: {
+      name: 'Gefangene Figur',
+      definition:
+        'Eine angegriffene Figur ohne sicheres Feld: Sie ist verloren, auch wenn sie noch niemand geschlagen hat.',
     },
     backRankMate: {
       name: 'Grundreihenmatt',
+      definition:
+        'Der rochierte König ist durch eigene Bauern auf der Grundreihe eingesperrt. Ein Turm oder eine Dame auf dieser Reihe setzt matt.',
+    },
+    smotheredMate: {
+      name: 'Ersticktes Matt',
+      definition:
+        'Der König ist ganz von eigenen Figuren umgeben; dann kann nur ein Springer mattsetzen, weil nur er über sie springt.',
+    },
+    mateIn1: {
+      name: 'Matt in eins',
+      definition: 'Ein einziger Zug beendet die Partie.',
+    },
+    mateIn2: {
+      name: 'Matt in zwei',
+      definition: 'Ein erzwungenes Matt in zwei Zügen, egal was die Gegenseite antwortet.',
+    },
+    mateIn3: {
+      name: 'Matt in drei',
+      definition: 'Ein erzwungenes Matt in drei Zügen: Keine Verteidigung hält es auf.',
+    },
+    mateThreat: {
+      name: 'Mattdrohung',
+      definition: 'Im nächsten Zug kommt das Matt, wenn nichts geschieht.',
     },
     sacrifice: {
       name: 'Opfer',
+      definition:
+        'Material wird absichtlich gegeben, um etwas anderes zu bekommen: einen Angriff, eine offene Linie, einen entblößten König.',
     },
     promotion: {
       name: 'Umwandlung',
+      definition:
+        'Ein Bauer, der die letzte Reihe erreicht, wird zu etwas anderem, fast immer zur Dame.',
+    },
+    underPromotion: {
+      name: 'Unterverwandlung',
+      definition:
+        'Umwandlung in etwas anderes als eine Dame, oft in einen Springer für ein entscheidendes Schach oder in einen Turm, um Patt zu vermeiden.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'Ein Bauer, der zwei Felder vorrückt, kann von einem gegnerischen Bauern geschlagen werden, als wäre er nur eins gezogen, und zwar nur im allernächsten Zug.',
+    },
+    passedPawn: {
+      name: 'Freibauer',
+      definition:
+        'Ein Bauer, den kein gegnerischer Bauer aufhalten kann, weder auf seiner Linie noch auf den benachbarten. Im Endspiel ist er Gold wert.',
+    },
+    protectedPassedPawn: {
+      name: 'Gedeckter Freibauer',
+      definition:
+        'Ein Freibauer, den ein anderer Bauer stützt: Die Gegenseite kann ihn mit dem König nicht einmal blockieren, ohne zu verlieren.',
+    },
+    isolatedPawn: {
+      name: 'Isolierter Bauer',
+      definition:
+        'Ein Bauer ohne Nachbarn auf den angrenzenden Linien: Kein Bauer kann ihn decken, also muss es eine Figur tun.',
+    },
+    doubledPawns: {
+      name: 'Doppelbauern',
+      definition:
+        'Zwei Bauern auf derselben Linie: Sie stehen sich im Weg, kommen schlecht voran und decken schlechter.',
+    },
+    backwardPawn: {
+      name: 'Rückständiger Bauer',
+      definition:
+        'Ein zurückgebliebener Bauer, den die Nachbarn nicht mehr stützen können und dessen Vorrückfeld die Gegenseite beherrscht.',
+    },
+    outpost: {
+      name: 'Vorposten',
+      definition:
+        'Ein vorgeschobenes, von einem Bauern gedecktes Feld, das kein gegnerischer Bauer angreifen kann. Ein Springer dort ist fast unantastbar.',
+    },
+    bishopPair: {
+      name: 'Läuferpaar',
+      definition:
+        'Beide Läufer, wenn die Gegenseite nur einen hat: Sie decken alle Felder ab und sind in offener Stellung gefürchtet.',
+    },
+    badBishop: {
+      name: 'Schlechter Läufer',
+      definition:
+        'Ein Läufer, den die eigenen Bauern einsperren, weil sie alle auf Feldern seiner Farbe stehen.',
+    },
+    openFile: {
+      name: 'Offene Linie',
+      definition:
+        'Eine Linie ganz ohne Bauern: die Autobahn der Türme, über die sie ins gegnerische Lager kommen.',
+    },
+    semiOpenFile: {
+      name: 'Halboffene Linie',
+      definition:
+        'Eine Linie ohne eigenen Bauern, aber mit einem gegnerischen: ein Ziel zum Angreifen.',
+    },
+    seventhRank: {
+      name: 'Turm auf der siebten Reihe',
+      definition:
+        'Ein Turm auf der 7. Reihe (für Schwarz der 2.) frisst Bauern und sperrt den König ein. Zwei Türme dort gewinnen oft allein.',
+    },
+    exposedKing: {
+      name: 'Entblößter König',
+      definition:
+        'Ein König ohne Bauernschild, umgeben von Feldern, die die Gegenseite beherrscht: Der Angriff ist unterwegs.',
+    },
+    kingSafety: {
+      name: 'Königssicherheit',
+      definition:
+        'Ein rochierter König, geschützt von seinen Bauern, weit weg von jeder offenen Linie.',
+    },
+    development: {
+      name: 'Entwicklungsrückstand',
+      definition:
+        'Figuren, die noch auf ihren Ausgangsfeldern stehen. Jeder Eröffnungszug sollte eine neue herausbringen.',
+    },
+    centreControl: {
+      name: 'Zentrumskontrolle',
+      definition:
+        'Die vier Zentrumsfelder: Wer sie hält, bestimmt die Partie, weil die Figuren von dort in alle Richtungen wirken.',
+    },
+    oppositeCastling: {
+      name: 'Entgegengesetzte Rochaden',
+      definition:
+        'Die Könige haben auf verschiedenen Seiten rochiert: Jede Seite kann ihre Bauern auf den anderen König werfen, ohne den eigenen zu entblößen. Die Partien werden sehr scharf.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Ein Läufer auf b2/g2 (oder b7/g7), hinter einem vorgerückten Bauern, der die lange Diagonale bestreicht.',
+    },
+    opposition: {
+      name: 'Opposition',
+      definition:
+        'Im Bauernendspiel stehen sich die Könige mit einem Feld Abstand gegenüber. Wer nicht am Zug ist, gewinnt Raum, und das entscheidet oft die ganze Partie.',
+    },
+    rookBehindPasser: {
+      name: 'Turm hinter dem Freibauern',
+      definition:
+        'Die Tarrasch-Regel: Türme gehören hinter Freibauern, hinter die eigenen, um sie vorzuschieben, hinter die gegnerischen, um sie aufzuhalten.',
+    },
+    wrongBishop: {
+      name: 'Falschfarbiger Läufer',
+      definition:
+        'Mit einem Randbauern und einem Läufer, der das Umwandlungsfeld nicht beherrscht, ist das Endspiel remis, sogar mit einem Mehrbauern.',
+    },
+    kingActivity: {
+      name: 'Aktiver König',
+      definition:
+        'Im Endspiel wird der König zur Angriffsfigur. Ihn ins Zentrum zu bringen ist oft mehr wert als ein Bauer.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Ziehen müssen, obwohl jeder Zug die eigene Stellung verschlechtert. Aussetzen würde dich retten, ist aber nicht erlaubt.',
+    },
+    blockade: {
+      name: 'Blockade',
+      definition:
+        'Eine Figur direkt vor einen gegnerischen Freibauern stellen, um ihn festzuhalten. Der Springer blockiert am besten.',
+    },
+    spaceAdvantage: {
+      name: 'Raumvorteil',
+      definition:
+        'Mehr Felder beherrschen als die Gegenseite: Deren Figuren treten sich auf die Füße, deine können manövrieren.',
+    },
+    xRayAttack: {
+      name: 'Röntgenangriff',
+      definition:
+        'Eine weitreichende Figur wirkt durch eine andere hindurch: Die Drohung besteht schon, bevor die Linie frei ist.',
     },
   },
 
@@ -3452,6 +3644,154 @@ export const de: Traduction = {
       p2: 'Matt beendet die Partie im Augenblick des Zuges, wenn er regelgemäß ist: Ein später fallendes Blättchen ändert nichts.',
       p3: 'Man gibt auf, indem man es sagt. Den König umlegen oder die Hand reichen ist kein Ergebnis: Man sagt es an und schreibt es dann auf.',
       p4: 'Die Strafen des Schiedsrichters, von leicht bis schwer: Verwarnung, Zeitgutschrift für den Gegner, Zeitabzug, Partieverlust, Ausschluss vom Turnier.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Bedenkzeit',
+      definition:
+        'Die Zeit, die jede Seite hat. Man schreibt sie mit zwei Zahlen: **„3 | 2“ heißt 3 Minuten zu Beginn und 2 Sekunden zusätzlich auf deiner Uhr für jeden gespielten Zug**. Eine einzelne Zahl, „5 min“, heißt, dass nichts dazukommt: Fällt das Blättchen, ist die Partie verloren, sogar mit einer ganzen Dame mehr. Die Bedenkzeit bestimmt auch die Kategorie, und jede hat ihre eigene Wertung: Bullet unter 3 Minuten, Blitz bis 10, Schnellschach bis 60, darüber klassisch. Viel schneller besser wirst du, wenn du langsam spielst.',
+    },
+    increment: {
+      name: 'Inkrement',
+      definition:
+        'Die Sekunden, die man pro Zug zurückbekommt, die zweite Zahl der Bedenkzeit. Sie haben einen klaren Zweck: nicht in gewonnener Stellung auf Zeit zu verlieren, weil für die offensichtlichen Züge am Ende ein paar Sekunden fehlen. Mit 2 Sekunden Inkrement gibt dir eine Partie von dreißig Zügen unterwegs eine Minute zurück.',
+    },
+    roque: {
+      name: 'Rochade',
+      definition:
+        'Der einzige Zug, der zwei Figuren zugleich bewegt: Der König geht zwei Schritte auf einen Turm zu, der über ihn springt. Beide dürfen noch nicht gezogen haben, die Felder dazwischen müssen leer sein, und der König darf weder im Schach stehen noch über ein angegriffenes Feld ziehen. Kurz auf der Königsseite, lang auf der Damenseite.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'Zieht ein Bauer zwei Felder vor und landet neben einem gegnerischen Bauern, darf dieser ihn schlagen, als wäre er nur ein Feld gezogen. Das muss **sofort** geschehen, im allernächsten Zug, sonst verfällt das Recht. Keine Regel übersehen Anfänger öfter.',
+    },
+    promotion: {
+      name: 'Umwandlung',
+      definition:
+        'Ein Bauer auf der letzten Reihe wird zwingend zu Dame, Turm, Läufer oder Springer, nach deiner Wahl und unabhängig von den schon geschlagenen Figuren. Fast alle nehmen die Dame; nur der Springer ist manchmal ebenfalls nützlich, weil er Züge macht, die eine Dame nicht kann.',
+    },
+    'echec-et-mat': {
+      name: 'Schachmatt',
+      definition:
+        'Der König ist angegriffen, und kein legaler Zug hilft: Er kann nicht fliehen, den Angreifer nicht schlagen und nichts dazwischenziehen. Die Partie endet sofort. Es ist das einzige Ziel des Spiels, alles andere ist Mittel zum Zweck.',
+    },
+    pat: {
+      name: 'Patt',
+      definition:
+        'Die Seite am Zug hat **keinen einzigen legalen Zug**, aber ihr König steht nicht im Schach. Die Partie ist remis, egal wie groß der Materialunterschied ist. Das ist die klassische Enttäuschung am Anfang, wenn man eine Dame mehr hat: Patt ist der Rettungsring der verlierenden Seite.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remis durch Wiederholung',
+      definition:
+        'Dieselbe Stellung mit derselben Seite am Zug und denselben Rochaderechten kommt dreimal vor: Die Partie ist remis. Oft entsteht es durch Dauerschach, wenn eine Seite endlos Schach gibt, weil sie sonst verlieren würde.',
+    },
+    'regle-des-cinquante': {
+      name: 'Fünfzig-Züge-Regel',
+      definition:
+        'Fünfzig Züge auf jeder Seite ohne Schlagen und ohne Bauernzug: Die Partie ist remis. So dauert ein Endspiel, das niemand zu gewinnen weiß, nicht ewig.',
+    },
+    'valeur-des-pieces': {
+      name: 'Figurenwerte',
+      definition:
+        'Der allgemeine Maßstab: Bauer 1, Springer und Läufer 3, Turm 5, Dame 9. Der König hat keinen Wert, denn man kann ihn nicht tauschen. Diese Zahlen sind eine nützliche Näherung, keine Wahrheit: Ein gut stehender Springer ist oft mehr wert als ein eingesperrter Turm.',
+    },
+    'paire-de-fous': {
+      name: 'Läuferpaar',
+      definition:
+        'Beide Läufer zu haben, wenn die Gegenseite nur einen hat. Jeder Läufer sieht nur eine Feldfarbe, zusammen decken sie das ganze Brett ab. Der Vorteil gilt als etwa ein halber Bauer, in offener Stellung mehr.',
+    },
+    'mauvais-fou': {
+      name: 'Schlechter Läufer',
+      definition:
+        'Ein Läufer, dessen eigene Bauern auf seiner Feldfarbe stehen. Er kommt nicht an ihnen vorbei: eine Figur, für drei Punkte gekauft, die jetzt einen wert ist. Im Endspiel macht ein falschfarbiger Läufer Stellungen mit Mehrbauern remis.',
+    },
+    qualite: {
+      name: 'Die Qualität',
+      definition:
+        'Der Abstand zwischen einem Turm und einer Leichtfigur, etwa zwei Bauern. „Die Qualität gewinnen“ heißt, einen Turm für einen Läufer oder Springer zu nehmen. „Die Qualität opfern“ tut man absichtlich, für eine bessere Stellung.',
+    },
+    'pion-passe': {
+      name: 'Freibauer',
+      definition:
+        'Ein Bauer, den kein gegnerischer Bauer mehr aufhalten kann, weder auf seiner Linie noch auf den beiden daneben. Er droht, Dame zu werden, und die Gegenseite muss ihn bewachen. Im Endspiel entscheidet oft er allein.',
+    },
+    'pions-doubles': {
+      name: 'Doppelbauern',
+      definition:
+        'Zwei Bauern derselben Seite auf derselben Linie, entstanden durch Schlagen. Sie können sich nicht gegenseitig decken und kommen schlecht voran. Der Makel ist echt, aber selten entscheidend: Die offene Linie, die dazugehört, gleicht ihn oft aus.',
+    },
+    'pion-isole': {
+      name: 'Isolierter Bauer',
+      definition:
+        'Ein Bauer ohne Nachbarn auf den angrenzenden Linien: Kein Bauer wird ihn je decken können. Im Endspiel eine Schwäche, aber Raum und Felder im Mittelspiel machen ihn zur Waffe für alle, die angreifen können.',
+    },
+    ouverture: {
+      name: 'Eröffnung',
+      definition:
+        'Die ersten zehn bis fünfzehn Züge, in denen man eher drei Grundsätze anwendet als rechnet: Zentrum besetzen, Figuren entwickeln, König in Sicherheit bringen. Eröffnungen haben Namen, weil man sie seit Jahrhunderten studiert.',
+    },
+    developpement: {
+      name: 'Entwicklung',
+      definition:
+        'Deine Figuren von den Ausgangsfeldern auf Felder bringen, auf denen sie etwas tun. Eine Figur, die hinten bleibt, zählt nicht, auch wenn sie auf dem Brett steht. Wer in der Eröffnung Zeit verliert, spielt mit drei Figuren gegen fünf.',
+    },
+    'milieu-de-partie': {
+      name: 'Mittelspiel',
+      definition:
+        'Die Phase, in der die Theorie aufhört und du selbst Pläne finden musst. Hier passiert fast die ganze Taktik, und hier bringt dir am Anfang das Üben mit Aufgaben am meisten.',
+    },
+    finale: {
+      name: 'Endspiel',
+      definition:
+        'Wenige Figuren sind übrig, und der König ist kein Ziel mehr, sondern eine starke Figur, die man ins Zentrum führt. Die Regeln des Mittelspiels kehren sich um: Genauigkeit ersetzt Initiative.',
+    },
+    transposition: {
+      name: 'Zugumstellung',
+      definition:
+        'Eine bekannte Stellung über eine andere Zugfolge als üblich erreichen. Darum erkennt man eine Eröffnung an der erreichten Stellung, nie an der Reihenfolge der Züge.',
+    },
+    evaluation: {
+      name: 'Bewertung',
+      definition:
+        'Die Note der Engine, gezählt in Bauern: +1.0 heißt „Weiß hat so viel wie einen Mehrbauern“. Positiv ist gut für Weiß, negativ für Schwarz. „M3“ kündigt Matt in drei an. Unter einem halben Bauern bedeutet der Abstand nichts.',
+    },
+    centipion: {
+      name: 'Centibauer',
+      definition:
+        'Ein Hundertstel Bauer, die interne Einheit der Engines. Ein „durchschnittlicher Verlust von 40 Centibauern“ heißt, dass jeder Zug im Schnitt vier Zehntel Bauern gegenüber dem besten gekostet hat.',
+    },
+    precision: {
+      name: 'Genauigkeit',
+      definition:
+        'Ein Prozentwert, der eine Partie zusammenfasst: wie nah die Züge an den besten waren. Er beruht auf den Gewinnchancen, nicht auf der reinen Bewertung: Ein verlorener Bauer zählt in gewonnener Stellung nicht so viel wie in ausgeglichener.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Die Wertung der Spielenden. Ein Sieg gegen Stärkere bringt viel, eine Niederlage gegen Schwächere kostet ebenso viel. Am Anfang liegt man etwa bei 400 bis 800, im Verein um 1600, Großmeister über 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Eine feinere Version von Elo, die auch die **Unsicherheit** über dein Niveau verfolgt. Nach langer Pause bewegt sich die Wertung schneller: Das System weiß, dass es dich weniger gut kennt. Sie wird hier verwendet.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Eine Lage, in der du ziehen musst, obwohl jeder Zug deine Stellung verschlechtert: Aussetzen wäre besser, aber die Regeln verbieten es. Im Endspiel häufig, oft ist es genau das Mittel zum Gewinn.',
+    },
+    initiative: {
+      name: 'Initiative',
+      definition:
+        'Das Spiel bestimmen: die Gegenseite zwingen, auf deine Drohungen zu antworten, statt eigene aufzubauen. Man zählt sie nicht in Material, aber oft wird Material daraus.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Ein Zug als Zeiteinheit. „Ein Tempo gewinnen“ heißt, das eigene Spiel voranzubringen und die Gegenseite zu einem Zug zu zwingen, der ihres nicht voranbringt, zum Beispiel, indem du beim Entwickeln eine Figur angreifst.',
     },
   },
 
@@ -3745,6 +4085,237 @@ export const de: Traduction = {
       question: 'Hält es dem unangenehmsten Zug stand?',
       comment:
         'Nur ein Zug zu prüfen: der aggressivste, den es gibt. Ein Schach, ein Schlagen, eine Mattdrohung. Hält die Stellung dagegen, dann hält sie.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Besetze das Zentrum mit einem Bauern.',
+      pourquoi:
+        'Ein Bauer im Zentrum gewinnt Raum, öffnet Linien für deine Figuren und gibt ihnen doppelt so viele Felder wie einer am Brettrand.',
+      sauf: 'Eröffnungen, die es aus der Ferne kontrollieren (Königsindisch, Sizilianisch), geben es absichtlich auf, um danach zuzuschlagen.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Bring die Springer vor den Läufern heraus.',
+      pourquoi:
+        'Ein Springer hat in den meisten Eröffnungen nur ein gutes Feld, ein Läufer drei oder vier. Man spielt zuerst, was man weiß, und hält sich die Wahl offen.',
+      sauf: 'Systeme, in denen der Läufer zuerst herauskommt, sind genau dafür gebaut: London, Fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Zieh nicht ohne Grund zweimal mit derselben Figur.',
+      pourquoi:
+        'Jeder verlorene Zug ist ein verschenkter Zug. Acht Figuren in acht Zügen zu entwickeln heißt, das Mittelspiel mit einer ganzen Armee zu erreichen.',
+      sauf: 'Greift ein gegnerischer Zug diese Figur an und ist der Rückzug das kleinere Übel, dann zieh sie zurück.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rochiere früh und auf der richtigen Seite.',
+      pourquoi:
+        'Ein König im Zentrum ist das Ziel jeder geöffneten Linie. Die Rochade bringt in einem Zug den König in Sicherheit und den Turm ins Spiel.',
+      sauf: 'Wenn die Gegenseite schon auf der anderen Seite rochiert hat und das Bauernrennen läuft, kann der König im Zentrum bleiben, um kein Ziel zu bieten.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Bring die Dame nicht zu früh heraus.',
+      pourquoi:
+        'Sie ist neun Punkte wert: Alles, was sie angreift, gewinnt ein Tempo. Eine Dame, die im dritten Zug herauskommt, läuft die nächsten zehn davon.',
+      sauf: 'Einige Eröffnungen bringen sie sofort heraus und stehen dazu: Skandinavisch etwa, wo sie sich mit einem Plan auf a5 niederlässt.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Zieh die Flügelbauern nicht vor, bevor du entwickelt bist.',
+      pourquoi:
+        'Ein Bauer, der vorrückt, kommt nicht zurück und lässt Felder hinter sich, die niemand mehr deckt.',
+      sauf: 'Ein klarer Gewinn an Zeit oder Raum (h3 gegen eine Fesselung, a4 gegen die gegnerische Ausdehnung) ist den Zug wert.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Verbinde deine Türme.',
+      pourquoi:
+        'Wenn nichts mehr zwischen ihnen steht, ist die Entwicklung fertig: Das ist das Zeichen, dass du auf Gewinn spielen kannst.',
+      sauf: 'Nichts oder fast nichts. Das ist der verlässlichste Grundsatz der Liste.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Such nicht nach dem Matt in vier.',
+      pourquoi:
+        'Das Schäfermatt und seine Verwandten verlieren gegen alle, die sie kennen, und dich kosten sie drei Entwicklungstempi.',
+      sauf: 'Kennen musst du sie trotzdem, um sie abzuwehren: Dafür ist das Kapitel „Die Eröffnungsmatts“ da.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Verbessere deine schlechteste Figur.',
+      pourquoi:
+        'Wenn sich kein Plan aufdrängt, liefert die Frage „Welche meiner Figuren arbeitet am wenigsten?“ jedes Mal einen.',
+      sauf: 'Gibt es eine Taktik, geht sie vor: Ein Plan wiegt keine gewonnene Figur auf, die liegen bleibt.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Türme gehören auf offene Linien.',
+      pourquoi:
+        'Ein Turm ist seine fünf Punkte nur wert, wenn er weit sieht. Auf einer geschlossenen Linie starrt er auf den eigenen Bauern.',
+      sauf: 'Eine halboffene Linie mit einem schwachen gegnerischen Bauern ist besser als eine offene, die nirgendwohin führt.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Greif auf der Seite an, auf der du mehr Raum hast.',
+      pourquoi:
+        'Raum zählt man in vorgerückten Bauern. Wer angreift, wo es eng ist, greift mit zwei Figuren gegen vier an.',
+      sauf: 'Ein entblößter gegnerischer König rechtfertigt einen Angriff überall, sogar eins gegen drei.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Sichere das Zentrum, bevor du am Flügel angreifst.',
+      pourquoi:
+        'Ein Flügelangriff wird durch einen Zug im Zentrum widerlegt: Die Linien öffnen sich dort, wo dein König steht, und der Angriff kommt nicht mehr rechtzeitig.',
+      sauf: 'Bei entgegengesetzten Rochaden läuft das Rennen, und das Zählen der Tempi ersetzt den Grundsatz.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Tausche nicht, ohne zu wissen, was dir der Tausch lässt.',
+      pourquoi:
+        'Jeder Tausch vereinfacht, und Vereinfachung hilft der Seite mit mehr Material. Ist das die andere, kostet es dich.',
+      sauf: 'Der Tausch der Figur, die deinen König angreift, ist fast immer gut, auch wenn du schlechter stehst.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Zwei Schwächen sind besser als eine.',
+      pourquoi:
+        'Eine Stellung fällt fast nie an einem einzigen Schwachpunkt: Schaffe einen zweiten am anderen Ende, und die Verteidigung kann nicht mehr beide decken.',
+      sauf: 'Reicht die erste Schwäche, um sofort Material zu gewinnen, such nicht nach der zweiten.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Schau dir den gemeinsten Zug an, bevor du deinen spielst.',
+      pourquoi:
+        'Das ist die Kurzfassung der Checkliste. Ein einziger geprüfter Zug, der aggressivste der Gegenseite, schließt fast alle Patzer aus.',
+      sauf: 'Nichts. Hier gibt es keine Ausnahme.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Hast du Material gewonnen, vereinfache.',
+      pourquoi:
+        'Eine Mehrfigur auf leerem Brett entscheidet die Partie, dieselbe Figur geht in einer komplizierten Stellung in einem Zug verloren.',
+      sauf: 'Vereinfache nicht in ein Endspiel, das von Natur aus remis ist: falschfarbiger Läufer, einzelner Randbauer.',
+    },
+    'active-ton-roi': {
+      regle: 'Aktiviere deinen König.',
+      pourquoi:
+        'Ohne Damen wird der König zu einer starken, freien Figur. Wer ihn hinten lässt, spielt mit einer Figur weniger.',
+      sauf: 'Solange Damen oder je zwei Türme auf dem Brett sind, ist der König ein Ziel.',
+    },
+    'la-tour-se-place': {
+      regle: 'Der Turm gehört hinter den Freibauern.',
+      pourquoi:
+        'Dahinter gewinnt der Turm Raum, je weiter der Bauer vorrückt, ob deiner oder der gegnerische. Davor wird er zurückgedrängt.',
+      sauf: 'Auf der siebten Reihe ist ein Turm, der Bauern frisst, oft besser als die Regel.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Bilde einen Freibauern auf der Seite, auf der du die Mehrheit hast.',
+      pourquoi:
+        'Zwei Bauern gegen einen ergeben zwangsläufig einen Freibauern. Das ist der mechanischste Plan im ganzen Endspiel.',
+      sauf: 'Liegt deine Mehrheit auf der Seite des gegnerischen Königs, entsteht nur ein Freibauer, den er sofort aufhält.',
+    },
+    'prends-l-opposition': {
+      regle: 'Nimm die Opposition.',
+      pourquoi:
+        'Im Bauernendspiel gewinnt, wer die andere Seite zum Weichen zwingt. An der Opposition erkennst du es im Voraus.',
+      sauf: 'Stellungen mit mehreren Bauern entscheidet zuerst das Zählen der Tempi, die Opposition klärt nur die einfachen Fälle.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Zähle, bevor du losläufst.',
+      pourquoi:
+        'Die Quadratregel oder zwei Spalten Rechnen: In fünf Sekunden weißt du, ob der König den Bauern einholt. Das ist verlässlicher als jedes Gefühl.',
+      sauf: 'Bauern, die sich gegenseitig im Weg stehen, zerstören das Quadrat: Dann musst du richtig rechnen.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Überstürze nichts.',
+      pourquoi:
+        'Ein gewonnenes Endspiel gewinnt man, indem man die Stellung Zug für Zug verbessert. Eile ist die häufigste Ursache für Remis in gewonnenen Stellungen.',
+      sauf: 'Es gibt die Fünfzig-Züge-Regel: Bewegt sich nichts, muss irgendwann ein Bauer vor.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Such das Patt, wenn du verlierst.',
+      pourquoi:
+        'Es ist der Rettungsring für die Seite, die hinten liegt, und er wirkt umso besser, je sicherer sich die andere des Gewinns ist.',
+      sauf: 'Spiel nicht auf Patt, wenn die Stellung noch zu halten ist: Man tauscht kein wahrscheinliches Remis gegen ein Wunder.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Tausche Figuren, keine Bauern.',
+      pourquoi:
+        'Mit einem Mehrbauern bringt dich jeder Figurentausch dem Gewinn näher, jeder Bauerntausch weiter weg.',
+      sauf: 'Genau umgekehrt, wenn dir ein Bauer fehlt: Tausche Bauern und behalte die Figuren.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Ein Springer will einen Vorposten.',
+      pourquoi:
+        'Ein vorgeschobenes Feld, das kein Bauer angreifen kann und das einer von deinen deckt: Der Springer, der sich dort niederlässt, geht nicht mehr weg.',
+      sauf: 'Ein Vorposten, der auf nichts Wichtiges schaut, ist nur ein hübsches Feld.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Ein Läufer will offene Diagonalen.',
+      pourquoi:
+        'Ihn hinzustellen kostet nichts, ihn zu befreien alles: Man bewegt die Bauern, nicht den Läufer.',
+      sauf: 'Ein Läufer kann hinter seinen Bauern bleiben und sie halten, bis sich die Stellung öffnet.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Das Läuferpaar mag offene Stellungen.',
+      pourquoi:
+        'Zusammen decken sie beide Feldfarben ab: Der Vorteil ist etwa einen halben Bauern wert und zählt umso mehr, je offener die Stellung ist.',
+      sauf: 'In einer blockierten Stellung ist ein guter Springer mehr wert als zwei Läufer, die nichts sehen.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Schaffe keine Bauernschwäche ohne Ausgleich.',
+      pourquoi:
+        'Ein isolierter, doppelter oder rückständiger Bauer ist ein dauerhaftes Ziel: Er bewegt sich nicht mehr und muss bewacht werden.',
+      sauf: 'Der Isolani gibt im Mittelspiel Raum und Felder. Er ist ein Endspielmakel, der mit Aktivität bezahlt wird.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Schwache Felder nimmt man, man bedauert sie nicht.',
+      pourquoi:
+        'Ein Feld, das kein gegnerischer Bauer mehr deckt, besetzt man mit einer Figur, statt es zu bestaunen.',
+      sauf: 'Wenn deine einzige aktive Figur ein schwaches Feld besetzt, kann sie dabei selbst passiv werden.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Verhindern kommt vor Handeln.',
+      pourquoi:
+        'Prophylaxe: sehen, was die Gegenseite will, und es unmöglich machen. Diese Fähigkeit trennt 1900 von 2200.',
+      sauf: 'Wer zu viel verhindert, tut nichts. Du brauchst auch einen eigenen Plan.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Der gedeckte Freibauer ist ein bleibender Vorteil.',
+      pourquoi:
+        'Man kann ihn nicht schlagen, man muss ihn bewachen, und er bindet für den Rest der Partie eine gegnerische Figur.',
+      sauf: 'Allein gewinnt er nichts: Es braucht eine zweite Schwäche anderswo.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Eine Linie erobert man mit zwei Türmen.',
+      pourquoi:
+        'Der erste Turm besetzt, der zweite verdoppelt. So wird aus einer offenen Linie ein Einbruch auf der siebten Reihe.',
+      sauf: 'Beherrscht die Gegenseite das Einbruchsfeld, bringt das Verdoppeln nichts, bis du es ihr streitig machst.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Bauern kommen nicht zurück.',
+      pourquoi:
+        'Jeder Bauernzug ist endgültig. Darum erzählt eine Bauernstruktur den Rest der Partie besser als die Stellung der Figuren.',
+      sauf: 'Nichts. Das ist eine Spielregel, kein Grundsatz.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Blockiere den gegnerischen Freibauern, am besten mit einem Springer.',
+      pourquoi:
+        'Ein blockierter Bauer wird keine Dame mehr, und der blockierende Springer behält seine ganze Aktivität, anders als ein Turm.',
+      sauf: 'Kannst du ihn gewinnen statt blockieren, dann gewinne ihn.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Ein entblößter König ändert jede Rechnung.',
+      pourquoi:
+        'Gegen einen König ohne Schutz zählt Material weniger als die Zahl der Figuren, die auf ihn schauen. Es ist die einzige Lage, in der man aus dem Gefühl opfert.',
+      sauf: 'Ein offener, aber gut verteidigter König hält sehr viel aus: Zähl Angreifer und Verteidiger, bevor du etwas hergibst.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Entgegengesetzte Rochaden wollen Bauern, keine Figuren.',
+      pourquoi:
+        'Greift jede Seite an ihrem Flügel an, kommen die Bauern, ohne den eigenen König zu schwächen. Die schnellere Seite gewinnt.',
+      sauf: 'Ist der gegnerische Angriff schneller als deiner, musst du verteidigen, und das rechnet man Zug für Zug.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Tausche den Läufer, der die Feldfarbe deckt, die du angreifst.',
+      pourquoi:
+        'Ist der Verteidiger der schwarzen Felder um den König weg, werden alle deine Figuren auf den schwarzen Feldern plötzlich nützlich.',
+      sauf: 'Nicht zum Preis von zwei Tempi, wenn der Angriff ein Rennen ist.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Wenn du nicht weißt, was du tun sollst, schau auf die Bauern.',
+      pourquoi:
+        'Die Struktur sagt, wo man angreift, auf welcher Seite der Raum ist und welches Endspiel dich erwartet. Sie antwortet, wenn sonst nichts antwortet.',
+      sauf: 'Nichts: Das ist der Reservegrundsatz, und er ist genau für den Fall da, dass die anderen schweigen.',
     },
   },
 

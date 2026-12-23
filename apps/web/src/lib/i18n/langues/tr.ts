@@ -3176,27 +3176,213 @@ export const tr: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Asılı taş',
+      definition:
+        'Saldırı altında ve yeterince savunulmayan taş: rakip onu alıp malzeme kazanabilir.',
     },
     fork: {
       name: 'Çatal',
+      definition:
+        'Tek bir taş aynı anda iki ya da daha çok hedefe saldırır. Yalnızca biri kurtarılabilir, öbürü kazanılmıştır.',
     },
     pin: {
       name: 'Açmaz',
+      definition:
+        'Bir taş, arkasındaki daha değerli taşı açığa çıkarmadan kımıldayamaz. Arkasında şah varsa hiç kımıldayamaz.',
     },
     skewer: {
       name: 'Şiş',
+      definition:
+        'Açmazın tersi: değerli taş öndedir. Kaçmak zorundadır, kaçarken de arkasındakini bırakır.',
+    },
+    discoveredAttack: {
+      name: 'Açarak saldırı',
+      definition:
+        'Bir taşın hareketi başka bir taşın hattını açar ve o da ansızın bir hedefi vurur. Tek hamleden iki tehdit doğar.',
+    },
+    doubleCheck: {
+      name: 'Çifte şah',
+      definition:
+        'İki taş aynı anda şah çeker. Araya taş koymak işe yaramaz: şah oynamak zorundadır.',
+    },
+    removingTheDefender: {
+      name: 'Savunucuyu ortadan kaldırma',
+      definition: 'Bir hedefi savunan taşı alır ya da kovarsın, hedef sonraki hamlede düşer.',
+    },
+    overloadedPiece: {
+      name: 'Aşırı yüklü taş',
+      definition:
+        'Bir taş iki savunma işini tek başına yapıyordur. Onu bir taraftan çek, öbürü çöker.',
+    },
+    trappedPiece: {
+      name: 'Kapana kısılmış taş',
+      definition:
+        'Saldırı altında olup güvenli karesi kalmayan taş: henüz kimse almamış olsa da kayıptır.',
     },
     backRankMate: {
       name: 'Son yatay matı',
+      definition:
+        'Rok yapmış şah kendi piyonları yüzünden ilk yatayda hapistir. O yataya gelen kale ya da vezir mat eder.',
+    },
+    smotheredMate: {
+      name: 'Boğma mat',
+      definition:
+        'Şah tamamen kendi taşlarıyla çevrilidir; o zaman yalnızca at mat edebilir, çünkü üstlerinden yalnızca o atlar.',
+    },
+    mateIn1: {
+      name: 'Bir hamlede mat',
+      definition: 'Tek hamle oyunu bitirir.',
+    },
+    mateIn2: {
+      name: 'İki hamlede mat',
+      definition: 'Cevap ne olursa olsun iki hamlede zorunlu mat.',
+    },
+    mateIn3: {
+      name: 'Üç hamlede mat',
+      definition: 'Üç hamlede zorunlu mat: hiçbir savunma durduramaz.',
+    },
+    mateThreat: {
+      name: 'Mat tehdidi',
+      definition: 'Hiçbir şey yapılmazsa bir sonraki hamlede mat gelir.',
     },
     sacrifice: {
       name: 'Feda',
+      definition:
+        'Başka bir şey elde etmek için bilerek malzeme verilir: bir saldırı, açık bir hat, açıkta bir şah.',
     },
     promotion: {
       name: 'Terfi',
+      definition: 'Son yataya ulaşan piyon başka bir taş olur, neredeyse her zaman vezir.',
+    },
+    underPromotion: {
+      name: 'Düşük terfi',
+      definition:
+        'Vezirden başka bir taşa terfi: çoğu zaman belirleyici bir şah için at, ya da patı önlemek için kale.',
+    },
+    enPassant: {
+      name: 'Geçerken alma',
+      definition:
+        'İki kare ilerleyen piyonu rakip bir piyon, yalnızca bir kare gitmiş gibi ve yalnızca bir sonraki hamlede alabilir.',
+    },
+    passedPawn: {
+      name: 'Geçer piyon',
+      definition:
+        'Ne kendi dikeyinde ne yandakilerde hiçbir rakip piyonun durduramadığı piyon. Oyun sonunda altın değerindedir.',
+    },
+    protectedPassedPawn: {
+      name: 'Korunan geçer piyon',
+      definition:
+        'Başka bir piyonun desteklediği geçer piyon: rakip onu kaybetmeden şahıyla bile ablukaya alamaz.',
+    },
+    isolatedPawn: {
+      name: 'İzole piyon',
+      definition:
+        'Bitişik dikeylerde komşusu olmayan piyon: hiçbir piyon savunamaz, bu işi bir taş yapmalıdır.',
+    },
+    doubledPawns: {
+      name: 'Çift piyonlar',
+      definition:
+        'Aynı dikeyde iki piyon: birbirine engel olur, zor ilerler ve daha kötü savunurlar.',
+    },
+    backwardPawn: {
+      name: 'Geri kalmış piyon',
+      definition:
+        'Geride kalmış, komşularının artık destekleyemediği ve önündeki kareyi rakibin tuttuğu piyon.',
+    },
+    outpost: {
+      name: 'İleri karakol',
+      definition:
+        'Bir piyonun savunduğu, hiçbir rakip piyonun saldıramadığı ileri kare. Oradaki ata neredeyse dokunulamaz.',
+    },
+    bishopPair: {
+      name: 'Fil çifti',
+      definition:
+        'Rakibin tek fili varken iki file de sahip olmak: her kareyi kapsarlar ve açık konumda korkutucudurlar.',
+    },
+    badBishop: {
+      name: 'Kötü fil',
+      definition: 'Hepsi kendi rengindeki karelerde duran kendi piyonlarıyla tıkanmış fil.',
+    },
+    openFile: {
+      name: 'Açık dikey',
+      definition: 'Hiç piyon bulunmayan dikey: kalelerin otoyolu, rakip alana buradan girerler.',
+    },
+    semiOpenFile: {
+      name: 'Yarı açık dikey',
+      definition:
+        'Senin piyonunun olmadığı ama rakip piyonun bulunduğu dikey: saldırılacak bir hedef.',
+    },
+    seventhRank: {
+      name: 'Yedinci yatayda kale',
+      definition:
+        '7. yataydaki kale (siyah için 2.) piyonları yer ve şahı hapseder. Orada iki kale çoğu zaman tek başına kazanır.',
+    },
+    exposedKing: {
+      name: 'Açıkta şah',
+      definition: 'Piyon kalkanı olmayan, rakibin tuttuğu karelerle çevrili şah: saldırı yoldadır.',
+    },
+    kingSafety: {
+      name: 'Şah güvenliği',
+      definition: 'Rok yapmış, piyonlarıyla korunan, bütün açık hatlardan uzak bir şah.',
+    },
+    development: {
+      name: 'Gelişim geriliği',
+      definition:
+        'Hâlâ başlangıç karelerinde duran taşlar. Her açılış hamlesi yeni birini çıkarmalıdır.',
+    },
+    centreControl: {
+      name: 'Merkez kontrolü',
+      definition:
+        'Dört merkez karesi: onları tutan oyunu yönetir, çünkü taşlar oradan her yöne etki eder.',
+    },
+    oppositeCastling: {
+      name: 'Ters roklar',
+      definition:
+        'Şahlar ters taraflara rok yapmıştır: herkes kendi şahını açmadan piyonlarını öbür şaha sürebilir. Oyunlar çok keskinleşir.',
+    },
+    fianchetto: {
+      name: 'Fianketto',
+      definition:
+        'b2/g2’ye (ya da b7/g7’ye), ilerlemiş bir piyonun arkasına geliştirilen ve uzun çaprazı tarayan fil.',
+    },
+    opposition: {
+      name: 'Opozisyon',
+      definition:
+        'Piyon oyun sonlarında şahlar aralarında bir kareyle karşı karşıya durur. Oynamak zorunda olmayan alan kazanır ve bu çoğu zaman bütün oyunu belirler.',
+    },
+    rookBehindPasser: {
+      name: 'Kale geçer piyonun arkasında',
+      definition:
+        'Tarrasch kuralı: kaleler geçer piyonların arkasına gider; seninkini sürmek, rakibinkini tutmak için.',
+    },
+    wrongBishop: {
+      name: 'Yanlış renkli fil',
+      definition:
+        'Kenar piyonu ve terfi karesini tutmayan bir fille oyun sonu, bir piyon fazlayken bile beraberedir.',
+    },
+    kingActivity: {
+      name: 'Etkin şah',
+      definition:
+        'Oyun sonunda şah bir saldırı taşı olur. Onu merkeze getirmek çoğu zaman bir piyondan değerlidir.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Her hamle konumunu kötüleştirirken oynamak zorunda olmak. Pas geçmek seni kurtarırdı ama izin yoktur.',
+    },
+    blockade: {
+      name: 'Abluka',
+      definition:
+        'Rakip geçer piyonu durdurmak için tam önüne bir taş koymak. En iyi ablukacı attır.',
+    },
+    spaceAdvantage: {
+      name: 'Alan üstünlüğü',
+      definition:
+        'Rakipten daha çok kare tutmak: onun taşları birbirine dolanır, seninkiler manevra yapabilir.',
+    },
+    xRayAttack: {
+      name: 'Röntgen saldırısı',
+      definition:
+        'Uzun menzilli bir taş başka bir taşın içinden etki eder: hat açılmadan önce bile tehdit vardır.',
     },
   },
 
@@ -3365,6 +3551,154 @@ export const tr: Traduction = {
       p2: 'Hamle kurallıysa mat, oynandığı anda oyunu bitirir: sonradan düşen bayrak hiçbir şeyi değiştirmez.',
       p3: 'Oyun, söylenerek terk edilir. Şahı yatırmak ya da el uzatmak sonuç değildir: önce duyurulur, sonra yazılır.',
       p4: 'Hakemin cezaları, hafiften ağıra: uyarı, rakibe süre ekleme, süre düşme, oyun kaybı, turnuvadan çıkarma.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Oyun temposu',
+      definition:
+        'Her oyuncunun sahip olduğu süre. İki sayıyla yazılır: **“3 | 2”, başlangıçta 3 dakika ve oynanan her hamlede saatine eklenen 2 saniye demektir**. Tek sayı, “5 dk”, hiçbir şeyin geri gelmediği anlamına gelir: bayrak düşünce oyun kaybedilir, fazladan koca bir vezirle bile. Tempo oyunun kategorisini de belirler ve her birinin ayrı puanı vardır: 3 dakikanın altı bullet, 10’a kadar yıldırım, 60’a kadar hızlı, ötesi klasik. Yavaş oynayarak çok daha çabuk gelişirsin.',
+    },
+    increment: {
+      name: 'Ekleme',
+      definition:
+        'Her hamlede geri verilen saniyeler, temponun ikinci sayısı. Net bir amacı vardır: kazanılmış bir konumda, sondaki belli hamleler için gereken birkaç saniye yok diye süreden kaybetmemek. 2 saniye eklemeyle otuz hamlelik bir oyun yol boyunca sana bir dakika geri verir.',
+    },
+    roque: {
+      name: 'Rok',
+      definition:
+        'İki taşı aynı anda oynatan tek hamle: şah kaleye doğru iki adım atar, kale de üstünden atlar. İkisi de daha önce oynamamış, aralarındaki kareler boş olmalı; şah da şah altında olmamalı ve saldırı altındaki bir kareden geçmemelidir. Şah kanadında kısa, vezir kanadında uzun.',
+    },
+    'prise-en-passant': {
+      name: 'Geçerken alma',
+      definition:
+        'Bir piyon iki kare ilerleyip rakip piyonun yanına gelince, o piyon onu yalnızca bir kare gitmiş gibi alabilir. Alış **hemen**, bir sonraki hamlede yapılmalıdır, yoksa hak kaybolur. Yeni başlayanların en çok kaçırdığı kural budur.',
+    },
+    promotion: {
+      name: 'Terfi',
+      definition:
+        'Son yataya ulaşan piyon zorunlu olarak vezir, kale, fil ya da at olur; seçim senindir ve daha önce alınan taşlara bakılmaz. Neredeyse herkes veziri seçer; bazen işe yarayan tek başka seçenek attır, çünkü vezirin yapamadığı hamleleri yalnızca o yapar.',
+    },
+    'echec-et-mat': {
+      name: 'Şah mat',
+      definition:
+        'Şaha saldırılıyordur ve hiçbir kurallı hamle çözmez: kaçamaz, saldıranı alamaz, araya bir şey koyamaz. Oyun o anda biter. Oyunun tek amacı budur, geri kalan her şey araçtır.',
+    },
+    pat: {
+      name: 'Pat',
+      definition:
+        'Hamle sırası gelenin **hiçbir kurallı hamlesi yoktur** ama şahı şah altında değildir. Malzeme farkı ne olursa olsun oyun beraberedir. Fazladan bir veziri olan acemilerin klasik hayal kırıklığı: pat, kaybedenin can simididir.',
+    },
+    'nulle-par-repetition': {
+      name: 'Tekrarla beraberlik',
+      definition:
+        'Aynı konum, sırada aynı oyuncu ve aynı rok haklarıyla üç kez oluşur: oyun beraberedir. Çoğu zaman sürekli şahla gelir; bir taraf yoksa kaybedeceği için durmadan şah çeker.',
+    },
+    'regle-des-cinquante': {
+      name: 'Elli hamle kuralı',
+      definition:
+        'İki taraf da elli hamle boyunca taş almaz ve piyon oynatmaz: oyun beraberedir. Kimsenin kazanmayı bilmediği bir oyun sonunun sonsuza dek sürmesini önler.',
+    },
+    'valeur-des-pieces': {
+      name: 'Taşların değeri',
+      definition:
+        'Evrensel ölçü: piyon 1, at ve fil 3, kale 5, vezir 9. Şahın değeri yoktur, çünkü değişilemez. Bu sayılar yararlı bir yaklaşıktır, mutlak doğru değil: iyi yerleşmiş bir at çoğu zaman hapsolmuş bir kaleden değerlidir.',
+    },
+    'paire-de-fous': {
+      name: 'Fil çifti',
+      definition:
+        'Rakibin tek fili varken iki file de sahip olmak. Her fil tek renk kare görür; birlikte bütün tahtayı kapsarlar. Avantaj yaklaşık yarım piyon sayılır, açık konumda daha fazla.',
+    },
+    'mauvais-fou': {
+      name: 'Kötü fil',
+      definition:
+        'Kendi piyonları kendi rengindeki karelerde duran fil. Onları ne iyi savunabilir ne de aralarından geçebilir: üç puana alınmış, şimdi bir eden bir taş. Oyun sonunda yanlış renkli fil, bir piyon fazlalı konumları berabere yapar.',
+    },
+    qualite: {
+      name: 'Kalite',
+      definition:
+        'Kale ile hafif taş arasındaki fark, yaklaşık iki piyon. “Kalite kazanmak”, bir fil ya da at karşılığında kale almaktır. “Kalite feda etmek” bilerek yapılır, daha iyi bir konum karşılığında.',
+    },
+    'pion-passe': {
+      name: 'Geçer piyon',
+      definition:
+        'Artık hiçbir rakip piyonun durduramadığı piyon: ne kendi dikeyinde ne yandaki ikisinde. Terfi etmekle tehdit eder, rakip onu beklemek zorundadır. Oyun sonunda çoğu zaman sonucu tek başına o belirler.',
+    },
+    'pions-doubles': {
+      name: 'Çift piyonlar',
+      definition:
+        'Aynı tarafın aynı dikeyde duran iki piyonu, bir alışın sonucu. Birbirlerini savunamaz ve zor ilerlerler. Kusur gerçektir ama nadiren belirleyicidir: yanında gelen açık dikey çoğu zaman bunu telafi eder.',
+    },
+    'pion-isole': {
+      name: 'İzole piyon',
+      definition:
+        'Bitişik dikeylerde komşusu olmayan piyon: onu hiçbir piyon savunamaz. Oyun sonunda zayıflıktır, ama oyun ortasında verdiği alan ve kareler onu saldırmayı bilenin silahı yapar.',
+    },
+    ouverture: {
+      name: 'Açılış',
+      definition:
+        'Hesaptan çok üç ilkenin uygulandığı ilk on-on beş hamle: merkezi işgal et, taşlarını çıkar, şahını güvene al. Açılışların adı vardır, çünkü yüzyıllardır incelenirler.',
+    },
+    developpement: {
+      name: 'Gelişim',
+      definition:
+        'Taşlarını başlangıç karelerinden bir iş gördükleri karelere çıkarmak. Geride kalan taş, tahtada olsa bile sayılmaz. Açılışta zaman kaybetmek beşe karşı üç taşla oynamaktır.',
+    },
+    'milieu-de-partie': {
+      name: 'Oyun ortası',
+      definition:
+        'Teorinin bittiği ve planları kendi başına bulman gereken evre. Taktiklerin neredeyse tamamı burada olur ve yeni başlayan en çok burada, bulmaca çalışarak kazanır.',
+    },
+    finale: {
+      name: 'Oyun sonu',
+      definition:
+        'Az taş kalmıştır ve şah hedef olmaktan çıkıp merkeze götürülen güçlü bir taş olur. Oyun ortasının kuralları tersine döner: inisiyatifin yerini kesinlik alır.',
+    },
+    transposition: {
+      name: 'Hamle geçişi',
+      definition:
+        'Bilinen bir konuma alışılmıştan farklı bir hamle sırasıyla ulaşmak. Bu yüzden bir açılış hamle sırasından değil, ulaşılan konumdan tanınır.',
+    },
+    evaluation: {
+      name: 'Değerlendirme',
+      definition:
+        'Motorun piyonla ölçülen notu: +1.0, “beyazın bir piyon fazlası kadar üstünlüğü var” demektir. Artı beyaza, eksi siyaha yarar. “M3” üç hamlede mat bildirir. Yarım piyonun altındaki fark hiçbir şey ifade etmez.',
+    },
+    centipion: {
+      name: 'Santipiyon',
+      definition:
+        'Piyonun yüzde biri, motorların iç birimi. “Ortalama 40 santipiyon kayıp”, her hamlenin en iyisine göre ortalama onda dört piyona mal olduğu anlamına gelir.',
+    },
+    precision: {
+      name: 'İsabet',
+      definition:
+        'Bir oyunu özetleyen yüzde: oynanan hamlelerin en iyilere ne kadar yakın olduğu. Ham değerlendirmeye değil, kazanma olasılığına göre hesaplanır: kazanılmış konumda piyon kaybetmek, eşit konumdaki kadar ağır sayılmaz.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Oyuncuların puanı. Senden güçlüyü yenmek çok kazandırır, senden zayıfa yenilmek o kadar kaybettirir. Yeni başlayan 400 ile 800 arasında, kulüp oyuncusu 1600 civarında, büyükusta 2500’ün üstündedir.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Elo’nun daha ince bir sürümü; seviyen hakkındaki **belirsizliği** de izler. Uzun bir aradan sonra puan daha hızlı değişir: sistem seni daha az tanıdığını bilir. Burada kullanılan budur.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Her hamlenin konumunu kötüleştirdiği bir anda oynamak zorunda olmak: sırayı savsan daha az kaybederdin ama kurallar bunu yasaklar. Oyun sonunda sıktır, çoğu zaman galibiyetin ta kendisidir.',
+    },
+    initiative: {
+      name: 'İnisiyatif',
+      definition:
+        'Oyunu yönlendirmek: rakibi kendi tehditlerini kurmak yerine seninkilere cevap vermeye zorlamak. Malzemeyle sayılmaz ama çoğu zaman malzemeye dönüşür.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Zaman birimi olarak bir hamle. “Tempo kazanmak”, kendi oyununu ilerletirken rakibi onunkini ilerletmeyen bir hamleye zorlamaktır; örneğin bir taşını geliştirirken bir taşa saldırmak.',
     },
   },
 
@@ -3655,6 +3989,235 @@ export const tr: Traduction = {
       question: 'En can sıkıcı hamleye dayanır mı?',
       comment:
         'İncelenecek tek hamle: eldeki en saldırgan olanı. Bir şah, bir alış, bir mat tehdidi. Ona dayanıyorsa dayanır.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Merkezi bir piyonla işgal et.',
+      pourquoi:
+        'Merkezdeki bir piyon alan kazanır, taşlarına hatlar açar ve onlara kenardaki bir piyonun verdiğinin iki katı kare verir.',
+      sauf: 'Merkezi uzaktan kontrol eden açılışlar (Şah Hint, Sicilya) onu bilerek bırakır, sonra ona vurmak için.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Atları fillerden önce çıkar.',
+      pourquoi:
+        'Çoğu açılışta atın tek bir iyi karesi vardır, filin üç ya da dört. Önce bildiğini oynarsın, seçimi sonraya saklarsın.',
+      sauf: 'Filin önce çıktığı sistemler tam da bunun için kurulmuştur: Londra, fianketto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Aynı taşı sebepsiz yere iki kez oynama.',
+      pourquoi:
+        'Kaybedilen her hamle hediye edilmiş bir hamledir. Sekiz hamlede sekiz taş geliştirmek, oyun ortasına tam bir orduyla girmek demektir.',
+      sauf: 'Rakibin hamlesi o taşa saldırıyorsa ve çekmek kötünün iyisiyse, çek.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Erken rok yap, doğru tarafa.',
+      pourquoi:
+        'Merkezdeki şah, açılan her hattın hedefidir. Rok tek hamlede şahı güvene alır ve kaleyi işe koyar.',
+      sauf: 'Rakip ters tarafa rok yapmış ve piyon yarışı başlamışsa, şah hedef olmamak için merkezde kalabilir.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Veziri çok erken çıkarma.',
+      pourquoi:
+        'Dokuz puan eder: ona saldıran her şey bir tempo kazanır. Üçüncü hamlede çıkan vezir sonraki on hamleyi kaçarak geçirir.',
+      sauf: 'Bazı açılışlar onu hemen çıkarır ve bunu göze alır: örneğin İskandinav, orada bir planla a5’e yerleşir.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Gelişmeden önce kanat piyonlarını sürme.',
+      pourquoi:
+        'İlerleyen piyon geri dönmez ve ardında artık kimsenin savunmayacağı kareler bırakır.',
+      sauf: 'Açık bir zaman ya da alan kazancı (açmazı önlemek için h3, rakibin yayılmasını durdurmak için a4) o hamleye değer.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Kalelerini bağla.',
+      pourquoi:
+        'Aralarında hiçbir şey kalmadığında gelişim bitmiştir: kazanmak için oynamaya başlayabileceğinin işaretidir.',
+      sauf: 'Hiçbir şey, ya da neredeyse. Listenin en güvenilir ilkesidir.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Dört hamlede mat peşinde koşma.',
+      pourquoi:
+        'Çoban matı ve akrabaları onları bilen herkese kaybeder ve sana üç gelişim temposuna mal olur.',
+      sauf: 'Yine de savunmak için bilmen gerekir: “Açılış matları” bölümü bunun için var.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'En kötü taşını iyileştir.',
+      pourquoi:
+        'Hiçbir plan akla gelmediğinde “taşlarımdan hangisi en az çalışıyor?” sorusu her seferinde bir plan üretir.',
+      sauf: 'Bir taktik varsa önce o gelir: plan, masada bırakılan kazanılmış bir taşı telafi etmez.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Kaleler açık dikeylere gider.',
+      pourquoi:
+        'Kale beş puanını ancak uzağı görürse hak eder. Kapalı bir dikeyde kendi piyonuna bakar.',
+      sauf: 'Rakibin zayıf bir piyonunun durduğu yarı açık dikey, hiçbir yere varmayan açık dikeyden iyidir.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Daha çok alanın olan tarafta saldır.',
+      pourquoi:
+        'Alan, ilerlemiş piyonlarla ölçülür. Sıkışık olduğun yerde saldırmak, dörde karşı iki taşla saldırmaktır.',
+      sauf: 'Rakip şah açıktaysa her yerde saldırmak haklıdır, üçe karşı bir bile olsa.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Kanatta saldırmadan önce merkezi sağlama al.',
+      pourquoi:
+        'Kanat saldırısı merkezde bir hamleyle çürütülür: hatlar şahının olduğu yerde açılır ve saldırı artık yetişmez.',
+      sauf: 'Ters roklarda yarış başlamıştır, ilkenin yerini tempo saymak alır.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Değişimin sana ne bıraktığını bilmeden değişme.',
+      pourquoi:
+        'Her değişim sadeleştirir, sadeleşme de malzemesi çok olana yarar. O karşı tarafsa bedelini sen ödersin.',
+      sauf: 'Şahına saldıran taştan kurtulmak için değişmek, kötü durumdayken bile neredeyse hep iyidir.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'İki zayıflık birden iyidir.',
+      pourquoi:
+        'Bir konum neredeyse hiç tek zayıf noktadan yıkılmaz: öbür uçta bir tane daha yaratırsın, savunma ikisini birden tutamaz.',
+      sauf: 'İlk zayıflık hemen malzeme kazanmaya yetiyorsa ikincisini arama.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Kendi hamleni yapmadan önce rakibin en can yakıcı hamlesine bak.',
+      pourquoi:
+        'Kontrol listesinin kısa hâlidir. Tek bir hamleye, rakibin en saldırgan hamlesine bakmak neredeyse bütün büyük hataları eler.',
+      sauf: 'Hiçbir şey. Bunun istisnası yoktur.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Malzeme kazandıysan sadeleştir.',
+      pourquoi:
+        'Boş tahtada fazladan bir taş oyunu bitirir; aynı taş karmaşık bir konumda tek hamlede kaybedilir.',
+      sauf: 'Doğası gereği berabere olan bir oyun sonuna sadeleştirme: yanlış renkli fil, tek başına kenar piyonu.',
+    },
+    'active-ton-roi': {
+      regle: 'Şahını etkinleştir.',
+      pourquoi:
+        'Vezirler gidince şah güçlü ve özgür bir taş olur. Onu geride tutan bir taş eksik oynar.',
+      sauf: 'Vezirler ya da ikişer kale durdukça şah bir hedeftir.',
+    },
+    'la-tour-se-place': {
+      regle: 'Kale geçer piyonun arkasına gider.',
+      pourquoi:
+        'Arkada, piyon ilerledikçe kale alan kazanır, piyon senin de olsa rakibin de. Önde ise geriye itilir.',
+      sauf: 'Yedinci yatayda piyon yiyen bir kale çoğu zaman kuraldan daha iyi iş görür.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Çoğunlukta olduğun tarafta geçer piyon yarat.',
+      pourquoi:
+        'Bire karşı iki piyon zorunlu olarak bir geçer piyon üretir. Oyun sonunun en mekanik planıdır.',
+      sauf: 'Çoğunluğun rakip şahın tarafındaysa, yalnızca onun hemen durduracağı bir geçer piyon çıkar.',
+    },
+    'prends-l-opposition': {
+      regle: 'Opozisyonu al.',
+      pourquoi:
+        'Piyon oyun sonlarında, diğerini yol vermeye zorlayan kazanır. Opozisyon bunu önceden bilmeni sağlar.',
+      sauf: 'Birkaç piyonlu konumlar önce tempo sayarak çözülür; opozisyon yalnızca basit durumları halleder.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Koşmadan önce say.',
+      pourquoi:
+        'Kare kuralı ya da iki sütun hesap: beş saniyede şahın piyonu yakalayıp yakalamadığını bilirsin. Her türlü sezgiden güvenilirdir.',
+      sauf: 'Birbirinin yolunu kesen piyonlar kareyi bozar: o zaman gerçekten hesap yapmak gerekir.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Acele etme.',
+      pourquoi:
+        'Kazanılmış bir oyun sonu, konumu hamle hamle iyileştirerek kazanılır. Kazanılmış konumlarda beraberliğin baş nedeni aceledir.',
+      sauf: 'Elli hamle kuralı vardır: hiçbir şey kımıldamıyorsa sonunda bir piyon sürmek gerekir.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Kaybediyorsan pat ara.',
+      pourquoi:
+        'Geride olanın can simididir ve karşı taraf kazandığına ne kadar inanırsa o kadar iyi işler.',
+      sauf: 'Hâlâ tutulabilen bir konum pahasına pata oynama: olası bir beraberlik mucizevi olanla değişilmez.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Taş değiş, piyon değil.',
+      pourquoi:
+        'Bir piyon fazlayken değişilen her taş seni galibiyete yaklaştırır, değişilen her piyon uzaklaştırır.',
+      sauf: 'Bir piyon eksikken tam tersi: piyonları değiş, taşları tut.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'At bir ileri karakol ister.',
+      pourquoi:
+        'Hiçbir piyonun saldıramadığı, senin bir piyonunun savunduğu ileri bir kare: oraya yerleşen at bir daha gitmez.',
+      sauf: 'Önemli hiçbir şeye bakmayan bir ileri karakol, yalnızca güzel bir karedir.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Fil açık çapraz ister.',
+      pourquoi:
+        'Yerleştirmesi bedava, kurtarması her şeye mal olur: hareket eden piyonlardır, fil değil.',
+      sauf: 'Fil, konum açılana kadar piyonlarının arkasında durup onları tutabilir.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Fil çifti açık konumları sever.',
+      pourquoi:
+        'Birlikte iki renk kareyi de kapsarlar: avantaj yaklaşık yarım piyon eder ve konum açıldıkça önemi artar.',
+      sauf: 'Tıkalı bir konumda iyi bir at, hiçbir şey görmeyen iki filden değerlidir.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Karşılıksız piyon zayıflığı yaratma.',
+      pourquoi:
+        'İzole, çift ya da geri kalmış piyon kalıcı bir hedeftir: artık kımıldamaz ve beklenmesi gerekir.',
+      sauf: 'İzole piyon oyun ortasında alan ve kare verir. Etkinlikle ödenen bir oyun sonu kusurudur.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Zayıf kareler alınır, ardından üzülünmez.',
+      pourquoi: 'Artık hiçbir rakip piyonun savunmadığı kareye bir taş konur, seyredilmez.',
+      sauf: 'Zayıf kareye tek etkin taşını koymak, o taşı da edilgen yapabilir.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Yapmadan önce engelle.',
+      pourquoi:
+        'Profilaksi: rakibin ne yapmak istediğini görüp onu imkânsız kılmak. 1900’ü 2200’den ayıran beceri budur.',
+      sauf: 'Fazla engellersen hiçbir şey yapmazsın. Kendi planın da olmalı.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Korunan geçer piyon kalıcı bir avantajdır.',
+      pourquoi: 'Alınamaz, beklenmesi gerekir ve oyunun sonuna kadar bir rakip taşı bağlar.',
+      sauf: 'Tek başına hiçbir şey kazanmaz: başka yerde ikinci bir zayıflık gerekir.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Bir dikey iki kaleyle alınır.',
+      pourquoi:
+        'İlk kale işgal eder, ikincisi arkasına dizilir. Açık bir dikey böyle yedinci yataya girişe dönüşür.',
+      sauf: 'Giriş karesini rakip tutuyorsa, o kareyi tartışmaya açmadan dizilmek işe yaramaz.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Piyonlar geri dönmez.',
+      pourquoi:
+        'Her sürüş kesindir. Bu yüzden piyon yapısı oyunun geri kalanını taşların yerinden daha iyi anlatır.',
+      sauf: 'Hiçbir şey. Bu bir ilke değil, oyunun kuralıdır.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Rakibin geçer piyonunu ablukaya al, tercihen bir atla.',
+      pourquoi:
+        'Ablukadaki piyon artık terfi edemez ve onu tutan at, kalenin aksine bütün etkinliğini korur.',
+      sauf: 'Ablukaya almak yerine kazanabiliyorsan kazan.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Açıktaki şah bütün hesapları değiştirir.',
+      pourquoi:
+        'Sığınağı olmayan bir şaha karşı malzeme, ona bakan taşların sayısından daha az önemlidir. İçgüdüyle feda yapılan tek durumdur.',
+      sauf: 'Açıkta ama iyi savunulan şah gayet iyi dayanır: bir şey vermeden önce saldıranları ve savunanları say.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Ters roklar taş değil, piyon ister.',
+      pourquoi:
+        'Herkes kendi kanadında saldırınca piyonlar kendi şahını zayıflatmadan gelir. Hızlı olan kazanır.',
+      sauf: 'Rakibin saldırısı seninkinden hızlıysa savunmak gerekir ve bu hesap hamle hamle yapılır.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Saldırdığın renkteki kareleri savunan fili değiş.',
+      pourquoi:
+        'Şahın çevresindeki siyah karelerin savunucusu gidince siyah karelerdeki bütün taşların birden işe yarar.',
+      sauf: 'Saldırı bir yarışsa iki tempo pahasına değil.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Ne yapacağını bilmiyorsan piyonlara bak.',
+      pourquoi:
+        'Yapı nerede saldıracağını, alanın hangi tarafta olduğunu ve seni hangi oyun sonunun beklediğini söyler. Başka hiçbir şey cevap vermezken o verir.',
+      sauf: 'Hiçbir şey: bu yedek ilkedir, tam da diğerleri sustuğunda işe yarar.',
     },
   },
 

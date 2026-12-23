@@ -3227,27 +3227,212 @@ export const pt: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Peça pendurada',
+      definition:
+        'Uma peça atacada e sem defesa suficiente: o adversário pode capturá-la e ganhar material.',
     },
     fork: {
       name: 'Garfo',
+      definition:
+        'Uma única peça ataca dois ou mais alvos ao mesmo tempo. Como só dá para salvar uma coisa por vez, a outra está ganha.',
     },
     pin: {
       name: 'Cravada',
+      definition:
+        'Uma peça não pode se mexer sem expor outra mais valiosa atrás dela. Se atrás está o rei, ela não pode se mexer de jeito nenhum.',
     },
     skewer: {
       name: 'Espeto',
+      definition:
+        'A cravada ao contrário: a peça valiosa está na frente. Ela tem que fugir e, ao fugir, abandona a que está atrás.',
+    },
+    discoveredAttack: {
+      name: 'Ataque descoberto',
+      definition:
+        'Mover uma peça libera a linha de outra, que de repente atinge um alvo. Duas ameaças nascem de um só lance.',
+    },
+    doubleCheck: {
+      name: 'Xeque duplo',
+      definition:
+        'Duas peças dão xeque ao mesmo tempo. Interpor não adianta: o rei é obrigado a se mover.',
+    },
+    removingTheDefender: {
+      name: 'Eliminar o defensor',
+      definition: 'Você captura ou expulsa a peça que defende um alvo, que cai no lance seguinte.',
+    },
+    overloadedPiece: {
+      name: 'Peça sobrecarregada',
+      definition:
+        'Uma peça faz sozinha dois trabalhos de defesa. Distraia-a de um lado e o outro desaba.',
+    },
+    trappedPiece: {
+      name: 'Peça presa',
+      definition:
+        'Uma peça atacada sem nenhuma casa segura: está perdida, mesmo que ninguém a tenha capturado ainda.',
     },
     backRankMate: {
       name: 'Mate do corredor',
+      definition:
+        'O rei rocado está preso pelos próprios peões na primeira fileira. Uma torre ou dama que chega a essa fileira dá mate.',
+    },
+    smotheredMate: {
+      name: 'Mate sufocado',
+      definition:
+        'O rei está totalmente cercado pelas próprias peças; aí só um cavalo pode dar mate, porque só ele salta por cima.',
+    },
+    mateIn1: {
+      name: 'Mate em um',
+      definition: 'Um único lance encerra a partida.',
+    },
+    mateIn2: {
+      name: 'Mate em dois',
+      definition: 'Um mate forçado em dois lances, seja qual for a resposta.',
+    },
+    mateIn3: {
+      name: 'Mate em três',
+      definition: 'Um mate forçado em três lances: nenhuma defesa o evita.',
+    },
+    mateThreat: {
+      name: 'Ameaça de mate',
+      definition: 'O mate vem no próximo lance se nada for feito.',
     },
     sacrifice: {
       name: 'Sacrifício',
+      definition:
+        'Material é entregue de propósito para conseguir outra coisa: um ataque, uma linha aberta, um rei exposto.',
     },
     promotion: {
       name: 'Promoção',
+      definition: 'Um peão que chega à última fileira vira outra coisa, quase sempre uma dama.',
+    },
+    underPromotion: {
+      name: 'Subpromoção',
+      definition:
+        'Promover a algo que não seja dama: muitas vezes um cavalo para dar um xeque decisivo, ou uma torre para evitar o afogamento.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'Um peão que avança duas casas pode ser capturado por um peão adversário como se tivesse avançado só uma, e apenas no lance seguinte.',
+    },
+    passedPawn: {
+      name: 'Peão passado',
+      definition:
+        'Um peão que nenhum peão adversário pode deter, nem na coluna dele nem nas vizinhas. No final, vale ouro.',
+    },
+    protectedPassedPawn: {
+      name: 'Peão passado protegido',
+      definition:
+        'Um peão passado apoiado por outro peão: o adversário nem consegue bloqueá-lo com o rei sem perder.',
+    },
+    isolatedPawn: {
+      name: 'Peão isolado',
+      definition:
+        'Um peão sem vizinho nas colunas ao lado: nenhum peão pode defendê-lo, então uma peça precisa fazer isso.',
+    },
+    doubledPawns: {
+      name: 'Peões dobrados',
+      definition: 'Dois peões na mesma coluna: eles se atrapalham, avançam mal e defendem pior.',
+    },
+    backwardPawn: {
+      name: 'Peão atrasado',
+      definition:
+        'Um peão que ficou para trás, que os vizinhos não conseguem mais apoiar e cuja casa de avanço o adversário controla.',
+    },
+    outpost: {
+      name: 'Posto avançado',
+      definition:
+        'Uma casa avançada, defendida por um peão, que nenhum peão adversário pode atacar. Um cavalo ali é quase intocável.',
+    },
+    bishopPair: {
+      name: 'Par de bispos',
+      definition:
+        'Ter os dois bispos quando o adversário só tem um: eles cobrem todas as casas e ficam temíveis em posição aberta.',
+    },
+    badBishop: {
+      name: 'Bispo ruim',
+      definition: 'Um bispo bloqueado pelos próprios peões, todos em casas da cor dele.',
+    },
+    openFile: {
+      name: 'Coluna aberta',
+      definition:
+        'Uma coluna sem nenhum peão: a rodovia das torres, por onde elas entram no campo adversário.',
+    },
+    semiOpenFile: {
+      name: 'Coluna semiaberta',
+      definition: 'Uma coluna sem peão seu, mas com um peão adversário: um alvo para atacar.',
+    },
+    seventhRank: {
+      name: 'Torre na sétima',
+      definition:
+        'Uma torre na 7ª fileira (a 2ª para as pretas) come peões e prende o rei. Duas torres ali costumam ganhar sozinhas.',
+    },
+    exposedKing: {
+      name: 'Rei exposto',
+      definition:
+        'Um rei sem escudo de peões, cercado por casas que o adversário controla: o ataque está a caminho.',
+    },
+    kingSafety: {
+      name: 'Segurança do rei',
+      definition: 'Um rei rocado, protegido pelos peões, longe de qualquer linha aberta.',
+    },
+    development: {
+      name: 'Atraso no desenvolvimento',
+      definition: 'Peças ainda nas casas iniciais. Cada lance de abertura deveria tirar uma nova.',
+    },
+    centreControl: {
+      name: 'Controle do centro',
+      definition:
+        'As quatro casas centrais: quem as domina comanda a partida, porque dali as peças irradiam em todas as direções.',
+    },
+    oppositeCastling: {
+      name: 'Roques opostos',
+      definition:
+        'Os reis rocaram em lados opostos: cada um pode lançar seus peões contra o outro rei sem expor o próprio. As partidas ficam muito afiadas.',
+    },
+    fianchetto: {
+      name: 'Fianqueto',
+      definition:
+        'Um bispo desenvolvido em b2/g2 (ou b7/g7), atrás de um peão avançado, varrendo a grande diagonal.',
+    },
+    opposition: {
+      name: 'Oposição',
+      definition:
+        'Nos finais de rei e peões, os reis se encaram a uma casa de distância. Quem não tem que jogar ganha terreno, e isso costuma decidir a partida toda.',
+    },
+    rookBehindPasser: {
+      name: 'Torre atrás do peão passado',
+      definition:
+        'A regra de Tarrasch: as torres vão atrás dos peões passados, dos seus para empurrá-los, dos adversários para segurá-los.',
+    },
+    wrongBishop: {
+      name: 'Bispo da cor errada',
+      definition:
+        'Com um peão de torre e um bispo que não controla a casa de promoção, o final é empate mesmo com um peão a mais.',
+    },
+    kingActivity: {
+      name: 'Rei ativo',
+      definition:
+        'No final, o rei vira uma peça de ataque. Centralizá-lo costuma valer mais que um peão.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Ser obrigado a jogar quando todo lance piora sua posição. Passar salvaria você, mas não é permitido.',
+    },
+    blockade: {
+      name: 'Bloqueio',
+      definition:
+        'Pôr uma peça bem na frente de um peão passado adversário para imobilizá-lo. O cavalo é o melhor bloqueador.',
+    },
+    spaceAdvantage: {
+      name: 'Vantagem de espaço',
+      definition:
+        'Controlar mais casas que o adversário: as peças dele se atrapalham, as suas podem manobrar.',
+    },
+    xRayAttack: {
+      name: 'Ataque de raio X',
+      definition:
+        'Uma peça de longo alcance age através de outra: a ameaça já existe, antes mesmo de a linha ser liberada.',
     },
   },
 
@@ -3416,6 +3601,154 @@ export const pt: Traduction = {
       p2: 'O mate encerra a partida no instante em que é jogado, se o lance for legal: uma seta que cai depois não muda nada.',
       p3: 'Desiste-se falando. Deitar o rei ou estender a mão não é um resultado: anuncia-se, depois se escreve.',
       p4: 'As punições do árbitro, da mais leve à mais grave: advertência, tempo a mais para o adversário, tempo a menos, partida perdida, exclusão do torneio.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Ritmo de jogo',
+      definition:
+        'O tempo que cada jogador tem. Escreve-se com dois números: **“3 | 2” quer dizer 3 minutos no início, mais 2 segundos somados ao seu relógio a cada lance feito**. Um número só, “5 min”, quer dizer que nada volta: quando a bandeira cai, a partida está perdida, mesmo com uma dama inteira a mais. O ritmo também decide a categoria da partida, e cada uma tem sua própria classificação: bullet abaixo de 3 minutos, blitz até 10, rápida até 60, clássica acima disso. Você evolui muito mais jogando devagar.',
+    },
+    increment: {
+      name: 'Incremento',
+      definition:
+        'Os segundos devolvidos a cada lance, o segundo número do ritmo. Têm um objetivo preciso: não perder no tempo em uma posição ganha por falta dos poucos segundos necessários para os lances óbvios do fim. Com 2 segundos de incremento, uma partida de trinta lances devolve um minuto pelo caminho.',
+    },
+    roque: {
+      name: 'Roque',
+      definition:
+        'O único lance que move duas peças ao mesmo tempo: o rei dá dois passos na direção de uma torre, que salta por cima dele. Nenhum dos dois pode ter se mexido, as casas entre eles precisam estar vazias, e o rei não pode estar em xeque nem atravessar uma casa atacada. Pequeno na ala do rei, grande na ala da dama.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'Quando um peão avança duas casas e para ao lado de um peão adversário, este pode capturá-lo como se ele tivesse avançado só uma. A captura tem que ser feita **imediatamente**, no lance seguinte, ou o direito se perde. É a regra que os iniciantes mais esquecem.',
+    },
+    promotion: {
+      name: 'Promoção',
+      definition:
+        'Um peão que chega à última fileira se transforma, obrigatoriamente, em dama, torre, bispo ou cavalo, à sua escolha e sem levar em conta as peças já capturadas. Quase todo mundo escolhe a dama; o cavalo é a única outra opção às vezes útil, porque só ele faz lances que a dama não faz.',
+    },
+    'echec-et-mat': {
+      name: 'Xeque-mate',
+      definition:
+        'O rei está atacado e nenhum lance legal resolve: ele não pode fugir, nem capturar o atacante, nem interpor nada. A partida acaba na hora. É o único objetivo do jogo: todo o resto é meio.',
+    },
+    pat: {
+      name: 'Afogamento',
+      definition:
+        'O lado que joga não tem **nenhum lance legal**, mas seu rei não está em xeque. A partida é empate, seja qual for a diferença de material. É a decepção clássica de quem começa e tem uma dama a mais: o afogamento é a boia de salvação de quem está perdendo.',
+    },
+    'nulle-par-repetition': {
+      name: 'Empate por repetição',
+      definition:
+        'A mesma posição, com o mesmo jogador na vez e os mesmos direitos de roque, aparece três vezes: a partida é empate. Muitas vezes acontece por xeque perpétuo, quando um lado dá xeque sem parar porque senão perderia.',
+    },
+    'regle-des-cinquante': {
+      name: 'Regra dos cinquenta lances',
+      definition:
+        'Cinquenta lances de cada lado sem captura nem lance de peão: a partida é empate. Evita que um final que ninguém sabe ganhar dure para sempre.',
+    },
+    'valeur-des-pieces': {
+      name: 'Valor das peças',
+      definition:
+        'A régua universal: peão 1, cavalo e bispo 3, torre 5, dama 9. O rei não tem valor, porque não pode ser trocado. Esses números são uma aproximação útil, não uma verdade: um cavalo bem colocado costuma valer mais que uma torre presa.',
+    },
+    'paire-de-fous': {
+      name: 'Par de bispos',
+      definition:
+        'Ter os dois bispos quando o outro lado só tem um. Cada bispo vê uma única cor de casas; juntos cobrem o tabuleiro inteiro. A vantagem é estimada em cerca de meio peão, mais em uma posição aberta.',
+    },
+    'mauvais-fou': {
+      name: 'Bispo ruim',
+      definition:
+        'Um bispo cujos próprios peões estão na cor de casas dele. Ele não consegue defendê-los bem nem passar por eles: uma peça que custou três pontos e agora vale um. No final, um bispo da cor errada empata posições com um peão a mais.',
+    },
+    qualite: {
+      name: 'A qualidade',
+      definition:
+        'A diferença entre uma torre e uma peça menor, cerca de dois peões. “Ganhar a qualidade” é capturar uma torre em troca de um bispo ou de um cavalo. “Sacrificar a qualidade” se faz de propósito, em troca de uma posição melhor.',
+    },
+    'pion-passe': {
+      name: 'Peão passado',
+      definition:
+        'Um peão que nenhum peão adversário pode mais deter: nem na coluna dele nem nas duas ao lado. Ele ameaça promover, o que obriga o outro lado a vigiá-lo. No final, costuma ser o único fator que decide.',
+    },
+    'pions-doubles': {
+      name: 'Peões dobrados',
+      definition:
+        'Dois peões do mesmo lado na mesma coluna, resultado de uma captura. Eles não conseguem se defender um ao outro e avançam mal. O defeito é real, mas raramente decisivo: a coluna aberta que vem junto costuma compensar.',
+    },
+    'pion-isole': {
+      name: 'Peão isolado',
+      definition:
+        'Um peão sem vizinho nas colunas ao lado: nenhum peão poderá defendê-lo. Uma fraqueza no final, mas o espaço e as casas que dá no meio-jogo fazem dele uma arma para quem sabe atacar.',
+    },
+    ouverture: {
+      name: 'Abertura',
+      definition:
+        'Os primeiros dez a quinze lances, em que se aplicam três princípios mais do que se calcula: ocupar o centro, tirar as peças, pôr o rei em segurança. As aberturas têm nome porque são estudadas há séculos.',
+    },
+    developpement: {
+      name: 'Desenvolvimento',
+      definition:
+        'Levar suas peças das casas iniciais para casas em que façam alguma coisa. Uma peça que fica no fundo não conta, mesmo estando no tabuleiro. Perder tempo na abertura é jogar com três peças contra cinco.',
+    },
+    'milieu-de-partie': {
+      name: 'Meio-jogo',
+      definition:
+        'A fase em que a teoria acaba e você precisa achar planos por conta própria. É onde acontece quase toda a tática, e onde quem começa mais ganha treinando com problemas.',
+    },
+    finale: {
+      name: 'Final',
+      definition:
+        'Restam poucas peças, e o rei deixa de ser alvo e vira uma peça forte que se leva para o centro. As regras do meio-jogo se invertem: a precisão toma o lugar da iniciativa.',
+    },
+    transposition: {
+      name: 'Transposição',
+      definition:
+        'Chegar a uma posição conhecida por uma ordem de lances diferente da habitual. Por isso uma abertura se reconhece pela posição alcançada, nunca pela sequência de lances.',
+    },
+    evaluation: {
+      name: 'Avaliação',
+      definition:
+        'A nota que o motor dá, contada em peões: +1.0 quer dizer “as brancas têm o equivalente a um peão a mais”. Positiva favorece as brancas, negativa as pretas. “M3” anuncia mate em três. Abaixo de meio peão, a diferença não quer dizer nada.',
+    },
+    centipion: {
+      name: 'Centipeão',
+      definition:
+        'Um centésimo de peão, a unidade interna dos motores. Uma “perda média de 40 centipeões” quer dizer que cada lance custou em média quatro décimos de peão em relação ao melhor.',
+    },
+    precision: {
+      name: 'Precisão',
+      definition:
+        'Uma porcentagem que resume uma partida: o quanto os lances feitos ficaram perto dos melhores. É calculada pelas chances de vitória, não pela avaliação bruta: perder um peão em uma posição ganha não conta o mesmo que em uma igual.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'A classificação dos jogadores. Vencer alguém mais forte rende muito, perder para alguém mais fraco custa outro tanto. Quem começa fica entre 400 e 800, um jogador de clube em torno de 1600, um grande mestre acima de 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Uma versão mais fina do Elo, que também acompanha a **incerteza** sobre o seu nível. Depois de uma longa ausência a classificação se move mais rápido: o sistema sabe que conhece você menos. É a usada aqui.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Uma situação em que você é obrigado a jogar quando todo lance piora sua posição: perderia menos passando a vez, o que as regras proíbem. Comum no final, muitas vezes é o próprio mecanismo da vitória.',
+    },
+    initiative: {
+      name: 'Iniciativa',
+      definition:
+        'Conduzir o jogo: obrigar o outro lado a responder às suas ameaças em vez de desenvolver as dele. Não se conta em material, mas muitas vezes vira material.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Um lance, visto como unidade de tempo. “Ganhar um tempo” é avançar o seu jogo obrigando o outro lado a fazer um lance que não avança o dele, por exemplo atacando uma peça enquanto desenvolve uma sua.',
     },
   },
 
@@ -3709,6 +4042,237 @@ export const pt: Traduction = {
       question: 'Se vier o lance mais incômodo, aguenta?',
       comment:
         'Um só lance para examinar: o mais agressivo possível. Um xeque, uma captura, uma ameaça de mate. Se aguenta esse, aguenta.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Ocupe o centro com um peão.',
+      pourquoi:
+        'Um peão no centro ganha espaço, abre linhas para suas peças e dá a elas o dobro de casas de um peão na beira do tabuleiro.',
+      sauf: 'As aberturas que o controlam de longe (Índia do Rei, Siciliana) abrem mão dele de propósito para golpeá-lo depois.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Desenvolva os cavalos antes dos bispos.',
+      pourquoi:
+        'Na maioria das aberturas um cavalo só tem uma boa casa, e um bispo tem três ou quatro. Jogue primeiro o que você já sabe, e guarde a escolha para depois.',
+      sauf: 'Os sistemas em que o bispo sai primeiro são feitos justamente para isso: Londres, fianqueto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Não mexa a mesma peça duas vezes sem motivo.',
+      pourquoi:
+        'Cada lance perdido é um lance dado de presente. Desenvolver oito peças em oito lances é chegar ao meio-jogo com um exército inteiro.',
+      sauf: 'Se um lance adversário ataca essa peça e recuar é o mal menor, recue.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Roque cedo, e do lado certo.',
+      pourquoi:
+        'Um rei no centro é o alvo de cada linha que se abre. O roque põe o rei em segurança e a torre para trabalhar em um só lance.',
+      sauf: 'Quando o outro lado já rocou na ala oposta e a corrida de peões começou, o rei pode ficar no centro para não oferecer um alvo.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Não saia com a dama cedo demais.',
+      pourquoi:
+        'Ela vale nove pontos: tudo o que a ataca ganha um tempo. Uma dama que sai no lance três passa os dez seguintes fugindo.',
+      sauf: 'Algumas aberturas saem com ela logo e assumem isso: a Escandinava, por exemplo, em que ela se instala em a5 com um plano.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Não avance os peões de flanco antes de se desenvolver.',
+      pourquoi:
+        'Um peão que avança não volta, e deixa para trás casas que ninguém mais vai defender.',
+      sauf: 'Um ganho claro de tempo ou de espaço (h3 para impedir uma cravada, a4 para travar a expansão adversária) vale o lance.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Conecte suas torres.',
+      pourquoi:
+        'Quando não há mais nada entre elas, o desenvolvimento acabou: é o sinal de que você pode começar a jogar para ganhar.',
+      sauf: 'Nada, ou quase. É o princípio mais confiável da lista.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Não procure o mate em quatro.',
+      pourquoi:
+        'O mate do pastor e seus primos perdem contra quem os conhece, e você deixa três tempos de desenvolvimento pelo caminho.',
+      sauf: 'É preciso conhecê-los para se defender: é para isso que serve o capítulo “Os mates de abertura”.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Melhore sua pior peça.',
+      pourquoi:
+        'Quando nenhum plano aparece, a pergunta “qual das minhas peças trabalha menos?” produz um todas as vezes.',
+      sauf: 'Se há uma tática disponível, ela vem primeiro: um plano não compensa uma peça ganha deixada na mesa.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'As torres vão para as colunas abertas.',
+      pourquoi:
+        'Uma torre só vale seus cinco pontos se enxerga longe. Em uma coluna fechada, ela encara o próprio peão.',
+      sauf: 'Uma coluna semiaberta em que há um peão adversário fraco vale mais que uma coluna aberta que não leva a lugar nenhum.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Ataque do lado em que você tem mais espaço.',
+      pourquoi:
+        'Espaço se conta em peões avançados. Atacar onde você está apertado é atacar com duas peças contra quatro.',
+      sauf: 'Um rei adversário exposto justifica atacar em qualquer lugar, até um contra três.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Antes de atacar em um flanco, garanta o centro.',
+      pourquoi:
+        'Um ataque de flanco se refuta com um lance no centro: as linhas se abrem onde está seu rei, e o ataque não chega mais a tempo.',
+      sauf: 'Com roques opostos, a corrida começou e contar tempos substitui o princípio.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Não troque sem saber o que a troca deixa para você.',
+      pourquoi:
+        'Toda troca simplifica, e simplificar favorece quem tem mais material. Se for o outro lado, quem paga é você.',
+      sauf: 'Trocar para se livrar da peça que ataca seu rei quase sempre é bom, mesmo quando você está pior.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Duas fraquezas valem mais que uma.',
+      pourquoi:
+        'Uma posição quase nunca cai por um único ponto fraco: você cria outro na outra ponta, e a defesa não consegue mais cobrir os dois.',
+      sauf: 'Se a primeira fraqueza basta para ganhar material agora, não procure a segunda.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Olhe o lance mais perigoso do outro lado antes de fazer o seu.',
+      pourquoi:
+        'É a versão curta da lista de verificação. Um único lance examinado, o mais agressivo do adversário, elimina quase todos os erros graves.',
+      sauf: 'Nada. Este não admite exceção.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Quando ganhar material, simplifique.',
+      pourquoi:
+        'Uma peça a mais em um tabuleiro vazio decide a partida; a mesma peça em uma posição complicada se perde em um lance.',
+      sauf: 'Não simplifique para um final que é empate por natureza: bispo da cor errada, peão de torre isolado.',
+    },
+    'active-ton-roi': {
+      regle: 'Ative seu rei.',
+      pourquoi:
+        'Sem damas, o rei vira uma peça forte e livre. Quem o deixa no fundo joga com uma peça a menos.',
+      sauf: 'Enquanto houver damas ou duas torres de cada lado, o rei é um alvo.',
+    },
+    'la-tour-se-place': {
+      regle: 'A torre vai atrás do peão passado.',
+      pourquoi:
+        'Atrás dele, a torre ganha espaço conforme o peão avança, seja seu ou do adversário. Na frente, ela é empurrada.',
+      sauf: 'Na sétima fileira, uma torre comendo peões costuma se sair melhor que a regra.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Crie um peão passado do lado em que você tem maioria.',
+      pourquoi:
+        'Dois peões contra um produzem um peão passado à força. É o plano mais mecânico de todos os finais.',
+      sauf: 'Se sua maioria está do lado do rei adversário, ela só vai produzir um peão passado que ele segura na hora.',
+    },
+    'prends-l-opposition': {
+      regle: 'Tome a oposição.',
+      pourquoi:
+        'Nos finais de rei e peões, ganha quem obriga o outro a ceder passagem. Pela oposição, você sabe disso de antemão.',
+      sauf: 'Posições com vários peões se decidem primeiro contando tempos; a oposição só resolve os casos simples.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Conte antes de correr.',
+      pourquoi:
+        'A regra do quadrado, ou duas colunas de contas: em cinco segundos você sabe se o rei alcança o peão. É mais confiável que qualquer intuição.',
+      sauf: 'Peões que se atrapalham quebram o quadrado: aí é preciso calcular de verdade.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Não se precipite.',
+      pourquoi:
+        'Um final ganho se ganha melhorando a posição lance após lance. A pressa é a principal causa de empate em posições ganhas.',
+      sauf: 'Existe a regra dos cinquenta lances: se nada se mexe, uma hora será preciso avançar um peão.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Procure o afogamento quando estiver perdendo.',
+      pourquoi:
+        'É a boia de salvação de quem está atrás, e funciona melhor ainda quando o outro lado acha que já ganhou.',
+      sauf: 'Não jogue pelo afogamento à custa de uma posição que ainda dá para segurar: não se troca um empate provável por um milagroso.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Troque peças, não peões.',
+      pourquoi:
+        'Com um peão a mais, cada peça trocada aproxima você da vitória; cada peão trocado afasta.',
+      sauf: 'Exatamente o contrário quando você tem um peão a menos: troque peões e mantenha as peças.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Um cavalo quer um posto avançado.',
+      pourquoi:
+        'Uma casa avançada que nenhum peão pode atacar, defendida por um dos seus: o cavalo que se instala ali não sai mais.',
+      sauf: 'Um posto avançado que não olha para nada importante é só uma casa bonita.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Um bispo quer diagonais abertas.',
+      pourquoi:
+        'Colocá-lo não custa nada, desbloqueá-lo custa tudo: mexem-se os peões, não o bispo.',
+      sauf: 'Um bispo pode ficar atrás dos peões para sustentá-los, até a posição se abrir.',
+    },
+    'la-paire-de-fous': {
+      regle: 'O par de bispos gosta de posições abertas.',
+      pourquoi:
+        'Juntos eles cobrem as duas cores de casas: a vantagem vale cerca de meio peão, e quanto mais aberta a posição, mais ela conta.',
+      sauf: 'Em uma posição travada, um bom cavalo vale mais que dois bispos que não enxergam nada.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Não crie uma fraqueza de peões sem compensação.',
+      pourquoi:
+        'Um peão isolado, dobrado ou atrasado é um alvo permanente: ele não se mexe mais, e precisa ser vigiado.',
+      sauf: 'O peão isolado dá espaço e casas no meio-jogo. É um defeito de final que se paga com atividade.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Casas fracas são para tomar, não para lamentar.',
+      pourquoi:
+        'Uma casa que nenhum peão adversário defende mais se ocupa com uma peça, não se contempla.',
+      sauf: 'Ocupar uma casa fraca com sua única peça ativa pode deixar essa peça passiva também.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Impeça antes de agir.',
+      pourquoi:
+        'A profilaxia: ver o que o outro lado quer fazer e tornar isso impossível. É a habilidade que separa 1900 de 2200.',
+      sauf: 'Impeça demais e você não faz nada. Também é preciso ter um plano próprio.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'O peão passado protegido é uma vantagem duradoura.',
+      pourquoi:
+        'Não pode ser capturado, precisa ser vigiado, e prende uma peça adversária pelo resto da partida.',
+      sauf: 'Sozinho ele não ganha nada: é preciso uma segunda fraqueza em outro lugar.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Uma coluna se toma com duas torres.',
+      pourquoi:
+        'A primeira torre ocupa, a segunda dobra. É assim que uma coluna aberta vira uma invasão na sétima.',
+      sauf: 'Se o outro lado controla a casa de entrada, dobrar não adianta enquanto você não a disputar.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Os peões não voltam.',
+      pourquoi:
+        'Todo avanço é definitivo. Por isso uma estrutura de peões conta o resto da partida melhor que a posição das peças.',
+      sauf: 'Nada. É uma regra do jogo, não um princípio.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Bloqueie o peão passado adversário, de preferência com um cavalo.',
+      pourquoi:
+        'Um peão bloqueado não promove mais, e o cavalo que o bloqueia mantém toda a atividade, ao contrário de uma torre.',
+      sauf: 'Se der para ganhá-lo em vez de bloqueá-lo, ganhe.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Um rei exposto muda todos os cálculos.',
+      pourquoi:
+        'Contra um rei sem abrigo, o material conta menos que o número de peças que olham para ele. É a única situação em que se sacrifica por instinto.',
+      sauf: 'Um rei exposto mas bem defendido aguenta muito bem: conte atacantes e defensores antes de entregar qualquer coisa.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Roques opostos pedem peões, não peças.',
+      pourquoi:
+        'Quando cada lado ataca na sua ala, os peões chegam sem enfraquecer o próprio rei. Ganha o mais rápido.',
+      sauf: 'Se o ataque adversário é mais rápido que o seu, é preciso defender, e essa conta se faz lance a lance.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Troque o bispo que defende a cor de casas que você ataca.',
+      pourquoi:
+        'Tirar o defensor das casas escuras em volta do rei torna úteis, de repente, todas as suas peças de casas escuras.',
+      sauf: 'Não à custa de dois tempos, se o ataque é uma corrida.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Quando não souber o que fazer, olhe os peões.',
+      pourquoi:
+        'A estrutura diz onde atacar, de que lado está o espaço e que final espera você. Ela responde quando nada mais responde.',
+      sauf: 'Nada: é o princípio de reserva, e existe justamente para quando os outros se calam.',
     },
   },
 

@@ -3199,27 +3199,214 @@ export const pl: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Wisząca figura',
+      definition:
+        'Figura atakowana i niedostatecznie broniona: przeciwnik może ją zbić i zyskać materiał.',
     },
     fork: {
       name: 'Widełki',
+      definition:
+        'Jedna figura atakuje naraz dwa cele lub więcej. Uratować można tylko jeden, więc drugi jest zdobyty.',
     },
     pin: {
       name: 'Związanie',
+      definition:
+        'Figura nie może się ruszyć bez odsłonięcia cenniejszej za nią. Jeśli z tyłu stoi król, w ogóle nie wolno jej się ruszyć.',
     },
     skewer: {
       name: 'Rożen',
+      definition:
+        'Odwrócone związanie: cenna figura stoi z przodu. Musi uciekać, a uciekając, porzuca tę za sobą.',
+    },
+    discoveredAttack: {
+      name: 'Atak z odsłony',
+      definition:
+        'Ruch jednej figury odsłania linię drugiej, która nagle trafia w cel. Z jednego ruchu rodzą się dwie groźby.',
+    },
+    doubleCheck: {
+      name: 'Podwójny szach',
+      definition: 'Dwie figury szachują jednocześnie. Zasłona nic nie da: król musi się ruszyć.',
+    },
+    removingTheDefender: {
+      name: 'Usunięcie obrońcy',
+      definition: 'Bijesz lub przeganiasz figurę, która broni celu, a on pada w następnym ruchu.',
+    },
+    overloadedPiece: {
+      name: 'Przeciążona figura',
+      definition:
+        'Jedna figura sama wykonuje dwa zadania obronne. Odciągnij ją z jednej strony, a druga się zawali.',
+    },
+    trappedPiece: {
+      name: 'Złapana figura',
+      definition:
+        'Atakowana figura bez bezpiecznego pola: jest stracona, choć nikt jej jeszcze nie zbił.',
     },
     backRankMate: {
       name: 'Mat na ostatniej linii',
+      definition:
+        'Król po roszadzie jest zamknięty przez własne piony na swojej linii. Wieża lub hetman, który tam wejdzie, matuje.',
+    },
+    smotheredMate: {
+      name: 'Mat zduszony',
+      definition:
+        'Króla całkowicie otaczają jego własne figury; wtedy może go zamatować tylko skoczek, bo tylko on przez nie przeskakuje.',
+    },
+    mateIn1: {
+      name: 'Mat w jednym',
+      definition: 'Jeden ruch kończy partię.',
+    },
+    mateIn2: {
+      name: 'Mat w dwóch',
+      definition: 'Wymuszony mat w dwóch ruchach, bez względu na odpowiedź.',
+    },
+    mateIn3: {
+      name: 'Mat w trzech',
+      definition: 'Wymuszony mat w trzech ruchach: żadna obrona go nie powstrzyma.',
+    },
+    mateThreat: {
+      name: 'Groźba mata',
+      definition: 'Mat padnie w następnym ruchu, jeśli nic się nie zrobi.',
     },
     sacrifice: {
       name: 'Poświęcenie',
+      definition:
+        'Celowo oddany materiał w zamian za coś innego: atak, otwartą linię, odsłoniętego króla.',
     },
     promotion: {
       name: 'Promocja',
+      definition:
+        'Pion, który dojdzie do ostatniego rzędu, zamienia się w coś innego, prawie zawsze w hetmana.',
+    },
+    underPromotion: {
+      name: 'Słaba promocja',
+      definition:
+        'Promocja na coś innego niż hetman: często na skoczka, by dać rozstrzygającego szacha, albo na wieżę, by uniknąć pata.',
+    },
+    enPassant: {
+      name: 'Bicie w przelocie',
+      definition:
+        'Piona, który idzie o dwa pola, pion przeciwnika może zbić tak, jakby poszedł o jedno, i to tylko w następnym ruchu.',
+    },
+    passedPawn: {
+      name: 'Wolny pion',
+      definition:
+        'Pion, którego nie zatrzyma żaden pion przeciwnika, ani w jego kolumnie, ani w sąsiednich. W końcówce jest na wagę złota.',
+    },
+    protectedPassedPawn: {
+      name: 'Broniony wolny pion',
+      definition:
+        'Wolny pion wspierany przez innego piona: przeciwnik nie może go nawet zablokować królem bez przegranej.',
+    },
+    isolatedPawn: {
+      name: 'Izolowany pion',
+      definition:
+        'Pion bez sąsiada w kolumnach obok: nie obroni go żaden pion, więc musi to zrobić figura.',
+    },
+    doubledPawns: {
+      name: 'Zdwojone piony',
+      definition:
+        'Dwa piony w jednej kolumnie: zawadzają sobie, słabo idą naprzód i gorzej bronią.',
+    },
+    backwardPawn: {
+      name: 'Zacofany pion',
+      definition:
+        'Pion, który został z tyłu, sąsiedzi nie mogą go już wesprzeć, a pole przed nim kontroluje przeciwnik.',
+    },
+    outpost: {
+      name: 'Placówka',
+      definition:
+        'Wysunięte pole bronione przez piona, którego żaden pion przeciwnika nie może zaatakować. Skoczek na nim jest prawie nietykalny.',
+    },
+    bishopPair: {
+      name: 'Para gońców',
+      definition:
+        'Mieć oba gońce, gdy przeciwnik ma jednego: obejmują wszystkie pola i są groźne w otwartej pozycji.',
+    },
+    badBishop: {
+      name: 'Zły goniec',
+      definition:
+        'Goniec zablokowany przez własne piony, które wszystkie stoją na polach jego koloru.',
+    },
+    openFile: {
+      name: 'Otwarta kolumna',
+      definition: 'Kolumna bez żadnego piona: autostrada wież, którą wchodzą do obozu przeciwnika.',
+    },
+    semiOpenFile: {
+      name: 'Półotwarta kolumna',
+      definition: 'Kolumna bez twojego piona, ale z pionem przeciwnika: cel do ataku.',
+    },
+    seventhRank: {
+      name: 'Wieża na siódmym rzędzie',
+      definition:
+        'Wieża na 7. rzędzie (dla czarnych na 2.) zjada piony i zamyka króla. Dwie wieże tam często wygrywają same.',
+    },
+    exposedKing: {
+      name: 'Odsłonięty król',
+      definition:
+        'Król bez osłony pionów, otoczony polami, które kontroluje przeciwnik: atak już nadciąga.',
+    },
+    kingSafety: {
+      name: 'Bezpieczeństwo króla',
+      definition: 'Król po roszadzie, chroniony przez piony, z dala od otwartych linii.',
+    },
+    development: {
+      name: 'Opóźniony rozwój',
+      definition:
+        'Figury wciąż na polach początkowych. Każdy ruch w otwarciu powinien wyprowadzać nową.',
+    },
+    centreControl: {
+      name: 'Kontrola centrum',
+      definition:
+        'Cztery pola centralne: kto je trzyma, prowadzi partię, bo stamtąd figury działają we wszystkie strony.',
+    },
+    oppositeCastling: {
+      name: 'Roszady w różne strony',
+      definition:
+        'Królowie zrobili roszadę na przeciwne strony: każdy może rzucić piony na króla przeciwnika, nie odsłaniając własnego. Partie robią się bardzo ostre.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Goniec rozwinięty na b2/g2 (lub b7/g7), za wysuniętym pionem, omiatający wielką przekątną.',
+    },
+    opposition: {
+      name: 'Opozycja',
+      definition:
+        'W końcówkach pionowych królowie stają naprzeciw siebie w odległości jednego pola. Kto nie ma ruchu, zyskuje teren, a to często rozstrzyga całą partię.',
+    },
+    rookBehindPasser: {
+      name: 'Wieża za wolnym pionem',
+      definition:
+        'Zasada Tarrascha: wieże stoją za wolnymi pionami, za swoimi, by je pchać, za pionami przeciwnika, by je hamować.',
+    },
+    wrongBishop: {
+      name: 'Goniec złego koloru',
+      definition:
+        'Przy pionie z brzegu i gońcu, który nie kontroluje pola promocji, końcówka jest remisowa nawet z pionem więcej.',
+    },
+    kingActivity: {
+      name: 'Aktywny król',
+      definition:
+        'W końcówce król staje się figurą atakującą. Przeprowadzenie go do centrum jest często warte więcej niż pion.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Trzeba wykonać ruch, choć każdy pogarsza pozycję. Pas by cię uratował, ale nie jest dozwolony.',
+    },
+    blockade: {
+      name: 'Blokada',
+      definition:
+        'Postawienie figury tuż przed wolnym pionem przeciwnika, by go unieruchomić. Najlepiej blokuje skoczek.',
+    },
+    spaceAdvantage: {
+      name: 'Przewaga przestrzeni',
+      definition:
+        'Kontrola większej liczby pól niż przeciwnik: jego figury depczą sobie po piętach, twoje mogą manewrować.',
+    },
+    xRayAttack: {
+      name: 'Atak rentgenowski',
+      definition:
+        'Figura dalekiego zasięgu działa przez inną: groźba już istnieje, zanim linia się otworzy.',
     },
   },
 
@@ -3388,6 +3575,154 @@ export const pl: Traduction = {
       p2: 'Mat kończy partię w chwili zagrania, jeśli ruch jest przepisowy: chorągiewka opadła później niczego nie zmienia.',
       p3: 'Poddać się znaczy to powiedzieć. Położenie króla czy podanie ręki to nie wynik: ogłasza się go, a potem zapisuje.',
       p4: 'Kary sędziego od najlżejszej: ostrzeżenie, dodany czas rywalowi, odjęty czas, przegrana, wykluczenie z turnieju.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Tempo gry',
+      definition:
+        'Czas, jaki ma każdy gracz. Zapisuje się go dwiema liczbami: **„3 | 2” znaczy 3 minuty na początek plus 2 sekundy dodawane do twojego zegara za każdy wykonany ruch**. Jedna liczba, „5 min”, znaczy, że nic się nie odzyskuje: gdy spadnie chorągiewka, partia jest przegrana, nawet z całym hetmanem więcej. Tempo wyznacza też kategorię partii, a każda ma osobny ranking: bullet poniżej 3 minut, blitz do 10, szybkie do 60, klasyczne powyżej. Dużo szybciej robi się postępy, grając wolno.',
+    },
+    increment: {
+      name: 'Inkrement',
+      definition:
+        'Sekundy oddawane za każdy ruch, druga liczba tempa. Mają jeden konkretny cel: nie przegrać na czas w wygranej pozycji, bo zabrakło kilku sekund na oczywiste ruchy na końcu. Przy inkremencie 2 sekund partia na trzydzieści ruchów oddaje ci po drodze minutę.',
+    },
+    roque: {
+      name: 'Roszada',
+      definition:
+        'Jedyny ruch, który przestawia dwie figury naraz: król robi dwa kroki w stronę wieży, a ona przez niego przeskakuje. Żadne z nich nie mogło się wcześniej ruszyć, pola między nimi muszą być puste, a król nie może być w szachu ani przechodzić przez atakowane pole. Krótka po stronie króla, długa po stronie hetmana.',
+    },
+    'prise-en-passant': {
+      name: 'Bicie w przelocie',
+      definition:
+        'Gdy pion idzie o dwa pola i staje obok piona przeciwnika, ten może go zbić tak, jakby poszedł tylko o jedno. Trzeba to zrobić **natychmiast**, w następnym ruchu, inaczej prawo przepada. To zasada, którą początkujący najczęściej przeoczają.',
+    },
+    promotion: {
+      name: 'Promocja',
+      definition:
+        'Pion, który dojdzie do ostatniego rzędu, obowiązkowo zamienia się w hetmana, wieżę, gońca lub skoczka, według twojego wyboru i bez względu na zbite już figury. Prawie wszyscy biorą hetmana; jedyny inny czasem przydatny wybór to skoczek, bo tylko on wykonuje ruchy, których hetman nie potrafi.',
+    },
+    'echec-et-mat': {
+      name: 'Szach-mat',
+      definition:
+        'Król jest atakowany i żaden legalny ruch temu nie zaradzi: nie może uciec, zbić atakującego ani się zasłonić. Partia kończy się od razu. To jedyny cel gry, cała reszta jest środkiem.',
+    },
+    pat: {
+      name: 'Pat',
+      definition:
+        'Strona, która ma ruch, nie ma **żadnego legalnego ruchu**, ale jej król nie jest w szachu. Partia jest remisowa bez względu na różnicę materiału. To klasyczne rozczarowanie początkującego z hetmanem więcej: pat jest kołem ratunkowym przegrywającego.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remis przez powtórzenie',
+      definition:
+        'Ta sama pozycja, z tym samym graczem na posunięciu i tymi samymi prawami do roszady, pojawia się trzy razy: partia jest remisowa. Często wynika to z wiecznego szacha, gdy jedna strona szachuje bez końca, bo inaczej by przegrała.',
+    },
+    'regle-des-cinquante': {
+      name: 'Reguła pięćdziesięciu ruchów',
+      definition:
+        'Pięćdziesiąt ruchów każdej ze stron bez bicia i bez ruchu pionem: partia jest remisowa. Dzięki temu końcówka, której nikt nie umie wygrać, nie trwa wiecznie.',
+    },
+    'valeur-des-pieces': {
+      name: 'Wartość figur',
+      definition:
+        'Uniwersalna miara: pion 1, skoczek i goniec 3, wieża 5, hetman 9. Król nie ma wartości, bo nie można go wymienić. Te liczby to przydatne przybliżenie, a nie prawda: dobrze ustawiony skoczek jest często wart więcej niż zamknięta wieża.',
+    },
+    'paire-de-fous': {
+      name: 'Para gońców',
+      definition:
+        'Mieć oba gońce, gdy przeciwnik ma tylko jednego. Każdy goniec widzi jeden kolor pól; razem obejmują całą szachownicę. Przewagę szacuje się na około pół piona, więcej w otwartej pozycji.',
+    },
+    'mauvais-fou': {
+      name: 'Zły goniec',
+      definition:
+        'Goniec, którego własne piony stoją na jego kolorze pól. Nie może się przez nie przedostać: figura kupiona za trzy punkty, która jest teraz warta jeden. W końcówce goniec złego koloru remisuje pozycje z pionem więcej.',
+    },
+    qualite: {
+      name: 'Jakość',
+      definition:
+        'Różnica między wieżą a lekką figurą, około dwóch pionów. „Zdobyć jakość” to zbić wieżę za gońca lub skoczka. „Poświęcić jakość” robi się celowo, w zamian za lepszą pozycję.',
+    },
+    'pion-passe': {
+      name: 'Wolny pion',
+      definition:
+        'Pion, którego żaden pion przeciwnika nie może już zatrzymać: ani w jego kolumnie, ani w dwóch sąsiednich. Grozi promocją, więc trzeba go pilnować. W końcówce często tylko on rozstrzyga.',
+    },
+    'pions-doubles': {
+      name: 'Zdwojone piony',
+      definition:
+        'Dwa piony tej samej strony w jednej kolumnie, skutek bicia. Nie mogą się nawzajem bronić i słabo idą naprzód. Wada jest prawdziwa, ale rzadko decydująca: otwarta kolumna, która im towarzyszy, często to wynagradza.',
+    },
+    'pion-isole': {
+      name: 'Izolowany pion',
+      definition:
+        'Pion bez sąsiada w kolumnach obok: żaden pion nigdy go nie obroni. To słabość w końcówce, ale przestrzeń i pola, które daje w grze środkowej, czynią z niego broń dla kogoś, kto umie atakować.',
+    },
+    ouverture: {
+      name: 'Otwarcie',
+      definition:
+        'Pierwsze dziesięć do piętnastu ruchów, w których raczej stosuje się trzy zasady, niż liczy: zająć centrum, wyprowadzić figury, zabezpieczyć króla. Otwarcia mają nazwy, bo bada się je od stuleci.',
+    },
+    developpement: {
+      name: 'Rozwój',
+      definition:
+        'Wyprowadzanie figur z pól początkowych na pola, gdzie coś robią. Figura, która zostaje z tyłu, się nie liczy, choć stoi na szachownicy. Tracić czas w otwarciu to grać trzema figurami przeciw pięciu.',
+    },
+    'milieu-de-partie': {
+      name: 'Gra środkowa',
+      definition:
+        'Faza, w której kończy się teoria i plany trzeba znajdować samodzielnie. Tu dzieje się prawie cała taktyka i tu początkujący najwięcej zyskuje na zadaniach.',
+    },
+    finale: {
+      name: 'Końcówka',
+      definition:
+        'Zostaje niewiele figur, a król przestaje być celem i staje się silną figurą, którą prowadzi się do centrum. Zasady gry środkowej się odwracają: dokładność zastępuje inicjatywę.',
+    },
+    transposition: {
+      name: 'Transpozycja',
+      definition:
+        'Dojście do znanej pozycji inną niż zwykle kolejnością ruchów. Dlatego otwarcie rozpoznaje się po osiągniętej pozycji, nigdy po kolejności ruchów.',
+    },
+    evaluation: {
+      name: 'Ocena',
+      definition:
+        'Ocena silnika liczona w pionach: +1.0 znaczy „białe mają równowartość dodatkowego piona”. Dodatnia sprzyja białym, ujemna czarnym. „M3” zapowiada mata w trzech. Poniżej pół piona różnica nic nie znaczy.',
+    },
+    centipion: {
+      name: 'Centypion',
+      definition:
+        'Setna część piona, wewnętrzna jednostka silników. „Średnia strata 40 centypionów” znaczy, że każdy ruch kosztował średnio cztery dziesiąte piona w porównaniu z najlepszym.',
+    },
+    precision: {
+      name: 'Dokładność',
+      definition:
+        'Procent, który podsumowuje partię: jak blisko najlepszych były zagrane ruchy. Liczy się go z szans na wygraną, a nie z surowej oceny: strata piona w wygranej pozycji nie waży tyle co w równej.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Ranking graczy. Wygrana z silniejszym daje dużo, porażka ze słabszym tyle samo kosztuje. Początkujący ma około 400 do 800, gracz klubowy około 1600, arcymistrz powyżej 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Dokładniejsza wersja Elo, która śledzi też **niepewność** co do twojego poziomu. Po długiej przerwie ranking zmienia się szybciej: system wie, że zna cię słabiej. Tego używa się tutaj.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Sytuacja, w której trzeba wykonać ruch, choć każdy pogarsza pozycję: lepiej byłoby spasować, ale zasady tego zabraniają. Częsty w końcówce, bywa samym mechanizmem wygranej.',
+    },
+    initiative: {
+      name: 'Inicjatywa',
+      definition:
+        'Prowadzenie gry: zmuszanie przeciwnika do odpowiadania na twoje groźby zamiast tworzenia własnych. Nie liczy się jej w materiale, ale często zamienia się w materiał.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Ruch jako jednostka czasu. „Zyskać tempo” to posunąć swoją grę, zmuszając przeciwnika do ruchu, który nie posuwa jego gry, na przykład atakując figurę przy okazji rozwoju własnej.',
     },
   },
 
@@ -3678,6 +4013,236 @@ export const pl: Traduction = {
       question: 'Czy wytrzymam najbardziej uciążliwy ruch?',
       comment:
         'Do sprawdzenia jest jeden ruch: najbardziej agresywny z możliwych. Szach, bicie, groźba mata. Jeśli jego wytrzymasz, wytrzymasz.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Zajmij centrum pionem.',
+      pourquoi:
+        'Pion w centrum zdobywa przestrzeń, otwiera linie dla figur i daje im dwa razy więcej pól niż pion na skraju szachownicy.',
+      sauf: 'Otwarcia, które kontrolują je z daleka (królewsko-indyjska, sycylijska), oddają je celowo, by potem w nie uderzyć.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Wyprowadź skoczki przed gońcami.',
+      pourquoi:
+        'W większości otwarć skoczek ma tylko jedno dobre pole, a goniec trzy lub cztery. Najpierw graj to, co wiadomo, a wybór zostaw na później.',
+      sauf: 'Systemy, w których goniec wychodzi pierwszy, są zbudowane właśnie po to: londyński, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Nie ruszaj dwa razy tą samą figurą bez powodu.',
+      pourquoi:
+        'Każdy stracony ruch to ruch podarowany. Rozwinąć osiem figur w ośmiu ruchach to wejść w grę środkową z całą armią.',
+      sauf: 'Jeśli ruch przeciwnika atakuje tę figurę, a wycofanie jest mniejszym złem, wycofaj ją.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Zrób roszadę wcześnie i na właściwą stronę.',
+      pourquoi:
+        'Król w centrum jest celem każdej otwartej linii. Roszada jednym ruchem zapewnia królowi bezpieczeństwo, a wieży pracę.',
+      sauf: 'Gdy przeciwnik zrobił już roszadę na drugą stronę i trwa wyścig pionów, król może zostać w centrum, żeby nie stać się celem.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Nie wyprowadzaj hetmana za wcześnie.',
+      pourquoi:
+        'Jest wart dziewięć punktów: wszystko, co go atakuje, zyskuje tempo. Hetman, który wyszedł w trzecim ruchu, następne dziesięć ucieka.',
+      sauf: 'Kilka otwarć wyprowadza go od razu i godzi się na to: na przykład skandynawska, gdzie z planem staje na a5.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Nie pchaj pionów skrzydłowych przed rozwojem.',
+      pourquoi:
+        'Pion, który idzie naprzód, nie wraca i zostawia za sobą pola, których nikt już nie obroni.',
+      sauf: 'Wyraźny zysk czasu lub przestrzeni (h3 przeciw związaniu, a4 przeciw ekspansji przeciwnika) jest wart ruchu.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Połącz wieże.',
+      pourquoi:
+        'Gdy nic już między nimi nie stoi, rozwój jest skończony: to znak, że możesz zacząć grać na wygraną.',
+      sauf: 'Nic albo prawie nic. To najpewniejsza zasada na liście.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Nie szukaj mata w czterech ruchach.',
+      pourquoi:
+        'Mat szewski i jego kuzyni przegrywają z każdym, kto je zna, a ty tracisz trzy tempa rozwoju.',
+      sauf: 'Trzeba je jednak znać, by się bronić: do tego służy rozdział „Maty w otwarciu”.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Ulepsz swoją najgorszą figurę.',
+      pourquoi:
+        'Gdy żaden plan się nie nasuwa, pytanie „która z moich figur pracuje najmniej?” zawsze jakiś podsunie.',
+      sauf: 'Jeśli jest taktyka, ma pierwszeństwo: plan nie zrekompensuje wygranej figury zostawionej na stole.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Wieże należą do otwartych kolumn.',
+      pourquoi:
+        'Wieża jest warta swoje pięć punktów tylko wtedy, gdy widzi daleko. W zamkniętej kolumnie wpatruje się we własnego piona.',
+      sauf: 'Półotwarta kolumna ze słabym pionem przeciwnika jest lepsza niż otwarta, która donikąd nie prowadzi.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Atakuj po stronie, gdzie masz więcej przestrzeni.',
+      pourquoi:
+        'Przestrzeń liczy się w wysuniętych pionach. Atakować tam, gdzie ciasno, to atakować dwiema figurami przeciw czterem.',
+      sauf: 'Odsłonięty król przeciwnika usprawiedliwia atak wszędzie, nawet jeden na trzech.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Zanim zaatakujesz na skrzydle, zabezpiecz centrum.',
+      pourquoi:
+        'Atak na skrzydle obala się ruchem w centrum: linie otwierają się tam, gdzie stoi twój król, i atak nie zdąży.',
+      sauf: 'Przy roszadach w różne strony trwa wyścig i zasadę zastępuje liczenie temp.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Nie wymieniaj, nie wiedząc, co ci zostanie.',
+      pourquoi:
+        'Każda wymiana upraszcza, a uproszczenia służą stronie z przewagą materialną. Jeśli to druga strona, płacisz ty.',
+      sauf: 'Wymiana figury atakującej twojego króla jest prawie zawsze dobra, nawet gdy stoisz gorzej.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Dwie słabości są lepsze niż jedna.',
+      pourquoi:
+        'Pozycja prawie nigdy nie pada przez jeden słaby punkt: stwórz drugi na drugim końcu, a obrona nie zdoła pilnować obu.',
+      sauf: 'Jeśli pierwsza słabość wystarczy, by od razu zdobyć materiał, nie szukaj drugiej.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Zanim zagrasz, spójrz na najgroźniejszy ruch przeciwnika.',
+      pourquoi:
+        'To krótka wersja listy kontrolnej. Jeden sprawdzony ruch, najbardziej agresywny ze strony przeciwnika, wyklucza prawie wszystkie grube błędy.',
+      sauf: 'Nic. Tu nie ma wyjątków.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Gdy zdobędziesz materiał, upraszczaj.',
+      pourquoi:
+        'Dodatkowa figura na pustej szachownicy rozstrzyga partię; ta sama figura w skomplikowanej pozycji przepada w jednym ruchu.',
+      sauf: 'Nie upraszczaj do końcówki, która z natury jest remisowa: goniec złego koloru, samotny pion z brzegu.',
+    },
+    'active-ton-roi': {
+      regle: 'Uaktywnij króla.',
+      pourquoi:
+        'Bez hetmanów król staje się silną, wolną figurą. Kto trzyma go z tyłu, gra bez jednej figury.',
+      sauf: 'Dopóki zostają hetmany albo po dwie wieże, król jest celem.',
+    },
+    'la-tour-se-place': {
+      regle: 'Wieża staje za wolnym pionem.',
+      pourquoi:
+        'Z tyłu wieża zyskuje przestrzeń, gdy pion idzie naprzód, obojętnie czyj. Z przodu jest spychana.',
+      sauf: 'Na siódmym rzędzie wieża zjadająca piony często radzi sobie lepiej niż zasada.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Stwórz wolnego piona po stronie, gdzie masz większość.',
+      pourquoi:
+        'Dwa piony na jednego siłą rzeczy dają wolnego. To najbardziej mechaniczny plan w całej grze końcowej.',
+      sauf: 'Jeśli twoja większość jest po stronie króla przeciwnika, powstanie tylko wolny pion, którego on od razu zatrzyma.',
+    },
+    'prends-l-opposition': {
+      regle: 'Zajmij opozycję.',
+      pourquoi:
+        'W końcówkach pionowych wygrywa ten, kto zmusi drugiego do ustąpienia. Dzięki opozycji wiesz to z góry.',
+      sauf: 'Pozycje z wieloma pionami rozstrzyga najpierw liczenie temp; opozycja załatwia tylko proste przypadki.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Policz, zanim ruszysz.',
+      pourquoi:
+        'Reguła kwadratu albo dwa słupki rachunków: w pięć sekund wiesz, czy król dogoni piona. To pewniejsze niż jakakolwiek intuicja.',
+      sauf: 'Piony, które sobie zawadzają, psują kwadrat: wtedy trzeba naprawdę liczyć.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Nie spiesz się.',
+      pourquoi:
+        'Wygraną końcówkę wygrywa się, ulepszając pozycję ruch po ruchu. Pośpiech to główna przyczyna remisów w wygranych pozycjach.',
+      sauf: 'Istnieje reguła pięćdziesięciu ruchów: jeśli nic się nie dzieje, w końcu trzeba będzie ruszyć piona.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Szukaj pata, gdy przegrywasz.',
+      pourquoi:
+        'To koło ratunkowe dla tego, kto jest w tyle, i działa tym lepiej, im pewniejsza wygranej jest druga strona.',
+      sauf: 'Nie graj na pata kosztem pozycji, którą da się jeszcze utrzymać: nie wymienia się prawdopodobnego remisu na cudowny.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Wymieniaj figury, nie piony.',
+      pourquoi:
+        'Z dodatkowym pionem każda wymieniona figura przybliża cię do wygranej, a każdy wymieniony pion oddala.',
+      sauf: 'Dokładnie odwrotnie, gdy masz piona mniej: wymieniaj piony i zachowaj figury.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Skoczek chce placówki.',
+      pourquoi:
+        'Wysunięte pole, którego żaden pion nie może zaatakować, bronione przez twojego: skoczek, który tam stanie, już nie odejdzie.',
+      sauf: 'Placówka, która nie patrzy na nic ważnego, to tylko ładne pole.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Goniec chce otwartych przekątnych.',
+      pourquoi:
+        'Postawić go nic nie kosztuje, odblokować kosztuje wszystko: rusza się piony, a nie gońca.',
+      sauf: 'Goniec może stać za swoimi pionami i ich pilnować, dopóki pozycja się nie otworzy.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Para gońców lubi otwarte pozycje.',
+      pourquoi:
+        'Razem obejmują oba kolory pól: ta przewaga jest warta mniej więcej pół piona i liczy się tym bardziej, im bardziej otwarta jest pozycja.',
+      sauf: 'W zablokowanej pozycji dobry skoczek jest wart więcej niż dwa gońce, które nic nie widzą.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Nie twórz słabości pionowej bez rekompensaty.',
+      pourquoi:
+        'Pion izolowany, zdwojony lub zacofany to stały cel: już się nie rusza i trzeba go pilnować.',
+      sauf: 'Izolowany pion daje przestrzeń i pola w grze środkowej. To wada w końcówce, którą spłaca się aktywnością.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Słabe pola się zajmuje, a nie opłakuje.',
+      pourquoi:
+        'Pole, którego nie broni już żaden pion przeciwnika, zajmuje się figurą, a nie podziwia.',
+      sauf: 'Jeśli zajmiesz słabe pole swoją jedyną aktywną figurą, ona też może stać się bierna.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Najpierw zapobiegaj, potem działaj.',
+      pourquoi:
+        'Profilaktyka: zobaczyć, co chce zrobić przeciwnik, i to uniemożliwić. To umiejętność, która dzieli 1900 od 2200.',
+      sauf: 'Kto za dużo zapobiega, nic nie robi. Potrzebny jest też własny plan.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Broniony wolny pion to trwała przewaga.',
+      pourquoi: 'Nie można go zbić, trzeba go pilnować i do końca partii wiąże figurę przeciwnika.',
+      sauf: 'Sam nic nie wygrywa: potrzebna jest druga słabość gdzie indziej.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Kolumnę zdobywa się dwiema wieżami.',
+      pourquoi:
+        'Pierwsza wieża zajmuje, druga zdwaja. Tak otwarta kolumna zamienia się we wtargnięcie na siódmy rząd.',
+      sauf: 'Jeśli przeciwnik kontroluje pole wejścia, zdwojenie nic nie da, dopóki o nie nie powalczysz.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Piony się nie cofają.',
+      pourquoi:
+        'Każde pchnięcie jest ostateczne. Dlatego struktura pionów opowiada resztę partii lepiej niż ustawienie figur.',
+      sauf: 'Nic. To reguła gry, a nie zasada.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Zablokuj wolnego piona przeciwnika, najlepiej skoczkiem.',
+      pourquoi:
+        'Zablokowany pion już się nie wypromuje, a skoczek, który go blokuje, zachowuje całą aktywność, inaczej niż wieża.',
+      sauf: 'Jeśli możesz go zdobyć zamiast blokować, zdobądź go.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Odsłonięty król zmienia wszystkie obliczenia.',
+      pourquoi:
+        'Przeciw królowi bez schronienia materiał liczy się mniej niż liczba figur, które na niego patrzą. To jedyna sytuacja, w której poświęca się na wyczucie.',
+      sauf: 'Król odsłonięty, ale dobrze broniony, trzyma się świetnie: zanim coś oddasz, policz atakujących i obrońców.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Roszady w różne strony chcą pionów, a nie figur.',
+      pourquoi:
+        'Gdy każdy atakuje na swoim skrzydle, piony nadchodzą bez osłabiania własnego króla. Wygrywa szybszy.',
+      sauf: 'Jeśli atak przeciwnika jest szybszy od twojego, trzeba się bronić, a to liczy się ruch po ruchu.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Wymień gońca, który broni koloru pól, które atakujesz.',
+      pourquoi:
+        'Bez obrońcy czarnych pól wokół króla wszystkie twoje figury na czarnych polach nagle stają się użyteczne.',
+      sauf: 'Nie kosztem dwóch temp, jeśli atak to wyścig.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Gdy nie wiesz, co robić, spójrz na piony.',
+      pourquoi:
+        'Struktura mówi, gdzie atakować, po której stronie jest przestrzeń i jaka czeka cię końcówka. Odpowiada, gdy nic innego nie odpowiada.',
+      sauf: 'Nic: to zasada zapasowa, właśnie na chwile, gdy inne milczą.',
     },
   },
 
