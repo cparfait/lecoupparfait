@@ -4276,6 +4276,329 @@ export const pt: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Abertura Italiana',
+      alias: 'italiana, abertura italiana, giuoco piano',
+      idee: 'O desenvolvimento mais direto que existe: peão no centro, cavalo, bispo, e o bispo olha para f7, a casa mais fraca enquanto o rei preto não rocou.',
+      structure:
+        'Peões e4 contra e5, um centro simétrico que fica fechado até alguém jogar d4 ou d5. Tudo se decide no momento em que esse centro se abre.',
+      planBlancs:
+        'Rocar, depois c3 e d4 para construir um grande centro de peões. Se não der, a versão lenta: d3, Cbd2, Cf1-g3 e um ataque de peões na ala do rei.',
+      planNoirs:
+        'A mesma coisa em espelho, c6 e d5, ou então ...Cf6 rumo à Defesa dos Dois Cavalos, mais afiada.',
+      piege:
+        'Nunca jogue Dh5 esperando o mate do pastor: as pretas se defendem se desenvolvendo, e você gasta três lances para trazer a dama de volta.',
+    },
+    espagnole: {
+      nom: 'Abertura Espanhola',
+      alias: 'espanhola, abertura espanhola, ruy lopez',
+      idee: 'Atacar o defensor em vez do peão: o bispo em b5 não captura e5, ele neutraliza o cavalo que o protege.',
+      structure:
+        'Centro e4 contra e5, muitas vezes fechado de novo por d3 e c3 do lado branco. Essas partidas vão longe sem uma única troca de peões.',
+      planBlancs:
+        'c3, d3, Cbd2, depois a manobra do cavalo para f1 e g3 ou e3. Reorganiza-se devagar e depois se ataca na ala do rei.',
+      planNoirs:
+        'a6 para expulsar o bispo, depois d6, Be7, 0-0, e o avanço ...b5 que ganha espaço na ala da dama.',
+      piege:
+        'A Arca de Noé: depois de a6, b5 e c4, os peões pretos prendem o bispo branco em b3 e o ganham sem mais.',
+    },
+    'deux-cavaliers': {
+      nom: 'Defesa dos Dois Cavalos',
+      alias: 'defesa dos dois cavalos, dois cavalos, fegatello',
+      idee: 'As pretas ignoram a ameaça contra f7 e se desenvolvem. É uma aposta no cálculo: a posição fica afiada na hora.',
+      structure:
+        'Um centro aberto assim que chega d4 ou d5. Nos dez primeiros lances, os peões contam menos que o tempo.',
+      planBlancs:
+        'Cg5 para bater logo em f7, ou o tranquilo d4. O primeiro leva ao Fegatello, o segundo a uma partida normal.',
+      planNoirs: 'Depois de Cg5 a resposta é d5, e principalmente não retomar em d5 com o cavalo.',
+      piege:
+        'O Fegatello: 4.Cg5 d5 5.exd5 Cxd5 perde para 6.Cxf7 Rxf7 7.Df3+. O lance certo é 5…Ca5, que expulsa o bispo e mantém tudo.',
+    },
+    ecossaise: {
+      nom: 'Abertura Escocesa',
+      alias: 'escocesa, abertura escocesa',
+      idee: 'Abrir o centro no lance três, antes de as pretas terminarem de se instalar. Nada para decorar: as peças saem para casas óbvias.',
+      structure:
+        'O centro se abre na hora. Peões brancos e pretos se trocam em d4, e ficam dois lados com peças livres.',
+      planBlancs:
+        'Retomar em d4 com o cavalo, depois se desenvolver rápido e ocupar as colunas abertas. As posições são simples e as armadilhas, raras.',
+      planNoirs:
+        '...Bc5 ou ...Cf6 para atacar o cavalo em d4 e conseguir o mesmo desenvolvimento livre.',
+      piege:
+        'Depois de 4…Bc5, não jogue Cxc6 no automático: as pretas retomam com dxc6 e o bispo delas em c5 fica muito forte na diagonal.',
+    },
+    'gambit-roi': {
+      nom: 'Gambito do Rei',
+      alias: 'gambito do rei',
+      idee: 'Dar um peão para tomar o centro inteiro e abrir a coluna f na direção do rei preto. A mais romântica das aberturas e a mais arriscada.',
+      structure:
+        'Coluna f aberta para as brancas, um peão a mais para as pretas, e a diagonal e1-h4 perigosamente nua.',
+      planBlancs:
+        'Cf3, d4, Bc4 e atacar pela coluna f antes de as pretas consolidarem o peão a mais.',
+      planNoirs:
+        'Devolver o peão na hora certa e mirar o rei branco: a casa g3 e a diagonal até e1 são os pontos fracos.',
+      piege:
+        'Depois de 2.f4 exf4, não jogue 3.Cf3 g5 4.h4 sem saber para onde vai sua torre: a coluna h se abre nos dois sentidos.',
+    },
+    petroff: {
+      nom: 'Defesa Petrov',
+      alias: 'petrov, defesa petrov, defesa russa',
+      idee: 'Responder a um ataque com um ataque simétrico. A abertura mais sólida contra 1.e4, e a que mais leva a empates.',
+      structure:
+        'Muitas vezes uma troca de peões centrais e uma posição quase simétrica, em que a menor vantagem se joga em uma única coluna.',
+      planBlancs:
+        'Cxe5 e depois d4, ou o tranquilo Cc3. A vantagem é mínima e leva muito tempo para render.',
+      planNoirs:
+        'Depois de 3.Cxe5, jogue d6 para expulsar o cavalo antes de capturar em e4. Nunca 3…Cxe4 de imediato.',
+      piege:
+        '3.Cxe5 Cxe4 perde material para 4.De2: o cavalo preto está atacado e a coluna e se volta contra ele.',
+    },
+    philidor: {
+      nom: 'Defesa Philidor',
+      alias: 'philidor, defesa philidor',
+      idee: 'Segurar e5 com um peão em vez de uma peça. Sólida, e passiva de propósito: mais tarde será preciso um plano ativo.',
+      structure:
+        'Peões pretos em e5 e d6 que prendem o bispo de f8. As brancas têm mais espaço sem dar nada em troca.',
+      planBlancs:
+        'd4 para abrir, Cc3, Bc4, e aproveitar o espaço enquanto as pretas resolvem o bispo.',
+      planNoirs:
+        'Cf6, Be7, 0-0, depois buscar ...c6 e ...d5 para se libertar. Sem esse avanço, a posição continua apertada.',
+      piege:
+        'O mate de Légal: depois de 3…d6 4.Bc4 Bg4 5.h3 Bh5, capturar o cavalo em f3 entrega mate em três. Não crave um cavalo que você não consegue segurar.',
+    },
+    sicilienne: {
+      nom: 'Defesa Siciliana',
+      alias: 'siciliana, defesa siciliana',
+      idee: 'Recusar a simetria desde o primeiro lance. As pretas trocam um peão de flanco por um central e ganham a coluna c.',
+      structure:
+        'Depois da troca em d4, as brancas têm um peão em e4 e a coluna d; as pretas, a coluna c aberta e a maioria no centro.',
+      planBlancs:
+        'Ataque na ala do rei: f4, g4, e muitas vezes roque grande para lançar os peões. A corrida é o tema da abertura.',
+      planNoirs:
+        'A coluna c na direção do rei branco, o avanço ...b5, e um cavalo em c4 ou d4. Conte os tempos antes de defender.',
+      piege:
+        'Não capture o peão b2 com a dama sem contar: ela costuma ficar presa, e as brancas ganham o ataque por um peão.',
+    },
+    najdorf: {
+      nom: 'Siciliana Najdorf',
+      alias: 'najdorf',
+      idee: 'O lance a6 antes de tudo: ele tira a casa b5 das peças brancas e prepara ...b5 e ...e5 sem concessões.',
+      structure:
+        'Um centro aberto, peões pretos em d6 e e6 ou e5, e um buraco permanente em d5 que as brancas miram.',
+      planBlancs:
+        'Be3, f3, Dd2, roque grande, depois g4 e h4. Ou o clássico Bg5, que ataca na hora.',
+      planNoirs:
+        '...e5 ou ...e6, ...b5, e o contra-ataque pela coluna c. A casa d5 se defende com peças, não com peões.',
+      piege:
+        'O Ataque Inglês chega rápido: se você deixar g4 e h4 chegarem sem fazer nada, seu rei rocado cai em dez lances.',
+    },
+    francaise: {
+      nom: 'Defesa Francesa',
+      alias: 'francesa, defesa francesa',
+      idee: 'Preparar ...d5 para bater em e4 no lance seguinte, aceitando um defeito conhecido: o bispo de c8 fica preso por muito tempo.',
+      structure:
+        'Uma cadeia de peões e6-d5 contra e4-d4, muitas vezes travada depois de e5. As brancas têm espaço na ala do rei; as pretas, a coluna c e a base d4 para atacar.',
+      planBlancs: 'e5 para fechar, depois atacar o rei: f4, Cf3, e as peças rumo a h5 e g5.',
+      planNoirs:
+        'Bater na base da cadeia com ...c5, e achar uma casa para o bispo de c8: b7 depois de ...b6, ou a6.',
+      piege:
+        'Depois de 2.d4 d5 3.Cc3 Cf6 4.e5, não deixe seu cavalo em f6 sem casa: ele acaba em d7 e o jogo preto sufoca.',
+    },
+    'caro-kann': {
+      nom: 'Defesa Caro-Kann',
+      alias: 'caro-kann, caro kann, defesa caro-kann',
+      idee: 'A Francesa sem o defeito: prepara-se ...d5 com o peão c6 em vez de e6, e o bispo de c8 mantém a diagonal.',
+      structure:
+        'Muitas vezes um peão preto em d5 trocado por e4, uma estrutura saudável e sem fraquezas. Os finais são bons para as pretas.',
+      planBlancs:
+        'O Avanço é e5 e o empurrão c4; a Troca é exd5 e uma batalha por espaço. Nos dois casos, jogue rápido para as pretas não se consolidarem.',
+      planNoirs:
+        'Levar o bispo de c8 para f5 ou g4 antes de jogar e6, desenvolver-se com calma e mirar o final.',
+      piege:
+        'Depois de 2.d4 d5 3.exd5 cxd5 4.Bd3, não responda Bg4: f3 expulsa o bispo e você perde o tempo que acabou de ganhar.',
+    },
+    scandinave: {
+      nom: 'Defesa Escandinava',
+      alias: 'escandinava, defesa escandinava',
+      idee: 'Trocar o peão central de imediato, ao preço de uma saída cedo da dama que se aceita. A defesa mais simples de aprender contra 1.e4.',
+      structure:
+        'Um peão branco em d4, nenhum peão preto no centro, e uma dama preta ativa em a5 ou d6.',
+      planBlancs:
+        'Cc3 para ganhar um tempo sobre a dama, depois d4, Cf3, Bc4 e o roque: desenvolver-se mais rápido é toda a vantagem.',
+      planNoirs:
+        'A dama em a5 ou d6, onde param de persegui-la, depois Cf6, c6, Bf5, e6 e o roque. O plano é o mesmo em toda partida.',
+      piege:
+        'Voltar a dama para d8 depois de 3.Cc3 dá dois tempos de graça. E se a dama vai para a5, cuidado com Bd2 seguido de Cd5.',
+    },
+    pirc: {
+      nom: 'Defesa Pirc',
+      alias: 'pirc, defesa pirc',
+      idee: 'Deixar as brancas tomarem o centro inteiro, depois bater nele com ...e5 ou ...c5 quando estiver grande demais para segurar.',
+      structure:
+        'Um grande centro branco em e4-d4, um bispo preto em g7 na grande diagonal, e um rei preto sólido.',
+      planBlancs:
+        'f4 e o Ataque Austríaco, ou o tranquilo Be2 e 0-0. Segurar o centro é a única obrigação.',
+      planNoirs:
+        'Bg7, 0-0, depois ...c5 ou ...e5 conforme o que as brancas jogaram. O bispo de g7 precisa acabar enxergando d4.',
+      piege:
+        'Se você esquecer de bater no centro, as brancas jogam e5 e seu bispo de g7 fica encarando o próprio cavalo até o fim.',
+    },
+    alekhine: {
+      nom: 'Defesa Alekhine',
+      alias: 'alekhine, defesa alekhine',
+      idee: 'Provocar e5 para que o peão branco faça um avanço que terá de defender, depois incomodá-lo com ...d6.',
+      structure:
+        'Peões brancos muito avançados, muitas vezes e5 e d4 ou até c4: muito espaço, e outros tantos pontos para segurar.',
+      planBlancs:
+        'Os Quatro Peões, e5, d4, c4 e f4, se você gosta de risco; senão Cf3, Be2 e uma partida tranquila de espaço.',
+      planNoirs:
+        '...d6 para atacar e5, trocar, e aproveitar as casas que os peões brancos deixaram para trás.',
+      piege:
+        'O cavalo preto é expulso três vezes seguidas no começo: conte bem as casas de recuo antes de lançá-lo.',
+    },
+    'gambit-dame': {
+      nom: 'Gambito da Dama',
+      alias: 'gambito da dama',
+      idee: 'Não é um gambito de verdade: se as pretas capturam em c4, as brancas recuperam o peão quando quiserem com e3 ou Da4.',
+      structure:
+        'Tensão no centro entre c4 e d5. Tudo depende de quem captura primeiro, e com o quê.',
+      planBlancs:
+        'Cc3, Cf3, Bg5, e3: você se desenvolve, mantém a tensão, e o ataque de minoria na ala da dama vem depois.',
+      planNoirs:
+        'Segurar d5 com e6 ou c6, ou capturar em c4 e devolver o centro em troca de desenvolvimento.',
+      piege:
+        'A armadilha do Elefante: depois de Bg5 Cbd7, capturar Cxd5 perde uma peça para Cxd5 Bxd8 Bb4+. Não capture um peão “cravado” que não está cravado.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambito da Dama Aceito',
+      alias: 'gambito da dama aceito',
+      idee: 'Devolver o centro logo para ganhar tempo e colocar as peças. As pretas não vão manter o peão, e a ideia não é essa.',
+      structure:
+        'Peões brancos em e3-d4 contra um peão preto em algum lugar da coluna c; as brancas têm um centro móvel, as pretas a coluna c.',
+      planBlancs:
+        'e3 ou e4, retomar em c4, e avançar d4-d5 na hora certa. O peão isolado que resulta é uma arma, não um defeito.',
+      planNoirs: '...e6, ...c5 e ...Cc6 para atacar d4. O bispo de c8 sai antes de ficar preso.',
+      piege:
+        'Não tente manter o peão c4 com ...b5: as brancas jogam a4 e sua estrutura na ala da dama desmorona.',
+    },
+    slave: {
+      nom: 'Defesa Eslava',
+      alias: 'eslava, defesa eslava',
+      idee: 'Defender d5 com c6 em vez de e6: o bispo de c8 mantém sua saída, e essa é toda a diferença para o Gambito da Dama comum.',
+      structure:
+        'Peões muito sólidos em c6 e d5. As pretas não têm fraquezas, nem jogo até sair ...dxc4 ou ...e6.',
+      planBlancs: 'Cf3, Cc3, e3, depois Bd3 e 0-0; em seguida se busca e4 para abrir o centro.',
+      planNoirs:
+        '...dxc4 seguido de ...Bf5 ou ...b5, ou o plano lento ...e6, ...Cbd7 e ...dxc4 mais tarde.',
+      piege:
+        'A armadilha da Troca: depois de 3…c6 4.cxd5 cxd5 a posição é rigorosamente simétrica e não dá nada às brancas. Só faça essa troca se quiser o empate.',
+    },
+    londres: {
+      nom: 'Sistema Londres',
+      alias: 'sistema londres, londres',
+      idee: 'Tirar o bispo antes de jogar e3, para não prendê-lo. Um sistema: os mesmos seis lances, joguem o que jogarem as pretas.',
+      structure:
+        'Peões brancos em d4 e e3, um peão preto em d5, um centro fechado. A partida se joga na casa e5 e na ala do rei.',
+      planBlancs:
+        'e3, Bd3, Cbd2, c3, depois Ce5 e um ataque lento ao rei preto. Nada para decorar, tudo para entender.',
+      planNoirs:
+        'Disputar e5 com ...Cbd7 e ...c5, ou trocar o bispo de f4 com ...Bd6. Sem esse bispo, o sistema perde a força.',
+      piege:
+        'Não jogue Bd3 antes de o bispo de c8 ter saído: as pretas respondem Bf5 e trocam seu melhor atacante.',
+    },
+    'nimzo-indienne': {
+      nom: 'Defesa Nimzo-Índia',
+      alias: 'nimzo-índia, nimzoíndia, defesa nimzo-índia, nimzo',
+      idee: 'Cravar o cavalo em c3 para impedir e4. As pretas trocam um bispo por um cavalo e ganham o controle das casas claras.',
+      structure:
+        'Muitas vezes peões brancos dobrados na coluna c depois de ...Bxc3: uma fraqueza contra o par de bispos. A partida toda nasce dessa troca.',
+      planBlancs:
+        'a3 para forçar a troca, ou Dc2 para evitá-la. Depois e4 a qualquer custo, e o par de bispos em posição aberta.',
+      planNoirs:
+        'Impedir e4 o máximo possível, fixar os peões dobrados na coluna c e jogar ...c5, ...d6, ...Cc6.',
+      piege:
+        'Não entregue o bispo em b4 de graça: se ele sai sem ter provocado a3 nem dobrado os peões, as pretas perderam o par por nada.',
+    },
+    'est-indienne': {
+      nom: 'Defesa Índia do Rei',
+      alias: 'índia do rei, defesa índia do rei',
+      idee: 'Deixar as brancas tomarem o centro inteiro, rocar atrás do bispo de g7, depois explodir tudo com ...e5.',
+      structure:
+        'Um grande centro branco, uma cadeia de peões, e uma batalha de alas: as brancas na da dama, as pretas na do rei.',
+      planBlancs:
+        'e4, Be2, 0-0, depois d5 e o avanço c5 na ala da dama. Segure o centro e não se preocupe cedo demais com o ataque preto.',
+      planNoirs:
+        '...e5, depois ...f5, ...g4 e os peões contra o rei branco. A abertura mais afiada que existe contra 1.d4.',
+      piege:
+        'Se o centro se fecha com d5 e você não jogou ...f5, seu ataque está sem munição: a corrida está perdida antes de começar.',
+    },
+    grunfeld: {
+      nom: 'Defesa Grünfeld',
+      alias: 'grünfeld, grunfeld, defesa grünfeld',
+      idee: 'Bater no centro antes mesmo de rocar. As pretas cedem o centro para atacá-lo com peças: a abertura hipermoderna por excelência.',
+      structure:
+        'Um grande centro de peões brancos em c3-d4-e4 contra um bispo em g7 e o peão ...c5. Tudo gira em torno da solidez desse centro.',
+      planBlancs: 'Construir e4-d4-c3 e avançar: se o centro aguenta, esmaga. Be3, Cf3, Be2, 0-0.',
+      planNoirs:
+        '...Bg7, ...c5, ...Cc6 e pressão em d4. O bispo de g7 é a peça em torno da qual gira a partida toda.',
+      piege:
+        'Não capture o peão d4 com a dama cedo demais: as brancas ganham dois tempos e seu rei ainda não rocou.',
+    },
+    catalane: {
+      nom: 'Abertura Catalã',
+      alias: 'catalã, abertura catalã',
+      idee: 'Um bispo em g2 olhando para d5 de ponta a ponta do tabuleiro. Pressão lenta, sem risco, e muito difícil de enfrentar sem um plano.',
+      structure:
+        'Um peão branco em d4, um peão preto em d5 muitas vezes trocado em c4, e uma grande diagonal branca aberta.',
+      planBlancs:
+        'Bg2, 0-0, Dc2 ou Da4 para recuperar c4, depois e4 ou pressão na coluna c e contra d5.',
+      planNoirs:
+        'Segurar c4 com ...b5 e ...Bb7, ou devolver o peão e jogar ...c5 para abrir a diagonal do próprio bispo.',
+      piege:
+        'Devolver o peão c4 sem conseguir ...c5 em troca deixa as pretas sem nenhum jogo por vinte lances.',
+    },
+    hollandaise: {
+      nom: 'Defesa Holandesa',
+      alias: 'holandesa, defesa holandesa',
+      idee: 'Jogar por ...e5 desde o primeiro lance e conseguir um ataque na ala do rei. O preço é conhecido: a casa e6 e a diagonal até o rei ficam enfraquecidas.',
+      structure:
+        'Peões pretos em f5 e e6 ou g6, um centro fechado, e uma coluna f que serve aos dois lados.',
+      planBlancs:
+        'g3 e Bg2 para explorar as casas claras, ou o Gambito Staunton e4 para abrir na hora.',
+      planNoirs:
+        '...Cf6, ...e6, ...Be7, 0-0, depois ...De8 e ...e5. O avanço e5 é a razão de ser da abertura.',
+      piege:
+        'Cuidado com Dh5+ e o bispo em g5 nos primeiros lances: o buraco em e6 e a diagonal h5-e8 são o defeito do primeiro lance.',
+    },
+    anglaise: {
+      nom: 'Abertura Inglesa',
+      alias: 'inglesa, abertura inglesa',
+      idee: 'Uma Siciliana invertida, com um tempo a mais. Controla-se d5 sem comprometer um único peão central.',
+      structure:
+        'Muito variável: ela transpõe para quase tudo. É a sua força, e o motivo de ser jogada por sistema mais do que por teoria.',
+      planBlancs:
+        'Cc3, g3, Bg2, Cf3, 0-0, depois o avanço d4 ou b4 conforme o que as pretas construíram.',
+      planNoirs:
+        '...e5 pela simetria, ...Cf6 e ...e6 para transpor para o Gambito da Dama, ou ...c5 para uma batalha na ala da dama.',
+      piege:
+        'Não jogue d4 cedo demais: transpor para o Gambito da Dama anula o sentido da abertura e leva você à teoria que a Inglesa evitava.',
+    },
+    reti: {
+      nom: 'Abertura Réti',
+      alias: 'réti, reti, abertura réti',
+      idee: 'Atacar o peão d5 de longe, sem pôr um único peão no centro. O centro se toma com peças, não com peões.',
+      structure:
+        'Nenhum peão branco no centro no começo, um bispo em g2, e uma pressão duradoura em d5 e c6.',
+      planBlancs:
+        'g3, Bg2, 0-0, b3 e Bb2: dois bispos nas grandes diagonais, depois d4 ou e4 quando a posição estiver madura.',
+      planNoirs:
+        'Segurar d5 com ...c6 e ...e6, ou capturar em c4 e jogar ...Bf5 para tirar o bispo antes de fechar.',
+      piege:
+        'Capturar em c4 e tentar manter o peão custa a ala da dama: as brancas jogam a4 e a estrutura preta se desfaz.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'O básico',

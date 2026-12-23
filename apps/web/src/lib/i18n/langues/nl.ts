@@ -4293,6 +4293,331 @@ export const nl: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Italiaanse opening',
+      alias: 'italiaanse opening, italiaans, italiaanse, giuoco piano',
+      idee: 'De meest directe ontwikkeling die er is: pion in het centrum, paard, loper, en de loper kijkt naar f7, het zwakste veld zolang de zwarte koning niet heeft gerokeerd.',
+      structure:
+        'Pionnen e4 tegen e5, een symmetrisch centrum dat dicht blijft tot iemand d4 of d5 speelt. Alles wordt beslist op het moment dat het opengaat.',
+      planBlancs:
+        'Rokeren, dan c3 en d4 voor een groot pionnencentrum. Lukt dat niet, dan de trage versie: d3, Pbd2, Pf1-g3 en een pionnenaanval op de koningsvleugel.',
+      planNoirs:
+        'Hetzelfde in spiegelbeeld, c6 en d5, of anders ...Pf6 richting het Tweepaardenspel, dat scherper is.',
+      piege:
+        'Speel nooit Dh5 in de hoop op het herdersmat: zwart verdedigt zich al ontwikkelend, en jij hebt drie zetten nodig om je dame thuis te krijgen.',
+    },
+    espagnole: {
+      nom: 'Spaanse opening',
+      alias: 'spaanse opening, spaans, spaanse, ruy lopez',
+      idee: 'De verdediger aanvallen in plaats van de pion: de loper op b5 slaat e5 niet, hij neutraliseert het paard dat hem dekt.',
+      structure:
+        'Centrum e4 tegen e5, door wit vaak weer gesloten met d3 en c3. Deze partijen duren lang zonder een enkele pionruil.',
+      planBlancs:
+        'c3, d3, Pbd2, dan de paardmanoeuvre naar f1 en g3 of e3. Je hergroepeert rustig en valt daarna aan op de koningsvleugel.',
+      planNoirs:
+        'a6 om de loper te verjagen, dan d6, Le7, 0-0, en de opmars ...b5 die ruimte wint op de damevleugel.',
+      piege:
+        'De ark van Noach: na a6, b5 en c4 sluiten de zwarte pionnen de witte loper op b3 in en winnen hem gewoon.',
+    },
+    'deux-cavaliers': {
+      nom: 'Tweepaardenspel',
+      alias: 'tweepaardenspel, fegatello',
+      idee: 'Zwart negeert de dreiging tegen f7 en ontwikkelt. Het is een gok op rekenwerk: de stelling wordt meteen scherp.',
+      structure:
+        'Een open centrum zodra d4 of d5 komt. In de eerste tien zetten tellen pionnen minder dan tijd.',
+      planBlancs:
+        'Pg5 om meteen op f7 te slaan, of het rustige d4. Het eerste leidt naar de Fegatello, het tweede naar een gewone partij.',
+      planNoirs: 'Na Pg5 is d5 het antwoord, en vooral niet met het paard terugslaan op d5.',
+      piege:
+        'De Fegatello: 4.Pg5 d5 5.exd5 Pxd5 verliest door 6.Pxf7 Kxf7 7.Df3+. De goede zet is 5…Pa5, die de loper verjaagt en alles behoudt.',
+    },
+    ecossaise: {
+      nom: 'Schotse opening',
+      alias: 'schotse opening, schots, schotse',
+      idee: 'Het centrum openen op zet drie, voordat zwart zich heeft geïnstalleerd. Niets uit je hoofd te leren: de stukken komen op logische velden.',
+      structure:
+        'Het centrum gaat meteen open. Witte en zwarte pionnen worden op d4 geruild, en twee kampen met vrije stukken blijven over.',
+      planBlancs:
+        'Met het paard terugslaan op d4, dan snel ontwikkelen en de open lijnen bezetten. De stellingen zijn eenvoudig en vallen zeldzaam.',
+      planNoirs:
+        '...Lc5 of ...Pf6 om het paard op d4 aan te vallen en dezelfde vrije ontwikkeling te krijgen.',
+      piege:
+        'Speel na 4…Lc5 niet automatisch Pxc6: zwart slaat terug met dxc6 en de loper op c5 wordt heel sterk op de diagonaal.',
+    },
+    'gambit-roi': {
+      nom: 'Koningsgambiet',
+      alias: 'koningsgambiet',
+      idee: 'Een pion geven om het hele centrum te nemen en de f-lijn naar de zwarte koning te openen. De meest romantische opening en de riskantste.',
+      structure:
+        'Open f-lijn voor wit, een pion meer voor zwart, en de diagonaal e1-h4 gevaarlijk kaal.',
+      planBlancs:
+        'Pf3, d4, Lc4 en aanvallen over de f-lijn voordat zwart de extra pion veiligstelt.',
+      planNoirs:
+        'De pion op het juiste moment teruggeven en op de witte koning richten: het veld g3 en de diagonaal naar e1 zijn de zwakke punten.',
+      piege:
+        'Speel na 2.f4 exf4 niet 3.Pf3 g5 4.h4 zonder te weten waar je toren heen gaat: de h-lijn gaat naar twee kanten open.',
+    },
+    petroff: {
+      nom: 'Russische verdediging',
+      alias: 'russische verdediging, russisch, petrov',
+      idee: 'Een aanval beantwoorden met een symmetrische aanval. De degelijkste opening tegen 1.e4, en die met de meeste remises.',
+      structure:
+        'Vaak een ruil van centrumpionnen en een bijna symmetrische stelling, waarin het kleinste voordeel op één lijn wordt uitgespeeld.',
+      planBlancs:
+        'Pxe5 en dan d4, of het rustige Pc3. Het voordeel is minimaal en het kost veel tijd om er iets mee te doen.',
+      planNoirs:
+        'Speel na 3.Pxe5 eerst d6 om het paard te verjagen voordat je op e4 slaat. Nooit meteen 3…Pxe4.',
+      piege:
+        '3.Pxe5 Pxe4 verliest materiaal door 4.De2: het zwarte paard staat aangevallen en de e-lijn keert zich ertegen.',
+    },
+    philidor: {
+      nom: 'Philidorverdediging',
+      alias: 'philidor, philidorverdediging',
+      idee: 'e5 vasthouden met een pion in plaats van met een stuk. Degelijk en bewust passief: later is een actief plan nodig.',
+      structure:
+        'Zwarte pionnen op e5 en d6, die de loper op f8 opsluiten. Wit heeft meer ruimte zonder er iets voor te geven.',
+      planBlancs:
+        'd4 om te openen, Pc3, Lc4, en van de ruimte profiteren terwijl zwart de loper op orde brengt.',
+      planNoirs:
+        'Pf6, Le7, 0-0, en dan ...c6 en ...d5 zoeken om los te komen. Zonder die opmars blijft de stelling krap.',
+      piege:
+        'Het mat van Légal: na 3…d6 4.Lc4 Lg4 5.h3 Lh5 geeft het paard op f3 slaan mat in drie weg. Pen geen paard dat je niet kunt vasthouden.',
+    },
+    sicilienne: {
+      nom: 'Siciliaanse verdediging',
+      alias: 'siciliaanse verdediging, siciliaans, siciliaanse',
+      idee: 'Vanaf de eerste zet de symmetrie weigeren. Zwart ruilt een vleugelpion voor een centrumpion en krijgt de c-lijn.',
+      structure:
+        'Na de ruil op d4 heeft wit een pion op e4 en de d-lijn; zwart de open c-lijn en een meerderheid in het centrum.',
+      planBlancs:
+        'Aanval op de koningsvleugel: f4, g4, en vaak lange rokade om de pionnen op te sturen. De race is het thema van de opening.',
+      planNoirs:
+        'De c-lijn naar de witte koning, de opmars ...b5, en een paard op c4 of d4. Tel de tempo’s voordat je verdedigt.',
+      piege:
+        'Sla de pion op b2 niet met de dame zonder te rekenen: ze raakt vaak ingesloten, en wit krijgt de aanval voor een pion.',
+    },
+    najdorf: {
+      nom: 'Siciliaanse Najdorf',
+      alias: 'najdorf',
+      idee: 'De zet a6 vóór al het andere: hij ontneemt de witte stukken het veld b5 en bereidt ...b5 en ...e5 voor zonder concessies.',
+      structure:
+        'Een open centrum, zwarte pionnen op d6 en e6 of e5, en een blijvend gat op d5 waar wit op mikt.',
+      planBlancs:
+        'Le3, f3, Dd2, lange rokade, dan g4 en h4. Of het klassieke Lg5, dat meteen aanvalt.',
+      planNoirs:
+        '...e5 of ...e6, ...b5, en de tegenaanval over de c-lijn. Het veld d5 verdedig je met stukken, niet met pionnen.',
+      piege:
+        'De Engelse aanval komt snel: laat je g4 en h4 toe zonder iets te doen, dan valt je gerokeerde koning in tien zetten.',
+    },
+    francaise: {
+      nom: 'Franse verdediging',
+      alias: 'franse verdediging, frans, franse',
+      idee: '...d5 voorbereiden om de volgende zet op e4 in te slaan, met een bekend nadeel op de koop toe: de loper op c8 blijft lang opgesloten.',
+      structure:
+        'Een pionnenketen e6-d5 tegen e4-d4, vaak geblokkeerd na e5. Wit heeft ruimte op de koningsvleugel, zwart de c-lijn en de basis d4 om aan te vallen.',
+      planBlancs:
+        'e5 om te sluiten, dan de koning aanvallen: f4, Pf3, en de stukken naar h5 en g5.',
+      planNoirs:
+        'Met ...c5 op de basis van de keten slaan, en een veld vinden voor de loper op c8: b7 na ...b6, of a6.',
+      piege:
+        'Laat na 2.d4 d5 3.Pc3 Pf6 4.e5 je paard op f6 niet zonder veld: het belandt op d7 en het zwarte spel stikt.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kannverdediging',
+      alias: 'caro-kann, caro kann, caro-kannverdediging',
+      idee: 'Het Frans zonder het gebrek: je bereidt ...d5 voor met de pion c6 in plaats van e6, en de loper op c8 houdt zijn diagonaal.',
+      structure:
+        'Vaak een zwarte pion op d5 geruild voor e4, een gezonde structuur zonder zwaktes. De eindspelen zijn goed voor zwart.',
+      planBlancs:
+        'De doorschuifvariant is e5 en de opmars c4; de ruilvariant is exd5 en een strijd om ruimte. Speel in beide gevallen snel, zodat zwart zich niet consolideert.',
+      planNoirs:
+        'De loper van c8 naar f5 of g4 brengen voordat je e6 speelt, netjes ontwikkelen en op het eindspel mikken.',
+      piege:
+        'Antwoord na 2.d4 d5 3.exd5 cxd5 4.Ld3 niet met Lg4: f3 verjaagt de loper en je verliest het tempo dat je net had gewonnen.',
+    },
+    scandinave: {
+      nom: 'Scandinavische verdediging',
+      alias: 'scandinavische verdediging, scandinavisch, scandinavische',
+      idee: 'De centrumpion meteen ruilen, ten koste van een vroege damezet die je accepteert. De makkelijkste verdediging om te leren tegen 1.e4.',
+      structure:
+        'Een witte pion op d4, geen zwarte pion in het centrum, en een actieve zwarte dame op a5 of d6.',
+      planBlancs:
+        'Pc3 om een tempo op de dame te winnen, dan d4, Pf3, Lc4 en de rokade: snellere ontwikkeling is het hele voordeel.',
+      planNoirs:
+        'De dame naar a5 of d6, waar ze niet meer wordt opgejaagd, dan Pf6, c6, Lf5, e6 en de rokade. Het plan is elke partij hetzelfde.',
+      piege:
+        'De dame na 3.Pc3 terug naar d8 geeft twee tempo’s weg. En gaat de dame naar a5, let dan op Ld2 gevolgd door Pd5.',
+    },
+    pirc: {
+      nom: 'Pircverdediging',
+      alias: 'pirc, pircverdediging',
+      idee: 'Wit het hele centrum laten nemen en er dan met ...e5 of ...c5 op inslaan zodra het te groot is om vast te houden.',
+      structure:
+        'Een groot wit centrum op e4-d4, een zwarte loper op g7 op de lange diagonaal, en een stevige zwarte koning.',
+      planBlancs:
+        'f4 en de Oostenrijkse aanval, of het rustige Le2 en 0-0. Het centrum vasthouden is de enige verplichting.',
+      planNoirs:
+        'Lg7, 0-0, dan ...c5 of ...e5, afhankelijk van wat wit heeft gespeeld. De loper op g7 moet uiteindelijk d4 zien.',
+      piege:
+        'Vergeet je op het centrum in te slaan, dan speelt wit e5 en staart je loper op g7 tot het einde naar zijn eigen paard.',
+    },
+    alekhine: {
+      nom: 'Aljechinverdediging',
+      alias: 'aljechin, aljechinverdediging, alekhine',
+      idee: 'e5 uitlokken zodat de witte pion een opmars doet die hij moet verdedigen, en hem dan lastigvallen met ...d6.',
+      structure:
+        'Ver opgerukte witte pionnen, vaak e5 en d4 of zelfs c4: veel ruimte, en net zoveel punten om vast te houden.',
+      planBlancs:
+        'De vier pionnen e5, d4, c4 en f4 als je van risico houdt; anders Pf3, Le2 en een rustige ruimtepartij.',
+      planNoirs:
+        '...d6 om e5 aan te vallen, ruilen, en de velden benutten die de witte pionnen achter zich hebben gelaten.',
+      piege:
+        'Het zwarte paard wordt in het begin drie keer achter elkaar verjaagd: tel zijn terugtrekvelden goed voordat je het inzet.',
+    },
+    'gambit-dame': {
+      nom: 'Damegambiet',
+      alias: 'damegambiet',
+      idee: 'Het is geen echt gambiet: slaat zwart op c4, dan wint wit de pion terug wanneer het wil met e3 of Da4.',
+      structure:
+        'Spanning in het centrum tussen c4 en d5. Alles hangt af van wie het eerst slaat, en waarmee.',
+      planBlancs:
+        'Pc3, Pf3, Lg5, e3: je ontwikkelt, houdt de spanning vast, en de minderheidsaanval op de damevleugel komt later.',
+      planNoirs:
+        'd5 vasthouden met e6 of c6, of op c4 slaan en het centrum teruggeven in ruil voor ontwikkeling.',
+      piege:
+        'De olifantenval: na Lg5 Pbd7 verliest Pxd5 een stuk door Pxd5 Lxd8 Lb4+. Sla geen “gepende” pion die niet gepend is.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Aangenomen damegambiet',
+      alias: 'aangenomen damegambiet',
+      idee: 'Het centrum meteen teruggeven om tijd te winnen en je stukken neer te zetten. Zwart houdt de pion niet, en daar gaat het ook niet om.',
+      structure:
+        'Witte pionnen op e3-d4 tegen een zwarte pion ergens op de c-lijn; wit heeft een beweeglijk centrum, zwart de c-lijn.',
+      planBlancs:
+        'e3 of e4, terugslaan op c4, en op het juiste moment d4-d5 doorstoten. De geïsoleerde pion die ontstaat is een wapen, geen gebrek.',
+      planNoirs:
+        '...e6, ...c5 en ...Pc6 om d4 aan te vallen. De loper op c8 komt naar buiten voordat hij wordt opgesloten.',
+      piege:
+        'Probeer de pion op c4 niet te houden met ...b5: wit speelt a4 en je structuur op de damevleugel stort in.',
+    },
+    slave: {
+      nom: 'Slavische verdediging',
+      alias: 'slavische verdediging, slavisch, slavische',
+      idee: 'd5 dekken met c6 in plaats van e6: de loper op c8 houdt zijn uitweg, en dat is het hele verschil met het gewone damegambiet.',
+      structure:
+        'Heel stevige pionnen op c6 en d5. Zwart heeft geen zwaktes, maar ook geen spel tot ...dxc4 of ...e6 komt.',
+      planBlancs: 'Pf3, Pc3, e3, dan Ld3 en 0-0; daarna zoek je e4 om het centrum te openen.',
+      planNoirs:
+        '...dxc4 gevolgd door ...Lf5 of ...b5, of het trage plan ...e6, ...Pbd7 en later ...dxc4.',
+      piege:
+        'De ruilval: na 3…c6 4.cxd5 cxd5 is de stelling volkomen symmetrisch en geeft ze wit niets. Ruil alleen zo als je remise wilt.',
+    },
+    londres: {
+      nom: 'Londens systeem',
+      alias: 'londens systeem, londen',
+      idee: 'De loper naar buiten brengen voordat je e3 speelt, om hem niet op te sluiten. Een systeem: dezelfde zes zetten, wat zwart ook speelt.',
+      structure:
+        'Witte pionnen op d4 en e3, een zwarte pion op d5, een gesloten centrum. De partij draait om het veld e5 en de koningsvleugel.',
+      planBlancs:
+        'e3, Ld3, Pbd2, c3, dan Pe5 en een langzame aanval op de zwarte koning. Niets uit je hoofd te leren, alles te begrijpen.',
+      planNoirs:
+        'Om e5 strijden met ...Pbd7 en ...c5, of de loper op f4 ruilen met ...Ld6. Is die loper weg, dan verliest het systeem zijn kracht.',
+      piege:
+        'Speel Ld3 niet voordat de loper op c8 naar buiten is: zwart antwoordt Lf5 en ruilt je beste aanvaller.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimzo-Indische verdediging',
+      alias: 'nimzo-indische verdediging, nimzo-indisch, nimzo-indische, nimzo',
+      idee: 'Het paard op c3 pennen om e4 te verhinderen. Zwart ruilt een loper voor een paard en krijgt de controle over de witte velden.',
+      structure:
+        'Vaak witte dubbelpionnen op de c-lijn na ...Lxc3: een zwakte tegenover het loperpaar. De hele partij begint bij die ruil.',
+      planBlancs:
+        'a3 om de ruil af te dwingen, of Dc2 om de dubbelpion te vermijden. Dan e4 tot elke prijs, en het loperpaar in een open stelling.',
+      planNoirs:
+        'e4 zo lang mogelijk verhinderen, de dubbelpionnen op de c-lijn vastleggen en ...c5, ...d6, ...Pc6 spelen.',
+      piege:
+        'Geef de loper op b4 niet voor niets weg: vertrekt hij zonder a3 te hebben uitgelokt of de pionnen te hebben verdubbeld, dan is zwart het loperpaar gratis kwijt.',
+    },
+    'est-indienne': {
+      nom: 'Koningsindische verdediging',
+      alias: 'koningsindische verdediging, koningsindisch, koningsindische',
+      idee: 'Wit het hele centrum laten nemen, achter de loper op g7 rokeren en dan alles opblazen met ...e5.',
+      structure:
+        'Een groot wit centrum, een pionnenketen, en een strijd van vleugels: wit op de damevleugel, zwart op de koningsvleugel.',
+      planBlancs:
+        'e4, Le2, 0-0, dan d5 en de opmars c5 op de damevleugel. Houd het centrum vast en maak je niet te vroeg zorgen over de zwarte aanval.',
+      planNoirs:
+        '...e5, dan ...f5, ...g4 en de pionnen op de witte koning af. De scherpste opening die er is tegen 1.d4.',
+      piege:
+        'Sluit het centrum met d5 en heb je geen ...f5 gespeeld, dan heeft je aanval geen munitie: de race is verloren voordat hij begint.',
+    },
+    grunfeld: {
+      nom: 'Grünfeldverdediging',
+      alias: 'grünfeld, grunfeld, grünfeldverdediging, grünfeld-indisch',
+      idee: 'Op het centrum inslaan nog voordat je rokeert. Zwart geeft het centrum weg om het met stukken aan te vallen: de hypermoderne opening bij uitstek.',
+      structure:
+        'Een groot wit pionnencentrum op c3-d4-e4 tegen een loper op g7 en de pion ...c5. Alles hangt af van hoe stevig dat centrum is.',
+      planBlancs:
+        'e4-d4-c3 opbouwen en oprukken: houdt het centrum stand, dan verplettert het. Le3, Pf3, Le2, 0-0.',
+      planNoirs: '...Lg7, ...c5, ...Pc6 en druk op d4. De hele partij draait om de loper op g7.',
+      piege:
+        'Sla de pion op d4 niet te vroeg met de dame: wit wint twee tempo’s en je koning heeft nog niet gerokeerd.',
+    },
+    catalane: {
+      nom: 'Catalaanse opening',
+      alias: 'catalaanse opening, catalaans, catalaanse',
+      idee: 'Een loper op g2 die dwars over het bord naar d5 kijkt. Langzame druk zonder risico, en heel lastig te bestrijden zonder plan.',
+      structure:
+        'Een witte pion op d4, een zwarte pion op d5 die vaak op c4 wordt geruild, en een open lange witte diagonaal.',
+      planBlancs:
+        'Lg2, 0-0, Dc2 of Da4 om c4 terug te winnen, dan e4 of druk over de c-lijn en tegen d5.',
+      planNoirs:
+        'c4 vasthouden met ...b5 en ...Lb7, of de pion teruggeven en ...c5 spelen om de diagonaal van je eigen loper te openen.',
+      piege:
+        'De pion op c4 teruggeven zonder er ...c5 voor te krijgen laat zwart twintig zetten lang zonder enig spel.',
+    },
+    hollandaise: {
+      nom: 'Hollandse verdediging',
+      alias: 'hollandse verdediging, hollands, hollandse',
+      idee: 'Vanaf de eerste zet op ...e5 spelen en een aanval op de koningsvleugel krijgen. De prijs is bekend: het veld e6 en de diagonaal naar de koning zijn verzwakt.',
+      structure:
+        'Zwarte pionnen op f5 en e6 of g6, een gesloten centrum, en een f-lijn die beide kanten dient.',
+      planBlancs:
+        'g3 en Lg2 om de witte velden te benutten, of het Stauntongambiet e4 om meteen te openen.',
+      planNoirs:
+        '...Pf6, ...e6, ...Le7, 0-0, dan ...De8 en ...e5. De opmars e5 is het hele punt van de opening.',
+      piege:
+        'Pas in de eerste zetten op voor Dh5+ en de loper op g5: het gat op e6 en de diagonaal h5-e8 zijn het gebrek van de eerste zet.',
+    },
+    anglaise: {
+      nom: 'Engelse opening',
+      alias: 'engelse opening, engels, engelse',
+      idee: 'Een Siciliaan met verwisselde kleuren en een extra tempo. Je krijgt controle over d5 zonder een enkele centrumpion vast te leggen.',
+      structure:
+        'Heel veelzijdig: hij gaat in bijna alles over. Dat is zijn kracht, en de reden dat je hem eerder als systeem dan volgens theorie speelt.',
+      planBlancs:
+        'Pc3, g3, Lg2, Pf3, 0-0, dan de opmars d4 of b4, afhankelijk van wat zwart heeft opgebouwd.',
+      planNoirs:
+        '...e5 voor de symmetrie, ...Pf6 en ...e6 om naar het damegambiet over te gaan, of ...c5 voor een strijd op de damevleugel.',
+      piege:
+        'Speel d4 niet te vroeg: overgaan naar het damegambiet haalt het nut uit de opening en brengt je in de theorie die het Engels vermeed.',
+    },
+    reti: {
+      nom: 'Rétiopening',
+      alias: 'réti, reti, rétiopening',
+      idee: 'De pion op d5 van een afstand aanvallen, zonder één pion in het centrum te zetten. Het centrum neem je met stukken, niet met pionnen.',
+      structure:
+        'In het begin geen witte pion in het centrum, een loper op g2, en blijvende druk op d5 en c6.',
+      planBlancs:
+        'g3, Lg2, 0-0, b3 en Lb2: twee lopers op de lange diagonalen, dan d4 of e4 zodra de stelling er rijp voor is.',
+      planNoirs:
+        'd5 vasthouden met ...c6 en ...e6, of op c4 slaan en ...Lf5 spelen om de loper naar buiten te brengen voordat je sluit.',
+      piege:
+        'Op c4 slaan en de pion proberen te houden kost de damevleugel: wit speelt a4 en de zwarte structuur valt uiteen.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'De basis',

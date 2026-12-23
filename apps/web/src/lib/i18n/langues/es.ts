@@ -4295,6 +4295,330 @@ export const es: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Apertura Italiana',
+      alias: 'italiana, apertura italiana, giuoco piano',
+      idee: 'El desarrollo más directo que existe: peón en el centro, caballo, alfil, y el alfil mira a f7, la casilla más débil mientras el rey negro no haya enrocado.',
+      structure:
+        'Peones e4 contra e5, un centro simétrico que sigue cerrado hasta que alguien juega d4 o d5. Todo se decide en el momento en que ese centro se abre.',
+      planBlancs:
+        'Enrocar, luego c3 y d4 para construir un gran centro de peones. Si no se puede, la versión lenta: d3, Cbd2, Cf1-g3 y un ataque de peones en el flanco de rey.',
+      planNoirs:
+        'Lo mismo en espejo, c6 y d5, o bien ...Cf6 hacia la Defensa de los Dos Caballos, más aguda.',
+      piege:
+        'No juegues nunca Dh5 esperando el mate del pastor: las negras se defienden desarrollándose, y tú gastas tres jugadas en devolver la dama a casa.',
+    },
+    espagnole: {
+      nom: 'Apertura Española',
+      alias: 'española, apertura española, ruy lópez',
+      idee: 'Atacar al defensor y no al peón: el alfil en b5 no toma e5, neutraliza al caballo que lo guarda.',
+      structure:
+        'Centro e4 contra e5, a menudo cerrado de nuevo por d3 y c3 del lado blanco. Estas partidas duran mucho tiempo sin un solo cambio de peones.',
+      planBlancs:
+        'c3, d3, Cbd2, y luego la maniobra del caballo hacia f1 y g3 o e3. Se recoloca despacio y después se ataca en el flanco de rey.',
+      planNoirs:
+        'a6 para echar al alfil, luego d6, Ae7, 0-0, y el avance ...b5 que gana espacio en el flanco de dama.',
+      piege:
+        'El Arca de Noé: tras a6, b5 y c4, los peones negros encierran al alfil blanco en b3 y lo ganan limpiamente.',
+    },
+    'deux-cavaliers': {
+      nom: 'Defensa de los Dos Caballos',
+      alias: 'defensa de los dos caballos, dos caballos, fegatello',
+      idee: 'Las negras ignoran la amenaza contra f7 y se desarrollan. Es una apuesta por el cálculo: la posición se vuelve aguda al instante.',
+      structure:
+        'Un centro abierto en cuanto llega d4 o d5. En las diez primeras jugadas, los peones cuentan menos que el tiempo.',
+      planBlancs:
+        'Cg5 para golpear f7 enseguida, o el tranquilo d4. Lo primero lleva al Fegatello, lo segundo a una partida normal.',
+      planNoirs: 'Tras Cg5, la respuesta es d5, y sobre todo no retomar en d5 con el caballo.',
+      piege:
+        'El Fegatello: 4.Cg5 d5 5.exd5 Cxd5 pierde por 6.Cxf7 Rxf7 7.Df3+. La jugada correcta es 5…Ca5, que echa al alfil y lo conserva todo.',
+    },
+    ecossaise: {
+      nom: 'Apertura Escocesa',
+      alias: 'escocesa, apertura escocesa',
+      idee: 'Abrir el centro en la jugada tres, antes de que las negras terminen de instalarse. Nada que memorizar: las piezas salen a casillas evidentes.',
+      structure:
+        'El centro se abre enseguida. Los peones blancos y negros se cambian en d4 y quedan dos bandos con piezas libres.',
+      planBlancs:
+        'Retomar en d4 con el caballo, luego desarrollarse rápido y ocupar las columnas abiertas. Las posiciones son sencillas y las trampas, raras.',
+      planNoirs: '...Ac5 o ...Cf6 para atacar el caballo de d4 y lograr el mismo desarrollo libre.',
+      piege:
+        'Tras 4…Ac5, no juegues Cxc6 por reflejo: las negras retoman con dxc6 y su alfil de c5 se vuelve muy fuerte en la diagonal.',
+    },
+    'gambit-roi': {
+      nom: 'Gambito de Rey',
+      alias: 'gambito de rey',
+      idee: 'Entregar un peón para tomar todo el centro y abrir la columna f hacia el rey negro. La más romántica de las aperturas y la más arriesgada.',
+      structure:
+        'Columna f abierta para las blancas, un peón de más para las negras, y la diagonal e1-h4 peligrosamente desnuda.',
+      planBlancs:
+        'Cf3, d4, Ac4 y atacar por la columna f antes de que las negras consoliden su peón de más.',
+      planNoirs:
+        'Devolver el peón en el momento justo y apuntar al rey blanco: la casilla g3 y la diagonal hacia e1 son los puntos débiles.',
+      piege:
+        'Tras 2.f4 exf4, no juegues 3.Cf3 g5 4.h4 sin saber adónde va tu torre: la columna h se abre en los dos sentidos.',
+    },
+    petroff: {
+      nom: 'Defensa Petrov',
+      alias: 'petrov, defensa petrov, defensa rusa',
+      idee: 'Responder a un ataque con un ataque simétrico. La apertura más sólida contra 1.e4, y la que lleva a más tablas.',
+      structure:
+        'A menudo un cambio de peones centrales y una posición casi simétrica, donde la menor ventaja se juega en una sola columna.',
+      planBlancs:
+        'Cxe5 y luego d4, o el tranquilo Cc3. La ventaja es mínima y lleva mucho tiempo trabajarla.',
+      planNoirs:
+        'Tras 3.Cxe5, jugar d6 para echar al caballo antes de tomar en e4. Nunca 3…Cxe4 enseguida.',
+      piege:
+        '3.Cxe5 Cxe4 pierde material por 4.De2: el caballo negro está atacado y la columna e se vuelve contra él.',
+    },
+    philidor: {
+      nom: 'Defensa Philidor',
+      alias: 'philidor, defensa philidor',
+      idee: 'Sostener e5 con un peón y no con una pieza. Sólida, y pasiva a propósito: más adelante hará falta un plan activo.',
+      structure:
+        'Peones negros en e5 y d6 que encierran al alfil de f8. Las blancas tienen más espacio sin dar nada a cambio.',
+      planBlancs:
+        'd4 para abrir, Cc3, Ac4, y aprovechar el espacio mientras las negras resuelven su alfil.',
+      planNoirs:
+        'Cf6, Ae7, 0-0, y luego buscar ...c6 y ...d5 para liberarse. Sin ese avance, la posición sigue apretada.',
+      piege:
+        'El mate de Légal: tras 3…d6 4.Ac4 Ag4 5.h3 Ah5, tomar el caballo de f3 regala mate en tres. No claves un caballo que no puedes retener.',
+    },
+    sicilienne: {
+      nom: 'Defensa Siciliana',
+      alias: 'siciliana, defensa siciliana',
+      idee: 'Rechazar la simetría desde la primera jugada. Las negras cambian un peón de flanco por uno central y consiguen la columna c.',
+      structure:
+        'Tras el cambio en d4, las blancas tienen un peón en e4 y la columna d; las negras, la columna c abierta y mayoría en el centro.',
+      planBlancs:
+        'Ataque en el flanco de rey: f4, g4, y a menudo enroque largo para lanzar los peones. La carrera es el tema de la apertura.',
+      planNoirs:
+        'La columna c hacia el rey blanco, el avance ...b5, y un caballo en c4 o d4. Cuenta los tiempos antes de defender.',
+      piege:
+        'No tomes el peón de b2 con la dama sin contar: suele quedar atrapada, y las blancas ganan el ataque por un peón.',
+    },
+    najdorf: {
+      nom: 'Siciliana Najdorf',
+      alias: 'najdorf',
+      idee: 'La jugada a6 antes que nada: quita la casilla b5 a las piezas blancas y prepara ...b5 y ...e5 sin concesiones.',
+      structure:
+        'Un centro abierto, peones negros en d6 y e6 o e5, y un agujero permanente en d5 al que apuntan las blancas.',
+      planBlancs:
+        'Ae3, f3, Dd2, enroque largo, y luego g4 y h4. O el clásico Ag5, que ataca de inmediato.',
+      planNoirs:
+        '...e5 o ...e6, ...b5, y el contraataque por la columna c. La casilla d5 se defiende con piezas, no con peones.',
+      piege:
+        'El Ataque Inglés llega rápido: si dejas llegar g4 y h4 sin hacer nada, tu rey enrocado cae en diez jugadas.',
+    },
+    francaise: {
+      nom: 'Defensa Francesa',
+      alias: 'francesa, defensa francesa',
+      idee: 'Preparar ...d5 para golpear e4 en la jugada siguiente, aceptando un defecto conocido: el alfil de c8 queda encerrado mucho tiempo.',
+      structure:
+        'Una cadena de peones e6-d5 contra e4-d4, a menudo bloqueada tras e5. Las blancas tienen espacio en el flanco de rey; las negras, la columna c y la base d4 que atacar.',
+      planBlancs: 'e5 para cerrar, y luego atacar al rey: f4, Cf3, y las piezas hacia h5 y g5.',
+      planNoirs:
+        'Golpear la base de la cadena con ...c5, y encontrar una casilla para el alfil de c8: b7 tras ...b6, o a6.',
+      piege:
+        'Tras 2.d4 d5 3.Cc3 Cf6 4.e5, no dejes tu caballo de f6 sin casilla: acaba en d7 y el juego negro se ahoga.',
+    },
+    'caro-kann': {
+      nom: 'Defensa Caro-Kann',
+      alias: 'caro-kann, caro kann, defensa caro-kann',
+      idee: 'La Francesa sin su defecto: se prepara ...d5 con el peón c6 en vez de e6, y el alfil de c8 conserva su diagonal.',
+      structure:
+        'A menudo un peón negro de d5 cambiado por e4, una estructura sana y sin debilidades. Los finales son buenos para las negras.',
+      planBlancs:
+        'El Avance es e5 y el empuje c4; el Cambio es exd5 y una batalla por el espacio. En ambos casos, juega rápido para que las negras no se consoliden.',
+      planNoirs:
+        'Sacar el alfil de c8 a f5 o g4 antes de jugar e6, desarrollarse con limpieza y apuntar al final.',
+      piege:
+        'Tras 2.d4 d5 3.exd5 cxd5 4.Ad3, no respondas Ag4: f3 echa al alfil y pierdes el tiempo que acababas de ganar.',
+    },
+    scandinave: {
+      nom: 'Defensa Escandinava',
+      alias: 'escandinava, defensa escandinava',
+      idee: 'Cambiar el peón central de inmediato, a costa de una salida temprana de la dama que se acepta. La defensa más fácil de aprender contra 1.e4.',
+      structure:
+        'Un peón blanco en d4, ningún peón negro en el centro, y una dama negra activa en a5 o d6.',
+      planBlancs:
+        'Cc3 para ganar un tiempo sobre la dama, luego d4, Cf3, Ac4 y el enroque: desarrollarse más rápido es toda la ventaja.',
+      planNoirs:
+        'La dama a a5 o d6, una casilla donde dejan de perseguirla, y luego Cf6, c6, Af5, e6 y el enroque. El plan es el mismo en cada partida.',
+      piege:
+        'La dama de vuelta a d8 tras 3.Cc3 regala dos tiempos. Y si la dama va a a5, cuidado con Ad2 seguido de Cd5.',
+    },
+    pirc: {
+      nom: 'Defensa Pirc',
+      alias: 'pirc, defensa pirc',
+      idee: 'Dejar que las blancas tomen todo el centro, y golpearlo con ...e5 o ...c5 cuando sea demasiado grande para sostenerlo.',
+      structure:
+        'Un gran centro blanco en e4-d4, un alfil negro en g7 en la gran diagonal, y un rey negro sólido.',
+      planBlancs:
+        'f4 y el Ataque Austríaco, o el tranquilo Ae2 y 0-0. Sostener el centro es la única obligación.',
+      planNoirs:
+        'Ag7, 0-0, y luego ...c5 o ...e5 según lo que hayan jugado las blancas. El alfil de g7 tiene que acabar viendo d4.',
+      piege:
+        'Si olvidas golpear el centro, las blancas juegan e5 y tu alfil de g7 se queda mirando a su propio caballo hasta el final.',
+    },
+    alekhine: {
+      nom: 'Defensa Alekhine',
+      alias: 'alekhine, defensa alekhine',
+      idee: 'Provocar e5 para que el peón blanco haga un avance que tendrá que defender, y luego hostigarlo con ...d6.',
+      structure:
+        'Peones blancos muy avanzados, a menudo e5 y d4 o incluso c4: mucho espacio, y otros tantos puntos que sostener.',
+      planBlancs:
+        'Los Cuatro Peones, e5, d4, c4 y f4, si te gusta el riesgo; si no, Cf3, Ae2 y una partida tranquila de espacio.',
+      planNoirs:
+        '...d6 para atacar e5, cambiar, y aprovechar las casillas que los peones blancos han dejado atrás.',
+      piege:
+        'Al principio echan al caballo negro tres veces seguidas: cuenta bien sus casillas de retirada antes de lanzarlo.',
+    },
+    'gambit-dame': {
+      nom: 'Gambito de Dama',
+      alias: 'gambito de dama',
+      idee: 'No es un gambito de verdad: si las negras toman en c4, las blancas recuperan el peón cuando quieran con e3 o Da4.',
+      structure:
+        'Tensión en el centro entre c4 y d5. Todo depende de quién toma primero, y con qué.',
+      planBlancs:
+        'Cc3, Cf3, Ag5, e3: te desarrollas, mantienes la tensión, y el ataque de minorías en el flanco de dama llega después.',
+      planNoirs:
+        'Sostener d5 con e6 o c6, o tomar en c4 y devolver el centro a cambio de desarrollo.',
+      piege:
+        'La trampa del Elefante: tras Ag5 Cbd7, tomar Cxd5 pierde una pieza por Cxd5 Axd8 Ab4+. No tomes un peón «clavado» que no lo está.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambito de Dama Aceptado',
+      alias: 'gambito de dama aceptado',
+      idee: 'Devolver el centro enseguida para ganar tiempo y colocar las piezas. Las negras no conservarán el peón, y no se trata de eso.',
+      structure:
+        'Peones blancos en e3-d4 contra un peón negro en algún punto de la columna c; las blancas tienen un centro móvil, las negras la columna c.',
+      planBlancs:
+        'e3 o e4, retomar en c4, y empujar d4-d5 en el momento justo. El peón aislado que resulta es un arma, no un defecto.',
+      planNoirs:
+        '...e6, ...c5 y ...Cc6 para atacar d4. El alfil de c8 sale antes de quedar encerrado.',
+      piege:
+        'No intentes conservar el peón de c4 con ...b5: las blancas juegan a4 y tu estructura del flanco de dama se derrumba.',
+    },
+    slave: {
+      nom: 'Defensa Eslava',
+      alias: 'eslava, defensa eslava',
+      idee: 'Defender d5 con c6 en vez de e6: el alfil de c8 conserva su salida, y esa es toda la diferencia con el Gambito de Dama normal.',
+      structure:
+        'Peones muy sólidos en c6 y d5. Las negras no tienen debilidades, ni tampoco juego hasta que llega ...dxc4 o ...e6.',
+      planBlancs: 'Cf3, Cc3, e3, luego Ad3 y 0-0; después se busca e4 para abrir el centro.',
+      planNoirs:
+        '...dxc4 seguido de ...Af5 o ...b5, o el plan lento ...e6, ...Cbd7 y ...dxc4 más tarde.',
+      piege:
+        'La trampa del Cambio: tras 3…c6 4.cxd5 cxd5 la posición es estrictamente simétrica y no da nada a las blancas. Haz ese cambio solo si quieres tablas.',
+    },
+    londres: {
+      nom: 'Sistema Londres',
+      alias: 'sistema londres, londres',
+      idee: 'Sacar el alfil antes de jugar e3, para no encerrarlo. Un sistema: las mismas seis jugadas, jueguen lo que jueguen las negras.',
+      structure:
+        'Peones blancos en d4 y e3, un peón negro en d5, un centro cerrado. La partida se juega en la casilla e5 y en el flanco de rey.',
+      planBlancs:
+        'e3, Ad3, Cbd2, c3, y luego Ce5 y un ataque lento contra el rey negro. Nada que memorizar, todo que entender.',
+      planNoirs:
+        'Disputar e5 con ...Cbd7 y ...c5, o cambiar el alfil de f4 con ...Ad6. Sin ese alfil, el sistema pierde su mordiente.',
+      piege:
+        'No juegues Ad3 antes de que salga el alfil de c8: las negras responden Af5 y cambian tu mejor atacante.',
+    },
+    'nimzo-indienne': {
+      nom: 'Defensa Nimzoindia',
+      alias: 'nimzoindia, defensa nimzoindia, nimzo',
+      idee: 'Clavar el caballo de c3 para impedir e4. Las negras cambian un alfil por un caballo y consiguen el control de las casillas claras.',
+      structure:
+        'A menudo peones blancos doblados en c tras ...Axc3: una debilidad contra la pareja de alfiles. Toda la partida nace de ese cambio.',
+      planBlancs:
+        'a3 para forzar el cambio, o Dc2 para evitarlo. Después e4 cueste lo que cueste, y la pareja de alfiles en posición abierta.',
+      planNoirs:
+        'Impedir e4 el mayor tiempo posible, fijar los peones doblados de c y jugar ...c5, ...d6, ...Cc6.',
+      piege:
+        'No regales el alfil de b4: si se va sin haber provocado a3 ni doblado los peones, las negras han perdido la pareja gratis.',
+    },
+    'est-indienne': {
+      nom: 'Defensa India de Rey',
+      alias: 'india de rey, defensa india de rey',
+      idee: 'Dejar que las blancas tomen todo el centro, enrocar detrás del alfil de g7, y luego hacerlo saltar todo con ...e5.',
+      structure:
+        'Un gran centro blanco, una cadena de peones, y una batalla de flancos: las blancas en el de dama, las negras en el de rey.',
+      planBlancs:
+        'e4, Ae2, 0-0, luego d5 y el avance c5 en el flanco de dama. Sostén el centro y no te preocupes demasiado pronto por el ataque negro.',
+      planNoirs:
+        '...e5, luego ...f5, ...g4 y los peones contra el rey blanco. La apertura más aguda que hay contra 1.d4.',
+      piege:
+        'Si el centro se cierra con d5 y no has jugado ...f5, tu ataque no tiene munición: la carrera está perdida antes de empezar.',
+    },
+    grunfeld: {
+      nom: 'Defensa Grünfeld',
+      alias: 'grünfeld, grunfeld, defensa grünfeld',
+      idee: 'Golpear el centro incluso antes de enrocar. Las negras ceden el centro para atacarlo con piezas: la apertura hipermoderna por excelencia.',
+      structure:
+        'Un gran centro de peones blancos en c3-d4-e4 contra un alfil en g7 y el peón ...c5. Todo gira en torno a la solidez de ese centro.',
+      planBlancs:
+        'Construir e4-d4-c3 y avanzar: si el centro aguanta, aplasta. Ae3, Cf3, Ae2, 0-0.',
+      planNoirs:
+        '...Ag7, ...c5, ...Cc6 y presión sobre d4. El alfil de g7 es la pieza de la que trata toda la partida.',
+      piege:
+        'No tomes el peón de d4 con la dama demasiado pronto: las blancas ganan dos tiempos y tu rey aún no ha enrocado.',
+    },
+    catalane: {
+      nom: 'Apertura Catalana',
+      alias: 'catalana, apertura catalana',
+      idee: 'Un alfil en g2 que mira a d5 de punta a punta del tablero. Una presión lenta, sin riesgo, y muy difícil de afrontar sin un plan.',
+      structure:
+        'Un peón blanco en d4, un peón negro de d5 a menudo cambiado en c4, y una gran diagonal blanca abierta.',
+      planBlancs:
+        'Ag2, 0-0, Dc2 o Da4 para recuperar c4, y luego e4 o presión en la columna c y contra d5.',
+      planNoirs:
+        'Sostener c4 con ...b5 y ...Ab7, o devolver el peón y jugar ...c5 para abrir la diagonal del propio alfil.',
+      piege:
+        'Devolver el peón de c4 sin conseguir ...c5 a cambio deja a las negras sin ningún juego durante veinte jugadas.',
+    },
+    hollandaise: {
+      nom: 'Defensa Holandesa',
+      alias: 'holandesa, defensa holandesa',
+      idee: 'Jugar por ...e5 desde la primera jugada y conseguir un ataque en el flanco de rey. El precio es conocido: la casilla e6 y la diagonal hacia el rey quedan debilitadas.',
+      structure:
+        'Peones negros en f5 y e6 o g6, un centro cerrado, y una columna f que sirve a los dos bandos.',
+      planBlancs:
+        'g3 y Ag2 para aprovechar las casillas claras, o el Gambito Staunton e4 para abrir de inmediato.',
+      planNoirs:
+        '...Cf6, ...e6, ...Ae7, 0-0, luego ...De8 y ...e5. El avance e5 es la razón de ser de la apertura.',
+      piege:
+        'Cuidado con Dh5+ y el alfil en g5 en las primeras jugadas: el agujero de e6 y la diagonal h5-e8 son el defecto de la primera jugada.',
+    },
+    anglaise: {
+      nom: 'Apertura Inglesa',
+      alias: 'inglesa, apertura inglesa',
+      idee: 'Una Siciliana al revés, con un tiempo de más. Se controla d5 sin comprometer un solo peón central.',
+      structure:
+        'Muy variable: transpone a casi todo. Es su fuerza, y la razón por la que se juega por sistema más que por teoría.',
+      planBlancs:
+        'Cc3, g3, Ag2, Cf3, 0-0, y luego el avance d4 o b4 según lo que hayan construido las negras.',
+      planNoirs:
+        '...e5 por simetría, ...Cf6 y ...e6 para transponer al Gambito de Dama, o ...c5 para una batalla en el flanco de dama.',
+      piege:
+        'No juegues d4 demasiado pronto: transponer al Gambito de Dama anula el interés de la apertura y te lleva a la teoría que la Inglesa evitaba.',
+    },
+    reti: {
+      nom: 'Apertura Réti',
+      alias: 'réti, reti, apertura réti',
+      idee: 'Atacar el peón de d5 a distancia, sin poner un solo peón en el centro. El centro se toma con piezas, no con peones.',
+      structure:
+        'Ningún peón blanco en el centro al principio, un alfil en g2, y una presión duradera sobre d5 y c6.',
+      planBlancs:
+        'g3, Ag2, 0-0, b3 y Ab2: dos alfiles en las grandes diagonales, y luego d4 o e4 cuando la posición esté madura.',
+      planNoirs:
+        'Sostener d5 con ...c6 y ...e6, o tomar en c4 y jugar ...Af5 para sacar el alfil antes de cerrar.',
+      piege:
+        'Tomar en c4 e intentar conservar el peón cuesta el flanco de dama: las blancas juegan a4 y la estructura negra se deshace.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'Las bases',

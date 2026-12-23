@@ -4246,6 +4246,330 @@ export const pl: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Partia włoska',
+      alias: 'partia włoska, włoska, włoskiej, włoską, giuoco piano',
+      idee: 'Najbardziej bezpośredni rozwój, jaki istnieje: pion w centrum, skoczek, goniec, a goniec patrzy na f7, najsłabsze pole, dopóki czarny król nie zrobił roszady.',
+      structure:
+        'Piony e4 przeciw e5, symetryczne centrum, które pozostaje zamknięte, dopóki ktoś nie zagra d4 lub d5. Wszystko rozstrzyga się w chwili, gdy się otworzy.',
+      planBlancs:
+        'Roszada, potem c3 i d4, by zbudować wielkie centrum pionowe. Jeśli się nie da, wersja powolna: d3, Sbd2, Sf1-g3 i atak pionami na skrzydle królewskim.',
+      planNoirs:
+        'To samo w lustrze, c6 i d5, albo ...Sf6 w stronę obrony dwóch skoczków, ostrzejszej.',
+      piege:
+        'Nigdy nie graj Hh5 w nadziei na mata szewskiego: czarne bronią się, rozwijając figury, a ty tracisz trzy ruchy na powrót hetmana do domu.',
+    },
+    espagnole: {
+      nom: 'Partia hiszpańska',
+      alias: 'partia hiszpańska, hiszpańska, hiszpańskiej, hiszpańską, ruy lopez',
+      idee: 'Atakować obrońcę, a nie piona: goniec na b5 nie bije e5, tylko neutralizuje skoczka, który go broni.',
+      structure:
+        'Centrum e4 przeciw e5, po stronie białych często znów zamykane przez d3 i c3. Te partie długo trwają bez ani jednej wymiany pionów.',
+      planBlancs:
+        'c3, d3, Sbd2, potem manewr skoczka na f1 i g3 lub e3. Przegrupowanie powoli, a potem atak na skrzydle królewskim.',
+      planNoirs:
+        'a6, by przegonić gońca, potem d6, Ge7, 0-0 i pchnięcie ...b5, które zdobywa przestrzeń na skrzydle hetmańskim.',
+      piege:
+        'Arka Noego: po a6, b5 i c4 czarne piony zamykają białego gońca na b3 i po prostu go zdobywają.',
+    },
+    'deux-cavaliers': {
+      nom: 'Obrona dwóch skoczków',
+      alias: 'obrona dwóch skoczków, obrony dwóch skoczków, fegatello',
+      idee: 'Czarne ignorują groźbę na f7 i rozwijają się. To zakład o liczenie: pozycja od razu robi się ostra.',
+      structure:
+        'Otwarte centrum, gdy tylko pojawi się d4 lub d5. W pierwszych dziesięciu ruchach piony liczą się mniej niż czas.',
+      planBlancs:
+        'Sg5, by od razu uderzyć na f7, albo spokojne d4. Pierwsze prowadzi do Fegatello, drugie do zwykłej partii.',
+      planNoirs:
+        'Po Sg5 odpowiedzią jest d5, a przede wszystkim nie wolno odbijać na d5 skoczkiem.',
+      piege:
+        'Fegatello: 4.Sg5 d5 5.exd5 Sxd5 przegrywa po 6.Sxf7 Kxf7 7.Hf3+. Właściwy ruch to 5…Sa5, który przegania gońca i zachowuje wszystko.',
+    },
+    ecossaise: {
+      nom: 'Partia szkocka',
+      alias: 'partia szkocka, szkocka, szkockiej, szkocką',
+      idee: 'Otworzyć centrum w trzecim ruchu, zanim czarne skończą się urządzać. Nic do wkuwania: figury wychodzą na oczywiste pola.',
+      structure:
+        'Centrum otwiera się od razu. Białe i czarne piony wymieniają się na d4 i zostają dwa obozy ze swobodnymi figurami.',
+      planBlancs:
+        'Odbić na d4 skoczkiem, potem szybko się rozwinąć i zająć otwarte kolumny. Pozycje są proste, a pułapki rzadkie.',
+      planNoirs:
+        '...Gc5 lub ...Sf6, by zaatakować skoczka na d4 i uzyskać taki sam swobodny rozwój.',
+      piege:
+        'Po 4…Gc5 nie graj odruchowo Sxc6: czarne odbijają dxc6, a ich goniec na c5 staje się na przekątnej bardzo silny.',
+    },
+    'gambit-roi': {
+      nom: 'Gambit królewski',
+      alias: 'gambit królewski, gambitu królewskiego',
+      idee: 'Oddać piona, by zająć całe centrum i otworzyć kolumnę f w stronę czarnego króla. Najbardziej romantyczne z otwarć i najbardziej ryzykowne.',
+      structure:
+        'Otwarta kolumna f dla białych, dodatkowy pion dla czarnych i niebezpiecznie odsłonięta przekątna e1-h4.',
+      planBlancs: 'Sf3, d4, Gc4 i atak kolumną f, zanim czarne umocnią dodatkowego piona.',
+      planNoirs:
+        'Oddać piona we właściwej chwili i celować w białego króla: pole g3 i przekątna do e1 to słabe punkty.',
+      piege:
+        'Po 2.f4 exf4 nie graj 3.Sf3 g5 4.h4, nie wiedząc, dokąd pójdzie wieża: kolumna h otwiera się w obie strony.',
+    },
+    petroff: {
+      nom: 'Obrona rosyjska',
+      alias: 'obrona rosyjska, rosyjska, rosyjskiej, pietrow',
+      idee: 'Odpowiedzieć na atak symetrycznym atakiem. Najsolidniejsze otwarcie przeciw 1.e4 i to, które daje najwięcej remisów.',
+      structure:
+        'Często wymiana pionów centralnych i prawie symetryczna pozycja, w której najmniejsza przewaga rozgrywa się w jednej kolumnie.',
+      planBlancs:
+        'Sxe5, a potem d4, albo spokojne Sc3. Przewaga jest minimalna i wymaga dużo czasu.',
+      planNoirs:
+        'Po 3.Sxe5 zagraj d6, by przegonić skoczka, zanim zbijesz na e4. Nigdy od razu 3…Sxe4.',
+      piege:
+        '3.Sxe5 Sxe4 traci materiał po 4.He2: czarny skoczek jest atakowany, a kolumna e obraca się przeciw niemu.',
+    },
+    philidor: {
+      nom: 'Obrona Philidora',
+      alias: 'obrona philidora, philidor, philidora',
+      idee: 'Trzymać e5 pionem, a nie figurą. Solidna i celowo bierna: później potrzebny będzie aktywny plan.',
+      structure:
+        'Czarne piony na e5 i d6 zamykają gońca na f8. Białe mają więcej przestrzeni i nic za nią nie oddają.',
+      planBlancs:
+        'd4, by otworzyć, Sc3, Gc4, i korzystać z przestrzeni, gdy czarne radzą sobie z gońcem.',
+      planNoirs:
+        'Sf6, Ge7, 0-0, potem szukać ...c6 i ...d5, by się uwolnić. Bez tego pchnięcia pozycja pozostaje ciasna.',
+      piege:
+        'Mat Légala: po 3…d6 4.Gc4 Gg4 5.h3 Gh5 zbicie skoczka na f3 daje mata w trzech. Nie wiąż skoczka, którego nie zdołasz utrzymać.',
+    },
+    sicilienne: {
+      nom: 'Obrona sycylijska',
+      alias: 'obrona sycylijska, sycylijska, sycylijskiej, sycylijską',
+      idee: 'Odrzucić symetrię od pierwszego ruchu. Czarne wymieniają piona skrzydłowego na centralnego i dostają kolumnę c.',
+      structure:
+        'Po wymianie na d4 białe mają piona na e4 i kolumnę d; czarne otwartą kolumnę c i większość w centrum.',
+      planBlancs:
+        'Atak na skrzydle królewskim: f4, g4 i często długa roszada, by rzucić piony naprzód. Tematem otwarcia jest wyścig.',
+      planNoirs:
+        'Kolumna c w stronę białego króla, pchnięcie ...b5 i skoczek na c4 lub d4. Policz tempa, zanim zaczniesz się bronić.',
+      piege:
+        'Nie bij hetmanem piona na b2 bez liczenia: często zostaje złapany, a białe zyskują atak za piona.',
+    },
+    najdorf: {
+      nom: 'Sycylijska, wariant Najdorfa',
+      alias: 'najdorf, najdorfa, wariant najdorfa',
+      idee: 'Ruch a6 przed wszystkim innym: odbiera białym figurom pole b5 i przygotowuje ...b5 oraz ...e5 bez ustępstw.',
+      structure:
+        'Otwarte centrum, czarne piony na d6 i e6 lub e5 oraz trwała dziura na d5, w którą celują białe.',
+      planBlancs:
+        'Ge3, f3, Hd2, długa roszada, potem g4 i h4. Albo klasyczne Gg5, które atakuje od razu.',
+      planNoirs:
+        '...e5 lub ...e6, ...b5 i kontratak kolumną c. Pola d5 broni się figurami, a nie pionami.',
+      piege:
+        'Atak angielski nadchodzi szybko: jeśli bezczynnie dopuścisz g4 i h4, twój król po roszadzie padnie w dziesięć ruchów.',
+    },
+    francaise: {
+      nom: 'Obrona francuska',
+      alias: 'obrona francuska, francuska, francuskiej, francuską',
+      idee: 'Przygotować ...d5, by w następnym ruchu uderzyć na e4, godząc się na znaną wadę: goniec z c8 długo pozostaje zamknięty.',
+      structure:
+        'Łańcuch pionów e6-d5 przeciw e4-d4, po e5 często zablokowany. Białe mają przestrzeń na skrzydle królewskim, czarne kolumnę c i podstawę d4 do atakowania.',
+      planBlancs: 'e5, by zamknąć, potem atak na króla: f4, Sf3 i figury w stronę h5 i g5.',
+      planNoirs:
+        'Uderzyć w podstawę łańcucha przez ...c5 i znaleźć pole dla gońca z c8: b7 po ...b6 albo a6.',
+      piege:
+        'Po 2.d4 d5 3.Sc3 Sf6 4.e5 nie zostawiaj skoczka z f6 bez pola: trafi na d7, a gra czarnych się udusi.',
+    },
+    'caro-kann': {
+      nom: 'Obrona Caro-Kann',
+      alias: 'caro-kann, caro kann, obrona caro-kann',
+      idee: 'Francuska bez wady: ...d5 przygotowuje się pionem c6 zamiast e6, a goniec z c8 zachowuje przekątną.',
+      structure:
+        'Często czarny pion z d5 wymieniony na e4, zdrowa struktura bez słabości. Końcówki są dobre dla czarnych.',
+      planBlancs:
+        'Wariant posunięcia to e5 i pchnięcie c4; wariant wymienny to exd5 i walka o przestrzeń. W obu graj szybko, by czarne się nie umocniły.',
+      planNoirs:
+        'Wyprowadzić gońca z c8 na f5 lub g4 przed zagraniem e6, rozwinąć się porządnie i celować w końcówkę.',
+      piege:
+        'Po 2.d4 d5 3.exd5 cxd5 4.Gd3 nie odpowiadaj Gg4: f3 przegania gońca i tracisz dopiero co zyskane tempo.',
+    },
+    scandinave: {
+      nom: 'Obrona skandynawska',
+      alias: 'obrona skandynawska, skandynawska, skandynawskiej, skandynawską',
+      idee: 'Od razu wymienić piona centralnego kosztem wczesnego wyjścia hetmana, na które się godzimy. Najłatwiejsza do nauczenia obrona przeciw 1.e4.',
+      structure:
+        'Biały pion na d4, żadnego czarnego piona w centrum i aktywny czarny hetman na a5 lub d6.',
+      planBlancs:
+        'Sc3 z tempem na hetmanie, potem d4, Sf3, Gc4 i roszada: cała przewaga to szybszy rozwój.',
+      planNoirs:
+        'Hetman na a5 lub d6, gdzie przestają go gonić, potem Sf6, c6, Gf5, e6 i roszada. Plan jest w każdej partii ten sam.',
+      piege:
+        'Powrót hetmana na d8 po 3.Sc3 oddaje za darmo dwa tempa. A jeśli hetman idzie na a5, uważaj na Gd2 z następnym Sd5.',
+    },
+    pirc: {
+      nom: 'Obrona Pirca',
+      alias: 'obrona pirca, pirc, pirca',
+      idee: 'Pozwolić białym zająć całe centrum, a potem uderzyć w nie przez ...e5 lub ...c5, gdy będzie za duże, by je utrzymać.',
+      structure:
+        'Wielkie białe centrum na e4-d4, czarny goniec na g7 na długiej przekątnej i solidny czarny król.',
+      planBlancs:
+        'f4 i atak austriacki albo spokojne Ge2 i 0-0. Utrzymanie centrum to jedyny obowiązek.',
+      planNoirs:
+        'Gg7, 0-0, potem ...c5 lub ...e5, zależnie od tego, co zagrały białe. Goniec z g7 musi w końcu zobaczyć d4.',
+      piege:
+        'Jeśli zapomnisz uderzyć w centrum, białe zagrają e5, a twój goniec z g7 do końca będzie się wpatrywał we własnego skoczka.',
+    },
+    alekhine: {
+      nom: 'Obrona Alechina',
+      alias: 'obrona alechina, alechin, alechina, alekhine',
+      idee: 'Sprowokować e5, by biały pion poszedł naprzód i musiał być broniony, a potem nękać go przez ...d6.',
+      structure:
+        'Bardzo wysunięte białe piony, często e5 i d4, a nawet c4: dużo przestrzeni i tyle samo punktów do utrzymania.',
+      planBlancs:
+        'Cztery piony e5, d4, c4 i f4, jeśli lubisz ryzyko; w przeciwnym razie Sf3, Ge2 i spokojna gra na przestrzeń.',
+      planNoirs:
+        '...d6, by zaatakować e5, wymienić i wykorzystać pola, które białe piony zostawiły za sobą.',
+      piege:
+        'Czarny skoczek jest na początku przeganiany trzy razy z rzędu: policz dokładnie jego pola odwrotu, zanim go wyślesz.',
+    },
+    'gambit-dame': {
+      nom: 'Gambit hetmański',
+      alias: 'gambit hetmański, gambitu hetmańskiego, gambicie hetmańskim',
+      idee: 'To nie jest prawdziwy gambit: jeśli czarne zbiją na c4, białe odzyskają piona, kiedy zechcą, przez e3 lub Ha4.',
+      structure:
+        'Napięcie w centrum między c4 i d5. Wszystko zależy od tego, kto zbije pierwszy i czym.',
+      planBlancs:
+        'Sc3, Sf3, Gg5, e3: rozwijasz się, utrzymujesz napięcie, a atak mniejszościowy na skrzydle hetmańskim przyjdzie później.',
+      planNoirs: 'Trzymać d5 przez e6 lub c6 albo zbić na c4 i oddać centrum w zamian za rozwój.',
+      piege:
+        'Pułapka słonia: po Gg5 Sbd7 bicie Sxd5 traci figurę po Sxd5 Gxd8 Gb4+. Nie bij „związanego” piona, który nie jest związany.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Przyjęty gambit hetmański',
+      alias: 'przyjęty gambit hetmański, przyjętego gambitu hetmańskiego',
+      idee: 'Od razu oddać centrum, by zyskać czas i ustawić figury. Czarne nie zatrzymają piona i nie o to chodzi.',
+      structure:
+        'Białe piony na e3-d4 przeciw czarnemu pionowi gdzieś w kolumnie c; białe mają ruchome centrum, czarne kolumnę c.',
+      planBlancs:
+        'e3 lub e4, odbić na c4 i pchnąć d4-d5 we właściwej chwili. Powstały izolowany pion to broń, a nie wada.',
+      planNoirs:
+        '...e6, ...c5 i ...Sc6, by atakować d4. Goniec z c8 wychodzi, zanim zostanie zamknięty.',
+      piege:
+        'Nie próbuj zatrzymać piona c4 przez ...b5: białe zagrają a4 i twoja struktura na skrzydle hetmańskim się zawali.',
+    },
+    slave: {
+      nom: 'Obrona słowiańska',
+      alias: 'obrona słowiańska, słowiańska, słowiańskiej, słowiańską',
+      idee: 'Bronić d5 pionem c6 zamiast e6: goniec z c8 zachowuje wyjście i to cała różnica względem zwykłego gambitu hetmańskiego.',
+      structure:
+        'Bardzo solidne piony na c6 i d5. Czarne nie mają słabości, ale też żadnej gry, dopóki nie padnie ...dxc4 lub ...e6.',
+      planBlancs: 'Sf3, Sc3, e3, potem Gd3 i 0-0; później szuka się e4, by otworzyć centrum.',
+      planNoirs:
+        '...dxc4, a po nim ...Gf5 lub ...b5, albo powolny plan ...e6, ...Sbd7 i późniejsze ...dxc4.',
+      piege:
+        'Pułapka wymiany: po 3…c6 4.cxd5 cxd5 pozycja jest całkowicie symetryczna i nic białym nie daje. Wymieniaj tak tylko wtedy, gdy chcesz remisu.',
+    },
+    londres: {
+      nom: 'System londyński',
+      alias: 'system londyński, londyński, systemu londyńskiego',
+      idee: 'Wyprowadzić gońca przed zagraniem e3, żeby go nie zamknąć. System: te same sześć ruchów bez względu na grę czarnych.',
+      structure:
+        'Białe piony na d4 i e3, czarny pion na d5, zamknięte centrum. Gra toczy się o pole e5 i na skrzydle królewskim.',
+      planBlancs:
+        'e3, Gd3, Sbd2, c3, potem Se5 i powolny atak na czarnego króla. Nic do wkuwania, wszystko do zrozumienia.',
+      planNoirs:
+        'Walczyć o e5 przez ...Sbd7 i ...c5 albo wymienić gońca z f4 przez ...Gd6. Bez tego gońca system traci pazur.',
+      piege:
+        'Nie graj Gd3, zanim wyjdzie goniec z c8: czarne odpowiedzą Gf5 i wymienią twojego najlepszego atakującego.',
+    },
+    'nimzo-indienne': {
+      nom: 'Obrona Nimzowitscha',
+      alias: 'obrona nimzowitscha, nimzo-indyjska, nimzoindyjska, nimzo',
+      idee: 'Związać skoczka na c3, by nie dopuścić do e4. Czarne wymieniają gońca na skoczka i zyskują kontrolę nad białymi polami.',
+      structure:
+        'Często zdwojone białe piony w kolumnie c po ...Gxc3: słabość w zamian za parę gońców. Cała partia zaczyna się od tej wymiany.',
+      planBlancs:
+        'a3, by wymusić wymianę, albo Hc2, by uniknąć zdwojenia. Potem e4 za wszelką cenę i para gońców w otwartej pozycji.',
+      planNoirs:
+        'Jak najdłużej nie dopuszczać do e4, unieruchomić zdwojone piony w kolumnie c i grać ...c5, ...d6, ...Sc6.',
+      piege:
+        'Nie oddawaj gońca z b4 za nic: jeśli odejdzie, nie prowokując a3 ani nie zdwajając pionów, czarne straciły parę gońców za darmo.',
+    },
+    'est-indienne': {
+      nom: 'Obrona królewsko-indyjska',
+      alias:
+        'obrona królewsko-indyjska, królewsko-indyjska, królewsko-indyjskiej, królewsko-indyjską',
+      idee: 'Pozwolić białym zająć całe centrum, zrobić roszadę za gońcem na g7, a potem wysadzić wszystko przez ...e5.',
+      structure:
+        'Wielkie białe centrum, łańcuch pionów i walka skrzydeł: białe na hetmańskim, czarne na królewskim.',
+      planBlancs:
+        'e4, Ge2, 0-0, potem d5 i pchnięcie c5 na skrzydle hetmańskim. Trzymaj centrum i nie martw się za wcześnie atakiem czarnych.',
+      planNoirs:
+        '...e5, potem ...f5, ...g4 i piony na białego króla. Najostrzejsze otwarcie, jakie istnieje przeciw 1.d4.',
+      piege:
+        'Jeśli centrum zamknie się po d5, a nie padło ...f5, twój atak nie ma amunicji: wyścig jest przegrany, zanim się zacznie.',
+    },
+    grunfeld: {
+      nom: 'Obrona Grünfelda',
+      alias: 'obrona grünfelda, grünfeld, grünfelda, grunfeld',
+      idee: 'Uderzyć w centrum jeszcze przed roszadą. Czarne oddają centrum, by atakować je figurami: otwarcie hipermodernistyczne w czystej postaci.',
+      structure:
+        'Wielkie białe centrum pionowe na c3-d4-e4 przeciw gońcowi na g7 i pionowi ...c5. Wszystko zależy od tego, jak mocne jest to centrum.',
+      planBlancs:
+        'Zbudować e4-d4-c3 i iść naprzód: jeśli centrum wytrzyma, miażdży. Ge3, Sf3, Ge2, 0-0.',
+      planNoirs: '...Gg7, ...c5, ...Sc6 i nacisk na d4. Cała partia kręci się wokół gońca z g7.',
+      piege:
+        'Nie bij za wcześnie hetmanem piona na d4: białe zyskują dwa tempa, a twój król nie zrobił jeszcze roszady.',
+    },
+    catalane: {
+      nom: 'Partia katalońska',
+      alias: 'partia katalońska, katalońska, katalońskiej, katalońską',
+      idee: 'Goniec na g2, który przez całą szachownicę patrzy na d5. Powolny nacisk bez ryzyka i bardzo trudny do zniesienia bez planu.',
+      structure:
+        'Biały pion na d4, czarny pion z d5 często wymieniany na c4 i otwarta długa biała przekątna.',
+      planBlancs:
+        'Gg2, 0-0, Hc2 lub Ha4, by odzyskać c4, potem e4 albo nacisk w kolumnie c i na d5.',
+      planNoirs:
+        'Trzymać c4 przez ...b5 i ...Gb7 albo oddać piona i zagrać ...c5, by otworzyć przekątną własnego gońca.',
+      piege:
+        'Oddanie piona c4 bez uzyskania w zamian ...c5 zostawia czarne na dwadzieścia ruchów bez żadnej gry.',
+    },
+    hollandaise: {
+      nom: 'Obrona holenderska',
+      alias: 'obrona holenderska, holenderska, holenderskiej, holenderską',
+      idee: 'Od pierwszego ruchu grać o ...e5 i dostać atak na skrzydle królewskim. Cena jest znana: pole e6 i przekątna do króla są osłabione.',
+      structure:
+        'Czarne piony na f5 i e6 lub g6, zamknięte centrum i kolumna f, która służy obu stronom.',
+      planBlancs:
+        'g3 i Gg2, by wykorzystać białe pola, albo gambit Stauntona e4, by od razu otworzyć.',
+      planNoirs:
+        '...Sf6, ...e6, ...Ge7, 0-0, potem ...He8 i ...e5. Pchnięcie e5 to cały sens otwarcia.',
+      piege:
+        'W pierwszych ruchach uważaj na Hh5+ i gońca na g5: dziura na e6 i przekątna h5-e8 to wada pierwszego ruchu.',
+    },
+    anglaise: {
+      nom: 'Partia angielska',
+      alias: 'partia angielska, angielska, angielskiej, angielską',
+      idee: 'Sycylijska z odwróconymi kolorami i dodatkowym tempem. Bierze się d5 pod kontrolę, nie angażując ani jednego piona centralnego.',
+      structure:
+        'Bardzo zmienna: przechodzi prawie we wszystko. To jej siła i powód, dla którego gra się ją raczej systemem niż teorią.',
+      planBlancs:
+        'Sc3, g3, Gg2, Sf3, 0-0, potem pchnięcie d4 lub b4, zależnie od tego, co zbudowały czarne.',
+      planNoirs:
+        '...e5 dla symetrii, ...Sf6 i ...e6, by przejść do gambitu hetmańskiego, albo ...c5, by walczyć na skrzydle hetmańskim.',
+      piege:
+        'Nie graj d4 za wcześnie: przejście do gambitu hetmańskiego odbiera otwarciu sens i wciąga cię w teorię, której angielska unikała.',
+    },
+    reti: {
+      nom: 'Debiut Rétiego',
+      alias: 'debiut rétiego, debiut retiego, réti, reti, rétiego',
+      idee: 'Atakować piona d5 z daleka, nie stawiając w centrum ani jednego piona. Centrum zajmuje się figurami, a nie pionami.',
+      structure:
+        'Na początku żadnego białego piona w centrum, goniec na g2 i trwały nacisk na d5 i c6.',
+      planBlancs:
+        'g3, Gg2, 0-0, b3 i Gb2: dwa gońce na długich przekątnych, potem d4 lub e4, gdy pozycja dojrzeje.',
+      planNoirs:
+        'Trzymać d5 przez ...c6 i ...e6 albo zbić na c4 i zagrać ...Gf5, by wyprowadzić gońca przed zamknięciem.',
+      piege:
+        'Bicie na c4 i próba zatrzymania piona kosztuje skrzydło hetmańskie: białe grają a4 i czarna struktura się rozpada.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'Podstawy',

@@ -4300,6 +4300,331 @@ export const it: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Partita Italiana',
+      alias: 'italiana, partita italiana, giuoco piano',
+      idee: 'Lo sviluppo più diretto che ci sia: pedone al centro, cavallo, alfiere, e l’alfiere guarda f7, la casa più debole finché il re nero non ha arroccato.',
+      structure:
+        'Pedoni e4 contro e5, un centro simmetrico che resta chiuso finché qualcuno non gioca d4 o d5. Tutto si decide nel momento in cui quel centro si apre.',
+      planBlancs:
+        'Arroccare, poi c3 e d4 per costruire un grande centro di pedoni. Altrimenti la versione lenta: d3, Cbd2, Cf1-g3 e un attacco di pedoni sull’ala di re.',
+      planNoirs:
+        'La stessa cosa allo specchio, c6 e d5, oppure ...Cf6 verso la Difesa dei due Cavalli, più tagliente.',
+      piege:
+        'Non giocare mai Dh5 sperando nel matto del barbiere: il Nero para sviluppandosi, e tu spendi tre mosse per riportare a casa la donna.',
+    },
+    espagnole: {
+      nom: 'Partita Spagnola',
+      alias: 'spagnola, partita spagnola, ruy lopez',
+      idee: 'Attaccare il difensore invece del pedone: l’alfiere in b5 non prende e5, neutralizza il cavallo che lo difende.',
+      structure:
+        'Centro e4 contro e5, spesso richiuso da d3 e c3 dalla parte del Bianco. Sono partite che vanno avanti a lungo senza un solo cambio di pedoni.',
+      planBlancs:
+        'c3, d3, Cbd2, poi la manovra del cavallo verso f1 e g3 o e3. Ci si risistema con calma e dopo si attacca sull’ala di re.',
+      planNoirs:
+        'a6 per scacciare l’alfiere, poi d6, Ae7, 0-0, e la spinta ...b5 che guadagna spazio sull’ala di donna.',
+      piege:
+        'L’Arca di Noè: dopo a6, b5 e c4, i pedoni neri chiudono l’alfiere bianco in b3 e lo vincono di netto.',
+    },
+    'deux-cavaliers': {
+      nom: 'Difesa dei due Cavalli',
+      alias: 'difesa dei due cavalli, due cavalli, fegatello',
+      idee: 'Il Nero ignora la minaccia contro f7 e si sviluppa. È una scommessa sul calcolo: la posizione diventa subito tagliente.',
+      structure:
+        'Un centro aperto appena arriva d4 o d5. Nelle prime dieci mosse i pedoni contano meno del tempo.',
+      planBlancs:
+        'Cg5 per colpire subito f7, oppure il tranquillo d4. La prima porta al Fegatello, la seconda a una partita normale.',
+      planNoirs: 'Dopo Cg5 la risposta è d5, e soprattutto non riprendere in d5 con il cavallo.',
+      piege:
+        'Il Fegatello: 4.Cg5 d5 5.exd5 Cxd5 perde per 6.Cxf7 Rxf7 7.Df3+. La mossa giusta è 5…Ca5, che scaccia l’alfiere e tiene tutto.',
+    },
+    ecossaise: {
+      nom: 'Partita Scozzese',
+      alias: 'scozzese, partita scozzese',
+      idee: 'Aprire il centro alla terza mossa, prima che il Nero abbia finito di sistemarsi. Niente da memorizzare: i pezzi escono su case ovvie.',
+      structure:
+        'Il centro si apre subito. I pedoni bianchi e neri si cambiano in d4, e restano due schieramenti con i pezzi liberi.',
+      planBlancs:
+        'Riprendere in d4 con il cavallo, poi svilupparsi in fretta e occupare le colonne aperte. Le posizioni sono semplici e i tranelli rari.',
+      planNoirs:
+        '...Ac5 o ...Cf6 per attaccare il cavallo in d4 e ottenere lo stesso sviluppo libero.',
+      piege:
+        'Dopo 4…Ac5 non giocare Cxc6 in automatico: il Nero riprende con dxc6 e il suo alfiere in c5 diventa fortissimo sulla diagonale.',
+    },
+    'gambit-roi': {
+      nom: 'Gambetto di Re',
+      alias: 'gambetto di re',
+      idee: 'Dare un pedone per prendere tutto il centro e aprire la colonna f verso il re nero. La più romantica delle aperture e la più rischiosa.',
+      structure:
+        'Colonna f aperta per il Bianco, un pedone in più per il Nero, e la diagonale e1-h4 pericolosamente scoperta.',
+      planBlancs:
+        'Cf3, d4, Ac4 e attacco lungo la colonna f prima che il Nero consolidi il pedone in più.',
+      planNoirs:
+        'Restituire il pedone al momento giusto e puntare il re bianco: la casa g3 e la diagonale verso e1 sono i punti deboli.',
+      piege:
+        'Dopo 2.f4 exf4 non giocare 3.Cf3 g5 4.h4 senza sapere dove va la tua torre: la colonna h si apre in entrambe le direzioni.',
+    },
+    petroff: {
+      nom: 'Difesa Russa',
+      alias: 'difesa russa, russa, petrov, petroff',
+      idee: 'Rispondere a un attacco con un attacco simmetrico. L’apertura più solida contro 1.e4, e quella che porta a più patte.',
+      structure:
+        'Spesso un cambio di pedoni centrali e una posizione quasi simmetrica, in cui il minimo vantaggio si gioca su una sola colonna.',
+      planBlancs:
+        'Cxe5 e poi d4, oppure il tranquillo Cc3. Il vantaggio è minimo e ci vuole tempo per farlo fruttare.',
+      planNoirs:
+        'Dopo 3.Cxe5, gioca d6 per scacciare il cavallo prima di prendere in e4. Mai 3…Cxe4 subito.',
+      piege:
+        '3.Cxe5 Cxe4 perde materiale per 4.De2: il cavallo nero è attaccato e la colonna e gli si rivolta contro.',
+    },
+    philidor: {
+      nom: 'Difesa Philidor',
+      alias: 'philidor, difesa philidor',
+      idee: 'Tenere e5 con un pedone invece che con un pezzo. Solida e volutamente passiva: più avanti servirà un piano attivo.',
+      structure:
+        'Pedoni neri in e5 e d6 che chiudono l’alfiere in f8. Il Bianco ha più spazio senza dare niente in cambio.',
+      planBlancs:
+        'd4 per aprire, Cc3, Ac4, e approfittare dello spazio mentre il Nero sistema il suo alfiere.',
+      planNoirs:
+        'Cf6, Ae7, 0-0, poi cercare ...c6 e ...d5 per liberarsi. Senza quella spinta la posizione resta stretta.',
+      piege:
+        'Il matto di Légal: dopo 3…d6 4.Ac4 Ag4 5.h3 Ah5, prendere il cavallo in f3 regala matto in tre. Non inchiodare un cavallo che non puoi trattenere.',
+    },
+    sicilienne: {
+      nom: 'Difesa Siciliana',
+      alias: 'siciliana, difesa siciliana',
+      idee: 'Rifiutare la simmetria fin dalla prima mossa. Il Nero cambia un pedone laterale con uno centrale e ottiene la colonna c.',
+      structure:
+        'Dopo il cambio in d4, il Bianco ha un pedone in e4 e la colonna d; il Nero la colonna c aperta e la maggioranza al centro.',
+      planBlancs:
+        'Attacco sull’ala di re: f4, g4, e spesso arrocco lungo per lanciare i pedoni. La corsa è il tema dell’apertura.',
+      planNoirs:
+        'La colonna c verso il re bianco, la spinta ...b5, e un cavallo in c4 o d4. Conta i tempi prima di difendere.',
+      piege:
+        'Non prendere il pedone b2 con la donna senza contare: spesso resta intrappolata, e il Bianco ottiene l’attacco per un pedone.',
+    },
+    najdorf: {
+      nom: 'Siciliana Najdorf',
+      alias: 'najdorf',
+      idee: 'La mossa a6 prima di tutto: toglie la casa b5 ai pezzi bianchi e prepara ...b5 e ...e5 senza concessioni.',
+      structure:
+        'Un centro aperto, pedoni neri in d6 ed e6 o e5, e un buco permanente in d5 a cui il Bianco punta.',
+      planBlancs:
+        'Ae3, f3, Dd2, arrocco lungo, poi g4 e h4. Oppure il classico Ag5, che attacca subito.',
+      planNoirs:
+        '...e5 o ...e6, ...b5, e il contrattacco lungo la colonna c. La casa d5 si difende con i pezzi, non con i pedoni.',
+      piege:
+        'L’Attacco Inglese arriva in fretta: se lasci arrivare g4 e h4 senza fare niente, il tuo re arroccato cade in dieci mosse.',
+    },
+    francaise: {
+      nom: 'Difesa Francese',
+      alias: 'francese, difesa francese',
+      idee: 'Preparare ...d5 per colpire e4 alla mossa dopo, accettando un difetto noto: l’alfiere in c8 resta chiuso a lungo.',
+      structure:
+        'Una catena di pedoni e6-d5 contro e4-d4, spesso bloccata dopo e5. Il Bianco ha spazio sull’ala di re, il Nero la colonna c e la base d4 da attaccare.',
+      planBlancs: 'e5 per chiudere, poi attacco al re: f4, Cf3, e i pezzi verso h5 e g5.',
+      planNoirs:
+        'Colpire la base della catena con ...c5, e trovare una casa per l’alfiere in c8: b7 dopo ...b6, oppure a6.',
+      piege:
+        'Dopo 2.d4 d5 3.Cc3 Cf6 4.e5 non lasciare il cavallo in f6 senza case: finisce in d7 e il gioco nero soffoca.',
+    },
+    'caro-kann': {
+      nom: 'Difesa Caro-Kann',
+      alias: 'caro-kann, caro kann, difesa caro-kann',
+      idee: 'La Francese senza il suo difetto: si prepara ...d5 con il pedone c6 invece di e6, e l’alfiere in c8 conserva la sua diagonale.',
+      structure:
+        'Spesso un pedone nero in d5 cambiato con e4, una struttura sana e senza debolezze. I finali sono buoni per il Nero.',
+      planBlancs:
+        'La Spinta è e5 e l’avanzata c4; il Cambio è exd5 e una battaglia per lo spazio. In ogni caso, gioca in fretta per non far consolidare il Nero.',
+      planNoirs:
+        'Portare l’alfiere da c8 in f5 o g4 prima di giocare e6, svilupparsi con ordine e puntare al finale.',
+      piege:
+        'Dopo 2.d4 d5 3.exd5 cxd5 4.Ad3 non rispondere Ag4: f3 scaccia l’alfiere e perdi il tempo appena guadagnato.',
+    },
+    scandinave: {
+      nom: 'Difesa Scandinava',
+      alias: 'scandinava, difesa scandinava',
+      idee: 'Cambiare subito il pedone centrale, al prezzo di un’uscita precoce della donna che si accetta. La difesa più semplice da imparare contro 1.e4.',
+      structure:
+        'Un pedone bianco in d4, nessun pedone nero al centro, e una donna nera attiva in a5 o d6.',
+      planBlancs:
+        'Cc3 per guadagnare un tempo sulla donna, poi d4, Cf3, Ac4 e arrocco: lo sviluppo più rapido è tutto il vantaggio.',
+      planNoirs:
+        'La donna in a5 o d6, dove smettono di inseguirla, poi Cf6, c6, Af5, e6 e arrocco. Il piano è lo stesso in ogni partita.',
+      piege:
+        'Riportare la donna in d8 dopo 3.Cc3 regala due tempi. E se la donna va in a5, attenzione ad Ad2 seguito da Cd5.',
+    },
+    pirc: {
+      nom: 'Difesa Pirc',
+      alias: 'pirc, difesa pirc',
+      idee: 'Lasciare tutto il centro al Bianco, poi colpirlo con ...e5 o ...c5 quando è troppo grande per essere tenuto.',
+      structure:
+        'Un grande centro bianco in e4-d4, un alfiere nero in g7 sulla grande diagonale, e un re nero solido.',
+      planBlancs:
+        'f4 e l’Attacco Austriaco, oppure il tranquillo Ae2 e 0-0. Tenere il centro è l’unico obbligo.',
+      planNoirs:
+        'Ag7, 0-0, poi ...c5 o ...e5 secondo ciò che ha giocato il Bianco. L’alfiere in g7 deve finire per vedere d4.',
+      piege:
+        'Se dimentichi di colpire il centro, il Bianco gioca e5 e il tuo alfiere in g7 fissa il proprio cavallo fino alla fine.',
+    },
+    alekhine: {
+      nom: 'Difesa Alekhine',
+      alias: 'alekhine, difesa alekhine',
+      idee: 'Provocare e5 per far fare al pedone bianco un’avanzata che dovrà difendere, poi infastidirlo con ...d6.',
+      structure:
+        'Pedoni bianchi molto avanzati, spesso e5 e d4 o anche c4: tanto spazio, e altrettanti punti da tenere.',
+      planBlancs:
+        'I Quattro Pedoni, e5, d4, c4 e f4, se ti piace il rischio; altrimenti Cf3, Ae2 e una partita tranquilla di spazio.',
+      planNoirs:
+        '...d6 per attaccare e5, cambiare, e sfruttare le case che i pedoni bianchi si sono lasciati alle spalle.',
+      piege:
+        'All’inizio il cavallo nero viene scacciato tre volte di fila: conta bene le sue case di ritirata prima di impegnarlo.',
+    },
+    'gambit-dame': {
+      nom: 'Gambetto di Donna',
+      alias: 'gambetto di donna',
+      idee: 'Non è un vero gambetto: se il Nero prende in c4, il Bianco recupera il pedone quando vuole con e3 o Da4.',
+      structure:
+        'Tensione al centro tra c4 e d5. Tutto dipende da chi prende per primo, e con che cosa.',
+      planBlancs:
+        'Cc3, Cf3, Ag5, e3: ti sviluppi, mantieni la tensione, e l’attacco di minoranza sull’ala di donna arriva dopo.',
+      planNoirs:
+        'Tenere d5 con e6 o c6, oppure prendere in c4 e restituire il centro in cambio di sviluppo.',
+      piege:
+        'Il tranello dell’Elefante: dopo Ag5 Cbd7, prendere Cxd5 perde un pezzo per Cxd5 Axd8 Ab4+. Non prendere un pedone «inchiodato» che non lo è.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambetto di Donna accettato',
+      alias: 'gambetto di donna accettato',
+      idee: 'Restituire subito il centro per guadagnare tempo e piazzare i pezzi. Il Nero non terrà il pedone, e non è questo il punto.',
+      structure:
+        'Pedoni bianchi in e3-d4 contro un pedone nero da qualche parte sulla colonna c; il Bianco ha un centro mobile, il Nero la colonna c.',
+      planBlancs:
+        'e3 o e4, riprendere in c4, e spingere d4-d5 al momento giusto. Il pedone isolato che ne nasce è un’arma, non un difetto.',
+      planNoirs:
+        '...e6, ...c5 e ...Cc6 per attaccare d4. L’alfiere in c8 esce prima di restare chiuso.',
+      piege:
+        'Non cercare di tenere il pedone c4 con ...b5: il Bianco gioca a4 e la tua struttura sull’ala di donna crolla.',
+    },
+    slave: {
+      nom: 'Difesa Slava',
+      alias: 'slava, difesa slava',
+      idee: 'Difendere d5 con c6 invece che con e6: l’alfiere in c8 conserva la sua uscita, ed è tutta qui la differenza con il normale Gambetto di Donna.',
+      structure:
+        'Pedoni molto solidi in c6 e d5. Il Nero non ha debolezze, e nemmeno gioco finché non arriva ...dxc4 o ...e6.',
+      planBlancs: 'Cf3, Cc3, e3, poi Ad3 e 0-0; dopo si cerca e4 per aprire il centro.',
+      planNoirs:
+        '...dxc4 seguito da ...Af5 o ...b5, oppure il piano lento ...e6, ...Cbd7 e ...dxc4 più tardi.',
+      piege:
+        'Il tranello del Cambio: dopo 3…c6 4.cxd5 cxd5 la posizione è perfettamente simmetrica e non dà niente al Bianco. Fai quel cambio solo se vuoi la patta.',
+    },
+    londres: {
+      nom: 'Sistema Londra',
+      alias: 'sistema londra, londra',
+      idee: 'Far uscire l’alfiere prima di giocare e3, per non chiuderlo. Un sistema: le stesse sei mosse qualunque cosa giochi il Nero.',
+      structure:
+        'Pedoni bianchi in d4 ed e3, un pedone nero in d5, un centro chiuso. La partita si gioca sulla casa e5 e sull’ala di re.',
+      planBlancs:
+        'e3, Ad3, Cbd2, c3, poi Ce5 e un attacco lento al re nero. Niente da memorizzare, tutto da capire.',
+      planNoirs:
+        'Contendere e5 con ...Cbd7 e ...c5, oppure cambiare l’alfiere in f4 con ...Ad6. Senza quell’alfiere il sistema perde mordente.',
+      piege:
+        'Non giocare Ad3 prima che sia uscito l’alfiere in c8: il Nero risponde Af5 e cambia il tuo miglior attaccante.',
+    },
+    'nimzo-indienne': {
+      nom: 'Difesa Nimzo-Indiana',
+      alias: 'nimzo-indiana, nimzoindiana, difesa nimzo-indiana, nimzo',
+      idee: 'Inchiodare il cavallo in c3 per impedire e4. Il Nero cambia un alfiere con un cavallo e ottiene il controllo delle case chiare.',
+      structure:
+        'Spesso pedoni bianchi doppiati sulla colonna c dopo ...Axc3: una debolezza contro la coppia degli alfieri. Tutta la partita nasce da quel cambio.',
+      planBlancs:
+        'a3 per forzare il cambio, o Dc2 per evitarlo. Poi e4 a ogni costo, e la coppia degli alfieri in posizione aperta.',
+      planNoirs:
+        'Impedire e4 il più a lungo possibile, fissare i pedoni doppiati sulla colonna c e giocare ...c5, ...d6, ...Cc6.',
+      piege:
+        'Non regalare l’alfiere in b4: se se ne va senza aver provocato a3 o doppiato i pedoni, il Nero ha perso la coppia per niente.',
+    },
+    'est-indienne': {
+      nom: 'Difesa Est-Indiana',
+      alias: 'est-indiana, difesa est-indiana',
+      idee: 'Lasciare al Bianco tutto il centro, arroccare dietro all’alfiere in g7, poi far saltare tutto con ...e5.',
+      structure:
+        'Un grande centro bianco, una catena di pedoni, e una battaglia di ali: il Bianco su quella di donna, il Nero su quella di re.',
+      planBlancs:
+        'e4, Ae2, 0-0, poi d5 e la spinta c5 sull’ala di donna. Tieni il centro e non preoccuparti troppo presto dell’attacco nero.',
+      planNoirs:
+        '...e5, poi ...f5, ...g4 e i pedoni contro il re bianco. L’apertura più tagliente che ci sia contro 1.d4.',
+      piege:
+        'Se il centro si chiude con d5 e non hai giocato ...f5, il tuo attacco è senza munizioni: la corsa è persa prima di cominciare.',
+    },
+    grunfeld: {
+      nom: 'Difesa Grünfeld',
+      alias: 'grünfeld, grunfeld, difesa grünfeld',
+      idee: 'Colpire il centro ancora prima di arroccare. Il Nero cede il centro per attaccarlo con i pezzi: l’apertura ipermoderna per eccellenza.',
+      structure:
+        'Un grande centro di pedoni bianchi in c3-d4-e4 contro un alfiere in g7 e il pedone ...c5. Tutto dipende da quanto è solido quel centro.',
+      planBlancs:
+        'Costruire e4-d4-c3 e avanzare: se il centro regge, schiaccia. Ae3, Cf3, Ae2, 0-0.',
+      planNoirs:
+        '...Ag7, ...c5, ...Cc6 e pressione su d4. L’alfiere in g7 è il pezzo attorno a cui gira tutta la partita.',
+      piege:
+        'Non prendere troppo presto il pedone d4 con la donna: il Bianco guadagna due tempi e il tuo re non ha ancora arroccato.',
+    },
+    catalane: {
+      nom: 'Partita Catalana',
+      alias: 'catalana, partita catalana',
+      idee: 'Un alfiere in g2 che guarda d5 attraverso tutta la scacchiera. Una pressione lenta, senza rischi, e molto difficile da affrontare senza un piano.',
+      structure:
+        'Un pedone bianco in d4, un pedone nero in d5 spesso cambiato in c4, e una grande diagonale bianca aperta.',
+      planBlancs:
+        'Ag2, 0-0, Dc2 o Da4 per recuperare c4, poi e4 o pressione lungo la colonna c e contro d5.',
+      planNoirs:
+        'Tenere c4 con ...b5 e ...Ab7, oppure restituire il pedone e giocare ...c5 per aprire la diagonale del proprio alfiere.',
+      piege:
+        'Restituire il pedone c4 senza ottenere ...c5 in cambio lascia il Nero senza alcun gioco per venti mosse.',
+    },
+    hollandaise: {
+      nom: 'Difesa Olandese',
+      alias: 'olandese, difesa olandese',
+      idee: 'Giocare per ...e5 fin dalla prima mossa e ottenere un attacco sull’ala di re. Il prezzo è noto: la casa e6 e la diagonale verso il re sono indebolite.',
+      structure:
+        'Pedoni neri in f5 ed e6 o g6, un centro chiuso, e una colonna f che serve a entrambi.',
+      planBlancs:
+        'g3 e Ag2 per sfruttare le case chiare, oppure il Gambetto Staunton e4 per aprire subito.',
+      planNoirs:
+        '...Cf6, ...e6, ...Ae7, 0-0, poi ...De8 e ...e5. La spinta e5 è la ragione d’essere dell’apertura.',
+      piege:
+        'Attenzione a Dh5+ e all’alfiere in g5 nelle prime mosse: il buco in e6 e la diagonale h5-e8 sono il difetto della prima mossa.',
+    },
+    anglaise: {
+      nom: 'Partita Inglese',
+      alias: 'inglese, partita inglese',
+      idee: 'Una Siciliana a colori invertiti, con un tempo in più. Si mette d5 sotto controllo senza impegnare un solo pedone centrale.',
+      structure:
+        'Molto variabile: traspone in quasi tutto. È la sua forza, e il motivo per cui si gioca per sistema più che per teoria.',
+      planBlancs:
+        'Cc3, g3, Ag2, Cf3, 0-0, poi la spinta d4 o b4 secondo ciò che ha costruito il Nero.',
+      planNoirs:
+        '...e5 per la simmetria, ...Cf6 e ...e6 per trasporre nel Gambetto di Donna, o ...c5 per una battaglia sull’ala di donna.',
+      piege:
+        'Non giocare d4 troppo presto: trasporre nel Gambetto di Donna annulla il senso dell’apertura e ti porta nella teoria che l’Inglese evitava.',
+    },
+    reti: {
+      nom: 'Partita Réti',
+      alias: 'réti, reti, partita réti',
+      idee: 'Attaccare il pedone d5 a distanza, senza mettere un solo pedone al centro. Il centro si prende con i pezzi, non con i pedoni.',
+      structure:
+        'Nessun pedone bianco al centro all’inizio, un alfiere in g2, e una pressione duratura su d5 e c6.',
+      planBlancs:
+        'g3, Ag2, 0-0, b3 e Ab2: due alfieri sulle grandi diagonali, poi d4 o e4 quando la posizione è matura.',
+      planNoirs:
+        'Tenere d5 con ...c6 e ...e6, oppure prendere in c4 e giocare ...Af5 per far uscire l’alfiere prima di chiudere.',
+      piege:
+        'Prendere in c4 e cercare di tenere il pedone costa l’ala di donna: il Bianco gioca a4 e la struttura nera si sfalda.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'Le basi',

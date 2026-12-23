@@ -4221,6 +4221,323 @@ export const tr: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'İtalyan Açılışı',
+      alias: 'italyan açılışı, italyan, giuoco piano',
+      idee: 'Var olan en doğrudan gelişim: merkeze piyon, at, fil; fil de f7’ye bakar, siyah şah rok yapmadığı sürece en zayıf kareye.',
+      structure:
+        'e5’e karşı e4 piyonları, biri d4 ya da d5 oynayana kadar kapalı kalan simetrik bir merkez. Her şey o merkezin açıldığı anda belirlenir.',
+      planBlancs:
+        'Rok yap, sonra büyük bir piyon merkezi kurmak için c3 ve d4. Olmazsa yavaş sürüm: d3, Abd2, Af1-g3 ve şah kanadında piyon saldırısı.',
+      planNoirs:
+        'Aynısının aynadaki hâli, c6 ve d5, ya da daha keskin olan İki At Savunması’na doğru ...Af6.',
+      piege:
+        'Çoban matı umuduyla asla Vh5 oynama: siyah gelişerek savunur, sen de veziri eve getirmek için üç hamle harcarsın.',
+    },
+    espagnole: {
+      nom: 'İspanyol Açılışı',
+      alias: 'ispanyol açılışı, ispanyol, ruy lopez',
+      idee: 'Piyona değil savunucusuna saldırmak: b5’teki fil e5’i almaz, onu koruyan atı etkisizleştirir.',
+      structure:
+        'e5’e karşı e4 merkezi, beyaz tarafında çoğu zaman d3 ve c3 ile yeniden kapanır. Bu oyunlar tek bir piyon değişimi olmadan uzun sürer.',
+      planBlancs:
+        'c3, d3, Abd2, sonra atın f1’e ve g3 ya da e3’e manevrası. Yavaşça yeniden düzenlenir, ardından şah kanadında saldırılır.',
+      planNoirs:
+        'Fili kovmak için a6, sonra d6, Fe7, 0-0 ve vezir kanadında alan kazanan ...b5 sürüşü.',
+      piege:
+        'Nuh’un Gemisi: a6, b5 ve c4’ten sonra siyah piyonlar beyaz fili b3’te kapatır ve düpedüz kazanır.',
+    },
+    'deux-cavaliers': {
+      nom: 'İki At Savunması',
+      alias: 'iki at savunması, iki at, fegatello',
+      idee: 'Siyah f7’ye yönelik tehdidi umursamaz ve gelişir. Hesaba oynanan bir bahistir: konum hemen keskinleşir.',
+      structure:
+        'd4 ya da d5 gelir gelmez açık bir merkez. İlk on hamlede piyonlar zamandan daha az önemlidir.',
+      planBlancs:
+        'f7’yi hemen vurmak için Ag5, ya da sakin d4. İlki Fegatello’ya, ikincisi sıradan bir oyuna götürür.',
+      planNoirs: 'Ag5’ten sonra cevap d5’tir ve en önemlisi d5’te atla geri almamaktır.',
+      piege:
+        'Fegatello: 4.Ag5 d5 5.exd5 Axd5, 6.Axf7 Şxf7 7.Vf3+ yüzünden kaybeder. Doğru hamle fili kovan ve her şeyi koruyan 5…Aa5’tir.',
+    },
+    ecossaise: {
+      nom: 'İskoç Açılışı',
+      alias: 'iskoç açılışı, iskoç',
+      idee: 'Siyah yerleşmesini bitirmeden üçüncü hamlede merkezi açmak. Ezberlenecek bir şey yok: taşlar belli karelere çıkar.',
+      structure:
+        'Merkez hemen açılır. Beyaz ve siyah piyonlar d4’te değişilir, geriye taşları özgür iki taraf kalır.',
+      planBlancs:
+        'd4’te atla geri al, sonra hızla geliş ve açık dikeyleri işgal et. Konumlar basit, tuzaklar nadirdir.',
+      planNoirs:
+        'd4’teki ata saldırmak ve aynı özgür gelişimi elde etmek için ...Fc5 ya da ...Af6.',
+      piege:
+        '4…Fc5’ten sonra düşünmeden Axc6 oynama: siyah dxc6 ile geri alır ve c5’teki fili çaprazda çok güçlenir.',
+    },
+    'gambit-roi': {
+      nom: 'Şah Gambiti',
+      alias: 'şah gambiti',
+      idee: 'Merkezin tamamını almak ve f dikeyini siyah şaha doğru açmak için bir piyon vermek. Açılışların en romantiği ve en risklisi.',
+      structure:
+        'Beyaza açık f dikeyi, siyaha bir fazla piyon ve tehlikeli biçimde çıplak kalan e1-h4 çaprazı.',
+      planBlancs: 'Af3, d4, Fc4 ve siyah fazla piyonunu sağlamlaştırmadan f dikeyinden saldırı.',
+      planNoirs:
+        'Piyonu doğru anda geri vermek ve beyaz şahı hedef almak: g3 karesi ve e1’e giden çapraz zayıf noktalardır.',
+      piege:
+        '2.f4 exf4’ten sonra kalenin nereye gideceğini bilmeden 3.Af3 g5 4.h4 oynama: h dikeyi iki yöne de açılır.',
+    },
+    petroff: {
+      nom: 'Petrov Savunması',
+      alias: 'petrov, petrov savunması, rus savunması',
+      idee: 'Saldırıya simetrik bir saldırıyla cevap vermek. 1.e4’e karşı en sağlam açılış ve en çok beraberlik getireni.',
+      structure:
+        'Çoğu zaman merkez piyonlarının değişimi ve en küçük avantajın tek bir dikeyde oynandığı, neredeyse simetrik bir konum.',
+      planBlancs:
+        'Axe5 ve ardından d4, ya da sakin Ac3. Avantaj çok küçüktür ve işlemek uzun sürer.',
+      planNoirs:
+        '3.Axe5’ten sonra e4’ü almadan önce atı kovmak için d6 oyna. Asla hemen 3…Axe4 değil.',
+      piege:
+        '3.Axe5 Axe4, 4.Ve2 yüzünden malzeme kaybeder: siyah ata saldırılır ve e dikeyi ona karşı döner.',
+    },
+    philidor: {
+      nom: 'Philidor Savunması',
+      alias: 'philidor, philidor savunması',
+      idee: 'e5’i bir taşla değil piyonla tutmak. Sağlam ve bilerek edilgen: ileride etkin bir plan gerekecek.',
+      structure:
+        'e5 ve d6’daki siyah piyonlar f8’deki fili kapatır. Beyazın karşılığında hiçbir şey vermeden daha çok alanı vardır.',
+      planBlancs: 'Açmak için d4, Ac3, Fc4 ve siyah filini yoluna koyarken alandan yararlanmak.',
+      planNoirs:
+        'Af6, Fe7, 0-0, sonra kurtulmak için ...c6 ve ...d5 aramak. Bu sürüş olmadan konum sıkışık kalır.',
+      piege:
+        'Légal matı: 3…d6 4.Fc4 Fg4 5.h3 Fh5’ten sonra f3’teki atı almak üç hamlede mat hediye eder. Tutamayacağın bir atı açmaza alma.',
+    },
+    sicilienne: {
+      nom: 'Sicilya Savunması',
+      alias: 'sicilya savunması, sicilya',
+      idee: 'İlk hamleden itibaren simetriyi reddetmek. Siyah bir kanat piyonunu merkez piyonuyla değişir ve c dikeyini alır.',
+      structure:
+        'd4’teki değişimden sonra beyazın e4 piyonu ve d dikeyi, siyahın açık c dikeyi ve merkezde çoğunluğu vardır.',
+      planBlancs:
+        'Şah kanadında saldırı: f4, g4 ve piyonları salmak için çoğu zaman uzun rok. Açılışın konusu yarıştır.',
+      planNoirs:
+        'Beyaz şaha doğru c dikeyi, ...b5 sürüşü ve c4 ya da d4’te bir at. Savunmaya geçmeden önce tempoları say.',
+      piege:
+        'Saymadan b2 piyonunu vezirle alma: vezir çoğu zaman kapana kısılır ve beyaz bir piyona saldırıyı kazanır.',
+    },
+    najdorf: {
+      nom: 'Sicilya Najdorf',
+      alias: 'najdorf',
+      idee: 'Her şeyden önce a6 hamlesi: beyaz taşlardan b5 karesini alır ve ödün vermeden ...b5 ile ...e5’i hazırlar.',
+      structure:
+        'Açık bir merkez, d6 ile e6 ya da e5’te siyah piyonlar ve d5’te beyazın hedef aldığı kalıcı bir delik.',
+      planBlancs: 'Fe3, f3, Vd2, uzun rok, sonra g4 ve h4. Ya da hemen saldıran klasik Fg5.',
+      planNoirs:
+        '...e5 ya da ...e6, ...b5 ve c dikeyinden karşı saldırı. d5 karesi piyonlarla değil taşlarla savunulur.',
+      piege:
+        'İngiliz Saldırısı hızlı gelir: g4 ve h4’ün gelmesine bir şey yapmadan izin verirsen rok yapmış şahın on hamlede düşer.',
+    },
+    francaise: {
+      nom: 'Fransız Savunması',
+      alias: 'fransız savunması, fransız',
+      idee: 'Bir sonraki hamlede e4’ü vurmak için ...d5’i hazırlamak ve bilinen bir kusuru kabul etmek: c8’deki fil uzun süre kapalı kalır.',
+      structure:
+        'e4-d4’e karşı e6-d5 piyon zinciri, e5’ten sonra çoğu zaman tıkanır. Beyazın şah kanadında alanı, siyahın c dikeyi ve saldıracağı d4 tabanı vardır.',
+      planBlancs: 'Kapatmak için e5, sonra şaha saldırı: f4, Af3 ve taşlar h5 ile g5’e doğru.',
+      planNoirs:
+        '...c5 ile zincirin tabanını vurmak ve c8’deki file bir kare bulmak: ...b6’dan sonra b7, ya da a6.',
+      piege:
+        '2.d4 d5 3.Ac3 Af6 4.e5’ten sonra f6’daki atını karesiz bırakma: d7’ye düşer ve siyahın oyunu boğulur.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kann Savunması',
+      alias: 'caro-kann, caro kann, caro-kann savunması',
+      idee: 'Kusursuz bir Fransız: ...d5, e6 yerine c6 piyonuyla hazırlanır ve c8’deki fil çaprazını korur.',
+      structure:
+        'Çoğu zaman e4 ile değişilen bir siyah d5 piyonu, sağlıklı ve zayıflıksız bir yapı. Oyun sonları siyah için iyidir.',
+      planBlancs:
+        'İlerleme varyantı e5 ve c4 sürüşüdür; Değişim varyantı exd5 ve bir alan savaşıdır. İkisinde de siyah sağlamlaşmasın diye hızlı oyna.',
+      planNoirs:
+        'e6 oynamadan önce c8’deki fili f5 ya da g4’e çıkarmak, düzgünce gelişmek ve oyun sonunu hedeflemek.',
+      piege:
+        '2.d4 d5 3.exd5 cxd5 4.Fd3’ten sonra Fg4 ile cevap verme: f3 fili kovar ve az önce kazandığın tempoyu kaybedersin.',
+    },
+    scandinave: {
+      nom: 'İskandinav Savunması',
+      alias: 'iskandinav savunması, iskandinav',
+      idee: 'Göze alınan erken bir vezir çıkışı pahasına merkez piyonunu hemen değişmek. 1.e4’e karşı öğrenmesi en kolay savunma.',
+      structure:
+        'd4’te bir beyaz piyon, merkezde hiç siyah piyon yok ve a5 ya da d6’da etkin bir siyah vezir.',
+      planBlancs:
+        'Vezire karşı tempo kazanmak için Ac3, sonra d4, Af3, Fc4 ve rok: bütün avantaj daha hızlı gelişimdir.',
+      planNoirs:
+        'Vezir artık kovalanmadığı a5 ya da d6’ya, sonra Af6, c6, Ff5, e6 ve rok. Plan her oyunda aynıdır.',
+      piege:
+        '3.Ac3’ten sonra veziri d8’e geri götürmek iki tempoyu boşuna verir. Vezir a5’e giderse de Fd2 ve ardından Ad5’e dikkat.',
+    },
+    pirc: {
+      nom: 'Pirc Savunması',
+      alias: 'pirc, pirc savunması',
+      idee: 'Beyazın bütün merkezi almasına izin vermek, sonra tutulamayacak kadar büyüyünce ...e5 ya da ...c5 ile vurmak.',
+      structure:
+        'e4-d4’te büyük bir beyaz merkez, uzun çaprazda g7’de bir siyah fil ve sağlam bir siyah şah.',
+      planBlancs:
+        'f4 ve Avusturya Saldırısı, ya da sakin Fe2 ve 0-0. Merkezi tutmak tek zorunluluktur.',
+      planNoirs:
+        'Fg7, 0-0, sonra beyazın oynadığına göre ...c5 ya da ...e5. g7’deki fil sonunda d4’ü görmelidir.',
+      piege:
+        'Merkezi vurmayı unutursan beyaz e5 oynar ve g7’deki filin sona kadar kendi atına bakar.',
+    },
+    alekhine: {
+      nom: 'Alekhine Savunması',
+      alias: 'alekhine, alekhine savunması',
+      idee: 'Beyaz piyona savunmak zorunda kalacağı bir ilerleyiş yaptırmak için e5’i kışkırtmak, sonra onu ...d6 ile rahatsız etmek.',
+      structure:
+        'Çok ilerlemiş beyaz piyonlar, çoğu zaman e5 ve d4, hatta c4: çok alan ve bir o kadar da tutulacak nokta.',
+      planBlancs:
+        'Riski seviyorsan Dört Piyon, yani e5, d4, c4 ve f4; yoksa Af3, Fe2 ve sakin bir alan oyunu.',
+      planNoirs:
+        'e5’e saldırmak için ...d6, değişmek ve beyaz piyonların arkalarında bıraktığı karelerden yararlanmak.',
+      piege:
+        'Siyah at başta üst üste üç kez kovalanır: onu göndermeden önce geri çekilme karelerini dikkatle say.',
+    },
+    'gambit-dame': {
+      nom: 'Vezir Gambiti',
+      alias: 'vezir gambiti',
+      idee: 'Gerçek bir gambit değildir: siyah c4’te alırsa beyaz piyonu istediği zaman e3 ya da Va4 ile geri kazanır.',
+      structure:
+        'Merkezde c4 ile d5 arasında gerilim. Her şey kimin, neyle önce aldığına bağlıdır.',
+      planBlancs:
+        'Ac3, Af3, Fg5, e3: gelişirsin, gerilimi korursun; vezir kanadındaki azınlık saldırısı sonra gelir.',
+      planNoirs:
+        'd5’i e6 ya da c6 ile tutmak, ya da c4’te alıp gelişim karşılığında merkezi geri vermek.',
+      piege:
+        'Fil tuzağı: Fg5 Abd7’den sonra Axd5 almak, Axd5 Fxd8 Fb4+ yüzünden bir taş kaybettirir. Açmazda olmayan “açmazdaki” bir piyonu alma.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Kabul Edilen Vezir Gambiti',
+      alias: 'kabul edilen vezir gambiti',
+      idee: 'Zaman kazanmak ve taşları yerleştirmek için merkezi hemen geri vermek. Siyah piyonu tutamaz, zaten mesele de bu değildir.',
+      structure:
+        'c dikeyinde bir yerdeki siyah piyona karşı e3-d4’te beyaz piyonlar; beyazın hareketli bir merkezi, siyahın c dikeyi vardır.',
+      planBlancs:
+        'e3 ya da e4, c4’te geri almak ve doğru anda d4-d5 sürmek. Ortaya çıkan izole piyon kusur değil, silahtır.',
+      planNoirs: 'd4’e saldırmak için ...e6, ...c5 ve ...Ac6. c8’deki fil kapanmadan önce çıkar.',
+      piege:
+        'c4 piyonunu ...b5 ile tutmaya çalışma: beyaz a4 oynar ve vezir kanadındaki yapın çöker.',
+    },
+    slave: {
+      nom: 'Slav Savunması',
+      alias: 'slav savunması, slav',
+      idee: 'd5’i e6 yerine c6 ile savunmak: c8’deki fil çıkışını korur; olağan Vezir Gambiti’nden bütün farkı budur.',
+      structure:
+        'c6 ve d5’te çok sağlam piyonlar. Siyahın zayıflığı yoktur, ama ...dxc4 ya da ...e6 oynanana kadar oyunu da yoktur.',
+      planBlancs: 'Af3, Ac3, e3, sonra Fd3 ve 0-0; ardından merkezi açmak için e4 aranır.',
+      planNoirs:
+        '...dxc4 ve ardından ...Ff5 ya da ...b5, ya da yavaş plan ...e6, ...Abd7 ve daha sonra ...dxc4.',
+      piege:
+        'Değişim tuzağı: 3…c6 4.cxd5 cxd5’ten sonra konum tam simetriktir ve beyaza hiçbir şey vermez. Bu değişimi ancak beraberlik istiyorsan yap.',
+    },
+    londres: {
+      nom: 'Londra Sistemi',
+      alias: 'londra sistemi, londra',
+      idee: 'Kapanmasın diye fili e3 oynamadan önce çıkarmak. Bir sistem: siyah ne oynarsa oynasın aynı altı hamle.',
+      structure:
+        'd4 ve e3’te beyaz piyonlar, d5’te bir siyah piyon, kapalı bir merkez. Oyun e5 karesinde ve şah kanadında oynanır.',
+      planBlancs:
+        'e3, Fd3, Abd2, c3, sonra Ae5 ve siyah şaha yavaş bir saldırı. Ezberlenecek hiçbir şey yok, anlaşılacak her şey var.',
+      planNoirs:
+        '...Abd7 ve ...c5 ile e5 için mücadele etmek, ya da f4’teki fili ...Fd6 ile değişmek. O fil gidince sistem dişini kaybeder.',
+      piege:
+        'c8’deki fil çıkmadan Fd3 oynama: siyah Ff5 ile cevap verir ve en iyi saldırganını değişir.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimzo-Hint Savunması',
+      alias: 'nimzo-hint savunması, nimzo-hint, nimzo',
+      idee: 'e4’ü önlemek için c3’teki atı açmaza almak. Siyah bir fili atla değişir ve açık renkli karelerin kontrolünü alır.',
+      structure:
+        '...Fxc3’ten sonra çoğu zaman c dikeyinde çift beyaz piyonlar: fil çiftine karşı bir zayıflık. Bütün oyun bu değişimden doğar.',
+      planBlancs:
+        'Değişimi zorlamak için a3, ya da çift piyondan kaçınmak için Vc2. Sonra ne pahasına olursa olsun e4 ve açık konumda fil çifti.',
+      planNoirs:
+        'e4’ü olabildiğince uzun süre önlemek, c dikeyindeki çift piyonları sabitlemek ve ...c5, ...d6, ...Ac6 oynamak.',
+      piege:
+        'b4’teki fili boş yere verme: a3’ü kışkırtmadan ya da piyonları çiftlemeden giderse siyah fil çiftini bedavaya kaybetmiştir.',
+    },
+    'est-indienne': {
+      nom: 'Şah Hint Savunması',
+      alias: 'şah hint savunması, şah hint',
+      idee: 'Beyazın bütün merkezi almasına izin vermek, g7’deki filin arkasında rok yapmak, sonra ...e5 ile hepsini havaya uçurmak.',
+      structure:
+        'Büyük bir beyaz merkez, bir piyon zinciri ve kanatların savaşı: beyaz vezir kanadında, siyah şah kanadında.',
+      planBlancs:
+        'e4, Fe2, 0-0, sonra d5 ve vezir kanadında c5 sürüşü. Merkezi tut ve siyahın saldırısı için çok erken kaygılanma.',
+      planNoirs:
+        '...e5, sonra ...f5, ...g4 ve beyaz şaha karşı piyonlar. 1.d4’e karşı var olan en keskin açılış.',
+      piege:
+        'Merkez d5 ile kapanır ve sen ...f5 oynamamış olursan saldırının cephanesi yoktur: yarış başlamadan kaybedilmiştir.',
+    },
+    grunfeld: {
+      nom: 'Grünfeld Savunması',
+      alias: 'grünfeld, grunfeld, grünfeld savunması',
+      idee: 'Daha rok bile yapmadan merkezi vurmak. Siyah, taşlarla saldırmak için merkezi bırakır: tam anlamıyla hipermodern açılış.',
+      structure:
+        'g7’deki bir file ve ...c5 piyonuna karşı c3-d4-e4’te büyük bir beyaz piyon merkezi. Her şey o merkezin ne kadar sağlam olduğuna bağlıdır.',
+      planBlancs: 'e4-d4-c3 kurmak ve ilerlemek: merkez dayanırsa ezer. Fe3, Af3, Fe2, 0-0.',
+      planNoirs: '...Fg7, ...c5, ...Ac6 ve d4’e baskı. Bütün oyun g7’deki filin etrafında döner.',
+      piege:
+        'd4 piyonunu vezirle çok erken alma: beyaz iki tempo kazanır ve senin şahın henüz rok yapmamıştır.',
+    },
+    catalane: {
+      nom: 'Katalan Açılışı',
+      alias: 'katalan açılışı, katalan',
+      idee: 'Tahtanın bir ucundan öbürüne d5’e bakan g2’de bir fil. Yavaş, risksiz ve plansız karşılaması çok zor bir baskı.',
+      structure:
+        'd4’te bir beyaz piyon, çoğu zaman c4’te değişilen d5’teki siyah piyon ve açık bir uzun beyaz çapraz.',
+      planBlancs:
+        'c4’ü geri kazanmak için Fg2, 0-0, Vc2 ya da Va4, sonra e4 ya da c dikeyinde ve d5’e karşı baskı.',
+      planNoirs:
+        'c4’ü ...b5 ve ...Fb7 ile tutmak, ya da piyonu geri verip kendi filinin çaprazını açmak için ...c5 oynamak.',
+      piege:
+        'Karşılığında ...c5’i almadan c4 piyonunu geri vermek siyahı yirmi hamle boyunca oyunsuz bırakır.',
+    },
+    hollandaise: {
+      nom: 'Hollanda Savunması',
+      alias: 'hollanda savunması, hollanda',
+      idee: 'İlk hamleden itibaren ...e5 için oynamak ve şah kanadında saldırı elde etmek. Bedeli bilinir: e6 karesi ve şaha giden çapraz zayıflar.',
+      structure:
+        'f5 ile e6 ya da g6’da siyah piyonlar, kapalı bir merkez ve iki tarafa da yarayan bir f dikeyi.',
+      planBlancs:
+        'Açık renkli karelerden yararlanmak için g3 ve Fg2, ya da hemen açmak için Staunton Gambiti e4.',
+      planNoirs:
+        '...Af6, ...e6, ...Fe7, 0-0, sonra ...Ve8 ve ...e5. e5 sürüşü açılışın bütün anlamıdır.',
+      piege:
+        'İlk hamlelerde Vh5+ ve g5’teki file dikkat et: e6’daki delik ve h5-e8 çaprazı ilk hamlenin kusurudur.',
+    },
+    anglaise: {
+      nom: 'İngiliz Açılışı',
+      alias: 'ingiliz açılışı, ingiliz',
+      idee: 'Renkleri ters, bir tempo fazlası olan bir Sicilya. Tek bir merkez piyonunu bağlamadan d5 kontrol altına alınır.',
+      structure:
+        'Çok değişkendir: neredeyse her şeye geçer. Gücü budur ve teoriden çok sistemle oynanmasının nedeni de budur.',
+      planBlancs: 'Ac3, g3, Fg2, Af3, 0-0, sonra siyahın kurduğuna göre d4 ya da b4 sürüşü.',
+      planNoirs:
+        'Simetri için ...e5, Vezir Gambiti’ne geçmek için ...Af6 ve ...e6, ya da vezir kanadında bir savaş için ...c5.',
+      piege:
+        'd4’ü çok erken oynama: Vezir Gambiti’ne geçmek açılışın anlamını yok eder ve seni İngiliz’in kaçındığı teoriye sokar.',
+    },
+    reti: {
+      nom: 'Réti Açılışı',
+      alias: 'réti açılışı, réti, reti',
+      idee: 'Merkeze tek bir piyon koymadan d5 piyonuna uzaktan saldırmak. Merkez piyonlarla değil taşlarla alınır.',
+      structure: 'Başta merkezde hiç beyaz piyon yok, g2’de bir fil ve d5 ile c6’ya kalıcı baskı.',
+      planBlancs:
+        'g3, Fg2, 0-0, b3 ve Fb2: uzun çaprazlarda iki fil, sonra konum olgunlaşınca d4 ya da e4.',
+      planNoirs:
+        'd5’i ...c6 ve ...e6 ile tutmak, ya da c4’te alıp kapatmadan önce fili çıkarmak için ...Ff5 oynamak.',
+      piege:
+        'c4’te alıp piyonu tutmaya çalışmak vezir kanadına mal olur: beyaz a4 oynar ve siyahın yapısı dağılır.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'Temeller',

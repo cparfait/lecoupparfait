@@ -4319,6 +4319,332 @@ export const de: Traduction = {
     },
   },
 
+  fiches: {
+    italienne: {
+      nom: 'Italienische Partie',
+      alias: 'italienische partie, italienisch, italienische, giuoco piano',
+      idee: 'Die direkteste Entwicklung, die es gibt: Bauer ins Zentrum, Springer, Läufer, und der Läufer schaut auf f7, das schwächste Feld, solange der schwarze König nicht rochiert hat.',
+      structure:
+        'Bauern e4 gegen e5, ein symmetrisches Zentrum, das geschlossen bleibt, bis jemand d4 oder d5 spielt. Alles entscheidet sich in dem Moment, in dem es sich öffnet.',
+      planBlancs:
+        'Rochieren, dann c3 und d4 für ein großes Bauernzentrum. Sonst die langsame Version: d3, Sbd2, Sf1-g3 und ein Bauernangriff am Königsflügel.',
+      planNoirs:
+        'Dasselbe gespiegelt, c6 und d5, oder aber ...Sf6 in Richtung Zweispringerspiel, das schärfer ist.',
+      piege:
+        'Spiel nie Dh5 in der Hoffnung auf das Schäfermatt: Schwarz wehrt ab und entwickelt sich dabei, und du brauchst drei Züge, um die Dame nach Hause zu bringen.',
+    },
+    espagnole: {
+      nom: 'Spanische Partie',
+      alias: 'spanische partie, spanisch, spanische, spanier, ruy lopez',
+      idee: 'Den Verteidiger angreifen statt den Bauern: Der Läufer auf b5 schlägt e5 nicht, er neutralisiert den Springer, der ihn deckt.',
+      structure:
+        'Zentrum e4 gegen e5, von Weiß oft mit d3 und c3 wieder geschlossen. Diese Partien laufen lange ohne einen einzigen Bauerntausch.',
+      planBlancs:
+        'c3, d3, Sbd2, dann das Springermanöver nach f1 und g3 oder e3. Man gruppiert langsam um und greift danach am Königsflügel an.',
+      planNoirs:
+        'a6, um den Läufer zu vertreiben, dann d6, Le7, 0-0 und der Vorstoß ...b5, der am Damenflügel Raum gewinnt.',
+      piege:
+        'Die Arche Noah: Nach a6, b5 und c4 sperren die schwarzen Bauern den weißen Läufer auf b3 ein und gewinnen ihn glatt.',
+    },
+    'deux-cavaliers': {
+      nom: 'Zweispringerspiel',
+      alias: 'zweispringerspiel, zweispringerspiel im nachzuge, fegatello',
+      idee: 'Schwarz ignoriert die Drohung gegen f7 und entwickelt sich. Eine Wette auf das Rechnen: Die Stellung wird sofort scharf.',
+      structure:
+        'Ein offenes Zentrum, sobald d4 oder d5 kommt. In den ersten zehn Zügen zählen Bauern weniger als Zeit.',
+      planBlancs:
+        'Sg5, um sofort auf f7 zu schlagen, oder das ruhige d4. Das erste führt zum Fegatello, das zweite zu einer normalen Partie.',
+      planNoirs:
+        'Nach Sg5 ist d5 die Antwort, und auf keinen Fall schlägt man auf d5 mit dem Springer zurück.',
+      piege:
+        'Das Fegatello: 4.Sg5 d5 5.exd5 Sxd5 verliert wegen 6.Sxf7 Kxf7 7.Df3+. Richtig ist 5…Sa5, das den Läufer vertreibt und alles behält.',
+    },
+    ecossaise: {
+      nom: 'Schottische Partie',
+      alias: 'schottische partie, schottisch, schottische',
+      idee: 'Das Zentrum im dritten Zug öffnen, bevor Schwarz sich eingerichtet hat. Nichts auswendig zu lernen: Die Figuren kommen auf naheliegende Felder.',
+      structure:
+        'Das Zentrum öffnet sich sofort. Weiße und schwarze Bauern tauschen sich auf d4, übrig bleiben zwei Lager mit freien Figuren.',
+      planBlancs:
+        'Mit dem Springer auf d4 zurückschlagen, dann schnell entwickeln und die offenen Linien besetzen. Die Stellungen sind einfach, Fallen selten.',
+      planNoirs:
+        '...Lc5 oder ...Sf6, um den Springer auf d4 anzugreifen und dieselbe freie Entwicklung zu bekommen.',
+      piege:
+        'Spiel nach 4…Lc5 nicht automatisch Sxc6: Schwarz schlägt mit dxc6 zurück, und der Läufer auf c5 wird auf der Diagonale sehr stark.',
+    },
+    'gambit-roi': {
+      nom: 'Königsgambit',
+      alias: 'königsgambit',
+      idee: 'Einen Bauern geben, um das ganze Zentrum zu nehmen und die f-Linie zum schwarzen König zu öffnen. Die romantischste aller Eröffnungen und die riskanteste.',
+      structure:
+        'Offene f-Linie für Weiß, ein Mehrbauer für Schwarz, und die Diagonale e1-h4 gefährlich entblößt.',
+      planBlancs: 'Sf3, d4, Lc4 und Angriff auf der f-Linie, bevor Schwarz den Mehrbauern sichert.',
+      planNoirs:
+        'Den Bauern im richtigen Moment zurückgeben und auf den weißen König zielen: Das Feld g3 und die Diagonale nach e1 sind die Schwachpunkte.',
+      piege:
+        'Spiel nach 2.f4 exf4 nicht 3.Sf3 g5 4.h4, ohne zu wissen, wohin dein Turm geht: Die h-Linie öffnet sich in beide Richtungen.',
+    },
+    petroff: {
+      nom: 'Russische Verteidigung',
+      alias: 'russische verteidigung, russisch, russische, petrow',
+      idee: 'Auf einen Angriff mit einem symmetrischen Angriff antworten. Die solideste Eröffnung gegen 1.e4 und die mit den meisten Remis.',
+      structure:
+        'Oft ein Tausch der Zentrumsbauern und eine fast symmetrische Stellung, in der der kleinste Vorteil auf einer einzigen Linie ausgespielt wird.',
+      planBlancs:
+        'Sxe5 und dann d4, oder das ruhige Sc3. Der Vorteil ist minimal, und es braucht viel Zeit, ihn zu verwerten.',
+      planNoirs:
+        'Nach 3.Sxe5 erst d6 spielen und den Springer vertreiben, bevor man auf e4 schlägt. Nie sofort 3…Sxe4.',
+      piege:
+        '3.Sxe5 Sxe4 verliert Material wegen 4.De2: Der schwarze Springer ist angegriffen, und die e-Linie wendet sich gegen ihn.',
+    },
+    philidor: {
+      nom: 'Philidor-Verteidigung',
+      alias: 'philidor, philidor-verteidigung',
+      idee: 'e5 mit einem Bauern halten statt mit einer Figur. Solide und bewusst passiv: Später braucht es einen aktiven Plan.',
+      structure:
+        'Schwarze Bauern auf e5 und d6, die den Läufer auf f8 einsperren. Weiß hat mehr Raum, ohne etwas dafür zu geben.',
+      planBlancs:
+        'd4 zum Öffnen, Sc3, Lc4, und den Raum nutzen, während Schwarz den Läufer sortiert.',
+      planNoirs:
+        'Sf6, Le7, 0-0, dann ...c6 und ...d5 anstreben, um sich zu befreien. Ohne diesen Vorstoß bleibt die Stellung gedrückt.',
+      piege:
+        'Das Légal-Matt: Nach 3…d6 4.Lc4 Lg4 5.h3 Lh5 schenkt das Schlagen des Springers auf f3 ein Matt in drei. Fessle keinen Springer, den du nicht halten kannst.',
+    },
+    sicilienne: {
+      nom: 'Sizilianische Verteidigung',
+      alias: 'sizilianische verteidigung, sizilianisch, sizilianische, sizilianischen',
+      idee: 'Vom ersten Zug an die Symmetrie ablehnen. Schwarz tauscht einen Flügelbauern gegen einen Zentrumsbauern und bekommt die c-Linie.',
+      structure:
+        'Nach dem Tausch auf d4 hat Weiß einen Bauern auf e4 und die d-Linie, Schwarz die offene c-Linie und eine Mehrheit im Zentrum.',
+      planBlancs:
+        'Angriff am Königsflügel: f4, g4 und oft die lange Rochade, um die Bauern vorzuwerfen. Das Rennen ist das Thema der Eröffnung.',
+      planNoirs:
+        'Die c-Linie zum weißen König, der Vorstoß ...b5 und ein Springer auf c4 oder d4. Zähl die Tempi, bevor du verteidigst.',
+      piege:
+        'Schlag den Bauern auf b2 nicht mit der Dame, ohne zu rechnen: Oft wird sie gefangen, und Weiß bekommt den Angriff für einen Bauern.',
+    },
+    najdorf: {
+      nom: 'Sizilianische Najdorf-Variante',
+      alias: 'najdorf, najdorf-variante',
+      idee: 'Der Zug a6 vor allem anderen: Er nimmt den weißen Figuren das Feld b5 und bereitet ...b5 und ...e5 ohne Zugeständnis vor.',
+      structure:
+        'Ein offenes Zentrum, schwarze Bauern auf d6 und e6 oder e5 und ein dauerhaftes Loch auf d5, auf das Weiß zielt.',
+      planBlancs:
+        'Le3, f3, Dd2, lange Rochade, dann g4 und h4. Oder das klassische Lg5, das sofort angreift.',
+      planNoirs:
+        '...e5 oder ...e6, ...b5 und der Gegenangriff auf der c-Linie. Das Feld d5 verteidigt man mit Figuren, nicht mit Bauern.',
+      piege:
+        'Der Englische Angriff kommt schnell: Lässt du g4 und h4 tatenlos zu, fällt dein rochierter König in zehn Zügen.',
+    },
+    francaise: {
+      nom: 'Französische Verteidigung',
+      alias: 'französische verteidigung, französisch, französische, französischen',
+      idee: '...d5 vorbereiten, um im nächsten Zug auf e4 zu schlagen, und einen bekannten Nachteil akzeptieren: Der Läufer auf c8 bleibt lange eingesperrt.',
+      structure:
+        'Eine Bauernkette e6-d5 gegen e4-d4, nach e5 oft blockiert. Weiß hat Raum am Königsflügel, Schwarz die c-Linie und die Basis d4 als Angriffsziel.',
+      planBlancs:
+        'e5 zum Schließen, dann Angriff auf den König: f4, Sf3 und die Figuren nach h5 und g5.',
+      planNoirs:
+        'Mit ...c5 auf die Basis der Kette schlagen und ein Feld für den Läufer auf c8 finden: b7 nach ...b6, oder a6.',
+      piege:
+        'Lass nach 2.d4 d5 3.Sc3 Sf6 4.e5 deinen Springer auf f6 nicht ohne Feld: Er landet auf d7, und das schwarze Spiel erstickt.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kann-Verteidigung',
+      alias: 'caro-kann, caro kann, caro-kann-verteidigung',
+      idee: 'Französisch ohne den Makel: Man bereitet ...d5 mit dem Bauern c6 statt e6 vor, und der Läufer auf c8 behält seine Diagonale.',
+      structure:
+        'Oft wird ein schwarzer Bauer auf d5 gegen e4 getauscht, die Struktur ist gesund und ohne Schwächen. Die Endspiele sind gut für Schwarz.',
+      planBlancs:
+        'Die Vorstoßvariante heißt e5 und c4, die Abtauschvariante exd5 und ein Kampf um Raum. In beiden Fällen schnell spielen, damit Schwarz sich nicht festigt.',
+      planNoirs:
+        'Den Läufer auf c8 vor e6 nach f5 oder g4 bringen, sauber entwickeln und das Endspiel anstreben.',
+      piege:
+        'Antworte nach 2.d4 d5 3.exd5 cxd5 4.Ld3 nicht mit Lg4: f3 vertreibt den Läufer, und du verlierst das eben gewonnene Tempo.',
+    },
+    scandinave: {
+      nom: 'Skandinavische Verteidigung',
+      alias: 'skandinavische verteidigung, skandinavisch, skandinavische',
+      idee: 'Den Zentrumsbauern sofort tauschen, um den Preis eines frühen Damenausflugs, den man in Kauf nimmt. Die am leichtesten zu lernende Verteidigung gegen 1.e4.',
+      structure:
+        'Ein weißer Bauer auf d4, kein schwarzer Bauer im Zentrum und eine aktive schwarze Dame auf a5 oder d6.',
+      planBlancs:
+        'Sc3 mit Tempogewinn gegen die Dame, dann d4, Sf3, Lc4 und Rochade: Der ganze Vorteil ist die schnellere Entwicklung.',
+      planNoirs:
+        'Die Dame nach a5 oder d6, wo sie nicht mehr gejagt wird, dann Sf6, c6, Lf5, e6 und Rochade. Der Plan ist in jeder Partie derselbe.',
+      piege:
+        'Die Dame nach 3.Sc3 zurück nach d8 verschenkt zwei Tempi. Und steht sie auf a5, pass auf Ld2 mit folgendem Sd5 auf.',
+    },
+    pirc: {
+      nom: 'Pirc-Verteidigung',
+      alias: 'pirc, pirc-verteidigung',
+      idee: 'Weiß das ganze Zentrum nehmen lassen und dann mit ...e5 oder ...c5 darauf schlagen, wenn es zu groß geworden ist, um es zu halten.',
+      structure:
+        'Ein großes weißes Zentrum auf e4-d4, ein schwarzer Läufer auf g7 an der langen Diagonale und ein solider schwarzer König.',
+      planBlancs:
+        'f4 und der Österreichische Angriff, oder das ruhige Le2 und 0-0. Das Zentrum zu halten ist die einzige Pflicht.',
+      planNoirs:
+        'Lg7, 0-0, dann ...c5 oder ...e5, je nachdem, was Weiß gespielt hat. Der Läufer auf g7 muss am Ende d4 sehen.',
+      piege:
+        'Vergisst du, das Zentrum anzugreifen, spielt Weiß e5, und dein Läufer auf g7 starrt bis zum Schluss auf den eigenen Springer.',
+    },
+    alekhine: {
+      nom: 'Aljechin-Verteidigung',
+      alias: 'aljechin-verteidigung, aljechin, alekhine',
+      idee: 'e5 provozieren, damit der weiße Bauer einen Vorstoß macht, den er verteidigen muss, und ihn dann mit ...d6 stören.',
+      structure:
+        'Sehr weit vorgerückte weiße Bauern, oft e5 und d4 oder sogar c4: viel Raum und ebenso viele Punkte, die gehalten werden müssen.',
+      planBlancs:
+        'Die vier Bauern e5, d4, c4 und f4, wenn du das Risiko magst, sonst Sf3, Le2 und eine ruhige Raumpartie.',
+      planNoirs:
+        '...d6 gegen e5, tauschen und die Felder nutzen, die die weißen Bauern hinter sich gelassen haben.',
+      piege:
+        'Der schwarze Springer wird am Anfang dreimal hintereinander verjagt: Zähl genau seine Rückzugsfelder, bevor du ihn losschickst.',
+    },
+    'gambit-dame': {
+      nom: 'Damengambit',
+      alias: 'damengambit',
+      idee: 'Kein echtes Gambit: Schlägt Schwarz auf c4, holt sich Weiß den Bauern mit e3 oder Da4 zurück, wann es will.',
+      structure:
+        'Spannung im Zentrum zwischen c4 und d5. Alles hängt davon ab, wer zuerst schlägt und womit.',
+      planBlancs:
+        'Sc3, Sf3, Lg5, e3: Du entwickelst, hältst die Spannung, und der Minoritätsangriff am Damenflügel kommt später.',
+      planNoirs:
+        'd5 mit e6 oder c6 halten, oder auf c4 schlagen und das Zentrum gegen Entwicklung zurückgeben.',
+      piege:
+        'Die Elefantenfalle: Nach Lg5 Sbd7 verliert Sxd5 eine Figur wegen Sxd5 Lxd8 Lb4+. Schlag keinen „gefesselten“ Bauern, der gar nicht gefesselt ist.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Angenommenes Damengambit',
+      alias: 'angenommenes damengambit',
+      idee: 'Das Zentrum sofort zurückgeben, um Zeit zu gewinnen und die Figuren aufzustellen. Schwarz behält den Bauern nicht, und darum geht es auch nicht.',
+      structure:
+        'Weiße Bauern auf e3-d4 gegen einen schwarzen Bauern irgendwo auf der c-Linie; Weiß hat ein bewegliches Zentrum, Schwarz die c-Linie.',
+      planBlancs:
+        'e3 oder e4, auf c4 zurückschlagen und im richtigen Moment d4-d5 vorstoßen. Der entstehende Isolani ist eine Waffe, kein Makel.',
+      planNoirs:
+        '...e6, ...c5 und ...Sc6 gegen d4. Der Läufer auf c8 kommt heraus, bevor er eingesperrt wird.',
+      piege:
+        'Versuch nicht, den Bauern auf c4 mit ...b5 zu behalten: Weiß spielt a4, und deine Struktur am Damenflügel bricht zusammen.',
+    },
+    slave: {
+      nom: 'Slawische Verteidigung',
+      alias: 'slawische verteidigung, slawisch, slawische',
+      idee: 'd5 mit c6 statt mit e6 decken: Der Läufer auf c8 behält seinen Ausweg, und das ist der ganze Unterschied zum normalen Damengambit.',
+      structure:
+        'Sehr solide Bauern auf c6 und d5. Schwarz hat keine Schwächen, aber auch kein Spiel, bis ...dxc4 oder ...e6 kommt.',
+      planBlancs: 'Sf3, Sc3, e3, dann Ld3 und 0-0; danach sucht man e4, um das Zentrum zu öffnen.',
+      planNoirs:
+        '...dxc4 mit folgendem ...Lf5 oder ...b5, oder der langsame Plan ...e6, ...Sbd7 und später ...dxc4.',
+      piege:
+        'Die Abtauschfalle: Nach 3…c6 4.cxd5 cxd5 ist die Stellung streng symmetrisch und gibt Weiß nichts. Tausch nur so, wenn du remis willst.',
+    },
+    londres: {
+      nom: 'Londoner System',
+      alias: 'londoner system, london',
+      idee: 'Den Läufer vor e3 herausbringen, um ihn nicht einzusperren. Ein System: dieselben sechs Züge, egal was Schwarz spielt.',
+      structure:
+        'Weiße Bauern auf d4 und e3, ein schwarzer Bauer auf d5, ein geschlossenes Zentrum. Gespielt wird um das Feld e5 und am Königsflügel.',
+      planBlancs:
+        'e3, Ld3, Sbd2, c3, dann Se5 und ein langsamer Angriff auf den schwarzen König. Nichts auswendig zu lernen, alles zu verstehen.',
+      planNoirs:
+        'Mit ...Sbd7 und ...c5 um e5 kämpfen oder den Läufer auf f4 mit ...Ld6 tauschen. Ist dieser Läufer weg, verliert das System seinen Biss.',
+      piege:
+        'Spiel nicht Ld3, bevor der Läufer auf c8 herausgekommen ist: Schwarz antwortet Lf5 und tauscht deinen besten Angreifer.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimzowitsch-Indische Verteidigung',
+      alias: 'nimzowitsch-indische verteidigung, nimzoindisch, nimzo-indisch, nimzo',
+      idee: 'Den Springer auf c3 fesseln, um e4 zu verhindern. Schwarz tauscht einen Läufer gegen einen Springer und bekommt die Kontrolle über die weißen Felder.',
+      structure:
+        'Oft weiße Doppelbauern auf der c-Linie nach ...Lxc3: eine Schwäche gegen das Läuferpaar. Die ganze Partie beginnt mit diesem Tausch.',
+      planBlancs:
+        'a3, um den Tausch zu erzwingen, oder Dc2, um die Doppelbauern zu vermeiden. Dann e4 um jeden Preis und das Läuferpaar in offener Stellung.',
+      planNoirs:
+        'e4 so lange wie möglich verhindern, die Doppelbauern auf der c-Linie festlegen und ...c5, ...d6, ...Sc6 spielen.',
+      piege:
+        'Gib den Läufer auf b4 nicht umsonst her: Geht er, ohne a3 provoziert oder die Bauern verdoppelt zu haben, hat Schwarz das Läuferpaar verschenkt.',
+    },
+    'est-indienne': {
+      nom: 'Königsindische Verteidigung',
+      alias: 'königsindische verteidigung, königsindisch, königsindische',
+      idee: 'Weiß das ganze Zentrum nehmen lassen, hinter dem Läufer auf g7 rochieren und dann alles mit ...e5 sprengen.',
+      structure:
+        'Ein großes weißes Zentrum, eine Bauernkette und ein Kampf der Flügel: Weiß am Damenflügel, Schwarz am Königsflügel.',
+      planBlancs:
+        'e4, Le2, 0-0, dann d5 und der Vorstoß c5 am Damenflügel. Halt das Zentrum und sorg dich nicht zu früh um den schwarzen Angriff.',
+      planNoirs:
+        '...e5, dann ...f5, ...g4 und die Bauern gegen den weißen König. Die schärfste Eröffnung, die es gegen 1.d4 gibt.',
+      piege:
+        'Schließt sich das Zentrum mit d5 und du hast ...f5 nicht gespielt, fehlt deinem Angriff die Munition: Das Rennen ist verloren, bevor es beginnt.',
+    },
+    grunfeld: {
+      nom: 'Grünfeld-Verteidigung',
+      alias: 'grünfeld-verteidigung, grünfeld, grunfeld, grünfeld-indisch',
+      idee: 'Das Zentrum angreifen, noch bevor man rochiert. Schwarz überlässt das Zentrum, um es mit Figuren anzugreifen: die hypermoderne Eröffnung schlechthin.',
+      structure:
+        'Ein großes weißes Bauernzentrum auf c3-d4-e4 gegen einen Läufer auf g7 und den Bauern ...c5. Alles hängt davon ab, wie fest dieses Zentrum ist.',
+      planBlancs:
+        'e4-d4-c3 aufbauen und vorrücken: Hält das Zentrum, erdrückt es. Le3, Sf3, Le2, 0-0.',
+      planNoirs:
+        '...Lg7, ...c5, ...Sc6 und Druck auf d4. Um den Läufer auf g7 dreht sich die ganze Partie.',
+      piege:
+        'Schlag den Bauern auf d4 nicht zu früh mit der Dame: Weiß gewinnt zwei Tempi, und dein König hat noch nicht rochiert.',
+    },
+    catalane: {
+      nom: 'Katalanische Eröffnung',
+      alias: 'katalanische eröffnung, katalanisch, katalanische',
+      idee: 'Ein Läufer auf g2, der quer über das Brett auf d5 schaut. Langsamer Druck ohne Risiko, und ohne Plan sehr schwer zu begegnen.',
+      structure:
+        'Ein weißer Bauer auf d4, ein schwarzer Bauer auf d5, der oft auf c4 getauscht wird, und eine offene lange weiße Diagonale.',
+      planBlancs:
+        'Lg2, 0-0, Dc2 oder Da4, um c4 zurückzuholen, dann e4 oder Druck auf der c-Linie und gegen d5.',
+      planNoirs:
+        'c4 mit ...b5 und ...Lb7 halten, oder den Bauern zurückgeben und ...c5 spielen, um die Diagonale des eigenen Läufers zu öffnen.',
+      piege:
+        'Wer den Bauern auf c4 zurückgibt, ohne dafür ...c5 zu bekommen, hat als Schwarzer zwanzig Züge lang kein Spiel.',
+    },
+    hollandaise: {
+      nom: 'Holländische Verteidigung',
+      alias: 'holländische verteidigung, holländisch, holländische',
+      idee: 'Vom ersten Zug an auf ...e5 spielen und einen Angriff am Königsflügel bekommen. Der Preis ist bekannt: Das Feld e6 und die Diagonale zum König sind geschwächt.',
+      structure:
+        'Schwarze Bauern auf f5 und e6 oder g6, ein geschlossenes Zentrum und eine f-Linie, die beiden Seiten dient.',
+      planBlancs:
+        'g3 und Lg2, um die weißen Felder zu nutzen, oder das Staunton-Gambit e4, um sofort zu öffnen.',
+      planNoirs:
+        '...Sf6, ...e6, ...Le7, 0-0, dann ...De8 und ...e5. Der Vorstoß e5 ist der ganze Sinn der Eröffnung.',
+      piege:
+        'Pass in den ersten Zügen auf Dh5+ und den Läufer auf g5 auf: Das Loch auf e6 und die Diagonale h5-e8 sind der Makel des ersten Zuges.',
+    },
+    anglaise: {
+      nom: 'Englische Eröffnung',
+      alias: 'englische eröffnung, englisch, englische',
+      idee: 'Sizilianisch mit vertauschten Farben und einem Mehrtempo. Man bringt d5 unter Kontrolle, ohne einen einzigen Zentrumsbauern festzulegen.',
+      structure:
+        'Sehr vielfältig: Sie geht in fast alles über. Das ist ihre Stärke und der Grund, warum man sie eher als System denn nach Theorie spielt.',
+      planBlancs:
+        'Sc3, g3, Lg2, Sf3, 0-0, dann der Vorstoß d4 oder b4, je nachdem, was Schwarz aufgebaut hat.',
+      planNoirs:
+        '...e5 für die Symmetrie, ...Sf6 und ...e6, um ins Damengambit überzugehen, oder ...c5 für einen Kampf am Damenflügel.',
+      piege:
+        'Spiel d4 nicht zu früh: Der Übergang ins Damengambit nimmt der Eröffnung ihren Sinn und führt dich in die Theorie, die Englisch vermeiden wollte.',
+    },
+    reti: {
+      nom: 'Réti-Eröffnung',
+      alias: 'réti-eröffnung, reti-eröffnung, réti, reti',
+      idee: 'Den Bauern auf d5 aus der Ferne angreifen, ohne einen einzigen Bauern ins Zentrum zu stellen. Das Zentrum nimmt man mit Figuren, nicht mit Bauern.',
+      structure:
+        'Zu Beginn kein weißer Bauer im Zentrum, ein Läufer auf g2 und dauerhafter Druck auf d5 und c6.',
+      planBlancs:
+        'g3, Lg2, 0-0, b3 und Lb2: zwei Läufer auf den langen Diagonalen, dann d4 oder e4, wenn die Stellung reif ist.',
+      planNoirs:
+        'd5 mit ...c6 und ...e6 halten, oder auf c4 schlagen und ...Lf5 spielen, um den Läufer vor dem Schließen herauszubringen.',
+      piege:
+        'Auf c4 zu schlagen und den Bauern behalten zu wollen kostet den Damenflügel: Weiß spielt a4, und die schwarze Struktur zerfällt.',
+    },
+  },
+
   lecons: {
     bases: {
       title: 'Die Grundlagen',
