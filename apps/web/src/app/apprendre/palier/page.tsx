@@ -245,17 +245,18 @@ export default function PalierPage() {
              levier hors sujet. */
           <div className="p-5">
             <p className="max-w-2xl text-[15px] leading-relaxed text-muted">{t('tier.unknown')}</p>
+            {/* Un bouton ne passe pas à la ligne d'ordinaire. Ces phrases-ci sont plus
+                larges que la carte sur un téléphone, et leur fin était coupée. */}
             <div className="mt-4 flex flex-wrap gap-2">
               <ButtonLink
                 href="/apprendre/niveau"
                 variant="primary"
                 size="lg"
+                className="h-auto! min-h-13 max-w-full whitespace-normal! py-2"
                 icon={<Target size={16} />}
               >
                 {t('tier.takeTest')}
               </ButtonLink>
-              {/* Un bouton ne passe pas à la ligne d'ordinaire. Cette phrase-ci est plus
-                  large que la carte sur un téléphone, et sa fin était coupée. */}
               <Button
                 size="lg"
                 className="h-auto! min-h-13 max-w-full whitespace-normal! py-2"
@@ -538,7 +539,7 @@ function CarteLevier({
         </span>
       </span>
 
-      <ArrowRight size={16} className="mt-1 shrink-0 text-faint" aria-hidden />
+      <ArrowRight size={16} className="mt-1 shrink-0 text-faint rtl:-scale-x-100" aria-hidden />
     </Link>
   )
 }
@@ -572,6 +573,6 @@ function libelleDeLaCible(
     case 'puzzle':
       return t('tier.puzzlesOnTheme')
     case 'page':
-      return cible.label
+      return t(cible.label)
   }
 }

@@ -42,7 +42,7 @@ export type CibleLevier =
   /** Un thème de puzzles, par son identifiant Lichess. */
   | { type: 'puzzle'; theme: MotifId | 'all' }
   /** N'importe quelle autre page de l'application. */
-  | { type: 'page'; href: string; label: string }
+  | { type: 'page'; href: string; label: TranslationKey }
 
 export interface Levier {
   /**
@@ -156,7 +156,7 @@ export const PALIERS: Palier[] = [
         cible: {
           type: 'page',
           href: '/apprendre#mats-ouverture',
-          label: 'Les mats de l’ouverture',
+          label: 'lecons.mats-ouverture.title',
         },
       },
       {
@@ -196,7 +196,7 @@ export const PALIERS: Palier[] = [
         id: 'le-memo-avant',
         titre: 'paliers.voir-ladversaire.leviers.le-memo-avant.titre',
         pourquoi: 'paliers.voir-ladversaire.leviers.le-memo-avant.pourquoi',
-        cible: { type: 'page', href: '/apprendre/principes', label: 'Les principes et le mémo' },
+        cible: { type: 'page', href: '/apprendre/principes', label: 'nav.principes' },
       },
       {
         id: 'le-mat-en',
@@ -235,7 +235,7 @@ export const PALIERS: Palier[] = [
         id: 'les-enjeux-de',
         titre: 'paliers.un-plan.leviers.les-enjeux-de.titre',
         pourquoi: 'paliers.un-plan.leviers.les-enjeux-de.pourquoi',
-        cible: { type: 'page', href: '/ouvertures/enjeux', label: 'Les enjeux des ouvertures' },
+        cible: { type: 'page', href: '/ouvertures/enjeux', label: 'stakesList.title' },
       },
       {
         id: 'eliminer-le-defenseur',
@@ -274,7 +274,7 @@ export const PALIERS: Palier[] = [
         id: 'les-finales-objectif',
         titre: 'paliers.technique.leviers.les-finales-objectif.titre',
         pourquoi: 'paliers.technique.leviers.les-finales-objectif.pourquoi',
-        cible: { type: 'page', href: '/finales', label: 'Les finales' },
+        cible: { type: 'page', href: '/finales', label: 'nav.endgames' },
       },
       {
         id: 'le-sacrifice-qui',
@@ -313,7 +313,7 @@ export const PALIERS: Palier[] = [
         id: 'relire-ses-propres',
         titre: 'paliers.prophylaxie.leviers.relire-ses-propres.titre',
         pourquoi: 'paliers.prophylaxie.leviers.relire-ses-propres.pourquoi',
-        cible: { type: 'page', href: '/analyse', label: 'Analyser une partie' },
+        cible: { type: 'page', href: '/analyse', label: 'nav.analyseGame' },
       },
       {
         id: 'les-positions-ou',
