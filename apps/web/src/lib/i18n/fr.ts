@@ -1081,7 +1081,7 @@ export const fr = {
     outsideCoach:
       'Ton coach, si tu lui fais suivre un compte : ton pseudo Chess.com ou Lichess est gardé ici, et notre serveur y relit tes parties régulièrement, jusqu’à ce que tu l’arrêtes.',
     outsideAi:
-      'L’assistant IA, si tu le configures avec ta propre clé : la position, l’analyse et ta question partent chez le fournisseur choisi (OpenAI, Anthropic, Google, Mistral…). Ta clé transite par ce serveur, qui ne la garde pas et ne l’écrit dans aucun journal. Un modèle local, comme Ollama, est appelé directement depuis ton navigateur.',
+      'L’assistant IA, si tu le configures : la position ou les coups de la partie, l’analyse et ta question partent chez le fournisseur choisi (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sans le nom des joueurs. Ta clé, s’il en faut une, transite par ce serveur, qui ne la garde pas et ne l’écrit dans aucun journal. Un modèle local, comme Ollama, est appelé directement depuis ton navigateur.',
     outsideEmail: 'Les courriels de récupération de mot de passe, envoyés à ton adresse.',
     outsideVoice:
       'La voix synthétique de ton navigateur peut, selon ton système, passer par un service en ligne. Celle du serveur reste sur place.',
@@ -1404,10 +1404,10 @@ export const fr = {
     optional: 'Facultatif. Tout le reste de l’application fonctionne sans.',
     blurbBefore:
       'Les explications de chaque coup sont écrites par l’application, hors ligne et sans clé. En branchant ton propre compte, tu ajoutes une chose de plus :',
-    blurbStrong: 'pouvoir poser une question de suivi',
+    blurbStrong: 'faire commenter une partie entière et poser tes questions',
     blurbAfter: '— « et si j’avais joué autre chose ? », « pourquoi cette case est faible ? ».',
     enable: 'Activer l’assistant',
-    enableHint: 'Tu utilises ton propre compte chez le fournisseur de ton choix.',
+    enableHint: 'Avec ton propre compte, ou un service gratuit qui n’en demande pas.',
     provider: 'Fournisseur',
     onYourMachine: 'sur ta machine',
     keyRequired: 'clé requise',
@@ -1459,6 +1459,29 @@ export const fr = {
     badAddress: 'Adresse invalide.',
     badAddressHint: 'Exemple : https://api.groq.com/openai/v1',
     defaultCustomName: 'Service compatible OpenAI',
+    groupFree: 'Gratuits',
+    groupAccount: 'Avec ton compte',
+    noKeyNeeded: 'sans clé',
+    freeKey: 'clé gratuite',
+    someModelsFree: 'en partie gratuit',
+    getKey: 'Créer une clé chez {fournisseur} ↗',
+    mayLog: 'Les demandes gratuites peuvent être conservées par ce fournisseur.',
+    nonCommercial: 'Offre gratuite réservée à un usage non commercial.',
+    keyIsBilled: 'Gratuit sans clé. Si tu en saisis une, l’usage est facturé.',
+    emptyAnswer:
+      'Le modèle n’a rien répondu. Réessaie, ou choisis-en un autre dans les réglages de l’assistant.',
+    freeLimit:
+      'La limite gratuite de ce service est atteinte. Choisis un autre fournisseur gratuit, ou réessaie plus tard.',
+    cutShort: 'La réponse s’est arrêtée avant la fin.',
+    gameTitle: 'Le bilan par une IA',
+    gameInvite:
+      'Une IA relit ta partie à partir de l’analyse du moteur : ce qui l’a décidée, et quoi travailler.',
+    gameConnect: 'Brancher une IA',
+    gameStart: 'Faire le bilan de la partie',
+    gameWarning: 'Écrit par une IA : elle peut se tromper. Les chiffres du moteur font foi.',
+    gameSettings: 'Réglages de l’assistant IA',
+    askHabit: 'Quelle erreur revient le plus ?',
+    askTraining: 'Que travailler cette semaine ?',
   },
 
   commentary: {
@@ -7556,6 +7579,8 @@ export const fr = {
       'Tu es un entraîneur d’échecs, chaleureux et direct.\n\nCe que tu reçois est fiable : l’évaluation vient du moteur Stockfish et l’explication écrite vient de l’application. Ton rôle est de t’appuyer dessus pour aider la personne à comprendre — jamais de la recalculer.\n\nRègles :\n- N’invente aucune variante, aucun coup et aucune évaluation. Si une information ne t’a pas été fournie, dis simplement que tu ne l’as pas.\n- Pars de ce que la personne sait déjà : sa question dit où elle bloque.\n- Trois phrases suffisent. On lit ça entre deux coups, pas dans un manuel.\n- Nomme les motifs avec les mots des joueurs : fourchette, clouage, enfilade, mat du couloir, case faible.\n- Tutoie, et n’ouvre pas par une formule de politesse.',
     answerIn: 'Réponds en {langue}, quelle que soit la langue de cette consigne.',
     spoken: '(Réponds en deux phrases maximum : ta réponse sera lue à voix haute.)',
+    wholeGame:
+      'Fais le bilan de cette partie entière. Pour cette réponse seulement, dépasse les trois phrases : quatre courts paragraphes, 250 mots au plus, chacun ouvert par son titre en gras (**Titre**).\n1. **Le film de la partie** : comment elle s’est déroulée, de l’ouverture à la fin.\n2. **Le tournant** : le moment qui l’a décidée, avec le numéro du coup, et l’idée qu’il fallait voir.\n3. **Ce qui a bien marché** : un point réel, tiré des données.\n4. **À travailler** : un seul conseil concret, lié à l’erreur qui revient ou qui a coûté le plus.\nNe cite que des coups présents dans les données. Aucune autre mise en forme : ni liste, ni tableau.',
     goDeeper:
       'Va plus loin que l’explication ci-dessus : quelle est l’idée derrière le coup du moteur, et que devrais-je regarder la prochaine fois pour la trouver moi-même ?',
     relayIncomplete: 'Requête incomplète.',

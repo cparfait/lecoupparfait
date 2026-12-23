@@ -20,6 +20,9 @@
 
 const STORAGE_KEY = 'coupparfait.ia.cles'
 
+/** Prévient les composants montés qu'une clé vient de changer. */
+const CLES_CHANGEES = 'coupparfait:ia-cles'
+
 type Trousseau = Record<string, string>
 
 function lire(): Trousseau {
@@ -44,6 +47,19 @@ function ecrire(trousseau: Trousseau): void {
   } catch {
     // Sans conséquence : la clé reste valable pour la session en cours.
   }
+  window.dispatchEvent(new Event(CLES_CHANGEES))
+}
+
+/**
+ * Suit les changements de clé. Rend de quoi se désabonner.
+ *
+ * Les réglages s'ouvrent désormais par-dessus l'analyse : l'écran qui attend la
+ * clé est déjà monté quand on la colle, et rien d'autre ne l'avertirait — elle
+ * vit hors de React.
+ */
+export function suivreCles(rappel: () => void): () => void {
+  window.addEventListener(CLES_CHANGEES, rappel)
+  return () => window.removeEventListener(CLES_CHANGEES, rappel)
 }
 
 /** Clé enregistrée pour un fournisseur, ou chaîne vide s'il n'y en a pas. */
@@ -76,4 +92,5 @@ export function effacerToutesLesCles(): void {
   } catch {
     // Sans conséquence.
   }
+  window.dispatchEvent(new Event(CLES_CHANGEES))
 }

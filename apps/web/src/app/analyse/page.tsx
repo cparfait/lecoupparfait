@@ -79,6 +79,7 @@ import { RelectureGuidee } from '@/components/analysis/RelectureGuidee.tsx'
 import { TexteAvecTermes } from '@/components/analysis/TexteAvecTermes.tsx'
 import { chargerAnalyse, enregistrerAnalyse } from '@/lib/analysis/enregistrees.ts'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
+import { BilanIA } from '@/components/ia/BilanIA.tsx'
 import { QuestionLibre } from '@/components/ia/QuestionLibre.tsx'
 import { contexteDuCoupAnalyse, questionApprofondir } from '@/lib/ia/contexte.ts'
 import { useSan } from '@/lib/notation.ts'
@@ -1232,6 +1233,12 @@ export function ReviewScreen({
     // est ouverte, et sans lui elles restaient dans l'état d'avant la réponse.
   }, [move, demo, etatEnigme])
 
+  // Le même bilan dans les deux vues : dans la colonne en vue détaillée, au
+  // dernier coup en pas à pas.
+  const bilanIA = (
+    <BilanIA outcome={outcome} camp={side} issue={issue} lectureSeule={lectureSeule} />
+  )
+
   const check = useMemo(() => {
     if (!move) return { square: null, mate: false }
     const board = new Chess(move.fenAfter, { skipValidation: true })
@@ -1529,6 +1536,7 @@ export function ReviewScreen({
           enigme={etatEnigme}
           essais={essais}
           onReveler={reveler}
+          fin={bilanIA}
         />
       ) : (
         <div className="grille-analyse">
@@ -1639,6 +1647,8 @@ export function ReviewScreen({
               motifs={coach[side ?? orientation].suggestedThemes}
               locale={locale}
             />
+
+            {bilanIA}
 
             {/* Verdict du coup courant */}
             {move && style && explanation && (

@@ -50,6 +50,7 @@ export const anthropicProvider: AIProvider = {
   id: 'anthropic',
   name: 'Anthropic (Claude)',
   needsKey: true,
+  keyUrl: 'https://console.anthropic.com/settings/keys',
 
   chatUrl: () => 'https://api.anthropic.com/v1/messages',
   streamChatUrl: () => 'https://api.anthropic.com/v1/messages',
@@ -92,9 +93,21 @@ export const anthropicProvider: AIProvider = {
     try {
       const event = JSON.parse(line.slice(5).trim()) as {
         type?: string
-        delta?: { text?: string }
+        delta?: { text?: string; stop_reason?: string }
+        error?: { type?: string; message?: string }
       }
-      return event.type === 'content_block_delta' ? (event.delta?.text ?? null) : null
+      if (event.type === 'content_block_delta') {
+        const texte = event.delta?.text
+        return texte ? { genre: 'texte', texte } : null
+      }
+      // Émise au milieu d'un corps HTTP 200 : rien d'autre ne la signalerait.
+      if (event.type === 'error' && event.error) {
+        return { genre: 'erreur', message: event.error.message ?? event.error.type ?? '' }
+      }
+      if (event.type === 'message_delta' && event.delta?.stop_reason === 'max_tokens') {
+        return { genre: 'coupure' }
+      }
+      return null
     } catch {
       return null
     }
