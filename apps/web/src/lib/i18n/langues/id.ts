@@ -4491,53 +4491,2708 @@ export const id: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Kuasai pusat dengan pion.',
+      pourquoi:
+        'Pion di pusat merebut ruang, membuka garis untuk buahmu, dan memberi mereka dua kali lipat petak dibanding di tepi papan.',
+      sauf: 'Pembukaan yang mengendalikannya dari jauh, seperti Hindia Raja dan Sisilia, sengaja melepaskannya untuk menyerangnya kemudian.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Keluarkan kuda sebelum gajah.',
+      pourquoi:
+        'Di kebanyakan pembukaan kuda hanya punya satu petak bagus, gajah punya tiga atau empat. Mainkan dulu yang sudah pasti, simpan pilihan untuk nanti.',
+      sauf: 'Sistem yang mengeluarkan gajah lebih dulu memang dibuat untuk itu: London, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Jangan gerakkan buah yang sama dua kali tanpa alasan.',
+      pourquoi:
+        'Setiap langkah yang terbuang adalah hadiah. Mengembangkan delapan buah dalam delapan langkah berarti masuk permainan tengah dengan pasukan lengkap.',
+      sauf: 'Jika langkah lawan menyerang buah itu dan mundur adalah pilihan paling ringan, mundurlah.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rokade lebih awal, dan di sisi yang benar.',
+      pourquoi:
+        'Raja di pusat menjadi sasaran setiap garis yang terbuka. Rokade mengamankan raja dan mengaktifkan benteng dalam satu langkah.',
+      sauf: 'Jika lawan sudah rokade di sisi berlawanan dan adu pion sudah dimulai, raja boleh tetap di pusat agar tidak menjadi sasaran.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Jangan keluarkan menteri terlalu dini.',
+      pourquoi:
+        'Nilainya sembilan poin: apa pun yang menyerangnya mendapat tempo. Menteri yang keluar di langkah tiga menghabiskan sepuluh langkah berikutnya untuk lari.',
+      sauf: 'Beberapa pembukaan langsung mengeluarkannya dan menerima risikonya, misalnya Skandinavia, tempat ia menetap di a5 dengan sebuah rencana.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Jangan dorong pion tepi sebelum perkembangan selesai.',
+      pourquoi:
+        'Pion yang maju tidak kembali, dan meninggalkan petak yang tak akan dijaga siapa pun lagi.',
+      sauf: 'Keuntungan waktu atau ruang yang jelas sepadan dengan satu langkah: h3 untuk mencegah pin, a4 untuk menahan perluasan lawan.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Hubungkan kedua bentengmu.',
+      pourquoi:
+        'Ketika tak ada lagi yang di antara mereka, perkembangan selesai: tandanya kamu boleh mulai bermain untuk menang.',
+      sauf: 'Hampir tidak ada. Inilah prinsip paling bisa diandalkan di daftar ini.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Jangan mengejar mat empat langkah.',
+      pourquoi:
+        'Mat anak sekolah dan kerabatnya kalah melawan siapa pun yang mengenalnya, dan kamu tertinggal tiga tempo perkembangan.',
+      sauf: 'Tetap harus dikenal agar bisa ditangkis: untuk itulah bab “Mat di pembukaan”.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Perbaiki buah terburukmu.',
+      pourquoi:
+        'Saat tak ada rencana terlihat, pertanyaan “buahku yang mana yang paling sedikit bekerja?” selalu memunculkan satu.',
+      sauf: 'Jika ada taktik, itu yang utama: rencana tak bisa mengganti buah yang bisa dimenangkan tetapi dibiarkan.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Tempat benteng adalah lajur terbuka.',
+      pourquoi:
+        'Benteng bernilai lima poin hanya jika ia melihat jauh. Di lajur tertutup, ia cuma menatap pionnya sendiri.',
+      sauf: 'Lajur setengah terbuka dengan pion lemah lawan lebih baik daripada lajur terbuka yang tak menuju ke mana-mana.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Serang di sisi tempat ruangmu lebih luas.',
+      pourquoi:
+        'Ruang diukur dari pion yang maju. Menyerang di tempat sempit berarti dua buah melawan empat.',
+      sauf: 'Raja lawan yang terbuka membenarkan serangan di mana saja, bahkan satu lawan tiga.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Sebelum menyerang di sayap, amankan pusat.',
+      pourquoi:
+        'Serangan sayap dibantah dengan satu langkah di pusat: garis terbuka di tempat rajamu, dan serangan tak sempat tiba.',
+      sauf: 'Dengan rokade berlawanan, perlombaan dimulai dan hitungan tempo menggantikan prinsip ini.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Jangan menukar tanpa tahu apa yang tersisa.',
+      pourquoi:
+        'Setiap pertukaran menyederhanakan, dan penyederhanaan menguntungkan pihak yang unggul materi. Kalau itu lawan, kamu yang rugi.',
+      sauf: 'Menukar untuk menyingkirkan buah yang menyerang rajamu hampir selalu baik, bahkan saat posisimu lebih buruk.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Dua kelemahan lebih baik daripada satu.',
+      pourquoi:
+        'Posisi jarang runtuh karena satu titik lemah: ciptakan yang kedua di ujung lain, dan pertahanan tak bisa menjaga keduanya.',
+      sauf: 'Jika kelemahan pertama cukup untuk memenangkan materi sekarang, jangan cari yang kedua.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Lihat langkah lawan yang paling jahat sebelum melangkah.',
+      pourquoi:
+        'Inilah versi singkat daftar periksa. Memeriksa satu langkah saja, yang paling agresif, mencegah hampir semua blunder.',
+      sauf: 'Tidak ada. Prinsip ini tak mengenal pengecualian.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Setelah unggul materi, sederhanakan.',
+      pourquoi:
+        'Satu buah lebih di papan kosong menentukan partai; buah yang sama di posisi rumit hilang dalam satu langkah.',
+      sauf: 'Jangan sederhanakan ke permainan akhir yang pada dasarnya remis: gajah salah warna, pion a atau h yang terisolasi.',
+    },
+    'active-ton-roi': {
+      regle: 'Aktifkan rajamu.',
+      pourquoi:
+        'Tanpa menteri, raja menjadi buah yang kuat dan bebas. Yang membiarkannya di belakang bermain kurang satu buah.',
+      sauf: 'Selama masih ada menteri atau dua benteng di tiap pihak, raja adalah sasaran.',
+    },
+    'la-tour-se-place': {
+      regle: 'Benteng berdiri di belakang pion bebas.',
+      pourquoi:
+        'Di belakang, ruang benteng bertambah seiring majunya pion, milikmu ataupun milik lawan. Di depan, ia terdesak.',
+      sauf: 'Di baris ketujuh, benteng yang memakan pion sering lebih baik daripada aturannya.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Ciptakan pion bebas di sisi tempat kamu punya mayoritas.',
+      pourquoi:
+        'Dua pion melawan satu pasti menghasilkan pion bebas. Inilah rencana paling mekanis di permainan akhir.',
+      sauf: 'Jika mayoritasmu ada di sisi raja lawan, hasilnya hanya pion bebas yang langsung ia hentikan.',
+    },
+    'prends-l-opposition': {
+      regle: 'Ambil oposisi.',
+      pourquoi:
+        'Di permainan akhir raja dan pion, yang memaksa lawan menyingkir menang. Oposisi memberi tahu itu sejak awal.',
+      sauf: 'Posisi dengan banyak pion diputuskan dulu dengan menghitung tempo; oposisi hanya menyelesaikan kasus sederhana.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Hitung sebelum berlari.',
+      pourquoi:
+        'Aturan persegi, atau hitungan sederhana: dalam lima detik kamu tahu apakah raja mengejar pion. Lebih andal daripada firasat apa pun.',
+      sauf: 'Pion yang saling menghalangi merusak persegi: saat itu kamu harus benar-benar menghitung.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Jangan terburu-buru.',
+      pourquoi:
+        'Permainan akhir yang unggul dimenangkan dengan memperbaiki posisi langkah demi langkah. Ketergesaan adalah penyebab utama remis di posisi menang.',
+      sauf: 'Aturan lima puluh langkah itu ada: jika tak ada yang berubah, suatu saat pion harus didorong.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Cari pat saat kamu kalah.',
+      pourquoi:
+        'Inilah pelampung bagi yang tertinggal, dan paling manjur saat lawan mengira sudah menang.',
+      sauf: 'Jangan bermain untuk pat dengan mengorbankan posisi yang masih bisa dipertahankan: remis yang mungkin tak ditukar dengan remis ajaib.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Tukar buah, bukan pion.',
+      pourquoi:
+        'Dengan pion lebih, setiap pertukaran buah mendekatkanmu ke kemenangan; setiap pertukaran pion menjauhkanmu.',
+      sauf: 'Sebaliknya persis saat kamu kurang satu pion: tukar pion dan simpan buah.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Kuda ingin pos terdepan.',
+      pourquoi:
+        'Petak maju yang tak bisa diserang pion mana pun dan dijaga pionmu: kuda yang menetap di sana tak akan pergi.',
+      sauf: 'Pos terdepan yang tak melihat apa pun yang penting hanyalah petak yang indah.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Gajah ingin diagonal terbuka.',
+      pourquoi:
+        'Menaruhnya mudah, membukakan jalannya sulit: yang digerakkan pionnya, bukan gajahnya.',
+      sauf: 'Gajah boleh tetap di belakang pionnya untuk menopang, sampai posisi terbuka.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Pasangan gajah menyukai posisi terbuka.',
+      pourquoi:
+        'Bersama-sama mereka menguasai kedua warna petak: nilainya sekitar setengah pion, dan makin terbuka posisinya, makin besar.',
+      sauf: 'Di posisi tertutup, satu kuda bagus lebih bernilai daripada dua gajah yang tak melihat apa-apa.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Jangan ciptakan kelemahan pion tanpa imbalan.',
+      pourquoi:
+        'Pion terisolasi, ganda, atau terbelakang adalah sasaran tetap: ia tak bergerak lagi dan harus dijaga.',
+      sauf: 'Pion terisolasi memberi ruang dan petak di permainan tengah. Ia cacat di permainan akhir yang dibayar dengan keaktifan.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Petak lemah untuk direbut, bukan disesali.',
+      pourquoi: 'Petak yang tak lagi dijaga pion lawan harus ditempati buah, bukan dipandangi.',
+      sauf: 'Menempati petak lemah dengan satu-satunya buah aktifmu bisa membuat buah itu ikut pasif.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Cegah dulu, baru maju.',
+      pourquoi:
+        'Profilaksis: melihat apa yang diinginkan lawan dan membuatnya mustahil. Inilah kemampuan yang membedakan 1900 dari 2200.',
+      sauf: 'Terlalu banyak mencegah berarti tidak berbuat apa-apa. Kamu juga butuh rencana sendiri.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Pion bebas yang dijaga adalah keunggulan jangka panjang.',
+      pourquoi:
+        'Ia tak bisa dimakan, harus diawasi, dan mengikat satu buah lawan sampai partai usai.',
+      sauf: 'Sendirian ia tak memenangkan apa-apa: kamu butuh kelemahan kedua di tempat lain.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Lajur direbut dengan dua benteng.',
+      pourquoi:
+        'Benteng pertama menempati, yang kedua menggandakan. Begitulah lajur terbuka berubah menjadi penerobosan ke baris ketujuh.',
+      sauf: 'Jika lawan menguasai petak masuk, menggandakan benteng percuma sebelum kamu merebut petak itu.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Pion tidak bisa mundur.',
+      pourquoi:
+        'Setiap dorongan bersifat final. Karena itu struktur pion menceritakan sisa partai lebih baik daripada letak buah.',
+      sauf: 'Tidak ada. Ini aturan permainan, bukan prinsip.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Blokade pion bebas lawan, sebaiknya dengan kuda.',
+      pourquoi:
+        'Pion yang diblokade tak bisa promosi, dan kuda yang memblokadenya tetap aktif sepenuhnya, tidak seperti benteng.',
+      sauf: 'Kalau kamu bisa memenangkannya alih-alih memblokade, menangkan.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Raja yang terbuka mengubah semua perhitungan.',
+      pourquoi:
+        'Melawan raja tanpa perlindungan, materi kalah penting dari jumlah buah yang membidiknya. Hanya di sini orang berkorban dengan naluri.',
+      sauf: 'Raja yang terbuka tetapi terjaga baik mampu bertahan: hitung penyerang dan penjaga sebelum memberi apa pun.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Rokade berlawanan butuh pion, bukan buah.',
+      pourquoi:
+        'Saat tiap pihak menyerang di sayapnya sendiri, pion maju tanpa melemahkan rajamu. Yang lebih cepat menang.',
+      sauf: 'Jika serangan mereka lebih cepat, kamu harus bertahan, dan itu dihitung langkah demi langkah.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Tukar gajah yang menjaga warna petak yang kamu serang.',
+      pourquoi:
+        'Menyingkirkan penjaga petak gelap di sekitar raja membuat semua buahmu di petak gelap mendadak berguna.',
+      sauf: 'Jangan sampai membayar dua tempo jika serangannya adalah perlombaan.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Kalau tak tahu harus berbuat apa, lihat pionnya.',
+      pourquoi:
+        'Struktur memberi tahu di mana menyerang, di sisi mana ruangnya, dan permainan akhir apa yang menanti. Ia menjawab saat yang lain diam.',
+      sauf: 'Tidak ada. Ini prinsip cadangan, dan memang ada untuk saat prinsip lain bungkam.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Pembukaan Italia',
+      alias: 'pembukaan italia, italia, giuoco piano',
+      idee: 'Perkembangan paling langsung yang ada: pion di pusat, kuda, gajah, dan gajah itu menatap f7, petak terlemah selama raja hitam belum rokade.',
+      structure:
+        'Pion e4 melawan e5, pusat simetris yang tetap tertutup sampai seseorang memainkan d4 atau d5. Semuanya ditentukan saat pusat itu terbuka.',
+      planBlancs:
+        'Rokade, lalu c3 dan d4 untuk membangun pusat pion yang besar. Kalau tidak bisa, versi lambat: d3, Nbd2, Nf1-g3 dan serangan pion di sisi raja.',
+      planNoirs:
+        'Hal yang sama dicerminkan, c6 dan d5, atau ...Nf6 menuju Pertahanan Dua Kuda yang lebih tajam.',
+      piege:
+        'Jangan pernah main Qh5 berharap mat anak sekolah: Hitam menangkis sambil berkembang, dan kamu menghabiskan tiga langkah untuk membawa menteri pulang.',
+    },
+    espagnole: {
+      nom: 'Pembukaan Spanyol',
+      alias: 'pembukaan spanyol, spanyol, ruy lopez',
+      idee: 'Serang penjaganya, bukan pionnya: gajah di b5 tidak memakan e5, ia melumpuhkan kuda yang menjaganya.',
+      structure:
+        'Pusat e4 melawan e5, sering ditutup lagi dengan d3 dan c3 dari pihak putih. Partai seperti ini lama berjalan tanpa satu pun pertukaran pion.',
+      planBlancs:
+        'c3, d3, Nbd2, lalu manuver kuda ke f1 dan g3 atau e3. Kamu menata ulang pelan-pelan, baru menyerang di sisi raja.',
+      planNoirs:
+        'a6 untuk mengusir gajah, lalu d6, Be7, 0-0, dan dorongan ...b5 yang merebut ruang di sisi menteri.',
+      piege:
+        'Bahtera Nuh: setelah a6, b5, dan c4, pion-pion hitam mengurung gajah putih di b3 dan memenangkannya begitu saja.',
+    },
+    'deux-cavaliers': {
+      nom: 'Pertahanan Dua Kuda',
+      alias: 'pertahanan dua kuda, dua kuda, fegatello, fried liver',
+      idee: 'Hitam mengabaikan ancaman terhadap f7 dan berkembang. Ini taruhan pada perhitungan: posisi langsung menjadi tajam.',
+      structure:
+        'Pusat terbuka begitu d4 atau d5 datang. Dalam sepuluh langkah pertama, pion kalah penting dari waktu.',
+      planBlancs:
+        'Ng5 untuk langsung memukul f7, atau d4 yang tenang. Yang pertama menuju Fegatello, yang kedua ke partai biasa.',
+      planNoirs:
+        'Setelah Ng5 jawabannya d5, dan yang terpenting jangan memakan balik di d5 dengan kuda.',
+      piege:
+        'Fegatello: 4.Ng5 d5 5.exd5 Nxd5 kalah oleh 6.Nxf7 Kxf7 7.Qf3+. Langkah yang benar 5…Na5, yang mengusir gajah dan menjaga semuanya.',
+    },
+    ecossaise: {
+      nom: 'Pembukaan Skotlandia',
+      alias: 'pembukaan skotlandia, skotlandia, scotch',
+      idee: 'Buka pusat di langkah ketiga, sebelum Hitam sempat menata diri. Tak ada yang perlu dihafal: buah keluar ke petak yang jelas.',
+      structure:
+        'Pusat langsung terbuka. Pion putih dan hitam bertukar di d4, dan tersisa dua kubu dengan buah yang bebas.',
+      planBlancs:
+        'Makan balik di d4 dengan kuda, lalu berkembang cepat dan kuasai lajur terbuka. Posisinya sederhana dan jebakannya jarang.',
+      planNoirs:
+        '...Bc5 atau ...Nf6 untuk menyerang kuda di d4 dan mendapat perkembangan bebas yang sama.',
+      piege:
+        'Setelah 4…Bc5, jangan otomatis main Nxc6: Hitam memakan balik dengan dxc6 dan gajahnya di c5 menjadi sangat kuat di diagonal.',
+    },
+    'gambit-roi': {
+      nom: 'Gambit Raja',
+      alias: 'gambit raja',
+      idee: 'Beri satu pion untuk merebut seluruh pusat dan membuka lajur f ke arah raja hitam. Pembukaan paling romantis dan paling berisiko.',
+      structure:
+        'Lajur f terbuka bagi Putih, pion lebih bagi Hitam, dan diagonal e1-h4 yang telanjang berbahaya.',
+      planBlancs: 'Nf3, d4, Bc4 lalu serang lewat lajur f sebelum Hitam mengamankan pion lebihnya.',
+      planNoirs:
+        'Kembalikan pion di saat yang tepat dan bidik raja putih: petak g3 dan diagonal ke e1 adalah titik lemahnya.',
+      piege:
+        'Setelah 2.f4 exf4, jangan main 3.Nf3 g5 4.h4 tanpa tahu ke mana bentengmu pergi: lajur h terbuka ke dua arah.',
+    },
+    petroff: {
+      nom: 'Pertahanan Petrov',
+      alias: 'pertahanan petrov, petrov, pertahanan rusia',
+      idee: 'Jawab serangan dengan serangan simetris. Pembukaan paling kokoh melawan 1.e4, dan yang paling sering berakhir remis.',
+      structure:
+        'Sering terjadi pertukaran pion pusat dan posisi hampir simetris, di mana keunggulan terkecil dimainkan di satu lajur saja.',
+      planBlancs:
+        'Nxe5 lalu d4, atau Nc3 yang tenang. Keunggulannya tipis dan butuh waktu lama untuk digarap.',
+      planNoirs:
+        'Setelah 3.Nxe5, main d6 untuk mengusir kuda sebelum makan di e4. Jangan pernah langsung 3…Nxe4.',
+      piege:
+        '3.Nxe5 Nxe4 kehilangan materi oleh 4.Qe2: kuda hitam diserang dan lajur e berbalik melawannya.',
+    },
+    philidor: {
+      nom: 'Pertahanan Philidor',
+      alias: 'pertahanan philidor, philidor',
+      idee: 'Jaga e5 dengan pion, bukan dengan buah. Kokoh dan sengaja pasif: nanti kamu butuh rencana aktif.',
+      structure:
+        'Pion hitam di e5 dan d6 mengurung gajah f8. Putih punya ruang lebih tanpa membayar apa-apa.',
+      planBlancs:
+        'd4 untuk membuka, Nc3, Bc4, dan manfaatkan ruang selagi Hitam membereskan gajahnya.',
+      planNoirs:
+        'Nf6, Be7, 0-0, lalu cari ...c6 dan ...d5 untuk membebaskan diri. Tanpa dorongan itu posisi tetap sempit.',
+      piege:
+        'Mat Légal: setelah 3…d6 4.Bc4 Bg4 5.h3 Bh5, memakan kuda di f3 memberi mat tiga langkah. Jangan pin kuda yang tak bisa kamu tahan.',
+    },
+    sicilienne: {
+      nom: 'Pertahanan Sisilia',
+      alias: 'pertahanan sisilia, sisilia',
+      idee: 'Tolak simetri sejak langkah pertama. Hitam menukar pion sayap dengan pion pusat dan mendapat lajur c.',
+      structure:
+        'Setelah pertukaran di d4, Putih punya pion e4 dan lajur d; Hitam punya lajur c terbuka dan mayoritas di pusat.',
+      planBlancs:
+        'Serang di sisi raja: f4, g4, dan sering rokade panjang untuk meluncurkan pion. Perlombaan adalah tema pembukaan ini.',
+      planNoirs:
+        'Lajur c ke arah raja putih, dorongan ...b5, dan kuda di c4 atau d4. Hitung tempo sebelum bertahan.',
+      piege:
+        'Jangan makan pion b2 dengan menteri tanpa menghitung: ia sering terperangkap, dan Putih mendapat serangan dengan harga satu pion.',
+    },
+    najdorf: {
+      nom: 'Sisilia Najdorf',
+      alias: 'najdorf',
+      idee: 'Langkah a6 sebelum yang lain: ia merebut petak b5 dari buah putih dan menyiapkan ...b5 dan ...e5 tanpa konsesi.',
+      structure:
+        'Pusat terbuka, pion hitam di d6 dan e6 atau e5, dan lubang permanen di d5 yang dibidik Putih.',
+      planBlancs:
+        'Be3, f3, Qd2, rokade panjang, lalu g4 dan h4. Atau Bg5 yang klasik, yang langsung menyerang.',
+      planNoirs:
+        '...e5 atau ...e6, ...b5, dan serangan balik lewat lajur c. Petak d5 dijaga dengan buah, bukan pion.',
+      piege:
+        'Serangan Inggris datang cepat: kalau g4 dan h4 dibiarkan tanpa berbuat apa-apa, rajamu yang sudah rokade jatuh dalam sepuluh langkah.',
+    },
+    francaise: {
+      nom: 'Pertahanan Prancis',
+      alias: 'pertahanan prancis, prancis',
+      idee: 'Siapkan ...d5 untuk memukul e4 di langkah berikutnya, dengan menerima kelemahan yang sudah dikenal: gajah c8 lama terkurung.',
+      structure:
+        'Rantai pion e6-d5 melawan e4-d4, sering terkunci setelah e5. Putih punya ruang di sisi raja, Hitam punya lajur c dan dasar d4 untuk diserang.',
+      planBlancs: 'e5 untuk menutup, lalu serang raja: f4, Nf3, dan buah menuju h5 dan g5.',
+      planNoirs:
+        'Pukul dasar rantai dengan ...c5, dan carikan tempat bagi gajah c8: b7 setelah ...b6, atau a6.',
+      piege:
+        'Setelah 2.d4 d5 3.Nc3 Nf6 4.e5, jangan biarkan kudamu di f6 tanpa petak: ia berakhir di d7 dan permainan Hitam tercekik.',
+    },
+    'caro-kann': {
+      nom: 'Pertahanan Caro-Kann',
+      alias: 'pertahanan caro-kann, caro-kann, caro kann',
+      idee: 'Prancis tanpa cacatnya: ...d5 disiapkan dengan pion c6, bukan e6, dan gajah c8 tetap punya diagonal.',
+      structure:
+        'Sering pion hitam d5 ditukar dengan e4, struktur sehat tanpa kelemahan. Permainan akhirnya bagus untuk Hitam.',
+      planBlancs:
+        'Varian Maju berarti e5 dan dorongan c4; varian Tukar berarti exd5 dan perebutan ruang. Yang mana pun, main cepat agar Hitam tak sempat kokoh.',
+      planNoirs:
+        'Keluarkan gajah c8 ke f5 atau g4 sebelum main e6, berkembang rapi, dan bidik permainan akhir.',
+      piege:
+        'Setelah 2.d4 d5 3.exd5 cxd5 4.Bd3, jangan jawab Bg4: gajah diusir f3 dan tempo yang baru kamu dapat hilang.',
+    },
+    scandinave: {
+      nom: 'Pertahanan Skandinavia',
+      alias: 'pertahanan skandinavia, skandinavia',
+      idee: 'Tukar pion pusat segera, dengan harga menteri keluar lebih awal yang kamu terima. Pertahanan termudah dipelajari melawan 1.e4.',
+      structure:
+        'Pion putih di d4, tak ada pion hitam di pusat, dan menteri hitam yang aktif di a5 atau d6.',
+      planBlancs:
+        'Nc3 untuk mendapat tempo dari menteri, lalu d4, Nf3, Bc4 dan rokade: perkembangan lebih cepat adalah seluruh keunggulannya.',
+      planNoirs:
+        'Menteri ke a5 atau d6, tempat ia tak lagi diusir, lalu Nf6, c6, Bf5, e6 dan rokade. Rencananya sama setiap partai.',
+      piege:
+        'Menteri kembali ke d8 setelah 3.Nc3 memberi dua tempo cuma-cuma. Dan jika menteri ke a5, waspadai Bd2 yang disusul Nd5.',
+    },
+    pirc: {
+      nom: 'Pertahanan Pirc',
+      alias: 'pertahanan pirc, pirc',
+      idee: 'Biarkan Putih merebut seluruh pusat, lalu pukul dengan ...e5 atau ...c5 begitu terlalu besar untuk dijaga.',
+      structure:
+        'Pusat putih yang besar di e4-d4, gajah hitam di g7 di diagonal panjang, dan raja hitam yang kokoh.',
+      planBlancs:
+        'f4 dan Serangan Austria, atau Be2 yang tenang dan 0-0. Menjaga pusat adalah satu-satunya kewajiban.',
+      planNoirs:
+        'Bg7, 0-0, lalu ...c5 atau ...e5 tergantung permainan Putih. Gajah g7 akhirnya harus melihat d4.',
+      piege:
+        'Kalau lupa memukul pusat, Putih main e5 dan gajah g7-mu menatap kudanya sendiri sampai akhir.',
+    },
+    alekhine: {
+      nom: 'Pertahanan Alekhine',
+      alias: 'pertahanan alekhine, alekhine',
+      idee: 'Pancing e5 agar pion putih maju ke tempat yang harus ia jaga, lalu ganggu dengan ...d6.',
+      structure:
+        'Pion putih yang sangat maju, sering e5 dan d4 bahkan c4: ruang banyak, dan sebanyak itu pula titik yang harus dijaga.',
+      planBlancs:
+        'Empat Pion, e5, d4, c4, f4, kalau kamu suka risiko; kalau tidak, Nf3, Be2 dan permainan ruang yang tenang.',
+      planNoirs:
+        '...d6 untuk menyerang e5, tukar, dan manfaatkan petak yang ditinggalkan pion putih.',
+      piege:
+        'Kuda hitam diusir tiga kali berturut-turut di awal: hitung baik-baik petak mundurnya sebelum melibatkannya.',
+    },
+    'gambit-dame': {
+      nom: 'Gambit Menteri',
+      alias: 'gambit menteri',
+      idee: 'Ini bukan gambit sungguhan: jika Hitam makan di c4, Putih mengambil kembali pionnya kapan saja dengan e3 atau Qa4.',
+      structure:
+        'Ketegangan di pusat antara c4 dan d5. Semuanya tergantung siapa yang makan duluan, dan dengan apa.',
+      planBlancs:
+        'Nc3, Nf3, Bg5, e3: kamu berkembang, menjaga ketegangan, dan serangan minoritas di sisi menteri datang kemudian.',
+      planNoirs:
+        'Jaga d5 dengan e6 atau c6, atau makan di c4 dan kembalikan pusat demi perkembangan.',
+      piege:
+        'Jebakan Gajah: setelah Bg5 Nbd7, memakan Nxd5 kehilangan satu buah oleh Nxd5 Bxd8 Bb4+. Jangan makan pion “terpin” yang sebenarnya tidak terpin.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambit Menteri Diterima',
+      alias: 'gambit menteri diterima',
+      idee: 'Kembalikan pusat segera untuk mendapat waktu dan menata buah. Hitam tak akan bisa mempertahankan pionnya, dan memang bukan itu tujuannya.',
+      structure:
+        'Pion putih di e3-d4 melawan satu pion hitam di suatu tempat di lajur c; Putih punya pusat yang bergerak, Hitam punya lajur c.',
+      planBlancs:
+        'e3 atau e4, makan balik di c4, dan dorong d4-d5 di saat yang tepat. Pion terisolasi yang muncul adalah senjata, bukan cacat.',
+      planNoirs: '...e6, ...c5 dan ...Nc6 untuk menyerang d4. Gajah c8 keluar sebelum terkurung.',
+      piege:
+        'Jangan coba mempertahankan pion c4 dengan ...b5: Putih main a4 dan struktur sisi menterimu runtuh.',
+    },
+    slave: {
+      nom: 'Pertahanan Slavia',
+      alias: 'pertahanan slavia, slavia',
+      idee: 'Jaga d5 dengan c6, bukan e6: gajah c8 tetap punya jalan keluar, dan itulah seluruh bedanya dengan Gambit Menteri biasa.',
+      structure:
+        'Pion yang sangat kokoh di c6 dan d5. Hitam tak punya kelemahan, tetapi juga belum punya permainan sebelum ...dxc4 atau ...e6 dimainkan.',
+      planBlancs: 'Nf3, Nc3, e3, lalu Bd3 dan 0-0; setelah itu cari e4 untuk membuka pusat.',
+      planNoirs:
+        '...dxc4 disusul ...Bf5 atau ...b5, atau rencana lambat ...e6, ...Nbd7 dan ...dxc4 kemudian.',
+      piege:
+        'Jebakan varian Tukar: setelah 3…c6 4.cxd5 cxd5 posisinya simetris sepenuhnya dan Putih tak mendapat apa-apa. Mainkan pertukaran itu hanya kalau kamu ingin remis.',
+    },
+    londres: {
+      nom: 'Sistem London',
+      alias: 'sistem london, london',
+      idee: 'Keluarkan gajah sebelum main e3 agar tidak terkurung. Sebuah sistem: enam langkah yang sama apa pun permainan Hitam.',
+      structure:
+        'Pion putih di d4 dan e3, pion hitam di d5, pusat tertutup. Partai dimainkan di petak e5 dan di sisi raja.',
+      planBlancs:
+        'e3, Bd3, Nbd2, c3, lalu Ne5 dan serangan pelan ke raja hitam. Tak ada yang dihafal, semuanya dipahami.',
+      planNoirs:
+        'Perebutkan e5 dengan ...Nbd7 dan ...c5, atau tukar gajah f4 dengan ...Bd6. Begitu gajah itu hilang, sistemnya kehilangan taring.',
+      piege:
+        'Jangan main Bd3 sebelum gajah c8 keluar: Hitam menjawab Bf5 dan menukar penyerang terbaikmu.',
+    },
+    'nimzo-indienne': {
+      nom: 'Pertahanan Nimzo-India',
+      alias: 'pertahanan nimzo-india, nimzo-india, nimzo',
+      idee: 'Pin kuda di c3 untuk mencegah e4. Hitam menukar gajah dengan kuda dan menguasai petak terang.',
+      structure:
+        'Pion c putih sering menjadi ganda setelah ...Bxc3: kelemahan melawan pasangan gajah. Seluruh partai berawal dari pertukaran itu.',
+      planBlancs:
+        'a3 untuk memaksa pertukaran, atau Qc2 untuk menghindarinya. Lalu e4 dengan segala cara, dan pasangan gajah di posisi terbuka.',
+      planNoirs: 'Cegah e4 selama mungkin, kunci pion c yang ganda, dan main ...c5, ...d6, ...Nc6.',
+      piege:
+        'Jangan beri gajah di b4 cuma-cuma: jika ia pergi tanpa memancing a3 atau menggandakan pion, Hitam kehilangan pasangannya dengan gratis.',
+    },
+    'est-indienne': {
+      nom: 'Pertahanan India Raja',
+      alias: 'pertahanan india raja, india raja, hindia raja',
+      idee: 'Biarkan Putih merebut seluruh pusat, rokade di belakang gajah g7, lalu ledakkan semuanya dengan ...e5.',
+      structure:
+        'Pusat putih yang besar, rantai pion, dan pertempuran sayap: Putih di sisi menteri, Hitam di sisi raja.',
+      planBlancs:
+        'e4, Be2, 0-0, lalu d5 dan dorongan c5 di sisi menteri. Jaga pusat dan jangan terlalu dini cemas akan serangan Hitam.',
+      planNoirs:
+        '...e5, lalu ...f5, ...g4 dan pion menyerbu raja putih. Pembukaan paling tajam melawan 1.d4.',
+      piege:
+        'Jika pusat ditutup dengan d5 dan kamu belum main ...f5, seranganmu tanpa amunisi: perlombaan kalah sebelum mulai.',
+    },
+    grunfeld: {
+      nom: 'Pertahanan Grünfeld',
+      alias: 'pertahanan grünfeld, grünfeld, grunfeld',
+      idee: 'Pukul pusat bahkan sebelum rokade. Hitam melepas pusat untuk menyerangnya dengan buah: pembukaan hipermodern yang sejati.',
+      structure:
+        'Pusat pion putih yang besar di c3-d4-e4 melawan gajah g7 dan pion ...c5. Semuanya bergantung pada kokohnya pusat itu.',
+      planBlancs:
+        'Bangun e4-d4-c3 dan maju: kalau pusat bertahan, ia melindas. Be3, Nf3, Be2, 0-0.',
+      planNoirs:
+        '...Bg7, ...c5, ...Nc6 dan tekanan ke d4. Seluruh partai berputar di sekitar gajah g7.',
+      piege:
+        'Jangan makan pion d4 dengan menteri terlalu dini: Putih mendapat dua tempo dan rajamu belum rokade.',
+    },
+    catalane: {
+      nom: 'Pembukaan Catalan',
+      alias: 'pembukaan catalan, catalan',
+      idee: 'Gajah di g2 menatap d5 menembus seluruh papan. Tekanan pelan tanpa risiko, dan sangat sulit dihadapi tanpa rencana.',
+      structure:
+        'Pion putih di d4, pion hitam di d5 yang sering ditukar di c4, dan diagonal putih panjang yang terbuka.',
+      planBlancs:
+        'Bg2, 0-0, Qc2 atau Qa4 untuk merebut kembali c4, lalu e4 atau tekanan di lajur c dan terhadap d5.',
+      planNoirs:
+        'Pertahankan c4 dengan ...b5 dan ...Bb7, atau kembalikan pionnya dan main ...c5 untuk membuka diagonal gajahmu.',
+      piege:
+        'Mengembalikan pion c4 tanpa mendapat ...c5 membuat Hitam tanpa permainan sama sekali selama dua puluh langkah.',
+    },
+    hollandaise: {
+      nom: 'Pertahanan Belanda',
+      alias: 'pertahanan belanda, belanda',
+      idee: 'Incar ...e5 sejak langkah pertama dan dapatkan serangan di sisi raja. Harganya sudah dikenal: petak e6 dan diagonal ke raja melemah.',
+      structure:
+        'Pion hitam di f5 dan e6 atau g6, pusat tertutup, dan lajur f yang berguna bagi kedua pihak.',
+      planBlancs:
+        'g3 dan Bg2 untuk memanfaatkan petak terang, atau Gambit Staunton e4 untuk langsung membuka.',
+      planNoirs:
+        '...Nf6, ...e6, ...Be7, 0-0, lalu ...Qe8 dan ...e5. Dorongan e5 adalah seluruh tujuan pembukaan ini.',
+      piege:
+        'Waspadai Qh5+ dan gajah di g5 pada langkah-langkah awal: lubang di e6 dan diagonal h5-e8 adalah cacat langkah pertama.',
+    },
+    anglaise: {
+      nom: 'Pembukaan Inggris',
+      alias: 'pembukaan inggris',
+      idee: 'Sisilia terbalik dengan tambahan satu tempo. Kamu menguasai d5 tanpa melibatkan satu pun pion pusat.',
+      structure:
+        'Sangat beragam: ia bertransposisi ke hampir apa saja. Itulah kekuatannya, dan sebabnya ia dimainkan sebagai sistem, bukan teori.',
+      planBlancs: 'Nc3, g3, Bg2, Nf3, 0-0, lalu dorongan d4 atau b4 tergantung susunan Hitam.',
+      planNoirs:
+        '...e5 untuk simetri, ...Nf6 dan ...e6 untuk beralih ke Gambit Menteri, atau ...c5 untuk bertarung di sisi menteri.',
+      piege:
+        'Jangan main d4 terlalu dini: beralih ke Gambit Menteri menghapus tujuan pembukaan ini dan membawamu ke teori yang ingin dihindarinya.',
+    },
+    reti: {
+      nom: 'Pembukaan Réti',
+      alias: 'pembukaan réti, réti, reti',
+      idee: 'Serang pion d5 dari jauh tanpa menaruh satu pion pun di pusat. Pusat direbut dengan buah, bukan pion.',
+      structure:
+        'Awalnya tak ada pion putih di pusat, gajah di g2, dan tekanan panjang terhadap d5 dan c6.',
+      planBlancs:
+        'g3, Bg2, 0-0, b3 dan Bb2: dua gajah di diagonal panjang, lalu d4 atau e4 saat posisinya matang.',
+      planNoirs:
+        'Jaga d5 dengan ...c6 dan ...e6, atau makan di c4 dan main ...Bf5 agar gajah keluar sebelum ditutup.',
+      piege:
+        'Makan di c4 lalu mencoba mempertahankan pionnya mengorbankan sisi menteri: Putih main a4 dan struktur hitam terurai.',
+    },
+  },
+
   lecons: {
     bases: {
+      title: 'Dasar-dasar',
+      description:
+        'Papan, enam jenis buah, tiga aturan khusus. Dalam satu jam kamu bisa memainkan satu partai penuh tanpa pernah bertanya-tanya apakah sebuah langkah diperbolehkan.',
+      echiquier: {
+        title: 'Papan dan petaknya',
+        summary:
+          'Enam puluh empat petak, dan masing-masing punya nama. Inilah bahasa permainan ini.',
+        e1: {
+          say: 'Inilah papan catur. Enam puluh empat petak, delapan lajur dan delapan baris. Satu aturan sebelum yang lain: petak di kanan bawah harus selalu petak terang.',
+        },
+        e2: {
+          say: 'Lajur diberi huruf dari a sampai h, mulai dari kiri. Baris diberi angka dari 1 sampai 8, mulai dari bawah.',
+        },
+        e3: {
+          say: 'Jadi setiap petak punya nama: huruf lajurnya, lalu angka barisnya. Inilah e4, di jantung papan.',
+        },
+        e4: {
+          say: 'Empat petak pusat ini, d4, d5, e4, e5, adalah yang terpenting di papan. Buah di pusat menguasai jauh lebih banyak petak daripada buah di sudut. Ingatlah: inilah aturan pertama strategi.',
+        },
+        e5: {
+          say: 'Inilah posisi awal. Putih di bawah, Hitam di atas. Trik kecil agar tak pernah salah: menteri berdiri di petak yang sewarna dengannya. Menteri putih di petak terang, menteri hitam di petak gelap.',
+        },
+      },
+      tour: {
+        title: 'Benteng',
+        summary: 'Ia berjalan lurus sejauh yang ia mau. Yang paling sederhana, dan menakutkan.',
+        e1: {
+          say: 'Benteng bergerak lurus: di sepanjang lajurnya atau di sepanjang barisnya. Sejauh apa pun, selama jalannya kosong.',
+        },
+        e2: {
+          say: 'Giliranmu. Pindahkan benteng ke puncak lajurnya, ke d8.',
+          instruction: 'Mainkan benteng ke d8',
+          hint: 'Ambil benteng dan geser ke atas sampai d8.',
+        },
+        e3: {
+          say: 'Benteng tak pernah melompati buah lain. Di sini pion hitam di g4 menutup jalannya: ia bisa sampai g4 untuk memakannya, tetapi tidak lebih jauh.',
+        },
+        e4: {
+          say: 'Makan pion itu. Untuk memakan sebuah buah, kamu cukup menaruh buahmu di tempatnya.',
+          instruction: 'Makan pion di g4',
+          hint: 'Geser benteng dari d4 ke g4, ke atas pion itu.',
+        },
+        e5: {
+          say: 'Nah. Benteng bernilai lima pion: buah yang berat dan berharga. Ia menjadi sangat kuat saat lajur terbuka di permainan akhir.',
+        },
+      },
+      fou: {
+        title: 'Gajah',
+        summary: 'Ia berlari di diagonal, dan seumur hidup tinggal di petak satu warna.',
+        e1: {
+          say: 'Gajah bergerak di sepanjang diagonal sejauh yang ia mau. Ia juga tidak melompati apa pun.',
+        },
+        e2: {
+          say: 'Perhatikan baik-baik: gajah ini ada di petak gelap, dan semua petak yang bisa ia capai juga gelap. Gajah tak pernah berganti warna petak. Tak sekali pun sepanjang partai.',
+        },
+        e3: {
+          say: 'Itulah sebabnya kita bicara tentang pasangan gajah: dengan keduanya kamu menutup semua petak di papan. Dengan satu saja, separuhnya lolos selamanya.',
+        },
+        e4: {
+          say: 'Giliranmu. Makan pion hitam di f6.',
+          instruction: 'Makan pion di f6',
+          hint: 'Ikuti diagonal ke kanan atas: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Gajah bernilai sekitar tiga pion, seperti kuda. Di posisi terbuka dengan sedikit pion di pusat, ia sering lebih kuat daripada kuda.',
+        },
+      },
+      dame: {
+        title: 'Menteri',
+        summary: 'Benteng dan gajah dalam satu buah. Buah terkuat, dan karena itu paling rentan.',
+        e1: {
+          say: 'Menteri menggabungkan benteng dan gajah: garis lurus dan diagonal, sejauh yang ia mau. Dari pusat ia menguasai dua puluh tujuh petak.',
+        },
+        e2: {
+          say: 'Nilainya sembilan pion. Besar sekali, dan justru itulah masalahnya: buah lawan mana pun bisa memakannya, dan partai langsung kalah. Menteri harus dijaga.',
+        },
+        e3: {
+          say: 'Benteng hitam di d8 tak dijaga siapa pun, dan ia ada di lajur menterimu. Makanlah.',
+          instruction: 'Makan benteng di d8',
+          hint: 'Menteri naik lurus di lajur d.',
+        },
+        e4: {
+          say: 'Kesalahan pemula yang sangat umum: mengeluarkan menteri di langkah-langkah awal. Ia dikejar buah lawan yang lebih murah, dan kamu kehilangan waktu menyelamatkannya. Keluarkan belakangan.',
+        },
+      },
+      cavalier: {
+        title: 'Kuda',
+        summary: 'Satu-satunya yang melompat. Awalnya membingungkan, setelah jinak menakutkan.',
+        e1: {
+          say: 'Kuda bergerak membentuk huruf L: dua petak ke satu arah, lalu satu petak menyiku. Dari d4 ia bisa mencapai delapan petak.',
+        },
+        e2: {
+          say: 'Trik agar tak pernah salah: kuda selalu berganti warna petak. Dari petak gelap ke petak terang, dan sebaliknya. Selalu.',
+        },
+        e3: {
+          say: 'Dan yang terpenting: ia satu-satunya buah yang melompati buah lain. Di sini kuda terkepung rapat, tetapi ia tetap bisa keluar. Lihat.',
+        },
+        e4: {
+          say: 'Giliranmu. Keluarkan ia dari tembok itu: mainkan kuda ke c6, melompati pion.',
+          instruction: 'Mainkan kuda ke c6',
+          hint: 'Dua petak ke atas, satu ke kiri. Kuda melewati segalanya.',
+        },
+        e5: {
+          say: 'Kuda bernilai tiga pion. Ia hebat di posisi tertutup yang penuh pion, tempat gajah dan benteng tercekik.',
+        },
+      },
+      pion: {
+        title: 'Pion',
+        summary: 'Ia maju lurus tetapi memakan secara diagonal. Dan ia tak pernah mundur.',
+        e1: {
+          say: 'Pion adalah buah paling aneh. Ia maju satu petak lurus ke depan, tak pernah mundur. Pion yang sudah maju tidak kembali.',
+        },
+        e2: {
+          say: 'Satu pengecualian: dari petak awalnya ia boleh maju dua petak sekaligus. Hanya sekali, pada langkah pertamanya.',
+        },
+        e3: {
+          say: 'Majukan pion dua petak, ke d4.',
+          instruction: 'Mainkan pion ke d4',
+          hint: 'Ambil pion dan taruh dua petak lebih tinggi.',
+        },
+        e4: {
+          say: 'Inilah yang membingungkan semua orang di awal: pion maju lurus, tetapi ia memakan **secara diagonal**. Dua pion hitam ini ada dalam jangkauannya.',
+        },
+        e5: {
+          say: 'Lihat: pion putih di d2 bisa memakan di c3 atau di e3, tetapi ia tak bisa memakan buah yang berdiri tepat di depannya di d3. Buah itu hanya menghalanginya.',
+        },
+        e6: {
+          say: 'Makan salah satu dari dua pion itu.',
+          instruction: 'Makan pion di diagonal',
+          hint: 'Pion memakan secara diagonal, satu petak saja.',
+        },
+        e7: {
+          say: 'Pion bernilai satu. Itulah satuan ukur seluruh permainan. Namun pion yang mencapai ujung papan berubah menjadi menteri; kita kembali ke sana dua pelajaran lagi.',
+        },
+      },
+      roi: {
+        title: 'Raja',
+        summary: 'Ia hanya bergerak satu petak, tetapi seluruh permainan berputar mengelilinginya.',
+        e1: {
+          say: 'Raja hanya bergerak satu petak, tetapi ke segala arah. Ada delapan petak yang mungkin dari pusat.',
+        },
+        e2: {
+          say: 'Raja tak pernah dimakan. Saat diserang, ia dikatakan kena skak, dan itu harus diatasi. Ada tiga cara: gerakkan raja, makan penyerangnya, atau taruh buah di antaranya.',
+        },
+        e3: {
+          say: 'Jika ketiganya tak ada, itulah skakmat: partai selesai. Itulah satu-satunya tujuan permainan ini.',
+        },
+        e4: {
+          say: 'Satu aturan terakhir: dua raja tak boleh bersentuhan. Harus selalu ada sedikitnya satu petak di antaranya, kalau tidak mereka saling memberi skak.',
+        },
+      },
+      roque: {
+        title: 'Rokade',
+        summary:
+          'Dua buah bergerak dalam satu langkah: satu-satunya langkah seperti itu dalam permainan.',
+        e1: {
+          say: 'Rokade mengamankan raja. Inilah satu-satunya langkah saat dua buah bergerak bersamaan: raja dan benteng.',
+        },
+        e2: {
+          say: 'Rokade pendek: raja melangkah dua petak ke arah benteng, dan benteng melompatinya lalu mendarat tepat di sampingnya. Lihat.',
+        },
+        e3: {
+          say: 'Lakukan rokade pendek. Ambil raja dan bawa ke g1: benteng akan ikut sendiri.',
+          instruction: 'Lakukan rokade pendek',
+          hint: 'Ambil raja di e1 dan taruh di g1.',
+        },
+        e4: {
+          say: 'Sempurna. Rajamu kini di belakang tiga pion yang belum bergerak, dan bentengmu keluar dari sudut. Dua masalah selesai dalam satu langkah.',
+        },
+        e5: {
+          say: 'Ada empat syarat rokade. Raja belum pernah bergerak. Benteng itu belum pernah bergerak. Petak di antaranya kosong. Dan raja tidak sedang kena skak, tidak melewati petak yang diserang, dan tidak mendarat di petak yang diserang.',
+        },
+        e6: {
+          say: 'Ada juga rokade panjang: raja ke c1, benteng dari a1 ke d1. Raja sedikit kurang terlindung, tetapi benteng lebih cepat aktif.',
+        },
+      },
+      'regles-speciales': {
+        title: 'En passant dan promosi',
+        summary: 'Dua aturan yang tak pernah ditemukan orang sendiri.',
+        e1: {
+          say: 'En passant. Pion hitam baru saja maju dua petak sekaligus, melewati pionmu. Menurut aturan, kamu boleh memakannya seolah ia hanya maju satu petak.',
+        },
+        e2: {
+          say: 'Jadi pionmu di e5 memakan di d6, dan pion hitam menghilang dari d5. Cobalah.',
+          instruction: 'Makan en passant: mainkan pion ke d6',
+          hint: 'Taruh pion e5 di d6, tepat di belakang pion hitam.',
+        },
+        e3: {
+          say: 'Hati-hati: cara makan ini hanya bisa dilakukan **segera**. Kalau kamu melangkah yang lain, kesempatannya hilang selamanya.',
+        },
+        e4: {
+          say: 'Sekarang promosi. Pion yang mencapai baris terakhir berubah menjadi buah lain. Kamu memilih sendiri: menteri, benteng, gajah, atau kuda.',
+        },
+        e5: {
+          say: 'Majukan pion ke d8 dan pilih menteri, pilihan di lebih dari sembilan puluh sembilan persen kasus.',
+          instruction: 'Promosikan pion menjadi menteri',
+          hint: 'Majukan pion satu petak, lalu pilih menteri dari menu.',
+        },
+        e6: {
+          say: 'Pion bernilai satu menjadi buah bernilai sembilan. Itulah sebabnya setiap pion sangat berarti di permainan akhir: ia calon menteri.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Skak, mat, dan pat',
+        summary: 'Bagaimana cara menang, dan bagaimana kemenangan lolos tipis.',
+        e1: {
+          say: 'Benteng di lajur raja lawan: itulah skak. Raja hitam diserang dan harus bereaksi.',
+        },
+        e2: {
+          say: 'Dengan dua benteng kamu bisa memaksa mat. Inilah teknik tangga: benteng di h7 sudah memotong baris ketujuh, tinggal memberi skak di baris terakhir.',
+        },
+        e3: {
+          say: 'Mainkan benteng ke a8: ia memberi skak di baris terakhir, dan benteng satunya mencegah raja turun.',
+          instruction: 'Mainkan benteng ke a8',
+          hint: 'Benteng di a1 naik ke puncak lajurnya.',
+        },
+        e4: {
+          say: 'Skakmat. Raja hitam diserang, tak bisa lari ke baris ketujuh karena dikuasai benteng satunya, dan tak ada yang bisa dimakan atau dijadikan penghalang. Partai selesai.',
+        },
+        e5: {
+          say: 'Kini jebakan yang membuat kesal setiap pemula: pat. Di sini giliran Hitam. Rajanya **tidak** diskak. Namun semua petak di sekitarnya dikuasai, dan ia tak punya buah lain.',
+        },
+        e6: {
+          say: 'Tak ada langkah sah dan tak ada skak: itulah pat, dan partai remis. Putih unggul satu menteri penuh dan tak mendapat apa-apa. Ingat baik-baik: saat lawan hampir tak punya apa-apa, selalu sisakan satu petak untuknya.',
+        },
+      },
       valeurs: {
         title: 'Nilai setiap buah',
+        summary: 'Ukuran sederhana yang memberi tahu, di setiap pertukaran, apakah kamu untung.',
+        e1: {
+          say: 'Ukuran yang berlaku umum. Pion bernilai satu. Kuda dan gajah bernilai tiga. Benteng bernilai lima. Menteri bernilai sembilan. Raja tak punya nilai: ia di atas semuanya dan tak pernah ditukar.',
+        },
+        e2: {
+          say: 'Untuk apa? Untuk memutuskan dalam sedetik apakah sebuah pertukaran bagus. Memberi kuda demi benteng berarti tiga lawan lima: luar biasa. Itu disebut menang kualitas.',
+        },
+        e3: {
+          say: 'Namun angka-angka ini hanya titik awal. Kuda yang bagus di pusat lebih bernilai daripada benteng yang terjebak di sudut. Dan kalau kamu bisa memberi mat, materi tak dihitung lagi.',
+        },
+        e4: {
+          say: 'Contoh: Putih baru saja memberikan gajah, tiga poin, demi satu pion. Sekilas tampak konyol. Namun raja hitam terseret keluar dari perlindungannya, dan serangan yang menyusul bernilai jauh lebih dari tiga poin.',
+        },
+        e5: {
+          say: 'Itulah seluruh keindahan permainan ini: materi adalah kompas, bukan hukum. Kamu akan belajar kapan mengikutinya dan kapan mengabaikannya.',
+        },
       },
     },
     mats: {
+      title: 'Cara memberi mat',
+      description:
+        'Memenangkan menteri tak ada gunanya kalau kamu tak bisa menyelesaikan. Lima teknik yang mengakhiri partai, dari baris belakang sampai dua gajah.',
       'mat-couloir': {
         title: 'Skakmat baris belakang',
+        summary: 'Mat yang paling sering terjadi. Dan yang paling mudah menjerat.',
+        e1: {
+          say: 'Lihat raja hitam. Ia sudah rokade, ia tersembunyi rapi… hanya saja pion-pionnya sendiri menutup semua jalan keluar. Ia terkurung di baris terakhirnya.',
+        },
+        e2: {
+          say: 'Benteng yang tiba di baris itu langsung berarti mat. Ayo.',
+          instruction: 'Temukan mat dalam satu langkah',
+          hint: 'Benteng naik ke puncak lajurnya.',
+        },
+        e3: {
+          say: 'Skakmat. Raja tak bisa naik karena sudah di puncak, dan tak bisa turun karena pion-pionnya menempati petak itu. Ini disebut mat baris belakang.',
+        },
+        e4: {
+          say: 'Obatnya cukup satu langkah: dorong pion untuk membuat lubang napas. Di sini Hitam sudah memainkan h6, dan rajanya bisa menyelinap ke h7.',
+        },
+        e5: {
+          say: 'Jadikan kebiasaan, begitu bentengmu meninggalkan baris belakang: beri rajamu udara. Itu akan menyelamatkan partai yang sudah kamu menangkan.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Mat tangga',
+        summary: 'Dua benteng, tanpa hitungan: tekniknya berulang sampai mat.',
+        e1: {
+          say: 'Dua benteng cukup untuk memberi mat pada raja yang sendirian, bahkan tanpa bantuan rajamu. Prinsipnya: satu benteng mendesak raja mundur, yang lain mencegahnya kembali.',
+        },
+        e2: {
+          say: 'Mulailah dengan memberi skak memakai benteng a2, di baris ketujuh. Raja hitam harus naik.',
+          instruction: 'Mainkan benteng ke a7',
+          hint: 'Benteng di a2 naik ke a7.',
+        },
+        e3: {
+          say: 'Raja hitam tak punya pilihan selain naik ke baris kedelapan. Kini benteng di a7 melarangnya turun lagi.',
+        },
+        e4: {
+          say: 'Sekarang benteng satunya datang memberi skak di baris kedelapan. Itu mat.',
+          instruction: 'Mainkan benteng ke b8',
+          hint: 'Benteng di b1 naik sampai puncak.',
+        },
+        e5: {
+          say: 'Itulah tangga: kedua benteng naik setingkat demi setingkat bergantian, raja mundur, dan akhirnya terpojok. Tanpa hitungan, hanya metode. Saat raja mendekati salah satu benteng, kirim benteng itu ke ujung lain barisnya.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mat dengan raja dan benteng',
+        summary:
+          'Permainan akhir yang paling sering muncul. Benteng tak pernah memberi mat sendirian: semuanya bergantung pada raja.',
+        e1: {
+          say: 'Raja dan benteng melawan raja sendirian. Benteng tak pernah memberi mat sendirian: coba sesukamu, selalu kurang satu petak. Rajamulah yang bekerja, benteng hanya memberi pukulan terakhir.',
+        },
+        e2: {
+          say: 'Metodenya punya tiga tahap. Benteng memotong satu baris agar raja hitam tak bisa turun. Rajamu berjalan mendekat. Dan saat kedua raja berhadapan, benteng memberi mat.',
+        },
+        e3: {
+          say: 'Inilah posisi yang harus dikenali, dan hanya ini yang perlu diingat. Kedua raja berhadapan, berjarak satu petak. Rajamu sendirian melarang tiga petak di depannya: d7, e7, dan f7. Raja hitam hanya punya d8 dan f8, di barisnya sendiri.',
+        },
+        e4: {
+          say: 'Dan benteng mengambil satu baris penuh dalam satu langkah. Ayo.',
+          instruction: 'Temukan mat dalam satu langkah',
+          hint: 'Benteng naik ke puncak lajurnya, sejauh mungkin dari raja hitam.',
+        },
+        e5: {
+          say: 'Skakmat. Benteng memegang d8, e8, dan f8; rajamu memegang d7, e7, dan f7. Enam petak untuk berdua, dan tak perlu satu pun lagi.',
+        },
+        e6: {
+          say: 'Kesalahan pertama, dan jauh paling umum: memberi skak terlalu cepat. Di sini kedua raja tidak berhadapan, mereka bergeser. Benteng di h8 memang memberi skak, tetapi raja hitam lari ke c7 dan semuanya harus diulang.',
+        },
+        e7: {
+          say: 'Jadi jangan beri skak itu. Tempatkan rajamu dulu, baru beri mat. Di permainan akhir ini, skak yang tidak mat tak menghasilkan apa-apa: ia hanya mengembalikan kebebasan raja lawan.',
+        },
+        e8: {
+          say: 'Kesalahan kedua menghilangkan seluruh partai: menaruh benteng menempel pada raja. Lihat. Raja hitam tidak kena skak, dan ia tak punya langkah. Itulah pat. Remis, padahal unggul satu benteng.',
+        },
+        e9: {
+          say: 'Maka aturannya: benteng memberi mat dari ujung lain papan, tak pernah dari samping raja. Dari jauh ia tak tersentuh dan memegang seluruh baris. Dari dekat ia dimakan atau membuat remis.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mat dengan menteri',
+        summary: 'Permainan akhir yang paling sering muncul setelah promosi. Wajib dikuasai penuh.',
+        e1: {
+          say: 'Raja dan menteri melawan raja sendirian. Metodenya: persempit kandang di sekitar raja lawan dengan menteri, lalu dekatkan rajamu untuk memberi pukulan terakhir.',
+        },
+        e2: {
+          say: 'Ada trik menemukan petaknya, dan namanya agak menyesatkan: **lompatan kuda**. Tidak ada kuda di sini: yang dimaksud adalah **bentuk langkahnya**, huruf L. Delapan petak yang ditandai berjarak satu lompatan kuda dari raja hitam. Menteri di salah satunya mengambil hampir semua petak tanpa mengurungnya sepenuhnya: itulah yang menghindarkan pat.',
+        },
+        e3: {
+          say: 'Dari delapan petak itu, menterimu di d1 hanya mencapai empat: d3, f3, g4, dan d7. Pilih **d3**, dua petak lurus di depannya.',
+          instruction: 'Mainkan menteri ke d3',
+          hint: 'Menteri naik dua petak di lajurnya: dari d1 ke d3.',
+        },
+        e4: {
+          say: 'Lihat hasilnya: raja hitam tadi punya delapan petak, kini tinggal tiga: e6, f6, dan f4. Dan ia tidak kena skak, jadi bukan pat. Ulangi setiap kali ia bergerak, dan kandangnya menutup sendiri.',
+        },
+        e5: {
+          say: 'Awas jebakan: di sini menteri di f2 menempel pada raja hitam, tetapi giliran Hitam dan ia tak punya langkah sama sekali. Pat. Remis. Unggul satu menteri penuh tanpa poin.',
+        },
+        e6: {
+          say: 'Aturan emas: jangan pernah menaruh menterimu di samping raja lawan kecuali rajamu melindunginya. Dekatkan raja dulu, mat kemudian.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mat dengan dua gajah',
+        summary:
+          'Dua gajah berdampingan membentuk tembok yang tak bisa dilewati raja mana pun. Tinggal melihatnya.',
+        e1: {
+          say: 'Dua gajah memberi mat pada raja sendirian, dan mereka satu-satunya pasangan perwira ringan yang selalu berhasil. Prinsipnya: masing-masing hanya melihat petak satu warna, tetapi bersama mereka melihat segalanya.',
+        },
+        e2: {
+          say: 'Mat hanya terjadi di sudut atau tepat di tepi. Di sini raja hitam sudah di h8, dan rajamu di g6 melarangnya ke g7 dan h7. Tersisa satu petak: g8.',
+        },
+        e3: {
+          say: 'Dan petak itu sudah diawasi gajahmu di c4, dari ujung jauh diagonalnya. Jadi raja hitam terkurung tanpa kena skak. Yang kurang hanya skaknya.',
+        },
+        e4: {
+          say: 'Gajah keduamu, yang di petak gelap, cukup berdiri di diagonal panjang untuk menyentuh h8.',
+          instruction: 'Mainkan gajah ke c3',
+          hint: 'Gajah di d2 pindah satu petak di diagonal, ke c3.',
+        },
+        e5: {
+          say: 'Skakmat. Itulah temboknya: satu gajah memberi skak di sebuah diagonal, yang lain menutup petak pelarian di diagonal sebelahnya, dan rajamu memegang dua petak yang tersisa. Ketiga buah itu semuanya mutlak perlu.',
+        },
+        e6: {
+          say: 'Tekniknya dalam satu kalimat: taruh kedua gajah berdampingan, mereka membentuk penghalang yang tak bisa dilewati raja, lalu majukan penghalang itu ke tepi dengan rajamu di belakangnya. Jangan pernah memisahkan gajah: itulah seluruh rahasianya.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Mat tercekik',
+        summary:
+          'Kuda memberi mat pada raja yang dikurung buahnya sendiri. Yang terindah dalam permainan ini.',
+        e1: {
+          say: 'Lihat raja hitam. Ia sudah rokade, ia aman, dan ia terkurung: oleh bentengnya sendiri di g8 dan pionnya sendiri di g7 dan h7. Tak ada satu pun petak bebas.',
+        },
+        e2: {
+          say: 'Terhadap raja seperti itu, hanya kuda yang berarti. Benteng atau menteri bisa dimakan, atau dihalangi buah yang menyela. Kuda tidak: ia melompat, dan skaknya tak pernah bisa dihalangi.',
+        },
+        e3: {
+          say: 'Kuda melompat ke f7. Dari sana ia menyentuh h8, dan tak ada yang bisa memakannya atau menyela.',
+          instruction: 'Mainkan kuda ke f7',
+          hint: 'Kuda di g5 membentuk huruf L ke f7.',
+        },
+        e4: {
+          say: 'Skakmat dengan seekor kuda saja. Itulah yang disebut mat tercekik: raja mati tercekik oleh pembelanya sendiri.',
+        },
+        e5: {
+          say: 'Kini versi yang terkenal, dan ada satu hal yang kurang. Pion tetap mengurung raja, tetapi bentengnya di f8: petak g8 kosong. Kuda di f7 hanya akan menjadi skak biasa.',
+        },
+        e6: {
+          say: 'Jadi g8 harus ditutup, dan satu-satunya buah yang bisa ke sana adalah menterimu. Kita akan mengorbankannya di sana.',
+        },
+        e7: {
+          say: 'Menteri ke g8 dan membiarkan dirinya dimakan. Ia tidak hilang percuma: kudamu di h6 mengawasi g8, jadi raja tak bisa memakannya. Hanya benteng yang bisa.',
+          instruction: 'Mainkan menteri ke g8',
+          hint: 'Menteri di b3 berlari di diagonal sampai g8.',
+        },
+        e8: {
+          say: 'Benteng harus memakan: itu satu-satunya langkah sahnya. Dan dengan memakan, ia mendarat tepat di petak yang bisa dipakai rajanya untuk lolos.',
+        },
+        e9: {
+          say: 'Kandangnya tertutup, dan Hitam sendiri yang menutupnya. Selesaikan.',
+          instruction: 'Temukan matnya',
+          hint: 'Kuda di h6 melompat ke f7.',
+        },
+        e10: {
+          say: 'Menteri demi mat. Ini disebut warisan Philidor, dan inilah kombinasi tertua yang tercatat. Refleks yang perlu disimpan: begitu raja lawan sudah rokade dan tak punya lubang napas, carilah kuda.',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: 'Mat di pembukaan',
+      description:
+        'Mat yang terjadi dalam sepuluh langkah pertama. Masing-masing dengan variannya: jalur yang berujung mat, jawaban yang membantahnya, dan harga yang kamu bayar kalau mencobanya sia-sia.',
+      'mat-imbecile': {
+        title: 'Mat orang bodoh',
+        summary:
+          'Dua langkah. Mat tercepat yang ada, dan yang harus kamu tahu cara menghindarinya.',
+        opening: 'Pembukaan Barnes',
+        risk: 'Tidak ada',
+        theme: 'Diagonal e1-h4',
+        caution:
+          'Tak ada yang akan menghadiahkannya kepadamu: perlu dua langkah konyol berturut-turut. Pelajaran ini agar kamu tak pernah terkena, bukan untuk mencobanya.',
+        e1: {
+          say: 'Mat tercepat dalam permainan ini butuh dua langkah. Kamu mungkin tak akan pernah memberikannya, karena lawan harus ikut membantu, tetapi ia mengajarkan diagonal paling berbahaya di papan.',
+        },
+        e2: {
+          say: 'Putih mendorong pion f. Lihat apa yang baru dibukanya: diagonal yang mulai dari h4 dan lurus menuju rajanya, lewat g3 dan f2.',
+        },
+        e3: {
+          say: 'Kamu memegang Hitam. Jawab e5, langkah yang sangat biasa: ia menduduki pusat dan membuka diagonal yang sama untuk menterimu.',
+          instruction: 'Mainkan pion ke e5',
+          hint: 'Pion e7 maju dua petak.',
+        },
+        e4: {
+          say: 'Lalu Putih mendorong pion g. Itulah langkah fatal kedua: g3 kini tak dijaga siapa pun, f2 kosong, dan diagonal terbuka lebar dari h4 sampai raja putih.',
+        },
+        e5: {
+          say: 'Giliranmu. Menterimu tinggal turun di diagonal.',
+          instruction: 'Temukan matnya',
+          hint: 'Menteri di d8 turun di diagonal: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Skakmat dalam dua langkah. Raja putih diserang dan tak berdaya: f2 satu-satunya petak bebas di sekitarnya, dan menterimu menguasainya. Tak ada yang bisa menyela di g3 atau f2, dan tak ada yang menjangkau menterimu.',
+        },
+        e7: {
+          say: 'Variannya tak mengubah apa-apa. f3 lalu g4, f4 lalu g4, atau g4 lalu f3: matnya sama. Yang penting bukan urutan langkahnya melainkan hasilnya: pion f dan g sama-sama pergi, dan tak ada lagi yang menjaga diagonal raja.',
+        },
+        e8: {
+          say: 'Sekarang putar papannya, karena di sinilah pelajaran ini berguna. Kamu memegang Putih, dan Hitam baru saja memainkan f6 lalu g5. Ia membuat kesalahan yang persis sama, terlambat satu langkah.',
+        },
+        e9: {
+          say: 'Hukum dia.',
+          instruction: 'Temukan matnya',
+          hint: 'Menteri di d1 berlari di diagonal sampai h5.',
+        },
+        e10: {
+          say: 'Itulah pelajaran sebenarnya, cukup satu kalimat: jangan pernah mendorong pion f dan g bersama-sama sebelum rokade. Merekalah yang menjaga rajamu, dan mereka menjaganya berdua atau tidak sama sekali.',
+        },
+      },
+      'mat-berger': {
+        title: 'Mat anak sekolah',
+        summary:
+          'Empat langkah dan partai selesai. Mengenalnya terutama agar kamu tak pernah terjebak.',
+        opening: 'Serangan Parham',
+        risk: 'Menterimu keluar terlalu dini',
+        theme: 'Mat di f7',
+        caution:
+          'Mengeluarkan menteri di langkah kedua melanggar prinsip. Melawan orang yang tahu pertahanannya, kamu kehilangan tempo saat menterimu dikejar dan bermain di posisi yang lebih buruk.',
+        e1: {
+          say: 'Di awal partai, ada satu petak yang lebih lemah dari semuanya: f7. Lihat siapa yang menjaganya. Tak ada, selain raja sendiri.',
+        },
+        e2: {
+          say: 'Gajah keluar ke c4. Dari sana ia menatap f7 lewat diagonal, menyeberangi papan.',
+          instruction: 'Mainkan gajah ke c4',
+          hint: 'Gajah di f1 keluar lewat diagonal: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Hitam sudah mengembangkan kuda, tetapi kuda itu tak menjaga f7. Sekarang bawa menterimu ke h5: ia juga membidik f7. Dua penyerang melawan satu pembela.',
+          instruction: 'Mainkan menteri ke h5',
+          hint: 'Menteri di d1 berlari di diagonal sampai h5.',
+        },
+        e4: {
+          say: 'Hitam mengeluarkan kuda keduanya. Langkahnya tampak wajar: mengembangkan buah dan menyerang menterimu. Dan ia kalah di langkah berikutnya.',
+        },
+        e5: {
+          say: 'Giliranmu. Menteri memakan di f7, dan gajah melindunginya.',
+          instruction: 'Temukan matnya',
+          hint: 'Menteri di h5 memakan pion f7.',
+        },
+        e6: {
+          say: 'Skakmat. Raja tak bisa memakan menteri karena gajah di c4 melindunginya. Ia juga tak bisa lari: menteri melarang e7 dan d7, dan buahnya sendiri menempati d8 dan f8.',
+        },
+        e7: {
+          say: 'Varian pertama, dan inilah pertahanan utamanya. Alih-alih kuda, Hitam mendorong pion g6. Dalam satu langkah ia mengusir menteri dan menutup diagonalnya. Tak ada mat lagi.',
+        },
+        e8: {
+          say: 'Pertahanan kedua, sama baiknya: menteri hitam ke e7. Ia menjaga f7 untuk kedua kalinya, dan dua penyerang melawan dua pembela tak menghasilkan apa-apa.',
+        },
+        e9: {
+          say: 'Varian ketiga menghukum. Kalau Hitam langsung mengeluarkan kuda ke f6, jangan sekali-kali memainkan menteri ke h5: kuda itu menguasai h5 dan akan memakannya begitu saja.',
+        },
+        e10: {
+          say: 'Dan inilah yang menantimu setelah pertahanannya datang. Menterimu harus mundur ke f3, kehilangan dua langkah, Hitam sudah mengembangkan dua kuda dan mendorong g6. Kamu tertinggal tiga tempo dengan menteri yang menghalangi kudamu sendiri.',
+        },
+        e11: {
+          say: 'Jadi ingat kedua sisinya. Kalau menteri membidik petak f7-mu, jawab g6 atau jaga dengan menterimu di e7. Dan jangan mengandalkan mat ini: begitu lawan mengenalnya, kamu hanya mengeluarkan menteri terlalu dini, dan sepanjang partai kamu membawanya lari.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Jebakan shilling',
+        summary:
+          'Hitam menawarkan pion. Siapa yang mengambilnya kena mat dalam tujuh langkah, oleh buahnya sendiri.',
+        opening: 'Pembukaan Italia',
+        risk: 'Satu pion',
+        theme: 'Mat tercekik',
+        caution:
+          'Langkah Nd4 secara objektif meragukan. Kalau Putih memainkan Nxd4 dan bukan memakan di e5, kamu kurang satu pion tanpa hasil.',
+        e1: {
+          say: 'Pembukaan Italia, yang paling sering dimainkan. Kamu memegang Hitam. Jebakan ini dulu berharga satu shilling di kafe catur London: orang mempertaruhkan koin itu pada partainya, dan memenangkannya.',
+        },
+        e2: {
+          say: 'Mainkan kudamu ke d4. Ia tampak tersesat entah di mana, dan itulah umpannya: ia menyerang kuda di f3 dan meninggalkan pion e5-mu tanpa penjaga.',
+          instruction: 'Mainkan kuda ke d4',
+          hint: 'Kuda di c6 membentuk huruf L ke d4.',
+        },
+        e3: {
+          say: 'Dan Putih memakan pion. Itu langkah yang wajar: pionnya gratis, dan kudanya toh sedang diserang. Itu juga langkah yang kalah.',
+        },
+        e4: {
+          say: 'Menterimu keluar ke g5. Ia menyerang kuda di e5 dan pion di g2 sekaligus, dan Putih tak bisa menjaga keduanya.',
+          instruction: 'Mainkan menteri ke g5',
+          hint: 'Menteri di d8 turun di diagonal: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Putih mencari kerumitan: kudanya memakan di f7 dan menyerang menteri dan bentengmu dalam satu langkah. Jangan selamatkan satu pun.',
+        },
+        e6: {
+          say: 'Makan pion g2 dengan menterimu. Kini ia mengancam benteng di h1, dan ia sudah masuk ke kubu putih.',
+          instruction: 'Makan pion di g2',
+          hint: 'Menteri di g5 turun di lajurnya sampai g2.',
+        },
+        e7: {
+          say: 'Putih menaruh bentengnya di f1, tempat rajanya melindunginya. Perhatikan petak yang baru ditutupnya: f1. Rajanya membutuhkannya.',
+        },
+        e8: {
+          say: 'Ambil kembali pion e4 dengan skak. Menterimu mendarat di lajur raja putih.',
+          instruction: 'Makan pion di e4',
+          hint: 'Menteri di g2 memakan lewat diagonal: f3, e4.',
+        },
+        e9: {
+          say: 'Putih menghalangi dengan gajah di e2. Dan gajah itu kena pin: ia berdiri di antara menterimu dan rajanya, dan tak bisa bergerak lagi sampai partai usai.',
+        },
+        e10: {
+          say: 'Kudamu di d4, yang dikira semua orang sebagai blunder, melompat ke f3.',
+          instruction: 'Mainkan kuda ke f3',
+          hint: 'Kuda di d4 membentuk huruf L ke f3.',
+        },
+        e11: {
+          say: 'Skakmat. Hitung petak di sekitar raja putih: d1 menterinya, d2 pionnya, e2 gajahnya, f1 bentengnya, f2 pionnya. Semua ditempati pasukannya sendiri. Dan tak ada yang bisa memakan kudamu: gajah di e2 kena pin, benteng di f1 terhalang pionnya sendiri.',
+        },
+        e12: {
+          say: 'Ini gambar yang sama dengan mat tercekik, dilihat dari sisi lain: raja yang tewas oleh pembelanya sendiri, dengan seekor kuda. Mulai sekarang kamu akan mengenalinya dari dua arah.',
+        },
+        e13: {
+          say: 'Dan varian yang menolak jebakan, yang perlu diketahui dari sisi lain: memakan kuda, bukan pion. Putih menukar di d4, tak ada menteri di g5, tak ada mat, dan Putihlah yang lebih baik.',
+        },
+        e14: {
+          say: 'Dua aturan untuk dibawa pulang. Saat seseorang menawarimu pion di pembukaan, tanyakan mengapa sebelum memakannya. Dan kalau sudah masuk jebakan, segera kembalikan materi, gajah ke f7 dengan skak, daripada mengejar menteri lawan.',
+        },
+      },
+      'mat-legal': {
+        title: 'Mat Légal',
+        summary: 'Buah yang kena pin bisa bergerak. Siapa yang lupa, kalah dalam tujuh langkah.',
+        opening: 'Pertahanan Philidor',
+        risk: 'Menterimu',
+        theme: 'Mat tercekik',
+        caution:
+          'Kamu benar-benar memberikan menterimu. Kalau Hitam menolak dan memundurkan gajahnya, kamu berkorban sia-sia. Pastikan semua buah untuk mat sudah di tempatnya sebelum memainkan Nxe5.',
+        e1: {
+          say: 'Gajah hitam di g4 membidik kudamu di f3, dan di belakang kuda itu ada menterimu di d1. Jadi kuda kena pin: kalau ia bergerak, kamu kehilangan menteri.',
+        },
+        e2: {
+          say: 'Hanya saja pin ini tidak mutlak. Yang di belakang bukan raja melainkan menteri, jadi kuda berhak penuh untuk pergi. Satu-satunya pertanyaan: apakah sepadan dengan sembilan poin.',
+        },
+        e3: {
+          say: 'Kuda yang kena pin memakan pion e5. Sekaligus ia menyerang kuda di c6 dan membuka diagonal gajahmu ke f7.',
+          instruction: 'Makan pion di e5 dengan kuda',
+          hint: 'Kuda di f3 melompat ke pion e5.',
+        },
+        e4: {
+          say: 'Hitam memakan menteri. Unggul sembilan poin, dan partainya kalah dalam dua langkah. Itulah seluruh jebakannya: langkah serakah adalah langkah yang kalah.',
+        },
+        e5: {
+          say: 'Gajah menyerahkan diri di f7. Raja tak bisa memakannya, kudamu di e5 menjaga petak itu.',
+          instruction: 'Makan pion di f7 dengan gajah',
+          hint: 'Gajah di c4 memakan pion f7.',
+        },
+        e6: {
+          say: 'Raja hitam hanya punya satu langkah sah. Ia naik ke e7, di tengah buahnya sendiri, dan di sana ia terkurung.',
+        },
+        e7: {
+          say: 'Penyerang ketigamu datang. Kuda dari c3 mendarat di d5, dan tak ada yang bisa mengusirnya.',
+          instruction: 'Mainkan kuda ke d5',
+          hint: 'Kuda di c3 membentuk huruf L ke d5.',
+        },
+        e8: {
+          say: 'Skakmat, dengan satu gajah dan dua kuda, melawan menteri. Raja hitam terjepit pihaknya sendiri: menterinya menempati d8, gajahnya menempati f8, dan ketiga buahmu memegang sisanya.',
+        },
+        e9: {
+          say: 'Dan varian yang menyelamatkan semuanya, satu-satunya: mengambil kembali kuda, bukan memakan menteri. Hitam mengembalikan buah, rajanya selamat, dan partai berlanjut hampir seimbang. Ia cukup menolak hadiahnya.',
+        },
+        e10: {
+          say: 'Dua hal untuk disimpan. Saat buah lawan kena pin di depan sesuatu selain raja, ia tetap bisa bergerak: selalu periksa apa yang ia ancam saat pergi. Dan saat seseorang menawarimu menteri di pembukaan, hitung buah yang menatap rajamu sebelum memakannya.',
+        },
       },
     },
     pieges: {
+      title: 'Memasang dan menghindari jebakan',
+      description:
+        'Empat belas jebakan pembukaan, dipelajari dari dua sisi: kamu memasangnya sampai menang, lalu kamu melihatnya datang dan menghindar. Semuanya ada di pembukaan yang benar-benar dimainkan, dan setiap penjelasan menyebut harganya kalau lawan tidak terpancing.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Dua buah ke f7, satu kuda dikorbankan, dan raja hitam di tempat terbuka pada langkah ketujuh. Lalu satu-satunya langkah yang membantah semuanya.',
+        opening: 'Pembukaan Italia, Pertahanan Dua Kuda',
+        risk: 'Satu kuda',
+        theme: 'Raja terseret keluar',
+        caution:
+          'Kamu memberi satu buah demi serangan, bukan demi materi. Kalau Hitam tahu pertahanan Na5, kamu hanya kurang satu buah tanpa hasil apa pun.',
+        e1: {
+          say: 'Fegatello, bahasa Italia untuk “hati”. Putih mengorbankan kuda di f7 untuk menyeret raja hitam keluar. Kita mulai dengan memasangnya.',
+        },
+        e2: {
+          say: 'Pion raja, seperti biasa.',
+          instruction: 'Mainkan e4',
+        },
+        e3: {
+          say: 'Kuda f3, menyerang e5.',
+          instruction: 'Mainkan kuda ke f3',
+        },
+        e4: {
+          say: 'Dan gajah ke c4. Perhatikan diagonalnya: ujungnya di f7.',
+          instruction: 'Mainkan gajah ke c4',
+        },
+        e5: {
+          say: 'Hitam mengembangkan kudanya dan mengabaikan f7. Bisa dimainkan, tetapi harus tahu lanjutannya.',
+        },
+        e6: {
+          say: 'Kuda g5. Kini dua buah menyerang f7, dan f7 hanya dijaga raja.',
+          instruction: 'Mainkan kuda ke g5',
+        },
+        e7: {
+          say: 'Hitam menyerang balik di pusat. Makan pionnya.',
+          instruction: 'Makan di d5 dengan pion e',
+        },
+        e8: {
+          say: 'Itulah kesalahannya. Mengambil kembali di d5 dengan kuda membuat f7 kurang terjaga. Seluruh jebakan bertumpu pada satu langkah itu.',
+        },
+        e9: {
+          say: 'Kuda memakan f7. Kamu memberi satu buah, dan kamu tahu alasannya.',
+          instruction: 'Makan di f7 dengan kuda',
+        },
+        e10: {
+          say: 'Menteri f3. Skak, dan sekaligus menyerang kuda di d5 yang kena pin.',
+          instruction: 'Mainkan menteri ke f3',
+        },
+        e11: {
+          say: 'Raja hitam di tengah papan pada langkah kedelapan, kuda di d5 diserang dua kali, dan Putih masih punya semua buah untuk dikembangkan. Itu lebih dari cukup untuk satu buah.',
+        },
+        e12: {
+          say: 'Sekarang kita bertukar sisi. Kamu memegang Hitam, dan kamu harus menghindari semua itu.',
+        },
+        e13: {
+          say: 'Jawab di pusat.',
+          instruction: 'Mainkan e5',
+        },
+        e14: {
+          say: 'Jaga pionmu.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e15: {
+          say: 'Kembangkan kuda sisi raja.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e16: {
+          say: 'Kuda tiba di g5. Satu-satunya jawaban adalah memukul di pusat.',
+          instruction: 'Mainkan d5',
+          hint: 'Pion d7 maju dua petak: sekalian ia menyerang gajah di c4.',
+        },
+        e17: {
+          say: 'Dan inilah langkah yang membantah seluruh jebakan: kuda a5. Ia menyerang gajah di c4, bukan mengambil kembali di d5.',
+          instruction: 'Mainkan kuda dari c6 ke a5',
+          hint: 'Jangan ambil kembali pionnya: itulah yang ditunggu Putih. Serang gajahnya.',
+        },
+        e18: {
+          say: 'Gajah harus lari, f7 kini hanya diserang satu buah, dan paling buruk Hitam mengembalikan pion d5. Satu langkah, dan Fegatello tak ada lagi.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Jebakan Gajah',
+        summary:
+          'Pion yang tampak akan jatuh, dan menteri yang diberikan demi memenangkan satu buah. Jebakan paling menguntungkan di Gambit Menteri.',
+        opening: 'Gambit Menteri Ditolak',
+        risk: 'Tidak ada',
+        theme: 'Pembela yang kelebihan beban',
+        caution:
+          'Kamu tidak memancing apa pun: kamu menunggu pemakanan di d5 yang tak ada alasannya bagi Putih. Ini jebakan yang kamu manfaatkan, bukan yang kamu pasang.',
+        e1: {
+          say: 'Yang ini lebih sering diderita daripada dipasang. Kamu memegang Hitam, dan kamu akan membiarkan Putih memakan pion yang tak bisa ia makan.',
+        },
+        e2: {
+          say: 'Jawab secara simetris.',
+          instruction: 'Mainkan d5',
+        },
+        e3: {
+          say: 'Gambit Menteri. Topang pion d5-mu dengan pion e.',
+          instruction: 'Mainkan e6',
+        },
+        e4: {
+          say: 'Kembangkan kuda sisi raja.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e5: {
+          say: 'Gajah mempin kudamu di f6 di depan menterimu. Pin itulah yang akan dipercaya Putih.',
+        },
+        e6: {
+          say: 'Kuda dari b8 ke d7. Ia menambah pembela untuk f6, dan memasang jebakannya.',
+          instruction: 'Mainkan kuda dari b8 ke d7',
+          hint: 'Kuda dari b8 pergi ke d7, bukan ke tempat lain.',
+        },
+        e7: {
+          say: 'Ambil kembali dengan pion e.',
+          instruction: 'Makan di d5 dengan pion e6',
+        },
+        e8: {
+          say: 'Nah. Putih memakan di d5 karena kudamu di f6 kena pin. Hanya saja ia tidak benar-benar terpin: yang ada di belakangnya kalah nilai dari yang akan kamu menangkan.',
+        },
+        e9: {
+          say: 'Makan kuda itu dengan kudamu di f6. Ya, kamu kehilangan menteri.',
+          instruction: 'Makan di d5 dengan kuda f6',
+          hint: 'Kuda yang kena pin tetap bergerak. Lakukan.',
+        },
+        e10: {
+          say: 'Dan kini langkah inti jebakan ini: gajah b4, skak.',
+          instruction: 'Mainkan gajah dari f8 ke b4',
+        },
+        e11: {
+          say: 'Putih harus menghalangi dengan menterinya. Makanlah.',
+          instruction: 'Makan menteri di d2',
+        },
+        e12: {
+          say: 'Dan kamu mengambil gajah yang bercokol di petak d8-mu.',
+          instruction: 'Makan di d8 dengan raja',
+        },
+        e13: {
+          say: 'Hitunglah: kamu memberi menteri dan gajah, kamu mendapat menteri, kuda, dan gajah. Unggul satu buah, dan partai dimenangkan. Ingat pelajaran umumnya: pin di depan menteri tidak melarang bergerak, ia menuntut perhitungan.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Jebakan Kieninger',
+        summary:
+          'Mat tercekik di langkah kedelapan, di tengah pembukaan, karena pion yang dimakan di pinggir membuka lajur yang tak dilihat siapa pun.',
+        opening: 'Gambit Budapest',
+        risk: 'Satu pion',
+        theme: 'Mat tercekik',
+        caution:
+          'Budapest memberi pion di langkah kedua dan tidak selalu mendapatkannya kembali. Melawan pertahanan yang benar, posisimu sedikit lebih buruk.',
+        e1: {
+          say: 'Gambit Budapest, dan mat pembukaan terindah yang ada. Kamu memegang Hitam.',
+        },
+        e2: {
+          say: 'Kuda f6 dulu.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e3: {
+          say: 'Dan kini gambitnya: e5. Kamu menawarkan pion untuk mengaktifkan buahmu.',
+          instruction: 'Mainkan e5',
+        },
+        e4: {
+          say: 'Kuda g4. Ia kembali mengejar pion e5.',
+          instruction: 'Mainkan kuda dari f6 ke g4',
+        },
+        e5: {
+          say: 'Putih menjaga pionnya. Bawa penyerang kedua.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e6: {
+          say: 'Gajah b4, skak. Ini bukan langkah kosong: Putih akan terpaksa menghalangi dengan kuda b1.',
+          instruction: 'Mainkan gajah ke b4',
+        },
+        e7: {
+          say: 'Menteri e7. Ia menempati lajur e. Ingat lajur itu, seluruh matnya ada di sana.',
+          instruction: 'Mainkan menteri ke e7',
+        },
+        e8: {
+          say: 'Putih menyerang gajahmu dengan a3. Langkah wajar, dan itulah kesalahannya: ia sibuk di pinggir sementara rajanya masih di pusat.',
+        },
+        e9: {
+          say: 'Abaikan gajahnya. Ambil kembali pion e5 dengan kuda dari g4.',
+          instruction: 'Makan di e5 dengan kuda g4',
+          hint: 'Yang memakan adalah kuda dari g4, bukan yang di c6.',
+        },
+        e10: {
+          say: 'Putih memakan gajah. Sekarang: kuda d3. Skakmat.',
+          instruction: 'Mainkan kuda dari e5 ke d3',
+          hint: 'Kuda di e5 melompat ke d3. Lihat lajur e sebelum meragukannya.',
+        },
+        e11: {
+          say: 'Mat tercekik. Raja tak punya petak: menteri, gajah, dan kudanya mengelilinginya. Dan pion e2 tak bisa memakan kuda, karena meninggalkan e2 akan membuka lajur bagi menterimu di e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Jebakan Lasker',
+        summary:
+          'Satu-satunya jebakan pembukaan di mana promosi menjadi menteri kalah dan promosi menjadi kuda menang. Promosi rendah, di langkah ketujuh.',
+        opening: 'Gambit Menteri Ditolak, Gambit Balasan Albin',
+        risk: 'Satu pion',
+        theme: 'Promosi rendah',
+        caution:
+          'Albin adalah gambit: kamu memberi pion tanpa jaminan. Jebakannya hanya jalan kalau Putih memainkan Bd2 yang wajar di langkah kelima.',
+        e1: {
+          say: 'Gambit Balasan Albin. Kamu memegang Hitam, dan akhirnya kamu akan mempromosikan pion menjadi kuda, bukan menteri.',
+        },
+        e2: {
+          say: 'Jawab d5.',
+          instruction: 'Mainkan d5',
+        },
+        e3: {
+          say: 'Dan Albin: e5.',
+          instruction: 'Mainkan e5',
+        },
+        e4: {
+          say: 'Dorong pion d-mu ke d4. Akan sangat sulit mengusirnya dari sana.',
+          instruction: 'Mainkan d4',
+        },
+        e5: {
+          say: 'Putih memainkan e3 untuk menyingkirkan pion d4. Itulah kesalahannya: langkah itu membuka diagonal ke rajanya.',
+        },
+        e6: {
+          say: 'Gajah b4, skak.',
+          instruction: 'Mainkan gajah ke b4',
+        },
+        e7: {
+          say: 'Makan di e3 dengan pion d4-mu.',
+          instruction: 'Makan di e3',
+        },
+        e8: {
+          say: 'Putih memakan gajahmu dan merasa baik-baik saja. Sementara itu pion e3-mu dua petak lagi promosi, dan f2 hanya dijaga raja.',
+        },
+        e9: {
+          say: 'Makan di f2, skak.',
+          instruction: 'Makan di f2 dengan pion e3',
+        },
+        e10: {
+          say: 'Dan kini langkah inti pelajaran ini: makan kuda di g1 dan promosi menjadi **kuda**. Dengan skak.',
+          instruction: 'Makan di g1 dan promosi menjadi kuda',
+          hint: 'Di petak g1 ada kuda putih. Pilih kuda di menu promosi, bukan menteri.',
+        },
+        e11: {
+          say: 'Benteng mengambil kembali. Gajah g4, skak, dan menteri putih hilang.',
+          instruction: 'Mainkan gajah ke g4',
+        },
+        e12: {
+          say: 'Raja kena skak di diagonal, dan apa pun yang ia lakukan, gajah memakan menteri di d1. Promosi menjadi menteri juga memberi skak, tetapi Putih akan memakannya dan tak ada yang tersisa. Inilah satu-satunya promosi rendah di pembukaan yang perlu kamu tahu.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Bahtera Nuh',
+        summary:
+          'Tiga pion hitam maju, dan gajah putih tak punya satu petak pun. Jebakan tertua di Pembukaan Spanyol.',
+        opening: 'Pembukaan Spanyol',
+        risk: 'Tidak ada',
         theme: 'Bidak terjebak',
+        caution:
+          'Gajah putih harus mundur ke b3 dan pion a serta b-mu harus maju tanpa perlawanan. Itu tidak terjadi melawan semua orang.',
+        e1: {
+          say: 'Pembukaan Spanyol. Kamu memegang Hitam, dan kamu akan mengurung gajah putih dengan pion. Namanya Bahtera Nuh karena jebakan ini setua air bah.',
+        },
+        e2: {
+          say: 'Jawab e5.',
+          instruction: 'Mainkan e5',
+        },
+        e3: {
+          say: 'Jaga pionmu.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e4: {
+          say: 'Gajah di b5 menyerang penjaga e5. Usir dengan a6.',
+          instruction: 'Mainkan a6',
+        },
+        e5: {
+          say: 'Topang pion e5-mu sekali lagi.',
+          instruction: 'Mainkan d6',
+        },
+        e6: {
+          say: 'Putih membuka pusat. Jawab b5: gajah itu mulai kekurangan petak.',
+          instruction: 'Mainkan b5',
+        },
+        e7: {
+          say: 'Gajah berlindung di b3. Lihat petak pelariannya: a2 dan c2 ditempati pionnya sendiri, a4 dan c4 akan dikuasai pionmu. Ia tak punya apa-apa lagi.',
+        },
+        e8: {
+          say: 'Tukar di pusat: kuda memakan d4.',
+          instruction: 'Makan di d4 dengan kuda',
+        },
+        e9: {
+          say: 'Ambil kembali dengan pionmu.',
+          instruction: 'Makan di d4 dengan pion e5',
+        },
+        e10: {
+          say: 'Itulah kesalahannya: menteri mengambil kembali di d4, bukannya mengurus gajah. Kini kamu mengejarnya, dan setiap langkah pengejaran mendorong pionmu ke arah gajah.',
+        },
+        e11: {
+          say: 'Pion c5: ia menyerang menteri.',
+          instruction: 'Mainkan c5',
+        },
+        e12: {
+          say: 'Gajah e6: kamu mengusirnya lagi sambil berkembang.',
+          instruction: 'Mainkan gajah ke e6',
+        },
+        e13: {
+          say: 'Halangi skak dengan gajahmu.',
+          instruction: 'Mainkan gajah ke d7',
+        },
+        e14: {
+          say: 'Dan pion terakhir: c4. Gajah di b3 terjaring.',
+          instruction: 'Mainkan c4',
+        },
+        e15: {
+          say: 'Gajah tak punya petak: pionnya sendiri menutup a2 dan c2, pionmu memegang a4 dan c4. Ia jatuh di langkah berikutnya. Ingat mekanismenya, bukan urutan langkahnya: pion bisa menjebak buah, dan gajah yang mundur ke pinggir sering sudah tak tertolong.',
+        },
+      },
+      'piege-englund': {
+        title: 'Jebakan Englund',
+        summary:
+          'Kamu memberi pion di langkah pertama, dan kalau Putih mengembangkan gajahnya secara wajar, ia kena mat di langkah kedelapan.',
+        opening: 'Gambit Englund',
+        risk: 'Satu pion',
+        theme: 'Mat baris belakang',
+        caution:
+          'Jebakan ini langsung berharga satu pion, dan pemain bagus tak mengembalikannya. Kalau ia memainkan Nc3 di langkah keenam, posisimu lebih buruk tanpa imbalan. Simpan untuk partai cepat.',
+        e1: {
+          say: 'Putih membuka dengan d4. Gambit Englund menjawab dengan langsung menawarkan pion, dan memasang jebakan yang berakhir dengan mat.',
+        },
+        e2: {
+          say: 'Dorong e5. Putih akan memakannya, dan itulah yang kita mau.',
+          instruction: 'Mainkan e5',
+        },
+        e3: {
+          say: 'Pionnya hilang. Kita tidak merebutnya kembali: kita menyerang. Kuda ke c6, menyasar pion e5.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e4: {
+          say: 'Ia menjaganya dengan kuda di f3. Tambah penyerang: menteri ke e7.',
+          instruction: 'Mainkan menteri ke e7',
+        },
+        e5: {
+          say: 'Ia menjaganya lagi dengan gajah di f4. Kini menteri memukul di b4: skak, dan sekaligus mengenai gajah di f4 dan pion di b2.',
+          instruction: 'Mainkan menteri ke b4, skak',
+        },
+        e6: {
+          say: 'Ia menghalangi dengan gajah di d2. Makan pion di b2: menterimu masuk ke kubunya.',
+          instruction: 'Makan di b2 dengan menteri',
+        },
+        e7: {
+          say: 'Inilah kesalahannya. Gajah datang ke c3 untuk menyerang menterimu dan menutup lajur. Tampak kuat. Ternyata kalah.',
+        },
+        e8: {
+          say: 'Gajah b4. Kamu mempin gajah di c3 di depan raja: ia tak bisa bergerak, dan menterimu aman.',
+          instruction: 'Mainkan gajah ke b4',
+          hint: 'Gajah f8 keluar ke b4, di diagonal yang menuju raja putih di e1.',
+        },
+        e9: {
+          say: 'Ia menjaga gajah dengan menteri. Tetap makan.',
+          instruction: 'Makan di c3 dengan gajah',
+        },
+        e10: {
+          say: 'Ia mengambil kembali dengan menteri, dan petak c1 kosong. Menteri c1: skakmat.',
+          instruction: 'Mainkan menteri ke c1',
+          hint: 'Baris belakang Putih tertutup kudanya sendiri di b1. Benteng a1 tak bisa datang menolong.',
+        },
+        e11: {
+          say: 'Lihat mengapa ini mat: kuda di b1 tak pernah bergerak, dan ia menghalangi bentengnya sendiri di a1 mencapai c1. Raja tak punya pelarian maupun pembela. Mat baris belakang, dalam delapan langkah.',
+        },
+        e12: {
+          say: 'Sekarang kamu memegang Putih, menteri hitam ada di b2. Gajah ke c3 kalah. Ada satu langkah yang bertahan.',
+        },
+        e13: {
+          say: 'Kuda c3. Ia menutup diagonal seperti gajah, tetapi tak bisa dipin di depan raja dengan cara mematikan yang sama.',
+          instruction: 'Mainkan kuda ke c3',
+          hint: 'Sebuah perwira ringan harus datang ke c3. Bukan yang kamu kira.',
+        },
+        e14: {
+          say: 'Gajah tetap datang ke b4, tetapi pinnya tak lagi mematikan: bentengmu di a1 menjaga baris belakang dan menterimu tidak terkurung. Kamu tetap unggul satu pion. Pelajaran umumnya: saat seseorang menawarimu pion sangat dini, bahayanya bukan pion itu, melainkan buah yang ia undang untuk kamu gerakkan.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Joran pancing',
+        summary:
+          'Kamu menggantung kuda di g4 sebagai umpan, menambah pion di h5, dan siapa yang menggigit kena mat di lajur h.',
+        opening: 'Pembukaan Spanyol',
+        risk: 'Satu kuda',
+        theme: 'Lajur terbuka ke raja yang sudah rokade',
+        caution:
+          'Kalau Putih tidak memakan kuda, kudamu menggantung dan pion h-mu maju tanpa hasil. Jebakan ini hanya berhasil melawan orang yang memakan karena refleks.',
+        e1: {
+          say: 'Joran pancing: kuda yang bertengger di g4 adalah umpannya, pion h5 adalah talinya. Siapa yang menggigit membuka lajur h ke rajanya sendiri.',
+        },
+        e2: {
+          say: 'Kita mulai dengan Pembukaan Spanyol yang sangat biasa. Jawab di pusat.',
+          instruction: 'Mainkan e5',
+        },
+        e3: {
+          say: 'Jaga pionmu dengan kuda.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e4: {
+          say: 'Gajah datang ke b5. Kembangkan kuda sisi raja.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e5: {
+          say: 'Putih rokade. Sekarang umpannya: kuda ke g4. Ia hampir tak mengancam apa-apa, dan ia bisa diserang.',
+          instruction: 'Mainkan kuda ke g4',
+        },
+        e6: {
+          say: 'Pion h3 menyerang kudamu. Pemain biasa akan memundurkannya. Kamu membiarkannya di sana.',
+        },
+        e7: {
+          say: 'Dorong h5. Kamu menjaga kuda sekali, dan terutama bersiap membuka lajur h.',
+          instruction: 'Mainkan h5',
+          hint: 'Pion h7 maju dua petak. Kudanya tetap di tempat.',
+        },
+        e8: {
+          say: 'Ia memakan kuda. Ambil kembali dengan pion h: lajur h terbuka, dan bentengmu di h8 sudah menatap rajanya.',
+          instruction: 'Ambil kembali di g4 dengan pion h',
+        },
+        e9: {
+          say: 'Kudanya mundur ke e1 untuk menjaga h4. Tetap bawa menteri ke h4.',
+          instruction: 'Mainkan menteri ke h4',
+        },
+        e10: {
+          say: 'Ia memainkan f3 untuk mengusir pionmu. Dorong ke g3: ia menyerang h2, petak yang diinginkan menterimu.',
+          instruction: 'Mainkan g3',
+          hint: 'Pion g4 maju satu petak. Ia tidak memakan apa pun, ia melindungi.',
+        },
+        e11: {
+          say: 'Menteri h2. Pion g3 melindunginya, raja tak bisa memakan, dan ia tak punya petak. Mat.',
+          instruction: 'Mainkan menteri ke h2',
+        },
+        e12: {
+          say: 'Mekanisme ini penting jauh melampaui jebakan ini: pion yang melindungi petak tempat menteri mendarat mengubah skak biasa menjadi mat. Di sini pion g3, dan ia lahir dari kuda yang dikorbankan tiga langkah sebelumnya.',
+        },
+        e13: {
+          say: 'Kamu memegang Putih. Kuda di g4 diserang dan dilindungi h5. Memakannya membuka lajur h-mu sendiri. Jangan dimakan.',
+        },
+        e14: {
+          say: 'Mainkan d4, di pusat. Kamu mengabaikan umpan dan membuka posisimu: selalu jawaban yang benar untuk serangan sayap yang terlalu dini.',
+          instruction: 'Mainkan d4',
+          hint: 'Jawab serangan sayap dengan langkah di pusat.',
+        },
+        e15: {
+          say: 'Kuda pergi berburu di f2, tetapi itu hanya satu pion, dan posisimu sehat. Ingat aturannya: jawab serangan sayap di pusat. Itu berlaku dua arah.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Pertahanan Damiano',
+        summary:
+          'Hitam menjaga pion dengan f6. Kamu memberi kuda dan mendapat benteng empat langkah kemudian.',
+        opening: 'Permainan Terbuka',
+        risk: 'Tidak ada',
+        theme: 'Raja tanpa petak pelarian',
+        caution:
+          'Ini bukan jebakan yang kamu pasang: ini hukuman yang harus bisa kamu jatuhkan saat kesempatannya muncul. f6 adalah langkah buruk, bukan umpan.',
+        e1: {
+          say: 'Pertahanan Damiano bukan pertahanan, itu kesalahan. Tetapi di bawah 1000 ia begitu umum sehingga kamu harus tahu cara menghukumnya.',
+        },
+        e2: {
+          say: 'Pion raja.',
+          instruction: 'Mainkan e4',
+        },
+        e3: {
+          say: 'Kuda f3, menyerang e5.',
+          instruction: 'Mainkan kuda ke f3',
+        },
+        e4: {
+          say: 'Dan ini dia f6. Hitam menjaga pion, dengan satu-satunya langkah yang merebut f6 dari buahnya sendiri dan membuka diagonal menterimu ke e8.',
+        },
+        e5: {
+          say: 'Makan di e5 dengan kuda. Kamu mengorbankannya, dan kamu tahu alasannya.',
+          instruction: 'Makan di e5 dengan kuda',
+          hint: 'Kuda f3 memakan pion e5. Ya, ia langsung diambil kembali.',
+        },
+        e6: {
+          say: 'Ia mengambil kembali. Menteri h5, skak. Raja tak punya pelarian yang baik: pionnya sudah meninggalkan f6 dan diagonalnya terbuka.',
+          instruction: 'Mainkan menteri ke h5, skak',
+        },
+        e7: {
+          say: 'Ia menghalangi dengan g6. Makan pion e5 dengan skak, dan lihat diagonalnya: menterimu kini mengincar benteng di h8.',
+          instruction: 'Makan di e5 dengan menteri',
+        },
+        e8: {
+          say: 'Ia menghalangi skak dengan menteri. Makan bentengnya.',
+          instruction: 'Makan di h8 dengan menteri',
+          hint: 'Menteri di e5 berlari lewat f6 dan g7 ke h8.',
+        },
+        e9: {
+          say: 'Hitung: kamu memberi satu kuda, kamu mengambil dua pion dan satu benteng. Keuntungan jelas, dan posisi Hitam hancur.',
+        },
+        e10: {
+          say: 'Sekarang kamu memegang Hitam, dan kuda baru saja memakan di e5. Mengambil kembali dengan pion kalah. Ada satu langkah yang bertahan.',
+        },
+        e11: {
+          say: 'Menteri e7. Kamu tidak mengambil kembali: kamu menyerang kuda sambil mengincar pion e4, dan rajamu tetap terlindung.',
+          instruction: 'Mainkan menteri ke e7',
+          hint: 'Jangan makan kudanya. Serang dia.',
+        },
+        e12: {
+          say: 'Kuda harus pergi, dan setelah itu kamu memenangkan pion e4. Kamu masih sedikit lebih buruk, tetapi selamat. Pelajarannya: saat sebuah buah disodorkan di dekat rajamu, hitung dulu apa yang terjadi kalau kamu tidak memakannya.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Jebakan Petrov',
+        summary:
+          'Hitam meniru langkahmu satu langkah terlalu banyak. Skak terbuka, dan menterinya jatuh.',
+        opening: 'Pertahanan Petrov',
+        risk: 'Tidak ada',
+        theme: 'Skak terbuka',
+        caution:
+          'Hitam punya pertahanan sederhana yang terkenal. Jangan mengandalkannya melawan orang yang benar-benar memainkan Petrov: ini jebakan untuk peniru, bukan untuk teori.',
+        e1: {
+          say: 'Petrov: Hitam menjawab kuda dengan kuda. Gagasannya sehat, tetapi meniru satu langkah terlalu banyak berharga menteri.',
+        },
+        e2: {
+          say: 'Pion raja.',
+          instruction: 'Mainkan e4',
+        },
+        e3: {
+          say: 'Kuda f3. Ia menjawab kuda f6: ia tidak menjaga pionnya, ia menyerang pionmu.',
+          instruction: 'Mainkan kuda ke f3',
+        },
+        e4: {
+          say: 'Makan di e5. Ia akan tergoda mengambil kembali secara simetris.',
+          instruction: 'Makan di e5 dengan kuda',
+        },
+        e5: {
+          say: 'Dan ia memakan di e4. Itulah kesalahan klasik: kedua kuda di pusat, tetapi giliranmu.',
+        },
+        e6: {
+          say: 'Menteri e2. Ia berdiri di lajur raja hitam, dengan kudamu di antaranya: persis yang kamu inginkan.',
+          instruction: 'Mainkan menteri ke e2',
+          hint: 'Segariskan menterimu dengan rajanya di lajur e.',
+        },
+        e7: {
+          say: 'Ia memundurkan kuda ke f6. Kini di antara menterimu dan rajanya hanya ada kudamu di e5. Kalau ia bergerak, itu skak.',
+        },
+        e8: {
+          say: 'Kuda c6. Skak terbuka, dan saat tiba kuda menyerang menterinya.',
+          instruction: 'Mainkan kuda ke c6',
+          hint: 'Kuda e5 pergi sambil menyerang menteri di d8, dan membuka skak menterimu.',
+        },
+        e9: {
+          say: 'Ia harus menjawab skak. Menterinya masih menggantung.',
+          instruction: 'Makan menteri di d8',
+        },
+        e10: {
+          say: 'Menteri ditukar kuda. Mekanisme yang perlu diingat: buah yang pergi sambil membuka skak bisa ke mana saja, termasuk ke petak yang dijaga.',
+        },
+        e11: {
+          say: 'Kamu memegang Hitam. Kudamu di e4, menterinya di e2, dan rajamu di belakangnya. Memundurkan kuda berarti kehilangan menteri.',
+        },
+        e12: {
+          say: 'Menteri e7. Kamu menaruh menteri di depan rajamu: kini kalau kudanya pergi, tak ada skak terbuka pada raja, hanya pertukaran menteri.',
+          instruction: 'Mainkan menteri ke e7',
+          hint: 'Jangan gerakkan kudanya. Lindungi lajur e dengan cara lain.',
+        },
+        e13: {
+          say: 'Ia harus mundur, kamu mengambil kembali pionnya, dan partai seimbang. Ingat: saat buahmu dipin menteri dari jauh, jawabannya sering menyelipkan menterimu sendiri, bukan lari.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Jebakan Mortimer',
+        summary:
+          'Kamu sengaja memundurkan kuda yang sudah berkembang untuk menawarkan pion. Siapa yang memakannya kehilangan satu buah.',
+        opening: 'Pembukaan Spanyol',
+        risk: 'Satu pion dan satu tempo',
+        theme: 'Serangan ganda dengan skak',
+        caution:
+          'Memundurkan kuda ke e7 secara objektif langkah buruk: kamu kehilangan tempo dan menutup gajahmu sendiri. Kalau Putih menolak, posisimu sekadar lebih buruk.',
+        e1: {
+          say: 'Jebakan Mortimer memintamu memainkan langkah jelek: memundurkan kuda yang sudah berkembang, demi menawarkan pion yang tak bisa dimakan.',
+        },
+        e2: {
+          say: 'Pembukaan Spanyol biasa. Jawab di pusat.',
+          instruction: 'Mainkan e5',
+        },
+        e3: {
+          say: 'Jaga pionmu.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e4: {
+          say: 'Gajah ke b5. Kembangkan kuda sisi raja.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e5: {
+          say: 'Ia memainkan d3 dengan tenang. Perhatikan: petak d2 kini kosong, dan diagonal a5-e1 terbentang sampai rajanya. Seluruh jebakannya ada di sana.',
+        },
+        e6: {
+          say: 'Mundurkan kuda c6 ke e7. Kamu merelakan pion e5. Itu disengaja.',
+          instruction: 'Mainkan kuda dari c6 ke e7',
+          hint: 'Kuda yang mundur adalah yang di c6, bukan yang di f6.',
+        },
+        e7: {
+          say: 'Ia memakan pion. Mainkan c6: kamu menyerang gajahnya, dan terutama membuka jalan ke a5 untuk menterimu.',
+          instruction: 'Mainkan c6',
+          hint: 'Pion c7 maju satu petak dan menyerang gajah di b5.',
+        },
+        e8: {
+          say: 'Gajah mundur ke c4, dan b5 kosong. Menteri a5: skak, dan ia menatap kuda di e5 di sepanjang baris kelima.',
+          instruction: 'Mainkan menteri ke a5, skak',
+        },
+        e9: {
+          say: 'Ia menghalangi dengan kuda di c3. Makan kuda di e5.',
+          instruction: 'Makan di e5 dengan menteri',
+        },
+        e10: {
+          say: 'Satu buah ditukar satu pion. Yang memungkinkan semua ini adalah langkah d3-nya: tanpa itu a5 bukan skak, dan jebakannya tidak ada.',
+        },
+        e11: {
+          say: 'Kamu memegang Putih. Kuda hitam baru saja mundur ke e7 dan pion e5 tampak gratis. Jangan dimakan.',
+        },
+        e12: {
+          say: 'Lakukan rokade. Kamu mengabaikan pion beracun dan mengamankan rajamu: yang baru diberikan Hitam adalah tempo, bukan pion.',
+          instruction: 'Lakukan rokade pendek',
+          hint: 'Pion e5 adalah umpan. Mainkan langkah paling sehat di posisi ini.',
+        },
+        e13: {
+          say: 'Rajamu aman, kudanya kehilangan dua langkah, dan pion e5 akan jatuh nanti dengan syarat yang baik. Aturannya: pion yang ditawarkan lewat langkah yang tampak buruk hampir selalu beracun.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Jebakan Siberia',
+        summary:
+          'Melawan Gambit Smith-Morra, menteri dan kudamu bertemu di h2. Mat datang di langkah kesepuluh.',
+        opening: 'Sisilia, Gambit Smith-Morra',
+        risk: 'Tidak ada: kamu sudah unggul satu pion',
+        theme: 'Mat menteri yang ditopang',
+        caution:
+          'Jebakannya hanya jalan kalau Putih memainkan h3 di langkah kesembilan. Siapa yang mengenal Smith-Morra memainkan g3 dan kamu tak dapat apa-apa, tetapi pionmu tetap ada.',
+        e1: {
+          say: 'Gambit Smith-Morra: Putih memberi pion demi pengembangan. Jebakan Siberia adalah hukuman bagi yang memainkannya tanpa mengenalnya.',
+        },
+        e2: {
+          say: 'Pertahanan Sisilia.',
+          instruction: 'Mainkan c5',
+        },
+        e3: {
+          say: 'Ia mendorong d4. Makan.',
+          instruction: 'Makan di d4 dengan pion c',
+        },
+        e4: {
+          say: 'Dan ini gambitnya: c3, menawarkan pion kedua untuk membuka garis. Kita terima.',
+        },
+        e5: {
+          say: 'Makan di c3.',
+          instruction: 'Makan di c3 dengan pion d',
+        },
+        e6: {
+          say: 'Ia mengambil kembali dengan kuda. Kembangkan kudamu.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e7: {
+          say: 'Mainkan e6. Kokoh, dan membuka jalan gajah sisi raja.',
+          instruction: 'Mainkan e6',
+        },
+        e8: {
+          say: 'Gajahnya tiba di c4. Menteri c7: ia berdiri di diagonal yang lurus menuju h2, di depan rajanya yang nanti rokade.',
+          instruction: 'Mainkan menteri ke c7',
+          hint: 'Menteri keluar ke c7, di diagonal c7-h2.',
+        },
+        e9: {
+          say: 'Putih rokade. Kembangkan kuda sisi raja.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e10: {
+          say: 'Ia memainkan menteri e2. Sekarang umpannya: kuda ke g4. Ia melindungi petak h2, tujuan menterimu.',
+          instruction: 'Mainkan kuda ke g4',
+          hint: 'Kuda f6 melompat ke g4. Lihat petak mana yang ia lindungi saat tiba.',
+        },
+        e11: {
+          say: 'Ia memainkan h3 untuk mengusirnya. Itulah kesalahannya: pion meninggalkan h2, dan menterimu tinggal mendarat di sana, asalkan kamu mendapat satu tempo.',
+        },
+        e12: {
+          say: 'Kuda d4. Kamu tidak mundur: kamu menyerang menterinya, dan mendapat tepat satu tempo yang kamu perlukan.',
+          instruction: 'Mainkan kuda dari c6 ke d4',
+          hint: 'Kuda c6 melompat ke d4 dan menyerang menteri di e2.',
+        },
+        e13: {
+          say: 'Ia memakan kudamu. Menteri h2: kuda di g4 melindunginya, raja tak bisa memakan. Mat.',
+          instruction: 'Mainkan menteri ke h2',
+        },
+        e14: {
+          say: 'Dua buah sudah cukup, kalau yang satu melindungi petak tempat yang lain mendarat. Inilah pola paling menguntungkan dalam catur, dan kamu akan melihatnya di mana-mana.',
+        },
+        e15: {
+          say: 'Kamu memegang Putih. Kudanya baru mendarat di g4 dan menterinya mengincar h2. Langkah h3 langsung kalah.',
+        },
+        e16: {
+          say: 'Mainkan g3. Pion masuk ke diagonal c7-h2: menteri tak punya jalan lagi, dan jebakannya hilang.',
+          instruction: 'Mainkan g3',
+          hint: 'Jangan kejar kudanya. Potong diagonal menteri.',
+        },
+        e17: {
+          say: 'Ancamannya mati dan kamu bisa melanjutkan gambitmu. Ingat jawaban umumnya: melawan menteri yang bekerja sama dengan buah lain, menutup garis lebih baik daripada mengejar buahnya.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Jebakan Prancis Maju',
+        summary:
+          'Kamu menyerang pion d4 tiga kali. Kalau gajahnya dikembangkan ke d3, rantainya runtuh dan kamu menang satu pion.',
+        opening: 'Pertahanan Prancis, Varian Maju',
+        risk: 'Tidak ada',
+        theme: 'Pembela yang kelebihan beban',
+        caution:
+          'Jebakan ini memenangkan pion, bukan perwira. Sebagai gantinya ia terus-menerus muncul, dan langkah Bd3 yang kalah itu sangat wajar.',
+        e1: {
+          say: 'Prancis Maju. Putih mengunci pusat, dan seluruh partai berputar pada satu pion: pion d4.',
+        },
+        e2: {
+          say: 'Pertahanan Prancis dimulai dengan e6.',
+          instruction: 'Mainkan e6',
+        },
+        e3: {
+          say: 'Dan d5, menantang pusat.',
+          instruction: 'Mainkan d5',
+        },
+        e4: {
+          say: 'Ia mendorong e5 dan menutup pusat. Pion e5-nya dijaga d4, dan d4 itulah sasaran sebenarnya dari seluruh varian.',
+        },
+        e5: {
+          say: 'Serang pangkalnya: c5.',
+          instruction: 'Mainkan c5',
+        },
+        e6: {
+          say: 'Ia menjaga dengan c3. Tambah penyerang: kuda c6.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e7: {
+          say: 'Dan yang ketiga: menteri b6. Pion d4 diserang tiga kali dan dijaga dua kali.',
+          instruction: 'Mainkan menteri ke b6',
+          hint: 'Menteri keluar ke b6, di diagonal yang membidik d4 dan f2.',
+        },
+        e8: {
+          say: 'Inilah kesalahannya: gajah ke d3. Tampak seperti pengembangan, tetapi ia memutus penjagaan menterinya atas d4, dan kudanya masih di b1.',
+        },
+        e9: {
+          say: 'Makan di d4.',
+          instruction: 'Makan di d4 dengan pion c',
+        },
+        e10: {
+          say: 'Ia mengambil kembali dengan pion c. Makan lagi, dengan kuda.',
+          instruction: 'Makan di d4 dengan kuda',
+          hint: 'Kuda c6 memakan di d4, walau langsung diambil kembali.',
+        },
+        e11: {
+          say: 'Dan kamu mengambil kembali dengan menteri. Ia mendarat di d4 sambil mengenai gajah di d3.',
+          instruction: 'Ambil kembali di d4 dengan menteri',
+        },
+        e12: {
+          say: 'Untung bersih satu pion, dan gajahnya masih harus bergerak. Mekanismenya: hitung penyerang dan pembela sebuah pion, lalu pukul begitu hitungannya timpang.',
+        },
+        e13: {
+          say: 'Kamu memegang Putih. Pion d4 diserang tiga kali. Langkah Bd3 kehilangan pion. Temukan langkah yang menjaga hitungan.',
+        },
+        e14: {
+          say: 'Gajah e2. Sederhana, tetapi ia tidak menempati d3 dan tidak mengurangi satu pun pembela d4.',
+          instruction: 'Mainkan gajah ke e2',
+          hint: 'Gajah f1 keluar, tetapi bukan ke petak yang tampak paling aktif.',
+        },
+        e15: {
+          say: 'Hitungannya pas dan posisinya tetap bisa dimainkan. Ingat: di struktur tertutup, petak paling aktif tidak selalu yang benar; jumlah pembela yang menentukan.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Jebakan Gambit Menteri Diterima',
+        summary:
+          'Hitam memakan pion c4-mu dan mencoba mempertahankannya dengan b5. Dua langkah kemudian kamu memakan bentengnya.',
+        opening: 'Gambit Menteri Diterima',
+        risk: 'Satu pion',
+        theme: 'Diagonal panjang terbuka',
+        caution:
+          'Jebakannya hanya jalan kalau Hitam memainkan b5 lalu mengambil kembali di b5 dengan pion c. Pemain yang cermat mengembalikan pionnya dan tak terjadi apa-apa.',
+        e1: {
+          say: 'Gambit Menteri: kamu menawarkan pion c4. Memakannya sah-sah saja, mencoba menyimpannya yang jadi masalah.',
+        },
+        e2: {
+          say: 'Kita mulai dengan d4.',
+          instruction: 'Mainkan d4',
+        },
+        e3: {
+          say: 'Dan c4, gambitnya. Ia memakan.',
+          instruction: 'Mainkan c4',
+        },
+        e4: {
+          say: 'Mainkan e3 dengan tenang. Kamu bersiap mengambil kembali pion dengan gajah, dan menunggu apakah ia mencoba mempertahankannya.',
+          instruction: 'Mainkan e3',
+          hint: 'Langkah pion sederhana yang membuka diagonal gajah f1.',
+        },
+        e5: {
+          say: 'Dan ini dia b5. Ia ingin menyimpan pion itu dengan segala cara. Lihat akibatnya: petak b7 kosong, dan diagonal panjang menuju bentengnya di a8.',
+        },
+        e6: {
+          say: 'Langkah a4. Kamu menyerang rantai dari pangkalnya.',
+          instruction: 'Mainkan a4',
+        },
+        e7: {
+          say: 'Ia menjaga dengan c6. Makan di b5.',
+          instruction: 'Makan di b5 dengan pion a',
+        },
+        e8: {
+          say: 'Ia mengambil kembali dengan pion c, dan itulah kesalahan yang menentukan. Petak c6 kini juga kosong: diagonal f3-a8 benar-benar bersih.',
+        },
+        e9: {
+          say: 'Menteri f3. Ia menatap benteng di a8 menyeberangi papan.',
+          instruction: 'Mainkan menteri ke f3',
+          hint: 'Menteri keluar ke f3, di diagonal lewat e4, d5, c6, dan b7.',
+        },
+        e10: {
+          say: 'Ia menghalangi dengan kuda di c6, tetapi tak ada yang menjaganya. Makan dengan skak.',
+          instruction: 'Makan di c6 dengan menteri',
+        },
+        e11: {
+          say: 'Ia menghalangi dengan gajah di d7. Makan bentengnya.',
+          instruction: 'Makan di a8 dengan menteri',
+        },
+        e12: {
+          say: 'Benteng ditukar satu pion. Pelajarannya berlaku untuk semua gambit: masalahnya bukan pion yang kamu makan, melainkan rentetan langkah pion yang kamu karang untuk menyimpannya.',
+        },
+        e13: {
+          say: 'Kamu memegang Hitam, kamu punya pion c4, dan Putih memainkan a4. Menjaganya dengan c6 akan membuka diagonal. Ada yang jauh lebih baik.',
+        },
+        e14: {
+          say: 'Mainkan e6. Kamu melepaskan pion itu dan berkembang: begitulah Gambit Menteri Diterima selalu dimainkan.',
+          instruction: 'Mainkan e6',
+          hint: 'Berhenti menjaga pion itu. Buka jalan gajah sisi raja.',
+        },
+        e15: {
+          say: 'Ia mendapatkan kembali pionnya, posisimu sehat, dan bentengmu di a8 masih ada. Pion yang dikembalikan pada saat yang tepat lebih baik daripada pion yang disimpan pada saat yang salah.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Jebakan Skotlandia',
+        summary:
+          'Ia menukar di c6 terlalu dini. Menterimu mengenai f2 dan kuda sekaligus, dan kamu keluar unggul satu pion dengan rajanya tertahan di tengah.',
+        opening: 'Pembukaan Skotlandia',
+        risk: 'Tidak ada',
+        theme: 'Serangan ganda menteri',
+        caution:
+          'Jebakan ini memenangkan satu pion dan hak rokadenya, bukan satu perwira. Putih punya pertahanan yang lebih baik daripada yang ditunjukkan di sini: untungnya sederhana, tetapi nyata.',
+        e1: {
+          say: 'Pembukaan Skotlandia membuka pusat sangat dini. Kedua pihak mendapat permainan, dan tertinggal satu petak rapuh: f2.',
+        },
+        e2: {
+          say: 'Jawab di pusat.',
+          instruction: 'Mainkan e5',
+        },
+        e3: {
+          say: 'Jaga pionmu.',
+          instruction: 'Mainkan kuda ke c6',
+        },
+        e4: {
+          say: 'Ia mendorong d4, Pembukaan Skotlandia. Makan.',
+          instruction: 'Makan di d4 dengan pion e',
+        },
+        e5: {
+          say: 'Ia mengambil kembali dengan kuda. Gajah c5: ia keluar sambil membidik f2, petak terlemah di kubunya.',
+          instruction: 'Mainkan gajah ke c5',
+        },
+        e6: {
+          say: 'Dan inilah kesalahannya: ia menukar di c6. Tampak tak berbahaya, tetapi ia melalaikan penjagaan f2 dan meninggalkan kuda tanpa pelindung.',
+        },
+        e7: {
+          say: 'Menteri f6. Ia menyerang f2 dan kuda di c6 dalam satu langkah.',
+          instruction: 'Mainkan menteri ke f6',
+          hint: 'Menteri keluar ke f6: lihat lajur f dan baris keenam.',
+        },
+        e8: {
+          say: 'Ia menjaga f2 dengan menteri di d2. Kuda di c6 kini sama sekali tak dijaga, tetapi ada yang lebih baik daripada memakannya.',
+        },
+        e9: {
+          say: 'Makan di f2 dengan skak. Kamu memberikan menterimu, dan kamu tahu apa yang kamu dapat kembali.',
+          instruction: 'Makan di f2 dengan menteri, skak',
+          hint: 'Hitung buah yang akan jatuh sebelum menilai langkah ini.',
+        },
+        e10: {
+          say: 'Ia mengambil kembali. Gajah f2, skak lagi, dan kali ini kamu memakan menterinya.',
+          instruction: 'Makan di f2 dengan gajah',
+        },
+        e11: {
+          say: 'Raja mengambil kembali. Dan kini kamu mengambil kuda di c6.',
+          instruction: 'Makan di c6 dengan pion d',
+        },
+        e12: {
+          say: 'Jumlahkan: lebih satu pion, rajanya di tengah dan tak akan pernah bisa rokade lagi. Itu sedikit sekaligus banyak: di tingkat ini, raja yang tak pernah rokade sering kalah dengan sendirinya.',
+        },
+        e13: {
+          say: 'Kamu memegang Putih, kuda di d4, gajah hitam di c5. Menukar di c6 menghadiahkan pion. Lebih baik berkembang.',
+        },
+        e14: {
+          say: 'Gajah e3. Kamu menjaga kudamu di d4, memperkuat f2 secara tak langsung, dan menawarkan pertukaran gajah yang mengganggumu.',
+          instruction: 'Mainkan gajah ke e3',
+          hint: 'Kembangkan gajah sisi menteri sambil menopang kuda d4.',
+        },
+        e15: {
+          say: 'Menteri hitam datang ke f6, tetapi f2 terjaga dan tak ada yang menggantung. Ingat: pertukaran yang “menyederhanakan” sering kali hadiah tempo; periksa apa yang berhenti ia jaga.',
+        },
+      },
+    },
+    repertoire: {
+      title: 'Memahami pembukaan',
+      description:
+        'Enam pembukaan yang paling sering kamu temui, dijelaskan lewat gagasannya, bukan variannya. Tujuannya: tahu harus berbuat apa di langkah 8, bahkan saat lawan bermain di luar buku.',
+      italienne: {
+        title: 'Pembukaan Italia',
+        summary: 'Yang tertua, yang paling wajar. Semua buah ke pusat, tanpa berputar-putar.',
+        e1: {
+          say: 'Italia adalah pengembangan paling langsung. Pion di pusat, kuda, gajah. Tiga langkah, tiga prinsip terpenuhi.',
+        },
+        e2: {
+          say: 'Mulailah dengan pion raja.',
+          instruction: 'Mainkan e4',
+        },
+        e3: {
+          say: 'Kuda f3. Ia menyerang pion e5 dan mengincar pusat.',
+          instruction: 'Mainkan kuda ke f3',
+        },
+        e4: {
+          say: 'Dan kini langkah yang memberi nama pembukaan ini: gajah c4. Ia membidik f7, petak terlemah kubu hitam selama raja belum rokade.',
+          instruction: 'Mainkan gajah ke c4',
+          hint: 'Gajah di f1 keluar lewat diagonal ke c4.',
+        },
+        e5: {
+          say: 'Inilah posisi khasnya. Kedua pihak punya satu pion di pusat, serta kuda dan gajah yang sudah keluar. Inilah Giuoco Piano, “permainan tenang”.',
+        },
+        e6: {
+          say: 'Gagasan Putih dari sini: rokade, mainkan c3 dan d4 untuk membangun pusat pion yang besar. Gagasan Hitam: hal yang sama seperti cermin, dengan c6 dan d5.',
+        },
+        e7: {
+          say: 'Jebakan yang perlu diketahui: jangan pernah memainkan menteri ke h5 demi mat cepat. Hitam menangkis dan mengejar menteri sambil berkembang. Kamu rugi tiga tempo, ia untung tiga.',
+        },
+      },
+      espagnole: {
+        title: 'Pembukaan Spanyol',
+        summary:
+          'Pembukaan yang paling banyak dimainkan di tingkat tertinggi selama seratus lima puluh tahun.',
+        e1: {
+          say: 'Awalnya sama dengan Italia, tetapi gajah pergi ke b5, bukan c4. Perubahan kecil itu mengubah seluruh partai.',
+        },
+        e2: {
+          say: 'Mainkan gajah ke b5. Ia menyerang kuda di c6, yang menjaga pion e5.',
+          instruction: 'Mainkan gajah ke b5',
+        },
+        e3: {
+          say: 'Hitam hampir selalu menjawab a6 untuk mengusir gajah. Itulah langkah Morphy, dan itu sebuah pertanyaan: apakah gajah memakan, atau mundur?',
+        },
+        e4: {
+          say: 'Memakan di c6 memberi Hitam pion ganda tetapi juga pasangan gajah: itulah Varian Pertukaran, mudah dimainkan dan sederhana. Mundur ke a4 menjaga ketegangan: itulah jalur utama, dan semua juara dunia pernah memainkannya.',
+        },
+        e5: {
+          say: 'Gagasan dalam Pembukaan Spanyol: ancaman terhadap c6 tidak seketika, karena memakan pion e5 langsung akan diambil kembali di d4. Itu tekanan **jangka panjang** yang mengganggu Hitam selama dua puluh langkah.',
+        },
+        e6: {
+          say: 'Ingat ini di atas segalanya: di Pembukaan Spanyol, Putih bermain pelan. c3, d3, Nbd2, Nf1, Ng3: kuda berkeliling papan untuk ikut menyerang. Itu disebut manuver Spanyol.',
+        },
+      },
+      sicilienne: {
+        title: 'Pertahanan Sisilia',
+        summary: 'Jawaban paling agresif terhadap 1.e4. Tak seimbang sejak langkah pertama.',
+        e1: {
+          say: 'Terhadap 1.e4, Sisilia menjawab c5. Bukan e5, yang menghasilkan partai simetris, melainkan c5, yang langsung menciptakan ketidakseimbangan.',
+        },
+        e2: {
+          say: 'Mainkan c5. Satu langkah ini membuka pintu ke ribuan varian, tetapi gagasan di baliknya selalu sama.',
+          instruction: 'Mainkan pion ke c5',
+        },
+        e3: {
+          say: 'Mengapa c5 dan bukan e5? Karena pion c menyerang d4 tanpa menutup diagonal gajah hitam, dan terutama karena setelah pertukaran di d4, Hitam punya dua pion pusat lawan satu.',
+        },
+        e4: {
+          say: 'Setelah d4 cxd4, Putih memakan kembali dengan kuda. Lihat strukturnya: Hitam menukar pion sayap dengan pion pusat. Itu keuntungan kecil yang menetap.',
+        },
+        e5: {
+          say: 'Sebagai gantinya, Putih unggul pengembangan dan punya lajur d yang terbuka. Sisilia adalah taruhan: keuntungan struktur lawan waktu.',
+        },
+        e6: {
+          say: 'Putih biasanya menyerang di sisi raja, Hitam di sisi menteri lewat lajur c. Dua perlombaan sejajar, dan itulah yang membuat partainya begitu tajam.',
+        },
+        e7: {
+          say: 'Kalau kamu baru mulai, ingat saja: mainkan c5, d6, Nf6, Nc6, e6, lalu Be7 dan rokade. Itulah susunan Scheveningen, dan ia tahan terhadap segalanya.',
+        },
+      },
+      francaise: {
+        title: 'Pertahanan Prancis',
+        summary:
+          'Kokoh seperti batu karang, dengan satu cacat saja, dan rencana untuk memperbaikinya.',
+        e1: {
+          say: 'Prancis menjawab 1.e4 dengan e6. Langkah sederhana yang menyiapkan d5 untuk segera menantang pusat.',
+        },
+        e2: {
+          say: 'Mainkan e6. Langkah tenang, tetapi ia menyiapkan jawaban sesungguhnya di langkah berikutnya.',
+          instruction: 'Mainkan pion ke e6',
+        },
+        e3: {
+          say: 'Dan kini d5, langkah sejati Pertahanan Prancis: Hitam menyerang pusat putih dari depan.',
+          instruction: 'Mainkan pion ke d5',
+        },
+        e4: {
+          say: 'Strukturnya sangat kokoh: dua pion saling melindungi. Namun ada cacat yang terkenal: gajah petak terang terkurung di belakang pionnya sendiri di e6 dan d5.',
+        },
+        e5: {
+          say: 'Ia disebut “gajah Prancis yang buruk”. Seluruh rencana Hitam adalah mencari jalan keluar untuknya: lewat b6 dan Ba6, atau dengan mendorong f6 untuk membuka diagonal.',
+        },
+        e6: {
+          say: 'Rencana Hitam yang lain selalu sama: menyerang pangkal rantai pion putih dengan c5. Di Pertahanan Prancis, c5 cepat atau lambat hampir selalu datang.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Gambit Menteri',
+        summary:
+          'Pion yang ditawarkan tetapi sebenarnya tidak. Pembukaan paling solid setelah 1.d4.',
+        e1: {
+          say: 'Setelah 1.d4 d5, Putih memainkan c4. Kita menyebutnya gambit, tetapi itu istilah yang longgar: pionnya tidak benar-benar diberikan.',
+        },
+        e2: {
+          say: 'Mainkan c4, menyerang pion d5 dari samping. Itulah Gambit Menteri.',
+          instruction: 'Mainkan pion ke c4',
+        },
+        e3: {
+          say: 'Kalau Hitam memakan di c4, Putih mengambil kembali pionnya dengan mudah lewat e3 lalu Bxc4. Sementara itu ia sudah menduduki pusat. Jadi memakan bukan berarti menang pion, melainkan menyerahkan pusat.',
+        },
+        e4: {
+          say: 'Pertanyaan sebenarnya bagi Hitam: bagaimana menjaga d5? Dengan e6, itulah Gambit Menteri Ditolak, kokoh tetapi mengurung gajah. Dengan c6, itulah Slavia, yang menjaga gajah tetap bebas.',
+        },
+        e5: {
+          say: 'Rencana Putih di semua jalur ini sama: Nc3, Nf3, Bg5 untuk mempin, e3, Bd3, rokade, lalu mendorong e4 pada saat yang tepat untuk membuka pusat.',
+        },
+        e6: {
+          say: 'Ingat prinsip umum 1.d4: partainya lebih lambat daripada 1.e4. Kamu bermanuver, memperbaiki posisi buah, dan keunggulan dibangun dalam dua puluh langkah, bukan sepuluh.',
+        },
+      },
+      'est-indienne': {
+        title: 'Pertahanan India Raja',
+        summary: 'Membiarkan lawan memiliki pusat… agar bisa menghancurkannya nanti.',
+        e1: {
+          say: 'India Raja membalik semua yang kita pelajari: Hitam sengaja membiarkan Putih mengambil seluruh pusat.',
+        },
+        e2: {
+          say: 'Kuda f6 dulu.',
+          instruction: 'Mainkan kuda ke f6',
+        },
+        e3: {
+          say: 'Lalu g6, untuk menyiapkan fianchetto gajah.',
+          instruction: 'Mainkan pion ke g6',
+        },
+        e4: {
+          say: 'Dan gajah ke g7. Ia menyapu diagonal panjang, lurus ke pusat dan sisi menteri putih.',
+          instruction: 'Mainkan gajah ke g7',
+        },
+        e5: {
+          say: 'Inilah gagasannya: gajah di g7 dan kuda di f6 menekan pusat putih dari jauh. Hitam tidak mendudukinya, ia membidiknya.',
+        },
+        e6: {
+          say: 'Rencana klasik Hitam: rokade, mainkan d6, lalu e5 untuk memukul pusat. Kalau Putih menutup dengan d5, Hitam melancarkan f5, f4, g5 dan menyerang raja. Ini termasuk partai paling ganas dalam catur.',
+        },
+        e7: {
+          say: 'Hati-hati: ini pembukaan yang menuntut. Kamu harus menunggu sementara lawan membangun, tanpa panik. Pakailah hanya kalau kamu sudah nyaman di posisi tertutup.',
+        },
+      },
+    },
+    ouverture: {
+      title: 'Membuka dengan baik',
+      description:
+        'Tiga prinsip cukup untuk memainkan sepuluh langkah pertama partai apa pun dengan layak, tanpa menghafal satu varian pun.',
+      'principes-ouverture': {
+        title: 'Tiga prinsip',
+        summary: 'Pusat, pengembangan, keamanan raja. Semua yang lain mengikuti dari situ.',
+        e1: {
+          say: 'Pembukaan punya tiga tujuan, dan hanya tiga. Menduduki pusat. Mengeluarkan buah. Mengamankan raja. Kalau sepuluh langkah pertamamu melayani ketiganya, kamu bermain baik.',
+        },
+        e2: {
+          say: 'Prinsip pertama: pusat. Majukan pion tengah dua petak. Mainkan e4.',
+          instruction: 'Mainkan pion ke e4',
+          hint: 'Pion e2 maju dua petak.',
+        },
+        e3: {
+          say: 'Bagus sekali. Pion itu menguasai d5 dan f5, dan membuka diagonal gajah serta menterimu. Satu langkah, tiga keuntungan.',
+        },
+        e4: {
+          say: 'Prinsip kedua: pengembangan. Keluarkan perwira ringan ke arah pusat. Kuda ke f3 adalah langkah paling wajar: ia sudah menyerang pion e5.',
+          instruction: 'Mainkan kuda ke f3',
+          hint: 'Kuda di g1 melompat ke f3.',
+        },
+        e5: {
+          say: 'Lanjutkan: keluarkan gajahmu. Di c4 ia membidik f7, titik terlemah kubu hitam di awal partai.',
+          instruction: 'Mainkan gajah ke c4',
+          hint: 'Gajah di f1 keluar lewat diagonal.',
+        },
+        e6: {
+          say: 'Prinsip ketiga: keamanan. Kedua perwira di sisi raja sudah keluar, jadi kamu bisa rokade. Lakukan sekarang.',
+          instruction: 'Lakukan rokade pendek',
+          hint: 'Ambil raja dan taruh di g1.',
+        },
+        e7: {
+          say: 'Dalam empat langkah kamu punya satu pion di pusat, dua buah yang berkembang, dan raja yang aman. Itu pembukaan yang sempurna, dan kamu tak menghafal apa pun.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Empat kesalahan klasik',
+        summary: 'Yang dilakukan setiap pemula, dan mengapa harganya mahal.',
+        e1: {
+          say: 'Kesalahan pertama: mengeluarkan menteri terlalu dini. Menggoda, karena ia kuat. Mari lihat apa yang terjadi.',
+        },
+        e2: {
+          say: 'Putih memainkan menteri ke h5. Ia mengancam mat di f7, tetapi Hitam menangkis dengan mudah, lalu mengejarnya sambil mengembangkan buah dan mendapat waktu.',
+        },
+        e3: {
+          say: 'Hitam mengeluarkan kuda sambil bertahan. Ia berkembang, Putih tidak. Setiap langkah yang mengusir menteri memberi Hitam satu tempo.',
+        },
+        e4: {
+          say: 'Kesalahan kedua: menggerakkan buah yang sama dua kali di pembukaan. Setiap langkah seharusnya mengeluarkan buah **baru**. Ada delapan buah yang harus dikembangkan dan hanya sekitar sepuluh langkah untuk itu.',
+        },
+        e5: {
+          say: 'Kesalahan ketiga: langkah pion yang sia-sia di pinggir. a3 dan h3 tak mengembangkan apa pun, tak mengambil pusat, dan sedikit melemahkan posisi. Dua langkah terbuang.',
+        },
+        e6: {
+          say: 'Kesalahan keempat: menggerakkan raja. Ia bukan hanya tertahan di pusat, ia juga kehilangan hak rokade selamanya. Partainya akan sangat tidak nyaman.',
+        },
+        e7: {
+          say: 'Ingat saja: buah baru di setiap langkah, ke arah pusat, dan rokade sebelum langkah kesepuluh. Itu saja sudah menghindarkanmu dari delapan puluh persen pembukaan buruk.',
+        },
       },
     },
     milieu: {
+      title: 'Permainan tengah',
+      description:
+        'Buah sudah keluar, raja sudah aman… lalu apa? Begini cara menemukan rencana, bukan melangkah asal.',
       'colonnes-ouvertes': {
         title: 'Lajur terbuka',
+        summary: 'Lajur tanpa pion adalah jalan tol. Itu milik benteng.',
+        e1: {
+          say: 'Lajur terbuka adalah lajur tanpa satu pion pun, putih maupun hitam. Di sini lajur d baru saja terbuka: itulah jalan masuk ke kubu lawan.',
+        },
+        e2: {
+          say: 'Taruh bentengmu di sana. Di permainan tengah maupun akhir, benteng di lajur terbuka jauh lebih bernilai daripada benteng yang terkurung di belakang pionnya.',
+          instruction: 'Mainkan benteng ke d1',
+          hint: 'Bawa salah satu bentengmu ke d1, di belakang menteri.',
+        },
+        e3: {
+          say: 'Prinsipnya lebih jauh lagi: dua benteng yang ditumpuk di lajur terbuka yang sama hampir tak tertahankan. Dan benteng yang mencapai baris ketujuh melahap pion di sana.',
+        },
+        e4: {
+          say: 'Bila tak ada lajur terbuka, carilah lajur **setengah terbuka**: tanpa pionmu, tetapi ada pion lawan. Pion itu menjadi sasaran tetap.',
+        },
       },
       'avant-poste': {
         title: 'Pos terdepan',
+        summary: 'Petak di depan tempat kudamu tak bisa diusir. Impian setiap buah.',
+        e1: {
+          say: 'Pos terdepan adalah petak di depan dalam kubu lawan, dilindungi salah satu pionmu, yang tak bisa lagi diserang pion lawan mana pun.',
+        },
+        e2: {
+          say: 'Di sini kuda di e5 menempati pos terdepan: tak ada pion hitam yang bisa mengusirnya, karena pion d dan f hitam sudah lewat atau tak ada. Ia akan tinggal di sana sepanjang partai.',
+        },
+        e3: {
+          say: 'Kuda di pos terdepan di jantung kubu lawan sering bernilai sama dengan benteng. Selalu cari petak seperti ini: ia muncul begitu lawan memajukan pionnya.',
+        },
+      },
+      'securite-roi': {
+        title: 'Keamanan raja',
+        summary: 'Tiga pion utuh di depannya, atau serangan akan datang.',
+        e1: {
+          say: 'Raja yang sudah rokade dengan tiga pion utuh di depannya sangat sulit diserang. Itulah susunan yang harus dijaga.',
+        },
+        e2: {
+          say: 'Setiap pion yang maju di depan raja menimbulkan kelemahan permanen. Di sini g6 melemahkan petak f6 dan h6, dan terutama diagonal panjang.',
+        },
+        e3: {
+          say: 'Aturan sederhana: majukan pion di depan rajamu hanya kalau terpaksa atau untuk membuat lubang napas. Setiap dorongan adalah pintu yang kamu buka.',
+        },
+        e4: {
+          say: 'Dan sebaliknya: saat menyerang raja, hitung pembelanya. Kalau buah penyerangmu lebih banyak daripada pembela di sekitarnya, mulailah menyerang. Kalau tidak, perbaiki dulu posisi buahmu.',
+        },
       },
     },
     finale: {
+      title: 'Permainan akhir',
+      description:
+        'Sedikit buah, banyak ketelitian. Di sinilah partai seimbang dimenangkan, dan di sinilah kebanyakan pemain klub tak pernah belajar apa-apa.',
       'roi-actif': {
         title: 'Raja menjadi buah tempur',
+        summary: 'Sepanjang partai ia bersembunyi. Di permainan akhir, ia maju ke garis depan.',
+        e1: {
+          say: 'Selama menteri masih di papan, raja bersembunyi. Begitu menteri lenyap, semuanya berubah: raja menjadi buah penyerang, kira-kira sekuat kuda.',
+        },
+        e2: {
+          say: 'Di permainan akhir refleks pertama selalu sama: bawa rajamu ke pusat. Raja di pusat mencapai kedua sayap; raja di sudut selalu datang terlambat.',
+        },
+        e3: {
+          say: 'Jalankan rajamu ke arah pusat.',
+          instruction: 'Majukan raja',
+          hint: 'Raja melangkah satu petak ke arah pusat.',
+        },
+        e4: {
+          say: 'Siapa yang lupa mengaktifkan raja di permainan akhir akan kalah di posisi yang sebenarnya bisa ditahan. Mungkin inilah kesalahan termahal mulai dari 1200 Elo.',
+        },
       },
       opposition: {
         title: 'Oposisi',
+        summary: 'Duel raja yang menentukan setiap permainan akhir pion.',
+        e1: {
+          say: 'Dua raja berhadapan, berjarak satu petak: itulah oposisi. Dan inilah paradoksnya: siapa yang **harus** melangkah akan kehilangannya, karena ia terpaksa memberi jalan.',
+        },
+        e2: {
+          say: 'Di sini giliran Putih, jadi Hitam memegang oposisi. Raja putih harus menyingkir, dan raja hitam akan maju.',
+        },
+        e3: {
+          say: 'Itulah sebabnya ia menentukan. Raja dan pion melawan raja: kalau raja yang bertahan menjaga oposisi di depan pion, partai remis. Kalau ia kehilangannya, pion lolos.',
+        },
+        e4: {
+          say: 'Teknik untuk menang: majukan **raja** sebelum pion. Raja membuka jalan, pion mengikuti. Mendorong pion lebih dulu adalah kesalahan klasik yang mengubah kemenangan menjadi remis.',
+        },
+        e5: {
+          say: 'Ingat rumusnya: di permainan akhir pion, raja jalan duluan. Selalu.',
+        },
       },
       'regle-du-carre': {
         title: 'Aturan persegi',
+        summary: 'Sekali pandang sudah cukup untuk tahu apakah raja mengejar pion.',
+        e1: {
+          say: 'Pionmu di a2 ingin promosi. Raja hitam di h4 jauh. Apakah ia mengejarnya? Ada trik untuk menjawab dalam sedetik, tanpa menghitung.',
+        },
+        e2: {
+          say: 'Gambarlah bujur sangkar dengan satu sisi dari pion sampai petak promosinya. Di sini dari a2 ke a8: enam petak. Jadi bujur sangkarnya enam kali enam, dari a2 sampai f8.',
+        },
+        e3: {
+          say: 'Aturannya: kalau raja lawan ada **di dalam** bujur sangkar itu, atau bisa memasukinya, ia mengejar pion. Kalau ia di luar dan giliranmu, pion lolos.',
+        },
+        e4: {
+          say: 'Di sini raja hitam ada di h4, di luar bujur sangkar. Kalau kamu mendorong pion, ia tak akan pernah mengejarnya. Aturan geometri, tanpa hitungan.',
+        },
+        e5: {
+          say: 'Hati-hati: bujur sangkar mengecil setiap kali pion didorong, tetapi pion yang berangkat dari baris kedua bisa maju dua petak, jadi saat itu bujur sangkar dihitung dari baris ketiga.',
+        },
       },
       'pion-passe': {
         title: 'Bidak bebas',
+        summary:
+          'Tak ada lagi pion lawan yang bisa menghentikannya. Di permainan akhir ia seberharga emas.',
+        e1: {
+          say: 'Pion bebas adalah pion yang tak bisa lagi dihentikan pion lawan mana pun: tidak di lajurnya, tidak di lajur tetangganya. Ia tinggal berlari.',
+        },
+        e2: {
+          say: 'Di permainan akhir, pion bebas memaksa lawan mengikat satu buah untuk mengawasinya. Itu keuntungan besar, walau ia tak pernah promosi.',
+        },
+        e3: {
+          say: 'Lebih baik lagi: pion bebas yang **terlindung**, ditopang pion lain. Lawan tak bisa memakannya, dan tak bisa menahannya lama dengan raja.',
+        },
+        e4: {
+          say: 'Dan aturan Tarrasch, yang wajib diingat: tempat benteng adalah **di belakang** pion bebas. Di belakang pionmu untuk mendorongnya, di belakang pion lawan untuk menahannya.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Permainan akhir benteng',
+        summary:
+          'Philidor untuk menyelamatkan remis, Lucena untuk menang. Dua posisi yang harus dihafal.',
+        e1: {
+          say: 'Hampir separuh permainan akhir adalah permainan akhir benteng, dan dua posisi memberimu intinya. Inilah yang pertama, posisi Philidor. Kamu bertahan sebagai Hitam, kurang satu pion. Rajamu berdiri di depan pion. Bentengmu memegang baris ketiga dari sisimu, di sini baris keenam: raja putih tak bisa maju.',
+        },
+        e2: {
+          say: 'Putih hanya punya satu cara untuk maju: mendorong pion. Namun kini rajanya tak punya tempat berlindung di depan. Itulah isyaratnya: bentengmu meninggalkan baris keenam dan turun sampai paling belakang, untuk memberi skak dari belakang.',
+          instruction: 'Turunkan benteng sampai paling belakang',
+          hint: 'Benteng turun di lajur b, sejauh mungkin dari raja putih: ke b1.',
+        },
+        e3: {
+          say: 'Raja putih mendekat dan mengancam mat di a8. Jangan panik: skak dari belakang.',
+          instruction: 'Beri skak di lajur f',
+          hint: 'Benteng bergeser di baris pertama dari b1 ke f1: skak pada raja putih.',
+        },
+        e4: {
+          say: 'Dan teruskan: skak, skak, skak. Raja putih tak punya tempat berlindung, pionnya kini di depan dan tak lagi menutupinya. Kalau ia menjauh dari skak, pionnya jatuh. Remis. Ingat: benteng di baris keenam selama pion belum sampai ke sana, lalu ke paling belakang begitu ia tiba.',
+        },
+        e5: {
+          say: 'Posisi kedua, Lucena. Kali ini kamu menyerang sebagai Putih. Pionmu selangkah lagi promosi, rajamu di depannya. Bentengmu mencegah raja hitam menyeberangi lajur f. Masalahnya: rajamu terkurung. Kalau ia keluar, benteng hitam menghujaninya dengan skak.',
+        },
+        e6: {
+          say: 'Jawabannya disebut membangun jembatan. Sebelum rajamu keluar, naikkan benteng ke baris keempat. Nanti ia menjadi tempat berlindung.',
+          instruction: 'Naikkan benteng ke f4',
+          hint: 'Benteng pindah dari f1 ke f4, tetap di lajur f.',
+        },
+        e7: {
+          say: 'Sekarang raja keluar.',
+          instruction: 'Keluarkan raja ke e7',
+          hint: 'Raja ke e7, di samping pionnya, yang tetap terlindung.',
+        },
+        e8: {
+          say: 'Skak. Rajamu turun berzig-zag ke arah bentengmu, tanpa pernah melepaskan pionnya.',
+          instruction: 'Mainkan raja ke d6',
+          hint: 'Di d6, raja masih menjaga pion d7.',
+        },
+        e9: {
+          say: 'Skak lagi. Zig-zag berlanjut.',
+          instruction: 'Mainkan raja ke e6',
+          hint: 'Di e6, raja masih menjaga pion d7.',
+        },
+        e10: {
+          say: 'Sekali lagi. Tinggal satu langkah.',
+          instruction: 'Mainkan raja ke d5',
+          hint: 'Raja ke d5. Tepat di belakangnya, petak d4 ada di baris bentengmu.',
+        },
+        e11: {
+          say: 'Itulah sebabnya bentengmu menunggu di baris keempat. Taruh ia menghalangi: itulah jembatannya. Dilindungi rajamu, ia menghentikan skak untuk seterusnya.',
+          instruction: 'Halangi dengan benteng di d4',
+          hint: 'Benteng bergeser dari f4 ke d4, di antara rajamu dan benteng hitam.',
+        },
+        e12: {
+          say: 'Tak ada skak lagi: pion promosi. Ingat dua gerakannya. Bertahan, Philidor: benteng di baris keenam, lalu ke paling belakang begitu pion maju. Menyerang, Lucena: benteng ke baris keempat, lalu raja keluar, dan benteng membangun jembatan.',
+        },
       },
     },
     tactique: {
+      title: 'Taktik',
+      description:
+        'Motif yang memenangkan materi. Inilah bab yang paling memajukan pemain di bawah 1500: kebanyakan partai kalah karena salah satu dari enam hal ini.',
+      'piece-en-prise': {
+        title: 'Buah yang menggantung',
+        summary: 'Penyebab nomor satu kekalahan. Refleks dua detik sudah cukup.',
+        e1: {
+          say: 'Buah yang menggantung adalah buah yang diserang dan tak dijaga siapa pun. Di sini pion hitam di e5 diserang kuda, dan tak ada buah hitam yang melindunginya.',
+        },
+        e2: {
+          say: 'Makanlah. Gratis.',
+          instruction: 'Makan pion di e5',
+          hint: 'Kuda melompat dari f3 ke e5.',
+        },
+        e3: {
+          say: 'Itulah refleks yang harus dibangun. Sebelum **setiap** langkah, ajukan dua pertanyaan. Satu: apa yang diserang lawanku? Dua: apa yang ia biarkan tanpa penjaga?',
+        },
+        e4: {
+          say: 'Tetap hati-hati: di sini Hitam sudah melindungi pion dengan kuda di c6. Memakannya sekarang hanya pertukaran biasa, bukan hadiah. Buah yang diserang **tetapi dilindungi** tidak menggantung.',
+        },
+      },
+      fourchette: {
+        title: 'Garpu',
+        summary: 'Satu buah, dua sasaran. Tak semuanya bisa diselamatkan.',
+        e1: {
+          say: 'Garpu adalah satu buah yang menyerang dua sekaligus. Kuda juaranya di semua kelas, karena ia melompat dan kedatangannya sulit terlihat.',
+        },
+        e2: {
+          say: 'Lihat: kalau kuda sampai di c7, ia menyerang raja di e8 dan benteng di a8 bersamaan.',
+        },
+        e3: {
+          say: 'Giliranmu. Kuda kini di b5, satu lompatan dari c7. Taruh di petak itu dan lihat apa yang terjadi pada Hitam.',
+          instruction: 'Mainkan kuda ke c7',
+          hint: 'Dari b5 kuda melompat ke c7: skak pada raja, dan benteng terserang sekaligus.',
+        },
+        e4: {
+          say: 'Raja hitam harus menjawab skak: ia tak punya pilihan, dan itulah seluruh kekuatan garpu raja. Sementara menyelamatkan diri, ia meninggalkan bentengnya. Makanlah.',
+          instruction: 'Makan benteng di a8',
+          hint: 'Kuda di c7 pergi memakan benteng di a8.',
+        },
+        e5: {
+          say: 'Inilah situasi sebaliknya: garpu yang kamu **derita**. Kuda hitam di c6 itu satu lompatan dari e5 dan d4. Setiap kali kuda lawan mendekat, carilah petak tempat ia bisa menyentuh dua buahmu.',
+        },
+        e6: {
+          say: 'Garpu yang paling menguntungkan adalah yang mengenai raja: lawanmu **wajib** menjawab skak, dan buah lainnya jatuh. Itulah yang disebut garpu raja.',
+        },
+      },
       clouage: {
         title: 'Pin',
+        summary: 'Buah yang terjepit di depan buah yang lebih berharga tak bisa bergerak lagi.',
+        e1: {
+          say: 'Pin. Sebuah buah terjepit di depan buah yang lebih berharga: kalau ia bergerak, yang lain jatuh.',
+        },
+        e2: {
+          say: 'Mainkan gajah ke g5. Ia membidik kuda di f6, dan tepat di belakang kuda itu ada menteri hitam di d8.',
+          instruction: 'Mainkan gajah ke g5',
+          hint: 'Gajah di c1 naik di diagonal: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Itulah pin. Kuda di f6 tak bisa lagi bergerak tanpa menyerahkan menteri. Ia menjadi sasaran diam: serang sesering yang kamu mau, ia tak akan lolos.',
+        },
+        e4: {
+          say: 'Ada dua jenis pin. Pin **relatif**, seperti kuda di depan menteri: buah itu boleh bergerak, tetapi harganya mahal.',
+        },
+        e5: {
+          say: 'Dan pin **mutlak**: bila yang ada di belakang adalah raja. Saat itu buahnya sama sekali tak boleh bergerak, itu melanggar aturan. Di sini kuda di c3 dipin menteri hitam di b4.',
+        },
+        e6: {
+          say: 'Refleks yang perlu dimiliki: saat buah lawan kena pin, serang sekali lagi. Ia tak bisa lari, dan akhirnya akan jatuh.',
+        },
+      },
+      enfilade: {
+        title: 'Tusukan',
+        summary: 'Pin yang dibalik: buah berharga ada di depan, dan ia harus bergerak.',
+        e1: {
+          say: 'Tusukan adalah pin terbalik: buah berharga di depan, yang kurang berharga di belakang. Kamu menyerang yang pertama, ia harus menyingkir, dan kamu mengambil yang kedua.',
+        },
+        e2: {
+          say: 'Di sini raja hitam di e8 dan benteng hitam di d8, di baris yang sama. Benteng putih yang datang ke baris itu memberi skak pada raja… dan mengincar benteng di belakangnya.',
+        },
+        e3: {
+          say: 'Hal yang sama di sebuah garis. Benteng putih di a1 membidik benteng hitam di d1, tetapi yang ada di belakang justru raja putih. Ini tak boleh pernah kamu biarkan terjadi.',
+        },
+        e4: {
+          say: 'Dalam praktik, cari tusukan setiap kali dua buah lawan segaris: baris yang sama, lajur yang sama, diagonal yang sama. Biasakan memeriksanya setiap langkah.',
+        },
       },
       decouverte: {
         title: 'Serangan terbuka',
+        summary:
+          'Satu buah menyingkir dan membuka jalan buah lain. Dua ancaman dalam satu langkah.',
+        e1: {
+          say: 'Lihat garis ini: benteng putih di e1, kuda di e5, dan raja hitam di e8. Ketiganya di lajur e.',
+        },
+        e2: {
+          say: 'Kuda menghalangi garis benteng. Kalau ia menyingkir, benteng langsung memberi skak. Dan kuda bebas ke mana saja: ia bisa pergi memakan sesuatu sementara lawan mengurus skaknya.',
+        },
+        e3: {
+          say: 'Kirim kuda ke c6: ia memberi skak terbuka sekaligus menyerang dari petak barunya.',
+          instruction: 'Mainkan kuda ke c6',
+          hint: 'Langkah kuda apa pun membuka lajur. Pilih satu.',
+        },
+        e4: {
+          say: 'Inilah taktik paling menguntungkan, karena lawan hanya bisa menjawab satu ancaman setiap kali, dan skak selalu didahulukan.',
+        },
+        e5: {
+          say: 'Puncaknya adalah skak ganda: kuda memberi skak **dan** membuka benteng. Di situ tak ada pertahanan yang berhasil. Tak bisa makan, tak bisa menghalangi: raja harus bergerak, titik.',
+        },
       },
       'elimination-defenseur': {
         title: 'Menyingkirkan penjaga',
+        summary: 'Buah yang terjaga baik? Mulailah dengan menyingkirkan penjaganya.',
+        e1: {
+          say: 'Pion e5 dijaga kuda di c6. Jadi kamu tak bisa memakannya begitu saja. Tapi bagaimana kalau kuda itu menghilang?',
+        },
+        e2: {
+          say: 'Itulah seluruh gagasannya: alih-alih menyerang sasaran, kamu menyerang pembelanya. Begitu penjaganya pergi, sasaran jatuh sendiri.',
+        },
+        e3: {
+          say: 'Itulah sebabnya Pembukaan Spanyol dimulai dengan gajah ke b5: ia menyerang kuda di c6, yang menjaga pion e5. Ancaman tak langsung, dan itu membentuk seluruh pembukaan.',
+        },
+        e4: {
+          say: 'Saat buah lawan menghalangimu, jangan menghantamnya terus. Tanyakan: siapa yang melindunginya? Lalu serang yang itu.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Skak, makan, ancaman',
+        summary:
+          'Rutinitas tiga pertanyaan yang menemukan langkah pemenang. Jalankan sebelum setiap langkah.',
+        e1: {
+          say: 'Kamu sudah tahu motifnya. Yang sulit adalah melihatnya dalam partai, saat tak ada yang memberi tahu. Untuk itu ada rutinitas tiga kata: **skak**, **makan**, **ancaman**. Dalam urutan itu, dari langkah paling memaksa sampai yang paling tidak.',
+        },
+        e2: {
+          say: 'Kata pertama: skak. Sebutkan semuanya, bahkan yang tampak konyol. Menterimu punya tiga: di b3, di d5, dan di d8. Di d8 ia dimakan. Di b3 ia tak memenangkan apa-apa. Dan di d5?',
+          instruction: 'Beri skak yang memenangkan sesuatu',
+          hint: 'Di d5 menteri mengenai raja di g8, dan di diagonal lainnya, benteng di a8.',
+        },
+        e3: {
+          say: 'Raja harus menyingkir. Kata kedua: makan. Apa yang diserang dan tak dijaga? Benteng. Itu milikmu.',
+          instruction: 'Makan benteng di a8',
+          hint: 'Menteri naik di diagonal, dari d5 ke a8.',
+        },
+        e4: {
+          say: 'Posisi baru. Jalankan rutinitasnya. Ada skak? Tidak. Ada yang bisa dimakan? Tidak juga. Tinggal kata ketiga: ancaman. Cari langkah yang menyerang dua hal sekaligus. Lihat gajah dan kuda hitam, berdampingan di baris yang sama.',
+        },
+        e5: {
+          say: 'Pion biasa bisa menyerang keduanya. Yang mana, dan di mana?',
+          instruction: 'Serang gajah dan kuda dengan pion',
+          hint: 'Pion e4 melangkah ke e5: ia mengenai d6 dan f6, dan pion d4 melindunginya.',
+        },
+        e6: {
+          say: 'Kuda lolos. Gajah tak bisa lolos pada saat yang sama. Itu milikmu.',
+          instruction: 'Makan gajah di d6',
+          hint: 'Pion e5 memakan secara diagonal, di d6.',
+        },
+        e7: {
+          say: 'Itulah rutinitasnya: skak, makan, ancaman. Milikmu dulu, lalu milik lawan. Awalnya lambat. Setelah beberapa minggu cukup dua detik, dan kamu tak lagi melewatkan garpu, untukmu maupun melawanmu.',
+        },
+      },
+      defendre: {
+        title: 'Bertahan',
+        summary: 'Buahmu diserang? Empat jawaban, dicoba berurutan.',
+        e1: {
+          say: 'Lawanmu mengancam sesuatu. Ada empat cara menjawab: makan penyerangnya, halangi garisnya, lari, atau serang balik. Coba dalam urutan itu. Di sini kuda hitam di c2 memberi skak pada rajamu dan menyerang bentengmu di a1.',
+        },
+        e2: {
+          say: 'Pertanyaan pertama: bisakah kamu memakan penyerangnya? Kalau rajamu lari, benteng jatuh. Tetapi menterimu menjangkau kuda itu.',
+          instruction: 'Makan kudanya',
+          hint: 'Menteri di d1 tepat di samping kuda di c2.',
+        },
+        e3: {
+          say: 'Jawaban kedua: halangi. Benteng hitam memberi skak di baris pertamamu. Kamu tak bisa memakannya, dan rajamu tak punya petak. Kamu perlu menaruh buah di antaranya.',
+          instruction: 'Halangi dengan gajah di f1',
+          hint: 'Gajah di d3 mundur ke f1. Kalau benteng memakannya, rajamu memakan benteng.',
+        },
+        e4: {
+          say: 'Jawaban ketiga: lari. Pion h6 menyerang gajahmu di g5. Pion bernilai satu poin: menjaga gajah tak ada gunanya, pertukaran tetap merugikanmu dua poin. Bawa ke tempat aman.',
+          instruction: 'Bawa gajah ke tempat aman',
+          hint: 'Mundurkan gajah, misalnya ke h4 atau f4, atau tukar dengan kuda f6. Tapi jangan ke h6: pion g7 akan memakannya.',
+        },
+        e5: {
+          say: 'Jawaban keempat, yang terindah: serangan balik. Menteri hitam menyerang bentengmu di a4. Kamu bisa memindahkannya. Tapi cari dulu ancaman yang lebih besar: skak yang juga menyerang hal lain.',
+          instruction: 'Serang balik dengan skak',
+          hint: 'Kuda melompat ke f6: skak pada raja, dan mengenai menteri di d7.',
+        },
+        e6: {
+          say: 'Raja harus mengurus skak. Menteri tak sempat memakan bentengmu. Kini menteri itu milikmu.',
+          instruction: 'Makan menteri di d7',
+          hint: 'Kuda di f6 melompat ke d7.',
+        },
+        e7: {
+          say: 'Ingat urutannya: makan, halangi, lari, serang balik. Dan yang terpenting, lihat ancaman sebelum ia menimpa. Itu rutinitas pelajaran sebelumnya yang diarahkan ke lawan: sebelum setiap langkah, tanyakan apa yang ingin ia lakukan.',
+        },
+      },
+      sacrifice: {
+        title: 'Pengorbanan',
+        summary: 'Memberi materi demi sesuatu yang lebih baik: waktu, garis, raja yang telanjang.',
+        e1: {
+          say: 'Pengorbanan berarti sengaja memberi materi demi hal lain: membuka garis, menelanjangi raja, mendapat tiga tempo pengembangan.',
+        },
+        e2: {
+          say: 'Pengorbanan klasik di f7: gajah menyerahkan diri untuk menarik raja hitam dari perlindungannya. Tiga poin lawan satu pion, tetapi raja akan berakhir di tengah papan.',
+        },
+        e3: {
+          say: 'Bagaimana tahu pengorbanan itu benar? Hitung yang kamu dapat **dalam langkah**, bukan poin. Kalau lawan butuh tiga langkah untuk membawa rajanya pulang, kamu punya tiga langkah untuk mendatangkan buahmu.',
+        },
+        e4: {
+          say: 'Aturan kehati-hatian bagi pemula: berkorbanlah hanya kalau kamu melihatnya sampai akhir. Pengorbanan yang tak bisa kamu jelaskan bukan pengorbanan, melainkan kehilangan satu buah.',
+        },
       },
     },
   },

@@ -4438,53 +4438,2671 @@ export const vi: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Chiếm trung tâm bằng một tốt.',
+      pourquoi:
+        'Tốt ở trung tâm chiếm không gian, mở đường cho các quân và cho chúng nhiều ô gấp đôi so với quân ở mép bàn cờ.',
+      sauf: 'Những khai cuộc kiểm soát trung tâm từ xa, như Ấn Độ cánh vua, Sicilia, cố ý nhường nó để sau đó phản công.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Đưa mã ra trước tượng.',
+      pourquoi:
+        'Trong hầu hết khai cuộc, mã chỉ có một ô tốt, tượng có ba bốn ô. Đi trước điều đã rõ, để dành lựa chọn cho sau.',
+      sauf: 'Những hệ thống đưa tượng ra trước được dựng nên đúng vì điều đó: London, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Đừng đi cùng một quân hai lần mà không có lý do.',
+      pourquoi:
+        'Mỗi nước mất là một nước tặng cho đối thủ. Phát triển tám quân trong tám nước là vào trung cuộc với cả đội quân.',
+      sauf: 'Nếu một nước của đối thủ tấn công quân đó và lùi là ít hại nhất, hãy lùi.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Nhập thành sớm, và đúng cánh.',
+      pourquoi:
+        'Vua ở giữa là mục tiêu của mọi đường được mở. Nhập thành đưa vua vào chỗ an toàn và cho xe làm việc chỉ trong một nước.',
+      sauf: 'Khi đối thủ đã nhập thành ở cánh kia và cuộc đua tốt đã bắt đầu, vua có thể ở lại giữa để không tạo mục tiêu.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Đừng đưa hậu ra quá sớm.',
+      pourquoi:
+        'Hậu đáng giá chín điểm: quân nào tấn công nó cũng được nhịp. Hậu ra ở nước thứ ba sẽ mất mười nước sau để chạy.',
+      sauf: 'Vài khai cuộc đưa hậu ra ngay và chấp nhận điều đó, như Scandinavia, nơi hậu đứng ở a5 với kế hoạch rõ ràng.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Đừng đẩy tốt biên trước khi phát triển xong.',
+      pourquoi: 'Tốt đã tiến không quay lại, và để lại phía sau những ô không ai còn bảo vệ.',
+      sauf: 'Được thời gian hay không gian rõ ràng thì đáng một nước: h3 để ngăn ghim, a4 để chặn đối thủ mở rộng.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Nối hai xe.',
+      pourquoi:
+        'Khi giữa chúng không còn gì, việc phát triển đã xong: đó là tín hiệu bạn có thể bắt đầu chơi để thắng.',
+      sauf: 'Gần như không có. Đây là nguyên tắc đáng tin nhất trong danh sách.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Đừng tìm chiếu hết trong bốn nước.',
+      pourquoi:
+        'Chiếu hết học trò và họ hàng của nó thua bất kỳ ai biết chúng, và bạn chậm ba nhịp phát triển.',
+      sauf: 'Vẫn phải biết để chống đỡ: chương “Chiếu hết trong khai cuộc” có mặt vì thế.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Cải thiện quân tệ nhất của bạn.',
+      pourquoi:
+        'Khi không thấy kế hoạch nào, câu hỏi “quân nào của tôi làm việc ít nhất?” lần nào cũng cho ra một kế hoạch.',
+      sauf: 'Nếu có đòn chiến thuật thì nó đi trước: không kế hoạch nào bù được một quân thắng được mà bỏ lại trên bàn.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Xe thuộc về các cột mở.',
+      pourquoi:
+        'Xe chỉ đáng năm điểm khi nó nhìn được xa. Trên cột đóng, nó chỉ nhìn tốt của mình.',
+      sauf: 'Cột nửa mở có tốt yếu của đối thủ tốt hơn cột mở chẳng dẫn đến đâu.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Tấn công ở phía bạn có nhiều không gian hơn.',
+      pourquoi:
+        'Không gian được tính bằng những tốt đã tiến. Tấn công nơi chật chội là đem hai quân đánh bốn quân.',
+      sauf: 'Vua đối phương hở cho phép tấn công ở bất cứ đâu, kể cả một chọi ba.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Trước khi tấn công ở cánh, hãy giữ vững trung tâm.',
+      pourquoi:
+        'Đòn tấn công cánh bị bác bỏ bằng một nước ở trung tâm: đường mở ngay chỗ vua bạn, và đòn tấn công không kịp đến.',
+      sauf: 'Khi hai bên nhập thành khác cánh, cuộc đua bắt đầu và đếm nhịp thay cho nguyên tắc.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Đừng đổi quân khi chưa biết còn lại gì.',
+      pourquoi:
+        'Mỗi lần đổi là đơn giản hóa, và đơn giản hóa có lợi cho bên hơn quân. Nếu đó là đối thủ, bạn chịu thiệt.',
+      sauf: 'Đổi để loại quân đang tấn công vua mình hầu như luôn tốt, kể cả khi đang kém hơn.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Hai điểm yếu hơn một.',
+      pourquoi:
+        'Một thế cờ hiếm khi sụp đổ vì một điểm yếu duy nhất: tạo điểm thứ hai ở đầu kia, và bên thủ không lo nổi cả hai.',
+      sauf: 'Nếu điểm yếu đầu tiên đủ để thắng quân ngay, đừng tìm điểm thứ hai.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Nhìn nước hiểm nhất của đối thủ trước khi đi.',
+      pourquoi:
+        'Đây là bản rút gọn của danh sách kiểm tra. Chỉ xét một nước, nước hung hãn nhất của họ, đã loại gần hết sai lầm nặng.',
+      sauf: 'Không có. Nguyên tắc này không có ngoại lệ.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Khi đã hơn quân, hãy đơn giản hóa.',
+      pourquoi:
+        'Hơn một quân trên bàn cờ trống là quyết định ván cờ; vẫn quân đó ở thế phức tạp có thể mất trong một nước.',
+      sauf: 'Đừng đơn giản hóa vào tàn cuộc vốn hòa: tượng sai màu, tốt cô lập ở cột a hoặc h.',
+    },
+    'active-ton-roi': {
+      regle: 'Cho vua hoạt động.',
+      pourquoi:
+        'Không còn hậu, vua trở thành quân mạnh và tự do. Ai để vua ở phía sau là chơi thiếu một quân.',
+      sauf: 'Chừng nào còn hậu hoặc mỗi bên còn hai xe, vua vẫn là mục tiêu.',
+    },
+    'la-tour-se-place': {
+      regle: 'Xe đứng sau tốt thông.',
+      pourquoi:
+        'Ở phía sau, xe càng rộng đường khi tốt tiến, dù là tốt của bạn hay của đối thủ. Ở phía trước, nó bị đẩy lùi.',
+      sauf: 'Ở hàng bảy, xe ăn tốt thường tốt hơn là theo quy tắc.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Tạo tốt thông ở phía bạn có đa số.',
+      pourquoi:
+        'Hai tốt chống một chắc chắn sinh ra tốt thông. Đó là kế hoạch máy móc nhất của tàn cuộc.',
+      sauf: 'Nếu đa số của bạn ở phía vua đối phương, nó chỉ tạo ra một tốt thông bị chặn ngay tại chỗ.',
+    },
+    'prends-l-opposition': {
+      regle: 'Giành thế đối vua.',
+      pourquoi:
+        'Trong tàn cuộc vua và tốt, ai buộc bên kia nhường đường thì thắng. Thế đối vua cho bạn biết trước điều đó.',
+      sauf: 'Thế cờ nhiều tốt quyết định trước hết bằng cách đếm nhịp; đối vua chỉ giải quyết những trường hợp đơn giản.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Đếm trước khi chạy.',
+      pourquoi:
+        'Quy tắc hình vuông, hoặc một phép đếm đơn giản: trong năm giây bạn biết vua có đuổi kịp tốt không. Đáng tin hơn mọi trực giác.',
+      sauf: 'Các tốt cản nhau làm hỏng hình vuông: khi đó phải tính thật.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Đừng vội.',
+      pourquoi:
+        'Tàn cuộc thắng được thắng bằng cách cải thiện thế cờ từng nước một. Vội vàng là nguyên nhân số một khiến thế thắng thành hòa.',
+      sauf: 'Có luật năm mươi nước: nếu không gì thay đổi, sớm muộn cũng phải đẩy một tốt.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Tìm hết nước đi khi đang thua.',
+      pourquoi:
+        'Đó là phao cứu sinh của bên đang kém, và càng hiệu quả khi đối thủ tưởng mình đã thắng.',
+      sauf: 'Đừng đánh cho hết nước đi mà bỏ một thế còn giữ được: không ai đổi một ván hòa khả thi lấy một ván hòa thần kỳ.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Đổi quân, đừng đổi tốt.',
+      pourquoi:
+        'Khi hơn một tốt, mỗi lần đổi quân đưa bạn gần chiến thắng hơn; mỗi lần đổi tốt đưa bạn ra xa.',
+      sauf: 'Hoàn toàn ngược lại khi kém một tốt: đổi tốt và giữ quân.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Mã muốn có tiền đồn.',
+      pourquoi:
+        'Một ô phía trước mà không tốt nào tấn công được, lại được tốt của bạn bảo vệ: mã đứng đó sẽ không rời đi.',
+      sauf: 'Tiền đồn không nhìn vào điều gì quan trọng chỉ là một ô đẹp.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Tượng muốn các đường chéo mở.',
+      pourquoi: 'Đặt tượng không tốn gì, khai thông cho nó mới tốn: ta đi tốt, không đi tượng.',
+      sauf: 'Tượng có thể ở sau tốt để giữ chúng, cho đến khi thế cờ mở ra.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Cặp tượng thích thế mở.',
+      pourquoi:
+        'Cùng nhau chúng phủ cả hai màu ô: lợi thế chừng nửa tốt, và thế càng mở thì càng lớn.',
+      sauf: 'Ở thế bị khóa, một mã tốt đáng giá hơn hai tượng chẳng thấy gì.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Đừng tạo điểm yếu tốt mà không được bù lại.',
+      pourquoi:
+        'Tốt cô lập, tốt chồng hay tốt lạc hậu là mục tiêu vĩnh viễn: nó không đi được nữa và phải có người canh.',
+      sauf: 'Tốt cô lập cho không gian và các ô ở trung cuộc. Đó là khuyết điểm của tàn cuộc, trả bằng sự năng động.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Ô yếu là để chiếm, không phải để tiếc.',
+      pourquoi:
+        'Ô mà không tốt đối phương nào còn bảo vệ thì phải chiếm bằng một quân, đừng ngắm nó.',
+      sauf: 'Chiếm ô yếu bằng quân năng động duy nhất có thể khiến chính quân đó thành thụ động.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Ngăn chặn trước khi tiến lên.',
+      pourquoi:
+        'Phòng ngừa: thấy điều đối thủ muốn làm và khiến nó không thể xảy ra. Đó là kỹ năng phân biệt 1900 với 2200.',
+      sauf: 'Ngăn chặn quá nhiều thì chẳng làm được gì. Bạn cũng cần kế hoạch của riêng mình.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Tốt thông được bảo vệ là lợi thế lâu dài.',
+      pourquoi:
+        'Nó không bị bắt được, phải bị canh chừng, và giữ chân một quân đối phương đến hết ván.',
+      sauf: 'Một mình nó không thắng: bạn cần điểm yếu thứ hai ở nơi khác.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Chiếm cột bằng hai xe.',
+      pourquoi:
+        'Xe thứ nhất chiếm, xe thứ hai chồng lên. Nhờ vậy cột mở biến thành đường xâm nhập hàng bảy.',
+      sauf: 'Nếu đối thủ kiểm soát ô xâm nhập, chồng xe vô ích chừng nào bạn chưa tranh được ô đó.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Tốt không đi lùi.',
+      pourquoi:
+        'Mỗi lần đẩy là vĩnh viễn. Vì thế cấu trúc tốt kể về phần còn lại của ván cờ rõ hơn vị trí các quân.',
+      sauf: 'Không có. Đây là luật chơi, không phải nguyên tắc.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Chặn tốt thông của đối thủ, tốt nhất là bằng mã.',
+      pourquoi:
+        'Tốt bị chặn không phong hậu được nữa, và mã chặn nó vẫn giữ trọn sự năng động, khác với xe.',
+      sauf: 'Nếu bắt được nó thay vì chỉ chặn, hãy bắt.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Vua hở thay đổi mọi tính toán.',
+      pourquoi:
+        'Trước một vua không nơi trú, quân số kém quan trọng hơn số quân đang nhắm vào nó. Đây là lúc duy nhất thí quân theo trực giác.',
+      sauf: 'Vua hở nhưng được thủ tốt vẫn trụ rất vững: đếm quân công và quân thủ trước khi cho đi thứ gì.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Nhập thành khác cánh cần tốt, không cần quân.',
+      pourquoi:
+        'Khi mỗi bên tấn công ở cánh của mình, tốt tiến lên mà không làm yếu vua mình. Ai nhanh hơn thì thắng.',
+      sauf: 'Nếu đòn của họ nhanh hơn của bạn, phải phòng thủ, và điều đó được tính từng nước một.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Đổi tượng đang giữ màu ô mà bạn tấn công.',
+      pourquoi:
+        'Loại quân bảo vệ các ô tối quanh vua khiến mọi quân đi ô tối của bạn bỗng trở nên hữu ích.',
+      sauf: 'Đừng trả giá hai nhịp nếu cuộc tấn công là một cuộc đua.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Khi không biết làm gì, hãy nhìn các tốt.',
+      pourquoi:
+        'Cấu trúc cho biết nên tấn công ở đâu, không gian ở phía nào và tàn cuộc nào đang chờ. Nó trả lời khi mọi thứ khác im lặng.',
+      sauf: 'Không có. Đây là nguyên tắc dự phòng, có mặt đúng cho lúc các nguyên tắc khác im tiếng.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Khai cuộc Ý',
+      alias: 'khai cuộc ý, ván cờ ý, giuoco piano',
+      idee: 'Cách phát triển trực tiếp nhất: tốt ở trung tâm, mã, tượng, và tượng nhìn vào f7, ô yếu nhất chừng nào vua đen chưa nhập thành.',
+      structure:
+        'Tốt e4 chống e5, một trung tâm đối xứng đóng kín cho đến khi có người đi d4 hoặc d5. Mọi thứ được quyết định lúc trung tâm ấy mở ra.',
+      planBlancs:
+        'Nhập thành, rồi c3 và d4 để dựng một trung tâm tốt lớn. Nếu không được thì đi chậm: d3, Nbd2, Nf1-g3 và tấn công bằng tốt ở cánh vua.',
+      planNoirs:
+        'Cùng việc đó như soi gương, c6 và d5, hoặc ...Nf6 để sang phòng thủ Hai Mã, sắc bén hơn.',
+      piege:
+        'Đừng bao giờ đi Qh5 để mong chiếu hết học trò: Đen vừa đỡ vừa phát triển, còn bạn mất ba nước để đưa hậu về.',
+    },
+    espagnole: {
+      nom: 'Khai cuộc Tây Ban Nha',
+      alias: 'khai cuộc tây ban nha, tây ban nha, ruy lopez',
+      idee: 'Tấn công quân bảo vệ thay vì tấn công tốt: tượng ở b5 không bắt e5, nó vô hiệu hóa con mã đang giữ ô ấy.',
+      structure:
+        'Trung tâm e4 chống e5, thường được Trắng đóng lại bằng d3 và c3. Những ván này kéo dài mà không đổi tốt nào.',
+      planBlancs:
+        'c3, d3, Nbd2, rồi đưa mã về f1 và đến g3 hoặc e3. Bạn sắp xếp lại từ từ, sau đó mới tấn công cánh vua.',
+      planNoirs: 'a6 để đuổi tượng, rồi d6, Be7, 0-0, và đẩy ...b5 để giành không gian ở cánh hậu.',
+      piege: 'Con thuyền Noah: sau a6, b5 và c4, các tốt đen nhốt tượng trắng ở b3 và bắt trọn nó.',
+    },
+    'deux-cavaliers': {
+      nom: 'Phòng thủ Hai Mã',
+      alias: 'phòng thủ hai mã, hai mã, fegatello, fried liver',
+      idee: 'Đen phớt lờ đe dọa vào f7 và phát triển quân. Đây là canh bạc về tính toán: thế cờ sắc bén ngay lập tức.',
+      structure:
+        'Trung tâm mở ngay khi có d4 hoặc d5. Trong mười nước đầu, tốt kém quan trọng hơn thời gian.',
+      planBlancs:
+        'Ng5 để đánh ngay vào f7, hoặc d4 êm ả. Cách đầu dẫn đến Fegatello, cách sau dẫn đến một ván bình thường.',
+      planNoirs: 'Sau Ng5, câu trả lời là d5, và nhất là đừng bắt lại ở d5 bằng mã.',
+      piege:
+        'Fegatello: 4.Ng5 d5 5.exd5 Nxd5 thua vì 6.Nxf7 Kxf7 7.Qf3+. Nước đúng là 5…Na5, đuổi tượng và giữ được mọi thứ.',
+    },
+    ecossaise: {
+      nom: 'Khai cuộc Scotland',
+      alias: 'khai cuộc scotland, scotland, scotch',
+      idee: 'Mở trung tâm ngay nước thứ ba, trước khi Đen ổn định. Không phải học thuộc gì: các quân ra những ô hiển nhiên.',
+      structure:
+        'Trung tâm mở ngay. Tốt trắng và tốt đen đổi nhau ở d4, còn lại hai phe với các quân tự do.',
+      planBlancs:
+        'Bắt lại ở d4 bằng mã, rồi phát triển nhanh và chiếm các cột mở. Thế cờ đơn giản, ít bẫy.',
+      planNoirs: '...Bc5 hoặc ...Nf6 để tấn công mã ở d4 và cũng phát triển tự do như vậy.',
+      piege:
+        'Sau 4…Bc5, đừng đi Nxc6 theo phản xạ: Đen bắt lại bằng dxc6 và tượng ở c5 trở nên rất mạnh trên đường chéo.',
+    },
+    'gambit-roi': {
+      nom: 'Gambit Vua',
+      alias: 'gambit vua',
+      idee: 'Cho một tốt để chiếm cả trung tâm và mở cột f về phía vua đen. Khai cuộc lãng mạn nhất và mạo hiểm nhất.',
+      structure: 'Cột f mở cho Trắng, Đen hơn một tốt, và đường chéo e1-h4 trống trải nguy hiểm.',
+      planBlancs: 'Nf3, d4, Bc4 rồi tấn công theo cột f trước khi Đen củng cố tốt hơn của mình.',
+      planNoirs:
+        'Trả lại tốt đúng lúc và nhắm vào vua trắng: ô g3 và đường chéo đến e1 là những điểm yếu.',
+      piege:
+        'Sau 2.f4 exf4, đừng đi 3.Nf3 g5 4.h4 khi chưa biết xe của mình đi đâu: cột h mở cho cả hai bên.',
+    },
+    petroff: {
+      nom: 'Phòng thủ Petrov',
+      alias: 'phòng thủ petrov, petrov, phòng thủ nga',
+      idee: 'Đáp lại đòn tấn công bằng một đòn đối xứng. Khai cuộc vững nhất chống 1.e4, và cũng dẫn đến nhiều ván hòa nhất.',
+      structure:
+        'Thường đổi các tốt trung tâm và ra thế gần như đối xứng, nơi lợi thế nhỏ nhất được chơi trên một cột duy nhất.',
+      planBlancs:
+        'Nxe5 rồi d4, hoặc Nc3 êm ả. Lợi thế rất nhỏ và phải mất nhiều thời gian để khai thác.',
+      planNoirs: 'Sau 3.Nxe5, đi d6 để đuổi mã trước khi bắt ở e4. Đừng bao giờ 3…Nxe4 ngay.',
+      piege: '3.Nxe5 Nxe4 mất quân vì 4.Qe2: mã đen bị tấn công và cột e quay lại chống nó.',
+    },
+    philidor: {
+      nom: 'Phòng thủ Philidor',
+      alias: 'phòng thủ philidor, philidor',
+      idee: 'Giữ e5 bằng tốt thay vì bằng quân. Vững và cố ý thụ động: sau này sẽ cần một kế hoạch năng động.',
+      structure:
+        'Tốt đen ở e5 và d6 nhốt tượng f8. Trắng có nhiều không gian hơn mà không phải trả gì.',
+      planBlancs: 'd4 để mở, Nc3, Bc4, và tận dụng không gian trong lúc Đen lo cho tượng của mình.',
+      planNoirs:
+        'Nf6, Be7, 0-0, rồi tìm ...c6 và ...d5 để giải phóng. Không có nước đẩy ấy, thế cờ vẫn chật chội.',
+      piege:
+        'Chiếu hết Légal: sau 3…d6 4.Bc4 Bg4 5.h3 Bh5, bắt mã ở f3 là để đối phương chiếu hết trong ba nước. Đừng ghim con mã bạn không giữ nổi.',
+    },
+    sicilienne: {
+      nom: 'Phòng thủ Sicilia',
+      alias: 'phòng thủ sicilia, sicilia',
+      idee: 'Từ chối sự đối xứng ngay nước đầu. Đen đổi một tốt cánh lấy một tốt trung tâm và có cột c.',
+      structure:
+        'Sau khi đổi ở d4, Trắng có tốt e4 và cột d; Đen có cột c mở và đa số ở trung tâm.',
+      planBlancs:
+        'Tấn công cánh vua: f4, g4, và thường nhập thành dài để tung các tốt. Cuộc đua là chủ đề của khai cuộc này.',
+      planNoirs:
+        'Cột c về phía vua trắng, nước đẩy ...b5, và một mã ở c4 hoặc d4. Đếm nhịp trước khi phòng thủ.',
+      piege:
+        'Đừng lấy tốt b2 bằng hậu mà không tính: hậu hay bị nhốt, và Trắng đổi một tốt lấy cả đòn tấn công.',
+    },
+    najdorf: {
+      nom: 'Sicilia Najdorf',
+      alias: 'najdorf',
+      idee: 'Nước a6 trước mọi thứ: nó lấy đi ô b5 của các quân trắng và chuẩn bị ...b5 và ...e5 mà không nhượng bộ gì.',
+      structure:
+        'Trung tâm mở, tốt đen ở d6 và e6 hoặc e5, và một lỗ hổng vĩnh viễn ở d5 mà Trắng nhắm tới.',
+      planBlancs: 'Be3, f3, Qd2, nhập thành dài, rồi g4 và h4. Hoặc Bg5 cổ điển, tấn công ngay.',
+      planNoirs:
+        '...e5 hoặc ...e6, ...b5, và phản công theo cột c. Ô d5 được giữ bằng quân, không bằng tốt.',
+      piege:
+        'Đòn tấn công Anh đến nhanh: nếu để g4 và h4 đi tới mà không làm gì, vua đã nhập thành sẽ sụp sau mười nước.',
+    },
+    francaise: {
+      nom: 'Phòng thủ Pháp',
+      alias: 'phòng thủ pháp',
+      idee: 'Chuẩn bị ...d5 để đánh vào e4 ở nước sau, chấp nhận một nhược điểm ai cũng biết: tượng c8 bị nhốt rất lâu.',
+      structure:
+        'Chuỗi tốt e6-d5 chống e4-d4, thường bị khóa sau e5. Trắng có không gian cánh vua, Đen có cột c và chân chuỗi d4 để tấn công.',
+      planBlancs: 'e5 để đóng, rồi tấn công vua: f4, Nf3, và các quân hướng về h5 và g5.',
+      planNoirs: 'Đánh vào chân chuỗi bằng ...c5, và tìm chỗ cho tượng c8: b7 sau ...b6, hoặc a6.',
+      piege:
+        'Sau 2.d4 d5 3.Nc3 Nf6 4.e5, đừng để mã ở f6 không có ô lui: nó phải về d7 và thế trận của Đen ngạt thở.',
+    },
+    'caro-kann': {
+      nom: 'Phòng thủ Caro-Kann',
+      alias: 'phòng thủ caro-kann, caro-kann, caro kann',
+      idee: 'Phòng thủ Pháp không có khuyết điểm: bạn chuẩn bị ...d5 bằng tốt c6 thay vì e6, và tượng c8 giữ được đường chéo.',
+      structure:
+        'Thường tốt đen d5 đổi lấy e4, cấu trúc lành mạnh và không điểm yếu. Các tàn cuộc đều tốt cho Đen.',
+      planBlancs:
+        'Biến Tiến tốt là e5 và nước đẩy c4; biến Đổi là exd5 và cuộc chiến giành không gian. Cách nào cũng phải đi nhanh để Đen không kịp củng cố.',
+      planNoirs:
+        'Đưa tượng c8 ra f5 hoặc g4 trước khi đi e6, phát triển gọn gàng và nhắm đến tàn cuộc.',
+      piege:
+        'Sau 2.d4 d5 3.exd5 cxd5 4.Bd3, đừng đáp Bg4: tượng bị f3 đuổi và bạn mất nhịp vừa được.',
+    },
+    scandinave: {
+      nom: 'Phòng thủ Scandinavia',
+      alias: 'phòng thủ scandinavia, scandinavia',
+      idee: 'Đổi ngay tốt trung tâm, chấp nhận hậu phải ra sớm. Phòng thủ dễ học nhất để chống 1.e4.',
+      structure:
+        'Tốt trắng ở d4, không tốt đen nào ở trung tâm, và hậu đen năng động ở a5 hoặc d6.',
+      planBlancs:
+        'Nc3 để được nhịp trên hậu, rồi d4, Nf3, Bc4 và nhập thành: phát triển nhanh hơn là toàn bộ lợi thế.',
+      planNoirs:
+        'Hậu đến a5 hoặc d6, nơi nó không còn bị đuổi, rồi Nf6, c6, Bf5, e6 và nhập thành. Ván nào cũng cùng kế hoạch.',
+      piege:
+        'Đưa hậu về d8 sau 3.Nc3 là nhường không hai nhịp. Còn nếu hậu đến a5, hãy coi chừng Bd2 rồi Nd5.',
+    },
+    pirc: {
+      nom: 'Phòng thủ Pirc',
+      alias: 'phòng thủ pirc, pirc',
+      idee: 'Để Trắng chiếm cả trung tâm, rồi đánh vào nó bằng ...e5 hoặc ...c5 khi nó đã quá lớn để giữ.',
+      structure:
+        'Trung tâm trắng lớn ở e4-d4, tượng đen ở g7 trên đường chéo dài, và vua đen vững chắc.',
+      planBlancs:
+        'f4 và đòn tấn công Áo, hoặc Be2 êm ả và 0-0. Giữ trung tâm là nghĩa vụ duy nhất.',
+      planNoirs:
+        'Bg7, 0-0, rồi ...c5 hoặc ...e5 tùy Trắng đã đi gì. Tượng g7 cuối cùng phải nhìn được d4.',
+      piege:
+        'Nếu quên đánh vào trung tâm, Trắng đi e5 và tượng g7 của bạn nhìn chính con mã của mình đến hết ván.',
+    },
+    alekhine: {
+      nom: 'Phòng thủ Alekhine',
+      alias: 'phòng thủ alekhine, alekhine',
+      idee: 'Khiêu khích e5 để tốt trắng tiến đến chỗ phải bảo vệ, rồi quấy nhiễu nó bằng ...d6.',
+      structure:
+        'Tốt trắng tiến rất xa, thường là e5 và d4, có khi cả c4: nhiều không gian, và cũng ngần ấy điểm phải giữ.',
+      planBlancs:
+        'Bốn Tốt, e5, d4, c4, f4, nếu bạn thích mạo hiểm; nếu không thì Nf3, Be2 và lối chơi không gian êm ả.',
+      planNoirs: '...d6 để tấn công e5, đổi, và khai thác những ô tốt trắng để lại phía sau.',
+      piege: 'Mã đen bị đuổi ba lần liền ở đầu ván: hãy đếm kỹ các ô rút lui trước khi đưa nó vào.',
+    },
+    'gambit-dame': {
+      nom: 'Gambit Hậu',
+      alias: 'gambit hậu',
+      idee: 'Đây không phải gambit thật: nếu Đen bắt ở c4, Trắng lấy lại tốt lúc nào cũng được bằng e3 hoặc Qa4.',
+      structure:
+        'Sức căng ở trung tâm giữa c4 và d5. Mọi thứ tùy thuộc vào ai bắt trước và bắt bằng gì.',
+      planBlancs:
+        'Nc3, Nf3, Bg5, e3: bạn phát triển, giữ sức căng, và đòn tấn công thiểu số ở cánh hậu đến sau.',
+      planNoirs:
+        'Giữ d5 bằng e6 hoặc c6, hoặc bắt ở c4 và trả lại trung tâm để đổi lấy phát triển.',
+      piege:
+        'Bẫy Voi: sau Bg5 Nbd7, bắt Nxd5 mất một quân vì Nxd5 Bxd8 Bb4+. Đừng bắt một tốt “bị ghim” mà thật ra không bị ghim.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambit Hậu được nhận',
+      alias: 'gambit hậu được nhận',
+      idee: 'Trả lại trung tâm ngay để được thời gian và bố trí quân. Đen sẽ không giữ được tốt, và đó cũng không phải mục đích.',
+      structure:
+        'Tốt trắng ở e3-d4 chống một tốt đen đâu đó trên cột c; Trắng có trung tâm linh động, Đen có cột c.',
+      planBlancs:
+        'e3 hoặc e4, bắt lại ở c4, và đẩy d4-d5 đúng lúc. Tốt cô lập sinh ra là vũ khí, không phải khuyết điểm.',
+      planNoirs: '...e6, ...c5 và ...Nc6 để tấn công d4. Tượng c8 ra trước khi bị nhốt.',
+      piege: 'Đừng cố giữ tốt c4 bằng ...b5: Trắng đi a4 và cấu trúc cánh hậu của bạn sụp đổ.',
+    },
+    slave: {
+      nom: 'Phòng thủ Slav',
+      alias: 'phòng thủ slav, slav',
+      idee: 'Bảo vệ d5 bằng c6 thay vì e6: tượng c8 giữ được lối ra, và đó là toàn bộ khác biệt với Gambit Hậu thông thường.',
+      structure:
+        'Tốt rất vững ở c6 và d5. Đen không có điểm yếu, nhưng cũng chưa có gì để chơi khi chưa đi ...dxc4 hoặc ...e6.',
+      planBlancs: 'Nf3, Nc3, e3, rồi Bd3 và 0-0; sau đó tìm e4 để mở trung tâm.',
+      planNoirs:
+        '...dxc4 rồi ...Bf5 hoặc ...b5, hoặc kế hoạch chậm ...e6, ...Nbd7 và sau đó ...dxc4.',
+      piege:
+        'Bẫy của biến Đổi: sau 3…c6 4.cxd5 cxd5, thế cờ hoàn toàn đối xứng và Trắng chẳng được gì. Chỉ đổi như vậy nếu bạn muốn hòa.',
+    },
+    londres: {
+      nom: 'Hệ thống London',
+      alias: 'hệ thống london, london',
+      idee: 'Đưa tượng ra trước khi đi e3 để không nhốt nó. Đây là một hệ thống: cùng sáu nước dù Đen đi gì.',
+      structure:
+        'Tốt trắng ở d4 và e3, tốt đen ở d5, trung tâm đóng. Ván cờ diễn ra ở ô e5 và cánh vua.',
+      planBlancs:
+        'e3, Bd3, Nbd2, c3, rồi Ne5 và tấn công chậm vào vua đen. Không phải thuộc gì, chỉ cần hiểu.',
+      planNoirs:
+        'Tranh ô e5 bằng ...Nbd7 và ...c5, hoặc đổi tượng f4 bằng ...Bd6. Mất tượng ấy, hệ thống hết sắc bén.',
+      piege:
+        'Đừng đi Bd3 trước khi tượng c8 ra: Đen đáp Bf5 và đổi mất quân tấn công tốt nhất của bạn.',
+    },
+    'nimzo-indienne': {
+      nom: 'Phòng thủ Nimzo-Ấn Độ',
+      alias: 'phòng thủ nimzo-ấn độ, nimzo-ấn độ, nimzo',
+      idee: 'Ghim mã ở c3 để ngăn e4. Đen đổi tượng lấy mã và kiểm soát các ô sáng.',
+      structure:
+        'Tốt c trắng thường bị chồng sau ...Bxc3: một điểm yếu đổi lấy cặp tượng. Cả ván cờ bắt đầu từ lần đổi ấy.',
+      planBlancs:
+        'a3 để ép đổi, hoặc Qc2 để tránh. Rồi e4 bằng mọi giá, và cặp tượng trong thế mở.',
+      planNoirs: 'Ngăn e4 càng lâu càng tốt, cố định các tốt c chồng và đi ...c5, ...d6, ...Nc6.',
+      piege:
+        'Đừng cho không tượng ở b4: nếu nó rời đi mà không khiêu khích a3 hay làm chồng tốt, Đen mất cặp tượng chẳng được gì.',
+    },
+    'est-indienne': {
+      nom: 'Phòng thủ Ấn Độ cánh vua',
+      alias: 'phòng thủ ấn độ cánh vua, ấn độ cánh vua',
+      idee: 'Để Trắng chiếm toàn bộ trung tâm, nhập thành sau tượng g7, rồi phá tung tất cả bằng ...e5.',
+      structure:
+        'Trung tâm trắng lớn, một chuỗi tốt, và trận chiến hai cánh: Trắng ở cánh hậu, Đen ở cánh vua.',
+      planBlancs:
+        'e4, Be2, 0-0, rồi d5 và đẩy c5 ở cánh hậu. Giữ trung tâm và đừng lo đòn tấn công của Đen quá sớm.',
+      planNoirs:
+        '...e5, rồi ...f5, ...g4 và các tốt lao vào vua trắng. Khai cuộc sắc bén nhất chống 1.d4.',
+      piege:
+        'Nếu trung tâm đóng bằng d5 mà bạn chưa đi ...f5, đòn tấn công không có đạn: cuộc đua thua trước khi bắt đầu.',
+    },
+    grunfeld: {
+      nom: 'Phòng thủ Grünfeld',
+      alias: 'phòng thủ grünfeld, grünfeld, grunfeld',
+      idee: 'Đánh vào trung tâm trước cả khi nhập thành. Đen nhường trung tâm để tấn công nó bằng quân: khai cuộc siêu hiện đại tiêu biểu.',
+      structure:
+        'Trung tâm tốt trắng lớn ở c3-d4-e4 chống tượng g7 và các tốt ...c5. Mọi thứ tùy vào trung tâm ấy vững đến đâu.',
+      planBlancs:
+        'Dựng e4-d4-c3 rồi tiến: nếu trung tâm trụ được, nó nghiền nát. Be3, Nf3, Be2, 0-0.',
+      planNoirs: '...Bg7, ...c5, ...Nc6 và ép vào d4. Cả ván cờ xoay quanh tượng g7.',
+      piege: 'Đừng lấy tốt d4 bằng hậu quá sớm: Trắng được hai nhịp và vua bạn chưa nhập thành.',
+    },
+    catalane: {
+      nom: 'Khai cuộc Catalan',
+      alias: 'khai cuộc catalan, catalan',
+      idee: 'Tượng ở g2 nhìn vào d5 xuyên cả bàn cờ. Áp lực chậm, không rủi ro, rất khó chống nếu không có kế hoạch.',
+      structure: 'Tốt trắng ở d4, tốt đen ở d5 thường đổi ở c4, và đường chéo trắng dài mở toang.',
+      planBlancs: 'Bg2, 0-0, Qc2 hoặc Qa4 để lấy lại c4, rồi e4 hoặc ép theo cột c và vào d5.',
+      planNoirs:
+        'Giữ c4 bằng ...b5 và ...Bb7, hoặc trả tốt rồi đi ...c5 để mở đường chéo cho tượng của mình.',
+      piege:
+        'Trả tốt c4 mà không được ...c5 đổi lại khiến Đen không có gì để chơi suốt hai mươi nước.',
+    },
+    hollandaise: {
+      nom: 'Phòng thủ Hà Lan',
+      alias: 'phòng thủ hà lan, hà lan',
+      idee: 'Hướng đến ...e5 ngay từ nước đầu và có đòn tấn công cánh vua. Cái giá ai cũng biết: ô e6 và đường chéo đến vua bị yếu.',
+      structure: 'Tốt đen ở f5 và e6 hoặc g6, trung tâm đóng, và cột f có ích cho cả hai bên.',
+      planBlancs: 'g3 và Bg2 để khai thác các ô sáng, hoặc Gambit Staunton e4 để mở ngay.',
+      planNoirs:
+        '...Nf6, ...e6, ...Be7, 0-0, rồi ...Qe8 và ...e5. Nước đẩy e5 là toàn bộ mục đích của khai cuộc.',
+      piege:
+        'Coi chừng Qh5+ và tượng ở g5 trong vài nước đầu: lỗ hổng e6 và đường chéo h5-e8 là khuyết điểm của nước đầu tiên.',
+    },
+    anglaise: {
+      nom: 'Khai cuộc Anh',
+      alias: 'khai cuộc anh',
+      idee: 'Một Sicilia đảo ngược, thêm một nhịp. Bạn kiểm soát d5 mà chưa cam kết tốt trung tâm nào.',
+      structure:
+        'Rất biến hóa: nó chuyển được sang hầu như mọi thứ. Đó là sức mạnh của nó, và là lý do người ta chơi nó theo hệ thống hơn là theo lý thuyết.',
+      planBlancs: 'Nc3, g3, Bg2, Nf3, 0-0, rồi đẩy d4 hoặc b4 tùy Đen đã dựng gì.',
+      planNoirs:
+        '...e5 để đối xứng, ...Nf6 và ...e6 để chuyển sang Gambit Hậu, hoặc ...c5 để chiến đấu ở cánh hậu.',
+      piege:
+        'Đừng đi d4 quá sớm: chuyển sang Gambit Hậu làm mất ý nghĩa của khai cuộc và đưa bạn vào đúng lý thuyết mà nó muốn tránh.',
+    },
+    reti: {
+      nom: 'Khai cuộc Réti',
+      alias: 'khai cuộc réti, réti, reti',
+      idee: 'Tấn công tốt d5 từ xa mà không đặt tốt nào ở trung tâm. Trung tâm được chiếm bằng quân, không bằng tốt.',
+      structure:
+        'Ban đầu không có tốt trắng ở trung tâm, tượng ở g2, và áp lực lâu dài lên d5 và c6.',
+      planBlancs:
+        'g3, Bg2, 0-0, b3 và Bb2: hai tượng trên các đường chéo dài, rồi d4 hoặc e4 khi thế cờ đã chín.',
+      planNoirs:
+        'Giữ d5 bằng ...c6 và ...e6, hoặc bắt ở c4 rồi đi ...Bf5 để đưa tượng ra trước khi đóng lại.',
+      piege:
+        'Bắt ở c4 rồi cố giữ tốt phải trả giá bằng cánh hậu: Trắng đi a4 và cấu trúc đen tan rã.',
+    },
+  },
+
   lecons: {
     bases: {
+      title: 'Căn bản',
+      description:
+        'Bàn cờ, sáu loại quân, ba luật đặc biệt. Trong một giờ, bạn sẽ chơi được cả một ván mà không bao giờ phải tự hỏi nước đi có được phép hay không.',
+      echiquier: {
+        title: 'Bàn cờ và các ô',
+        summary: 'Sáu mươi tư ô, và mỗi ô một cái tên. Đây là ngôn ngữ của trò chơi.',
+        e1: {
+          say: 'Đây là bàn cờ. Sáu mươi tư ô, tám cột và tám hàng. Một quy tắc trước hết: ô dưới cùng bên phải luôn phải là ô sáng.',
+        },
+        e2: {
+          say: 'Các cột mang chữ cái từ a đến h, bắt đầu từ bên trái. Các hàng mang số từ 1 đến 8, bắt đầu từ dưới lên.',
+        },
+        e3: {
+          say: 'Vì vậy ô nào cũng có tên: chữ cái của cột, rồi số của hàng. Đây là e4, giữa lòng bàn cờ.',
+        },
+        e4: {
+          say: 'Bốn ô trung tâm này, d4, d5, e4, e5, quan trọng nhất trên bàn cờ. Một quân ở trung tâm kiểm soát nhiều ô hơn hẳn một quân ở góc. Hãy nhớ: đây là quy tắc đầu tiên của chiến lược.',
+        },
+        e5: {
+          say: 'Đây là thế cờ ban đầu. Trắng ở dưới, Đen ở trên. Một mẹo nhỏ để không bao giờ nhầm: hậu đứng trên ô cùng màu với mình. Hậu trắng ở ô sáng, hậu đen ở ô tối.',
+        },
+      },
+      tour: {
+        title: 'Xe',
+        summary: 'Nó đi thẳng, xa bao nhiêu tùy ý. Đơn giản nhất mà đáng gờm.',
+        e1: {
+          say: 'Xe đi thẳng: dọc theo cột của nó, hoặc ngang theo hàng. Xa tùy ý, miễn là đường trống.',
+        },
+        e2: {
+          say: 'Đến lượt bạn. Đưa xe lên đầu cột của nó, đến d8.',
+          instruction: 'Đi xe đến d8',
+          hint: 'Cầm xe và trượt nó lên trên, đến tận d8.',
+        },
+        e3: {
+          say: 'Xe không bao giờ nhảy qua quân khác. Ở đây, tốt đen ở g4 chặn đường: xe có thể đến g4 để bắt nó, nhưng không xa hơn.',
+        },
+        e4: {
+          say: 'Hãy bắt tốt đó. Để bắt một quân, bạn chỉ cần đặt quân mình vào chỗ của nó.',
+          instruction: 'Bắt tốt ở g4',
+          hint: 'Trượt xe từ d4 đến g4, lên trên tốt.',
+        },
+        e5: {
+          say: 'Xong rồi. Xe đáng giá năm tốt: một quân nặng, quý giá. Nó trở nên rất mạnh khi các cột mở ra ở tàn cuộc.',
+        },
+      },
+      fou: {
+        title: 'Tượng',
+        summary: 'Nó chạy trên các đường chéo, và cả đời chỉ ở trên các ô một màu.',
+        e1: {
+          say: 'Tượng đi theo đường chéo, xa tùy ý. Nó cũng không nhảy qua gì cả.',
+        },
+        e2: {
+          say: 'Nhìn kỹ nhé: tượng này đứng ở ô tối, và mọi ô nó đến được đều là ô tối. Tượng không bao giờ đổi màu ô. Không một lần nào trong cả ván.',
+        },
+        e3: {
+          say: 'Vì thế người ta nói đến cặp tượng: có cả hai, bạn phủ được mọi ô trên bàn cờ. Chỉ có một, một nửa số ô mãi mãi nằm ngoài tầm.',
+        },
+        e4: {
+          say: 'Đến lượt bạn. Bắt tốt đen ở f6.',
+          instruction: 'Bắt tốt ở f6',
+          hint: 'Theo đường chéo lên phía phải: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Tượng đáng giá khoảng ba tốt, như mã. Ở thế mở, ít tốt ở trung tâm, nó thường mạnh hơn mã.',
+        },
+      },
+      dame: {
+        title: 'Hậu',
+        summary: 'Xe và tượng gộp làm một. Quân mạnh nhất, và vì thế cũng dễ bị nhắm đến nhất.',
+        e1: {
+          say: 'Hậu kết hợp xe và tượng: đường thẳng và đường chéo, xa tùy ý. Từ trung tâm, nó kiểm soát hai mươi bảy ô.',
+        },
+        e2: {
+          say: 'Nó đáng giá chín tốt. Rất lớn, và đó chính là vấn đề: quân đối phương nào cũng có thể bắt nó, và ván cờ coi như thua ngay. Hậu cần được chăm sóc.',
+        },
+        e3: {
+          say: 'Xe đen ở d8 không ai bảo vệ, và nó nằm trên cột của hậu bạn. Hãy bắt nó.',
+          instruction: 'Bắt xe ở d8',
+          hint: 'Hậu đi thẳng lên theo cột d.',
+        },
+        e4: {
+          say: 'Một lỗi rất hay gặp của người mới: đưa hậu ra trong những nước đầu. Nó bị các quân rẻ hơn của đối phương đuổi, và bạn mất thời gian cứu nó. Hãy đưa nó ra muộn.',
+        },
+      },
+      cavalier: {
+        title: 'Mã',
+        summary: 'Quân duy nhất biết nhảy. Lúc đầu khó hiểu, khi quen rồi thì đáng gờm.',
+        e1: {
+          say: 'Mã đi hình chữ L: hai ô theo một hướng, rồi một ô vuông góc. Từ d4, nó đến được tám ô.',
+        },
+        e2: {
+          say: 'Mẹo để không bao giờ nhầm: mã luôn đổi màu ô. Từ ô tối nó đến ô sáng, và ngược lại. Luôn luôn.',
+        },
+        e3: {
+          say: 'Và quan trọng nhất: đó là quân duy nhất nhảy qua quân khác. Ở đây mã bị vây kín hoàn toàn mà vẫn ra được. Xem nhé.',
+        },
+        e4: {
+          say: 'Đến lượt bạn. Đưa nó ra khỏi bức tường: đi mã đến c6, nhảy qua các tốt.',
+          instruction: 'Đi mã đến c6',
+          hint: 'Hai ô lên trên, một ô sang trái. Mã nhảy qua tất cả.',
+        },
+        e5: {
+          say: 'Mã đáng giá ba tốt. Nó rất hay ở thế đóng, chật những tốt, nơi tượng và xe ngạt thở.',
+        },
+      },
+      pion: {
+        title: 'Tốt',
+        summary: 'Nó đi thẳng nhưng bắt chéo. Và không bao giờ quay lại.',
+        e1: {
+          say: 'Tốt là quân kỳ lạ nhất. Nó đi thẳng tới một ô, không bao giờ lùi. Tốt đã tiến thì không trở về.',
+        },
+        e2: {
+          say: 'Một ngoại lệ: từ ô ban đầu, nó có thể tiến hai ô một lúc. Chỉ một lần, ở nước đi đầu tiên của nó.',
+        },
+        e3: {
+          say: 'Tiến tốt hai ô, đến d4.',
+          instruction: 'Đi tốt đến d4',
+          hint: 'Cầm tốt và đặt nó cao hơn hai ô.',
+        },
+        e4: {
+          say: 'Đây là điều làm ai cũng bối rối lúc đầu: tốt đi thẳng, nhưng nó bắt quân **theo đường chéo**. Hai tốt đen này nằm trong tầm của nó.',
+        },
+        e5: {
+          say: 'Nhìn này: tốt trắng ở d2 có thể bắt ở c3 hoặc e3, nhưng không bắt được quân đứng ngay trước mặt ở d3. Quân đó chỉ đơn giản là chặn đường nó.',
+        },
+        e6: {
+          say: 'Hãy bắt một trong hai tốt.',
+          instruction: 'Bắt một tốt theo đường chéo',
+          hint: 'Tốt bắt theo đường chéo, chỉ một ô.',
+        },
+        e7: {
+          say: 'Tốt đáng giá một. Đó là đơn vị đo của cả trò chơi. Nhưng tốt đến được cuối bàn cờ sẽ biến thành hậu; ta sẽ trở lại điều đó sau hai bài nữa.',
+        },
+      },
+      roi: {
+        title: 'Vua',
+        summary: 'Mỗi lần chỉ đi một ô, nhưng cả trò chơi xoay quanh nó.',
+        e1: {
+          say: 'Vua chỉ đi một ô, nhưng theo mọi hướng. Từ trung tâm có tám ô có thể đến.',
+        },
+        e2: {
+          say: 'Vua không bao giờ bị bắt. Khi nó bị tấn công, ta nói nó bị chiếu, và phải giải quyết. Có ba cách: đi vua, bắt quân tấn công, hoặc đặt một quân chắn đường.',
+        },
+        e3: {
+          say: 'Nếu không có cách nào trong ba cách đó, là chiếu hết: ván cờ kết thúc. Đó là mục đích duy nhất của trò chơi.',
+        },
+        e4: {
+          say: 'Quy tắc cuối cùng: hai vua không bao giờ được chạm nhau. Giữa chúng luôn phải còn ít nhất một ô, nếu không chúng sẽ chiếu lẫn nhau.',
+        },
+      },
+      roque: {
+        title: 'Nhập thành',
+        summary: 'Hai quân di chuyển trong một nước: nước đi duy nhất như vậy trong trò chơi.',
+        e1: {
+          say: 'Nhập thành đưa vua vào chỗ an toàn. Đó là nước duy nhất mà hai quân đi cùng lúc: vua và một xe.',
+        },
+        e2: {
+          say: 'Nhập thành ngắn: vua bước hai ô về phía xe, và xe nhảy qua để đứng ngay bên cạnh. Xem nhé.',
+        },
+        e3: {
+          say: 'Hãy nhập thành ngắn. Cầm vua đưa đến g1: xe sẽ tự đi theo.',
+          instruction: 'Nhập thành ngắn',
+          hint: 'Cầm vua ở e1 và đặt vào g1.',
+        },
+        e4: {
+          say: 'Hoàn hảo. Vua của bạn giờ ở sau ba tốt chưa di chuyển, và xe đã ra khỏi góc. Một nước giải quyết hai vấn đề.',
+        },
+        e5: {
+          say: 'Có bốn điều kiện để nhập thành. Vua chưa từng di chuyển. Xe đó chưa từng di chuyển. Các ô ở giữa đều trống. Và vua không đang bị chiếu, không đi qua ô bị tấn công, cũng không dừng ở ô bị tấn công.',
+        },
+        e6: {
+          say: 'Còn có nhập thành dài: vua đến c1, xe từ a1 đến d1. Vua được che chở kém hơn một chút, nhưng xe hoạt động sớm hơn.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Bắt tốt qua đường và phong cấp',
+        summary: 'Hai luật mà không ai tự nghĩ ra được.',
+        e1: {
+          say: 'Bắt tốt qua đường. Tốt đen vừa tiến hai ô một lúc, đi ngang qua tốt của bạn. Luật cho phép bạn bắt nó như thể nó chỉ tiến một ô.',
+        },
+        e2: {
+          say: 'Vậy tốt của bạn ở e5 bắt ở d6, và tốt đen biến mất khỏi d5. Thử đi.',
+          instruction: 'Bắt tốt qua đường: đi tốt đến d6',
+          hint: 'Đặt tốt e5 vào d6, ngay sau tốt đen.',
+        },
+        e3: {
+          say: 'Cẩn thận: cách bắt này chỉ thực hiện được **ngay lập tức**. Nếu bạn đi nước khác, cơ hội mất hẳn.',
+        },
+        e4: {
+          say: 'Bây giờ là phong cấp. Tốt đến hàng cuối sẽ biến thành quân khác. Bạn chọn: hậu, xe, tượng hoặc mã.',
+        },
+        e5: {
+          say: 'Tiến tốt đến d8 và chọn hậu, lựa chọn của hơn chín mươi chín phần trăm trường hợp.',
+          instruction: 'Phong tốt thành hậu',
+          hint: 'Tiến tốt một ô, rồi chọn hậu trong bảng chọn.',
+        },
+        e6: {
+          say: 'Tốt giá trị một trở thành quân giá trị chín. Vì thế mỗi tốt đều rất quan trọng ở tàn cuộc: đó là một hậu đang chờ.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Chiếu, chiếu hết và hết nước đi',
+        summary: 'Cách để thắng, và cách để hụt chiến thắng trong gang tấc.',
+        e1: {
+          say: 'Một xe trên cột của vua đối phương: đó là chiếu. Vua đen bị tấn công và phải đáp lại.',
+        },
+        e2: {
+          say: 'Với hai xe, bạn có thể ép chiếu hết. Đây là kỹ thuật bậc thang: xe ở h7 đã cắt hàng bảy, chỉ còn việc chiếu ở hàng cuối.',
+        },
+        e3: {
+          say: 'Đi xe đến a8: nó chiếu ở hàng cuối, và xe kia không cho vua đi xuống.',
+          instruction: 'Đi xe đến a8',
+          hint: 'Xe ở a1 đi lên đầu cột của nó.',
+        },
+        e4: {
+          say: 'Chiếu hết. Vua đen bị tấn công, không chạy xuống hàng bảy được vì xe kia kiểm soát, và không có gì để bắt hay chắn. Ván cờ kết thúc.',
+        },
+        e5: {
+          say: 'Giờ đến cái bẫy làm người mới nào cũng tức: hết nước đi. Ở đây đến lượt Đen. Vua của họ **không** bị chiếu. Nhưng mọi ô quanh nó đều bị kiểm soát, và họ không còn quân nào khác.',
+        },
+        e6: {
+          say: 'Không có nước hợp lệ, cũng không bị chiếu: đó là hết nước đi, và ván cờ hòa. Trắng hơn cả một hậu mà không được gì. Nhớ kỹ nhé: khi đối thủ gần như không còn gì, luôn chừa cho họ một ô.',
+        },
+      },
       valeurs: {
         title: 'Giá trị từng quân',
+        summary: 'Thước đo đơn giản cho bạn biết mỗi lần đổi quân là lời hay lỗ.',
+        e1: {
+          say: 'Thước đo chung. Tốt đáng giá một. Mã và tượng đáng giá ba. Xe đáng giá năm. Hậu đáng giá chín. Vua không có giá trị: nó ở trên tất cả và không bao giờ bị đổi.',
+        },
+        e2: {
+          say: 'Để làm gì? Để quyết định trong một giây xem đổi có lợi không. Cho mã lấy xe là ba đổi năm: tuyệt vời. Người ta gọi đó là hơn chất.',
+        },
+        e3: {
+          say: 'Nhưng những con số này chỉ là điểm khởi đầu. Một mã đứng tốt ở trung tâm đáng giá hơn một xe kẹt trong góc. Và nếu bạn chiếu hết được, quân số chẳng còn nghĩa lý gì.',
+        },
+        e4: {
+          say: 'Một ví dụ: Trắng vừa cho đi một tượng, ba điểm, để lấy một tốt duy nhất. Thoạt nhìn thật vô lý. Nhưng vua đen bị kéo ra khỏi chỗ trú, và đòn tấn công tiếp theo đáng giá hơn ba điểm nhiều.',
+        },
+        e5: {
+          say: 'Đó là toàn bộ vẻ đẹp của trò chơi: quân số là la bàn, không phải luật. Bạn sẽ học khi nào nên theo và khi nào nên phá.',
+        },
       },
     },
     mats: {
+      title: 'Biết chiếu hết',
+      description:
+        'Ăn được hậu cũng vô ích nếu bạn không biết kết thúc. Năm kỹ thuật khép lại ván cờ, từ hàng cuối đến hai tượng.',
       'mat-couloir': {
         title: 'Chiếu hết hàng cuối',
+        summary: 'Kiểu chiếu hết hay gặp nhất. Và cũng dễ mắc phải nhất.',
+        e1: {
+          say: 'Nhìn vua đen. Nó đã nhập thành, ẩn nấp kỹ… chỉ có điều chính các tốt của nó chặn mọi lối ra. Nó bị nhốt ở hàng cuối.',
+        },
+        e2: {
+          say: 'Một xe đến hàng đó là chiếu hết ngay. Nào.',
+          instruction: 'Tìm nước chiếu hết trong một nước',
+          hint: 'Xe đi lên đầu cột của nó.',
+        },
+        e3: {
+          say: 'Chiếu hết. Vua không lên được vì đã ở trên cùng, và không xuống được vì các tốt của nó chiếm hết ô. Đó gọi là chiếu hết hàng cuối.',
+        },
+        e4: {
+          say: 'Cách chữa chỉ tốn một nước: đẩy một tốt để mở cửa thoát. Ở đây Đen đã đi h6, và vua của họ có thể thoát ra h7.',
+        },
+        e5: {
+          say: 'Hãy tập thành thói quen, ngay khi các xe rời hàng cuối: cho vua một chỗ thở. Nó sẽ cứu những ván bạn đã thắng chắc.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Chiếu hết bậc thang',
+        summary: 'Hai xe, không cần tính toán: kỹ thuật lặp lại cho đến khi chiếu hết.',
+        e1: {
+          say: 'Hai xe là đủ để chiếu hết một vua đơn độc, thậm chí không cần vua bạn giúp. Nguyên tắc: một xe đẩy vua lùi, xe kia không cho nó quay lại.',
+        },
+        e2: {
+          say: 'Bắt đầu bằng cách chiếu với xe ở a2, trên hàng bảy. Vua đen sẽ phải đi lên.',
+          instruction: 'Đi xe đến a7',
+          hint: 'Xe ở a2 đi lên a7.',
+        },
+        e3: {
+          say: 'Vua đen không còn cách nào ngoài lên hàng tám. Giờ xe ở a7 cấm nó đi xuống lại.',
+        },
+        e4: {
+          say: 'Giờ xe kia đến chiếu ở hàng tám. Đó là chiếu hết.',
+          instruction: 'Đi xe đến b8',
+          hint: 'Xe ở b1 đi lên tận trên cùng.',
+        },
+        e5: {
+          say: 'Đó là bậc thang: hai xe thay nhau leo từng bậc, vua lùi và cuối cùng bị dồn vào đường cùng. Không tính toán, chỉ có phương pháp. Khi vua đến gần một xe, bạn đưa xe đó sang đầu kia của hàng.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Chiếu hết bằng vua và xe',
+        summary: 'Tàn cuộc hay gặp nhất. Xe không bao giờ chiếu hết một mình: tất cả nằm ở vua.',
+        e1: {
+          say: 'Vua và xe chống một vua đơn độc. Xe không bao giờ tự chiếu hết được: thử bao nhiêu cũng vậy, bạn luôn thiếu một ô. Chính vua của bạn làm việc, xe chỉ tung đòn cuối.',
+        },
+        e2: {
+          say: 'Phương pháp có ba giai đoạn. Xe cắt một hàng để vua đen không đi xuống được. Vua của bạn đi đến hỗ trợ. Và khi hai vua đối diện nhau, xe chiếu hết.',
+        },
+        e3: {
+          say: 'Đây là thế cờ cần nhận ra, và là thế duy nhất phải nhớ. Hai vua đối diện, cách nhau một ô. Riêng vua của bạn đã cấm ba ô trước mặt: d7, e7 và f7. Vua đen chỉ còn d8 và f8, trên hàng của nó.',
+        },
+        e4: {
+          say: 'Và một xe chiếm cả hàng chỉ trong một nước. Nào.',
+          instruction: 'Tìm nước chiếu hết trong một nước',
+          hint: 'Xe đi lên đầu cột, càng xa vua đen càng tốt.',
+        },
+        e5: {
+          say: 'Chiếu hết. Xe giữ d8, e8 và f8; vua của bạn giữ d7, e7 và f7. Sáu ô cho cả hai, và không cần thêm ô nào.',
+        },
+        e6: {
+          say: 'Lỗi thứ nhất, và phổ biến nhất: chiếu quá sớm. Ở đây hai vua không đối diện mà lệch nhau. Xe đến h8 đúng là chiếu, nhưng vua đen chạy sang c7 và phải làm lại từ đầu.',
+        },
+        e7: {
+          say: 'Vậy đừng chiếu nước đó. Đưa vua bạn vào vị trí trước, rồi hãy chiếu hết. Trong tàn cuộc này, một nước chiếu mà không hết thì chẳng được gì: nó chỉ trả tự do cho vua đối phương.',
+        },
+        e8: {
+          say: 'Lỗi thứ hai làm mất cả ván: đặt xe sát ngay vua. Nhìn này. Vua đen không bị chiếu, và không có nước đi. Đó là hết nước đi. Hòa, trong khi hơn cả một xe.',
+        },
+        e9: {
+          say: 'Từ đó có quy tắc: xe chiếu hết từ đầu kia bàn cờ, không bao giờ từ cạnh vua. Ở xa, không ai chạm được và nó giữ cả hàng. Ở gần, nó bị ăn hoặc gây hòa.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Chiếu hết bằng hậu',
+        summary: 'Tàn cuộc hay gặp nhất sau khi phong cấp. Cần nắm thật chắc.',
+        e1: {
+          say: 'Vua và hậu chống một vua đơn độc. Phương pháp: dùng hậu thu hẹp cái lồng quanh vua đối phương, rồi đưa vua của bạn đến gần để tung đòn cuối.',
+        },
+        e2: {
+          say: 'Một mẹo để tìm ô, tên của nó hơi đánh lừa: **bước nhảy của mã**. Không có mã nào ở đây: ta nói về **hình dạng nước đi**, chữ L. Tám ô được đánh dấu cách vua đen một bước nhảy của mã. Hậu đặt vào một trong số đó lấy đi gần hết các ô mà không nhốt hẳn vua: nhờ vậy tránh được hết nước đi.',
+        },
+        e3: {
+          say: 'Trong tám ô đó, hậu của bạn ở d1 chỉ đến được bốn: d3, f3, g4 và d7. Chọn **d3**, ngay trước mặt hai ô.',
+          instruction: 'Đi hậu đến d3',
+          hint: 'Hậu tiến hai ô trên cột của nó: từ d1 đến d3.',
+        },
+        e4: {
+          say: 'Xem kết quả: vua đen có tám ô, giờ chỉ còn ba: e6, f6 và f4. Và nó không bị chiếu, nên không phải hết nước đi. Lặp lại mỗi khi nó di chuyển, và cái lồng tự khép lại.',
+        },
+        e5: {
+          say: 'Coi chừng bẫy: ở đây hậu ở f2 sát ngay vua đen, nhưng đến lượt Đen và họ không có nước nào. Hết nước đi. Hòa. Hơn cả một hậu mà không được điểm nào.',
+        },
+        e6: {
+          say: 'Quy tắc vàng: không bao giờ đặt hậu cạnh vua đối phương trừ khi vua của bạn bảo vệ nó. Đưa vua đến trước, chiếu hết sau.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Chiếu hết bằng hai tượng',
+        summary:
+          'Hai tượng đứng cạnh nhau tạo thành bức tường không vua nào qua được. Chỉ còn việc nhìn ra nó.',
+        e1: {
+          say: 'Hai tượng chiếu hết được một vua đơn độc, và là cặp quân nhẹ duy nhất luôn làm được. Nguyên tắc: mỗi con chỉ nhìn các ô một màu, nhưng cùng nhau chúng nhìn thấy tất cả.',
+        },
+        e2: {
+          say: 'Chiếu hết chỉ xảy ra ở góc hoặc sát mép. Ở đây vua đen đã ở h8, và vua của bạn ở g6 cấm nó g7 và h7. Nó chỉ còn một ô: g8.',
+        },
+        e3: {
+          say: 'Và ô đó đã được tượng của bạn ở c4 canh, từ đầu xa của đường chéo. Vậy vua đen bị nhốt mà không bị chiếu. Chỉ còn thiếu nước chiếu.',
+        },
+        e4: {
+          say: 'Tượng thứ hai của bạn, tượng ô tối, chỉ cần đứng lên đường chéo dài để chạm tới h8.',
+          instruction: 'Đi tượng đến c3',
+          hint: 'Tượng ở d2 đi một ô theo đường chéo, đến c3.',
+        },
+        e5: {
+          say: 'Chiếu hết. Đó là bức tường: một tượng chiếu theo đường chéo, tượng kia che ô thoát trên đường chéo bên cạnh, và vua của bạn giữ hai ô còn lại. Cả ba quân đều không thể thiếu.',
+        },
+        e6: {
+          say: 'Kỹ thuật trong một câu: đặt hai tượng cạnh nhau thành hàng rào mà vua không vượt được, rồi đẩy hàng rào về phía mép với vua của bạn theo sau. Đừng bao giờ tách hai tượng: đó là toàn bộ bí quyết.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Chiếu hết ngạt',
+        summary:
+          'Một mã chiếu hết vua bị chính quân mình nhốt. Kiểu chiếu hết đẹp nhất của trò chơi.',
+        e1: {
+          say: 'Nhìn vua đen. Nó đã nhập thành, nó an toàn, và nó bị nhốt: bởi chính xe của nó ở g8 và chính các tốt của nó ở g7 và h7. Không còn một ô trống nào.',
+        },
+        e2: {
+          say: 'Trước một vua như thế, chỉ có mã là đáng kể. Xe hay hậu có thể bị bắt, hoặc bị một quân chen vào chắn. Mã thì không: nó nhảy, và nước chiếu của nó không bao giờ chắn được.',
+        },
+        e3: {
+          say: 'Mã nhảy đến f7. Từ đó nó chạm tới h8, và không gì bắt được nó hay chen vào được.',
+          instruction: 'Đi mã đến f7',
+          hint: 'Mã ở g5 đi hình chữ L đến f7.',
+        },
+        e4: {
+          say: 'Chiếu hết chỉ bằng một mã. Đó gọi là chiếu hết ngạt: vua chết ngạt vì chính những quân phòng thủ của mình.',
+        },
+        e5: {
+          say: 'Giờ là phiên bản nổi tiếng, và nó thiếu một thứ. Các tốt vẫn nhốt vua, nhưng xe ở f8: ô g8 trống. Mã ở f7 sẽ chỉ là một nước chiếu.',
+        },
+        e6: {
+          say: 'Vậy phải bịt g8, và quân duy nhất đến được đó là hậu của bạn. Ta sẽ thí hậu ở đấy.',
+        },
+        e7: {
+          say: 'Hậu đến g8 và để cho bị bắt. Nó không mất vô ích: mã của bạn ở h6 canh g8, nên vua không ăn được. Chỉ xe mới ăn được.',
+          instruction: 'Đi hậu đến g8',
+          hint: 'Hậu ở b3 chạy theo đường chéo đến g8.',
+        },
+        e8: {
+          say: 'Xe buộc phải bắt: đó là nước hợp lệ duy nhất. Và khi bắt, nó vừa đứng đúng vào ô mà vua của nó có thể thoát ra.',
+        },
+        e9: {
+          say: 'Cái lồng đã đóng, chính Đen đóng nó. Kết thúc đi.',
+          instruction: 'Tìm nước chiếu hết',
+          hint: 'Mã ở h6 nhảy đến f7.',
+        },
+        e10: {
+          say: 'Một hậu đổi lấy chiếu hết. Người ta gọi đó là di sản của Philidor, và đó là đòn phối hợp cổ nhất được ghi lại. Phản xạ cần giữ: hễ vua đối phương đã nhập thành mà không có cửa thoát, hãy tìm một con mã.',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: 'Chiếu hết trong khai cuộc',
+      description:
+        'Những kiểu chiếu hết xảy ra trong mười nước đầu. Mỗi kiểu kèm các biến: đường đi đến chiếu hết, những câu trả lời bác bỏ nó, và cái giá phải trả khi thử mà không được gì.',
+      'mat-imbecile': {
+        title: 'Chiếu hết kẻ ngốc',
+        summary: 'Hai nước. Kiểu chiếu hết nhanh nhất, và là kiểu bạn cần biết cách tránh.',
+        opening: 'Khai cuộc Barnes',
+        risk: 'Không gì cả',
+        theme: 'Đường chéo e1-h4',
+        caution:
+          'Chẳng ai dâng nó cho bạn đâu: phải có hai nước vô lý liên tiếp. Bài này để bạn không bao giờ mắc phải, chứ không phải để thử.',
+        e1: {
+          say: 'Kiểu chiếu hết nhanh nhất chỉ mất hai nước. Có lẽ bạn sẽ không bao giờ thực hiện được, vì đối thủ phải tiếp tay, nhưng nó dạy bạn đường chéo nguy hiểm nhất trên bàn cờ.',
+        },
+        e2: {
+          say: 'Trắng đã đẩy tốt f. Nhìn thứ nó vừa mở ra: một đường chéo từ h4 chạy thẳng đến vua của họ, qua g3 và f2.',
+        },
+        e3: {
+          say: 'Bạn cầm quân đen. Đáp e5, một nước hoàn toàn bình thường: nó chiếm trung tâm và mở cho hậu của bạn chính đường chéo đó.',
+          instruction: 'Đi tốt đến e5',
+          hint: 'Tốt e7 tiến hai ô.',
+        },
+        e4: {
+          say: 'Rồi Trắng đẩy tốt g. Đó là nước chết người thứ hai: g3 giờ không ai bảo vệ, f2 trống, và đường chéo mở toang từ h4 đến vua trắng.',
+        },
+        e5: {
+          say: 'Đến lượt bạn. Hậu chỉ cần đi xuống theo đường chéo.',
+          instruction: 'Tìm nước chiếu hết',
+          hint: 'Hậu ở d8 đi xuống theo đường chéo: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Chiếu hết trong hai nước. Vua trắng bị tấn công và không làm gì được: f2 là ô trống duy nhất quanh nó, và hậu của bạn giữ ô đó. Không gì chắn được ở g3 hay f2, và không gì chạm được hậu.',
+        },
+        e7: {
+          say: 'Các biến không thay đổi gì. f3 rồi g4, f4 rồi g4, hay g4 rồi f3: vẫn chiếu hết như vậy. Quan trọng không phải thứ tự nước đi mà là kết quả: cả hai tốt f và g đã rời đi, và không còn ai trên đường chéo của vua.',
+        },
+        e8: {
+          say: 'Giờ hãy xoay bàn cờ, vì đây mới là lúc bài học có ích. Bạn cầm quân trắng, và Đen vừa đi f6 rồi g5. Họ mắc đúng lỗi đó, chậm hơn một nước.',
+        },
+        e9: {
+          say: 'Hãy trừng phạt họ.',
+          instruction: 'Tìm nước chiếu hết',
+          hint: 'Hậu ở d1 chạy theo đường chéo đến h5.',
+        },
+        e10: {
+          say: 'Đó là bài học thật sự, gói trong một câu: đừng bao giờ đẩy tốt f và g cùng nhau trước khi nhập thành. Chúng canh giữ vua bạn, và chúng canh theo cặp hoặc không canh gì cả.',
+        },
+      },
+      'mat-berger': {
+        title: 'Chiếu hết học trò',
+        summary: 'Bốn nước và ván cờ kết thúc. Biết nó chủ yếu là để không bao giờ mắc phải.',
+        opening: 'Tấn công Parham',
+        risk: 'Hậu của bạn ra quá sớm',
+        theme: 'Chiếu hết ở f7',
+        caution:
+          'Đưa hậu ra ở nước thứ hai là sai về nguyên tắc. Trước người biết cách phòng thủ, bạn mất nhịp vì hậu bị đuổi và phải chơi thế kém hơn.',
+        e1: {
+          say: 'Ngay đầu ván, có một ô yếu hơn mọi ô khác: f7. Nhìn xem ai bảo vệ nó. Không ai cả, ngoài chính vua.',
+        },
+        e2: {
+          say: 'Tượng ra c4. Từ đó nó nhìn f7 theo đường chéo, băng qua cả bàn cờ.',
+          instruction: 'Đi tượng đến c4',
+          hint: 'Tượng ở f1 đi ra theo đường chéo: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Đen đã phát triển một mã, nhưng nó không bảo vệ f7. Giờ đưa hậu đến h5: nó cũng nhắm vào f7. Hai quân tấn công chống một quân phòng thủ.',
+          instruction: 'Đi hậu đến h5',
+          hint: 'Hậu ở d1 chạy theo đường chéo đến h5.',
+        },
+        e4: {
+          say: 'Đen đưa mã thứ hai ra. Nước đi trông tự nhiên: phát triển một quân và tấn công hậu của bạn. Và nó thua ván cờ ở nước kế tiếp.',
+        },
+        e5: {
+          say: 'Đến lượt bạn. Hậu bắt ở f7, và tượng bảo vệ nó.',
+          instruction: 'Tìm nước chiếu hết',
+          hint: 'Hậu ở h5 ăn tốt f7.',
+        },
+        e6: {
+          say: 'Chiếu hết. Vua không bắt được hậu vì tượng c4 bảo vệ nó. Cũng không chạy được: hậu cấm e7 và d7, và chính quân của nó chiếm d8 và f8.',
+        },
+        e7: {
+          say: 'Biến thứ nhất, và là cách phòng thủ chính. Thay vì đi mã, Đen đẩy tốt g6. Một nước vừa đuổi hậu vừa chặn đường chéo của nó. Không còn chiếu hết nữa.',
+        },
+        e8: {
+          say: 'Cách phòng thủ thứ hai, cũng tốt như vậy: hậu đen đến e7. Nó bảo vệ f7 lần thứ hai, và hai quân tấn công trước hai quân phòng thủ thì chẳng được gì.',
+        },
+        e9: {
+          say: 'Biến thứ ba thì trừng phạt. Nếu Đen đưa mã ra f6 ngay, tuyệt đối đừng đi hậu đến h5: mã đó giữ h5, và nó sẽ ăn hậu dễ dàng.',
+        },
+        e10: {
+          say: 'Và đây là điều chờ bạn khi họ đã phòng thủ đúng. Hậu phải lùi về f3, mất hai nước, Đen đã phát triển hai mã và đẩy g6. Bạn chậm ba nhịp, và hậu còn cản đường mã của mình.',
+        },
+        e11: {
+          say: 'Vậy hãy nhớ cả hai mặt. Nếu một hậu nhắm vào ô f7 của bạn, đáp g6 hoặc bảo vệ bằng hậu ở e7. Và đừng trông vào kiểu chiếu hết này: khi đối thủ đã biết, bạn chỉ là đưa hậu ra quá sớm, và cả ván sẽ phải đưa nó chạy trốn.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Bẫy shilling',
+        summary:
+          'Đen mời một tốt. Ai nhận sẽ bị chiếu hết trong bảy nước, bởi chính quân của mình.',
+        opening: 'Khai cuộc Ý',
+        risk: 'Một tốt',
+        theme: 'Chiếu hết ngạt',
+        caution:
+          'Nước Nd4 xét khách quan là đáng ngờ. Nếu Trắng đi Nxd4 thay vì bắt ở e5, bạn kém một tốt mà không được gì.',
+        e1: {
+          say: 'Khai cuộc Ý, được chơi nhiều nhất. Bạn cầm quân đen. Cái bẫy này từng đáng giá một shilling trong các quán cờ ở London: người ta đặt đồng xu đó vào ván cờ, và thắng.',
+        },
+        e2: {
+          say: 'Đi mã đến d4. Trông nó như lạc giữa hư không, và đó chính là miếng mồi: nó tấn công mã f3 và bỏ tốt e5 của bạn không ai giữ.',
+          instruction: 'Đi mã đến d4',
+          hint: 'Mã ở c6 đi hình chữ L đến d4.',
+        },
+        e3: {
+          say: 'Và Trắng bắt tốt. Đó là nước tự nhiên: tốt miễn phí, và mã của họ đằng nào cũng bị tấn công. Đó cũng là nước thua.',
+        },
+        e4: {
+          say: 'Hậu của bạn ra g5. Nó tấn công mã e5 và tốt g2 cùng lúc, và Trắng không thể giữ cả hai.',
+          instruction: 'Đi hậu đến g5',
+          hint: 'Hậu ở d8 đi xuống theo đường chéo: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Trắng tìm cách làm rối: mã của họ bắt ở f7 và tấn công hậu lẫn xe của bạn trong một nước. Đừng cứu quân nào cả.',
+        },
+        e6: {
+          say: 'Bắt tốt g2 bằng hậu. Giờ nó dọa xe h1, và nó đã vào trong trại trắng.',
+          instruction: 'Bắt tốt ở g2',
+          hint: 'Hậu ở g5 đi hết cột của nó xuống g2.',
+        },
+        e7: {
+          say: 'Trắng đặt xe ở f1, nơi vua bảo vệ nó. Nhìn kỹ ô họ vừa bịt: f1. Vua của họ cần ô đó.',
+        },
+        e8: {
+          say: 'Lấy lại tốt e4 kèm nước chiếu. Hậu của bạn đứng vào cột của vua trắng.',
+          instruction: 'Bắt tốt ở e4',
+          hint: 'Hậu ở g2 bắt theo đường chéo: f3, e4.',
+        },
+        e9: {
+          say: 'Trắng chắn bằng tượng ở e2. Và tượng đó bị ghim: nó đứng giữa hậu của bạn và vua của họ, và sẽ không đi được nữa đến hết ván.',
+        },
+        e10: {
+          say: 'Mã của bạn ở d4, quân mà ai cũng tưởng là sai lầm, nhảy đến f3.',
+          instruction: 'Đi mã đến f3',
+          hint: 'Mã ở d4 đi hình chữ L đến f3.',
+        },
+        e11: {
+          say: 'Chiếu hết. Đếm các ô quanh vua trắng: d1 là hậu, d2 là tốt, e2 là tượng, f1 là xe, f2 là tốt. Tất cả đều do quân mình chiếm. Và không ai bắt được mã của bạn: tượng e2 bị ghim, xe f1 bị chính tốt của nó chặn.',
+        },
+        e12: {
+          say: 'Đó là cùng một bức tranh với chiếu hết ngạt, nhìn từ phía bên kia: một vua chết vì quân phòng thủ của mình, bởi một mã. Từ nay bạn sẽ nhận ra nó theo cả hai chiều.',
+        },
+        e13: {
+          say: 'Và biến từ chối cái bẫy, biến cần biết khi ở phía bên kia: bắt mã thay vì bắt tốt. Trắng đổi quân ở d4, không có hậu ở g5, không có chiếu hết, và Trắng đứng tốt hơn.',
+        },
+        e14: {
+          say: 'Hai quy tắc để mang theo. Khi ai đó mời bạn một tốt trong khai cuộc, hãy tự hỏi vì sao trước khi bắt. Và khi đã rơi vào bẫy, hãy trả lại quân ngay, tượng đến f7 kèm chiếu, thay vì đuổi theo hậu đối phương.',
+        },
+      },
+      'mat-legal': {
+        title: 'Chiếu hết Légal',
+        summary: 'Quân bị ghim vẫn có thể đi. Ai quên điều đó sẽ thua trong bảy nước.',
+        opening: 'Phòng thủ Philidor',
+        risk: 'Hậu của bạn',
+        theme: 'Chiếu hết ngạt',
+        caution:
+          'Bạn thật sự cho đi hậu. Nếu Đen từ chối và lùi tượng, bạn đã thí quân vô ích. Hãy kiểm tra mọi quân chiếu hết đã vào chỗ trước khi đi Nxe5.',
+        e1: {
+          say: 'Tượng đen g4 nhắm vào mã f3 của bạn, và sau mã đó là hậu của bạn ở d1. Vậy mã bị ghim: nếu nó đi, bạn mất hậu.',
+        },
+        e2: {
+          say: 'Có điều ghim này không tuyệt đối. Phía sau không phải vua mà là hậu, nên mã hoàn toàn có quyền rời đi. Câu hỏi duy nhất là có đáng chín điểm không.',
+        },
+        e3: {
+          say: 'Mã bị ghim bắt tốt e5. Cùng lúc nó tấn công mã c6 và mở đường chéo cho tượng của bạn đến f7.',
+          instruction: 'Bắt tốt ở e5 bằng mã',
+          hint: 'Mã ở f3 nhảy vào tốt e5.',
+        },
+        e4: {
+          say: 'Đen đã bắt hậu. Hơn chín điểm, và thua ván cờ trong hai nước. Toàn bộ cái bẫy là vậy: nước tham lam chính là nước thua.',
+        },
+        e5: {
+          say: 'Tượng tự hiến mình ở f7. Vua không bắt được nó vì mã e5 của bạn bảo vệ ô đó.',
+          instruction: 'Bắt tốt ở f7 bằng tượng',
+          hint: 'Tượng ở c4 ăn tốt f7.',
+        },
+        e6: {
+          say: 'Vua đen chỉ có một nước hợp lệ. Nó lên e7, giữa đám quân của mình, và bị nhốt ở đó.',
+        },
+        e7: {
+          say: 'Quân tấn công thứ ba đến. Mã từ c3 đứng vào d5, và không ai đuổi được nó.',
+          instruction: 'Đi mã đến d5',
+          hint: 'Mã ở c3 đi hình chữ L đến d5.',
+        },
+        e8: {
+          say: 'Chiếu hết bằng một tượng và hai mã, chống lại một hậu. Vua đen bị phe mình vây kín: hậu chiếm d8, tượng chiếm f8, và ba quân của bạn giữ mọi ô còn lại.',
+        },
+        e9: {
+          say: 'Và biến cứu được tất cả, biến duy nhất: lấy lại mã thay vì bắt hậu. Đen trả quân, giữ được vua, và ván cờ tiếp tục gần như cân bằng. Họ chỉ cần từ chối món quà.',
+        },
+        e10: {
+          say: 'Hai điều cần giữ. Khi quân đối phương bị ghim trước thứ khác không phải vua, nó vẫn đi được: luôn kiểm tra xem nó dọa gì khi rời đi. Và khi ai đó mời bạn một hậu trong khai cuộc, hãy đếm số quân đang nhìn vua bạn trước khi bắt.',
+        },
       },
     },
     pieges: {
+      title: 'Giăng bẫy và tránh bẫy',
+      description:
+        'Mười bốn cái bẫy khai cuộc, học từ cả hai phía: bạn giăng bẫy cho đến khi thắng, rồi bạn nhận ra và tránh nó. Mỗi bẫy nằm trong một khai cuộc có người chơi thật, và phần giải thích cho biết bạn phải trả giá gì khi họ không mắc.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Hai quân nhắm vào f7, một mã đem thí, và vua đen lộ ra giữa bàn cờ ở nước thứ bảy. Rồi nước duy nhất bác bỏ tất cả.',
+        opening: 'Khai cuộc Ý, phòng thủ Hai Mã',
+        risk: 'Một mã',
+        theme: 'Vua bị kéo ra ngoài',
+        caution:
+          'Bạn cho một quân để lấy thế tấn công, không phải để lấy quân. Nếu Đen biết cách đỡ Na5, bạn chỉ đơn giản là kém một quân mà không được gì.',
+        e1: {
+          say: 'Fegatello, tiếng Ý nghĩa là “gan”. Trắng thí một mã ở f7 để kéo vua đen ra. Ta bắt đầu bằng việc giăng bẫy.',
+        },
+        e2: {
+          say: 'Tốt vua, như thường lệ.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3, tấn công e5.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Và tượng đến c4. Nhìn kỹ đường chéo của nó: nó kết thúc ở f7.',
+          instruction: 'Đi tượng đến c4',
+        },
+        e5: {
+          say: 'Đen phát triển mã và bỏ qua f7. Chơi được, nhưng phải biết điều gì đến tiếp theo.',
+        },
+        e6: {
+          say: 'Mã g5. Giờ hai quân tấn công f7, và f7 chỉ có vua bảo vệ.',
+          instruction: 'Đi mã đến g5',
+        },
+        e7: {
+          say: 'Đen phản công ở trung tâm. Hãy bắt tốt.',
+          instruction: 'Bắt ở d5 bằng tốt e',
+        },
+        e8: {
+          say: 'Đó là sai lầm. Bắt lại ở d5 bằng mã khiến f7 không đủ phòng thủ. Cả cái bẫy dựa vào đúng một nước này.',
+        },
+        e9: {
+          say: 'Mã bắt f7. Bạn cho đi một quân, và bạn biết vì sao.',
+          instruction: 'Bắt ở f7 bằng mã',
+        },
+        e10: {
+          say: 'Hậu f3. Chiếu, và cùng lúc tấn công mã bị ghim ở d5.',
+          instruction: 'Đi hậu đến f3',
+        },
+        e11: {
+          say: 'Vua đen ở giữa bàn cờ ở nước thứ tám, mã d5 bị tấn công hai lần, và Trắng còn mọi quân để phát triển. Đổi một quân lấy chừng đó là quá đủ.',
+        },
+        e12: {
+          say: 'Giờ ta đổi bên. Bạn cầm quân đen, và phải tránh tất cả những điều đó.',
+        },
+        e13: {
+          say: 'Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e14: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e15: {
+          say: 'Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e16: {
+          say: 'Mã đến g5. Câu trả lời duy nhất là đánh vào trung tâm.',
+          instruction: 'Đi d5',
+          hint: 'Tốt d7 tiến hai ô: tiện đường nó tấn công tượng c4.',
+        },
+        e17: {
+          say: 'Và đây là nước bác bỏ cả cái bẫy: mã a5. Nó tấn công tượng c4 thay vì bắt lại ở d5.',
+          instruction: 'Đi mã từ c6 đến a5',
+          hint: 'Đừng bắt lại tốt: đó chính là điều Trắng chờ. Hãy nhắm vào tượng.',
+        },
+        e18: {
+          say: 'Tượng phải chạy, f7 giờ chỉ còn một quân tấn công, và tệ nhất thì Đen trả lại tốt d5. Một nước, và Fegatello không còn nữa.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Bẫy Con Voi',
+        summary:
+          'Một tốt trông như sắp rơi, và một hậu đem cho để ăn một quân. Cái bẫy có lợi nhất trong Gambit Hậu.',
+        opening: 'Gambit Hậu bị từ chối',
+        risk: 'Không gì cả',
+        theme: 'Quân phòng thủ quá tải',
+        caution:
+          'Bạn không khiêu khích gì: bạn chờ Trắng bắt ở d5, một nước họ không có lý do để đi. Đây là cái bẫy để tận dụng, không phải để giăng.',
+        e1: {
+          say: 'Cái này người ta mắc nhiều hơn là giăng. Bạn cầm quân đen, và bạn sẽ để Trắng bắt một tốt mà họ không bắt được.',
+        },
+        e2: {
+          say: 'Đáp đối xứng.',
+          instruction: 'Đi d5',
+        },
+        e3: {
+          say: 'Gambit Hậu. Chống đỡ tốt d5 bằng tốt e.',
+          instruction: 'Đi e6',
+        },
+        e4: {
+          say: 'Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Tượng ghim mã f6 của bạn trước hậu. Trắng sẽ tin vào chính cái ghim đó.',
+        },
+        e6: {
+          say: 'Mã từ b8 đến d7. Nó thêm một quân bảo vệ f6, và giăng bẫy.',
+          instruction: 'Đi mã từ b8 đến d7',
+          hint: 'Mã ở b8 đi đến d7, không phải chỗ nào khác.',
+        },
+        e7: {
+          say: 'Bắt lại bằng tốt e.',
+          instruction: 'Bắt ở d5 bằng tốt e6',
+        },
+        e8: {
+          say: 'Đây rồi. Trắng bắt ở d5 vì mã f6 của bạn bị ghim. Có điều nó không thật sự bị ghim: thứ đứng sau nó kém giá trị hơn thứ bạn sắp ăn được.',
+        },
+        e9: {
+          say: 'Bắt mã đó bằng mã f6 của bạn. Đúng, bạn mất hậu.',
+          instruction: 'Bắt ở d5 bằng mã f6',
+          hint: 'Mã bị ghim vẫn đi được. Làm đi.',
+        },
+        e10: {
+          say: 'Và giờ là nước mà cả cái bẫy nhắm đến: tượng b4, chiếu.',
+          instruction: 'Đi tượng từ f8 đến b4',
+        },
+        e11: {
+          say: 'Trắng phải chắn bằng hậu. Bắt nó.',
+          instruction: 'Bắt hậu ở d2',
+        },
+        e12: {
+          say: 'Và bạn lấy lại con tượng đang đóng ở ô d8 của mình.',
+          instruction: 'Bắt ở d8 bằng vua',
+        },
+        e13: {
+          say: 'Tính lại: bạn cho một hậu và một tượng, bạn lấy một hậu, một mã và một tượng. Hơn một quân, và ván cờ đã thắng. Nhớ bài học chung: ghim trước hậu không cấm đi, nó đòi hỏi phải tính.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Bẫy Kieninger',
+        summary:
+          'Chiếu hết ngạt ở nước thứ tám, ngay giữa khai cuộc, vì một tốt bị bắt ở cánh mở ra một cột không ai để ý.',
+        opening: 'Gambit Budapest',
+        risk: 'Một tốt',
+        theme: 'Chiếu hết ngạt',
+        caution:
+          'Budapest cho đi một tốt ở nước thứ hai và không phải lúc nào cũng lấy lại được. Trước cách phòng thủ đúng, bạn chơi một thế hơi kém.',
+        e1: {
+          say: 'Gambit Budapest, và kiểu chiếu hết khai cuộc đẹp nhất. Bạn cầm quân đen.',
+        },
+        e2: {
+          say: 'Mã f6 trước.',
+          instruction: 'Đi mã đến f6',
+        },
+        e3: {
+          say: 'Và giờ là gambit: e5. Bạn mời một tốt để quân mình hoạt động.',
+          instruction: 'Đi e5',
+        },
+        e4: {
+          say: 'Mã g4. Nó quay lại đòi tốt e5.',
+          instruction: 'Đi mã từ f6 đến g4',
+        },
+        e5: {
+          say: 'Trắng bảo vệ tốt. Đưa thêm quân tấn công thứ hai.',
+          instruction: 'Đi mã đến c6',
+        },
+        e6: {
+          say: 'Tượng b4, chiếu. Không phải nước vô ích: nó sẽ buộc Trắng chắn bằng mã b1.',
+          instruction: 'Đi tượng đến b4',
+        },
+        e7: {
+          say: 'Hậu e7. Nó chiếm cột e. Hãy nhớ cột này, cả đòn chiếu hết nằm ở đó.',
+          instruction: 'Đi hậu đến e7',
+        },
+        e8: {
+          say: 'Trắng tấn công tượng của bạn bằng a3. Một nước tự nhiên, và là sai lầm: họ bận bịu ở cánh trong khi vua vẫn ở trung tâm.',
+        },
+        e9: {
+          say: 'Mặc kệ tượng. Bắt lại tốt e5 bằng mã g4.',
+          instruction: 'Bắt ở e5 bằng mã g4',
+          hint: 'Quân bắt là mã g4, không phải mã c6.',
+        },
+        e10: {
+          say: 'Trắng bắt tượng. Giờ thì: mã d3. Chiếu hết.',
+          instruction: 'Đi mã từ e5 đến d3',
+          hint: 'Mã ở e5 nhảy đến d3. Nhìn cột e trước khi nghi ngờ.',
+        },
+        e11: {
+          say: 'Chiếu hết ngạt. Vua không có ô nào: hậu, tượng và mã của nó vây quanh nó. Và tốt e2 không bắt được mã, vì rời e2 sẽ mở cột cho hậu của bạn ở e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Bẫy Lasker',
+        summary:
+          'Cái bẫy khai cuộc duy nhất mà phong hậu thì thua còn phong mã thì thắng. Phong cấp thấp, ở nước thứ bảy.',
+        opening: 'Gambit Hậu bị từ chối, phản gambit Albin',
+        risk: 'Một tốt',
+        theme: 'Phong cấp thấp',
+        caution:
+          'Albin là một gambit: bạn cho một tốt mà không có gì bảo đảm. Bẫy chỉ thành khi Trắng đi nước tự nhiên Bd2 ở nước thứ năm.',
+        e1: {
+          say: 'Phản gambit Albin. Bạn cầm quân đen, và cuối cùng sẽ phong một tốt thành mã, không phải thành hậu.',
+        },
+        e2: {
+          say: 'Đáp d5.',
+          instruction: 'Đi d5',
+        },
+        e3: {
+          say: 'Và Albin: e5.',
+          instruction: 'Đi e5',
+        },
+        e4: {
+          say: 'Đẩy tốt d đến d4. Rất khó đuổi nó khỏi đó.',
+          instruction: 'Đi d4',
+        },
+        e5: {
+          say: 'Trắng đi e3 để loại tốt d4. Đó là sai lầm: nước đi mở một đường chéo về phía vua của họ.',
+        },
+        e6: {
+          say: 'Tượng b4, chiếu.',
+          instruction: 'Đi tượng đến b4',
+        },
+        e7: {
+          say: 'Bắt ở e3 bằng tốt d4.',
+          instruction: 'Bắt ở e3',
+        },
+        e8: {
+          say: 'Trắng bắt tượng của bạn và tưởng mình đang ổn. Còn tốt e3 của bạn cách ô phong cấp hai ô, và f2 chỉ có vua giữ.',
+        },
+        e9: {
+          say: 'Bắt ở f2, chiếu.',
+          instruction: 'Bắt ở f2 bằng tốt e3',
+        },
+        e10: {
+          say: 'Và giờ là nước mà bài này nói đến: bắt mã ở g1 và phong thành **mã**. Kèm chiếu.',
+          instruction: 'Bắt ở g1 và phong thành mã',
+          hint: 'Ô g1 có mã trắng. Chọn mã trong bảng phong cấp, không phải hậu.',
+        },
+        e11: {
+          say: 'Xe bắt lại. Tượng g4, chiếu, và hậu trắng mất.',
+          instruction: 'Đi tượng đến g4',
+        },
+        e12: {
+          say: 'Vua bị chiếu trên đường chéo, và dù nó làm gì, tượng cũng bắt hậu ở d1. Phong hậu cũng là chiếu, nhưng Trắng sẽ bắt nó và chẳng còn gì. Đó là nước phong cấp thấp duy nhất trong khai cuộc mà bạn cần biết.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Con tàu Noah',
+        summary:
+          'Ba tốt đen tiến lên, và tượng trắng không còn ô nào. Cái bẫy cổ nhất của khai cuộc Tây Ban Nha.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Không gì cả',
         theme: 'Quân bị bẫy',
+        caution:
+          'Cần tượng trắng lùi về b3 và các tốt a, b của bạn tiến lên mà không bị phản công. Không phải ai cũng để bạn làm vậy.',
+        e1: {
+          say: 'Khai cuộc Tây Ban Nha. Bạn cầm quân đen, và bạn sẽ nhốt tượng trắng bằng tốt. Nó tên là Con tàu Noah vì cái bẫy cổ như trận đại hồng thủy.',
+        },
+        e2: {
+          say: 'Đáp e5.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng b5 tấn công quân bảo vệ e5. Đuổi nó bằng a6.',
+          instruction: 'Đi a6',
+        },
+        e5: {
+          say: 'Chống đỡ tốt e5 thêm lần nữa.',
+          instruction: 'Đi d6',
+        },
+        e6: {
+          say: 'Trắng mở trung tâm. Đáp b5: tượng đã bắt đầu thiếu ô.',
+          instruction: 'Đi b5',
+        },
+        e7: {
+          say: 'Tượng trú ở b3. Nhìn các ô thoát của nó: a2 và c2 do chính tốt của nó chiếm, a4 và c4 sẽ do tốt của bạn giữ. Nó không còn gì.',
+        },
+        e8: {
+          say: 'Đổi ở trung tâm: mã bắt d4.',
+          instruction: 'Bắt ở d4 bằng mã',
+        },
+        e9: {
+          say: 'Bắt lại bằng tốt.',
+          instruction: 'Bắt ở d4 bằng tốt e5',
+        },
+        e10: {
+          say: 'Đó là sai lầm: hậu bắt lại ở d4 thay vì lo cho tượng. Giờ bạn đuổi nó, và mỗi nước đuổi lại đẩy tốt của bạn về phía tượng.',
+        },
+        e11: {
+          say: 'Tốt c5: nó tấn công hậu.',
+          instruction: 'Đi c5',
+        },
+        e12: {
+          say: 'Tượng e6: bạn lại đuổi nó, vừa đuổi vừa phát triển.',
+          instruction: 'Đi tượng đến e6',
+        },
+        e13: {
+          say: 'Chắn nước chiếu bằng tượng.',
+          instruction: 'Đi tượng đến d7',
+        },
+        e14: {
+          say: 'Và tốt cuối cùng: c4. Tượng b3 đã mắc lưới.',
+          instruction: 'Đi c4',
+        },
+        e15: {
+          say: 'Tượng không có ô nào: tốt của nó chặn a2 và c2, tốt của bạn giữ a4 và c4. Nó sẽ mất ở nước sau. Hãy nhớ cơ chế hơn là thứ tự nước đi: tốt có thể bẫy được quân, và tượng lùi về cánh thường là đã mất.',
+        },
+      },
+      'piege-englund': {
+        title: 'Bẫy Englund',
+        summary:
+          'Bạn cho đi một tốt ở nước đầu, và nếu Trắng phát triển tượng một cách tự nhiên, họ bị chiếu hết ở nước thứ tám.',
+        opening: 'Gambit Englund',
+        risk: 'Một tốt',
+        theme: 'Chiếu hết hàng cuối',
+        caution:
+          'Bẫy này mất ngay một tốt, và người chơi giỏi không trả lại. Nếu họ đi Nc3 ở nước thứ sáu, bạn có thế kém hơn mà không được gì. Hãy để dành cho các ván nhanh.',
+        e1: {
+          say: 'Trắng mở đầu bằng d4. Gambit Englund đáp lại bằng cách mời ngay một tốt, và giăng một cái bẫy kết thúc bằng chiếu hết.',
+        },
+        e2: {
+          say: 'Đẩy e5. Trắng sẽ bắt, và đó chính là điều ta muốn.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Tốt đã mất. Ta không đòi lại: ta tấn công. Mã đến c6, nhắm vào tốt e5.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Họ bảo vệ bằng mã ở f3. Thêm một quân tấn công: hậu đến e7.',
+          instruction: 'Đi hậu đến e7',
+        },
+        e5: {
+          say: 'Họ lại bảo vệ bằng tượng ở f4. Giờ hậu đánh ở b4: chiếu, và đánh vào tượng f4 lẫn tốt b2 cùng lúc.',
+          instruction: 'Đi hậu đến b4, chiếu',
+        },
+        e6: {
+          say: 'Họ chắn bằng tượng ở d2. Bắt tốt b2: hậu của bạn bước vào trại của họ.',
+          instruction: 'Bắt ở b2 bằng hậu',
+        },
+        e7: {
+          say: 'Đây là sai lầm. Tượng đến c3 để tấn công hậu và chặn cột. Trông mạnh đấy. Nhưng thua.',
+        },
+        e8: {
+          say: 'Tượng b4. Bạn ghim tượng c3 trước vua: nó không đi được, và hậu của bạn an toàn.',
+          instruction: 'Đi tượng đến b4',
+          hint: 'Tượng f8 ra b4, trên đường chéo dẫn đến vua trắng ở e1.',
+        },
+        e9: {
+          say: 'Họ bảo vệ tượng bằng hậu. Cứ bắt.',
+          instruction: 'Bắt ở c3 bằng tượng',
+        },
+        e10: {
+          say: 'Họ bắt lại bằng hậu, và ô c1 trống. Hậu c1: chiếu hết.',
+          instruction: 'Đi hậu đến c1',
+          hint: 'Hàng cuối của Trắng bị chính mã b1 của họ chặn. Xe a1 không đến cứu được.',
+        },
+        e11: {
+          say: 'Nhìn xem vì sao đó là chiếu hết: mã b1 chưa hề đi, và nó chặn chính xe a1 của mình đến c1. Vua không có lối thoát cũng không có quân bảo vệ. Chiếu hết hàng cuối, trong tám nước.',
+        },
+        e12: {
+          say: 'Giờ bạn cầm quân trắng, hậu đen ở b2. Tượng đến c3 thì thua. Có một nước giữ được.',
+        },
+        e13: {
+          say: 'Mã c3. Nó chặn đường chéo giống như tượng, nhưng không thể bị ghim trước vua theo cách chết người đó.',
+          instruction: 'Đi mã đến c3',
+          hint: 'Phải có một quân nhẹ đến c3. Không phải quân mà bạn nghĩ.',
+        },
+        e14: {
+          say: 'Tượng vẫn đến b4, nhưng ghim không còn chết người: xe a1 của bạn giữ hàng cuối và hậu không bị nhốt. Bạn vẫn hơn một tốt. Bài học chung: khi ai đó mời bạn một tốt rất sớm, nguy hiểm không phải là tốt đó, mà là quân họ mời bạn di chuyển.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Cần câu',
+        summary:
+          'Bạn treo một mã ở g4 làm mồi, thêm tốt ở h5, và ai cắn câu sẽ bị chiếu hết trên cột h.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Một mã',
+        theme: 'Cột mở hướng vào vua đã nhập thành',
+        caution:
+          'Nếu Trắng không bắt mã, bạn có một mã treo và một tốt h đã tiến mà không được gì. Bẫy chỉ hiệu nghiệm với người bắt theo phản xạ.',
+        e1: {
+          say: 'Cần câu: mã đậu ở g4 là mồi, tốt h5 là dây. Ai cắn câu sẽ mở cột h vào chính vua của mình.',
+        },
+        e2: {
+          say: 'Ta bắt đầu bằng một khai cuộc Tây Ban Nha hết sức bình thường. Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt bằng mã.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng đến b5. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Trắng nhập thành. Giờ là mồi: mã đến g4. Nó hầu như không dọa gì, và có thể bị tấn công.',
+          instruction: 'Đi mã đến g4',
+        },
+        e6: {
+          say: 'Tốt h3 tấn công mã của bạn. Người chơi bình thường sẽ lùi nó. Bạn thì để nó ở đó.',
+        },
+        e7: {
+          say: 'Đẩy h5. Bạn bảo vệ mã một lần, và nhất là chuẩn bị mở cột h.',
+          instruction: 'Đi h5',
+          hint: 'Tốt h7 đi hai ô. Mã ở nguyên chỗ cũ.',
+        },
+        e8: {
+          say: 'Họ đã bắt mã. Bắt lại bằng tốt h: cột h mở ra, và xe h8 của bạn đã nhìn vào vua của họ.',
+          instruction: 'Bắt lại ở g4 bằng tốt h',
+        },
+        e9: {
+          say: 'Mã của họ lùi về e1 để giữ h4. Cứ đưa hậu đến h4.',
+          instruction: 'Đi hậu đến h4',
+        },
+        e10: {
+          say: 'Họ đi f3 để đuổi tốt của bạn. Đẩy nó đến g3: nó tấn công h2, ô mà hậu của bạn muốn.',
+          instruction: 'Đi g3',
+          hint: 'Tốt g4 đi một ô. Nó không bắt gì, nó bảo vệ.',
+        },
+        e11: {
+          say: 'Hậu h2. Tốt g3 bảo vệ nó, vua không bắt được và không có ô nào. Chiếu hết.',
+          instruction: 'Đi hậu đến h2',
+        },
+        e12: {
+          say: 'Cơ chế này quan trọng vượt xa cái bẫy này: một tốt bảo vệ ô mà hậu đáp xuống biến một nước chiếu bình thường thành chiếu hết. Ở đây là tốt g3, và nó có được nhờ con mã thí ba nước trước.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng. Mã ở g4 bị tấn công và được h5 bảo vệ. Bắt nó là mở cột h của chính mình. Đừng bắt.',
+        },
+        e14: {
+          say: 'Đi d4, ở trung tâm. Bạn mặc kệ mồi và mở thế cờ: luôn là câu trả lời đúng cho một đòn tấn công cánh quá sớm.',
+          instruction: 'Đi d4',
+          hint: 'Đáp đòn tấn công cánh bằng một nước ở trung tâm.',
+        },
+        e15: {
+          say: 'Mã đi săn ở f2, nhưng đó chỉ là một tốt, và thế của bạn vững. Nhớ quy tắc: đáp đòn tấn công cánh ở trung tâm. Nó đúng cho cả hai phía.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Phòng thủ Damiano',
+        summary: 'Đen bảo vệ tốt bằng f6. Bạn cho đi một mã và lấy được một xe bốn nước sau.',
+        opening: 'Khai cuộc mở',
+        risk: 'Không gì cả',
+        theme: 'Vua không có ô thoát',
+        caution:
+          'Đây không phải cái bẫy để giăng: đây là đòn trừng phạt bạn cần biết khi nó xuất hiện. f6 là nước tồi, không phải mồi.',
+        e1: {
+          say: 'Phòng thủ Damiano không phải phòng thủ, nó là sai lầm. Nhưng dưới 1000 nó phổ biến đến mức bạn phải biết cách trừng phạt.',
+        },
+        e2: {
+          say: 'Tốt vua.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3, tấn công e5.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Và f6 đây. Đen bảo vệ tốt bằng đúng nước duy nhất lấy mất ô f6 của quân mình và mở cho hậu của bạn đường chéo đến e8.',
+        },
+        e5: {
+          say: 'Bắt ở e5 bằng mã. Bạn thí nó, và bạn biết vì sao.',
+          instruction: 'Bắt ở e5 bằng mã',
+          hint: 'Mã f3 bắt tốt e5. Đúng, nó sẽ bị bắt lại ngay.',
+        },
+        e6: {
+          say: 'Họ đã bắt lại. Hậu h5, chiếu. Vua không có chỗ trốn tốt: tốt đã rời f6 và đường chéo mở toang.',
+          instruction: 'Đi hậu đến h5, chiếu',
+        },
+        e7: {
+          say: 'Họ chắn bằng g6. Bắt tốt e5 kèm chiếu, và nhìn đường chéo: hậu của bạn giờ để mắt đến xe h8.',
+          instruction: 'Bắt ở e5 bằng hậu',
+        },
+        e8: {
+          say: 'Họ chắn nước chiếu bằng hậu. Bắt xe.',
+          instruction: 'Bắt ở h8 bằng hậu',
+          hint: 'Hậu ở e5 chạy qua f6 và g7 đến h8.',
+        },
+        e9: {
+          say: 'Tính nhé: bạn cho một mã, bạn lấy hai tốt và một xe. Lời rõ ràng, và thế của Đen tan nát.',
+        },
+        e10: {
+          say: 'Giờ bạn cầm quân đen, và mã vừa bắt ở e5. Bắt lại bằng tốt thì thua. Có một nước giữ được.',
+        },
+        e11: {
+          say: 'Hậu e7. Bạn không bắt lại: bạn tấn công mã, nhắm luôn tốt e4, và vẫn che cho vua.',
+          instruction: 'Đi hậu đến e7',
+          hint: 'Đừng bắt mã. Hãy tấn công nó.',
+        },
+        e12: {
+          say: 'Mã phải rời đi, và sau đó bạn ăn tốt e4. Bạn vẫn hơi kém, nhưng còn sống. Bài học: khi ai đó dâng một quân gần vua bạn, trước hết hãy tính xem điều gì xảy ra nếu bạn không bắt.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Bẫy Petrov',
+        summary: 'Đen sao chép nước đi của bạn quá một nước. Chiếu mở, và hậu của họ mất.',
+        opening: 'Phòng thủ Petrov',
+        risk: 'Không gì cả',
+        theme: 'Chiếu mở',
+        caution:
+          'Đen có một cách phòng thủ đơn giản, ai cũng biết. Đừng trông vào nó trước người thật sự chơi Petrov: đây là bẫy dành cho sự bắt chước, không phải cho lý thuyết.',
+        e1: {
+          say: 'Petrov: Đen đáp mã bằng mã. Ý tưởng đúng, nhưng sao chép quá một nước thì mất hậu.',
+        },
+        e2: {
+          say: 'Tốt vua.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3. Họ đáp mã f6: họ không bảo vệ tốt của mình, họ tấn công tốt của bạn.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Bắt ở e5. Họ sẽ muốn bắt lại một cách đối xứng.',
+          instruction: 'Bắt ở e5 bằng mã',
+        },
+        e5: {
+          say: 'Và họ đã bắt ở e4. Đó là lỗi kinh điển: cả hai mã ở trung tâm, nhưng đến lượt bạn.',
+        },
+        e6: {
+          say: 'Hậu e2. Nó đứng vào cột của vua đen, với mã của bạn ở giữa: đúng điều bạn muốn.',
+          instruction: 'Đi hậu đến e2',
+          hint: 'Đặt hậu thẳng hàng với vua của họ trên cột e.',
+        },
+        e7: {
+          say: 'Họ lùi mã về f6. Giờ giữa hậu của bạn và vua của họ chỉ còn mã e5. Nếu nó đi, là chiếu.',
+        },
+        e8: {
+          say: 'Mã c6. Chiếu mở, và khi đến nơi mã tấn công hậu của họ.',
+          instruction: 'Đi mã đến c6',
+          hint: 'Mã e5 rời đi và tấn công hậu d8, đồng thời mở nước chiếu của hậu bạn.',
+        },
+        e9: {
+          say: 'Họ phải đáp nước chiếu. Hậu vẫn đang bị treo.',
+          instruction: 'Bắt hậu ở d8',
+        },
+        e10: {
+          say: 'Một hậu đổi một mã. Cơ chế cần nhớ: quân rời đi kèm chiếu có thể đến bất cứ đâu, kể cả ô được bảo vệ.',
+        },
+        e11: {
+          say: 'Bạn cầm quân đen. Mã của bạn ở e4, hậu của họ ở e2, và phía sau là vua bạn. Lùi mã là mất hậu.',
+        },
+        e12: {
+          say: 'Hậu e7. Bạn đặt hậu trước vua: giờ nếu mã của họ rời đi thì không có chiếu mở vào vua, chỉ có đổi hậu.',
+          instruction: 'Đi hậu đến e7',
+          hint: 'Đừng đi mã. Bảo vệ cột e theo cách khác.',
+        },
+        e13: {
+          say: 'Họ phải lùi, bạn lấy lại tốt, và ván cờ cân bằng. Hãy nhớ: khi quân của bạn bị một hậu ở xa ghim, câu trả lời thường là chen hậu của mình vào giữa, không phải chạy.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Bẫy Mortimer',
+        summary: 'Bạn cố ý lùi một mã đã phát triển để mời một tốt. Ai bắt sẽ mất một quân.',
+        opening: 'Khai cuộc Tây Ban Nha',
+        risk: 'Một tốt và một nhịp',
+        theme: 'Tấn công đôi kèm chiếu',
+        caution:
+          'Lùi mã về e7 xét khách quan là nước tồi: bạn mất một nhịp và chặn tượng của mình. Nếu Trắng từ chối, bạn đơn giản là kém hơn.',
+        e1: {
+          say: 'Bẫy Mortimer đòi bạn đi một nước xấu xí: lùi một mã đã phát triển, để mời một tốt không bắt được.',
+        },
+        e2: {
+          say: 'Một khai cuộc Tây Ban Nha bình thường. Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Tượng đến b5. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e5: {
+          say: 'Họ đi d3, êm ả. Nhìn kỹ: ô d2 giờ trống, và đường chéo a5-e1 chạy thẳng đến vua của họ. Cả cái bẫy nằm ở đó.',
+        },
+        e6: {
+          say: 'Lùi mã c6 về e7. Bạn bỏ tốt e5. Đó là cố ý.',
+          instruction: 'Đi mã từ c6 đến e7',
+          hint: 'Mã lùi là mã c6, không phải mã f6.',
+        },
+        e7: {
+          say: 'Họ đã bắt tốt. Đi c6: bạn tấn công tượng của họ, và nhất là mở đường đến a5 cho hậu.',
+          instruction: 'Đi c6',
+          hint: 'Tốt c7 đi một ô và tấn công tượng b5.',
+        },
+        e8: {
+          say: 'Tượng lùi về c4, và b5 trống. Hậu a5: chiếu, và nó nhìn mã e5 dọc hàng năm.',
+          instruction: 'Đi hậu đến a5, chiếu',
+        },
+        e9: {
+          say: 'Họ chắn bằng mã ở c3. Bắt mã e5.',
+          instruction: 'Bắt ở e5 bằng hậu',
+        },
+        e10: {
+          say: 'Một quân đổi một tốt. Nước làm nên tất cả là d3 của họ: không có nó, a5 không phải là chiếu, và cái bẫy không tồn tại.',
+        },
+        e11: {
+          say: 'Bạn cầm quân trắng. Mã đen vừa lùi về e7 và tốt e5 trông như miễn phí. Đừng bắt.',
+        },
+        e12: {
+          say: 'Nhập thành. Bạn mặc kệ tốt có độc và cất vua đi: thứ Đen vừa cho bạn là một nhịp, không phải một tốt.',
+          instruction: 'Nhập thành ngắn',
+          hint: 'Tốt e5 là mồi. Hãy đi nước vững chắc nhất trong thế cờ.',
+        },
+        e13: {
+          say: 'Vua của bạn an toàn, mã của họ đã mất hai nước, và tốt e5 sẽ rơi sau này với điều kiện tốt. Quy tắc: một tốt được mời bằng nước trông tồi thì gần như luôn có độc.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Bẫy Siberia',
+        summary:
+          'Chống Gambit Smith-Morra, hậu và một mã của bạn gặp nhau ở h2. Chiếu hết đến ở nước thứ mười.',
+        opening: 'Sicilia, Gambit Smith-Morra',
+        risk: 'Không gì cả: bạn đã hơn một tốt rồi',
+        theme: 'Chiếu hết bằng hậu có quân đỡ',
+        caution:
+          'Bẫy chỉ thành nếu Trắng đi h3 ở nước thứ chín. Ai biết Smith-Morra sẽ đi g3 và bạn không được gì, nhưng bạn vẫn giữ tốt của mình.',
+        e1: {
+          say: 'Gambit Smith-Morra: Trắng cho một tốt để phát triển. Bẫy Siberia là đòn trừng phạt cho người chơi nó mà không hiểu nó.',
+        },
+        e2: {
+          say: 'Phòng thủ Sicilia.',
+          instruction: 'Đi c5',
+        },
+        e3: {
+          say: 'Họ đẩy d4. Bắt đi.',
+          instruction: 'Bắt ở d4 bằng tốt c',
+        },
+        e4: {
+          say: 'Và đây là gambit: c3, mời thêm tốt thứ hai để mở đường. Ta nhận.',
+        },
+        e5: {
+          say: 'Bắt ở c3.',
+          instruction: 'Bắt ở c3 bằng tốt d',
+        },
+        e6: {
+          say: 'Họ bắt lại bằng mã. Phát triển mã của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e7: {
+          say: 'Đi e6. Vững chắc, và mở đường cho tượng cánh vua.',
+          instruction: 'Đi e6',
+        },
+        e8: {
+          say: 'Tượng của họ đến c4. Hậu c7: nó đứng trên đường chéo chạy thẳng đến h2, trước vua sắp nhập thành của họ.',
+          instruction: 'Đi hậu đến c7',
+          hint: 'Hậu ra c7, trên đường chéo c7-h2.',
+        },
+        e9: {
+          say: 'Trắng nhập thành. Phát triển mã cánh vua.',
+          instruction: 'Đi mã đến f6',
+        },
+        e10: {
+          say: 'Họ đi hậu e2. Giờ là mồi: mã đến g4. Nó bảo vệ ô h2, nơi hậu của bạn muốn đến.',
+          instruction: 'Đi mã đến g4',
+          hint: 'Mã f6 nhảy đến g4. Nhìn xem khi đến nơi nó bảo vệ ô nào.',
+        },
+        e11: {
+          say: 'Họ đi h3 để đuổi nó. Đó là sai lầm: tốt rời h2, và hậu của bạn chỉ còn việc đáp xuống đó, miễn là bạn được lợi một nhịp.',
+        },
+        e12: {
+          say: 'Mã d4. Bạn không lùi: bạn tấn công hậu của họ, và được đúng cái nhịp bạn cần.',
+          instruction: 'Đi mã từ c6 đến d4',
+          hint: 'Mã c6 nhảy đến d4 và tấn công hậu e2.',
+        },
+        e13: {
+          say: 'Họ bắt mã của bạn. Hậu h2: mã g4 bảo vệ nó, vua không bắt được. Chiếu hết.',
+          instruction: 'Đi hậu đến h2',
+        },
+        e14: {
+          say: 'Hai quân là đủ, nếu một quân bảo vệ ô mà quân kia đáp xuống. Đó là mô típ có lợi nhất trong cờ vua, và bạn sẽ thấy nó khắp nơi.',
+        },
+        e15: {
+          say: 'Bạn cầm quân trắng. Mã của họ vừa đến g4 và hậu của họ nhắm h2. Nước h3 thua ngay.',
+        },
+        e16: {
+          say: 'Đi g3. Tốt bước vào đường chéo c7-h2: hậu không còn đường, và cái bẫy không còn nữa.',
+          instruction: 'Đi g3',
+          hint: 'Đừng đuổi mã. Cắt đường chéo của hậu.',
+        },
+        e17: {
+          say: 'Mối đe dọa đã hết và bạn có thể tiếp tục gambit của mình. Hãy nhớ câu trả lời chung: trước một hậu phối hợp với một quân, chặn đường tốt hơn là đuổi quân.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Bẫy Pháp Tiến quân',
+        summary:
+          'Bạn tấn công tốt d4 ba lần. Nếu họ phát triển tượng đến d3, chuỗi tốt sụp đổ và bạn ăn được một tốt.',
+        opening: 'Phòng thủ Pháp, biến Tiến quân',
+        risk: 'Không gì cả',
+        theme: 'Quân phòng thủ quá tải',
+        caution:
+          'Bẫy này ăn một tốt, không phải một quân. Bù lại nó xuất hiện liên tục, và nước thua Bd3 hoàn toàn tự nhiên.',
+        e1: {
+          say: 'Biến Tiến quân của phòng thủ Pháp. Trắng khóa trung tâm, và cả ván xoay quanh một tốt duy nhất: tốt d4.',
+        },
+        e2: {
+          say: 'Phòng thủ Pháp bắt đầu bằng e6.',
+          instruction: 'Đi e6',
+        },
+        e3: {
+          say: 'Và d5, tranh trung tâm.',
+          instruction: 'Đi d5',
+        },
+        e4: {
+          say: 'Họ đẩy e5 và đóng trung tâm. Tốt e5 của họ được d4 bảo vệ, và d4 mới là mục tiêu thật của cả biến.',
+        },
+        e5: {
+          say: 'Tấn công chân chuỗi: c5.',
+          instruction: 'Đi c5',
+        },
+        e6: {
+          say: 'Họ bảo vệ bằng c3. Thêm một quân tấn công: mã c6.',
+          instruction: 'Đi mã đến c6',
+        },
+        e7: {
+          say: 'Và quân thứ ba: hậu b6. Tốt d4 bị tấn công ba lần và được bảo vệ hai lần.',
+          instruction: 'Đi hậu đến b6',
+          hint: 'Hậu ra b6, trên đường chéo nhắm vào d4 và f2.',
+        },
+        e8: {
+          say: 'Đây là sai lầm: tượng đến d3. Trông như phát triển quân, nhưng nó chắn mất sự bảo vệ của hậu cho d4, và mã vẫn còn ở b1.',
+        },
+        e9: {
+          say: 'Bắt ở d4.',
+          instruction: 'Bắt ở d4 bằng tốt c',
+        },
+        e10: {
+          say: 'Họ bắt lại bằng tốt c. Bắt nữa, bằng mã.',
+          instruction: 'Bắt ở d4 bằng mã',
+          hint: 'Mã c6 bắt ở d4, dù sẽ bị bắt lại ngay.',
+        },
+        e11: {
+          say: 'Và bạn bắt lại bằng hậu. Nó đứng ở d4 và tiện đường đánh vào tượng d3.',
+          instruction: 'Bắt lại ở d4 bằng hậu',
+        },
+        e12: {
+          say: 'Lời gọn một tốt, và tượng của họ vẫn phải đi. Cơ chế: đếm quân tấn công và quân bảo vệ một tốt, rồi ra đòn đúng lúc con số nghiêng về bạn.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng. Tốt d4 bị tấn công ba lần. Nước Bd3 mất một tốt. Tìm nước giữ được con số.',
+        },
+        e14: {
+          say: 'Tượng e2. Khiêm tốn, nhưng nó không chiếm ô d3 và không lấy đi quân nào đang bảo vệ d4.',
+          instruction: 'Đi tượng đến e2',
+          hint: 'Tượng f1 ra quân, nhưng không đến ô trông tích cực nhất.',
+        },
+        e15: {
+          say: 'Con số cân bằng và thế cờ vẫn chơi được. Hãy nhớ: trong cấu trúc đóng, ô tích cực nhất không phải lúc nào cũng đúng; số quân bảo vệ mới quyết định.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Bẫy Gambit Hậu được nhận',
+        summary: 'Đen bắt tốt c4 của bạn và cố giữ nó bằng b5. Hai nước sau bạn bắt xe của họ.',
+        opening: 'Gambit Hậu được nhận',
+        risk: 'Một tốt',
+        theme: 'Đường chéo dài mở',
+        caution:
+          'Bẫy chỉ thành nếu Đen đi b5 rồi bắt lại ở b5 bằng tốt c. Người chơi đúng sẽ trả lại tốt và không có gì xảy ra.',
+        e1: {
+          say: 'Gambit Hậu: bạn mời tốt c4. Bắt nó thì hoàn toàn được, cố giữ nó thì không.',
+        },
+        e2: {
+          say: 'Ta bắt đầu bằng d4.',
+          instruction: 'Đi d4',
+        },
+        e3: {
+          say: 'Và c4, gambit. Họ bắt.',
+          instruction: 'Đi c4',
+        },
+        e4: {
+          say: 'Đi e3, êm ả. Bạn chuẩn bị lấy lại tốt bằng tượng, và chờ xem họ có cố giữ nó không.',
+          instruction: 'Đi e3',
+          hint: 'Một nước tốt khiêm tốn mở đường chéo cho tượng f1.',
+        },
+        e5: {
+          say: 'Và b5 đây. Họ muốn giữ tốt bằng mọi giá. Nhìn hậu quả: ô b7 trống, và đường chéo dài chạy đến xe của họ ở a8.',
+        },
+        e6: {
+          say: 'Nước a4. Bạn tấn công chuỗi tốt từ gốc.',
+          instruction: 'Đi a4',
+        },
+        e7: {
+          say: 'Họ bảo vệ bằng c6. Bắt ở b5.',
+          instruction: 'Bắt ở b5 bằng tốt a',
+        },
+        e8: {
+          say: 'Họ bắt lại bằng tốt c, và đó là sai lầm quyết định. Ô c6 giờ cũng trống: đường chéo f3-a8 hoàn toàn thông.',
+        },
+        e9: {
+          say: 'Hậu f3. Nó nhìn xe a8 băng qua cả bàn cờ.',
+          instruction: 'Đi hậu đến f3',
+          hint: 'Hậu ra f3, trên đường chéo qua e4, d5, c6 và b7.',
+        },
+        e10: {
+          say: 'Họ chắn bằng mã ở c6, nhưng không có gì bảo vệ nó. Bắt nó kèm chiếu.',
+          instruction: 'Bắt ở c6 bằng hậu',
+        },
+        e11: {
+          say: 'Họ chắn bằng tượng ở d7. Bắt xe.',
+          instruction: 'Bắt ở a8 bằng hậu',
+        },
+        e12: {
+          say: 'Một xe đổi một tốt. Bài học đúng cho mọi gambit: vấn đề không phải là tốt bạn đã bắt, mà là loạt nước tốt bạn nghĩ ra để giữ nó.',
+        },
+        e13: {
+          say: 'Bạn cầm quân đen, bạn có tốt c4, và Trắng đi a4. Bảo vệ bằng c6 sẽ mở đường chéo. Có nước tốt hơn nhiều.',
+        },
+        e14: {
+          say: 'Đi e6. Bạn buông tốt và phát triển quân: Gambit Hậu được nhận xưa nay vẫn được chơi như vậy.',
+          instruction: 'Đi e6',
+          hint: 'Thôi bảo vệ tốt đó. Mở đường cho tượng cánh vua.',
+        },
+        e15: {
+          say: 'Họ lấy lại tốt, thế của bạn lành mạnh, và xe a8 vẫn còn đó. Một tốt trả lại đúng lúc hơn một tốt giữ không đúng lúc.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Bẫy Scotland',
+        summary:
+          'Họ đổi ở c6 quá sớm. Hậu của bạn đánh cùng lúc vào f2 và mã, và bạn ra khỏi đó hơn một tốt với vua của họ kẹt ở giữa.',
+        opening: 'Khai cuộc Scotland',
+        risk: 'Không gì cả',
+        theme: 'Hậu tấn công đôi',
+        caution:
+          'Bẫy này ăn một tốt và lấy đi quyền nhập thành của họ, không phải ăn một quân. Trắng có cách phòng thủ tốt hơn cách trình bày ở đây: cái lợi khiêm tốn, nhưng có thật.',
+        e1: {
+          say: 'Khai cuộc Scotland mở trung tâm rất sớm. Cả hai bên đều có cơ hội, và nó để lại một ô mong manh: f2.',
+        },
+        e2: {
+          say: 'Đáp ở trung tâm.',
+          instruction: 'Đi e5',
+        },
+        e3: {
+          say: 'Bảo vệ tốt của bạn.',
+          instruction: 'Đi mã đến c6',
+        },
+        e4: {
+          say: 'Họ đẩy d4, khai cuộc Scotland. Bắt đi.',
+          instruction: 'Bắt ở d4 bằng tốt e',
+        },
+        e5: {
+          say: 'Họ bắt lại bằng mã. Tượng c5: nó ra quân và nhắm vào f2, ô yếu nhất trong trại của họ.',
+          instruction: 'Đi tượng đến c5',
+        },
+        e6: {
+          say: 'Và đây là sai lầm: họ đổi ở c6. Trông vô hại, nhưng nó bỏ quên việc phòng thủ f2 và để lại một mã không ai bảo vệ.',
+        },
+        e7: {
+          say: 'Hậu f6. Nó tấn công f2 và mã c6 trong một nước.',
+          instruction: 'Đi hậu đến f6',
+          hint: 'Hậu ra f6: nhìn cột f và hàng sáu.',
+        },
+        e8: {
+          say: 'Họ bảo vệ f2 bằng hậu ở d2. Mã c6 giờ hoàn toàn không được bảo vệ, nhưng có thứ tốt hơn là bắt nó.',
+        },
+        e9: {
+          say: 'Bắt ở f2 kèm chiếu. Bạn cho đi hậu, và bạn biết mình lấy lại được gì.',
+          instruction: 'Bắt ở f2 bằng hậu, chiếu',
+          hint: 'Hãy đếm những quân sắp mất trước khi đánh giá nước này.',
+        },
+        e10: {
+          say: 'Họ bắt lại. Tượng f2, lại chiếu, và lần này bạn bắt hậu của họ.',
+          instruction: 'Bắt ở f2 bằng tượng',
+        },
+        e11: {
+          say: 'Vua bắt lại. Và giờ bạn lấy lại mã ở c6.',
+          instruction: 'Bắt ở c6 bằng tốt d',
+        },
+        e12: {
+          say: 'Cộng lại: hơn một tốt, vua của họ ở giữa và không bao giờ nhập thành được nữa. Ít mà cũng nhiều: ở trình độ này, một vua không nhập thành thường tự thua.',
+        },
+        e13: {
+          say: 'Bạn cầm quân trắng, mã ở d4, tượng đen ở c5. Đổi ở c6 là biếu một tốt. Hãy phát triển quân thay vì thế.',
+        },
+        e14: {
+          say: 'Tượng e3. Bạn bảo vệ mã d4, gián tiếp củng cố f2, và đề nghị đổi con tượng làm phiền bạn.',
+          instruction: 'Đi tượng đến e3',
+          hint: 'Phát triển tượng cánh hậu đồng thời đỡ mã d4.',
+        },
+        e15: {
+          say: 'Hậu đen đến f6, nhưng f2 được giữ và không quân nào bị treo. Hãy nhớ: nước đổi quân để “đơn giản hóa” thường là món quà về nhịp; hãy kiểm tra xem nó thôi bảo vệ cái gì.',
+        },
+      },
+    },
+    repertoire: {
+      title: 'Hiểu các khai cuộc',
+      description:
+        'Sáu khai cuộc bạn gặp nhiều nhất, giải thích bằng ý tưởng chứ không bằng biến. Mục tiêu: biết phải làm gì ở nước 8, ngay cả khi đối thủ đi khác sách.',
+      italienne: {
+        title: 'Khai cuộc Ý',
+        summary: 'Cổ nhất, tự nhiên nhất. Mọi quân hướng về trung tâm, không đi vòng.',
+        e1: {
+          say: 'Khai cuộc Ý là cách phát triển thẳng nhất. Tốt ở trung tâm, mã, tượng. Ba nước, ba nguyên tắc được tôn trọng.',
+        },
+        e2: {
+          say: 'Bắt đầu với tốt vua.',
+          instruction: 'Đi e4',
+        },
+        e3: {
+          say: 'Mã f3. Nó tấn công tốt e5 và để mắt đến trung tâm.',
+          instruction: 'Đi mã đến f3',
+        },
+        e4: {
+          say: 'Và giờ là nước đi đặt tên cho khai cuộc: tượng c4. Nó nhắm vào f7, ô yếu nhất của phe Đen chừng nào vua chưa nhập thành.',
+          instruction: 'Đi tượng đến c4',
+          hint: 'Tượng ở f1 đi ra theo đường chéo đến c4.',
+        },
+        e5: {
+          say: 'Đây là thế cờ điển hình. Cả hai bên có một tốt ở trung tâm, một mã và một tượng đã ra. Đó là Giuoco Piano, “ván cờ êm đềm”.',
+        },
+        e6: {
+          say: 'Ý tưởng của Trắng từ đây: nhập thành, đi c3 và d4 để dựng một trung tâm tốt lớn. Ý tưởng của Đen: điều tương tự soi gương, với c6 và d5.',
+        },
+        e7: {
+          say: 'Cái bẫy cần biết: đừng bao giờ đi hậu đến h5 với hy vọng chiếu hết nhanh. Đen đỡ và vừa đuổi hậu vừa phát triển. Bạn mất ba nhịp, họ được ba nhịp.',
+        },
+      },
+      espagnole: {
+        title: 'Khai cuộc Tây Ban Nha',
+        summary: 'Khai cuộc được chơi nhiều nhất ở trình độ cao nhất suốt một trăm năm mươi năm.',
+        e1: {
+          say: 'Khởi đầu giống khai cuộc Ý, nhưng tượng đến b5 thay vì c4. Thay đổi nhỏ đó biến đổi cả ván cờ.',
+        },
+        e2: {
+          say: 'Đi tượng đến b5. Nó tấn công mã c6, quân bảo vệ tốt e5.',
+          instruction: 'Đi tượng đến b5',
+        },
+        e3: {
+          say: 'Đen hầu như luôn đáp a6 để đuổi tượng. Đó là nước Morphy, và là một câu hỏi: tượng bắt, hay lùi?',
+        },
+        e4: {
+          say: 'Bắt ở c6 làm Đen có tốt chồng nhưng được cặp tượng: đó là biến Đổi quân, dễ chơi và đơn giản. Lùi về a4 giữ sự căng thẳng: đó là biến chính, và mọi nhà vô địch thế giới đều từng chơi.',
+        },
+        e5: {
+          say: 'Ý sâu xa của khai cuộc Tây Ban Nha: mối đe dọa vào c6 không tức thời, vì bắt ngay tốt e5 thì sẽ bị lấy lại ở d4. Đó là áp lực **dài hạn** làm Đen khó chịu suốt hai mươi nước.',
+        },
+        e6: {
+          say: 'Trên hết hãy nhớ điều này: trong khai cuộc Tây Ban Nha, Trắng chơi chậm. c3, d3, Nbd2, Nf1, Ng3: mã đi vòng quanh bàn cờ để tham gia tấn công. Đó gọi là cách chuyển quân kiểu Tây Ban Nha.',
+        },
+      },
+      sicilienne: {
+        title: 'Phòng thủ Sicilia',
+        summary: 'Câu trả lời hiếu chiến nhất cho 1.e4. Mất cân bằng ngay từ nước đầu.',
+        e1: {
+          say: 'Trước 1.e4, Sicilia đáp c5. Không phải e5, vốn cho một ván đối xứng, mà là c5, tạo ngay sự mất cân bằng.',
+        },
+        e2: {
+          say: 'Hãy đi c5. Một nước này mở cửa cho hàng nghìn biến, nhưng ý tưởng phía sau luôn là một.',
+          instruction: 'Đi tốt đến c5',
+        },
+        e3: {
+          say: 'Vì sao c5 chứ không phải e5? Vì tốt c tấn công d4 mà không chặn đường chéo của tượng đen, và nhất là vì sau khi đổi ở d4, Đen có hai tốt trung tâm chống một.',
+        },
+        e4: {
+          say: 'Sau d4 cxd4, Trắng bắt lại bằng mã. Nhìn cấu trúc: Đen đã đổi một tốt cánh lấy một tốt trung tâm. Đó là cái lợi nhỏ nhưng lâu bền.',
+        },
+        e5: {
+          say: 'Đổi lại, Trắng dẫn trước về phát triển và có cột d mở. Sicilia là một cuộc đánh cược: lợi về cấu trúc đổi lấy thời gian.',
+        },
+        e6: {
+          say: 'Trắng thường tấn công cánh vua, Đen ở cánh hậu dọc cột c. Hai cuộc đua song song, vì thế những ván này rất sắc.',
+        },
+        e7: {
+          say: 'Nếu bạn mới bắt đầu, chỉ cần nhớ: đi c5, d6, Nf6, Nc6, e6, rồi Be7 và nhập thành. Đó là đội hình Scheveningen, và nó trụ được trước mọi thứ.',
+        },
+      },
+      francaise: {
+        title: 'Phòng thủ Pháp',
+        summary: 'Vững như đá, với một khuyết điểm duy nhất, và một kế hoạch để chữa nó.',
+        e1: {
+          say: 'Phòng thủ Pháp đáp e6 trước 1.e4. Một nước khiêm tốn, chuẩn bị d5 để tranh trung tâm ngay.',
+        },
+        e2: {
+          say: 'Hãy đi e6. Một nước lặng lẽ, nhưng chuẩn bị câu trả lời thật sự ở nước sau.',
+          instruction: 'Đi tốt đến e6',
+        },
+        e3: {
+          say: 'Và giờ là d5, nước đi thật sự của phòng thủ Pháp: Đen tấn công trực diện trung tâm của Trắng.',
+          instruction: 'Đi tốt đến d5',
+        },
+        e4: {
+          say: 'Cấu trúc rất vững: hai tốt bảo vệ lẫn nhau. Nhưng nó có một khuyết điểm nổi tiếng: tượng ô sáng bị nhốt sau chính các tốt e6 và d5 của mình.',
+        },
+        e5: {
+          say: 'Người ta gọi nó là “tượng Pháp xấu”. Toàn bộ kế hoạch của Đen là tìm lối ra cho nó: hoặc b6 rồi Ba6, hoặc đẩy f6 để mở đường chéo.',
+        },
+        e6: {
+          say: 'Kế hoạch khác của Đen, lần nào cũng dùng: tấn công chân chuỗi tốt trắng bằng c5. Trong phòng thủ Pháp, c5 sớm muộn gì cũng xuất hiện gần như mọi lần.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Gambit Hậu',
+        summary: 'Một tốt đem cho mà thật ra không cho. Khai cuộc vững chắc nhất sau 1.d4.',
+        e1: {
+          say: 'Sau 1.d4 d5, Trắng đi c4. Người ta gọi là gambit, nhưng dùng từ hơi thoáng: tốt không thật sự được cho đi.',
+        },
+        e2: {
+          say: 'Hãy đi c4, tấn công tốt d5 từ bên cạnh. Đó là Gambit Hậu.',
+          instruction: 'Đi tốt đến c4',
+        },
+        e3: {
+          say: 'Nếu Đen bắt ở c4, Trắng lấy lại tốt dễ dàng bằng e3 rồi Bxc4. Trong lúc đó họ đã chiếm trung tâm. Vậy bắt không phải là được một tốt, mà là nhường trung tâm.',
+        },
+        e4: {
+          say: 'Câu hỏi thật sự cho Đen là: bảo vệ d5 thế nào? Với e6, đó là Gambit Hậu bị từ chối, vững nhưng nhốt tượng. Với c6, đó là Slav, giữ cho tượng tự do.',
+        },
+        e5: {
+          say: 'Kế hoạch của Trắng trong mọi biến này đều giống nhau: Nc3, Nf3, Bg5 để ghim, e3, Bd3, nhập thành, rồi đẩy e4 đúng lúc để mở trung tâm.',
+        },
+        e6: {
+          say: 'Nhớ nguyên tắc chung của 1.d4: những ván này chậm hơn các ván 1.e4. Bạn chuyển quân, cải thiện vị trí quân, và lợi thế được xây trong hai mươi nước thay vì mười.',
+        },
+      },
+      'est-indienne': {
+        title: 'Phòng thủ Ấn Độ cánh vua',
+        summary: 'Để đối thủ chiếm trung tâm… rồi phá nó tốt hơn về sau.',
+        e1: {
+          say: 'Phòng thủ Ấn Độ cánh vua đảo ngược mọi điều ta đã học: Đen cố ý để Trắng chiếm trọn trung tâm.',
+        },
+        e2: {
+          say: 'Mã f6 trước.',
+          instruction: 'Đi mã đến f6',
+        },
+        e3: {
+          say: 'Rồi g6, để chuẩn bị fianchetto cho tượng.',
+          instruction: 'Đi tốt đến g6',
+        },
+        e4: {
+          say: 'Và tượng đến g7. Nó quét đường chéo dài, thẳng vào trung tâm và cánh hậu của Trắng.',
+          instruction: 'Đi tượng đến g7',
+        },
+        e5: {
+          say: 'Ý tưởng là vậy: tượng g7 và mã f6 gây áp lực lên trung tâm trắng từ xa. Đen không chiếm nó, họ nhắm vào nó.',
+        },
+        e6: {
+          say: 'Kế hoạch kinh điển của Đen: nhập thành, đi d6, rồi e5 để đánh vào trung tâm. Nếu Trắng đóng lại bằng d5, Đen tung f5, f4, g5 và tấn công vua. Đó là những ván dữ dội bậc nhất trong cờ vua.',
+        },
+        e7: {
+          say: 'Cẩn thận: đây là khai cuộc khó. Nó đòi hỏi bạn chờ trong khi đối thủ xây dựng, mà không hoảng. Chỉ nên chơi khi bạn đã quen với các thế đóng.',
+        },
+      },
+    },
+    ouverture: {
+      title: 'Khai cuộc cho tốt',
+      description:
+        'Ba nguyên tắc là đủ để chơi đàng hoàng mười nước đầu của mọi ván cờ, không cần học thuộc một biến nào.',
+      'principes-ouverture': {
+        title: 'Ba nguyên tắc',
+        summary: 'Trung tâm, phát triển quân, an toàn cho vua. Mọi thứ khác đều từ đó mà ra.',
+        e1: {
+          say: 'Khai cuộc có ba mục tiêu, và chỉ ba. Chiếm trung tâm. Đưa quân ra. Giữ vua an toàn. Nếu mười nước đầu của bạn phục vụ ba điều đó, bạn đang chơi tốt.',
+        },
+        e2: {
+          say: 'Nguyên tắc thứ nhất: trung tâm. Tiến một tốt trung tâm hai ô. Hãy đi e4.',
+          instruction: 'Đi tốt đến e4',
+          hint: 'Tốt e2 tiến hai ô.',
+        },
+        e3: {
+          say: 'Tuyệt vời. Tốt này kiểm soát d5 và f5, và mở đường chéo cho tượng lẫn hậu của bạn. Một nước, ba cái lợi.',
+        },
+        e4: {
+          say: 'Nguyên tắc thứ hai: phát triển quân. Đưa một quân nhẹ ra phía trung tâm. Mã đến f3 là nước tự nhiên nhất: nó đã tấn công tốt e5.',
+          instruction: 'Đi mã đến f3',
+          hint: 'Mã ở g1 nhảy đến f3.',
+        },
+        e5: {
+          say: 'Tiếp tục: đưa tượng ra. Ở c4 nó nhắm vào f7, điểm yếu nhất của phe Đen lúc đầu ván.',
+          instruction: 'Đi tượng đến c4',
+          hint: 'Tượng ở f1 đi ra theo đường chéo.',
+        },
+        e6: {
+          say: 'Nguyên tắc thứ ba: an toàn. Hai quân cánh vua của bạn đã ra, vậy bạn nhập thành được. Làm ngay đi.',
+          instruction: 'Nhập thành ngắn',
+          hint: 'Cầm vua và đặt vào g1.',
+        },
+        e7: {
+          say: 'Trong bốn nước, bạn có một tốt ở trung tâm, hai quân đã phát triển và vua an toàn. Đó là một khai cuộc hoàn hảo, mà bạn chẳng phải học thuộc gì.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Bốn lỗi kinh điển',
+        summary: 'Điều người mới nào cũng làm, và vì sao nó đắt đến thế.',
+        e1: {
+          say: 'Lỗi thứ nhất: đưa hậu ra quá sớm. Rất hấp dẫn vì nó mạnh. Xem điều gì xảy ra nhé.',
+        },
+        e2: {
+          say: 'Trắng đi hậu đến h5. Nó dọa chiếu hết ở f7, nhưng Đen đỡ dễ dàng, rồi vừa đuổi hậu vừa phát triển quân và được lợi thời gian.',
+        },
+        e3: {
+          say: 'Đen đưa mã ra trong khi phòng thủ. Họ phát triển, Trắng thì không. Mỗi nước đuổi hậu cho Đen lợi một nhịp.',
+        },
+        e4: {
+          say: 'Lỗi thứ hai: đi một quân hai lần trong khai cuộc. Mỗi nước nên đưa ra một quân **mới**. Có tám quân cần phát triển mà chỉ có khoảng mười nước để làm.',
+        },
+        e5: {
+          say: 'Lỗi thứ ba: những nước tốt vô ích ở cánh. a3 và h3 không phát triển gì, không chiếm trung tâm, và làm thế cờ yếu đi một chút. Phí mất hai nước.',
+        },
+        e6: {
+          say: 'Lỗi thứ tư: di chuyển vua. Nó không chỉ ở lại trung tâm mà còn mất hẳn quyền nhập thành. Ván cờ sẽ rất khó chịu.',
+        },
+        e7: {
+          say: 'Chỉ cần nhớ: mỗi nước một quân mới, hướng về trung tâm, và nhập thành trước nước thứ mười. Riêng điều đó giúp bạn tránh tám mươi phần trăm khai cuộc tồi.',
+        },
       },
     },
     milieu: {
+      title: 'Trung cuộc',
+      description: 'Quân đã ra, vua đã an toàn… rồi sao nữa? Cách tìm một kế hoạch thay vì đi bừa.',
       'colonnes-ouvertes': {
         title: 'Cột mở',
+        summary: 'Một cột không có tốt là đường cao tốc. Nó thuộc về các xe.',
+        e1: {
+          say: 'Cột mở là cột không có tốt nào, cả trắng lẫn đen. Ở đây cột d vừa mở: đó là đường vào trại đối phương.',
+        },
+        e2: {
+          say: 'Hãy đặt xe lên đó. Ở trung cuộc cũng như tàn cuộc, xe trên cột mở đáng giá hơn nhiều so với xe bị nhốt sau các tốt của mình.',
+          instruction: 'Đi một xe đến d1',
+          hint: 'Đưa một xe của bạn đến d1, sau lưng hậu.',
+        },
+        e3: {
+          say: 'Nguyên tắc còn đi xa hơn: hai xe chồng trên cùng một cột mở gần như không thể cản. Và xe đến được hàng bảy sẽ ngốn sạch các tốt ở đó.',
+        },
+        e4: {
+          say: 'Khi không có cột nào mở, hãy tìm một cột **nửa mở**: không có tốt của bạn, nhưng có tốt đối phương. Tốt đó trở thành mục tiêu cố định.',
+        },
       },
       'avant-poste': {
         title: 'Tiền đồn',
+        summary: 'Một ô ở phía trước nơi không ai đuổi được mã của bạn. Giấc mơ của mọi quân.',
+        e1: {
+          say: 'Tiền đồn là một ô phía trước trong trại đối phương, được một tốt của bạn bảo vệ, và không tốt đối phương nào còn tấn công được.',
+        },
+        e2: {
+          say: 'Ở đây mã e5 đứng trên tiền đồn: không tốt đen nào đuổi được nó, vì các tốt d và f của Đen đã đi qua hoặc không còn. Nó sẽ ở đó suốt ván.',
+        },
+        e3: {
+          say: 'Một mã trên tiền đồn giữa lòng trại đối phương thường đáng giá bằng một xe. Hãy luôn tìm những ô này: chúng xuất hiện ngay khi đối thủ đẩy tốt.',
+        },
+      },
+      'securite-roi': {
+        title: 'An toàn của vua',
+        summary: 'Ba tốt còn nguyên trước mặt nó, nếu không đòn tấn công sẽ đến.',
+        e1: {
+          say: 'Một vua đã nhập thành với ba tốt còn nguyên trước mặt rất khó bị tấn công. Đó là đội hình cần giữ.',
+        },
+        e2: {
+          say: 'Mỗi tốt tiến lên trước mặt vua để lại một điểm yếu vĩnh viễn. Ở đây g6 đã làm yếu các ô f6 và h6, và nhất là đường chéo dài.',
+        },
+        e3: {
+          say: 'Quy tắc đơn giản: chỉ tiến các tốt trước vua khi bị buộc, hoặc để mở cửa thoát. Mỗi lần đẩy là một cánh cửa bạn mở ra.',
+        },
+        e4: {
+          say: 'Và điều ngược lại: khi tấn công một vua, hãy đếm quân phòng thủ của nó. Nếu quân tấn công của bạn nhiều hơn quân phòng thủ quanh nó, hãy tấn công. Nếu không, trước hết hãy cải thiện vị trí quân mình.',
+        },
       },
     },
     finale: {
+      title: 'Tàn cuộc',
+      description:
+        'Ít quân, nhiều chính xác. Những ván cân bằng được quyết định ở đây, và phần lớn người chơi câu lạc bộ chưa từng học gì về nó.',
       'roi-actif': {
         title: 'Vua trở thành quân chiến đấu',
+        summary: 'Suốt ván nó ẩn nấp. Đến tàn cuộc, nó ra mặt trận.',
+        e1: {
+          say: 'Khi hậu còn trên bàn cờ, vua phải trốn. Ngay khi hậu biến mất, mọi thứ thay đổi: vua trở thành quân tấn công, mạnh gần bằng mã.',
+        },
+        e2: {
+          say: 'Ở tàn cuộc, phản xạ đầu tiên luôn giống nhau: đưa vua vào trung tâm. Vua ở trung tâm đến được cả hai cánh; vua trong góc luôn đến muộn.',
+        },
+        e3: {
+          say: 'Đưa vua của bạn đi về phía trung tâm.',
+          instruction: 'Tiến vua',
+          hint: 'Vua bước một ô về phía trung tâm.',
+        },
+        e4: {
+          say: 'Người quên đưa vua vào cuộc ở tàn cuộc sẽ thua những thế hoàn toàn giữ được. Có lẽ đó là lỗi đắt giá nhất từ mức 1200 Elo trở lên.',
+        },
       },
       opposition: {
         title: 'Đối vua',
+        summary: 'Cuộc đấu giữa hai vua quyết định mọi tàn cuộc tốt.',
+        e1: {
+          say: 'Hai vua đối diện, cách nhau một ô: đó là đối vua. Và nghịch lý là: ai **phải** đi thì mất thế đối vua, vì buộc phải nhường đường.',
+        },
+        e2: {
+          say: 'Ở đây đến lượt Trắng, vậy Đen nắm thế đối vua. Vua trắng sẽ phải tránh sang bên, và vua đen tiến lên.',
+        },
+        e3: {
+          say: 'Vì thế nó mang tính quyết định. Vua và tốt chống vua: nếu vua phòng thủ giữ được thế đối vua trước tốt, ván cờ hòa. Nếu mất, tốt đi qua.',
+        },
+        e4: {
+          say: 'Kỹ thuật để thắng: đưa **vua** lên trước tốt. Vua mở đường, tốt theo sau. Đẩy tốt trước là lỗi kinh điển biến chiến thắng thành hòa.',
+        },
+        e5: {
+          say: 'Nhớ công thức: trong tàn cuộc tốt, vua đi trước. Luôn luôn.',
+        },
       },
       'regle-du-carre': {
         title: 'Quy tắc hình vuông',
+        summary: 'Một cái nhìn là biết vua có đuổi kịp tốt hay không.',
+        e1: {
+          say: 'Tốt của bạn ở a2 muốn phong cấp. Vua đen ở h4 thì ở xa. Nó có đuổi kịp không? Có một mẹo để trả lời trong một giây, không cần đếm.',
+        },
+        e2: {
+          say: 'Vẽ một hình vuông có cạnh đi từ tốt đến ô phong cấp. Ở đây từ a2 đến a8: sáu ô. Vậy hình vuông là sáu nhân sáu, từ a2 đến f8.',
+        },
+        e3: {
+          say: 'Quy tắc: nếu vua đối phương ở **trong** hình vuông đó, hoặc bước vào được, nó đuổi kịp tốt. Nếu nó ở ngoài và đến lượt bạn, tốt đi qua.',
+        },
+        e4: {
+          say: 'Ở đây vua đen ở h4, ngoài hình vuông. Nếu bạn đẩy tốt, nó sẽ không bao giờ đuổi kịp. Một quy tắc hình học, không cần tính.',
+        },
+        e5: {
+          say: 'Cẩn thận: hình vuông nhỏ lại sau mỗi lần đẩy tốt, nhưng tốt xuất phát từ hàng hai có thể tiến hai ô, nên khi đó phải tính hình vuông từ hàng ba.',
+        },
       },
       'pion-passe': {
         title: 'Tốt thông',
+        summary: 'Không tốt đối phương nào cản được nó nữa. Ở tàn cuộc nó quý như vàng.',
+        e1: {
+          say: 'Tốt thông là tốt mà không tốt đối phương nào còn cản được: không trên cột của nó, cũng không trên các cột bên cạnh. Nó chỉ còn việc chạy.',
+        },
+        e2: {
+          say: 'Ở tàn cuộc, một tốt thông buộc đối thủ phải dành một quân để canh nó. Đó là lợi thế rất lớn, dù nó không bao giờ phong cấp.',
+        },
+        e3: {
+          say: 'Tốt hơn nữa: tốt thông **được bảo vệ**, có một tốt khác chống đỡ. Đối thủ không bắt được nó, cũng không chặn nó lâu dài bằng vua được.',
+        },
+        e4: {
+          say: 'Và quy tắc Tarrasch, nhất định phải nhớ: chỗ của xe là **phía sau** tốt thông. Sau tốt của bạn để đẩy nó, sau tốt của đối thủ để giữ nó lại.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Tàn cuộc xe',
+        summary: 'Philidor để giữ hòa, Lucena để thắng. Hai thế cờ phải thuộc lòng.',
+        e1: {
+          say: 'Gần một nửa số tàn cuộc là tàn cuộc xe, và hai thế cờ cho bạn phần cốt lõi. Đây là thế thứ nhất, thế Philidor. Bạn phòng thủ với quân đen, kém một tốt. Vua của bạn đứng trước tốt. Xe của bạn giữ hàng ba tính từ phía bạn, ở đây là hàng sáu: vua trắng không tiến lên được.',
+        },
+        e2: {
+          say: 'Trắng chỉ có một cách tiến triển: đẩy tốt. Nhưng giờ vua của họ không còn chỗ nấp phía trước. Đó là tín hiệu: xe của bạn rời hàng sáu và lùi tận cùng để chiếu từ phía sau.',
+          instruction: 'Lùi xe về tận cùng',
+          hint: 'Xe đi xuống theo cột b, càng xa vua trắng càng tốt: đến b1.',
+        },
+        e3: {
+          say: 'Vua trắng đến gần và dọa chiếu hết ở a8. Đừng hoảng: chiếu từ phía sau.',
+          instruction: 'Chiếu trên cột f',
+          hint: 'Xe trượt theo hàng một từ b1 đến f1: chiếu vua trắng.',
+        },
+        e4: {
+          say: 'Và cứ tiếp tục: chiếu, chiếu, chiếu. Vua trắng không có chỗ nấp, tốt giờ ở phía trước nên không che được nữa. Nếu nó đi xa để tránh chiếu, tốt sẽ mất. Hòa. Nhớ nhé: xe ở hàng sáu khi tốt chưa đến đó, rồi lùi tận cùng ngay khi nó đến.',
+        },
+        e5: {
+          say: 'Thế thứ hai, thế Lucena. Lần này bạn tấn công với quân trắng. Tốt còn một bước là phong cấp, vua đứng trước nó. Xe của bạn ngăn vua đen vượt cột f. Vấn đề: vua của bạn bị nhốt. Nếu nó bước ra, xe đen sẽ chiếu liên tục.',
+        },
+        e6: {
+          say: 'Lời giải gọi là bắc cầu. Trước khi vua bước ra, đưa xe lên hàng bốn. Sau này nó sẽ là chỗ nấp.',
+          instruction: 'Đưa xe lên f4',
+          hint: 'Xe đi từ f1 đến f4, vẫn ở trên cột f.',
+        },
+        e7: {
+          say: 'Giờ vua bước ra.',
+          instruction: 'Đưa vua ra e7',
+          hint: 'Vua đến e7, cạnh tốt của mình, và tốt vẫn được bảo vệ.',
+        },
+        e8: {
+          say: 'Chiếu. Vua của bạn đi zích zắc xuống phía xe mình, không bao giờ rời tốt.',
+          instruction: 'Đi vua đến d6',
+          hint: 'Ở d6, vua vẫn giữ tốt d7.',
+        },
+        e9: {
+          say: 'Lại chiếu. Zích zắc tiếp tục.',
+          instruction: 'Đi vua đến e6',
+          hint: 'Ở e6, vua vẫn giữ tốt d7.',
+        },
+        e10: {
+          say: 'Một lần nữa. Chỉ còn một bước.',
+          instruction: 'Đi vua đến d5',
+          hint: 'Vua đến d5. Ngay phía sau, ô d4 nằm trên hàng của xe bạn.',
+        },
+        e11: {
+          say: 'Vì thế xe đã chờ ở hàng bốn. Hãy đặt nó chắn đường: đó là cây cầu. Được vua bảo vệ, nó chặn đứng các nước chiếu.',
+          instruction: 'Đặt xe chắn ở d4',
+          hint: 'Xe trượt từ f4 đến d4, giữa vua bạn và xe đen.',
+        },
+        e12: {
+          say: 'Không còn nước chiếu nào: tốt phong cấp. Hãy nhớ hai động tác. Phòng thủ, Philidor: xe ở hàng sáu, rồi lùi tận cùng ngay khi tốt tiến. Tấn công, Lucena: xe lên hàng bốn, rồi vua bước ra, và xe bắc cầu.',
+        },
       },
     },
     tactique: {
+      title: 'Chiến thuật',
+      description:
+        'Những mô típ giúp ăn quân. Đây là chương giúp người chơi dưới 1500 tiến bộ nhiều nhất: phần lớn các ván thua vì một trong sáu điều này.',
+      'piece-en-prise': {
+        title: 'Quân treo',
+        summary: 'Nguyên nhân số một khiến người ta thua. Chỉ cần một phản xạ hai giây.',
+        e1: {
+          say: 'Quân treo là quân bị tấn công mà không ai bảo vệ. Ở đây, tốt đen e5 bị mã tấn công, và không quân đen nào giữ nó.',
+        },
+        e2: {
+          say: 'Bắt đi. Miễn phí đấy.',
+          instruction: 'Bắt tốt ở e5',
+          hint: 'Mã nhảy từ f3 đến e5.',
+        },
+        e3: {
+          say: 'Đó là phản xạ cần tập. Trước **mỗi** nước, hãy tự hỏi hai câu. Một: đối thủ đang tấn công gì? Hai: họ bỏ quân nào không được bảo vệ?',
+        },
+        e4: {
+          say: 'Dù vậy hãy cẩn thận: ở đây Đen đã bảo vệ tốt bằng mã c6. Bắt lúc này chỉ là đổi quân, không phải món quà. Quân bị tấn công **nhưng được bảo vệ** thì không phải quân treo.',
+        },
+      },
+      fourchette: {
+        title: 'Đòn đôi',
+        summary: 'Một quân, hai mục tiêu. Không thể cứu tất cả.',
+        e1: {
+          say: 'Đòn đôi là một quân tấn công hai quân cùng lúc. Mã là nhà vô địch mọi hạng, vì nó nhảy và khó thấy trước.',
+        },
+        e2: {
+          say: 'Nhìn này: nếu mã đến được c7, nó tấn công cùng lúc vua ở e8 và xe ở a8.',
+        },
+        e3: {
+          say: 'Đến lượt bạn. Mã giờ ở b5, cách c7 một bước nhảy. Đặt nó vào ô đó và xem chuyện gì xảy ra với Đen.',
+          instruction: 'Đi mã đến c7',
+          hint: 'Từ b5 mã nhảy đến c7: chiếu vua, và đánh vào xe cùng lúc.',
+        },
+        e4: {
+          say: 'Vua đen buộc phải đáp lại nước chiếu: không có lựa chọn, và đó là toàn bộ sức mạnh của đòn đôi vào vua. Trong khi tự cứu mình, nó bỏ xe. Bắt xe đi.',
+          instruction: 'Bắt xe ở a8',
+          hint: 'Mã ở c7 đi ăn xe ở a8.',
+        },
+        e5: {
+          say: 'Còn đây là tình huống kia: đòn đôi mà bạn **phải chịu**. Mã đen c6 cách e5 và d4 một bước nhảy. Mỗi khi mã đối phương đến gần, hãy tìm những ô mà từ đó nó chạm được hai quân của bạn.',
+        },
+        e6: {
+          say: 'Đòn đôi lợi nhất là đòn đánh vào vua: đối thủ **buộc phải** đáp nước chiếu, và quân kia mất. Người ta gọi đó là đòn đôi vào vua.',
+        },
+      },
       clouage: {
         title: 'Ghim quân',
+        summary: 'Một quân kẹt trước quân quý hơn thì không đi được nữa.',
+        e1: {
+          say: 'Ghim. Một quân kẹt trước quân quý hơn: nếu nó đi, quân kia sẽ mất.',
+        },
+        e2: {
+          say: 'Đi tượng đến g5. Nó nhắm vào mã f6, và ngay sau mã đó là hậu đen ở d8.',
+          instruction: 'Đi tượng đến g5',
+          hint: 'Tượng ở c1 đi lên theo đường chéo: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Đó là ghim. Mã f6 không đi được nữa nếu không muốn dâng hậu. Nó thành mục tiêu bất động: bạn tấn công bao nhiêu lần tùy ý, nó không thoát.',
+        },
+        e4: {
+          say: 'Có hai loại ghim. Ghim **tương đối**, như mã trước hậu: quân vẫn được phép đi, nhưng giá rất đắt.',
+        },
+        e5: {
+          say: 'Và ghim **tuyệt đối**: khi phía sau là vua. Khi đó quân hoàn toàn không được đi, vì như thế là phạm luật. Ở đây mã c3 bị hậu đen b4 ghim.',
+        },
+        e6: {
+          say: 'Phản xạ cần có: khi quân đối phương bị ghim, hãy tấn công nó thêm lần nữa. Nó không chạy được, và cuối cùng sẽ mất.',
+        },
+      },
+      enfilade: {
+        title: 'Xiên',
+        summary: 'Ghim theo chiều ngược lại: quân quý ở phía trước, và nó phải đi.',
+        e1: {
+          say: 'Xiên là ghim đảo ngược: quân quý ở trước, quân kém giá trị hơn ở sau. Bạn tấn công quân trước, nó phải tránh, và bạn bắt quân sau.',
+        },
+        e2: {
+          say: 'Ở đây vua đen ở e8 và xe đen ở d8, cùng một hàng. Một xe trắng đến hàng đó sẽ chiếu vua… và để mắt đến xe phía sau.',
+        },
+        e3: {
+          say: 'Trên một đường thẳng cũng vậy. Xe trắng a1 nhắm xe đen d1, nhưng đứng sau lại là vua trắng. Đây là điều không bao giờ được để xảy ra.',
+        },
+        e4: {
+          say: 'Trong thực tế, hãy tìm đòn xiên mỗi khi hai quân đối phương thẳng hàng: cùng hàng, cùng cột, cùng đường chéo. Hãy tập thói quen kiểm tra điều đó ở mỗi nước.',
+        },
       },
       decouverte: {
         title: 'Tấn công mở',
+        summary: 'Một quân tránh sang bên và để lộ quân khác. Hai mối đe dọa trong một nước.',
+        e1: {
+          say: 'Nhìn sự thẳng hàng này: xe trắng ở e1, mã ở e5, và vua đen ở e8. Cả ba trên cột e.',
+        },
+        e2: {
+          say: 'Mã chắn đường của xe. Nhưng nếu nó tránh ra, xe chiếu ngay lập tức. Còn mã đi đâu tùy thích: nó có thể đi bắt gì đó trong khi đối thủ lo nước chiếu.',
+        },
+        e3: {
+          say: 'Đưa mã đến c6: nó tạo nước chiếu mở, đồng thời tấn công từ ô mới.',
+          instruction: 'Đi mã đến c6',
+          hint: 'Nước mã nào cũng mở cột. Hãy chọn một nước.',
+        },
+        e4: {
+          say: 'Đó là chiến thuật có lợi nhất trong cờ, vì đối thủ chỉ đáp được một mối đe dọa mỗi lần, và chiếu luôn đứng trước.',
+        },
+        e5: {
+          say: 'Đỉnh cao là chiếu đôi: mã chiếu **và** mở đường cho xe chiếu. Khi đó không cách phòng thủ nào được. Không bắt, không chắn: vua phải đi, chỉ thế thôi.',
+        },
       },
       'elimination-defenseur': {
         title: 'Loại bỏ quân bảo vệ',
+        summary: 'Một quân được bảo vệ kỹ? Hãy bắt đầu bằng việc loại quân canh.',
+        e1: {
+          say: 'Tốt e5 được mã c6 bảo vệ. Vậy bạn không thể cứ thế mà bắt. Nhưng nếu mã đó biến mất thì sao?',
+        },
+        e2: {
+          say: 'Toàn bộ ý tưởng là vậy: thay vì tấn công mục tiêu, bạn nhắm vào quân bảo vệ nó. Khi quân canh đi rồi, mục tiêu tự rơi.',
+        },
+        e3: {
+          say: 'Vì thế khai cuộc Tây Ban Nha bắt đầu bằng tượng đến b5: nó tấn công mã c6, quân bảo vệ tốt e5. Một mối đe dọa gián tiếp, và nó định hình cả khai cuộc.',
+        },
+        e4: {
+          say: 'Khi một quân đối phương cản đường, đừng cố đập vào nó. Hãy hỏi: ai bảo vệ nó? Rồi tấn công quân đó.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Chiếu, bắt quân, đe dọa',
+        summary: 'Thói quen ba câu hỏi giúp tìm ra nước thắng. Dùng nó trước mỗi nước.',
+        e1: {
+          say: 'Bạn đã biết các mô típ. Cái khó là thấy chúng trong ván cờ, nơi không ai báo trước. Vì thế có thói quen ba từ: **chiếu**, **bắt quân**, **đe dọa**. Theo đúng thứ tự đó, từ nước cưỡng bức nhất đến ít nhất.',
+        },
+        e2: {
+          say: 'Từ thứ nhất: chiếu. Liệt kê hết, kể cả những nước trông ngớ ngẩn. Hậu của bạn có ba: ở b3, ở d5 và ở d8. Ở d8 nó bị bắt. Ở b3 nó chẳng được gì. Còn ở d5?',
+          instruction: 'Chiếu bằng nước có lợi',
+          hint: 'Ở d5, hậu đánh vào vua g8, và theo đường chéo kia, vào xe a8.',
+        },
+        e3: {
+          say: 'Vua buộc phải tránh. Từ thứ hai: bắt quân. Quân nào bị tấn công mà không được bảo vệ? Xe. Nó là của bạn.',
+          instruction: 'Bắt xe ở a8',
+          hint: 'Hậu đi lên theo đường chéo từ d5 đến a8.',
+        },
+        e4: {
+          say: 'Thế cờ mới. Lặp lại thói quen. Có nước chiếu không? Không. Có nước bắt không? Cũng không. Còn lại từ thứ ba: đe dọa. Tìm nước tấn công hai thứ cùng lúc. Nhìn tượng và mã đen đứng cạnh nhau trên cùng một hàng.',
+        },
+        e5: {
+          say: 'Một tốt bình thường tấn công được cả hai. Tốt nào, và ở đâu?',
+          instruction: 'Dùng tốt tấn công tượng và mã',
+          hint: 'Tốt e4 tiến lên e5: nó đánh vào d6 và f6, và tốt d4 bảo vệ nó.',
+        },
+        e6: {
+          say: 'Mã đã thoát. Tượng không thể thoát cùng lúc. Nó là của bạn.',
+          instruction: 'Bắt tượng ở d6',
+          hint: 'Tốt e5 bắt chéo, ở d6.',
+        },
+        e7: {
+          say: 'Đó là thói quen: chiếu, bắt quân, đe dọa. Của bạn trước, rồi của đối thủ. Lúc đầu thì chậm. Sau vài tuần chỉ mất hai giây, và bạn không còn bỏ sót đòn đôi nào, dù có lợi hay bất lợi cho mình.',
+        },
+      },
+      defendre: {
+        title: 'Phòng thủ',
+        summary: 'Một quân bị tấn công? Bốn cách đáp, thử lần lượt.',
+        e1: {
+          say: 'Đối thủ đang dọa điều gì đó. Bạn có bốn cách đáp: bắt quân tấn công, chắn đường, bỏ chạy, hoặc phản công. Thử theo thứ tự đó. Ở đây mã đen c2 chiếu vua bạn và tấn công xe a1.',
+        },
+        e2: {
+          say: 'Câu hỏi thứ nhất: có bắt được quân tấn công không? Nếu vua chạy, xe sẽ mất. Nhưng hậu của bạn chạm tới mã.',
+          instruction: 'Bắt mã',
+          hint: 'Hậu ở d1 đứng ngay cạnh mã c2.',
+        },
+        e3: {
+          say: 'Cách thứ hai: chắn. Xe đen chiếu bạn dọc hàng một. Bạn không bắt được nó, và vua không có ô nào. Cần đặt một quân ở giữa.',
+          instruction: 'Đặt tượng chắn ở f1',
+          hint: 'Tượng ở d3 lùi về f1. Nếu xe bắt nó, vua bạn bắt xe.',
+        },
+        e4: {
+          say: 'Cách thứ ba: bỏ chạy. Tốt h6 tấn công tượng g5 của bạn. Tốt đáng giá một điểm: bảo vệ tượng là vô ích, đổi rồi bạn vẫn mất hai điểm. Hãy đưa nó đến chỗ an toàn.',
+          instruction: 'Đưa tượng đến chỗ an toàn',
+          hint: 'Lùi tượng, ví dụ về h4 hoặc f4, hoặc đổi nó lấy mã f6. Nhưng đừng đến h6: tốt g7 sẽ bắt nó.',
+        },
+        e5: {
+          say: 'Cách thứ tư, đẹp nhất: phản công. Hậu đen tấn công xe a4 của bạn. Bạn có thể đi xe. Nhưng trước hết hãy tìm một mối đe dọa lớn hơn của họ: một nước chiếu đồng thời tấn công thứ khác.',
+          instruction: 'Phản công bằng nước chiếu',
+          hint: 'Mã nhảy đến f6: chiếu vua, và đánh vào hậu d7.',
+        },
+        e6: {
+          say: 'Vua phải lo nước chiếu. Hậu không kịp bắt xe của bạn. Giờ nó là của bạn.',
+          instruction: 'Bắt hậu ở d7',
+          hint: 'Mã ở f6 nhảy đến d7.',
+        },
+        e7: {
+          say: 'Nhớ thứ tự: bắt, chắn, chạy, phản công. Và trên hết, hãy thấy mối đe dọa trước khi nó xảy ra. Đó là thói quen của bài trước, hướng về phía đối thủ: trước mỗi nước, hãy tự hỏi họ muốn làm gì.',
+        },
+      },
+      sacrifice: {
+        title: 'Thí quân',
+        summary: 'Cho đi quân để được thứ tốt hơn: thời gian, đường mở, một vua trơ trọi.',
+        e1: {
+          say: 'Thí quân là cố ý cho đi quân để được thứ khác: mở một đường, phơi bày vua, lợi ba nhịp phát triển.',
+        },
+        e2: {
+          say: 'Đòn thí kinh điển ở f7: tượng hy sinh để kéo vua đen ra khỏi chỗ trú. Ba điểm đổi một tốt, nhưng vua sẽ phải ra giữa bàn cờ.',
+        },
+        e3: {
+          say: 'Làm sao biết một đòn thí có đúng không? Hãy đếm cái bạn được **bằng số nước**, không phải bằng điểm. Nếu đối thủ mất ba nước để đưa vua về, bạn có ba nước để đưa quân đến.',
+        },
+        e4: {
+          say: 'Quy tắc thận trọng cho người mới: chỉ thí quân khi bạn nhìn được đến cùng. Một đòn thí không giải thích được thì không phải thí quân, mà là mất một quân.',
+        },
       },
     },
   },

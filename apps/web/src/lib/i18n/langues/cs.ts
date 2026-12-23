@@ -4497,53 +4497,2675 @@ export const cs: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Obsaď centrum pěšcem.',
+      pourquoi:
+        'Pěšec v centru zabírá prostor, otevírá linie tvým figurám a dává jim dvakrát víc polí než na okraji šachovnice.',
+      sauf: 'Zahájení, která centrum kontrolují z dálky, jako královská indická nebo sicilská obrana, ho přenechávají záměrně, aby na něj pak udeřila.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Vyváděj jezdce dřív než střelce.',
+      pourquoi:
+        'Ve většině zahájení má jezdec jen jedno dobré pole, střelec tři nebo čtyři. Nejdřív hraj to, co víš, a volbu si nech na později.',
+      sauf: 'Systémy, kde střelec vychází první, jsou postavené právě na tom: londýnský, fianketo.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Netáhni bezdůvodně dvakrát stejnou figurou.',
+      pourquoi:
+        'Každý ztracený tah je darovaný tah. Osm figur v osmi tazích znamená vstoupit do střední hry s celou armádou.',
+      sauf: 'Když soupeřův tah na tu figuru zaútočí a ústup je nejmenší zlo, ustup.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rošuj brzy a na správnou stranu.',
+      pourquoi:
+        'Král v centru je terčem každé otevřené linie. Rošáda jedním tahem schová krále a zapojí věž.',
+      sauf: 'Když už soupeř rošoval na opačnou stranu a závod pěšců běží, může král zůstat v centru, aby nenabízel terč.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Nevyváděj dámu příliš brzy.',
+      pourquoi:
+        'Má cenu devíti bodů: cokoli na ni zaútočí, získá tempo. Dáma vyvedená třetím tahem dalších deset utíká.',
+      sauf: 'Některá zahájení ji vyvádějí hned a počítají s tím, například skandinávská obrana, kde se s plánem usadí na a5.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Netáhni krajními pěšci, dokud nemáš hotový vývin.',
+      pourquoi:
+        'Pěšec, který postoupí, se nevrací a nechává za sebou pole, která už nikdo neubrání.',
+      sauf: 'Jasný zisk času nebo prostoru za tah stojí: h3 proti vazbě, a4 proti soupeřovu rozpínání.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Spoj věže.',
+      pourquoi:
+        'Když mezi nimi nic nezbývá, vývin je hotový: to je znamení, že se dá začít hrát na výhru.',
+      sauf: 'Skoro nic. Je to nejspolehlivější zásada na seznamu.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Nehoň se za matem čtyřmi tahy.',
+      pourquoi:
+        'Ševcovský mat a jeho příbuzní prohrávají s každým, kdo je zná, a ty zůstaneš o tři tempa pozadu ve vývinu.',
+      sauf: 'Znát je ale musíš, aby ses jim ubránil: od toho je kapitola „Maty v zahájení“.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Zlepši svou nejhorší figuru.',
+      pourquoi:
+        'Když tě nenapadá žádný plán, otázka „která moje figura pracuje nejmíň?“ ho pokaždé najde.',
+      sauf: 'Když je po ruce taktika, má přednost: žádný plán nenahradí figuru, která se dala získat.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Věže patří na otevřené sloupce.',
+      pourquoi:
+        'Věž má cenu svých pěti bodů, jen když vidí daleko. Na zavřeném sloupci zírá na vlastního pěšce.',
+      sauf: 'Polootevřený sloupec se slabým soupeřovým pěšcem je lepší než otevřený, který nikam nevede.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Útoč tam, kde máš víc prostoru.',
+      pourquoi:
+        'Prostor se měří postouplými pěšci. Útočit tam, kde je těsno, znamená jít dvěma figurami na čtyři.',
+      sauf: 'Odkrytý soupeřův král ospravedlní útok kdekoli, i jednoho proti třem.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Než zaútočíš na křídle, zajisti centrum.',
+      pourquoi:
+        'Útok na křídle vyvrací tah v centru: linie se otevřou u tvého krále a útok už nestihne dorazit.',
+      sauf: 'Při rošádách na opačné strany běží závod a zásadu nahrazuje počítání temp.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Nevyměňuj, dokud nevíš, co ti zůstane.',
+      pourquoi:
+        'Každá výměna zjednodušuje a zjednodušení pomáhá tomu, kdo má víc materiálu. Když je to soupeř, platíš ty.',
+      sauf: 'Výměna, která odstraní figuru útočící na tvého krále, je skoro vždy dobrá, i když stojíš hůř.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Dvě slabiny jsou víc než jedna.',
+      pourquoi:
+        'Pozice málokdy padne kvůli jedinému slabému místu: vytvoř druhé na opačném konci a obrana nepokryje obě.',
+      sauf: 'Když první slabina stačí k zisku materiálu hned teď, druhou nehledej.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Než zahraješ, podívej se na nejhorší tah, který má soupeř.',
+      pourquoi:
+        'Krátká verze kontrolního seznamu. Prověřit jediný tah, ten nejútočnější, vyloučí skoro všechny hrubky.',
+      sauf: 'Nic. Tahle zásada výjimku nemá.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'S materiálem navíc zjednodušuj.',
+      pourquoi:
+        'Figura navíc na prázdné šachovnici rozhodne partii; stejná figura ve složité pozici se ztratí jedním tahem.',
+      sauf: 'Nezjednodušuj do koncovky, která je ze své podstaty remízová: střelec špatné barvy, izolovaný pěšec na sloupci a nebo h.',
+    },
+    'active-ton-roi': {
+      regle: 'Zapoj krále.',
+      pourquoi: 'Bez dam je král silná a volná figura. Kdo ho nechá vzadu, hraje bez figury.',
+      sauf: 'Dokud jsou na šachovnici dámy nebo dvě věže na každé straně, je král terčem.',
+    },
+    'la-tour-se-place': {
+      regle: 'Věž patří za volného pěšce.',
+      pourquoi:
+        'Zezadu věž získává prostor, jak pěšec postupuje, ať je tvůj, nebo soupeřův. Zepředu je vytlačována.',
+      sauf: 'Na sedmé řadě je věž, která bere pěšce, často lepší než pravidlo.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Vytvoř volného pěšce tam, kde máš převahu.',
+      pourquoi:
+        'Dva pěšci proti jednomu volného pěšce vynutí. Je to nejmechaničtější plán celé koncovky.',
+      sauf: 'Když je tvá převaha na straně soupeřova krále, vznikne jen volný pěšec, kterého král hned zastaví.',
+    },
+    'prends-l-opposition': {
+      regle: 'Získej opozici.',
+      pourquoi:
+        'V pěšcových koncovkách vyhrává ten, kdo druhého donutí uhnout. Opozice ti to řekne předem.',
+      sauf: 'Pozice s více pěšci rozhoduje nejdřív počítání temp; opozice řeší jen jednoduché případy.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Než se rozběhneš, počítej.',
+      pourquoi:
+        'Pravidlo čtverce, nebo prosté počítání: za pět sekund víš, jestli král pěšce dožene. Je to spolehlivější než jakákoli intuice.',
+      sauf: 'Pěšci, kteří si překážejí, čtverec rozbijí: pak je třeba počítat doopravdy.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Nespěchej.',
+      pourquoi:
+        'Vyhraná koncovka se vyhrává zlepšováním pozice tah po tahu. Spěch je hlavní příčina remíz ve vyhraných pozicích.',
+      sauf: 'Existuje pravidlo padesáti tahů: když se nic nemění, jednou se musí táhnout pěšcem.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Když prohráváš, hledej pat.',
+      pourquoi:
+        'Je to záchranné lano toho, kdo je pozadu, a funguje nejlíp, když si soupeř myslí, že už vyhrál.',
+      sauf: 'Nehraj na pat za cenu pozice, která se ještě dá udržet: pravděpodobná remíza se nemění za zázračnou.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Vyměňuj figury, ne pěšce.',
+      pourquoi:
+        'S pěšcem navíc tě každá výměna figur přiblíží k výhře a každá výměna pěšců od ní vzdálí.',
+      sauf: 'O pěšce méně je to přesně naopak: vyměňuj pěšce a figury si nech.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Jezdec chce předsunuté pole.',
+      pourquoi:
+        'Postouplé pole, na které nezaútočí žádný pěšec a které kryje tvůj: jezdec, který se tam usadí, už neodejde.',
+      sauf: 'Předsunuté pole, ze kterého není vidět nic důležitého, je jen hezké pole.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Střelec chce otevřené diagonály.',
+      pourquoi:
+        'Postavit ho nic nestojí, uvolnit mu cestu stojí všechno: táhne se pěšci, ne střelcem.',
+      sauf: 'Střelec může zůstat za pěšci a držet je, dokud se pozice neotevře.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Dvojice střelců má ráda otevřené pozice.',
+      pourquoi:
+        'Společně kryjí obě barvy polí: výhoda je asi půl pěšce, a čím otevřenější pozice, tím víc platí.',
+      sauf: 'V zablokované pozici má dobrý jezdec větší cenu než dva střelci, kteří nic nevidí.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Nevytvářej pěšcové slabiny bez náhrady.',
+      pourquoi:
+        'Izolovaný, zdvojený nebo opožděný pěšec je trvalý terč: už se nehne a musí se hlídat.',
+      sauf: 'Izolovaný pěšec dává ve střední hře prostor a pole. Je to vada koncovky, za kterou se platí aktivitou.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Slabá pole se obsazují, nelituje se jich.',
+      pourquoi: 'Pole, které už žádný soupeřův pěšec nebrání, se obsazuje figurou, ne obdivuje.',
+      sauf: 'Obsadit slabé pole jedinou aktivní figurou ji může taky učinit pasivní.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Než půjdeš vpřed, předcházej.',
+      pourquoi:
+        'Profylaxe: vidět, co soupeř chce, a znemožnit mu to. Právě tahle dovednost dělí 1900 od 2200.',
+      sauf: 'Kdo jen předchází, nic neudělá. Potřebuješ i vlastní plán.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Krytý volný pěšec je trvalá výhoda.',
+      pourquoi: 'Nejde vzít, musí se hlídat a do konce partie váže soupeřovu figuru.',
+      sauf: 'Sám nic nevyhraje: potřebuješ druhou slabinu jinde.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Sloupec se obsazuje dvěma věžemi.',
+      pourquoi:
+        'První obsadí, druhá zdvojí. Tak se otevřený sloupec promění v průnik na sedmou řadu.',
+      sauf: 'Když soupeř kontroluje vstupní pole, zdvojení nic nepřinese, dokud se o něj neutkáš.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Pěšci se nevracejí.',
+      pourquoi:
+        'Každý postup je definitivní. Proto pěšcová struktura vypráví zbytek partie líp než postavení figur.',
+      sauf: 'Nic. Je to pravidlo hry, ne zásada.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Zablokuj soupeřova volného pěšce, nejlépe jezdcem.',
+      pourquoi:
+        'Zablokovaný pěšec se nepromění a jezdec, který ho blokuje, si nechává celou aktivitu, na rozdíl od věže.',
+      sauf: 'Když ho můžeš získat, a ne jen blokovat, získej ho.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Odkrytý král mění všechny výpočty.',
+      pourquoi:
+        'Proti králi bez úkrytu váží materiál méně než počet figur, které na něj míří. Jen tady se obětuje podle citu.',
+      sauf: 'Odkrytý, ale dobře bráněný král vydrží hodně: než něco dáš, spočítej útočníky a obránce.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Rošády na opačné strany chtějí pěšce, ne figury.',
+      pourquoi:
+        'Když každý útočí na svém křídle, pěšci postupují, aniž by oslabili tvého krále. Rychlejší vyhrává.',
+      sauf: 'Když je soupeřův útok rychlejší, musíš se bránit, a to se počítá tah po tahu.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Vyměň střelce, který brání barvu polí, na niž útočíš.',
+      pourquoi:
+        'Odstranit obránce tmavých polí kolem krále znamená, že všechny tvé figury na tmavých polích jsou najednou užitečné.',
+      sauf: 'Ne za cenu dvou temp, když je útok závodem.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Když nevíš, co dělat, podívej se na pěšce.',
+      pourquoi:
+        'Struktura říká, kde útočit, na čí straně je prostor a jaká koncovka tě čeká. Odpovídá, když ostatní mlčí.',
+      sauf: 'Nic. Je to záložní zásada a je tu právě pro chvíli, kdy ostatní mlčí.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Italská hra',
+      alias: 'italská hra, italskou hru, italské hře, italská, giuoco piano',
+      idee: 'Nejpřímější vývin, jaký existuje: pěšec do centra, jezdec, střelec, a střelec míří na f7, nejslabší pole, dokud černý král nerošoval.',
+      structure:
+        'Pěšci e4 proti e5, symetrické centrum, které zůstává zavřené, dokud někdo nezahraje d4 nebo d5. O všem rozhodne chvíle, kdy se to centrum otevře.',
+      planBlancs:
+        'Rošáda, pak c3 a d4 a stavba velkého pěšcového centra. Když to nejde, pomalejší verze: d3, Jbd2, Jf1-g3 a pěšcový útok na královském křídle.',
+      planNoirs: 'Totéž zrcadlově, c6 a d5, nebo ...Jf6 a obrana dvou jezdců, která je ostřejší.',
+      piege:
+        'Nikdy nehraj Dh5 v naději na ševcovský mat: černý se ubrání vývinem a ty strávíš tři tahy tím, že vracíš dámu domů.',
+    },
+    espagnole: {
+      nom: 'Španělská hra',
+      alias: 'španělská hra, španělskou hru, španělské hře, španělská, ruy lopez',
+      idee: 'Útočit na obránce, ne na pěšce: střelec na b5 nebere e5, vyřadí jezdce, který ho hlídá.',
+      structure:
+        'Centrum e4 proti e5, které bílý často znovu zavírá tahy d3 a c3. Takové partie trvají dlouho bez jediné výměny pěšců.',
+      planBlancs:
+        'c3, d3, Jbd2, potom manévr jezdce na f1 a g3 nebo e3. Figury se pomalu přeskupí a pak se útočí na královském křídle.',
+      planNoirs:
+        'a6 zažene střelce, pak d6, Se7, 0-0 a postup ...b5, který získá prostor na dámském křídle.',
+      piege:
+        'Noemova archa: po a6, b5 a c4 zavřou černí pěšci bílého střelce na b3 a čistě ho vyhrají.',
+    },
+    'deux-cavaliers': {
+      nom: 'Obrana dvou jezdců',
+      alias: 'obrana dvou jezdců, obranu dvou jezdců, obraně dvou jezdců, fegatello',
+      idee: 'Černý nechá hrozbu na f7 být a vyvíjí se. Je to sázka na propočet: pozice je hned ostrá.',
+      structure:
+        'Centrum se otevře, jakmile přijde d4 nebo d5. V prvních deseti tazích váží pěšci méně než čas.',
+      planBlancs:
+        'Jg5 a hned úder na f7, nebo klidné d4. První vede k fegatellu, druhé k obyčejné partii.',
+      planNoirs: 'Na Jg5 se odpovídá d5, a hlavně se nebere zpátky na d5 jezdcem.',
+      piege:
+        'Fegatello: 4.Jg5 d5 5.exd5 Jxd5 prohrává kvůli 6.Jxf7 Kxf7 7.Df3+. Správný tah je 5…Ja5, který zažene střelce a nic neztratí.',
+    },
+    ecossaise: {
+      nom: 'Skotská hra',
+      alias: 'skotská hra, skotskou hru, skotské hře, skotská',
+      idee: 'Otevřít centrum třetím tahem, dřív než se černý usadí. Nic se neučí nazpaměť: figury jdou na samozřejmá pole.',
+      structure:
+        'Centrum se otevře hned. Bílý a černý pěšec se vymění na d4 a zbudou dva tábory s volnými figurami.',
+      planBlancs:
+        'Vzít zpět na d4 jezdcem, rychle se vyvinout a obsadit otevřené sloupce. Pozice jsou jednoduché a pasti vzácné.',
+      planNoirs: '...Sc5 nebo ...Jf6, napadnout jezdce na d4 a mít stejně volný vývin.',
+      piege:
+        'Po 4…Sc5 nehraj automaticky Jxc6: černý bere dxc6 a jeho střelec na c5 je na diagonále velmi silný.',
+    },
+    'gambit-roi': {
+      nom: 'Královský gambit',
+      alias: 'královský gambit, královského gambitu',
+      idee: 'Dát pěšce, zabrat celé centrum a otevřít sloupec f k černému králi. Nejromantičtější zahájení a nejriskantnější.',
+      structure:
+        'Bílý má otevřený sloupec f, černý pěšce navíc a diagonála e1-h4 je nebezpečně holá.',
+      planBlancs: 'Jf3, d4, Sc4 a útok po sloupci f, než si černý pěšce navíc upevní.',
+      planNoirs:
+        'Vrátit pěšce ve správnou chvíli a mířit na bílého krále: slabá místa jsou pole g3 a diagonála k e1.',
+      piege:
+        'Po 2.f4 exf4 nehraj 3.Jf3 g5 4.h4, dokud nevíš, kam půjde tvá věž: sloupec h se otevírá oběma směry.',
+    },
+    petroff: {
+      nom: 'Petrovova obrana',
+      alias: 'petrovova obrana, petrovovu obranu, petrovově obraně, ruská obrana',
+      idee: 'Odpovědět na útok souměrným útokem. Nejpevnější zahájení proti 1.e4 a také to, které nejčastěji končí remízou.',
+      structure:
+        'Často výměna centrálních pěšců a skoro symetrická pozice, kde se nejmenší výhoda hraje na jediném sloupci.',
+      planBlancs: 'Jxe5 a pak d4, nebo klidné Jc3. Výhoda je nepatrná a pracuje se s ní dlouho.',
+      planNoirs: 'Po 3.Jxe5 hraj d6, zažeň jezdce a teprve pak ber na e4. Nikdy hned 3…Jxe4.',
+      piege:
+        '3.Jxe5 Jxe4 ztrácí materiál kvůli 4.De2: černý jezdec je napaden a sloupec e se obrátí proti němu.',
+    },
+    philidor: {
+      nom: 'Philidorova obrana',
+      alias: 'philidorova obrana, philidorovu obranu, philidorově obraně, philidor',
+      idee: 'Držet e5 pěšcem, ne figurou. Pevné a záměrně pasivní: později bude potřeba aktivní plán.',
+      structure:
+        'Černí pěšci na e5 a d6 zavírají střelce f8. Bílý má víc prostoru a nic za něj neplatí.',
+      planBlancs: 'd4 a otevření, Jc3, Sc4 a využití prostoru, zatímco černý řeší svého střelce.',
+      planNoirs:
+        'Jf6, Se7, 0-0 a pak ...c6 a ...d5 k osvobození. Bez toho postupu zůstává pozice stísněná.',
+      piege:
+        'Légalův mat: po 3…d6 4.Sc4 Sg4 5.h3 Sh5 dovolí braní jezdce na f3 mat třemi tahy. Nevaž jezdce, kterého neudržíš.',
+    },
+    sicilienne: {
+      nom: 'Sicilská obrana',
+      alias: 'sicilská obrana, sicilskou obranu, sicilské obraně, sicilská',
+      idee: 'Odmítnout symetrii hned prvním tahem. Černý mění křídelního pěšce za centrálního a získává sloupec c.',
+      structure:
+        'Po výměně na d4 má bílý pěšce e4 a sloupec d, černý otevřený sloupec c a převahu v centru.',
+      planBlancs:
+        'Útok na královském křídle: f4, g4 a často velká rošáda, aby se rozjeli pěšci. Závod je tématem celého zahájení.',
+      planNoirs:
+        'Sloupec c k bílému králi, postup ...b5 a jezdec na c4 nebo d4. Než se začneš bránit, spočítej tempa.',
+      piege: 'Neber pěšce b2 dámou bez propočtu: často se chytí a bílý má za pěšce útok.',
+    },
+    najdorf: {
+      nom: 'Sicilská, najdorfská varianta',
+      alias: 'najdorf, najdorfská varianta, najdorfskou variantu',
+      idee: 'Nejdřív ze všeho tah a6: bere bílým figurám pole b5 a připravuje ...b5 a ...e5 bez ústupků.',
+      structure:
+        'Otevřené centrum, černí pěšci na d6 a e6 nebo e5 a trvalá díra na d5, na kterou bílý míří.',
+      planBlancs: 'Se3, f3, Dd2, velká rošáda, pak g4 a h4. Nebo klasické Sg5, které útočí hned.',
+      planNoirs:
+        '...e5 nebo ...e6, ...b5 a protiútok po sloupci c. Pole d5 se brání figurami, ne pěšci.',
+      piege:
+        'Anglický útok je rychlý: když necháš g4 a h4 přijít a nic neuděláš, tvůj král po rošádě padne do deseti tahů.',
+    },
+    francaise: {
+      nom: 'Francouzská obrana',
+      alias: 'francouzská obrana, francouzskou obranu, francouzské obraně, francouzská',
+      idee: 'Připravit ...d5 a dalším tahem udeřit na e4, se známou nevýhodou: střelec c8 zůstane dlouho zavřený.',
+      structure:
+        'Pěšcový řetěz e6-d5 proti e4-d4, po e5 často zablokovaný. Bílý má prostor na královském křídle, černý sloupec c a základnu d4 jako cíl.',
+      planBlancs: 'e5 a zavření, pak útok na krále: f4, Jf3 a figury k h5 a g5.',
+      planNoirs:
+        'Udeřit na základnu řetězu tahem ...c5 a najít místo střelci c8: b7 po ...b6, nebo a6.',
+      piege:
+        'Po 2.d4 d5 3.Jc3 Jf6 4.e5 nenechávej jezdce na f6 bez pole: skončí na d7 a hra černého se dusí.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kannova obrana',
+      alias: 'caro-kannova obrana, caro-kannovu obranu, caro-kannově obraně, caro-kann, caro kann',
+      idee: 'Francouzská bez své vady: ...d5 připravuje pěšec c6, ne e6, a střelec c8 si nechává diagonálu.',
+      structure:
+        'Černý pěšec d5 se často vymění za e4, struktura je zdravá a bez slabin. Koncovky jsou pro černého dobré.',
+      planBlancs:
+        'Postupová varianta znamená e5 a tah c4, výměnná exd5 a boj o prostor. V obou hraj rychle, ať se černý nestihne upevnit.',
+      planNoirs:
+        'Vyvést střelce c8 na f5 nebo g4 dřív než e6, čistě se vyvinout a mířit do koncovky.',
+      piege:
+        'Po 2.d4 d5 3.exd5 cxd5 4.Sd3 neodpovídej Sg4: střelce zažene f3 a právě získané tempo je pryč.',
+    },
+    scandinave: {
+      nom: 'Skandinávská obrana',
+      alias: 'skandinávská obrana, skandinávskou obranu, skandinávské obraně, skandinávská',
+      idee: 'Hned vyměnit centrálního pěšce za cenu brzkého výpadu dámy, se kterým počítáš. Nejjednodušší obrana proti 1.e4.',
+      structure: 'Bílý pěšec na d4, žádný černý pěšec v centru a aktivní černá dáma na a5 nebo d6.',
+      planBlancs:
+        'Jc3 a zisk tempa na dámě, pak d4, Jf3, Sc4 a rošáda: rychlejší vývin je celá výhoda.',
+      planNoirs:
+        'Dáma na a5 nebo d6, kde ji už nikdo nehoní, pak Jf6, c6, Sf5, e6 a rošáda. Plán je pokaždé stejný.',
+      piege:
+        'Dáma zpět na d8 po 3.Jc3 dává dvě tempa za nic. A když jde na a5, pozor na Sd2 a následné Jd5.',
+    },
+    pirc: {
+      nom: 'Pircova obrana',
+      alias: 'pircova obrana, pircovu obranu, pircově obraně, pirc',
+      idee: 'Nechat bílého zabrat celé centrum a udeřit na něj ...e5 nebo ...c5, až bude příliš velké, aby šlo udržet.',
+      structure:
+        'Velké bílé centrum e4-d4, černý střelec na g7 na dlouhé diagonále a pevný černý král.',
+      planBlancs:
+        'f4 a rakouský útok, nebo klidné Se2 a 0-0. Jedinou povinností je udržet centrum.',
+      planNoirs:
+        'Sg7, 0-0, pak ...c5 nebo ...e5 podle toho, co zahrál bílý. Střelec g7 musí nakonec vidět na d4.',
+      piege:
+        'Když na centrum zapomeneš udeřit, bílý zahraje e5 a tvůj střelec g7 se až do konce dívá na vlastního jezdce.',
+    },
+    alekhine: {
+      nom: 'Aljechinova obrana',
+      alias: 'aljechinova obrana, aljechinovu obranu, aljechinově obraně, aljechin',
+      idee: 'Vyprovokovat e5, aby bílý pěšec postoupil tam, kde se musí bránit, a pak ho obtěžovat tahem ...d6.',
+      structure:
+        'Hodně postouplí bílí pěšci, často e5 a d4 nebo i c4: spousta prostoru a stejně tolik bodů, které je třeba držet.',
+      planBlancs:
+        'Čtyři pěšci, e5, d4, c4, f4, jestli tě láká riziko; jinak Jf3, Se2 a klidná hra na prostor.',
+      planNoirs: '...d6 a útok na e5, výměna a využití polí, která za sebou bílí pěšci nechali.',
+      piege:
+        'Černého jezdce na začátku třikrát za sebou zaženou: než ho vyšleš, dobře spočítej pole pro ústup.',
+    },
+    'gambit-dame': {
+      nom: 'Dámský gambit',
+      alias: 'dámský gambit, dámského gambitu',
+      idee: 'Není to skutečný gambit: když černý vezme na c4, bílý získá pěšce zpět, kdy chce, tahem e3 nebo Da4.',
+      structure: 'Napětí v centru mezi c4 a d5. Všechno závisí na tom, kdo vezme první a čím.',
+      planBlancs:
+        'Jc3, Jf3, Sg5, e3: vyvíjíš se, držíš napětí a menšinový útok na dámském křídle přijde později.',
+      planNoirs: 'Držet d5 tahem e6 nebo c6, nebo vzít na c4 a vrátit centrum výměnou za vývin.',
+      piege:
+        'Sloní past: po Sg5 Jbd7 ztrácí braní Jxd5 figuru kvůli Jxd5 Sxd8 Sb4+. Neber „vázaného“ pěšce, který vázaný není.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Přijatý dámský gambit',
+      alias: 'přijatý dámský gambit, přijatého dámského gambitu',
+      idee: 'Hned vrátit centrum, získat čas a rozestavět figury. Pěšce si černý neudrží a o to ani nejde.',
+      structure:
+        'Bílí pěšci e3-d4 proti černému někde na sloupci c; bílý má pohyblivé centrum, černý sloupec c.',
+      planBlancs:
+        'e3 nebo e4, vzít zpět na c4 a ve správnou chvíli postoupit d4-d5. Vzniklý izolovaný pěšec je zbraň, ne vada.',
+      planNoirs: '...e6, ...c5 a ...Jc6 a útok na d4. Střelec c8 vyjde dřív, než ho zavřou.',
+      piege:
+        'Nesnaž se udržet pěšce c4 tahem ...b5: bílý zahraje a4 a struktura dámského křídla se zhroutí.',
+    },
+    slave: {
+      nom: 'Slovanská obrana',
+      alias: 'slovanská obrana, slovanskou obranu, slovanské obraně, slovanská',
+      idee: 'Bránit d5 tahem c6, ne e6: střelec c8 si nechá cestu ven a v tom je celý rozdíl proti běžnému dámskému gambitu.',
+      structure:
+        'Velmi pevní pěšci na c6 a d5. Černý nemá slabiny, ale ani hru, dokud nezahraje ...dxc4 nebo ...e6.',
+      planBlancs: 'Jf3, Jc3, e3, potom Sd3 a 0-0; pak se hledá e4 k otevření centra.',
+      planNoirs:
+        '...dxc4 a po něm ...Sf5 nebo ...b5, nebo pomalý plán ...e6, ...Jbd7 a později ...dxc4.',
+      piege:
+        'Past výměnné varianty: po 3…c6 4.cxd5 cxd5 je pozice zcela symetrická a bílému nic nedává. Měň takhle, jen když chceš remízu.',
+    },
+    londres: {
+      nom: 'Londýnský systém',
+      alias: 'londýnský systém, londýnského systému, londýnský',
+      idee: 'Vyvést střelce dřív než e3, aby se nezavřel. Je to systém: stejných šest tahů, ať černý hraje cokoli.',
+      structure:
+        'Bílí pěšci na d4 a e3, černý na d5, zavřené centrum. Hraje se o pole e5 a na královském křídle.',
+      planBlancs:
+        'e3, Sd3, Jbd2, c3, pak Je5 a pomalý útok na černého krále. Nic se neučí nazpaměť, všemu je třeba rozumět.',
+      planNoirs:
+        'Bojovat o e5 tahy ...Jbd7 a ...c5, nebo vyměnit střelce f4 tahem ...Sd6. Bez toho střelce systém ztrácí zuby.',
+      piege:
+        'Nehraj Sd3, dokud střelec c8 nevyšel: černý odpoví Sf5 a vymění tvého nejlepšího útočníka.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimcovičova indická obrana',
+      alias:
+        'nimcovičova indická obrana, nimcovičovu indickou obranu, nimcovičova indická, nimcovič',
+      idee: 'Svázat jezdce na c3 a zabránit e4. Černý mění střelce za jezdce a získá kontrolu nad světlými poli.',
+      structure:
+        'Po ...Sxc3 má bílý často zdvojené pěšce na c: slabina proti dvojici střelců. Celá partie začíná touhle výměnou.',
+      planBlancs:
+        'a3 a vynucení výměny, nebo Dc2 a vyhnutí se jí. Pak e4 za každou cenu a dvojice střelců v otevřené pozici.',
+      planNoirs: 'Co nejdéle bránit e4, zafixovat zdvojené pěšce na c a hrát ...c5, ...d6, ...Jc6.',
+      piege:
+        'Nedávej střelce z b4 zadarmo: když odejde, aniž vyprovokoval a3 nebo zdvojil pěšce, černý ztratil dvojici pro nic.',
+    },
+    'est-indienne': {
+      nom: 'Královská indická obrana',
+      alias:
+        'královská indická obrana, královskou indickou obranu, královské indické obraně, královská indická',
+      idee: 'Nechat bílému celé centrum, zarošovat za střelce g7 a pak to všechno vyhodit do vzduchu tahem ...e5.',
+      structure:
+        'Velké bílé centrum, pěšcový řetěz a bitva křídel: bílý na dámském, černý na královském.',
+      planBlancs:
+        'e4, Se2, 0-0, pak d5 a postup c5 na dámském křídle. Drž centrum a neboj se útoku černého předčasně.',
+      planNoirs:
+        '...e5, potom ...f5, ...g4 a pěšci na bílého krále. Nejostřejší zahájení proti 1.d4.',
+      piege:
+        'Když se centrum zavře tahem d5 a ...f5 ještě nepadlo, tvůj útok nemá střelivo: závod je prohraný ještě před startem.',
+    },
+    grunfeld: {
+      nom: 'Grünfeldova obrana',
+      alias: 'grünfeldova obrana, grünfeldovu obranu, grünfeldově obraně, grünfeld',
+      idee: 'Udeřit na centrum ještě před rošádou. Černý centrum přenechá, aby na ně útočil figurami: vzorové hypermoderní zahájení.',
+      structure:
+        'Velké bílé pěšcové centrum c3-d4-e4 proti střelci g7 a pěšcům ...c5. Všechno závisí na tom, jak je to centrum pevné.',
+      planBlancs: 'Postavit e4-d4-c3 a jít vpřed: když centrum vydrží, drtí. Se3, Jf3, Se2, 0-0.',
+      planNoirs: '...Sg7, ...c5, ...Jc6 a tlak na d4. Celá partie se točí kolem střelce g7.',
+      piege: 'Neber pěšce d4 dámou příliš brzy: bílý získá dvě tempa a tvůj král ještě nerošoval.',
+    },
+    catalane: {
+      nom: 'Katalánské zahájení',
+      alias: 'katalánské zahájení, katalánského zahájení, katalánská, katalánský',
+      idee: 'Střelec na g2 hledí na d5 přes celou šachovnici. Pomalý tlak bez rizika, kterému se bez plánu čelí velmi těžko.',
+      structure:
+        'Bílý pěšec na d4, černý na d5, často vyměněný na c4, a otevřená dlouhá bílá diagonála.',
+      planBlancs: 'Sg2, 0-0, Dc2 nebo Da4 a zisk c4 zpět, potom e4 nebo tlak po sloupci c a na d5.',
+      planNoirs:
+        'Držet c4 tahy ...b5 a ...Sb7, nebo pěšce vrátit a zahrát ...c5, aby se otevřela diagonála vlastnímu střelci.',
+      piege: 'Vrátit pěšce c4 a nezískat za to ...c5 nechá černého dvacet tahů úplně bez hry.',
+    },
+    hollandaise: {
+      nom: 'Holandská obrana',
+      alias: 'holandská obrana, holandskou obranu, holandské obraně, holandská',
+      idee: 'Hrát od prvního tahu na ...e5 a získat útok na královském křídle. Cena je známá: slábne pole e6 a diagonála ke králi.',
+      structure:
+        'Černí pěšci na f5 a e6 nebo g6, zavřené centrum a sloupec f, který slouží oběma stranám.',
+      planBlancs: 'g3 a Sg2 k využití světlých polí, nebo Stauntonův gambit e4 a hned otevřít.',
+      planNoirs:
+        '...Jf6, ...e6, ...Se7, 0-0, pak ...De8 a ...e5. Postup e5 je celý smysl zahájení.',
+      piege:
+        'V prvních tazích pozor na Dh5+ a střelce na g5: díra na e6 a diagonála h5-e8 jsou vadou prvního tahu.',
+    },
+    anglaise: {
+      nom: 'Anglická hra',
+      alias: 'anglická hra, anglickou hru, anglické hře, anglická',
+      idee: 'Obrácená sicilská s tempem navíc. Dostaneš d5 pod kontrolu a nezavážeš se ani jedním centrálním pěšcem.',
+      structure:
+        'Velmi proměnlivá: přechází skoro do všeho. To je její síla a důvod, proč se hraje jako systém, ne jako teorie.',
+      planBlancs: 'Jc3, g3, Sg2, Jf3, 0-0, pak postup d4 nebo b4 podle toho, co černý postavil.',
+      planNoirs:
+        '...e5 pro symetrii, ...Jf6 a ...e6 k převedení do dámského gambitu, nebo ...c5 k boji na dámském křídle.',
+      piege:
+        'Nehraj d4 příliš brzy: převedení do dámského gambitu zruší smysl zahájení a pošle tě do teorie, které se vyhýbalo.',
+    },
+    reti: {
+      nom: 'Rétiho hra',
+      alias: 'rétiho hra, rétiho hru, rétiho zahájení, réti',
+      idee: 'Útočit na pěšce d5 z dálky a nedat do centra ani jednoho pěšce. Centrum se bere figurami, ne pěšci.',
+      structure: 'Na začátku žádný bílý pěšec v centru, střelec na g2 a trvalý tlak na d5 a c6.',
+      planBlancs:
+        'g3, Sg2, 0-0, b3 a Sb2: dva střelci na dlouhých diagonálách, pak d4 nebo e4, až pozice dozraje.',
+      planNoirs:
+        'Držet d5 tahy ...c6 a ...e6, nebo vzít na c4 a zahrát ...Sf5, aby střelec vyšel před zavřením.',
+      piege:
+        'Vzít na c4 a snažit se pěšce udržet stojí dámské křídlo: bílý zahraje a4 a černá struktura se rozpadne.',
+    },
+  },
+
   lecons: {
     bases: {
+      title: 'Základy',
+      description:
+        'Šachovnice, šest druhů figur, tři zvláštní pravidla. Za hodinu zahraješ celou partii a nebudeš muset přemýšlet, jestli je tah povolený.',
+      echiquier: {
+        title: 'Šachovnice a její pole',
+        summary: 'Šedesát čtyři polí a pro každé jméno. To je řeč téhle hry.',
+        e1: {
+          say: 'Tohle je šachovnice. Šedesát čtyři polí, osm sloupců a osm řad. Jedno pravidlo ze všeho nejdřív: pole vpravo dole musí být vždy světlé.',
+        },
+        e2: {
+          say: 'Sloupce mají písmena od a do h, zleva. Řady mají čísla od 1 do 8, odspodu.',
+        },
+        e3: {
+          say: 'Každé pole má tedy jméno: písmeno sloupce a pak číslo řady. Tady je e4, v srdci šachovnice.',
+        },
+        e4: {
+          say: 'Tahle čtyři středová pole, d4, d5, e4, e5, jsou na šachovnici nejdůležitější. Figura v centru ovládá mnohem víc polí než figura v rohu. Zapamatuj si to: je to první pravidlo strategie.',
+        },
+        e5: {
+          say: 'Tohle je výchozí postavení. Bílý dole, černý nahoře. Malý trik, jak se nikdy nesplést: dáma stojí na poli své barvy. Bílá dáma na světlém, černá na tmavém.',
+        },
+      },
+      tour: {
+        title: 'Věž',
+        summary: 'Chodí rovně, jak daleko chce. Nejjednodušší, a přitom obávaná.',
+        e1: {
+          say: 'Věž chodí rovně: po svém sloupci nebo po své řadě. Jak daleko chce, dokud je cesta volná.',
+        },
+        e2: {
+          say: 'Jsi na řadě. Přesuň věž na vrchol jejího sloupce, na d8.',
+          instruction: 'Táhni věží na d8',
+          hint: 'Vezmi věž a posuň ji nahoru až na d8.',
+        },
+        e3: {
+          say: 'Věž nikdy nepřeskakuje figury. Tady jí stojí v cestě černý pěšec na g4: může dojít až na g4 a vzít ho, ale dál ne.',
+        },
+        e4: {
+          say: 'Vezmi toho pěšce. Figuru vezmeš jednoduše tak, že na její místo postavíš svou.',
+          instruction: 'Vezmi pěšce na g4',
+          hint: 'Posuň věž z d4 na g4, na pěšce.',
+        },
+        e5: {
+          say: 'Hotovo. Věž má cenu pěti pěšců: je to těžká a cenná figura. Velmi zesílí, když se v koncovce otevřou sloupce.',
+        },
+      },
+      fou: {
+        title: 'Střelec',
+        summary: 'Běhá po diagonálách a celý život zůstane na polích jedné barvy.',
+        e1: {
+          say: 'Střelec chodí po diagonálách, jak daleko chce. Ani on nic nepřeskakuje.',
+        },
+        e2: {
+          say: 'Dobře se podívej: tenhle střelec stojí na tmavém poli a všechna pole, kam může, jsou tmavá. Střelec nikdy nezmění barvu pole. Ani jednou za celou partii.',
+        },
+        e3: {
+          say: 'Proto se mluví o dvojici střelců: s oběma pokryješ všechna pole šachovnice. S jediným ti polovina navždy uniká.',
+        },
+        e4: {
+          say: 'Jsi na řadě. Vezmi černého pěšce na f6.',
+          instruction: 'Vezmi pěšce na f6',
+          hint: 'Jdi po diagonále nahoru doprava: d4, e5, f6.',
+        },
+        e5: {
+          say: 'Střelec má cenu asi tří pěšců, stejně jako jezdec. V otevřené pozici, s málo pěšci v centru, bývá z těch dvou silnější.',
+        },
+      },
+      dame: {
+        title: 'Dáma',
+        summary: 'Věž a střelec v jednom. Nejmocnější figura, a proto i nejzranitelnější.',
+        e1: {
+          say: 'Dáma spojuje věž a střelce: přímky i diagonály, jak daleko chce. Z centra ovládá dvacet sedm polí.',
+        },
+        e2: {
+          say: 'Má cenu devíti pěšců. To je obrovské a právě v tom je potíž: může ji vzít kterákoli soupeřova figura a partie je hned prohraná. O dámu je třeba se starat.',
+        },
+        e3: {
+          say: 'Tu černou věž na d8 nikdo nebrání a stojí na sloupci tvé dámy. Vezmi ji.',
+          instruction: 'Vezmi věž na d8',
+          hint: 'Dáma jde rovně nahoru po sloupci d.',
+        },
+        e4: {
+          say: 'Velmi častá začátečnická chyba: vyvést dámu v prvních tazích. Honí ji pak levnější soupeřovy figury a ty ztrácíš čas její záchranou. Vyveď ji až později.',
+        },
+      },
+      cavalier: {
+        title: 'Jezdec',
+        summary: 'Jediný, kdo skáče. Zpočátku mate, zkrocený je obávaný.',
+        e1: {
+          say: 'Jezdec chodí do písmene L: dvě pole jedním směrem, pak jedno do pravého úhlu. Z d4 se dostane na osm polí.',
+        },
+        e2: {
+          say: 'Trik, jak se nikdy nesplést: jezdec vždy změní barvu pole. Z tmavého jde na světlé a naopak. Vždycky.',
+        },
+        e3: {
+          say: 'A hlavně: je to jediná figura, která přeskakuje ostatní. Tady je jezdec úplně obklíčený, a přece může ven. Podívej.',
+        },
+        e4: {
+          say: 'Jsi na řadě. Dostaň ho z té zdi: táhni jezdcem na c6, přes pěšce.',
+          instruction: 'Táhni jezdcem na c6',
+          hint: 'Dvě pole nahoru, jedno doleva. Jezdec přeskočí všechno.',
+        },
+        e5: {
+          say: 'Jezdec má cenu tří pěšců. Výborný je v zavřených pozicích plných pěšců, kde se střelci a věže dusí.',
+        },
+      },
+      pion: {
+        title: 'Pěšec',
+        summary: 'Chodí rovně, ale bere šikmo. A nikdy se nevrací.',
+        e1: {
+          say: 'Pěšec je nejpodivnější figura. Chodí o jedno pole rovně dopředu a nikdy zpátky. Pěšec, který postoupil, se nevrátí.',
+        },
+        e2: {
+          say: 'Jedna výjimka: z výchozího pole může postoupit o dvě pole najednou. Jen jednou, svým prvním tahem.',
+        },
+        e3: {
+          say: 'Postup pěšcem o dvě pole, na d4.',
+          instruction: 'Táhni pěšcem na d4',
+          hint: 'Vezmi pěšce a polož ho o dvě pole výš.',
+        },
+        e4: {
+          say: 'Tohle zpočátku mate každého: pěšec chodí rovně, ale bere **šikmo**. Na tyhle dva černé pěšce dosáhne.',
+        },
+        e5: {
+          say: 'Podívej: bílý pěšec na d2 může brát na c3 nebo na e3, ale nemůže vzít figuru, která stojí přímo před ním na d3. Ta mu prostě stojí v cestě.',
+        },
+        e6: {
+          say: 'Vezmi jednoho z těch dvou pěšců.',
+          instruction: 'Vezmi pěšce na diagonále',
+          hint: 'Pěšec bere šikmo, jen o jedno pole.',
+        },
+        e7: {
+          say: 'Pěšec má cenu jedna. Je to měrná jednotka celé hry. Ale pěšec, který dojde na konec šachovnice, se promění v dámu; k tomu se vrátíme za dvě lekce.',
+        },
+      },
+      roi: {
+        title: 'Král',
+        summary: 'Táhne jen o jedno pole, ale celá hra se točí kolem něj.',
+        e1: {
+          say: 'Král chodí jen o jedno pole, zato všemi směry. Z centra má osm možných polí.',
+        },
+        e2: {
+          say: 'Král se nikdy nebere. Když je napaden, říkáme, že je v šachu, a musí se to vyřešit. Jsou tři způsoby: táhnout králem, vzít útočníka, nebo postavit do cesty figuru.',
+        },
+        e3: {
+          say: 'Když není ani jeden, je to mat: partie končí. To je jediný cíl celé hry.',
+        },
+        e4: {
+          say: 'Poslední pravidlo: dva králové se nikdy nesmí dotýkat. Vždy mezi nimi musí být aspoň jedno pole, jinak by si dávali šach navzájem.',
+        },
+      },
+      roque: {
+        title: 'Rošáda',
+        summary: 'Dvě figury v jednom tahu: jediný takový tah v celé hře.',
+        e1: {
+          say: 'Rošáda dá krále do bezpečí. Je to jediný tah, kdy se pohnou dvě figury zároveň: král a věž.',
+        },
+        e2: {
+          say: 'Malá rošáda: král udělá dva kroky k věži a ta ho přeskočí a postaví se hned vedle. Podívej.',
+        },
+        e3: {
+          say: 'Udělej malou rošádu. Vezmi krále a dej ho na g1: věž půjde za ním sama.',
+          instruction: 'Udělej malou rošádu',
+          hint: 'Vezmi krále na e1 a polož ho na g1.',
+        },
+        e4: {
+          say: 'Výborně. Král je teď za třemi nedotčenými pěšci a věž vyšla z rohu. Dva problémy vyřešené jedním tahem.',
+        },
+        e5: {
+          say: 'Rošáda má čtyři podmínky. Král nikdy netáhl. Daná věž nikdy netáhla. Pole mezi nimi jsou prázdná. A král není v šachu, nepřechází přes napadené pole a na napadeném poli neskončí.',
+        },
+        e6: {
+          say: 'Existuje i velká rošáda: král jde na c1, věž z a1 na d1. Král je o něco méně chráněný, ale věž se zapojí dřív.',
+        },
+      },
+      'regles-speciales': {
+        title: 'Braní mimochodem a proměna',
+        summary: 'Dvě pravidla, na která nikdo nepřijde sám.',
+        e1: {
+          say: 'Braní mimochodem. Černý pěšec právě postoupil o dvě pole najednou a prošel vedle tvého. Pravidlo říká, že ho smíš vzít, jako by postoupil jen o jedno.',
+        },
+        e2: {
+          say: 'Tvůj pěšec z e5 tedy bere na d6 a černý pěšec zmizí z d5. Zkus to.',
+          instruction: 'Vezmi mimochodem: táhni pěšcem na d6',
+          hint: 'Polož pěšce z e5 na d6, hned za černého pěšce.',
+        },
+        e3: {
+          say: 'Pozor: takhle se dá brát jen **okamžitě**. Zahraješ-li něco jiného, šance je navždy pryč.',
+        },
+        e4: {
+          say: 'Teď proměna. Pěšec, který dojde na poslední řadu, se změní v něco jiného. Vybereš si: dámu, věž, střelce, nebo jezdce.',
+        },
+        e5: {
+          say: 'Postup pěšcem na d8 a vezmi si dámu; tak se volí ve víc než devadesáti devíti procentech případů.',
+          instruction: 'Proměň pěšce v dámu',
+          hint: 'Postup pěšcem o jedno pole a pak v nabídce vyber dámu.',
+        },
+        e6: {
+          say: 'Z pěšce v ceně jedna je figura v ceně devět. Proto na každém pěšci v koncovce tolik záleží: je to čekající dáma.',
+        },
+      },
+      'echec-mat-pat': {
+        title: 'Šach, mat a pat',
+        summary: 'Jak se vyhrává a jak výhra uteče o vlásek.',
+        e1: {
+          say: 'Věž na sloupci soupeřova krále: to je šach. Černý král je napaden a musí reagovat.',
+        },
+        e2: {
+          say: 'Dvěma věžemi se mat vynutí. Tohle je technika schodiště: ta na h7 už zavírá sedmou řadu, zbývá dát šach na poslední.',
+        },
+        e3: {
+          say: 'Táhni věží na a8: dá šach na poslední řadě a druhá věž nepustí krále dolů.',
+          instruction: 'Táhni věží na a8',
+          hint: 'Věž z a1 jde na vrchol svého sloupce.',
+        },
+        e4: {
+          say: 'Mat. Černý král je napaden, na sedmou řadu utéct nemůže, protože ji ovládá druhá věž, a nemá co vzít ani čím se zakrýt. Konec partie.',
+        },
+        e5: {
+          say: 'A teď past, která naštve každého začátečníka: pat. Tady je na tahu černý. Jeho král **není** v šachu. Ale všechna pole kolem něj jsou pod kontrolou a jinou figuru nemá.',
+        },
+        e6: {
+          say: 'Žádný povolený tah a žádný šach: to je pat a partie je remíza. Bílý měl celou dámu navíc a nevyhrál nic. Dobře si to pamatuj: když soupeři skoro nic nezbývá, vždycky mu nech jedno pole.',
+        },
+      },
       valeurs: {
         title: 'Jakou má která figura cenu',
+        summary: 'Jednoduché měřítko, které ti při každé výměně řekne, jestli se ti vyplatí.',
+        e1: {
+          say: 'Obecné měřítko. Pěšec má cenu jedna. Jezdec a střelec tři. Věž pět. Dáma devět. Král cenu nemá: je nad tím vším a nikdy se nevyměňuje.',
+        },
+        e2: {
+          say: 'K čemu to je? Aby se za vteřinu poznalo, jestli je výměna dobrá. Dát jezdce za věž je tři proti pěti: výborně. Říká se tomu získat kvalitu.',
+        },
+        e3: {
+          say: 'Ale tahle čísla jsou jen začátek. Dobře postavený jezdec v centru má větší cenu než věž zaseknutá v rohu. A když můžeš dát mat, materiál přestane platit úplně.',
+        },
+        e4: {
+          say: 'Příklad: bílý právě dal střelce, tři body, za jediného pěšce. Na první pohled nesmysl. Ale černý král je vytažený z úkrytu a útok, který přijde, má cenu mnohem větší než tři body.',
+        },
+        e5: {
+          say: 'V tom je celá krása hry: materiál je kompas, ne zákon. Naučíš se, kdy se jím řídit a kdy ho porušit.',
+        },
       },
     },
     mats: {
+      title: 'Umět dát mat',
+      description:
+        'Získat dámu je k ničemu, když neumíš partii dokončit. Pět technik, které ji ukončí, od poslední řady po dva střelce.',
       'mat-couloir': {
         title: 'Mat na poslední řadě',
+        summary: 'Nejčastější mat ze všech. A nejsnáz se do něj spadne.',
+        e1: {
+          say: 'Podívej se na černého krále. Udělal rošádu, je pěkně schovaný… jen mu vlastní pěšci zavírají všechny východy. Je zamčený na poslední řadě.',
+        },
+        e2: {
+          say: 'Věž, která se na té řadě objeví, dá okamžitě mat. Do toho.',
+          instruction: 'Najdi mat jedním tahem',
+          hint: 'Věž jde na vrchol svého sloupce.',
+        },
+        e3: {
+          say: 'Mat. Nahoru král nemůže, už tam je, a dolů také ne, pole mu zabírají pěšci. Říká se tomu mat na poslední řadě.',
+        },
+        e4: {
+          say: 'Lék stojí jeden tah: postrčit pěšce a udělat okénko. Tady černý zahrál h6 a jeho král může vyklouznout na h7.',
+        },
+        e5: {
+          say: 'Zvykni si na to, jakmile věže opustí poslední řadu: dej králi vzduch. Zachrání ti to partie, které už máš vyhrané.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Schodišťový mat',
+        summary: 'Dvě věže, žádné počítání: technika se opakuje až do matu.',
+        e1: {
+          say: 'Dvě věže stačí na mat osamělému králi, dokonce i bez pomoci toho tvého. Princip: jedna věž krále zatlačuje, druhá mu brání v návratu.',
+        },
+        e2: {
+          say: 'Začni šachem věží z a2, na sedmé řadě. Černý král bude muset nahoru.',
+          instruction: 'Táhni věží na a7',
+          hint: 'Věž z a2 jde nahoru na a7.',
+        },
+        e3: {
+          say: 'Černému králi nezbývá než osmá řada. Věž na a7 mu teď zakazuje sejít zpátky.',
+        },
+        e4: {
+          say: 'Teď přijde druhá věž a dá šach na osmé řadě. Je to mat.',
+          instruction: 'Táhni věží na b8',
+          hint: 'Věž z b1 jde až úplně nahoru.',
+        },
+        e5: {
+          say: 'To je schodiště: věže střídavě stoupají o schod, král ustupuje a skončí v pasti. Žádné počítání, jen metoda. Když se král přiblíží k jedné z věží, pošli ji na opačný konec řady.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mat králem a věží',
+        summary: 'Nejčastější koncovka. Věž sama nikdy nematuje: všechno je na králi.',
+        e1: {
+          say: 'Král a věž proti samotnému králi. Věž sama mat nikdy nedá: zkoušej to, jak chceš, vždycky bude chybět jedno pole. Práci dělá tvůj král, věž dá jen poslední ránu.',
+        },
+        e2: {
+          say: 'Metoda má tři fáze. Věž odřízne řadu, aby černý král nemohl dolů. Tvůj král k ní dojde. A když stojí králové proti sobě, věž dá mat.',
+        },
+        e3: {
+          say: 'Tohle je pozice, kterou je třeba poznat, a stačí si pamatovat jen ji. Králové stojí proti sobě, dělí je jedno pole. Tvůj král sám zakazuje tři pole před sebou: d7, e7 a f7. Černému zbývají jen d8 a f8 na jeho řadě.',
+        },
+        e4: {
+          say: 'A věž zabere celou řadu jedním tahem. Do toho.',
+          instruction: 'Najdi mat jedním tahem',
+          hint: 'Věž jde na vrchol sloupce, co nejdál od černého krále.',
+        },
+        e5: {
+          say: 'Mat. Věž drží d8, e8 a f8, tvůj král drží d7, e7 a f7. Šest polí na dva a ani jedno navíc není potřeba.',
+        },
+        e6: {
+          say: 'První chyba, a zdaleka nejčastější: šach příliš brzy. Tady králové nestojí proti sobě, jsou posunutí. Věž na h8 by šach dala, ale černý král uteče na c7 a začíná se znovu.',
+        },
+        e7: {
+          say: 'Ten šach tedy nedávej. Nejdřív doveď na místo krále, pak dej mat. Šach, který není mat, v téhle koncovce nic nepřinese: jen vrátí soupeřovu králi svobodu.',
+        },
+        e8: {
+          say: 'Druhá chyba stojí celou partii: postavit věž těsně vedle krále. Podívej. Černý král není v šachu a nemá tah. To je pat. Remíza s celou věží navíc.',
+        },
+        e9: {
+          say: 'Odtud pravidlo: věž matuje z druhého konce šachovnice, nikdy vedle krále. Zdálky na ni nikdo nedosáhne a drží celou řadu. Zblízka ji král sní, nebo je z toho remíza.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mat dámou',
+        summary: 'Nejčastější koncovka po proměně. Je třeba ji umět dokonale.',
+        e1: {
+          say: 'Král a dáma proti samotnému králi. Metoda: dámou zmenšuješ klec kolem soupeřova krále a pak přivedeš svého, aby zasadil poslední ránu.',
+        },
+        e2: {
+          say: 'Trik, jak najít správné pole, má trochu zavádějící jméno: **skok jezdce**. Žádný jezdec tu není: jde o **tvar tahu**, o písmeno L. Osm vyznačených polí leží na skok jezdce od černého krále. Dáma na jednom z nich mu vezme skoro všechno, ale nikdy ho nezavře úplně: tím se vyhneš patu.',
+        },
+        e3: {
+          say: 'Z těch osmi polí dosáhne tvá dáma z d1 jen na čtyři: d3, f3, g4 a d7. Vyber **d3**, dvě pole přímo před ní.',
+          instruction: 'Táhni dámou na d3',
+          hint: 'Dáma postoupí o dvě pole po svém sloupci: z d1 na d3.',
+        },
+        e4: {
+          say: 'Podívej se na výsledek: černý král měl osm polí a má už jen tři: e6, f6 a f4. A není v šachu, takže žádný pat. Opakuj to pokaždé, když táhne, a klec se zavře sama.',
+        },
+        e5: {
+          say: 'Pozor na past: tady dáma na f2 stojí těsně u černého krále, jenže na tahu je černý a nemá žádný tah. Pat. Remíza. Celá dáma navíc a žádný bod.',
+        },
+        e6: {
+          say: 'Zlaté pravidlo: nikdy nestav dámu vedle soupeřova krále, pokud ji nekryje tvůj král. Nejdřív ho přiveď, mat až potom.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mat dvěma střelci',
+        summary: 'Dva střelci vedle sebe tvoří zeď, kterou žádný král neprojde. Jen ji vidět.',
+        e1: {
+          say: 'Dva střelci dají mat samotnému králi a jsou jediná dvojice lehkých figur, které se to podaří vždycky. Princip: každý vidí pole jedné barvy, ale spolu vidí všechno.',
+        },
+        e2: {
+          say: 'Mat přijde jen v rohu nebo těsně u kraje. Tady už černý král stojí na h8 a tvůj na g6 mu zakazuje g7 a h7. Zbývá mu jedno pole: g8.',
+        },
+        e3: {
+          say: 'A to pole už hlídá tvůj střelec na c4 z konce své diagonály. Černý král je tedy zavřený, aniž by byl v šachu. Chybí jen šach.',
+        },
+        e4: {
+          say: 'Tvému druhému střelci, tomu na tmavých polích, stačí postavit se na dlouhou diagonálu a dosáhne na h8.',
+          instruction: 'Táhni střelcem na c3',
+          hint: 'Střelec z d2 jde po diagonále o jedno pole, na c3.',
+        },
+        e5: {
+          say: 'Mat. Tady je ta zeď: jeden střelec dává šach po diagonále, druhý kryje únikové pole na sousední a tvůj král drží zbylá dvě. Všechny tři figury jsou nezbytné.',
+        },
+        e6: {
+          say: 'Technika v jedné větě: postav střelce vedle sebe, vytvoří hráz, kterou král nepřekročí, a tu hráz posouvej ke kraji se svým králem za ní. Nikdy střelce nerozděluj: v tom je celé tajemství.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Dušený mat',
+        summary:
+          'Jezdec dá mat králi, kterého zavřely vlastní figury. Nejkrásnější mat v celé hře.',
+        e1: {
+          say: 'Podívej se na černého krále. Udělal rošádu, je v bezpečí a je zavřený: svou vlastní věží na g8 a svými vlastními pěšci na g7 a h7. Nemá jediné volné pole.',
+        },
+        e2: {
+          say: 'Proti takovému králi platí jen jezdec. Věž nebo dámu lze vzít nebo zastavit figurou, která se postaví do cesty. Jezdce ne: skáče a jeho šach se nikdy zakrýt nedá.',
+        },
+        e3: {
+          say: 'Jezdec skočí na f7. Odtud dosáhne na h8 a nic ho nemůže vzít ani se postavit do cesty.',
+          instruction: 'Táhni jezdcem na f7',
+          hint: 'Jezdec z g5 udělá L na f7.',
+        },
+        e4: {
+          say: 'Mat jediným jezdcem. Tomu se říká dušený mat: král zahyne udušený vlastními obránci.',
+        },
+        e5: {
+          say: 'Teď slavná verze, a jedna věc v ní chybí. Pěšci krále pořád zavírají, ale věž stojí na f8: pole g8 je volné. Jezdec na f7 by dal jen šach.',
+        },
+        e6: {
+          say: 'Je tedy třeba ucpat g8 a jediná figura, která se tam dostane, je tvá dáma. Tam ji obětujeme.',
+        },
+        e7: {
+          say: 'Dáma jde na g8 a nechá se vzít. Není ztracená zbytečně: tvůj jezdec na h6 hlídá g8, takže král ji sníst nemůže. Může jen věž.',
+          instruction: 'Táhni dámou na g8',
+          hint: 'Dáma z b3 běží po diagonále až na g8.',
+        },
+        e8: {
+          say: 'Věž musela brát: byl to její jediný povolený tah. A tím si stoupla přesně na pole, kudy mohl její král uniknout.',
+        },
+        e9: {
+          say: 'Klec se zavřela a zavřel ji sám černý. Dokonči to.',
+          instruction: 'Najdi mat',
+          hint: 'Jezdec z h6 skočí na f7.',
+        },
+        e10: {
+          say: 'Dáma za mat. Říká se tomu Philidorův odkaz a je to nejstarší zaznamenaná kombinace. Reflex, který se vyplatí: jakmile soupeřův král po rošádě nemá okénko, hledej jezdce.',
+        },
+      },
+    },
+    'mats-ouverture': {
+      title: 'Maty v zahájení',
+      description:
+        'Maty, které padnou v prvních deseti tazích. Každý s variantami: cesta k matu, odpovědi, které ho vyvrátí, a cena, kterou zaplatíš za marný pokus.',
+      'mat-imbecile': {
+        title: 'Bláznův mat',
+        summary: 'Dva tahy. Nejrychlejší mat ze všech a ten, kterému se musíš umět vyhnout.',
+        opening: 'Barnesovo zahájení',
+        risk: 'Nic',
+        theme: 'Diagonála e1-h4',
+        caution:
+          'Nikdo ti ho nedaruje: chce to dva nesmyslné tahy po sobě. Tahle lekce je o tom, jak ho nikdy nedostat, ne jak ho zkoušet.',
+        e1: {
+          say: 'Nejrychlejší mat ve hře trvá dva tahy. Nejspíš ho nikdy nedáš, protože soupeř musí spolupracovat, ale naučí tě nejnebezpečnější diagonálu na šachovnici.',
+        },
+        e2: {
+          say: 'Bílý táhl pěšcem f. Podívej se, co tím otevřel: diagonálu, která začíná na h4 a vede rovnou k jeho králi přes g3 a f2.',
+        },
+        e3: {
+          say: 'Hraješ černými. Odpověz e5, úplně normálním tahem: obsadí centrum a uvolní tvé dámě tutéž diagonálu.',
+          instruction: 'Táhni pěšcem na e5',
+          hint: 'Pěšec z e7 postoupí o dvě pole.',
+        },
+        e4: {
+          say: 'A bílý táhne pěšcem g. To je druhý osudný tah: g3 už nikdo nekryje, f2 je prázdné a diagonála je dokořán od h4 až k bílému králi.',
+        },
+        e5: {
+          say: 'Jsi na řadě. Dámě stačí sjet po diagonále.',
+          instruction: 'Najdi mat',
+          hint: 'Dáma z d8 jede po diagonále: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Mat ve dvou tazích. Bílý král je napaden a nezmůže nic: f2 je jediné volné pole kolem něj a to hlídá tvá dáma. Na g3 ani f2 se nic nepostaví a na dámu nic nedosáhne.',
+        },
+        e7: {
+          say: 'Varianty na tom nic nemění. f3 a g4, f4 a g4, nebo g4 a f3: mat je stejný. Nejde o pořadí tahů, ale o výsledek: oba pěšci f i g jsou pryč a na diagonále krále nikdo nezbyl.',
+        },
+        e8: {
+          say: 'Teď otoč šachovnici, protože právě tady se lekce vyplatí. Hraješ bílými a černý právě zahrál f6 a pak g5. Udělal přesně stejnou chybu, jen o tah později.',
+        },
+        e9: {
+          say: 'Potrestej ho.',
+          instruction: 'Najdi mat',
+          hint: 'Dáma z d1 jede po diagonále na h5.',
+        },
+        e10: {
+          say: 'To je skutečné poučení a vejde se do jedné věty: nikdy netáhni pěšci f a g zároveň před rošádou. Hlídají tvého krále a hlídají ho buď oba, nebo vůbec.',
+        },
+      },
+      'mat-berger': {
+        title: 'Ševcovský mat',
+        summary: 'Čtyři tahy a je po partii. Znát ho se vyplatí hlavně kvůli obraně před ním.',
+        opening: 'Parhamův útok',
+        risk: 'Tvá dáma vyjde příliš brzy',
+        theme: 'Mat na f7',
+        caution:
+          'Vyvést dámu ve druhém tahu je principiální chyba. Proti tomu, kdo zná obranu, ztrácíš tempa, zatímco ti dámu honí, a hraješ horší pozici.',
+        e1: {
+          say: 'Na samém začátku partie je jedno pole slabší než všechna ostatní: f7. Podívej se, kdo ho kryje. Nikdo, jen král sám.',
+        },
+        e2: {
+          say: 'Střelec vyjde na c4. Odtud se dívá po diagonále na f7 přes celou šachovnici.',
+          instruction: 'Táhni střelcem na c4',
+          hint: 'Střelec z f1 vyjde po diagonále: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Černý vyvinul jezdce, ale f7 jím nekryje. Přiveď dámu na h5: míří na f7 také. Dva útočníci proti jedinému obránci.',
+          instruction: 'Táhni dámou na h5',
+          hint: 'Dáma z d1 jede po diagonále na h5.',
+        },
+        e4: {
+          say: 'Černý vyvádí druhého jezdce. Tah vypadá přirozeně: vyvíjí figuru a napadá tvou dámu. A v příštím tahu prohraje partii.',
+        },
+        e5: {
+          say: 'Jsi na řadě. Dáma bere na f7 a střelec ji kryje.',
+          instruction: 'Najdi mat',
+          hint: 'Dáma z h5 vezme pěšce f7.',
+        },
+        e6: {
+          say: 'Mat. Král dámu vzít nemůže, kryje ji střelec z c4. A utéct také ne: dáma mu zakazuje e7 a d7 a d8 a f8 zabírají jeho vlastní figury.',
+        },
+        e7: {
+          say: 'První varianta, a to je hlavní obrana. Místo jezdcem táhne černý pěšcem na g6. Jedním tahem zažene dámu a zavře jí diagonálu. Žádný mat už není.',
+        },
+        e8: {
+          say: 'Druhá obrana, stejně dobrá: černá dáma na e7. Kryje f7 podruhé a dva útočníci proti dvěma obráncům nezmůžou nic.',
+        },
+        e9: {
+          say: 'Třetí varianta, a ta trestá. Když černý hned vyvedl jezdce na f6, za žádnou cenu netáhni dámou na h5: ten jezdec h5 hlídá a prostě by ji snědl.',
+        },
+        e10: {
+          say: 'A tohle tě čeká, jakmile obrana přijde. Dáma musela ustoupit na f3 a ztratila dva tahy, černý vyvinul dva jezdce a zahrál g6. Jsi o tři tempa pozadu a dáma překáží vlastnímu jezdci.',
+        },
+        e11: {
+          say: 'Pamatuj si tedy obě strany. Když dáma míří na tvé pole f7, odpověz g6 nebo kryj dámou na e7. A na tenhle mat nespoléhej: jakmile ho soupeř zná, je to jen dáma venku moc brzy a celou partii s ní utíkáš.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Šilinková past',
+        summary: 'Černý nabízí pěšce. Kdo ho vezme, dostane do sedmi tahů mat od vlastních figur.',
+        opening: 'Italská hra',
+        risk: 'Pěšec',
+        theme: 'Dušený mat',
+        caution:
+          'Tah Jd4 je objektivně pochybný. Když bílý zahraje Jxd4 místo braní na e5, máš o pěšce méně za nic.',
+        e1: {
+          say: 'Italská hra, nejhranější ze všech. Hraješ černými. Tahle past mívala v londýnských šachových kavárnách cenu šilinku: ta mince se na partii vsadila a vyhrála.',
+        },
+        e2: {
+          say: 'Táhni jezdcem na d4. Vypadá ztraceně uprostřed ničeho a v tom je celá návnada: útočí na jezdce f3 a nechává tvého pěšce e5 nekrytého.',
+          instruction: 'Táhni jezdcem na d4',
+          hint: 'Jezdec z c6 udělá L na d4.',
+        },
+        e3: {
+          say: 'A bílý pěšce vezme. Je to přirozený tah: pěšec je zadarmo a jezdec byl stejně napadený. Je to taky tah, který prohrává.',
+        },
+        e4: {
+          say: 'Tvá dáma vyjde na g5. Útočí zároveň na jezdce e5 a na pěšce g2 a bílý oba neubrání.',
+          instruction: 'Táhni dámou na g5',
+          hint: 'Dáma z d8 jede po diagonále: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Bílý hledá komplikace: jeho jezdec bere na f7 a jedním tahem napadá dámu i věž. Nezachraňuj ani jednu.',
+        },
+        e6: {
+          say: 'Vezmi dámou pěšce g2. Teď hrozí věži na h1 a stojí v bílém táboře.',
+          instruction: 'Vezmi pěšce na g2',
+          hint: 'Dáma z g5 sjede po sloupci až na g2.',
+        },
+        e7: {
+          say: 'Bílý staví věž na f1, kde ji kryje král. Dobře se podívej, které pole právě ucpal: f1. Jeho král ho potřeboval.',
+        },
+        e8: {
+          say: 'Vezmi pěšce e4 se šachem. Dáma se ocitne na sloupci bílého krále.',
+          instruction: 'Vezmi pěšce na e4',
+          hint: 'Dáma z g2 bere po diagonále: f3, e4.',
+        },
+        e9: {
+          say: 'Bílý se zakryje střelcem na e2. A ten střelec je ve vazbě: stojí mezi tvou dámou a jeho králem a do konce partie se nepohne.',
+        },
+        e10: {
+          say: 'Tvůj jezdec na d4, kterého všichni měli za hrubku, skočí na f3.',
+          instruction: 'Táhni jezdcem na f3',
+          hint: 'Jezdec z d4 udělá L na f3.',
+        },
+        e11: {
+          say: 'Mat. Spočítej pole kolem bílého krále: d1 dáma, d2 pěšec, e2 střelec, f1 věž, f2 pěšec. Všechno obsazené vlastními. A tvého jezdce nikdo nevezme: střelec na e2 je ve vazbě a věž na f1 zavírá vlastní pěšec.',
+        },
+        e12: {
+          say: 'Je to stejný obraz jako dušený mat, jen z druhé strany: král zahubený vlastními obránci a jezdec. Odteď ho poznáš v obou směrech.',
+        },
+        e13: {
+          say: 'A varianta, která past odmítne, ta, kterou je dobré znát z druhé strany: vzít jezdce místo pěšce. Bílý vymění na d4, není dáma na g5, není mat a líp stojí bílý.',
+        },
+        e14: {
+          say: 'Dvě pravidla na cestu. Když ti někdo v zahájení nabízí pěšce, zeptej se proč, než ho vezmeš. A když už v pasti jsi, vrať materiál hned, střelcem na f7 se šachem, a nehoň soupeřovu dámu.',
+        },
+      },
+      'mat-legal': {
+        title: 'Légalův mat',
+        summary: 'Figura ve vazbě může táhnout. Kdo na to zapomene, prohraje do sedmi tahů.',
+        opening: 'Philidorova obrana',
+        risk: 'Tvá dáma',
+        theme: 'Dušený mat',
+        caution:
+          'Dámu opravdu dáváš. Když černý odmítne a ustoupí střelcem, byla to oběť pro nic. Než zahraješ Jxe5, zkontroluj, že všechny matující figury jsou na místě.',
+        e1: {
+          say: 'Černý střelec na g4 míří na tvého jezdce f3 a za ním stojí tvá dáma na d1. Jezdec je tedy ve vazbě: když táhne, přijdeš o dámu.',
+        },
+        e2: {
+          say: 'Jenže tahle vazba není absolutní. Vzadu nestojí král, ale dáma, takže jezdec má plné právo odejít. Otázka je jen, jestli to stojí za devět bodů.',
+        },
+        e3: {
+          say: 'Jezdec ve vazbě bere pěšce e5. Zároveň útočí na jezdce c6 a otevírá tvému střelci diagonálu na f7.',
+          instruction: 'Vezmi jezdcem pěšce na e5',
+          hint: 'Jezdec z f3 skočí na pěšce e5.',
+        },
+        e4: {
+          say: 'Černý vzal dámu. O devět bodů víc a partie prohraná ve dvou tazích. V tom je celá past: chamtivý tah je ten prohrávající.',
+        },
+        e5: {
+          say: 'Střelec se obětuje na f7. Král ho vzít nemůže, pole kryje tvůj jezdec z e5.',
+          instruction: 'Vezmi střelcem pěšce na f7',
+          hint: 'Střelec z c4 vezme pěšce f7.',
+        },
+        e6: {
+          say: 'Černý král měl jediný povolený tah. Jde na e7, doprostřed vlastních figur, a tam je zavřený.',
+        },
+        e7: {
+          say: 'Přichází třetí útočník. Jezdec z c3 se postaví na d5 a nikdo ho nevyžene.',
+          instruction: 'Táhni jezdcem na d5',
+          hint: 'Jezdec z c3 udělá L na d5.',
+        },
+        e8: {
+          say: 'Mat střelcem a dvěma jezdci proti dámě. Černého krále svírají vlastní: dáma zabírá d8, střelec f8 a všechno ostatní drží tvé tři figury.',
+        },
+        e9: {
+          say: 'A varianta, která zachrání všechno, jediná: vzít zpátky jezdce místo dámy. Černý vrátí figuru, krále si uchrání a partie pokračuje zhruba vyrovnaně. Stačilo odmítnout dárek.',
+        },
+        e10: {
+          say: 'Dvě věci si odnes. Když je soupeřova figura ve vazbě před něčím jiným než králem, může táhnout: vždy zkontroluj, čím při odchodu hrozí. A když ti v zahájení někdo nabízí dámu, spočítej figury, které se dívají na tvého krále, než ji vezmeš.',
+        },
       },
     },
     pieges: {
+      title: 'Pasti klást a vyhýbat se jim',
+      description:
+        'Čtrnáct pastí v zahájení z obou stran: nejdřív past nastražíš a dovedeš k výhře, pak ji uvidíš přicházet a vyhneš se jí. Každá žije v zahájení, které se opravdu hraje, a každé vysvětlení řekne, co tě stojí, když soupeř neskočí.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Dvě figury na f7, obětovaný jezdec a černý král venku v sedmém tahu. A pak jediný tah, který to všechno vyvrátí.',
+        opening: 'Italská hra, obrana dvou jezdců',
+        risk: 'Jezdec',
+        theme: 'Vytažený král',
+        caution:
+          'Dáváš figuru za útok, ne za materiál. Zná-li černý obranu Ja5, máš prostě o figuru méně a nic za to.',
+        e1: {
+          say: 'Fegatello, italsky „játra“. Bílý obětuje jezdce na f7, aby vytáhl černého krále. Začneme tím, jak ji nastražit.',
+        },
+        e2: {
+          say: 'Královský pěšec jako obvykle.',
+          instruction: 'Zahraj e4',
+        },
+        e3: {
+          say: 'Jezdec f3, útok na e5.',
+          instruction: 'Táhni jezdcem na f3',
+        },
+        e4: {
+          say: 'A střelec na c4. Dobře se podívej na jeho diagonálu: končí na f7.',
+          instruction: 'Táhni střelcem na c4',
+        },
+        e5: {
+          say: 'Černý vyvíjí jezdce a f7 si nevšímá. Hrát se to dá, ale je třeba vědět, co přijde.',
+        },
+        e6: {
+          say: 'Jezdec g5. Teď útočí na f7 dvě figury a kryje ho jen král.',
+          instruction: 'Táhni jezdcem na g5',
+        },
+        e7: {
+          say: 'Černý přechází do protiútoku v centru. Vezmi pěšce.',
+          instruction: 'Vezmi na d5 pěšcem e',
+        },
+        e8: {
+          say: 'To je ta chyba. Braní zpět na d5 jezdcem nechá f7 bez dostatečné obrany. Celá past stojí na tomhle jediném tahu.',
+        },
+        e9: {
+          say: 'Jezdec bere f7. Dáváš figuru a víš proč.',
+          instruction: 'Vezmi na f7 jezdcem',
+        },
+        e10: {
+          say: 'Dáma f3. Šach a zároveň útok na vázaného jezdce d5.',
+          instruction: 'Táhni dámou na f3',
+        },
+        e11: {
+          say: 'Černý král je v osmém tahu uprostřed šachovnice, jezdec d5 je dvakrát napadený a bílý má pořád co vyvíjet. Za figuru je to víc než dost.',
+        },
+        e12: {
+          say: 'Teď si vyměníme strany. Hraješ černými a tomu všemu se musíš vyhnout.',
+        },
+        e13: {
+          say: 'Odpověz v centru.',
+          instruction: 'Zahraj e5',
+        },
+        e14: {
+          say: 'Kryj svého pěšce.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e15: {
+          say: 'Vyviň královského jezdce.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e16: {
+          say: 'Jezdec přišel na g5. Jediná odpověď je úder v centru.',
+          instruction: 'Zahraj d5',
+          hint: 'Pěšec d7 postoupí o dvě pole a cestou napadne střelce c4.',
+        },
+        e17: {
+          say: 'A tady je tah, který celou past vyvrací: jezdec a5. Útočí na střelce c4, místo aby bral zpět na d5.',
+          instruction: 'Táhni jezdcem z c6 na a5',
+          hint: 'Neber pěšce zpět: přesně na to bílý čeká. Napadni střelce.',
+        },
+        e18: {
+          say: 'Střelec musí utéct, na f7 už útočí jen jedna figura a černý v nejhorším vrátí pěšce d5. Jeden tah a Fegatello neexistuje.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Sloní past',
+        summary:
+          'Pěšec, který vypadá, že padne sám, a dáma daná za získanou figuru. Nejvýnosnější past dámského gambitu.',
+        opening: 'Odmítnutý dámský gambit',
+        risk: 'Nic',
+        theme: 'Přetížený obránce',
+        caution:
+          'Nic nevyvoláváš: čekáš na braní na d5, ke kterému bílý nemá důvod. Tuhle past využíváš, nekladeš ji.',
+        e1: {
+          say: 'Do téhle pasti se častěji padá, než že se klade. Hraješ černými a necháš bílého vzít pěšce, kterého vzít nemůže.',
+        },
+        e2: {
+          say: 'Odpověz symetricky.',
+          instruction: 'Zahraj d5',
+        },
+        e3: {
+          say: 'Dámský gambit. Podepři pěšce d5 pěšcem e.',
+          instruction: 'Zahraj e6',
+        },
+        e4: {
+          say: 'Vyviň královského jezdce.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e5: {
+          say: 'Střelec váže tvého jezdce f6 k dámě. A právě téhle vazbě bílý uvěří.',
+        },
+        e6: {
+          say: 'Jezdec z b8 na d7. Přidá obránce f6 a nastraží past.',
+          instruction: 'Táhni jezdcem z b8 na d7',
+          hint: 'Jezdec z b8 jde na d7, nikam jinam.',
+        },
+        e7: {
+          say: 'Vezmi zpět pěšcem e.',
+          instruction: 'Vezmi na d5 pěšcem e6',
+        },
+        e8: {
+          say: 'A je to tady. Bílý bere na d5, protože tvůj jezdec f6 je ve vazbě. Jenže doopravdy vázaný není: to, co stojí za ním, má menší cenu než to, co získáš.',
+        },
+        e9: {
+          say: 'Vezmi jezdce svým jezdcem z f6. Ano, přijdeš o dámu.',
+          instruction: 'Vezmi na d5 jezdcem f6',
+          hint: 'Jezdec ve vazbě přesto táhne. Udělej to.',
+        },
+        e10: {
+          say: 'A teď tah, o kterém celá past je: střelec b4, šach.',
+          instruction: 'Táhni střelcem z f8 na b4',
+        },
+        e11: {
+          say: 'Bílý se musí zakrýt dámou. Vezmi ji.',
+          instruction: 'Vezmi dámu na d2',
+        },
+        e12: {
+          say: 'A získáš zpět střelce, který se usadil na tvém poli d8.',
+          instruction: 'Vezmi na d8 králem',
+        },
+        e13: {
+          say: 'Spočítej to: dáváš dámu a střelce, získáváš dámu, jezdce a střelce. Figura navíc a partie vyhraná. Obecné poučení: vazba k dámě tah nezakazuje, žádá si výpočet.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Kieningerova past',
+        summary:
+          'Dušený mat v osmém tahu uprostřed zahájení, protože pěšec vzatý na kraji otevře sloupec, na který se nikdo nedíval.',
+        opening: 'Budapešťský gambit',
+        risk: 'Pěšec',
+        theme: 'Dušený mat',
+        caution:
+          'Budapešťský dává pěšce ve druhém tahu a ne vždy ho získá zpět. Proti správné obraně hraješ o něco horší pozici.',
+        e1: {
+          say: 'Budapešťský gambit a nejhezčí mat v zahájení. Hraješ černými.',
+        },
+        e2: {
+          say: 'Nejdřív jezdec na f6.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e3: {
+          say: 'A teď gambit: e5. Nabízíš pěšce, aby figury ožily.',
+          instruction: 'Zahraj e5',
+        },
+        e4: {
+          say: 'Jezdec g4. Vrací se pro pěšce e5.',
+          instruction: 'Táhni jezdcem z f6 na g4',
+        },
+        e5: {
+          say: 'Bílý pěšce kryje. Přiveď druhého útočníka.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e6: {
+          say: 'Střelec b4, šach. Není to prázdný tah: donutí bílého zakrýt se jezdcem z b1.',
+          instruction: 'Táhni střelcem na b4',
+        },
+        e7: {
+          say: 'Dáma e7. Postaví se na sloupec e. Zapamatuj si ho, celý mat je tam.',
+          instruction: 'Táhni dámou na e7',
+        },
+        e8: {
+          say: 'Bílý napadá střelce tahem a3. Přirozený tah, a je to chyba: řeší kraj, když má krále pořád v centru.',
+        },
+        e9: {
+          say: 'Střelce si nevšímej. Vezmi zpět pěšce e5 jezdcem z g4.',
+          instruction: 'Vezmi na e5 jezdcem g4',
+          hint: 'Bere jezdec z g4, ne ten na c6.',
+        },
+        e10: {
+          say: 'Bílý bere střelce. A teď: jezdec d3. Mat.',
+          instruction: 'Táhni jezdcem z e5 na d3',
+          hint: 'Jezdec z e5 skočí na d3. Než zapochybuješ, podívej se na sloupec e.',
+        },
+        e11: {
+          say: 'Dušený mat. Král nemá pole: obklopují ho vlastní dáma, střelec a jezdec. A pěšec e2 jezdce vzít nemůže, protože tím by otevřel sloupec tvé dámě na e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Laskerova past',
+        summary:
+          'Jediná past v zahájení, kde proměna v dámu prohrává a proměna v jezdce vyhrává. Slabší proměna v sedmém tahu.',
+        opening: 'Odmítnutý dámský gambit, Albinův protigambit',
+        risk: 'Pěšec',
+        theme: 'Slabá proměna',
+        caution:
+          'Albinův je gambit: dáváš pěšce bez záruky. Past vyjde, jen když bílý v pátém tahu zahraje přirozené Sd2.',
+        e1: {
+          say: 'Albinův protigambit. Hraješ černými a nakonec proměníš pěšce v jezdce, ne v dámu.',
+        },
+        e2: {
+          say: 'Odpověz d5.',
+          instruction: 'Zahraj d5',
+        },
+        e3: {
+          say: 'A Albin: e5.',
+          instruction: 'Zahraj e5',
+        },
+        e4: {
+          say: 'Postup pěšcem d na d4. Vyhnat ho odtud bude velmi těžké.',
+          instruction: 'Zahraj d4',
+        },
+        e5: {
+          say: 'Bílý hraje e3, aby se pěšce d4 zbavil. To je ta chyba: tah otevírá diagonálu k jeho králi.',
+        },
+        e6: {
+          say: 'Střelec b4, šach.',
+          instruction: 'Táhni střelcem na b4',
+        },
+        e7: {
+          say: 'Vezmi na e3 pěšcem d4.',
+          instruction: 'Vezmi na e3',
+        },
+        e8: {
+          say: 'Bílý bere střelce a myslí si, že je na tom dobře. Tvůj pěšec e3 je zatím dvě pole od proměny a f2 drží jen král.',
+        },
+        e9: {
+          say: 'Vezmi na f2, šach.',
+          instruction: 'Vezmi na f2 pěšcem e3',
+        },
+        e10: {
+          say: 'A teď tah, o kterém tahle lekce je: vezmi jezdce na g1 a proměň se v **jezdce**. Se šachem.',
+          instruction: 'Vezmi na g1 a proměň se v jezdce',
+          hint: 'Na poli g1 stojí bílý jezdec. V nabídce proměny vyber jezdce, ne dámu.',
+        },
+        e11: {
+          say: 'Věž bere zpět. Střelec g4, šach, a bílá dáma je ztracená.',
+          instruction: 'Táhni střelcem na g4',
+        },
+        e12: {
+          say: 'Král je v šachu po diagonále, a ať udělá cokoli, střelec vezme dámu na d1. Proměna v dámu by šach dala také, jenže bílý by ji vzal a nic by nezbylo. Je to jediná slabší proměna v zahájení, kterou potřebuješ znát.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Noemova archa',
+        summary:
+          'Tři černí pěšci postoupí a bílý střelec zůstane bez jediného pole. Nejstarší past španělské hry.',
+        opening: 'Španělská hra',
+        risk: 'Nic',
         theme: 'Chycená figura',
+        caution:
+          'Bílý střelec musí ustoupit na b3 a tvoji pěšci a a b musí projít bez protihry. To se nestane proti každému.',
+        e1: {
+          say: 'Španělská hra. Hraješ černými a zavřeš bílého střelce pěšci. Říká se tomu Noemova archa, protože past je stará jako potopa.',
+        },
+        e2: {
+          say: 'Odpověz e5.',
+          instruction: 'Zahraj e5',
+        },
+        e3: {
+          say: 'Kryj svého pěšce.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e4: {
+          say: 'Střelec b5 útočí na obránce e5. Zažeň ho tahem a6.',
+          instruction: 'Zahraj a6',
+        },
+        e5: {
+          say: 'Podepři pěšce e5 podruhé.',
+          instruction: 'Zahraj d6',
+        },
+        e6: {
+          say: 'Bílý otevírá centrum. Odpověz b5: střelci už docházejí pole.',
+          instruction: 'Zahraj b5',
+        },
+        e7: {
+          say: 'Střelec se schová na b3. Podívej se, kam může utéct: a2 a c2 zabírají jeho pěšci, a4 a c4 budou držet tvoji. Nezbývá mu nic.',
+        },
+        e8: {
+          say: 'Vyměň v centru: jezdec bere d4.',
+          instruction: 'Vezmi na d4 jezdcem',
+        },
+        e9: {
+          say: 'Vezmi zpět pěšcem.',
+          instruction: 'Vezmi na d4 pěšcem e5',
+        },
+        e10: {
+          say: 'To je ta chyba: dáma bere zpět na d4, místo aby se bílý postaral o střelce. Teď ji honíš a každý takový tah posouvá pěšce ke střelci.',
+        },
+        e11: {
+          say: 'Pěšec c5: útočí na dámu.',
+          instruction: 'Zahraj c5',
+        },
+        e12: {
+          say: 'Střelec e6: zase ji honíš a přitom se vyvíjíš.',
+          instruction: 'Táhni střelcem na e6',
+        },
+        e13: {
+          say: 'Zakryj šach střelcem.',
+          instruction: 'Táhni střelcem na d7',
+        },
+        e14: {
+          say: 'A poslední pěšec: c4. Střelec na b3 je v síti.',
+          instruction: 'Zahraj c4',
+        },
+        e15: {
+          say: 'Střelec nemá pole: a2 a c2 mu zavírají vlastní pěšci, a4 a c4 drží tvoji. V příštím tahu padne. Pamatuj si mechanismus, ne pořadí tahů: pěšci umějí chytit figuru a střelec, který ustoupí na kraj, bývá často ztracený.',
+        },
+      },
+      'piege-englund': {
+        title: 'Englundova past',
+        summary:
+          'Dáváš pěšce v prvním tahu, a když bílý přirozeně vyvine střelce, dostane v osmém tahu mat.',
+        opening: 'Englundův gambit',
+        risk: 'Pěšec',
+        theme: 'Mat na poslední řadě',
+        caution:
+          'Tahle past hned stojí pěšce a dobrý hráč ho nevrátí. Když v šestém tahu zahraje Jc3, máš horší pozici a nic za to. Schovej si ji na rychlé partie.',
+        e1: {
+          say: 'Bílý zahajuje d4. Englundův gambit hned odpoví nabídkou pěšce a nastraží past, která končí matem.',
+        },
+        e2: {
+          say: 'Postup e5. Bílý vezme, a přesně to chceme.',
+          instruction: 'Zahraj e5',
+        },
+        e3: {
+          say: 'Pěšec je pryč. Nezískáváme ho zpět, útočíme. Jezdec na c6, proti pěšci e5.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e4: {
+          say: 'Bílý kryje jezdcem na f3. Přidej útočníka: dáma na e7.',
+          instruction: 'Táhni dámou na e7',
+        },
+        e5: {
+          say: 'Zase kryje, střelcem na f4. Teď dáma udeří na b4: šach a zároveň útok na střelce f4 i pěšce b2.',
+          instruction: 'Táhni dámou na b4 se šachem',
+        },
+        e6: {
+          say: 'Zakryje se střelcem na d2. Vezmi pěšce b2: dáma vstupuje do jeho tábora.',
+          instruction: 'Vezmi na b2 dámou',
+        },
+        e7: {
+          say: 'To je ta chyba. Střelec jde na c3, aby napadl dámu a zavřel sloupec. Vypadá to silně. Prohrává to.',
+        },
+        e8: {
+          say: 'Střelec b4. Vážeš střelce c3 ke králi: nemůže táhnout a tvá dáma je v bezpečí.',
+          instruction: 'Táhni střelcem na b4',
+          hint: 'Střelec z f8 vyjde na b4, na diagonálu, která vede k bílému králi na e1.',
+        },
+        e9: {
+          say: 'Kryje střelce dámou. Vezmi ho i tak.',
+          instruction: 'Vezmi na c3 střelcem',
+        },
+        e10: {
+          say: 'Bere zpět dámou a pole c1 je prázdné. Dáma c1: mat.',
+          instruction: 'Táhni dámou na c1',
+          hint: 'Poslední řadu bílého zavírá vlastní jezdec na b1. Věž z a1 nemůže přijít na pomoc.',
+        },
+        e11: {
+          say: 'Podívej se, proč je to mat: jezdec z b1 se nikdy nepohnul a nepustí vlastní věž z a1 na c1. Král nemá kam utéct ani kdo by ho bránil. Mat na poslední řadě v osmi tazích.',
+        },
+        e12: {
+          say: 'Teď hraješ bílými, černá dáma stojí na b2. Střelec na c3 prohrává. Existuje tah, který drží.',
+        },
+        e13: {
+          say: 'Jezdec c3. Zavře diagonálu stejně jako střelec, ale nedá se tak osudně navázat ke králi.',
+          instruction: 'Táhni jezdcem na c3',
+          hint: 'Na c3 musí přijít lehká figura. Ne ta, na kterou myslíš.',
+        },
+        e14: {
+          say: 'Střelec stejně přijde na b4, ale vazba už není smrtelná: tvá věž na a1 hlídá poslední řadu a dáma není zavřená. Pěšec navíc ti zůstává. Obecné poučení: když ti někdo velmi brzy nabízí pěšce, nebezpečný není pěšec, ale figura, kterou tě láká táhnout.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Rybářský prut',
+        summary:
+          'Na g4 pověsíš jezdce jako návnadu, přidáš pěšce na h5, a kdo se chytí, dostane mat po sloupci h.',
+        opening: 'Španělská hra',
+        risk: 'Jezdec',
+        theme: 'Otevřený sloupec na krále po rošádě',
+        caution:
+          'Když bílý jezdce nevezme, máš visícího jezdce a postoupeného pěšce h pro nic. Past funguje jen na toho, kdo bere bez přemýšlení.',
+        e1: {
+          say: 'Rybářský prut: jezdec na g4 je návnada, pěšec h5 vlasec. Kdo se chytí, otevře sloupec h na vlastního krále.',
+        },
+        e2: {
+          say: 'Začínáme úplně normální španělskou. Odpověz v centru.',
+          instruction: 'Zahraj e5',
+        },
+        e3: {
+          say: 'Kryj pěšce jezdcem.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e4: {
+          say: 'Střelec jde na b5. Vyviň královského jezdce.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e5: {
+          say: 'Bílý dělá rošádu. Teď návnada: jezdec na g4. Nehrozí skoro ničím a dá se napadnout.',
+          instruction: 'Táhni jezdcem na g4',
+        },
+        e6: {
+          say: 'Pěšec h3 útočí na jezdce. Běžný hráč by ustoupil. Ty ho tam necháš.',
+        },
+        e7: {
+          say: 'Postup h5. Jednou kryješ jezdce a hlavně chystáš otevření sloupce h.',
+          instruction: 'Zahraj h5',
+          hint: 'Pěšec h7 jde o dvě pole. Jezdec zůstává, kde je.',
+        },
+        e8: {
+          say: 'Vzal jezdce. Vezmi zpět pěšcem h: sloupec h se otevře a tvá věž na h8 už kouká na jeho krále.',
+          instruction: 'Vezmi zpět na g4 pěšcem h',
+        },
+        e9: {
+          say: 'Jeho jezdec ustupuje na e1, aby hlídal h4. Přesto přiveď dámu na h4.',
+          instruction: 'Táhni dámou na h4',
+        },
+        e10: {
+          say: 'Hraje f3, aby pěšce vyhnal. Postup s ním na g3: útočí na h2, na pole, které chce tvá dáma.',
+          instruction: 'Zahraj g3',
+          hint: 'Pěšec g4 jde o jedno pole. Nic nebere, kryje.',
+        },
+        e11: {
+          say: 'Dáma h2. Kryje ji pěšec g3, král ji vzít nemůže a nemá kam. Mat.',
+          instruction: 'Táhni dámou na h2',
+        },
+        e12: {
+          say: 'Tenhle mechanismus je důležitý daleko za hranicemi téhle pasti: pěšec, který kryje pole, kam dáma dopadne, udělá z obyčejného šachu mat. Tady je to pěšec g3 a vzešel z jezdce daného o tři tahy dřív.',
+        },
+        e13: {
+          say: 'Hraješ bílými. Jezdec na g4 je napadený a kryje ho h5. Když ho vezmeš, otevřeš vlastní sloupec h. Neber ho.',
+        },
+        e14: {
+          say: 'Zahraj d4, v centru. Návnady si nevšímáš a otevíráš pozici: to je vždycky správná odpověď na předčasný útok na křídle.',
+          instruction: 'Zahraj d4',
+          hint: 'Na útok na křídle odpověz tahem v centru.',
+        },
+        e15: {
+          say: 'Jezdec jde lovit na f2, ale je to jen pěšec a tvá pozice je zdravá. Pamatuj si pravidlo: na útok na křídle se odpovídá v centru. Platí to oběma směry.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Damianova obrana',
+        summary: 'Černý kryje pěšce tahem f6. Dáš jezdce a o čtyři tahy později máš věž.',
+        opening: 'Otevřená hra',
+        risk: 'Nic',
+        theme: 'Král bez únikového pole',
+        caution:
+          'Tohle není past, kterou kladeš: je to trest, který je třeba umět vykonat, když přijde příležitost. f6 je špatný tah, ne návnada.',
+        e1: {
+          say: 'Damianova obrana není obrana, je to chyba. Jenže pod 1000 je tak častá, že je nutné umět ji potrestat.',
+        },
+        e2: {
+          say: 'Královský pěšec.',
+          instruction: 'Zahraj e4',
+        },
+        e3: {
+          say: 'Jezdec f3, útok na e5.',
+          instruction: 'Táhni jezdcem na f3',
+        },
+        e4: {
+          say: 'A je tu f6. Černý kryje pěšce jediným tahem, který bere vlastním figurám pole f6 a otevírá tvé dámě diagonálu na e8.',
+        },
+        e5: {
+          say: 'Vezmi na e5 jezdcem. Obětuješ ho a víš proč.',
+          instruction: 'Vezmi na e5 jezdcem',
+          hint: 'Jezdec z f3 bere pěšce e5. Ano, hned ho vezmou zpět.',
+        },
+        e6: {
+          say: 'Vzal zpět. Dáma h5, šach. Král nemá dobrý úkryt: pěšec opustil f6 a diagonála je otevřená.',
+          instruction: 'Táhni dámou na h5 se šachem',
+        },
+        e7: {
+          say: 'Zakryje se tahem g6. Vezmi pěšce e5 se šachem a podívej se na diagonálu: dáma teď kouká na věž h8.',
+          instruction: 'Vezmi na e5 dámou',
+        },
+        e8: {
+          say: 'Zakryje šach dámou. Vezmi věž.',
+          instruction: 'Vezmi na h8 dámou',
+          hint: 'Dáma z e5 běží přes f6 a g7 na h8.',
+        },
+        e9: {
+          say: 'Spočítej to: dáváš jezdce, bereš dva pěšce a věž. Jasný zisk a pozice černého je v troskách.',
+        },
+        e10: {
+          say: 'Teď hraješ černými a jezdec právě vzal na e5. Vzít zpět pěšcem prohrává. Existuje tah, který drží.',
+        },
+        e11: {
+          say: 'Dáma e7. Nebereš zpět: útočíš na jezdce, míříš i na pěšce e4 a král zůstává krytý.',
+          instruction: 'Táhni dámou na e7',
+          hint: 'Jezdce neber. Napadni ho.',
+        },
+        e12: {
+          say: 'Jezdec musí odejít a potom získáš pěšce e4. Pořád stojíš o něco hůř, ale partie žije. Poučení: když ti někdo podává figuru blízko tvého krále, nejdřív spočítej, co se stane, když ji nevezmeš.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Petrovova past',
+        summary: 'Černý opakuje tvé tahy o jeden tah déle, než má. Odtažný šach a jeho dáma padne.',
+        opening: 'Petrovova obrana',
+        risk: 'Nic',
+        theme: 'Odtažný šach',
+        caution:
+          'Černý má jednoduchou a známou obranu. Nespoléhej na to proti někomu, kdo Petrova opravdu hraje: je to past na opičení, ne na teorii.',
+        e1: {
+          say: 'Petrov: černý odpovídá jezdcem na jezdce. Myšlenka je zdravá, ale opakovat o tah navíc stojí dámu.',
+        },
+        e2: {
+          say: 'Královský pěšec.',
+          instruction: 'Zahraj e4',
+        },
+        e3: {
+          say: 'Jezdec f3. Odpoví jezdcem f6: nekryje svého pěšce, útočí na tvého.',
+          instruction: 'Táhni jezdcem na f3',
+        },
+        e4: {
+          say: 'Vezmi na e5. Bude ho lákat vzít zpět symetricky.',
+          instruction: 'Vezmi na e5 jezdcem',
+        },
+        e5: {
+          say: 'A vzal na e4. To je klasická chyba: oba jezdci jsou v centru, ale na tahu jsi ty.',
+        },
+        e6: {
+          say: 'Dáma e2. Postaví se na sloupec černého krále a mezi nimi stojí tvůj jezdec: přesně to chceš.',
+          instruction: 'Táhni dámou na e2',
+          hint: 'Postav dámu do jedné linie s jeho králem na sloupci e.',
+        },
+        e7: {
+          say: 'Ustoupí jezdcem na f6. Teď stojí mezi tvou dámou a jeho králem jen tvůj jezdec e5. Když se pohne, je to šach.',
+        },
+        e8: {
+          say: 'Jezdec c6. Odtažný šach, a na novém poli jezdec útočí na dámu.',
+          instruction: 'Táhni jezdcem na c6',
+          hint: 'Jezdec z e5 odchází, útočí na dámu d8 a odkrývá šach tvé dámy.',
+        },
+        e9: {
+          say: 'Na šach musí odpovědět. Dáma pořád visí.',
+          instruction: 'Vezmi dámu na d8',
+        },
+        e10: {
+          say: 'Dáma za jezdce. Mechanismus k zapamatování: figura, která odchází se šachem, může jít kamkoli, i na kryté pole.',
+        },
+        e11: {
+          say: 'Hraješ černými. Tvůj jezdec je na e4, jeho dáma na e2 a za jezdcem stojí tvůj král. Ustoupit jezdcem znamená přijít o dámu.',
+        },
+        e12: {
+          say: 'Dáma e7. Postavíš dámu před krále: když teď jeho jezdec odejde, žádný odtažný šach není, jen výměna dam.',
+          instruction: 'Táhni dámou na e7',
+          hint: 'Jezdcem netáhni. Ochraň sloupec e jinak.',
+        },
+        e13: {
+          say: 'Musí ustoupit, pěšce získáš zpět a partie je vyrovnaná. Pamatuj: když tvou figuru váže vzdálená dáma, často je správné postavit do cesty vlastní dámu, ne utíkat.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Mortimerova past',
+        summary:
+          'Schválně ustoupíš vyvinutým jezdcem a nabídneš pěšce. Kdo ho vezme, přijde o figuru.',
+        opening: 'Španělská hra',
+        risk: 'Pěšec a tempo',
+        theme: 'Dvojí útok se šachem',
+        caution:
+          'Ústup jezdcem na e7 je objektivně špatný tah: ztrácíš tempo a zavíráš vlastního střelce. Když bílý odmítne, stojíš prostě hůř.',
+        e1: {
+          say: 'Mortimerova past chce ošklivý tah: ustoupit vyvinutým jezdcem a nabídnout pěšce, který se vzít nedá.',
+        },
+        e2: {
+          say: 'Normální španělská. Odpověz v centru.',
+          instruction: 'Zahraj e5',
+        },
+        e3: {
+          say: 'Kryj svého pěšce.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e4: {
+          say: 'Střelec na b5. Vyviň královského jezdce.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e5: {
+          say: 'Zahraje klidně d3. Dobře se podívej: pole d2 je teď prázdné a diagonála a5-e1 vede až k jeho králi. Celá past je právě tam.',
+        },
+        e6: {
+          say: 'Ustup jezdcem z c6 na e7. Pěšce e5 dáváš. Schválně.',
+          instruction: 'Táhni jezdcem z c6 na e7',
+          hint: 'Ustupuje jezdec z c6, ne ten z f6.',
+        },
+        e7: {
+          say: 'Vzal pěšce. Zahraj c6: útočíš na střelce a hlavně uvolňuješ dámě cestu na a5.',
+          instruction: 'Zahraj c6',
+          hint: 'Pěšec c7 jde o jedno pole a útočí na střelce b5.',
+        },
+        e8: {
+          say: 'Střelec ustupuje na c4 a b5 je volné. Dáma a5: šach a po páté řadě kouká na jezdce e5.',
+          instruction: 'Táhni dámou na a5 se šachem',
+        },
+        e9: {
+          say: 'Zakryje se jezdcem na c3. Vezmi jezdce e5.',
+          instruction: 'Vezmi na e5 dámou',
+        },
+        e10: {
+          say: 'Figura za pěšce. Umožnil to jeho tah d3: bez něj by a5 nebyl šach a past by neexistovala.',
+        },
+        e11: {
+          say: 'Hraješ bílými. Černý jezdec právě ustoupil na e7 a pěšec e5 vypadá zadarmo. Neber ho.',
+        },
+        e12: {
+          say: 'Udělej rošádu. Otráveného pěšce si nevšímáš a uklízíš krále: to, co ti černý právě dal, je tempo, ne pěšec.',
+          instruction: 'Udělej malou rošádu',
+          hint: 'Pěšec e5 je návnada. Zahraj nejzdravější tah v pozici.',
+        },
+        e13: {
+          say: 'Tvůj král je v bezpečí, jeho jezdec ztratil dva tahy a pěšec e5 padne později za dobrých podmínek. Pravidlo: pěšec nabídnutý tahem, který vypadá špatně, bývá skoro vždycky otrávený.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Sibiřská past',
+        summary:
+          'Proti Smith-Morrovu gambitu se tvá dáma a jezdec setkají na h2. Mat přijde v desátém tahu.',
+        opening: 'Sicilská, Smith-Morrův gambit',
+        risk: 'Nic: pěšce navíc už máš',
+        theme: 'Mat krytou dámou',
+        caution:
+          'Past vyjde, jen když bílý v devátém tahu zahraje h3. Kdo Smith-Morru zná, hraje g3 a nezískáš nic, ale pěšec ti zůstane.',
+        e1: {
+          say: 'Smith-Morrův gambit: bílý dává pěšce za vývin. Sibiřská past je trest pro toho, kdo ho hraje bez znalostí.',
+        },
+        e2: {
+          say: 'Sicilská obrana.',
+          instruction: 'Zahraj c5',
+        },
+        e3: {
+          say: 'Bílý hraje d4. Vezmi.',
+          instruction: 'Vezmi na d4 pěšcem c',
+        },
+        e4: {
+          say: 'A tady je gambit: c3 nabízí druhého pěšce, aby otevřel linie. Přijmeme.',
+        },
+        e5: {
+          say: 'Vezmi na c3.',
+          instruction: 'Vezmi na c3 pěšcem d',
+        },
+        e6: {
+          say: 'Bílý bere zpět jezdcem. Vyviň svého.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e7: {
+          say: 'Zahraj e6. Pevné, a uvolní královského střelce.',
+          instruction: 'Zahraj e6',
+        },
+        e8: {
+          say: 'Jeho střelec přišel na c4. Dáma c7: postaví se na diagonálu, která vede rovnou na h2, ke králi po budoucí rošádě.',
+          instruction: 'Táhni dámou na c7',
+          hint: 'Dáma vyjde na c7, na diagonálu c7-h2.',
+        },
+        e9: {
+          say: 'Bílý dělá rošádu. Vyviň královského jezdce.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e10: {
+          say: 'Bílý hraje dámou na e2. Teď návnada: jezdec na g4. Kryje pole h2, kam chce tvá dáma.',
+          instruction: 'Táhni jezdcem na g4',
+          hint: 'Jezdec z f6 skočí na g4. Podívej se, které pole odtud kryje.',
+        },
+        e11: {
+          say: 'Bílý hraje h3, aby ho vyhnal. To je ta chyba: pěšec opustil h2 a dáma tam už jen dopadne, pokud získáš tempo.',
+        },
+        e12: {
+          say: 'Jezdec d4. Neustupuješ: útočíš na jeho dámu a získáš přesně to tempo, které potřebuješ.',
+          instruction: 'Táhni jezdcem z c6 na d4',
+          hint: 'Jezdec z c6 skočí na d4 a útočí na dámu e2.',
+        },
+        e13: {
+          say: 'Bílý jezdce vezme. Dáma h2: kryje ji jezdec z g4, král ji vzít nemůže. Mat.',
+          instruction: 'Táhni dámou na h2',
+        },
+        e14: {
+          say: 'Dvě figury stačí, když jedna kryje pole, na které dopadne druhá. Je to nejvýnosnější schéma v šachu a uvidíš ho všude.',
+        },
+        e15: {
+          say: 'Hraješ bílými. Jeho jezdec se právě postavil na g4 a dáma míří na h2. Tah h3 hned prohrává.',
+        },
+        e16: {
+          say: 'Zahraj g3. Pěšec vstoupí do diagonály c7-h2: dáma nemá cestu a past přestane existovat.',
+          instruction: 'Zahraj g3',
+          hint: 'Jezdce nehoň. Přeruš diagonálu dámy.',
+        },
+        e17: {
+          say: 'Hrozba je pryč a ve svém gambitu můžeš pokračovat. Obecná odpověď: proti dámě ve spojení s figurou je lepší zavřít linii než honit figuru.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Past v postupové francouzské',
+        summary:
+          'Třikrát napadneš pěšce d4. Když bílý vyvine střelce na d3, řetěz se zhroutí a ty získáš pěšce.',
+        opening: 'Francouzská obrana, postupová varianta',
+        risk: 'Nic',
+        theme: 'Přetížený obránce',
+        caution:
+          'Tahle past získá pěšce, ne figuru. Zato se objevuje pořád a prohrávající tah Sd3 je úplně přirozený.',
+        e1: {
+          say: 'Postupová francouzská. Bílý uzamkne centrum a celá partie se točí kolem jediného pěšce: toho na d4.',
+        },
+        e2: {
+          say: 'Francouzská začíná tahem e6.',
+          instruction: 'Zahraj e6',
+        },
+        e3: {
+          say: 'A d5, výzva centru.',
+          instruction: 'Zahraj d5',
+        },
+        e4: {
+          say: 'Bílý postoupí e5 a zavře centrum. Pěšce e5 kryje d4 a právě d4 je skutečným cílem celé varianty.',
+        },
+        e5: {
+          say: 'Napadni základnu: c5.',
+          instruction: 'Zahraj c5',
+        },
+        e6: {
+          say: 'Bílý kryje tahem c3. Přidej útočníka: jezdec c6.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e7: {
+          say: 'A třetí: dáma b6. Pěšec d4 je třikrát napadený a dvakrát krytý.',
+          instruction: 'Táhni dámou na b6',
+          hint: 'Dáma vyjde na b6, na diagonálu, která míří na d4 a f2.',
+        },
+        e8: {
+          say: 'Tady je chyba: střelec d3. Vypadá to jako vývin, ale zavírá vlastní dámě krytí d4 a jezdec pořád stojí na b1.',
+        },
+        e9: {
+          say: 'Vezmi na d4.',
+          instruction: 'Vezmi na d4 pěšcem c',
+        },
+        e10: {
+          say: 'Bílý bere zpět pěšcem c. Vezmi znovu, jezdcem.',
+          instruction: 'Vezmi na d4 jezdcem',
+          hint: 'Jezdec z c6 bere na d4, i když ho hned vezmou zpět.',
+        },
+        e11: {
+          say: 'A ty bereš zpět dámou. Dopadne na d4 a cestou zasáhne střelce d3.',
+          instruction: 'Vezmi zpět na d4 dámou',
+        },
+        e12: {
+          say: 'Čistý pěšec a jeho střelec ještě musí táhnout. Mechanismus: počítej útočníky a obránce pěšce a udeř ve chvíli, kdy se počet převáží.',
+        },
+        e13: {
+          say: 'Hraješ bílými. Pěšec d4 je třikrát napadený. Sd3 ztrácí pěšce. Najdi tah, který počet udrží.',
+        },
+        e14: {
+          say: 'Střelec e2. Skromné, ale nezabírá d3 a nebere d4 žádného obránce.',
+          instruction: 'Táhni střelcem na e2',
+          hint: 'Střelec z f1 vyjde, ale ne na pole, které vypadá nejaktivněji.',
+        },
+        e15: {
+          say: 'Počet drží a pozice se dá hrát. Pamatuj: v zavřené struktuře není nejaktivnější pole vždycky to správné, rozhoduje počet obránců.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Past v přijatém dámském gambitu',
+        summary:
+          'Černý vezme pěšce c4 a snaží se ho udržet tahem b5. O dva tahy později bereš věž.',
+        opening: 'Přijatý dámský gambit',
+        risk: 'Pěšec',
+        theme: 'Otevřená dlouhá diagonála',
+        caution:
+          'Past vyjde, jen když černý zahraje b5 a pak vezme na b5 zpět pěšcem c. Kdo hraje správně, pěšce vrátí a nic se nestane.',
+        e1: {
+          say: 'Dámský gambit: nabízíš pěšce c4. Vzít ho je úplně v pořádku, snažit se ho udržet ne.',
+        },
+        e2: {
+          say: 'Začínáme tahem d4.',
+          instruction: 'Zahraj d4',
+        },
+        e3: {
+          say: 'A c4, gambit. Černý bere.',
+          instruction: 'Zahraj c4',
+        },
+        e4: {
+          say: 'Zahraj klidně e3. Chystáš se získat pěšce zpět střelcem a čekáš, jestli ho černý zkusí udržet.',
+          instruction: 'Zahraj e3',
+          hint: 'Skromný tah pěšcem, který otevírá diagonálu střelci z f1.',
+        },
+        e5: {
+          say: 'A je tu b5. Černý chce pěšce udržet za každou cenu. Podívej se, co tím způsobil: pole b7 je prázdné a dlouhá diagonála vede k jeho věži na a8.',
+        },
+        e6: {
+          say: 'a4. Napadáš řetěz u základny.',
+          instruction: 'Zahraj a4',
+        },
+        e7: {
+          say: 'Černý kryje tahem c6. Vezmi na b5.',
+          instruction: 'Vezmi na b5 pěšcem a',
+        },
+        e8: {
+          say: 'Bere zpět pěšcem c, a to je rozhodující chyba. Pole c6 je teď prázdné také: diagonála f3-a8 je úplně volná.',
+        },
+        e9: {
+          say: 'Dáma f3. Kouká na věž a8 přes celou šachovnici.',
+          instruction: 'Táhni dámou na f3',
+          hint: 'Dáma vyjde na f3, na diagonálu přes e4, d5, c6 a b7.',
+        },
+        e10: {
+          say: 'Černý se zakryje jezdcem na c6, ale nic ho nekryje. Vezmi ho se šachem.',
+          instruction: 'Vezmi na c6 dámou',
+        },
+        e11: {
+          say: 'Zakryje se střelcem na d7. Vezmi věž.',
+          instruction: 'Vezmi na a8 dámou',
+        },
+        e12: {
+          say: 'Věž za pěšce. Poučení platí pro každý gambit: problém není vzatý pěšec, ale řada pěšcových tahů, které se vymýšlejí, aby zůstal.',
+        },
+        e13: {
+          say: 'Hraješ černými, máš pěšce c4 a bílý hraje a4. Krýt tahem c6 otevře diagonálu. Existuje něco mnohem lepšího.',
+        },
+        e14: {
+          say: 'Zahraj e6. Pěšce pustíš a vyvíjíš se: tak se přijatý dámský gambit hraje odjakživa.',
+          instruction: 'Zahraj e6',
+          hint: 'Přestaň pěšce bránit. Otevři cestu královskému střelci.',
+        },
+        e15: {
+          say: 'Bílý získá pěšce zpět, tvá pozice je zdravá a věž na a8 je pořád na místě. Pěšec vrácený ve správnou chvíli je lepší než pěšec držený v nesprávnou.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Past ve skotské',
+        summary:
+          'Bílý vymění na c6 příliš brzy. Tvá dáma udeří zároveň na f2 i na jezdce a máš pěšce navíc, zatímco jeho král vězí uprostřed.',
+        opening: 'Skotská hra',
+        risk: 'Nic',
+        theme: 'Dvojí úder dámou',
+        caution:
+          'Tahle past získá pěšce a právo soupeře na rošádu, ne figuru. Bílý má lepší obranu, než je ta zdejší: zisk je skromný, ale skutečný.',
+        e1: {
+          say: 'Skotská otevírá centrum velmi brzy. Hru z toho mají obě strany a zůstane jedno křehké pole: f2.',
+        },
+        e2: {
+          say: 'Odpověz v centru.',
+          instruction: 'Zahraj e5',
+        },
+        e3: {
+          say: 'Kryj svého pěšce.',
+          instruction: 'Táhni jezdcem na c6',
+        },
+        e4: {
+          say: 'Bílý hraje d4, skotská. Vezmi.',
+          instruction: 'Vezmi na d4 pěšcem e',
+        },
+        e5: {
+          say: 'Bere zpět jezdcem. Střelec c5: vyjde a míří na f2, nejslabší pole v jeho táboře.',
+          instruction: 'Táhni střelcem na c5',
+        },
+        e6: {
+          say: 'A tady je chyba: vymění na c6. Vypadá to neškodně, ale zanedbá obranu f2 a jezdce nechá nekrytého.',
+        },
+        e7: {
+          say: 'Dáma f6. Jedním tahem útočí na f2 i na jezdce c6.',
+          instruction: 'Táhni dámou na f6',
+          hint: 'Dáma vyjde na f6: podívej se na sloupec f a na šestou řadu.',
+        },
+        e8: {
+          say: 'Bílý kryje f2 dámou na d2. Jezdce na c6 teď nekryje vůbec nic, ale existuje něco lepšího než ho vzít.',
+        },
+        e9: {
+          say: 'Vezmi na f2 se šachem. Dáváš dámu a víš, co za ni dostaneš.',
+          instruction: 'Vezmi na f2 dámou se šachem',
+          hint: 'Než ten tah posoudíš, spočítej figury, které padnou.',
+        },
+        e10: {
+          say: 'Bílý bere zpět. Střelec f2, zase šach, a tentokrát bereš jeho dámu.',
+          instruction: 'Vezmi na f2 střelcem',
+        },
+        e11: {
+          say: 'Král bere zpět. A teď si vezmeš jezdce na c6.',
+          instruction: 'Vezmi na c6 pěšcem d',
+        },
+        e12: {
+          say: 'Sečti to: pěšec navíc, jeho král uprostřed a bez práva na rošádu. Je to málo i hodně: na téhle úrovni král bez rošády často prohraje sám od sebe.',
+        },
+        e13: {
+          say: 'Hraješ bílými, jezdec na d4, černý střelec na c5. Výměna na c6 daruje pěšce. Raději se vyvíjej.',
+        },
+        e14: {
+          say: 'Střelec e3. Kryješ jezdce d4, nepřímo zpevňuješ f2 a nabízíš výměnu střelce, který tě ruší.',
+          instruction: 'Táhni střelcem na e3',
+          hint: 'Vyviň dámského střelce a podepři jím jezdce d4.',
+        },
+        e15: {
+          say: 'Černá dáma přijde na f6, ale f2 je kryté a nic nevisí. Pamatuj: výměna, která „zjednodušuje“, bývá často darovaným tempem; zkontroluj, co tím přestáváš bránit.',
+        },
+      },
+    },
+    repertoire: {
+      title: 'Rozumět zahájením',
+      description:
+        'Šest zahájení, která potkáš nejčastěji, vysvětlených myšlenkami, ne variantami. Cíl: vědět, co dělat v 8. tahu, i když soupeř nezahrál podle knihy.',
+      italienne: {
+        title: 'Italská hra',
+        summary: 'Nejstarší, nejpřirozenější. Každá figura k centru, bez oklik.',
+        e1: {
+          say: 'Italská je nejpřímější vývin, jaký existuje. Pěšec v centru, jezdec, střelec. Tři tahy, tři splněné principy.',
+        },
+        e2: {
+          say: 'Začni královským pěšcem.',
+          instruction: 'Zahraj e4',
+        },
+        e3: {
+          say: 'Jezdec f3. Útočí na pěšce e5 a míří do centra.',
+          instruction: 'Táhni jezdcem na f3',
+        },
+        e4: {
+          say: 'A teď tah, který dal zahájení jméno: střelec c4. Míří na f7, nejslabší pole černého, dokud král neudělá rošádu.',
+          instruction: 'Táhni střelcem na c4',
+          hint: 'Střelec z f1 vyjde po diagonále na c4.',
+        },
+        e5: {
+          say: 'Tohle je typická pozice. Obě strany mají pěšce v centru a venku jezdce a střelce. Říká se jí Giuoco Piano, „tichá hra“.',
+        },
+        e6: {
+          say: 'Myšlenka bílého odtud: rošáda, pak c3 a d4 a velké pěšcové centrum. Myšlenka černého: totéž zrcadlově, s c6 a d5.',
+        },
+        e7: {
+          say: 'Past, kterou je třeba znát: nikdy netáhni dámou na h5 s nadějí na rychlý mat. Černý se ubrání a honí dámu, zatímco se vyvíjí. Ty ztratíš tři tempa, on tři získá.',
+        },
+      },
+      espagnole: {
+        title: 'Španělská hra',
+        summary: 'Nejhranější zahájení na nejvyšší úrovni už sto padesát let.',
+        e1: {
+          say: 'Začátek je stejný jako v italské, ale střelec jde na b5 místo na c4. Ta malá změna promění celou partii.',
+        },
+        e2: {
+          say: 'Táhni střelcem na b5. Útočí na jezdce c6, který kryje pěšce e5.',
+          instruction: 'Táhni střelcem na b5',
+        },
+        e3: {
+          say: 'Černý skoro vždy odpoví a6, aby střelce vyhnal. To je Morphyho tah a je to otázka: střelec bere, nebo ustoupí?',
+        },
+        e4: {
+          say: 'Braní na c6 dá černému zdvojené pěšce, ale i dvojici střelců: to je výměnná varianta, snadno hratelná a jednoduchá. Ústup na a4 udrží napětí: to je hlavní varianta a hráli ji všichni mistři světa.',
+        },
+        e5: {
+          say: 'Hluboká myšlenka španělské: hrozba na c6 není okamžitá: když pěšce e5 vezmeš hned, černý ho na d4 získá zpět. Je to **dlouhodobý** tlak, který černého trápí dvacet tahů.',
+        },
+        e6: {
+          say: 'Hlavně si pamatuj tohle: ve španělské hraje bílý pomalu. c3, d3, Jbd2, Jf1, Jg3: jezdec obejde celou šachovnici, aby se připojil k útoku. Říká se tomu španělský manévr.',
+        },
+      },
+      sicilienne: {
+        title: 'Sicilská obrana',
+        summary: 'Nejbojovnější odpověď na 1.e4. Nevyvážená od prvního tahu.',
+        e1: {
+          say: 'Na 1.e4 odpovídá sicilská c5. Ne e5, které dává symetrickou hru, ale c5, které hned vytvoří nerovnováhu.',
+        },
+        e2: {
+          say: 'Zahraj c5. Tenhle jediný tah otevírá dveře k tisícům variant, ale myšlenka za ním je vždy stejná.',
+          instruction: 'Táhni pěšcem na c5',
+        },
+        e3: {
+          say: 'Proč c5, a ne e5? Protože pěšec c útočí na d4 a nezavírá diagonálu černému střelci, a hlavně proto, že po výměně na d4 má černý dva středové pěšce proti jednomu.',
+        },
+        e4: {
+          say: 'Po d4 cxd4 bere bílý zpět jezdcem. Podívej se na strukturu: černý vyměnil pěšce z křídla za středového. Je to malý trvalý zisk.',
+        },
+        e5: {
+          say: 'Bílý má za to náskok ve vývinu a otevřený sloupec d. Sicilská je sázka: zisk ve struktuře proti času.',
+        },
+        e6: {
+          say: 'Bílý obvykle útočí na královském křídle, černý na dámském po sloupci c. Jsou to dva souběžné závody, a proto jsou ty partie tak ostré.',
+        },
+        e7: {
+          say: 'Jestli začínáš, pamatuj si jen: hraj c5, d6, Jf6, Jc6, e6, pak Se7 a rošádu. Je to scheveningské postavení a vydrží všechno.',
+        },
+      },
+      francaise: {
+        title: 'Francouzská obrana',
+        summary: 'Pevná jako skála, s jedinou vadou a s plánem, jak ji napravit.',
+        e1: {
+          say: 'Francouzská odpovídá na 1.e4 tahem e6. Skromný tah, který připravuje d5, aby hned napadl centrum.',
+        },
+        e2: {
+          say: 'Zahraj e6. Tichý tah, ale připravuje skutečnou odpověď na příští.',
+          instruction: 'Táhni pěšcem na e6',
+        },
+        e3: {
+          say: 'A teď d5, pravý tah francouzské: černý útočí na bílé centrum čelně.',
+          instruction: 'Táhni pěšcem na d5',
+        },
+        e4: {
+          say: 'Struktura je velmi pevná: dva pěšci se kryjí navzájem. Má ale slavnou vadu: bělopolný střelec je zavřený za vlastními pěšci e6 a d5.',
+        },
+        e5: {
+          say: 'Říká se mu „špatný francouzský střelec“. Celý plán černého je najít mu cestu ven: buď b6 a Sa6, nebo f6 a otevřít diagonálu.',
+        },
+        e6: {
+          say: 'Druhý plán černého je pokaždé stejný: napadnout základnu bílého pěšcového řetězu tahem c5. Ve francouzské přijde c5 dřív nebo později skoro vždycky.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Dámský gambit',
+        summary:
+          'Nabídnutý pěšec, který ve skutečnosti nabídnutý není. Nejpevnější zahájení po 1.d4.',
+        e1: {
+          say: 'Po 1.d4 d5 hraje bílý c4. Říkáme tomu gambit, ale to slovo je tu nepřesné: pěšec se doopravdy nedává.',
+        },
+        e2: {
+          say: 'Zahraj c4 a napadni pěšce d5 z boku. To je dámský gambit.',
+          instruction: 'Táhni pěšcem na c4',
+        },
+        e3: {
+          say: 'Když černý na c4 vezme, bílý získá pěšce snadno zpět tahy e3 a Sxc4. Mezitím obsadí centrum. Vzít tedy neznamená získat pěšce, ale vzdát se centra.',
+        },
+        e4: {
+          say: 'Skutečná otázka pro černého: jak krýt d5? Tahem e6 je to odmítnutý dámský gambit, pevný, ale zavírá střelce. Tahem c6 je to slovanská, kde zůstává střelec volný.',
+        },
+        e5: {
+          say: 'Plán bílého je ve všech variantách stejný: Jc3, Jf3, Sg5 s vazbou, e3, Sd3, rošáda a ve správnou chvíli e4, aby se centrum otevřelo.',
+        },
+        e6: {
+          say: 'Pamatuj si obecnou zásadu 1.d4: tyhle partie jsou pomalejší než po 1.e4. Manévruješ, zlepšuješ postavení figur a výhoda se buduje dvacet tahů místo deseti.',
+        },
+      },
+      'est-indienne': {
+        title: 'Královská indická obrana',
+        summary: 'Nechat soupeři centrum… a později ho o to líp rozbít.',
+        e1: {
+          say: 'Královská indická obrací naruby všechno, co jsme se naučili: černý bílému schválně přenechá celé centrum.',
+        },
+        e2: {
+          say: 'Nejdřív jezdec na f6.',
+          instruction: 'Táhni jezdcem na f6',
+        },
+        e3: {
+          say: 'Pak g6, příprava na fianchetto střelce.',
+          instruction: 'Táhni pěšcem na g6',
+        },
+        e4: {
+          say: 'A střelec na g7. Ovládá dlouhou diagonálu a míří rovnou do centra a na bílé dámské křídlo.',
+          instruction: 'Táhni střelcem na g7',
+        },
+        e5: {
+          say: 'V tom je ta myšlenka: střelec na g7 a jezdec na f6 tlačí na bílé centrum z dálky. Černý ho neobsazuje, míří na něj.',
+        },
+        e6: {
+          say: 'Klasický plán černého: rošáda, d6, pak e5 a úder do centra. Když bílý zavře tahem d5, černý vyrazí f5, f4, g5 a útočí na krále. Patří to k nejdivočejším partiím v šachu.',
+        },
+        e7: {
+          say: 'Pozor: je to náročné zahájení. Chce po tobě čekat, zatímco soupeř staví, a nepropadat panice. Pusť se do něj, až budeš v zavřených pozicích jako doma.',
+        },
+      },
+    },
+    ouverture: {
+      title: 'Dobře zahájit',
+      description:
+        'Tři principy stačí na to, aby se prvních deset tahů každé partie dalo zahrát slušně, a to bez jediné varianty nazpaměť.',
+      'principes-ouverture': {
+        title: 'Tři principy',
+        summary: 'Centrum, vývin, bezpečí krále. Všechno ostatní z toho plyne.',
+        e1: {
+          say: 'Zahájení má tři cíle a jen tři. Obsadit centrum. Vyvést figury. Dostat krále do bezpečí. Pokud tvých prvních deset tahů slouží těmhle třem věcem, hraješ dobře.',
+        },
+        e2: {
+          say: 'První princip: centrum. Postup středovým pěšcem o dvě pole. Zahraj e4.',
+          instruction: 'Táhni pěšcem na e4',
+          hint: 'Pěšec z e2 postoupí o dvě pole.',
+        },
+        e3: {
+          say: 'Výborně. Tenhle pěšec ovládá d5 a f5 a uvolňuje diagonálu střelci i dámě. Jeden tah, tři výhody.',
+        },
+        e4: {
+          say: 'Druhý princip: vývin. Vyveď lehkou figuru směrem k centru. Jezdec na f3 je nejpřirozenější tah: rovnou napadá pěšce e5.',
+          instruction: 'Táhni jezdcem na f3',
+          hint: 'Jezdec z g1 skočí na f3.',
+        },
+        e5: {
+          say: 'Pokračuj: vyveď střelce. Z c4 míří na f7, nejslabší místo černého na začátku partie.',
+          instruction: 'Táhni střelcem na c4',
+          hint: 'Střelec z f1 vyjde po diagonále.',
+        },
+        e6: {
+          say: 'Třetí princip: bezpečí. Obě figury z královského křídla jsou venku, takže můžeš udělat rošádu. Udělej ji hned.',
+          instruction: 'Udělej malou rošádu',
+          hint: 'Vezmi krále a polož ho na g1.',
+        },
+        e7: {
+          say: 'Za čtyři tahy máš pěšce v centru, dvě vyvinuté figury a krále v bezpečí. To je dokonalé zahájení a nic z toho není naučené nazpaměť.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Čtyři klasické chyby',
+        summary: 'Co dělá každý začátečník a proč to vyjde tak draho.',
+        e1: {
+          say: 'Chyba číslo jedna: vyvést dámu příliš brzy. Láká to, je silná. Podívejme se, co se stane.',
+        },
+        e2: {
+          say: 'Bílý hraje dámou na h5. Hrozí mat na f7, ale černý se snadno ubrání a pak dámu honí, zatímco vyvíjí figury a získává čas.',
+        },
+        e3: {
+          say: 'Černý při obraně vyvádí jezdce. On se vyvíjí, bílý ne. Každý tah, který dámu honí, dává černému tempo.',
+        },
+        e4: {
+          say: 'Chyba číslo dvě: táhnout v zahájení dvakrát stejnou figurou. Každý tah má vyvést **novou** figuru. Vyvinout je třeba osm figur a tahů na to je jen asi deset.',
+        },
+        e5: {
+          say: 'Chyba číslo tři: zbytečné tahy pěšci na okrajích. a3 a h3 nic nevyvíjejí, centrum neberou a trochu oslabují pozici. Dva promarněné tahy.',
+        },
+        e6: {
+          say: 'Chyba číslo čtyři: táhnout králem. Nejenže zůstane v centru, ale navždy ztratí právo na rošádu. Partie bude velmi nepříjemná.',
+        },
+        e7: {
+          say: 'Pamatuj si jen tohle: každý tah nová figura, k centru, a rošáda do desátého tahu. Už to tě ušetří osmdesáti procent špatných zahájení.',
+        },
       },
     },
     milieu: {
+      title: 'Střední hra',
+      description:
+        'Figury jsou venku, král v bezpečí… a co teď? Jak najít plán, místo aby se hrálo nazdařbůh.',
       'colonnes-ouvertes': {
         title: 'Otevřené sloupce',
+        summary: 'Sloupec bez pěšců je dálnice. Patří věžím.',
+        e1: {
+          say: 'Otevřený sloupec je ten, na kterém není žádný pěšec, bílý ani černý. Tady se právě otevřel sloupec d: je to cesta do soupeřova tábora.',
+        },
+        e2: {
+          say: 'Postav na něj věž. Ve střední hře i v koncovce má věž na otevřeném sloupci mnohem větší cenu než věž zavřená za vlastními pěšci.',
+          instruction: 'Táhni věží na d1',
+          hint: 'Přiveď jednu z věží na d1, za svou dámu.',
+        },
+        e3: {
+          say: 'Princip jde ještě dál: dvě věže zdvojené na jednom otevřeném sloupci jsou skoro neodolatelné. A věž, která se dostane na sedmou řadu, tam požírá pěšce.',
+        },
+        e4: {
+          say: 'Když žádný sloupec otevřený není, hledej **polootevřený**: tvůj pěšec na něm není, soupeřův ano. Z toho pěšce se stane pevný cíl.',
+        },
       },
       'avant-poste': {
         title: 'Předsunutá pozice',
+        summary: 'Předsunuté místo, odkud tvého jezdce nikdo nevyžene. Sen každé figury.',
+        e1: {
+          say: 'Předsunuté pole leží v soupeřově táboře, kryje ho tvůj pěšec a žádný soupeřův pěšec ho už nikdy nemůže napadnout.',
+        },
+        e2: {
+          say: 'Tady stojí jezdec na e5 na předsunutém poli: žádný černý pěšec ho nevyžene, protože pěšci d a f už přešli dál nebo chybějí. Zůstane tam celou partii.',
+        },
+        e3: {
+          say: 'Jezdec na předsunutém poli v srdci soupeřova tábora má často cenu věže. Hledej taková pole soustavně: objeví se, jakmile soupeř postoupí pěšci.',
+        },
+      },
+      'securite-roi': {
+        title: 'Bezpečí krále',
+        summary: 'Tři nedotčení pěšci před ním, nebo přijde útok.',
+        e1: {
+          say: 'Na krále po rošádě s třemi nedotčenými pěšci před sebou se útočí velmi těžko. Takové postavení je třeba si uchovat.',
+        },
+        e2: {
+          say: 'Každý pěšec, který před králem postoupí, zanechá trvalou slabinu. Tady g6 oslabil pole f6 a h6 a hlavně dlouhou diagonálu.',
+        },
+        e3: {
+          say: 'Jednoduché pravidlo: pěšci před svým králem táhni jen z donucení, nebo kvůli okénku. Každý takový tah jsou dveře, které otvíráš.',
+        },
+        e4: {
+          say: 'A naopak: když útočíš na krále, spočítej jeho obránce. Máš-li víc útočících figur, než je kolem něj obránců, zaútoč. Jinak nejdřív zlepši postavení figur.',
+        },
       },
     },
     finale: {
+      title: 'Koncovky',
+      description:
+        'Málo figur, hodně přesnosti. Tady se vyhrávají vyrovnané partie, a právě tady se většina klubových hráčů nikdy nic nenaučila.',
       'roi-actif': {
         title: 'Král se stává figurou',
+        summary: 'Celou partii se schovával. V koncovce jde do první linie.',
+        e1: {
+          say: 'Dokud jsou na šachovnici dámy, král se schovává. Jakmile zmizí, všechno se změní: král se stane útočnou figurou, asi tak silnou jako jezdec.',
+        },
+        e2: {
+          say: 'V koncovce je první reflex vždy stejný: krále do centra. Z centra dosáhne na obě křídla, z rohu přijde vždycky pozdě.',
+        },
+        e3: {
+          say: 'Veď krále k centru.',
+          instruction: 'Postup králem',
+          hint: 'Král udělá krok k centru.',
+        },
+        e4: {
+          say: 'Kdo v koncovce zapomene zapojit krále, prohrává pozice, které se daly klidně udržet. Od 1200 Elo je to nejspíš nejdražší chyba.',
+        },
       },
       opposition: {
         title: 'Opozice',
+        summary: 'Souboj králů, který rozhoduje každou pěšcovou koncovku.',
+        e1: {
+          say: 'Dva králové proti sobě, dělí je jedno pole: to je opozice. A paradox: přijde o ni ten, kdo **musí** táhnout, protože je nucen ustoupit.',
+        },
+        e2: {
+          say: 'Tady je na tahu bílý, opozici má tedy černý. Bílý král bude muset uhnout a černý postoupí.',
+        },
+        e3: {
+          say: 'Proto je rozhodující. Král a pěšec proti králi: udrží-li bránící král opozici před pěšcem, je to remíza. Ztratí-li ji, pěšec projde.',
+        },
+        e4: {
+          say: 'Technika k výhře: posouvej **krále** dřív než pěšce. Král uvolňuje cestu, pěšec jde za ním. Hrát nejdřív pěšcem je klasická chyba, která z výhry udělá remízu.',
+        },
+        e5: {
+          say: 'Zapamatuj si formulku: v pěšcové koncovce jde první král. Vždycky.',
+        },
       },
       'regle-du-carre': {
         title: 'Pravidlo čtverce',
+        summary: 'Stačí jeden pohled a je jasné, jestli král pěšce dožene.',
+        e1: {
+          say: 'Tvůj pěšec na a2 se chce proměnit. Černý král na h4 je daleko. Dožene ho? Existuje trik, jak odpovědět za vteřinu bez počítání.',
+        },
+        e2: {
+          say: 'Nakresli čtverec, jehož strana vede od pěšce k poli proměny. Tady z a2 na a8: šest polí. Čtverec má tedy šest krát šest, od a2 po f8.',
+        },
+        e3: {
+          say: 'Pravidlo: je-li soupeřův král **uvnitř** čtverce, nebo do něj může vstoupit, pěšce dožene. Je-li venku a táhneš ty, pěšec projde.',
+        },
+        e4: {
+          say: 'Tady stojí černý král na h4, mimo čtverec. Když postoupíš pěšcem, nikdy ho nedožene. Geometrické pravidlo, žádné počítání.',
+        },
+        e5: {
+          say: 'Pozor: čtverec se s každým tahem pěšce zmenšuje, ale pěšec z druhé řady může postoupit o dvě pole, takže se čtverec počítá od třetí řady.',
+        },
       },
       'pion-passe': {
         title: 'Volný pěšec',
+        summary: 'Žádný soupeřův pěšec už ho nezastaví. V koncovce má cenu zlata.',
+        e1: {
+          say: 'Volný pěšec je ten, kterého už nemůže zastavit žádný soupeřův pěšec: ani na jeho sloupci, ani na sousedních. Zbývá mu jen běžet.',
+        },
+        e2: {
+          say: 'V koncovce volný pěšec nutí soupeře, aby na jeho hlídání vázal figuru. To je obrovská výhoda, i kdyby se nikdy neproměnil.',
+        },
+        e3: {
+          say: 'Ještě lepší je **krytý** volný pěšec, kterého podpírá jiný pěšec. Soupeř ho nemůže vzít ani natrvalo zablokovat králem.',
+        },
+        e4: {
+          say: 'A Tarraschovo pravidlo, které je nutné si pamatovat: věže patří **za** volné pěšce. Za tvého, aby ho tlačila, za soupeřova, aby ho brzdila.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Věžové koncovky',
+        summary:
+          'Philidor na záchranu remízy, Lucena na výhru. Dvě pozice, které je třeba znát nazpaměť.',
+        e1: {
+          say: 'Skoro polovina koncovek je věžových a jejich podstatu ti dají dvě pozice. Tady je první, Philidorova. Bráníš se černými o pěšce méně. Tvůj král stojí před pěšcem. Tvá věž drží třetí řadu z tvé strany, tady šestou: bílý král nemůže dopředu.',
+        },
+        e2: {
+          say: 'Bílý měl jediný způsob, jak pokročit: táhnout pěšcem. Jenže jeho král teď před sebou nemá úkryt. To je signál: tvá věž opustí šestou řadu a sjede až úplně dozadu, aby dávala šachy zezadu.',
+          instruction: 'Stáhni věž až úplně dozadu',
+          hint: 'Věž jede dolů po sloupci b, co nejdál od bílého krále: na b1.',
+        },
+        e3: {
+          say: 'Bílý král se blíží a hrozí matem na a8. Žádná panika: šach zezadu.',
+          instruction: 'Dej šach po sloupci f',
+          hint: 'Věž přejede po první řadě z b1 na f1: šach bílému králi.',
+        },
+        e4: {
+          say: 'A tak dál: šach, šach, šach. Bílý král se nemá kam schovat, pěšec je teď před ním a už ho nekryje. Když před šachy odejde, pěšec padne. Je to remíza. Pamatuj: věž na šesté řadě, dokud na ni pěšec nedojde, a jakmile dojde, až úplně dozadu.',
+        },
+        e5: {
+          say: 'Druhá pozice, Lucenova. Tentokrát útočíš bílými. Tvůj pěšec je krok od proměny a král stojí před ním. Tvá věž nepustí černého krále přes sloupec f. Potíž: tvůj král je zavřený. Když vyjde, černá věž ho bude pronásledovat šachy.',
+        },
+        e6: {
+          say: 'Řešení se jmenuje stavba mostu. Než král vyjde, zvedni věž na čtvrtou řadu. Později poslouží jako úkryt.',
+          instruction: 'Zvedni věž na f4',
+          hint: 'Věž jde z f1 na f4 a zůstává na sloupci f.',
+        },
+        e7: {
+          say: 'Teď král vyjde.',
+          instruction: 'Vyveď krále na e7',
+          hint: 'Král jde na e7, vedle svého pěšce, který zůstává krytý.',
+        },
+        e8: {
+          say: 'Šach. Tvůj král sestupuje cikcak ke své věži a pěšce nikdy neopustí.',
+          instruction: 'Táhni králem na d6',
+          hint: 'Na d6 král pořád hlídá pěšce d7.',
+        },
+        e9: {
+          say: 'Další šach. Cikcak pokračuje.',
+          instruction: 'Táhni králem na e6',
+          hint: 'Na e6 král pořád hlídá pěšce d7.',
+        },
+        e10: {
+          say: 'Ještě jednou. Zbývá jediný krok.',
+          instruction: 'Táhni králem na d5',
+          hint: 'Král jde na d5. Hned za ním leží pole d4 na řadě tvé věže.',
+        },
+        e11: {
+          say: 'Proto věž čekala na čtvrté řadě. Postav ji do cesty: to je ten most. Kryje ji král a šachy končí nadobro.',
+          instruction: 'Zakryj se věží na d4',
+          hint: 'Věž přejede z f4 na d4, mezi tvého krále a černou věž.',
+        },
+        e12: {
+          say: 'Žádné další šachy: pěšec se promění. Pamatuj si dva postupy. Obrana, Philidor: věž na šesté řadě, a jakmile pěšec postoupí, až úplně dozadu. Útok, Lucena: věž na čtvrtou řadu, pak vyjde král a věž postaví most.',
+        },
       },
     },
     tactique: {
+      title: 'Taktika',
+      description:
+        'Motivy, které získávají materiál. Tahle kapitola posune hráče pod 1500 nejvíc: většina partií se prohraje kvůli jedné z těchto šesti věcí.',
+      'piece-en-prise': {
+        title: 'Visící figura',
+        summary: 'Příčina proher číslo jedna. Stačí reflex na dvě vteřiny.',
+        e1: {
+          say: 'Visící figura je napadená figura, kterou nikdo nekryje. Tady na černého pěšce e5 útočí jezdec a žádná černá figura ho nechrání.',
+        },
+        e2: {
+          say: 'Vezmi ho. Je zadarmo.',
+          instruction: 'Vezmi pěšce na e5',
+          hint: 'Jezdec skočí z f3 na e5.',
+        },
+        e3: {
+          say: 'To je reflex, který si vypěstuj. Před **každým** tahem si polož dvě otázky. První: na co útočí soupeř? Druhá: co nechává nekryté?',
+        },
+        e4: {
+          say: 'Přesto pozor: tady černý pěšce kryje jezdcem na c6. Vzít ho teď by byla obyčejná výměna, ne dárek. Figura napadená, ale **krytá** nevisí.',
+        },
+      },
+      fourchette: {
+        title: 'Vidlička',
+        summary: 'Jedna figura, dva cíle. Všechno zachránit nejde.',
+        e1: {
+          say: 'Vidlička je jedna figura, která útočí na dvě najednou. Mistrem všech kategorií je jezdec, protože skáče a jeho příchod není dobře vidět.',
+        },
+        e2: {
+          say: 'Podívej: když se jezdec dostane na c7, napadne zároveň krále na e8 a věž na a8.',
+        },
+        e3: {
+          say: 'Jsi na řadě. Jezdec je teď na b5, jeden skok od c7. Postav ho tam a sleduj, co to s černým udělá.',
+          instruction: 'Táhni jezdcem na c7',
+          hint: 'Z b5 skočí jezdec na c7: šach králi a současně úder na věž.',
+        },
+        e4: {
+          say: 'Černý král musel na šach odpovědět: neměl na vybranou a v tom je celá síla královské vidličky. Zatímco zachraňuje sebe, opouští věž. Vezmi ji.',
+          instruction: 'Vezmi věž na a8',
+          hint: 'Jezdec z c7 jde sníst věž na a8.',
+        },
+        e5: {
+          say: 'A tady je opačná situace: vidlička, kterou **dostaneš** ty. Ten černý jezdec na c6 je jeden skok od e5 a d4. Pokaždé, když se soupeřův jezdec přiblíží, hledej pole, odkud by dosáhl na dvě tvé figury.',
+        },
+        e6: {
+          say: 'Nejvýnosnější vidlička je ta, která zasáhne krále: soupeř **musí** odpovědět na šach a druhá figura padne. Říká se jí královská vidlička.',
+        },
+      },
       clouage: {
         title: 'Vazba',
+        summary: 'Figura zaseknutá před cennější už nemůže táhnout.',
+        e1: {
+          say: 'Vazba. Figura je zaseknutá před cennější: když táhne, ta druhá padne.',
+        },
+        e2: {
+          say: 'Táhni střelcem na g5. Míří na jezdce na f6 a hned za tím jezdcem stojí černá dáma na d8.',
+          instruction: 'Táhni střelcem na g5',
+          hint: 'Střelec z c1 jde nahoru po diagonále: d2, e3, f4, g5.',
+        },
+        e3: {
+          say: 'Tady je ta vazba. Jezdec na f6 už nemůže táhnout, aniž by vydal dámu. Stal se nehybným cílem: útoč na něj, kolikrát chceš, neuteče.',
+        },
+        e4: {
+          say: 'Vazby jsou dvojí. **Relativní**, jako jezdec před dámou: figura táhnout smí, ale draho to zaplatí.',
+        },
+        e5: {
+          say: 'A **absolutní**, když vzadu stojí král. Figura pak nesmí táhnout vůbec, bylo by to proti pravidlům. Tady jezdce na c3 váže černá dáma na b4.',
+        },
+        e6: {
+          say: 'Reflex, který si osvoj: když je soupeřova figura ve vazbě, napadni ji ještě jednou. Utéct nemůže a nakonec padne.',
+        },
+      },
+      enfilade: {
+        title: 'Rentgen',
+        summary: 'Vazba naopak: cenná figura je vpředu a musí uhnout.',
+        e1: {
+          say: 'Rentgen je obrácená vazba: cennější figura vpředu, méně cenná vzadu. Napadneš první, ta musí uhnout, a vezmeš druhou.',
+        },
+        e2: {
+          say: 'Tady stojí černý král na e8 a černá věž na d8, oba na stejné řadě. Bílá věž, která na tu řadu přijde, dá králi šach… a myslí na věž za ním.',
+        },
+        e3: {
+          say: 'Totéž na linii. Bílá věž na a1 míří na černou věž na d1, jenže vzadu stojí bílý král. Tohle se nikdy nesmí stát.',
+        },
+        e4: {
+          say: 'V praxi hledej rentgen pokaždé, když dvě soupeřovy figury stojí v jedné linii: řada, sloupec, diagonála. Zvykni si to kontrolovat každý tah.',
+        },
       },
       decouverte: {
         title: 'Odtažný útok',
+        summary: 'Jedna figura uhne a odkryje jinou. Dvě hrozby v jednom tahu.',
+        e1: {
+          say: 'Podívej se na tuhle linii: bílá věž na e1, jezdec na e5 a černý král na e8. Všichni tři na sloupci e.',
+        },
+        e2: {
+          say: 'Jezdec věži zavírá cestu. Jakmile ale uhne, dá věž okamžitě šach. A jezdec jde, kam chce: může něco vzít, zatímco soupeř řeší šach.',
+        },
+        e3: {
+          say: 'Pošli jezdce na c6: dá odtažný šach a z nového pole ještě útočí.',
+          instruction: 'Táhni jezdcem na c6',
+          hint: 'Sloupec uvolní každý tah jezdcem. Jeden si vyber.',
+        },
+        e4: {
+          say: 'Je to nejvýnosnější taktika v šachu, protože soupeř může odpovědět jen na jednu hrozbu a šach má vždycky přednost.',
+        },
+        e5: {
+          say: 'Vrcholem je dvojitý šach: jezdec dá šach **a** ještě odkryje věž. Tam nepomůže žádná obrana. Ani braní, ani zakrytí: král prostě musí táhnout.',
+        },
       },
       'elimination-defenseur': {
         title: 'Odstranění obránce',
+        summary: 'Dobře krytá figura? Nejdřív se zbav jejího strážce.',
+        e1: {
+          say: 'Pěšce e5 kryje jezdec na c6. Jen tak ho tedy vzít nejde. Ale co když ten jezdec zmizí?',
+        },
+        e2: {
+          say: 'V tom je celá myšlenka: místo na cíl útočíš na jeho obránce. Jakmile strážce zmizí, cíl padne sám.',
+        },
+        e3: {
+          say: 'Proto Španělská hra začíná střelcem na b5: útočí na jezdce c6, který kryje pěšce e5. Je to nepřímá hrozba a určuje celé zahájení.',
+        },
+        e4: {
+          say: 'Když ti soupeřova figura překáží, nebuš do ní. Radši se zeptej: kdo ji chrání? A napadni toho.',
+        },
+      },
+      'echecs-prises-menaces': {
+        title: 'Šachy, braní, hrozby',
+        summary: 'Tři otázky, které najdou vítězný tah. Projdi si je před každým tahem.',
+        e1: {
+          say: 'Motivy už znáš. Těžké je vidět je v partii, kde tě nikdo neupozorní. Na to je návyk ze tří slov: **šachy**, **braní**, **hrozby**. V tomhle pořadí, od nejvynucenějšího tahu po nejméně vynucený.',
+        },
+        e2: {
+          say: 'První slovo: šachy. Vyjmenuj všechny, i ty, které vypadají hloupě. Tvá dáma má tři: na b3, na d5 a na d8. Na d8 ji vezmou. Na b3 nic nezíská. A na d5?',
+          instruction: 'Dej šach, který něco získá',
+          hint: 'Z d5 dáma zasáhne krále na g8 a po druhé diagonále věž na a8.',
+        },
+        e3: {
+          say: 'Král musel uhnout. Druhé slovo: braní. Co je napadené a nekryté? Věž. Je tvoje.',
+          instruction: 'Vezmi věž na a8',
+          hint: 'Dáma jde nahoru po diagonále z d5 na a8.',
+        },
+        e4: {
+          say: 'Nová pozice. Projdi si návyk. Nějaký šach? Žádný. Nějaké braní? Taky ne. Zbývá třetí slovo: hrozby. Hledej tah, který napadne dvě věci najednou. Podívej se na černého střelce a jezdce vedle sebe na stejné řadě.',
+        },
+        e5: {
+          say: 'Obyčejný pěšec může napadnout oba. Který a kam?',
+          instruction: 'Napadni střelce i jezdce pěšcem',
+          hint: 'Pěšec z e4 postoupí na e5: míří na d6 a f6 a pěšec d4 ho kryje.',
+        },
+        e6: {
+          say: 'Jezdec utekl. Střelec zároveň utéct nemohl. Je tvůj.',
+          instruction: 'Vezmi střelce na d6',
+          hint: 'Pěšec z e5 bere šikmo, na d6.',
+        },
+        e7: {
+          say: 'To je celý návyk: šachy, braní, hrozby. Nejdřív tvoje, pak soupeřovy. Zpočátku to jde pomalu. Po pár týdnech ti stačí dvě vteřiny a vidličky už ti neuniknou, tvoje ani soupeřovy.',
+        },
+      },
+      defendre: {
+        title: 'Obrana',
+        summary: 'Napadená figura? Čtyři odpovědi, zkoušej je popořadě.',
+        e1: {
+          say: 'Soupeř něčím hrozí. Odpovědět můžeš čtyřmi způsoby: vzít útočníka, zakrýt linii, utéct, nebo přejít do protiútoku. Zkoušej je v tomhle pořadí. Tady černý jezdec na c2 dává šach tvému králi a útočí na věž a1.',
+        },
+        e2: {
+          say: 'První otázka: můžeš útočníka vzít? Když král uteče, věž padne. Ale tvá dáma na jezdce dosáhne.',
+          instruction: 'Vezmi jezdce',
+          hint: 'Dáma na d1 stojí hned vedle jezdce na c2.',
+        },
+        e3: {
+          say: 'Druhá odpověď: zakrýt se. Černá věž ti dává šach po první řadě. Vzít ji nemůžeš a král nemá kam. Je třeba postavit mezi ně figuru.',
+          instruction: 'Zakryj se střelcem na f1',
+          hint: 'Střelec z d3 se vrátí na f1. Když ho věž vezme, tvůj král vezme věž.',
+        },
+        e4: {
+          say: 'Třetí odpověď: utéct. Pěšec h6 útočí na tvého střelce g5. Pěšec má cenu jednoho bodu: krýt střelce je zbytečné, výměna by tě i tak stála dva body. Dej ho do bezpečí.',
+          instruction: 'Dej střelce do bezpečí',
+          hint: 'Ustup střelcem třeba na h4 nebo f4, nebo ho vyměň za jezdce f6. Na h6 ale ne: tam by ho vzal pěšec g7.',
+        },
+        e5: {
+          say: 'Čtvrtá odpověď, ta nejkrásnější: protiútok. Černá dáma útočí na tvou věž a4. Můžeš s ní uhnout. Ale nejdřív hledej větší hrozbu, než je ta její: šach, který napadne ještě něco jiného.',
+          instruction: 'Přejdi do protiútoku se šachem',
+          hint: 'Jezdec skočí na f6: šach králi a úder na dámu d7.',
+        },
+        e6: {
+          say: 'Král musel řešit šach. Dáma nestihla vzít tvou věž. Je tvoje.',
+          instruction: 'Vezmi dámu na d7',
+          hint: 'Jezdec z f6 skočí na d7.',
+        },
+        e7: {
+          say: 'Pamatuj si pořadí: vzít, zakrýt, utéct, protiútok. A hlavně hrozbu uvidět dřív, než dopadne. Je to návyk z minulé lekce obrácený na soupeře: před každým tahem se zeptej, co chce udělat.',
+        },
+      },
+      sacrifice: {
+        title: 'Oběť',
+        summary: 'Dát materiál za něco lepšího: čas, linie, obnaženého krále.',
+        e1: {
+          say: 'Oběť znamená schválně dát materiál a získat něco jiného: otevřít linii, obnažit krále, vyhrát tři tempa ve vývinu.',
+        },
+        e2: {
+          say: 'Klasická oběť na f7: střelec se obětuje, aby vytáhl černého krále z úkrytu. Tři body za pěšce, ale král skončí uprostřed šachovnice.',
+        },
+        e3: {
+          say: 'Jak poznat, že je oběť správná? Počítej, co získáš **v tazích**, ne v bodech. Když soupeř potřebuje tři tahy, aby vrátil krále, máš tři tahy na přivedení svých figur.',
+        },
+        e4: {
+          say: 'Pravidlo opatrnosti pro začátečníky: obětuj, jen když vidíš až na konec. Oběť, kterou neumíš zdůvodnit, není oběť, ale ztracená figura.',
+        },
       },
     },
   },
