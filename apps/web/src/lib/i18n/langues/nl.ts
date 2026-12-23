@@ -4144,9 +4144,374 @@ export const nl: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'De openingsmatten',
+      description:
+        'De matten die in de eerste tien zetten vallen. Elk met zijn varianten: de lijn die mat geeft, de antwoorden die haar weerleggen en de prijs die je betaalt als je het voor niets hebt geprobeerd.',
+      'mat-imbecile': {
+        title: 'Het narrenmat',
+        summary: 'Twee zetten. Het snelste mat dat er is, en het mat dat je moet kunnen vermijden.',
+        opening: 'Barnes-opening',
+        risk: 'Niets',
+        theme: 'De diagonaal e1-h4',
+        caution:
+          'Niemand gaat je dit cadeau doen: er zijn twee absurde zetten achter elkaar voor nodig. Deze les leert je het nooit te ondergaan, niet het te proberen.',
+        e1: {
+          say: 'Het snelste mat van het spel kost twee zetten. Waarschijnlijk geef je het nooit, want de tegenstander moet meewerken, maar het leert je de gevaarlijkste diagonaal van het bord kennen.',
+        },
+        e2: {
+          say: 'Wit heeft de f-pion opgespeeld. Kijk wat dat net heeft geopend: een diagonaal die op h4 begint en via g3 en f2 recht op de witte koning afloopt.',
+        },
+        e3: {
+          say: 'Jij hebt zwart. Antwoord e5, een doodnormale zet: hij bezet het centrum en maakt je dame vrij op precies die diagonaal.',
+          instruction: 'Speel de pion naar e5',
+          hint: 'De pion op e7 gaat twee velden vooruit.',
+        },
+        e4: {
+          say: 'En wit speelt de g-pion op. Dat is de tweede fatale zet: g3 wordt door niemand meer gedekt, f2 is leeg, en de diagonaal ligt wijd open van h4 tot aan de witte koning.',
+        },
+        e5: {
+          say: 'Jouw beurt. Je dame hoeft alleen maar de diagonaal af te lopen.',
+          instruction: 'Vind het mat',
+          hint: 'De dame op d8 loopt de diagonaal af: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Schaakmat in twee zetten. De witte koning wordt aangevallen en kan niets doen: f2 is het enige vrije veld om hem heen, en jouw dame bestrijkt het. Niets kan op g3 of f2 tussenkomen, en niets bereikt je dame.',
+        },
+        e7: {
+          say: 'De varianten veranderen niets. f3 en dan g4, f4 en dan g4, of g4 en dan f3: het mat is hetzelfde. Het gaat niet om de volgorde van de zetten maar om het resultaat: de f- en g-pion weg, en niemand meer op de diagonaal van de koning.',
+        },
+        e8: {
+          say: 'Draai nu het bord om, want daar levert de les iets op. Jij hebt wit, en zwart heeft net f6 en daarna g5 gespeeld. Precies dezelfde fout, één zet later.',
+        },
+        e9: {
+          say: 'Straf het af.',
+          instruction: 'Vind het mat',
+          hint: 'De dame op d1 loopt de diagonaal af naar h5.',
+        },
+        e10: {
+          say: 'Dat is de echte les, en ze past in één zin: speel de f- en g-pion nooit samen op voordat je hebt gerokeerd. Zij bewaken je koning, en dat doen ze met z’n tweeën of helemaal niet.',
+        },
+      },
+      'mat-berger': {
+        title: 'Het herdersmat',
+        summary:
+          'Vier zetten en de partij is voorbij. Je kent het vooral om er nooit in te trappen.',
+        opening: 'Parham-aanval',
+        risk: 'Je dame komt te vroeg naar buiten',
+        theme: 'Mat op f7',
+        caution:
+          'De dame op zet twee naar buiten brengen is een principiële fout. Tegen iemand die de verdediging kent verlies je tempo’s met terugtrekken en speel je een slechtere stelling.',
+        e1: {
+          say: 'Helemaal aan het begin van de partij is één veld zwakker dan alle andere: f7. Kijk wie het dekt. Niemand, behalve de koning zelf.',
+        },
+        e2: {
+          say: 'De loper gaat naar c4. Vandaar kijkt hij over de diagonaal naar f7, dwars over het bord.',
+          instruction: 'Speel de loper naar c4',
+          hint: 'De loper op f1 komt over de diagonaal naar buiten: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Zwart heeft een paard ontwikkeld, maar dat dekt f7 niet. Breng nu je dame naar h5: ook zij mikt op f7. Twee aanvallers tegen één verdediger.',
+          instruction: 'Speel de dame naar h5',
+          hint: 'De dame op d1 loopt de diagonaal af naar h5.',
+        },
+        e4: {
+          say: 'Zwart brengt het tweede paard in het spel. De zet lijkt natuurlijk, hij ontwikkelt een stuk en valt je dame aan, en hij verliest de partij op de volgende zet.',
+        },
+        e5: {
+          say: 'Jouw beurt. De dame slaat op f7, en de loper dekt haar.',
+          instruction: 'Vind het mat',
+          hint: 'De dame op h5 komt de pion op f7 opeten.',
+        },
+        e6: {
+          say: 'Schaakmat. De koning kan de dame niet slaan, de loper op c4 beschermt haar. Vluchten kan hij ook niet: de dame verbiedt hem e7 en d7, en zijn eigen stukken staan op d8 en f8.',
+        },
+        e7: {
+          say: 'De eerste variant, en het is de belangrijkste verdediging. In plaats van het paard speelt zwart de pion naar g6. Die verjaagt de dame en blokkeert haar diagonaal in één zet. Er is geen mat meer.',
+        },
+        e8: {
+          say: 'Een tweede verdediging, net zo goed: de zwarte dame naar e7. Zij dekt f7 een tweede keer, en twee aanvallers tegen twee verdedigers bereiken helemaal niets.',
+        },
+        e9: {
+          say: 'Een derde variant, en deze straft af. Heeft zwart meteen het paard naar f6 gebracht, speel dan in geen geval de dame naar h5: dat paard bestrijkt h5 en zou haar gewoon opeten.',
+        },
+        e10: {
+          say: 'En dit staat je te wachten als de verdediging komt. Je dame moest terug naar f3, ze heeft twee zetten verloren, zwart heeft twee paarden ontwikkeld en g6 gespeeld. Je staat drie tempo’s achter, met een dame die je eigen paard in de weg staat.',
+        },
+        e11: {
+          say: 'Onthoud dus beide kanten. Mikt een dame op jouw veld f7, antwoord dan g6 of dek met je dame op e7. En reken zelf niet op dit mat: zodra de tegenstander het kent, heb je alleen je dame te vroeg naar buiten gebracht en ben je de hele partij met haar op de vlucht.',
+        },
+      },
+      'mat-shilling': {
+        title: 'De shillingval',
+        summary:
+          'Zwart biedt een pion aan. Wie hem slaat, gaat in zeven zetten mat, door de eigen stukken.',
+        opening: 'Italiaanse opening',
+        risk: 'Een pion',
+        theme: 'Stikmat',
+        caution:
+          'De zet Pd4 is objectief twijfelachtig. Speelt wit Pxd4 in plaats van op e5 te slaan, dan sta je voor niets een pion achter.',
+        e1: {
+          say: 'Het Italiaans, de meest gespeelde van allemaal. Jij hebt zwart. Deze val werd in de Londense schaakcafés voor een shilling verkocht: je zette die munt in op de partij, en je won hem.',
+        },
+        e2: {
+          say: 'Speel je paard naar d4. Het lijkt verdwaald midden in het niets, en dat is precies het lokaas: het valt het paard op f3 aan en laat je pion op e5 ongedekt.',
+          instruction: 'Speel het paard naar d4',
+          hint: 'Het paard op c6 maakt een L naar d4.',
+        },
+        e3: {
+          say: 'En wit slaat de pion. Het is de natuurlijke zet: de pion is gratis, en het witte paard stond toch al aangevallen. Het is ook de zet die verliest.',
+        },
+        e4: {
+          say: 'Je dame komt naar g5. Ze valt tegelijk het paard op e5 en de pion op g2 aan, en wit kan ze niet allebei dekken.',
+          instruction: 'Speel de dame naar g5',
+          hint: 'De dame op d8 loopt de diagonaal af: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Wit zoekt verwikkelingen: het paard slaat op f7 en valt in één zet je dame en je toren aan. Red geen van beide.',
+        },
+        e6: {
+          say: 'Sla de pion op g2 met je dame. Ze bedreigt nu de toren op h1 en heeft zich in het witte kamp genesteld.',
+          instruction: 'Sla de pion op g2',
+          hint: 'De dame op g5 loopt haar hele lijn af naar g2.',
+        },
+        e7: {
+          say: 'Wit zet de toren op f1, waar de koning hem dekt. Kijk goed naar het veld dat nu bezet is: f1. De witte koning had het nodig.',
+        },
+        e8: {
+          say: 'Sla de pion op e4 terug met schaak. Je dame landt op de lijn van de witte koning.',
+          instruction: 'Sla de pion op e4',
+          hint: 'De dame op g2 slaat over de diagonaal: f3, e4.',
+        },
+        e9: {
+          say: 'Wit zet de loper ertussen op e2. En die loper is gepend: hij staat tussen jouw dame en de witte koning en kan de hele partij niet meer bewegen.',
+        },
+        e10: {
+          say: 'Je paard op d4, dat iedereen voor een blunder hield, springt naar f3.',
+          instruction: 'Speel het paard naar f3',
+          hint: 'Het paard op d4 maakt een L naar f3.',
+        },
+        e11: {
+          say: 'Schaakmat. Tel de velden rond de witte koning: d1 zijn dame, d2 zijn pion, e2 zijn loper, f1 zijn toren, f2 zijn pion. Allemaal bezet door zijn eigen troepen. En niemand kan je paard slaan: de loper op e2 is gepend, en de toren op f1 zit vast achter zijn eigen pion.',
+        },
+        e12: {
+          say: 'Het is hetzelfde beeld als het stikmat, van de andere kant gezien: een koning die sneuvelt door zijn eigen verdedigers, met een paard. Vanaf nu herken je het in beide richtingen.',
+        },
+        e13: {
+          say: 'En de variant die de val afslaat, die je van de andere kant moet kennen: het paard slaan in plaats van de pion. Wit ruilt op d4, er is geen dame op g5, geen mat, en wit staat beter.',
+        },
+        e14: {
+          say: 'Twee regels om mee te nemen. Als iemand je in de opening een pion aanbiedt, vraag je dan af waarom voordat je hem slaat. En als je al in de val zit, geef dan meteen materiaal terug, de loper op f7 met schaak, in plaats van achter de vijandelijke dame aan te jagen.',
+        },
+      },
+      'mat-legal': {
+        title: 'Het mat van Légal',
+        summary: 'Een gepend stuk kan bewegen. Wie dat vergeet, verliest in zeven zetten.',
+        opening: 'Philidor-verdediging',
+        risk: 'Je dame',
+        theme: 'Stikmat',
+        caution:
+          'Je geeft echt je dame weg. Slaat zwart het aanbod af en trekt de loper terug, dan heb je voor niets geofferd: controleer of alle matstukken klaarstaan voordat je Pxe5 speelt.',
+        e1: {
+          say: 'De zwarte loper op g4 mikt op je paard op f3, en achter dat paard staat je dame op d1. Het paard is dus gepend: als het beweegt, verlies je je dame.',
+        },
+        e2: {
+          say: 'Alleen is deze penning niet absoluut. Achter het paard staat niet je koning maar je dame, en het paard mag gewoon weg. De enige vraag is of dat negen punten waard is.',
+        },
+        e3: {
+          say: 'Het gepende paard slaat de pion op e5. Tegelijk valt het het paard op c6 aan en opent het de diagonaal van je loper naar f7.',
+          instruction: 'Sla de pion op e5 met het paard',
+          hint: 'Het paard op f3 springt op de pion op e5.',
+        },
+        e4: {
+          say: 'Zwart heeft de dame geslagen. Negen punten voor, en de partij is in twee zetten verloren. Dat is de hele val: de gulzige zet is de verliezende zet.',
+        },
+        e5: {
+          say: 'De loper offert zich op f7. De koning kan hem niet slaan, je paard op e5 dekt het veld.',
+          instruction: 'Sla de pion op f7 met de loper',
+          hint: 'De loper op c4 eet de pion op f7 op.',
+        },
+        e6: {
+          say: 'De zwarte koning had maar één legale zet. Hij gaat naar e7, midden tussen zijn eigen stukken, en daar zit hij opgesloten.',
+        },
+        e7: {
+          say: 'Je derde aanvaller komt eraan. Het paard van c3 landt op d5, en niemand kan het verjagen.',
+          instruction: 'Speel het paard naar d5',
+          hint: 'Het paard op c3 maakt een L naar d5.',
+        },
+        e8: {
+          say: 'Schaakmat, met een loper en twee paarden, tegen een dame. De zwarte koning wordt ingesloten door zijn eigen troepen: zijn dame staat op d8, zijn loper op f8, en jouw drie stukken bestrijken al het andere.',
+        },
+        e9: {
+          say: 'En de variant die alles redt, de enige: het paard terugslaan in plaats van de dame te slaan. Zwart geeft het stuk terug, houdt de koning, en de partij gaat ongeveer gelijk verder. Het cadeau weigeren was genoeg.',
+        },
+        e10: {
+          say: 'Twee dingen om te onthouden. Is een vijandelijk stuk gepend tegen iets anders dan de koning, dan kan het bewegen: kijk altijd wat het bij vertrek dreigt. En als iemand je in de opening een dame aanbiedt, tel dan de stukken die naar je koning kijken voordat je haar slaat.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Ingesloten stuk',
+      },
+    },
+    repertoire: {
+      title: 'De openingen begrijpen',
+      description:
+        'De zes openingen die je het vaakst tegenkomt, uitgelegd aan de hand van hun ideeën en niet van hun varianten. Het doel: weten wat je op zet 8 moet doen, ook als de tegenstander niet volgens het boekje heeft gespeeld.',
+      italienne: {
+        title: 'De Italiaanse opening',
+        summary: 'De oudste, de natuurlijkste. Alle stukken richting centrum, zonder omwegen.',
+        e1: {
+          say: 'Het Italiaans is de meest directe ontwikkeling die er is. Pion in het centrum, paard, loper. Drie zetten, drie principes gerespecteerd.',
+        },
+        e2: {
+          say: 'Begin met de koningspion.',
+          instruction: 'Speel e4',
+        },
+        e3: {
+          say: 'Paard naar f3. Het valt de pion op e5 aan en kijkt naar het centrum.',
+          instruction: 'Speel het paard naar f3',
+        },
+        e4: {
+          say: 'En nu de zet die de opening haar naam geeft: loper naar c4. Hij mikt op f7, het zwakste veld in het zwarte kamp zolang de koning niet gerokeerd heeft.',
+          instruction: 'Speel de loper naar c4',
+          hint: 'De loper op f1 komt over de diagonaal naar c4.',
+        },
+        e5: {
+          say: 'Dit is de typische stelling. Beide kanten hebben een pion in het centrum en een paard en een loper in het spel. Dit is het Giuoco Piano, “het rustige spel”.',
+        },
+        e6: {
+          say: 'Het idee van wit vanaf hier: rokeren, c3 en d4 spelen om een groot pionnencentrum te bouwen. Het idee van zwart: hetzelfde in spiegelbeeld, met c6 en d5.',
+        },
+        e7: {
+          say: 'De valkuil die je moet kennen: speel nooit de dame naar h5 in de hoop op een snel mat. Zwart pareert en jaagt op de dame terwijl het zich ontwikkelt. Jij verliest drie tempo’s, zwart wint er drie.',
+        },
+      },
+      espagnole: {
+        title: 'De Spaanse opening',
+        summary: 'Al honderdvijftig jaar de meest gespeelde opening op het hoogste niveau.',
+        e1: {
+          say: 'Hetzelfde begin als het Italiaans, maar de loper gaat naar b5 in plaats van c4. Die kleine verandering maakt er een heel andere partij van.',
+        },
+        e2: {
+          say: 'Speel de loper naar b5. Hij valt het paard op c6 aan, dat de pion op e5 dekt.',
+          instruction: 'Speel de loper naar b5',
+        },
+        e3: {
+          say: 'Zwart antwoordt bijna altijd a6 om de loper te verjagen. Dat is de zet van Morphy, en het is een vraag: slaat de loper of gaat hij terug?',
+        },
+        e4: {
+          say: 'Slaan op c6 geeft zwart dubbelpionnen maar ook het loperpaar: dat is de Ruilvariant, speelbaar en eenvoudig. Terug naar a4 houdt de spanning erin: dat is de hoofdvariant, die alle wereldkampioenen hebben gespeeld.',
+        },
+        e5: {
+          say: 'Het diepe idee van het Spaans: de dreiging tegen c6 werkt niet meteen, want direct de pion op e5 slaan verliest een stuk op d4. Het is druk **op lange termijn** waar zwart twintig zetten last van heeft.',
+        },
+        e6: {
+          say: 'Onthoud vooral dit: in het Spaans speelt wit langzaam. c3, d3, Pbd2, Pf1, Pg3: het paard reist het hele bord rond om mee aan te vallen. Dat heet de Spaanse manoeuvre.',
+        },
+      },
+      sicilienne: {
+        title: 'De Siciliaanse verdediging',
+        summary: 'Het strijdlustigste antwoord op 1.e4. Uit balans vanaf de allereerste zet.',
+        e1: {
+          say: 'Op 1.e4 antwoordt het Siciliaans c5. Niet e5, dat een symmetrisch spel geeft: c5, dat meteen een onbalans schept.',
+        },
+        e2: {
+          say: 'Speel c5. Deze ene zet opent de deur naar duizenden varianten, maar het idee erachter is altijd hetzelfde.',
+          instruction: 'Speel de pion naar c5',
+        },
+        e3: {
+          say: 'Waarom c5 en niet e5? Omdat de c-pion d4 aanvalt zonder de diagonaal van de zwarte loper te blokkeren, en vooral omdat zwart na de ruil op d4 twee centrumpionnen tegen één overhoudt.',
+        },
+        e4: {
+          say: 'Na d4 cxd4 slaat wit terug met het paard. Kijk naar de structuur: zwart heeft een vleugelpion geruild voor een centrumpion. Dat is een kleine blijvende winst.',
+        },
+        e5: {
+          say: 'In ruil daarvoor staat wit voor in ontwikkeling en heeft het de open d-lijn. Het Siciliaans is een weddenschap: structuur tegen tijd.',
+        },
+        e6: {
+          say: 'Wit valt meestal aan op de koningsvleugel, zwart op de damevleugel over de c-lijn. Het zijn twee races naast elkaar, en dat maakt deze partijen zo scherp.',
+        },
+        e7: {
+          say: 'Als je net begint, onthoud dan alleen dit: speel c5, d6, Pf6, Pc6, e6, dan Le7 en rokeer. Dat is de Scheveningse opstelling, en die houdt stand tegen alles.',
+        },
+      },
+      francaise: {
+        title: 'De Franse verdediging',
+        summary: 'Zo stevig als een rots, met één enkel gebrek en een plan om het te verhelpen.',
+        e1: {
+          say: 'Het Frans antwoordt e6 op 1.e4. Een bescheiden zet, die d5 voorbereidt om meteen het centrum aan te vechten.',
+        },
+        e2: {
+          say: 'Speel e6. Een rustige zet, maar hij bereidt het echte antwoord voor op de volgende.',
+          instruction: 'Speel de pion naar e6',
+        },
+        e3: {
+          say: 'En nu d5, de echte zet van het Frans: zwart valt het witte centrum frontaal aan.',
+          instruction: 'Speel de pion naar d5',
+        },
+        e4: {
+          say: 'De structuur is heel stevig: twee pionnen die elkaar dekken. Maar ze heeft een berucht gebrek: de witveldige loper zit opgesloten achter zijn eigen pionnen op e6 en d5.',
+        },
+        e5: {
+          say: 'Dat heet de “slechte Franse loper”. Het hele plan van zwart is een uitweg voor hem te vinden: met b6 en La6, of door f6 op te spelen en de diagonaal te openen.',
+        },
+        e6: {
+          say: 'Het andere, vaste plan van zwart: de basis van de witte pionnenketen aanvallen met c5. In het Frans komt c5 vroeg of laat bijna altijd.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Het Damegambiet',
+        summary:
+          'Een aangeboden pion die niet echt wordt aangeboden. De stevigste opening na 1.d4.',
+        e1: {
+          say: 'Na 1.d4 d5 speelt wit c4. We noemen het een gambiet, maar dat woord klopt niet helemaal: de pion wordt niet echt weggegeven.',
+        },
+        e2: {
+          say: 'Speel c4 en val de pion op d5 van opzij aan. Dat is het Damegambiet.',
+          instruction: 'Speel de pion naar c4',
+        },
+        e3: {
+          say: 'Als zwart op c4 slaat, wint wit de pion moeiteloos terug met e3 en dan Lxc4. Intussen heeft wit het centrum bezet. Slaan is dus geen pion winnen, het is het centrum opgeven.',
+        },
+        e4: {
+          say: 'De echte vraag voor zwart is: hoe dek je d5? Met e6 is het het Geweigerd Damegambiet, stevig maar het sluit de loper op. Met c6 is het het Slavisch, dat de loper vrij houdt.',
+        },
+        e5: {
+          say: 'Het plan van wit is in al deze varianten hetzelfde: Pc3, Pf3, Lg5 om te pennen, e3, Ld3, rokade, en dan op het juiste moment e4 om het centrum te openen.',
+        },
+        e6: {
+          say: 'Onthoud het algemene principe van 1.d4: deze partijen zijn langzamer dan die met 1.e4. Je manoeuvreert, je verbetert je stukken, en het voordeel bouw je op in twintig zetten in plaats van tien.',
+        },
+      },
+      'est-indienne': {
+        title: 'De Koningsindische verdediging',
+        summary: 'De tegenstander het centrum laten… om het daarna des te beter te vernietigen.',
+        e1: {
+          say: 'Het Koningsindisch zet alles wat we geleerd hebben op zijn kop: zwart laat wit expres het hele centrum innemen.',
+        },
+        e2: {
+          say: 'Eerst paard naar f6.',
+          instruction: 'Speel het paard naar f6',
+        },
+        e3: {
+          say: 'Dan g6, om het fianchetto van de loper voor te bereiden.',
+          instruction: 'Speel de pion naar g6',
+        },
+        e4: {
+          say: 'En de loper naar g7. Hij bestrijkt de lange diagonaal, recht op het centrum en de witte damevleugel.',
+          instruction: 'Speel de loper naar g7',
+        },
+        e5: {
+          say: 'Dit is het idee: de loper op g7 en het paard op f6 zetten het witte centrum van een afstand onder druk. Zwart bezet het niet, zwart mikt erop.',
+        },
+        e6: {
+          say: 'Het klassieke plan van zwart: rokeren, d6 spelen, dan e5 om in het centrum toe te slaan. Sluit wit met d5, dan komt zwart met f5, f4, g5 en valt de koning aan. Dit zijn de wildste partijen van het schaken.',
+        },
+        e7: {
+          say: 'Pas op: dit is een veeleisende opening. Je moet afwachten terwijl de tegenstander bouwt, zonder in paniek te raken. Begin er pas aan als je je thuis voelt in gesloten stellingen.',
+        },
       },
     },
     ouverture: {

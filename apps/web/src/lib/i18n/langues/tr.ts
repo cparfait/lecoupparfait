@@ -4074,9 +4074,371 @@ export const tr: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'Açılış matları',
+      description:
+        'İlk on hamlede inen matlar. Her biri varyantlarıyla: mat eden devam, onu çürüten cevaplar ve boşuna denediğinde ödediğin bedel.',
+      'mat-imbecile': {
+        title: 'Aptal matı',
+        summary: 'İki hamle. Var olan en hızlı mat, ve kaçınmayı bilmen gereken mat.',
+        opening: 'Barnes Açılışı',
+        risk: 'Hiçbir şey',
+        theme: 'e1-h4 çaprazı',
+        caution:
+          'Kimse bunu sana hediye etmez: arka arkaya iki saçma hamle gerekir. Bu ders onu denemek için değil, asla yememek için.',
+        e1: {
+          say: 'Oyunun en hızlı matı iki hamle sürer. Büyük olasılıkla hiç yapmayacaksın, çünkü rakibin yardım etmesi gerekir; ama sana tahtanın en tehlikeli çaprazını öğretir.',
+        },
+        e2: {
+          say: 'Beyaz f piyonunu sürdü. Az önce neyi açtığına bak: h4’ten başlayıp g3 ve f2 üzerinden doğruca kendi şahına giden bir çapraz.',
+        },
+        e3: {
+          say: 'Siyahlar sende. e5 ile cevap ver, gayet normal bir hamle: merkezi alır ve vezirini tam o çapraz üzerinde serbest bırakır.',
+          instruction: 'Piyonu e5’e oyna',
+          hint: 'e7’deki piyon iki kare ilerler.',
+        },
+        e4: {
+          say: 'Ve beyaz g piyonunu sürer. İkinci ölümcül hamle bu: g3’ü artık kimse korumuyor, f2 boş ve çapraz h4’ten beyaz şaha kadar ardına kadar açık.',
+        },
+        e5: {
+          say: 'Sıra sende. Vezirinin yalnızca çaprazdan inmesi yeter.',
+          instruction: 'Matı bul',
+          hint: 'd8’deki vezir çaprazdan iner: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'İki hamlede şah mat. Beyaz şah saldırı altında ve hiçbir şey yapamaz: çevresindeki tek boş kare f2 ve onu vezirin tutuyor. g3’te ya da f2’de araya bir şey giremez ve vezirine hiçbir şey ulaşamaz.',
+        },
+        e7: {
+          say: 'Varyantlar hiçbir şeyi değiştirmez. f3 sonra g4, f4 sonra g4 ya da g4 sonra f3: mat aynıdır. Önemli olan hamlelerin sırası değil sonuç: f ve g piyonları gitmiş, şahın çaprazında kimse kalmamış.',
+        },
+        e8: {
+          say: 'Şimdi tahtayı çevir, çünkü ders asıl orada işe yarar. Beyazlar sende ve siyah az önce f6, ardından g5 oynadı. Tam olarak aynı hatayı, bir hamle geç yaptı.',
+        },
+        e9: {
+          say: 'Cezasını ver.',
+          instruction: 'Matı bul',
+          hint: 'd1’deki vezir çaprazdan h5’e iner.',
+        },
+        e10: {
+          say: 'Asıl ders bu ve tek cümleye sığar: rok atmadan önce f ve g piyonlarını asla birlikte sürme. Şahını onlar korur; ya ikisi birden korur ya da hiçbiri.',
+        },
+      },
+      'mat-berger': {
+        title: 'Çoban matı',
+        summary: 'Dört hamle ve oyun biter. Onu bilmek en çok, asla içine düşmemek için işe yarar.',
+        opening: 'Parham Saldırısı',
+        risk: 'Vezirin çok erken çıkar',
+        theme: 'f7’de mat',
+        caution:
+          'Veziri ikinci hamlede çıkarmak ilke hatasıdır. Savunmayı bilen birine karşı onu geri çekerken tempo kaybeder ve daha kötü bir konum oynarsın.',
+        e1: {
+          say: 'Oyunun en başında bir kare öbürlerinin hepsinden zayıftır: f7. Onu kimin koruduğuna bak. Şahın kendisi dışında hiç kimse.',
+        },
+        e2: {
+          say: 'Fil c4’e çıkar. Oradan çapraz boyunca, tahtanın bir ucundan f7’ye bakar.',
+          instruction: 'Fili c4’e oyna',
+          hint: 'f1’deki fil çapraz boyunca çıkar: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Siyah bir at geliştirdi ama o at f7’yi korumuyor. Şimdi vezirini h5’e getir: o da f7’yi hedef alır. Tek savunana karşı iki saldıran.',
+          instruction: 'Veziri h5’e oyna',
+          hint: 'd1’deki vezir çaprazdan h5’e iner.',
+        },
+        e4: {
+          say: 'Siyah ikinci atını çıkarır. Hamle doğal görünür, bir taş geliştirir ve vezirine saldırır; ve bir sonraki hamlede oyunu kaybettirir.',
+        },
+        e5: {
+          say: 'Sıra sende. Vezir f7’de alır ve onu fil korur.',
+          instruction: 'Matı bul',
+          hint: 'h5’teki vezir f7’deki piyonu yemeye iner.',
+        },
+        e6: {
+          say: 'Şah mat. Şah veziri alamaz, onu c4’teki fil koruyor. Kaçamaz da: vezir ona e7 ve d7’yi yasaklar, d8 ve f8’de ise kendi taşları durur.',
+        },
+        e7: {
+          say: 'İlk varyant ve asıl savunma. Siyah at yerine g6 piyonunu sürer. Tek hamlede hem veziri kovar hem çaprazını kapatır. Artık mat yok.',
+        },
+        e8: {
+          say: 'İkinci savunma, aynı derecede iyi: siyah vezir e7’ye. f7’yi ikinci kez korur ve iki savunana karşı iki saldıran hiçbir şey elde edemez.',
+        },
+        e9: {
+          say: 'Üçüncü varyant, ve bu cezalandırır. Siyah atını hemen f6’ya çıkardıysa sakın veziri h5’e oynama: o at h5’i tutar ve veziri öylece alır.',
+        },
+        e10: {
+          say: 'Savunma geldiğinde seni bekleyen de bu. Vezirin f3’e çekilmek zorunda kaldı, iki hamle kaybetti, siyah iki atını geliştirip g6 oynadı. Üç tempo geridesin ve vezirin kendi atının yolunu kapatıyor.',
+        },
+        e11: {
+          say: 'O yüzden iki tarafı da aklında tut. Bir vezir f7 kareni hedef alıyorsa g6 ile cevap ver ya da vezirini e7’ye koyup savun. Bu mata da güvenme: rakibin onu biliyorsa yaptığın tek şey vezirini çok erken çıkarmaktır ve oyunu onunla kaçarak geçirirsin.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Şilin tuzağı',
+        summary: 'Siyah bir piyon sunar. Onu alan, kendi taşları yüzünden yedi hamlede mat olur.',
+        opening: 'İtalyan Açılışı',
+        risk: 'Bir piyon',
+        theme: 'Boğma mat',
+        caution:
+          'Ad4 hamlesi nesnel olarak şüphelidir. Beyaz e5’te almak yerine Axd4 oynarsa boşuna bir piyon geridesin.',
+        e1: {
+          say: 'İtalyan Açılışı, hepsinin en çok oynananı. Siyahlar sende. Bu tuzak Londra’nın satranç kahvelerinde bir şiline satılırdı: o parayı oyuna yatırırdın ve kazanırdın.',
+        },
+        e2: {
+          say: 'Atını d4’e oyna. Hiçliğin ortasında kaybolmuş gibi durur ve bütün yem de budur: f3’teki ata saldırır ve e5’teki piyonunu korumasız bırakır.',
+          instruction: 'Atı d4’e oyna',
+          hint: 'c6’daki at L çizerek d4’e gider.',
+        },
+        e3: {
+          say: 'Ve beyaz piyonu alır. Doğal hamle budur: piyon bedava, atı da zaten saldırı altındaydı. Kaybeden hamle de budur.',
+        },
+        e4: {
+          say: 'Vezirin g5’e çıkar. Aynı anda e5’teki ata ve g2’deki piyona saldırır ve beyaz ikisini birden koruyamaz.',
+          instruction: 'Veziri g5’e oyna',
+          hint: 'd8’deki vezir çaprazdan iner: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Beyaz karmaşa arar: atı f7’de alır ve tek hamlede vezirine ve kalene saldırır. İkisini de kurtarma.',
+        },
+        e6: {
+          say: 'g2’deki piyonu vezirinle al. Artık h1’deki kaleyi tehdit ediyor ve beyaz cepheye yerleşti.',
+          instruction: 'g2’deki piyonu al',
+          hint: 'g5’teki vezir dikeyi boyunca g2’ye kadar iner.',
+        },
+        e7: {
+          say: 'Beyaz kalesini, şahının koruduğu f1’e koyar. Az önce kapattığı kareye iyi bak: f1. O kare şahına lazımdı.',
+        },
+        e8: {
+          say: 'e4’teki piyonu şah çekerek al. Vezirin beyaz şahın dikeyine iner.',
+          instruction: 'e4’teki piyonu al',
+          hint: 'g2’deki vezir çapraz boyunca alır: f3, e4.',
+        },
+        e9: {
+          say: 'Beyaz filini e2’de araya koyar. Ve o fil açmazdadır: vezirinle şahının arasında durur ve oyun boyunca bir daha oynayamaz.',
+        },
+        e10: {
+          say: 'Herkesin hata sandığı d4’teki atın f3’e atlar.',
+          instruction: 'Atı f3’e oyna',
+          hint: 'd4’teki at L çizerek f3’e gider.',
+        },
+        e11: {
+          say: 'Şah mat. Beyaz şahın çevresindeki kareleri say: d1 veziri, d2 piyonu, e2 fili, f1 kalesi, f2 piyonu. Hepsi kendi taşlarıyla dolu. Ve kimse atını alamaz: e2’deki fil açmazda, f1’deki kale kendi piyonunun arkasında kapalı.',
+        },
+        e12: {
+          say: 'Bu, boğma matın öbür taraftan görünen aynı resmi: kendi savunanlarının öldürdüğü bir şah, bir atla. Artık onu iki yönden de tanırsın.',
+        },
+        e13: {
+          say: 'Bir de tuzağı reddeden, öbür taraftan bilmen gereken varyant var: piyon yerine atı almak. Beyaz d4’te değişir, g5’te vezir yok, mat yok ve daha iyi duran beyazdır.',
+        },
+        e14: {
+          say: 'Yanına alacağın iki kural. Açılışta sana piyon sunulduğunda almadan önce nedenini sor. Ve zaten tuzağa düştüysen rakip veziri kovalamak yerine hemen malzeme geri ver: f7’de şah çeken fil.',
+        },
+      },
+      'mat-legal': {
+        title: 'Légal matı',
+        summary: 'Açmazdaki taş oynayabilir. Bunu unutan yedi hamlede kaybeder.',
+        opening: 'Philidor Savunması',
+        risk: 'Vezirin',
+        theme: 'Boğma mat',
+        caution:
+          'Vezirini gerçekten veriyorsun. Siyah kabul etmeyip filini çekerse boşuna feda etmiş olursun: Axe5 oynamadan önce mat edecek bütün taşların yerinde olduğunu kontrol et.',
+        e1: {
+          say: 'g4’teki siyah fil f3’teki atını hedef alıyor ve o atın arkasında d1’de vezirin duruyor. Yani at açmazda: oynarsa vezirini kaybedersin.',
+        },
+        e2: {
+          say: 'Yalnız bu açmaz mutlak değil. Arkadaki şahın değil vezirin: atın gitmeye hakkı var. Tek soru bunun dokuz puana değip değmediği.',
+        },
+        e3: {
+          say: 'Açmazdaki at e5’teki piyonu alır. Aynı anda c6’daki ata saldırır ve filinin f7’ye giden çaprazını açar.',
+          instruction: 'e5’teki piyonu atla al',
+          hint: 'f3’teki at e5’teki piyonun üstüne atlar.',
+        },
+        e4: {
+          say: 'Siyah veziri aldı. Dokuz puan önde ve oyun iki hamlede kayıp. Bütün tuzak bu: açgözlü hamle kaybeden hamledir.',
+        },
+        e5: {
+          say: 'Fil kendini f7’de verir. Şah onu alamaz, e5’teki atın o kareyi korur.',
+          instruction: 'f7’deki piyonu fille al',
+          hint: 'c4’teki fil f7’deki piyonu yer.',
+        },
+        e6: {
+          say: 'Siyah şahın tek bir geçerli hamlesi vardı. e7’ye, kendi taşlarının ortasına çıkar ve orada kapana kısılır.',
+        },
+        e7: {
+          say: 'Üçüncü saldıranın geliyor. c3’teki at d5’e iner ve onu kimse kovamaz.',
+          instruction: 'Atı d5’e oyna',
+          hint: 'c3’teki at L çizerek d5’e gider.',
+        },
+        e8: {
+          say: 'Bir vezire karşı bir fil ve iki atla şah mat. Siyah şahı kendi taşları boğuyor: veziri d8’i, fili f8’i tutuyor, geri kalan her şeyi de senin üç taşın.',
+        },
+        e9: {
+          say: 'Ve her şeyi kurtaran tek varyant: veziri almak yerine atı geri almak. Siyah taşı geri verir, şahını korur ve oyun aşağı yukarı eşit sürer. Hediyeyi reddetmek yeterdi.',
+        },
+        e10: {
+          say: 'Aklında kalacak iki şey. Bir rakip taş şahtan başka bir şeye karşı açmazdaysa oynayabilir: giderken neyi tehdit ettiğine hep bak. Ve açılışta sana vezir sunulduğunda almadan önce şahına bakan taşları say.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Kapana kısılmış taş',
+      },
+    },
+    repertoire: {
+      title: 'Açılışları anlamak',
+      description:
+        'En sık karşılaşacağın altı açılış, varyantlarıyla değil fikirleriyle anlatılıyor. Amaç: rakibin kitaptan oynamasa bile 8. hamlede ne yapacağını bilmek.',
+      italienne: {
+        title: 'İtalyan Açılışı',
+        summary: 'En eskisi, en doğalı. Bütün taşlar merkeze, dolanmadan.',
+        e1: {
+          say: 'İtalyan var olan en doğrudan gelişimdir. Merkeze piyon, at, fil. Üç hamle, uyulan üç ilke.',
+        },
+        e2: {
+          say: 'Şah piyonuyla başla.',
+          instruction: 'e4 oyna',
+        },
+        e3: {
+          say: 'At f3’e. e5’teki piyona saldırır ve merkeze bakar.',
+          instruction: 'Atı f3’e oyna',
+        },
+        e4: {
+          say: 'Şimdi de açılışa adını veren hamle: fil c4’e. Şah rok atmadığı sürece siyah cephenin en zayıf karesi olan f7’yi hedef alır.',
+          instruction: 'Fili c4’e oyna',
+          hint: 'f1’deki fil çapraz boyunca c4’e çıkar.',
+        },
+        e5: {
+          say: 'İşte tipik konum. İki tarafın da merkezde bir piyonu, oyunda bir atı ve bir fili var. Buna Giuoco Piano, “sakin oyun” denir.',
+        },
+        e6: {
+          say: 'Beyazın buradan sonraki fikri: rok atmak, c3 ve d4 oynayarak büyük bir piyon merkezi kurmak. Siyahın fikri: aynısını ayna gibi, c6 ve d5 ile yapmak.',
+        },
+        e7: {
+          say: 'Bilmen gereken tuzak: çabuk mat umuduyla veziri asla h5’e oynama. Siyah savunur ve gelişirken veziri kovalar. Sen üç tempo kaybedersin, o üç tempo kazanır.',
+        },
+      },
+      espagnole: {
+        title: 'İspanyol Açılışı',
+        summary: 'Yüz elli yıldır en üst düzeyde en çok oynanan açılış.',
+        e1: {
+          say: 'İtalyan ile aynı başlangıç, ama fil c4 yerine b5’e gider. Bu küçük değişiklik bütün oyunu dönüştürür.',
+        },
+        e2: {
+          say: 'Fili b5’e oyna. e5’teki piyonu koruyan c6’daki ata saldırır.',
+          instruction: 'Fili b5’e oyna',
+        },
+        e3: {
+          say: 'Siyah fili kovmak için neredeyse hep a6 ile cevap verir. Bu Morphy’nin hamlesidir ve bir sorudur: fil alır mı, çekilir mi?',
+        },
+        e4: {
+          say: 'c6’da almak siyaha çift piyon verir ama fil çiftini de bırakır: bu Değişim Varyantı’dır, oynanabilir ve basittir. a4’e çekilmek gerilimi korur: bu ana varyanttır ve bütün dünya şampiyonları onu oynamıştır.',
+        },
+        e5: {
+          say: 'İspanyol’un derin fikri: c6’ya karşı tehdit hemen işlemez, çünkü e5’teki piyonu hemen almak d4’te bir taş kaybettirir. Bu, siyahı yirmi hamle boyunca rahatsız eden **uzun vadeli** bir baskıdır.',
+        },
+        e6: {
+          say: 'En çok şunu aklında tut: İspanyol’da beyaz yavaş oynar. c3, d3, Abd2, Af1, Ag3: at saldırıya katılmak için bütün tahtayı dolaşır. Buna İspanyol manevrası denir.',
+        },
+      },
+      sicilienne: {
+        title: 'Sicilya Savunması',
+        summary: '1.e4’e verilen en savaşçı cevap. İlk hamleden dengesiz.',
+        e1: {
+          say: '1.e4’e karşı Sicilya c5 ile cevap verir. Simetrik oyun veren e5 değil: anında dengesizlik yaratan c5.',
+        },
+        e2: {
+          say: 'c5 oyna. Bu tek hamle binlerce varyantın kapısını açar, ama altındaki fikir hep aynıdır.',
+          instruction: 'Piyonu c5’e oyna',
+        },
+        e3: {
+          say: 'Neden e5 değil de c5? Çünkü c piyonu siyah filin çaprazını kapatmadan d4’e saldırır; en önemlisi de d4’teki değişimden sonra siyahın bire karşı iki merkez piyonu kalır.',
+        },
+        e4: {
+          say: 'd4 cxd4’ten sonra beyaz atla geri alır. Yapıya bak: siyah bir kanat piyonunu merkez piyonuyla değişti. Bu küçük ve kalıcı bir kazançtır.',
+        },
+        e5: {
+          say: 'Karşılığında beyaz gelişimde öndedir ve açık d dikeyine sahiptir. Sicilya bir bahistir: zamana karşı yapı.',
+        },
+        e6: {
+          say: 'Beyaz genellikle şah kanadında, siyah ise c dikeyi boyunca vezir kanadında saldırır. Bunlar iki paralel yarıştır ve oyunları bu kadar keskin yapan da budur.',
+        },
+        e7: {
+          say: 'Yeni başlıyorsan yalnızca şunu aklında tut: c5, d6, Af6, Ac6, e6 oyna, sonra Fe7 ve rok. Bu Scheveningen dizilişidir ve her şeye karşı dayanır.',
+        },
+      },
+      francaise: {
+        title: 'Fransız Savunması',
+        summary: 'Kaya gibi sağlam, tek bir kusuru var… ve onu giderecek bir planı.',
+        e1: {
+          say: 'Fransız, 1.e4’e e6 ile cevap verir. Merkeze hemen meydan okumak için d5’i hazırlayan alçakgönüllü bir hamle.',
+        },
+        e2: {
+          say: 'e6 oyna. Sakin bir hamle ama asıl cevabı bir sonrakine hazırlar.',
+          instruction: 'Piyonu e6’ya oyna',
+        },
+        e3: {
+          say: 'Şimdi de d5, Fransız’ın asıl hamlesi: siyah beyaz merkeze doğrudan saldırır.',
+          instruction: 'Piyonu d5’e oyna',
+        },
+        e4: {
+          say: 'Yapı çok sağlamdır: birbirini koruyan iki piyon. Ama ünlü bir kusuru var: beyaz kare fili, e6 ve d5’teki kendi piyonlarının arkasında hapistir.',
+        },
+        e5: {
+          say: 'Ona “kötü Fransız fili” derler. Siyahın bütün planı ona bir çıkış bulmaktır: ya b6 ve Fa6 ile ya da çaprazı açmak için f6 sürerek.',
+        },
+        e6: {
+          say: 'Siyahın öbür, sistemli planı: beyaz piyon zincirinin tabanına c5 ile saldırmak. Fransız’da c5 er ya da geç neredeyse her zaman gelir.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Vezir Gambiti',
+        summary: 'Sunulan ama aslında sunulmayan bir piyon. 1.d4’ten sonra en sağlam açılış.',
+        e1: {
+          say: '1.d4 d5’ten sonra beyaz c4 oynar. Buna gambit deriz ama kelime tam yerinde değil: piyon gerçekten verilmez.',
+        },
+        e2: {
+          say: 'c4 oyna ve d5’teki piyona yandan saldır. Vezir Gambiti budur.',
+          instruction: 'Piyonu c4’e oyna',
+        },
+        e3: {
+          say: 'Siyah c4’te alırsa beyaz piyonu e3 ve ardından Fxc4 ile zahmetsizce geri alır. Bu arada merkezi de ele geçirmiş olur. Yani almak piyon kazanmak değil, merkezi vermektir.',
+        },
+        e4: {
+          say: 'Siyaha sorulan asıl soru şudur: d5 nasıl korunur? e6 ile Reddedilmiş Vezir Gambiti olur, sağlamdır ama fili hapseder. c6 ile Slav Savunması olur, fili serbest bırakır.',
+        },
+        e5: {
+          say: 'Beyazın bütün bu varyantlardaki planı aynıdır: Ac3, Af3, açmaz için Fg5, e3, Fd3, rok, sonra merkezi açmak için doğru anda e4.',
+        },
+        e6: {
+          say: '1.d4’ün genel ilkesini aklında tut: bu oyunlar 1.e4 oyunlarından yavaştır. Manevra yapar, taşlarını iyileştirirsin ve üstünlük on yerine yirmi hamlede kurulur.',
+        },
+      },
+      'est-indienne': {
+        title: 'Şah Hint Savunması',
+        summary: 'Merkezi rakibe bırakmak… sonra daha iyi yıkmak için.',
+        e1: {
+          say: 'Şah Hint, öğrendiğimiz her şeyi ters yüz eder: siyah, beyazın bütün merkezi almasına bilerek izin verir.',
+        },
+        e2: {
+          say: 'Önce at f6’ya.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e3: {
+          say: 'Sonra filin fianchettosunu hazırlamak için g6.',
+          instruction: 'Piyonu g6’ya oyna',
+        },
+        e4: {
+          say: 'Ve fil g7’ye. Uzun çaprazı tarar, doğrudan merkeze ve beyazın vezir kanadına.',
+          instruction: 'Fili g7’ye oyna',
+        },
+        e5: {
+          say: 'Fikir şu: g7’deki fil ve f6’daki at beyaz merkeze uzaktan baskı yapar. Siyah onu işgal etmez, ona nişan alır.',
+        },
+        e6: {
+          say: 'Siyahın klasik planı: rok atmak, d6 oynamak, sonra merkeze vurmak için e5. Beyaz d5 ile kapatırsa siyah f5, f4, g5 ile atılır ve şaha saldırır. Bunlar satrancın en sert oyunlarındandır.',
+        },
+        e7: {
+          say: 'Dikkat: bu zorlu bir açılıştır. Rakibin kurarken paniğe kapılmadan beklemeni ister. Ancak kapalı konumlarda rahat hissettiğinde benimse.',
+        },
       },
     },
     ouverture: {

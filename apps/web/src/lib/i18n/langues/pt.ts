@@ -4130,9 +4130,374 @@ export const pt: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'Os mates de abertura',
+      description:
+        'Os mates que caem nos dez primeiros lances. Cada um com suas variantes: a linha que dá mate, as respostas que a refutam e o preço que você paga quando tentou à toa.',
+      'mat-imbecile': {
+        title: 'O mate do louco',
+        summary: 'Dois lances. O mate mais rápido que existe, e o que você precisa saber evitar.',
+        opening: 'Abertura Barnes',
+        risk: 'Nada',
+        theme: 'A diagonal e1-h4',
+        caution:
+          'Ninguém vai dar isso de presente: são precisos dois lances absurdos seguidos. Esta lição serve para nunca sofrer esse mate, não para tentá-lo.',
+        e1: {
+          say: 'O mate mais rápido do jogo leva dois lances. Você provavelmente nunca vai aplicá-lo, porque o outro lado precisa colaborar, mas ele ensina a diagonal mais perigosa do tabuleiro.',
+        },
+        e2: {
+          say: 'As brancas avançaram o peão f. Veja o que isso acabou de abrir: uma diagonal que começa em h4 e vai direto ao rei delas, passando por g3 e f2.',
+        },
+        e3: {
+          say: 'Você está com as pretas. Responda e5, um lance perfeitamente normal: ocupa o centro e libera sua dama nessa mesma diagonal.',
+          instruction: 'Jogue o peão em e5',
+          hint: 'O peão de e7 avança duas casas.',
+        },
+        e4: {
+          say: 'E as brancas avançam o peão g. É o segundo lance fatal: ninguém mais defende g3, f2 está vazia, e a diagonal está escancarada de h4 até o rei branco.',
+        },
+        e5: {
+          say: 'Sua vez. Sua dama só precisa descer a diagonal.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de d8 desce a diagonal: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Xeque-mate em dois lances. O rei branco está atacado e não pode fazer nada: f2 é a única casa livre em volta dele, e sua dama a controla. Nada pode se interpor em g3 ou f2, e nada alcança sua dama.',
+        },
+        e7: {
+          say: 'As variantes não mudam nada. f3 e depois g4, f4 e depois g4, ou g4 e depois f3: o mate é o mesmo. O que importa não é a ordem dos lances, é o resultado: os peões f e g avançados, e ninguém mais na diagonal do rei.',
+        },
+        e8: {
+          say: 'Agora vire o tabuleiro, porque é aí que a lição compensa. Você está com as brancas, e as pretas acabaram de jogar f6 e depois g5. Cometeram exatamente o mesmo erro, um lance depois.',
+        },
+        e9: {
+          say: 'Castigue o erro.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de d1 desce a diagonal até h5.',
+        },
+        e10: {
+          say: 'Essa é a verdadeira lição, e cabe em uma frase: nunca avance juntos os peões f e g antes de rocar. São eles que guardam seu rei, e guardam em dupla ou não guardam nada.',
+        },
+      },
+      'mat-berger': {
+        title: 'O mate do pastor',
+        summary:
+          'Quatro lances e acabou a partida. Conhecê-lo serve principalmente para nunca cair nele.',
+        opening: 'Ataque Parham',
+        risk: 'Sua dama sai cedo demais',
+        theme: 'Mate em f7',
+        caution:
+          'Sair com a dama no segundo lance é um erro de princípio. Contra quem conhece a defesa, você perde tempos recuando a dama e joga uma posição pior.',
+        e1: {
+          say: 'Bem no começo da partida, uma casa é mais fraca que todas as outras: f7. Veja quem a defende. Ninguém, a não ser o próprio rei.',
+        },
+        e2: {
+          say: 'O bispo sai para c4. De lá ele olha para f7 pela diagonal, de um lado ao outro do tabuleiro.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal: e2, d3, c4.',
+        },
+        e3: {
+          say: 'As pretas desenvolveram um cavalo, mas ele não defende f7. Agora leve sua dama para h5: ela também aponta para f7. Dois atacantes contra um único defensor.',
+          instruction: 'Jogue a dama em h5',
+          hint: 'A dama de d1 desce a diagonal até h5.',
+        },
+        e4: {
+          say: 'As pretas tiram o segundo cavalo. O lance parece natural, desenvolve uma peça e ataca sua dama, e perde a partida no lance seguinte.',
+        },
+        e5: {
+          say: 'Sua vez. A dama captura em f7, e o bispo a defende.',
+          instruction: 'Encontre o mate',
+          hint: 'A dama de h5 desce para comer o peão de f7.',
+        },
+        e6: {
+          say: 'Xeque-mate. O rei não pode capturar a dama, o bispo de c4 a protege. Também não pode fugir: a dama lhe proíbe e7 e d7, e as próprias peças dele ocupam d8 e f8.',
+        },
+        e7: {
+          say: 'Primeira variante, e é a defesa principal. Em vez do cavalo, as pretas avançam o peão para g6. Ele expulsa a dama e fecha a diagonal dela em um só lance. Não há mais mate.',
+        },
+        e8: {
+          say: 'Uma segunda defesa, igualmente boa: a dama preta em e7. Ela defende f7 pela segunda vez, e dois atacantes contra dois defensores não conseguem nada.',
+        },
+        e9: {
+          say: 'Uma terceira variante, e esta castiga. Se as pretas saíram logo com o cavalo para f6, de jeito nenhum jogue a dama em h5: esse cavalo controla h5 e simplesmente a comeria.',
+        },
+        e10: {
+          say: 'E isto é o que espera você quando a defesa aparece. Sua dama teve que recuar para f3, perdeu dois lances, as pretas desenvolveram dois cavalos e jogaram g6. Você está três tempos atrás, com uma dama que atrapalha o seu próprio cavalo.',
+        },
+        e11: {
+          say: 'Então guarde os dois lados. Se uma dama aponta para a sua casa f7, responda g6 ou defenda com a dama em e7. E não conte com esse mate: assim que o outro lado o conhece, tudo o que você fez foi sair cedo demais com a dama, e vai passar a partida fugindo com ela.',
+        },
+      },
+      'mat-shilling': {
+        title: 'A armadilha do xelim',
+        summary:
+          'As pretas oferecem um peão. Quem o captura leva mate em sete lances, por culpa das próprias peças.',
+        opening: 'Abertura Italiana',
+        risk: 'Um peão',
+        theme: 'Mate sufocado',
+        caution:
+          'O lance Cd4 é objetivamente duvidoso. Se as brancas jogam Cxd4 em vez de capturar em e5, você fica com um peão a menos por nada.',
+        e1: {
+          say: 'A Italiana, a mais jogada de todas. Você está com as pretas. Esta armadilha era vendida por um xelim nos cafés de xadrez de Londres: você apostava essa moeda na partida, e ganhava.',
+        },
+        e2: {
+          say: 'Jogue seu cavalo em d4. Ele parece perdido no meio do nada, e essa é toda a isca: ataca o cavalo de f3 e deixa seu peão de e5 sem defesa.',
+          instruction: 'Jogue o cavalo em d4',
+          hint: 'O cavalo de c6 faz um L até d4.',
+        },
+        e3: {
+          say: 'E as brancas capturam o peão. É o lance natural: o peão é de graça, e o cavalo delas já estava atacado. É também o lance que perde.',
+        },
+        e4: {
+          say: 'Sua dama sai para g5. Ela ataca ao mesmo tempo o cavalo de e5 e o peão de g2, e as brancas não conseguem defender os dois.',
+          instruction: 'Jogue a dama em g5',
+          hint: 'A dama de d8 desce a diagonal: e7, f6, g5.',
+        },
+        e5: {
+          say: 'As brancas procuram complicações: o cavalo delas captura em f7 e ataca sua dama e sua torre em um só lance. Não salve nenhuma das duas.',
+        },
+        e6: {
+          say: 'Capture o peão de g2 com sua dama. Agora ela ameaça a torre de h1 e se instalou no campo branco.',
+          instruction: 'Capture o peão em g2',
+          hint: 'A dama de g5 desce toda a coluna até g2.',
+        },
+        e7: {
+          say: 'As brancas colocam a torre em f1, onde o rei a defende. Olhe bem a casa que elas acabaram de ocupar: f1. O rei delas precisava dessa casa.',
+        },
+        e8: {
+          say: 'Retome o peão de e4 com xeque. Sua dama cai na coluna do rei branco.',
+          instruction: 'Capture o peão em e4',
+          hint: 'A dama de g2 captura pela diagonal: f3, e4.',
+        },
+        e9: {
+          say: 'As brancas interpõem o bispo em e2. E esse bispo está cravado: fica entre a sua dama e o rei delas, e não vai mais poder se mexer na partida inteira.',
+        },
+        e10: {
+          say: 'Seu cavalo de d4, aquele que todos achavam um erro, salta para f3.',
+          instruction: 'Jogue o cavalo em f3',
+          hint: 'O cavalo de d4 faz um L até f3.',
+        },
+        e11: {
+          say: 'Xeque-mate. Conte as casas em volta do rei branco: d1 a dama, d2 o peão, e2 o bispo, f1 a torre, f2 o peão. Todas ocupadas pelos dele. E ninguém pode capturar seu cavalo: o bispo de e2 está cravado, e a torre de f1 está fechada pelo próprio peão.',
+        },
+        e12: {
+          say: 'É a mesma imagem do mate sufocado, vista do outro lado: um rei morto pelos próprios defensores, com um cavalo. Daqui em diante você vai reconhecê-la nos dois sentidos.',
+        },
+        e13: {
+          say: 'E a variante que recusa a armadilha, a que é preciso conhecer do outro lado: capturar o cavalo em vez do peão. As brancas trocam em d4, não há dama em g5, não há mate, e são as brancas que ficam melhor.',
+        },
+        e14: {
+          say: 'Duas regras para levar. Quando oferecem um peão na abertura, pergunte-se por quê antes de capturar. E quando você já está na armadilha, devolva material logo, com o bispo em f7 e xeque, em vez de perseguir a dama inimiga.',
+        },
+      },
+      'mat-legal': {
+        title: 'O mate de Légal',
+        summary: 'Uma peça cravada pode se mexer. Quem esquece isso perde em sete lances.',
+        opening: 'Defesa Philidor',
+        risk: 'Sua dama',
+        theme: 'Mate sufocado',
+        caution:
+          'Você entrega a dama de verdade. Se as pretas recusam e recuam o bispo, você sacrificou à toa: confira se todas as peças do mate estão no lugar antes de jogar Cxe5.',
+        e1: {
+          say: 'O bispo preto de g4 mira seu cavalo de f3, e atrás desse cavalo está sua dama em d1. Então o cavalo está cravado: se ele se mexer, você perde a dama.',
+        },
+        e2: {
+          say: 'Só que essa cravada não é absoluta. Atrás não está seu rei, está sua dama: o cavalo tem todo o direito de sair. A única pergunta é se isso vale nove pontos.',
+        },
+        e3: {
+          say: 'O cavalo cravado captura o peão de e5. Ao mesmo tempo, ataca o cavalo de c6 e abre a diagonal do seu bispo para f7.',
+          instruction: 'Capture o peão de e5 com o cavalo',
+          hint: 'O cavalo de f3 salta sobre o peão de e5.',
+        },
+        e4: {
+          say: 'As pretas capturaram a dama. Nove pontos a mais, e a partida perdida em dois lances. É essa a armadilha: o lance guloso é o que perde.',
+        },
+        e5: {
+          say: 'O bispo se entrega em f7. O rei não pode capturá-lo, seu cavalo de e5 defende a casa.',
+          instruction: 'Capture o peão de f7 com o bispo',
+          hint: 'O bispo de c4 come o peão de f7.',
+        },
+        e6: {
+          say: 'O rei preto só tinha um lance legal. Ele sobe para e7, no meio das próprias peças, e ali fica preso.',
+        },
+        e7: {
+          say: 'Chega seu terceiro atacante. O cavalo de c3 cai em d5, e ninguém consegue expulsá-lo.',
+          instruction: 'Jogue o cavalo em d5',
+          hint: 'O cavalo de c3 faz um L até d5.',
+        },
+        e8: {
+          say: 'Xeque-mate, com um bispo e dois cavalos, contra uma dama. O rei preto é sufocado pelos seus: a dama ocupa d8, o bispo ocupa f8, e suas três peças controlam todo o resto.',
+        },
+        e9: {
+          say: 'E a variante que salva tudo, a única: retomar o cavalo em vez de capturar a dama. As pretas devolvem a peça, mantêm o rei, e a partida segue mais ou menos igual. Bastava recusar o presente.',
+        },
+        e10: {
+          say: 'Duas coisas para guardar. Quando uma peça inimiga está cravada contra algo que não é o rei, ela pode se mexer: confira sempre o que ela ameaça ao sair. E quando oferecem uma dama na abertura, conte as peças que olham para o seu rei antes de capturá-la.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Peça presa',
+      },
+    },
+    repertoire: {
+      title: 'Entender as aberturas',
+      description:
+        'As seis aberturas que você mais vai encontrar, explicadas pelas ideias e não pelas variantes. O objetivo: saber o que fazer no lance 8, mesmo quando o outro lado não seguiu o livro.',
+      italienne: {
+        title: 'A Abertura Italiana',
+        summary: 'A mais antiga, a mais natural. Todas as peças rumo ao centro, sem desvios.',
+        e1: {
+          say: 'A Italiana é o desenvolvimento mais direto que existe. Peão no centro, cavalo, bispo. Três lances, três princípios respeitados.',
+        },
+        e2: {
+          say: 'Comece pelo peão do rei.',
+          instruction: 'Jogue e4',
+        },
+        e3: {
+          say: 'Cavalo em f3. Ele ataca o peão de e5 e mira o centro.',
+          instruction: 'Jogue o cavalo em f3',
+        },
+        e4: {
+          say: 'E agora o lance que dá nome à abertura: bispo em c4. Ele aponta para f7, a casa mais fraca do campo preto enquanto o rei não fez o roque.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal até c4.',
+        },
+        e5: {
+          say: 'Esta é a posição típica. Os dois lados têm um peão no centro, um cavalo e um bispo em jogo. É o Giuoco Piano, “o jogo tranquilo”.',
+        },
+        e6: {
+          say: 'A ideia das brancas daqui em diante: rocar, jogar c3 e d4 para montar um grande centro de peões. A das pretas: a mesma coisa espelhada, com c6 e d5.',
+        },
+        e7: {
+          say: 'A armadilha que você precisa conhecer: nunca jogue a dama em h5 esperando um mate rápido. As pretas defendem e perseguem a dama enquanto se desenvolvem. Você perde três tempos, elas ganham três.',
+        },
+      },
+      espagnole: {
+        title: 'A Abertura Espanhola',
+        summary: 'A abertura mais jogada no mais alto nível há cento e cinquenta anos.',
+        e1: {
+          say: 'O mesmo começo da Italiana, mas o bispo vai para b5 em vez de c4. Essa pequena mudança transforma a partida inteira.',
+        },
+        e2: {
+          say: 'Jogue o bispo em b5. Ele ataca o cavalo de c6, que defende o peão de e5.',
+          instruction: 'Jogue o bispo em b5',
+        },
+        e3: {
+          say: 'As pretas quase sempre respondem a6 para expulsar o bispo. É o lance de Morphy, e é uma pergunta: o bispo captura ou recua?',
+        },
+        e4: {
+          say: 'Capturar em c6 deixa as pretas com peões dobrados, mas com o par de bispos: é a Variante das Trocas, jogável e simples. Recuar para a4 mantém a tensão: é a linha principal, a que todos os campeões mundiais jogaram.',
+        },
+        e5: {
+          say: 'A ideia profunda da Espanhola: a ameaça contra c6 não é imediata, porque capturar logo o peão de e5 perde uma peça em d4. É uma pressão **de longo prazo** que incomoda as pretas por vinte lances.',
+        },
+        e6: {
+          say: 'Guarde principalmente isto: na Espanhola, as brancas jogam devagar. c3, d3, Cbd2, Cf1, Cg3: o cavalo dá a volta no tabuleiro inteiro para entrar no ataque. É a chamada manobra espanhola.',
+        },
+      },
+      sicilienne: {
+        title: 'A Defesa Siciliana',
+        summary: 'A resposta mais combativa a 1.e4. Desequilibrada desde o primeiro lance.',
+        e1: {
+          say: 'Contra 1.e4, a Siciliana responde c5. Não e5, que dá um jogo simétrico: c5, que cria um desequilíbrio imediato.',
+        },
+        e2: {
+          say: 'Jogue c5. Esse único lance abre a porta para milhares de variantes, mas a ideia por trás é sempre a mesma.',
+          instruction: 'Jogue o peão em c5',
+        },
+        e3: {
+          say: 'Por que c5 e não e5? Porque o peão c ataca d4 sem tapar a diagonal do bispo preto e, principalmente, porque depois da troca em d4 as pretas ficam com dois peões centrais contra um.',
+        },
+        e4: {
+          say: 'Depois de d4 cxd4, as brancas retomam com o cavalo. Veja a estrutura: as pretas trocaram um peão de flanco por um peão central. É um pequeno ganho permanente.',
+        },
+        e5: {
+          say: 'Em compensação, as brancas estão à frente no desenvolvimento e têm a coluna d aberta. A Siciliana é uma aposta: estrutura contra tempo.',
+        },
+        e6: {
+          say: 'As brancas costumam atacar na ala do rei, e as pretas na ala da dama, pela coluna c. São duas corridas paralelas, e é isso que deixa essas partidas tão afiadas.',
+        },
+        e7: {
+          say: 'Se você está começando, guarde só isto: jogue c5, d6, Cf6, Cc6, e6, depois Be7 e roque. É o esquema Scheveningen, e ele aguenta contra tudo.',
+        },
+      },
+      francaise: {
+        title: 'A Defesa Francesa',
+        summary: 'Sólida como uma rocha, com um único defeito… e um plano para corrigi-lo.',
+        e1: {
+          say: 'A Francesa responde e6 a 1.e4. Um lance modesto, que prepara d5 para contestar o centro de imediato.',
+        },
+        e2: {
+          say: 'Jogue e6. Um lance tranquilo, mas que prepara a verdadeira resposta no próximo.',
+          instruction: 'Jogue o peão em e6',
+        },
+        e3: {
+          say: 'E agora d5, o verdadeiro lance da Francesa: as pretas atacam de frente o centro branco.',
+          instruction: 'Jogue o peão em d5',
+        },
+        e4: {
+          say: 'A estrutura é muito sólida: dois peões que se defendem um ao outro. Mas ela tem um defeito famoso: o bispo das casas claras fica preso atrás dos próprios peões de e6 e d5.',
+        },
+        e5: {
+          say: 'É o chamado “bispo ruim da Francesa”. Todo o plano das pretas é achar uma saída para ele: com b6 e Ba6, ou avançando f6 para abrir a diagonal.',
+        },
+        e6: {
+          say: 'O outro plano das pretas, sistemático: atacar com c5 a base da cadeia de peões branca. Na Francesa, c5 aparece mais cedo ou mais tarde quase sempre.',
+        },
+      },
+      'gambit-dame': {
+        title: 'O Gambito da Dama',
+        summary:
+          'Um peão oferecido que na verdade não é oferecido. A abertura mais sólida depois de 1.d4.',
+        e1: {
+          say: 'Depois de 1.d4 d5, as brancas jogam c4. Chamam de gambito, mas é força de expressão: o peão não é realmente dado.',
+        },
+        e2: {
+          say: 'Jogue c4, atacando o peão de d5 pelo lado. É o Gambito da Dama.',
+          instruction: 'Jogue o peão em c4',
+        },
+        e3: {
+          say: 'Se as pretas capturam em c4, as brancas recuperam o peão sem esforço com e3 e depois Bxc4. Enquanto isso, terão ocupado o centro. Então capturar não é ganhar um peão, é ceder o centro.',
+        },
+        e4: {
+          say: 'A verdadeira pergunta para as pretas é: como defender d5? Com e6, é o Gambito da Dama Recusado, sólido, mas que prende o bispo. Com c6, é a Eslava, que mantém o bispo livre.',
+        },
+        e5: {
+          say: 'O plano das brancas em todas essas linhas é o mesmo: Cc3, Cf3, Bg5 para cravar, e3, Bd3, roque, e depois avançar e4 na hora certa para abrir o centro.',
+        },
+        e6: {
+          say: 'Guarde o princípio geral de 1.d4: essas partidas são mais lentas que as de 1.e4. Você manobra, melhora suas peças, e a vantagem se constrói em vinte lances em vez de dez.',
+        },
+      },
+      'est-indienne': {
+        title: 'A Defesa Índia do Rei',
+        summary: 'Deixar o centro para o outro lado… para destruí-lo melhor depois.',
+        e1: {
+          say: 'A Índia do Rei vira do avesso tudo o que aprendemos: as pretas deixam de propósito que as brancas ocupem o centro inteiro.',
+        },
+        e2: {
+          say: 'Primeiro, cavalo em f6.',
+          instruction: 'Jogue o cavalo em f6',
+        },
+        e3: {
+          say: 'Depois g6, para preparar o fianqueto do bispo.',
+          instruction: 'Jogue o peão em g6',
+        },
+        e4: {
+          say: 'E o bispo em g7. Ele varre a grande diagonal, direto para o centro e a ala da dama branca.',
+          instruction: 'Jogue o bispo em g7',
+        },
+        e5: {
+          say: 'Esta é a ideia: o bispo de g7 e o cavalo de f6 pressionam o centro branco à distância. As pretas não o ocupam, elas o miram.',
+        },
+        e6: {
+          say: 'O plano clássico das pretas: rocar, jogar d6 e depois e5 para golpear o centro. Se as brancas fecham com d5, as pretas lançam f5, f4, g5 e atacam o rei. São algumas das partidas mais violentas do xadrez.',
+        },
+        e7: {
+          say: 'Cuidado: é uma abertura exigente. Ela pede que você espere enquanto o outro lado constrói, sem entrar em pânico. Só adote quando se sentir à vontade em posições fechadas.',
+        },
       },
     },
     ouverture: {

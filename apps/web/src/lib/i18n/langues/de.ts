@@ -4170,9 +4170,375 @@ export const de: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'Die Eröffnungsmatts',
+      description:
+        'Die Matts, die in den ersten zehn Zügen fallen. Jedes mit seinen Varianten: die Folge, die mattsetzt, die Antworten, die sie widerlegen, und der Preis, wenn du es umsonst versucht hast.',
+      'mat-imbecile': {
+        title: 'Das Narrenmatt',
+        summary:
+          'Zwei Züge. Das schnellste Matt, das es gibt, und das, das du vermeiden können musst.',
+        opening: 'Barnes-Eröffnung',
+        risk: 'Nichts',
+        theme: 'Die Diagonale e1-h4',
+        caution:
+          'Niemand wird es dir schenken: Es braucht zwei absurde Züge hintereinander. In dieser Lektion geht es darum, es nie zu erleiden, nicht darum, es zu versuchen.',
+        e1: {
+          say: 'Das schnellste Matt im Spiel dauert zwei Züge. Du wirst es wahrscheinlich nie geben, denn die Gegenseite muss mitspielen, aber es zeigt dir die gefährlichste Diagonale des Bretts.',
+        },
+        e2: {
+          say: 'Weiß hat den f-Bauern vorgezogen. Sieh, was das gerade geöffnet hat: eine Diagonale, die bei h4 beginnt und über g3 und f2 direkt auf den weißen König zuläuft.',
+        },
+        e3: {
+          say: 'Du hast Schwarz. Antworte e5, ein ganz normaler Zug: Er besetzt das Zentrum und befreit deine Dame auf genau dieser Diagonale.',
+          instruction: 'Spiele den Bauern nach e5',
+          hint: 'Der Bauer auf e7 zieht zwei Felder vor.',
+        },
+        e4: {
+          say: 'Und Weiß zieht den g-Bauern vor. Das ist der zweite fatale Zug: g3 wird von niemandem mehr gedeckt, f2 ist leer, und die Diagonale steht von h4 bis zum weißen König weit offen.',
+        },
+        e5: {
+          say: 'Du bist dran. Deine Dame muss nur die Diagonale hinunterlaufen.',
+          instruction: 'Finde das Matt',
+          hint: 'Die Dame auf d8 läuft die Diagonale hinunter: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Schachmatt in zwei Zügen. Der weiße König ist angegriffen und kann nichts tun: f2 ist das einzige freie Feld um ihn herum, und deine Dame beherrscht es. Nichts kann auf g3 oder f2 dazwischenziehen, und nichts erreicht deine Dame.',
+        },
+        e7: {
+          say: 'Die Varianten ändern nichts. Erst f3 und dann g4, erst f4 und dann g4 oder erst g4 und dann f3: Das Matt ist dasselbe. Es zählt nicht die Reihenfolge, sondern das Ergebnis: f- und g-Bauer weg, und niemand mehr auf der Diagonale des Königs.',
+        },
+        e8: {
+          say: 'Jetzt dreh das Brett um, denn da zahlt sich die Lektion aus. Du hast Weiß, und Schwarz hat gerade f6 und dann g5 gespielt. Genau derselbe Fehler, einen Zug später.',
+        },
+        e9: {
+          say: 'Bestrafe ihn.',
+          instruction: 'Finde das Matt',
+          hint: 'Die Dame auf d1 läuft die Diagonale hinunter nach h5.',
+        },
+        e10: {
+          say: 'Das ist die eigentliche Lektion, und sie passt in einen Satz: Zieh nie f- und g-Bauer zusammen vor, bevor du rochiert hast. Sie bewachen deinen König, und das tun sie nur zu zweit oder gar nicht.',
+        },
+      },
+      'mat-berger': {
+        title: 'Das Schäfermatt',
+        summary:
+          'Vier Züge, und die Partie ist vorbei. Man kennt es vor allem, um nie hineinzulaufen.',
+        opening: 'Parham-Angriff',
+        risk: 'Deine Dame kommt zu früh heraus',
+        theme: 'Matt auf f7',
+        caution:
+          'Die Dame im zweiten Zug herauszubringen ist ein grundsätzlicher Fehler. Gegen alle, die die Verteidigung kennen, verlierst du Tempi beim Rückzug und spielst eine schlechtere Stellung.',
+        e1: {
+          say: 'Ganz am Anfang der Partie ist ein Feld schwächer als alle anderen: f7. Schau, wer es deckt. Niemand außer dem König selbst.',
+        },
+        e2: {
+          say: 'Der Läufer kommt nach c4. Von dort schaut er über die Diagonale quer übers Brett auf f7.',
+          instruction: 'Spiele den Läufer nach c4',
+          hint: 'Der Läufer auf f1 kommt über die Diagonale heraus: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Schwarz hat einen Springer entwickelt, aber der deckt f7 nicht. Bring jetzt deine Dame nach h5: Auch sie zielt auf f7. Zwei Angreifer gegen einen einzigen Verteidiger.',
+          instruction: 'Spiele die Dame nach h5',
+          hint: 'Die Dame auf d1 läuft die Diagonale hinunter nach h5.',
+        },
+        e4: {
+          say: 'Schwarz bringt den zweiten Springer heraus. Der Zug sieht natürlich aus, er entwickelt eine Figur und greift deine Dame an, und er verliert im nächsten Zug die Partie.',
+        },
+        e5: {
+          say: 'Du bist dran. Die Dame schlägt auf f7, und der Läufer deckt sie.',
+          instruction: 'Finde das Matt',
+          hint: 'Die Dame auf h5 holt sich den Bauern auf f7.',
+        },
+        e6: {
+          say: 'Schachmatt. Der König kann die Dame nicht schlagen, der Läufer auf c4 deckt sie. Fliehen kann er auch nicht: Die Dame verbietet ihm e7 und d7, und seine eigenen Figuren stehen auf d8 und f8.',
+        },
+        e7: {
+          say: 'Die erste Variante, und sie ist die wichtigste Verteidigung. Statt des Springers zieht Schwarz den Bauern nach g6. Das vertreibt die Dame und versperrt ihre Diagonale in einem einzigen Zug. Es gibt kein Matt mehr.',
+        },
+        e8: {
+          say: 'Eine zweite Verteidigung, genauso gut: die schwarze Dame nach e7. Sie deckt f7 ein zweites Mal, und zwei Angreifer gegen zwei Verteidiger erreichen gar nichts.',
+        },
+        e9: {
+          say: 'Eine dritte Variante, und diese bestraft. Hat Schwarz den Springer sofort nach f6 gebracht, dann spiel auf keinen Fall die Dame nach h5: Dieser Springer beherrscht h5 und würde sie einfach schlagen.',
+        },
+        e10: {
+          say: 'Und das erwartet dich, wenn die Verteidigung kommt. Deine Dame musste nach f3 zurück, sie hat zwei Züge verloren, Schwarz hat zwei Springer entwickelt und g6 gespielt. Du liegst drei Tempi zurück, mit einer Dame, die deinem eigenen Springer im Weg steht.',
+        },
+        e11: {
+          say: 'Merk dir also beide Seiten. Zielt eine Dame auf dein Feld f7, antworte g6 oder decke mit deiner Dame auf e7. Und verlass dich selbst nicht auf dieses Matt: Sobald die Gegenseite es kennt, hast du nur deine Dame zu früh herausgebracht und läufst die ganze Partie mit ihr davon.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Die Schilling-Falle',
+        summary:
+          'Schwarz bietet einen Bauern an. Wer ihn nimmt, wird in sieben Zügen matt, durch die eigenen Figuren.',
+        opening: 'Italienische Partie',
+        risk: 'Ein Bauer',
+        theme: 'Ersticktes Matt',
+        caution:
+          'Der Zug Sd4 ist objektiv zweifelhaft. Spielt Weiß Sxd4, statt auf e5 zu schlagen, hast du für nichts einen Bauern weniger.',
+        e1: {
+          say: 'Italienisch, die meistgespielte von allen. Du hast Schwarz. Diese Falle wurde in den Londoner Schachcafés für einen Schilling verkauft: Du hast die Münze auf die Partie gesetzt, und du hast sie gewonnen.',
+        },
+        e2: {
+          say: 'Spiele deinen Springer nach d4. Er wirkt verloren mitten im Nirgendwo, und genau das ist der Köder: Er greift den Springer auf f3 an und lässt deinen Bauern auf e5 ungedeckt.',
+          instruction: 'Spiele den Springer nach d4',
+          hint: 'Der Springer auf c6 zieht im L nach d4.',
+        },
+        e3: {
+          say: 'Und Weiß nimmt den Bauern. Das ist der natürliche Zug: Der Bauer ist umsonst, und der weiße Springer war ohnehin angegriffen. Es ist auch der Zug, der verliert.',
+        },
+        e4: {
+          say: 'Deine Dame kommt nach g5. Sie greift gleichzeitig den Springer auf e5 und den Bauern auf g2 an, und beides kann Weiß nicht decken.',
+          instruction: 'Spiele die Dame nach g5',
+          hint: 'Die Dame auf d8 läuft die Diagonale hinunter: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Weiß sucht Verwicklungen: Der Springer schlägt auf f7 und greift mit einem Zug deine Dame und deinen Turm an. Rette keinen von beiden.',
+        },
+        e6: {
+          say: 'Schlage den Bauern auf g2 mit deiner Dame. Sie bedroht jetzt den Turm auf h1 und hat sich im weißen Lager eingenistet.',
+          instruction: 'Schlage den Bauern auf g2',
+          hint: 'Die Dame auf g5 läuft ihre ganze Linie hinunter nach g2.',
+        },
+        e7: {
+          say: 'Weiß stellt den Turm nach f1, wo der König ihn deckt. Schau genau auf das Feld, das damit verstellt ist: f1. Der weiße König hätte es gebraucht.',
+        },
+        e8: {
+          say: 'Hol dir den Bauern auf e4 mit Schach. Deine Dame landet auf der Linie des weißen Königs.',
+          instruction: 'Schlage den Bauern auf e4',
+          hint: 'Die Dame auf g2 schlägt auf der Diagonale: f3, e4.',
+        },
+        e9: {
+          say: 'Weiß zieht den Läufer auf e2 dazwischen. Und dieser Läufer ist gefesselt: Er steht zwischen deiner Dame und dem weißen König und kann sich die ganze Partie nicht mehr bewegen.',
+        },
+        e10: {
+          say: 'Dein Springer auf d4, den alle für einen Patzer hielten, springt nach f3.',
+          instruction: 'Spiele den Springer nach f3',
+          hint: 'Der Springer auf d4 zieht im L nach f3.',
+        },
+        e11: {
+          say: 'Schachmatt. Zähl die Felder um den weißen König: d1 seine Dame, d2 sein Bauer, e2 sein Läufer, f1 sein Turm, f2 sein Bauer. Alle von den eigenen Leuten besetzt. Und niemand kann deinen Springer schlagen: Der Läufer auf e2 ist gefesselt, der Turm auf f1 durch den eigenen Bauern versperrt.',
+        },
+        e12: {
+          say: 'Es ist dasselbe Bild wie das erstickte Matt, von der anderen Seite gesehen: ein König, den seine eigenen Verteidiger umbringen, mit einem Springer. Ab jetzt erkennst du es in beide Richtungen.',
+        },
+        e13: {
+          say: 'Und die Variante, die die Falle ablehnt und die du von der anderen Seite kennen solltest: den Springer schlagen statt des Bauern. Weiß tauscht auf d4, keine Dame auf g5, kein Matt, und Weiß steht besser.',
+        },
+        e14: {
+          say: 'Zwei Regeln zum Mitnehmen. Wenn dir jemand in der Eröffnung einen Bauern anbietet, frag dich, warum, bevor du ihn nimmst. Und wenn du schon in der Falle steckst, gib sofort Material zurück, den Läufer auf f7 mit Schach, statt der gegnerischen Dame nachzujagen.',
+        },
+      },
+      'mat-legal': {
+        title: 'Das Matt von Légal',
+        summary: 'Eine gefesselte Figur kann ziehen. Wer das vergisst, verliert in sieben Zügen.',
+        opening: 'Philidor-Verteidigung',
+        risk: 'Deine Dame',
+        theme: 'Ersticktes Matt',
+        caution:
+          'Du gibst wirklich deine Dame her. Lehnt Schwarz ab und zieht den Läufer zurück, hast du umsonst geopfert: Prüfe, ob alle Mattfiguren bereitstehen, bevor du Sxe5 spielst.',
+        e1: {
+          say: 'Der schwarze Läufer auf g4 zielt auf deinen Springer auf f3, und hinter diesem Springer steht deine Dame auf d1. Der Springer ist also gefesselt: Zieht er, verlierst du die Dame.',
+        },
+        e2: {
+          say: 'Nur ist diese Fesselung nicht absolut. Dahinter steht nicht dein König, sondern deine Dame, und der Springer darf sehr wohl weg. Die Frage ist nur, ob das neun Punkte wert ist.',
+        },
+        e3: {
+          say: 'Der gefesselte Springer schlägt den Bauern auf e5. Dabei greift er den Springer auf c6 an und öffnet deinem Läufer die Diagonale nach f7.',
+          instruction: 'Schlage den Bauern auf e5 mit dem Springer',
+          hint: 'Der Springer auf f3 springt auf den Bauern auf e5.',
+        },
+        e4: {
+          say: 'Schwarz hat die Dame geschlagen. Neun Punkte mehr, und die Partie ist in zwei Zügen verloren. Das ist die ganze Falle: Der gierige Zug ist der Verlustzug.',
+        },
+        e5: {
+          say: 'Der Läufer opfert sich auf f7. Der König kann ihn nicht schlagen, dein Springer auf e5 deckt das Feld.',
+          instruction: 'Schlage den Bauern auf f7 mit dem Läufer',
+          hint: 'Der Läufer auf c4 holt sich den Bauern auf f7.',
+        },
+        e6: {
+          say: 'Der schwarze König hatte nur einen legalen Zug. Er geht nach e7, mitten zwischen seine eigenen Figuren, und dort ist er eingesperrt.',
+        },
+        e7: {
+          say: 'Dein dritter Angreifer kommt. Der Springer von c3 landet auf d5, und niemand kann ihn vertreiben.',
+          instruction: 'Spiele den Springer nach d5',
+          hint: 'Der Springer auf c3 zieht im L nach d5.',
+        },
+        e8: {
+          say: 'Schachmatt, mit einem Läufer und zwei Springern gegen eine Dame. Der schwarze König wird von den eigenen Leuten eingeengt: Seine Dame besetzt d8, sein Läufer f8, und deine drei Figuren beherrschen den Rest.',
+        },
+        e9: {
+          say: 'Und die Variante, die alles rettet, die einzige: den Springer zurückschlagen statt die Dame zu nehmen. Schwarz gibt die Figur zurück, behält den König, und die Partie geht etwa ausgeglichen weiter. Man musste nur das Geschenk ablehnen.',
+        },
+        e10: {
+          say: 'Zwei Dinge zum Behalten. Ist eine gegnerische Figur gegen etwas anderes als den König gefesselt, kann sie ziehen: Prüfe immer, was sie dabei droht. Und wenn dir jemand in der Eröffnung eine Dame anbietet, zähl die Figuren, die auf deinen König schauen, bevor du sie nimmst.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Gefangene Figur',
+      },
+    },
+    repertoire: {
+      title: 'Die Eröffnungen verstehen',
+      description:
+        'Die sechs Eröffnungen, denen du am häufigsten begegnest, erklärt über ihre Ideen und nicht über ihre Varianten. Das Ziel: im 8. Zug wissen, was zu tun ist, auch wenn die Gegenseite nicht nach Buch gespielt hat.',
+      italienne: {
+        title: 'Die Italienische Partie',
+        summary: 'Die älteste, die natürlichste. Alle Figuren Richtung Zentrum, ohne Umwege.',
+        e1: {
+          say: 'Italienisch ist die direkteste Entwicklung, die es gibt. Bauer ins Zentrum, Springer, Läufer. Drei Züge, drei beachtete Grundsätze.',
+        },
+        e2: {
+          say: 'Beginne mit dem Königsbauern.',
+          instruction: 'Spiele e4',
+        },
+        e3: {
+          say: 'Springer nach f3. Er greift den Bauern auf e5 an und schaut aufs Zentrum.',
+          instruction: 'Spiele den Springer nach f3',
+        },
+        e4: {
+          say: 'Und jetzt der Zug, der der Eröffnung ihren Namen gibt: Läufer nach c4. Er zielt auf f7, das schwächste Feld im schwarzen Lager, solange der König nicht rochiert hat.',
+          instruction: 'Spiele den Läufer nach c4',
+          hint: 'Der Läufer auf f1 kommt über die Diagonale nach c4.',
+        },
+        e5: {
+          say: 'Das ist die typische Stellung. Beide Seiten haben einen Bauern im Zentrum, einen Springer und einen Läufer draußen. Das ist das Giuoco Piano, „das ruhige Spiel“.',
+        },
+        e6: {
+          say: 'Die weiße Idee ab hier: rochieren, dann c3 und d4, um ein großes Bauernzentrum zu errichten. Die schwarze Idee: dasselbe gespiegelt, mit c6 und d5.',
+        },
+        e7: {
+          say: 'Die Falle, die du kennen musst: Spiele nie die Dame nach h5 in der Hoffnung auf ein schnelles Matt. Schwarz pariert und jagt die Dame, während er sich entwickelt. Du verlierst drei Tempi, er gewinnt drei.',
+        },
+      },
+      espagnole: {
+        title: 'Die Spanische Partie',
+        summary: 'Seit hundertfünfzig Jahren die meistgespielte Eröffnung auf höchstem Niveau.',
+        e1: {
+          say: 'Derselbe Anfang wie im Italiener, aber der Läufer geht nach b5 statt nach c4. Diese kleine Änderung verwandelt die ganze Partie.',
+        },
+        e2: {
+          say: 'Spiele den Läufer nach b5. Er greift den Springer auf c6 an, der den Bauern auf e5 deckt.',
+          instruction: 'Spiele den Läufer nach b5',
+        },
+        e3: {
+          say: 'Schwarz antwortet fast immer a6, um den Läufer zu vertreiben. Das ist der Morphy-Zug, und er stellt eine Frage: Schlägt der Läufer oder zieht er sich zurück?',
+        },
+        e4: {
+          say: 'Das Schlagen auf c6 gibt Schwarz Doppelbauern, aber das Läuferpaar: Das ist die Abtauschvariante, spielbar und einfach. Der Rückzug nach a4 hält die Spannung: Das ist die Hauptvariante, die alle Weltmeister gespielt haben.',
+        },
+        e5: {
+          say: 'Die tiefe Idee des Spaniers: Die Drohung gegen c6 wirkt nicht sofort, denn wer gleich den Bauern auf e5 nimmt, verliert eine Figur auf d4. Es ist ein **langfristiger** Druck, der Schwarz zwanzig Züge lang stört.',
+        },
+        e6: {
+          say: 'Merk dir vor allem das: Im Spanier spielt Weiß langsam. c3, d3, Sbd2, Sf1, Sg3: Der Springer wandert um das ganze Brett, um beim Angriff dabei zu sein. Das nennt man das spanische Manöver.',
+        },
+      },
+      sicilienne: {
+        title: 'Die Sizilianische Verteidigung',
+        summary: 'Die kämpferischste Antwort auf 1.e4. Unausgewogen ab dem ersten Zug.',
+        e1: {
+          say: 'Auf 1.e4 antwortet Sizilianisch mit c5. Nicht mit e5, das ein symmetrisches Spiel ergibt: c5 schafft sofort ein Ungleichgewicht.',
+        },
+        e2: {
+          say: 'Spiele c5. Dieser eine Zug öffnet die Tür zu Tausenden Varianten, aber die Idee dahinter ist immer dieselbe.',
+          instruction: 'Spiele den Bauern nach c5',
+        },
+        e3: {
+          say: 'Warum c5 statt e5? Weil der c-Bauer d4 angreift, ohne die Diagonale des schwarzen Läufers zu versperren, und vor allem, weil Schwarz nach dem Tausch auf d4 zwei Zentrumsbauern gegen einen hat.',
+        },
+        e4: {
+          say: 'Nach d4 cxd4 nimmt Weiß mit dem Springer zurück. Schau dir die Struktur an: Schwarz hat einen Flügelbauern gegen einen Zentrumsbauern getauscht. Das ist ein kleiner dauerhafter Gewinn.',
+        },
+        e5: {
+          say: 'Dafür liegt Weiß in der Entwicklung vorn und hat die offene d-Linie. Sizilianisch ist eine Wette: Struktur gegen Zeit.',
+        },
+        e6: {
+          say: 'Weiß greift meist am Königsflügel an, Schwarz am Damenflügel über die c-Linie. Es sind zwei parallele Wettrennen, und das macht diese Partien so scharf.',
+        },
+        e7: {
+          say: 'Wenn du anfängst, merk dir nur: Spiele c5, d6, Sf6, Sc6, e6, dann Le7 und rochiere. Das ist der Scheveninger Aufbau, und er hält gegen alles.',
+        },
+      },
+      francaise: {
+        title: 'Die Französische Verteidigung',
+        summary: 'Fest wie ein Fels, mit einem einzigen Makel und einem Plan, ihn zu beheben.',
+        e1: {
+          say: 'Französisch antwortet auf 1.e4 mit e6. Ein bescheidener Zug, der d5 vorbereitet, um sofort das Zentrum anzugreifen.',
+        },
+        e2: {
+          say: 'Spiele e6. Ein ruhiger Zug, der aber die eigentliche Antwort im nächsten vorbereitet.',
+          instruction: 'Spiele den Bauern nach e6',
+        },
+        e3: {
+          say: 'Und jetzt d5, der eigentliche Zug des Franzosen: Schwarz greift das weiße Zentrum frontal an.',
+          instruction: 'Spiele den Bauern nach d5',
+        },
+        e4: {
+          say: 'Die Struktur ist sehr solide: zwei Bauern, die sich gegenseitig decken. Aber sie hat einen berühmten Makel: Der weißfeldrige Läufer ist hinter den eigenen Bauern auf e6 und d5 eingesperrt.',
+        },
+        e5: {
+          say: 'Man nennt ihn den „schlechten französischen Läufer“. Der ganze schwarze Plan besteht darin, ihm einen Ausweg zu finden: entweder mit b6 und La6 oder mit f6, um die Diagonale zu öffnen.',
+        },
+        e6: {
+          say: 'Der andere, systematische Plan von Schwarz: die Basis der weißen Bauernkette mit c5 angreifen. Im Franzosen kommt c5 früher oder später fast immer.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Das Damengambit',
+        summary:
+          'Ein angebotener Bauer, der gar nicht wirklich angeboten wird. Die solideste Eröffnung nach 1.d4.',
+        e1: {
+          say: 'Nach 1.d4 d5 spielt Weiß c4. Man nennt es Gambit, aber das Wort passt nicht ganz: Der Bauer wird nicht wirklich hergegeben.',
+        },
+        e2: {
+          say: 'Spiele c4 und greife den Bauern auf d5 von der Seite an. Das ist das Damengambit.',
+          instruction: 'Spiele den Bauern nach c4',
+        },
+        e3: {
+          say: 'Schlägt Schwarz auf c4, holt Weiß den Bauern mühelos mit e3 und dann Lxc4 zurück. Inzwischen hat Weiß das Zentrum besetzt. Schlagen heißt also nicht, einen Bauern zu gewinnen, sondern das Zentrum aufzugeben.',
+        },
+        e4: {
+          say: 'Die eigentliche Frage an Schwarz lautet: Wie deckt man d5? Mit e6 ist es das Abgelehnte Damengambit, solide, aber es sperrt den Läufer ein. Mit c6 ist es Slawisch, das den Läufer frei lässt.',
+        },
+        e5: {
+          say: 'Der weiße Plan ist in all diesen Varianten derselbe: Sc3, Sf3, Lg5 zur Fesselung, e3, Ld3, Rochade, dann im richtigen Moment e4, um das Zentrum zu öffnen.',
+        },
+        e6: {
+          say: 'Merk dir das allgemeine Prinzip von 1.d4: Diese Partien sind langsamer als die mit 1.e4. Man manövriert, man verbessert seine Figuren, und der Vorteil entsteht in zwanzig Zügen statt in zehn.',
+        },
+      },
+      'est-indienne': {
+        title: 'Die Königsindische Verteidigung',
+        summary: 'Der Gegenseite das Zentrum überlassen… um es danach umso besser zu zerstören.',
+        e1: {
+          say: 'Königsindisch stellt alles Gelernte auf den Kopf: Schwarz lässt Weiß absichtlich das ganze Zentrum besetzen.',
+        },
+        e2: {
+          say: 'Zuerst Springer nach f6.',
+          instruction: 'Spiele den Springer nach f6',
+        },
+        e3: {
+          say: 'Dann g6, um das Fianchetto des Läufers vorzubereiten.',
+          instruction: 'Spiele den Bauern nach g6',
+        },
+        e4: {
+          say: 'Und der Läufer nach g7. Er bestreicht die lange Diagonale, direkt auf das Zentrum und den weißen Damenflügel.',
+          instruction: 'Spiele den Läufer nach g7',
+        },
+        e5: {
+          say: 'Das ist die Idee: Der Läufer auf g7 und der Springer auf f6 drücken aus der Ferne auf das weiße Zentrum. Schwarz besetzt es nicht, Schwarz zielt darauf.',
+        },
+        e6: {
+          say: 'Der klassische Plan von Schwarz: rochieren, d6 spielen, dann e5, um im Zentrum zuzuschlagen. Schließt Weiß mit d5, startet Schwarz f5, f4, g5 und greift den König an. Das gehört zu den wildesten Partien im Schach.',
+        },
+        e7: {
+          say: 'Achtung: Diese Eröffnung ist anspruchsvoll. Sie verlangt, abzuwarten, während die Gegenseite aufbaut, ohne in Panik zu geraten. Spiele sie erst, wenn du dich in geschlossenen Stellungen wohlfühlst.',
+        },
       },
     },
     ouverture: {

@@ -4150,9 +4150,374 @@ export const it: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'I matti d’apertura',
+      description:
+        'I matti che arrivano nelle prime dieci mosse. Ognuno con le sue varianti: la linea che dà matto, le risposte che la confutano e il prezzo che paghi se ci hai provato per niente.',
+      'mat-imbecile': {
+        title: 'Il matto dell’imbecille',
+        summary: 'Due mosse. Il matto più veloce che esista, e quello che bisogna saper evitare.',
+        opening: 'Apertura Barnes',
+        risk: 'Niente',
+        theme: 'La diagonale e1-h4',
+        caution:
+          'Nessuno te lo regalerà mai: servono due mosse assurde di fila. Questa lezione serve a non subirlo mai, non a provarci.',
+        e1: {
+          say: 'Il matto più veloce del gioco richiede due mosse. Probabilmente non lo darai mai, perché serve la collaborazione dell’altra parte, ma ti insegna la diagonale più pericolosa della scacchiera.',
+        },
+        e2: {
+          say: 'Il Bianco ha spinto il pedone f. Guarda che cosa ha appena aperto: una diagonale che parte da h4 e corre dritta verso il suo re, passando per g3 e f2.',
+        },
+        e3: {
+          say: 'Hai il Nero. Rispondi e5, una mossa normalissima: occupa il centro e libera la tua donna proprio su quella diagonale.',
+          instruction: 'Gioca il pedone in e5',
+          hint: 'Il pedone in e7 avanza di due case.',
+        },
+        e4: {
+          say: 'E il Bianco spinge il pedone g. È la seconda mossa fatale: g3 non è più difesa da nessuno, f2 è vuota, e la diagonale è spalancata da h4 fino al re bianco.',
+        },
+        e5: {
+          say: 'Tocca a te. La tua donna deve solo scendere lungo la diagonale.',
+          instruction: 'Trova il matto',
+          hint: 'La donna in d8 scende lungo la diagonale: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Scacco matto in due mosse. Il re bianco è attaccato e non può fare nulla: f2 è l’unica casa libera intorno a lui, e la tua donna la controlla. Niente può interporsi in g3 o f2, e niente raggiunge la tua donna.',
+        },
+        e7: {
+          say: 'Le varianti non cambiano nulla. f3 e poi g4, f4 e poi g4, oppure g4 e poi f3: il matto è lo stesso. Quello che conta non è l’ordine delle mosse ma il risultato: pedoni f e g avanzati, e nessuno più sulla diagonale del re.',
+        },
+        e8: {
+          say: 'Ora gira la scacchiera, perché è lì che la lezione rende. Hai il Bianco, e il Nero ha appena giocato f6 e poi g5. Ha fatto esattamente lo stesso errore, una mossa più tardi.',
+        },
+        e9: {
+          say: 'Punisci l’errore.',
+          instruction: 'Trova il matto',
+          hint: 'La donna in d1 scende lungo la diagonale fino a h5.',
+        },
+        e10: {
+          say: 'Ecco la vera lezione, e sta in una frase: non spingere mai insieme i pedoni f e g prima di arroccare. Sono loro a proteggere il tuo re, e lo fanno in coppia o non lo fanno affatto.',
+        },
+      },
+      'mat-berger': {
+        title: 'Il matto del barbiere',
+        summary:
+          'Quattro mosse e la partita è finita. Conoscerlo serve soprattutto a non caderci mai.',
+        opening: 'Attacco Parham',
+        risk: 'La tua donna esce troppo presto',
+        theme: 'Matto in f7',
+        caution:
+          'Far uscire la donna alla seconda mossa è un errore di principio. Contro chi conosce la difesa perdi tempi a ritirarla e giochi una posizione peggiore.',
+        e1: {
+          say: 'All’inizio della partita una casa è più debole di tutte le altre: f7. Guarda chi la difende. Nessuno, tranne il re.',
+        },
+        e2: {
+          say: 'L’alfiere esce in c4. Da lì guarda f7 lungo la diagonale, da una parte all’altra della scacchiera.',
+          instruction: 'Gioca l’alfiere in c4',
+          hint: 'L’alfiere in f1 esce lungo la diagonale: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Il Nero ha sviluppato un cavallo, che però non difende f7. Ora porta la donna in h5: anche lei punta f7. Due attaccanti contro un solo difensore.',
+          instruction: 'Gioca la donna in h5',
+          hint: 'La donna in d1 scende lungo la diagonale fino a h5.',
+        },
+        e4: {
+          say: 'Il Nero fa uscire il secondo cavallo. La mossa sembra naturale, sviluppa un pezzo e attacca la tua donna, e perde la partita alla mossa successiva.',
+        },
+        e5: {
+          say: 'Tocca a te. La donna prende in f7, e l’alfiere la difende.',
+          instruction: 'Trova il matto',
+          hint: 'La donna in h5 scende a mangiare il pedone in f7.',
+        },
+        e6: {
+          say: 'Scacco matto. Il re non può prendere la donna, la protegge l’alfiere in c4. Non può nemmeno scappare: la donna gli vieta e7 e d7, e i suoi stessi pezzi occupano d8 e f8.',
+        },
+        e7: {
+          say: 'La prima variante, ed è la difesa principale. Invece del cavallo, il Nero spinge il pedone in g6. Scaccia la donna e chiude la sua diagonale in una sola mossa. Il matto non c’è più.',
+        },
+        e8: {
+          say: 'Una seconda difesa, altrettanto buona: la donna nera in e7. Difende f7 una seconda volta, e due attaccanti contro due difensori non ottengono nulla.',
+        },
+        e9: {
+          say: 'Una terza variante, e questa punisce. Se il Nero ha portato subito il cavallo in f6, non giocare assolutamente la donna in h5: quel cavallo controlla h5 e se la mangerebbe.',
+        },
+        e10: {
+          say: 'Ed ecco cosa ti aspetta quando arriva la difesa. La tua donna ha dovuto ritirarsi in f3, ha perso due mosse, il Nero ha sviluppato due cavalli e spinto g6. Sei indietro di tre tempi, con una donna che intralcia il tuo stesso cavallo.',
+        },
+        e11: {
+          say: 'Quindi ricorda entrambi i lati. Se una donna punta la tua casa f7, rispondi g6 o difendi con la donna in e7. E non contare tu su questo matto: appena dall’altra parte lo conoscono, hai solo fatto uscire la donna troppo presto, e passerai la partita a scappare con lei.',
+        },
+      },
+      'mat-shilling': {
+        title: 'La trappola dello scellino',
+        summary:
+          'Il Nero offre un pedone. Chi lo prende subisce matto in sette mosse, per colpa dei propri pezzi.',
+        opening: 'Partita Italiana',
+        risk: 'Un pedone',
+        theme: 'Matto affogato',
+        caution:
+          'La mossa Cd4 è oggettivamente dubbia. Se il Bianco gioca Cxd4 invece di prendere in e5, hai un pedone in meno per niente.',
+        e1: {
+          say: 'La Partita Italiana, la più giocata di tutte. Hai il Nero. Questa trappola si vendeva per uno scellino nei caffè scacchistici di Londra: scommettevi quella moneta sulla partita, e la vincevi.',
+        },
+        e2: {
+          say: 'Gioca il cavallo in d4. Sembra perso in mezzo al nulla, ed è tutta lì l’esca: attacca il cavallo in f3 e lascia indifeso il tuo pedone in e5.',
+          instruction: 'Gioca il cavallo in d4',
+          hint: 'Il cavallo in c6 fa una L fino a d4.',
+        },
+        e3: {
+          say: 'E il Bianco prende il pedone. È la mossa naturale: il pedone è gratis, e il suo cavallo era comunque attaccato. È anche la mossa che perde.',
+        },
+        e4: {
+          say: 'La tua donna esce in g5. Attacca insieme il cavallo in e5 e il pedone in g2, e il Bianco non può difenderli entrambi.',
+          instruction: 'Gioca la donna in g5',
+          hint: 'La donna in d8 scende lungo la diagonale: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Il Bianco cerca complicazioni: il suo cavallo prende in f7 e attacca la tua donna e la tua torre in una mossa sola. Non salvare né l’una né l’altra.',
+        },
+        e6: {
+          say: 'Prendi il pedone in g2 con la donna. Ora minaccia la torre in h1 e si è installata nel campo bianco.',
+          instruction: 'Prendi il pedone in g2',
+          hint: 'La donna in g5 percorre tutta la sua colonna fino a g2.',
+        },
+        e7: {
+          say: 'Il Bianco mette la torre in f1, dove il re la difende. Guarda bene la casa che ha appena occupato: f1. Al suo re serviva.',
+        },
+        e8: {
+          say: 'Riprendi il pedone in e4 con scacco. La tua donna atterra sulla colonna del re bianco.',
+          instruction: 'Prendi il pedone in e4',
+          hint: 'La donna in g2 prende lungo la diagonale: f3, e4.',
+        },
+        e9: {
+          say: 'Il Bianco interpone l’alfiere in e2. E quell’alfiere è inchiodato: sta tra la tua donna e il suo re, e non potrà più muoversi per tutta la partita.',
+        },
+        e10: {
+          say: 'Il tuo cavallo in d4, quello che tutti prendevano per un errore, salta in f3.',
+          instruction: 'Gioca il cavallo in f3',
+          hint: 'Il cavallo in d4 fa una L fino a f3.',
+        },
+        e11: {
+          say: 'Scacco matto. Conta le case intorno al re bianco: d1 la sua donna, d2 il suo pedone, e2 il suo alfiere, f1 la sua torre, f2 il suo pedone. Tutte occupate dai suoi. E nessuno può prendere il tuo cavallo: l’alfiere in e2 è inchiodato, la torre in f1 è chiusa dal proprio pedone.',
+        },
+        e12: {
+          say: 'È la stessa immagine del matto affogato, vista dall’altra parte: un re ucciso dai propri difensori, con un cavallo. D’ora in poi la riconoscerai in tutti e due i sensi.',
+        },
+        e13: {
+          say: 'E la variante che rifiuta la trappola, da conoscere dall’altra parte: prendere il cavallo invece del pedone. Il Bianco cambia in d4, niente donna in g5, niente matto, ed è il Bianco a stare meglio.',
+        },
+        e14: {
+          say: 'Due regole da portare via. Quando ti offrono un pedone in apertura, chiediti perché prima di prenderlo. E quando sei già nella trappola, restituisci subito materiale, l’alfiere in f7 con scacco, invece di inseguire la donna avversaria.',
+        },
+      },
+      'mat-legal': {
+        title: 'Il matto di Légal',
+        summary: 'Un pezzo inchiodato può muoversi. Chi lo dimentica perde in sette mosse.',
+        opening: 'Difesa Philidor',
+        risk: 'La tua donna',
+        theme: 'Matto affogato',
+        caution:
+          'Dai davvero via la donna. Se il Nero rifiuta e ritira l’alfiere, hai sacrificato per niente: controlla che tutti i pezzi del matto siano al loro posto prima di giocare Cxe5.',
+        e1: {
+          say: 'L’alfiere nero in g4 punta il tuo cavallo in f3, e dietro quel cavallo c’è la tua donna in d1. Quindi il cavallo è inchiodato: se si muove, perdi la donna.',
+        },
+        e2: {
+          say: 'Solo che questa inchiodatura non è assoluta. Dietro non c’è il tuo re, c’è la tua donna: il cavallo ha tutto il diritto di andarsene. L’unica domanda è se vale nove punti.',
+        },
+        e3: {
+          say: 'Il cavallo inchiodato prende il pedone in e5. Nello stesso tempo attacca il cavallo in c6 e apre la diagonale del tuo alfiere verso f7.',
+          instruction: 'Prendi il pedone in e5 con il cavallo',
+          hint: 'Il cavallo in f3 salta sul pedone in e5.',
+        },
+        e4: {
+          say: 'Il Nero ha preso la donna. Nove punti in più, e la partita persa in due mosse. È tutta qui la trappola: la mossa golosa è quella che perde.',
+        },
+        e5: {
+          say: 'L’alfiere si sacrifica in f7. Il re non può prenderlo, il tuo cavallo in e5 difende la casa.',
+          instruction: 'Prendi il pedone in f7 con l’alfiere',
+          hint: 'L’alfiere in c4 mangia il pedone in f7.',
+        },
+        e6: {
+          say: 'Il re nero aveva una sola mossa legale. Sale in e7, in mezzo ai propri pezzi, e lì resta chiuso.',
+        },
+        e7: {
+          say: 'Arriva il tuo terzo attaccante. Il cavallo da c3 atterra in d5, e nessuno può scacciarlo.',
+          instruction: 'Gioca il cavallo in d5',
+          hint: 'Il cavallo in c3 fa una L fino a d5.',
+        },
+        e8: {
+          say: 'Scacco matto, con un alfiere e due cavalli contro una donna. Il re nero è soffocato dai suoi: la sua donna occupa d8, il suo alfiere occupa f8, e i tuoi tre pezzi controllano tutto il resto.',
+        },
+        e9: {
+          say: 'E la variante che salva tutto, l’unica: riprendere il cavallo invece di prendere la donna. Il Nero restituisce il pezzo, tiene il re, e la partita continua più o meno in parità. Bastava rifiutare il regalo.',
+        },
+        e10: {
+          say: 'Due cose da tenere. Quando un pezzo avversario è inchiodato contro qualcosa che non è il re, può muoversi: controlla sempre che cosa minaccia andandosene. E quando ti offrono una donna in apertura, conta i pezzi che guardano il tuo re prima di prenderla.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pezzo intrappolato',
+      },
+    },
+    repertoire: {
+      title: 'Capire le aperture',
+      description:
+        'Le sei aperture che incontrerai più spesso, spiegate con le idee e non con le varianti. L’obiettivo: sapere cosa fare alla mossa 8, anche quando dall’altra parte non hanno seguito il libro.',
+      italienne: {
+        title: 'La Partita Italiana',
+        summary:
+          'La più antica, la più naturale. Tutti i pezzi verso il centro, senza giri inutili.',
+        e1: {
+          say: 'L’Italiana è lo sviluppo più diretto che ci sia. Pedone al centro, cavallo, alfiere. Tre mosse, tre principi rispettati.',
+        },
+        e2: {
+          say: 'Comincia dal pedone di re.',
+          instruction: 'Gioca e4',
+        },
+        e3: {
+          say: 'Cavallo in f3. Attacca il pedone in e5 e guarda il centro.',
+          instruction: 'Gioca il cavallo in f3',
+        },
+        e4: {
+          say: 'E ora la mossa che dà il nome all’apertura: alfiere in c4. Punta f7, la casa più debole del campo nero finché il re non ha arroccato.',
+          instruction: 'Gioca l’alfiere in c4',
+          hint: 'L’alfiere in f1 esce lungo la diagonale fino a c4.',
+        },
+        e5: {
+          say: 'Ecco la posizione tipica. Le due parti hanno un pedone al centro, un cavallo e un alfiere in gioco. È il Giuoco Piano, «il gioco tranquillo».',
+        },
+        e6: {
+          say: 'L’idea del Bianco da qui: arroccare, giocare c3 e d4 per costruire un grande centro di pedoni. L’idea del Nero: la stessa cosa allo specchio, con c6 e d5.',
+        },
+        e7: {
+          say: 'La trappola da conoscere: non giocare mai la donna in h5 sperando in un matto rapido. Il Nero para e insegue la donna mentre si sviluppa. Tu perdi tre tempi, il Nero ne guadagna tre.',
+        },
+      },
+      espagnole: {
+        title: 'La Partita Spagnola',
+        summary: 'L’apertura più giocata ai massimi livelli da centocinquant’anni.',
+        e1: {
+          say: 'Lo stesso inizio dell’Italiana, ma l’alfiere va in b5 invece che in c4. Questa piccola differenza trasforma tutta la partita.',
+        },
+        e2: {
+          say: 'Gioca l’alfiere in b5. Attacca il cavallo in c6, che difende il pedone in e5.',
+          instruction: 'Gioca l’alfiere in b5',
+        },
+        e3: {
+          say: 'Il Nero risponde quasi sempre a6 per scacciare l’alfiere. È la mossa di Morphy, ed è una domanda: l’alfiere prende o si ritira?',
+        },
+        e4: {
+          say: 'Prendere in c6 lascia al Nero i pedoni doppiati ma la coppia degli alfieri: è la Variante di Cambio, giocabile e semplice. Ritirarsi in a4 mantiene la tensione: è la linea principale, quella giocata da tutti i campioni del mondo.',
+        },
+        e5: {
+          say: 'L’idea profonda della Spagnola: la minaccia contro c6 non è immediata, perché prendere subito il pedone in e5 perde un pezzo in d4. È una pressione **a lungo termine** che dà fastidio al Nero per venti mosse.',
+        },
+        e6: {
+          say: 'Ricorda soprattutto questo: nella Spagnola il Bianco gioca lentamente. c3, d3, Cbd2, Cf1, Cg3: il cavallo fa tutto il giro della scacchiera per unirsi all’attacco. Si chiama manovra spagnola.',
+        },
+      },
+      sicilienne: {
+        title: 'La Difesa Siciliana',
+        summary: 'La risposta più combattiva a 1.e4. Squilibrata fin dalla prima mossa.',
+        e1: {
+          say: 'Contro 1.e4 la Siciliana risponde c5. Non e5, che dà un gioco simmetrico: c5, che crea subito uno squilibrio.',
+        },
+        e2: {
+          say: 'Gioca c5. Questa sola mossa apre la porta a migliaia di varianti, ma l’idea di fondo è sempre la stessa.',
+          instruction: 'Gioca il pedone in c5',
+        },
+        e3: {
+          say: 'Perché c5 e non e5? Perché il pedone c attacca d4 senza chiudere la diagonale dell’alfiere nero, e soprattutto perché dopo il cambio in d4 il Nero si ritrova con due pedoni centrali contro uno.',
+        },
+        e4: {
+          say: 'Dopo d4 cxd4, il Bianco riprende con il cavallo. Guarda la struttura: il Nero ha cambiato un pedone laterale con un pedone centrale. È un piccolo guadagno permanente.',
+        },
+        e5: {
+          say: 'In cambio il Bianco è in vantaggio di sviluppo e ha la colonna d aperta. La Siciliana è una scommessa: struttura contro tempo.',
+        },
+        e6: {
+          say: 'Il Bianco di solito attacca sul lato di re, il Nero sul lato di donna lungo la colonna c. Sono due corse parallele, ed è questo a rendere le partite così taglienti.',
+        },
+        e7: {
+          say: 'Se stai iniziando, ricorda solo questo: gioca c5, d6, Cf6, Cc6, e6, poi Ae7 e arrocca. È lo schema Scheveningen, e tiene contro tutto.',
+        },
+      },
+      francaise: {
+        title: 'La Difesa Francese',
+        summary: 'Solida come una roccia, con un solo difetto… e un piano per rimediare.',
+        e1: {
+          say: 'La Francese risponde e6 a 1.e4. Una mossa modesta, che prepara d5 per contestare subito il centro.',
+        },
+        e2: {
+          say: 'Gioca e6. Una mossa tranquilla, ma che prepara la vera risposta alla prossima.',
+          instruction: 'Gioca il pedone in e6',
+        },
+        e3: {
+          say: 'E ora d5, la vera mossa della Francese: il Nero attacca di petto il centro bianco.',
+          instruction: 'Gioca il pedone in d5',
+        },
+        e4: {
+          say: 'La struttura è molto solida: due pedoni che si difendono a vicenda. Ma ha un difetto famoso: l’alfiere campochiaro è chiuso dietro ai propri pedoni in e6 e d5.',
+        },
+        e5: {
+          say: 'Lo chiamano «alfiere cattivo della Francese». Tutto il piano del Nero è trovargli una via d’uscita: con b6 e Aa6, oppure spingendo f6 per aprire la diagonale.',
+        },
+        e6: {
+          say: 'L’altro piano del Nero, sistematico: attaccare con c5 la base della catena di pedoni bianca. Nella Francese c5 arriva prima o poi quasi sempre.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Il Gambetto di Donna',
+        summary: 'Un pedone offerto che in realtà non è offerto. L’apertura più solida dopo 1.d4.',
+        e1: {
+          say: 'Dopo 1.d4 d5, il Bianco gioca c4. Lo si chiama gambetto, ma il termine è improprio: il pedone non viene regalato davvero.',
+        },
+        e2: {
+          say: 'Gioca c4, attaccando di lato il pedone in d5. È il Gambetto di Donna.',
+          instruction: 'Gioca il pedone in c4',
+        },
+        e3: {
+          say: 'Se il Nero prende in c4, il Bianco recupera il pedone senza fatica con e3 e poi Axc4. Nel frattempo avrà occupato il centro. Quindi prendere non è guadagnare un pedone, è cedere il centro.',
+        },
+        e4: {
+          say: 'La vera domanda per il Nero è: come difendere d5? Con e6 è il Gambetto di Donna Rifiutato, solido ma che chiude l’alfiere. Con c6 è la Slava, che lascia libero l’alfiere.',
+        },
+        e5: {
+          say: 'Il piano del Bianco in tutte queste linee è lo stesso: Cc3, Cf3, Ag5 per inchiodare, e3, Ad3, arrocco, poi spingere e4 al momento giusto per aprire il centro.',
+        },
+        e6: {
+          say: 'Ricorda il principio generale di 1.d4: queste partite sono più lente di quelle di 1.e4. Si manovra, si migliorano i pezzi, e il vantaggio si costruisce in venti mosse invece che in dieci.',
+        },
+      },
+      'est-indienne': {
+        title: 'La Difesa Est-Indiana',
+        summary: 'Lasciare il centro all’altra parte… per distruggerlo meglio dopo.',
+        e1: {
+          say: 'L’Est-Indiana ribalta tutto quello che abbiamo imparato: il Nero lascia apposta che il Bianco occupi tutto il centro.',
+        },
+        e2: {
+          say: 'Prima il cavallo in f6.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e3: {
+          say: 'Poi g6, per preparare il fianchetto dell’alfiere.',
+          instruction: 'Gioca il pedone in g6',
+        },
+        e4: {
+          say: 'E l’alfiere in g7. Spazza la grande diagonale, dritto verso il centro e il lato di donna bianco.',
+          instruction: 'Gioca l’alfiere in g7',
+        },
+        e5: {
+          say: 'Ecco l’idea: l’alfiere in g7 e il cavallo in f6 premono da lontano sul centro bianco. Il Nero non lo occupa, lo prende di mira.',
+        },
+        e6: {
+          say: 'Il piano classico del Nero: arroccare, giocare d6, poi e5 per colpire al centro. Se il Bianco chiude con d5, il Nero lancia f5, f4, g5 e attacca il re. Sono tra le partite più violente degli scacchi.',
+        },
+        e7: {
+          say: 'Attenzione: è un’apertura esigente. Ti chiede di aspettare mentre dall’altra parte si costruisce, senza farti prendere dal panico. Giocala solo quando ti trovi bene nelle posizioni chiuse.',
+        },
       },
     },
     ouverture: {

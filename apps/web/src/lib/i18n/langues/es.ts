@@ -4147,9 +4147,374 @@ export const es: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'Los mates de apertura',
+      description:
+        'Los mates que caen en las diez primeras jugadas. Cada uno con sus variantes: la línea que da mate, las respuestas que la refutan y el precio que pagas cuando lo has intentado para nada.',
+      'mat-imbecile': {
+        title: 'El mate del loco',
+        summary: 'Dos jugadas. El mate más rápido que existe, y el que hay que saber evitar.',
+        opening: 'Apertura Barnes',
+        risk: 'Nada',
+        theme: 'La diagonal e1-h4',
+        caution:
+          'Nadie te lo va a regalar: hacen falta dos jugadas absurdas seguidas. Esta lección sirve para no sufrirlo nunca, no para intentarlo.',
+        e1: {
+          say: 'El mate más rápido del juego lleva dos jugadas. Seguramente nunca lo darás, porque el rival tiene que poner de su parte, pero te enseña la diagonal más peligrosa del tablero.',
+        },
+        e2: {
+          say: 'Las blancas han empujado el peón f. Mira lo que acaba de abrir: una diagonal que sale de h4 y va directa a su rey, pasando por g3 y f2.',
+        },
+        e3: {
+          say: 'Llevas las negras. Responde e5, una jugada perfectamente normal: ocupa el centro y libera a tu dama por esa misma diagonal.',
+          instruction: 'Juega el peón a e5',
+          hint: 'El peón de e7 avanza dos casillas.',
+        },
+        e4: {
+          say: 'Y las blancas empujan el peón g. Es la segunda jugada fatal: a g3 ya no la defiende nadie, f2 está vacía y la diagonal queda abierta de par en par desde h4 hasta el rey blanco.',
+        },
+        e5: {
+          say: 'Te toca. Tu dama solo tiene que bajar por la diagonal.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de d8 baja por la diagonal: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Jaque mate en dos jugadas. El rey blanco está atacado y no puede hacer nada: f2 es la única casilla libre a su alrededor, y tu dama la controla. Nada puede interponerse en g3 ni en f2, y nada llega hasta tu dama.',
+        },
+        e7: {
+          say: 'Las variantes no cambian nada. f3 y luego g4, f4 y luego g4, o g4 y luego f3: el mate es el mismo. Lo que importa no es el orden de las jugadas, sino el resultado: los peones f y g avanzados, y nadie en la diagonal del rey.',
+        },
+        e8: {
+          say: 'Ahora gira el tablero, porque ahí es donde la lección da fruto. Llevas las blancas, y las negras acaban de jugar f6 y luego g5. Han cometido exactamente el mismo error, una jugada más tarde.',
+        },
+        e9: {
+          say: 'Castígalo.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de d1 baja por la diagonal hasta h5.',
+        },
+        e10: {
+          say: 'Esa es la verdadera lección, y cabe en una frase: no empujes nunca los peones f y g juntos antes de enrocar. Son los que guardan a tu rey, y lo guardan los dos o no lo guarda ninguno.',
+        },
+      },
+      'mat-berger': {
+        title: 'El mate del pastor',
+        summary:
+          'Cuatro jugadas y se acabó la partida. Conocerlo sirve sobre todo para no caer nunca.',
+        opening: 'Ataque Parham',
+        risk: 'Tu dama sale demasiado pronto',
+        theme: 'Mate en f7',
+        caution:
+          'Sacar la dama en la jugada dos es un error de principio. Contra quien conoce la defensa, pierdes tiempos retirándola y juegas una posición peor.',
+        e1: {
+          say: 'Justo al empezar la partida, una casilla es más débil que todas las demás: f7. Mira quién la defiende. Nadie, salvo el propio rey.',
+        },
+        e2: {
+          say: 'El alfil sale a c4. Desde ahí mira a f7 por la diagonal, de un lado a otro del tablero.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Las negras han desarrollado un caballo, pero no defiende f7. Ahora lleva tu dama a h5: ella también apunta a f7. Dos atacantes contra un solo defensor.',
+          instruction: 'Juega la dama a h5',
+          hint: 'La dama de d1 baja por la diagonal hasta h5.',
+        },
+        e4: {
+          say: 'Las negras sacan su segundo caballo. La jugada parece natural, desarrolla una pieza y ataca a tu dama, y pierde la partida a la siguiente.',
+        },
+        e5: {
+          say: 'Te toca. La dama toma en f7, y el alfil la defiende.',
+          instruction: 'Encuentra el mate',
+          hint: 'La dama de h5 baja a comerse el peón de f7.',
+        },
+        e6: {
+          say: 'Jaque mate. El rey no puede tomar la dama, la protege el alfil de c4. Tampoco puede huir: la dama le prohíbe e7 y d7, y sus propias piezas ocupan d8 y f8.',
+        },
+        e7: {
+          say: 'Primera variante, y es la defensa principal. En vez del caballo, las negras empujan el peón a g6. Echa a la dama y tapa su diagonal con una sola jugada. Ya no hay mate.',
+        },
+        e8: {
+          say: 'Segunda defensa, igual de buena: la dama negra a e7. Defiende f7 por segunda vez, y dos atacantes contra dos defensores no consiguen nada.',
+        },
+        e9: {
+          say: 'Tercera variante, y esta castiga. Si las negras han sacado enseguida el caballo a f6, sobre todo no juegues la dama a h5: ese caballo controla h5 y se la comería sin más.',
+        },
+        e10: {
+          say: 'Y esto es lo que te espera cuando llega la defensa. Tu dama ha tenido que retirarse a f3, ha perdido dos jugadas, las negras han desarrollado dos caballos y empujado g6. Vas tres tiempos por detrás, con una dama que estorba a tu propio caballo.',
+        },
+        e11: {
+          say: 'Así que recuerda los dos lados. Si una dama apunta a tu casilla f7, responde g6 o defiende con tu dama en e7. Y no cuentes tú con este mate: en cuanto el rival lo conoce, lo único que has hecho es sacar la dama demasiado pronto, y pasarás la partida huyendo con ella.',
+        },
+      },
+      'mat-shilling': {
+        title: 'La trampa del chelín',
+        summary:
+          'Las negras ofrecen un peón. Quien lo toma recibe mate en siete jugadas, por culpa de sus propias piezas.',
+        opening: 'Apertura Italiana',
+        risk: 'Un peón',
+        theme: 'Mate ahogado',
+        caution:
+          'La jugada Cd4 es objetivamente dudosa. Si las blancas juegan Cxd4 en vez de tomar en e5, tienes un peón menos a cambio de nada.',
+        e1: {
+          say: 'La Italiana, la más jugada de todas. Llevas las negras. Esta trampa se vendía por un chelín en los cafés de ajedrez de Londres: apostabas esa moneda a la partida, y la ganabas.',
+        },
+        e2: {
+          say: 'Juega tu caballo a d4. Parece perdido en medio de la nada, y ese es todo el cebo: ataca al caballo de f3 y deja tu peón de e5 sin defensa.',
+          instruction: 'Juega el caballo a d4',
+          hint: 'El caballo de c6 hace una L hasta d4.',
+        },
+        e3: {
+          say: 'Y las blancas toman el peón. Es la jugada natural: el peón es gratis, y su caballo estaba atacado de todos modos. También es la jugada que pierde.',
+        },
+        e4: {
+          say: 'Tu dama sale a g5. Ataca a la vez el caballo de e5 y el peón de g2, y las blancas no pueden defender los dos.',
+          instruction: 'Juega la dama a g5',
+          hint: 'La dama de d8 baja por la diagonal: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Las blancas buscan complicaciones: su caballo toma en f7 y ataca tu dama y tu torre en una sola jugada. No salves ninguna de las dos.',
+        },
+        e6: {
+          say: 'Toma el peón de g2 con tu dama. Ahora amenaza la torre de h1, y se ha instalado en el campo blanco.',
+          instruction: 'Toma el peón de g2',
+          hint: 'La dama de g5 baja por toda su columna hasta g2.',
+        },
+        e7: {
+          say: 'Las blancas llevan su torre a f1, donde la defiende su rey. Mira bien la casilla que acaban de tapar: f1. Su rey la necesitaba.',
+        },
+        e8: {
+          say: 'Recupera el peón de e4 con jaque. Tu dama aterriza en la columna del rey blanco.',
+          instruction: 'Toma el peón de e4',
+          hint: 'La dama de g2 toma por la diagonal: f3, e4.',
+        },
+        e9: {
+          say: 'Las blancas interponen su alfil en e2. Y ese alfil está clavado: queda entre tu dama y su rey, y ya no podrá moverse en toda la partida.',
+        },
+        e10: {
+          say: 'Tu caballo de d4, el que todos tomaban por un error, salta a f3.',
+          instruction: 'Juega el caballo a f3',
+          hint: 'El caballo de d4 hace una L hasta f3.',
+        },
+        e11: {
+          say: 'Jaque mate. Cuenta las casillas alrededor del rey blanco: d1 su dama, d2 su peón, e2 su alfil, f1 su torre, f2 su peón. Todas ocupadas por los suyos. Y nadie puede tomar tu caballo: el alfil de e2 está clavado, y a la torre de f1 la tapa su propio peón.',
+        },
+        e12: {
+          say: 'Es la misma imagen que el mate de la coz, vista desde el otro lado: un rey muerto por sus propios defensores, con un caballo. A partir de ahora la reconocerás en los dos sentidos.',
+        },
+        e13: {
+          say: 'Y la variante que rechaza la trampa, la que hay que conocer desde el otro lado: tomar el caballo en vez del peón. Las blancas cambian en d4, ya no hay dama en g5 ni mate, y son ellas las que están mejor.',
+        },
+        e14: {
+          say: 'Dos reglas para llevarte. Cuando te ofrecen un peón en la apertura, pregúntate por qué antes de tomarlo. Y cuando ya has caído en la trampa, devuelve material enseguida, con el alfil en f7 y jaque, en vez de perseguir a la dama rival.',
+        },
+      },
+      'mat-legal': {
+        title: 'El mate de Légal',
+        summary: 'Una pieza clavada puede moverse. Quien lo olvida pierde en siete jugadas.',
+        opening: 'Defensa Philidor',
+        risk: 'Tu dama',
+        theme: 'Mate ahogado',
+        caution:
+          'Entregas tu dama de verdad. Si las negras no aceptan y retiran el alfil, te has sacrificado para nada: comprueba que todas las piezas del mate están en su sitio antes de jugar Cxe5.',
+        e1: {
+          say: 'El alfil negro de g4 apunta a tu caballo de f3, y detrás de ese caballo está tu dama en d1. Así que el caballo está clavado: si se mueve, pierdes la dama.',
+        },
+        e2: {
+          say: 'Solo que esta clavada no es absoluta. Detrás no está tu rey, está tu dama: el caballo tiene todo el derecho a irse. La única pregunta es si vale nueve puntos.',
+        },
+        e3: {
+          say: 'El caballo clavado toma el peón de e5. A la vez ataca el caballo de c6 y abre la diagonal de tu alfil hacia f7.',
+          instruction: 'Toma el peón de e5 con el caballo',
+          hint: 'El caballo de f3 salta sobre el peón de e5.',
+        },
+        e4: {
+          say: 'Las negras han tomado la dama. Nueve puntos de más, y la partida perdida en dos jugadas. Esa es toda la trampa: la jugada golosa es la que pierde.',
+        },
+        e5: {
+          say: 'El alfil se entrega en f7. El rey no puede tomarlo, tu caballo de e5 defiende la casilla.',
+          instruction: 'Toma el peón de f7 con el alfil',
+          hint: 'El alfil de c4 se come el peón de f7.',
+        },
+        e6: {
+          say: 'El rey negro solo tenía una jugada legal. Sube a e7, en medio de sus propias piezas, y ahí queda encerrado.',
+        },
+        e7: {
+          say: 'Llega tu tercer atacante. El caballo de c3 aterriza en d5, y nadie puede echarlo.',
+          instruction: 'Juega el caballo a d5',
+          hint: 'El caballo de c3 hace una L hasta d5.',
+        },
+        e8: {
+          say: 'Jaque mate, con un alfil y dos caballos, contra una dama. Al rey negro lo ahogan los suyos: su dama ocupa d8, su alfil ocupa f8, y tus tres piezas controlan todo lo demás.',
+        },
+        e9: {
+          say: 'Y la variante que lo salva todo, la única: retomar el caballo en vez de tomar la dama. Las negras devuelven la pieza, conservan su rey y la partida sigue más o menos igualada. Bastaba con rechazar el regalo.',
+        },
+        e10: {
+          say: 'Dos cosas para guardar. Cuando una pieza rival está clavada contra algo que no es el rey, puede moverse: comprueba siempre qué amenaza al irse. Y cuando te ofrecen una dama en la apertura, cuenta las piezas que miran a tu rey antes de tomarla.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pieza atrapada',
+      },
+    },
+    repertoire: {
+      title: 'Entender las aperturas',
+      description:
+        'Las seis aperturas que más vas a encontrar, explicadas por sus ideas y no por sus variantes. El objetivo: saber qué hacer en la jugada 8, incluso si el rival no ha jugado lo del libro.',
+      italienne: {
+        title: 'La Apertura Italiana',
+        summary: 'La más antigua, la más natural. Todas las piezas hacia el centro, sin rodeos.',
+        e1: {
+          say: 'La Italiana es el desarrollo más directo que existe. Peón al centro, caballo, alfil. Tres jugadas, tres principios respetados.',
+        },
+        e2: {
+          say: 'Empieza por el peón de rey.',
+          instruction: 'Juega e4',
+        },
+        e3: {
+          say: 'Caballo a f3. Ataca el peón de e5 y apunta al centro.',
+          instruction: 'Juega el caballo a f3',
+        },
+        e4: {
+          say: 'Y ahora la jugada que da nombre a la apertura: alfil a c4. Apunta a f7, la casilla más débil del campo negro mientras el rey no se haya enrocado.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal hasta c4.',
+        },
+        e5: {
+          say: 'Esta es la posición típica. Los dos bandos tienen un peón en el centro, un caballo y un alfil fuera. Es el Giuoco Piano, «el juego tranquilo».',
+        },
+        e6: {
+          say: 'La idea de las blancas a partir de aquí: enrocar, jugar c3 y d4 para montar un gran centro de peones. La de las negras: lo mismo en espejo, con c6 y d5.',
+        },
+        e7: {
+          say: 'La trampa que hay que conocer: no juegues nunca la dama a h5 esperando un mate rápido. Las negras paran y persiguen a la dama mientras se desarrollan. Pierdes tres tiempos, ellas ganan tres.',
+        },
+      },
+      espagnole: {
+        title: 'La Apertura Española',
+        summary: 'La apertura más jugada al máximo nivel desde hace ciento cincuenta años.',
+        e1: {
+          say: 'El mismo comienzo que la Italiana, pero el alfil va a b5 en vez de a c4. Ese pequeño cambio transforma toda la partida.',
+        },
+        e2: {
+          say: 'Juega el alfil a b5. Ataca al caballo de c6, que defiende el peón de e5.',
+          instruction: 'Juega el alfil a b5',
+        },
+        e3: {
+          say: 'Las negras responden casi siempre a6 para echar al alfil. Es la jugada de Morphy, y es una pregunta: ¿el alfil toma o se retira?',
+        },
+        e4: {
+          say: 'Tomar en c6 deja a las negras con peones doblados, pero con la pareja de alfiles: es la Variante del Cambio, jugable y sencilla. Retirarse a a4 mantiene la tensión: es la línea principal, la que han jugado todos los campeones del mundo.',
+        },
+        e5: {
+          say: 'La idea profunda de la Española: la amenaza contra c6 no es inmediata, porque tomar enseguida el peón de e5 pierde una pieza en d4. Es una presión **a largo plazo** que incomoda a las negras durante veinte jugadas.',
+        },
+        e6: {
+          say: 'Quédate sobre todo con esto: en la Española, las blancas juegan despacio. c3, d3, Cbd2, Cf1, Cg3: el caballo da toda la vuelta al tablero para unirse al ataque. Se llama la maniobra española.',
+        },
+      },
+      sicilienne: {
+        title: 'La Defensa Siciliana',
+        summary: 'La respuesta más combativa a 1.e4. Desequilibrada desde la primera jugada.',
+        e1: {
+          say: 'Contra 1.e4, la Siciliana responde c5. No e5, que da un juego simétrico: c5, que crea un desequilibrio inmediato.',
+        },
+        e2: {
+          say: 'Juega c5. Esta sola jugada abre la puerta a miles de variantes, pero la idea de fondo es siempre la misma.',
+          instruction: 'Juega el peón a c5',
+        },
+        e3: {
+          say: '¿Por qué c5 y no e5? Porque el peón c ataca d4 sin tapar la diagonal del alfil negro, y sobre todo porque, tras el cambio en d4, las negras se quedan con dos peones centrales contra uno.',
+        },
+        e4: {
+          say: 'Después de d4 cxd4, las blancas retoman con el caballo. Mira la estructura: las negras han cambiado un peón de flanco por un peón central. Es una pequeña ganancia permanente.',
+        },
+        e5: {
+          say: 'A cambio, las blancas van por delante en desarrollo y tienen la columna d abierta. La Siciliana es una apuesta: material estructural contra tiempo.',
+        },
+        e6: {
+          say: 'Las blancas suelen atacar en el flanco de rey y las negras en el de dama, por la columna c. Son dos carreras paralelas, y por eso estas partidas son tan agudas.',
+        },
+        e7: {
+          say: 'Si estás empezando, recuerda solo esto: juega c5, d6, Cf6, Cc6, e6, luego Ae7 y enroca. Es el esquema Scheveningen, y aguanta contra todo.',
+        },
+      },
+      francaise: {
+        title: 'La Defensa Francesa',
+        summary: 'Sólida como una roca, con un único defecto… y un plan para corregirlo.',
+        e1: {
+          say: 'La Francesa responde e6 a 1.e4. Una jugada modesta, que prepara d5 para disputar el centro de inmediato.',
+        },
+        e2: {
+          say: 'Juega e6. Una jugada tranquila, pero que prepara la verdadera respuesta para la siguiente.',
+          instruction: 'Juega el peón a e6',
+        },
+        e3: {
+          say: 'Y ahora d5, la verdadera jugada de la Francesa: las negras atacan de frente el centro blanco.',
+          instruction: 'Juega el peón a d5',
+        },
+        e4: {
+          say: 'La estructura es muy sólida: dos peones que se defienden entre sí. Pero tiene un defecto famoso: el alfil de casillas blancas queda encerrado detrás de sus propios peones de e6 y d5.',
+        },
+        e5: {
+          say: 'Lo llaman el «alfil malo de la Francesa». Todo el plan de las negras consiste en encontrarle una salida: con b6 y Aa6, o empujando f6 para abrir la diagonal.',
+        },
+        e6: {
+          say: 'El otro plan de las negras, sistemático: atacar la base de la cadena de peones blanca con c5. En la Francesa, c5 llega tarde o temprano casi siempre.',
+        },
+      },
+      'gambit-dame': {
+        title: 'El Gambito de Dama',
+        summary:
+          'Un peón ofrecido que en realidad no se ofrece. La apertura más sólida después de 1.d4.',
+        e1: {
+          say: 'Después de 1.d4 d5, las blancas juegan c4. Se le llama gambito, pero es un abuso de lenguaje: el peón no se regala de verdad.',
+        },
+        e2: {
+          say: 'Juega c4, atacando el peón de d5 por el costado. Eso es el Gambito de Dama.',
+          instruction: 'Juega el peón a c4',
+        },
+        e3: {
+          say: 'Si las negras toman en c4, las blancas recuperan el peón sin esfuerzo con e3 y luego Axc4. Mientras tanto habrán ocupado el centro. Así que tomar no es ganar un peón, es ceder el centro.',
+        },
+        e4: {
+          say: 'La verdadera pregunta para las negras es: ¿cómo defender d5? Con e6 es el Gambito de Dama Rehusado, sólido pero que encierra al alfil. Con c6 es la Eslava, que mantiene libre al alfil.',
+        },
+        e5: {
+          say: 'El plan de las blancas en todas estas líneas es el mismo: Cc3, Cf3, Ag5 para clavar, e3, Ad3, enroque y luego empujar e4 en el momento justo para abrir el centro.',
+        },
+        e6: {
+          say: 'Recuerda el principio general de 1.d4: estas partidas son más lentas que las de 1.e4. Se maniobra, se mejoran las piezas y la ventaja se construye en veinte jugadas en vez de diez.',
+        },
+      },
+      'est-indienne': {
+        title: 'La Defensa India de Rey',
+        summary: 'Dejarle el centro al rival… para destruirlo mejor después.',
+        e1: {
+          say: 'La India de Rey pone del revés todo lo aprendido: las negras dejan a propósito que las blancas ocupen todo el centro.',
+        },
+        e2: {
+          say: 'Primero, caballo a f6.',
+          instruction: 'Juega el caballo a f6',
+        },
+        e3: {
+          say: 'Luego g6, para preparar el fianchetto del alfil.',
+          instruction: 'Juega el peón a g6',
+        },
+        e4: {
+          say: 'Y el alfil a g7. Barre la gran diagonal, directo hacia el centro y el flanco de dama blanco.',
+          instruction: 'Juega el alfil a g7',
+        },
+        e5: {
+          say: 'Esta es la idea: el alfil de g7 y el caballo de f6 presionan el centro blanco a distancia. Las negras no lo ocupan, le apuntan.',
+        },
+        e6: {
+          say: 'El plan clásico de las negras: enrocar, jugar d6 y luego e5 para golpear el centro. Si las blancas cierran con d5, las negras lanzan f5, f4, g5 y atacan al rey. Son de las partidas más violentas del ajedrez.',
+        },
+        e7: {
+          say: 'Cuidado: es una apertura exigente. Te pide esperar mientras el rival construye, sin perder la calma. Tómala solo cuando te sientas a gusto en posiciones cerradas.',
+        },
       },
     },
     ouverture: {

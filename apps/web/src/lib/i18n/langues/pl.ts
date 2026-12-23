@@ -4099,9 +4099,375 @@ export const pl: Traduction = {
         },
       },
     },
+    'mats-ouverture': {
+      title: 'Maty w otwarciu',
+      description:
+        'Maty, które padają w pierwszych dziesięciu ruchach. Każdy z wariantami: linia, która matuje, odpowiedzi, które ją obalają, i cena, jaką płacisz, gdy próba się nie uda.',
+      'mat-imbecile': {
+        title: 'Mat głupca',
+        summary: 'Dwa ruchy. Najszybszy mat, jaki istnieje, i ten, którego trzeba umieć uniknąć.',
+        opening: 'Otwarcie Barnesa',
+        risk: 'Nic',
+        theme: 'Przekątna e1-h4',
+        caution:
+          'Nikt ci go nie podaruje: potrzeba dwóch absurdalnych ruchów z rzędu. Ta lekcja uczy, jak go nigdy nie dostać, a nie jak go próbować.',
+        e1: {
+          say: 'Najszybszy mat w szachach zajmuje dwa ruchy. Pewnie nigdy go nie dasz, bo druga strona musi pomóc, ale uczy najgroźniejszej przekątnej na szachownicy.',
+        },
+        e2: {
+          say: 'Białe pchnęły piona f. Zobacz, co się właśnie otworzyło: przekątna, która zaczyna się na h4 i przez g3 i f2 biegnie prosto do białego króla.',
+        },
+        e3: {
+          say: 'Grasz czarnymi. Odpowiedz e5, zupełnie normalny ruch: zajmuje centrum i uwalnia hetmana właśnie na tej przekątnej.',
+          instruction: 'Zagraj pionem na e5',
+          hint: 'Pion z e7 idzie o dwa pola do przodu.',
+        },
+        e4: {
+          say: 'A białe pchają piona g. To drugi fatalny ruch: nikt już nie broni g3, f2 jest puste, a przekątna stoi otworem od h4 aż do białego króla.',
+        },
+        e5: {
+          say: 'Twoja kolej. Hetman musi tylko zejść po przekątnej.',
+          instruction: 'Znajdź mata',
+          hint: 'Hetman z d8 schodzi po przekątnej: e7, f6, g5, h4.',
+        },
+        e6: {
+          say: 'Szach-mat w dwóch ruchach. Biały król jest atakowany i nic nie może zrobić: f2 to jedyne wolne pole wokół niego, a twój hetman je kontroluje. Nic nie może się zasłonić na g3 ani f2 i nic nie dosięga twojego hetmana.',
+        },
+        e7: {
+          say: 'Warianty nic nie zmieniają. f3, potem g4, f4, potem g4 albo g4, potem f3: mat jest ten sam. Liczy się nie kolejność ruchów, tylko wynik: piony f i g poszły, a na przekątnej króla nie ma nikogo.',
+        },
+        e8: {
+          say: 'Teraz odwróć szachownicę, bo tam ta lekcja się opłaca. Masz białe, a czarne właśnie zagrały f6, a potem g5. Dokładnie ten sam błąd, tylko ruch później.',
+        },
+        e9: {
+          say: 'Ukarz to.',
+          instruction: 'Znajdź mata',
+          hint: 'Hetman z d1 idzie po przekątnej na h5.',
+        },
+        e10: {
+          say: 'To jest prawdziwa lekcja i mieści się w jednym zdaniu: nigdy nie pchaj razem pionów f i g przed roszadą. To one pilnują twojego króla i robią to we dwa albo wcale.',
+        },
+      },
+      'mat-berger': {
+        title: 'Mat szewski',
+        summary:
+          'Cztery ruchy i po partii. Zna się go głównie po to, żeby nigdy w niego nie wpaść.',
+        opening: 'Atak Parhama',
+        risk: 'Twój hetman wychodzi za wcześnie',
+        theme: 'Mat na f7',
+        caution:
+          'Wyprowadzenie hetmana w drugim ruchu to błąd zasadniczy. Z kimś, kto zna obronę, tracisz tempa na jego odwrót i grasz gorszą pozycję.',
+        e1: {
+          say: 'Na samym początku partii jedno pole jest słabsze od wszystkich innych: f7. Zobacz, kto go broni. Nikt oprócz samego króla.',
+        },
+        e2: {
+          say: 'Goniec wychodzi na c4. Stamtąd patrzy na f7 po przekątnej, przez całą szachownicę.',
+          instruction: 'Zagraj gońcem na c4',
+          hint: 'Goniec z f1 wychodzi po przekątnej: e2, d3, c4.',
+        },
+        e3: {
+          say: 'Czarne rozwinęły skoczka, ale on nie broni f7. Teraz przenieś hetmana na h5: on też celuje w f7. Dwóch atakujących na jednego obrońcę.',
+          instruction: 'Zagraj hetmanem na h5',
+          hint: 'Hetman z d1 idzie po przekątnej na h5.',
+        },
+        e4: {
+          say: 'Czarne wyprowadzają drugiego skoczka. Ruch wygląda naturalnie, rozwija figurę i atakuje twojego hetmana, a w następnym przegrywa partię.',
+        },
+        e5: {
+          say: 'Twoja kolej. Hetman bije na f7, a goniec go broni.',
+          instruction: 'Znajdź mata',
+          hint: 'Hetman z h5 idzie zbić piona na f7.',
+        },
+        e6: {
+          say: 'Szach-mat. Król nie może zbić hetmana, chroni go goniec z c4. Nie może też uciec: hetman odbiera mu e7 i d7, a jego własne figury stoją na d8 i f8.',
+        },
+        e7: {
+          say: 'Pierwszy wariant i zarazem główna obrona. Zamiast skoczka czarne pchają piona na g6. Przegania hetmana i zamyka jego przekątną jednym ruchem. Mata już nie ma.',
+        },
+        e8: {
+          say: 'Druga obrona, równie dobra: czarny hetman na e7. Broni f7 po raz drugi, a dwóch atakujących na dwóch obrońców nie osiąga zupełnie nic.',
+        },
+        e9: {
+          say: 'Trzeci wariant, i ten karze. Jeśli czarne od razu wyprowadziły skoczka na f6, pod żadnym pozorem nie graj hetmanem na h5: ten skoczek kontroluje h5 i po prostu by go zbił.',
+        },
+        e10: {
+          say: 'A oto, co cię czeka, gdy obrona się pojawi. Hetman musiał się cofnąć na f3, stracił dwa ruchy, czarne rozwinęły dwa skoczki i zagrały g6. Masz trzy tempa straty i hetmana, który zawadza twojemu skoczkowi.',
+        },
+        e11: {
+          say: 'Zapamiętaj więc obie strony. Jeśli hetman celuje w twoje pole f7, odpowiedz g6 albo broń hetmanem na e7. I nie licz na tego mata: gdy tylko druga strona go zna, wyprowadzasz hetmana za wcześnie i całą partię z nim uciekasz.',
+        },
+      },
+      'mat-shilling': {
+        title: 'Pułapka za szylinga',
+        summary:
+          'Czarne oferują piona. Kto go zbije, dostaje mata w siedmiu ruchach, przez własne figury.',
+        opening: 'Partia włoska',
+        risk: 'Pion',
+        theme: 'Mat zduszony',
+        caution:
+          'Ruch Sd4 jest obiektywnie wątpliwy. Jeśli białe zagrają Sxd4 zamiast bić na e5, masz piona mniej za nic.',
+        e1: {
+          say: 'Partia włoska, najczęściej grana ze wszystkich. Masz czarne. Tę pułapkę sprzedawano za szylinga w londyńskich kawiarniach szachowych: stawiało się tę monetę na partię i się ją wygrywało.',
+        },
+        e2: {
+          say: 'Zagraj skoczkiem na d4. Wygląda, jakby się zgubił, i na tym polega przynęta: atakuje skoczka na f3 i zostawia twojego piona na e5 bez obrony.',
+          instruction: 'Zagraj skoczkiem na d4',
+          hint: 'Skoczek z c6 idzie literą L na d4.',
+        },
+        e3: {
+          say: 'I białe biją piona. To naturalny ruch: pion jest za darmo, a biały skoczek i tak był atakowany. To także ruch, który przegrywa.',
+        },
+        e4: {
+          say: 'Twój hetman wychodzi na g5. Atakuje jednocześnie skoczka na e5 i piona na g2, a białe nie obronią obu.',
+          instruction: 'Zagraj hetmanem na g5',
+          hint: 'Hetman z d8 schodzi po przekątnej: e7, f6, g5.',
+        },
+        e5: {
+          say: 'Białe szukają komplikacji: ich skoczek bije na f7 i jednym ruchem atakuje hetmana i wieżę. Nie ratuj żadnego z nich.',
+        },
+        e6: {
+          say: 'Zbij hetmanem piona na g2. Teraz grozi wieży na h1 i zadomowił się w białym obozie.',
+          instruction: 'Zbij piona na g2',
+          hint: 'Hetman z g5 idzie całą kolumną na g2.',
+        },
+        e7: {
+          say: 'Białe stawiają wieżę na f1, gdzie broni jej król. Przyjrzyj się polu, które właśnie zajęły: f1. Ich król go potrzebował.',
+        },
+        e8: {
+          say: 'Odbij piona na e4 z szachem. Hetman ląduje w kolumnie białego króla.',
+          instruction: 'Zbij piona na e4',
+          hint: 'Hetman z g2 bije po przekątnej: f3, e4.',
+        },
+        e9: {
+          say: 'Białe zasłaniają się gońcem na e2. A ten goniec jest związany: stoi między twoim hetmanem a ich królem i do końca partii już się nie ruszy.',
+        },
+        e10: {
+          say: 'Twój skoczek na d4, ten, którego wszyscy brali za błąd, skacze na f3.',
+          instruction: 'Zagraj skoczkiem na f3',
+          hint: 'Skoczek z d4 idzie literą L na f3.',
+        },
+        e11: {
+          say: 'Szach-mat. Policz pola wokół białego króla: d1 jego hetman, d2 jego pion, e2 jego goniec, f1 jego wieża, f2 jego pion. Wszystkie zajęte przez swoich. I nikt nie może zbić twojego skoczka: goniec na e2 jest związany, a wieżę na f1 blokuje własny pion.',
+        },
+        e12: {
+          say: 'To ten sam obraz co mat zduszony, widziany z drugiej strony: król zabity przez własnych obrońców, skoczkiem. Od teraz rozpoznasz go w obie strony.',
+        },
+        e13: {
+          say: 'I wariant, który odrzuca pułapkę, wart poznania z drugiej strony: zbić skoczka zamiast piona. Białe wymieniają na d4, nie ma hetmana na g5, nie ma mata i to białe stoją lepiej.',
+        },
+        e14: {
+          say: 'Dwie zasady na drogę. Gdy ktoś oferuje ci piona w otwarciu, zanim go zbijesz, zapytaj dlaczego. A gdy już siedzisz w pułapce, od razu oddaj materiał, goniec na f7 z szachem, zamiast ganiać hetmana przeciwnika.',
+        },
+      },
+      'mat-legal': {
+        title: 'Mat Légala',
+        summary: 'Związana figura może się ruszyć. Kto o tym zapomni, przegrywa w siedmiu ruchach.',
+        opening: 'Obrona Philidora',
+        risk: 'Twój hetman',
+        theme: 'Mat zduszony',
+        caution:
+          'Naprawdę oddajesz hetmana. Jeśli czarne odmówią i cofną gońca, poświęcenie poszło na marne: zanim zagrasz Sxe5, sprawdź, czy wszystkie figury do mata są na miejscu.',
+        e1: {
+          say: 'Czarny goniec na g4 celuje w twojego skoczka na f3, a za tym skoczkiem stoi hetman na d1. Skoczek jest więc związany: jeśli się ruszy, tracisz hetmana.',
+        },
+        e2: {
+          say: 'Tyle że to związanie nie jest bezwzględne. Za skoczkiem nie stoi król, tylko hetman, więc skoczek ma pełne prawo odejść. Pytanie tylko, czy to jest warte dziewięciu punktów.',
+        },
+        e3: {
+          say: 'Związany skoczek bije piona na e5. Jednocześnie atakuje skoczka na c6 i otwiera gońcowi przekątną na f7.',
+          instruction: 'Zbij piona na e5 skoczkiem',
+          hint: 'Skoczek z f3 skacze na piona na e5.',
+        },
+        e4: {
+          say: 'Czarne zbiły hetmana. Dziewięć punktów więcej i partia przegrana w dwóch ruchach. Na tym polega cała pułapka: łakomy ruch jest tym przegrywającym.',
+        },
+        e5: {
+          say: 'Goniec poświęca się na f7. Król nie może go zbić, twój skoczek na e5 broni tego pola.',
+          instruction: 'Zbij piona na f7 gońcem',
+          hint: 'Goniec z c4 zjada piona na f7.',
+        },
+        e6: {
+          say: 'Czarny król miał tylko jeden legalny ruch. Idzie na e7, między własne figury, i tam jest zamknięty.',
+        },
+        e7: {
+          say: 'Nadchodzi trzeci atakujący. Skoczek z c3 ląduje na d5 i nikt nie może go przegonić.',
+          instruction: 'Zagraj skoczkiem na d5',
+          hint: 'Skoczek z c3 idzie literą L na d5.',
+        },
+        e8: {
+          say: 'Szach-mat gońcem i dwoma skoczkami przeciw hetmanowi. Czarnego króla dławią swoi: hetman zajmuje d8, goniec f8, a twoje trzy figury pilnują całej reszty.',
+        },
+        e9: {
+          say: 'I wariant, który ratuje wszystko, jedyny: odbić skoczka zamiast bić hetmana. Czarne oddają figurę, zachowują króla i partia toczy się mniej więcej równo. Wystarczyło odmówić prezentu.',
+        },
+        e10: {
+          say: 'Dwie rzeczy do zapamiętania. Gdy figura przeciwnika jest związana z czymś innym niż król, może się ruszyć: zawsze sprawdź, czym grozi, odchodząc. A gdy ktoś oferuje ci hetmana w otwarciu, zanim go zbijesz, policz figury patrzące na twojego króla.',
+        },
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Złapana figura',
+      },
+    },
+    repertoire: {
+      title: 'Zrozumieć otwarcia',
+      description:
+        'Sześć otwarć, które spotkasz najczęściej, wyjaśnionych przez idee, a nie przez warianty. Cel: wiedzieć, co robić w 8. ruchu, nawet gdy druga strona nie zagrała według książki.',
+      italienne: {
+        title: 'Partia włoska',
+        summary:
+          'Najstarsza, najbardziej naturalna. Wszystkie figury do centrum, bez okrężnych dróg.',
+        e1: {
+          say: 'Partia włoska to najprostszy możliwy rozwój. Pion w centrum, skoczek, goniec. Trzy ruchy, trzy zachowane zasady.',
+        },
+        e2: {
+          say: 'Zacznij od piona królewskiego.',
+          instruction: 'Zagraj e4',
+        },
+        e3: {
+          say: 'Skoczek na f3. Atakuje piona na e5 i patrzy na centrum.',
+          instruction: 'Zagraj skoczkiem na f3',
+        },
+        e4: {
+          say: 'A teraz ruch, który daje otwarciu nazwę: goniec na c4. Celuje w f7, najsłabsze pole w czarnym obozie, dopóki król nie zrobi roszady.',
+          instruction: 'Zagraj gońcem na c4',
+          hint: 'Goniec z f1 wychodzi po przekątnej na c4.',
+        },
+        e5: {
+          say: 'Oto typowa pozycja. Obie strony mają piona w centrum oraz skoczka i gońca w grze. To Giuoco Piano, „spokojna gra”.',
+        },
+        e6: {
+          say: 'Pomysł białych od tego miejsca: roszada, a potem c3 i d4, by zbudować duże centrum pionowe. Pomysł czarnych: to samo w lustrzanym odbiciu, z c6 i d5.',
+        },
+        e7: {
+          say: 'Pułapka, którą trzeba znać: nigdy nie graj hetmanem na h5 w nadziei na szybkiego mata. Czarne bronią się i gonią hetmana, jednocześnie się rozwijając. Tracisz trzy tempa, one zyskują trzy.',
+        },
+      },
+      espagnole: {
+        title: 'Partia hiszpańska',
+        summary: 'Od stu pięćdziesięciu lat najczęściej grane otwarcie na najwyższym poziomie.',
+        e1: {
+          say: 'Ten sam początek co w partii włoskiej, ale goniec idzie na b5 zamiast na c4. Ta mała zmiana odmienia całą partię.',
+        },
+        e2: {
+          say: 'Zagraj gońcem na b5. Atakuje skoczka na c6, który broni piona na e5.',
+          instruction: 'Zagraj gońcem na b5',
+        },
+        e3: {
+          say: 'Czarne prawie zawsze odpowiadają a6, by przegonić gońca. To ruch Morphy’ego i zarazem pytanie: goniec bije czy się cofa?',
+        },
+        e4: {
+          say: 'Bicie na c6 daje czarnym zdwojone piony, ale parę gońców: to wariant wymienny, grywalny i prosty. Odejście na a4 utrzymuje napięcie: to główny wariant, który grali wszyscy mistrzowie świata.',
+        },
+        e5: {
+          say: 'Głęboka idea partii hiszpańskiej: groźba przeciw c6 nie działa od razu, bo natychmiastowe zbicie piona na e5 traci figurę na d4. To nacisk **długofalowy**, który męczy czarne przez dwadzieścia ruchów.',
+        },
+        e6: {
+          say: 'Zapamiętaj przede wszystkim to: w partii hiszpańskiej białe grają powoli. c3, d3, Sbd2, Sf1, Sg3: skoczek obchodzi całą szachownicę, by dołączyć do ataku. To się nazywa manewr hiszpański.',
+        },
+      },
+      sicilienne: {
+        title: 'Obrona sycylijska',
+        summary: 'Najbardziej bojowa odpowiedź na 1.e4. Brak równowagi od pierwszego ruchu.',
+        e1: {
+          say: 'Na 1.e4 obrona sycylijska odpowiada c5. Nie e5, które daje symetryczną grę: c5 od razu tworzy nierównowagę.',
+        },
+        e2: {
+          say: 'Zagraj c5. Ten jeden ruch otwiera drzwi do tysięcy wariantów, ale idea pod spodem jest zawsze ta sama.',
+          instruction: 'Zagraj pionem na c5',
+        },
+        e3: {
+          say: 'Dlaczego c5, a nie e5? Bo pion c atakuje d4, nie zamykając przekątnej czarnego gońca, a przede wszystkim dlatego, że po wymianie na d4 czarne zostają z dwoma pionami centralnymi przeciw jednemu.',
+        },
+        e4: {
+          say: 'Po d4 cxd4 białe odbijają skoczkiem. Spójrz na strukturę: czarne wymieniły piona skrzydłowego na centralnego. To mały, trwały zysk.',
+        },
+        e5: {
+          say: 'W zamian białe wyprzedzają w rozwoju i mają otwartą kolumnę d. Obrona sycylijska to zakład: struktura przeciw czasowi.',
+        },
+        e6: {
+          say: 'Białe zwykle atakują na skrzydle królewskim, a czarne na hetmańskim, wzdłuż kolumny c. To dwa równoległe wyścigi i dlatego te partie są tak ostre.',
+        },
+        e7: {
+          say: 'Jeśli zaczynasz, zapamiętaj tylko tyle: graj c5, d6, Sf6, Sc6, e6, potem Ge7 i roszada. To ustawienie scheveningeńskie i trzyma się przeciw wszystkiemu.',
+        },
+      },
+      francaise: {
+        title: 'Obrona francuska',
+        summary: 'Twarda jak skała, z jedną jedyną wadą… i planem, jak ją naprawić.',
+        e1: {
+          say: 'Obrona francuska odpowiada e6 na 1.e4. Skromny ruch, który przygotowuje d5, by od razu zakwestionować centrum.',
+        },
+        e2: {
+          say: 'Zagraj e6. Spokojny ruch, ale przygotowuje prawdziwą odpowiedź w następnym.',
+          instruction: 'Zagraj pionem na e6',
+        },
+        e3: {
+          say: 'A teraz d5, właściwy ruch obrony francuskiej: czarne atakują białe centrum na wprost.',
+          instruction: 'Zagraj pionem na d5',
+        },
+        e4: {
+          say: 'Struktura jest bardzo solidna: dwa piony, które się wzajemnie bronią. Ale ma słynną wadę: goniec białopolowy jest zamknięty za własnymi pionami na e6 i d5.',
+        },
+        e5: {
+          say: 'Nazywa się go „złym francuskim gońcem”. Cały plan czarnych to znaleźć mu wyjście: albo przez b6 i Ga6, albo pchając f6, by otworzyć przekątną.',
+        },
+        e6: {
+          say: 'Drugi, stały plan czarnych: zaatakować podstawę białego łańcucha pionów ruchem c5. W obronie francuskiej c5 prędzej czy później pojawia się prawie zawsze.',
+        },
+      },
+      'gambit-dame': {
+        title: 'Gambit hetmański',
+        summary:
+          'Oferowany pion, który tak naprawdę nie jest oferowany. Najsolidniejsze otwarcie po 1.d4.',
+        e1: {
+          say: 'Po 1.d4 d5 białe grają c4. Nazywa się to gambitem, ale trochę na wyrost: pion nie jest naprawdę oddany.',
+        },
+        e2: {
+          say: 'Zagraj c4, atakując z boku piona na d5. To jest gambit hetmański.',
+          instruction: 'Zagraj pionem na c4',
+        },
+        e3: {
+          say: 'Jeśli czarne zbiją na c4, białe bez wysiłku odzyskają piona przez e3, a potem Gxc4. Tymczasem zajmą centrum. Bicie to więc nie zysk piona, tylko oddanie centrum.',
+        },
+        e4: {
+          say: 'Prawdziwe pytanie do czarnych brzmi: jak bronić d5? Z e6 to nieprzyjęty gambit hetmański, solidny, ale zamyka gońca. Z c6 to obrona słowiańska, która zostawia gońca na wolności.',
+        },
+        e5: {
+          say: 'Plan białych we wszystkich tych wariantach jest ten sam: Sc3, Sf3, Gg5 ze związaniem, e3, Gd3, roszada, a potem w odpowiednim momencie e4, by otworzyć centrum.',
+        },
+        e6: {
+          say: 'Zapamiętaj ogólną zasadę 1.d4: te partie są wolniejsze niż po 1.e4. Manewrujesz, ulepszasz figury, a przewagę budujesz przez dwadzieścia ruchów zamiast dziesięciu.',
+        },
+      },
+      'est-indienne': {
+        title: 'Obrona królewsko-indyjska',
+        summary: 'Zostawić centrum drugiej stronie… żeby potem lepiej je zniszczyć.',
+        e1: {
+          say: 'Obrona królewsko-indyjska wywraca wszystko, czego się uczymy: czarne celowo pozwalają białym zająć całe centrum.',
+        },
+        e2: {
+          say: 'Najpierw skoczek na f6.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e3: {
+          say: 'Potem g6, by przygotować fianchetto gońca.',
+          instruction: 'Zagraj pionem na g6',
+        },
+        e4: {
+          say: 'I goniec na g7. Omiata wielką przekątną, prosto w centrum i białe skrzydło hetmańskie.',
+          instruction: 'Zagraj gońcem na g7',
+        },
+        e5: {
+          say: 'Oto idea: goniec na g7 i skoczek na f6 naciskają na białe centrum z daleka. Czarne go nie zajmują, one w nie celują.',
+        },
+        e6: {
+          say: 'Klasyczny plan czarnych: roszada, d6, a potem e5, by uderzyć w centrum. Jeśli białe zamkną je ruchem d5, czarne ruszają f5, f4, g5 i atakują króla. To jedne z najgwałtowniejszych partii w szachach.',
+        },
+        e7: {
+          say: 'Uwaga: to wymagające otwarcie. Każe czekać, gdy druga strona buduje, i nie panikować. Sięgnij po nie dopiero wtedy, gdy dobrze czujesz się w pozycjach zamkniętych.',
+        },
       },
     },
     ouverture: {
