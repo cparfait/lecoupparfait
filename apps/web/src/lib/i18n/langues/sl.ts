@@ -574,15 +574,19 @@ export const sl: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tvoje ime na {service}',
+    usernameOn: 'Uporabniško ime na {service}',
     vsComputer: 'Proti računalniku',
+    local: 'Dva za istim zaslonom',
     vsSomeone: 'Proti nekomu',
     won: 'Zmaga',
     lost: 'Poraz',
     title: 'Tvoje partije',
+    hint: 'Partije, odigrane tukaj. En klik jo naloži, ostane le še zagon analize.',
     collapse: 'Strni seznam',
     versus: 'nasprotnik: {nom}',
     someOpponent: 'neznan',
     level: '· raven {n}',
+    showOthers: 'Pokaži druge partije: {n}',
   },
 
   moveReport: {
@@ -684,6 +688,7 @@ export const sl: Traduction = {
     firstMove: 'Prva poteza (Home)',
     previousArrow: 'Prejšnja poteza (puščica levo)',
     nextArrow: 'Naslednja poteza (puščica desno)',
+    lastMove: 'Zadnja poteza (End)',
   },
 
   gate: {
@@ -871,6 +876,7 @@ export const sl: Traduction = {
       rewindMate: 'Nazaj pred mat',
       rewindMateHint:
         'Poraz še vedno šteje. Konec odigraj drugače in poglej, kaj se je dalo. »Razveljavi« gre še dlje nazaj.',
+      pgnEvent: 'Partija Le Coup Parfait',
       seanceTheme: 'Tema vadbe',
       seanceNever: 'Tema se v tej partiji ni pojavila. Zgodi se: poskusi isto vadbo v drugi.',
       seanceFor: 'zate',
@@ -1754,6 +1760,18 @@ export const sl: Traduction = {
     otherQuests: 'Poglej druge naloge: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Poslušaj, za kaj gre: {nom}',
+    forWhite: 'za belega',
+    forBlack: 'za črnega',
+    whitePlan: 'Načrt belega',
+    blackPlan: 'Načrt črnega',
+    structure: 'Struktura',
+    trap: 'Past',
+    guidedLesson: 'Vodena lekcija',
+    seeOnBoard: 'Poglej na šahovnici',
+  },
+
   errors: {
     somethingWrong: 'Nekaj je šlo narobe',
     somethingWrongHint:
@@ -1784,12 +1802,16 @@ export const sl: Traduction = {
     none: 'Ni aren',
     noneSignedIn: 'Ustvari jo: začne se čez pet minut, drugi bodo še prišli.',
     noneSignedOut: 'Prijavi se, da ustvariš areno.',
+    footer:
+      'Arena je dobra le z množico: v troje je to preoblečena čakalnica. Obvesti prijatelje, preden jo odpreš.',
   },
 
   openings: {
+    englishName: 'Angleško ime: {nom}',
     movesCount: 'potez: {n}',
     movesCountOne: 'potez: {n}',
     gamesCount: 'Partije: {n}',
+    moveGames: '{coup}, partije: {n}',
     title: 'Otvoritve',
     whiteWins: 'Beli',
     blackWins: 'Črni',
@@ -1798,14 +1820,28 @@ export const sl: Traduction = {
     bothColoursAfter:
       '— to je učna šahovnica, nihče ne odgovarja. Pojdi potezo za potezo in glej, kam vodi vsaka veja.',
     stakesLink: 'Za kaj gre v klubskih otvoritvah ({n})',
+    exactlyListed: 'Položaj je natančno zabeležen.',
+    lastKnown: 'Zadnji znani položaj: {n}. poteza. Naprej ni več teorije.',
+    startHint:
+      'Odigraj prvo potezo na šahovnici ali izberi otvoritev s seznama. Vsaka veja ima ime in kodo: otvoritev se bo vse bolj razjasnila.',
     unlisted: 'Te pozicije ni v katalogu. Odigraj znano potezo ali izberi otvoritev.',
     continuations: 'Teoretična nadaljevanja',
     searchOpening: 'Poišči otvoritev ali kodo ECO…',
+    searchAria: 'Poišči otvoritev',
     searchTitle: 'Poišči otvoritev',
+    searchHint: 'Vpiši ime (sicilijanska, francoska, damin gambit) ali zgoraj izberi zvezek ECO.',
+    datasetNote: 'Podatki {source}, javna last (CC0).',
     bandBeginner: 'Začetnik',
     bandClub: 'Klub',
     bandStrong: 'Močni',
     whatIsPlayed: 'Kaj se igra tukaj',
+    coverageBefore: 'Statistika zajema prve poteze:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Naprej je vsak položaj preredek, da bi odstotek kaj pomenil.',
+    tooRare:
+      'Manj kot štirideset partij na tej ravni iz tega položaja: premalo za pošten sklep. To so že neuhojene poti.',
+    footer:
+      'Partije: {parties} · poteza {coup} od {total} zajetih · drugi odstotek je izkupiček strani na potezi, remi šteje pol točke.',
   },
 
   career: {
@@ -1884,6 +1920,7 @@ export const sl: Traduction = {
     ratedSuffix: ' · rating',
     join: 'Pridruži se',
     deleteGame: 'Izbriši to partijo',
+    expired: 'poteklo',
     expiresIn: 'poteče čez {temps}',
     online: 'Na spletu',
     offline: 'Brez povezave',
@@ -1914,6 +1951,9 @@ export const sl: Traduction = {
     unavailable: 'Profil ni na voljo',
     addressConfirmed: 'Naslov potrjen: {adresse}',
     eloAndPeak: 'Elo {elo} · najvišji {record}',
+    winsShort: '{n} Z',
+    drawsShort: '{n} R',
+    lossesShort: '{n} P',
     statistics: 'Statistika',
     weaknesses: 'Za vajo',
     memberSinceDate: 'Član od {date}',
@@ -2151,6 +2191,7 @@ export const sl: Traduction = {
     neuralUnavailable: 'Naravni glas ni na voljo: govori glas naprave.',
     language: 'Jezik',
     languageHint: 'Jezik aplikacije. Lekcije in razlage ostajajo v francoščini ali angleščini.',
+    languageGroupLabel: 'Jezik vmesnika',
     languageCoverage:
       'Francoščina in angleščina sta popolni. V drugih jezikih se manjkajoče pokaže v angleščini.',
     account: 'Račun',
@@ -2233,6 +2274,7 @@ export const sl: Traduction = {
     seeTheMap: 'Poglej zemljevid',
     hello: 'Živjo, {pseudo}',
     startCareer: 'Začni svojo kariero',
+    reviewPath: 'Poglej prehojeno pot',
     start: 'Začni',
     analyseAGame: 'Analiziraj partijo',
   },
@@ -2269,6 +2311,7 @@ export const sl: Traduction = {
     daysOne: '{n} dan',
     alsoForYou: 'Še zate',
     reviewLastGame: 'Preglej zadnjo partijo',
+    reviewLastGameAgainst: 'Preglej partijo proti: {adversaire}',
   },
 
   daily: {
@@ -2480,6 +2523,11 @@ export const sl: Traduction = {
     revisionWatch: 'Glej: ta poteza se odigra sama.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Dodatek',
+    appendixInline: 'dodatek',
+  },
+
   lessonExtra: {
     theMoveWas: 'Prava poteza je bila {coup}. Odigraj jo za nadaljevanje.',
     showMe: 'Pokaži mi',
@@ -2554,6 +2602,7 @@ export const sl: Traduction = {
     abandon: 'Zapusti ta turnir',
     playThisGame: 'Odigraj to partijo',
     results: 'Rezultati',
+    simulatedTitle: 'Rezultat izžreban glede na razliko v ratingu; partija ni bila odigrana.',
     simulated: 'simulirano',
   },
 
@@ -2633,6 +2682,8 @@ export const sl: Traduction = {
     registered: 'Prijava sprejeta. Arena se začne ob napovedani uri.',
     takeABreak: 'Vzemi si odmor',
     paused: 'Premor. Točke ostanejo.',
+    scoring:
+      'Dve točki za zmago, ena za remi. Od druge zaporedne zmage se točke podvojijo: zato je areno mogoče dobiti do samega konca.',
   },
 
   watch: {
@@ -2667,13 +2718,31 @@ export const sl: Traduction = {
     readOnly: '. Samo ogled: ne moreš igrati namesto drugega.',
   },
 
+  entetes: {
+    tournois: 'Proti računalniku, takoj, ali v areni s tistimi, ki so na spletu.',
+  },
+
   tools: {
+    clockBlurb:
+      'Dve uri, dodatek, vsak se po potezi dotakne svoje strani. Povezana z elektronsko šahovnico zapisuje partijo.',
+    eloBlurb:
+      'Tvoj rating, faktor K, partije: kaj ti turnir prinese ali vzame, in tvoj performans. Po formuli FIDE.',
     drawTitle: 'Žreb',
+    drawBlurb: 'Kdo ima bele, kdo igra s kom, v kakšnem redu. Žreb vsem na očeh.',
     arbiterTitle: 'Sodniški opomnik',
+    arbiterBlurb:
+      'Dotaknjena figura, nepravilna poteza, zastavica, zahtevani remi: kaj pravijo pravila FIDE, na eni strani.',
+    intro: 'Kar pride prav ob šahovnici: za partijo s pravimi figurami, iz oči v oči.',
   },
 
   community: {
     title: 'Skupnost',
+    leaderboardBlurb:
+      'Kdo tu igra in na kateri ravni. Vsak tempo ima svojo lestvico, problemi štejejo posebej.',
+    statsBlurb:
+      'Kaj partije povedo o tvoji igri: otvoritev z najslabšim izkupičkom, tempo, ki ti ustreza, ura, ko igra ne gre.',
+    intro:
+      'Drugi igralci in kaj počneš z njimi: primerjava, srečanja in pogled na to, kaj partije povedo o tvoji igri.',
   },
 
   misc: {
@@ -2684,6 +2753,7 @@ export const sl: Traduction = {
     alsoIn: 'Tudi v razdelku {rubrique}',
     glossaryNotOurWord: 'Besede »{mot}« tu ne uporabljamo. To, kar iščeš, se imenuje {termes}.',
     glossaryNoMatch: 'Noben izraz ne ustreza »{mot}«.',
+    loading3d: 'Nalaganje 3D…',
     exitFullscreen: 'Zapri cel zaslon',
     fullscreen: 'Cel zaslon',
     dailyQuest: 'Naloga dneva',
@@ -2722,16 +2792,20 @@ export const sl: Traduction = {
     undetailed: 'brez podrobnosti',
     footer:
       'Le Coup Parfait – prosto programje pod licenco AGPL-3.0. Brez oglasov, brez sledenja, brez prodaje podatkov.',
+    wholeSection: 'ves razdelek, v velikem',
   },
 
   quests: {
     left: 'Preostale naloge danes: {n}.',
     leftOne: 'Danes ti ostane {n} naloga.',
+    doneToast: 'Točke: +{xp}',
+    doneToastStreak: 'Točke: +{xp} · niz: {jours}',
     daily: 'Reši dnevni izziv',
     dailyAction: 'Najdi potezo',
     play: 'Odigraj partijo',
     win: 'Zmagaj partijo',
     threePuzzles: 'Reši 3 naloge zapored',
+    threePuzzlesDetail: 'trije rešeni v dnevu',
     solvePuzzles: 'Rešuj naloge',
   },
 
@@ -2741,6 +2815,7 @@ export const sl: Traduction = {
     lastMoveSecondsAgo: 'zadnja poteza pred {n} s',
     lastMoveMinutesAgo: 'zadnja poteza pred {n} min',
     readMore: 'Preberi več',
+    wholeSection: 'ves razdelek, v velikem',
     installTitle: 'Namesti Le Coup Parfait',
     installIos:
       'Tapni gumb za deljenje, nato »Dodaj na začetni zaslon«. S tem se na iPhonu odklenejo tudi obvestila.',
@@ -2891,9 +2966,47 @@ export const sl: Traduction = {
 
   niveaux: {
     debutant: 'Začetnik',
+    apprenti: 'Vajenec',
     club: 'Klub',
     confirme: 'Napredni',
     fort: 'Močni',
+    expert: 'Strokovnjak',
+  },
+
+  rangs: {
+    poulain: 'Žrebe',
+    cavale: 'Vranec',
+    eclaireur: 'Izvidnik',
+    francTireur: 'Ostrostrelec',
+    stratege: 'Strateg',
+    maitre: 'Mojster Vranca',
+  },
+
+  axes: {
+    capture: {
+      attire: 'jemanje materiala',
+      repousse: 'opuščanje jemanja',
+    },
+    check: {
+      attire: 'dajanje šaha',
+      repousse: 'izogibanje šahom',
+    },
+    pawnPush: {
+      attire: 'napredovanje kmetov',
+      repousse: 'puščanje kmetov na mestu',
+    },
+    development: {
+      attire: 'razvijanje figur',
+      repousse: 'zanemarjanje razvoja',
+    },
+    sacrifice: {
+      attire: 'žrtvovanje materiala',
+      repousse: 'zavračanje vsake žrtve',
+    },
+    quiet: {
+      attire: 'igranje mirnih potez',
+      repousse: 'nikoli mirna igra',
+    },
   },
 
   arbitrage: {
@@ -2986,31 +3099,48 @@ export const sl: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} te izziva na partijo',
+    unrecognisedFormat: 'Oblika ni prepoznana',
     paste: 'Prilepi',
     asImage: 'Slika',
     flip: 'Obrni',
     clear: 'Izprazni',
     remove: 'Odstrani',
+    toMove: 'Na potezi',
+    beforeEachMove: 'Pred vsako potezo',
+    except: 'Razen',
+    syllabus: 'Program',
     refresh: 'Osveži',
     chapter: 'Poglavje',
     undo: 'Razveljavi',
     options: 'Možnosti',
     seeMyTier: 'Poglej mojo stopnjo',
+    whichGames: 'Katere partije prikazati',
     watch: 'Glej',
     back: 'Nazaj',
     startPosition: 'Začetna pozicija',
+    aNameAndPassword: 'uporabniško ime in geslo',
+    freeNoEmail: 'brezplačno, brez obvezne e-pošte',
+    playArrow: 'Igraj →',
     nextMove: 'Naslednja poteza',
     toEnd: 'Konec',
     capturedPieces: 'Vzete figure',
     send: 'Pošlji',
     goDeeper: 'Poglobi se',
+    service: 'Storitev',
     load: 'Naloži',
+    mainNav: 'Glavna navigacija',
     sections: 'Razdelki',
     needsAccount: 'potreben je račun',
+    quickNav: 'Hitra navigacija',
+    secondaryLinks: 'Druge povezave',
+    erase: 'Počisti',
     invitation: 'Povabilo',
+    notification: 'Obvestilo',
     giveUp: 'Obupaj',
     reset: 'Ponastavi',
     analyse: 'Analiziraj',
+    goPlay: 'Pojdi igrat',
+    deadLinkShort: 'Neuporabna povezava',
     newRecord: 'Nov rekord!',
     show: 'Pokaži',
     hide: 'Skrij',
@@ -3023,6 +3153,14 @@ export const sl: Traduction = {
     doorComputer: 'Igraj proti računalniku',
     createAccount: 'Ustvari račun',
     community: 'Skupnost',
+    communityIntro:
+      'Drugi igralci in kaj počneš z njimi: primerjava, srečanja in pogled na to, kaj partije povedo o tvoji igri.',
+    leaderboardBlurb:
+      'Kdo tu igra in na kateri ravni. Vsak tempo ima svojo lestvico, problemi štejejo posebej.',
+    friendsBlurb:
+      'Tvoj imenik: kdo je na spletu, kdo te je izzval in povezava z vabilom za tiste brez računa.',
+    statsBlurb:
+      'Kaj partije povedo o tvoji igri: otvoritev z najslabšim izkupičkom, tempo, ki ti ustreza, ura, ko igra ne gre.',
     serverDown: 'Strežnik ni dosegljiv.',
     changeAvatar: 'Zamenjaj avatar',
     pickAvatar: 'Izberi avatar',
@@ -3035,10 +3173,18 @@ export const sl: Traduction = {
     replayAnswer: 'Znova poslušaj odgovor',
     askPlaceholder: 'Postavi vprašanje…',
     askAboutPosition: 'Vprašaj o tem položaju',
+    driverChessnutUsb: 'Chessnut po kablu',
+    driverChessnutUsbModels: 'Air, Air+, Pro (poskusno)',
+    driverMillenniumUsb: 'Millennium po kablu',
+    driverMillenniumUsbModels: 'ChessLink prek USB',
+    driverPegasusModels: 'zaznavanje prisotnosti, z LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (brez LED)',
     noBluetooth: 'Ta brskalnik ne podpira Bluetootha.',
     noHid: 'Ta brskalnik ne podpira WebHID.',
     noSerial: 'Ta brskalnik ne podpira Web Serial.',
+    noStreams: 'Serijska vrata ne omogočajo ne branja ne pisanja.',
     connectFailed: 'Povezava ni uspela.',
+    gattFailed: 'Povezava GATT ni uspela.',
     noCardChosen: 'Šahovnica ni izbrana.',
     cardDisconnected: 'Šahovnica ni povezana.',
     cardDisconnectedWhy: 'Šahovnica ni povezana: {raison}',
@@ -3072,6 +3218,8 @@ export const sl: Traduction = {
     rowNext: 'Pokaži preostanek vrste',
     maiaDown: 'Maia ni dosegljiva.',
     engineCouldntPlay: 'Program ni mogel odigrati. Poskusi znova ali osveži stran.',
+    unreadableResponse: 'Neberljiv odgovor ponudnika.',
+    noStream: 'Ponudnik ni poslal podatkovnega toka.',
     evalOverTime: 'Kako se je ocena spreminjala med partijo',
     previousMove: 'Prejšnja poteza',
     seeYouSoon: 'Se vidimo!',
@@ -3087,6 +3235,13 @@ export const sl: Traduction = {
     ratingCurveAria: 'Rating {categorie}: {depart} na začetku, {arrivee} danes, partij: {parties}.',
     askEngineConfirm:
       'Vprašati motor za najboljšo potezo?\n\nNasprotnik bo obveščen v klepetu partije.',
+  },
+
+  announce: {
+    fromTeam: 'Beseda ekipe',
+    forYou: 'Sporočilo zate',
+    signed: 'od {auteur}',
+    dismiss: 'Zapri sporočilo',
   },
 
   admin: {
@@ -3121,9 +3276,47 @@ export const sl: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Šah',
+    avatarChessHint: 'Figure iz igre, da ostanemo pri temi.',
+    avatarAnimals: 'Živali',
+    avatarAnimalsHint: 'Najlažje prepoznavne v majhnem.',
+    avatarCreatures: 'Bitja',
+    avatarCreaturesHint: 'Za tiste, ki imajo raje domišljijo.',
+    avatarNature: 'Narava',
+    avatarNatureHint: 'Preprosto, čitljivo, nevsiljivo.',
+    avatarObjects: 'Predmeti',
+    avatarObjectsHint: 'Malo značaja, brez maskote.',
     checkmate: 'Mat',
+    gains: 'Pridobi točke: {n}',
+    gainsOne: 'Pridobi {n} točko',
+    loses: 'Izgubi točke: {n}',
+    losesOne: 'Izgubi {n} točko',
     evenTrade: 'Enakovredna menjava',
     safeSquare: 'Varno polje',
+    withCheck: ' · šah',
+    defaultVoice: 'privzeti glas',
+    systemDefaultVoice: 'privzeti glas sistema',
+    neuralDown: 'Strežnik nevronskega glasu se ne odziva.',
+    engineSlow: 'Pogon se predolgo zaganja.',
+    engineStopped: 'Pogon ustavljen',
+    engineNotStarted: 'Pogon ni zagnan',
+    analysisCancelled: 'Analiza preklicana',
+    positionRejected: 'Neveljaven položaj: pogon ga ne more analizirati.',
+    iaUnreadable: 'Neberljiv odgovor ponudnika.',
+    iaNoStream: 'Ponudnik ni poslal podatkovnega toka.',
+    loading3d: 'Nalaganje 3D…',
+    iaModelUnavailable: 'Ta model za tvoj ključ ni na voljo. Izberi drugega s seznama.',
+    iaKeyRefused: 'Ključ je zavrnjen. Preveri ga v nastavitvah.',
+    iaOutOfCredit: 'Dobroimetje pri tem ponudniku je porabljeno.',
+    iaNoSuchModel: 'Ta model pri ponudniku ne obstaja. Izberi drugega.',
+    iaTooMany: 'Preveč zahtev zapored. Počakaj nekaj sekund.',
+    iaUnreachable:
+      'Storitev ni dosegljiva. Če teče na tvojem računalniku, ji dovoli odgovarjati spletnim stranem (spremenljivka OLLAMA_ORIGINS za Ollama).',
+    iaTimeout: 'Ponudnik je predolgo odgovarjal.',
+    iaPickModel: 'Najprej izberi model.',
+    iaEnterKey: 'Najprej vnesi ključ.',
+    iaServerError: 'Ponudnik ima težave (napaka {code}). Poskusi znova čez trenutek.',
+    iaNoProvider: 'Ni nastavljenega ponudnika.',
   },
 
   common: {
@@ -3131,6 +3324,8 @@ export const sl: Traduction = {
     moveNumber: 'Poteza {n}',
     moveNumberLower: 'poteza {n}',
     by: 'avtor: {nom}',
+    evaluation: 'Ocena: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Beli',
     black: 'Črni',
     bullet: 'Bullet',

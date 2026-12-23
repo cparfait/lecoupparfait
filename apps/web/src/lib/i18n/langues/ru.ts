@@ -606,15 +606,19 @@ export const ru: Traduction = {
 
   myGames: {
     yourUsernameOn: 'твоё имя на {service}',
+    usernameOn: 'Имя на {service}',
     vsComputer: 'Против компьютера',
+    local: 'Вдвоём за одним экраном',
     vsSomeone: 'Против человека',
     won: 'Победа',
     lost: 'Поражение',
     title: 'Твои партии',
+    hint: 'Партии, сыгранные здесь. Один щелчок загружает партию, остаётся запустить анализ.',
     collapse: 'Свернуть список',
     versus: 'соперник: {nom}',
     someOpponent: 'неизвестен',
     level: '· уровень {n}',
+    showOthers: 'Показать остальные партии: {n}',
   },
 
   moveReport: {
@@ -716,6 +720,7 @@ export const ru: Traduction = {
     firstMove: 'Первый ход (Home)',
     previousArrow: 'Предыдущий ход (стрелка влево)',
     nextArrow: 'Следующий ход (стрелка вправо)',
+    lastMove: 'Последний ход (End)',
   },
 
   gate: {
@@ -919,6 +924,7 @@ export const ru: Traduction = {
       rewindMate: 'Вернуться до мата',
       rewindMateHint:
         'Поражение остаётся. Переиграй концовку и посмотри, что можно было сделать. «Отменить» возвращает дальше.',
+      pgnEvent: 'Партия Le Coup Parfait',
       seanceTheme: 'Тема занятия',
       seanceNever:
         'Тема в этой партии не встретилась. Так бывает: попробуй то же занятие в другой.',
@@ -1841,6 +1847,18 @@ export const ru: Traduction = {
     otherQuests: 'Другие задания: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Послушать, в чём суть: {nom}',
+    forWhite: 'за белых',
+    forBlack: 'за чёрных',
+    whitePlan: 'План белых',
+    blackPlan: 'План чёрных',
+    structure: 'Структура',
+    trap: 'Ловушка',
+    guidedLesson: 'Урок с подсказками',
+    seeOnBoard: 'Посмотреть на доске',
+  },
+
   errors: {
     somethingWrong: 'Что-то пошло не так',
     somethingWrongHint:
@@ -1870,12 +1888,16 @@ export const ru: Traduction = {
     none: 'Нет арен',
     noneSignedIn: 'Создай арену: она начнётся через пять минут, остальные успеют подойти.',
     noneSignedOut: 'Войди, чтобы создать арену.',
+    footer:
+      'Арена хороша, когда много народу: втроём это замаскированная комната ожидания. Предупреди друзей, прежде чем открывать.',
   },
 
   openings: {
+    englishName: 'Английское название: {nom}',
     movesCount: 'ходов: {n}',
     movesCountOne: 'ходов: {n}',
     gamesCount: 'Партий: {n}',
+    moveGames: '{coup}, партий: {n}',
     title: 'Дебюты',
     subtitle: '3810 дебютов в справочнике, с объяснениями и на доске.',
     explorer: 'Обозреватель',
@@ -1892,14 +1914,29 @@ export const ru: Traduction = {
     bothColoursAfter:
       '— это учебная доска, никто не отвечает. Иди ход за ходом и смотри, куда ведёт каждая ветвь.',
     stakesLink: 'О чём спор в клубных дебютах: {n}',
+    exactlyListed: 'Позиция есть в базе в точности.',
+    lastKnown: 'Последняя известная позиция: ход {n}. Дальше теории нет.',
+    startHint:
+      'Сделай первый ход на доске или выбери дебют из списка. У каждой ветви есть название и код: дебют будет уточняться на глазах.',
     unlisted: 'Этой позиции нет в каталоге. Сделай известный ход или выбери дебют.',
     continuations: 'Теоретические продолжения',
     searchOpening: 'Найти дебют или код ECO…',
+    searchAria: 'Найти дебют',
     searchTitle: 'Найти дебют',
+    searchHint:
+      'Введи название (сицилианская, французская, ферзевый гамбит) или выбери том ECO выше.',
+    datasetNote: 'Набор данных {source}, общественное достояние (CC0).',
     bandBeginner: 'Начинающий',
     bandClub: 'Клуб',
     bandStrong: 'Сильные',
     whatIsPlayed: 'Что здесь играют',
+    coverageBefore: 'Статистика охватывает первые ходы:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Дальше каждая позиция слишком редка, чтобы процент что-то значил.',
+    tooRare:
+      'Меньше сорока партий этого уровня из этой позиции: слишком мало для честного вывода. Это уже нехоженые тропы.',
+    footer:
+      'Партий: {parties} · ход {coup} из {total} охваченных · второй процент показывает результат стороны, чей ход, ничья считается за пол-очка.',
     masterGames: 'Партии мастеров',
   },
 
@@ -1980,6 +2017,7 @@ export const ru: Traduction = {
     ratedSuffix: ' · рейтинговая',
     join: 'Войти',
     deleteGame: 'Удалить эту партию',
+    expired: 'истекло',
     expiresIn: 'истекает через {temps}',
     online: 'В сети',
     offline: 'Не в сети',
@@ -2012,6 +2050,9 @@ export const ru: Traduction = {
     title: 'Профиль',
     rating: 'Рейтинг',
     eloAndPeak: 'Эло {elo} · максимум {record}',
+    winsShort: '{n} В',
+    drawsShort: '{n} Н',
+    lossesShort: '{n} П',
     provisional: 'предварительный',
     gamesPlayed: 'партий',
     winRate: 'Победы',
@@ -2258,6 +2299,7 @@ export const ru: Traduction = {
     neuralUnavailable: 'Естественный голос недоступен, говорит голос устройства.',
     language: 'Язык',
     languageHint: 'Язык интерфейса. Уроки и объяснения остаются на французском или английском.',
+    languageGroupLabel: 'Язык интерфейса',
     languageCoverage:
       'Французский и английский готовы полностью. В других языках недостающее показано по-английски.',
     account: 'Аккаунт',
@@ -2340,6 +2382,7 @@ export const ru: Traduction = {
     seeTheMap: 'Открыть карту',
     hello: 'Привет, {pseudo}',
     startCareer: 'Начать карьеру',
+    reviewPath: 'Посмотреть пройденный путь',
     start: 'Начать',
     analyseAGame: 'Разобрать партию',
   },
@@ -2376,6 +2419,7 @@ export const ru: Traduction = {
     daysOne: '{n} дн.',
     alsoForYou: 'Ещё для тебя',
     reviewLastGame: 'Разобрать последнюю партию',
+    reviewLastGameAgainst: 'Пересмотреть партию против {adversaire}',
   },
 
   daily: {
@@ -2588,6 +2632,11 @@ export const ru: Traduction = {
     revisionWatch: 'Смотри: этот ход делается сам.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Приложение',
+    appendixInline: 'приложение',
+  },
+
   lessonExtra: {
     theMoveWas: 'Правильный ход — {coup}. Сделай его, чтобы продолжить.',
     showMe: 'Покажи мне',
@@ -2662,6 +2711,7 @@ export const ru: Traduction = {
     abandon: 'Покинуть турнир',
     playThisGame: 'Сыграть эту партию',
     results: 'Результаты',
+    simulatedTitle: 'Результат определён жребием по разнице рейтингов; партия не игралась.',
     simulated: 'смоделирована',
   },
 
@@ -2743,6 +2793,8 @@ export const ru: Traduction = {
     registered: 'Запись принята. Арена начнётся в назначенное время.',
     takeABreak: 'Сделать перерыв',
     paused: 'Пауза. Очки сохраняются.',
+    scoring:
+      'Два очка за победу, одно за ничью. Со второй победы подряд очки удваиваются: арену можно выиграть до самого конца.',
   },
 
   watch: {
@@ -2777,13 +2829,31 @@ export const ru: Traduction = {
     readOnly: '. Только просмотр: ходить за другого нельзя.',
   },
 
+  entetes: {
+    tournois: 'Против компьютера, прямо сейчас, или на арене с теми, кто в сети.',
+  },
+
   tools: {
+    clockBlurb:
+      'Двое часов, добавка, каждый касается своей стороны после хода. С электронной доской часы сами записывают партию.',
+    eloBlurb:
+      'Рейтинг, коэффициент K, партии: что турнир приносит или отнимает, и твой перформанс. По формуле ФИДЕ.',
     drawTitle: 'Жеребьёвка',
+    drawBlurb: 'У кого белые, кто с кем играет, в каком порядке. Жеребьёвка на виду у всех.',
     arbiterTitle: 'Памятка судьи',
+    arbiterBlurb:
+      'Тронутая фигура, невозможный ход, флажок, требование ничьей: что говорят правила ФИДЕ, на одной странице.',
+    intro: 'Полезное вокруг доски: в помощь партии настоящими фигурами, лицом к лицу.',
   },
 
   community: {
     title: 'Сообщество',
+    leaderboardBlurb:
+      'Кто здесь играет и на каком уровне. У каждого контроля свой рейтинг, задачи считаются отдельно.',
+    statsBlurb:
+      'Что партии говорят о твоей игре: самый неудачный дебют, подходящий контроль, час, когда игра не идёт.',
+    intro:
+      'Другие игроки и всё, что вас связывает: сравнить себя, найти друг друга и посмотреть, что партии говорят о твоей игре.',
   },
 
   misc: {
@@ -2795,6 +2865,7 @@ export const ru: Traduction = {
     glossaryNotOurWord:
       'Слово «{mot}» здесь не используется. То, что ты ищешь, называется {termes}.',
     glossaryNoMatch: 'Нет терминов по запросу «{mot}».',
+    loading3d: 'Загрузка 3D…',
     exitFullscreen: 'Выйти из полноэкранного режима',
     fullscreen: 'На весь экран',
     dailyQuest: 'Задание дня',
@@ -2833,16 +2904,20 @@ export const ru: Traduction = {
     undetailed: 'без подробностей',
     footer:
       'Le Coup Parfait — свободная программа по лицензии AGPL-3.0. Без рекламы, без слежки, без продажи данных.',
+    wholeSection: 'весь раздел крупно',
   },
 
   quests: {
     left: 'На сегодня осталось заданий: {n}.',
     leftOne: 'На сегодня осталось {n} задание.',
+    doneToast: 'Очки: +{xp}',
+    doneToastStreak: 'Очки: +{xp} · серия: {jours}',
     daily: 'Решить задачу дня',
     dailyAction: 'Найти ход',
     play: 'Сыграть партию',
     win: 'Выиграть партию',
     threePuzzles: 'Решить 3 задачи подряд',
+    threePuzzlesDetail: 'три решены за день',
     solvePuzzles: 'Решать задачи',
   },
 
@@ -2852,6 +2927,7 @@ export const ru: Traduction = {
     lastMoveSecondsAgo: 'последний ход {n} с назад',
     lastMoveMinutesAgo: 'последний ход {n} мин назад',
     readMore: 'Читать дальше',
+    wholeSection: 'весь раздел крупно',
     installTitle: 'Установить Le Coup Parfait',
     installIos:
       'Нажми «Поделиться», затем «На экран „Домой“». Это также включает уведомления на iPhone.',
@@ -3002,9 +3078,47 @@ export const ru: Traduction = {
 
   niveaux: {
     debutant: 'Начинающий',
+    apprenti: 'Ученик',
     club: 'Клуб',
     confirme: 'Опытный',
     fort: 'Сильные',
+    expert: 'Эксперт',
+  },
+
+  rangs: {
+    poulain: 'Жеребёнок',
+    cavale: 'Скакун',
+    eclaireur: 'Разведчик',
+    francTireur: 'Вольный стрелок',
+    stratege: 'Стратег',
+    maitre: 'Мастер Скакуна',
+  },
+
+  axes: {
+    capture: {
+      attire: 'брать материал',
+      repousse: 'упускать взятия',
+    },
+    check: {
+      attire: 'давать шах',
+      repousse: 'избегать шахов',
+    },
+    pawnPush: {
+      attire: 'двигать пешки',
+      repousse: 'держать пешки на месте',
+    },
+    development: {
+      attire: 'выводить фигуры',
+      repousse: 'пренебрегать развитием',
+    },
+    sacrifice: {
+      attire: 'жертвовать материал',
+      repousse: 'отказываться от любых жертв',
+    },
+    quiet: {
+      attire: 'делать тихие ходы',
+      repousse: 'никогда не играть спокойно',
+    },
   },
 
   arbitrage: {
@@ -3097,31 +3211,48 @@ export const ru: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} вызывает тебя на партию',
+    unrecognisedFormat: 'Формат не распознан',
     paste: 'Вставить',
     asImage: 'Картинка',
     flip: 'Перевернуть',
     clear: 'Очистить',
     remove: 'Убрать',
+    toMove: 'Ход',
+    beforeEachMove: 'Перед каждым ходом',
+    except: 'Кроме',
+    syllabus: 'Программа',
     refresh: 'Обновить',
     chapter: 'Глава',
     undo: 'Отменить',
     options: 'Параметры',
     seeMyTier: 'Моя ступень',
+    whichGames: 'Какие партии показывать',
     watch: 'Смотреть',
     back: 'Назад',
     startPosition: 'Начальная позиция',
+    aNameAndPassword: 'имя пользователя и пароль',
+    freeNoEmail: 'бесплатно, без обязательной почты',
+    playArrow: 'Играть →',
     nextMove: 'Следующий ход',
     toEnd: 'Конец',
     capturedPieces: 'Взятые фигуры',
     send: 'Отправить',
     goDeeper: 'Подробнее',
+    service: 'Сервис',
     load: 'Загрузить',
+    mainNav: 'Основная навигация',
     sections: 'Разделы',
     needsAccount: 'нужен аккаунт',
+    quickNav: 'Быстрая навигация',
+    secondaryLinks: 'Дополнительные ссылки',
+    erase: 'Очистить',
     invitation: 'Приглашение',
+    notification: 'Уведомление',
     giveUp: 'Сдаться',
     reset: 'Сбросить',
     analyse: 'Анализ',
+    goPlay: 'Идти играть',
+    deadLinkShort: 'Ссылка не работает',
     newRecord: 'Новый рекорд!',
     show: 'Показать',
     hide: 'Скрыть',
@@ -3134,6 +3265,14 @@ export const ru: Traduction = {
     doorComputer: 'Сыграть с компьютером',
     createAccount: 'Создать аккаунт',
     community: 'Сообщество',
+    communityIntro:
+      'Другие игроки и всё, что вас связывает: сравнить себя, найти друг друга и посмотреть, что партии говорят о твоей игре.',
+    leaderboardBlurb:
+      'Кто здесь играет и на каком уровне. У каждого контроля свой рейтинг, задачи считаются отдельно.',
+    friendsBlurb:
+      'Твоя адресная книга: кто в сети, кто бросил вызов, и ссылка-приглашение для тех, у кого ещё нет аккаунта.',
+    statsBlurb:
+      'Что партии говорят о твоей игре: самый неудачный дебют, подходящий контроль, час, когда игра не идёт.',
     serverDown: 'Сервер недоступен.',
     changeAvatar: 'Сменить аватар',
     pickAvatar: 'Выбрать аватар',
@@ -3146,10 +3285,18 @@ export const ru: Traduction = {
     replayAnswer: 'Прослушать ответ ещё раз',
     askPlaceholder: 'Задай вопрос…',
     askAboutPosition: 'Задай вопрос об этой позиции',
+    driverChessnutUsb: 'Chessnut по кабелю',
+    driverChessnutUsbModels: 'Air, Air+, Pro (экспериментально)',
+    driverMillenniumUsb: 'Millennium по кабелю',
+    driverMillenniumUsbModels: 'ChessLink по USB',
+    driverPegasusModels: 'определение присутствия, со светодиодами',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (без светодиодов)',
     noBluetooth: 'Этот браузер не поддерживает Bluetooth.',
     noHid: 'Этот браузер не поддерживает WebHID.',
     noSerial: 'Этот браузер не поддерживает Web Serial.',
+    noStreams: 'Последовательный порт не даёт ни чтения, ни записи.',
     connectFailed: 'Не удалось подключиться.',
+    gattFailed: 'Ошибка соединения GATT.',
     noCardChosen: 'Доска не выбрана.',
     cardDisconnected: 'Доска отключена.',
     cardDisconnectedWhy: 'Доска отключена: {raison}',
@@ -3183,6 +3330,8 @@ export const ru: Traduction = {
     rowNext: 'Дальше по ряду',
     maiaDown: 'Maia недоступна.',
     engineCouldntPlay: 'Движок не смог сделать ход. Попробуй ещё раз или обнови страницу.',
+    unreadableResponse: 'Нечитаемый ответ провайдера.',
+    noStream: 'Провайдер не вернул поток данных.',
     evalOverTime: 'Как менялась оценка по ходу партии',
     previousMove: 'Предыдущий ход',
     seeYouSoon: 'До скорого!',
@@ -3198,6 +3347,13 @@ export const ru: Traduction = {
     ratingCurveAria:
       'Рейтинг {categorie}: {depart} в начале, {arrivee} сегодня, партий: {parties}.',
     askEngineConfirm: 'Спросить у движка лучший ход?\n\nСоперник увидит сообщение в чате партии.',
+  },
+
+  announce: {
+    fromTeam: 'Слово от команды',
+    forYou: 'Сообщение для тебя',
+    signed: 'от {auteur}',
+    dismiss: 'Закрыть сообщение',
   },
 
   admin: {
@@ -3232,9 +3388,47 @@ export const ru: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Шахматы',
+    avatarChessHint: 'Фигуры игры, чтобы остаться в теме.',
+    avatarAnimals: 'Животные',
+    avatarAnimalsHint: 'Узнаются лучше всего в мелком размере.',
+    avatarCreatures: 'Существа',
+    avatarCreaturesHint: 'Для тех, кому ближе воображаемое.',
+    avatarNature: 'Природа',
+    avatarNatureHint: 'Просто, понятно, без претензий.',
+    avatarObjects: 'Предметы',
+    avatarObjectsHint: 'Немного характера, без талисмана.',
     checkmate: 'Мат',
+    gains: 'Выигрывает очков: {n}',
+    gainsOne: 'Выигрывает {n} очко',
+    loses: 'Теряет очков: {n}',
+    losesOne: 'Теряет {n} очко',
     evenTrade: 'Равный размен',
     safeSquare: 'Безопасное поле',
+    withCheck: ' · шах',
+    defaultVoice: 'голос по умолчанию',
+    systemDefaultVoice: 'системный голос по умолчанию',
+    neuralDown: 'Сервер нейронного голоса не отвечает.',
+    engineSlow: 'Движок слишком долго запускается.',
+    engineStopped: 'Движок остановлен',
+    engineNotStarted: 'Движок не запущен',
+    analysisCancelled: 'Анализ отменён',
+    positionRejected: 'Недопустимая позиция: движок не может её разобрать.',
+    iaUnreadable: 'Нечитаемый ответ провайдера.',
+    iaNoStream: 'Провайдер не вернул поток данных.',
+    loading3d: 'Загрузка 3D…',
+    iaModelUnavailable: 'Эта модель недоступна для твоего ключа. Выбери другую из списка.',
+    iaKeyRefused: 'Ключ отклонён. Проверь его в настройках.',
+    iaOutOfCredit: 'Кредит у этого провайдера исчерпан.',
+    iaNoSuchModel: 'У этого провайдера нет такой модели. Выбери другую.',
+    iaTooMany: 'Слишком много запросов подряд. Подожди несколько секунд.',
+    iaUnreachable:
+      'Сервис недоступен. Если он работает на твоём компьютере, разреши ему отвечать веб-страницам (переменная OLLAMA_ORIGINS для Ollama).',
+    iaTimeout: 'Провайдер слишком долго отвечал.',
+    iaPickModel: 'Сначала выбери модель.',
+    iaEnterKey: 'Сначала введи ключ.',
+    iaServerError: 'У провайдера неполадки (ошибка {code}). Попробуй чуть позже.',
+    iaNoProvider: 'Провайдер не настроен.',
   },
 
   common: {
@@ -3242,6 +3436,8 @@ export const ru: Traduction = {
     moveNumber: 'Ход {n}',
     moveNumberLower: 'ход {n}',
     by: 'автор: {nom}',
+    evaluation: 'Оценка: {valeur}',
+    gamesShort: '{n} п.',
     white: 'Белые',
     black: 'Чёрные',
     bullet: 'Пуля',

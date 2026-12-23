@@ -603,15 +603,19 @@ export const ja: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service}のユーザー名',
+    usernameOn: '{service} のユーザー名',
     vsComputer: 'コンピューターと対局',
+    local: '1つの画面で2人',
     vsSomeone: '誰かと対局',
     won: '勝ち',
     lost: '負け',
     title: 'あなたの対局',
+    hint: 'ここで指した対局です。クリックすると読み込まれ、あとは解析を始めるだけです。',
     collapse: '一覧をたたむ',
     versus: '相手：{nom}',
     someOpponent: '不明',
     level: '・レベル{n}',
+    showOthers: 'ほかの{n}局を表示',
   },
 
   moveReport: {
@@ -713,6 +717,7 @@ export const ja: Traduction = {
     firstMove: '最初の手（Home）',
     previousArrow: '前の手（左矢印）',
     nextArrow: '次の手（右矢印）',
+    lastMove: '最後の手（End）',
   },
 
   gate: {
@@ -918,6 +923,7 @@ export const ja: Traduction = {
       rewindMate: 'メイトの前に戻る',
       rewindMateHint:
         '負けは負けのままです。終わりを指し直し、何ができたか見てみましょう。「戻す」でさらに前へ戻れます。',
+      pgnEvent: 'Le Coup Parfait の対局',
       seanceTheme: '今回のテーマ',
       seanceNever:
         'この対局ではテーマが一度も現れませんでした。よくあることです。同じ練習を別の対局でどうぞ。',
@@ -1825,6 +1831,18 @@ export const ja: Traduction = {
     otherQuests: 'ほかの{n}個のクエストを見る',
   },
 
+  stakes: {
+    listenStakes: '要点を聴く：{nom}',
+    forWhite: '白向け',
+    forBlack: '黒向け',
+    whitePlan: '白のプラン',
+    blackPlan: '黒のプラン',
+    structure: '形',
+    trap: '罠',
+    guidedLesson: 'ガイド付きレッスン',
+    seeOnBoard: '盤で見る',
+  },
+
   errors: {
     somethingWrong: '問題が発生しました',
     somethingWrongHint:
@@ -1854,12 +1872,16 @@ export const ja: Traduction = {
     none: 'アリーナはありません',
     noneSignedIn: '作ってみましょう。5分後に始まるので、ほかの人も間に合います。',
     noneSignedOut: '作るにはログインしてください。',
+    footer:
+      'アリーナは人が多いほど楽しいもの。3人では待合室と変わりません。始める前に友だちに声をかけましょう。',
   },
 
   openings: {
+    englishName: '英語名：{nom}',
     movesCount: '{n} 手',
     movesCountOne: '{n} 手',
     gamesCount: '{n}局',
+    moveGames: '{coup}：{n}局',
     title: 'オープニング',
     subtitle: '収録3810。説明つきで、その場で指せます。',
     explorer: 'エクスプローラー',
@@ -1876,14 +1898,29 @@ export const ja: Traduction = {
     bothColoursAfter:
       '— 研究用の盤なので、相手は応じません。一手ずつ進めて、それぞれの枝の行き先を見ましょう。',
     stakesLink: 'クラブでよく指される{n}のオープニングの要点',
+    exactlyListed: 'この局面はそのまま登録されています。',
+    lastKnown: '最後に登録のある局面は{n}手目。定跡を外れました。',
+    startHint:
+      '盤上で最初の一手を指すか、一覧からオープニングを選んでください。どの枝にも名前とコードがあり、オープニングがはっきりしていくのが見えます。',
     unlisted: 'この局面は登録されていません。知られた手を指すか、オープニングを選んでください。',
     continuations: '定跡の続き',
     searchOpening: 'オープニングまたはECOコードを検索…',
+    searchAria: 'オープニングを検索',
     searchTitle: 'オープニングを検索',
+    searchHint:
+      '名前（シシリアン、フレンチ、クイーンズギャンビット）を入力するか、上でECOの巻を選んでください。',
+    datasetNote: 'データセット {source}、パブリックドメイン（CC0）。',
     bandBeginner: '入門',
     bandClub: 'クラブ',
     bandStrong: '強豪',
     whatIsPlayed: 'ここで指される手',
+    coverageBefore: '統計の対象は最初の',
+    coverageStrong: '{n}手',
+    coverageAfter: 'です。それ以降は局面がまれになりすぎ、割合に意味がなくなります。',
+    tooRare:
+      'このレベルでこの局面からの対局は40局未満。確かなことを言うには少なすぎます。もう踏みならされた道の外です。',
+    footer:
+      '{parties}局 · 対象{total}手のうち{coup}手目 · 2つ目の割合は手番側の得点率で、引き分けは0.5点。',
     masterGames: 'マスターの対局',
   },
 
@@ -1963,6 +2000,7 @@ export const ja: Traduction = {
     ratedSuffix: ' · レート戦',
     join: '参加',
     deleteGame: 'この対局を削除',
+    expired: '期限切れ',
     expiresIn: 'あと{temps}で期限切れ',
     online: 'オンライン',
     offline: 'オフライン',
@@ -1995,6 +2033,9 @@ export const ja: Traduction = {
     title: 'プロフィール',
     rating: 'レーティング',
     eloAndPeak: 'レート{elo}・最高{record}',
+    winsShort: '{n}勝',
+    drawsShort: '{n}分',
+    lossesShort: '{n}敗',
     provisional: '暫定',
     gamesPlayed: '対局',
     winRate: '勝ち',
@@ -2239,6 +2280,7 @@ export const ja: Traduction = {
     neuralUnavailable: '自然な音声が使えないため、端末の音声で読んでいます。',
     language: '言語',
     languageHint: '画面の言語です。レッスンと解説はフランス語か英語のままです。',
+    languageGroupLabel: '表示言語',
     languageCoverage: 'フランス語と英語は完全です。ほかの言語では、未訳の部分が英語で出ます。',
     account: 'アカウント',
     reset: '初期設定に戻す',
@@ -2320,6 +2362,7 @@ export const ja: Traduction = {
     seeTheMap: 'マップを見る',
     hello: 'こんにちは、{pseudo}さん',
     startCareer: 'キャリアを始める',
+    reviewPath: '歩んだ道を見直す',
     start: '始める',
     analyseAGame: '対局を解析する',
   },
@@ -2355,6 +2398,7 @@ export const ja: Traduction = {
     daysOne: '{n}日',
     alsoForYou: 'こちらもおすすめ',
     reviewLastGame: '最後の対局を振り返る',
+    reviewLastGameAgainst: '{adversaire} との対局を見直す',
   },
 
   daily: {
@@ -2570,6 +2614,11 @@ export const ja: Traduction = {
     revisionWatch: '見ていてください。この手は自動で進みます。',
   },
 
+  lessonNew: {
+    appendixHeading: '付録',
+    appendixInline: '付録',
+  },
+
   lessonExtra: {
     theMoveWas: '正解は {coup}。続けるにはその手を指してください。',
     showMe: '見せて',
@@ -2643,6 +2692,7 @@ export const ja: Traduction = {
     abandon: 'このトーナメントをやめる',
     playThisGame: 'この対局を指す',
     results: '結果',
+    simulatedTitle: '結果はレーティング差による抽選で決めました。対局は行われていません。',
     simulated: 'シミュレーション',
   },
 
@@ -2724,6 +2774,8 @@ export const ja: Traduction = {
     registered: '登録しました。予定の時刻に始まります。',
     takeABreak: '休憩する',
     paused: '休憩中。ポイントは残ります。',
+    scoring:
+      '勝ちは2点、引き分けは1点。2連勝目からは点が2倍。だから最後まで優勝のチャンスがあります。',
   },
 
   watch: {
@@ -2757,13 +2809,29 @@ export const ja: Traduction = {
     readOnly: '。観戦のみ：代わりに指すことはできません。',
   },
 
+  entetes: {
+    tournois: '今すぐコンピューターと。または、オンラインの人たちとアリーナで。',
+  },
+
   tools: {
+    clockBlurb: '2つの時計と加算時間。指したら自分の側をタップ。電子盤につなぐと棋譜も記録します。',
+    eloBlurb:
+      'レーティング、K係数、対局結果から、大会での増減とパフォーマンスを計算。FIDEの計算式です。',
     drawTitle: '抽選',
+    drawBlurb: '誰が白か、誰と誰が、どの順で指すか。みんなに見える抽選です。',
     arbiterTitle: '審判メモ',
+    arbiterBlurb: '触った駒、反則手、時間切れ、引き分けの申し出。FIDE規則の内容を1ページに。',
+    intro: '盤のまわりで役立つもの。本物の駒で、誰かと向かい合う対局のおともに。',
   },
 
   community: {
     title: 'コミュニティ',
+    leaderboardBlurb:
+      '誰がどのくらいの強さで指しているか。持ち時間ごとに順位があり、パズルは別に数えます。',
+    statsBlurb:
+      '対局が語るあなたの指し方。成績の悪いオープニング、合っている持ち時間、調子の悪い時間帯。',
+    intro:
+      'ほかのプレイヤーと、一緒にすること。比べたり、再会したり、対局があなたの指し方について語ることを見たり。',
   },
 
   misc: {
@@ -2774,6 +2842,7 @@ export const ja: Traduction = {
     alsoIn: '「{rubrique}」の他のページ',
     glossaryNotOurWord: 'ここでは「{mot}」という言葉は使いません。お探しの用語は{termes}です。',
     glossaryNoMatch: '「{mot}」に一致する用語はありません。',
+    loading3d: '3Dを読み込み中…',
     exitFullscreen: '全画面を終了',
     fullscreen: '全画面',
     dailyQuest: '今日のクエスト',
@@ -2812,16 +2881,20 @@ export const ja: Traduction = {
     undetailed: '内訳なし',
     footer:
       'Le Coup Parfait：AGPL-3.0 ライセンスのフリーソフトウェア。広告なし、追跡なし、データ販売なし。',
+    wholeSection: 'セクション全体を大きく表示',
   },
 
   quests: {
     left: '今日はあと {n} 件です。',
     leftOne: '今日はあと {n} 件です。',
+    doneToast: '+{xp} ポイント',
+    doneToastStreak: '+{xp} ポイント · 連続：{jours}',
     daily: '今日のチャレンジを解く',
     dailyAction: '手を探す',
     play: '対局する',
     win: '対局に勝つ',
     threePuzzles: '3問連続で解く',
+    threePuzzlesDetail: '1日に3問正解',
     solvePuzzles: '問題を解く',
   },
 
@@ -2831,6 +2904,7 @@ export const ja: Traduction = {
     lastMoveSecondsAgo: '最後の手は{n}秒前',
     lastMoveMinutesAgo: '最後の手は{n}分前',
     readMore: '続きを読む',
+    wholeSection: 'セクション全体を大きく表示',
     installTitle: 'Le Coup Parfaitをインストール',
     installIos:
       '共有ボタンをタップし、「ホーム画面に追加」を選びます。iPhone ではこれで通知も使えるようになります。',
@@ -2980,9 +3054,47 @@ export const ja: Traduction = {
 
   niveaux: {
     debutant: '入門',
+    apprenti: '見習い',
     club: 'クラブ',
     confirme: '上級',
     fort: '強豪',
+    expert: 'エキスパート',
+  },
+
+  rangs: {
+    poulain: '子馬',
+    cavale: '駿馬',
+    eclaireur: '斥候',
+    francTireur: '狙撃手',
+    stratege: '戦略家',
+    maitre: '駿馬の達人',
+  },
+
+  axes: {
+    capture: {
+      attire: '駒を取ること',
+      repousse: '取れる駒を見送ること',
+    },
+    check: {
+      attire: 'チェックをかけること',
+      repousse: 'チェックを避けること',
+    },
+    pawnPush: {
+      attire: 'ポーンを進めること',
+      repousse: 'ポーンを動かさないこと',
+    },
+    development: {
+      attire: '駒を展開すること',
+      repousse: '展開をおろそかにすること',
+    },
+    sacrifice: {
+      attire: '駒を捨てること',
+      repousse: '捨て駒をすべて断ること',
+    },
+    quiet: {
+      attire: '静かな手を指すこと',
+      repousse: '決して静かにしないこと',
+    },
   },
 
   arbitrage: {
@@ -3075,31 +3187,48 @@ export const ja: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo}さんから挑戦です',
+    unrecognisedFormat: '形式を認識できません',
     paste: '貼り付け',
     asImage: '画像',
     flip: '反転',
     clear: '空にする',
     remove: '削除',
+    toMove: '手番',
+    beforeEachMove: '毎回指す前に',
+    except: '例外：',
+    syllabus: 'カリキュラム',
     refresh: '更新',
     chapter: '章',
     undo: '元に戻す',
     options: 'オプション',
     seeMyTier: '自分の段階を見る',
+    whichGames: '表示する対局',
     watch: '観戦',
     back: '戻る',
     startPosition: '初期局面',
+    aNameAndPassword: 'ユーザー名とパスワード',
+    freeNoEmail: '無料、メール不要',
+    playArrow: 'プレイ →',
     nextMove: '次の手',
     toEnd: '最後',
     capturedPieces: '取った駒',
     send: '送信',
     goDeeper: 'もっと詳しく',
+    service: 'サービス',
     load: '読み込む',
+    mainNav: 'メインナビゲーション',
     sections: 'セクション',
     needsAccount: 'アカウントが必要',
+    quickNav: 'クイックナビゲーション',
+    secondaryLinks: 'その他のリンク',
+    erase: '消去',
     invitation: '招待',
+    notification: '通知',
     giveUp: 'あきらめる',
     reset: 'リセット',
     analyse: '解析',
+    goPlay: '対局へ',
+    deadLinkShort: '使えないリンク',
     newRecord: '新記録！',
     show: '表示',
     hide: '隠す',
@@ -3112,6 +3241,14 @@ export const ja: Traduction = {
     doorComputer: 'コンピューターと対戦',
     createAccount: 'アカウントを作成',
     community: 'コミュニティ',
+    communityIntro:
+      'ほかのプレイヤーと、一緒にすること。比べたり、再会したり、対局があなたの指し方について語ることを見たり。',
+    leaderboardBlurb:
+      '誰がどのくらいの強さで指しているか。持ち時間ごとに順位があり、パズルは別に数えます。',
+    friendsBlurb:
+      'あなたのアドレス帳。オンラインの人、挑戦してきた人、まだアカウントのない人に送る招待リンク。',
+    statsBlurb:
+      '対局が語るあなたの指し方。成績の悪いオープニング、合っている持ち時間、調子の悪い時間帯。',
     serverDown: 'サーバーに接続できません。',
     changeAvatar: 'アバターを変更',
     pickAvatar: 'アバターを選ぶ',
@@ -3124,10 +3261,18 @@ export const ja: Traduction = {
     replayAnswer: '回答をもう一度聞く',
     askPlaceholder: '質問を入力…',
     askAboutPosition: 'この局面について質問する',
+    driverChessnutUsb: 'Chessnut（ケーブル接続）',
+    driverChessnutUsbModels: 'Air, Air+, Pro（試験的）',
+    driverMillenniumUsb: 'Millennium（ケーブル接続）',
+    driverMillenniumUsbModels: 'ChessLink（USB接続）',
+    driverPegasusModels: '駒の有無を検知、LED付き',
+    driverDgtModels: 'e-Board, Smart Board, USB-C（LEDなし）',
     noBluetooth: 'このブラウザーは Bluetooth に対応していません。',
     noHid: 'このブラウザーは WebHID に対応していません。',
     noSerial: 'このブラウザーは Web Serial に対応していません。',
+    noStreams: 'シリアルポートで読み書きができません。',
     connectFailed: '接続できません。',
+    gattFailed: 'GATT接続に失敗しました。',
     noCardChosen: '盤が選ばれていません。',
     cardDisconnected: '盤の接続が切れました。',
     cardDisconnectedWhy: '盤の接続が切れました：{raison}',
@@ -3162,6 +3307,8 @@ export const ja: Traduction = {
     maiaDown: 'Maia に接続できません。',
     engineCouldntPlay:
       'エンジンが指せませんでした。もう一度試すか、ページを再読み込みしてください。',
+    unreadableResponse: '提供元の応答を読み取れません。',
+    noStream: '提供元からストリームが返りませんでした。',
     evalOverTime: '対局中の評価の推移',
     previousMove: '前の手',
     seeYouSoon: 'またね！',
@@ -3176,6 +3323,13 @@ export const ja: Traduction = {
     today: '今日、',
     ratingCurveAria: '{categorie}レーティング：開始時 {depart}、現在 {arrivee}、{parties}局。',
     askEngineConfirm: 'エンジンに最善手を尋ねますか？\n\n相手には対局チャットで通知されます。',
+  },
+
+  announce: {
+    fromTeam: 'チームからひとこと',
+    forYou: 'あなたへのメッセージ',
+    signed: '{auteur} より',
+    dismiss: 'このメッセージを閉じる',
   },
 
   admin: {
@@ -3210,9 +3364,49 @@ export const ja: Traduction = {
   },
 
   parts: {
+    avatarChess: 'チェス',
+    avatarChessHint: 'ゲームの駒。テーマに合わせて。',
+    avatarAnimals: '動物',
+    avatarAnimalsHint: '小さくしても一番見分けやすい。',
+    avatarCreatures: '空想の生き物',
+    avatarCreaturesHint: '空想が好きな方に。',
+    avatarNature: '自然',
+    avatarNatureHint: 'シンプルで見やすく、控えめ。',
+    avatarObjects: 'もの',
+    avatarObjectsHint: 'マスコットではない、ちょっとした個性。',
     checkmate: 'チェックメイト',
+    gains: '{n}点の得',
+    gainsOne: '{n}点の得',
+    loses: '{n}点の損',
+    losesOne: '{n}点の損',
     evenTrade: '対等な交換',
     safeSquare: '安全なマス',
+    withCheck: ' · チェック',
+    defaultVoice: '標準の音声',
+    systemDefaultVoice: 'システム標準の音声',
+    neuralDown: 'ニューラル音声サーバーが応答しません。',
+    engineSlow: 'エンジンの起動に時間がかかりすぎています。',
+    engineStopped: 'エンジン停止',
+    engineNotStarted: 'エンジン未起動',
+    analysisCancelled: '解析を中止しました',
+    positionRejected: '無効な局面です。エンジンで解析できません。',
+    iaUnreadable: '提供元の応答を読み取れません。',
+    iaNoStream: '提供元からストリームが返りませんでした。',
+    loading3d: '3Dを読み込み中…',
+    iaModelUnavailable:
+      'このモデルはお使いのキーでは利用できません。一覧から別のものを選んでください。',
+    iaKeyRefused: 'キーが拒否されました。設定で確認してください。',
+    iaOutOfCredit: 'この提供元の利用枠を使い切りました。',
+    iaNoSuchModel: 'このモデルは提供元にありません。別のものを選んでください。',
+    iaTooMany: 'リクエストが続きすぎています。数秒お待ちください。',
+    iaUnreachable:
+      'サービスに接続できません。お使いのコンピューターで動かしている場合は、ウェブページへの応答を許可してください（Ollama では OLLAMA_ORIGINS 変数）。',
+    iaTimeout: '提供元の応答に時間がかかりすぎました。',
+    iaPickModel: '先にモデルを選んでください。',
+    iaEnterKey: '先にキーを入力してください。',
+    iaServerError:
+      '提供元で問題が起きています（エラー {code}）。少ししてからもう一度お試しください。',
+    iaNoProvider: '提供元が設定されていません。',
   },
 
   common: {
@@ -3220,6 +3414,8 @@ export const ja: Traduction = {
     moveNumber: '{n} 手目',
     moveNumberLower: '{n} 手目',
     by: '作成：{nom}',
+    evaluation: '評価値：{valeur}',
+    gamesShort: '{n}局',
     white: '白',
     black: '黒',
     bullet: 'ブレット',

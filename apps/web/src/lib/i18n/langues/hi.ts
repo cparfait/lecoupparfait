@@ -593,15 +593,19 @@ export const hi: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service} पर आपका यूज़रनेम',
+    usernameOn: '{service} यूज़रनेम',
     vsComputer: 'कंप्यूटर के ख़िलाफ़',
+    local: 'एक ही स्क्रीन पर दो',
     vsSomeone: 'किसी के ख़िलाफ़',
     won: 'जीत',
     lost: 'हार',
     title: 'आपकी बाज़ियाँ',
+    hint: 'यहाँ खेली गई बाज़ियाँ। एक क्लिक से लोड होती है, बस विश्लेषण शुरू करना बाक़ी।',
     collapse: 'सूची समेटें',
     versus: 'प्रतिद्वंद्वी: {nom}',
     someOpponent: 'अज्ञात',
     level: '· स्तर {n}',
+    showOthers: 'बाक़ी {n} बाज़ियाँ दिखाएँ',
   },
 
   moveReport: {
@@ -703,6 +707,7 @@ export const hi: Traduction = {
     firstMove: 'पहली चाल (Home)',
     previousArrow: 'पिछली चाल (बायाँ तीर)',
     nextArrow: 'अगली चाल (दायाँ तीर)',
+    lastMove: 'आख़िरी चाल (End)',
   },
 
   gate: {
@@ -901,6 +906,7 @@ export const hi: Traduction = {
       rewindMate: 'मात से पहले लौटें',
       rewindMateHint:
         'हार फिर भी गिनी जाएगी। अंत दोबारा खेलकर देखें कि क्या हो सकता था। “वापस लें” और पीछे जाता है।',
+      pgnEvent: 'Le Coup Parfait बाज़ी',
       seanceTheme: 'सत्र का विषय',
       seanceNever: 'इस बाज़ी में विषय नहीं आया। ऐसा होता है: वही सत्र दूसरी बाज़ी में आज़माएँ।',
       seanceFor: 'आपके पक्ष में',
@@ -1800,6 +1806,18 @@ export const hi: Traduction = {
     otherQuests: 'बाक़ी {n} मिशन देखें',
   },
 
+  stakes: {
+    listenStakes: 'मुख्य बात सुनें: {nom}',
+    forWhite: 'सफ़ेद के लिए',
+    forBlack: 'काले के लिए',
+    whitePlan: 'सफ़ेद की योजना',
+    blackPlan: 'काले की योजना',
+    structure: 'संरचना',
+    trap: 'जाल',
+    guidedLesson: 'निर्देशित पाठ',
+    seeOnBoard: 'बिसात पर देखें',
+  },
+
   errors: {
     somethingWrong: 'कुछ गड़बड़ हो गई',
     somethingWrongHint:
@@ -1828,12 +1846,15 @@ export const hi: Traduction = {
     none: 'कोई अखाड़ा नहीं',
     noneSignedIn: 'एक बनाएँ: पाँच मिनट में शुरू होगा, बाकी लोग आ सकेंगे।',
     noneSignedOut: 'बनाने के लिए साइन इन करें।',
+    footer: 'अखाड़ा भीड़ में ही जमता है: तीन खिलाड़ियों के साथ वह प्रतीक्षालय है। शुरू करने से पहले दोस्तों को बताएँ।',
   },
 
   openings: {
+    englishName: 'अंग्रेज़ी नाम: {nom}',
     movesCount: '{n} चालें',
     movesCountOne: '{n} चाल',
     gamesCount: '{n} बाज़ियाँ',
+    moveGames: '{coup}: {n} बाज़ियाँ',
     title: 'ओपनिंग',
     subtitle: '3810 दर्ज ओपनिंग, समझाई हुई और खेलने योग्य।',
     explorer: 'खोजकर्ता',
@@ -1850,14 +1871,28 @@ export const hi: Traduction = {
     bothColoursAfter:
       '— यह अध्ययन बोर्ड है, कोई जवाब नहीं देता। चाल-दर-चाल बढ़ें और देखें हर शाखा कहाँ जाती है।',
     stakesLink: 'क्लब स्तर की {n} ओपनिंग में क्या दाँव पर है',
+    exactlyListed: 'स्थिति ठीक इसी रूप में दर्ज है।',
+    lastKnown: 'आख़िरी ज्ञात स्थिति चाल {n} पर। आप सिद्धांत से बाहर आ गए हैं।',
+    startHint:
+      'बिसात पर पहली चाल चलें या सूची से ओपनिंग चुनें। हर शाखा का नाम और कोड है: ओपनिंग आगे-आगे स्पष्ट होती दिखेगी।',
     unlisted: 'यह स्थिति सूची में नहीं है। कोई जानी-पहचानी चाल चलें या ओपनिंग चुनें।',
     continuations: 'सैद्धांतिक आगे की चालें',
     searchOpening: 'ओपनिंग या ECO कोड खोजें…',
+    searchAria: 'ओपनिंग खोजें',
     searchTitle: 'ओपनिंग खोजें',
+    searchHint: 'नाम लिखें (सिसिलियन, फ़्रेंच, क्वीन्स गैम्बिट) या ऊपर कोई ECO खंड चुनें।',
+    datasetNote: 'डेटा {source}, सार्वजनिक डोमेन (CC0)।',
     bandBeginner: 'शुरुआती',
     bandClub: 'क्लब',
     bandStrong: 'मज़बूत',
     whatIsPlayed: 'यहाँ क्या खेला जाता है',
+    coverageBefore: 'आँकड़े इन शुरुआती चालों तक हैं:',
+    coverageStrong: '{n}',
+    coverageAfter: '। इसके आगे हर स्थिति इतनी दुर्लभ है कि प्रतिशत का कोई अर्थ नहीं।',
+    tooRare:
+      'इस स्तर पर इस स्थिति से चालीस से कम बाज़ियाँ: कुछ ईमानदारी से कहने के लिए बहुत कम। आप जाने-पहचाने रास्तों से बाहर हैं।',
+    footer:
+      '{parties} बाज़ियाँ · {total} में से चाल {coup} · दूसरा प्रतिशत चाल वाले पक्ष का स्कोर है, ड्रॉ आधा अंक गिना जाता है।',
     masterGames: 'उस्तादों के खेल',
   },
 
@@ -1935,6 +1970,7 @@ export const hi: Traduction = {
     ratedSuffix: ' · रेटेड',
     join: 'शामिल हों',
     deleteGame: 'यह बाज़ी हटाएँ',
+    expired: 'समाप्त',
     expiresIn: '{temps} में समाप्त',
     online: 'ऑनलाइन',
     offline: 'ऑफ़लाइन',
@@ -1966,6 +2002,9 @@ export const hi: Traduction = {
     title: 'प्रोफ़ाइल',
     rating: 'रेटिंग',
     eloAndPeak: 'एलो {elo} · सर्वोच्च {record}',
+    winsShort: '{n} जीत',
+    drawsShort: '{n} ड्रॉ',
+    lossesShort: '{n} हार',
     provisional: 'अस्थायी',
     gamesPlayed: 'खेल',
     winRate: 'जीत',
@@ -2205,6 +2244,7 @@ export const hi: Traduction = {
     neuralUnavailable: 'स्वाभाविक आवाज़ उपलब्ध नहीं: आपके डिवाइस की आवाज़ बोल रही है।',
     language: 'भाषा',
     languageHint: 'इंटरफ़ेस की भाषा। पाठ और व्याख्याएँ फ़्रेंच या अंग्रेज़ी में रहते हैं।',
+    languageGroupLabel: 'इंटरफ़ेस की भाषा',
     languageCoverage: 'फ़्रेंच और अंग्रेज़ी पूरी हैं। बाकी भाषाओं में जो अनूदित नहीं, वह अंग्रेज़ी में दिखता है।',
     account: 'खाता',
     reset: 'डिफ़ॉल्ट सेटिंग बहाल करें',
@@ -2286,6 +2326,7 @@ export const hi: Traduction = {
     seeTheMap: 'नक्शा देखें',
     hello: 'नमस्ते {pseudo}',
     startCareer: 'अपना करियर शुरू करें',
+    reviewPath: 'तय किया रास्ता फिर देखें',
     start: 'शुरू करें',
     analyseAGame: 'किसी खेल का विश्लेषण',
   },
@@ -2321,6 +2362,7 @@ export const hi: Traduction = {
     daysOne: '{n} दिन',
     alsoForYou: 'आपके लिए और भी',
     reviewLastGame: 'अपनी पिछली बाज़ी देखें',
+    reviewLastGameAgainst: '{adversaire} से अपनी बाज़ी दोहराएँ',
   },
 
   daily: {
@@ -2527,6 +2569,11 @@ export const hi: Traduction = {
     revisionWatch: 'देखें: यह चाल अपने आप चलती है।',
   },
 
+  lessonNew: {
+    appendixHeading: 'परिशिष्ट',
+    appendixInline: 'परिशिष्ट',
+  },
+
   lessonExtra: {
     theMoveWas: 'चाल {coup} थी। आगे बढ़ने के लिए उसे खेलें।',
     showMe: 'मुझे दिखाएँ',
@@ -2600,6 +2647,7 @@ export const hi: Traduction = {
     abandon: 'यह टूर्नामेंट छोड़ें',
     playThisGame: 'यह बाज़ी खेलें',
     results: 'परिणाम',
+    simulatedTitle: 'नतीजा रेटिंग के अंतर से लॉटरी द्वारा; बाज़ी खेली नहीं गई।',
     simulated: 'अनुमानित',
   },
 
@@ -2678,6 +2726,7 @@ export const hi: Traduction = {
     registered: 'पंजीकरण हो गया। अखाड़ा तय समय पर शुरू होगा।',
     takeABreak: 'विराम लें',
     paused: 'विराम। आपके अंक सुरक्षित हैं।',
+    scoring: 'जीत के दो अंक, ड्रॉ का एक। लगातार दूसरी जीत से अंक दोगुने: इसी से अखाड़ा अंत तक जीता जा सकता है।',
   },
 
   watch: {
@@ -2710,13 +2759,29 @@ export const hi: Traduction = {
     readOnly: '। केवल देखने के लिए: आप उनकी जगह नहीं खेल सकते।',
   },
 
+  entetes: {
+    tournois: 'अभी कंप्यूटर से, या ऑनलाइन मौजूद लोगों के साथ अखाड़े में।',
+  },
+
   tools: {
+    clockBlurb:
+      'दो घड़ियाँ, एक इंक्रीमेंट, हर कोई चाल के बाद अपनी ओर छूता है। इलेक्ट्रॉनिक बिसात से जुड़कर बाज़ी लिखती है।',
+    eloBlurb: 'आपकी रेटिंग, K गुणांक, बाज़ियाँ: टूर्नामेंट से क्या मिला या गया, और आपका प्रदर्शन। FIDE के सूत्र से।',
     drawTitle: 'ड्रॉ निकालना',
+    drawBlurb: 'सफ़ेद किसका, कौन किससे, किस क्रम में। सबके सामने लॉटरी।',
     arbiterTitle: 'निर्णायक की पर्ची',
+    arbiterBlurb: 'छुआ मोहरा, अवैध चाल, झंडा, ड्रॉ का दावा: FIDE के नियम क्या कहते हैं, एक पन्ने पर।',
+    intro: 'बिसात के आसपास काम की चीज़ें: असली मोहरों से, आमने-सामने खेली बाज़ी के साथ के लिए।',
   },
 
   community: {
     title: 'समुदाय',
+    leaderboardBlurb:
+      'यहाँ कौन खेलता है और किस स्तर पर। हर समय नियंत्रण की अपनी सूची है, पहेलियाँ अलग गिनी जाती हैं।',
+    statsBlurb:
+      'बाज़ियाँ आपके खेल के बारे में क्या कहती हैं: सबसे कमज़ोर ओपनिंग, आपके लिए सही समय नियंत्रण, वह घड़ी जब खेल बिगड़ता है।',
+    intro:
+      'दूसरे खिलाड़ी और उनके साथ जो करते हैं: तुलना, मुलाक़ात और यह देखना कि बाज़ियाँ आपके खेल के बारे में क्या कहती हैं।',
   },
 
   misc: {
@@ -2727,6 +2792,7 @@ export const hi: Traduction = {
     alsoIn: '{rubrique} में और भी',
     glossaryNotOurWord: 'यहाँ “{mot}” शब्द का प्रयोग नहीं होता। आप जो खोज रहे हैं, उसे {termes} कहते हैं।',
     glossaryNoMatch: '“{mot}” से मेल खाता कोई शब्द नहीं।',
+    loading3d: '3D लोड हो रहा है…',
     exitFullscreen: 'पूरी स्क्रीन से बाहर',
     fullscreen: 'पूरी स्क्रीन',
     dailyQuest: 'आज का लक्ष्य',
@@ -2765,16 +2831,20 @@ export const hi: Traduction = {
     undetailed: 'विवरण नहीं',
     footer:
       'Le Coup Parfait — AGPL-3.0 लाइसेंस वाला मुक्त सॉफ़्टवेयर। न विज्ञापन, न ट्रैकिंग, न डेटा की बिक्री।',
+    wholeSection: 'पूरा अनुभाग, बड़े आकार में',
   },
 
   quests: {
     left: 'आज {n} लक्ष्य बाकी हैं।',
     leftOne: 'आज {n} लक्ष्य बाकी है।',
+    doneToast: '+{xp} अंक',
+    doneToastStreak: '+{xp} अंक · सिलसिला: {jours}',
     daily: 'आज की चुनौती हल करें',
     dailyAction: 'चाल खोजो',
     play: 'एक बाज़ी खेलो',
     win: 'एक बाज़ी जीतें',
     threePuzzles: 'लगातार 3 पहेलियाँ हल करें',
+    threePuzzlesDetail: 'दिन में तीन हल',
     solvePuzzles: 'पहेलियाँ हल करें',
   },
 
@@ -2784,6 +2854,7 @@ export const hi: Traduction = {
     lastMoveSecondsAgo: 'आख़िरी चाल {n} से. पहले',
     lastMoveMinutesAgo: 'आख़िरी चाल {n} मि. पहले',
     readMore: 'और पढ़ो',
+    wholeSection: 'पूरा अनुभाग, बड़े आकार में',
     installTitle: 'Le Coup Parfait इंस्टॉल करें',
     installIos: 'शेयर बटन छुएँ, फिर “होम स्क्रीन में जोड़ें”। iPhone पर सूचनाएँ भी इसी से चालू होती हैं।',
     installBlurb: 'होम स्क्रीन पर आइकन, पूरी स्क्रीन। किसी स्टोर की ज़रूरत नहीं।',
@@ -2931,9 +3002,47 @@ export const hi: Traduction = {
 
   niveaux: {
     debutant: 'शुरुआती',
+    apprenti: 'प्रशिक्षु',
     club: 'क्लब',
     confirme: 'उन्नत',
     fort: 'मज़बूत',
+    expert: 'विशेषज्ञ',
+  },
+
+  rangs: {
+    poulain: 'बछेड़ा',
+    cavale: 'अश्व',
+    eclaireur: 'टोही',
+    francTireur: 'निशानेबाज़',
+    stratege: 'रणनीतिकार',
+    maitre: 'अश्व का उस्ताद',
+  },
+
+  axes: {
+    capture: {
+      attire: 'मोहरे मारना',
+      repousse: 'मारने का मौक़ा छोड़ना',
+    },
+    check: {
+      attire: 'शह देना',
+      repousse: 'शह से बचना',
+    },
+    pawnPush: {
+      attire: 'प्यादे बढ़ाना',
+      repousse: 'प्यादे अपनी जगह रखना',
+    },
+    development: {
+      attire: 'मोहरे बाहर लाना',
+      repousse: 'विकास की अनदेखी करना',
+    },
+    sacrifice: {
+      attire: 'मोहरों का बलिदान देना',
+      repousse: 'हर बलिदान ठुकराना',
+    },
+    quiet: {
+      attire: 'शांत चालें चलना',
+      repousse: 'कभी शांत न रहना',
+    },
   },
 
   arbitrage: {
@@ -3026,31 +3135,48 @@ export const hi: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} की ओर से बाज़ी की चुनौती',
+    unrecognisedFormat: 'प्रारूप पहचाना नहीं गया',
     paste: 'चिपकाएँ',
     asImage: 'चित्र',
     flip: 'पलटें',
     clear: 'ख़ाली करें',
     remove: 'हटाएँ',
+    toMove: 'चाल किसकी',
+    beforeEachMove: 'हर चाल से पहले',
+    except: 'सिवाय:',
+    syllabus: 'पाठ्यक्रम',
     refresh: 'रीफ़्रेश करें',
     chapter: 'अध्याय',
     undo: 'वापस लें',
     options: 'विकल्प',
     seeMyTier: 'मेरा चरण देखें',
+    whichGames: 'कौन सी बाज़ियाँ दिखाएँ',
     watch: 'देखें',
     back: 'वापस',
     startPosition: 'शुरुआती स्थिति',
+    aNameAndPassword: 'एक यूज़रनेम और एक पासवर्ड',
+    freeNoEmail: 'मुफ़्त, ईमेल ज़रूरी नहीं',
+    playArrow: 'खेलें →',
     nextMove: 'अगली चाल',
     toEnd: 'अंत',
     capturedPieces: 'पकड़े गए मोहरे',
     send: 'भेजें',
     goDeeper: 'और गहराई में',
+    service: 'सेवा',
     load: 'लोड करें',
+    mainNav: 'मुख्य नेविगेशन',
     sections: 'अनुभाग',
     needsAccount: 'खाता ज़रूरी है',
+    quickNav: 'त्वरित नेविगेशन',
+    secondaryLinks: 'अन्य लिंक',
+    erase: 'मिटाएँ',
     invitation: 'न्योता',
+    notification: 'सूचना',
     giveUp: 'छोड़ दें',
     reset: 'रीसेट करें',
     analyse: 'विश्लेषण',
+    goPlay: 'खेलने चलें',
+    deadLinkShort: 'बेकार लिंक',
     newRecord: 'नया रिकॉर्ड!',
     show: 'दिखाएँ',
     hide: 'छिपाएँ',
@@ -3063,6 +3189,13 @@ export const hi: Traduction = {
     doorComputer: 'कंप्यूटर के ख़िलाफ़ खेलें',
     createAccount: 'खाता बनाएँ',
     community: 'समुदाय',
+    communityIntro:
+      'दूसरे खिलाड़ी और उनके साथ जो करते हैं: तुलना, मुलाक़ात और यह देखना कि बाज़ियाँ आपके खेल के बारे में क्या कहती हैं।',
+    leaderboardBlurb:
+      'यहाँ कौन खेलता है और किस स्तर पर। हर समय नियंत्रण की अपनी सूची है, पहेलियाँ अलग गिनी जाती हैं।',
+    friendsBlurb: 'आपकी पता पुस्तिका: कौन ऑनलाइन है, किसने चुनौती दी, और बिना खाते वालों के लिए आमंत्रण लिंक।',
+    statsBlurb:
+      'बाज़ियाँ आपके खेल के बारे में क्या कहती हैं: सबसे कमज़ोर ओपनिंग, आपके लिए सही समय नियंत्रण, वह घड़ी जब खेल बिगड़ता है।',
     serverDown: 'सर्वर से संपर्क नहीं हो पा रहा।',
     changeAvatar: 'अवतार बदलें',
     pickAvatar: 'अवतार चुनें',
@@ -3075,10 +3208,18 @@ export const hi: Traduction = {
     replayAnswer: 'जवाब फिर सुनें',
     askPlaceholder: 'अपना सवाल पूछें…',
     askAboutPosition: 'इस स्थिति पर अपना सवाल पूछें',
+    driverChessnutUsb: 'Chessnut केबल से',
+    driverChessnutUsbModels: 'Air, Air+, Pro (प्रायोगिक)',
+    driverMillenniumUsb: 'Millennium केबल से',
+    driverMillenniumUsbModels: 'USB पर ChessLink',
+    driverPegasusModels: 'उपस्थिति पहचान, LED के साथ',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (बिना LED)',
     noBluetooth: 'यह ब्राउज़र ब्लूटूथ का समर्थन नहीं करता।',
     noHid: 'यह ब्राउज़र WebHID का समर्थन नहीं करता।',
     noSerial: 'यह ब्राउज़र Web Serial का समर्थन नहीं करता।',
+    noStreams: 'सीरियल पोर्ट न पढ़ने देता है, न लिखने।',
     connectFailed: 'कनेक्ट नहीं हो सका।',
+    gattFailed: 'GATT कनेक्शन विफल।',
     noCardChosen: 'कोई बिसात नहीं चुनी गई।',
     cardDisconnected: 'बिसात डिस्कनेक्ट हो गई।',
     cardDisconnectedWhy: 'बिसात डिस्कनेक्ट हो गई: {raison}',
@@ -3112,6 +3253,8 @@ export const hi: Traduction = {
     rowNext: 'पंक्ति का बाक़ी भाग देखें',
     maiaDown: 'Maia तक पहुँच नहीं हो रही।',
     engineCouldntPlay: 'इंजन चाल नहीं चल सका। फिर कोशिश करें या पेज दोबारा लोड करें।',
+    unreadableResponse: 'प्रदाता का जवाब पढ़ा नहीं जा सका।',
+    noStream: 'प्रदाता ने कोई स्ट्रीम नहीं भेजी।',
     evalOverTime: 'बाज़ी में मूल्यांकन का उतार-चढ़ाव',
     previousMove: 'पिछली चाल',
     seeYouSoon: 'फिर मिलेंगे!',
@@ -3126,6 +3269,13 @@ export const hi: Traduction = {
     today: 'आज,',
     ratingCurveAria: '{categorie} रेटिंग: शुरुआत में {depart}, आज {arrivee}, {parties} बाज़ियों में।',
     askEngineConfirm: 'इंजन से सबसे अच्छी चाल पूछें?\n\nप्रतिद्वंद्वी को बाज़ी की चैट में बताया जाएगा।',
+  },
+
+  announce: {
+    fromTeam: 'टीम की ओर से',
+    forYou: 'आपके लिए संदेश',
+    signed: '{auteur} की ओर से',
+    dismiss: 'यह संदेश बंद करें',
   },
 
   admin: {
@@ -3160,9 +3310,47 @@ export const hi: Traduction = {
   },
 
   parts: {
+    avatarChess: 'शतरंज',
+    avatarChessHint: 'खेल के मोहरे, विषय के अनुरूप।',
+    avatarAnimals: 'जानवर',
+    avatarAnimalsHint: 'छोटे आकार में सबसे पहचाने जाने वाले।',
+    avatarCreatures: 'जीव',
+    avatarCreaturesHint: 'जिन्हें कल्पना पसंद है।',
+    avatarNature: 'प्रकृति',
+    avatarNatureHint: 'सादा, स्पष्ट, बिना दिखावे के।',
+    avatarObjects: 'वस्तुएँ',
+    avatarObjectsHint: 'थोड़ा व्यक्तित्व, बिना शुभंकर के।',
     checkmate: 'शहमात',
+    gains: '{n} अंक का लाभ',
+    gainsOne: '{n} अंक का लाभ',
+    loses: '{n} अंक का नुक़सान',
+    losesOne: '{n} अंक का नुक़सान',
     evenTrade: 'बराबर अदला-बदली',
     safeSquare: 'सुरक्षित खाना',
+    withCheck: ' · शह',
+    defaultVoice: 'डिफ़ॉल्ट आवाज़',
+    systemDefaultVoice: 'सिस्टम की डिफ़ॉल्ट आवाज़',
+    neuralDown: 'न्यूरल आवाज़ सर्वर जवाब नहीं दे रहा।',
+    engineSlow: 'इंजन शुरू होने में बहुत समय ले रहा है।',
+    engineStopped: 'इंजन रुका',
+    engineNotStarted: 'इंजन शुरू नहीं हुआ',
+    analysisCancelled: 'विश्लेषण रद्द',
+    positionRejected: 'अमान्य स्थिति: इंजन इसका विश्लेषण नहीं कर सकता।',
+    iaUnreadable: 'प्रदाता का जवाब पढ़ा नहीं जा सका।',
+    iaNoStream: 'प्रदाता ने कोई स्ट्रीम नहीं भेजी।',
+    loading3d: '3D लोड हो रहा है…',
+    iaModelUnavailable: 'यह मॉडल आपकी कुंजी के लिए उपलब्ध नहीं है। सूची से दूसरा चुनें।',
+    iaKeyRefused: 'आपकी कुंजी अस्वीकार हुई। सेटिंग्स में जाँचें।',
+    iaOutOfCredit: 'इस प्रदाता के पास आपका क्रेडिट ख़त्म हो गया है।',
+    iaNoSuchModel: 'यह मॉडल इस प्रदाता के पास नहीं है। दूसरा चुनें।',
+    iaTooMany: 'लगातार बहुत सारे अनुरोध। कुछ सेकंड रुकें।',
+    iaUnreachable:
+      'सेवा तक पहुँच नहीं है। अगर यह आपके कंप्यूटर पर चलती है, तो इसे वेब पेजों को जवाब देने दें (Ollama के लिए OLLAMA_ORIGINS वेरिएबल)।',
+    iaTimeout: 'प्रदाता ने जवाब देने में बहुत देर की।',
+    iaPickModel: 'पहले एक मॉडल चुनें।',
+    iaEnterKey: 'पहले अपनी कुंजी डालें।',
+    iaServerError: 'प्रदाता को दिक़्क़त है (त्रुटि {code})। थोड़ी देर में फिर कोशिश करें।',
+    iaNoProvider: 'कोई प्रदाता सेट नहीं है।',
   },
 
   common: {
@@ -3170,6 +3358,8 @@ export const hi: Traduction = {
     moveNumber: 'चाल {n}',
     moveNumberLower: 'चाल {n}',
     by: 'लेखक: {nom}',
+    evaluation: 'मूल्यांकन: {valeur}',
+    gamesShort: '{n} बा.',
     white: 'सफ़ेद',
     black: 'काला',
     bullet: 'बुलेट',

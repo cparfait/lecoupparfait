@@ -568,15 +568,19 @@ export const ko: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service} 사용자 이름',
+    usernameOn: '{service} 사용자 이름',
     vsComputer: '컴퓨터와 대국',
+    local: '한 화면에서 둘이',
     vsSomeone: '상대와 대국',
     won: '승리',
     lost: '패배',
     title: '내 대국',
+    hint: '여기서 둔 대국입니다. 한 번 누르면 불러오고, 분석만 시작하면 됩니다.',
     collapse: '목록 접기',
     versus: '상대: {nom}',
     someOpponent: '알 수 없음',
     level: '· 레벨 {n}',
+    showOthers: '다른 대국 {n}개 보기',
   },
 
   moveReport: {
@@ -678,6 +682,7 @@ export const ko: Traduction = {
     firstMove: '첫 수 (Home)',
     previousArrow: '이전 수 (왼쪽 화살표)',
     nextArrow: '다음 수 (오른쪽 화살표)',
+    lastMove: '마지막 수 (End)',
   },
 
   gate: {
@@ -864,6 +869,7 @@ export const ko: Traduction = {
       rewindMate: '메이트 전으로 돌아가기',
       rewindMateHint:
         '패배는 그대로 남습니다. 끝부분을 다시 두며 무엇이 가능했는지 보세요. ‘무르기’는 더 앞으로 돌아갑니다.',
+      pgnEvent: 'Le Coup Parfait 대국',
       seanceTheme: '이번 훈련 주제',
       seanceNever:
         '이 대국에는 주제가 나오지 않았습니다. 그럴 수 있습니다. 다른 대국에서 다시 해 보세요.',
@@ -1742,6 +1748,18 @@ export const ko: Traduction = {
     otherQuests: '다른 임무 {n}개 보기',
   },
 
+  stakes: {
+    listenStakes: '핵심 듣기: {nom}',
+    forWhite: '백을 위해',
+    forBlack: '흑을 위해',
+    whitePlan: '백의 계획',
+    blackPlan: '흑의 계획',
+    structure: '구조',
+    trap: '함정',
+    guidedLesson: '안내 레슨',
+    seeOnBoard: '보드에서 보기',
+  },
+
   errors: {
     somethingWrong: '문제가 생겼습니다',
     somethingWrongHint:
@@ -1770,12 +1788,16 @@ export const ko: Traduction = {
     none: '아레나 없음',
     noneSignedIn: '하나 만들어 보세요. 5분 뒤 시작하니 다른 사람도 올 수 있습니다.',
     noneSignedOut: '만들려면 로그인하세요.',
+    footer:
+      '아레나는 사람이 많아야 재미있습니다. 셋이면 대기실이나 다름없습니다. 열기 전에 친구들에게 알리세요.',
   },
 
   openings: {
+    englishName: '영어 이름: {nom}',
     movesCount: '{n}수',
     movesCountOne: '{n}수',
     gamesCount: '{n}국',
+    moveGames: '{coup}: {n}국',
     title: '오프닝',
     whiteWins: '백',
     blackWins: '흑',
@@ -1784,14 +1806,28 @@ export const ko: Traduction = {
     bothColoursAfter:
       '— 연구용 보드라 상대가 응수하지 않습니다. 한 수씩 두며 각 갈래가 어디로 가는지 살펴보세요.',
     stakesLink: '클럽에서 두는 오프닝 {n}개의 핵심',
+    exactlyListed: '포지션이 정확히 등록되어 있습니다.',
+    lastKnown: '알려진 마지막 포지션은 {n}수입니다. 이론을 벗어났습니다.',
+    startHint:
+      '보드에서 첫 수를 두거나 목록에서 오프닝을 고르세요. 가지마다 이름과 코드가 있어 오프닝이 점점 뚜렷해집니다.',
     unlisted: '목록에 없는 포지션입니다. 알려진 수를 두거나 오프닝을 고르세요.',
     continuations: '이론상 이어지는 수',
     searchOpening: '오프닝 또는 ECO 코드 검색…',
+    searchAria: '오프닝 찾기',
     searchTitle: '오프닝 검색',
+    searchHint: '이름(시실리안, 프렌치, 퀸스 갬빗)을 입력하거나 위에서 ECO 권을 고르세요.',
+    datasetNote: '데이터 {source}, 퍼블릭 도메인(CC0).',
     bandBeginner: '초급',
     bandClub: '클럽',
     bandStrong: '강자',
     whatIsPlayed: '여기서 두는 수',
+    coverageBefore: '통계가 다루는 범위는 처음',
+    coverageStrong: '{n}수',
+    coverageAfter: '입니다. 그 뒤로는 포지션이 너무 드물어 비율에 의미가 없습니다.',
+    tooRare:
+      '이 수준에서 이 포지션으로 둔 대국이 마흔 국보다 적어 솔직하게 말할 수 있는 것이 없습니다. 이미 잘 알려진 길을 벗어났습니다.',
+    footer:
+      '{parties}국 · {total}수 중 {coup}수 · 두 번째 비율은 둘 차례인 쪽의 득점률이며 무승부는 0.5점입니다.',
   },
 
   career: {
@@ -1871,6 +1907,7 @@ export const ko: Traduction = {
     ratedSuffix: ' · 레이팅',
     join: '참가',
     deleteGame: '이 대국 삭제',
+    expired: '만료됨',
     expiresIn: '{temps} 후 만료',
     online: '온라인',
     offline: '오프라인',
@@ -1901,6 +1938,9 @@ export const ko: Traduction = {
     unavailable: '프로필을 볼 수 없어요',
     addressConfirmed: '확인된 주소: {adresse}',
     eloAndPeak: 'Elo {elo} · 최고 {record}',
+    winsShort: '{n}승',
+    drawsShort: '{n}무',
+    lossesShort: '{n}패',
     statistics: '통계',
     weaknesses: '연습할 것',
     memberSinceDate: '{date}부터 회원',
@@ -2135,6 +2175,7 @@ export const ko: Traduction = {
     neuralUnavailable: '자연스러운 음성을 쓸 수 없어 기기 음성으로 말합니다.',
     language: '언어',
     languageHint: '화면 언어입니다. 레슨과 설명은 프랑스어나 영어로 남습니다.',
+    languageGroupLabel: '화면 언어',
     languageCoverage:
       '프랑스어와 영어는 완성되었습니다. 다른 언어에서 아직 번역되지 않은 부분은 영어로 나옵니다.',
     account: '계정',
@@ -2217,6 +2258,7 @@ export const ko: Traduction = {
     seeTheMap: '지도 보기',
     hello: '안녕하세요, {pseudo}님',
     startCareer: '커리어 시작하기',
+    reviewPath: '지나온 길 다시 보기',
     start: '시작',
     analyseAGame: '대국 분석',
   },
@@ -2252,6 +2294,7 @@ export const ko: Traduction = {
     daysOne: '{n}일',
     alsoForYou: '추천',
     reviewLastGame: '지난 대국 복기하기',
+    reviewLastGameAgainst: '{adversaire} 상대 대국 다시 보기',
   },
 
   daily: {
@@ -2461,6 +2504,11 @@ export const ko: Traduction = {
     revisionWatch: '보세요. 이 수는 저절로 둡니다.',
   },
 
+  lessonNew: {
+    appendixHeading: '부록',
+    appendixInline: '부록',
+  },
+
   lessonExtra: {
     theMoveWas: '정답은 {coup}였습니다. 그 수를 두고 계속하세요.',
     showMe: '보여 주기',
@@ -2534,6 +2582,7 @@ export const ko: Traduction = {
     abandon: '이 토너먼트 그만두기',
     playThisGame: '이 대국 두기',
     results: '결과',
+    simulatedTitle: '레이팅 차이에 따라 추첨한 결과이며, 실제로 두지 않은 대국입니다.',
     simulated: '모의',
   },
 
@@ -2614,6 +2663,8 @@ export const ko: Traduction = {
     registered: '등록되었습니다. 아레나는 예정된 시간에 시작합니다.',
     takeABreak: '잠시 쉬기',
     paused: '일시 정지. 점수는 유지됩니다.',
+    scoring:
+      '승리 2점, 무승부 1점. 두 번째 연승부터 점수가 두 배가 되어 끝까지 우승할 수 있습니다.',
   },
 
   watch: {
@@ -2646,13 +2697,30 @@ export const ko: Traduction = {
     readOnly: '. 보기 전용: 대신 둘 수는 없어요.',
   },
 
+  entetes: {
+    tournois: '지금 바로 컴퓨터와, 또는 접속 중인 사람들과 아레나에서.',
+  },
+
   tools: {
+    clockBlurb:
+      '시계 두 개와 추가 시간, 수를 둔 뒤 자기 쪽을 누릅니다. 전자 보드에 연결하면 기보도 적습니다.',
+    eloBlurb: '레이팅, K 계수, 대국: 대회에서 얻거나 잃는 점수와 퍼포먼스. FIDE 공식 기준입니다.',
     drawTitle: '추첨',
+    drawBlurb: '누가 백인지, 누가 누구와, 어떤 순서로 두는지. 모두가 보는 추첨입니다.',
     arbiterTitle: '심판 요약표',
+    arbiterBlurb:
+      '만진 기물, 규칙 위반 수, 시간 초과, 무승부 청구: FIDE 규정이 말하는 것을 한 페이지에.',
+    intro: '보드 주변에서 쓸모 있는 것들. 실제 기물로 마주 앉아 두는 대국을 위해.',
   },
 
   community: {
     title: '커뮤니티',
+    leaderboardBlurb:
+      '누가 어떤 실력으로 두는지. 시간 방식마다 순위가 따로 있고 퍼즐은 별도로 셉니다.',
+    statsBlurb:
+      '대국이 말해 주는 내 스타일. 성적이 가장 낮은 오프닝, 맞는 시간 방식, 잘 안 풀리는 시간대.',
+    intro:
+      '다른 플레이어와 함께하는 것들. 비교하고, 다시 만나고, 대국이 내 스타일에 대해 말해 주는 것을 봅니다.',
   },
 
   misc: {
@@ -2663,6 +2731,7 @@ export const ko: Traduction = {
     alsoIn: '{rubrique}의 다른 메뉴',
     glossaryNotOurWord: '여기서는 “{mot}”라는 말을 쓰지 않아요. 찾는 용어는 {termes}입니다.',
     glossaryNoMatch: '“{mot}”에 맞는 용어가 없어요.',
+    loading3d: '3D 불러오는 중…',
     exitFullscreen: '전체 화면 끝내기',
     fullscreen: '전체 화면',
     dailyQuest: '오늘의 퀘스트',
@@ -2701,16 +2770,20 @@ export const ko: Traduction = {
     undetailed: '세부 내역 없음',
     footer:
       'Le Coup Parfait: AGPL-3.0 라이선스의 자유 소프트웨어. 광고 없음, 추적 없음, 데이터 판매 없음.',
+    wholeSection: '섹션 전체를 크게',
   },
 
   quests: {
     left: '오늘 퀘스트가 {n}개 남았습니다.',
     leftOne: '오늘 퀘스트가 {n}개 남았습니다.',
+    doneToast: '+{xp}점',
+    doneToastStreak: '+{xp}점 · 연속: {jours}',
     daily: '오늘의 도전 풀기',
     dailyAction: '수 찾기',
     play: '대국하기',
     win: '대국 이기기',
     threePuzzles: '퍼즐 3개 연속 풀기',
+    threePuzzlesDetail: '하루에 세 개 해결',
     solvePuzzles: '퍼즐 풀기',
   },
 
@@ -2720,6 +2793,7 @@ export const ko: Traduction = {
     lastMoveSecondsAgo: '마지막 수 {n}초 전',
     lastMoveMinutesAgo: '마지막 수 {n}분 전',
     readMore: '더 읽기',
+    wholeSection: '섹션 전체를 크게',
     installTitle: 'Le Coup Parfait 설치',
     installIos:
       '공유 버튼을 누른 다음 “홈 화면에 추가”를 누르세요. iPhone에서는 이렇게 해야 알림도 쓸 수 있어요.',
@@ -2868,9 +2942,47 @@ export const ko: Traduction = {
 
   niveaux: {
     debutant: '초급',
+    apprenti: '견습생',
     club: '클럽',
     confirme: '고급',
     fort: '강자',
+    expert: '전문가',
+  },
+
+  rangs: {
+    poulain: '망아지',
+    cavale: '준마',
+    eclaireur: '정찰병',
+    francTireur: '저격수',
+    stratege: '전략가',
+    maitre: '준마의 대가',
+  },
+
+  axes: {
+    capture: {
+      attire: '기물 잡기',
+      repousse: '잡을 기회 흘려보내기',
+    },
+    check: {
+      attire: '체크 걸기',
+      repousse: '체크 피하기',
+    },
+    pawnPush: {
+      attire: '폰 밀기',
+      repousse: '폰 제자리에 두기',
+    },
+    development: {
+      attire: '기물 전개하기',
+      repousse: '전개 소홀히 하기',
+    },
+    sacrifice: {
+      attire: '기물 희생하기',
+      repousse: '모든 희생 거절하기',
+    },
+    quiet: {
+      attire: '조용한 수 두기',
+      repousse: '절대 조용히 있지 않기',
+    },
   },
 
   arbitrage: {
@@ -2963,31 +3075,48 @@ export const ko: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo}님이 대국을 신청했습니다',
+    unrecognisedFormat: '인식할 수 없는 형식',
     paste: '붙여넣기',
     asImage: '이미지',
     flip: '뒤집기',
     clear: '비우기',
     remove: '제거',
+    toMove: '둘 차례',
+    beforeEachMove: '매번 두기 전에',
+    except: '예외:',
+    syllabus: '과정',
     refresh: '새로 고침',
     chapter: '장',
     undo: '되돌리기',
     options: '옵션',
     seeMyTier: '내 단계 보기',
+    whichGames: '표시할 대국',
     watch: '관전',
     back: '뒤로',
     startPosition: '시작 포지션',
+    aNameAndPassword: '사용자 이름과 비밀번호',
+    freeNoEmail: '무료, 이메일 불필요',
+    playArrow: '두기 →',
     nextMove: '다음 수',
     toEnd: '끝',
     capturedPieces: '잡은 기물',
     send: '보내기',
     goDeeper: '더 알아보기',
+    service: '서비스',
     load: '불러오기',
+    mainNav: '주 메뉴',
     sections: '섹션',
     needsAccount: '계정 필요',
+    quickNav: '빠른 메뉴',
+    secondaryLinks: '기타 링크',
+    erase: '지우기',
     invitation: '초대',
+    notification: '알림',
     giveUp: '포기',
     reset: '초기화',
     analyse: '분석',
+    goPlay: '두러 가기',
+    deadLinkShort: '사용할 수 없는 링크',
     newRecord: '신기록!',
     show: '보기',
     hide: '숨기기',
@@ -3000,6 +3129,14 @@ export const ko: Traduction = {
     doorComputer: '컴퓨터와 대국하기',
     createAccount: '계정 만들기',
     community: '커뮤니티',
+    communityIntro:
+      '다른 플레이어와 함께하는 것들. 비교하고, 다시 만나고, 대국이 내 스타일에 대해 말해 주는 것을 봅니다.',
+    leaderboardBlurb:
+      '누가 어떤 실력으로 두는지. 시간 방식마다 순위가 따로 있고 퍼즐은 별도로 셉니다.',
+    friendsBlurb:
+      '내 주소록. 접속 중인 사람, 도전해 온 사람, 아직 계정이 없는 사람에게 보낼 초대 링크.',
+    statsBlurb:
+      '대국이 말해 주는 내 스타일. 성적이 가장 낮은 오프닝, 맞는 시간 방식, 잘 안 풀리는 시간대.',
     serverDown: '서버에 연결할 수 없습니다.',
     changeAvatar: '아바타 바꾸기',
     pickAvatar: '아바타 고르기',
@@ -3012,10 +3149,18 @@ export const ko: Traduction = {
     replayAnswer: '답변 다시 듣기',
     askPlaceholder: '질문을 입력하세요…',
     askAboutPosition: '이 국면에 대해 질문하기',
+    driverChessnutUsb: 'Chessnut 케이블 연결',
+    driverChessnutUsbModels: 'Air, Air+, Pro (실험적)',
+    driverMillenniumUsb: 'Millennium 케이블 연결',
+    driverMillenniumUsbModels: 'ChessLink USB 연결',
+    driverPegasusModels: '기물 유무 감지, LED 있음',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (LED 없음)',
     noBluetooth: '이 브라우저는 Bluetooth를 지원하지 않아요.',
     noHid: '이 브라우저는 WebHID를 지원하지 않아요.',
     noSerial: '이 브라우저는 Web Serial을 지원하지 않아요.',
+    noStreams: '시리얼 포트가 읽기도 쓰기도 지원하지 않습니다.',
     connectFailed: '연결할 수 없어요.',
+    gattFailed: 'GATT 연결에 실패했습니다.',
     noCardChosen: '선택한 체스판이 없어요.',
     cardDisconnected: '체스판 연결이 끊겼어요.',
     cardDisconnectedWhy: '체스판 연결이 끊겼어요: {raison}',
@@ -3049,6 +3194,8 @@ export const ko: Traduction = {
     rowNext: '줄의 나머지 보기',
     maiaDown: 'Maia에 연결할 수 없어요.',
     engineCouldntPlay: '엔진이 수를 두지 못했습니다. 다시 시도하거나 페이지를 새로 고치세요.',
+    unreadableResponse: '제공업체의 응답을 읽을 수 없습니다.',
+    noStream: '제공업체가 스트림을 보내지 않았습니다.',
     evalOverTime: '대국 중 평가의 변화',
     previousMove: '이전 수',
     seeYouSoon: '또 만나요!',
@@ -3063,6 +3210,13 @@ export const ko: Traduction = {
     today: '오늘,',
     ratingCurveAria: '{categorie} 레이팅: 처음 {depart}, 오늘 {arrivee}, {parties}국 기준.',
     askEngineConfirm: '엔진에게 최선의 수를 물어볼까요?\n\n상대에게 대국 채팅으로 알려집니다.',
+  },
+
+  announce: {
+    fromTeam: '팀의 한마디',
+    forYou: '나에게 온 메시지',
+    signed: '{auteur} 보냄',
+    dismiss: '메시지 닫기',
   },
 
   admin: {
@@ -3097,9 +3251,47 @@ export const ko: Traduction = {
   },
 
   parts: {
+    avatarChess: '체스',
+    avatarChessHint: '주제에 맞게, 게임의 기물입니다.',
+    avatarAnimals: '동물',
+    avatarAnimalsHint: '작게 보여도 가장 알아보기 쉽습니다.',
+    avatarCreatures: '상상의 존재',
+    avatarCreaturesHint: '상상을 좋아하는 분께.',
+    avatarNature: '자연',
+    avatarNatureHint: '단순하고 알아보기 쉽고 소박합니다.',
+    avatarObjects: '사물',
+    avatarObjectsHint: '마스코트 없이 약간의 개성.',
     checkmate: '체크메이트',
+    gains: '{n}점 이득',
+    gainsOne: '{n}점 이득',
+    loses: '{n}점 손해',
+    losesOne: '{n}점 손해',
     evenTrade: '동등한 교환',
     safeSquare: '안전한 칸',
+    withCheck: ' · 체크',
+    defaultVoice: '기본 음성',
+    systemDefaultVoice: '시스템 기본 음성',
+    neuralDown: '신경망 음성 서버가 응답하지 않습니다.',
+    engineSlow: '엔진 시작이 너무 오래 걸립니다.',
+    engineStopped: '엔진 멈춤',
+    engineNotStarted: '엔진이 시작되지 않음',
+    analysisCancelled: '분석 취소됨',
+    positionRejected: '잘못된 포지션: 엔진이 분석할 수 없습니다.',
+    iaUnreadable: '제공업체의 응답을 읽을 수 없습니다.',
+    iaNoStream: '제공업체가 스트림을 보내지 않았습니다.',
+    loading3d: '3D 불러오는 중…',
+    iaModelUnavailable: '이 모델은 내 키로 쓸 수 없습니다. 목록에서 다른 것을 고르세요.',
+    iaKeyRefused: '키가 거부되었습니다. 설정에서 확인하세요.',
+    iaOutOfCredit: '이 제공업체의 크레딧을 모두 썼습니다.',
+    iaNoSuchModel: '이 제공업체에 없는 모델입니다. 다른 것을 고르세요.',
+    iaTooMany: '연속 요청이 너무 많습니다. 몇 초 기다리세요.',
+    iaUnreachable:
+      '서비스에 연결할 수 없습니다. 내 컴퓨터에서 실행 중이라면 웹 페이지에 응답하도록 허용하세요(Ollama의 OLLAMA_ORIGINS 변수).',
+    iaTimeout: '제공업체의 응답이 너무 오래 걸렸습니다.',
+    iaPickModel: '먼저 모델을 고르세요.',
+    iaEnterKey: '먼저 키를 입력하세요.',
+    iaServerError: '제공업체에 문제가 있습니다(오류 {code}). 잠시 후 다시 시도하세요.',
+    iaNoProvider: '설정된 제공업체가 없습니다.',
   },
 
   common: {
@@ -3107,6 +3299,8 @@ export const ko: Traduction = {
     moveNumber: '{n}번째 수',
     moveNumberLower: '{n}번째 수',
     by: '작성: {nom}',
+    evaluation: '평가: {valeur}',
+    gamesShort: '{n}국',
     white: '백',
     black: '흑',
     bullet: '불릿',

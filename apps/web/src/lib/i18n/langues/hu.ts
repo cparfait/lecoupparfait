@@ -607,15 +607,19 @@ export const hu: Traduction = {
 
   myGames: {
     yourUsernameOn: 'a neved itt: {service}',
+    usernameOn: '{service} felhasználónév',
     vsComputer: 'A gép ellen',
+    local: 'Ketten egy képernyőn',
     vsSomeone: 'Valaki ellen',
     won: 'Győzelem',
     lost: 'Vereség',
     title: 'Játszmáid',
+    hint: 'Az itt játszott partijaid. Egy kattintás betölti, már csak az elemzést kell elindítani.',
     collapse: 'Lista összecsukása',
     versus: 'ellenfél: {nom}',
     someOpponent: 'ismeretlen',
     level: '· {n}. szint',
+    showOthers: 'A többi {n} parti mutatása',
   },
 
   moveReport: {
@@ -718,6 +722,7 @@ export const hu: Traduction = {
     firstMove: 'Első lépés (Home)',
     previousArrow: 'Előző lépés (bal nyíl)',
     nextArrow: 'Következő lépés (jobb nyíl)',
+    lastMove: 'Utolsó lépés (End)',
   },
 
   gate: {
@@ -924,6 +929,7 @@ export const hu: Traduction = {
       rewindMate: 'Vissza a matt elé',
       rewindMateHint:
         'A vereség továbbra is számít. Játszd újra a végét, és nézd meg, mit lehetett tenni. A „Visszavonás” még hátrébb megy.',
+      pgnEvent: 'Le Coup Parfait parti',
       seanceTheme: 'A foglalkozás témája',
       seanceNever:
         'A téma nem fordult elő ebben a játszmában. Van ilyen: próbáld ugyanezt egy másikban.',
@@ -1850,6 +1856,18 @@ export const hu: Traduction = {
     otherQuests: 'A többi {n} küldetés',
   },
 
+  stakes: {
+    listenStakes: 'Hallgasd meg, miről szól: {nom}',
+    forWhite: 'világosnak',
+    forBlack: 'sötétnek',
+    whitePlan: 'Világos terve',
+    blackPlan: 'Sötét terve',
+    structure: 'A szerkezet',
+    trap: 'A csapda',
+    guidedLesson: 'A vezetett lecke',
+    seeOnBoard: 'Megnézem a táblán',
+  },
+
   errors: {
     somethingWrong: 'Valami elromlott',
     somethingWrongHint:
@@ -1880,12 +1898,16 @@ export const hu: Traduction = {
     none: 'Nincs aréna',
     noneSignedIn: 'Hozz létre egyet: öt perc múlva indul, a többiek is odaérnek.',
     noneSignedOut: 'Jelentkezz be, hogy létrehozz egyet.',
+    footer:
+      'Az aréna tömeggel jó: hárman csak álcázott váróterem. Szólj a barátaidnak, mielőtt nyitsz egyet.',
   },
 
   openings: {
+    englishName: 'Angol név: {nom}',
     movesCount: '{n} lépés',
     movesCountOne: '{n} lépés',
     gamesCount: '{n} játszma',
+    moveGames: '{coup}: {n} parti',
     title: 'Megnyitások',
     subtitle: '3810 nyilvántartott megnyitás, elmagyarázva és lejátszhatóan.',
     explorer: 'Böngésző',
@@ -1902,14 +1924,29 @@ export const hu: Traduction = {
     bothColoursAfter:
       '— ez tanulótábla, senki nem válaszol. Haladj lépésenként, és nézd, hová vezetnek az ágak.',
     stakesLink: 'Miről szól a {n} klubszintű megnyitás',
+    exactlyListed: 'Az állás pontosan szerepel.',
+    lastKnown: 'Utolsó ismert állás: {n}. lépés. Kiléptél az elméletből.',
+    startHint:
+      'Lépj egyet a táblán, vagy válassz megnyitást a listából. Minden ágnak neve és kódja van: látni fogod, ahogy a megnyitás kirajzolódik.',
     unlisted: 'Ez az állás nincs a katalógusban. Lépj ismertet, vagy válassz megnyitást.',
     continuations: 'Elméleti folytatások',
     searchOpening: 'Megnyitás vagy ECO-kód keresése…',
+    searchAria: 'Megnyitás keresése',
     searchTitle: 'Megnyitás keresése',
+    searchHint:
+      'Írj be egy nevet (szicíliai, francia, vezércsel), vagy válassz fent egy ECO-kötetet.',
+    datasetNote: 'Adatkészlet: {source}, közkincs (CC0).',
     bandBeginner: 'Kezdő',
     bandClub: 'Klub',
     bandStrong: 'Erős',
     whatIsPlayed: 'Mit játszanak itt',
+    coverageBefore: 'A statisztika az első',
+    coverageStrong: '{n} lépést fedi le',
+    coverageAfter: '. Azon túl minden állás túl ritka ahhoz, hogy egy százalék jelentsen valamit.',
+    tooRare:
+      'Negyvennél kevesebb parti ezen a szinten ebből az állásból: túl kevés ahhoz, hogy őszintén mondjunk bármit. Már letértél a kitaposott útról.',
+    footer:
+      '{parties} parti · lefedett {total} lépésből a(z) {coup}. · a második százalék a lépésen lévő fél eredménye, a döntetlen fél pont.',
     masterGames: 'Mesterjátszmák',
   },
 
@@ -1991,6 +2028,7 @@ export const hu: Traduction = {
     ratedSuffix: ' · értékelt',
     join: 'Csatlakozás',
     deleteGame: 'A játszma törlése',
+    expired: 'lejárt',
     expiresIn: 'lejár: {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2023,6 +2061,9 @@ export const hu: Traduction = {
     title: 'Profil',
     rating: 'Értékszám',
     eloAndPeak: 'Élő {elo} · csúcs {record}',
+    winsShort: '{n} Gy',
+    drawsShort: '{n} D',
+    lossesShort: '{n} V',
     provisional: 'ideiglenes',
     gamesPlayed: 'játszma',
     winRate: 'Győzelmek',
@@ -2271,6 +2312,7 @@ export const hu: Traduction = {
     neuralUnavailable: 'A természetes hang nem elérhető: az eszközöd hangja szól.',
     language: 'Nyelv',
     languageHint: 'A felület nyelve. A leckék és magyarázatok franciául vagy angolul maradnak.',
+    languageGroupLabel: 'A felület nyelve',
     languageCoverage:
       'A francia és az angol teljes. A többi nyelvben a hiányzó szöveg angolul jelenik meg.',
     account: 'Fiók',
@@ -2354,6 +2396,7 @@ export const hu: Traduction = {
     seeTheMap: 'A térkép megnyitása',
     hello: 'Szia, {pseudo}',
     startCareer: 'Kezdd el a karriered',
+    reviewPath: 'A megtett út újranézése',
     start: 'Kezdés',
     analyseAGame: 'Játszma elemzése',
   },
@@ -2389,6 +2432,7 @@ export const hu: Traduction = {
     daysOne: '{n} nap',
     alsoForYou: 'Neked is',
     reviewLastGame: 'Az utolsó játszmád átnézése',
+    reviewLastGameAgainst: 'A partid átnézése: {adversaire}',
   },
 
   daily: {
@@ -2603,6 +2647,11 @@ export const hu: Traduction = {
     revisionWatch: 'Figyelj: ez a lépés magától megtörténik.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Függelék',
+    appendixInline: 'függelék',
+  },
+
   lessonExtra: {
     theMoveWas: 'A lépés {coup} volt. Lépd meg a folytatáshoz.',
     showMe: 'Mutasd meg',
@@ -2677,6 +2726,7 @@ export const hu: Traduction = {
     abandon: 'A verseny feladása',
     playThisGame: 'A játszma lejátszása',
     results: 'Eredmények',
+    simulatedTitle: 'Az Élő-különbség alapján sorsolt eredmény; a partit nem játszották le.',
     simulated: 'szimulált',
   },
 
@@ -2757,6 +2807,8 @@ export const hu: Traduction = {
     registered: 'Jelentkezés kész. Az aréna a megadott időben kezdődik.',
     takeABreak: 'Szünet',
     paused: 'Szünetel. A pontjaid megmaradnak.',
+    scoring:
+      'Két pont a győzelemért, egy a döntetlenért. A második egymás utáni győzelemtől a pontok duplázódnak: így az aréna a legvégéig megnyerhető.',
   },
 
   watch: {
@@ -2792,13 +2844,32 @@ export const hu: Traduction = {
     readOnly: '. Csak megtekintés: más helyett nem léphetsz.',
   },
 
+  entetes: {
+    tournois: 'A gép ellen, azonnal, vagy arénában azokkal, akik online vannak.',
+  },
+
   tools: {
+    clockBlurb:
+      'Két óra, többletidő, lépés után mindenki a saját oldalát érinti. Elektronikus táblához kötve leírja a partit.',
+    eloBlurb:
+      'Az Élőd, a K-tényeződ, a partijaid: mennyit hoz vagy visz a verseny, és a teljesítményértéked. A FIDE képletével.',
     drawTitle: 'Sorsolás',
+    drawBlurb:
+      'Kié a világos, ki kivel játszik, milyen sorrendben. Sorsolás mindenki szeme láttára.',
     arbiterTitle: 'Bírói emlékeztető',
+    arbiterBlurb:
+      'Érintett figura, szabálytalan lépés, zászló, döntetlenigény: mit mond a FIDE szabályzata, egyetlen oldalon.',
+    intro: 'Ami a tábla körül hasznos: valódi figurákkal, valakivel szemben játszott partihoz.',
   },
 
   community: {
     title: 'Közösség',
+    leaderboardBlurb:
+      'Ki játszik itt, és milyen szinten. Minden játékidőnek külön ranglistája van, a feladványok külön számítanak.',
+    statsBlurb:
+      'Amit a partijaid a játékodról mondanak: a leggyengébb megnyitásod, a hozzád illő játékidő, az óra, amikor rosszul játszol.',
+    intro:
+      'A többi játékos, és amit velük csinálsz: összehasonlítás, találkozás, és hogy mit mondanak a partijaid a játékodról.',
   },
 
   misc: {
@@ -2809,6 +2880,7 @@ export const hu: Traduction = {
     alsoIn: 'Itt is: {rubrique}',
     glossaryNotOurWord: 'A(z) „{mot}” szót itt nem használjuk. Amit keresel: {termes}.',
     glossaryNoMatch: 'Nincs találat erre: „{mot}”.',
+    loading3d: '3D betöltése…',
     exitFullscreen: 'Kilépés a teljes képernyőből',
     fullscreen: 'Teljes képernyő',
     dailyQuest: 'Napi küldetés',
@@ -2847,16 +2919,20 @@ export const hu: Traduction = {
     undetailed: 'részletezés nélkül',
     footer:
       'Le Coup Parfait – szabad szoftver AGPL-3.0 licenc alatt. Nincs reklám, nincs nyomkövetés, nincs adateladás.',
+    wholeSection: 'az egész rovat, nagyban',
   },
 
   quests: {
     left: 'Mára még {n} küldetésed maradt.',
     leftOne: 'Mára még {n} küldetésed maradt.',
+    doneToast: '+{xp} pont',
+    doneToastStreak: '+{xp} pont · sorozat: {jours}',
     daily: 'Oldd meg a napi kihívást',
     dailyAction: 'Lépés keresése',
     play: 'Játszma indítása',
     win: 'Nyerj meg egy játszmát',
     threePuzzles: '3 feladvány egymás után',
+    threePuzzlesDetail: 'három megoldva egy nap alatt',
     solvePuzzles: 'Oldj meg feladványokat',
   },
 
@@ -2866,6 +2942,7 @@ export const hu: Traduction = {
     lastMoveSecondsAgo: 'utolsó lépés {n} mp-e',
     lastMoveMinutesAgo: 'utolsó lépés {n} perce',
     readMore: 'Bővebben',
+    wholeSection: 'az egész rovat, nagyban',
     installTitle: 'A Le Coup Parfait telepítése',
     installIos:
       'Koppints a megosztás gombra, majd a „Főképernyőhöz adás” lehetőségre. Ez iPhone-on az értesítéseket is elérhetővé teszi.',
@@ -3016,9 +3093,47 @@ export const hu: Traduction = {
 
   niveaux: {
     debutant: 'Kezdő',
+    apprenti: 'Tanonc',
     club: 'Klub',
     confirme: 'Gyakorlott',
     fort: 'Erős',
+    expert: 'Szakértő',
+  },
+
+  rangs: {
+    poulain: 'Csikó',
+    cavale: 'Harci mén',
+    eclaireur: 'Felderítő',
+    francTireur: 'Szabadlövész',
+    stratege: 'Stratéga',
+    maitre: 'A Harci mén mestere',
+  },
+
+  axes: {
+    capture: {
+      attire: 'anyagot ütni',
+      repousse: 'kihagyni az ütést',
+    },
+    check: {
+      attire: 'sakkot adni',
+      repousse: 'kerülni a sakkokat',
+    },
+    pawnPush: {
+      attire: 'előretolni a gyalogokat',
+      repousse: 'helyükön hagyni a gyalogokat',
+    },
+    development: {
+      attire: 'kifejleszteni a tiszteket',
+      repousse: 'elhanyagolni a fejlődést',
+    },
+    sacrifice: {
+      attire: 'anyagot áldozni',
+      repousse: 'minden áldozatot elutasítani',
+    },
+    quiet: {
+      attire: 'csendes lépéseket játszani',
+      repousse: 'soha nem nyugodni',
+    },
   },
 
   arbitrage: {
@@ -3111,31 +3226,48 @@ export const hu: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} játszmára hív ki',
+    unrecognisedFormat: 'Ismeretlen formátum',
     paste: 'Beillesztés',
     asImage: 'Kép',
     flip: 'Fordítás',
     clear: 'Kiürítés',
     remove: 'Eltávolítás',
+    toMove: 'Lépésen',
+    beforeEachMove: 'Minden lépés előtt',
+    except: 'Kivéve',
+    syllabus: 'Tananyag',
     refresh: 'Frissítés',
     chapter: 'Fejezet',
     undo: 'Visszavonás',
     options: 'Beállítások',
     seeMyTier: 'A szintem megnézése',
+    whichGames: 'Mely partik látsszanak',
     watch: 'Nézés',
     back: 'Vissza',
     startPosition: 'Alapállás',
+    aNameAndPassword: 'egy felhasználónév és egy jelszó',
+    freeNoEmail: 'ingyenes, e-mail nem kötelező',
+    playArrow: 'Játék →',
     nextMove: 'Következő lépés',
     toEnd: 'Vége',
     capturedPieces: 'Leütött bábuk',
     send: 'Küldés',
     goDeeper: 'Elmélyedés',
+    service: 'Szolgáltatás',
     load: 'Betöltés',
+    mainNav: 'Fő navigáció',
     sections: 'Részlegek',
     needsAccount: 'fiók szükséges',
+    quickNav: 'Gyors navigáció',
+    secondaryLinks: 'További linkek',
+    erase: 'Törlés',
     invitation: 'Meghívó',
+    notification: 'Értesítés',
     giveUp: 'Feladás',
     reset: 'Visszaállítás',
     analyse: 'Elemzés',
+    goPlay: 'Játsszunk',
+    deadLinkShort: 'Használhatatlan link',
     newRecord: 'Új rekord!',
     show: 'Mutatás',
     hide: 'Elrejtés',
@@ -3148,6 +3280,14 @@ export const hu: Traduction = {
     doorComputer: 'Játék a számítógép ellen',
     createAccount: 'Fiók létrehozása',
     community: 'Közösség',
+    communityIntro:
+      'A többi játékos, és amit velük csinálsz: összehasonlítás, találkozás, és hogy mit mondanak a partijaid a játékodról.',
+    leaderboardBlurb:
+      'Ki játszik itt, és milyen szinten. Minden játékidőnek külön ranglistája van, a feladványok külön számítanak.',
+    friendsBlurb:
+      'A címtárad: ki van online, ki hívott ki, és a meghívólink annak, akinek még nincs fiókja.',
+    statsBlurb:
+      'Amit a partijaid a játékodról mondanak: a leggyengébb megnyitásod, a hozzád illő játékidő, az óra, amikor rosszul játszol.',
     serverDown: 'A szerver nem érhető el.',
     changeAvatar: 'Avatár cseréje',
     pickAvatar: 'Avatár választása',
@@ -3160,10 +3300,18 @@ export const hu: Traduction = {
     replayAnswer: 'Válasz újbóli meghallgatása',
     askPlaceholder: 'Tedd fel a kérdésed…',
     askAboutPosition: 'Kérdezz erről az állásról',
+    driverChessnutUsb: 'Chessnut kábelen',
+    driverChessnutUsbModels: 'Air, Air+, Pro (kísérleti)',
+    driverMillenniumUsb: 'Millennium kábelen',
+    driverMillenniumUsbModels: 'ChessLink USB-n',
+    driverPegasusModels: 'jelenlétérzékelés, LED-ekkel',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (LED nélkül)',
     noBluetooth: 'Ez a böngésző nem támogatja a Bluetootht.',
     noHid: 'Ez a böngésző nem támogatja a WebHID-et.',
     noSerial: 'Ez a böngésző nem támogatja a Web Serialt.',
+    noStreams: 'A soros port sem olvasást, sem írást nem ad.',
     connectFailed: 'Nem lehet csatlakozni.',
+    gattFailed: 'A GATT-kapcsolat nem sikerült.',
     noCardChosen: 'Nincs tábla kiválasztva.',
     cardDisconnected: 'A tábla lecsatlakozott.',
     cardDisconnectedWhy: 'A tábla lecsatlakozott: {raison}',
@@ -3197,6 +3345,8 @@ export const hu: Traduction = {
     rowNext: 'A sor folytatása',
     maiaDown: 'A Maia nem érhető el.',
     engineCouldntPlay: 'A motor nem tudott lépni. Próbáld újra, vagy töltsd újra az oldalt.',
+    unreadableResponse: 'Olvashatatlan válasz a szolgáltatótól.',
+    noStream: 'A szolgáltató nem küldött adatfolyamot.',
     evalOverTime: 'Az értékelés alakulása a játszma során',
     previousMove: 'Előző lépés',
     seeYouSoon: 'Viszlát hamarosan!',
@@ -3213,6 +3363,13 @@ export const hu: Traduction = {
       '{categorie} értékszám: {depart} az elején, {arrivee} ma, {parties} játszma alapján.',
     askEngineConfirm:
       'Megkérdezed a motortól a legjobb lépést?\n\nAz ellenfeled értesítést kap a játszma csevegésében.',
+  },
+
+  announce: {
+    fromTeam: 'Üzenet a csapattól',
+    forYou: 'Üzenet neked',
+    signed: 'tőle: {auteur}',
+    dismiss: 'Üzenet bezárása',
   },
 
   admin: {
@@ -3247,9 +3404,47 @@ export const hu: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Sakk',
+    avatarChessHint: 'A játék figurái, hogy a témánál maradjunk.',
+    avatarAnimals: 'Állatok',
+    avatarAnimalsHint: 'Kicsiben ezek a legfelismerhetőbbek.',
+    avatarCreatures: 'Lények',
+    avatarCreaturesHint: 'Azoknak, akik a képzeletet kedvelik.',
+    avatarNature: 'Természet',
+    avatarNatureHint: 'Egyszerű, olvasható, szerény.',
+    avatarObjects: 'Tárgyak',
+    avatarObjectsHint: 'Egy kis karakter, kabala nélkül.',
     checkmate: 'Sakkmatt',
+    gains: '{n} pontot nyer',
+    gainsOne: '{n} pontot nyer',
+    loses: '{n} pontot veszít',
+    losesOne: '{n} pontot veszít',
     evenTrade: 'Egyenlő csere',
     safeSquare: 'Biztonságos mező',
+    withCheck: ' · sakk',
+    defaultVoice: 'alapértelmezett hang',
+    systemDefaultVoice: 'a rendszer alapértelmezett hangja',
+    neuralDown: 'A neurális hangszerver nem válaszol.',
+    engineSlow: 'A motor túl lassan indul.',
+    engineStopped: 'A motor leállt',
+    engineNotStarted: 'A motor nem indult el',
+    analysisCancelled: 'Elemzés megszakítva',
+    positionRejected: 'Érvénytelen állás: a motor nem tudja elemezni.',
+    iaUnreadable: 'Olvashatatlan válasz a szolgáltatótól.',
+    iaNoStream: 'A szolgáltató nem küldött adatfolyamot.',
+    loading3d: '3D betöltése…',
+    iaModelUnavailable: 'Ez a modell nem érhető el a kulcsodhoz. Válassz másikat a listából.',
+    iaKeyRefused: 'A kulcsodat elutasították. Ellenőrizd a beállításokban.',
+    iaOutOfCredit: 'Elfogyott a kereted ennél a szolgáltatónál.',
+    iaNoSuchModel: 'Ez a modell nem létezik ennél a szolgáltatónál. Válassz másikat.',
+    iaTooMany: 'Túl sok kérés egymás után. Várj néhány másodpercet.',
+    iaUnreachable:
+      'A szolgáltatás nem érhető el. Ha a saját gépeden fut, engedélyezd, hogy weboldalaknak válaszoljon (Ollama esetén az OLLAMA_ORIGINS változó).',
+    iaTimeout: 'A szolgáltató túl sokáig válaszolt.',
+    iaPickModel: 'Először válassz modellt.',
+    iaEnterKey: 'Először add meg a kulcsodat.',
+    iaServerError: 'A szolgáltatónak gondja van ({code}. hiba). Próbáld újra kicsit később.',
+    iaNoProvider: 'Nincs beállított szolgáltató.',
   },
 
   common: {
@@ -3257,6 +3452,8 @@ export const hu: Traduction = {
     moveNumber: '{n}. lépés',
     moveNumberLower: '{n}. lépés',
     by: 'szerző: {nom}',
+    evaluation: 'Értékelés: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Világos',
     black: 'Sötét',
     bullet: 'Bullet',

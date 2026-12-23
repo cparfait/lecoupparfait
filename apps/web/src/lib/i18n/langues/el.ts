@@ -619,15 +619,19 @@ export const el: Traduction = {
 
   myGames: {
     yourUsernameOn: 'το όνομά σου στο {service}',
+    usernameOn: 'Όνομα χρήστη στο {service}',
     vsComputer: 'Με τον υπολογιστή',
+    local: 'Δύο στην ίδια οθόνη',
     vsSomeone: 'Με κάποιον',
     won: 'Νίκη',
     lost: 'Ήττα',
     title: 'Οι παρτίδες σου',
+    hint: 'Όσες έπαιξες εδώ. Ένα κλικ τη φορτώνει, μένει μόνο να ξεκινήσεις την ανάλυση.',
     collapse: 'Σύμπτυξη λίστας',
     versus: 'αντίπαλος: {nom}',
     someOpponent: 'άγνωστος',
     level: '· επίπεδο {n}',
+    showOthers: 'Εμφάνιση των άλλων {n} παρτίδων',
   },
 
   moveReport: {
@@ -729,6 +733,7 @@ export const el: Traduction = {
     firstMove: 'Πρώτη κίνηση (Home)',
     previousArrow: 'Προηγούμενη κίνηση (αριστερό βέλος)',
     nextArrow: 'Επόμενη κίνηση (δεξί βέλος)',
+    lastMove: 'Τελευταία κίνηση (End)',
   },
 
   gate: {
@@ -937,6 +942,7 @@ export const el: Traduction = {
       rewindMate: 'Πίσω, πριν από το ματ',
       rewindMateHint:
         'Η ήττα εξακολουθεί να μετρά. Ξαναπαίξε το τέλος για να δεις τι γινόταν. Η «Αναίρεση» πάει πιο πίσω.',
+      pgnEvent: 'Παρτίδα του Le Coup Parfait',
       seanceTheme: 'Θέμα της προπόνησης',
       seanceNever:
         'Το θέμα δεν εμφανίστηκε σε αυτή την παρτίδα. Συμβαίνει: δοκίμασε την ίδια προπόνηση σε άλλη.',
@@ -1870,6 +1876,18 @@ export const el: Traduction = {
     otherQuests: 'Δες τις άλλες {n} αποστολές',
   },
 
+  stakes: {
+    listenStakes: 'Άκου τι διακυβεύεται: {nom}',
+    forWhite: 'για τα λευκά',
+    forBlack: 'για τα μαύρα',
+    whitePlan: 'Το σχέδιο των λευκών',
+    blackPlan: 'Το σχέδιο των μαύρων',
+    structure: 'Η δομή',
+    trap: 'Η παγίδα',
+    guidedLesson: 'Το καθοδηγούμενο μάθημα',
+    seeOnBoard: 'Δες το στη σκακιέρα',
+  },
+
   errors: {
     somethingWrong: 'Κάτι πήγε στραβά',
     somethingWrongHint:
@@ -1900,12 +1918,16 @@ export const el: Traduction = {
     none: 'Καμία αρένα',
     noneSignedIn: 'Φτιάξε μία: ξεκινά σε πέντε λεπτά, όσο να έρθουν και οι άλλοι.',
     noneSignedOut: 'Συνδέσου για να φτιάξεις μία.',
+    footer:
+      'Μια αρένα αξίζει μόνο με κόσμο: με τρεις παίκτες είναι μεταμφιεσμένη αίθουσα αναμονής. Ειδοποίησε τους φίλους σου πριν ανοίξεις μία.',
   },
 
   openings: {
+    englishName: 'Αγγλικό όνομα: {nom}',
     movesCount: '{n} κινήσεις',
     movesCountOne: '{n} κίνηση',
     gamesCount: '{n} παρτίδες',
+    moveGames: '{coup}: {n} παρτίδες',
     title: 'Ανοίγματα',
     subtitle: '3810 καταγεγραμμένα ανοίγματα, εξηγημένα και παίξιμα.',
     explorer: 'Εξερευνητής',
@@ -1922,14 +1944,29 @@ export const el: Traduction = {
     bothColoursAfter:
       '— είναι σκακιέρα μελέτης, κανείς δεν απαντά. Προχώρα κίνηση κίνηση και δες πού οδηγεί κάθε κλάδος.',
     stakesLink: 'Τι παίζεται στα ανοίγματα συλλόγου ({n})',
+    exactlyListed: 'Η θέση είναι ακριβώς καταγεγραμμένη.',
+    lastKnown: 'Τελευταία γνωστή θέση στην κίνηση {n}. Βγήκες από τη θεωρία.',
+    startHint:
+      'Παίξε μια πρώτη κίνηση στη σκακιέρα ή διάλεξε άνοιγμα από τη λίστα. Κάθε κλαδί έχει όνομα και κωδικό: θα δεις το άνοιγμα να ξεκαθαρίζει.',
     unlisted: 'Αυτή η θέση δεν υπάρχει στον κατάλογο. Παίξε μια γνωστή κίνηση ή διάλεξε άνοιγμα.',
     continuations: 'Θεωρητικές συνέχειες',
     searchOpening: 'Αναζήτηση ανοίγματος ή κωδικού ECO…',
+    searchAria: 'Αναζήτηση ανοίγματος',
     searchTitle: 'Αναζήτηση ανοίγματος',
+    searchHint:
+      'Γράψε ένα όνομα (Σικελική, Γαλλική, γκαμπί της βασίλισσας) ή διάλεξε πιο πάνω έναν τόμο ECO.',
+    datasetNote: 'Δεδομένα {source}, κοινό κτήμα (CC0).',
     bandBeginner: 'Αρχάριος',
     bandClub: 'Σύλλογος',
     bandStrong: 'Ισχυροί',
     whatIsPlayed: 'Τι παίζεται εδώ',
+    coverageBefore: 'Τα στατιστικά καλύπτουν τις πρώτες',
+    coverageStrong: '{n} κινήσεις',
+    coverageAfter: '. Πέρα από εκεί κάθε θέση είναι πολύ σπάνια για να σημαίνει κάτι ένα ποσοστό.',
+    tooRare:
+      'Λιγότερες από σαράντα παρτίδες σε αυτό το επίπεδο από αυτή τη θέση: πολύ λίγες για κάτι ειλικρινές. Έχεις ήδη βγει από τα γνωστά μονοπάτια.',
+    footer:
+      '{parties} παρτίδες · κίνηση {coup} από {total} που καλύπτονται · το δεύτερο ποσοστό είναι η επίδοση της πλευράς που παίζει, η ισοπαλία μετρά μισό πόντο.',
     masterGames: 'Παρτίδες μαστόρων',
   },
 
@@ -2011,6 +2048,7 @@ export const el: Traduction = {
     ratedSuffix: ' · βαθμολογημένη',
     join: 'Συμμετοχή',
     deleteGame: 'Διαγραφή παρτίδας',
+    expired: 'έληξε',
     expiresIn: 'λήγει σε {temps}',
     online: 'Σε σύνδεση',
     offline: 'Εκτός σύνδεσης',
@@ -2043,6 +2081,9 @@ export const el: Traduction = {
     title: 'Προφίλ',
     rating: 'Βαθμολογία',
     eloAndPeak: 'Έλο {elo} · μέγιστο {record}',
+    winsShort: '{n} Ν',
+    drawsShort: '{n} Ι',
+    lossesShort: '{n} Η',
     provisional: 'προσωρινή',
     gamesPlayed: 'παρτίδες',
     winRate: 'Νίκες',
@@ -2293,6 +2334,7 @@ export const el: Traduction = {
     language: 'Γλώσσα',
     languageHint:
       'Η γλώσσα της εφαρμογής. Μαθήματα και εξηγήσεις μένουν στα γαλλικά ή στα αγγλικά.',
+    languageGroupLabel: 'Γλώσσα διεπαφής',
     languageCoverage:
       'Τα γαλλικά και τα αγγλικά είναι πλήρη. Στις άλλες γλώσσες ό,τι λείπει εμφανίζεται στα αγγλικά.',
     account: 'Λογαριασμός',
@@ -2378,6 +2420,7 @@ export const el: Traduction = {
     seeTheMap: 'Δες τον χάρτη',
     hello: 'Γεια σου {pseudo}',
     startCareer: 'Ξεκίνα την καριέρα σου',
+    reviewPath: 'Ξαναδές τη διαδρομή',
     start: 'Ξεκίνα',
     analyseAGame: 'Ανάλυσε μια παρτίδα',
   },
@@ -2414,6 +2457,7 @@ export const el: Traduction = {
     daysOne: '{n} ημέρα',
     alsoForYou: 'Επίσης για σένα',
     reviewLastGame: 'Δες ξανά την τελευταία παρτίδα',
+    reviewLastGameAgainst: 'Ξαναδές την παρτίδα σου με: {adversaire}',
   },
 
   daily: {
@@ -2632,6 +2676,11 @@ export const el: Traduction = {
     revisionWatch: 'Δες: αυτή η κίνηση παίζεται μόνη της.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Παράρτημα',
+    appendixInline: 'παράρτημα',
+  },
+
   lessonExtra: {
     theMoveWas: 'Η κίνηση ήταν {coup}. Παίξε την για να συνεχίσεις.',
     showMe: 'Δείξε μου',
@@ -2707,6 +2756,7 @@ export const el: Traduction = {
     abandon: 'Εγκατάλειψη τουρνουά',
     playThisGame: 'Παίξε αυτή την παρτίδα',
     results: 'Αποτελέσματα',
+    simulatedTitle: 'Αποτέλεσμα με κλήρωση βάσει της διαφοράς Elo· η παρτίδα δεν παίχτηκε.',
     simulated: 'προσομοίωση',
   },
 
@@ -2789,6 +2839,8 @@ export const el: Traduction = {
     registered: 'Η εγγραφή έγινε. Η αρένα ξεκινά την προγραμματισμένη ώρα.',
     takeABreak: 'Κάνε διάλειμμα',
     paused: 'Σε παύση. Οι πόντοι σου μένουν.',
+    scoring:
+      'Δύο πόντοι για τη νίκη, ένας για την ισοπαλία. Από τη δεύτερη συνεχόμενη νίκη οι πόντοι διπλασιάζονται: έτσι η αρένα κερδίζεται ως το τέλος.',
   },
 
   watch: {
@@ -2826,13 +2878,33 @@ export const el: Traduction = {
     readOnly: '. Μόνο προβολή: δεν μπορείς να παίξεις για κάποιον άλλο.',
   },
 
+  entetes: {
+    tournois: 'Με τον υπολογιστή, αμέσως, ή σε μια αρένα με όποιον είναι συνδεδεμένος.',
+  },
+
   tools: {
+    clockBlurb:
+      'Δύο ρολόγια, μια προσαύξηση, καθένας αγγίζει την πλευρά του μετά την κίνηση. Με ηλεκτρονική σκακιέρα, καταγράφει την παρτίδα.',
+    eloBlurb:
+      'Το Elo, ο συντελεστής K, οι παρτίδες σου: τι σου δίνει ή σου κοστίζει το τουρνουά, και η επίδοσή σου. Με τον τύπο της FIDE.',
     drawTitle: 'Κλήρωση',
+    drawBlurb:
+      'Ποιος έχει τα λευκά, ποιος παίζει με ποιον, με ποια σειρά. Μια κλήρωση μπροστά σε όλους.',
     arbiterTitle: 'Βοήθημα διαιτησίας',
+    arbiterBlurb:
+      'Αγγιγμένο κομμάτι, παράνομη κίνηση, σημαία, διεκδίκηση ισοπαλίας: τι λένε οι κανόνες της FIDE, σε μία σελίδα.',
+    intro:
+      'Ό,τι χρησιμεύει γύρω από τη σκακιέρα: για μια παρτίδα με αληθινά κομμάτια, απέναντι σε κάποιον.',
   },
 
   community: {
     title: 'Κοινότητα',
+    leaderboardBlurb:
+      'Ποιοι παίζουν εδώ και σε τι επίπεδο. Κάθε χρόνος έχει τη δική του κατάταξη, τα προβλήματα μετρούν χωριστά.',
+    statsBlurb:
+      'Τι λένε οι παρτίδες για το παιχνίδι σου: το άνοιγμα με τη χειρότερη επίδοση, ο χρόνος που σου ταιριάζει, η ώρα που παίζεις άσχημα.',
+    intro:
+      'Οι άλλοι παίκτες και τι κάνεις μαζί τους: συγκρίνεσαι, ξαναβρίσκεστε και βλέπεις τι λένε οι παρτίδες για το παιχνίδι σου.',
   },
 
   misc: {
@@ -2844,6 +2916,7 @@ export const el: Traduction = {
     glossaryNotOurWord:
       'Εδώ δεν χρησιμοποιούμε τη λέξη «{mot}». Αυτό που ψάχνεις λέγεται {termes}.',
     glossaryNoMatch: 'Κανένας όρος για «{mot}».',
+    loading3d: 'Φόρτωση 3D…',
     exitFullscreen: 'Έξοδος από πλήρη οθόνη',
     fullscreen: 'Πλήρης οθόνη',
     dailyQuest: 'Αποστολή της ημέρας',
@@ -2882,16 +2955,20 @@ export const el: Traduction = {
     undetailed: 'χωρίς ανάλυση',
     footer:
       'Le Coup Parfait – ελεύθερο λογισμικό με άδεια AGPL-3.0. Χωρίς διαφημίσεις, χωρίς παρακολούθηση, χωρίς πώληση δεδομένων.',
+    wholeSection: 'όλη η ενότητα, σε μεγάλο μέγεθος',
   },
 
   quests: {
     left: 'Σου μένουν {n} αποστολές σήμερα.',
     leftOne: 'Σου μένει {n} αποστολή σήμερα.',
+    doneToast: '+{xp} πόντοι',
+    doneToastStreak: '+{xp} πόντοι · σερί: {jours}',
     daily: 'Λύσε την πρόκληση της ημέρας',
     dailyAction: 'Βρες την κίνηση',
     play: 'Παίξε μια παρτίδα',
     win: 'Κέρδισε μια παρτίδα',
     threePuzzles: 'Λύσε 3 γρίφους στη σειρά',
+    threePuzzlesDetail: 'τρία λυμένα μέσα στη μέρα',
     solvePuzzles: 'Λύσε γρίφους',
   },
 
@@ -2901,6 +2978,7 @@ export const el: Traduction = {
     lastMoveSecondsAgo: 'τελευταία κίνηση πριν από {n} δ',
     lastMoveMinutesAgo: 'τελευταία κίνηση πριν από {n} λ',
     readMore: 'Διάβασε περισσότερα',
+    wholeSection: 'όλη η ενότητα, σε μεγάλο μέγεθος',
     installTitle: 'Εγκατάσταση του Le Coup Parfait',
     installIos:
       'Πάτησε το κουμπί κοινοποίησης και μετά «Προσθήκη στην οθόνη Αφετηρίας». Έτσι ενεργοποιούνται και οι ειδοποιήσεις στο iPhone.',
@@ -3051,9 +3129,47 @@ export const el: Traduction = {
 
   niveaux: {
     debutant: 'Αρχάριος',
+    apprenti: 'Μαθητευόμενος',
     club: 'Σύλλογος',
     confirme: 'Προχωρημένος',
     fort: 'Ισχυροί',
+    expert: 'Ειδικός',
+  },
+
+  rangs: {
+    poulain: 'Πουλάρι',
+    cavale: 'Άτι',
+    eclaireur: 'Ανιχνευτής',
+    francTireur: 'Ελεύθερος σκοπευτής',
+    stratege: 'Στρατηγός',
+    maitre: 'Μετρ του Ατιού',
+  },
+
+  axes: {
+    capture: {
+      attire: 'να παίρνει υλικό',
+      repousse: 'να αφήνει αιχμαλωσίες να περνούν',
+    },
+    check: {
+      attire: 'να κάνει σαχ',
+      repousse: 'να αποφεύγει τα σαχ',
+    },
+    pawnPush: {
+      attire: 'να προωθεί τα πιόνια του',
+      repousse: 'να κρατά τα πιόνια στη θέση τους',
+    },
+    development: {
+      attire: 'να βγάζει τα κομμάτια του',
+      repousse: 'να παραμελεί την ανάπτυξη',
+    },
+    sacrifice: {
+      attire: 'να θυσιάζει υλικό',
+      repousse: 'να αρνείται κάθε θυσία',
+    },
+    quiet: {
+      attire: 'να παίζει ήσυχες κινήσεις',
+      repousse: 'να μη μένει ποτέ ήσυχος',
+    },
   },
 
   arbitrage: {
@@ -3146,31 +3262,48 @@ export const el: Traduction = {
 
   bits: {
     challengeFrom: 'Πρόκληση σε παρτίδα από: {pseudo}',
+    unrecognisedFormat: 'Άγνωστη μορφή',
     paste: 'Επικόλληση',
     asImage: 'Εικόνα',
     flip: 'Αναστροφή',
     clear: 'Άδειασμα',
     remove: 'Αφαίρεση',
+    toMove: 'Σειρά',
+    beforeEachMove: 'Πριν από κάθε κίνηση',
+    except: 'Εκτός',
+    syllabus: 'Πρόγραμμα',
     refresh: 'Ανανέωση',
     chapter: 'Κεφάλαιο',
     undo: 'Αναίρεση',
     options: 'Επιλογές',
     seeMyTier: 'Δες τη βαθμίδα μου',
+    whichGames: 'Ποιες παρτίδες θα φαίνονται',
     watch: 'Παρακολούθηση',
     back: 'Πίσω',
     startPosition: 'Αρχική θέση',
+    aNameAndPassword: 'ένα όνομα χρήστη κι ένας κωδικός',
+    freeNoEmail: 'δωρεάν, χωρίς υποχρεωτικό email',
+    playArrow: 'Παίξε →',
     nextMove: 'Επόμενη κίνηση',
     toEnd: 'Τέλος',
     capturedPieces: 'Κομμένα κομμάτια',
     send: 'Αποστολή',
     goDeeper: 'Περισσότερο βάθος',
+    service: 'Υπηρεσία',
     load: 'Φόρτωση',
+    mainNav: 'Κύρια πλοήγηση',
     sections: 'Ενότητες',
     needsAccount: 'χρειάζεται λογαριασμός',
+    quickNav: 'Γρήγορη πλοήγηση',
+    secondaryLinks: 'Δευτερεύοντες σύνδεσμοι',
+    erase: 'Καθαρισμός',
     invitation: 'Πρόσκληση',
+    notification: 'Ειδοποίηση',
     giveUp: 'Παραίτηση',
     reset: 'Επαναφορά',
     analyse: 'Ανάλυση',
+    goPlay: 'Πάμε να παίξουμε',
+    deadLinkShort: 'Άχρηστος σύνδεσμος',
     newRecord: 'Νέο ρεκόρ!',
     show: 'Εμφάνιση',
     hide: 'Απόκρυψη',
@@ -3183,6 +3316,14 @@ export const el: Traduction = {
     doorComputer: 'Παίξε με τον υπολογιστή',
     createAccount: 'Δημιουργία λογαριασμού',
     community: 'Κοινότητα',
+    communityIntro:
+      'Οι άλλοι παίκτες και τι κάνεις μαζί τους: συγκρίνεσαι, ξαναβρίσκεστε και βλέπεις τι λένε οι παρτίδες για το παιχνίδι σου.',
+    leaderboardBlurb:
+      'Ποιοι παίζουν εδώ και σε τι επίπεδο. Κάθε χρόνος έχει τη δική του κατάταξη, τα προβλήματα μετρούν χωριστά.',
+    friendsBlurb:
+      'Οι επαφές σου: ποιος είναι συνδεδεμένος, ποιος σε προκάλεσε, και ο σύνδεσμος πρόσκλησης για όποιον δεν έχει λογαριασμό.',
+    statsBlurb:
+      'Τι λένε οι παρτίδες για το παιχνίδι σου: το άνοιγμα με τη χειρότερη επίδοση, ο χρόνος που σου ταιριάζει, η ώρα που παίζεις άσχημα.',
     serverDown: 'Ο διακομιστής δεν απαντά.',
     changeAvatar: 'Αλλαγή άβαταρ',
     pickAvatar: 'Διάλεξε άβαταρ',
@@ -3195,10 +3336,18 @@ export const el: Traduction = {
     replayAnswer: 'Άκου ξανά την απάντηση',
     askPlaceholder: 'Κάνε την ερώτησή σου…',
     askAboutPosition: 'Κάνε την ερώτησή σου για αυτή τη θέση',
+    driverChessnutUsb: 'Chessnut με καλώδιο',
+    driverChessnutUsbModels: 'Air, Air+, Pro (πειραματικό)',
+    driverMillenniumUsb: 'Millennium με καλώδιο',
+    driverMillenniumUsbModels: 'ChessLink μέσω USB',
+    driverPegasusModels: 'ανίχνευση παρουσίας, με LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (χωρίς LED)',
     noBluetooth: 'Αυτό το πρόγραμμα περιήγησης δεν υποστηρίζει Bluetooth.',
     noHid: 'Αυτό το πρόγραμμα περιήγησης δεν υποστηρίζει WebHID.',
     noSerial: 'Αυτό το πρόγραμμα περιήγησης δεν υποστηρίζει Web Serial.',
+    noStreams: 'Η σειριακή θύρα δεν παρέχει ούτε ανάγνωση ούτε εγγραφή.',
     connectFailed: 'Αδύνατη η σύνδεση.',
+    gattFailed: 'Η σύνδεση GATT απέτυχε.',
     noCardChosen: 'Δεν επιλέχθηκε σκακιέρα.',
     cardDisconnected: 'Η σκακιέρα αποσυνδέθηκε.',
     cardDisconnectedWhy: 'Η σκακιέρα αποσυνδέθηκε: {raison}',
@@ -3232,6 +3381,8 @@ export const el: Traduction = {
     rowNext: 'Δες τη συνέχεια της σειράς',
     maiaDown: 'Το Maia δεν είναι προσβάσιμο.',
     engineCouldntPlay: 'Η μηχανή δεν μπόρεσε να παίξει. Δοκίμασε ξανά ή φόρτωσε πάλι τη σελίδα.',
+    unreadableResponse: 'Μη αναγνώσιμη απάντηση από τον πάροχο.',
+    noStream: 'Ο πάροχος δεν έστειλε ροή δεδομένων.',
     evalOverTime: 'Η πορεία της αξιολόγησης στην παρτίδα',
     previousMove: 'Προηγούμενη κίνηση',
     seeYouSoon: 'Τα λέμε σύντομα!',
@@ -3249,6 +3400,13 @@ export const el: Traduction = {
       'Βαθμολογία {categorie}: {depart} στην αρχή, {arrivee} σήμερα, σε {parties} παρτίδες.',
     askEngineConfirm:
       'Να ζητηθεί από τη μηχανή η καλύτερη κίνηση;\n\nΟ αντίπαλος θα ενημερωθεί στη συνομιλία της παρτίδας.',
+  },
+
+  announce: {
+    fromTeam: 'Δυο λόγια από την ομάδα',
+    forYou: 'Μήνυμα για σένα',
+    signed: 'από {auteur}',
+    dismiss: 'Κλείσιμο μηνύματος',
   },
 
   admin: {
@@ -3283,9 +3441,48 @@ export const el: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Σκάκι',
+    avatarChessHint: 'Τα κομμάτια του παιχνιδιού, για να μένουμε στο θέμα.',
+    avatarAnimals: 'Ζώα',
+    avatarAnimalsHint: 'Τα πιο ευδιάκριτα σε μικρό μέγεθος.',
+    avatarCreatures: 'Πλάσματα',
+    avatarCreaturesHint: 'Για όσους προτιμούν το φανταστικό.',
+    avatarNature: 'Φύση',
+    avatarNatureHint: 'Απλό, ευανάγνωστο, χωρίς αξιώσεις.',
+    avatarObjects: 'Αντικείμενα',
+    avatarObjectsHint: 'Λίγος χαρακτήρας, χωρίς μασκότ.',
     checkmate: 'Ματ',
+    gains: 'Κερδίζει {n} πόντους',
+    gainsOne: 'Κερδίζει {n} πόντο',
+    loses: 'Χάνει {n} πόντους',
+    losesOne: 'Χάνει {n} πόντο',
     evenTrade: 'Ίση ανταλλαγή',
     safeSquare: 'Ασφαλές τετράγωνο',
+    withCheck: ' · σαχ',
+    defaultVoice: 'προεπιλεγμένη φωνή',
+    systemDefaultVoice: 'προεπιλεγμένη φωνή συστήματος',
+    neuralDown: 'Ο διακομιστής νευρωνικής φωνής δεν απαντά.',
+    engineSlow: 'Η μηχανή αργεί πολύ να ξεκινήσει.',
+    engineStopped: 'Η μηχανή σταμάτησε',
+    engineNotStarted: 'Η μηχανή δεν ξεκίνησε',
+    analysisCancelled: 'Η ανάλυση ακυρώθηκε',
+    positionRejected: 'Μη έγκυρη θέση: η μηχανή δεν μπορεί να την αναλύσει.',
+    iaUnreadable: 'Μη αναγνώσιμη απάντηση από τον πάροχο.',
+    iaNoStream: 'Ο πάροχος δεν έστειλε ροή δεδομένων.',
+    loading3d: 'Φόρτωση 3D…',
+    iaModelUnavailable:
+      'Αυτό το μοντέλο δεν είναι διαθέσιμο για το κλειδί σου. Διάλεξε άλλο από τη λίστα.',
+    iaKeyRefused: 'Το κλειδί σου απορρίφθηκε. Έλεγξέ το στις ρυθμίσεις.',
+    iaOutOfCredit: 'Η πίστωσή σου σε αυτόν τον πάροχο εξαντλήθηκε.',
+    iaNoSuchModel: 'Αυτό το μοντέλο δεν υπάρχει στον πάροχο. Διάλεξε άλλο.',
+    iaTooMany: 'Πάρα πολλά αιτήματα στη σειρά. Περίμενε λίγα δευτερόλεπτα.',
+    iaUnreachable:
+      'Η υπηρεσία δεν είναι προσβάσιμη. Αν τρέχει στον υπολογιστή σου, επίτρεψέ της να απαντά σε ιστοσελίδες (μεταβλητή OLLAMA_ORIGINS για το Ollama).',
+    iaTimeout: 'Ο πάροχος άργησε πολύ να απαντήσει.',
+    iaPickModel: 'Διάλεξε πρώτα ένα μοντέλο.',
+    iaEnterKey: 'Δώσε πρώτα το κλειδί σου.',
+    iaServerError: 'Ο πάροχος έχει πρόβλημα (σφάλμα {code}). Δοκίμασε ξανά σε λίγο.',
+    iaNoProvider: 'Δεν έχει ρυθμιστεί πάροχος.',
   },
 
   common: {
@@ -3293,6 +3490,8 @@ export const el: Traduction = {
     moveNumber: 'Κίνηση {n}',
     moveNumberLower: 'κίνηση {n}',
     by: 'από {nom}',
+    evaluation: 'Αξιολόγηση: {valeur}',
+    gamesShort: '{n} π.',
     white: 'Λευκά',
     black: 'Μαύρα',
     bullet: 'Bullet',

@@ -623,15 +623,19 @@ export const de: Traduction = {
 
   myGames: {
     yourUsernameOn: 'dein {service}-Name',
+    usernameOn: 'Benutzername bei {service}',
     vsComputer: 'Gegen den Computer',
+    local: 'Zu zweit an einem Bildschirm',
     vsSomeone: 'Gegen jemanden',
     won: 'Gewonnen',
     lost: 'Verloren',
     title: 'Deine Partien',
+    hint: 'Die Partien, die du hier gespielt hast. Ein Klick lädt sie, dann nur noch die Analyse starten.',
     collapse: 'Liste einklappen',
     versus: 'gegen {nom}',
     someOpponent: 'einen Gegner',
     level: '· Stufe {n}',
+    showOthers: 'Die {n} weiteren Partien zeigen',
   },
 
   moveReport: {
@@ -735,6 +739,7 @@ export const de: Traduction = {
     firstMove: 'Erster Zug (Pos1)',
     previousArrow: 'Vorheriger Zug (Pfeil links)',
     nextArrow: 'Nächster Zug (Pfeil rechts)',
+    lastMove: 'Letzter Zug (Ende)',
   },
 
   gate: {
@@ -942,6 +947,7 @@ export const de: Traduction = {
       rewindMate: 'Zurück vor das Matt',
       rewindMateHint:
         'Die Niederlage zählt weiter. Spiel das Ende anders, um zu sehen, was möglich war. „Zurücknehmen“ geht weiter zurück.',
+      pgnEvent: 'Partie auf Le Coup Parfait',
       seanceTheme: 'Thema der Sitzung',
       seanceNever:
         'Das Thema kam in dieser Partie nicht vor. Das passiert: Versuch dieselbe Sitzung in einer anderen.',
@@ -1878,6 +1884,18 @@ export const de: Traduction = {
     otherQuests: 'Die {n} anderen Aufträge ansehen',
   },
 
+  stakes: {
+    listenStakes: 'Anhören, worum es geht: {nom}',
+    forWhite: 'für Weiß',
+    forBlack: 'für Schwarz',
+    whitePlan: 'Der Plan von Weiß',
+    blackPlan: 'Der Plan von Schwarz',
+    structure: 'Die Struktur',
+    trap: 'Die Falle',
+    guidedLesson: 'Die geführte Lektion',
+    seeOnBoard: 'Auf dem Brett ansehen',
+  },
+
   errors: {
     somethingWrong: 'Etwas ist schiefgelaufen',
     somethingWrongHint:
@@ -1908,12 +1926,16 @@ export const de: Traduction = {
     none: 'Keine Arena',
     noneSignedIn: 'Erstelle eine: Sie startet in fünf Minuten, genug Zeit für die anderen.',
     noneSignedOut: 'Melde dich an, um eine zu erstellen.',
+    footer:
+      'Eine Arena lohnt sich nur mit vielen: Zu dritt ist sie ein verkleidetes Wartezimmer. Sag deinen Freunden Bescheid, bevor du eine startest.',
   },
 
   openings: {
+    englishName: 'Englischer Name: {nom}',
     movesCount: '{n} Züge',
     movesCountOne: '{n} Zug',
     gamesCount: '{n} Partien',
+    moveGames: '{coup}: {n} Partien',
     title: 'Eröffnungen',
     subtitle: '3810 erfasste Eröffnungen, erklärt und spielbar.',
     explorer: 'Explorer',
@@ -1930,15 +1952,30 @@ export const de: Traduction = {
     bothColoursAfter:
       '— Das ist ein Studienbrett, niemand antwortet. Geh Zug für Zug und sieh, wohin jeder Zweig führt.',
     stakesLink: 'Worum es in den {n} Vereinseröffnungen geht',
+    exactlyListed: 'Stellung genau verzeichnet.',
+    lastKnown: 'Letzte bekannte Stellung im {n}. Zug. Du hast die Theorie verlassen.',
+    startHint:
+      'Spiele einen ersten Zug auf dem Brett oder wähle eine Eröffnung aus der Liste. Jeder Ast trägt Namen und Code: Du siehst, wie die Eröffnung klarer wird.',
     unlisted:
       'Diese Stellung ist nicht verzeichnet. Spiel einen bekannten Zug oder wähle eine Eröffnung.',
     continuations: 'Theoretische Fortsetzungen',
     searchOpening: 'Eröffnung oder ECO-Code suchen…',
+    searchAria: 'Eröffnung suchen',
     searchTitle: 'Eröffnung nachschlagen',
+    searchHint:
+      'Tippe einen Namen (Sizilianisch, Französisch, Damengambit) oder wähle oben einen ECO-Band.',
+    datasetNote: 'Datensatz {source}, gemeinfrei (CC0).',
     bandBeginner: 'Anfänger',
     bandClub: 'Verein',
     bandStrong: 'Stark',
     whatIsPlayed: 'Was hier gespielt wird',
+    coverageBefore: 'Die Statistik umfasst die ersten',
+    coverageStrong: '{n} Züge',
+    coverageAfter: '. Danach ist jede Stellung zu selten, als dass ein Prozentsatz etwas aussagt.',
+    tooRare:
+      'Weniger als vierzig Partien auf diesem Niveau aus dieser Stellung: zu wenig für eine ehrliche Aussage. Du bist schon abseits der bekannten Wege.',
+    footer:
+      '{parties} Partien · Zug {coup} von {total} erfasst · der zweite Prozentsatz ist die Ausbeute der Seite am Zug, Remis zählt halb.',
     masterGames: 'Meisterpartien',
   },
 
@@ -2021,6 +2058,7 @@ export const de: Traduction = {
     ratedSuffix: ' · gewertet',
     join: 'Beitreten',
     deleteGame: 'Diese Partie löschen',
+    expired: 'abgelaufen',
     expiresIn: 'läuft ab in {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2054,6 +2092,9 @@ export const de: Traduction = {
     title: 'Profil',
     rating: 'Wertung',
     eloAndPeak: 'Elo {elo} · Höchstwert {record}',
+    winsShort: '{n} S',
+    drawsShort: '{n} R',
+    lossesShort: '{n} N',
     provisional: 'vorläufig',
     gamesPlayed: 'Partien',
     winRate: 'Siege',
@@ -2305,6 +2346,7 @@ export const de: Traduction = {
     language: 'Sprache',
     languageHint:
       'Die Sprache der Oberfläche. Lektionen und Erklärungen bleiben auf Französisch oder Englisch.',
+    languageGroupLabel: 'Sprache der Oberfläche',
     languageCoverage:
       'Französisch und Englisch sind vollständig. In den anderen Sprachen erscheint Fehlendes auf Englisch.',
     account: 'Konto',
@@ -2389,6 +2431,7 @@ export const de: Traduction = {
     seeTheMap: 'Karte ansehen',
     hello: 'Hallo {pseudo}',
     startCareer: 'Deine Karriere beginnen',
+    reviewPath: 'Den Weg noch einmal ansehen',
     start: 'Beginnen',
     analyseAGame: 'Eine Partie analysieren',
   },
@@ -2425,6 +2468,7 @@ export const de: Traduction = {
     daysOne: '{n} Tag',
     alsoForYou: 'Auch für dich',
     reviewLastGame: 'Deine letzte Partie ansehen',
+    reviewLastGameAgainst: 'Deine Partie gegen {adversaire} ansehen',
   },
 
   daily: {
@@ -2646,6 +2690,11 @@ export const de: Traduction = {
     revisionWatch: 'Schau zu: Dieser Zug spielt sich von selbst.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Anhang',
+    appendixInline: 'Anhang',
+  },
+
   lessonExtra: {
     theMoveWas: 'Der Zug war {coup}. Spiel ihn, um weiterzumachen.',
     showMe: 'Zeig es mir',
@@ -2722,6 +2771,7 @@ export const de: Traduction = {
     abandon: 'Dieses Turnier aufgeben',
     playThisGame: 'Diese Partie spielen',
     results: 'Ergebnisse',
+    simulatedTitle: 'Ergebnis nach Elo-Abstand ausgelost; die Partie wurde nicht gespielt.',
     simulated: 'simuliert',
   },
 
@@ -2803,6 +2853,8 @@ export const de: Traduction = {
     registered: 'Angemeldet. Die Arena beginnt zur geplanten Zeit.',
     takeABreak: 'Pause machen',
     paused: 'Pausiert. Deine Punkte bleiben erhalten.',
+    scoring:
+      'Zwei Punkte für einen Sieg, einer für Remis. Ab dem zweiten Sieg in Folge zählt jeder doppelt: So bleibt die Arena bis zuletzt offen.',
   },
 
   watch: {
@@ -2839,13 +2891,33 @@ export const de: Traduction = {
     readOnly: '. Nur zum Zuschauen: Du kannst nicht für andere ziehen.',
   },
 
+  entetes: {
+    tournois: 'Allein gegen den Computer, sofort, oder in einer Arena mit allen, die online sind.',
+  },
+
   tools: {
+    clockBlurb:
+      'Zwei Uhren, ein Inkrement, jeder tippt nach dem Zug auf seine Seite. Mit einem elektronischen Brett verbunden, schreibt sie die Partie mit.',
+    eloBlurb:
+      'Deine Wertungszahl, dein K-Faktor, deine Partien: was dir das Turnier bringt oder kostet, und deine Leistung. Nach der FIDE-Formel.',
     drawTitle: 'Auslosung',
+    drawBlurb:
+      'Wer hat Weiß, wer spielt gegen wen, in welcher Reihenfolge. Eine Auslosung, die alle sehen.',
     arbiterTitle: 'Schiedsrichter-Spickzettel',
+    arbiterBlurb:
+      'Berührte Figur, regelwidriger Zug, Blättchen, reklamiertes Remis: was die FIDE-Regeln sagen, auf einer Seite.',
+    intro:
+      'Was rund ums Brett nützt: als Begleitung einer Partie mit echten Figuren und echtem Gegenüber.',
   },
 
   community: {
     title: 'Gemeinschaft',
+    leaderboardBlurb:
+      'Wer hier spielt und wie stark. Jede Bedenkzeit hat ihre eigene Liste, Puzzles zählen getrennt.',
+    statsBlurb:
+      'Was deine Partien über dein Spiel sagen: die Eröffnung, die dir am wenigsten bringt, die Bedenkzeit, die dir liegt, die Stunde, in der du schlecht spielst.',
+    intro:
+      'Die anderen Spieler und was du mit ihnen machst: dich vergleichen, euch wiederfinden und sehen, was deine Partien über dein Spiel sagen.',
   },
 
   misc: {
@@ -2856,6 +2928,7 @@ export const de: Traduction = {
     alsoIn: 'Auch in {rubrique}',
     glossaryNotOurWord: 'Das Wort „{mot}“ verwenden wir hier nicht. Was du suchst, heißt {termes}.',
     glossaryNoMatch: 'Kein Begriff passt zu „{mot}“.',
+    loading3d: '3D wird geladen…',
     exitFullscreen: 'Vollbild verlassen',
     fullscreen: 'Vollbild',
     dailyQuest: 'Tagesauftrag',
@@ -2895,16 +2968,20 @@ export const de: Traduction = {
     undetailed: 'nicht aufgeschlüsselt',
     footer:
       'Le Coup Parfait – freie Software unter der AGPL-3.0-Lizenz. Keine Werbung, kein Tracking, kein Datenverkauf.',
+    wholeSection: 'der ganze Bereich, groß gezeigt',
   },
 
   quests: {
     left: 'Heute bleiben dir noch {n} Aufträge.',
     leftOne: 'Heute bleibt dir noch {n} Auftrag.',
+    doneToast: '+{xp} Punkte',
+    doneToastStreak: '+{xp} Punkte · Serie: {jours}',
     daily: 'Die Tagesaufgabe lösen',
     dailyAction: 'Zug finden',
     play: 'Partie spielen',
     win: 'Eine Partie gewinnen',
     threePuzzles: '3 Aufgaben in Folge lösen',
+    threePuzzlesDetail: 'drei am selben Tag gelöst',
     solvePuzzles: 'Aufgaben lösen',
   },
 
@@ -2914,6 +2991,7 @@ export const de: Traduction = {
     lastMoveSecondsAgo: 'letzter Zug vor {n} s',
     lastMoveMinutesAgo: 'letzter Zug vor {n} min',
     readMore: 'Weiterlesen',
+    wholeSection: 'der ganze Bereich, groß gezeigt',
     installTitle: 'Le Coup Parfait installieren',
     installIos:
       'Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Das schaltet auf dem iPhone auch die Benachrichtigungen frei.',
@@ -3067,9 +3145,47 @@ export const de: Traduction = {
 
   niveaux: {
     debutant: 'Anfänger',
+    apprenti: 'Lehrling',
     club: 'Verein',
     confirme: 'Erfahren',
     fort: 'Stark',
+    expert: 'Experte',
+  },
+
+  rangs: {
+    poulain: 'Fohlen',
+    cavale: 'Streitross',
+    eclaireur: 'Späher',
+    francTireur: 'Freischütze',
+    stratege: 'Stratege',
+    maitre: 'Meister des Rosses',
+  },
+
+  axes: {
+    capture: {
+      attire: 'Material schlagen',
+      repousse: 'Schlagzüge auslassen',
+    },
+    check: {
+      attire: 'Schach geben',
+      repousse: 'Schachs vermeiden',
+    },
+    pawnPush: {
+      attire: 'die Bauern vorrücken',
+      repousse: 'die Bauern stehen lassen',
+    },
+    development: {
+      attire: 'die Figuren entwickeln',
+      repousse: 'die Entwicklung vernachlässigen',
+    },
+    sacrifice: {
+      attire: 'Material opfern',
+      repousse: 'jedes Opfer ablehnen',
+    },
+    quiet: {
+      attire: 'ruhige Züge spielen',
+      repousse: 'nie ruhig bleiben',
+    },
   },
 
   arbitrage: {
@@ -3162,31 +3278,48 @@ export const de: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} fordert dich zu einer Partie heraus',
+    unrecognisedFormat: 'Format nicht erkannt',
     paste: 'Einfügen',
     asImage: 'Bild',
     flip: 'Drehen',
     clear: 'Leeren',
     remove: 'Entfernen',
+    toMove: 'Am Zug',
+    beforeEachMove: 'Vor jedem Zug',
+    except: 'Außer',
+    syllabus: 'Lehrplan',
     refresh: 'Aktualisieren',
     chapter: 'Kapitel',
     undo: 'Rückgängig',
     options: 'Optionen',
     seeMyTier: 'Meine Stufe ansehen',
+    whichGames: 'Welche Partien anzeigen',
     watch: 'Zuschauen',
     back: 'Zurück',
     startPosition: 'Grundstellung',
+    aNameAndPassword: 'ein Benutzername und ein Passwort',
+    freeNoEmail: 'kostenlos, ohne E-Mail-Pflicht',
+    playArrow: 'Spielen →',
     nextMove: 'Nächster Zug',
     toEnd: 'Ende',
     capturedPieces: 'Geschlagene Figuren',
     send: 'Senden',
     goDeeper: 'Vertiefen',
+    service: 'Dienst',
     load: 'Laden',
+    mainNav: 'Hauptnavigation',
     sections: 'Bereiche',
     needsAccount: 'erfordert ein Konto',
+    quickNav: 'Schnellnavigation',
+    secondaryLinks: 'Weitere Links',
+    erase: 'Löschen',
     invitation: 'Einladung',
+    notification: 'Benachrichtigung',
     giveUp: 'Aufgeben',
     reset: 'Zurücksetzen',
     analyse: 'Analyse',
+    goPlay: 'Spielen gehen',
+    deadLinkShort: 'Link unbrauchbar',
     newRecord: 'Neuer Rekord!',
     show: 'Anzeigen',
     hide: 'Ausblenden',
@@ -3199,6 +3332,14 @@ export const de: Traduction = {
     doorComputer: 'Gegen den Computer spielen',
     createAccount: 'Konto erstellen',
     community: 'Gemeinschaft',
+    communityIntro:
+      'Die anderen Spieler und was du mit ihnen machst: dich vergleichen, euch wiederfinden und sehen, was deine Partien über dein Spiel sagen.',
+    leaderboardBlurb:
+      'Wer hier spielt und wie stark. Jede Bedenkzeit hat ihre eigene Liste, Puzzles zählen getrennt.',
+    friendsBlurb:
+      'Dein Adressbuch: wer online ist, wer dich herausgefordert hat, und der Einladungslink für alle ohne Konto.',
+    statsBlurb:
+      'Was deine Partien über dein Spiel sagen: die Eröffnung, die dir am wenigsten bringt, die Bedenkzeit, die dir liegt, die Stunde, in der du schlecht spielst.',
     serverDown: 'Der Server ist nicht erreichbar.',
     changeAvatar: 'Avatar ändern',
     pickAvatar: 'Avatar wählen',
@@ -3211,10 +3352,18 @@ export const de: Traduction = {
     replayAnswer: 'Antwort noch einmal anhören',
     askPlaceholder: 'Stell deine Frage…',
     askAboutPosition: 'Stell deine Frage zu dieser Stellung',
+    driverChessnutUsb: 'Chessnut per Kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimentell)',
+    driverMillenniumUsb: 'Millennium per Kabel',
+    driverMillenniumUsbModels: 'ChessLink über USB',
+    driverPegasusModels: 'Präsenzerkennung, mit LEDs',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (ohne LEDs)',
     noBluetooth: 'Dieser Browser unterstützt kein Bluetooth.',
     noHid: 'Dieser Browser unterstützt kein WebHID.',
     noSerial: 'Dieser Browser unterstützt kein Web Serial.',
+    noStreams: 'Der serielle Anschluss erlaubt weder Lesen noch Schreiben.',
     connectFailed: 'Verbindung nicht möglich.',
+    gattFailed: 'GATT-Verbindung fehlgeschlagen.',
     noCardChosen: 'Kein Brett ausgewählt.',
     cardDisconnected: 'Brett getrennt.',
     cardDisconnectedWhy: 'Brett getrennt: {raison}',
@@ -3249,6 +3398,8 @@ export const de: Traduction = {
     maiaDown: 'Maia ist nicht erreichbar.',
     engineCouldntPlay:
       'Die Engine konnte nicht ziehen. Versuch es noch einmal oder lade die Seite neu.',
+    unreadableResponse: 'Unlesbare Antwort des Anbieters.',
+    noStream: 'Der Anbieter hat keinen Datenstrom geliefert.',
     evalOverTime: 'Verlauf der Bewertung während der Partie',
     previousMove: 'Vorheriger Zug',
     seeYouSoon: 'Bis bald!',
@@ -3265,6 +3416,13 @@ export const de: Traduction = {
       'Wertung {categorie}: {depart} am Anfang, {arrivee} heute, über {parties} Partien.',
     askEngineConfirm:
       'Die Engine nach dem besten Zug fragen?\n\nDein Gegenüber erfährt es im Chat der Partie.',
+  },
+
+  announce: {
+    fromTeam: 'Ein Wort vom Team',
+    forYou: 'Nachricht für dich',
+    signed: 'von {auteur}',
+    dismiss: 'Nachricht schließen',
   },
 
   admin: {
@@ -3299,9 +3457,48 @@ export const de: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Schach',
+    avatarChessHint: 'Die Figuren des Spiels, passend zum Thema.',
+    avatarAnimals: 'Tiere',
+    avatarAnimalsHint: 'Am besten erkennbar, wenn sie klein sind.',
+    avatarCreatures: 'Wesen',
+    avatarCreaturesHint: 'Für alle, die das Fantastische mögen.',
+    avatarNature: 'Natur',
+    avatarNatureHint: 'Schlicht, lesbar, ohne Anspruch.',
+    avatarObjects: 'Gegenstände',
+    avatarObjectsHint: 'Ein wenig Charakter, ohne Maskottchen.',
     checkmate: 'Schachmatt',
+    gains: 'Gewinnt {n} Punkte',
+    gainsOne: 'Gewinnt {n} Punkt',
+    loses: 'Verliert {n} Punkte',
+    losesOne: 'Verliert {n} Punkt',
     evenTrade: 'Gleicher Abtausch',
     safeSquare: 'Sicheres Feld',
+    withCheck: ' · Schach',
+    defaultVoice: 'Standardstimme',
+    systemDefaultVoice: 'Standardstimme des Systems',
+    neuralDown: 'Der neuronale Sprachserver antwortet nicht.',
+    engineSlow: 'Die Engine braucht zu lange zum Starten.',
+    engineStopped: 'Engine angehalten',
+    engineNotStarted: 'Engine nicht gestartet',
+    analysisCancelled: 'Analyse abgebrochen',
+    positionRejected: 'Ungültige Stellung: Die Engine kann sie nicht analysieren.',
+    iaUnreadable: 'Unlesbare Antwort des Anbieters.',
+    iaNoStream: 'Der Anbieter hat keinen Datenstrom geliefert.',
+    loading3d: '3D wird geladen…',
+    iaModelUnavailable:
+      'Dieses Modell ist für deinen Schlüssel nicht verfügbar. Wähle ein anderes aus der Liste.',
+    iaKeyRefused: 'Dein Schlüssel wurde abgelehnt. Prüfe ihn in den Einstellungen.',
+    iaOutOfCredit: 'Dein Guthaben bei diesem Anbieter ist aufgebraucht.',
+    iaNoSuchModel: 'Dieses Modell gibt es bei diesem Anbieter nicht. Wähle ein anderes.',
+    iaTooMany: 'Zu viele Anfragen hintereinander. Warte ein paar Sekunden.',
+    iaUnreachable:
+      'Dienst nicht erreichbar. Läuft er auf deinem Rechner, erlaube ihm, Webseiten zu antworten (Variable OLLAMA_ORIGINS bei Ollama).',
+    iaTimeout: 'Der Anbieter hat zu lange gebraucht.',
+    iaPickModel: 'Wähle zuerst ein Modell.',
+    iaEnterKey: 'Gib zuerst deinen Schlüssel ein.',
+    iaServerError: 'Der Anbieter hat Probleme (Fehler {code}). Versuche es gleich noch einmal.',
+    iaNoProvider: 'Kein Anbieter eingerichtet.',
   },
 
   common: {
@@ -3309,6 +3506,8 @@ export const de: Traduction = {
     moveNumber: 'Zug {n}',
     moveNumberLower: 'Zug {n}',
     by: 'von {nom}',
+    evaluation: 'Bewertung: {valeur}',
+    gamesShort: '{n} P.',
     white: 'Weiß',
     black: 'Schwarz',
     bullet: 'Bullet',

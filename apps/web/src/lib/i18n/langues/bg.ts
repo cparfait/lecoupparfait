@@ -578,15 +578,19 @@ export const bg: Traduction = {
 
   myGames: {
     yourUsernameOn: 'името ти в {service}',
+    usernameOn: 'Име в {service}',
     vsComputer: 'Срещу компютъра',
+    local: 'Двама на един екран',
     vsSomeone: 'Срещу някого',
     won: 'Победа',
     lost: 'Загуба',
     title: 'Твоите партии',
+    hint: 'Партиите, изиграни тук. Едно щракване я зарежда, остава само да пуснеш анализа.',
     collapse: 'Свий списъка',
     versus: 'противник: {nom}',
     someOpponent: 'неизвестен',
     level: '· ниво {n}',
+    showOthers: 'Покажи другите партии: {n}',
   },
 
   moveReport: {
@@ -688,6 +692,7 @@ export const bg: Traduction = {
     firstMove: 'Първи ход (Home)',
     previousArrow: 'Предишен ход (стрелка наляво)',
     nextArrow: 'Следващ ход (стрелка надясно)',
+    lastMove: 'Последен ход (End)',
   },
 
   gate: {
@@ -876,6 +881,7 @@ export const bg: Traduction = {
       rewindMate: 'Назад преди мата',
       rewindMateHint:
         'Загубата още се брои. Изиграй края иначе и виж какво е можело да се направи. „Отмени“ връща още по-назад.',
+      pgnEvent: 'Партия в Le Coup Parfait',
       seanceTheme: 'Тема на тренировката',
       seanceNever: 'Темата не се появи в тази партия. Случва се: опитай същата тренировка в друга.',
       seanceFor: 'в твоя полза',
@@ -1767,6 +1773,18 @@ export const bg: Traduction = {
     otherQuests: 'Виж другите задачи: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Чуй за какво става дума: {nom}',
+    forWhite: 'за белите',
+    forBlack: 'за черните',
+    whitePlan: 'Планът на белите',
+    blackPlan: 'Планът на черните',
+    structure: 'Структурата',
+    trap: 'Капанът',
+    guidedLesson: 'Урокът с насоки',
+    seeOnBoard: 'Виж на дъската',
+  },
+
   errors: {
     somethingWrong: 'Нещо се обърка',
     somethingWrongHint:
@@ -1796,12 +1814,16 @@ export const bg: Traduction = {
     none: 'Няма арени',
     noneSignedIn: 'Създай арена: започва след пет минути, другите ще успеят да дойдат.',
     noneSignedOut: 'Влез, за да създадеш арена.',
+    footer:
+      'Арената си струва само с много хора: с трима е маскирана чакалня. Предупреди приятелите си, преди да отвориш.',
   },
 
   openings: {
+    englishName: 'Английско име: {nom}',
     movesCount: 'ходове: {n}',
     movesCountOne: 'ходове: {n}',
     gamesCount: '{n} партии',
+    moveGames: '{coup}, партии: {n}',
     title: 'Дебюти',
     whiteWins: 'Белите',
     blackWins: 'Черните',
@@ -1810,14 +1832,28 @@ export const bg: Traduction = {
     bothColoursAfter:
       '— това е учебна дъска, никой не отговаря. Върви ход по ход и виж накъде води всеки клон.',
     stakesLink: 'Какъв е залогът в клубните дебюти ({n})',
+    exactlyListed: 'Позицията е записана точно.',
+    lastKnown: 'Последна известна позиция: ход {n}. Нататък няма теория.',
+    startHint:
+      'Изиграй първи ход на дъската или избери дебют от списъка. Всеки клон има име и код: ще видиш как дебютът се изяснява.',
     unlisted: 'Тази позиция не е в каталога. Изиграй познат ход или избери дебют.',
     continuations: 'Теоретични продължения',
     searchOpening: 'Търси дебют или ECO код…',
+    searchAria: 'Търси дебют',
     searchTitle: 'Търси дебют',
+    searchHint: 'Напиши име (сицилианска, френска, дамски гамбит) или избери том от ECO по-горе.',
+    datasetNote: 'Данни {source}, обществено достояние (CC0).',
     bandBeginner: 'Начинаещ',
     bandClub: 'Клуб',
     bandStrong: 'Силни',
     whatIsPlayed: 'Какво се играе тук',
+    coverageBefore: 'Статистиката обхваща първите ходове:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Нататък всяка позиция е твърде рядка, за да означава нещо един процент.',
+    tooRare:
+      'По-малко от четирийсет партии на това ниво от тази позиция: твърде малко за честен извод. Вече си извън утъпканите пътеки.',
+    footer:
+      'Партии: {parties} · ход {coup} от {total} обхванати · вторият процент е резултатът на страната на ход, ремито се брои за половин точка.',
   },
 
   career: {
@@ -1897,6 +1933,7 @@ export const bg: Traduction = {
     ratedSuffix: ' · за рейтинг',
     join: 'Включи се',
     deleteGame: 'Изтрий тази партия',
+    expired: 'изтекло',
     expiresIn: 'изтича след {temps}',
     online: 'На линия',
     offline: 'Извън линия',
@@ -1927,6 +1964,9 @@ export const bg: Traduction = {
     unavailable: 'Профилът не е достъпен',
     addressConfirmed: 'Адресът е потвърден: {adresse}',
     eloAndPeak: 'Ело {elo} · най-високо {record}',
+    winsShort: '{n} П',
+    drawsShort: '{n} Р',
+    lossesShort: '{n} З',
     statistics: 'Статистика',
     weaknesses: 'За упражнение',
     memberSinceDate: 'Член от {date}',
@@ -2168,6 +2208,7 @@ export const bg: Traduction = {
     neuralUnavailable: 'Естественият глас не е достъпен: говори гласът на устройството.',
     language: 'Език',
     languageHint: 'Езикът на приложението. Уроците и обясненията остават на френски или английски.',
+    languageGroupLabel: 'Език на интерфейса',
     languageCoverage:
       'Френският и английският са пълни. На другите езици липсващото се показва на английски.',
     account: 'Профил',
@@ -2250,6 +2291,7 @@ export const bg: Traduction = {
     seeTheMap: 'Виж картата',
     hello: 'Здравей, {pseudo}',
     startCareer: 'Започни кариерата си',
+    reviewPath: 'Виж изминатия път',
     start: 'Започни',
     analyseAGame: 'Анализирай партия',
   },
@@ -2286,6 +2328,7 @@ export const bg: Traduction = {
     daysOne: '{n} ден',
     alsoForYou: 'Още за теб',
     reviewLastGame: 'Прегледай последната си партия',
+    reviewLastGameAgainst: 'Прегледай партията си срещу {adversaire}',
   },
 
   daily: {
@@ -2498,6 +2541,11 @@ export const bg: Traduction = {
     revisionWatch: 'Гледай: този ход се играе сам.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Приложение',
+    appendixInline: 'приложение',
+  },
+
   lessonExtra: {
     theMoveWas: 'Ходът беше {coup}. Изиграй го, за да продължиш.',
     showMe: 'Покажи ми',
@@ -2572,6 +2620,7 @@ export const bg: Traduction = {
     abandon: 'Напусни този турнир',
     playThisGame: 'Изиграй тази партия',
     results: 'Резултати',
+    simulatedTitle: 'Резултатът е изтеглен според разликата в рейтинга; партията не е играна.',
     simulated: 'симулирана',
   },
 
@@ -2651,6 +2700,8 @@ export const bg: Traduction = {
     registered: 'Записването е прието. Арената започва в обявения час.',
     takeABreak: 'Почини си',
     paused: 'На пауза. Точките ти се пазят.',
+    scoring:
+      'Две точки за победа, една за реми. От втората поредна победа точките се удвояват: така арената може да се спечели до самия край.',
   },
 
   watch: {
@@ -2685,13 +2736,31 @@ export const bg: Traduction = {
     readOnly: '. Само гледане: не можеш да играеш вместо друг.',
   },
 
+  entetes: {
+    tournois: 'Срещу компютъра, веднага, или в арена с онези, които са на линия.',
+  },
+
   tools: {
+    clockBlurb:
+      'Два часовника, добавка, всеки докосва своята страна след хода. Свързан с електронна дъска, записва партията.',
+    eloBlurb:
+      'Рейтингът ти, коефициентът K, партиите: какво ти носи или отнема турнирът, и твоят пърформанс. По формулата на ФИДЕ.',
     drawTitle: 'Жребий',
+    drawBlurb: 'Кой е с белите, кой с кого играе, в какъв ред. Жребий пред очите на всички.',
     arbiterTitle: 'Съдийски пищов',
+    arbiterBlurb:
+      'Докосната фигура, невъзможен ход, флагче, поискано реми: какво казват правилата на ФИДЕ, на една страница.',
+    intro: 'Полезното около дъската: за партия с истински фигури, лице в лице.',
   },
 
   community: {
     title: 'Общност',
+    leaderboardBlurb:
+      'Кой играе тук и на какво ниво. Всяка контрола има своя класация, задачите се броят отделно.',
+    statsBlurb:
+      'Какво говорят партиите за играта ти: дебютът с най-слаб резултат, контролата, която ти приляга, часът, в който не върви.',
+    intro:
+      'Другите играчи и какво правиш с тях: сравнявате се, намирате се и виждаш какво говорят партиите за играта ти.',
   },
 
   misc: {
@@ -2702,6 +2771,7 @@ export const bg: Traduction = {
     alsoIn: 'Още в {rubrique}',
     glossaryNotOurWord: 'Тук не използваме думата „{mot}“. Това, което търсиш, се нарича {termes}.',
     glossaryNoMatch: 'Няма термин за „{mot}“.',
+    loading3d: 'Зарежда се 3D…',
     exitFullscreen: 'Изход от цял екран',
     fullscreen: 'Цял екран',
     dailyQuest: 'Мисия за деня',
@@ -2740,16 +2810,20 @@ export const bg: Traduction = {
     undetailed: 'без подробности',
     footer:
       'Le Coup Parfait – свободен софтуер с лиценз AGPL-3.0. Без реклами, без проследяване, без продажба на данни.',
+    wholeSection: 'целият раздел, в едър вид',
   },
 
   quests: {
     left: 'Оставащи мисии днес: {n}.',
     leftOne: 'Днес ти остава {n} мисия.',
+    doneToast: 'Точки: +{xp}',
+    doneToastStreak: 'Точки: +{xp} · серия: {jours}',
     daily: 'Реши предизвикателството на деня',
     dailyAction: 'Намери хода',
     play: 'Изиграй партия',
     win: 'Спечели партия',
     threePuzzles: 'Реши 3 задачи подред',
+    threePuzzlesDetail: 'три решени за деня',
     solvePuzzles: 'Решавай задачи',
   },
 
@@ -2759,6 +2833,7 @@ export const bg: Traduction = {
     lastMoveSecondsAgo: 'последен ход преди {n} с',
     lastMoveMinutesAgo: 'последен ход преди {n} мин',
     readMore: 'Прочети още',
+    wholeSection: 'целият раздел, в едър вид',
     installTitle: 'Инсталирай Le Coup Parfait',
     installIos:
       'Докосни бутона за споделяне, после „Към началния екран“. Това отключва и известията на iPhone.',
@@ -2909,9 +2984,47 @@ export const bg: Traduction = {
 
   niveaux: {
     debutant: 'Начинаещ',
+    apprenti: 'Чирак',
     club: 'Клуб',
     confirme: 'Напреднал',
     fort: 'Силни',
+    expert: 'Експерт',
+  },
+
+  rangs: {
+    poulain: 'Жребче',
+    cavale: 'Жребец',
+    eclaireur: 'Разузнавач',
+    francTireur: 'Волен стрелец',
+    stratege: 'Стратег',
+    maitre: 'Майстор на Жребеца',
+  },
+
+  axes: {
+    capture: {
+      attire: 'взимане на материал',
+      repousse: 'пропускане на взимане',
+    },
+    check: {
+      attire: 'даване на шах',
+      repousse: 'избягване на шаховете',
+    },
+    pawnPush: {
+      attire: 'придвижване на пешките',
+      repousse: 'задържане на пешките на място',
+    },
+    development: {
+      attire: 'изваждане на фигурите',
+      repousse: 'пренебрегване на развитието',
+    },
+    sacrifice: {
+      attire: 'жертване на материал',
+      repousse: 'отказ от всяка жертва',
+    },
+    quiet: {
+      attire: 'игра с тихи ходове',
+      repousse: 'никога спокойна игра',
+    },
   },
 
   arbitrage: {
@@ -3004,31 +3117,48 @@ export const bg: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} те предизвиква на партия',
+    unrecognisedFormat: 'Неразпознат формат',
     paste: 'Постави',
     asImage: 'Изображение',
     flip: 'Обърни',
     clear: 'Изпразни',
     remove: 'Премахни',
+    toMove: 'На ход',
+    beforeEachMove: 'Преди всеки ход',
+    except: 'Освен',
+    syllabus: 'Програма',
     refresh: 'Опресни',
     chapter: 'Глава',
     undo: 'Отмени',
     options: 'Опции',
     seeMyTier: 'Виж моето стъпало',
+    whichGames: 'Кои партии да се показват',
     watch: 'Гледай',
     back: 'Назад',
     startPosition: 'Начална позиция',
+    aNameAndPassword: 'потребителско име и парола',
+    freeNoEmail: 'безплатно, без задължителен имейл',
+    playArrow: 'Играй →',
     nextMove: 'Следващ ход',
     toEnd: 'Край',
     capturedPieces: 'Взети фигури',
     send: 'Изпрати',
     goDeeper: 'Научи повече',
+    service: 'Услуга',
     load: 'Зареди',
+    mainNav: 'Основна навигация',
     sections: 'Раздели',
     needsAccount: 'изисква профил',
+    quickNav: 'Бърза навигация',
+    secondaryLinks: 'Други връзки',
+    erase: 'Изчисти',
     invitation: 'Покана',
+    notification: 'Известие',
     giveUp: 'Откажи се',
     reset: 'Нулирай',
     analyse: 'Анализирай',
+    goPlay: 'Към игра',
+    deadLinkShort: 'Неизползваема връзка',
     newRecord: 'Нов рекорд!',
     show: 'Покажи',
     hide: 'Скрий',
@@ -3041,6 +3171,14 @@ export const bg: Traduction = {
     doorComputer: 'Играй срещу компютъра',
     createAccount: 'Създай профил',
     community: 'Общност',
+    communityIntro:
+      'Другите играчи и какво правиш с тях: сравнявате се, намирате се и виждаш какво говорят партиите за играта ти.',
+    leaderboardBlurb:
+      'Кой играе тук и на какво ниво. Всяка контрола има своя класация, задачите се броят отделно.',
+    friendsBlurb:
+      'Твоят указател: кой е на линия, кой те е предизвикал и връзката с покана за онези без профил.',
+    statsBlurb:
+      'Какво говорят партиите за играта ти: дебютът с най-слаб резултат, контролата, която ти приляга, часът, в който не върви.',
     serverDown: 'Сървърът не е достъпен.',
     changeAvatar: 'Смени аватара',
     pickAvatar: 'Избери аватар',
@@ -3053,10 +3191,18 @@ export const bg: Traduction = {
     replayAnswer: 'Чуй отговора отново',
     askPlaceholder: 'Задай въпроса си…',
     askAboutPosition: 'Задай въпрос за тази позиция',
+    driverChessnutUsb: 'Chessnut с кабел',
+    driverChessnutUsbModels: 'Air, Air+, Pro (експериментално)',
+    driverMillenniumUsb: 'Millennium с кабел',
+    driverMillenniumUsbModels: 'ChessLink през USB',
+    driverPegasusModels: 'засичане на присъствие, със светодиоди',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (без светодиоди)',
     noBluetooth: 'Този браузър не поддържа Bluetooth.',
     noHid: 'Този браузър не поддържа WebHID.',
     noSerial: 'Този браузър не поддържа Web Serial.',
+    noStreams: 'Серийният порт не дава нито четене, нито запис.',
     connectFailed: 'Свързването не успя.',
+    gattFailed: 'Връзката GATT не успя.',
     noCardChosen: 'Не е избрана дъска.',
     cardDisconnected: 'Дъската е изключена.',
     cardDisconnectedWhy: 'Дъската е изключена: {raison}',
@@ -3090,6 +3236,8 @@ export const bg: Traduction = {
     rowNext: 'Виж останалото от реда',
     maiaDown: 'Няма връзка с Maia.',
     engineCouldntPlay: 'Програмата не можа да изиграе ход. Опитай пак или презареди страницата.',
+    unreadableResponse: 'Нечетим отговор от доставчика.',
+    noStream: 'Доставчикът не върна поток от данни.',
     evalOverTime: 'Как се променя оценката в партията',
     previousMove: 'Предишен ход',
     seeYouSoon: 'До скоро!',
@@ -3105,6 +3253,13 @@ export const bg: Traduction = {
     ratingCurveAria: 'Рейтинг {categorie}: {depart} в началото, {arrivee} днес, партии: {parties}.',
     askEngineConfirm:
       'Да попитаме ли двигателя за най-добрия ход?\n\nСъперникът ще бъде уведомен в чата на партията.',
+  },
+
+  announce: {
+    fromTeam: 'Дума от екипа',
+    forYou: 'Съобщение за теб',
+    signed: 'от {auteur}',
+    dismiss: 'Затвори съобщението',
   },
 
   admin: {
@@ -3139,9 +3294,47 @@ export const bg: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Шах',
+    avatarChessHint: 'Фигурите от играта, за да сме в темата.',
+    avatarAnimals: 'Животни',
+    avatarAnimalsHint: 'Най-разпознаваеми в малък размер.',
+    avatarCreatures: 'Същества',
+    avatarCreaturesHint: 'За онези, които предпочитат въображението.',
+    avatarNature: 'Природа',
+    avatarNatureHint: 'Просто, четливо, без претенции.',
+    avatarObjects: 'Предмети',
+    avatarObjectsHint: 'Малко характер, без талисман.',
     checkmate: 'Мат',
+    gains: 'Печели точки: {n}',
+    gainsOne: 'Печели {n} точка',
+    loses: 'Губи точки: {n}',
+    losesOne: 'Губи {n} точка',
     evenTrade: 'Равен размен',
     safeSquare: 'Безопасно поле',
+    withCheck: ' · шах',
+    defaultVoice: 'глас по подразбиране',
+    systemDefaultVoice: 'системен глас по подразбиране',
+    neuralDown: 'Сървърът за невронен глас не отговаря.',
+    engineSlow: 'Двигателят стартира твърде бавно.',
+    engineStopped: 'Двигателят е спрян',
+    engineNotStarted: 'Двигателят не е стартиран',
+    analysisCancelled: 'Анализът е отменен',
+    positionRejected: 'Невалидна позиция: двигателят не може да я анализира.',
+    iaUnreadable: 'Нечетим отговор от доставчика.',
+    iaNoStream: 'Доставчикът не върна поток от данни.',
+    loading3d: 'Зарежда се 3D…',
+    iaModelUnavailable: 'Този модел не е достъпен за твоя ключ. Избери друг от списъка.',
+    iaKeyRefused: 'Ключът е отхвърлен. Провери го в настройките.',
+    iaOutOfCredit: 'Кредитът ти при този доставчик е изчерпан.',
+    iaNoSuchModel: 'Този модел не съществува при доставчика. Избери друг.',
+    iaTooMany: 'Твърде много заявки една след друга. Изчакай няколко секунди.',
+    iaUnreachable:
+      'Услугата е недостъпна. Ако работи на твоя компютър, разреши ѝ да отговаря на уебстраници (променливата OLLAMA_ORIGINS за Ollama).',
+    iaTimeout: 'Доставчикът отговаря твърде бавно.',
+    iaPickModel: 'Първо избери модел.',
+    iaEnterKey: 'Първо въведи ключа си.',
+    iaServerError: 'Доставчикът има затруднения (грешка {code}). Опитай пак след малко.',
+    iaNoProvider: 'Няма настроен доставчик.',
   },
 
   common: {
@@ -3149,6 +3342,8 @@ export const bg: Traduction = {
     moveNumber: 'Ход {n}',
     moveNumberLower: 'ход {n}',
     by: 'автор: {nom}',
+    evaluation: 'Оценка: {valeur}',
+    gamesShort: '{n} п.',
     white: 'Белите',
     black: 'Черните',
     bullet: 'Bullet',

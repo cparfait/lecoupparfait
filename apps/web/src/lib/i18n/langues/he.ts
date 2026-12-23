@@ -559,15 +559,19 @@ export const he: Traduction = {
 
   myGames: {
     yourUsernameOn: 'השם שלך ב־{service}',
+    usernameOn: 'שם משתמש ב־{service}',
     vsComputer: 'נגד המחשב',
+    local: 'שניים על מסך אחד',
     vsSomeone: 'נגד מישהו',
     won: 'ניצחון',
     lost: 'הפסד',
     title: 'המשחקים שלך',
+    hint: 'אלה ששיחקת כאן. לחיצה אחת טוענת, ונשאר רק להפעיל את הניתוח.',
     collapse: 'כיווץ הרשימה',
     versus: 'נגד {nom}',
     someOpponent: 'יריב לא ידוע',
     level: '· רמה {n}',
+    showOthers: 'להציג את {n} המשחקים האחרים',
   },
 
   moveReport: {
@@ -669,6 +673,7 @@ export const he: Traduction = {
     firstMove: 'המסע הראשון (Home)',
     previousArrow: 'המסע הקודם (חץ שמאלה)',
     nextArrow: 'המסע הבא (חץ ימינה)',
+    lastMove: 'המסע האחרון (End)',
   },
 
   gate: {
@@ -848,6 +853,7 @@ export const he: Traduction = {
       rewindMate: 'חזרה ללפני המט',
       rewindMateHint:
         'ההפסד עדיין נספר. אפשר לשחק את הסוף אחרת ולראות מה היה אפשרי. "ביטול" חוזר עוד אחורה.',
+      pgnEvent: 'משחק Le Coup Parfait',
       seanceTheme: 'נושא האימון',
       seanceNever: 'הנושא לא הופיע במשחק הזה. זה קורה: כדאי לנסות את אותו אימון במשחק אחר.',
       seanceFor: 'לטובתך',
@@ -1714,6 +1720,18 @@ export const he: Traduction = {
     otherQuests: 'למשימות האחרות: {n}',
   },
 
+  stakes: {
+    listenStakes: 'להאזין לעיקר: {nom}',
+    forWhite: 'ללבן',
+    forBlack: 'לשחור',
+    whitePlan: 'התוכנית של הלבן',
+    blackPlan: 'התוכנית של השחור',
+    structure: 'המבנה',
+    trap: 'המלכודת',
+    guidedLesson: 'השיעור המודרך',
+    seeOnBoard: 'לראות על הלוח',
+  },
+
   errors: {
     somethingWrong: 'משהו השתבש',
     somethingWrongHint:
@@ -1742,12 +1760,15 @@ export const he: Traduction = {
     none: 'אין זירה',
     noneSignedIn: 'אפשר ליצור זירה: היא תתחיל בעוד חמש דקות, והאחרים יספיקו להגיע.',
     noneSignedOut: 'צריך להיכנס כדי ליצור זירה.',
+    footer: 'זירה שווה רק עם קהל: בשלושה היא חדר המתנה מחופש. כדאי לספר לחברים לפני שפותחים.',
   },
 
   openings: {
+    englishName: 'השם באנגלית: {nom}',
     movesCount: '{n} מסעים',
     movesCountOne: 'מסע {n}',
     gamesCount: '{n} משחקים',
+    moveGames: '⁦{coup}⁩: {n} משחקים',
     title: 'פתיחות',
     whiteWins: 'לבן',
     blackWins: 'שחור',
@@ -1755,14 +1776,28 @@ export const he: Traduction = {
     bothColours: 'משחקים בשני הצבעים',
     bothColoursAfter: '— זה לוח לימוד, איש לא עונה. מתקדמים מסע אחר מסע ורואים לאן כל ענף מוביל.',
     stakesLink: 'על מה נאבקים ב־{n} פתיחות מועדון',
+    exactlyListed: 'העמדה רשומה בדיוק.',
+    lastKnown: 'העמדה המוכרת האחרונה במסע {n}. יצאת מהתאוריה.',
+    startHint:
+      'אפשר לשחק מסע ראשון על הלוח או לבחור פתיחה מהרשימה. לכל ענף יש שם וקוד: הפתיחה תתבהר תוך כדי.',
     unlisted: 'העמדה הזאת לא בקטלוג. אפשר לשחק מסע מוכר או לבחור פתיחה.',
     continuations: 'המשכים תיאורטיים',
     searchOpening: 'חיפוש פתיחה או קוד ECO…',
+    searchAria: 'חיפוש פתיחה',
     searchTitle: 'חיפוש פתיחה',
+    searchHint: 'אפשר לכתוב שם (סיציליאנית, צרפתית, גמביט המלכה) או לבחור כרך ECO למעלה.',
+    datasetNote: 'נתוני {source}, נחלת הכלל (CC0).',
     bandBeginner: 'מתחילים',
     bandClub: 'מועדון',
     bandStrong: 'חזקים',
     whatIsPlayed: 'מה משחקים כאן',
+    coverageBefore: 'הסטטיסטיקה מכסה את',
+    coverageStrong: '{n} המסעים הראשונים',
+    coverageAfter: '. מעבר לזה כל עמדה נדירה מכדי שלאחוז תהיה משמעות.',
+    tooRare:
+      'פחות מארבעים משחקים ברמה הזאת מהעמדה הזאת: מעט מדי כדי לומר משהו כן. כבר יצאת מהדרך הסלולה.',
+    footer:
+      '{parties} משחקים · מסע {coup} מתוך {total} מכוסים · האחוז השני הוא התוצאה של הצד שבתור, ותיקו שווה חצי נקודה.',
   },
 
   career: {
@@ -1839,6 +1874,7 @@ export const he: Traduction = {
     ratedSuffix: ' · מדורג',
     join: 'הצטרפות',
     deleteGame: 'מחיקת המשחק הזה',
+    expired: 'פג תוקף',
     expiresIn: 'יפוג בעוד {temps}',
     online: 'בחיבור',
     offline: 'לא בחיבור',
@@ -1868,6 +1904,9 @@ export const he: Traduction = {
     unavailable: 'הפרופיל אינו זמין',
     addressConfirmed: 'כתובת מאושרת: {adresse}',
     eloAndPeak: 'אלו {elo} · שיא {record}',
+    winsShort: '{n} נ',
+    drawsShort: '{n} ת',
+    lossesShort: '{n} ה',
     statistics: 'סטטיסטיקה',
     weaknesses: 'לתרגול',
     memberSinceDate: 'חברות מאז {date}',
@@ -2101,6 +2140,7 @@ export const he: Traduction = {
     neuralUnavailable: 'הקול הטבעי אינו זמין: מדבר הקול של המכשיר.',
     language: 'שפה',
     languageHint: 'שפת הממשק. השיעורים וההסברים נשארים בצרפתית או באנגלית.',
+    languageGroupLabel: 'שפת הממשק',
     languageCoverage: 'הצרפתית והאנגלית מלאות. בשפות האחרות, מה שחסר מופיע באנגלית.',
     account: 'חשבון',
     reset: 'שחזור הגדרות ברירת המחדל',
@@ -2182,6 +2222,7 @@ export const he: Traduction = {
     seeTheMap: 'לצפייה במפה',
     hello: 'שלום {pseudo}',
     startCareer: 'להתחיל את הקריירה',
+    reviewPath: 'להביט שוב בדרך',
     start: 'התחלה',
     analyseAGame: 'ניתוח משחק',
   },
@@ -2217,6 +2258,7 @@ export const he: Traduction = {
     daysOne: 'יום {n}',
     alsoForYou: 'גם בשבילך',
     reviewLastGame: 'לעבור על המשחק האחרון',
+    reviewLastGameAgainst: 'לסקור את המשחק מול {adversaire}',
   },
 
   daily: {
@@ -2421,6 +2463,11 @@ export const he: Traduction = {
     revisionWatch: 'שימו לב: המסע הזה קורה מעצמו.',
   },
 
+  lessonNew: {
+    appendixHeading: 'נספח',
+    appendixInline: 'נספח',
+  },
+
   lessonExtra: {
     theMoveWas: 'המסע היה ⁦{coup}⁩. צריך לשחק אותו כדי להמשיך.',
     showMe: 'להראות לי',
@@ -2494,6 +2541,7 @@ export const he: Traduction = {
     abandon: 'פרישה מהטורניר',
     playThisGame: 'לשחק את המשחק הזה',
     results: 'תוצאות',
+    simulatedTitle: 'התוצאה הוגרלה לפי פער הדירוג; המשחק לא שוחק.',
     simulated: 'מדומה',
   },
 
@@ -2573,6 +2621,8 @@ export const he: Traduction = {
     registered: 'נרשמת. הזירה תתחיל בזמן.',
     takeABreak: 'לקחת הפסקה',
     paused: 'בהפסקה. הנקודות שלך נשמרות.',
+    scoring:
+      'שתי נקודות לניצחון, אחת לתיקו. מהניצחון השני ברצף הנקודות מוכפלות: לכן אפשר לנצח בזירה עד הרגע האחרון.',
   },
 
   watch: {
@@ -2606,13 +2656,27 @@ export const he: Traduction = {
     readOnly: '. צפייה בלבד: אי אפשר לשחק במקום מישהו אחר.',
   },
 
+  entetes: {
+    tournois: 'מול המחשב, מיד, או בזירה עם מי שמחובר.',
+  },
+
   tools: {
+    clockBlurb:
+      'שני שעונים, תוספת זמן, וכל צד נוגע בצד שלו אחרי המסע. בחיבור ללוח אלקטרוני הוא גם רושם את המשחק.',
+    eloBlurb: 'הדירוג, מקדם K והמשחקים שלך: מה הטורניר נותן או לוקח, והביצוע שלך. לפי נוסחת FIDE.',
     drawTitle: 'הגרלה',
+    drawBlurb: 'למי הלבן, מי נגד מי ובאיזה סדר. הגרלה לעיני כולם.',
     arbiterTitle: 'דף עזר לשופט',
+    arbiterBlurb: 'כלי שנגעו בו, מסע לא חוקי, דגלון, תביעת תיקו: מה אומרים חוקי FIDE, בעמוד אחד.',
+    intro: 'מה שמועיל מסביב ללוח: ליווי למשחק בכלים אמיתיים, פנים אל פנים.',
   },
 
   community: {
     title: 'קהילה',
+    leaderboardBlurb: 'מי משחק כאן ובאיזו רמה. לכל קצב יש דירוג משלו, וחידות נספרות בנפרד.',
+    statsBlurb:
+      'מה המשחקים מספרים על הסגנון שלך: הפתיחה החלשה ביותר, הקצב שמתאים לך, השעה שבה הולך פחות טוב.',
+    intro: 'השחקנים האחרים ומה שעושים איתם: להשוות, להיפגש שוב ולראות מה המשחקים שלך מספרים עליך.',
   },
 
   misc: {
@@ -2623,6 +2687,7 @@ export const he: Traduction = {
     alsoIn: 'גם ב{rubrique}',
     glossaryNotOurWord: 'כאן לא משתמשים במילה ״{mot}״. מה שחיפשת נקרא {termes}.',
     glossaryNoMatch: 'אין מונח שמתאים ל״{mot}״.',
+    loading3d: 'טוען 3D…',
     exitFullscreen: 'יציאה ממסך מלא',
     fullscreen: 'מסך מלא',
     dailyQuest: 'משימה יומית',
@@ -2661,16 +2726,20 @@ export const he: Traduction = {
     undetailed: 'ללא פירוט',
     footer:
       '‏Le Coup Parfait: תוכנה חופשית ברישיון AGPL-3.0. בלי פרסומות, בלי מעקב, בלי מכירת נתונים.',
+    wholeSection: 'כל המדור, בגדול',
   },
 
   quests: {
     left: 'נשארו לך {n} משימות להיום.',
     leftOne: 'נשארה לך משימה ({n}) להיום.',
+    doneToast: 'נקודות: ⁦+{xp}⁩',
+    doneToastStreak: 'נקודות: ⁦+{xp}⁩ · רצף: {jours}',
     daily: 'לפתור את האתגר היומי',
     dailyAction: 'מציאת המסע',
     play: 'לשחק משחק',
     win: 'לנצח במשחק',
     threePuzzles: 'לפתור 3 חידות ברצף',
+    threePuzzlesDetail: 'שלוש פתורות ביום',
     solvePuzzles: 'לפתור חידות',
   },
 
@@ -2680,6 +2749,7 @@ export const he: Traduction = {
     lastMoveSecondsAgo: 'המהלך האחרון לפני {n} שנ׳',
     lastMoveMinutesAgo: 'המהלך האחרון לפני {n} דק׳',
     readMore: 'קריאה נוספת',
+    wholeSection: 'כל המדור, בגדול',
     installTitle: 'התקנת Le Coup Parfait',
     installIos: 'נוגעים בכפתור השיתוף ואז ב״הוספה למסך הבית״. זה גם מה שמאפשר התראות ב־iPhone.',
     installBlurb: 'סמל במסך הבית, במסך מלא. בלי חנות אפליקציות.',
@@ -2827,9 +2897,47 @@ export const he: Traduction = {
 
   niveaux: {
     debutant: 'מתחילים',
+    apprenti: 'שוליה',
     club: 'מועדון',
     confirme: 'מתקדמים',
     fort: 'חזקים',
+    expert: 'מומחה',
+  },
+
+  rangs: {
+    poulain: 'סייח',
+    cavale: 'אביר דהרה',
+    eclaireur: 'סייר',
+    francTireur: 'צלף',
+    stratege: 'אסטרטג',
+    maitre: 'אמן הדהרה',
+  },
+
+  axes: {
+    capture: {
+      attire: 'לקיחת חומר',
+      repousse: 'ויתור על לקיחה',
+    },
+    check: {
+      attire: 'מתן שח',
+      repousse: 'הימנעות משחים',
+    },
+    pawnPush: {
+      attire: 'קידום הרגלים',
+      repousse: 'השארת הרגלים במקומם',
+    },
+    development: {
+      attire: 'הוצאת הכלים',
+      repousse: 'הזנחת הפיתוח',
+    },
+    sacrifice: {
+      attire: 'הקרבת חומר',
+      repousse: 'סירוב לכל הקרבה',
+    },
+    quiet: {
+      attire: 'משחק במסעים שקטים',
+      repousse: 'אף פעם לא בשקט',
+    },
   },
 
   arbitrage: {
@@ -2921,31 +3029,48 @@ export const he: Traduction = {
 
   bits: {
     challengeFrom: 'אתגר למשחק מאת {pseudo}',
+    unrecognisedFormat: 'הפורמט לא זוהה',
     paste: 'הדבקה',
     asImage: 'תמונה',
     flip: 'היפוך',
     clear: 'ריקון',
     remove: 'הסרה',
+    toMove: 'התור',
+    beforeEachMove: 'לפני כל מסע',
+    except: 'חוץ מ:',
+    syllabus: 'תוכנית',
     refresh: 'רענון',
     chapter: 'פרק',
     undo: 'ביטול',
     options: 'אפשרויות',
     seeMyTier: 'לצפייה בדרגה שלי',
+    whichGames: 'אילו משחקים להציג',
     watch: 'צפייה',
     back: 'חזרה',
     startPosition: 'עמדת הפתיחה',
+    aNameAndPassword: 'שם משתמש וסיסמה',
+    freeNoEmail: 'חינם, בלי דואר אלקטרוני חובה',
+    playArrow: 'לשחק ←',
     nextMove: 'המסע הבא',
     toEnd: 'סוף',
     capturedPieces: 'כלים שהוכו',
     send: 'שליחה',
     goDeeper: 'להעמיק',
+    service: 'שירות',
     load: 'טעינה',
+    mainNav: 'ניווט ראשי',
     sections: 'מדורים',
     needsAccount: 'דורש חשבון',
+    quickNav: 'ניווט מהיר',
+    secondaryLinks: 'קישורים נוספים',
+    erase: 'ניקוי',
     invitation: 'הזמנה',
+    notification: 'התראה',
     giveUp: 'לוותר',
     reset: 'איפוס',
     analyse: 'ניתוח',
+    goPlay: 'קדימה לשחק',
+    deadLinkShort: 'קישור לא שמיש',
     newRecord: 'שיא חדש!',
     show: 'הצגה',
     hide: 'הסתרה',
@@ -2958,6 +3083,12 @@ export const he: Traduction = {
     doorComputer: 'לשחק נגד המחשב',
     createAccount: 'יצירת חשבון',
     community: 'קהילה',
+    communityIntro:
+      'השחקנים האחרים ומה שעושים איתם: להשוות, להיפגש שוב ולראות מה המשחקים שלך מספרים עליך.',
+    leaderboardBlurb: 'מי משחק כאן ובאיזו רמה. לכל קצב יש דירוג משלו, וחידות נספרות בנפרד.',
+    friendsBlurb: 'פנקס הכתובות שלך: מי מחובר, מי שלח לך אתגר, וקישור הזמנה למי שעוד אין לו חשבון.',
+    statsBlurb:
+      'מה המשחקים מספרים על הסגנון שלך: הפתיחה החלשה ביותר, הקצב שמתאים לך, השעה שבה הולך פחות טוב.',
     serverDown: 'השרת לא זמין.',
     changeAvatar: 'החלפת אווטאר',
     pickAvatar: 'בחירת אווטאר',
@@ -2970,10 +3101,18 @@ export const he: Traduction = {
     replayAnswer: 'האזנה חוזרת לתשובה',
     askPlaceholder: 'כאן שואלים…',
     askAboutPosition: 'אפשר לשאול כאן על העמדה הזאת',
+    driverChessnutUsb: '‏Chessnut בכבל',
+    driverChessnutUsbModels: '‏Air, Air+, Pro (ניסיוני)',
+    driverMillenniumUsb: '‏Millennium בכבל',
+    driverMillenniumUsbModels: '‏ChessLink ב־USB',
+    driverPegasusModels: 'זיהוי נוכחות כלים, עם נורות LED',
+    driverDgtModels: '‏e-Board, Smart Board, USB-C (בלי נורות LED)',
     noBluetooth: 'הדפדפן הזה לא תומך ב־Bluetooth.',
     noHid: 'הדפדפן הזה לא תומך ב־WebHID.',
     noSerial: 'הדפדפן הזה לא תומך ב־Web Serial.',
+    noStreams: 'היציאה הטורית לא מאפשרת קריאה או כתיבה.',
     connectFailed: 'לא ניתן להתחבר.',
+    gattFailed: 'חיבור GATT נכשל.',
     noCardChosen: 'לא נבחר לוח.',
     cardDisconnected: 'הלוח התנתק.',
     cardDisconnectedWhy: 'הלוח התנתק: {raison}',
@@ -3007,6 +3146,8 @@ export const he: Traduction = {
     rowNext: 'להמשך השורה',
     maiaDown: 'אין גישה ל־Maia.',
     engineCouldntPlay: 'המנוע לא הצליח לשחק. אפשר לנסות שוב או לרענן את הדף.',
+    unreadableResponse: 'תשובה לא קריאה מהספק.',
+    noStream: 'הספק לא שלח זרם נתונים.',
     evalOverTime: 'השתנות ההערכה לאורך המשחק',
     previousMove: 'המהלך הקודם',
     seeYouSoon: 'להתראות!',
@@ -3022,6 +3163,13 @@ export const he: Traduction = {
     ratingCurveAria:
       'דירוג {categorie}: ⁦{depart}⁩ בהתחלה, ⁦{arrivee}⁩ היום, לאורך {parties} משחקים.',
     askEngineConfirm: 'לבקש מהמנוע את המהלך הטוב ביותר?\n\nהיריב יקבל על כך הודעה בצ׳אט של המשחק.',
+  },
+
+  announce: {
+    fromTeam: 'מילה מהצוות',
+    forYou: 'הודעה בשבילך',
+    signed: 'מאת {auteur}',
+    dismiss: 'לסגור את ההודעה',
   },
 
   admin: {
@@ -3056,9 +3204,47 @@ export const he: Traduction = {
   },
 
   parts: {
+    avatarChess: 'שחמט',
+    avatarChessHint: 'כלי המשחק, כדי להישאר בנושא.',
+    avatarAnimals: 'חיות',
+    avatarAnimalsHint: 'הכי קל לזהות בקטן.',
+    avatarCreatures: 'יצורים',
+    avatarCreaturesHint: 'למי שמעדיפים דמיון.',
+    avatarNature: 'טבע',
+    avatarNatureHint: 'פשוט, קריא, בלי יומרות.',
+    avatarObjects: 'חפצים',
+    avatarObjectsHint: 'קצת אופי, בלי קמע.',
     checkmate: 'מט',
+    gains: 'רווח: {n} נקודות',
+    gainsOne: 'רווח: נקודה {n}',
+    loses: 'הפסד: {n} נקודות',
+    losesOne: 'הפסד: נקודה {n}',
     evenTrade: 'חילוף שווה',
     safeSquare: 'משבצת בטוחה',
+    withCheck: ' · שח',
+    defaultVoice: 'קול ברירת מחדל',
+    systemDefaultVoice: 'קול ברירת המחדל של המערכת',
+    neuralDown: 'שרת הקול העצבי לא משיב.',
+    engineSlow: 'המנוע לוקח יותר מדי זמן לעלות.',
+    engineStopped: 'המנוע נעצר',
+    engineNotStarted: 'המנוע לא הופעל',
+    analysisCancelled: 'הניתוח בוטל',
+    positionRejected: 'עמדה לא חוקית: המנוע לא יכול לנתח אותה.',
+    iaUnreadable: 'תשובה לא קריאה מהספק.',
+    iaNoStream: 'הספק לא שלח זרם נתונים.',
+    loading3d: 'טוען 3D…',
+    iaModelUnavailable: 'המודל הזה לא זמין למפתח שלך. אפשר לבחור אחר מהרשימה.',
+    iaKeyRefused: 'המפתח נדחה. כדאי לבדוק אותו בהגדרות.',
+    iaOutOfCredit: 'היתרה שלך אצל הספק הזה נגמרה.',
+    iaNoSuchModel: 'המודל הזה לא קיים אצל הספק. אפשר לבחור אחר.',
+    iaTooMany: 'יותר מדי בקשות ברצף. כדאי לחכות כמה שניות.',
+    iaUnreachable:
+      'השירות לא נגיש. אם הוא רץ על המחשב שלך, צריך להתיר לו להשיב לדפי אינטרנט (המשתנה OLLAMA_ORIGINS ב־Ollama).',
+    iaTimeout: 'הספק השיב לאט מדי.',
+    iaPickModel: 'קודם יש לבחור מודל.',
+    iaEnterKey: 'קודם יש להזין את המפתח.',
+    iaServerError: 'לספק יש תקלה (שגיאה {code}). אפשר לנסות שוב עוד רגע.',
+    iaNoProvider: 'לא הוגדר ספק.',
   },
 
   common: {
@@ -3066,6 +3252,8 @@ export const he: Traduction = {
     moveNumber: 'מסע {n}',
     moveNumberLower: 'מסע {n}',
     by: 'מאת {nom}',
+    evaluation: 'הערכה: ⁦{valeur}⁩',
+    gamesShort: "{n} מ'",
     white: 'לבן',
     black: 'שחור',
     bullet: 'בולט',

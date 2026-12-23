@@ -574,15 +574,19 @@ export const lt: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tavo vardas {service}',
+    usernameOn: '„{service}“ vartotojo vardas',
     vsComputer: 'Prieš kompiuterį',
+    local: 'Dviese prie vieno ekrano',
     vsSomeone: 'Prieš ką nors',
     won: 'Pergalė',
     lost: 'Pralaimėjimas',
     title: 'Tavo partijos',
+    hint: 'Čia sužaistos partijos. Vienas spustelėjimas ją įkelia, lieka tik paleisti analizę.',
     collapse: 'Suskleisti sąrašą',
     versus: 'varžovas: {nom}',
     someOpponent: 'nežinomas',
     level: '· {n} lygis',
+    showOthers: 'Rodyti kitas partijas: {n}',
   },
 
   moveReport: {
@@ -684,6 +688,7 @@ export const lt: Traduction = {
     firstMove: 'Pirmas ėjimas (Home)',
     previousArrow: 'Ankstesnis ėjimas (rodyklė kairėn)',
     nextArrow: 'Kitas ėjimas (rodyklė dešinėn)',
+    lastMove: 'Paskutinis ėjimas (End)',
   },
 
   gate: {
@@ -873,6 +878,7 @@ export const lt: Traduction = {
       rewindMate: 'Grįžti prieš matą',
       rewindMateHint:
         'Pralaimėjimas vis tiek įskaitomas. Sužaisk pabaigą kitaip ir pamatyk, ką buvo galima padaryti. „Atšaukti“ grąžina dar toliau.',
+      pgnEvent: '„Le Coup Parfait“ partija',
       seanceTheme: 'Užsiėmimo tema',
       seanceNever: 'Tema šioje partijoje nepasirodė. Taip nutinka: išbandyk tą patį kitoje.',
       seanceFor: 'tavo naudai',
@@ -1764,6 +1770,18 @@ export const lt: Traduction = {
     otherQuests: 'Žiūrėti kitas užduotis: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Išgirsk, kas svarbu: {nom}',
+    forWhite: 'baltiesiems',
+    forBlack: 'juodiesiems',
+    whitePlan: 'Baltųjų planas',
+    blackPlan: 'Juodųjų planas',
+    structure: 'Struktūra',
+    trap: 'Spąstai',
+    guidedLesson: 'Pamoka su patarimais',
+    seeOnBoard: 'Žiūrėti lentoje',
+  },
+
   errors: {
     somethingWrong: 'Kažkas nepavyko',
     somethingWrongHint:
@@ -1793,12 +1811,16 @@ export const lt: Traduction = {
     none: 'Arenų nėra',
     noneSignedIn: 'Sukurk areną: ji prasidės po penkių minučių, kiti spės ateiti.',
     noneSignedOut: 'Prisijunk, kad sukurtum areną.',
+    footer:
+      'Arenai reikia minios: trise tai persirengusi laukiamoji. Pranešk draugams prieš ją atveriant.',
   },
 
   openings: {
+    englishName: 'Angliškas pavadinimas: {nom}',
     movesCount: 'ėjimai: {n}',
     movesCountOne: 'ėjimai: {n}',
     gamesCount: 'Partijos: {n}',
+    moveGames: '{coup}, partijos: {n}',
     title: 'Debiutai',
     whiteWins: 'Baltieji',
     blackWins: 'Juodieji',
@@ -1807,14 +1829,29 @@ export const lt: Traduction = {
     bothColoursAfter:
       '— tai mokymosi lenta, niekas neatsako. Eik ėjimas po ėjimo ir žiūrėk, kur veda kiekviena šaka.',
     stakesLink: 'Kas svarbu klubo debiutuose ({n})',
+    exactlyListed: 'Pozicija užregistruota tiksliai.',
+    lastKnown: 'Paskutinė žinoma pozicija: {n} ėjimas. Toliau teorijos nebėra.',
+    startHint:
+      'Atlik pirmą ėjimą lentoje arba pasirink debiutą iš sąrašo. Kiekviena šaka turi pavadinimą ir kodą: matysi, kaip debiutas tikslėja.',
     unlisted: 'Šios pozicijos kataloge nėra. Atlik žinomą ėjimą arba pasirink debiutą.',
     continuations: 'Teoriniai tęsiniai',
     searchOpening: 'Ieškoti debiuto arba ECO kodo…',
+    searchAria: 'Ieškoti debiuto',
     searchTitle: 'Ieškoti debiuto',
+    searchHint:
+      'Įrašyk pavadinimą (siciliška, prancūziška, valdovės gambitas) arba viršuje pasirink ECO tomą.',
+    datasetNote: 'Duomenys {source}, viešoji nuosavybė (CC0).',
     bandBeginner: 'Pradedantysis',
     bandClub: 'Klubas',
     bandStrong: 'Stiprūs',
     whatIsPlayed: 'Kas čia žaidžiama',
+    coverageBefore: 'Statistika apima pirmuosius ėjimus:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Toliau kiekviena pozicija per reta, kad procentas ką nors reikštų.',
+    tooRare:
+      'Mažiau nei keturiasdešimt partijų šiame lygyje iš šios pozicijos: per mažai sąžiningai išvadai. Tai jau nepraminti takai.',
+    footer:
+      'Partijos: {parties} · ėjimas {coup} iš {total} aprėptų · antras procentas yra ėjimą turinčios pusės rezultatas, lygiosios verta pusės taško.',
   },
 
   career: {
@@ -1896,6 +1933,7 @@ export const lt: Traduction = {
     ratedSuffix: ' · reitinginė',
     join: 'Prisijungti',
     deleteGame: 'Ištrinti šią partiją',
+    expired: 'baigėsi',
     expiresIn: 'baigsis po {temps}',
     online: 'Prisijungę',
     offline: 'Neprisijungę',
@@ -1926,6 +1964,9 @@ export const lt: Traduction = {
     unavailable: 'Profilis neprieinamas',
     addressConfirmed: 'Adresas patvirtintas: {adresse}',
     eloAndPeak: 'Elo {elo} · aukščiausias {record}',
+    winsShort: '{n} P',
+    drawsShort: '{n} L',
+    lossesShort: '{n} Pr',
     statistics: 'Statistika',
     weaknesses: 'Lavinti',
     memberSinceDate: 'Narys nuo {date}',
@@ -2164,6 +2205,7 @@ export const lt: Traduction = {
     neuralUnavailable: 'Natūralus balsas nepasiekiamas: kalba įrenginio balsas.',
     language: 'Kalba',
     languageHint: 'Programėlės kalba. Pamokos ir paaiškinimai lieka prancūzų arba anglų kalba.',
+    languageGroupLabel: 'Sąsajos kalba',
     languageCoverage:
       'Prancūzų ir anglų kalbos išbaigtos. Kitose kalbose trūkstami tekstai rodomi angliškai.',
     account: 'Paskyra',
@@ -2247,6 +2289,7 @@ export const lt: Traduction = {
     seeTheMap: 'Žiūrėti žemėlapį',
     hello: 'Labas, {pseudo}',
     startCareer: 'Pradėti karjerą',
+    reviewPath: 'Pažvelgti į nueitą kelią',
     start: 'Pradėti',
     analyseAGame: 'Analizuoti partiją',
   },
@@ -2283,6 +2326,7 @@ export const lt: Traduction = {
     daysOne: '{n} diena',
     alsoForYou: 'Dar tau',
     reviewLastGame: 'Peržiūrėti paskutinę partiją',
+    reviewLastGameAgainst: 'Peržiūrėti partiją prieš: {adversaire}',
   },
 
   daily: {
@@ -2494,6 +2538,11 @@ export const lt: Traduction = {
     revisionWatch: 'Žiūrėk: šis ėjimas atliekamas pats.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Priedas',
+    appendixInline: 'priedas',
+  },
+
   lessonExtra: {
     theMoveWas: 'Ėjimas buvo {coup}. Padaryk jį ir tęsk.',
     showMe: 'Parodyk',
@@ -2568,6 +2617,7 @@ export const lt: Traduction = {
     abandon: 'Palikti šį turnyrą',
     playThisGame: 'Žaisti šią partiją',
     results: 'Rezultatai',
+    simulatedTitle: 'Rezultatas ištrauktas burtais pagal reitingų skirtumą; partija nežaista.',
     simulated: 'imituota',
   },
 
@@ -2647,6 +2697,8 @@ export const lt: Traduction = {
     registered: 'Registracija priimta. Arena prasidės numatytu laiku.',
     takeABreak: 'Padaryti pertrauką',
     paused: 'Pristabdyta. Taškai išsaugomi.',
+    scoring:
+      'Du taškai už pergalę, vienas už lygiąsias. Nuo antros pergalės iš eilės taškai dvigubėja: todėl areną galima laimėti iki pat pabaigos.',
   },
 
   watch: {
@@ -2682,13 +2734,31 @@ export const lt: Traduction = {
     readOnly: '. Tik peržiūra: už kitą eiti negalima.',
   },
 
+  entetes: {
+    tournois: 'Prieš kompiuterį, tuoj pat, arba arenoje su prisijungusiais.',
+  },
+
   tools: {
+    clockBlurb:
+      'Du laikrodžiai, priedas, kiekvienas po ėjimo paliečia savo pusę. Sujungtas su elektronine lenta užrašo partiją.',
+    eloBlurb:
+      'Tavo reitingas, K koeficientas, partijos: ką turnyras duoda ar atima, ir tavo pasirodymas. Pagal FIDE formulę.',
     drawTitle: 'Burtai',
+    drawBlurb: 'Kam baltieji, kas su kuo žaidžia, kokia tvarka. Burtai visų akivaizdoje.',
     arbiterTitle: 'Teisėjo atmintinė',
+    arbiterBlurb:
+      'Paliesta figūra, neleistinas ėjimas, vėliavėlė, reikalaujamos lygiosios: ką sako FIDE taisyklės, viename puslapyje.',
+    intro: 'Kas pravartu aplink lentą: partijai tikromis figūromis, akis į akį.',
   },
 
   community: {
     title: 'Bendruomenė',
+    leaderboardBlurb:
+      'Kas čia žaidžia ir kokiu lygiu. Kiekviena laiko kontrolė turi savo lentelę, uždaviniai skaičiuojami atskirai.',
+    statsBlurb:
+      'Ką partijos sako apie tavo žaidimą: prasčiausias debiutas, tau tinkama laiko kontrolė, valanda, kai nesiseka.',
+    intro:
+      'Kiti žaidėjai ir ką su jais veiki: palygini save, randate vieni kitus ir žiūri, ką partijos sako apie tavo žaidimą.',
   },
 
   misc: {
@@ -2699,6 +2769,7 @@ export const lt: Traduction = {
     alsoIn: 'Taip pat skiltyje {rubrique}',
     glossaryNotOurWord: 'Žodžio „{mot}“ čia nevartojame. Tai, ko ieškai, vadinasi {termes}.',
     glossaryNoMatch: 'Joks terminas neatitinka „{mot}“.',
+    loading3d: 'Įkeliama 3D…',
     exitFullscreen: 'Išeiti iš viso ekrano',
     fullscreen: 'Visas ekranas',
     dailyQuest: 'Dienos užduotis',
@@ -2737,16 +2808,20 @@ export const lt: Traduction = {
     undetailed: 'neišskaidyta',
     footer:
       'Le Coup Parfait – laisvoji programinė įranga pagal AGPL-3.0 licenciją. Be reklamos, be sekimo, be duomenų pardavimo.',
+    wholeSection: 'visas skyrius, stambiai',
   },
 
   quests: {
     left: 'Šiandien likusios užduotys: {n}.',
     leftOne: 'Šiandien tau liko {n} užduotis.',
+    doneToast: 'Taškai: +{xp}',
+    doneToastStreak: 'Taškai: +{xp} · serija: {jours}',
     daily: 'Įveik dienos iššūkį',
     dailyAction: 'Rasti ėjimą',
     play: 'Žaisti partiją',
     win: 'Laimėk partiją',
     threePuzzles: 'Išspręsk 3 uždavinius iš eilės',
+    threePuzzlesDetail: 'trys išspręsti per dieną',
     solvePuzzles: 'Spręsk uždavinius',
   },
 
@@ -2756,6 +2831,7 @@ export const lt: Traduction = {
     lastMoveSecondsAgo: 'paskutinis ėjimas prieš {n} s',
     lastMoveMinutesAgo: 'paskutinis ėjimas prieš {n} min',
     readMore: 'Skaityti toliau',
+    wholeSection: 'visas skyrius, stambiai',
     installTitle: 'Įdiegti Le Coup Parfait',
     installIos:
       'Paliesk bendrinimo mygtuką, tada „Pridėti prie pradžios ekrano“. Taip iPhone įjungiami ir pranešimai.',
@@ -2906,9 +2982,47 @@ export const lt: Traduction = {
 
   niveaux: {
     debutant: 'Pradedantysis',
+    apprenti: 'Pameistrys',
     club: 'Klubas',
     confirme: 'Pažengęs',
     fort: 'Stiprūs',
+    expert: 'Ekspertas',
+  },
+
+  rangs: {
+    poulain: 'Kumeliukas',
+    cavale: 'Žirgas',
+    eclaireur: 'Žvalgas',
+    francTireur: 'Laisvasis šaulys',
+    stratege: 'Strategas',
+    maitre: 'Žirgo meistras',
+  },
+
+  axes: {
+    capture: {
+      attire: 'materialo kirtimas',
+      repousse: 'kirtimo praleidimas',
+    },
+    check: {
+      attire: 'šacho skelbimas',
+      repousse: 'šachų vengimas',
+    },
+    pawnPush: {
+      attire: 'pėstininkų stūmimas',
+      repousse: 'pėstininkų laikymas vietoje',
+    },
+    development: {
+      attire: 'figūrų išvedimas',
+      repousse: 'vystymosi apleidimas',
+    },
+    sacrifice: {
+      attire: 'materialo aukojimas',
+      repousse: 'bet kokios aukos atsisakymas',
+    },
+    quiet: {
+      attire: 'ramių ėjimų žaidimas',
+      repousse: 'niekada ramiai',
+    },
   },
 
   arbitrage: {
@@ -3001,31 +3115,48 @@ export const lt: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} kviečia tave į partiją',
+    unrecognisedFormat: 'Formatas neatpažintas',
     paste: 'Įklijuoti',
     asImage: 'Paveikslėlis',
     flip: 'Apversti',
     clear: 'Išvalyti',
     remove: 'Pašalinti',
+    toMove: 'Ėjimas',
+    beforeEachMove: 'Prieš kiekvieną ėjimą',
+    except: 'Išskyrus',
+    syllabus: 'Programa',
     refresh: 'Atnaujinti',
     chapter: 'Skyrius',
     undo: 'Atšaukti',
     options: 'Parinktys',
     seeMyTier: 'Žiūrėti mano pakopą',
+    whichGames: 'Kurias partijas rodyti',
     watch: 'Žiūrėti',
     back: 'Atgal',
     startPosition: 'Pradinė pozicija',
+    aNameAndPassword: 'vartotojo vardas ir slaptažodis',
+    freeNoEmail: 'nemokamai, el. paštas neprivalomas',
+    playArrow: 'Žaisti →',
     nextMove: 'Kitas ėjimas',
     toEnd: 'Pabaiga',
     capturedPieces: 'Nukirstos figūros',
     send: 'Siųsti',
     goDeeper: 'Gilintis',
+    service: 'Paslauga',
     load: 'Įkelti',
+    mainNav: 'Pagrindinė navigacija',
     sections: 'Skiltys',
     needsAccount: 'reikia paskyros',
+    quickNav: 'Greitoji navigacija',
+    secondaryLinks: 'Kitos nuorodos',
+    erase: 'Išvalyti',
     invitation: 'Kvietimas',
+    notification: 'Pranešimas',
     giveUp: 'Pasiduoti',
     reset: 'Atkurti',
     analyse: 'Analizuoti',
+    goPlay: 'Eiti žaisti',
+    deadLinkShort: 'Nuoroda netinkama',
     newRecord: 'Naujas rekordas!',
     show: 'Rodyti',
     hide: 'Slėpti',
@@ -3038,6 +3169,14 @@ export const lt: Traduction = {
     doorComputer: 'Žaisk su kompiuteriu',
     createAccount: 'Sukurti paskyrą',
     community: 'Bendruomenė',
+    communityIntro:
+      'Kiti žaidėjai ir ką su jais veiki: palygini save, randate vieni kitus ir žiūri, ką partijos sako apie tavo žaidimą.',
+    leaderboardBlurb:
+      'Kas čia žaidžia ir kokiu lygiu. Kiekviena laiko kontrolė turi savo lentelę, uždaviniai skaičiuojami atskirai.',
+    friendsBlurb:
+      'Tavo adresų knyga: kas prisijungęs, kas metė tau iššūkį, ir kvietimo nuoroda tiems, kas dar neturi paskyros.',
+    statsBlurb:
+      'Ką partijos sako apie tavo žaidimą: prasčiausias debiutas, tau tinkama laiko kontrolė, valanda, kai nesiseka.',
     serverDown: 'Serveris nepasiekiamas.',
     changeAvatar: 'Keisti avatarą',
     pickAvatar: 'Pasirinkti avatarą',
@@ -3050,10 +3189,18 @@ export const lt: Traduction = {
     replayAnswer: 'Dar kartą klausytis atsakymo',
     askPlaceholder: 'Užduok klausimą…',
     askAboutPosition: 'Užduok klausimą apie šią poziciją',
+    driverChessnutUsb: 'Chessnut laidu',
+    driverChessnutUsbModels: 'Air, Air+, Pro (bandomasis)',
+    driverMillenniumUsb: 'Millennium laidu',
+    driverMillenniumUsbModels: 'ChessLink per USB',
+    driverPegasusModels: 'figūrų aptikimas, su šviesos diodais',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (be šviesos diodų)',
     noBluetooth: 'Ši naršyklė nepalaiko „Bluetooth“.',
     noHid: 'Ši naršyklė nepalaiko „WebHID“.',
     noSerial: 'Ši naršyklė nepalaiko „Web Serial“.',
+    noStreams: 'Nuoseklioji jungtis neleidžia nei skaityti, nei rašyti.',
     connectFailed: 'Nepavyksta prisijungti.',
+    gattFailed: 'GATT ryšys nepavyko.',
     noCardChosen: 'Lenta nepasirinkta.',
     cardDisconnected: 'Lenta atsijungė.',
     cardDisconnectedWhy: 'Lenta atsijungė: {raison}',
@@ -3088,6 +3235,8 @@ export const lt: Traduction = {
     maiaDown: 'Maia nepasiekiama.',
     engineCouldntPlay:
       'Variklis negalėjo padaryti ėjimo. Bandyk dar kartą arba įkelk puslapį iš naujo.',
+    unreadableResponse: 'Neįskaitomas teikėjo atsakymas.',
+    noStream: 'Teikėjas neatsiuntė duomenų srauto.',
     evalOverTime: 'Kaip keitėsi vertinimas per partiją',
     previousMove: 'Ankstesnis ėjimas',
     seeYouSoon: 'Iki greito!',
@@ -3104,6 +3253,13 @@ export const lt: Traduction = {
       '{categorie} reitingas: pradžioje {depart}, šiandien {arrivee}, partijų: {parties}.',
     askEngineConfirm:
       'Paklausti variklio geriausio ėjimo?\n\nVaržovas apie tai sužinos partijos pokalbyje.',
+  },
+
+  announce: {
+    fromTeam: 'Komandos žodis',
+    forYou: 'Žinutė tau',
+    signed: 'nuo: {auteur}',
+    dismiss: 'Užverti žinutę',
   },
 
   admin: {
@@ -3138,9 +3294,47 @@ export const lt: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Šachmatai',
+    avatarChessHint: 'Žaidimo figūros, kad liktume prie temos.',
+    avatarAnimals: 'Gyvūnai',
+    avatarAnimalsHint: 'Maži atpažįstami lengviausiai.',
+    avatarCreatures: 'Būtybės',
+    avatarCreaturesHint: 'Tiems, kam artimesnė vaizduotė.',
+    avatarNature: 'Gamta',
+    avatarNatureHint: 'Paprasta, įskaitoma, kuklu.',
+    avatarObjects: 'Daiktai',
+    avatarObjectsHint: 'Truputis charakterio, be talismano.',
     checkmate: 'Matas',
+    gains: 'Laimi taškų: {n}',
+    gainsOne: 'Laimi {n} tašką',
+    loses: 'Netenka taškų: {n}',
+    losesOne: 'Netenka {n} taško',
     evenTrade: 'Lygūs mainai',
     safeSquare: 'Saugus langelis',
+    withCheck: ' · šachas',
+    defaultVoice: 'numatytasis balsas',
+    systemDefaultVoice: 'numatytasis sistemos balsas',
+    neuralDown: 'Neuroninio balso serveris neatsako.',
+    engineSlow: 'Variklis paleidžiamas per ilgai.',
+    engineStopped: 'Variklis sustabdytas',
+    engineNotStarted: 'Variklis nepaleistas',
+    analysisCancelled: 'Analizė atšaukta',
+    positionRejected: 'Netinkama pozicija: variklis negali jos analizuoti.',
+    iaUnreadable: 'Neįskaitomas teikėjo atsakymas.',
+    iaNoStream: 'Teikėjas neatsiuntė duomenų srauto.',
+    loading3d: 'Įkeliama 3D…',
+    iaModelUnavailable: 'Šis modelis tavo raktui neprieinamas. Pasirink kitą iš sąrašo.',
+    iaKeyRefused: 'Raktas atmestas. Patikrink jį nustatymuose.',
+    iaOutOfCredit: 'Kreditas pas šį teikėją baigėsi.',
+    iaNoSuchModel: 'Tokio modelio pas šį teikėją nėra. Pasirink kitą.',
+    iaTooMany: 'Per daug užklausų iš eilės. Palauk kelias sekundes.',
+    iaUnreachable:
+      'Paslauga nepasiekiama. Jei ji veikia tavo kompiuteryje, leisk jai atsakyti tinklalapiams („Ollama“ kintamasis OLLAMA_ORIGINS).',
+    iaTimeout: 'Teikėjas atsakė per ilgai.',
+    iaPickModel: 'Pirmiausia pasirink modelį.',
+    iaEnterKey: 'Pirmiausia įvesk raktą.',
+    iaServerError: 'Teikėjas turi sunkumų (klaida {code}). Pabandyk po akimirkos.',
+    iaNoProvider: 'Nenustatytas joks teikėjas.',
   },
 
   common: {
@@ -3148,6 +3342,8 @@ export const lt: Traduction = {
     moveNumber: 'Ėjimas {n}',
     moveNumberLower: 'ėjimas {n}',
     by: 'autorius: {nom}',
+    evaluation: 'Vertinimas: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Baltieji',
     black: 'Juodieji',
     bullet: 'Bullet',

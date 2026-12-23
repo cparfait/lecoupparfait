@@ -583,15 +583,19 @@ export const ca: Traduction = {
 
   myGames: {
     yourUsernameOn: 'el teu usuari de {service}',
+    usernameOn: "Nom d'usuari de {service}",
     vsComputer: 'Contra l’ordinador',
+    local: 'Dos a la mateixa pantalla',
     vsSomeone: 'Contra algú',
     won: 'Guanyada',
     lost: 'Perduda',
     title: 'Les teves partides',
+    hint: "Les que has jugat aquí. Un clic la carrega; només queda engegar l'anàlisi.",
     collapse: 'Plega la llista',
     versus: 'contra {nom}',
     someOpponent: 'un rival',
     level: '· nivell {n}',
+    showOthers: 'Mostra les altres {n} partides',
   },
 
   moveReport: {
@@ -694,6 +698,7 @@ export const ca: Traduction = {
     firstMove: 'Primera jugada (Inici)',
     previousArrow: 'Jugada anterior (fletxa esquerra)',
     nextArrow: 'Jugada següent (fletxa dreta)',
+    lastMove: 'Última jugada (Fi)',
   },
 
   gate: {
@@ -887,6 +892,7 @@ export const ca: Traduction = {
       rewindMate: 'Torna abans del mat',
       rewindMateHint:
         "La derrota continua comptant. Refés el final per veure què s'hi podia fer. «Desfés» va més enrere.",
+      pgnEvent: 'Partida de Le Coup Parfait',
       seanceTheme: 'Tema de la sessió',
       seanceNever:
         'El tema no ha sortit en aquesta partida. Passa: prova la mateixa sessió en una altra.',
@@ -1786,6 +1792,18 @@ export const ca: Traduction = {
     otherQuests: 'Mira les altres {n} missions',
   },
 
+  stakes: {
+    listenStakes: "Escolta què s'hi juga: {nom}",
+    forWhite: 'per a les blanques',
+    forBlack: 'per a les negres',
+    whitePlan: 'El pla de les blanques',
+    blackPlan: 'El pla de les negres',
+    structure: "L'estructura",
+    trap: 'El parany',
+    guidedLesson: 'La lliçó guiada',
+    seeOnBoard: 'Mira-ho al tauler',
+  },
+
   errors: {
     somethingWrong: 'Alguna cosa ha fallat',
     somethingWrongHint:
@@ -1816,12 +1834,16 @@ export const ca: Traduction = {
     none: 'Cap arena',
     noneSignedIn: "Crea'n una: començarà d'aquí a cinc minuts, el temps que arribin els altres.",
     noneSignedOut: 'Inicia la sessió per crear-ne una.',
+    footer:
+      "Una arena només val la pena amb gent: amb tres jugadors és una sala d'espera disfressada. Avisa els amics abans d'obrir-ne una.",
   },
 
   openings: {
+    englishName: 'Nom anglès: {nom}',
     movesCount: '{n} jugades',
     movesCountOne: '{n} jugada',
     gamesCount: '{n} partides',
+    moveGames: '{coup}: {n} partides',
     title: 'Obertures',
     whiteWins: 'Blanques',
     blackWins: 'Negres',
@@ -1830,14 +1852,29 @@ export const ca: Traduction = {
     bothColoursAfter:
       "— és un tauler d'estudi, ningú no respon. Avança jugada a jugada i mira on porta cada branca.",
     stakesLink: 'Què hi ha en joc a les {n} obertures de club',
+    exactlyListed: 'Posició registrada exactament.',
+    lastKnown: 'Última posició coneguda a la jugada {n}. Has sortit de la teoria.',
+    startHint:
+      "Fes una primera jugada al tauler o tria una obertura de la llista. Cada branca porta nom i codi: veuràs com l'obertura es concreta.",
     unlisted: 'Aquesta posició no està catalogada. Fes una jugada coneguda o tria una obertura.',
     continuations: 'Continuacions teòriques',
     searchOpening: 'Cerca una obertura o un codi ECO…',
+    searchAria: 'Cerca una obertura',
     searchTitle: 'Cercar una obertura',
+    searchHint:
+      'Escriu un nom (siciliana, francesa, gambit de dama) o tria més amunt un volum ECO.',
+    datasetNote: 'Dades {source}, domini públic (CC0).',
     bandBeginner: 'Principiant',
     bandClub: 'Club',
     bandStrong: 'Fort',
     whatIsPlayed: 'El que es juga aquí',
+    coverageBefore: 'Les estadístiques cobreixen les primeres',
+    coverageStrong: '{n} jugades',
+    coverageAfter: '. Més enllà, cada posició és massa rara perquè un percentatge vulgui dir res.',
+    tooRare:
+      "Menys de quaranta partides en aquest nivell des d'aquesta posició: massa poques per dir res d'honest. Ja ets fora dels camins fressats.",
+    footer:
+      '{parties} partides · jugada {coup} de {total} cobertes · el segon percentatge és la puntuació de qui juga, les taules compten mig punt.',
   },
 
   career: {
@@ -1919,6 +1956,7 @@ export const ca: Traduction = {
     ratedSuffix: ' · puntuada',
     join: 'Unir-se',
     deleteGame: 'Eliminar aquesta partida',
+    expired: 'caducat',
     expiresIn: "caduca d'aquí a {temps}",
     online: 'En línia',
     offline: 'Desconnectat',
@@ -1950,6 +1988,9 @@ export const ca: Traduction = {
     unavailable: 'Perfil no disponible',
     addressConfirmed: 'Adreça confirmada: {adresse}',
     eloAndPeak: 'Elo {elo} · rècord {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} T',
+    lossesShort: '{n} D',
     statistics: 'Estadístiques',
     weaknesses: 'Per treballar',
     memberSinceDate: 'Membre des de {date}',
@@ -2194,6 +2235,7 @@ export const ca: Traduction = {
     language: 'Idioma',
     languageHint:
       'La llengua de la interfície. Les lliçons i explicacions continuen en francès o anglès.',
+    languageGroupLabel: 'Llengua de la interfície',
     languageCoverage:
       "El francès i l'anglès són complets. En les altres llengües, el que falta surt en anglès.",
     account: 'Compte',
@@ -2277,6 +2319,7 @@ export const ca: Traduction = {
     seeTheMap: 'Veure el mapa',
     hello: 'Hola, {pseudo}',
     startCareer: 'Començar la teva carrera',
+    reviewPath: 'Repassa el camí',
     start: 'Començar',
     analyseAGame: 'Analitzar una partida',
   },
@@ -2313,6 +2356,7 @@ export const ca: Traduction = {
     daysOne: '{n} dia',
     alsoForYou: 'També per a tu',
     reviewLastGame: "Repassar l'última partida",
+    reviewLastGameAgainst: 'Repassa la teva partida contra {adversaire}',
   },
 
   daily: {
@@ -2529,6 +2573,11 @@ export const ca: Traduction = {
     revisionWatch: 'Mira: aquesta jugada es fa sola.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Annex',
+    appendixInline: 'annex',
+  },
+
   lessonExtra: {
     theMoveWas: 'La jugada era {coup}. Fes-la per continuar.',
     showMe: "Mostra-m'ho",
@@ -2603,6 +2652,7 @@ export const ca: Traduction = {
     abandon: 'Abandonar aquest torneig',
     playThisGame: 'Jugar aquesta partida',
     results: 'Resultats',
+    simulatedTitle: "Resultat sortejat segons la diferència d'Elo; la partida no es va jugar.",
     simulated: 'simulada',
   },
 
@@ -2683,6 +2733,8 @@ export const ca: Traduction = {
     registered: "Inscripció feta. L'arena començarà a l'hora prevista.",
     takeABreak: 'Fes una pausa',
     paused: 'En pausa. Els teus punts es conserven.',
+    scoring:
+      "Dos punts per victòria, un per taules. A partir de la segona victòria seguida els punts es dupliquen: així l'arena es pot guanyar fins al final.",
   },
 
   watch: {
@@ -2718,13 +2770,33 @@ export const ca: Traduction = {
     readOnly: '. Només lectura: no pots jugar en lloc seu.',
   },
 
+  entetes: {
+    tournois: "Contra l'ordinador, ara mateix, o en una arena amb qui sigui en línia.",
+  },
+
   tools: {
+    clockBlurb:
+      'Dos rellotges, un increment, cadascú toca el seu costat després de jugar. Connectat a un tauler electrònic, anota la partida.',
+    eloBlurb:
+      'El teu Elo, el factor K, les partides: què et dona o et costa el torneig, i el teu rendiment. Amb la fórmula de la FIDE.',
     drawTitle: 'Sorteig',
+    drawBlurb:
+      'Qui porta blanques, qui juga amb qui i en quin ordre. Un sorteig a la vista de tothom.',
     arbiterTitle: 'Guia d’arbitratge',
+    arbiterBlurb:
+      'Peça tocada, jugada il·legal, bandera, taules reclamades: què diuen les Lleis de la FIDE, en una pàgina.',
+    intro:
+      "El que serveix al voltant del tauler: per acompanyar una partida amb peces de debò, davant d'algú.",
   },
 
   community: {
     title: 'Comunitat',
+    leaderboardBlurb:
+      'Qui juga aquí i a quin nivell. Cada ritme té la seva classificació, i els problemes compten a part.',
+    statsBlurb:
+      "Què diuen les partides del teu joc: l'obertura que et va pitjor, el ritme que t'escau, l'hora en què jugues malament.",
+    intro:
+      'Els altres jugadors i el que hi fas: comparar-te, retrobar-vos i mirar què diuen les teves partides del teu joc.',
   },
 
   misc: {
@@ -2735,6 +2807,7 @@ export const ca: Traduction = {
     alsoIn: 'També a {rubrique}',
     glossaryNotOurWord: 'Aquí no fem servir la paraula «{mot}». El que busques es diu {termes}.',
     glossaryNoMatch: 'Cap terme coincideix amb «{mot}».',
+    loading3d: "S'està carregant el 3D…",
     exitFullscreen: 'Sortir de pantalla completa',
     fullscreen: 'Pantalla completa',
     dailyQuest: 'Missió del dia',
@@ -2773,16 +2846,20 @@ export const ca: Traduction = {
     undetailed: 'sense detallar',
     footer:
       'Le Coup Parfait: programari lliure amb llicència AGPL-3.0. Sense publicitat, sense rastrejadors, sense venda de dades.',
+    wholeSection: 'tota la secció, en gran',
   },
 
   quests: {
     left: 'Avui et queden {n} missions.',
     leftOne: 'Avui et queda {n} missió.',
+    doneToast: '+{xp} punts',
+    doneToastStreak: '+{xp} punts · ratxa: {jours}',
     daily: 'Resoldre el repte del dia',
     dailyAction: 'Buscar la jugada',
     play: 'Jugar una partida',
     win: 'Guanyar una partida',
     threePuzzles: 'Resoldre 3 problemes seguits',
+    threePuzzlesDetail: 'tres de resolts en un dia',
     solvePuzzles: 'Resoldre problemes',
   },
 
@@ -2792,6 +2869,7 @@ export const ca: Traduction = {
     lastMoveSecondsAgo: 'última jugada fa {n} s',
     lastMoveMinutesAgo: 'última jugada fa {n} min',
     readMore: 'Llegir més',
+    wholeSection: 'tota la secció, en gran',
     installTitle: 'Instal·lar Le Coup Parfait',
     installIos:
       "Toca el botó de compartir i després «Afegir a la pantalla d'inici». Això també activa les notificacions a l'iPhone.",
@@ -2943,9 +3021,47 @@ export const ca: Traduction = {
 
   niveaux: {
     debutant: 'Principiant',
+    apprenti: 'Aprenent',
     club: 'Club',
     confirme: 'Avançat',
     fort: 'Fort',
+    expert: 'Expert',
+  },
+
+  rangs: {
+    poulain: 'Poltre',
+    cavale: 'Corser',
+    eclaireur: 'Explorador',
+    francTireur: 'Franctirador',
+    stratege: 'Estrateg',
+    maitre: 'Mestre del Corser',
+  },
+
+  axes: {
+    capture: {
+      attire: 'capturar material',
+      repousse: 'deixar passar una captura',
+    },
+    check: {
+      attire: 'fer escac',
+      repousse: 'evitar els escacs',
+    },
+    pawnPush: {
+      attire: 'avançar els peons',
+      repousse: 'deixar els peons al seu lloc',
+    },
+    development: {
+      attire: 'treure les peces',
+      repousse: 'descuidar el desenvolupament',
+    },
+    sacrifice: {
+      attire: 'sacrificar material',
+      repousse: 'refusar qualsevol sacrifici',
+    },
+    quiet: {
+      attire: 'fer jugades tranquil·les',
+      repousse: 'no estar-se mai tranquil',
+    },
   },
 
   arbitrage: {
@@ -3038,31 +3154,48 @@ export const ca: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} et desafia a una partida',
+    unrecognisedFormat: 'Format no reconegut',
     paste: 'Enganxar',
     asImage: 'Imatge',
     flip: 'Girar',
     clear: 'Buidar',
     remove: 'Treure',
+    toMove: 'Torn',
+    beforeEachMove: 'Abans de cada jugada',
+    except: 'Tret que',
+    syllabus: 'Programa',
     refresh: 'Actualitzar',
     chapter: 'Capítol',
     undo: 'Desfer',
     options: 'Opcions',
     seeMyTier: 'Veure el meu nivell',
+    whichGames: 'Quines partides es mostren',
     watch: 'Mirar',
     back: 'Tornar',
     startPosition: 'Posició inicial',
+    aNameAndPassword: "un nom d'usuari i una contrasenya",
+    freeNoEmail: 'gratis i sense correu obligatori',
+    playArrow: 'Juga →',
     nextMove: 'Jugada següent',
     toEnd: 'Final',
     capturedPieces: 'Peces capturades',
     send: 'Enviar',
     goDeeper: 'Aprofundir',
+    service: 'Servei',
     load: 'Carregar',
+    mainNav: 'Navegació principal',
     sections: 'Seccions',
     needsAccount: 'cal un compte',
+    quickNav: 'Navegació ràpida',
+    secondaryLinks: 'Enllaços secundaris',
+    erase: 'Esborra',
     invitation: 'Invitació',
+    notification: 'Notificació',
     giveUp: 'Rendir-se',
     reset: 'Restablir',
     analyse: 'Analitzar',
+    goPlay: 'Ves a jugar',
+    deadLinkShort: 'Enllaç inservible',
     newRecord: 'Nou rècord!',
     show: 'Mostrar',
     hide: 'Amagar',
@@ -3075,6 +3208,14 @@ export const ca: Traduction = {
     doorComputer: "Jugar contra l'ordinador",
     createAccount: 'Crear un compte',
     community: 'Comunitat',
+    communityIntro:
+      'Els altres jugadors i el que hi fas: comparar-te, retrobar-vos i mirar què diuen les teves partides del teu joc.',
+    leaderboardBlurb:
+      'Qui juga aquí i a quin nivell. Cada ritme té la seva classificació, i els problemes compten a part.',
+    friendsBlurb:
+      "La teva agenda: qui és en línia, qui t'ha desafiat i l'enllaç d'invitació per a qui encara no té compte.",
+    statsBlurb:
+      "Què diuen les partides del teu joc: l'obertura que et va pitjor, el ritme que t'escau, l'hora en què jugues malament.",
     serverDown: 'No es pot contactar amb el servidor.',
     changeAvatar: "Canviar d'avatar",
     pickAvatar: 'Tria un avatar',
@@ -3087,10 +3228,18 @@ export const ca: Traduction = {
     replayAnswer: 'Torna a escoltar la resposta',
     askPlaceholder: 'Fes la teva pregunta…',
     askAboutPosition: 'Fes la teva pregunta sobre aquesta posició',
+    driverChessnutUsb: 'Chessnut per cable',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimental)',
+    driverMillenniumUsb: 'Millennium per cable',
+    driverMillenniumUsbModels: 'ChessLink per USB',
+    driverPegasusModels: 'detecció de presència, amb LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (sense LED)',
     noBluetooth: 'Aquest navegador no ofereix Bluetooth.',
     noHid: 'Aquest navegador no ofereix WebHID.',
     noSerial: 'Aquest navegador no ofereix Web Serial.',
+    noStreams: 'El port sèrie no permet ni llegir ni escriure.',
     connectFailed: 'No es pot connectar.',
+    gattFailed: 'La connexió GATT ha fallat.',
     noCardChosen: "No s'ha triat cap tauler.",
     cardDisconnected: 'Tauler desconnectat.',
     cardDisconnectedWhy: 'Tauler desconnectat: {raison}',
@@ -3124,6 +3273,8 @@ export const ca: Traduction = {
     rowNext: 'Mostra la resta de la fila',
     maiaDown: 'No es pot contactar amb Maia.',
     engineCouldntPlay: 'El motor no ha pogut jugar. Torna-ho a provar o recarrega la pàgina.',
+    unreadableResponse: 'Resposta il·legible del proveïdor.',
+    noStream: 'El proveïdor no ha enviat cap flux.',
     evalOverTime: "Evolució de l'avaluació durant la partida",
     previousMove: 'Jugada anterior',
     seeYouSoon: 'Fins aviat!',
@@ -3141,6 +3292,13 @@ export const ca: Traduction = {
       'Puntuació {categorie}: {depart} al principi, {arrivee} avui, en {parties} partides.',
     askEngineConfirm:
       'Vols demanar la millor jugada al motor?\n\nEl rival rebrà un avís al xat de la partida.',
+  },
+
+  announce: {
+    fromTeam: "Un mot de l'equip",
+    forYou: 'Missatge per a tu',
+    signed: 'de {auteur}',
+    dismiss: 'Tanca aquest missatge',
   },
 
   admin: {
@@ -3175,9 +3333,49 @@ export const ca: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Escacs',
+    avatarChessHint: 'Les peces del joc, per no sortir del tema.',
+    avatarAnimals: 'Animals',
+    avatarAnimalsHint: 'Els més reconeixibles en petit.',
+    avatarCreatures: 'Criatures',
+    avatarCreaturesHint: 'Per a qui prefereix la fantasia.',
+    avatarNature: 'Natura',
+    avatarNatureHint: 'Senzill, llegible, sense pretensions.',
+    avatarObjects: 'Objectes',
+    avatarObjectsHint: 'Una mica de caràcter, sense mascota.',
     checkmate: 'Escac i mat',
+    gains: 'Guanya {n} punts',
+    gainsOne: 'Guanya {n} punt',
+    loses: 'Perd {n} punts',
+    losesOne: 'Perd {n} punt',
     evenTrade: 'Canvi igualat',
     safeSquare: 'Casella segura',
+    withCheck: ' · escac',
+    defaultVoice: 'veu per defecte',
+    systemDefaultVoice: 'veu per defecte del sistema',
+    neuralDown: 'El servidor de veu neuronal no respon.',
+    engineSlow: 'El motor triga massa a engegar-se.',
+    engineStopped: 'Motor aturat',
+    engineNotStarted: 'Motor no engegat',
+    analysisCancelled: 'Anàlisi cancel·lada',
+    positionRejected: 'Posició no vàlida: el motor no la pot analitzar.',
+    iaUnreadable: 'Resposta il·legible del proveïdor.',
+    iaNoStream: 'El proveïdor no ha enviat cap flux.',
+    loading3d: "S'està carregant el 3D…",
+    iaModelUnavailable:
+      "Aquest model no està disponible per a la teva clau. Tria'n un altre de la llista.",
+    iaKeyRefused: 'La teva clau ha estat rebutjada. Comprova-la a la configuració.',
+    iaOutOfCredit: "El teu crèdit amb aquest proveïdor s'ha exhaurit.",
+    iaNoSuchModel: "Aquest model no existeix en aquest proveïdor. Tria'n un altre.",
+    iaTooMany: 'Massa peticions seguides. Deixa passar uns segons.',
+    iaUnreachable:
+      'Servei inaccessible. Si funciona al teu ordinador, permet-li respondre a pàgines web (variable OLLAMA_ORIGINS per a Ollama).',
+    iaTimeout: 'El proveïdor ha trigat massa a respondre.',
+    iaPickModel: 'Tria primer un model.',
+    iaEnterKey: 'Escriu primer la teva clau.',
+    iaServerError:
+      "El proveïdor té problemes (error {code}). Torna-ho a provar d'aquí a un moment.",
+    iaNoProvider: 'Cap proveïdor configurat.',
   },
 
   common: {
@@ -3185,6 +3383,8 @@ export const ca: Traduction = {
     moveNumber: 'Jugada {n}',
     moveNumberLower: 'jugada {n}',
     by: 'per {nom}',
+    evaluation: 'Avaluació: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Blanques',
     black: 'Negres',
     bullet: 'Bala',

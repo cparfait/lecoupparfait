@@ -577,15 +577,19 @@ export const ka: Traduction = {
 
   myGames: {
     yourUsernameOn: 'შენი სახელი {service}-ზე',
+    usernameOn: '{service}-ის მომხმარებელი',
     vsComputer: 'კომპიუტერის წინააღმდეგ',
+    local: 'ორნი ერთ ეკრანთან',
     vsSomeone: 'ვინმეს წინააღმდეგ',
     won: 'მოგება',
     lost: 'წაგება',
     title: 'შენი პარტიები',
+    hint: 'აქ ნათამაშები პარტიები. ერთი დაწკაპუნება ტვირთავს, რჩება ანალიზის გაშვება.',
     collapse: 'სიის აკეცვა',
     versus: 'მეტოქე: {nom}',
     someOpponent: 'უცნობი',
     level: '· დონე {n}',
+    showOthers: 'დანარჩენი {n} პარტიის ჩვენება',
   },
 
   moveReport: {
@@ -687,6 +691,7 @@ export const ka: Traduction = {
     firstMove: 'პირველი სვლა (Home)',
     previousArrow: 'წინა სვლა (მარცხენა ისარი)',
     nextArrow: 'შემდეგი სვლა (მარჯვენა ისარი)',
+    lastMove: 'ბოლო სვლა (End)',
   },
 
   gate: {
@@ -876,6 +881,7 @@ export const ka: Traduction = {
       rewindMate: 'შამათამდე დაბრუნება',
       rewindMateHint:
         'წაგება მაინც ითვლება. სხვაგვარად ითამაშე ბოლო და ნახე, რისი გაკეთება შეიძლებოდა. „გაუქმება“ უფრო უკან მიდის.',
+      pgnEvent: 'Le Coup Parfait-ის პარტია',
       seanceTheme: 'მეცადინეობის თემა',
       seanceNever: 'თემა ამ პარტიაში არ შეგვხვდა. ხდება: სცადე იგივე სხვაში.',
       seanceFor: 'შენს სასარგებლოდ',
@@ -1766,6 +1772,18 @@ export const ka: Traduction = {
     otherQuests: 'დანარჩენი {n} დავალების ნახვა',
   },
 
+  stakes: {
+    listenStakes: 'მოისმინე, რაზეა საქმე: {nom}',
+    forWhite: 'თეთრებისთვის',
+    forBlack: 'შავებისთვის',
+    whitePlan: 'თეთრების გეგმა',
+    blackPlan: 'შავების გეგმა',
+    structure: 'სტრუქტურა',
+    trap: 'ხაფანგი',
+    guidedLesson: 'გაკვეთილი მითითებებით',
+    seeOnBoard: 'დაფაზე ნახვა',
+  },
+
   errors: {
     somethingWrong: 'რაღაც შეცდომა მოხდა',
     somethingWrongHint:
@@ -1796,12 +1814,16 @@ export const ka: Traduction = {
     none: 'არენა არ არის',
     noneSignedIn: 'შექმენი არენა: ხუთ წუთში დაიწყება, სხვებიც მოასწრებენ.',
     noneSignedOut: 'შედი ანგარიშში, რომ შექმნა.',
+    footer:
+      'არენას ხალხი სჭირდება: სამ კაცში ის გადაცმული მოსაცდელია. გახსნამდე შეატყობინე მეგობრებს.',
   },
 
   openings: {
+    englishName: 'ინგლისური სახელი: {nom}',
     movesCount: '{n} სვლა',
     movesCountOne: '{n} სვლა',
     gamesCount: '{n} პარტია',
+    moveGames: '{coup}: {n} პარტია',
     title: 'დებიუტები',
     whiteWins: 'თეთრები',
     blackWins: 'შავები',
@@ -1810,14 +1832,28 @@ export const ka: Traduction = {
     bothColoursAfter:
       '— ეს სასწავლო დაფაა, არავინ გპასუხობს. იარე სვლა-სვლა და ნახე, სად მიდის თითო ტოტი.',
     stakesLink: 'რაზეა საუბარი კლუბურ დებიუტებში ({n})',
+    exactlyListed: 'პოზიცია ზუსტად არის აღრიცხული.',
+    lastKnown: 'ბოლო ცნობილი პოზიცია: სვლა {n}. თეორიიდან გამოხვედი.',
+    startHint:
+      'გააკეთე პირველი სვლა დაფაზე ან აირჩიე დებიუტი სიიდან. ყოველ ტოტს სახელი და კოდი აქვს: ნახავ, როგორ ზუსტდება დებიუტი.',
     unlisted: 'ეს პოზიცია კატალოგში არ არის. გააკეთე ცნობილი სვლა ან აირჩიე დებიუტი.',
     continuations: 'თეორიული გაგრძელებები',
     searchOpening: 'მოძებნე დებიუტი ან ECO კოდი…',
+    searchAria: 'დებიუტის ძებნა',
     searchTitle: 'დებიუტის ძებნა',
+    searchHint: 'ჩაწერე სახელი (სიცილიური, ფრანგული, ლაზიერის გამბიტი) ან ზემოთ აირჩიე ECO-ს ტომი.',
+    datasetNote: 'მონაცემები {source}, საჯარო საკუთრება (CC0).',
     bandBeginner: 'დამწყები',
     bandClub: 'კლუბი',
     bandStrong: 'ძლიერი',
     whatIsPlayed: 'რას თამაშობენ აქ',
+    coverageBefore: 'სტატისტიკა მოიცავს პირველ',
+    coverageStrong: '{n} სვლას',
+    coverageAfter: '. შემდეგ ყოველი პოზიცია მეტისმეტად იშვიათია, რომ პროცენტი რამეს ნიშნავდეს.',
+    tooRare:
+      'ორმოცზე ნაკლები პარტია ამ დონეზე ამ პოზიციიდან: პატიოსანი დასკვნისთვის ცოტაა. უკვე გაუკვალავ ბილიკებზე ხარ.',
+    footer:
+      '{parties} პარტია · სვლა {coup}, მოცულია {total} · მეორე პროცენტი სვლის მქონე მხარის შედეგია, ფრე ნახევარ ქულად ითვლება.',
   },
 
   career: {
@@ -1897,6 +1933,7 @@ export const ka: Traduction = {
     ratedSuffix: ' · სარეიტინგო',
     join: 'შეერთება',
     deleteGame: 'ამ პარტიის წაშლა',
+    expired: 'ვადაგასული',
     expiresIn: 'იწურება {temps}-ში',
     online: 'ონლაინ',
     offline: 'ხაზგარეშე',
@@ -1927,6 +1964,9 @@ export const ka: Traduction = {
     unavailable: 'პროფილი მიუწვდომელია',
     addressConfirmed: 'დადასტურებული მისამართი: {adresse}',
     eloAndPeak: 'ელო {elo} · მაქსიმუმი {record}',
+    winsShort: '{n} მ',
+    drawsShort: '{n} ფ',
+    lossesShort: '{n} წ',
     statistics: 'სტატისტიკა',
     weaknesses: 'სავარჯიშო',
     memberSinceDate: 'წევრია {date}-დან',
@@ -2167,6 +2207,7 @@ export const ka: Traduction = {
     neuralUnavailable: 'ბუნებრივი ხმა მიუწვდომელია: ლაპარაკობს მოწყობილობის ხმა.',
     language: 'ენა',
     languageHint: 'აპის ენა. გაკვეთილები და ახსნები ფრანგულად ან ინგლისურად რჩება.',
+    languageGroupLabel: 'ინტერფეისის ენა',
     languageCoverage: 'ფრანგული და ინგლისური სრულია. სხვა ენებში რაც აკლია, ინგლისურად ჩანს.',
     account: 'ანგარიში',
     reset: 'ნაგულისხმევი პარამეტრების აღდგენა',
@@ -2248,6 +2289,7 @@ export const ka: Traduction = {
     seeTheMap: 'რუკის ნახვა',
     hello: 'გამარჯობა, {pseudo}',
     startCareer: 'დაიწყე კარიერა',
+    reviewPath: 'გავლილი გზის ნახვა',
     start: 'დაწყება',
     analyseAGame: 'პარტიის ანალიზი',
   },
@@ -2284,6 +2326,7 @@ export const ka: Traduction = {
     daysOne: '{n} დღე',
     alsoForYou: 'შენთვისაც',
     reviewLastGame: 'გადახედე ბოლო პარტიას',
+    reviewLastGameAgainst: 'გადახედე შენს პარტიას: {adversaire}',
   },
 
   daily: {
@@ -2495,6 +2538,11 @@ export const ka: Traduction = {
     revisionWatch: 'უყურე: ეს სვლა თავისით კეთდება.',
   },
 
+  lessonNew: {
+    appendixHeading: 'დანართი',
+    appendixInline: 'დანართი',
+  },
+
   lessonExtra: {
     theMoveWas: 'სვლა იყო {coup}. გასაგრძელებლად ითამაშე იგი.',
     showMe: 'მაჩვენე',
@@ -2569,6 +2617,8 @@ export const ka: Traduction = {
     abandon: 'ტურნირის დატოვება',
     playThisGame: 'ამ პარტიის თამაში',
     results: 'შედეგები',
+    simulatedTitle:
+      'შედეგი კენჭისყრით გადაწყდა რეიტინგების სხვაობის მიხედვით; პარტია არ ჩატარებულა.',
     simulated: 'სიმულირებული',
   },
 
@@ -2649,6 +2699,8 @@ export const ka: Traduction = {
     registered: 'რეგისტრაცია მიღებულია. არენა დანიშნულ დროს დაიწყება.',
     takeABreak: 'შესვენება',
     paused: 'შეჩერებულია. ქულები შენახულია.',
+    scoring:
+      'მოგებაზე ორი ქულა, ფრეზე ერთი. ზედიზედ მეორე მოგებიდან ქულები ორმაგდება: ამიტომ არენის მოგება ბოლომდე შეიძლება.',
   },
 
   watch: {
@@ -2683,13 +2735,31 @@ export const ka: Traduction = {
     readOnly: '. მხოლოდ ყურება: სხვის ნაცვლად ვერ ითამაშებ.',
   },
 
+  entetes: {
+    tournois: 'კომპიუტერთან, ახლავე, ან არენაზე მათთან, ვინც ონლაინ არის.',
+  },
+
   tools: {
+    clockBlurb:
+      'ორი საათი, დამატება, ყველა თავის მხარეს ეხება სვლის შემდეგ. ელექტრონულ დაფასთან შეერთებული პარტიას იწერს.',
+    eloBlurb:
+      'შენი რეიტინგი, K კოეფიციენტი, პარტიები: რას გაძლევს ან გაკარგვინებს ტურნირი, და შენი მაჩვენებელი. FIDE-ს ფორმულით.',
     drawTitle: 'კენჭისყრა',
+    drawBlurb: 'ვის აქვს თეთრები, ვინ ვის ეთამაშება, რა რიგით. კენჭისყრა ყველას თვალწინ.',
     arbiterTitle: 'მსაჯის შპარგალკა',
+    arbiterBlurb:
+      'შეხებული ფიგურა, უკანონო სვლა, ალამი, მოთხოვნილი ფრე: რას ამბობს FIDE-ს წესები, ერთ გვერდზე.',
+    intro: 'რაც დაფის გარშემო გამოგადგება: ნამდვილი ფიგურებით, პირისპირ პარტიისთვის.',
   },
 
   community: {
     title: 'საზოგადოება',
+    leaderboardBlurb:
+      'ვინ თამაშობს აქ და რა დონეზე. ყოველ დროის კონტროლს თავისი ცხრილი აქვს, ამოცანები ცალკე ითვლება.',
+    statsBlurb:
+      'რას ამბობენ პარტიები შენს თამაშზე: ყველაზე სუსტი დებიუტი, შენთვის შესაფერისი დრო, საათი, როცა არ გამოგდის.',
+    intro:
+      'სხვა მოთამაშეები და რას აკეთებ მათთან: ადარებ თავს, პოულობთ ერთმანეთს და ნახულობ, რას ამბობენ პარტიები შენს თამაშზე.',
   },
 
   misc: {
@@ -2700,6 +2770,7 @@ export const ka: Traduction = {
     alsoIn: 'ასევე: {rubrique}',
     glossaryNotOurWord: 'აქ სიტყვას „{mot}“ არ ვიყენებთ. რასაც ეძებ, ჰქვია {termes}.',
     glossaryNoMatch: '„{mot}“-ს ტერმინი არ შეესაბამება.',
+    loading3d: '3D იტვირთება…',
     exitFullscreen: 'სრული ეკრანიდან გასვლა',
     fullscreen: 'სრული ეკრანი',
     dailyQuest: 'დღის დავალება',
@@ -2738,16 +2809,20 @@ export const ka: Traduction = {
     undetailed: 'დეტალების გარეშე',
     footer:
       'Le Coup Parfait – თავისუფალი პროგრამა AGPL-3.0 ლიცენზიით. ურეკლამოდ, თვალთვალის გარეშე, მონაცემების გაყიდვის გარეშე.',
+    wholeSection: 'მთელი განყოფილება, დიდად',
   },
 
   quests: {
     left: 'დღეს დაგრჩა {n} დავალება.',
     leftOne: 'დღეს დაგრჩა {n} დავალება.',
+    doneToast: '+{xp} ქულა',
+    doneToastStreak: '+{xp} ქულა · სერია: {jours}',
     daily: 'ამოხსენი დღის გამოწვევა',
     dailyAction: 'იპოვე სვლა',
     play: 'ითამაშე პარტია',
     win: 'მოიგე პარტია',
     threePuzzles: 'ამოხსენი 3 ამოცანა ზედიზედ',
+    threePuzzlesDetail: 'სამი ამოხსნილი დღეში',
     solvePuzzles: 'ამოხსენი ამოცანები',
   },
 
@@ -2757,6 +2832,7 @@ export const ka: Traduction = {
     lastMoveSecondsAgo: 'ბოლო სვლა {n} წმ-ის წინ',
     lastMoveMinutesAgo: 'ბოლო სვლა {n} წთ-ის წინ',
     readMore: 'წაიკითხე მეტი',
+    wholeSection: 'მთელი განყოფილება, დიდად',
     installTitle: 'Le Coup Parfait-ის დაყენება',
     installIos:
       'შეეხე გაზიარების ღილაკს, შემდეგ „მთავარ ეკრანზე დამატება“. ეს iPhone-ზე შეტყობინებებსაც რთავს.',
@@ -2907,9 +2983,47 @@ export const ka: Traduction = {
 
   niveaux: {
     debutant: 'დამწყები',
+    apprenti: 'შეგირდი',
     club: 'კლუბი',
     confirme: 'მაღალი',
     fort: 'ძლიერი',
+    expert: 'ექსპერტი',
+  },
+
+  rangs: {
+    poulain: 'კვიცი',
+    cavale: 'რაში',
+    eclaireur: 'მზვერავი',
+    francTireur: 'თავისუფალი მსროლელი',
+    stratege: 'სტრატეგი',
+    maitre: 'რაშის ოსტატი',
+  },
+
+  axes: {
+    capture: {
+      attire: 'მასალის აღება',
+      repousse: 'აღების გაშვება',
+    },
+    check: {
+      attire: 'ქიშის გამოცხადება',
+      repousse: 'ქიშების თავიდან აცილება',
+    },
+    pawnPush: {
+      attire: 'პაიკების წინ წაწევა',
+      repousse: 'პაიკების ადგილზე დატოვება',
+    },
+    development: {
+      attire: 'ფიგურების გამოყვანა',
+      repousse: 'განვითარების უგულებელყოფა',
+    },
+    sacrifice: {
+      attire: 'მასალის შეწირვა',
+      repousse: 'ყოველ შეწირვაზე უარი',
+    },
+    quiet: {
+      attire: 'წყნარი სვლების თამაში',
+      repousse: 'არასოდეს წყნარად',
+    },
   },
 
   arbitrage: {
@@ -3002,31 +3116,48 @@ export const ka: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} პარტიაში გიწვევს',
+    unrecognisedFormat: 'ფორმატი ვერ ამოიცნო',
     paste: 'ჩასმა',
     asImage: 'სურათი',
     flip: 'შებრუნება',
     clear: 'დაცარიელება',
     remove: 'წაშლა',
+    toMove: 'სვლის რიგი',
+    beforeEachMove: 'ყოველი სვლის წინ',
+    except: 'გარდა',
+    syllabus: 'პროგრამა',
     refresh: 'განახლება',
     chapter: 'თავი',
     undo: 'გაუქმება',
     options: 'ვარიანტები',
     seeMyTier: 'ჩემი საფეხურის ნახვა',
+    whichGames: 'რომელი პარტიები ჩანდეს',
     watch: 'ყურება',
     back: 'უკან',
     startPosition: 'საწყისი პოზიცია',
+    aNameAndPassword: 'მომხმარებლის სახელი და პაროლი',
+    freeNoEmail: 'უფასოდ, ელფოსტა სავალდებულო არ არის',
+    playArrow: 'თამაში →',
     nextMove: 'შემდეგი სვლა',
     toEnd: 'დასასრული',
     capturedPieces: 'აყვანილი ფიგურები',
     send: 'გაგზავნა',
     goDeeper: 'ჩაღრმავება',
+    service: 'სერვისი',
     load: 'ჩატვირთვა',
+    mainNav: 'მთავარი ნავიგაცია',
     sections: 'განყოფილებები',
     needsAccount: 'საჭიროა ანგარიში',
+    quickNav: 'სწრაფი ნავიგაცია',
+    secondaryLinks: 'სხვა ბმულები',
+    erase: 'გასუფთავება',
     invitation: 'მოწვევა',
+    notification: 'შეტყობინება',
     giveUp: 'დანებება',
     reset: 'ჩამოყრა',
     analyse: 'ანალიზი',
+    goPlay: 'სათამაშოდ წასვლა',
+    deadLinkShort: 'ბმული უვარგისია',
     newRecord: 'ახალი რეკორდი!',
     show: 'ჩვენება',
     hide: 'დამალვა',
@@ -3039,6 +3170,14 @@ export const ka: Traduction = {
     doorComputer: 'ეთამაშე კომპიუტერს',
     createAccount: 'ანგარიშის შექმნა',
     community: 'საზოგადოება',
+    communityIntro:
+      'სხვა მოთამაშეები და რას აკეთებ მათთან: ადარებ თავს, პოულობთ ერთმანეთს და ნახულობ, რას ამბობენ პარტიები შენს თამაშზე.',
+    leaderboardBlurb:
+      'ვინ თამაშობს აქ და რა დონეზე. ყოველ დროის კონტროლს თავისი ცხრილი აქვს, ამოცანები ცალკე ითვლება.',
+    friendsBlurb:
+      'შენი მისამართების წიგნი: ვინ არის ონლაინ, ვინ გამოგიწვია, და მოსაწვევი ბმული მათთვის, ვისაც ანგარიში ჯერ არ აქვს.',
+    statsBlurb:
+      'რას ამბობენ პარტიები შენს თამაშზე: ყველაზე სუსტი დებიუტი, შენთვის შესაფერისი დრო, საათი, როცა არ გამოგდის.',
     serverDown: 'სერვერი მიუწვდომელია.',
     changeAvatar: 'ავატარის შეცვლა',
     pickAvatar: 'აირჩიე ავატარი',
@@ -3051,10 +3190,18 @@ export const ka: Traduction = {
     replayAnswer: 'პასუხის ხელახლა მოსმენა',
     askPlaceholder: 'დასვი შეკითხვა…',
     askAboutPosition: 'დასვი კითხვა ამ პოზიციაზე',
+    driverChessnutUsb: 'Chessnut კაბელით',
+    driverChessnutUsbModels: 'Air, Air+, Pro (საცდელი)',
+    driverMillenniumUsb: 'Millennium კაბელით',
+    driverMillenniumUsbModels: 'ChessLink USB-ით',
+    driverPegasusModels: 'ფიგურების აღმოჩენა, შუქდიოდებით',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (შუქდიოდების გარეშე)',
     noBluetooth: 'ამ ბრაუზერს Bluetooth-ის მხარდაჭერა არ აქვს.',
     noHid: 'ამ ბრაუზერს WebHID-ის მხარდაჭერა არ აქვს.',
     noSerial: 'ამ ბრაუზერს Web Serial-ის მხარდაჭერა არ აქვს.',
+    noStreams: 'მიმდევრობითი პორტი არც კითხვის საშუალებას იძლევა და არც ჩაწერის.',
     connectFailed: 'დაკავშირება შეუძლებელია.',
+    gattFailed: 'GATT კავშირი ვერ შედგა.',
     noCardChosen: 'დაფა არ არის არჩეული.',
     cardDisconnected: 'დაფა გაითიშა.',
     cardDisconnectedWhy: 'დაფა გაითიშა: {raison}',
@@ -3088,6 +3235,8 @@ export const ka: Traduction = {
     rowNext: 'რიგის გაგრძელება',
     maiaDown: 'Maia მიუწვდომელია.',
     engineCouldntPlay: 'ძრავამ სვლა ვერ გააკეთა. სცადე ხელახლა ან განაახლე გვერდი.',
+    unreadableResponse: 'პროვაიდერის პასუხი არ იკითხება.',
+    noStream: 'პროვაიდერმა მონაცემთა ნაკადი არ გამოგზავნა.',
     evalOverTime: 'შეფასების ცვლილება პარტიის განმავლობაში',
     previousMove: 'წინა სვლა',
     seeYouSoon: 'დროებით!',
@@ -3103,6 +3252,13 @@ export const ka: Traduction = {
     ratingCurveAria: '{categorie} რეიტინგი: თავიდან {depart}, დღეს {arrivee}, პარტიები: {parties}.',
     askEngineConfirm:
       'ვკითხოთ ძრავას საუკეთესო სვლა?\n\nმოწინააღმდეგე ამას პარტიის ჩატში შეიტყობს.',
+  },
+
+  announce: {
+    fromTeam: 'გუნდის სიტყვა',
+    forYou: 'შეტყობინება შენთვის',
+    signed: '{auteur}-ისგან',
+    dismiss: 'შეტყობინების დახურვა',
   },
 
   admin: {
@@ -3137,9 +3293,47 @@ export const ka: Traduction = {
   },
 
   parts: {
+    avatarChess: 'ჭადრაკი',
+    avatarChessHint: 'თამაშის ფიგურები, თემას რომ არ ავცდეთ.',
+    avatarAnimals: 'ცხოველები',
+    avatarAnimalsHint: 'პატარა ზომაში ყველაზე ადვილად საცნობი.',
+    avatarCreatures: 'არსებები',
+    avatarCreaturesHint: 'მათთვის, ვისაც ფანტაზია უყვარს.',
+    avatarNature: 'ბუნება',
+    avatarNatureHint: 'მარტივი, გარკვეული, უპრეტენზიო.',
+    avatarObjects: 'ნივთები',
+    avatarObjectsHint: 'ცოტა ხასიათი, თილისმის გარეშე.',
     checkmate: 'შამათი',
+    gains: 'იგებს {n} ქულას',
+    gainsOne: 'იგებს {n} ქულას',
+    loses: 'კარგავს {n} ქულას',
+    losesOne: 'კარგავს {n} ქულას',
     evenTrade: 'თანაბარი გაცვლა',
     safeSquare: 'უსაფრთხო უჯრა',
+    withCheck: ' · ქიში',
+    defaultVoice: 'ნაგულისხმევი ხმა',
+    systemDefaultVoice: 'სისტემის ნაგულისხმევი ხმა',
+    neuralDown: 'ნეირონული ხმის სერვერი არ პასუხობს.',
+    engineSlow: 'ძრავა ძალიან დიდხანს ირთვება.',
+    engineStopped: 'ძრავა შეჩერდა',
+    engineNotStarted: 'ძრავა არ არის ჩართული',
+    analysisCancelled: 'ანალიზი გაუქმდა',
+    positionRejected: 'არასწორი პოზიცია: ძრავა ვერ გააანალიზებს.',
+    iaUnreadable: 'პროვაიდერის პასუხი არ იკითხება.',
+    iaNoStream: 'პროვაიდერმა მონაცემთა ნაკადი არ გამოგზავნა.',
+    loading3d: '3D იტვირთება…',
+    iaModelUnavailable: 'ეს მოდელი შენი გასაღებისთვის მიუწვდომელია. აირჩიე სხვა სიიდან.',
+    iaKeyRefused: 'გასაღები უარყოფილია. შეამოწმე პარამეტრებში.',
+    iaOutOfCredit: 'ამ პროვაიდერთან კრედიტი ამოიწურა.',
+    iaNoSuchModel: 'ასეთი მოდელი პროვაიდერს არ აქვს. აირჩიე სხვა.',
+    iaTooMany: 'ზედიზედ ძალიან ბევრი მოთხოვნა. დაიცადე რამდენიმე წამი.',
+    iaUnreachable:
+      'სერვისი მიუწვდომელია. თუ შენს კომპიუტერზე მუშაობს, მიეცი ვებგვერდებისთვის პასუხის ნება (Ollama-ს ცვლადი OLLAMA_ORIGINS).',
+    iaTimeout: 'პროვაიდერი ძალიან დიდხანს პასუხობდა.',
+    iaPickModel: 'ჯერ აირჩიე მოდელი.',
+    iaEnterKey: 'ჯერ შეიყვანე გასაღები.',
+    iaServerError: 'პროვაიდერს პრობლემა აქვს (შეცდომა {code}). სცადე ცოტა ხანში.',
+    iaNoProvider: 'პროვაიდერი არ არის მითითებული.',
   },
 
   common: {
@@ -3147,6 +3341,8 @@ export const ka: Traduction = {
     moveNumber: 'სვლა {n}',
     moveNumberLower: 'სვლა {n}',
     by: 'ავტორი: {nom}',
+    evaluation: 'შეფასება: {valeur}',
+    gamesShort: '{n} პ.',
     white: 'თეთრები',
     black: 'შავები',
     bullet: 'ბულეტი',

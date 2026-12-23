@@ -579,15 +579,19 @@ export const da: Traduction = {
 
   myGames: {
     yourUsernameOn: 'dit navn på {service}',
+    usernameOn: 'Brugernavn på {service}',
     vsComputer: 'Mod computeren',
+    local: 'To ved samme skærm',
     vsSomeone: 'Mod en anden',
     won: 'Vundet',
     lost: 'Tabt',
     title: 'Dine partier',
+    hint: 'Dem, du har spillet her. Et klik indlæser partiet, så mangler kun analysen.',
     collapse: 'Fold listen sammen',
     versus: 'mod {nom}',
     someOpponent: 'en modstander',
     level: '· niveau {n}',
+    showOthers: 'Vis de {n} andre partier',
   },
 
   moveReport: {
@@ -689,6 +693,7 @@ export const da: Traduction = {
     firstMove: 'Første træk (Home)',
     previousArrow: 'Forrige træk (venstre pil)',
     nextArrow: 'Næste træk (højre pil)',
+    lastMove: 'Sidste træk (End)',
   },
 
   gate: {
@@ -880,6 +885,7 @@ export const da: Traduction = {
       rewindMate: 'Tilbage til før matten',
       rewindMateHint:
         'Nederlaget tæller stadig. Spil slutningen om, og se, hvad der kunne gøres. “Fortryd” går længere tilbage.',
+      pgnEvent: 'Parti på Le Coup Parfait',
       seanceTheme: 'Træningens tema',
       seanceNever: 'Temaet dukkede ikke op i dette parti. Det sker: prøv samme træning i et andet.',
       seanceFor: 'for dig',
@@ -1775,6 +1781,18 @@ export const da: Traduction = {
     otherQuests: 'Se de {n} andre opgaver',
   },
 
+  stakes: {
+    listenStakes: 'Hør, hvad det gælder: {nom}',
+    forWhite: 'for hvid',
+    forBlack: 'for sort',
+    whitePlan: 'Hvids plan',
+    blackPlan: 'Sorts plan',
+    structure: 'Strukturen',
+    trap: 'Fælden',
+    guidedLesson: 'Den guidede lektion',
+    seeOnBoard: 'Se det på brættet',
+  },
+
   errors: {
     somethingWrong: 'Noget gik galt',
     somethingWrongHint:
@@ -1805,12 +1823,16 @@ export const da: Traduction = {
     none: 'Ingen arena',
     noneSignedIn: 'Opret en: den starter om fem minutter, så de andre kan nå frem.',
     noneSignedOut: 'Log ind for at oprette en.',
+    footer:
+      'En arena kræver mange spillere: med tre er den et forklædt venteværelse. Sig det til vennerne, før du starter en.',
   },
 
   openings: {
+    englishName: 'Engelsk navn: {nom}',
     movesCount: '{n} træk',
     movesCountOne: '{n} træk',
     gamesCount: '{n} partier',
+    moveGames: '{coup}: {n} partier',
     title: 'Åbninger',
     whiteWins: 'Hvid',
     blackWins: 'Sort',
@@ -1819,14 +1841,29 @@ export const da: Traduction = {
     bothColoursAfter:
       '— det er et studiebræt, ingen svarer. Gå træk for træk, og se hvor hver gren fører hen.',
     stakesLink: 'Hvad det handler om i de {n} klubåbninger',
+    exactlyListed: 'Stillingen er registreret præcist.',
+    lastKnown: 'Sidste kendte stilling i træk {n}. Du har forladt teorien.',
+    startHint:
+      'Spil et første træk på brættet, eller vælg en åbning på listen. Hver gren har navn og kode: du ser åbningen blive tydeligere.',
     unlisted: 'Denne stilling findes ikke i kataloget. Spil et kendt træk, eller vælg en åbning.',
     continuations: 'Teoretiske fortsættelser',
     searchOpening: 'Søg efter en åbning eller ECO-kode…',
+    searchAria: 'Søg efter en åbning',
     searchTitle: 'Søg efter en åbning',
+    searchHint:
+      'Skriv et navn (siciliansk, fransk, dronninggambit), eller vælg et ECO-bind ovenfor.',
+    datasetNote: 'Data {source}, offentligt eje (CC0).',
     bandBeginner: 'Begynder',
     bandClub: 'Klub',
     bandStrong: 'Stærk',
     whatIsPlayed: 'Det, der spilles her',
+    coverageBefore: 'Statistikken dækker de første',
+    coverageStrong: '{n} træk',
+    coverageAfter: '. Derefter er hver stilling for sjælden til, at en procent betyder noget.',
+    tooRare:
+      'Under fyrre partier på dette niveau fra stillingen: for få til at sige noget ærligt. Du er allerede uden for de kendte stier.',
+    footer:
+      '{parties} partier · træk {coup} af {total} dækket · den anden procent er scoren for den, der er i trækket; remis tæller et halvt point.',
   },
 
   career: {
@@ -1906,6 +1943,7 @@ export const da: Traduction = {
     ratedSuffix: ' · ratet',
     join: 'Deltag',
     deleteGame: 'Slet dette parti',
+    expired: 'udløbet',
     expiresIn: 'udløber om {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -1936,6 +1974,9 @@ export const da: Traduction = {
     unavailable: 'Profilen er ikke tilgængelig',
     addressConfirmed: 'Bekræftet adresse: {adresse}',
     eloAndPeak: 'Elo {elo} · højest {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} R',
+    lossesShort: '{n} T',
     statistics: 'Statistik',
     weaknesses: 'At arbejde med',
     memberSinceDate: 'Medlem siden {date}',
@@ -2177,6 +2218,7 @@ export const da: Traduction = {
     neuralUnavailable: 'Den naturlige stemme er ikke tilgængelig: enhedens egen stemme taler.',
     language: 'Sprog',
     languageHint: 'Appens sprog. Lektioner og forklaringer er på fransk eller engelsk.',
+    languageGroupLabel: 'Sprog i brugerfladen',
     languageCoverage:
       'Fransk og engelsk er komplette. På andre sprog vises det manglende på engelsk.',
     account: 'Konto',
@@ -2260,6 +2302,7 @@ export const da: Traduction = {
     seeTheMap: 'Se kortet',
     hello: 'Hej {pseudo}',
     startCareer: 'Start din karriere',
+    reviewPath: 'Se tilbage på vejen',
     start: 'Begynd',
     analyseAGame: 'Analysér et parti',
   },
@@ -2296,6 +2339,7 @@ export const da: Traduction = {
     daysOne: '{n} dag',
     alsoForYou: 'Også til dig',
     reviewLastGame: 'Gennemgå dit seneste parti',
+    reviewLastGameAgainst: 'Gennemgå dit parti mod {adversaire}',
   },
 
   daily: {
@@ -2510,6 +2554,11 @@ export const da: Traduction = {
     revisionWatch: 'Se: dette træk spiller sig selv.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Tillæg',
+    appendixInline: 'tillæg',
+  },
+
   lessonExtra: {
     theMoveWas: 'Trækket var {coup}. Spil det for at fortsætte.',
     showMe: 'Vis mig det',
@@ -2585,6 +2634,7 @@ export const da: Traduction = {
     abandon: 'Forlad denne turnering',
     playThisGame: 'Spil dette parti',
     results: 'Resultater',
+    simulatedTitle: 'Resultatet er udtrukket efter ratingforskellen; partiet blev ikke spillet.',
     simulated: 'simuleret',
   },
 
@@ -2665,6 +2715,8 @@ export const da: Traduction = {
     registered: 'Tilmeldt. Arenaen starter til den planlagte tid.',
     takeABreak: 'Hold en pause',
     paused: 'På pause. Dine point bevares.',
+    scoring:
+      'To point for en sejr, et for remis. Fra den anden sejr i træk fordobles pointene: så kan arenaen vindes helt til det sidste.',
   },
 
   watch: {
@@ -2700,13 +2752,32 @@ export const da: Traduction = {
     readOnly: '. Kun til visning: du kan ikke trække for andre.',
   },
 
+  entetes: {
+    tournois: 'Mod computeren med det samme, eller i en arena med dem, der er online.',
+  },
+
   tools: {
+    clockBlurb:
+      'To ure, et tillæg, og hver trykker på sin side efter trækket. Forbundet til et elektronisk bræt skriver det partiet ned.',
+    eloBlurb:
+      "Din rating, din K-faktor, dine partier: hvad turneringen giver eller koster, og din præstation. Efter FIDE's formel.",
     drawTitle: 'Lodtrækning',
+    drawBlurb: 'Hvem har hvid, hvem møder hvem, i hvilken rækkefølge. En lodtrækning, alle kan se.',
     arbiterTitle: 'Dommerens huskeseddel',
+    arbiterBlurb:
+      "Rørt brik, ulovligt træk, flag, krævet remis: hvad FIDE's regler siger, på én side.",
+    intro:
+      'Det, der er nyttigt omkring brættet: til et parti med rigtige brikker over for et menneske.',
   },
 
   community: {
     title: 'Fællesskab',
+    leaderboardBlurb:
+      'Hvem der spiller her, og på hvilket niveau. Hver betænkningstid har sin egen liste, opgaver tæller for sig.',
+    statsBlurb:
+      'Hvad partierne siger om dit spil: åbningen med dårligst score, betænkningstiden, der passer dig, og timen, hvor du spiller skidt.',
+    intro:
+      'De andre spillere og det, du gør med dem: sammenligner dig, finder hinanden og ser, hvad partierne siger om dit spil.',
   },
 
   misc: {
@@ -2717,6 +2788,7 @@ export const da: Traduction = {
     alsoIn: 'Også i {rubrique}',
     glossaryNotOurWord: 'Vi bruger ikke ordet »{mot}« her. Det, du leder efter, hedder {termes}.',
     glossaryNoMatch: 'Ingen begreber matcher »{mot}«.',
+    loading3d: 'Indlæser 3D…',
     exitFullscreen: 'Luk fuld skærm',
     fullscreen: 'Fuld skærm',
     dailyQuest: 'Dagsopgave',
@@ -2755,16 +2827,20 @@ export const da: Traduction = {
     undetailed: 'ikke specificeret',
     footer:
       'Le Coup Parfait – fri software under licensen AGPL-3.0. Ingen reklamer, ingen sporing, intet salg af data.',
+    wholeSection: 'hele afsnittet, vist stort',
   },
 
   quests: {
     left: 'Du har {n} opgaver tilbage i dag.',
     leftOne: 'Du har {n} opgave tilbage i dag.',
+    doneToast: '+{xp} point',
+    doneToastStreak: '+{xp} point · stime: {jours}',
     daily: 'Løs dagens udfordring',
     dailyAction: 'Find trækket',
     play: 'Spil et parti',
     win: 'Vind et parti',
     threePuzzles: 'Løs 3 opgaver i træk',
+    threePuzzlesDetail: 'tre løst på én dag',
     solvePuzzles: 'Løs opgaver',
   },
 
@@ -2774,6 +2850,7 @@ export const da: Traduction = {
     lastMoveSecondsAgo: 'sidste træk for {n} sek. siden',
     lastMoveMinutesAgo: 'sidste træk for {n} min. siden',
     readMore: 'Læs mere',
+    wholeSection: 'hele afsnittet, vist stort',
     installTitle: 'Installer Le Coup Parfait',
     installIos:
       'Tryk på deleknappen og derefter »Føj til hjemmeskærm«. Det giver også adgang til notifikationer på iPhone.',
@@ -2924,9 +3001,47 @@ export const da: Traduction = {
 
   niveaux: {
     debutant: 'Begynder',
+    apprenti: 'Lærling',
     club: 'Klub',
     confirme: 'Avanceret',
     fort: 'Stærk',
+    expert: 'Ekspert',
+  },
+
+  rangs: {
+    poulain: 'Føl',
+    cavale: 'Ganger',
+    eclaireur: 'Spejder',
+    francTireur: 'Friskytte',
+    stratege: 'Strateg',
+    maitre: 'Gangerens mester',
+  },
+
+  axes: {
+    capture: {
+      attire: 'at tage materiale',
+      repousse: 'at lade et slag gå forbi',
+    },
+    check: {
+      attire: 'at give skak',
+      repousse: 'at undgå skakker',
+    },
+    pawnPush: {
+      attire: 'at rykke bønderne frem',
+      repousse: 'at holde bønderne på plads',
+    },
+    development: {
+      attire: 'at udvikle brikkerne',
+      repousse: 'at forsømme udviklingen',
+    },
+    sacrifice: {
+      attire: 'at ofre materiale',
+      repousse: 'at afvise ethvert offer',
+    },
+    quiet: {
+      attire: 'at spille stille træk',
+      repousse: 'aldrig at holde sig i ro',
+    },
   },
 
   arbitrage: {
@@ -3019,31 +3134,48 @@ export const da: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} udfordrer dig til et parti',
+    unrecognisedFormat: 'Ukendt format',
     paste: 'Indsæt',
     asImage: 'Billede',
     flip: 'Vend',
     clear: 'Tøm',
     remove: 'Fjern',
+    toMove: 'I trækket',
+    beforeEachMove: 'Før hvert træk',
+    except: 'Undtagen',
+    syllabus: 'Pensum',
     refresh: 'Opdater',
     chapter: 'Kapitel',
     undo: 'Fortryd',
     options: 'Indstillinger',
     seeMyTier: 'Se mit trin',
+    whichGames: 'Hvilke partier vises',
     watch: 'Se med',
     back: 'Tilbage',
     startPosition: 'Udgangsstilling',
+    aNameAndPassword: 'et brugernavn og en adgangskode',
+    freeNoEmail: 'gratis og uden krav om e-mail',
+    playArrow: 'Spil →',
     nextMove: 'Næste træk',
     toEnd: 'Slut',
     capturedPieces: 'Slåede brikker',
     send: 'Send',
     goDeeper: 'Gå i dybden',
+    service: 'Tjeneste',
     load: 'Hent',
+    mainNav: 'Hovednavigation',
     sections: 'Sektioner',
     needsAccount: 'kræver en konto',
+    quickNav: 'Hurtig navigation',
+    secondaryLinks: 'Andre links',
+    erase: 'Ryd',
     invitation: 'Invitation',
+    notification: 'Besked',
     giveUp: 'Giv op',
     reset: 'Nulstil',
     analyse: 'Analysér',
+    goPlay: 'Gå til spillet',
+    deadLinkShort: 'Ubrugeligt link',
     newRecord: 'Ny rekord!',
     show: 'Vis',
     hide: 'Skjul',
@@ -3056,6 +3188,14 @@ export const da: Traduction = {
     doorComputer: 'Spil mod computeren',
     createAccount: 'Opret en konto',
     community: 'Fællesskab',
+    communityIntro:
+      'De andre spillere og det, du gør med dem: sammenligner dig, finder hinanden og ser, hvad partierne siger om dit spil.',
+    leaderboardBlurb:
+      'Hvem der spiller her, og på hvilket niveau. Hver betænkningstid har sin egen liste, opgaver tæller for sig.',
+    friendsBlurb:
+      'Din adressebog: hvem der er online, hvem der har udfordret dig, og invitationslinket til dem uden konto.',
+    statsBlurb:
+      'Hvad partierne siger om dit spil: åbningen med dårligst score, betænkningstiden, der passer dig, og timen, hvor du spiller skidt.',
     serverDown: 'Serveren kan ikke nås.',
     changeAvatar: 'Skift avatar',
     pickAvatar: 'Vælg en avatar',
@@ -3068,10 +3208,18 @@ export const da: Traduction = {
     replayAnswer: 'Hør svaret igen',
     askPlaceholder: 'Stil dit spørgsmål…',
     askAboutPosition: 'Stil dit spørgsmål om stillingen',
+    driverChessnutUsb: 'Chessnut med kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (eksperimentel)',
+    driverMillenniumUsb: 'Millennium med kabel',
+    driverMillenniumUsbModels: 'ChessLink via USB',
+    driverPegasusModels: 'registrerer brikker, med lysdioder',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (uden lysdioder)',
     noBluetooth: 'Browseren understøtter ikke Bluetooth.',
     noHid: 'Browseren understøtter ikke WebHID.',
     noSerial: 'Browseren understøtter ikke Web Serial.',
+    noStreams: 'Den serielle port giver hverken læsning eller skrivning.',
     connectFailed: 'Kan ikke forbinde.',
+    gattFailed: 'GATT-forbindelsen mislykkedes.',
     noCardChosen: 'Intet bræt valgt.',
     cardDisconnected: 'Brættet er afbrudt.',
     cardDisconnectedWhy: 'Brættet er afbrudt: {raison}',
@@ -3105,6 +3253,8 @@ export const da: Traduction = {
     rowNext: 'Vis resten af rækken',
     maiaDown: 'Maia kan ikke nås.',
     engineCouldntPlay: 'Motoren kunne ikke trække. Prøv igen, eller genindlæs siden.',
+    unreadableResponse: 'Ulæseligt svar fra udbyderen.',
+    noStream: 'Udbyderen sendte ingen datastrøm.',
     evalOverTime: 'Vurderingens udvikling gennem partiet',
     previousMove: 'Forrige træk',
     seeYouSoon: 'Vi ses snart!',
@@ -3121,6 +3271,13 @@ export const da: Traduction = {
       '{categorie}-rating: {depart} i starten, {arrivee} i dag, over {parties} partier.',
     askEngineConfirm:
       'Spørg motoren om det bedste træk?\n\nDin modstander får besked i partiets chat.',
+  },
+
+  announce: {
+    fromTeam: 'Et ord fra holdet',
+    forYou: 'Besked til dig',
+    signed: 'fra {auteur}',
+    dismiss: 'Luk beskeden',
   },
 
   admin: {
@@ -3155,9 +3312,47 @@ export const da: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Skak',
+    avatarChessHint: 'Spillets brikker, så vi holder os til emnet.',
+    avatarAnimals: 'Dyr',
+    avatarAnimalsHint: 'Lettest at genkende i lille størrelse.',
+    avatarCreatures: 'Væsner',
+    avatarCreaturesHint: 'For dem, der holder af fantasien.',
+    avatarNature: 'Natur',
+    avatarNatureHint: 'Enkelt, læseligt, uden store ord.',
+    avatarObjects: 'Ting',
+    avatarObjectsHint: 'Lidt karakter, uden maskot.',
     checkmate: 'Skakmat',
+    gains: 'Vinder {n} point',
+    gainsOne: 'Vinder {n} point',
+    loses: 'Taber {n} point',
+    losesOne: 'Taber {n} point',
     evenTrade: 'Lige bytte',
     safeSquare: 'Sikkert felt',
+    withCheck: ' · skak',
+    defaultVoice: 'standardstemme',
+    systemDefaultVoice: 'systemets standardstemme',
+    neuralDown: 'Den neurale stemmeserver svarer ikke.',
+    engineSlow: 'Motoren er for længe om at starte.',
+    engineStopped: 'Motoren er stoppet',
+    engineNotStarted: 'Motoren er ikke startet',
+    analysisCancelled: 'Analysen er annulleret',
+    positionRejected: 'Ugyldig stilling: motoren kan ikke analysere den.',
+    iaUnreadable: 'Ulæseligt svar fra udbyderen.',
+    iaNoStream: 'Udbyderen sendte ingen datastrøm.',
+    loading3d: 'Indlæser 3D…',
+    iaModelUnavailable: 'Modellen er ikke tilgængelig for din nøgle. Vælg en anden på listen.',
+    iaKeyRefused: 'Din nøgle blev afvist. Tjek den i indstillingerne.',
+    iaOutOfCredit: 'Din kredit hos udbyderen er brugt op.',
+    iaNoSuchModel: 'Modellen findes ikke hos udbyderen. Vælg en anden.',
+    iaTooMany: 'For mange forespørgsler i træk. Vent et par sekunder.',
+    iaUnreachable:
+      'Tjenesten kan ikke nås. Kører den på din egen computer, så giv den lov til at svare websider (variablen OLLAMA_ORIGINS for Ollama).',
+    iaTimeout: 'Udbyderen var for længe om at svare.',
+    iaPickModel: 'Vælg først en model.',
+    iaEnterKey: 'Indtast først din nøgle.',
+    iaServerError: 'Udbyderen har problemer (fejl {code}). Prøv igen om lidt.',
+    iaNoProvider: 'Ingen udbyder er sat op.',
   },
 
   common: {
@@ -3165,6 +3360,8 @@ export const da: Traduction = {
     moveNumber: 'Træk {n}',
     moveNumberLower: 'træk {n}',
     by: 'af {nom}',
+    evaluation: 'Vurdering: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Hvid',
     black: 'Sort',
     bullet: 'Bullet',

@@ -599,15 +599,19 @@ export const uk: Traduction = {
 
   myGames: {
     yourUsernameOn: "твоє ім'я на {service}",
+    usernameOn: 'Ім’я на {service}',
     vsComputer: 'Проти комп’ютера',
+    local: 'Удвох за одним екраном',
     vsSomeone: 'Проти людини',
     won: 'Перемога',
     lost: 'Поразка',
     title: 'Твої партії',
+    hint: 'Партії, зіграні тут. Одне натискання завантажує партію, лишається запустити аналіз.',
     collapse: 'Згорнути список',
     versus: 'суперник: {nom}',
     someOpponent: 'невідомий',
     level: '· рівень {n}',
+    showOthers: 'Показати решту партій: {n}',
   },
 
   moveReport: {
@@ -709,6 +713,7 @@ export const uk: Traduction = {
     firstMove: 'Перший хід (Home)',
     previousArrow: 'Попередній хід (стрілка ліворуч)',
     nextArrow: 'Наступний хід (стрілка праворуч)',
+    lastMove: 'Останній хід (End)',
   },
 
   gate: {
@@ -912,6 +917,7 @@ export const uk: Traduction = {
       rewindMate: 'Повернутися до мату',
       rewindMateHint:
         'Поразка лишається. Переграй кінцівку й подивися, що можна було зробити. «Скасувати» повертає далі.',
+      pgnEvent: 'Партія Le Coup Parfait',
       seanceTheme: 'Тема заняття',
       seanceNever: 'Тема в цій партії не трапилася. Буває: спробуй те саме заняття в іншій.',
       seanceFor: 'на твою користь',
@@ -1830,6 +1836,18 @@ export const uk: Traduction = {
     otherQuests: 'Інші завдання: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Послухати, у чому суть: {nom}',
+    forWhite: 'за білих',
+    forBlack: 'за чорних',
+    whitePlan: 'План білих',
+    blackPlan: 'План чорних',
+    structure: 'Структура',
+    trap: 'Пастка',
+    guidedLesson: 'Урок із підказками',
+    seeOnBoard: 'Подивитися на дошці',
+  },
+
   errors: {
     somethingWrong: 'Щось пішло не так',
     somethingWrongHint:
@@ -1859,12 +1877,16 @@ export const uk: Traduction = {
     none: 'Немає арен',
     noneSignedIn: "Створи арену: вона почнеться за п'ять хвилин, решта встигне підійти.",
     noneSignedOut: 'Увійди, щоб створити арену.',
+    footer:
+      'Арена добра, коли людно: утрьох це замаскована зала очікування. Попередь друзів, перш ніж відкривати.',
   },
 
   openings: {
+    englishName: 'Англійська назва: {nom}',
     movesCount: 'ходів: {n}',
     movesCountOne: 'ходів: {n}',
     gamesCount: 'Партій: {n}',
+    moveGames: '{coup}, партій: {n}',
     title: 'Дебюти',
     subtitle: '3810 дебютів у довіднику, з поясненнями та на дошці.',
     explorer: 'Оглядач',
@@ -1881,14 +1903,28 @@ export const uk: Traduction = {
     bothColoursAfter:
       '— це навчальна дошка, ніхто не відповідає. Іди хід за ходом і дивись, куди веде кожна гілка.',
     stakesLink: 'Про що клубні дебюти: {n}',
+    exactlyListed: 'Позиція є в базі точнісінько.',
+    lastKnown: 'Остання відома позиція: хід {n}. Далі теорії немає.',
+    startHint:
+      'Зроби перший хід на дошці або вибери дебют зі списку. Кожна гілка має назву й код: дебют уточнюватиметься на очах.',
     unlisted: 'Цієї позиції немає в каталозі. Зроби відомий хід або вибери дебют.',
     continuations: 'Теоретичні продовження',
     searchOpening: 'Знайти дебют або код ECO…',
+    searchAria: 'Знайти дебют',
     searchTitle: 'Знайти дебют',
+    searchHint: 'Введи назву (сицилійський, французький, ферзевий гамбіт) або вибери том ECO вище.',
+    datasetNote: 'Набір даних {source}, суспільне надбання (CC0).',
     bandBeginner: 'Початківець',
     bandClub: 'Клуб',
     bandStrong: 'Сильні',
     whatIsPlayed: 'Що тут грають',
+    coverageBefore: 'Статистика охоплює перші ходи:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Далі кожна позиція надто рідкісна, щоб відсоток щось означав.',
+    tooRare:
+      'Менше сорока партій цього рівня з цієї позиції: замало для чесного висновку. Це вже неходжені стежки.',
+    footer:
+      'Партій: {parties} · хід {coup} з {total} охоплених · другий відсоток показує результат сторони, чий хід, нічия рахується за пів очка.',
     masterGames: 'Партії майстрів',
   },
 
@@ -1970,6 +2006,7 @@ export const uk: Traduction = {
     ratedSuffix: ' · рейтингова',
     join: 'Приєднатися',
     deleteGame: 'Видалити цю партію',
+    expired: 'минуло',
     expiresIn: 'спливає через {temps}',
     online: 'У мережі',
     offline: 'Не в мережі',
@@ -2002,6 +2039,9 @@ export const uk: Traduction = {
     title: 'Профіль',
     rating: 'Рейтинг',
     eloAndPeak: 'Ело {elo} · максимум {record}',
+    winsShort: '{n} В',
+    drawsShort: '{n} Н',
+    lossesShort: '{n} П',
     provisional: 'попередній',
     gamesPlayed: 'партій',
     winRate: 'Перемоги',
@@ -2247,6 +2287,7 @@ export const uk: Traduction = {
     neuralUnavailable: 'Природний голос недоступний: говорить голос пристрою.',
     language: 'Мова',
     languageHint: 'Мова інтерфейсу. Уроки й пояснення лишаються французькою або англійською.',
+    languageGroupLabel: 'Мова інтерфейсу',
     languageCoverage:
       'Французька й англійська повні. В інших мовах те, чого бракує, показано англійською.',
     account: 'Акаунт',
@@ -2329,6 +2370,7 @@ export const uk: Traduction = {
     seeTheMap: 'Відкрити мапу',
     hello: 'Привіт, {pseudo}',
     startCareer: "Почати кар'єру",
+    reviewPath: 'Переглянути пройдений шлях',
     start: 'Почати',
     analyseAGame: 'Розібрати партію',
   },
@@ -2365,6 +2407,7 @@ export const uk: Traduction = {
     daysOne: '{n} день',
     alsoForYou: 'Ще для тебе',
     reviewLastGame: 'Розібрати останню партію',
+    reviewLastGameAgainst: 'Переглянути партію проти {adversaire}',
   },
 
   daily: {
@@ -2577,6 +2620,11 @@ export const uk: Traduction = {
     revisionWatch: 'Дивись: цей хід робиться сам.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Додаток',
+    appendixInline: 'додаток',
+  },
+
   lessonExtra: {
     theMoveWas: 'Правильний хід — {coup}. Зроби його, щоб продовжити.',
     showMe: 'Покажи мені',
@@ -2651,6 +2699,7 @@ export const uk: Traduction = {
     abandon: 'Покинути турнір',
     playThisGame: 'Зіграти цю партію',
     results: 'Результати',
+    simulatedTitle: 'Результат визначено жеребом за різницею рейтингів; партію не грали.',
     simulated: 'змодельована',
   },
 
@@ -2730,6 +2779,8 @@ export const uk: Traduction = {
     registered: 'Запис прийнято. Арена почнеться у призначений час.',
     takeABreak: 'Зробити перерву',
     paused: 'Пауза. Очки зберігаються.',
+    scoring:
+      'Два очки за перемогу, одне за нічию. Від другої перемоги поспіль очки подвоюються: арену можна виграти до самого кінця.',
   },
 
   watch: {
@@ -2764,13 +2815,31 @@ export const uk: Traduction = {
     readOnly: '. Лише перегляд: ходити за іншого не можна.',
   },
 
+  entetes: {
+    tournois: 'Проти комп’ютера, просто зараз, або на арені з тими, хто в мережі.',
+  },
+
   tools: {
+    clockBlurb:
+      'Два годинники, додаток часу, кожен торкається свого боку після ходу. З електронною дошкою він сам записує партію.',
+    eloBlurb:
+      'Рейтинг, коефіцієнт K, партії: що турнір дає чи забирає, і твій перформанс. За формулою ФІДЕ.',
     drawTitle: 'Жеребкування',
+    drawBlurb: 'У кого білі, хто з ким грає, у якому порядку. Жеребкування на очах у всіх.',
     arbiterTitle: 'Пам’ятка судді',
+    arbiterBlurb:
+      'Торкнута фігура, неможливий хід, прапорець, вимога нічиєї: що кажуть правила ФІДЕ, на одній сторінці.',
+    intro: 'Корисне навколо дошки: на допомогу партії справжніми фігурами, віч-на-віч.',
   },
 
   community: {
     title: 'Спільнота',
+    leaderboardBlurb:
+      'Хто тут грає і на якому рівні. Кожен контроль має свій рейтинг, задачі рахуються окремо.',
+    statsBlurb:
+      'Що партії кажуть про твою гру: найневдаліший дебют, відповідний контроль, година, коли гра не йде.',
+    intro:
+      'Інші гравці та все, що вас пов’язує: порівняти себе, знайти одне одного й побачити, що партії кажуть про твою гру.',
   },
 
   misc: {
@@ -2781,6 +2850,7 @@ export const uk: Traduction = {
     alsoIn: 'Також у розділі «{rubrique}»',
     glossaryNotOurWord: 'Слово «{mot}» тут не вживається. Те, що ти шукаєш, називається {termes}.',
     glossaryNoMatch: 'Немає термінів для «{mot}».',
+    loading3d: 'Завантаження 3D…',
     exitFullscreen: 'Вийти з повноекранного режиму',
     fullscreen: 'На весь екран',
     dailyQuest: 'Завдання дня',
@@ -2819,16 +2889,20 @@ export const uk: Traduction = {
     undetailed: 'без подробиць',
     footer:
       'Le Coup Parfait — вільна програма за ліцензією AGPL-3.0. Без реклами, без стеження, без продажу даних.',
+    wholeSection: 'увесь розділ великим планом',
   },
 
   quests: {
     left: 'На сьогодні залишилося завдань: {n}.',
     leftOne: 'На сьогодні залишилося {n} завдання.',
+    doneToast: 'Очки: +{xp}',
+    doneToastStreak: 'Очки: +{xp} · серія: {jours}',
     daily: "Розв'язати завдання дня",
     dailyAction: 'Знайти хід',
     play: 'Зіграти партію',
     win: 'Виграти партію',
     threePuzzles: "Розв'язати 3 задачі поспіль",
+    threePuzzlesDetail: 'три розв’язані за день',
     solvePuzzles: "Розв'язувати задачі",
   },
 
@@ -2838,6 +2912,7 @@ export const uk: Traduction = {
     lastMoveSecondsAgo: 'останній хід {n} с тому',
     lastMoveMinutesAgo: 'останній хід {n} хв тому',
     readMore: 'Читати далі',
+    wholeSection: 'увесь розділ великим планом',
     installTitle: 'Установити Le Coup Parfait',
     installIos:
       'Натисни «Поділитися», потім «На початковий екран». Це також вмикає сповіщення на iPhone.',
@@ -2988,9 +3063,47 @@ export const uk: Traduction = {
 
   niveaux: {
     debutant: 'Початківець',
+    apprenti: 'Учень',
     club: 'Клуб',
     confirme: 'Досвідчений',
     fort: 'Сильні',
+    expert: 'Експерт',
+  },
+
+  rangs: {
+    poulain: 'Лоша',
+    cavale: 'Скакун',
+    eclaireur: 'Розвідник',
+    francTireur: 'Вільний стрілець',
+    stratege: 'Стратег',
+    maitre: 'Майстер Скакуна',
+  },
+
+  axes: {
+    capture: {
+      attire: 'брати матеріал',
+      repousse: 'пропускати взяття',
+    },
+    check: {
+      attire: 'давати шах',
+      repousse: 'уникати шахів',
+    },
+    pawnPush: {
+      attire: 'просувати пішаки',
+      repousse: 'тримати пішаки на місці',
+    },
+    development: {
+      attire: 'виводити фігури',
+      repousse: 'нехтувати розвитком',
+    },
+    sacrifice: {
+      attire: 'жертвувати матеріал',
+      repousse: 'відмовлятися від будь-яких жертв',
+    },
+    quiet: {
+      attire: 'робити тихі ходи',
+      repousse: 'ніколи не грати спокійно',
+    },
   },
 
   arbitrage: {
@@ -3083,31 +3196,48 @@ export const uk: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} викликає тебе на партію',
+    unrecognisedFormat: 'Формат не розпізнано',
     paste: 'Вставити',
     asImage: 'Зображення',
     flip: 'Перевернути',
     clear: 'Очистити',
     remove: 'Прибрати',
+    toMove: 'Хід',
+    beforeEachMove: 'Перед кожним ходом',
+    except: 'Крім',
+    syllabus: 'Програма',
     refresh: 'Оновити',
     chapter: 'Розділ',
     undo: 'Скасувати',
     options: 'Параметри',
     seeMyTier: 'Мій щабель',
+    whichGames: 'Які партії показувати',
     watch: 'Дивитися',
     back: 'Назад',
     startPosition: 'Початкова позиція',
+    aNameAndPassword: 'ім’я користувача й пароль',
+    freeNoEmail: 'безкоштовно, без обов’язкової пошти',
+    playArrow: 'Грати →',
     nextMove: 'Наступний хід',
     toEnd: 'Кінець',
     capturedPieces: 'Узяті фігури',
     send: 'Надіслати',
     goDeeper: 'Докладніше',
+    service: 'Сервіс',
     load: 'Завантажити',
+    mainNav: 'Основна навігація',
     sections: 'Розділи',
     needsAccount: 'потрібен обліковий запис',
+    quickNav: 'Швидка навігація',
+    secondaryLinks: 'Додаткові посилання',
+    erase: 'Очистити',
     invitation: 'Запрошення',
+    notification: 'Сповіщення',
     giveUp: 'Здатися',
     reset: 'Скинути',
     analyse: 'Аналіз',
+    goPlay: 'Піти грати',
+    deadLinkShort: 'Посилання не працює',
     newRecord: 'Новий рекорд!',
     show: 'Показати',
     hide: 'Сховати',
@@ -3120,6 +3250,14 @@ export const uk: Traduction = {
     doorComputer: "Зіграти з комп'ютером",
     createAccount: 'Створити обліковий запис',
     community: 'Спільнота',
+    communityIntro:
+      'Інші гравці та все, що вас пов’язує: порівняти себе, знайти одне одного й побачити, що партії кажуть про твою гру.',
+    leaderboardBlurb:
+      'Хто тут грає і на якому рівні. Кожен контроль має свій рейтинг, задачі рахуються окремо.',
+    friendsBlurb:
+      'Твоя адресна книга: хто в мережі, хто кинув виклик, і посилання-запрошення для тих, хто ще не має облікового запису.',
+    statsBlurb:
+      'Що партії кажуть про твою гру: найневдаліший дебют, відповідний контроль, година, коли гра не йде.',
     serverDown: 'Сервер недоступний.',
     changeAvatar: 'Змінити аватар',
     pickAvatar: 'Вибрати аватар',
@@ -3132,10 +3270,18 @@ export const uk: Traduction = {
     replayAnswer: 'Прослухати відповідь ще раз',
     askPlaceholder: 'Постав запитання…',
     askAboutPosition: 'Постав запитання про цю позицію',
+    driverChessnutUsb: 'Chessnut кабелем',
+    driverChessnutUsbModels: 'Air, Air+, Pro (експериментально)',
+    driverMillenniumUsb: 'Millennium кабелем',
+    driverMillenniumUsbModels: 'ChessLink через USB',
+    driverPegasusModels: 'визначення присутності, зі світлодіодами',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (без світлодіодів)',
     noBluetooth: 'Цей браузер не підтримує Bluetooth.',
     noHid: 'Цей браузер не підтримує WebHID.',
     noSerial: 'Цей браузер не підтримує Web Serial.',
+    noStreams: 'Послідовний порт не дає ні читання, ні запису.',
     connectFailed: 'Не вдалося під’єднатися.',
+    gattFailed: 'Помилка з’єднання GATT.',
     noCardChosen: 'Дошку не вибрано.',
     cardDisconnected: 'Дошку від’єднано.',
     cardDisconnectedWhy: 'Дошку від’єднано: {raison}',
@@ -3169,6 +3315,8 @@ export const uk: Traduction = {
     rowNext: 'Далі по ряду',
     maiaDown: 'Maia недоступна.',
     engineCouldntPlay: 'Рушій не зміг зробити хід. Спробуй ще раз або онови сторінку.',
+    unreadableResponse: 'Нечитна відповідь провайдера.',
+    noStream: 'Провайдер не повернув потоку даних.',
     evalOverTime: 'Як змінювалася оцінка протягом партії',
     previousMove: 'Попередній хід',
     seeYouSoon: 'До зустрічі!',
@@ -3185,6 +3333,13 @@ export const uk: Traduction = {
       'Рейтинг {categorie}: {depart} на початку, {arrivee} сьогодні, партій: {parties}.',
     askEngineConfirm:
       'Спитати в рушія найкращий хід?\n\nСуперник побачить повідомлення в чаті партії.',
+  },
+
+  announce: {
+    fromTeam: 'Слово від команди',
+    forYou: 'Повідомлення для тебе',
+    signed: 'від {auteur}',
+    dismiss: 'Закрити повідомлення',
   },
 
   admin: {
@@ -3219,9 +3374,47 @@ export const uk: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Шахи',
+    avatarChessHint: 'Фігури з гри, щоб лишитися в темі.',
+    avatarAnimals: 'Тварини',
+    avatarAnimalsHint: 'Найкраще впізнаються в малому розмірі.',
+    avatarCreatures: 'Істоти',
+    avatarCreaturesHint: 'Для тих, кому ближче уявне.',
+    avatarNature: 'Природа',
+    avatarNatureHint: 'Просто, зрозуміло, без претензій.',
+    avatarObjects: 'Предмети',
+    avatarObjectsHint: 'Трохи характеру, без талісмана.',
     checkmate: 'Мат',
+    gains: 'Виграє очок: {n}',
+    gainsOne: 'Виграє {n} очко',
+    loses: 'Втрачає очок: {n}',
+    losesOne: 'Втрачає {n} очко',
     evenTrade: 'Рівний розмін',
     safeSquare: 'Безпечне поле',
+    withCheck: ' · шах',
+    defaultVoice: 'голос за замовчуванням',
+    systemDefaultVoice: 'системний голос за замовчуванням',
+    neuralDown: 'Сервер нейронного голосу не відповідає.',
+    engineSlow: 'Рушій надто довго запускається.',
+    engineStopped: 'Рушій зупинено',
+    engineNotStarted: 'Рушій не запущено',
+    analysisCancelled: 'Аналіз скасовано',
+    positionRejected: 'Неприпустима позиція: рушій не може її розібрати.',
+    iaUnreadable: 'Нечитна відповідь провайдера.',
+    iaNoStream: 'Провайдер не повернув потоку даних.',
+    loading3d: 'Завантаження 3D…',
+    iaModelUnavailable: 'Ця модель недоступна для твого ключа. Вибери іншу зі списку.',
+    iaKeyRefused: 'Ключ відхилено. Перевір його в налаштуваннях.',
+    iaOutOfCredit: 'Кредит у цього провайдера вичерпано.',
+    iaNoSuchModel: 'У цього провайдера немає такої моделі. Вибери іншу.',
+    iaTooMany: 'Забагато запитів поспіль. Зачекай кілька секунд.',
+    iaUnreachable:
+      'Сервіс недоступний. Якщо він працює на твоєму комп’ютері, дозволь йому відповідати вебсторінкам (змінна OLLAMA_ORIGINS для Ollama).',
+    iaTimeout: 'Провайдер надто довго відповідав.',
+    iaPickModel: 'Спочатку вибери модель.',
+    iaEnterKey: 'Спочатку введи ключ.',
+    iaServerError: 'У провайдера негаразди (помилка {code}). Спробуй трохи згодом.',
+    iaNoProvider: 'Провайдера не налаштовано.',
   },
 
   common: {
@@ -3229,6 +3422,8 @@ export const uk: Traduction = {
     moveNumber: 'Хід {n}',
     moveNumberLower: 'хід {n}',
     by: 'автор: {nom}',
+    evaluation: 'Оцінка: {valeur}',
+    gamesShort: '{n} п.',
     white: 'Білі',
     black: 'Чорні',
     bullet: 'Куля',

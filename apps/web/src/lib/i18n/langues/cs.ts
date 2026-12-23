@@ -594,15 +594,19 @@ export const cs: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tvé jméno na {service}',
+    usernameOn: 'Jméno na {service}',
     vsComputer: 'Proti počítači',
+    local: 'Ve dvou u jedné obrazovky',
     vsSomeone: 'Proti někomu',
     won: 'Výhra',
     lost: 'Prohra',
     title: 'Tvé partie',
+    hint: 'Partie odehrané tady. Jedno kliknutí ji načte, zbývá spustit rozbor.',
     collapse: 'Sbalit seznam',
     versus: 'soupeř: {nom}',
     someOpponent: 'neznámý',
     level: '· úroveň {n}',
+    showOthers: 'Zobrazit ostatní partie: {n}',
   },
 
   moveReport: {
@@ -704,6 +708,7 @@ export const cs: Traduction = {
     firstMove: 'První tah (Home)',
     previousArrow: 'Předchozí tah (šipka vlevo)',
     nextArrow: 'Další tah (šipka vpravo)',
+    lastMove: 'Poslední tah (End)',
   },
 
   gate: {
@@ -905,6 +910,7 @@ export const cs: Traduction = {
       rewindMate: 'Zpět před mat',
       rewindMateHint:
         'Prohra se dál počítá. Zahraj konec jinak a uvidíš, co šlo udělat. „Zpět“ vrací ještě dál.',
+      pgnEvent: 'Partie Le Coup Parfait',
       seanceTheme: 'Téma lekce',
       seanceNever: 'Téma se v této partii neobjevilo. Stává se: zkus stejnou lekci v jiné.',
       seanceFor: 'pro tebe',
@@ -1816,6 +1822,18 @@ export const cs: Traduction = {
     otherQuests: 'Zobrazit další úkoly: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Poslechnout, oč jde: {nom}',
+    forWhite: 'za bílého',
+    forBlack: 'za černého',
+    whitePlan: 'Plán bílého',
+    blackPlan: 'Plán černého',
+    structure: 'Struktura',
+    trap: 'Past',
+    guidedLesson: 'Lekce s průvodcem',
+    seeOnBoard: 'Ukázat na šachovnici',
+  },
+
   errors: {
     somethingWrong: 'Něco se pokazilo',
     somethingWrongHint:
@@ -1844,12 +1862,16 @@ export const cs: Traduction = {
     none: 'Žádná aréna',
     noneSignedIn: 'Vytvoř ji: začne za pět minut, ostatní stihnou přijít.',
     noneSignedOut: 'Pro vytvoření se přihlas.',
+    footer:
+      'Aréna má smysl jen s davem: ve třech je to čekárna v převleku. Dej vědět přátelům, než ji otevřeš.',
   },
 
   openings: {
+    englishName: 'Anglický název: {nom}',
     movesCount: 'tahů: {n}',
     movesCountOne: 'tahů: {n}',
     gamesCount: 'Partie: {n}',
+    moveGames: '{coup}, partie: {n}',
     title: 'Zahájení',
     subtitle: '3810 zaznamenaných zahájení, vysvětlených a hratelných.',
     explorer: 'Prohlížeč',
@@ -1866,14 +1888,28 @@ export const cs: Traduction = {
     bothColoursAfter:
       '— je to studijní šachovnice, nikdo neodpovídá. Jdi tah po tahu a sleduj, kam která větev vede.',
     stakesLink: 'O co jde v klubových zahájeních ({n})',
+    exactlyListed: 'Pozice je přesně v databázi.',
+    lastKnown: 'Poslední známá pozice: {n}. tah. Dál už je to mimo teorii.',
+    startHint:
+      'Zahraj první tah na šachovnici, nebo vyber zahájení ze seznamu. Každá větev má název a kód: uvidíš, jak se zahájení zpřesňuje.',
     unlisted: 'Tato pozice není v katalogu. Zahraj známý tah nebo vyber zahájení.',
     continuations: 'Teoretická pokračování',
     searchOpening: 'Hledat zahájení nebo kód ECO…',
+    searchAria: 'Hledat zahájení',
     searchTitle: 'Hledat zahájení',
+    searchHint: 'Napiš název (sicilská, francouzská, dámský gambit), nebo nahoře vyber svazek ECO.',
+    datasetNote: 'Data {source}, volné dílo (CC0).',
     bandBeginner: 'Začátečník',
     bandClub: 'Klub',
     bandStrong: 'Silní',
     whatIsPlayed: 'Co se tu hraje',
+    coverageBefore: 'Statistiky pokrývají první tahy:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Dál je každá pozice příliš vzácná, než aby procento něco znamenalo.',
+    tooRare:
+      'Méně než čtyřicet partií na této úrovni z této pozice: příliš málo na poctivý závěr. Tady už jsou neprošlapané cesty.',
+    footer:
+      'Partie: {parties} · tah {coup} z {total} pokrytých · druhé procento je výsledek strany na tahu, remíza se počítá za půl bodu.',
     masterGames: 'Partie mistrů',
   },
 
@@ -1953,6 +1989,7 @@ export const cs: Traduction = {
     ratedSuffix: ' · hodnocená',
     join: 'Připojit se',
     deleteGame: 'Smazat tuto partii',
+    expired: 'vypršelo',
     expiresIn: 'vyprší za {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -1985,6 +2022,9 @@ export const cs: Traduction = {
     title: 'Profil',
     rating: 'Hodnocení',
     eloAndPeak: 'Elo {elo} · maximum {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} R',
+    lossesShort: '{n} P',
     provisional: 'předběžné',
     gamesPlayed: 'partií',
     winRate: 'Výhry',
@@ -2227,6 +2267,7 @@ export const cs: Traduction = {
     neuralUnavailable: 'Přirozený hlas není dostupný: mluví tvé zařízení.',
     language: 'Jazyk',
     languageHint: 'Jazyk rozhraní. Lekce a vysvětlení zůstávají francouzsky nebo anglicky.',
+    languageGroupLabel: 'Jazyk rozhraní',
     languageCoverage:
       'Francouzština a angličtina jsou úplné. V ostatních jazycích se chybějící texty zobrazí anglicky.',
     account: 'Účet',
@@ -2309,6 +2350,7 @@ export const cs: Traduction = {
     seeTheMap: 'Zobrazit mapu',
     hello: 'Ahoj, {pseudo}',
     startCareer: 'Začít kariéru',
+    reviewPath: 'Znovu projít ušlou cestu',
     start: 'Začít',
     analyseAGame: 'Analyzovat partii',
   },
@@ -2344,6 +2386,7 @@ export const cs: Traduction = {
     daysOne: '{n} den',
     alsoForYou: 'Také pro tebe',
     reviewLastGame: 'Projít poslední partii',
+    reviewLastGameAgainst: 'Projít partii proti: {adversaire}',
   },
 
   daily: {
@@ -2551,6 +2594,11 @@ export const cs: Traduction = {
     revisionWatch: 'Sleduj: tento tah se zahraje sám.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Příloha',
+    appendixInline: 'příloha',
+  },
+
   lessonExtra: {
     theMoveWas: 'Správný tah byl {coup}. Zahraj ho a pokračuj.',
     showMe: 'Ukaž mi to',
@@ -2624,6 +2672,7 @@ export const cs: Traduction = {
     abandon: 'Opustit tento turnaj',
     playThisGame: 'Hrát tuto partii',
     results: 'Výsledky',
+    simulatedTitle: 'Výsledek vylosovaný podle rozdílu Elo; partie se nehrála.',
     simulated: 'simulováno',
   },
 
@@ -2704,6 +2753,8 @@ export const cs: Traduction = {
     registered: 'Přihláška přijata. Aréna začne v určený čas.',
     takeABreak: 'Dát si pauzu',
     paused: 'Pauza. Body ti zůstávají.',
+    scoring:
+      'Dva body za výhru, jeden za remízu. Od druhé výhry v řadě se body zdvojnásobují: díky tomu lze arénu vyhrát až do konce.',
   },
 
   watch: {
@@ -2738,13 +2789,31 @@ export const cs: Traduction = {
     readOnly: '. Jen ke čtení: nemůžeš hrát za někoho jiného.',
   },
 
+  entetes: {
+    tournois: 'Proti počítači, hned teď, nebo v aréně s těmi, kdo jsou online.',
+  },
+
   tools: {
+    clockBlurb:
+      'Dvoje hodiny, přídavek, každý klepne na svou stranu po tahu. S elektronickou šachovnicí partii samy zapisují.',
+    eloBlurb:
+      'Tvé Elo, koeficient K, partie: co ti turnaj dá nebo vezme, a tvá performance. Podle vzorce FIDE.',
     drawTitle: 'Losování',
+    drawBlurb: 'Kdo má bílé, kdo hraje s kým, v jakém pořadí. Los na očích všem.',
     arbiterTitle: 'Rozhodcovský tahák',
+    arbiterBlurb:
+      'Dotčená figura, nemožný tah, praporek, reklamovaná remíza: co říkají pravidla FIDE, na jedné stránce.',
+    intro: 'Co se hodí kolem šachovnice: k partii se skutečnými figurami, tváří v tvář.',
   },
 
   community: {
     title: 'Komunita',
+    leaderboardBlurb:
+      'Kdo tu hraje a na jaké úrovni. Každé tempo má svůj žebříček, úlohy se počítají zvlášť.',
+    statsBlurb:
+      'Co partie říkají o tvé hře: zahájení s nejslabším výsledkem, tempo, které ti sedí, hodina, kdy se nedaří.',
+    intro:
+      'Ostatní hráči a co s nimi děláš: srovnat se, najít se a podívat se, co partie říkají o tvé hře.',
   },
 
   misc: {
@@ -2755,6 +2824,7 @@ export const cs: Traduction = {
     alsoIn: 'Také v sekci {rubrique}',
     glossaryNotOurWord: 'Slovo „{mot}“ tu nepoužíváme. To, co hledáš, se jmenuje {termes}.',
     glossaryNoMatch: 'Žádný pojem neodpovídá „{mot}“.',
+    loading3d: 'Načítání 3D…',
     exitFullscreen: 'Ukončit celou obrazovku',
     fullscreen: 'Celá obrazovka',
     dailyQuest: 'Úkol dne',
@@ -2793,16 +2863,20 @@ export const cs: Traduction = {
     undetailed: 'bez podrobností',
     footer:
       'Le Coup Parfait – svobodný software pod licencí AGPL-3.0. Žádné reklamy, žádné sledování, žádný prodej dat.',
+    wholeSection: 'celá sekce, ve velkém',
   },
 
   quests: {
     left: 'Dnes ti zbývá úkolů: {n}.',
     leftOne: 'Dnes ti zbývá {n} úkol.',
+    doneToast: 'Body: +{xp}',
+    doneToastStreak: 'Body: +{xp} · série: {jours}',
     daily: 'Vyřešit denní výzvu',
     dailyAction: 'Najít tah',
     play: 'Zahrát partii',
     win: 'Vyhrát partii',
     threePuzzles: 'Vyřešit 3 úlohy za sebou',
+    threePuzzlesDetail: 'tři vyřešené za den',
     solvePuzzles: 'Řešit úlohy',
   },
 
@@ -2812,6 +2886,7 @@ export const cs: Traduction = {
     lastMoveSecondsAgo: 'poslední tah před {n} s',
     lastMoveMinutesAgo: 'poslední tah před {n} min',
     readMore: 'Číst dál',
+    wholeSection: 'celá sekce, ve velkém',
     installTitle: 'Nainstalovat Le Coup Parfait',
     installIos:
       'Klepni na tlačítko sdílení a pak na „Přidat na plochu“. Tím se na iPhonu odemknou i oznámení.',
@@ -2962,9 +3037,47 @@ export const cs: Traduction = {
 
   niveaux: {
     debutant: 'Začátečník',
+    apprenti: 'Učedník',
     club: 'Klub',
     confirme: 'Zkušený',
     fort: 'Silní',
+    expert: 'Expert',
+  },
+
+  rangs: {
+    poulain: 'Hříbě',
+    cavale: 'Oř',
+    eclaireur: 'Zvěd',
+    francTireur: 'Odstřelovač',
+    stratege: 'Stratég',
+    maitre: 'Mistr Oře',
+  },
+
+  axes: {
+    capture: {
+      attire: 'brát materiál',
+      repousse: 'nechat braní být',
+    },
+    check: {
+      attire: 'dávat šach',
+      repousse: 'vyhýbat se šachům',
+    },
+    pawnPush: {
+      attire: 'postupovat pěšci',
+      repousse: 'nechat pěšce na místě',
+    },
+    development: {
+      attire: 'vyvíjet figury',
+      repousse: 'zanedbávat vývin',
+    },
+    sacrifice: {
+      attire: 'obětovat materiál',
+      repousse: 'odmítat každou oběť',
+    },
+    quiet: {
+      attire: 'hrát tiché tahy',
+      repousse: 'nikdy nehrát v klidu',
+    },
   },
 
   arbitrage: {
@@ -3057,31 +3170,48 @@ export const cs: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} tě vyzývá na partii',
+    unrecognisedFormat: 'Formát nerozpoznán',
     paste: 'Vložit',
     asImage: 'Obrázek',
     flip: 'Otočit',
     clear: 'Vyprázdnit',
     remove: 'Odebrat',
+    toMove: 'Na tahu',
+    beforeEachMove: 'Před každým tahem',
+    except: 'Kromě',
+    syllabus: 'Osnova',
     refresh: 'Obnovit',
     chapter: 'Kapitola',
     undo: 'Zpět',
     options: 'Možnosti',
     seeMyTier: 'Zobrazit můj stupeň',
+    whichGames: 'Které partie zobrazit',
     watch: 'Sledovat',
     back: 'Zpět',
     startPosition: 'Základní postavení',
+    aNameAndPassword: 'uživatelské jméno a heslo',
+    freeNoEmail: 'zdarma a bez povinného e-mailu',
+    playArrow: 'Hrát →',
     nextMove: 'Další tah',
     toEnd: 'Konec',
     capturedPieces: 'Sebrané figury',
     send: 'Odeslat',
     goDeeper: 'Jít do hloubky',
+    service: 'Služba',
     load: 'Načíst',
+    mainNav: 'Hlavní navigace',
     sections: 'Oddíly',
     needsAccount: 'vyžaduje účet',
+    quickNav: 'Rychlá navigace',
+    secondaryLinks: 'Další odkazy',
+    erase: 'Vymazat',
     invitation: 'Pozvánka',
+    notification: 'Oznámení',
     giveUp: 'Vzdát',
     reset: 'Resetovat',
     analyse: 'Analýza',
+    goPlay: 'Jít hrát',
+    deadLinkShort: 'Odkaz nelze použít',
     newRecord: 'Nový rekord!',
     show: 'Zobrazit',
     hide: 'Skrýt',
@@ -3094,6 +3224,14 @@ export const cs: Traduction = {
     doorComputer: 'Hrát proti počítači',
     createAccount: 'Vytvořit účet',
     community: 'Komunita',
+    communityIntro:
+      'Ostatní hráči a co s nimi děláš: srovnat se, najít se a podívat se, co partie říkají o tvé hře.',
+    leaderboardBlurb:
+      'Kdo tu hraje a na jaké úrovni. Každé tempo má svůj žebříček, úlohy se počítají zvlášť.',
+    friendsBlurb:
+      'Tvůj adresář: kdo je online, kdo tě vyzval, a odkaz s pozvánkou pro ty, kdo ještě nemají účet.',
+    statsBlurb:
+      'Co partie říkají o tvé hře: zahájení s nejslabším výsledkem, tempo, které ti sedí, hodina, kdy se nedaří.',
     serverDown: 'Server je nedostupný.',
     changeAvatar: 'Změnit avatar',
     pickAvatar: 'Vybrat avatar',
@@ -3106,10 +3244,18 @@ export const cs: Traduction = {
     replayAnswer: 'Přehrát odpověď znovu',
     askPlaceholder: 'Polož otázku…',
     askAboutPosition: 'Zeptej se na tuto pozici',
+    driverChessnutUsb: 'Chessnut kabelem',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimentálně)',
+    driverMillenniumUsb: 'Millennium kabelem',
+    driverMillenniumUsbModels: 'ChessLink přes USB',
+    driverPegasusModels: 'detekce přítomnosti, s LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (bez LED)',
     noBluetooth: 'Tento prohlížeč nepodporuje Bluetooth.',
     noHid: 'Tento prohlížeč nepodporuje WebHID.',
     noSerial: 'Tento prohlížeč nepodporuje Web Serial.',
+    noStreams: 'Sériový port neumožňuje čtení ani zápis.',
     connectFailed: 'Nelze se připojit.',
+    gattFailed: 'Připojení GATT selhalo.',
     noCardChosen: 'Nebyla vybrána žádná šachovnice.',
     cardDisconnected: 'Šachovnice odpojena.',
     cardDisconnectedWhy: 'Šachovnice odpojena: {raison}',
@@ -3143,6 +3289,8 @@ export const cs: Traduction = {
     rowNext: 'Zobrazit zbytek řady',
     maiaDown: 'Maia není dostupná.',
     engineCouldntPlay: 'Engine nemohl táhnout. Zkus to znovu nebo načti stránku.',
+    unreadableResponse: 'Nečitelná odpověď poskytovatele.',
+    noStream: 'Poskytovatel nevrátil žádný datový proud.',
     evalOverTime: 'Vývoj hodnocení během partie',
     previousMove: 'Předchozí tah',
     seeYouSoon: 'Na viděnou!',
@@ -3158,6 +3306,13 @@ export const cs: Traduction = {
     ratingCurveAria:
       'Rating {categorie}: {depart} na začátku, {arrivee} dnes, počet partií: {parties}.',
     askEngineConfirm: 'Zeptat se enginu na nejlepší tah?\n\nSoupeř dostane zprávu v chatu partie.',
+  },
+
+  announce: {
+    fromTeam: 'Slovo od týmu',
+    forYou: 'Zpráva pro tebe',
+    signed: 'od {auteur}',
+    dismiss: 'Zavřít tuto zprávu',
   },
 
   admin: {
@@ -3192,9 +3347,47 @@ export const cs: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Šachy',
+    avatarChessHint: 'Figury ze hry, ať zůstaneme u tématu.',
+    avatarAnimals: 'Zvířata',
+    avatarAnimalsHint: 'V malém nejlépe poznatelná.',
+    avatarCreatures: 'Bytosti',
+    avatarCreaturesHint: 'Pro ty, kdo mají radši fantazii.',
+    avatarNature: 'Příroda',
+    avatarNatureHint: 'Prosté, čitelné, bez nároků.',
+    avatarObjects: 'Předměty',
+    avatarObjectsHint: 'Trochu charakteru, bez maskota.',
     checkmate: 'Mat',
+    gains: 'Získává body: {n}',
+    gainsOne: 'Získává {n} bod',
+    loses: 'Ztrácí body: {n}',
+    losesOne: 'Ztrácí {n} bod',
     evenTrade: 'Rovná výměna',
     safeSquare: 'Bezpečné pole',
+    withCheck: ' · šach',
+    defaultVoice: 'výchozí hlas',
+    systemDefaultVoice: 'výchozí hlas systému',
+    neuralDown: 'Server neuronového hlasu neodpovídá.',
+    engineSlow: 'Engine se spouští příliš dlouho.',
+    engineStopped: 'Engine zastaven',
+    engineNotStarted: 'Engine nespuštěn',
+    analysisCancelled: 'Rozbor zrušen',
+    positionRejected: 'Neplatná pozice: engine ji nemůže rozebrat.',
+    iaUnreadable: 'Nečitelná odpověď poskytovatele.',
+    iaNoStream: 'Poskytovatel nevrátil žádný datový proud.',
+    loading3d: 'Načítání 3D…',
+    iaModelUnavailable: 'Tento model není pro tvůj klíč dostupný. Vyber jiný ze seznamu.',
+    iaKeyRefused: 'Klíč byl odmítnut. Zkontroluj ho v nastavení.',
+    iaOutOfCredit: 'Kredit u tohoto poskytovatele je vyčerpaný.',
+    iaNoSuchModel: 'Tento model u poskytovatele neexistuje. Vyber jiný.',
+    iaTooMany: 'Příliš mnoho požadavků za sebou. Počkej pár sekund.',
+    iaUnreachable:
+      'Služba nedostupná. Běží-li na tvém počítači, povol jí odpovídat webovým stránkám (proměnná OLLAMA_ORIGINS u Ollama).',
+    iaTimeout: 'Poskytovatel odpovídal příliš dlouho.',
+    iaPickModel: 'Nejdřív vyber model.',
+    iaEnterKey: 'Nejdřív zadej klíč.',
+    iaServerError: 'Poskytovatel má potíže (chyba {code}). Zkus to za chvíli.',
+    iaNoProvider: 'Žádný poskytovatel není nastaven.',
   },
 
   common: {
@@ -3202,6 +3395,8 @@ export const cs: Traduction = {
     moveNumber: 'Tah {n}',
     moveNumberLower: 'tah {n}',
     by: 'autor: {nom}',
+    evaluation: 'Hodnocení: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Bílý',
     black: 'Černý',
     bullet: 'Bullet',

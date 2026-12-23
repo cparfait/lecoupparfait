@@ -578,15 +578,19 @@ export const hy: Traduction = {
 
   myGames: {
     yourUsernameOn: 'քո անունը {service}-ում',
+    usernameOn: '{service} օգտանուն',
     vsComputer: 'Համակարգչի դեմ',
+    local: 'Երկուսով նույն էկրանին',
     vsSomeone: 'Մեկի դեմ',
     won: 'Հաղթանակ',
     lost: 'Պարտություն',
     title: 'Քո պարտիաները',
+    hint: 'Այստեղ խաղացածներդ։ Մեկ սեղմումով բեռնվում է, մնում է գործարկել վերլուծությունը։',
     collapse: 'Ծալել ցանկը',
     versus: 'մրցակից՝ {nom}',
     someOpponent: 'անհայտ',
     level: '· մակարդակ {n}',
+    showOthers: 'Ցույց տալ մյուս {n} պարտիան',
   },
 
   moveReport: {
@@ -688,6 +692,7 @@ export const hy: Traduction = {
     firstMove: 'Առաջին քայլ (Home)',
     previousArrow: 'Նախորդ քայլ (ձախ սլաք)',
     nextArrow: 'Հաջորդ քայլ (աջ սլաք)',
+    lastMove: 'Վերջին քայլը (End)',
   },
 
   gate: {
@@ -879,6 +884,7 @@ export const hy: Traduction = {
       rewindMate: 'Վերադառնալ մատից առաջ',
       rewindMateHint:
         'Պարտությունը շարունակում է հաշվվել։ Վերախաղա վերջը և տես, թե ինչ կարելի էր անել։ «Հետարկել»-ն ավելի հեռու է տանում։',
+      pgnEvent: 'Le Coup Parfait-ի պարտիա',
       seanceTheme: 'Պարապմունքի թեման',
       seanceNever: 'Թեման այս պարտիայում չհանդիպեց։ Պատահում է․ փորձիր նույնը մյուսում։',
       seanceFor: 'քո օգտին',
@@ -1767,6 +1773,18 @@ export const hy: Traduction = {
     otherQuests: 'Տեսնել մյուս {n} առաջադրանքը',
   },
 
+  stakes: {
+    listenStakes: 'Լսիր, թե ինչի մասին է՝ {nom}',
+    forWhite: 'սպիտակների համար',
+    forBlack: 'սևերի համար',
+    whitePlan: 'Սպիտակների ծրագիրը',
+    blackPlan: 'Սևերի ծրագիրը',
+    structure: 'Կառուցվածքը',
+    trap: 'Թակարդը',
+    guidedLesson: 'Ուղղորդված դասը',
+    seeOnBoard: 'Տեսնել տախտակին',
+  },
+
   errors: {
     somethingWrong: 'Ինչ-որ բան սխալ գնաց',
     somethingWrongHint:
@@ -1797,12 +1815,16 @@ export const hy: Traduction = {
     none: 'Ասպարեզ չկա',
     noneSignedIn: 'Ստեղծիր ասպարեզ․ կսկսվի հինգ րոպեից, մյուսները կհասցնեն գալ։',
     noneSignedOut: 'Մուտք գործիր՝ ասպարեզ ստեղծելու համար։',
+    footer:
+      'Արենան մարդաշատ է լավ. երեքով այն ծպտված սպասասրահ է։ Զգուշացրու ընկերներիդ, մինչև բացելը։',
   },
 
   openings: {
+    englishName: 'Անգլերեն անունը՝ {nom}',
     movesCount: '{n} քայլ',
     movesCountOne: '{n} քայլ',
     gamesCount: '{n} պարտիա',
+    moveGames: '{coup}՝ {n} պարտիա',
     title: 'Սկզբնախաղեր',
     whiteWins: 'Սպիտակներ',
     blackWins: 'Սևեր',
@@ -1811,14 +1833,29 @@ export const hy: Traduction = {
     bothColoursAfter:
       '— սա ուսումնական տախտակ է, ոչ ոք չի պատասխանում։ Քայլ առ քայլ գնա և տես, թե ուր է տանում ամեն ճյուղը։',
     stakesLink: 'Ինչի մասին են ակումբային {n} սկզբնախաղերը',
+    exactlyListed: 'Դիրքը գրանցված է ճշգրիտ։',
+    lastKnown: 'Վերջին հայտնի դիրքը՝ քայլ {n}։ Դուրս ես եկել տեսությունից։',
+    startHint:
+      'Կատարիր առաջին քայլը տախտակին կամ ընտրիր սկզբնախաղ ցանկից։ Ամեն ճյուղ ունի անուն և կոդ. կտեսնես, ինչպես է սկզբնախաղը հստակվում։',
     unlisted: 'Այս դիրքը գրանցված չէ։ Հայտնի քայլ արա կամ սկզբնախաղ ընտրիր։',
     continuations: 'Տեսական շարունակություններ',
     searchOpening: 'Փնտրել սկզբնախաղ կամ ECO կոդ…',
+    searchAria: 'Փնտրել սկզբնախաղ',
     searchTitle: 'Փնտրել սկզբնախաղ',
+    searchHint:
+      'Գրիր անուն (սիցիլիական, ֆրանսիական, թագուհու գամբիտ) կամ վերևում ընտրիր ECO հատոր։',
+    datasetNote: 'Տվյալներ՝ {source}, հանրային սեփականություն (CC0)։',
     bandBeginner: 'Սկսնակ',
     bandClub: 'Ակումբ',
     bandStrong: 'Ուժեղ',
     whatIsPlayed: 'Ինչ են խաղում այստեղ',
+    coverageBefore: 'Վիճակագրությունն ընդգրկում է առաջին',
+    coverageStrong: '{n} քայլը',
+    coverageAfter: '։ Դրանից հետո ամեն դիրք չափազանց հազվադեպ է, որ տոկոսը որևէ բան նշանակի։',
+    tooRare:
+      'Քառասունից քիչ պարտիա այս մակարդակում այս դիրքից. շատ քիչ է ազնիվ եզրակացության համար։ Արդեն չտրորված ճանապարհներին ես։',
+    footer:
+      '{parties} պարտիա · քայլ {coup}՝ ընդգրկված {total}-ից · երկրորդ տոկոսը քայլի հերթ ունեցող կողմի արդյունքն է, ոչ-ոքին հաշվվում է կես միավոր։',
   },
 
   career: {
@@ -1898,6 +1935,7 @@ export const hy: Traduction = {
     ratedSuffix: ' · վարկանիշային',
     join: 'Միանալ',
     deleteGame: 'Ջնջել այս պարտիան',
+    expired: 'ժամկետանց',
     expiresIn: 'կսպառվի {temps} հետո',
     online: 'Առցանց',
     offline: 'Անցանց',
@@ -1927,6 +1965,9 @@ export const hy: Traduction = {
     unavailable: 'Պրոֆիլը հասանելի չէ',
     addressConfirmed: 'Հաստատված հասցե՝ {adresse}',
     eloAndPeak: 'Էլո {elo} · առավելագույնը {record}',
+    winsShort: '{n} Հ',
+    drawsShort: '{n} Ո',
+    lossesShort: '{n} Պ',
     statistics: 'Վիճակագրություն',
     weaknesses: 'Աշխատելու համար',
     memberSinceDate: 'Անդամ՝ {date}-ից',
@@ -2169,6 +2210,7 @@ export const hy: Traduction = {
     neuralUnavailable: 'Բնական ձայնը հասանելի չէ․ խոսում է սարքիդ ձայնը։',
     language: 'Լեզու',
     languageHint: 'Հավելվածի լեզուն։ Դասերն ու բացատրությունները մնում են ֆրանսերեն կամ անգլերեն։',
+    languageGroupLabel: 'Միջերեսի լեզուն',
     languageCoverage:
       'Ֆրանսերենն ու անգլերենը լրիվ են։ Մյուս լեզուներում պակասողը երևում է անգլերեն։',
     account: 'Հաշիվ',
@@ -2252,6 +2294,7 @@ export const hy: Traduction = {
     seeTheMap: 'Տեսնել քարտեզը',
     hello: 'Բարև, {pseudo}',
     startCareer: 'Սկսել կարիերան',
+    reviewPath: 'Նայել անցած ճանապարհին',
     start: 'Սկսել',
     analyseAGame: 'Վերլուծել պարտիա',
   },
@@ -2287,6 +2330,7 @@ export const hy: Traduction = {
     daysOne: '{n} օր',
     alsoForYou: 'Նաև քեզ համար',
     reviewLastGame: 'Վերանայել վերջին պարտիադ',
+    reviewLastGameAgainst: 'Վերանայել պարտիադ՝ {adversaire}',
   },
 
   daily: {
@@ -2501,6 +2545,11 @@ export const hy: Traduction = {
     revisionWatch: 'Նայիր․ այս քայլն ինքն է արվում։',
   },
 
+  lessonNew: {
+    appendixHeading: 'Հավելված',
+    appendixInline: 'հավելված',
+  },
+
   lessonExtra: {
     theMoveWas: 'Քայլը {coup} էր։ Խաղա այն՝ շարունակելու համար։',
     showMe: 'Ցույց տուր',
@@ -2576,6 +2625,7 @@ export const hy: Traduction = {
     abandon: 'Լքել այս մրցաշարը',
     playThisGame: 'Խաղալ այս պարտիան',
     results: 'Արդյունքներ',
+    simulatedTitle: 'Արդյունքը վիճակահանվել է ըստ վարկանիշների տարբերության. պարտիան չի խաղացվել։',
     simulated: 'նմանակված',
   },
 
@@ -2657,6 +2707,8 @@ export const hy: Traduction = {
     registered: 'Գրանցումն ընդունված է։ Ասպարեզը կսկսվի նշված ժամին։',
     takeABreak: 'Ընդմիջում անել',
     paused: 'Դադար։ Միավորներդ պահվում են։',
+    scoring:
+      'Երկու միավոր հաղթանակի, մեկը ոչ-ոքիի համար։ Երկրորդ անընդմեջ հաղթանակից միավորները կրկնապատկվում են. այդպես արենան կարելի է հաղթել մինչև վերջ։',
   },
 
   watch: {
@@ -2690,13 +2742,32 @@ export const hy: Traduction = {
     readOnly: '։ Միայն դիտում. չես կարող խաղալ ուրիշի փոխարեն։',
   },
 
+  entetes: {
+    tournois: 'Համակարգչի դեմ՝ հենց հիմա, կամ արենայում՝ առցանց մարդկանց հետ։',
+  },
+
   tools: {
+    clockBlurb:
+      'Երկու ժամացույց, հավելում, ամեն մեկը քայլից հետո հպվում է իր կողմին։ Էլեկտրոնային տախտակին միացած՝ գրառում է պարտիան։',
+    eloBlurb:
+      'Վարկանիշդ, K գործակիցդ, պարտիաներդ. ինչ է տալիս կամ խլում մրցաշարը, և քո ցուցանիշը։ FIDE-ի բանաձևով։',
     drawTitle: 'Վիճակահանություն',
+    drawBlurb:
+      'Ումն են սպիտակները, ով ում հետ է խաղում, ինչ հերթականությամբ։ Վիճակահանություն բոլորի աչքի առջև։',
     arbiterTitle: 'Մրցավարի հուշաթերթ',
+    arbiterBlurb:
+      'Դիպած խաղաքար, անկանոն քայլ, դրոշակ, պահանջված ոչ-ոքի. ինչ են ասում FIDE-ի կանոնները՝ մեկ էջում։',
+    intro: 'Այն, ինչ պետք է գալիս տախտակի շուրջ. իսկական խաղաքարերով, դեմ առ դեմ պարտիայի համար։',
   },
 
   community: {
     title: 'Համայնք',
+    leaderboardBlurb:
+      'Ովքեր են խաղում այստեղ և ինչ մակարդակով։ Ամեն ժամանակի կարգ ունի իր աղյուսակը, խնդիրները հաշվվում են առանձին։',
+    statsBlurb:
+      'Ինչ են ասում պարտիաները խաղիդ մասին. ամենաթույլ սկզբնախաղդ, քեզ հարմար ժամանակի կարգը, ժամը, երբ չի ստացվում։',
+    intro:
+      'Մյուս խաղացողները և այն, ինչ անում ես նրանց հետ. համեմատվել, գտնել իրար և տեսնել, թե պարտիաներդ ինչ են ասում խաղիդ մասին։',
   },
 
   misc: {
@@ -2707,6 +2778,7 @@ export const hy: Traduction = {
     alsoIn: 'Նաև՝ {rubrique}',
     glossaryNotOurWord: 'Այստեղ «{mot}» բառը չենք օգտագործում։ Քո փնտրածը կոչվում է {termes}։',
     glossaryNoMatch: '«{mot}»-ին համապատասխան եզր չկա։',
+    loading3d: '3D-ն բեռնվում է…',
     exitFullscreen: 'Փակել ամբողջ էկրանը',
     fullscreen: 'Ամբողջ էկրան',
     dailyQuest: 'Օրվա առաջադրանք',
@@ -2745,16 +2817,20 @@ export const hy: Traduction = {
     undetailed: 'առանց մանրամասների',
     footer:
       'Le Coup Parfait՝ ազատ ծրագիր AGPL-3.0 լիցենզիայով։ Առանց գովազդի, առանց հետևելու, առանց տվյալների վաճառքի։',
+    wholeSection: 'ամբողջ բաժինը՝ խոշոր',
   },
 
   quests: {
     left: 'Այսօր մնում է {n} առաջադրանք։',
     leftOne: 'Այսօր մնում է {n} առաջադրանք։',
+    doneToast: '+{xp} միավոր',
+    doneToastStreak: '+{xp} միավոր · շարք՝ {jours}',
     daily: 'Լուծիր օրվա մարտահրավերը',
     dailyAction: 'Գտնել քայլը',
     play: 'Խաղալ պարտիա',
     win: 'Հաղթիր պարտիայում',
     threePuzzles: 'Լուծիր 3 խնդիր անընդմեջ',
+    threePuzzlesDetail: 'երեքը լուծված մեկ օրում',
     solvePuzzles: 'Լուծիր խնդիրներ',
   },
 
@@ -2764,6 +2840,7 @@ export const hy: Traduction = {
     lastMoveSecondsAgo: 'վերջին քայլը՝ {n} վ առաջ',
     lastMoveMinutesAgo: 'վերջին քայլը՝ {n} ր առաջ',
     readMore: 'Կարդալ ավելին',
+    wholeSection: 'ամբողջ բաժինը՝ խոշոր',
     installTitle: 'Տեղադրել Le Coup Parfait-ը',
     installIos:
       'Հպիր կիսվելու կոճակին, ապա՝ «Ավելացնել հիմնական էկրանին»։ Դա նաև միացնում է ծանուցումները iPhone-ում։',
@@ -2914,9 +2991,47 @@ export const hy: Traduction = {
 
   niveaux: {
     debutant: 'Սկսնակ',
+    apprenti: 'Աշակերտ',
     club: 'Ակումբ',
     confirme: 'Առաջադեմ',
     fort: 'Ուժեղ',
+    expert: 'Փորձագետ',
+  },
+
+  rangs: {
+    poulain: 'Մտրուկ',
+    cavale: 'Նժույգ',
+    eclaireur: 'Հետախույզ',
+    francTireur: 'Ազատ հրաձիգ',
+    stratege: 'Ստրատեգ',
+    maitre: 'Նժույգի վարպետ',
+  },
+
+  axes: {
+    capture: {
+      attire: 'նյութ վերցնել',
+      repousse: 'բաց թողնել վերցնելը',
+    },
+    check: {
+      attire: 'շախ տալ',
+      repousse: 'խուսափել շախերից',
+    },
+    pawnPush: {
+      attire: 'առաջ մղել զինվորները',
+      repousse: 'զինվորները տեղում պահել',
+    },
+    development: {
+      attire: 'դուրս բերել խաղաքարերը',
+      repousse: 'անտեսել զարգացումը',
+    },
+    sacrifice: {
+      attire: 'նյութ զոհաբերել',
+      repousse: 'մերժել ամեն զոհաբերություն',
+    },
+    quiet: {
+      attire: 'խաղալ հանգիստ քայլեր',
+      repousse: 'երբեք հանգիստ չմնալ',
+    },
   },
 
   arbitrage: {
@@ -3009,31 +3124,48 @@ export const hy: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo}-ն քեզ մարտահրավեր է նետում',
+    unrecognisedFormat: 'Ձևաչափը չի ճանաչվել',
     paste: 'Տեղադրել',
     asImage: 'Պատկեր',
     flip: 'Շրջել',
     clear: 'Դատարկել',
     remove: 'Հեռացնել',
+    toMove: 'Քայլի հերթը',
+    beforeEachMove: 'Ամեն քայլից առաջ',
+    except: 'Բացի',
+    syllabus: 'Ծրագիր',
     refresh: 'Թարմացնել',
     chapter: 'Գլուխ',
     undo: 'Հետարկել',
     options: 'Ընտրանքներ',
     seeMyTier: 'Տեսնել իմ աստիճանը',
+    whichGames: 'Որ պարտիաները ցույց տալ',
     watch: 'Դիտել',
     back: 'Հետ',
     startPosition: 'Սկզբնական դիրք',
+    aNameAndPassword: 'օգտանուն և գաղտնաբառ',
+    freeNoEmail: 'անվճար, առանց պարտադիր էլփոստի',
+    playArrow: 'Խաղալ →',
     nextMove: 'Հաջորդ քայլը',
     toEnd: 'Վերջ',
     capturedPieces: 'Վերցված խաղաքարեր',
     send: 'Ուղարկել',
     goDeeper: 'Խորանալ',
+    service: 'Ծառայություն',
     load: 'Բեռնել',
+    mainNav: 'Հիմնական նավարկում',
     sections: 'Բաժիններ',
     needsAccount: 'պահանջում է հաշիվ',
+    quickNav: 'Արագ նավարկում',
+    secondaryLinks: 'Այլ հղումներ',
+    erase: 'Մաքրել',
     invitation: 'Հրավեր',
+    notification: 'Ծանուցում',
     giveUp: 'Հանձնվել',
     reset: 'Վերակայել',
     analyse: 'Վերլուծել',
+    goPlay: 'Գնալ խաղալու',
+    deadLinkShort: 'Հղումը պիտանի չէ',
     newRecord: 'Նոր ռեկորդ։',
     show: 'Ցույց տալ',
     hide: 'Թաքցնել',
@@ -3046,6 +3178,14 @@ export const hy: Traduction = {
     doorComputer: 'Խաղա համակարգչի դեմ',
     createAccount: 'Ստեղծել հաշիվ',
     community: 'Համայնք',
+    communityIntro:
+      'Մյուս խաղացողները և այն, ինչ անում ես նրանց հետ. համեմատվել, գտնել իրար և տեսնել, թե պարտիաներդ ինչ են ասում խաղիդ մասին։',
+    leaderboardBlurb:
+      'Ովքեր են խաղում այստեղ և ինչ մակարդակով։ Ամեն ժամանակի կարգ ունի իր աղյուսակը, խնդիրները հաշվվում են առանձին։',
+    friendsBlurb:
+      'Հասցեագիրքդ. ով է առցանց, ով է քեզ մարտահրավեր նետել, և հրավերի հղումը նրանց համար, ովքեր դեռ հաշիվ չունեն։',
+    statsBlurb:
+      'Ինչ են ասում պարտիաները խաղիդ մասին. ամենաթույլ սկզբնախաղդ, քեզ հարմար ժամանակի կարգը, ժամը, երբ չի ստացվում։',
     serverDown: 'Սերվերն անհասանելի է։',
     changeAvatar: 'Փոխել ավատարը',
     pickAvatar: 'Ընտրել ավատար',
@@ -3058,10 +3198,18 @@ export const hy: Traduction = {
     replayAnswer: 'Նորից լսել պատասխանը',
     askPlaceholder: 'Տուր քո հարցը…',
     askAboutPosition: 'Հարց տուր այս դիրքի մասին',
+    driverChessnutUsb: 'Chessnut մալուխով',
+    driverChessnutUsbModels: 'Air, Air+, Pro (փորձնական)',
+    driverMillenniumUsb: 'Millennium մալուխով',
+    driverMillenniumUsbModels: 'ChessLink USB-ով',
+    driverPegasusModels: 'խաղաքարերի հայտնաբերում, լուսադիոդներով',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (առանց լուսադիոդների)',
     noBluetooth: 'Այս դիտարկիչը չի աջակցում Bluetooth։',
     noHid: 'Այս դիտարկիչը չի աջակցում WebHID։',
     noSerial: 'Այս դիտարկիչը չի աջակցում Web Serial։',
+    noStreams: 'Սերիական միացքը ոչ կարդալ է թույլ տալիս, ոչ գրել։',
     connectFailed: 'Չհաջողվեց միանալ։',
+    gattFailed: 'GATT կապը չհաջողվեց։',
     noCardChosen: 'Տախտակ ընտրված չէ։',
     cardDisconnected: 'Տախտակն անջատվեց։',
     cardDisconnectedWhy: 'Տախտակն անջատվեց՝ {raison}',
@@ -3095,6 +3243,8 @@ export const hy: Traduction = {
     rowNext: 'Տեսնել շարքի շարունակությունը',
     maiaDown: 'Maia-ն հասանելի չէ։',
     engineCouldntPlay: 'Շարժիչը չկարողացավ քայլ անել։ Փորձիր նորից կամ վերաբեռնիր էջը։',
+    unreadableResponse: 'Մատակարարի պատասխանն ընթեռնելի չէ։',
+    noStream: 'Մատակարարը տվյալների հոսք չի ուղարկել։',
     evalOverTime: 'Ինչպես է փոխվել գնահատականը պարտիայի ընթացքում',
     previousMove: 'Նախորդ քայլը',
     seeYouSoon: 'Առայժմ։',
@@ -3111,6 +3261,13 @@ export const hy: Traduction = {
       '{categorie} վարկանիշ՝ սկզբում {depart}, այսօր {arrivee}, պարտիաներ՝ {parties}։',
     askEngineConfirm:
       'Հարցնե՞լ շարժիչին լավագույն քայլը։\n\nՄրցակիցը կտեղեկացվի պարտիայի զրույցում։',
+  },
+
+  announce: {
+    fromTeam: 'Խոսք թիմից',
+    forYou: 'Հաղորդագրություն քեզ',
+    signed: '{auteur}-ից',
+    dismiss: 'Փակել հաղորդագրությունը',
   },
 
   admin: {
@@ -3145,9 +3302,47 @@ export const hy: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Շախմատ',
+    avatarChessHint: 'Խաղի խաղաքարերը՝ թեմայից չշեղվելու համար։',
+    avatarAnimals: 'Կենդանիներ',
+    avatarAnimalsHint: 'Փոքր չափով ամենաճանաչելիները։',
+    avatarCreatures: 'Էակներ',
+    avatarCreaturesHint: 'Նրանց համար, ովքեր սիրում են երևակայությունը։',
+    avatarNature: 'Բնություն',
+    avatarNatureHint: 'Պարզ, ընթեռնելի, համեստ։',
+    avatarObjects: 'Իրեր',
+    avatarObjectsHint: 'Մի քիչ բնավորություն՝ առանց թալիսմանի։',
     checkmate: 'Մատ',
+    gains: 'Շահում է {n} միավոր',
+    gainsOne: 'Շահում է {n} միավոր',
+    loses: 'Կորցնում է {n} միավոր',
+    losesOne: 'Կորցնում է {n} միավոր',
     evenTrade: 'Հավասար փոխանակում',
     safeSquare: 'Ապահով դաշտ',
+    withCheck: ' · շախ',
+    defaultVoice: 'լռելյայն ձայն',
+    systemDefaultVoice: 'համակարգի լռելյայն ձայն',
+    neuralDown: 'Նեյրոնային ձայնի սերվերը չի պատասխանում։',
+    engineSlow: 'Շարժիչը շատ երկար է գործարկվում։',
+    engineStopped: 'Շարժիչը կանգնեցված է',
+    engineNotStarted: 'Շարժիչը գործարկված չէ',
+    analysisCancelled: 'Վերլուծությունը չեղարկված է',
+    positionRejected: 'Անվավեր դիրք. շարժիչը չի կարող այն վերլուծել։',
+    iaUnreadable: 'Մատակարարի պատասխանն ընթեռնելի չէ։',
+    iaNoStream: 'Մատակարարը տվյալների հոսք չի ուղարկել։',
+    loading3d: '3D-ն բեռնվում է…',
+    iaModelUnavailable: 'Այս մոդելը հասանելի չէ քո բանալու համար։ Ընտրիր ուրիշը ցանկից։',
+    iaKeyRefused: 'Բանալիդ մերժվել է։ Ստուգիր այն կարգավորումներում։',
+    iaOutOfCredit: 'Այս մատակարարի մոտ միջոցներդ սպառվել են։',
+    iaNoSuchModel: 'Մատակարարն այս մոդելը չունի։ Ընտրիր ուրիշը։',
+    iaTooMany: 'Չափազանց շատ հարցումներ իրար հետևից։ Սպասիր մի քանի վայրկյան։',
+    iaUnreachable:
+      'Ծառայությունը հասանելի չէ։ Եթե այն աշխատում է քո համակարգչում, թույլ տուր, որ պատասխանի կայքէջերին (Ollama-ի OLLAMA_ORIGINS փոփոխականը)։',
+    iaTimeout: 'Մատակարարը շատ երկար պատասխանեց։',
+    iaPickModel: 'Նախ ընտրիր մոդել։',
+    iaEnterKey: 'Նախ մուտքագրիր բանալիդ։',
+    iaServerError: 'Մատակարարը խնդիրներ ունի (սխալ {code})։ Փորձիր մի փոքր ուշ։',
+    iaNoProvider: 'Մատակարար կարգավորված չէ։',
   },
 
   common: {
@@ -3155,6 +3350,8 @@ export const hy: Traduction = {
     moveNumber: 'Քայլ {n}',
     moveNumberLower: 'քայլ {n}',
     by: 'հեղինակ՝ {nom}',
+    evaluation: 'Գնահատական՝ {valeur}',
+    gamesShort: '{n} պ.',
     white: 'Սպիտակներ',
     black: 'Սևեր',
     bullet: 'Բուլետ',

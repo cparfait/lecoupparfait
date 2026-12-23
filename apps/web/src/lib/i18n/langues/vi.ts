@@ -577,15 +577,19 @@ export const vi: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tên của bạn trên {service}',
+    usernameOn: 'Tên người dùng {service}',
     vsComputer: 'Đấu với máy',
+    local: 'Hai người trên một màn hình',
     vsSomeone: 'Đấu với người khác',
     won: 'Thắng',
     lost: 'Thua',
     title: 'Các ván của bạn',
+    hint: 'Những ván bạn đã chơi ở đây. Một lần bấm là tải, chỉ còn chạy phân tích.',
     collapse: 'Thu gọn danh sách',
     versus: 'đối thủ: {nom}',
     someOpponent: 'không rõ',
     level: '· cấp {n}',
+    showOthers: 'Hiện {n} ván khác',
   },
 
   moveReport: {
@@ -687,6 +691,7 @@ export const vi: Traduction = {
     firstMove: 'Nước đầu (Home)',
     previousArrow: 'Nước trước (mũi tên trái)',
     nextArrow: 'Nước sau (mũi tên phải)',
+    lastMove: 'Nước cuối (End)',
   },
 
   gate: {
@@ -876,6 +881,7 @@ export const vi: Traduction = {
       rewindMate: 'Quay lại trước chiếu hết',
       rewindMateHint:
         'Trận thua vẫn được tính. Hãy chơi lại phần cuối để xem có thể làm gì. “Đi lại” lùi xa hơn.',
+      pgnEvent: 'Ván đấu Le Coup Parfait',
       seanceTheme: 'Chủ đề buổi tập',
       seanceNever: 'Chủ đề không xuất hiện trong ván này. Chuyện thường: hãy thử lại ở ván khác.',
       seanceFor: 'có lợi cho bạn',
@@ -1769,6 +1775,18 @@ export const vi: Traduction = {
     otherQuests: 'Xem {n} nhiệm vụ còn lại',
   },
 
+  stakes: {
+    listenStakes: 'Nghe điều cốt yếu: {nom}',
+    forWhite: 'cho trắng',
+    forBlack: 'cho đen',
+    whitePlan: 'Kế hoạch của trắng',
+    blackPlan: 'Kế hoạch của đen',
+    structure: 'Cấu trúc',
+    trap: 'Cái bẫy',
+    guidedLesson: 'Bài học có hướng dẫn',
+    seeOnBoard: 'Xem trên bàn cờ',
+  },
+
   errors: {
     somethingWrong: 'Đã có lỗi xảy ra',
     somethingWrongHint:
@@ -1798,12 +1816,16 @@ export const vi: Traduction = {
     none: 'Chưa có đấu trường',
     noneSignedIn: 'Hãy tạo một đấu trường: năm phút nữa bắt đầu, đủ để người khác kịp đến.',
     noneSignedOut: 'Đăng nhập để tạo.',
+    footer:
+      'Đấu trường chỉ vui khi đông: ba người thì chỉ là phòng chờ trá hình. Hãy báo bạn bè trước khi mở.',
   },
 
   openings: {
+    englishName: 'Tên tiếng Anh: {nom}',
     movesCount: '{n} nước',
     movesCountOne: '{n} nước',
     gamesCount: '{n} ván',
+    moveGames: '{coup}: {n} ván',
     title: 'Khai cuộc',
     whiteWins: 'Trắng',
     blackWins: 'Đen',
@@ -1812,14 +1834,28 @@ export const vi: Traduction = {
     bothColoursAfter:
       '— đây là bàn cờ học tập, không ai trả lời. Đi từng nước và xem mỗi nhánh dẫn đến đâu.',
     stakesLink: 'Điều cốt yếu trong {n} khai cuộc ở câu lạc bộ',
+    exactlyListed: 'Thế cờ có đúng trong danh mục.',
+    lastKnown: 'Thế cờ đã biết cuối cùng ở nước {n}. Bạn đã ra khỏi lý thuyết.',
+    startHint:
+      'Đi nước đầu tiên trên bàn cờ hoặc chọn khai cuộc trong danh sách. Mỗi nhánh có tên và mã: bạn sẽ thấy khai cuộc rõ dần.',
     unlisted: 'Thế cờ này chưa có trong danh mục. Hãy đi một nước quen thuộc hoặc chọn khai cuộc.',
     continuations: 'Các biến lý thuyết',
     searchOpening: 'Tìm khai cuộc hoặc mã ECO…',
+    searchAria: 'Tìm khai cuộc',
     searchTitle: 'Tìm khai cuộc',
+    searchHint: 'Nhập tên (Sicilia, Pháp, Gambit hậu) hoặc chọn một tập ECO ở trên.',
+    datasetNote: 'Dữ liệu {source}, thuộc phạm vi công cộng (CC0).',
     bandBeginner: 'Mới chơi',
     bandClub: 'Câu lạc bộ',
     bandStrong: 'Mạnh',
     whatIsPlayed: 'Người ta chơi gì ở đây',
+    coverageBefore: 'Thống kê bao gồm',
+    coverageStrong: '{n} nước đầu',
+    coverageAfter: '. Sau đó, mỗi thế cờ quá hiếm để tỷ lệ phần trăm có ý nghĩa.',
+    tooRare:
+      'Chưa đến bốn mươi ván ở trình độ này từ thế cờ này: quá ít để nói điều gì trung thực. Bạn đã ra ngoài lối mòn.',
+    footer:
+      '{parties} ván · nước {coup} trong {total} nước có số liệu · tỷ lệ thứ hai là kết quả của bên đến lượt, hòa tính nửa điểm.',
   },
 
   career: {
@@ -1899,6 +1935,7 @@ export const vi: Traduction = {
     ratedSuffix: ' · tính điểm',
     join: 'Tham gia',
     deleteGame: 'Xóa ván này',
+    expired: 'hết hạn',
     expiresIn: 'hết hạn sau {temps}',
     online: 'Trực tuyến',
     offline: 'Ngoại tuyến',
@@ -1930,6 +1967,9 @@ export const vi: Traduction = {
     unavailable: 'Không xem được hồ sơ',
     addressConfirmed: 'Địa chỉ đã xác nhận: {adresse}',
     eloAndPeak: 'Elo {elo} · cao nhất {record}',
+    winsShort: '{n} T',
+    drawsShort: '{n} H',
+    lossesShort: '{n} B',
     statistics: 'Thống kê',
     weaknesses: 'Cần luyện',
     memberSinceDate: 'Thành viên từ {date}',
@@ -2169,6 +2209,7 @@ export const vi: Traduction = {
     neuralUnavailable: 'Giọng tự nhiên không khả dụng: đang dùng giọng của thiết bị.',
     language: 'Ngôn ngữ',
     languageHint: 'Ngôn ngữ giao diện. Bài học và giải thích vẫn bằng tiếng Pháp hoặc tiếng Anh.',
+    languageGroupLabel: 'Ngôn ngữ giao diện',
     languageCoverage:
       'Tiếng Pháp và tiếng Anh đã đầy đủ. Ở ngôn ngữ khác, phần còn thiếu hiện bằng tiếng Anh.',
     account: 'Tài khoản',
@@ -2251,6 +2292,7 @@ export const vi: Traduction = {
     seeTheMap: 'Xem bản đồ',
     hello: 'Xin chào {pseudo}',
     startCareer: 'Bắt đầu sự nghiệp',
+    reviewPath: 'Xem lại chặng đường',
     start: 'Bắt đầu',
     analyseAGame: 'Phân tích một ván',
   },
@@ -2286,6 +2328,7 @@ export const vi: Traduction = {
     daysOne: '{n} ngày',
     alsoForYou: 'Cũng dành cho bạn',
     reviewLastGame: 'Xem lại ván gần nhất',
+    reviewLastGameAgainst: 'Xem lại ván với {adversaire}',
   },
 
   daily: {
@@ -2498,6 +2541,11 @@ export const vi: Traduction = {
     revisionWatch: 'Hãy xem: nước này tự đi.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Phụ lục',
+    appendixInline: 'phụ lục',
+  },
+
   lessonExtra: {
     theMoveWas: 'Nước đúng là {coup}. Hãy đi nước đó để tiếp tục.',
     showMe: 'Chỉ cho tôi',
@@ -2572,6 +2620,7 @@ export const vi: Traduction = {
     abandon: 'Bỏ giải đấu này',
     playThisGame: 'Chơi ván này',
     results: 'Kết quả',
+    simulatedTitle: 'Kết quả bốc thăm theo chênh lệch điểm số; ván này không được chơi.',
     simulated: 'mô phỏng',
   },
 
@@ -2652,6 +2701,8 @@ export const vi: Traduction = {
     registered: 'Đã đăng ký. Đấu trường bắt đầu đúng giờ.',
     takeABreak: 'Nghỉ một chút',
     paused: 'Đang tạm dừng. Điểm của bạn được giữ.',
+    scoring:
+      'Thắng hai điểm, hòa một điểm. Từ ván thắng liên tiếp thứ hai, điểm nhân đôi: nhờ vậy đấu trường còn cơ hội đến phút cuối.',
   },
 
   watch: {
@@ -2686,13 +2737,30 @@ export const vi: Traduction = {
     readOnly: '. Chỉ xem: bạn không thể đi thay người khác.',
   },
 
+  entetes: {
+    tournois: 'Đấu với máy ngay bây giờ, hoặc trong đấu trường với người đang trực tuyến.',
+  },
+
   tools: {
+    clockBlurb:
+      'Hai đồng hồ, một khoản cộng giờ, mỗi người chạm bên mình sau khi đi. Nối với bàn cờ điện tử, nó ghi lại ván đấu.',
+    eloBlurb:
+      'Điểm số, hệ số K, các ván: giải đấu cho hay lấy của bạn bao nhiêu, và hiệu suất. Theo công thức FIDE.',
     drawTitle: 'Bốc thăm',
+    drawBlurb: 'Ai cầm trắng, ai gặp ai, theo thứ tự nào. Bốc thăm trước mắt mọi người.',
     arbiterTitle: 'Sổ tay trọng tài',
+    arbiterBlurb: 'Chạm quân, nước sai luật, hết giờ, đòi hòa: Luật FIDE nói gì, trong một trang.',
+    intro: 'Những thứ hữu ích quanh bàn cờ: cho ván đấu bằng quân thật, đối mặt với một người.',
   },
 
   community: {
     title: 'Cộng đồng',
+    leaderboardBlurb:
+      'Ai chơi ở đây và trình độ nào. Mỗi thể thức thời gian có bảng riêng, câu đố tính riêng.',
+    statsBlurb:
+      'Các ván nói gì về lối chơi của bạn: khai cuộc kém nhất, thể thức hợp với bạn, giờ bạn chơi dở.',
+    intro:
+      'Những người chơi khác và những gì bạn làm cùng họ: so sánh, gặp lại nhau và xem các ván nói gì về lối chơi của bạn.',
   },
 
   misc: {
@@ -2703,6 +2771,7 @@ export const vi: Traduction = {
     alsoIn: 'Cũng trong {rubrique}',
     glossaryNotOurWord: 'Ở đây không dùng từ “{mot}”. Thứ bạn tìm gọi là {termes}.',
     glossaryNoMatch: 'Không có thuật ngữ nào khớp với “{mot}”.',
+    loading3d: 'Đang tải 3D…',
     exitFullscreen: 'Thoát toàn màn hình',
     fullscreen: 'Toàn màn hình',
     dailyQuest: 'Nhiệm vụ trong ngày',
@@ -2741,16 +2810,20 @@ export const vi: Traduction = {
     undetailed: 'không có chi tiết',
     footer:
       'Le Coup Parfait: phần mềm tự do theo giấy phép AGPL-3.0. Không quảng cáo, không theo dõi, không bán dữ liệu.',
+    wholeSection: 'cả mục, cỡ lớn',
   },
 
   quests: {
     left: 'Hôm nay bạn còn {n} nhiệm vụ.',
     leftOne: 'Hôm nay bạn còn {n} nhiệm vụ.',
+    doneToast: '+{xp} điểm',
+    doneToastStreak: '+{xp} điểm · chuỗi: {jours}',
     daily: 'Giải thử thách hằng ngày',
     dailyAction: 'Tìm nước đi',
     play: 'Chơi một ván',
     win: 'Thắng một ván',
     threePuzzles: 'Giải 3 câu đố liên tiếp',
+    threePuzzlesDetail: 'giải ba câu trong ngày',
     solvePuzzles: 'Giải câu đố',
   },
 
@@ -2760,6 +2833,7 @@ export const vi: Traduction = {
     lastMoveSecondsAgo: 'nước cuối cách đây {n} giây',
     lastMoveMinutesAgo: 'nước cuối cách đây {n} phút',
     readMore: 'Đọc thêm',
+    wholeSection: 'cả mục, cỡ lớn',
     installTitle: 'Cài đặt Le Coup Parfait',
     installIos:
       'Chạm nút chia sẻ, rồi “Thêm vào MH chính”. Cách này cũng bật được thông báo trên iPhone.',
@@ -2909,9 +2983,47 @@ export const vi: Traduction = {
 
   niveaux: {
     debutant: 'Mới chơi',
+    apprenti: 'Học việc',
     club: 'Câu lạc bộ',
     confirme: 'Nâng cao',
     fort: 'Mạnh',
+    expert: 'Chuyên gia',
+  },
+
+  rangs: {
+    poulain: 'Ngựa non',
+    cavale: 'Tuấn mã',
+    eclaireur: 'Trinh sát',
+    francTireur: 'Xạ thủ',
+    stratege: 'Chiến lược gia',
+    maitre: 'Bậc thầy Tuấn mã',
+  },
+
+  axes: {
+    capture: {
+      attire: 'ăn quân',
+      repousse: 'bỏ qua nước ăn quân',
+    },
+    check: {
+      attire: 'chiếu',
+      repousse: 'tránh các nước chiếu',
+    },
+    pawnPush: {
+      attire: 'đẩy tốt',
+      repousse: 'giữ tốt tại chỗ',
+    },
+    development: {
+      attire: 'triển khai quân',
+      repousse: 'lơ là việc triển khai',
+    },
+    sacrifice: {
+      attire: 'thí quân',
+      repousse: 'từ chối mọi nước thí',
+    },
+    quiet: {
+      attire: 'đi những nước êm',
+      repousse: 'không bao giờ chơi êm',
+    },
   },
 
   arbitrage: {
@@ -3004,31 +3116,48 @@ export const vi: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} thách đấu bạn',
+    unrecognisedFormat: 'Không nhận ra định dạng',
     paste: 'Dán',
     asImage: 'Hình ảnh',
     flip: 'Lật',
     clear: 'Làm trống',
     remove: 'Xóa',
+    toMove: 'Lượt đi',
+    beforeEachMove: 'Trước mỗi nước',
+    except: 'Trừ khi',
+    syllabus: 'Chương trình',
     refresh: 'Làm mới',
     chapter: 'Chương',
     undo: 'Hoàn tác',
     options: 'Tùy chọn',
     seeMyTier: 'Xem bậc của tôi',
+    whichGames: 'Hiện những ván nào',
     watch: 'Xem',
     back: 'Quay lại',
     startPosition: 'Thế cờ ban đầu',
+    aNameAndPassword: 'một tên người dùng và một mật khẩu',
+    freeNoEmail: 'miễn phí, không bắt buộc email',
+    playArrow: 'Chơi →',
     nextMove: 'Nước tiếp',
     toEnd: 'Cuối',
     capturedPieces: 'Quân đã bắt',
     send: 'Gửi',
     goDeeper: 'Tìm hiểu sâu hơn',
+    service: 'Dịch vụ',
     load: 'Tải',
+    mainNav: 'Điều hướng chính',
     sections: 'Các mục',
     needsAccount: 'cần có tài khoản',
+    quickNav: 'Điều hướng nhanh',
+    secondaryLinks: 'Liên kết khác',
+    erase: 'Xóa',
     invitation: 'Lời mời',
+    notification: 'Thông báo',
     giveUp: 'Bỏ cuộc',
     reset: 'Đặt lại',
     analyse: 'Phân tích',
+    goPlay: 'Đi chơi',
+    deadLinkShort: 'Liên kết không dùng được',
     newRecord: 'Kỷ lục mới!',
     show: 'Hiện',
     hide: 'Ẩn',
@@ -3041,6 +3170,14 @@ export const vi: Traduction = {
     doorComputer: 'Chơi với máy tính',
     createAccount: 'Tạo tài khoản',
     community: 'Cộng đồng',
+    communityIntro:
+      'Những người chơi khác và những gì bạn làm cùng họ: so sánh, gặp lại nhau và xem các ván nói gì về lối chơi của bạn.',
+    leaderboardBlurb:
+      'Ai chơi ở đây và trình độ nào. Mỗi thể thức thời gian có bảng riêng, câu đố tính riêng.',
+    friendsBlurb:
+      'Sổ địa chỉ: ai đang trực tuyến, ai thách đấu bạn và liên kết mời cho người chưa có tài khoản.',
+    statsBlurb:
+      'Các ván nói gì về lối chơi của bạn: khai cuộc kém nhất, thể thức hợp với bạn, giờ bạn chơi dở.',
     serverDown: 'Không kết nối được máy chủ.',
     changeAvatar: 'Đổi ảnh đại diện',
     pickAvatar: 'Chọn ảnh đại diện',
@@ -3053,10 +3190,18 @@ export const vi: Traduction = {
     replayAnswer: 'Nghe lại câu trả lời',
     askPlaceholder: 'Đặt câu hỏi…',
     askAboutPosition: 'Đặt câu hỏi về thế cờ này',
+    driverChessnutUsb: 'Chessnut qua cáp',
+    driverChessnutUsbModels: 'Air, Air+, Pro (thử nghiệm)',
+    driverMillenniumUsb: 'Millennium qua cáp',
+    driverMillenniumUsbModels: 'ChessLink qua USB',
+    driverPegasusModels: 'phát hiện quân, có đèn LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (không đèn LED)',
     noBluetooth: 'Trình duyệt này không hỗ trợ Bluetooth.',
     noHid: 'Trình duyệt này không hỗ trợ WebHID.',
     noSerial: 'Trình duyệt này không hỗ trợ Web Serial.',
+    noStreams: 'Cổng nối tiếp không cho đọc lẫn ghi.',
     connectFailed: 'Không kết nối được.',
+    gattFailed: 'Kết nối GATT thất bại.',
     noCardChosen: 'Chưa chọn bàn cờ.',
     cardDisconnected: 'Bàn cờ đã ngắt kết nối.',
     cardDisconnectedWhy: 'Bàn cờ đã ngắt kết nối: {raison}',
@@ -3090,6 +3235,8 @@ export const vi: Traduction = {
     rowNext: 'Xem phần còn lại của hàng',
     maiaDown: 'Không kết nối được với Maia.',
     engineCouldntPlay: 'Máy không đi được. Hãy thử lại hoặc tải lại trang.',
+    unreadableResponse: 'Không đọc được phản hồi của nhà cung cấp.',
+    noStream: 'Nhà cung cấp không trả về luồng dữ liệu.',
     evalOverTime: 'Diễn biến đánh giá trong ván',
     previousMove: 'Nước trước',
     seeYouSoon: 'Hẹn gặp lại!',
@@ -3105,6 +3252,13 @@ export const vi: Traduction = {
     ratingCurveAria: 'Điểm {categorie}: lúc đầu {depart}, hôm nay {arrivee}, qua {parties} ván.',
     askEngineConfirm:
       'Hỏi máy nước đi tốt nhất?\n\nĐối thủ sẽ được báo trong phần trò chuyện của ván.',
+  },
+
+  announce: {
+    fromTeam: 'Đôi lời từ đội ngũ',
+    forYou: 'Tin nhắn cho bạn',
+    signed: 'từ {auteur}',
+    dismiss: 'Đóng tin nhắn',
   },
 
   admin: {
@@ -3139,9 +3293,48 @@ export const vi: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Cờ vua',
+    avatarChessHint: 'Các quân cờ, cho đúng chủ đề.',
+    avatarAnimals: 'Động vật',
+    avatarAnimalsHint: 'Dễ nhận ra nhất khi thu nhỏ.',
+    avatarCreatures: 'Sinh vật',
+    avatarCreaturesHint: 'Cho ai thích trí tưởng tượng.',
+    avatarNature: 'Thiên nhiên',
+    avatarNatureHint: 'Đơn giản, dễ nhìn, khiêm tốn.',
+    avatarObjects: 'Đồ vật',
+    avatarObjectsHint: 'Một chút cá tính, không cần linh vật.',
     checkmate: 'Chiếu hết',
+    gains: 'Được {n} điểm',
+    gainsOne: 'Được {n} điểm',
+    loses: 'Mất {n} điểm',
+    losesOne: 'Mất {n} điểm',
     evenTrade: 'Đổi ngang',
     safeSquare: 'Ô an toàn',
+    withCheck: ' · chiếu',
+    defaultVoice: 'giọng mặc định',
+    systemDefaultVoice: 'giọng mặc định của hệ thống',
+    neuralDown: 'Máy chủ giọng nói nơ-ron không phản hồi.',
+    engineSlow: 'Động cơ khởi động quá lâu.',
+    engineStopped: 'Động cơ đã dừng',
+    engineNotStarted: 'Động cơ chưa khởi động',
+    analysisCancelled: 'Đã hủy phân tích',
+    positionRejected: 'Thế cờ không hợp lệ: động cơ không phân tích được.',
+    iaUnreadable: 'Không đọc được phản hồi của nhà cung cấp.',
+    iaNoStream: 'Nhà cung cấp không trả về luồng dữ liệu.',
+    loading3d: 'Đang tải 3D…',
+    iaModelUnavailable:
+      'Mô hình này không dùng được với khóa của bạn. Hãy chọn mô hình khác trong danh sách.',
+    iaKeyRefused: 'Khóa của bạn bị từ chối. Hãy kiểm tra trong cài đặt.',
+    iaOutOfCredit: 'Bạn đã hết hạn mức ở nhà cung cấp này.',
+    iaNoSuchModel: 'Nhà cung cấp này không có mô hình đó. Hãy chọn mô hình khác.',
+    iaTooMany: 'Quá nhiều yêu cầu liên tiếp. Hãy đợi vài giây.',
+    iaUnreachable:
+      'Không kết nối được dịch vụ. Nếu nó chạy trên máy bạn, hãy cho phép nó trả lời trang web (biến OLLAMA_ORIGINS với Ollama).',
+    iaTimeout: 'Nhà cung cấp phản hồi quá lâu.',
+    iaPickModel: 'Hãy chọn mô hình trước.',
+    iaEnterKey: 'Hãy nhập khóa trước.',
+    iaServerError: 'Nhà cung cấp đang gặp sự cố (lỗi {code}). Hãy thử lại sau giây lát.',
+    iaNoProvider: 'Chưa cấu hình nhà cung cấp nào.',
   },
 
   common: {
@@ -3149,6 +3342,8 @@ export const vi: Traduction = {
     moveNumber: 'Nước {n}',
     moveNumberLower: 'nước {n}',
     by: 'bởi {nom}',
+    evaluation: 'Đánh giá: {valeur}',
+    gamesShort: '{n} v.',
     white: 'Trắng',
     black: 'Đen',
     bullet: 'Bullet',
