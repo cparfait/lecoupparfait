@@ -25,7 +25,8 @@ interface GeminiContent {
   parts?: GeminiPart[]
 }
 interface GeminiResponse {
-  candidates?: Array<{ content?: GeminiContent }>
+  candidates?: Array<{ content?: GeminiContent; finishReason?: string }>
+  promptFeedback?: { blockReason?: string }
 }
 interface GeminiModel {
   name?: string
@@ -41,6 +42,8 @@ export const googleProvider: AIProvider = {
   id: 'google',
   name: 'Google (Gemini)',
   needsKey: true,
+  gratuit: { partielle: true },
+  keyUrl: 'https://aistudio.google.com/app/apikey',
 
   chatUrl: (model, apiKey) =>
     `${BASE}/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`,
@@ -84,8 +87,12 @@ export const googleProvider: AIProvider = {
     try {
       const response = JSON.parse(line.slice(5).trim()) as GeminiResponse
       const parts = response.candidates?.[0]?.content?.parts ?? []
-      const text = parts.map((part) => part.text ?? '').join('')
-      return text || null
+      const bloque = response.promptFeedback?.blockReason
+      if (bloque) return { genre: 'erreur', message: bloque }
+      const texte = parts.map((part) => part.text ?? '').join('')
+      if (texte) return { genre: 'texte', texte }
+      const fin = response.candidates?.[0]?.finishReason
+      return fin && fin !== 'STOP' ? { genre: 'coupure' } : null
     } catch {
       return null
     }

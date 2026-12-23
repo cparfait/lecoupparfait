@@ -21,7 +21,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Volume2 } from 'lucide-react'
 import clsx from 'clsx'
-import { speak, stopSpeaking } from '@/lib/speech.ts'
+import { langueDuTexte, speak, stopSpeaking } from '@/lib/speech.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 
 /**
@@ -37,12 +37,15 @@ let lecteurEnCours: (() => void) | null = null
 
 export function BoutonEcouter({
   texte,
+  cles,
   quoi,
   annonce,
   className,
 }: {
   /** Le texte prononcé. */
   texte: string
+  /** Les clés de dictionnaire dont ce texte est fait : elles disent sa langue. */
+  cles: string[]
   /** Ce qu'on écoute, pour l'annoncer aux lecteurs d'écran : « pion passé ». */
   quoi: string
   /**
@@ -94,12 +97,13 @@ export function BoutonEcouter({
     marquer(true)
     speak(texte, {
       force: true,
+      langue: langueDuTexte(...cles),
       onEnd: () => {
         if (lecteurEnCours === rendre) lecteurEnCours = null
         rendre()
       },
     })
-  }, [texte, marquer])
+  }, [texte, cles, marquer])
 
   return (
     <button

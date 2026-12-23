@@ -157,9 +157,12 @@ export default function GlossaryPage() {
    * L'état vit ici et non dans chaque carte : une seule boîte à la fois, et
    * elle se referme d'elle-même quand la recherche change la liste.
    */
-  const [montre, setMontre] = useState<{ cle: string; name: string; definition: string } | null>(
-    null,
-  )
+  const [montre, setMontre] = useState<{
+    cle: string
+    name: string
+    definition: string
+    cles: string[]
+  } | null>(null)
 
   /**
    * Toutes les entrées, motifs compris — et dédoublonnées.
@@ -194,6 +197,7 @@ export default function GlossaryPage() {
       cle: terme.id,
       name: t(terme.name),
       definition: t(terme.definition),
+      cles: [terme.name, terme.definition] as string[],
       family: terme.family,
     }))
     const connus = new Set(termes.map((terme) => terme.name))
@@ -202,6 +206,7 @@ export default function GlossaryPage() {
         cle: motif.id as string,
         name: tCoeur(t, motif.name),
         definition: tCoeur(t, motif.definition),
+        cles: [motif.name, motif.definition] as string[],
         family: FAMILLE_MOTIFS,
       }))
       .filter((motif) => !connus.has(motif.name))
@@ -362,6 +367,7 @@ export default function GlossaryPage() {
                                 cle: entry.cle,
                                 name: entry.name,
                                 definition: entry.definition,
+                                cles: entry.cles,
                               })
                             }
                             className="group inline-flex items-center gap-1.5 text-left transition-colors hover:text-accent"
@@ -381,6 +387,7 @@ export default function GlossaryPage() {
                       <BoutonEcouter
                         quoi={entry.name}
                         texte={`${entry.name}. ${entry.definition}`}
+                        cles={entry.cles}
                         className="-mr-1 -mt-1"
                       />
                     </dt>
@@ -400,6 +407,7 @@ export default function GlossaryPage() {
         <BoiteTerme
           nom={montre.name}
           definition={montre.definition}
+          cles={montre.cles}
           position={POSITIONS_DU_GLOSSAIRE[montre.cle]!}
           onFermer={() => setMontre(null)}
         />

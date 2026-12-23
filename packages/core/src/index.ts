@@ -28,6 +28,9 @@ export * from './classify.ts'
 // Explications en langue naturelle
 export * from './explain.ts'
 
+// Ce qui se dit à voix haute, langue par langue
+export * from './parole.ts'
+
 // Classements Elo et Glicko-2
 export * from './rating.ts'
 

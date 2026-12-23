@@ -35,11 +35,11 @@ import Link from 'next/link'
 import clsx from 'clsx'
 import { Chess } from 'chess.js'
 import type { Color, PieceSymbol, Square } from 'chess.js'
-import { motifCopy, sanToSpeech, type MotifId } from '@coupparfait/core'
+import { estParlee, motifCopy, sanToSpeech, type MotifId } from '@coupparfait/core'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
 import { Button, ButtonLink, Card, Chip, EmptyState, Spinner } from '@/components/ui/index.tsx'
 import { playMoveFor, playSound } from '@/lib/sound.ts'
-import { speak } from '@/lib/speech.ts'
+import { langueDuTexte, speak, speakMove } from '@/lib/speech.ts'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useSan } from '@/lib/notation.ts'
@@ -441,7 +441,8 @@ export default function PuzzlesPage() {
       startedAt.current = Date.now()
 
       if (voiceEnabled) {
-        speak(board.turn() === 'w' ? t('puzzles.spokenWhite') : t('puzzles.spokenBlack'))
+        const cle = board.turn() === 'w' ? 'puzzles.spokenWhite' : 'puzzles.spokenBlack'
+        speak(t(cle), { langue: langueDuTexte(cle) })
       }
     } catch {
       setErrorMessage(t('puzzles.serviceDown'))
@@ -726,11 +727,19 @@ export default function PuzzlesPage() {
         to: expected.slice(2, 4) as Square,
         promotion: (expected[4] as PieceSymbol) ?? undefined,
       })
-      speak(t('puzzles.solutionSpoken', { coup: sanToSpeechSafe(move.san, locale) }))
+      // Le coup vient de chess.js, en notation anglaise, et `sanToSpeech` le lit
+      // comme tel. Dans une langue où l'on ne sait pas nommer les pièces, le
+      // coup seul, plutôt qu'un « knight » au milieu d'une phrase suédoise.
+      const langue = langueDuTexte('puzzles.solutionSpoken')
+      if (estParlee(langue)) {
+        speak(t('puzzles.solutionSpoken', { coup: sanToSpeech(move.san, langue) }), { langue })
+      } else {
+        speakMove(move.san)
+      }
     } catch {
       // Position inattendue : on ne montre rien plutôt que d'afficher un coup faux.
     }
-  }, [puzzle, moveIndex, fen, locale, t])
+  }, [puzzle, moveIndex, fen, t])
 
   const legalMoves = useLegalMoves(fen, status === 'playing')
 
@@ -1313,18 +1322,6 @@ function sanOf(fen: string, uci: string | undefined): string | null {
   } catch {
     return null
   }
-}
-
-/**
- * Le coup de la solution, épelé pour la voix.
- *
- * Le coup arrive de chess.js, donc en notation anglaise : on l'épelle depuis
- * cette notation-là. Le traduire d'abord en français le faisait relire par la
- * synthèse, qui retombait sur le `R` partagé par les deux notations et
- * annonçait « tour prend en d 5 » un coup de roi.
- */
-function sanToSpeechSafe(san: string, locale: 'fr' | 'en'): string {
-  return sanToSpeech(san, locale, 'en')
 }
 
 /**

@@ -130,6 +130,7 @@ function TexteEcrit({
         <BoutonEcouter
           quoi={t(explication.titre)}
           texte={`${t(explication.titre)}. ${t(explication.texte)}`}
+          cles={[explication.titre, explication.texte]}
           className="-mt-1"
         />
       </div>

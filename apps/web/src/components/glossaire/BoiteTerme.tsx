@@ -39,11 +39,14 @@ const ENTRE_DEUX_COUPS = 900
 export function BoiteTerme({
   nom,
   definition,
+  cles,
   position,
   onFermer,
 }: {
   nom: string
   definition: string
+  /** Les clés dont viennent ces deux textes : elles disent leur langue. */
+  cles: string[]
   position: PositionIllustree
   onFermer: () => void
 }) {
@@ -140,7 +143,7 @@ export function BoiteTerme({
           >
             {nom}
           </h2>
-          <BoutonEcouter quoi={nom} texte={`${nom}. ${definition}`} className="-mt-1" />
+          <BoutonEcouter quoi={nom} texte={`${nom}. ${definition}`} cles={cles} className="-mt-1" />
         </div>
         <p className="mt-2 text-[14px] leading-relaxed text-muted">{renderBold(definition)}</p>
 

@@ -21,6 +21,47 @@ export interface AIMessage {
   content: string
 }
 
+/**
+ * Ce qu'une ligne de flux peut annoncer.
+ *
+ * Les parseurs ne rendaient qu'un texte ou `null`, et tout le reste était jeté
+ * en silence : l'erreur émise en cours de flux dans un corps HTTP 200, la fin
+ * anticipée parce que le plafond est atteint. Sur trois phrases, ça ne se
+ * voyait guère ; sur le bilan d'une partie entière, on lisait un texte coupé
+ * net sans savoir qu'il l'était.
+ */
+export type FragmentDeFlux =
+  | { genre: 'texte'; texte: string }
+  /** Le fournisseur annonce une erreur au milieu du flux. */
+  | { genre: 'erreur'; message: string }
+  /** La réponse s'arrête avant sa fin : plafond atteint, filtre du fournisseur. */
+  | { genre: 'coupure' }
+
+/** Une réponse, et si elle est allée jusqu'au bout. */
+export interface Reponse {
+  texte: string
+  coupee: boolean
+}
+
+/**
+ * Offre gratuite d'un fournisseur, sans carte bancaire.
+ *
+ * On ne range pas les limites chiffrées : elles changent tous les mois, et un
+ * nombre faux est pire que pas de nombre.
+ */
+export interface OffreGratuite {
+  /** Répond sans compte ni clé. */
+  sansCle?: boolean
+  /** Une partie seulement des modèles est gratuite, le reste est facturé. */
+  partielle?: boolean
+  /** Le fournisseur peut conserver les requêtes gratuites. */
+  journalise?: boolean
+  /** Réservée à un usage non commercial. */
+  nonCommerciale?: boolean
+  /** Sans clé c'est gratuit ; avec une clé, l'usage est facturé. */
+  cleFacturee?: boolean
+}
+
 /** Un modèle proposé dans le sélecteur des préférences. */
 export interface ModelInfo {
   id: string
@@ -52,6 +93,11 @@ export interface AIProvider {
    */
   local?: boolean
 
+  /** Offre gratuite, quand il y en a une. */
+  gratuit?: OffreGratuite
+  /** Page où créer sa clé. */
+  keyUrl?: string
+
   /** URL complète de l'appel chat (Google y intègre le modèle et la clé). */
   chatUrl(model: string, apiKey: string): string
   /** URL de l'appel chat en flux (Google utilise `streamGenerateContent`). */
@@ -65,8 +111,13 @@ export interface AIProvider {
 
   /** Extrait le texte de la réponse chat (hors flux). */
   parseResponse(raw: unknown): string
-  /** Extrait le texte d'une ligne de flux (SSE ou NDJSON). `null` si pas de texte. */
-  parseStreamChunk(line: string): string | null
+  /** Décode une ligne de flux (SSE ou NDJSON). `null` si elle n'annonce rien. */
+  parseStreamChunk(line: string): FragmentDeFlux | null
+  /**
+   * Corps de remplacement quand le premier est refusé en HTTP 400 : le même,
+   * sans une option que ce modèle n'accepte pas. `null` s'il n'y a rien à ôter.
+   */
+  fallbackBody?(body: unknown): unknown
   /** Normalise la réponse de la liste des modèles. */
   parseModels(raw: unknown): ModelInfo[]
 

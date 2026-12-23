@@ -41,7 +41,7 @@ const DELAI_MS = 120_000
  * Trente questions par minute et par adresse.
  *
  * Par adresse et non par compte : l'assistant se branche sans compte (voir le
- * README, « L'assistant IA — facultatif, avec ta clé »), et exiger une session
+ * README, « L'assistant IA — facultatif, avec ta clé ou sans »), et exiger une session
  * ici l'aurait retiré aux visiteurs. Trente, c'est bien plus qu'une
  * conversation, et bien moins qu'un relais détourné en proxy.
  */
