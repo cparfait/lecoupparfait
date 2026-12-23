@@ -3201,8 +3201,78 @@ export const id: Traduction = {
 
   arbitrage: {
     title: 'Catatan wasit',
+    intro:
+      'Situasi yang muncul di turnamen dan apa kata Peraturan Catur FIDE edisi 2023 tentangnya. Peraturan turnamen dapat merinci beberapa hal dan lebih diutamakan. Jika ragu, hentikan jam dan panggil wasit.',
+    sections: 'Bagian',
+    disclaimer:
+      'Ini ringkasan, bukan teks resmi: yang berlaku adalah Peraturan Catur FIDE versi terkini, dan tiap kompetisi dapat menambah ketentuannya sendiri.',
+    paceSlow: 'Klasik',
     paceRapid: 'Cepat',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Sentuh jalan',
+      p1: 'Buah yang sengaja disentuh harus dijalankan jika milikmu dan dimakan jika milik lawan, asalkan ada langkah sah yang memungkinkannya.',
+      p2: 'Untuk merapikan buah, ucapkan “j’adoube” sebelum menyentuhnya, dan hanya saat giliranmu.',
+      p3: 'Langkah dilakukan saat buah dilepas di petaknya, dan selesai saat jam ditekan. Di antara keduanya tak bisa mundur.',
+      p4: 'Untuk rokade, sentuh raja dulu, atau raja dan benteng bersamaan. Jika benteng disentuh lebih dulu, rokade dengannya tak bisa lagi pada langkah itu: benteng harus dijalankan.',
+      p5: 'Langkah dilakukan dengan satu tangan, dan tangan itu juga yang menekan jam.',
+    },
+    'coup-illegal': {
+      titre: 'Langkah tidak sah',
+      p1: 'Raja dibiarkan terkena skak, buah keluar jalurnya, rokade tanpa hak, promosi terlupa: kembali ke posisi sebelum langkah, dan aturan sentuh jalan berlaku untuk buah yang disentuh.',
+      p2: 'Langkah tidak sah pertama yang selesai: dua menit untuk lawan. Kedua oleh pemain yang sama: kalah, atau remis jika lawan tak bisa skakmat.',
+      p3: 'Begitu diketahui, meski beberapa langkah kemudian: kembali ke posisi sebelumnya.',
+      p4: 'Hanya jika lawan belum melakukan langkah berikutnya. Setelah itu langkah tidak sah tetap berlaku dan partai berlanjut.',
+      p5: 'Raja tak pernah dimakan: memakannya adalah langkah tidak sah, bukan kemenangan.',
+      p6: 'Bermain dengan dua tangan atau menekan jam tanpa melangkah dihukum seperti langkah tidak sah.',
+    },
+    pendule: {
+      titre: 'Jam dan bendera',
+      p1: 'Bendera jatuh, partai kalah, kecuali lawan tak bisa skakmat dengan rangkaian langkah sah apa pun: remis.',
+      p2: 'Wasit menyatakan bendera jatuh dan mengumumkannya.',
+      p3: 'Tanpa wasit di setiap papan, pemainlah yang harus mengklaim; wasit tidak memberi tahu.',
+      p4: 'Kedua bendera jatuh tanpa tahu mana lebih dulu: remis di periode terakhir, dan selalu remis di catur cepat atau kilat.',
+      p5: 'Jam tidak ditekan sebelum melangkah, jari tidak dibiarkan di atasnya, jam tidak diangkat dan tidak dipukul.',
+      p6: 'Untuk memanggil wasit, hentikan kedua jam. Tak ada alasan lain yang membolehkannya.',
+    },
+    nulle: {
+      titre: 'Remis: menawarkan, mengklaim, menetapkan',
+      p1: 'Remis ditawarkan setelah langkahmu dan sebelum menekan jam. Lawan menerima dengan ucapan, menolak dengan melangkah. Menawarkan terus-menerus mengganggu dan dihukum.',
+      p2: 'Pengulangan tiga kali: posisi sama, giliran sama, hak rokade dan en passant sama, tiga kali, tak harus berturut-turut.',
+      p3: 'Lima puluh langkah: lima puluh dari tiap pihak tanpa makan dan tanpa langkah pion.',
+      p4: 'Untuk mengklaim, pemain yang giliran menulis langkah yang menghasilkan posisi itu, tidak menjalankannya, menghentikan jam, dan memanggil wasit. Benar: remis. Salah: dua menit untuk lawan, dan langkah tertulis harus dijalankan.',
+      p5: 'Tanpa klaim, wasit menyatakan remis pada pengulangan kelima atau setelah 75 langkah tanpa makan dan tanpa langkah pion.',
+      p6: 'Posisi mati: tak seorang pun bisa skakmat lagi (raja saja, raja dan gajah, raja dan kuda). Partai langsung remis, meski kemudian ada bendera jatuh.',
+      p7: 'Di sini, daring: pengulangan tiga kali dan aturan lima puluh langkah berlaku otomatis, tanpa klaim. Saat bendera jatuh berlaku pengecualian pasal 6.9: remis jika lawan tak bisa lagi skakmat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, promosi, en passant',
+      p1: 'Tak ada rokade jika raja atau benteng sudah bergerak, jika raja terkena skak, melewati petak yang diserang, atau berhenti di sana. Benteng boleh diserang atau melewati petak yang diserang.',
+      p2: 'Promosi wajib dan buahnya bebas dipilih, tak harus menteri. Pilihan sah saat buah baru menyentuh petak.',
+      p3: 'Benteng terbalik tetap benteng. Jika buah yang kamu mau tak ada, hentikan jam dan minta kepada wasit.',
+      p4: 'En passant hanya mungkin pada langkah tepat setelah pion maju dua petak.',
+    },
+    notation: {
+      titre: 'Mencatat partai',
+      p1: 'Dicatat langkah demi langkah, terbaca, dengan notasi aljabar, langkahmu dan langkah lawan. Dilarang mencatat sebelum melangkah, kecuali untuk mengklaim remis.',
+      p2: 'Kurang dari lima menit dan tanpa tambahan minimal tiga puluh detik: kamu boleh berhenti mencatat. Lembar dilengkapi setelah kontrol waktu.',
+      p3: 'Tidak wajib mencatat.',
+      p4: 'Lembar notasi milik penyelenggara. Di akhir, kedua pemain menulis hasil dan menandatanganinya.',
+    },
+    telephone: {
+      titre: 'Telepon, keluar, perilaku',
+      p1: 'Telepon dan semua alat komunikasi: dilarang di area permainan. Peraturan dapat mengizinkan alat yang mati, di dalam tas, di luar jangkauan.',
+      p2: 'Telepon berbunyi atau dipegang: kalah, kecuali peraturan menetapkan hukuman lebih ringan. Lawan menang, atau remis jika tak bisa skakmat.',
+      p3: 'Pemain yang giliran tidak meninggalkan area permainan. Tak seorang pun keluar tanpa izin wasit.',
+      p4: 'Tanpa catatan, tanpa analisis di ruang, tanpa saran orang lain, tanpa apa pun yang mengganggu lawan. Tidak mematuhi wasit sudah merupakan pelanggaran.',
+    },
+    resultat: {
+      titre: 'Terlambat, menyerah, hasil',
+      p1: 'Terlambat: toleransinya sesuai peraturan turnamen, nol secara bawaan di FIDE, sering tiga puluh menit atau satu jam di peraturan Prancis. Lewat itu kalah, kecuali wasit memutuskan lain.',
+      p2: 'Skakmat mengakhiri partai saat itu juga jika langkahnya sah: bendera yang jatuh sesudahnya tak mengubah apa pun.',
+      p3: 'Menyerah dilakukan dengan mengucapkannya. Merebahkan raja atau mengulurkan tangan bukan hasil: umumkan, lalu tulis.',
+      p4: 'Hukuman wasit, dari paling ringan: peringatan, tambahan waktu untuk lawan, pengurangan waktu, kalah, dikeluarkan dari turnamen.',
+    },
   },
 
   paliers: {

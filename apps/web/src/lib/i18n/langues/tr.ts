@@ -3245,8 +3245,78 @@ export const tr: Traduction = {
 
   arbitrage: {
     title: 'Hakemlik notları',
+    intro:
+      "Turnuvalarda karşılaşılan durumlar ve FIDE Satranç Kuralları'nın 2023 sürümünün bunlar hakkında söylediği. Turnuva yönergesi bazı noktaları ayrıntılandırabilir: o önce gelir. Şüphede kalırsan saatleri durdur ve hakemi çağır.",
+    sections: 'Bölümler',
+    disclaimer:
+      "Bu bir özet, resmî metin değil: geçerli olan FIDE Satranç Kuralları'nın yürürlükteki sürümüdür, her yarışma kendi hükümlerini ekleyebilir.",
+    paceSlow: 'Klasik',
     paceRapid: 'Hızlı',
     paceBlitz: 'Yıldırım',
+    'touche-joue': {
+      titre: 'Dokunulan taş',
+      p1: 'Bilerek dokunulan taş seninse oynanır, rakibinse alınır, yeter ki kurallı bir hamle buna izin versin.',
+      p2: 'Bir taşı düzeltmek için dokunmadan önce “j’adoube” denir ve yalnızca sıra sendeyken.',
+      p3: 'Hamle, taş karesine bırakılınca yapılmış, saate basılınca tamamlanmış olur. İkisi arasında geri dönüş yoktur.',
+      p4: 'Rokta önce şaha ya da şahla kaleye birlikte dokunulur. Önce kaleye dokunduysan o hamlede onunla rok yapılamaz, kaleyi oynaman gerekir.',
+      p5: 'Hamle tek elle yapılır ve saate aynı elle basılır.',
+    },
+    'coup-illegal': {
+      titre: 'Kural dışı hamle',
+      p1: 'Şah tehdit altında bırakılmış, taş hattından çıkmış, izinsiz rok, unutulan terfi: hamle öncesi konuma dönülür ve dokunulan taş kuralı uygulanır.',
+      p2: 'Tamamlanan ilk kural dışı hamle: rakibe iki dakika. Aynı oyuncunun ikincisi: oyun kaybı, rakip mat edemiyorsa beraberlik.',
+      p3: 'Fark edildiği anda, birkaç hamle sonra bile olsa: ondan önceki konuma dönülür.',
+      p4: 'Yalnızca rakip sonraki hamlesini yapmadıysa. Sonrasında kural dışı hamle geçerli kalır ve oyun sürer.',
+      p5: 'Şah asla alınmaz: şahı almak kural dışı hamledir, galibiyet değil.',
+      p6: 'İki elle oynamak ya da hamle yapmadan saate basmak, kural dışı hamle gibi cezalandırılır.',
+    },
+    pendule: {
+      titre: 'Saat ve bayrak',
+      p1: 'Bayrak düştü, oyun kaybedildi; rakip hiçbir kurallı hamle dizisiyle mat edemiyorsa beraberlik.',
+      p2: 'Hakem bayrağın düştüğünü saptar ve duyurur.',
+      p3: 'Her masada hakem yoksa düşüşü oyuncu iddia eder; hakem bunu belirtmez.',
+      p4: 'İki bayrak da düşmüş, hangisi önce belli değil: son sürede beraberlik, hızlı ve yıldırımda her zaman.',
+      p5: 'Hamleden önce saate basılmaz, parmak üzerinde tutulmaz, saat kaldırılmaz, ona vurulmaz.',
+      p6: 'Hakemi çağırmak için iki saat de durdurulur. Başka hiçbir neden buna izin vermez.',
+    },
+    nulle: {
+      titre: 'Beraberlik: önermek, istemek, saptamak',
+      p1: 'Beraberlik, hamleni yaptıktan sonra ve saate basmadan önce önerilir. Rakip sözle kabul, hamleyle reddeder. Sürekli önermek rahatsız eder ve cezalandırılır.',
+      p2: 'Üç kez tekrar: aynı konum, aynı sıra, aynı rok ve geçerken alma hakları, üç kez, art arda olması gerekmez.',
+      p3: 'Elli hamle: iki tarafın da taş almadan ve piyon sürmeden ellişer hamlesi.',
+      p4: 'İstemek için sıradaki oyuncu konumu doğuran hamleyi yazar, oynamaz, saatleri durdurur ve hakemi çağırır. Doğruysa beraberlik. Yanlışsa rakibe iki dakika ve yazılan hamle oynanır.',
+      p5: 'İstek olmasa da hakem beşinci tekrarda ya da alış ve piyon hamlesi olmadan geçen yetmiş beşinci hamlede beraberlik ilan eder.',
+      p6: 'Ölü konum: artık kimse mat edemez (yalnız şah, şah ve fil, şah ve at). Oyun o anda berabere biter, sonra bayrak düşse bile.',
+      p7: 'Burada, çevrim içi: üç kez tekrar ve elli hamle kuralı istek olmadan kendiliğinden uygulanır. Bayrak düşünce 6.9 maddesinin istisnası geçerlidir: rakip artık mat edemiyorsa beraberlik.',
+    },
+    'coups-speciaux': {
+      titre: 'Rok, terfi, geçerken alma',
+      p1: 'Şah ya da kale daha önce oynadıysa, şah tehdit altındaysa, saldırılan bir kareden geçiyor ya da oraya varıyorsa rok yoktur. Kale ise saldırı altında olabilir ya da saldırılan kareden geçebilir.',
+      p2: 'Terfi zorunludur, taş serbestçe seçilir, vezir olması gerekmez. Seçim, yeni taş kareye değdiği anda yapılmış sayılır.',
+      p3: 'Ters duran kale kaledir. İstediğin taş yoksa saatleri durdurup hakemden istersin.',
+      p4: 'Geçerken alma yalnızca piyonun iki karelik hamlesinin hemen ardından mümkündür.',
+    },
+    notation: {
+      titre: 'Oyunu yazmak',
+      p1: 'Hamle hamle, okunaklı ve cebirsel notasyonla, hem seninki hem rakibinki yazılır. Hamleni oynamadan yazmak yasaktır, beraberlik istemek dışında.',
+      p2: 'Beş dakikadan az süre ve en az otuz saniyelik ekleme yoksa yazmayı bırakabilirsin. Süre kontrolünden sonra kâğıt tamamlanır.',
+      p3: 'Yazma zorunluluğu yoktur.',
+      p4: 'Notasyon kâğıdı düzenleyiciye aittir. Sonunda iki oyuncu da sonucu yazıp imzalar.',
+    },
+    telephone: {
+      titre: 'Telefon, çıkış, davranış',
+      p1: 'Telefon ve iletişim kuran her cihaz oyun alanında yasaktır. Yönerge, kapalı ve çantada, erişilmez bir cihaza izin verebilir.',
+      p2: 'Çalan ya da ellenen telefon: yönerge daha hafif ceza öngörmüyorsa oyun kaybı. Rakip kazanır, mat edemiyorsa beraberlik.',
+      p3: 'Sıradaki oyuncu oyun alanından çıkmaz. Hakemin izni olmadan kimse çıkmaz.',
+      p4: 'Not yok, salonda analiz yok, üçüncü kişiden öğüt yok, rakibi rahatsız eden hiçbir şey yok. Hakeme uymamak başlı başına ihlaldir.',
+    },
+    resultat: {
+      titre: 'Gecikme, terk, sonuç',
+      p1: "Gecikme: tolerans turnuva yönergesindekidir; FIDE'de varsayılan sıfır, Fransız yönergelerinde çoğu kez otuz dakika ya da bir saat. Aşılırsa, hakem başka karar vermezse hükmen yenilgi.",
+      p2: 'Hamle kurallıysa mat, oynandığı anda oyunu bitirir: sonradan düşen bayrak hiçbir şeyi değiştirmez.',
+      p3: 'Oyun, söylenerek terk edilir. Şahı yatırmak ya da el uzatmak sonuç değildir: önce duyurulur, sonra yazılır.',
+      p4: 'Hakemin cezaları, hafiften ağıra: uyarı, rakibe süre ekleme, süre düşme, oyun kaybı, turnuvadan çıkarma.',
+    },
   },
 
   paliers: {

@@ -3186,8 +3186,78 @@ export const nb: Traduction = {
 
   arbitrage: {
     title: 'Dommerens huskeliste',
+    intro:
+      'Situasjoner som oppstår i turneringer, og hva FIDEs sjakkregler, utgave 2023, sier om dem. Turneringsreglementet kan presisere enkelte punkter: det går foran. Er du i tvil, stopp klokkene og tilkall dommeren.',
+    sections: 'Deler',
+    disclaimer:
+      'Et sammendrag, ikke den offisielle teksten: FIDEs gjeldende sjakkregler er det som teller, og hver turnering kan legge til egne bestemmelser.',
+    paceSlow: 'Lang',
     paceRapid: 'Hurtigsjakk',
     paceBlitz: 'Lynsjakk',
+    'touche-joue': {
+      titre: 'Rørt brikke',
+      p1: 'En brikke som røres med vilje må flyttes hvis den er din, og slås hvis den er motstanderens, forutsatt at et lovlig trekk tillater det.',
+      p2: 'For å rette på en brikke sier du «j’adoube» før du rører den, og bare når du er i trekket.',
+      p3: 'Trekket er utført når brikken er sluppet på feltet, og fullført når klokken er trykket. Imellom er det ingen vei tilbake.',
+      p4: 'Ved rokade rører du kongen først, eller konge og tårn samtidig. Rører du tårnet først, kan du ikke rokere med det i det trekket: du må flytte det.',
+      p5: 'Trekket gjøres med én hånd, og samme hånd trykker på klokken.',
+    },
+    'coup-illegal': {
+      titre: 'Ulovlig trekk',
+      p1: 'Kongen etterlatt i sjakk, en brikke utenfor linjen sin, ulovlig rokade, glemt forvandling: man går tilbake til stillingen før trekket, og regelen om rørt brikke gjelder.',
+      p2: 'Første fullførte ulovlige trekk: to minutter ekstra til motstanderen. Andre av samme spiller: tapt parti, eller remis hvis motstanderen ikke kan sette matt.',
+      p3: 'Så snart det oppdages, også flere trekk senere: man går tilbake til stillingen før det.',
+      p4: 'Bare så lenge motstanderen ikke har gjort sitt neste trekk. Deretter står det ulovlige trekket, og partiet fortsetter.',
+      p5: 'Kongen slås aldri: å slå den er et ulovlig trekk, ikke en seier.',
+      p6: 'Å spille med to hender eller trykke på klokken uten å ha trukket straffes som et ulovlig trekk.',
+    },
+    pendule: {
+      titre: 'Klokke og flagg',
+      p1: 'Flagget har falt, partiet er tapt, med mindre motstanderen ikke kan sette matt med noen rekke lovlige trekk: remis.',
+      p2: 'Dommeren konstaterer at flagget har falt, og sier fra om det.',
+      p3: 'Uten dommer ved hvert brett må spilleren kreve det; dommeren gjør ikke oppmerksom på det.',
+      p4: 'Begge flaggene har falt, og ingen vet hvilket først: remis i siste periode, og alltid i hurtigsjakk og lynsjakk.',
+      p5: 'Man trykker ikke på klokken før trekket, holder ikke fingeren på den, løfter den ikke og slår ikke på den.',
+      p6: 'For å tilkalle dommeren stopper man begge klokkene. Ingen annen grunn tillater det.',
+    },
+    nulle: {
+      titre: 'Remis: tilby, kreve, konstatere',
+      p1: 'Man tilbyr remis etter trekket sitt og før klokken trykkes. Motstanderen sier ja med ord, nei med et trekk. Gjentatte tilbud forstyrrer og straffes.',
+      p2: 'Trefoldig gjentakelse: samme stilling, samme side i trekket, samme rett til rokade og en passant, tre ganger, ikke nødvendigvis på rad.',
+      p3: 'Femti trekk: femti fra hver side uten slag og uten bondetrekk.',
+      p4: 'For å kreve remis skriver spilleren i trekket ned trekket som gir stillingen, utfører det ikke, stopper klokkene og tilkaller dommeren. Riktig: remis. Feil: to minutter til motstanderen, og det noterte trekket må spilles.',
+      p5: 'Uten krav erklærer dommeren remis ved femte gjentakelse eller etter 75 trekk uten slag og bondetrekk.',
+      p6: 'Død stilling: ingen kan lenger sette matt (konge alene, konge og løper, konge og springer). Partiet er remis med en gang, også om et flagg faller etterpå.',
+      p7: 'Her, på nett: trefoldig gjentakelse og femtitrekksregelen gjelder av seg selv, uten krav. Når flagget faller, gjelder forbeholdet i artikkel 6.9: remis hvis motstanderen ikke lenger kunne sette matt.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, forvandling, en passant',
+      p1: 'Ingen rokade hvis kongen eller tårnet allerede har flyttet, hvis kongen står i sjakk, passerer et angrepet felt eller havner på det. Tårnet kan derimot være angrepet eller passere et angrepet felt.',
+      p2: 'Forvandling er obligatorisk, og brikken velges fritt, ikke nødvendigvis en dronning. Valget er tatt når den nye brikken berører feltet.',
+      p3: 'Et tårn på hodet er et tårn. Mangler brikken du vil ha, stopper du klokkene og ber dommeren om den.',
+      p4: 'En passant er bare mulig i trekket rett etter bondens dobbeltsteg.',
+    },
+    notation: {
+      titre: 'Notere partiet',
+      p1: 'Man noterer trekk for trekk, leselig og i algebraisk notasjon, sine egne og motstanderens. Det er forbudt å skrive ned trekket før det spilles, unntatt for å kreve remis.',
+      p2: 'Under fem minutter og uten minst tretti sekunders tillegg kan du slutte å notere. Skjemaet fylles ut etter tidskontrollen.',
+      p3: 'Ingen plikt til å notere.',
+      p4: 'Noteringsskjemaet tilhører arrangøren. Til slutt skriver begge spillerne resultatet på det og signerer.',
+    },
+    telephone: {
+      titre: 'Telefoner, forlate salen, oppførsel',
+      p1: 'Telefoner og alt som kan kommunisere: forbudt i spilleområdet. Reglementet kan tillate et avslått apparat i en veske, utenfor rekkevidde.',
+      p2: 'En telefon som ringer eller brukes: tapt parti, med mindre reglementet har en mildere straff. Motstanderen vinner, eller remis hvis matt ikke er mulig.',
+      p3: 'Den som er i trekket, forlater ikke spilleområdet. Ingen forlater det uten dommerens tillatelse.',
+      p4: 'Ingen notater, ingen analyse i salen, ingen råd fra andre, ingenting som forstyrrer motstanderen. Å ikke følge dommeren er i seg selv en forseelse.',
+    },
+    resultat: {
+      titre: 'Forsinkelse, oppgivelse, resultat',
+      p1: 'Forsinkelse: toleransen står i turneringsreglementet, som standard null hos FIDE, ofte tretti minutter eller en time i franske reglementer. Deretter tap, med mindre dommeren bestemmer noe annet.',
+      p2: 'Matt avslutter partiet i samme øyeblikk, hvis trekket er lovlig: et flagg som faller etterpå endrer ingenting.',
+      p3: 'Man gir opp ved å si det. Å legge ned kongen eller rekke fram hånden er ikke et resultat: man sier det, og så skriver man det.',
+      p4: 'Dommerens straffer, fra mildest til strengest: advarsel, ekstra tid til motstanderen, tidsfratrekk, tapt parti, utestengning fra turneringen.',
+    },
   },
 
   paliers: {

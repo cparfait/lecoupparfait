@@ -3275,8 +3275,78 @@ export const hu: Traduction = {
 
   arbitrage: {
     title: 'Versenybírói segédlet',
+    intro:
+      'Versenyeken előforduló helyzetek, és amit a FIDE sakkszabályainak 2023-as kiadása mond róluk. A versenykiírás pontosíthat egyes pontokat: az az elsődleges. Kétség esetén állítsd meg az órát, és hívd a bírót.',
+    sections: 'Szakaszok',
+    disclaimer:
+      'Összefoglaló, nem a hivatalos szöveg: a FIDE hatályos sakkszabályai az irányadók, és minden verseny hozzáteheti a saját előírásait.',
+    paceSlow: 'Hosszú',
     paceRapid: 'Rapid',
     paceBlitz: 'Villám',
+    'touche-joue': {
+      titre: 'Fogott báb lép',
+      p1: 'A szándékosan megérintett saját bábbal lépni kell, az ellenfélét ütni kell, ha ezt szabályos lépés lehetővé teszi.',
+      p2: 'Ha igazítani akarsz egy bábot, érintés előtt mondd: „igazítok”, és csak akkor, ha te jössz.',
+      p3: 'A lépés megtörtént, ha a bábot elengedted a mezőjén, és befejezett, ha megnyomtad az órát. A kettő között nincs visszaút.',
+      p4: 'Sáncoláskor előbb a királyt érinted, vagy a királyt és a bástyát együtt. Ha a bástyát fogtad meg előbb, azzal ebben a lépésben már nem sáncolhatsz: lépned kell vele.',
+      p5: 'Egy kézzel lépsz, és ugyanazzal a kézzel nyomod meg az órát.',
+    },
+    'coup-illegal': {
+      titre: 'Szabálytalan lépés',
+      p1: 'Sakkban hagyott király, vonaláról letért báb, tiltott sáncolás, elfelejtett átváltozás: vissza a lépés előtti állásba, és a megérintett bábra a „fogott báb lép” érvényes.',
+      p2: 'Első befejezett szabálytalan lépés: két perc az ellenfélnek. Ugyanannak a játékosnak a másodiknál: vesztett játszma, vagy döntetlen, ha az ellenfél nem tud mattot adni.',
+      p3: 'Amint észreveszik, akár több lépéssel később is: vissza az előtte lévő állásba.',
+      p4: 'Csak addig, amíg az ellenfél nem tette meg a következő lépését. Utána a szabálytalan lépés marad, és a játszma folytatódik.',
+      p5: 'A királyt soha nem ütjük: a király leütése szabálytalan lépés, nem győzelem.',
+      p6: 'Két kézzel játszani vagy lépés nélkül megnyomni az órát szabálytalan lépésnek számít.',
+    },
+    pendule: {
+      titre: 'Óra és zászló',
+      p1: 'Leesett a zászló, elveszett a játszma, kivéve, ha az ellenfél semmilyen szabályos lépéssorral nem tud mattot adni: döntetlen.',
+      p2: 'A bíró megállapítja a zászlóesést, és bejelenti.',
+      p3: 'Ha nincs bíró minden táblánál, a játékosnak kell igényelnie; a bíró nem szól.',
+      p4: 'Mindkét zászló leesett, és nem tudni, melyik előbb: döntetlen az utolsó szakaszban, rapidban és villámban mindig.',
+      p5: 'Az órát nem nyomjuk meg lépés előtt, nem tartjuk rajta az ujjunkat, nem emeljük fel és nem ütjük meg.',
+      p6: 'A bíró hívásához mindkét órát megállítjuk. Más ok nem engedi.',
+    },
+    nulle: {
+      titre: 'Döntetlen: ajánlani, igényelni, megállapítani',
+      p1: 'Döntetlent a saját lépésed után, az óra megnyomása előtt ajánlasz. Az ellenfél szóval fogadja el, lépéssel utasítja el. Az állandó ajánlgatás zavaró, és büntetik.',
+      p2: 'Háromszori ismétlés: ugyanaz az állás, ugyanaz a fél lép, ugyanazok a sáncolási és en passant jogok, háromszor, nem feltétlenül egymás után.',
+      p3: 'Ötven lépés: mindkét oldalon ötven, ütés és gyaloglépés nélkül.',
+      p4: 'Igényléshez a soron lévő játékos leírja az állást létrehozó lépést, nem lépi meg, megállítja az órákat, és hívja a bírót. Helyes: döntetlen. Téves: két perc az ellenfélnek, és a leírt lépést meg kell lépni.',
+      p5: 'Igény nélkül a bíró az ötödik ismétlésnél vagy hetvenöt ütés és gyaloglépés nélküli lépés után döntetlent hirdet.',
+      p6: 'Holt állás: már senki nem adhat mattot (egyedül a király, király és futó, király és huszár). Azonnal döntetlen, akkor is, ha utána leesik egy zászló.',
+      p7: 'Itt, online: a háromszori ismétlés és az ötvenlépéses szabály magától érvényesül. Zászlóesésnél a 6.9. cikk kivétele él: döntetlen, ha az ellenfél már nem adhatott mattot.',
+    },
+    'coups-speciaux': {
+      titre: 'Sáncolás, átváltozás, en passant',
+      p1: 'Nincs sáncolás, ha a király vagy a bástya már lépett, ha a király sakkban áll, támadott mezőn halad át vagy oda érkezik. A bástya viszont állhat támadásban, és áthaladhat támadott mezőn.',
+      p2: 'Az átváltozás kötelező, a báb szabadon választható, nem csak vezér lehet. A választás akkor végleges, amikor az új báb a mezőhöz ér.',
+      p3: 'A fejjel lefelé álló bástya bástya. Ha hiányzik a kívánt báb, megállítod az órákat, és kéred a bírótól.',
+      p4: 'En passant ütni csak közvetlenül a gyalog kettős lépése után lehet.',
+    },
+    notation: {
+      titre: 'A játszma írása',
+      p1: 'Lépésről lépésre, olvashatóan, algebrai jelöléssel írod a sajátodat és az ellenfélét. Előre leírni a lépést tilos, kivéve döntetlen igénylésekor.',
+      p2: 'Öt perc alatt, legalább harminc másodperces többletidő nélkül abbahagyhatod az írást. Az időellenőrzés után pótolod.',
+      p3: 'Írni nem kötelező.',
+      p4: 'A játszmalap a szervezőé. A végén mindkét játékos ráírja az eredményt, és aláírja.',
+    },
+    telephone: {
+      titre: 'Telefon, távozás, viselkedés',
+      p1: 'Telefon és minden kommunikáló eszköz tilos a játéktérben. A kiírás engedhet kikapcsolt eszközt, táskában, elérhetetlen helyen.',
+      p2: 'Megszólaló vagy kézbe vett telefon: vesztett játszma, ha a kiírás nem enyhébb. Az ellenfél nyer, vagy döntetlen, ha nem adhat mattot.',
+      p3: 'Aki lépésre következik, nem hagyja el a játékteret. A bíró engedélye nélkül senki sem hagyja el.',
+      p4: 'Se jegyzet, se elemzés a teremben, se tanács mástól, se bármi, ami zavarja az ellenfelet. A bírónak nem engedelmeskedni már maga is vétség.',
+    },
+    resultat: {
+      titre: 'Késés, feladás, eredmény',
+      p1: 'Késés: a türelmi idő a versenykiírás szerinti, a FIDE-nél alapból nulla, a francia kiírásokban gyakran harminc perc vagy egy óra. Azon túl vesztes játszma, ha a bíró másként nem dönt.',
+      p2: 'A matt a lépés pillanatában lezárja a játszmát, ha szabályos: az utána leeső zászló nem számít.',
+      p3: 'Feladni szóval kell. A király eldöntése vagy a kéznyújtás nem eredmény: bejelented, majd leírod.',
+      p4: 'A bíró büntetései az enyhétől a súlyosig: figyelmeztetés, többletidő az ellenfélnek, időlevonás, vesztett játszma, kizárás a versenyből.',
+    },
   },
 
   paliers: {

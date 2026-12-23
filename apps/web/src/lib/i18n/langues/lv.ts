@@ -3160,8 +3160,78 @@ export const lv: Traduction = {
 
   arbitrage: {
     title: 'Tiesneša atgādne',
+    intro:
+      'Situācijas, kas gadās turnīros, un ko par tām saka FIDE Šaha noteikumi, 2023. gada izdevums. Turnīra nolikums var precizēt atsevišķus punktus, un tas ir noteicošais. Ja rodas šaubas, apturi pulksteņus un sauc tiesnesi.',
+    sections: 'Sadaļas',
+    disclaimer:
+      'Kopsavilkums, nevis oficiālais teksts: spēkā ir FIDE Šaha noteikumi pašreizējā redakcijā, un katras sacensības var pievienot savus nosacījumus.',
+    paceSlow: 'Klasiskais',
     paceRapid: 'Ātrais šahs',
     paceBlitz: 'Zibensšahs',
+    'touche-joue': {
+      titre: 'Pieskāries — ej',
+      p1: 'Ar tīši aiztiktu savu figūru jāizdara gājiens, bet pretinieka figūra jāsit, ja to ļauj atļauts gājiens.',
+      p2: 'Lai figūru pielabotu, pirms pieskaršanās saka „laboju”, un tikai savā gājiena kārtā.',
+      p3: 'Gājiens ir izdarīts, kad figūra palaista uz lauciņa, un pabeigts, kad nospiests pulkstenis. Starp šiem brīžiem atpakaļceļa nav.',
+      p4: 'Rokādē vispirms pieskaras karalim vai karalim un tornim reizē. Ja vispirms aiztiec torni, ar to šajā gājienā vairs nevar izdarīt rokādi: jāiet ar to.',
+      p5: 'Gājienu izdara ar vienu roku, un ar to pašu roku nospiež pulksteni.',
+    },
+    'coup-illegal': {
+      titre: 'Neatļauts gājiens',
+      p1: 'Karalis atstāts šahā, figūra ārpus savas līnijas, neatļauta rokāde, aizmirsta bandinieka pārvēršana: atgriežas pozīcijā pirms gājiena, un aiztiktajam piemēro noteikumu „pieskāries — ej”.',
+      p2: 'Pirmais pabeigtais neatļautais gājiens: divas minūtes pretiniekam. Otrais tam pašam spēlētājam: zaudējums vai neizšķirts, ja pretinieks nevar pieteikt matu.',
+      p3: 'Tiklīdz to pamana, pat pēc vairākiem gājieniem: atgriežas pozīcijā pirms tā.',
+      p4: 'Tikai kamēr pretinieks nav izdarījis nākamo gājienu. Pēc tam neatļautais gājiens paliek spēkā un partija turpinās.',
+      p5: 'Karali nekad nesit: karaļa sišana ir neatļauts gājiens, nevis uzvara.',
+      p6: 'Spēlēšanu ar abām rokām vai pulksteņa nospiešanu bez gājiena soda kā neatļautu gājienu.',
+    },
+    pendule: {
+      titre: 'Pulkstenis un karodziņš',
+      p1: 'Karodziņš nokritis, partija zaudēta, ja vien pretinieks var pieteikt matu ar kādu atļautu gājienu virkni; citādi neizšķirts.',
+      p2: 'Tiesnesis konstatē karodziņa krišanu un to paziņo.',
+      p3: 'Ja pie katra galdiņa nav tiesneša, par krišanu paziņo spēlētājs; tiesnesis uz to nenorāda.',
+      p4: 'Nokrituši abi, un nav zināms, kurš pirmais: neizšķirts pēdējā posmā, bet ātrajā šahā un zibenī vienmēr.',
+      p5: 'Pulksteni nespiež pirms gājiena, netur uz tā pirkstu, neceļ un nesit pa to.',
+      p6: 'Lai pasauktu tiesnesi, aptur abus pulksteņus. Neviens cits iemesls to neļauj.',
+    },
+    nulle: {
+      titre: 'Neizšķirts: piedāvāt, pieprasīt, konstatēt',
+      p1: 'Neizšķirtu piedāvā pēc sava gājiena un pirms pulksteņa nospiešanas. Pretinieks piekrīt vārdiski, atsakās ar gājienu. Nemitīgi piedāvājumi traucē, un par tiem soda.',
+      p2: 'Trīskārša atkārtošanās: tā pati pozīcija, tā pati gājiena kārta, tās pašas rokādes un sišanas garāmejot tiesības, trīs reizes, ne obligāti pēc kārtas.',
+      p3: 'Piecdesmit gājieni: piecdesmit katrai pusei bez sišanas un bandinieka gājiena.',
+      p4: 'Lai pieprasītu, spēlētājs, kura gājiens, pieraksta gājienu, kas rada pozīciju, to neizdara, aptur pulksteņus un sauc tiesnesi. Pareizi: neizšķirts. Nepareizi: divas minūtes pretiniekam, un pierakstītais gājiens jāizdara.',
+      p5: 'Bez pieprasījuma tiesnesis pasludina neizšķirtu piektajā atkārtojumā vai pēc 75 gājieniem bez sišanas un bandinieka gājiena.',
+      p6: 'Mirusi pozīcija: matu vairs nevar pieteikt neviens (karalis viens, karalis un laidnis, karalis un zirgs). Partija uzreiz ir neizšķirta, pat ja pēc tam nokrīt karodziņš.',
+      p7: 'Šeit, tiešsaistē: trīskāršo atkārtošanos un piecdesmit gājienu noteikumu piemēro automātiski, bez pieprasījuma. Karodziņam krītot, spēkā ir 6.9. panta atruna: neizšķirts, ja pretinieks vairs nevarēja pieteikt matu.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokāde, pārvēršana, sišana garāmejot',
+      p1: 'Rokādes nav, ja karalis vai tornis jau ir gājis, ja karalis ir šahā, šķērso uzbruktu lauciņu vai nonāk uz tā. Savukārt tornis drīkst būt uzbrukts vai šķērsot uzbruktu lauciņu.',
+      p2: 'Pārvēršana ir obligāta, figūra pēc izvēles, ne obligāti dāma. Izvēle izdarīta, tiklīdz jaunā figūra pieskaras lauciņam.',
+      p3: 'Apgriezts tornis ir tornis. Ja vajadzīgās figūras nav, apturi pulksteņus un palūdz to tiesnesim.',
+      p4: 'Sist garāmejot var tikai gājienā tūlīt pēc bandinieka dubultsoļa.',
+    },
+    notation: {
+      titre: 'Partijas pierakstīšana',
+      p1: 'Pieraksta gājienu pēc gājiena, salasāmi, algebriskajā notācijā, savus un pretinieka. Aizliegts pierakstīt gājienu pirms izdarīšanas, izņemot neizšķirta pieprasīšanai.',
+      p2: 'Mazāk par piecām minūtēm un bez vismaz trīsdesmit sekunžu piemaksas drīksti pierakstu pārtraukt. Veidlapu papildina pēc laika kontroles.',
+      p3: 'Pierakstīt nav obligāti.',
+      p4: 'Veidlapa pieder rīkotājam. Beigās abi spēlētāji uzraksta rezultātu un parakstās.',
+    },
+    telephone: {
+      titre: 'Telefoni, iziešana, uzvedība',
+      p1: 'Telefoni un visas saziņas ierīces: spēles zonā aizliegtas. Nolikums var atļaut izslēgtu ierīci somā, nepieejamā vietā.',
+      p2: 'Telefons, kas zvana vai tiek lietots: zaudējums, ja nolikums neparedz vieglāku sodu. Uzvar pretinieks, vai neizšķirts, ja viņš nevar pieteikt matu.',
+      p3: 'Spēlētājs, kura gājiens, neatstāj spēles zonu. Neviens to neatstāj bez tiesneša atļaujas.',
+      p4: 'Nekādu piezīmju, analīzes zālē, citu padomu, nekā, kas traucē pretinieku. Nepaklausība tiesnesim jau pati ir pārkāpums.',
+    },
+    resultat: {
+      titre: 'Kavēšanās, padošanās, rezultāts',
+      p1: 'Kavēšanās: pieļaujamo laiku nosaka turnīra nolikums, FIDE pēc noklusējuma nulle, Francijas nolikumos bieži trīsdesmit minūtes vai stunda. Pēc tam zaudējums, ja tiesnesis nelemj citādi.',
+      p2: 'Mats beidz partiju tajā pašā mirklī, ja gājiens ir atļauts: vēlāk nokritis karodziņš neko nemaina.',
+      p3: 'Padodas ar vārdiem. Nolikt karali vai sniegt roku nav rezultāts: to paziņo un tad pieraksta.',
+      p4: 'Tiesneša sodi, sākot no vieglākā: brīdinājums, laiks pretiniekam, laika atņemšana, zaudējums, izslēgšana no turnīra.',
+    },
   },
 
   paliers: {

@@ -3175,8 +3175,78 @@ export const is: Traduction = {
 
   arbitrage: {
     title: 'Minnisblað skákstjóra',
+    intro:
+      'Aðstæður sem koma upp á mótum og það sem skáklög FIDE, útgáfa 2023, segja um þær. Mótsreglur geta skýrt einstök atriði: þær ganga fyrir. Ef vafi leikur á, stöðvaðu klukkurnar og kallaðu á skákdómarann.',
+    sections: 'Kaflar',
+    disclaimer:
+      'Samantekt, ekki opinberi textinn: gildandi skáklög FIDE ráða, og hvert mót getur bætt við eigin ákvæðum.',
+    paceSlow: 'Löng',
     paceRapid: 'Atskák',
     paceBlitz: 'Hraðskák',
+    'touche-joue': {
+      titre: 'Snertur maður',
+      p1: 'Manni sem snertur er viljandi verður að leika ef hann er þinn og drepa hann ef hann er andstæðingsins, svo framarlega sem löglegur leikur leyfir það.',
+      p2: 'Til að laga mann á reitnum segirðu „laga“ áður en þú snertir hann, og aðeins þegar þú átt leik.',
+      p3: 'Leik er leikið þegar manninum er sleppt á reitnum og honum lokið þegar ýtt er á klukkuna. Þar á milli verður ekki aftur snúið.',
+      p4: 'Við hrókun snertirðu kónginn fyrst, eða kóng og hrók samtímis. Ef þú snertir hrókinn fyrst geturðu ekki hrókað með honum í þeim leik: þú verður að leika honum.',
+      p5: 'Leikið er með annarri hendi og sama hönd ýtir á klukkuna.',
+    },
+    'coup-illegal': {
+      titre: 'Ólöglegur leikur',
+      p1: 'Kóngur skilinn eftir í skák, maður utan línu sinnar, óleyfileg hrókun, gleymd uppvakning: farið er aftur í stöðuna á undan og reglan um snertan mann gildir.',
+      p2: 'Fyrsti ólöglegi leikurinn sem er lokið: tvær mínútur til andstæðingsins. Annar hjá sama skákmanni: tapað, eða jafntefli ef andstæðingurinn getur ekki mátað.',
+      p3: 'Um leið og það sést, jafnvel nokkrum leikjum síðar: farið er aftur í stöðuna á undan honum.',
+      p4: 'Aðeins á meðan andstæðingurinn hefur ekki leikið næsta leik. Eftir það stendur ólöglegi leikurinn og skákin heldur áfram.',
+      p5: 'Kóngurinn er aldrei drepinn: að drepa hann er ólöglegur leikur, ekki sigur.',
+      p6: 'Að tefla með báðum höndum eða ýta á klukkuna án þess að leika er refsivert eins og ólöglegur leikur.',
+    },
+    pendule: {
+      titre: 'Klukka og fall',
+      p1: 'Fallin á tíma, skákin töpuð, nema andstæðingurinn geti ekki mátað með neinni röð löglegra leikja: jafntefli.',
+      p2: 'Dómarinn staðfestir fallið og tilkynnir það.',
+      p3: 'Ef ekki er dómari við hvert borð þarf skákmaðurinn að gera kröfu; dómarinn bendir ekki á það.',
+      p4: 'Báðir fallnir og ekki vitað hvor var á undan: jafntefli í síðasta tímabili, og alltaf í atskák og hraðskák.',
+      p5: 'Ekki er ýtt á klukkuna fyrir leik, fingri ekki haldið á henni, henni ekki lyft og ekki slegið í hana.',
+      p6: 'Til að kalla á dómarann eru báðar klukkur stöðvaðar. Engin önnur ástæða leyfir það.',
+    },
+    nulle: {
+      titre: 'Jafntefli: bjóða, krefjast, staðfesta',
+      p1: 'Jafntefli er boðið eftir eigin leik og áður en ýtt er á klukkuna. Andstæðingurinn þiggur með orðum, hafnar með leik. Síendurtekin boð trufla og eru refsiverð.',
+      p2: 'Þreföld endurtekning: sama staða, sami á leik, sami réttur til hrókunar og framhjáhlaups, þrisvar, ekki endilega í röð.',
+      p3: 'Fimmtíu leikir: fimmtíu hjá hvorum án dráps og án peðsleiks.',
+      p4: 'Til að krefjast skrifar sá sem á leik niður leikinn sem gefur stöðuna, leikur honum ekki, stöðvar klukkurnar og kallar á dómarann. Rétt: jafntefli. Rangt: tvær mínútur til andstæðingsins og leiknum sem var skrifaður verður að leika.',
+      p5: 'Án kröfu lýsir dómarinn yfir jafntefli við fimmtu endurtekningu eða eftir 75 leiki án dráps og peðsleiks.',
+      p6: 'Dauð staða: enginn getur lengur mátað (kóngur einn, kóngur og biskup, kóngur og riddari). Jafntefli strax, jafnvel þótt einhver falli á tíma síðar.',
+      p7: 'Hér á netinu: þreföld endurtekning og fimmtíu leikja reglan gilda sjálfkrafa, án kröfu. Við fall á tíma gildir fyrirvari greinar 6.9: jafntefli ef andstæðingurinn gat ekki lengur mátað.',
+    },
+    'coups-speciaux': {
+      titre: 'Hrókun, uppvakning, framhjáhlaup',
+      p1: 'Engin hrókun ef kóngur eða hrókur hefur þegar hreyft sig, ef kóngurinn er í skák, fer yfir reit sem ráðist er á eða lendir á honum. Hrókurinn má hins vegar vera í uppnámi eða fara yfir slíkan reit.',
+      p2: 'Uppvakning er skylda og maðurinn frjáls, ekki endilega drottning. Valið er gert þegar nýi maðurinn snertir reitinn.',
+      p3: 'Hrókur á hvolfi er hrókur. Ef manninn sem þú vilt vantar stöðvarðu klukkurnar og biður dómarann um hann.',
+      p4: 'Framhjáhlaup er aðeins mögulegt í leiknum strax eftir tvöfalt skref peðsins.',
+    },
+    notation: {
+      titre: 'Að skrá skákina',
+      p1: 'Skráð er leik fyrir leik, læsilega, með algebruritun, eigin leiki og andstæðingsins. Bannað er að skrá leikinn áður en honum er leikið, nema til að krefjast jafnteflis.',
+      p2: 'Undir fimm mínútum og án að minnsta kosti þrjátíu sekúndna viðbótar máttu hætta að skrá. Blaðið er fyllt út eftir tímamörkin.',
+      p3: 'Engin skylda að skrá.',
+      p4: 'Skorblaðið er eign mótshaldara. Í lokin skrifa báðir úrslitin og undirrita.',
+    },
+    telephone: {
+      titre: 'Símar, útganga, framkoma',
+      p1: 'Símar og öll samskiptatæki: bönnuð á skáksvæðinu. Mótsreglur geta leyft slökkt tæki í tösku, utan seilingar.',
+      p2: 'Sími sem hringir eða er handleikinn: tapað, nema reglur kveði á um vægari refsingu. Andstæðingurinn vinnur, eða jafntefli ef hann getur ekki mátað.',
+      p3: 'Sá sem á leik yfirgefur ekki skáksvæðið. Enginn yfirgefur það án leyfis dómarans.',
+      p4: 'Engar glósur, engin greining í salnum, engin ráð frá öðrum, ekkert sem truflar andstæðinginn. Að hlýða ekki dómaranum er brot út af fyrir sig.',
+    },
+    resultat: {
+      titre: 'Seinkun, uppgjöf, úrslit',
+      p1: 'Seinkun: svigrúmið er það sem mótsreglur segja, sjálfgefið núll hjá FIDE, oft þrjátíu mínútur eða klukkustund í frönskum reglum. Eftir það tap, nema dómarinn ákveði annað.',
+      p2: 'Mát lýkur skákinni á því augnabliki, ef leikurinn er löglegur: fall á tíma eftir það breytir engu.',
+      p3: 'Maður gefst upp með því að segja það. Að leggja kónginn eða rétta fram höndina eru ekki úrslit: þau eru tilkynnt og síðan skrifuð.',
+      p4: 'Refsingar dómarans, frá vægustu: áminning, viðbótartími til andstæðings, tímafrádráttur, tap, brottvísun af móti.',
+    },
   },
 
   paliers: {

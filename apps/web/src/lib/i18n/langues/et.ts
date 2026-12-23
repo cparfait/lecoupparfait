@@ -3160,8 +3160,78 @@ export const et: Traduction = {
 
   arbitrage: {
     title: 'Kohtuniku meelespea',
+    intro:
+      'Turniiridel ette tulevad olukorrad ja see, mida ütlevad nende kohta FIDE malereeglid, 2023. aasta väljaanne. Turniiri juhend võib mõnd punkti täpsustada ja see on ülimuslik. Kahtluse korral peata kellad ja kutsu kohtunik.',
+    sections: 'Jaotised',
+    disclaimer:
+      'Kokkuvõte, mitte ametlik tekst: määravad on kehtivad FIDE malereeglid ja iga võistlus võib lisada oma sätteid.',
+    paceSlow: 'Aeglane',
     paceRapid: 'Kiirmale',
     paceBlitz: 'Välkmale',
+    'touche-joue': {
+      titre: 'Puudutatud nupp',
+      p1: 'Tahtlikult puudutatud oma nupuga tuleb käia ja vastase nupp tuleb lüüa, kui lubatud käik seda võimaldab.',
+      p2: 'Nupu sättimiseks öeldakse enne puudutamist „j’adoube“, ja ainult oma käigukorral.',
+      p3: 'Käik on tehtud, kui nupp on väljale lahti lastud, ja lõpetatud, kui kella on vajutatud. Vahepeal tagasiteed ei ole.',
+      p4: 'Vangerdamisel puudutatakse esmalt kuningat või kuningat ja vankrit korraga. Kui puudutad enne vankrit, ei saa sellega sel käigul enam vangerdada: sellega tuleb käia.',
+      p5: 'Käik tehakse ühe käega ja sama käega vajutatakse kella.',
+    },
+    'coup-illegal': {
+      titre: 'Reeglivastane käik',
+      p1: 'Kuningas jäetud tulle, nupp oma liinilt väljas, lubamatu vangerdus, unustatud etturi muutmine: naastakse käigueelsesse seisu ja puudutatud nupule kehtib puudutamise reegel.',
+      p2: 'Esimene lõpetatud reeglivastane käik: vastasele kaks minutit. Sama mängija teine: kaotus, või viik, kui vastane ei saa matti panna.',
+      p3: 'Niipea kui märgatakse, ka mitu käiku hiljem: naastakse sellele eelnenud seisu.',
+      p4: 'Ainult seni, kuni vastane pole teinud järgmist käiku. Pärast seda jääb reeglivastane käik kehtima ja partii jätkub.',
+      p5: 'Kuningat ei lööda kunagi: tema löömine on reeglivastane käik, mitte võit.',
+      p6: 'Kahe käega mängimist või kella vajutamist ilma käiguta karistatakse nagu reeglivastast käiku.',
+    },
+    pendule: {
+      titre: 'Kell ja lipp',
+      p1: 'Lipp kukkus, partii kaotatud, välja arvatud juhul, kui vastane ei saa matti panna ühegi lubatud käikude jadaga: viik.',
+      p2: 'Kohtunik teeb lipu kukkumise kindlaks ja teatab sellest.',
+      p3: 'Kui iga laua juures kohtunikku pole, peab kukkumise nõudma mängija; kohtunik sellele ei osuta.',
+      p4: 'Mõlemad lipud kukkunud ja pole teada, kumb enne: viik viimases perioodis, kiir- ja välkmales alati.',
+      p5: 'Kella ei vajutata enne käiku, sõrme ei hoita sellel, kella ei tõsteta ega lööda.',
+      p6: 'Kohtuniku kutsumiseks peatatakse mõlemad kellad. Ükski muu põhjus seda ei luba.',
+    },
+    nulle: {
+      titre: 'Viik: pakkuda, nõuda, tuvastada',
+      p1: 'Viiki pakutakse pärast oma käiku ja enne kella vajutamist. Vastane nõustub sõnaga, keeldub käiguga. Pidev pakkumine häirib ja selle eest karistatakse.',
+      p2: 'Kolmekordne kordus: sama seis, sama käigukord, samad vangerduse ja möödaminnes löömise õigused, kolm korda, mitte tingimata järjest.',
+      p3: 'Viiskümmend käiku: kummaltki viiskümmend ilma löömise ja etturikäiguta.',
+      p4: 'Nõudmiseks kirjutab käigul olija üles käigu, mis seisu tekitab, ei tee seda, peatab kellad ja kutsub kohtuniku. Õige: viik. Vale: vastasele kaks minutit ja kirjutatud käik tuleb teha.',
+      p5: 'Nõudmata kuulutab kohtunik viigi välja viiendal kordusel või pärast 75 käiku ilma löömise ja etturikäiguta.',
+      p6: 'Surnud seis: keegi ei saa enam matti panna (üksik kuningas, kuningas ja oda, kuningas ja ratsu). Partii on kohe viik, isegi kui hiljem lipp kukub.',
+      p7: 'Siin veebis: kolmekordne kordus ja viiekümne käigu reegel rakenduvad ise, ilma nõudmata. Lipu kukkumisel kehtib artikli 6.9 erand: viik, kui vastane ei saanud enam matti panna.',
+    },
+    'coups-speciaux': {
+      titre: 'Vangerdus, etturi muutumine, möödaminnes löömine',
+      p1: 'Vangerdada ei saa, kui kuningas või vanker on juba käinud, kui kuningas on tules, läbib rünnatud välja või jõuab sellele. Vanker aga võib olla rünnatud või läbida rünnatud välja.',
+      p2: 'Etturi muutmine on kohustuslik ja nupp vabalt valitav, mitte tingimata lipp. Valik on tehtud, kui uus nupp välja puudutab.',
+      p3: 'Tagurpidi vanker on vanker. Kui soovitud nupp puudub, peata kellad ja küsi seda kohtunikult.',
+      p4: 'Möödaminnes saab lüüa ainult käigul vahetult pärast etturi topeltsammu.',
+    },
+    notation: {
+      titre: 'Partii kirjutamine',
+      p1: 'Kirjutatakse käik käigu järel, loetavalt ja algebralises notatsioonis, enda ja vastase omad. Käiku ei tohi enne tegemist üles kirjutada, välja arvatud viigi nõudmiseks.',
+      p2: 'Alla viie minuti ja ilma vähemalt kolmekümnesekundilise lisata võid kirjutamise lõpetada. Leht täiendatakse pärast ajakontrolli.',
+      p3: 'Kirjutamine ei ole kohustuslik.',
+      p4: 'Partiileht kuulub korraldajale. Lõpus kirjutavad mõlemad mängijad tulemuse ja annavad allkirja.',
+    },
+    telephone: {
+      titre: 'Telefonid, lahkumine, käitumine',
+      p1: 'Telefonid ja kõik sidevahendid: mängualal keelatud. Juhend võib lubada väljalülitatud seadet kotis, käeulatusest eemal.',
+      p2: 'Telefon, mis heliseb või mida käsitsetakse: kaotus, kui juhend ei näe ette leebemat karistust. Vastane võidab, või viik, kui matt pole võimalik.',
+      p3: 'Käigul olija ei lahku mängualalt. Keegi ei lahku sealt kohtuniku loata.',
+      p4: 'Ei märkmeid, ei analüüsi saalis, ei kõrvaliste nõu, ei midagi vastast häirivat. Kohtuniku eiramine on juba iseenesest rikkumine.',
+    },
+    resultat: {
+      titre: 'Hilinemine, alistumine, tulemus',
+      p1: 'Hilinemine: lubatud aeg on turniiri juhendis, FIDE-l vaikimisi null, Prantsuse juhendites sageli kolmkümmend minutit või tund. Edasi kaotus, kui kohtunik ei otsusta teisiti.',
+      p2: 'Matt lõpetab partii samal hetkel, kui käik on lubatud: hiljem kukkunud lipp ei muuda midagi.',
+      p3: 'Alistutakse sõnaga. Kuninga pikali panek või käe ulatamine ei ole tulemus: see öeldakse ja siis kirjutatakse.',
+      p4: 'Kohtuniku karistused leebemast alates: hoiatus, lisaaeg vastasele, aja vähendamine, kaotus, turniirilt eemaldamine.',
+    },
   },
 
   paliers: {

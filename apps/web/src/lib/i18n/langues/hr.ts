@@ -3158,8 +3158,78 @@ export const hr: Traduction = {
 
   arbitrage: {
     title: 'Sudački podsjetnik',
+    intro:
+      'Situacije s turnira i što o njima kažu Pravila šaha FIDE, izdanje 2023. Pravilnik turnira može precizirati pojedine točke: on ima prednost. U nedoumici zaustavi satove i pozovi suca.',
+    sections: 'Odjeljci',
+    disclaimer:
+      'Sažetak, a ne službeni tekst: vrijede Pravila šaha FIDE u važećoj verziji, a svako natjecanje može dodati svoje odredbe.',
+    paceSlow: 'Klasično',
     paceRapid: 'Ubrzani',
     paceBlitz: 'Brzopotezni',
+    'touche-joue': {
+      titre: 'Dotaknuto — igrano',
+      p1: 'Namjerno dotaknutom svojom figurom mora se vući, a protivnička se mora uzeti, ako to dopušta pravilan potez.',
+      p2: 'Da popraviš figuru, kažeš „popravljam” prije nego što je dotakneš, i samo kad si na potezu.',
+      p3: 'Potez je odigran kad je figura puštena na polje, a završen kad je pritisnut sat. Između toga nema povratka.',
+      p4: 'Za rokadu se prvo dotiče kralj, ili kralj i top istodobno. Ako prvo dotakneš topa, tim potezom s njim više nema rokade: moraš njime vući.',
+      p5: 'Potez se vuče jednom rukom, i tom istom rukom pritišće se sat.',
+    },
+    'coup-illegal': {
+      titre: 'Nepravilan potez',
+      p1: 'Kralj ostavljen u šahu, figura izvan svoje linije, nedopuštena rokada, zaboravljena promocija: vraća se pozicija prije poteza, a za dotaknuto vrijedi „dotaknuto — igrano”.',
+      p2: 'Prvi završeni nepravilan potez: dvije minute protivniku. Drugi istog igrača: poraz, ili remi ako protivnik ne može matirati.',
+      p3: 'Čim se primijeti, i nekoliko poteza kasnije: vraća se pozicija prije njega.',
+      p4: 'Samo dok protivnik nije odigrao sljedeći potez. Poslije nepravilan potez ostaje i partija se nastavlja.',
+      p5: 'Kralj se nikad ne uzima: uzeti kralja nepravilan je potez, a ne pobjeda.',
+      p6: 'Igranje objema rukama ili pritisak na sat bez poteza kažnjava se kao nepravilan potez.',
+    },
+    pendule: {
+      titre: 'Sat i zastavica',
+      p1: 'Zastavica je pala, partija je izgubljena, osim ako protivnik ne može matirati nikakvim nizom pravilnih poteza: remi.',
+      p2: 'Sudac utvrđuje pad zastavice i objavljuje ga.',
+      p3: 'Ako nema suca kod svake ploče, pad prijavljuje igrač; sudac na njega ne upozorava.',
+      p4: 'Pale su obje i ne zna se koja prva: remi u zadnjem razdoblju, a u ubrzanom i brzopoteznom uvijek.',
+      p5: 'Sat se ne pritišće prije poteza, prst se ne drži na njemu, sat se ne podiže i ne udara.',
+      p6: 'Da pozoveš suca, zaustavljaš oba sata. Nijedan drugi razlog to ne dopušta.',
+    },
+    nulle: {
+      titre: 'Remi: ponuditi, tražiti, utvrditi',
+      p1: 'Remi se nudi poslije svojeg poteza, a prije pritiska na sat. Protivnik prihvaća riječju, odbija potezom. Stalno nuđenje smeta i kažnjava se.',
+      p2: 'Trostruko ponavljanje: ista pozicija, ista strana na potezu, ista prava na rokadu i en passant, triput, ne nužno zaredom.',
+      p3: 'Pedeset poteza: po pedeset sa svake strane bez uzimanja i bez poteza pješakom.',
+      p4: 'Da bi tražio remi, igrač na potezu zapiše potez koji daje poziciju, ne odigra ga, zaustavi satove i pozove suca. Točno: remi. Netočno: dvije minute protivniku, a zapisani potez mora se odigrati.',
+      p5: 'Bez zahtjeva sudac proglašava remi kod petog ponavljanja ili nakon 75 poteza bez uzimanja i poteza pješakom.',
+      p6: 'Mrtva pozicija: nitko više ne može matirati (sam kralj, kralj i lovac, kralj i skakač). Partija je odmah remi, čak i ako poslije padne zastavica.',
+      p7: 'Ovdje, online: trostruko ponavljanje i pravilo pedeset poteza primjenjuju se sami, bez zahtjeva. Kod pada zastavice vrijedi iznimka iz članka 6.9: remi ako protivnik više nije mogao matirati.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokada, promocija, en passant',
+      p1: 'Nema rokade ako su kralj ili top već vukli, ako je kralj u šahu, prelazi preko napadnutog polja ili staje na njega. Top, naprotiv, smije biti napadnut i prijeći preko napadnutog polja.',
+      p2: 'Promocija je obvezna, a figura po izboru, ne nužno dama. Izbor je gotov kad nova figura dotakne polje.',
+      p3: 'Naopako postavljen top je top. Ako nema figure koju želiš, zaustavljaš satove i tražiš je od suca.',
+      p4: 'En passant je moguć samo u potezu odmah nakon dvokoraka pješaka.',
+    },
+    notation: {
+      titre: 'Zapisivanje partije',
+      p1: 'Zapisuje se potez po potez, čitko, algebarskom notacijom, svoji i protivnikovi. Zabranjeno je zapisati potez prije nego što se odigra, osim kad se traži remi.',
+      p2: 'Ispod pet minuta i bez dodatka od barem trideset sekundi možeš prestati zapisivati. Nakon vremenske kontrole formular se dopunjuje.',
+      p3: 'Zapisivanje nije obvezno.',
+      p4: 'Formular pripada organizatoru. Na kraju oba igrača upisuju rezultat i potpisuju.',
+    },
+    telephone: {
+      titre: 'Telefoni, izlazak, ponašanje',
+      p1: 'Telefoni i svaki uređaj za komunikaciju: zabranjeni u prostoru za igru. Pravilnik može dopustiti isključen uređaj u torbi, izvan dohvata.',
+      p2: 'Telefon koji zvoni ili se koristi: poraz, osim ako pravilnik ne predviđa blažu kaznu. Pobjeđuje protivnik, ili remi ako ne može matirati.',
+      p3: 'Tko je na potezu ne napušta prostor za igru. Nitko ga ne napušta bez sučeva odobrenja.',
+      p4: 'Bez bilješki, bez analize u dvorani, bez savjeta trećih osoba, ništa što ometa protivnika. Neposluh prema sucu već je prekršaj.',
+    },
+    resultat: {
+      titre: 'Kašnjenje, predaja, rezultat',
+      p1: 'Kašnjenje: dopušteno vrijeme određuje pravilnik turnira, kod FIDE-a zadano nula, u francuskim pravilnicima često trideset minuta ili sat. Nakon toga poraz, osim ako sudac ne odluči drukčije.',
+      p2: 'Mat završava partiju u trenutku kad je odigran, ako je potez pravilan: zastavica koja padne poslije ne mijenja ništa.',
+      p3: 'Predaje se riječima. Položiti kralja ili pružiti ruku nije rezultat: objavi se, pa se zapiše.',
+      p4: 'Sučeve kazne od najblaže: opomena, vrijeme protivniku, oduzeto vrijeme, poraz, isključenje s turnira.',
+    },
   },
 
   paliers: {

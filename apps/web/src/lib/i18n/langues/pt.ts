@@ -3296,8 +3296,78 @@ export const pt: Traduction = {
 
   arbitrage: {
     title: 'Guia de arbitragem',
+    intro:
+      'As situações que aparecem em torneios e o que dizem delas as Leis do Xadrez da FIDE, edição 2023. O regulamento do torneio pode detalhar alguns pontos: ele prevalece. Na dúvida, pare os relógios e chame o árbitro.',
+    sections: 'Seções',
+    disclaimer:
+      'Um resumo, não o texto oficial: valem as Leis do Xadrez da FIDE na versão em vigor, e cada competição pode acrescentar suas próprias regras.',
+    paceSlow: 'Lenta',
     paceRapid: 'Rápida',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Peça tocada',
+      p1: 'Uma peça tocada de propósito deve ser movida se for sua e capturada se for do adversário, desde que um lance legal permita.',
+      p2: 'Para centralizar uma peça, diz-se “ajeito” antes de tocá-la, e só na sua vez.',
+      p3: 'O lance está feito quando a peça é solta na casa e completado quando o relógio é acionado. Entre os dois, não há volta.',
+      p4: 'Para rocar, toca-se primeiro o rei, ou rei e torre juntos. Se tocar primeiro a torre, não dá mais para rocar com ela nesse lance: é preciso movê-la.',
+      p5: 'O lance é feito com uma só mão, e é essa mão que aciona o relógio.',
+    },
+    'coup-illegal': {
+      titre: 'Lance ilegal',
+      p1: 'Rei deixado em xeque, peça fora da sua linha, roque não permitido, promoção esquecida: volta-se à posição anterior e vale a regra da peça tocada.',
+      p2: 'Primeiro lance ilegal completado: dois minutos a mais para o adversário. Segundo do mesmo jogador: partida perdida, ou empate se o adversário não puder dar mate.',
+      p3: 'Assim que for notado, mesmo vários lances depois: volta-se à posição anterior a ele.',
+      p4: 'Só se o adversário ainda não tiver feito o lance seguinte. Depois disso, o lance ilegal vale e a partida continua.',
+      p5: 'O rei nunca é capturado: capturá-lo é um lance ilegal, não uma vitória.',
+      p6: 'Jogar com as duas mãos ou acionar o relógio sem ter jogado é punido como lance ilegal.',
+    },
+    pendule: {
+      titre: 'Relógio e queda de seta',
+      p1: 'Seta caída, partida perdida, a menos que o adversário não possa dar mate por nenhuma sequência de lances legais: empate.',
+      p2: 'O árbitro constata a queda da seta e a anuncia.',
+      p3: 'Sem um árbitro em cada tabuleiro, cabe ao jogador reclamar a queda; o árbitro não a aponta.',
+      p4: 'As duas setas caídas sem saber qual primeiro: empate no último período, e sempre no rápido ou blitz.',
+      p5: 'Não se aciona o relógio antes de jogar, não se deixa o dedo nele, não se levanta nem se bate nele.',
+      p6: 'Para chamar o árbitro, param-se os dois relógios. Nenhum outro motivo permite pará-los.',
+    },
+    nulle: {
+      titre: 'O empate: propor, reclamar, constatar',
+      p1: 'Propõe-se empate depois de jogar e antes de acionar o relógio. O adversário aceita falando, recusa jogando. Propor sem parar atrapalha, e é punido.',
+      p2: 'Tripla repetição: a mesma posição, com o mesmo lado a jogar e os mesmos direitos de roque e en passant, três vezes, não necessariamente seguidas.',
+      p3: 'Cinquenta lances: cinquenta de cada lado sem captura nem lance de peão.',
+      p4: 'Para reclamar, quem tem a vez anota o lance que produz a posição, não o joga, para os relógios e chama o árbitro. Certa: empate. Errada: dois minutos ao adversário, e o lance anotado deve ser jogado.',
+      p5: 'Sem reclamação, o árbitro declara empate na quinta repetição ou no septuagésimo quinto lance sem captura nem lance de peão.',
+      p6: 'Posição morta: ninguém mais pode dar mate (rei só, rei e bispo, rei e cavalo). A partida empata na hora, mesmo que uma seta caia depois.',
+      p7: 'Aqui, on-line: a tripla repetição e os cinquenta lances são aplicados sozinhos, sem reclamação. Na queda da seta vale a ressalva do artigo 6.9: empate se o adversário não podia mais dar mate.',
+    },
+    'coups-speciaux': {
+      titre: 'Roque, promoção, en passant',
+      p1: 'Não há roque se o rei ou a torre já se moveram, se o rei está em xeque, ou se passa por uma casa atacada ou termina nela. A torre, porém, pode estar atacada ou passar por uma casa atacada.',
+      p2: 'A promoção é obrigatória e a peça é à escolha, não necessariamente uma dama. A escolha está feita quando a nova peça toca a casa.',
+      p3: 'Uma torre de cabeça para baixo é uma torre. Se faltar a peça que você quer, pare os relógios e peça ao árbitro.',
+      p4: 'O en passant só é possível no lance logo após o avanço duplo do peão.',
+    },
+    notation: {
+      titre: 'Anotar a partida',
+      p1: 'Anota-se lance a lance, de forma legível e em notação algébrica, o seu e o do adversário. É proibido anotar o seu lance antes de jogá-lo, exceto para reclamar empate.',
+      p2: 'Com menos de cinco minutos e sem acréscimo de pelo menos trinta segundos, você pode parar de anotar. A planilha é completada depois do controle.',
+      p3: 'Não há obrigação de anotar.',
+      p4: 'A planilha pertence à organização. No fim, os dois jogadores escrevem o resultado e assinam.',
+    },
+    telephone: {
+      titre: 'Telefones, saídas, conduta',
+      p1: 'Telefones e qualquer aparelho que se comunique: proibidos na área de jogo. O regulamento pode permitir um desligado, guardado na bolsa, fora de alcance.',
+      p2: 'Telefone que toca ou é manuseado: partida perdida, salvo punição menor prevista. O adversário vence, ou empate se não puder dar mate.',
+      p3: 'Quem tem a vez não sai da área de jogo. Ninguém sai dela sem autorização do árbitro.',
+      p4: 'Sem anotações, sem análise no salão, sem conselho de terceiros, nada que incomode o adversário. Desobedecer ao árbitro já é uma infração.',
+    },
+    resultat: {
+      titre: 'Atraso, desistência, resultado',
+      p1: 'Atraso: a tolerância é a do regulamento do torneio, zero por padrão na FIDE, muitas vezes trinta minutos ou uma hora nos regulamentos franceses. Depois disso, derrota por ausência, salvo decisão do árbitro.',
+      p2: 'O mate encerra a partida no instante em que é jogado, se o lance for legal: uma seta que cai depois não muda nada.',
+      p3: 'Desiste-se falando. Deitar o rei ou estender a mão não é um resultado: anuncia-se, depois se escreve.',
+      p4: 'As punições do árbitro, da mais leve à mais grave: advertência, tempo a mais para o adversário, tempo a menos, partida perdida, exclusão do torneio.',
+    },
   },
 
   paliers: {

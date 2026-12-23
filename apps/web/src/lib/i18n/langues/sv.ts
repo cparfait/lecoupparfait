@@ -3275,8 +3275,78 @@ export const sv: Traduction = {
 
   arbitrage: {
     title: 'Domarens minneslista',
+    intro:
+      'Situationer som uppstår i turneringar, och vad FIDE:s schackregler, 2023 års utgåva, säger om dem. Turneringens bestämmelser kan precisera vissa punkter och går före. Är du osäker, stoppa klockorna och kalla på domaren.',
+    sections: 'Avsnitt',
+    disclaimer:
+      'En sammanfattning, inte den officiella texten: FIDE:s gällande schackregler är det som räknas, och varje tävling kan lägga till egna bestämmelser.',
+    paceSlow: 'Lång',
     paceRapid: 'Snabbschack',
     paceBlitz: 'Blixt',
+    'touche-joue': {
+      titre: 'Rörd pjäs',
+      p1: 'En avsiktligt rörd pjäs måste flyttas om den är din och slås om den är motståndarens, förutsatt att ett regelenligt drag tillåter det.',
+      p2: 'För att rätta till en pjäs säger du ”j’adoube” innan du rör den, och bara när du är vid draget.',
+      p3: 'Draget är utfört när pjäsen släppts på sitt fält och fullbordat när klockan tryckts. Däremellan finns ingen återvändo.',
+      p4: 'Vid rockad rör du kungen först, eller kung och torn samtidigt. Rör du tornet först kan du inte rockera med det i det draget: du måste flytta det.',
+      p5: 'Draget görs med en hand, och samma hand trycker på klockan.',
+    },
+    'coup-illegal': {
+      titre: 'Regelvidrigt drag',
+      p1: 'Kung kvar i schack, pjäs utanför sin linje, otillåten rockad, glömd promovering: man går tillbaka till ställningen före draget, och regeln om rörd pjäs gäller.',
+      p2: 'Första fullbordade regelvidriga draget: två minuter extra till motståndaren. Andra av samma spelare: förlust, eller remi om motståndaren inte kan sätta matt.',
+      p3: 'Så snart det upptäcks, även flera drag senare: man går tillbaka till ställningen före det.',
+      p4: 'Bara så länge motståndaren inte har gjort sitt nästa drag. Därefter står draget fast och partiet fortsätter.',
+      p5: 'Kungen slås aldrig: att slå den är ett regelvidrigt drag, ingen vinst.',
+      p6: 'Att spela med två händer eller trycka på klockan utan att ha dragit bestraffas som ett regelvidrigt drag.',
+    },
+    pendule: {
+      titre: 'Klocka och flagga',
+      p1: 'Flaggan har fallit, partiet är förlorat, om inte motståndaren saknar varje följd av regelenliga drag till matt: remi.',
+      p2: 'Domaren konstaterar att flaggan fallit och meddelar det.',
+      p3: 'Finns ingen domare vid varje bräde är det spelaren som ska påtala det; domaren säger inget.',
+      p4: 'Båda flaggorna har fallit och ingen vet vilken först: remi i sista perioden, och alltid i snabbschack och blixt.',
+      p5: 'Man trycker inte på klockan före draget, håller inte fingret på den, lyfter den inte och slår inte på den.',
+      p6: 'För att kalla på domaren stoppar man båda klockorna. Inget annat skäl tillåter det.',
+    },
+    nulle: {
+      titre: 'Remi: erbjuda, kräva, konstatera',
+      p1: 'Remi erbjuds efter eget drag och innan klockan trycks. Motståndaren antar muntligt, avböjer med ett drag. Upprepade bud stör och bestraffas.',
+      p2: 'Trefaldig upprepning: samma ställning, samma spelare vid draget, samma rätt till rockad och en passant, tre gånger, inte nödvändigtvis i följd.',
+      p3: 'Femtio drag: femtio från var sida utan slag och utan bondedrag.',
+      p4: 'För att kräva remi skriver spelaren vid draget upp draget som ger ställningen, spelar det inte, stoppar klockorna och kallar på domaren. Rätt: remi. Fel: två minuter till motståndaren, och det antecknade draget måste spelas.',
+      p5: 'Utan krav förklarar domaren remi vid femte upprepningen eller efter 75 drag utan slag och bondedrag.',
+      p6: 'Död ställning: ingen kan längre sätta matt (ensam kung, kung och löpare, kung och springare). Partiet är genast remi, även om en flagga faller efteråt.',
+      p7: 'Här, online: trefaldig upprepning och femtiodragsregeln tillämpas av sig själva, utan krav. När flaggan faller gäller förbehållet i artikel 6.9: remi om motståndaren inte längre kunde sätta matt.',
+    },
+    'coups-speciaux': {
+      titre: 'Rockad, promovering, en passant',
+      p1: 'Ingen rockad om kungen eller tornet redan flyttat, om kungen står i schack, passerar ett angripet fält eller hamnar på det. Tornet däremot får vara angripet eller passera ett angripet fält.',
+      p2: 'Promovering är obligatorisk och pjäsen valfri, inte nödvändigtvis en dam. Valet är gjort när den nya pjäsen rör vid fältet.',
+      p3: 'Ett upp och nedvänt torn är ett torn. Saknas pjäsen du vill ha stoppar du klockorna och ber domaren om den.',
+      p4: 'En passant går bara i draget direkt efter bondens dubbelsteg.',
+    },
+    notation: {
+      titre: 'Anteckna partiet',
+      p1: 'Man antecknar drag för drag, läsligt och i algebraisk notation, sina egna och motståndarens. Att skriva sitt drag i förväg är förbjudet, utom för att kräva remi.',
+      p2: 'Under fem minuter och utan minst trettio sekunders tillägg får du sluta anteckna. Protokollet kompletteras efter tidskontrollen.',
+      p3: 'Ingen skyldighet att anteckna.',
+      p4: 'Protokollet tillhör arrangören. Till sist skriver båda spelarna resultatet och signerar.',
+    },
+    telephone: {
+      titre: 'Telefoner, lämna, uppträdande',
+      p1: 'Telefoner och allt som kommunicerar: förbjudet i spelområdet. Bestämmelserna kan tillåta en avstängd apparat i en väska, utom räckhåll.',
+      p2: 'En telefon som ringer eller används: förlust, om inte ett mildare straff är föreskrivet. Motståndaren vinner, eller remi om matt inte är möjlig.',
+      p3: 'Den som är vid draget lämnar inte spelområdet. Ingen lämnar det utan domarens tillåtelse.',
+      p4: 'Inga anteckningar, ingen analys i salen, inga råd från andra, inget som stör motståndaren. Att inte följa domaren är i sig en förseelse.',
+    },
+    resultat: {
+      titre: 'Försening, uppgivet, resultat',
+      p1: 'Försening: toleransen står i turneringens bestämmelser, normalt noll hos FIDE, ofta trettio minuter eller en timme i franska bestämmelser. Därefter förlust, om inte domaren beslutar annat.',
+      p2: 'Matt avslutar partiet i samma ögonblick, om draget är regelenligt: en flagga som faller efteråt ändrar inget.',
+      p3: 'Man ger upp genom att säga det. Att lägga ner kungen eller räcka fram handen är inget resultat: man meddelar det och skriver sedan ner det.',
+      p4: 'Domarens straff, från lättast till tyngst: varning, extra tid till motståndaren, tidsavdrag, förlust, uteslutning ur turneringen.',
+    },
   },
 
   paliers: {

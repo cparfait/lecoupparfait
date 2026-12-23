@@ -3314,8 +3314,78 @@ export const es: Traduction = {
 
   arbitrage: {
     title: 'Guía de arbitraje',
+    intro:
+      'Las situaciones que se dan en los torneos y lo que dicen de ellas las Leyes del Ajedrez de la FIDE, edición 2023. El reglamento del torneo puede precisar algunos puntos: prevalece. En caso de duda, para los relojes y llama al árbitro.',
+    sections: 'Secciones',
+    disclaimer:
+      'Un resumen, no el texto oficial: valen las Leyes del Ajedrez de la FIDE en su versión vigente, y cada competición puede añadir sus propias normas.',
+    paceSlow: 'Lenta',
     paceRapid: 'Rápida',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Pieza tocada',
+      p1: 'Una pieza tocada a propósito debe moverse si es propia y capturarse si es del rival, siempre que una jugada legal lo permita.',
+      p2: 'Para centrar una pieza se dice «compongo» antes de tocarla, y solo cuando es tu turno.',
+      p3: 'La jugada está hecha al soltar la pieza en su casilla y completada al pulsar el reloj. Entre ambas cosas no hay vuelta atrás.',
+      p4: 'Para enrocar se toca primero el rey, o el rey y la torre a la vez. Si tocas primero la torre, ya no puedes enrocar con ella en esa jugada: hay que moverla.',
+      p5: 'La jugada se hace con una sola mano, y esa misma mano pulsa el reloj.',
+    },
+    'coup-illegal': {
+      titre: 'Jugada ilegal',
+      p1: 'Rey en jaque, pieza fuera de su línea, enroque no permitido, promoción olvidada: se vuelve a la posición anterior y se aplica la regla de pieza tocada.',
+      p2: 'Primera jugada ilegal completada: dos minutos más para el rival. Segunda del mismo jugador: partida perdida, o tablas si el rival no puede dar mate.',
+      p3: 'En cuanto se advierte, aunque sea varias jugadas después, se vuelve a la posición anterior a ella.',
+      p4: 'Solo si el rival aún no ha hecho su siguiente jugada. Después, la jugada ilegal vale y la partida sigue.',
+      p5: 'El rey nunca se captura: capturarlo es una jugada ilegal, no una victoria.',
+      p6: 'Jugar con las dos manos o pulsar el reloj sin haber movido se sanciona como jugada ilegal.',
+    },
+    pendule: {
+      titre: 'Reloj y bandera',
+      p1: 'Bandera caída, partida perdida, salvo que el rival no pueda dar mate con ninguna serie de jugadas legales: tablas.',
+      p2: 'El árbitro constata la caída de la bandera y la anuncia.',
+      p3: 'Sin un árbitro en cada tablero, le toca al jugador reclamar la caída; el árbitro no la señala.',
+      p4: 'Las dos banderas caídas sin saber cuál cayó antes: tablas en el último periodo, y siempre en rápidas o blitz.',
+      p5: 'No se pulsa el reloj antes de mover, no se deja el dedo encima, no se levanta ni se golpea.',
+      p6: 'Para llamar al árbitro se paran los dos relojes. Ningún otro motivo permite pararlos.',
+    },
+    nulle: {
+      titre: 'Las tablas: ofrecer, reclamar, constatar',
+      p1: 'Se ofrecen tablas después de mover y antes de pulsar el reloj. El rival acepta diciéndolo y rechaza moviendo. Insistir una y otra vez molesta, y se sanciona.',
+      p2: 'Triple repetición: la misma posición, con el mismo turno y los mismos derechos de enroque y de captura al paso, tres veces, no necesariamente seguidas.',
+      p3: 'Cincuenta jugadas: cincuenta por cada bando sin capturas ni movimientos de peón.',
+      p4: 'Para reclamarlas, quien tiene el turno anota la jugada que produce la posición, no la hace, para los relojes y llama al árbitro. Correcta: tablas. Incorrecta: dos minutos más para el rival, y hay que hacer la jugada anotada.',
+      p5: 'Sin reclamación, el árbitro declara tablas a la quinta repetición o a las setenta y cinco jugadas sin captura ni movimiento de peón.',
+      p6: 'Posición muerta: ya nadie puede dar mate (rey solo, rey y alfil, rey y caballo). La partida es tablas en el acto, aunque después caiga una bandera.',
+      p7: 'Aquí, en línea: la triple repetición y las cincuenta jugadas se aplican solas, sin reclamar, en cuanto se alcanzan. La bandera caída sigue la salvedad del artículo 6.9: tablas si el rival ya no podía dar mate.',
+    },
+    'coups-speciaux': {
+      titre: 'Enroque, promoción, captura al paso',
+      p1: 'No hay enroque si el rey o la torre ya se han movido, si el rey está en jaque, o si pasa por una casilla atacada o termina en ella. La torre, en cambio, sí puede estar atacada o pasar por una casilla atacada.',
+      p2: 'La promoción es obligatoria y la pieza se elige, no tiene que ser una dama. La elección queda hecha cuando la nueva pieza toca la casilla.',
+      p3: 'Una torre al revés es una torre. Si falta la pieza que quieres, paras los relojes y se la pides al árbitro.',
+      p4: 'La captura al paso solo es posible en la jugada inmediatamente posterior al avance doble del peón.',
+    },
+    notation: {
+      titre: 'Anotar la partida',
+      p1: 'Se anota jugada a jugada, de forma legible y en notación algebraica, lo tuyo y lo del rival. Está prohibido anotar tu jugada antes de hacerla, salvo para reclamar tablas.',
+      p2: 'Con menos de cinco minutos y sin un incremento de al menos treinta segundos puedes dejar de anotar. La planilla se completa pasado el control.',
+      p3: 'No es obligatorio anotar.',
+      p4: 'La planilla pertenece a la organización. Al final, ambos jugadores escriben el resultado y la firman.',
+    },
+    telephone: {
+      titre: 'Teléfonos, salidas, conducta',
+      p1: 'Teléfonos y cualquier aparato que comunique: prohibidos en la zona de juego. El reglamento puede admitir uno apagado, guardado en una bolsa y fuera de alcance.',
+      p2: 'Un teléfono que suena o que se manipula: partida perdida, salvo sanción menor prevista en el reglamento. Gana el rival, o tablas si no puede dar mate.',
+      p3: 'Quien tiene el turno no sale de la zona de juego. Nadie sale de ella sin permiso del árbitro.',
+      p4: 'Ni apuntes, ni análisis en la sala, ni consejos de terceros, ni nada que moleste al rival. Desobedecer al árbitro ya es una falta.',
+    },
+    resultat: {
+      titre: 'Retraso, abandono, resultado',
+      p1: 'Retraso: la tolerancia es la del reglamento del torneo; cero por defecto en la FIDE, a menudo treinta minutos o una hora en los reglamentos franceses. Pasada, se pierde la partida, salvo decisión contraria del árbitro.',
+      p2: 'El mate termina la partida en el instante en que se hace, si la jugada es legal: una bandera que cae después no cambia nada.',
+      p3: 'Se abandona diciéndolo. Tumbar el rey o tender la mano no es un resultado: se anuncia y luego se escribe.',
+      p4: 'Las sanciones del árbitro, de la más leve a la más grave: advertencia, tiempo añadido al rival, tiempo restado, partida perdida, expulsión del torneo.',
+    },
   },
 
   paliers: {

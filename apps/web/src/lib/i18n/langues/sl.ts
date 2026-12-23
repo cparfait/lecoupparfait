@@ -3149,8 +3149,78 @@ export const sl: Traduction = {
 
   arbitrage: {
     title: 'Sodniški opomnik',
+    intro:
+      'Položaji s turnirjev in kaj o njih pravijo Pravila šaha FIDE, izdaja 2023. Pravilnik turnirja lahko posamezne točke natančneje določi: ima prednost. Če dvomiš, ustavi uri in pokliči sodnika.',
+    sections: 'Razdelki',
+    disclaimer:
+      'Povzetek, ne uradno besedilo: veljajo Pravila šaha FIDE v trenutni različici, vsako tekmovanje pa lahko doda svoja določila.',
+    paceSlow: 'Klasično',
     paceRapid: 'Pospešeni',
     paceBlitz: 'Hitropotezni',
+    'touche-joue': {
+      titre: 'Dotaknjeno — igrano',
+      p1: 'Z namenoma dotaknjeno svojo figuro je treba vleči, nasprotnikovo pa vzeti, če to dovoljuje pravilna poteza.',
+      p2: 'Če želiš figuro popraviti, rečeš „popravljam“, preden se je dotakneš, in le, ko si na potezi.',
+      p3: 'Poteza je odigrana, ko figuro spustiš na polje, in končana, ko pritisneš uro. Vmes ni poti nazaj.',
+      p4: 'Pri rokadi se najprej dotakneš kralja ali kralja in trdnjave hkrati. Če se najprej dotakneš trdnjave, v tej potezi z njo ne moreš več rokirati: z njo moraš vleči.',
+      p5: 'Poteza se vleče z eno roko in z isto roko se pritisne ura.',
+    },
+    'coup-illegal': {
+      titre: 'Nepravilna poteza',
+      p1: 'Kralj ostane v šahu, figura zunaj svoje linije, nedovoljena rokada, pozabljena promocija: vrne se pozicija pred potezo, za dotaknjeno pa velja „dotaknjeno — igrano“.',
+      p2: 'Prva končana nepravilna poteza: dve minuti nasprotniku. Druga istega igralca: poraz ali remi, če nasprotnik ne more matirati.',
+      p3: 'Takoj ko se opazi, tudi nekaj potez pozneje: vrne se pozicija pred njo.',
+      p4: 'Le dokler nasprotnik ni odigral naslednje poteze. Potem nepravilna poteza ostane in partija se nadaljuje.',
+      p5: 'Kralj se nikoli ne vzame: vzeti kralja je nepravilna poteza, ne zmaga.',
+      p6: 'Igranje z obema rokama ali pritisk na uro brez poteze se kaznuje kot nepravilna poteza.',
+    },
+    pendule: {
+      titre: 'Ura in zastavica',
+      p1: 'Zastavica je padla, partija je izgubljena, razen če nasprotnik ne more matirati z nobenim zaporedjem pravilnih potez: remi.',
+      p2: 'Sodnik ugotovi padec zastavice in ga objavi.',
+      p3: 'Če ni sodnika pri vsaki šahovnici, padec prijavi igralec; sodnik nanj ne opozori.',
+      p4: 'Padli sta obe in ne ve se, katera prej: remi v zadnjem obdobju, v pospešenem in hitropoteznem vedno.',
+      p5: 'Ure se ne pritiska pred potezo, prsta se ne drži na njej, ne dviguje se je in ne udarja.',
+      p6: 'Za klic sodnika ustaviš obe uri. Noben drug razlog tega ne dovoljuje.',
+    },
+    nulle: {
+      titre: 'Remi: ponuditi, zahtevati, ugotoviti',
+      p1: 'Remi se ponudi po svoji potezi in pred pritiskom na uro. Nasprotnik sprejme z besedo, zavrne s potezo. Nenehno ponujanje moti in se kaznuje.',
+      p2: 'Trikratna ponovitev: ista pozicija, ista stran na potezi, iste pravice do rokade in en passant, trikrat, ne nujno zapored.',
+      p3: 'Petdeset potez: po petdeset z vsake strani brez jemanja in brez poteze s kmetom.',
+      p4: 'Za zahtevo igralec na potezi zapiše potezo, ki da pozicijo, je ne odigra, ustavi uri in pokliče sodnika. Pravilno: remi. Napačno: dve minuti nasprotniku, zapisano potezo pa je treba odigrati.',
+      p5: 'Brez zahteve sodnik razglasi remi ob peti ponovitvi ali po 75 potezah brez jemanja in poteze s kmetom.',
+      p6: 'Mrtva pozicija: nihče več ne more matirati (sam kralj, kralj in lovec, kralj in skakač). Partija je takoj remi, tudi če potem pade zastavica.',
+      p7: 'Tukaj, na spletu: trikratna ponovitev in pravilo petdesetih potez veljata sama, brez zahteve. Ob padcu zastavice velja izjema iz člena 6.9: remi, če nasprotnik ni mogel več matirati.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokada, promocija, en passant',
+      p1: 'Rokade ni, če sta kralj ali trdnjava že vlekla, če je kralj v šahu, gre čez napadeno polje ali na njem konča. Trdnjava pa je lahko napadena in gre lahko čez napadeno polje.',
+      p2: 'Promocija je obvezna, figura pa po izbiri, ne nujno dama. Izbira je opravljena, ko se nova figura dotakne polja.',
+      p3: 'Narobe obrnjena trdnjava je trdnjava. Če želene figure ni, ustaviš uri in zanjo prosiš sodnika.',
+      p4: 'En passant je mogoč le v potezi takoj po dvojnem koraku kmeta.',
+    },
+    notation: {
+      titre: 'Zapisovanje partije',
+      p1: 'Zapisuje se poteza za potezo, čitljivo, v algebrski notaciji, svoje in nasprotnikove. Prepovedano je zapisati potezo, preden je odigrana, razen pri zahtevi za remi.',
+      p2: 'Pod petimi minutami in brez dodatka vsaj tridesetih sekund lahko nehaš zapisovati. Po časovni kontroli se zapisnik dopolni.',
+      p3: 'Zapisovanje ni obvezno.',
+      p4: 'Zapisnik pripada organizatorju. Na koncu oba igralca vpišeta rezultat in podpišeta.',
+    },
+    telephone: {
+      titre: 'Telefoni, odhod, vedenje',
+      p1: 'Telefoni in vse, kar omogoča komunikacijo: v igralnem prostoru prepovedano. Pravilnik lahko dovoli izklopljeno napravo v torbi, zunaj dosega.',
+      p2: 'Telefon, ki zazvoni ali se uporablja: poraz, če pravilnik ne določa milejše kazni. Zmaga nasprotnik ali remi, če ne more matirati.',
+      p3: 'Kdor je na potezi, ne zapusti igralnega prostora. Nihče ga ne zapusti brez soglasja sodnika.',
+      p4: 'Brez zapiskov, brez analize v dvorani, brez nasvetov drugih, nič, kar moti nasprotnika. Neupoštevanje sodnika je že samo prekršek.',
+    },
+    resultat: {
+      titre: 'Zamuda, predaja, rezultat',
+      p1: 'Zamuda: dovoljeni čas določa pravilnik turnirja, pri FIDE privzeto nič, v francoskih pravilnikih pogosto trideset minut ali ura. Potem poraz, če sodnik ne odloči drugače.',
+      p2: 'Mat konča partijo v trenutku, ko je odigran, če je poteza pravilna: zastavica, ki pade pozneje, ne spremeni ničesar.',
+      p3: 'Preda se z besedo. Položiti kralja ali ponuditi roko ni rezultat: objaviš ga, nato zapišeš.',
+      p4: 'Sodnikove kazni od najmilejše: opomin, čas nasprotniku, odvzet čas, poraz, izključitev s turnirja.',
+    },
   },
 
   paliers: {

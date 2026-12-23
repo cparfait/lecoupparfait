@@ -3290,8 +3290,78 @@ export const ro: Traduction = {
 
   arbitrage: {
     title: 'Ghid de arbitraj',
+    intro:
+      'Situațiile întâlnite la turnee și ce spun despre ele Regulile șahului FIDE, ediția 2023. Regulamentul turneului poate preciza unele puncte: el are întâietate. Dacă ai îndoieli, oprește ceasurile și cheamă arbitrul.',
+    sections: 'Secțiuni',
+    disclaimer:
+      'Un rezumat, nu textul oficial: sunt valabile Regulile șahului FIDE în versiunea în vigoare, iar fiecare competiție poate adăuga prevederi proprii.',
+    paceSlow: 'Clasic',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Piesa atinsă',
+      p1: 'O piesă atinsă intenționat trebuie mutată dacă e a ta și capturată dacă e a adversarului, cu condiția ca o mutare legală să permită asta.',
+      p2: 'Ca să aranjezi o piesă, spui „aranjez” înainte de a o atinge, și numai când ești la mutare.',
+      p3: 'Mutarea e făcută când piesa e lăsată pe câmpul ei și încheiată când e apăsat ceasul. Între cele două nu există cale înapoi.',
+      p4: 'La rocadă atingi întâi regele, sau regele și turnul deodată. Dacă atingi întâi turnul, nu mai poți face rocada cu el la mutarea asta: trebuie să-l muți.',
+      p5: 'Se mută cu o singură mână, și tot ea apasă ceasul.',
+    },
+    'coup-illegal': {
+      titre: 'Mutare ilegală',
+      p1: 'Rege lăsat în șah, piesă ieșită de pe linia ei, rocadă nepermisă, promovare uitată: se revine la poziția dinainte, iar pentru ce s-a atins se aplică regula piesei atinse.',
+      p2: 'Prima mutare ilegală încheiată: două minute în plus adversarului. A doua a aceluiași jucător: partidă pierdută, sau remiză dacă adversarul nu poate da mat.',
+      p3: 'De îndată ce se observă, chiar câteva mutări mai târziu: se revine la poziția dinaintea ei.',
+      p4: 'Numai cât timp adversarul nu a făcut mutarea următoare. După aceea mutarea ilegală rămâne și partida continuă.',
+      p5: 'Regele nu se capturează niciodată: să-l iei e o mutare ilegală, nu o victorie.',
+      p6: 'Să joci cu două mâini sau să apeși ceasul fără să fi mutat se pedepsește ca o mutare ilegală.',
+    },
+    pendule: {
+      titre: 'Ceas și steguleț',
+      p1: 'Steguleț căzut, partidă pierdută, afară de cazul în care adversarul nu poate da mat prin nicio serie de mutări legale: remiză.',
+      p2: 'Arbitrul constată căderea stegulețului și o anunță.',
+      p3: 'Fără un arbitru la fiecare tablă, jucătorul trebuie să reclame căderea; arbitrul nu o semnalează.',
+      p4: 'Ambele stegulețe căzute, fără să se știe care întâi: remiză în ultima perioadă, și mereu la rapid sau blitz.',
+      p5: 'Nu apeși ceasul înainte de a muta, nu ții degetul pe el, nu îl ridici, nu îl lovești.',
+      p6: 'Ca să chemi arbitrul oprești ambele ceasuri. Niciun alt motiv nu permite oprirea lor.',
+    },
+    nulle: {
+      titre: 'Remiza: propunere, reclamare, constatare',
+      p1: 'Propui remiză după ce muți și înainte de a apăsa ceasul. Adversarul acceptă spunând-o, refuză mutând. Propunerile repetate deranjează și se pedepsesc.',
+      p2: 'Tripla repetiție: aceeași poziție, aceeași parte la mutare, aceleași drepturi de rocadă și en passant, de trei ori, nu neapărat la rând.',
+      p3: 'Cincizeci de mutări: câte cincizeci de fiecare parte, fără captură și fără mutare de pion.',
+      p4: 'Ca să reclame, cel la mutare scrie mutarea care produce poziția, nu o joacă, oprește ceasurile și cheamă arbitrul. Corect: remiză. Greșit: două minute adversarului, iar mutarea scrisă trebuie jucată.',
+      p5: 'Fără reclamare, arbitrul declară remiză la a cincea repetiție sau la a 75-a mutare fără captură și fără mutare de pion.',
+      p6: 'Poziție moartă: nimeni nu mai poate da mat (rege singur, rege și nebun, rege și cal). Partida e remiză pe loc, chiar dacă apoi cade un steguleț.',
+      p7: 'Aici, online: tripla repetiție și cele cincizeci de mutări se aplică singure, fără reclamare. La căderea stegulețului e valabilă rezerva articolului 6.9: remiză dacă adversarul nu mai putea da mat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rocadă, promovare, en passant',
+      p1: 'Fără rocadă dacă regele sau turnul au mutat deja, dacă regele e în șah, trece peste un câmp atacat sau ajunge pe el. Turnul, în schimb, poate fi atacat sau poate trece peste un câmp atacat.',
+      p2: 'Promovarea e obligatorie, iar piesa e la alegere, nu neapărat damă. Alegerea e făcută când noua piesă atinge câmpul.',
+      p3: 'Un turn întors cu susul în jos e un turn. Dacă lipsește piesa dorită, oprești ceasurile și o ceri arbitrului.',
+      p4: 'En passant e posibil doar la mutarea imediat următoare pasului dublu al pionului.',
+    },
+    notation: {
+      titre: 'Notarea partidei',
+      p1: 'Notezi mutare cu mutare, lizibil, în notație algebrică, pe a ta și pe a adversarului. E interzis să-ți scrii mutarea înainte de a o juca, în afară de reclamarea remizei.',
+      p2: 'Sub cinci minute și fără un increment de cel puțin treizeci de secunde poți înceta să notezi. Completezi foaia după controlul timpului.',
+      p3: 'Nu e obligatoriu să notezi.',
+      p4: 'Foaia de partidă aparține organizatorului. La final, ambii jucători scriu rezultatul și semnează.',
+    },
+    telephone: {
+      titre: 'Telefoane, plecare, conduită',
+      p1: 'Telefoane și orice aparat care comunică: interzise în spațiul de joc. Regulamentul poate permite unul oprit, într-o geantă, inaccesibil.',
+      p2: 'Telefon care sună sau e folosit: partidă pierdută, dacă regulamentul nu prevede o pedeapsă mai mică. Câștigă adversarul, sau remiză dacă nu poate da mat.',
+      p3: 'Cine e la mutare nu părăsește spațiul de joc. Nimeni nu îl părăsește fără acordul arbitrului.',
+      p4: 'Fără notițe, fără analiză în sală, fără sfaturi de la terți, nimic care să deranjeze adversarul. Nesupunerea față de arbitru e deja o abatere.',
+    },
+    resultat: {
+      titre: 'Întârziere, abandon, rezultat',
+      p1: 'Întârziere: toleranța e cea din regulamentul turneului, zero implicit la FIDE, adesea treizeci de minute sau o oră în regulamentele franceze. Peste ea, pierdere prin neprezentare, dacă arbitrul nu decide altfel.',
+      p2: 'Matul încheie partida în clipa în care e jucat, dacă mutarea e legală: un steguleț căzut după aceea nu schimbă nimic.',
+      p3: 'Se abandonează spunând-o. Să culci regele sau să întinzi mâna nu e un rezultat: îl anunți, apoi îl scrii.',
+      p4: 'Pedepsele arbitrului, de la cea mai ușoară la cea mai grea: avertisment, timp adăugat adversarului, timp scăzut, partidă pierdută, excludere din turneu.',
+    },
   },
 
   paliers: {

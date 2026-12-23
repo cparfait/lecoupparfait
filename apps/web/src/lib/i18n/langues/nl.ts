@@ -3306,8 +3306,78 @@ export const nl: Traduction = {
 
   arbitrage: {
     title: 'Geheugensteun voor arbiters',
+    intro:
+      'Situaties uit toernooien, en wat de FIDE-regels voor het schaakspel, editie 2023, erover zeggen. Het toernooireglement kan punten nader regelen: dat gaat voor. Bij twijfel de klokken stilzetten en de arbiter roepen.',
+    sections: 'Onderdelen',
+    disclaimer:
+      'Een samenvatting, niet de officiële tekst: de geldende FIDE-regels zijn bepalend, en elk toernooi kan eigen bepalingen toevoegen.',
+    paceSlow: 'Lang',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Aanraken is zetten',
+      p1: 'Een opzettelijk aangeraakt stuk moet je spelen als het van jou is en slaan als het van de ander is, mits een reglementaire zet dat toelaat.',
+      p2: 'Om een stuk recht te zetten zeg je „j’adoube” voor je het aanraakt, en alleen als je aan zet bent.',
+      p3: 'Een zet is gedaan als het stuk op zijn veld is losgelaten en voltooid als de klok is ingedrukt. Daartussen kun je niet terug.',
+      p4: 'Bij de rokade raak je eerst de koning aan, of koning en toren tegelijk. Eerst de toren: dan kun je er deze zet niet meer mee rokeren en moet je hem spelen.',
+      p5: 'Je zet met één hand, en met diezelfde hand druk je de klok in.',
+    },
+    'coup-illegal': {
+      titre: 'Onreglementaire zet',
+      p1: 'Koning in schaak gelaten, stuk naast zijn lijn, verboden rokade, vergeten promotie: je gaat terug naar de stelling ervoor, en voor wat is aangeraakt geldt aanraken is zetten.',
+      p2: 'Eerste voltooide onreglementaire zet: twee minuten extra voor de ander. Tweede van dezelfde speler: partij verloren, remise als de ander geen mat kan geven.',
+      p3: 'Zodra het wordt opgemerkt, ook enkele zetten later: je gaat terug naar de stelling ervoor.',
+      p4: 'Alleen zolang de ander zijn volgende zet niet heeft gedaan. Daarna blijft de zet staan en gaat de partij door.',
+      p5: 'De koning wordt nooit geslagen: hem slaan is een onreglementaire zet, geen winst.',
+      p6: 'Met twee handen spelen of de klok indrukken zonder te zetten wordt bestraft als een onreglementaire zet.',
+    },
+    pendule: {
+      titre: 'Klok en vlag',
+      p1: 'Vlag gevallen, partij verloren, tenzij de ander met geen enkele reeks reglementaire zetten mat kan geven: remise.',
+      p2: 'De arbiter stelt het vallen van de vlag vast en meldt het.',
+      p3: 'Zonder arbiter bij elk bord moet de speler het vallen claimen; de arbiter wijst er niet op.',
+      p4: 'Beide vlaggen gevallen en onbekend welke eerst: remise in de laatste periode, en altijd bij rapid of blitz.',
+      p5: 'Je drukt de klok niet in voor je zet, houdt je vinger er niet op, tilt hem niet op en slaat er niet op.',
+      p6: 'Om de arbiter te roepen zet je beide klokken stil. Geen andere reden staat dat toe.',
+    },
+    nulle: {
+      titre: 'Remise: aanbieden, claimen, vaststellen',
+      p1: 'Je biedt remise aan na je zet en voor je de klok indrukt. De ander neemt aan door het te zeggen, weigert door te zetten. Steeds aanbieden is hinderlijk en wordt bestraft.',
+      p2: 'Drievoudige herhaling: dezelfde stelling, dezelfde speler aan zet, dezelfde rechten op rokade en en passant, drie keer, niet per se achter elkaar.',
+      p3: 'Vijftig zetten: vijftig per kant zonder slaan en zonder pionzet.',
+      p4: 'Om te claimen schrijft wie aan zet is de zet op die de stelling oplevert, speelt hem niet, zet de klokken stil en roept de arbiter. Terecht: remise. Onterecht: twee minuten voor de ander, en de genoteerde zet moet worden gespeeld.',
+      p5: 'Zonder claim verklaart de arbiter remise bij de vijfde herhaling of na 75 zetten zonder slaan of pionzet.',
+      p6: 'Dode stelling: niemand kan nog mat geven (alleen koning, koning en loper, koning en paard). De partij is meteen remise, ook als er daarna een vlag valt.',
+      p7: 'Hier, online: drievoudige herhaling en de vijftigzettenregel gelden vanzelf, zonder claim. Bij een gevallen vlag geldt het voorbehoud van artikel 6.9: remise als de ander geen mat meer kon geven.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, promotie, en passant',
+      p1: 'Geen rokade als de koning of toren al heeft gezet, als de koning schaak staat, of over een aangevallen veld gaat of daar uitkomt. De toren mag wel aangevallen staan of over een aangevallen veld gaan.',
+      p2: 'Promotie is verplicht en het stuk is vrij te kiezen, niet per se een dame. De keuze staat vast als het nieuwe stuk het veld raakt.',
+      p3: 'Een omgekeerde toren is een toren. Ontbreekt het stuk dat je wilt, dan zet je de klokken stil en vraag je het aan de arbiter.',
+      p4: 'En passant kan alleen in de zet direct na de dubbele pas van de pion.',
+    },
+    notation: {
+      titre: 'De partij noteren',
+      p1: 'Je noteert zet voor zet, leesbaar en in algebraïsche notatie, die van jou en die van de ander. Je zet vooraf opschrijven is verboden, behalve om remise te claimen.',
+      p2: 'Onder de vijf minuten en zonder minstens dertig seconden toevoeging mag je stoppen met noteren. Na de tijdcontrole vul je het formulier aan.',
+      p3: 'Noteren is niet verplicht.',
+      p4: 'Het notatieformulier is van de organisatie. Aan het eind schrijven beide spelers de uitslag erop en tekenen ze.',
+    },
+    telephone: {
+      titre: 'Telefoons, weggaan, gedrag',
+      p1: 'Telefoons en elk apparaat dat communiceert: verboden in de speelzone. Het reglement kan een uitgeschakeld toestel toestaan, in een tas en buiten bereik.',
+      p2: 'Een telefoon die afgaat of wordt gebruikt: partij verloren, tenzij het reglement een lichtere straf kent. De ander wint, of remise als mat niet kan.',
+      p3: 'Wie aan zet is verlaat de speelzone niet. Niemand verlaat die zonder toestemming van de arbiter.',
+      p4: 'Geen aantekeningen, geen analyse in de zaal, geen advies van derden, niets wat de ander stoort. De arbiter niet volgen is al een overtreding.',
+    },
+    resultat: {
+      titre: 'Te laat, opgeven, uitslag',
+      p1: 'Te laat: de speling staat in het toernooireglement, standaard nul bij de FIDE, vaak dertig minuten of een uur in Franse reglementen. Daarna verlies, tenzij de arbiter anders beslist.',
+      p2: 'Mat beëindigt de partij op het moment van de zet, als die reglementair is: een vlag die later valt verandert niets.',
+      p3: 'Je geeft op door het te zeggen. De koning omleggen of een hand geven is geen uitslag: je meldt het en schrijft het dan op.',
+      p4: 'De straffen van de arbiter, van licht naar zwaar: waarschuwing, extra tijd voor de ander, tijdaftrek, partijverlies, uitsluiting van het toernooi.',
+    },
   },
 
   paliers: {

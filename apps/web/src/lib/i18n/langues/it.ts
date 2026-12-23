@@ -3315,8 +3315,78 @@ export const it: Traduction = {
 
   arbitrage: {
     title: 'Promemoria di arbitraggio',
+    intro:
+      "Le situazioni che capitano nei tornei e ciò che ne dice il Regolamento FIDE degli scacchi, edizione 2023. Il regolamento del torneo può precisare alcuni punti: ha la precedenza. Nel dubbio, ferma gli orologi e chiama l'arbitro.",
+    sections: 'Sezioni',
+    disclaimer:
+      'Un riassunto, non il testo ufficiale: fa fede il Regolamento FIDE nella versione in vigore, e ogni competizione può aggiungere le proprie norme.',
+    paceSlow: 'Lenta',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Pezzo toccato',
+      p1: "Un pezzo toccato di proposito va mosso se è tuo e catturato se è dell'avversario, purché una mossa legale lo consenta.",
+      p2: 'Per centrare un pezzo si dice «acconcio» prima di toccarlo, e solo quando tocca a te.',
+      p3: "La mossa è eseguita quando il pezzo è lasciato sulla sua casa e completata quando si preme l'orologio. Tra le due cose non si torna indietro.",
+      p4: 'Per arroccare si tocca prima il re, oppure re e torre insieme. Se tocchi prima la torre, in quella mossa non puoi più arroccare con essa: devi muoverla.',
+      p5: "Si muove con una sola mano, ed è quella mano a premere l'orologio.",
+    },
+    'coup-illegal': {
+      titre: 'Mossa illegale',
+      p1: 'Re lasciato sotto scacco, pezzo fuori dalla sua linea, arrocco non permesso, promozione dimenticata: si torna alla posizione precedente e per ciò che è stato toccato vale la regola del pezzo toccato.',
+      p2: "Prima mossa illegale completata: due minuti in più all'avversario. Seconda dello stesso giocatore: partita persa, o patta se l'avversario non può dare matto.",
+      p3: 'Appena ci si accorge, anche diverse mosse dopo: si torna alla posizione precedente.',
+      p4: "Solo se l'avversario non ha ancora fatto la mossa successiva. Dopo, la mossa illegale resta e la partita continua.",
+      p5: 'Il re non si cattura mai: catturarlo è una mossa illegale, non una vittoria.',
+      p6: "Giocare con due mani o premere l'orologio senza aver mosso è punito come una mossa illegale.",
+    },
+    pendule: {
+      titre: 'Orologio e bandierina',
+      p1: "Bandierina caduta, partita persa, a meno che l'avversario non possa dare matto con nessuna serie di mosse legali: patta.",
+      p2: "L'arbitro constata la caduta della bandierina e la annuncia.",
+      p3: "Senza un arbitro a ogni scacchiera, tocca al giocatore reclamare la caduta; l'arbitro non la segnala.",
+      p4: "Entrambe le bandierine cadute senza sapere quale per prima: patta nell'ultimo periodo, e sempre a gioco rapido o lampo.",
+      p5: "Non si preme l'orologio prima di muovere, non ci si tiene sopra il dito, non lo si solleva e non lo si colpisce.",
+      p6: "Per chiamare l'arbitro si fermano entrambi gli orologi. Nessun altro motivo lo consente.",
+    },
+    nulle: {
+      titre: 'La patta: offrire, reclamare, constatare',
+      p1: "La patta si offre dopo aver mosso e prima di premere l'orologio. L'avversario accetta a voce, rifiuta muovendo. Offrirla di continuo disturba, ed è punito.",
+      p2: 'Triplice ripetizione: stessa posizione, stesso giocatore al tratto, stessi diritti di arrocco e di en passant, tre volte, non per forza di seguito.',
+      p3: 'Cinquanta mosse: cinquanta per parte senza catture né mosse di pedone.',
+      p4: "Per reclamarla, chi è al tratto scrive la mossa che crea la posizione, non la gioca, ferma gli orologi e chiama l'arbitro. Corretta: patta. Errata: due minuti all'avversario, e la mossa scritta va giocata.",
+      p5: "Senza reclamo, l'arbitro dichiara patta alla quinta ripetizione o alla settantacinquesima mossa senza catture né mosse di pedone.",
+      p6: "Posizione morta: nessuno può più dare matto (re solo, re e alfiere, re e cavallo). La partita è patta all'istante, anche se poi cade una bandierina.",
+      p7: "Qui, online: triplice ripetizione e cinquanta mosse scattano da sole, senza reclamo. Alla caduta della bandierina vale la riserva dell'articolo 6.9: patta se l'avversario non poteva più dare matto.",
+    },
+    'coups-speciaux': {
+      titre: 'Arrocco, promozione, en passant',
+      p1: 'Niente arrocco se il re o la torre si sono già mossi, se il re è sotto scacco, o se attraversa una casa attaccata o vi arriva. La torre invece può essere attaccata o passare su una casa attaccata.',
+      p2: 'La promozione è obbligatoria e il pezzo è a scelta, non per forza una donna. La scelta è fatta quando il nuovo pezzo tocca la casa.',
+      p3: "Una torre capovolta è una torre. Se manca il pezzo che vuoi, fermi gli orologi e lo chiedi all'arbitro.",
+      p4: 'La presa en passant è possibile solo nella mossa subito dopo il doppio passo del pedone.',
+    },
+    notation: {
+      titre: 'Scrivere la partita',
+      p1: "Si scrive mossa per mossa, in modo leggibile e in notazione algebrica, la propria e quella dell'avversario. È vietato scrivere la propria mossa prima di giocarla, salvo per reclamare patta.",
+      p2: 'Sotto i cinque minuti e senza un incremento di almeno trenta secondi puoi smettere di scrivere. Il formulario si completa passato il controllo.',
+      p3: 'Nessun obbligo di scrivere.',
+      p4: "Il formulario appartiene all'organizzatore. Alla fine i due giocatori vi scrivono il risultato e lo firmano.",
+    },
+    telephone: {
+      titre: 'Telefoni, uscite, comportamento',
+      p1: "Telefoni e ogni dispositivo che comunica: vietati nell'area di gioco. Il regolamento può ammetterne uno spento, in una borsa, fuori portata.",
+      p2: "Telefono che suona o viene usato: partita persa, salvo sanzione minore prevista. Vince l'avversario, o patta se non può dare matto.",
+      p3: "Chi è al tratto non lascia l'area di gioco. Nessuno la lascia senza il consenso dell'arbitro.",
+      p4: "Niente appunti, niente analisi in sala, niente consigli di terzi, nulla che disturbi l'avversario. Disobbedire all'arbitro è già un'infrazione.",
+    },
+    resultat: {
+      titre: 'Ritardo, abbandono, risultato',
+      p1: "Ritardo: la tolleranza è quella del regolamento del torneo, zero di norma alla FIDE, spesso trenta minuti o un'ora nei regolamenti francesi. Oltre, partita persa, salvo diversa decisione dell'arbitro.",
+      p2: "Il matto chiude la partita nell'istante in cui è giocato, se la mossa è legale: una bandierina che cade dopo non cambia nulla.",
+      p3: 'Si abbandona dicendolo. Coricare il re o tendere la mano non è un risultato: lo si annuncia, poi lo si scrive.',
+      p4: "Le sanzioni dell'arbitro, dalla più lieve alla più grave: richiamo, tempo aggiunto all'avversario, tempo tolto, partita persa, esclusione dal torneo.",
+    },
   },
 
   paliers: {

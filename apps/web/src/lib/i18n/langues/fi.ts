@@ -3182,8 +3182,78 @@ export const fi: Traduction = {
 
   arbitrage: {
     title: 'Tuomarin muistilista',
+    intro:
+      'Turnauksissa eteen tulevat tilanteet ja mitä FIDEn shakkisäännöt, vuoden 2023 laitos, niistä sanovat. Turnauksen säännöt voivat tarkentaa kohtia, ja ne menevät edelle. Jos olet epävarma, pysäytä kellot ja kutsu tuomari.',
+    sections: 'Osiot',
+    disclaimer:
+      'Tiivistelmä, ei virallinen teksti: FIDEn voimassa olevat shakkisäännöt ratkaisevat, ja jokainen kilpailu voi lisätä omia määräyksiään.',
+    paceSlow: 'Pitkä',
     paceRapid: 'Nopea shakki',
     paceBlitz: 'Pikashakki',
+    'touche-joue': {
+      titre: 'Kosketettu nappula',
+      p1: 'Tahallaan kosketettua omaa nappulaa on siirrettävä ja vastustajan nappula on lyötävä, jos laillinen siirto sen sallii.',
+      p2: 'Nappulaa asetellessasi sanot ”j’adoube” ennen koskemista ja vain omalla vuorollasi.',
+      p3: 'Siirto on tehty, kun nappula on päästetty irti ruutuunsa, ja valmis, kun kelloa on painettu. Välissä ei ole paluuta.',
+      p4: 'Linnoittaessa kosketaan ensin kuningasta tai kuningasta ja tornia yhtä aikaa. Jos kosket ensin tornia, sillä ei voi enää linnoittaa tällä siirrolla: sitä on siirrettävä.',
+      p5: 'Siirto tehdään yhdellä kädellä, ja samalla kädellä painetaan kelloa.',
+    },
+    'coup-illegal': {
+      titre: 'Laiton siirto',
+      p1: 'Kuningas jätetty shakkiin, nappula linjaltaan syrjässä, kielletty linnoitus, unohtunut korotus: palataan siirtoa edeltävään asemaan, ja kosketettuun nappulaan pätee kosketussääntö.',
+      p2: 'Ensimmäinen valmis laiton siirto: vastustajalle kaksi minuuttia. Saman pelaajan toinen: tappio, tai tasapeli, jos vastustaja ei voi tehdä mattia.',
+      p3: 'Heti kun se huomataan, vaikka useita siirtoja myöhemmin: palataan sitä edeltävään asemaan.',
+      p4: 'Vain kunnes vastustaja on tehnyt seuraavan siirtonsa. Sen jälkeen laiton siirto jää voimaan ja peli jatkuu.',
+      p5: 'Kuningasta ei koskaan lyödä: sen lyöminen on laiton siirto, ei voitto.',
+      p6: 'Kahdella kädellä pelaaminen tai kellon painaminen ilman siirtoa rangaistaan kuin laiton siirto.',
+    },
+    pendule: {
+      titre: 'Kello ja lippu',
+      p1: 'Lippu putosi, peli hävitty, ellei vastustaja voi tehdä mattia millään laillisten siirtojen sarjalla: tasapeli.',
+      p2: 'Tuomari toteaa lipun putoamisen ja ilmoittaa siitä.',
+      p3: 'Jos joka laudalla ei ole tuomaria, pelaajan on vaadittava sitä; tuomari ei huomauta asiasta.',
+      p4: 'Molemmat liput pudonneet eikä tiedetä kumpi ensin: tasapeli viimeisellä jaksolla, ja aina nopeassa ja pikashakissa.',
+      p5: 'Kelloa ei paineta ennen siirtoa, sormea ei pidetä sen päällä, sitä ei nosteta eikä lyödä.',
+      p6: 'Tuomarin kutsumiseksi pysäytetään molemmat kellot. Mikään muu syy ei oikeuta siihen.',
+    },
+    nulle: {
+      titre: 'Tasapeli: tarjota, vaatia, todeta',
+      p1: 'Tasapeliä tarjotaan oman siirron jälkeen ennen kellon painamista. Vastustaja hyväksyy sanomalla, hylkää siirtämällä. Jatkuva tarjoaminen häiritsee ja siitä rangaistaan.',
+      p2: 'Kolminkertainen toisto: sama asema, sama siirtovuoro, samat linnoitus- ja ohestalyöntioikeudet, kolme kertaa, ei välttämättä peräkkäin.',
+      p3: 'Viisikymmentä siirtoa: viisikymmentä kummaltakin ilman lyöntiä ja sotilaan siirtoa.',
+      p4: 'Vaatiakseen vuorossa oleva kirjoittaa siirron, joka tuottaa aseman, ei tee sitä, pysäyttää kellot ja kutsuu tuomarin. Oikein: tasapeli. Väärin: vastustajalle kaksi minuuttia, ja kirjoitettu siirto on tehtävä.',
+      p5: 'Ilman vaatimusta tuomari julistaa tasapelin viidennestä toistosta tai 75 siirrosta ilman lyöntiä ja sotilaan siirtoa.',
+      p6: 'Kuollut asema: kukaan ei voi enää tehdä mattia (pelkkä kuningas, kuningas ja lähetti, kuningas ja ratsu). Peli on heti tasan, vaikka lippu putoaisi myöhemmin.',
+      p7: 'Täällä verkossa: kolminkertainen toisto ja viidenkymmenen siirron sääntö toimivat itsestään, ilman vaatimusta. Lipun pudotessa pätee artiklan 6.9 varaus: tasapeli, jos vastustaja ei voinut enää tehdä mattia.',
+    },
+    'coups-speciaux': {
+      titre: 'Linnoitus, korotus, ohestalyönti',
+      p1: 'Ei linnoitusta, jos kuningas tai torni on jo liikkunut, jos kuningas on shakissa, kulkee uhatun ruudun yli tai päätyy sellaiseen. Torni sen sijaan saa olla uhattuna tai kulkea uhatun ruudun yli.',
+      p2: 'Korotus on pakollinen ja nappula vapaasti valittava, ei välttämättä kuningatar. Valinta on tehty, kun uusi nappula koskettaa ruutua.',
+      p3: 'Ylösalaisin oleva torni on torni. Jos haluamasi nappula puuttuu, pysäytä kellot ja pyydä sitä tuomarilta.',
+      p4: 'Ohestalyönti on mahdollinen vain heti sotilaan kaksoisaskelta seuraavalla siirrolla.',
+    },
+    notation: {
+      titre: 'Pelin kirjaaminen',
+      p1: 'Kirjataan siirto siirrolta, luettavasti ja algebrallisesti, omat ja vastustajan. Siirtoa ei saa kirjoittaa ennen sen tekemistä, paitsi tasapeliä vaadittaessa.',
+      p2: 'Alle viisi minuuttia eikä vähintään kolmenkymmenen sekunnin lisäystä: kirjaamisen saa lopettaa. Pöytäkirja täydennetään aikarajan jälkeen.',
+      p3: 'Kirjaaminen ei ole pakollista.',
+      p4: 'Pöytäkirja kuuluu järjestäjälle. Lopuksi molemmat pelaajat kirjoittavat tuloksen ja allekirjoittavat.',
+    },
+    telephone: {
+      titre: 'Puhelimet, poistuminen, käytös',
+      p1: 'Puhelimet ja kaikki viestivät laitteet: kielletty pelialueella. Säännöt voivat sallia suljetun laitteen laukussa, ulottumattomissa.',
+      p2: 'Puhelin, joka soi tai jota käsitellään: tappio, elleivät säännöt määrää lievempää. Vastustaja voittaa, tai tasapeli, jos matti ei ole mahdollinen.',
+      p3: 'Vuorossa oleva ei poistu pelialueelta. Kukaan ei poistu sieltä ilman tuomarin lupaa.',
+      p4: 'Ei muistiinpanoja, ei analyysiä salissa, ei ulkopuolisten neuvoja, ei mitään vastustajaa häiritsevää. Tuomarin ohjeen rikkominen on jo itsessään rike.',
+    },
+    resultat: {
+      titre: 'Myöhästyminen, luovutus, tulos',
+      p1: 'Myöhästyminen: sallittu aika on turnauksen säännöissä, FIDEllä oletuksena nolla, ranskalaisissa säännöissä usein kolmekymmentä minuuttia tai tunti. Sen jälkeen tappio, ellei tuomari päätä toisin.',
+      p2: 'Matti päättää pelin siirron hetkellä, jos siirto on laillinen: sen jälkeen pudonnut lippu ei muuta mitään.',
+      p3: 'Luovutetaan sanomalla se. Kuninkaan kaataminen tai käden ojentaminen ei ole tulos: se ilmoitetaan ja sitten kirjoitetaan.',
+      p4: 'Tuomarin rangaistukset lievimmästä alkaen: varoitus, lisäaika vastustajalle, ajan vähennys, tappio, sulkeminen turnauksesta.',
+    },
   },
 
   paliers: {

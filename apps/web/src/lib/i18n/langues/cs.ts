@@ -3220,8 +3220,78 @@ export const cs: Traduction = {
 
   arbitrage: {
     title: 'Pomůcka pro rozhodčí',
+    intro:
+      'Situace z turnajů a co o nich říkají Pravidla šachu FIDE, vydání 2023. Řád turnaje může některé body upřesnit a má přednost. V pochybnostech zastav hodiny a zavolej rozhodčího.',
+    sections: 'Oddíly',
+    disclaimer:
+      'Souhrn, ne oficiální text: platí Pravidla šachu FIDE v aktuálním znění a každá soutěž může přidat vlastní ustanovení.',
+    paceSlow: 'Vážné',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Dotknuto — hráno',
+      p1: 'Úmyslně dotčenou vlastní figurou se musí táhnout a soupeřovu brát, pokud to dovoluje přípustný tah.',
+      p2: 'Kdo chce figuru srovnat, řekne „upravuji“ dřív, než se jí dotkne, a jen když je na tahu.',
+      p3: 'Tah je proveden, když je figura puštěna na pole, a dokončen po stisku hodin. Mezi tím není cesty zpět.',
+      p4: 'Při rošádě se nejdřív bere král, nebo král a věž zároveň. Když se první dotkneš věže, tímto tahem s ní už rošovat nejde: musíš jí táhnout.',
+      p5: 'Táhne se jednou rukou a toutéž rukou se mačkají hodiny.',
+    },
+    'coup-illegal': {
+      titre: 'Nepřípustný tah',
+      p1: 'Král ponechaný v šachu, figura mimo svou linii, nedovolená rošáda, zapomenutá proměna: vrací se pozice před tahem a na dotčené platí „dotknuto — hráno“.',
+      p2: 'První dokončený nepřípustný tah: soupeř dostane dvě minuty. Druhý u stejného hráče: prohra, nebo remíza, když soupeř nemůže dát mat.',
+      p3: 'Jakmile si toho někdo všimne, i o několik tahů později: vrací se pozice před ním.',
+      p4: 'Jen dokud soupeř neprovedl další tah. Potom nepřípustný tah platí a hraje se dál.',
+      p5: 'Král se nikdy nebere: vzít krále je nepřípustný tah, ne výhra.',
+      p6: 'Hrát oběma rukama nebo zmáčknout hodiny bez tahu se trestá jako nepřípustný tah.',
+    },
+    pendule: {
+      titre: 'Hodiny a praporek',
+      p1: 'Praporek spadl, partie je prohraná, ledaže soupeř nemůže dát mat žádnou řadou přípustných tahů: remíza.',
+      p2: 'Rozhodčí zjistí pád praporku a oznámí ho.',
+      p3: 'Není-li rozhodčí u každé šachovnice, reklamuje pád hráč; rozhodčí na něj neupozorní.',
+      p4: 'Spadly oba a neví se, který dřív: remíza v poslední části, v rapidu a blesku vždy.',
+      p5: 'Hodiny se nemačkají před tahem, nedrží se na nich prst, nezvedají se a nebouchá se do nich.',
+      p6: 'K přivolání rozhodčího se zastaví oboje hodiny. Žádný jiný důvod to nedovoluje.',
+    },
+    nulle: {
+      titre: 'Remíza: nabídnout, reklamovat, zjistit',
+      p1: 'Remíza se nabízí po vlastním tahu a před stiskem hodin. Soupeř přijme slovem, odmítne tahem. Neustálé nabízení ruší a trestá se.',
+      p2: 'Trojí opakování: stejná pozice, stejná strana na tahu, stejná práva na rošádu a braní mimochodem, třikrát, ne nutně po sobě.',
+      p3: 'Padesát tahů: padesát na každé straně bez braní a tahu pěšcem.',
+      p4: 'Kdo reklamuje, je na tahu, zapíše tah, který pozici vytvoří, nezahraje ho, zastaví hodiny a zavolá rozhodčího. Správně: remíza. Chybně: soupeři dvě minuty a zapsaný tah se musí zahrát.',
+      p5: 'Bez reklamace vyhlásí rozhodčí remízu při pátém opakování nebo po 75 tazích bez braní a tahu pěšcem.',
+      p6: 'Mrtvá pozice: mat už nemůže dát nikdo (samotný král, král a střelec, král a jezdec). Partie je hned remíza, i když pak spadne praporek.',
+      p7: 'Tady online: trojí opakování a padesát tahů se uplatní samy, bez reklamace. Při pádu praporku platí výjimka z článku 6.9: remíza, když soupeř už nemohl dát mat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rošáda, proměna, braní mimochodem',
+      p1: 'Rošáda nejde, když král nebo věž už táhli, když je král v šachu, prochází napadeným polem nebo na něm skončí. Věž naopak napadená být může a přes napadené pole projít smí.',
+      p2: 'Proměna je povinná a figura libovolná, ne nutně dáma. Volba platí, jakmile se nová figura dotkne pole.',
+      p3: 'Věž vzhůru nohama je věž. Chybí-li figura, zastav hodiny a řekni o ni rozhodčímu.',
+      p4: 'Braní mimochodem jde jen v tahu hned po dvojkroku pěšce.',
+    },
+    notation: {
+      titre: 'Zápis partie',
+      p1: 'Zapisuje se tah po tahu, čitelně, v algebraické notaci, své i soupeřovy. Zapsat svůj tah předem je zakázáno, kromě reklamace remízy.',
+      p2: 'Pod pět minut a bez přídavku aspoň třiceti vteřin smíš přestat zapisovat. Po časové kontrole se zápis doplní.',
+      p3: 'Zapisovat není povinné.',
+      p4: 'Partiář patří pořadateli. Nakonec na něj oba hráči napíšou výsledek a podepíšou se.',
+    },
+    telephone: {
+      titre: 'Telefony, odchod, chování',
+      p1: 'Telefony a vše, co komunikuje: v hracím prostoru zakázáno. Řád může povolit vypnutý přístroj v tašce, mimo dosah.',
+      p2: 'Telefon zazvoní nebo s ním někdo zachází: prohra, pokud řád nestanoví mírnější trest. Vyhrává soupeř, nebo remíza, když mat dát nemůže.',
+      p3: 'Kdo je na tahu, neopouští hrací prostor. Nikdo ho neopouští bez souhlasu rozhodčího.',
+      p4: 'Žádné poznámky, analýza v sále, rady třetích osob ani nic, co ruší soupeře. Neposlechnout rozhodčího je samo o sobě přestupek.',
+    },
+    resultat: {
+      titre: 'Zpoždění, vzdání, výsledek',
+      p1: 'Zpoždění: toleranci určuje řád turnaje, u FIDE běžně nula, ve francouzských řádech často třicet minut nebo hodina. Pak kontumace, pokud rozhodčí nerozhodne jinak.',
+      p2: 'Mat ukončí partii v okamžiku tahu, je-li přípustný: praporek spadlý potom nic nemění.',
+      p3: 'Vzdává se slovem. Položit krále nebo podat ruku není výsledek: oznámí se a pak zapíše.',
+      p4: 'Tresty rozhodčího od nejmírnějšího: napomenutí, čas navíc soupeři, odečtený čas, prohra, vyloučení z turnaje.',
+    },
   },
 
   paliers: {

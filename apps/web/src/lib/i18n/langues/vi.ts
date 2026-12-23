@@ -3168,8 +3168,78 @@ export const vi: Traduction = {
 
   arbitrage: {
     title: 'Ghi nhớ cho trọng tài',
+    intro:
+      'Các tình huống gặp ở giải đấu và những gì Luật Cờ vua FIDE, bản 2023, nói về chúng. Điều lệ giải có thể quy định rõ thêm một số điểm và được ưu tiên. Khi nghi ngờ, hãy dừng đồng hồ và gọi trọng tài.',
+    sections: 'Các phần',
+    disclaimer:
+      'Đây là bản tóm tắt, không phải văn bản chính thức: Luật Cờ vua FIDE hiện hành là căn cứ, và mỗi giải có thể thêm quy định riêng.',
+    paceSlow: 'Cờ chậm',
     paceRapid: 'Cờ nhanh',
     paceBlitz: 'Cờ chớp',
+    'touche-joue': {
+      titre: 'Chạm quân phải đi',
+      p1: 'Quân cố ý chạm vào thì phải đi nếu là của mình, phải ăn nếu là của đối thủ, miễn là có nước hợp lệ cho phép.',
+      p2: 'Để sửa quân cho ngay ngắn, nói “j’adoube” trước khi chạm, và chỉ khi đến lượt mình.',
+      p3: 'Nước đi được thực hiện khi buông quân ở ô của nó, và hoàn tất khi bấm đồng hồ. Giữa hai lúc đó không được đi lại.',
+      p4: 'Khi nhập thành, chạm vua trước, hoặc chạm vua và xe cùng lúc. Nếu chạm xe trước thì nước này không nhập thành với xe đó được nữa: phải đi xe.',
+      p5: 'Đi quân bằng một tay, và chính tay đó bấm đồng hồ.',
+    },
+    'coup-illegal': {
+      titre: 'Nước đi sai luật',
+      p1: 'Vua vẫn bị chiếu, quân đi chệch đường, nhập thành trái phép, quên phong cấp: trở về thế cờ trước nước đó, và quân đã chạm áp dụng luật chạm quân.',
+      p2: 'Nước sai luật đã hoàn tất lần đầu: đối thủ được thêm hai phút. Lần thứ hai của cùng người chơi: thua, hoặc hòa nếu đối thủ không thể chiếu hết.',
+      p3: 'Ngay khi phát hiện, dù đã qua vài nước: trở về thế cờ trước đó.',
+      p4: 'Chỉ khi đối thủ chưa đi nước tiếp theo. Sau đó nước sai luật vẫn có hiệu lực và ván cờ tiếp tục.',
+      p5: 'Không bao giờ được ăn vua: ăn vua là nước sai luật, không phải chiến thắng.',
+      p6: 'Đi bằng hai tay, hoặc bấm đồng hồ khi chưa đi, bị phạt như nước sai luật.',
+    },
+    pendule: {
+      titre: 'Đồng hồ và hết giờ',
+      p1: 'Hết giờ là thua, trừ khi đối thủ không thể chiếu hết bằng bất kỳ chuỗi nước hợp lệ nào: hòa.',
+      p2: 'Trọng tài xác nhận hết giờ và thông báo.',
+      p3: 'Nếu không có trọng tài ở từng bàn, người chơi phải tự khiếu nại; trọng tài không nhắc.',
+      p4: 'Cả hai cùng hết giờ mà không rõ ai trước: hòa ở giai đoạn cuối, và luôn hòa trong cờ nhanh và cờ chớp.',
+      p5: 'Không bấm đồng hồ trước khi đi, không để ngón tay trên đó, không nhấc lên, không đập.',
+      p6: 'Để gọi trọng tài, dừng cả hai đồng hồ. Không lý do nào khác được phép dừng.',
+    },
+    nulle: {
+      titre: 'Hòa cờ: đề nghị, yêu cầu, xác nhận',
+      p1: 'Đề nghị hòa sau khi đi và trước khi bấm đồng hồ. Đối thủ đồng ý bằng lời, từ chối bằng cách đi quân. Đề nghị liên tục là quấy rầy và bị phạt.',
+      p2: 'Lặp lại ba lần: cùng thế cờ, cùng bên đến lượt, cùng quyền nhập thành và bắt tốt qua đường, ba lần, không cần liên tiếp.',
+      p3: 'Năm mươi nước: mỗi bên năm mươi nước không ăn quân và không đi tốt.',
+      p4: 'Để yêu cầu, người đến lượt ghi nước tạo ra thế cờ đó, không đi, dừng đồng hồ và gọi trọng tài. Đúng: hòa. Sai: đối thủ thêm hai phút, và phải đi nước đã ghi.',
+      p5: 'Không có yêu cầu, trọng tài tuyên bố hòa khi lặp lại lần thứ năm hoặc sau 75 nước không ăn quân và không đi tốt.',
+      p6: 'Thế cờ chết: không ai còn chiếu hết được (chỉ còn vua, vua và tượng, vua và mã). Hòa ngay, dù sau đó có người hết giờ.',
+      p7: 'Ở đây, trực tuyến: lặp lại ba lần và luật năm mươi nước tự động áp dụng, không cần yêu cầu. Khi hết giờ, áp dụng ngoại lệ của điều 6.9: hòa nếu đối thủ không còn chiếu hết được.',
+    },
+    'coups-speciaux': {
+      titre: 'Nhập thành, phong cấp, bắt tốt qua đường',
+      p1: 'Không được nhập thành nếu vua hoặc xe đã đi, nếu vua đang bị chiếu, đi qua ô bị tấn công hoặc dừng ở đó. Xe thì có thể đang bị tấn công hoặc đi qua ô bị tấn công.',
+      p2: 'Phong cấp là bắt buộc và quân do bạn chọn, không nhất thiết là hậu. Lựa chọn đã xong khi quân mới chạm ô.',
+      p3: 'Xe lật ngược vẫn là xe. Nếu thiếu quân bạn muốn, dừng đồng hồ và xin trọng tài.',
+      p4: 'Chỉ bắt tốt qua đường được ở nước ngay sau khi tốt tiến hai ô.',
+    },
+    notation: {
+      titre: 'Ghi biên bản',
+      p1: 'Ghi từng nước, dễ đọc, bằng ký hiệu đại số, cả của mình và của đối thủ. Cấm ghi nước trước khi đi, trừ khi yêu cầu hòa.',
+      p2: 'Còn dưới năm phút và không được cộng ít nhất ba mươi giây: bạn có thể ngừng ghi. Bổ sung biên bản sau khi qua mốc thời gian.',
+      p3: 'Không bắt buộc ghi.',
+      p4: 'Biên bản thuộc về ban tổ chức. Cuối ván, cả hai ghi kết quả và ký tên.',
+    },
+    telephone: {
+      titre: 'Điện thoại, rời chỗ, ứng xử',
+      p1: 'Điện thoại và mọi thiết bị liên lạc: bị cấm trong khu vực thi đấu. Điều lệ có thể cho phép thiết bị đã tắt, để trong túi, ngoài tầm tay.',
+      p2: 'Điện thoại reo hoặc bị sử dụng: thua, trừ khi điều lệ quy định mức phạt nhẹ hơn. Đối thủ thắng, hoặc hòa nếu không thể chiếu hết.',
+      p3: 'Người đến lượt không rời khu vực thi đấu. Không ai rời khỏi đó nếu trọng tài không đồng ý.',
+      p4: 'Không ghi chú, không phân tích trong phòng đấu, không nhận lời khuyên, không làm gì gây phiền đối thủ. Không nghe trọng tài đã là vi phạm.',
+    },
+    resultat: {
+      titre: 'Đi muộn, đầu hàng, kết quả',
+      p1: 'Đi muộn: thời gian cho phép theo điều lệ giải, FIDE mặc định là không phút, điều lệ của Pháp thường là ba mươi phút hoặc một giờ. Quá hạn thì xử thua, trừ khi trọng tài quyết định khác.',
+      p2: 'Chiếu hết kết thúc ván cờ ngay lúc đi, nếu nước đi hợp lệ: hết giờ sau đó không thay đổi gì.',
+      p3: 'Đầu hàng bằng lời nói. Đặt vua nằm xuống hay chìa tay ra không phải là kết quả: nói ra rồi ghi lại.',
+      p4: 'Các mức phạt của trọng tài, từ nhẹ đến nặng: nhắc nhở, cộng giờ cho đối thủ, trừ giờ, xử thua, loại khỏi giải.',
+    },
   },
 
   paliers: {

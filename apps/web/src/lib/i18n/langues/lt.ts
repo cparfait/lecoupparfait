@@ -3166,8 +3166,78 @@ export const lt: Traduction = {
 
   arbitrage: {
     title: 'Teisėjo atmintinė',
+    intro:
+      'Situacijos, pasitaikančios turnyruose, ir ką apie jas sako FIDE šachmatų taisyklės, 2023 m. leidimas. Turnyro nuostatai gali patikslinti kai kuriuos punktus, ir jie svarbesni. Kilus abejonių, sustabdyk laikrodžius ir kviesk teisėją.',
+    sections: 'Skyriai',
+    disclaimer:
+      'Tai santrauka, o ne oficialus tekstas: galioja dabartinės FIDE šachmatų taisyklės, o kiekvienos varžybos gali pridėti savo nuostatų.',
+    paceSlow: 'Klasikiniai',
     paceRapid: 'Greitieji',
     paceBlitz: 'Žaibo',
+    'touche-joue': {
+      titre: 'Palietei — eik',
+      p1: 'Tyčia paliesta sava figūra reikia eiti, o varžovo figūrą reikia kirsti, jei tai leidžia taisyklingas ėjimas.',
+      p2: 'Norint pataisyti figūrą, prieš paliečiant sakoma „taisau“, ir tik savo ėjimo metu.',
+      p3: 'Ėjimas padarytas, kai figūra paleista langelyje, ir užbaigtas, kai paspaustas laikrodis. Tarp jų kelio atgal nėra.',
+      p4: 'Rokiruojantis pirma paliečiamas karalius arba karalius ir bokštas kartu. Palietus pirma bokštą, tuo ėjimu su juo rokiruotis nebegalima: juo reikia eiti.',
+      p5: 'Ėjimas daromas viena ranka, ir ta pačia ranka spaudžiamas laikrodis.',
+    },
+    'coup-illegal': {
+      titre: 'Netaisyklingas ėjimas',
+      p1: 'Karalius paliktas po šachu, figūra nuklydo nuo savo linijos, neleistina rokiruotė, užmirštas virtimas: grįžtama į poziciją prieš ėjimą, o paliestai figūrai taikoma taisyklė „palietei — eik“.',
+      p2: 'Pirmas užbaigtas netaisyklingas ėjimas: dvi minutės varžovui. Antras to paties žaidėjo: pralaimėjimas arba lygiosios, jei varžovas negali duoti mato.',
+      p3: 'Vos pastebėjus, net po kelių ėjimų: grįžtama į poziciją prieš jį.',
+      p4: 'Tik kol varžovas nepadarė kito ėjimo. Vėliau netaisyklingas ėjimas lieka galioti ir partija tęsiama.',
+      p5: 'Karalius niekada nekertamas: jį nukirsti yra netaisyklingas ėjimas, o ne pergalė.',
+      p6: 'Žaidimas abiem rankomis ar laikrodžio paspaudimas be ėjimo baudžiamas kaip netaisyklingas ėjimas.',
+    },
+    pendule: {
+      titre: 'Laikrodis ir vėliavėlė',
+      p1: 'Vėliavėlė nukrito, partija pralaimėta, nebent varžovas negali duoti mato jokia taisyklingų ėjimų seka: lygiosios.',
+      p2: 'Teisėjas nustato vėliavėlės kritimą ir jį paskelbia.',
+      p3: 'Jei prie kiekvienos lentos nėra teisėjo, apie kritimą pareiškia žaidėjas; teisėjas to nenurodo.',
+      p4: 'Nukrito abi ir nežinia, kuri pirma: paskutiniame etape lygiosios, o greituosiuose ir žaibo visada.',
+      p5: 'Laikrodis nespaudžiamas prieš ėjimą, pirštas ant jo nelaikomas, jis nekilnojamas ir nedaužomas.',
+      p6: 'Teisėjui pakviesti sustabdomi abu laikrodžiai. Jokia kita priežastis to neleidžia.',
+    },
+    nulle: {
+      titre: 'Lygiosios: siūlyti, reikalauti, nustatyti',
+      p1: 'Lygiosios siūlomos po savo ėjimo ir prieš spaudžiant laikrodį. Varžovas sutinka žodžiu, atsisako ėjimu. Nuolatinis siūlymas trukdo ir baudžiamas.',
+      p2: 'Trijų kartų pasikartojimas: ta pati pozicija, ta pati eilė eiti, tos pačios rokiruotės ir kirtimo prasilenkiant teisės, tris kartus, nebūtinai iš eilės.',
+      p3: 'Penkiasdešimt ėjimų: po penkiasdešimt kiekvienos pusės be kirtimo ir be pėstininko ėjimo.',
+      p4: 'Reikalaudamas žaidėjas, kurio eilė, užrašo ėjimą, sukuriantį poziciją, jo nedaro, sustabdo laikrodžius ir kviečia teisėją. Teisingai: lygiosios. Klaidingai: dvi minutės varžovui, o užrašytą ėjimą reikia padaryti.',
+      p5: 'Be reikalavimo teisėjas skelbia lygiąsias po penkto pasikartojimo arba po 75 ėjimų be kirtimo ir be pėstininko ėjimo.',
+      p6: 'Mirusi pozicija: mato nebegali duoti niekas (vienas karalius, karalius ir rikis, karalius ir žirgas). Partija iškart baigiasi lygiosiomis, net jei vėliau nukrinta vėliavėlė.',
+      p7: 'Čia, internete: trijų kartų pasikartojimas ir penkiasdešimties ėjimų taisyklė taikomi savaime, be reikalavimo. Nukritus vėliavėlei galioja 6.9 straipsnio išlyga: lygiosios, jei varžovas nebegalėjo duoti mato.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokiruotė, virtimas, kirtimas prasilenkiant',
+      p1: 'Rokiruotis negalima, jei karalius ar bokštas jau ėjo, jei karalius po šachu, eina per puolamą langelį arba į jį atsistoja. Bokštas gali būti puolamas ar eiti per puolamą langelį.',
+      p2: 'Virtimas privalomas, o figūra pasirenkama, nebūtinai valdovė. Pasirinkta, kai naujoji figūra paliečia langelį.',
+      p3: 'Apverstas bokštas yra bokštas. Jei norimos figūros nėra, sustabdyk laikrodžius ir paprašyk jos teisėjo.',
+      p4: 'Kirsti prasilenkiant galima tik ėjimu iškart po pėstininko dvigubo žingsnio.',
+    },
+    notation: {
+      titre: 'Partijos užrašymas',
+      p1: 'Rašomas ėjimas po ėjimo, įskaitomai, algebrine notacija, savo ir varžovo. Draudžiama užrašyti ėjimą prieš jį darant, išskyrus reikalaujant lygiųjų.',
+      p2: 'Likus mažiau nei penkioms minutėms ir be bent trisdešimties sekundžių priedo gali neberašyti. Lapas užpildomas po laiko kontrolės.',
+      p3: 'Rašyti neprivaloma.',
+      p4: 'Partijos lapas priklauso rengėjui. Pabaigoje abu žaidėjai įrašo rezultatą ir pasirašo.',
+    },
+    telephone: {
+      titre: 'Telefonai, išėjimas, elgesys',
+      p1: 'Telefonai ir visi ryšio įrenginiai žaidimo zonoje draudžiami. Nuostatai gali leisti išjungtą įrenginį krepšyje, nepasiekiamoje vietoje.',
+      p2: 'Telefonas suskamba ar paimamas į rankas: pralaimėjimas, jei nuostatai nenumato švelnesnės bausmės. Laimi varžovas arba lygiosios, jei jis negali duoti mato.',
+      p3: 'Žaidėjas, kurio eilė, nepalieka žaidimo zonos. Niekas jos nepalieka be teisėjo leidimo.',
+      p4: 'Jokių užrašų, analizės salėje, kitų patarimų, nieko, kas trukdo varžovui. Neklausyti teisėjo jau yra pažeidimas.',
+    },
+    resultat: {
+      titre: 'Vėlavimas, pasidavimas, rezultatas',
+      p1: 'Vėlavimas: leistiną laiką nustato turnyro nuostatai, FIDE pagal nutylėjimą nulis, prancūzų nuostatuose dažnai trisdešimt minučių ar valanda. Vėliau pralaimėjimas, jei teisėjas nenusprendžia kitaip.',
+      p2: 'Matas baigia partiją tą pačią akimirką, jei ėjimas taisyklingas: vėliau nukritusi vėliavėlė nieko nekeičia.',
+      p3: 'Pasiduodama žodžiu. Paguldyti karalių ar ištiesti ranką nėra rezultatas: jis paskelbiamas, paskui užrašomas.',
+      p4: 'Teisėjo bausmės nuo švelniausios: įspėjimas, laikas varžovui, laiko atėmimas, pralaimėjimas, pašalinimas iš turnyro.',
+    },
   },
 
   paliers: {

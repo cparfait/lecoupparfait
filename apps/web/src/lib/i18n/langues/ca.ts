@@ -3205,8 +3205,78 @@ export const ca: Traduction = {
 
   arbitrage: {
     title: "Guia d'arbitratge",
+    intro:
+      "Les situacions que es donen als tornejos i què en diuen les Lleis dels Escacs de la FIDE, edició 2023. El reglament del torneig pot precisar alguns punts: preval. En cas de dubte, atura els rellotges i crida l'àrbitre.",
+    sections: 'Seccions',
+    disclaimer:
+      'Un resum, no el text oficial: valen les Lleis dels Escacs de la FIDE en la versió vigent, i cada competició pot afegir normes pròpies.',
+    paceSlow: 'Lenta',
     paceRapid: 'Ràpida',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Peça tocada',
+      p1: "Una peça tocada expressament s'ha de moure si és teva i capturar si és del rival, sempre que una jugada legal ho permeti.",
+      p2: 'Per centrar una peça es diu «composo» abans de tocar-la, i només quan és el teu torn.',
+      p3: "La jugada està feta quan deixes la peça a la casella i completada quan prems el rellotge. Entre una cosa i l'altra no hi ha marxa enrere.",
+      p4: "Per enrocar es toca primer el rei, o el rei i la torre alhora. Si toques primer la torre, en aquella jugada ja no pots enrocar amb ella: l'has de moure.",
+      p5: 'La jugada es fa amb una sola mà, i aquesta mateixa mà prem el rellotge.',
+    },
+    'coup-illegal': {
+      titre: 'Jugada il·legal',
+      p1: "Rei deixat en escac, peça fora de la seva línia, enroc no permès, promoció oblidada: es torna a la posició anterior i s'aplica la regla de la peça tocada.",
+      p2: 'Primera jugada il·legal completada: dos minuts més per al rival. Segona del mateix jugador: partida perduda, o taules si el rival no pot fer mat.',
+      p3: 'Tan bon punt es detecta, encara que siguin unes quantes jugades després: es torna a la posició anterior.',
+      p4: 'Només si el rival encara no ha fet la jugada següent. Després, la jugada il·legal val i la partida continua.',
+      p5: 'El rei no es captura mai: capturar-lo és una jugada il·legal, no una victòria.',
+      p6: 'Jugar amb les dues mans o prémer el rellotge sense haver mogut es sanciona com una jugada il·legal.',
+    },
+    pendule: {
+      titre: 'Rellotge i bandera',
+      p1: 'Bandera caiguda, partida perduda, tret que el rival no pugui fer mat amb cap sèrie de jugades legals: taules.',
+      p2: "L'àrbitre constata la caiguda de la bandera i l'anuncia.",
+      p3: "Sense un àrbitre a cada tauler, és el jugador qui ha de reclamar la caiguda; l'àrbitre no l'assenyala.",
+      p4: "Les dues banderes caigudes sense saber quina primer: taules en l'últim període, i sempre en ràpides o blitz.",
+      p5: "No es prem el rellotge abans de moure, no s'hi deixa el dit, no s'aixeca ni s'hi pica.",
+      p6: "Per cridar l'àrbitre s'aturen els dos rellotges. Cap altre motiu ho permet.",
+    },
+    nulle: {
+      titre: 'Les taules: oferir, reclamar, constatar',
+      p1: "S'ofereixen taules després de moure i abans de prémer el rellotge. El rival accepta dient-ho i rebutja movent. Insistir-hi molesta, i es sanciona.",
+      p2: "Triple repetició: la mateixa posició, el mateix torn, els mateixos drets d'enroc i de captura al pas, tres vegades, no necessàriament seguides.",
+      p3: 'Cinquanta jugades: cinquanta per bàndol sense captures ni moviments de peó.',
+      p4: "Per reclamar-les, qui té el torn escriu la jugada que produeix la posició, no la fa, atura els rellotges i crida l'àrbitre. Correcta: taules. Incorrecta: dos minuts per al rival, i s'ha de fer la jugada escrita.",
+      p5: "Sense reclamació, l'àrbitre declara taules a la cinquena repetició o a les setanta-cinc jugades sense captura ni moviment de peó.",
+      p6: "Posició morta: ja ningú no pot fer mat (rei sol, rei i alfil, rei i cavall). La partida és taules a l'instant, encara que després caigui una bandera.",
+      p7: "Aquí, en línia: la triple repetició i les cinquanta jugades s'apliquen soles, sense reclamar. A la caiguda de bandera val la reserva de l'article 6.9: taules si el rival ja no podia fer mat.",
+    },
+    'coups-speciaux': {
+      titre: 'Enroc, promoció, captura al pas',
+      p1: "No hi ha enroc si el rei o la torre ja s'han mogut, si el rei està en escac, o si passa per una casella atacada o hi acaba. La torre, en canvi, pot estar atacada o passar per una casella atacada.",
+      p2: "La promoció és obligatòria i la peça es tria, no ha de ser una dama. L'elecció queda feta quan la nova peça toca la casella.",
+      p3: "Una torre cap per avall és una torre. Si falta la peça que vols, atures els rellotges i la demanes a l'àrbitre.",
+      p4: 'La captura al pas només és possible en la jugada immediatament posterior al doble pas del peó.',
+    },
+    notation: {
+      titre: 'Anotar la partida',
+      p1: "S'anota jugada a jugada, de manera llegible i en notació algebraica, la teva i la del rival. És prohibit anotar la jugada abans de fer-la, tret de reclamar taules.",
+      p2: "Amb menys de cinc minuts i sense un increment d'almenys trenta segons pots deixar d'anotar. La planella es completa passat el control.",
+      p3: 'No és obligatori anotar.',
+      p4: "La planella és de l'organització. Al final, els dos jugadors hi escriuen el resultat i la signen.",
+    },
+    telephone: {
+      titre: 'Telèfons, sortides, conducta',
+      p1: "Telèfons i qualsevol aparell que comuniqui: prohibits a la zona de joc. El reglament pot admetre'n un d'apagat, dins d'una bossa i fora de l'abast.",
+      p2: "Un telèfon que sona o es manipula: partida perduda, tret d'una sanció menor prevista. Guanya el rival, o taules si no pot fer mat.",
+      p3: "Qui té el torn no surt de la zona de joc. Ningú no en surt sense permís de l'àrbitre.",
+      p4: "Ni apunts, ni anàlisi a la sala, ni consells de tercers, ni res que molesti el rival. Desobeir l'àrbitre ja és una falta.",
+    },
+    resultat: {
+      titre: 'Retard, abandó, resultat',
+      p1: "Retard: la tolerància és la del reglament del torneig, zero per defecte a la FIDE, sovint trenta minuts o una hora en els reglaments francesos. Passada, partida perduda, tret que l'àrbitre decideixi una altra cosa.",
+      p2: 'El mat acaba la partida en el moment en què es juga, si la jugada és legal: una bandera que cau després no canvia res.',
+      p3: "S'abandona dient-ho. Ajeure el rei o allargar la mà no és un resultat: s'anuncia i després s'escriu.",
+      p4: "Les sancions de l'àrbitre, de la més lleu a la més greu: advertiment, temps per al rival, temps restat, partida perduda, expulsió del torneig.",
+    },
   },
 
   paliers: {
