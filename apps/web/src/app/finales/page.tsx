@@ -41,6 +41,7 @@ import {
   type EndgamePosition,
   type EndgameProgress,
 } from '@/lib/game/useEndgames.ts'
+import { nomDuMateriel } from '@/lib/game/materiel.ts'
 import { useChessGame } from '@/lib/game/useChessGame.ts'
 import { useBotPlayer } from '@/lib/game/useBotPlayer.ts'
 import { BOT_LEVELS } from '@coupparfait/core'
@@ -49,6 +50,7 @@ import { langueDuTexte, speak } from '@/lib/speech.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { VoiceQuickToggle } from '@/components/layout/VoiceQuickToggle.tsx'
 import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 type Screen =
@@ -188,7 +190,9 @@ function FamilyList({
 
               <span className="min-w-0 flex-1">
                 <span className="flex flex-wrap items-baseline gap-2">
-                  <span className="font-display text-base font-semibold">{family.nameFr}</span>
+                  <span className="font-display text-base font-semibold">
+                    {tCoeur(t, `endgames.familles.${family.id}.nom`)}
+                  </span>
                   <Chip>{t('endgames.configurations', { n: family.groups.length })}</Chip>
                   {stats.solved > 0 && (
                     <span className="text-xs tabular-nums text-accent">
@@ -197,7 +201,7 @@ function FamilyList({
                   )}
                 </span>
                 <span className="mt-1 line-clamp-2 block text-[14px] leading-snug text-muted">
-                  {family.blurb}
+                  {tCoeur(t, `endgames.familles.${family.id}.texte`)}
                 </span>
                 {percent > 0 && (
                   <span className="mt-2.5 block h-1 overflow-hidden rounded-full bg-surface-strong">
@@ -253,6 +257,7 @@ function GroupList({
   onPick: (group: EndgameGroup, index: number) => void
 }) {
   const t = useT()
+  const { locale } = useI18n()
   return (
     <div className="page">
       <button
@@ -270,9 +275,11 @@ function GroupList({
           size={22}
           className="shrink-0 text-[var(--rub-apprendre)]"
         />
-        {family.nameFr}
+        {tCoeur(t, `endgames.familles.${family.id}.nom`)}
       </h1>
-      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">{family.blurb}</p>
+      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+        {tCoeur(t, `endgames.familles.${family.id}.texte`)}
+      </p>
 
       <div className="mt-6 space-y-2">
         {family.groups.map((group) => {
@@ -282,9 +289,8 @@ function GroupList({
               <div className="flex items-baseline justify-between gap-3 px-4 py-2.5">
                 <span className="min-w-0">
                   <span className="block truncate text-sm font-semibold first-letter:uppercase">
-                    {group.nameFr}
+                    {nomDuMateriel(t, locale, group)}
                   </span>
-                  <span className="block truncate text-[12px] text-faint">{group.name}</span>
                 </span>
                 <span className="shrink-0 text-xs tabular-nums text-muted">
                   {deGaucheADroite(`${solved.size} / ${group.positions.length}`)}
@@ -373,6 +379,7 @@ function EndgameTrainer({
   onNext: () => void
 }) {
   const t = useT()
+  const { locale } = useI18n()
   const position = group.positions[index]!
   const voiceEnabled = usePreferences((state) => state.voiceEnabled)
 
@@ -471,12 +478,14 @@ function EndgameTrainer({
           className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
         >
           <ArrowLeft size={15} aria-hidden />
-          {family.nameFr}
+          {tCoeur(t, `endgames.familles.${family.id}.nom`)}
         </button>
         <span className="text-faint" aria-hidden>
           /
         </span>
-        <span className="text-sm font-medium first-letter:uppercase">{group.nameFr}</span>
+        <span className="text-sm font-medium first-letter:uppercase">
+          {nomDuMateriel(t, locale, group)}
+        </span>
         <Chip className="ml-auto">
           {deGaucheADroite(`${index + 1} / ${group.positions.length}`)}
         </Chip>

@@ -2372,6 +2372,8 @@ export const nb: Traduction = {
     pieceRook: 'Tårn',
     pieceBishop: 'Løper',
     pieceKnight: 'Springer',
+    pieceKing: 'Konge',
+    piecePawn: 'Bonde',
     disconnect: 'Koble fra',
     upsideDown: 'Brettet står motsatt vei: det tar vi hensyn til, ikke endre noe.',
     noLeds: 'Brettet har ingen lys: feltene som må rettes, står her.',

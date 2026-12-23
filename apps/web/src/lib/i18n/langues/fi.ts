@@ -2366,6 +2366,8 @@ export const fi: Traduction = {
     pieceRook: 'Torni',
     pieceBishop: 'Lähetti',
     pieceKnight: 'Ratsu',
+    pieceKing: 'Kuningas',
+    piecePawn: 'Sotilas',
     disconnect: 'Katkaise yhteys',
     upsideDown: 'Lauta on toisin päin: se on huomioitu, älä muuta mitään.',
     noLeds: 'Laudassa ei ole valoja: korjattavat ruudut luetellaan tässä.',

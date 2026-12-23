@@ -2434,6 +2434,8 @@ export const uk: Traduction = {
     pieceRook: 'Тура',
     pieceBishop: 'Слон',
     pieceKnight: 'Кінь',
+    pieceKing: 'Король',
+    piecePawn: 'Пішак',
     disconnect: "Від'єднати",
     upsideDown: 'Дошка стоїть навпаки: це враховано, нічого міняти не треба.',
     noLeds: 'Ця дошка не має підсвітки: поля для виправлення показано тут.',

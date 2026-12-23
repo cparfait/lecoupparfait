@@ -2354,6 +2354,8 @@ export const ka: Traduction = {
     pieceRook: 'ეტლი',
     pieceBishop: 'კუ',
     pieceKnight: 'მხედარი',
+    pieceKing: 'მეფე',
+    piecePawn: 'პაიკი',
     disconnect: 'გათიშვა',
     upsideDown: 'დაფა შებრუნებით დგას: გათვალისწინებულია, არაფერი შეცვალო.',
     noLeds: 'ამ დაფას ნათურები არ აქვს: გასასწორებელი უჯრები აქ წერია.',

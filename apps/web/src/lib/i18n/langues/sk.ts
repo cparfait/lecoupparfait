@@ -2334,6 +2334,8 @@ export const sk: Traduction = {
     pieceRook: 'Veža',
     pieceBishop: 'Strelec',
     pieceKnight: 'Jazdec',
+    pieceKing: 'Kráľ',
+    piecePawn: 'Pešiak',
     disconnect: 'Odpojiť',
     upsideDown: 'Šachovnica stojí opačne: počítame s tým, nič nemeň.',
     noLeds: 'Táto šachovnica nemá diódy: polia na opravu sú vypísané tu.',

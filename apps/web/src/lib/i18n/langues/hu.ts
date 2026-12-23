@@ -2461,6 +2461,8 @@ export const hu: Traduction = {
     pieceRook: 'Bástya',
     pieceBishop: 'Futó',
     pieceKnight: 'Huszár',
+    pieceKing: 'Király',
+    piecePawn: 'Gyalog',
     disconnect: 'Leválasztás',
     upsideDown: 'A tábla fordítva áll: figyelembe vesszük, ne változtass semmin.',
     noLeds: 'Ezen a táblán nincsenek fények: a javítandó mezőket itt soroljuk fel.',

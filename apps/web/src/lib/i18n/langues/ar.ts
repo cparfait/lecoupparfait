@@ -2383,6 +2383,8 @@ export const ar: Traduction = {
     pieceRook: 'رخ',
     pieceBishop: 'فيل',
     pieceKnight: 'حصان',
+    pieceKing: 'ملك',
+    piecePawn: 'بيدق',
     disconnect: 'قطع الاتصال',
     upsideDown: 'الرقعة موضوعة بالعكس: أخذنا ذلك في الحسبان، لا تغيّر شيئًا.',
     noLeds: 'لا أضواء في هذه الرقعة: المربعات المطلوب تصحيحها مكتوبة هنا.',

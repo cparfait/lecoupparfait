@@ -1956,6 +1956,48 @@ export const nl: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Elementaire mats',
+        texte:
+          'Een kale koning mat zetten: met de dame, met een toren, met twee torens, met twee lopers en ten slotte met loper en paard, het enige mat dat een echte methode vraagt. Zonder deze technieken heb je niets aan materiaalwinst.',
+      },
+      pawn: {
+        nom: 'Pionneneindspelen',
+        texte:
+          'Alleen koningen en pionnen. Ze lijken het eenvoudigst en zijn het meest genadeloos: één onnauwkeurige zet maakt van winst remise. Hier leer je de oppositie en de regel van het vierkant.',
+      },
+      bishop: {
+        nom: 'Lopereindspelen',
+        texte:
+          'De loper is sterk in open stellingen, maar beheerst maar de helft van de velden. Vandaar de valkuil van de loper van de verkeerde kleur, die eindspelen met een pion meer remise maakt.',
+      },
+      knight: {
+        nom: 'Paardeneindspelen',
+        texte:
+          'Het paard is traag: het heeft meerdere zetten nodig om het bord over te steken. In deze eindspelen telt de plaats van de koning veel meer dan die van het paard.',
+      },
+      'knight-bishop': {
+        nom: 'Loper tegen paard',
+        texte:
+          'Het klassieke duel. Open stelling en pionnen op beide vleugels: de loper heerst. Gesloten stelling en vaste pionnen: het paard is in het voordeel.',
+      },
+      'rook-pawn': {
+        nom: 'Toreneindspelen met pionnen',
+        texte:
+          'Verreweg de meest voorkomende in de praktijk. Lucena, Philidor, de toren achter de vrijpion: een paar sleutelstellingen volstaan om honderden partijen te redden of te winnen.',
+      },
+      'rook-pieces': {
+        nom: 'Toren tegen stukken',
+        texte:
+          'Toren tegen loper, tegen paard, tegen twee lichte stukken. Ongelijke krachten, waarbij punten tellen bijna niets zegt.',
+      },
+      queen: {
+        nom: 'Dame-eindspelen',
+        texte:
+          'De dame geeft schaak na schaak: deze eindspelen worden op het scherp van de snede gespeeld, tussen gedwongen winst en eeuwig schaak.',
+      },
+    },
     configurations: '{n} configuraties',
     solvedOf: '{n} / {total} opgelost',
     drawHeld: 'Remise gehouden!',
@@ -2173,6 +2215,104 @@ export const nl: Traduction = {
     footer:
       '{parties} partijen · zet {coup} van {total} gedekt · het tweede percentage is de score van wie aan zet is, remise telt half.',
     masterGames: 'Meesterpartijen',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'De stukken en hun weg',
+      objectif: 'Elk stuk kunnen zetten en schaakmat herkennen.',
+    },
+    c2: {
+      titre: 'Niets laten hangen',
+      objectif: 'Voor elke zet nagaan wat je tegenstander kan slaan.',
+    },
+    c3: {
+      titre: 'Je stukken in het spel brengen',
+      objectif: 'Ontwikkelen, rokeren, het centrum bezetten, in die volgorde.',
+    },
+    c4: {
+      titre: 'De vork en de penning',
+      objectif: 'De twee motieven herkennen die de meeste partijen winnen.',
+    },
+    c5: {
+      titre: 'Een gewonnen partij afmaken',
+      objectif: 'Mat geven met de dame, daarna met de toren. Zonder aarzelen.',
+    },
+    c6: {
+      titre: 'Standhouden tegen een aanval',
+      objectif: 'Geen paniek: verdedigen, dan toeslaan in het centrum.',
+    },
+    c7: {
+      titre: 'Het materiaal tellen',
+      objectif: 'Weten of een ruil goed is voordat je hem doet.',
+    },
+    c8: {
+      titre: 'Een eigen opening',
+      objectif: 'De eerste acht zetten zonder nadenken spelen, met beide kleuren.',
+    },
+    c9: {
+      titre: 'Een gambiet aannemen of weigeren',
+      objectif: 'Kiezen tussen de aangeboden pion en de tijd die hij kost.',
+    },
+    c10: {
+      titre: 'Pionneneindspelen',
+      objectif: 'Het eindspel winnen dat iedereen verliest: koning en pionnen.',
+    },
+    c11: {
+      titre: 'Het plan, niet de zet',
+      objectif: 'Een zwakte bij de tegenstander kiezen en er drie zetten naartoe spelen.',
+    },
+    c12: {
+      titre: 'Zonder vangnet',
+      objectif: 'Een hele partij, zonder hints en zonder commentaar. Alleen jij.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Eerste stap',
+      condition: 'Voltooi hoofdstuk 1',
+    },
+    'sans-faute': {
+      nom: 'Foutloos',
+      condition: 'Haal drie sterren in een hoofdstuk',
+    },
+    triplette: {
+      nom: 'Drieklapper',
+      condition: 'Drie sterren in drie hoofdstukken',
+    },
+    tacticien: {
+      nom: 'Tactisch oog',
+      condition: 'Los 25 puzzels van de carrière op',
+    },
+    erudit: {
+      nom: 'Boekenwijsheid',
+      condition: 'Bekijk alle twaalf lessen van de carrière',
+    },
+    revanche: {
+      nom: 'Revanche',
+      condition: 'Win na drie nederlagen op rij',
+    },
+    expeditif: {
+      nom: 'Sneltrein',
+      condition: 'Win een partij in minder dan 25 zetten',
+    },
+    chirurgien: {
+      nom: 'Vaste hand',
+      condition: 'Win een duel zonder hulp te vragen',
+    },
+    'mi-chemin': {
+      nom: 'Halverwege',
+      condition: 'Bereik hoofdstuk 7',
+    },
+    'sans-filet': {
+      nom: 'Zonder vangnet',
+      condition: 'Voltooi hoofdstuk 12',
+    },
+    couronne: {
+      nom: 'De kroon',
+      condition: 'Voltooi de hele carrière',
+    },
   },
 
   career: {
@@ -2595,6 +2735,8 @@ export const nl: Traduction = {
     pieceRook: 'Toren',
     pieceBishop: 'Loper',
     pieceKnight: 'Paard',
+    pieceKing: 'Koning',
+    piecePawn: 'Pion',
     disconnect: 'Verbinding verbreken',
     upsideDown:
       'Bord andersom opgesteld: daar houden we rekening mee, je hoeft niets te veranderen.',

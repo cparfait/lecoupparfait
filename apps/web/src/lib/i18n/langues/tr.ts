@@ -1918,6 +1918,48 @@ export const tr: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Temel matlar',
+        texte:
+          'Tek kalan şahı mat etmek: vezirle, kaleyle, iki kaleyle, iki fille ve son olarak gerçek bir yöntem isteyen tek mat olan fil ve atla. Bu teknikler olmadan taş kazanmak işe yaramaz.',
+      },
+      pawn: {
+        nom: 'Piyon oyunsonları',
+        texte:
+          'Sadece şahlar ve piyonlar. Görünüşte en basit, aslında en acımasız olanlar: tek bir özensiz hamle kazancı beraberliğe çevirir. Opozisyon ve kare kuralı burada öğrenilir.',
+      },
+      bishop: {
+        nom: 'Fil oyunsonları',
+        texte:
+          'Fil açık konumlarda güçlüdür ama karelerin yalnızca yarısını kontrol eder. Yanlış renkli fil tuzağı buradan gelir: bir piyon fazlayla kazanılacak oyunsonları berabere biter.',
+      },
+      knight: {
+        nom: 'At oyunsonları',
+        texte:
+          'At yavaştır: tahtanın bir ucundan diğerine birkaç hamlede gider. Bu oyunsonlarında şahın yeri, atın yerinden çok daha önemlidir.',
+      },
+      'knight-bishop': {
+        nom: 'File karşı at',
+        texte:
+          'Klasik karşılaşma. Açık konum ve iki kanatta piyonlar: fil üstündür. Kapalı konum ve kilitli piyonlar: at öne geçer.',
+      },
+      'rook-pawn': {
+        nom: 'Kale ve piyon oyunsonları',
+        texte:
+          'Pratikte açık ara en sık görülenler. Lucena, Philidor, geçer piyonun arkasındaki kale: birkaç anahtar konum yüzlerce oyunu kurtarmaya ya da kazanmaya yeter.',
+      },
+      'rook-pieces': {
+        nom: 'Taşlara karşı kale',
+        texte:
+          'File, ata, iki hafif taşa karşı kale. Puan saymanın neredeyse hiçbir şey söylemediği dengesiz güçler.',
+      },
+      queen: {
+        nom: 'Vezir oyunsonları',
+        texte:
+          'Vezir durmadan şah çeker: bu oyunsonları zorunlu kazanç ile sürekli şah arasında, bıçak sırtında oynanır.',
+      },
+    },
     configurations: '{n} düzen',
     solvedOf: '{n} / {total} çözüldü',
     drawHeld: 'Beraberlik korundu!',
@@ -2131,6 +2173,104 @@ export const tr: Traduction = {
     footer:
       '{parties} oyun · kapsanan {total} hamleden {coup}. · ikinci yüzde, hamle sırası olan tarafın skoru; beraberlik yarım puan sayılır.',
     masterGames: 'Usta oyunları',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Taşlar ve yolları',
+      objectif: 'Her taşı oynatabilmek ve şah matı tanımak.',
+    },
+    c2: {
+      titre: 'Asılı taş bırakmamak',
+      objectif: 'Her hamleden önce rakibin ne alabileceğine bakmak.',
+    },
+    c3: {
+      titre: 'Taşları çıkarmak',
+      objectif: 'Gelişim, rok, merkez: bu sırayla.',
+    },
+    c4: {
+      titre: 'Çatal ve açmaz',
+      objectif: 'En çok oyun kazandıran iki motifi görmek.',
+    },
+    c5: {
+      titre: 'Kazanılmış oyunu bitirmek',
+      objectif: 'Önce vezirle, sonra kaleyle mat etmek. Duraksamadan.',
+    },
+    c6: {
+      titre: 'Saldırıya dayanmak',
+      objectif: 'Panik yok: savun, sonra merkezden vur.',
+    },
+    c7: {
+      titre: 'Taşların değerini saymak',
+      objectif: 'Bir değişimin iyi olup olmadığını yapmadan önce bilmek.',
+    },
+    c8: {
+      titre: 'Kendi açılışın',
+      objectif: 'İlk sekiz hamleyi düşünmeden oynamak, iki renkle de.',
+    },
+    c9: {
+      titre: 'Gambiti almak ya da reddetmek',
+      objectif: 'Sunulan piyon ile onun götürdüğü zaman arasında karar vermek.',
+    },
+    c10: {
+      titre: 'Piyon oyunsonları',
+      objectif: 'Herkesin kaybettiği oyunsonunu kazanmak: şah ve piyonlar.',
+    },
+    c11: {
+      titre: 'Hamle değil, plan',
+      objectif: 'Rakibin bir zayıflığını seçip ona doğru üç hamle oynamak.',
+    },
+    c12: {
+      titre: 'Güvenlik ağı yok',
+      objectif: 'İpucu ve yorum olmadan koca bir oyun. Sadece sen.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'İlk adım',
+      condition: '1. bölümü bitir',
+    },
+    'sans-faute': {
+      nom: 'Hatasız',
+      condition: 'Bir bölümde üç yıldız al',
+    },
+    triplette: {
+      nom: 'Üçleme',
+      condition: 'Üç bölümde üçer yıldız',
+    },
+    tacticien: {
+      nom: 'Taktik gözü',
+      condition: 'Kariyerde 25 bulmaca çöz',
+    },
+    erudit: {
+      nom: 'Bilgi küpü',
+      condition: 'Kariyerin on iki dersini de gör',
+    },
+    revanche: {
+      nom: 'Rövanş',
+      condition: 'Üst üste üç yenilgiden sonra kazan',
+    },
+    expeditif: {
+      nom: 'Hızlı tren',
+      condition: '25 hamleden kısa sürede bir oyun kazan',
+    },
+    chirurgien: {
+      nom: 'Sağlam el',
+      condition: 'Yardım istemeden bir düello kazan',
+    },
+    'mi-chemin': {
+      nom: 'Yolun yarısı',
+      condition: '7. bölüme ulaş',
+    },
+    'sans-filet': {
+      nom: 'Güvenlik ağı yok',
+      condition: '12. bölümü bitir',
+    },
+    couronne: {
+      nom: 'Taç',
+      condition: 'Kariyerin tamamını bitir',
+    },
   },
 
   career: {
@@ -2546,6 +2686,8 @@ export const tr: Traduction = {
     pieceRook: 'Kale',
     pieceBishop: 'Fil',
     pieceKnight: 'At',
+    pieceKing: 'Şah',
+    piecePawn: 'Piyon',
     disconnect: 'Bağlantıyı kes',
     upsideDown: 'Tahta ters kurulmuş: bunu hesaba katıyoruz, bir şey değiştirme.',
     noLeds: 'Bu tahtanın ışığı yok: düzeltilecek kareler burada listelenir.',

@@ -2284,6 +2284,8 @@ export const he: Traduction = {
     pieceRook: 'צריח',
     pieceBishop: 'רץ',
     pieceKnight: 'פרש',
+    pieceKing: 'מלך',
+    piecePawn: 'רגלי',
     disconnect: 'ניתוק',
     upsideDown: 'הלוח מונח הפוך: לקחנו את זה בחשבון, אין צורך לשנות דבר.',
     noLeds: 'ללוח הזה אין נורות: המשבצות לתיקון רשומות כאן.',

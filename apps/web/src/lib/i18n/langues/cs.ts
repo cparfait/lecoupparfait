@@ -2414,6 +2414,8 @@ export const cs: Traduction = {
     pieceRook: 'Věž',
     pieceBishop: 'Střelec',
     pieceKnight: 'Jezdec',
+    pieceKing: 'Král',
+    piecePawn: 'Pěšec',
     disconnect: 'Odpojit',
     upsideDown: 'Šachovnice stojí obráceně: počítáme s tím, nic neměň.',
     noLeds: 'Tato šachovnice nemá diody: pole k opravě jsou vypsána zde.',

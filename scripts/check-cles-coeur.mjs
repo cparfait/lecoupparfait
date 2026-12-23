@@ -23,7 +23,16 @@ const { fr } = await import('../apps/web/src/lib/i18n/fr.ts')
 const coeur = await import('../packages/core/src/index.ts')
 
 /** Les racines du dictionnaire que le cœur alimente. */
-const RACINES = ['motifs', 'qualites', 'bots', 'axes', 'niveaux', 'rangs']
+const RACINES = [
+  'motifs',
+  'qualites',
+  'bots',
+  'axes',
+  'niveaux',
+  'rangs',
+  'chapitres',
+  'hautsFaits',
+]
 
 function resoudre(chemin) {
   let courant = fr
@@ -68,7 +77,14 @@ function recolter(valeur) {
   }
 }
 
-for (const nom of ['BOT_PERSONALITIES', 'BOT_LEVELS', 'QUALITY_STYLES', 'RANGS']) {
+for (const nom of [
+  'BOT_PERSONALITIES',
+  'BOT_LEVELS',
+  'QUALITY_STYLES',
+  'RANGS',
+  'CHAPITRES',
+  'HAUTS_FAITS',
+]) {
   recolter(coeur[nom])
 }
 // Les motifs ne sont pas exportés en table : on passe par le glossaire, qui les

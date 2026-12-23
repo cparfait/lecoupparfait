@@ -2357,6 +2357,8 @@ export const vi: Traduction = {
     pieceRook: 'Xe',
     pieceBishop: 'Tượng',
     pieceKnight: 'Mã',
+    pieceKing: 'Vua',
+    piecePawn: 'Tốt',
     disconnect: 'Ngắt kết nối',
     upsideDown: 'Bàn cờ đặt ngược: đã được tính đến, bạn không cần đổi gì.',
     noLeds: 'Bàn cờ này không có đèn: các ô cần sửa được ghi ở đây.',

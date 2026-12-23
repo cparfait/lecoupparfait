@@ -1941,6 +1941,48 @@ export const pl: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Maty podstawowe',
+        texte:
+          'Matowanie samotnego króla: hetmanem, wieżą, dwiema wieżami, dwoma gońcami i wreszcie gońcem i skoczkiem, jedyne, które wymaga prawdziwej metody. Bez tych technik zdobycie materiału nic nie daje.',
+      },
+      pawn: {
+        nom: 'Końcówki pionowe',
+        texte:
+          'Tylko króle i piony. Pozornie najprostsze, a najbardziej bezlitosne: jeden niedokładny ruch zamienia wygraną w remis. Tu poznaje się opozycję i regułę kwadratu.',
+      },
+      bishop: {
+        nom: 'Końcówki gońcowe',
+        texte:
+          'Goniec jest silny w otwartych pozycjach, ale kontroluje tylko połowę pól. Stąd pułapka gońca złego koloru, przez którą końcówki z dodatkowym pionem kończą się remisem.',
+      },
+      knight: {
+        nom: 'Końcówki skoczkowe',
+        texte:
+          'Skoczek jest powolny: potrzebuje kilku ruchów, by przejść przez szachownicę. W tych końcówkach ustawienie króla liczy się dużo bardziej niż ustawienie skoczka.',
+      },
+      'knight-bishop': {
+        nom: 'Goniec przeciw skoczkowi',
+        texte:
+          'Klasyczne starcie. Otwarta pozycja i piony na obu skrzydłach: rządzi goniec. Zamknięta pozycja i zablokowane piony: przewagę ma skoczek.',
+      },
+      'rook-pawn': {
+        nom: 'Końcówki wieżowe z pionami',
+        texte:
+          'Zdecydowanie najczęstsze w praktyce. Lucena, Philidor, wieża za wolnym pionem: kilka kluczowych pozycji wystarczy, by uratować albo wygrać setki partii.',
+      },
+      'rook-pieces': {
+        nom: 'Wieża przeciw figurom',
+        texte:
+          'Wieża przeciw gońcowi, skoczkowi, dwóm lekkim figurom. Nierówne siły, przy których liczenie punktów prawie nic nie mówi.',
+      },
+      queen: {
+        nom: 'Końcówki hetmańskie',
+        texte:
+          'Hetman szachuje bez przerwy: te końcówki toczą się na ostrzu noża, między wymuszoną wygraną a wiecznym szachem.',
+      },
+    },
     configurations: 'Układy: {n}',
     solvedOf: 'Rozwiązane: {n} / {total}',
     drawHeld: 'Remis utrzymany!',
@@ -2156,6 +2198,104 @@ export const pl: Traduction = {
     footer:
       'Partie: {parties} · ruch {coup} z {total} objętych · drugi procent to wynik strony na posunięciu, remis liczy się za pół punktu.',
     masterGames: 'Partie mistrzów',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Figury i ich drogi',
+      objectif: 'Umieć poruszać każdą figurą i rozpoznać mata.',
+    },
+    c2: {
+      titre: 'Nic nie zostawiać bez obrony',
+      objectif: 'Przed każdym ruchem sprawdzić, co może zbić przeciwnik.',
+    },
+    c3: {
+      titre: 'Wyprowadzić figury',
+      objectif: 'Rozwinąć figury, zrobić roszadę, zająć centrum, w tej kolejności.',
+    },
+    c4: {
+      titre: 'Widełki i związanie',
+      objectif: 'Dostrzegać dwa motywy, które wygrywają najwięcej partii.',
+    },
+    c5: {
+      titre: 'Dokończyć wygraną partię',
+      objectif: 'Dać mata hetmanem, potem wieżą. Bez wahania.',
+    },
+    c6: {
+      titre: 'Wytrzymać atak',
+      objectif: 'Bez paniki: obronić się, a potem uderzyć w centrum.',
+    },
+    c7: {
+      titre: 'Liczyć materiał',
+      objectif: 'Wiedzieć, czy wymiana jest dobra, zanim się ją zrobi.',
+    },
+    c8: {
+      titre: 'Własny debiut',
+      objectif: 'Zagrać pierwsze osiem ruchów bez zastanowienia, obydwoma kolorami.',
+    },
+    c9: {
+      titre: 'Przyjąć czy odrzucić gambit',
+      objectif: 'Wybrać między oferowanym pionem a czasem, który kosztuje.',
+    },
+    c10: {
+      titre: 'Końcówki pionowe',
+      objectif: 'Wygrać końcówkę, którą wszyscy przegrywają: król i piony.',
+    },
+    c11: {
+      titre: 'Plan, nie ruch',
+      objectif: 'Wybrać słabość przeciwnika i zagrać trzy ruchy w jej stronę.',
+    },
+    c12: {
+      titre: 'Bez siatki',
+      objectif: 'Cała partia, bez podpowiedzi i bez komentarza. Tylko ty.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Pierwszy krok',
+      condition: 'Ukończ rozdział 1',
+    },
+    'sans-faute': {
+      nom: 'Bez błędu',
+      condition: 'Zdobądź trzy gwiazdki w jednym rozdziale',
+    },
+    triplette: {
+      nom: 'Hat trick',
+      condition: 'Trzy gwiazdki w trzech rozdziałach',
+    },
+    tacticien: {
+      nom: 'Zmysł taktyczny',
+      condition: 'Rozwiąż 25 zadań kariery',
+    },
+    erudit: {
+      nom: 'Erudycja',
+      condition: 'Zobacz wszystkie dwanaście lekcji kariery',
+    },
+    revanche: {
+      nom: 'Rewanż',
+      condition: 'Wygraj po trzech porażkach z rzędu',
+    },
+    expeditif: {
+      nom: 'Ekspres',
+      condition: 'Wygraj partię w mniej niż 25 ruchach',
+    },
+    chirurgien: {
+      nom: 'Pewna ręka',
+      condition: 'Wygraj pojedynek bez proszenia o pomoc',
+    },
+    'mi-chemin': {
+      nom: 'W połowie drogi',
+      condition: 'Dotrzyj do rozdziału 7',
+    },
+    'sans-filet': {
+      nom: 'Bez siatki',
+      condition: 'Ukończ rozdział 12',
+    },
+    couronne: {
+      nom: 'Korona',
+      condition: 'Ukończ całą karierę',
+    },
   },
 
   career: {
@@ -2570,6 +2710,8 @@ export const pl: Traduction = {
     pieceRook: 'Wieża',
     pieceBishop: 'Goniec',
     pieceKnight: 'Skoczek',
+    pieceKing: 'Król',
+    piecePawn: 'Pion',
     disconnect: 'Rozłącz',
     upsideDown: 'Szachownica ustawiona odwrotnie: uwzględniamy to, nic nie zmieniaj.',
     noLeds: 'Ta szachownica nie ma diod: pola do poprawienia są wypisane tutaj.',

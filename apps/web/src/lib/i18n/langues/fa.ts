@@ -2334,6 +2334,8 @@ export const fa: Traduction = {
     pieceRook: 'رخ',
     pieceBishop: 'فیل',
     pieceKnight: 'اسب',
+    pieceKing: 'شاه',
+    piecePawn: 'پیاده',
     disconnect: 'قطع اتصال',
     upsideDown: 'صفحه وارونه چیده شده: در نظر گرفته‌ایم، چیزی را تغییر نده.',
     noLeds: 'این صفحه چراغ ندارد: خانه‌هایی که باید درست شوند اینجا نوشته می‌شوند.',

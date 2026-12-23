@@ -2351,6 +2351,8 @@ export const et: Traduction = {
     pieceRook: 'Vanker',
     pieceBishop: 'Oda',
     pieceKnight: 'Ratsu',
+    pieceKing: 'Kuningas',
+    piecePawn: 'Ettur',
     disconnect: 'Katkesta ühendus',
     upsideDown: 'Laud on teistpidi: arvestame sellega, ära muuda midagi.',
     noLeds: 'Sellel laual pole tulesid: parandatavad ruudud on kirjas siin.',
