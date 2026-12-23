@@ -161,6 +161,7 @@ export default function StatsPage() {
   if (stats === null) {
     return (
       <div className="page-etroite">
+        <TitreDePage>{t('stats.title')}</TitreDePage>
         <EmptyState
           icon={<BarChart3 size={28} />}
           title={t('stats.needsAccount')}
@@ -178,6 +179,7 @@ export default function StatsPage() {
   if (stats.totals.games === 0) {
     return (
       <div className="page-etroite">
+        <TitreDePage>{t('stats.title')}</TitreDePage>
         <EmptyState
           icon={<BarChart3 size={28} />}
           title={t('stats.noGame')}

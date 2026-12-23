@@ -19,7 +19,6 @@
 
 import { useMemo, useState } from 'react'
 import { BookOpen, Search } from 'lucide-react'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { ButtonLink, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { CarteEnjeux } from '@/components/ouvertures/CarteEnjeux.tsx'
 import { FICHES_ENJEUX, type FicheEnjeux } from '@/lib/ouvertures/enjeux.ts'
@@ -149,8 +148,6 @@ export default function EnjeuxPage() {
           {t('rest.explorer')}
         </ButtonLink>
       </Card>
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

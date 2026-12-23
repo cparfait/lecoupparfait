@@ -87,10 +87,7 @@ export function EnTeteDeCarte({
           <span
             className="grid h-7 w-7 shrink-0 place-items-center rounded-[9px]"
             style={{
-              background:
-                'linear-gradient(135deg, color-mix(in oklab, var(--bandeau-teinte) 30%, transparent), color-mix(in oklab, var(--bandeau-teinte) 10%, transparent))',
-              boxShadow:
-                'inset 0 0 0 1px color-mix(in oklab, var(--bandeau-teinte) 30%, transparent)',
+              background: 'color-mix(in oklab, var(--bandeau-teinte) 14%, transparent)',
               color: 'var(--bandeau-icone)',
             }}
             aria-hidden

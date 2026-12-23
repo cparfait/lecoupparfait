@@ -16,17 +16,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { CSSProperties } from 'react'
 import Link from 'next/link'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
-import {
-  Check,
-  ChevronDown,
-  Clock,
-  Headphones,
-  ListChecks,
-  Play,
-  Target,
-  TrendingUp,
-} from 'lucide-react'
+import { Check, ChevronDown, Clock, Play, TrendingUp } from 'lucide-react'
 import clsx from 'clsx'
 import {
   CHAPTERS,
@@ -36,12 +26,10 @@ import {
   type LessonProgress,
 } from '@/lib/lessons/index.ts'
 import { ButtonLink, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
-import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 
 /** La teinte de la rubrique, posée une fois pour les cartes de destination. */
-const TEINTE_APPRENDRE = 'var(--rub-apprendre)'
 
 /**
  * Le niveau donne son étiquette au chapitre : la pastille à droite, en vert,
@@ -227,13 +215,7 @@ export default function LearnPage() {
             titre={`${prochaine.entamee ? t('learn.resumeWhere') : t('learn.whereToStart')} · ${prochaine.annexe ? t('lessonNew.appendixInline') : t('learn.chapterN', { n: prochaine.chapitre })}`}
             icone={<Play size={14} aria-hidden />}
           />
-          <div
-            className="flex flex-wrap items-center gap-4 p-5"
-            style={{
-              background:
-                'radial-gradient(90% 90% at 0% 0%, color-mix(in oklab, var(--rub-apprendre) 20%, transparent), transparent 75%)',
-            }}
-          >
+          <div className="flex flex-wrap items-center gap-4 p-5">
             <span
               className="grid h-14 w-14 shrink-0 place-items-center rounded-[var(--radius)]"
               style={{
@@ -275,52 +257,6 @@ export default function LearnPage() {
           </div>
         </Card>
       )}
-
-      {/* ── Trois autres façons d'entrer dans le programme ──────────────
-          Le sommaire répond à « qu'est-ce qu'il y a à apprendre ? ». Ce n'est
-          pas la question qu'on se pose en arrivant — on se demande « qu'est-ce
-          qui me coûte des points ? », « qu'est-ce que je dois me dire avant de
-          jouer ? », et parfois « je n'ai pas les mains libres ». Trois portes,
-          sur le même contenu, rangé autrement. */}
-      <div className="mt-6 grille-cartes grille-tuiles">
-        <CarteDestination
-          href="/apprendre/palier"
-          icon={Target}
-          teinte={TEINTE_APPRENDRE}
-          titre={t('learn.palierTitle')}
-          phrase={t('learn.palierBlurb')}
-          detail={t('learn.palierDetail')}
-          compacte
-        />
-        <CarteDestination
-          href="/apprendre/principes"
-          icon={ListChecks}
-          teinte={TEINTE_APPRENDRE}
-          titre={t('learn.principesTitle')}
-          phrase={t('learn.principesBlurb')}
-          detail={t('learn.principesDetail')}
-          compacte
-        />
-        <CarteDestination
-          href="/apprendre/ecoute"
-          icon={Headphones}
-          teinte={TEINTE_APPRENDRE}
-          titre={t('learn.ecouteTitle')}
-          phrase={t('learn.ecouteBlurb')}
-          detail={t('learn.ecouteDetail', { etapes: CURRICULUM_STATS.steps })}
-          compacte
-        />
-        <CarteDestination
-          href="/jouer/pedagogique"
-          icon={Play}
-          teinte="var(--rub-jouer)"
-          titre={t('learn.seanceTitle')}
-          phrase={t('learn.seanceBlurb')}
-          phraseCourte={t('learn.seanceShort')}
-          detail={t('learn.seanceDetail')}
-          compacte
-        />
-      </div>
 
       {/* ── Chapitres ────────────────────────────────────────────────── */}
       <div className="mt-8 flex items-baseline justify-between gap-4">
@@ -540,8 +476,6 @@ export default function LearnPage() {
       <p className="mt-10 text-center text-xs text-faint">
         {t('learn.totalHours', { n: Math.round(CURRICULUM_STATS.minutes / 60) })}
       </p>
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

@@ -19,10 +19,11 @@ import type {
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
-import { ChevronRight } from 'lucide-react'
+import { ChevronLeft } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
-import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
-import { RACCOURCIS_MOBILES, SECTIONS, estActif, sectionActive } from '@/lib/navigation.ts'
+import { useT } from '@/lib/i18n/index.tsx'
+import { Volets } from '@/components/layout/Volets.tsx'
+import { ecranDuVolet, ongletDe, ONGLETS } from '@/lib/navigation.ts'
 
 // ─────────────────────────────────────────────────────────────────────────────
 //  Bouton
@@ -41,14 +42,10 @@ type ButtonSize = 'sm' | 'md' | 'lg'
  * briller ; s'ils brillent tous, plus rien ne se distingue.
  */
 const VARIANTS: Record<ButtonVariant, string> = {
-  // La recette du relief vit dans `bouton-lumineux` (globals.css) : quatre
-  // ombres imbriquées ne se lisent pas dans une liste de classes.
   primary: 'bouton-lumineux',
-  secondary:
-    'bg-surface-strong text-ink border border-line-strong/70 shadow-[inset_0_1px_0_var(--inner-edge)] ' +
-    'hover:bg-surface-hover hover:border-[color-mix(in_oklab,var(--accent)_38%,var(--border-strong))] hover:-translate-y-px',
-  outline:
-    'border border-line-strong text-ink hover:bg-surface-hover hover:border-[color-mix(in_oklab,var(--accent)_45%,var(--border-strong))] hover:-translate-y-px',
+  // Le trait, parce qu'en clair la surface a presque la couleur de la page.
+  secondary: 'border border-line-strong bg-surface-strong text-ink hover:bg-surface-hover',
+  outline: 'border-2 border-ink text-ink hover:bg-surface-hover',
   ghost: 'text-muted hover:text-ink hover:bg-surface-hover',
   // `--danger-strong` et non `--q-blunder` : le rouge du barème est fait pour
   // une pastille, et l'encre blanche n'y tenait que 3,8:1 sur le thème sombre.
@@ -65,17 +62,12 @@ const VARIANTS: Record<ButtonVariant, string> = {
  * mise en page ne bouge pas quand la contrainte ne s'applique pas.
  */
 /*
- * Des pilules, à toutes les tailles.
- *
- * Le bouton à angles arrondis de neuf pixels est la forme de tout ce qui s'est
- * dessiné pendant dix ans ; la pilule a un avantage qui n'est pas de mode :
- * elle ne se confond jamais avec une carte, un champ ou un onglet, qui gardent
- * leurs angles.
+ * Des angles nets, ceux des cartes : une seule forme dans toute l'application.
  */
 const SIZES: Record<ButtonSize, string> = {
-  sm: 'h-8 px-3.5 text-[14px] gap-1.5 rounded-full pointer-coarse:min-h-11',
-  md: 'h-10 px-5 text-sm gap-2 rounded-full pointer-coarse:min-h-11',
-  lg: 'h-13 px-7 text-[16px] gap-2.5 rounded-full',
+  sm: 'h-8 px-3.5 text-[14px] gap-1.5 rounded-[var(--radius-sm)] pointer-coarse:min-h-11',
+  md: 'h-10 px-5 text-sm gap-2 rounded-[var(--radius-sm)] pointer-coarse:min-h-11',
+  lg: 'h-13 px-7 text-[16px] gap-2.5 rounded-[var(--radius)]',
 }
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -239,43 +231,13 @@ export function Card({
 }
 
 /**
- * La rubrique d'une page, trouvée d'après son adresse.
+ * Le titre d'une page.
  *
- * D'abord les rubriques de la navigation ; à défaut, l'onglet du téléphone
- * qui s'allume sur cette adresse — « Plus » pour les préférences, le profil,
- * les crédits —, sans teinte puisque « Plus » n'est pas une rubrique. Aucune
- * page n'a donc rien à déclarer : on ne peut pas se tromper de rubrique en
- * recopiant un en-tête.
- */
-function rubriqueDuChemin(pathname: string): {
-  labelKey: TranslationKey
-  icon: LucideIcon
-  teinte: string
-  sommaire?: string
-} | null {
-  const section = SECTIONS.find((candidate) => sectionActive(candidate, pathname))
-  if (section) return section
-  const onglet = RACCOURCIS_MOBILES.find(
-    (entree) => entree.href !== '/' && estActif(entree, pathname),
-  )
-  if (onglet) return { ...onglet, teinte: 'var(--text-muted)', sommaire: onglet.href }
-  return null
-}
-
-/**
- * Le titre d'une page, et sa phrase d'introduction.
- *
- * Dix-sept variantes de classes pour la balise `h1` dans l'application, de
- * `text-xl` à `text-4xl` selon l'écran : le titre changeait de taille en
- * changeant de rubrique. Une seule forme, ici, et les pages l'appellent.
- *
- * Un seul gabarit, celui de la planche `docs/maquettes/Composants.dc.html` :
- * la rubrique en pastille teintée, le titre, une phrase. Ni carte autour ni
- * illustration de fond. Le titre a porté un bandeau teinté, avec l'icône de
- * la rubrique en filigrane géant, sur une partie des pages seulement — les
- * autres avaient un titre nu, ou un titre de section en guise de titre :
- * trois gabarits pour une même question, « où suis-je ? ». La pastille y
- * répond sans décor, et c'est la seule couleur de l'en-tête.
+ * Deux cas, et la page n'a pas à savoir lequel est le sien. Sur un volet
+ * (`lib/navigation.ts`), le titre est celui de l'écran et les volets viennent
+ * dessous : on change de volet sans avoir l'impression de changer de page, et
+ * la phrase d'introduction s'efface — le nom du volet la remplace. Ailleurs,
+ * un lien de retour, le titre, et la phrase.
  */
 export function TitreDePage({
   children,
@@ -288,87 +250,52 @@ export function TitreDePage({
   intro?: ReactNode
   /** Une commande à droite du titre : un bouton, un lien. */
   action?: ReactNode
-  /**
-   * La page parente, quand ce n'est pas la page-sommaire de la rubrique.
-   *
-   * Inutile de désigner le sommaire : le nom de la rubrique y mène déjà. Un
-   * retour vers lui est ignoré, pour ne pas poser deux liens vers la même
-   * page côte à côte.
-   */
+  /** La page parente, quand ce n'est pas l'onglet ouvert. */
   retour?: { href: string; label: string }
 }) {
   const t = useT()
   const pathname = usePathname()
-  const rubrique = rubriqueDuChemin(pathname)
-  const Icone = rubrique?.icon
-  // Sur le sommaire lui-même, la rubrique ne mène nulle part, et son nom
-  // répéterait le titre (« Jouer » au-dessus de « Jouer ») : la pastille
-  // suffit.
-  const surLeSommaire = rubrique?.sommaire === pathname
-  const lienRubrique = rubrique?.sommaire && !surLeSommaire ? rubrique.sommaire : undefined
-  const parent = retour && retour.href !== rubrique?.sommaire ? retour : undefined
+  const ecran = ecranDuVolet(pathname)
 
+  if (ecran) {
+    return (
+      // Téléphone couché : titre et volets sur une ligne, la hauteur va au plateau.
+      <header className="mb-5 md:mb-7 paysage:mb-2 paysage:flex paysage:items-center paysage:gap-6">
+        <div className="mb-1 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 paysage:mb-0 paysage:shrink-0">
+          <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem] paysage:text-[1.4rem]">
+            {t(ecran.labelKey)}
+            <span className="sr-only"> : {children}</span>
+          </h1>
+          {action && <div className="shrink-0">{action}</div>}
+        </div>
+        <Volets className="paysage:min-w-0 paysage:flex-1" />
+      </header>
+    )
+  }
+
+  const onglet = ONGLETS.find((entree) => entree.href === ongletDe(pathname))
+  const parent =
+    retour ??
+    (onglet && onglet.href !== pathname
+      ? { href: onglet.href, label: t(onglet.labelKey) }
+      : undefined)
   return (
     <header className="mb-5 md:mb-6">
-      {rubrique && Icone && (
-        <div
-          className={clsx(
-            'mb-2 flex flex-wrap items-center gap-x-2 text-[13px] font-semibold text-muted print:hidden',
-            // Seule au-dessus du titre, la pastille prenait une ligne pour
-            // répéter l'onglet allumé en bas de l'écran.
-            surLeSommaire && 'max-lg:hidden',
-          )}
+      {parent && (
+        <Link
+          href={parent.href}
+          // Une cible de 44 px de haut, rattrapée par une marge négative.
+          className="-my-1.5 inline-flex min-h-11 items-center gap-1 text-[14px] font-semibold text-muted hover:text-ink hover:underline print:hidden"
         >
-          <span
-            className="grid h-6 w-6 shrink-0 place-items-center rounded-[7px]"
-            style={{
-              background: `color-mix(in oklab, ${rubrique.teinte} 14%, transparent)`,
-              color: rubrique.teinte,
-            }}
-            aria-hidden
-          >
-            <Icone size={14} />
-          </span>
-          {/* Une cible de 44 px de haut, rattrapée par une marge négative :
-              la ligne reste discrète, le doigt trouve quand même le lien. */}
-          {lienRubrique ? (
-            <Link
-              href={lienRubrique}
-              className="-my-2.5 inline-flex min-h-11 items-center hover:text-[var(--text)] hover:underline"
-            >
-              {t(rubrique.labelKey)}
-            </Link>
-          ) : (
-            !surLeSommaire && <span>{t(rubrique.labelKey)}</span>
-          )}
-          {parent && (
-            <>
-              <ChevronRight
-                size={13}
-                className="shrink-0 text-faint rtl:-scale-x-100"
-                aria-hidden
-              />
-              <Link
-                href={parent.href}
-                className="-my-2.5 inline-flex min-h-11 items-center hover:text-[var(--text)] hover:underline"
-              >
-                {parent.label}
-              </Link>
-            </>
-          )}
-        </div>
+          <ChevronLeft size={16} className="shrink-0 rtl:-scale-x-100" aria-hidden />
+          {parent.label}
+        </Link>
       )}
       <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
         <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem]">{children}</h1>
         {action && <div className="shrink-0">{action}</div>}
       </div>
-      {/* Sur le sommaire d'une rubrique, l'onglet allumé et les cartes disent
-          déjà tout : au téléphone, la phrase ne faisait que les repousser. */}
-      {intro && (
-        <Intro className={surLeSommaire && typeof intro === 'string' ? 'max-md:hidden' : undefined}>
-          {intro}
-        </Intro>
-      )}
+      {intro && <Intro>{intro}</Intro>}
     </header>
   )
 }
@@ -376,38 +303,15 @@ export function TitreDePage({
 /** Au-delà, une phrase d'introduction dépasse deux lignes au téléphone. */
 const INTRO_LONGUE = 110
 
-/**
- * La phrase sous le titre : courte au téléphone, le reste à la demande.
- *
- * Certaines pages en écrivent cinq lignes, et l'on défilait un tiers d'écran
- * avant d'arriver à ce qu'on venait faire. On montre alors celle du menu, déjà
- * courte et déjà traduite, ou à défaut les deux premières lignes. Rien n'est
- * supprimé : qui veut comprendre touche « Lire la suite ».
- */
-function Intro({ children, className }: { children: ReactNode; className?: string }) {
+/** La phrase sous le titre : deux lignes au téléphone, le reste à la demande. */
+function Intro({ children }: { children: ReactNode }) {
   const t = useT()
-  const pathname = usePathname()
   const [ouvert, setOuvert] = useState(false)
-  const longue = typeof children === 'string' && children.length > INTRO_LONGUE
-  const entree = longue
-    ? SECTIONS.flatMap((section) => section.entrees).find(({ href }) => href === pathname)
-    : undefined
-  const courte = entree?.hintKey ? t(entree.hintKey, entree.hintVars) : undefined
-  const repliee = longue && !ouvert
+  const repliee = typeof children === 'string' && children.length > INTRO_LONGUE && !ouvert
 
   return (
-    <div className={clsx('mt-2 max-w-2xl text-[15px] leading-relaxed text-muted', className)}>
-      {repliee && courte && (
-        // `inline` et non `inline-block` : « Lire la suite » doit suivre le
-        // dernier mot. `first-letter` ne vaut que pour un bloc, d'où la
-        // majuscule posée ici.
-        <span className="me-2 md:hidden">
-          {courte.charAt(0).toLocaleUpperCase() + courte.slice(1)}
-        </span>
-      )}
-      <p className={clsx(repliee && (courte ? 'max-md:hidden' : 'max-md:line-clamp-2'))}>
-        {children}
-      </p>
+    <div className="mt-2 max-w-2xl text-[15px] leading-relaxed text-muted">
+      <p className={clsx(repliee && 'max-md:line-clamp-2')}>{children}</p>
       {repliee && (
         <button
           type="button"
@@ -450,8 +354,7 @@ export function TitreDeSection({
             style={
               teinte
                 ? {
-                    background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} 30%, transparent), color-mix(in oklab, ${teinte} 10%, transparent))`,
-                    boxShadow: `inset 0 0 0 1px color-mix(in oklab, ${teinte} 32%, transparent)`,
+                    background: `color-mix(in oklab, ${teinte} 14%, transparent)`,
                     color: teinte,
                   }
                 : { color: 'var(--text-muted)' }

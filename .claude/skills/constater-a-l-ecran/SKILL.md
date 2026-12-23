@@ -46,8 +46,8 @@ tablette 768×1024 et bureau. Vérifie aussi 360×640 pour les écrans étroits,
 
 | Changement                  | Pages                                                       |
 | --------------------------- | ----------------------------------------------------------- |
-| navigation, en-tête, barre  | `/`, `/jouer`, `/apprendre`, `/entrainer`, `/analyse`, `/plus` |
-| adversaires, niveaux        | `/jouer/ordinateur`, `/jouer/adversaires`, `/carriere`, `/apprendre/palier` |
+| navigation, en-tête, barre  | `/`, `/progresser`, `/jouer`, `/moi`, `/apprendre` |
+| adversaires, niveaux        | `/jouer`, `/jouer/ordinateur`, `/carriere`, `/apprendre/palier` |
 | échiquier, partie           | `/jouer/ordinateur` → « Commencer la partie », jouer 3 coups |
 | leçons                      | `/apprendre`, puis une leçon `/apprendre/<id>`              |
 | textes                      | la page en `fr` **et** en `en` (réglage de langue)          |

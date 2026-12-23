@@ -164,20 +164,6 @@ export const tr: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · no. {niveau}',
-    notFound: 'Rakip bulunamadı',
-    metaTitle: '{nom} — yapay rakip',
-    all: 'Tüm rakipler',
-    galleryIntro:
-      '{total} seviyeye yayılmış yedi karakter. Her biri hamleleri kendince değerlendirir; sayfası sayıları ve onu nasıl yeneceğini gösterir.',
-    whereYouMeet: 'Nerede karşına çıkar',
-    atLevel: '{total} seviyenin {numeros}. seviyesinde, yani {min} Elo.',
-    atLevels: '{total} seviyenin {numeros} arasında, yani {min} ile {max} Elo arası.',
-    playAgainst: 'Rakip: {nom}, oyna',
-    character: 'Karakteri',
-    characterHint:
-      'Değerlendirmesinin bir hamleye eklediği ya da çıkardığı, piyonun yüzde biri cinsinden. Onu böyle oynatan bu sayıdır.',
-    noBias: 'Hiçbir eksende eğilimi yok. Grupta tek böyle olan o, bu yüzden bu kadar zorlu.',
-    howToBeat: 'Onu nasıl yenersin',
   },
 
   credits: {
@@ -228,7 +214,6 @@ export const tr: Traduction = {
     localDetail: 'İstersen tahta her hamlede döner',
     arenaDetail: 'İstediğin zaman gel, istediğin zaman git',
     watchDetail: 'Süren oyunlar, hamle hamle',
-    opponentsTitle: 'Yapay rakiplerin',
     opponentsHint: 'Her biri gerçekten farklı oynar: hamle seçerken sevdiği şeye yönelir.',
     allPortraits: 'Tüm portreler',
     white: 'beyaz',
@@ -1540,63 +1525,6 @@ export const tr: Traduction = {
     practiseHint:
       'Okunan bir ilke hiçbir şeyi değiştirmez; art arda yirmi kez uygulanan bir ilke her şeyi değiştirir. Öğretici oyunlar tam da bu yüzden başlamadan önce bir tema duyurur.',
     readAloud: 'Her ilke sesli okunabilir: sağdaki hoparlör.',
-  },
-
-  elo: {
-    title: 'Elo hesaplayıcı',
-    intro:
-      'Puanın, K katsayın, oyunların: turnuvanın sana oyun oyun ne kazandırdığı ya da kaybettirdiği ve performansın. Hesap FIDE’ninkidir.',
-    yourRating: 'Puanın',
-    ratingRange: '1000 ile 3500 arası.',
-    coefficient: 'K katsayısı',
-    k40: '30’dan az puanlı oyun ya da 18 yaş altı ve 2300’ün altı',
-    k20: 'genel durum, 2400’ün altı',
-    k10: '2400’e bir kez ulaşınca, sonra düşse bile',
-    win: 'Galibiyet',
-    drawResult: 'Beraberlik',
-    loss: 'Yenilgi',
-    gamesHint: 'rakibin puanı, sonra sonuç',
-    yourGames: 'Oyunların',
-    opponentRating: '{n}. rakibin puanı',
-    gameResult: '{n}. oyunun sonucu',
-    removeGame: '{n}. oyunu çıkar',
-    addGame: 'Oyun ekle',
-    summary: 'Özet',
-    change: 'Değişim',
-    newRating: 'yeni puan',
-    score: 'Skor',
-    expected: 'beklenen',
-    performance: 'Performans',
-    opponentsAt: 'rakipler:',
-    onAverage: 'ortalama',
-    formulaNote:
-      'Beklenen skor lojistik formülle hesaplanır, fark FIDE’deki gibi 400 puanla sınırlıdır; performans onun dönüşüm tablosundan okunur, en çok ±800. Fransa federasyonu ulusal puanında aynı formülü kullanır.',
-  },
-
-  listen: {
-    stepHeader: 'adım {n} / {total}',
-    playing: 'çalıyor',
-    paused: 'duraklatıldı',
-    stepOf: 'adım {n} / {total}',
-    title: 'Programı dinle',
-    intro:
-      'Program sesli okunur, hiçbir şeye dokunman gerekmez: koç konuşur, tahta izler, cümle bitince sonraki adım gelir. Başka bir iş yaparken tekrar etmek için.',
-    revisionBefore:
-      'Normalde senden hamle isteyen adımlar senin yerine oynanır: çözümü aramak yerine dinlersin. Yani bu bir',
-    revisionStrong: 'tekrardır',
-    revisionMiddle: ', öğrenme değil. İlk seferde',
-    revisionLink: 'rehberli dersleri',
-    revisionAfter: 'yap, sonra onları dinle.',
-    wholeCurriculum: 'Programın tamamı',
-    wouldAskYou: 'Derste burada sana şu sorulurdu: {consigne}. Hamle senin yerine oynanıyor.',
-    previousStep: 'Önceki adım',
-    nextStep: 'Sonraki adım',
-    pause: 'Duraklat',
-    listen: 'Dinle',
-    previousLesson: 'Önceki ders',
-    nextLesson: 'Sonraki ders',
-    doItForReal:
-      'Bu ders ilgini mi çekti? Gerçekten yap: {lecon}. Akılda kalan duyduğun değil, oynadığındır.',
   },
 
   puzzles: {
@@ -3019,39 +2947,6 @@ export const tr: Traduction = {
     carryOn: 'Devam et',
   },
 
-  draw: {
-    namesPlaceholder: 'Zeynep\nEmre\nElif\nMert',
-    title: 'Kura',
-    intro:
-      'Bir oyunun renkleri, bir turun eşleşmeleri, sıra. Herkesin gördüğü, kimsenin itiraz etmediği bir kura.',
-    what: 'Ne çekilecek',
-    colours: 'Renkler',
-    pairs: 'Eşleşmeler',
-    firstPlayer: 'Birinci oyuncu',
-    secondPlayer: 'İkinci oyuncu',
-    player1: 'Oyuncu 1',
-    player2: 'Oyuncu 2',
-    drawAgain: 'Yeniden çek',
-    white: 'Beyaz',
-    black: 'Siyah',
-    hasColour: 'rengi: {couleur}',
-    playersCount: '{n} oyuncu',
-    onePlayer: '{n} oyuncu',
-    table: 'Masa {n}',
-    sitsOut: 'bu turu boş geçiyor.',
-    drawOrder: 'Sırayı çek',
-    order: 'Sıra',
-    drawColours: 'Renkleri çek',
-    result: 'Kura sonucu',
-    playersOnePerLine: 'Oyuncular, her satırda bir',
-    noName: 'Henüz isim yok.',
-    oddNumber: '— tek sayı: biri boş geçecek.',
-    redoPairs: 'Eşleşmeleri yenile',
-    makePairs: 'Eşleştir',
-    tables: 'Masalar',
-    reshuffle: 'Yeniden karıştır',
-  },
-
   arena: {
     soloTitle: 'Bilgisayara karşı turnuva',
     howMany: 'Kaç rakip',
@@ -3210,15 +3105,6 @@ export const tr: Traduction = {
   tools: {
     clockBlurb:
       'İki saat, bir artış; herkes hamleden sonra kendi tarafına dokunur. Elektronik tahtaya bağlanınca oyunu yazar.',
-    eloBlurb:
-      'Elo’n, K katsayın, oyunların: turnuvanın sana kazandırdığı ya da kaybettirdiği ve performansın. FIDE formülüyle.',
-    drawTitle: 'Kura',
-    drawBlurb: 'Beyaz kimde, kim kiminle, hangi sırayla oynuyor. Herkesin gördüğü bir kura.',
-    arbiterTitle: 'Hakemlik notları',
-    arbiterBlurb:
-      'Dokunulan taş, kural dışı hamle, bayrak, beraberlik talebi: FIDE kuralları ne diyor, tek sayfada.',
-    intro:
-      'Tahtanın çevresinde işe yarayanlar: gerçek taşlarla, karşında biriyle oynanan oyuna eşlik etmek için.',
   },
 
   community: {
@@ -3818,82 +3704,6 @@ export const tr: Traduction = {
     quiet: {
       attire: 'sakin hamleler oynamak',
       repousse: 'hiç sakin kalmamak',
-    },
-  },
-
-  arbitrage: {
-    title: 'Hakemlik notları',
-    intro:
-      "Turnuvalarda karşılaşılan durumlar ve FIDE Satranç Kuralları'nın 2023 sürümünün bunlar hakkında söylediği. Turnuva yönergesi bazı noktaları ayrıntılandırabilir: o önce gelir. Şüphede kalırsan saatleri durdur ve hakemi çağır.",
-    sections: 'Bölümler',
-    disclaimer:
-      "Bu bir özet, resmî metin değil: geçerli olan FIDE Satranç Kuralları'nın yürürlükteki sürümüdür, her yarışma kendi hükümlerini ekleyebilir.",
-    paceSlow: 'Klasik',
-    paceRapid: 'Hızlı',
-    paceBlitz: 'Yıldırım',
-    'touche-joue': {
-      titre: 'Dokunulan taş',
-      p1: 'Bilerek dokunulan taş seninse oynanır, rakibinse alınır, yeter ki kurallı bir hamle buna izin versin.',
-      p2: 'Bir taşı düzeltmek için dokunmadan önce “j’adoube” denir ve yalnızca sıra sendeyken.',
-      p3: 'Hamle, taş karesine bırakılınca yapılmış, saate basılınca tamamlanmış olur. İkisi arasında geri dönüş yoktur.',
-      p4: 'Rokta önce şaha ya da şahla kaleye birlikte dokunulur. Önce kaleye dokunduysan o hamlede onunla rok yapılamaz, kaleyi oynaman gerekir.',
-      p5: 'Hamle tek elle yapılır ve saate aynı elle basılır.',
-    },
-    'coup-illegal': {
-      titre: 'Kural dışı hamle',
-      p1: 'Şah tehdit altında bırakılmış, taş hattından çıkmış, izinsiz rok, unutulan terfi: hamle öncesi konuma dönülür ve dokunulan taş kuralı uygulanır.',
-      p2: 'Tamamlanan ilk kural dışı hamle: rakibe iki dakika. Aynı oyuncunun ikincisi: oyun kaybı, rakip mat edemiyorsa beraberlik.',
-      p3: 'Fark edildiği anda, birkaç hamle sonra bile olsa: ondan önceki konuma dönülür.',
-      p4: 'Yalnızca rakip sonraki hamlesini yapmadıysa. Sonrasında kural dışı hamle geçerli kalır ve oyun sürer.',
-      p5: 'Şah asla alınmaz: şahı almak kural dışı hamledir, galibiyet değil.',
-      p6: 'İki elle oynamak ya da hamle yapmadan saate basmak, kural dışı hamle gibi cezalandırılır.',
-    },
-    pendule: {
-      titre: 'Saat ve bayrak',
-      p1: 'Bayrak düştü, oyun kaybedildi; rakip hiçbir kurallı hamle dizisiyle mat edemiyorsa beraberlik.',
-      p2: 'Hakem bayrağın düştüğünü saptar ve duyurur.',
-      p3: 'Her masada hakem yoksa düşüşü oyuncu iddia eder; hakem bunu belirtmez.',
-      p4: 'İki bayrak da düşmüş, hangisi önce belli değil: son sürede beraberlik, hızlı ve yıldırımda her zaman.',
-      p5: 'Hamleden önce saate basılmaz, parmak üzerinde tutulmaz, saat kaldırılmaz, ona vurulmaz.',
-      p6: 'Hakemi çağırmak için iki saat de durdurulur. Başka hiçbir neden buna izin vermez.',
-    },
-    nulle: {
-      titre: 'Beraberlik: önermek, istemek, saptamak',
-      p1: 'Beraberlik, hamleni yaptıktan sonra ve saate basmadan önce önerilir. Rakip sözle kabul, hamleyle reddeder. Sürekli önermek rahatsız eder ve cezalandırılır.',
-      p2: 'Üç kez tekrar: aynı konum, aynı sıra, aynı rok ve geçerken alma hakları, üç kez, art arda olması gerekmez.',
-      p3: 'Elli hamle: iki tarafın da taş almadan ve piyon sürmeden ellişer hamlesi.',
-      p4: 'İstemek için sıradaki oyuncu konumu doğuran hamleyi yazar, oynamaz, saatleri durdurur ve hakemi çağırır. Doğruysa beraberlik. Yanlışsa rakibe iki dakika ve yazılan hamle oynanır.',
-      p5: 'İstek olmasa da hakem beşinci tekrarda ya da alış ve piyon hamlesi olmadan geçen yetmiş beşinci hamlede beraberlik ilan eder.',
-      p6: 'Ölü konum: artık kimse mat edemez (yalnız şah, şah ve fil, şah ve at). Oyun o anda berabere biter, sonra bayrak düşse bile.',
-      p7: 'Burada, çevrim içi: üç kez tekrar ve elli hamle kuralı istek olmadan kendiliğinden uygulanır. Bayrak düşünce 6.9 maddesinin istisnası geçerlidir: rakip artık mat edemiyorsa beraberlik.',
-    },
-    'coups-speciaux': {
-      titre: 'Rok, terfi, geçerken alma',
-      p1: 'Şah ya da kale daha önce oynadıysa, şah tehdit altındaysa, saldırılan bir kareden geçiyor ya da oraya varıyorsa rok yoktur. Kale ise saldırı altında olabilir ya da saldırılan kareden geçebilir.',
-      p2: 'Terfi zorunludur, taş serbestçe seçilir, vezir olması gerekmez. Seçim, yeni taş kareye değdiği anda yapılmış sayılır.',
-      p3: 'Ters duran kale kaledir. İstediğin taş yoksa saatleri durdurup hakemden istersin.',
-      p4: 'Geçerken alma yalnızca piyonun iki karelik hamlesinin hemen ardından mümkündür.',
-    },
-    notation: {
-      titre: 'Oyunu yazmak',
-      p1: 'Hamle hamle, okunaklı ve cebirsel notasyonla, hem seninki hem rakibinki yazılır. Hamleni oynamadan yazmak yasaktır, beraberlik istemek dışında.',
-      p2: 'Beş dakikadan az süre ve en az otuz saniyelik ekleme yoksa yazmayı bırakabilirsin. Süre kontrolünden sonra kâğıt tamamlanır.',
-      p3: 'Yazma zorunluluğu yoktur.',
-      p4: 'Notasyon kâğıdı düzenleyiciye aittir. Sonunda iki oyuncu da sonucu yazıp imzalar.',
-    },
-    telephone: {
-      titre: 'Telefon, çıkış, davranış',
-      p1: 'Telefon ve iletişim kuran her cihaz oyun alanında yasaktır. Yönerge, kapalı ve çantada, erişilmez bir cihaza izin verebilir.',
-      p2: 'Çalan ya da ellenen telefon: yönerge daha hafif ceza öngörmüyorsa oyun kaybı. Rakip kazanır, mat edemiyorsa beraberlik.',
-      p3: 'Sıradaki oyuncu oyun alanından çıkmaz. Hakemin izni olmadan kimse çıkmaz.',
-      p4: 'Not yok, salonda analiz yok, üçüncü kişiden öğüt yok, rakibi rahatsız eden hiçbir şey yok. Hakeme uymamak başlı başına ihlaldir.',
-    },
-    resultat: {
-      titre: 'Gecikme, terk, sonuç',
-      p1: "Gecikme: tolerans turnuva yönergesindekidir; FIDE'de varsayılan sıfır, Fransız yönergelerinde çoğu kez otuz dakika ya da bir saat. Aşılırsa, hakem başka karar vermezse hükmen yenilgi.",
-      p2: 'Hamle kurallıysa mat, oynandığı anda oyunu bitirir: sonradan düşen bayrak hiçbir şeyi değiştirmez.',
-      p3: 'Oyun, söylenerek terk edilir. Şahı yatırmak ya da el uzatmak sonuç değildir: önce duyurulur, sonra yazılır.',
-      p4: 'Hakemin cezaları, hafiften ağıra: uyarı, rakibe süre ekleme, süre düşme, oyun kaybı, turnuvadan çıkarma.',
     },
   },
 
@@ -7236,7 +7046,6 @@ export const tr: Traduction = {
     friends: 'Arkadaşlar',
     analysis: 'Bir oyunu analiz et',
     sharedAnalysis: 'Analiz edilmiş bir oyun',
-    listen: 'Programı dinle',
     learn: 'Öğren',
     levelTest: 'Seviye testi',
     tier: 'Kademen',
@@ -7253,7 +7062,6 @@ export const tr: Traduction = {
     studies: 'Etütler',
     endgames: 'Oyun sonları',
     glossary: 'Sözlük',
-    opponents: 'Yapay rakipler',
     playFriend: 'Birine karşı oyna',
     playLichess: "Lichess'ten birine karşı",
     play: 'Oyna',
@@ -7265,10 +7073,6 @@ export const tr: Traduction = {
     watch: 'Bir oyun izle',
     watchSomeone: 'Oyun: {pseudo}',
     forgotten: 'Unutulan parola',
-    elo: 'Elo hesaplayıcı',
-    arbitration: 'Hakemlik notları',
-    tools: 'Araçlar',
-    draw: 'Kura',
     stakes: 'Açılışlarda asıl mesele',
     openings: 'Açılışlar',
     more: 'Daha fazla',

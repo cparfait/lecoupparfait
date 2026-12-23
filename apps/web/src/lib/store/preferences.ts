@@ -19,6 +19,7 @@ import type { CustomProviderDef } from '../ia/providers/custom.ts'
 
 export type ThemeId = 'aurora' | 'clair'
 export type PieceSetId =
+  | 'maison'
   | 'staunton'
   | 'merida'
   | 'alpha'
@@ -238,7 +239,7 @@ const DEFAULTS: Preferences = {
   */
   notation: 'figurine',
   theme: 'aurora',
-  pieceSet: 'staunton',
+  pieceSet: 'maison',
   boardStyle: 'aurore',
   view: '2d',
   pieceMaterial: 'ivoire',
@@ -322,7 +323,7 @@ export const usePreferences = create<PreferencesStore>()(
     }),
     {
       name: 'coupparfait.preferences',
-      version: 7,
+      version: 8,
       /**
        * Reprise des réglages enregistrés par une version antérieure.
        *
@@ -357,6 +358,11 @@ export const usePreferences = create<PreferencesStore>()(
         // existait, la case aussi, et rien ne la lisait. On retire la clé des
         // réglages enregistrés pour qu'elle ne survive pas au type.
         if (from < 7) delete (state as Record<string, unknown>).confirmMove
+        // v8 : les pièces de la maison remplacent le jeu d'origine. On ne
+        // touche qu'à qui l'avait encore : un jeu choisi exprès reste choisi.
+        if (from < 8) {
+          if (state.pieceSet === 'staunton') state.pieceSet = 'maison'
+        }
         return state as Preferences
       },
       /**
@@ -534,6 +540,7 @@ export const PIECE_SETS: Array<{
   labelKey: TranslationKey
   blurbKey: TranslationKey
 }> = [
+  { id: 'maison', labelKey: 'catalog.setMaison', blurbKey: 'catalog.setMaisonHint' },
   { id: 'staunton', labelKey: 'catalog.setStaunton', blurbKey: 'catalog.setStauntonHint' },
   { id: 'merida', labelKey: 'catalog.setMerida', blurbKey: 'catalog.setMeridaHint' },
   { id: 'alpha', labelKey: 'catalog.setAlpha', blurbKey: 'catalog.setAlphaHint' },

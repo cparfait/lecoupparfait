@@ -168,20 +168,6 @@ export const ro: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr. {niveau}',
-    notFound: 'Adversarul nu a fost găsit',
-    metaTitle: '{nom} — adversar artificial',
-    all: 'Toți adversarii',
-    galleryIntro:
-      'Șapte personaje pe {total} niveluri. Fiecare evaluează mutările în felul lui, iar pagina lui arată cifrele și cum îl învingi.',
-    whereYouMeet: 'Unde îl întâlnești',
-    atLevel: 'La nivelul {numeros} din {total}, adică {min} Elo.',
-    atLevels: 'La nivelurile {numeros} din {total}, adică între {min} și {max} Elo.',
-    playAgainst: 'Joacă împotriva lui {nom}',
-    character: 'Caracterul lui',
-    characterHint:
-      'Cât adaugă sau scade evaluarea lui la o mutare, în sutimi de pion. Numărul acesta îl face să joace așa.',
-    noBias: 'Nicio înclinație, pe nicio axă. E singurul din grup, de aceea e atât de incomod.',
-    howToBeat: 'Cum îl învingi',
   },
 
   credits: {
@@ -233,7 +219,6 @@ export const ro: Traduction = {
     localDetail: 'Tabla se întoarce după fiecare mutare, dacă vrei',
     arenaDetail: 'Vii când vrei, pleci când vrei',
     watchDetail: 'Partidele în curs, urmărite mutare cu mutare',
-    opponentsTitle: 'Adversarii tăi artificiali',
     opponentsHint:
       'Fiecare joacă cu adevărat diferit: felul în care alege o mutare înclină spre ce îi place.',
     allPortraits: 'Toate portretele',
@@ -1486,63 +1471,6 @@ export const ro: Traduction = {
     practiseHint:
       'Un principiu citit nu schimbă nimic; unul aplicat de douăzeci de ori la rând schimbă tot. Tocmai de aceea ședințele didactice anunță o temă înainte de a începe.',
     readAloud: 'Fiecare principiu poate fi ascultat: difuzorul, în dreapta.',
-  },
-
-  elo: {
-    title: 'Calculator Elo',
-    intro:
-      'Ratingul tău, coeficientul, partidele: ce îți aduce sau te costă turneul, partidă cu partidă, și performanța ta. Formula e cea a FIDE.',
-    yourRating: 'Ratingul tău',
-    ratingRange: 'Între 1000 și 3500.',
-    coefficient: 'Coeficient K',
-    k40: 'sub 30 de partide cu rating, sau sub 18 ani și sub 2300',
-    k20: 'cazul general, sub 2400',
-    k10: 'odată atins 2400, chiar și după o scădere',
-    win: 'Victorie',
-    drawResult: 'Remiză',
-    loss: 'Înfrângere',
-    gamesHint: 'ratingul adversarului, apoi rezultatul',
-    yourGames: 'Partidele tale',
-    opponentRating: 'Ratingul adversarului {n}',
-    gameResult: 'Rezultatul partidei {n}',
-    removeGame: 'Scoate partida {n}',
-    addGame: 'Adaugă o partidă',
-    summary: 'Bilanț',
-    change: 'Variație',
-    newRating: 'rating nou',
-    score: 'Scor',
-    expected: 'așteptat',
-    performance: 'Performanță',
-    opponentsAt: 'adversari de',
-    onAverage: 'în medie',
-    formulaNote:
-      'Scor așteptat după formula logistică, cu diferența limitată la 400 de puncte, ca la FIDE; performanța citită în tabelul ei de conversie, limitată la ±800. Federația franceză aplică aceeași formulă ratingului național.',
-  },
-
-  listen: {
-    stepHeader: 'pasul {n} / {total}',
-    playing: 'se redă',
-    paused: 'în pauză',
-    stepOf: 'pasul {n} / {total}',
-    title: 'Ascultă programa',
-    intro:
-      'Programa citită cu voce tare, fără să atingi nimic: antrenorul vorbește, tabla îl urmează, pasul următor vine când se termină fraza. Pentru recapitulat în timp ce faci altceva.',
-    revisionBefore:
-      'Pașii care cer de obicei o mutare sunt jucați în locul tău: asculți soluția în loc s-o cauți. Este deci o',
-    revisionStrong: 'recapitulare',
-    revisionMiddle: ', nu o învățare. Parcurge întâi',
-    revisionLink: 'lecțiile ghidate',
-    revisionAfter: 'și ascultă-le după aceea.',
-    wholeCurriculum: 'Toată programa',
-    wouldAskYou: 'În lecție, aici ți s-ar cere: {consigne}. Mutarea e jucată în locul tău.',
-    previousStep: 'Pasul anterior',
-    nextStep: 'Pasul următor',
-    pause: 'Pauză',
-    listen: 'Ascultă',
-    previousLesson: 'Lecția anterioară',
-    nextLesson: 'Lecția următoare',
-    doItForReal:
-      'Te interesează lecția asta? Fă-o pe bune: {lecon}. Rămâne ce ai jucat, nu ce ai auzit.',
   },
 
   puzzles: {
@@ -2810,38 +2738,6 @@ export const ro: Traduction = {
     carryOn: 'Continuă',
   },
 
-  draw: {
-    title: 'Tragere la sorți',
-    intro:
-      'Culorile unei partide, perechile unei runde, ordinea. O tragere la sorți văzută de toți și contestată de nimeni.',
-    what: 'Ce tragem la sorți',
-    colours: 'Culori',
-    pairs: 'Perechi',
-    firstPlayer: 'Primul jucător',
-    secondPlayer: 'Al doilea jucător',
-    player1: 'Jucătorul 1',
-    player2: 'Jucătorul 2',
-    drawAgain: 'Trage din nou',
-    white: 'Alb',
-    black: 'Negru',
-    hasColour: 'joacă cu {couleur}',
-    playersCount: 'jucători: {n}',
-    onePlayer: 'jucători: {n}',
-    table: 'Masa {n}',
-    sitsOut: 'stă pe bară runda aceasta.',
-    drawOrder: 'Trage ordinea',
-    order: 'Ordinea',
-    drawColours: 'Trage culorile',
-    result: 'Rezultatul tragerii',
-    playersOnePerLine: 'Jucătorii, câte unul pe rând',
-    noName: 'Niciun nume încă.',
-    oddNumber: '— număr impar: cineva va sta pe bară.',
-    redoPairs: 'Refă perechile',
-    makePairs: 'Fă perechile',
-    tables: 'Mesele',
-    reshuffle: 'Amestecă din nou',
-  },
-
   arena: {
     soloTitle: 'Turneu împotriva calculatorului',
     howMany: 'Câți adversari',
@@ -3002,15 +2898,6 @@ export const ro: Traduction = {
   tools: {
     clockBlurb:
       'Două ceasuri, un increment, fiecare își atinge partea după mutare. Legat la o tablă electronică, notează partida.',
-    eloBlurb:
-      'Elo-ul tău, factorul K, partidele: ce îți aduce sau te costă turneul și performanța ta. După formula FIDE.',
-    drawTitle: 'Tragere la sorți',
-    drawBlurb: 'Cine are albul, cine joacă cu cine, în ce ordine. O tragere la sorți la vedere.',
-    arbiterTitle: 'Memento de arbitraj',
-    arbiterBlurb:
-      'Piesă atinsă, mutare ilegală, stegulet, remiză revendicată: ce spun regulile FIDE, pe o singură pagină.',
-    intro:
-      'Ce e util în jurul tablei: pentru o partidă cu piese adevărate, față în față cu cineva.',
   },
 
   community: {
@@ -3344,82 +3231,6 @@ export const ro: Traduction = {
     quiet: {
       attire: 'a juca mutări liniștite',
       repousse: 'a nu sta niciodată liniștit',
-    },
-  },
-
-  arbitrage: {
-    title: 'Ghid de arbitraj',
-    intro:
-      'Situațiile întâlnite la turnee și ce spun despre ele Regulile șahului FIDE, ediția 2023. Regulamentul turneului poate preciza unele puncte: el are întâietate. Dacă ai îndoieli, oprește ceasurile și cheamă arbitrul.',
-    sections: 'Secțiuni',
-    disclaimer:
-      'Un rezumat, nu textul oficial: sunt valabile Regulile șahului FIDE în versiunea în vigoare, iar fiecare competiție poate adăuga prevederi proprii.',
-    paceSlow: 'Clasic',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Piesa atinsă',
-      p1: 'O piesă atinsă intenționat trebuie mutată dacă e a ta și capturată dacă e a adversarului, cu condiția ca o mutare legală să permită asta.',
-      p2: 'Ca să aranjezi o piesă, spui „aranjez” înainte de a o atinge, și numai când ești la mutare.',
-      p3: 'Mutarea e făcută când piesa e lăsată pe câmpul ei și încheiată când e apăsat ceasul. Între cele două nu există cale înapoi.',
-      p4: 'La rocadă atingi întâi regele, sau regele și turnul deodată. Dacă atingi întâi turnul, nu mai poți face rocada cu el la mutarea asta: trebuie să-l muți.',
-      p5: 'Se mută cu o singură mână, și tot ea apasă ceasul.',
-    },
-    'coup-illegal': {
-      titre: 'Mutare ilegală',
-      p1: 'Rege lăsat în șah, piesă ieșită de pe linia ei, rocadă nepermisă, promovare uitată: se revine la poziția dinainte, iar pentru ce s-a atins se aplică regula piesei atinse.',
-      p2: 'Prima mutare ilegală încheiată: două minute în plus adversarului. A doua a aceluiași jucător: partidă pierdută, sau remiză dacă adversarul nu poate da mat.',
-      p3: 'De îndată ce se observă, chiar câteva mutări mai târziu: se revine la poziția dinaintea ei.',
-      p4: 'Numai cât timp adversarul nu a făcut mutarea următoare. După aceea mutarea ilegală rămâne și partida continuă.',
-      p5: 'Regele nu se capturează niciodată: să-l iei e o mutare ilegală, nu o victorie.',
-      p6: 'Să joci cu două mâini sau să apeși ceasul fără să fi mutat se pedepsește ca o mutare ilegală.',
-    },
-    pendule: {
-      titre: 'Ceas și steguleț',
-      p1: 'Steguleț căzut, partidă pierdută, afară de cazul în care adversarul nu poate da mat prin nicio serie de mutări legale: remiză.',
-      p2: 'Arbitrul constată căderea stegulețului și o anunță.',
-      p3: 'Fără un arbitru la fiecare tablă, jucătorul trebuie să reclame căderea; arbitrul nu o semnalează.',
-      p4: 'Ambele stegulețe căzute, fără să se știe care întâi: remiză în ultima perioadă, și mereu la rapid sau blitz.',
-      p5: 'Nu apeși ceasul înainte de a muta, nu ții degetul pe el, nu îl ridici, nu îl lovești.',
-      p6: 'Ca să chemi arbitrul oprești ambele ceasuri. Niciun alt motiv nu permite oprirea lor.',
-    },
-    nulle: {
-      titre: 'Remiza: propunere, reclamare, constatare',
-      p1: 'Propui remiză după ce muți și înainte de a apăsa ceasul. Adversarul acceptă spunând-o, refuză mutând. Propunerile repetate deranjează și se pedepsesc.',
-      p2: 'Tripla repetiție: aceeași poziție, aceeași parte la mutare, aceleași drepturi de rocadă și en passant, de trei ori, nu neapărat la rând.',
-      p3: 'Cincizeci de mutări: câte cincizeci de fiecare parte, fără captură și fără mutare de pion.',
-      p4: 'Ca să reclame, cel la mutare scrie mutarea care produce poziția, nu o joacă, oprește ceasurile și cheamă arbitrul. Corect: remiză. Greșit: două minute adversarului, iar mutarea scrisă trebuie jucată.',
-      p5: 'Fără reclamare, arbitrul declară remiză la a cincea repetiție sau la a 75-a mutare fără captură și fără mutare de pion.',
-      p6: 'Poziție moartă: nimeni nu mai poate da mat (rege singur, rege și nebun, rege și cal). Partida e remiză pe loc, chiar dacă apoi cade un steguleț.',
-      p7: 'Aici, online: tripla repetiție și cele cincizeci de mutări se aplică singure, fără reclamare. La căderea stegulețului e valabilă rezerva articolului 6.9: remiză dacă adversarul nu mai putea da mat.',
-    },
-    'coups-speciaux': {
-      titre: 'Rocadă, promovare, en passant',
-      p1: 'Fără rocadă dacă regele sau turnul au mutat deja, dacă regele e în șah, trece peste un câmp atacat sau ajunge pe el. Turnul, în schimb, poate fi atacat sau poate trece peste un câmp atacat.',
-      p2: 'Promovarea e obligatorie, iar piesa e la alegere, nu neapărat damă. Alegerea e făcută când noua piesă atinge câmpul.',
-      p3: 'Un turn întors cu susul în jos e un turn. Dacă lipsește piesa dorită, oprești ceasurile și o ceri arbitrului.',
-      p4: 'En passant e posibil doar la mutarea imediat următoare pasului dublu al pionului.',
-    },
-    notation: {
-      titre: 'Notarea partidei',
-      p1: 'Notezi mutare cu mutare, lizibil, în notație algebrică, pe a ta și pe a adversarului. E interzis să-ți scrii mutarea înainte de a o juca, în afară de reclamarea remizei.',
-      p2: 'Sub cinci minute și fără un increment de cel puțin treizeci de secunde poți înceta să notezi. Completezi foaia după controlul timpului.',
-      p3: 'Nu e obligatoriu să notezi.',
-      p4: 'Foaia de partidă aparține organizatorului. La final, ambii jucători scriu rezultatul și semnează.',
-    },
-    telephone: {
-      titre: 'Telefoane, plecare, conduită',
-      p1: 'Telefoane și orice aparat care comunică: interzise în spațiul de joc. Regulamentul poate permite unul oprit, într-o geantă, inaccesibil.',
-      p2: 'Telefon care sună sau e folosit: partidă pierdută, dacă regulamentul nu prevede o pedeapsă mai mică. Câștigă adversarul, sau remiză dacă nu poate da mat.',
-      p3: 'Cine e la mutare nu părăsește spațiul de joc. Nimeni nu îl părăsește fără acordul arbitrului.',
-      p4: 'Fără notițe, fără analiză în sală, fără sfaturi de la terți, nimic care să deranjeze adversarul. Nesupunerea față de arbitru e deja o abatere.',
-    },
-    resultat: {
-      titre: 'Întârziere, abandon, rezultat',
-      p1: 'Întârziere: toleranța e cea din regulamentul turneului, zero implicit la FIDE, adesea treizeci de minute sau o oră în regulamentele franceze. Peste ea, pierdere prin neprezentare, dacă arbitrul nu decide altfel.',
-      p2: 'Matul încheie partida în clipa în care e jucat, dacă mutarea e legală: un steguleț căzut după aceea nu schimbă nimic.',
-      p3: 'Se abandonează spunând-o. Să culci regele sau să întinzi mâna nu e un rezultat: îl anunți, apoi îl scrii.',
-      p4: 'Pedepsele arbitrului, de la cea mai ușoară la cea mai grea: avertisment, timp adăugat adversarului, timp scăzut, partidă pierdută, excludere din turneu.',
     },
   },
 
@@ -3779,7 +3590,6 @@ export const ro: Traduction = {
     friends: 'Prieteni',
     analysis: 'Analizează o partidă',
     sharedAnalysis: 'O partidă analizată',
-    listen: 'Ascultă programa',
     learn: 'Învață',
     levelTest: 'Test de nivel',
     tier: 'Treapta ta',
@@ -3796,7 +3606,6 @@ export const ro: Traduction = {
     studies: 'Studii',
     endgames: 'Finaluri',
     glossary: 'Glosar',
-    opponents: 'Adversarii artificiali',
     playFriend: 'Joacă împotriva cuiva',
     playLichess: 'Împotriva cuiva de pe Lichess',
     play: 'Joacă',
@@ -3808,10 +3617,6 @@ export const ro: Traduction = {
     watch: 'Urmărește o partidă',
     watchSomeone: 'Partida lui {pseudo}',
     forgotten: 'Parolă uitată',
-    elo: 'Calculator Elo',
-    arbitration: 'Ghid de arbitraj',
-    tools: 'Unelte',
-    draw: 'Tragere la sorți',
     stakes: 'Miza deschiderilor',
     openings: 'Deschideri',
     more: 'Mai mult',

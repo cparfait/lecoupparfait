@@ -62,18 +62,16 @@ import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 
 export function ListeDesQuetes({
   etat,
-  teinte = 'var(--q-inaccuracy)',
+  teinte = 'var(--text-muted)',
   className,
 }: {
   etat: EtatQuotidien | null
   /**
    * La couleur d'une quête à faire.
    *
-   * L'ambre par défaut, pour l'encadré de l'accueil public. La carte des quêtes
-   * de l'accueil connecté passe la sienne — `var(--teinte)` — pour que les
-   * lignes et le bandeau qui les chapeaute soient de la même couleur : elle a
-   * changé une fois, et trois lignes ambre sont restées seules dans une carte
-   * verte.
+   * Neutre par défaut : ces lignes attendent, elles n'avertissent de rien, et
+   * l'ambre virait au brun sur les deux fonds. Un encadré qui a sa couleur la
+   * passe ici, pour que ses lignes et son bandeau restent assortis.
    */
   teinte?: string
   className?: string

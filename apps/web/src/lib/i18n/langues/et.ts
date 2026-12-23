@@ -138,20 +138,6 @@ export const et: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr {niveau}',
-    notFound: 'Vastast ei leitud',
-    metaTitle: '{nom} — tehisvastane',
-    all: 'Kõik vastased',
-    galleryIntro:
-      'Seitse tegelast {total} tasemel. Igaüks hindab käike omamoodi ning tema leht näitab arve ja seda, kuidas võita.',
-    whereYouMeet: 'Kus temaga kohtud',
-    atLevel: 'Tasemel {numeros} / {total}, see on {min} Elo.',
-    atLevels: 'Tasemetel {numeros} / {total}, see on {min} kuni {max} Elo.',
-    playAgainst: 'Mängi: {nom}',
-    character: 'Iseloom',
-    characterHint:
-      'Mida tema hinnang käigule lisab või maha võtab, etturi sajandikes. Just see arv paneb ta nii mängima.',
-    noBias: 'Ei mingit kallakut ühelgi teljel. Ainus omataoline ja just seetõttu nii ebamugav.',
-    howToBeat: 'Kuidas võita',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const et: Traduction = {
     localDetail: 'Soovi korral pöördub laud pärast iga käiku',
     arenaDetail: 'Tule, millal tahad, mine, millal tahad',
     watchDetail: 'Käimasolevad partiid käik käigu haaval',
-    opponentsTitle: 'Sinu tehisvastased',
     opponentsHint:
       'Igaüks mängib tõesti erinevalt: käiku valides kaldub ta selle poole, mis talle meeldib.',
     allPortraits: 'Kõik portreed',
@@ -1399,63 +1384,6 @@ export const et: Traduction = {
     practiseHint:
       'Loetud põhimõte ei muuda midagi; kakskümmend korda järjest rakendatud põhimõte muudab kõik. Just selleks kuulutavad õppepartiid teema enne algust välja.',
     readAloud: 'Iga põhimõtet saab kuulata: kõlar paremal.',
-  },
-
-  elo: {
-    title: 'Elo kalkulaator',
-    intro:
-      'Sinu reiting, kordaja ja partiid: mida turniir partii haaval annab või võtab, ja sinu sooritus. Valem on FIDE oma.',
-    yourRating: 'Sinu reiting',
-    ratingRange: 'Vahemikus 1000 kuni 3500.',
-    coefficient: 'K-kordaja',
-    k40: 'alla 30 reitingupartii või alla 18-aastane ja alla 2300',
-    k20: 'üldjuht, alla 2400',
-    k10: 'kui 2400 on kord saavutatud, ka pärast langust',
-    win: 'Võit',
-    drawResult: 'Viik',
-    loss: 'Kaotus',
-    gamesHint: 'vastase reiting, siis tulemus',
-    yourGames: 'Sinu partiid',
-    opponentRating: 'Vastase {n} reiting',
-    gameResult: 'Partii {n} tulemus',
-    removeGame: 'Eemalda partii {n}',
-    addGame: 'Lisa partii',
-    summary: 'Kokkuvõte',
-    change: 'Muutus',
-    newRating: 'uus reiting',
-    score: 'Punktid',
-    expected: 'oodatud',
-    performance: 'Sooritus',
-    opponentsAt: 'vastased:',
-    onAverage: 'keskmiselt',
-    formulaNote:
-      'Oodatud punktid logistilise valemiga, vahe piiratud 400 punktiga nagu FIDE-s; sooritus selle teisendustabelist, kuni ±800. Prantsuse liit arvutab oma riiklikku reitingut samamoodi.',
-  },
-
-  listen: {
-    stepHeader: 'samm {n} / {total}',
-    playing: 'mängib',
-    paused: 'peatatud',
-    stepOf: 'samm {n} / {total}',
-    title: 'Kuula programmi',
-    intro:
-      'Programm ette loetuna, ilma midagi puudutamata: treener räägib, laud järgneb, järgmine samm tuleb, kui lause lõpeb. Kordamiseks muu tegevuse kõrvalt.',
-    revisionBefore:
-      'Sammud, kus tavaliselt tuleb käia, mängitakse sinu eest: kuulad lahendust, mitte ei otsi seda. See on seega',
-    revisionStrong: 'kordamine',
-    revisionMiddle: ', mitte õppimine. Tee esmalt läbi',
-    revisionLink: 'juhendatud õppetunnid',
-    revisionAfter: 'ja kuula neid alles pärast.',
-    wholeCurriculum: 'Kogu programm',
-    wouldAskYou: 'Õppetunnis palutaks siin: {consigne}. Käik tehakse sinu eest.',
-    previousStep: 'Eelmine samm',
-    nextStep: 'Järgmine samm',
-    pause: 'Paus',
-    listen: 'Kuula',
-    previousLesson: 'Eelmine õppetund',
-    nextLesson: 'Järgmine õppetund',
-    doItForReal:
-      'Kas see õppetund huvitab? Tee see päriselt läbi: {lecon}. Meelde jääb mängitu, mitte kuuldu.',
   },
 
   puzzles: {
@@ -2682,38 +2610,6 @@ export const et: Traduction = {
     carryOn: 'Jätka',
   },
 
-  draw: {
-    title: 'Loosimine',
-    intro:
-      'Partii värvid, vooru paarid, järjekord. Loosimine, mida kõik näevad ja keegi ei vaidlusta.',
-    what: 'Mida loosida',
-    colours: 'Värvid',
-    pairs: 'Paarid',
-    firstPlayer: 'Esimene mängija',
-    secondPlayer: 'Teine mängija',
-    player1: 'Mängija 1',
-    player2: 'Mängija 2',
-    drawAgain: 'Loosi uuesti',
-    white: 'Valge',
-    black: 'Must',
-    hasColour: 'värv: {couleur}',
-    playersCount: 'mängijaid: {n}',
-    onePlayer: 'mängijaid: {n}',
-    table: 'Laud {n}',
-    sitsOut: 'on selles voorus vaba.',
-    drawOrder: 'Loosi järjekord',
-    order: 'Järjekord',
-    drawColours: 'Loosi värvid',
-    result: 'Loosimise tulemus',
-    playersOnePerLine: 'Mängijad, igaüks eraldi real',
-    noName: 'Nimesid veel pole.',
-    oddNumber: '— paaritu arv: keegi jääb vabaks.',
-    redoPairs: 'Tee paarid uuesti',
-    makePairs: 'Tee paarid',
-    tables: 'Lauad',
-    reshuffle: 'Sega uuesti',
-  },
-
   arena: {
     soloTitle: 'Turniir arvuti vastu',
     howMany: 'Mitu vastast',
@@ -2874,14 +2770,6 @@ export const et: Traduction = {
   tools: {
     clockBlurb:
       'Kaks kella, lisaaeg, kumbki puudutab pärast käiku oma poolt. Elektroonilise lauaga ühendatult kirjutab partii üles.',
-    eloBlurb:
-      'Sinu reiting, K-tegur, partiid: mida turniir annab või võtab, ja sinu sooritus. FIDE valemiga.',
-    drawTitle: 'Loosimine',
-    drawBlurb: 'Kellel on valged, kes kellega mängib, mis järjekorras. Loos kõigi silme all.',
-    arbiterTitle: 'Kohtuniku spikker',
-    arbiterBlurb:
-      'Puudutatud malend, reeglivastane käik, lipp, nõutud viik: mida ütlevad FIDE reeglid, ühel lehel.',
-    intro: 'Kasulik laua ümber: päris malenditega, silmast silma mängitud partii juurde.',
   },
 
   community: {
@@ -3213,82 +3101,6 @@ export const et: Traduction = {
     quiet: {
       attire: 'vaiksete käikude mängimine',
       repousse: 'mitte kunagi vaikselt',
-    },
-  },
-
-  arbitrage: {
-    title: 'Kohtuniku meelespea',
-    intro:
-      'Turniiridel ette tulevad olukorrad ja see, mida ütlevad nende kohta FIDE malereeglid, 2023. aasta väljaanne. Turniiri juhend võib mõnd punkti täpsustada ja see on ülimuslik. Kahtluse korral peata kellad ja kutsu kohtunik.',
-    sections: 'Jaotised',
-    disclaimer:
-      'Kokkuvõte, mitte ametlik tekst: määravad on kehtivad FIDE malereeglid ja iga võistlus võib lisada oma sätteid.',
-    paceSlow: 'Aeglane',
-    paceRapid: 'Kiirmale',
-    paceBlitz: 'Välkmale',
-    'touche-joue': {
-      titre: 'Puudutatud nupp',
-      p1: 'Tahtlikult puudutatud oma nupuga tuleb käia ja vastase nupp tuleb lüüa, kui lubatud käik seda võimaldab.',
-      p2: 'Nupu sättimiseks öeldakse enne puudutamist „j’adoube“, ja ainult oma käigukorral.',
-      p3: 'Käik on tehtud, kui nupp on väljale lahti lastud, ja lõpetatud, kui kella on vajutatud. Vahepeal tagasiteed ei ole.',
-      p4: 'Vangerdamisel puudutatakse esmalt kuningat või kuningat ja vankrit korraga. Kui puudutad enne vankrit, ei saa sellega sel käigul enam vangerdada: sellega tuleb käia.',
-      p5: 'Käik tehakse ühe käega ja sama käega vajutatakse kella.',
-    },
-    'coup-illegal': {
-      titre: 'Reeglivastane käik',
-      p1: 'Kuningas jäetud tulle, nupp oma liinilt väljas, lubamatu vangerdus, unustatud etturi muutmine: naastakse käigueelsesse seisu ja puudutatud nupule kehtib puudutamise reegel.',
-      p2: 'Esimene lõpetatud reeglivastane käik: vastasele kaks minutit. Sama mängija teine: kaotus, või viik, kui vastane ei saa matti panna.',
-      p3: 'Niipea kui märgatakse, ka mitu käiku hiljem: naastakse sellele eelnenud seisu.',
-      p4: 'Ainult seni, kuni vastane pole teinud järgmist käiku. Pärast seda jääb reeglivastane käik kehtima ja partii jätkub.',
-      p5: 'Kuningat ei lööda kunagi: tema löömine on reeglivastane käik, mitte võit.',
-      p6: 'Kahe käega mängimist või kella vajutamist ilma käiguta karistatakse nagu reeglivastast käiku.',
-    },
-    pendule: {
-      titre: 'Kell ja lipp',
-      p1: 'Lipp kukkus, partii kaotatud, välja arvatud juhul, kui vastane ei saa matti panna ühegi lubatud käikude jadaga: viik.',
-      p2: 'Kohtunik teeb lipu kukkumise kindlaks ja teatab sellest.',
-      p3: 'Kui iga laua juures kohtunikku pole, peab kukkumise nõudma mängija; kohtunik sellele ei osuta.',
-      p4: 'Mõlemad lipud kukkunud ja pole teada, kumb enne: viik viimases perioodis, kiir- ja välkmales alati.',
-      p5: 'Kella ei vajutata enne käiku, sõrme ei hoita sellel, kella ei tõsteta ega lööda.',
-      p6: 'Kohtuniku kutsumiseks peatatakse mõlemad kellad. Ükski muu põhjus seda ei luba.',
-    },
-    nulle: {
-      titre: 'Viik: pakkuda, nõuda, tuvastada',
-      p1: 'Viiki pakutakse pärast oma käiku ja enne kella vajutamist. Vastane nõustub sõnaga, keeldub käiguga. Pidev pakkumine häirib ja selle eest karistatakse.',
-      p2: 'Kolmekordne kordus: sama seis, sama käigukord, samad vangerduse ja möödaminnes löömise õigused, kolm korda, mitte tingimata järjest.',
-      p3: 'Viiskümmend käiku: kummaltki viiskümmend ilma löömise ja etturikäiguta.',
-      p4: 'Nõudmiseks kirjutab käigul olija üles käigu, mis seisu tekitab, ei tee seda, peatab kellad ja kutsub kohtuniku. Õige: viik. Vale: vastasele kaks minutit ja kirjutatud käik tuleb teha.',
-      p5: 'Nõudmata kuulutab kohtunik viigi välja viiendal kordusel või pärast 75 käiku ilma löömise ja etturikäiguta.',
-      p6: 'Surnud seis: keegi ei saa enam matti panna (üksik kuningas, kuningas ja oda, kuningas ja ratsu). Partii on kohe viik, isegi kui hiljem lipp kukub.',
-      p7: 'Siin veebis: kolmekordne kordus ja viiekümne käigu reegel rakenduvad ise, ilma nõudmata. Lipu kukkumisel kehtib artikli 6.9 erand: viik, kui vastane ei saanud enam matti panna.',
-    },
-    'coups-speciaux': {
-      titre: 'Vangerdus, etturi muutumine, möödaminnes löömine',
-      p1: 'Vangerdada ei saa, kui kuningas või vanker on juba käinud, kui kuningas on tules, läbib rünnatud välja või jõuab sellele. Vanker aga võib olla rünnatud või läbida rünnatud välja.',
-      p2: 'Etturi muutmine on kohustuslik ja nupp vabalt valitav, mitte tingimata lipp. Valik on tehtud, kui uus nupp välja puudutab.',
-      p3: 'Tagurpidi vanker on vanker. Kui soovitud nupp puudub, peata kellad ja küsi seda kohtunikult.',
-      p4: 'Möödaminnes saab lüüa ainult käigul vahetult pärast etturi topeltsammu.',
-    },
-    notation: {
-      titre: 'Partii kirjutamine',
-      p1: 'Kirjutatakse käik käigu järel, loetavalt ja algebralises notatsioonis, enda ja vastase omad. Käiku ei tohi enne tegemist üles kirjutada, välja arvatud viigi nõudmiseks.',
-      p2: 'Alla viie minuti ja ilma vähemalt kolmekümnesekundilise lisata võid kirjutamise lõpetada. Leht täiendatakse pärast ajakontrolli.',
-      p3: 'Kirjutamine ei ole kohustuslik.',
-      p4: 'Partiileht kuulub korraldajale. Lõpus kirjutavad mõlemad mängijad tulemuse ja annavad allkirja.',
-    },
-    telephone: {
-      titre: 'Telefonid, lahkumine, käitumine',
-      p1: 'Telefonid ja kõik sidevahendid: mängualal keelatud. Juhend võib lubada väljalülitatud seadet kotis, käeulatusest eemal.',
-      p2: 'Telefon, mis heliseb või mida käsitsetakse: kaotus, kui juhend ei näe ette leebemat karistust. Vastane võidab, või viik, kui matt pole võimalik.',
-      p3: 'Käigul olija ei lahku mängualalt. Keegi ei lahku sealt kohtuniku loata.',
-      p4: 'Ei märkmeid, ei analüüsi saalis, ei kõrvaliste nõu, ei midagi vastast häirivat. Kohtuniku eiramine on juba iseenesest rikkumine.',
-    },
-    resultat: {
-      titre: 'Hilinemine, alistumine, tulemus',
-      p1: 'Hilinemine: lubatud aeg on turniiri juhendis, FIDE-l vaikimisi null, Prantsuse juhendites sageli kolmkümmend minutit või tund. Edasi kaotus, kui kohtunik ei otsusta teisiti.',
-      p2: 'Matt lõpetab partii samal hetkel, kui käik on lubatud: hiljem kukkunud lipp ei muuda midagi.',
-      p3: 'Alistutakse sõnaga. Kuninga pikali panek või käe ulatamine ei ole tulemus: see öeldakse ja siis kirjutatakse.',
-      p4: 'Kohtuniku karistused leebemast alates: hoiatus, lisaaeg vastasele, aja vähendamine, kaotus, turniirilt eemaldamine.',
     },
   },
 
@@ -3645,7 +3457,6 @@ export const et: Traduction = {
     friends: 'Sõbrad',
     analysis: 'Analüüsi partiid',
     sharedAnalysis: 'Analüüsitud partii',
-    listen: 'Kuula programmi',
     learn: 'Õpi',
     levelTest: 'Tasemetest',
     tier: 'Sinu aste',
@@ -3662,7 +3473,6 @@ export const et: Traduction = {
     studies: 'Uuringud',
     endgames: 'Lõppmängud',
     glossary: 'Sõnastik',
-    opponents: 'Tehisvastased',
     playFriend: 'Mängi kellegi vastu',
     playLichess: 'Lichessi mängija vastu',
     play: 'Mängi',
@@ -3674,10 +3484,6 @@ export const et: Traduction = {
     watch: 'Vaata partiid',
     watchSomeone: 'Partii: {pseudo}',
     forgotten: 'Unustatud parool',
-    elo: 'Elo kalkulaator',
-    arbitration: 'Kohtuniku meelespea',
-    tools: 'Tööriistad',
-    draw: 'Loosimine',
     stakes: 'Mille nimel avangutes mängitakse',
     openings: 'Avangud',
     more: 'Veel',

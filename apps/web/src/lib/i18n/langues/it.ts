@@ -165,21 +165,6 @@ export const it: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · n. {niveau}',
-    notFound: 'Avversario non trovato',
-    metaTitle: '{nom} — avversario artificiale',
-    all: 'Tutti gli avversari',
-    galleryIntro:
-      'Sette personaggi su {total} livelli. Ognuno valuta le mosse a modo suo, e la sua scheda mostra i numeri e come batterlo.',
-    whereYouMeet: 'Dove lo incontri',
-    atLevel: 'Al livello {numeros} di {total}, cioè {min} Elo.',
-    atLevels: 'Ai livelli {numeros} di {total}, da {min} a {max} Elo.',
-    playAgainst: 'Gioca contro {nom}',
-    character: 'Il suo carattere',
-    characterHint:
-      'Quanto la sua valutazione aggiunge o toglie a una mossa, in centesimi di pedone. È il numero che lo fa giocare così.',
-    noBias:
-      "Nessuna inclinazione, su nessun asse. È l'unico del gruppo, ed è per questo che è così scomodo.",
-    howToBeat: 'Come batterlo',
   },
 
   credits: {
@@ -230,7 +215,6 @@ export const it: Traduction = {
     localDetail: 'La scacchiera si gira a ogni mossa, se vuoi',
     arenaDetail: 'Arrivi quando vuoi, te ne vai quando vuoi',
     watchDetail: 'Le partite in corso, seguite mossa per mossa',
-    opponentsTitle: 'I tuoi avversari artificiali',
     opponentsHint:
       'Ognuno gioca in modo davvero diverso: il suo modo di scegliere la mossa pende verso ciò che gli piace.',
     allPortraits: 'Tutti i ritratti',
@@ -1577,64 +1561,6 @@ export const it: Traduction = {
     practiseHint:
       'Un principio letto non cambia nulla; un principio applicato venti volte di fila cambia tutto. Le sessioni didattiche annunciano un tema prima di cominciare, proprio per questo.',
     readAloud: "Ogni principio si può ascoltare: l'altoparlante, a destra.",
-  },
-
-  elo: {
-    title: 'Calcolatore Elo',
-    intro:
-      'Il tuo Elo, il tuo coefficiente, le tue partite: quanto il torneo ti dà o ti costa, partita per partita, e la tua performance. La formula è quella della FIDE.',
-    yourRating: 'Il tuo Elo',
-    ratingRange: 'Tra 1000 e 3500.',
-    coefficient: 'Coefficiente K',
-    k40: "meno di 30 partite valide per l'Elo, o meno di 18 anni sotto 2300",
-    k20: 'il caso generale, sotto 2400',
-    k10: 'una volta raggiunto 2400, anche dopo essere scesi',
-    win: 'Vittoria',
-    drawResult: 'Patta',
-    loss: 'Sconfitta',
-    gamesHint: "Elo dell'avversario, poi il risultato",
-    yourGames: 'Le tue partite',
-    opponentRating: "Elo dell'avversario {n}",
-    gameResult: 'Risultato della partita {n}',
-    removeGame: 'Togli la partita {n}',
-    addGame: 'Aggiungi una partita',
-    summary: 'Bilancio',
-    change: 'Variazione',
-    newRating: 'nuovo Elo',
-    score: 'Punti',
-    expected: 'attesi',
-    performance: 'Performance',
-    opponentsAt: 'avversari a',
-    onAverage: 'in media',
-    formulaNote:
-      'Punti attesi secondo la formula logistica, con la differenza limitata a 400 punti come fa la FIDE; performance letta nella sua tabella di conversione, limitata a ±800. La federazione francese usa la stessa formula per il suo Elo nazionale.',
-  },
-
-  listen: {
-    stepHeader: 'passo {n} / {total}',
-    playing: 'in riproduzione',
-    paused: 'in pausa',
-    stepOf: 'passo {n} / {total}',
-    title: 'Ascolta il programma',
-    intro:
-      'Il programma letto ad alta voce, senza toccare nulla: il coach parla, la scacchiera segue, il passo successivo arriva quando finisce la frase. Per ripassare facendo altro.',
-    revisionBefore:
-      'I passi che di solito chiedono una mossa vengono giocati per te: ascolti la soluzione invece di cercarla. È quindi un',
-    revisionStrong: 'ripasso',
-    revisionMiddle: ' e non un apprendimento. Passa prima per',
-    revisionLink: 'le lezioni guidate',
-    revisionAfter: 'e ascoltale solo dopo.',
-    wholeCurriculum: 'Tutto il programma',
-    wouldAskYou:
-      'Nella lezione, qui ti verrebbe chiesto: {consigne}. La mossa viene giocata per te.',
-    previousStep: 'Passo precedente',
-    nextStep: 'Passo successivo',
-    pause: 'Pausa',
-    listen: 'Ascolta',
-    previousLesson: 'Lezione precedente',
-    nextLesson: 'Lezione successiva',
-    doItForReal:
-      'Ti interessa questa lezione? Falla davvero: {lecon}. Resta ciò che si è giocato, non ciò che si è sentito.',
   },
 
   puzzles: {
@@ -3081,39 +3007,6 @@ export const it: Traduction = {
     carryOn: 'Continua',
   },
 
-  draw: {
-    namesPlaceholder: 'Giulia\nMarco\nChiara\nLuca',
-    title: 'Sorteggio',
-    intro:
-      "I colori di una partita, gli abbinamenti di un turno, l'ordine di gioco. Un sorteggio che tutti vedono e nessuno contesta.",
-    what: 'Cosa sorteggiare',
-    colours: 'Colori',
-    pairs: 'Abbinamenti',
-    firstPlayer: 'Primo giocatore',
-    secondPlayer: 'Secondo giocatore',
-    player1: 'Giocatore 1',
-    player2: 'Giocatore 2',
-    drawAgain: 'Sorteggia di nuovo',
-    white: 'Bianco',
-    black: 'Nero',
-    hasColour: 'ha il {couleur}',
-    playersCount: 'giocatori: {n}',
-    onePlayer: 'giocatori: {n}',
-    table: 'Scacchiera {n}',
-    sitsOut: 'riposa in questo turno.',
-    drawOrder: "Sorteggia l'ordine",
-    order: 'Ordine di gioco',
-    drawColours: 'Sorteggia i colori',
-    result: 'Risultato del sorteggio',
-    playersOnePerLine: 'I giocatori, uno per riga',
-    noName: 'Ancora nessun nome.',
-    oddNumber: '— numero dispari: qualcuno riposerà.',
-    redoPairs: 'Rifai gli abbinamenti',
-    makePairs: 'Fai gli abbinamenti',
-    tables: 'Le scacchiere',
-    reshuffle: 'Rimescola',
-  },
-
   arena: {
     soloTitle: 'Torneo contro il computer',
     howMany: 'Quanti avversari',
@@ -3278,16 +3171,6 @@ export const it: Traduction = {
   tools: {
     clockBlurb:
       'Due orologi, un incremento, ognuno tocca il proprio lato dopo la mossa. Collegato a una scacchiera elettronica, scrive la partita.',
-    eloBlurb:
-      'Il tuo Elo, il tuo fattore K, le tue partite: quanto il torneo ti dà o ti costa, e la tua performance. Con la formula FIDE.',
-    drawTitle: 'Sorteggio',
-    drawBlurb:
-      'Chi ha il Bianco, chi gioca con chi, in che ordine. Un sorteggio sotto gli occhi di tutti.',
-    arbiterTitle: 'Promemoria d’arbitraggio',
-    arbiterBlurb:
-      'Pezzo toccato, mossa illegale, bandierina, patta reclamata: cosa dicono le regole FIDE, in una pagina.',
-    intro:
-      'Ciò che serve intorno alla scacchiera: per accompagnare una partita con pezzi veri, davanti a qualcuno.',
   },
 
   community: {
@@ -3894,82 +3777,6 @@ export const it: Traduction = {
     quiet: {
       attire: 'giocare mosse tranquille',
       repousse: 'non stare mai tranquillo',
-    },
-  },
-
-  arbitrage: {
-    title: 'Promemoria di arbitraggio',
-    intro:
-      "Le situazioni che capitano nei tornei e ciò che ne dice il Regolamento FIDE degli scacchi, edizione 2023. Il regolamento del torneo può precisare alcuni punti: ha la precedenza. Nel dubbio, ferma gli orologi e chiama l'arbitro.",
-    sections: 'Sezioni',
-    disclaimer:
-      'Un riassunto, non il testo ufficiale: fa fede il Regolamento FIDE nella versione in vigore, e ogni competizione può aggiungere le proprie norme.',
-    paceSlow: 'Lenta',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Pezzo toccato',
-      p1: "Un pezzo toccato di proposito va mosso se è tuo e catturato se è dell'avversario, purché una mossa legale lo consenta.",
-      p2: 'Per centrare un pezzo si dice «acconcio» prima di toccarlo, e solo quando tocca a te.',
-      p3: "La mossa è eseguita quando il pezzo è lasciato sulla sua casa e completata quando si preme l'orologio. Tra le due cose non si torna indietro.",
-      p4: 'Per arroccare si tocca prima il re, oppure re e torre insieme. Se tocchi prima la torre, in quella mossa non puoi più arroccare con essa: devi muoverla.',
-      p5: "Si muove con una sola mano, ed è quella mano a premere l'orologio.",
-    },
-    'coup-illegal': {
-      titre: 'Mossa illegale',
-      p1: 'Re lasciato sotto scacco, pezzo fuori dalla sua linea, arrocco non permesso, promozione dimenticata: si torna alla posizione precedente e per ciò che è stato toccato vale la regola del pezzo toccato.',
-      p2: "Prima mossa illegale completata: due minuti in più all'avversario. Seconda dello stesso giocatore: partita persa, o patta se l'avversario non può dare matto.",
-      p3: 'Appena ci si accorge, anche diverse mosse dopo: si torna alla posizione precedente.',
-      p4: "Solo se l'avversario non ha ancora fatto la mossa successiva. Dopo, la mossa illegale resta e la partita continua.",
-      p5: 'Il re non si cattura mai: catturarlo è una mossa illegale, non una vittoria.',
-      p6: "Giocare con due mani o premere l'orologio senza aver mosso è punito come una mossa illegale.",
-    },
-    pendule: {
-      titre: 'Orologio e bandierina',
-      p1: "Bandierina caduta, partita persa, a meno che l'avversario non possa dare matto con nessuna serie di mosse legali: patta.",
-      p2: "L'arbitro constata la caduta della bandierina e la annuncia.",
-      p3: "Senza un arbitro a ogni scacchiera, tocca al giocatore reclamare la caduta; l'arbitro non la segnala.",
-      p4: "Entrambe le bandierine cadute senza sapere quale per prima: patta nell'ultimo periodo, e sempre a gioco rapido o lampo.",
-      p5: "Non si preme l'orologio prima di muovere, non ci si tiene sopra il dito, non lo si solleva e non lo si colpisce.",
-      p6: "Per chiamare l'arbitro si fermano entrambi gli orologi. Nessun altro motivo lo consente.",
-    },
-    nulle: {
-      titre: 'La patta: offrire, reclamare, constatare',
-      p1: "La patta si offre dopo aver mosso e prima di premere l'orologio. L'avversario accetta a voce, rifiuta muovendo. Offrirla di continuo disturba, ed è punito.",
-      p2: 'Triplice ripetizione: stessa posizione, stesso giocatore al tratto, stessi diritti di arrocco e di en passant, tre volte, non per forza di seguito.',
-      p3: 'Cinquanta mosse: cinquanta per parte senza catture né mosse di pedone.',
-      p4: "Per reclamarla, chi è al tratto scrive la mossa che crea la posizione, non la gioca, ferma gli orologi e chiama l'arbitro. Corretta: patta. Errata: due minuti all'avversario, e la mossa scritta va giocata.",
-      p5: "Senza reclamo, l'arbitro dichiara patta alla quinta ripetizione o alla settantacinquesima mossa senza catture né mosse di pedone.",
-      p6: "Posizione morta: nessuno può più dare matto (re solo, re e alfiere, re e cavallo). La partita è patta all'istante, anche se poi cade una bandierina.",
-      p7: "Qui, online: triplice ripetizione e cinquanta mosse scattano da sole, senza reclamo. Alla caduta della bandierina vale la riserva dell'articolo 6.9: patta se l'avversario non poteva più dare matto.",
-    },
-    'coups-speciaux': {
-      titre: 'Arrocco, promozione, en passant',
-      p1: 'Niente arrocco se il re o la torre si sono già mossi, se il re è sotto scacco, o se attraversa una casa attaccata o vi arriva. La torre invece può essere attaccata o passare su una casa attaccata.',
-      p2: 'La promozione è obbligatoria e il pezzo è a scelta, non per forza una donna. La scelta è fatta quando il nuovo pezzo tocca la casa.',
-      p3: "Una torre capovolta è una torre. Se manca il pezzo che vuoi, fermi gli orologi e lo chiedi all'arbitro.",
-      p4: 'La presa en passant è possibile solo nella mossa subito dopo il doppio passo del pedone.',
-    },
-    notation: {
-      titre: 'Scrivere la partita',
-      p1: "Si scrive mossa per mossa, in modo leggibile e in notazione algebrica, la propria e quella dell'avversario. È vietato scrivere la propria mossa prima di giocarla, salvo per reclamare patta.",
-      p2: 'Sotto i cinque minuti e senza un incremento di almeno trenta secondi puoi smettere di scrivere. Il formulario si completa passato il controllo.',
-      p3: 'Nessun obbligo di scrivere.',
-      p4: "Il formulario appartiene all'organizzatore. Alla fine i due giocatori vi scrivono il risultato e lo firmano.",
-    },
-    telephone: {
-      titre: 'Telefoni, uscite, comportamento',
-      p1: "Telefoni e ogni dispositivo che comunica: vietati nell'area di gioco. Il regolamento può ammetterne uno spento, in una borsa, fuori portata.",
-      p2: "Telefono che suona o viene usato: partita persa, salvo sanzione minore prevista. Vince l'avversario, o patta se non può dare matto.",
-      p3: "Chi è al tratto non lascia l'area di gioco. Nessuno la lascia senza il consenso dell'arbitro.",
-      p4: "Niente appunti, niente analisi in sala, niente consigli di terzi, nulla che disturbi l'avversario. Disobbedire all'arbitro è già un'infrazione.",
-    },
-    resultat: {
-      titre: 'Ritardo, abbandono, risultato',
-      p1: "Ritardo: la tolleranza è quella del regolamento del torneo, zero di norma alla FIDE, spesso trenta minuti o un'ora nei regolamenti francesi. Oltre, partita persa, salvo diversa decisione dell'arbitro.",
-      p2: "Il matto chiude la partita nell'istante in cui è giocato, se la mossa è legale: una bandierina che cade dopo non cambia nulla.",
-      p3: 'Si abbandona dicendolo. Coricare il re o tendere la mano non è un risultato: lo si annuncia, poi lo si scrive.',
-      p4: "Le sanzioni dell'arbitro, dalla più lieve alla più grave: richiamo, tempo aggiunto all'avversario, tempo tolto, partita persa, esclusione dal torneo.",
     },
   },
 
@@ -7333,7 +7140,6 @@ export const it: Traduction = {
     friends: 'Amici',
     analysis: 'Analizza una partita',
     sharedAnalysis: 'Una partita analizzata',
-    listen: 'Ascolta il programma',
     learn: 'Imparare',
     levelTest: 'Test di livello',
     tier: 'Il tuo livello',
@@ -7350,7 +7156,6 @@ export const it: Traduction = {
     studies: 'Studi',
     endgames: 'Finali',
     glossary: 'Glossario',
-    opponents: 'Gli avversari artificiali',
     playFriend: 'Gioca contro qualcuno',
     playLichess: 'Contro qualcuno su Lichess',
     play: 'Gioca',
@@ -7362,10 +7167,6 @@ export const it: Traduction = {
     watch: 'Guarda una partita',
     watchSomeone: 'Partita di {pseudo}',
     forgotten: 'Password dimenticata',
-    elo: 'Calcolatore Elo',
-    arbitration: 'Promemoria di arbitraggio',
-    tools: 'Strumenti',
-    draw: 'Sorteggio',
     stakes: 'La posta in gioco nelle aperture',
     openings: 'Aperture',
     more: 'Altro',

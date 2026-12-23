@@ -164,20 +164,6 @@ export const sv: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr {niveau}',
-    notFound: 'Motståndaren hittades inte',
-    metaTitle: '{nom} — konstgjord motståndare',
-    all: 'Alla motståndare',
-    galleryIntro:
-      'Sju karaktärer på {total} nivåer. Var och en bedömer drag på sitt sätt, och sidan visar siffrorna och hur du vinner.',
-    whereYouMeet: 'Var du möter motståndaren',
-    atLevel: 'På nivå {numeros} av {total}, alltså {min} Elo.',
-    atLevels: 'På nivåerna {numeros} av {total}, alltså {min} till {max} Elo.',
-    playAgainst: 'Spela mot {nom}',
-    character: 'Karaktär',
-    characterHint:
-      'Vad bedömningen lägger till eller drar ifrån ett drag, i hundradels bönder. Det är talet som ger spelstilen.',
-    noBias: 'Ingen böjelse, på någon axel. Ensam om det i gruppen, och därför så obehaglig.',
-    howToBeat: 'Så vinner du',
   },
 
   credits: {
@@ -227,7 +213,6 @@ export const sv: Traduction = {
     localDetail: 'Brädet vänds efter varje drag om du vill',
     arenaDetail: 'Kom när du vill, gå när du vill',
     watchDetail: 'Pågående partier, drag för drag',
-    opponentsTitle: 'Dina artificiella motståndare',
     opponentsHint:
       'De spelar verkligen olika: när de väljer drag lutar var och en åt det den gillar.',
     allPortraits: 'Alla porträtt',
@@ -1475,63 +1460,6 @@ export const sv: Traduction = {
     practiseHint:
       'En princip man läst ändrar ingenting; en princip man tillämpat tjugo gånger i rad ändrar allt. Just därför tillkännager lärpartierna ett tema innan de börjar.',
     readAloud: 'Varje princip kan läsas upp: högtalaren till höger.',
-  },
-
-  elo: {
-    title: 'Elo-räknare',
-    intro:
-      'Din rating, din K-faktor, dina partier: vad turneringen ger eller kostar dig, parti för parti, och din prestation. Formeln är FIDE:s.',
-    yourRating: 'Din rating',
-    ratingRange: 'Mellan 1000 och 3500.',
-    coefficient: 'K-faktor',
-    k40: 'färre än 30 rankade partier, eller under 18 år och under 2300',
-    k20: 'det vanliga fallet, under 2400',
-    k10: 'när 2400 har nåtts, även efter en nedgång',
-    win: 'Vinst',
-    drawResult: 'Remi',
-    loss: 'Förlust',
-    gamesHint: 'motståndarens rating, sedan resultatet',
-    yourGames: 'Dina partier',
-    opponentRating: 'Rating för motståndare {n}',
-    gameResult: 'Resultat i parti {n}',
-    removeGame: 'Ta bort parti {n}',
-    addGame: 'Lägg till ett parti',
-    summary: 'Sammanfattning',
-    change: 'Ändring',
-    newRating: 'ny rating',
-    score: 'Poäng',
-    expected: 'väntat',
-    performance: 'Prestation',
-    opponentsAt: 'motståndare på',
-    onAverage: 'i snitt',
-    formulaNote:
-      'Väntad poäng enligt den logistiska formeln, skillnaden begränsad till 400 poäng som hos FIDE; prestationen ur dess omräkningstabell, högst ±800. Franska förbundet räknar sin nationella rating på samma sätt.',
-  },
-
-  listen: {
-    stepHeader: 'steg {n} / {total}',
-    playing: 'spelas upp',
-    paused: 'pausad',
-    stepOf: 'steg {n} / {total}',
-    title: 'Lyssna på kursen',
-    intro:
-      'Kursen uppläst, utan att du rör något: coachen talar, brädet följer, nästa steg kommer när meningen är slut. För att repetera medan du gör något annat.',
-    revisionBefore:
-      'Steg som normalt ber dig göra ett drag spelas åt dig: du hör lösningen i stället för att leta efter den. Det är alltså',
-    revisionStrong: 'repetition',
-    revisionMiddle: ', inte inlärning. Gå först igenom',
-    revisionLink: 'de guidade lektionerna',
-    revisionAfter: 'och lyssna på dem efteråt.',
-    wholeCurriculum: 'Hela kursen',
-    wouldAskYou: 'I lektionen skulle du här få frågan: {consigne}. Draget görs åt dig.',
-    previousStep: 'Föregående steg',
-    nextStep: 'Nästa steg',
-    pause: 'Paus',
-    listen: 'Lyssna',
-    previousLesson: 'Föregående lektion',
-    nextLesson: 'Nästa lektion',
-    doItForReal:
-      'Intresserad av lektionen? Gör den på riktigt: {lecon}. Det man har spelat sitter kvar, inte det man har hört.',
   },
 
   puzzles: {
@@ -2796,38 +2724,6 @@ export const sv: Traduction = {
     carryOn: 'Fortsätt',
   },
 
-  draw: {
-    title: 'Lottning',
-    intro:
-      'Färgerna i ett parti, paren i en rond, turordningen. En lottning som alla ser och ingen ifrågasätter.',
-    what: 'Vad ska lottas',
-    colours: 'Färger',
-    pairs: 'Par',
-    firstPlayer: 'Första spelaren',
-    secondPlayer: 'Andra spelaren',
-    player1: 'Spelare 1',
-    player2: 'Spelare 2',
-    drawAgain: 'Lotta igen',
-    white: 'Vit',
-    black: 'Svart',
-    hasColour: 'har {couleur}',
-    playersCount: '{n} spelare',
-    onePlayer: '{n} spelare',
-    table: 'Bräde {n}',
-    sitsOut: 'står över den här ronden.',
-    drawOrder: 'Lotta ordningen',
-    order: 'Ordning',
-    drawColours: 'Lotta färgerna',
-    result: 'Lottningens resultat',
-    playersOnePerLine: 'Spelarna, en per rad',
-    noName: 'Inga namn än.',
-    oddNumber: '— udda antal: någon står över.',
-    redoPairs: 'Gör om paren',
-    makePairs: 'Gör paren',
-    tables: 'Bräden',
-    reshuffle: 'Blanda igen',
-  },
-
   arena: {
     soloTitle: 'Turnering mot datorn',
     howMany: 'Hur många motståndare',
@@ -2987,15 +2883,6 @@ export const sv: Traduction = {
   tools: {
     clockBlurb:
       'Två klockor, ett tillägg, var och en trycker på sin sida efter draget. Ansluten till ett elektroniskt bräde skriver den ner partiet.',
-    eloBlurb:
-      'Din rating, din K-faktor, dina partier: vad turneringen ger eller kostar, och din prestation. Enligt FIDE:s formel.',
-    drawTitle: 'Lottning',
-    drawBlurb: 'Vem har vit, vem möter vem, i vilken ordning. En lottning som alla ser.',
-    arbiterTitle: 'Domarlathund',
-    arbiterBlurb:
-      'Berörd pjäs, olagligt drag, flagga, krävd remi: vad FIDE:s regler säger, på en sida.',
-    intro:
-      'Det som är bra att ha runt brädet: som stöd för ett parti med riktiga pjäser, mitt emot någon.',
   },
 
   community: {
@@ -3330,82 +3217,6 @@ export const sv: Traduction = {
     quiet: {
       attire: 'spela lugna drag',
       repousse: 'aldrig ta det lugnt',
-    },
-  },
-
-  arbitrage: {
-    title: 'Domarens minneslista',
-    intro:
-      'Situationer som uppstår i turneringar, och vad FIDE:s schackregler, 2023 års utgåva, säger om dem. Turneringens bestämmelser kan precisera vissa punkter och går före. Är du osäker, stoppa klockorna och kalla på domaren.',
-    sections: 'Avsnitt',
-    disclaimer:
-      'En sammanfattning, inte den officiella texten: FIDE:s gällande schackregler är det som räknas, och varje tävling kan lägga till egna bestämmelser.',
-    paceSlow: 'Lång',
-    paceRapid: 'Snabbschack',
-    paceBlitz: 'Blixt',
-    'touche-joue': {
-      titre: 'Rörd pjäs',
-      p1: 'En avsiktligt rörd pjäs måste flyttas om den är din och slås om den är motståndarens, förutsatt att ett regelenligt drag tillåter det.',
-      p2: 'För att rätta till en pjäs säger du ”j’adoube” innan du rör den, och bara när du är vid draget.',
-      p3: 'Draget är utfört när pjäsen släppts på sitt fält och fullbordat när klockan tryckts. Däremellan finns ingen återvändo.',
-      p4: 'Vid rockad rör du kungen först, eller kung och torn samtidigt. Rör du tornet först kan du inte rockera med det i det draget: du måste flytta det.',
-      p5: 'Draget görs med en hand, och samma hand trycker på klockan.',
-    },
-    'coup-illegal': {
-      titre: 'Regelvidrigt drag',
-      p1: 'Kung kvar i schack, pjäs utanför sin linje, otillåten rockad, glömd promovering: man går tillbaka till ställningen före draget, och regeln om rörd pjäs gäller.',
-      p2: 'Första fullbordade regelvidriga draget: två minuter extra till motståndaren. Andra av samma spelare: förlust, eller remi om motståndaren inte kan sätta matt.',
-      p3: 'Så snart det upptäcks, även flera drag senare: man går tillbaka till ställningen före det.',
-      p4: 'Bara så länge motståndaren inte har gjort sitt nästa drag. Därefter står draget fast och partiet fortsätter.',
-      p5: 'Kungen slås aldrig: att slå den är ett regelvidrigt drag, ingen vinst.',
-      p6: 'Att spela med två händer eller trycka på klockan utan att ha dragit bestraffas som ett regelvidrigt drag.',
-    },
-    pendule: {
-      titre: 'Klocka och flagga',
-      p1: 'Flaggan har fallit, partiet är förlorat, om inte motståndaren saknar varje följd av regelenliga drag till matt: remi.',
-      p2: 'Domaren konstaterar att flaggan fallit och meddelar det.',
-      p3: 'Finns ingen domare vid varje bräde är det spelaren som ska påtala det; domaren säger inget.',
-      p4: 'Båda flaggorna har fallit och ingen vet vilken först: remi i sista perioden, och alltid i snabbschack och blixt.',
-      p5: 'Man trycker inte på klockan före draget, håller inte fingret på den, lyfter den inte och slår inte på den.',
-      p6: 'För att kalla på domaren stoppar man båda klockorna. Inget annat skäl tillåter det.',
-    },
-    nulle: {
-      titre: 'Remi: erbjuda, kräva, konstatera',
-      p1: 'Remi erbjuds efter eget drag och innan klockan trycks. Motståndaren antar muntligt, avböjer med ett drag. Upprepade bud stör och bestraffas.',
-      p2: 'Trefaldig upprepning: samma ställning, samma spelare vid draget, samma rätt till rockad och en passant, tre gånger, inte nödvändigtvis i följd.',
-      p3: 'Femtio drag: femtio från var sida utan slag och utan bondedrag.',
-      p4: 'För att kräva remi skriver spelaren vid draget upp draget som ger ställningen, spelar det inte, stoppar klockorna och kallar på domaren. Rätt: remi. Fel: två minuter till motståndaren, och det antecknade draget måste spelas.',
-      p5: 'Utan krav förklarar domaren remi vid femte upprepningen eller efter 75 drag utan slag och bondedrag.',
-      p6: 'Död ställning: ingen kan längre sätta matt (ensam kung, kung och löpare, kung och springare). Partiet är genast remi, även om en flagga faller efteråt.',
-      p7: 'Här, online: trefaldig upprepning och femtiodragsregeln tillämpas av sig själva, utan krav. När flaggan faller gäller förbehållet i artikel 6.9: remi om motståndaren inte längre kunde sätta matt.',
-    },
-    'coups-speciaux': {
-      titre: 'Rockad, promovering, en passant',
-      p1: 'Ingen rockad om kungen eller tornet redan flyttat, om kungen står i schack, passerar ett angripet fält eller hamnar på det. Tornet däremot får vara angripet eller passera ett angripet fält.',
-      p2: 'Promovering är obligatorisk och pjäsen valfri, inte nödvändigtvis en dam. Valet är gjort när den nya pjäsen rör vid fältet.',
-      p3: 'Ett upp och nedvänt torn är ett torn. Saknas pjäsen du vill ha stoppar du klockorna och ber domaren om den.',
-      p4: 'En passant går bara i draget direkt efter bondens dubbelsteg.',
-    },
-    notation: {
-      titre: 'Anteckna partiet',
-      p1: 'Man antecknar drag för drag, läsligt och i algebraisk notation, sina egna och motståndarens. Att skriva sitt drag i förväg är förbjudet, utom för att kräva remi.',
-      p2: 'Under fem minuter och utan minst trettio sekunders tillägg får du sluta anteckna. Protokollet kompletteras efter tidskontrollen.',
-      p3: 'Ingen skyldighet att anteckna.',
-      p4: 'Protokollet tillhör arrangören. Till sist skriver båda spelarna resultatet och signerar.',
-    },
-    telephone: {
-      titre: 'Telefoner, lämna, uppträdande',
-      p1: 'Telefoner och allt som kommunicerar: förbjudet i spelområdet. Bestämmelserna kan tillåta en avstängd apparat i en väska, utom räckhåll.',
-      p2: 'En telefon som ringer eller används: förlust, om inte ett mildare straff är föreskrivet. Motståndaren vinner, eller remi om matt inte är möjlig.',
-      p3: 'Den som är vid draget lämnar inte spelområdet. Ingen lämnar det utan domarens tillåtelse.',
-      p4: 'Inga anteckningar, ingen analys i salen, inga råd från andra, inget som stör motståndaren. Att inte följa domaren är i sig en förseelse.',
-    },
-    resultat: {
-      titre: 'Försening, uppgivet, resultat',
-      p1: 'Försening: toleransen står i turneringens bestämmelser, normalt noll hos FIDE, ofta trettio minuter eller en timme i franska bestämmelser. Därefter förlust, om inte domaren beslutar annat.',
-      p2: 'Matt avslutar partiet i samma ögonblick, om draget är regelenligt: en flagga som faller efteråt ändrar inget.',
-      p3: 'Man ger upp genom att säga det. Att lägga ner kungen eller räcka fram handen är inget resultat: man meddelar det och skriver sedan ner det.',
-      p4: 'Domarens straff, från lättast till tyngst: varning, extra tid till motståndaren, tidsavdrag, förlust, uteslutning ur turneringen.',
     },
   },
 
@@ -3764,7 +3575,6 @@ export const sv: Traduction = {
     friends: 'Vänner',
     analysis: 'Analysera ett parti',
     sharedAnalysis: 'Ett analyserat parti',
-    listen: 'Lyssna på kursen',
     learn: 'Lär dig',
     levelTest: 'Nivåtest',
     tier: 'Din nivå',
@@ -3781,7 +3591,6 @@ export const sv: Traduction = {
     studies: 'Studier',
     endgames: 'Slutspel',
     glossary: 'Ordlista',
-    opponents: 'De artificiella motståndarna',
     playFriend: 'Spela mot någon',
     playLichess: 'Mot någon på Lichess',
     play: 'Spela',
@@ -3793,10 +3602,6 @@ export const sv: Traduction = {
     watch: 'Se ett parti',
     watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glömt lösenord',
-    elo: 'Elo-räknare',
-    arbitration: 'Domarens minneslista',
-    tools: 'Verktyg',
-    draw: 'Lottning',
     stakes: 'Vad öppningarna går ut på',
     openings: 'Öppningar',
     more: 'Mer',

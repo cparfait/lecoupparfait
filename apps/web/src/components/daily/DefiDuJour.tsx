@@ -113,19 +113,11 @@ export function DefiDuJour({ className }: { className?: string }) {
         // clic. Elle est le seul élément de la carte qui mène ailleurs.
         action={<FlammeSerie habillage="carte" className="relative z-10" />}
       >
-        {/* « Aujourd'hui », et non « Le défi du jour ».
-
-            La carte porte un défi **et** trois quêtes, une barre de points
-            pour l'ensemble, et les tranches plus dures. Le titre au singulier
-            annonçait donc un quart de son contenu, et l'on ne savait plus si
-            « Les autres quêtes du jour », trois lignes plus bas, parlaient de
-            la même chose ou d'autre chose. Il nomme désormais le contenant —
-            la journée —, comme sur l'accueil connecté où le même bloc porte
-            déjà ce nom. Le défi garde le sien là où il est seul en cause : la
-            ligne qu'on ouvre, et le bilan une fois relevé. */}
+        {/* Ni « Aujourd'hui », qui est le nom du premier onglet, ni « Le défi du
+            jour » seul : la carte porte aussi les trois quêtes. */}
         <span className="flex items-center gap-2">
           <Swords size={16} className="text-accent" aria-hidden />
-          {t('daily.title')}
+          {t('ecrans.quetes')}
         </span>
       </SectionTitle>
 
@@ -177,12 +169,12 @@ export function DefiDuJour({ className }: { className?: string }) {
           reste cliquable. */}
       <div
         className={clsx(
-          'mt-4 rounded-[var(--radius-sm)] bg-[color-mix(in_oklab,var(--q-inaccuracy)_10%,transparent)] px-3 py-2.5',
+          'mt-4 rounded-[var(--radius-sm)] bg-surface-strong px-3 py-2.5',
           replie && 'hidden',
         )}
       >
         <div className="mb-2 flex items-center justify-between">
-          <span className="flex items-center gap-1.5 text-xs font-semibold text-[color-mix(in_oklab,var(--q-inaccuracy)_62%,var(--text))]">
+          <span className="flex items-center gap-1.5 text-xs font-semibold text-ink">
             <Sun size={12} strokeWidth={2.5} aria-hidden />
             {/* « Les autres quêtes » : le défi en est une — la barre de points
                 juste dessous le compte — et il est l'encadré au-dessus. Le mot
@@ -204,7 +196,7 @@ export function DefiDuJour({ className }: { className?: string }) {
           aria-label={t('daily.pointsAria')}
         >
           <div
-            className="h-full rounded-full bg-[var(--q-inaccuracy)] transition-[width] duration-500"
+            className="h-full rounded-full bg-accent transition-[width] duration-500"
             style={{ width: `${(xp / XP_TOTAL) * 100}%` }}
           />
         </div>

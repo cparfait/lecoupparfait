@@ -3,7 +3,7 @@ import { tDesMetadonnees } from '@/lib/i18n/metadonnees.ts'
 import { localeDuVisiteur } from '@/lib/i18n/serveur.ts'
 import { langue } from '@/lib/i18n/langues.ts'
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
-import { Bricolage_Grotesque, Geist } from 'next/font/google'
+import { IBM_Plex_Sans, IBM_Plex_Sans_Arabic, IBM_Plex_Sans_Hebrew } from 'next/font/google'
 import './globals.css'
 import { Providers } from '@/components/Providers.tsx'
 import { AppShell } from '@/components/layout/AppShell.tsx'
@@ -21,32 +21,39 @@ import { AppShell } from '@/components/layout/AppShell.tsx'
  * de la copie gardée sur l'appareil (`lib/horsLigne.ts`).
  */
 /*
- * Deux voix, et pas les deux que tout le monde a.
+ * Une seule voix, dans toutes les écritures qu'elle sait tracer.
  *
- * Inter et Space Grotesk étaient le couple par défaut de tout ce qui s'est
- * construit entre 2020 et 2024 : la page se lisait comme un gabarit avant
- * même qu'on lise un mot. Bricolage Grotesque porte les titres — une grotesque
- * à axes optique et de chasse, qui se resserre et s'affirme à grande taille
- * sans qu'on ait à choisir une graisse par écran. Geist porte le texte : plus
- * droite qu'Inter, des chiffres tabulaires nets, et une lecture longue qui ne
- * fatigue pas.
+ * Bricolage et Geist ne dessinaient que le latin : en russe, en grec, en arabe
+ * ou en hébreu, l'application retombait sur la police du système, et n'avait
+ * plus la même figure d'une langue à l'autre. IBM Plex Sans les couvre toutes,
+ * avec les mêmes proportions ; les titres se distinguent par la graisse et la
+ * taille, pas par une seconde famille.
  *
- * `variable` plutôt qu'une liste de graisses : un seul fichier par famille, et
- * toutes les graisses intermédiaires disponibles au lieu de quatre paliers.
+ * L'arabe et l'hébreu sont des fichiers à part : déclarés sans préchargement,
+ * ils ne descendent que lorsqu'une page contient de ces lettres.
  */
-const geist = Geist({
-  subsets: ['latin'],
+const texte = IBM_Plex_Sans({
+  subsets: ['latin', 'latin-ext', 'cyrillic', 'greek'],
   weight: 'variable',
   display: 'swap',
+  preload: false,
   variable: '--font-texte',
 })
 
-const bricolage = Bricolage_Grotesque({
-  subsets: ['latin'],
-  weight: 'variable',
-  axes: ['opsz', 'wdth'],
+const arabe = IBM_Plex_Sans_Arabic({
+  subsets: ['arabic'],
+  weight: ['400', '600', '700'],
   display: 'swap',
-  variable: '--font-titre',
+  preload: false,
+  variable: '--font-arabe',
+})
+
+const hebreu = IBM_Plex_Sans_Hebrew({
+  subsets: ['hebrew'],
+  weight: ['400', '600', '700'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-hebreu',
 })
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -193,14 +200,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       dir={choisie.rtl ? 'rtl' : 'ltr'}
       data-langue={locale}
       data-theme="aurora"
-      className={`${geist.variable} ${bricolage.variable}`}
+      className={`${texte.variable} ${arabe.variable} ${hebreu.variable}`}
       suppressHydrationWarning
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP }} />
       </head>
       <body className="antialiased">
-        <div className="ambient-backdrop" aria-hidden />
         <Providers localeInitiale={locale}>
           <AppShell>{children}</AppShell>
         </Providers>

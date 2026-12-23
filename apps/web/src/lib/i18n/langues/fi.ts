@@ -138,20 +138,6 @@ export const fi: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nro {niveau}',
-    notFound: 'Vastustajaa ei löydy',
-    metaTitle: '{nom} — tekoälyvastustaja',
-    all: 'Kaikki vastustajat',
-    galleryIntro:
-      'Seitsemän hahmoa {total} tasolla. Kukin arvioi siirtoja omalla tavallaan, ja sivu näyttää luvut ja keinot voittoon.',
-    whereYouMeet: 'Missä kohtaat hänet',
-    atLevel: 'Tasolla {numeros} / {total}, eli {min} Elo.',
-    atLevels: 'Tasoilla {numeros} / {total}, eli {min}–{max} Elo.',
-    playAgainst: 'Pelaa: {nom}',
-    character: 'Luonne',
-    characterHint:
-      'Mitä hänen arvionsa lisää siirtoon tai vähentää siitä, sotilaan sadasosina. Tämä luku saa hänet pelaamaan näin.',
-    noBias: 'Ei taipumusta millään akselilla. Joukon ainoa, ja siksi niin epämiellyttävä.',
-    howToBeat: 'Miten voittaa',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const fi: Traduction = {
     localDetail: 'Lauta kääntyy halutessasi joka siirron jälkeen',
     arenaDetail: 'Tule milloin haluat, lähde milloin haluat',
     watchDetail: 'Käynnissä olevat pelit siirto siirrolta',
-    opponentsTitle: 'Tekoälyvastustajasi',
     opponentsHint:
       'Jokainen pelaa aidosti eri tavalla: siirtoa valitessaan se kallistuu siihen, mistä pitää.',
     allPortraits: 'Kaikki muotokuvat',
@@ -1408,63 +1393,6 @@ export const fi: Traduction = {
     practiseHint:
       'Luettu periaate ei muuta mitään; kaksikymmentä kertaa peräkkäin käytetty periaate muuttaa kaiken. Juuri siksi opetuspelit ilmoittavat teeman ennen alkua.',
     readAloud: 'Jokaisen periaatteen voi kuunnella: kaiutin oikealla.',
-  },
-
-  elo: {
-    title: 'Elo-laskuri',
-    intro:
-      'Vahvuuslukusi, kertoimesi ja pelisi: mitä turnaus antaa tai vie peli peliltä, ja suorituslukusi. Kaava on FIDEn.',
-    yourRating: 'Vahvuuslukusi',
-    ratingRange: 'Väliltä 1000–3500.',
-    coefficient: 'K-kerroin',
-    k40: 'alle 30 luokiteltua peliä, tai alle 18-vuotias ja alle 2300',
-    k20: 'yleinen tapaus, alle 2400',
-    k10: 'kun 2400 on kerran saavutettu, myös laskun jälkeen',
-    win: 'Voitto',
-    drawResult: 'Tasapeli',
-    loss: 'Tappio',
-    gamesHint: 'vastustajan vahvuusluku, sitten tulos',
-    yourGames: 'Pelisi',
-    opponentRating: 'Vastustajan {n} vahvuusluku',
-    gameResult: 'Pelin {n} tulos',
-    removeGame: 'Poista peli {n}',
-    addGame: 'Lisää peli',
-    summary: 'Yhteenveto',
-    change: 'Muutos',
-    newRating: 'uusi vahvuusluku',
-    score: 'Pisteet',
-    expected: 'odotus',
-    performance: 'Suoritusluku',
-    opponentsAt: 'vastustajat:',
-    onAverage: 'keskimäärin',
-    formulaNote:
-      'Odotuspisteet logistisella kaavalla, ero rajattu 400 pisteeseen kuten FIDEllä; suoritusluku sen muuntotaulukosta, enintään ±800. Ranskan liitto laskee kansallisen lukunsa samoin.',
-  },
-
-  listen: {
-    stepHeader: 'vaihe {n} / {total}',
-    playing: 'toistetaan',
-    paused: 'tauolla',
-    stepOf: 'vaihe {n} / {total}',
-    title: 'Kuuntele ohjelma',
-    intro:
-      'Ohjelma ääneen luettuna, mihinkään koskematta: valmentaja puhuu, lauta seuraa, ja seuraava vaihe tulee, kun lause loppuu. Kertaamiseen muun tekemisen ohessa.',
-    revisionBefore:
-      'Vaiheet, joissa yleensä pyydetään siirtoa, pelataan puolestasi: kuuntelet ratkaisun etkä etsi sitä. Tämä on siis',
-    revisionStrong: 'kertausta',
-    revisionMiddle: ', ei oppimista. Käy ensin läpi',
-    revisionLink: 'ohjatut oppitunnit',
-    revisionAfter: 'ja kuuntele ne vasta sitten.',
-    wholeCurriculum: 'Koko ohjelma',
-    wouldAskYou: 'Oppitunnilla tässä pyydettäisiin: {consigne}. Siirto pelataan puolestasi.',
-    previousStep: 'Edellinen vaihe',
-    nextStep: 'Seuraava vaihe',
-    pause: 'Tauko',
-    listen: 'Kuuntele',
-    previousLesson: 'Edellinen oppitunti',
-    nextLesson: 'Seuraava oppitunti',
-    doItForReal:
-      'Kiinnostaako tämä oppitunti? Tee se oikeasti: {lecon}. Mieleen jää se, minkä pelasi, ei se, minkä kuuli.',
   },
 
   puzzles: {
@@ -2700,38 +2628,6 @@ export const fi: Traduction = {
     carryOn: 'Jatka',
   },
 
-  draw: {
-    title: 'Arvonta',
-    intro:
-      'Pelin värit, kierroksen parit, järjestys. Arvonta, jonka kaikki näkevät eikä kukaan kiistä.',
-    what: 'Mitä arvotaan',
-    colours: 'Värit',
-    pairs: 'Parit',
-    firstPlayer: 'Ensimmäinen pelaaja',
-    secondPlayer: 'Toinen pelaaja',
-    player1: 'Pelaaja 1',
-    player2: 'Pelaaja 2',
-    drawAgain: 'Arvo uudelleen',
-    white: 'Valkea',
-    black: 'Musta',
-    hasColour: 'väri: {couleur}',
-    playersCount: 'pelaajia: {n}',
-    onePlayer: 'pelaajia: {n}',
-    table: 'Lauta {n}',
-    sitsOut: 'lepää tämän kierroksen.',
-    drawOrder: 'Arvo järjestys',
-    order: 'Järjestys',
-    drawColours: 'Arvo värit',
-    result: 'Arvonnan tulos',
-    playersOnePerLine: 'Pelaajat, yksi riviä kohti',
-    noName: 'Ei vielä nimiä.',
-    oddNumber: '— pariton määrä: joku lepää.',
-    redoPairs: 'Tee parit uudelleen',
-    makePairs: 'Tee parit',
-    tables: 'Laudat',
-    reshuffle: 'Sekoita uudelleen',
-  },
-
   arena: {
     soloTitle: 'Turnaus tietokonetta vastaan',
     howMany: 'Montako vastustajaa',
@@ -2894,15 +2790,6 @@ export const fi: Traduction = {
   tools: {
     clockBlurb:
       'Kaksi kelloa, lisäaika, kumpikin napauttaa puoltaan siirron jälkeen. Sähkölautaan liitettynä se kirjaa pelin.',
-    eloBlurb:
-      'Vahvuuslukusi, K-kertoimesi, pelisi: mitä turnaus tuo tai maksaa, ja suorituksesi. FIDEn kaavalla.',
-    drawTitle: 'Arvonta',
-    drawBlurb:
-      'Kenellä on valkeat, kuka pelaa ketäkin vastaan, missä järjestyksessä. Arvonta kaikkien nähden.',
-    arbiterTitle: 'Tuomarin muistilappu',
-    arbiterBlurb:
-      'Kosketettu nappula, sääntöjen vastainen siirto, lippu, vaadittu tasapeli: mitä FIDEn säännöt sanovat, yhdellä sivulla.',
-    intro: 'Hyödyllistä laudan ympärillä: kun pelataan oikeilla nappuloilla, kasvotusten.',
   },
 
   community: {
@@ -3236,82 +3123,6 @@ export const fi: Traduction = {
     quiet: {
       attire: 'rauhalliset siirrot',
       repousse: 'ei koskaan rauhallisesti',
-    },
-  },
-
-  arbitrage: {
-    title: 'Tuomarin muistilista',
-    intro:
-      'Turnauksissa eteen tulevat tilanteet ja mitä FIDEn shakkisäännöt, vuoden 2023 laitos, niistä sanovat. Turnauksen säännöt voivat tarkentaa kohtia, ja ne menevät edelle. Jos olet epävarma, pysäytä kellot ja kutsu tuomari.',
-    sections: 'Osiot',
-    disclaimer:
-      'Tiivistelmä, ei virallinen teksti: FIDEn voimassa olevat shakkisäännöt ratkaisevat, ja jokainen kilpailu voi lisätä omia määräyksiään.',
-    paceSlow: 'Pitkä',
-    paceRapid: 'Nopea shakki',
-    paceBlitz: 'Pikashakki',
-    'touche-joue': {
-      titre: 'Kosketettu nappula',
-      p1: 'Tahallaan kosketettua omaa nappulaa on siirrettävä ja vastustajan nappula on lyötävä, jos laillinen siirto sen sallii.',
-      p2: 'Nappulaa asetellessasi sanot ”j’adoube” ennen koskemista ja vain omalla vuorollasi.',
-      p3: 'Siirto on tehty, kun nappula on päästetty irti ruutuunsa, ja valmis, kun kelloa on painettu. Välissä ei ole paluuta.',
-      p4: 'Linnoittaessa kosketaan ensin kuningasta tai kuningasta ja tornia yhtä aikaa. Jos kosket ensin tornia, sillä ei voi enää linnoittaa tällä siirrolla: sitä on siirrettävä.',
-      p5: 'Siirto tehdään yhdellä kädellä, ja samalla kädellä painetaan kelloa.',
-    },
-    'coup-illegal': {
-      titre: 'Laiton siirto',
-      p1: 'Kuningas jätetty shakkiin, nappula linjaltaan syrjässä, kielletty linnoitus, unohtunut korotus: palataan siirtoa edeltävään asemaan, ja kosketettuun nappulaan pätee kosketussääntö.',
-      p2: 'Ensimmäinen valmis laiton siirto: vastustajalle kaksi minuuttia. Saman pelaajan toinen: tappio, tai tasapeli, jos vastustaja ei voi tehdä mattia.',
-      p3: 'Heti kun se huomataan, vaikka useita siirtoja myöhemmin: palataan sitä edeltävään asemaan.',
-      p4: 'Vain kunnes vastustaja on tehnyt seuraavan siirtonsa. Sen jälkeen laiton siirto jää voimaan ja peli jatkuu.',
-      p5: 'Kuningasta ei koskaan lyödä: sen lyöminen on laiton siirto, ei voitto.',
-      p6: 'Kahdella kädellä pelaaminen tai kellon painaminen ilman siirtoa rangaistaan kuin laiton siirto.',
-    },
-    pendule: {
-      titre: 'Kello ja lippu',
-      p1: 'Lippu putosi, peli hävitty, ellei vastustaja voi tehdä mattia millään laillisten siirtojen sarjalla: tasapeli.',
-      p2: 'Tuomari toteaa lipun putoamisen ja ilmoittaa siitä.',
-      p3: 'Jos joka laudalla ei ole tuomaria, pelaajan on vaadittava sitä; tuomari ei huomauta asiasta.',
-      p4: 'Molemmat liput pudonneet eikä tiedetä kumpi ensin: tasapeli viimeisellä jaksolla, ja aina nopeassa ja pikashakissa.',
-      p5: 'Kelloa ei paineta ennen siirtoa, sormea ei pidetä sen päällä, sitä ei nosteta eikä lyödä.',
-      p6: 'Tuomarin kutsumiseksi pysäytetään molemmat kellot. Mikään muu syy ei oikeuta siihen.',
-    },
-    nulle: {
-      titre: 'Tasapeli: tarjota, vaatia, todeta',
-      p1: 'Tasapeliä tarjotaan oman siirron jälkeen ennen kellon painamista. Vastustaja hyväksyy sanomalla, hylkää siirtämällä. Jatkuva tarjoaminen häiritsee ja siitä rangaistaan.',
-      p2: 'Kolminkertainen toisto: sama asema, sama siirtovuoro, samat linnoitus- ja ohestalyöntioikeudet, kolme kertaa, ei välttämättä peräkkäin.',
-      p3: 'Viisikymmentä siirtoa: viisikymmentä kummaltakin ilman lyöntiä ja sotilaan siirtoa.',
-      p4: 'Vaatiakseen vuorossa oleva kirjoittaa siirron, joka tuottaa aseman, ei tee sitä, pysäyttää kellot ja kutsuu tuomarin. Oikein: tasapeli. Väärin: vastustajalle kaksi minuuttia, ja kirjoitettu siirto on tehtävä.',
-      p5: 'Ilman vaatimusta tuomari julistaa tasapelin viidennestä toistosta tai 75 siirrosta ilman lyöntiä ja sotilaan siirtoa.',
-      p6: 'Kuollut asema: kukaan ei voi enää tehdä mattia (pelkkä kuningas, kuningas ja lähetti, kuningas ja ratsu). Peli on heti tasan, vaikka lippu putoaisi myöhemmin.',
-      p7: 'Täällä verkossa: kolminkertainen toisto ja viidenkymmenen siirron sääntö toimivat itsestään, ilman vaatimusta. Lipun pudotessa pätee artiklan 6.9 varaus: tasapeli, jos vastustaja ei voinut enää tehdä mattia.',
-    },
-    'coups-speciaux': {
-      titre: 'Linnoitus, korotus, ohestalyönti',
-      p1: 'Ei linnoitusta, jos kuningas tai torni on jo liikkunut, jos kuningas on shakissa, kulkee uhatun ruudun yli tai päätyy sellaiseen. Torni sen sijaan saa olla uhattuna tai kulkea uhatun ruudun yli.',
-      p2: 'Korotus on pakollinen ja nappula vapaasti valittava, ei välttämättä kuningatar. Valinta on tehty, kun uusi nappula koskettaa ruutua.',
-      p3: 'Ylösalaisin oleva torni on torni. Jos haluamasi nappula puuttuu, pysäytä kellot ja pyydä sitä tuomarilta.',
-      p4: 'Ohestalyönti on mahdollinen vain heti sotilaan kaksoisaskelta seuraavalla siirrolla.',
-    },
-    notation: {
-      titre: 'Pelin kirjaaminen',
-      p1: 'Kirjataan siirto siirrolta, luettavasti ja algebrallisesti, omat ja vastustajan. Siirtoa ei saa kirjoittaa ennen sen tekemistä, paitsi tasapeliä vaadittaessa.',
-      p2: 'Alle viisi minuuttia eikä vähintään kolmenkymmenen sekunnin lisäystä: kirjaamisen saa lopettaa. Pöytäkirja täydennetään aikarajan jälkeen.',
-      p3: 'Kirjaaminen ei ole pakollista.',
-      p4: 'Pöytäkirja kuuluu järjestäjälle. Lopuksi molemmat pelaajat kirjoittavat tuloksen ja allekirjoittavat.',
-    },
-    telephone: {
-      titre: 'Puhelimet, poistuminen, käytös',
-      p1: 'Puhelimet ja kaikki viestivät laitteet: kielletty pelialueella. Säännöt voivat sallia suljetun laitteen laukussa, ulottumattomissa.',
-      p2: 'Puhelin, joka soi tai jota käsitellään: tappio, elleivät säännöt määrää lievempää. Vastustaja voittaa, tai tasapeli, jos matti ei ole mahdollinen.',
-      p3: 'Vuorossa oleva ei poistu pelialueelta. Kukaan ei poistu sieltä ilman tuomarin lupaa.',
-      p4: 'Ei muistiinpanoja, ei analyysiä salissa, ei ulkopuolisten neuvoja, ei mitään vastustajaa häiritsevää. Tuomarin ohjeen rikkominen on jo itsessään rike.',
-    },
-    resultat: {
-      titre: 'Myöhästyminen, luovutus, tulos',
-      p1: 'Myöhästyminen: sallittu aika on turnauksen säännöissä, FIDEllä oletuksena nolla, ranskalaisissa säännöissä usein kolmekymmentä minuuttia tai tunti. Sen jälkeen tappio, ellei tuomari päätä toisin.',
-      p2: 'Matti päättää pelin siirron hetkellä, jos siirto on laillinen: sen jälkeen pudonnut lippu ei muuta mitään.',
-      p3: 'Luovutetaan sanomalla se. Kuninkaan kaataminen tai käden ojentaminen ei ole tulos: se ilmoitetaan ja sitten kirjoitetaan.',
-      p4: 'Tuomarin rangaistukset lievimmästä alkaen: varoitus, lisäaika vastustajalle, ajan vähennys, tappio, sulkeminen turnauksesta.',
     },
   },
 
@@ -3670,7 +3481,6 @@ export const fi: Traduction = {
     friends: 'Ystävät',
     analysis: 'Analysoi peli',
     sharedAnalysis: 'Analysoitu peli',
-    listen: 'Kuuntele ohjelma',
     learn: 'Opi',
     levelTest: 'Tasotesti',
     tier: 'Tasosi',
@@ -3687,7 +3497,6 @@ export const fi: Traduction = {
     studies: 'Tutkielmat',
     endgames: 'Loppupelit',
     glossary: 'Sanasto',
-    opponents: 'Tekoälyvastustajat',
     playFriend: 'Pelaa jotakuta vastaan',
     playLichess: 'Lichess-pelaajaa vastaan',
     play: 'Pelaa',
@@ -3699,10 +3508,6 @@ export const fi: Traduction = {
     watch: 'Katso peliä',
     watchSomeone: 'Peli: {pseudo}',
     forgotten: 'Unohtunut salasana',
-    elo: 'Elo-laskuri',
-    arbitration: 'Tuomarin muistilista',
-    tools: 'Työkalut',
-    draw: 'Arvonta',
     stakes: 'Mistä avauksissa on kyse',
     openings: 'Avaukset',
     more: 'Lisää',

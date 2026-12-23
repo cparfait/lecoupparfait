@@ -138,20 +138,6 @@ export const az: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · № {niveau}',
-    notFound: 'Rəqib tapılmadı',
-    metaTitle: '{nom} — süni rəqib',
-    all: 'Bütün rəqiblər',
-    galleryIntro:
-      '{total} səviyyədə yeddi personaj. Hər biri gedişləri öz üsulu ilə qiymətləndirir, səhifəsi isə rəqəmləri və necə qalib gəlməyi göstərir.',
-    whereYouMeet: 'Harada rastlaşırsan',
-    atLevel: '{total} səviyyədən {numeros} səviyyəsində, yəni {min} Elo.',
-    atLevels: '{total} səviyyədən {numeros} səviyyələrində, yəni {min} – {max} Elo.',
-    playAgainst: 'Rəqib: {nom}, oyna',
-    character: 'Xasiyyəti',
-    characterHint:
-      'Qiymətləndirməsinin gedişə əlavə etdiyi və ya çıxdığı, piyadanın yüzdə biri ilə. Onu belə oynadan bu rəqəmdir.',
-    noBias: 'Heç bir oxda meyli yoxdur. Qrupda yeganədir, ona görə bu qədər narahat edir.',
-    howToBeat: 'Onu necə udmaq olar',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const az: Traduction = {
     localDetail: 'İstəsən, lövhə hər gedişdən sonra çevrilir',
     arenaDetail: 'İstədiyin vaxt gəl, istədiyin vaxt get',
     watchDetail: 'Davam edən oyunlar, gediş-gediş',
-    opponentsTitle: 'Süni rəqiblərin',
     opponentsHint: 'Hər biri həqiqətən fərqli oynayır: gediş seçəndə sevdiyi şeyə meyl edir.',
     allPortraits: 'Bütün portretlər',
     white: 'Ağlar',
@@ -1397,63 +1382,6 @@ export const az: Traduction = {
     practiseHint:
       'Oxunan prinsip heç nəyi dəyişmir; iyirmi dəfə dalbadal tətbiq edilən prinsip hər şeyi dəyişir. Tədris oyunları məhz buna görə başlamazdan əvvəl mövzu elan edir.',
     readAloud: 'Hər prinsipi dinləmək olar: sağdakı dinamik.',
-  },
-
-  elo: {
-    title: 'Elo kalkulyatoru',
-    intro:
-      'Reytinqin, əmsalın, partiyaların: turnirin partiya-partiya nə verdiyi və ya apardığı və performansın. Düstur FİDE-nindir.',
-    yourRating: 'Reytinqin',
-    ratingRange: '1000 ilə 3500 arasında.',
-    coefficient: 'K əmsalı',
-    k40: '30-dan az reytinqli partiya, ya da 18 yaşdan kiçik və 2300-dən aşağı',
-    k20: 'ümumi hal, 2400-dən aşağı',
-    k10: '2400-ə bir dəfə çatandan sonra, düşsə belə',
-    win: 'Qələbə',
-    drawResult: 'Heç-heçə',
-    loss: 'Məğlubiyyət',
-    gamesHint: 'rəqibin reytinqi, sonra nəticə',
-    yourGames: 'Partiyaların',
-    opponentRating: '{n}-ci rəqibin reytinqi',
-    gameResult: '{n}-ci partiyanın nəticəsi',
-    removeGame: '{n}-ci partiyanı çıxar',
-    addGame: 'Partiya əlavə et',
-    summary: 'Yekun',
-    change: 'Dəyişmə',
-    newRating: 'yeni reytinq',
-    score: 'Xal',
-    expected: 'gözlənilən',
-    performance: 'Performans',
-    opponentsAt: 'rəqiblər:',
-    onAverage: 'orta hesabla',
-    formulaNote:
-      'Gözlənilən xal logistik düsturla, fərq FİDE-də olduğu kimi 400 xalla məhduddur; performans onun çevirmə cədvəlindəndir, ən çoxu ±800. Fransa federasiyası milli reytinqini eyni cür hesablayır.',
-  },
-
-  listen: {
-    stepHeader: 'addım {n} / {total}',
-    playing: 'səslənir',
-    paused: 'dayandırılıb',
-    stepOf: 'addım {n} / {total}',
-    title: 'Proqramı dinlə',
-    intro:
-      'Proqram ucadan oxunur, heç nəyə toxunmaq lazım deyil: məşqçi danışır, lövhə izləyir, cümlə bitəndə növbəti addım gəlir. Başqa iş görərkən təkrar etmək üçün.',
-    revisionBefore:
-      'Adətən səndən gediş istəyən addımlar sənin yerinə oynanır: həlli axtarmırsan, dinləyirsən. Deməli, bu,',
-    revisionStrong: 'təkrardır',
-    revisionMiddle: ', öyrənmə deyil. Əvvəlcə',
-    revisionLink: 'bələdçili dərsləri',
-    revisionAfter: 'keç, sonra onları dinlə.',
-    wholeCurriculum: 'Bütün proqram',
-    wouldAskYou: 'Dərsdə burada səndən istənilərdi: {consigne}. Gediş sənin yerinə edilir.',
-    previousStep: 'Əvvəlki addım',
-    nextStep: 'Növbəti addım',
-    pause: 'Fasilə',
-    listen: 'Dinlə',
-    previousLesson: 'Əvvəlki dərs',
-    nextLesson: 'Növbəti dərs',
-    doItForReal:
-      'Bu dərs maraqlıdır? Onu həqiqətən keç: {lecon}. Yadda qalan eşitdiyin yox, oynadığındır.',
   },
 
   puzzles: {
@@ -2680,38 +2608,6 @@ export const az: Traduction = {
     carryOn: 'Davam et',
   },
 
-  draw: {
-    title: 'Püşkatma',
-    intro:
-      'Partiyanın rəngləri, turun cütləri, sıra. Hamının gördüyü və heç kimin mübahisə etmədiyi püşk.',
-    what: 'Nə üçün püşk',
-    colours: 'Rənglər',
-    pairs: 'Cütlər',
-    firstPlayer: 'Birinci oyunçu',
-    secondPlayer: 'İkinci oyunçu',
-    player1: 'Oyunçu 1',
-    player2: 'Oyunçu 2',
-    drawAgain: 'Yenidən püşk at',
-    white: 'Ağlar',
-    black: 'Qaralar',
-    hasColour: 'rəngi: {couleur}',
-    playersCount: '{n} oyunçu',
-    onePlayer: '{n} oyunçu',
-    table: 'Taxta {n}',
-    sitsOut: 'bu turda dincəlir.',
-    drawOrder: 'Sıranı püşklə təyin et',
-    order: 'Sıra',
-    drawColours: 'Rəngləri püşklə təyin et',
-    result: 'Püşkün nəticəsi',
-    playersOnePerLine: 'Oyunçular, hər sətirdə biri',
-    noName: 'Hələ ad yoxdur.',
-    oddNumber: '— tək say: biri dincələcək.',
-    redoPairs: 'Cütləri yenidən qur',
-    makePairs: 'Cütləri qur',
-    tables: 'Taxtalar',
-    reshuffle: 'Yenidən qarışdır',
-  },
-
   arena: {
     soloTitle: 'Kompüterə qarşı turnir',
     howMany: 'Neçə rəqib',
@@ -2872,15 +2768,6 @@ export const az: Traduction = {
   tools: {
     clockBlurb:
       'İki saat, əlavə vaxt, hər kəs gedişdən sonra öz tərəfinə toxunur. Elektron lövhəyə qoşulanda oyunu yazır.',
-    eloBlurb:
-      'Reytinqin, K əmsalın, oyunların: turnirin sənə qazandırdığı və ya itirtdiyi, bir də performansın. FIDE düsturu ilə.',
-    drawTitle: 'Püşkatma',
-    drawBlurb:
-      'Ağlar kimdədir, kim kiminlə, hansı ardıcıllıqla oynayır. Hamının gözü qarşısında püşk.',
-    arbiterTitle: 'Hakim yaddaşı',
-    arbiterBlurb:
-      'Toxunulmuş fiqur, qaydasız gediş, bayraq, heç-heçə tələbi: FIDE qaydaları nə deyir, bir səhifədə.',
-    intro: 'Lövhənin ətrafında lazım olanlar: əsl fiqurlarla, üz-üzə oyun üçün.',
   },
 
   community: {
@@ -3213,82 +3100,6 @@ export const az: Traduction = {
     quiet: {
       attire: 'sakit gedişlər oynamaq',
       repousse: 'heç vaxt sakit durmamaq',
-    },
-  },
-
-  arbitrage: {
-    title: 'Hakim yaddaşı',
-    intro:
-      'Turnirlərdə rast gəlinən vəziyyətlər və FIDE Şahmat Qaydalarının 2023-cü il nəşrinin onlar haqqında dedikləri. Turnir əsasnaməsi bəzi bəndləri dəqiqləşdirə bilər və üstün sayılır. Şübhə olduqda saatları dayandır və hakimi çağır.',
-    sections: 'Bölmələr',
-    disclaimer:
-      'Bu, xülasədir, rəsmi mətn deyil: FIDE Şahmat Qaydalarının cari redaksiyası əsasdır və hər yarış öz müddəalarını əlavə edə bilər.',
-    paceSlow: 'Klassik',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blits',
-    'touche-joue': {
-      titre: 'Toxundun — get',
-      p1: 'Qəsdən toxunulmuş öz fiqurunla getməlisən, rəqibinkini isə vurmalısan, əgər qaydalı gediş buna imkan verirsə.',
-      p2: 'Fiquru düzəltmək üçün toxunmazdan əvvəl “düzəldirəm” deyilir, yalnız öz növbəndə.',
-      p3: 'Fiqur xanada buraxılanda gediş edilmiş, saat basılanda tamamlanmış sayılır. Bu ikisinin arasında geri yol yoxdur.',
-      p4: 'Rokirovkada əvvəl şaha və ya eyni anda şahla topa toxunulur. Əvvəl topa toxunsan, həmin gedişdə onunla rokirovka olmaz: topla getməlisən.',
-      p5: 'Gediş bir əllə edilir və saat da həmin əllə basılır.',
-    },
-    'coup-illegal': {
-      titre: 'Qaydasız gediş',
-      p1: 'Şah altında qalan şah, xəttindən çıxan fiqur, icazəsiz rokirovka, unudulan çevrilmə: gedişdən əvvəlki mövqeyə qayıdılır, toxunulan fiqura “toxundun — get” qaydası tətbiq olunur.',
-      p2: 'İlk tamamlanmış qaydasız gediş: rəqibə iki dəqiqə. Eyni oyunçunun ikincisi: məğlubiyyət, rəqib mat edə bilmirsə, heç-heçə.',
-      p3: 'Görülən kimi, hətta bir neçə gediş sonra: ondan əvvəlki mövqeyə qayıdılır.',
-      p4: 'Yalnız rəqib növbəti gedişini etməyibsə. Sonra qaydasız gediş qüvvədə qalır və partiya davam edir.',
-      p5: 'Şah heç vaxt vurulmur: onu vurmaq qaydasız gedişdir, qələbə deyil.',
-      p6: 'İki əllə oynamaq və ya gediş etmədən saatı basmaq qaydasız gediş kimi cəzalandırılır.',
-    },
-    pendule: {
-      titre: 'Saat və bayraq',
-      p1: 'Bayraq düşdü, partiya uduzuldu; rəqib heç bir qaydalı gediş ardıcıllığı ilə mat edə bilmirsə, heç-heçə.',
-      p2: 'Hakim bayrağın düşməsini müəyyən edir və elan edir.',
-      p3: 'Hər lövhədə hakim yoxdursa, düşməni oyunçu bildirir; hakim bunu göstərmir.',
-      p4: 'Hər iki bayraq düşüb və hansının əvvəl olduğu bilinmir: son mərhələdə heç-heçə, sürətli və blitsdə həmişə.',
-      p5: 'Gedişdən əvvəl saat basılmır, barmaq üstündə saxlanmır, saat qaldırılmır və vurulmur.',
-      p6: 'Hakimi çağırmaq üçün hər iki saat dayandırılır. Başqa heç bir səbəb buna icazə vermir.',
-    },
-    nulle: {
-      titre: 'Heç-heçə: təklif, tələb, müəyyən etmə',
-      p1: 'Heç-heçə öz gedişindən sonra, saatı basmazdan əvvəl təklif olunur. Rəqib sözlə razılaşır, gedişlə imtina edir. Dayanmadan təklif etmək mane olur və cəzalandırılır.',
-      p2: 'Üçqat təkrar: eyni mövqe, eyni növbə, eyni rokirovka və keçərkən vurma hüquqları, üç dəfə, ardıcıl olması vacib deyil.',
-      p3: 'Əlli gediş: hər tərəfdən əlli gediş, vurmadan və piyada gedişi olmadan.',
-      p4: 'Tələb üçün növbəsi çatan oyunçu mövqeni yaradan gedişi yazır, etmir, saatları dayandırır və hakimi çağırır. Doğru: heç-heçə. Səhv: rəqibə iki dəqiqə, yazılmış gediş isə edilməlidir.',
-      p5: 'Tələb olmadan hakim beşinci təkrarda və ya vurma və piyada gedişi olmayan 75 gedişdən sonra heç-heçə elan edir.',
-      p6: 'Ölü mövqe: artıq heç kim mat edə bilməz (tək şah, şah və fil, şah və at). Partiya dərhal heç-heçədir, sonra bayraq düşsə belə.',
-      p7: 'Burada, onlayn: üçqat təkrar və əlli gediş qaydası tələbsiz, özü tətbiq olunur. Bayraq düşəndə 6.9 maddəsinin istisnası keçərlidir: rəqib artıq mat edə bilmirdisə, heç-heçə.',
-    },
-    'coups-speciaux': {
-      titre: 'Rokirovka, çevrilmə, keçərkən vurma',
-      p1: 'Şah və ya top artıq gedibsə, şah hücum altındadırsa, hücum olunan xanadan keçir və ya ora çatırsa, rokirovka yoxdur. Top isə hücum altında ola və ya belə xanadan keçə bilər.',
-      p2: 'Çevrilmə məcburidir, fiqur isə seçimə görədir, mütləq vəzir deyil. Yeni fiqur xanaya toxunan kimi seçim edilmiş sayılır.',
-      p3: 'Tərs qoyulmuş top topdur. İstədiyin fiqur yoxdursa, saatları dayandır və onu hakimdən istə.',
-      p4: 'Keçərkən vurma yalnız piyadanın iki xanalıq gedişindən dərhal sonrakı gedişdə mümkündür.',
-    },
-    notation: {
-      titre: 'Partiyanın yazılması',
-      p1: 'Gediş-gediş, oxunaqlı, cəbri notasiya ilə, həm özününkü, həm rəqibinki yazılır. Gedişi etməzdən əvvəl yazmaq qadağandır, heç-heçə tələbi istisna olmaqla.',
-      p2: 'Beş dəqiqədən az qalıbsa və ən azı otuz saniyəlik əlavə yoxdursa, yazmağı dayandıra bilərsən. Vaxt nəzarətindən sonra vərəq tamamlanır.',
-      p3: 'Yazmaq məcburi deyil.',
-      p4: 'Vərəq təşkilatçıya məxsusdur. Sonda hər iki oyunçu nəticəni yazıb imzalayır.',
-    },
-    telephone: {
-      titre: 'Telefonlar, çıxmaq, davranış',
-      p1: 'Telefon və istənilən rabitə cihazı oyun zonasında qadağandır. Əsasnamə çantada, əlçatmaz yerdə söndürülmüş cihaza icazə verə bilər.',
-      p2: 'Zəng çalan və ya ələ alınan telefon: məğlubiyyət, əsasnamə daha yüngül cəza nəzərdə tutmursa. Rəqib qalib gəlir, mat edə bilmirsə, heç-heçə.',
-      p3: 'Növbəsi çatan oyunçu oyun zonasını tərk etmir. Hakimin icazəsi olmadan heç kim çıxmır.',
-      p4: 'Nə qeyd, nə zalda təhlil, nə başqasının məsləhəti, nə də rəqibə mane olan bir şey. Hakimə tabe olmamaq özü pozuntudur.',
-    },
-    resultat: {
-      titre: 'Gecikmə, təslim, nəticə',
-      p1: 'Gecikmə: icazə verilən vaxt turnir əsasnaməsindədir, FIDE-də standart sıfır, fransız əsasnamələrində çox vaxt otuz dəqiqə və ya bir saat. Ondan sonra məğlubiyyət, hakim başqa qərar verməsə.',
-      p2: 'Gediş qaydalıdırsa, mat partiyanı həmin an bitirir: sonra düşən bayraq heç nəyi dəyişmir.',
-      p3: 'Sözlə təslim olunur. Şahı yatırmaq və ya əl uzatmaq nəticə deyil: elan edilir, sonra yazılır.',
-      p4: 'Hakimin cəzaları, yüngüldən ağıra: xəbərdarlıq, rəqibə vaxt, vaxtın azaldılması, məğlubiyyət, turnirdən kənarlaşdırma.',
     },
   },
 
@@ -3648,7 +3459,6 @@ export const az: Traduction = {
     friends: 'Dostlar',
     analysis: 'Oyunu təhlil et',
     sharedAnalysis: 'Təhlil olunmuş partiya',
-    listen: 'Proqramı dinlə',
     learn: 'Öyrən',
     levelTest: 'Səviyyə testi',
     tier: 'Sənin pillən',
@@ -3665,7 +3475,6 @@ export const az: Traduction = {
     studies: 'Araşdırmalar',
     endgames: 'Endşpillər',
     glossary: 'Lüğət',
-    opponents: 'Süni rəqiblər',
     playFriend: 'Kiməsə qarşı oyna',
     playLichess: 'Lichess oyunçusuna qarşı',
     play: 'Oyna',
@@ -3677,10 +3486,6 @@ export const az: Traduction = {
     watch: 'Oyuna bax',
     watchSomeone: 'Partiya: {pseudo}',
     forgotten: 'Unudulmuş parol',
-    elo: 'Elo kalkulyatoru',
-    arbitration: 'Hakim yaddaşı',
-    tools: 'Alətlər',
-    draw: 'Püşkatma',
     stakes: 'Debütlərdə məsələ nədir',
     openings: 'Debütlər',
     more: 'Daha çox',

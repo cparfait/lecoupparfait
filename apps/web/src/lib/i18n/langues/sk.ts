@@ -137,20 +137,6 @@ export const sk: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · č. {niveau}',
-    notFound: 'Súper sa nenašiel',
-    metaTitle: '{nom} — umelý súper',
-    all: 'Všetci súperi',
-    galleryIntro:
-      'Sedem pováh na {total} úrovniach. Každá hodnotí ťahy po svojom a jej stránka ukáže čísla aj to, ako vyhrať.',
-    whereYouMeet: 'Kde ho stretneš',
-    atLevel: 'Na úrovni {numeros} z {total}, teda {min} Elo.',
-    atLevels: 'Na úrovniach {numeros} z {total}, teda od {min} do {max} Elo.',
-    playAgainst: 'Hrať: {nom}',
-    character: 'Povaha',
-    characterHint:
-      'Koľko jeho hodnotenie ťahu pridá alebo uberie, v stotinách pešiaka. Práve toto číslo ho núti takto hrať.',
-    noBias: 'Žiadny sklon na žiadnej osi. Je v tom jediný, a preto je taký nepríjemný.',
-    howToBeat: 'Ako ho poraziť',
   },
 
   credits: {
@@ -199,7 +185,6 @@ export const sk: Traduction = {
     localDetail: 'Šachovnica sa na želanie po každom ťahu otočí',
     arenaDetail: 'Príď, kedy chceš, odíď, kedy chceš',
     watchDetail: 'Prebiehajúce partie, ťah za ťahom',
-    opponentsTitle: 'Tvoji umelí súperi',
     opponentsHint: 'Každý hrá naozaj inak: pri výbere ťahu sa prikláňa k tomu, čo má rád.',
     allPortraits: 'Všetky portréty',
     white: 'Biely',
@@ -1385,63 +1370,6 @@ export const sk: Traduction = {
     practiseHint:
       'Prečítaná zásada nič nezmení; zásada použitá dvadsaťkrát za sebou zmení všetko. Preto výučbové partie vopred oznamujú tému.',
     readAloud: 'Každú zásadu si možno vypočuť: reproduktor vpravo.',
-  },
-
-  elo: {
-    title: 'Kalkulačka Elo',
-    intro:
-      'Tvoj rating, koeficient a partie: čo ti turnaj dá alebo vezme, partiu po partii, a tvoja performance. Výpočet je ako vo FIDE.',
-    yourRating: 'Tvoj rating',
-    ratingRange: 'Od 1000 do 3500.',
-    coefficient: 'Koeficient K',
-    k40: 'menej ako 30 hodnotených partií, alebo do 18 rokov a pod 2300',
-    k20: 'všeobecný prípad, pod 2400',
-    k10: 'po dosiahnutí 2400, aj po poklese',
-    win: 'Výhra',
-    drawResult: 'Remíza',
-    loss: 'Prehra',
-    gamesHint: 'rating súpera, potom výsledok',
-    yourGames: 'Tvoje partie',
-    opponentRating: 'Rating súpera {n}',
-    gameResult: 'Výsledok partie {n}',
-    removeGame: 'Odobrať partiu {n}',
-    addGame: 'Pridať partiu',
-    summary: 'Súhrn',
-    change: 'Zmena',
-    newRating: 'nový rating',
-    score: 'Body',
-    expected: 'očakávané',
-    performance: 'Performance',
-    opponentsAt: 'súperi:',
-    onAverage: 'v priemere',
-    formulaNote:
-      'Očakávané body podľa logistického vzorca, rozdiel obmedzený na 400 bodov ako vo FIDE; performance z jej prevodnej tabuľky, najviac ±800. Francúzska federácia počíta svoj národný rating rovnako.',
-  },
-
-  listen: {
-    stepHeader: 'krok {n} / {total}',
-    playing: 'prehráva sa',
-    paused: 'pozastavené',
-    stepOf: 'krok {n} / {total}',
-    title: 'Počúvať kurz',
-    intro:
-      'Kurz čítaný nahlas, bez dotyku: tréner hovorí, šachovnica ho sleduje, ďalší krok príde, keď sa veta skončí. Na opakovanie pri inej činnosti.',
-    revisionBefore:
-      'Kroky, kde sa zvyčajne ťahá, sa odohrajú za teba: riešenie len počúvaš a nehľadáš. Je to teda',
-    revisionStrong: 'opakovanie',
-    revisionMiddle: ', nie učenie. Najprv prejdi',
-    revisionLink: 'vedené lekcie',
-    revisionAfter: 'a až potom ich počúvaj.',
-    wholeCurriculum: 'Celý kurz',
-    wouldAskYou: 'V lekcii by tu zaznela úloha: {consigne}. Ťah sa odohrá za teba.',
-    previousStep: 'Predchádzajúci krok',
-    nextStep: 'Ďalší krok',
-    pause: 'Pauza',
-    listen: 'Počúvať',
-    previousLesson: 'Predchádzajúca lekcia',
-    nextLesson: 'Ďalšia lekcia',
-    doItForReal:
-      'Zaujíma ťa táto lekcia? Prejdi ju naozaj: {lecon}. Zapamätáme si to, čo sme zahrali, nie to, čo sme počuli.',
   },
 
   puzzles: {
@@ -2659,37 +2587,6 @@ export const sk: Traduction = {
     carryOn: 'Pokračovať',
   },
 
-  draw: {
-    title: 'Žrebovanie',
-    intro: 'Farby v partii, dvojice kola, poradie. Žreb, ktorý všetci vidia a nikto nespochybní.',
-    what: 'Čo žrebovať',
-    colours: 'Farby',
-    pairs: 'Dvojice',
-    firstPlayer: 'Prvý hráč',
-    secondPlayer: 'Druhý hráč',
-    player1: 'Hráč 1',
-    player2: 'Hráč 2',
-    drawAgain: 'Žrebovať znova',
-    white: 'Biely',
-    black: 'Čierny',
-    hasColour: 'farba: {couleur}',
-    playersCount: 'hráči: {n}',
-    onePlayer: 'hráči: {n}',
-    table: 'Šachovnica {n}',
-    sitsOut: 'má v tomto kole voľno.',
-    drawOrder: 'Žrebovať poradie',
-    order: 'Poradie',
-    drawColours: 'Žrebovať farby',
-    result: 'Výsledok žrebu',
-    playersOnePerLine: 'Hráči, každý v svojom riadku',
-    noName: 'Zatiaľ žiadne meno.',
-    oddNumber: '— nepárny počet: niekto bude mať voľno.',
-    redoPairs: 'Znova zostaviť dvojice',
-    makePairs: 'Zostaviť dvojice',
-    tables: 'Šachovnice',
-    reshuffle: 'Znova zamiešať',
-  },
-
   arena: {
     soloTitle: 'Turnaj proti počítaču',
     howMany: 'Koľko súperov',
@@ -2849,14 +2746,6 @@ export const sk: Traduction = {
   tools: {
     clockBlurb:
       'Dvoje hodín, prídavok, každý ťukne na svoju stranu po ťahu. S elektronickou šachovnicou partiu samy zapisujú.',
-    eloBlurb:
-      'Tvoje Elo, koeficient K, partie: čo ti turnaj dá alebo vezme, a tvoja performance. Podľa vzorca FIDE.',
-    drawTitle: 'Žrebovanie',
-    drawBlurb: 'Kto má biele, kto hrá s kým, v akom poradí. Žreb pred očami všetkých.',
-    arbiterTitle: 'Ťahák rozhodcu',
-    arbiterBlurb:
-      'Dotknutá figúra, nemožný ťah, zástavka, reklamovaná remíza: čo hovoria pravidlá FIDE, na jednej strane.',
-    intro: 'Čo sa hodí okolo šachovnice: k partii so skutočnými figúrami, zoči-voči.',
   },
 
   community: {
@@ -3189,82 +3078,6 @@ export const sk: Traduction = {
     quiet: {
       attire: 'hrať tiché ťahy',
       repousse: 'nikdy nehrať pokojne',
-    },
-  },
-
-  arbitrage: {
-    title: 'Pomôcka pre rozhodcov',
-    intro:
-      'Situácie z turnajov a čo o nich hovoria Pravidlá šachu FIDE, vydanie 2023. Poriadok turnaja môže niektoré body spresniť a má prednosť. V pochybnostiach zastav hodiny a zavolaj rozhodcu.',
-    sections: 'Oddiely',
-    disclaimer:
-      'Súhrn, nie oficiálny text: platia Pravidlá šachu FIDE v aktuálnom znení a každá súťaž môže pridať vlastné ustanovenia.',
-    paceSlow: 'Vážne',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Dotknuté — hrané',
-      p1: 'Úmyselne dotknutou vlastnou figúrou sa musí ťahať a súperovu brať, ak to dovoľuje prípustný ťah.',
-      p2: 'Kto chce figúru zrovnať, povie „upravujem“ skôr, než sa jej dotkne, a len keď je na ťahu.',
-      p3: 'Ťah je vykonaný, keď je figúra pustená na pole, a dokončený po stlačení hodín. Medzi tým niet cesty späť.',
-      p4: 'Pri rošáde sa najprv berie kráľ, alebo kráľ a veža naraz. Keď sa prvej dotkneš veže, týmto ťahom s ňou už nemožno rošovať: musíš ňou ťahať.',
-      p5: 'Ťahá sa jednou rukou a tou istou rukou sa stláčajú hodiny.',
-    },
-    'coup-illegal': {
-      titre: 'Neprípustný ťah',
-      p1: 'Kráľ ponechaný v šachu, figúra mimo svojej línie, nedovolená rošáda, zabudnutá premena: vracia sa pozícia pred ťahom a na dotknuté platí „dotknuté — hrané“.',
-      p2: 'Prvý dokončený neprípustný ťah: súper dostane dve minúty. Druhý u toho istého hráča: prehra, alebo remíza, keď súper nemôže dať mat.',
-      p3: 'Len čo si to niekto všimne, aj o niekoľko ťahov neskôr: vracia sa pozícia pred ním.',
-      p4: 'Len kým súper nevykonal ďalší ťah. Potom neprípustný ťah platí a hrá sa ďalej.',
-      p5: 'Kráľ sa nikdy neberie: vziať kráľa je neprípustný ťah, nie výhra.',
-      p6: 'Hrať oboma rukami alebo stlačiť hodiny bez ťahu sa trestá ako neprípustný ťah.',
-    },
-    pendule: {
-      titre: 'Hodiny a zástavka',
-      p1: 'Zástavka spadla, partia je prehratá, ibaže súper nemôže dať mat nijakým radom prípustných ťahov: remíza.',
-      p2: 'Rozhodca zistí pád zástavky a oznámi ho.',
-      p3: 'Ak nie je rozhodca pri každej šachovnici, pád reklamuje hráč; rozhodca naň neupozorní.',
-      p4: 'Spadli obe a nevie sa, ktorá skôr: remíza v poslednej časti, v rapide a blesku vždy.',
-      p5: 'Hodiny sa nestláčajú pred ťahom, nedrží sa na nich prst, nedvíhajú sa a neudiera sa do nich.',
-      p6: 'Na privolanie rozhodcu sa zastavia oboje hodiny. Žiadny iný dôvod to nedovoľuje.',
-    },
-    nulle: {
-      titre: 'Remíza: ponúknuť, reklamovať, zistiť',
-      p1: 'Remíza sa ponúka po vlastnom ťahu a pred stlačením hodín. Súper prijme slovom, odmietne ťahom. Neustále ponúkanie ruší a trestá sa.',
-      p2: 'Trojité opakovanie: rovnaká pozícia, rovnaká strana na ťahu, rovnaké práva na rošádu a branie mimochodom, trikrát, nie nutne za sebou.',
-      p3: 'Päťdesiat ťahov: päťdesiat na každej strane bez brania a ťahu pešiakom.',
-      p4: 'Kto reklamuje, je na ťahu, zapíše ťah, ktorý pozíciu vytvorí, nezahrá ho, zastaví hodiny a zavolá rozhodcu. Správne: remíza. Chybne: súperovi dve minúty a zapísaný ťah sa musí zahrať.',
-      p5: 'Bez reklamácie vyhlási rozhodca remízu pri piatom opakovaní alebo po 75 ťahoch bez brania a ťahu pešiakom.',
-      p6: 'Mŕtva pozícia: mat už nemôže dať nikto (samotný kráľ, kráľ a strelec, kráľ a jazdec). Partia je hneď remíza, aj keď potom spadne zástavka.',
-      p7: 'Tu online: trojité opakovanie a päťdesiat ťahov sa uplatnia samy, bez reklamácie. Pri páde zástavky platí výnimka z článku 6.9: remíza, keď súper už nemohol dať mat.',
-    },
-    'coups-speciaux': {
-      titre: 'Rošáda, premena, branie mimochodom',
-      p1: 'Rošáda nejde, keď kráľ alebo veža už ťahali, keď je kráľ v šachu, prechádza napadnutým poľom alebo na ňom skončí. Veža však napadnutá byť môže a cez napadnuté pole prejsť smie.',
-      p2: 'Premena je povinná a figúra ľubovoľná, nie nutne dáma. Voľba platí, len čo sa nová figúra dotkne poľa.',
-      p3: 'Veža hore nohami je veža. Ak figúra chýba, zastav hodiny a vypýtaj si ju od rozhodcu.',
-      p4: 'Branie mimochodom ide len v ťahu hneď po dvojkroku pešiaka.',
-    },
-    notation: {
-      titre: 'Zápis partie',
-      p1: 'Zapisuje sa ťah po ťahu, čitateľne, v algebrickej notácii, svoje aj súperove. Zapísať svoj ťah vopred je zakázané, okrem reklamácie remízy.',
-      p2: 'Pod päť minút a bez prídavku aspoň tridsiatich sekúnd smieš prestať zapisovať. Po časovej kontrole sa zápis doplní.',
-      p3: 'Zapisovať nie je povinné.',
-      p4: 'Partiár patrí usporiadateľovi. Nakoniec naň obaja hráči napíšu výsledok a podpíšu sa.',
-    },
-    telephone: {
-      titre: 'Telefóny, odchod, správanie',
-      p1: 'Telefóny a všetko, čo komunikuje: v hracom priestore zakázané. Poriadok môže povoliť vypnutý prístroj v taške, mimo dosahu.',
-      p2: 'Telefón zazvoní alebo s ním niekto narába: prehra, ak poriadok neurčuje miernejší trest. Vyhráva súper, alebo remíza, keď mat dať nemôže.',
-      p3: 'Kto je na ťahu, neopúšťa hrací priestor. Nikto ho neopúšťa bez súhlasu rozhodcu.',
-      p4: 'Žiadne poznámky, analýza v sále, rady tretích osôb ani nič, čo ruší súpera. Neposlúchnuť rozhodcu je samo osebe priestupok.',
-    },
-    resultat: {
-      titre: 'Meškanie, vzdanie, výsledok',
-      p1: 'Meškanie: toleranciu určuje poriadok turnaja, vo FIDE bežne nula, vo francúzskych poriadkoch často tridsať minút alebo hodina. Potom kontumácia, ak rozhodca nerozhodne inak.',
-      p2: 'Mat ukončí partiu v okamihu ťahu, ak je prípustný: zástavka spadnutá potom nič nemení.',
-      p3: 'Vzdáva sa slovom. Položiť kráľa alebo podať ruku nie je výsledok: oznámi sa a potom zapíše.',
-      p4: 'Tresty rozhodcu od najmiernejšieho: napomenutie, čas navyše súperovi, odpočítaný čas, prehra, vylúčenie z turnaja.',
     },
   },
 
@@ -3621,7 +3434,6 @@ export const sk: Traduction = {
     friends: 'Priatelia',
     analysis: 'Analyzovať partiu',
     sharedAnalysis: 'Rozobraná partia',
-    listen: 'Počúvať kurz',
     learn: 'Učiť sa',
     levelTest: 'Test úrovne',
     tier: 'Tvoj stupeň',
@@ -3638,7 +3450,6 @@ export const sk: Traduction = {
     studies: 'Štúdie',
     endgames: 'Koncovky',
     glossary: 'Slovník',
-    opponents: 'Umelí súperi',
     playFriend: 'Hrať proti niekomu',
     playLichess: 'Proti niekomu z Lichess',
     play: 'Hrať',
@@ -3650,10 +3461,6 @@ export const sk: Traduction = {
     watch: 'Sledovať partiu',
     watchSomeone: 'Partia: {pseudo}',
     forgotten: 'Zabudnuté heslo',
-    elo: 'Kalkulačka Elo',
-    arbitration: 'Pomôcka pre rozhodcov',
-    tools: 'Nástroje',
-    draw: 'Žrebovanie',
     stakes: 'O čo ide v otvoreniach',
     openings: 'Otvorenia',
     more: 'Viac',

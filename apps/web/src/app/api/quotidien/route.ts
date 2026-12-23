@@ -1,7 +1,8 @@
 /**
  * Progression quotidienne d'un joueur connecté.
  *
- *   GET  /api/quotidien   → l'état le plus récent connu du serveur
+ *   GET  /api/quotidien   → l'état le plus récent connu du serveur, et les
+ *                           jours joués, pour le calendrier
  *   POST /api/quotidien   → fusionne l'état du navigateur avec celui du serveur
  *
  * Le navigateur reste la source de vérité : la plateforme s'utilise sans
@@ -19,6 +20,9 @@
 
 import { NextResponse } from 'next/server'
 import { dailyProgress, desc, eq, getDb } from '@coupparfait/db'
+import { CASES } from '@/lib/colonne/cases.ts'
+import { QUETES } from '@/lib/daily/quetes.ts'
+import { JOURS_DU_CALENDRIER } from '@/lib/daily/jours.ts'
 import { getCurrentUser } from '@/lib/server/session.ts'
 import { borner, fusionnerJournee, SERIE_MAX } from '@/lib/server/journee.ts'
 import { tDeLaRequete } from '@/lib/i18n/serveur.ts'
@@ -39,7 +43,7 @@ export async function GET() {
       .from(dailyProgress)
       .where(eq(dailyProgress.userId, user.userId))
       .orderBy(desc(dailyProgress.day))
-      .limit(1)
+      .limit(JOURS_DU_CALENDRIER)
 
     const ligne = rangees[0]
     if (!ligne) return NextResponse.json({ etat: null })
@@ -51,6 +55,14 @@ export async function GET() {
         serie: ligne.streak,
         meilleureSerie: ligne.bestStreak,
       },
+      // Les jours où une quête au moins a été finie, pour le calendrier de
+      // « Moi ». Une ligne sans quête finie est un jour où l'on est passé.
+      jours: rangees
+        .filter((rangee) => QUETES.some((q) => (rangee.quests[q.id] ?? 0) >= q.objectif))
+        .map((rangee) => ({
+          jour: rangee.day,
+          dame: (rangee.quests.colonne ?? 0) >= CASES,
+        })),
     })
   } catch (error) {
     console.error('[quotidien]', error)

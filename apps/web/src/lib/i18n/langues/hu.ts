@@ -164,20 +164,6 @@ export const hu: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · {niveau}. sz.',
-    notFound: 'Az ellenfél nem található',
-    metaTitle: '{nom} — mesterséges ellenfél',
-    all: 'Minden ellenfél',
-    galleryIntro:
-      'Hét karakter {total} szinten. Mindegyik a maga módján értékeli a lépéseket, az oldala pedig megmutatja a számokat és azt, hogyan győzheted le.',
-    whereYouMeet: 'Hol találkozol vele',
-    atLevel: 'A {total} szint közül itt: {numeros}, vagyis {min} Élő.',
-    atLevels: 'A {total} szint közül itt: {numeros}, vagyis {min} és {max} Élő között.',
-    playAgainst: 'Játék ellene: {nom}',
-    character: 'A karaktere',
-    characterHint:
-      'Amennyit az értékelése egy lépéshez hozzáad vagy elvesz, századgyalogban. Ez a szám játszatja így.',
-    noBias: 'Semmilyen hajlam, egyik tengelyen sem. Egyedül ő ilyen, és ettől olyan kellemetlen.',
-    howToBeat: 'Hogyan győzd le',
   },
 
   credits: {
@@ -227,7 +213,6 @@ export const hu: Traduction = {
     localDetail: 'Ha szeretnéd, a tábla minden lépés után megfordul',
     arenaDetail: 'Akkor jössz és mész, amikor akarsz',
     watchDetail: 'Folyamatban lévő játszmák, lépésről lépésre',
-    opponentsTitle: 'Mesterséges ellenfeleid',
     opponentsHint:
       'Mindegyik tényleg másképp játszik: lépésválasztáskor afelé hajlik, amit szeret.',
     allPortraits: 'Az összes portré',
@@ -1475,64 +1460,6 @@ export const hu: Traduction = {
     practiseHint:
       'Egy elolvasott elv semmin nem változtat; egy húszszor egymás után alkalmazott elv mindenen. A tanító játszmák épp ezért jelentenek be előre egy témát.',
     readAloud: 'Minden alapelv felolvasható: a hangszóró jobbra.',
-  },
-
-  elo: {
-    title: 'Élő-kalkulátor',
-    intro:
-      'Értékszámod, K-tényeződ, játszmáid: mit hoz vagy visz a verseny játszmáról játszmára, és a teljesítményértéked. A számítás a FIDE-é.',
-    yourRating: 'Az értékszámod',
-    ratingRange: '1000 és 3500 között.',
-    coefficient: 'K-tényező',
-    k40: '30-nál kevesebb értékelt játszma, vagy 18 év és 2300 alatt',
-    k20: 'az általános eset, 2400 alatt',
-    k10: 'ha egyszer elérted a 2400-at, visszaesés után is',
-    win: 'Győzelem',
-    drawResult: 'Döntetlen',
-    loss: 'Vereség',
-    gamesHint: 'az ellenfél értékszáma, majd az eredmény',
-    yourGames: 'Játszmáid',
-    opponentRating: '{n}. ellenfél értékszáma',
-    gameResult: '{n}. játszma eredménye',
-    removeGame: '{n}. játszma törlése',
-    addGame: 'Játszma hozzáadása',
-    summary: 'Összegzés',
-    change: 'Változás',
-    newRating: 'új értékszám',
-    score: 'Pont',
-    expected: 'várható',
-    performance: 'Teljesítmény',
-    opponentsAt: 'ellenfelek:',
-    onAverage: 'átlagosan',
-    formulaNote:
-      'Várható pont a logisztikus képlettel, az eltérés 400 pontra korlátozva, mint a FIDE-nél; a teljesítmény az átváltási táblázatából, legfeljebb ±800. A francia szövetség ugyanígy számolja a nemzeti értékszámát.',
-  },
-
-  listen: {
-    stepHeader: '{n}. lépés / {total}',
-    playing: 'lejátszás',
-    paused: 'szünet',
-    stepOf: '{n}. lépés / {total}',
-    title: 'A tananyag meghallgatása',
-    intro:
-      'A tananyag felolvasva, érintés nélkül: az edző beszél, a tábla követi, a következő lépés a mondat végén jön. Ismétléshez, más tevékenység közben.',
-    revisionBefore:
-      'Azokat a lépéseket, ahol neked kellene húznod, a program játssza le: hallod a megoldást ahelyett, hogy keresnéd. Ez tehát',
-    revisionStrong: 'ismétlés',
-    revisionMiddle: ', nem tanulás. Először végezd el',
-    revisionLink: 'a vezetett leckéket',
-    revisionAfter: 'és csak utána hallgasd meg őket.',
-    wholeCurriculum: 'A teljes tananyag',
-    wouldAskYou:
-      'A leckében itt ez lenne a feladat: {consigne}. A lépést a program teszi meg helyetted.',
-    previousStep: 'Előző lépés',
-    nextStep: 'Következő lépés',
-    pause: 'Szünet',
-    listen: 'Hallgatás',
-    previousLesson: 'Előző lecke',
-    nextLesson: 'Következő lecke',
-    doItForReal:
-      'Érdekel ez a lecke? Csináld meg igazán: {lecon}. Az marad meg, amit lejátszottál, nem az, amit hallottál.',
   },
 
   puzzles: {
@@ -2795,38 +2722,6 @@ export const hu: Traduction = {
     carryOn: 'Folytatás',
   },
 
-  draw: {
-    title: 'Sorsolás',
-    intro:
-      'Egy játszma színei, egy forduló párosítása, a sorrend. Sorsolás, amelyet mindenki lát, és senki sem vitat.',
-    what: 'Mit sorsoljunk',
-    colours: 'Színek',
-    pairs: 'Párosítás',
-    firstPlayer: 'Első játékos',
-    secondPlayer: 'Második játékos',
-    player1: '1. játékos',
-    player2: '2. játékos',
-    drawAgain: 'Új sorsolás',
-    white: 'Világos',
-    black: 'Sötét',
-    hasColour: 'színe: {couleur}',
-    playersCount: '{n} játékos',
-    onePlayer: '{n} játékos',
-    table: '{n}. tábla',
-    sitsOut: 'ebben a fordulóban szabadnapos.',
-    drawOrder: 'Sorrend sorsolása',
-    order: 'Sorrend',
-    drawColours: 'Színek sorsolása',
-    result: 'A sorsolás eredménye',
-    playersOnePerLine: 'A játékosok, soronként egy',
-    noName: 'Még nincs név.',
-    oddNumber: '— páratlan szám: valaki szabadnapos lesz.',
-    redoPairs: 'Új párosítás',
-    makePairs: 'Párosítás',
-    tables: 'A táblák',
-    reshuffle: 'Újrakeverés',
-  },
-
   arena: {
     soloTitle: 'Verseny a számítógép ellen',
     howMany: 'Hány ellenfél',
@@ -2987,15 +2882,6 @@ export const hu: Traduction = {
   tools: {
     clockBlurb:
       'Két óra, többletidő, lépés után mindenki a saját oldalát érinti. Elektronikus táblához kötve leírja a partit.',
-    eloBlurb:
-      'Az Élőd, a K-tényeződ, a partijaid: mennyit hoz vagy visz a verseny, és a teljesítményértéked. A FIDE képletével.',
-    drawTitle: 'Sorsolás',
-    drawBlurb:
-      'Kié a világos, ki kivel játszik, milyen sorrendben. Sorsolás mindenki szeme láttára.',
-    arbiterTitle: 'Bírói emlékeztető',
-    arbiterBlurb:
-      'Érintett figura, szabálytalan lépés, zászló, döntetlenigény: mit mond a FIDE szabályzata, egyetlen oldalon.',
-    intro: 'Ami a tábla körül hasznos: valódi figurákkal, valakivel szemben játszott partihoz.',
   },
 
   community: {
@@ -3329,82 +3215,6 @@ export const hu: Traduction = {
     quiet: {
       attire: 'csendes lépéseket játszani',
       repousse: 'soha nem nyugodni',
-    },
-  },
-
-  arbitrage: {
-    title: 'Versenybírói segédlet',
-    intro:
-      'Versenyeken előforduló helyzetek, és amit a FIDE sakkszabályainak 2023-as kiadása mond róluk. A versenykiírás pontosíthat egyes pontokat: az az elsődleges. Kétség esetén állítsd meg az órát, és hívd a bírót.',
-    sections: 'Szakaszok',
-    disclaimer:
-      'Összefoglaló, nem a hivatalos szöveg: a FIDE hatályos sakkszabályai az irányadók, és minden verseny hozzáteheti a saját előírásait.',
-    paceSlow: 'Hosszú',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Villám',
-    'touche-joue': {
-      titre: 'Fogott báb lép',
-      p1: 'A szándékosan megérintett saját bábbal lépni kell, az ellenfélét ütni kell, ha ezt szabályos lépés lehetővé teszi.',
-      p2: 'Ha igazítani akarsz egy bábot, érintés előtt mondd: „igazítok”, és csak akkor, ha te jössz.',
-      p3: 'A lépés megtörtént, ha a bábot elengedted a mezőjén, és befejezett, ha megnyomtad az órát. A kettő között nincs visszaút.',
-      p4: 'Sáncoláskor előbb a királyt érinted, vagy a királyt és a bástyát együtt. Ha a bástyát fogtad meg előbb, azzal ebben a lépésben már nem sáncolhatsz: lépned kell vele.',
-      p5: 'Egy kézzel lépsz, és ugyanazzal a kézzel nyomod meg az órát.',
-    },
-    'coup-illegal': {
-      titre: 'Szabálytalan lépés',
-      p1: 'Sakkban hagyott király, vonaláról letért báb, tiltott sáncolás, elfelejtett átváltozás: vissza a lépés előtti állásba, és a megérintett bábra a „fogott báb lép” érvényes.',
-      p2: 'Első befejezett szabálytalan lépés: két perc az ellenfélnek. Ugyanannak a játékosnak a másodiknál: vesztett játszma, vagy döntetlen, ha az ellenfél nem tud mattot adni.',
-      p3: 'Amint észreveszik, akár több lépéssel később is: vissza az előtte lévő állásba.',
-      p4: 'Csak addig, amíg az ellenfél nem tette meg a következő lépését. Utána a szabálytalan lépés marad, és a játszma folytatódik.',
-      p5: 'A királyt soha nem ütjük: a király leütése szabálytalan lépés, nem győzelem.',
-      p6: 'Két kézzel játszani vagy lépés nélkül megnyomni az órát szabálytalan lépésnek számít.',
-    },
-    pendule: {
-      titre: 'Óra és zászló',
-      p1: 'Leesett a zászló, elveszett a játszma, kivéve, ha az ellenfél semmilyen szabályos lépéssorral nem tud mattot adni: döntetlen.',
-      p2: 'A bíró megállapítja a zászlóesést, és bejelenti.',
-      p3: 'Ha nincs bíró minden táblánál, a játékosnak kell igényelnie; a bíró nem szól.',
-      p4: 'Mindkét zászló leesett, és nem tudni, melyik előbb: döntetlen az utolsó szakaszban, rapidban és villámban mindig.',
-      p5: 'Az órát nem nyomjuk meg lépés előtt, nem tartjuk rajta az ujjunkat, nem emeljük fel és nem ütjük meg.',
-      p6: 'A bíró hívásához mindkét órát megállítjuk. Más ok nem engedi.',
-    },
-    nulle: {
-      titre: 'Döntetlen: ajánlani, igényelni, megállapítani',
-      p1: 'Döntetlent a saját lépésed után, az óra megnyomása előtt ajánlasz. Az ellenfél szóval fogadja el, lépéssel utasítja el. Az állandó ajánlgatás zavaró, és büntetik.',
-      p2: 'Háromszori ismétlés: ugyanaz az állás, ugyanaz a fél lép, ugyanazok a sáncolási és en passant jogok, háromszor, nem feltétlenül egymás után.',
-      p3: 'Ötven lépés: mindkét oldalon ötven, ütés és gyaloglépés nélkül.',
-      p4: 'Igényléshez a soron lévő játékos leírja az állást létrehozó lépést, nem lépi meg, megállítja az órákat, és hívja a bírót. Helyes: döntetlen. Téves: két perc az ellenfélnek, és a leírt lépést meg kell lépni.',
-      p5: 'Igény nélkül a bíró az ötödik ismétlésnél vagy hetvenöt ütés és gyaloglépés nélküli lépés után döntetlent hirdet.',
-      p6: 'Holt állás: már senki nem adhat mattot (egyedül a király, király és futó, király és huszár). Azonnal döntetlen, akkor is, ha utána leesik egy zászló.',
-      p7: 'Itt, online: a háromszori ismétlés és az ötvenlépéses szabály magától érvényesül. Zászlóesésnél a 6.9. cikk kivétele él: döntetlen, ha az ellenfél már nem adhatott mattot.',
-    },
-    'coups-speciaux': {
-      titre: 'Sáncolás, átváltozás, en passant',
-      p1: 'Nincs sáncolás, ha a király vagy a bástya már lépett, ha a király sakkban áll, támadott mezőn halad át vagy oda érkezik. A bástya viszont állhat támadásban, és áthaladhat támadott mezőn.',
-      p2: 'Az átváltozás kötelező, a báb szabadon választható, nem csak vezér lehet. A választás akkor végleges, amikor az új báb a mezőhöz ér.',
-      p3: 'A fejjel lefelé álló bástya bástya. Ha hiányzik a kívánt báb, megállítod az órákat, és kéred a bírótól.',
-      p4: 'En passant ütni csak közvetlenül a gyalog kettős lépése után lehet.',
-    },
-    notation: {
-      titre: 'A játszma írása',
-      p1: 'Lépésről lépésre, olvashatóan, algebrai jelöléssel írod a sajátodat és az ellenfélét. Előre leírni a lépést tilos, kivéve döntetlen igénylésekor.',
-      p2: 'Öt perc alatt, legalább harminc másodperces többletidő nélkül abbahagyhatod az írást. Az időellenőrzés után pótolod.',
-      p3: 'Írni nem kötelező.',
-      p4: 'A játszmalap a szervezőé. A végén mindkét játékos ráírja az eredményt, és aláírja.',
-    },
-    telephone: {
-      titre: 'Telefon, távozás, viselkedés',
-      p1: 'Telefon és minden kommunikáló eszköz tilos a játéktérben. A kiírás engedhet kikapcsolt eszközt, táskában, elérhetetlen helyen.',
-      p2: 'Megszólaló vagy kézbe vett telefon: vesztett játszma, ha a kiírás nem enyhébb. Az ellenfél nyer, vagy döntetlen, ha nem adhat mattot.',
-      p3: 'Aki lépésre következik, nem hagyja el a játékteret. A bíró engedélye nélkül senki sem hagyja el.',
-      p4: 'Se jegyzet, se elemzés a teremben, se tanács mástól, se bármi, ami zavarja az ellenfelet. A bírónak nem engedelmeskedni már maga is vétség.',
-    },
-    resultat: {
-      titre: 'Késés, feladás, eredmény',
-      p1: 'Késés: a türelmi idő a versenykiírás szerinti, a FIDE-nél alapból nulla, a francia kiírásokban gyakran harminc perc vagy egy óra. Azon túl vesztes játszma, ha a bíró másként nem dönt.',
-      p2: 'A matt a lépés pillanatában lezárja a játszmát, ha szabályos: az utána leeső zászló nem számít.',
-      p3: 'Feladni szóval kell. A király eldöntése vagy a kéznyújtás nem eredmény: bejelented, majd leírod.',
-      p4: 'A bíró büntetései az enyhétől a súlyosig: figyelmeztetés, többletidő az ellenfélnek, időlevonás, vesztett játszma, kizárás a versenyből.',
     },
   },
 
@@ -3762,7 +3572,6 @@ export const hu: Traduction = {
     friends: 'Barátok',
     analysis: 'Játszma elemzése',
     sharedAnalysis: 'Egy elemzett játszma',
-    listen: 'A tananyag meghallgatása',
     learn: 'Tanulás',
     levelTest: 'Szintfelmérő',
     tier: 'A szinted',
@@ -3779,7 +3588,6 @@ export const hu: Traduction = {
     studies: 'Tanulmányok',
     endgames: 'Végjátékok',
     glossary: 'Szószedet',
-    opponents: 'A mesterséges ellenfelek',
     playFriend: 'Játék valaki ellen',
     playLichess: 'Valaki ellen a Lichessről',
     play: 'Játék',
@@ -3791,10 +3599,6 @@ export const hu: Traduction = {
     watch: 'Játszma megtekintése',
     watchSomeone: 'Játszma: {pseudo}',
     forgotten: 'Elfelejtett jelszó',
-    elo: 'Élő-kalkulátor',
-    arbitration: 'Versenybírói segédlet',
-    tools: 'Eszközök',
-    draw: 'Sorsolás',
     stakes: 'Miről szólnak a megnyitások',
     openings: 'Megnyitások',
     more: 'Több',

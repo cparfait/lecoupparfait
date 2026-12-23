@@ -81,6 +81,7 @@ export default function StudiesPage() {
   if (signedIn === false) {
     return (
       <div className="page-etroite">
+        <TitreDePage>{t('studies.title')}</TitreDePage>
         <EmptyState
           icon={<BookMarked size={28} />}
           title={t('studies.needsAccount')}
