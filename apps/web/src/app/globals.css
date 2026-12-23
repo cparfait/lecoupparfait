@@ -1954,3 +1954,40 @@ input[type='range']::-moz-range-thumb {
 input[type='range']::-moz-range-track {
   background: transparent;
 }
+
+/* ── Le curseur de force de « Jouer » ─────────────────────────────────────
+   Celui du navigateur traçait une barre presque blanche sur le thème sombre.
+   La zone qu'on touche fait 44 px ; le trait, lui, reste fin. `--part` va de
+   0 à 1 et remplit le trait jusqu'au milieu de la poignée. */
+.curseur {
+  --poignee: 22px;
+  --rempli: calc(var(--poignee) / 2 + (100% - var(--poignee)) * var(--part));
+  height: 44px;
+  appearance: none;
+  background: linear-gradient(to right, var(--accent) var(--rempli), var(--border-strong) 0)
+    center / 100% 6px no-repeat;
+  cursor: pointer;
+}
+.curseur:dir(rtl) {
+  background-image: linear-gradient(to left, var(--accent) var(--rempli), var(--border-strong) 0);
+}
+.curseur:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.curseur::-webkit-slider-thumb {
+  width: var(--poignee);
+  height: var(--poignee);
+  appearance: none;
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  background: var(--accent);
+}
+.curseur::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--poignee);
+  height: var(--poignee);
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  background: var(--accent);
+}

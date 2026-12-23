@@ -393,11 +393,7 @@ function Etape({
         {/* ── Le coach ───────────────────────────────────────────────── */}
         <div className="flex w-full max-w-[560px] items-center gap-3 lg:col-start-2 lg:flex-col lg:items-start lg:gap-5 lg:self-end paysage:col-start-2 paysage:flex-col paysage:items-start paysage:gap-2 paysage:self-end">
           {etape.genre === 'partie' ? (
-            <PortraitAdversaire
-              personality={BOT_PERSONALITIES.novice}
-              size={112}
-              className="drop-shadow-[0_10px_14px_rgb(0_0_0/.3)]"
-            />
+            <PortraitAdversaire personality={BOT_PERSONALITIES.novice} size={72} />
           ) : (
             <CavalePortrait className="relative aspect-[.78] h-[clamp(100px,17dvh,150px)] shrink-0 lg:h-[190px] paysage:h-[90px]" />
           )}

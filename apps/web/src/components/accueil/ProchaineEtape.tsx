@@ -83,11 +83,11 @@ export function ProchaineEtape({ progression }: { progression: Progression | nul
       aria-labelledby="prochaine-etape"
       className="glass relative flex flex-col gap-3 overflow-hidden p-4 lg:gap-[18px] lg:p-6"
     >
-      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin, : le duel est ce vers quoi mène l'étape. */}
+      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin. */}
       <PortraitAdversaire
         personality={adversaire}
-        size={104}
-        className="pointer-events-none absolute end-3 top-3 drop-shadow-[0_10px_14px_rgb(0_0_0/.3)] lg:hidden"
+        size={72}
+        className="pointer-events-none absolute end-3 top-3 lg:hidden"
       />
       <div className="relative max-lg:min-h-[76px] max-lg:max-w-[62%]">
         <span className="whitespace-nowrap text-[12px] font-semibold text-faint lg:text-[13px]">
