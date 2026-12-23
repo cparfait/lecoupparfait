@@ -16,10 +16,11 @@ import { BOT_LEVELS, BOT_PERSONALITIES, CHAPITRES, motifGlossary } from '@couppa
 import { Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { CURRICULUM_STATS } from '@/lib/lessons/index.ts'
 import { TERMS } from '@/lib/glossaire.ts'
-import { useT } from '@/lib/i18n/index.tsx'
+import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
 
 export default function AboutPage() {
   const t = useT()
+  const { bcp47 } = langue(useI18n().locale)
   /* Les chiffres se comptent, ils ne se recopient pas.
 
      « 30 leçons guidées » était écrit à la main, et le programme en comptait
@@ -29,8 +30,13 @@ export default function AboutPage() {
      peut plus vieillir. Restent en dur les deux jeux de données extérieurs,
      ouvertures et puzzles, dont le volume est fixé par l'import. */
   const chiffres = [
-    { value: '3 810', label: t('about.openings') },
-    { value: '6 M', label: t('about.puzzles') },
+    /* Écrits selon la langue : « 3 810 » se lisait « 810 3 » de droite à
+       gauche, et « 6 M » ne dit rien en japonais. */
+    { value: (3810).toLocaleString(bcp47), label: t('about.openings') },
+    {
+      value: (6_057_356).toLocaleString(bcp47, { notation: 'compact', maximumFractionDigits: 0 }),
+      label: t('about.puzzles'),
+    },
     { value: String(CURRICULUM_STATS.lessons), label: t('about.lessons') },
     { value: String(Object.keys(BOT_LEVELS).length), label: t('about.levels') },
     { value: String(Object.keys(BOT_PERSONALITIES).length), label: t('about.personalities') },
@@ -97,7 +103,12 @@ export default function AboutPage() {
         <dl className="mt-3 grid grid-cols-2 gap-4 text-sm sm:grid-cols-4">
           {chiffres.map((entry) => (
             <div key={entry.label}>
-              <dt className="font-display text-xl font-bold tabular-nums text-ink">
+              {/* Le navigateur n'a pas toujours les nombres de la langue (islandais,
+                  arménien, géorgien…) : on garde ceux que le serveur a écrits. */}
+              <dt
+                suppressHydrationWarning
+                className="font-display text-xl font-bold tabular-nums text-ink"
+              >
                 {entry.value}
               </dt>
               <dd className="mt-0.5 text-xs leading-snug text-muted">{entry.label}</dd>
