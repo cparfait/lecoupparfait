@@ -288,6 +288,7 @@ export const de: Traduction = {
     summaryRated: 'gewertete Partie',
     summaryCoach: 'Trainer an',
     summaryPlain: 'ohne Kommentar',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Engine wird geladen…',
     thinking: 'denkt nach…',
     engineLevel: 'Stufe {niveau}',
@@ -337,6 +338,7 @@ export const de: Traduction = {
     unratedUnavailable: 'der Wertungsdienst war nicht erreichbar. Die Partie bleibt gespeichert.',
     unratedUnknown: 'der Server hat sie nicht gezählt.',
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Ohne Limit',
     tcHelp3: 'Je drei Minuten, ohne Inkrement. Für die Reflexe.',
     tcHelp5: 'Je fünf Minuten, ohne Inkrement.',
@@ -350,6 +352,7 @@ export const de: Traduction = {
     ladderLabel: 'Stufe des Gegners wählen, von 1 bis {n}',
     ladderCard: 'Stufe {n}, {nom}, etwa {elo} Elo',
     ladderLevel: 'Stufe {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'schon geschlagen',
     ladderTier: 'Etappe „{palier}“. Unsicher, wo du stehst?',
     ladderTest: 'Der Einstufungstest sagt es dir',
@@ -1183,7 +1186,89 @@ export const de: Traduction = {
   },
 
   ia: {
+    title: 'KI-Assistent',
+    optional: 'Freiwillig. Alles andere in der App funktioniert auch ohne ihn.',
+    blurbBefore:
+      'Die Erklärung jedes Zuges schreibt die App selbst, offline und ohne Schlüssel. Mit deinem eigenen Konto kommt etwas dazu:',
+    blurbStrong: 'eine ganze Partie durchgehen lassen und eigene Fragen stellen',
+    blurbAfter: ': „Und wenn ich etwas anderes gespielt hätte?“, „Warum ist dieses Feld schwach?“.',
+    enable: 'Assistenten einschalten',
+    enableHint: 'Mit deinem eigenen Konto oder einem kostenlosen Dienst, der keines braucht.',
+    provider: 'Anbieter',
+    onYourMachine: 'auf deinem Gerät',
+    keyRequired: 'Schlüssel nötig',
+    keyOptional: 'Schlüssel optional',
+    apiKey: 'API-Schlüssel',
+    pasteKey: 'Schlüssel hier einfügen',
+    keyOptionalPlaceholder: 'Leer lassen, wenn der Dienst keinen verlangt',
+    keyStorage:
+      'Nur in diesem Browser gespeichert, nie auf unseren Servern und nie mit deinem Konto verknüpft.',
+    model: 'Modell',
+    refreshList: 'Liste aktualisieren',
+    pickModel: '— Modell wählen —',
+    savedModel: '{modele} (gespeichert)',
+    noModelLocal:
+      'Kein Modell gefunden. Starte den Dienst, lade ein Modell herunter und aktualisiere dann.',
+    noModelRemote:
+      'Gib deinen Schlüssel ein, um die Liste zu sehen, oder tippe die Modellkennung deines Anbieters.',
+    retiredModel:
+      'Dieses Modell gehört zu einer abgeschalteten Generation. Es scheitert beim ersten Aufruf: Wähle ein neueres.',
+    seeModels: 'Modelle von {fournisseur} ansehen ↗',
+    answerLength: 'Länge der Antworten',
+    lengthShort: 'sehr kurz',
+    lengthMedium: 'ausgewogen',
+    lengthLong: 'ausführlich',
+    testConnection: 'Verbindung testen',
+    testOk: 'antwortet',
+    testKo: 'fehlgeschlagen',
+    answers: 'Der Assistent antwortet.',
+    noAnswer: 'Der Assistent antwortet nicht.',
+    remoteKeyBefore: 'Dein Schlüssel ist in diesem Browser gespeichert und wird nur gesendet an',
+    remoteKeyMiddle: '. Da Browser den direkten Aufruf dieser Dienste verbieten, läuft die Anfrage',
+    remoteKeyStrong: 'über diesen Server',
+    remoteKeyAfter:
+      ', der sie weiterreicht, ohne etwas zu behalten. Bei einer Instanz, die du nicht selbst betreibst, musst du dafür dem Betreiber vertrauen; ein lokaler Dienst hat diesen Nachteil nicht.',
+    localKeyBefore:
+      'Dieser Dienst läuft auf deinem Gerät: Dein Browser spricht direkt mit ihm, und',
+    localKeyStrong: 'nichts läuft über unsere Server',
+    localKeyAfter:
+      '. Scheitert der Aufruf, muss man ihm meist erlauben, Webseiten zu antworten (Variable',
+    localKeyEnd: 'für Ollama).',
+    keysCleared: 'Schlüssel aus diesem Browser gelöscht.',
+    clearKeys: 'Alle meine Schlüssel aus diesem Browser löschen',
+    otherService: 'Anderer Dienst',
+    removeProvider: '{nom} entfernen',
+    customName: 'Name',
+    customUrl: 'API-Adresse',
+    customUrlHint: 'Die OpenAI-kompatible Basisadresse, ohne „/chat/completions“.',
     customAdd: 'Hinzufügen',
+    addOpenAiService: 'OpenAI-kompatiblen Dienst hinzufügen',
+    badAddress: 'Ungültige Adresse.',
+    badAddressHint: 'Zum Beispiel: https://api.groq.com/openai/v1',
+    defaultCustomName: 'OpenAI-kompatibler Dienst',
+    groupFree: 'Kostenlos',
+    groupAccount: 'Mit deinem Konto',
+    noKeyNeeded: 'ohne Schlüssel',
+    freeKey: 'kostenloser Schlüssel',
+    someModelsFree: 'teils kostenlos',
+    getKey: 'Schlüssel bei {fournisseur} erstellen ↗',
+    mayLog: 'Dieser Anbieter kann kostenlose Anfragen speichern.',
+    nonCommercial: 'Kostenloses Angebot nur für nicht kommerzielle Nutzung.',
+    keyIsBilled: 'Ohne Schlüssel kostenlos. Gibst du einen ein, wird die Nutzung berechnet.',
+    emptyAnswer:
+      'Das Modell hat nichts geantwortet. Versuch es noch einmal oder wähle in den Einstellungen des Assistenten ein anderes.',
+    freeLimit:
+      'Das kostenlose Limit dieses Dienstes ist erreicht. Wähle einen anderen kostenlosen Anbieter oder versuch es später.',
+    cutShort: 'Die Antwort brach vor dem Ende ab.',
+    gameTitle: 'Partierückblick durch eine KI',
+    gameInvite:
+      'Eine KI geht deine Partie anhand der Engine-Analyse durch: was sie entschieden hat und woran du arbeiten kannst.',
+    gameConnect: 'KI verbinden',
+    gameStart: 'Partie besprechen lassen',
+    gameWarning: 'Von einer KI geschrieben: Sie kann sich irren. Es gelten die Zahlen der Engine.',
+    gameSettings: 'Einstellungen des KI-Assistenten',
+    askHabit: 'Welcher Fehler kommt am häufigsten vor?',
+    askTraining: 'Woran sollte ich diese Woche arbeiten?',
   },
 
   commentary: {
@@ -1490,6 +1575,8 @@ export const de: Traduction = {
     phase: 'Partiephase',
     allPhases: 'Alle',
     middlegameShort: 'Mittelspiel',
+    spokenPrinciple: '{regle} {pourquoi} Ausnahme: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'In die Praxis umsetzen',
     practiseHint:
       'Ein gelesener Grundsatz ändert nichts; einer, den man zwanzigmal hintereinander anwenden musste, ändert alles. Genau dafür kündigen die Lehrpartien vorher ein Thema an.',
@@ -1688,6 +1775,7 @@ export const de: Traduction = {
     drawn: 'Remis',
     lost: 'Verloren',
     accuracy: 'Genauigkeit',
+    percent: '{n} %',
     lastGames: 'Letzte Partien',
     noMistake: 'keine Fehler',
     mistakes: '{n} Fehler',
@@ -1917,6 +2005,7 @@ export const de: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Kein Zug aufgezeichnet.',
     noMoveHint: 'Verbinde ein elektronisches Brett, dann schreibt sich die Partie von selbst mit.',
     intro:
@@ -1978,6 +2067,8 @@ export const de: Traduction = {
 
   stakes: {
     listenStakes: 'Anhören, worum es geht: {nom}',
+    spoken:
+      '{nom}. {idee} Die Struktur: {structure} Der Plan von Weiß: {planBlancs} Der Plan von Schwarz: {planNoirs} Die Falle: {piege}',
     forWhite: 'für Weiß',
     forBlack: 'für Schwarz',
     whitePlan: 'Der Plan von Weiß',
@@ -2535,6 +2626,7 @@ export const de: Traduction = {
     rankAria: 'Karriererang: {rang}, {xp} Punkte. Karriere ansehen',
     tierOf: 'Deine Stufe · {n} von {total}',
     tierUnknown: 'Deine Stufe',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: 'ab {min}',
     estimatedAt: 'geschätzt auf {elo}',
     tierAria: 'Stufe {n} von {total}, {pct} % des Weges zur nächsten',
@@ -2547,6 +2639,7 @@ export const de: Traduction = {
     chaptersAria: 'Kapitel {n} von {total}',
     stepDone: 'erledigt',
     duelAgainst: 'Duell gegen {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Weiter',
     careerDone: 'Karriere abgeschlossen',
     careerBlurb: '{n} Kapitel, vom ersten Zug bis zum ersten klaren Sieg.',
@@ -2832,6 +2925,7 @@ export const de: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Anna\nLukas\nEmma\nFelix',
     title: 'Auslosung',
     intro:
       'Die Farben einer Partie, die Paarungen einer Runde, die Reihenfolge. Eine Auslosung, die alle sehen und niemand anzweifelt.',
@@ -7468,6 +7562,9 @@ export const de: Traduction = {
     by: 'von {nom}',
     assistant: 'Assistent',
     evaluation: 'Bewertung: {valeur}',
+    minutes: '{n} Min.',
+    minutesPlusSeconds: '{min} Min. + {s} Sek.',
+    seconds: '{n} Sek.',
     gamesShort: '{n} P.',
     white: 'Weiß',
     black: 'Schwarz',

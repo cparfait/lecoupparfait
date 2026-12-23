@@ -283,6 +283,7 @@ export const pl: Traduction = {
     summaryRated: 'partia rankingowa',
     summaryCoach: 'trener włączony',
     summaryPlain: 'bez komentarza',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Wczytywanie silnika…',
     thinking: 'myśli…',
     engineLevel: 'Poziom {niveau}',
@@ -329,6 +330,7 @@ export const pl: Traduction = {
     unratedUnavailable: 'usługa rankingu była niedostępna. Partia jest zapisana.',
     unratedUnknown: 'serwer jej nie zaliczył.',
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Bez limitu',
     tcHelp3: 'Po trzy minuty, bez dodatku. Na refleks.',
     tcHelp5: 'Po pięć minut, bez dodatku.',
@@ -342,6 +344,7 @@ export const pl: Traduction = {
     ladderLabel: 'Wybierz poziom przeciwnika, od 1 do {n}',
     ladderCard: 'Poziom {n}, {nom}, około {elo} Elo',
     ladderLevel: 'Poziom {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'już pokonany',
     ladderTier: 'Etap „{palier}”. Nie znasz swojego poziomu?',
     ladderTest: 'Test poziomu ci powie',
@@ -1160,7 +1163,89 @@ export const pl: Traduction = {
   },
 
   ia: {
+    title: 'Asystent AI',
+    optional: 'Opcjonalny. Cała reszta aplikacji działa bez niego.',
+    blurbBefore:
+      'Wyjaśnienie każdego ruchu pisze sama aplikacja, bez sieci i bez żadnego klucza. Podłączając własne konto, zyskujesz jeszcze jedno:',
+    blurbStrong: 'omówienie całej partii i możliwość zadawania własnych pytań',
+    blurbAfter: ': „a gdyby zagrać coś innego?”, „dlaczego to pole jest słabe?”.',
+    enable: 'Włącz asystenta',
+    enableHint: 'Z własnym kontem albo z darmową usługą, która go nie wymaga.',
+    provider: 'Dostawca',
+    onYourMachine: 'na twoim komputerze',
+    keyRequired: 'klucz wymagany',
+    keyOptional: 'klucz opcjonalny',
+    apiKey: 'Klucz API',
+    pasteKey: 'Wklej tu swój klucz',
+    keyOptionalPlaceholder: 'Zostaw puste, jeśli usługa go nie wymaga',
+    keyStorage:
+      'Zapisany tylko w tej przeglądarce: nigdy na naszych serwerach i nigdy nie powiązany z twoim kontem.',
+    model: 'Model',
+    refreshList: 'Odśwież listę',
+    pickModel: '— wybierz model —',
+    savedModel: '{modele} (zapisany)',
+    noModelLocal: 'Nie wykryto modelu. Uruchom usługę, pobierz model i odśwież.',
+    noModelRemote:
+      'Wpisz klucz, by zobaczyć listę, albo podaj identyfikator modelu używany przez dostawcę.',
+    retiredModel:
+      'Ten model należy do wycofanej generacji. Zawiedzie przy pierwszym wywołaniu: wybierz nowszy.',
+    seeModels: 'Zobacz modele dostawcy {fournisseur} ↗',
+    answerLength: 'Długość odpowiedzi',
+    lengthShort: 'bardzo krótka',
+    lengthMedium: 'umiarkowana',
+    lengthLong: 'obszerna',
+    testConnection: 'Sprawdź połączenie',
+    testOk: 'odpowiada',
+    testKo: 'błąd',
+    answers: 'Asystent odpowiada.',
+    noAnswer: 'Asystent nie odpowiada.',
+    remoteKeyBefore: 'Klucz jest zapisany w tej przeglądarce i wysyłany tylko do',
+    remoteKeyMiddle:
+      '. Ponieważ przeglądarki zabraniają bezpośredniego wywoływania tych usług, zapytanie',
+    remoteKeyStrong: 'przechodzi przez ten serwer',
+    remoteKeyAfter:
+      ', który przekazuje je dalej, niczego nie zachowując. Na instancji, której nie hostujesz samodzielnie, oznacza to zaufanie do jej gospodarza; usługa lokalna nie ma tej wady.',
+    localKeyBefore:
+      'Ta usługa działa na twoim komputerze: przeglądarka rozmawia z nią bezpośrednio, a',
+    localKeyStrong: 'nic nie przechodzi przez nasze serwery',
+    localKeyAfter:
+      '. Jeśli wywołanie zawodzi, zwykle trzeba jej pozwolić odpowiadać stronom internetowym (zmienna',
+    localKeyEnd: 'dla Ollamy).',
+    keysCleared: 'Klucze usunięte z tej przeglądarki.',
+    clearKeys: 'Usuń wszystkie moje klucze z tej przeglądarki',
+    otherService: 'Inna usługa',
+    removeProvider: 'Usuń: {nom}',
+    customName: 'Nazwa',
+    customUrl: 'Adres API',
+    customUrlHint: 'Adres bazowy zgodny z OpenAI, bez „/chat/completions”.',
     customAdd: 'Dodaj',
+    addOpenAiService: 'Dodaj usługę zgodną z OpenAI',
+    badAddress: 'Nieprawidłowy adres.',
+    badAddressHint: 'Na przykład: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Usługa zgodna z OpenAI',
+    groupFree: 'Darmowe',
+    groupAccount: 'Z twoim kontem',
+    noKeyNeeded: 'bez klucza',
+    freeKey: 'darmowy klucz',
+    someModelsFree: 'częściowo darmowe',
+    getKey: 'Utwórz klucz u dostawcy {fournisseur} ↗',
+    mayLog: 'Ten dostawca może przechowywać darmowe zapytania.',
+    nonCommercial: 'Darmowa oferta tylko do użytku niekomercyjnego.',
+    keyIsBilled: 'Bez klucza za darmo. Jeśli go podasz, użycie będzie płatne.',
+    emptyAnswer:
+      'Model nic nie odpowiedział. Spróbuj ponownie albo wybierz inny w ustawieniach asystenta.',
+    freeLimit:
+      'Osiągnięto darmowy limit tej usługi. Wybierz innego darmowego dostawcę albo spróbuj później.',
+    cutShort: 'Odpowiedź urwała się przed końcem.',
+    gameTitle: 'Podsumowanie partii przez AI',
+    gameInvite:
+      'AI przegląda partię na podstawie analizy silnika: co ją rozstrzygnęło i nad czym pracować.',
+    gameConnect: 'Podłącz AI',
+    gameStart: 'Podsumuj partię',
+    gameWarning: 'Napisane przez AI: może się mylić. Rozstrzygają liczby silnika.',
+    gameSettings: 'Ustawienia asystenta AI',
+    askHabit: 'Który błąd powtarza się najczęściej?',
+    askTraining: 'Nad czym pracować w tym tygodniu?',
   },
 
   commentary: {
@@ -1463,6 +1548,8 @@ export const pl: Traduction = {
     phase: 'Faza partii',
     allPhases: 'Wszystko',
     middlegameShort: 'Gra środkowa',
+    spokenPrinciple: '{regle} {pourquoi} Wyjątek: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Zastosuj w praktyce',
     practiseHint:
       'Przeczytana zasada niczego nie zmienia; zasada zastosowana dwadzieścia razy z rzędu zmienia wszystko. Właśnie po to sesje szkoleniowe zapowiadają temat przed startem.',
@@ -1660,6 +1747,7 @@ export const pl: Traduction = {
     drawn: 'Remisy',
     lost: 'Przegrane',
     accuracy: 'Dokładność',
+    percent: '{n}%',
     lastGames: 'Ostatnie partie',
     noMistake: 'bez błędów',
     mistakes: 'błędy: {n}',
@@ -1885,6 +1973,7 @@ export const pl: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Brak zapisanych ruchów.',
     noMoveHint: 'Połącz szachownicę elektroniczną, a partia zapisze się sama.',
     intro:
@@ -1946,6 +2035,8 @@ export const pl: Traduction = {
 
   stakes: {
     listenStakes: 'Posłuchaj, o co chodzi: {nom}',
+    spoken:
+      '{nom}. {idee} Struktura: {structure} Plan białych: {planBlancs} Plan czarnych: {planNoirs} Pułapka: {piege}',
     forWhite: 'dla białych',
     forBlack: 'dla czarnych',
     whitePlan: 'Plan białych',
@@ -2493,6 +2584,7 @@ export const pl: Traduction = {
     rankAria: 'Ranga kariery: {rang}, punkty: {xp}. Zobacz karierę',
     tierOf: 'Twój szczebel · {n} z {total}',
     tierUnknown: 'Twój poziom',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: 'od {min}',
     estimatedAt: 'szacowane na {elo}',
     tierAria: 'Szczebel {n} z {total}, {pct}% drogi do następnego',
@@ -2505,6 +2597,7 @@ export const pl: Traduction = {
     chaptersAria: 'Rozdział {n} z {total}',
     stepDone: 'zrobione',
     duelAgainst: 'Pojedynek: {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Kontynuuj',
     careerDone: 'Kariera ukończona',
     careerBlurb: 'Rozdziały: {n}, od pierwszego ruchu do pierwszej czystej wygranej.',
@@ -2779,6 +2872,7 @@ export const pl: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Zofia\nJakub\nHanna\nMichał',
     title: 'Losowanie',
     intro:
       'Kolory w partii, pary rundy, kolejność. Losowanie, które wszyscy widzą i nikt nie podważa.',
@@ -7380,6 +7474,9 @@ export const pl: Traduction = {
     by: 'autor: {nom}',
     assistant: 'Asystent',
     evaluation: 'Ocena: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Białe',
     black: 'Czarne',

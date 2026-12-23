@@ -284,6 +284,7 @@ export const nl: Traduction = {
     summaryRated: 'partij om rating',
     summaryCoach: 'coach aan',
     summaryPlain: 'zonder commentaar',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Engine laden…',
     thinking: 'denkt na…',
     engineLevel: 'Niveau {niveau}',
@@ -331,6 +332,7 @@ export const nl: Traduction = {
     unratedUnavailable: 'de ratingdienst was niet beschikbaar. De partij is bewaard.',
     unratedUnknown: 'de server heeft haar niet geteld.',
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Zonder limiet',
     tcHelp3: 'Drie minuten elk, zonder increment. Voor de reflexen.',
     tcHelp5: 'Vijf minuten elk, zonder increment.',
@@ -344,6 +346,7 @@ export const nl: Traduction = {
     ladderLabel: 'Kies het niveau van de tegenstander, van 1 tot {n}',
     ladderCard: 'Niveau {n}, {nom}, ongeveer {elo} Elo',
     ladderLevel: 'Niveau {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'al verslagen',
     ladderTier: 'Trede “{palier}”. Niet zeker van je niveau?',
     ladderTest: 'De niveautest vertelt het je',
@@ -1172,7 +1175,90 @@ export const nl: Traduction = {
   },
 
   ia: {
+    title: 'AI-assistent',
+    optional: 'Optioneel. Al het andere in de app werkt ook zonder.',
+    blurbBefore:
+      'De uitleg bij elke zet schrijft de app zelf, offline en zonder sleutel. Met je eigen account komt er iets bij:',
+    blurbStrong: 'een hele partij laten doornemen en je eigen vragen stellen',
+    blurbAfter: ': “wat als ik iets anders had gespeeld?”, “waarom is dat veld zwak?”.',
+    enable: 'De assistent inschakelen',
+    enableHint: 'Met je eigen account, of met een gratis dienst die er geen nodig heeft.',
+    provider: 'Aanbieder',
+    onYourMachine: 'op je eigen computer',
+    keyRequired: 'sleutel nodig',
+    keyOptional: 'sleutel optioneel',
+    apiKey: 'API-sleutel',
+    pasteKey: 'Plak hier je sleutel',
+    keyOptionalPlaceholder: 'Laat leeg als de dienst er geen vraagt',
+    keyStorage:
+      'Alleen in deze browser bewaard: nooit op onze servers, nooit gekoppeld aan je account.',
+    model: 'Model',
+    refreshList: 'Lijst vernieuwen',
+    pickModel: '— kies een model —',
+    savedModel: '{modele} (bewaard)',
+    noModelLocal: 'Geen model gevonden. Start de dienst, download een model en vernieuw.',
+    noModelRemote:
+      'Vul je sleutel in om de lijst te zien, of typ de modelnaam die je aanbieder gebruikt.',
+    retiredModel:
+      'Dit model hoort bij een ingetrokken generatie. Het mislukt bij de eerste aanroep: kies een nieuwer.',
+    seeModels: 'Bekijk de modellen van {fournisseur} ↗',
+    answerLength: 'Lengte van de antwoorden',
+    lengthShort: 'heel kort',
+    lengthMedium: 'gemiddeld',
+    lengthLong: 'uitgebreid',
+    testConnection: 'Verbinding testen',
+    testOk: 'antwoordt',
+    testKo: 'mislukt',
+    answers: 'De assistent antwoordt.',
+    noAnswer: 'De assistent antwoordt niet.',
+    remoteKeyBefore: 'Je sleutel staat in deze browser en wordt alleen gestuurd naar',
+    remoteKeyMiddle:
+      '. Omdat browsers deze diensten niet rechtstreeks mogen aanroepen, gaat het verzoek',
+    remoteKeyStrong: 'via deze server',
+    remoteKeyAfter:
+      ', die het doorgeeft zonder iets te bewaren. Bij een installatie die je niet zelf host moet je de host dus vertrouwen; een lokale dienst heeft dat nadeel niet.',
+    localKeyBefore:
+      'Deze dienst draait op je eigen computer: je browser praat er rechtstreeks mee, en',
+    localKeyStrong: 'niets gaat via onze servers',
+    localKeyAfter:
+      '. Mislukt de aanroep, dan moet je hem meestal toestaan webpagina’s te antwoorden (variabele',
+    localKeyEnd: 'voor Ollama).',
+    keysCleared: 'Sleutels uit deze browser gewist.',
+    clearKeys: 'Al mijn sleutels uit deze browser wissen',
+    otherService: 'Andere dienst',
+    removeProvider: '{nom} verwijderen',
+    customName: 'Naam',
+    customUrl: 'API-adres',
+    customUrlHint: 'Het OpenAI-compatibele basisadres, zonder “/chat/completions”.',
     customAdd: 'Toevoegen',
+    addOpenAiService: 'Een OpenAI-compatibele dienst toevoegen',
+    badAddress: 'Ongeldig adres.',
+    badAddressHint: 'Bijvoorbeeld: https://api.groq.com/openai/v1',
+    defaultCustomName: 'OpenAI-compatibele dienst',
+    groupFree: 'Gratis',
+    groupAccount: 'Met je account',
+    noKeyNeeded: 'geen sleutel nodig',
+    freeKey: 'gratis sleutel',
+    someModelsFree: 'deels gratis',
+    getKey: 'Maak een sleutel bij {fournisseur} ↗',
+    mayLog: 'Deze aanbieder kan gratis verzoeken bewaren.',
+    nonCommercial: 'Gratis aanbod alleen voor niet-commercieel gebruik.',
+    keyIsBilled:
+      'Gratis zonder sleutel. Vul je er een in, dan wordt het gebruik in rekening gebracht.',
+    emptyAnswer:
+      'Het model gaf geen antwoord. Probeer het opnieuw, of kies een ander in de instellingen van de assistent.',
+    freeLimit:
+      'De gratis limiet van deze dienst is bereikt. Kies een andere gratis aanbieder of probeer het later opnieuw.',
+    cutShort: 'Het antwoord stopte voor het einde.',
+    gameTitle: 'Terugblik op de partij door een AI',
+    gameInvite:
+      'Een AI neemt je partij door op basis van de analyse van de engine: wat haar besliste en waaraan je kunt werken.',
+    gameConnect: 'Een AI koppelen',
+    gameStart: 'De partij laten nabespreken',
+    gameWarning: 'Geschreven door een AI: die kan zich vergissen. De cijfers van de engine gelden.',
+    gameSettings: 'Instellingen van de AI-assistent',
+    askHabit: 'Welke fout komt het vaakst terug?',
+    askTraining: 'Waaraan moet ik deze week werken?',
   },
 
   commentary: {
@@ -1475,6 +1561,8 @@ export const nl: Traduction = {
     phase: 'Fase van de partij',
     allPhases: 'Alles',
     middlegameShort: 'Middenspel',
+    spokenPrinciple: '{regle} {pourquoi} Uitzondering: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'In praktijk brengen',
     practiseHint:
       'Een gelezen principe verandert niets; een principe dat je twintig keer achter elkaar moest toepassen verandert alles. Lessessies kondigen daarom vooraf een thema aan.',
@@ -1673,6 +1761,7 @@ export const nl: Traduction = {
     drawn: 'Remise',
     lost: 'Verloren',
     accuracy: 'Nauwkeurigheid',
+    percent: '{n}%',
     lastGames: 'Laatste partijen',
     noMistake: 'geen fouten',
     mistakes: '{n} fouten',
@@ -1901,6 +1990,7 @@ export const nl: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Geen zet vastgelegd.',
     noMoveHint: 'Verbind een elektronisch bord en de partij schrijft zichzelf.',
     intro:
@@ -1962,6 +2052,8 @@ export const nl: Traduction = {
 
   stakes: {
     listenStakes: 'Luister waar het om gaat: {nom}',
+    spoken:
+      '{nom}. {idee} De structuur: {structure} Het plan van wit: {planBlancs} Het plan van zwart: {planNoirs} De valstrik: {piege}',
     forWhite: 'voor wit',
     forBlack: 'voor zwart',
     whitePlan: 'Het plan van wit',
@@ -2518,6 +2610,7 @@ export const nl: Traduction = {
     rankAria: 'Carrièrerang: {rang}, {xp} punten. Bekijk je carrière',
     tierOf: 'Jouw niveau · {n} van {total}',
     tierUnknown: 'Jouw niveau',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: '{min} en hoger',
     estimatedAt: 'geschat op {elo}',
     tierAria: 'Niveau {n} van {total}, {pct}% op weg naar het volgende',
@@ -2530,6 +2623,7 @@ export const nl: Traduction = {
     chaptersAria: 'Hoofdstuk {n} van {total}',
     stepDone: 'klaar',
     duelAgainst: 'Duel tegen {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Doorgaan',
     careerDone: 'Carrière voltooid',
     careerBlurb: '{n} hoofdstukken, van je eerste zet tot je eerste mooie winst.',
@@ -2813,6 +2907,7 @@ export const nl: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Sanne\nDaan\nEmma\nBram',
     title: 'Loting',
     intro:
       'De kleuren van een partij, de paringen van een ronde, de volgorde. Een loting die iedereen ziet en niemand betwist.',
@@ -7436,6 +7531,9 @@ export const nl: Traduction = {
     by: 'door {nom}',
     assistant: 'Assistent',
     evaluation: 'Beoordeling: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Wit',
     black: 'Zwart',

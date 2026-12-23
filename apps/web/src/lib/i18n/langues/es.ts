@@ -289,6 +289,7 @@ export const es: Traduction = {
     summaryRated: 'partida puntuada',
     summaryCoach: 'entrenador activado',
     summaryPlain: 'sin comentarios',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Cargando el motor…',
     thinking: 'pensando…',
     engineLevel: 'Nivel {niveau}',
@@ -337,6 +338,7 @@ export const es: Traduction = {
       'el servicio de puntuación no estaba disponible. La partida queda guardada.',
     unratedUnknown: 'el servidor no la contó.',
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Sin límite',
     tcHelp3: 'Tres minutos cada uno, sin incremento. Para los reflejos.',
     tcHelp5: 'Cinco minutos cada uno, sin incremento.',
@@ -350,6 +352,7 @@ export const es: Traduction = {
     ladderLabel: 'Elegir el nivel del rival, de 1 a {n}',
     ladderCard: 'Nivel {n}, {nom}, unos {elo} Elo',
     ladderLevel: 'Nivel {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'ya vencido',
     ladderTier: 'Categoría «{palier}». ¿No sabes tu nivel?',
     ladderTest: 'La prueba de nivel te lo dirá',
@@ -1176,7 +1179,89 @@ export const es: Traduction = {
   },
 
   ia: {
+    title: 'Asistente de IA',
+    optional: 'Opcional. Todo lo demás de la aplicación funciona sin él.',
+    blurbBefore:
+      'La explicación de cada jugada la escribe la aplicación, sin conexión y sin ninguna clave. Al conectar tu propia cuenta añades una cosa más:',
+    blurbStrong: 'hacer revisar una partida entera y plantear tus propias preguntas',
+    blurbAfter: ': «¿y si hubiera jugado otra cosa?», «¿por qué es débil esa casilla?».',
+    enable: 'Activar el asistente',
+    enableHint: 'Con tu propia cuenta, o con un servicio gratuito que no la pide.',
+    provider: 'Proveedor',
+    onYourMachine: 'en tu equipo',
+    keyRequired: 'clave obligatoria',
+    keyOptional: 'clave opcional',
+    apiKey: 'Clave de API',
+    pasteKey: 'Pega aquí tu clave',
+    keyOptionalPlaceholder: 'Déjalo vacío si el servicio no la pide',
+    keyStorage:
+      'Se guarda solo en este navegador: nunca en nuestros servidores, nunca ligada a tu cuenta.',
+    model: 'Modelo',
+    refreshList: 'Actualizar la lista',
+    pickModel: '— elige un modelo —',
+    savedModel: '{modele} (guardado)',
+    noModelLocal: 'Ningún modelo detectado. Arranca el servicio, descarga un modelo y actualiza.',
+    noModelRemote:
+      'Introduce tu clave para ver la lista, o escribe el identificador del modelo que usa tu proveedor.',
+    retiredModel:
+      'Este modelo es de una generación retirada. Fallará a la primera llamada: elige uno más reciente.',
+    seeModels: 'Ver los modelos que ofrece {fournisseur} ↗',
+    answerLength: 'Longitud de las respuestas',
+    lengthShort: 'muy breve',
+    lengthMedium: 'medida',
+    lengthLong: 'detallada',
+    testConnection: 'Probar la conexión',
+    testOk: 'responde',
+    testKo: 'error',
+    answers: 'El asistente responde.',
+    noAnswer: 'El asistente no responde.',
+    remoteKeyBefore: 'Tu clave se guarda en este navegador y solo se envía a',
+    remoteKeyMiddle:
+      '. Como los navegadores prohíben llamar directamente a estos servicios, la petición',
+    remoteKeyStrong: 'pasa por este servidor',
+    remoteKeyAfter:
+      ', que la reenvía sin conservar nada. En una instancia que no alojas tú, eso supone confiar en quien la aloja; un servicio local no tiene ese inconveniente.',
+    localKeyBefore:
+      'Este servicio funciona en tu equipo: tu navegador habla con él directamente, y',
+    localKeyStrong: 'nada pasa por nuestros servidores',
+    localKeyAfter:
+      '. Si la llamada falla, suele ser porque hay que autorizarlo a responder a páginas web (variable',
+    localKeyEnd: 'para Ollama).',
+    keysCleared: 'Claves borradas de este navegador.',
+    clearKeys: 'Borrar todas mis claves de este navegador',
+    otherService: 'Otro servicio',
+    removeProvider: 'Quitar {nom}',
+    customName: 'Nombre',
+    customUrl: 'Dirección de la API',
+    customUrlHint: 'La raíz compatible con OpenAI, sin «/chat/completions».',
     customAdd: 'Añadir',
+    addOpenAiService: 'Añadir un servicio compatible con OpenAI',
+    badAddress: 'Dirección no válida.',
+    badAddressHint: 'Por ejemplo: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Servicio compatible con OpenAI',
+    groupFree: 'Gratuitos',
+    groupAccount: 'Con tu cuenta',
+    noKeyNeeded: 'sin clave',
+    freeKey: 'clave gratuita',
+    someModelsFree: 'en parte gratuito',
+    getKey: 'Crear una clave en {fournisseur} ↗',
+    mayLog: 'Este proveedor puede conservar las peticiones gratuitas.',
+    nonCommercial: 'Oferta gratuita solo para uso no comercial.',
+    keyIsBilled: 'Gratis sin clave. Si introduces una, el uso se factura.',
+    emptyAnswer:
+      'El modelo no ha respondido nada. Inténtalo de nuevo o elige otro en los ajustes del asistente.',
+    freeLimit:
+      'Se ha alcanzado el límite gratuito de este servicio. Elige otro proveedor gratuito o inténtalo más tarde.',
+    cutShort: 'La respuesta se cortó antes del final.',
+    gameTitle: 'Balance de la partida por una IA',
+    gameInvite:
+      'Una IA repasa tu partida a partir del análisis del motor: qué la decidió y qué trabajar.',
+    gameConnect: 'Conectar una IA',
+    gameStart: 'Hacer el balance de la partida',
+    gameWarning: 'Escrito por una IA: puede equivocarse. Mandan las cifras del motor.',
+    gameSettings: 'Ajustes del asistente de IA',
+    askHabit: '¿Qué error se repite más?',
+    askTraining: '¿Qué debería trabajar esta semana?',
   },
 
   commentary: {
@@ -1482,6 +1567,8 @@ export const es: Traduction = {
     phase: 'Fase de la partida',
     allPhases: 'Todo',
     middlegameShort: 'Medio juego',
+    spokenPrinciple: '{regle} {pourquoi} Salvo: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Ponerlos en práctica',
     practiseHint:
       'Un principio leído no cambia nada; un principio aplicado veinte veces seguidas lo cambia todo. Las sesiones didácticas anuncian un tema antes de empezar, justo para eso.',
@@ -1678,6 +1765,7 @@ export const es: Traduction = {
     drawn: 'Tablas',
     lost: 'Perdidas',
     accuracy: 'Precisión',
+    percent: '{n} %',
     lastGames: 'Últimas partidas',
     noMistake: 'sin errores',
     mistakes: '{n} errores',
@@ -1906,6 +1994,7 @@ export const es: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Ninguna jugada registrada.',
     noMoveHint: 'Conecta un tablero electrónico para que la partida se escriba sola.',
     intro:
@@ -1967,6 +2056,8 @@ export const es: Traduction = {
 
   stakes: {
     listenStakes: 'Escuchar lo que se juega en: {nom}',
+    spoken:
+      '{nom}. {idee} La estructura: {structure} El plan de las blancas: {planBlancs} El plan de las negras: {planNoirs} La trampa: {piege}',
     forWhite: 'para las blancas',
     forBlack: 'para las negras',
     whitePlan: 'El plan blanco',
@@ -2525,6 +2616,7 @@ export const es: Traduction = {
     rankAria: 'Rango de carrera: {rang}, {xp} puntos. Ver tu carrera',
     tierOf: 'Tu nivel · {n} de {total}',
     tierUnknown: 'Tu nivel',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: '{min} o más',
     estimatedAt: 'estimado en {elo}',
     tierAria: 'Nivel {n} de {total}, {pct} % del camino hacia el siguiente',
@@ -2537,6 +2629,7 @@ export const es: Traduction = {
     chaptersAria: 'Capítulo {n} de {total}',
     stepDone: 'hecho',
     duelAgainst: 'Duelo contra {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Continuar',
     careerDone: 'Carrera terminada',
     careerBlurb: '{n} capítulos, de la primera jugada a la primera victoria limpia.',
@@ -2819,6 +2912,7 @@ export const es: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Lucía\nMateo\nCarmen\nJavier',
     title: 'Sorteo',
     intro:
       'Los colores de una partida, los emparejamientos de una ronda, el orden de paso. Un sorteo que todos ven y nadie discute.',
@@ -7432,6 +7526,9 @@ export const es: Traduction = {
     by: 'por {nom}',
     assistant: 'Asistente',
     evaluation: 'Evaluación: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Blancas',
     black: 'Negras',
