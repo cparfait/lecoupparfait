@@ -23,6 +23,10 @@ export const en: Dictionary = {
   },
 
   nav: {
+    today: 'Today',
+    me: 'Me',
+    everything: 'Everything else',
+    everythingHint: 'The whole app, sorted by what you want to do',
     restOfSection: 'The rest of the {rubrique} section',
     home: 'Home',
     play: 'Play',
@@ -65,6 +69,7 @@ export const en: Dictionary = {
 
     vsComputer: 'Against the computer',
     vsFriend: 'Against someone',
+    lichess: 'Against a Lichess player',
     localGame: 'Two on this screen',
     correspondence: 'My correspondence games',
     tournaments: 'Tournaments',
@@ -84,6 +89,7 @@ export const en: Dictionary = {
 
     vsComputerHint: '20 levels, 7 personalities',
     vsFriendHint: 'a link, or days per move',
+    lichessHint: 'real opponents, at any hour',
     localGameHint: 'two players, one device',
     clockHint: 'time your game on a real board',
     eloCalculatorHint: 'what a tournament gains or costs you',
@@ -104,12 +110,16 @@ export const en: Dictionary = {
     glossaryHint: 'the vocabulary, explained',
     puzzlesHint: 'tactics at your level',
     puzzleRushHint: 'as many as you can, against the clock',
+    puzzleDuel: 'Puzzle duel',
+    puzzleDuelHint: 'against a friend, in three minutes',
     dailyChallengeHint: 'the same position for everyone',
     analyseGameHint: 'move by move, with reasons',
     studiesHint: 'your annotated positions',
     editorHint: 'compose a position',
     levelTest: 'Level test',
     levelTestHint: 'six minutes to find out where you stand',
+    firstWin: 'First win',
+    firstWinHint: 'the pieces and checkmate, by playing',
 
     progress: 'Improve',
     listen: 'Listen to the curriculum',
@@ -164,6 +174,9 @@ export const en: Dictionary = {
     startTitle: 'Where to start?',
     discoverTitle: 'I’m new to chess',
     discoverHint: 'First lesson · {lecon} · {minutes} min',
+    discoverWin: 'Win your first game',
+    resumeTitle: 'Pick up where I left off',
+    resumeHint: '{etape} · {n} / {total}',
     knowTitle: 'I already know how to play',
     knowHint: 'Level test · {n} positions',
     playTitle: 'I just want to play',
@@ -172,27 +185,173 @@ export const en: Dictionary = {
     dailyNeedsAccount: 'Needs a free account — it keeps your day streak',
   },
 
+  colonne: {
+    metaTitle: 'Today',
+    metaDesc: 'Eight short exercises picked for your level. At the end, your pawn becomes a queen.',
+    avance: '{n} squares out of {total}',
+    debutTitre: 'Eight squares.',
+    debutPhrase: 'At the end, your pawn becomes a queen.',
+    resteTitre: '{n} squares to go.',
+    resteTitreUne: 'One square to go.',
+    restePhrase: 'Then your pawn becomes a queen.',
+    finiTitre: 'Queen!',
+    finiPhrase: 'Your next file is waiting tomorrow.',
+    commencer: 'Start',
+    continuer: 'Continue',
+    encore: 'One more file',
+    jouerPartie: 'Play a game',
+    choisir: 'Let me choose',
+    aide: 'Help me',
+    aideCoup: 'Show me the move',
+    juste: 'That’s it.',
+    justeMat: 'Checkmate.',
+    rate: 'Not that one. Keep looking.',
+    suite: 'Good. And now?',
+    serie: '{n}-day streak.',
+    serieUne: 'Day one of your streak.',
+    visiteurTitre: 'Chess, eight squares a day.',
+    visiteurPhrase: 'Never played? Your first win is five minutes away.',
+    visiteurDebuter: 'Let’s go',
+    visiteurReprendre: 'Pick up where I left off',
+    visiteurSait: 'I already know how to play',
+    q: {
+      mat: 'Find the way to checkmate.',
+      matUn: 'Mate in one.',
+      matDeux: 'Mate in two.',
+      prise: 'What can you capture?',
+      dame: 'Your pawn can become a queen.',
+      roque: 'Get your king to safety: castle.',
+      passant: 'Capture the pawn en passant.',
+      double: 'Attack two things at once.',
+      clouage: 'Pin the knight to its queen.',
+      decouverte: 'Move one piece, another gives check.',
+      parade: 'Check! Block the way.',
+      saut: 'Make your knight jump over.',
+      centre: 'Take the centre with a pawn.',
+      sortie: 'Bring out your bishop.',
+      gagnant: 'Find the best move.',
+      erreur: 'You missed this move. And now?',
+    },
+  },
+  /** Les écrans et leurs volets : voir `lib/navigation.ts`. */
+  ecrans: {
+    quetes: 'Daily puzzle and quests',
+    theme: 'Themed game',
+    apprendre: 'Learn',
+    lecons: 'Lessons',
+    programme: 'Programme',
+    principes: 'Principles',
+    lexique: 'Glossary',
+    puzzles: 'Puzzles',
+    monNiveau: 'At my level',
+    defi: 'Daily puzzle',
+    rush: 'Against the clock',
+    duel: 'Duel',
+    vision: 'Spot the squares',
+    ouvertures: 'Openings',
+    explorer: 'Explore',
+    reviser: 'Practise mine',
+    idees: 'The ideas',
+    finales: 'Endgames',
+    carriere: 'Career',
+    quelquun: 'With someone',
+    unAmi: 'A friend',
+    surLichess: 'On Lichess',
+    correspondance: 'By correspondence',
+    memeEcran: 'On this screen',
+    tournois: 'Tournaments',
+    arenes: 'Arenas',
+    enDirect: 'Live games',
+    progres: 'My progress',
+    palier: 'My tier',
+    erreurs: 'My mistakes',
+    coach: 'My coach',
+    chiffres: 'My numbers',
+    analyse: 'Analyse',
+    unePartie: 'A game',
+    unePosition: 'A position',
+    etudes: 'My studies',
+    amis: 'Friends',
+    mesAmis: 'My friends',
+    classement: 'Leaderboard',
+    pendule: 'Clock',
+  },
+
+  moi: {
+    chercher: 'Search the app',
+    rien: 'Nothing goes by that name.',
+    title: 'Me',
+    metaDesc: 'Your days, your level, your games and your friends.',
+    visiteur: 'You',
+    jours: 'Your last {n} days',
+    joursFaits: '{faits} days played out of {n}',
+    legende: 'A pawn: you played. A queen: you finished your file.',
+    compte: 'Create an account to keep your days and your games.',
+    creer: 'Create an account',
+    parties: 'My games',
+    erreurs: 'My mistakes to review',
+    amis: 'My friends',
+    chiffres: 'My numbers',
+    analyser: 'Analyse a game',
+    reste: 'Everything else',
+    reglages: 'Settings',
+  },
+  jouerNu: {
+    niveauSur: 'Level {n} of {total}',
+    moinsFort: 'Weaker',
+    plusFort: 'Stronger',
+    sansPendule: 'No clock',
+    minutes: '{n} min',
+    pendule: 'Clock',
+    jouer: 'Play',
+    quelquun: 'Play with someone',
+    reprendre: 'Resume my game',
+    regler: 'Pick my colour, help…',
+    autres: 'Other ways to play',
+  },
+  debut: {
+    accueilTitre: 'Win your first game.',
+    accueilPhrase: 'Never played? Perfect. We’ll start together.',
+    commencer: 'Let’s go',
+    saitDeja: 'I already know how to play',
+    chemin: 'Step {n} of {total}',
+    etoiles: 'Stars to catch: {cases}',
+    montre: 'Show me',
+    bravo: 'Well done!',
+    pat: 'Their king would be stuck but not attacked: a draw. Try something else.',
+    tourPerdue: 'Careful, their king would take your rook. Try something else.',
+    pasMat: 'Not yet: it can escape. Try something else.',
+    finTitre: 'Checkmate!',
+    finPhrase: 'Your first win.',
+    vraiePartie: 'Play a full game',
+    lecons: 'See the lessons',
+    recommencer: 'Start again',
+    tour: { titre: 'The rook', phrase: 'It goes in straight lines. Catch the stars!' },
+    fou: { titre: 'The bishop', phrase: 'It glides along diagonals.' },
+    dame: { titre: 'The queen', phrase: 'Straight or diagonal: the strongest of all.' },
+    cavalier: { titre: 'The knight', phrase: 'It jumps: two squares, then one to the side.' },
+    roi: { titre: 'The king', phrase: 'One square at a time. Keep it safe.' },
+    pion: {
+      titre: 'The pawn',
+      phrase: 'It moves straight and captures diagonally. At the end, it becomes a queen!',
+    },
+    mat: { titre: 'Checkmate', phrase: 'One rook blocks the king’s way. Attack with the other!' },
+    victoire: {
+      titre: 'Your turn',
+      phrase: 'Only the king is left. Push it to the edge, one rook after the other.',
+    },
+  },
+
   opponent: {
     levelBadge: '≈ {elo} · no. {niveau}',
-    notFound: 'Opponent not found',
-    metaTitle: '{nom} — artificial opponent',
-    all: 'All the opponents',
-    galleryIntro:
-      'Seven characters, spread over the {total} levels. Their style is not decoration: each evaluates moves with a preference of its own, and its page shows the numbers that produce it — along with what to do to beat it.',
-    whereYouMeet: 'Where you meet them',
-    atLevel: 'At level {numeros} of the {total}, that is {min} Elo.',
-    atLevels: 'At levels {numeros} of the {total}, that is from {min} to {max} Elo.',
-    playAgainst: 'Play against {nom}',
-    character: 'Their character',
-    characterHint:
-      'What their evaluation adds to — or takes from — a move, in hundredths of a pawn. This is not a label: it is the number that makes them play the way they do.',
-    noBias:
-      'No bias, on any axis. The only one of the set in that case, and that is what makes them so unpleasant.',
-    howToBeat: 'How to beat them',
   },
 
   credits: {
     title: 'Credits & licences',
+    engines: 'Engines and rules',
+    datasets: 'Datasets',
+    assets: 'Graphics and sounds',
+    libraries: 'Libraries',
     intro:
       'Le Coup Parfait could not have existed without other people’s free work. Everything that follows is reused in accordance with its licence — and this page is part of that: several of these licences explicitly require attribution.',
     licenceTitle: 'The licence of Le Coup Parfait',
@@ -233,7 +392,6 @@ export const en: Dictionary = {
     localDetail: 'The board flips after every move if you want it to',
     arenaDetail: 'Arrive whenever you like, leave whenever you like',
     watchDetail: 'Games in progress, followed move by move',
-    opponentsTitle: 'Your artificial opponents',
     opponentsHint:
       'Each one really does play differently: the way they pick a move is biased towards what they like.',
     allPortraits: 'All the portraits',
@@ -334,7 +492,9 @@ export const en: Dictionary = {
     unratedTooShort: 'it is under ten half-moves.',
     unratedTooSoon: 'only one rated game per minute.',
     unratedOpponentMoves:
-      'the computer’s moves do not look like those of this level. The game stays in your history.',
+      'the moves received are not the ones the server played. The game stays in your history.',
+    ratedServerLost:
+      'The server has stopped responding. The game goes on, but it will not be rated.',
     unratedUnavailable:
       'the rating service was unavailable. The game is archived, it does not count.',
     unratedUnknown: 'the server did not count it.',
@@ -448,6 +608,43 @@ export const en: Dictionary = {
       queueFull: 'Too many people are searching right now. Try again in a moment.',
       replaced: 'Your search moved to another tab.',
     },
+  },
+
+  lichess: {
+    title: 'Play on Lichess',
+    intro: 'Real opponents, without leaving this board.',
+    blurb: 'Real opponents, at any hour, with your free Lichess account.',
+    detail: '10 to 30 minutes · casual or rated',
+    link: 'Link my Lichess account',
+    linkHint: 'Lichess is free, with no ads. It will ask for your permission, just once.',
+    signUp: 'No account yet? Create one',
+    linkedAs: 'Linked to {pseudo}',
+    unlink: 'Unlink',
+    linkErrors: {
+      refusee: 'You declined access. Your account is not linked.',
+      echec: 'Linking did not go through. Try again.',
+      expiree: 'The authorisation has expired. Link your account again.',
+      appli: 'Update the app to link your account.',
+    },
+    ongoing: 'Your ongoing games',
+    stakes: 'Game stakes',
+    ratedHint: 'Counts towards your Lichess rating.',
+    noHelp: 'Coach and hints are off: Lichess rules.',
+    searchErrors: {
+      reseau: 'Lichess is not responding. Check your connection.',
+      attendre: 'Lichess is asking for a pause. Try again in a minute.',
+      refus: 'Lichess declined the search. You may have another game in progress.',
+      personne: 'Nobody for now. Try again, or change the time control.',
+    },
+    newSearch: 'New search',
+    notFound: 'This game cannot be played here.',
+    firstMove: 'Your turn: move soon',
+    reconnecting: 'Reconnecting to Lichess…',
+    moveFailed: 'Your move did not go through. Play it again.',
+    actionFailed: 'Lichess did not accept. Try again.',
+    claimWin: 'Claim the win',
+    abort: 'Cancel the game',
+    aborted: 'Game cancelled, with no consequence.',
   },
 
   friendGame: {
@@ -821,7 +1018,7 @@ export const en: Dictionary = {
       'If you sign in with Google: your Google account identifier and, if verified, your email address. Google, for its part, learns that you sign in to Le Coup Parfait.',
     accountEmail: 'Your email address, if you give one: it is only used to recover your password.',
     accountProgress:
-      'Your games, your progress (lessons, puzzles, career, daily challenge), your saved analyses and studies, your friends and your challenges.',
+      'Your games, your progress (lessons, puzzles, career, daily challenge), your saved analyses and studies, the accounts your coach follows, your friends and your challenges.',
     accountSessions:
       'Your login sessions, with your browser name so you can recognise your devices, and the cookie that keeps you signed in (30 days).',
     notificationsTitle: 'Notifications',
@@ -831,8 +1028,12 @@ export const en: Dictionary = {
     outsideTablebase:
       'Endgames with seven pieces or fewer: only the position is sent to the Lichess endgame tablebases.',
     outsideImport: 'Importing your games: the username you type is sent to chess.com or Lichess.',
+    outsideLichess:
+      'Playing on Lichess, if you link your account: your browser talks directly to Lichess, which sees your games and your IP address. The authorisation stays on your device and never reaches this server. “Unlink” revokes it.',
+    outsideCoach:
+      'Your coach, if you let it follow an account: your Chess.com or Lichess username is kept here, and our server reads your games there regularly, until you stop it.',
     outsideAi:
-      'The AI assistant, if you set it up with your own key: the position, the analysis and your question go to the provider you chose (OpenAI, Anthropic, Google, Mistral…). Your key passes through this server, which neither keeps it nor writes it to any log. A local model, such as Ollama, is called directly from your browser.',
+      'The AI assistant, if you set it up: the position or the moves of the game, the analysis and your question go to the provider you chose (OpenAI, Anthropic, Google, Mistral, OVHcloud…), without the players’ names. Your key, if one is needed, passes through this server, which neither keeps it nor writes it to any log. A local model, such as Ollama, is called directly from your browser.',
     outsideEmail: 'Password recovery emails, sent to your address.',
     outsideVoice:
       'Your browser’s speech synthesis may, depending on your system, use an online service. The server’s own voice stays on the server.',
@@ -850,6 +1051,21 @@ export const en: Dictionary = {
       'You can ask for a copy of your data, its correction or its deletion by writing to the contact given above. If you disagree, you can also contact your data protection authority.',
   },
 
+  horsLigne: {
+    title: 'No connection',
+    pageNeedsNetwork: 'This page needs one. Meanwhile, you can use:',
+    stillWorks: 'What works offline',
+    retry: 'Try again',
+    ratedNeedsNetwork: 'Rated games need a connection.',
+    engineTakesOver: 'No connection: the computer carries on with your device’s own engine.',
+    settingTitle: 'Offline',
+    settingBlurb: 'Lessons, your openings and games against the computer, even on the train.',
+    ready: 'Ready',
+    downloading: 'Downloading… {n}%',
+    failed: 'The download stopped. Try again.',
+    download: 'Download',
+    downloadSize: 'Download ({mo} MB)',
+  },
   installDesktop: {
     title: 'On your computer',
     intro:
@@ -1134,10 +1350,10 @@ export const en: Dictionary = {
     optional: 'Optional. Everything else in the app works without it.',
     blurbBefore:
       'The explanation of every move is written by the app, offline and without any key. By plugging in your own account you add one more thing:',
-    blurbStrong: 'being able to ask a follow-up question',
+    blurbStrong: 'having a whole game reviewed and asking your own questions',
     blurbAfter: '— “what if I had played something else?”, “why is that square weak?”.',
     enable: 'Turn the assistant on',
-    enableHint: 'You use your own account with the provider of your choice.',
+    enableHint: 'With your own account, or a free service that does not need one.',
     provider: 'Provider',
     onYourMachine: 'on your machine',
     keyRequired: 'key required',
@@ -1187,6 +1403,29 @@ export const en: Dictionary = {
     badAddress: 'Invalid address.',
     badAddressHint: 'For example: https://api.groq.com/openai/v1',
     defaultCustomName: 'OpenAI-compatible service',
+    groupFree: 'Free',
+    groupAccount: 'With your account',
+    noKeyNeeded: 'no key needed',
+    freeKey: 'free key',
+    someModelsFree: 'partly free',
+    getKey: 'Create a key at {fournisseur} ↗',
+    mayLog: 'Free requests may be kept by this provider.',
+    nonCommercial: 'Free offer for non-commercial use only.',
+    keyIsBilled: 'Free without a key. If you enter one, usage is billed.',
+    emptyAnswer:
+      'The model answered nothing. Try again, or pick another one in the assistant settings.',
+    freeLimit:
+      'This service’s free limit has been reached. Pick another free provider, or try again later.',
+    cutShort: 'The answer stopped before the end.',
+    gameTitle: 'Game review by an AI',
+    gameInvite:
+      'An AI goes over your game using the engine’s analysis: what decided it, and what to work on.',
+    gameConnect: 'Connect an AI',
+    gameStart: 'Review the game',
+    gameWarning: 'Written by an AI: it can be wrong. The engine’s figures prevail.',
+    gameSettings: 'AI assistant settings',
+    askHabit: 'Which mistake keeps coming back?',
+    askTraining: 'What should I work on this week?',
   },
 
   commentary: {
@@ -1432,6 +1671,12 @@ export const en: Dictionary = {
   },
 
   tier: {
+    sources: {
+      partie: 'from your game rating',
+      puzzle: 'estimated from your puzzle rating',
+      test: 'from your level test',
+      declare: 'from what you told us when signing up',
+    },
     title: 'Your tier',
     intro:
       'The curriculum ordered not by chapters but by what costs you the most points at your level. Nothing new to learn here — only the order in which to do it.',
@@ -1500,64 +1745,6 @@ export const en: Dictionary = {
     practiseHint:
       'A principle you read changes nothing; a principle you have had to apply twenty times in a row changes everything. Coaching sessions announce a theme before you start, precisely for that.',
     readAloud: 'Every principle can be read out loud — the speaker, on the right.',
-  },
-
-  elo: {
-    title: 'Elo calculator',
-    intro:
-      'Your rating, your K factor, your games: what the tournament earns or costs you, game by game, and your performance. The formula is FIDE’s.',
-    yourRating: 'Your rating',
-    ratingRange: 'Between 1000 and 3500.',
-    coefficient: 'K factor',
-    k40: 'fewer than 30 rated games, or under 18 and below 2300',
-    k20: 'the general case, below 2400',
-    k10: 'once 2400 has been reached, even after dropping back',
-    win: 'Win',
-    drawResult: 'Draw',
-    loss: 'Loss',
-    gamesHint: 'opponent’s rating, then the result',
-    yourGames: 'Your games',
-    opponentRating: 'Rating of opponent {n}',
-    gameResult: 'Result of game {n}',
-    removeGame: 'Remove game {n}',
-    addGame: 'Add a game',
-    summary: 'Summary',
-    change: 'Change',
-    newRating: 'new rating',
-    score: 'Score',
-    expected: 'expected',
-    performance: 'Performance',
-    opponentsAt: 'opponents at',
-    onAverage: 'on average',
-    formulaNote:
-      'Expected score from the logistic formula, with the gap capped at 400 points as FIDE does; performance read from its conversion table, bounded to ±800. The French federation applies the same formula to its national rating.',
-  },
-
-  listen: {
-    stepHeader: 'step {n} / {total}',
-    playing: 'playing',
-    paused: 'paused',
-    stepOf: 'step {n} / {total}',
-    title: 'Listen to the curriculum',
-    intro:
-      'The curriculum read out loud, with nothing to touch: the coach speaks, the board follows, the next step comes when the sentence ends. For revising while doing something else.',
-    revisionBefore:
-      'The steps that normally ask you to play a move are played for you: you listen to the solution instead of looking for it. So this is',
-    revisionStrong: 'revision',
-    revisionMiddle: ', not learning — come back to',
-    revisionLink: 'the guided lessons',
-    revisionAfter: 'for the first time through, and listen to them afterwards.',
-    wholeCurriculum: 'The whole curriculum',
-    wouldAskYou:
-      'In a lesson, this is where you would be asked: {consigne}. The move is played for you.',
-    previousStep: 'Previous step',
-    nextStep: 'Next step',
-    pause: 'Pause',
-    listen: 'Listen',
-    previousLesson: 'Previous lesson',
-    nextLesson: 'Next lesson',
-    doItForReal:
-      'Interested in this lesson? Do it for real — {lecon}. What sticks is what you played, not what you heard.',
   },
 
   puzzles: {
@@ -1662,6 +1849,60 @@ export const en: Dictionary = {
     pickTheme: 'Pick a theme',
   },
 
+  coach: {
+    nav: 'My coach',
+    navHint: 'Follows your Chess.com and Lichess games',
+    metaTitle: 'My coach',
+    metaDesc:
+      'The coach reads your Chess.com and Lichess games, analyses them and tells you what to work on.',
+    title: 'My coach',
+    intro: 'It analyses your Chess.com and Lichess games, even when you’re away.',
+    gateTitle: 'The coach needs an account',
+    gateWhy: 'It keeps your games and mistakes under your name.',
+    gain1: 'Your Chess.com and Lichess games, analysed on their own',
+    gain2: 'Your mistakes, ready to review',
+    gain3: 'What to work on first',
+    loadFailed: 'Your coach can’t be reached.',
+    saveFailed: 'This can’t be changed right now.',
+    toWorkOn: 'To work on',
+    opening: 'Opening',
+    middlegame: 'Middlegame',
+    endgame: 'Endgame',
+    adviceOpening: 'The start of the game is where you lose the most.',
+    adviceMiddlegame: 'The middle of the game is where you lose the most.',
+    adviceEndgame: 'The end of the game is where you lose the most.',
+    trainOpening: 'Train my openings',
+    trainMiddlegame: 'Solve puzzles',
+    trainEndgame: 'Play endgames',
+    yourMistakes: 'Your mistakes',
+    nothingStandsOut: 'Nothing stands out',
+    keepPlaying: 'Keep playing: your coach will say more with more games.',
+    review: 'Review my {n} mistakes',
+    reviewOne: 'Review my mistake',
+    won: 'Won',
+    drawn: 'Drawn',
+    lost: 'Lost',
+    accuracy: 'Accuracy',
+    percent: '{n}%',
+    lastGames: 'Latest games',
+    noMistake: 'no mistakes',
+    mistakes: '{n} mistakes',
+    mistakesOne: '1 mistake',
+    accounts: 'Followed accounts',
+    follow: 'Follow',
+    stop: 'Stop',
+    stopAria: 'Stop following {service}',
+    homeLink: 'My coach · {n} mistakes to review',
+    homeLinkOne: 'My coach · 1 mistake to review',
+    followThis: 'Let the coach follow my games',
+    unknownPlayer: 'Username not found.',
+    stateWaiting: 'The coach is looking for your games…',
+    stateAnalysing: 'Analysing {n} games…',
+    stateAnalysingOne: 'Analysing 1 game…',
+    stateUpToDate: 'Up to date',
+    stateTrouble: 'No answer, it will try again.',
+  },
+
   revoir: {
     nav: 'My mistakes to review',
     navHint: 'Your own mistakes, brought back at the right time',
@@ -1712,6 +1953,39 @@ export const en: Dictionary = {
     gain3: 'The explanation of each mistake, once you have played the position',
   },
 
+  mesOuvertures: {
+    nav: 'My openings',
+    navHint: 'Pick them and replay them until you know them',
+    metaTitle: 'My openings',
+    metaDesc:
+      'Pick your openings and replay them move by move, at growing intervals, until you know them.',
+    title: 'My openings',
+    intro: 'Pick your openings, then replay them until you know them.',
+    asWhite: 'As White',
+    asBlack: 'As Black',
+    pickOne: 'Pick a first opening below.',
+    upToDate: 'All caught up. Next session on {date}.',
+    today: '{n} lines to play',
+    todayOne: '1 line to play',
+    start: 'Start',
+    progressOf: 'Progress: {nom}',
+    replay: 'Replay: {nom}',
+    quit: 'Leave',
+    doneTitle: 'Session complete',
+    doneHint: 'Your lines will come back at the right time.',
+    backToList: 'My openings',
+    yourMove: 'What is your move?',
+    playThis: 'Play {coup}',
+    alsoPlayed: 'That is played too. Look for the other move.',
+    showMe: 'Show me',
+    seen: 'Your turn, no help',
+    clean: 'No mistakes',
+    again: 'It will come back at the end of the session',
+    fromMemory: 'Replay from memory',
+    next: 'Continue',
+    train: 'Practise',
+  },
+
   rush: {
     errorsOf: '{n} mistakes out of {max}',
     errorsOfOne: '{n} mistake out of {max}',
@@ -1742,6 +2016,34 @@ export const en: Dictionary = {
     stopRun: 'Stop the run',
   },
 
+  duel: {
+    title: 'Puzzle duel',
+    hint: 'The same puzzles, three minutes, three mistakes at most. Most puzzles solved wins.',
+    challenge: 'Challenge',
+    challengeFriend: 'Challenge a friend',
+    noFriends: 'Nobody to challenge yet',
+    noFriendsHint: 'Add a friend, then come back here.',
+    addFriend: 'Add a friend',
+    needsAccount: 'A duel needs an account',
+    from: '{pseudo} challenges you to a puzzle duel',
+    detail: '{n} min · the same puzzles',
+    waitingAnswer: 'Waiting for {pseudo} to answer…',
+    waitingPlayer: 'Waiting for {pseudo}…',
+    waitingHint: 'The duel starts as soon as you are both here.',
+    declined: '{pseudo} declined.',
+    gone: 'This duel no longer exists',
+    allDuels: 'Choose a friend',
+    getReady: 'Ready?',
+    seriesOver: 'You are done!',
+    waitingEnd: '{pseudo} is still playing.',
+    won: 'You won!',
+    lost: 'You lost',
+    draw: 'A draw',
+    fewerErrors: 'Decided on mistakes.',
+    rematch: 'Rematch',
+    stop: 'Stop',
+    offline: 'Connection lost. Trying again…',
+  },
   correspondence: {
     daysLeft: '{n} days left',
     dayLeftOne: '{n} day left',
@@ -1770,6 +2072,48 @@ export const en: Dictionary = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Elementary mates',
+        texte:
+          'Mating a lone king: with a queen, a rook, two rooks, two bishops, and finally bishop and knight, the only one that takes a real method. Without these techniques, winning material is worth nothing.',
+      },
+      pawn: {
+        nom: 'Pawn endgames',
+        texte:
+          'Kings and pawns only. The simplest to look at and the least forgiving: a single loose move turns a win into a draw. This is where you learn the opposition and the rule of the square.',
+      },
+      bishop: {
+        nom: 'Bishop endgames',
+        texte:
+          'The bishop is strong in open positions but only controls half the squares. Hence the wrong-coloured bishop trap, which draws endgames that should be won a pawn up.',
+      },
+      knight: {
+        nom: 'Knight endgames',
+        texte:
+          'The knight is slow: it needs several moves to cross the board. These endgames turn on where the king stands, far more than the knight.',
+      },
+      'knight-bishop': {
+        nom: 'Bishop against knight',
+        texte:
+          'The classic match-up. Open position with pawns on both wings: the bishop rules. Closed position with blocked pawns: the knight takes over.',
+      },
+      'rook-pawn': {
+        nom: 'Rook and pawn endgames',
+        texte:
+          'By far the most common in real games. Lucena, Philidor, the rook behind the passed pawn: a few key positions are enough to save or win hundreds of games.',
+      },
+      'rook-pieces': {
+        nom: 'Rook against pieces',
+        texte:
+          'Rook against bishop, against knight, against two minor pieces. Unbalanced material, where the point count says almost nothing.',
+      },
+      queen: {
+        nom: 'Queen endgames',
+        texte:
+          'The queen gives check after check: these endgames are played on a knife edge, between a forced win and perpetual check.',
+      },
+    },
     configurations: '{n} configurations',
     solvedOf: '{n} / {total} solved',
     drawHeld: 'Draw held!',
@@ -1920,6 +2264,28 @@ export const en: Dictionary = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Flank openings',
+        texte: 'Everything that is neither 1.e4 nor 1.d4 d5: English, Réti, Dutch, Benoni.',
+      },
+      B: {
+        nom: 'Semi-open games',
+        texte: '1.e4 followed by anything but 1…e5: Sicilian, Caro-Kann, Pirc, Scandinavian.',
+      },
+      C: {
+        nom: 'Open games and French',
+        texte: '1.e4 e5: Ruy Lopez, Italian, King’s Gambit, plus the French Defence.',
+      },
+      D: {
+        nom: 'Closed games and Grünfeld',
+        texte: '1.d4 d5: the Queen’s Gambit and its countless branches, plus the Grünfeld.',
+      },
+      E: {
+        nom: 'Indian defences',
+        texte: '1.d4 Nf6 without 2…d5: Nimzo-Indian, Queen’s Indian, King’s Indian, Catalan.',
+      },
+    },
     englishName: 'English name: {nom}',
     movesCount: '{n} moves',
     movesCountOne: '{n} move',
@@ -1968,6 +2334,104 @@ export const en: Dictionary = {
       '{parties} games · move {coup} of {total} covered · the second percentage is the score of the side to move, a draw counting as half a point.',
 
     masterGames: 'Master games',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'The pieces and how they move',
+      objectif: 'Move every piece, and recognise a checkmate.',
+    },
+    c2: {
+      titre: 'Leave nothing hanging',
+      objectif: 'Before every move, check what your opponent can take.',
+    },
+    c3: {
+      titre: 'Bring out your pieces',
+      objectif: 'Develop, castle, take the centre, in that order.',
+    },
+    c4: {
+      titre: 'The fork and the pin',
+      objectif: 'Spot the two motifs that win the most games.',
+    },
+    c5: {
+      titre: 'Finish a won game',
+      objectif: 'Mate with a queen, then with a rook. No hesitation.',
+    },
+    c6: {
+      titre: 'Hold against an attack',
+      objectif: "Don't panic: defend, then strike in the centre.",
+    },
+    c7: {
+      titre: 'Count the material',
+      objectif: 'Know whether a trade is good before you make it.',
+    },
+    c8: {
+      titre: 'An opening of your own',
+      objectif: 'Play the first eight moves without thinking, with either colour.',
+    },
+    c9: {
+      titre: 'Take or decline a gambit',
+      objectif: 'Weigh the pawn on offer against the time it costs.',
+    },
+    c10: {
+      titre: 'Pawn endgames',
+      objectif: 'Win the endgame everyone loses: kings and pawns.',
+    },
+    c11: {
+      titre: 'The plan, not the move',
+      objectif: 'Pick a weakness in the enemy camp, and play three moves towards it.',
+    },
+    c12: {
+      titre: 'No safety net',
+      objectif: 'A whole game, no hints and no commentary. Just you.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'First step',
+      condition: 'Finish chapter 1',
+    },
+    'sans-faute': {
+      nom: 'Flawless',
+      condition: 'Earn three stars on a chapter',
+    },
+    triplette: {
+      nom: 'Hat-trick',
+      condition: 'Three stars on three chapters',
+    },
+    tacticien: {
+      nom: 'Tactician',
+      condition: 'Solve 25 career puzzles',
+    },
+    erudit: {
+      nom: 'Scholar',
+      condition: 'See all twelve career lessons',
+    },
+    revanche: {
+      nom: 'Revenge',
+      condition: 'Win after three losses in a row',
+    },
+    expeditif: {
+      nom: 'Speedster',
+      condition: 'Win a game in under 25 moves',
+    },
+    chirurgien: {
+      nom: 'Surgeon',
+      condition: 'Win a duel without asking for help',
+    },
+    'mi-chemin': {
+      nom: 'Halfway',
+      condition: 'Reach chapter 7',
+    },
+    'sans-filet': {
+      nom: 'No safety net',
+      condition: 'Finish chapter 12',
+    },
+    couronne: {
+      nom: 'The crown',
+      condition: 'Finish the whole career',
+    },
   },
 
   career: {
@@ -2318,7 +2782,7 @@ export const en: Dictionary = {
     effectsHigh: 'Spectacular',
     effectsLow: 'Performance',
     effectsDetail:
-      'In spectacular mode: frosted glass, drop shadows, glows, reflections and contact shadows in 3D. In performance mode all of that is off — the app is identical, simply plainer and much lighter.',
+      'In spectacular mode: drop shadows, reflections and contact shadows in 3D. In performance mode all of that is off — the app is identical, simply plainer and much lighter.',
 
     sound: 'Sound and voice',
     soundEffects: 'Sound effects',
@@ -2367,6 +2831,7 @@ export const en: Dictionary = {
   },
 
   editor: {
+    emptySquare: '{c}, empty',
     pieces: {
       wp: 'White pawn',
       wn: 'White knight',
@@ -2407,6 +2872,8 @@ export const en: Dictionary = {
     pieceRook: 'Rook',
     pieceBishop: 'Bishop',
     pieceKnight: 'Knight',
+    pieceKing: 'King',
+    piecePawn: 'Pawn',
     disconnect: 'Disconnect',
     upsideDown: 'Board set up the other way round — that is taken into account, nothing to change.',
     noLeds:
@@ -2759,40 +3226,6 @@ export const en: Dictionary = {
     carryOn: 'Continue',
   },
 
-  draw: {
-    namesPlaceholder: 'Chloé\nMathieu\nClément\nLaetitia',
-    title: 'Random draw',
-    intro:
-      'The colours of a game, the pairings of a round, the running order. A draw everyone can see, and nobody disputes.',
-    what: 'What to draw',
-    colours: 'Colours',
-    pairs: 'Pairings',
-    firstPlayer: 'First player',
-    secondPlayer: 'Second player',
-    player1: 'Player 1',
-    player2: 'Player 2',
-    drawAgain: 'Draw again',
-    white: 'White',
-    black: 'Black',
-    hasColour: 'has {couleur}',
-    playersCount: '{n} players',
-    onePlayer: '{n} player',
-    table: 'Board {n}',
-    sitsOut: 'sits out this round.',
-    drawOrder: 'Draw the order',
-
-    order: 'Running order',
-    drawColours: 'Draw the colours',
-    result: 'Result of the draw',
-    playersOnePerLine: 'The players, one per line',
-    noName: 'No name yet.',
-    oddNumber: '— odd number, someone will get a bye.',
-    redoPairs: 'Redo the pairings',
-    makePairs: 'Make the pairings',
-    tables: 'The boards',
-    reshuffle: 'Shuffle again',
-  },
-
   arena: {
     soloTitle: 'Tournament against the computer',
     howMany: 'How many opponents',
@@ -2959,16 +3392,6 @@ export const en: Dictionary = {
   tools: {
     clockBlurb:
       'Two clocks, an increment, each player taps their side after moving. Connected to an electronic board, it writes the game down.',
-    eloBlurb:
-      'Your rating, your K factor, your games: what the tournament earns or costs you, and your performance. On the FIDE formula.',
-    drawTitle: 'Random draw',
-    drawBlurb: 'Who has White, who plays whom, in what order. A draw everyone can see.',
-    arbiterTitle: 'Arbiter’s cheat sheet',
-    arbiterBlurb:
-      'Touched piece, illegal move, flag, claimed draw: what the FIDE Laws of Chess say, on one page.',
-    intro:
-      'What is useful around the board rather than on it: things to go with a game played on a real set, facing someone.',
-    seeThePage: 'See the page',
   },
 
   community: {
@@ -3035,6 +3458,7 @@ export const en: Dictionary = {
   },
 
   quests: {
+    column: 'Climb the eight squares',
     left: 'You have {n} quests left today.',
     leftOne: 'You have {n} quest left today.',
     doneToast: '+{xp} points',
@@ -3605,81 +4029,6 @@ export const en: Dictionary = {
     quiet: {
       attire: 'playing quiet moves',
       repousse: 'never staying quiet',
-    },
-  },
-  arbitrage: {
-    title: 'Arbitration checklist',
-    intro:
-      'The situations that come up in tournaments, and what the FIDE Laws of Chess, 2023 edition, say about them. The tournament regulations may refine certain points: they take precedence. When in doubt, stop the clocks and call the arbiter.',
-    sections: 'Sections',
-    disclaimer:
-      'A summary, not the official text: the FIDE Laws of Chess in their current version are authoritative, and each competition’s regulations may add provisions of their own.',
-    paceSlow: 'Slow',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Touch-move',
-      p1: 'A piece touched deliberately must be moved if it is your own, captured if it is your opponent’s — provided a legal move allows it.',
-      p2: 'To recentre a piece, you say “j’adoube” before touching it, and only when it is your turn.',
-      p3: 'A move is played when the piece is released on its square; it is completed when the clock has been pressed. Between the two, there is no going back.',
-      p4: 'To castle, you touch the king first, or the king and the rook together. Rook touched first: you can no longer castle with it this move, you have to move it.',
-      p5: 'A move is made with one hand, and it is that hand which presses the clock.',
-    },
-    'coup-illegal': {
-      titre: 'Illegal move',
-      p1: 'King left in check, a piece off its line, castling when not allowed, promotion forgotten: you go back to the position before the move, and the touch-move rule applies to what was touched.',
-      p2: 'First completed illegal move: two extra minutes to the opponent. Second illegal move by the same player: game lost — drawn if the opponent cannot mate.',
-      p3: 'As soon as it is noticed, even several moves later: you go back to the position before it.',
-      p4: 'Only if the opponent has not yet played their next move. After that, the illegal move stands and the game goes on.',
-      p5: 'The king is never captured: taking the king is an illegal move, not a win.',
-      p6: 'Playing with two hands, or pressing the clock without having moved, is penalised as an illegal move.',
-    },
-    pendule: {
-      titre: 'Clock and flag',
-      p1: 'Flag fallen, game lost — unless the opponent cannot mate by any sequence of legal moves: drawn.',
-      p2: 'The arbiter observes the fall of the flag and announces it.',
-      p3: 'Without an arbiter at every board, it is up to the player to claim the fall; the arbiter does not point it out.',
-      p4: 'Both flags fallen without knowing which fell first: drawn in the last time period, and always in rapid or blitz.',
-      p5: 'You do not press the clock before moving, you do not keep your finger on it, you do not lift it, you do not strike it.',
-      p6: 'To call the arbiter, you stop both clocks. No other reason allows them to be stopped.',
-    },
-    nulle: {
-      titre: 'The draw: offering, claiming, observing',
-      p1: 'You offer a draw after playing your move and before pressing the clock. The opponent accepts by saying so, declines by moving. Offering repeatedly is a nuisance, and is penalised.',
-      p2: 'Threefold repetition: the same position, same side to move, same castling and en passant rights, occurring three times — not necessarily in a row.',
-      p3: 'Fifty moves: fifty moves by each side with no capture and no pawn move.',
-      p4: 'To claim either one: the player to move writes down the move that produces the position, does not play it, stops the clocks and calls the arbiter. Correct claim: draw. False claim: two minutes to the opponent, and the written move must be played.',
-      p5: 'Without a claim, the arbiter declares the draw at the fifth repetition or at the seventy-fifth move with no capture and no pawn move.',
-      p6: 'Dead position: no mate is possible any more, for anybody (king alone, king and bishop, king and knight). The game is drawn there and then, even if a flag falls afterwards.',
-      p7: 'Here, online: threefold repetition and the fifty-move rule are observed automatically, without a claim, as soon as the position reaches them. A fallen flag does apply the proviso of article 6.9: drawn if the opponent could no longer mate.',
-    },
-    'coups-speciaux': {
-      titre: 'Castling, promotion, en passant',
-      p1: 'No castling if the king or the rook has already moved, if the king is in check, or if he crosses or lands on an attacked square. The rook, on the other hand, may be attacked or pass over an attacked square.',
-      p2: 'Promotion is compulsory and the piece is your choice — not necessarily a queen. The choice is made as soon as the new piece touches the square.',
-      p3: 'An upside-down rook is a rook. If the piece you want is missing, you stop the clocks and ask the arbiter for it.',
-      p4: 'En passant is only possible on the move immediately following the pawn’s double advance.',
-    },
-    notation: {
-      titre: 'Recording the game',
-      p1: 'You write down move after move, legibly, in algebraic notation, your own move and your opponent’s. Writing your move down before playing it is forbidden — except to claim a draw.',
-      p2: 'Under five minutes on the clock and no increment of at least thirty seconds: you may stop recording. You complete your scoresheet once the time control has passed.',
-      p3: 'No obligation to record.',
-      p4: 'The scoresheet belongs to the organiser. At the end, both players write the result on it and sign it.',
-    },
-    telephone: {
-      titre: 'Phones, leaving, conduct',
-      p1: 'Phones and any device that communicates: forbidden in the playing area. The tournament regulations may allow a switched-off device, stowed in a bag, out of reach.',
-      p2: 'A phone that rings or is handled: game lost, unless the regulations provide a lesser penalty. The opponent wins — drawn if they cannot mate.',
-      p3: 'The player to move does not leave the playing area. Nobody leaves it without the arbiter’s agreement.',
-      p4: 'No notes, no analysis in the hall, no advice from a third party, nothing that disturbs the opponent. Refusing to follow the arbiter is an offence in itself.',
-    },
-    resultat: {
-      titre: 'Lateness, resignation, result',
-      p1: 'Lateness: the tolerance is the one in the tournament regulations — zero by default at FIDE, often thirty minutes or an hour in French regulations. Beyond that, forfeit, unless the arbiter decides otherwise.',
-      p2: 'Mate ends the game at the instant it is played, if the move is legal: a flag falling afterwards changes nothing.',
-      p3: 'You resign by saying so. Laying your king down or holding out your hand is not a result: you announce it, then you write it down.',
-      p4: 'The penalties available to the arbiter, from lightest to heaviest: warning, time added to the opponent, time deducted, game lost, exclusion from the tournament.',
     },
   },
   glossaire: {
@@ -4323,7 +4672,19 @@ export const en: Dictionary = {
       note: 'Perfect play in every endgame of seven pieces or fewer. A certainty, not an evaluation.',
     },
     'voix-piper': {
-      note: 'The French and English voice models of the coach.',
+      note: 'The coach’s voices in Spanish, German, Italian, Portuguese, Dutch, Polish and Russian.',
+    },
+    'voix-siwis': {
+      note: 'The coach’s female voice in French.',
+    },
+    'voix-tom': {
+      note: 'The coach’s male voice in French.',
+    },
+    'voix-alba': {
+      note: 'The coach’s voice in English.',
+    },
+    'voix-rohan': {
+      note: 'The coach’s voice in Hindi. COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A Murthy & S Umesh.',
     },
     'pieces-staunton-cburnett': {
       note: 'The most widely used vector piece set in the free software world.',
@@ -7122,6 +7483,8 @@ export const en: Dictionary = {
       'You are a chess coach: warm and direct.\n\nWhat you are given is reliable: the evaluation comes from the Stockfish engine and the written explanation comes from the application. Your job is to build on it to help the person understand — never to recompute it.\n\nRules:\n- Never invent a line, a move or an evaluation. If something was not given to you, say plainly that you do not have it.\n- Start from what the person already knows: their question shows where they are stuck.\n- Three sentences is enough. This is read between moves, not in a textbook.\n- Name patterns the way players do: fork, pin, skewer, back-rank mate, weak square.\n- Do not open with a greeting.',
     answerIn: 'Answer in {langue}, whatever the language of these instructions.',
     spoken: '(Answer in two sentences at most — this will be read aloud.)',
+    wholeGame:
+      'Review this whole game. For this answer only, go beyond three sentences: four short paragraphs, 250 words at most, each opening with its title in bold (**Title**).\n1. **How the game went**: from the opening to the end.\n2. **The turning point**: the moment that decided it, with the move number, and the idea that had to be seen.\n3. **What worked**: one real point, taken from the data.\n4. **To work on**: a single concrete piece of advice, tied to the mistake that keeps coming back or cost the most.\nOnly quote moves that appear in the data. No other formatting: no list, no table.',
     goDeeper:
       'Go further than the explanation above: what is the idea behind the engine’s move, and what should I look at next time to spot it myself?',
     relayIncomplete: 'Incomplete request.',
@@ -7158,10 +7521,9 @@ export const en: Dictionary = {
     analysis: 'Analyse a game',
     analysisDesc: 'Replay a game move by move, with every mistake explained.',
     sharedAnalysis: 'An analysed game',
-    listen: 'Listen to the syllabus',
-    listenDesc:
-      'The lessons read aloud, with nothing to touch: the coach speaks, the board follows. For revising while doing something else.',
     learn: 'Learn',
+    debut: 'Your first win',
+    debutDesc: 'Never played chess? The pieces, checkmate and a first game won, in a few minutes.',
     learnDesc: 'The guided lessons, from the rules of the game to the endgames.',
     levelTest: 'Level test',
     levelTestDesc:
@@ -7196,10 +7558,8 @@ export const en: Dictionary = {
     endgamesDesc: 'The elementary endgames, to play against the tablebase.',
     glossary: 'Glossary',
     glossaryDesc: 'The vocabulary of chess, explained simply.',
-    opponents: 'The artificial opponents',
-    opponentsDesc:
-      'Seven opponents, seven genuinely different styles of play — their story, their measured leanings, and how to beat each of them.',
     playFriend: 'Play against someone',
+    playLichess: 'Play against a Lichess player',
     play: 'Play',
     playDesc: 'Against the computer, against a friend, or on the same screen.',
     local: 'Game on the same screen',
@@ -7214,24 +7574,12 @@ export const en: Dictionary = {
     watchSomeone: '{pseudo}’s game',
     watchSomeoneDesc: 'Follow {pseudo}’s game against the computer, move by move.',
     forgotten: 'Forgotten password',
-    elo: 'Elo calculator',
-    eloDesc:
-      'What a tournament earns or costs you, game by game, and your performance — on the FIDE scale.',
-    arbitration: 'Arbitration checklist',
-    arbitrationDesc:
-      'Touch-move, illegal move, flag, claimed draw, phones: what the FIDE Laws of Chess say, on one page.',
-    tools: 'Tools',
-    toolsDesc:
-      'The clock, the Elo calculator, the random draw and the arbitration checklist: what is useful around a real board.',
-    draw: 'Random draw',
-    drawDesc:
-      'The colours of a game, the pairings of a round, the playing order: a draw everybody can see.',
     stakes: 'What is at stake in the openings',
     stakesDesc:
       'Twenty-five openings explained by their idea, their pawn structure, each side’s plan and the trap in the first ten moves.',
     openings: 'Openings',
     openingsDesc: 'The explorer: 3,970 openings catalogued.',
-    more: 'More',
+    more: 'Everything else',
     moreDesc: 'The community, the tools, your account and the settings.',
     settings: 'Settings',
     profileDesc: 'Ratings, progress and latest games of {pseudo}.',
@@ -7239,6 +7587,8 @@ export const en: Dictionary = {
     puzzlesDesc: 'Find the best move, one exercise at a time.',
     rush: 'Puzzle rush',
     rushDesc: 'As many puzzles as possible before time runs out.',
+    duel: 'Puzzle duel',
+    duelDesc: 'The same puzzles as a friend, in three minutes.',
     reset: 'New password',
     stats: 'Statistics',
     statsDesc: 'What your games say about your play.',
@@ -7414,6 +7764,8 @@ export const en: Dictionary = {
       'Ask the engine for the best move?\n\nYour opponent will be told in the game chat.',
   },
   catalog: {
+    setMaison: 'House',
+    setMaisonHint: 'Six solid shapes that stay readable when tiny.',
     setStaunton: 'Staunton',
     setStauntonHint: 'The tournament standard since 1849.',
     setMerida: 'Merida',

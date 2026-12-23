@@ -41,7 +41,7 @@ import {
   squareCentre,
   squarePosition,
 } from './boardKit.ts'
-import { PIECE_ARTICLE, PIECE_NAMES, QUALITY_STYLES, type MoveQuality } from '@coupparfait/core'
+import { QUALITY_STYLES, type MoveQuality } from '@coupparfait/core'
 import { PromotionPicker } from './PromotionPicker.tsx'
 import { SAFETY_COLOURS, evaluateMoveSafety, type SafetyVerdict } from './moveSafety.ts'
 import { playSound } from '@/lib/sound.ts'
@@ -55,6 +55,18 @@ export interface Board2DProps {
   orientation?: Color
   /** Couleur que l'utilisateur a le droit de déplacer. `null` = lecture seule. */
   playable?: Color | 'both' | null
+  /**
+   * Coupe les cases colorées selon la sûreté du coup, quoi qu'en dise la
+   * préférence : contre un joueur de Lichess, toute aide est interdite.
+   */
+  sansAide?: boolean
+  /**
+   * Promeut en dame sans rien demander.
+   *
+   * Pour le parcours des débutants seulement : quatre pièces à choisir n'ont
+   * aucun sens pour qui vient d'apprendre que le pion devient dame.
+   */
+  promotionEnDame?: boolean
   /** Coups légaux, indexés par case de départ. */
   legalMoves?: Map<Square, Square[]>
   /** Appelé quand l'utilisateur veut jouer un coup. */
@@ -185,6 +197,8 @@ export const Board2D = memo(function Board2D({
   fen,
   orientation = 'w',
   playable = null,
+  sansAide = false,
+  promotionEnDame = false,
   legalMoves,
   onMove,
   onPremove,
@@ -399,12 +413,17 @@ export const Board2D = memo(function Board2D({
       if (!piece) return
       const lastRank = piece.color === 'w' ? '8' : '1'
       if (piece.type === 'p' && to[1] === lastRank) {
+        if (promotionEnDame) {
+          onMove?.(from, to, 'q')
+          setSelected(null)
+          return
+        }
         setPromotion({ from, to, color: piece.color })
         return
       }
       onMove?.(from, to)
     },
-    [onMove, pieces],
+    [onMove, pieces, promotionEnDame],
   )
 
   /**
@@ -795,7 +814,7 @@ export const Board2D = memo(function Board2D({
    * dix fois par seconde.
    */
   const safety = useMemo<Map<Square, SafetyVerdict>>(() => {
-    if (!prefs.moveSafetyHints || !selected || selectedTargets.length === 0) {
+    if (sansAide || !prefs.moveSafetyHints || !selected || selectedTargets.length === 0) {
       return new Map()
     }
     // La position vient de changer sous la sélection — l'adversaire a joué —
@@ -805,7 +824,7 @@ export const Board2D = memo(function Board2D({
     const piece = pieces.find((p) => p.square === selected)
     if (!piece || !canMove(piece)) return new Map()
     return evaluateMoveSafety(fen, selected, selectedTargets)
-  }, [prefs.moveSafetyHints, selected, selectedTargets, fen, pieces, canMove])
+  }, [sansAide, prefs.moveSafetyHints, selected, selectedTargets, fen, pieces, canMove])
   const occupied = useMemo(() => new Set(pieces.map((p) => p.square)), [pieces])
   /** La pièce de chaque case, pour nommer les cases aux lecteurs d'écran. */
   const parCase = useMemo(() => new Map(pieces.map((p) => [p.square, p])), [pieces])
@@ -823,7 +842,7 @@ export const Board2D = memo(function Board2D({
     <div
       className={clsx(
         'relative aspect-square w-full select-none no-select',
-        'rounded-[var(--radius)] overflow-hidden',
+        'sm:rounded-[var(--radius-sm)] overflow-hidden',
         className,
       )}
       style={{
@@ -870,7 +889,7 @@ export const Board2D = memo(function Board2D({
                 <Case
                   key={square}
                   square={square}
-                  libelle={libelleDeCase(square, parCase.get(square))}
+                  libelle={libelleDeCase(t, square, parCase.get(square))}
                   selectionnee={selected === square}
                   skin={skin}
                   spotlit={spotlightSet ? spotlightSet.has(square) : true}
@@ -1547,15 +1566,17 @@ function shift(file: number, rank: number): Square | null {
  * « e4, pion blanc » ou « e4, vide » : le nom de la case ne suffisait pas.
  *
  * Un lecteur d'écran lisait soixante-quatre coordonnées et rien d'autre : on
- * ne pouvait pas savoir ce qu'il y avait dessus sans regarder. L'adjectif
- * s'accorde — « tour blanche », « pion blanc » — grâce à l'article du cœur.
+ * ne pouvait pas savoir ce qu'il y avait dessus sans regarder. Le nom de la
+ * pièce vient de l'éditeur de position, qui l'a déjà dans toutes les langues.
  */
-function libelleDeCase(square: Square, piece: BoardPiece | undefined): string {
-  if (!piece) return `${square}, vide`
+function libelleDeCase(
+  t: ReturnType<typeof useT>,
+  square: Square,
+  piece: BoardPiece | undefined,
+): string {
+  if (!piece) return t('editor.emptySquare', { c: square })
   const type = piece.type as PieceSymbol
-  const feminin = PIECE_ARTICLE[type] === 'la'
-  const couleur = piece.color === 'w' ? (feminin ? 'blanche' : 'blanc') : feminin ? 'noire' : 'noir'
-  return `${square}, ${PIECE_NAMES[type].fr} ${couleur}`
+  return `${square}, ${t(`editor.pieces.${piece.color}${type}`)}`
 }
 
 /** Retracer la même flèche l'efface — c'est le comportement attendu. */

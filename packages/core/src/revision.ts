@@ -152,8 +152,12 @@ export interface PositionARevoir {
    */
   acceptes: UciMove[]
   quality: MoveQuality
-  /** L'explication du coup fautif, dans les deux langues du contenu. */
-  explication: Record<Locale, ExplicationConservee>
+  /**
+   * L'explication du coup fautif, en français et en anglais seulement : elle est
+   * rangée en base avant qu'on sache dans quelle langue elle sera relue, et
+   * douze copies de chaque faute pèseraient plus que la faute.
+   */
+  explication: Record<'fr' | 'en', ExplicationConservee>
 }
 
 export interface EntreeDuReleve {

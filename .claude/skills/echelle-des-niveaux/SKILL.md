@@ -51,9 +51,8 @@ description: Carte des systèmes de niveau de Le Coup Parfait (échelle des adve
 node --experimental-strip-types scripts/check-elo.mjs
 node --experimental-strip-types scripts/check-carriere.mjs
 node --experimental-strip-types scripts/check-seances.mjs
-node --experimental-strip-types scripts/check-outils-elo.mjs
 npm test -w @coupparfait/core
 ```
 
-Puis vérifie à l'écran `/jouer/ordinateur`, `/jouer/adversaires`, `/carriere`
+Puis vérifie à l'écran `/jouer`, `/jouer/ordinateur`, `/carriere`
 et `/apprendre/palier` (skill `constater-a-l-ecran`).

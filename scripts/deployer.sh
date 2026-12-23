@@ -185,6 +185,21 @@ export GIT_REVISION
 
 echo "     révision à déployer : $(git log --oneline -1)"
 
+# GARDE-FOU — la base qui tourne est-elle de la version que Compose demande ?
+#
+# `up` recrée `db` par le jeu des dépendances dès que sa définition change. Une
+# version majeure de PostgreSQL ne lit pas les fichiers de la précédente : la
+# base refuserait de démarrer, et le site tomberait au moment de la bascule. On
+# le dit ici, avant d'avoir construit ou coupé quoi que ce soit.
+PG_VOULU="$(sed -n 's/^ *image: postgres:\([0-9]*\).*/\1/p' docker-compose.yml | head -1)"
+PG_ACTUEL="$(docker compose exec -T db sh -c 'echo "${PG_MAJOR:-}"' </dev/null 2>/dev/null || true)"
+if [[ -n "$PG_ACTUEL" && "$PG_ACTUEL" != "$PG_VOULU" ]]; then
+  echec "La base tourne sous PostgreSQL $PG_ACTUEL, cette livraison demande la $PG_VOULU." \
+    "Rien n'a été touché. Convertir d'abord la base (le site est coupé le" \
+    "temps de la copie) :  ./scripts/convertir-postgres.sh" \
+    "puis relancer cette commande."
+fi
+
 titre "     Avant la bascule, tournent :"
 etat
 

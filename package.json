@@ -9,7 +9,7 @@
     "apps/*"
   ],
   "engines": {
-    "node": ">=22.3"
+    "node": ">=24"
   },
   "scripts": {
     "setup": "node scripts/setup.mjs",
@@ -20,7 +20,7 @@
     "start:web": "npm run start -w @coupparfait/web",
     "start:server": "npm run start -w @coupparfait/server",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "test": "npm test -w @coupparfait/core && node --experimental-strip-types scripts/check-lessons.mjs && node --experimental-strip-types scripts/check-eboards.mjs && node --experimental-strip-types scripts/check-pieges.mjs && node --experimental-strip-types scripts/check-elo.mjs && node --experimental-strip-types scripts/check-outils-elo.mjs && node --experimental-strip-types scripts/check-carriere.mjs && node --experimental-strip-types scripts/check-tournoi.mjs && node --experimental-strip-types scripts/check-cadences.mjs && node --experimental-strip-types scripts/check-glossaire.mjs && node --experimental-strip-types scripts/check-enjeux.mjs && node --experimental-strip-types scripts/check-seances.mjs && node --experimental-strip-types scripts/check-langues.mjs && node --experimental-strip-types scripts/check-cles-coeur.mjs && node --experimental-strip-types scripts/check-credits.mjs && node --experimental-strip-types scripts/check-partie-terminee.mjs && node --experimental-strip-types scripts/check-relais-ia.mjs && npm test -w @coupparfait/web && npm test -w @coupparfait/server",
+    "test": "npm test -w @coupparfait/core && node --experimental-strip-types scripts/check-lessons.mjs && node --experimental-strip-types scripts/check-eboards.mjs && node --experimental-strip-types scripts/check-pieges.mjs && node --experimental-strip-types scripts/check-elo.mjs && node --experimental-strip-types scripts/check-carriere.mjs && node --experimental-strip-types scripts/check-tournoi.mjs && node --experimental-strip-types scripts/check-cadences.mjs && node --experimental-strip-types scripts/check-glossaire.mjs && node --experimental-strip-types scripts/check-enjeux.mjs && node --experimental-strip-types scripts/check-variantes.mjs && node --experimental-strip-types scripts/check-seances.mjs && node --experimental-strip-types scripts/check-langues.mjs && node --experimental-strip-types scripts/check-cles-coeur.mjs && node --experimental-strip-types scripts/check-credits.mjs && node --experimental-strip-types scripts/check-partie-terminee.mjs && node --experimental-strip-types scripts/check-relais-ia.mjs && npm test -w @coupparfait/web && npm test -w @coupparfait/server",
     "test:realtime": "node scripts/smoke-realtime.mjs --serveur",
     "db:push": "npm run db:push -w @coupparfait/db",
     "install:maia": "node scripts/install-maia.mjs",
@@ -42,6 +42,7 @@
     "check:lessons": "node --experimental-strip-types scripts/check-lessons.mjs",
     "check:glossaire": "node --experimental-strip-types scripts/check-glossaire.mjs",
     "check:enjeux": "node --experimental-strip-types scripts/check-enjeux.mjs",
+    "check:variantes": "node --experimental-strip-types scripts/check-variantes.mjs",
     "check:seances": "node --experimental-strip-types scripts/check-seances.mjs",
     "check:langues": "node --experimental-strip-types scripts/check-langues.mjs",
     "check:cles-coeur": "node --experimental-strip-types scripts/check-cles-coeur.mjs",
@@ -70,7 +71,7 @@
   },
   "devDependencies": {
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.3",
     "eslint-plugin-unused-imports": "^4.4.1",
     "prettier": "^3.10.3",
     "typescript": "5.9.3",

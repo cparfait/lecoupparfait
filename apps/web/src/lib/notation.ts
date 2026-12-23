@@ -15,6 +15,8 @@
 import { useCallback } from 'react'
 import { describeMoveInWords, localiseSan } from '@coupparfait/core'
 import { localeDuContenu } from './i18n/dictionary.ts'
+import { langue } from './i18n/langues.ts'
+import { deGaucheADroite } from './i18n/sens.ts'
 import { usePreferences } from './store/preferences.ts'
 
 /**
@@ -26,12 +28,20 @@ import { usePreferences } from './store/preferences.ts'
  * ```
  */
 export function useSan(): (san: string) => string {
-  // Le cœur écrit les coups en français ou en anglais ; les trente-quatre
-  // autres langues de l'interface lisent l'anglais. Voir `localeDuContenu`.
+  // Le cœur ne sait pas écrire dans toutes les langues de l'interface ; celles
+  // qui lui manquent lisent l'anglais. Voir `localeDuContenu`.
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const notation = usePreferences((state) => state.notation)
+  const rtl = usePreferences((state) => langue(state.locale).rtl === true)
 
-  return useCallback((san: string) => localiseSan(san, locale, notation), [locale, notation])
+  return useCallback(
+    (san: string) => {
+      const ecrit = localiseSan(san, locale, notation)
+      // Seulement là où la page se lit à l'envers : ailleurs le coup reste nu.
+      return rtl ? deGaucheADroite(ecrit) : ecrit
+    },
+    [locale, notation, rtl],
+  )
 }
 
 /**
@@ -47,8 +57,8 @@ export function useSan(): (san: string) => string {
  * ```
  */
 export function useMoveWords(): (san: string) => string {
-  // Le cœur écrit les coups en français ou en anglais ; les trente-quatre
-  // autres langues de l'interface lisent l'anglais. Voir `localeDuContenu`.
+  // Le cœur ne sait pas écrire dans toutes les langues de l'interface ; celles
+  // qui lui manquent lisent l'anglais. Voir `localeDuContenu`.
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   return useCallback((san: string) => describeMoveInWords(san, locale), [locale])
 }

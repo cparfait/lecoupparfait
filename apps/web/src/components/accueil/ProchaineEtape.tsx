@@ -31,7 +31,6 @@ import {
 } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { ButtonLink, Skeleton } from '@/components/ui/index.tsx'
-import { TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { titreDEtape } from '@/lib/carriere/textes.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -84,19 +83,11 @@ export function ProchaineEtape({ progression }: { progression: Progression | nul
       aria-labelledby="prochaine-etape"
       className="glass relative flex flex-col gap-3 overflow-hidden p-4 lg:gap-[18px] lg:p-6"
     >
-      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin, dans la
-          lumière de sa matière : le duel est ce vers quoi mène l'étape. */}
-      <span
-        className="pointer-events-none absolute inset-0 lg:hidden"
-        style={{
-          background: `radial-gradient(75% 60% at 100% 0%, color-mix(in oklab, ${TEINTES_ADVERSAIRES[adversaire.id]} 38%, transparent), transparent 75%)`,
-        }}
-        aria-hidden
-      />
+      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin. */}
       <PortraitAdversaire
         personality={adversaire}
-        size={104}
-        className="pointer-events-none absolute end-3 top-3 drop-shadow-[0_10px_14px_rgb(0_0_0/.3)] lg:hidden"
+        size={72}
+        className="pointer-events-none absolute end-3 top-3 lg:hidden"
       />
       <div className="relative max-lg:min-h-[76px] max-lg:max-w-[62%]">
         <span className="whitespace-nowrap text-[12px] font-semibold text-faint lg:text-[13px]">
@@ -106,7 +97,7 @@ export function ProchaineEtape({ progression }: { progression: Progression | nul
           id="prochaine-etape"
           className="mt-1 font-display text-[1.25rem] font-bold leading-tight tracking-tight lg:text-[1.6rem]"
         >
-          {chapitre.titre}
+          {tCoeur(t, chapitre.titre)}
         </h2>
       </div>
 

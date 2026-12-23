@@ -10,7 +10,10 @@
   "exports": {
     ".": "./src/index.ts",
     "./data/openings": "./src/data/openings.generated.ts",
-    "./fcm": "./src/fcm.ts"
+    "./phrases": "./src/phrases.ts",
+    "./phrases/*": "./src/phrases/*.ts",
+    "./fcm": "./src/fcm.ts",
+    "./enligne": "./src/enligne.ts"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json --noEmit",
@@ -21,7 +24,7 @@
     "chess.js": "1.4.0"
   },
   "devDependencies": {
-    "@types/node": "22.20.8",
+    "@types/node": "24.19.5",
     "typescript": "5.9.3"
   }
 }

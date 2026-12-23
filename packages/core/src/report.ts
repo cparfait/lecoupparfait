@@ -18,6 +18,7 @@ import { classifyMove, countQualities, findTurningPoints } from './classify.ts'
 import { averageCentipawnLoss, estimateElo, gameAccuracy, winPercent } from './eval.ts'
 import { explainMove } from './explain.ts'
 import type { Locale, MoveExplanation, Notation } from './explain.ts'
+import { phrase } from './phrases.ts'
 import type { OpeningBook } from './openings.ts'
 import { uciLineToSan } from './uci.ts'
 import type {
@@ -391,21 +392,28 @@ export function summariseForCoach(
   const brilliants = counts.brilliant + counts.great
 
   const observations: string[] = []
+  const n = (valeur: number) => ({ n: valeur })
 
   // Ouverture d'abord : c'est ce que le joueur maîtrise le mieux ou le moins.
   if (report.opening) {
     observations.push(
-      fr
-        ? `Tu as joué ${report.opening.name} (${report.opening.eco}), suivie pendant ${report.opening.ply} demi-coups.`
-        : `You played the ${report.opening.name} (${report.opening.eco}) for ${report.opening.ply} plies.`,
+      phrase(locale, 'bilan.ouverture', {
+        nom: report.opening.name,
+        eco: report.opening.eco,
+        n: report.opening.ply,
+      }) ??
+        (fr
+          ? `Tu as joué ${report.opening.name} (${report.opening.eco}), suivie pendant ${report.opening.ply} demi-coups.`
+          : `You played the ${report.opening.name} (${report.opening.eco}) for ${report.opening.ply} plies.`),
     )
   }
 
   if (brilliants > 0) {
     observations.push(
-      fr
-        ? `${brilliants} coup${brilliants > 1 ? 's' : ''} remarquable${brilliants > 1 ? 's' : ''} — tu as trouvé des ressources que beaucoup rateraient.`
-        : `${brilliants} standout move${brilliants > 1 ? 's' : ''} — you found resources many would miss.`,
+      phrase(locale, 'bilan.remarquables', n(brilliants)) ??
+        (fr
+          ? `${brilliants} coup${brilliants > 1 ? 's' : ''} remarquable${brilliants > 1 ? 's' : ''} — tu as trouvé des ressources que beaucoup rateraient.`
+          : `${brilliants} standout move${brilliants > 1 ? 's' : ''} — you found resources many would miss.`),
     )
   }
 
@@ -428,9 +436,10 @@ export function summariseForCoach(
       endgame: { fr: 'la finale', en: 'the endgame' },
     }[worstPhase[0]]
     observations.push(
-      fr
-        ? `${worstPhase[1]} de tes erreurs sont concentrées dans ${phaseLabel.fr}.`
-        : `${worstPhase[1]} of your errors happened in ${phaseLabel.en}.`,
+      phrase(locale, `bilan.phase.${worstPhase[0]}`, n(worstPhase[1])) ??
+        (fr
+          ? `${worstPhase[1]} de tes erreurs sont concentrées dans ${phaseLabel.fr}.`
+          : `${worstPhase[1]} of your errors happened in ${phaseLabel.en}.`),
     )
   }
 
@@ -445,7 +454,7 @@ export function summariseForCoach(
   const topMotif = [...blunderMotifs.entries()].sort((a, b) => b[1] - a[1])[0]
 
   const focus = buildFocus({
-    fr,
+    locale,
     accuracy,
     blunders,
     mistakes,
@@ -453,7 +462,7 @@ export function summariseForCoach(
     topMotif: topMotif?.[0] ?? null,
   })
 
-  const headline = buildHeadline(fr, accuracy, brilliants, blunders)
+  const headline = buildHeadline(locale, accuracy, brilliants, blunders)
 
   const suggestedThemes = [...blunderMotifs.entries()]
     .sort((a, b) => b[1] - a[1])
@@ -464,11 +473,27 @@ export function summariseForCoach(
 }
 
 function buildHeadline(
-  fr: boolean,
+  locale: Locale,
   accuracy: number,
   brilliants: number,
   blunders: number,
 ): string {
+  const fr = locale === 'fr'
+  const pct = accuracy.toFixed(0)
+  const traduit = phrase(
+    locale,
+    accuracy >= 90
+      ? 'bilan.titre.tresHaut'
+      : accuracy >= 75
+        ? 'bilan.titre.belle'
+        : brilliants > 0
+          ? 'bilan.titre.inegale'
+          : blunders === 0
+            ? 'bilan.titre.sansGaffe'
+            : 'bilan.titre.progres',
+    { pct, n: blunders },
+  )
+  if (traduit) return traduit
   if (accuracy >= 90) {
     return fr
       ? `Partie de très haut niveau : ${accuracy.toFixed(0)} % de précision.`
@@ -495,14 +520,32 @@ function buildHeadline(
 }
 
 function buildFocus(input: {
-  fr: boolean
+  locale: Locale
   accuracy: number
   blunders: number
   mistakes: number
   inaccuracies: number
   topMotif: string | null
 }): string {
-  const { fr, blunders, mistakes, topMotif } = input
+  const { locale, blunders, mistakes, topMotif } = input
+  const fr = locale === 'fr'
+  const traduit = phrase(
+    locale,
+    topMotif === 'hangingPiece'
+      ? 'bilan.conseil.enPrise'
+      : topMotif === 'fork'
+        ? 'bilan.conseil.fourchette'
+        : topMotif === 'pin'
+          ? 'bilan.conseil.clouage'
+          : topMotif === 'backRankMate'
+            ? 'bilan.conseil.couloir'
+            : blunders >= 3
+              ? 'bilan.conseil.ralentir'
+              : mistakes >= 3
+                ? 'bilan.conseil.calcul'
+                : 'bilan.conseil.continuer',
+  )
+  if (traduit) return traduit
 
   if (topMotif === 'hangingPiece') {
     return fr
@@ -573,12 +616,22 @@ const GRADE_THRESHOLDS: Record<GamePhase, [number, number, number]> = {
   endgame: [82, 68, 54],
 }
 
-function gradeOf(phase: GamePhase, accuracy: number): PhaseGrade['grade'] {
+/** La note d'une précision, au barème de sa phase. */
+export function gradeOf(phase: GamePhase, accuracy: number): PhaseGrade['grade'] {
   const [a, b, c] = GRADE_THRESHOLDS[phase]
   if (accuracy >= a) return 'A'
   if (accuracy >= b) return 'B'
   if (accuracy >= c) return 'C'
   return 'D'
+}
+
+/**
+ * De combien une précision dépasse ce qu'on attend dans sa phase — négatif
+ * quand elle reste en dessous. C'est ce qui permet de comparer une ouverture à
+ * une finale.
+ */
+export function ecartALaPhase(phase: GamePhase, accuracy: number): number {
+  return accuracy - GRADE_THRESHOLDS[phase][1]
 }
 
 /**
@@ -630,10 +683,4 @@ export function gradePhases(report: FullGameReport, colour: Color): PhaseGrade[]
 export function weakestPhase(grades: PhaseGrade[]): PhaseGrade | null {
   if (grades.length === 0) return null
   return grades.reduce((worst, entry) => (entry.accuracy < worst.accuracy ? entry : worst))
-}
-
-export const PHASE_LABELS: Record<GamePhase, { fr: string; en: string }> = {
-  opening: { fr: 'Ouverture', en: 'Opening' },
-  middlegame: { fr: 'Milieu de partie', en: 'Middlegame' },
-  endgame: { fr: 'Finale', en: 'Endgame' },
 }

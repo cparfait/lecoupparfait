@@ -21,7 +21,7 @@ import { useMemo } from 'react'
 import { motifGlossary } from '@coupparfait/core'
 import { TERMS } from '@/lib/glossaire.ts'
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
-import { localeDuContenu, useI18n } from '@/lib/i18n/index.tsx'
+import { useI18n } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 interface Terme {
@@ -90,12 +90,11 @@ function construireMotif(termes: Terme[]): RegExp {
   return new RegExp(`(?<![\\p{L}])(${alternatives})(?![\\p{L}])`, 'giu')
 }
 
-let motif: RegExp | null = null
+const motifs = new Map<string, RegExp>()
 
 export function TexteAvecTermes({ texte, className }: { texte: string; className?: string }) {
   const { t, locale } = useI18n()
-  const contenu = localeDuContenu(locale)
-  const morceaux = useMemo(() => decouper(texte, locale, contenu, t), [texte, locale, contenu, t])
+  const morceaux = useMemo(() => decouper(texte, locale, t), [texte, locale, t])
 
   return (
     <p className={className}>
@@ -129,7 +128,6 @@ export function TexteAvecTermes({ texte, className }: { texte: string; className
 function decouper(
   texte: string,
   locale: string,
-  contenu: 'fr' | 'en',
   t: Traducteur,
 ): Array<string | { mot: string; definition: string }> {
   let dictionnaire = tables.get(locale)
@@ -137,7 +135,13 @@ function decouper(
     dictionnaire = construireDictionnaire(t)
     tables.set(locale, dictionnaire)
   }
-  motif ??= construireMotif(dictionnaire)
+  // Une expression par langue, comme la table : gardée en un seul exemplaire,
+  // elle cherchait encore les mots de la première langue affichée.
+  let motif = motifs.get(locale)
+  if (!motif) {
+    motif = construireMotif(dictionnaire)
+    motifs.set(locale, motif)
+  }
 
   const morceaux: Array<string | { mot: string; definition: string }> = []
   const dejaVus = new Set<string>()

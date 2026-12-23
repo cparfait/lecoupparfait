@@ -19,6 +19,7 @@ import type { CustomProviderDef } from '../ia/providers/custom.ts'
 
 export type ThemeId = 'aurora' | 'clair'
 export type PieceSetId =
+  | 'maison'
   | 'staunton'
   | 'merida'
   | 'alpha'
@@ -322,7 +323,7 @@ export const usePreferences = create<PreferencesStore>()(
     }),
     {
       name: 'coupparfait.preferences',
-      version: 7,
+      version: 9,
       /**
        * Reprise des réglages enregistrés par une version antérieure.
        *
@@ -357,6 +358,10 @@ export const usePreferences = create<PreferencesStore>()(
         // existait, la case aussi, et rien ne la lisait. On retire la clé des
         // réglages enregistrés pour qu'elle ne survive pas au type.
         if (from < 7) delete (state as Record<string, unknown>).confirmMove
+        // v9 : la v8 avait posé les pièces « Maison » à la place du jeu
+        // d'origine, sans que personne l'ait demandé. On le rend. Le jeu
+        // reste au choix dans Préférences.
+        if (from < 9 && state.pieceSet === 'maison') state.pieceSet = 'staunton'
         return state as Preferences
       },
       /**
@@ -544,6 +549,7 @@ export const PIECE_SETS: Array<{
   { id: 'rhosgfx', labelKey: 'catalog.setRhos', blurbKey: 'catalog.setRhosHint' },
   { id: 'pixel', labelKey: 'catalog.setPixel', blurbKey: 'catalog.setPixelHint' },
   { id: 'letter', labelKey: 'catalog.setLetter', blurbKey: 'catalog.setLetterHint' },
+  { id: 'maison', labelKey: 'catalog.setMaison', blurbKey: 'catalog.setMaisonHint' },
 ]
 
 export const BOARD_STYLES: Array<{

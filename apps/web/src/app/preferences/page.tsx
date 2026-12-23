@@ -9,11 +9,13 @@
  * ou un damier de façon éclairée.
  */
 
-import { useEffect, useState } from 'react'
+import Link from 'next/link'
+import { useEffect, useMemo, useState } from 'react'
 import { Bell, BrainCircuit, Grid3x3, Palette, RotateCcw, Volume2, Zap } from 'lucide-react'
 import clsx from 'clsx'
 import { Board2D } from '@/components/board/Board2D.tsx'
 import { PanneauIA } from '@/components/ia/PanneauIA.tsx'
+import { ReglageHorsLigne } from '@/components/settings/ReglageHorsLigne.tsx'
 import { ReglageInstallation } from '@/components/settings/ReglageInstallation.tsx'
 import { ReglageNotifications } from '@/components/settings/ReglageNotifications.tsx'
 import {
@@ -37,6 +39,7 @@ import {
   type PieceColourId,
   type PieceSetId,
 } from '@/lib/store/preferences.ts'
+import { PAGES_APPLICATION } from '@/lib/navigation.ts'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
 import { languesProposees } from '@/lib/i18n/langues.ts'
@@ -81,15 +84,20 @@ export default function PreferencesPage() {
   const reset = usePreferences((state) => state.reset)
   const t = useT()
 
+  const languesEntendues = useMemo(
+    () => [...new Set([prefs.locale, localeDuContenu(prefs.locale)])],
+    [prefs.locale],
+  )
+
   const [voices, setVoices] = useState<VoiceOption[]>([])
   const [neural, setNeural] = useState<NeuralVoice[]>([])
 
   useEffect(() => {
-    // Les voix du système, pour la langue du contenu : la synthèse ne parle
-    // que ce que le cœur écrit, et proposer une voix polonaise pour lire une
-    // phrase anglaise ne servirait personne.
-    void listVoices(localeDuContenu(prefs.locale)).then(setVoices)
-  }, [prefs.locale])
+    // Les voix de l'interface **et** celles du contenu : le site se lit en
+    // polonais, et le coach y commente encore en anglais. Chacune ne sert que
+    // pour sa langue — voir `pickVoice`.
+    void Promise.all(languesEntendues.map(listVoices)).then((listes) => setVoices(listes.flat()))
+  }, [languesEntendues])
 
   // Voix neuronales servies par le serveur. Leur absence est le cas normal sur
   // une installation minimale : on n'en fait pas un incident, mais on le dit.
@@ -101,7 +109,7 @@ export default function PreferencesPage() {
     })
   }, [])
 
-  const neuralForLocale = neural.filter((voice) => voice.language === prefs.locale)
+  const neuralForLocale = neural.filter((voice) => languesEntendues.includes(voice.language))
 
   /**
    * Onglet affiché, reflété dans l'adresse.
@@ -692,7 +700,7 @@ export default function PreferencesPage() {
                     onClick={() => {
                       // On annonce qui parle : c'est la seule façon de savoir si
                       // l'on écoute vraiment la voix qu'on a choisie.
-                      void testVoice(localeDuContenu(prefs.locale)).then((result) => {
+                      void testVoice().then((result) => {
                         if (result.engine === 'neural') {
                           toast.success(
                             t('settings.testVoiceNeural'),
@@ -736,6 +744,7 @@ export default function PreferencesPage() {
                   l'installation qui les rend possibles, et lire l'un juste
                   après l'autre suffit à faire le lien. */}
               <ReglageInstallation />
+              <ReglageHorsLigne />
             </>
           )}
 
@@ -835,6 +844,26 @@ export default function PreferencesPage() {
           </p>
         </div>
       </div>
+
+      {/* Ce qu'on ne lit qu'une fois. Le pied de page ne paraît que sur grand
+          écran : au téléphone, c'est d'ici qu'on y va. */}
+      <nav
+        aria-label={t('bits.secondaryLinks')}
+        className="mt-10 flex flex-wrap gap-x-6 border-t border-line pt-3 lg:hidden"
+      >
+        {PAGES_APPLICATION.map((page) => (
+          <Link
+            key={page.href}
+            href={page.href}
+            className={clsx(
+              'inline-flex min-h-11 items-center text-[14px] font-medium text-muted hover:text-ink hover:underline',
+              page.bureau && 'pointer-coarse:hidden',
+            )}
+          >
+            {t(page.labelKey)}
+          </Link>
+        ))}
+      </nav>
     </div>
   )
 }

@@ -66,8 +66,8 @@ import {
   type AnalysisProgress,
 } from '@/lib/analysis/runner.ts'
 import { useOpeningBook } from '@/lib/game/useOpeningBook.ts'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { messageMoteur } from '@/lib/engine/client.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { positionEnPng, telecharger } from '@/lib/board/imagePosition.ts'
@@ -79,6 +79,7 @@ import { RelectureGuidee } from '@/components/analysis/RelectureGuidee.tsx'
 import { TexteAvecTermes } from '@/components/analysis/TexteAvecTermes.tsx'
 import { chargerAnalyse, enregistrerAnalyse } from '@/lib/analysis/enregistrees.ts'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
+import { BilanIA } from '@/components/ia/BilanIA.tsx'
 import { QuestionLibre } from '@/components/ia/QuestionLibre.tsx'
 import { contexteDuCoupAnalyse, questionApprofondir } from '@/lib/ia/contexte.ts'
 import { useSan } from '@/lib/notation.ts'
@@ -169,12 +170,9 @@ function ImportScreen({
   /*
     La langue du **contenu**, et non celle de l'interface.
 
-    L'interface existe dans trente-six langues ; les explications de coups, les
-    définitions de motifs et les noms d'ouvertures sont rédigés, pas traduits,
-    et le cœur ne les produit qu'en français et en anglais. Toute frontière vers
-    le cœur passe donc par `localeDuContenu`, qui ramène les trente-quatre
-    autres à l'anglais. Sans cela, choisir le polonais produirait des phrases
-    qui n'existent pas.
+    Le cœur compose ses phrases dans une douzaine de langues ; l'interface en a
+    trois fois plus. Toute frontière vers le cœur passe donc par
+    `localeDuContenu`, qui ramène les autres à l'anglais.
   */
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const notation = usePreferences((state) => state.notation)
@@ -375,6 +373,24 @@ function ImportScreen({
     [book, locale, notation, onStart, onDone, onError, onSide, t],
   )
 
+  /*
+    `?enregistree=<id>` rouvre une analyse du compte : c'est le lien que donne
+    la page du coach. On attend le livre d'ouvertures et les réglages, sans quoi
+    le rapport serait rédigé sans nom d'ouverture et dans la langue par défaut.
+  */
+  const reglagesLus = usePreferences((state) => state.hydrated)
+  const enregistreeOuverte = useRef(false)
+  useEffect(() => {
+    if (enregistreeOuverte.current || !book || !reglagesLus) return
+    const id = new URLSearchParams(window.location.search).get('enregistree')
+    if (!id) return
+    enregistreeOuverte.current = true
+    // Retiré de l'adresse : recharger, ou revenir à l'accueil de l'analyse, ne
+    // doit pas rouvrir la partie qu'on vient de fermer.
+    window.history.replaceState(window.history.state, '', window.location.pathname)
+    void ouvrirEnregistree(id)
+  }, [book, reglagesLus, ouvrirEnregistree])
+
   /**
    * L'analyse ne part plus toute seule.
    *
@@ -571,6 +587,8 @@ function ImportScreen({
             </label>
             <textarea
               id="pgn"
+              // Une partie s'écrit de gauche à droite, même en arabe.
+              dir="ltr"
               value={input}
               onChange={(event) => setInput(event.target.value)}
               rows={8}
@@ -585,7 +603,7 @@ function ImportScreen({
               </Button>
               {parsed && (
                 <Chip tone="success">
-                  {parsed.moves.length} demi-coups reconnus
+                  {t('analysis.halfMoves', { n: parsed.moves.length })}
                   {parsed.headers.White && parsed.headers.Black
                     ? ` · ${parsed.headers.White} – ${parsed.headers.Black}`
                     : ''}
@@ -719,7 +737,7 @@ function ImportScreen({
                     : t('analysis.phaseWriting')}
                 </span>
                 <span className="tabular-nums">
-                  {progress.done} / {progress.total}
+                  {deGaucheADroite(`${progress.done} / ${progress.total}`)}
                 </span>
               </div>
               <div className="h-1.5 overflow-hidden rounded-full bg-surface-strong">
@@ -744,8 +762,6 @@ function ImportScreen({
       <p className="mt-4 text-center text-xs text-faint max-md:hidden">
         {t('analysis.engineNote')}
       </p>
-
-      <AutresDeLaSection section="analyser" />
     </div>
   )
 }
@@ -1214,6 +1230,12 @@ export function ReviewScreen({
     // est ouverte, et sans lui elles restaient dans l'état d'avant la réponse.
   }, [move, demo, etatEnigme])
 
+  // Le même bilan dans les deux vues : dans la colonne en vue détaillée, au
+  // dernier coup en pas à pas.
+  const bilanIA = (
+    <BilanIA outcome={outcome} camp={side} issue={issue} lectureSeule={lectureSeule} />
+  )
+
   const check = useMemo(() => {
     if (!move) return { square: null, mate: false }
     const board = new Chess(move.fenAfter, { skipValidation: true })
@@ -1511,6 +1533,7 @@ export function ReviewScreen({
           enigme={etatEnigme}
           essais={essais}
           onReveler={reveler}
+          fin={bilanIA}
         />
       ) : (
         <div className="grille-analyse">
@@ -1622,6 +1645,8 @@ export function ReviewScreen({
               locale={locale}
             />
 
+            {bilanIA}
+
             {/* Verdict du coup courant */}
             {move && style && explanation && (
               <Card glow className="overflow-hidden">
@@ -1708,11 +1733,13 @@ export function ReviewScreen({
                             onClick={showBestLine}
                             className="text-[12px] font-semibold text-accent transition-colors hover:underline"
                           >
-                            {demo ? `${demo.at + 1} / ${demo.frames.length}` : '▶ Montrer'}
+                            {demo
+                              ? `${demo.at + 1} / ${demo.frames.length}`
+                              : `▶ ${t('learn.showMe')}`}
                           </button>
                         </span>
                       </div>
-                      <p className="mt-1 font-mono text-[14px]">
+                      <p dir="ltr" className="mt-1 font-mono text-[14px]">
                         {move.bestLine.map((san, index) => (
                           <span
                             key={index}

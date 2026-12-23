@@ -12,6 +12,7 @@
  */
 
 import { Chess } from 'chess.js'
+import type { Locale } from './phrases.ts'
 import type { OpeningEntry } from './types.ts'
 
 /** Format compact produit par `scripts/build-openings.mjs`. */
@@ -57,7 +58,7 @@ export class OpeningBook {
   }
 
   /** Ouverture correspondant à une position déjà connue, par son EPD. */
-  byEpdKey(epd: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch | null {
+  byEpdKey(epd: string, locale: Locale = 'fr'): OpeningMatch | null {
     const match = this.byEpd.get(epd)
     if (!match) return null
     return { ...match, label: locale === 'fr' ? match.nameFr : match.name }
@@ -72,7 +73,7 @@ export class OpeningBook {
   }
 
   /** Ouverture correspondant exactement à une position, ou `null`. */
-  lookup(fen: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch | null {
+  lookup(fen: string, locale: Locale = 'fr'): OpeningMatch | null {
     const match = this.byEpd.get(toEpd(fen))
     if (!match) return null
     return { ...match, label: locale === 'fr' ? match.nameFr : match.name }
@@ -87,10 +88,7 @@ export class OpeningBook {
    * @param sanMoves coups de la partie en notation algébrique
    * @returns l'ouverture la plus précise atteinte, et à quel demi-coup
    */
-  identify(
-    sanMoves: string[],
-    locale: 'fr' | 'en' = 'fr',
-  ): (OpeningMatch & { atPly: number }) | null {
+  identify(sanMoves: string[], locale: Locale = 'fr'): (OpeningMatch & { atPly: number }) | null {
     const board = new Chess()
     let best: (OpeningMatch & { atPly: number }) | null = null
 
@@ -124,10 +122,7 @@ export class OpeningBook {
    * On s'arrête à la profondeur du livre : au-delà, aucun coup ne peut plus
    * rien trouver, et essayer les trente coups légaux ne coûterait que du temps.
    */
-  continuations(
-    fen: string,
-    locale: 'fr' | 'en' = 'fr',
-  ): Array<{ san: string; match: OpeningMatch }> {
+  continuations(fen: string, locale: Locale = 'fr'): Array<{ san: string; match: OpeningMatch }> {
     const board = new Chess(fen, { skipValidation: true })
 
     // Nombre de demi-coups déjà joués, déduit du numéro de coup et du trait.
@@ -177,7 +172,7 @@ export class OpeningBook {
   }
 
   /** Recherche par nom, pour la barre de recherche de l'explorateur. */
-  search(query: string, limit = 20, locale: 'fr' | 'en' = 'fr'): OpeningMatch[] {
+  search(query: string, limit = 20, locale: Locale = 'fr'): OpeningMatch[] {
     const needle = normalise(query)
     if (needle.length < 2) return []
     const results: Array<{ match: OpeningMatch; score: number }> = []
@@ -208,7 +203,7 @@ export class OpeningBook {
   }
 
   /** Toutes les ouvertures d'un volume ECO (A à E). */
-  byVolume(volume: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch[] {
+  byVolume(volume: string, locale: Locale = 'fr'): OpeningMatch[] {
     const prefix = volume.toUpperCase()
     return [...this.byEpd.values()]
       .filter((m) => m.eco.startsWith(prefix))
@@ -220,7 +215,7 @@ export class OpeningBook {
    * Familles d'ouvertures : le premier segment du nom, avec le nombre de
    * variantes recensées. C'est l'arborescence de la page « Ouvertures ».
    */
-  families(locale: 'fr' | 'en' = 'fr'): Array<{ name: string; count: number; eco: string }> {
+  families(locale: Locale = 'fr'): Array<{ name: string; count: number; eco: string }> {
     const map = new Map<string, { count: number; eco: string }>()
     for (const match of this.byEpd.values()) {
       const label = locale === 'fr' ? match.nameFr : match.name
@@ -251,52 +246,41 @@ function normalise(value: string): string {
 /**
  * Les cinq volumes de l'*Encyclopédie des ouvertures d'échecs*, la
  * classification de référence publiée par Chess Informant depuis 1974.
+ *
+ * Nom et description sont des clés de dictionnaire. Ils étaient écrits ici en
+ * deux langues, et les trois écrans qui les affichent lisaient la française,
+ * quelle que soit la langue choisie.
  */
 export const ECO_VOLUMES = [
   {
     id: 'A',
     range: 'A00–A99',
-    name: { fr: 'Ouvertures de flanc', en: 'Flank openings' },
-    description: {
-      fr: "Tout ce qui ne commence ni par 1.e4 ni par 1.d4 d5 : l'anglaise, la Réti, la hollandaise, le Benoni.",
-      en: 'Everything that is neither 1.e4 nor 1.d4 d5: English, Réti, Dutch, Benoni.',
-    },
+    name: 'openings.volumes.A.nom',
+    description: 'openings.volumes.A.texte',
   },
   {
     id: 'B',
     range: 'B00–B99',
-    name: { fr: 'Semi-ouvertes', en: 'Semi-open games' },
-    description: {
-      fr: "1.e4 suivi d'autre chose que 1…e5 : la sicilienne, la Caro-Kann, la Pirc, la scandinave.",
-      en: '1.e4 followed by anything but 1…e5: Sicilian, Caro-Kann, Pirc, Scandinavian.',
-    },
+    name: 'openings.volumes.B.nom',
+    description: 'openings.volumes.B.texte',
   },
   {
     id: 'C',
     range: 'C00–C99',
-    name: { fr: 'Ouvertes & française', en: 'Open games & French' },
-    description: {
-      fr: "1.e4 e5 — l'espagnole, l'italienne, le gambit du roi — ainsi que la défense française.",
-      en: '1.e4 e5 — Ruy Lopez, Italian, King’s Gambit — plus the French Defence.',
-    },
+    name: 'openings.volumes.C.nom',
+    description: 'openings.volumes.C.texte',
   },
   {
     id: 'D',
     range: 'D00–D99',
-    name: { fr: 'Fermées & indiennes de dame', en: 'Closed games & Grünfeld' },
-    description: {
-      fr: '1.d4 d5 : le gambit dame et ses innombrables ramifications, plus la Grünfeld.',
-      en: '1.d4 d5: the Queen’s Gambit and its countless branches, plus the Grünfeld.',
-    },
+    name: 'openings.volumes.D.nom',
+    description: 'openings.volumes.D.texte',
   },
   {
     id: 'E',
     range: 'E00–E99',
-    name: { fr: 'Indiennes', en: 'Indian defences' },
-    description: {
-      fr: "1.d4 Cf6 sans 2…d5 : la nimzo-indienne, l'ouest-indienne, l'est-indienne, la catalane.",
-      en: '1.d4 Nf6 without 2…d5: Nimzo-Indian, Queen’s Indian, King’s Indian, Catalan.',
-    },
+    name: 'openings.volumes.E.nom',
+    description: 'openings.volumes.E.texte',
   },
 ] as const
 

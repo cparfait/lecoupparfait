@@ -47,7 +47,7 @@ import {
   Users,
 } from 'lucide-react'
 import clsx from 'clsx'
-import { SPEED_LABELS, TIME_CONTROLS } from '@coupparfait/core'
+import { TIME_CONTROLS } from '@coupparfait/core'
 import { IconeCadence } from '@/components/ui/IconeCadence.tsx'
 import {
   Button,
@@ -58,8 +58,8 @@ import {
   Spinner,
   TitreDePage,
 } from '@/components/ui/index.tsx'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
-import { usePreferences } from '@/lib/store/preferences.ts'
+import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { toast } from '@/components/ui/Toast.tsx'
 import { generateGameSlug, retenirSouhaitDeCouleur } from '@/lib/game/useLiveGame.ts'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
@@ -84,9 +84,6 @@ interface DefiEnvoye {
 export default function CreateFriendGamePage() {
   const router = useRouter()
   const t = useT()
-  /* Les noms de catégorie — « blitz », « rapide » — sont écrits dans le cœur,
-     qui ne les produit qu'en français et en anglais. Voir `localeDuContenu`. */
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
   const [timeControlId, setTimeControlId] = useState('600+5')
   /**
    * Délai par coup, en jours, quand on joue par correspondance.
@@ -391,9 +388,9 @@ export default function CreateFriendGamePage() {
                       jour à la fin de la partie. */}
                   <span className="block text-[12px] font-normal leading-tight text-faint">
                     <IconeCadence categorie={tc.category} className="-mt-px me-1 inline" />
-                    {SPEED_LABELS[tc.category][contenu]}
+                    {t(`common.${tc.category}`)}
                   </span>
-                  <span className="mt-0.5 block text-sm">{tc.label}</span>
+                  <span className="mt-0.5 block text-sm">{deGaucheADroite(tc.label)}</span>
                 </button>
               ))}
             </div>
@@ -804,7 +801,7 @@ function PartiePrete({
               categorie={TIME_CONTROLS.find((tc) => tc.id === timeControlId)?.category ?? 'rapid'}
               className="-mt-px me-1 inline"
             />
-            {TIME_CONTROLS.find((tc) => tc.id === timeControlId)?.label}
+            {deGaucheADroite(TIME_CONTROLS.find((tc) => tc.id === timeControlId)?.label ?? '')}
           </Chip>
           <Chip tone={rated ? 'accent' : 'neutral'}>
             {rated ? t('friendGame.rated') : t('friendGame.casual')}

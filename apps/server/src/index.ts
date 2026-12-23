@@ -54,13 +54,14 @@ import {
   normaliserCadence,
   parseTimeControl,
   speedCategory,
+  validatePosition,
   type TimeControl,
 } from '@coupparfait/core'
 import { FileSaturee, getPool, disposePool } from './engine/pool.ts'
 import { analyseGamePositions, analysePosition } from './engine/analysis.ts'
-import { adversaireVraisemblable, NOEUDS_PAR_POSITION } from './engine/verification.ts'
+import { coupDuBot, disposeBots } from './engine/bot.ts'
 import { isTablebaseEnabled } from './engine/tablebase.ts'
-import { isPiperAvailable, listPiperVoices, synthesise } from './tts/piper.ts'
+import { isPiperAvailable, listPiperVoices, synthesise, voixPour } from './tts/piper.ts'
 import { GameRoom, empreinte } from './realtime/gameRoom.ts'
 import { persistFinishedGame } from './persistence.ts'
 import { pruneSessions } from '@coupparfait/db/auth'
@@ -69,6 +70,7 @@ import { enregistrerSignalement, oublierSignalements } from '@coupparfait/db/sig
 import { verifySessionToken } from './auth.ts'
 import { adresseDe, creerLimiteur, creerSeau } from './limites.ts'
 import { rappelDuDefi, rappelsPossibles } from './rappels.ts'
+import { tourDuCoach } from './coach.ts'
 import { classementAccorde, creerRegistre } from './salons.ts'
 import { creerFile, type Candidat } from './appariement.ts'
 import { randomInt } from 'node:crypto'
@@ -104,7 +106,7 @@ const rythmes = {
   '/analyse': creerLimiteur(60_000, 30),
   '/analyse/partie': creerLimiteur(60_000, 3),
   // Compté par compte et non par adresse : voir la route.
-  '/partie/verifier': creerLimiteur(60_000, 3),
+  '/bot/coup': creerLimiteur(60_000, 90),
   '/voix': creerLimiteur(60_000, 60),
   '/maia': creerLimiteur(60_000, 60),
   // Les routes des salons ne coûtent presque rien, mais elles parcourent tous
@@ -584,50 +586,24 @@ const httpServer = createServer(async (request, response) => {
       return
     }
 
-    // ── Les coups de l'ordinateur sont-ils les siens ? ─────────────────────
+    // ── L'ordinateur, dans une partie classée ──────────────────────────────
     //
-    // Appelée par l'application Next avant de classer une partie, jamais par
-    // le navigateur. Le jeton est exigé et le rythme se compte **par compte** :
-    // par adresse, il suffirait d'épuiser le quota à la main pour que la
-    // vérification suivante soit refusée, et un collège derrière une seule
-    // adresse le ferait sans le vouloir.
-    if (url.pathname === '/partie/verifier' && request.method === 'POST') {
-      const body = await readJson<{
-        moves?: string[]
-        botColor?: string
-        level?: number
-        token?: string
-      }>(request)
+    // Appelée par l'application Next, qui tient la partie en base et vérifie
+    // les coups du joueur ; ici on ne fait que répondre à une position. Le
+    // rythme et la file se comptent **par compte** : une classe derrière une
+    // seule adresse jouerait sinon sur un seul quota.
+    if (url.pathname === '/bot/coup' && request.method === 'POST') {
+      const body = await readJson<{ fen?: string; level?: number; token?: string }>(request)
       const identity = await verifySessionToken(body.token)
       if (!identity) return json(response, 401, { error: 'Connexion requise.' })
-      if (trop('/partie/verifier', identity.userId, response)) return
-
-      if (
-        !Array.isArray(body.moves) ||
-        body.moves.length === 0 ||
-        body.moves.length > 400 ||
-        typeof body.level !== 'number'
-      ) {
-        return json(response, 400, { error: 'Partie illisible.' })
+      if (trop('/bot/coup', identity.userId, response)) return
+      const fen = String(body.fen ?? '')
+      if (!validatePosition(fen).ok || typeof body.level !== 'number') {
+        return json(response, 400, { error: 'Position illisible.' })
       }
-      if (!pool.usable) return json(response, 503, { error: ENGINE_UNAVAILABLE })
-
-      const vraisemblable = await adversaireVraisemblable(
-        {
-          moves: body.moves.map(String),
-          botColor: body.botColor === 'b' ? 'b' : 'w',
-          level: body.level,
-        },
-        {
-          // Directement à la réserve : ces évaluations rapides n'ont rien à
-          // faire dans le cache, où l'analyse les prendrait pour les siennes.
-          evaluer: async (fen) =>
-            (await pool.analyse({ fen, nodes: NOEUDS_PAR_POSITION }, 'interactive')).lines[0]
-              ?.score ?? null,
-          maia: maiaAvailable() ? (fen, elo) => maiaMove(fen, nearestRating(elo)) : undefined,
-        },
-      )
-      return json(response, 200, { vraisemblable })
+      const uci = await coupDuBot(fen, body.level, identity.userId)
+      if (!uci) return json(response, 503, { error: 'Le moteur n’a pas répondu.' })
+      return json(response, 200, { uci })
     }
 
     // ── Voix neuronale ─────────────────────────────────────────────────────
@@ -656,12 +632,16 @@ const httpServer = createServer(async (request, response) => {
       const body = await readJson<{
         text?: string
         voice?: string
-        language?: 'fr' | 'en'
+        language?: string
         rate?: number
       }>(request)
 
       if (!body.text?.trim()) {
         return json(response, 400, { error: 'Le champ « text » est requis.' })
+      }
+      // Pas une panne : le navigateur lira cette langue avec sa propre voix.
+      if (!(await voixPour(body))) {
+        return json(response, 404, { error: 'Aucune voix neuronale pour cette langue.' })
       }
 
       const wav = await synthesise({
@@ -694,7 +674,7 @@ const httpServer = createServer(async (request, response) => {
     // réessayer. Voir `FileSaturee`.
     if (error instanceof FileSaturee) {
       response.setHeader('Retry-After', '5')
-      return json(response, 429, { error: error.message, saturee: true })
+      return json(response, 429, { error: error.message })
     }
     console.error('[http]', error)
     return json(response, 500, {
@@ -1259,6 +1239,9 @@ async function reprendreLesSalons(): Promise<void> {
  */
 let arretEnCours = false
 
+/** Interrompt l'analyse du coach : elle reprendra au démarrage suivant. */
+const arretDuCoach = new AbortController()
+
 async function shutdown(signal: string): Promise<void> {
   // Un garde-fou, pas une précaution de style : `uncaughtException` peut
   // survenir *pendant* l'arrêt, et deux `shutdown` concurrents libéreraient
@@ -1279,6 +1262,7 @@ async function shutdown(signal: string): Promise<void> {
   }
 
   disposeMaia()
+  arretDuCoach.abort()
 
   // Cinq secondes au plus. Au-delà, ce qui traîne traînera sans nous.
   await Promise.race([
@@ -1300,7 +1284,7 @@ async function shutdown(signal: string): Promise<void> {
     ])
   }
 
-  await disposePool()
+  await Promise.all([disposePool(), disposeBots()])
   console.log(`  arrêté en ${Date.now() - debut} ms`)
   process.exit(0)
 }
@@ -1542,3 +1526,37 @@ if (rappelsPossibles()) {
   }, RAPPEL_TICK_MS)
   rappelTimer.unref?.()
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  Le coach
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Vingt secondes entre deux tours, quand il n'y a rien à faire.
+ *
+ * C'est l'attente de quelqu'un qui vient d'activer le suivi et regarde
+ * l'écran. Un tour sans compte dû ne coûte qu'une lecture d'index.
+ */
+const COACH_TICK_MS = 20_000
+
+const pannesCoach = signaleurDePanne('coach', 'les parties suivies attendront.')
+
+/** Un tour dure des minutes : le suivant ne part que quand il a fini. */
+let coachAuTravail = false
+
+async function laisserLeCoachTravailler(): Promise<void> {
+  if (BASE_ABSENTE || coachAuTravail || arretEnCours || !pool.usable) return
+  coachAuTravail = true
+  try {
+    const faites = await tourDuCoach(arretDuCoach.signal)
+    pannesCoach.reussite()
+    if (faites) console.log(`[coach] ${faites} partie(s) analysée(s).`)
+  } catch (error) {
+    pannesCoach.echec(error)
+  } finally {
+    coachAuTravail = false
+  }
+}
+
+const coachTimer = setInterval(() => void laisserLeCoachTravailler(), COACH_TICK_MS)
+coachTimer.unref?.()

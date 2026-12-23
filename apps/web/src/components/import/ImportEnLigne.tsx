@@ -13,10 +13,10 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Download, ExternalLink } from 'lucide-react'
+import { Download, ExternalLink, Radar } from 'lucide-react'
 import type { Color } from 'chess.js'
 import clsx from 'clsx'
-import { Button, SegmentedControl, Spinner } from '@/components/ui/index.tsx'
+import { Button, ButtonLink, SegmentedControl, Spinner } from '@/components/ui/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import {
   chargerParties,
@@ -181,6 +181,14 @@ export function ImportEnLigne({
             ))}
           </ul>
           <p className="text-[12px] text-faint">{t('misc.notSaved')}</p>
+          <ButtonLink
+            href="/progresser/coach"
+            size="sm"
+            variant="ghost"
+            icon={<Radar size={14} aria-hidden />}
+          >
+            {t('coach.followThis')}
+          </ButtonLink>
         </>
       )}
     </div>

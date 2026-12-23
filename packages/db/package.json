@@ -12,6 +12,7 @@
     "./schema": "./src/schema.ts",
     "./auth": "./src/auth.ts",
     "./friends": "./src/friends.ts",
+    "./duels": "./src/duels.ts",
     "./studies": "./src/studies.ts",
     "./correspondence": "./src/correspondence.ts",
     "./tournaments": "./src/tournaments.ts",
@@ -21,7 +22,10 @@
     "./menage": "./src/menage.ts",
     "./suppression": "./src/suppression.ts",
     "./google": "./src/google.ts",
-    "./signalements": "./src/signalements.ts"
+    "./signalements": "./src/signalements.ts",
+    "./revision": "./src/revision.ts",
+    "./analyses": "./src/analyses.ts",
+    "./coach": "./src/coach.ts"
   },
   "scripts": {
     "db:generate": "drizzle-kit generate",
@@ -33,10 +37,10 @@
   "dependencies": {
     "@coupparfait/core": "*",
     "drizzle-orm": "0.45.4",
-    "postgres": "3.4.9"
+    "postgres": "3.4.11"
   },
   "devDependencies": {
-    "@types/node": "22.20.8",
+    "@types/node": "24.19.5",
     "drizzle-kit": "0.31.11",
     "typescript": "5.9.3"
   }

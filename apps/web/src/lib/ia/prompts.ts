@@ -36,7 +36,7 @@
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
 import { langue } from '@/lib/i18n/langues.ts'
 import type { Locale } from '@/lib/i18n/dictionary.ts'
-import { localeDuContenu } from '@/lib/i18n/dictionary.ts'
+import { localeBilingue } from '@/lib/i18n/dictionary.ts'
 
 /** Consigne système, et la langue dans laquelle il faut répondre. */
 export function systemPrompt(locale: Locale, t: Traducteur): string {
@@ -45,7 +45,7 @@ export function systemPrompt(locale: Locale, t: Traducteur): string {
   // La consigne existe en français et en anglais ; au-delà, elle est servie en
   // anglais par la chaîne de repli. C'est donc à ces deux langues-là qu'on
   // compare, et non à la langue choisie.
-  if (locale === localeDuContenu(locale)) return corps
+  if (locale === localeBilingue(locale)) return corps
 
   return `${corps}\n\n${t('prompt.answerIn', { langue: langue(locale).nom })}`
 }

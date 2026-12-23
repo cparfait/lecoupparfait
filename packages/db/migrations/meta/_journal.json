@@ -148,6 +148,27 @@
       "when": 1792083780741,
       "tag": "0020_appareil_joueur",
       "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1797961943813,
+      "tag": "0021_rated_moves",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1797968598129,
+      "tag": "0022_duels_de_puzzles",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1797969144644,
+      "tag": "0023_coach_suit_comptes",
+      "breakpoints": true
     }
   ]
 }

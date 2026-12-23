@@ -8,6 +8,7 @@
  * divergeraient.
  */
 
+import { CASES } from '@/lib/colonne/cases.ts'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
 
 /*
@@ -22,7 +23,7 @@ import type { TranslationKey } from '@/lib/i18n/index.tsx'
   d'anciennes journées en portent la trace dans le stockage local : `avancerQuete`
   ignore proprement un identifiant sans quête, et rien n'est à nettoyer.
 */
-export type QueteId = 'defi' | 'partie' | 'victoire' | 'puzzles' | 'analyse'
+export type QueteId = 'colonne' | 'defi' | 'partie' | 'victoire' | 'puzzles' | 'analyse'
 
 export interface Quete {
   id: QueteId
@@ -60,12 +61,21 @@ export interface Quete {
 /**
  * Les quêtes du jour.
  *
- * Quatre, pas douze : une liste qu'on peut finir est une liste qu'on commence.
- * Elles couvrent les deux usages qui ne coûtent rien à personne — jouer et
+ * Cinq, pas douze : une liste qu'on peut finir est une liste qu'on commence.
+ * La colonne du jour d'abord — c'est la séance que l'application compose —, puis
+ * les deux usages qui ne coûtent rien à personne — jouer et
  * résoudre — pour que « faire ses quêtes » revienne à travailler les deux
  * plutôt qu'à répéter la plus facile.
  */
 export const QUETES: Quete[] = [
+  {
+    id: 'colonne',
+    label: 'quests.column',
+    xp: 30,
+    objectif: CASES,
+    lien: '/colonne',
+    action: 'colonne.continuer',
+  },
   {
     id: 'defi',
     label: 'quests.daily',

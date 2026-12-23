@@ -25,7 +25,6 @@
 import { useState } from 'react'
 import { BookOpen, ListChecks, Play, Volume2 } from 'lucide-react'
 import clsx from 'clsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { ButtonLink, Card, Chip, SegmentedControl, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { BoutonEcouter } from '@/components/ui/BoutonEcouter.tsx'
@@ -94,6 +93,11 @@ export default function PrincipesPage() {
                   comment: t(entree.comment),
                 }),
               ).join(' ')}`}
+              cles={[
+                'principles.beforeEveryMove',
+                'principles.spokenMemo',
+                ...MEMO_AVANT_COUP.flatMap((entree) => [entree.question, entree.comment]),
+              ]}
             />
           }
         />
@@ -185,6 +189,12 @@ export default function PrincipesPage() {
                     pourquoi: t(principe.pourquoi),
                     sauf: t(principe.sauf),
                   })}
+                  cles={[
+                    'principles.spokenPrinciple',
+                    principe.regle,
+                    principe.pourquoi,
+                    principe.sauf,
+                  ]}
                   className="-mr-1 -mt-1"
                 />
               </div>
@@ -245,8 +255,6 @@ export default function PrincipesPage() {
         <Volume2 size={12} aria-hidden />
         {t('principles.readAloud')}
       </p>
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

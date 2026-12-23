@@ -147,8 +147,12 @@ export function Celebration({
                   className="shrink-0 text-[var(--accent-text)]"
                 />
                 <span className="min-w-0">
-                  <span className="block truncate text-sm font-semibold">{badge.nom}</span>
-                  <span className="block truncate text-[12px] text-faint">{badge.condition}</span>
+                  <span className="block truncate text-sm font-semibold">
+                    {tCoeur(t, badge.nom)}
+                  </span>
+                  <span className="block truncate text-[12px] text-faint">
+                    {tCoeur(t, badge.condition)}
+                  </span>
                 </span>
               </div>
             ))}

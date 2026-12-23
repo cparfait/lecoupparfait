@@ -19,33 +19,22 @@ import type { KeyboardEvent } from 'react'
 import Link from 'next/link'
 import { Check } from 'lucide-react'
 import clsx from 'clsx'
-import { BOT_LEVELS, BOT_PERSONALITIES, botLevel, niveauxDe } from '@coupparfait/core'
+import { BOT_LEVELS, BOT_PERSONALITIES, botLevel } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { Defilement } from '@/components/ui/Defilement.tsx'
 import { palierPour } from '@/lib/apprendre/palier.ts'
-import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
-import { langue, useI18n, useT } from '@/lib/i18n/index.tsx'
+import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 /** La carte de l'adversaire retenu : portrait, nom, force, et sa phrase. */
 export function AdversaireChoisi({ level }: { level: number }) {
   const t = useT()
-  const bcp47 = langue(useI18n().locale).bcp47
   const bot = botLevel(level)
   const personnalite = BOT_PERSONALITIES[bot.personality]
 
   return (
-    /* Toute la carte prend la teinte de la sculpture : changer d'adversaire se
-       voit avant de se lire. */
-    <div
-      className="flex items-center gap-4 rounded-[var(--radius)] p-4 transition-colors duration-300"
-      style={cadreDuPortrait(TEINTES_ADVERSAIRES[personnalite.id])}
-    >
-      <PortraitAdversaire
-        personality={personnalite}
-        size={118}
-        className="drop-shadow-[0_10px_14px_rgb(0_0_0/.3)]"
-      />
+    <div className="flex items-center gap-4">
+      <PortraitAdversaire personality={personnalite} size={72} />
       {/* La phrase réserve ses lignes : sa longueur varie d'un adversaire à
           l'autre, et l'échelle juste en dessous ne doit pas sauter d'un cran
           à chaque choix — le pouce perdrait sa cible. */}
@@ -54,8 +43,11 @@ export function AdversaireChoisi({ level }: { level: number }) {
           {tCoeur(t, personnalite.name)}
         </h3>
         <span className="text-[13px] font-semibold text-[var(--accent-text)]">
+          {/* L'Elo sans séparateur de milliers, comme partout ailleurs. Mis en forme
+              par `Intl`, il différait entre le serveur et un navigateur qui ne
+              connaît pas l'arménien ou l'islandais, et la page se redessinait. */}
           {t('computer.opponentStrength', {
-            elo: bot.elo.toLocaleString(bcp47),
+            elo: bot.elo,
             n: bot.level,
             total: BOT_LEVELS.length,
           })}
@@ -79,7 +71,6 @@ export function EchelleDesAdversaires({
   battus?: readonly number[]
 }) {
   const t = useT()
-  const bcp47 = langue(useI18n().locale).bcp47
   const rangee = useRef<HTMLDivElement>(null)
   const cartes = useRef<Map<number, HTMLButtonElement>>(new Map())
   const monte = useRef(false)
@@ -169,18 +160,6 @@ export function EchelleDesAdversaires({
             const choisi = echelon.level === level
             const battu = battus.includes(echelon.level)
             const personnalite = BOT_PERSONALITIES[echelon.personality]
-            /*
-              Le fond dit à qui appartient la carte, et combien elle pèse dans
-              sa bande. Chaque personnage tient des niveaux d'affilée ; sa
-              teinte — celle de la matière de sa sculpture — colore ses cartes,
-              plus soutenue à mesure qu'on monte dans la bande. Les groupes se
-              lisent d'un coup d'œil, et la marche d'un échelon au suivant
-              aussi.
-            */
-            const teinte = TEINTES_ADVERSAIRES[echelon.personality]
-            const bande = niveauxDe(echelon.personality)
-            const rang = bande.findIndex((niveau) => niveau.level === echelon.level)
-            const force = 12 + Math.round((16 * rang) / Math.max(1, bande.length - 1))
             return (
               <button
                 key={echelon.level}
@@ -206,14 +185,10 @@ export function EchelleDesAdversaires({
                   // colonnes, la forme des boutons de cadence voisins.
                   'relative flex min-h-11 w-[8.75rem] shrink-0 snap-start items-center gap-2 rounded-[var(--radius-sm)] border px-2 py-1.5 text-start transition-colors',
                   'lg:w-auto lg:snap-none',
-                  choisi ? 'border-accent ring-1 ring-accent' : 'hover:brightness-[1.03]',
+                  choisi
+                    ? 'border-accent bg-surface-strong ring-1 ring-accent'
+                    : 'border-line hover:bg-surface-hover',
                 )}
-                style={{
-                  background: `linear-gradient(135deg, color-mix(in oklab, ${teinte} ${force + 6}%, var(--surface)), color-mix(in oklab, ${teinte} ${Math.max(4, force - 6)}%, var(--surface)))`,
-                  ...(choisi
-                    ? {}
-                    : { borderColor: `color-mix(in oklab, ${teinte} 38%, var(--border))` }),
-                }}
               >
                 <PortraitAdversaire personality={personnalite} size={30} />
                 <span className="flex min-w-0 flex-col gap-0.5">
@@ -223,7 +198,7 @@ export function EchelleDesAdversaires({
                   <span className="truncate text-[11px] leading-tight tabular-nums text-faint">
                     {t('computer.ladderNameElo', {
                       nom: tCoeur(t, personnalite.name),
-                      elo: echelon.elo.toLocaleString(bcp47),
+                      elo: echelon.elo,
                     })}
                   </span>
                 </span>

@@ -12,12 +12,22 @@
  *  - le catalogue de voix arrive **de façon asynchrone** sur certains
  *    navigateurs ; il faut donc écouter `voiceschanged` ;
  *  - la notation d'échecs se prononce très mal telle quelle. On la transforme
- *    en amont (« Cf3 » → « cavalier f 3 »), ce que fait `@coupparfait/core`.
+ *    en amont (« Cf3 » → « cavalier f 3 »), ce que fait `parole.ts` dans
+ *    `@coupparfait/core`.
  */
 
-import { sanToSpeech } from '@coupparfait/core'
-import { localeDuContenu } from './i18n/dictionary.ts'
-import { langue } from './i18n/langues.ts'
+import {
+  estParlee,
+  phraseDEssai,
+  sanToSpeech,
+  textePourLaVoix,
+  type LangueParlee,
+} from '@coupparfait/core'
+import { dictionnairesCharges } from './i18n/chargement.ts'
+import { langueDuCoach } from '@coupparfait/core/phrases'
+import { localeDuContenu, type Locale } from './i18n/dictionary.ts'
+import { LANGUES } from './i18n/langues.ts'
+import { langueDeLaCle } from './i18n/resoudre.ts'
 import { getPreferences } from './store/preferences.ts'
 
 export interface VoiceOption {
@@ -83,18 +93,41 @@ export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
 }
 
 /**
+ * Voix du navigateur qui parlent une langue.
+ *
+ * Deux langues ne se contentent pas des deux premières lettres : une voix
+ * `zh-HK` lit le chinois en cantonais, et `pt-PT` n'a pas l'accent du
+ * portugais du site. On y préfère la région, et on ne s'en écarte que faute de
+ * mieux. Le norvégien, lui, s'annonce `nb` ou `no` selon les systèmes.
+ */
+function voixDeLaLangue(voices: SpeechSynthesisVoice[], locale: Locale): SpeechSynthesisVoice[] {
+  // Android écrit `pt_BR` là où les autres écrivent `pt-BR`.
+  const etiquette = (voice: SpeechSynthesisVoice) => voice.lang.toLowerCase().replace('_', '-')
+  const prefixes = locale === 'nb' ? ['nb', 'no'] : [locale]
+  const toutes = voices.filter((voice) => prefixes.includes(etiquette(voice).split('-')[0]!))
+  if (locale !== 'zh' && locale !== 'pt') return toutes
+
+  const region = etiquetteBcp47(locale)?.toLowerCase()
+  const deLaRegion = toutes.filter((voice) => etiquette(voice) === region)
+  return deLaRegion.length > 0 ? deLaRegion : toutes
+}
+
+/** `pt` → `pt-BR`. Pas `langue()`, qui rend le français pour un code inconnu. */
+function etiquetteBcp47(locale: Locale): string | undefined {
+  return LANGUES.find((entree) => entree.code === locale)?.bcp47
+}
+
+/**
  * Voix disponibles pour une langue, les meilleures d'abord.
  *
  * On privilégie les voix **locales** : elles répondent instantanément et ne
  * partent pas sur un serveur distant. Les voix « premium » installées sur le
  * système sonnent nettement mieux et remontent en tête.
  */
-export async function listVoices(locale: 'fr' | 'en'): Promise<VoiceOption[]> {
+export async function listVoices(locale: Locale): Promise<VoiceOption[]> {
   const voices = await loadVoices()
-  const prefix = locale === 'fr' ? 'fr' : 'en'
 
-  return voices
-    .filter((voice) => voice.lang.toLowerCase().startsWith(prefix))
+  return voixDeLaLangue(voices, locale)
     .sort((a, b) => {
       // Local avant distant, puis les voix de qualité supérieure, puis A→Z.
       if (a.localService !== b.localService) return a.localService ? -1 : 1
@@ -111,20 +144,17 @@ export async function listVoices(locale: 'fr' | 'en'): Promise<VoiceOption[]> {
     }))
 }
 
-function pickVoice(locale: 'fr' | 'en', preferred: string | null): SpeechSynthesisVoice | null {
+function pickVoice(locale: Locale, preferred: string | null): SpeechSynthesisVoice | null {
   if (cachedVoices.length === 0) cachedVoices = synth()?.getVoices() ?? []
   if (cachedVoices.length === 0) return null
 
-  if (preferred) {
-    const exact = cachedVoices.find((voice) => voice.name === preferred)
-    if (exact) return exact
-  }
-
-  const prefix = locale === 'fr' ? 'fr' : 'en'
-  const candidates = cachedVoices.filter((voice) => voice.lang.toLowerCase().startsWith(prefix))
+  const candidates = voixDeLaLangue(cachedVoices, locale)
   if (candidates.length === 0) return null
 
+  // La voix choisie ne vaut que pour sa langue : l'écran mêle l'interface et
+  // des textes du coach qui peuvent être restés en anglais.
   return (
+    candidates.find((voice) => voice.name === preferred) ??
     candidates.find(
       (voice) => voice.localService && /premium|enhanced|neural|natural/i.test(voice.name),
     ) ??
@@ -150,6 +180,15 @@ export interface SpeakOptions {
    * sans rien dire de la raison.
    */
   force?: boolean
+  /**
+   * La langue **du texte**, qui choisit la voix et les mots qu'on y glisse.
+   *
+   * Par défaut, celle du contenu : le cœur écrit ses explications en français
+   * ou en anglais, quelle que soit l'interface. Tout texte venu de `t()` doit
+   * la préciser, avec `langueDuTexte(cle)` — sans quoi une phrase espagnole
+   * est lue avec l'accent anglais.
+   */
+  langue?: Locale
   /** Débit et hauteur, sinon ceux des préférences. */
   rate?: number
   pitch?: number
@@ -266,22 +305,23 @@ function utterSystem(text: string, options: SpeakOptions): void {
   const prefs = getPreferences()
   if (!speech || (!prefs.voiceEnabled && !options.force)) return
 
-  const utterance = new SpeechSynthesisUtterance(cleanForSpeech(text))
+  const langue = options.langue ?? langueDuCoach(localeDuContenu(prefs.locale))
+  const utterance = new SpeechSynthesisUtterance(textePourLaVoix(text, langue))
   /*
-    L'étiquette de langue de la voix.
+    L'étiquette de langue de la voix : celle du texte, pas de l'interface.
 
-    Elle vient du registre des langues et non d'un ternaire : la synthèse du
-    navigateur choisit sa voix là-dessus, et servir « en-GB » à quelqu'un qui a
-    mis l'interface en polonais lui donnerait un accent anglais sur des noms de
-    cases. Les langues sans voix installée retombent d'elles-mêmes sur la voix
-    par défaut du système — c'est le comportement de l'API, et il est bon.
+    Elle vient du registre des langues : la synthèse du navigateur choisit sa
+    voix là-dessus. C'était la langue de l'interface, et une explication restée
+    en anglais partait étiquetée « pl-PL » chez qui lisait le site en polonais.
+    Les langues sans voix installée retombent d'elles-mêmes sur la voix par
+    défaut du système — c'est le comportement de l'API, et il est bon.
   */
-  utterance.lang = langue(prefs.locale).bcp47
+  utterance.lang = etiquetteBcp47(langue) ?? langue
   utterance.rate = options.rate ?? prefs.voiceRate
   utterance.pitch = options.pitch ?? prefs.voicePitch
   utterance.volume = 1
 
-  const voice = pickVoice(localeDuContenu(prefs.locale), prefs.voiceName)
+  const voice = pickVoice(langue, prefs.voiceName)
   if (voice) utterance.voice = voice
 
   const token = speechToken
@@ -324,10 +364,31 @@ function utterSystem(text: string, options: SpeakOptions): void {
   }, 350)
 }
 
-/** Annonce un coup joué : « cavalier f 3 ». */
+/**
+ * La langue dans laquelle une phrase du dictionnaire s'affiche vraiment.
+ *
+ * Une traduction est partielle : la clé qui lui manque se lit en anglais au
+ * milieu d'une page espagnole. La voix doit suivre, phrase par phrase.
+ *
+ * Avec plusieurs clés — un cadre traduit autour d'une définition qui ne l'est
+ * pas —, une seule clé restée en anglais fait tout lire en anglais : ce sont
+ * les longs textes qui se traduisent en dernier, et c'est eux qu'on écoute.
+ */
+export function langueDuTexte(...cles: string[]): Locale {
+  const { locale } = getPreferences()
+  const langues = cles.map((cle) => langueDeLaCle(locale, cle, dictionnairesCharges()))
+  return langues.find((langue) => langue !== locale) ?? locale
+}
+
+/** Annonce un coup joué : « cavalier f 3 », « caballo f 3 ». */
 export function speakMove(san: string, options: SpeakOptions = {}): void {
-  const prefs = getPreferences()
-  speak(sanToSpeech(san, localeDuContenu(prefs.locale)), options)
+  const langue = langueParlee(getPreferences().locale)
+  speak(sanToSpeech(san, langue), { ...options, langue })
+}
+
+/** Le même coup, en toutes lettres, pour un lecteur d'écran. */
+export function coupEnToutesLettres(san: string, locale: Locale): string {
+  return sanToSpeech(san, langueParlee(locale))
 }
 
 /** Enchaîne plusieurs phrases avec une respiration entre chacune. */
@@ -418,6 +479,18 @@ export function knownNeuralVoices(): NeuralVoice[] {
   return neuralVoices
 }
 
+/**
+ * La voix du serveur qui lira cette langue, ou `null` s'il n'en a pas.
+ *
+ * Le serveur applique la même règle (`voixPour`) ; la connaître ici évite un
+ * aller-retour perdu à chaque phrase dans une langue qu'il ne parle pas.
+ */
+function voixNeuronale(langue: Locale): NeuralVoice | null {
+  const { neuralVoice } = getPreferences()
+  const candidates = neuralVoices.filter((voice) => voice.language === langue)
+  return candidates.find((voice) => voice.id === neuralVoice) ?? candidates[0] ?? null
+}
+
 export function isNeuralAvailable(): boolean {
   return neuralState === 'ready'
 }
@@ -434,13 +507,14 @@ async function speakNeural(text: string, options: SpeakOptions): Promise<void> {
 
   if (neuralState !== 'ready') await loadNeuralVoices()
   if (token !== speechToken) return
-  if (neuralState !== 'ready') {
+  const langue = options.langue ?? langueDuCoach(localeDuContenu(getPreferences().locale))
+  if (neuralState !== 'ready' || !voixNeuronale(langue)) {
     utterSystem(text, options)
     return
   }
 
   try {
-    const url = await fetchClip(text)
+    const url = await fetchClip(text, langue)
     if (token !== speechToken) return
 
     stopAudio()
@@ -480,14 +554,13 @@ const clips = new Map<string, Promise<string>>()
 /** Une leçon fait une trentaine d'étapes : au-delà, on n'anticipe plus rien. */
 const CLIP_CACHE = 40
 
-function clipKey(text: string): string {
-  const prefs = getPreferences()
-  return `${prefs.neuralVoice ?? ''}|${prefs.locale}|${prefs.voiceRate}|${text}`
+function clipKey(text: string, langue: Locale): string {
+  return `${voixNeuronale(langue)?.id ?? ''}|${langue}|${getPreferences().voiceRate}|${text}`
 }
 
 /** Obtient l'extrait, depuis la réserve ou en le demandant au serveur. */
-function fetchClip(text: string): Promise<string> {
-  const key = clipKey(text)
+function fetchClip(text: string, langue: Locale): Promise<string> {
+  const key = clipKey(text, langue)
   const existing = clips.get(key)
   if (existing) return existing
 
@@ -496,9 +569,9 @@ function fetchClip(text: string): Promise<string> {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      text: cleanForSpeech(text),
-      voice: prefs.neuralVoice ?? undefined,
-      language: prefs.locale,
+      text: textePourLaVoix(text, langue),
+      voice: voixNeuronale(langue)?.id,
+      language: langue,
       rate: prefs.voiceRate,
     }),
   })
@@ -533,12 +606,12 @@ function fetchClip(text: string): Promise<string> {
  * À appeler dès qu'on sait ce qui va être dit ensuite — l'étape suivante d'une
  * leçon, typiquement. Sans effet si la voix neuronale n'est pas active.
  */
-export function prefetchSpeech(text: string): void {
+export function prefetchSpeech(text: string, langue: Locale): void {
   if (!text?.trim()) return
   const prefs = getPreferences()
   if (!prefs.voiceEnabled || prefs.voiceEngine !== 'neural') return
-  if (neuralState !== 'ready') return
-  void fetchClip(text).catch(() => undefined)
+  if (neuralState !== 'ready' || !voixNeuronale(langue)) return
+  void fetchClip(text, langue).catch(() => undefined)
 }
 
 function stopAudio(): void {
@@ -571,107 +644,9 @@ export function resumeSpeaking(): void {
   synth()?.resume()
 }
 
-/**
- * Nettoie un texte destiné à la voix.
- *
- * Les symboles d'échecs et le balisage Markdown se prononcent très mal :
- * « ?! » devient « point d'interrogation point d'exclamation », et « ** » se
- * lit « astérisque astérisque ». On les remplace ou on les supprime.
- */
-/**
- * Corrections de prononciation.
- *
- * Le vocabulaire des échecs échappe aux règles usuelles du français, et le
- * phonémiseur s'y trompe. Chaque entrée a été **vérifiée sur les phonèmes**
- * produits, pas devinée à l'oreille :
- *
- * | écrit      | avant       | après        |
- * | ---------- | ----------- | ------------ |
- * | `pat`      | `pˈa`       | `pˈat`       |
- * | `clouage`  | `klwˈaʒ`    | `klˈuˈaʒ`    |
- *
- * La colonne de droite s'écrit mal exprès : ce texte n'est jamais affiché, il
- * n'a qu'à **sonner** juste. Pour en ajouter une, faire dire le mot à Piper
- * avec `--debug` et comparer les phonèmes avant et après.
- */
-const PRONUNCIATION: Array<[RegExp, string]> = [
-  // « pat » suivait la règle du t final muet, comme « plat ».
-  [new RegExp(String.raw`\bpat\b`, 'gi'), 'patte'],
-  // Le « ou » se fondait en glissante : « klwaj » au lieu de « klou-aj ».
-  [new RegExp(String.raw`\bclouage\b`, 'gi'), 'clou-age'],
-  [new RegExp(String.raw`\bclouages\b`, 'gi'), 'clou-ages'],
-]
-
-/**
- * Un coup au milieu d'une phrase.
- *
- * Lettre de pièce — française ou anglaise — éventuelle prise, case d'arrivée,
- * et le signe d'échec. Les coups de pion simples sont laissés à la règle des
- * cases : « e4 » n'a pas besoin d'être annoncé « pion e 4 » en pleine phrase.
- */
-const SAN_IN_PROSE = new RegExp(String.raw`\b[CFTDRNBQK]x?[a-h][1-8][+#]?\b`, 'g')
-
-/** Une case isolée : « f6 » collé se lit comme un mot, « f 6 » s'épelle. */
-const SQUARE = new RegExp(String.raw`\b([a-h])([1-8])\b`, 'g')
-
-function cleanForSpeech(text: string): string {
-  // La langue du contenu : ce sont les coups cités dans la phrase qu'on
-  // convertit ici — « Cf3 » en « cavalier f 3 » — et le cœur ne sait le faire
-  // qu'en français et en anglais.
-  const locale = localeDuContenu(getPreferences().locale)
-  const steps = text
-    .replace(/\*\*/g, '')
-    .replace(/[«»"]/g, '')
-    .replace(/\bO-O-O\b/g, 'grand roque')
-    .replace(/\bO-O\b/g, 'petit roque')
-    // Les annotations doublées n'existent pas en français courant : on peut
-    // les traduire sans risque.
-    .replace(/\?!/g, ', imprécision,')
-    .replace(/!!/g, ', coup brillant,')
-    .replace(/\?\?/g, ', grosse erreur,')
-    // Les simples, en revanche, se confondent avec la ponctuation. Le français
-    // met une espace avant « ? » et « ! », si bien que « qu'est-ce qu'il
-    // attaque ? » était lu « qu'est-ce qu'il attaque, erreur » et « Bravo ! »
-    // devenait « Bravo, très bon coup ». On n'annote donc que ce qui suit
-    // immédiatement un coup, sans espace : « Cf3? », « e4! ».
-    .replace(/([a-h][1-8])\?(?!\?)/g, '$1, erreur,')
-    .replace(/([a-h][1-8])!(?!!)/g, '$1, très bon coup,')
-    .replace(/#/g, ' échec et mat ')
-    .replace(/\+/g, ' échec ')
-    .replace(/−/g, 'moins ')
-    // Un coup écrit en toutes lettres au milieu d'une phrase — « Mieux valait
-    // Cf3 » — est épelé « cé eff trois ». On le confie au traducteur des
-    // annonces, qui en fait « cavalier f 3 ».
-    //
-    // Ces phrases sont écrites pour être lues : les coups qu'elles citent sont
-    // déjà dans la notation du lecteur. Le préciser est indispensable sur le
-    // roi — « Rxd5 » se lisait « tour prend en d 5 », la seule lettre que les
-    // deux notations se disputent.
-    .replace(SAN_IN_PROSE, (san) => sanToSpeech(san, locale, locale))
-    // Une case collée est lue comme un mot ; séparée, elle est épelée.
-    .replace(SQUARE, '$1 $2')
-
-  return applyPronunciation(steps).replace(/\s+/g, ' ').trim()
-}
-
-/** Applique la table des corrections de prononciation. */
-function applyPronunciation(text: string): string {
-  let out = text
-  for (const [motif, remplacement] of PRONUNCIATION) {
-    out = out.replace(motif, remplacement)
-  }
-  return out
-}
-
-/** Phrase de test des préférences. */
-export function speakTestPhrase(locale: 'fr' | 'en'): void {
-  speak(testPhrase(locale))
-}
-
-function testPhrase(locale: 'fr' | 'en'): string {
-  return locale === 'fr'
-    ? 'Cavalier f 3. Excellent coup : tu développes une pièce et tu contrôles le centre.'
-    : 'Knight f 3. Excellent move: you develop a piece and control the centre.'
+/** La langue de l'interface si on sait y dire un coup, sinon celle du contenu. */
+function langueParlee(locale: string): LangueParlee {
+  return estParlee(locale) ? locale : localeDuContenu(locale)
 }
 
 /**
@@ -682,26 +657,26 @@ function testPhrase(locale: 'fr' | 'en'): string {
  * relais faute de serveur joignable. On ne peut pas corriger ce qu'on ne voit
  * pas.
  */
-export async function testVoice(
-  locale: 'fr' | 'en',
-): Promise<{ engine: 'neural' | 'system'; voice: string | null; neuralDown?: boolean }> {
+export async function testVoice(): Promise<{
+  engine: 'neural' | 'system'
+  voice: string | null
+  neuralDown?: boolean
+}> {
   const prefs = getPreferences()
-  const text = testPhrase(locale)
+  const langue = langueParlee(prefs.locale)
+  const text = phraseDEssai(langue)
 
   if (prefs.voiceEngine === 'neural') {
     await loadNeuralVoices()
-    if (neuralState === 'ready') {
-      const chosen =
-        neuralVoices.find((voice) => voice.id === prefs.neuralVoice) ??
-        neuralVoices.find((voice) => voice.language === locale) ??
-        neuralVoices[0]
-      speak(text)
-      return { engine: 'neural', voice: chosen?.label ?? null }
+    const chosen = voixNeuronale(langue)
+    if (neuralState === 'ready' && chosen) {
+      speak(text, { langue })
+      return { engine: 'neural', voice: chosen.label }
     }
   }
 
-  speak(text)
-  const fallback = pickVoice(locale, prefs.voiceName)
+  speak(text, { langue })
+  const fallback = pickVoice(langue, prefs.voiceName)
   /*
     On renvoie des faits, pas des phrases.
 
@@ -714,6 +689,7 @@ export async function testVoice(
   return {
     engine: 'system',
     voice: fallback?.name ?? null,
-    neuralDown: prefs.voiceEngine === 'neural',
+    // En panne, et non simplement sans voix dans cette langue.
+    neuralDown: prefs.voiceEngine === 'neural' && neuralState !== 'ready',
   }
 }

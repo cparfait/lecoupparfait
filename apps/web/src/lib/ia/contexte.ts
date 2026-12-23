@@ -12,7 +12,7 @@
  * seulement à reformuler et à répondre à la question posée.
  */
 
-import { formatScore, localiseSan, VERDICT_PHRASE } from '@coupparfait/core'
+import { formatScore, lettresDeLaTable, localiseSan, VERDICT_PHRASE } from '@coupparfait/core'
 import type { Traducteur } from '@/lib/i18n/resoudre.ts'
 import type {
   AnalysedMove,
@@ -50,6 +50,30 @@ export interface ContexteOptions {
 }
 
 /**
+ * Comment écrire les coups, dit au modèle.
+ *
+ * Les coups sont transmis comme le joueur les voit à l'écran, et on le précise.
+ * Sans cela il répondrait « Nf3 » devant un échiquier qui affiche « Cf3 » :
+ * deux écritures du même coup dans la même fenêtre, c'est exactement le genre
+ * de détail qui fait douter d'une explication juste.
+ */
+export function ligneDeNotation(locale: Locale, notation: Notation): string | null {
+  const fr = locale === 'fr'
+  if (notation === 'figurine') {
+    return fr
+      ? 'Notation : symboles de pièces (♘ cavalier, ♗ fou, ♖ tour, ♕ dame, ♔ roi). Réutilise cette écriture.'
+      : 'Notation: piece symbols (♘ knight, ♗ bishop, ♖ rook, ♕ queen, ♔ king). Reuse this writing.'
+  }
+  if (fr) {
+    return 'Notation française : C cavalier, F fou, T tour, D dame, R roi. Écris les coups exactement ainsi.'
+  }
+  const lettres = lettresDeLaTable(locale)
+  return lettres
+    ? `Notation: ${lettres.N} knight, ${lettres.B} bishop, ${lettres.R} rook, ${lettres.Q} queen, ${lettres.K} king. Write the moves exactly like this.`
+    : null
+}
+
+/**
  * Rédige le bloc de faits joint à la question.
  *
  * Volontairement compact et sans fioriture : chaque ligne est un fait vérifié,
@@ -58,27 +82,14 @@ export interface ContexteOptions {
  */
 export function contexteDuCoup(coup: CoupCommente, options: ContexteOptions): string {
   const { locale, notation } = options
-  const fr = locale !== 'en'
+  const fr = locale === 'fr'
   const san = (valeur: string) => localiseSan(valeur, locale, notation)
   const camp = coup.color === 'w' ? (fr ? 'les Blancs' : 'White') : fr ? 'les Noirs' : 'Black'
 
   const lignes: string[] = []
 
-  // Les coups sont écrits comme le joueur les voit à l'écran, et on le dit au
-  // modèle. Sans cette précision il répondrait « Nf3 » devant un échiquier qui
-  // affiche « Cf3 » : deux écritures du même coup dans la même fenêtre, c'est
-  // exactement le genre de détail qui fait douter d'une explication juste.
-  if (notation === 'figurine') {
-    lignes.push(
-      fr
-        ? 'Notation : symboles de pièces (♘ cavalier, ♗ fou, ♖ tour, ♕ dame, ♔ roi). Réutilise cette écriture.'
-        : 'Notation: piece symbols (♘ knight, ♗ bishop, ♖ rook, ♕ queen, ♔ king). Reuse this writing.',
-    )
-  } else if (fr) {
-    lignes.push(
-      'Notation française : C cavalier, F fou, T tour, D dame, R roi. Écris les coups exactement ainsi.',
-    )
-  }
+  const notationDite = ligneDeNotation(locale, notation)
+  if (notationDite) lignes.push(notationDite)
 
   lignes.push(
     fr ? `Coup joué : ${san(coup.san)} par ${camp}.` : `Move played: ${san(coup.san)} by ${camp}.`,

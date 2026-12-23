@@ -159,11 +159,10 @@ export const LANGUES: Langue[] = [
 /**
  * Les langues qu'on propose de choisir : celles qui ont au moins une traduction.
  *
- * Vingt et une langues du registre n'en ont aucune. Les choisir affichait une
- * interface anglaise sous un drapeau coréen : une promesse non tenue. Elles
- * restent dans `LANGUES`, parce que le registre sert aussi à reconnaître la
- * langue d'un navigateur ou d'un compte, et chacune reparaîtra d'elle-même ici
- * dès que son fichier de traduction existera.
+ * Toutes en ont une aujourd'hui. Le filtre reste pour la prochaine langue
+ * ajoutée au registre avant son fichier : la choisir afficherait une interface
+ * anglaise sous son drapeau, une promesse non tenue. Elle paraîtra d'elle-même
+ * ici dès que sa traduction existera.
  *
  * `courante` garde sa ligne à qui en avait déjà choisi une : une grille où rien
  * n'est coché se lirait comme une panne.

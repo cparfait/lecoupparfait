@@ -11,31 +11,14 @@
  * entre un visiteur et quelque chose d'utile.
  */
 
-export type SourceEnLigne = 'chesscom' | 'lichess'
+import type { PartieImportee, SourceEnLigne } from '@coupparfait/core/enligne'
+
+export type { PartieImportee, SourceEnLigne }
 
 export const SOURCES: Array<{ id: SourceEnLigne; label: string }> = [
   { id: 'chesscom', label: 'Chess.com' },
   { id: 'lichess', label: 'Lichess' },
 ]
-
-export interface PartieImportee {
-  source: SourceEnLigne
-  /** Identifiant chez la source, pour les clés de liste. */
-  id: string
-  /** Lien vers la partie chez la source. */
-  url: string
-  /** Date de fin, en millisecondes epoch. */
-  date: number
-  blanc: string
-  noir: string
-  /** `1-0`, `0-1`, `1/2-1/2` ou `*`. */
-  resultat: string
-  /** Cadence telle que la nomme la source : blitz, rapid, classical… */
-  cadence: string
-  pgn: string
-  /** Camp joué par le pseudo demandé — sert à orienter l'analyse. */
-  monCamp: 'w' | 'b'
-}
 
 export interface ReponseImport {
   parties: PartieImportee[]

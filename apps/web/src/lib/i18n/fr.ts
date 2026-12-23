@@ -19,6 +19,10 @@ export const fr = {
   },
 
   nav: {
+    today: 'Aujourd’hui',
+    me: 'Moi',
+    everything: 'Tout le reste',
+    everythingHint: 'Toute l’application, rangée par usage',
     restOfSection: 'Le reste de la rubrique {rubrique}',
     home: 'Accueil',
     play: 'Jouer',
@@ -64,6 +68,7 @@ export const fr = {
     // Entrées de section.
     vsComputer: 'Contre l’ordinateur',
     vsFriend: 'Contre quelqu’un',
+    lichess: 'Contre un joueur de Lichess',
     localGame: 'À deux sur cet écran',
     correspondence: 'Mes correspondances',
     tournaments: 'Tournois',
@@ -84,6 +89,7 @@ export const fr = {
     // Repères affichés sous les entrées, dans les panneaux déroulants.
     vsComputerHint: '20 niveaux, 7 personnalités',
     vsFriendHint: 'un lien, ou plusieurs jours par coup',
+    lichessHint: 'de vrais adversaires, à toute heure',
     localGameHint: 'à deux, sur le même appareil',
     clockHint: 'la pendule de ta partie sur échiquier réel',
     eloCalculatorHint: 'ce qu’un tournoi te rapporte ou te coûte',
@@ -104,12 +110,16 @@ export const fr = {
     glossaryHint: 'le vocabulaire, expliqué',
     puzzlesHint: 'tactique, à ton niveau',
     puzzleRushHint: 'le plus possible, en temps limité',
+    puzzleDuel: 'Duel de puzzles',
+    puzzleDuelHint: 'contre un ami, en trois minutes',
     dailyChallengeHint: 'la même position pour tous',
     analyseGameHint: 'coup par coup, avec les raisons',
     studiesHint: 'tes positions annotées',
     editorHint: 'composer une position',
     levelTest: 'Test de niveau',
     levelTestHint: 'six minutes pour savoir où tu en es',
+    firstWin: 'Première victoire',
+    firstWinHint: 'les pièces et le mat, en jouant',
 
     // La rubrique qui réunit « Apprendre » et « S’entraîner ».
     progress: 'Progresser',
@@ -165,6 +175,9 @@ export const fr = {
     startTitle: 'Par où commencer ?',
     discoverTitle: 'Je découvre les échecs',
     discoverHint: 'Première leçon · {lecon} · {minutes} min',
+    discoverWin: 'Gagne ta première partie',
+    resumeTitle: 'Reprendre où j’en étais',
+    resumeHint: '{etape} · {n} / {total}',
     knowTitle: 'Je sais déjà jouer',
     knowHint: 'Test de niveau · {n} positions',
     playTitle: 'Je veux juste jouer',
@@ -173,27 +186,177 @@ export const fr = {
     dailyNeedsAccount: 'Demande un compte gratuit — il tient ta série de jours',
   },
 
+  /** « Ta première victoire » : une ligne par écran, lue aussi à voix haute. */
+  colonne: {
+    metaTitle: 'Aujourd’hui',
+    metaDesc: 'Huit exercices courts, choisis à ton niveau. Au bout, ton pion devient dame.',
+    avance: '{n} cases sur {total}',
+    debutTitre: 'Huit cases.',
+    debutPhrase: 'Au bout, ton pion devient dame.',
+    resteTitre: 'Encore {n} cases.',
+    resteTitreUne: 'Encore une case.',
+    restePhrase: 'Et ton pion devient dame.',
+    finiTitre: 'Dame !',
+    finiPhrase: 'La prochaine colonne t’attend demain.',
+    commencer: 'Commencer',
+    continuer: 'Continuer',
+    encore: 'Encore une colonne',
+    jouerPartie: 'Jouer une partie',
+    choisir: 'Choisir moi-même',
+    aide: 'Aide-moi',
+    aideCoup: 'Montre-moi le coup',
+    juste: 'C’est ça.',
+    justeMat: 'Échec et mat.',
+    rate: 'Pas celui-là. Cherche encore.',
+    suite: 'Bien. Et maintenant ?',
+    serie: 'Série de {n} jours.',
+    serieUne: 'Premier jour de ta série.',
+    visiteurTitre: 'Les échecs, huit cases par jour.',
+    visiteurPhrase: 'Tu ne sais pas jouer ? Ta première victoire est dans cinq minutes.',
+    visiteurDebuter: 'C’est parti',
+    visiteurReprendre: 'Reprendre',
+    visiteurSait: 'Je sais déjà jouer',
+    q: {
+      mat: 'Trouve le chemin du mat.',
+      matUn: 'Mat en un coup.',
+      matDeux: 'Mat en deux coups.',
+      prise: 'Qu’est-ce que tu peux prendre ?',
+      dame: 'Ton pion peut devenir dame.',
+      roque: 'Mets ton roi à l’abri : roque.',
+      passant: 'Prends le pion en passant.',
+      double: 'Attaque deux choses à la fois.',
+      clouage: 'Cloue le cavalier devant sa dame.',
+      decouverte: 'Bouge une pièce, une autre donne échec.',
+      parade: 'Échec ! Bouche le passage.',
+      saut: 'Fais sauter ton cavalier par-dessus.',
+      centre: 'Prends le centre avec un pion.',
+      sortie: 'Sors ton fou.',
+      gagnant: 'Trouve le meilleur coup.',
+      erreur: 'Tu avais raté ce coup. Et maintenant ?',
+    },
+  },
+  /** Les écrans et leurs volets : voir `lib/navigation.ts`. */
+  ecrans: {
+    quetes: 'Défi et quêtes du jour',
+    theme: 'Partie à thème',
+    apprendre: 'Apprendre',
+    lecons: 'Leçons',
+    programme: 'Programme',
+    principes: 'Principes',
+    lexique: 'Lexique',
+    puzzles: 'Puzzles',
+    monNiveau: 'À mon niveau',
+    defi: 'Défi du jour',
+    rush: 'Contre la montre',
+    duel: 'Duel',
+    vision: 'Repérer les cases',
+    ouvertures: 'Ouvertures',
+    explorer: 'Explorer',
+    reviser: 'Réviser les miennes',
+    idees: 'Les idées',
+    finales: 'Finales',
+    carriere: 'Carrière',
+    quelquun: 'Avec quelqu’un',
+    unAmi: 'Un ami',
+    surLichess: 'Sur Lichess',
+    correspondance: 'Par correspondance',
+    memeEcran: 'Sur cet écran',
+    tournois: 'Tournois',
+    arenes: 'Arènes',
+    enDirect: 'Parties en direct',
+    progres: 'Mes progrès',
+    palier: 'Mon palier',
+    erreurs: 'Mes erreurs',
+    coach: 'Mon coach',
+    chiffres: 'Mes chiffres',
+    analyse: 'Analyser',
+    unePartie: 'Une partie',
+    unePosition: 'Une position',
+    etudes: 'Mes études',
+    amis: 'Amis',
+    mesAmis: 'Mes amis',
+    classement: 'Classement',
+    pendule: 'Pendule',
+  },
+
+  moi: {
+    chercher: 'Chercher dans l’application',
+    rien: 'Rien ne porte ce nom.',
+    title: 'Moi',
+    metaDesc: 'Tes jours, ton niveau, tes parties et tes amis.',
+    visiteur: 'Toi',
+    jours: 'Tes {n} derniers jours',
+    joursFaits: '{faits} jours joués sur {n}',
+    legende: 'Un pion : tu as joué. Une dame : ta colonne est finie.',
+    compte: 'Crée un compte pour garder tes jours et tes parties.',
+    creer: 'Créer un compte',
+    parties: 'Mes parties',
+    erreurs: 'Mes erreurs à revoir',
+    amis: 'Mes amis',
+    chiffres: 'Mes chiffres',
+    analyser: 'Analyser une partie',
+    reste: 'Tout le reste',
+    reglages: 'Réglages',
+  },
+  jouerNu: {
+    niveauSur: 'Niveau {n} sur {total}',
+    moinsFort: 'Moins fort',
+    plusFort: 'Plus fort',
+    sansPendule: 'Sans pendule',
+    minutes: '{n} min',
+    pendule: 'Pendule',
+    jouer: 'Jouer',
+    quelquun: 'Jouer avec quelqu’un',
+    reprendre: 'Reprendre ma partie',
+    regler: 'Choisir ma couleur, l’aide…',
+    autres: 'Autres façons de jouer',
+  },
+  debut: {
+    accueilTitre: 'Gagne ta première partie.',
+    accueilPhrase: 'Jamais joué ? Parfait. On commence ensemble.',
+    commencer: 'C’est parti',
+    saitDeja: 'Je sais déjà jouer',
+    chemin: 'Étape {n} sur {total}',
+    etoiles: 'Étoiles à attraper : {cases}',
+    montre: 'Montre-moi',
+    bravo: 'Bravo !',
+    pat: 'Son roi serait coincé sans être attaqué : match nul. Essaie autre chose.',
+    tourPerdue: 'Attention, son roi prendrait ta tour. Essaie autre chose.',
+    pasMat: 'Pas encore : il peut s’échapper. Essaie autre chose.',
+    finTitre: 'Échec et mat !',
+    finPhrase: 'Ta première victoire.',
+    vraiePartie: 'Jouer une partie entière',
+    lecons: 'Voir les leçons',
+    recommencer: 'Recommencer',
+    tour: { titre: 'La tour', phrase: 'Elle va tout droit. Attrape les étoiles !' },
+    fou: { titre: 'Le fou', phrase: 'Il file en diagonale.' },
+    dame: { titre: 'La dame', phrase: 'Tout droit ou en diagonale : la plus forte.' },
+    cavalier: { titre: 'Le cavalier', phrase: 'Il saute : deux cases, puis une sur le côté.' },
+    roi: { titre: 'Le roi', phrase: 'Une seule case à la fois. Il faut le protéger.' },
+    pion: {
+      titre: 'Le pion',
+      phrase: 'Il avance tout droit et prend en biais. Au bout, il devient dame !',
+    },
+    mat: {
+      titre: 'Échec et mat',
+      phrase: 'Une tour barre la route au roi. Attaque avec l’autre !',
+    },
+    victoire: {
+      titre: 'À toi de jouer',
+      phrase: 'Il n’a plus que son roi. Repousse-le au bord, une tour après l’autre.',
+    },
+  },
+
   opponent: {
     levelBadge: '≈ {elo} · n°{niveau}',
-    notFound: 'Adversaire introuvable',
-    metaTitle: '{nom} — adversaire artificiel',
-    all: 'Tous les adversaires',
-    galleryIntro:
-      'Sept caractères, répartis sur les {total} niveaux. Leur style n’est pas un habillage : chacun évalue les coups avec une préférence propre, et sa fiche montre les nombres qui la produisent — avec ce qu’il faut faire pour le battre.',
-    whereYouMeet: 'Où tu le rencontres',
-    atLevel: 'Au niveau {numeros} des {total}, soit {min} Elo.',
-    atLevels: 'Aux niveaux {numeros} des {total}, soit de {min} à {max} Elo.',
-    playAgainst: 'Jouer contre {nom}',
-    character: 'Son caractère',
-    characterHint:
-      'Ce que son évaluation ajoute — ou retire — à un coup, en centièmes de pion. Ce n’est pas une étiquette : c’est le nombre qui le fait jouer comme il joue.',
-    noBias:
-      'Aucun biais, sur aucun axe. C’est le seul de la série dans ce cas, et c’est ce qui le rend si désagréable.',
-    howToBeat: 'Comment le battre',
   },
 
   credits: {
     title: 'Crédits & licences',
+    engines: 'Moteurs et règles',
+    datasets: 'Jeux de données',
+    assets: 'Ressources graphiques et sonores',
+    libraries: 'Bibliothèques',
     intro:
       'Le Coup Parfait n’aurait pas pu exister sans le travail libre d’autres personnes. Tout ce qui suit est réutilisé dans le respect de sa licence — et cette page en fait partie : plusieurs de ces licences exigent explicitement l’attribution.',
     licenceTitle: 'La licence du Coup Parfait',
@@ -236,7 +399,6 @@ export const fr = {
     localDetail: 'L’échiquier se retourne à chaque coup si tu le souhaites',
     arenaDetail: 'On arrive quand on veut, on repart quand on veut',
     watchDetail: 'Les parties commencées, suivies coup par coup',
-    opponentsTitle: 'Tes adversaires artificiels',
     opponentsHint:
       'Chacun a un style de jeu réellement différent : leur façon de choisir un coup est biaisée en faveur de ce qu’ils aiment.',
     allPortraits: 'Tous les portraits',
@@ -342,7 +504,9 @@ export const fr = {
     unratedTooShort: 'elle fait moins de dix demi-coups.',
     unratedTooSoon: 'une seule partie classée par minute.',
     unratedOpponentMoves:
-      'les coups de l’ordinateur ne ressemblent pas à ceux de ce niveau. La partie reste dans ton historique.',
+      'les coups reçus ne sont pas ceux que le serveur a joués. La partie reste dans ton historique.',
+    ratedServerLost:
+      'Le serveur ne répond plus. La partie continue, mais elle ne comptera pas au classement.',
     unratedUnavailable:
       'le classement était indisponible. La partie est archivée, elle ne compte pas.',
     unratedUnknown: 'le serveur ne l’a pas comptée.',
@@ -464,6 +628,43 @@ export const fr = {
       queueFull: 'Trop de monde cherche en ce moment. Réessaie dans un instant.',
       replaced: 'Ta recherche a repris dans un autre onglet.',
     },
+  },
+
+  lichess: {
+    title: 'Jouer sur Lichess',
+    intro: 'De vrais adversaires, sans quitter cet échiquier.',
+    blurb: 'De vrais adversaires, à toute heure, avec ton compte Lichess gratuit.',
+    detail: 'De 10 à 30 minutes · amicale ou classée',
+    link: 'Relier mon compte Lichess',
+    linkHint: 'Lichess est gratuit et sans publicité. Il te demandera ton accord, une seule fois.',
+    signUp: 'Pas encore de compte ? En créer un',
+    linkedAs: 'Relié à {pseudo}',
+    unlink: 'Délier',
+    linkErrors: {
+      refusee: 'Tu as refusé l’accès. Ton compte n’est pas relié.',
+      echec: 'La liaison n’a pas abouti. Réessaie.',
+      expiree: 'L’autorisation a expiré. Relie ton compte à nouveau.',
+      appli: 'Mets l’appli à jour pour relier ton compte.',
+    },
+    ongoing: 'Tes parties en cours',
+    stakes: 'Enjeu de la partie',
+    ratedHint: 'Compte pour ton classement Lichess.',
+    noHelp: 'Coach et indices coupés : règle de Lichess.',
+    searchErrors: {
+      reseau: 'Lichess ne répond pas. Vérifie ta connexion.',
+      attendre: 'Lichess demande une pause. Réessaie dans une minute.',
+      refus: 'Lichess a refusé la recherche. Une autre partie est peut-être en cours.',
+      personne: 'Personne pour l’instant. Réessaie, ou change de cadence.',
+    },
+    newSearch: 'Nouvelle recherche',
+    notFound: 'Cette partie ne peut pas se jouer ici.',
+    firstMove: 'À toi : joue vite',
+    reconnecting: 'Reconnexion à Lichess…',
+    moveFailed: 'Ton coup n’est pas passé. Rejoue-le.',
+    actionFailed: 'Lichess n’a pas accepté. Réessaie.',
+    claimWin: 'Réclamer la victoire',
+    abort: 'Annuler la partie',
+    aborted: 'Partie annulée, sans conséquence.',
   },
 
   friendGame: {
@@ -847,7 +1048,7 @@ export const fr = {
     accountEmail:
       'Ton adresse e-mail, si tu en donnes une : elle ne sert qu’à récupérer ton mot de passe.',
     accountProgress:
-      'Tes parties, ta progression (leçons, puzzles, carrière, défi du jour), tes analyses et études enregistrées, tes amis et tes défis.',
+      'Tes parties, ta progression (leçons, puzzles, carrière, défi du jour), tes analyses et études enregistrées, les comptes que ton coach suit, tes amis et tes défis.',
     accountSessions:
       'Tes sessions de connexion, avec le nom de ton navigateur pour que tu reconnaisses tes appareils, et le témoin qui te garde connecté (30 jours).',
     notificationsTitle: 'Notifications',
@@ -858,8 +1059,12 @@ export const fr = {
       'Les finales à sept pièces ou moins : la position seule est envoyée aux tables de finales de Lichess.',
     outsideImport:
       'L’import de tes parties : le pseudo que tu tapes est envoyé à chess.com ou à Lichess.',
+    outsideLichess:
+      'Jouer sur Lichess, si tu relies ton compte : ton navigateur parle directement à Lichess, qui voit tes parties et ton adresse IP. L’autorisation reste sur ton appareil, ce serveur ne la reçoit pas. « Délier » la révoque.',
+    outsideCoach:
+      'Ton coach, si tu lui fais suivre un compte : ton pseudo Chess.com ou Lichess est gardé ici, et notre serveur y relit tes parties régulièrement, jusqu’à ce que tu l’arrêtes.',
     outsideAi:
-      'L’assistant IA, si tu le configures avec ta propre clé : la position, l’analyse et ta question partent chez le fournisseur choisi (OpenAI, Anthropic, Google, Mistral…). Ta clé transite par ce serveur, qui ne la garde pas et ne l’écrit dans aucun journal. Un modèle local, comme Ollama, est appelé directement depuis ton navigateur.',
+      'L’assistant IA, si tu le configures : la position ou les coups de la partie, l’analyse et ta question partent chez le fournisseur choisi (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sans le nom des joueurs. Ta clé, s’il en faut une, transite par ce serveur, qui ne la garde pas et ne l’écrit dans aucun journal. Un modèle local, comme Ollama, est appelé directement depuis ton navigateur.',
     outsideEmail: 'Les courriels de récupération de mot de passe, envoyés à ton adresse.',
     outsideVoice:
       'La voix synthétique de ton navigateur peut, selon ton système, passer par un service en ligne. Celle du serveur reste sur place.',
@@ -878,6 +1083,22 @@ export const fr = {
       'Tu peux demander une copie de tes données, leur correction ou leur effacement en écrivant au contact indiqué plus haut. En cas de désaccord, tu peux aussi saisir la CNIL.',
   },
 
+  horsLigne: {
+    title: 'Pas de réseau',
+    pageNeedsNetwork: 'Cette page en a besoin. En attendant, tu peux :',
+    stillWorks: 'Ce qui marche sans réseau',
+    retry: 'Réessayer',
+    ratedNeedsNetwork: 'Il faut du réseau pour une partie classée.',
+    engineTakesOver: 'Pas de réseau : l’ordinateur continue avec le moteur de ton appareil.',
+    settingTitle: 'Sans réseau',
+    settingBlurb:
+      'Les leçons, tes ouvertures et les parties contre l’ordinateur, même dans le train.',
+    ready: 'Prêt',
+    downloading: 'Téléchargement… {n} %',
+    failed: 'Le téléchargement s’est arrêté. Réessaie.',
+    download: 'Télécharger',
+    downloadSize: 'Télécharger ({mo} Mo)',
+  },
   installDesktop: {
     title: 'Sur ton ordinateur',
     intro:
@@ -1166,10 +1387,10 @@ export const fr = {
     optional: 'Facultatif. Tout le reste de l’application fonctionne sans.',
     blurbBefore:
       'Les explications de chaque coup sont écrites par l’application, hors ligne et sans clé. En branchant ton propre compte, tu ajoutes une chose de plus :',
-    blurbStrong: 'pouvoir poser une question de suivi',
+    blurbStrong: 'faire commenter une partie entière et poser tes questions',
     blurbAfter: '— « et si j’avais joué autre chose ? », « pourquoi cette case est faible ? ».',
     enable: 'Activer l’assistant',
-    enableHint: 'Tu utilises ton propre compte chez le fournisseur de ton choix.',
+    enableHint: 'Avec ton propre compte, ou un service gratuit qui n’en demande pas.',
     provider: 'Fournisseur',
     onYourMachine: 'sur ta machine',
     keyRequired: 'clé requise',
@@ -1221,6 +1442,29 @@ export const fr = {
     badAddress: 'Adresse invalide.',
     badAddressHint: 'Exemple : https://api.groq.com/openai/v1',
     defaultCustomName: 'Service compatible OpenAI',
+    groupFree: 'Gratuits',
+    groupAccount: 'Avec ton compte',
+    noKeyNeeded: 'sans clé',
+    freeKey: 'clé gratuite',
+    someModelsFree: 'en partie gratuit',
+    getKey: 'Créer une clé chez {fournisseur} ↗',
+    mayLog: 'Les demandes gratuites peuvent être conservées par ce fournisseur.',
+    nonCommercial: 'Offre gratuite réservée à un usage non commercial.',
+    keyIsBilled: 'Gratuit sans clé. Si tu en saisis une, l’usage est facturé.',
+    emptyAnswer:
+      'Le modèle n’a rien répondu. Réessaie, ou choisis-en un autre dans les réglages de l’assistant.',
+    freeLimit:
+      'La limite gratuite de ce service est atteinte. Choisis un autre fournisseur gratuit, ou réessaie plus tard.',
+    cutShort: 'La réponse s’est arrêtée avant la fin.',
+    gameTitle: 'Le bilan par une IA',
+    gameInvite:
+      'Une IA relit ta partie à partir de l’analyse du moteur : ce qui l’a décidée, et quoi travailler.',
+    gameConnect: 'Brancher une IA',
+    gameStart: 'Faire le bilan de la partie',
+    gameWarning: 'Écrit par une IA : elle peut se tromper. Les chiffres du moteur font foi.',
+    gameSettings: 'Réglages de l’assistant IA',
+    askHabit: 'Quelle erreur revient le plus ?',
+    askTraining: 'Que travailler cette semaine ?',
   },
 
   commentary: {
@@ -1469,6 +1713,12 @@ export const fr = {
   },
 
   tier: {
+    sources: {
+      partie: 'd’après ton classement en partie',
+      puzzle: 'estimé d’après ton classement de puzzles',
+      test: 'd’après ton test de niveau',
+      declare: 'd’après ce que tu as déclaré à l’inscription',
+    },
     title: 'Ton palier',
     intro:
       'Le programme rangé non plus par chapitres, mais par ce qui coûte le plus de points à ton niveau. Rien de nouveau à apprendre ici — seulement l’ordre dans lequel le faire.',
@@ -1537,65 +1787,6 @@ export const fr = {
     practiseHint:
       'Un principe qu’on lit ne change rien ; un principe qu’on a dû appliquer vingt fois de suite change tout. Les séances pédagogiques annoncent justement un thème avant de commencer.',
     readAloud: 'Chaque principe se lit à voix haute — le haut-parleur, à droite.',
-  },
-
-  elo: {
-    title: 'Calculateur Elo',
-    intro:
-      'Ta cote, ton coefficient, tes parties : ce que le tournoi te rapporte ou te coûte, partie par partie, et ta performance. Le barème est celui de la FIDE.',
-    yourRating: 'Ta cote',
-    ratingRange: 'Entre 1000 et 3500.',
-    coefficient: 'Coefficient K',
-    k40: 'moins de 30 parties classées, ou moins de 18 ans sous 2300',
-    k20: 'le cas général, sous 2400',
-    k10: 'une fois 2400 atteint, même redescendu',
-    win: 'Victoire',
-    drawResult: 'Nulle',
-    loss: 'Défaite',
-    gamesHint: 'cote de l’adversaire, puis le résultat',
-    yourGames: 'Tes parties',
-    opponentRating: 'Cote de l’adversaire {n}',
-    gameResult: 'Résultat de la partie {n}',
-    removeGame: 'Retirer la partie {n}',
-    addGame: 'Ajouter une partie',
-    summary: 'Bilan',
-    change: 'Variation',
-    newRating: 'nouvelle cote',
-    score: 'Score',
-    expected: 'attendu',
-    performance: 'Performance',
-    opponentsAt: 'adversaires à',
-    onAverage: 'en moyenne',
-    formulaNote:
-      'Score attendu par la formule logistique, écart plafonné à 400 points comme à la FIDE ; performance lue dans sa table de conversion, bornée à ±800. La FFE applique le même barème à sa cote nationale.',
-  },
-
-  listen: {
-    stepHeader: 'étape {n} / {total}',
-    playing: 'en lecture',
-    paused: 'en pause',
-    stepOf: '{n} / {total} étapes',
-    title: 'Écouter le programme',
-    intro:
-      'Le programme lu à voix haute, sans rien à toucher : le coach parle, l’échiquier suit, l’étape suivante arrive quand la phrase est finie. Pour réviser en faisant autre chose.',
-    revisionBefore:
-      'Les étapes qui demandent normalement de jouer un coup sont jouées pour toi : tu écoutes la solution au lieu de la chercher. C’est donc une',
-    revisionStrong: 'révision',
-    revisionMiddle: ', pas un apprentissage — reviens sur',
-    revisionLink: 'les leçons guidées',
-    revisionAfter: 'pour la première fois, et écoute-les ensuite.',
-    wholeCurriculum: 'Tout le programme',
-    wouldAskYou:
-      'En leçon, c’est ici qu’on te demanderait : {consigne}. Le coup est joué pour toi.',
-    previousStep: 'Étape précédente',
-    nextStep: 'Étape suivante',
-    pause: 'Pause',
-    listen: 'Écouter',
-    previousLesson: 'Leçon précédente',
-    nextLesson: 'Leçon suivante',
-    // {lecon} reçoit le lien vers la leçon : voir `avecElements`.
-    doItForReal:
-      'Cette leçon t’intéresse ? Fais-la pour de vrai — {lecon}. On retient ce qu’on a joué, pas ce qu’on a entendu.',
   },
 
   puzzles: {
@@ -1700,6 +1891,60 @@ export const fr = {
     pickTheme: 'Choisis un thème',
   },
 
+  coach: {
+    nav: 'Mon coach',
+    navHint: 'Il suit tes parties Chess.com et Lichess',
+    metaTitle: 'Mon coach',
+    metaDesc:
+      'Le coach lit tes parties Chess.com et Lichess, les analyse et te dit quoi travailler.',
+    title: 'Mon coach',
+    intro: 'Il analyse tes parties Chess.com et Lichess, même quand tu n’es pas là.',
+    gateTitle: 'Le coach demande un compte',
+    gateWhy: 'Il range tes parties et tes erreurs à ton nom.',
+    gain1: 'Tes parties Chess.com et Lichess, analysées toutes seules',
+    gain2: 'Tes erreurs, prêtes à revoir',
+    gain3: 'Ce qu’il faut travailler d’abord',
+    loadFailed: 'Impossible de joindre ton coach.',
+    saveFailed: 'Réglage impossible pour l’instant.',
+    toWorkOn: 'À travailler',
+    opening: 'Ouverture',
+    middlegame: 'Milieu de partie',
+    endgame: 'Finale',
+    adviceOpening: 'C’est au début de la partie que tu perds le plus.',
+    adviceMiddlegame: 'C’est au milieu de la partie que tu perds le plus.',
+    adviceEndgame: 'C’est en fin de partie que tu perds le plus.',
+    trainOpening: 'Travailler mes ouvertures',
+    trainMiddlegame: 'Faire des puzzles',
+    trainEndgame: 'Jouer des finales',
+    yourMistakes: 'Tes erreurs',
+    nothingStandsOut: 'Rien à signaler',
+    keepPlaying: 'Joue encore : ton coach en dira plus avec d’autres parties.',
+    review: 'Revoir mes {n} erreurs',
+    reviewOne: 'Revoir mon erreur',
+    won: 'Gagnées',
+    drawn: 'Nulles',
+    lost: 'Perdues',
+    accuracy: 'Précision',
+    percent: '{n} %',
+    lastGames: 'Dernières parties',
+    noMistake: 'aucune faute',
+    mistakes: '{n} fautes',
+    mistakesOne: '1 faute',
+    accounts: 'Comptes suivis',
+    follow: 'Suivre',
+    stop: 'Arrêter',
+    stopAria: 'Ne plus suivre {service}',
+    homeLink: 'Mon coach · {n} erreurs à revoir',
+    homeLinkOne: 'Mon coach · 1 erreur à revoir',
+    followThis: 'Faire suivre mes parties par le coach',
+    unknownPlayer: 'Pseudo introuvable.',
+    stateWaiting: 'Le coach cherche tes parties…',
+    stateAnalysing: '{n} parties en cours d’analyse…',
+    stateAnalysingOne: '1 partie en cours d’analyse…',
+    stateUpToDate: 'À jour',
+    stateTrouble: 'Pas de réponse, il réessaiera.',
+  },
+
   revoir: {
     nav: 'Mes erreurs à revoir',
     navHint: 'Tes propres fautes, reposées au bon moment',
@@ -1750,6 +1995,39 @@ export const fr = {
     gain3: 'L’explication de chaque faute, une fois la position jouée',
   },
 
+  mesOuvertures: {
+    nav: 'Mes ouvertures',
+    navHint: 'Choisis-les et rejoue-les jusqu’à les savoir',
+    metaTitle: 'Mes ouvertures',
+    metaDesc:
+      'Choisis tes ouvertures et rejoue-les coup par coup, à intervalles croissants, jusqu’à les savoir.',
+    title: 'Mes ouvertures',
+    intro: 'Choisis tes ouvertures, puis rejoue-les jusqu’à les savoir.',
+    asWhite: 'Avec les Blancs',
+    asBlack: 'Avec les Noirs',
+    pickOne: 'Choisis une première ouverture ci-dessous.',
+    upToDate: 'Tout est à jour. Prochaine séance le {date}.',
+    today: '{n} variantes à jouer',
+    todayOne: '1 variante à jouer',
+    start: 'Commencer',
+    progressOf: 'Avancement : {nom}',
+    replay: 'Rejouer : {nom}',
+    quit: 'Quitter',
+    doneTitle: 'Séance terminée',
+    doneHint: 'Tes variantes reviendront au bon moment.',
+    backToList: 'Mes ouvertures',
+    yourMove: 'Quel est ton coup ?',
+    playThis: 'Joue {coup}',
+    alsoPlayed: 'Ça se joue aussi. Cherche l’autre coup.',
+    showMe: 'Montre-moi',
+    seen: 'À toi, sans aide',
+    clean: 'Sans faute',
+    again: 'Elle reviendra en fin de séance',
+    fromMemory: 'Rejouer de mémoire',
+    next: 'Continuer',
+    train: 'M’entraîner',
+  },
+
   rush: {
     errorsOf: '{n} erreurs sur {max}',
     errorsOfOne: '{n} erreur sur {max}',
@@ -1780,6 +2058,34 @@ export const fr = {
     stopRun: 'Arrêter la manche',
   },
 
+  duel: {
+    title: 'Duel de puzzles',
+    hint: 'Les mêmes puzzles, trois minutes, trois erreurs au plus. Le plus de puzzles résolus gagne.',
+    challenge: 'Défier',
+    challengeFriend: 'Défier un ami',
+    noFriends: 'Personne à défier pour l’instant',
+    noFriendsHint: 'Ajoute un ami, puis reviens ici.',
+    addFriend: 'Ajouter un ami',
+    needsAccount: 'Un duel demande un compte',
+    from: '{pseudo} te défie aux puzzles',
+    detail: '{n} min · les mêmes puzzles',
+    waitingAnswer: 'En attente de la réponse de {pseudo}…',
+    waitingPlayer: 'En attente de {pseudo}…',
+    waitingHint: 'Le duel part dès que vous êtes là tous les deux.',
+    declined: '{pseudo} a refusé.',
+    gone: 'Ce duel n’existe plus',
+    allDuels: 'Choisir un ami',
+    getReady: 'Prêt ?',
+    seriesOver: 'Terminé pour toi !',
+    waitingEnd: '{pseudo} joue encore.',
+    won: 'Gagné !',
+    lost: 'Perdu',
+    draw: 'Égalité',
+    fewerErrors: 'Départagés aux erreurs.',
+    rematch: 'Revanche',
+    stop: 'Arrêter',
+    offline: 'Connexion perdue. On réessaie…',
+  },
   correspondence: {
     daysLeft: '{n} j restants',
     dayLeftOne: '{n} j restant',
@@ -1808,6 +2114,48 @@ export const fr = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Mats élémentaires',
+        texte:
+          'Mater un roi seul : à la dame, à la tour, à deux tours, aux deux fous, et enfin au fou et cavalier — le seul qui demande une vraie méthode. Sans ces techniques, gagner du matériel ne sert à rien.',
+      },
+      pawn: {
+        nom: 'Finales de pions',
+        texte:
+          'Rois et pions seuls. Les plus simples en apparence et les plus impitoyables : un seul coup imprécis transforme un gain en nulle. C’est là qu’on apprend l’opposition et la règle du carré.',
+      },
+      bishop: {
+        nom: 'Finales de fous',
+        texte:
+          'Le fou est fort en position ouverte mais ne contrôle que la moitié des cases. D’où le piège du fou de mauvaise couleur, qui annule des finales pourtant gagnées d’un pion.',
+      },
+      knight: {
+        nom: 'Finales de cavaliers',
+        texte:
+          'Le cavalier est lent : il lui faut plusieurs coups pour traverser l’échiquier. Ces finales se jouent donc sur le placement du roi bien plus que sur celui du cavalier.',
+      },
+      'knight-bishop': {
+        nom: 'Fou contre cavalier',
+        texte:
+          'La confrontation classique. Position ouverte et pions sur les deux ailes : le fou domine. Position fermée et pions bloqués : le cavalier prend l’avantage.',
+      },
+      'rook-pawn': {
+        nom: 'Finales de tours et pions',
+        texte:
+          'De loin les plus fréquentes de toute la pratique. Lucena, Philidor, la tour derrière le pion passé : quelques positions clés suffisent à sauver ou gagner des centaines de parties.',
+      },
+      'rook-pieces': {
+        nom: 'Tour contre pièces',
+        texte:
+          'Tour contre fou, contre cavalier, contre deux pièces légères. Des rapports de force déséquilibrés où le compte de points ne dit presque rien.',
+      },
+      queen: {
+        nom: 'Finales de dames',
+        texte:
+          'La dame donne échec sans arrêt : ces finales se jouent au fil de l’épée, entre gain forcé et échec perpétuel.',
+      },
+    },
     configurations: '{n} configurations',
     solvedOf: '{n} / {total} réussies',
     drawHeld: 'Nulle tenue !',
@@ -1958,6 +2306,32 @@ export const fr = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Ouvertures de flanc',
+        texte:
+          'Tout ce qui ne commence ni par 1.e4 ni par 1.d4 d5 : l’anglaise, la Réti, la hollandaise, le Benoni.',
+      },
+      B: {
+        nom: 'Semi-ouvertes',
+        texte:
+          '1.e4 suivi d’autre chose que 1…e5 : la sicilienne, la Caro-Kann, la Pirc, la scandinave.',
+      },
+      C: {
+        nom: 'Ouvertes et française',
+        texte:
+          '1.e4 e5 : l’espagnole, l’italienne, le gambit du roi, ainsi que la défense française.',
+      },
+      D: {
+        nom: 'Fermées et Grünfeld',
+        texte: '1.d4 d5 : le gambit dame et ses innombrables ramifications, plus la Grünfeld.',
+      },
+      E: {
+        nom: 'Indiennes',
+        texte:
+          '1.d4 Cf6 sans 2…d5 : la nimzo-indienne, l’ouest-indienne, l’est-indienne, la catalane.',
+      },
+    },
     englishName: 'Nom anglais : {nom}',
     movesCount: '{n} coups',
     movesCountOne: '{n} coup',
@@ -2007,6 +2381,104 @@ export const fr = {
       '{parties} parties · coup {coup} sur {total} couverts · le second pourcentage est le score du camp au trait, nulle comptée pour un demi-point.',
 
     masterGames: 'Parties de maîtres',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Les pièces et leur route',
+      objectif: 'Savoir déplacer chaque pièce, et reconnaître un échec et mat.',
+    },
+    c2: {
+      titre: 'Ne rien laisser en prise',
+      objectif: 'Vérifier, avant chaque coup, ce que l’adversaire peut prendre.',
+    },
+    c3: {
+      titre: 'Sortir ses pièces',
+      objectif: 'Développer, roquer, occuper le centre — dans cet ordre.',
+    },
+    c4: {
+      titre: 'La fourchette et le clouage',
+      objectif: 'Repérer les deux motifs qui gagnent le plus de parties.',
+    },
+    c5: {
+      titre: 'Conclure une partie gagnée',
+      objectif: 'Mater avec une dame, puis avec une tour. Sans hésiter.',
+    },
+    c6: {
+      titre: 'Tenir face à une attaque',
+      objectif: 'Ne pas paniquer : défendre, puis frapper au centre.',
+    },
+    c7: {
+      titre: 'Compter le matériel',
+      objectif: 'Savoir si un échange est bon avant de le faire.',
+    },
+    c8: {
+      titre: 'Une ouverture à soi',
+      objectif: 'Jouer les huit premiers coups sans réfléchir, des deux couleurs.',
+    },
+    c9: {
+      titre: 'Accepter ou refuser un gambit',
+      objectif: 'Décider entre le pion offert et le temps qu’il coûte.',
+    },
+    c10: {
+      titre: 'Les finales de pions',
+      objectif: 'Gagner la finale que tout le monde perd : roi et pions.',
+    },
+    c11: {
+      titre: 'Le plan, pas le coup',
+      objectif: 'Choisir une faiblesse adverse, et jouer trois coups vers elle.',
+    },
+    c12: {
+      titre: 'Sans filet',
+      objectif: 'Une partie entière, sans indice et sans commentaire. Juste toi.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Premier pas',
+      condition: 'Terminer le chapitre 1',
+    },
+    'sans-faute': {
+      nom: 'Sans faute',
+      condition: 'Décrocher trois étoiles sur un chapitre',
+    },
+    triplette: {
+      nom: 'Triplette',
+      condition: 'Trois étoiles sur trois chapitres',
+    },
+    tacticien: {
+      nom: 'Tacticien',
+      condition: 'Réussir 25 puzzles en carrière',
+    },
+    erudit: {
+      nom: 'Érudit',
+      condition: 'Voir les douze leçons de la carrière',
+    },
+    revanche: {
+      nom: 'Revanche',
+      condition: 'Gagner après trois défaites d’affilée',
+    },
+    expeditif: {
+      nom: 'Expéditif',
+      condition: 'Gagner une partie en moins de 25 coups',
+    },
+    chirurgien: {
+      nom: 'Chirurgien',
+      condition: 'Gagner un duel sans avoir demandé d’aide',
+    },
+    'mi-chemin': {
+      nom: 'À mi-chemin',
+      condition: 'Atteindre le chapitre 7',
+    },
+    'sans-filet': {
+      nom: 'Sans filet',
+      condition: 'Terminer le chapitre 12',
+    },
+    couronne: {
+      nom: 'La couronne',
+      condition: 'Terminer la carrière entière',
+    },
   },
 
   career: {
@@ -2367,7 +2839,7 @@ export const fr = {
     effectsHigh: 'Spectaculaires',
     effectsLow: 'Performance',
     effectsDetail:
-      'En mode spectaculaire : verre dépoli, ombres portées, halos, reflets et ombres de contact en 3D. En mode performance, tout cela est désactivé — l’application reste identique, simplement plus sobre et beaucoup plus légère.',
+      'En mode spectaculaire : ombres portées, reflets et ombres de contact en 3D. En mode performance, tout cela est désactivé — l’application reste identique, simplement plus sobre et beaucoup plus légère.',
 
     sound: 'Son et voix',
     soundEffects: 'Bruitages',
@@ -2416,6 +2888,7 @@ export const fr = {
   },
 
   editor: {
+    emptySquare: '{c}, vide',
     // Le nom d'une pièce s'accorde à sa couleur : « Tour blanche », « Roi blanc ».
     pieces: {
       wp: 'Pion blanc',
@@ -2457,6 +2930,8 @@ export const fr = {
     pieceRook: 'Tour',
     pieceBishop: 'Fou',
     pieceKnight: 'Cavalier',
+    pieceKing: 'Roi',
+    piecePawn: 'Pion',
     disconnect: 'Débrancher',
     upsideDown: 'Plateau posé à l’envers — c’est pris en compte, rien à changer.',
     noLeds:
@@ -2818,42 +3293,6 @@ export const fr = {
     carryOn: 'Continuer',
   },
 
-  draw: {
-    // Les prénoms d'exemple sont ceux de la famille de l'auteur : un clin d'œil,
-    // gardé tel quel dans toutes les langues.
-    namesPlaceholder: 'Chloé\nMathieu\nClément\nLaetitia',
-    title: 'Tirage au sort',
-    intro:
-      'Les couleurs d’une partie, les paires d’une ronde, l’ordre de passage. Un tirage que tout le monde voit, et personne ne conteste.',
-    what: 'Quoi tirer',
-    colours: 'Couleurs',
-    pairs: 'Paires',
-    firstPlayer: 'Premier joueur',
-    secondPlayer: 'Second joueur',
-    player1: 'Joueur 1',
-    player2: 'Joueur 2',
-    drawAgain: 'Retirer',
-    white: 'Blancs',
-    black: 'Noirs',
-    hasColour: 'a les {couleur}',
-    playersCount: '{n} joueurs',
-    onePlayer: '{n} joueur',
-    table: 'Table {n}',
-    sitsOut: 'ne joue pas cette ronde.',
-    drawOrder: 'Tirer l’ordre',
-
-    order: 'Ordre de passage',
-    drawColours: 'Tirer les couleurs',
-    result: 'Résultat du tirage',
-    playersOnePerLine: 'Les joueurs, un par ligne',
-    noName: 'Aucun nom pour l’instant.',
-    oddNumber: '— nombre impair, il y aura un exempt.',
-    redoPairs: 'Refaire les paires',
-    makePairs: 'Former les paires',
-    tables: 'Les tables',
-    reshuffle: 'Remélanger',
-  },
-
   arena: {
     soloTitle: 'Tournoi contre l’ordinateur',
     howMany: 'Combien d’adversaires',
@@ -3023,17 +3462,6 @@ export const fr = {
   tools: {
     clockBlurb:
       'Deux temps, un incrément, on tape son côté après avoir joué. Branchée sur un échiquier électronique, elle note la partie.',
-    eloBlurb:
-      'Ta cote, ton coefficient, tes parties : ce que le tournoi te rapporte ou te coûte, et ta performance. Au barème de la FIDE.',
-    drawTitle: 'Tirage au sort',
-    drawBlurb:
-      'Qui a les Blancs, qui joue contre qui, dans quel ordre on passe. Un tirage que tout le monde voit.',
-    arbiterTitle: 'Aide-mémoire d’arbitrage',
-    arbiterBlurb:
-      'Pièce touchée, coup illégal, drapeau, nulle réclamée : ce que disent les Règles du jeu de la FIDE, en une page.',
-    intro:
-      'Ce qui sert autour de l’échiquier plutôt que dessus : de quoi accompagner une partie jouée sur un vrai plateau, en face de quelqu’un.',
-    seeThePage: 'Voir la page',
   },
 
   community: {
@@ -3101,6 +3529,7 @@ export const fr = {
   },
 
   quests: {
+    column: 'Monter les huit cases',
     left: 'Il te reste {n} quêtes aujourd’hui.',
     leftOne: 'Il te reste {n} quête aujourd’hui.',
     doneToast: '+{xp} points',
@@ -3675,81 +4104,6 @@ export const fr = {
     quiet: {
       attire: 'jouer des coups tranquilles',
       repousse: 'ne jamais rester tranquille',
-    },
-  },
-  arbitrage: {
-    title: 'Aide-mémoire d’arbitrage',
-    intro:
-      'Les situations qui reviennent en tournoi, et ce qu’en disent les Règles du jeu de la FIDE, édition 2023. Le règlement du tournoi peut préciser certains points : il prime. Dans le doute, on arrête les pendules et on appelle l’arbitre.',
-    sections: 'Sections',
-    disclaimer:
-      'Résumé, pas texte officiel : les Règles du jeu d’échecs de la FIDE font foi, dans leur version en vigueur, et le règlement de chaque compétition peut y ajouter ses propres dispositions.',
-    paceSlow: 'Lente',
-    paceRapid: 'Rapide',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Pièce touchée, pièce jouée',
-      p1: 'Une pièce touchée volontairement doit être jouée si c’est la sienne, prise si c’est celle de l’adversaire — dès lors qu’un coup légal le permet.',
-      p2: 'Pour recentrer une pièce, on dit « j’adoube » avant de la toucher, et seulement quand c’est à soi de jouer.',
-      p3: 'Un coup est joué quand la pièce est lâchée sur sa case ; il est achevé quand on a appuyé sur la pendule. Entre les deux, on ne revient pas en arrière.',
-      p4: 'Pour roquer, on touche le roi d’abord, ou le roi et la tour ensemble. Tour touchée en premier : on ne peut plus roquer avec elle ce coup-ci, on doit la jouer.',
-      p5: 'Un coup se joue d’une seule main, et c’est cette main qui appuie sur la pendule.',
-    },
-    'coup-illegal': {
-      titre: 'Coup illégal',
-      p1: 'Roi laissé en échec, pièce hors de sa marche, roque interdit, promotion oubliée : on revient à la position d’avant le coup, et la règle de la pièce touchée s’applique à ce qu’on a touché.',
-      p2: 'Premier coup illégal achevé : deux minutes de plus à l’adversaire. Second coup illégal du même joueur : partie perdue — nulle si l’adversaire ne peut pas mater.',
-      p3: 'Dès qu’on s’en aperçoit, même plusieurs coups plus tard : on remonte à la position d’avant.',
-      p4: 'Seulement si l’adversaire n’a pas encore joué son coup suivant. Après, le coup illégal reste et la partie continue.',
-      p5: 'Le roi ne se prend jamais : prendre le roi est un coup illégal, pas une victoire.',
-      p6: 'Jouer à deux mains, ou appuyer sur la pendule sans avoir joué, se sanctionne comme un coup illégal.',
-    },
-    pendule: {
-      titre: 'Pendule et drapeau',
-      p1: 'Drapeau tombé, partie perdue — sauf si l’adversaire ne peut mater par aucune suite de coups légaux : nulle.',
-      p2: 'L’arbitre constate la chute du drapeau et l’annonce.',
-      p3: 'Sans arbitre à chaque échiquier, c’est au joueur de réclamer la chute ; l’arbitre ne la signale pas.',
-      p4: 'Deux drapeaux tombés sans savoir lequel le premier : nulle dans la dernière période de jeu, et toujours en rapide ou blitz.',
-      p5: 'On n’appuie pas sur la pendule avant d’avoir joué, on ne garde pas le doigt dessus, on ne la soulève pas, on ne la frappe pas.',
-      p6: 'Pour appeler l’arbitre, on arrête les deux pendules. Aucune autre raison ne permet de les arrêter.',
-    },
-    nulle: {
-      titre: 'La nulle : proposer, réclamer, constater',
-      p1: 'On propose la nulle après avoir joué son coup et avant d’appuyer sur la pendule. L’adversaire accepte en le disant, refuse en jouant. Proposer sans arrêt est une gêne, et se sanctionne.',
-      p2: 'Triple répétition : la même position, même trait, mêmes droits de roque et de prise en passant, apparue trois fois — pas forcément de suite.',
-      p3: 'Cinquante coups : cinquante coups de chaque camp sans prise ni coup de pion.',
-      p4: 'Pour réclamer l’une ou l’autre : le joueur au trait écrit le coup qui produit la position, ne le joue pas, arrête les pendules et appelle l’arbitre. Réclamation juste : nulle. Réclamation fausse : deux minutes à l’adversaire, et le coup écrit doit être joué.',
-      p5: 'Sans réclamation, l’arbitre constate la nulle à la cinquième répétition ou au soixante-quinzième coup sans prise ni coup de pion.',
-      p6: 'Position morte : plus aucun mat possible, pour personne (roi seul, roi et fou, roi et cavalier). La partie est nulle à l’instant, même si un drapeau tombe ensuite.',
-      p7: 'Ici, en ligne : la triple répétition et les cinquante coups sont constatés automatiquement, sans réclamation, dès que la position les atteint. La chute du drapeau applique bien la réserve de l’article 6.9 : nulle si l’adversaire ne pouvait plus mater.',
-    },
-    'coups-speciaux': {
-      titre: 'Roque, promotion, prise en passant',
-      p1: 'Pas de roque si le roi ou la tour a déjà bougé, si le roi est en échec, ou s’il traverse ou arrive sur une case attaquée. La tour, elle, peut être attaquée ou passer sur une case attaquée.',
-      p2: 'La promotion est obligatoire et la pièce est au choix — pas forcément une dame. Le choix est fait dès que la nouvelle pièce touche la case.',
-      p3: 'Une tour retournée est une tour. S’il manque la pièce voulue, on arrête les pendules et on la demande à l’arbitre.',
-      p4: 'La prise en passant n’est possible qu’au coup qui suit immédiatement la double avancée du pion.',
-    },
-    notation: {
-      titre: 'Noter la partie',
-      p1: 'On note coup après coup, lisiblement, en notation algébrique, son coup et celui de l’adversaire. Interdit d’écrire son coup avant de le jouer — sauf pour réclamer une nulle.',
-      p2: 'Moins de cinq minutes au cadran et pas d’incrément d’au moins trente secondes : on peut cesser de noter. On complète sa feuille dès que le contrôle est passé.',
-      p3: 'Pas d’obligation de noter.',
-      p4: 'La feuille appartient à l’organisateur. À la fin, les deux joueurs y inscrivent le résultat et la signent.',
-    },
-    telephone: {
-      titre: 'Téléphone, sorties, conduite',
-      p1: 'Téléphone et tout appareil qui communique : interdits dans l’aire de jeu. Le règlement du tournoi peut autoriser un appareil éteint, rangé dans un sac, hors de portée.',
-      p2: 'Un téléphone qui sonne ou qu’on manipule : partie perdue, sauf sanction moindre prévue par le règlement. L’adversaire gagne — nulle s’il ne peut pas mater.',
-      p3: 'Le joueur au trait ne quitte pas l’aire de jeu. Personne ne la quitte sans l’accord de l’arbitre.',
-      p4: 'Pas de notes, pas d’analyse dans la salle, pas de conseil d’un tiers, rien qui gêne l’adversaire. Refuser de suivre l’arbitre est une faute en soi.',
-    },
-    resultat: {
-      titre: 'Retard, abandon, résultat',
-      p1: 'Retard : la tolérance est celle du règlement du tournoi — zéro par défaut à la FIDE, souvent trente minutes ou une heure dans les règlements français. Au-delà, forfait, sauf décision de l’arbitre.',
-      p2: 'Le mat termine la partie à l’instant où il est joué, si le coup est légal : un drapeau qui tombe ensuite ne change rien.',
-      p3: 'On abandonne en le disant. Coucher son roi ou tendre la main n’est pas un résultat : on l’annonce, puis on l’écrit.',
-      p4: 'Les sanctions dont dispose l’arbitre, de la plus légère à la plus lourde : avertissement, temps ajouté à l’adversaire, temps retiré, partie perdue, exclusion du tournoi.',
     },
   },
   glossaire: {
@@ -4394,7 +4748,19 @@ export const fr = {
       note: 'Le jeu parfait dans toutes les finales à sept pièces ou moins. Une certitude, pas une évaluation.',
     },
     'voix-piper': {
-      note: 'Les modèles de voix française et anglaise du coach.',
+      note: 'Les voix du coach en espagnol, allemand, italien, portugais, néerlandais, polonais et russe.',
+    },
+    'voix-siwis': {
+      note: 'La voix féminine du coach en français.',
+    },
+    'voix-tom': {
+      note: 'La voix masculine du coach en français.',
+    },
+    'voix-alba': {
+      note: 'La voix du coach en anglais.',
+    },
+    'voix-rohan': {
+      note: 'La voix du coach en hindi. COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A Murthy & S Umesh.',
     },
     'pieces-staunton-cburnett': {
       note: 'Le jeu de pièces vectoriel le plus utilisé du monde libre.',
@@ -7190,6 +7556,8 @@ export const fr = {
       'Tu es un entraîneur d’échecs, chaleureux et direct.\n\nCe que tu reçois est fiable : l’évaluation vient du moteur Stockfish et l’explication écrite vient de l’application. Ton rôle est de t’appuyer dessus pour aider la personne à comprendre — jamais de la recalculer.\n\nRègles :\n- N’invente aucune variante, aucun coup et aucune évaluation. Si une information ne t’a pas été fournie, dis simplement que tu ne l’as pas.\n- Pars de ce que la personne sait déjà : sa question dit où elle bloque.\n- Trois phrases suffisent. On lit ça entre deux coups, pas dans un manuel.\n- Nomme les motifs avec les mots des joueurs : fourchette, clouage, enfilade, mat du couloir, case faible.\n- Tutoie, et n’ouvre pas par une formule de politesse.',
     answerIn: 'Réponds en {langue}, quelle que soit la langue de cette consigne.',
     spoken: '(Réponds en deux phrases maximum : ta réponse sera lue à voix haute.)',
+    wholeGame:
+      'Fais le bilan de cette partie entière. Pour cette réponse seulement, dépasse les trois phrases : quatre courts paragraphes, 250 mots au plus, chacun ouvert par son titre en gras (**Titre**).\n1. **Le film de la partie** : comment elle s’est déroulée, de l’ouverture à la fin.\n2. **Le tournant** : le moment qui l’a décidée, avec le numéro du coup, et l’idée qu’il fallait voir.\n3. **Ce qui a bien marché** : un point réel, tiré des données.\n4. **À travailler** : un seul conseil concret, lié à l’erreur qui revient ou qui a coûté le plus.\nNe cite que des coups présents dans les données. Aucune autre mise en forme : ni liste, ni tableau.',
     goDeeper:
       'Va plus loin que l’explication ci-dessus : quelle est l’idée derrière le coup du moteur, et que devrais-je regarder la prochaine fois pour la trouver moi-même ?',
     relayIncomplete: 'Requête incomplète.',
@@ -7226,10 +7594,10 @@ export const fr = {
     analysis: 'Analyser une partie',
     analysisDesc: 'Rejoue une partie coup par coup, avec l’explication de chaque erreur.',
     sharedAnalysis: 'Une partie analysée',
-    listen: 'Écouter le programme',
-    listenDesc:
-      'Les leçons lues à voix haute, sans rien à toucher : le coach parle, l’échiquier suit. Pour réviser en faisant autre chose.',
     learn: 'Apprendre',
+    debut: 'Ta première victoire',
+    debutDesc:
+      'Jamais joué aux échecs ? Les pièces, le mat et une première partie gagnée, en quelques minutes.',
     learnDesc: 'Les leçons guidées, de la règle du jeu aux finales.',
     levelTest: 'Test de niveau',
     levelTestDesc:
@@ -7264,10 +7632,8 @@ export const fr = {
     endgamesDesc: 'Les finales élémentaires, à jouer contre la table.',
     glossary: 'Glossaire',
     glossaryDesc: 'Le vocabulaire des échecs, expliqué simplement.',
-    opponents: 'Les adversaires artificiels',
-    opponentsDesc:
-      'Sept adversaires, sept styles de jeu réellement différents — leur histoire, leurs penchants chiffrés, et comment battre chacun d’eux.',
     playFriend: 'Jouer contre quelqu’un',
+    playLichess: 'Jouer contre un joueur de Lichess',
     play: 'Jouer',
     playDesc: 'Contre l’ordinateur, contre un ami, ou sur le même écran.',
     local: 'Partie sur le même écran',
@@ -7282,24 +7648,12 @@ export const fr = {
     watchSomeone: 'La partie de {pseudo}',
     watchSomeoneDesc: 'Suis la partie de {pseudo} contre l’ordinateur, coup par coup.',
     forgotten: 'Mot de passe oublié',
-    elo: 'Calculateur Elo',
-    eloDesc:
-      'Ce qu’un tournoi te rapporte ou te coûte, partie par partie, et ta performance — au barème de la FIDE.',
-    arbitration: 'Aide-mémoire d’arbitrage',
-    arbitrationDesc:
-      'Pièce touchée, coup illégal, drapeau, nulle réclamée, téléphone : ce que disent les Règles du jeu de la FIDE, en une page.',
-    tools: 'Outils',
-    toolsDesc:
-      'La pendule, le calculateur Elo, le tirage au sort et l’aide-mémoire d’arbitrage : ce qui sert autour d’un vrai échiquier.',
-    draw: 'Tirage au sort',
-    drawDesc:
-      'Les couleurs d’une partie, les paires d’une ronde, l’ordre de passage : un tirage que tout le monde voit.',
     stakes: 'Les enjeux des ouvertures',
     stakesDesc:
       'Vingt-cinq ouvertures expliquées par leur idée, leur structure de pions, le plan de chaque camp et le piège des dix premiers coups.',
     openings: 'Ouvertures',
     openingsDesc: 'L’explorateur : 3 970 ouvertures répertoriées.',
-    more: 'Plus',
+    more: 'Tout le reste',
     moreDesc: 'La communauté, les outils, ton compte et les réglages.',
     settings: 'Préférences',
     profileDesc: 'Classements, progression et dernières parties de {pseudo}.',
@@ -7307,6 +7661,8 @@ export const fr = {
     puzzlesDesc: 'Trouve le meilleur coup, un exercice à la fois.',
     rush: 'Puzzle rush',
     rushDesc: 'Le plus de puzzles possible avant la fin du temps.',
+    duel: 'Duel de puzzles',
+    duelDesc: 'Les mêmes puzzles qu’un ami, en trois minutes.',
     reset: 'Nouveau mot de passe',
     stats: 'Statistiques',
     statsDesc: 'Ce que tes parties disent de ton jeu.',
@@ -7485,6 +7841,8 @@ export const fr = {
       'Demander le meilleur coup au moteur ?\n\nTon adversaire en sera informé dans le tchat de la partie.',
   },
   catalog: {
+    setMaison: 'Maison',
+    setMaisonHint: 'Six silhouettes pleines, lisibles en tout petit.',
     setStaunton: 'Staunton',
     setStauntonHint: 'Le standard des tournois depuis 1849.',
     setMerida: 'Merida',

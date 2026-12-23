@@ -49,6 +49,7 @@ export function RelectureGuidee({
   enigme,
   essais,
   onReveler,
+  fin,
 }: {
   /** L'échiquier, fabriqué par l'écran d'analyse et partagé avec l'autre vue. */
   echiquier: ReactNode
@@ -73,6 +74,13 @@ export function RelectureGuidee({
   /** Tentatives infructueuses sur la question courante. */
   essais: number
   onReveler: () => void
+  /**
+   * Ce qui se montre au dernier coup, et pas avant.
+   *
+   * Le bilan de la partie n'a de sens qu'une fois la partie relue ; affiché dès
+   * le premier coup, il remettrait un deuxième bouton sous la phrase.
+   */
+  fin?: ReactNode
 }) {
   const t = useT()
   const style = move ? QUALITY_STYLES[move.quality] : null
@@ -199,6 +207,8 @@ export function RelectureGuidee({
         format={format}
         masque={enigme === 'ouverte'}
       />
+
+      {dernier && enigme !== 'ouverte' && fin && <div className="mt-3">{fin}</div>}
 
       {/*
         ── Les actions ──────────────────────────────────────────────

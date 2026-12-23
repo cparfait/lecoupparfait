@@ -16,6 +16,7 @@
  *    en tient compte, mais l'apprentissage prime sur le score.
  */
 
+import { Volets } from '@/components/layout/Volets.tsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import {
@@ -28,23 +29,20 @@ import {
   Swords,
   RotateCcw,
   Target,
-  Timer,
   X,
 } from 'lucide-react'
-import Link from 'next/link'
 import clsx from 'clsx'
 import { Chess } from 'chess.js'
 import type { Color, PieceSymbol, Square } from 'chess.js'
-import { motifCopy, sanToSpeech, type MotifId } from '@coupparfait/core'
+import { estParlee, motifCopy, sanToSpeech, type MotifId } from '@coupparfait/core'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
 import { Button, ButtonLink, Card, Chip, EmptyState, Spinner } from '@/components/ui/index.tsx'
 import { playMoveFor, playSound } from '@/lib/sound.ts'
-import { speak } from '@/lib/speech.ts'
+import { langueDuTexte, speak, speakMove } from '@/lib/speech.ts'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useSan } from '@/lib/notation.ts'
 import { VoiceQuickToggle } from '@/components/layout/VoiceQuickToggle.tsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Defilement } from '@/components/ui/Defilement.tsx'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { useMission } from '@/lib/daily/useMission.ts'
@@ -125,12 +123,9 @@ export default function PuzzlesPage() {
   /*
     La langue du **contenu**, et non celle de l'interface.
 
-    L'interface existe dans trente-six langues ; les explications de coups, les
-    définitions de motifs et les noms d'ouvertures sont rédigés, pas traduits,
-    et le cœur ne les produit qu'en français et en anglais. Toute frontière vers
-    le cœur passe donc par `localeDuContenu`, qui ramène les trente-quatre
-    autres à l'anglais. Sans cela, choisir le polonais produirait des phrases
-    qui n'existent pas.
+    Le cœur compose ses phrases dans une douzaine de langues ; l'interface en a
+    trois fois plus. Toute frontière vers le cœur passe donc par
+    `localeDuContenu`, qui ramène les autres à l'anglais.
   */
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const format = useSan()
@@ -441,7 +436,8 @@ export default function PuzzlesPage() {
       startedAt.current = Date.now()
 
       if (voiceEnabled) {
-        speak(board.turn() === 'w' ? t('puzzles.spokenWhite') : t('puzzles.spokenBlack'))
+        const cle = board.turn() === 'w' ? 'puzzles.spokenWhite' : 'puzzles.spokenBlack'
+        speak(t(cle), { langue: langueDuTexte(cle) })
       }
     } catch {
       setErrorMessage(t('puzzles.serviceDown'))
@@ -726,11 +722,19 @@ export default function PuzzlesPage() {
         to: expected.slice(2, 4) as Square,
         promotion: (expected[4] as PieceSymbol) ?? undefined,
       })
-      speak(t('puzzles.solutionSpoken', { coup: sanToSpeechSafe(move.san, locale) }))
+      // Le coup vient de chess.js, en notation anglaise, et `sanToSpeech` le lit
+      // comme tel. Dans une langue où l'on ne sait pas nommer les pièces, le
+      // coup seul, plutôt qu'un « knight » au milieu d'une phrase suédoise.
+      const langue = langueDuTexte('puzzles.solutionSpoken')
+      if (estParlee(langue)) {
+        speak(t('puzzles.solutionSpoken', { coup: sanToSpeech(move.san, langue) }), { langue })
+      } else {
+        speakMove(move.san)
+      }
     } catch {
       // Position inattendue : on ne montre rien plutôt que d'afficher un coup faux.
     }
-  }, [puzzle, moveIndex, fen, locale, t])
+  }, [puzzle, moveIndex, fen, t])
 
   const legalMoves = useLegalMoves(fen, status === 'playing')
 
@@ -761,71 +765,57 @@ export default function PuzzlesPage() {
   return (
     <div className="etude mx-auto w-full max-w-[1100px] px-3 py-4 [--reserve-portrait:23rem] sm:px-5 lg:py-8">
       <div className="etude-tete">
-        {/* ── Filtres et score ───────────────────────────────────────── */}
-        <div className="mb-4 flex flex-wrap items-center gap-2">
-          {/* Le titre dit où l'on est.
-
-            Il affichait « Puzzles » dans les deux cas, et proposait juste à
-            côté une manche chronométrée : rien ne distinguait le défi du jour
-            — une position unique, partagée, qui compte pour la série — d'une
-            séance d'entraînement libre. C'est ce qui rendait « Puzzle suivant »
-            crédible là où il n'y a pas de suivant. */}
-          {/* Sur téléphone, le titre et le haut-parleur tiennent la première
-              rangée, les pastilles la seconde : le bouton se retrouvait seul
-              sur sa ligne, à gauche. */}
-          <h1 className="font-display text-2xl font-bold tracking-tight max-sm:-order-2 max-sm:basis-[calc(100%-3.5rem)]">
-            {t(modeDefi ? 'puzzles.dailyPuzzle' : 'puzzles.title')}
+        <div className="flex items-center gap-3">
+          <h1 className="titre-affiche text-[2rem] sm:text-[2.4rem] paysage:text-[1.4rem]">
+            {t('puzzles.title')}
+            {modeDefi && <span className="sr-only"> : {t('puzzles.dailyPuzzle')}</span>}
           </h1>
-          {modeDefi ? (
-            <Chip tone={defiDejaFait ? 'success' : 'accent'}>
-              {defiDejaFait ? <Check size={11} aria-hidden /> : <Swords size={11} aria-hidden />}
-              {t(defiDejaFait ? 'puzzles.dailyAlreadyDone' : 'puzzles.dailyOnlyOne')}
-            </Chip>
-          ) : (
-            /* L'autre façon de travailler les mêmes puzzles : vite, et à la
-             chaîne. Elle entraîne la reconnaissance là où celle-ci entraîne la
-             recherche. */
-            <Link
-              href="/puzzles/rush"
-              className="flex h-7 items-center gap-1.5 rounded-full bg-accent/15 px-2.5 text-[12px] font-semibold text-accent transition-colors hover:bg-accent/25"
-            >
-              <Timer size={12} aria-hidden />
-              {t('puzzles.timedRun')}
-            </Link>
-          )}
-          {playerRating !== null && (
-            <Chip tone="accent">
-              <Target size={11} aria-hidden />
-              {playerRating}
-              {ratingDelta !== null && (
-                <span
-                  className={ratingDelta >= 0 ? 'text-[var(--q-best)]' : 'text-[var(--q-blunder)]'}
-                >
-                  {ratingDelta >= 0 ? ' +' : ' '}
-                  {ratingDelta}
-                </span>
-              )}
-            </Chip>
-          )}
-          {streak > 1 && (
-            <Chip tone="warning">
-              <Flame size={11} aria-hidden />
-              {t('puzzles.streakChip', { n: streak })}
-            </Chip>
-          )}
-
-          {/* La voix annonce la position et lit la solution. Le bouton est ici,
-            à côté de ce qu'il fait taire, et non dans la barre de navigation
-            où un haut-parleur ne dit pas ce qu'il coupe. */}
           {/* La bascule de vue, en tête et non sous le plateau : la rangée
               qu'elle y prenait est rendue au plateau. Le plateau la dessine
               lui-même dans cet emplacement, plein écran compris. Masqué sous
               `sm`, où le plateau n'a de toute façon pas de rangée. */}
-          <div ref={setEmplacementBascule} className="ml-auto hidden sm:block" />
-          <div className="max-sm:-order-1 max-sm:ms-auto">
+          <div ref={setEmplacementBascule} className="ms-auto hidden sm:block" />
+          {/* La voix annonce la position et lit la solution. Le bouton est ici,
+              à côté de ce qu'il fait taire, et non dans la barre de navigation
+              où un haut-parleur ne dit pas ce qu'il coupe. */}
+          <div className="max-sm:ms-auto">
             <VoiceQuickToggle />
           </div>
         </div>
+        <Volets actif={modeDefi ? '/puzzles?defi=1' : '/puzzles'} className="mb-4 paysage:hidden" />
+        {/* ── Score ──────────────────────────────────────────────────── */}
+        {(modeDefi || playerRating !== null || streak > 1) && (
+          <div className="mb-4 flex flex-wrap items-center gap-2 paysage:shrink-0 paysage:flex-nowrap">
+            {modeDefi ? (
+              <Chip tone={defiDejaFait ? 'success' : 'accent'}>
+                {defiDejaFait ? <Check size={11} aria-hidden /> : <Swords size={11} aria-hidden />}
+                {t(defiDejaFait ? 'puzzles.dailyAlreadyDone' : 'puzzles.dailyOnlyOne')}
+              </Chip>
+            ) : null}
+            {playerRating !== null && (
+              <Chip tone="accent">
+                <Target size={11} aria-hidden />
+                {playerRating}
+                {ratingDelta !== null && (
+                  <span
+                    className={
+                      ratingDelta >= 0 ? 'text-[var(--q-best)]' : 'text-[var(--q-blunder)]'
+                    }
+                  >
+                    {ratingDelta >= 0 ? ' +' : ' '}
+                    {ratingDelta}
+                  </span>
+                )}
+              </Chip>
+            )}
+            {streak > 1 && (
+              <Chip tone="warning">
+                <Flame size={11} aria-hidden />
+                {t('puzzles.streakChip', { n: streak })}
+              </Chip>
+            )}
+          </div>
+        )}
 
         {/* ── Les thèmes, sur une seule rangée ─────────────────────────────
           Douze pastilles qui se replient, cela fait quatre rangées sur un
@@ -1262,15 +1252,6 @@ export default function PuzzlesPage() {
               {t('puzzles.accountHint')}
             </p>
           )}
-
-          {/* En paysage, la colonne défile déjà et l'écran est plein : on ne
-              lui ajoute pas une liste de liens. */}
-          <AutresDeLaSection
-            section="progresser"
-            parmi={['/puzzles']}
-            colonne
-            className="paysage:hidden"
-          />
         </div>
       </div>
 
@@ -1313,18 +1294,6 @@ function sanOf(fen: string, uci: string | undefined): string | null {
   } catch {
     return null
   }
-}
-
-/**
- * Le coup de la solution, épelé pour la voix.
- *
- * Le coup arrive de chess.js, donc en notation anglaise : on l'épelle depuis
- * cette notation-là. Le traduire d'abord en français le faisait relire par la
- * synthèse, qui retombait sur le `R` partagé par les deux notations et
- * annonçait « tour prend en d 5 » un coup de roi.
- */
-function sanToSpeechSafe(san: string, locale: 'fr' | 'en'): string {
-  return sanToSpeech(san, locale, 'en')
 }
 
 /**

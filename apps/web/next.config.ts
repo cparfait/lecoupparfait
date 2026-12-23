@@ -57,11 +57,8 @@ loadRootEnv()
  *    toute façon préférable : aucune requête vers un tiers, donc aucune fuite
  *    de l'adresse IP des joueurs.
  *
- *    Cette phrase se terminait par « et l'application fonctionne hors ligne ».
- *    C'était faux : `public/sw.js` ne met **rien** en cache, par choix qu'il
- *    argumente lui-même. Auto-héberger ses polices évite une requête vers un
- *    tiers, ce qui n'est pas la même chose que se passer du réseau. Voir le
- *    README, rubrique « Ce que ça ne fait pas ».
+ *    Ce n'est pas ce qui fait marcher l'application sans réseau : cela, c'est
+ *    la copie gardée sur l'appareil. Voir `src/lib/horsLigne.ts`.
  *
  * 2. **`transpilePackages`**. Le paquet `@coupparfait/core` est consommé sous forme
  *    de TypeScript source, sans étape de compilation intermédiaire. Next doit
@@ -77,6 +74,26 @@ const nextConfig: NextConfig = {
 
   // Sortie autonome : l'image Docker n'embarque que le strict nécessaire.
   output: 'standalone',
+
+  /**
+   * Les anciennes pages-sommaires. Leurs contenus sont devenus des volets
+   * (`lib/navigation.ts`) ; les favoris et les liens déjà partagés suivent.
+   */
+  async redirects() {
+    return [
+      { source: '/plus', destination: '/moi', permanent: true },
+      { source: '/entrainer', destination: '/progresser', permanent: true },
+      { source: '/communaute', destination: '/amis', permanent: true },
+      { source: '/outils', destination: '/outils/pendule', permanent: true },
+      // Cinq fonctions retirées. Redirections provisoires : un navigateur garde
+      // une 308 pour toujours, et rien ne dit qu'aucune ne reviendra.
+      { source: '/outils/elo', destination: '/moi', permanent: false },
+      { source: '/outils/tirage', destination: '/moi', permanent: false },
+      { source: '/outils/arbitrage', destination: '/moi', permanent: false },
+      { source: '/apprendre/ecoute', destination: '/apprendre', permanent: false },
+      { source: '/jouer/adversaires/:id*', destination: '/jouer', permanent: false },
+    ]
+  },
 
   async headers() {
     return [
@@ -156,6 +173,12 @@ const nextConfig: NextConfig = {
       {
         source: '/data/:path*',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=86400, must-revalidate' }],
+      },
+      {
+        // La liste de ce qu'un appareil garde sans réseau : c'est elle qui lui
+        // apprend qu'il y a une nouvelle version.
+        source: '/hors-ligne.json',
+        headers: [{ key: 'Cache-Control', value: 'no-cache' }],
       },
       {
         // Le travailleur de service ne se met jamais en cache. C'est le seul

@@ -18,7 +18,6 @@ import { useEffect, useMemo, useState } from 'react'
 import { Crown, GraduationCap, MessageSquare, Play, Shuffle, Target } from 'lucide-react'
 import clsx from 'clsx'
 import { botLevel } from '@coupparfait/core'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Button, ButtonLink, Card, Chip, TitreDePage, Toggle } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { PALIERS, lireNiveauEstime, niveauBotPour } from '@/lib/apprendre/palier.ts'
@@ -29,11 +28,13 @@ import {
   themesPour,
   type SeancesFaites,
 } from '@/lib/game/seance.ts'
-import { useT } from '@/lib/i18n/index.tsx'
+import { enIncise } from '@/lib/i18n/incise.ts'
+import { useI18n, useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 export default function SeancePage() {
   const t = useT()
+  const { locale } = useI18n()
   const [palierId, setPalierId] = useState<string | null>(null)
   const [themeId, setThemeId] = useState<string | null>(null)
   const [commente, setCommente] = useState(true)
@@ -110,9 +111,13 @@ export default function SeancePage() {
                 )}
               >
                 <span className="block text-[12px] tabular-nums text-faint">
-                  {entree.max === Number.POSITIVE_INFINITY
-                    ? `${entree.min} +`
-                    : `${entree.min} – ${entree.max}`}
+                  {/* Isolé : en arabe, en hébreu et en persan, « 650 – 999 » se
+                      lisait « 999 – 650 ». */}
+                  <bdi dir="ltr">
+                    {entree.max === Number.POSITIVE_INFINITY
+                      ? `${entree.min} +`
+                      : `${entree.min} – ${entree.max}`}
+                  </bdi>
                 </span>
                 <span className="mt-0.5 block text-[13px] font-semibold leading-snug">
                   {t(entree.nom)}
@@ -214,7 +219,7 @@ export default function SeancePage() {
               <p className="mt-1.5 text-[14px] leading-relaxed text-muted">{t(theme.aRegarder)}</p>
               <p className="mt-3 text-[13px] font-semibold text-faint">{t('session.atTheEnd')}</p>
               <p className="mt-1.5 text-[14px] leading-relaxed text-muted">
-                {t('session.debriefPromise', { theme: t(theme.nom).toLowerCase() })}
+                {t('session.debriefPromise', { theme: enIncise(t(theme.nom), locale) })}
               </p>
             </div>
           )}
@@ -240,8 +245,6 @@ export default function SeancePage() {
           </div>
         </div>
       </Card>
-
-      <AutresDeLaSection section="jouer" />
     </div>
   )
 }

@@ -16,6 +16,7 @@
  * brutes. Le serveur ne fait que calculer.
  */
 
+import type { Locale } from '@coupparfait/core/phrases'
 import { Chess } from 'chess.js'
 import {
   OpeningBook,
@@ -41,7 +42,7 @@ export interface RunAnalysisOptions {
   startFen?: string
   depth?: number
   book?: OpeningBook | null
-  locale?: 'fr' | 'en'
+  locale?: Locale
   /**
    * Façon d'écrire les coups cités dans les explications.
    *
@@ -191,7 +192,7 @@ export async function rejouerAnalyse(options: {
   startFen?: string
   headers?: Record<string, string>
   book?: OpeningBook | null
-  locale?: 'fr' | 'en'
+  locale?: Locale
   /** Façon d'écrire les coups cités — voir `RunAnalysisOptions.notation`. */
   notation?: Notation
   lecteur?: 'w' | 'b' | null

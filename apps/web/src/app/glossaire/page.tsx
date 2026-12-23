@@ -29,7 +29,7 @@ import { BoiteTerme } from '@/components/glossaire/BoiteTerme.tsx'
 import { BoutonEcouter } from '@/components/ui/BoutonEcouter.tsx'
 import { renderBold } from '@/lib/gras.tsx'
 import { avecElements, langue, useI18n, useT } from '@/lib/i18n/index.tsx'
-import type { TranslationKey } from '@/lib/i18n/index.tsx'
+import type { Locale, TranslationKey } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 /** Ignore accents et casse : on cherche « echec » et on trouve « échec ». */
@@ -135,9 +135,21 @@ const CLE_FAMILLE: Record<string, TranslationKey> = {
   [FAMILLE_MOTIFS]: 'nav.famMotifs',
 }
 
+/**
+ * Les langues dont Chrome ne connaît pas l'ordre alphabétique.
+ *
+ * Il l'ignore en silence et trie selon la langue du système, alors que le
+ * serveur, lui, la connaît : les deux listes ne se suivaient plus, et React
+ * reconstruisait toute la page. L'ordre commun d'Unicode, celui de l'anglais,
+ * est le même des deux côtés et suit bien ces alphabets.
+ */
+const SANS_ORDRE_PROPRE: readonly Locale[] = ['is', 'hy', 'ka', 'az']
+
 export default function GlossaryPage() {
   const t = useT()
-  const bcp47 = langue(useI18n().locale).bcp47
+  const { locale } = useI18n()
+  const bcp47 = langue(locale).bcp47
+  const ordre = SANS_ORDRE_PROPRE.includes(locale) ? 'en' : bcp47
   const [query, setQuery] = useState('')
   /**
    * Le terme qu'on veut voir sur l'échiquier.
@@ -145,9 +157,12 @@ export default function GlossaryPage() {
    * L'état vit ici et non dans chaque carte : une seule boîte à la fois, et
    * elle se referme d'elle-même quand la recherche change la liste.
    */
-  const [montre, setMontre] = useState<{ cle: string; name: string; definition: string } | null>(
-    null,
-  )
+  const [montre, setMontre] = useState<{
+    cle: string
+    name: string
+    definition: string
+    cles: string[]
+  } | null>(null)
 
   /**
    * Toutes les entrées, motifs compris — et dédoublonnées.
@@ -182,6 +197,7 @@ export default function GlossaryPage() {
       cle: terme.id,
       name: t(terme.name),
       definition: t(terme.definition),
+      cles: [terme.name, terme.definition] as string[],
       family: terme.family,
     }))
     const connus = new Set(termes.map((terme) => terme.name))
@@ -190,6 +206,7 @@ export default function GlossaryPage() {
         cle: motif.id as string,
         name: tCoeur(t, motif.name),
         definition: tCoeur(t, motif.definition),
+        cles: [motif.name, motif.definition] as string[],
         family: FAMILLE_MOTIFS,
       }))
       .filter((motif) => !connus.has(motif.name))
@@ -257,10 +274,10 @@ export default function GlossaryPage() {
         // français, et l'ordre des accents change d'une langue à l'autre.
         items: filtered
           .filter((entry) => entry.family === family)
-          .sort((a, b) => a.name.localeCompare(b.name, bcp47)),
+          .sort((a, b) => a.name.localeCompare(b.name, ordre)),
       }))
       .filter((group) => group.items.length > 0)
-  }, [filtered, bcp47])
+  }, [filtered, ordre])
 
   return (
     <div className="page">
@@ -350,6 +367,7 @@ export default function GlossaryPage() {
                                 cle: entry.cle,
                                 name: entry.name,
                                 definition: entry.definition,
+                                cles: entry.cles,
                               })
                             }
                             className="group inline-flex items-center gap-1.5 text-left transition-colors hover:text-accent"
@@ -369,6 +387,7 @@ export default function GlossaryPage() {
                       <BoutonEcouter
                         quoi={entry.name}
                         texte={`${entry.name}. ${entry.definition}`}
+                        cles={entry.cles}
                         className="-mr-1 -mt-1"
                       />
                     </dt>
@@ -388,6 +407,7 @@ export default function GlossaryPage() {
         <BoiteTerme
           nom={montre.name}
           definition={montre.definition}
+          cles={montre.cles}
           position={POSITIONS_DU_GLOSSAIRE[montre.cle]!}
           onFermer={() => setMontre(null)}
         />

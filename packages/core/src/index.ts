@@ -28,6 +28,12 @@ export * from './classify.ts'
 // Explications en langue naturelle
 export * from './explain.ts'
 
+// Les mêmes phrases, dans les langues servies par une table
+export * from './phrases.ts'
+
+// Ce qui se dit à voix haute, langue par langue
+export * from './parole.ts'
+
 // Classements Elo et Glicko-2
 export * from './rating.ts'
 
@@ -39,7 +45,6 @@ export * from './uci.ts'
 
 // Adversaires artificiels
 export * from './bots.ts'
-export * from './plausibilite.ts'
 
 // Mode carrière : chapitres, expérience, rangs, hauts faits
 export * from './carriere.ts'
@@ -64,6 +69,12 @@ export * from './notifications.ts'
 
 // Erreurs à revoir : relevé et boîtes de Leitner
 export * from './revision.ts'
+
+// Le bilan du coach sur les parties jouées ailleurs
+export * from './coach.ts'
+
+// Duel de puzzles : phases, jugement, vainqueur
+export * from './duel.ts'
 
 // Position de départ standard.
 export const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'

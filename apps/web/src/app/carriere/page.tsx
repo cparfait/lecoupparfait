@@ -46,8 +46,8 @@ import { BoiteConfirmation } from '@/components/ui/BoiteConfirmation.tsx'
 import { Celebration, type Gains } from '@/components/carriere/Celebration.tsx'
 import { recommencerCarriere, useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { detailDEtape, libelleDeSuite, titreDEtape } from '@/lib/carriere/textes.ts'
-import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { useT } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 export default function CarrierePage() {
@@ -278,14 +278,14 @@ function Bandeau({
           className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
         >
           <Star size={13} className="text-[var(--q-inaccuracy)]" aria-hidden />
-          {etoiles} / {CHAPITRES.length * 3}
+          {deGaucheADroite(`${etoiles} / ${CHAPITRES.length * 3}`)}
         </span>
         <span
           title={t('career.badgesTitle')}
           className="inline-flex items-center gap-1.5 rounded-full bg-surface-strong px-2.5 py-1 font-semibold tabular-nums text-muted"
         >
           <Medal size={13} className="text-[var(--accent-text)]" aria-hidden />
-          {progression.badges.length} / {HAUTS_FAITS.length}
+          {deGaucheADroite(`${progression.badges.length} / ${HAUTS_FAITS.length}`)}
         </span>
         <button
           type="button"
@@ -461,7 +461,7 @@ function LigneRepliee({
 
       <div className="min-w-0 flex-1">
         <p className={clsx('truncate text-sm font-semibold', verrouille && 'text-muted')}>
-          {chapitre.numero}. {chapitre.titre}
+          {chapitre.numero}. {tCoeur(t, chapitre.titre)}
         </p>
         <p className="truncate text-[12px] text-faint">
           {tCoeur(t, personnalite.name)} · {elo} Elo
@@ -519,13 +519,6 @@ function CarteCourante({
           carte : sans lui, la teinte ne servirait à rien. */}
       <div className="h-1" style={{ background: chapitre.teinte }} aria-hidden />
 
-      <div
-        className="pointer-events-none absolute inset-0"
-        style={{
-          background: `radial-gradient(80% 45% at 100% 0%, color-mix(in oklab, ${chapitre.teinte} 34%, transparent), transparent 75%)`,
-        }}
-        aria-hidden
-      />
       <div className="relative p-4">
         <div className="flex items-start gap-3">
           <span
@@ -543,9 +536,11 @@ function CarteCourante({
               {t('career.chapterOf', { n: chapitre.numero, total: CHAPITRES.length })}
             </p>
             <h2 className="font-display text-[1.35rem] font-bold leading-tight tracking-tight">
-              {chapitre.titre}
+              {tCoeur(t, chapitre.titre)}
             </h2>
-            <p className="mt-1 text-[14px] leading-snug text-muted">{chapitre.objectif}</p>
+            <p className="mt-1 text-[14px] leading-snug text-muted">
+              {tCoeur(t, chapitre.objectif)}
+            </p>
           </div>
         </div>
 
@@ -581,20 +576,17 @@ function CarteCourante({
               </span>
               {etape.total > 1 && (
                 <span className="shrink-0 text-[12px] tabular-nums text-faint">
-                  {etape.fait} / {etape.total}
+                  {deGaucheADroite(`${etape.fait} / ${etape.total}`)}
                 </span>
               )}
             </li>
           ))}
         </ul>
 
-        <div
-          className="mt-3 flex items-center gap-2 rounded-[var(--radius-sm)] px-3 py-2"
-          style={cadreDuPortrait(TEINTES_ADVERSAIRES[personnalite.id])}
-        >
+        <div className="mt-3 flex items-center gap-3">
           {/* Le portrait, comme sur l'écran de partie et la fiche : l'emoji
               n'est plus qu'un secours, quand l'image manque. */}
-          <PortraitAdversaire personality={personnalite} size={64} className="-my-1" />
+          <PortraitAdversaire personality={personnalite} size={48} />
           <span className="min-w-0 flex-1">
             <span className="block truncate text-[14px] font-medium">
               {tCoeur(t, personnalite.name)} · {elo} Elo
@@ -650,7 +642,7 @@ function HautsFaits({ obtenus }: { obtenus: string[] }) {
           return (
             <div
               key={fait.id}
-              title={fait.condition}
+              title={tCoeur(t, fait.condition)}
               className={clsx(
                 'flex items-center gap-2 rounded-[var(--radius-sm)] border px-2 py-1.5',
                 acquis
@@ -670,10 +662,10 @@ function HautsFaits({ obtenus }: { obtenus: string[] }) {
                     !acquis && 'text-faint',
                   )}
                 >
-                  {fait.nom}
+                  {tCoeur(t, fait.nom)}
                 </span>
                 <span className="block truncate text-[12px] leading-tight text-faint">
-                  {fait.condition}
+                  {tCoeur(t, fait.condition)}
                 </span>
               </span>
             </div>

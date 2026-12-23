@@ -33,8 +33,10 @@ import {
 import { getEngine } from '@/lib/engine/client.ts'
 import { depuis, oublierPartieEnCours, type PartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { avecElements, langue, useI18n, useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
+import { useSansReseau } from '@/lib/reseau.ts'
 import { useFetchJson } from '@/lib/useFetchJson.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { palierPour } from '@/lib/apprendre/palier.ts'
@@ -93,7 +95,7 @@ function libelleCadence(id: string, t: ReturnType<typeof useT>): string {
   if (cadence.initial <= 0) return t('computer.tcUnlimited')
   const minutes = Math.round(cadence.initial / 60)
   return cadence.increment > 0
-    ? t('computer.tcIncrement', { m: minutes, s: cadence.increment })
+    ? deGaucheADroite(t('computer.tcIncrement', { m: minutes, s: cadence.increment }))
     : t('computer.tcMinutes', { m: minutes })
 }
 
@@ -104,6 +106,7 @@ export function SetupScreen({
   onReprendre,
   suggererNiveau = false,
   personnaliteVoulue = null,
+  niveauVoulu = null,
 }: {
   initial: Setup
   onStart: (setup: Setup) => void
@@ -125,6 +128,8 @@ export function SetupScreen({
    * refuserait de sortir des paliers de Mirage serait une barre cassée.
    */
   personnaliteVoulue?: BotPersonalityId | null
+  /** Échelon demandé par l'adresse. Il l'emporte sur les suggestions. */
+  niveauVoulu?: number | null
 }) {
   const t = useT()
   const bcp47 = langue(useI18n().locale).bcp47
@@ -153,6 +158,8 @@ export function SetupScreen({
   // guetteur de défis et cet écran en faisaient trois, à chaque navigation.
   const identite = useIdentite()
   const connecte = identite === undefined ? null : identite !== null
+  // Une partie classée se joue avec le serveur : sans réseau, pas de classement.
+  const coupe = useSansReseau()
 
   // Le mode commenté n'est pas un réglage de la partie mais une préférence
   // durable : on le lit et on l'écrit là où il vit, pour que le bouton de la
@@ -233,14 +240,17 @@ export function SetupScreen({
     setLevel((actuel) => niveauProche(personnaliteVoulue, actuel))
   }, [personnaliteVoulue])
   useEffect(() => {
-    if (!suggererNiveau || toucheRef.current) return
+    if (niveauVoulu !== null && !toucheRef.current) setLevel(niveauVoulu)
+  }, [niveauVoulu])
+  useEffect(() => {
+    if (!suggererNiveau || toucheRef.current || niveauVoulu !== null) return
     if (!progress?.tracked || progress.defeated < 1) return
     const habituel = Math.min(BOT_LEVELS.length, progress.defeated)
     // Venu d'une fiche, on garde l'adversaire demandé et l'on approche
     // seulement la force habituelle : la progression ne doit pas défaire le
     // clic sur « Jouer contre Mirage ».
     setLevel(personnaliteVoulue ? niveauProche(personnaliteVoulue, habituel) : habituel)
-  }, [progress, suggererNiveau, personnaliteVoulue])
+  }, [progress, suggererNiveau, personnaliteVoulue, niveauVoulu])
 
   const bot = botLevel(level)
   const personality = BOT_PERSONALITIES[bot.personality]
@@ -533,7 +543,11 @@ export function SetupScreen({
                     catégorie (⚡, 🐇, 🐢, ✉️) : il redisait la durée en image,
                     et quatre couleurs d'émoji sur une ligne faisaient plus de
                     bruit que tout le reste de l'écran. La phrase dessous dit
-                    ce que vaut la cadence choisie. */}
+                    ce que vaut la cadence choisie.
+
+                    Un libellé long passe à la ligne : « Sans limite » tient
+                    en français, « Без ограничений » non, et d'un seul tenant il
+                    poussait toute la page hors d'un téléphone de 360 px. */}
                 <div
                   role="radiogroup"
                   aria-label={t('friendGame.timeControl')}
@@ -549,7 +563,7 @@ export function SetupScreen({
                         aria-checked={choisie}
                         onClick={() => setTimeControlId(cadenceProposee.id)}
                         className={clsx(
-                          'min-h-11 whitespace-nowrap rounded-[var(--radius-sm)] border px-1 text-[13px] font-semibold tabular-nums transition-colors',
+                          'min-h-11 min-w-0 hyphens-auto break-words rounded-[var(--radius-sm)] border px-1 text-[13px] font-semibold leading-tight tabular-nums transition-colors',
                           choisie
                             ? 'border-accent bg-accent/15 text-ink ring-1 ring-accent'
                             : 'border-line bg-surface text-muted hover:bg-surface-hover hover:text-ink',
@@ -662,14 +676,16 @@ export function SetupScreen({
               <Toggle
                 label={t('friendGame.ratedLabel')}
                 description={
-                  connecte === false
-                    ? t('computer.ratedNeedsAccount')
-                    : seanceActive
-                      ? t('computer.ratedSession')
-                      : t('computer.ratedHint')
+                  coupe
+                    ? t('horsLigne.ratedNeedsNetwork')
+                    : connecte === false
+                      ? t('computer.ratedNeedsAccount')
+                      : seanceActive
+                        ? t('computer.ratedSession')
+                        : t('computer.ratedHint')
                 }
-                checked={classee && connecte !== false && !seanceActive}
-                disabled={connecte === false || seanceActive}
+                checked={classee && !coupe && connecte !== false && !seanceActive}
+                disabled={coupe || connecte === false || seanceActive}
                 onChange={setClassee}
               />
             </div>
@@ -692,7 +708,7 @@ export function SetupScreen({
                 cadence: libelleCadence(timeControlId, t),
                 mode: seanceRetenue
                   ? t('computer.summarySession', { theme: t(seanceRetenue.theme.nom) })
-                  : classee && connecte === true
+                  : classee && !coupe && connecte === true
                     ? t('computer.summaryRated')
                     : commentaryMode
                       ? t('computer.summaryCoach')
@@ -716,7 +732,7 @@ export function SetupScreen({
                 color,
                 timeControlId,
                 human: humainRetenu,
-                classee: classee && connecte === true && !seanceRetenue,
+                classee: classee && !coupe && connecte === true && !seanceRetenue,
                 seance: seanceRetenue,
               })
             }
