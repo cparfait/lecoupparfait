@@ -666,6 +666,57 @@ export const es: Traduction = {
     tryMore: 'Todavía no: {n} intentos. La respuesta te espera si prefieres verla.',
   },
 
+  career2: {
+    pointsSuffix: 'pts de carrera',
+    pointsAria: 'Puntos de carrera: {n}',
+    pointsBefore: '{n} pts para {rang}',
+    rankProgress: 'Progreso en el rango',
+    lastRank: 'Último rango: no hay nada por encima.',
+    oldScale:
+      'Puntos registrados con una escala anterior, que el desglose de arriba no puede reconstruir.',
+    dayPointsNote:
+      'Los «puntos de hoy» de la tarjeta Hoy son otro contador: suman tus misiones del día, sobre {total}, y vuelven a cero a medianoche.',
+    seeCareerMap: 'Ver el mapa de la carrera',
+    scale:
+      'Una lección vale {lecon}, un puzle de carrera {puzzle}, una victoria en duelo {victoire}. Un capítulo terminado da {chapitre}, más {etoile} por estrella, y las estrellas se ganan acertando {sansAide}.',
+    noHelp: 'sin ayuda',
+    xpLines: {
+      lecon: 'lecciones seguidas',
+      leconOne: 'lección seguida',
+      puzzle: 'puzles resueltos',
+      puzzleOne: 'puzle resuelto',
+      victoire: 'victorias en duelo',
+      victoireOne: 'victoria en duelo',
+      chapitre: 'capítulos terminados',
+      chapitreOne: 'capítulo terminado',
+      etoile: 'estrellas ganadas',
+      etoileOne: 'estrella ganada',
+    },
+    steps: {
+      lecon: 'La lección',
+      leconDetail: 'De dos a cinco minutos, en el tablero',
+      puzzles: 'El entrenamiento',
+      puzzlesDetail: '{n} puzles sobre el tema',
+      puzzlesDetailOne: '{n} puzle sobre el tema',
+      duel: 'El duelo',
+      duelDetail: '{n} victorias por lograr',
+      duelDetailOne: '{n} victoria por lograr',
+      bilan: 'El balance',
+    },
+    nextLesson: 'Empezar la lección',
+    nextPuzzles: 'Ir a los puzles',
+    morePuzzles: '{n} puzles más',
+    morePuzzlesOne: '{n} puzle más',
+    nextDuel: 'Enfrentarse al rival',
+    moreDuel: 'Una victoria más',
+    pointsTowards: '{acquis} / {requis} puntos para {rang}',
+    maxRank: 'Rango máximo alcanzado',
+    pointsWord: 'puntos',
+    newRank: 'Nuevo rango: {rang}',
+    starsOutOf3: '{n}/3 estrellas',
+    starsOutOf3One: '{n}/3 estrellas',
+  },
+
   moves: {
     start: 'Inicio',
     previous: 'Jugada anterior',
@@ -682,7 +733,7 @@ export const es: Traduction = {
 
   gate: {
     stillFree:
-      'Jugar, aprender, resolver puzzles y analizar tus partidas sigue siendo libre, sin crear nada. La cuenta es gratuita: un nombre, una contraseña, y el correo es opcional.',
+      'Jugar, aprender, resolver problemas y analizar tus partidas sigue siendo libre, sin crear nada. La cuenta es gratuita: un nombre, una contraseña, y el correo es opcional.',
     lookAnyway: 'Mirar de todos modos',
   },
 
@@ -1116,12 +1167,41 @@ export const es: Traduction = {
   learn: {
     title: 'Aprender',
     subtitle: 'Lecciones guiadas, a tu ritmo, con un tablero y una voz.',
+    pageTitle: 'Aprender ajedrez',
+    intro:
+      '{lecons} lecciones guiadas, {etapes} pasos y una voz que explica cada jugada. Puedes empezar sin saber nada: la primera lección parte de un tablero vacío.',
+    yourProgress: 'Tu progreso',
+    lessonsOf: '{faites} / {total} lecciones',
+    resumeWhere: 'Sigue donde lo dejaste',
+    whereToStart: 'Por dónde empezar',
+    chapterN: 'capítulo {n}',
+    stepOf: 'paso {n} / {total}',
+    stepsCount: '{n} pasos',
     chaptersCount: 'capítulos: {n}',
+    expandAll: 'Desplegar todo',
+    collapseAll: 'Plegar todo',
     chapterHeading: 'Capítulo {n}',
+    doneOf: '{faites} / {total} hechas',
+    resumable: 'se puede retomar',
+    totalHours:
+      'Unas {n} horas de contenido en total. Ninguna lección está bloqueada: ve adonde quieras, en el orden que quieras.',
     palierTitle: 'Tu nivel',
+    palierBlurb:
+      'El programa ordenado por lo que más puntos te cuesta a tu nivel, y los motivos que de verdad se te escapan.',
+    palierDetail: 'Según tu puntuación o una prueba de doce posiciones',
     principesTitle: 'Principios y lista de control',
+    principesBlurb:
+      'Cuatro preguntas antes de cada jugada y los principios de las tres fases, cada uno con su excepción.',
+    principesDetail: 'La lista también se muestra durante tus partidas',
     ecouteTitle: 'Escuchar el programa',
+    ecouteBlurb:
+      'Las lecciones leídas en voz alta, sin tocar nada. Para repasar mientras haces otra cosa.',
+    ecouteDetail: '{etapes} pasos, uno tras otro',
     seanceTitle: 'Sesión de entrenamiento',
+    seanceShort: 'una partida en torno a un solo tema',
+    seanceBlurb:
+      'Una partida con un tema anunciado antes de empezar y un repaso que te dice dónde apareció.',
+    seanceDetail: 'Rival adaptado a tu nivel',
     chapters: 'Capítulos',
     lessons: 'lecciones',
     minutes: 'min',
@@ -1164,7 +1244,7 @@ export const es: Traduction = {
     levelTest: 'Prueba de nivel',
     levelTestBlurb:
       'Doce posiciones, más difíciles o más fáciles según tus respuestas. Al final, un nivel estimado y lo que conviene trabajar.',
-    levelTestDetail: 'Seis minutos · no afecta ni a tu Elo ni a tu puntuación de puzzles',
+    levelTestDetail: 'Seis minutos · no afecta ni a tu Elo ni a tu puntuación de problemas',
   },
 
   progress: {
@@ -1172,14 +1252,14 @@ export const es: Traduction = {
     intro:
       'Las lecciones y la carrera para aprender, las posiciones para practicar, las referencias a mano. Tu nivel te dice por dónde empezar.',
     metaDesc:
-      'Tu nivel, la prueba de nivel, las lecciones guiadas, la carrera y los puzzles, en un solo lugar.',
+      'Tu nivel, la prueba de nivel, las lecciones guiadas, la carrera y los problemas, en un solo lugar.',
     palier: 'Tu nivel',
     palierBlurb: 'Lo que más puntos cuesta en tu nivel y los motivos que se te escapan.',
     palierDetail: 'Según tu puntuación o la prueba de nivel',
     levelTest: 'Prueba de nivel',
     levelTestBlurb:
       'Posiciones más o menos difíciles según tus respuestas. Al final, un nivel y qué trabajar.',
-    levelTestDetail: 'No afecta ni a tu Elo ni a tu puntuación de puzzles',
+    levelTestDetail: 'No afecta ni a tu Elo ni a tu puntuación de problemas',
     lessons: 'Lecciones guiadas',
     lessonsBlurb: 'Un tablero, una voz que explica cada jugada y nada bloqueado.',
     lessonsDetail: '{n} lecciones, de las reglas al repertorio de aperturas',
@@ -1468,9 +1548,56 @@ export const es: Traduction = {
   },
 
   coach: {
+    nav: 'Mi entrenador',
+    navHint: 'Sigue tus partidas de Chess.com y Lichess',
+    metaTitle: 'Mi entrenador',
+    metaDesc:
+      'El entrenador lee tus partidas de Chess.com y Lichess, las analiza y te dice qué trabajar.',
+    title: 'Mi entrenador',
+    intro: 'Analiza tus partidas de Chess.com y Lichess, incluso cuando no estás.',
+    gateTitle: 'El entrenador necesita una cuenta',
+    gateWhy: 'Guarda tus partidas y tus errores a tu nombre.',
+    gain1: 'Tus partidas de Chess.com y Lichess, analizadas solas',
+    gain2: 'Tus errores, listos para repasar',
+    gain3: 'Lo primero que hay que trabajar',
+    loadFailed: 'No se puede contactar con tu entrenador.',
+    saveFailed: 'Ahora mismo no se puede cambiar.',
+    toWorkOn: 'Para trabajar',
     opening: 'Apertura',
+    middlegame: 'Medio juego',
     endgame: 'Final',
+    adviceOpening: 'Es al principio de la partida donde más pierdes.',
+    adviceMiddlegame: 'Es en mitad de la partida donde más pierdes.',
+    adviceEndgame: 'Es al final de la partida donde más pierdes.',
+    trainOpening: 'Practicar mis aperturas',
+    trainMiddlegame: 'Resolver puzles',
+    trainEndgame: 'Jugar finales',
+    yourMistakes: 'Tus errores',
+    nothingStandsOut: 'Nada que señalar',
+    keepPlaying: 'Sigue jugando: tu entrenador dirá más con más partidas.',
+    review: 'Repasar mis {n} errores',
+    reviewOne: 'Repasar mi error',
+    won: 'Ganadas',
+    drawn: 'Tablas',
+    lost: 'Perdidas',
+    accuracy: 'Precisión',
+    lastGames: 'Últimas partidas',
+    noMistake: 'sin errores',
+    mistakes: '{n} errores',
+    mistakesOne: '1 error',
+    accounts: 'Cuentas seguidas',
+    follow: 'Seguir',
     stop: 'Parar',
+    stopAria: 'Dejar de seguir {service}',
+    homeLink: 'Mi entrenador · {n} errores por repasar',
+    homeLinkOne: 'Mi entrenador · 1 error por repasar',
+    followThis: 'Que el entrenador siga mis partidas',
+    unknownPlayer: 'Nombre no encontrado.',
+    stateWaiting: 'El entrenador busca tus partidas…',
+    stateAnalysing: 'Analizando {n} partidas…',
+    stateAnalysingOne: 'Analizando 1 partida…',
+    stateUpToDate: 'Al día',
+    stateTrouble: 'Sin respuesta, lo volverá a intentar.',
   },
 
   revoir: {
@@ -1642,6 +1769,45 @@ export const es: Traduction = {
     gameOver: 'Partida terminada: {resultat}.',
   },
 
+  endgames: {
+    configurations: '{n} configuraciones',
+    solvedOf: '{n} / {total} resueltos',
+    drawHeld: '¡Tablas aguantadas!',
+    missingBase: 'Finales no disponibles',
+    source: 'Posiciones tomadas de {depot}, con licencia GPL-3.0.',
+    missingBaseHint: 'Los finales volverán pronto. Inténtalo de nuevo en un momento.',
+    title: 'Entrenamiento de finales',
+    intro:
+      '{n} posiciones clasificadas. Se te da un objetivo, ganar o aguantar las tablas, y el ordenador se defiende lo mejor que puede. Hay que jugarlo hasta el final: no hay solución que recitar.',
+    yourObjective: 'Tu objetivo',
+    piecesCount: '{n} piezas',
+    solved: 'final resuelto',
+    difficultyOf: 'dificultad {n}/5',
+    spokenDraw: 'Juegas con {couleur}. Aguanta las tablas.',
+    spokenMate: ' Hay mate en {n} jugadas como mínimo.',
+    playAndWin: 'Juegas con {couleur}. Gana esta posición.{mat}',
+    allFamilies: 'Todas las familias',
+    win: 'Ganar',
+    holdDraw: 'Aguantar las tablas',
+    mateIn: ' · mate en {n}',
+    winWithMate: 'Ganar: mate en {n} jugadas como mínimo',
+    wonMessage: 'Ganado. La técnica ya es tuya.',
+    drawnMessage: 'Tablas aguantadas. Justo lo que hacía falta.',
+    thisExercise: 'este ejercicio',
+    listenInstruction: 'Escuchar la consigna',
+    youPlay:
+      'Juegas con {couleur}. El ordenador se defiende lo mejor que sabe: no te regalará nada.',
+    won: '¡Ganado!',
+    missed: 'Objetivo fallado',
+    lost: 'Posición perdida',
+    retryWin:
+      'La posición estaba ganada. Repítela: en un final, basta una imprecisión para echarlo todo a perder.',
+    retryDraw: 'Había que aguantar. Inténtalo de nuevo buscando la casilla exacta para tu rey.',
+    acquired: 'Técnica adquirida. Pasa a la posición siguiente, un punto más difícil.',
+    fiftyMoves:
+      'Se aplica la regla de los cincuenta movimientos: si no progresas, la partida se declara tablas, lo que es un fracaso cuando el objetivo es ganar.',
+  },
+
   clock: {
     noMove: 'Ninguna jugada registrada.',
     noMoveHint: 'Conecta un tablero electrónico para que la partida se escriba sola.',
@@ -1767,16 +1933,39 @@ export const es: Traduction = {
 
   career: {
     tag: 'Modo carrera',
+    intro:
+      'De «saber cómo se mueven las piezas» a «una partida entera sin red». Cada capítulo tiene una lección, cinco puzles y un rival elegido por lo que te obliga a trabajar.',
     needsAccount: 'La carrera guarda tu lugar.',
     needsAccountHint:
       'Hace falta una cuenta para guardar tu avance por los doce capítulos. Es gratis: un nombre de usuario y una contraseña.',
+    restartConfirm: '¿Volver a empezar la carrera desde el primer capítulo?',
+    restartHint: 'Se borrarán tus estrellas, puntos y logros de la carrera.',
+    restartAction: 'Volver a empezar',
+    restarted: 'Carrera reiniciada.',
+    restartFailed: 'No se ha podido reiniciar.',
     finished: 'Carrera terminada.',
+    finishedHint:
+      'Los doce capítulos quedan atrás. Lo que sigue se juega contra personas: ahí empiezan las verdaderas sorpresas.',
+    challengeSomeone: 'Desafiar a alguien',
+    doItAllAgain: 'Rehacerlo todo',
+    restart: 'Reiniciar',
     starsTitle: 'Estrellas ganadas en todos los capítulos',
     badgesTitle: 'Logros desbloqueados',
+    losingStreak: '{n} derrotas seguidas: pasa.',
+    easedBefore: 'El rival baja a',
+    easedAfter:
+      'en este intento, lo justo para volver a situarte. Repasar la lección suele ayudar más que otra partida: ahí se explica lo que te cuesta puntos.',
+    easedNone:
+      'Tu rival ya es el más débil de la escala: no hay otro más suave. Repasar la lección suele ayudar más que otra partida: ahí se explica lo que te cuesta puntos.',
     reviewLesson: 'Repasar la lección',
     playAnyway: 'Jugar igualmente',
     comingUp: 'próximamente',
+    starsOf3: '{n}/3 estrellas',
     chapterOf: 'Capítulo {n} de {total}',
+    allDone: 'Todo hecho: se abre el capítulo siguiente.',
+    streakNote: '{n} derrota: no te resta, solo las victorias te hacen avanzar.',
+    streakNotePlural: '{n} derrotas: no te restan, solo las victorias te hacen avanzar.',
+    badges: 'Logros · {obtenus} / {total}',
   },
 
   friends: {
@@ -2732,6 +2921,7 @@ export const es: Traduction = {
     board: 'Tablero',
     pointsCount: '{n} puntos',
     careerWord: 'de carrera',
+    careerSuffix2: 'pts de carrera',
     deadLink: 'Este enlace no lleva a ninguna parte',
     deadLinkHint: 'Puede que el análisis ya no se comparta o que el enlace esté incompleto.',
     howRatingWorks: 'Cómo se calcula esta puntuación',
@@ -3086,6 +3276,7 @@ export const es: Traduction = {
     password: 'Contraseña',
     onlineMeasure: 'En línea',
     toFix: 'Por corregir',
+    recentGames: 'Últimas partidas',
     white: 'Blancas',
     black: 'Negras',
     deleteGame: 'Eliminar esta partida',
