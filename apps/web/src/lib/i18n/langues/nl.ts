@@ -184,6 +184,25 @@ export const nl: Traduction = {
 
   credits: {
     title: 'Credits en licenties',
+    engines: 'Engines en regels',
+    datasets: 'Gegevens',
+    assets: 'Beeld en geluid',
+    libraries: 'Bibliotheken',
+    intro:
+      'Le Coup Parfait zou niet bestaan zonder het vrije werk van anderen. Alles hieronder wordt volgens zijn licentie hergebruikt, en deze pagina hoort daarbij: meerdere licenties eisen uitdrukkelijk naamsvermelding.',
+    licenceTitle: 'De licentie van Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait valt onder de',
+    licenceStrong: 'GNU Affero General Public License v3 of later',
+    licenceAfter:
+      '. Dat is geen toeval: Stockfish valt onder de GPL, en elk werk dat het bevat moet een verenigbare licentie kiezen. De AGPL voegt een beslissende bepaling toe voor een onlinedienst: wie een aangepaste versie host, moet de broncode publiceren.',
+    licenceConcretely:
+      'In de praktijk: je mag het gebruiken, aanpassen, voor je vrienden hosten en verder verspreiden. De enige plicht is dat de volgenden hetzelfde mogen.',
+    nonCommercialBefore: 'Stukkensets onder de licentie',
+    nonCommercialAfter:
+      '(niet-commercieel gebruik) zijn bewust weggelaten, hoe mooi ze ook zijn: hun bepaling zou vrije verspreiding onmogelijk maken.',
+    moreAboutProject: 'Meer over het project',
+    by: 'door {auteur}',
+    librariesCount: 'De {n} bibliotheken die in de app zitten.',
   },
 
   play: {
@@ -2654,7 +2673,44 @@ export const nl: Traduction = {
   },
 
   about: {
+    licence: 'Vrije software · AGPL-3.0',
+    title: 'Over Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait is een schaakplatform dat gemaakt is om te',
+    whatStrong: 'leren',
+    whatAfter:
+      ', niet alleen om te spelen. Het verschil zit in één ding: als je een fout maakt, toont het programma niet zomaar een getal, het zegt wat je gemist hebt, in de woorden die schakers gebruiken.',
+    freeTitle: 'Waarom het gratis is',
+    free1:
+      'Omdat hier niets duur is. De engine, Stockfish, is vrij en gratis. De gegevens over openingen en puzzels zijn publiek domein, geschonken door Lichess. De stukken en geluiden hebben een vrije licentie. De stem komt van een vrij model op deze server of van je besturingssysteem: geen van beide gaat via een betaalde dienst.',
+    free2:
+      'Alleen de hosting blijft over, en deze app is gemaakt voor een bescheiden machine. Dus geen betaalde functies, geen abonnement, geen daglimiet, en niets daarvan staat voor later gepland.',
+    dataTitle: 'Wat er met je gegevens gebeurt',
+    data1:
+      'Geen trackers, geen reclame, geen bezoekersmeting. De lettertypen komen van deze server, juist zodat je IP-adres nergens anders heen gaat. Wat er toch uitgaat, en alleen als je het gebruikt (eindspelen naar de tabellen van Lichess, import van je partijen, AI-assistent, meldingen), staat in het privacybeleid.',
+    data2:
+      'Je voorkeuren staan in je browser. Maak je een account, dan bewaren we je gebruikersnaam, een hash van je wachtwoord, je ratings, je partijen en je voortgang. Het e-mailadres is optioneel en dient alleen om een vergeten wachtwoord te herstellen. Je account kun je altijd verwijderen.',
+    privacyLink: 'Het privacybeleid lezen',
     howTitle: 'Hoe het werkt',
+    how1: 'Twee engines werken samen. In je browser geeft een WebAssembly-versie van Stockfish na elke zet meteen een oordeel, zonder iets te versturen. Op de server draait een native versie op volle kracht voor complete partijanalyses.',
+    how2Before: 'De uitleg komt niet van een taalmodel maar van een',
+    how2Strong: 'meetkundige analysator',
+    how2After:
+      "die voor dit project is geschreven: hij herkent op het bord vorken, penningen, röntgenaanvallen, vrijpionnen en voorposten, zo'n veertig motieven, en schrijft op basis daarvan. Daardoor is alles wat hij zegt op het bord te controleren, en geeft dezelfde stelling altijd dezelfde uitleg.",
+    selfHostTitle: 'Host het zelf',
+    selfHostBefore:
+      'De code valt onder de AGPL. Je kunt hem downloaden, aanpassen en thuis draaien: één',
+    selfHostAfter:
+      'is genoeg. Zo is het zelfs bedoeld: een eigen plek voor jou en je vrienden, onafhankelijk van iedereen.',
+    numbersTitle: 'In cijfers',
+    openings: 'benoemde openingen',
+    puzzles: 'tactische puzzels',
+    lessons: 'begeleide lessen',
+    levels: 'niveaus van tegenstanders',
+    personalities: 'persoonlijkheden, elk met een eigen stijl',
+    chapters: 'carrièrehoofdstukken',
+    words: 'begrippen in gewone taal',
+    tablebases: 'stukken: perfect gespeelde eindspelen',
+    credits: 'Credits en licenties van de gebruikte bronnen',
   },
 
   lesson: {

@@ -156,6 +156,25 @@ export const et: Traduction = {
 
   credits: {
     title: 'Tänud ja litsentsid',
+    engines: 'Mootorid ja reeglid',
+    datasets: 'Andmed',
+    assets: 'Graafika ja helid',
+    libraries: 'Teegid',
+    intro:
+      "Le Coup Parfait'd poleks ilma teiste vaba tööta. Kõike allolevat kasutatakse vastavalt litsentsile ja see leht on osa sellest: mitu litsentsi nõuab otsesõnu autori nimetamist.",
+    licenceTitle: "Le Coup Parfait' litsents",
+    licenceBefore: 'Le Coup Parfait on avaldatud litsentsiga',
+    licenceStrong: 'GNU Affero General Public License v3 või uuem',
+    licenceAfter:
+      '. Valik pole juhuslik: Stockfish on GPL-i all ja iga teos, mis seda sisaldab, peab valima ühilduva litsentsi. AGPL lisab veebiteenusele otsustava tingimuse: muudetud versiooni majutaja peab avaldama selle lähtekoodi.',
+    licenceConcretely:
+      'Tegelikkuses: võid seda kasutada, muuta, sõprade jaoks majutada ja edasi levitada. Ainus kohustus on lubada järgmistel sama teha.',
+    nonCommercialBefore: 'Malendikomplektid litsentsiga',
+    nonCommercialAfter:
+      '(mitteäriline kasutus) on teadlikult välja jäetud, olgu nad kui tahes ilusad: see tingimus muudaks vaba levitamise võimatuks.',
+    moreAboutProject: 'Rohkem projektist',
+    by: 'autor: {auteur}',
+    librariesCount: 'Rakendusse kuuluvad {n} teeki.',
   },
 
   play: {
@@ -2517,7 +2536,44 @@ export const et: Traduction = {
   },
 
   about: {
+    licence: 'Vaba tarkvara · AGPL-3.0',
+    title: "Le Coup Parfait'st",
+    whatBefore: 'Le Coup Parfait on maleplatvorm, mis on loodud',
+    whatStrong: 'õppimiseks',
+    whatAfter:
+      ', mitte ainult mängimiseks. Erinevus on ühes asjas: kui sa eksid, ei näita tööriist pelgalt arvu, vaid ütleb, mis jäi märkamata, maletajate endi sõnadega.',
+    freeTitle: 'Miks see on tasuta',
+    free1:
+      'Sest siin pole midagi kallist. Mootor Stockfish on vaba ja tasuta. Avangute ja ülesannete andmed on avalik omand, Lichessi kingitus. Malenditel ja helidel on vabad litsentsid. Hääl tuleb selles serveris töötavast vabast mudelist või sinu operatsioonisüsteemist: kumbki ei käi läbi tasulise teenuse.',
+    free2:
+      'Jääb ainult majutus, ja see rakendus töötab ka tagasihoidlikus masinas. Seepärast pole tasulisi funktsioone, tellimust ega päevapiiri ning midagi sellist pole ka plaanis.',
+    dataTitle: 'Mis saab sinu andmetest',
+    data1:
+      'Ei jälgimist, ei reklaami, ei külastuste mõõtmist. Fondid tulevad sellest serverist just selleks, et su IP-aadress mujale ei läheks. See, mis siiski välja läheb, ja ainult siis, kui sa seda kasutad (lõppmängud Lichessi tabelitesse, partiide import, tehisaru abiline, teavitused), on kirjas privaatsuspoliitikas.',
+    data2:
+      'Sinu seaded on sinu brauseris. Kui lood konto, säilitame kasutajanime, parooli räsi, reitingud, partiid ja edenemise. E-posti aadress on vabatahtlik ja aitab ainult unustatud parooli taastada. Konto saad kustutada igal ajal.',
+    privacyLink: 'Loe privaatsuspoliitikat',
     howTitle: 'Kuidas see töötab',
+    how1: 'Kaks mootorit töötavad koos. Brauseris annab Stockfishi WebAssembly versioon kohe pärast iga käiku hinnangu, saatmata midagi kuhugi. Serveris töötab kohalik versioon täisvõimsusel tervete partiide analüüsiks.',
+    how2Before: 'Seletusi ei kirjuta keelemudel, vaid',
+    how2Strong: 'geomeetriline analüsaator',
+    how2After:
+      'mis on loodud selle projekti jaoks: ta tunneb laual ära kahvlid, seotused, vardad, vabaetturid ja eelpostid, umbes nelikümmend motiivi, ja kirjutab nende põhjal. Seepärast saab kõike, mida ta väidab, laual kontrollida ning sama seis annab alati sama seletuse.',
+    selfHostTitle: 'Majuta ise',
+    selfHostBefore:
+      'Koodi litsents on AGPL. Võid selle alla laadida, muuta ja kodus käitada: ühest',
+    selfHostAfter:
+      'piisab. Nii see ongi mõeldud: oma paigaldus sulle ja sõpradele, kellestki sõltumata.',
+    numbersTitle: 'Arvudes',
+    openings: 'nimega avangut',
+    puzzles: 'taktikaülesannet',
+    lessons: 'juhendatud õppetundi',
+    levels: 'vastaste taset',
+    personalities: 'isiksust, igaühel oma stiil',
+    chapters: 'karjääri peatükki',
+    words: 'lihtsas keeles seletatud sõna',
+    tablebases: 'malendit: veatult mängitud lõppmängud',
+    credits: 'Kasutatud ressursside autorid ja litsentsid',
   },
 
   lesson: {

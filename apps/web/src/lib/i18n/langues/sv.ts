@@ -182,6 +182,25 @@ export const sv: Traduction = {
 
   credits: {
     title: 'Tack och licenser',
+    engines: 'Motorer och regler',
+    datasets: 'Data',
+    assets: 'Grafik och ljud',
+    libraries: 'Bibliotek',
+    intro:
+      'Le Coup Parfait hade inte funnits utan andras fria arbete. Allt nedan används enligt sin licens, och den här sidan är en del av det: flera licenser kräver uttryckligen att upphovspersonen nämns.',
+    licenceTitle: 'Licensen för Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait ges ut under',
+    licenceStrong: 'GNU Affero General Public License v3 eller senare',
+    licenceAfter:
+      '. Valet är ingen slump: Stockfish har GPL, och varje verk som innehåller det måste välja en förenlig licens. AGPL lägger till ett avgörande villkor för en onlinetjänst: den som kör en ändrad version måste publicera källkoden.',
+    licenceConcretely:
+      'I praktiken: du får använda det, ändra det, köra det åt dina vänner och sprida det vidare. Enda skyldigheten är att låta nästa person göra detsamma.',
+    nonCommercialBefore: 'Pjässet under licensen',
+    nonCommercialAfter:
+      '(icke-kommersiellt bruk) har medvetet lämnats utanför, hur vackra de än är: villkoret skulle göra fri spridning omöjlig.',
+    moreAboutProject: 'Mer om projektet',
+    by: 'av {auteur}',
+    librariesCount: 'De {n} biblioteken som ingår i appen.',
   },
 
   play: {
@@ -2629,7 +2648,44 @@ export const sv: Traduction = {
   },
 
   about: {
+    licence: 'Fri programvara · AGPL-3.0',
+    title: 'Om Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait är en schackplattform gjord för att',
+    whatStrong: 'lära sig',
+    whatAfter:
+      ', inte bara för att spela. Skillnaden är en enda sak: när du gör ett misstag visar verktyget inte bara en siffra, utan säger vad du missade, med de ord schackspelare använder.',
+    freeTitle: 'Varför det är gratis',
+    free1:
+      'För att inget här är dyrt. Motorn, Stockfish, är fri och gratis. Data om öppningar och problem är allmän egendom, en gåva från Lichess. Pjäserna och ljuden har fria licenser. Rösten kommer från en fri modell på den här servern eller från ditt operativsystem: ingen går via en betaltjänst.',
+    free2:
+      'Bara driften återstår, och appen är gjord för en anspråkslös maskin. Alltså inga betalfunktioner, ingen prenumeration, ingen dagsgräns, och inget av det är planerat för senare.',
+    dataTitle: 'Vad som händer med dina uppgifter',
+    data1:
+      'Inga spårare, ingen reklam, ingen besöksmätning. Typsnitten kommer från den här servern, just för att din IP-adress inte ska hamna någon annanstans. Det som ändå skickas, och bara när du använder det (slutspel till Lichess tabeller, import av partier, AI-assistenten, aviseringar), beskrivs i integritetspolicyn.',
+    data2:
+      'Dina inställningar finns i din webbläsare. Skapar du ett konto sparar vi användarnamn, ett hashvärde av lösenordet, ratingtal, partier och framsteg. E-postadressen är frivillig och används bara för att återställa ett glömt lösenord. Du kan radera kontot när du vill.',
+    privacyLink: 'Läs integritetspolicyn',
     howTitle: 'Så fungerar det',
+    how1: 'Två motorer arbetar ihop. I webbläsaren ger en WebAssembly-version av Stockfish ett omedelbart omdöme efter varje drag, utan att skicka något någonstans. På servern kör en inbyggd version för fullt vid kompletta partianalyser.',
+    how2Before: 'Förklaringarna kommer inte från en språkmodell utan från en',
+    how2Strong: 'geometrisk analysator',
+    how2After:
+      'som skrivits för projektet: den känner igen gafflar, bindningar, spett, fribönder och utposter på brädet, ett fyrtiotal motiv, och skriver utifrån det. Därför går allt den säger att kontrollera på brädet, och samma ställning ger alltid samma förklaring.',
+    selfHostTitle: 'Kör det själv',
+    selfHostBefore:
+      'Koden har licensen AGPL. Du kan ladda ner den, ändra den och köra den hemma: ett enda',
+    selfHostAfter:
+      'räcker. Så är det till och med tänkt: en egen instans för dig och dina vänner, oberoende av alla.',
+    numbersTitle: 'I siffror',
+    openings: 'namngivna öppningar',
+    puzzles: 'taktiska problem',
+    lessons: 'guidade lektioner',
+    levels: 'motståndarnivåer',
+    personalities: 'personligheter, var och en med sin stil',
+    chapters: 'karriärkapitel',
+    words: 'ord förklarade på klarspråk',
+    tablebases: 'pjäser: perfekt spelade slutspel',
+    credits: 'Upphovspersoner och licenser för resurserna',
   },
 
   lesson: {

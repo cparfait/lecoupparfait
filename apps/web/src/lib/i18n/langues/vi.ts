@@ -156,6 +156,25 @@ export const vi: Traduction = {
 
   credits: {
     title: 'Ghi công và giấy phép',
+    engines: 'Động cơ và luật chơi',
+    datasets: 'Dữ liệu',
+    assets: 'Hình ảnh và âm thanh',
+    libraries: 'Thư viện',
+    intro:
+      'Le Coup Parfait sẽ không tồn tại nếu thiếu công sức tự do của người khác. Mọi thứ dưới đây được dùng theo đúng giấy phép, và trang này là một phần của điều đó: nhiều giấy phép yêu cầu rõ ràng phải ghi công.',
+    licenceTitle: 'Giấy phép của Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait được phát hành theo',
+    licenceStrong: 'GNU Affero General Public License v3 hoặc mới hơn',
+    licenceAfter:
+      '. Lựa chọn này không ngẫu nhiên: Stockfish dùng GPL, và mọi tác phẩm chứa nó phải chọn giấy phép tương thích. AGPL thêm một điều khoản quyết định cho dịch vụ trực tuyến: ai chạy phiên bản đã sửa phải công bố mã nguồn.',
+    licenceConcretely:
+      'Trên thực tế: bạn có thể dùng, sửa, chạy cho bạn bè và phân phối lại. Nghĩa vụ duy nhất là để người sau cũng được làm như vậy.',
+    nonCommercialBefore: 'Các bộ quân có giấy phép',
+    nonCommercialAfter:
+      '(phi thương mại) đã được cố ý bỏ ra, dù đẹp đến đâu: điều khoản đó khiến việc phân phối tự do trở nên bất khả thi.',
+    moreAboutProject: 'Thêm về dự án',
+    by: 'tác giả: {auteur}',
+    librariesCount: '{n} thư viện có trong ứng dụng.',
   },
 
   play: {
@@ -2525,7 +2544,44 @@ export const vi: Traduction = {
   },
 
   about: {
+    licence: 'Phần mềm tự do · AGPL-3.0',
+    title: 'Giới thiệu Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait là nền tảng cờ vua được làm ra để',
+    whatStrong: 'học',
+    whatAfter:
+      ', không chỉ để chơi. Khác biệt nằm ở một điều: khi bạn mắc lỗi, công cụ không chỉ hiện một con số mà nói cho bạn biết đã bỏ lỡ điều gì, bằng chính lời của người chơi cờ.',
+    freeTitle: 'Vì sao miễn phí',
+    free1:
+      'Vì ở đây chẳng có gì đắt đỏ. Động cơ Stockfish tự do và miễn phí. Dữ liệu khai cuộc và câu đố thuộc phạm vi công cộng, do Lichess tặng. Quân cờ và âm thanh có giấy phép tự do. Giọng nói đến từ một mô hình tự do chạy trên máy chủ này hoặc từ hệ điều hành của bạn: không cái nào đi qua dịch vụ trả phí.',
+    free2:
+      'Chỉ còn chi phí máy chủ, mà ứng dụng này chạy được trên một máy khiêm tốn. Vì vậy không có tính năng trả phí, không gói thuê bao, không giới hạn mỗi ngày, và sau này cũng không có kế hoạch đó.',
+    dataTitle: 'Dữ liệu của bạn ra sao',
+    data1:
+      'Không theo dõi, không quảng cáo, không đo lượt truy cập. Phông chữ do máy chủ này cung cấp, chính là để địa chỉ IP của bạn không đi nơi khác. Những gì vẫn được gửi ra, và chỉ khi bạn dùng đến (tàn cuộc gửi tới bảng của Lichess, nhập ván cờ, trợ lý AI, thông báo), được nêu rõ trong chính sách quyền riêng tư.',
+    data2:
+      'Các tùy chọn nằm trong trình duyệt của bạn. Nếu tạo tài khoản, chúng tôi giữ tên người dùng, mã băm mật khẩu, điểm số, ván cờ và tiến độ. Email là tùy chọn, chỉ dùng để khôi phục mật khẩu đã quên. Bạn có thể xóa tài khoản bất cứ lúc nào.',
+    privacyLink: 'Đọc chính sách quyền riêng tư',
     howTitle: 'Cách hoạt động',
+    how1: 'Hai động cơ làm việc cùng nhau. Trong trình duyệt, bản WebAssembly của Stockfish cho ý kiến ngay sau mỗi nước đi mà không gửi gì đi đâu. Trên máy chủ, bản gốc chạy hết công suất để phân tích trọn ván.',
+    how2Before: 'Lời giải thích không đến từ mô hình ngôn ngữ mà từ một',
+    how2Strong: 'bộ phân tích hình học',
+    how2After:
+      'viết riêng cho dự án này: nó nhận ra trên bàn cờ đòn đôi, ghim, xiên, tốt thông và tiền đồn, khoảng bốn mươi mô típ, rồi viết dựa trên đó. Vì vậy mọi điều nó nói đều kiểm chứng được trên bàn cờ, và cùng một thế cờ luôn cho cùng một lời giải thích.',
+    selfHostTitle: 'Tự cài đặt',
+    selfHostBefore:
+      'Mã nguồn dùng giấy phép AGPL. Bạn có thể tải về, chỉnh sửa và chạy tại nhà: chỉ cần một lệnh',
+    selfHostAfter:
+      'là đủ. Đó cũng chính là ý định: một bản riêng cho bạn và bạn bè, không phụ thuộc vào ai.',
+    numbersTitle: 'Vài con số',
+    openings: 'khai cuộc có tên',
+    puzzles: 'câu đố chiến thuật',
+    lessons: 'bài học có hướng dẫn',
+    levels: 'trình độ đối thủ',
+    personalities: 'tính cách, mỗi người một phong cách',
+    chapters: 'chương sự nghiệp',
+    words: 'từ được giải thích dễ hiểu',
+    tablebases: 'quân: tàn cuộc chơi hoàn hảo',
+    credits: 'Ghi công và giấy phép của các tài nguyên',
   },
 
   lesson: {

@@ -156,6 +156,25 @@ export const is: Traduction = {
 
   credits: {
     title: 'Þakkir og leyfi',
+    engines: 'Vélar og reglur',
+    datasets: 'Gögn',
+    assets: 'Myndir og hljóð',
+    libraries: 'Forritasöfn',
+    intro:
+      'Le Coup Parfait væri ekki til án frjálsrar vinnu annarra. Allt hér að neðan er notað samkvæmt leyfi sínu, og þessi síða er hluti af því: nokkur leyfanna krefjast þess að höfunda sé getið.',
+    licenceTitle: 'Leyfi Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait er gefið út undir',
+    licenceStrong: 'GNU Affero General Public License v3 eða nýrri',
+    licenceAfter:
+      '. Valið er engin tilviljun: Stockfish er undir GPL og hvert verk sem inniheldur það þarf samhæft leyfi. AGPL bætir við ákvæði sem skiptir sköpum fyrir netþjónustu: sá sem hýsir breytta útgáfu verður að birta frumkóðann.',
+    licenceConcretely:
+      'Í reynd: þú mátt nota það, breyta því, hýsa það fyrir vini og dreifa því. Eina skyldan er að leyfa næstu að gera hið sama.',
+    nonCommercialBefore: 'Taflmannasett með leyfinu',
+    nonCommercialAfter:
+      '(ekki í hagnaðarskyni) voru viljandi skilin eftir, þótt falleg séu: ákvæðið myndi gera frjálsa dreifingu ómögulega.',
+    moreAboutProject: 'Meira um verkefnið',
+    by: 'eftir {auteur}',
+    librariesCount: 'Forritasöfn í appinu: {n}.',
   },
 
   play: {
@@ -2529,7 +2548,44 @@ export const is: Traduction = {
   },
 
   about: {
+    licence: 'Frjáls hugbúnaður · AGPL-3.0',
+    title: 'Um Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait er skákvettvangur gerður til að',
+    whatStrong: 'læra',
+    whatAfter:
+      ', ekki aðeins til að tefla. Munurinn er einn: þegar þú gerir mistök sýnir tólið ekki bara tölu heldur segir þér hverju þú misstir af, með orðum skákmanna.',
+    freeTitle: 'Af hverju það er ókeypis',
+    free1:
+      'Af því að ekkert hér er dýrt. Vélin, Stockfish, er frjáls og ókeypis. Gögn um byrjanir og þrautir eru almannaeign, gjöf frá Lichess. Menn og hljóð eru með frjálsum leyfum. Röddin kemur úr frjálsu líkani á þessum þjóni eða úr stýrikerfinu þínu: hvorugt fer um greidda þjónustu.',
+    free2:
+      'Eftir stendur aðeins hýsingin, og forritið er gert fyrir hóflega vél. Því er engin greidd virkni, engin áskrift, engin dagleg mörk, og ekkert slíkt er á döfinni.',
+    dataTitle: 'Hvað verður um gögnin þín',
+    data1:
+      'Engin rakning, engar auglýsingar, engin mæling á heimsóknum. Letrið kemur af þessum þjóni, einmitt svo IP-talan þín fari ekki annað. Það sem fer samt út, og aðeins þegar þú notar það (endatöfl í töflur Lichess, innflutningur skáka, gervigreindaraðstoð, tilkynningar), er útskýrt í persónuverndarstefnunni.',
+    data2:
+      'Stillingarnar þínar eru í vafranum. Ef þú stofnar reikning geymum við notandanafn, tætigildi lykilorðs, stig, skákir og framvindu. Netfang er valfrjálst og aðeins til að endurheimta gleymt lykilorð. Þú getur eytt reikningnum hvenær sem er.',
+    privacyLink: 'Lesa persónuverndarstefnuna',
     howTitle: 'Hvernig þetta virkar',
+    how1: 'Tvær vélar vinna saman. Í vafranum gefur WebAssembly-útgáfa af Stockfish álit strax eftir hvern leik, án þess að senda neitt. Á þjóninum keyrir önnur útgáfa á fullu afli fyrir heildargreiningu skáka.',
+    how2Before: 'Skýringarnar koma ekki úr mállíkani heldur frá',
+    how2Strong: 'rúmfræðilegum greini',
+    how2After:
+      'sem var skrifaður fyrir þetta verkefni: hann þekkir á borðinu gaffla, leppanir, teina, frípeð og framverði, um fjörutíu stef, og skrifar út frá þeim. Þess vegna er alltaf hægt að sannreyna orð hans á borðinu, og sama staða gefur alltaf sömu skýringu.',
+    selfHostTitle: 'Settu það upp heima',
+    selfHostBefore:
+      'Kóðinn er með AGPL-leyfi. Þú getur sótt hann, breytt honum og keyrt heima: ein skipun,',
+    selfHostAfter:
+      'nægir. Þannig er það raunar hugsað: eigin uppsetning fyrir þig og vini þína, engum háð.',
+    numbersTitle: 'Í tölum',
+    openings: 'nefndar byrjanir',
+    puzzles: 'taktískar þrautir',
+    lessons: 'kennslustundir með leiðsögn',
+    levels: 'styrkleikar mótherja',
+    personalities: 'persónuleikar, hver með sinn stíl',
+    chapters: 'kaflar ferilsins',
+    words: 'orð skýrð á mannamáli',
+    tablebases: 'menn: fullkomin endatöfl',
+    credits: 'Höfundar og leyfi þess sem notað er',
   },
 
   lesson: {

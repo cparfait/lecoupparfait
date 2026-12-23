@@ -184,6 +184,25 @@ export const pl: Traduction = {
 
   credits: {
     title: 'Podziękowania i licencje',
+    engines: 'Silniki i zasady',
+    datasets: 'Dane',
+    assets: 'Grafika i dźwięki',
+    libraries: 'Biblioteki',
+    intro:
+      'Le Coup Parfait nie istniałby bez wolnej pracy innych. Wszystko poniżej jest używane zgodnie z licencją, a ta strona jest częścią tych warunków: kilka licencji wprost wymaga podania autorów.',
+    licenceTitle: 'Licencja Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait jest wydany na licencji',
+    licenceStrong: 'GNU Affero General Public License v3 lub nowszej',
+    licenceAfter:
+      '. To nie przypadek: Stockfish jest na GPL i każde dzieło, które go zawiera, musi przyjąć zgodną licencję. AGPL dodaje warunek kluczowy dla usługi online: kto hostuje zmienioną wersję, musi opublikować jej kod źródłowy.',
+    licenceConcretely:
+      'W praktyce: możesz używać, zmieniać, hostować dla przyjaciół i rozpowszechniać. Jedyny obowiązek to pozwolić następnym na to samo.',
+    nonCommercialBefore: 'Zestawy figur na licencji',
+    nonCommercialAfter:
+      '(użytek niekomercyjny) celowo pominięto, choć są piękne: ich warunek uniemożliwiłby swobodne rozpowszechnianie.',
+    moreAboutProject: 'Więcej o projekcie',
+    by: 'autor: {auteur}',
+    librariesCount: 'Biblioteki wbudowane w aplikację: {n}.',
   },
 
   play: {
@@ -2623,7 +2642,44 @@ export const pl: Traduction = {
   },
 
   about: {
+    licence: 'Wolne oprogramowanie · AGPL-3.0',
+    title: 'O Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait to platforma szachowa stworzona, by',
+    whatStrong: 'się uczyć',
+    whatAfter:
+      ', a nie tylko grać. Różnica polega na jednym: gdy popełnisz błąd, narzędzie nie pokazuje samej liczby, lecz mówi, co zostało przeoczone, słowami, których używają szachiści.',
+    freeTitle: 'Dlaczego to darmowe',
+    free1:
+      'Bo nic tu nie jest drogie. Silnik Stockfish jest wolny i bezpłatny. Dane debiutów i zadań należą do domeny publicznej, podarowane przez Lichess. Figury i dźwięki mają wolne licencje. Głos pochodzi z wolnego modelu na tym serwerze albo z twojego systemu: nic nie przechodzi przez płatną usługę.',
+    free2:
+      'Zostaje tylko hosting, a ta aplikacja działa na skromnej maszynie. Nie ma więc płatnych funkcji, abonamentu ani dziennych limitów i niczego takiego nie planujemy.',
+    dataTitle: 'Co się dzieje z twoimi danymi',
+    data1:
+      'Żadnych trackerów, reklam ani pomiaru oglądalności. Czcionki pochodzą z tego serwera, właśnie po to, by twój adres IP nie trafił gdzie indziej. To, co jednak wychodzi, i tylko gdy z tego korzystasz (końcówki wysyłane do tablic Lichess, import partii, asystent AI, powiadomienia), opisuje polityka prywatności.',
+    data2:
+      'Ustawienia są w twojej przeglądarce. Jeśli założysz konto, przechowujemy nazwę użytkownika, skrót hasła, rankingi, partie i postępy. Adres e-mail jest opcjonalny i służy tylko do odzyskania hasła. Konto możesz usunąć w każdej chwili.',
+    privacyLink: 'Przeczytaj politykę prywatności',
     howTitle: 'Jak to działa',
+    how1: 'Dwa silniki pracują razem. W przeglądarce wersja WebAssembly Stockfisha ocenia natychmiast każdy ruch i niczego nigdzie nie wysyła. Na serwerze wersja natywna działa z pełną mocą przy analizach całych partii.',
+    how2Before: 'Wyjaśnień nie pisze model językowy, lecz',
+    how2Strong: 'analizator geometryczny',
+    how2After:
+      'napisany dla tego projektu: rozpoznaje na szachownicy widełki, związania, rożny, wolne piony i placówki, około czterdziestu motywów, i na tej podstawie pisze. Dlatego wszystko, co twierdzi, da się sprawdzić na szachownicy, a ta sama pozycja daje zawsze to samo wyjaśnienie.',
+    selfHostTitle: 'Postaw to u siebie',
+    selfHostBefore:
+      'Kod jest na licencji AGPL. Możesz go pobrać, zmienić i uruchomić w domu: jedno',
+    selfHostAfter:
+      'wystarczy. Tak to zresztą pomyślano: instancja dla ciebie i przyjaciół, niezależna od nikogo.',
+    numbersTitle: 'W liczbach',
+    openings: 'nazwane debiuty',
+    puzzles: 'zadania taktyczne',
+    lessons: 'lekcje z przewodnikiem',
+    levels: 'poziomy przeciwników',
+    personalities: 'osobowości, każda z własnym stylem',
+    chapters: 'rozdziały kariery',
+    words: 'słowa wyjaśnione po ludzku',
+    tablebases: 'figur: końcówki grane bezbłędnie',
+    credits: 'Autorzy i licencje użytych zasobów',
   },
 
   lesson: {

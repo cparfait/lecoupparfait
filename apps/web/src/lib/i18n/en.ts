@@ -197,6 +197,10 @@ export const en: Dictionary = {
 
   credits: {
     title: 'Credits & licences',
+    engines: 'Engines and rules',
+    datasets: 'Datasets',
+    assets: 'Graphics and sounds',
+    libraries: 'Libraries',
     intro:
       'Le Coup Parfait could not have existed without other people’s free work. Everything that follows is reused in accordance with its licence — and this page is part of that: several of these licences explicitly require attribution.',
     licenceTitle: 'The licence of Le Coup Parfait',

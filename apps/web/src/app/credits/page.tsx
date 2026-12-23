@@ -17,7 +17,7 @@
 
 import Link from 'next/link'
 import { Card, TitreDePage } from '@/components/ui/index.tsx'
-import { TITRES_CATEGORIE, creditsDe, type Credit } from '@/lib/credits/catalogue.ts'
+import { creditsDe, type Credit } from '@/lib/credits/catalogue.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 
 export default function CreditsPage() {
@@ -27,9 +27,9 @@ export default function CreditsPage() {
     <div className="page-etroite">
       <TitreDePage intro={t('credits.intro')}>{t('credits.title')}</TitreDePage>
 
-      <Section titre={TITRES_CATEGORIE.moteur} credits={creditsDe('moteur')} />
-      <Section titre={TITRES_CATEGORIE.donnees} credits={creditsDe('donnees')} />
-      <Section titre={TITRES_CATEGORIE.ressources} credits={creditsDe('ressources')} />
+      <Section titre={t('credits.engines')} credits={creditsDe('moteur')} />
+      <Section titre={t('credits.datasets')} credits={creditsDe('donnees')} />
+      <Section titre={t('credits.assets')} credits={creditsDe('ressources')} />
       {/* Les bibliothèques en compact : quinze cartes de plus feraient de cette
           page un inventaire, alors qu'elle raconte sur quoi le projet est bâti.
           Une ligne chacune suffit à porter l'attribution que leurs licences
@@ -99,7 +99,7 @@ function Bibliotheques({ credits }: { credits: Credit[] }) {
   return (
     <section className="mt-8">
       <h2 className="font-display text-xl font-semibold tracking-tight">
-        {TITRES_CATEGORIE.bibliotheque}
+        {t('credits.libraries')}
       </h2>
       <p className="mt-1 text-[14px] text-muted">
         {t('credits.librariesCount', { n: credits.length })}

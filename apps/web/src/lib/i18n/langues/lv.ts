@@ -156,6 +156,25 @@ export const lv: Traduction = {
 
   credits: {
     title: 'Pateicības un licences',
+    engines: 'Dzinēji un noteikumi',
+    datasets: 'Dati',
+    assets: 'Grafika un skaņas',
+    libraries: 'Bibliotēkas',
+    intro:
+      'Le Coup Parfait nebūtu bez citu cilvēku brīva darba. Viss turpmākais tiek lietots saskaņā ar savu licenci, un šī lapa ir daļa no tā: vairākas licences tieši prasa norādīt autorus.',
+    licenceTitle: 'Le Coup Parfait licence',
+    licenceBefore: 'Le Coup Parfait tiek izdots ar licenci',
+    licenceStrong: 'GNU Affero General Public License v3 vai jaunāka',
+    licenceAfter:
+      '. Izvēle nav nejauša: Stockfish ir ar GPL, un katram darbam, kas to ietver, vajadzīga saderīga licence. AGPL pievieno tiešsaistes pakalpojumam izšķirošu nosacījumu: kas uztur mainītu versiju, tam jāpublicē tās pirmkods.',
+    licenceConcretely:
+      'Praksē: vari to lietot, mainīt, uzturēt draugiem un izplatīt tālāk. Vienīgais pienākums ir ļaut nākamajiem darīt to pašu.',
+    nonCommercialBefore: 'Figūru komplekti ar licenci',
+    nonCommercialAfter:
+      '(nekomerciālai lietošanai) apzināti izlaisti, lai cik skaisti tie būtu: šis nosacījums padarītu brīvu izplatīšanu neiespējamu.',
+    moreAboutProject: 'Vairāk par projektu',
+    by: 'autors: {auteur}',
+    librariesCount: 'Lietotnē iekļautās bibliotēkas: {n}.',
   },
 
   play: {
@@ -2519,7 +2538,44 @@ export const lv: Traduction = {
   },
 
   about: {
+    licence: 'Brīva programmatūra · AGPL-3.0',
+    title: 'Par Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait ir šaha platforma, kas radīta, lai',
+    whatStrong: 'mācītos',
+    whatAfter:
+      ', nevis tikai spēlētu. Atšķirība ir vienā lietā: kad kļūdies, rīks nerāda tikai skaitli, bet pasaka, kas palika nepamanīts, šahistu pašu vārdiem.',
+    freeTitle: 'Kāpēc tas ir bez maksas',
+    free1:
+      'Jo te nekas nav dārgs. Dzinējs Stockfish ir brīvs un bezmaksas. Atklātņu un uzdevumu dati ir publiskais īpašums, Lichess dāvana. Figūrām un skaņām ir brīvas licences. Balss nāk no brīva modeļa šajā serverī vai no tavas operētājsistēmas: neviena neiet caur maksas pakalpojumu.',
+    free2:
+      'Paliek tikai mitināšana, un šī lietotne darbojas arī uz pieticīga datora. Tāpēc nav ne maksas funkciju, ne abonementa, ne dienas ierobežojuma, un nekas tāds nav plānots arī vēlāk.',
+    dataTitle: 'Kas notiek ar taviem datiem',
+    data1:
+      'Nekādu izsekotāju, reklāmu vai apmeklējuma mērījumu. Fonti nāk no šī servera tieši tāpēc, lai tava IP adrese neaizceļotu citur. Kas tomēr iziet ārā, un tikai tad, kad to lieto (galotnes uz Lichess tabulām, partiju imports, MI palīgs, paziņojumi), ir aprakstīts privātuma politikā.',
+    data2:
+      'Iestatījumi glabājas tavā pārlūkā. Ja izveido kontu, glabājam lietotājvārdu, paroles jaucējvērtību, reitingus, partijas un progresu. E-pasta adrese nav obligāta un noder tikai aizmirstas paroles atjaunošanai. Kontu vari dzēst jebkurā laikā.',
+    privacyLink: 'Lasīt privātuma politiku',
     howTitle: 'Kā tas darbojas',
+    how1: 'Divi dzinēji strādā kopā. Pārlūkā Stockfish WebAssembly versija uzreiz pēc katra gājiena pasaka savu vērtējumu, neko nekur nesūtot. Serverī vietējā versija ar pilnu jaudu analizē veselas partijas.',
+    how2Before: 'Skaidrojumus raksta nevis valodas modelis, bet',
+    how2Strong: 'ģeometriskais analizators',
+    how2After:
+      'kas radīts šim projektam: tas uz galdiņa atpazīst dakšas, sasaistes, iesmus, brīvos bandiniekus un priekšposteņus, kādus četrdesmit motīvus, un raksta pēc tiem. Tāpēc visu, ko tas apgalvo, var pārbaudīt uz galdiņa, un viena un tā pati pozīcija vienmēr dod to pašu skaidrojumu.',
+    selfHostTitle: 'Uzturi to pie sevis',
+    selfHostBefore:
+      'Kodam ir AGPL licence. Vari to lejupielādēt, mainīt un darbināt mājās: ar vienu',
+    selfHostAfter:
+      'pietiek. Tieši tā tas iecerēts: sava instalācija tev un draugiem, ne no viena neatkarīga.',
+    numbersTitle: 'Skaitļos',
+    openings: 'nosauktas atklātnes',
+    puzzles: 'taktikas uzdevumi',
+    lessons: 'vadītas nodarbības',
+    levels: 'pretinieku līmeņi',
+    personalities: 'personības, katrai savs stils',
+    chapters: 'karjeras nodaļas',
+    words: 'vienkārši izskaidroti vārdi',
+    tablebases: 'figūras: nevainojami izspēlētas galotnes',
+    credits: 'Izmantoto resursu autori un licences',
   },
 
   lesson: {

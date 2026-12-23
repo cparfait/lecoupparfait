@@ -156,6 +156,25 @@ export const hr: Traduction = {
 
   credits: {
     title: 'Zasluge i licence',
+    engines: 'Motori i pravila',
+    datasets: 'Podaci',
+    assets: 'Grafika i zvukovi',
+    libraries: 'Knjižnice',
+    intro:
+      'Le Coup Parfait ne bi postojao bez slobodnog rada drugih. Sve ispod koristi se prema svojoj licenci, a ova je stranica dio toga: više licenci izričito traži navođenje autora.',
+    licenceTitle: 'Licenca za Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait objavljuje se pod',
+    licenceStrong: 'GNU Affero General Public License v3 ili novijom',
+    licenceAfter:
+      '. Izbor nije slučajan: Stockfish je pod GPL-om, i svako djelo koje ga sadrži mora uzeti usklađenu licencu. AGPL dodaje presudan uvjet za mrežnu uslugu: tko pokreće izmijenjenu verziju mora objaviti njezin izvorni kod.',
+    licenceConcretely:
+      'U praksi: možeš ga koristiti, mijenjati, pokretati za prijatelje i dalje dijeliti. Jedina je obveza da i sljedećima dopustiš isto.',
+    nonCommercialBefore: 'Kompleti figura pod licencom',
+    nonCommercialAfter:
+      '(nekomercijalna upotreba) namjerno su izostavljeni, koliko god lijepi bili: njihov bi uvjet onemogućio slobodno dijeljenje.',
+    moreAboutProject: 'Više o projektu',
+    by: 'autor: {auteur}',
+    librariesCount: 'Knjižnice ugrađene u aplikaciju: {n}.',
   },
 
   play: {
@@ -2515,7 +2534,44 @@ export const hr: Traduction = {
   },
 
   about: {
+    licence: 'Slobodni softver · AGPL-3.0',
+    title: 'O platformi Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait je šahovska platforma stvorena da se',
+    whatStrong: 'uči',
+    whatAfter:
+      ', a ne samo igra. Razlika je u jednoj stvari: kad pogriješiš, alat ne prikazuje samo broj, nego kaže što ti je promaknulo, riječima kojima se šahisti služe.',
+    freeTitle: 'Zašto je besplatno',
+    free1:
+      'Zato što ovdje ništa nije skupo. Motor Stockfish slobodan je i besplatan. Podaci o otvaranjima i problemima javno su dobro, dar Lichessa. Figure i zvukovi imaju slobodne licence. Glas dolazi iz slobodnog modela na ovom poslužitelju ili iz tvog operacijskog sustava: ništa ne ide preko plaćene usluge.',
+    free2:
+      'Ostaje samo hosting, a ova aplikacija radi i na skromnom stroju. Zato nema plaćenih funkcija, pretplate ni dnevnog ograničenja, i ništa od toga nije planirano ni kasnije.',
+    dataTitle: 'Što biva s tvojim podacima',
+    data1:
+      'Bez praćenja, bez oglasa, bez mjerenja posjeta. Fontovi dolaze s ovog poslužitelja, upravo da tvoja IP adresa ne ode drugamo. Ono što ipak izlazi, i samo kad to koristiš (završnice prema tablicama Lichessa, uvoz partija, AI pomoćnik, obavijesti), opisano je u pravilima privatnosti.',
+    data2:
+      'Postavke su u tvom pregledniku. Ako otvoriš račun, čuvamo korisničko ime, otisak lozinke, rejtinge, partije i napredak. Adresa e-pošte nije obavezna i služi samo za vraćanje zaboravljene lozinke. Račun možeš izbrisati kad god želiš.',
+    privacyLink: 'Pročitaj pravila privatnosti',
     howTitle: 'Kako funkcionira',
+    how1: 'Dva motora rade zajedno. U pregledniku WebAssembly verzija Stockfisha daje mišljenje odmah nakon svakog poteza, ne šaljući ništa nikamo. Na poslužitelju izvorna verzija radi punom snagom za analize cijelih partija.',
+    how2Before: 'Objašnjenja ne piše jezični model, nego',
+    how2Strong: 'geometrijski analizator',
+    how2After:
+      'napisan za ovaj projekt: na ploči prepoznaje vilice, vezivanja, ražnjeve, slobodne pješake i isturene točke, oko četrdeset motiva, i iz njih piše. Zato se sve što kaže može provjeriti na ploči, a ista pozicija uvijek daje isto objašnjenje.',
+    selfHostTitle: 'Pokreni ga kod sebe',
+    selfHostBefore:
+      'Kod je pod licencom AGPL. Možeš ga preuzeti, izmijeniti i pokrenuti kod kuće: jedno',
+    selfHostAfter:
+      'je dovoljno. Tako je i zamišljeno: vlastita instalacija za tebe i prijatelje, neovisna o svima.',
+    numbersTitle: 'U brojkama',
+    openings: 'imenovana otvaranja',
+    puzzles: 'taktički problemi',
+    lessons: 'vođene lekcije',
+    levels: 'razine protivnika',
+    personalities: 'osobnosti, svaka sa svojim stilom',
+    chapters: 'poglavlja karijere',
+    words: 'riječi objašnjene jednostavno',
+    tablebases: 'figura: savršeno odigrane završnice',
+    credits: 'Autori i licence korištenih materijala',
   },
 
   lesson: {

@@ -157,6 +157,25 @@ export const id: Traduction = {
 
   credits: {
     title: 'Kredit & lisensi',
+    engines: 'Mesin dan aturan',
+    datasets: 'Data',
+    assets: 'Grafis dan suara',
+    libraries: 'Pustaka',
+    intro:
+      'Le Coup Parfait tak akan ada tanpa karya bebas orang lain. Semua di bawah ini dipakai sesuai lisensinya, dan halaman ini bagian darinya: beberapa lisensi jelas mewajibkan pencantuman nama.',
+    licenceTitle: 'Lisensi Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait diterbitkan di bawah',
+    licenceStrong: 'GNU Affero General Public License v3 atau yang lebih baru',
+    licenceAfter:
+      '. Pilihan ini bukan kebetulan: Stockfish berlisensi GPL, dan setiap karya yang memuatnya harus memakai lisensi yang selaras. AGPL menambahkan syarat penentu bagi layanan daring: siapa pun yang menjalankan versi ubahan wajib menerbitkan kode sumbernya.',
+    licenceConcretely:
+      'Praktisnya: kamu boleh memakai, mengubah, menjalankannya untuk teman, dan menyebarkannya. Satu-satunya kewajiban: biarkan orang berikutnya melakukan hal yang sama.',
+    nonCommercialBefore: 'Set buah catur berlisensi',
+    nonCommercialAfter:
+      '(nonkomersial) sengaja tidak dimasukkan, seindah apa pun: syaratnya akan membuat penyebaran bebas mustahil.',
+    moreAboutProject: 'Selengkapnya tentang proyek',
+    by: 'oleh {auteur}',
+    librariesCount: '{n} pustaka yang tertanam di aplikasi.',
   },
 
   play: {
@@ -2550,7 +2569,44 @@ export const id: Traduction = {
   },
 
   about: {
+    licence: 'Perangkat lunak bebas · AGPL-3.0',
+    title: 'Tentang Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait adalah platform catur yang dibuat untuk',
+    whatStrong: 'belajar',
+    whatAfter:
+      ', bukan hanya untuk bermain. Bedanya satu: saat kamu salah, alat ini tidak sekadar menampilkan angka, tetapi mengatakan apa yang terlewat, dengan kata-kata para pecatur.',
+    freeTitle: 'Mengapa gratis',
+    free1:
+      'Karena di sini tak ada yang mahal. Mesinnya, Stockfish, bebas dan gratis. Data pembukaan dan teka-teki adalah domain publik, pemberian Lichess. Buah catur dan suara berlisensi bebas. Suara bicara berasal dari model bebas di server ini atau dari sistem operasimu: tak satu pun lewat layanan berbayar.',
+    free2:
+      'Yang tersisa hanya hosting, dan aplikasi ini dibuat untuk mesin sederhana. Jadi tak ada fitur berbayar, langganan, atau batas harian, dan tak ada rencana ke sana.',
+    dataTitle: 'Apa yang terjadi pada datamu',
+    data1:
+      'Tanpa pelacak, tanpa iklan, tanpa pengukuran pengunjung. Huruf disajikan dari server ini, justru agar alamat IP-mu tidak pergi ke tempat lain. Yang tetap keluar, dan hanya saat kamu memakainya (akhir permainan ke tabel Lichess, impor partai, asisten AI, notifikasi), dijelaskan di kebijakan privasi.',
+    data2:
+      'Pengaturanmu tersimpan di peramban. Kalau membuat akun, kami menyimpan nama pengguna, hash kata sandi, peringkat, partai, dan kemajuanmu. Alamat email opsional dan hanya untuk memulihkan kata sandi yang terlupa. Akun bisa kamu hapus kapan saja.',
+    privacyLink: 'Baca kebijakan privasi',
     howTitle: 'Cara kerjanya',
+    how1: 'Dua mesin bekerja bersama. Di peramban, versi WebAssembly Stockfish langsung memberi pendapat setelah tiap langkah, tanpa mengirim apa pun ke mana pun. Di server, versi asli berjalan dengan tenaga penuh untuk analisis partai lengkap.',
+    how2Before: 'Penjelasannya bukan dari model bahasa, melainkan dari sebuah',
+    how2Strong: 'penganalisis geometris',
+    how2After:
+      'yang ditulis untuk proyek ini: ia mengenali garpu, pin, tusukan, bidak bebas, dan pos terdepan di papan, sekitar empat puluh motif, lalu menulis dari situ. Karena itu semua yang dikatakannya bisa diperiksa di papan, dan posisi yang sama selalu memberi penjelasan yang sama.',
+    selfHostTitle: 'Hosting sendiri',
+    selfHostBefore:
+      'Kodenya berlisensi AGPL. Kamu bisa mengunduh, mengubah, dan menjalankannya di rumah: satu',
+    selfHostAfter:
+      'sudah cukup. Memang begitulah tujuannya: satu instalasi untukmu dan teman-temanmu, tanpa bergantung pada siapa pun.',
+    numbersTitle: 'Dalam angka',
+    openings: 'pembukaan bernama',
+    puzzles: 'teka-teki taktik',
+    lessons: 'pelajaran terpandu',
+    levels: 'tingkat lawan',
+    personalities: 'kepribadian, masing-masing dengan gayanya',
+    chapters: 'bab karier',
+    words: 'kata yang dijelaskan dengan bahasa sederhana',
+    tablebases: 'buah: akhir permainan yang sempurna',
+    credits: 'Kredit dan lisensi sumber yang dipakai',
   },
 
   lesson: {

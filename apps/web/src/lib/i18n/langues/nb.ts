@@ -156,6 +156,25 @@ export const nb: Traduction = {
 
   credits: {
     title: 'Kreditering og lisenser',
+    engines: 'Motorer og regler',
+    datasets: 'Data',
+    assets: 'Grafikk og lyder',
+    libraries: 'Biblioteker',
+    intro:
+      'Le Coup Parfait ville ikke finnes uten andres frie arbeid. Alt nedenfor brukes i tråd med sin lisens, og denne siden er en del av det: flere lisenser krever uttrykkelig at opphavet nevnes.',
+    licenceTitle: 'Lisensen til Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait utgis under',
+    licenceStrong: 'GNU Affero General Public License v3 eller nyere',
+    licenceAfter:
+      '. Valget er ikke tilfeldig: Stockfish er under GPL, og ethvert verk som inneholder det, må velge en forenlig lisens. AGPL legger til et avgjørende vilkår for en nettjeneste: den som drifter en endret utgave, må publisere kildekoden.',
+    licenceConcretely:
+      'I praksis: du kan bruke det, endre det, kjøre det for vennene dine og gi det videre. Den eneste plikten er å la de neste gjøre det samme.',
+    nonCommercialBefore: 'Brikkesett under lisensen',
+    nonCommercialAfter:
+      '(ikke-kommersiell bruk) er bevisst utelatt, uansett hvor vakre de er: vilkåret ville gjort fri videreformidling umulig.',
+    moreAboutProject: 'Mer om prosjektet',
+    by: 'av {auteur}',
+    librariesCount: 'De {n} bibliotekene som er bygd inn i appen.',
   },
 
   play: {
@@ -2540,7 +2559,44 @@ export const nb: Traduction = {
   },
 
   about: {
+    licence: 'Fri programvare · AGPL-3.0',
+    title: 'Om Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait er en sjakkplattform laget for å',
+    whatStrong: 'lære',
+    whatAfter:
+      ', ikke bare for å spille. Forskjellen er én ting: når du gjør en feil, viser verktøyet ikke bare et tall, det sier hva du overså, med ordene sjakkspillere bruker.',
+    freeTitle: 'Hvorfor det er gratis',
+    free1:
+      'Fordi ingenting her er dyrt. Motoren, Stockfish, er fri og gratis. Data om åpninger og oppgaver er allemannseie, en gave fra Lichess. Brikkene og lydene har frie lisenser. Stemmen kommer fra en fri modell på denne serveren eller fra operativsystemet ditt: ingen av dem går via en betalt tjeneste.',
+    free2:
+      'Bare driften gjenstår, og appen er laget for en beskjeden maskin. Derfor finnes det ingen betalte funksjoner, ikke noe abonnement og ingen daglig grense, og ingenting slikt er planlagt senere.',
+    dataTitle: 'Hva som skjer med dataene dine',
+    data1:
+      'Ingen sporing, ingen reklame, ingen besøksmåling. Skriftene kommer fra denne serveren, nettopp så IP-adressen din ikke havner andre steder. Det som likevel sendes ut, og bare når du bruker det (sluttspill til tabellene til Lichess, import av partier, KI-assistenten, varsler), er beskrevet i personvernerklæringen.',
+    data2:
+      'Innstillingene ligger i nettleseren din. Oppretter du en konto, lagrer vi brukernavn, en hash av passordet, ratinger, partier og fremgang. E-postadressen er valgfri og brukes bare til å gjenopprette et glemt passord. Du kan slette kontoen når som helst.',
+    privacyLink: 'Les personvernerklæringen',
     howTitle: 'Slik fungerer det',
+    how1: 'To motorer samarbeider. I nettleseren gir en WebAssembly-utgave av Stockfish en vurdering straks etter hvert trekk, uten å sende noe noe sted. På serveren går en lokal utgave for full kraft ved komplette partianalyser.',
+    how2Before: 'Forklaringene kommer ikke fra en språkmodell, men fra en',
+    how2Strong: 'geometrisk analysator',
+    how2After:
+      'skrevet for dette prosjektet: den kjenner igjen gafler, bindinger, spidd, fribønder og forposter på brettet, rundt førti motiver, og skriver ut fra dem. Derfor kan alt den sier etterprøves på brettet, og samme stilling gir alltid samme forklaring.',
+    selfHostTitle: 'Kjør det selv',
+    selfHostBefore:
+      'Koden har lisensen AGPL. Du kan laste den ned, endre den og kjøre den hjemme: én',
+    selfHostAfter:
+      'er nok. Slik er det til og med tenkt: din egen installasjon for deg og vennene dine, uavhengig av alle.',
+    numbersTitle: 'I tall',
+    openings: 'navngitte åpninger',
+    puzzles: 'taktiske oppgaver',
+    lessons: 'veiledede leksjoner',
+    levels: 'motstandernivåer',
+    personalities: 'personligheter, hver med sin stil',
+    chapters: 'karrierekapitler',
+    words: 'ord forklart i klart språk',
+    tablebases: 'brikker: perfekt spilte sluttspill',
+    credits: 'Krediteringer og lisenser for ressursene',
   },
 
   lesson: {

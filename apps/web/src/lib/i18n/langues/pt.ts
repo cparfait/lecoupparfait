@@ -188,6 +188,25 @@ export const pt: Traduction = {
 
   credits: {
     title: 'Créditos e licenças',
+    engines: 'Motores e regras',
+    datasets: 'Dados',
+    assets: 'Gráficos e sons',
+    libraries: 'Bibliotecas',
+    intro:
+      'Le Coup Parfait não existiria sem o trabalho livre de outras pessoas. Tudo o que segue é reutilizado de acordo com sua licença, e esta página faz parte disso: várias dessas licenças exigem a atribuição.',
+    licenceTitle: 'A licença do Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait é publicado sob a',
+    licenceStrong: 'GNU Affero General Public License v3 ou posterior',
+    licenceAfter:
+      '. A escolha não é por acaso: o Stockfish está sob a GPL, e toda obra que o integra precisa adotar uma licença compatível. A AGPL acrescenta uma cláusula decisiva para um serviço online: quem hospeda uma versão modificada deve publicar o código-fonte.',
+    licenceConcretely:
+      'Na prática: você pode usar, modificar, hospedar para seus amigos e redistribuir. A única obrigação é deixar que os próximos façam o mesmo.',
+    nonCommercialBefore: 'Os conjuntos de peças com licença',
+    nonCommercialAfter:
+      '(uso não comercial) ficaram de fora de propósito, por mais bonitos que sejam: a cláusula deles tornaria impossível a redistribuição livre.',
+    moreAboutProject: 'Mais sobre o projeto',
+    by: 'por {auteur}',
+    librariesCount: 'As {n} bibliotecas integradas ao app.',
   },
 
   play: {
@@ -2643,7 +2662,44 @@ export const pt: Traduction = {
   },
 
   about: {
+    licence: 'Software livre · AGPL-3.0',
+    title: 'Sobre o Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait é uma plataforma de xadrez feita para',
+    whatStrong: 'aprender',
+    whatAfter:
+      ', não só para jogar. A diferença está em uma coisa: quando você erra, a ferramenta não mostra apenas um número, ela diz o que você deixou passar, com as palavras que os enxadristas usam.',
+    freeTitle: 'Por que é grátis',
+    free1:
+      'Porque nada aqui custa caro. O motor, Stockfish, é livre e gratuito. Os dados de aberturas e puzzles são de domínio público, oferecidos pelo Lichess. As peças e os sons têm licença livre. A voz vem de um modelo livre que roda neste servidor ou do seu sistema operacional: nenhuma passa por serviço pago.',
+    free2:
+      'Resta só a hospedagem, e este app foi feito para rodar em uma máquina modesta. Não há função paga, assinatura nem limite diário, e nada disso está previsto para depois.',
+    dataTitle: 'O que acontece com seus dados',
+    data1:
+      'Nenhum rastreador, nenhuma publicidade, nenhuma medição de audiência. As fontes são servidas por este servidor, justamente para que seu endereço IP não vá para outro lugar. O que sai mesmo assim, e só quando você usa (finais enviados às tabelas do Lichess, importação das suas partidas, assistente de IA, notificações), está detalhado na política de privacidade.',
+    data2:
+      'Suas preferências ficam no seu navegador. Se você criar uma conta, guardamos seu nome de usuário, um hash da senha, suas pontuações, partidas e progresso. O e-mail é opcional e só serve para recuperar uma senha esquecida. Você pode excluir sua conta quando quiser.',
+    privacyLink: 'Ler a política de privacidade',
     howTitle: 'Como funciona',
+    how1: 'Dois motores trabalham juntos. No navegador, uma versão WebAssembly do Stockfish opina na hora depois de cada lance, sem enviar nada a lugar nenhum. No servidor, uma versão nativa roda com força total para as análises completas.',
+    how2Before: 'As explicações não vêm de um modelo de linguagem, e sim de um',
+    how2Strong: 'analisador geométrico',
+    how2After:
+      'escrito para este projeto: ele reconhece no tabuleiro garfos, cravadas, espetos, peões passados e postos avançados, uns quarenta temas, e escreve a partir daí. Por isso, o que ele afirma sempre pode ser conferido no tabuleiro, e a mesma posição dá sempre a mesma explicação.',
+    selfHostTitle: 'Hospede você mesmo',
+    selfHostBefore:
+      'O código está sob a AGPL. Você pode baixar, modificar e rodar em casa: basta um',
+    selfHostAfter:
+      'e pronto. É até o uso previsto: uma instância para você e seus amigos, sem depender de ninguém.',
+    numbersTitle: 'Em alguns números',
+    openings: 'aberturas com nome',
+    puzzles: 'puzzles táticos',
+    lessons: 'lições guiadas',
+    levels: 'níveis de adversários',
+    personalities: 'personalidades, cada uma com seu estilo',
+    chapters: 'capítulos da carreira',
+    words: 'palavras explicadas com clareza',
+    tablebases: 'peças: finais jogados com perfeição',
+    credits: 'Créditos e licenças dos recursos usados',
   },
 
   lesson: {

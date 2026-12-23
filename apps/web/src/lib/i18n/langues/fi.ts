@@ -156,6 +156,25 @@ export const fi: Traduction = {
 
   credits: {
     title: 'Kiitokset ja lisenssit',
+    engines: 'Moottorit ja säännöt',
+    datasets: 'Aineistot',
+    assets: 'Grafiikka ja äänet',
+    libraries: 'Kirjastot',
+    intro:
+      'Le Coup Parfaitia ei olisi ilman muiden vapaata työtä. Kaikkea alla olevaa käytetään lisenssinsä mukaisesti, ja tämä sivu on osa sitä: useat lisenssit vaativat nimenomaisesti tekijän mainitsemista.',
+    licenceTitle: 'Le Coup Parfaitin lisenssi',
+    licenceBefore: 'Le Coup Parfaitin lisenssi on',
+    licenceStrong: 'GNU Affero General Public License v3 tai uudempi',
+    licenceAfter:
+      '. Valinta ei ole sattumaa: Stockfish on GPL-lisensoitu, ja sen sisältävän teoksen lisenssin on oltava yhteensopiva. AGPL lisää verkkopalvelulle ratkaisevan ehdon: muokatun version ylläpitäjän on julkaistava sen lähdekoodi.',
+    licenceConcretely:
+      'Käytännössä: saat käyttää, muokata, ylläpitää sitä kavereillesi ja jakaa eteenpäin. Ainoa velvollisuus on sallia sama seuraaville.',
+    nonCommercialBefore: 'Nappulasarjat, joiden lisenssi on',
+    nonCommercialAfter:
+      '(ei kaupalliseen käyttöön), jätettiin tarkoituksella pois, vaikka ne ovat kauniita: ehto tekisi vapaan jakelun mahdottomaksi.',
+    moreAboutProject: 'Lisää projektista',
+    by: 'tekijä: {auteur}',
+    librariesCount: 'Sovellukseen sisältyvät {n} kirjastoa.',
   },
 
   play: {
@@ -2534,7 +2553,44 @@ export const fi: Traduction = {
   },
 
   about: {
+    licence: 'Vapaa ohjelmisto · AGPL-3.0',
+    title: 'Tietoa Le Coup Parfaitista',
+    whatBefore: 'Le Coup Parfait on shakkialusta, joka on tehty',
+    whatStrong: 'oppimiseen',
+    whatAfter:
+      ', ei vain pelaamiseen. Ero on yhdessä asiassa: kun teet virheen, työkalu ei näytä pelkkää lukua vaan kertoo, mitä jäi huomaamatta, shakinpelaajien omin sanoin.',
+    freeTitle: 'Miksi tämä on ilmaista',
+    free1:
+      'Koska mikään täällä ei ole kallista. Stockfish-moottori on vapaa ja ilmainen. Avausten ja tehtävien tiedot ovat vapaasti käytettäviä, Lichessin lahja. Nappuloilla ja äänillä on vapaat lisenssit. Puheääni tulee tällä palvelimella toimivasta vapaasta mallista tai käyttöjärjestelmästäsi: kumpikaan ei kulje maksullisen palvelun kautta.',
+    free2:
+      'Jää vain ylläpito, ja tämä sovellus toimii vaatimattomallakin koneella. Siksi ei ole maksullisia toimintoja, tilausta eikä päivärajaa, eikä mitään sellaista ole suunnitteilla.',
+    dataTitle: 'Mitä tiedoillesi tapahtuu',
+    data1:
+      'Ei seurantaa, ei mainoksia, ei kävijämittausta. Fontit tulevat tältä palvelimelta juuri siksi, ettei IP-osoitteesi päädy muualle. Se, mikä silti lähtee ja vain silloin kun käytät sitä (loppupelit Lichessin tietokantaan, peliesi tuonti, tekoälyavustaja, ilmoitukset), kuvataan tietosuojakäytännössä.',
+    data2:
+      'Asetuksesi ovat selaimessasi. Jos luot tilin, säilytämme käyttäjänimen, salasanan tiivisteen, luokitukset, pelit ja edistymisen. Sähköpostiosoite on vapaaehtoinen ja auttaa vain palauttamaan unohtuneen salasanan. Voit poistaa tilisi milloin tahansa.',
+    privacyLink: 'Lue tietosuojakäytäntö',
     howTitle: 'Näin se toimii',
+    how1: 'Kaksi moottoria toimii yhdessä. Selaimessa Stockfishin WebAssembly-versio antaa arvion heti joka siirron jälkeen lähettämättä mitään minnekään. Palvelimella natiivi versio käy täydellä teholla kun analysoidaan kokonaisia pelejä.',
+    how2Before: 'Selitykset eivät tule kielimallilta vaan niitä kirjoittaa',
+    how2Strong: 'geometrinen analysaattori',
+    how2After:
+      'tätä projektia varten tehtynä: se tunnistaa laudalta haarukat, kiinnitykset, vartaat, vapaasotilaat ja etuvartiot, noin neljäkymmentä aihetta, ja kirjoittaa niiden pohjalta. Siksi kaiken, mitä se väittää, voi tarkistaa laudalta, ja sama asema tuottaa aina saman selityksen.',
+    selfHostTitle: 'Ylläpidä itse',
+    selfHostBefore:
+      'Koodi on AGPL-lisensoitu. Voit ladata sen, muokata sitä ja ajaa sitä kotona: yksi',
+    selfHostAfter:
+      'riittää. Niin se on tarkoitettukin: oma asennus sinulle ja kavereillesi, kenestäkään riippumatta.',
+    numbersTitle: 'Lukuina',
+    openings: 'nimettyä avausta',
+    puzzles: 'taktista tehtävää',
+    lessons: 'ohjattua oppituntia',
+    levels: 'vastustajatasoa',
+    personalities: 'persoonaa, kullakin oma tyylinsä',
+    chapters: 'uran lukua',
+    words: 'selkokielellä selitettyä sanaa',
+    tablebases: 'nappulaa: täydellisesti pelatut loppupelit',
+    credits: 'Käytettyjen aineistojen tekijät ja lisenssit',
   },
 
   lesson: {

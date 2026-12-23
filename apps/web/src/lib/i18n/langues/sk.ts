@@ -155,6 +155,25 @@ export const sk: Traduction = {
 
   credits: {
     title: 'Poďakovanie a licencie',
+    engines: 'Enginy a pravidlá',
+    datasets: 'Údaje',
+    assets: 'Grafika a zvuky',
+    libraries: 'Knižnice',
+    intro:
+      'Le Coup Parfait by nevznikol bez slobodnej práce iných. Všetko nižšie sa používa podľa svojej licencie a táto stránka k tomu patrí: viaceré licencie výslovne vyžadujú uvedenie autorov.',
+    licenceTitle: 'Licencia Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait vychádza pod',
+    licenceStrong: 'GNU Affero General Public License v3 alebo novšia',
+    licenceAfter:
+      '. Nie je to náhoda: Stockfish je pod GPL a každé dielo, ktoré ho obsahuje, musí zvoliť zlučiteľnú licenciu. AGPL pridáva rozhodujúcu podmienku pre online službu: kto prevádzkuje upravenú verziu, musí zverejniť jej zdrojový kód.',
+    licenceConcretely:
+      'V praxi: môžeš ju používať, upravovať, prevádzkovať pre priateľov aj ďalej šíriť. Jedinou povinnosťou je dovoliť ďalším to isté.',
+    nonCommercialBefore: 'Sady figúr pod licenciou',
+    nonCommercialAfter:
+      '(nekomerčné použitie) sme zámerne vynechali, nech sú akokoľvek krásne: ich podmienka by znemožnila voľné šírenie.',
+    moreAboutProject: 'Viac o projekte',
+    by: 'autor: {auteur}',
+    librariesCount: 'Knižnice obsiahnuté v aplikácii: {n}.',
   },
 
   play: {
@@ -2496,7 +2515,43 @@ export const sk: Traduction = {
   },
 
   about: {
+    licence: 'Slobodný softvér · AGPL-3.0',
+    title: 'O Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait je šachová platforma vytvorená na',
+    whatStrong: 'učenie',
+    whatAfter:
+      ', nielen na hranie. Rozdiel je v jedinej veci: keď urobíš chybu, nástroj neukáže len číslo, ale povie, čo ti ušlo, slovami, ktoré šachisti používajú.',
+    freeTitle: 'Prečo je zadarmo',
+    free1:
+      'Lebo tu nič nie je drahé. Engine Stockfish je slobodný a zadarmo. Údaje o otvoreniach a úlohách sú voľné, darované Lichessom. Figúry a zvuky majú slobodné licencie. Hlas pochádza zo slobodného modelu na tomto serveri alebo z tvojho operačného systému: nič nejde cez platenú službu.',
+    free2:
+      'Ostáva len hosting a táto aplikácia beží aj na skromnom stroji. Žiadne platené funkcie, žiadne predplatné, žiadny denný limit, a nič z toho sa nechystá ani neskôr.',
+    dataTitle: 'Čo sa deje s tvojimi údajmi',
+    data1:
+      'Žiadne sledovanie, žiadna reklama, žiadne meranie návštevnosti. Písma posiela tento server, práve aby tvoja IP adresa nešla inam. Čo predsa len odchádza, a len keď to používaš (koncovky do tabuliek Lichess, import partií, asistent AI, oznámenia), opisujú zásady ochrany súkromia.',
+    data2:
+      'Nastavenia žijú v tvojom prehliadači. Ak si vytvoríš účet, uchováme používateľské meno, odtlačok hesla, ratingy, partie a postup. E-mail je nepovinný a slúži len na obnovu zabudnutého hesla. Účet môžeš kedykoľvek zmazať.',
+    privacyLink: 'Prečítať zásady ochrany súkromia',
     howTitle: 'Ako to funguje',
+    how1: 'Dva enginy pracujú spolu. V prehliadači verzia Stockfisha vo WebAssembly okamžite posúdi každý ťah a nič nikam neposiela. Na serveri beží natívna verzia naplno pri rozboroch celých partií.',
+    how2Before: 'Vysvetlenia nepíše jazykový model, ale',
+    how2Strong: 'geometrický analyzátor',
+    how2After:
+      'napísaný pre tento projekt: na šachovnici spozná vidličky, väzby, röntgeny, voľných pešiakov a predsunuté pozície, asi štyridsať motívov, a z nich text skladá. Preto sa dá všetko overiť na šachovnici a rovnaká pozícia dá vždy rovnaké vysvetlenie.',
+    selfHostTitle: 'Prevádzkuj si to doma',
+    selfHostBefore: 'Kód má licenciu AGPL. Môžeš ho stiahnuť, upraviť a spustiť doma: jedno',
+    selfHostAfter:
+      'stačí. Tak je to aj zamýšľané: vlastná inštancia pre teba a priateľov, od nikoho nezávislá.',
+    numbersTitle: 'V číslach',
+    openings: 'pomenované otvorenia',
+    puzzles: 'taktické úlohy',
+    lessons: 'lekcie so sprievodcom',
+    levels: 'úrovne súperov',
+    personalities: 'osobnosti, každá so svojím štýlom',
+    chapters: 'kapitoly kariéry',
+    words: 'slová vysvetlené zrozumiteľne',
+    tablebases: 'figúr: dokonale hrané koncovky',
+    credits: 'Autori a licencie použitých zdrojov',
   },
 
   lesson: {
