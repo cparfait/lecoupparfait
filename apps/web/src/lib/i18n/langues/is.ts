@@ -138,20 +138,6 @@ export const is: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr. {niveau}',
-    notFound: 'Andstæðingur fannst ekki',
-    metaTitle: '{nom} — gerviandstæðingur',
-    all: 'Allir andstæðingar',
-    galleryIntro:
-      'Sjö persónur á {total} stigum. Hver metur leiki á sinn hátt og síðan sýnir tölurnar og hvernig má vinna.',
-    whereYouMeet: 'Hvar þið mætist',
-    atLevel: 'Á stigi {numeros} af {total}, eða {min} Elo.',
-    atLevels: 'Á stigum {numeros} af {total}, eða {min} til {max} Elo.',
-    playAgainst: 'Tefla: {nom}',
-    character: 'Skapgerð',
-    characterHint:
-      'Það sem matið bætir við leik eða dregur frá, í hundraðshlutum peðs. Þessi tala ræður skákstílnum.',
-    noBias: 'Engin hneigð, á neinum ás. Sá eini í hópnum og þess vegna svo óþægilegur.',
-    howToBeat: 'Hvernig má vinna',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const is: Traduction = {
     localDetail: 'Borðið snýst eftir hvern leik ef þú vilt',
     arenaDetail: 'Komdu þegar þú vilt, farðu þegar þú vilt',
     watchDetail: 'Skákir í gangi, leik fyrir leik',
-    opponentsTitle: 'Gerviandstæðingar þínir',
     opponentsHint:
       'Þeir tefla í raun hver á sinn hátt: við val á leik hallast hver að því sem honum líkar.',
     allPortraits: 'Allar andlitsmyndir',
@@ -1401,64 +1386,6 @@ export const is: Traduction = {
     practiseHint:
       'Regla sem þú lest breytir engu; regla sem þú beitir tuttugu sinnum í röð breytir öllu. Þess vegna tilkynna kennsluskákir þema áður en þær hefjast.',
     readAloud: 'Hægt er að hlusta á hverja reglu: hátalarinn til hægri.',
-  },
-
-  elo: {
-    title: 'Elo-reiknivél',
-    intro:
-      'Stigin þín, stuðullinn og skákirnar: hvað mótið gefur eða kostar þig, skák fyrir skák, og frammistaðan. Reiknað er eins og hjá FIDE.',
-    yourRating: 'Stigin þín',
-    ratingRange: 'Milli 1000 og 3500.',
-    coefficient: 'K-stuðull',
-    k40: 'færri en 30 stigaskákir, eða yngri en 18 ára og undir 2300',
-    k20: 'almenna tilvikið, undir 2400',
-    k10: 'þegar 2400 hefur verið náð, líka eftir lækkun',
-    win: 'Sigur',
-    drawResult: 'Jafntefli',
-    loss: 'Tap',
-    gamesHint: 'stig andstæðings, svo úrslitin',
-    yourGames: 'Skákirnar þínar',
-    opponentRating: 'Stig andstæðings {n}',
-    gameResult: 'Úrslit skákar {n}',
-    removeGame: 'Fjarlægja skák {n}',
-    addGame: 'Bæta við skák',
-    summary: 'Samantekt',
-    change: 'Breyting',
-    newRating: 'ný stig',
-    score: 'Vinningar',
-    expected: 'væntir',
-    performance: 'Frammistaða',
-    opponentsAt: 'andstæðingar með',
-    onAverage: 'að meðaltali',
-    formulaNote:
-      'Væntir vinningar samkvæmt lógistísku formúlunni, munur mest 400 stig eins og hjá FIDE; frammistaða úr umreikningstöflu þess, mest ±800. Franska sambandið reiknar landsstig sín eins.',
-  },
-
-  listen: {
-    stepHeader: 'skref {n} / {total}',
-    playing: 'í spilun',
-    paused: 'í bið',
-    stepOf: 'skref {n} / {total}',
-    title: 'Hlusta á námsefnið',
-    intro:
-      'Námsefnið lesið upphátt, án þess að snerta neitt: þjálfarinn talar, borðið fylgir og næsta skref kemur þegar setningunni lýkur. Til að rifja upp meðan þú gerir annað.',
-    revisionBefore:
-      'Skref þar sem þú ættir venjulega að leika eru leikin fyrir þig: þú hlustar á lausnina í stað þess að leita. Þetta er því',
-    revisionStrong: 'upprifjun',
-    revisionMiddle: ', ekki nám. Farðu fyrst í',
-    revisionLink: 'kennslustundirnar',
-    revisionAfter: 'og hlustaðu á þær á eftir.',
-    wholeCurriculum: 'Allt námsefnið',
-    wouldAskYou:
-      'Í kennslustundinni kæmi þetta verkefni hér: {consigne}. Leikurinn er leikinn fyrir þig.',
-    previousStep: 'Fyrra skref',
-    nextStep: 'Næsta skref',
-    pause: 'Hlé',
-    listen: 'Hlusta',
-    previousLesson: 'Fyrri kennslustund',
-    nextLesson: 'Næsta kennsla',
-    doItForReal:
-      'Vekur þessi kennslustund áhuga? Gerðu hana í alvöru: {lecon}. Það situr eftir sem maður lék, ekki það sem maður heyrði.',
   },
 
   puzzles: {
@@ -2695,37 +2622,6 @@ export const is: Traduction = {
     carryOn: 'Halda áfram',
   },
 
-  draw: {
-    title: 'Hlutkesti',
-    intro: 'Litir í skák, pörun umferðar, röðin. Dráttur sem allir sjá og enginn deilir um.',
-    what: 'Hvað á að draga um',
-    colours: 'Litir',
-    pairs: 'Pörun',
-    firstPlayer: 'Fyrri keppandi',
-    secondPlayer: 'Seinni keppandi',
-    player1: 'Keppandi 1',
-    player2: 'Keppandi 2',
-    drawAgain: 'Draga aftur',
-    white: 'Hvítur',
-    black: 'Svartur',
-    hasColour: 'litur: {couleur}',
-    playersCount: 'keppendur: {n}',
-    onePlayer: 'keppendur: {n}',
-    table: 'Borð {n}',
-    sitsOut: 'situr hjá í þessari umferð.',
-    drawOrder: 'Draga um röð',
-    order: 'Röð',
-    drawColours: 'Draga um liti',
-    result: 'Úrslit dráttar',
-    playersOnePerLine: 'Keppendur, einn í hverri línu',
-    noName: 'Engin nöfn enn.',
-    oddNumber: '— oddatala: einhver situr hjá.',
-    redoPairs: 'Para aftur',
-    makePairs: 'Para',
-    tables: 'Borðin',
-    reshuffle: 'Stokka aftur',
-  },
-
   arena: {
     soloTitle: 'Mót gegn tölvunni',
     howMany: 'Fjöldi andstæðinga',
@@ -2887,15 +2783,6 @@ export const is: Traduction = {
   tools: {
     clockBlurb:
       'Tvær klukkur, viðbótartími, og hvort um sig snertir sína hlið eftir leik. Tengd rafrænu borði skrifar hún skákina.',
-    eloBlurb:
-      'Stigin þín, K-stuðull, skákir: hvað mótið gefur eða kostar, og frammistaðan. Eftir formúlu FIDE.',
-    drawTitle: 'Hlutkesti',
-    drawBlurb: 'Hver fær hvítt, hver mætir hverjum, í hvaða röð. Dráttur sem allir sjá.',
-    arbiterTitle: 'Minnisblað skákdómara',
-    arbiterBlurb:
-      'Snertur maður, ólöglegur leikur, fall, krafa um jafntefli: hvað segja reglur FIDE, á einni síðu.',
-    intro:
-      'Það sem nýtist í kringum borðið: með skák þar sem teflt er með alvöru mönnum, augliti til auglitis.',
   },
 
   community: {
@@ -3229,82 +3116,6 @@ export const is: Traduction = {
     quiet: {
       attire: 'að leika rólega leiki',
       repousse: 'að vera aldrei til friðs',
-    },
-  },
-
-  arbitrage: {
-    title: 'Minnisblað skákstjóra',
-    intro:
-      'Aðstæður sem koma upp á mótum og það sem skáklög FIDE, útgáfa 2023, segja um þær. Mótsreglur geta skýrt einstök atriði: þær ganga fyrir. Ef vafi leikur á, stöðvaðu klukkurnar og kallaðu á skákdómarann.',
-    sections: 'Kaflar',
-    disclaimer:
-      'Samantekt, ekki opinberi textinn: gildandi skáklög FIDE ráða, og hvert mót getur bætt við eigin ákvæðum.',
-    paceSlow: 'Löng',
-    paceRapid: 'Atskák',
-    paceBlitz: 'Hraðskák',
-    'touche-joue': {
-      titre: 'Snertur maður',
-      p1: 'Manni sem snertur er viljandi verður að leika ef hann er þinn og drepa hann ef hann er andstæðingsins, svo framarlega sem löglegur leikur leyfir það.',
-      p2: 'Til að laga mann á reitnum segirðu „laga“ áður en þú snertir hann, og aðeins þegar þú átt leik.',
-      p3: 'Leik er leikið þegar manninum er sleppt á reitnum og honum lokið þegar ýtt er á klukkuna. Þar á milli verður ekki aftur snúið.',
-      p4: 'Við hrókun snertirðu kónginn fyrst, eða kóng og hrók samtímis. Ef þú snertir hrókinn fyrst geturðu ekki hrókað með honum í þeim leik: þú verður að leika honum.',
-      p5: 'Leikið er með annarri hendi og sama hönd ýtir á klukkuna.',
-    },
-    'coup-illegal': {
-      titre: 'Ólöglegur leikur',
-      p1: 'Kóngur skilinn eftir í skák, maður utan línu sinnar, óleyfileg hrókun, gleymd uppvakning: farið er aftur í stöðuna á undan og reglan um snertan mann gildir.',
-      p2: 'Fyrsti ólöglegi leikurinn sem er lokið: tvær mínútur til andstæðingsins. Annar hjá sama skákmanni: tapað, eða jafntefli ef andstæðingurinn getur ekki mátað.',
-      p3: 'Um leið og það sést, jafnvel nokkrum leikjum síðar: farið er aftur í stöðuna á undan honum.',
-      p4: 'Aðeins á meðan andstæðingurinn hefur ekki leikið næsta leik. Eftir það stendur ólöglegi leikurinn og skákin heldur áfram.',
-      p5: 'Kóngurinn er aldrei drepinn: að drepa hann er ólöglegur leikur, ekki sigur.',
-      p6: 'Að tefla með báðum höndum eða ýta á klukkuna án þess að leika er refsivert eins og ólöglegur leikur.',
-    },
-    pendule: {
-      titre: 'Klukka og fall',
-      p1: 'Fallin á tíma, skákin töpuð, nema andstæðingurinn geti ekki mátað með neinni röð löglegra leikja: jafntefli.',
-      p2: 'Dómarinn staðfestir fallið og tilkynnir það.',
-      p3: 'Ef ekki er dómari við hvert borð þarf skákmaðurinn að gera kröfu; dómarinn bendir ekki á það.',
-      p4: 'Báðir fallnir og ekki vitað hvor var á undan: jafntefli í síðasta tímabili, og alltaf í atskák og hraðskák.',
-      p5: 'Ekki er ýtt á klukkuna fyrir leik, fingri ekki haldið á henni, henni ekki lyft og ekki slegið í hana.',
-      p6: 'Til að kalla á dómarann eru báðar klukkur stöðvaðar. Engin önnur ástæða leyfir það.',
-    },
-    nulle: {
-      titre: 'Jafntefli: bjóða, krefjast, staðfesta',
-      p1: 'Jafntefli er boðið eftir eigin leik og áður en ýtt er á klukkuna. Andstæðingurinn þiggur með orðum, hafnar með leik. Síendurtekin boð trufla og eru refsiverð.',
-      p2: 'Þreföld endurtekning: sama staða, sami á leik, sami réttur til hrókunar og framhjáhlaups, þrisvar, ekki endilega í röð.',
-      p3: 'Fimmtíu leikir: fimmtíu hjá hvorum án dráps og án peðsleiks.',
-      p4: 'Til að krefjast skrifar sá sem á leik niður leikinn sem gefur stöðuna, leikur honum ekki, stöðvar klukkurnar og kallar á dómarann. Rétt: jafntefli. Rangt: tvær mínútur til andstæðingsins og leiknum sem var skrifaður verður að leika.',
-      p5: 'Án kröfu lýsir dómarinn yfir jafntefli við fimmtu endurtekningu eða eftir 75 leiki án dráps og peðsleiks.',
-      p6: 'Dauð staða: enginn getur lengur mátað (kóngur einn, kóngur og biskup, kóngur og riddari). Jafntefli strax, jafnvel þótt einhver falli á tíma síðar.',
-      p7: 'Hér á netinu: þreföld endurtekning og fimmtíu leikja reglan gilda sjálfkrafa, án kröfu. Við fall á tíma gildir fyrirvari greinar 6.9: jafntefli ef andstæðingurinn gat ekki lengur mátað.',
-    },
-    'coups-speciaux': {
-      titre: 'Hrókun, uppvakning, framhjáhlaup',
-      p1: 'Engin hrókun ef kóngur eða hrókur hefur þegar hreyft sig, ef kóngurinn er í skák, fer yfir reit sem ráðist er á eða lendir á honum. Hrókurinn má hins vegar vera í uppnámi eða fara yfir slíkan reit.',
-      p2: 'Uppvakning er skylda og maðurinn frjáls, ekki endilega drottning. Valið er gert þegar nýi maðurinn snertir reitinn.',
-      p3: 'Hrókur á hvolfi er hrókur. Ef manninn sem þú vilt vantar stöðvarðu klukkurnar og biður dómarann um hann.',
-      p4: 'Framhjáhlaup er aðeins mögulegt í leiknum strax eftir tvöfalt skref peðsins.',
-    },
-    notation: {
-      titre: 'Að skrá skákina',
-      p1: 'Skráð er leik fyrir leik, læsilega, með algebruritun, eigin leiki og andstæðingsins. Bannað er að skrá leikinn áður en honum er leikið, nema til að krefjast jafnteflis.',
-      p2: 'Undir fimm mínútum og án að minnsta kosti þrjátíu sekúndna viðbótar máttu hætta að skrá. Blaðið er fyllt út eftir tímamörkin.',
-      p3: 'Engin skylda að skrá.',
-      p4: 'Skorblaðið er eign mótshaldara. Í lokin skrifa báðir úrslitin og undirrita.',
-    },
-    telephone: {
-      titre: 'Símar, útganga, framkoma',
-      p1: 'Símar og öll samskiptatæki: bönnuð á skáksvæðinu. Mótsreglur geta leyft slökkt tæki í tösku, utan seilingar.',
-      p2: 'Sími sem hringir eða er handleikinn: tapað, nema reglur kveði á um vægari refsingu. Andstæðingurinn vinnur, eða jafntefli ef hann getur ekki mátað.',
-      p3: 'Sá sem á leik yfirgefur ekki skáksvæðið. Enginn yfirgefur það án leyfis dómarans.',
-      p4: 'Engar glósur, engin greining í salnum, engin ráð frá öðrum, ekkert sem truflar andstæðinginn. Að hlýða ekki dómaranum er brot út af fyrir sig.',
-    },
-    resultat: {
-      titre: 'Seinkun, uppgjöf, úrslit',
-      p1: 'Seinkun: svigrúmið er það sem mótsreglur segja, sjálfgefið núll hjá FIDE, oft þrjátíu mínútur eða klukkustund í frönskum reglum. Eftir það tap, nema dómarinn ákveði annað.',
-      p2: 'Mát lýkur skákinni á því augnabliki, ef leikurinn er löglegur: fall á tíma eftir það breytir engu.',
-      p3: 'Maður gefst upp með því að segja það. Að leggja kónginn eða rétta fram höndina eru ekki úrslit: þau eru tilkynnt og síðan skrifuð.',
-      p4: 'Refsingar dómarans, frá vægustu: áminning, viðbótartími til andstæðings, tímafrádráttur, tap, brottvísun af móti.',
     },
   },
 
@@ -3661,7 +3472,6 @@ export const is: Traduction = {
     friends: 'Vinir',
     analysis: 'Greina skák',
     sharedAnalysis: 'Greind skák',
-    listen: 'Hlusta á námsefnið',
     learn: 'Læra',
     levelTest: 'Getupróf',
     tier: 'Þrepið þitt',
@@ -3678,7 +3488,6 @@ export const is: Traduction = {
     studies: 'Rannsóknir',
     endgames: 'Endatöfl',
     glossary: 'Orðasafn',
-    opponents: 'Gervimótherjarnir',
     playFriend: 'Tefla við einhvern',
     playLichess: 'Gegn skákmanni á Lichess',
     play: 'Tefla',
@@ -3690,10 +3499,6 @@ export const is: Traduction = {
     watch: 'Horfa á skák',
     watchSomeone: 'Skák: {pseudo}',
     forgotten: 'Gleymt lykilorð',
-    elo: 'Elo-reiknivél',
-    arbitration: 'Minnisblað skákstjóra',
-    tools: 'Verkfæri',
-    draw: 'Hlutkesti',
     stakes: 'Um hvað byrjanir snúast',
     openings: 'Byrjanir',
     more: 'Meira',

@@ -138,20 +138,6 @@ export const lt: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr. {niveau}',
-    notFound: 'Varžovas nerastas',
-    metaTitle: '{nom} — dirbtinis varžovas',
-    all: 'Visi varžovai',
-    galleryIntro:
-      'Septyni veikėjai {total} lygiuose. Kiekvienas ėjimus vertina savaip, o jo puslapis rodo skaičius ir kaip laimėti.',
-    whereYouMeet: 'Kur jį sutiksi',
-    atLevel: '{numeros} lygyje iš {total}, tai yra {min} Elo.',
-    atLevels: '{numeros} lygiuose iš {total}, tai yra nuo {min} iki {max} Elo.',
-    playAgainst: 'Žaisti: {nom}',
-    character: 'Būdas',
-    characterHint:
-      'Kiek jo vertinimas ėjimui prideda ar atima, pėstininko šimtosiomis. Būtent šis skaičius verčia jį taip žaisti.',
-    noBias: 'Jokio polinkio nė vienoje ašyje. Vienintelis toks, todėl toks nemalonus.',
-    howToBeat: 'Kaip jį įveikti',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const lt: Traduction = {
     localDetail: 'Jei nori, lenta apsisuka po kiekvieno ėjimo',
     arenaDetail: 'Ateik, kada nori, išeik, kada nori',
     watchDetail: 'Vykstančios partijos ėjimas po ėjimo',
-    opponentsTitle: 'Tavo dirbtiniai varžovai',
     opponentsHint:
       'Kiekvienas tikrai žaidžia skirtingai: rinkdamasis ėjimą linksta prie to, kas jam patinka.',
     allPortraits: 'Visi portretai',
@@ -1398,63 +1383,6 @@ export const lt: Traduction = {
     practiseHint:
       'Perskaitytas principas nieko nekeičia; dvidešimt kartų iš eilės pritaikytas principas keičia viską. Būtent todėl mokomosios partijos prieš pradžią paskelbia temą.',
     readAloud: 'Kiekvieną principą galima išklausyti: garsiakalbis dešinėje.',
-  },
-
-  elo: {
-    title: 'Elo skaičiuoklė',
-    intro:
-      'Tavo reitingas, koeficientas ir partijos: ką turnyras duoda ar atima, partija po partijos, ir tavo rezultatyvumas. Formulė yra FIDE.',
-    yourRating: 'Tavo reitingas',
-    ratingRange: 'Nuo 1000 iki 3500.',
-    coefficient: 'K koeficientas',
-    k40: 'mažiau nei 30 reitinginių partijų arba iki 18 metų ir žemiau 2300',
-    k20: 'bendras atvejis, žemiau 2400',
-    k10: 'kartą pasiekus 2400, net ir nukritus',
-    win: 'Pergalė',
-    drawResult: 'Lygiosios',
-    loss: 'Pralaimėjimas',
-    gamesHint: 'varžovo reitingas, tada rezultatas',
-    yourGames: 'Tavo partijos',
-    opponentRating: '{n} varžovo reitingas',
-    gameResult: '{n} partijos rezultatas',
-    removeGame: 'Pašalinti {n} partiją',
-    addGame: 'Pridėti partiją',
-    summary: 'Suvestinė',
-    change: 'Pokytis',
-    newRating: 'naujas reitingas',
-    score: 'Taškai',
-    expected: 'tikėtasi',
-    performance: 'Rezultatyvumas',
-    opponentsAt: 'varžovai:',
-    onAverage: 'vidutiniškai',
-    formulaNote:
-      'Tikėtini taškai pagal logistinę formulę, skirtumas ribojamas iki 400 taškų, kaip FIDE; rezultatyvumas iš jos perskaičiavimo lentelės, iki ±800. Prancūzijos federacija taip pat skaičiuoja savo nacionalinį reitingą.',
-  },
-
-  listen: {
-    stepHeader: 'žingsnis {n} / {total}',
-    playing: 'skaitoma',
-    paused: 'pristabdyta',
-    stepOf: 'žingsnis {n} / {total}',
-    title: 'Klausytis programos',
-    intro:
-      'Programa, skaitoma balsu, nieko neliečiant: treneris kalba, lenta seka, kitas žingsnis ateina pasibaigus sakiniui. Kartoti darant ką nors kita.',
-    revisionBefore:
-      'Žingsniai, kuriuose paprastai reikia padaryti ėjimą, sužaidžiami už tave: sprendimo klausaisi, o ne ieškai. Taigi tai',
-    revisionStrong: 'kartojimas',
-    revisionMiddle: ', o ne mokymasis. Pirmiausia pereik',
-    revisionLink: 'pamokas su vadovu',
-    revisionAfter: 'ir tik tada jų klausykis.',
-    wholeCurriculum: 'Visa programa',
-    wouldAskYou: 'Pamokoje čia būtų prašoma: {consigne}. Ėjimas padaromas už tave.',
-    previousStep: 'Ankstesnis žingsnis',
-    nextStep: 'Kitas žingsnis',
-    pause: 'Pauzė',
-    listen: 'Klausytis',
-    previousLesson: 'Ankstesnė pamoka',
-    nextLesson: 'Kita pamoka',
-    doItForReal:
-      'Sudomino ši pamoka? Atlik ją iš tikrųjų: {lecon}. Įsimena tai, kas sužaista, o ne tai, kas išgirsta.',
   },
 
   puzzles: {
@@ -2688,38 +2616,6 @@ export const lt: Traduction = {
     carryOn: 'Tęsti',
   },
 
-  draw: {
-    title: 'Burtai',
-    intro:
-      'Partijos spalvos, rato poros, eilės tvarka. Burtai, kuriuos visi mato ir niekas neginčija.',
-    what: 'Ką traukti',
-    colours: 'Spalvos',
-    pairs: 'Poros',
-    firstPlayer: 'Pirmas žaidėjas',
-    secondPlayer: 'Antras žaidėjas',
-    player1: '1 žaidėjas',
-    player2: '2 žaidėjas',
-    drawAgain: 'Traukti dar kartą',
-    white: 'Baltieji',
-    black: 'Juodieji',
-    hasColour: 'spalva: {couleur}',
-    playersCount: 'žaidėjai: {n}',
-    onePlayer: 'žaidėjai: {n}',
-    table: '{n} lenta',
-    sitsOut: 'šį ratą ilsisi.',
-    drawOrder: 'Traukti eilės tvarką',
-    order: 'Eilės tvarka',
-    drawColours: 'Traukti spalvas',
-    result: 'Burtų rezultatas',
-    playersOnePerLine: 'Žaidėjai, po vieną eilutėje',
-    noName: 'Vardų dar nėra.',
-    oddNumber: '— nelyginis skaičius: kažkas ilsėsis.',
-    redoPairs: 'Sudaryti poras iš naujo',
-    makePairs: 'Sudaryti poras',
-    tables: 'Lentos',
-    reshuffle: 'Maišyti dar kartą',
-  },
-
   arena: {
     soloTitle: 'Turnyras su kompiuteriu',
     howMany: 'Kiek varžovų',
@@ -2879,14 +2775,6 @@ export const lt: Traduction = {
   tools: {
     clockBlurb:
       'Du laikrodžiai, priedas, kiekvienas po ėjimo paliečia savo pusę. Sujungtas su elektronine lenta užrašo partiją.',
-    eloBlurb:
-      'Tavo reitingas, K koeficientas, partijos: ką turnyras duoda ar atima, ir tavo pasirodymas. Pagal FIDE formulę.',
-    drawTitle: 'Burtai',
-    drawBlurb: 'Kam baltieji, kas su kuo žaidžia, kokia tvarka. Burtai visų akivaizdoje.',
-    arbiterTitle: 'Teisėjo atmintinė',
-    arbiterBlurb:
-      'Paliesta figūra, neleistinas ėjimas, vėliavėlė, reikalaujamos lygiosios: ką sako FIDE taisyklės, viename puslapyje.',
-    intro: 'Kas pravartu aplink lentą: partijai tikromis figūromis, akis į akį.',
   },
 
   community: {
@@ -3220,82 +3108,6 @@ export const lt: Traduction = {
     quiet: {
       attire: 'ramių ėjimų žaidimas',
       repousse: 'niekada ramiai',
-    },
-  },
-
-  arbitrage: {
-    title: 'Teisėjo atmintinė',
-    intro:
-      'Situacijos, pasitaikančios turnyruose, ir ką apie jas sako FIDE šachmatų taisyklės, 2023 m. leidimas. Turnyro nuostatai gali patikslinti kai kuriuos punktus, ir jie svarbesni. Kilus abejonių, sustabdyk laikrodžius ir kviesk teisėją.',
-    sections: 'Skyriai',
-    disclaimer:
-      'Tai santrauka, o ne oficialus tekstas: galioja dabartinės FIDE šachmatų taisyklės, o kiekvienos varžybos gali pridėti savo nuostatų.',
-    paceSlow: 'Klasikiniai',
-    paceRapid: 'Greitieji',
-    paceBlitz: 'Žaibo',
-    'touche-joue': {
-      titre: 'Palietei — eik',
-      p1: 'Tyčia paliesta sava figūra reikia eiti, o varžovo figūrą reikia kirsti, jei tai leidžia taisyklingas ėjimas.',
-      p2: 'Norint pataisyti figūrą, prieš paliečiant sakoma „taisau“, ir tik savo ėjimo metu.',
-      p3: 'Ėjimas padarytas, kai figūra paleista langelyje, ir užbaigtas, kai paspaustas laikrodis. Tarp jų kelio atgal nėra.',
-      p4: 'Rokiruojantis pirma paliečiamas karalius arba karalius ir bokštas kartu. Palietus pirma bokštą, tuo ėjimu su juo rokiruotis nebegalima: juo reikia eiti.',
-      p5: 'Ėjimas daromas viena ranka, ir ta pačia ranka spaudžiamas laikrodis.',
-    },
-    'coup-illegal': {
-      titre: 'Netaisyklingas ėjimas',
-      p1: 'Karalius paliktas po šachu, figūra nuklydo nuo savo linijos, neleistina rokiruotė, užmirštas virtimas: grįžtama į poziciją prieš ėjimą, o paliestai figūrai taikoma taisyklė „palietei — eik“.',
-      p2: 'Pirmas užbaigtas netaisyklingas ėjimas: dvi minutės varžovui. Antras to paties žaidėjo: pralaimėjimas arba lygiosios, jei varžovas negali duoti mato.',
-      p3: 'Vos pastebėjus, net po kelių ėjimų: grįžtama į poziciją prieš jį.',
-      p4: 'Tik kol varžovas nepadarė kito ėjimo. Vėliau netaisyklingas ėjimas lieka galioti ir partija tęsiama.',
-      p5: 'Karalius niekada nekertamas: jį nukirsti yra netaisyklingas ėjimas, o ne pergalė.',
-      p6: 'Žaidimas abiem rankomis ar laikrodžio paspaudimas be ėjimo baudžiamas kaip netaisyklingas ėjimas.',
-    },
-    pendule: {
-      titre: 'Laikrodis ir vėliavėlė',
-      p1: 'Vėliavėlė nukrito, partija pralaimėta, nebent varžovas negali duoti mato jokia taisyklingų ėjimų seka: lygiosios.',
-      p2: 'Teisėjas nustato vėliavėlės kritimą ir jį paskelbia.',
-      p3: 'Jei prie kiekvienos lentos nėra teisėjo, apie kritimą pareiškia žaidėjas; teisėjas to nenurodo.',
-      p4: 'Nukrito abi ir nežinia, kuri pirma: paskutiniame etape lygiosios, o greituosiuose ir žaibo visada.',
-      p5: 'Laikrodis nespaudžiamas prieš ėjimą, pirštas ant jo nelaikomas, jis nekilnojamas ir nedaužomas.',
-      p6: 'Teisėjui pakviesti sustabdomi abu laikrodžiai. Jokia kita priežastis to neleidžia.',
-    },
-    nulle: {
-      titre: 'Lygiosios: siūlyti, reikalauti, nustatyti',
-      p1: 'Lygiosios siūlomos po savo ėjimo ir prieš spaudžiant laikrodį. Varžovas sutinka žodžiu, atsisako ėjimu. Nuolatinis siūlymas trukdo ir baudžiamas.',
-      p2: 'Trijų kartų pasikartojimas: ta pati pozicija, ta pati eilė eiti, tos pačios rokiruotės ir kirtimo prasilenkiant teisės, tris kartus, nebūtinai iš eilės.',
-      p3: 'Penkiasdešimt ėjimų: po penkiasdešimt kiekvienos pusės be kirtimo ir be pėstininko ėjimo.',
-      p4: 'Reikalaudamas žaidėjas, kurio eilė, užrašo ėjimą, sukuriantį poziciją, jo nedaro, sustabdo laikrodžius ir kviečia teisėją. Teisingai: lygiosios. Klaidingai: dvi minutės varžovui, o užrašytą ėjimą reikia padaryti.',
-      p5: 'Be reikalavimo teisėjas skelbia lygiąsias po penkto pasikartojimo arba po 75 ėjimų be kirtimo ir be pėstininko ėjimo.',
-      p6: 'Mirusi pozicija: mato nebegali duoti niekas (vienas karalius, karalius ir rikis, karalius ir žirgas). Partija iškart baigiasi lygiosiomis, net jei vėliau nukrinta vėliavėlė.',
-      p7: 'Čia, internete: trijų kartų pasikartojimas ir penkiasdešimties ėjimų taisyklė taikomi savaime, be reikalavimo. Nukritus vėliavėlei galioja 6.9 straipsnio išlyga: lygiosios, jei varžovas nebegalėjo duoti mato.',
-    },
-    'coups-speciaux': {
-      titre: 'Rokiruotė, virtimas, kirtimas prasilenkiant',
-      p1: 'Rokiruotis negalima, jei karalius ar bokštas jau ėjo, jei karalius po šachu, eina per puolamą langelį arba į jį atsistoja. Bokštas gali būti puolamas ar eiti per puolamą langelį.',
-      p2: 'Virtimas privalomas, o figūra pasirenkama, nebūtinai valdovė. Pasirinkta, kai naujoji figūra paliečia langelį.',
-      p3: 'Apverstas bokštas yra bokštas. Jei norimos figūros nėra, sustabdyk laikrodžius ir paprašyk jos teisėjo.',
-      p4: 'Kirsti prasilenkiant galima tik ėjimu iškart po pėstininko dvigubo žingsnio.',
-    },
-    notation: {
-      titre: 'Partijos užrašymas',
-      p1: 'Rašomas ėjimas po ėjimo, įskaitomai, algebrine notacija, savo ir varžovo. Draudžiama užrašyti ėjimą prieš jį darant, išskyrus reikalaujant lygiųjų.',
-      p2: 'Likus mažiau nei penkioms minutėms ir be bent trisdešimties sekundžių priedo gali neberašyti. Lapas užpildomas po laiko kontrolės.',
-      p3: 'Rašyti neprivaloma.',
-      p4: 'Partijos lapas priklauso rengėjui. Pabaigoje abu žaidėjai įrašo rezultatą ir pasirašo.',
-    },
-    telephone: {
-      titre: 'Telefonai, išėjimas, elgesys',
-      p1: 'Telefonai ir visi ryšio įrenginiai žaidimo zonoje draudžiami. Nuostatai gali leisti išjungtą įrenginį krepšyje, nepasiekiamoje vietoje.',
-      p2: 'Telefonas suskamba ar paimamas į rankas: pralaimėjimas, jei nuostatai nenumato švelnesnės bausmės. Laimi varžovas arba lygiosios, jei jis negali duoti mato.',
-      p3: 'Žaidėjas, kurio eilė, nepalieka žaidimo zonos. Niekas jos nepalieka be teisėjo leidimo.',
-      p4: 'Jokių užrašų, analizės salėje, kitų patarimų, nieko, kas trukdo varžovui. Neklausyti teisėjo jau yra pažeidimas.',
-    },
-    resultat: {
-      titre: 'Vėlavimas, pasidavimas, rezultatas',
-      p1: 'Vėlavimas: leistiną laiką nustato turnyro nuostatai, FIDE pagal nutylėjimą nulis, prancūzų nuostatuose dažnai trisdešimt minučių ar valanda. Vėliau pralaimėjimas, jei teisėjas nenusprendžia kitaip.',
-      p2: 'Matas baigia partiją tą pačią akimirką, jei ėjimas taisyklingas: vėliau nukritusi vėliavėlė nieko nekeičia.',
-      p3: 'Pasiduodama žodžiu. Paguldyti karalių ar ištiesti ranką nėra rezultatas: jis paskelbiamas, paskui užrašomas.',
-      p4: 'Teisėjo bausmės nuo švelniausios: įspėjimas, laikas varžovui, laiko atėmimas, pralaimėjimas, pašalinimas iš turnyro.',
     },
   },
 
@@ -3652,7 +3464,6 @@ export const lt: Traduction = {
     friends: 'Draugai',
     analysis: 'Analizuoti partiją',
     sharedAnalysis: 'Išanalizuota partija',
-    listen: 'Klausytis programos',
     learn: 'Mokytis',
     levelTest: 'Lygio testas',
     tier: 'Tavo pakopa',
@@ -3669,7 +3480,6 @@ export const lt: Traduction = {
     studies: 'Studijos',
     endgames: 'Endšpiliai',
     glossary: 'Žodynėlis',
-    opponents: 'Dirbtiniai varžovai',
     playFriend: 'Žaisti prieš ką nors',
     playLichess: 'Prieš „Lichess“ žaidėją',
     play: 'Žaisti',
@@ -3681,10 +3491,6 @@ export const lt: Traduction = {
     watch: 'Stebėti partiją',
     watchSomeone: 'Partija: {pseudo}',
     forgotten: 'Pamirštas slaptažodis',
-    elo: 'Elo skaičiuoklė',
-    arbitration: 'Teisėjo atmintinė',
-    tools: 'Įrankiai',
-    draw: 'Burtai',
     stakes: 'Kas svarbu debiutuose',
     openings: 'Debiutai',
     more: 'Daugiau',

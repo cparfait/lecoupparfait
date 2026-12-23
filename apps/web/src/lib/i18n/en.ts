@@ -237,13 +237,11 @@ export const en: Dictionary = {
   ecrans: {
     quetes: 'Daily puzzle and quests',
     theme: 'Themed game',
-    adversaires: 'The opponents',
     apprendre: 'Learn',
     lecons: 'Lessons',
     programme: 'Programme',
     principes: 'Principles',
     lexique: 'Glossary',
-    ecouter: 'Listen',
     puzzles: 'Puzzles',
     monNiveau: 'At my level',
     defi: 'Daily puzzle',
@@ -276,11 +274,7 @@ export const en: Dictionary = {
     amis: 'Friends',
     mesAmis: 'My friends',
     classement: 'Leaderboard',
-    club: 'Club tools',
     pendule: 'Clock',
-    elo: 'Elo calculator',
-    tirage: 'Random draw',
-    arbitrage: 'Arbiter guide',
   },
 
   moi: {
@@ -350,21 +344,6 @@ export const en: Dictionary = {
 
   opponent: {
     levelBadge: '≈ {elo} · no. {niveau}',
-    notFound: 'Opponent not found',
-    metaTitle: '{nom} — artificial opponent',
-    all: 'All the opponents',
-    galleryIntro:
-      'Seven characters, spread over the {total} levels. Their style is not decoration: each evaluates moves with a preference of its own, and its page shows the numbers that produce it — along with what to do to beat it.',
-    whereYouMeet: 'Where you meet them',
-    atLevel: 'At level {numeros} of the {total}, that is {min} Elo.',
-    atLevels: 'At levels {numeros} of the {total}, that is from {min} to {max} Elo.',
-    playAgainst: 'Play against {nom}',
-    character: 'Their character',
-    characterHint:
-      'What their evaluation adds to — or takes from — a move, in hundredths of a pawn. This is not a label: it is the number that makes them play the way they do.',
-    noBias:
-      'No bias, on any axis. The only one of the set in that case, and that is what makes them so unpleasant.',
-    howToBeat: 'How to beat them',
   },
 
   credits: {
@@ -413,7 +392,6 @@ export const en: Dictionary = {
     localDetail: 'The board flips after every move if you want it to',
     arenaDetail: 'Arrive whenever you like, leave whenever you like',
     watchDetail: 'Games in progress, followed move by move',
-    opponentsTitle: 'Your artificial opponents',
     opponentsHint:
       'Each one really does play differently: the way they pick a move is biased towards what they like.',
     allPortraits: 'All the portraits',
@@ -1767,64 +1745,6 @@ export const en: Dictionary = {
     practiseHint:
       'A principle you read changes nothing; a principle you have had to apply twenty times in a row changes everything. Coaching sessions announce a theme before you start, precisely for that.',
     readAloud: 'Every principle can be read out loud — the speaker, on the right.',
-  },
-
-  elo: {
-    title: 'Elo calculator',
-    intro:
-      'Your rating, your K factor, your games: what the tournament earns or costs you, game by game, and your performance. The formula is FIDE’s.',
-    yourRating: 'Your rating',
-    ratingRange: 'Between 1000 and 3500.',
-    coefficient: 'K factor',
-    k40: 'fewer than 30 rated games, or under 18 and below 2300',
-    k20: 'the general case, below 2400',
-    k10: 'once 2400 has been reached, even after dropping back',
-    win: 'Win',
-    drawResult: 'Draw',
-    loss: 'Loss',
-    gamesHint: 'opponent’s rating, then the result',
-    yourGames: 'Your games',
-    opponentRating: 'Rating of opponent {n}',
-    gameResult: 'Result of game {n}',
-    removeGame: 'Remove game {n}',
-    addGame: 'Add a game',
-    summary: 'Summary',
-    change: 'Change',
-    newRating: 'new rating',
-    score: 'Score',
-    expected: 'expected',
-    performance: 'Performance',
-    opponentsAt: 'opponents at',
-    onAverage: 'on average',
-    formulaNote:
-      'Expected score from the logistic formula, with the gap capped at 400 points as FIDE does; performance read from its conversion table, bounded to ±800. The French federation applies the same formula to its national rating.',
-  },
-
-  listen: {
-    stepHeader: 'step {n} / {total}',
-    playing: 'playing',
-    paused: 'paused',
-    stepOf: 'step {n} / {total}',
-    title: 'Listen to the curriculum',
-    intro:
-      'The curriculum read out loud, with nothing to touch: the coach speaks, the board follows, the next step comes when the sentence ends. For revising while doing something else.',
-    revisionBefore:
-      'The steps that normally ask you to play a move are played for you: you listen to the solution instead of looking for it. So this is',
-    revisionStrong: 'revision',
-    revisionMiddle: ', not learning — come back to',
-    revisionLink: 'the guided lessons',
-    revisionAfter: 'for the first time through, and listen to them afterwards.',
-    wholeCurriculum: 'The whole curriculum',
-    wouldAskYou:
-      'In a lesson, this is where you would be asked: {consigne}. The move is played for you.',
-    previousStep: 'Previous step',
-    nextStep: 'Next step',
-    pause: 'Pause',
-    listen: 'Listen',
-    previousLesson: 'Previous lesson',
-    nextLesson: 'Next lesson',
-    doItForReal:
-      'Interested in this lesson? Do it for real — {lecon}. What sticks is what you played, not what you heard.',
   },
 
   puzzles: {
@@ -3306,40 +3226,6 @@ export const en: Dictionary = {
     carryOn: 'Continue',
   },
 
-  draw: {
-    namesPlaceholder: 'Chloé\nMathieu\nClément\nLaetitia',
-    title: 'Random draw',
-    intro:
-      'The colours of a game, the pairings of a round, the running order. A draw everyone can see, and nobody disputes.',
-    what: 'What to draw',
-    colours: 'Colours',
-    pairs: 'Pairings',
-    firstPlayer: 'First player',
-    secondPlayer: 'Second player',
-    player1: 'Player 1',
-    player2: 'Player 2',
-    drawAgain: 'Draw again',
-    white: 'White',
-    black: 'Black',
-    hasColour: 'has {couleur}',
-    playersCount: '{n} players',
-    onePlayer: '{n} player',
-    table: 'Board {n}',
-    sitsOut: 'sits out this round.',
-    drawOrder: 'Draw the order',
-
-    order: 'Running order',
-    drawColours: 'Draw the colours',
-    result: 'Result of the draw',
-    playersOnePerLine: 'The players, one per line',
-    noName: 'No name yet.',
-    oddNumber: '— odd number, someone will get a bye.',
-    redoPairs: 'Redo the pairings',
-    makePairs: 'Make the pairings',
-    tables: 'The boards',
-    reshuffle: 'Shuffle again',
-  },
-
   arena: {
     soloTitle: 'Tournament against the computer',
     howMany: 'How many opponents',
@@ -3506,16 +3392,6 @@ export const en: Dictionary = {
   tools: {
     clockBlurb:
       'Two clocks, an increment, each player taps their side after moving. Connected to an electronic board, it writes the game down.',
-    eloBlurb:
-      'Your rating, your K factor, your games: what the tournament earns or costs you, and your performance. On the FIDE formula.',
-    drawTitle: 'Random draw',
-    drawBlurb: 'Who has White, who plays whom, in what order. A draw everyone can see.',
-    arbiterTitle: 'Arbiter’s cheat sheet',
-    arbiterBlurb:
-      'Touched piece, illegal move, flag, claimed draw: what the FIDE Laws of Chess say, on one page.',
-    intro:
-      'What is useful around the board rather than on it: things to go with a game played on a real set, facing someone.',
-    seeThePage: 'See the page',
   },
 
   community: {
@@ -4153,81 +4029,6 @@ export const en: Dictionary = {
     quiet: {
       attire: 'playing quiet moves',
       repousse: 'never staying quiet',
-    },
-  },
-  arbitrage: {
-    title: 'Arbitration checklist',
-    intro:
-      'The situations that come up in tournaments, and what the FIDE Laws of Chess, 2023 edition, say about them. The tournament regulations may refine certain points: they take precedence. When in doubt, stop the clocks and call the arbiter.',
-    sections: 'Sections',
-    disclaimer:
-      'A summary, not the official text: the FIDE Laws of Chess in their current version are authoritative, and each competition’s regulations may add provisions of their own.',
-    paceSlow: 'Slow',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Touch-move',
-      p1: 'A piece touched deliberately must be moved if it is your own, captured if it is your opponent’s — provided a legal move allows it.',
-      p2: 'To recentre a piece, you say “j’adoube” before touching it, and only when it is your turn.',
-      p3: 'A move is played when the piece is released on its square; it is completed when the clock has been pressed. Between the two, there is no going back.',
-      p4: 'To castle, you touch the king first, or the king and the rook together. Rook touched first: you can no longer castle with it this move, you have to move it.',
-      p5: 'A move is made with one hand, and it is that hand which presses the clock.',
-    },
-    'coup-illegal': {
-      titre: 'Illegal move',
-      p1: 'King left in check, a piece off its line, castling when not allowed, promotion forgotten: you go back to the position before the move, and the touch-move rule applies to what was touched.',
-      p2: 'First completed illegal move: two extra minutes to the opponent. Second illegal move by the same player: game lost — drawn if the opponent cannot mate.',
-      p3: 'As soon as it is noticed, even several moves later: you go back to the position before it.',
-      p4: 'Only if the opponent has not yet played their next move. After that, the illegal move stands and the game goes on.',
-      p5: 'The king is never captured: taking the king is an illegal move, not a win.',
-      p6: 'Playing with two hands, or pressing the clock without having moved, is penalised as an illegal move.',
-    },
-    pendule: {
-      titre: 'Clock and flag',
-      p1: 'Flag fallen, game lost — unless the opponent cannot mate by any sequence of legal moves: drawn.',
-      p2: 'The arbiter observes the fall of the flag and announces it.',
-      p3: 'Without an arbiter at every board, it is up to the player to claim the fall; the arbiter does not point it out.',
-      p4: 'Both flags fallen without knowing which fell first: drawn in the last time period, and always in rapid or blitz.',
-      p5: 'You do not press the clock before moving, you do not keep your finger on it, you do not lift it, you do not strike it.',
-      p6: 'To call the arbiter, you stop both clocks. No other reason allows them to be stopped.',
-    },
-    nulle: {
-      titre: 'The draw: offering, claiming, observing',
-      p1: 'You offer a draw after playing your move and before pressing the clock. The opponent accepts by saying so, declines by moving. Offering repeatedly is a nuisance, and is penalised.',
-      p2: 'Threefold repetition: the same position, same side to move, same castling and en passant rights, occurring three times — not necessarily in a row.',
-      p3: 'Fifty moves: fifty moves by each side with no capture and no pawn move.',
-      p4: 'To claim either one: the player to move writes down the move that produces the position, does not play it, stops the clocks and calls the arbiter. Correct claim: draw. False claim: two minutes to the opponent, and the written move must be played.',
-      p5: 'Without a claim, the arbiter declares the draw at the fifth repetition or at the seventy-fifth move with no capture and no pawn move.',
-      p6: 'Dead position: no mate is possible any more, for anybody (king alone, king and bishop, king and knight). The game is drawn there and then, even if a flag falls afterwards.',
-      p7: 'Here, online: threefold repetition and the fifty-move rule are observed automatically, without a claim, as soon as the position reaches them. A fallen flag does apply the proviso of article 6.9: drawn if the opponent could no longer mate.',
-    },
-    'coups-speciaux': {
-      titre: 'Castling, promotion, en passant',
-      p1: 'No castling if the king or the rook has already moved, if the king is in check, or if he crosses or lands on an attacked square. The rook, on the other hand, may be attacked or pass over an attacked square.',
-      p2: 'Promotion is compulsory and the piece is your choice — not necessarily a queen. The choice is made as soon as the new piece touches the square.',
-      p3: 'An upside-down rook is a rook. If the piece you want is missing, you stop the clocks and ask the arbiter for it.',
-      p4: 'En passant is only possible on the move immediately following the pawn’s double advance.',
-    },
-    notation: {
-      titre: 'Recording the game',
-      p1: 'You write down move after move, legibly, in algebraic notation, your own move and your opponent’s. Writing your move down before playing it is forbidden — except to claim a draw.',
-      p2: 'Under five minutes on the clock and no increment of at least thirty seconds: you may stop recording. You complete your scoresheet once the time control has passed.',
-      p3: 'No obligation to record.',
-      p4: 'The scoresheet belongs to the organiser. At the end, both players write the result on it and sign it.',
-    },
-    telephone: {
-      titre: 'Phones, leaving, conduct',
-      p1: 'Phones and any device that communicates: forbidden in the playing area. The tournament regulations may allow a switched-off device, stowed in a bag, out of reach.',
-      p2: 'A phone that rings or is handled: game lost, unless the regulations provide a lesser penalty. The opponent wins — drawn if they cannot mate.',
-      p3: 'The player to move does not leave the playing area. Nobody leaves it without the arbiter’s agreement.',
-      p4: 'No notes, no analysis in the hall, no advice from a third party, nothing that disturbs the opponent. Refusing to follow the arbiter is an offence in itself.',
-    },
-    resultat: {
-      titre: 'Lateness, resignation, result',
-      p1: 'Lateness: the tolerance is the one in the tournament regulations — zero by default at FIDE, often thirty minutes or an hour in French regulations. Beyond that, forfeit, unless the arbiter decides otherwise.',
-      p2: 'Mate ends the game at the instant it is played, if the move is legal: a flag falling afterwards changes nothing.',
-      p3: 'You resign by saying so. Laying your king down or holding out your hand is not a result: you announce it, then you write it down.',
-      p4: 'The penalties available to the arbiter, from lightest to heaviest: warning, time added to the opponent, time deducted, game lost, exclusion from the tournament.',
     },
   },
   glossaire: {
@@ -7720,9 +7521,6 @@ export const en: Dictionary = {
     analysis: 'Analyse a game',
     analysisDesc: 'Replay a game move by move, with every mistake explained.',
     sharedAnalysis: 'An analysed game',
-    listen: 'Listen to the syllabus',
-    listenDesc:
-      'The lessons read aloud, with nothing to touch: the coach speaks, the board follows. For revising while doing something else.',
     learn: 'Learn',
     debut: 'Your first win',
     debutDesc: 'Never played chess? The pieces, checkmate and a first game won, in a few minutes.',
@@ -7760,9 +7558,6 @@ export const en: Dictionary = {
     endgamesDesc: 'The elementary endgames, to play against the tablebase.',
     glossary: 'Glossary',
     glossaryDesc: 'The vocabulary of chess, explained simply.',
-    opponents: 'The artificial opponents',
-    opponentsDesc:
-      'Seven opponents, seven genuinely different styles of play — their story, their measured leanings, and how to beat each of them.',
     playFriend: 'Play against someone',
     playLichess: 'Play against a Lichess player',
     play: 'Play',
@@ -7779,18 +7574,6 @@ export const en: Dictionary = {
     watchSomeone: '{pseudo}’s game',
     watchSomeoneDesc: 'Follow {pseudo}’s game against the computer, move by move.',
     forgotten: 'Forgotten password',
-    elo: 'Elo calculator',
-    eloDesc:
-      'What a tournament earns or costs you, game by game, and your performance — on the FIDE scale.',
-    arbitration: 'Arbitration checklist',
-    arbitrationDesc:
-      'Touch-move, illegal move, flag, claimed draw, phones: what the FIDE Laws of Chess say, on one page.',
-    tools: 'Tools',
-    toolsDesc:
-      'The clock, the Elo calculator, the random draw and the arbitration checklist: what is useful around a real board.',
-    draw: 'Random draw',
-    drawDesc:
-      'The colours of a game, the pairings of a round, the playing order: a draw everybody can see.',
     stakes: 'What is at stake in the openings',
     stakesDesc:
       'Twenty-five openings explained by their idea, their pawn structure, each side’s plan and the trap in the first ten moves.',

@@ -169,21 +169,6 @@ export const de: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · Nr. {niveau}',
-    notFound: 'Gegner nicht gefunden',
-    metaTitle: '{nom} — künstlicher Gegner',
-    all: 'Alle Gegner',
-    galleryIntro:
-      'Sieben Charaktere, verteilt auf {total} Stufen. Jeder bewertet Züge auf seine Art, und seine Seite zeigt die Zahlen dahinter und wie man ihn schlägt.',
-    whereYouMeet: 'Wo du ihn triffst',
-    atLevel: 'Auf Stufe {numeros} von {total}, also {min} Elo.',
-    atLevels: 'Auf den Stufen {numeros} von {total}, also {min} bis {max} Elo.',
-    playAgainst: 'Gegen {nom} spielen',
-    character: 'Sein Charakter',
-    characterHint:
-      'Was seine Bewertung einem Zug hinzufügt oder abzieht, in Hundertsteln eines Bauern. Diese Zahl lässt ihn so spielen.',
-    noBias:
-      'Keine Neigung, auf keiner Achse. Als Einziger der Gruppe, und genau das macht ihn so unangenehm.',
-    howToBeat: 'So schlägst du ihn',
   },
 
   credits: {
@@ -233,7 +218,6 @@ export const de: Traduction = {
     localDetail: 'Auf Wunsch dreht sich das Brett nach jedem Zug',
     arenaDetail: 'Komm, wann du willst, geh, wann du willst',
     watchDetail: 'Laufende Partien, Zug für Zug verfolgt',
-    opponentsTitle: 'Deine künstlichen Gegner',
     opponentsHint: 'Jeder spielt wirklich anders: Bei der Zugwahl neigt jeder zu dem, was er mag.',
     allPortraits: 'Alle Porträts',
     white: 'Weiß',
@@ -1587,64 +1571,6 @@ export const de: Traduction = {
     practiseHint:
       'Ein gelesener Grundsatz ändert nichts; einer, den man zwanzigmal hintereinander anwenden musste, ändert alles. Genau dafür kündigen die Lehrpartien vorher ein Thema an.',
     readAloud: 'Jeder Grundsatz lässt sich vorlesen – über den Lautsprecher rechts.',
-  },
-
-  elo: {
-    title: 'Elo-Rechner',
-    intro:
-      'Deine Elo-Zahl, dein K-Faktor, deine Partien: was dir das Turnier bringt oder kostet, Partie für Partie, dazu deine Leistung. Gerechnet wird wie bei der FIDE.',
-    yourRating: 'Deine Elo-Zahl',
-    ratingRange: 'Zwischen 1000 und 3500.',
-    coefficient: 'K-Faktor',
-    k40: 'weniger als 30 gewertete Partien, oder unter 18 Jahren und unter 2300',
-    k20: 'der Normalfall, unter 2400',
-    k10: 'sobald 2400 erreicht wurde, auch nach einem Rückgang',
-    win: 'Sieg',
-    drawResult: 'Remis',
-    loss: 'Niederlage',
-    gamesHint: 'Elo des Gegners, dann das Ergebnis',
-    yourGames: 'Deine Partien',
-    opponentRating: 'Elo von Gegner {n}',
-    gameResult: 'Ergebnis von Partie {n}',
-    removeGame: 'Partie {n} entfernen',
-    addGame: 'Partie hinzufügen',
-    summary: 'Bilanz',
-    change: 'Änderung',
-    newRating: 'neue Elo-Zahl',
-    score: 'Punkte',
-    expected: 'erwartet',
-    performance: 'Leistung',
-    opponentsAt: 'Gegner mit',
-    onAverage: 'im Schnitt',
-    formulaNote:
-      'Erwartete Punkte nach der logistischen Formel, Abstand wie bei der FIDE auf 400 Punkte begrenzt; Leistung aus ihrer Umrechnungstabelle, begrenzt auf ±800. Der französische Verband rechnet für seine nationale Wertung genauso.',
-  },
-
-  listen: {
-    stepHeader: 'Schritt {n} / {total}',
-    playing: 'läuft',
-    paused: 'pausiert',
-    stepOf: 'Schritt {n} / {total}',
-    title: 'Lehrgang anhören',
-    intro:
-      'Der Lehrgang, laut vorgelesen, ohne dass du etwas tun musst: Der Coach spricht, das Brett folgt, der nächste Schritt kommt, wenn der Satz zu Ende ist. Zum Wiederholen nebenbei.',
-    revisionBefore:
-      'Schritte, bei denen du sonst selbst ziehen müsstest, werden für dich gespielt: Du hörst die Lösung, statt sie zu suchen. Es ist also eine',
-    revisionStrong: 'Wiederholung',
-    revisionMiddle: ' und kein Lernen. Nimm',
-    revisionLink: 'die geführten Lektionen',
-    revisionAfter: 'für das erste Mal und hör sie dir danach an.',
-    wholeCurriculum: 'Der ganze Lehrgang',
-    wouldAskYou:
-      'In der Lektion würdest du hier gefragt: {consigne}. Der Zug wird für dich gespielt.',
-    previousStep: 'Voriger Schritt',
-    nextStep: 'Nächster Schritt',
-    pause: 'Pause',
-    listen: 'Anhören',
-    previousLesson: 'Vorige Lektion',
-    nextLesson: 'Nächste Lektion',
-    doItForReal:
-      'Interessiert dich diese Lektion? Mach sie richtig: {lecon}. Hängen bleibt, was man gespielt hat, nicht, was man gehört hat.',
   },
 
   puzzles: {
@@ -3098,39 +3024,6 @@ export const de: Traduction = {
     carryOn: 'Weiter',
   },
 
-  draw: {
-    namesPlaceholder: 'Anna\nLukas\nEmma\nFelix',
-    title: 'Auslosung',
-    intro:
-      'Die Farben einer Partie, die Paarungen einer Runde, die Reihenfolge. Eine Auslosung, die alle sehen und niemand anzweifelt.',
-    what: 'Was auslosen',
-    colours: 'Farben',
-    pairs: 'Paarungen',
-    firstPlayer: 'Erster Spieler',
-    secondPlayer: 'Zweiter Spieler',
-    player1: 'Spieler 1',
-    player2: 'Spieler 2',
-    drawAgain: 'Neu auslosen',
-    white: 'Weiß',
-    black: 'Schwarz',
-    hasColour: 'hat {couleur}',
-    playersCount: '{n} Spieler',
-    onePlayer: '{n} Spieler',
-    table: 'Brett {n}',
-    sitsOut: 'setzt diese Runde aus.',
-    drawOrder: 'Reihenfolge auslosen',
-    order: 'Reihenfolge',
-    drawColours: 'Farben auslosen',
-    result: 'Ergebnis der Auslosung',
-    playersOnePerLine: 'Die Spieler, einer pro Zeile',
-    noName: 'Noch kein Name.',
-    oddNumber: '— ungerade Zahl: Jemand hat spielfrei.',
-    redoPairs: 'Neu paaren',
-    makePairs: 'Paarungen erstellen',
-    tables: 'Die Bretter',
-    reshuffle: 'Neu mischen',
-  },
-
   arena: {
     soloTitle: 'Turnier gegen den Computer',
     howMany: 'Wie viele Gegner',
@@ -3295,16 +3188,6 @@ export const de: Traduction = {
   tools: {
     clockBlurb:
       'Zwei Uhren, ein Inkrement, jeder tippt nach dem Zug auf seine Seite. Mit einem elektronischen Brett verbunden, schreibt sie die Partie mit.',
-    eloBlurb:
-      'Deine Wertungszahl, dein K-Faktor, deine Partien: was dir das Turnier bringt oder kostet, und deine Leistung. Nach der FIDE-Formel.',
-    drawTitle: 'Auslosung',
-    drawBlurb:
-      'Wer hat Weiß, wer spielt gegen wen, in welcher Reihenfolge. Eine Auslosung, die alle sehen.',
-    arbiterTitle: 'Schiedsrichter-Spickzettel',
-    arbiterBlurb:
-      'Berührte Figur, regelwidriger Zug, Blättchen, reklamiertes Remis: was die FIDE-Regeln sagen, auf einer Seite.',
-    intro:
-      'Was rund ums Brett nützt: als Begleitung einer Partie mit echten Figuren und echtem Gegenüber.',
   },
 
   community: {
@@ -3918,82 +3801,6 @@ export const de: Traduction = {
     quiet: {
       attire: 'ruhige Züge spielen',
       repousse: 'nie ruhig bleiben',
-    },
-  },
-
-  arbitrage: {
-    title: 'Schiedsrichter-Merkblatt',
-    intro:
-      'Situationen aus dem Turnier und was die FIDE-Schachregeln, Ausgabe 2023, dazu sagen. Die Turnierordnung kann Punkte genauer regeln: Sie hat Vorrang. Im Zweifel die Uhren anhalten und den Schiedsrichter rufen.',
-    sections: 'Abschnitte',
-    disclaimer:
-      'Eine Zusammenfassung, nicht der amtliche Text: Es gelten die FIDE-Schachregeln in der aktuellen Fassung, und jede Ausschreibung kann eigene Bestimmungen hinzufügen.',
-    paceSlow: 'Langsam',
-    paceRapid: 'Schnellschach',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Berührt, geführt',
-      p1: 'Eine absichtlich berührte Figur muss gezogen werden, wenn es die eigene ist, und geschlagen, wenn es eine gegnerische ist, sofern ein regelgemäßer Zug das erlaubt.',
-      p2: 'Zum Zurechtrücken sagt man vor dem Berühren „j’adoube“, und nur, wenn man selbst am Zug ist.',
-      p3: 'Ein Zug ist ausgeführt, wenn die Figur auf ihrem Feld losgelassen wurde, und abgeschlossen, wenn die Uhr gedrückt ist. Dazwischen gibt es kein Zurück.',
-      p4: 'Zur Rochade berührt man zuerst den König oder König und Turm zugleich. Zuerst den Turm berührt: Mit ihm ist in diesem Zug keine Rochade mehr möglich, er muss ziehen.',
-      p5: 'Man zieht mit einer Hand, und dieselbe Hand drückt die Uhr.',
-    },
-    'coup-illegal': {
-      titre: 'Regelwidriger Zug',
-      p1: 'König bleibt im Schach, Figur abseits ihrer Linie, unerlaubte Rochade, vergessene Umwandlung: Man kehrt zur Stellung davor zurück, und für das Berührte gilt „berührt, geführt“.',
-      p2: 'Erster abgeschlossener regelwidriger Zug: zwei Minuten mehr für den Gegner. Zweiter desselben Spielers: Partie verloren, remis, wenn der Gegner nicht mattsetzen kann.',
-      p3: 'Sobald es bemerkt wird, auch mehrere Züge später: Man kehrt zur Stellung davor zurück.',
-      p4: 'Nur solange der Gegner seinen nächsten Zug noch nicht gemacht hat. Danach gilt der regelwidrige Zug, und die Partie geht weiter.',
-      p5: 'Der König wird nie geschlagen: Ihn zu schlagen ist ein regelwidriger Zug, kein Sieg.',
-      p6: 'Mit zwei Händen ziehen oder die Uhr drücken, ohne gezogen zu haben, wird wie ein regelwidriger Zug bestraft.',
-    },
-    pendule: {
-      titre: 'Uhr und Zeitüberschreitung',
-      p1: 'Zeit abgelaufen, Partie verloren, außer der Gegner kann mit keiner Folge regelgemäßer Züge mattsetzen: remis.',
-      p2: 'Der Schiedsrichter stellt das Fallen des Blättchens fest und gibt es bekannt.',
-      p3: 'Ohne Schiedsrichter an jedem Brett muss der Spieler die Zeitüberschreitung reklamieren; der Schiedsrichter weist nicht darauf hin.',
-      p4: 'Beide Blättchen gefallen, Reihenfolge unbekannt: remis in der letzten Zeitperiode und immer im Schnell- oder Blitzschach.',
-      p5: 'Man drückt die Uhr nicht vor dem Zug, lässt den Finger nicht darauf, hebt sie nicht hoch und schlägt nicht darauf.',
-      p6: 'Um den Schiedsrichter zu rufen, hält man beide Uhren an. Kein anderer Grund erlaubt das.',
-    },
-    nulle: {
-      titre: 'Remis: anbieten, beantragen, feststellen',
-      p1: 'Remis bietet man nach dem eigenen Zug und vor dem Drücken der Uhr an. Der Gegner nimmt mündlich an oder lehnt durch einen Zug ab. Ständiges Anbieten stört und wird bestraft.',
-      p2: 'Dreifache Wiederholung: dieselbe Stellung, derselbe Spieler am Zug, dieselben Rochade- und En-passant-Rechte, dreimal, nicht unbedingt hintereinander.',
-      p3: 'Fünfzig Züge: fünfzig Züge jeder Seite ohne Schlagen und ohne Bauernzug.',
-      p4: 'Zum Beantragen schreibt der Spieler am Zug den Zug auf, der die Stellung herbeiführt, spielt ihn nicht, hält die Uhren an und ruft den Schiedsrichter. Richtig: remis. Falsch: zwei Minuten für den Gegner, und der notierte Zug muss gespielt werden.',
-      p5: 'Ohne Antrag erklärt der Schiedsrichter bei der fünften Wiederholung oder nach 75 Zügen ohne Schlagen und Bauernzug remis.',
-      p6: 'Tote Stellung: Niemand kann mehr mattsetzen (König allein, König und Läufer, König und Springer). Die Partie ist sofort remis, auch wenn danach ein Blättchen fällt.',
-      p7: 'Hier online: Dreifache Wiederholung und Fünfzig-Züge-Regel greifen automatisch, ohne Antrag. Bei Zeitablauf gilt die Ausnahme von Artikel 6.9: remis, wenn der Gegner nicht mehr mattsetzen konnte.',
-    },
-    'coups-speciaux': {
-      titre: 'Rochade, Umwandlung, en passant',
-      p1: 'Keine Rochade, wenn König oder Turm schon gezogen haben, der König im Schach steht oder über ein angegriffenes Feld zieht oder dort landet. Der Turm dagegen darf angegriffen sein oder ein angegriffenes Feld überqueren.',
-      p2: 'Die Umwandlung ist Pflicht, die Figur frei wählbar, nicht unbedingt eine Dame. Die Wahl gilt, sobald die neue Figur das Feld berührt.',
-      p3: 'Ein umgedrehter Turm ist ein Turm. Fehlt die gewünschte Figur, hält man die Uhren an und bittet den Schiedsrichter darum.',
-      p4: 'En passant geht nur im Zug unmittelbar nach dem Doppelschritt des Bauern.',
-    },
-    notation: {
-      titre: 'Partie mitschreiben',
-      p1: 'Zug für Zug, leserlich und in algebraischer Notation, die eigenen und die gegnerischen. Den eigenen Zug vorher aufzuschreiben ist verboten, außer um Remis zu beantragen.',
-      p2: 'Unter fünf Minuten Restzeit und ohne mindestens dreißig Sekunden Zugabe darf man aufhören mitzuschreiben. Nach der Zeitkontrolle ergänzt man das Formular.',
-      p3: 'Keine Pflicht zum Mitschreiben.',
-      p4: 'Das Partieformular gehört dem Veranstalter. Am Ende tragen beide das Ergebnis ein und unterschreiben.',
-    },
-    telephone: {
-      titre: 'Telefone, Verlassen, Verhalten',
-      p1: 'Telefone und alles, was kommuniziert: im Turnierbereich verboten. Die Turnierordnung kann ein ausgeschaltetes Gerät erlauben, in einer Tasche und außer Reichweite.',
-      p2: 'Ein Telefon klingelt oder wird benutzt: Partie verloren, sofern keine mildere Strafe vorgesehen ist. Der Gegner gewinnt, oder remis, wenn er nicht mattsetzen kann.',
-      p3: 'Wer am Zug ist, verlässt den Turniersaal nicht. Niemand verlässt den Turnierbereich ohne Erlaubnis des Schiedsrichters.',
-      p4: 'Keine Notizen, keine Analyse im Saal, kein Rat von Dritten, nichts, was den Gegner stört. Dem Schiedsrichter nicht zu folgen ist schon ein Verstoß.',
-    },
-    resultat: {
-      titre: 'Verspätung, Aufgabe, Ergebnis',
-      p1: 'Verspätung: Es gilt die Wartezeit der Turnierordnung, bei der FIDE null als Vorgabe, in französischen Ordnungen oft dreißig Minuten oder eine Stunde. Danach kampflos verloren, sofern der Schiedsrichter nicht anders entscheidet.',
-      p2: 'Matt beendet die Partie im Augenblick des Zuges, wenn er regelgemäß ist: Ein später fallendes Blättchen ändert nichts.',
-      p3: 'Man gibt auf, indem man es sagt. Den König umlegen oder die Hand reichen ist kein Ergebnis: Man sagt es an und schreibt es dann auf.',
-      p4: 'Die Strafen des Schiedsrichters, von leicht bis schwer: Verwarnung, Zeitgutschrift für den Gegner, Zeitabzug, Partieverlust, Ausschluss vom Turnier.',
     },
   },
 
@@ -7365,7 +7172,6 @@ export const de: Traduction = {
     friends: 'Freunde',
     analysis: 'Eine Partie analysieren',
     sharedAnalysis: 'Eine analysierte Partie',
-    listen: 'Lehrgang anhören',
     learn: 'Lernen',
     levelTest: 'Einstufungstest',
     tier: 'Deine Stufe',
@@ -7382,7 +7188,6 @@ export const de: Traduction = {
     studies: 'Studien',
     endgames: 'Endspiele',
     glossary: 'Glossar',
-    opponents: 'Die künstlichen Gegner',
     playFriend: 'Gegen jemanden spielen',
     playLichess: 'Gegen jemanden auf Lichess',
     play: 'Spielen',
@@ -7394,10 +7199,6 @@ export const de: Traduction = {
     watch: 'Eine Partie zuschauen',
     watchSomeone: 'Partie von {pseudo}',
     forgotten: 'Passwort vergessen',
-    elo: 'Elo-Rechner',
-    arbitration: 'Schiedsrichter-Merkblatt',
-    tools: 'Werkzeuge',
-    draw: 'Auslosung',
     stakes: 'Worum es in den Eröffnungen geht',
     openings: 'Eröffnungen',
     more: 'Mehr',

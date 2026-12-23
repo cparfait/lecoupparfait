@@ -138,20 +138,6 @@ export const vi: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · số {niveau}',
-    notFound: 'Không tìm thấy đối thủ',
-    metaTitle: '{nom} — đối thủ nhân tạo',
-    all: 'Tất cả đối thủ',
-    galleryIntro:
-      'Bảy nhân vật trải trên {total} cấp. Mỗi nhân vật đánh giá nước đi theo cách riêng, và trang của họ cho thấy các con số cùng cách thắng.',
-    whereYouMeet: 'Gặp ở đâu',
-    atLevel: 'Ở cấp {numeros} trên {total}, tức {min} Elo.',
-    atLevels: 'Ở các cấp {numeros} trên {total}, tức từ {min} đến {max} Elo.',
-    playAgainst: 'Đấu với {nom}',
-    character: 'Tính cách',
-    characterHint:
-      'Điểm cộng hoặc trừ cho một nước khi đánh giá, tính bằng phần trăm của một tốt. Chính con số này tạo ra lối chơi.',
-    noBias: 'Không thiên về hướng nào. Duy nhất trong nhóm như vậy, và vì thế rất khó chịu.',
-    howToBeat: 'Cách thắng',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const vi: Traduction = {
     localDetail: 'Bàn cờ xoay sau mỗi nước nếu bạn muốn',
     arenaDetail: 'Đến lúc nào cũng được, đi lúc nào cũng được',
     watchDetail: 'Các ván đang diễn ra, từng nước một',
-    opponentsTitle: 'Các đối thủ nhân tạo',
     opponentsHint:
       'Mỗi đối thủ thực sự chơi khác nhau: khi chọn nước đi, họ nghiêng về điều mình thích.',
     allPortraits: 'Tất cả chân dung',
@@ -1400,64 +1385,6 @@ export const vi: Traduction = {
     practiseHint:
       'Một nguyên tắc chỉ đọc thì không thay đổi gì; một nguyên tắc áp dụng hai mươi lần liên tiếp thay đổi tất cả. Chính vì thế các ván hướng dẫn báo trước một chủ đề.',
     readAloud: 'Mỗi nguyên tắc đều có thể nghe đọc: loa ở bên phải.',
-  },
-
-  elo: {
-    title: 'Máy tính Elo',
-    intro:
-      'Điểm của bạn, hệ số K, các ván đấu: giải mang lại hay lấy đi bao nhiêu, từng ván một, và hiệu suất của bạn. Công thức là của FIDE.',
-    yourRating: 'Điểm của bạn',
-    ratingRange: 'Từ 1000 đến 3500.',
-    coefficient: 'Hệ số K',
-    k40: 'dưới 30 ván tính điểm, hoặc dưới 18 tuổi và dưới 2300',
-    k20: 'trường hợp chung, dưới 2400',
-    k10: 'khi đã đạt 2400, kể cả sau đó tụt xuống',
-    win: 'Thắng',
-    drawResult: 'Hòa',
-    loss: 'Thua',
-    gamesHint: 'điểm của đối thủ, rồi kết quả',
-    yourGames: 'Các ván của bạn',
-    opponentRating: 'Điểm của đối thủ {n}',
-    gameResult: 'Kết quả ván {n}',
-    removeGame: 'Bỏ ván {n}',
-    addGame: 'Thêm một ván',
-    summary: 'Tổng kết',
-    change: 'Thay đổi',
-    newRating: 'điểm mới',
-    score: 'Điểm số',
-    expected: 'kỳ vọng',
-    performance: 'Hiệu suất',
-    opponentsAt: 'đối thủ mức',
-    onAverage: 'trung bình',
-    formulaNote:
-      'Điểm kỳ vọng theo công thức logistic, chênh lệch giới hạn ở 400 điểm như FIDE; hiệu suất tra từ bảng quy đổi của FIDE, giới hạn ±800. Liên đoàn Pháp áp dụng cùng công thức cho điểm quốc gia.',
-  },
-
-  listen: {
-    stepHeader: 'bước {n} / {total}',
-    playing: 'đang phát',
-    paused: 'tạm dừng',
-    stepOf: 'bước {n} / {total}',
-    title: 'Nghe chương trình học',
-    intro:
-      'Chương trình được đọc to, không cần chạm gì: huấn luyện viên nói, bàn cờ theo sau, bước tiếp theo đến khi hết câu. Để ôn lại trong lúc làm việc khác.',
-    revisionBefore:
-      'Những bước thường yêu cầu bạn đi một nước sẽ được đi thay: bạn nghe lời giải thay vì tự tìm. Vậy đây là',
-    revisionStrong: 'ôn tập',
-    revisionMiddle: ', không phải học mới. Lần đầu hãy làm',
-    revisionLink: 'các bài học có hướng dẫn',
-    revisionAfter: 'rồi mới nghe lại sau.',
-    wholeCurriculum: 'Toàn bộ chương trình',
-    wouldAskYou:
-      'Trong bài học, tại đây bạn sẽ được yêu cầu: {consigne}. Nước cờ được đi thay bạn.',
-    previousStep: 'Bước trước',
-    nextStep: 'Bước sau',
-    pause: 'Tạm dừng',
-    listen: 'Nghe',
-    previousLesson: 'Bài trước',
-    nextLesson: 'Bài tiếp theo',
-    doItForReal:
-      'Bạn thích bài này? Hãy làm thật: {lecon}. Điều còn lại là nước mình đã đi, không phải lời mình đã nghe.',
   },
 
   puzzles: {
@@ -2689,38 +2616,6 @@ export const vi: Traduction = {
     carryOn: 'Tiếp tục',
   },
 
-  draw: {
-    title: 'Bốc thăm',
-    intro:
-      'Màu quân của ván, cặp đấu của vòng, thứ tự. Một lượt bốc thăm ai cũng thấy và không ai tranh cãi.',
-    what: 'Bốc thăm gì',
-    colours: 'Màu quân',
-    pairs: 'Cặp đấu',
-    firstPlayer: 'Người chơi thứ nhất',
-    secondPlayer: 'Người chơi thứ hai',
-    player1: 'Người chơi 1',
-    player2: 'Người chơi 2',
-    drawAgain: 'Bốc lại',
-    white: 'Trắng',
-    black: 'Đen',
-    hasColour: 'cầm quân {couleur}',
-    playersCount: '{n} người chơi',
-    onePlayer: '{n} người chơi',
-    table: 'Bàn {n}',
-    sitsOut: 'nghỉ vòng này.',
-    drawOrder: 'Bốc thứ tự',
-    order: 'Thứ tự',
-    drawColours: 'Bốc màu quân',
-    result: 'Kết quả bốc thăm',
-    playersOnePerLine: 'Người chơi, mỗi người một dòng',
-    noName: 'Chưa có tên nào.',
-    oddNumber: '— số lẻ: sẽ có một người nghỉ.',
-    redoPairs: 'Xếp lại cặp',
-    makePairs: 'Xếp cặp',
-    tables: 'Các bàn',
-    reshuffle: 'Trộn lại',
-  },
-
   arena: {
     soloTitle: 'Giải đấu với máy tính',
     howMany: 'Bao nhiêu đối thủ',
@@ -2880,13 +2775,6 @@ export const vi: Traduction = {
   tools: {
     clockBlurb:
       'Hai đồng hồ, một khoản cộng giờ, mỗi người chạm bên mình sau khi đi. Nối với bàn cờ điện tử, nó ghi lại ván đấu.',
-    eloBlurb:
-      'Điểm số, hệ số K, các ván: giải đấu cho hay lấy của bạn bao nhiêu, và hiệu suất. Theo công thức FIDE.',
-    drawTitle: 'Bốc thăm',
-    drawBlurb: 'Ai cầm trắng, ai gặp ai, theo thứ tự nào. Bốc thăm trước mắt mọi người.',
-    arbiterTitle: 'Sổ tay trọng tài',
-    arbiterBlurb: 'Chạm quân, nước sai luật, hết giờ, đòi hòa: Luật FIDE nói gì, trong một trang.',
-    intro: 'Những thứ hữu ích quanh bàn cờ: cho ván đấu bằng quân thật, đối mặt với một người.',
   },
 
   community: {
@@ -3220,82 +3108,6 @@ export const vi: Traduction = {
     quiet: {
       attire: 'đi những nước êm',
       repousse: 'không bao giờ chơi êm',
-    },
-  },
-
-  arbitrage: {
-    title: 'Ghi nhớ cho trọng tài',
-    intro:
-      'Các tình huống gặp ở giải đấu và những gì Luật Cờ vua FIDE, bản 2023, nói về chúng. Điều lệ giải có thể quy định rõ thêm một số điểm và được ưu tiên. Khi nghi ngờ, hãy dừng đồng hồ và gọi trọng tài.',
-    sections: 'Các phần',
-    disclaimer:
-      'Đây là bản tóm tắt, không phải văn bản chính thức: Luật Cờ vua FIDE hiện hành là căn cứ, và mỗi giải có thể thêm quy định riêng.',
-    paceSlow: 'Cờ chậm',
-    paceRapid: 'Cờ nhanh',
-    paceBlitz: 'Cờ chớp',
-    'touche-joue': {
-      titre: 'Chạm quân phải đi',
-      p1: 'Quân cố ý chạm vào thì phải đi nếu là của mình, phải ăn nếu là của đối thủ, miễn là có nước hợp lệ cho phép.',
-      p2: 'Để sửa quân cho ngay ngắn, nói “j’adoube” trước khi chạm, và chỉ khi đến lượt mình.',
-      p3: 'Nước đi được thực hiện khi buông quân ở ô của nó, và hoàn tất khi bấm đồng hồ. Giữa hai lúc đó không được đi lại.',
-      p4: 'Khi nhập thành, chạm vua trước, hoặc chạm vua và xe cùng lúc. Nếu chạm xe trước thì nước này không nhập thành với xe đó được nữa: phải đi xe.',
-      p5: 'Đi quân bằng một tay, và chính tay đó bấm đồng hồ.',
-    },
-    'coup-illegal': {
-      titre: 'Nước đi sai luật',
-      p1: 'Vua vẫn bị chiếu, quân đi chệch đường, nhập thành trái phép, quên phong cấp: trở về thế cờ trước nước đó, và quân đã chạm áp dụng luật chạm quân.',
-      p2: 'Nước sai luật đã hoàn tất lần đầu: đối thủ được thêm hai phút. Lần thứ hai của cùng người chơi: thua, hoặc hòa nếu đối thủ không thể chiếu hết.',
-      p3: 'Ngay khi phát hiện, dù đã qua vài nước: trở về thế cờ trước đó.',
-      p4: 'Chỉ khi đối thủ chưa đi nước tiếp theo. Sau đó nước sai luật vẫn có hiệu lực và ván cờ tiếp tục.',
-      p5: 'Không bao giờ được ăn vua: ăn vua là nước sai luật, không phải chiến thắng.',
-      p6: 'Đi bằng hai tay, hoặc bấm đồng hồ khi chưa đi, bị phạt như nước sai luật.',
-    },
-    pendule: {
-      titre: 'Đồng hồ và hết giờ',
-      p1: 'Hết giờ là thua, trừ khi đối thủ không thể chiếu hết bằng bất kỳ chuỗi nước hợp lệ nào: hòa.',
-      p2: 'Trọng tài xác nhận hết giờ và thông báo.',
-      p3: 'Nếu không có trọng tài ở từng bàn, người chơi phải tự khiếu nại; trọng tài không nhắc.',
-      p4: 'Cả hai cùng hết giờ mà không rõ ai trước: hòa ở giai đoạn cuối, và luôn hòa trong cờ nhanh và cờ chớp.',
-      p5: 'Không bấm đồng hồ trước khi đi, không để ngón tay trên đó, không nhấc lên, không đập.',
-      p6: 'Để gọi trọng tài, dừng cả hai đồng hồ. Không lý do nào khác được phép dừng.',
-    },
-    nulle: {
-      titre: 'Hòa cờ: đề nghị, yêu cầu, xác nhận',
-      p1: 'Đề nghị hòa sau khi đi và trước khi bấm đồng hồ. Đối thủ đồng ý bằng lời, từ chối bằng cách đi quân. Đề nghị liên tục là quấy rầy và bị phạt.',
-      p2: 'Lặp lại ba lần: cùng thế cờ, cùng bên đến lượt, cùng quyền nhập thành và bắt tốt qua đường, ba lần, không cần liên tiếp.',
-      p3: 'Năm mươi nước: mỗi bên năm mươi nước không ăn quân và không đi tốt.',
-      p4: 'Để yêu cầu, người đến lượt ghi nước tạo ra thế cờ đó, không đi, dừng đồng hồ và gọi trọng tài. Đúng: hòa. Sai: đối thủ thêm hai phút, và phải đi nước đã ghi.',
-      p5: 'Không có yêu cầu, trọng tài tuyên bố hòa khi lặp lại lần thứ năm hoặc sau 75 nước không ăn quân và không đi tốt.',
-      p6: 'Thế cờ chết: không ai còn chiếu hết được (chỉ còn vua, vua và tượng, vua và mã). Hòa ngay, dù sau đó có người hết giờ.',
-      p7: 'Ở đây, trực tuyến: lặp lại ba lần và luật năm mươi nước tự động áp dụng, không cần yêu cầu. Khi hết giờ, áp dụng ngoại lệ của điều 6.9: hòa nếu đối thủ không còn chiếu hết được.',
-    },
-    'coups-speciaux': {
-      titre: 'Nhập thành, phong cấp, bắt tốt qua đường',
-      p1: 'Không được nhập thành nếu vua hoặc xe đã đi, nếu vua đang bị chiếu, đi qua ô bị tấn công hoặc dừng ở đó. Xe thì có thể đang bị tấn công hoặc đi qua ô bị tấn công.',
-      p2: 'Phong cấp là bắt buộc và quân do bạn chọn, không nhất thiết là hậu. Lựa chọn đã xong khi quân mới chạm ô.',
-      p3: 'Xe lật ngược vẫn là xe. Nếu thiếu quân bạn muốn, dừng đồng hồ và xin trọng tài.',
-      p4: 'Chỉ bắt tốt qua đường được ở nước ngay sau khi tốt tiến hai ô.',
-    },
-    notation: {
-      titre: 'Ghi biên bản',
-      p1: 'Ghi từng nước, dễ đọc, bằng ký hiệu đại số, cả của mình và của đối thủ. Cấm ghi nước trước khi đi, trừ khi yêu cầu hòa.',
-      p2: 'Còn dưới năm phút và không được cộng ít nhất ba mươi giây: bạn có thể ngừng ghi. Bổ sung biên bản sau khi qua mốc thời gian.',
-      p3: 'Không bắt buộc ghi.',
-      p4: 'Biên bản thuộc về ban tổ chức. Cuối ván, cả hai ghi kết quả và ký tên.',
-    },
-    telephone: {
-      titre: 'Điện thoại, rời chỗ, ứng xử',
-      p1: 'Điện thoại và mọi thiết bị liên lạc: bị cấm trong khu vực thi đấu. Điều lệ có thể cho phép thiết bị đã tắt, để trong túi, ngoài tầm tay.',
-      p2: 'Điện thoại reo hoặc bị sử dụng: thua, trừ khi điều lệ quy định mức phạt nhẹ hơn. Đối thủ thắng, hoặc hòa nếu không thể chiếu hết.',
-      p3: 'Người đến lượt không rời khu vực thi đấu. Không ai rời khỏi đó nếu trọng tài không đồng ý.',
-      p4: 'Không ghi chú, không phân tích trong phòng đấu, không nhận lời khuyên, không làm gì gây phiền đối thủ. Không nghe trọng tài đã là vi phạm.',
-    },
-    resultat: {
-      titre: 'Đi muộn, đầu hàng, kết quả',
-      p1: 'Đi muộn: thời gian cho phép theo điều lệ giải, FIDE mặc định là không phút, điều lệ của Pháp thường là ba mươi phút hoặc một giờ. Quá hạn thì xử thua, trừ khi trọng tài quyết định khác.',
-      p2: 'Chiếu hết kết thúc ván cờ ngay lúc đi, nếu nước đi hợp lệ: hết giờ sau đó không thay đổi gì.',
-      p3: 'Đầu hàng bằng lời nói. Đặt vua nằm xuống hay chìa tay ra không phải là kết quả: nói ra rồi ghi lại.',
-      p4: 'Các mức phạt của trọng tài, từ nhẹ đến nặng: nhắc nhở, cộng giờ cho đối thủ, trừ giờ, xử thua, loại khỏi giải.',
     },
   },
 
@@ -3649,7 +3461,6 @@ export const vi: Traduction = {
     friends: 'Bạn bè',
     analysis: 'Phân tích một ván',
     sharedAnalysis: 'Một ván cờ đã phân tích',
-    listen: 'Nghe chương trình học',
     learn: 'Học',
     levelTest: 'Kiểm tra trình độ',
     tier: 'Bậc của bạn',
@@ -3666,7 +3477,6 @@ export const vi: Traduction = {
     studies: 'Nghiên cứu',
     endgames: 'Tàn cuộc',
     glossary: 'Thuật ngữ',
-    opponents: 'Các đối thủ nhân tạo',
     playFriend: 'Chơi với ai đó',
     playLichess: 'Với người chơi trên Lichess',
     play: 'Chơi',
@@ -3678,10 +3488,6 @@ export const vi: Traduction = {
     watch: 'Xem một ván',
     watchSomeone: 'Ván cờ của {pseudo}',
     forgotten: 'Quên mật khẩu',
-    elo: 'Máy tính Elo',
-    arbitration: 'Ghi nhớ cho trọng tài',
-    tools: 'Công cụ',
-    draw: 'Bốc thăm',
     stakes: 'Điều cốt lõi trong khai cuộc',
     openings: 'Khai cuộc',
     more: 'Thêm',

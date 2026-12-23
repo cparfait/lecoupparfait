@@ -163,20 +163,6 @@ export const cs: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · č. {niveau}',
-    notFound: 'Soupeř nenalezen',
-    metaTitle: '{nom} — umělý soupeř',
-    all: 'Všichni soupeři',
-    galleryIntro:
-      'Sedm povah na {total} úrovních. Každá hodnotí tahy po svém a její stránka ukáže čísla i to, jak vyhrát.',
-    whereYouMeet: 'Kde ho potkáš',
-    atLevel: 'Na úrovni {numeros} z {total}, tedy {min} Elo.',
-    atLevels: 'Na úrovních {numeros} z {total}, tedy od {min} do {max} Elo.',
-    playAgainst: 'Hrát: {nom}',
-    character: 'Povaha',
-    characterHint:
-      'Kolik jeho hodnocení tahu přidá nebo ubere, v setinách pěšce. Právě to číslo ho nutí takhle hrát.',
-    noBias: 'Žádný sklon na žádné ose. Je v tom jediný, a proto je tak nepříjemný.',
-    howToBeat: 'Jak ho porazit',
   },
 
   credits: {
@@ -226,7 +212,6 @@ export const cs: Traduction = {
     localDetail: 'Šachovnice se na přání po každém tahu otočí',
     arenaDetail: 'Přijď, kdy chceš, odejdi, kdy chceš',
     watchDetail: 'Probíhající partie, tah po tahu',
-    opponentsTitle: 'Tvoji umělí soupeři',
     opponentsHint: 'Každý hraje opravdu jinak: při výběru tahu se kloní k tomu, co má rád.',
     allPortraits: 'Všechny portréty',
     white: 'bílými',
@@ -1445,63 +1430,6 @@ export const cs: Traduction = {
     practiseHint:
       'Přečtená zásada nic nezmění; zásada použitá dvacetkrát za sebou změní všechno. Proto výukové partie předem oznamují téma.',
     readAloud: 'Každou zásadu si lze poslechnout: reproduktor vpravo.',
-  },
-
-  elo: {
-    title: 'Kalkulačka Elo',
-    intro:
-      'Tvůj rating, koeficient a partie: co ti turnaj dá nebo vezme, partii po partii, a tvá performance. Výpočet je jako u FIDE.',
-    yourRating: 'Tvůj rating',
-    ratingRange: 'Od 1000 do 3500.',
-    coefficient: 'Koeficient K',
-    k40: 'méně než 30 hodnocených partií, nebo do 18 let a pod 2300',
-    k20: 'obecný případ, pod 2400',
-    k10: 'po dosažení 2400, i po poklesu',
-    win: 'Výhra',
-    drawResult: 'Remíza',
-    loss: 'Prohra',
-    gamesHint: 'rating soupeře, pak výsledek',
-    yourGames: 'Tvé partie',
-    opponentRating: 'Rating soupeře {n}',
-    gameResult: 'Výsledek partie {n}',
-    removeGame: 'Odebrat partii {n}',
-    addGame: 'Přidat partii',
-    summary: 'Souhrn',
-    change: 'Změna',
-    newRating: 'nový rating',
-    score: 'Body',
-    expected: 'očekávané',
-    performance: 'Performance',
-    opponentsAt: 'soupeři:',
-    onAverage: 'v průměru',
-    formulaNote:
-      'Očekávané body podle logistického vzorce, rozdíl omezen na 400 bodů jako u FIDE; performance z její převodní tabulky, nejvýš ±800. Francouzská federace počítá svůj národní rating stejně.',
-  },
-
-  listen: {
-    stepHeader: 'krok {n} / {total}',
-    playing: 'přehrává se',
-    paused: 'pozastaveno',
-    stepOf: 'krok {n} / {total}',
-    title: 'Poslouchat kurz',
-    intro:
-      'Kurz čtený nahlas, bez dotyku: trenér mluví, šachovnice ho sleduje, další krok přijde, až věta skončí. Na opakování při jiné činnosti.',
-    revisionBefore:
-      'Kroky, kde se obvykle táhne, se odehrají za tebe: řešení jen posloucháš a nehledáš. Je to tedy',
-    revisionStrong: 'opakování',
-    revisionMiddle: ', ne učení. Nejdřív projdi',
-    revisionLink: 'vedené lekce',
-    revisionAfter: 'a teprve potom je poslouchej.',
-    wholeCurriculum: 'Celý kurz',
-    wouldAskYou: 'V lekci by tady zazněl úkol: {consigne}. Tah se odehraje za tebe.',
-    previousStep: 'Předchozí krok',
-    nextStep: 'Další krok',
-    pause: 'Pauza',
-    listen: 'Poslouchat',
-    previousLesson: 'Předchozí lekce',
-    nextLesson: 'Další lekce',
-    doItForReal:
-      'Zajímá tě tahle lekce? Projdi ji doopravdy: {lecon}. Pamatujeme si to, co jsme zahráli, ne to, co jsme slyšeli.',
   },
 
   puzzles: {
@@ -2740,37 +2668,6 @@ export const cs: Traduction = {
     carryOn: 'Pokračovat',
   },
 
-  draw: {
-    title: 'Losování',
-    intro: 'Barvy v partii, dvojice kola, pořadí. Los, který všichni vidí a nikdo nezpochybní.',
-    what: 'Co losovat',
-    colours: 'Barvy',
-    pairs: 'Dvojice',
-    firstPlayer: 'První hráč',
-    secondPlayer: 'Druhý hráč',
-    player1: 'Hráč 1',
-    player2: 'Hráč 2',
-    drawAgain: 'Losovat znovu',
-    white: 'Bílý',
-    black: 'Černý',
-    hasColour: 'barva: {couleur}',
-    playersCount: 'hráči: {n}',
-    onePlayer: 'hráči: {n}',
-    table: 'Šachovnice {n}',
-    sitsOut: 'má v tomto kole volno.',
-    drawOrder: 'Losovat pořadí',
-    order: 'Pořadí',
-    drawColours: 'Losovat barvy',
-    result: 'Výsledek losu',
-    playersOnePerLine: 'Hráči, každý na svém řádku',
-    noName: 'Zatím žádné jméno.',
-    oddNumber: '— lichý počet: někdo bude mít volno.',
-    redoPairs: 'Znovu sestavit dvojice',
-    makePairs: 'Sestavit dvojice',
-    tables: 'Šachovnice',
-    reshuffle: 'Znovu zamíchat',
-  },
-
   arena: {
     soloTitle: 'Turnaj proti počítači',
     howMany: 'Kolik soupeřů',
@@ -2930,14 +2827,6 @@ export const cs: Traduction = {
   tools: {
     clockBlurb:
       'Dvoje hodiny, přídavek, každý klepne na svou stranu po tahu. S elektronickou šachovnicí partii samy zapisují.',
-    eloBlurb:
-      'Tvé Elo, koeficient K, partie: co ti turnaj dá nebo vezme, a tvá performance. Podle vzorce FIDE.',
-    drawTitle: 'Losování',
-    drawBlurb: 'Kdo má bílé, kdo hraje s kým, v jakém pořadí. Los na očích všem.',
-    arbiterTitle: 'Rozhodcovský tahák',
-    arbiterBlurb:
-      'Dotčená figura, nemožný tah, praporek, reklamovaná remíza: co říkají pravidla FIDE, na jedné stránce.',
-    intro: 'Co se hodí kolem šachovnice: k partii se skutečnými figurami, tváří v tvář.',
   },
 
   community: {
@@ -3271,82 +3160,6 @@ export const cs: Traduction = {
     quiet: {
       attire: 'hrát tiché tahy',
       repousse: 'nikdy nehrát v klidu',
-    },
-  },
-
-  arbitrage: {
-    title: 'Pomůcka pro rozhodčí',
-    intro:
-      'Situace z turnajů a co o nich říkají Pravidla šachu FIDE, vydání 2023. Řád turnaje může některé body upřesnit a má přednost. V pochybnostech zastav hodiny a zavolej rozhodčího.',
-    sections: 'Oddíly',
-    disclaimer:
-      'Souhrn, ne oficiální text: platí Pravidla šachu FIDE v aktuálním znění a každá soutěž může přidat vlastní ustanovení.',
-    paceSlow: 'Vážné',
-    paceRapid: 'Rapid',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Dotknuto — hráno',
-      p1: 'Úmyslně dotčenou vlastní figurou se musí táhnout a soupeřovu brát, pokud to dovoluje přípustný tah.',
-      p2: 'Kdo chce figuru srovnat, řekne „upravuji“ dřív, než se jí dotkne, a jen když je na tahu.',
-      p3: 'Tah je proveden, když je figura puštěna na pole, a dokončen po stisku hodin. Mezi tím není cesty zpět.',
-      p4: 'Při rošádě se nejdřív bere král, nebo král a věž zároveň. Když se první dotkneš věže, tímto tahem s ní už rošovat nejde: musíš jí táhnout.',
-      p5: 'Táhne se jednou rukou a toutéž rukou se mačkají hodiny.',
-    },
-    'coup-illegal': {
-      titre: 'Nepřípustný tah',
-      p1: 'Král ponechaný v šachu, figura mimo svou linii, nedovolená rošáda, zapomenutá proměna: vrací se pozice před tahem a na dotčené platí „dotknuto — hráno“.',
-      p2: 'První dokončený nepřípustný tah: soupeř dostane dvě minuty. Druhý u stejného hráče: prohra, nebo remíza, když soupeř nemůže dát mat.',
-      p3: 'Jakmile si toho někdo všimne, i o několik tahů později: vrací se pozice před ním.',
-      p4: 'Jen dokud soupeř neprovedl další tah. Potom nepřípustný tah platí a hraje se dál.',
-      p5: 'Král se nikdy nebere: vzít krále je nepřípustný tah, ne výhra.',
-      p6: 'Hrát oběma rukama nebo zmáčknout hodiny bez tahu se trestá jako nepřípustný tah.',
-    },
-    pendule: {
-      titre: 'Hodiny a praporek',
-      p1: 'Praporek spadl, partie je prohraná, ledaže soupeř nemůže dát mat žádnou řadou přípustných tahů: remíza.',
-      p2: 'Rozhodčí zjistí pád praporku a oznámí ho.',
-      p3: 'Není-li rozhodčí u každé šachovnice, reklamuje pád hráč; rozhodčí na něj neupozorní.',
-      p4: 'Spadly oba a neví se, který dřív: remíza v poslední části, v rapidu a blesku vždy.',
-      p5: 'Hodiny se nemačkají před tahem, nedrží se na nich prst, nezvedají se a nebouchá se do nich.',
-      p6: 'K přivolání rozhodčího se zastaví oboje hodiny. Žádný jiný důvod to nedovoluje.',
-    },
-    nulle: {
-      titre: 'Remíza: nabídnout, reklamovat, zjistit',
-      p1: 'Remíza se nabízí po vlastním tahu a před stiskem hodin. Soupeř přijme slovem, odmítne tahem. Neustálé nabízení ruší a trestá se.',
-      p2: 'Trojí opakování: stejná pozice, stejná strana na tahu, stejná práva na rošádu a braní mimochodem, třikrát, ne nutně po sobě.',
-      p3: 'Padesát tahů: padesát na každé straně bez braní a tahu pěšcem.',
-      p4: 'Kdo reklamuje, je na tahu, zapíše tah, který pozici vytvoří, nezahraje ho, zastaví hodiny a zavolá rozhodčího. Správně: remíza. Chybně: soupeři dvě minuty a zapsaný tah se musí zahrát.',
-      p5: 'Bez reklamace vyhlásí rozhodčí remízu při pátém opakování nebo po 75 tazích bez braní a tahu pěšcem.',
-      p6: 'Mrtvá pozice: mat už nemůže dát nikdo (samotný král, král a střelec, král a jezdec). Partie je hned remíza, i když pak spadne praporek.',
-      p7: 'Tady online: trojí opakování a padesát tahů se uplatní samy, bez reklamace. Při pádu praporku platí výjimka z článku 6.9: remíza, když soupeř už nemohl dát mat.',
-    },
-    'coups-speciaux': {
-      titre: 'Rošáda, proměna, braní mimochodem',
-      p1: 'Rošáda nejde, když král nebo věž už táhli, když je král v šachu, prochází napadeným polem nebo na něm skončí. Věž naopak napadená být může a přes napadené pole projít smí.',
-      p2: 'Proměna je povinná a figura libovolná, ne nutně dáma. Volba platí, jakmile se nová figura dotkne pole.',
-      p3: 'Věž vzhůru nohama je věž. Chybí-li figura, zastav hodiny a řekni o ni rozhodčímu.',
-      p4: 'Braní mimochodem jde jen v tahu hned po dvojkroku pěšce.',
-    },
-    notation: {
-      titre: 'Zápis partie',
-      p1: 'Zapisuje se tah po tahu, čitelně, v algebraické notaci, své i soupeřovy. Zapsat svůj tah předem je zakázáno, kromě reklamace remízy.',
-      p2: 'Pod pět minut a bez přídavku aspoň třiceti vteřin smíš přestat zapisovat. Po časové kontrole se zápis doplní.',
-      p3: 'Zapisovat není povinné.',
-      p4: 'Partiář patří pořadateli. Nakonec na něj oba hráči napíšou výsledek a podepíšou se.',
-    },
-    telephone: {
-      titre: 'Telefony, odchod, chování',
-      p1: 'Telefony a vše, co komunikuje: v hracím prostoru zakázáno. Řád může povolit vypnutý přístroj v tašce, mimo dosah.',
-      p2: 'Telefon zazvoní nebo s ním někdo zachází: prohra, pokud řád nestanoví mírnější trest. Vyhrává soupeř, nebo remíza, když mat dát nemůže.',
-      p3: 'Kdo je na tahu, neopouští hrací prostor. Nikdo ho neopouští bez souhlasu rozhodčího.',
-      p4: 'Žádné poznámky, analýza v sále, rady třetích osob ani nic, co ruší soupeře. Neposlechnout rozhodčího je samo o sobě přestupek.',
-    },
-    resultat: {
-      titre: 'Zpoždění, vzdání, výsledek',
-      p1: 'Zpoždění: toleranci určuje řád turnaje, u FIDE běžně nula, ve francouzských řádech často třicet minut nebo hodina. Pak kontumace, pokud rozhodčí nerozhodne jinak.',
-      p2: 'Mat ukončí partii v okamžiku tahu, je-li přípustný: praporek spadlý potom nic nemění.',
-      p3: 'Vzdává se slovem. Položit krále nebo podat ruku není výsledek: oznámí se a pak zapíše.',
-      p4: 'Tresty rozhodčího od nejmírnějšího: napomenutí, čas navíc soupeři, odečtený čas, prohra, vyloučení z turnaje.',
     },
   },
 
@@ -3701,7 +3514,6 @@ export const cs: Traduction = {
     friends: 'Přátelé',
     analysis: 'Analyzovat partii',
     sharedAnalysis: 'Rozebraná partie',
-    listen: 'Poslouchat kurz',
     learn: 'Učit se',
     levelTest: 'Test úrovně',
     tier: 'Tvůj stupeň',
@@ -3718,7 +3530,6 @@ export const cs: Traduction = {
     studies: 'Studie',
     endgames: 'Koncovky',
     glossary: 'Slovníček',
-    opponents: 'Umělí soupeři',
     playFriend: 'Hrát proti někomu',
     playLichess: 'Proti někomu z Lichess',
     play: 'Hrát',
@@ -3730,10 +3541,6 @@ export const cs: Traduction = {
     watch: 'Sledovat partii',
     watchSomeone: 'Partie: {pseudo}',
     forgotten: 'Zapomenuté heslo',
-    elo: 'Kalkulačka Elo',
-    arbitration: 'Pomůcka pro rozhodčí',
-    tools: 'Nástroje',
-    draw: 'Losování',
     stakes: 'O co jde v zahájeních',
     openings: 'Zahájení',
     more: 'Více',

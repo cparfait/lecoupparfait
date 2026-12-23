@@ -76,7 +76,6 @@ export const ECRANS: Ecran[] = [
       { href: '/apprendre', labelKey: 'ecrans.programme' },
       { href: '/apprendre/principes', labelKey: 'ecrans.principes' },
       { href: '/glossaire', labelKey: 'ecrans.lexique' },
-      { href: '/apprendre/ecoute', labelKey: 'ecrans.ecouter' },
     ],
   },
   {
@@ -149,13 +148,6 @@ export const ECRANS: Ecran[] = [
     icon: Target,
   },
   {
-    id: 'galerie',
-    onglet: '/jouer',
-    href: '/jouer/adversaires',
-    labelKey: 'ecrans.adversaires',
-    icon: Users,
-  },
-  {
     id: 'tournois',
     onglet: '/jouer',
     href: '/tournois',
@@ -205,17 +197,11 @@ export const ECRANS: Ecran[] = [
     ],
   },
   {
-    id: 'club',
+    id: 'pendule',
     onglet: '/moi',
     href: '/outils/pendule',
-    labelKey: 'ecrans.club',
+    labelKey: 'ecrans.pendule',
     icon: Timer,
-    volets: [
-      { href: '/outils/pendule', labelKey: 'ecrans.pendule' },
-      { href: '/outils/elo', labelKey: 'ecrans.elo' },
-      { href: '/outils/tirage', labelKey: 'ecrans.tirage' },
-      { href: '/outils/arbitrage', labelKey: 'ecrans.arbitrage' },
-    ],
   },
   {
     id: 'reglages',

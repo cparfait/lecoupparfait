@@ -138,20 +138,6 @@ export const da: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr. {niveau}',
-    notFound: 'Modstanderen blev ikke fundet',
-    metaTitle: '{nom} — kunstig modstander',
-    all: 'Alle modstandere',
-    galleryIntro:
-      'Syv karakterer på {total} niveauer. Hver vurderer træk på sin egen måde, og siden viser tallene og hvordan du vinder.',
-    whereYouMeet: 'Hvor du møder modstanderen',
-    atLevel: 'På niveau {numeros} af {total}, altså {min} Elo.',
-    atLevels: 'På niveau {numeros} af {total}, altså {min} til {max} Elo.',
-    playAgainst: 'Spil mod {nom}',
-    character: 'Karakter',
-    characterHint:
-      'Hvad vurderingen lægger til eller trækker fra et træk, i hundrededele af en bonde. Det er tallet, der giver spillestilen.',
-    noBias: 'Ingen tilbøjelighed, på nogen akse. Den eneste i flokken, og derfor så ubehagelig.',
-    howToBeat: 'Sådan vinder du',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const da: Traduction = {
     localDetail: 'Brættet vendes efter hvert træk, hvis du vil',
     arenaDetail: 'Kom, når du vil, gå, når du vil',
     watchDetail: 'Igangværende partier, træk for træk',
-    opponentsTitle: 'Dine kunstige modstandere',
     opponentsHint:
       'De spiller virkelig forskelligt: når de vælger træk, hælder hver især mod det, den kan lide.',
     allPortraits: 'Alle portrætter',
@@ -1409,63 +1394,6 @@ export const da: Traduction = {
     practiseHint:
       'Et princip, man læser, ændrer intet; et princip, man har brugt tyve gange i træk, ændrer alt. Netop derfor melder træningspartierne et tema ud, før de begynder.',
     readAloud: 'Hvert princip kan læses højt: højttaleren til højre.',
-  },
-
-  elo: {
-    title: 'Elo-beregner',
-    intro:
-      'Din rating, din K-faktor, dine partier: hvad turneringen giver eller koster dig, parti for parti, og din præstation. Formlen er FIDEs.',
-    yourRating: 'Din rating',
-    ratingRange: 'Mellem 1000 og 3500.',
-    coefficient: 'K-faktor',
-    k40: 'færre end 30 ratede partier, eller under 18 år og under 2300',
-    k20: 'det almindelige tilfælde, under 2400',
-    k10: 'når 2400 er nået, også efter et fald',
-    win: 'Gevinst',
-    drawResult: 'Remis',
-    loss: 'Tab',
-    gamesHint: 'modstanderens rating, så resultatet',
-    yourGames: 'Dine partier',
-    opponentRating: 'Rating for modstander {n}',
-    gameResult: 'Resultat af parti {n}',
-    removeGame: 'Fjern parti {n}',
-    addGame: 'Tilføj et parti',
-    summary: 'Opgørelse',
-    change: 'Ændring',
-    newRating: 'ny rating',
-    score: 'Point',
-    expected: 'forventet',
-    performance: 'Præstation',
-    opponentsAt: 'modstandere på',
-    onAverage: 'i snit',
-    formulaNote:
-      'Forventet score efter den logistiske formel, forskellen begrænset til 400 point som hos FIDE; præstationen fra dens omregningstabel, højst ±800. Det franske forbund regner sin nationale rating på samme måde.',
-  },
-
-  listen: {
-    stepHeader: 'trin {n} / {total}',
-    playing: 'afspiller',
-    paused: 'på pause',
-    stepOf: 'trin {n} / {total}',
-    title: 'Lyt til kurset',
-    intro:
-      'Kurset læst højt, uden at du rører noget: træneren taler, brættet følger med, næste trin kommer, når sætningen er slut. Til at repetere, mens du laver noget andet.',
-    revisionBefore:
-      'De trin, hvor du normalt skal trække, spilles for dig: du hører løsningen i stedet for at lede efter den. Det er altså',
-    revisionStrong: 'repetition',
-    revisionMiddle: ', ikke indlæring. Tag først',
-    revisionLink: 'de guidede lektioner',
-    revisionAfter: 'og lyt til dem bagefter.',
-    wholeCurriculum: 'Hele kurset',
-    wouldAskYou: 'I lektionen ville du her blive bedt om: {consigne}. Trækket spilles for dig.',
-    previousStep: 'Forrige trin',
-    nextStep: 'Næste trin',
-    pause: 'Pause',
-    listen: 'Lyt',
-    previousLesson: 'Forrige lektion',
-    nextLesson: 'Næste lektion',
-    doItForReal:
-      'Er lektionen noget for dig? Tag den rigtigt: {lecon}. Man husker det, man har spillet, ikke det, man har hørt.',
   },
 
   puzzles: {
@@ -2705,38 +2633,6 @@ export const da: Traduction = {
     carryOn: 'Fortsæt',
   },
 
-  draw: {
-    title: 'Lodtrækning',
-    intro:
-      'Farverne i et parti, parringerne i en runde, rækkefølgen. En lodtrækning, alle ser og ingen bestrider.',
-    what: 'Hvad skal trækkes',
-    colours: 'Farver',
-    pairs: 'Parringer',
-    firstPlayer: 'Første spiller',
-    secondPlayer: 'Anden spiller',
-    player1: 'Spiller 1',
-    player2: 'Spiller 2',
-    drawAgain: 'Træk igen',
-    white: 'Hvid',
-    black: 'Sort',
-    hasColour: 'har {couleur}',
-    playersCount: '{n} spillere',
-    onePlayer: '{n} spillere',
-    table: 'Bræt {n}',
-    sitsOut: 'sidder over i denne runde.',
-    drawOrder: 'Træk rækkefølgen',
-    order: 'Rækkefølge',
-    drawColours: 'Træk farverne',
-    result: 'Resultat af lodtrækningen',
-    playersOnePerLine: 'Spillerne, én pr. linje',
-    noName: 'Ingen navne endnu.',
-    oddNumber: '— ulige antal: én sidder over.',
-    redoPairs: 'Lav parringerne om',
-    makePairs: 'Lav parringerne',
-    tables: 'Brætterne',
-    reshuffle: 'Bland igen',
-  },
-
   arena: {
     soloTitle: 'Turnering mod computeren',
     howMany: 'Hvor mange modstandere',
@@ -2898,15 +2794,6 @@ export const da: Traduction = {
   tools: {
     clockBlurb:
       'To ure, et tillæg, og hver trykker på sin side efter trækket. Forbundet til et elektronisk bræt skriver det partiet ned.',
-    eloBlurb:
-      "Din rating, din K-faktor, dine partier: hvad turneringen giver eller koster, og din præstation. Efter FIDE's formel.",
-    drawTitle: 'Lodtrækning',
-    drawBlurb: 'Hvem har hvid, hvem møder hvem, i hvilken rækkefølge. En lodtrækning, alle kan se.',
-    arbiterTitle: 'Dommerens huskeseddel',
-    arbiterBlurb:
-      "Rørt brik, ulovligt træk, flag, krævet remis: hvad FIDE's regler siger, på én side.",
-    intro:
-      'Det, der er nyttigt omkring brættet: til et parti med rigtige brikker over for et menneske.',
   },
 
   community: {
@@ -3241,82 +3128,6 @@ export const da: Traduction = {
     quiet: {
       attire: 'at spille stille træk',
       repousse: 'aldrig at holde sig i ro',
-    },
-  },
-
-  arbitrage: {
-    title: 'Dommerens huskeliste',
-    intro:
-      "Situationer fra turneringer, og hvad FIDE's skakregler, udgave 2023, siger om dem. Turneringsreglementet kan præcisere visse punkter: det går forud. Er du i tvivl, så stop urene og tilkald dommeren.",
-    sections: 'Afsnit',
-    disclaimer:
-      "Et resumé, ikke den officielle tekst: FIDE's gældende skakregler er afgørende, og hver turnering kan tilføje egne bestemmelser.",
-    paceSlow: 'Lang',
-    paceRapid: 'Hurtigskak',
-    paceBlitz: 'Lynskak',
-    'touche-joue': {
-      titre: 'Rørt brik',
-      p1: 'En brik, der røres med vilje, skal flyttes, hvis den er din, og slås, hvis den er modstanderens, forudsat at et lovligt træk tillader det.',
-      p2: 'For at rette en brik siger du „j’adoube“, før du rører den, og kun når du er i trækket.',
-      p3: 'Trækket er udført, når brikken er sluppet på feltet, og fuldført, når uret er trykket. Derimellem er der ingen vej tilbage.',
-      p4: 'Ved rokade rører du kongen først, eller konge og tårn samtidig. Rører du tårnet først, kan du ikke rokere med det i det træk: du skal flytte det.',
-      p5: 'Trækket udføres med én hånd, og samme hånd trykker på uret.',
-    },
-    'coup-illegal': {
-      titre: 'Ulovligt træk',
-      p1: 'Kongen efterladt i skak, en brik uden for sin linje, ulovlig rokade, glemt forvandling: man går tilbage til stillingen før trækket, og reglen om rørt brik gælder.',
-      p2: 'Første fuldførte ulovlige træk: to minutter ekstra til modstanderen. Andet af samme spiller: tabt parti, eller remis hvis modstanderen ikke kan sætte mat.',
-      p3: 'Så snart det opdages, også flere træk senere: man går tilbage til stillingen før det.',
-      p4: 'Kun så længe modstanderen ikke har udført sit næste træk. Derefter står det ulovlige træk, og partiet fortsætter.',
-      p5: 'Kongen slås aldrig: at slå den er et ulovligt træk, ikke en gevinst.',
-      p6: 'At spille med to hænder eller trykke på uret uden at have trukket straffes som et ulovligt træk.',
-    },
-    pendule: {
-      titre: 'Ur og flag',
-      p1: 'Flaget er faldet, partiet tabt, medmindre modstanderen ikke kan sætte mat med nogen række lovlige træk: remis.',
-      p2: 'Dommeren konstaterer, at flaget er faldet, og meddeler det.',
-      p3: 'Uden en dommer ved hvert bræt skal spilleren gøre krav på det; dommeren gør ikke opmærksom på det.',
-      p4: 'Begge flag er faldet, og ingen ved hvilket først: remis i sidste periode, og altid i hurtigskak og lynskak.',
-      p5: 'Man trykker ikke på uret før trækket, holder ikke fingeren på det, løfter det ikke og slår ikke på det.',
-      p6: 'For at tilkalde dommeren stopper man begge ure. Ingen anden grund tillader det.',
-    },
-    nulle: {
-      titre: 'Remis: tilbyde, kræve, konstatere',
-      p1: 'Man tilbyder remis efter sit træk og før uret trykkes. Modstanderen siger ja med ord, nej med et træk. Gentagne tilbud generer og straffes.',
-      p2: 'Trefoldig gentagelse: samme stilling, samme side i trækket, samme ret til rokade og en passant, tre gange, ikke nødvendigvis i træk.',
-      p3: 'Halvtreds træk: halvtreds fra hver side uden slag og uden bondetræk.',
-      p4: 'For at kræve remis skriver spilleren i trækket det træk ned, der giver stillingen, udfører det ikke, stopper urene og tilkalder dommeren. Korrekt: remis. Forkert: to minutter til modstanderen, og det noterede træk skal spilles.',
-      p5: 'Uden krav erklærer dommeren remis ved femte gentagelse eller efter 75 træk uden slag og bondetræk.',
-      p6: 'Død stilling: ingen kan længere sætte mat (konge alene, konge og løber, konge og springer). Partiet er remis med det samme, også hvis et flag falder bagefter.',
-      p7: 'Her, online: trefoldig gentagelse og halvtredstræksreglen gælder af sig selv, uden krav. Når flaget falder, gælder forbeholdet i artikel 6.9: remis, hvis modstanderen ikke længere kunne sætte mat.',
-    },
-    'coups-speciaux': {
-      titre: 'Rokade, forvandling, en passant',
-      p1: 'Ingen rokade, hvis kongen eller tårnet allerede har flyttet, hvis kongen står i skak, passerer et angrebet felt eller ender på det. Tårnet må derimod gerne være angrebet eller passere et angrebet felt.',
-      p2: 'Forvandling er obligatorisk, og brikken vælges frit, ikke nødvendigvis en dronning. Valget er truffet, når den nye brik rører feltet.',
-      p3: 'Et tårn på hovedet er et tårn. Mangler den brik, du vil have, stopper du urene og beder dommeren om den.',
-      p4: 'En passant er kun muligt i trækket lige efter bondens dobbeltskridt.',
-    },
-    notation: {
-      titre: 'Notere partiet',
-      p1: 'Man noterer træk for træk, læseligt og i algebraisk notation, sine egne og modstanderens. Det er forbudt at skrive trækket ned, før det spilles, undtagen for at kræve remis.',
-      p2: 'Under fem minutter og uden mindst tredive sekunders tillæg må du holde op med at notere. Listen udfyldes efter tidskontrollen.',
-      p3: 'Ingen pligt til at notere.',
-      p4: 'Noteringslisten tilhører arrangøren. Til sidst skriver begge spillere resultatet på den og underskriver.',
-    },
-    telephone: {
-      titre: 'Telefoner, forlade salen, opførsel',
-      p1: 'Telefoner og alt, der kan kommunikere: forbudt i spilleområdet. Reglementet kan tillade et slukket apparat i en taske, uden for rækkevidde.',
-      p2: 'En telefon, der ringer eller bruges: tabt parti, medmindre reglementet har en mildere straf. Modstanderen vinder, eller remis hvis mat ikke er mulig.',
-      p3: 'Den, der er i trækket, forlader ikke spilleområdet. Ingen forlader det uden dommerens tilladelse.',
-      p4: 'Ingen notater, ingen analyse i salen, ingen råd fra andre, intet der generer modstanderen. Ikke at følge dommeren er i sig selv en forseelse.',
-    },
-    resultat: {
-      titre: 'Forsinkelse, opgivelse, resultat',
-      p1: 'Forsinkelse: tolerancen står i turneringsreglementet, som standard nul hos FIDE, ofte tredive minutter eller en time i franske reglementer. Derefter tabt, medmindre dommeren beslutter andet.',
-      p2: 'Mat slutter partiet i samme øjeblik, hvis trækket er lovligt: et flag, der falder bagefter, ændrer intet.',
-      p3: 'Man opgiver ved at sige det. At lægge kongen ned eller række hånden frem er ikke et resultat: man meddeler det og skriver det så ned.',
-      p4: 'Dommerens straffe, fra mildest til strengest: advarsel, ekstra tid til modstanderen, tidsfradrag, tabt parti, udelukkelse fra turneringen.',
     },
   },
 
@@ -3676,7 +3487,6 @@ export const da: Traduction = {
     friends: 'Venner',
     analysis: 'Analysér et parti',
     sharedAnalysis: 'Et analyseret parti',
-    listen: 'Lyt til kurset',
     learn: 'Lær',
     levelTest: 'Niveautest',
     tier: 'Dit trin',
@@ -3693,7 +3503,6 @@ export const da: Traduction = {
     studies: 'Studier',
     endgames: 'Slutspil',
     glossary: 'Ordliste',
-    opponents: 'De kunstige modstandere',
     playFriend: 'Spil mod nogen',
     playLichess: 'Mod en spiller på Lichess',
     play: 'Spil',
@@ -3705,10 +3514,6 @@ export const da: Traduction = {
     watch: 'Se et parti',
     watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glemt adgangskode',
-    elo: 'Elo-beregner',
-    arbitration: 'Dommerens huskeliste',
-    tools: 'Værktøjer',
-    draw: 'Lodtrækning',
     stakes: 'Hvad åbningerne handler om',
     openings: 'Åbninger',
     more: 'Mere',

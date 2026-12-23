@@ -239,13 +239,11 @@ export const fr = {
   ecrans: {
     quetes: 'Défi et quêtes du jour',
     theme: 'Partie à thème',
-    adversaires: 'Les adversaires',
     apprendre: 'Apprendre',
     lecons: 'Leçons',
     programme: 'Programme',
     principes: 'Principes',
     lexique: 'Lexique',
-    ecouter: 'Écouter',
     puzzles: 'Puzzles',
     monNiveau: 'À mon niveau',
     defi: 'Défi du jour',
@@ -278,11 +276,7 @@ export const fr = {
     amis: 'Amis',
     mesAmis: 'Mes amis',
     classement: 'Classement',
-    club: 'Outils de club',
     pendule: 'Pendule',
-    elo: 'Calcul Elo',
-    tirage: 'Tirage au sort',
-    arbitrage: 'Arbitrage',
   },
 
   moi: {
@@ -355,21 +349,6 @@ export const fr = {
 
   opponent: {
     levelBadge: '≈ {elo} · n°{niveau}',
-    notFound: 'Adversaire introuvable',
-    metaTitle: '{nom} — adversaire artificiel',
-    all: 'Tous les adversaires',
-    galleryIntro:
-      'Sept caractères, répartis sur les {total} niveaux. Leur style n’est pas un habillage : chacun évalue les coups avec une préférence propre, et sa fiche montre les nombres qui la produisent — avec ce qu’il faut faire pour le battre.',
-    whereYouMeet: 'Où tu le rencontres',
-    atLevel: 'Au niveau {numeros} des {total}, soit {min} Elo.',
-    atLevels: 'Aux niveaux {numeros} des {total}, soit de {min} à {max} Elo.',
-    playAgainst: 'Jouer contre {nom}',
-    character: 'Son caractère',
-    characterHint:
-      'Ce que son évaluation ajoute — ou retire — à un coup, en centièmes de pion. Ce n’est pas une étiquette : c’est le nombre qui le fait jouer comme il joue.',
-    noBias:
-      'Aucun biais, sur aucun axe. C’est le seul de la série dans ce cas, et c’est ce qui le rend si désagréable.',
-    howToBeat: 'Comment le battre',
   },
 
   credits: {
@@ -420,7 +399,6 @@ export const fr = {
     localDetail: 'L’échiquier se retourne à chaque coup si tu le souhaites',
     arenaDetail: 'On arrive quand on veut, on repart quand on veut',
     watchDetail: 'Les parties commencées, suivies coup par coup',
-    opponentsTitle: 'Tes adversaires artificiels',
     opponentsHint:
       'Chacun a un style de jeu réellement différent : leur façon de choisir un coup est biaisée en faveur de ce qu’ils aiment.',
     allPortraits: 'Tous les portraits',
@@ -1809,65 +1787,6 @@ export const fr = {
     practiseHint:
       'Un principe qu’on lit ne change rien ; un principe qu’on a dû appliquer vingt fois de suite change tout. Les séances pédagogiques annoncent justement un thème avant de commencer.',
     readAloud: 'Chaque principe se lit à voix haute — le haut-parleur, à droite.',
-  },
-
-  elo: {
-    title: 'Calculateur Elo',
-    intro:
-      'Ta cote, ton coefficient, tes parties : ce que le tournoi te rapporte ou te coûte, partie par partie, et ta performance. Le barème est celui de la FIDE.',
-    yourRating: 'Ta cote',
-    ratingRange: 'Entre 1000 et 3500.',
-    coefficient: 'Coefficient K',
-    k40: 'moins de 30 parties classées, ou moins de 18 ans sous 2300',
-    k20: 'le cas général, sous 2400',
-    k10: 'une fois 2400 atteint, même redescendu',
-    win: 'Victoire',
-    drawResult: 'Nulle',
-    loss: 'Défaite',
-    gamesHint: 'cote de l’adversaire, puis le résultat',
-    yourGames: 'Tes parties',
-    opponentRating: 'Cote de l’adversaire {n}',
-    gameResult: 'Résultat de la partie {n}',
-    removeGame: 'Retirer la partie {n}',
-    addGame: 'Ajouter une partie',
-    summary: 'Bilan',
-    change: 'Variation',
-    newRating: 'nouvelle cote',
-    score: 'Score',
-    expected: 'attendu',
-    performance: 'Performance',
-    opponentsAt: 'adversaires à',
-    onAverage: 'en moyenne',
-    formulaNote:
-      'Score attendu par la formule logistique, écart plafonné à 400 points comme à la FIDE ; performance lue dans sa table de conversion, bornée à ±800. La FFE applique le même barème à sa cote nationale.',
-  },
-
-  listen: {
-    stepHeader: 'étape {n} / {total}',
-    playing: 'en lecture',
-    paused: 'en pause',
-    stepOf: '{n} / {total} étapes',
-    title: 'Écouter le programme',
-    intro:
-      'Le programme lu à voix haute, sans rien à toucher : le coach parle, l’échiquier suit, l’étape suivante arrive quand la phrase est finie. Pour réviser en faisant autre chose.',
-    revisionBefore:
-      'Les étapes qui demandent normalement de jouer un coup sont jouées pour toi : tu écoutes la solution au lieu de la chercher. C’est donc une',
-    revisionStrong: 'révision',
-    revisionMiddle: ', pas un apprentissage — reviens sur',
-    revisionLink: 'les leçons guidées',
-    revisionAfter: 'pour la première fois, et écoute-les ensuite.',
-    wholeCurriculum: 'Tout le programme',
-    wouldAskYou:
-      'En leçon, c’est ici qu’on te demanderait : {consigne}. Le coup est joué pour toi.',
-    previousStep: 'Étape précédente',
-    nextStep: 'Étape suivante',
-    pause: 'Pause',
-    listen: 'Écouter',
-    previousLesson: 'Leçon précédente',
-    nextLesson: 'Leçon suivante',
-    // {lecon} reçoit le lien vers la leçon : voir `avecElements`.
-    doItForReal:
-      'Cette leçon t’intéresse ? Fais-la pour de vrai — {lecon}. On retient ce qu’on a joué, pas ce qu’on a entendu.',
   },
 
   puzzles: {
@@ -3374,42 +3293,6 @@ export const fr = {
     carryOn: 'Continuer',
   },
 
-  draw: {
-    // Les prénoms d'exemple sont ceux de la famille de l'auteur : un clin d'œil,
-    // gardé tel quel dans toutes les langues.
-    namesPlaceholder: 'Chloé\nMathieu\nClément\nLaetitia',
-    title: 'Tirage au sort',
-    intro:
-      'Les couleurs d’une partie, les paires d’une ronde, l’ordre de passage. Un tirage que tout le monde voit, et personne ne conteste.',
-    what: 'Quoi tirer',
-    colours: 'Couleurs',
-    pairs: 'Paires',
-    firstPlayer: 'Premier joueur',
-    secondPlayer: 'Second joueur',
-    player1: 'Joueur 1',
-    player2: 'Joueur 2',
-    drawAgain: 'Retirer',
-    white: 'Blancs',
-    black: 'Noirs',
-    hasColour: 'a les {couleur}',
-    playersCount: '{n} joueurs',
-    onePlayer: '{n} joueur',
-    table: 'Table {n}',
-    sitsOut: 'ne joue pas cette ronde.',
-    drawOrder: 'Tirer l’ordre',
-
-    order: 'Ordre de passage',
-    drawColours: 'Tirer les couleurs',
-    result: 'Résultat du tirage',
-    playersOnePerLine: 'Les joueurs, un par ligne',
-    noName: 'Aucun nom pour l’instant.',
-    oddNumber: '— nombre impair, il y aura un exempt.',
-    redoPairs: 'Refaire les paires',
-    makePairs: 'Former les paires',
-    tables: 'Les tables',
-    reshuffle: 'Remélanger',
-  },
-
   arena: {
     soloTitle: 'Tournoi contre l’ordinateur',
     howMany: 'Combien d’adversaires',
@@ -3579,17 +3462,6 @@ export const fr = {
   tools: {
     clockBlurb:
       'Deux temps, un incrément, on tape son côté après avoir joué. Branchée sur un échiquier électronique, elle note la partie.',
-    eloBlurb:
-      'Ta cote, ton coefficient, tes parties : ce que le tournoi te rapporte ou te coûte, et ta performance. Au barème de la FIDE.',
-    drawTitle: 'Tirage au sort',
-    drawBlurb:
-      'Qui a les Blancs, qui joue contre qui, dans quel ordre on passe. Un tirage que tout le monde voit.',
-    arbiterTitle: 'Aide-mémoire d’arbitrage',
-    arbiterBlurb:
-      'Pièce touchée, coup illégal, drapeau, nulle réclamée : ce que disent les Règles du jeu de la FIDE, en une page.',
-    intro:
-      'Ce qui sert autour de l’échiquier plutôt que dessus : de quoi accompagner une partie jouée sur un vrai plateau, en face de quelqu’un.',
-    seeThePage: 'Voir la page',
   },
 
   community: {
@@ -4232,81 +4104,6 @@ export const fr = {
     quiet: {
       attire: 'jouer des coups tranquilles',
       repousse: 'ne jamais rester tranquille',
-    },
-  },
-  arbitrage: {
-    title: 'Aide-mémoire d’arbitrage',
-    intro:
-      'Les situations qui reviennent en tournoi, et ce qu’en disent les Règles du jeu de la FIDE, édition 2023. Le règlement du tournoi peut préciser certains points : il prime. Dans le doute, on arrête les pendules et on appelle l’arbitre.',
-    sections: 'Sections',
-    disclaimer:
-      'Résumé, pas texte officiel : les Règles du jeu d’échecs de la FIDE font foi, dans leur version en vigueur, et le règlement de chaque compétition peut y ajouter ses propres dispositions.',
-    paceSlow: 'Lente',
-    paceRapid: 'Rapide',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Pièce touchée, pièce jouée',
-      p1: 'Une pièce touchée volontairement doit être jouée si c’est la sienne, prise si c’est celle de l’adversaire — dès lors qu’un coup légal le permet.',
-      p2: 'Pour recentrer une pièce, on dit « j’adoube » avant de la toucher, et seulement quand c’est à soi de jouer.',
-      p3: 'Un coup est joué quand la pièce est lâchée sur sa case ; il est achevé quand on a appuyé sur la pendule. Entre les deux, on ne revient pas en arrière.',
-      p4: 'Pour roquer, on touche le roi d’abord, ou le roi et la tour ensemble. Tour touchée en premier : on ne peut plus roquer avec elle ce coup-ci, on doit la jouer.',
-      p5: 'Un coup se joue d’une seule main, et c’est cette main qui appuie sur la pendule.',
-    },
-    'coup-illegal': {
-      titre: 'Coup illégal',
-      p1: 'Roi laissé en échec, pièce hors de sa marche, roque interdit, promotion oubliée : on revient à la position d’avant le coup, et la règle de la pièce touchée s’applique à ce qu’on a touché.',
-      p2: 'Premier coup illégal achevé : deux minutes de plus à l’adversaire. Second coup illégal du même joueur : partie perdue — nulle si l’adversaire ne peut pas mater.',
-      p3: 'Dès qu’on s’en aperçoit, même plusieurs coups plus tard : on remonte à la position d’avant.',
-      p4: 'Seulement si l’adversaire n’a pas encore joué son coup suivant. Après, le coup illégal reste et la partie continue.',
-      p5: 'Le roi ne se prend jamais : prendre le roi est un coup illégal, pas une victoire.',
-      p6: 'Jouer à deux mains, ou appuyer sur la pendule sans avoir joué, se sanctionne comme un coup illégal.',
-    },
-    pendule: {
-      titre: 'Pendule et drapeau',
-      p1: 'Drapeau tombé, partie perdue — sauf si l’adversaire ne peut mater par aucune suite de coups légaux : nulle.',
-      p2: 'L’arbitre constate la chute du drapeau et l’annonce.',
-      p3: 'Sans arbitre à chaque échiquier, c’est au joueur de réclamer la chute ; l’arbitre ne la signale pas.',
-      p4: 'Deux drapeaux tombés sans savoir lequel le premier : nulle dans la dernière période de jeu, et toujours en rapide ou blitz.',
-      p5: 'On n’appuie pas sur la pendule avant d’avoir joué, on ne garde pas le doigt dessus, on ne la soulève pas, on ne la frappe pas.',
-      p6: 'Pour appeler l’arbitre, on arrête les deux pendules. Aucune autre raison ne permet de les arrêter.',
-    },
-    nulle: {
-      titre: 'La nulle : proposer, réclamer, constater',
-      p1: 'On propose la nulle après avoir joué son coup et avant d’appuyer sur la pendule. L’adversaire accepte en le disant, refuse en jouant. Proposer sans arrêt est une gêne, et se sanctionne.',
-      p2: 'Triple répétition : la même position, même trait, mêmes droits de roque et de prise en passant, apparue trois fois — pas forcément de suite.',
-      p3: 'Cinquante coups : cinquante coups de chaque camp sans prise ni coup de pion.',
-      p4: 'Pour réclamer l’une ou l’autre : le joueur au trait écrit le coup qui produit la position, ne le joue pas, arrête les pendules et appelle l’arbitre. Réclamation juste : nulle. Réclamation fausse : deux minutes à l’adversaire, et le coup écrit doit être joué.',
-      p5: 'Sans réclamation, l’arbitre constate la nulle à la cinquième répétition ou au soixante-quinzième coup sans prise ni coup de pion.',
-      p6: 'Position morte : plus aucun mat possible, pour personne (roi seul, roi et fou, roi et cavalier). La partie est nulle à l’instant, même si un drapeau tombe ensuite.',
-      p7: 'Ici, en ligne : la triple répétition et les cinquante coups sont constatés automatiquement, sans réclamation, dès que la position les atteint. La chute du drapeau applique bien la réserve de l’article 6.9 : nulle si l’adversaire ne pouvait plus mater.',
-    },
-    'coups-speciaux': {
-      titre: 'Roque, promotion, prise en passant',
-      p1: 'Pas de roque si le roi ou la tour a déjà bougé, si le roi est en échec, ou s’il traverse ou arrive sur une case attaquée. La tour, elle, peut être attaquée ou passer sur une case attaquée.',
-      p2: 'La promotion est obligatoire et la pièce est au choix — pas forcément une dame. Le choix est fait dès que la nouvelle pièce touche la case.',
-      p3: 'Une tour retournée est une tour. S’il manque la pièce voulue, on arrête les pendules et on la demande à l’arbitre.',
-      p4: 'La prise en passant n’est possible qu’au coup qui suit immédiatement la double avancée du pion.',
-    },
-    notation: {
-      titre: 'Noter la partie',
-      p1: 'On note coup après coup, lisiblement, en notation algébrique, son coup et celui de l’adversaire. Interdit d’écrire son coup avant de le jouer — sauf pour réclamer une nulle.',
-      p2: 'Moins de cinq minutes au cadran et pas d’incrément d’au moins trente secondes : on peut cesser de noter. On complète sa feuille dès que le contrôle est passé.',
-      p3: 'Pas d’obligation de noter.',
-      p4: 'La feuille appartient à l’organisateur. À la fin, les deux joueurs y inscrivent le résultat et la signent.',
-    },
-    telephone: {
-      titre: 'Téléphone, sorties, conduite',
-      p1: 'Téléphone et tout appareil qui communique : interdits dans l’aire de jeu. Le règlement du tournoi peut autoriser un appareil éteint, rangé dans un sac, hors de portée.',
-      p2: 'Un téléphone qui sonne ou qu’on manipule : partie perdue, sauf sanction moindre prévue par le règlement. L’adversaire gagne — nulle s’il ne peut pas mater.',
-      p3: 'Le joueur au trait ne quitte pas l’aire de jeu. Personne ne la quitte sans l’accord de l’arbitre.',
-      p4: 'Pas de notes, pas d’analyse dans la salle, pas de conseil d’un tiers, rien qui gêne l’adversaire. Refuser de suivre l’arbitre est une faute en soi.',
-    },
-    resultat: {
-      titre: 'Retard, abandon, résultat',
-      p1: 'Retard : la tolérance est celle du règlement du tournoi — zéro par défaut à la FIDE, souvent trente minutes ou une heure dans les règlements français. Au-delà, forfait, sauf décision de l’arbitre.',
-      p2: 'Le mat termine la partie à l’instant où il est joué, si le coup est légal : un drapeau qui tombe ensuite ne change rien.',
-      p3: 'On abandonne en le disant. Coucher son roi ou tendre la main n’est pas un résultat : on l’annonce, puis on l’écrit.',
-      p4: 'Les sanctions dont dispose l’arbitre, de la plus légère à la plus lourde : avertissement, temps ajouté à l’adversaire, temps retiré, partie perdue, exclusion du tournoi.',
     },
   },
   glossaire: {
@@ -7797,9 +7594,6 @@ export const fr = {
     analysis: 'Analyser une partie',
     analysisDesc: 'Rejoue une partie coup par coup, avec l’explication de chaque erreur.',
     sharedAnalysis: 'Une partie analysée',
-    listen: 'Écouter le programme',
-    listenDesc:
-      'Les leçons lues à voix haute, sans rien à toucher : le coach parle, l’échiquier suit. Pour réviser en faisant autre chose.',
     learn: 'Apprendre',
     debut: 'Ta première victoire',
     debutDesc:
@@ -7838,9 +7632,6 @@ export const fr = {
     endgamesDesc: 'Les finales élémentaires, à jouer contre la table.',
     glossary: 'Glossaire',
     glossaryDesc: 'Le vocabulaire des échecs, expliqué simplement.',
-    opponents: 'Les adversaires artificiels',
-    opponentsDesc:
-      'Sept adversaires, sept styles de jeu réellement différents — leur histoire, leurs penchants chiffrés, et comment battre chacun d’eux.',
     playFriend: 'Jouer contre quelqu’un',
     playLichess: 'Jouer contre un joueur de Lichess',
     play: 'Jouer',
@@ -7857,18 +7648,6 @@ export const fr = {
     watchSomeone: 'La partie de {pseudo}',
     watchSomeoneDesc: 'Suis la partie de {pseudo} contre l’ordinateur, coup par coup.',
     forgotten: 'Mot de passe oublié',
-    elo: 'Calculateur Elo',
-    eloDesc:
-      'Ce qu’un tournoi te rapporte ou te coûte, partie par partie, et ta performance — au barème de la FIDE.',
-    arbitration: 'Aide-mémoire d’arbitrage',
-    arbitrationDesc:
-      'Pièce touchée, coup illégal, drapeau, nulle réclamée, téléphone : ce que disent les Règles du jeu de la FIDE, en une page.',
-    tools: 'Outils',
-    toolsDesc:
-      'La pendule, le calculateur Elo, le tirage au sort et l’aide-mémoire d’arbitrage : ce qui sert autour d’un vrai échiquier.',
-    draw: 'Tirage au sort',
-    drawDesc:
-      'Les couleurs d’une partie, les paires d’une ronde, l’ordre de passage : un tirage que tout le monde voit.',
     stakes: 'Les enjeux des ouvertures',
     stakesDesc:
       'Vingt-cinq ouvertures expliquées par leur idée, leur structure de pions, le plan de chaque camp et le piège des dix premiers coups.',

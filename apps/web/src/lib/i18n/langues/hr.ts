@@ -138,20 +138,6 @@ export const hr: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · br. {niveau}',
-    notFound: 'Protivnik nije pronađen',
-    metaTitle: '{nom} — umjetni protivnik',
-    all: 'Svi protivnici',
-    galleryIntro:
-      'Sedam likova na {total} razina. Svaki procjenjuje poteze na svoj način, a njegova stranica pokazuje brojeve i kako ga pobijediti.',
-    whereYouMeet: 'Gdje ga susrećeš',
-    atLevel: 'Na razini {numeros} od {total}, odnosno {min} Elo.',
-    atLevels: 'Na razinama {numeros} od {total}, odnosno od {min} do {max} Elo.',
-    playAgainst: 'Igraj: {nom}',
-    character: 'Narav',
-    characterHint:
-      'Koliko njegova procjena dodaje potezu ili oduzima, u stotinkama pješaka. Taj ga broj tjera da tako igra.',
-    noBias: 'Nikakve sklonosti ni na jednoj osi. Jedini je takav i zato je tako nezgodan.',
-    howToBeat: 'Kako ga pobijediti',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const hr: Traduction = {
     localDetail: 'Ploča se okreće nakon svakog poteza ako to želiš',
     arenaDetail: 'Dođi kad želiš, otiđi kad želiš',
     watchDetail: 'Partije u tijeku, potez po potez',
-    opponentsTitle: 'Tvoji umjetni protivnici',
     opponentsHint: 'Svaki doista igra drukčije: pri odabiru poteza naginje onome što voli.',
     allPortraits: 'Svi portreti',
     white: 'Bijeli',
@@ -1394,63 +1379,6 @@ export const hr: Traduction = {
     practiseHint:
       'Pročitano načelo ne mijenja ništa; načelo primijenjeno dvadeset puta zaredom mijenja sve. Zato nastavne partije najavljuju temu prije početka.',
     readAloud: 'Svako se načelo može poslušati: zvučnik desno.',
-  },
-
-  elo: {
-    title: 'Elo kalkulator',
-    intro:
-      'Tvoj rejting, koeficijent i partije: što ti turnir donosi ili odnosi, partiju po partiju, i tvoj performans. Računa se kao u FIDE-u.',
-    yourRating: 'Tvoj rejting',
-    ratingRange: 'Između 1000 i 3500.',
-    coefficient: 'K-faktor',
-    k40: 'manje od 30 rejtingiranih partija, ili ispod 18 godina i ispod 2300',
-    k20: 'opći slučaj, ispod 2400',
-    k10: 'kad se jednom dosegne 2400, i nakon pada',
-    win: 'Pobjeda',
-    drawResult: 'Remi',
-    loss: 'Poraz',
-    gamesHint: 'rejting protivnika, pa rezultat',
-    yourGames: 'Tvoje partije',
-    opponentRating: 'Rejting protivnika {n}',
-    gameResult: 'Rezultat partije {n}',
-    removeGame: 'Ukloni partiju {n}',
-    addGame: 'Dodaj partiju',
-    summary: 'Bilanca',
-    change: 'Promjena',
-    newRating: 'novi rejting',
-    score: 'Bodovi',
-    expected: 'očekivano',
-    performance: 'Performans',
-    opponentsAt: 'protivnici:',
-    onAverage: 'u prosjeku',
-    formulaNote:
-      'Očekivani bodovi po logističkoj formuli, razlika ograničena na 400 bodova kao u FIDE-u; performans iz njezine tablice, najviše ±800. Francuski savez jednako računa svoj nacionalni rejting.',
-  },
-
-  listen: {
-    stepHeader: 'korak {n} / {total}',
-    playing: 'reproducira se',
-    paused: 'pauzirano',
-    stepOf: 'korak {n} / {total}',
-    title: 'Slušaj program',
-    intro:
-      'Program pročitan naglas, bez dodirivanja: trener govori, ploča ga prati, sljedeći korak stiže kad rečenica završi. Za ponavljanje uz drugi posao.',
-    revisionBefore:
-      'Koraci u kojima obično treba povući potez odigraju se umjesto tebe: rješenje slušaš, ne tražiš ga. To je, dakle,',
-    revisionStrong: 'ponavljanje',
-    revisionMiddle: ', a ne učenje. Prvo prođi',
-    revisionLink: 'vođene lekcije',
-    revisionAfter: 'pa ih slušaj poslije.',
-    wholeCurriculum: 'Cijeli program',
-    wouldAskYou: 'U lekciji bi se ovdje tražilo: {consigne}. Potez se odigra umjesto tebe.',
-    previousStep: 'Prethodni korak',
-    nextStep: 'Sljedeći korak',
-    pause: 'Pauza',
-    listen: 'Slušaj',
-    previousLesson: 'Prethodna lekcija',
-    nextLesson: 'Sljedeća lekcija',
-    doItForReal:
-      'Zanima te ova lekcija? Napravi je zaista: {lecon}. Pamti se ono što se odigra, ne ono što se čuje.',
   },
 
   puzzles: {
@@ -2679,37 +2607,6 @@ export const hr: Traduction = {
     carryOn: 'Nastavi',
   },
 
-  draw: {
-    title: 'Ždrijeb',
-    intro: 'Boje u partiji, parovi kola, redoslijed. Ždrijeb koji svi vide i nitko ne osporava.',
-    what: 'Što se ždrijeba',
-    colours: 'Boje',
-    pairs: 'Parovi',
-    firstPlayer: 'Prvi igrač',
-    secondPlayer: 'Drugi igrač',
-    player1: 'Igrač 1',
-    player2: 'Igrač 2',
-    drawAgain: 'Ždrijebaj ponovno',
-    white: 'Bijeli',
-    black: 'Crni',
-    hasColour: 'boja: {couleur}',
-    playersCount: 'igrača: {n}',
-    onePlayer: 'igrača: {n}',
-    table: 'Ploča {n}',
-    sitsOut: 'pauzira u ovom kolu.',
-    drawOrder: 'Ždrijebaj redoslijed',
-    order: 'Redoslijed',
-    drawColours: 'Ždrijebaj boje',
-    result: 'Rezultat ždrijeba',
-    playersOnePerLine: 'Igrači, po jedan u retku',
-    noName: 'Još nema imena.',
-    oddNumber: '— neparan broj: netko pauzira.',
-    redoPairs: 'Ponovno sastavi parove',
-    makePairs: 'Sastavi parove',
-    tables: 'Ploče',
-    reshuffle: 'Ponovno promiješaj',
-  },
-
   arena: {
     soloTitle: 'Turnir protiv računala',
     howMany: 'Koliko protivnika',
@@ -2869,14 +2766,6 @@ export const hr: Traduction = {
   tools: {
     clockBlurb:
       'Dva sata, dodatak, svatko dodirne svoju stranu nakon poteza. Povezan s elektroničkom pločom, zapisuje partiju.',
-    eloBlurb:
-      'Tvoj rejting, K-faktor, partije: što ti turnir daje ili uzima, i tvoj performans. Po formuli FIDE.',
-    drawTitle: 'Ždrijeb',
-    drawBlurb: 'Tko ima bijele, tko s kim igra, kojim redom. Ždrijeb pred očima svih.',
-    arbiterTitle: 'Sudački podsjetnik',
-    arbiterBlurb:
-      'Dotaknuta figura, nepravilan potez, zastavica, zahtjev za remi: što kažu pravila FIDE, na jednoj stranici.',
-    intro: 'Ono što koristi oko ploče: uz partiju pravim figurama, licem u lice.',
   },
 
   community: {
@@ -3210,82 +3099,6 @@ export const hr: Traduction = {
     quiet: {
       attire: 'igranje mirnih poteza',
       repousse: 'nikad mirna igra',
-    },
-  },
-
-  arbitrage: {
-    title: 'Sudački podsjetnik',
-    intro:
-      'Situacije s turnira i što o njima kažu Pravila šaha FIDE, izdanje 2023. Pravilnik turnira može precizirati pojedine točke: on ima prednost. U nedoumici zaustavi satove i pozovi suca.',
-    sections: 'Odjeljci',
-    disclaimer:
-      'Sažetak, a ne službeni tekst: vrijede Pravila šaha FIDE u važećoj verziji, a svako natjecanje može dodati svoje odredbe.',
-    paceSlow: 'Klasično',
-    paceRapid: 'Ubrzani',
-    paceBlitz: 'Brzopotezni',
-    'touche-joue': {
-      titre: 'Dotaknuto — igrano',
-      p1: 'Namjerno dotaknutom svojom figurom mora se vući, a protivnička se mora uzeti, ako to dopušta pravilan potez.',
-      p2: 'Da popraviš figuru, kažeš „popravljam” prije nego što je dotakneš, i samo kad si na potezu.',
-      p3: 'Potez je odigran kad je figura puštena na polje, a završen kad je pritisnut sat. Između toga nema povratka.',
-      p4: 'Za rokadu se prvo dotiče kralj, ili kralj i top istodobno. Ako prvo dotakneš topa, tim potezom s njim više nema rokade: moraš njime vući.',
-      p5: 'Potez se vuče jednom rukom, i tom istom rukom pritišće se sat.',
-    },
-    'coup-illegal': {
-      titre: 'Nepravilan potez',
-      p1: 'Kralj ostavljen u šahu, figura izvan svoje linije, nedopuštena rokada, zaboravljena promocija: vraća se pozicija prije poteza, a za dotaknuto vrijedi „dotaknuto — igrano”.',
-      p2: 'Prvi završeni nepravilan potez: dvije minute protivniku. Drugi istog igrača: poraz, ili remi ako protivnik ne može matirati.',
-      p3: 'Čim se primijeti, i nekoliko poteza kasnije: vraća se pozicija prije njega.',
-      p4: 'Samo dok protivnik nije odigrao sljedeći potez. Poslije nepravilan potez ostaje i partija se nastavlja.',
-      p5: 'Kralj se nikad ne uzima: uzeti kralja nepravilan je potez, a ne pobjeda.',
-      p6: 'Igranje objema rukama ili pritisak na sat bez poteza kažnjava se kao nepravilan potez.',
-    },
-    pendule: {
-      titre: 'Sat i zastavica',
-      p1: 'Zastavica je pala, partija je izgubljena, osim ako protivnik ne može matirati nikakvim nizom pravilnih poteza: remi.',
-      p2: 'Sudac utvrđuje pad zastavice i objavljuje ga.',
-      p3: 'Ako nema suca kod svake ploče, pad prijavljuje igrač; sudac na njega ne upozorava.',
-      p4: 'Pale su obje i ne zna se koja prva: remi u zadnjem razdoblju, a u ubrzanom i brzopoteznom uvijek.',
-      p5: 'Sat se ne pritišće prije poteza, prst se ne drži na njemu, sat se ne podiže i ne udara.',
-      p6: 'Da pozoveš suca, zaustavljaš oba sata. Nijedan drugi razlog to ne dopušta.',
-    },
-    nulle: {
-      titre: 'Remi: ponuditi, tražiti, utvrditi',
-      p1: 'Remi se nudi poslije svojeg poteza, a prije pritiska na sat. Protivnik prihvaća riječju, odbija potezom. Stalno nuđenje smeta i kažnjava se.',
-      p2: 'Trostruko ponavljanje: ista pozicija, ista strana na potezu, ista prava na rokadu i en passant, triput, ne nužno zaredom.',
-      p3: 'Pedeset poteza: po pedeset sa svake strane bez uzimanja i bez poteza pješakom.',
-      p4: 'Da bi tražio remi, igrač na potezu zapiše potez koji daje poziciju, ne odigra ga, zaustavi satove i pozove suca. Točno: remi. Netočno: dvije minute protivniku, a zapisani potez mora se odigrati.',
-      p5: 'Bez zahtjeva sudac proglašava remi kod petog ponavljanja ili nakon 75 poteza bez uzimanja i poteza pješakom.',
-      p6: 'Mrtva pozicija: nitko više ne može matirati (sam kralj, kralj i lovac, kralj i skakač). Partija je odmah remi, čak i ako poslije padne zastavica.',
-      p7: 'Ovdje, online: trostruko ponavljanje i pravilo pedeset poteza primjenjuju se sami, bez zahtjeva. Kod pada zastavice vrijedi iznimka iz članka 6.9: remi ako protivnik više nije mogao matirati.',
-    },
-    'coups-speciaux': {
-      titre: 'Rokada, promocija, en passant',
-      p1: 'Nema rokade ako su kralj ili top već vukli, ako je kralj u šahu, prelazi preko napadnutog polja ili staje na njega. Top, naprotiv, smije biti napadnut i prijeći preko napadnutog polja.',
-      p2: 'Promocija je obvezna, a figura po izboru, ne nužno dama. Izbor je gotov kad nova figura dotakne polje.',
-      p3: 'Naopako postavljen top je top. Ako nema figure koju želiš, zaustavljaš satove i tražiš je od suca.',
-      p4: 'En passant je moguć samo u potezu odmah nakon dvokoraka pješaka.',
-    },
-    notation: {
-      titre: 'Zapisivanje partije',
-      p1: 'Zapisuje se potez po potez, čitko, algebarskom notacijom, svoji i protivnikovi. Zabranjeno je zapisati potez prije nego što se odigra, osim kad se traži remi.',
-      p2: 'Ispod pet minuta i bez dodatka od barem trideset sekundi možeš prestati zapisivati. Nakon vremenske kontrole formular se dopunjuje.',
-      p3: 'Zapisivanje nije obvezno.',
-      p4: 'Formular pripada organizatoru. Na kraju oba igrača upisuju rezultat i potpisuju.',
-    },
-    telephone: {
-      titre: 'Telefoni, izlazak, ponašanje',
-      p1: 'Telefoni i svaki uređaj za komunikaciju: zabranjeni u prostoru za igru. Pravilnik može dopustiti isključen uređaj u torbi, izvan dohvata.',
-      p2: 'Telefon koji zvoni ili se koristi: poraz, osim ako pravilnik ne predviđa blažu kaznu. Pobjeđuje protivnik, ili remi ako ne može matirati.',
-      p3: 'Tko je na potezu ne napušta prostor za igru. Nitko ga ne napušta bez sučeva odobrenja.',
-      p4: 'Bez bilješki, bez analize u dvorani, bez savjeta trećih osoba, ništa što ometa protivnika. Neposluh prema sucu već je prekršaj.',
-    },
-    resultat: {
-      titre: 'Kašnjenje, predaja, rezultat',
-      p1: 'Kašnjenje: dopušteno vrijeme određuje pravilnik turnira, kod FIDE-a zadano nula, u francuskim pravilnicima često trideset minuta ili sat. Nakon toga poraz, osim ako sudac ne odluči drukčije.',
-      p2: 'Mat završava partiju u trenutku kad je odigran, ako je potez pravilan: zastavica koja padne poslije ne mijenja ništa.',
-      p3: 'Predaje se riječima. Položiti kralja ili pružiti ruku nije rezultat: objavi se, pa se zapiše.',
-      p4: 'Sučeve kazne od najblaže: opomena, vrijeme protivniku, oduzeto vrijeme, poraz, isključenje s turnira.',
     },
   },
 
@@ -3641,7 +3454,6 @@ export const hr: Traduction = {
     friends: 'Prijatelji',
     analysis: 'Analiziraj partiju',
     sharedAnalysis: 'Analizirana partija',
-    listen: 'Slušaj program',
     learn: 'Uči',
     levelTest: 'Test razine',
     tier: 'Tvoj stupanj',
@@ -3658,7 +3470,6 @@ export const hr: Traduction = {
     studies: 'Studije',
     endgames: 'Završnice',
     glossary: 'Pojmovnik',
-    opponents: 'Umjetni protivnici',
     playFriend: 'Igraj protiv nekoga',
     playLichess: 'Protiv igrača s Lichessa',
     play: 'Igraj',
@@ -3670,10 +3481,6 @@ export const hr: Traduction = {
     watch: 'Gledaj partiju',
     watchSomeone: 'Partija: {pseudo}',
     forgotten: 'Zaboravljena lozinka',
-    elo: 'Elo kalkulator',
-    arbitration: 'Sudački podsjetnik',
-    tools: 'Alati',
-    draw: 'Ždrijeb',
     stakes: 'O čemu se radi u otvaranjima',
     openings: 'Otvaranja',
     more: 'Više',

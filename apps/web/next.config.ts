@@ -85,6 +85,13 @@ const nextConfig: NextConfig = {
       { source: '/entrainer', destination: '/progresser', permanent: true },
       { source: '/communaute', destination: '/amis', permanent: true },
       { source: '/outils', destination: '/outils/pendule', permanent: true },
+      // Cinq fonctions retirées. Redirections provisoires : un navigateur garde
+      // une 308 pour toujours, et rien ne dit qu'aucune ne reviendra.
+      { source: '/outils/elo', destination: '/moi', permanent: false },
+      { source: '/outils/tirage', destination: '/moi', permanent: false },
+      { source: '/outils/arbitrage', destination: '/moi', permanent: false },
+      { source: '/apprendre/ecoute', destination: '/apprendre', permanent: false },
+      { source: '/jouer/adversaires/:id*', destination: '/jouer', permanent: false },
     ]
   },
 

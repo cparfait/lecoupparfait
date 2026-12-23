@@ -169,21 +169,6 @@ export const pt: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · n.º {niveau}',
-    notFound: 'Adversário não encontrado',
-    metaTitle: '{nom} — adversário artificial',
-    all: 'Todos os adversários',
-    galleryIntro:
-      'Sete personagens em {total} níveis. Cada um avalia os lances do seu jeito, e a ficha mostra os números e como vencê-lo.',
-    whereYouMeet: 'Onde você o encontra',
-    atLevel: 'No nível {numeros} de {total}, ou seja {min} Elo.',
-    atLevels: 'Nos níveis {numeros} de {total}, de {min} a {max} Elo.',
-    playAgainst: 'Jogar contra {nom}',
-    character: 'O caráter dele',
-    characterHint:
-      'O que a avaliação dele soma ou tira de um lance, em centésimos de peão. É o número que o faz jogar assim.',
-    noBias:
-      'Nenhuma inclinação, em nenhum eixo. É o único do grupo, e é por isso que incomoda tanto.',
-    howToBeat: 'Como vencê-lo',
   },
 
   credits: {
@@ -234,7 +219,6 @@ export const pt: Traduction = {
     localDetail: 'O tabuleiro gira a cada lance, se você quiser',
     arenaDetail: 'Chegue quando quiser, saia quando quiser',
     watchDetail: 'As partidas em andamento, seguidas lance a lance',
-    opponentsTitle: 'Seus adversários artificiais',
     opponentsHint:
       'Cada um joga de um jeito realmente diferente: a forma de escolher um lance pende para aquilo de que gosta.',
     allPortraits: 'Todos os retratos',
@@ -1566,63 +1550,6 @@ export const pt: Traduction = {
     practiseHint:
       'Um princípio lido não muda nada; um princípio aplicado vinte vezes seguidas muda tudo. As sessões de ensino anunciam um tema antes de começar, justamente para isso.',
     readAloud: 'Cada princípio pode ser ouvido: o alto-falante, à direita.',
-  },
-
-  elo: {
-    title: 'Calculadora de Elo',
-    intro:
-      'Seu rating, seu fator K, suas partidas: o que o torneio dá ou custa a você, partida a partida, e sua performance. A fórmula é a da FIDE.',
-    yourRating: 'Seu rating',
-    ratingRange: 'Entre 1000 e 3500.',
-    coefficient: 'Fator K',
-    k40: 'menos de 30 partidas válidas, ou menos de 18 anos e abaixo de 2300',
-    k20: 'o caso geral, abaixo de 2400',
-    k10: 'depois de atingir 2400, mesmo que caia',
-    win: 'Vitória',
-    drawResult: 'Empate',
-    loss: 'Derrota',
-    gamesHint: 'rating do adversário, depois o resultado',
-    yourGames: 'Suas partidas',
-    opponentRating: 'Rating do adversário {n}',
-    gameResult: 'Resultado da partida {n}',
-    removeGame: 'Remover a partida {n}',
-    addGame: 'Adicionar uma partida',
-    summary: 'Balanço',
-    change: 'Variação',
-    newRating: 'novo rating',
-    score: 'Pontos',
-    expected: 'esperados',
-    performance: 'Performance',
-    opponentsAt: 'adversários de',
-    onAverage: 'em média',
-    formulaNote:
-      'Pontos esperados pela fórmula logística, com a diferença limitada a 400 pontos como faz a FIDE; performance lida na tabela de conversão dela, limitada a ±800. A federação francesa aplica a mesma fórmula ao seu rating nacional.',
-  },
-
-  listen: {
-    stepHeader: 'etapa {n} / {total}',
-    playing: 'tocando',
-    paused: 'em pausa',
-    stepOf: 'etapa {n} / {total}',
-    title: 'Ouvir o programa',
-    intro:
-      'O programa lido em voz alta, sem tocar em nada: o treinador fala, o tabuleiro acompanha, a próxima etapa vem quando a frase termina. Para revisar fazendo outra coisa.',
-    revisionBefore:
-      'As etapas que normalmente pedem um lance são jogadas por você: você ouve a solução em vez de procurá-la. É, portanto, uma',
-    revisionStrong: 'revisão',
-    revisionMiddle: ' e não um aprendizado. Faça primeiro',
-    revisionLink: 'as lições guiadas',
-    revisionAfter: 'e ouça-as depois.',
-    wholeCurriculum: 'O programa inteiro',
-    wouldAskYou: 'Na lição, aqui você teria de responder: {consigne}. O lance é jogado por você.',
-    previousStep: 'Etapa anterior',
-    nextStep: 'Próxima etapa',
-    pause: 'Pausa',
-    listen: 'Ouvir',
-    previousLesson: 'Lição anterior',
-    nextLesson: 'Próxima lição',
-    doItForReal:
-      'Gostou desta lição? Faça de verdade: {lecon}. Fica o que se jogou, não o que se ouviu.',
   },
 
   puzzles: {
@@ -3061,39 +2988,6 @@ export const pt: Traduction = {
     carryOn: 'Continuar',
   },
 
-  draw: {
-    namesPlaceholder: 'Ana\nJoão\nBeatriz\nPedro',
-    title: 'Sorteio',
-    intro:
-      'As cores de uma partida, os emparceiramentos de uma rodada, a ordem de jogo. Um sorteio que todos veem e ninguém contesta.',
-    what: 'O que sortear',
-    colours: 'Cores',
-    pairs: 'Emparceiramentos',
-    firstPlayer: 'Primeiro jogador',
-    secondPlayer: 'Segundo jogador',
-    player1: 'Jogador 1',
-    player2: 'Jogador 2',
-    drawAgain: 'Sortear de novo',
-    white: 'Brancas',
-    black: 'Pretas',
-    hasColour: 'joga de {couleur}',
-    playersCount: 'jogadores: {n}',
-    onePlayer: 'jogadores: {n}',
-    table: 'Tabuleiro {n}',
-    sitsOut: 'folga nesta rodada.',
-    drawOrder: 'Sortear a ordem',
-    order: 'Ordem de jogo',
-    drawColours: 'Sortear as cores',
-    result: 'Resultado do sorteio',
-    playersOnePerLine: 'Os jogadores, um por linha',
-    noName: 'Nenhum nome ainda.',
-    oddNumber: '— número ímpar: alguém vai folgar.',
-    redoPairs: 'Refazer os emparceiramentos',
-    makePairs: 'Fazer os emparceiramentos',
-    tables: 'Os tabuleiros',
-    reshuffle: 'Embaralhar de novo',
-  },
-
   arena: {
     soloTitle: 'Torneio contra o computador',
     howMany: 'Quantos adversários',
@@ -3259,16 +3153,6 @@ export const pt: Traduction = {
   tools: {
     clockBlurb:
       'Dois relógios, um incremento, cada um toca seu lado depois de jogar. Ligado a um tabuleiro eletrônico, ele anota a partida.',
-    eloBlurb:
-      'Seu rating, seu fator K, suas partidas: o que o torneio rende ou custa, e sua performance. Pela fórmula da FIDE.',
-    drawTitle: 'Sorteio',
-    drawBlurb:
-      'Quem fica com as brancas, quem joga contra quem, em que ordem. Um sorteio que todos veem.',
-    arbiterTitle: 'Guia de arbitragem',
-    arbiterBlurb:
-      'Peça tocada, lance ilegal, bandeira, empate reclamado: o que dizem as Leis da FIDE, em uma página.',
-    intro:
-      'O que serve em volta do tabuleiro: para acompanhar uma partida com peças de verdade, diante de alguém.',
   },
 
   community: {
@@ -3868,82 +3752,6 @@ export const pt: Traduction = {
     quiet: {
       attire: 'jogar lances tranquilos',
       repousse: 'nunca ficar tranquilo',
-    },
-  },
-
-  arbitrage: {
-    title: 'Guia de arbitragem',
-    intro:
-      'As situações que aparecem em torneios e o que dizem delas as Leis do Xadrez da FIDE, edição 2023. O regulamento do torneio pode detalhar alguns pontos: ele prevalece. Na dúvida, pare os relógios e chame o árbitro.',
-    sections: 'Seções',
-    disclaimer:
-      'Um resumo, não o texto oficial: valem as Leis do Xadrez da FIDE na versão em vigor, e cada competição pode acrescentar suas próprias regras.',
-    paceSlow: 'Lenta',
-    paceRapid: 'Rápida',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Peça tocada',
-      p1: 'Uma peça tocada de propósito deve ser movida se for sua e capturada se for do adversário, desde que um lance legal permita.',
-      p2: 'Para centralizar uma peça, diz-se “ajeito” antes de tocá-la, e só na sua vez.',
-      p3: 'O lance está feito quando a peça é solta na casa e completado quando o relógio é acionado. Entre os dois, não há volta.',
-      p4: 'Para rocar, toca-se primeiro o rei, ou rei e torre juntos. Se tocar primeiro a torre, não dá mais para rocar com ela nesse lance: é preciso movê-la.',
-      p5: 'O lance é feito com uma só mão, e é essa mão que aciona o relógio.',
-    },
-    'coup-illegal': {
-      titre: 'Lance ilegal',
-      p1: 'Rei deixado em xeque, peça fora da sua linha, roque não permitido, promoção esquecida: volta-se à posição anterior e vale a regra da peça tocada.',
-      p2: 'Primeiro lance ilegal completado: dois minutos a mais para o adversário. Segundo do mesmo jogador: partida perdida, ou empate se o adversário não puder dar mate.',
-      p3: 'Assim que for notado, mesmo vários lances depois: volta-se à posição anterior a ele.',
-      p4: 'Só se o adversário ainda não tiver feito o lance seguinte. Depois disso, o lance ilegal vale e a partida continua.',
-      p5: 'O rei nunca é capturado: capturá-lo é um lance ilegal, não uma vitória.',
-      p6: 'Jogar com as duas mãos ou acionar o relógio sem ter jogado é punido como lance ilegal.',
-    },
-    pendule: {
-      titre: 'Relógio e queda de seta',
-      p1: 'Seta caída, partida perdida, a menos que o adversário não possa dar mate por nenhuma sequência de lances legais: empate.',
-      p2: 'O árbitro constata a queda da seta e a anuncia.',
-      p3: 'Sem um árbitro em cada tabuleiro, cabe ao jogador reclamar a queda; o árbitro não a aponta.',
-      p4: 'As duas setas caídas sem saber qual primeiro: empate no último período, e sempre no rápido ou blitz.',
-      p5: 'Não se aciona o relógio antes de jogar, não se deixa o dedo nele, não se levanta nem se bate nele.',
-      p6: 'Para chamar o árbitro, param-se os dois relógios. Nenhum outro motivo permite pará-los.',
-    },
-    nulle: {
-      titre: 'O empate: propor, reclamar, constatar',
-      p1: 'Propõe-se empate depois de jogar e antes de acionar o relógio. O adversário aceita falando, recusa jogando. Propor sem parar atrapalha, e é punido.',
-      p2: 'Tripla repetição: a mesma posição, com o mesmo lado a jogar e os mesmos direitos de roque e en passant, três vezes, não necessariamente seguidas.',
-      p3: 'Cinquenta lances: cinquenta de cada lado sem captura nem lance de peão.',
-      p4: 'Para reclamar, quem tem a vez anota o lance que produz a posição, não o joga, para os relógios e chama o árbitro. Certa: empate. Errada: dois minutos ao adversário, e o lance anotado deve ser jogado.',
-      p5: 'Sem reclamação, o árbitro declara empate na quinta repetição ou no septuagésimo quinto lance sem captura nem lance de peão.',
-      p6: 'Posição morta: ninguém mais pode dar mate (rei só, rei e bispo, rei e cavalo). A partida empata na hora, mesmo que uma seta caia depois.',
-      p7: 'Aqui, on-line: a tripla repetição e os cinquenta lances são aplicados sozinhos, sem reclamação. Na queda da seta vale a ressalva do artigo 6.9: empate se o adversário não podia mais dar mate.',
-    },
-    'coups-speciaux': {
-      titre: 'Roque, promoção, en passant',
-      p1: 'Não há roque se o rei ou a torre já se moveram, se o rei está em xeque, ou se passa por uma casa atacada ou termina nela. A torre, porém, pode estar atacada ou passar por uma casa atacada.',
-      p2: 'A promoção é obrigatória e a peça é à escolha, não necessariamente uma dama. A escolha está feita quando a nova peça toca a casa.',
-      p3: 'Uma torre de cabeça para baixo é uma torre. Se faltar a peça que você quer, pare os relógios e peça ao árbitro.',
-      p4: 'O en passant só é possível no lance logo após o avanço duplo do peão.',
-    },
-    notation: {
-      titre: 'Anotar a partida',
-      p1: 'Anota-se lance a lance, de forma legível e em notação algébrica, o seu e o do adversário. É proibido anotar o seu lance antes de jogá-lo, exceto para reclamar empate.',
-      p2: 'Com menos de cinco minutos e sem acréscimo de pelo menos trinta segundos, você pode parar de anotar. A planilha é completada depois do controle.',
-      p3: 'Não há obrigação de anotar.',
-      p4: 'A planilha pertence à organização. No fim, os dois jogadores escrevem o resultado e assinam.',
-    },
-    telephone: {
-      titre: 'Telefones, saídas, conduta',
-      p1: 'Telefones e qualquer aparelho que se comunique: proibidos na área de jogo. O regulamento pode permitir um desligado, guardado na bolsa, fora de alcance.',
-      p2: 'Telefone que toca ou é manuseado: partida perdida, salvo punição menor prevista. O adversário vence, ou empate se não puder dar mate.',
-      p3: 'Quem tem a vez não sai da área de jogo. Ninguém sai dela sem autorização do árbitro.',
-      p4: 'Sem anotações, sem análise no salão, sem conselho de terceiros, nada que incomode o adversário. Desobedecer ao árbitro já é uma infração.',
-    },
-    resultat: {
-      titre: 'Atraso, desistência, resultado',
-      p1: 'Atraso: a tolerância é a do regulamento do torneio, zero por padrão na FIDE, muitas vezes trinta minutos ou uma hora nos regulamentos franceses. Depois disso, derrota por ausência, salvo decisão do árbitro.',
-      p2: 'O mate encerra a partida no instante em que é jogado, se o lance for legal: uma seta que cai depois não muda nada.',
-      p3: 'Desiste-se falando. Deitar o rei ou estender a mão não é um resultado: anuncia-se, depois se escreve.',
-      p4: 'As punições do árbitro, da mais leve à mais grave: advertência, tempo a mais para o adversário, tempo a menos, partida perdida, exclusão do torneio.',
     },
   },
 
@@ -7305,7 +7113,6 @@ export const pt: Traduction = {
     friends: 'Amigos',
     analysis: 'Analisar uma partida',
     sharedAnalysis: 'Uma partida analisada',
-    listen: 'Ouvir o programa',
     learn: 'Aprender',
     levelTest: 'Teste de nível',
     tier: 'Seu nível',
@@ -7322,7 +7129,6 @@ export const pt: Traduction = {
     studies: 'Estudos',
     endgames: 'Finais',
     glossary: 'Glossário',
-    opponents: 'Os adversários artificiais',
     playFriend: 'Jogar contra alguém',
     playLichess: 'Contra alguém do Lichess',
     play: 'Jogar',
@@ -7334,10 +7140,6 @@ export const pt: Traduction = {
     watch: 'Assistir a uma partida',
     watchSomeone: 'Partida de {pseudo}',
     forgotten: 'Senha esquecida',
-    elo: 'Calculadora de Elo',
-    arbitration: 'Guia de arbitragem',
-    tools: 'Ferramentas',
-    draw: 'Sorteio',
     stakes: 'O que está em jogo nas aberturas',
     openings: 'Aberturas',
     more: 'Mais',

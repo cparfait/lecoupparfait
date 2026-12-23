@@ -138,20 +138,6 @@ export const lv: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr. {niveau}',
-    notFound: 'Pretinieks nav atrasts',
-    metaTitle: '{nom} — mākslīgs pretinieks',
-    all: 'Visi pretinieki',
-    galleryIntro:
-      'Septiņi tēli {total} līmeņos. Katrs vērtē gājienus savādāk, un viņa lapa rāda skaitļus un to, kā uzvarēt.',
-    whereYouMeet: 'Kur viņu sastapsi',
-    atLevel: '{numeros}. līmenī no {total}, tas ir, {min} Elo.',
-    atLevels: 'Līmeņos {numeros} no {total}, tas ir, no {min} līdz {max} Elo.',
-    playAgainst: 'Spēlēt: {nom}',
-    character: 'Raksturs',
-    characterHint:
-      'Cik viņa vērtējums gājienam pieliek vai atņem, bandinieka simtdaļās. Tieši šis skaitlis liek viņam tā spēlēt.',
-    noBias: 'Nekādas noslieces nevienā asī. Vienīgais tāds, un tāpēc tik nepatīkams.',
-    howToBeat: 'Kā viņu uzvarēt',
   },
 
   credits: {
@@ -200,7 +186,6 @@ export const lv: Traduction = {
     localDetail: 'Ja vēlies, galdiņš pagriežas pēc katra gājiena',
     arenaDetail: 'Nāc, kad gribi, ej, kad gribi',
     watchDetail: 'Notiekošās partijas gājienu pa gājienam',
-    opponentsTitle: 'Tavi mākslīgie pretinieki',
     opponentsHint:
       'Katrs tiešām spēlē citādi: izvēloties gājienu, tas sliecas uz to, kas tam patīk.',
     allPortraits: 'Visi portreti',
@@ -1395,63 +1380,6 @@ export const lv: Traduction = {
     practiseHint:
       'Izlasīts princips neko nemaina; princips, kas lietots divdesmit reizes pēc kārtas, maina visu. Tieši tāpēc mācību partijas pirms sākuma paziņo tēmu.',
     readAloud: 'Katru principu var noklausīties: skaļrunis pa labi.',
-  },
-
-  elo: {
-    title: 'Elo kalkulators',
-    intro:
-      'Tavs reitings, koeficients un partijas: ko turnīrs dod vai atņem, partiju pēc partijas, un tavs sniegums. Formula ir FIDE.',
-    yourRating: 'Tavs reitings',
-    ratingRange: 'No 1000 līdz 3500.',
-    coefficient: 'K koeficients',
-    k40: 'mazāk nekā 30 reitinga partijas vai jaunāks par 18 gadiem un zem 2300',
-    k20: 'vispārīgais gadījums, zem 2400',
-    k10: 'kad 2400 reiz sasniegts, arī pēc krituma',
-    win: 'Uzvara',
-    drawResult: 'Neizšķirts',
-    loss: 'Zaudējums',
-    gamesHint: 'pretinieka reitings, tad rezultāts',
-    yourGames: 'Tavas partijas',
-    opponentRating: '{n}. pretinieka reitings',
-    gameResult: '{n}. partijas rezultāts',
-    removeGame: 'Noņemt {n}. partiju',
-    addGame: 'Pievienot partiju',
-    summary: 'Kopsavilkums',
-    change: 'Izmaiņa',
-    newRating: 'jaunais reitings',
-    score: 'Punkti',
-    expected: 'gaidāmie',
-    performance: 'Sniegums',
-    opponentsAt: 'pretinieki:',
-    onAverage: 'vidēji',
-    formulaNote:
-      'Gaidāmie punkti pēc loģistiskās formulas, starpība ierobežota līdz 400 punktiem kā FIDE; sniegums no tās pārrēķina tabulas, līdz ±800. Francijas federācija savu nacionālo reitingu rēķina tāpat.',
-  },
-
-  listen: {
-    stepHeader: 'solis {n} / {total}',
-    playing: 'atskaņo',
-    paused: 'pauzēts',
-    stepOf: 'solis {n} / {total}',
-    title: 'Klausīties programmu',
-    intro:
-      'Programma, nolasīta balsī, neko neaiztiekot: treneris runā, galdiņš seko, nākamais solis nāk, kad teikums beidzas. Atkārtošanai, darot ko citu.',
-    revisionBefore:
-      'Soļi, kuros parasti jāizdara gājiens, tiek izspēlēti tavā vietā: tu klausies risinājumu, nevis meklē to. Tātad tā ir',
-    revisionStrong: 'atkārtošana',
-    revisionMiddle: ', nevis mācīšanās. Vispirms izej',
-    revisionLink: 'vadītās nodarbības',
-    revisionAfter: 'un tikai tad tās klausies.',
-    wholeCurriculum: 'Visa programma',
-    wouldAskYou: 'Nodarbībā šeit tiktu prasīts: {consigne}. Gājiens tiek izdarīts tavā vietā.',
-    previousStep: 'Iepriekšējais solis',
-    nextStep: 'Nākamais solis',
-    pause: 'Pauze',
-    listen: 'Klausīties',
-    previousLesson: 'Iepriekšējā nodarbība',
-    nextLesson: 'Nākamā mācība',
-    doItForReal:
-      'Vai šī nodarbība interesē? Izej to pa īstam: {lecon}. Atmiņā paliek izspēlētais, nevis dzirdētais.',
   },
 
   puzzles: {
@@ -2684,37 +2612,6 @@ export const lv: Traduction = {
     carryOn: 'Turpināt',
   },
 
-  draw: {
-    title: 'Izloze',
-    intro: 'Partijas krāsas, kārtas pāri, secība. Izloze, ko visi redz un neviens neapstrīd.',
-    what: 'Ko izlozēt',
-    colours: 'Krāsas',
-    pairs: 'Pāri',
-    firstPlayer: 'Pirmais spēlētājs',
-    secondPlayer: 'Otrais spēlētājs',
-    player1: '1. spēlētājs',
-    player2: '2. spēlētājs',
-    drawAgain: 'Izlozēt vēlreiz',
-    white: 'Baltie',
-    black: 'Melnie',
-    hasColour: 'krāsa: {couleur}',
-    playersCount: 'spēlētāji: {n}',
-    onePlayer: 'spēlētāji: {n}',
-    table: '{n}. galdiņš',
-    sitsOut: 'šajā kārtā ir brīvs.',
-    drawOrder: 'Izlozēt secību',
-    order: 'Secība',
-    drawColours: 'Izlozēt krāsas',
-    result: 'Izlozes rezultāts',
-    playersOnePerLine: 'Spēlētāji, katrs savā rindā',
-    noName: 'Vārdu vēl nav.',
-    oddNumber: '— nepāra skaits: kāds būs brīvs.',
-    redoPairs: 'Veidot pārus vēlreiz',
-    makePairs: 'Veidot pārus',
-    tables: 'Galdiņi',
-    reshuffle: 'Sajaukt vēlreiz',
-  },
-
   arena: {
     soloTitle: 'Turnīrs pret datoru',
     howMany: 'Cik pretinieku',
@@ -2873,14 +2770,6 @@ export const lv: Traduction = {
   tools: {
     clockBlurb:
       'Divi pulksteņi, laika pielikums, katrs pēc gājiena pieskaras savai pusei. Savienots ar elektronisko galdiņu, tas pieraksta partiju.',
-    eloBlurb:
-      'Tavs reitings, K koeficients, partijas: ko turnīrs dod vai atņem, un tavs sniegums. Pēc FIDE formulas.',
-    drawTitle: 'Izloze',
-    drawBlurb: 'Kam baltie, kurš ar kuru spēlē, kādā secībā. Izloze visu acu priekšā.',
-    arbiterTitle: 'Tiesneša špikeris',
-    arbiterBlurb:
-      'Aizskarta figūra, neatļauts gājiens, karodziņš, pieprasīts neizšķirts: ko saka FIDE noteikumi, vienā lapā.',
-    intro: 'Noderīgais ap galdiņu: partijai ar īstām figūrām, aci pret aci.',
   },
 
   community: {
@@ -3213,82 +3102,6 @@ export const lv: Traduction = {
     quiet: {
       attire: 'klusu gājienu spēlēšana',
       repousse: 'nekad mierīgi',
-    },
-  },
-
-  arbitrage: {
-    title: 'Tiesneša atgādne',
-    intro:
-      'Situācijas, kas gadās turnīros, un ko par tām saka FIDE Šaha noteikumi, 2023. gada izdevums. Turnīra nolikums var precizēt atsevišķus punktus, un tas ir noteicošais. Ja rodas šaubas, apturi pulksteņus un sauc tiesnesi.',
-    sections: 'Sadaļas',
-    disclaimer:
-      'Kopsavilkums, nevis oficiālais teksts: spēkā ir FIDE Šaha noteikumi pašreizējā redakcijā, un katras sacensības var pievienot savus nosacījumus.',
-    paceSlow: 'Klasiskais',
-    paceRapid: 'Ātrais šahs',
-    paceBlitz: 'Zibensšahs',
-    'touche-joue': {
-      titre: 'Pieskāries — ej',
-      p1: 'Ar tīši aiztiktu savu figūru jāizdara gājiens, bet pretinieka figūra jāsit, ja to ļauj atļauts gājiens.',
-      p2: 'Lai figūru pielabotu, pirms pieskaršanās saka „laboju”, un tikai savā gājiena kārtā.',
-      p3: 'Gājiens ir izdarīts, kad figūra palaista uz lauciņa, un pabeigts, kad nospiests pulkstenis. Starp šiem brīžiem atpakaļceļa nav.',
-      p4: 'Rokādē vispirms pieskaras karalim vai karalim un tornim reizē. Ja vispirms aiztiec torni, ar to šajā gājienā vairs nevar izdarīt rokādi: jāiet ar to.',
-      p5: 'Gājienu izdara ar vienu roku, un ar to pašu roku nospiež pulksteni.',
-    },
-    'coup-illegal': {
-      titre: 'Neatļauts gājiens',
-      p1: 'Karalis atstāts šahā, figūra ārpus savas līnijas, neatļauta rokāde, aizmirsta bandinieka pārvēršana: atgriežas pozīcijā pirms gājiena, un aiztiktajam piemēro noteikumu „pieskāries — ej”.',
-      p2: 'Pirmais pabeigtais neatļautais gājiens: divas minūtes pretiniekam. Otrais tam pašam spēlētājam: zaudējums vai neizšķirts, ja pretinieks nevar pieteikt matu.',
-      p3: 'Tiklīdz to pamana, pat pēc vairākiem gājieniem: atgriežas pozīcijā pirms tā.',
-      p4: 'Tikai kamēr pretinieks nav izdarījis nākamo gājienu. Pēc tam neatļautais gājiens paliek spēkā un partija turpinās.',
-      p5: 'Karali nekad nesit: karaļa sišana ir neatļauts gājiens, nevis uzvara.',
-      p6: 'Spēlēšanu ar abām rokām vai pulksteņa nospiešanu bez gājiena soda kā neatļautu gājienu.',
-    },
-    pendule: {
-      titre: 'Pulkstenis un karodziņš',
-      p1: 'Karodziņš nokritis, partija zaudēta, ja vien pretinieks var pieteikt matu ar kādu atļautu gājienu virkni; citādi neizšķirts.',
-      p2: 'Tiesnesis konstatē karodziņa krišanu un to paziņo.',
-      p3: 'Ja pie katra galdiņa nav tiesneša, par krišanu paziņo spēlētājs; tiesnesis uz to nenorāda.',
-      p4: 'Nokrituši abi, un nav zināms, kurš pirmais: neizšķirts pēdējā posmā, bet ātrajā šahā un zibenī vienmēr.',
-      p5: 'Pulksteni nespiež pirms gājiena, netur uz tā pirkstu, neceļ un nesit pa to.',
-      p6: 'Lai pasauktu tiesnesi, aptur abus pulksteņus. Neviens cits iemesls to neļauj.',
-    },
-    nulle: {
-      titre: 'Neizšķirts: piedāvāt, pieprasīt, konstatēt',
-      p1: 'Neizšķirtu piedāvā pēc sava gājiena un pirms pulksteņa nospiešanas. Pretinieks piekrīt vārdiski, atsakās ar gājienu. Nemitīgi piedāvājumi traucē, un par tiem soda.',
-      p2: 'Trīskārša atkārtošanās: tā pati pozīcija, tā pati gājiena kārta, tās pašas rokādes un sišanas garāmejot tiesības, trīs reizes, ne obligāti pēc kārtas.',
-      p3: 'Piecdesmit gājieni: piecdesmit katrai pusei bez sišanas un bandinieka gājiena.',
-      p4: 'Lai pieprasītu, spēlētājs, kura gājiens, pieraksta gājienu, kas rada pozīciju, to neizdara, aptur pulksteņus un sauc tiesnesi. Pareizi: neizšķirts. Nepareizi: divas minūtes pretiniekam, un pierakstītais gājiens jāizdara.',
-      p5: 'Bez pieprasījuma tiesnesis pasludina neizšķirtu piektajā atkārtojumā vai pēc 75 gājieniem bez sišanas un bandinieka gājiena.',
-      p6: 'Mirusi pozīcija: matu vairs nevar pieteikt neviens (karalis viens, karalis un laidnis, karalis un zirgs). Partija uzreiz ir neizšķirta, pat ja pēc tam nokrīt karodziņš.',
-      p7: 'Šeit, tiešsaistē: trīskāršo atkārtošanos un piecdesmit gājienu noteikumu piemēro automātiski, bez pieprasījuma. Karodziņam krītot, spēkā ir 6.9. panta atruna: neizšķirts, ja pretinieks vairs nevarēja pieteikt matu.',
-    },
-    'coups-speciaux': {
-      titre: 'Rokāde, pārvēršana, sišana garāmejot',
-      p1: 'Rokādes nav, ja karalis vai tornis jau ir gājis, ja karalis ir šahā, šķērso uzbruktu lauciņu vai nonāk uz tā. Savukārt tornis drīkst būt uzbrukts vai šķērsot uzbruktu lauciņu.',
-      p2: 'Pārvēršana ir obligāta, figūra pēc izvēles, ne obligāti dāma. Izvēle izdarīta, tiklīdz jaunā figūra pieskaras lauciņam.',
-      p3: 'Apgriezts tornis ir tornis. Ja vajadzīgās figūras nav, apturi pulksteņus un palūdz to tiesnesim.',
-      p4: 'Sist garāmejot var tikai gājienā tūlīt pēc bandinieka dubultsoļa.',
-    },
-    notation: {
-      titre: 'Partijas pierakstīšana',
-      p1: 'Pieraksta gājienu pēc gājiena, salasāmi, algebriskajā notācijā, savus un pretinieka. Aizliegts pierakstīt gājienu pirms izdarīšanas, izņemot neizšķirta pieprasīšanai.',
-      p2: 'Mazāk par piecām minūtēm un bez vismaz trīsdesmit sekunžu piemaksas drīksti pierakstu pārtraukt. Veidlapu papildina pēc laika kontroles.',
-      p3: 'Pierakstīt nav obligāti.',
-      p4: 'Veidlapa pieder rīkotājam. Beigās abi spēlētāji uzraksta rezultātu un parakstās.',
-    },
-    telephone: {
-      titre: 'Telefoni, iziešana, uzvedība',
-      p1: 'Telefoni un visas saziņas ierīces: spēles zonā aizliegtas. Nolikums var atļaut izslēgtu ierīci somā, nepieejamā vietā.',
-      p2: 'Telefons, kas zvana vai tiek lietots: zaudējums, ja nolikums neparedz vieglāku sodu. Uzvar pretinieks, vai neizšķirts, ja viņš nevar pieteikt matu.',
-      p3: 'Spēlētājs, kura gājiens, neatstāj spēles zonu. Neviens to neatstāj bez tiesneša atļaujas.',
-      p4: 'Nekādu piezīmju, analīzes zālē, citu padomu, nekā, kas traucē pretinieku. Nepaklausība tiesnesim jau pati ir pārkāpums.',
-    },
-    resultat: {
-      titre: 'Kavēšanās, padošanās, rezultāts',
-      p1: 'Kavēšanās: pieļaujamo laiku nosaka turnīra nolikums, FIDE pēc noklusējuma nulle, Francijas nolikumos bieži trīsdesmit minūtes vai stunda. Pēc tam zaudējums, ja tiesnesis nelemj citādi.',
-      p2: 'Mats beidz partiju tajā pašā mirklī, ja gājiens ir atļauts: vēlāk nokritis karodziņš neko nemaina.',
-      p3: 'Padodas ar vārdiem. Nolikt karali vai sniegt roku nav rezultāts: to paziņo un tad pieraksta.',
-      p4: 'Tiesneša sodi, sākot no vieglākā: brīdinājums, laiks pretiniekam, laika atņemšana, zaudējums, izslēgšana no turnīra.',
     },
   },
 
@@ -3645,7 +3458,6 @@ export const lv: Traduction = {
     friends: 'Draugi',
     analysis: 'Analizēt partiju',
     sharedAnalysis: 'Analizēta partija',
-    listen: 'Klausīties programmu',
     learn: 'Mācīties',
     levelTest: 'Līmeņa tests',
     tier: 'Tava pakāpe',
@@ -3662,7 +3474,6 @@ export const lv: Traduction = {
     studies: 'Studijas',
     endgames: 'Galotnes',
     glossary: 'Vārdnīca',
-    opponents: 'Mākslīgie pretinieki',
     playFriend: 'Spēlēt pret kādu',
     playLichess: 'Pret Lichess spēlētāju',
     play: 'Spēlēt',
@@ -3674,10 +3485,6 @@ export const lv: Traduction = {
     watch: 'Skatīties partiju',
     watchSomeone: 'Partija: {pseudo}',
     forgotten: 'Aizmirsta parole',
-    elo: 'Elo kalkulators',
-    arbitration: 'Tiesneša atgādne',
-    tools: 'Rīki',
-    draw: 'Izloze',
     stakes: 'Par ko cīnās atklātnēs',
     openings: 'Atklātnes',
     more: 'Vairāk',

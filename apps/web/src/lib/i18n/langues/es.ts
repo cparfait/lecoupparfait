@@ -168,21 +168,6 @@ export const es: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · n.º {niveau}',
-    notFound: 'Rival no encontrado',
-    metaTitle: '{nom} — rival artificial',
-    all: 'Todos los rivales',
-    galleryIntro:
-      'Siete personajes repartidos en {total} niveles. Cada uno valora las jugadas a su manera, y su ficha enseña los números y cómo ganarle.',
-    whereYouMeet: 'Dónde te lo encuentras',
-    atLevel: 'En el nivel {numeros} de {total}, es decir {min} Elo.',
-    atLevels: 'En los niveles {numeros} de {total}, de {min} a {max} Elo.',
-    playAgainst: 'Jugar contra {nom}',
-    character: 'Su carácter',
-    characterHint:
-      'Lo que su evaluación suma o resta a una jugada, en centésimas de peón. Es el número que le hace jugar así.',
-    noBias:
-      'Ninguna inclinación, en ningún eje. Es el único del grupo, y por eso resulta tan incómodo.',
-    howToBeat: 'Cómo ganarle',
   },
 
   credits: {
@@ -233,7 +218,6 @@ export const es: Traduction = {
     localDetail: 'El tablero gira tras cada jugada si lo deseas',
     arenaDetail: 'Llegas cuando quieres, te vas cuando quieres',
     watchDetail: 'Las partidas en curso, seguidas jugada a jugada',
-    opponentsTitle: 'Tus rivales artificiales',
     opponentsHint:
       'Cada uno juega de forma realmente distinta: su manera de elegir jugada se inclina hacia lo que le gusta.',
     allPortraits: 'Todos los retratos',
@@ -1579,63 +1563,6 @@ export const es: Traduction = {
     practiseHint:
       'Un principio leído no cambia nada; un principio aplicado veinte veces seguidas lo cambia todo. Las sesiones didácticas anuncian un tema antes de empezar, justo para eso.',
     readAloud: 'Cada principio se puede leer en voz alta: el altavoz, a la derecha.',
-  },
-
-  elo: {
-    title: 'Calculadora Elo',
-    intro:
-      'Tu Elo, tu coeficiente, tus partidas: lo que el torneo te da o te cuesta, partida a partida, y tu rendimiento. La fórmula es la de la FIDE.',
-    yourRating: 'Tu Elo',
-    ratingRange: 'Entre 1000 y 3500.',
-    coefficient: 'Coeficiente K',
-    k40: 'menos de 30 partidas puntuadas, o menos de 18 años y por debajo de 2300',
-    k20: 'el caso general, por debajo de 2400',
-    k10: 'una vez alcanzado 2400, aunque se baje después',
-    win: 'Victoria',
-    drawResult: 'Tablas',
-    loss: 'Derrota',
-    gamesHint: 'Elo del rival y luego el resultado',
-    yourGames: 'Tus partidas',
-    opponentRating: 'Elo del rival {n}',
-    gameResult: 'Resultado de la partida {n}',
-    removeGame: 'Quitar la partida {n}',
-    addGame: 'Añadir una partida',
-    summary: 'Balance',
-    change: 'Variación',
-    newRating: 'nuevo Elo',
-    score: 'Puntos',
-    expected: 'esperados',
-    performance: 'Rendimiento',
-    opponentsAt: 'rivales de',
-    onAverage: 'de media',
-    formulaNote:
-      'Puntos esperados según la fórmula logística, con la diferencia limitada a 400 puntos como hace la FIDE; rendimiento leído en su tabla de conversión, limitado a ±800. La federación francesa aplica la misma fórmula a su Elo nacional.',
-  },
-
-  listen: {
-    stepHeader: 'paso {n} / {total}',
-    playing: 'reproduciendo',
-    paused: 'en pausa',
-    stepOf: 'paso {n} / {total}',
-    title: 'Escuchar el programa',
-    intro:
-      'El programa leído en voz alta, sin tocar nada: el entrenador habla, el tablero sigue y el paso siguiente llega cuando termina la frase. Para repasar mientras haces otra cosa.',
-    revisionBefore:
-      'Los pasos que normalmente te piden una jugada se juegan solos: escuchas la solución en vez de buscarla. Es, por tanto, un',
-    revisionStrong: 'repaso',
-    revisionMiddle: ' y no un aprendizaje. Empieza por',
-    revisionLink: 'las lecciones guiadas',
-    revisionAfter: 'la primera vez, y escúchalas después.',
-    wholeCurriculum: 'Todo el programa',
-    wouldAskYou: 'En la lección, aquí se te pediría: {consigne}. La jugada se hace por ti.',
-    previousStep: 'Paso anterior',
-    nextStep: 'Paso siguiente',
-    pause: 'Pausa',
-    listen: 'Escuchar',
-    previousLesson: 'Lección anterior',
-    nextLesson: 'Lección siguiente',
-    doItForReal:
-      '¿Te interesa esta lección? Hazla de verdad: {lecon}. Se recuerda lo que se ha jugado, no lo que se ha oído.',
   },
 
   puzzles: {
@@ -3083,39 +3010,6 @@ export const es: Traduction = {
     carryOn: 'Continuar',
   },
 
-  draw: {
-    namesPlaceholder: 'Lucía\nMateo\nCarmen\nJavier',
-    title: 'Sorteo',
-    intro:
-      'Los colores de una partida, los emparejamientos de una ronda, el orden de paso. Un sorteo que todos ven y nadie discute.',
-    what: 'Qué sortear',
-    colours: 'Colores',
-    pairs: 'Emparejamientos',
-    firstPlayer: 'Primer jugador',
-    secondPlayer: 'Segundo jugador',
-    player1: 'Jugador 1',
-    player2: 'Jugador 2',
-    drawAgain: 'Sortear otra vez',
-    white: 'Blancas',
-    black: 'Negras',
-    hasColour: 'lleva {couleur}',
-    playersCount: 'jugadores: {n}',
-    onePlayer: 'jugadores: {n}',
-    table: 'Tablero {n}',
-    sitsOut: 'descansa esta ronda.',
-    drawOrder: 'Sortear el orden',
-    order: 'Orden de paso',
-    drawColours: 'Sortear los colores',
-    result: 'Resultado del sorteo',
-    playersOnePerLine: 'Los jugadores, uno por línea',
-    noName: 'Ningún nombre todavía.',
-    oddNumber: '— número impar: alguien descansará.',
-    redoPairs: 'Rehacer los emparejamientos',
-    makePairs: 'Hacer los emparejamientos',
-    tables: 'Los tableros',
-    reshuffle: 'Barajar de nuevo',
-  },
-
   arena: {
     soloTitle: 'Torneo contra el ordenador',
     howMany: 'Cuántos rivales',
@@ -3279,16 +3173,6 @@ export const es: Traduction = {
   tools: {
     clockBlurb:
       'Dos relojes, un incremento, cada cual toca su lado tras jugar. Conectado a un tablero electrónico, anota la partida.',
-    eloBlurb:
-      'Tu Elo, tu factor K, tus partidas: lo que el torneo te da o te cuesta, y tu rendimiento. Con la fórmula de la FIDE.',
-    drawTitle: 'Sorteo',
-    drawBlurb:
-      'Quién lleva blancas, quién juega contra quién y en qué orden. Un sorteo a la vista de todos.',
-    arbiterTitle: 'Guía de arbitraje',
-    arbiterBlurb:
-      'Pieza tocada, jugada ilegal, bandera, tablas reclamadas: lo que dicen las Leyes de la FIDE, en una página.',
-    intro:
-      'Lo que sirve alrededor del tablero: para acompañar una partida con piezas de verdad, frente a alguien.',
   },
 
   community: {
@@ -3892,82 +3776,6 @@ export const es: Traduction = {
     quiet: {
       attire: 'jugar jugadas tranquilas',
       repousse: 'no quedarse nunca tranquilo',
-    },
-  },
-
-  arbitrage: {
-    title: 'Guía de arbitraje',
-    intro:
-      'Las situaciones que se dan en los torneos y lo que dicen de ellas las Leyes del Ajedrez de la FIDE, edición 2023. El reglamento del torneo puede precisar algunos puntos: prevalece. En caso de duda, para los relojes y llama al árbitro.',
-    sections: 'Secciones',
-    disclaimer:
-      'Un resumen, no el texto oficial: valen las Leyes del Ajedrez de la FIDE en su versión vigente, y cada competición puede añadir sus propias normas.',
-    paceSlow: 'Lenta',
-    paceRapid: 'Rápida',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Pieza tocada',
-      p1: 'Una pieza tocada a propósito debe moverse si es propia y capturarse si es del rival, siempre que una jugada legal lo permita.',
-      p2: 'Para centrar una pieza se dice «compongo» antes de tocarla, y solo cuando es tu turno.',
-      p3: 'La jugada está hecha al soltar la pieza en su casilla y completada al pulsar el reloj. Entre ambas cosas no hay vuelta atrás.',
-      p4: 'Para enrocar se toca primero el rey, o el rey y la torre a la vez. Si tocas primero la torre, ya no puedes enrocar con ella en esa jugada: hay que moverla.',
-      p5: 'La jugada se hace con una sola mano, y esa misma mano pulsa el reloj.',
-    },
-    'coup-illegal': {
-      titre: 'Jugada ilegal',
-      p1: 'Rey en jaque, pieza fuera de su línea, enroque no permitido, promoción olvidada: se vuelve a la posición anterior y se aplica la regla de pieza tocada.',
-      p2: 'Primera jugada ilegal completada: dos minutos más para el rival. Segunda del mismo jugador: partida perdida, o tablas si el rival no puede dar mate.',
-      p3: 'En cuanto se advierte, aunque sea varias jugadas después, se vuelve a la posición anterior a ella.',
-      p4: 'Solo si el rival aún no ha hecho su siguiente jugada. Después, la jugada ilegal vale y la partida sigue.',
-      p5: 'El rey nunca se captura: capturarlo es una jugada ilegal, no una victoria.',
-      p6: 'Jugar con las dos manos o pulsar el reloj sin haber movido se sanciona como jugada ilegal.',
-    },
-    pendule: {
-      titre: 'Reloj y bandera',
-      p1: 'Bandera caída, partida perdida, salvo que el rival no pueda dar mate con ninguna serie de jugadas legales: tablas.',
-      p2: 'El árbitro constata la caída de la bandera y la anuncia.',
-      p3: 'Sin un árbitro en cada tablero, le toca al jugador reclamar la caída; el árbitro no la señala.',
-      p4: 'Las dos banderas caídas sin saber cuál cayó antes: tablas en el último periodo, y siempre en rápidas o blitz.',
-      p5: 'No se pulsa el reloj antes de mover, no se deja el dedo encima, no se levanta ni se golpea.',
-      p6: 'Para llamar al árbitro se paran los dos relojes. Ningún otro motivo permite pararlos.',
-    },
-    nulle: {
-      titre: 'Las tablas: ofrecer, reclamar, constatar',
-      p1: 'Se ofrecen tablas después de mover y antes de pulsar el reloj. El rival acepta diciéndolo y rechaza moviendo. Insistir una y otra vez molesta, y se sanciona.',
-      p2: 'Triple repetición: la misma posición, con el mismo turno y los mismos derechos de enroque y de captura al paso, tres veces, no necesariamente seguidas.',
-      p3: 'Cincuenta jugadas: cincuenta por cada bando sin capturas ni movimientos de peón.',
-      p4: 'Para reclamarlas, quien tiene el turno anota la jugada que produce la posición, no la hace, para los relojes y llama al árbitro. Correcta: tablas. Incorrecta: dos minutos más para el rival, y hay que hacer la jugada anotada.',
-      p5: 'Sin reclamación, el árbitro declara tablas a la quinta repetición o a las setenta y cinco jugadas sin captura ni movimiento de peón.',
-      p6: 'Posición muerta: ya nadie puede dar mate (rey solo, rey y alfil, rey y caballo). La partida es tablas en el acto, aunque después caiga una bandera.',
-      p7: 'Aquí, en línea: la triple repetición y las cincuenta jugadas se aplican solas, sin reclamar, en cuanto se alcanzan. La bandera caída sigue la salvedad del artículo 6.9: tablas si el rival ya no podía dar mate.',
-    },
-    'coups-speciaux': {
-      titre: 'Enroque, promoción, captura al paso',
-      p1: 'No hay enroque si el rey o la torre ya se han movido, si el rey está en jaque, o si pasa por una casilla atacada o termina en ella. La torre, en cambio, sí puede estar atacada o pasar por una casilla atacada.',
-      p2: 'La promoción es obligatoria y la pieza se elige, no tiene que ser una dama. La elección queda hecha cuando la nueva pieza toca la casilla.',
-      p3: 'Una torre al revés es una torre. Si falta la pieza que quieres, paras los relojes y se la pides al árbitro.',
-      p4: 'La captura al paso solo es posible en la jugada inmediatamente posterior al avance doble del peón.',
-    },
-    notation: {
-      titre: 'Anotar la partida',
-      p1: 'Se anota jugada a jugada, de forma legible y en notación algebraica, lo tuyo y lo del rival. Está prohibido anotar tu jugada antes de hacerla, salvo para reclamar tablas.',
-      p2: 'Con menos de cinco minutos y sin un incremento de al menos treinta segundos puedes dejar de anotar. La planilla se completa pasado el control.',
-      p3: 'No es obligatorio anotar.',
-      p4: 'La planilla pertenece a la organización. Al final, ambos jugadores escriben el resultado y la firman.',
-    },
-    telephone: {
-      titre: 'Teléfonos, salidas, conducta',
-      p1: 'Teléfonos y cualquier aparato que comunique: prohibidos en la zona de juego. El reglamento puede admitir uno apagado, guardado en una bolsa y fuera de alcance.',
-      p2: 'Un teléfono que suena o que se manipula: partida perdida, salvo sanción menor prevista en el reglamento. Gana el rival, o tablas si no puede dar mate.',
-      p3: 'Quien tiene el turno no sale de la zona de juego. Nadie sale de ella sin permiso del árbitro.',
-      p4: 'Ni apuntes, ni análisis en la sala, ni consejos de terceros, ni nada que moleste al rival. Desobedecer al árbitro ya es una falta.',
-    },
-    resultat: {
-      titre: 'Retraso, abandono, resultado',
-      p1: 'Retraso: la tolerancia es la del reglamento del torneo; cero por defecto en la FIDE, a menudo treinta minutos o una hora en los reglamentos franceses. Pasada, se pierde la partida, salvo decisión contraria del árbitro.',
-      p2: 'El mate termina la partida en el instante en que se hace, si la jugada es legal: una bandera que cae después no cambia nada.',
-      p3: 'Se abandona diciéndolo. Tumbar el rey o tender la mano no es un resultado: se anuncia y luego se escribe.',
-      p4: 'Las sanciones del árbitro, de la más leve a la más grave: advertencia, tiempo añadido al rival, tiempo restado, partida perdida, expulsión del torneo.',
     },
   },
 
@@ -7328,7 +7136,6 @@ export const es: Traduction = {
     friends: 'Amigos',
     analysis: 'Analizar una partida',
     sharedAnalysis: 'Una partida analizada',
-    listen: 'Escuchar el programa',
     learn: 'Aprender',
     levelTest: 'Prueba de nivel',
     tier: 'Tu nivel',
@@ -7345,7 +7152,6 @@ export const es: Traduction = {
     studies: 'Estudios',
     endgames: 'Finales',
     glossary: 'Glosario',
-    opponents: 'Los rivales artificiales',
     playFriend: 'Jugar contra alguien',
     playLichess: 'Contra alguien de Lichess',
     play: 'Jugar',
@@ -7357,10 +7163,6 @@ export const es: Traduction = {
     watch: 'Ver una partida',
     watchSomeone: 'Partida de {pseudo}',
     forgotten: 'Contraseña olvidada',
-    elo: 'Calculadora Elo',
-    arbitration: 'Guía de arbitraje',
-    tools: 'Herramientas',
-    draw: 'Sorteo',
     stakes: 'Lo que está en juego en las aperturas',
     openings: 'Aperturas',
     more: 'Más',

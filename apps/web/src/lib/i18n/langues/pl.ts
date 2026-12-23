@@ -166,20 +166,6 @@ export const pl: Traduction = {
 
   opponent: {
     levelBadge: '≈ {elo} · nr {niveau}',
-    notFound: 'Nie znaleziono rywala',
-    metaTitle: '{nom} — sztuczny rywal',
-    all: 'Wszyscy rywale',
-    galleryIntro:
-      'Siedem charakterów na {total} poziomach. Każdy ocenia ruchy po swojemu, a jego strona pokazuje liczby i sposób na wygraną.',
-    whereYouMeet: 'Gdzie go spotkasz',
-    atLevel: 'Na poziomie {numeros} z {total}, czyli {min} Elo.',
-    atLevels: 'Na poziomach {numeros} z {total}, czyli od {min} do {max} Elo.',
-    playAgainst: 'Zagraj: {nom}',
-    character: 'Charakter',
-    characterHint:
-      'Ile jego ocena dodaje ruchowi lub odejmuje, w setnych częściach piona. To ta liczba każe mu tak grać.',
-    noBias: 'Żadnych skłonności na żadnej osi. Jest w tym jedyny i dlatego tak nieprzyjemny.',
-    howToBeat: 'Jak z nim wygrać',
   },
 
   credits: {
@@ -229,7 +215,6 @@ export const pl: Traduction = {
     localDetail: 'Jeśli chcesz, szachownica obraca się po każdym ruchu',
     arenaDetail: 'Przychodzisz i wychodzisz, kiedy chcesz',
     watchDetail: 'Trwające partie, ruch po ruchu',
-    opponentsTitle: 'Twoi sztuczni przeciwnicy',
     opponentsHint: 'Każdy naprawdę gra inaczej: wybierając ruch, skłania się ku temu, co lubi.',
     allPortraits: 'Wszystkie portrety',
     white: 'białymi',
@@ -1560,64 +1545,6 @@ export const pl: Traduction = {
     practiseHint:
       'Przeczytana zasada niczego nie zmienia; zasada zastosowana dwadzieścia razy z rzędu zmienia wszystko. Właśnie po to sesje szkoleniowe zapowiadają temat przed startem.',
     readAloud: 'Każdej zasady można posłuchać: głośnik po prawej.',
-  },
-
-  elo: {
-    title: 'Kalkulator Elo',
-    intro:
-      'Twój ranking, współczynnik i partie: co turniej ci daje lub zabiera, partia po partii, oraz twój performance. Wzór jest ten sam co w FIDE.',
-    yourRating: 'Twój ranking',
-    ratingRange: 'Od 1000 do 3500.',
-    coefficient: 'Współczynnik K',
-    k40: 'mniej niż 30 partii rankingowych albo poniżej 18 lat i 2300',
-    k20: 'przypadek ogólny, poniżej 2400',
-    k10: 'po osiągnięciu 2400, nawet po spadku',
-    win: 'Wygrana',
-    drawResult: 'Remis',
-    loss: 'Przegrana',
-    gamesHint: 'ranking rywala, potem wynik',
-    yourGames: 'Twoje partie',
-    opponentRating: 'Ranking rywala {n}',
-    gameResult: 'Wynik partii {n}',
-    removeGame: 'Usuń partię {n}',
-    addGame: 'Dodaj partię',
-    summary: 'Bilans',
-    change: 'Zmiana',
-    newRating: 'nowy ranking',
-    score: 'Punkty',
-    expected: 'oczekiwane',
-    performance: 'Performance',
-    opponentsAt: 'rywale:',
-    onAverage: 'średnio',
-    formulaNote:
-      'Oczekiwane punkty według wzoru logistycznego, różnica ograniczona do 400 punktów jak w FIDE; performance z jej tabeli przeliczeń, najwyżej ±800. Federacja francuska liczy swój ranking krajowy tak samo.',
-  },
-
-  listen: {
-    stepHeader: 'krok {n} / {total}',
-    playing: 'odtwarzanie',
-    paused: 'pauza',
-    stepOf: 'krok {n} / {total}',
-    title: 'Słuchaj programu',
-    intro:
-      'Program czytany na głos, bez dotykania czegokolwiek: trener mówi, szachownica podąża, następny krok przychodzi, gdy zdanie się skończy. Do powtórek przy innych zajęciach.',
-    revisionBefore:
-      'Kroki, w których zwykle trzeba wykonać ruch, są rozgrywane za ciebie: słuchasz rozwiązania, zamiast go szukać. To więc',
-    revisionStrong: 'powtórka',
-    revisionMiddle: ', a nie nauka. Najpierw przejdź',
-    revisionLink: 'lekcje prowadzone',
-    revisionAfter: 'i dopiero potem ich słuchaj.',
-    wholeCurriculum: 'Cały program',
-    wouldAskYou:
-      'W lekcji w tym miejscu trzeba by odpowiedzieć: {consigne}. Ruch jest wykonywany za ciebie.',
-    previousStep: 'Poprzedni krok',
-    nextStep: 'Następny krok',
-    pause: 'Pauza',
-    listen: 'Słuchaj',
-    previousLesson: 'Poprzednia lekcja',
-    nextLesson: 'Następna lekcja',
-    doItForReal:
-      'Interesuje cię ta lekcja? Zrób ją naprawdę: {lecon}. Pamięta się to, co się zagrało, a nie to, co się usłyszało.',
   },
 
   puzzles: {
@@ -3044,39 +2971,6 @@ export const pl: Traduction = {
     carryOn: 'Kontynuuj',
   },
 
-  draw: {
-    namesPlaceholder: 'Zofia\nJakub\nHanna\nMichał',
-    title: 'Losowanie',
-    intro:
-      'Kolory w partii, pary rundy, kolejność. Losowanie, które wszyscy widzą i nikt nie podważa.',
-    what: 'Co losować',
-    colours: 'Kolory',
-    pairs: 'Pary',
-    firstPlayer: 'Pierwszy gracz',
-    secondPlayer: 'Drugi gracz',
-    player1: 'Gracz 1',
-    player2: 'Gracz 2',
-    drawAgain: 'Losuj ponownie',
-    white: 'Białe',
-    black: 'Czarne',
-    hasColour: 'kolor: {couleur}',
-    playersCount: 'gracze: {n}',
-    onePlayer: 'gracze: {n}',
-    table: 'Szachownica {n}',
-    sitsOut: 'pauzuje w tej rundzie.',
-    drawOrder: 'Losuj kolejność',
-    order: 'Kolejność',
-    drawColours: 'Losuj kolory',
-    result: 'Wynik losowania',
-    playersOnePerLine: 'Gracze, po jednym w wierszu',
-    noName: 'Nie ma jeszcze imion.',
-    oddNumber: '— liczba nieparzysta: ktoś pauzuje.',
-    redoPairs: 'Ułóż pary ponownie',
-    makePairs: 'Ułóż pary',
-    tables: 'Szachownice',
-    reshuffle: 'Potasuj ponownie',
-  },
-
   arena: {
     soloTitle: 'Turniej z komputerem',
     howMany: 'Ilu przeciwników',
@@ -3238,14 +3132,6 @@ export const pl: Traduction = {
   tools: {
     clockBlurb:
       'Dwa zegary, przyrost, każdy dotyka swojej strony po ruchu. Połączony z elektroniczną szachownicą zapisuje partię.',
-    eloBlurb:
-      'Twój ranking, współczynnik K, partie: ile turniej ci daje lub zabiera, i twój wynik rankingowy. Według wzoru FIDE.',
-    drawTitle: 'Losowanie',
-    drawBlurb: 'Kto ma białe, kto z kim gra, w jakiej kolejności. Losowanie na oczach wszystkich.',
-    arbiterTitle: 'Ściąga sędziowska',
-    arbiterBlurb:
-      'Dotknięta figura, nieprawidłowy ruch, chorągiewka, reklamowany remis: co mówią przepisy FIDE, na jednej stronie.',
-    intro: 'To, co przydaje się wokół szachownicy: do partii prawdziwymi figurami, twarzą w twarz.',
   },
 
   community: {
@@ -3847,82 +3733,6 @@ export const pl: Traduction = {
     quiet: {
       attire: 'grać spokojne ruchy',
       repousse: 'nigdy nie grać spokojnie',
-    },
-  },
-
-  arbitrage: {
-    title: 'Ściąga sędziowska',
-    intro:
-      'Sytuacje z turniejów i to, co mówią o nich Przepisy gry FIDE, wydanie 2023. Regulamin turnieju może doprecyzować niektóre punkty i ma pierwszeństwo. W razie wątpliwości zatrzymaj zegar i wezwij sędziego.',
-    sections: 'Działy',
-    disclaimer:
-      'To streszczenie, nie tekst oficjalny: obowiązują aktualne Przepisy gry FIDE, a każde zawody mogą dodać własne postanowienia.',
-    paceSlow: 'Klasyczne',
-    paceRapid: 'Szybkie',
-    paceBlitz: 'Blitz',
-    'touche-joue': {
-      titre: 'Dotknięta — idzie',
-      p1: 'Celowo dotkniętą własną figurą trzeba zagrać, a figurę rywala zbić, o ile pozwala na to przepisowe posunięcie.',
-      p2: 'Aby poprawić figurę, mówi się „poprawiam” przed dotknięciem i tylko we własnej kolejce.',
-      p3: 'Ruch jest wykonany, gdy figura zostanie puszczona na polu, a ukończony po naciśnięciu zegara. Między jednym a drugim nie ma odwrotu.',
-      p4: 'Przy roszadzie najpierw dotyka się króla albo króla i wieży naraz. Najpierw wieża: nie wolno już nią w tym ruchu roszować, trzeba nią zagrać.',
-      p5: 'Ruch wykonuje się jedną ręką i tą samą ręką naciska zegar.',
-    },
-    'coup-illegal': {
-      titre: 'Ruch nieprzepisowy',
-      p1: 'Król zostawiony pod szachem, figura poza swoją linią, niedozwolona roszada, zapomniana promocja: wraca się do pozycji sprzed ruchu, a dla dotkniętej figury działa zasada „dotknięta — idzie”.',
-      p2: 'Pierwszy ukończony ruch nieprzepisowy: dwie minuty dla rywala. Drugi tego samego gracza: przegrana, albo remis, jeśli rywal nie może dać mata.',
-      p3: 'Gdy tylko to zauważono, nawet kilka ruchów później: wraca się do pozycji sprzed niego.',
-      p4: 'Tylko póki rywal nie wykonał następnego ruchu. Potem ruch nieprzepisowy zostaje i gra toczy się dalej.',
-      p5: 'Króla nigdy się nie bije: zbicie króla to ruch nieprzepisowy, nie wygrana.',
-      p6: 'Gra dwiema rękami albo naciśnięcie zegara bez ruchu jest karane jak ruch nieprzepisowy.',
-    },
-    pendule: {
-      titre: 'Zegar i chorągiewka',
-      p1: 'Chorągiewka opadła, partia przegrana, chyba że rywal nie może dać mata żadną serią przepisowych ruchów: remis.',
-      p2: 'Sędzia stwierdza opadnięcie chorągiewki i je ogłasza.',
-      p3: 'Bez sędziego przy każdej szachownicy opadnięcie zgłasza gracz; sędzia na nie nie wskazuje.',
-      p4: 'Opadły obie i nie wiadomo, która pierwsza: remis w ostatnim okresie, a w szybkich i blitzu zawsze.',
-      p5: 'Zegara nie naciska się przed ruchem, nie trzyma się na nim palca, nie podnosi się go i nie uderza.',
-      p6: 'Aby wezwać sędziego, zatrzymuje się oba zegary. Żaden inny powód na to nie pozwala.',
-    },
-    nulle: {
-      titre: 'Remis: proponować, reklamować, stwierdzać',
-      p1: 'Remis proponuje się po swoim ruchu, a przed naciśnięciem zegara. Rywal przyjmuje słownie, odrzuca ruchem. Ciągłe propozycje przeszkadzają i są karane.',
-      p2: 'Trzykrotne powtórzenie: ta sama pozycja, ta sama strona na posunięciu, te same prawa do roszady i bicia w przelocie, trzy razy, niekoniecznie z rzędu.',
-      p3: 'Pięćdziesiąt ruchów: po pięćdziesiąt z każdej strony bez bicia i bez ruchu pionem.',
-      p4: 'Aby reklamować, gracz na posunięciu zapisuje ruch dający pozycję, nie wykonuje go, zatrzymuje zegar i wzywa sędziego. Słusznie: remis. Niesłusznie: dwie minuty dla rywala, a zapisany ruch trzeba zagrać.',
-      p5: 'Bez reklamacji sędzia ogłasza remis przy piątym powtórzeniu lub po 75 ruchach bez bicia i ruchu pionem.',
-      p6: 'Martwa pozycja: nikt nie może już dać mata (sam król, król i goniec, król i skoczek). Remis od razu, nawet jeśli potem opadnie chorągiewka.',
-      p7: 'Tutaj, online: trzykrotne powtórzenie i pięćdziesiąt ruchów działają same, bez reklamacji. Przy opadłej chorągiewce obowiązuje zastrzeżenie artykułu 6.9: remis, jeśli rywal nie mógł już dać mata.',
-    },
-    'coups-speciaux': {
-      titre: 'Roszada, promocja, bicie w przelocie',
-      p1: 'Nie ma roszady, gdy król lub wieża już się ruszyły, gdy król jest szachowany, przechodzi przez atakowane pole albo na nim staje. Wieża może być atakowana i przejść przez atakowane pole.',
-      p2: 'Promocja jest obowiązkowa, a figura dowolna, niekoniecznie hetman. Wybór zapada, gdy nowa figura dotknie pola.',
-      p3: 'Odwrócona wieża to wieża. Gdy brakuje figury, zatrzymuje się zegar i prosi o nią sędziego.',
-      p4: 'Bicie w przelocie jest możliwe tylko w ruchu tuż po podwójnym kroku piona.',
-    },
-    notation: {
-      titre: 'Zapis partii',
-      p1: 'Zapisuje się ruch po ruchu, czytelnie, w notacji algebraicznej, swoje i rywala. Nie wolno zapisać ruchu przed jego wykonaniem, chyba że reklamuje się remis.',
-      p2: 'Poniżej pięciu minut i bez dodatku co najmniej trzydziestu sekund można przestać zapisywać. Po kontroli czasu zapis się uzupełnia.',
-      p3: 'Zapis nie jest obowiązkowy.',
-      p4: 'Zapis partii należy do organizatora. Na koniec obaj gracze wpisują wynik i podpisują.',
-    },
-    telephone: {
-      titre: 'Telefony, wychodzenie, zachowanie',
-      p1: 'Telefony i wszystko, co służy łączności: zakazane na terenie gry. Regulamin może dopuścić wyłączone urządzenie w torbie, poza zasięgiem.',
-      p2: 'Telefon dzwoni lub jest używany: przegrana, chyba że regulamin przewiduje łagodniejszą karę. Wygrywa rywal, albo remis, jeśli nie może dać mata.',
-      p3: 'Gracz na posunięciu nie opuszcza terenu gry. Nikt nie opuszcza go bez zgody sędziego.',
-      p4: 'Żadnych notatek, analizy na sali, rad osób trzecich ani niczego, co przeszkadza rywalowi. Niepodporządkowanie się sędziemu samo jest wykroczeniem.',
-    },
-    resultat: {
-      titre: 'Spóźnienie, poddanie, wynik',
-      p1: 'Spóźnienie: tolerancję określa regulamin turnieju, w FIDE domyślnie zero, we francuskich regulaminach często trzydzieści minut albo godzina. Potem walkower, chyba że sędzia zdecyduje inaczej.',
-      p2: 'Mat kończy partię w chwili zagrania, jeśli ruch jest przepisowy: chorągiewka opadła później niczego nie zmienia.',
-      p3: 'Poddać się znaczy to powiedzieć. Położenie króla czy podanie ręki to nie wynik: ogłasza się go, a potem zapisuje.',
-      p4: 'Kary sędziego od najlżejszej: ostrzeżenie, dodany czas rywalowi, odjęty czas, przegrana, wykluczenie z turnieju.',
     },
   },
 
@@ -7281,7 +7091,6 @@ export const pl: Traduction = {
     friends: 'Znajomi',
     analysis: 'Przeanalizuj partię',
     sharedAnalysis: 'Przeanalizowana partia',
-    listen: 'Słuchaj programu',
     learn: 'Nauka',
     levelTest: 'Test poziomu',
     tier: 'Twój poziom',
@@ -7298,7 +7107,6 @@ export const pl: Traduction = {
     studies: 'Studia',
     endgames: 'Końcówki',
     glossary: 'Słowniczek',
-    opponents: 'Sztuczni przeciwnicy',
     playFriend: 'Zagraj z kimś',
     playLichess: 'Przeciwko komuś z Lichess',
     play: 'Graj',
@@ -7310,10 +7118,6 @@ export const pl: Traduction = {
     watch: 'Obejrzyj partię',
     watchSomeone: 'Partia: {pseudo}',
     forgotten: 'Zapomniane hasło',
-    elo: 'Kalkulator Elo',
-    arbitration: 'Ściąga sędziowska',
-    tools: 'Narzędzia',
-    draw: 'Losowanie',
     stakes: 'O co chodzi w debiutach',
     openings: 'Debiuty',
     more: 'Więcej',
