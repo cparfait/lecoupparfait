@@ -24,6 +24,7 @@ import { useMemo, useState } from 'react'
 import { Plus, Trash2 } from 'lucide-react'
 import clsx from 'clsx'
 import { useT, type TranslationKey } from '@/lib/i18n/index.tsx'
+import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { Button, Card, Input, TitreDePage } from '@/components/ui/index.tsx'
 import { bilan, scoreAttendu, variation, type Resultat } from '@/lib/outils/elo.ts'
 
@@ -49,7 +50,8 @@ const COEFFICIENTS: Array<{ k: 40 | 20 | 10; pour: TranslationKey }> = [
 function signe(n: number, decimales = 0): string {
   const arrondi = n.toFixed(decimales)
   if (Number(arrondi) === 0) return '0'
-  return (n > 0 ? `+${arrondi}` : `−${arrondi.slice(1)}`).replace('.', ',')
+  // Isolé : en hébreu ou en arabe, « +10,0 » se lisait « 10,0+ ».
+  return deGaucheADroite((n > 0 ? `+${arrondi}` : `−${arrondi.slice(1)}`).replace('.', ','))
 }
 
 /** « 2,5 » plutôt que « 2.5 », et « 3 » plutôt que « 3.0 ». */
@@ -266,8 +268,10 @@ export default function EloPage() {
             <div>
               <p className="text-xs text-muted">{t('elo.score')}</p>
               <p className="font-display text-3xl font-bold tabular-nums">
-                {points(resultat.points)}
-                <span className="text-lg text-faint"> / {parties.length}</span>
+                <bdi dir="ltr">
+                  {points(resultat.points)}
+                  <span className="text-lg text-faint"> / {parties.length}</span>
+                </bdi>
               </p>
               <p className="text-xs text-faint">
                 {t('elo.expected')}{' '}
