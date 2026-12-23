@@ -46,7 +46,6 @@ import { BoiteConfirmation } from '@/components/ui/BoiteConfirmation.tsx'
 import { Celebration, type Gains } from '@/components/carriere/Celebration.tsx'
 import { recommencerCarriere, useCarriere } from '@/lib/carriere/useCarriere.ts'
 import { detailDEtape, libelleDeSuite, titreDEtape } from '@/lib/carriere/textes.ts'
-import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -584,13 +583,10 @@ function CarteCourante({
           ))}
         </ul>
 
-        <div
-          className="mt-3 flex items-center gap-2 rounded-[var(--radius-sm)] px-3 py-2"
-          style={cadreDuPortrait(TEINTES_ADVERSAIRES[personnalite.id])}
-        >
+        <div className="mt-3 flex items-center gap-3">
           {/* Le portrait, comme sur l'écran de partie et la fiche : l'emoji
               n'est plus qu'un secours, quand l'image manque. */}
-          <PortraitAdversaire personality={personnalite} size={64} className="-my-1" />
+          <PortraitAdversaire personality={personnalite} size={48} />
           <span className="min-w-0 flex-1">
             <span className="block truncate text-[14px] font-medium">
               {tCoeur(t, personnalite.name)} · {elo} Elo

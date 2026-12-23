@@ -209,14 +209,12 @@ function Couronnement({ onEncore }: { onEncore: () => void }) {
         <Fermer />
       </div>
       <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col items-center justify-center gap-7 px-5 pb-8 text-center paysage:max-w-[820px] paysage:flex-row paysage:gap-10 paysage:pb-4">
-        <span className="grid aspect-square w-[min(64vw,38dvh)] shrink-0 place-items-center bg-[var(--case-foncee)] paysage:w-[62dvh]">
-          {/* eslint-disable-next-line @next/next/no-img-element -- Un SVG local, déjà à la bonne taille. */}
-          <img
-            src={pieceUrl(jeu, 'w', 'q')}
-            alt=""
-            className="animate-colonne-monter h-[88%] w-[88%]"
-          />
-        </span>
+        {/* eslint-disable-next-line @next/next/no-img-element -- Un SVG local, déjà à la bonne taille. */}
+        <img
+          src={pieceUrl(jeu, 'w', 'q')}
+          alt=""
+          className="animate-colonne-monter size-[min(34vw,8.5rem)] shrink-0"
+        />
         <div className="flex w-full flex-col items-center gap-7 paysage:gap-4">
           <div>
             <h1
