@@ -39,7 +39,6 @@ import {
 } from 'lucide-react'
 import clsx from 'clsx'
 import { motifCopy, SPEED_LABELS, type MotifId, type SpeedCategory } from '@coupparfait/core'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Button, ButtonLink, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import {
@@ -451,8 +450,6 @@ export default function PalierPage() {
           </button>
         )}
       </section>
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

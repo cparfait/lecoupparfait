@@ -18,7 +18,6 @@ import { useEffect, useMemo, useState } from 'react'
 import { Crown, GraduationCap, MessageSquare, Play, Shuffle, Target } from 'lucide-react'
 import clsx from 'clsx'
 import { botLevel } from '@coupparfait/core'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Button, ButtonLink, Card, Chip, TitreDePage, Toggle } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { PALIERS, lireNiveauEstime, niveauBotPour } from '@/lib/apprendre/palier.ts'
@@ -240,8 +239,6 @@ export default function SeancePage() {
           </div>
         </div>
       </Card>
-
-      <AutresDeLaSection section="jouer" />
     </div>
   )
 }

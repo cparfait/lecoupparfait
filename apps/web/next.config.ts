@@ -75,6 +75,19 @@ const nextConfig: NextConfig = {
   // Sortie autonome : l'image Docker n'embarque que le strict nécessaire.
   output: 'standalone',
 
+  /**
+   * Les anciennes pages-sommaires. Leurs contenus sont devenus des volets
+   * (`lib/navigation.ts`) ; les favoris et les liens déjà partagés suivent.
+   */
+  async redirects() {
+    return [
+      { source: '/plus', destination: '/moi', permanent: true },
+      { source: '/entrainer', destination: '/progresser', permanent: true },
+      { source: '/communaute', destination: '/amis', permanent: true },
+      { source: '/outils', destination: '/outils/pendule', permanent: true },
+    ]
+  },
+
   async headers() {
     return [
       {

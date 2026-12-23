@@ -17,7 +17,6 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
 import { ArrowLeft, Check, Lightbulb, Play } from 'lucide-react'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import {
   Button,
   Card,
@@ -121,8 +120,6 @@ function Choix({
           ))}
         </>
       )}
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

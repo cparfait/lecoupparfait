@@ -29,13 +29,6 @@ import { ArrowRight, ChevronRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { MouseEventHandler, ReactNode } from 'react'
 import clsx from 'clsx'
-import { useT } from '@/lib/i18n/index.tsx'
-import { SECTIONS } from '@/lib/navigation.ts'
-
-/** Les entrées du menu par adresse, pour leur phrase courte. */
-const ENTREES = new Map(
-  SECTIONS.flatMap((section) => section.entrees).map((entree) => [entree.href, entree]),
-)
 
 export function CarteDestination({
   href,
@@ -58,9 +51,7 @@ export function CarteDestination({
   titre: ReactNode
   phrase?: ReactNode
   /**
-   * La même en quelques mots, pour le téléphone. Sans elle, on prend celle du
-   * menu quand la destination y figure (`hintKey`) : elle est déjà courte, et
-   * déjà traduite.
+   * La même en quelques mots, pour le téléphone.
    */
   phraseCourte?: ReactNode
   /** Une ligne de plus, en petit, sur la carte ordinaire à partir de `md`. */
@@ -78,9 +69,7 @@ export function CarteDestination({
         color: teinte,
       }
     : { background: 'var(--surface-strong)', color: 'var(--text-muted)' }
-  const t = useT()
-  const entree = ENTREES.get(href)
-  const courte = phraseCourte ?? (entree?.hintKey ? t(entree.hintKey, entree.hintVars) : undefined)
+  const courte = phraseCourte
   const halo = teinte ? ({ '--teinte-porte': teinte } as React.CSSProperties) : undefined
 
   return (

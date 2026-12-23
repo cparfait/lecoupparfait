@@ -13,18 +13,18 @@
  */
 
 import { useEffect, useState } from 'react'
-import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { ChevronRight, Minus, Plus } from 'lucide-react'
+import { Minus, Plus } from 'lucide-react'
 import clsx from 'clsx'
 import { BOT_LEVELS, BOT_PERSONALITIES, botLevel, suggestedLevel } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
+import { ListeDEcrans } from '@/components/layout/ListeDEcrans.tsx'
 import { Button, ButtonLink } from '@/components/ui/index.tsx'
 import { useNiveauRetenu } from '@/lib/apprendre/useNiveauRetenu.ts'
 import { chargerPartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
-import { SECTIONS } from '@/lib/navigation.ts'
+import { ecransDe } from '@/lib/navigation.ts'
 import type { Progression } from './ordinateur/progression.ts'
 
 /** Les cadences proposées ici ; les seize autres sont dans les réglages. */
@@ -34,10 +34,8 @@ const PENDULES = [
   { id: '180+2', minutes: 3 },
 ] as const
 
-/** Tout ce qui se joue, sauf les deux portes déjà en grand au-dessus. */
-const AUTRES = (SECTIONS.find((s) => s.id === 'jouer')?.entrees ?? []).filter(
-  (entree) => entree.href !== '/jouer/ordinateur' && entree.href !== '/jouer/ami',
-)
+/** Les autres écrans de l'onglet : les deux premiers sont déjà en grand. */
+const AUTRES = ecransDe('/jouer').filter(({ id }) => id !== 'ordinateur' && id !== 'quelquun')
 
 export default function JouerPage() {
   const t = useT()
@@ -189,35 +187,9 @@ export default function JouerPage() {
         </div>
       </div>
 
-      <section className="mx-auto mt-10 max-w-[460px] lg:mt-16 lg:max-w-none">
-        <h2 className="mb-2 text-[17px] font-bold">{t('jouerNu.autres')}</h2>
-        <ul className="border-t border-line lg:grid lg:grid-cols-2 lg:gap-x-16 lg:border-0">
-          {AUTRES.map(({ href, icon: Icone, labelKey }) => (
-            <li key={href} className="border-b border-line">
-              <Link
-                href={href}
-                className="flex min-h-14 items-center gap-3.5 text-[16px] font-semibold transition-colors hover:bg-surface-hover"
-              >
-                <Icone size={19} className="shrink-0 text-muted" aria-hidden />
-                <span className="min-w-0 flex-1 truncate">{t(labelKey)}</span>
-                <ChevronRight
-                  size={18}
-                  className="shrink-0 text-faint rtl:-scale-x-100"
-                  aria-hidden
-                />
-              </Link>
-            </li>
-          ))}
-          <li className="border-b border-line">
-            <Link
-              href="/jouer/adversaires"
-              className="flex min-h-14 items-center text-[16px] font-semibold text-[var(--accent-text)] hover:underline"
-            >
-              {t('play.allPortraits')}
-            </Link>
-          </li>
-        </ul>
-      </section>
+      <div className="mx-auto mt-8 max-w-[460px] lg:mt-16 lg:max-w-none">
+        <ListeDEcrans ecrans={AUTRES} />
+      </div>
     </div>
   )
 }

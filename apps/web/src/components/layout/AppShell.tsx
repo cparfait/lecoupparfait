@@ -29,7 +29,7 @@ import type { ReactNode } from 'react'
 import { useT } from '@/lib/i18n/index.tsx'
 import { brancherToucher } from '@/lib/notificationsAppli.ts'
 import { brancherRetourGoogle } from '@/lib/auth/googleAppli.ts'
-import { estActif, ONGLETS, PAGES_APPLICATION } from '@/lib/navigation.ts'
+import { ongletDe, ONGLETS, PAGES_APPLICATION } from '@/lib/navigation.ts'
 
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname()
@@ -46,7 +46,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   // Seulement celles où l'on joue : le choix d'une cadence et la liste des
   // parties à regarder sont des écrans de navigation, qui la perdaient aussi.
   const immersive =
-    /^\/(colonne|debuter|jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/[^/]+)/.test(
+    /^\/(colonne|debuter|jouer\/(ordinateur|local|partie)|puzzles\/(rush|duel\/)|apprendre\/(?!principes|ecoute|palier)[^/]+)/.test(
       pathname,
     )
 
@@ -131,7 +131,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <div className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-[var(--flottant)] safe-bottom lg:hidden paysage:hidden">
           <Onglets
             pathname={pathname}
-            className="mx-auto grid max-w-md grid-cols-3 gap-1.5 px-3 pb-2 pt-2"
+            className="mx-auto flex max-w-md justify-between gap-1 px-2 pb-2 pt-2 sm:px-3"
           />
         </div>
       )}
@@ -150,17 +150,18 @@ export function AppShell({ children }: { children: ReactNode }) {
 }
 
 /**
- * Les trois onglets, en toutes lettres.
+ * Les quatre onglets, en toutes lettres.
  *
- * Sans icône : trois mots courts se lisent plus vite que trois pictogrammes
+ * Sans icône : quatre mots courts se lisent plus vite que quatre pictogrammes
  * qu'il faut apprendre. L'onglet ouvert est plein, les autres sont nus.
  */
 function Onglets({ pathname, className }: { pathname: string; className: string }) {
   const t = useT()
+  const ouvert = ongletDe(pathname)
   return (
     <nav aria-label={t('bits.mainNav')} className={className}>
       {ONGLETS.map((onglet) => {
-        const actif = estActif(onglet, pathname)
+        const actif = onglet.href === ouvert
         return (
           <Link
             key={onglet.href}
@@ -171,7 +172,7 @@ function Onglets({ pathname, className }: { pathname: string; className: string 
             prefetch
             aria-current={actif ? 'page' : undefined}
             className={clsx(
-              'touche flex min-h-11 min-w-0 items-center justify-center rounded-[var(--radius-sm)] px-2 text-[15px] font-semibold transition-colors sm:px-4 max-lg:hors-paysage:min-h-12',
+              'touche flex min-h-11 min-w-0 items-center justify-center rounded-[var(--radius-sm)] px-2.5 text-[15px] font-semibold transition-colors sm:px-4 max-lg:hors-paysage:min-h-12',
               actif
                 ? 'bg-ink text-[var(--bg)]'
                 : 'text-muted hover:bg-surface-hover hover:text-ink',

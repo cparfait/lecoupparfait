@@ -16,6 +16,7 @@
  *    en tient compte, mais l'apprentissage prime sur le score.
  */
 
+import { Volets } from '@/components/layout/Volets.tsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import {
@@ -28,10 +29,8 @@ import {
   Swords,
   RotateCcw,
   Target,
-  Timer,
   X,
 } from 'lucide-react'
-import Link from 'next/link'
 import clsx from 'clsx'
 import { Chess } from 'chess.js'
 import type { Color, PieceSymbol, Square } from 'chess.js'
@@ -44,7 +43,6 @@ import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { useSan } from '@/lib/notation.ts'
 import { VoiceQuickToggle } from '@/components/layout/VoiceQuickToggle.tsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Defilement } from '@/components/ui/Defilement.tsx'
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { useMission } from '@/lib/daily/useMission.ts'
@@ -770,6 +768,7 @@ export default function PuzzlesPage() {
   return (
     <div className="etude mx-auto w-full max-w-[1100px] px-3 py-4 [--reserve-portrait:23rem] sm:px-5 lg:py-8">
       <div className="etude-tete">
+        <Volets actif={modeDefi ? '/puzzles?defi=1' : '/puzzles'} className="mb-4 paysage:hidden" />
         {/* ── Filtres et score ───────────────────────────────────────── */}
         <div className="mb-4 flex flex-wrap items-center gap-2">
           {/* Le titre dit où l'on est.
@@ -790,18 +789,7 @@ export default function PuzzlesPage() {
               {defiDejaFait ? <Check size={11} aria-hidden /> : <Swords size={11} aria-hidden />}
               {t(defiDejaFait ? 'puzzles.dailyAlreadyDone' : 'puzzles.dailyOnlyOne')}
             </Chip>
-          ) : (
-            /* L'autre façon de travailler les mêmes puzzles : vite, et à la
-             chaîne. Elle entraîne la reconnaissance là où celle-ci entraîne la
-             recherche. */
-            <Link
-              href="/puzzles/rush"
-              className="flex h-7 items-center gap-1.5 rounded-full bg-accent/15 px-2.5 text-[12px] font-semibold text-accent transition-colors hover:bg-accent/25"
-            >
-              <Timer size={12} aria-hidden />
-              {t('puzzles.timedRun')}
-            </Link>
-          )}
+          ) : null}
           {playerRating !== null && (
             <Chip tone="accent">
               <Target size={11} aria-hidden />
@@ -1271,15 +1259,6 @@ export default function PuzzlesPage() {
               {t('puzzles.accountHint')}
             </p>
           )}
-
-          {/* En paysage, la colonne défile déjà et l'écran est plein : on ne
-              lui ajoute pas une liste de liens. */}
-          <AutresDeLaSection
-            section="progresser"
-            parmi={['/puzzles']}
-            colonne
-            className="paysage:hidden"
-          />
         </div>
       </div>
 

@@ -66,7 +66,6 @@ import {
   type AnalysisProgress,
 } from '@/lib/analysis/runner.ts'
 import { useOpeningBook } from '@/lib/game/useOpeningBook.ts'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import { deGaucheADroite } from '@/lib/i18n/sens.ts'
 import { messageMoteur } from '@/lib/engine/client.ts'
@@ -765,8 +764,6 @@ function ImportScreen({
       <p className="mt-4 text-center text-xs text-faint max-md:hidden">
         {t('analysis.engineNote')}
       </p>
-
-      <AutresDeLaSection section="analyser" />
     </div>
   )
 }

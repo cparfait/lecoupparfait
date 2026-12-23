@@ -40,7 +40,6 @@ import { Headphones, Pause, Play, SkipBack, SkipForward, Volume2, VolumeX } from
 import clsx from 'clsx'
 import { avecElements, useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { ChessBoard } from '@/components/board/ChessBoard.tsx'
 import { Button, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
@@ -430,8 +429,6 @@ export default function EcoutePage() {
           </div>
         </div>
       )}
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

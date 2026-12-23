@@ -25,7 +25,6 @@
 import { useState } from 'react'
 import { BookOpen, ListChecks, Play, Volume2 } from 'lucide-react'
 import clsx from 'clsx'
-import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { ButtonLink, Card, Chip, SegmentedControl, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
 import { BoutonEcouter } from '@/components/ui/BoutonEcouter.tsx'
@@ -256,8 +255,6 @@ export default function PrincipesPage() {
         <Volume2 size={12} aria-hidden />
         {t('principles.readAloud')}
       </p>
-
-      <AutresDeLaSection section="progresser" />
     </div>
   )
 }

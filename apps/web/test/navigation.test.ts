@@ -1,52 +1,55 @@
 /**
- * Les groupes des rubriques de `lib/navigation.ts`.
+ * La carte de l'application, `lib/navigation.ts`.
  *
- * Le menu et la page d'une rubrique groupée n'affichent que les entrées
- * rangées dans un groupe connu : une entrée ajoutée sans groupe, ou avec un
- * groupe mal orthographié, disparaîtrait sans bruit de partout sauf du bas des
- * pages. On vérifie aussi que les entrées d'un groupe se suivent, pour que
- * l'ordre de `entrees` reste l'ordre de lecture.
+ * Chaque page doit se trouver à un endroit, et un seul. Une entrée en double
+ * ramène le « il y en a partout » d'où l'on vient ; une page oubliée n'est plus
+ * atteignable, et personne ne s'en aperçoit.
  */
 
 import { strict as assert } from 'node:assert'
+import { existsSync } from 'node:fs'
 import { test } from 'node:test'
-import { entreesParGroupe, estActif, ONGLETS, SECTIONS } from '../src/lib/navigation.ts'
+import { ecranDuVolet, ecransDe, ECRANS, ongletDe, ONGLETS } from '../src/lib/navigation.ts'
 
-const GROUPEES = SECTIONS.filter((section) => section.groupes?.length)
+const chemin = (href: string) => href.split(/[?#]/)[0] ?? href
+const ADRESSES = ECRANS.flatMap((ecran) =>
+  (ecran.volets ?? [ecran]).map((entree) => ({ ecran, href: entree.href })),
+)
 
-test('au moins une rubrique est groupée', () => {
-  assert.ok(GROUPEES.length > 0)
+test('aucune adresse ne figure deux fois', () => {
+  const vues = ADRESSES.map(({ href }) => href)
+  assert.deepEqual(
+    vues.filter((href, i) => vues.indexOf(href) !== i),
+    [],
+  )
 })
 
-for (const section of GROUPEES) {
-  test(`${section.id} : chaque entrée appartient à un groupe déclaré`, () => {
-    const ids = new Set(section.groupes?.map((groupe) => groupe.id))
-    for (const entree of section.entrees) {
-      assert.ok(entree.groupe && ids.has(entree.groupe), `${entree.href} sans groupe connu`)
-    }
-    const rangees = entreesParGroupe(section).flatMap((g) => g.entrees)
-    assert.equal(rangees.length, section.entrees.length)
-  })
+test('un onglet ne montre pas plus de six écrans', () => {
+  for (const onglet of ['/progresser', '/jouer', '/moi'] as const) {
+    assert.ok(ecransDe(onglet).length <= 6, `${onglet} : ${ecransDe(onglet).length}`)
+  }
+})
 
-  test(`${section.id} : les entrées d'un groupe se suivent, dans l'ordre des groupes`, () => {
-    const ordre = section.groupes?.map((groupe) => groupe.id) ?? []
-    const vus = section.entrees.map((entree) => ordre.indexOf(entree.groupe ?? ''))
-    assert.deepEqual(
-      vus,
-      [...vus].sort((a, b) => a - b),
-    )
-  })
-
-  test(`${section.id} : un seul groupe mis en avant`, () => {
-    assert.ok((section.groupes?.filter((groupe) => groupe.enAvant).length ?? 0) <= 1)
+for (const { ecran, href } of ADRESSES) {
+  test(`${href} existe, et allume l'onglet de son écran`, () => {
+    assert.ok(existsSync(new URL(`../src/app${chemin(href)}/page.tsx`, import.meta.url)))
+    assert.equal(ongletDe(chemin(href)), ecran.onglet)
+    if (ecran.volets) assert.equal(ecranDuVolet(chemin(href)), ecran)
   })
 }
 
-/* Trois onglets portent toute l'application : une page qui n'en allumerait
-   aucun laisserait le joueur sans savoir où il est, deux le lui diraient mal. */
-for (const entree of SECTIONS.flatMap((section) => section.entrees)) {
-  test(`${entree.href} allume un onglet, et un seul`, () => {
-    const allumes = ONGLETS.filter((onglet) => estActif(onglet, entree.href.split(/[?#]/)[0] ?? ''))
-    assert.equal(allumes.length, 1, allumes.map((o) => o.href).join(', ') || 'aucun')
-  })
-}
+test('le premier volet est la porte de l’écran', () => {
+  for (const ecran of ECRANS) {
+    if (ecran.volets) assert.equal(ecran.volets[0]?.href, ecran.href)
+  }
+})
+
+test('chaque onglet s’allume chez lui, et le préfixe le plus long décide', () => {
+  for (const onglet of ONGLETS) assert.equal(ongletDe(onglet.href), onglet.href)
+  assert.equal(ongletDe('/apprendre/tour'), '/progresser')
+  assert.equal(ongletDe('/apprendre/niveau'), '/moi')
+  assert.equal(ongletDe('/puzzles/duel/abc'), '/progresser')
+  assert.equal(ongletDe('/jouer/partie/abc'), '/jouer')
+  assert.equal(ongletDe('/jouer/regarder/marie'), '/jouer')
+  assert.equal(ecranDuVolet('/puzzles/duel/abc'), null)
+})

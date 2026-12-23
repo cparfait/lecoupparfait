@@ -31,13 +31,12 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
-import { ChevronDown, LogOut, ShieldCheck, User } from 'lucide-react'
+import { ChevronDown, LogOut, ShieldCheck, User, Settings } from 'lucide-react'
 import clsx from 'clsx'
 import { Menu } from '@/components/ui/Menu.tsx'
 import { toast } from '@/components/ui/Toast.tsx'
 import { useT } from '@/lib/i18n/index.tsx'
 import { useEstAdmin, useIdentite } from '@/lib/auth/useIdentite.ts'
-import { PAGES_APPLICATION } from '@/lib/navigation.ts'
 
 const ENTREE =
   'flex w-full items-center gap-2.5 rounded-[var(--radius-sm)] px-2.5 py-2 text-left text-sm font-medium transition-colors hover:bg-surface-hover'
@@ -85,20 +84,10 @@ function EntreesDuSite({ estAdmin, misesAJour = 0 }: { estAdmin: boolean; misesA
           </span>
         </Link>
       )}
-      {PAGES_APPLICATION.map((page) => {
-        const Icone = page.icon
-        return (
-          <Link
-            key={page.href}
-            href={page.href}
-            role="menuitem"
-            className={page.bureau ? `${ENTREE} pointer-coarse:hidden` : ENTREE}
-          >
-            <Icone size={16} className="shrink-0 text-muted" aria-hidden />
-            {t(page.labelKey)}
-          </Link>
-        )
-      })}
+      <Link href="/preferences" role="menuitem" className={ENTREE}>
+        <Settings size={16} className="shrink-0 text-muted" aria-hidden />
+        {t('nav.settings')}
+      </Link>
     </>
   )
 }
