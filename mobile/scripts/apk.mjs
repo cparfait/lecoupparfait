@@ -8,14 +8,17 @@
  * Trois étapes, toujours dans cet ordre : `cap sync` recopie la configuration
  * (une configuration de test laissée dans `android/` partirait sinon dans
  * l'appli publiée), Gradle construit et signe, puis le fichier rejoint sa
- * destination. Les deux distributions sont décrites dans
+ * destination. Pour l'APK, le site annonce alors la version du fichier déposé :
+ * l'annoncer plus tôt ferait proposer en boucle une mise à jour qui n'existe
+ * pas encore. Les deux distributions sont décrites dans
  * `android/app/build.gradle`.
  */
 
-import { copyFileSync, existsSync, mkdirSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
+import { versionApk } from './versionApk.mjs'
 
 const mobile = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const android = join(mobile, 'android')
@@ -35,6 +38,24 @@ function lancer(commande, args, cwd) {
     ? spawnSync(ligne, { cwd, stdio: 'inherit', shell: true })
     : spawnSync(commande, args, { cwd, stdio: 'inherit' })
   if (resultat.status !== 0) process.exit(resultat.status ?? 1)
+}
+
+/** Écrit dans le site la version de l'APK qu'il sert désormais. */
+function annoncer(versionCode, versionName) {
+  const annonce = join(mobile, '..', 'apps', 'web', 'src', 'lib', 'appliAndroid.ts')
+  const avant = readFileSync(annonce, 'utf8')
+  const motif = /versionCode: \d+,(\s+)versionName: '[^']+'/
+  if (!motif.test(avant)) {
+    console.error('✗ APPLI_ANDROID introuvable dans apps/web/src/lib/appliAndroid.ts.')
+    process.exit(1)
+  }
+  writeFileSync(
+    annonce,
+    avant.replace(
+      motif,
+      (_, blanc) => `versionCode: ${versionCode},${blanc}versionName: '${versionName}'`,
+    ),
+  )
 }
 
 for (const [fichier, raison] of [
@@ -60,9 +81,12 @@ if (playStore) {
   lancer(gradlew, ['assembleSiteRelease'], android)
   const cible = join(mobile, '..', 'apps', 'web', 'public', 'telechargements')
   mkdirSync(cible, { recursive: true })
-  copyFileSync(
-    join(sorties, 'apk', 'site', 'release', 'app-site-release.apk'),
-    join(cible, 'le-coup-parfait.apk'),
+  const apk = join(cible, 'le-coup-parfait.apk')
+  copyFileSync(join(sorties, 'apk', 'site', 'release', 'app-site-release.apk'), apk)
+  const { versionCode, versionName } = versionApk(apk)
+  annoncer(versionCode, versionName)
+  console.log(
+    `✓ APK ${versionName} (${versionCode}) déposé dans apps/web/public/telechargements/le-coup-parfait.apk`,
   )
-  console.log('✓ APK déposé dans apps/web/public/telechargements/le-coup-parfait.apk')
+  console.log('  Rien n’est publié : l’essayer sur un téléphone, puis commiter et déployer.')
 }

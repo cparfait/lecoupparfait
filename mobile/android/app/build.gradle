@@ -17,11 +17,11 @@ android {
         applicationId "ovh.cparfait.coupparfait"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        // À augmenter à chaque APK publié, en même temps que `APPLI_ANDROID`
-        // dans apps/web/src/lib/appliAndroid.ts : c'est cette comparaison qui
-        // propose la mise à jour aux appareils déjà équipés.
-        versionCode 5
-        versionName "1.3.1"
+        // À augmenter à chaque version publiée. Le site, lui, n'annonce que
+        // l'APK qu'il sert (`APPLI_ANDROID`) : `npm run apk` met les deux à
+        // jour ensemble, une fois l'APK construit.
+        versionCode 6
+        versionName "1.4.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
