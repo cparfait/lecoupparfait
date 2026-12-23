@@ -616,15 +616,19 @@ export const ro: Traduction = {
 
   myGames: {
     yourUsernameOn: 'numele tău pe {service}',
+    usernameOn: 'Nume pe {service}',
     vsComputer: 'Împotriva calculatorului',
+    local: 'Doi pe același ecran',
     vsSomeone: 'Împotriva cuiva',
     won: 'Câștigată',
     lost: 'Pierdută',
     title: 'Partidele tale',
+    hint: 'Cele jucate aici. Un clic o încarcă, rămâne doar să pornești analiza.',
     collapse: 'Restrânge lista',
     versus: 'contra: {nom}',
     someOpponent: 'un adversar',
     level: '· nivelul {n}',
+    showOthers: 'Arată celelalte {n} partide',
   },
 
   moveReport: {
@@ -727,6 +731,7 @@ export const ro: Traduction = {
     firstMove: 'Prima mutare (Home)',
     previousArrow: 'Mutarea anterioară (săgeată stânga)',
     nextArrow: 'Mutarea următoare (săgeată dreapta)',
+    lastMove: 'Ultima mutare (End)',
   },
 
   gate: {
@@ -800,6 +805,7 @@ export const ro: Traduction = {
   },
 
   confidentialite: {
+    title: 'Politica de confidențialitate',
     notificationsTitle: 'Notificări',
     deleteTitle: 'Șterge-ți contul',
   },
@@ -867,6 +873,26 @@ export const ro: Traduction = {
     accountWorks: 'Contul tău funcționează: mai rămâne doar confirmarea adresei.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} deschideri explicate prin ce urmăresc, nu prin variante: ideea, structura de pioni, planul fiecărei tabere și capcana din primele zece mutări.',
+    afterE4: 'După 1.e4',
+    afterE4Sub: 'Centrul ocupat imediat și cele șase feluri de a răspunde.',
+    afterD4: 'După 1.d4',
+    afterD4Sub: 'Mai lent, mai închis, cu planuri de treizeci de mutări.',
+    noCentrePawn: 'Fără pion în centru',
+    noCentrePawnSub: 'Engleza și Réti: centrul se controlează de departe, cu piesele.',
+    title: 'Miza deschiderilor',
+    intro:
+      'Nicio variantă de memorat. Zece mutări de teorie nu ajută dacă la a unsprezecea nu știi ce vrei, iar adversarul iese din carte aproape mereu la a patra. Rămâne planul: trei fraze pe deschidere, valabil toată partida.',
+    searchPlaceholder: 'Caută o deschidere, un cod ECO, o capcană…',
+    searchAria: 'Caută în fișele de deschideri',
+    noMatch:
+      'Nicio fișă nu corespunde cu „{recherche}”. Exploratorul cunoaște toate cele 3.810 deschideri cu nume.',
+    explorerNote:
+      'Deschiderea ta nu e aici? Exploratorul cunoaște 3.810, le recunoaște prin transpoziție și dă statistici pe niveluri.',
+  },
+
   game: {
     timeLeftOf: 'Timp rămas pentru {nom}',
     writesToYou: '{nom} îți scrie',
@@ -931,6 +957,7 @@ export const ro: Traduction = {
       rewindMate: 'Înapoi înainte de mat',
       rewindMateHint:
         'Înfrângerea contează în continuare. Rejoacă finalul ca să vezi ce se putea face. „Anulează” merge mai departe înapoi.',
+      pgnEvent: 'Partidă Le Coup Parfait',
       seanceTheme: 'Tema sesiunii',
       seanceNever:
         'Tema nu a apărut în această partidă. Se întâmplă: încearcă aceeași sesiune în alta.',
@@ -1343,6 +1370,7 @@ export const ro: Traduction = {
     bestReturn: 'Ce aduce cel mai mult acum',
     tierNamed: 'Treapta',
     eloAndAbove: 'de la {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} pârghii, în ordinea câștigului',
     practise: 'Pune în practică',
     practiseHint:
@@ -1357,6 +1385,7 @@ export const ro: Traduction = {
     inGameSpeed: '({cadence}, partide: {parties})',
     inGameSpeedOne: '({cadence}, partide: {parties})',
     provisionalLeft: '— încă provizoriu: mai trebuie cel puțin {n} partide',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1862,6 +1891,18 @@ export const ro: Traduction = {
     otherQuests: 'Vezi celelalte misiuni: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Ascultă miza: {nom}',
+    forWhite: 'pentru alb',
+    forBlack: 'pentru negru',
+    whitePlan: 'Planul albului',
+    blackPlan: 'Planul negrului',
+    structure: 'Structura',
+    trap: 'Capcana',
+    guidedLesson: 'Lecția ghidată',
+    seeOnBoard: 'Vezi pe tablă',
+  },
+
   errors: {
     somethingWrong: 'Ceva nu a mers bine',
     somethingWrongHint:
@@ -1891,12 +1932,16 @@ export const ro: Traduction = {
     none: 'Nicio arenă',
     noneSignedIn: 'Creează una: începe peste cinci minute, cât să ajungă și ceilalți.',
     noneSignedOut: 'Conectează-te ca să creezi una.',
+    footer:
+      'O arenă are rost doar cu lume: în trei e o sală de așteptare deghizată. Anunță-ți prietenii înainte să deschizi una.',
   },
 
   openings: {
+    englishName: 'Nume englezesc: {nom}',
     movesCount: '{n} mutări',
     movesCountOne: '{n} mutare',
     gamesCount: 'Partide: {n}',
+    moveGames: '{coup}: {n} partide',
     title: 'Deschideri',
     subtitle: '3810 deschideri catalogate, explicate și de jucat.',
     explorer: 'Explorator',
@@ -1913,15 +1958,30 @@ export const ro: Traduction = {
     bothColoursAfter:
       '— e o tablă de studiu, nimeni nu răspunde. Mergi mutare cu mutare și vezi unde duce fiecare ramură.',
     stakesLink: 'Miza deschiderilor de club ({n})',
+    exactlyListed: 'Poziție înregistrată exact.',
+    lastKnown: 'Ultima poziție cunoscută la mutarea {n}. Ai ieșit din teorie.',
+    startHint:
+      'Joacă o primă mutare pe tablă sau alege o deschidere din listă. Fiecare ramură are nume și cod: vei vedea deschiderea precizându-se.',
     unlisted:
       'Această poziție nu este catalogată. Joacă o mutare cunoscută sau alege o deschidere.',
     continuations: 'Continuări teoretice',
     searchOpening: 'Caută o deschidere sau un cod ECO…',
+    searchAria: 'Caută o deschidere',
     searchTitle: 'Caută o deschidere',
+    searchHint:
+      'Scrie un nume (siciliană, franceză, gambitul damei) sau alege mai sus un volum ECO.',
+    datasetNote: 'Date {source}, domeniu public (CC0).',
     bandBeginner: 'Începător',
     bandClub: 'Club',
     bandStrong: 'Puternic',
     whatIsPlayed: 'Ce se joacă aici',
+    coverageBefore: 'Statisticile acoperă primele',
+    coverageStrong: '{n} mutări',
+    coverageAfter: '. Mai departe, fiecare poziție e prea rară ca un procent să însemne ceva.',
+    tooRare:
+      'Sub patruzeci de partide la acest nivel din această poziție: prea puține pentru ceva onest. Ești deja în afara drumurilor bătute.',
+    footer:
+      '{parties} partide · mutarea {coup} din {total} acoperite · al doilea procent e scorul celui la mutare, remiza valorând jumătate de punct.',
     masterGames: 'Partide de maeștri',
   },
 
@@ -2003,6 +2063,7 @@ export const ro: Traduction = {
     ratedSuffix: ' · cotată',
     join: 'Intră',
     deleteGame: 'Șterge această partidă',
+    expired: 'expirat',
     expiresIn: 'expiră în {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2035,6 +2096,9 @@ export const ro: Traduction = {
     title: 'Profil',
     rating: 'Clasament',
     eloAndPeak: 'Elo {elo} · maxim {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} R',
+    lossesShort: '{n} Î',
     provisional: 'provizoriu',
     gamesPlayed: 'partide',
     winRate: 'Victorii',
@@ -2284,6 +2348,7 @@ export const ro: Traduction = {
     neuralUnavailable: 'Vocea naturală nu e disponibilă: vorbește cea a dispozitivului.',
     language: 'Limbă',
     languageHint: 'Limba interfeței. Lecțiile și explicațiile rămân în franceză sau engleză.',
+    languageGroupLabel: 'Limba interfeței',
     languageCoverage:
       'Franceza și engleza sunt complete. În celelalte limbi, ce lipsește apare în engleză.',
     account: 'Cont',
@@ -2367,6 +2432,7 @@ export const ro: Traduction = {
     seeTheMap: 'Vezi harta',
     hello: 'Salut, {pseudo}',
     startCareer: 'Începe-ți cariera',
+    reviewPath: 'Revezi drumul parcurs',
     start: 'Începe',
     analyseAGame: 'Analizează o partidă',
   },
@@ -2403,6 +2469,7 @@ export const ro: Traduction = {
     daysOne: '{n} zi',
     alsoForYou: 'Tot pentru tine',
     reviewLastGame: 'Revezi ultima ta partidă',
+    reviewLastGameAgainst: 'Revezi partida cu {adversaire}',
   },
 
   daily: {
@@ -2617,6 +2684,11 @@ export const ro: Traduction = {
     revisionWatch: 'Privește: mutarea aceasta se face singură.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Anexă',
+    appendixInline: 'anexă',
+  },
+
   lessonExtra: {
     theMoveWas: 'Mutarea era {coup}. Joac-o ca să continui.',
     showMe: 'Arată-mi',
@@ -2691,6 +2763,7 @@ export const ro: Traduction = {
     abandon: 'Abandonează acest turneu',
     playThisGame: 'Joacă această partidă',
     results: 'Rezultate',
+    simulatedTitle: 'Rezultat tras la sorți după diferența de Elo; partida nu s-a jucat.',
     simulated: 'simulată',
   },
 
@@ -2772,6 +2845,8 @@ export const ro: Traduction = {
     registered: 'Înscriere făcută. Arena începe la ora stabilită.',
     takeABreak: 'Ia o pauză',
     paused: 'Pauză. Punctele tale rămân.',
+    scoring:
+      'Două puncte pentru victorie, unul pentru remiză. De la a doua victorie la rând punctele se dublează: așa arena poate fi câștigată până la final.',
   },
 
   watch: {
@@ -2806,13 +2881,32 @@ export const ro: Traduction = {
     readOnly: '. Doar vizionare: nu poți muta în locul altcuiva.',
   },
 
+  entetes: {
+    tournois: 'Împotriva calculatorului, chiar acum, sau într-o arenă cu cine e online.',
+  },
+
   tools: {
+    clockBlurb:
+      'Două ceasuri, un increment, fiecare își atinge partea după mutare. Legat la o tablă electronică, notează partida.',
+    eloBlurb:
+      'Elo-ul tău, factorul K, partidele: ce îți aduce sau te costă turneul și performanța ta. După formula FIDE.',
     drawTitle: 'Tragere la sorți',
+    drawBlurb: 'Cine are albul, cine joacă cu cine, în ce ordine. O tragere la sorți la vedere.',
     arbiterTitle: 'Memento de arbitraj',
+    arbiterBlurb:
+      'Piesă atinsă, mutare ilegală, stegulet, remiză revendicată: ce spun regulile FIDE, pe o singură pagină.',
+    intro:
+      'Ce e util în jurul tablei: pentru o partidă cu piese adevărate, față în față cu cineva.',
   },
 
   community: {
     title: 'Comunitate',
+    leaderboardBlurb:
+      'Cine joacă aici și la ce nivel. Fiecare control al timpului are clasamentul lui, problemele se numără separat.',
+    statsBlurb:
+      'Ce spun partidele despre jocul tău: deschiderea cu cel mai slab scor, controlul care ți se potrivește, ora la care joci prost.',
+    intro:
+      'Ceilalți jucători și ce faci cu ei: te compari, vă regăsiți și vezi ce spun partidele despre jocul tău.',
   },
 
   misc: {
@@ -2823,6 +2917,7 @@ export const ro: Traduction = {
     alsoIn: 'Tot în {rubrique}',
     glossaryNotOurWord: 'Aici nu folosim cuvântul „{mot}”. Ceea ce cauți se numește {termes}.',
     glossaryNoMatch: 'Niciun termen pentru „{mot}”.',
+    loading3d: 'Se încarcă 3D…',
     exitFullscreen: 'Ieși din ecran complet',
     fullscreen: 'Ecran complet',
     dailyQuest: 'Misiunea zilei',
@@ -2861,16 +2956,20 @@ export const ro: Traduction = {
     undetailed: 'fără detalii',
     footer:
       'Le Coup Parfait – software liber sub licența AGPL-3.0. Fără reclame, fără urmărire, fără vânzare de date.',
+    wholeSection: 'toată secțiunea, în mare',
   },
 
   quests: {
     left: 'Ți-au rămas {n} misiuni azi.',
     leftOne: 'Ți-a rămas {n} misiune azi.',
+    doneToast: '+{xp} puncte',
+    doneToastStreak: '+{xp} puncte · serie: {jours}',
     daily: 'Rezolvă provocarea zilei',
     dailyAction: 'Caută mutarea',
     play: 'Joacă o partidă',
     win: 'Câștigă o partidă',
     threePuzzles: 'Rezolvă 3 probleme la rând',
+    threePuzzlesDetail: 'trei rezolvate în aceeași zi',
     solvePuzzles: 'Rezolvă probleme',
   },
 
@@ -2880,6 +2979,7 @@ export const ro: Traduction = {
     lastMoveSecondsAgo: 'ultima mutare acum {n} s',
     lastMoveMinutesAgo: 'ultima mutare acum {n} min',
     readMore: 'Citește mai mult',
+    wholeSection: 'toată secțiunea, în mare',
     installTitle: 'Instalează Le Coup Parfait',
     installIos:
       'Atinge butonul de partajare, apoi „Adaugă pe ecranul principal”. Așa se activează și notificările pe iPhone.',
@@ -2948,10 +3048,70 @@ export const ro: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Un cont de administrator nu poate fi șters de aici.',
+    deleteAccountWrongName: 'Numele de utilizator nu corespunde.',
+    deleteAccountWrongPassword: 'Parolă greșită.',
+    unreadable: 'Cerere ilizibilă.',
+    signInRequired: 'Trebuie să te conectezi.',
+    notFound: 'Negăsit.',
+    unavailable: 'Indisponibil.',
+    actionFailed: 'Acțiune imposibilă.',
+    saveFailed: 'Nu se poate salva.',
+    accountNotFound: 'Cont negăsit.',
     passwordTooShort: 'Parolă prea scurtă (minimum 8 caractere).',
+    gameNotFoundOrRated: 'Partidă negăsită sau cu punctaj: una cu punctaj nu se șterge.',
+    noMoveToAnalyse: 'Nicio mutare de analizat.',
+    gameTooLongAnalysis: 'Partidă prea lungă (cel mult 300 de semimutări).',
+    tooManyRequests: 'Prea multe cereri. Încearcă peste câteva minute.',
+    tooManyResends: 'Prea multe retrimiteri. Încearcă peste câteva minute.',
+    tooManyAttempts: 'Prea multe încercări. Încearcă peste câteva minute.',
+    tooManyInvites: 'Prea multe invitații trimise. Încearcă peste câteva minute.',
+    noAddressOnFile: 'Nicio adresă înregistrată.',
+    noMailYet: 'Acest server nu trimite încă e-mailuri.',
+    nameAndPasswordRequired: 'Numele de utilizator și parola sunt obligatorii.',
+    accountsDown: 'Serviciul de conturi e indisponibil. Poți juca în continuare fără cont.',
+    leaderboardDown: 'Clasamentul e momentan indisponibil.',
     gameNotFound: 'Partida nu a fost găsită.',
+    notYourTurn: 'Nu e rândul tău.',
     illegalMove: 'Mutare ilegală.',
+    gameFinished: 'Partida s-a încheiat.',
+    gameCorrupt: 'Partida nu mai poate fi citită: mutările salvate sunt ilizibile.',
+    gameChanged: 'Partida s-a schimbat între timp. Reîncarc-o înainte să muți.',
+    friendUnknownUser: 'Nimeni nu poartă acest nume aici.',
+    friendSelf: 'E greu să te împrietenești cu tine.',
+    friendAlready: 'Sunteți deja în legătură.',
+    analysisRefused: 'Serverul de analiză a refuzat cererea.',
+    analysisTimeout: 'Analiza a rămas fără timp.',
+    analysisUnreachable:
+      'Serverul de analiză e inaccesibil. Analiza continuă în browser, la o adâncime mai mică.',
+    verifyLinkExpired: 'Linkul a expirat. Cere altul din profil.',
+    verifyLinkUnknown: 'Linkul nu corespunde cu nimic. Poate a fost deja folosit.',
+    providerRefused: 'Furnizorul a refuzat cererea.',
+    notInYourList: 'Această persoană nu e în agenda ta.',
+    playerNotFound: 'Jucător negăsit.',
+    dailyUnavailable: 'Provocarea zilei e indisponibilă.',
     noPuzzle: 'Problemele revin curând. Încearcă din nou peste puțin.',
+    pickAName: 'Alege un nume de utilizator.',
+    inviteMatchesNobody: 'Acest link de invitație nu aparține nimănui.',
+    gameNotSaved: 'Partidă nesalvată.',
+    challengeGoneOrExpired: 'Provocare negăsită sau expirată.',
+    challengeNotFound: 'Provocare negăsită.',
+    chapterNotFound: 'Capitol negăsit.',
+    studyNotFound: 'Studiu negăsit.',
+    requestTooLarge: 'Cerere prea mare.',
+    invalidName: 'Nume nevalid: doar litere, cifre, cratime și liniuțe de subliniere.',
+    directoryDown: 'Director indisponibil.',
+    gameServerDown: 'Serverul de joc e inaccesibil.',
+    pushFailed: 'Trimiterea a eșuat. Verifică notificările în setările telefonului.',
+    notificationsUnconfigured: 'Notificările nu sunt configurate pe acest server.',
+    deviceNotSubscribed: 'Acest dispozitiv nu e abonat.',
+    gameTooLong: 'Partidă prea lungă.',
+    profilesDown: 'Serviciul de profiluri e indisponibil.',
+    puzzlesDown: 'Serviciul de probleme e indisponibil.',
+    statsUnavailable: 'Statistici indisponibile.',
+    tournamentNotFound: 'Turneu negăsit.',
+    tournamentGoneOrOver: 'Turneu negăsit sau încheiat.',
+    neuralVoiceUnavailable: 'Voce neurală indisponibilă.',
   },
 
   motifs: {
@@ -3030,14 +3190,162 @@ export const ro: Traduction = {
 
   niveaux: {
     debutant: 'Începător',
+    apprenti: 'Ucenic',
     club: 'Club',
     confirme: 'Avansat',
     fort: 'Puternic',
+    expert: 'Expert',
+  },
+
+  rangs: {
+    poulain: 'Mânz',
+    cavale: 'Armăsar',
+    eclaireur: 'Cercetaș',
+    francTireur: 'Trăgător liber',
+    stratege: 'Strateg',
+    maitre: 'Maestrul Armăsarului',
+  },
+
+  axes: {
+    capture: {
+      attire: 'a captura material',
+      repousse: 'a lăsa să treacă o captură',
+    },
+    check: {
+      attire: 'a da șah',
+      repousse: 'a evita șahurile',
+    },
+    pawnPush: {
+      attire: 'a împinge pionii',
+      repousse: 'a ține pionii pe loc',
+    },
+    development: {
+      attire: 'a scoate piesele',
+      repousse: 'a neglija dezvoltarea',
+    },
+    sacrifice: {
+      attire: 'a sacrifica material',
+      repousse: 'a refuza orice sacrificiu',
+    },
+    quiet: {
+      attire: 'a juca mutări liniștite',
+      repousse: 'a nu sta niciodată liniștit',
+    },
   },
 
   arbitrage: {
+    title: 'Ghid de arbitraj',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Să duci o partidă până la capăt',
+    },
+    'pieces-en-prise': {
+      nom: 'Să nu mai dăruiești piese',
+    },
+    'voir-ladversaire': {
+      nom: 'Să vezi ce pregătește adversarul',
+    },
+    'un-plan': {
+      nom: 'Să joci cu un plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Coloanele deschise',
+        },
+        'l-avant-poste': {
+          titre: 'Avanpostul',
+        },
+      },
+    },
+    technique: {
+      nom: 'Să valorifici și să reziști',
+    },
+    prophylaxie: {
+      nom: 'Să previi înainte de a avansa',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Nu lăsa nimic atârnat',
+      consigne:
+        'Înainte de fiecare mutare, treci în revistă piesele tale: care sunt atacate și de ce. Nu muta până nu ai răspunsul.',
+      aRegarder:
+        'De câte ori comentariul vorbește de o piesă atârnată, a ta sau a adversarului, tema își face apariția.',
+    },
+    fourchettes: {
+      nom: 'Furculițele',
+      consigne:
+        'Caută câmpurile de unde un cal ar ajunge la două piese deodată, ale tale sau ale adversarului. Și damele și pionii dau furculițe.',
+      aRegarder: 'Observă perechile de piese pe câmpuri de aceeași culoare, la o săritură de cal.',
+    },
+    clouages: {
+      nom: 'Legări și frigări',
+      consigne:
+        'Aliniază-ți piesele grele cu ale adversarului și evită să le aliniezi pe ale tale în fața regelui sau a damei.',
+      aRegarder:
+        'Diagonalele și coloanele pe care stau regele și dama adversarului: acolo se nasc legările.',
+    },
+    couloir: {
+      nom: 'Ultima linie',
+      consigne:
+        'Supraveghează ambele linii de fund: a adversarului ca să intri, a ta ca să nu rămâi blocat. Devreme, o fereastră pentru rege.',
+      aRegarder: 'După fiecare schimb de piese grele, întreabă-te cine controlează linia a opta.',
+    },
+    developpement: {
+      nom: 'Scoate toate piesele',
+      consigne:
+        'Un pion în centru, apoi o piesă nouă la fiecare mutare până când totul e afară și regele în siguranță. Nicio piesă de două ori.',
+      aRegarder:
+        'Numără piesele dezvoltate la mutarea zece. Opt e excelent; cu patru, tema rămâne și data viitoare.',
+    },
+    colonnes: {
+      nom: 'Coloanele deschise',
+      consigne:
+        'Găsește coloana fără pioni și pune acolo un turn. Apoi al doilea în spatele primului, și intră pe linia a șaptea.',
+      aRegarder:
+        'Structura de pioni: coloana deschisă e deja desenată acolo, nu e nimic de calculat.',
+    },
+    'avant-poste': {
+      nom: 'Avanpostul',
+      consigne:
+        'Caută un câmp avansat pe care niciun pion advers nu-l poate ataca și pune acolo un cal. Va rămâne până la sfârșit.',
+      aRegarder:
+        'Câmpurile din fața pionilor înapoiați ai adversarului și cele pe care structura lui le-a abandonat definitiv.',
+    },
+    'roi-expose': {
+      nom: 'Atacul la rege',
+      consigne:
+        'Înainte de atac, numără atacanții și apărătorii. Trei contra doi ajung; doi contra trei nu merge niciodată.',
+      aRegarder:
+        'Adăpostul de pioni: de îndată ce se deschide un câmp în fața regelui, tema e acolo.',
+    },
+    'pion-passe': {
+      nom: 'Pionul liber',
+      consigne:
+        'Creează un pion liber unde ai majoritatea, împinge-l și pune turnul în spate. Blochează-l pe al adversarului cu un cal.',
+      aRegarder:
+        'De îndată ce pleacă damele, numără pionii de pe fiecare flanc: majoritatea spune pe ce parte să joci.',
+    },
+    'deux-faiblesses': {
+      nom: 'Principiul celor două slăbiciuni',
+      consigne:
+        'Fixează o primă slăbiciune, apoi deschide un al doilea front la celălalt capăt. Apărarea nu le poate acoperi pe amândouă.',
+      aRegarder:
+        'Pionii izolați, dublați și înapoiați ai ambelor tabere: acestea sunt slăbiciunile de fixat.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Sobru și actual.',
+    },
+    'pieces-rhos': {
+      note: 'Culori plate, domeniu public.',
+    },
   },
 
   memo: {
@@ -3069,16 +3377,34 @@ export const ro: Traduction = {
         theme: 'Piesă prinsă',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Coloanele deschise',
+      },
+      'avant-poste': {
+        title: 'Avanpostul',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Pionul liber',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — învață, joacă, progresează la șah',
+    ogTitle: 'Le Coup Parfait — șahul, în sfârșit explicat',
     androidApp: 'Aplicația Android',
+    privacy: 'Politica de confidențialitate',
     deleteAccount: 'Șterge-ți contul',
     installDesktop: 'Instalează pe calculator',
     about: 'Despre',
     admin: 'Administrare',
     friends: 'Prieteni',
     analysis: 'Analizează o partidă',
+    sharedAnalysis: 'O partidă analizată',
+    listen: 'Ascultă programa',
     learn: 'Învață',
     levelTest: 'Test de nivel',
     tier: 'Treapta ta',
@@ -3091,17 +3417,27 @@ export const ro: Traduction = {
     credits: 'Mulțumiri și licențe',
     editor: 'Editor de poziții',
     train: 'Antrenament',
+    study: 'Studiu',
     studies: 'Studii',
     endgames: 'Finaluri',
     glossary: 'Glosar',
+    opponents: 'Adversarii artificiali',
+    playFriend: 'Joacă împotriva cuiva',
+    playLichess: 'Împotriva cuiva de pe Lichess',
     play: 'Joacă',
+    local: 'Pe același ecran',
     computer: 'Împotriva calculatorului',
     computerDesc: 'Douăzeci și cinci de niveluri, de la prima mutare până la mare maestru.',
+    liveGame: 'Partidă în direct',
+    lesson: 'Partidă didactică',
     watch: 'Urmărește o partidă',
+    watchSomeone: 'Partida lui {pseudo}',
     forgotten: 'Parolă uitată',
     elo: 'Calculator Elo',
+    arbitration: 'Ghid de arbitraj',
     tools: 'Unelte',
     draw: 'Tragere la sorți',
+    stakes: 'Miza deschiderilor',
     openings: 'Deschideri',
     more: 'Mai mult',
     settings: 'Preferințe',
@@ -3110,8 +3446,10 @@ export const ro: Traduction = {
     duel: 'Duel de probleme',
     reset: 'Parolă nouă',
     stats: 'Statistici',
+    tournament: 'Turneu',
     tournaments: 'Turnee',
     computerTournament: 'Turneu împotriva calculatorului',
+    verify: 'Confirmarea adresei',
     vision: 'Vederea tablei',
     lessonNotFound: 'Lecția nu a fost găsită',
   },
@@ -3125,31 +3463,48 @@ export const ro: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} te provoacă la o partidă',
+    unrecognisedFormat: 'Format nerecunoscut',
     paste: 'Lipește',
     asImage: 'Imagine',
     flip: 'Întoarce',
     clear: 'Golește',
     remove: 'Elimină',
+    toMove: 'La mutare',
+    beforeEachMove: 'Înainte de fiecare mutare',
+    except: 'Cu excepția:',
+    syllabus: 'Programă',
     refresh: 'Reîmprospătează',
     chapter: 'Capitol',
     undo: 'Anulează',
     options: 'Opțiuni',
     seeMyTier: 'Vezi treapta mea',
+    whichGames: 'Ce partide se afișează',
     watch: 'Privește',
     back: 'Înapoi',
     startPosition: 'Poziția inițială',
+    aNameAndPassword: 'un nume de utilizator și o parolă',
+    freeNoEmail: 'gratuit, fără e-mail obligatoriu',
+    playArrow: 'Joacă →',
     nextMove: 'Mutarea următoare',
     toEnd: 'Sfârșit',
     capturedPieces: 'Piese capturate',
     send: 'Trimite',
     goDeeper: 'Aprofundează',
+    service: 'Serviciu',
     load: 'Încarcă',
+    mainNav: 'Navigare principală',
     sections: 'Secțiuni',
     needsAccount: 'necesită un cont',
+    quickNav: 'Navigare rapidă',
+    secondaryLinks: 'Linkuri secundare',
+    erase: 'Șterge',
     invitation: 'Invitație',
+    notification: 'Notificare',
     giveUp: 'Renunță',
     reset: 'Resetează',
     analyse: 'Analiză',
+    goPlay: 'Mergi la joc',
+    deadLinkShort: 'Link inutilizabil',
     newRecord: 'Record nou!',
     show: 'Arată',
     hide: 'Ascunde',
@@ -3162,6 +3517,14 @@ export const ro: Traduction = {
     doorComputer: 'Joacă împotriva calculatorului',
     createAccount: 'Creează un cont',
     community: 'Comunitate',
+    communityIntro:
+      'Ceilalți jucători și ce faci cu ei: te compari, vă regăsiți și vezi ce spun partidele despre jocul tău.',
+    leaderboardBlurb:
+      'Cine joacă aici și la ce nivel. Fiecare control al timpului are clasamentul lui, problemele se numără separat.',
+    friendsBlurb:
+      'Agenda ta: cine e online, cine te-a provocat și linkul de invitație pentru cine nu are încă un cont.',
+    statsBlurb:
+      'Ce spun partidele despre jocul tău: deschiderea cu cel mai slab scor, controlul care ți se potrivește, ora la care joci prost.',
     serverDown: 'Serverul nu poate fi contactat.',
     changeAvatar: 'Schimbă avatarul',
     pickAvatar: 'Alege un avatar',
@@ -3174,10 +3537,18 @@ export const ro: Traduction = {
     replayAnswer: 'Ascultă din nou răspunsul',
     askPlaceholder: 'Pune-ți întrebarea…',
     askAboutPosition: 'Pune-ți întrebarea despre această poziție',
+    driverChessnutUsb: 'Chessnut prin cablu',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimental)',
+    driverMillenniumUsb: 'Millennium prin cablu',
+    driverMillenniumUsbModels: 'ChessLink prin USB',
+    driverPegasusModels: 'detectarea prezenței, cu LED-uri',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (fără LED-uri)',
     noBluetooth: 'Acest browser nu oferă Bluetooth.',
     noHid: 'Acest browser nu oferă WebHID.',
     noSerial: 'Acest browser nu oferă Web Serial.',
+    noStreams: 'Portul serial nu permite nici citire, nici scriere.',
     connectFailed: 'Conectare imposibilă.',
+    gattFailed: 'Conexiunea GATT a eșuat.',
     noCardChosen: 'Nicio tablă aleasă.',
     cardDisconnected: 'Tablă deconectată.',
     cardDisconnectedWhy: 'Tablă deconectată: {raison}',
@@ -3211,6 +3582,8 @@ export const ro: Traduction = {
     rowNext: 'Vezi restul rândului',
     maiaDown: 'Maia nu poate fi contactată.',
     engineCouldntPlay: 'Motorul nu a putut juca. Încearcă din nou sau reîncarcă pagina.',
+    unreadableResponse: 'Răspuns ilizibil de la furnizor.',
+    noStream: 'Furnizorul nu a trimis niciun flux.',
     evalOverTime: 'Evoluția evaluării pe parcursul partidei',
     previousMove: 'Mutarea anterioară',
     seeYouSoon: 'Pe curând!',
@@ -3230,6 +3603,93 @@ export const ro: Traduction = {
       'Ceri motorului cea mai bună mutare?\n\nAdversarul va fi anunțat în chatul partidei.',
   },
 
+  catalog: {
+    setStauntonHint: 'Standardul turneelor din 1849.',
+    setMeridaHint: 'Contururi clare, foarte lizibil și în mic.',
+    setAlphaHint: 'Siluete masive, fără detalii în plus.',
+    setChessnutHint: 'Sobru și actual.',
+    setFantasy: 'Fantezie',
+    setFantasyHint: 'Volume sculptate, umbre moi.',
+    setCeltic: 'Celtic',
+    setCelticHint: 'Împletituri și linii gravate.',
+    setSpatial: 'Spațial',
+    setSpatialHint: 'Forme futuriste în perspectivă.',
+    setRhosHint: 'Culori plate, domeniu public.',
+    setPixelHint: 'Un omagiu pentru tablele pe 8 biți.',
+    setLetter: 'Litere',
+    setLetterHint: 'Doar inițialele: lizibilitate maximă.',
+    boardAurore: 'Auroră',
+    boardNoyer: 'Nuc',
+    boardMarbre: 'Marmură',
+    boardArdoise: 'Ardezie',
+    boardMousse: 'Mușchi',
+    boardPapier: 'Hârtie',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepia',
+    matIvory: 'Fildeș',
+    matMarble: 'Marmură',
+    matGlass: 'Sticlă',
+    colClassic: 'Fildeș și abanos',
+    colClassicHint: 'Culorile unui adevărat set de turneu.',
+    colPure: 'Alb și negru',
+    colPureHint: 'Contrast maxim, fără ambiguitate.',
+    colWood: 'Arțar și nuc',
+    colWoodHint: 'Două esențe, calde.',
+    colMarble: 'Marmură',
+    colMarbleHint: 'Rece și mineral.',
+    colTheme: 'După temă',
+    colThemeHint: 'Piesele iau culorile tablei.',
+    colCustom: 'Personalizat',
+    colCustomHint: 'Alege tu cele două culori.',
+    careerGate: 'Cariera cere un cont',
+    careerGateWhy:
+      'Douăsprezece capitole și un progres care rămâne: n-ar avea sens dacă ar dispărea odată cu fila.',
+    careerGain1: 'Stelele, rangul și realizările tale păstrate',
+    careerGain2: 'Reluare de unde ai rămas, pe orice dispozitiv',
+    careerGain3: 'Un adversar potrivit nivelului tău real, capitol cu capitol',
+    tourneyGate: 'Turneele cer un cont',
+    tourneyGateWhy:
+      'O arenă împerechează jucători pe mai multe runde: trebuie să te poată regăsi între partide.',
+    tourneyGain1: 'Crearea unei arene și înscrierea altor jucători',
+    tourneyGain2: 'Un clasament care continuă de la o rundă la alta',
+    tourneyGain3: 'Turnee solo împotriva calculatorului, cu tabelul lor',
+    friendsGate: 'Lista de prieteni cere un cont',
+    friendsGateWhy: 'Prietenii se găsesc după numele de utilizator: trebuie să ai unul.',
+    friendsGain1: 'Provocare dintr-un clic, fără link',
+    friendsGain2: 'Vezi cine e online și cine îți așteaptă mutarea',
+    friendsGain3: 'Un link de invitație pe numele tău',
+    corrGate: 'Corespondența cere un cont',
+    corrGateWhy:
+      'O partidă de câteva zile trebuie să te recunoască la fiecare revenire, altfel se pierde la prima filă închisă.',
+    corrGain1: 'Mai multe partide în curs, în ritmul tău',
+    corrGain2: 'Un contor care îți spune unde e rândul tău',
+    corrGain3: 'Nimic de lăsat deschis între două mutări',
+    statsGate: 'Statisticile cer un cont',
+    statsGateWhy:
+      'Se calculează din partidele tale salvate: fără cont, nicio partidă nu e a cuiva.',
+    statsGain1: 'Precizia și Elo-ul estimat, partidă cu partidă',
+    statsGain2: 'Deschiderile tale cele mai jucate și rezultatele lor',
+    statsGain3: 'Faza partidei care te costă cele mai multe puncte',
+    studiesGate: 'Studiile cer un cont',
+    studiesGateWhy:
+      'Un studiu e al tău și se regăsește de la o sesiune la alta: trebuie știut al cui e.',
+    studiesGain1: 'Poziții adnotate, păstrate și reluate',
+    studiesGain2: 'Variantele tale păstrate cu comentariile lor',
+    dailyGate: 'Provocarea zilei cere un cont',
+    dailyGateWhy:
+      'Aceeași poziție pentru toți, o dată pe zi: e o serie, iar o serie se numără în timp.',
+    dailyGain1: 'Zilele tale la rând și recordul',
+    dailyGain2: 'Obiectivele zilei și punctele lor',
+    dailyGain3: 'Problemele obișnuite rămân libere și nelimitate',
+  },
+
+  announce: {
+    fromTeam: 'Un cuvânt de la echipă',
+    forYou: 'Mesaj pentru tine',
+    signed: 'de la {auteur}',
+    dismiss: 'Închide mesajul',
+  },
+
   admin: {
     title: 'Administrare',
     tabTools: 'Unelte',
@@ -3239,6 +3699,7 @@ export const ro: Traduction = {
     tryAgain: 'Încearcă din nou imediat.',
     serverDown: 'Serverul nu poate fi contactat.',
     modeComputer: 'Împotriva calculatorului',
+    modeTournament: 'Turneu',
     modeCorrespondence: 'Corespondență',
     paceRapid: 'Rapid',
     paceClassical: 'Clasic',
@@ -3249,6 +3710,7 @@ export const ro: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Toate',
     filterOnline: 'Online',
+    actionImpossible: 'Acțiune imposibilă.',
     search: 'Caută',
     online: 'online',
     gamesCount: 'Partide: {n}',
@@ -3262,9 +3724,47 @@ export const ro: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Șah',
+    avatarChessHint: 'Piesele jocului, ca să rămânem în temă.',
+    avatarAnimals: 'Animale',
+    avatarAnimalsHint: 'Cele mai ușor de recunoscut în mic.',
+    avatarCreatures: 'Creaturi',
+    avatarCreaturesHint: 'Pentru cine preferă imaginarul.',
+    avatarNature: 'Natură',
+    avatarNatureHint: 'Simplu, lizibil, fără pretenții.',
+    avatarObjects: 'Obiecte',
+    avatarObjectsHint: 'Puțin caracter, fără mascotă.',
     checkmate: 'Șah mat',
+    gains: 'Câștigă {n} puncte',
+    gainsOne: 'Câștigă {n} punct',
+    loses: 'Pierde {n} puncte',
+    losesOne: 'Pierde {n} punct',
     evenTrade: 'Schimb egal',
     safeSquare: 'Câmp sigur',
+    withCheck: ' · șah',
+    defaultVoice: 'voce implicită',
+    systemDefaultVoice: 'vocea implicită a sistemului',
+    neuralDown: 'Serverul de voce neurală nu răspunde.',
+    engineSlow: 'Motorul pornește prea greu.',
+    engineStopped: 'Motor oprit',
+    engineNotStarted: 'Motor nepornit',
+    analysisCancelled: 'Analiză anulată',
+    positionRejected: 'Poziție nevalidă: motorul nu o poate analiza.',
+    iaUnreadable: 'Răspuns ilizibil de la furnizor.',
+    iaNoStream: 'Furnizorul nu a trimis niciun flux.',
+    loading3d: 'Se încarcă 3D…',
+    iaModelUnavailable: 'Acest model nu este disponibil pentru cheia ta. Alege altul din listă.',
+    iaKeyRefused: 'Cheia ta a fost respinsă. Verific-o în setări.',
+    iaOutOfCredit: 'Creditul tău la acest furnizor s-a terminat.',
+    iaNoSuchModel: 'Acest model nu există la furnizor. Alege altul.',
+    iaTooMany: 'Prea multe cereri la rând. Așteaptă câteva secunde.',
+    iaUnreachable:
+      'Serviciu inaccesibil. Dacă rulează pe calculatorul tău, permite-i să răspundă paginilor web (variabila OLLAMA_ORIGINS pentru Ollama).',
+    iaTimeout: 'Furnizorul a răspuns prea greu.',
+    iaPickModel: 'Alege mai întâi un model.',
+    iaEnterKey: 'Introdu mai întâi cheia.',
+    iaServerError: 'Furnizorul are probleme (eroarea {code}). Încearcă din nou peste puțin.',
+    iaNoProvider: 'Niciun furnizor configurat.',
   },
 
   common: {
@@ -3272,6 +3772,9 @@ export const ro: Traduction = {
     moveNumber: 'Mutarea {n}',
     moveNumberLower: 'mutarea {n}',
     by: 'de {nom}',
+    assistant: 'Asistent',
+    evaluation: 'Evaluare: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Alb',
     black: 'Negru',
     bullet: 'Bullet',

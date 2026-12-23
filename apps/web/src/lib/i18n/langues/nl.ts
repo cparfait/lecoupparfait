@@ -616,15 +616,19 @@ export const nl: Traduction = {
 
   myGames: {
     yourUsernameOn: 'je naam op {service}',
+    usernameOn: 'Gebruikersnaam bij {service}',
     vsComputer: 'Tegen de computer',
+    local: "Met z'n tweeën op één scherm",
     vsSomeone: 'Tegen iemand',
     won: 'Gewonnen',
     lost: 'Verloren',
     title: 'Je partijen',
+    hint: 'De partijen die je hier speelde. Eén klik laadt ze, daarna alleen nog de analyse starten.',
     collapse: 'Lijst inklappen',
     versus: 'tegen {nom}',
     someOpponent: 'een tegenstander',
     level: '· niveau {n}',
+    showOthers: 'De {n} andere partijen tonen',
   },
 
   moveReport: {
@@ -726,6 +730,7 @@ export const nl: Traduction = {
     firstMove: 'Eerste zet (Home)',
     previousArrow: 'Vorige zet (pijl links)',
     nextArrow: 'Volgende zet (pijl rechts)',
+    lastMove: 'Laatste zet (End)',
   },
 
   gate: {
@@ -800,6 +805,7 @@ export const nl: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privacybeleid',
     notificationsTitle: 'Meldingen',
     deleteTitle: 'Je account verwijderen',
   },
@@ -867,6 +873,25 @@ export const nl: Traduction = {
     accountWorks: 'Je account werkt: alleen het adres moet nog worden bevestigd.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} openingen uitgelegd aan de hand van hun doel, niet van hun varianten: het idee, de pionnenstructuur, het plan van elke kant en de valstrik in de eerste tien zetten.',
+    afterE4: 'Na 1.e4',
+    afterE4Sub: 'Het centrum meteen bezet, en de zes manieren om te antwoorden.',
+    afterD4: 'Na 1.d4',
+    afterD4Sub: 'Trager, geslotener, met plannen van dertig zetten.',
+    noCentrePawn: 'Geen pion in het centrum',
+    noCentrePawnSub: 'Engels en Réti: je beheerst het centrum van een afstand, met stukken.',
+    title: 'Waar het om draait in de openingen',
+    intro:
+      'Geen variant om uit het hoofd te leren. Tien zetten theorie helpen niet als je op de elfde niet weet wat je zoekt, en je tegenstander verlaat het boek bijna altijd op de vierde. Wat blijft is het plan: drie zinnen per opening, en het geldt de hele partij.',
+    searchPlaceholder: 'Zoek een opening, een ECO-code, een valstrik…',
+    searchAria: 'Zoeken in de openingsbladen',
+    noMatch: 'Geen blad past bij „{recherche}”. De verkenner kent alle 3810 benoemde openingen.',
+    explorerNote:
+      'Staat je opening er niet bij? De verkenner kent er 3810, herkent ze ook via zetverwisseling en geeft statistieken per niveau.',
+  },
+
   game: {
     timeLeftOf: 'Resterende tijd van {nom}',
     writesToYou: '{nom} schrijft je',
@@ -931,6 +956,7 @@ export const nl: Traduction = {
       rewindMate: 'Terug naar vóór het mat',
       rewindMateHint:
         'Het verlies telt nog. Speel het einde opnieuw om te zien wat er kon. “Terugnemen” gaat verder terug.',
+      pgnEvent: 'Partij op Le Coup Parfait',
       seanceTheme: 'Thema van de sessie',
       seanceNever:
         'Het thema kwam niet voor in deze partij. Dat gebeurt: probeer dezelfde sessie in een andere.',
@@ -1342,6 +1368,7 @@ export const nl: Traduction = {
     bestReturn: 'Wat nu het meeste oplevert',
     tierNamed: 'Niveau',
     eloAndAbove: '{min} Elo en hoger',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} hefbomen, op volgorde van opbrengst',
     practise: 'In de praktijk brengen',
     practiseHint:
@@ -1356,6 +1383,7 @@ export const nl: Traduction = {
     inGameSpeed: '({cadence}, partijen: {parties})',
     inGameSpeedOne: '({cadence}, partijen: {parties})',
     provisionalLeft: '— nog voorlopig: minstens {n} partijen voor een vaste waarde',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1862,6 +1890,18 @@ export const nl: Traduction = {
     otherQuests: 'De {n} andere opdrachten bekijken',
   },
 
+  stakes: {
+    listenStakes: 'Luister waar het om gaat: {nom}',
+    forWhite: 'voor wit',
+    forBlack: 'voor zwart',
+    whitePlan: 'Het plan van wit',
+    blackPlan: 'Het plan van zwart',
+    structure: 'De structuur',
+    trap: 'De valstrik',
+    guidedLesson: 'De begeleide les',
+    seeOnBoard: 'Op het bord bekijken',
+  },
+
   errors: {
     somethingWrong: 'Er ging iets mis',
     somethingWrongHint:
@@ -1892,12 +1932,16 @@ export const nl: Traduction = {
     none: 'Geen arena',
     noneSignedIn: 'Maak er een: hij start over vijf minuten, tijd genoeg voor de anderen.',
     noneSignedOut: 'Log in om er een te maken.',
+    footer:
+      'Een arena is pas leuk met veel spelers: met drie is het een vermomde wachtkamer. Waarschuw je vrienden voor je er een begint.',
   },
 
   openings: {
+    englishName: 'Engelse naam: {nom}',
     movesCount: '{n} zetten',
     movesCountOne: '{n} zet',
     gamesCount: '{n} partijen',
+    moveGames: '{coup}: {n} partijen',
     title: 'Openingen',
     subtitle: '3810 vastgelegde openingen, uitgelegd en speelbaar.',
     explorer: 'Verkenner',
@@ -1914,15 +1958,29 @@ export const nl: Traduction = {
     bothColoursAfter:
       '— dit is een studiebord, niemand antwoordt. Ga zet voor zet en zie waar elke tak heen leidt.',
     stakesLink: 'Waar het om draait in de {n} clubopeningen',
+    exactlyListed: 'Stelling exact opgenomen.',
+    lastKnown: 'Laatst bekende stelling op zet {n}. Je hebt de theorie verlaten.',
+    startHint:
+      'Speel een eerste zet op het bord of kies een opening uit de lijst. Elke tak heeft een naam en een code: je ziet de opening scherper worden.',
     unlisted:
       'Deze stelling staat niet in de catalogus. Speel een bekende zet of kies een opening.',
     continuations: 'Theoretische vervolgen',
     searchOpening: 'Zoek een opening of ECO-code…',
+    searchAria: 'Een opening zoeken',
     searchTitle: 'Zoek een opening',
+    searchHint: 'Typ een naam (Siciliaans, Frans, damegambiet) of kies hierboven een ECO-deel.',
+    datasetNote: 'Gegevens {source}, publiek domein (CC0).',
     bandBeginner: 'Beginner',
     bandClub: 'Club',
     bandStrong: 'Sterk',
     whatIsPlayed: 'Wat hier gespeeld wordt',
+    coverageBefore: 'De statistieken dekken de eerste',
+    coverageStrong: '{n} zetten',
+    coverageAfter: '. Daarna is elke stelling te zeldzaam om een percentage iets te laten zeggen.',
+    tooRare:
+      'Minder dan veertig partijen op dit niveau vanuit deze stelling: te weinig voor een eerlijke uitspraak. Je bent al van de gebaande paden af.',
+    footer:
+      '{parties} partijen · zet {coup} van {total} gedekt · het tweede percentage is de score van wie aan zet is, remise telt half.',
     masterGames: 'Meesterpartijen',
   },
 
@@ -2004,6 +2062,7 @@ export const nl: Traduction = {
     ratedSuffix: ' · voor rating',
     join: 'Meedoen',
     deleteGame: 'Deze partij verwijderen',
+    expired: 'verlopen',
     expiresIn: 'verloopt over {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2038,6 +2097,9 @@ export const nl: Traduction = {
     title: 'Profiel',
     rating: 'Rating',
     eloAndPeak: 'Elo {elo} · piek {record}',
+    winsShort: '{n} W',
+    drawsShort: '{n} R',
+    lossesShort: '{n} V',
     provisional: 'voorlopig',
     gamesPlayed: 'partijen',
     winRate: 'Overwinningen',
@@ -2290,6 +2352,7 @@ export const nl: Traduction = {
     neuralUnavailable: 'De natuurlijke stem is niet beschikbaar: je apparaat spreekt.',
     language: 'Taal',
     languageHint: 'De taal van de interface. Lessen en uitleg blijven in het Frans of Engels.',
+    languageGroupLabel: 'Taal van de interface',
     languageCoverage:
       'Frans en Engels zijn volledig. In de andere talen verschijnt wat ontbreekt in het Engels.',
     account: 'Account',
@@ -2373,6 +2436,7 @@ export const nl: Traduction = {
     seeTheMap: 'Bekijk de kaart',
     hello: 'Hallo {pseudo}',
     startCareer: 'Begin je carrière',
+    reviewPath: 'De route terugkijken',
     start: 'Beginnen',
     analyseAGame: 'Een partij analyseren',
   },
@@ -2409,6 +2473,7 @@ export const nl: Traduction = {
     daysOne: '{n} dag',
     alsoForYou: 'Ook voor jou',
     reviewLastGame: 'Bekijk je laatste partij',
+    reviewLastGameAgainst: 'Je partij tegen {adversaire} bekijken',
   },
 
   daily: {
@@ -2628,6 +2693,11 @@ export const nl: Traduction = {
     revisionWatch: 'Kijk: deze zet speelt zichzelf.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Bijlage',
+    appendixInline: 'bijlage',
+  },
+
   lessonExtra: {
     theMoveWas: 'De zet was {coup}. Speel hem om verder te gaan.',
     showMe: 'Laat het zien',
@@ -2704,6 +2774,7 @@ export const nl: Traduction = {
     abandon: 'Dit toernooi opgeven',
     playThisGame: 'Deze partij spelen',
     results: 'Uitslagen',
+    simulatedTitle: 'Uitslag geloot op basis van het ratingverschil; de partij is niet gespeeld.',
     simulated: 'gesimuleerd',
   },
 
@@ -2786,6 +2857,8 @@ export const nl: Traduction = {
     registered: 'Ingeschreven. De arena begint op het geplande tijdstip.',
     takeABreak: 'Pauze nemen',
     paused: 'Gepauzeerd. Je punten blijven staan.',
+    scoring:
+      'Twee punten voor winst, één voor remise. Vanaf de tweede winst op rij tellen punten dubbel: zo blijft de arena tot het eind open.',
   },
 
   watch: {
@@ -2822,13 +2895,33 @@ export const nl: Traduction = {
     readOnly: '. Alleen kijken: je kunt niet voor een ander zetten.',
   },
 
+  entetes: {
+    tournois: 'Alleen tegen de computer, meteen, of in een arena met wie online is.',
+  },
+
   tools: {
+    clockBlurb:
+      'Twee klokken, een increment, ieder tikt na de zet op de eigen kant. Verbonden met een elektronisch bord noteert hij de partij.',
+    eloBlurb:
+      'Je rating, je K-factor, je partijen: wat het toernooi oplevert of kost, en je prestatie. Met de FIDE-formule.',
     drawTitle: 'Loting',
+    drawBlurb:
+      'Wie heeft wit, wie speelt tegen wie, in welke volgorde. Een loting die iedereen ziet.',
     arbiterTitle: 'Arbitragehulp',
+    arbiterBlurb:
+      'Aangeraakt stuk, onreglementaire zet, vlag, geclaimde remise: wat de FIDE-regels zeggen, op één pagina.',
+    intro:
+      'Wat handig is rond het bord: als begeleiding van een partij met echte stukken, tegenover iemand.',
   },
 
   community: {
     title: 'Gemeenschap',
+    leaderboardBlurb:
+      'Wie hier speelt en op welk niveau. Elk speeltempo heeft zijn eigen lijst, puzzels tellen apart.',
+    statsBlurb:
+      'Wat je partijen over je spel zeggen: de opening waarmee je het minst scoort, het tempo dat bij je past, het uur waarop je slecht speelt.',
+    intro:
+      'De andere spelers en wat je met hen doet: je vergelijken, elkaar terugvinden en zien wat je partijen over je spel zeggen.',
   },
 
   misc: {
@@ -2839,6 +2932,7 @@ export const nl: Traduction = {
     alsoIn: 'Ook in {rubrique}',
     glossaryNotOurWord: 'Het woord “{mot}” gebruiken we hier niet. Wat je zoekt heet {termes}.',
     glossaryNoMatch: 'Geen term gevonden voor “{mot}”.',
+    loading3d: '3D laden…',
     exitFullscreen: 'Volledig scherm sluiten',
     fullscreen: 'Volledig scherm',
     dailyQuest: 'Dagopdracht',
@@ -2877,16 +2971,20 @@ export const nl: Traduction = {
     undetailed: 'niet uitgesplitst',
     footer:
       'Le Coup Parfait – vrije software onder de AGPL-3.0-licentie. Geen reclame, geen trackers, geen verkoop van gegevens.',
+    wholeSection: 'de hele rubriek, groot getoond',
   },
 
   quests: {
     left: 'Je hebt vandaag nog {n} opdrachten.',
     leftOne: 'Je hebt vandaag nog {n} opdracht.',
+    doneToast: '+{xp} punten',
+    doneToastStreak: '+{xp} punten · reeks: {jours}',
     daily: 'De dagelijkse uitdaging oplossen',
     dailyAction: 'Zoek de zet',
     play: 'Een partij spelen',
     win: 'Een partij winnen',
     threePuzzles: '3 puzzels achter elkaar oplossen',
+    threePuzzlesDetail: 'drie opgelost op één dag',
     solvePuzzles: 'Puzzels oplossen',
   },
 
@@ -2896,6 +2994,7 @@ export const nl: Traduction = {
     lastMoveSecondsAgo: 'laatste zet {n} s geleden',
     lastMoveMinutesAgo: 'laatste zet {n} min geleden',
     readMore: 'Meer lezen',
+    wholeSection: 'de hele rubriek, groot getoond',
     installTitle: 'Le Coup Parfait installeren',
     installIos:
       'Tik op de deelknop en dan op “Zet op beginscherm”. Dat maakt op iPhone ook meldingen mogelijk.',
@@ -2964,10 +3063,70 @@ export const nl: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Een beheerdersaccount kan hier niet worden verwijderd.',
+    deleteAccountWrongName: 'De gebruikersnaam komt niet overeen.',
+    deleteAccountWrongPassword: 'Verkeerd wachtwoord.',
+    unreadable: 'Onleesbaar verzoek.',
+    signInRequired: 'Inloggen vereist.',
+    notFound: 'Niet gevonden.',
+    unavailable: 'Niet beschikbaar.',
+    actionFailed: 'Actie onmogelijk.',
+    saveFailed: 'Opslaan onmogelijk.',
+    accountNotFound: 'Account niet gevonden.',
     passwordTooShort: 'Wachtwoord te kort (minstens 8 tekens).',
+    gameNotFoundOrRated: "Partij niet gevonden of met rating: zo'n partij kan niet worden gewist.",
+    noMoveToAnalyse: 'Geen zet om te analyseren.',
+    gameTooLongAnalysis: 'Partij te lang (maximaal 300 halve zetten).',
+    tooManyRequests: 'Te veel verzoeken. Probeer het over een paar minuten opnieuw.',
+    tooManyResends: 'Te vaak opnieuw verstuurd. Probeer het over een paar minuten opnieuw.',
+    tooManyAttempts: 'Te veel pogingen. Probeer het over een paar minuten opnieuw.',
+    tooManyInvites: 'Te veel uitnodigingen verstuurd. Probeer het over een paar minuten opnieuw.',
+    noAddressOnFile: 'Geen adres bekend.',
+    noMailYet: 'Deze server verstuurt nog geen e-mail.',
+    nameAndPasswordRequired: 'Gebruikersnaam en wachtwoord zijn verplicht.',
+    accountsDown: 'De accountdienst is niet beschikbaar. Je kunt zonder account blijven spelen.',
+    leaderboardDown: 'De ranglijst is even niet beschikbaar.',
     gameNotFound: 'Partij niet gevonden.',
+    notYourTurn: 'Je bent niet aan zet.',
     illegalMove: 'Ongeldige zet.',
+    gameFinished: 'Deze partij is afgelopen.',
+    gameCorrupt: 'Deze partij is niet meer te lezen: de opgeslagen zetten zijn onleesbaar.',
+    gameChanged: 'De partij is intussen veranderd. Laad ze opnieuw voor je speelt.',
+    friendUnknownUser: 'Niemand heet hier zo.',
+    friendSelf: 'Vrienden worden met jezelf is lastig.',
+    friendAlready: 'Jullie zijn al verbonden.',
+    analysisRefused: 'De analyseserver weigerde het verzoek.',
+    analysisTimeout: 'De analyse duurde te lang.',
+    analysisUnreachable:
+      'De analyseserver is onbereikbaar. De analyse gaat door in je browser, met minder diepte.',
+    verifyLinkExpired: 'Deze link is verlopen. Vraag een nieuwe aan via je profiel.',
+    verifyLinkUnknown: 'Deze link hoort nergens bij. Misschien is hij al gebruikt.',
+    providerRefused: 'De aanbieder weigerde het verzoek.',
+    notInYourList: 'Deze persoon staat niet in je adresboek.',
+    playerNotFound: 'Speler niet gevonden.',
+    dailyUnavailable: 'De dagelijkse uitdaging is niet beschikbaar.',
     noPuzzle: 'De puzzels zijn snel terug. Probeer het zo nog eens.',
+    pickAName: 'Kies een gebruikersnaam.',
+    inviteMatchesNobody: 'Deze uitnodigingslink hoort bij niemand.',
+    gameNotSaved: 'Partij niet opgeslagen.',
+    challengeGoneOrExpired: 'Uitdaging niet gevonden of verlopen.',
+    challengeNotFound: 'Uitdaging niet gevonden.',
+    chapterNotFound: 'Hoofdstuk niet gevonden.',
+    studyNotFound: 'Studie niet gevonden.',
+    requestTooLarge: 'Verzoek te groot.',
+    invalidName: 'Ongeldige naam: alleen letters, cijfers, koppeltekens en liggende streepjes.',
+    directoryDown: 'Lijst niet beschikbaar.',
+    gameServerDown: 'De spelserver is onbereikbaar.',
+    pushFailed: 'Verzenden mislukt. Controleer de meldingen in de instellingen van je telefoon.',
+    notificationsUnconfigured: 'Meldingen zijn niet ingesteld op deze server.',
+    deviceNotSubscribed: 'Dit apparaat is niet aangemeld.',
+    gameTooLong: 'Partij te lang.',
+    profilesDown: 'De profieldienst is niet beschikbaar.',
+    puzzlesDown: 'De puzzeldienst is niet beschikbaar.',
+    statsUnavailable: 'Statistieken niet beschikbaar.',
+    tournamentNotFound: 'Toernooi niet gevonden.',
+    tournamentGoneOrOver: 'Toernooi niet gevonden of afgelopen.',
+    neuralVoiceUnavailable: 'Neurale stem niet beschikbaar.',
   },
 
   motifs: {
@@ -3046,14 +3205,162 @@ export const nl: Traduction = {
 
   niveaux: {
     debutant: 'Beginner',
+    apprenti: 'Leerling',
     club: 'Club',
     confirme: 'Ervaren',
     fort: 'Sterk',
+    expert: 'Expert',
+  },
+
+  rangs: {
+    poulain: 'Veulen',
+    cavale: 'Strijdros',
+    eclaireur: 'Verkenner',
+    francTireur: 'Scherpschutter',
+    stratege: 'Strateeg',
+    maitre: 'Meester van het Ros',
+  },
+
+  axes: {
+    capture: {
+      attire: 'materiaal slaan',
+      repousse: 'een slagzet laten lopen',
+    },
+    check: {
+      attire: 'schaak geven',
+      repousse: 'schaaks vermijden',
+    },
+    pawnPush: {
+      attire: 'de pionnen opspelen',
+      repousse: 'de pionnen laten staan',
+    },
+    development: {
+      attire: 'de stukken ontwikkelen',
+      repousse: 'de ontwikkeling verwaarlozen',
+    },
+    sacrifice: {
+      attire: 'materiaal offeren',
+      repousse: 'elk offer weigeren',
+    },
+    quiet: {
+      attire: 'rustige zetten spelen',
+      repousse: 'nooit rustig blijven',
+    },
   },
 
   arbitrage: {
+    title: 'Geheugensteun voor arbiters',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Een hele partij uitspelen',
+    },
+    'pieces-en-prise': {
+      nom: 'Geen stukken meer weggeven',
+    },
+    'voir-ladversaire': {
+      nom: 'Zien wat je tegenstander voorbereidt',
+    },
+    'un-plan': {
+      nom: 'Spelen met een plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Open lijnen',
+        },
+        'l-avant-poste': {
+          titre: 'De voorpost',
+        },
+      },
+    },
+    technique: {
+      nom: 'Verzilveren en standhouden',
+    },
+    prophylaxie: {
+      nom: 'Voorkomen voor je oprukt',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Niets laten hangen',
+      consigne:
+        'Loop voor elke zet je stukken langs: welke worden aangevallen, en waardoor. Je speelt pas als je het antwoord hebt.',
+      aRegarder:
+        'Telkens als het commentaar een hangend stuk noemt, van jou of van je tegenstander, laat het thema zich zien.',
+    },
+    fourchettes: {
+      nom: 'Vorken',
+      consigne:
+        'Zoek velden waar een paard twee stukken tegelijk zou raken, van jou of van je tegenstander. Dames en pionnen geven ook vorken.',
+      aRegarder: 'Let op paren stukken op velden van dezelfde kleur, een paardsprong uit elkaar.',
+    },
+    clouages: {
+      nom: 'Penningen en röntgenaanvallen',
+      consigne:
+        'Zet je zware stukken op één lijn met die van je tegenstander, en zet de jouwe niet voor je koning of dame.',
+      aRegarder:
+        'De diagonalen en lijnen waar de vijandelijke koning en dame staan: daar ontstaan penningen.',
+    },
+    couloir: {
+      nom: 'De onderste rij',
+      consigne:
+        'Houd beide onderste rijen in de gaten: die van je tegenstander om binnen te komen, de jouwe om niet opgesloten te raken. Geef je koning vroeg een luchtgaatje.',
+      aRegarder: 'Vraag je na elke ruil van zware stukken af wie de achtste rij beheerst.',
+    },
+    developpement: {
+      nom: 'Alle stukken ontwikkelen',
+      consigne:
+        'Een pion in het centrum, dan elke zet een nieuw stuk tot alles buiten staat en de koning veilig is. Geen stuk twee keer.',
+      aRegarder:
+        'Tel op zet tien je ontwikkelde stukken. Acht is uitstekend; bij vier is dit ook het thema van de volgende sessie.',
+    },
+    colonnes: {
+      nom: 'Open lijnen',
+      consigne:
+        'Zoek de lijn zonder pionnen en zet er een toren op. Dan de tweede erachter, en dring binnen op de zevende rij.',
+      aRegarder:
+        'De pionnenstructuur: de open lijn staat er al in getekend, er valt niets te berekenen.',
+    },
+    'avant-poste': {
+      nom: 'De voorpost',
+      consigne:
+        'Zoek een vooruitgeschoven veld dat geen vijandelijke pion kan aanvallen en zet er een paard neer. Dat blijft er tot het eind.',
+      aRegarder:
+        'De velden voor de achtergebleven pionnen, en die welke de vijandelijke structuur voorgoed heeft opgegeven.',
+    },
+    'roi-expose': {
+      nom: 'De koning aanvallen',
+      consigne:
+        'Tel voor de aanval de aanvallers en de verdedigers. Drie tegen twee is genoeg; twee tegen drie werkt nooit.',
+      aRegarder:
+        'De pionnenbeschutting: zodra er een veld voor de koning opengaat, is het thema daar.',
+    },
+    'pion-passe': {
+      nom: 'De vrijpion',
+      consigne:
+        'Maak een vrijpion waar je de meerderheid hebt, schuif hem op en zet je toren erachter. Blokkeer die van je tegenstander met een paard.',
+      aRegarder:
+        'Zodra de dames van het bord zijn, tel je de pionnen op elke vleugel: de meerderheid zegt waar je speelt.',
+    },
+    'deux-faiblesses': {
+      nom: 'Het principe van de twee zwaktes',
+      consigne:
+        'Leg een eerste zwakte vast en open dan een tweede front aan de andere kant. De verdediging kan ze niet allebei dekken.',
+      aRegarder:
+        'Geïsoleerde, dubbele en achtergebleven pionnen aan beide kanten: dat zijn de zwaktes die je vastlegt.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Sober en eigentijds.',
+    },
+    'pieces-rhos': {
+      note: 'Vlakke kleuren, publiek domein.',
+    },
   },
 
   memo: {
@@ -3085,16 +3392,34 @@ export const nl: Traduction = {
         theme: 'Ingesloten stuk',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Open lijnen',
+      },
+      'avant-poste': {
+        title: 'De voorpost',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'De vrijpion',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — schaken leren, spelen, beter worden',
+    ogTitle: 'Le Coup Parfait — schaken, eindelijk uitgelegd',
     androidApp: 'De Android-app',
+    privacy: 'Privacybeleid',
     deleteAccount: 'Je account verwijderen',
     installDesktop: 'Op de computer installeren',
     about: 'Over',
     admin: 'Beheer',
     friends: 'Vrienden',
     analysis: 'Een partij analyseren',
+    sharedAnalysis: 'Een geanalyseerde partij',
+    listen: 'Het programma beluisteren',
     learn: 'Leren',
     levelTest: 'Niveautest',
     tier: 'Jouw niveau',
@@ -3107,17 +3432,27 @@ export const nl: Traduction = {
     credits: 'Credits en licenties',
     editor: 'Stellingeditor',
     train: 'Trainen',
+    study: 'Studie',
     studies: 'Studies',
     endgames: 'Eindspelen',
     glossary: 'Woordenlijst',
+    opponents: 'De kunstmatige tegenstanders',
+    playFriend: 'Tegen iemand spelen',
+    playLichess: 'Tegen iemand op Lichess',
     play: 'Spelen',
+    local: 'Op hetzelfde scherm',
     computer: 'Tegen de computer',
     computerDesc: 'Vijfentwintig niveaus, van de allereerste zet tot grootmeester.',
+    liveGame: 'Lopende partij',
+    lesson: 'Leerpartij',
     watch: 'Een partij bekijken',
+    watchSomeone: 'Partij van {pseudo}',
     forgotten: 'Wachtwoord vergeten',
     elo: 'Elo-calculator',
+    arbitration: 'Geheugensteun voor arbiters',
     tools: 'Hulpmiddelen',
     draw: 'Loting',
+    stakes: 'Waar het om draait in de openingen',
     openings: 'Openingen',
     more: 'Meer',
     settings: 'Voorkeuren',
@@ -3126,8 +3461,10 @@ export const nl: Traduction = {
     duel: 'Puzzelduel',
     reset: 'Nieuw wachtwoord',
     stats: 'Statistieken',
+    tournament: 'Toernooi',
     tournaments: 'Toernooien',
     computerTournament: 'Toernooi tegen de computer',
+    verify: 'Bevestiging van het adres',
     vision: 'Bordblik',
     lessonNotFound: 'Les niet gevonden',
   },
@@ -3141,31 +3478,48 @@ export const nl: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} daagt je uit voor een partij',
+    unrecognisedFormat: 'Formaat niet herkend',
     paste: 'Plakken',
     asImage: 'Afbeelding',
     flip: 'Draaien',
     clear: 'Leegmaken',
     remove: 'Verwijderen',
+    toMove: 'Aan zet',
+    beforeEachMove: 'Voor elke zet',
+    except: 'Behalve',
+    syllabus: 'Programma',
     refresh: 'Vernieuwen',
     chapter: 'Hoofdstuk',
     undo: 'Ongedaan maken',
     options: 'Opties',
     seeMyTier: 'Mijn niveau bekijken',
+    whichGames: 'Welke partijen tonen',
     watch: 'Kijken',
     back: 'Terug',
     startPosition: 'Beginstelling',
+    aNameAndPassword: 'een gebruikersnaam en een wachtwoord',
+    freeNoEmail: 'gratis en zonder verplichte e-mail',
+    playArrow: 'Spelen →',
     nextMove: 'Volgende zet',
     toEnd: 'Einde',
     capturedPieces: 'Geslagen stukken',
     send: 'Versturen',
     goDeeper: 'Verdiepen',
+    service: 'Dienst',
     load: 'Laden',
+    mainNav: 'Hoofdnavigatie',
     sections: 'Onderdelen',
     needsAccount: 'vereist een account',
+    quickNav: 'Snelle navigatie',
+    secondaryLinks: 'Overige links',
+    erase: 'Wissen',
     invitation: 'Uitnodiging',
+    notification: 'Melding',
     giveUp: 'Opgeven',
     reset: 'Herstellen',
     analyse: 'Analyse',
+    goPlay: 'Gaan spelen',
+    deadLinkShort: 'Onbruikbare link',
     newRecord: 'Nieuw record!',
     show: 'Tonen',
     hide: 'Verbergen',
@@ -3178,6 +3532,14 @@ export const nl: Traduction = {
     doorComputer: 'Speel tegen de computer',
     createAccount: 'Account aanmaken',
     community: 'Gemeenschap',
+    communityIntro:
+      'De andere spelers en wat je met hen doet: je vergelijken, elkaar terugvinden en zien wat je partijen over je spel zeggen.',
+    leaderboardBlurb:
+      'Wie hier speelt en op welk niveau. Elk speeltempo heeft zijn eigen lijst, puzzels tellen apart.',
+    friendsBlurb:
+      'Je adresboek: wie online is, wie je heeft uitgedaagd, en de uitnodigingslink voor wie nog geen account heeft.',
+    statsBlurb:
+      'Wat je partijen over je spel zeggen: de opening waarmee je het minst scoort, het tempo dat bij je past, het uur waarop je slecht speelt.',
     serverDown: 'De server is niet bereikbaar.',
     changeAvatar: 'Avatar wijzigen',
     pickAvatar: 'Kies een avatar',
@@ -3190,10 +3552,18 @@ export const nl: Traduction = {
     replayAnswer: 'Antwoord opnieuw beluisteren',
     askPlaceholder: 'Stel je vraag…',
     askAboutPosition: 'Stel je vraag over deze stelling',
+    driverChessnutUsb: 'Chessnut via kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimenteel)',
+    driverMillenniumUsb: 'Millennium via kabel',
+    driverMillenniumUsbModels: 'ChessLink via USB',
+    driverPegasusModels: 'aanwezigheidsdetectie, met leds',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (zonder leds)',
     noBluetooth: 'Deze browser ondersteunt geen bluetooth.',
     noHid: 'Deze browser ondersteunt geen WebHID.',
     noSerial: 'Deze browser ondersteunt geen Web Serial.',
+    noStreams: 'De seriële poort biedt geen lezen of schrijven.',
     connectFailed: 'Verbinden lukt niet.',
+    gattFailed: 'GATT-verbinding mislukt.',
     noCardChosen: 'Geen bord gekozen.',
     cardDisconnected: 'Bord losgekoppeld.',
     cardDisconnectedWhy: 'Bord losgekoppeld: {raison}',
@@ -3227,6 +3597,8 @@ export const nl: Traduction = {
     rowNext: 'Rest van de rij tonen',
     maiaDown: 'Maia is onbereikbaar.',
     engineCouldntPlay: 'De engine kon niet spelen. Probeer het opnieuw of herlaad de pagina.',
+    unreadableResponse: 'Onleesbaar antwoord van de aanbieder.',
+    noStream: 'De aanbieder gaf geen gegevensstroom.',
     evalOverTime: 'Verloop van de beoordeling tijdens de partij',
     previousMove: 'Vorige zet',
     seeYouSoon: 'Tot snel!',
@@ -3245,6 +3617,93 @@ export const nl: Traduction = {
       'De engine om de beste zet vragen?\n\nJe tegenstander krijgt bericht in de chat van de partij.',
   },
 
+  catalog: {
+    setStauntonHint: 'De toernooistandaard sinds 1849.',
+    setMeridaHint: 'Scherpe contouren, ook klein goed leesbaar.',
+    setAlphaHint: 'Massieve silhouetten, zonder overbodige details.',
+    setChessnutHint: 'Sober en eigentijds.',
+    setFantasy: 'Fantasie',
+    setFantasyHint: 'Gebeeldhouwde vormen, zachte schaduwen.',
+    setCeltic: 'Keltisch',
+    setCelticHint: 'Vlechtwerk en gegraveerde lijnen.',
+    setSpatial: 'Ruimte',
+    setSpatialHint: 'Futuristische vormen in perspectief.',
+    setRhosHint: 'Vlakke kleuren, publiek domein.',
+    setPixelHint: 'Een knipoog naar 8-bits-schaakborden.',
+    setLetter: 'Letters',
+    setLetterHint: 'Alleen de beginletters: maximale leesbaarheid.',
+    boardAurore: 'Poollicht',
+    boardNoyer: 'Noten',
+    boardMarbre: 'Marmer',
+    boardArdoise: 'Leisteen',
+    boardMousse: 'Mos',
+    boardPapier: 'Papier',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepia',
+    matIvory: 'Ivoor',
+    matMarble: 'Marmer',
+    matGlass: 'Glas',
+    colClassic: 'Ivoor en ebben',
+    colClassicHint: 'De kleuren van een echt toernooispel.',
+    colPure: 'Wit en zwart',
+    colPureHint: 'Maximaal contrast, geen twijfel.',
+    colWood: 'Esdoorn en noten',
+    colWoodHint: 'Twee houtsoorten, warm.',
+    colMarble: 'Marmer',
+    colMarbleHint: 'Koel en mineraal.',
+    colTheme: 'Het thema volgen',
+    colThemeHint: 'De stukken krijgen de kleuren van het bord.',
+    colCustom: 'Aangepast',
+    colCustomHint: 'Kies zelf de twee kleuren.',
+    careerGate: 'Voor de carrière heb je een account nodig',
+    careerGateWhy:
+      'Twaalf hoofdstukken en voortgang die blijft: dat zou zinloos zijn als die met het tabblad verdween.',
+    careerGain1: 'Je sterren, je rang en je prestaties bewaard',
+    careerGain2: 'Verdergaan waar je gebleven was, op elk apparaat',
+    careerGain3: 'Een tegenstander op je echte niveau, hoofdstuk na hoofdstuk',
+    tourneyGate: 'Voor toernooien heb je een account nodig',
+    tourneyGateWhy:
+      'Een arena koppelt spelers over meerdere ronden: die moet je tussen de partijen terug kunnen vinden.',
+    tourneyGain1: 'Een arena maken en andere spelers inschrijven',
+    tourneyGain2: 'Een stand die van ronde tot ronde doorloopt',
+    tourneyGain3: 'Solotoernooien tegen de computer, met tabel',
+    friendsGate: 'Voor de vriendenlijst heb je een account nodig',
+    friendsGateWhy: 'Vrienden vinden elkaar op gebruikersnaam: je hebt er dus een nodig.',
+    friendsGain1: 'Iemand met één klik uitdagen, zonder link',
+    friendsGain2: 'Zien wie online is en wie op je zet wacht',
+    friendsGain3: 'Een uitnodigingslink op jouw naam',
+    corrGate: 'Voor correspondentie heb je een account nodig',
+    corrGateWhy:
+      'Een partij die dagen duurt moet je telkens herkennen, anders is ze weg bij het eerste gesloten tabblad.',
+    corrGain1: 'Meerdere lopende partijen, in je eigen tempo',
+    corrGain2: 'Een teller die zegt waar jij aan zet bent',
+    corrGain3: 'Niets open te laten tussen twee zetten',
+    statsGate: 'Voor statistieken heb je een account nodig',
+    statsGateWhy:
+      'Ze worden berekend uit je opgeslagen partijen: zonder account is geen partij van iemand.',
+    statsGain1: 'Je precisie en geschatte Elo, partij na partij',
+    statsGain2: 'Je meest gespeelde openingen en hun resultaten',
+    statsGain3: 'De fase van de partij die je de meeste punten kost',
+    studiesGate: 'Voor studies heb je een account nodig',
+    studiesGateWhy:
+      'Een studie is van jou en blijft tussen sessies bestaan: we moeten weten van wie ze is.',
+    studiesGain1: 'Becommentarieerde stellingen, bewaard en hervat',
+    studiesGain2: 'Je varianten bewaard met hun commentaar',
+    dailyGate: 'Voor de dagelijkse uitdaging heb je een account nodig',
+    dailyGateWhy:
+      'Dezelfde stelling voor iedereen, één keer per dag: het is een reeks, en een reeks tel je in de tijd.',
+    dailyGain1: 'Je dagen op rij en je record',
+    dailyGain2: 'De doelen van de dag en hun punten',
+    dailyGain3: 'Gewone puzzels blijven vrij en onbeperkt',
+  },
+
+  announce: {
+    fromTeam: 'Een woord van het team',
+    forYou: 'Bericht voor jou',
+    signed: 'van {auteur}',
+    dismiss: 'Dit bericht sluiten',
+  },
+
   admin: {
     title: 'Beheer',
     tabTools: 'Hulpmiddelen',
@@ -3254,6 +3713,7 @@ export const nl: Traduction = {
     tryAgain: 'Probeer het zo nog eens.',
     serverDown: 'De server is niet bereikbaar.',
     modeComputer: 'Tegen de computer',
+    modeTournament: 'Toernooi',
     modeCorrespondence: 'Correspondentie',
     paceRapid: 'Rapid',
     paceClassical: 'Klassiek',
@@ -3264,6 +3724,7 @@ export const nl: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Alle',
     filterOnline: 'Online',
+    actionImpossible: 'Actie onmogelijk.',
     search: 'Zoeken',
     online: 'online',
     gamesCount: '{n} partijen',
@@ -3277,9 +3738,48 @@ export const nl: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Schaken',
+    avatarChessHint: 'De stukken van het spel, om bij het thema te blijven.',
+    avatarAnimals: 'Dieren',
+    avatarAnimalsHint: 'Het best herkenbaar in het klein.',
+    avatarCreatures: 'Wezens',
+    avatarCreaturesHint: 'Voor wie van fantasie houdt.',
+    avatarNature: 'Natuur',
+    avatarNatureHint: 'Eenvoudig, leesbaar, zonder pretentie.',
+    avatarObjects: 'Voorwerpen',
+    avatarObjectsHint: 'Een beetje karakter, zonder mascotte.',
     checkmate: 'Schaakmat',
+    gains: 'Wint {n} punten',
+    gainsOne: 'Wint {n} punt',
+    loses: 'Verliest {n} punten',
+    losesOne: 'Verliest {n} punt',
     evenTrade: 'Gelijke ruil',
     safeSquare: 'Veilig veld',
+    withCheck: ' · schaak',
+    defaultVoice: 'standaardstem',
+    systemDefaultVoice: 'standaardstem van het systeem',
+    neuralDown: 'De neurale spraakserver antwoordt niet.',
+    engineSlow: 'De engine doet er te lang over om te starten.',
+    engineStopped: 'Engine gestopt',
+    engineNotStarted: 'Engine niet gestart',
+    analysisCancelled: 'Analyse geannuleerd',
+    positionRejected: 'Ongeldige stelling: de engine kan ze niet analyseren.',
+    iaUnreadable: 'Onleesbaar antwoord van de aanbieder.',
+    iaNoStream: 'De aanbieder gaf geen gegevensstroom.',
+    loading3d: '3D laden…',
+    iaModelUnavailable:
+      'Dit model is niet beschikbaar voor je sleutel. Kies een ander uit de lijst.',
+    iaKeyRefused: 'Je sleutel is geweigerd. Controleer hem in de instellingen.',
+    iaOutOfCredit: 'Je tegoed bij deze aanbieder is op.',
+    iaNoSuchModel: 'Dit model bestaat niet bij deze aanbieder. Kies een ander.',
+    iaTooMany: 'Te veel verzoeken achter elkaar. Wacht een paar seconden.',
+    iaUnreachable:
+      "Dienst onbereikbaar. Draait hij op je eigen computer, laat hem dan webpagina's beantwoorden (variabele OLLAMA_ORIGINS bij Ollama).",
+    iaTimeout: 'De aanbieder deed er te lang over om te antwoorden.',
+    iaPickModel: 'Kies eerst een model.',
+    iaEnterKey: 'Voer eerst je sleutel in.',
+    iaServerError: 'De aanbieder heeft problemen (fout {code}). Probeer het zo opnieuw.',
+    iaNoProvider: 'Geen aanbieder ingesteld.',
   },
 
   common: {
@@ -3287,6 +3787,9 @@ export const nl: Traduction = {
     moveNumber: 'Zet {n}',
     moveNumberLower: 'zet {n}',
     by: 'door {nom}',
+    assistant: 'Assistent',
+    evaluation: 'Beoordeling: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Wit',
     black: 'Zwart',
     bullet: 'Bullet',

@@ -241,7 +241,10 @@ function Ouverture({ demande }: { demande: Extract<DemandeExplication, { type: '
         ) : ligne.length === 0 ? (
           <p className="text-[14px] text-faint">{t('explain.notInBook')}</p>
         ) : (
-          <p className="rounded-[var(--radius-sm)] bg-surface px-3 py-2 font-mono text-[14px] leading-relaxed">
+          <p
+            dir="ltr"
+            className="rounded-[var(--radius-sm)] bg-surface px-3 py-2 font-mono text-[14px] leading-relaxed"
+          >
             {ligne.map((san, index) => (
               <span key={index}>
                 {index % 2 === 0 && <span className="text-faint">{index / 2 + 1}. </span>}

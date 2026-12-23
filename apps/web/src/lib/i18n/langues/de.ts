@@ -623,15 +623,19 @@ export const de: Traduction = {
 
   myGames: {
     yourUsernameOn: 'dein {service}-Name',
+    usernameOn: 'Benutzername bei {service}',
     vsComputer: 'Gegen den Computer',
+    local: 'Zu zweit an einem Bildschirm',
     vsSomeone: 'Gegen jemanden',
     won: 'Gewonnen',
     lost: 'Verloren',
     title: 'Deine Partien',
+    hint: 'Die Partien, die du hier gespielt hast. Ein Klick lädt sie, dann nur noch die Analyse starten.',
     collapse: 'Liste einklappen',
     versus: 'gegen {nom}',
     someOpponent: 'einen Gegner',
     level: '· Stufe {n}',
+    showOthers: 'Die {n} weiteren Partien zeigen',
   },
 
   moveReport: {
@@ -735,6 +739,7 @@ export const de: Traduction = {
     firstMove: 'Erster Zug (Pos1)',
     previousArrow: 'Vorheriger Zug (Pfeil links)',
     nextArrow: 'Nächster Zug (Pfeil rechts)',
+    lastMove: 'Letzter Zug (Ende)',
   },
 
   gate: {
@@ -809,6 +814,7 @@ export const de: Traduction = {
   },
 
   confidentialite: {
+    title: 'Datenschutzerklärung',
     notificationsTitle: 'Mitteilungen',
     deleteTitle: 'Dein Konto löschen',
   },
@@ -874,6 +880,26 @@ export const de: Traduction = {
     alreadyDone: 'Das war schon erledigt',
     confirmed: 'Adresse bestätigt',
     accountWorks: 'Dein Konto funktioniert: Nur die Adresse ist noch zu bestätigen.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} Eröffnungen, erklärt durch ihr Ziel statt durch Varianten: die Idee, die Bauernstruktur, der Plan jeder Seite und die Falle in den ersten zehn Zügen.',
+    afterE4: 'Nach 1.e4',
+    afterE4Sub: 'Das Zentrum sofort besetzt, und sechs Arten zu antworten.',
+    afterD4: 'Nach 1.d4',
+    afterD4Sub: 'Langsamer, geschlossener, mit Plänen über dreißig Züge.',
+    noCentrePawn: 'Kein Bauer im Zentrum',
+    noCentrePawnSub: 'Englisch und Réti: Das Zentrum wird aus der Ferne mit Figuren kontrolliert.',
+    title: 'Worum es in den Eröffnungen geht',
+    intro:
+      'Keine Variante zum Auswendiglernen. Zehn Züge Theorie nützen nichts, wenn du im elften nicht weißt, was du willst, und der Gegner verlässt das Buch fast immer im vierten. Was bleibt, ist der Plan: Er passt in drei Sätze je Eröffnung und gilt für die ganze Partie.',
+    searchPlaceholder: 'Eröffnung, ECO-Code oder Falle suchen…',
+    searchAria: 'In den Eröffnungsblättern suchen',
+    noMatch:
+      'Kein Blatt passt zu „{recherche}“. Der Explorer kennt alle 3810 benannten Eröffnungen.',
+    explorerNote:
+      'Deine Eröffnung fehlt? Der Explorer kennt 3810, erkennt sie auch durch Zugumstellung und zeigt Statistiken nach Spielstärke.',
   },
 
   game: {
@@ -942,6 +968,7 @@ export const de: Traduction = {
       rewindMate: 'Zurück vor das Matt',
       rewindMateHint:
         'Die Niederlage zählt weiter. Spiel das Ende anders, um zu sehen, was möglich war. „Zurücknehmen“ geht weiter zurück.',
+      pgnEvent: 'Partie auf Le Coup Parfait',
       seanceTheme: 'Thema der Sitzung',
       seanceNever:
         'Das Thema kam in dieser Partie nicht vor. Das passiert: Versuch dieselbe Sitzung in einer anderen.',
@@ -1357,6 +1384,7 @@ export const de: Traduction = {
     bestReturn: 'Was sich jetzt am meisten lohnt',
     tierNamed: 'Stufe',
     eloAndAbove: 'ab {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} Hebel, nach Ertrag geordnet',
     practise: 'In die Praxis umsetzen',
     practiseHint:
@@ -1371,6 +1399,7 @@ export const de: Traduction = {
     inGameSpeed: '({cadence}, Partien: {parties})',
     inGameSpeedOne: '({cadence}, Partien: {parties})',
     provisionalLeft: '— noch vorläufig: mindestens {n} Partien bis zur festen Zahl',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1878,6 +1907,18 @@ export const de: Traduction = {
     otherQuests: 'Die {n} anderen Aufträge ansehen',
   },
 
+  stakes: {
+    listenStakes: 'Anhören, worum es geht: {nom}',
+    forWhite: 'für Weiß',
+    forBlack: 'für Schwarz',
+    whitePlan: 'Der Plan von Weiß',
+    blackPlan: 'Der Plan von Schwarz',
+    structure: 'Die Struktur',
+    trap: 'Die Falle',
+    guidedLesson: 'Die geführte Lektion',
+    seeOnBoard: 'Auf dem Brett ansehen',
+  },
+
   errors: {
     somethingWrong: 'Etwas ist schiefgelaufen',
     somethingWrongHint:
@@ -1908,12 +1949,16 @@ export const de: Traduction = {
     none: 'Keine Arena',
     noneSignedIn: 'Erstelle eine: Sie startet in fünf Minuten, genug Zeit für die anderen.',
     noneSignedOut: 'Melde dich an, um eine zu erstellen.',
+    footer:
+      'Eine Arena lohnt sich nur mit vielen: Zu dritt ist sie ein verkleidetes Wartezimmer. Sag deinen Freunden Bescheid, bevor du eine startest.',
   },
 
   openings: {
+    englishName: 'Englischer Name: {nom}',
     movesCount: '{n} Züge',
     movesCountOne: '{n} Zug',
     gamesCount: '{n} Partien',
+    moveGames: '{coup}: {n} Partien',
     title: 'Eröffnungen',
     subtitle: '3810 erfasste Eröffnungen, erklärt und spielbar.',
     explorer: 'Explorer',
@@ -1930,15 +1975,30 @@ export const de: Traduction = {
     bothColoursAfter:
       '— Das ist ein Studienbrett, niemand antwortet. Geh Zug für Zug und sieh, wohin jeder Zweig führt.',
     stakesLink: 'Worum es in den {n} Vereinseröffnungen geht',
+    exactlyListed: 'Stellung genau verzeichnet.',
+    lastKnown: 'Letzte bekannte Stellung im {n}. Zug. Du hast die Theorie verlassen.',
+    startHint:
+      'Spiele einen ersten Zug auf dem Brett oder wähle eine Eröffnung aus der Liste. Jeder Ast trägt Namen und Code: Du siehst, wie die Eröffnung klarer wird.',
     unlisted:
       'Diese Stellung ist nicht verzeichnet. Spiel einen bekannten Zug oder wähle eine Eröffnung.',
     continuations: 'Theoretische Fortsetzungen',
     searchOpening: 'Eröffnung oder ECO-Code suchen…',
+    searchAria: 'Eröffnung suchen',
     searchTitle: 'Eröffnung nachschlagen',
+    searchHint:
+      'Tippe einen Namen (Sizilianisch, Französisch, Damengambit) oder wähle oben einen ECO-Band.',
+    datasetNote: 'Datensatz {source}, gemeinfrei (CC0).',
     bandBeginner: 'Anfänger',
     bandClub: 'Verein',
     bandStrong: 'Stark',
     whatIsPlayed: 'Was hier gespielt wird',
+    coverageBefore: 'Die Statistik umfasst die ersten',
+    coverageStrong: '{n} Züge',
+    coverageAfter: '. Danach ist jede Stellung zu selten, als dass ein Prozentsatz etwas aussagt.',
+    tooRare:
+      'Weniger als vierzig Partien auf diesem Niveau aus dieser Stellung: zu wenig für eine ehrliche Aussage. Du bist schon abseits der bekannten Wege.',
+    footer:
+      '{parties} Partien · Zug {coup} von {total} erfasst · der zweite Prozentsatz ist die Ausbeute der Seite am Zug, Remis zählt halb.',
     masterGames: 'Meisterpartien',
   },
 
@@ -2021,6 +2081,7 @@ export const de: Traduction = {
     ratedSuffix: ' · gewertet',
     join: 'Beitreten',
     deleteGame: 'Diese Partie löschen',
+    expired: 'abgelaufen',
     expiresIn: 'läuft ab in {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -2054,6 +2115,9 @@ export const de: Traduction = {
     title: 'Profil',
     rating: 'Wertung',
     eloAndPeak: 'Elo {elo} · Höchstwert {record}',
+    winsShort: '{n} S',
+    drawsShort: '{n} R',
+    lossesShort: '{n} N',
     provisional: 'vorläufig',
     gamesPlayed: 'Partien',
     winRate: 'Siege',
@@ -2305,6 +2369,7 @@ export const de: Traduction = {
     language: 'Sprache',
     languageHint:
       'Die Sprache der Oberfläche. Lektionen und Erklärungen bleiben auf Französisch oder Englisch.',
+    languageGroupLabel: 'Sprache der Oberfläche',
     languageCoverage:
       'Französisch und Englisch sind vollständig. In den anderen Sprachen erscheint Fehlendes auf Englisch.',
     account: 'Konto',
@@ -2389,6 +2454,7 @@ export const de: Traduction = {
     seeTheMap: 'Karte ansehen',
     hello: 'Hallo {pseudo}',
     startCareer: 'Deine Karriere beginnen',
+    reviewPath: 'Den Weg noch einmal ansehen',
     start: 'Beginnen',
     analyseAGame: 'Eine Partie analysieren',
   },
@@ -2425,6 +2491,7 @@ export const de: Traduction = {
     daysOne: '{n} Tag',
     alsoForYou: 'Auch für dich',
     reviewLastGame: 'Deine letzte Partie ansehen',
+    reviewLastGameAgainst: 'Deine Partie gegen {adversaire} ansehen',
   },
 
   daily: {
@@ -2646,6 +2713,11 @@ export const de: Traduction = {
     revisionWatch: 'Schau zu: Dieser Zug spielt sich von selbst.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Anhang',
+    appendixInline: 'Anhang',
+  },
+
   lessonExtra: {
     theMoveWas: 'Der Zug war {coup}. Spiel ihn, um weiterzumachen.',
     showMe: 'Zeig es mir',
@@ -2722,6 +2794,7 @@ export const de: Traduction = {
     abandon: 'Dieses Turnier aufgeben',
     playThisGame: 'Diese Partie spielen',
     results: 'Ergebnisse',
+    simulatedTitle: 'Ergebnis nach Elo-Abstand ausgelost; die Partie wurde nicht gespielt.',
     simulated: 'simuliert',
   },
 
@@ -2803,6 +2876,8 @@ export const de: Traduction = {
     registered: 'Angemeldet. Die Arena beginnt zur geplanten Zeit.',
     takeABreak: 'Pause machen',
     paused: 'Pausiert. Deine Punkte bleiben erhalten.',
+    scoring:
+      'Zwei Punkte für einen Sieg, einer für Remis. Ab dem zweiten Sieg in Folge zählt jeder doppelt: So bleibt die Arena bis zuletzt offen.',
   },
 
   watch: {
@@ -2839,13 +2914,33 @@ export const de: Traduction = {
     readOnly: '. Nur zum Zuschauen: Du kannst nicht für andere ziehen.',
   },
 
+  entetes: {
+    tournois: 'Allein gegen den Computer, sofort, oder in einer Arena mit allen, die online sind.',
+  },
+
   tools: {
+    clockBlurb:
+      'Zwei Uhren, ein Inkrement, jeder tippt nach dem Zug auf seine Seite. Mit einem elektronischen Brett verbunden, schreibt sie die Partie mit.',
+    eloBlurb:
+      'Deine Wertungszahl, dein K-Faktor, deine Partien: was dir das Turnier bringt oder kostet, und deine Leistung. Nach der FIDE-Formel.',
     drawTitle: 'Auslosung',
+    drawBlurb:
+      'Wer hat Weiß, wer spielt gegen wen, in welcher Reihenfolge. Eine Auslosung, die alle sehen.',
     arbiterTitle: 'Schiedsrichter-Spickzettel',
+    arbiterBlurb:
+      'Berührte Figur, regelwidriger Zug, Blättchen, reklamiertes Remis: was die FIDE-Regeln sagen, auf einer Seite.',
+    intro:
+      'Was rund ums Brett nützt: als Begleitung einer Partie mit echten Figuren und echtem Gegenüber.',
   },
 
   community: {
     title: 'Gemeinschaft',
+    leaderboardBlurb:
+      'Wer hier spielt und wie stark. Jede Bedenkzeit hat ihre eigene Liste, Puzzles zählen getrennt.',
+    statsBlurb:
+      'Was deine Partien über dein Spiel sagen: die Eröffnung, die dir am wenigsten bringt, die Bedenkzeit, die dir liegt, die Stunde, in der du schlecht spielst.',
+    intro:
+      'Die anderen Spieler und was du mit ihnen machst: dich vergleichen, euch wiederfinden und sehen, was deine Partien über dein Spiel sagen.',
   },
 
   misc: {
@@ -2856,6 +2951,7 @@ export const de: Traduction = {
     alsoIn: 'Auch in {rubrique}',
     glossaryNotOurWord: 'Das Wort „{mot}“ verwenden wir hier nicht. Was du suchst, heißt {termes}.',
     glossaryNoMatch: 'Kein Begriff passt zu „{mot}“.',
+    loading3d: '3D wird geladen…',
     exitFullscreen: 'Vollbild verlassen',
     fullscreen: 'Vollbild',
     dailyQuest: 'Tagesauftrag',
@@ -2895,16 +2991,20 @@ export const de: Traduction = {
     undetailed: 'nicht aufgeschlüsselt',
     footer:
       'Le Coup Parfait – freie Software unter der AGPL-3.0-Lizenz. Keine Werbung, kein Tracking, kein Datenverkauf.',
+    wholeSection: 'der ganze Bereich, groß gezeigt',
   },
 
   quests: {
     left: 'Heute bleiben dir noch {n} Aufträge.',
     leftOne: 'Heute bleibt dir noch {n} Auftrag.',
+    doneToast: '+{xp} Punkte',
+    doneToastStreak: '+{xp} Punkte · Serie: {jours}',
     daily: 'Die Tagesaufgabe lösen',
     dailyAction: 'Zug finden',
     play: 'Partie spielen',
     win: 'Eine Partie gewinnen',
     threePuzzles: '3 Aufgaben in Folge lösen',
+    threePuzzlesDetail: 'drei am selben Tag gelöst',
     solvePuzzles: 'Aufgaben lösen',
   },
 
@@ -2914,6 +3014,7 @@ export const de: Traduction = {
     lastMoveSecondsAgo: 'letzter Zug vor {n} s',
     lastMoveMinutesAgo: 'letzter Zug vor {n} min',
     readMore: 'Weiterlesen',
+    wholeSection: 'der ganze Bereich, groß gezeigt',
     installTitle: 'Le Coup Parfait installieren',
     installIos:
       'Tippe auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Das schaltet auf dem iPhone auch die Benachrichtigungen frei.',
@@ -2984,10 +3085,72 @@ export const de: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Ein Administratorkonto lässt sich hier nicht löschen.',
+    deleteAccountWrongName: 'Der Benutzername stimmt nicht überein.',
+    deleteAccountWrongPassword: 'Falsches Passwort.',
+    unreadable: 'Unlesbare Anfrage.',
+    signInRequired: 'Anmeldung erforderlich.',
+    notFound: 'Nicht gefunden.',
+    unavailable: 'Nicht verfügbar.',
+    actionFailed: 'Aktion nicht möglich.',
+    saveFailed: 'Speichern nicht möglich.',
+    accountNotFound: 'Konto nicht gefunden.',
     passwordTooShort: 'Passwort zu kurz (mindestens 8 Zeichen).',
+    gameNotFoundOrRated:
+      'Partie nicht gefunden oder gewertet: Eine gewertete Partie lässt sich nicht löschen.',
+    noMoveToAnalyse: 'Kein Zug zu analysieren.',
+    gameTooLongAnalysis: 'Partie zu lang (höchstens 300 Halbzüge).',
+    tooManyRequests: 'Zu viele Anfragen. Versuche es in ein paar Minuten wieder.',
+    tooManyResends: 'Zu oft erneut gesendet. Versuche es in ein paar Minuten wieder.',
+    tooManyAttempts: 'Zu viele Versuche. Versuche es in ein paar Minuten wieder.',
+    tooManyInvites: 'Zu viele Einladungen gesendet. Versuche es in ein paar Minuten wieder.',
+    noAddressOnFile: 'Keine Adresse hinterlegt.',
+    noMailYet: 'Dieser Server verschickt noch keine E-Mails.',
+    nameAndPasswordRequired: 'Benutzername und Passwort sind erforderlich.',
+    accountsDown: 'Der Kontodienst ist nicht verfügbar. Du kannst ohne Konto weiterspielen.',
+    leaderboardDown: 'Die Rangliste ist gerade nicht verfügbar.',
     gameNotFound: 'Partie nicht gefunden.',
+    notYourTurn: 'Du bist nicht am Zug.',
     illegalMove: 'Unzulässiger Zug.',
+    gameFinished: 'Diese Partie ist beendet.',
+    gameCorrupt: 'Diese Partie ist nicht mehr lesbar: Ihre gespeicherten Züge sind beschädigt.',
+    gameChanged: 'Die Partie hat sich inzwischen geändert. Lade sie neu, bevor du ziehst.',
+    friendUnknownUser: 'Hier heißt niemand so.',
+    friendSelf: 'Mit sich selbst befreundet sein ist schwierig.',
+    friendAlready: 'Ihr seid schon verbunden.',
+    analysisRefused: 'Der Analyseserver hat die Anfrage abgelehnt.',
+    analysisTimeout: 'Die Analyse hat zu lange gedauert.',
+    analysisUnreachable:
+      'Der Analyseserver ist nicht erreichbar. Die Analyse läuft in deinem Browser weiter, mit geringerer Tiefe.',
+    verifyLinkExpired: 'Dieser Link ist abgelaufen. Fordere in deinem Profil einen neuen an.',
+    verifyLinkUnknown: 'Dieser Link passt zu nichts. Vielleicht wurde er schon benutzt.',
+    providerRefused: 'Der Anbieter hat die Anfrage abgelehnt.',
+    notInYourList: 'Diese Person steht nicht in deinem Adressbuch.',
+    playerNotFound: 'Spieler nicht gefunden.',
+    dailyUnavailable: 'Die Tagesaufgabe ist nicht verfügbar.',
     noPuzzle: 'Die Puzzles sind bald zurück. Versuch es gleich noch einmal.',
+    pickAName: 'Wähle einen Benutzernamen.',
+    inviteMatchesNobody: 'Dieser Einladungslink passt zu niemandem.',
+    gameNotSaved: 'Partie nicht gespeichert.',
+    challengeGoneOrExpired: 'Herausforderung nicht gefunden oder abgelaufen.',
+    challengeNotFound: 'Herausforderung nicht gefunden.',
+    chapterNotFound: 'Kapitel nicht gefunden.',
+    studyNotFound: 'Studie nicht gefunden.',
+    requestTooLarge: 'Anfrage zu groß.',
+    invalidName: 'Ungültiger Name: nur Buchstaben, Ziffern, Binde- und Unterstriche.',
+    directoryDown: 'Verzeichnis nicht verfügbar.',
+    gameServerDown: 'Der Spielserver ist nicht erreichbar.',
+    pushFailed:
+      'Senden fehlgeschlagen. Prüfe die Benachrichtigungen in den Einstellungen deines Telefons.',
+    notificationsUnconfigured: 'Benachrichtigungen sind auf diesem Server nicht eingerichtet.',
+    deviceNotSubscribed: 'Dieses Gerät ist nicht angemeldet.',
+    gameTooLong: 'Partie zu lang.',
+    profilesDown: 'Der Profildienst ist nicht verfügbar.',
+    puzzlesDown: 'Der Puzzle-Dienst ist nicht verfügbar.',
+    statsUnavailable: 'Statistik nicht verfügbar.',
+    tournamentNotFound: 'Turnier nicht gefunden.',
+    tournamentGoneOrOver: 'Turnier nicht gefunden oder beendet.',
+    neuralVoiceUnavailable: 'Neuronale Stimme nicht verfügbar.',
   },
 
   motifs: {
@@ -3067,14 +3230,162 @@ export const de: Traduction = {
 
   niveaux: {
     debutant: 'Anfänger',
+    apprenti: 'Lehrling',
     club: 'Verein',
     confirme: 'Erfahren',
     fort: 'Stark',
+    expert: 'Experte',
+  },
+
+  rangs: {
+    poulain: 'Fohlen',
+    cavale: 'Streitross',
+    eclaireur: 'Späher',
+    francTireur: 'Freischütze',
+    stratege: 'Stratege',
+    maitre: 'Meister des Rosses',
+  },
+
+  axes: {
+    capture: {
+      attire: 'Material schlagen',
+      repousse: 'Schlagzüge auslassen',
+    },
+    check: {
+      attire: 'Schach geben',
+      repousse: 'Schachs vermeiden',
+    },
+    pawnPush: {
+      attire: 'die Bauern vorrücken',
+      repousse: 'die Bauern stehen lassen',
+    },
+    development: {
+      attire: 'die Figuren entwickeln',
+      repousse: 'die Entwicklung vernachlässigen',
+    },
+    sacrifice: {
+      attire: 'Material opfern',
+      repousse: 'jedes Opfer ablehnen',
+    },
+    quiet: {
+      attire: 'ruhige Züge spielen',
+      repousse: 'nie ruhig bleiben',
+    },
   },
 
   arbitrage: {
+    title: 'Schiedsrichter-Merkblatt',
     paceRapid: 'Schnellschach',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Eine ganze Partie durchhalten',
+    },
+    'pieces-en-prise': {
+      nom: 'Keine Figuren mehr verschenken',
+    },
+    'voir-ladversaire': {
+      nom: 'Sehen, was der Gegner vorhat',
+    },
+    'un-plan': {
+      nom: 'Mit einem Plan spielen',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Offene Linien',
+        },
+        'l-avant-poste': {
+          titre: 'Der Vorposten',
+        },
+      },
+    },
+    technique: {
+      nom: 'Verwerten und standhalten',
+    },
+    prophylaxie: {
+      nom: 'Vorbeugen vor dem Vorgehen',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Nichts hängen lassen',
+      consigne:
+        'Geh vor jedem Zug deine Figuren durch: Welche sind angegriffen, und wovon? Zieh erst, wenn du die Antwort hast.',
+      aRegarder:
+        'Sobald der Kommentar von einer hängenden Figur spricht, deiner oder seiner, zeigt sich das Thema.',
+    },
+    fourchettes: {
+      nom: 'Gabeln',
+      consigne:
+        'Such Felder, von denen ein Springer zwei Figuren zugleich erreicht, deine wie die gegnerischen. Auch Damen und Bauern geben Gabeln.',
+      aRegarder:
+        'Achte auf Figurenpaare auf gleichfarbigen Feldern, einen Springerzug voneinander entfernt.',
+    },
+    clouages: {
+      nom: 'Fesselungen und Spieße',
+      consigne:
+        'Stell deine Schwerfiguren auf eine Linie mit den gegnerischen und stell deine nicht vor deinen König oder deine Dame.',
+      aRegarder:
+        'Die Diagonalen und Linien, auf denen König und Dame des Gegners stehen: Dort entstehen Fesselungen.',
+    },
+    couloir: {
+      nom: 'Die Grundreihe',
+      consigne:
+        'Behalte beide Grundreihen im Blick: seine zum Eindringen, deine, um nicht eingesperrt zu werden. Früh ein Luftloch für den König.',
+      aRegarder: 'Frag dich nach jedem Tausch von Schwerfiguren, wer die achte Reihe beherrscht.',
+    },
+    developpement: {
+      nom: 'Alle Figuren entwickeln',
+      consigne:
+        'Ein Bauer ins Zentrum, dann mit jedem Zug eine neue Figur, bis alles draußen und der König sicher ist. Keine Figur zweimal.',
+      aRegarder:
+        'Zähl im zehnten Zug deine entwickelten Figuren. Acht sind hervorragend; bei vier bleibt es auch nächstes Mal bei diesem Thema.',
+    },
+    colonnes: {
+      nom: 'Offene Linien',
+      consigne:
+        'Finde die Linie ohne Bauern und stell einen Turm darauf. Dann den zweiten dahinter, und dring auf die siebte Reihe ein.',
+      aRegarder:
+        'Die Bauernstruktur: Die offene Linie ist darin schon vorgezeichnet, zu rechnen gibt es nichts.',
+    },
+    'avant-poste': {
+      nom: 'Der Vorposten',
+      consigne:
+        'Such ein vorgeschobenes Feld, das kein gegnerischer Bauer angreifen kann, und setz einen Springer darauf. Dort bleibt er bis zum Schluss.',
+      aRegarder:
+        'Die Felder vor den rückständigen Bauern des Gegners und die, die seine Struktur endgültig aufgegeben hat.',
+    },
+    'roi-expose': {
+      nom: 'Den König angreifen',
+      consigne:
+        'Zähl vor dem Angriff Angreifer und Verteidiger. Drei gegen zwei reicht; zwei gegen drei klappt nie.',
+      aRegarder: 'Sein Bauernschutz: Sobald sich ein Feld vor dem König öffnet, ist das Thema da.',
+    },
+    'pion-passe': {
+      nom: 'Der Freibauer',
+      consigne:
+        'Bilde einen Freibauern, wo du die Mehrheit hast, schieb ihn vor und stell den Turm dahinter. Den gegnerischen blockiert ein Springer.',
+      aRegarder:
+        'Sobald die Damen weg sind, zähl die Bauern auf jedem Flügel: Die Mehrheit sagt, wo du spielst.',
+    },
+    'deux-faiblesses': {
+      nom: 'Das Prinzip der zwei Schwächen',
+      consigne:
+        'Leg eine erste Schwäche fest und eröffne dann am anderen Ende eine zweite Front. Beides kann die Verteidigung nicht decken.',
+      aRegarder:
+        'Isolierte, doppelte und rückständige Bauern auf beiden Seiten: Das sind die Schwächen, die man festlegt.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Schlicht und modern.',
+    },
+    'pieces-rhos': {
+      note: 'Flächige Farben, gemeinfrei.',
+    },
   },
 
   memo: {
@@ -3106,16 +3417,34 @@ export const de: Traduction = {
         theme: 'Gefangene Figur',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Offene Linien',
+      },
+      'avant-poste': {
+        title: 'Der Vorposten',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Der Freibauer',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — Schach lernen, spielen, besser werden',
+    ogTitle: 'Le Coup Parfait — Schach, endlich erklärt',
     androidApp: 'Die Android-App',
+    privacy: 'Datenschutzerklärung',
     deleteAccount: 'Dein Konto löschen',
     installDesktop: 'Auf dem Computer installieren',
     about: 'Über',
     admin: 'Verwaltung',
     friends: 'Freunde',
     analysis: 'Eine Partie analysieren',
+    sharedAnalysis: 'Eine analysierte Partie',
+    listen: 'Lehrgang anhören',
     learn: 'Lernen',
     levelTest: 'Einstufungstest',
     tier: 'Deine Stufe',
@@ -3128,17 +3457,27 @@ export const de: Traduction = {
     credits: 'Danksagungen & Lizenzen',
     editor: 'Stellungseditor',
     train: 'Trainieren',
+    study: 'Studie',
     studies: 'Studien',
     endgames: 'Endspiele',
     glossary: 'Glossar',
+    opponents: 'Die künstlichen Gegner',
+    playFriend: 'Gegen jemanden spielen',
+    playLichess: 'Gegen jemanden auf Lichess',
     play: 'Spielen',
+    local: 'Am selben Bildschirm',
     computer: 'Gegen den Computer',
     computerDesc: 'Fünfundzwanzig Stufen, vom allerersten Zug bis zum Großmeister.',
+    liveGame: 'Laufende Partie',
+    lesson: 'Übungspartie mit Thema',
     watch: 'Eine Partie zuschauen',
+    watchSomeone: 'Partie von {pseudo}',
     forgotten: 'Passwort vergessen',
     elo: 'Elo-Rechner',
+    arbitration: 'Schiedsrichter-Merkblatt',
     tools: 'Werkzeuge',
     draw: 'Auslosung',
+    stakes: 'Worum es in den Eröffnungen geht',
     openings: 'Eröffnungen',
     more: 'Mehr',
     settings: 'Einstellungen',
@@ -3147,8 +3486,10 @@ export const de: Traduction = {
     duel: 'Aufgabenduell',
     reset: 'Neues Passwort',
     stats: 'Statistiken',
+    tournament: 'Turnier',
     tournaments: 'Turniere',
     computerTournament: 'Turnier gegen den Computer',
+    verify: 'Bestätigung der Adresse',
     vision: 'Brettblick',
     lessonNotFound: 'Lektion nicht gefunden',
   },
@@ -3162,31 +3503,48 @@ export const de: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} fordert dich zu einer Partie heraus',
+    unrecognisedFormat: 'Format nicht erkannt',
     paste: 'Einfügen',
     asImage: 'Bild',
     flip: 'Drehen',
     clear: 'Leeren',
     remove: 'Entfernen',
+    toMove: 'Am Zug',
+    beforeEachMove: 'Vor jedem Zug',
+    except: 'Außer',
+    syllabus: 'Lehrplan',
     refresh: 'Aktualisieren',
     chapter: 'Kapitel',
     undo: 'Rückgängig',
     options: 'Optionen',
     seeMyTier: 'Meine Stufe ansehen',
+    whichGames: 'Welche Partien anzeigen',
     watch: 'Zuschauen',
     back: 'Zurück',
     startPosition: 'Grundstellung',
+    aNameAndPassword: 'ein Benutzername und ein Passwort',
+    freeNoEmail: 'kostenlos, ohne E-Mail-Pflicht',
+    playArrow: 'Spielen →',
     nextMove: 'Nächster Zug',
     toEnd: 'Ende',
     capturedPieces: 'Geschlagene Figuren',
     send: 'Senden',
     goDeeper: 'Vertiefen',
+    service: 'Dienst',
     load: 'Laden',
+    mainNav: 'Hauptnavigation',
     sections: 'Bereiche',
     needsAccount: 'erfordert ein Konto',
+    quickNav: 'Schnellnavigation',
+    secondaryLinks: 'Weitere Links',
+    erase: 'Löschen',
     invitation: 'Einladung',
+    notification: 'Benachrichtigung',
     giveUp: 'Aufgeben',
     reset: 'Zurücksetzen',
     analyse: 'Analyse',
+    goPlay: 'Spielen gehen',
+    deadLinkShort: 'Link unbrauchbar',
     newRecord: 'Neuer Rekord!',
     show: 'Anzeigen',
     hide: 'Ausblenden',
@@ -3199,6 +3557,14 @@ export const de: Traduction = {
     doorComputer: 'Gegen den Computer spielen',
     createAccount: 'Konto erstellen',
     community: 'Gemeinschaft',
+    communityIntro:
+      'Die anderen Spieler und was du mit ihnen machst: dich vergleichen, euch wiederfinden und sehen, was deine Partien über dein Spiel sagen.',
+    leaderboardBlurb:
+      'Wer hier spielt und wie stark. Jede Bedenkzeit hat ihre eigene Liste, Puzzles zählen getrennt.',
+    friendsBlurb:
+      'Dein Adressbuch: wer online ist, wer dich herausgefordert hat, und der Einladungslink für alle ohne Konto.',
+    statsBlurb:
+      'Was deine Partien über dein Spiel sagen: die Eröffnung, die dir am wenigsten bringt, die Bedenkzeit, die dir liegt, die Stunde, in der du schlecht spielst.',
     serverDown: 'Der Server ist nicht erreichbar.',
     changeAvatar: 'Avatar ändern',
     pickAvatar: 'Avatar wählen',
@@ -3211,10 +3577,18 @@ export const de: Traduction = {
     replayAnswer: 'Antwort noch einmal anhören',
     askPlaceholder: 'Stell deine Frage…',
     askAboutPosition: 'Stell deine Frage zu dieser Stellung',
+    driverChessnutUsb: 'Chessnut per Kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimentell)',
+    driverMillenniumUsb: 'Millennium per Kabel',
+    driverMillenniumUsbModels: 'ChessLink über USB',
+    driverPegasusModels: 'Präsenzerkennung, mit LEDs',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (ohne LEDs)',
     noBluetooth: 'Dieser Browser unterstützt kein Bluetooth.',
     noHid: 'Dieser Browser unterstützt kein WebHID.',
     noSerial: 'Dieser Browser unterstützt kein Web Serial.',
+    noStreams: 'Der serielle Anschluss erlaubt weder Lesen noch Schreiben.',
     connectFailed: 'Verbindung nicht möglich.',
+    gattFailed: 'GATT-Verbindung fehlgeschlagen.',
     noCardChosen: 'Kein Brett ausgewählt.',
     cardDisconnected: 'Brett getrennt.',
     cardDisconnectedWhy: 'Brett getrennt: {raison}',
@@ -3249,6 +3623,8 @@ export const de: Traduction = {
     maiaDown: 'Maia ist nicht erreichbar.',
     engineCouldntPlay:
       'Die Engine konnte nicht ziehen. Versuch es noch einmal oder lade die Seite neu.',
+    unreadableResponse: 'Unlesbare Antwort des Anbieters.',
+    noStream: 'Der Anbieter hat keinen Datenstrom geliefert.',
     evalOverTime: 'Verlauf der Bewertung während der Partie',
     previousMove: 'Vorheriger Zug',
     seeYouSoon: 'Bis bald!',
@@ -3267,6 +3643,93 @@ export const de: Traduction = {
       'Die Engine nach dem besten Zug fragen?\n\nDein Gegenüber erfährt es im Chat der Partie.',
   },
 
+  catalog: {
+    setStauntonHint: 'Der Turnierstandard seit 1849.',
+    setMeridaHint: 'Klare Umrisse, auch klein sehr gut lesbar.',
+    setAlphaHint: 'Massive Silhouetten ohne überflüssige Details.',
+    setChessnutHint: 'Schlicht und modern.',
+    setFantasy: 'Fantasie',
+    setFantasyHint: 'Plastische Formen, weiche Schatten.',
+    setCeltic: 'Keltisch',
+    setCelticHint: 'Flechtwerk und gravierte Linien.',
+    setSpatial: 'Weltraum',
+    setSpatialHint: 'Futuristische Formen in Perspektive.',
+    setRhosHint: 'Flächige Farben, gemeinfrei.',
+    setPixelHint: 'Ein Gruß an die 8-Bit-Schachbretter.',
+    setLetter: 'Buchstaben',
+    setLetterHint: 'Nur die Anfangsbuchstaben: maximale Lesbarkeit.',
+    boardAurore: 'Polarlicht',
+    boardNoyer: 'Nussbaum',
+    boardMarbre: 'Marmor',
+    boardArdoise: 'Schiefer',
+    boardMousse: 'Moos',
+    boardPapier: 'Papier',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepia',
+    matIvory: 'Elfenbein',
+    matMarble: 'Marmor',
+    matGlass: 'Glas',
+    colClassic: 'Elfenbein und Ebenholz',
+    colClassicHint: 'Die Farben eines echten Turniersatzes.',
+    colPure: 'Weiß und Schwarz',
+    colPureHint: 'Höchster Kontrast, keine Zweifel.',
+    colWood: 'Ahorn und Nussbaum',
+    colWoodHint: 'Zwei Hölzer, warm.',
+    colMarble: 'Marmor',
+    colMarbleHint: 'Kühl und steinern.',
+    colTheme: 'Dem Design folgen',
+    colThemeHint: 'Die Figuren nehmen die Farben des Bretts an.',
+    colCustom: 'Eigene Farben',
+    colCustomHint: 'Wähle beide Farben selbst.',
+    careerGate: 'Für die Karriere brauchst du ein Konto',
+    careerGateWhy:
+      'Zwölf Kapitel und ein Stand, der bleibt: Das hätte keinen Sinn, wenn er mit dem Tab verschwände.',
+    careerGain1: 'Deine Sterne, dein Rang und deine Erfolge bleiben erhalten',
+    careerGain2: 'Weitermachen, wo du aufgehört hast, auf jedem Gerät',
+    careerGain3: 'Ein Gegner auf deinem echten Niveau, Kapitel für Kapitel',
+    tourneyGate: 'Für Turniere brauchst du ein Konto',
+    tourneyGateWhy:
+      'Eine Arena paart Spieler über mehrere Runden: Sie muss dich zwischen den Partien wiederfinden.',
+    tourneyGain1: 'Eine Arena erstellen und andere Spieler anmelden',
+    tourneyGain2: 'Eine Rangliste, die von Runde zu Runde weiterläuft',
+    tourneyGain3: 'Solo-Turniere gegen den Computer, mit Tabelle',
+    friendsGate: 'Für die Freundesliste brauchst du ein Konto',
+    friendsGateWhy: 'Freunde finden sich über den Benutzernamen: Du brauchst also einen.',
+    friendsGain1: 'Jemanden mit einem Klick herausfordern, ohne Link',
+    friendsGain2: 'Sehen, wer online ist und wer auf deinen Zug wartet',
+    friendsGain3: 'Ein Einladungslink auf deinen Namen',
+    corrGate: 'Für Fernschach brauchst du ein Konto',
+    corrGateWhy:
+      'Eine Partie über mehrere Tage muss dich bei jeder Rückkehr erkennen, sonst ist sie mit dem ersten geschlossenen Tab verloren.',
+    corrGain1: 'Mehrere laufende Partien, in deinem Tempo',
+    corrGain2: 'Ein Zähler, der dir sagt, wo du am Zug bist',
+    corrGain3: 'Nichts muss zwischen zwei Zügen offen bleiben',
+    statsGate: 'Für die Statistik brauchst du ein Konto',
+    statsGateWhy:
+      'Sie wird aus deinen gespeicherten Partien berechnet: Ohne Konto gehört keine Partie jemandem.',
+    statsGain1: 'Deine Genauigkeit und geschätzte Elo, Partie für Partie',
+    statsGain2: 'Deine meistgespielten Eröffnungen und ihre Ergebnisse',
+    statsGain3: 'Die Partiephase, die dich die meisten Punkte kostet',
+    studiesGate: 'Für Studien brauchst du ein Konto',
+    studiesGateWhy:
+      'Eine Studie gehört dir und bleibt von Sitzung zu Sitzung: Wir müssen wissen, wem sie gehört.',
+    studiesGain1: 'Kommentierte Stellungen, gespeichert und fortgesetzt',
+    studiesGain2: 'Deine Varianten mitsamt Kommentaren',
+    dailyGate: 'Für die Tagesaufgabe brauchst du ein Konto',
+    dailyGateWhy:
+      'Dieselbe Stellung für alle, einmal am Tag: Das ist eine Serie, und eine Serie zählt man über die Zeit.',
+    dailyGain1: 'Deine Tage in Folge und dein Rekord',
+    dailyGain2: 'Die Tagesziele und ihre Punkte',
+    dailyGain3: 'Die normalen Puzzles bleiben frei und unbegrenzt',
+  },
+
+  announce: {
+    fromTeam: 'Ein Wort vom Team',
+    forYou: 'Nachricht für dich',
+    signed: 'von {auteur}',
+    dismiss: 'Nachricht schließen',
+  },
+
   admin: {
     title: 'Verwaltung',
     tabTools: 'Werkzeuge',
@@ -3276,6 +3739,7 @@ export const de: Traduction = {
     tryAgain: 'Versuch es gleich noch einmal.',
     serverDown: 'Der Server ist nicht erreichbar.',
     modeComputer: 'Gegen den Computer',
+    modeTournament: 'Turnier',
     modeCorrespondence: 'Fernschach',
     paceRapid: 'Schnellschach',
     paceClassical: 'Klassisch',
@@ -3286,6 +3750,7 @@ export const de: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Alle',
     filterOnline: 'Online',
+    actionImpossible: 'Aktion nicht möglich.',
     search: 'Suchen',
     online: 'online',
     gamesCount: '{n} Partien',
@@ -3299,9 +3764,48 @@ export const de: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Schach',
+    avatarChessHint: 'Die Figuren des Spiels, passend zum Thema.',
+    avatarAnimals: 'Tiere',
+    avatarAnimalsHint: 'Am besten erkennbar, wenn sie klein sind.',
+    avatarCreatures: 'Wesen',
+    avatarCreaturesHint: 'Für alle, die das Fantastische mögen.',
+    avatarNature: 'Natur',
+    avatarNatureHint: 'Schlicht, lesbar, ohne Anspruch.',
+    avatarObjects: 'Gegenstände',
+    avatarObjectsHint: 'Ein wenig Charakter, ohne Maskottchen.',
     checkmate: 'Schachmatt',
+    gains: 'Gewinnt {n} Punkte',
+    gainsOne: 'Gewinnt {n} Punkt',
+    loses: 'Verliert {n} Punkte',
+    losesOne: 'Verliert {n} Punkt',
     evenTrade: 'Gleicher Abtausch',
     safeSquare: 'Sicheres Feld',
+    withCheck: ' · Schach',
+    defaultVoice: 'Standardstimme',
+    systemDefaultVoice: 'Standardstimme des Systems',
+    neuralDown: 'Der neuronale Sprachserver antwortet nicht.',
+    engineSlow: 'Die Engine braucht zu lange zum Starten.',
+    engineStopped: 'Engine angehalten',
+    engineNotStarted: 'Engine nicht gestartet',
+    analysisCancelled: 'Analyse abgebrochen',
+    positionRejected: 'Ungültige Stellung: Die Engine kann sie nicht analysieren.',
+    iaUnreadable: 'Unlesbare Antwort des Anbieters.',
+    iaNoStream: 'Der Anbieter hat keinen Datenstrom geliefert.',
+    loading3d: '3D wird geladen…',
+    iaModelUnavailable:
+      'Dieses Modell ist für deinen Schlüssel nicht verfügbar. Wähle ein anderes aus der Liste.',
+    iaKeyRefused: 'Dein Schlüssel wurde abgelehnt. Prüfe ihn in den Einstellungen.',
+    iaOutOfCredit: 'Dein Guthaben bei diesem Anbieter ist aufgebraucht.',
+    iaNoSuchModel: 'Dieses Modell gibt es bei diesem Anbieter nicht. Wähle ein anderes.',
+    iaTooMany: 'Zu viele Anfragen hintereinander. Warte ein paar Sekunden.',
+    iaUnreachable:
+      'Dienst nicht erreichbar. Läuft er auf deinem Rechner, erlaube ihm, Webseiten zu antworten (Variable OLLAMA_ORIGINS bei Ollama).',
+    iaTimeout: 'Der Anbieter hat zu lange gebraucht.',
+    iaPickModel: 'Wähle zuerst ein Modell.',
+    iaEnterKey: 'Gib zuerst deinen Schlüssel ein.',
+    iaServerError: 'Der Anbieter hat Probleme (Fehler {code}). Versuche es gleich noch einmal.',
+    iaNoProvider: 'Kein Anbieter eingerichtet.',
   },
 
   common: {
@@ -3309,6 +3813,9 @@ export const de: Traduction = {
     moveNumber: 'Zug {n}',
     moveNumberLower: 'Zug {n}',
     by: 'von {nom}',
+    assistant: 'Assistent',
+    evaluation: 'Bewertung: {valeur}',
+    gamesShort: '{n} P.',
     white: 'Weiß',
     black: 'Schwarz',
     bullet: 'Bullet',

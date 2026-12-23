@@ -593,15 +593,19 @@ export const hi: Traduction = {
 
   myGames: {
     yourUsernameOn: '{service} पर आपका यूज़रनेम',
+    usernameOn: '{service} यूज़रनेम',
     vsComputer: 'कंप्यूटर के ख़िलाफ़',
+    local: 'एक ही स्क्रीन पर दो',
     vsSomeone: 'किसी के ख़िलाफ़',
     won: 'जीत',
     lost: 'हार',
     title: 'आपकी बाज़ियाँ',
+    hint: 'यहाँ खेली गई बाज़ियाँ। एक क्लिक से लोड होती है, बस विश्लेषण शुरू करना बाक़ी।',
     collapse: 'सूची समेटें',
     versus: 'प्रतिद्वंद्वी: {nom}',
     someOpponent: 'अज्ञात',
     level: '· स्तर {n}',
+    showOthers: 'बाक़ी {n} बाज़ियाँ दिखाएँ',
   },
 
   moveReport: {
@@ -703,6 +707,7 @@ export const hi: Traduction = {
     firstMove: 'पहली चाल (Home)',
     previousArrow: 'पिछली चाल (बायाँ तीर)',
     nextArrow: 'अगली चाल (दायाँ तीर)',
+    lastMove: 'आख़िरी चाल (End)',
   },
 
   gate: {
@@ -772,6 +777,7 @@ export const hi: Traduction = {
   },
 
   confidentialite: {
+    title: 'गोपनीयता नीति',
     notificationsTitle: 'सूचनाएँ',
     deleteTitle: 'अपना खाता हटाएँ',
   },
@@ -835,6 +841,25 @@ export const hi: Traduction = {
     alreadyDone: 'यह पहले ही हो चुका था',
     confirmed: 'पता सत्यापित हुआ',
     accountWorks: 'आपका खाता चालू है: केवल पते का सत्यापन बाक़ी है।',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} ओपनिंग, वेरिएशन से नहीं बल्कि उनके लक्ष्य से समझाई गईं: विचार, प्यादों की संरचना, दोनों पक्षों की योजना और पहली दस चालों का जाल।',
+    afterE4: '1.e4 के बाद',
+    afterE4Sub: 'केंद्र तुरंत क़ब्ज़े में, और जवाब देने के छह तरीक़े।',
+    afterD4: '1.d4 के बाद',
+    afterD4Sub: 'धीमी, ज़्यादा बंद, और तीस चालों की योजनाएँ।',
+    noCentrePawn: 'केंद्र में प्यादा नहीं',
+    noCentrePawnSub: 'इंग्लिश और रेती: केंद्र को दूर से, मोहरों से नियंत्रित करते हैं।',
+    title: 'ओपनिंग में दाँव पर क्या है',
+    intro:
+      'रटने को कोई वेरिएशन नहीं। ग्यारहवीं चाल पर लक्ष्य न पता हो तो दस चालों का सिद्धांत बेकार है, और प्रतिद्वंद्वी लगभग हमेशा चौथी पर किताब छोड़ देता है। बचती है योजना: हर ओपनिंग के लिए तीन वाक्य, जो पूरी बाज़ी चलती है।',
+    searchPlaceholder: 'ओपनिंग, ECO कोड या जाल खोजें…',
+    searchAria: 'ओपनिंग के पन्नों में खोजें',
+    noMatch: '“{recherche}” से मेल खाता कोई पन्ना नहीं। एक्सप्लोरर सभी 3,810 नामित ओपनिंग जानता है।',
+    explorerNote:
+      'आपकी ओपनिंग यहाँ नहीं? एक्सप्लोरर 3,810 जानता है, चालों का क्रम बदलने पर भी पहचानता है और स्तर के अनुसार आँकड़े देता है।',
   },
 
   game: {
@@ -901,6 +926,7 @@ export const hi: Traduction = {
       rewindMate: 'मात से पहले लौटें',
       rewindMateHint:
         'हार फिर भी गिनी जाएगी। अंत दोबारा खेलकर देखें कि क्या हो सकता था। “वापस लें” और पीछे जाता है।',
+      pgnEvent: 'Le Coup Parfait बाज़ी',
       seanceTheme: 'सत्र का विषय',
       seanceNever: 'इस बाज़ी में विषय नहीं आया। ऐसा होता है: वही सत्र दूसरी बाज़ी में आज़माएँ।',
       seanceFor: 'आपके पक्ष में',
@@ -1296,6 +1322,7 @@ export const hi: Traduction = {
     bestReturn: 'अभी सबसे लाभदायक',
     tierNamed: 'पायदान',
     eloAndAbove: '{min} Elo और ऊपर',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} उपाय, लाभ के क्रम में',
     practise: 'अभ्यास में उतारें',
     practiseHint:
@@ -1310,6 +1337,7 @@ export const hi: Traduction = {
     inGameSpeed: '({cadence}, बाज़ियाँ: {parties})',
     inGameSpeedOne: '({cadence}, बाज़ियाँ: {parties})',
     provisionalLeft: '— अभी अस्थायी: पक्का होने में कम से कम {n} बाज़ियाँ',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1800,6 +1828,18 @@ export const hi: Traduction = {
     otherQuests: 'बाक़ी {n} मिशन देखें',
   },
 
+  stakes: {
+    listenStakes: 'मुख्य बात सुनें: {nom}',
+    forWhite: 'सफ़ेद के लिए',
+    forBlack: 'काले के लिए',
+    whitePlan: 'सफ़ेद की योजना',
+    blackPlan: 'काले की योजना',
+    structure: 'संरचना',
+    trap: 'जाल',
+    guidedLesson: 'निर्देशित पाठ',
+    seeOnBoard: 'बिसात पर देखें',
+  },
+
   errors: {
     somethingWrong: 'कुछ गड़बड़ हो गई',
     somethingWrongHint:
@@ -1828,12 +1868,15 @@ export const hi: Traduction = {
     none: 'कोई अखाड़ा नहीं',
     noneSignedIn: 'एक बनाएँ: पाँच मिनट में शुरू होगा, बाकी लोग आ सकेंगे।',
     noneSignedOut: 'बनाने के लिए साइन इन करें।',
+    footer: 'अखाड़ा भीड़ में ही जमता है: तीन खिलाड़ियों के साथ वह प्रतीक्षालय है। शुरू करने से पहले दोस्तों को बताएँ।',
   },
 
   openings: {
+    englishName: 'अंग्रेज़ी नाम: {nom}',
     movesCount: '{n} चालें',
     movesCountOne: '{n} चाल',
     gamesCount: '{n} बाज़ियाँ',
+    moveGames: '{coup}: {n} बाज़ियाँ',
     title: 'ओपनिंग',
     subtitle: '3810 दर्ज ओपनिंग, समझाई हुई और खेलने योग्य।',
     explorer: 'खोजकर्ता',
@@ -1850,14 +1893,28 @@ export const hi: Traduction = {
     bothColoursAfter:
       '— यह अध्ययन बोर्ड है, कोई जवाब नहीं देता। चाल-दर-चाल बढ़ें और देखें हर शाखा कहाँ जाती है।',
     stakesLink: 'क्लब स्तर की {n} ओपनिंग में क्या दाँव पर है',
+    exactlyListed: 'स्थिति ठीक इसी रूप में दर्ज है।',
+    lastKnown: 'आख़िरी ज्ञात स्थिति चाल {n} पर। आप सिद्धांत से बाहर आ गए हैं।',
+    startHint:
+      'बिसात पर पहली चाल चलें या सूची से ओपनिंग चुनें। हर शाखा का नाम और कोड है: ओपनिंग आगे-आगे स्पष्ट होती दिखेगी।',
     unlisted: 'यह स्थिति सूची में नहीं है। कोई जानी-पहचानी चाल चलें या ओपनिंग चुनें।',
     continuations: 'सैद्धांतिक आगे की चालें',
     searchOpening: 'ओपनिंग या ECO कोड खोजें…',
+    searchAria: 'ओपनिंग खोजें',
     searchTitle: 'ओपनिंग खोजें',
+    searchHint: 'नाम लिखें (सिसिलियन, फ़्रेंच, क्वीन्स गैम्बिट) या ऊपर कोई ECO खंड चुनें।',
+    datasetNote: 'डेटा {source}, सार्वजनिक डोमेन (CC0)।',
     bandBeginner: 'शुरुआती',
     bandClub: 'क्लब',
     bandStrong: 'मज़बूत',
     whatIsPlayed: 'यहाँ क्या खेला जाता है',
+    coverageBefore: 'आँकड़े इन शुरुआती चालों तक हैं:',
+    coverageStrong: '{n}',
+    coverageAfter: '। इसके आगे हर स्थिति इतनी दुर्लभ है कि प्रतिशत का कोई अर्थ नहीं।',
+    tooRare:
+      'इस स्तर पर इस स्थिति से चालीस से कम बाज़ियाँ: कुछ ईमानदारी से कहने के लिए बहुत कम। आप जाने-पहचाने रास्तों से बाहर हैं।',
+    footer:
+      '{parties} बाज़ियाँ · {total} में से चाल {coup} · दूसरा प्रतिशत चाल वाले पक्ष का स्कोर है, ड्रॉ आधा अंक गिना जाता है।',
     masterGames: 'उस्तादों के खेल',
   },
 
@@ -1935,6 +1992,7 @@ export const hi: Traduction = {
     ratedSuffix: ' · रेटेड',
     join: 'शामिल हों',
     deleteGame: 'यह बाज़ी हटाएँ',
+    expired: 'समाप्त',
     expiresIn: '{temps} में समाप्त',
     online: 'ऑनलाइन',
     offline: 'ऑफ़लाइन',
@@ -1966,6 +2024,9 @@ export const hi: Traduction = {
     title: 'प्रोफ़ाइल',
     rating: 'रेटिंग',
     eloAndPeak: 'एलो {elo} · सर्वोच्च {record}',
+    winsShort: '{n} जीत',
+    drawsShort: '{n} ड्रॉ',
+    lossesShort: '{n} हार',
     provisional: 'अस्थायी',
     gamesPlayed: 'खेल',
     winRate: 'जीत',
@@ -2205,6 +2266,7 @@ export const hi: Traduction = {
     neuralUnavailable: 'स्वाभाविक आवाज़ उपलब्ध नहीं: आपके डिवाइस की आवाज़ बोल रही है।',
     language: 'भाषा',
     languageHint: 'इंटरफ़ेस की भाषा। पाठ और व्याख्याएँ फ़्रेंच या अंग्रेज़ी में रहते हैं।',
+    languageGroupLabel: 'इंटरफ़ेस की भाषा',
     languageCoverage: 'फ़्रेंच और अंग्रेज़ी पूरी हैं। बाकी भाषाओं में जो अनूदित नहीं, वह अंग्रेज़ी में दिखता है।',
     account: 'खाता',
     reset: 'डिफ़ॉल्ट सेटिंग बहाल करें',
@@ -2286,6 +2348,7 @@ export const hi: Traduction = {
     seeTheMap: 'नक्शा देखें',
     hello: 'नमस्ते {pseudo}',
     startCareer: 'अपना करियर शुरू करें',
+    reviewPath: 'तय किया रास्ता फिर देखें',
     start: 'शुरू करें',
     analyseAGame: 'किसी खेल का विश्लेषण',
   },
@@ -2321,6 +2384,7 @@ export const hi: Traduction = {
     daysOne: '{n} दिन',
     alsoForYou: 'आपके लिए और भी',
     reviewLastGame: 'अपनी पिछली बाज़ी देखें',
+    reviewLastGameAgainst: '{adversaire} से अपनी बाज़ी दोहराएँ',
   },
 
   daily: {
@@ -2527,6 +2591,11 @@ export const hi: Traduction = {
     revisionWatch: 'देखें: यह चाल अपने आप चलती है।',
   },
 
+  lessonNew: {
+    appendixHeading: 'परिशिष्ट',
+    appendixInline: 'परिशिष्ट',
+  },
+
   lessonExtra: {
     theMoveWas: 'चाल {coup} थी। आगे बढ़ने के लिए उसे खेलें।',
     showMe: 'मुझे दिखाएँ',
@@ -2600,6 +2669,7 @@ export const hi: Traduction = {
     abandon: 'यह टूर्नामेंट छोड़ें',
     playThisGame: 'यह बाज़ी खेलें',
     results: 'परिणाम',
+    simulatedTitle: 'नतीजा रेटिंग के अंतर से लॉटरी द्वारा; बाज़ी खेली नहीं गई।',
     simulated: 'अनुमानित',
   },
 
@@ -2678,6 +2748,7 @@ export const hi: Traduction = {
     registered: 'पंजीकरण हो गया। अखाड़ा तय समय पर शुरू होगा।',
     takeABreak: 'विराम लें',
     paused: 'विराम। आपके अंक सुरक्षित हैं।',
+    scoring: 'जीत के दो अंक, ड्रॉ का एक। लगातार दूसरी जीत से अंक दोगुने: इसी से अखाड़ा अंत तक जीता जा सकता है।',
   },
 
   watch: {
@@ -2710,13 +2781,29 @@ export const hi: Traduction = {
     readOnly: '। केवल देखने के लिए: आप उनकी जगह नहीं खेल सकते।',
   },
 
+  entetes: {
+    tournois: 'अभी कंप्यूटर से, या ऑनलाइन मौजूद लोगों के साथ अखाड़े में।',
+  },
+
   tools: {
+    clockBlurb:
+      'दो घड़ियाँ, एक इंक्रीमेंट, हर कोई चाल के बाद अपनी ओर छूता है। इलेक्ट्रॉनिक बिसात से जुड़कर बाज़ी लिखती है।',
+    eloBlurb: 'आपकी रेटिंग, K गुणांक, बाज़ियाँ: टूर्नामेंट से क्या मिला या गया, और आपका प्रदर्शन। FIDE के सूत्र से।',
     drawTitle: 'ड्रॉ निकालना',
+    drawBlurb: 'सफ़ेद किसका, कौन किससे, किस क्रम में। सबके सामने लॉटरी।',
     arbiterTitle: 'निर्णायक की पर्ची',
+    arbiterBlurb: 'छुआ मोहरा, अवैध चाल, झंडा, ड्रॉ का दावा: FIDE के नियम क्या कहते हैं, एक पन्ने पर।',
+    intro: 'बिसात के आसपास काम की चीज़ें: असली मोहरों से, आमने-सामने खेली बाज़ी के साथ के लिए।',
   },
 
   community: {
     title: 'समुदाय',
+    leaderboardBlurb:
+      'यहाँ कौन खेलता है और किस स्तर पर। हर समय नियंत्रण की अपनी सूची है, पहेलियाँ अलग गिनी जाती हैं।',
+    statsBlurb:
+      'बाज़ियाँ आपके खेल के बारे में क्या कहती हैं: सबसे कमज़ोर ओपनिंग, आपके लिए सही समय नियंत्रण, वह घड़ी जब खेल बिगड़ता है।',
+    intro:
+      'दूसरे खिलाड़ी और उनके साथ जो करते हैं: तुलना, मुलाक़ात और यह देखना कि बाज़ियाँ आपके खेल के बारे में क्या कहती हैं।',
   },
 
   misc: {
@@ -2727,6 +2814,7 @@ export const hi: Traduction = {
     alsoIn: '{rubrique} में और भी',
     glossaryNotOurWord: 'यहाँ “{mot}” शब्द का प्रयोग नहीं होता। आप जो खोज रहे हैं, उसे {termes} कहते हैं।',
     glossaryNoMatch: '“{mot}” से मेल खाता कोई शब्द नहीं।',
+    loading3d: '3D लोड हो रहा है…',
     exitFullscreen: 'पूरी स्क्रीन से बाहर',
     fullscreen: 'पूरी स्क्रीन',
     dailyQuest: 'आज का लक्ष्य',
@@ -2765,16 +2853,20 @@ export const hi: Traduction = {
     undetailed: 'विवरण नहीं',
     footer:
       'Le Coup Parfait — AGPL-3.0 लाइसेंस वाला मुक्त सॉफ़्टवेयर। न विज्ञापन, न ट्रैकिंग, न डेटा की बिक्री।',
+    wholeSection: 'पूरा अनुभाग, बड़े आकार में',
   },
 
   quests: {
     left: 'आज {n} लक्ष्य बाकी हैं।',
     leftOne: 'आज {n} लक्ष्य बाकी है।',
+    doneToast: '+{xp} अंक',
+    doneToastStreak: '+{xp} अंक · सिलसिला: {jours}',
     daily: 'आज की चुनौती हल करें',
     dailyAction: 'चाल खोजो',
     play: 'एक बाज़ी खेलो',
     win: 'एक बाज़ी जीतें',
     threePuzzles: 'लगातार 3 पहेलियाँ हल करें',
+    threePuzzlesDetail: 'दिन में तीन हल',
     solvePuzzles: 'पहेलियाँ हल करें',
   },
 
@@ -2784,6 +2876,7 @@ export const hi: Traduction = {
     lastMoveSecondsAgo: 'आख़िरी चाल {n} से. पहले',
     lastMoveMinutesAgo: 'आख़िरी चाल {n} मि. पहले',
     readMore: 'और पढ़ो',
+    wholeSection: 'पूरा अनुभाग, बड़े आकार में',
     installTitle: 'Le Coup Parfait इंस्टॉल करें',
     installIos: 'शेयर बटन छुएँ, फिर “होम स्क्रीन में जोड़ें”। iPhone पर सूचनाएँ भी इसी से चालू होती हैं।',
     installBlurb: 'होम स्क्रीन पर आइकन, पूरी स्क्रीन। किसी स्टोर की ज़रूरत नहीं।',
@@ -2849,10 +2942,69 @@ export const hi: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'व्यवस्थापक खाता यहाँ से नहीं हटाया जा सकता।',
+    deleteAccountWrongName: 'यूज़रनेम मेल नहीं खाता।',
+    deleteAccountWrongPassword: 'ग़लत पासवर्ड।',
+    unreadable: 'अनुरोध पढ़ा नहीं जा सका।',
+    signInRequired: 'लॉगिन ज़रूरी है।',
+    notFound: 'नहीं मिला।',
+    unavailable: 'उपलब्ध नहीं।',
+    actionFailed: 'यह क्रिया संभव नहीं।',
+    saveFailed: 'सहेजा नहीं जा सका।',
+    accountNotFound: 'खाता नहीं मिला।',
     passwordTooShort: 'पासवर्ड बहुत छोटा है (कम से कम 8 अक्षर)।',
+    gameNotFoundOrRated: 'बाज़ी नहीं मिली या रेटेड है: रेटेड बाज़ी मिटाई नहीं जा सकती।',
+    noMoveToAnalyse: 'विश्लेषण के लिए कोई चाल नहीं।',
+    gameTooLongAnalysis: 'बाज़ी बहुत लंबी है (अधिकतम 300 अर्ध-चालें)।',
+    tooManyRequests: 'बहुत ज़्यादा अनुरोध। कुछ मिनट बाद फिर कोशिश करें।',
+    tooManyResends: 'बहुत ज़्यादा बार भेजा गया। कुछ मिनट बाद फिर कोशिश करें।',
+    tooManyAttempts: 'बहुत ज़्यादा प्रयास। कुछ मिनट बाद फिर कोशिश करें।',
+    tooManyInvites: 'बहुत ज़्यादा आमंत्रण भेजे गए। कुछ मिनट बाद फिर कोशिश करें।',
+    noAddressOnFile: 'कोई पता दर्ज नहीं।',
+    noMailYet: 'यह सर्वर अभी ईमेल नहीं भेजता।',
+    nameAndPasswordRequired: 'यूज़रनेम और पासवर्ड ज़रूरी हैं।',
+    accountsDown: 'खाता सेवा उपलब्ध नहीं। आप बिना खाते खेलते रह सकते हैं।',
+    leaderboardDown: 'रैंकिंग अभी उपलब्ध नहीं।',
     gameNotFound: 'बाज़ी नहीं मिली।',
+    notYourTurn: 'अभी आपकी बारी नहीं है।',
     illegalMove: 'अवैध चाल।',
+    gameFinished: 'यह बाज़ी समाप्त हो चुकी है।',
+    gameCorrupt: 'यह बाज़ी अब पढ़ी नहीं जा सकती: सहेजी चालें ख़राब हैं।',
+    gameChanged: 'इस बीच बाज़ी बदल गई। खेलने से पहले फिर लोड करें।',
+    friendUnknownUser: 'यहाँ इस नाम का कोई नहीं।',
+    friendSelf: 'ख़ुद से दोस्ती करना मुश्किल है।',
+    friendAlready: 'आप पहले से जुड़े हैं।',
+    analysisRefused: 'विश्लेषण सर्वर ने अनुरोध ठुकरा दिया।',
+    analysisTimeout: 'विश्लेषण का समय पूरा हो गया।',
+    analysisUnreachable: 'विश्लेषण सर्वर तक पहुँच नहीं। विश्लेषण आपके ब्राउज़र में कम गहराई पर चलता रहेगा।',
+    verifyLinkExpired: 'यह लिंक समाप्त हो चुका है। प्रोफ़ाइल से नया माँगें।',
+    verifyLinkUnknown: 'यह लिंक किसी से मेल नहीं खाता। शायद पहले इस्तेमाल हो चुका है।',
+    providerRefused: 'प्रदाता ने अनुरोध ठुकरा दिया।',
+    notInYourList: 'यह व्यक्ति आपकी पता पुस्तिका में नहीं है।',
+    playerNotFound: 'खिलाड़ी नहीं मिला।',
+    dailyUnavailable: 'आज की चुनौती उपलब्ध नहीं।',
     noPuzzle: 'पहेलियाँ जल्द लौटेंगी। थोड़ी देर में कोशिश करें।',
+    pickAName: 'एक यूज़रनेम चुनें।',
+    inviteMatchesNobody: 'यह आमंत्रण लिंक किसी का नहीं है।',
+    gameNotSaved: 'बाज़ी सहेजी नहीं गई।',
+    challengeGoneOrExpired: 'चुनौती नहीं मिली या समाप्त हो गई।',
+    challengeNotFound: 'चुनौती नहीं मिली।',
+    chapterNotFound: 'अध्याय नहीं मिला।',
+    studyNotFound: 'अध्ययन नहीं मिला।',
+    requestTooLarge: 'अनुरोध बहुत बड़ा है।',
+    invalidName: 'अमान्य नाम: केवल अक्षर, अंक, हाइफ़न और अंडरस्कोर।',
+    directoryDown: 'सूची उपलब्ध नहीं।',
+    gameServerDown: 'खेल सर्वर तक पहुँच नहीं।',
+    pushFailed: 'भेजना विफल। फ़ोन की सेटिंग्स में सूचनाएँ जाँचें।',
+    notificationsUnconfigured: 'इस सर्वर पर सूचनाएँ सेट नहीं हैं।',
+    deviceNotSubscribed: 'यह डिवाइस सदस्य नहीं है।',
+    gameTooLong: 'बाज़ी बहुत लंबी है।',
+    profilesDown: 'प्रोफ़ाइल सेवा उपलब्ध नहीं।',
+    puzzlesDown: 'पहेली सेवा उपलब्ध नहीं।',
+    statsUnavailable: 'आँकड़े उपलब्ध नहीं।',
+    tournamentNotFound: 'टूर्नामेंट नहीं मिला।',
+    tournamentGoneOrOver: 'टूर्नामेंट नहीं मिला या समाप्त हो गया।',
+    neuralVoiceUnavailable: 'न्यूरल आवाज़ उपलब्ध नहीं।',
   },
 
   motifs: {
@@ -2931,14 +3083,150 @@ export const hi: Traduction = {
 
   niveaux: {
     debutant: 'शुरुआती',
+    apprenti: 'प्रशिक्षु',
     club: 'क्लब',
     confirme: 'उन्नत',
     fort: 'मज़बूत',
+    expert: 'विशेषज्ञ',
+  },
+
+  rangs: {
+    poulain: 'बछेड़ा',
+    cavale: 'अश्व',
+    eclaireur: 'टोही',
+    francTireur: 'निशानेबाज़',
+    stratege: 'रणनीतिकार',
+    maitre: 'अश्व का उस्ताद',
+  },
+
+  axes: {
+    capture: {
+      attire: 'मोहरे मारना',
+      repousse: 'मारने का मौक़ा छोड़ना',
+    },
+    check: {
+      attire: 'शह देना',
+      repousse: 'शह से बचना',
+    },
+    pawnPush: {
+      attire: 'प्यादे बढ़ाना',
+      repousse: 'प्यादे अपनी जगह रखना',
+    },
+    development: {
+      attire: 'मोहरे बाहर लाना',
+      repousse: 'विकास की अनदेखी करना',
+    },
+    sacrifice: {
+      attire: 'मोहरों का बलिदान देना',
+      repousse: 'हर बलिदान ठुकराना',
+    },
+    quiet: {
+      attire: 'शांत चालें चलना',
+      repousse: 'कभी शांत न रहना',
+    },
   },
 
   arbitrage: {
+    title: 'निर्णायक की सूची',
     paceRapid: 'रैपिड',
     paceBlitz: 'ब्लिट्ज़',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'पूरी बाज़ी निभाना',
+    },
+    'pieces-en-prise': {
+      nom: 'अब मोहरे मुफ़्त न देना',
+    },
+    'voir-ladversaire': {
+      nom: 'प्रतिद्वंद्वी की तैयारी देखना',
+    },
+    'un-plan': {
+      nom: 'योजना से खेलना',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'खुली फ़ाइलें',
+        },
+        'l-avant-poste': {
+          titre: 'चौकी',
+        },
+      },
+    },
+    technique: {
+      nom: 'जीत में बदलना और टिकना',
+    },
+    prophylaxie: {
+      nom: 'बढ़ने से पहले रोकना',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'कुछ भी लटका न छोड़ना',
+      consigne: 'हर चाल से पहले अपने मोहरे देखें: किन पर हमला है, और किससे। जवाब मिलने तक न खेलें।',
+      aRegarder: 'जब भी टिप्पणी किसी लटके मोहरे की बात करे, आपके या प्रतिद्वंद्वी के, विषय सामने आ रहा है।',
+    },
+    fourchettes: {
+      nom: 'फ़ोर्क',
+      consigne:
+        'वे खाने खोजें जहाँ से घोड़ा एक साथ दो मोहरों तक पहुँचे, आपके या प्रतिद्वंद्वी के। वज़ीर और प्यादे भी फ़ोर्क करते हैं।',
+      aRegarder: 'एक ही रंग के खानों पर, घोड़े की एक छलाँग की दूरी वाले मोहरों की जोड़ियाँ पहचानें।',
+    },
+    clouages: {
+      nom: 'पिन और स्क्यूअर',
+      consigne:
+        'अपने भारी मोहरे प्रतिद्वंद्वी के मोहरों की सीध में रखें, और अपने मोहरे अपने राजा या वज़ीर के आगे सीध में न रखें।',
+      aRegarder: 'वे विकर्ण और फ़ाइलें जहाँ प्रतिद्वंद्वी का राजा और वज़ीर हैं: पिन वहीं बनते हैं।',
+    },
+    couloir: {
+      nom: 'आख़िरी पंक्ति',
+      consigne:
+        'दोनों आख़िरी पंक्तियाँ देखते रहें: उसकी घुसने के लिए, अपनी फँसने से बचने के लिए। राजा के लिए जल्दी एक निकास खाना बनाएँ।',
+      aRegarder: 'भारी मोहरों की हर अदला-बदली के बाद पूछें कि आठवीं पंक्ति किसके हाथ में है।',
+    },
+    developpement: {
+      nom: 'सारे मोहरे निकालना',
+      consigne:
+        'केंद्र में एक प्यादा, फिर हर चाल में नया मोहरा, जब तक सब बाहर न हों और राजा सुरक्षित न हो। कोई मोहरा दो बार नहीं।',
+      aRegarder: 'दसवीं चाल पर विकसित मोहरे गिनें। आठ बहुत बढ़िया है; चार हों तो अगले सत्र का विषय भी यही।',
+    },
+    colonnes: {
+      nom: 'खुली फ़ाइलें',
+      consigne: 'बिना प्यादे वाली फ़ाइल खोजें और वहाँ हाथी रखें। फिर दूसरा उसके पीछे, और सातवीं पंक्ति में घुसें।',
+      aRegarder: 'प्यादों की संरचना: खुली फ़ाइल उसमें पहले से बनी है, गिनने को कुछ नहीं।',
+    },
+    'avant-poste': {
+      nom: 'चौकी',
+      consigne:
+        'आगे का ऐसा खाना खोजें जिस पर प्रतिद्वंद्वी का कोई प्यादा हमला न कर सके, और वहाँ घोड़ा बिठाएँ। वह अंत तक रहेगा।',
+      aRegarder: 'प्रतिद्वंद्वी के पिछड़े प्यादों के आगे के खाने, और वे जिन्हें उसकी संरचना ने हमेशा के लिए छोड़ दिया।',
+    },
+    'roi-expose': {
+      nom: 'राजा पर हमला',
+      consigne: 'हमले से पहले हमलावर और रक्षक गिनें। दो के ख़िलाफ़ तीन काफ़ी हैं; तीन के ख़िलाफ़ दो कभी नहीं चलते।',
+      aRegarder: 'प्यादों की ओट: राजा के आगे खाना खुलते ही विषय वहीं है।',
+    },
+    'pion-passe': {
+      nom: 'पास्ड प्यादा',
+      consigne:
+        'जहाँ बहुमत हो वहाँ पास्ड प्यादा बनाएँ, उसे बढ़ाएँ और हाथी उसके पीछे रखें। उसका प्यादा घोड़े से रोकें।',
+      aRegarder: 'वज़ीर हटते ही दोनों ओर के प्यादे गिनें: बहुमत बताता है किस ओर खेलना है।',
+    },
+    'deux-faiblesses': {
+      nom: 'दो कमज़ोरियों का सिद्धांत',
+      consigne: 'पहली कमज़ोरी स्थिर करें, फिर दूसरे छोर पर दूसरा मोर्चा खोलें। बचाव दोनों को नहीं सँभाल सकता।',
+      aRegarder: 'दोनों पक्षों के अलग-थलग, दोहरे और पिछड़े प्यादे: यही वे कमज़ोरियाँ हैं जिन्हें स्थिर किया जाता है।',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'सादा और आधुनिक।',
+    },
+    'pieces-rhos': {
+      note: 'सपाट रंग, सार्वजनिक डोमेन।',
+    },
   },
 
   memo: {
@@ -2970,16 +3258,34 @@ export const hi: Traduction = {
         theme: 'फँसा मोहरा',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'खुली फ़ाइलें',
+      },
+      'avant-poste': {
+        title: 'चौकी',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'पास्ड प्यादा',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — शतरंज सीखें, खेलें, आगे बढ़ें',
+    ogTitle: 'Le Coup Parfait — शतरंज, आख़िरकार समझाई गई',
     androidApp: 'Android ऐप',
+    privacy: 'गोपनीयता नीति',
     deleteAccount: 'अपना खाता हटाएँ',
     installDesktop: 'कंप्यूटर पर इंस्टॉल करो',
     about: 'परिचय',
     admin: 'प्रशासन',
     friends: 'मित्र',
     analysis: 'किसी खेल का विश्लेषण',
+    sharedAnalysis: 'एक विश्लेषित बाज़ी',
+    listen: 'पाठ्यक्रम सुनें',
     learn: 'सीखो',
     levelTest: 'स्तर परीक्षण',
     tier: 'आपका चरण',
@@ -2992,17 +3298,27 @@ export const hi: Traduction = {
     credits: 'आभार और लाइसेंस',
     editor: 'स्थिति संपादक',
     train: 'अभ्यास',
+    study: 'अध्ययन',
     studies: 'अध्ययन',
     endgames: 'एंडगेम',
     glossary: 'शब्दावली',
+    opponents: 'कृत्रिम प्रतिद्वंद्वी',
+    playFriend: 'किसी के साथ खेलें',
+    playLichess: 'Lichess के खिलाड़ी के विरुद्ध',
     play: 'खेलें',
+    local: 'एक ही स्क्रीन पर',
     computer: 'कंप्यूटर के ख़िलाफ़',
     computerDesc: 'पच्चीस स्तर, पहली चाल से ग्रैंडमास्टर तक।',
+    liveGame: 'लाइव बाज़ी',
+    lesson: 'शिक्षण बाज़ी',
     watch: 'कोई खेल देखें',
+    watchSomeone: '{pseudo} की बाज़ी',
     forgotten: 'पासवर्ड भूल गए',
     elo: 'एलो कैलकुलेटर',
+    arbitration: 'निर्णायक की सूची',
     tools: 'उपकरण',
     draw: 'ड्रॉ निकालना',
+    stakes: 'ओपनिंग में दाँव पर क्या है',
     openings: 'ओपनिंग',
     more: 'और',
     settings: 'सेटिंग्स',
@@ -3011,8 +3327,10 @@ export const hi: Traduction = {
     duel: 'पहेली मुक़ाबला',
     reset: 'नया पासवर्ड',
     stats: 'आँकड़े',
+    tournament: 'टूर्नामेंट',
     tournaments: 'टूर्नामेंट',
     computerTournament: 'कंप्यूटर के ख़िलाफ़ टूर्नामेंट',
+    verify: 'पते की पुष्टि',
     vision: 'बोर्ड की नज़र',
     lessonNotFound: 'पाठ नहीं मिला',
   },
@@ -3026,31 +3344,48 @@ export const hi: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} की ओर से बाज़ी की चुनौती',
+    unrecognisedFormat: 'प्रारूप पहचाना नहीं गया',
     paste: 'चिपकाएँ',
     asImage: 'चित्र',
     flip: 'पलटें',
     clear: 'ख़ाली करें',
     remove: 'हटाएँ',
+    toMove: 'चाल किसकी',
+    beforeEachMove: 'हर चाल से पहले',
+    except: 'सिवाय:',
+    syllabus: 'पाठ्यक्रम',
     refresh: 'रीफ़्रेश करें',
     chapter: 'अध्याय',
     undo: 'वापस लें',
     options: 'विकल्प',
     seeMyTier: 'मेरा चरण देखें',
+    whichGames: 'कौन सी बाज़ियाँ दिखाएँ',
     watch: 'देखें',
     back: 'वापस',
     startPosition: 'शुरुआती स्थिति',
+    aNameAndPassword: 'एक यूज़रनेम और एक पासवर्ड',
+    freeNoEmail: 'मुफ़्त, ईमेल ज़रूरी नहीं',
+    playArrow: 'खेलें →',
     nextMove: 'अगली चाल',
     toEnd: 'अंत',
     capturedPieces: 'पकड़े गए मोहरे',
     send: 'भेजें',
     goDeeper: 'और गहराई में',
+    service: 'सेवा',
     load: 'लोड करें',
+    mainNav: 'मुख्य नेविगेशन',
     sections: 'अनुभाग',
     needsAccount: 'खाता ज़रूरी है',
+    quickNav: 'त्वरित नेविगेशन',
+    secondaryLinks: 'अन्य लिंक',
+    erase: 'मिटाएँ',
     invitation: 'न्योता',
+    notification: 'सूचना',
     giveUp: 'छोड़ दें',
     reset: 'रीसेट करें',
     analyse: 'विश्लेषण',
+    goPlay: 'खेलने चलें',
+    deadLinkShort: 'बेकार लिंक',
     newRecord: 'नया रिकॉर्ड!',
     show: 'दिखाएँ',
     hide: 'छिपाएँ',
@@ -3063,6 +3398,13 @@ export const hi: Traduction = {
     doorComputer: 'कंप्यूटर के ख़िलाफ़ खेलें',
     createAccount: 'खाता बनाएँ',
     community: 'समुदाय',
+    communityIntro:
+      'दूसरे खिलाड़ी और उनके साथ जो करते हैं: तुलना, मुलाक़ात और यह देखना कि बाज़ियाँ आपके खेल के बारे में क्या कहती हैं।',
+    leaderboardBlurb:
+      'यहाँ कौन खेलता है और किस स्तर पर। हर समय नियंत्रण की अपनी सूची है, पहेलियाँ अलग गिनी जाती हैं।',
+    friendsBlurb: 'आपकी पता पुस्तिका: कौन ऑनलाइन है, किसने चुनौती दी, और बिना खाते वालों के लिए आमंत्रण लिंक।',
+    statsBlurb:
+      'बाज़ियाँ आपके खेल के बारे में क्या कहती हैं: सबसे कमज़ोर ओपनिंग, आपके लिए सही समय नियंत्रण, वह घड़ी जब खेल बिगड़ता है।',
     serverDown: 'सर्वर से संपर्क नहीं हो पा रहा।',
     changeAvatar: 'अवतार बदलें',
     pickAvatar: 'अवतार चुनें',
@@ -3075,10 +3417,18 @@ export const hi: Traduction = {
     replayAnswer: 'जवाब फिर सुनें',
     askPlaceholder: 'अपना सवाल पूछें…',
     askAboutPosition: 'इस स्थिति पर अपना सवाल पूछें',
+    driverChessnutUsb: 'Chessnut केबल से',
+    driverChessnutUsbModels: 'Air, Air+, Pro (प्रायोगिक)',
+    driverMillenniumUsb: 'Millennium केबल से',
+    driverMillenniumUsbModels: 'USB पर ChessLink',
+    driverPegasusModels: 'उपस्थिति पहचान, LED के साथ',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (बिना LED)',
     noBluetooth: 'यह ब्राउज़र ब्लूटूथ का समर्थन नहीं करता।',
     noHid: 'यह ब्राउज़र WebHID का समर्थन नहीं करता।',
     noSerial: 'यह ब्राउज़र Web Serial का समर्थन नहीं करता।',
+    noStreams: 'सीरियल पोर्ट न पढ़ने देता है, न लिखने।',
     connectFailed: 'कनेक्ट नहीं हो सका।',
+    gattFailed: 'GATT कनेक्शन विफल।',
     noCardChosen: 'कोई बिसात नहीं चुनी गई।',
     cardDisconnected: 'बिसात डिस्कनेक्ट हो गई।',
     cardDisconnectedWhy: 'बिसात डिस्कनेक्ट हो गई: {raison}',
@@ -3112,6 +3462,8 @@ export const hi: Traduction = {
     rowNext: 'पंक्ति का बाक़ी भाग देखें',
     maiaDown: 'Maia तक पहुँच नहीं हो रही।',
     engineCouldntPlay: 'इंजन चाल नहीं चल सका। फिर कोशिश करें या पेज दोबारा लोड करें।',
+    unreadableResponse: 'प्रदाता का जवाब पढ़ा नहीं जा सका।',
+    noStream: 'प्रदाता ने कोई स्ट्रीम नहीं भेजी।',
     evalOverTime: 'बाज़ी में मूल्यांकन का उतार-चढ़ाव',
     previousMove: 'पिछली चाल',
     seeYouSoon: 'फिर मिलेंगे!',
@@ -3128,6 +3480,89 @@ export const hi: Traduction = {
     askEngineConfirm: 'इंजन से सबसे अच्छी चाल पूछें?\n\nप्रतिद्वंद्वी को बाज़ी की चैट में बताया जाएगा।',
   },
 
+  catalog: {
+    setStauntonHint: '1849 से टूर्नामेंट का मानक।',
+    setMeridaHint: 'साफ़ रेखाएँ, छोटे आकार में भी स्पष्ट।',
+    setAlphaHint: 'ठोस आकृतियाँ, बिना फ़ालतू बारीकियों के।',
+    setChessnutHint: 'सादा और आधुनिक।',
+    setFantasy: 'कल्पना',
+    setFantasyHint: 'तराशे हुए आकार, नरम छायाएँ।',
+    setCeltic: 'केल्टिक',
+    setCelticHint: 'गुँथे बेलबूटे और उकेरी रेखाएँ।',
+    setSpatial: 'अंतरिक्ष',
+    setSpatialHint: 'परिप्रेक्ष्य में भविष्य जैसे आकार।',
+    setRhosHint: 'सपाट रंग, सार्वजनिक डोमेन।',
+    setPixelHint: '8-बिट बिसातों को सलाम।',
+    setLetter: 'अक्षर',
+    setLetterHint: 'केवल पहले अक्षर: अधिकतम स्पष्टता।',
+    boardAurore: 'ध्रुवीय प्रकाश',
+    boardNoyer: 'अखरोट',
+    boardMarbre: 'संगमरमर',
+    boardArdoise: 'स्लेट',
+    boardMousse: 'काई',
+    boardPapier: 'काग़ज़',
+    boardNeon: 'नियॉन',
+    boardSepia: 'सेपिया',
+    matIvory: 'हाथीदाँत',
+    matMarble: 'संगमरमर',
+    matGlass: 'काँच',
+    colClassic: 'हाथीदाँत और आबनूस',
+    colClassicHint: 'असली टूर्नामेंट सेट के रंग।',
+    colPure: 'सफ़ेद और काला',
+    colPureHint: 'अधिकतम कंट्रास्ट, कोई उलझन नहीं।',
+    colWood: 'मेपल और अखरोट',
+    colWoodHint: 'दो लकड़ियाँ, गर्म रंग।',
+    colMarble: 'संगमरमर',
+    colMarbleHint: 'ठंडा और पथरीला।',
+    colTheme: 'थीम के अनुसार',
+    colThemeHint: 'मोहरे बिसात के रंग लेते हैं।',
+    colCustom: 'अपनी पसंद',
+    colCustomHint: 'दोनों रंग ख़ुद चुनें।',
+    careerGate: 'कैरियर के लिए खाता चाहिए',
+    careerGateWhy: 'बारह अध्याय और सहेजी गई प्रगति: टैब बंद होते ही मिट जाए तो इसका कोई अर्थ नहीं।',
+    careerGain1: 'आपके सितारे, पद और उपलब्धियाँ सुरक्षित',
+    careerGain2: 'किसी भी डिवाइस पर वहीं से शुरू',
+    careerGain3: 'आपके असली स्तर का प्रतिद्वंद्वी, हर अध्याय में',
+    tourneyGate: 'टूर्नामेंट के लिए खाता चाहिए',
+    tourneyGateWhy: 'अखाड़ा कई दौर में खिलाड़ियों की जोड़ी बनाता है: बाज़ियों के बीच उसे आपको ढूँढना होता है।',
+    tourneyGain1: 'अखाड़ा बनाना और दूसरे खिलाड़ियों को जोड़ना',
+    tourneyGain2: 'दौर-दर-दौर चलती तालिका',
+    tourneyGain3: 'कंप्यूटर के ख़िलाफ़ अकेले टूर्नामेंट, तालिका के साथ',
+    friendsGate: 'मित्र सूची के लिए खाता चाहिए',
+    friendsGateWhy: 'मित्र यूज़रनेम से मिलते हैं: इसलिए एक होना चाहिए।',
+    friendsGain1: 'बिना लिंक, एक क्लिक में चुनौती',
+    friendsGain2: 'देखें कौन ऑनलाइन है और कौन आपकी चाल का इंतज़ार कर रहा है',
+    friendsGain3: 'आपके नाम का आमंत्रण लिंक',
+    corrGate: 'पत्राचार खेल के लिए खाता चाहिए',
+    corrGateWhy:
+      'कई दिन चलने वाली बाज़ी को हर बार आपको पहचानना होता है, वरना पहला टैब बंद होते ही वह खो जाती है।',
+    corrGain1: 'अपनी गति से एक साथ कई बाज़ियाँ',
+    corrGain2: 'एक गिनती जो बताए कहाँ आपकी बारी है',
+    corrGain3: 'दो चालों के बीच कुछ खुला रखने की ज़रूरत नहीं',
+    statsGate: 'आँकड़ों के लिए खाता चाहिए',
+    statsGateWhy: 'ये आपकी सहेजी बाज़ियों से निकलते हैं: बिना खाते कोई बाज़ी किसी की नहीं।',
+    statsGain1: 'हर बाज़ी में आपकी सटीकता और अनुमानित रेटिंग',
+    statsGain2: 'सबसे ज़्यादा खेली ओपनिंग और उनके नतीजे',
+    statsGain3: 'बाज़ी का वह चरण जो सबसे ज़्यादा अंक गँवाता है',
+    studiesGate: 'अध्ययन के लिए खाता चाहिए',
+    studiesGateWhy: 'अध्ययन आपका है और अगली बार भी मिलता है: यह जानना ज़रूरी है कि वह किसका है।',
+    studiesGain1: 'टिप्पणी वाली स्थितियाँ, सहेजी और जारी',
+    studiesGain2: 'आपके वेरिएशन टिप्पणियों सहित',
+    dailyGate: 'आज की चुनौती के लिए खाता चाहिए',
+    dailyGateWhy:
+      'सबके लिए एक ही स्थिति, दिन में एक बार: यह सिलसिला है, और सिलसिला समय के साथ गिना जाता है।',
+    dailyGain1: 'लगातार दिन और आपका रिकॉर्ड',
+    dailyGain2: 'दिन के लक्ष्य और उनके अंक',
+    dailyGain3: 'सामान्य पहेलियाँ मुफ़्त और असीमित रहती हैं',
+  },
+
+  announce: {
+    fromTeam: 'टीम की ओर से',
+    forYou: 'आपके लिए संदेश',
+    signed: '{auteur} की ओर से',
+    dismiss: 'यह संदेश बंद करें',
+  },
+
   admin: {
     title: 'प्रशासन',
     tabTools: 'उपकरण',
@@ -3137,6 +3572,7 @@ export const hi: Traduction = {
     tryAgain: 'थोड़ी देर में फिर कोशिश करें।',
     serverDown: 'सर्वर से संपर्क नहीं हो पा रहा।',
     modeComputer: 'कंप्यूटर के ख़िलाफ़',
+    modeTournament: 'टूर्नामेंट',
     modeCorrespondence: 'पत्राचार',
     paceRapid: 'रैपिड',
     paceClassical: 'क्लासिकल',
@@ -3147,6 +3583,7 @@ export const hi: Traduction = {
     statusStalemate: 'स्टेलमेट',
     filterAll: 'सभी',
     filterOnline: 'ऑनलाइन',
+    actionImpossible: 'यह क्रिया संभव नहीं।',
     search: 'खोजें',
     online: 'ऑनलाइन',
     gamesCount: '{n} बाज़ियाँ',
@@ -3160,9 +3597,47 @@ export const hi: Traduction = {
   },
 
   parts: {
+    avatarChess: 'शतरंज',
+    avatarChessHint: 'खेल के मोहरे, विषय के अनुरूप।',
+    avatarAnimals: 'जानवर',
+    avatarAnimalsHint: 'छोटे आकार में सबसे पहचाने जाने वाले।',
+    avatarCreatures: 'जीव',
+    avatarCreaturesHint: 'जिन्हें कल्पना पसंद है।',
+    avatarNature: 'प्रकृति',
+    avatarNatureHint: 'सादा, स्पष्ट, बिना दिखावे के।',
+    avatarObjects: 'वस्तुएँ',
+    avatarObjectsHint: 'थोड़ा व्यक्तित्व, बिना शुभंकर के।',
     checkmate: 'शहमात',
+    gains: '{n} अंक का लाभ',
+    gainsOne: '{n} अंक का लाभ',
+    loses: '{n} अंक का नुक़सान',
+    losesOne: '{n} अंक का नुक़सान',
     evenTrade: 'बराबर अदला-बदली',
     safeSquare: 'सुरक्षित खाना',
+    withCheck: ' · शह',
+    defaultVoice: 'डिफ़ॉल्ट आवाज़',
+    systemDefaultVoice: 'सिस्टम की डिफ़ॉल्ट आवाज़',
+    neuralDown: 'न्यूरल आवाज़ सर्वर जवाब नहीं दे रहा।',
+    engineSlow: 'इंजन शुरू होने में बहुत समय ले रहा है।',
+    engineStopped: 'इंजन रुका',
+    engineNotStarted: 'इंजन शुरू नहीं हुआ',
+    analysisCancelled: 'विश्लेषण रद्द',
+    positionRejected: 'अमान्य स्थिति: इंजन इसका विश्लेषण नहीं कर सकता।',
+    iaUnreadable: 'प्रदाता का जवाब पढ़ा नहीं जा सका।',
+    iaNoStream: 'प्रदाता ने कोई स्ट्रीम नहीं भेजी।',
+    loading3d: '3D लोड हो रहा है…',
+    iaModelUnavailable: 'यह मॉडल आपकी कुंजी के लिए उपलब्ध नहीं है। सूची से दूसरा चुनें।',
+    iaKeyRefused: 'आपकी कुंजी अस्वीकार हुई। सेटिंग्स में जाँचें।',
+    iaOutOfCredit: 'इस प्रदाता के पास आपका क्रेडिट ख़त्म हो गया है।',
+    iaNoSuchModel: 'यह मॉडल इस प्रदाता के पास नहीं है। दूसरा चुनें।',
+    iaTooMany: 'लगातार बहुत सारे अनुरोध। कुछ सेकंड रुकें।',
+    iaUnreachable:
+      'सेवा तक पहुँच नहीं है। अगर यह आपके कंप्यूटर पर चलती है, तो इसे वेब पेजों को जवाब देने दें (Ollama के लिए OLLAMA_ORIGINS वेरिएबल)।',
+    iaTimeout: 'प्रदाता ने जवाब देने में बहुत देर की।',
+    iaPickModel: 'पहले एक मॉडल चुनें।',
+    iaEnterKey: 'पहले अपनी कुंजी डालें।',
+    iaServerError: 'प्रदाता को दिक़्क़त है (त्रुटि {code})। थोड़ी देर में फिर कोशिश करें।',
+    iaNoProvider: 'कोई प्रदाता सेट नहीं है।',
   },
 
   common: {
@@ -3170,6 +3645,9 @@ export const hi: Traduction = {
     moveNumber: 'चाल {n}',
     moveNumberLower: 'चाल {n}',
     by: 'लेखक: {nom}',
+    assistant: 'सहायक',
+    evaluation: 'मूल्यांकन: {valeur}',
+    gamesShort: '{n} बा.',
     white: 'सफ़ेद',
     black: 'काला',
     bullet: 'बुलेट',

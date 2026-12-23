@@ -55,6 +55,7 @@ import {
   type NiveauEstime,
 } from '@/lib/apprendre/palier.ts'
 import { findLesson, loadProgress, type LessonProgress } from '@/lib/lessons/index.ts'
+import { enIncise } from '@/lib/i18n/incise.ts'
 import { langue, localeDuContenu, useI18n, useT } from '@/lib/i18n/index.tsx'
 import { usePreferences } from '@/lib/store/preferences.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -96,7 +97,8 @@ export default function PalierPage() {
   const t = useT()
   /* La date de la dernière mesure s'écrit dans la langue de l'interface, et
      non dans celle du contenu : c'est une date, pas une phrase rédigée. */
-  const bcp47 = langue(useI18n().locale).bcp47
+  const affichee = useI18n().locale
+  const bcp47 = langue(affichee).bcp47
   const [diagnostic, setDiagnostic] = useState<Diagnostic | null>(null)
   const [test, setTest] = useState<NiveauEstime | null>(null)
   const [progres, setProgres] = useState<LessonProgress>({})
@@ -211,7 +213,7 @@ export default function PalierPage() {
               <p className="mt-3 text-[13px] text-faint">
                 {t('tier.nextTierFrom', {
                   min: suivant.min,
-                  nom: t(suivant.nom).toLowerCase(),
+                  nom: enIncise(t(suivant.nom), affichee),
                 })}
               </p>
             )}
@@ -357,7 +359,10 @@ export default function PalierPage() {
                   croire qu'on lit toujours le sien. */}
               <p className="mt-0.5 text-[13px] text-muted">
                 {t('tier.tierNamed')}{' '}
-                <strong className="font-semibold text-ink">{t(palier.nom).toLowerCase()}</strong> ·{' '}
+                <strong className="font-semibold text-ink">
+                  {enIncise(t(palier.nom), affichee)}
+                </strong>{' '}
+                ·{' '}
                 <span className="tabular-nums">
                   {palier.max === Number.POSITIVE_INFINITY
                     ? t('tier.eloAndAbove', { min: palier.min })
@@ -443,9 +448,11 @@ export default function PalierPage() {
               )}
             >
               <span className="block text-[12px] tabular-nums text-faint">
-                {entree.max === Number.POSITIVE_INFINITY
-                  ? `${entree.min} +`
-                  : `${entree.min} – ${entree.max}`}
+                <bdi dir="ltr">
+                  {entree.max === Number.POSITIVE_INFINITY
+                    ? `${entree.min} +`
+                    : `${entree.min} – ${entree.max}`}
+                </bdi>
               </span>
               <span className="block text-[13px] font-semibold">{t(entree.nom)}</span>
             </button>

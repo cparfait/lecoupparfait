@@ -574,15 +574,19 @@ export const et: Traduction = {
 
   myGames: {
     yourUsernameOn: 'sinu nimi: {service}',
+    usernameOn: '{service} kasutajanimi',
     vsComputer: 'Arvuti vastu',
+    local: 'Kahekesi ühe ekraani taga',
     vsSomeone: 'Kellegi vastu',
     won: 'Võit',
     lost: 'Kaotus',
     title: 'Sinu partiid',
+    hint: 'Siin mängitud partiid. Üks klõps laadib partii, jääb vaid analüüs käivitada.',
     collapse: 'Ahenda loend',
     versus: 'vastane: {nom}',
     someOpponent: 'tundmatu',
     level: '· tase {n}',
+    showOthers: 'Näita ülejäänud {n} partiid',
   },
 
   moveReport: {
@@ -685,6 +689,7 @@ export const et: Traduction = {
     firstMove: 'Esimene käik (Home)',
     previousArrow: 'Eelmine käik (vasaknool)',
     nextArrow: 'Järgmine käik (paremnool)',
+    lastMove: 'Viimane käik (End)',
   },
 
   gate: {
@@ -757,6 +762,7 @@ export const et: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privaatsuspoliitika',
     notificationsTitle: 'Teavitused',
     deleteTitle: 'Kustuta oma konto',
   },
@@ -824,6 +830,26 @@ export const et: Traduction = {
     accountWorks: 'Sinu konto töötab: jääb vaid aadress kinnitada.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} avangut, seletatud eesmärgi, mitte variantide kaudu: idee, etturistruktuur, kummagi poole plaan ja lõks esimese kümne käigu sees.',
+    afterE4: 'Pärast 1.e4',
+    afterE4Sub: 'Kese hõivatakse kohe, ja kuus viisi vastata.',
+    afterD4: 'Pärast 1.d4',
+    afterD4Sub: 'Aeglasem, kinnisem, plaanidega kolmekümneks käiguks.',
+    noCentrePawn: 'Keskel pole etturit',
+    noCentrePawnSub: 'Inglise avang ja Réti: keset valitsetakse eemalt, viguritega.',
+    title: 'Mille nimel avangutes mängitakse',
+    intro:
+      'Ühtki varianti pole vaja pähe õppida. Kümme käiku teooriat ei aita, kui sa üheteistkümnendal ei tea, mida tahad, ja vastane lahkub raamatust peaaegu alati neljandal. Alles jääb plaan: kolm lauset avangu kohta ja see kehtib kogu partii.',
+    searchPlaceholder: 'Otsi avangut, ECO-koodi, lõksu…',
+    searchAria: 'Otsi avangukaartidelt',
+    noMatch:
+      'Ükski kaart ei vasta otsingule „{recherche}“. Uurija tunneb kõiki 3810 nimega avangut.',
+    explorerNote:
+      'Sinu avangut pole siin? Uurija tunneb neid 3810, tunneb need ära ka käikude vahetumisel ja annab statistikat tasemete kaupa.',
+  },
+
   game: {
     timeLeftOf: 'Aega jäänud: {nom}',
     writesToYou: '{nom} kirjutab sulle',
@@ -874,6 +900,7 @@ export const et: Traduction = {
       rewindMate: 'Tagasi enne matti',
       rewindMateHint:
         'Kaotus läheb ikka arvesse. Mängi lõpp uuesti ja vaata, mida oleks saanud teha. „Võta tagasi“ läheb kaugemale.',
+      pgnEvent: 'Le Coup Parfaiti partii',
       seanceTheme: 'Treeningu teema',
       seanceNever:
         'Teemat selles partiis ette ei tulnud. Juhtub: proovi sama treeningut mõnes teises.',
@@ -1257,6 +1284,7 @@ export const et: Traduction = {
     bestReturn: 'Mis praegu kõige rohkem annab',
     tierNamed: 'Aste',
     eloAndAbove: '{min} Elo ja üle',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} võtet kasu järgi',
     practise: 'Praktikasse',
     practiseHint:
@@ -1271,6 +1299,7 @@ export const et: Traduction = {
     inGameSpeed: '({cadence}, partiisid: {parties})',
     inGameSpeedOne: '({cadence}, partiisid: {parties})',
     provisionalLeft: '— veel esialgne: püsivaks väärtuseks vähemalt {n} partiid',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1762,6 +1791,18 @@ export const et: Traduction = {
     otherQuests: 'Vaata ülejäänud {n} ülesannet',
   },
 
+  stakes: {
+    listenStakes: 'Kuula, milles on asi: {nom}',
+    forWhite: 'valgele',
+    forBlack: 'mustale',
+    whitePlan: 'Valge plaan',
+    blackPlan: 'Musta plaan',
+    structure: 'Struktuur',
+    trap: 'Lõks',
+    guidedLesson: 'Juhendatud õppetund',
+    seeOnBoard: 'Vaata laual',
+  },
+
   errors: {
     somethingWrong: 'Midagi läks valesti',
     somethingWrongHint:
@@ -1791,12 +1832,16 @@ export const et: Traduction = {
     none: 'Areene pole',
     noneSignedIn: 'Loo areen: see algab viie minuti pärast, teised jõuavad kohale.',
     noneSignedOut: 'Areeni loomiseks logi sisse.',
+    footer:
+      'Areen vajab rahvast: kolmekesi on see maskeeritud ooteruum. Anna sõpradele teada, enne kui selle avad.',
   },
 
   openings: {
+    englishName: 'Ingliskeelne nimi: {nom}',
     movesCount: '{n} käiku',
     movesCountOne: '{n} käik',
     gamesCount: '{n} partiid',
+    moveGames: '{coup}: {n} partiid',
     title: 'Avangud',
     whiteWins: 'Valge',
     blackWins: 'Must',
@@ -1805,14 +1850,28 @@ export const et: Traduction = {
     bothColoursAfter:
       '— see on õppelaud, keegi ei vasta. Liigu käik käigu haaval ja vaata, kuhu iga haru viib.',
     stakesLink: 'Millest {n} klubiavangus jutt käib',
+    exactlyListed: 'Seis on täpselt kirjas.',
+    lastKnown: 'Viimane tuntud seis käigul {n}. Oled teooriast väljas.',
+    startHint:
+      'Mängi laual esimene käik või vali loendist avang. Igal harul on nimi ja kood: näed, kuidas avang selgineb.',
     unlisted: 'Seda seisu pole kataloogis. Tee tuntud käik või vali avang.',
     continuations: 'Teooria jätkud',
     searchOpening: 'Otsi avangut või ECO-koodi…',
+    searchAria: 'Otsi avangut',
     searchTitle: 'Otsi avangut',
+    searchHint: 'Kirjuta nimi (sitsiilia, prantsuse, lipugambiit) või vali ülalt ECO köide.',
+    datasetNote: 'Andmestik {source}, avalik omand (CC0).',
     bandBeginner: 'Algaja',
     bandClub: 'Klubi',
     bandStrong: 'Tugevad',
     whatIsPlayed: 'Mida siin mängitakse',
+    coverageBefore: 'Statistika hõlmab esimesed',
+    coverageStrong: '{n} käiku',
+    coverageAfter: '. Edasi on iga seis liiga haruldane, et protsent midagi tähendaks.',
+    tooRare:
+      'Alla neljakümne partii sellel tasemel sellest seisust: ausaks järelduseks liiga vähe. Oled juba sissetallatud radadelt väljas.',
+    footer:
+      '{parties} partiid · käik {coup}, kaetud {total} · teine protsent on käigul oleva poole tulemus, viik loeb pool punkti.',
   },
 
   career: {
@@ -1893,6 +1952,7 @@ export const et: Traduction = {
     ratedSuffix: ' · reitinguga',
     join: 'Liitu',
     deleteGame: 'Kustuta see partii',
+    expired: 'aegunud',
     expiresIn: 'aegub: {temps}',
     online: 'Võrgus',
     offline: 'Võrgust väljas',
@@ -1923,6 +1983,9 @@ export const et: Traduction = {
     unavailable: 'Profiil pole saadaval',
     addressConfirmed: 'Kinnitatud aadress: {adresse}',
     eloAndPeak: 'Elo {elo} · tipp {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} viiki',
+    lossesShort: '{n} K',
     statistics: 'Statistika',
     weaknesses: 'Harjutamiseks',
     memberSinceDate: 'Liige alates {date}',
@@ -2162,6 +2225,7 @@ export const et: Traduction = {
     neuralUnavailable: 'Loomulik hääl pole saadaval: räägib seadme oma hääl.',
     language: 'Keel',
     languageHint: 'Rakenduse keel. Õppetunnid ja selgitused on prantsuse või inglise keeles.',
+    languageGroupLabel: 'Kasutajaliidese keel',
     languageCoverage:
       'Prantsuse ja inglise keel on täielikud. Teistes keeltes ilmub puuduv inglise keeles.',
     account: 'Konto',
@@ -2244,6 +2308,7 @@ export const et: Traduction = {
     seeTheMap: 'Vaata kaarti',
     hello: 'Tere, {pseudo}',
     startCareer: 'Alusta karjääri',
+    reviewPath: 'Vaata läbitud teed',
     start: 'Alusta',
     analyseAGame: 'Analüüsi partiid',
   },
@@ -2280,6 +2345,7 @@ export const et: Traduction = {
     daysOne: '{n} päev',
     alsoForYou: 'Sulle veel',
     reviewLastGame: 'Vaata üle viimane partii',
+    reviewLastGameAgainst: 'Vaata üle oma partii vastasega {adversaire}',
   },
 
   daily: {
@@ -2490,6 +2556,11 @@ export const et: Traduction = {
     revisionWatch: 'Vaata: see käik tehakse ise.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Lisa',
+    appendixInline: 'lisa',
+  },
+
   lessonExtra: {
     theMoveWas: 'Käik oli {coup}. Jätkamiseks mängi see.',
     showMe: 'Näita mulle',
@@ -2564,6 +2635,7 @@ export const et: Traduction = {
     abandon: 'Lahku turniirilt',
     playThisGame: 'Mängi see partii',
     results: 'Tulemused',
+    simulatedTitle: 'Tulemus loositi reitingute vahe järgi; partiid ei mängitud.',
     simulated: 'simuleeritud',
   },
 
@@ -2645,6 +2717,8 @@ export const et: Traduction = {
     registered: 'Registreeritud. Areen algab määratud ajal.',
     takeABreak: 'Tee paus',
     paused: 'Pausil. Sinu punktid jäävad alles.',
+    scoring:
+      'Võidu eest kaks punkti, viigi eest üks. Alates teisest järjestikusest võidust punktid kahekordistuvad: nii saab areeni võita lõpuni välja.',
   },
 
   watch: {
@@ -2679,13 +2753,31 @@ export const et: Traduction = {
     readOnly: '. Ainult vaatamiseks: teise eest käia ei saa.',
   },
 
+  entetes: {
+    tournois: 'Arvuti vastu kohe või areenil koos nendega, kes on võrgus.',
+  },
+
   tools: {
+    clockBlurb:
+      'Kaks kella, lisaaeg, kumbki puudutab pärast käiku oma poolt. Elektroonilise lauaga ühendatult kirjutab partii üles.',
+    eloBlurb:
+      'Sinu reiting, K-tegur, partiid: mida turniir annab või võtab, ja sinu sooritus. FIDE valemiga.',
     drawTitle: 'Loosimine',
+    drawBlurb: 'Kellel on valged, kes kellega mängib, mis järjekorras. Loos kõigi silme all.',
     arbiterTitle: 'Kohtuniku spikker',
+    arbiterBlurb:
+      'Puudutatud malend, reeglivastane käik, lipp, nõutud viik: mida ütlevad FIDE reeglid, ühel lehel.',
+    intro: 'Kasulik laua ümber: päris malenditega, silmast silma mängitud partii juurde.',
   },
 
   community: {
     title: 'Kogukond',
+    leaderboardBlurb:
+      'Kes siin mängib ja mis tasemel. Igal ajakontrollil on oma edetabel, ülesandeid loetakse eraldi.',
+    statsBlurb:
+      'Mida partiid sinu mängu kohta ütlevad: nõrgima tulemusega avang, sulle sobiv ajakontroll, tund, mil mäng ei suju.',
+    intro:
+      'Teised mängijad ja see, mida nendega teed: võrdled end, leiate üksteist ja vaatad, mida partiid sinu mängu kohta ütlevad.',
   },
 
   misc: {
@@ -2696,6 +2788,7 @@ export const et: Traduction = {
     alsoIn: 'Veel jaotises {rubrique}',
     glossaryNotOurWord: 'Siin me sõna „{mot}“ ei kasuta. See, mida otsid, on {termes}.',
     glossaryNoMatch: 'Ükski mõiste ei vasta otsingule „{mot}“.',
+    loading3d: '3D laadimine…',
     exitFullscreen: 'Välju täisekraanilt',
     fullscreen: 'Täisekraan',
     dailyQuest: 'Päevaülesanne',
@@ -2734,16 +2827,20 @@ export const et: Traduction = {
     undetailed: 'täpsustamata',
     footer:
       'Le Coup Parfait – vaba tarkvara litsentsiga AGPL-3.0. Reklaamita, jälgimiseta, andmete müügita.',
+    wholeSection: 'kogu jaotis, suurelt',
   },
 
   quests: {
     left: 'Tänaseks on jäänud {n} ülesannet.',
     leftOne: 'Tänaseks on jäänud {n} ülesanne.',
+    doneToast: '+{xp} punkti',
+    doneToastStreak: '+{xp} punkti · seeria: {jours}',
     daily: 'Lahenda päeva väljakutse',
     dailyAction: 'Leia käik',
     play: 'Mängi partii',
     win: 'Võida partii',
     threePuzzles: 'Lahenda 3 ülesannet järjest',
+    threePuzzlesDetail: 'kolm lahendatud ühe päevaga',
     solvePuzzles: 'Lahenda ülesandeid',
   },
 
@@ -2753,6 +2850,7 @@ export const et: Traduction = {
     lastMoveSecondsAgo: 'viimane käik {n} s tagasi',
     lastMoveMinutesAgo: 'viimane käik {n} min tagasi',
     readMore: 'Loe edasi',
+    wholeSection: 'kogu jaotis, suurelt',
     installTitle: 'Paigalda Le Coup Parfait',
     installIos: 'Puuduta jagamisnuppu ja siis „Lisa avakuvale“. See avab iPhone’is ka teavitused.',
     installBlurb: 'Ikoon avakuval, täisekraanil. Ilma rakendustepoeta.',
@@ -2819,10 +2917,70 @@ export const et: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Administraatori kontot ei saa siit kustutada.',
+    deleteAccountWrongName: 'Kasutajanimi ei klapi.',
+    deleteAccountWrongPassword: 'Vale parool.',
+    unreadable: 'Loetamatu päring.',
+    signInRequired: 'Vajalik on sisselogimine.',
+    notFound: 'Ei leitud.',
+    unavailable: 'Pole saadaval.',
+    actionFailed: 'Toiming pole võimalik.',
+    saveFailed: 'Salvestada ei saa.',
+    accountNotFound: 'Kontot ei leitud.',
     passwordTooShort: 'Parool on liiga lühike (vähemalt 8 märki).',
+    gameNotFoundOrRated: 'Partiid ei leitud või see läheb reitingusse: sellist ei saa kustutada.',
+    noMoveToAnalyse: 'Pole ühtegi käiku analüüsida.',
+    gameTooLongAnalysis: 'Partii on liiga pikk (kuni 300 poolkäiku).',
+    tooManyRequests: 'Liiga palju päringuid. Proovi mõne minuti pärast uuesti.',
+    tooManyResends: 'Liiga palju kordussaatmisi. Proovi mõne minuti pärast uuesti.',
+    tooManyAttempts: 'Liiga palju katseid. Proovi mõne minuti pärast uuesti.',
+    tooManyInvites: 'Liiga palju saadetud kutseid. Proovi mõne minuti pärast uuesti.',
+    noAddressOnFile: 'Aadressi pole salvestatud.',
+    noMailYet: 'See server ei saada veel e-kirju.',
+    nameAndPasswordRequired: 'Kasutajanimi ja parool on kohustuslikud.',
+    accountsDown: 'Kontoteenus pole saadaval. Võid ilma kontota edasi mängida.',
+    leaderboardDown: 'Edetabel pole praegu saadaval.',
     gameNotFound: 'Partiid ei leitud.',
+    notYourTurn: 'Pole sinu käik.',
     illegalMove: 'Lubamatu käik.',
+    gameFinished: 'See partii on lõppenud.',
+    gameCorrupt: 'Seda partiid ei saa enam lugeda: salvestatud käigud on rikutud.',
+    gameChanged: 'Partii on vahepeal muutunud. Laadi see enne käiku uuesti.',
+    friendUnknownUser: 'Sellise nimega inimest siin pole.',
+    friendSelf: 'Iseendaga on raske sõbruneda.',
+    friendAlready: 'Olete juba ühenduses.',
+    analysisRefused: 'Analüüsiserver lükkas päringu tagasi.',
+    analysisTimeout: 'Analüüsi aeg sai otsa.',
+    analysisUnreachable:
+      'Analüüsiserver pole kättesaadav. Analüüs jätkub sinu brauseris, väiksema sügavusega.',
+    verifyLinkExpired: 'Link on aegunud. Küsi profiilist uus.',
+    verifyLinkUnknown: 'Link ei vasta millelegi. Võib-olla on seda juba kasutatud.',
+    providerRefused: 'Teenusepakkuja lükkas päringu tagasi.',
+    notInYourList: 'Seda inimest pole sinu aadressiraamatus.',
+    playerNotFound: 'Mängijat ei leitud.',
+    dailyUnavailable: 'Päeva väljakutse pole saadaval.',
     noPuzzle: 'Ülesanded tulevad varsti tagasi. Proovi veidi hiljem.',
+    pickAName: 'Vali kasutajanimi.',
+    inviteMatchesNobody: 'See kutselink ei kuulu kellelegi.',
+    gameNotSaved: 'Partiid ei salvestatud.',
+    challengeGoneOrExpired: 'Väljakutset ei leitud või see on aegunud.',
+    challengeNotFound: 'Väljakutset ei leitud.',
+    chapterNotFound: 'Peatükki ei leitud.',
+    studyNotFound: 'Uuringut ei leitud.',
+    requestTooLarge: 'Päring on liiga suur.',
+    invalidName: 'Vigane nimi: ainult tähed, numbrid, sidekriipsud ja alakriipsud.',
+    directoryDown: 'Kataloog pole saadaval.',
+    gameServerDown: 'Mänguserver pole kättesaadav.',
+    pushFailed: 'Saatmine ebaõnnestus. Kontrolli teavitusi telefoni seadetes.',
+    notificationsUnconfigured: 'Teavitused pole selles serveris seadistatud.',
+    deviceNotSubscribed: 'See seade pole tellinud.',
+    gameTooLong: 'Partii on liiga pikk.',
+    profilesDown: 'Profiiliteenus pole saadaval.',
+    puzzlesDown: 'Ülesannete teenus pole saadaval.',
+    statsUnavailable: 'Statistika pole saadaval.',
+    tournamentNotFound: 'Turniiri ei leitud.',
+    tournamentGoneOrOver: 'Turniiri ei leitud või see on lõppenud.',
+    neuralVoiceUnavailable: 'Närvivõrgu hääl pole saadaval.',
   },
 
   motifs: {
@@ -2901,14 +3059,159 @@ export const et: Traduction = {
 
   niveaux: {
     debutant: 'Algaja',
+    apprenti: 'Õpipoiss',
     club: 'Klubi',
     confirme: 'Edasijõudnu',
     fort: 'Tugevad',
+    expert: 'Asjatundja',
+  },
+
+  rangs: {
+    poulain: 'Varss',
+    cavale: 'Ratsu',
+    eclaireur: 'Luuraja',
+    francTireur: 'Täpsuskütt',
+    stratege: 'Strateeg',
+    maitre: 'Ratsu meister',
+  },
+
+  axes: {
+    capture: {
+      attire: 'materjali löömine',
+      repousse: 'löömise vahelejätmine',
+    },
+    check: {
+      attire: 'tule andmine',
+      repousse: 'tulede vältimine',
+    },
+    pawnPush: {
+      attire: 'etturite edasilükkamine',
+      repousse: 'etturite paigal hoidmine',
+    },
+    development: {
+      attire: 'vigurite väljatoomine',
+      repousse: 'arengu unarusse jätmine',
+    },
+    sacrifice: {
+      attire: 'materjali ohverdamine',
+      repousse: 'igast ohvrist keeldumine',
+    },
+    quiet: {
+      attire: 'vaiksete käikude mängimine',
+      repousse: 'mitte kunagi vaikselt',
+    },
   },
 
   arbitrage: {
+    title: 'Kohtuniku meelespea',
     paceRapid: 'Kiirmale',
     paceBlitz: 'Välkmale',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Mängida terve partii lõpuni',
+    },
+    'pieces-en-prise': {
+      nom: 'Enam mitte malendeid kinkida',
+    },
+    'voir-ladversaire': {
+      nom: 'Näha, mida vastane kavandab',
+    },
+    'un-plan': {
+      nom: 'Mängida plaaniga',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Avatud liinid',
+        },
+        'l-avant-poste': {
+          titre: 'Eelpost',
+        },
+      },
+    },
+    technique: {
+      nom: 'Realiseerida ja vastu pidada',
+    },
+    prophylaxie: {
+      nom: 'Ennetada enne edasiminekut',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Mitte midagi kaitseta jätta',
+      consigne:
+        'Vaata enne iga käiku oma malendid üle: milliseid rünnatakse ja millega? Ära käi enne, kui tead vastust.',
+      aRegarder:
+        'Iga kord, kui kommentaar mainib kaitseta malendit, sinu või vastase oma, näitab teema end.',
+    },
+    fourchettes: {
+      nom: 'Kahvlid',
+      consigne:
+        'Otsi välju, kust ratsu ulatub korraga kahe malendini, sinu või vastase omani. Kahvleid teevad ka lipud ja etturid.',
+      aRegarder: 'Märka malendipaare sama värvi väljadel, ratsuhüppe kaugusel teineteisest.',
+    },
+    clouages: {
+      nom: 'Seotused ja vardad',
+      consigne:
+        'Sea oma rasked vigurid vastase malenditega ühele joonele ja ära sea enda omi oma kuninga või lipu ette.',
+      aRegarder:
+        'Diagonaalid ja liinid, kus seisavad vastase kuningas ja lipp: seal sünnivad seotused.',
+    },
+    couloir: {
+      nom: 'Tagarida',
+      consigne:
+        'Jälgi mõlemat tagarida: vastase oma, et sisse tungida, enda oma, et mitte lõksu jääda. Tee kuningale varakult õhuauk.',
+      aRegarder: 'Küsi pärast iga raskete vigurite vahetust, kes valitseb kaheksandat rida.',
+    },
+    developpement: {
+      nom: 'Kõik vigurid mängu',
+      consigne:
+        'Ettur keskele, siis iga käiguga uus vigur, kuni kõik on väljas ja kuningas kaitstud. Ühtki vigurit kaks korda.',
+      aRegarder:
+        'Loe kümnendal käigul arendatud vigureid. Kaheksa on suurepärane; nelja puhul on see ka järgmise korra teema.',
+    },
+    colonnes: {
+      nom: 'Avatud liinid',
+      consigne:
+        'Leia liin, kus pole ettureid, ja pane sinna vanker. Siis teine esimese taha ja tungi seitsmendale reale.',
+      aRegarder: 'Etturistruktuur: avatud liin on seal juba näha, arvutada pole midagi.',
+    },
+    'avant-poste': {
+      nom: 'Eelpost',
+      consigne:
+        'Otsi ettepoole jääv väli, mida ükski vastase ettur ei saa rünnata, ja pane sinna ratsu. Ta jääb sinna lõpuni.',
+      aRegarder:
+        'Väljad vastase mahajäänud etturite ees ja need, millest tema struktuur on lõplikult loobunud.',
+    },
+    'roi-expose': {
+      nom: 'Rünnak kuningale',
+      consigne:
+        'Loe enne rünnakut ründajad ja kaitsjad. Kolm kahe vastu on küllalt; kaks kolme vastu ei toimi kunagi.',
+      aRegarder: 'Etturivari: niipea kui kuninga ees avaneb väli, on teema kohal.',
+    },
+    'pion-passe': {
+      nom: 'Vabaettur',
+      consigne:
+        'Loo vabaettur seal, kus sul on ülekaal, lükka seda edasi ja pane vanker selle taha. Vastase oma peata ratsuga.',
+      aRegarder: 'Niipea kui lipud kaovad, loe etturid mõlemal tiival: ülekaal ütleb, kus mängida.',
+    },
+    'deux-faiblesses': {
+      nom: 'Kahe nõrkuse põhimõte',
+      consigne:
+        'Fikseeri esimene nõrkus ja ava siis teises otsas teine rinne. Kaitse ei jõua mõlemat katta.',
+      aRegarder:
+        'Mõlema poole isoleeritud, topelt- ja mahajäänud etturid: need on nõrkused, mida fikseerida.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Lihtne ja kaasaegne.',
+    },
+    'pieces-rhos': {
+      note: 'Ühtlased värvid, avalik omand.',
+    },
   },
 
   memo: {
@@ -2940,16 +3243,34 @@ export const et: Traduction = {
         theme: 'Lõksu jäänud nupp',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Avatud liinid',
+      },
+      'avant-poste': {
+        title: 'Eelpost',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Vabaettur',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — õpi, mängi ja arene males',
+    ogTitle: 'Le Coup Parfait — male, lõpuks lahti seletatud',
     androidApp: 'Androidi rakendus',
+    privacy: 'Privaatsuspoliitika',
     deleteAccount: 'Kustuta oma konto',
     installDesktop: 'Paigalda arvutisse',
     about: 'Teave',
     admin: 'Haldus',
     friends: 'Sõbrad',
     analysis: 'Analüüsi partiid',
+    sharedAnalysis: 'Analüüsitud partii',
+    listen: 'Kuula programmi',
     learn: 'Õpi',
     levelTest: 'Tasemetest',
     tier: 'Sinu aste',
@@ -2962,17 +3283,27 @@ export const et: Traduction = {
     credits: 'Tänud ja litsentsid',
     editor: 'Seisu redaktor',
     train: 'Treening',
+    study: 'Uuring',
     studies: 'Uuringud',
     endgames: 'Lõppmängud',
     glossary: 'Sõnastik',
+    opponents: 'Tehisvastased',
+    playFriend: 'Mängi kellegi vastu',
+    playLichess: 'Lichessi mängija vastu',
     play: 'Mängi',
+    local: 'Sama ekraan',
     computer: 'Arvuti vastu',
     computerDesc: 'Astmeliselt tugevnevad vastased, esimesest käigust suurmeistrini.',
+    liveGame: 'Käimasolev partii',
+    lesson: 'Õppepartii',
     watch: 'Vaata partiid',
+    watchSomeone: 'Partii: {pseudo}',
     forgotten: 'Unustatud parool',
     elo: 'Elo kalkulaator',
+    arbitration: 'Kohtuniku meelespea',
     tools: 'Tööriistad',
     draw: 'Loosimine',
+    stakes: 'Mille nimel avangutes mängitakse',
     openings: 'Avangud',
     more: 'Veel',
     settings: 'Seaded',
@@ -2981,8 +3312,10 @@ export const et: Traduction = {
     duel: 'Ülesannete duell',
     reset: 'Uus parool',
     stats: 'Statistika',
+    tournament: 'Turniir',
     tournaments: 'Turniirid',
     computerTournament: 'Turniir arvuti vastu',
+    verify: 'Aadressi kinnitamine',
     vision: 'Lauanägemine',
     lessonNotFound: 'Õppetundi ei leitud',
   },
@@ -2996,31 +3329,48 @@ export const et: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} kutsub sind partiile',
+    unrecognisedFormat: 'Vormingut ei tuntud ära',
     paste: 'Kleebi',
     asImage: 'Pilt',
     flip: 'Pööra',
     clear: 'Tühjenda',
     remove: 'Eemalda',
+    toMove: 'Käigul',
+    beforeEachMove: 'Enne iga käiku',
+    except: 'Välja arvatud',
+    syllabus: 'Programm',
     refresh: 'Värskenda',
     chapter: 'Peatükk',
     undo: 'Võta tagasi',
     options: 'Valikud',
     seeMyTier: 'Vaata minu astet',
+    whichGames: 'Milliseid partiisid näidata',
     watch: 'Vaata',
     back: 'Tagasi',
     startPosition: 'Algseis',
+    aNameAndPassword: 'kasutajanimi ja parool',
+    freeNoEmail: 'tasuta, e-post pole kohustuslik',
+    playArrow: 'Mängi →',
     nextMove: 'Järgmine käik',
     toEnd: 'Lõpp',
     capturedPieces: 'Löödud malendid',
     send: 'Saada',
     goDeeper: 'Süvene',
+    service: 'Teenus',
     load: 'Laadi',
+    mainNav: 'Peamenüü',
     sections: 'Jaotised',
     needsAccount: 'vajab kontot',
+    quickNav: 'Kiirmenüü',
+    secondaryLinks: 'Muud lingid',
+    erase: 'Tühjenda',
     invitation: 'Kutse',
+    notification: 'Teavitus',
     giveUp: 'Loobu',
     reset: 'Lähtesta',
     analyse: 'Analüüsi',
+    goPlay: 'Mängima',
+    deadLinkShort: 'Link ei tööta',
     newRecord: 'Uus rekord!',
     show: 'Näita',
     hide: 'Peida',
@@ -3033,6 +3383,14 @@ export const et: Traduction = {
     doorComputer: 'Mängi arvuti vastu',
     createAccount: 'Loo konto',
     community: 'Kogukond',
+    communityIntro:
+      'Teised mängijad ja see, mida nendega teed: võrdled end, leiate üksteist ja vaatad, mida partiid sinu mängu kohta ütlevad.',
+    leaderboardBlurb:
+      'Kes siin mängib ja mis tasemel. Igal ajakontrollil on oma edetabel, ülesandeid loetakse eraldi.',
+    friendsBlurb:
+      'Sinu aadressiraamat: kes on võrgus, kes sulle väljakutse esitas, ja kutselink neile, kel veel kontot pole.',
+    statsBlurb:
+      'Mida partiid sinu mängu kohta ütlevad: nõrgima tulemusega avang, sulle sobiv ajakontroll, tund, mil mäng ei suju.',
     serverDown: 'Serveriga ei saa ühendust.',
     changeAvatar: 'Vaheta avatari',
     pickAvatar: 'Vali avatar',
@@ -3045,10 +3403,18 @@ export const et: Traduction = {
     replayAnswer: 'Kuula vastust uuesti',
     askPlaceholder: 'Esita küsimus…',
     askAboutPosition: 'Esita küsimus selle seisu kohta',
+    driverChessnutUsb: 'Chessnut kaabliga',
+    driverChessnutUsbModels: 'Air, Air+, Pro (katseline)',
+    driverMillenniumUsb: 'Millennium kaabliga',
+    driverMillenniumUsbModels: 'ChessLink USB kaudu',
+    driverPegasusModels: 'malendite tuvastus, LED-idega',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (ilma LED-ideta)',
     noBluetooth: 'See brauser ei toeta Bluetoothi.',
     noHid: 'See brauser ei toeta WebHID-i.',
     noSerial: 'See brauser ei toeta Web Seriali.',
+    noStreams: 'Jadaport ei võimalda ei lugeda ega kirjutada.',
     connectFailed: 'Ühendamine ei õnnestu.',
+    gattFailed: 'GATT-ühendus ebaõnnestus.',
     noCardChosen: 'Lauda pole valitud.',
     cardDisconnected: 'Laua ühendus katkes.',
     cardDisconnectedWhy: 'Laua ühendus katkes: {raison}',
@@ -3082,6 +3448,8 @@ export const et: Traduction = {
     rowNext: 'Näita rea lõppu',
     maiaDown: 'Maiaga ei saa ühendust.',
     engineCouldntPlay: 'Mootor ei saanud käia. Proovi uuesti või laadi leht uuesti.',
+    unreadableResponse: 'Teenusepakkuja vastus pole loetav.',
+    noStream: 'Teenusepakkuja ei saatnud andmevoogu.',
     evalOverTime: 'Hinnangu muutumine partii jooksul',
     previousMove: 'Eelmine käik',
     seeYouSoon: 'Kohtumiseni!',
@@ -3099,6 +3467,92 @@ export const et: Traduction = {
       'Kas küsida mootorilt parimat käiku?\n\nVastane saab sellest partii vestluses teada.',
   },
 
+  catalog: {
+    setStauntonHint: 'Turniiride standard aastast 1849.',
+    setMeridaHint: 'Selged piirjooned, hästi loetav ka väikselt.',
+    setAlphaHint: 'Tugevad siluetid ilma liigsete detailideta.',
+    setChessnutHint: 'Lihtne ja kaasaegne.',
+    setFantasy: 'Fantaasia',
+    setFantasyHint: 'Skulptuursed vormid, pehmed varjud.',
+    setCeltic: 'Keldi',
+    setCelticHint: 'Põimingud ja graveeritud jooned.',
+    setSpatial: 'Kosmos',
+    setSpatialHint: 'Futuristlikud vormid perspektiivis.',
+    setRhosHint: 'Ühtlased värvid, avalik omand.',
+    setPixelHint: 'Austusavaldus 8-bitistele laudadele.',
+    setLetter: 'Tähed',
+    setLetterHint: 'Ainult algustähed: parim loetavus.',
+    boardAurore: 'Virmalised',
+    boardNoyer: 'Pähkel',
+    boardMarbre: 'Marmor',
+    boardArdoise: 'Kiltkivi',
+    boardMousse: 'Sammal',
+    boardPapier: 'Paber',
+    boardNeon: 'Neoon',
+    boardSepia: 'Seepia',
+    matIvory: 'Elevandiluu',
+    matMarble: 'Marmor',
+    matGlass: 'Klaas',
+    colClassic: 'Elevandiluu ja eebenipuu',
+    colClassicHint: 'Päris turniirikomplekti värvid.',
+    colPure: 'Valge ja must',
+    colPureHint: 'Suurim kontrast, ei mingit kahtlust.',
+    colWood: 'Vaher ja pähkel',
+    colWoodHint: 'Kaks sooja puitu.',
+    colMarble: 'Marmor',
+    colMarbleHint: 'Külm ja kivine.',
+    colTheme: 'Teema järgi',
+    colThemeHint: 'Malendid võtavad laua värvid.',
+    colCustom: 'Kohandatud',
+    colCustomHint: 'Vali mõlemad värvid ise.',
+    careerGate: 'Karjäär vajab kontot',
+    careerGateWhy:
+      'Kaksteist peatükki ja edenemine, mis jääb alles: sel poleks mõtet, kui see kaoks koos vahekaardiga.',
+    careerGain1: 'Sinu tähed, auaste ja saavutused jäävad alles',
+    careerGain2: 'Jätka sealt, kus pooleli jäi, igas seadmes',
+    careerGain3: 'Sinu tegelikule tasemele vastav vastane, peatükk peatüki järel',
+    tourneyGate: 'Turniirid vajavad kontot',
+    tourneyGateWhy:
+      'Areen paneb mängijaid paari mitu vooru järjest: see peab su partiide vahel üles leidma.',
+    tourneyGain1: 'Loo areen ja kirjuta teisi mängijaid sisse',
+    tourneyGain2: 'Paremusjärjestus, mis jätkub voorust vooru',
+    tourneyGain3: 'Üksikturniirid arvuti vastu, koos tabeliga',
+    friendsGate: 'Sõprade nimekiri vajab kontot',
+    friendsGateWhy: 'Sõbrad leiavad teineteist kasutajanime järgi: seega on seda vaja.',
+    friendsGain1: 'Esita väljakutse ühe klõpsuga, ilma lingita',
+    friendsGain2: 'Vaata, kes on võrgus ja kes ootab sinu käiku',
+    friendsGain3: 'Kutselink sinu nimega',
+    corrGate: 'Kirimale vajab kontot',
+    corrGateWhy:
+      'Päevi kestev partii peab su iga kord ära tundma, muidu kaob see esimese suletud vahekaardiga.',
+    corrGain1: 'Mitu partiid korraga, omas tempos',
+    corrGain2: 'Loendur, mis ütleb, kus on sinu käik',
+    corrGain3: 'Kahe käigu vahel ei pea midagi lahti hoidma',
+    statsGate: 'Statistika vajab kontot',
+    statsGateWhy:
+      'See arvutatakse sinu salvestatud partiidest: ilma kontota ei kuulu ükski partii kellelegi.',
+    statsGain1: 'Sinu täpsus ja hinnanguline Elo, partii partii järel',
+    statsGain2: 'Sinu enim mängitud avangud ja nende tulemused',
+    statsGain3: 'Partii osa, mis maksab sulle kõige rohkem punkte',
+    studiesGate: 'Uuringud vajavad kontot',
+    studiesGateWhy:
+      'Uuring on sinu oma ja ootab sind ka järgmisel korral: peab teadma, kelle see on.',
+    studiesGain1: 'Kommenteeritud seisud, salvestatud ja jätkatavad',
+    studiesGain2: 'Sinu variandid koos kommentaaridega',
+    dailyGate: 'Päeva väljakutse vajab kontot',
+    dailyGateWhy: 'Sama seis kõigile, kord päevas: see on seeria ja seeriat loetakse ajas.',
+    dailyGain1: 'Sinu järjestikused päevad ja rekord',
+    dailyGain2: 'Päeva eesmärgid ja nende punktid',
+    dailyGain3: 'Tavalised ülesanded jäävad vabaks ja piiramatuks',
+  },
+
+  announce: {
+    fromTeam: 'Sõnum meeskonnalt',
+    forYou: 'Sõnum sulle',
+    signed: 'saatja: {auteur}',
+    dismiss: 'Sulge sõnum',
+  },
+
   admin: {
     title: 'Haldus',
     tabTools: 'Tööriistad',
@@ -3108,6 +3562,7 @@ export const et: Traduction = {
     tryAgain: 'Proovi veidi hiljem.',
     serverDown: 'Serveriga ei saa ühendust.',
     modeComputer: 'Arvuti vastu',
+    modeTournament: 'Turniir',
     modeCorrespondence: 'Kirimale',
     paceRapid: 'Kiirmale',
     paceClassical: 'Klassikaline',
@@ -3118,6 +3573,7 @@ export const et: Traduction = {
     statusStalemate: 'Patt',
     filterAll: 'Kõik',
     filterOnline: 'Võrgus',
+    actionImpossible: 'Toiming pole võimalik.',
     search: 'Otsi',
     online: 'võrgus',
     gamesCount: '{n} partiid',
@@ -3131,9 +3587,47 @@ export const et: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Male',
+    avatarChessHint: 'Mängu malendid, et teemas püsida.',
+    avatarAnimals: 'Loomad',
+    avatarAnimalsHint: 'Väiksena kõige paremini äratuntavad.',
+    avatarCreatures: 'Olendid',
+    avatarCreaturesHint: 'Neile, kes eelistavad kujutlusvõimet.',
+    avatarNature: 'Loodus',
+    avatarNatureHint: 'Lihtne, loetav, tagasihoidlik.',
+    avatarObjects: 'Esemed',
+    avatarObjectsHint: 'Veidi iseloomu, ilma maskotita.',
     checkmate: 'Matt',
+    gains: 'Võidab {n} punkti',
+    gainsOne: 'Võidab {n} punkti',
+    loses: 'Kaotab {n} punkti',
+    losesOne: 'Kaotab {n} punkti',
     evenTrade: 'Võrdne vahetus',
     safeSquare: 'Ohutu väli',
+    withCheck: ' · tuli',
+    defaultVoice: 'vaikehääl',
+    systemDefaultVoice: 'süsteemi vaikehääl',
+    neuralDown: 'Närvivõrgu hääleserver ei vasta.',
+    engineSlow: 'Mootori käivitumine võtab liiga kaua.',
+    engineStopped: 'Mootor peatatud',
+    engineNotStarted: 'Mootor pole käivitatud',
+    analysisCancelled: 'Analüüs tühistatud',
+    positionRejected: 'Vigane seis: mootor ei saa seda analüüsida.',
+    iaUnreadable: 'Teenusepakkuja vastus pole loetav.',
+    iaNoStream: 'Teenusepakkuja ei saatnud andmevoogu.',
+    loading3d: '3D laadimine…',
+    iaModelUnavailable: 'See mudel pole sinu võtmega saadaval. Vali loendist mõni teine.',
+    iaKeyRefused: 'Sinu võti lükati tagasi. Kontrolli seda seadetes.',
+    iaOutOfCredit: 'Sinu krediit selle pakkuja juures on otsas.',
+    iaNoSuchModel: 'Seda mudelit pole selle pakkuja juures. Vali mõni teine.',
+    iaTooMany: 'Liiga palju päringuid järjest. Oota mõni sekund.',
+    iaUnreachable:
+      'Teenus pole kättesaadav. Kui see töötab sinu arvutis, luba sel veebilehtedele vastata (Ollama puhul muutuja OLLAMA_ORIGINS).',
+    iaTimeout: 'Teenusepakkuja vastas liiga kaua.',
+    iaPickModel: 'Vali kõigepealt mudel.',
+    iaEnterKey: 'Sisesta kõigepealt võti.',
+    iaServerError: 'Teenusepakkujal on raskusi (viga {code}). Proovi hetke pärast uuesti.',
+    iaNoProvider: 'Teenusepakkujat pole seadistatud.',
   },
 
   common: {
@@ -3141,6 +3635,9 @@ export const et: Traduction = {
     moveNumber: 'Käik {n}',
     moveNumberLower: 'käik {n}',
     by: 'autor: {nom}',
+    assistant: 'Abiline',
+    evaluation: 'Hinnang: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Valge',
     black: 'Must',
     bullet: 'Bullet',

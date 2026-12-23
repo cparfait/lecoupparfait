@@ -595,15 +595,19 @@ export const ar: Traduction = {
 
   myGames: {
     yourUsernameOn: 'اسمك على {service}',
+    usernameOn: 'اسم المستخدم على {service}',
     vsComputer: 'ضد الحاسوب',
+    local: 'اثنان على الشاشة نفسها',
     vsSomeone: 'ضد شخص',
     won: 'فوز',
     lost: 'خسارة',
     title: 'مبارياتك',
+    hint: 'المباريات التي لعبتها هنا. نقرة واحدة تحمّلها، ولا يبقى إلا بدء التحليل.',
     collapse: 'طي القائمة',
     versus: 'ضد {nom}',
     someOpponent: 'خصم مجهول',
     level: '· المستوى {n}',
+    showOthers: 'إظهار المباريات الأخرى: {n}',
   },
 
   moveReport: {
@@ -705,6 +709,7 @@ export const ar: Traduction = {
     firstMove: 'أول نقلة (Home)',
     previousArrow: 'النقلة السابقة (السهم الأيسر)',
     nextArrow: 'النقلة التالية (السهم الأيمن)',
+    lastMove: 'آخر نقلة (End)',
   },
 
   gate: {
@@ -773,6 +778,7 @@ export const ar: Traduction = {
   },
 
   confidentialite: {
+    title: 'سياسة الخصوصية',
     notificationsTitle: 'الإشعارات',
     deleteTitle: 'حذف حسابك',
   },
@@ -835,6 +841,25 @@ export const ar: Traduction = {
     alreadyDone: 'تم ذلك من قبل',
     confirmed: 'تأكّد العنوان',
     accountWorks: 'حسابك يعمل: بقي فقط تأكيد العنوان.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'افتتاحيات ({n}) تُشرح بما تسعى إليه لا بتفريعاتها: الفكرة، وبنية البيادق، وخطة كل طرف، وفخ النقلات العشر الأولى.',
+    afterE4: 'بعد ⁦1.e4⁩',
+    afterE4Sub: 'احتلال الوسط فورًا، وست طرق للرد.',
+    afterD4: 'بعد ⁦1.d4⁩',
+    afterD4Sub: 'أبطأ وأكثر انغلاقًا، بخطط تدوم ثلاثين نقلة.',
+    noCentrePawn: 'بلا بيدق في الوسط',
+    noCentrePawnSub: 'الإنجليزية وريتي: السيطرة على الوسط من بعيد، بالقطع.',
+    title: 'رهانات الافتتاحيات',
+    intro:
+      'لا تفريعات للحفظ. عشر نقلات من النظرية لا تفيد إن لم تعرف ما تريد في الحادية عشرة، والخصم يغادر الكتاب في الرابعة غالبًا. تبقى الخطة: ثلاث جمل لكل افتتاحية، وتصلح للمباراة كلها.',
+    searchPlaceholder: 'ابحث عن افتتاحية أو رمز ECO أو فخ…',
+    searchAria: 'البحث في صفحات الافتتاحيات',
+    noMatch: 'لا صفحة تطابق «{recherche}». المستكشف يعرف كل الافتتاحيات المسماة وعددها 3810.',
+    explorerNote:
+      'افتتاحيتك ليست هنا؟ المستكشف يعرف 3810 افتتاحية، ويتعرّف عليها ولو تغيّر ترتيب النقلات، ويعطي إحصاءات حسب المستوى.',
   },
 
   game: {
@@ -901,6 +926,7 @@ export const ar: Traduction = {
       rewindMate: 'العودة إلى ما قبل المات',
       rewindMateHint:
         'تبقى الخسارة محسوبة. أعد لعب النهاية لترى ما كان ممكنًا. «تراجع» يعود إلى أبعد من ذلك.',
+      pgnEvent: 'مباراة Le Coup Parfait',
       seanceTheme: 'موضوع الحصة',
       seanceNever: 'لم يظهر الموضوع في هذه المباراة. يحدث ذلك: جرّب الحصة نفسها في مباراة أخرى.',
       seanceFor: 'لصالحك',
@@ -1293,6 +1319,7 @@ export const ar: Traduction = {
     bestReturn: 'الأكثر فائدة الآن',
     tierNamed: 'الدرجة',
     eloAndAbove: '{min} Elo فأكثر',
+    eloRange: '⁦{min} – {max}⁩ Elo',
     leversCount: '{n} مفاتيح حسب الفائدة',
     practise: 'التطبيق العملي',
     practiseHint:
@@ -1307,6 +1334,7 @@ export const ar: Traduction = {
     inGameSpeed: '({cadence}، المباريات: {parties})',
     inGameSpeedOne: '({cadence}، المباريات: {parties})',
     provisionalLeft: '— ما زال مؤقتًا: يلزم {n} مباريات على الأقل ليستقر',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1794,6 +1822,18 @@ export const ar: Traduction = {
     otherQuests: 'المهام الأخرى: {n}',
   },
 
+  stakes: {
+    listenStakes: 'استمع إلى الرهان: {nom}',
+    forWhite: 'للأبيض',
+    forBlack: 'للأسود',
+    whitePlan: 'خطة الأبيض',
+    blackPlan: 'خطة الأسود',
+    structure: 'البنية',
+    trap: 'الفخ',
+    guidedLesson: 'الدرس الموجَّه',
+    seeOnBoard: 'شاهد على الرقعة',
+  },
+
   errors: {
     somethingWrong: 'حدث خطأ ما',
     somethingWrongHint:
@@ -1822,12 +1862,16 @@ export const ar: Traduction = {
     none: 'لا ساحات',
     noneSignedIn: 'أنشئ واحدة: تبدأ بعد خمس دقائق، وقت كافٍ لوصول الآخرين.',
     noneSignedOut: 'سجّل الدخول لإنشاء ساحة.',
+    footer:
+      'لا تحلو الساحة إلا بالجمع: بثلاثة لاعبين هي غرفة انتظار متنكّرة. أخبر أصدقاءك قبل أن تفتحها.',
   },
 
   openings: {
+    englishName: 'الاسم الإنجليزي: {nom}',
     movesCount: 'النقلات: {n}',
     movesCountOne: 'النقلات: {n}',
     gamesCount: 'المباريات: {n}',
+    moveGames: '⁦{coup}⁩، المباريات: {n}',
     title: 'الافتتاحيات',
     subtitle: '3810 افتتاحيات مسجَّلة، مشروحة وقابلة للّعب.',
     explorer: 'المستكشف',
@@ -1843,14 +1887,28 @@ export const ar: Traduction = {
     bothColours: 'تلعب باللونين',
     bothColoursAfter: '— هذه رقعة دراسة، لا أحد يرد. تقدّم نقلة نقلة وانظر إلى أين يقود كل فرع.',
     stakesLink: 'ما يدور حوله لعب افتتاحيات النوادي ({n})',
+    exactlyListed: 'الوضعية مسجّلة بعينها.',
+    lastKnown: 'آخر وضعية معروفة عند النقلة {n}. خرجت من النظرية.',
+    startHint:
+      'العب نقلة أولى على الرقعة أو اختر افتتاحًا من القائمة. لكل فرع اسم ورمز: سترى الافتتاح يتضح شيئًا فشيئًا.',
     unlisted: 'هذا الوضع غير مفهرس. العب نقلة معروفة أو اختر افتتاحًا.',
     continuations: 'تكملات نظرية',
     searchOpening: 'ابحث عن افتتاح أو رمز ECO…',
+    searchAria: 'ابحث عن افتتاح',
     searchTitle: 'البحث عن افتتاح',
+    searchHint: 'اكتب اسمًا (الصقلي، الفرنسي، مناورة الوزير) أو اختر مجلّد ECO أعلاه.',
+    datasetNote: 'بيانات {source}، ملك عام (CC0).',
     bandBeginner: 'مبتدئ',
     bandClub: 'نادٍ',
     bandStrong: 'قوي',
     whatIsPlayed: 'ما يُلعب هنا',
+    coverageBefore: 'تغطي الإحصاءات أولى النقلات:',
+    coverageStrong: '{n}',
+    coverageAfter: '. بعد ذلك تصبح كل وضعية نادرة إلى حد لا تعني معه النسبة شيئًا.',
+    tooRare:
+      'أقل من أربعين مباراة في هذا المستوى من هذه الوضعية: عدد لا يكفي لقول شيء أمين. لقد ابتعدت عن الدروب المطروقة.',
+    footer:
+      'المباريات: {parties} · النقلة {coup} من {total} مغطاة · النسبة الثانية هي نتيجة صاحب الدور، والتعادل نصف نقطة.',
     masterGames: 'مباريات الأساتذة',
   },
 
@@ -1929,6 +1987,7 @@ export const ar: Traduction = {
     ratedSuffix: ' · مقيّمة',
     join: 'انضمام',
     deleteGame: 'حذف هذه المباراة',
+    expired: 'انتهت المهلة',
     expiresIn: 'تنتهي خلال {temps}',
     online: 'متصل',
     offline: 'غير متصل',
@@ -1960,6 +2019,9 @@ export const ar: Traduction = {
     title: 'الملف الشخصي',
     rating: 'التصنيف',
     eloAndPeak: 'إيلو {elo} · الأعلى {record}',
+    winsShort: '{n} ف',
+    drawsShort: '{n} ت',
+    lossesShort: '{n} خ',
     provisional: 'مؤقّت',
     gamesPlayed: 'مباراة',
     winRate: 'الانتصارات',
@@ -2199,6 +2261,7 @@ export const ar: Traduction = {
     neuralUnavailable: 'الصوت الطبيعي غير متاح: يتحدث صوت جهازك.',
     language: 'اللغة',
     languageHint: 'لغة الواجهة. تبقى الدروس والشروح بالفرنسية أو الإنجليزية.',
+    languageGroupLabel: 'لغة الواجهة',
     languageCoverage: 'الفرنسية والإنجليزية كاملتان. في اللغات الأخرى يظهر الناقص بالإنجليزية.',
     account: 'الحساب',
     reset: 'استعادة الإعدادات الافتراضية',
@@ -2280,6 +2343,7 @@ export const ar: Traduction = {
     seeTheMap: 'عرض الخريطة',
     hello: 'مرحبًا {pseudo}',
     startCareer: 'ابدأ مسيرتك',
+    reviewPath: 'استعرض الطريق المقطوع',
     start: 'ابدأ',
     analyseAGame: 'حلّل مباراة',
   },
@@ -2315,6 +2379,7 @@ export const ar: Traduction = {
     daysOne: '{n} يوم',
     alsoForYou: 'لك أيضًا',
     reviewLastGame: 'راجع مباراتك الأخيرة',
+    reviewLastGameAgainst: 'راجع مباراتك ضد {adversaire}',
   },
 
   daily: {
@@ -2522,6 +2587,11 @@ export const ar: Traduction = {
     revisionWatch: 'انظر: هذه النقلة تُلعب وحدها.',
   },
 
+  lessonNew: {
+    appendixHeading: 'ملحق',
+    appendixInline: 'ملحق',
+  },
+
   lessonExtra: {
     theMoveWas: 'كانت النقلة ⁦{coup}⁩. العبها للمتابعة.',
     showMe: 'أرِني',
@@ -2595,6 +2665,7 @@ export const ar: Traduction = {
     abandon: 'الانسحاب من هذه البطولة',
     playThisGame: 'العب هذه المباراة',
     results: 'النتائج',
+    simulatedTitle: 'نتيجة بالقرعة حسب فارق التصنيف؛ لم تُلعب المباراة.',
     simulated: 'محاكاة',
   },
 
@@ -2674,6 +2745,8 @@ export const ar: Traduction = {
     registered: 'تم التسجيل. تبدأ الساحة في الموعد.',
     takeABreak: 'خذ استراحة',
     paused: 'متوقف مؤقتًا. نقاطك محفوظة.',
+    scoring:
+      'نقطتان للفوز وواحدة للتعادل. من الفوز الثاني المتتالي تتضاعف النقاط: لذلك تبقى الساحة مفتوحة حتى النهاية.',
   },
 
   watch: {
@@ -2707,13 +2780,28 @@ export const ar: Traduction = {
     readOnly: '. للمشاهدة فقط: لا يمكنك اللعب بدلًا من غيرك.',
   },
 
+  entetes: {
+    tournois: 'ضد الحاسوب فورًا، أو في ساحة مع المتصلين الآن.',
+  },
+
   tools: {
+    clockBlurb:
+      'ساعتان وزيادة زمنية، وكل لاعب يلمس جهته بعد نقلته. ومع رقعة إلكترونية تدوّن المباراة.',
+    eloBlurb: 'تصنيفك ومعامل K ومبارياتك: ما تمنحه لك البطولة أو تكلّفك، وأداؤك. وفق صيغة FIDE.',
     drawTitle: 'القرعة',
+    drawBlurb: 'من له الأبيض، ومن يلاعب من، وبأي ترتيب. قرعة أمام الجميع.',
     arbiterTitle: 'مذكّرة التحكيم',
+    arbiterBlurb:
+      'قطعة ملموسة، نقلة غير قانونية، سقوط العلم، المطالبة بالتعادل: ما تقوله قوانين FIDE في صفحة واحدة.',
+    intro: 'ما ينفع حول الرقعة: لمرافقة مباراة بقطع حقيقية وجهًا لوجه.',
   },
 
   community: {
     title: 'المجتمع',
+    leaderboardBlurb: 'من يلعب هنا وبأي مستوى. لكل نظام وقت ترتيبه، والألغاز تُحسب وحدها.',
+    statsBlurb:
+      'ما تقوله مبارياتك عن لعبك: أضعف افتتاح لديك، ونظام الوقت الذي يناسبك، والساعة التي يسوء فيها لعبك.',
+    intro: 'اللاعبون الآخرون وما تفعله معهم: تقارن نفسك، وتلتقون، وترى ما تقوله مبارياتك عن لعبك.',
   },
 
   misc: {
@@ -2724,6 +2812,7 @@ export const ar: Traduction = {
     alsoIn: 'أيضًا في {rubrique}',
     glossaryNotOurWord: 'لا نستخدم هنا كلمة «{mot}». ما تبحث عنه اسمه {termes}.',
     glossaryNoMatch: 'لا يوجد مصطلح يطابق «{mot}».',
+    loading3d: 'جارٍ تحميل ‏3D…',
     exitFullscreen: 'الخروج من ملء الشاشة',
     fullscreen: 'ملء الشاشة',
     dailyQuest: 'مهمة يومية',
@@ -2761,16 +2850,20 @@ export const ar: Traduction = {
     whereTheyComeFrom: 'من أين جاءت',
     undetailed: 'دون تفصيل',
     footer: '‏Le Coup Parfait: برنامج حر برخصة AGPL-3.0. بلا إعلانات، بلا تتبّع، بلا بيع للبيانات.',
+    wholeSection: 'القسم كله بحجم كبير',
   },
 
   quests: {
     left: 'المهام المتبقية اليوم: {n}.',
     leftOne: 'المهام المتبقية اليوم: {n}.',
+    doneToast: 'النقاط: ⁦+{xp}⁩',
+    doneToastStreak: 'النقاط: ⁦+{xp}⁩ · السلسلة: {jours}',
     daily: 'حلّ تحدي اليوم',
     dailyAction: 'ابحث عن النقلة',
     play: 'العب مباراة',
     win: 'اربح مباراة',
     threePuzzles: 'حلّ 3 ألغاز متتالية',
+    threePuzzlesDetail: 'ثلاثة محلولة في اليوم',
     solvePuzzles: 'حلّ الألغاز',
   },
 
@@ -2780,6 +2873,7 @@ export const ar: Traduction = {
     lastMoveSecondsAgo: 'آخر نقلة قبل {n} ث',
     lastMoveMinutesAgo: 'آخر نقلة قبل {n} د',
     readMore: 'اقرأ المزيد',
+    wholeSection: 'القسم كله بحجم كبير',
     installTitle: 'تثبيت Le Coup Parfait',
     installIos:
       'المس زر المشاركة ثم «إضافة إلى الشاشة الرئيسية». هذا ما يتيح الإشعارات أيضًا على iPhone.',
@@ -2847,10 +2941,69 @@ export const ar: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'لا يمكن حذف حساب مدير من هنا.',
+    deleteAccountWrongName: 'اسم المستخدم غير مطابق.',
+    deleteAccountWrongPassword: 'كلمة المرور خاطئة.',
+    unreadable: 'طلب غير مقروء.',
+    signInRequired: 'يلزم تسجيل الدخول.',
+    notFound: 'غير موجود.',
+    unavailable: 'غير متاح.',
+    actionFailed: 'إجراء غير ممكن.',
+    saveFailed: 'تعذّر الحفظ.',
+    accountNotFound: 'الحساب غير موجود.',
     passwordTooShort: 'كلمة السر قصيرة جدًا (8 محارف على الأقل).',
+    gameNotFoundOrRated: 'المباراة غير موجودة أو محتسبة في التصنيف: المحتسبة لا تُمحى.',
+    noMoveToAnalyse: 'لا نقلات لتحليلها.',
+    gameTooLongAnalysis: 'المباراة طويلة جدًا (300 نصف نقلة كحد أقصى).',
+    tooManyRequests: 'طلبات كثيرة. أعد المحاولة بعد بضع دقائق.',
+    tooManyResends: 'إعادات إرسال كثيرة. أعد المحاولة بعد بضع دقائق.',
+    tooManyAttempts: 'محاولات كثيرة. أعد المحاولة بعد بضع دقائق.',
+    tooManyInvites: 'أُرسلت دعوات كثيرة. أعد المحاولة بعد بضع دقائق.',
+    noAddressOnFile: 'لا عنوان مسجّل.',
+    noMailYet: 'هذا الخادم لا يرسل البريد بعد.',
+    nameAndPasswordRequired: 'اسم المستخدم وكلمة المرور مطلوبان.',
+    accountsDown: 'خدمة الحسابات غير متاحة. يمكنك متابعة اللعب دون حساب.',
+    leaderboardDown: 'الترتيب غير متاح مؤقتًا.',
     gameNotFound: 'لم يُعثر على المباراة.',
+    notYourTurn: 'ليس دورك.',
     illegalMove: 'نقلة غير قانونية.',
+    gameFinished: 'انتهت هذه المباراة.',
+    gameCorrupt: 'لم تعد هذه المباراة قابلة للقراءة: نقلاتها المحفوظة تالفة.',
+    gameChanged: 'تغيّرت المباراة في هذه الأثناء. أعد تحميلها قبل اللعب.',
+    friendUnknownUser: 'لا أحد يحمل هذا الاسم هنا.',
+    friendSelf: 'من الصعب أن تصادق نفسك.',
+    friendAlready: 'أنتما على اتصال بالفعل.',
+    analysisRefused: 'رفض خادم التحليل الطلب.',
+    analysisTimeout: 'انتهى وقت التحليل.',
+    analysisUnreachable: 'تعذّر الوصول إلى خادم التحليل. سيستمر التحليل في متصفحك بعمق أقل.',
+    verifyLinkExpired: 'انتهت صلاحية الرابط. اطلب غيره من ملفك الشخصي.',
+    verifyLinkUnknown: 'لا يطابق هذا الرابط شيئًا. ربما استُخدم من قبل.',
+    providerRefused: 'رفض المزوّد الطلب.',
+    notInYourList: 'هذا الشخص ليس في دفتر عناوينك.',
+    playerNotFound: 'اللاعب غير موجود.',
+    dailyUnavailable: 'تحدّي اليوم غير متاح.',
     noPuzzle: 'ستعود الألغاز قريبًا. حاول بعد قليل.',
+    pickAName: 'اختر اسم مستخدم.',
+    inviteMatchesNobody: 'رابط الدعوة هذا لا يخصّ أحدًا.',
+    gameNotSaved: 'لم تُحفظ المباراة.',
+    challengeGoneOrExpired: 'التحدّي غير موجود أو انتهت مدته.',
+    challengeNotFound: 'التحدّي غير موجود.',
+    chapterNotFound: 'الفصل غير موجود.',
+    studyNotFound: 'الدراسة غير موجودة.',
+    requestTooLarge: 'الطلب كبير جدًا.',
+    invalidName: 'اسم غير صالح: حروف وأرقام وشرطات وشرطات سفلية فقط.',
+    directoryDown: 'الدليل غير متاح.',
+    gameServerDown: 'تعذّر الوصول إلى خادم اللعب.',
+    pushFailed: 'فشل الإرسال. تحقّق من الإشعارات في إعدادات هاتفك.',
+    notificationsUnconfigured: 'الإشعارات غير مضبوطة على هذا الخادم.',
+    deviceNotSubscribed: 'هذا الجهاز غير مشترك.',
+    gameTooLong: 'المباراة طويلة جدًا.',
+    profilesDown: 'خدمة الملفات الشخصية غير متاحة.',
+    puzzlesDown: 'خدمة الألغاز غير متاحة.',
+    statsUnavailable: 'الإحصاءات غير متاحة.',
+    tournamentNotFound: 'البطولة غير موجودة.',
+    tournamentGoneOrOver: 'البطولة غير موجودة أو انتهت.',
+    neuralVoiceUnavailable: 'الصوت العصبي غير متاح.',
   },
 
   motifs: {
@@ -2929,14 +3082,152 @@ export const ar: Traduction = {
 
   niveaux: {
     debutant: 'مبتدئ',
+    apprenti: 'متدرّب',
     club: 'نادٍ',
     confirme: 'متقدّم',
     fort: 'قوي',
+    expert: 'خبير',
+  },
+
+  rangs: {
+    poulain: 'مُهر',
+    cavale: 'جواد',
+    eclaireur: 'كشّاف',
+    francTireur: 'قنّاص',
+    stratege: 'استراتيجي',
+    maitre: 'سيّد الجواد',
+  },
+
+  axes: {
+    capture: {
+      attire: 'أخذ القطع',
+      repousse: 'تفويت الأخذ',
+    },
+    check: {
+      attire: 'إعطاء الكش',
+      repousse: 'تجنّب الكش',
+    },
+    pawnPush: {
+      attire: 'دفع البيادق',
+      repousse: 'إبقاء البيادق في مكانها',
+    },
+    development: {
+      attire: 'إخراج القطع',
+      repousse: 'إهمال التطوير',
+    },
+    sacrifice: {
+      attire: 'التضحية بالقطع',
+      repousse: 'رفض كل تضحية',
+    },
+    quiet: {
+      attire: 'لعب نقلات هادئة',
+      repousse: 'عدم الهدوء أبدًا',
+    },
   },
 
   arbitrage: {
+    title: 'دليل التحكيم',
     paceRapid: 'سريع',
     paceBlitz: 'خاطف',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'إكمال مباراة حتى نهايتها',
+    },
+    'pieces-en-prise': {
+      nom: 'الكفّ عن إهداء القطع',
+    },
+    'voir-ladversaire': {
+      nom: 'رؤية ما يحضّره الخصم',
+    },
+    'un-plan': {
+      nom: 'اللعب بخطة',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'الأعمدة المفتوحة',
+        },
+        'l-avant-poste': {
+          titre: 'المخفر الأمامي',
+        },
+      },
+    },
+    technique: {
+      nom: 'التحويل والصمود',
+    },
+    prophylaxie: {
+      nom: 'الوقاية قبل التقدّم',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'لا تترك شيئًا معلّقًا',
+      consigne: 'قبل كل نقلة، راجع قطعك: أيّها مهدَّد، وبماذا. لا تلعب حتى تجد الجواب.',
+      aRegarder: 'كلما تحدّث التعليق عن قطعة معلّقة، لك أو للخصم، فالموضوع يظهر.',
+    },
+    fourchettes: {
+      nom: 'الشوكات',
+      consigne:
+        'ابحث عن المربعات التي يصل منها حصان إلى قطعتين معًا، لك أو للخصم. الوزراء والبيادق تصنع الشوكات أيضًا.',
+      aRegarder: 'انتبه لأزواج القطع على مربعات من اللون نفسه، بينها قفزة حصان.',
+    },
+    clouages: {
+      nom: 'التثبيت والسيخ',
+      consigne: 'ضع قطعك الثقيلة على خط قطع الخصم، ولا تصفّ قطعك أمام ملكك أو وزيرك.',
+      aRegarder: 'الأقطار والأعمدة التي يقف عليها ملك الخصم ووزيره: هناك يولد التثبيت.',
+    },
+    couloir: {
+      nom: 'الصف الأخير',
+      consigne:
+        'راقب الصفين الأخيرين: صف الخصم للدخول، وصفك كي لا تُحاصَر. افتح مربع هروب للملك مبكرًا.',
+      aRegarder: 'بعد كل تبادل للقطع الثقيلة، اسأل من يسيطر على الصف الثامن.',
+    },
+    developpement: {
+      nom: 'إخراج كل القطع',
+      consigne:
+        'بيدق في الوسط، ثم قطعة جديدة في كل نقلة حتى يخرج الجميع ويأمن الملك. لا قطعة تُلعب مرتين.',
+      aRegarder:
+        'عدّ قطعك المطوَّرة عند النقلة العاشرة. ثمانٍ ممتاز؛ وأربع تعني أن هذا موضوع الجلسة القادمة أيضًا.',
+    },
+    colonnes: {
+      nom: 'الأعمدة المفتوحة',
+      consigne:
+        'جد العمود الخالي من البيادق وضع فيه رخًا. ثم الثاني خلف الأول، وادخل إلى الصف السابع.',
+      aRegarder: 'بنية البيادق: العمود المفتوح مرسوم فيها أصلًا، ولا شيء يُحسب.',
+    },
+    'avant-poste': {
+      nom: 'المخفر الأمامي',
+      consigne:
+        'ابحث عن مربع متقدم لا يستطيع أي بيدق للخصم مهاجمته، وثبّت فيه حصانًا. سيبقى حتى النهاية.',
+      aRegarder: 'المربعات أمام بيادق الخصم المتخلفة، وتلك التي تخلّت عنها بنيته نهائيًا.',
+    },
+    'roi-expose': {
+      nom: 'الهجوم على الملك',
+      consigne:
+        'قبل الهجوم، عدّ المهاجمين والمدافعين. ثلاثة ضد اثنين تكفي؛ واثنان ضد ثلاثة لا ينجحان أبدًا.',
+      aRegarder: 'ملجأ البيادق: ما إن يُفتح مربع أمام الملك حتى يحضر الموضوع.',
+    },
+    'pion-passe': {
+      nom: 'البيدق السالك',
+      consigne: 'اصنع بيدقًا سالكًا حيث لك الأغلبية، وادفعه، وضع الرخ خلفه. أوقف بيدق الخصم بحصان.',
+      aRegarder: 'ما إن يغادر الوزيران، عدّ بيادق كل جناح: الأغلبية تقول أين تلعب.',
+    },
+    'deux-faiblesses': {
+      nom: 'مبدأ نقطتي الضعف',
+      consigne:
+        'ثبّت نقطة ضعف أولى، ثم افتح جبهة ثانية في الطرف الآخر. لا يستطيع الدفاع تغطيتهما معًا.',
+      aRegarder: 'البيادق المعزولة والمزدوجة والمتخلفة لدى الطرفين: هذه نقاط الضعف التي تُثبَّت.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'بسيط ومعاصر.',
+    },
+    'pieces-rhos': {
+      note: 'ألوان مسطّحة، ملك عام.',
+    },
   },
 
   memo: {
@@ -2968,16 +3259,34 @@ export const ar: Traduction = {
         theme: 'قطعة محاصرة',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'الأعمدة المفتوحة',
+      },
+      'avant-poste': {
+        title: 'المخفر الأمامي',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'البيدق السالك',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — تعلّم الشطرنج والعبه وتقدّم فيه',
+    ogTitle: 'Le Coup Parfait — الشطرنج مشروحًا أخيرًا',
     androidApp: 'تطبيق Android',
+    privacy: 'سياسة الخصوصية',
     deleteAccount: 'حذف حسابك',
     installDesktop: 'التثبيت على الحاسوب',
     about: 'عن المشروع',
     admin: 'الإدارة',
     friends: 'الأصدقاء',
     analysis: 'حلّل مباراة',
+    sharedAnalysis: 'مباراة محلَّلة',
+    listen: 'الاستماع إلى البرنامج',
     learn: 'التعلّم',
     levelTest: 'اختبار المستوى',
     tier: 'مرحلتك',
@@ -2990,17 +3299,27 @@ export const ar: Traduction = {
     credits: 'شكر وتراخيص',
     editor: 'محرر الوضعيات',
     train: 'التدريب',
+    study: 'دراسة',
     studies: 'الدراسات',
     endgames: 'نهايات المباراة',
     glossary: 'المصطلحات',
+    opponents: 'الخصوم الاصطناعيون',
+    playFriend: 'اللعب ضد شخص',
+    playLichess: 'ضد لاعب من Lichess',
     play: 'العب',
+    local: 'على الشاشة نفسها',
     computer: 'ضد الحاسوب',
     computerDesc: 'خمسة وعشرون مستوى، من أول نقلة إلى الأستاذ الكبير.',
+    liveGame: 'مباراة مباشرة',
+    lesson: 'مباراة تعليمية',
     watch: 'شاهد مباراة',
+    watchSomeone: 'مباراة {pseudo}',
     forgotten: 'كلمة مرور منسية',
     elo: 'حاسبة إيلو',
+    arbitration: 'دليل التحكيم',
     tools: 'الأدوات',
     draw: 'القرعة',
+    stakes: 'رهانات الافتتاحيات',
     openings: 'الافتتاحيات',
     more: 'المزيد',
     settings: 'التفضيلات',
@@ -3009,8 +3328,10 @@ export const ar: Traduction = {
     duel: 'مبارزة ألغاز',
     reset: 'كلمة مرور جديدة',
     stats: 'الإحصاءات',
+    tournament: 'بطولة',
     tournaments: 'البطولات',
     computerTournament: 'بطولة ضد الحاسوب',
+    verify: 'تأكيد العنوان',
     vision: 'رؤية الرقعة',
     lessonNotFound: 'الدرس غير موجود',
   },
@@ -3024,31 +3345,48 @@ export const ar: Traduction = {
 
   bits: {
     challengeFrom: 'تحدٍّ لمباراة من {pseudo}',
+    unrecognisedFormat: 'تنسيق غير معروف',
     paste: 'لصق',
     asImage: 'صورة',
     flip: 'قلب',
     clear: 'تفريغ',
     remove: 'إزالة',
+    toMove: 'الدور',
+    beforeEachMove: 'قبل كل نقلة',
+    except: 'إلا:',
+    syllabus: 'المنهج',
     refresh: 'تحديث',
     chapter: 'فصل',
     undo: 'تراجع',
     options: 'خيارات',
     seeMyTier: 'عرض مرحلتي',
+    whichGames: 'أي المباريات تُعرض',
     watch: 'مشاهدة',
     back: 'رجوع',
     startPosition: 'الوضع الابتدائي',
+    aNameAndPassword: 'اسم مستخدم وكلمة مرور',
+    freeNoEmail: 'مجانًا ودون بريد إلزامي',
+    playArrow: 'العب ←',
     nextMove: 'النقلة التالية',
     toEnd: 'النهاية',
     capturedPieces: 'القطع المأسورة',
     send: 'إرسال',
     goDeeper: 'التعمّق',
+    service: 'الخدمة',
     load: 'تحميل',
+    mainNav: 'التنقل الرئيسي',
     sections: 'الأقسام',
     needsAccount: 'يتطلب حسابًا',
+    quickNav: 'تنقل سريع',
+    secondaryLinks: 'روابط إضافية',
+    erase: 'مسح',
     invitation: 'دعوة',
+    notification: 'إشعار',
     giveUp: 'استسلام',
     reset: 'إعادة ضبط',
     analyse: 'التحليل',
+    goPlay: 'اذهب للّعب',
+    deadLinkShort: 'رابط غير صالح',
     newRecord: 'رقم قياسي جديد!',
     show: 'إظهار',
     hide: 'إخفاء',
@@ -3061,6 +3399,12 @@ export const ar: Traduction = {
     doorComputer: 'العب ضد الحاسوب',
     createAccount: 'إنشاء حساب',
     community: 'المجتمع',
+    communityIntro:
+      'اللاعبون الآخرون وما تفعله معهم: تقارن نفسك، وتلتقون، وترى ما تقوله مبارياتك عن لعبك.',
+    leaderboardBlurb: 'من يلعب هنا وبأي مستوى. لكل نظام وقت ترتيبه، والألغاز تُحسب وحدها.',
+    friendsBlurb: 'دفتر عناوينك: من المتصل، ومن تحداك، ورابط الدعوة لمن لا حساب له بعد.',
+    statsBlurb:
+      'ما تقوله مبارياتك عن لعبك: أضعف افتتاح لديك، ونظام الوقت الذي يناسبك، والساعة التي يسوء فيها لعبك.',
     serverDown: 'تعذّر الوصول إلى الخادم.',
     changeAvatar: 'تغيير الصورة الرمزية',
     pickAvatar: 'اختر صورة رمزية',
@@ -3073,10 +3417,18 @@ export const ar: Traduction = {
     replayAnswer: 'استمع إلى الإجابة مجددًا',
     askPlaceholder: 'اطرح سؤالك…',
     askAboutPosition: 'اطرح سؤالك عن هذه الوضعية',
+    driverChessnutUsb: '‏Chessnut بالكابل',
+    driverChessnutUsbModels: '‏Air, Air+, Pro (تجريبي)',
+    driverMillenniumUsb: '‏Millennium بالكابل',
+    driverMillenniumUsbModels: '‏ChessLink عبر USB',
+    driverPegasusModels: 'كشف وجود القطع، مع مصابيح LED',
+    driverDgtModels: '‏e-Board, Smart Board, USB-C (دون مصابيح LED)',
     noBluetooth: 'هذا المتصفح لا يدعم Bluetooth.',
     noHid: 'هذا المتصفح لا يدعم WebHID.',
     noSerial: 'هذا المتصفح لا يدعم Web Serial.',
+    noStreams: 'لا يتيح المنفذ التسلسلي القراءة ولا الكتابة.',
     connectFailed: 'تعذّر الاتصال.',
+    gattFailed: 'فشل اتصال GATT.',
     noCardChosen: 'لم تُختر أي رقعة.',
     cardDisconnected: 'انقطع اتصال الرقعة.',
     cardDisconnectedWhy: 'انقطع اتصال الرقعة: {raison}',
@@ -3110,6 +3462,8 @@ export const ar: Traduction = {
     rowNext: 'عرض بقية الصف',
     maiaDown: 'تعذّر الوصول إلى Maia.',
     engineCouldntPlay: 'لم يتمكن المحرك من اللعب. حاول مجددًا أو أعد تحميل الصفحة.',
+    unreadableResponse: 'رد غير مقروء من المزوّد.',
+    noStream: 'لم يُرسل المزوّد أي تدفّق.',
     evalOverTime: 'تطور التقييم خلال المباراة',
     previousMove: 'النقلة السابقة',
     seeYouSoon: 'إلى اللقاء!',
@@ -3127,6 +3481,87 @@ export const ar: Traduction = {
     askEngineConfirm: 'هل تطلب أفضل نقلة من المحرك؟\n\nسيُبلَّغ خصمك في دردشة المباراة.',
   },
 
+  catalog: {
+    setStauntonHint: 'معيار البطولات منذ عام 1849.',
+    setMeridaHint: 'خطوط واضحة، سهلة التمييز حتى بالحجم الصغير.',
+    setAlphaHint: 'أشكال متينة بلا تفاصيل زائدة.',
+    setChessnutHint: 'بسيط ومعاصر.',
+    setFantasy: 'خيال',
+    setFantasyHint: 'أحجام منحوتة وظلال ناعمة.',
+    setCeltic: 'كلتي',
+    setCelticHint: 'تشابكات وخطوط محفورة.',
+    setSpatial: 'فضائي',
+    setSpatialHint: 'أشكال مستقبلية بمنظور.',
+    setRhosHint: 'ألوان مسطّحة، ملك عام.',
+    setPixelHint: 'تحية لرقع زمن 8 بت.',
+    setLetter: 'حروف',
+    setLetterHint: 'الأحرف الأولى فقط: أقصى وضوح.',
+    boardAurore: 'الشفق',
+    boardNoyer: 'الجوز',
+    boardMarbre: 'الرخام',
+    boardArdoise: 'الأردواز',
+    boardMousse: 'الطحلب',
+    boardPapier: 'الورق',
+    boardNeon: 'النيون',
+    boardSepia: 'السيبيا',
+    matIvory: 'العاج',
+    matMarble: 'الرخام',
+    matGlass: 'الزجاج',
+    colClassic: 'العاج والأبنوس',
+    colClassicHint: 'ألوان طقم بطولات حقيقي.',
+    colPure: 'أبيض وأسود',
+    colPureHint: 'أقصى تباين، بلا التباس.',
+    colWood: 'القيقب والجوز',
+    colWoodHint: 'خشبان دافئان.',
+    colMarble: 'الرخام',
+    colMarbleHint: 'بارد وحجري.',
+    colTheme: 'حسب السمة',
+    colThemeHint: 'تأخذ القطع ألوان الرقعة.',
+    colCustom: 'مخصّص',
+    colCustomHint: 'اختر اللونين بنفسك.',
+    careerGate: 'المسيرة تحتاج إلى حساب',
+    careerGateWhy: 'اثنا عشر فصلًا وتقدّم يُحفظ: لا معنى له إن اختفى بإغلاق النافذة.',
+    careerGain1: 'نجومك ورتبتك وإنجازاتك محفوظة',
+    careerGain2: 'المتابعة من حيث توقفت، على أي جهاز',
+    careerGain3: 'خصم يناسب مستواك الحقيقي، فصلًا بعد فصل',
+    tourneyGate: 'البطولات تحتاج إلى حساب',
+    tourneyGateWhy: 'تقرن الساحة اللاعبين على عدة جولات: عليها أن تجدك بين المباريات.',
+    tourneyGain1: 'إنشاء ساحة وتسجيل لاعبين آخرين فيها',
+    tourneyGain2: 'ترتيب يستمر من جولة إلى أخرى',
+    tourneyGain3: 'بطولات فردية ضد الحاسوب مع جدولها',
+    friendsGate: 'قائمة الأصدقاء تحتاج إلى حساب',
+    friendsGateWhy: 'يجد الأصدقاء بعضهم باسم المستخدم: لا بد من اسم.',
+    friendsGain1: 'تحدّي شخص بنقرة واحدة دون رابط',
+    friendsGain2: 'معرفة من المتصل ومن ينتظر نقلتك',
+    friendsGain3: 'رابط دعوة باسمك',
+    corrGate: 'المراسلة تحتاج إلى حساب',
+    corrGateWhy: 'مباراة تدوم أيامًا يجب أن تتعرّف عليك كلما عدت، وإلا ضاعت مع أول نافذة تُغلق.',
+    corrGain1: 'عدة مباريات جارية، على إيقاعك',
+    corrGain2: 'عدّاد يخبرك أين حان دورك',
+    corrGain3: 'لا شيء يبقى مفتوحًا بين نقلتين',
+    statsGate: 'الإحصاءات تحتاج إلى حساب',
+    statsGateWhy: 'تُحسب من مبارياتك المحفوظة: دون حساب لا مباراة تخصّ أحدًا.',
+    statsGain1: 'دقّتك وتصنيفك التقديري، مباراة بعد مباراة',
+    statsGain2: 'أكثر افتتاحاتك لعبًا ونتائجها',
+    statsGain3: 'مرحلة المباراة التي تكلّفك أكثر النقاط',
+    studiesGate: 'الدراسات تحتاج إلى حساب',
+    studiesGateWhy: 'الدراسة ملكك وتجدها في كل زيارة: يجب معرفة صاحبها.',
+    studiesGain1: 'وضعيات مشروحة، محفوظة ومستأنَفة',
+    studiesGain2: 'تفريعاتك محفوظة مع تعليقاتها',
+    dailyGate: 'تحدّي اليوم يحتاج إلى حساب',
+    dailyGateWhy: 'الوضعية نفسها للجميع مرة في اليوم: إنها سلسلة، والسلسلة تُعدّ مع الزمن.',
+    dailyGain1: 'أيامك المتتالية ورقمك القياسي',
+    dailyGain2: 'أهداف اليوم ونقاطها',
+    dailyGain3: 'تبقى الألغاز العادية حرّة وبلا حد',
+  },
+
+  announce: {
+    fromTeam: 'كلمة من الفريق',
+    forYou: 'رسالة لك',
+    signed: 'من {auteur}',
+    dismiss: 'إغلاق الرسالة',
+  },
+
   admin: {
     title: 'الإدارة',
     tabTools: 'الأدوات',
@@ -3136,6 +3571,7 @@ export const ar: Traduction = {
     tryAgain: 'أعد المحاولة بعد لحظة.',
     serverDown: 'تعذّر الوصول إلى الخادم.',
     modeComputer: 'ضد الحاسوب',
+    modeTournament: 'بطولة',
     modeCorrespondence: 'مراسلة',
     paceRapid: 'سريع',
     paceClassical: 'كلاسيكي',
@@ -3146,6 +3582,7 @@ export const ar: Traduction = {
     statusStalemate: 'خنق',
     filterAll: 'الكل',
     filterOnline: 'متصل',
+    actionImpossible: 'إجراء غير ممكن.',
     search: 'بحث',
     online: 'متصل',
     gamesCount: 'المباريات: {n}',
@@ -3159,9 +3596,47 @@ export const ar: Traduction = {
   },
 
   parts: {
+    avatarChess: 'الشطرنج',
+    avatarChessHint: 'قطع اللعبة، انسجامًا مع الموضوع.',
+    avatarAnimals: 'حيوانات',
+    avatarAnimalsHint: 'الأسهل تمييزًا بالحجم الصغير.',
+    avatarCreatures: 'مخلوقات',
+    avatarCreaturesHint: 'لمن يفضّل الخيال.',
+    avatarNature: 'طبيعة',
+    avatarNatureHint: 'بسيطة وواضحة ومتواضعة.',
+    avatarObjects: 'أشياء',
+    avatarObjectsHint: 'قليل من الشخصية دون تميمة.',
     checkmate: 'كش مات',
+    gains: 'النقاط المكتسبة: {n}',
+    gainsOne: 'النقاط المكتسبة: {n}',
+    loses: 'النقاط المفقودة: {n}',
+    losesOne: 'النقاط المفقودة: {n}',
     evenTrade: 'تبادل متكافئ',
     safeSquare: 'مربع آمن',
+    withCheck: ' · كش',
+    defaultVoice: 'الصوت الافتراضي',
+    systemDefaultVoice: 'صوت النظام الافتراضي',
+    neuralDown: 'خادم الصوت العصبي لا يستجيب.',
+    engineSlow: 'المحرّك يستغرق وقتًا طويلًا للبدء.',
+    engineStopped: 'توقف المحرّك',
+    engineNotStarted: 'لم يبدأ المحرّك',
+    analysisCancelled: 'أُلغي التحليل',
+    positionRejected: 'وضعية غير صالحة: لا يستطيع المحرّك تحليلها.',
+    iaUnreadable: 'رد غير مقروء من المزوّد.',
+    iaNoStream: 'لم يُرسل المزوّد أي تدفّق.',
+    loading3d: 'جارٍ تحميل ‏3D…',
+    iaModelUnavailable: 'هذا النموذج غير متاح لمفتاحك. اختر غيره من القائمة.',
+    iaKeyRefused: 'رُفض مفتاحك. تحقّق منه في الإعدادات.',
+    iaOutOfCredit: 'نفد رصيدك لدى هذا المزوّد.',
+    iaNoSuchModel: 'هذا النموذج غير موجود لدى هذا المزوّد. اختر غيره.',
+    iaTooMany: 'طلبات كثيرة متتالية. انتظر بضع ثوانٍ.',
+    iaUnreachable:
+      'تعذّر الوصول إلى الخدمة. إن كانت تعمل على جهازك فاسمح لها بالرد على صفحات الويب (المتغيّر OLLAMA_ORIGINS في Ollama).',
+    iaTimeout: 'تأخر المزوّد كثيرًا في الرد.',
+    iaPickModel: 'اختر نموذجًا أولًا.',
+    iaEnterKey: 'أدخل مفتاحك أولًا.',
+    iaServerError: 'يواجه المزوّد مشكلة (الخطأ {code}). أعد المحاولة بعد قليل.',
+    iaNoProvider: 'لا مزوّد مضبوط.',
   },
 
   common: {
@@ -3169,6 +3644,9 @@ export const ar: Traduction = {
     moveNumber: 'النقلة {n}',
     moveNumberLower: 'النقلة {n}',
     by: 'بواسطة {nom}',
+    assistant: 'المساعد',
+    evaluation: 'التقييم: ⁦{valeur}⁩',
+    gamesShort: '{n} م.',
     white: 'الأبيض',
     black: 'الأسود',
     bullet: 'رصاصة',

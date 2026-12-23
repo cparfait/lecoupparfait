@@ -585,15 +585,19 @@ export const id: Traduction = {
 
   myGames: {
     yourUsernameOn: 'namamu di {service}',
+    usernameOn: 'Nama pengguna {service}',
     vsComputer: 'Melawan komputer',
+    local: 'Berdua di satu layar',
     vsSomeone: 'Melawan seseorang',
     won: 'Menang',
     lost: 'Kalah',
     title: 'Partaimu',
+    hint: 'Yang kamu mainkan di sini. Satu klik memuatnya, tinggal memulai analisis.',
     collapse: 'Ciutkan daftar',
     versus: 'melawan {nom}',
     someOpponent: 'lawan tak dikenal',
     level: '· level {n}',
+    showOthers: 'Tampilkan {n} partai lain',
   },
 
   moveReport: {
@@ -696,6 +700,7 @@ export const id: Traduction = {
     firstMove: 'Langkah pertama (Home)',
     previousArrow: 'Langkah sebelumnya (panah kiri)',
     nextArrow: 'Langkah berikutnya (panah kanan)',
+    lastMove: 'Langkah terakhir (End)',
   },
 
   gate: {
@@ -768,6 +773,7 @@ export const id: Traduction = {
   },
 
   confidentialite: {
+    title: 'Kebijakan privasi',
     notificationsTitle: 'Notifikasi',
     deleteTitle: 'Hapus akunmu',
   },
@@ -835,6 +841,26 @@ export const id: Traduction = {
     accountWorks: 'Akunmu berfungsi: tinggal alamatnya yang perlu dikonfirmasi.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} pembukaan dijelaskan lewat tujuannya, bukan variasinya: gagasan, struktur bidak, rencana tiap pihak, dan jebakan sepuluh langkah pertama.',
+    afterE4: 'Setelah 1.e4',
+    afterE4Sub: 'Pusat langsung direbut, dan enam cara menjawabnya.',
+    afterD4: 'Setelah 1.d4',
+    afterD4Sub: 'Lebih lambat, lebih tertutup, dengan rencana sepanjang tiga puluh langkah.',
+    noCentrePawn: 'Tanpa bidak di pusat',
+    noCentrePawnSub: 'Inggris dan Réti: pusat dikuasai dari jauh, dengan buah catur.',
+    title: 'Apa yang dipertaruhkan dalam pembukaan',
+    intro:
+      'Tak ada variasi yang perlu dihafal. Sepuluh langkah teori tak berguna kalau pada langkah kesebelas kamu tak tahu apa yang dicari, dan lawan hampir selalu keluar dari buku pada langkah keempat. Yang tersisa adalah rencana: tiga kalimat per pembukaan, berlaku sepanjang partai.',
+    searchPlaceholder: 'Cari pembukaan, kode ECO, jebakan…',
+    searchAria: 'Cari di kartu pembukaan',
+    noMatch:
+      'Tak ada kartu yang cocok dengan “{recherche}”. Penjelajah mengenal semua 3.810 pembukaan bernama.',
+    explorerNote:
+      'Pembukaanmu tak ada di sini? Penjelajah mengenal 3.810, mengenalinya lewat transposisi, dan memberi statistik per tingkat.',
+  },
+
   game: {
     timeLeftOf: 'Sisa waktu {nom}',
     writesToYou: '{nom} mengirimimu pesan',
@@ -887,6 +913,7 @@ export const id: Traduction = {
       rewindMate: 'Kembali ke sebelum mat',
       rewindMateHint:
         'Kekalahan tetap dihitung. Mainkan ulang akhirnya untuk melihat apa yang bisa dilakukan. “Batalkan” mundur lebih jauh.',
+      pgnEvent: 'Partai Le Coup Parfait',
       seanceTheme: 'Tema sesi',
       seanceNever:
         'Temanya tidak muncul di partai ini. Itu biasa: coba sesi yang sama di partai lain.',
@@ -1275,6 +1302,7 @@ export const id: Traduction = {
     bestReturn: 'Yang paling menguntungkan sekarang',
     tierNamed: 'Tingkat',
     eloAndAbove: '{min} Elo ke atas',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} pengungkit, menurut hasilnya',
     practise: 'Praktikkan',
     practiseHint:
@@ -1289,6 +1317,7 @@ export const id: Traduction = {
     inGameSpeed: '({cadence}, partai: {parties})',
     inGameSpeedOne: '({cadence}, partai: {parties})',
     provisionalLeft: '— masih sementara: perlu setidaknya {n} partai lagi',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1787,6 +1816,18 @@ export const id: Traduction = {
     otherQuests: 'Lihat {n} misi lainnya',
   },
 
+  stakes: {
+    listenStakes: 'Dengarkan intinya: {nom}',
+    forWhite: 'untuk putih',
+    forBlack: 'untuk hitam',
+    whitePlan: 'Rencana putih',
+    blackPlan: 'Rencana hitam',
+    structure: 'Struktur',
+    trap: 'Jebakan',
+    guidedLesson: 'Pelajaran terpandu',
+    seeOnBoard: 'Lihat di papan',
+  },
+
   errors: {
     somethingWrong: 'Ada yang salah',
     somethingWrongHint:
@@ -1817,12 +1858,16 @@ export const id: Traduction = {
     none: 'Tidak ada arena',
     noneSignedIn: 'Buat satu: mulai lima menit lagi, cukup waktu untuk yang lain datang.',
     noneSignedOut: 'Masuk untuk membuat arena.',
+    footer:
+      'Arena hanya seru jika ramai: bertiga itu ruang tunggu yang menyamar. Beri tahu teman sebelum membukanya.',
   },
 
   openings: {
+    englishName: 'Nama Inggris: {nom}',
     movesCount: '{n} langkah',
     movesCountOne: '{n} langkah',
     gamesCount: '{n} partai',
+    moveGames: '{coup}: {n} partai',
     title: 'Pembukaan',
     whiteWins: 'Putih',
     blackWins: 'Hitam',
@@ -1831,14 +1876,28 @@ export const id: Traduction = {
     bothColoursAfter:
       '— ini papan belajar, tidak ada yang membalas. Maju langkah demi langkah dan lihat ke mana tiap cabang menuju.',
     stakesLink: 'Inti dari {n} pembukaan tingkat klub',
+    exactlyListed: 'Posisi tercatat persis.',
+    lastKnown: 'Posisi terakhir yang dikenal pada langkah {n}. Kamu sudah keluar dari teori.',
+    startHint:
+      'Mainkan langkah pertama di papan atau pilih pembukaan dari daftar. Setiap cabang punya nama dan kode: kamu akan melihat pembukaannya makin jelas.',
     unlisted: 'Posisi ini tidak ada di katalog. Mainkan langkah yang dikenal atau pilih pembukaan.',
     continuations: 'Lanjutan teori',
     searchOpening: 'Cari pembukaan atau kode ECO…',
+    searchAria: 'Cari pembukaan',
     searchTitle: 'Cari pembukaan',
+    searchHint: 'Ketik nama (Sisilia, Prancis, Gambit Menteri) atau pilih jilid ECO di atas.',
+    datasetNote: 'Data {source}, domain publik (CC0).',
     bandBeginner: 'Pemula',
     bandClub: 'Klub',
     bandStrong: 'Kuat',
     whatIsPlayed: 'Yang dimainkan di sini',
+    coverageBefore: 'Statistik mencakup',
+    coverageStrong: '{n} langkah pertama',
+    coverageAfter: '. Setelah itu, setiap posisi terlalu jarang untuk membuat persentase bermakna.',
+    tooRare:
+      'Kurang dari empat puluh partai di tingkat ini dari posisi ini: terlalu sedikit untuk mengatakan sesuatu yang jujur. Kamu sudah di luar jalur umum.',
+    footer:
+      '{parties} partai · langkah {coup} dari {total} yang tercakup · persentase kedua adalah skor pihak yang melangkah, remis dihitung setengah poin.',
   },
 
   career: {
@@ -1920,6 +1979,7 @@ export const id: Traduction = {
     ratedSuffix: ' · berperingkat',
     join: 'Gabung',
     deleteGame: 'Hapus partai ini',
+    expired: 'kedaluwarsa',
     expiresIn: 'berakhir dalam {temps}',
     online: 'Daring',
     offline: 'Luring',
@@ -1950,6 +2010,9 @@ export const id: Traduction = {
     unavailable: 'Profil tidak tersedia',
     addressConfirmed: 'Alamat terkonfirmasi: {adresse}',
     eloAndPeak: 'Elo {elo} · tertinggi {record}',
+    winsShort: '{n} M',
+    drawsShort: '{n} R',
+    lossesShort: '{n} K',
     statistics: 'Statistik',
     weaknesses: 'Perlu dilatih',
     memberSinceDate: 'Anggota sejak {date}',
@@ -2192,6 +2255,7 @@ export const id: Traduction = {
     language: 'Bahasa',
     languageHint:
       'Bahasa antarmuka. Pelajaran dan penjelasan tetap dalam bahasa Prancis atau Inggris.',
+    languageGroupLabel: 'Bahasa antarmuka',
     languageCoverage:
       'Bahasa Prancis dan Inggris lengkap. Di bahasa lain, yang belum ada tampil dalam bahasa Inggris.',
     account: 'Akun',
@@ -2274,6 +2338,7 @@ export const id: Traduction = {
     seeTheMap: 'Lihat peta',
     hello: 'Halo {pseudo}',
     startCareer: 'Mulai kariermu',
+    reviewPath: 'Lihat lagi perjalananmu',
     start: 'Mulai',
     analyseAGame: 'Analisis partai',
   },
@@ -2310,6 +2375,7 @@ export const id: Traduction = {
     daysOne: '{n} hari',
     alsoForYou: 'Juga untukmu',
     reviewLastGame: 'Tinjau partai terakhirmu',
+    reviewLastGameAgainst: 'Tinjau partaimu melawan {adversaire}',
   },
 
   daily: {
@@ -2523,6 +2589,11 @@ export const id: Traduction = {
     revisionWatch: 'Lihat: langkah ini jalan sendiri.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Lampiran',
+    appendixInline: 'lampiran',
+  },
+
   lessonExtra: {
     theMoveWas: 'Langkahnya {coup}. Mainkan untuk melanjutkan.',
     showMe: 'Tunjukkan',
@@ -2597,6 +2668,7 @@ export const id: Traduction = {
     abandon: 'Tinggalkan turnamen ini',
     playThisGame: 'Mainkan partai ini',
     results: 'Hasil',
+    simulatedTitle: 'Hasil diundi berdasarkan selisih rating; partainya tidak dimainkan.',
     simulated: 'simulasi',
   },
 
@@ -2678,6 +2750,8 @@ export const id: Traduction = {
     registered: 'Terdaftar. Arena mulai sesuai jadwal.',
     takeABreak: 'Istirahat dulu',
     paused: 'Dijeda. Poinmu tetap tersimpan.',
+    scoring:
+      'Dua poin untuk menang, satu untuk remis. Mulai kemenangan kedua beruntun poin digandakan: itu sebabnya arena bisa dimenangkan sampai akhir.',
   },
 
   watch: {
@@ -2715,13 +2789,33 @@ export const id: Traduction = {
     readOnly: '. Hanya lihat: kamu tidak bisa bermain menggantikannya.',
   },
 
+  entetes: {
+    tournois: 'Melawan komputer, sekarang juga, atau di arena dengan siapa pun yang daring.',
+  },
+
   tools: {
+    clockBlurb:
+      'Dua jam, satu tambahan waktu, masing-masing menyentuh sisinya setelah melangkah. Terhubung ke papan elektronik, ia mencatat partai.',
+    eloBlurb:
+      'Ratingmu, faktor K, partaimu: apa yang diberi atau diambil turnamen, dan performamu. Dengan rumus FIDE.',
     drawTitle: 'Undian',
+    drawBlurb:
+      'Siapa memegang putih, siapa melawan siapa, dengan urutan apa. Undian yang dilihat semua orang.',
     arbiterTitle: 'Panduan wasit',
+    arbiterBlurb:
+      'Buah tersentuh, langkah tidak sah, bendera, klaim remis: apa kata aturan FIDE, dalam satu halaman.',
+    intro:
+      'Yang berguna di sekitar papan: menemani partai dengan buah sungguhan, berhadapan dengan seseorang.',
   },
 
   community: {
     title: 'Komunitas',
+    leaderboardBlurb:
+      'Siapa yang bermain di sini dan di tingkat apa. Tiap kontrol waktu punya peringkat sendiri, teka-teki dihitung terpisah.',
+    statsBlurb:
+      'Apa kata partaimu tentang permainanmu: pembukaan dengan skor terendah, kontrol waktu yang cocok, jam saat kamu bermain buruk.',
+    intro:
+      'Pemain lain dan apa yang kamu lakukan bersama mereka: membandingkan diri, bertemu lagi, dan melihat apa kata partaimu tentang permainanmu.',
   },
 
   misc: {
@@ -2732,6 +2826,7 @@ export const id: Traduction = {
     alsoIn: 'Juga di {rubrique}',
     glossaryNotOurWord: 'Di sini kami tidak memakai kata “{mot}”. Yang kamu cari disebut {termes}.',
     glossaryNoMatch: 'Tidak ada istilah yang cocok dengan “{mot}”.',
+    loading3d: 'Memuat 3D…',
     exitFullscreen: 'Keluar dari layar penuh',
     fullscreen: 'Layar penuh',
     dailyQuest: 'Misi harian',
@@ -2770,16 +2865,20 @@ export const id: Traduction = {
     undetailed: 'tidak dirinci',
     footer:
       'Le Coup Parfait: perangkat lunak bebas berlisensi AGPL-3.0. Tanpa iklan, tanpa pelacak, tanpa penjualan data.',
+    wholeSection: 'seluruh bagian, ukuran besar',
   },
 
   quests: {
     left: 'Sisa {n} misi hari ini.',
     leftOne: 'Sisa {n} misi hari ini.',
+    doneToast: '+{xp} poin',
+    doneToastStreak: '+{xp} poin · rentetan: {jours}',
     daily: 'Pecahkan tantangan harian',
     dailyAction: 'Cari langkahnya',
     play: 'Main satu partai',
     win: 'Menangkan satu partai',
     threePuzzles: '3 teka-teki beruntun',
+    threePuzzlesDetail: 'tiga terpecahkan dalam sehari',
     solvePuzzles: 'Pecahkan teka-teki',
   },
 
@@ -2789,6 +2888,7 @@ export const id: Traduction = {
     lastMoveSecondsAgo: 'langkah terakhir {n} dtk lalu',
     lastMoveMinutesAgo: 'langkah terakhir {n} mnt lalu',
     readMore: 'Baca selengkapnya',
+    wholeSection: 'seluruh bagian, ukuran besar',
     installTitle: 'Pasang Le Coup Parfait',
     installIos:
       'Sentuh tombol bagikan, lalu “Tambah ke Layar Utama”. Ini juga yang membuka notifikasi di iPhone.',
@@ -2857,10 +2957,71 @@ export const id: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Akun administrator tidak bisa dihapus dari sini.',
+    deleteAccountWrongName: 'Nama pengguna tidak cocok.',
+    deleteAccountWrongPassword: 'Kata sandi salah.',
+    unreadable: 'Permintaan tidak terbaca.',
+    signInRequired: 'Perlu masuk dulu.',
+    notFound: 'Tidak ditemukan.',
+    unavailable: 'Tidak tersedia.',
+    actionFailed: 'Tindakan tidak bisa dilakukan.',
+    saveFailed: 'Tidak bisa menyimpan.',
+    accountNotFound: 'Akun tidak ditemukan.',
     passwordTooShort: 'Kata sandi terlalu pendek (minimal 8 karakter).',
+    gameNotFoundOrRated:
+      'Partai tidak ditemukan atau berperingkat: partai berperingkat tidak bisa dihapus.',
+    noMoveToAnalyse: 'Tidak ada langkah untuk dianalisis.',
+    gameTooLongAnalysis: 'Partai terlalu panjang (maksimal 300 setengah langkah).',
+    tooManyRequests: 'Terlalu banyak permintaan. Coba lagi beberapa menit lagi.',
+    tooManyResends: 'Terlalu banyak kirim ulang. Coba lagi beberapa menit lagi.',
+    tooManyAttempts: 'Terlalu banyak percobaan. Coba lagi beberapa menit lagi.',
+    tooManyInvites: 'Terlalu banyak undangan terkirim. Coba lagi beberapa menit lagi.',
+    noAddressOnFile: 'Tidak ada alamat tersimpan.',
+    noMailYet: 'Server ini belum mengirim email.',
+    nameAndPasswordRequired: 'Nama pengguna dan kata sandi wajib diisi.',
+    accountsDown: 'Layanan akun tidak tersedia. Kamu tetap bisa bermain tanpa akun.',
+    leaderboardDown: 'Papan peringkat sementara tidak tersedia.',
     gameNotFound: 'Partai tidak ditemukan.',
+    notYourTurn: 'Belum giliranmu.',
     illegalMove: 'Langkah tidak sah.',
+    gameFinished: 'Partai ini sudah selesai.',
+    gameCorrupt: 'Partai ini tidak bisa dibaca lagi: langkah yang tersimpan rusak.',
+    gameChanged: 'Partai berubah sementara itu. Muat ulang sebelum melangkah.',
+    friendUnknownUser: 'Tidak ada yang bernama ini di sini.',
+    friendSelf: 'Sulit berteman dengan diri sendiri.',
+    friendAlready: 'Kalian sudah terhubung.',
+    analysisRefused: 'Server analisis menolak permintaan.',
+    analysisTimeout: 'Analisis kehabisan waktu.',
+    analysisUnreachable:
+      'Server analisis tidak terjangkau. Analisis berlanjut di peramban, dengan kedalaman lebih rendah.',
+    verifyLinkExpired: 'Tautan sudah kedaluwarsa. Minta yang baru dari profilmu.',
+    verifyLinkUnknown: 'Tautan ini tidak cocok dengan apa pun. Mungkin sudah dipakai.',
+    providerRefused: 'Penyedia menolak permintaan.',
+    notInYourList: 'Orang ini tidak ada di buku alamatmu.',
+    playerNotFound: 'Pemain tidak ditemukan.',
+    dailyUnavailable: 'Tantangan harian tidak tersedia.',
     noPuzzle: 'Teka-teki segera kembali. Coba sebentar lagi.',
+    pickAName: 'Pilih nama pengguna.',
+    inviteMatchesNobody: 'Tautan undangan ini bukan milik siapa pun.',
+    gameNotSaved: 'Partai tidak tersimpan.',
+    challengeGoneOrExpired: 'Tantangan tidak ditemukan atau kedaluwarsa.',
+    challengeNotFound: 'Tantangan tidak ditemukan.',
+    chapterNotFound: 'Bab tidak ditemukan.',
+    studyNotFound: 'Studi tidak ditemukan.',
+    requestTooLarge: 'Permintaan terlalu besar.',
+    invalidName: 'Nama tidak valid: hanya huruf, angka, tanda hubung, dan garis bawah.',
+    directoryDown: 'Direktori tidak tersedia.',
+    gameServerDown: 'Server permainan tidak terjangkau.',
+    pushFailed: 'Pengiriman gagal. Periksa notifikasi di pengaturan ponselmu.',
+    notificationsUnconfigured: 'Notifikasi belum disiapkan di server ini.',
+    deviceNotSubscribed: 'Perangkat ini tidak berlangganan.',
+    gameTooLong: 'Partai terlalu panjang.',
+    profilesDown: 'Layanan profil tidak tersedia.',
+    puzzlesDown: 'Layanan teka-teki tidak tersedia.',
+    statsUnavailable: 'Statistik tidak tersedia.',
+    tournamentNotFound: 'Turnamen tidak ditemukan.',
+    tournamentGoneOrOver: 'Turnamen tidak ditemukan atau sudah selesai.',
+    neuralVoiceUnavailable: 'Suara neural tidak tersedia.',
   },
 
   motifs: {
@@ -2939,14 +3100,161 @@ export const id: Traduction = {
 
   niveaux: {
     debutant: 'Pemula',
+    apprenti: 'Magang',
     club: 'Klub',
     confirme: 'Mahir',
     fort: 'Kuat',
+    expert: 'Ahli',
+  },
+
+  rangs: {
+    poulain: 'Anak Kuda',
+    cavale: 'Kuda Perang',
+    eclaireur: 'Pengintai',
+    francTireur: 'Penembak Jitu',
+    stratege: 'Ahli Strategi',
+    maitre: 'Master Kuda Perang',
+  },
+
+  axes: {
+    capture: {
+      attire: 'memakan materi',
+      repousse: 'membiarkan peluang memakan lewat',
+    },
+    check: {
+      attire: 'memberi skak',
+      repousse: 'menghindari skak',
+    },
+    pawnPush: {
+      attire: 'memajukan pion',
+      repousse: 'menahan pion di tempatnya',
+    },
+    development: {
+      attire: 'mengeluarkan buah',
+      repousse: 'mengabaikan pengembangan',
+    },
+    sacrifice: {
+      attire: 'mengorbankan materi',
+      repousse: 'menolak semua pengorbanan',
+    },
+    quiet: {
+      attire: 'memainkan langkah tenang',
+      repousse: 'tidak pernah tenang',
+    },
   },
 
   arbitrage: {
+    title: 'Catatan wasit',
     paceRapid: 'Cepat',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Menyelesaikan satu partai penuh',
+    },
+    'pieces-en-prise': {
+      nom: 'Berhenti memberi buah gratis',
+    },
+    'voir-ladversaire': {
+      nom: 'Melihat apa yang disiapkan lawan',
+    },
+    'un-plan': {
+      nom: 'Bermain dengan rencana',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Lajur terbuka',
+        },
+        'l-avant-poste': {
+          titre: 'Pos terdepan',
+        },
+      },
+    },
+    technique: {
+      nom: 'Mewujudkan dan bertahan',
+    },
+    prophylaxie: {
+      nom: 'Mencegah sebelum maju',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Jangan biarkan ada yang menggantung',
+      consigne:
+        'Sebelum setiap langkah, periksa buah caturmu: mana yang diserang, dan oleh apa? Jangan melangkah sebelum ada jawabannya.',
+      aRegarder:
+        'Setiap kali komentar menyebut buah yang menggantung, milikmu atau lawan, temanya sedang muncul.',
+    },
+    fourchettes: {
+      nom: 'Garpu',
+      consigne:
+        'Cari petak tempat kuda menjangkau dua buah sekaligus, milikmu atau lawan. Menteri dan bidak juga bisa membuat garpu.',
+      aRegarder: 'Perhatikan pasangan buah di petak sewarna, berjarak satu lompatan kuda.',
+    },
+    clouages: {
+      nom: 'Pin dan tusukan',
+      consigne:
+        'Sejajarkan buah beratmu dengan buah lawan, dan jangan jajarkan buahmu di depan raja atau menterimu sendiri.',
+      aRegarder: 'Diagonal dan lajur tempat raja dan menteri lawan berdiri: di sanalah pin lahir.',
+    },
+    couloir: {
+      nom: 'Baris terakhir',
+      consigne:
+        'Awasi kedua baris terakhir: milik lawan untuk masuk, milikmu agar tidak terkurung. Beri raja petak napas sejak dini.',
+      aRegarder:
+        'Setelah setiap pertukaran buah berat, tanyakan siapa yang menguasai baris kedelapan.',
+    },
+    developpement: {
+      nom: 'Mengeluarkan semua buah',
+      consigne:
+        'Satu bidak di pusat, lalu buah baru setiap langkah sampai semuanya keluar dan raja aman. Tak ada buah yang dimainkan dua kali.',
+      aRegarder:
+        'Hitung buah yang sudah berkembang pada langkah kesepuluh. Delapan itu luar biasa; kalau empat, tema ini berlanjut lain kali.',
+    },
+    colonnes: {
+      nom: 'Lajur terbuka',
+      consigne:
+        'Temukan lajur tanpa bidak dan taruh benteng di sana. Lalu benteng kedua di belakangnya, dan masuk ke baris ketujuh.',
+      aRegarder:
+        'Struktur bidak: lajur terbuka sudah tergambar di sana, tak ada yang perlu dihitung.',
+    },
+    'avant-poste': {
+      nom: 'Pos terdepan',
+      consigne:
+        'Cari petak maju yang tak bisa diserang bidak lawan mana pun, dan tempatkan kuda di sana. Ia akan tinggal sampai akhir.',
+      aRegarder:
+        'Petak di depan bidak lawan yang tertinggal, dan petak yang sudah ditinggalkan strukturnya untuk selamanya.',
+    },
+    'roi-expose': {
+      nom: 'Menyerang raja',
+      consigne:
+        'Sebelum menyerang, hitung penyerang dan pembela. Tiga lawan dua cukup; dua lawan tiga tak pernah berhasil.',
+      aRegarder: 'Pelindung bidaknya: begitu ada petak terbuka di depan raja, temanya ada di sana.',
+    },
+    'pion-passe': {
+      nom: 'Bidak bebas',
+      consigne:
+        'Buat bidak bebas di sisi yang kamu unggul jumlah, dorong, dan taruh benteng di belakangnya. Hadang milik lawan dengan kuda.',
+      aRegarder:
+        'Begitu menteri hilang, hitung bidak di tiap sayap: mayoritas menunjukkan di sisi mana bermain.',
+    },
+    'deux-faiblesses': {
+      nom: 'Prinsip dua kelemahan',
+      consigne:
+        'Kunci kelemahan pertama, lalu buka front kedua di ujung lain. Pertahanan tak bisa menutup keduanya.',
+      aRegarder:
+        'Bidak terisolasi, bidak ganda, dan bidak tertinggal di kedua pihak: itulah kelemahan yang dikunci.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Sederhana dan modern.',
+    },
+    'pieces-rhos': {
+      note: 'Warna datar, domain publik.',
+    },
   },
 
   memo: {
@@ -2978,16 +3286,34 @@ export const id: Traduction = {
         theme: 'Bidak terjebak',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Lajur terbuka',
+      },
+      'avant-poste': {
+        title: 'Pos terdepan',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Bidak bebas',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — belajar, bermain, dan berkembang dalam catur',
+    ogTitle: 'Le Coup Parfait — catur, akhirnya dijelaskan',
     androidApp: 'Aplikasi Android',
+    privacy: 'Kebijakan privasi',
     deleteAccount: 'Hapus akunmu',
     installDesktop: 'Pasang di komputer',
     about: 'Tentang',
     admin: 'Administrasi',
     friends: 'Teman',
     analysis: 'Analisis partai',
+    sharedAnalysis: 'Partai yang dianalisis',
+    listen: 'Dengarkan programnya',
     learn: 'Belajar',
     levelTest: 'Tes level',
     tier: 'Tingkatmu',
@@ -3000,17 +3326,27 @@ export const id: Traduction = {
     credits: 'Kredit & lisensi',
     editor: 'Editor posisi',
     train: 'Latihan',
+    study: 'Studi',
     studies: 'Studi',
     endgames: 'Permainan akhir',
     glossary: 'Glosarium',
+    opponents: 'Para lawan buatan',
+    playFriend: 'Bermain melawan seseorang',
+    playLichess: 'Melawan pemain Lichess',
     play: 'Main',
+    local: 'Layar yang sama',
     computer: 'Melawan komputer',
     computerDesc: 'Lawan terkalibrasi, dari langkah pertama hingga grandmaster.',
+    liveGame: 'Partai langsung',
+    lesson: 'Partai pembelajaran',
     watch: 'Tonton partai',
+    watchSomeone: 'Partai {pseudo}',
     forgotten: 'Lupa kata sandi',
     elo: 'Kalkulator Elo',
+    arbitration: 'Catatan wasit',
     tools: 'Alat',
     draw: 'Undian',
+    stakes: 'Apa yang dipertaruhkan dalam pembukaan',
     openings: 'Pembukaan',
     more: 'Lainnya',
     settings: 'Pengaturan',
@@ -3019,8 +3355,10 @@ export const id: Traduction = {
     duel: 'Duel teka-teki',
     reset: 'Kata sandi baru',
     stats: 'Statistik',
+    tournament: 'Turnamen',
     tournaments: 'Turnamen',
     computerTournament: 'Turnamen melawan komputer',
+    verify: 'Konfirmasi alamat',
     vision: 'Visi papan',
     lessonNotFound: 'Pelajaran tidak ditemukan',
   },
@@ -3034,31 +3372,48 @@ export const id: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} menantangmu bermain',
+    unrecognisedFormat: 'Format tidak dikenali',
     paste: 'Tempel',
     asImage: 'Gambar',
     flip: 'Balik',
     clear: 'Kosongkan',
     remove: 'Hapus',
+    toMove: 'Giliran',
+    beforeEachMove: 'Sebelum setiap langkah',
+    except: 'Kecuali',
+    syllabus: 'Program',
     refresh: 'Segarkan',
     chapter: 'Bab',
     undo: 'Urungkan',
     options: 'Opsi',
     seeMyTier: 'Lihat tingkatku',
+    whichGames: 'Partai mana yang ditampilkan',
     watch: 'Tonton',
     back: 'Kembali',
     startPosition: 'Posisi awal',
+    aNameAndPassword: 'nama pengguna dan kata sandi',
+    freeNoEmail: 'gratis, tanpa wajib email',
+    playArrow: 'Main →',
     nextMove: 'Langkah berikutnya',
     toEnd: 'Akhir',
     capturedPieces: 'Buah yang ditangkap',
     send: 'Kirim',
     goDeeper: 'Dalami',
+    service: 'Layanan',
     load: 'Muat',
+    mainNav: 'Navigasi utama',
     sections: 'Bagian',
     needsAccount: 'perlu akun',
+    quickNav: 'Navigasi cepat',
+    secondaryLinks: 'Tautan lain',
+    erase: 'Hapus',
     invitation: 'Undangan',
+    notification: 'Notifikasi',
     giveUp: 'Menyerah',
     reset: 'Atur ulang',
     analyse: 'Analisis',
+    goPlay: 'Ayo main',
+    deadLinkShort: 'Tautan tidak bisa dipakai',
     newRecord: 'Rekor baru!',
     show: 'Tampilkan',
     hide: 'Sembunyikan',
@@ -3071,6 +3426,14 @@ export const id: Traduction = {
     doorComputer: 'Main melawan komputer',
     createAccount: 'Buat akun',
     community: 'Komunitas',
+    communityIntro:
+      'Pemain lain dan apa yang kamu lakukan bersama mereka: membandingkan diri, bertemu lagi, dan melihat apa kata partaimu tentang permainanmu.',
+    leaderboardBlurb:
+      'Siapa yang bermain di sini dan di tingkat apa. Tiap kontrol waktu punya peringkat sendiri, teka-teki dihitung terpisah.',
+    friendsBlurb:
+      'Buku alamatmu: siapa yang daring, siapa yang menantangmu, dan tautan undangan bagi yang belum punya akun.',
+    statsBlurb:
+      'Apa kata partaimu tentang permainanmu: pembukaan dengan skor terendah, kontrol waktu yang cocok, jam saat kamu bermain buruk.',
     serverDown: 'Server tidak bisa dihubungi.',
     changeAvatar: 'Ganti avatar',
     pickAvatar: 'Pilih avatar',
@@ -3083,10 +3446,18 @@ export const id: Traduction = {
     replayAnswer: 'Dengarkan lagi jawabannya',
     askPlaceholder: 'Ajukan pertanyaanmu…',
     askAboutPosition: 'Ajukan pertanyaan tentang posisi ini',
+    driverChessnutUsb: 'Chessnut lewat kabel',
+    driverChessnutUsbModels: 'Air, Air+, Pro (eksperimental)',
+    driverMillenniumUsb: 'Millennium lewat kabel',
+    driverMillenniumUsbModels: 'ChessLink lewat USB',
+    driverPegasusModels: 'deteksi keberadaan buah, dengan LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (tanpa LED)',
     noBluetooth: 'Browser ini tidak mendukung Bluetooth.',
     noHid: 'Browser ini tidak mendukung WebHID.',
     noSerial: 'Browser ini tidak mendukung Web Serial.',
+    noStreams: 'Port serial tidak menyediakan baca maupun tulis.',
     connectFailed: 'Tidak bisa terhubung.',
+    gattFailed: 'Koneksi GATT gagal.',
     noCardChosen: 'Belum ada papan yang dipilih.',
     cardDisconnected: 'Papan terputus.',
     cardDisconnectedWhy: 'Papan terputus: {raison}',
@@ -3120,6 +3491,8 @@ export const id: Traduction = {
     rowNext: 'Lihat sisa baris',
     maiaDown: 'Maia tidak dapat dijangkau.',
     engineCouldntPlay: 'Mesin tidak bisa melangkah. Coba lagi atau muat ulang halaman.',
+    unreadableResponse: 'Jawaban penyedia tidak terbaca.',
+    noStream: 'Penyedia tidak mengirim aliran data.',
     evalOverTime: 'Perubahan evaluasi sepanjang partai',
     previousMove: 'Langkah sebelumnya',
     seeYouSoon: 'Sampai jumpa!',
@@ -3138,6 +3511,93 @@ export const id: Traduction = {
       'Minta langkah terbaik dari mesin?\n\nLawanmu akan diberi tahu di obrolan partai.',
   },
 
+  catalog: {
+    setStauntonHint: 'Standar turnamen sejak 1849.',
+    setMeridaHint: 'Garis tegas, sangat mudah dibaca saat kecil.',
+    setAlphaHint: 'Siluet padat, tanpa detail berlebihan.',
+    setChessnutHint: 'Sederhana dan modern.',
+    setFantasy: 'Fantasi',
+    setFantasyHint: 'Bentuk terpahat, bayangan lembut.',
+    setCeltic: 'Kelt',
+    setCelticHint: 'Anyaman dan garis ukir.',
+    setSpatial: 'Antariksa',
+    setSpatialHint: 'Bentuk futuristis dengan perspektif.',
+    setRhosHint: 'Warna datar, domain publik.',
+    setPixelHint: 'Penghormatan untuk papan 8-bit.',
+    setLetter: 'Huruf',
+    setLetterHint: 'Hanya huruf awal: paling mudah dibaca.',
+    boardAurore: 'Aurora',
+    boardNoyer: 'Kenari',
+    boardMarbre: 'Marmer',
+    boardArdoise: 'Batu sabak',
+    boardMousse: 'Lumut',
+    boardPapier: 'Kertas',
+    boardNeon: 'Neon',
+    boardSepia: 'Sepia',
+    matIvory: 'Gading',
+    matMarble: 'Marmer',
+    matGlass: 'Kaca',
+    colClassic: 'Gading dan eboni',
+    colClassicHint: 'Warna set turnamen sungguhan.',
+    colPure: 'Putih dan hitam',
+    colPureHint: 'Kontras tertinggi, tanpa ragu.',
+    colWood: 'Maple dan kenari',
+    colWoodHint: 'Dua kayu yang hangat.',
+    colMarble: 'Marmer',
+    colMarbleHint: 'Dingin seperti batu.',
+    colTheme: 'Ikuti tema',
+    colThemeHint: 'Buah catur mengambil warna papan.',
+    colCustom: 'Khusus',
+    colCustomHint: 'Pilih sendiri kedua warnanya.',
+    careerGate: 'Karier memerlukan akun',
+    careerGateWhy:
+      'Dua belas bab dan kemajuan yang tersimpan: tak ada artinya kalau hilang saat tab ditutup.',
+    careerGain1: 'Bintang, pangkat, dan pencapaianmu tersimpan',
+    careerGain2: 'Lanjut dari tempat terakhir, di perangkat mana pun',
+    careerGain3: 'Lawan sesuai tingkat aslimu, bab demi bab',
+    tourneyGate: 'Turnamen memerlukan akun',
+    tourneyGateWhy:
+      'Arena memasangkan pemain selama beberapa babak: arena harus bisa menemukanmu di antara partai.',
+    tourneyGain1: 'Buat arena dan daftarkan pemain lain',
+    tourneyGain2: 'Klasemen yang berlanjut dari babak ke babak',
+    tourneyGain3: 'Turnamen tunggal melawan komputer, dengan tabelnya',
+    friendsGate: 'Daftar teman memerlukan akun',
+    friendsGateWhy: 'Teman saling menemukan lewat nama pengguna: jadi kamu perlu punya.',
+    friendsGain1: 'Tantang seseorang dengan sekali klik, tanpa tautan',
+    friendsGain2: 'Lihat siapa yang daring dan siapa yang menunggu langkahmu',
+    friendsGain3: 'Tautan undangan atas namamu',
+    corrGate: 'Korespondensi memerlukan akun',
+    corrGateWhy:
+      'Partai yang berlangsung berhari-hari harus mengenalimu setiap kali kembali, kalau tidak hilang saat tab pertama ditutup.',
+    corrGain1: 'Beberapa partai sekaligus, sesuai iramamu',
+    corrGain2: 'Penghitung yang memberi tahu di mana giliranmu',
+    corrGain3: 'Tak ada yang harus dibiarkan terbuka di antara dua langkah',
+    statsGate: 'Statistik memerlukan akun',
+    statsGateWhy:
+      'Dihitung dari partai yang tersimpan: tanpa akun, tak ada partai yang dimiliki siapa pun.',
+    statsGain1: 'Akurasi dan perkiraan Elo-mu, partai demi partai',
+    statsGain2: 'Pembukaan yang paling sering kamu mainkan dan hasilnya',
+    statsGain3: 'Fase partai yang paling banyak merugikan poinmu',
+    studiesGate: 'Studi memerlukan akun',
+    studiesGateWhy:
+      'Studi adalah milikmu dan tetap ada lain kali: harus diketahui siapa pemiliknya.',
+    studiesGain1: 'Posisi berkomentar, disimpan dan dilanjutkan',
+    studiesGain2: 'Variasimu tersimpan bersama komentarnya',
+    dailyGate: 'Tantangan harian memerlukan akun',
+    dailyGateWhy:
+      'Posisi yang sama untuk semua, sekali sehari: ini rentetan, dan rentetan dihitung dari waktu ke waktu.',
+    dailyGain1: 'Hari berturut-turut dan rekormu',
+    dailyGain2: 'Target hari itu dan poinnya',
+    dailyGain3: 'Teka-teki biasa tetap bebas dan tanpa batas',
+  },
+
+  announce: {
+    fromTeam: 'Sepatah kata dari tim',
+    forYou: 'Pesan untukmu',
+    signed: 'dari {auteur}',
+    dismiss: 'Tutup pesan ini',
+  },
+
   admin: {
     title: 'Administrasi',
     tabTools: 'Alat',
@@ -3147,6 +3607,7 @@ export const id: Traduction = {
     tryAgain: 'Coba lagi sebentar.',
     serverDown: 'Server tidak bisa dihubungi.',
     modeComputer: 'Melawan komputer',
+    modeTournament: 'Turnamen',
     modeCorrespondence: 'Korespondensi',
     paceRapid: 'Cepat',
     paceClassical: 'Klasik',
@@ -3157,6 +3618,7 @@ export const id: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Semua',
     filterOnline: 'Daring',
+    actionImpossible: 'Tindakan tidak bisa dilakukan.',
     search: 'Cari',
     online: 'daring',
     gamesCount: '{n} partai',
@@ -3170,9 +3632,47 @@ export const id: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Catur',
+    avatarChessHint: 'Buah caturnya sendiri, agar tetap sesuai tema.',
+    avatarAnimals: 'Hewan',
+    avatarAnimalsHint: 'Paling mudah dikenali dalam ukuran kecil.',
+    avatarCreatures: 'Makhluk',
+    avatarCreaturesHint: 'Bagi yang menyukai khayalan.',
+    avatarNature: 'Alam',
+    avatarNatureHint: 'Sederhana, jelas, tanpa pamer.',
+    avatarObjects: 'Benda',
+    avatarObjectsHint: 'Sedikit karakter, tanpa maskot.',
     checkmate: 'Skakmat',
+    gains: 'Untung {n} poin',
+    gainsOne: 'Untung {n} poin',
+    loses: 'Rugi {n} poin',
+    losesOne: 'Rugi {n} poin',
     evenTrade: 'Tukar seimbang',
     safeSquare: 'Petak aman',
+    withCheck: ' · skak',
+    defaultVoice: 'suara bawaan',
+    systemDefaultVoice: 'suara bawaan sistem',
+    neuralDown: 'Server suara neural tidak menjawab.',
+    engineSlow: 'Mesin terlalu lama untuk mulai.',
+    engineStopped: 'Mesin berhenti',
+    engineNotStarted: 'Mesin belum berjalan',
+    analysisCancelled: 'Analisis dibatalkan',
+    positionRejected: 'Posisi tidak sah: mesin tidak bisa menganalisisnya.',
+    iaUnreadable: 'Jawaban penyedia tidak terbaca.',
+    iaNoStream: 'Penyedia tidak mengirim aliran data.',
+    loading3d: 'Memuat 3D…',
+    iaModelUnavailable: 'Model ini tidak tersedia untuk kuncimu. Pilih yang lain dari daftar.',
+    iaKeyRefused: 'Kuncimu ditolak. Periksa di pengaturan.',
+    iaOutOfCredit: 'Kreditmu di penyedia ini habis.',
+    iaNoSuchModel: 'Model ini tidak ada di penyedia tersebut. Pilih yang lain.',
+    iaTooMany: 'Terlalu banyak permintaan berturut-turut. Tunggu beberapa detik.',
+    iaUnreachable:
+      'Layanan tidak terjangkau. Jika berjalan di komputermu, izinkan ia menjawab halaman web (variabel OLLAMA_ORIGINS untuk Ollama).',
+    iaTimeout: 'Penyedia terlalu lama menjawab.',
+    iaPickModel: 'Pilih model dulu.',
+    iaEnterKey: 'Masukkan kuncimu dulu.',
+    iaServerError: 'Penyedia sedang bermasalah (galat {code}). Coba lagi sebentar lagi.',
+    iaNoProvider: 'Belum ada penyedia yang diatur.',
   },
 
   common: {
@@ -3180,6 +3680,9 @@ export const id: Traduction = {
     moveNumber: 'Langkah {n}',
     moveNumberLower: 'langkah {n}',
     by: 'oleh {nom}',
+    assistant: 'Asisten',
+    evaluation: 'Evaluasi: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Putih',
     black: 'Hitam',
     bullet: 'Bullet',

@@ -570,15 +570,19 @@ export const sk: Traduction = {
 
   myGames: {
     yourUsernameOn: 'tvoje meno na {service}',
+    usernameOn: 'Meno na {service}',
     vsComputer: 'Proti počítaču',
+    local: 'Dvaja pri jednej obrazovke',
     vsSomeone: 'Proti niekomu',
     won: 'Výhra',
     lost: 'Prehra',
     title: 'Tvoje partie',
+    hint: 'Partie odohrané tu. Jedno kliknutie ju načíta, ostáva spustiť rozbor.',
     collapse: 'Zbaliť zoznam',
     versus: 'súper: {nom}',
     someOpponent: 'neznámy',
     level: '· úroveň {n}',
+    showOthers: 'Zobraziť ostatné partie: {n}',
   },
 
   moveReport: {
@@ -680,6 +684,7 @@ export const sk: Traduction = {
     firstMove: 'Prvý ťah (Home)',
     previousArrow: 'Predchádzajúci ťah (šípka vľavo)',
     nextArrow: 'Ďalší ťah (šípka vpravo)',
+    lastMove: 'Posledný ťah (End)',
   },
 
   gate: {
@@ -752,6 +757,7 @@ export const sk: Traduction = {
   },
 
   confidentialite: {
+    title: 'Zásady ochrany súkromia',
     notificationsTitle: 'Upozornenia',
     deleteTitle: 'Odstrániť účet',
   },
@@ -817,6 +823,26 @@ export const sk: Traduction = {
     accountWorks: 'Tvoj účet funguje: zostáva len potvrdiť adresu.',
   },
 
+  stakesList: {
+    pageIntro:
+      'Otvorenia ({n}) vysvetlené tým, o čo im ide, nie variantmi: myšlienka, pešiaková štruktúra, plán oboch strán a pasca v prvých desiatich ťahoch.',
+    afterE4: 'Po 1.e4',
+    afterE4Sub: 'Centrum obsadené hneď a šesť spôsobov odpovede.',
+    afterD4: 'Po 1.d4',
+    afterD4Sub: 'Pomalšie, zatvorenejšie, s plánmi na tridsať ťahov.',
+    noCentrePawn: 'Bez pešiaka v centre',
+    noCentrePawnSub: 'Anglická a Rétiho hra: centrum sa kontroluje zdiaľky, figúrami.',
+    title: 'O čo ide v otvoreniach',
+    intro:
+      'Žiadny variant naspamäť. Desať ťahov teórie nepomôže, ak v jedenástom nevieš, čo chceš, a súper takmer vždy opustí knihu vo štvrtom. Ostáva plán: tri vety na otvorenie a platí celú partiu.',
+    searchPlaceholder: 'Hľadať otvorenie, kód ECO, pascu…',
+    searchAria: 'Hľadať v kartách otvorení',
+    noMatch:
+      'Výrazu „{recherche}“ nezodpovedá žiadna karta. Prieskumník pozná všetkých 3810 pomenovaných otvorení.',
+    explorerNote:
+      'Tvoje otvorenie tu nie je? Prieskumník ich pozná 3810, spozná ich aj pri prehodení ťahov a ukáže štatistiky podľa úrovne.',
+  },
+
   game: {
     timeLeftOf: 'Zostávajúci čas: {nom}',
     writesToYou: '{nom} ti píše',
@@ -867,6 +893,7 @@ export const sk: Traduction = {
       rewindMate: 'Späť pred mat',
       rewindMateHint:
         'Prehra sa stále ráta. Zahraj koniec inak a uvidíš, čo sa dalo robiť. „Späť“ vracia ešte ďalej.',
+      pgnEvent: 'Partia Le Coup Parfait',
       seanceTheme: 'Téma tréningu',
       seanceNever: 'Téma sa v tejto partii neobjavila. Stáva sa: skús ten istý tréning v inej.',
       seanceFor: 'pre teba',
@@ -1245,6 +1272,7 @@ export const sk: Traduction = {
     bestReturn: 'Čo sa teraz najviac oplatí',
     tierNamed: 'Stupeň',
     eloAndAbove: 'od {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: 'Páky: {n}, podľa prínosu',
     practise: 'Vyskúšať v praxi',
     practiseHint:
@@ -1259,6 +1287,7 @@ export const sk: Traduction = {
     inGameSpeed: '({cadence}, partie: {parties})',
     inGameSpeedOne: '({cadence}, partie: {parties})',
     provisionalLeft: '— zatiaľ predbežne: na ustálenie chýba partií aspoň {n}',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1749,6 +1778,18 @@ export const sk: Traduction = {
     otherQuests: 'Zobraziť ďalšie úlohy: {n}',
   },
 
+  stakes: {
+    listenStakes: 'Vypočuť, o čo ide: {nom}',
+    forWhite: 'za bieleho',
+    forBlack: 'za čierneho',
+    whitePlan: 'Plán bieleho',
+    blackPlan: 'Plán čierneho',
+    structure: 'Štruktúra',
+    trap: 'Pasca',
+    guidedLesson: 'Lekcia so sprievodcom',
+    seeOnBoard: 'Pozrieť na šachovnici',
+  },
+
   errors: {
     somethingWrong: 'Niečo sa pokazilo',
     somethingWrongHint:
@@ -1778,12 +1819,16 @@ export const sk: Traduction = {
     none: 'Žiadna aréna',
     noneSignedIn: 'Vytvor ju: začne sa o päť minút, ostatní stihnú prísť.',
     noneSignedOut: 'Na vytvorenie sa prihlás.',
+    footer:
+      'Aréna má zmysel len s davom: v trojici je to čakáreň v prestrojení. Daj vedieť priateľom, skôr než ju otvoríš.',
   },
 
   openings: {
+    englishName: 'Anglický názov: {nom}',
     movesCount: 'ťahov: {n}',
     movesCountOne: 'ťahov: {n}',
     gamesCount: 'Partie: {n}',
+    moveGames: '{coup}, partie: {n}',
     title: 'Otvorenia',
     whiteWins: 'Biely',
     blackWins: 'Čierny',
@@ -1792,14 +1837,28 @@ export const sk: Traduction = {
     bothColoursAfter:
       '— je to študijná šachovnica, nikto neodpovedá. Choď ťah po ťahu a sleduj, kam vedie každá vetva.',
     stakesLink: 'O čo ide v klubových otvoreniach ({n})',
+    exactlyListed: 'Pozícia je presne v databáze.',
+    lastKnown: 'Posledná známa pozícia: {n}. ťah. Ďalej je to už mimo teórie.',
+    startHint:
+      'Zahraj prvý ťah na šachovnici alebo vyber otvorenie zo zoznamu. Každá vetva má názov a kód: uvidíš, ako sa otvorenie spresňuje.',
     unlisted: 'Táto pozícia nie je v katalógu. Zahraj známy ťah alebo vyber otvorenie.',
     continuations: 'Teoretické pokračovania',
     searchOpening: 'Hľadať otvorenie alebo kód ECO…',
+    searchAria: 'Hľadať otvorenie',
     searchTitle: 'Hľadať otvorenie',
+    searchHint: 'Napíš názov (sicílska, francúzska, dámsky gambit) alebo hore vyber zväzok ECO.',
+    datasetNote: 'Dáta {source}, voľné dielo (CC0).',
     bandBeginner: 'Začiatočník',
     bandClub: 'Klub',
     bandStrong: 'Silní',
     whatIsPlayed: 'Čo sa tu hrá',
+    coverageBefore: 'Štatistiky pokrývajú prvé ťahy:',
+    coverageStrong: '{n}',
+    coverageAfter: '. Ďalej je každá pozícia príliš vzácna, aby percento niečo znamenalo.',
+    tooRare:
+      'Menej ako štyridsať partií na tejto úrovni z tejto pozície: primálo na poctivý záver. Tu sú už neprešliapané cesty.',
+    footer:
+      'Partie: {parties} · ťah {coup} z {total} pokrytých · druhé percento je výsledok strany na ťahu, remíza sa počíta za pol bodu.',
   },
 
   career: {
@@ -1878,6 +1937,7 @@ export const sk: Traduction = {
     ratedSuffix: ' · hodnotená',
     join: 'Pripojiť sa',
     deleteGame: 'Zmazať túto partiu',
+    expired: 'vypršalo',
     expiresIn: 'vyprší o {temps}',
     online: 'Online',
     offline: 'Offline',
@@ -1908,6 +1968,9 @@ export const sk: Traduction = {
     unavailable: 'Profil nie je dostupný',
     addressConfirmed: 'Adresa potvrdená: {adresse}',
     eloAndPeak: 'Elo {elo} · maximum {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} R',
+    lossesShort: '{n} P',
     statistics: 'Štatistiky',
     weaknesses: 'Na precvičenie',
     memberSinceDate: 'Členom od {date}',
@@ -2146,6 +2209,7 @@ export const sk: Traduction = {
     neuralUnavailable: 'Prirodzený hlas nie je dostupný: hovorí tvoje zariadenie.',
     language: 'Jazyk',
     languageHint: 'Jazyk rozhrania. Lekcie a vysvetlenia ostávajú po francúzsky alebo anglicky.',
+    languageGroupLabel: 'Jazyk rozhrania',
     languageCoverage:
       'Francúzština a angličtina sú úplné. V ostatných jazykoch sa chýbajúce texty zobrazia po anglicky.',
     account: 'Účet',
@@ -2228,6 +2292,7 @@ export const sk: Traduction = {
     seeTheMap: 'Zobraziť mapu',
     hello: 'Ahoj, {pseudo}',
     startCareer: 'Začať kariéru',
+    reviewPath: 'Znova si pozrieť prejdenú cestu',
     start: 'Začať',
     analyseAGame: 'Analyzovať partiu',
   },
@@ -2263,6 +2328,7 @@ export const sk: Traduction = {
     daysOne: '{n} deň',
     alsoForYou: 'Aj pre teba',
     reviewLastGame: 'Prejsť si poslednú partiu',
+    reviewLastGameAgainst: 'Prejsť partiu proti: {adversaire}',
   },
 
   daily: {
@@ -2469,6 +2535,11 @@ export const sk: Traduction = {
     revisionWatch: 'Sleduj: tento ťah sa zahrá sám.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Príloha',
+    appendixInline: 'príloha',
+  },
+
   lessonExtra: {
     theMoveWas: 'Správny ťah bol {coup}. Zahraj ho a pokračuj.',
     showMe: 'Ukáž mi',
@@ -2542,6 +2613,7 @@ export const sk: Traduction = {
     abandon: 'Opustiť tento turnaj',
     playThisGame: 'Hrať túto partiu',
     results: 'Výsledky',
+    simulatedTitle: 'Výsledok vyžrebovaný podľa rozdielu Elo; partia sa nehrala.',
     simulated: 'simulované',
   },
 
@@ -2622,6 +2694,8 @@ export const sk: Traduction = {
     registered: 'Prihláška prijatá. Aréna sa začne v určenom čase.',
     takeABreak: 'Dať si pauzu',
     paused: 'Pauza. Body ti ostávajú.',
+    scoring:
+      'Dva body za výhru, jeden za remízu. Od druhej výhry v rade sa body zdvojnásobujú: vďaka tomu možno arénu vyhrať až do konca.',
   },
 
   watch: {
@@ -2656,13 +2730,31 @@ export const sk: Traduction = {
     readOnly: '. Len na čítanie: nemôžeš hrať za niekoho iného.',
   },
 
+  entetes: {
+    tournois: 'Proti počítaču, hneď teraz, alebo v aréne s tými, čo sú online.',
+  },
+
   tools: {
+    clockBlurb:
+      'Dvoje hodín, prídavok, každý ťukne na svoju stranu po ťahu. S elektronickou šachovnicou partiu samy zapisujú.',
+    eloBlurb:
+      'Tvoje Elo, koeficient K, partie: čo ti turnaj dá alebo vezme, a tvoja performance. Podľa vzorca FIDE.',
     drawTitle: 'Žrebovanie',
+    drawBlurb: 'Kto má biele, kto hrá s kým, v akom poradí. Žreb pred očami všetkých.',
     arbiterTitle: 'Ťahák rozhodcu',
+    arbiterBlurb:
+      'Dotknutá figúra, nemožný ťah, zástavka, reklamovaná remíza: čo hovoria pravidlá FIDE, na jednej strane.',
+    intro: 'Čo sa hodí okolo šachovnice: k partii so skutočnými figúrami, zoči-voči.',
   },
 
   community: {
     title: 'Komunita',
+    leaderboardBlurb:
+      'Kto tu hrá a na akej úrovni. Každé tempo má svoj rebríček, úlohy sa počítajú osobitne.',
+    statsBlurb:
+      'Čo partie hovoria o tvojej hre: otvorenie s najslabším výsledkom, tempo, ktoré ti sadne, hodina, keď sa nedarí.',
+    intro:
+      'Ostatní hráči a čo s nimi robíš: porovnať sa, nájsť sa a pozrieť sa, čo partie hovoria o tvojej hre.',
   },
 
   misc: {
@@ -2673,6 +2765,7 @@ export const sk: Traduction = {
     alsoIn: 'Aj v sekcii {rubrique}',
     glossaryNotOurWord: 'Slovo „{mot}“ tu nepoužívame. To, čo hľadáš, sa volá {termes}.',
     glossaryNoMatch: 'Žiadny pojem nezodpovedá „{mot}“.',
+    loading3d: 'Načítava sa 3D…',
     exitFullscreen: 'Ukončiť celú obrazovku',
     fullscreen: 'Celá obrazovka',
     dailyQuest: 'Úloha dňa',
@@ -2711,16 +2804,20 @@ export const sk: Traduction = {
     undetailed: 'bez podrobností',
     footer:
       'Le Coup Parfait – slobodný softvér s licenciou AGPL-3.0. Žiadne reklamy, žiadne sledovanie, žiadny predaj dát.',
+    wholeSection: 'celá sekcia, vo veľkom',
   },
 
   quests: {
     left: 'Dnes ti zostáva úloh: {n}.',
     leftOne: 'Dnes ti zostáva {n} úloha.',
+    doneToast: 'Body: +{xp}',
+    doneToastStreak: 'Body: +{xp} · séria: {jours}',
     daily: 'Vyriešiť dennú výzvu',
     dailyAction: 'Nájsť ťah',
     play: 'Zahrať partiu',
     win: 'Vyhrať partiu',
     threePuzzles: 'Vyriešiť 3 úlohy za sebou',
+    threePuzzlesDetail: 'tri vyriešené za deň',
     solvePuzzles: 'Riešiť úlohy',
   },
 
@@ -2730,6 +2827,7 @@ export const sk: Traduction = {
     lastMoveSecondsAgo: 'posledný ťah pred {n} s',
     lastMoveMinutesAgo: 'posledný ťah pred {n} min',
     readMore: 'Čítať ďalej',
+    wholeSection: 'celá sekcia, vo veľkom',
     installTitle: 'Nainštalovať Le Coup Parfait',
     installIos:
       'Ťukni na tlačidlo zdieľania a potom na „Pridať na plochu“. Tým sa na iPhone odomknú aj upozornenia.',
@@ -2797,10 +2895,70 @@ export const sk: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Účet správcu tu nemožno zmazať.',
+    deleteAccountWrongName: 'Používateľské meno nesedí.',
+    deleteAccountWrongPassword: 'Nesprávne heslo.',
+    unreadable: 'Nečitateľná požiadavka.',
+    signInRequired: 'Treba sa prihlásiť.',
+    notFound: 'Nenájdené.',
+    unavailable: 'Nedostupné.',
+    actionFailed: 'Akciu nemožno vykonať.',
+    saveFailed: 'Nemožno uložiť.',
+    accountNotFound: 'Účet sa nenašiel.',
     passwordTooShort: 'Heslo je príliš krátke (aspoň 8 znakov).',
+    gameNotFoundOrRated: 'Partia sa nenašla alebo je hodnotená: hodnotenú nemožno zmazať.',
+    noMoveToAnalyse: 'Žiadny ťah na rozbor.',
+    gameTooLongAnalysis: 'Partia je príliš dlhá (najviac 300 polťahov).',
+    tooManyRequests: 'Priveľa požiadaviek. Skús to o pár minút.',
+    tooManyResends: 'Priveľa opakovaných odoslaní. Skús to o pár minút.',
+    tooManyAttempts: 'Priveľa pokusov. Skús to o pár minút.',
+    tooManyInvites: 'Priveľa pozvánok. Skús to o pár minút.',
+    noAddressOnFile: 'Nie je uložená žiadna adresa.',
+    noMailYet: 'Tento server zatiaľ neposiela e-maily.',
+    nameAndPasswordRequired: 'Treba meno aj heslo.',
+    accountsDown: 'Služba účtov nie je dostupná. Môžeš hrať ďalej bez účtu.',
+    leaderboardDown: 'Rebríček je dočasne nedostupný.',
     gameNotFound: 'Partia sa nenašla.',
+    notYourTurn: 'Nie si na ťahu.',
     illegalMove: 'Neplatný ťah.',
+    gameFinished: 'Táto partia sa skončila.',
+    gameCorrupt: 'Túto partiu už nemožno prečítať: uložené ťahy sú nečitateľné.',
+    gameChanged: 'Partia sa medzitým zmenila. Načítaj ju znova, skôr než potiahneš.',
+    friendUnknownUser: 'Nikto sa tu tak nevolá.',
+    friendSelf: 'Priateliť sa so sebou je ťažké.',
+    friendAlready: 'Už ste prepojení.',
+    analysisRefused: 'Server rozboru požiadavku odmietol.',
+    analysisTimeout: 'Rozboru došiel čas.',
+    analysisUnreachable:
+      'Server rozboru je nedostupný. Rozbor bude bežať v prehliadači, s menšou hĺbkou.',
+    verifyLinkExpired: 'Odkaz vypršal. Požiadaj v profile o nový.',
+    verifyLinkUnknown: 'Odkaz ničomu nezodpovedá. Možno už bol použitý.',
+    providerRefused: 'Poskytovateľ požiadavku odmietol.',
+    notInYourList: 'Táto osoba nie je v tvojom adresári.',
+    playerNotFound: 'Hráč sa nenašiel.',
+    dailyUnavailable: 'Výzva dňa nie je dostupná.',
     noPuzzle: 'Úlohy sa čoskoro vrátia. Skús to o chvíľu.',
+    pickAName: 'Zvoľ si používateľské meno.',
+    inviteMatchesNobody: 'Tento odkaz s pozvánkou nikomu nepatrí.',
+    gameNotSaved: 'Partia nie je uložená.',
+    challengeGoneOrExpired: 'Výzva sa nenašla alebo vypršala.',
+    challengeNotFound: 'Výzva sa nenašla.',
+    chapterNotFound: 'Kapitola sa nenašla.',
+    studyNotFound: 'Štúdia sa nenašla.',
+    requestTooLarge: 'Príliš veľká požiadavka.',
+    invalidName: 'Neplatné meno: len písmená, číslice, spojovníky a podčiarkovníky.',
+    directoryDown: 'Adresár nedostupný.',
+    gameServerDown: 'Herný server je nedostupný.',
+    pushFailed: 'Odoslanie zlyhalo. Skontroluj oznámenia v nastaveniach telefónu.',
+    notificationsUnconfigured: 'Oznámenia nie sú na tomto serveri nastavené.',
+    deviceNotSubscribed: 'Toto zariadenie nie je prihlásené na odber.',
+    gameTooLong: 'Príliš dlhá partia.',
+    profilesDown: 'Služba profilov nie je dostupná.',
+    puzzlesDown: 'Služba úloh nie je dostupná.',
+    statsUnavailable: 'Štatistiky nedostupné.',
+    tournamentNotFound: 'Turnaj sa nenašiel.',
+    tournamentGoneOrOver: 'Turnaj sa nenašiel alebo sa skončil.',
+    neuralVoiceUnavailable: 'Neurónový hlas nedostupný.',
   },
 
   motifs: {
@@ -2879,14 +3037,159 @@ export const sk: Traduction = {
 
   niveaux: {
     debutant: 'Začiatočník',
+    apprenti: 'Učeň',
     club: 'Klub',
     confirme: 'Pokročilý',
     fort: 'Silní',
+    expert: 'Expert',
+  },
+
+  rangs: {
+    poulain: 'Žriebä',
+    cavale: 'Tátoš',
+    eclaireur: 'Zvedač',
+    francTireur: 'Ostreľovač',
+    stratege: 'Stratég',
+    maitre: 'Majster Tátoša',
+  },
+
+  axes: {
+    capture: {
+      attire: 'brať materiál',
+      repousse: 'nechať branie tak',
+    },
+    check: {
+      attire: 'dávať šach',
+      repousse: 'vyhýbať sa šachom',
+    },
+    pawnPush: {
+      attire: 'postupovať pešiakmi',
+      repousse: 'nechať pešiakov na mieste',
+    },
+    development: {
+      attire: 'vyvíjať figúry',
+      repousse: 'zanedbávať vývin',
+    },
+    sacrifice: {
+      attire: 'obetovať materiál',
+      repousse: 'odmietať každú obeť',
+    },
+    quiet: {
+      attire: 'hrať tiché ťahy',
+      repousse: 'nikdy nehrať pokojne',
+    },
   },
 
   arbitrage: {
+    title: 'Pomôcka pre rozhodcov',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Dohrať celú partiu',
+    },
+    'pieces-en-prise': {
+      nom: 'Už nedarovať figúry',
+    },
+    'voir-ladversaire': {
+      nom: 'Vidieť, čo súper chystá',
+    },
+    'un-plan': {
+      nom: 'Hrať s plánom',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Otvorené stĺpce',
+        },
+        'l-avant-poste': {
+          titre: 'Predsunutá pozícia',
+        },
+      },
+    },
+    technique: {
+      nom: 'Premeniť a udržať',
+    },
+    prophylaxie: {
+      nom: 'Najprv predchádzať, potom postupovať',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Nič nenechať visieť',
+      consigne:
+        'Pred každým ťahom prejdi svoje figúry: ktoré sú napadnuté a čím. Neťahaj, kým nemáš odpoveď.',
+      aRegarder:
+        'Vždy, keď komentár hovorí o visiacej figúre, tvojej alebo súperovej, ukazuje sa téma.',
+    },
+    fourchettes: {
+      nom: 'Vidličky',
+      consigne:
+        'Hľadaj polia, z ktorých jazdec dosiahne na dve figúry naraz, tvoje aj súperove. Vidličky dávajú aj dámy a pešiaci.',
+      aRegarder: 'Všímaj si dvojice figúr na poliach rovnakej farby, na skok jazdcom od seba.',
+    },
+    clouages: {
+      nom: 'Väzby a röntgeny',
+      consigne:
+        'Stavaj ťažké figúry do línie so súperovými a nestavaj svoje pred vlastného kráľa alebo dámu.',
+      aRegarder: 'Diagonály a stĺpce, kde stojí súperov kráľ a dáma: tam vznikajú väzby.',
+    },
+    couloir: {
+      nom: 'Posledný rad',
+      consigne:
+        'Stráž oba posledné rady: súperov na prienik, svoj, aby ťa tam nezavrel. Kráľovi včas sprav okienko.',
+      aRegarder: 'Po každej výmene ťažkých figúr sa spýtaj, kto ovláda ôsmy rad.',
+    },
+    developpement: {
+      nom: 'Vyvinúť všetky figúry',
+      consigne:
+        'Pešiak do centra, potom každým ťahom nová figúra, kým nie je všetko vonku a kráľ v bezpečí. Žiadna figúra dvakrát.',
+      aRegarder:
+        'V desiatom ťahu spočítaj vyvinuté figúry. Osem je výborné; pri štyroch bude táto téma aj nabudúce.',
+    },
+    colonnes: {
+      nom: 'Otvorené stĺpce',
+      consigne:
+        'Nájdi stĺpec bez pešiakov a postav naň vežu. Potom druhú za prvú a prenikni na siedmy rad.',
+      aRegarder:
+        'Pešiaková štruktúra: otvorený stĺpec je v nej už nakreslený, netreba nič počítať.',
+    },
+    'avant-poste': {
+      nom: 'Predsunutá pozícia',
+      consigne:
+        'Nájdi predsunuté pole, ktoré nenapadne žiadny súperov pešiak, a postav tam jazdca. Ostane tam do konca.',
+      aRegarder:
+        'Polia pred zaostalými pešiakmi súpera a tie, ktoré jeho štruktúra navždy opustila.',
+    },
+    'roi-expose': {
+      nom: 'Útok na kráľa',
+      consigne:
+        'Pred útokom spočítaj útočníkov a obrancov. Traja proti dvom stačia; dvaja proti trom nikdy.',
+      aRegarder: 'Pešiakový kryt: len čo sa pred kráľom otvorí pole, téma je tu.',
+    },
+    'pion-passe': {
+      nom: 'Voľný pešiak',
+      consigne:
+        'Vytvor voľného pešiaka tam, kde máš väčšinu, postupuj s ním a vežu daj zaň. Súperovho zablokuj jazdcom.',
+      aRegarder: 'Len čo zmiznú dámy, spočítaj pešiakov na krídlach: väčšina povie, kde hrať.',
+    },
+    'deux-faiblesses': {
+      nom: 'Princíp dvoch slabín',
+      consigne:
+        'Zafixuj prvú slabinu a potom otvor druhý front na opačnom konci. Obrana nepokryje obe.',
+      aRegarder:
+        'Izolovaní, zdvojení a zaostalí pešiaci oboch strán: to sú slabiny, ktoré sa fixujú.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Striedme a súčasné.',
+    },
+    'pieces-rhos': {
+      note: 'Ploché farby, voľné dielo.',
+    },
   },
 
   memo: {
@@ -2918,16 +3221,34 @@ export const sk: Traduction = {
         theme: 'Chytená figúra',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Otvorené stĺpce',
+      },
+      'avant-poste': {
+        title: 'Predsunutá pozícia',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Voľný pešiak',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — uč sa, hraj a zlepšuj sa v šachu',
+    ogTitle: 'Le Coup Parfait — šach konečne vysvetlený',
     androidApp: 'Aplikácia pre Android',
+    privacy: 'Zásady ochrany súkromia',
     deleteAccount: 'Odstrániť účet',
     installDesktop: 'Nainštalovať do počítača',
     about: 'O aplikácii',
     admin: 'Správa',
     friends: 'Priatelia',
     analysis: 'Analyzovať partiu',
+    sharedAnalysis: 'Rozobraná partia',
+    listen: 'Počúvať kurz',
     learn: 'Učiť sa',
     levelTest: 'Test úrovne',
     tier: 'Tvoj stupeň',
@@ -2940,17 +3261,27 @@ export const sk: Traduction = {
     credits: 'Poďakovanie a licencie',
     editor: 'Editor pozícií',
     train: 'Tréning',
+    study: 'Štúdia',
     studies: 'Štúdie',
     endgames: 'Koncovky',
     glossary: 'Slovník',
+    opponents: 'Umelí súperi',
+    playFriend: 'Hrať proti niekomu',
+    playLichess: 'Proti niekomu z Lichess',
     play: 'Hrať',
+    local: 'Jedna obrazovka',
     computer: 'Proti počítaču',
     computerDesc: 'Odstupňovaní súperi, od úplne prvého ťahu po veľmajstra.',
+    liveGame: 'Partia naživo',
+    lesson: 'Výuková partia',
     watch: 'Sledovať partiu',
+    watchSomeone: 'Partia: {pseudo}',
     forgotten: 'Zabudnuté heslo',
     elo: 'Kalkulačka Elo',
+    arbitration: 'Pomôcka pre rozhodcov',
     tools: 'Nástroje',
     draw: 'Žrebovanie',
+    stakes: 'O čo ide v otvoreniach',
     openings: 'Otvorenia',
     more: 'Viac',
     settings: 'Nastavenia',
@@ -2959,8 +3290,10 @@ export const sk: Traduction = {
     duel: 'Súboj v úlohách',
     reset: 'Nové heslo',
     stats: 'Štatistiky',
+    tournament: 'Turnaj',
     tournaments: 'Turnaje',
     computerTournament: 'Turnaj proti počítaču',
+    verify: 'Potvrdenie adresy',
     vision: 'Videnie šachovnice',
     lessonNotFound: 'Lekcia sa nenašla',
   },
@@ -2974,31 +3307,48 @@ export const sk: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} ťa vyzýva na partiu',
+    unrecognisedFormat: 'Formát nerozpoznaný',
     paste: 'Vložiť',
     asImage: 'Obrázok',
     flip: 'Otočiť',
     clear: 'Vyprázdniť',
     remove: 'Odstrániť',
+    toMove: 'Na ťahu',
+    beforeEachMove: 'Pred každým ťahom',
+    except: 'Okrem',
+    syllabus: 'Osnova',
     refresh: 'Obnoviť',
     chapter: 'Kapitola',
     undo: 'Späť',
     options: 'Možnosti',
     seeMyTier: 'Zobraziť môj stupeň',
+    whichGames: 'Ktoré partie zobraziť',
     watch: 'Sledovať',
     back: 'Späť',
     startPosition: 'Základné postavenie',
+    aNameAndPassword: 'používateľské meno a heslo',
+    freeNoEmail: 'zadarmo a bez povinného e-mailu',
+    playArrow: 'Hrať →',
     nextMove: 'Ďalší ťah',
     toEnd: 'Koniec',
     capturedPieces: 'Zobraté figúry',
     send: 'Odoslať',
     goDeeper: 'Ísť do hĺbky',
+    service: 'Služba',
     load: 'Načítať',
+    mainNav: 'Hlavná navigácia',
     sections: 'Oddiely',
     needsAccount: 'vyžaduje účet',
+    quickNav: 'Rýchla navigácia',
+    secondaryLinks: 'Ďalšie odkazy',
+    erase: 'Vymazať',
     invitation: 'Pozvánka',
+    notification: 'Oznámenie',
     giveUp: 'Vzdať sa',
     reset: 'Resetovať',
     analyse: 'Analyzovať',
+    goPlay: 'Ísť hrať',
+    deadLinkShort: 'Odkaz sa nedá použiť',
     newRecord: 'Nový rekord!',
     show: 'Zobraziť',
     hide: 'Skryť',
@@ -3011,6 +3361,14 @@ export const sk: Traduction = {
     doorComputer: 'Hrať proti počítaču',
     createAccount: 'Vytvoriť účet',
     community: 'Komunita',
+    communityIntro:
+      'Ostatní hráči a čo s nimi robíš: porovnať sa, nájsť sa a pozrieť sa, čo partie hovoria o tvojej hre.',
+    leaderboardBlurb:
+      'Kto tu hrá a na akej úrovni. Každé tempo má svoj rebríček, úlohy sa počítajú osobitne.',
+    friendsBlurb:
+      'Tvoj adresár: kto je online, kto ťa vyzval, a odkaz s pozvánkou pre tých, čo ešte nemajú účet.',
+    statsBlurb:
+      'Čo partie hovoria o tvojej hre: otvorenie s najslabším výsledkom, tempo, ktoré ti sadne, hodina, keď sa nedarí.',
     serverDown: 'Server je nedostupný.',
     changeAvatar: 'Zmeniť avatar',
     pickAvatar: 'Vybrať avatar',
@@ -3023,10 +3381,18 @@ export const sk: Traduction = {
     replayAnswer: 'Vypočuť odpoveď znova',
     askPlaceholder: 'Polož otázku…',
     askAboutPosition: 'Opýtaj sa na túto pozíciu',
+    driverChessnutUsb: 'Chessnut káblom',
+    driverChessnutUsbModels: 'Air, Air+, Pro (experimentálne)',
+    driverMillenniumUsb: 'Millennium káblom',
+    driverMillenniumUsbModels: 'ChessLink cez USB',
+    driverPegasusModels: 'zisťovanie prítomnosti, s LED',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (bez LED)',
     noBluetooth: 'Tento prehliadač nepodporuje Bluetooth.',
     noHid: 'Tento prehliadač nepodporuje WebHID.',
     noSerial: 'Tento prehliadač nepodporuje Web Serial.',
+    noStreams: 'Sériový port neumožňuje čítanie ani zápis.',
     connectFailed: 'Nedá sa pripojiť.',
+    gattFailed: 'Pripojenie GATT zlyhalo.',
     noCardChosen: 'Nebola vybraná žiadna šachovnica.',
     cardDisconnected: 'Šachovnica odpojená.',
     cardDisconnectedWhy: 'Šachovnica odpojená: {raison}',
@@ -3060,6 +3426,8 @@ export const sk: Traduction = {
     rowNext: 'Zobraziť zvyšok radu',
     maiaDown: 'Maia nie je dostupná.',
     engineCouldntPlay: 'Engine nemohol ťahať. Skús to znova alebo načítaj stránku.',
+    unreadableResponse: 'Nečitateľná odpoveď poskytovateľa.',
+    noStream: 'Poskytovateľ neposlal žiadny dátový prúd.',
     evalOverTime: 'Vývoj hodnotenia počas partie',
     previousMove: 'Predchádzajúci ťah',
     seeYouSoon: 'Dovidenia!',
@@ -3077,6 +3445,89 @@ export const sk: Traduction = {
     askEngineConfirm: 'Opýtať sa enginu na najlepší ťah?\n\nSúper dostane správu v chate partie.',
   },
 
+  catalog: {
+    setStauntonHint: 'Turnajový štandard od roku 1849.',
+    setMeridaHint: 'Ostré obrysy, veľmi čitateľné aj v malom.',
+    setAlphaHint: 'Plné siluety bez zbytočných detailov.',
+    setChessnutHint: 'Striedme a súčasné.',
+    setFantasy: 'Fantázia',
+    setFantasyHint: 'Plastické tvary, mäkké tiene.',
+    setCeltic: 'Keltské',
+    setCelticHint: 'Prepletence a ryté línie.',
+    setSpatial: 'Vesmír',
+    setSpatialHint: 'Futuristické tvary v perspektíve.',
+    setRhosHint: 'Ploché farby, voľné dielo.',
+    setPixelHint: 'Pocta 8-bitovým šachovniciam.',
+    setLetter: 'Písmená',
+    setLetterHint: 'Len začiatočné písmená: najväčšia čitateľnosť.',
+    boardAurore: 'Polárna žiara',
+    boardNoyer: 'Orech',
+    boardMarbre: 'Mramor',
+    boardArdoise: 'Bridlica',
+    boardMousse: 'Mach',
+    boardPapier: 'Papier',
+    boardNeon: 'Neón',
+    boardSepia: 'Sépia',
+    matIvory: 'Slonovina',
+    matMarble: 'Mramor',
+    matGlass: 'Sklo',
+    colClassic: 'Slonovina a eben',
+    colClassicHint: 'Farby pravej turnajovej súpravy.',
+    colPure: 'Biela a čierna',
+    colPureHint: 'Najväčší kontrast, žiadne pochybnosti.',
+    colWood: 'Javor a orech',
+    colWoodHint: 'Dve dreva, hrejivé.',
+    colMarble: 'Mramor',
+    colMarbleHint: 'Chladné a kamenné.',
+    colTheme: 'Podľa témy',
+    colThemeHint: 'Figúry preberú farby šachovnice.',
+    colCustom: 'Vlastné',
+    colCustomHint: 'Vyber si obe farby.',
+    careerGate: 'Kariéra vyžaduje účet',
+    careerGateWhy:
+      'Dvanásť kapitol a postup, ktorý ostane: nemalo by zmysel, keby zmizol so zatvorenou kartou.',
+    careerGain1: 'Hviezdy, hodnosť a úspechy ostanú uložené',
+    careerGain2: 'Pokračovanie z rovnakého miesta na každom zariadení',
+    careerGain3: 'Súper podľa tvojej skutočnej úrovne, kapitola za kapitolou',
+    tourneyGate: 'Turnaje vyžadujú účet',
+    tourneyGateWhy: 'Aréna páruje hráčov vo viacerých kolách: musí ťa medzi partiami nájsť.',
+    tourneyGain1: 'Vytvoriť arénu a zapísať ďalších hráčov',
+    tourneyGain2: 'Tabuľka, ktorá pokračuje z kola na kolo',
+    tourneyGain3: 'Sólové turnaje proti počítaču, s tabuľkou',
+    friendsGate: 'Zoznam priateľov vyžaduje účet',
+    friendsGateWhy: 'Priatelia sa hľadajú podľa mena: treba nejaké mať.',
+    friendsGain1: 'Vyzvať niekoho jedným kliknutím, bez odkazu',
+    friendsGain2: 'Vidieť, kto je online a kto čaká na tvoj ťah',
+    friendsGain3: 'Odkaz s pozvánkou na tvoje meno',
+    corrGate: 'Korešpondenčná hra vyžaduje účet',
+    corrGateWhy:
+      'Partia na niekoľko dní ťa musí pri každom návrate spoznať, inak zmizne s prvou zatvorenou kartou.',
+    corrGain1: 'Viac partií naraz, vlastným tempom',
+    corrGain2: 'Počítadlo, ktoré povie, kde si na ťahu',
+    corrGain3: 'Medzi ťahmi netreba nechávať nič otvorené',
+    statsGate: 'Štatistiky vyžadujú účet',
+    statsGateWhy: 'Počítajú sa z uložených partií: bez účtu partie nikomu nepatria.',
+    statsGain1: 'Presnosť a odhad Elo, partia za partiou',
+    statsGain2: 'Najčastejšie otvorenia a ich výsledky',
+    statsGain3: 'Fáza partie, ktorá ťa stojí najviac bodov',
+    studiesGate: 'Štúdie vyžadujú účet',
+    studiesGateWhy: 'Štúdia je tvoja a nájdeš ju aj nabudúce: musí byť jasné, čia je.',
+    studiesGain1: 'Pozície s poznámkami, uložené a znova otvorené',
+    studiesGain2: 'Varianty uložené aj s komentármi',
+    dailyGate: 'Výzva dňa vyžaduje účet',
+    dailyGateWhy: 'Rovnaká pozícia pre všetkých, raz denne: je to séria a séria sa počíta v čase.',
+    dailyGain1: 'Dni v rade a rekord',
+    dailyGain2: 'Ciele dňa a body za ne',
+    dailyGain3: 'Bežné úlohy ostávajú voľné a bez obmedzení',
+  },
+
+  announce: {
+    fromTeam: 'Slovo od tímu',
+    forYou: 'Správa pre teba',
+    signed: 'od {auteur}',
+    dismiss: 'Zavrieť správu',
+  },
+
   admin: {
     title: 'Správa',
     tabTools: 'Nástroje',
@@ -3086,6 +3537,7 @@ export const sk: Traduction = {
     tryAgain: 'Skús to o chvíľu.',
     serverDown: 'Server je nedostupný.',
     modeComputer: 'Proti počítaču',
+    modeTournament: 'Turnaj',
     modeCorrespondence: 'Korešpondenčne',
     paceRapid: 'Rapid',
     paceClassical: 'Klasický šach',
@@ -3096,6 +3548,7 @@ export const sk: Traduction = {
     statusStalemate: 'Pat',
     filterAll: 'Všetko',
     filterOnline: 'Online',
+    actionImpossible: 'Akciu nemožno vykonať.',
     search: 'Hľadať',
     online: 'online',
     gamesCount: 'Partie: {n}',
@@ -3109,9 +3562,47 @@ export const sk: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Šach',
+    avatarChessHint: 'Figúry z hry, nech ostaneme pri téme.',
+    avatarAnimals: 'Zvieratá',
+    avatarAnimalsHint: 'V malom sa dajú najlepšie rozoznať.',
+    avatarCreatures: 'Bytosti',
+    avatarCreaturesHint: 'Pre tých, čo majú radšej fantáziu.',
+    avatarNature: 'Príroda',
+    avatarNatureHint: 'Jednoduché, čitateľné, nenáročné.',
+    avatarObjects: 'Predmety',
+    avatarObjectsHint: 'Trochu charakteru, bez maskota.',
     checkmate: 'Mat',
+    gains: 'Získava body: {n}',
+    gainsOne: 'Získava {n} bod',
+    loses: 'Stráca body: {n}',
+    losesOne: 'Stráca {n} bod',
     evenTrade: 'Rovná výmena',
     safeSquare: 'Bezpečné pole',
+    withCheck: ' · šach',
+    defaultVoice: 'predvolený hlas',
+    systemDefaultVoice: 'predvolený hlas systému',
+    neuralDown: 'Server neurónového hlasu neodpovedá.',
+    engineSlow: 'Engine sa spúšťa príliš dlho.',
+    engineStopped: 'Engine zastavený',
+    engineNotStarted: 'Engine nespustený',
+    analysisCancelled: 'Rozbor zrušený',
+    positionRejected: 'Neplatná pozícia: engine ju nevie rozobrať.',
+    iaUnreadable: 'Nečitateľná odpoveď poskytovateľa.',
+    iaNoStream: 'Poskytovateľ neposlal žiadny dátový prúd.',
+    loading3d: 'Načítava sa 3D…',
+    iaModelUnavailable: 'Tento model nie je pre tvoj kľúč dostupný. Vyber iný zo zoznamu.',
+    iaKeyRefused: 'Kľúč bol odmietnutý. Skontroluj ho v nastaveniach.',
+    iaOutOfCredit: 'Kredit u tohto poskytovateľa je vyčerpaný.',
+    iaNoSuchModel: 'Tento model u poskytovateľa neexistuje. Vyber iný.',
+    iaTooMany: 'Priveľa požiadaviek za sebou. Počkaj pár sekúnd.',
+    iaUnreachable:
+      'Služba nedostupná. Ak beží na tvojom počítači, povoľ jej odpovedať webovým stránkam (premenná OLLAMA_ORIGINS pre Ollama).',
+    iaTimeout: 'Poskytovateľ odpovedal príliš dlho.',
+    iaPickModel: 'Najprv vyber model.',
+    iaEnterKey: 'Najprv zadaj kľúč.',
+    iaServerError: 'Poskytovateľ má ťažkosti (chyba {code}). Skús to o chvíľu.',
+    iaNoProvider: 'Nie je nastavený žiadny poskytovateľ.',
   },
 
   common: {
@@ -3119,6 +3610,9 @@ export const sk: Traduction = {
     moveNumber: 'Ťah {n}',
     moveNumberLower: 'ťah {n}',
     by: 'autor: {nom}',
+    assistant: 'Asistent',
+    evaluation: 'Hodnotenie: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Biely',
     black: 'Čierny',
     bullet: 'Bullet',

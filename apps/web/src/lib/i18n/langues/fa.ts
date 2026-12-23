@@ -571,15 +571,19 @@ export const fa: Traduction = {
 
   myGames: {
     yourUsernameOn: 'نام تو در {service}',
+    usernameOn: 'نام کاربری {service}',
     vsComputer: 'در برابر رایانه',
+    local: 'دو نفر روی یک صفحه‌نمایش',
     vsSomeone: 'در برابر دیگری',
     won: 'برد',
     lost: 'باخت',
     title: 'بازی‌های تو',
+    hint: 'آن‌هایی که اینجا بازی کرده‌ای. یک کلیک بارگذاری‌اش می‌کند، فقط شروع تحلیل می‌ماند.',
     collapse: 'جمع کردن فهرست',
     versus: 'حریف: {nom}',
     someOpponent: 'ناشناس',
     level: '· سطح {n}',
+    showOthers: 'نمایش {n} بازی دیگر',
   },
 
   moveReport: {
@@ -681,6 +685,7 @@ export const fa: Traduction = {
     firstMove: 'نخستین حرکت (Home)',
     previousArrow: 'حرکت پیشین (پیکان چپ)',
     nextArrow: 'حرکت بعد (پیکان راست)',
+    lastMove: 'آخرین حرکت (End)',
   },
 
   gate: {
@@ -753,6 +758,7 @@ export const fa: Traduction = {
   },
 
   confidentialite: {
+    title: 'سیاست حریم خصوصی',
     notificationsTitle: 'اعلان‌ها',
     deleteTitle: 'حذف حساب تو',
   },
@@ -818,6 +824,25 @@ export const fa: Traduction = {
     accountWorks: 'حسابت کار می‌کند: فقط تأیید نشانی مانده است.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} گشایش که با هدفشان توضیح داده شده‌اند نه با واریانت‌ها: ایده، ساختار پیاده‌ها، نقشهٔ هر طرف و تلهٔ ده حرکت اول.',
+    afterE4: 'بعد از ⁦1.e4⁩',
+    afterE4Sub: 'مرکز فوراً گرفته می‌شود، و شش راه پاسخ.',
+    afterD4: 'بعد از ⁦1.d4⁩',
+    afterD4Sub: 'کندتر، بسته‌تر، با نقشه‌هایی برای سی حرکت.',
+    noCentrePawn: 'بدون پیاده در مرکز',
+    noCentrePawnSub: 'انگلیسی و رتی: مرکز از دور و با سوارها کنترل می‌شود.',
+    title: 'در گشایش‌ها چه چیزی مهم است',
+    intro:
+      'هیچ واریانتی برای حفظ کردن نیست. ده حرکت تئوری به کار نمی‌آید اگر در یازدهمی ندانی چه می‌خواهی، و حریف تقریباً همیشه در چهارمی از کتاب بیرون می‌رود. آنچه می‌ماند نقشه است: برای هر گشایش سه جمله، و تا آخر بازی به کار می‌آید.',
+    searchPlaceholder: 'جست‌وجوی گشایش، کد ECO، تله…',
+    searchAria: 'جست‌وجو در برگه‌های گشایش',
+    noMatch: 'هیچ برگه‌ای با «{recherche}» جور نیست. کاوشگر هر ۳۸۱۰ گشایش نام‌دار را می‌شناسد.',
+    explorerNote:
+      'گشایش تو این‌جا نیست؟ کاوشگر ۳۸۱۰ گشایش می‌شناسد، با ترتیب دیگر حرکت‌ها هم تشخیص می‌دهد و آمار هر سطح را نشان می‌دهد.',
+  },
+
   game: {
     timeLeftOf: 'زمان باقی‌ماندهٔ {nom}',
     writesToYou: 'پیام از {nom}',
@@ -868,6 +893,7 @@ export const fa: Traduction = {
       rewindMate: 'بازگشت به پیش از مات',
       rewindMateHint:
         'باخت همچنان حساب می‌شود. پایان را جور دیگری بازی کن و ببین چه می‌شد کرد. «واگرد» عقب‌تر می‌رود.',
+      pgnEvent: 'بازی Le Coup Parfait',
       seanceTheme: 'موضوع تمرین',
       seanceNever: 'موضوع در این بازی پیش نیامد. پیش می‌آید: همین تمرین را در بازی دیگری بیازما.',
       seanceFor: 'به سود تو',
@@ -1246,6 +1272,7 @@ export const fa: Traduction = {
     bestReturn: 'پرسودترین کار همین حالا',
     tierNamed: 'پلهٔ',
     eloAndAbove: '{min} Elo و بالاتر',
+    eloRange: '⁦{min} – {max}⁩ Elo',
     leversCount: '{n} اهرم به ترتیب سود',
     practise: 'در عمل',
     practiseHint:
@@ -1260,6 +1287,7 @@ export const fa: Traduction = {
     inGameSpeed: '({cadence}، بازی‌ها: {parties})',
     inGameSpeedOne: '({cadence}، بازی‌ها: {parties})',
     provisionalLeft: '— هنوز موقت: دست‌کم {n} بازی تا پایدار شود',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1750,6 +1778,18 @@ export const fa: Traduction = {
     otherQuests: 'دیدن {n} مأموریت دیگر',
   },
 
+  stakes: {
+    listenStakes: 'بشنو ماجرا چیست: {nom}',
+    forWhite: 'برای سفید',
+    forBlack: 'برای سیاه',
+    whitePlan: 'نقشهٔ سفید',
+    blackPlan: 'نقشهٔ سیاه',
+    structure: 'ساختار',
+    trap: 'تله',
+    guidedLesson: 'درس گام‌به‌گام',
+    seeOnBoard: 'دیدن روی صفحه',
+  },
+
   errors: {
     somethingWrong: 'مشکلی پیش آمد',
     somethingWrongHint:
@@ -1778,12 +1818,16 @@ export const fa: Traduction = {
     none: 'میدانی نیست',
     noneSignedIn: 'یکی بساز: پنج دقیقهٔ دیگر آغاز می‌شود و دیگران هم می‌رسند.',
     noneSignedOut: 'برای ساختن میدان وارد شو.',
+    footer:
+      'آرنا با جمعیت می‌ارزد: با سه نفر اتاق انتظاری با لباس مبدل است. پیش از باز کردنش به دوستانت خبر بده.',
   },
 
   openings: {
+    englishName: 'نام انگلیسی: {nom}',
     movesCount: '{n} حرکت',
     movesCountOne: '{n} حرکت',
     gamesCount: '{n} بازی',
+    moveGames: '⁦{coup}⁩: {n} بازی',
     title: 'شروع بازی‌ها',
     whiteWins: 'سفید',
     blackWins: 'سیاه',
@@ -1792,14 +1836,28 @@ export const fa: Traduction = {
     bothColoursAfter:
       '— این صفحهٔ مطالعه است و کسی پاسخ نمی‌دهد. حرکت به حرکت برو و ببین هر شاخه به کجا می‌رسد.',
     stakesLink: 'موضوع {n} گشایش سطح باشگاه',
+    exactlyListed: 'وضعیت دقیقاً ثبت شده است.',
+    lastKnown: 'آخرین وضعیت شناخته‌شده در حرکت {n}. از تئوری بیرون آمده‌ای.',
+    startHint:
+      'حرکت اول را روی صفحه انجام بده یا شروع بازی‌ای از فهرست انتخاب کن. هر شاخه نام و کد دارد: می‌بینی که شروع بازی کم‌کم روشن می‌شود.',
     unlisted: 'این وضعیت در فهرست نیست. حرکتی شناخته‌شده انجام بده یا گشایشی انتخاب کن.',
     continuations: 'ادامه‌های نظری',
     searchOpening: 'جست‌وجوی گشایش یا کد ECO…',
+    searchAria: 'جست‌وجوی شروع بازی',
     searchTitle: 'جست‌وجوی گشایش',
+    searchHint: 'نامی بنویس (سیسیلی، فرانسوی، گامبی وزیر) یا بالا یک جلد ECO انتخاب کن.',
+    datasetNote: 'داده‌های {source}، مالکیت عمومی (CC0).',
     bandBeginner: 'مبتدی',
     bandClub: 'باشگاه',
     bandStrong: 'قوی',
     whatIsPlayed: 'آنچه اینجا بازی می‌شود',
+    coverageBefore: 'آمار این تعداد حرکت نخست را در بر می‌گیرد:',
+    coverageStrong: '{n}',
+    coverageAfter: '. پس از آن هر وضعیت کمیاب‌تر از آن است که درصد معنایی داشته باشد.',
+    tooRare:
+      'کمتر از چهل بازی در این سطح از این وضعیت: برای حرفی صادقانه کم است. دیگر از راه‌های کوبیده بیرون آمده‌ای.',
+    footer:
+      '{parties} بازی · حرکت {coup} از {total} حرکت پوشش‌داده‌شده · درصد دوم امتیاز طرف صاحب نوبت است و تساوی نیم امتیاز حساب می‌شود.',
   },
 
   career: {
@@ -1879,6 +1937,7 @@ export const fa: Traduction = {
     ratedSuffix: ' · رتبه‌ای',
     join: 'پیوستن',
     deleteGame: 'حذف این بازی',
+    expired: 'منقضی',
     expiresIn: 'تا {temps} دیگر منقضی می‌شود',
     online: 'آنلاین',
     offline: 'آفلاین',
@@ -1909,6 +1968,9 @@ export const fa: Traduction = {
     unavailable: 'نمایه در دسترس نیست',
     addressConfirmed: 'نشانی تأییدشده: {adresse}',
     eloAndPeak: 'الو {elo} · بیشترین {record}',
+    winsShort: '{n} ب',
+    drawsShort: '{n} م',
+    lossesShort: '{n} خ',
     statistics: 'آمار',
     weaknesses: 'برای تمرین',
     memberSinceDate: 'عضو از {date}',
@@ -2146,6 +2208,7 @@ export const fa: Traduction = {
     neuralUnavailable: 'صدای طبیعی در دسترس نیست: صدای دستگاه تو حرف می‌زند.',
     language: 'زبان',
     languageHint: 'زبان برنامه. درس‌ها و توضیح‌ها به فرانسوی یا انگلیسی می‌مانند.',
+    languageGroupLabel: 'زبان رابط',
     languageCoverage:
       'فرانسوی و انگلیسی کامل‌اند. در زبان‌های دیگر، آنچه کم است به انگلیسی دیده می‌شود.',
     account: 'حساب',
@@ -2229,6 +2292,7 @@ export const fa: Traduction = {
     seeTheMap: 'دیدن نقشه',
     hello: 'سلام {pseudo}',
     startCareer: 'مسیرت را آغاز کن',
+    reviewPath: 'مرور راه طی‌شده',
     start: 'شروع',
     analyseAGame: 'تحلیل یک بازی',
   },
@@ -2264,6 +2328,7 @@ export const fa: Traduction = {
     daysOne: '{n} روز',
     alsoForYou: 'برای تو هم',
     reviewLastGame: 'مرور آخرین بازی',
+    reviewLastGameAgainst: 'مرور بازی‌ات با {adversaire}',
   },
 
   daily: {
@@ -2472,6 +2537,11 @@ export const fa: Traduction = {
     revisionWatch: 'ببین: این حرکت خودش انجام می‌شود.',
   },
 
+  lessonNew: {
+    appendixHeading: 'پیوست',
+    appendixInline: 'پیوست',
+  },
+
   lessonExtra: {
     theMoveWas: 'حرکت ⁦{coup}⁩ بود. برای ادامه بازی‌اش کن.',
     showMe: 'نشانم بده',
@@ -2546,6 +2616,7 @@ export const fa: Traduction = {
     abandon: 'ترک این مسابقات',
     playThisGame: 'این بازی را انجام بده',
     results: 'نتایج',
+    simulatedTitle: 'نتیجه با قرعه بر پایهٔ اختلاف ریتینگ؛ بازی انجام نشد.',
     simulated: 'شبیه‌سازی‌شده',
   },
 
@@ -2625,6 +2696,8 @@ export const fa: Traduction = {
     registered: 'نام‌نویسی شد. میدان سر ساعت آغاز می‌شود.',
     takeABreak: 'استراحت',
     paused: 'در مکث. امتیازهایت می‌ماند.',
+    scoring:
+      'برد دو امتیاز، تساوی یک امتیاز. از دومین برد پیاپی امتیازها دو برابر می‌شوند: برای همین آرنا تا آخر بردنی است.',
   },
 
   watch: {
@@ -2659,13 +2732,30 @@ export const fa: Traduction = {
     readOnly: '. فقط تماشا: نمی‌توانی به جای دیگری بازی کنی.',
   },
 
+  entetes: {
+    tournois: 'همین حالا با رایانه، یا در آرنا با هرکه آنلاین است.',
+  },
+
   tools: {
+    clockBlurb:
+      'دو ساعت و یک افزوده، هرکس پس از حرکت سمت خودش را لمس می‌کند. وصل به صفحهٔ الکترونیکی، بازی را هم می‌نویسد.',
+    eloBlurb: 'ریتینگ، ضریب K و بازی‌هایت: مسابقه چه می‌دهد یا می‌گیرد، و عملکردت. با فرمول FIDE.',
     drawTitle: 'قرعه‌کشی',
+    drawBlurb: 'سفید با کیست، چه کسی با چه کسی و به چه ترتیبی. قرعه‌ای جلوی چشم همه.',
     arbiterTitle: 'راهنمای داور',
+    arbiterBlurb:
+      'مهرهٔ لمس‌شده، حرکت غیرقانونی، پرچم، درخواست تساوی: قوانین FIDE چه می‌گویند، در یک صفحه.',
+    intro: 'آنچه دور صفحه به کار می‌آید: همراه یک بازی با مهره‌های واقعی، روبه‌روی کسی.',
   },
 
   community: {
     title: 'انجمن',
+    leaderboardBlurb:
+      'چه کسی اینجا و در چه سطحی بازی می‌کند. هر زمان‌بندی جدول خودش را دارد و معماها جدا حساب می‌شوند.',
+    statsBlurb:
+      'بازی‌هایت دربارهٔ سبکت چه می‌گویند: ضعیف‌ترین شروع بازی، زمان‌بندی مناسب تو، ساعتی که بد بازی می‌کنی.',
+    intro:
+      'بازیکنان دیگر و کارهایی که با آن‌ها می‌کنی: مقایسه، دوباره دیدن هم، و اینکه بازی‌هایت دربارهٔ سبکت چه می‌گویند.',
   },
 
   misc: {
@@ -2677,6 +2767,7 @@ export const fa: Traduction = {
     glossaryNotOurWord:
       'ما اینجا از واژهٔ «{mot}» استفاده نمی‌کنیم. آنچه دنبالش هستی {termes} نام دارد.',
     glossaryNoMatch: 'هیچ واژه‌ای با «{mot}» جور نیست.',
+    loading3d: 'در حال بارگذاری 3D…',
     exitFullscreen: 'خروج از تمام‌صفحه',
     fullscreen: 'تمام‌صفحه',
     dailyQuest: 'مأموریت روز',
@@ -2715,16 +2806,20 @@ export const fa: Traduction = {
     undetailed: 'بدون جزئیات',
     footer:
       '‏Le Coup Parfait: نرم‌افزار آزاد با پروانهٔ AGPL-3.0. بدون تبلیغ، بدون ردیابی، بدون فروش داده.',
+    wholeSection: 'کل بخش، بزرگ',
   },
 
   quests: {
     left: 'امروز {n} مأموریت مانده است.',
     leftOne: 'امروز {n} مأموریت مانده است.',
+    doneToast: '⁦+{xp}⁩ امتیاز',
+    doneToastStreak: '⁦+{xp}⁩ امتیاز · زنجیره: {jours}',
     daily: 'حل چالش روز',
     dailyAction: 'حرکت را پیدا کن',
     play: 'یک بازی انجام بده',
     win: 'بردن یک بازی',
     threePuzzles: 'حل ۳ معمای پیاپی',
+    threePuzzlesDetail: 'سه تا حل‌شده در یک روز',
     solvePuzzles: 'حل معما',
   },
 
@@ -2734,6 +2829,7 @@ export const fa: Traduction = {
     lastMoveSecondsAgo: 'آخرین حرکت {n} ثانیه پیش',
     lastMoveMinutesAgo: 'آخرین حرکت {n} دقیقه پیش',
     readMore: 'بیشتر بخوان',
+    wholeSection: 'کل بخش، بزرگ',
     installTitle: 'نصب Le Coup Parfait',
     installIos:
       'دکمهٔ هم‌رسانی و سپس «افزودن به صفحهٔ اصلی» را لمس کن. همین کار اعلان‌ها را هم در iPhone فعال می‌کند.',
@@ -2802,10 +2898,69 @@ export const fa: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'حساب مدیر از این‌جا حذف نمی‌شود.',
+    deleteAccountWrongName: 'نام کاربری مطابقت ندارد.',
+    deleteAccountWrongPassword: 'گذرواژه نادرست است.',
+    unreadable: 'درخواست خوانا نیست.',
+    signInRequired: 'باید وارد شوی.',
+    notFound: 'پیدا نشد.',
+    unavailable: 'در دسترس نیست.',
+    actionFailed: 'این کار ممکن نیست.',
+    saveFailed: 'ذخیره ممکن نیست.',
+    accountNotFound: 'حساب پیدا نشد.',
     passwordTooShort: 'گذرواژه خیلی کوتاه است (دست‌کم 8 نویسه).',
+    gameNotFoundOrRated: 'بازی پیدا نشد یا ریتینگ‌دار است: بازی ریتینگ‌دار پاک نمی‌شود.',
+    noMoveToAnalyse: 'حرکتی برای تحلیل نیست.',
+    gameTooLongAnalysis: 'بازی خیلی طولانی است (حداکثر ۳۰۰ نیم‌حرکت).',
+    tooManyRequests: 'درخواست‌ها زیاد است. چند دقیقهٔ دیگر دوباره امتحان کن.',
+    tooManyResends: 'ارسال دوباره زیاد شده. چند دقیقهٔ دیگر دوباره امتحان کن.',
+    tooManyAttempts: 'تلاش‌ها زیاد است. چند دقیقهٔ دیگر دوباره امتحان کن.',
+    tooManyInvites: 'دعوت‌های زیادی فرستاده شده. چند دقیقهٔ دیگر دوباره امتحان کن.',
+    noAddressOnFile: 'نشانی‌ای ثبت نشده است.',
+    noMailYet: 'این سرور هنوز ایمیل نمی‌فرستد.',
+    nameAndPasswordRequired: 'نام کاربری و گذرواژه لازم است.',
+    accountsDown: 'سرویس حساب‌ها در دسترس نیست. می‌توانی بدون حساب بازی کنی.',
+    leaderboardDown: 'جدول رده‌بندی موقتاً در دسترس نیست.',
     gameNotFound: 'بازی پیدا نشد.',
+    notYourTurn: 'نوبت تو نیست.',
     illegalMove: 'حرکت غیرمجاز.',
+    gameFinished: 'این بازی تمام شده است.',
+    gameCorrupt: 'این بازی دیگر خوانده نمی‌شود: حرکت‌های ذخیره‌شده خراب‌اند.',
+    gameChanged: 'بازی در این فاصله تغییر کرده. پیش از حرکت دوباره بارگذاری‌اش کن.',
+    friendUnknownUser: 'کسی این‌جا این نام را ندارد.',
+    friendSelf: 'دوست شدن با خود سخت است.',
+    friendAlready: 'شما از قبل با هم در ارتباطید.',
+    analysisRefused: 'سرور تحلیل درخواست را رد کرد.',
+    analysisTimeout: 'زمان تحلیل تمام شد.',
+    analysisUnreachable: 'سرور تحلیل در دسترس نیست. تحلیل در مرورگرت با عمق کمتر ادامه می‌یابد.',
+    verifyLinkExpired: 'این پیوند منقضی شده. از نمایه‌ات یکی دیگر بخواه.',
+    verifyLinkUnknown: 'این پیوند با چیزی مطابقت ندارد. شاید قبلاً استفاده شده.',
+    providerRefused: 'ارائه‌دهنده درخواست را رد کرد.',
+    notInYourList: 'این شخص در دفترچهٔ نشانی تو نیست.',
+    playerNotFound: 'بازیکن پیدا نشد.',
+    dailyUnavailable: 'چالش روز در دسترس نیست.',
     noPuzzle: 'معماها به‌زودی برمی‌گردند. کمی بعد تلاش کن.',
+    pickAName: 'یک نام کاربری انتخاب کن.',
+    inviteMatchesNobody: 'این پیوند دعوت مال کسی نیست.',
+    gameNotSaved: 'بازی ذخیره نشد.',
+    challengeGoneOrExpired: 'چالش پیدا نشد یا منقضی شده است.',
+    challengeNotFound: 'چالش پیدا نشد.',
+    chapterNotFound: 'فصل پیدا نشد.',
+    studyNotFound: 'مطالعه پیدا نشد.',
+    requestTooLarge: 'درخواست خیلی بزرگ است.',
+    invalidName: 'نام نامعتبر: فقط حرف، رقم، خط تیره و زیرخط.',
+    directoryDown: 'فهرست در دسترس نیست.',
+    gameServerDown: 'سرور بازی در دسترس نیست.',
+    pushFailed: 'ارسال نشد. اعلان‌ها را در تنظیمات گوشی بررسی کن.',
+    notificationsUnconfigured: 'اعلان‌ها روی این سرور تنظیم نشده‌اند.',
+    deviceNotSubscribed: 'این دستگاه مشترک نیست.',
+    gameTooLong: 'بازی خیلی طولانی است.',
+    profilesDown: 'سرویس نمایه‌ها در دسترس نیست.',
+    puzzlesDown: 'سرویس معماها در دسترس نیست.',
+    statsUnavailable: 'آمار در دسترس نیست.',
+    tournamentNotFound: 'مسابقه پیدا نشد.',
+    tournamentGoneOrOver: 'مسابقه پیدا نشد یا تمام شده است.',
+    neuralVoiceUnavailable: 'صدای عصبی در دسترس نیست.',
   },
 
   motifs: {
@@ -2884,14 +3039,157 @@ export const fa: Traduction = {
 
   niveaux: {
     debutant: 'مبتدی',
+    apprenti: 'نوآموز',
     club: 'باشگاه',
     confirme: 'پیشرفته',
     fort: 'قوی',
+    expert: 'خبره',
+  },
+
+  rangs: {
+    poulain: 'کره‌اسب',
+    cavale: 'توسن',
+    eclaireur: 'دیده‌بان',
+    francTireur: 'تک‌تیرانداز',
+    stratege: 'استراتژیست',
+    maitre: 'استاد توسن',
+  },
+
+  axes: {
+    capture: {
+      attire: 'گرفتن مهره',
+      repousse: 'چشم‌پوشی از گرفتن',
+    },
+    check: {
+      attire: 'کیش دادن',
+      repousse: 'دوری از کیش',
+    },
+    pawnPush: {
+      attire: 'پیش بردن پیاده‌ها',
+      repousse: 'نگه داشتن پیاده‌ها سر جایشان',
+    },
+    development: {
+      attire: 'بیرون آوردن مهره‌ها',
+      repousse: 'بی‌توجهی به گسترش',
+    },
+    sacrifice: {
+      attire: 'قربانی کردن مهره',
+      repousse: 'رد کردن هر قربانی',
+    },
+    quiet: {
+      attire: 'بازی حرکت‌های آرام',
+      repousse: 'هرگز آرام نماندن',
+    },
   },
 
   arbitrage: {
+    title: 'یادداشت داوری',
     paceRapid: 'سریع',
     paceBlitz: 'برق‌آسا',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'به پایان رساندن یک بازی کامل',
+    },
+    'pieces-en-prise': {
+      nom: 'دیگر مهره هدیه ندادن',
+    },
+    'voir-ladversaire': {
+      nom: 'دیدن آنچه حریف آماده می‌کند',
+    },
+    'un-plan': {
+      nom: 'بازی با نقشه',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'ستون‌های باز',
+        },
+        'l-avant-poste': {
+          titre: 'پاسگاه',
+        },
+      },
+    },
+    technique: {
+      nom: 'به نتیجه رساندن و پایداری',
+    },
+    prophylaxie: {
+      nom: 'پیشگیری پیش از پیشروی',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'هیچ مهره‌ای بی‌دفاع نماند',
+      consigne:
+        'پیش از هر حرکت مهره‌هایت را مرور کن: به کدام حمله شده و با چه؟ تا جواب را نداری بازی نکن.',
+      aRegarder:
+        'هر بار که توضیح از مهرهٔ بی‌دفاع حرف می‌زند، مال تو یا حریف، موضوع خودش را نشان می‌دهد.',
+    },
+    fourchettes: {
+      nom: 'چنگال‌ها',
+      consigne:
+        'خانه‌هایی را پیدا کن که اسب از آن‌ها هم‌زمان به دو مهره می‌رسد، مال تو یا حریف. وزیرها و پیاده‌ها هم چنگال می‌زنند.',
+      aRegarder: 'جفت مهره‌هایی را ببین که روی خانه‌های هم‌رنگ و به فاصلهٔ یک پرش اسب‌اند.',
+    },
+    clouages: {
+      nom: 'آچمز و سیخ',
+      consigne:
+        'مهره‌های سنگینت را با مهره‌های حریف در یک خط بگذار و مهره‌های خودت را جلوی شاه یا وزیرت ردیف نکن.',
+      aRegarder: 'قطرها و ستون‌هایی که شاه و وزیر حریف روی آن‌ها هستند: آچمز آن‌جا زاده می‌شود.',
+    },
+    couloir: {
+      nom: 'عرض آخر',
+      consigne:
+        'هر دو عرض آخر را زیر نظر بگیر: مال او برای نفوذ، مال خودت برای گیر نیفتادن. زود یک خانهٔ فرار برای شاه باز کن.',
+      aRegarder: 'بعد از هر تعویض مهره‌های سنگین بپرس عرض هشتم دست کیست.',
+    },
+    developpement: {
+      nom: 'بیرون آوردن همهٔ مهره‌ها',
+      consigne:
+        'یک پیاده در مرکز، بعد هر حرکت یک مهرهٔ تازه تا همه بیرون باشند و شاه امن. هیچ مهره‌ای دو بار بازی نشود.',
+      aRegarder:
+        'در حرکت دهم مهره‌های گسترش‌یافته را بشمار. هشت عالی است؛ اگر چهار بود، موضوع دفعهٔ بعد هم همین است.',
+    },
+    colonnes: {
+      nom: 'ستون‌های باز',
+      consigne:
+        'ستون بی‌پیاده را پیدا کن و یک رخ آن‌جا بگذار. بعد دومی پشت اولی، و وارد عرض هفتم شو.',
+      aRegarder: 'ساختار پیاده‌ها: ستون باز از قبل در آن پیداست، چیزی برای محاسبه نیست.',
+    },
+    'avant-poste': {
+      nom: 'پاسگاه',
+      consigne:
+        'خانهٔ پیشرفته‌ای پیدا کن که هیچ پیادهٔ حریف نتواند به آن حمله کند و اسبی آن‌جا بنشان. تا آخر می‌ماند.',
+      aRegarder:
+        'خانه‌های جلوی پیاده‌های عقب‌ماندهٔ حریف، و آن‌هایی که ساختارش برای همیشه رها کرده.',
+    },
+    'roi-expose': {
+      nom: 'حمله به شاه',
+      consigne:
+        'پیش از حمله، مهاجم‌ها و مدافع‌ها را بشمار. سه به دو کافی است؛ دو به سه هیچ‌وقت جواب نمی‌دهد.',
+      aRegarder: 'پناه پیاده‌ها: همین که خانه‌ای جلوی شاه باز شود، موضوع همان‌جاست.',
+    },
+    'pion-passe': {
+      nom: 'پیادهٔ رونده',
+      consigne:
+        'جایی که اکثریت داری پیادهٔ رونده بساز، جلو ببر و رخ را پشتش بگذار. مال حریف را با اسب سد کن.',
+      aRegarder: 'همین که وزیرها رفتند، پیاده‌های هر جناح را بشمار: اکثریت می‌گوید کجا بازی کنی.',
+    },
+    'deux-faiblesses': {
+      nom: 'اصل دو ضعف',
+      consigne:
+        'اولین ضعف را ثابت کن، بعد جبههٔ دومی در سر دیگر باز کن. دفاع نمی‌تواند هر دو را بپوشاند.',
+      aRegarder: 'پیاده‌های منزوی، دوبله و عقب‌ماندهٔ دو طرف: این‌ها ضعف‌هایی‌اند که ثابت می‌شوند.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'ساده و امروزی.',
+    },
+    'pieces-rhos': {
+      note: 'رنگ‌های تخت، مالکیت عمومی.',
+    },
   },
 
   memo: {
@@ -2923,16 +3221,34 @@ export const fa: Traduction = {
         theme: 'مهرهٔ گرفتار',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'ستون‌های باز',
+      },
+      'avant-poste': {
+        title: 'پاسگاه',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'پیادهٔ رونده',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — یادگیری، بازی و پیشرفت در شطرنج',
+    ogTitle: 'Le Coup Parfait — شطرنج، بالاخره توضیح داده شد',
     androidApp: 'برنامهٔ Android',
+    privacy: 'سیاست حریم خصوصی',
     deleteAccount: 'حذف حساب تو',
     installDesktop: 'نصب روی رایانه',
     about: 'درباره',
     admin: 'مدیریت',
     friends: 'دوستان',
     analysis: 'تحلیل یک بازی',
+    sharedAnalysis: 'یک بازی تحلیل‌شده',
+    listen: 'شنیدن برنامه',
     learn: 'یادگیری',
     levelTest: 'آزمون سطح',
     tier: 'پلهٔ تو',
@@ -2945,17 +3261,27 @@ export const fa: Traduction = {
     credits: 'قدردانی و مجوزها',
     editor: 'ویرایشگر وضعیت',
     train: 'تمرین',
+    study: 'مطالعه',
     studies: 'مطالعه‌ها',
     endgames: 'آخر بازی‌ها',
     glossary: 'واژه‌نامه',
+    opponents: 'حریفان مصنوعی',
+    playFriend: 'بازی با کسی',
+    playLichess: 'در برابر بازیکنی از Lichess',
     play: 'بازی',
+    local: 'همین صفحه',
     computer: 'در برابر رایانه',
     computerDesc: 'حریف‌های درجه‌بندی‌شده، از نخستین حرکت تا استاد بزرگ.',
+    liveGame: 'بازی زنده',
+    lesson: 'بازی آموزشی',
     watch: 'تماشای بازی',
+    watchSomeone: 'بازی {pseudo}',
     forgotten: 'رمز فراموش‌شده',
     elo: 'محاسبه‌گر Elo',
+    arbitration: 'یادداشت داوری',
     tools: 'ابزارها',
     draw: 'قرعه‌کشی',
+    stakes: 'در گشایش‌ها چه چیزی مهم است',
     openings: 'شروع بازی‌ها',
     more: 'بیشتر',
     settings: 'تنظیمات',
@@ -2964,8 +3290,10 @@ export const fa: Traduction = {
     duel: 'دوئل معما',
     reset: 'رمز تازه',
     stats: 'آمار',
+    tournament: 'مسابقه',
     tournaments: 'مسابقات',
     computerTournament: 'مسابقات با رایانه',
+    verify: 'تأیید نشانی',
     vision: 'دید صفحه',
     lessonNotFound: 'درس پیدا نشد',
   },
@@ -2979,31 +3307,48 @@ export const fa: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} تو را به مبارزه می‌طلبد',
+    unrecognisedFormat: 'قالب شناخته نشد',
     paste: 'چسباندن',
     asImage: 'تصویر',
     flip: 'چرخاندن',
     clear: 'خالی کردن',
     remove: 'حذف',
+    toMove: 'نوبت',
+    beforeEachMove: 'پیش از هر حرکت',
+    except: 'به‌جز',
+    syllabus: 'برنامه',
     refresh: 'تازه‌سازی',
     chapter: 'فصل',
     undo: 'واگرد',
     options: 'گزینه‌ها',
     seeMyTier: 'دیدن پلهٔ من',
+    whichGames: 'کدام بازی‌ها نشان داده شوند',
     watch: 'تماشا',
     back: 'بازگشت',
     startPosition: 'وضعیت آغازین',
+    aNameAndPassword: 'یک نام کاربری و یک گذرواژه',
+    freeNoEmail: 'رایگان، بدون ایمیل اجباری',
+    playArrow: 'بازی کن ←',
     nextMove: 'حرکت بعدی',
     toEnd: 'پایان',
     capturedPieces: 'مهره‌های گرفته‌شده',
     send: 'ارسال',
     goDeeper: 'بیشتر بدان',
+    service: 'سرویس',
     load: 'بارگذاری',
+    mainNav: 'پیمایش اصلی',
     sections: 'بخش‌ها',
     needsAccount: 'نیاز به حساب دارد',
+    quickNav: 'پیمایش سریع',
+    secondaryLinks: 'پیوندهای دیگر',
+    erase: 'پاک کردن',
     invitation: 'دعوت',
+    notification: 'اعلان',
     giveUp: 'تسلیم',
     reset: 'بازنشانی',
     analyse: 'تحلیل',
+    goPlay: 'برویم بازی',
+    deadLinkShort: 'پیوند به‌دردنخور',
     newRecord: 'رکورد تازه!',
     show: 'نمایش',
     hide: 'پنهان کردن',
@@ -3016,6 +3361,14 @@ export const fa: Traduction = {
     doorComputer: 'بازی با رایانه',
     createAccount: 'ساخت حساب',
     community: 'انجمن',
+    communityIntro:
+      'بازیکنان دیگر و کارهایی که با آن‌ها می‌کنی: مقایسه، دوباره دیدن هم، و اینکه بازی‌هایت دربارهٔ سبکت چه می‌گویند.',
+    leaderboardBlurb:
+      'چه کسی اینجا و در چه سطحی بازی می‌کند. هر زمان‌بندی جدول خودش را دارد و معماها جدا حساب می‌شوند.',
+    friendsBlurb:
+      'دفترچهٔ نشانی‌ات: چه کسی آنلاین است، چه کسی تو را به چالش کشیده، و پیوند دعوت برای کسی که هنوز حساب ندارد.',
+    statsBlurb:
+      'بازی‌هایت دربارهٔ سبکت چه می‌گویند: ضعیف‌ترین شروع بازی، زمان‌بندی مناسب تو، ساعتی که بد بازی می‌کنی.',
     serverDown: 'سرور در دسترس نیست.',
     changeAvatar: 'تغییر آواتار',
     pickAvatar: 'انتخاب آواتار',
@@ -3028,10 +3381,18 @@ export const fa: Traduction = {
     replayAnswer: 'شنیدن دوبارهٔ پاسخ',
     askPlaceholder: 'پرسشت را بنویس…',
     askAboutPosition: 'پرسشت را دربارهٔ این وضعیت بپرس',
+    driverChessnutUsb: '‏Chessnut با کابل',
+    driverChessnutUsbModels: '‏Air, Air+, Pro (آزمایشی)',
+    driverMillenniumUsb: '‏Millennium با کابل',
+    driverMillenniumUsbModels: '‏ChessLink با USB',
+    driverPegasusModels: 'تشخیص حضور مهره، با LED',
+    driverDgtModels: '‏e-Board, Smart Board, USB-C (بدون LED)',
     noBluetooth: 'این مرورگر از Bluetooth پشتیبانی نمی‌کند.',
     noHid: 'این مرورگر از WebHID پشتیبانی نمی‌کند.',
     noSerial: 'این مرورگر از Web Serial پشتیبانی نمی‌کند.',
+    noStreams: 'درگاه سریال نه خواندن دارد نه نوشتن.',
     connectFailed: 'اتصال ممکن نیست.',
+    gattFailed: 'اتصال GATT ناموفق بود.',
     noCardChosen: 'هیچ صفحه‌ای انتخاب نشده.',
     cardDisconnected: 'اتصال صفحه قطع شد.',
     cardDisconnectedWhy: 'اتصال صفحه قطع شد: {raison}',
@@ -3065,6 +3426,8 @@ export const fa: Traduction = {
     rowNext: 'دیدن ادامهٔ ردیف',
     maiaDown: 'دسترسی به Maia ممکن نیست.',
     engineCouldntPlay: 'موتور نتوانست بازی کند. دوباره امتحان کن یا صفحه را تازه کن.',
+    unreadableResponse: 'پاسخ ناخوانا از ارائه‌دهنده.',
+    noStream: 'ارائه‌دهنده هیچ جریانی نفرستاد.',
     evalOverTime: 'روند ارزیابی در طول بازی',
     previousMove: 'حرکت قبلی',
     seeYouSoon: 'به‌زودی می‌بینمت!',
@@ -3082,6 +3445,88 @@ export const fa: Traduction = {
     askEngineConfirm: 'بهترین حرکت را از موتور بپرسیم؟\n\nبه حریف در گفتگوی بازی خبر داده می‌شود.',
   },
 
+  catalog: {
+    setStauntonHint: 'استاندارد مسابقات از سال ۱۸۴۹.',
+    setMeridaHint: 'خطوط واضح، در اندازهٔ کوچک هم خوانا.',
+    setAlphaHint: 'شکل‌های محکم، بدون جزئیات اضافی.',
+    setChessnutHint: 'ساده و امروزی.',
+    setFantasy: 'خیال‌انگیز',
+    setFantasyHint: 'حجم‌های تراشیده، سایه‌های نرم.',
+    setCeltic: 'سلتی',
+    setCelticHint: 'نقش‌های درهم‌تنیده و خطوط حکاکی.',
+    setSpatial: 'فضایی',
+    setSpatialHint: 'شکل‌های آینده‌نما با پرسپکتیو.',
+    setRhosHint: 'رنگ‌های تخت، مالکیت عمومی.',
+    setPixelHint: 'ادای احترام به صفحه‌های ۸ بیتی.',
+    setLetter: 'حروف',
+    setLetterHint: 'فقط حرف اول: بیشترین خوانایی.',
+    boardAurore: 'شفق قطبی',
+    boardNoyer: 'گردو',
+    boardMarbre: 'مرمر',
+    boardArdoise: 'سنگ لوح',
+    boardMousse: 'خزه',
+    boardPapier: 'کاغذ',
+    boardNeon: 'نئون',
+    boardSepia: 'سپیا',
+    matIvory: 'عاج',
+    matMarble: 'مرمر',
+    matGlass: 'شیشه',
+    colClassic: 'عاج و آبنوس',
+    colClassicHint: 'رنگ‌های یک ست واقعی مسابقه.',
+    colPure: 'سفید و سیاه',
+    colPureHint: 'بیشترین تضاد، بدون ابهام.',
+    colWood: 'افرا و گردو',
+    colWoodHint: 'دو چوب گرم.',
+    colMarble: 'مرمر',
+    colMarbleHint: 'سرد و سنگی.',
+    colTheme: 'مطابق پوسته',
+    colThemeHint: 'مهره‌ها رنگ صفحه را می‌گیرند.',
+    colCustom: 'دلخواه',
+    colCustomHint: 'هر دو رنگ را خودت انتخاب کن.',
+    careerGate: 'مسیر حرفه‌ای حساب می‌خواهد',
+    careerGateWhy: 'دوازده فصل و پیشرفتی که می‌ماند: اگر با بستن برگه پاک می‌شد معنایی نداشت.',
+    careerGain1: 'ستاره‌ها، رتبه و دستاوردهایت حفظ می‌شوند',
+    careerGain2: 'ادامه از همان جا، روی هر دستگاه',
+    careerGain3: 'حریفی هم‌سطح واقعی تو، فصل به فصل',
+    tourneyGate: 'مسابقات حساب می‌خواهند',
+    tourneyGateWhy: 'آرنا بازیکنان را در چند دور جفت می‌کند: باید بتواند بین بازی‌ها پیدایت کند.',
+    tourneyGain1: 'ساختن آرنا و ثبت‌نام بازیکنان دیگر',
+    tourneyGain2: 'جدولی که از دوری به دور دیگر ادامه دارد',
+    tourneyGain3: 'مسابقات انفرادی با رایانه، همراه جدول',
+    friendsGate: 'فهرست دوستان حساب می‌خواهد',
+    friendsGateWhy: 'دوستان با نام کاربری همدیگر را پیدا می‌کنند: پس باید یکی داشته باشی.',
+    friendsGain1: 'به چالش کشیدن با یک کلیک، بدون پیوند',
+    friendsGain2: 'دیدن این‌که چه کسی آنلاین است و چه کسی منتظر حرکت توست',
+    friendsGain3: 'پیوند دعوت به نام خودت',
+    corrGate: 'بازی مکاتبه‌ای حساب می‌خواهد',
+    corrGateWhy: 'بازی چندروزه باید هر بار تو را بشناسد، وگرنه با اولین برگهٔ بسته از دست می‌رود.',
+    corrGain1: 'چند بازی هم‌زمان، با سرعت خودت',
+    corrGain2: 'شمارنده‌ای که می‌گوید کجا نوبت توست',
+    corrGain3: 'لازم نیست بین دو حرکت چیزی باز بماند',
+    statsGate: 'آمار حساب می‌خواهد',
+    statsGateWhy: 'از بازی‌های ذخیره‌شده‌ات حساب می‌شود: بدون حساب هیچ بازی‌ای مال کسی نیست.',
+    statsGain1: 'دقت و ریتینگ تخمینی تو، بازی به بازی',
+    statsGain2: 'شروع‌بازی‌هایی که بیشتر بازی می‌کنی و نتایجشان',
+    statsGain3: 'مرحله‌ای از بازی که بیشترین امتیاز را از تو می‌گیرد',
+    studiesGate: 'مطالعه‌ها حساب می‌خواهند',
+    studiesGateWhy: 'مطالعه مال توست و دفعهٔ بعد هم هست: باید معلوم باشد مال کیست.',
+    studiesGain1: 'وضعیت‌های شرح‌دار، ذخیره‌شده و قابل ادامه',
+    studiesGain2: 'واریانت‌هایت همراه با توضیح',
+    dailyGate: 'چالش روز حساب می‌خواهد',
+    dailyGateWhy:
+      'یک وضعیت برای همه، روزی یک بار: این یک زنجیره است و زنجیره در طول زمان شمرده می‌شود.',
+    dailyGain1: 'روزهای پیاپی و رکوردت',
+    dailyGain2: 'هدف‌های روز و امتیازشان',
+    dailyGain3: 'معماهای معمولی آزاد و نامحدود می‌مانند',
+  },
+
+  announce: {
+    fromTeam: 'حرفی از تیم',
+    forYou: 'پیامی برای تو',
+    signed: 'از {auteur}',
+    dismiss: 'بستن این پیام',
+  },
+
   admin: {
     title: 'مدیریت',
     tabTools: 'ابزارها',
@@ -3091,6 +3536,7 @@ export const fa: Traduction = {
     tryAgain: 'کمی بعد تلاش کن.',
     serverDown: 'سرور در دسترس نیست.',
     modeComputer: 'در برابر رایانه',
+    modeTournament: 'مسابقه',
     modeCorrespondence: 'مکاتبه‌ای',
     paceRapid: 'سریع',
     paceClassical: 'کلاسیک',
@@ -3101,6 +3547,7 @@ export const fa: Traduction = {
     statusStalemate: 'پات',
     filterAll: 'همه',
     filterOnline: 'آنلاین',
+    actionImpossible: 'این کار ممکن نیست.',
     search: 'جستجو',
     online: 'آنلاین',
     gamesCount: '{n} بازی',
@@ -3114,9 +3561,47 @@ export const fa: Traduction = {
   },
 
   parts: {
+    avatarChess: 'شطرنج',
+    avatarChessHint: 'مهره‌های بازی، تا از موضوع دور نشویم.',
+    avatarAnimals: 'حیوانات',
+    avatarAnimalsHint: 'در اندازهٔ کوچک شناختنی‌ترین.',
+    avatarCreatures: 'موجودات',
+    avatarCreaturesHint: 'برای کسانی که خیال را دوست دارند.',
+    avatarNature: 'طبیعت',
+    avatarNatureHint: 'ساده، خوانا، بی‌ادعا.',
+    avatarObjects: 'اشیا',
+    avatarObjectsHint: 'کمی شخصیت، بدون نماد.',
     checkmate: 'مات',
+    gains: '{n} امتیاز می‌گیرد',
+    gainsOne: '{n} امتیاز می‌گیرد',
+    loses: '{n} امتیاز از دست می‌دهد',
+    losesOne: '{n} امتیاز از دست می‌دهد',
     evenTrade: 'تعویض برابر',
     safeSquare: 'خانهٔ امن',
+    withCheck: ' · کیش',
+    defaultVoice: 'صدای پیش‌فرض',
+    systemDefaultVoice: 'صدای پیش‌فرض سیستم',
+    neuralDown: 'سرور صدای عصبی پاسخ نمی‌دهد.',
+    engineSlow: 'راه‌اندازی موتور خیلی طول کشید.',
+    engineStopped: 'موتور متوقف شد',
+    engineNotStarted: 'موتور راه نیفتاده',
+    analysisCancelled: 'تحلیل لغو شد',
+    positionRejected: 'وضعیت نامعتبر: موتور نمی‌تواند تحلیلش کند.',
+    iaUnreadable: 'پاسخ ناخوانا از ارائه‌دهنده.',
+    iaNoStream: 'ارائه‌دهنده هیچ جریانی نفرستاد.',
+    loading3d: 'در حال بارگذاری 3D…',
+    iaModelUnavailable: 'این مدل برای کلید تو در دسترس نیست. یکی دیگر از فهرست انتخاب کن.',
+    iaKeyRefused: 'کلیدت رد شد. در تنظیمات بررسی‌اش کن.',
+    iaOutOfCredit: 'اعتبارت نزد این ارائه‌دهنده تمام شده.',
+    iaNoSuchModel: 'این مدل نزد این ارائه‌دهنده وجود ندارد. یکی دیگر انتخاب کن.',
+    iaTooMany: 'درخواست‌های پیاپی زیاد است. چند ثانیه صبر کن.',
+    iaUnreachable:
+      'سرویس در دسترس نیست. اگر روی رایانهٔ خودت اجرا می‌شود، اجازه بده به صفحه‌های وب پاسخ دهد (متغیر OLLAMA_ORIGINS در Ollama).',
+    iaTimeout: 'پاسخ ارائه‌دهنده خیلی طول کشید.',
+    iaPickModel: 'اول یک مدل انتخاب کن.',
+    iaEnterKey: 'اول کلیدت را وارد کن.',
+    iaServerError: 'ارائه‌دهنده مشکل دارد (خطای {code}). کمی بعد دوباره تلاش کن.',
+    iaNoProvider: 'هیچ ارائه‌دهنده‌ای تنظیم نشده.',
   },
 
   common: {
@@ -3124,6 +3609,9 @@ export const fa: Traduction = {
     moveNumber: 'حرکت {n}',
     moveNumberLower: 'حرکت {n}',
     by: 'از {nom}',
+    assistant: 'دستیار',
+    evaluation: 'ارزیابی: ⁦{valeur}⁩',
+    gamesShort: '{n} ب.',
     white: 'سفید',
     black: 'سیاه',
     bullet: 'بولت',

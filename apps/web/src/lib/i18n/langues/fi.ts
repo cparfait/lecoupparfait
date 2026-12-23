@@ -580,15 +580,19 @@ export const fi: Traduction = {
 
   myGames: {
     yourUsernameOn: 'nimesi palvelussa {service}',
+    usernameOn: '{service}-käyttäjänimi',
     vsComputer: 'Tietokonetta vastaan',
+    local: 'Kahdestaan samalla näytöllä',
     vsSomeone: 'Toista pelaajaa vastaan',
     won: 'Voitto',
     lost: 'Tappio',
     title: 'Pelisi',
+    hint: 'Täällä pelaamasi pelit. Napsautus lataa pelin, sitten vain analyysi käyntiin.',
     collapse: 'Supista luettelo',
     versus: 'vastustaja: {nom}',
     someOpponent: 'tuntematon',
     level: '· taso {n}',
+    showOthers: 'Näytä muut {n} peliä',
   },
 
   moveReport: {
@@ -691,6 +695,7 @@ export const fi: Traduction = {
     firstMove: 'Ensimmäinen siirto (Home)',
     previousArrow: 'Edellinen siirto (vasen nuoli)',
     nextArrow: 'Seuraava siirto (oikea nuoli)',
+    lastMove: 'Viimeinen siirto (End)',
   },
 
   gate: {
@@ -764,6 +769,7 @@ export const fi: Traduction = {
   },
 
   confidentialite: {
+    title: 'Tietosuojakäytäntö',
     notificationsTitle: 'Ilmoitukset',
     deleteTitle: 'Poista tilisi',
   },
@@ -831,6 +837,26 @@ export const fi: Traduction = {
     accountWorks: 'Tilisi toimii: vain osoitteen vahvistaminen puuttuu.',
   },
 
+  stakesList: {
+    pageIntro:
+      '{n} avausta selitettynä tavoitteen eikä muunnelmien kautta: ajatus, sotilasrakenne, kummankin suunnitelma ja ansa kymmenen ensimmäisen siirron aikana.',
+    afterE4: '1.e4:n jälkeen',
+    afterE4Sub: 'Keskusta vallataan heti, ja kuusi tapaa vastata.',
+    afterD4: '1.d4:n jälkeen',
+    afterD4Sub: 'Hitaampaa, suljetumpaa, ja suunnitelmia kolmeksikymmeneksi siirroksi.',
+    noCentrePawn: 'Ei sotilasta keskustassa',
+    noCentrePawnSub: 'Englantilainen ja Réti: keskustaa hallitaan etäältä upseereilla.',
+    title: 'Mistä avauksissa on kyse',
+    intro:
+      'Ei opeteltavia muunnelmia. Kymmenen siirtoa teoriaa ei auta, jos et yhdennellätoista tiedä, mitä haluat, ja vastustaja jättää kirjan lähes aina neljännellä. Jää suunnitelma: kolme lausetta avausta kohti, ja se kantaa koko pelin.',
+    searchPlaceholder: 'Etsi avausta, ECO-koodia, ansaa…',
+    searchAria: 'Etsi avauskorteista',
+    noMatch:
+      'Mikään kortti ei vastaa hakua ”{recherche}”. Selain tuntee kaikki 3 810 nimettyä avausta.',
+    explorerNote:
+      'Eikö avauksesi ole täällä? Selain tuntee niitä 3 810, tunnistaa ne siirtojärjestyksestä riippumatta ja näyttää tilastot tasoittain.',
+  },
+
   game: {
     timeLeftOf: 'Aikaa jäljellä: {nom}',
     writesToYou: '{nom} kirjoittaa sinulle',
@@ -881,6 +907,7 @@ export const fi: Traduction = {
       rewindMate: 'Takaisin ennen mattia',
       rewindMateHint:
         'Tappio lasketaan silti. Pelaa loppu toisin ja katso, mitä olisi voinut tehdä. ”Peru” vie kauemmas.',
+      pgnEvent: 'Le Coup Parfait -peli',
       seanceTheme: 'Harjoituksen teema',
       seanceNever:
         'Teema ei tullut esiin tässä pelissä. Niin käy: kokeile samaa harjoitusta toisessa.',
@@ -1265,6 +1292,7 @@ export const fi: Traduction = {
     bestReturn: 'Mikä kannattaa eniten juuri nyt',
     tierNamed: 'Askelma',
     eloAndAbove: '{min} Elo ja yli',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} keinoa hyödyn mukaan',
     practise: 'Käytäntöön',
     practiseHint:
@@ -1279,6 +1307,7 @@ export const fi: Traduction = {
     inGameSpeed: '({cadence}, pelejä: {parties})',
     inGameSpeedOne: '({cadence}, pelejä: {parties})',
     provisionalLeft: '— vielä alustava: vakiintumiseen vähintään {n} peliä',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -1772,6 +1801,18 @@ export const fi: Traduction = {
     otherQuests: 'Katso muut {n} tehtävää',
   },
 
+  stakes: {
+    listenStakes: 'Kuuntele, mistä on kyse: {nom}',
+    forWhite: 'valkealle',
+    forBlack: 'mustalle',
+    whitePlan: 'Valkean suunnitelma',
+    blackPlan: 'Mustan suunnitelma',
+    structure: 'Rakenne',
+    trap: 'Ansa',
+    guidedLesson: 'Ohjattu oppitunti',
+    seeOnBoard: 'Katso laudalla',
+  },
+
   errors: {
     somethingWrong: 'Jokin meni pieleen',
     somethingWrongHint:
@@ -1801,12 +1842,16 @@ export const fi: Traduction = {
     none: 'Ei areenoita',
     noneSignedIn: 'Luo areena: se alkaa viiden minuutin päästä, joten muutkin ehtivät.',
     noneSignedOut: 'Kirjaudu luodaksesi areenan.',
+    footer:
+      'Areena vaatii väkeä: kolmestaan se on naamioitu odotushuone. Kerro kavereille ennen kuin avaat sellaisen.',
   },
 
   openings: {
+    englishName: 'Englanninkielinen nimi: {nom}',
     movesCount: '{n} siirtoa',
     movesCountOne: '{n} siirto',
     gamesCount: '{n} peliä',
+    moveGames: '{coup}: {n} peliä',
     title: 'Avaukset',
     whiteWins: 'Valkea',
     blackWins: 'Musta',
@@ -1815,14 +1860,30 @@ export const fi: Traduction = {
     bothColoursAfter:
       '— tämä on opiskelulauta, kukaan ei vastaa. Etene siirto kerrallaan ja katso, minne kukin haara vie.',
     stakesLink: 'Mistä {n} kerhoavauksessa on kyse',
+    exactlyListed: 'Asema on kirjattu täsmälleen.',
+    lastKnown: 'Viimeinen tunnettu asema siirrossa {n}. Olet poistunut teoriasta.',
+    startHint:
+      'Pelaa ensimmäinen siirto laudalla tai valitse avaus luettelosta. Joka haaralla on nimi ja koodi: näet avauksen tarkentuvan.',
     unlisted: 'Tätä asemaa ei ole luettelossa. Pelaa tunnettu siirto tai valitse avaus.',
     continuations: 'Teorian jatkot',
     searchOpening: 'Etsi avausta tai ECO-koodia…',
+    searchAria: 'Hae avausta',
     searchTitle: 'Etsi avausta',
+    searchHint:
+      'Kirjoita nimi (sisilialainen, ranskalainen, kuningatargambiitti) tai valitse yltä ECO-osa.',
+    datasetNote: 'Aineisto {source}, vapaa käyttö (CC0).',
     bandBeginner: 'Aloittelija',
     bandClub: 'Kerho',
     bandStrong: 'Vahva',
     whatIsPlayed: 'Mitä täällä pelataan',
+    coverageBefore: 'Tilastot kattavat ensimmäiset',
+    coverageStrong: '{n} siirtoa',
+    coverageAfter:
+      '. Sen jälkeen jokainen asema on liian harvinainen, jotta prosentti kertoisi mitään.',
+    tooRare:
+      'Alle neljäkymmentä peliä tällä tasolla tästä asemasta: liian vähän rehelliseen päätelmään. Olet jo tallattujen polkujen ulkopuolella.',
+    footer:
+      '{parties} peliä · siirto {coup}, katettu {total} · toinen prosentti on siirtovuorossa olevan tulos, tasapeli on puoli pistettä.',
   },
 
   career: {
@@ -1903,6 +1964,7 @@ export const fi: Traduction = {
     ratedSuffix: ' · pisteytetty',
     join: 'Liity',
     deleteGame: 'Poista tämä peli',
+    expired: 'vanhentunut',
     expiresIn: 'vanhenee: {temps}',
     online: 'Paikalla',
     offline: 'Poissa',
@@ -1933,6 +1995,9 @@ export const fi: Traduction = {
     unavailable: 'Profiili ei ole saatavilla',
     addressConfirmed: 'Vahvistettu osoite: {adresse}',
     eloAndPeak: 'Elo {elo} · huippu {record}',
+    winsShort: '{n} V',
+    drawsShort: '{n} T',
+    lossesShort: '{n} H',
     statistics: 'Tilastot',
     weaknesses: 'Harjoiteltavaa',
     memberSinceDate: 'Jäsen alkaen {date}',
@@ -2173,6 +2238,7 @@ export const fi: Traduction = {
     neuralUnavailable: 'Luonnollinen ääni ei ole käytettävissä: laitteen oma ääni puhuu.',
     language: 'Kieli',
     languageHint: 'Käyttöliittymän kieli. Oppitunnit ja selitykset ovat ranskaksi tai englanniksi.',
+    languageGroupLabel: 'Käyttöliittymän kieli',
     languageCoverage:
       'Ranska ja englanti ovat valmiit. Muissa kielissä puuttuva teksti näkyy englanniksi.',
     account: 'Tili',
@@ -2256,6 +2322,7 @@ export const fi: Traduction = {
     seeTheMap: 'Katso kartta',
     hello: 'Hei {pseudo}',
     startCareer: 'Aloita urasi',
+    reviewPath: 'Katso kuljettu tie',
     start: 'Aloita',
     analyseAGame: 'Analysoi peli',
   },
@@ -2292,6 +2359,7 @@ export const fi: Traduction = {
     daysOne: '{n} päivä',
     alsoForYou: 'Sinulle myös',
     reviewLastGame: 'Käy läpi viimeisin pelisi',
+    reviewLastGameAgainst: 'Kertaa pelisi, vastustaja {adversaire}',
   },
 
   daily: {
@@ -2505,6 +2573,11 @@ export const fi: Traduction = {
     revisionWatch: 'Katso: tämä siirto pelataan itsestään.',
   },
 
+  lessonNew: {
+    appendixHeading: 'Liite',
+    appendixInline: 'liite',
+  },
+
   lessonExtra: {
     theMoveWas: 'Siirto oli {coup}. Jatka pelaamalla se.',
     showMe: 'Näytä se',
@@ -2579,6 +2652,7 @@ export const fi: Traduction = {
     abandon: 'Jätä tämä turnaus',
     playThisGame: 'Pelaa tämä peli',
     results: 'Tulokset',
+    simulatedTitle: 'Tulos arvottu vahvuuslukujen eron mukaan; peliä ei pelattu.',
     simulated: 'simuloitu',
   },
 
@@ -2661,6 +2735,8 @@ export const fi: Traduction = {
     registered: 'Ilmoittauduttu. Areena alkaa sovittuna aikana.',
     takeABreak: 'Pidä tauko',
     paused: 'Tauolla. Pisteesi säilyvät.',
+    scoring:
+      'Voitosta kaksi pistettä, tasapelistä yksi. Toisesta peräkkäisestä voitosta alkaen pisteet tuplaantuvat: siksi areenan voi voittaa loppuun asti.',
   },
 
   watch: {
@@ -2696,13 +2772,32 @@ export const fi: Traduction = {
     readOnly: '. Vain katselu: et voi siirtää toisen puolesta.',
   },
 
+  entetes: {
+    tournois: 'Tietokonetta vastaan heti tai areenalla paikalla olevien kanssa.',
+  },
+
   tools: {
+    clockBlurb:
+      'Kaksi kelloa, lisäaika, kumpikin napauttaa puoltaan siirron jälkeen. Sähkölautaan liitettynä se kirjaa pelin.',
+    eloBlurb:
+      'Vahvuuslukusi, K-kertoimesi, pelisi: mitä turnaus tuo tai maksaa, ja suorituksesi. FIDEn kaavalla.',
     drawTitle: 'Arvonta',
+    drawBlurb:
+      'Kenellä on valkeat, kuka pelaa ketäkin vastaan, missä järjestyksessä. Arvonta kaikkien nähden.',
     arbiterTitle: 'Tuomarin muistilappu',
+    arbiterBlurb:
+      'Kosketettu nappula, sääntöjen vastainen siirto, lippu, vaadittu tasapeli: mitä FIDEn säännöt sanovat, yhdellä sivulla.',
+    intro: 'Hyödyllistä laudan ympärillä: kun pelataan oikeilla nappuloilla, kasvotusten.',
   },
 
   community: {
     title: 'Yhteisö',
+    leaderboardBlurb:
+      'Ketkä täällä pelaavat ja millä tasolla. Joka peliajalla on oma listansa, tehtävät lasketaan erikseen.',
+    statsBlurb:
+      'Mitä pelit kertovat pelistäsi: heikoin avauksesi, sinulle sopiva peliaika, tunti jolloin pelaat huonosti.',
+    intro:
+      'Muut pelaajat ja se, mitä teet heidän kanssaan: vertailet, löydätte toisenne ja katsot, mitä pelit kertovat pelistäsi.',
   },
 
   misc: {
@@ -2713,6 +2808,7 @@ export const fi: Traduction = {
     alsoIn: 'Myös osiossa {rubrique}',
     glossaryNotOurWord: 'Emme käytä täällä sanaa ”{mot}”. Etsimäsi on {termes}.',
     glossaryNoMatch: 'Mikään termi ei vastaa hakua ”{mot}”.',
+    loading3d: 'Ladataan 3D…',
     exitFullscreen: 'Poistu koko näytöstä',
     fullscreen: 'Koko näyttö',
     dailyQuest: 'Päivän tehtävä',
@@ -2751,16 +2847,20 @@ export const fi: Traduction = {
     undetailed: 'ei eritelty',
     footer:
       'Le Coup Parfait – vapaa ohjelmisto lisenssillä AGPL-3.0. Ei mainoksia, ei seurantaa, ei tietojen myyntiä.',
+    wholeSection: 'koko osio, isona',
   },
 
   quests: {
     left: 'Tänään on jäljellä {n} tehtävää.',
     leftOne: 'Tänään on jäljellä {n} tehtävä.',
+    doneToast: '+{xp} pistettä',
+    doneToastStreak: '+{xp} pistettä · putki: {jours}',
     daily: 'Ratkaise päivän haaste',
     dailyAction: 'Etsi siirto',
     play: 'Pelaa peli',
     win: 'Voita peli',
     threePuzzles: 'Ratkaise 3 tehtävää putkeen',
+    threePuzzlesDetail: 'kolme ratkaistu päivän aikana',
     solvePuzzles: 'Ratkaise tehtäviä',
   },
 
@@ -2770,6 +2870,7 @@ export const fi: Traduction = {
     lastMoveSecondsAgo: 'viimeisin siirto {n} s sitten',
     lastMoveMinutesAgo: 'viimeisin siirto {n} min sitten',
     readMore: 'Lue lisää',
+    wholeSection: 'koko osio, isona',
     installTitle: 'Asenna Le Coup Parfait',
     installIos:
       'Napauta jakopainiketta ja sitten ”Lisää Koti-valikkoon”. Se avaa myös ilmoitukset iPhonessa.',
@@ -2838,10 +2939,70 @@ export const fi: Traduction = {
   },
 
   api: {
+    deleteAccountAdmin: 'Ylläpitäjän tiliä ei voi poistaa täältä.',
+    deleteAccountWrongName: 'Käyttäjänimi ei täsmää.',
+    deleteAccountWrongPassword: 'Väärä salasana.',
+    unreadable: 'Pyyntöä ei voi lukea.',
+    signInRequired: 'Kirjaudu ensin sisään.',
+    notFound: 'Ei löytynyt.',
+    unavailable: 'Ei saatavilla.',
+    actionFailed: 'Toiminto ei onnistu.',
+    saveFailed: 'Tallennus ei onnistu.',
+    accountNotFound: 'Tiliä ei löytynyt.',
     passwordTooShort: 'Salasana on liian lyhyt (vähintään 8 merkkiä).',
+    gameNotFoundOrRated: 'Peliä ei löytynyt tai se on luokiteltu: sellaista ei voi poistaa.',
+    noMoveToAnalyse: 'Ei analysoitavia siirtoja.',
+    gameTooLongAnalysis: 'Peli on liian pitkä (enintään 300 puolisiirtoa).',
+    tooManyRequests: 'Liikaa pyyntöjä. Yritä uudelleen muutaman minuutin päästä.',
+    tooManyResends: 'Liikaa uudelleenlähetyksiä. Yritä uudelleen muutaman minuutin päästä.',
+    tooManyAttempts: 'Liikaa yrityksiä. Yritä uudelleen muutaman minuutin päästä.',
+    tooManyInvites: 'Liikaa lähetettyjä kutsuja. Yritä uudelleen muutaman minuutin päästä.',
+    noAddressOnFile: 'Osoitetta ei ole tallennettu.',
+    noMailYet: 'Tämä palvelin ei lähetä vielä sähköpostia.',
+    nameAndPasswordRequired: 'Käyttäjänimi ja salasana vaaditaan.',
+    accountsDown: 'Tilipalvelu ei ole käytettävissä. Voit jatkaa pelaamista ilman tiliä.',
+    leaderboardDown: 'Tulostaulukko ei ole juuri nyt käytettävissä.',
     gameNotFound: 'Peliä ei löytynyt.',
+    notYourTurn: 'Ei ole sinun vuorosi.',
     illegalMove: 'Sääntöjen vastainen siirto.',
+    gameFinished: 'Tämä peli on päättynyt.',
+    gameCorrupt: 'Tätä peliä ei voi enää lukea: tallennetut siirrot ovat vioittuneet.',
+    gameChanged: 'Peli muuttui sillä välin. Lataa se uudelleen ennen siirtoa.',
+    friendUnknownUser: 'Kukaan täällä ei ole tämän niminen.',
+    friendSelf: 'Itsensä kaveriksi on vaikea päästä.',
+    friendAlready: 'Olette jo yhteydessä.',
+    analysisRefused: 'Analyysipalvelin hylkäsi pyynnön.',
+    analysisTimeout: 'Analyysin aika loppui.',
+    analysisUnreachable:
+      'Analyysipalvelimeen ei saada yhteyttä. Analyysi jatkuu selaimessasi pienemmällä syvyydellä.',
+    verifyLinkExpired: 'Linkki on vanhentunut. Pyydä uusi profiilistasi.',
+    verifyLinkUnknown: 'Linkki ei vastaa mitään. Ehkä se on jo käytetty.',
+    providerRefused: 'Palveluntarjoaja hylkäsi pyynnön.',
+    notInYourList: 'Tämä henkilö ei ole osoitekirjassasi.',
+    playerNotFound: 'Pelaajaa ei löytynyt.',
+    dailyUnavailable: 'Päivän haaste ei ole saatavilla.',
     noPuzzle: 'Tehtävät palaavat pian. Yritä hetken päästä.',
+    pickAName: 'Valitse käyttäjänimi.',
+    inviteMatchesNobody: 'Tämä kutsulinkki ei kuulu kenellekään.',
+    gameNotSaved: 'Peliä ei tallennettu.',
+    challengeGoneOrExpired: 'Haastetta ei löytynyt tai se on vanhentunut.',
+    challengeNotFound: 'Haastetta ei löytynyt.',
+    chapterNotFound: 'Lukua ei löytynyt.',
+    studyNotFound: 'Tutkielmaa ei löytynyt.',
+    requestTooLarge: 'Pyyntö on liian suuri.',
+    invalidName: 'Virheellinen nimi: vain kirjaimia, numeroita, yhdysviivoja ja alaviivoja.',
+    directoryDown: 'Hakemisto ei ole saatavilla.',
+    gameServerDown: 'Pelipalvelimeen ei saada yhteyttä.',
+    pushFailed: 'Lähetys epäonnistui. Tarkista ilmoitukset puhelimen asetuksista.',
+    notificationsUnconfigured: 'Ilmoituksia ei ole otettu käyttöön tällä palvelimella.',
+    deviceNotSubscribed: 'Tämä laite ei ole tilaajana.',
+    gameTooLong: 'Peli on liian pitkä.',
+    profilesDown: 'Profiilipalvelu ei ole käytettävissä.',
+    puzzlesDown: 'Tehtäväpalvelu ei ole käytettävissä.',
+    statsUnavailable: 'Tilastot eivät ole saatavilla.',
+    tournamentNotFound: 'Turnausta ei löytynyt.',
+    tournamentGoneOrOver: 'Turnausta ei löytynyt tai se on päättynyt.',
+    neuralVoiceUnavailable: 'Neuroääni ei ole saatavilla.',
   },
 
   motifs: {
@@ -2920,14 +3081,161 @@ export const fi: Traduction = {
 
   niveaux: {
     debutant: 'Aloittelija',
+    apprenti: 'Oppipoika',
     club: 'Kerho',
     confirme: 'Edistynyt',
     fort: 'Vahva',
+    expert: 'Asiantuntija',
+  },
+
+  rangs: {
+    poulain: 'Varsa',
+    cavale: 'Ratsu',
+    eclaireur: 'Tiedustelija',
+    francTireur: 'Tarkka-ampuja',
+    stratege: 'Strategi',
+    maitre: 'Ratsun mestari',
+  },
+
+  axes: {
+    capture: {
+      attire: 'materiaalin lyöminen',
+      repousse: 'lyönnin jättäminen väliin',
+    },
+    check: {
+      attire: 'shakkaaminen',
+      repousse: 'shakkien välttely',
+    },
+    pawnPush: {
+      attire: 'sotilaiden työntäminen',
+      repousse: 'sotilaiden pitäminen paikoillaan',
+    },
+    development: {
+      attire: 'upseerien kehittäminen',
+      repousse: 'kehityksen laiminlyönti',
+    },
+    sacrifice: {
+      attire: 'materiaalin uhraaminen',
+      repousse: 'kaikkien uhrausten torjuminen',
+    },
+    quiet: {
+      attire: 'rauhalliset siirrot',
+      repousse: 'ei koskaan rauhallisesti',
+    },
   },
 
   arbitrage: {
+    title: 'Tuomarin muistilista',
     paceRapid: 'Nopea shakki',
     paceBlitz: 'Pikashakki',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Pelata peli loppuun asti',
+    },
+    'pieces-en-prise': {
+      nom: 'Ei enää ilmaisia nappuloita',
+    },
+    'voir-ladversaire': {
+      nom: 'Nähdä, mitä vastustaja valmistelee',
+    },
+    'un-plan': {
+      nom: 'Pelata suunnitelman mukaan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Avoimet linjat',
+        },
+        'l-avant-poste': {
+          titre: 'Etuvartio',
+        },
+      },
+    },
+    technique: {
+      nom: 'Hyödyntää ja kestää',
+    },
+    prophylaxie: {
+      nom: 'Ehkäistä ennen etenemistä',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Mitään ei jätetä suojatta',
+      consigne:
+        'Käy nappulasi läpi ennen jokaista siirtoa: mihin hyökätään, ja millä? Älä siirrä ennen kuin tiedät vastauksen.',
+      aRegarder:
+        'Aina kun kommentti mainitsee suojattoman nappulan, sinun tai vastustajan, teema näyttäytyy.',
+    },
+    fourchettes: {
+      nom: 'Haarukat',
+      consigne:
+        'Etsi ruutuja, joista ratsu yltää kahteen nappulaan yhtä aikaa, sinun tai vastustajan. Myös daamit ja sotilaat haarukoivat.',
+      aRegarder: 'Huomaa nappulaparit samanvärisillä ruuduilla ratsun hypyn päässä toisistaan.',
+    },
+    clouages: {
+      nom: 'Kiinnitykset ja vartaat',
+      consigne:
+        'Aseta raskaat upseerisi samaan linjaan vastustajan nappuloiden kanssa, äläkä pane omiasi oman kuninkaasi tai daamisi eteen.',
+      aRegarder:
+        'Lävistäjät ja linjat, joilla vastustajan kuningas ja daami seisovat: siellä kiinnitykset syntyvät.',
+    },
+    couloir: {
+      nom: 'Takarivi',
+      consigne:
+        'Tarkkaile molempia takarivejä: hänen, jotta pääset sisään, omaasi, ettet jää loukkuun. Kuninkaalle ajoissa pakoruutu.',
+      aRegarder:
+        'Kysy jokaisen raskaiden upseerien vaihdon jälkeen, kuka hallitsee kahdeksatta riviä.',
+    },
+    developpement: {
+      nom: 'Kaikki nappulat peliin',
+      consigne:
+        'Sotilas keskustaan, sitten joka siirrolla uusi nappula, kunnes kaikki on ulkona ja kuningas turvassa. Ei samaa nappulaa kahdesti.',
+      aRegarder:
+        'Laske kehitetyt nappulasi kymmenennellä siirrolla. Kahdeksan on erinomaista; jos niitä on neljä, sama teema jatkuu ensi kerralla.',
+    },
+    colonnes: {
+      nom: 'Avoimet linjat',
+      consigne:
+        'Etsi linja, jolla ei ole sotilaita, ja pane sille torni. Sitten toinen sen taakse, ja tunkeudu seitsemännelle riville.',
+      aRegarder: 'Sotilasrakenne: avoin linja on jo piirretty siihen, laskettavaa ei ole.',
+    },
+    'avant-poste': {
+      nom: 'Etuvartio',
+      consigne:
+        'Etsi pitkälle edennyt ruutu, johon mikään vastustajan sotilas ei voi hyökätä, ja aseta ratsu siihen. Se pysyy siellä loppuun asti.',
+      aRegarder:
+        'Ruudut vastustajan jälkeenjääneiden sotilaiden edessä ja ne, jotka rakenne on hylännyt lopullisesti.',
+    },
+    'roi-expose': {
+      nom: 'Hyökkäys kuningasta vastaan',
+      consigne:
+        'Laske hyökkääjät ja puolustajat ennen hyökkäystä. Kolme kahta vastaan riittää; kaksi kolmea vastaan ei toimi koskaan.',
+      aRegarder: 'Sotilassuoja: heti kun ruutu avautuu kuninkaan edessä, teema on siinä.',
+    },
+    'pion-passe': {
+      nom: 'Vapaasotilas',
+      consigne:
+        'Luo vapaasotilas sinne, missä sinulla on enemmistö, työnnä sitä ja pane torni sen taakse. Pysäytä vastustajan ratsulla.',
+      aRegarder:
+        'Heti kun daamit lähtevät, laske kummankin sivustan sotilaat: enemmistö kertoo, missä pelata.',
+    },
+    'deux-faiblesses': {
+      nom: 'Kahden heikkouden periaate',
+      consigne:
+        'Lukitse ensimmäinen heikkous ja avaa sitten toinen rintama toisessa päässä. Puolustus ei ehdi molempiin.',
+      aRegarder:
+        'Molempien eristetyt, kaksois- ja jälkeenjääneet sotilaat: nämä heikkoudet lukitaan.',
+    },
+  },
+
+  creditsNotes: {
+    'pieces-chessnut': {
+      note: 'Pelkistetty ja nykyaikainen.',
+    },
+    'pieces-rhos': {
+      note: 'Tasaiset värit, vapaasti käytettävä.',
+    },
   },
 
   memo: {
@@ -2959,16 +3267,34 @@ export const fi: Traduction = {
         theme: 'Loukkuun jäänyt nappula',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Avoimet linjat',
+      },
+      'avant-poste': {
+        title: 'Etuvartio',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Vapaasotilas',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — opi, pelaa ja kehity shakissa',
+    ogTitle: 'Le Coup Parfait — shakki, vihdoin selitettynä',
     androidApp: 'Android-sovellus',
+    privacy: 'Tietosuojakäytäntö',
     deleteAccount: 'Poista tilisi',
     installDesktop: 'Asenna tietokoneelle',
     about: 'Tietoja',
     admin: 'Ylläpito',
     friends: 'Ystävät',
     analysis: 'Analysoi peli',
+    sharedAnalysis: 'Analysoitu peli',
+    listen: 'Kuuntele ohjelma',
     learn: 'Opi',
     levelTest: 'Tasotesti',
     tier: 'Tasosi',
@@ -2981,17 +3307,27 @@ export const fi: Traduction = {
     credits: 'Kiitokset ja lisenssit',
     editor: 'Aseman muokkain',
     train: 'Harjoittele',
+    study: 'Tutkielma',
     studies: 'Tutkielmat',
     endgames: 'Loppupelit',
     glossary: 'Sanasto',
+    opponents: 'Tekoälyvastustajat',
+    playFriend: 'Pelaa jotakuta vastaan',
+    playLichess: 'Lichess-pelaajaa vastaan',
     play: 'Pelaa',
+    local: 'Sama näyttö',
     computer: 'Tietokonetta vastaan',
     computerDesc: 'Porrastetut vastustajat, ensimmäisestä siirrosta suurmestariin.',
+    liveGame: 'Peli käynnissä',
+    lesson: 'Opetuspeli',
     watch: 'Katso peliä',
+    watchSomeone: 'Peli: {pseudo}',
     forgotten: 'Unohtunut salasana',
     elo: 'Elo-laskuri',
+    arbitration: 'Tuomarin muistilista',
     tools: 'Työkalut',
     draw: 'Arvonta',
+    stakes: 'Mistä avauksissa on kyse',
     openings: 'Avaukset',
     more: 'Lisää',
     settings: 'Asetukset',
@@ -3000,8 +3336,10 @@ export const fi: Traduction = {
     duel: 'Tehtäväkaksintaistelu',
     reset: 'Uusi salasana',
     stats: 'Tilastot',
+    tournament: 'Turnaus',
     tournaments: 'Turnaukset',
     computerTournament: 'Turnaus tietokonetta vastaan',
+    verify: 'Osoitteen vahvistus',
     vision: 'Laudan hahmotus',
     lessonNotFound: 'Oppituntia ei löydy',
   },
@@ -3015,31 +3353,48 @@ export const fi: Traduction = {
 
   bits: {
     challengeFrom: '{pseudo} haastaa sinut peliin',
+    unrecognisedFormat: 'Muotoa ei tunnistettu',
     paste: 'Liitä',
     asImage: 'Kuva',
     flip: 'Käännä',
     clear: 'Tyhjennä',
     remove: 'Poista',
+    toMove: 'Siirtovuoro',
+    beforeEachMove: 'Ennen jokaista siirtoa',
+    except: 'Paitsi',
+    syllabus: 'Ohjelma',
     refresh: 'Päivitä',
     chapter: 'Luku',
     undo: 'Kumoa',
     options: 'Valinnat',
     seeMyTier: 'Katso tasoni',
+    whichGames: 'Mitkä pelit näytetään',
     watch: 'Katso',
     back: 'Takaisin',
     startPosition: 'Alkuasema',
+    aNameAndPassword: 'käyttäjänimi ja salasana',
+    freeNoEmail: 'ilmainen, ei vaadi sähköpostia',
+    playArrow: 'Pelaa →',
     nextMove: 'Seuraava siirto',
     toEnd: 'Loppu',
     capturedPieces: 'Lyödyt nappulat',
     send: 'Lähetä',
     goDeeper: 'Syvenny',
+    service: 'Palvelu',
     load: 'Lataa',
+    mainNav: 'Päävalikko',
     sections: 'Osiot',
     needsAccount: 'vaatii tilin',
+    quickNav: 'Pikavalikko',
+    secondaryLinks: 'Muut linkit',
+    erase: 'Tyhjennä',
     invitation: 'Kutsu',
+    notification: 'Ilmoitus',
     giveUp: 'Luovuta',
     reset: 'Palauta',
     analyse: 'Analysoi',
+    goPlay: 'Pelaamaan',
+    deadLinkShort: 'Linkki ei kelpaa',
     newRecord: 'Uusi ennätys!',
     show: 'Näytä',
     hide: 'Piilota',
@@ -3052,6 +3407,14 @@ export const fi: Traduction = {
     doorComputer: 'Pelaa tietokonetta vastaan',
     createAccount: 'Luo tili',
     community: 'Yhteisö',
+    communityIntro:
+      'Muut pelaajat ja se, mitä teet heidän kanssaan: vertailet, löydätte toisenne ja katsot, mitä pelit kertovat pelistäsi.',
+    leaderboardBlurb:
+      'Ketkä täällä pelaavat ja millä tasolla. Joka peliajalla on oma listansa, tehtävät lasketaan erikseen.',
+    friendsBlurb:
+      'Osoitekirjasi: kuka on paikalla, kuka on haastanut sinut, ja kutsulinkki niille, joilla ei vielä ole tiliä.',
+    statsBlurb:
+      'Mitä pelit kertovat pelistäsi: heikoin avauksesi, sinulle sopiva peliaika, tunti jolloin pelaat huonosti.',
     serverDown: 'Palvelimeen ei saada yhteyttä.',
     changeAvatar: 'Vaihda avatar',
     pickAvatar: 'Valitse avatar',
@@ -3064,10 +3427,18 @@ export const fi: Traduction = {
     replayAnswer: 'Kuuntele vastaus uudelleen',
     askPlaceholder: 'Kysy jotain…',
     askAboutPosition: 'Kysy tästä asemasta',
+    driverChessnutUsb: 'Chessnut kaapelilla',
+    driverChessnutUsbModels: 'Air, Air+, Pro (kokeellinen)',
+    driverMillenniumUsb: 'Millennium kaapelilla',
+    driverMillenniumUsbModels: 'ChessLink USB:llä',
+    driverPegasusModels: 'tunnistaa nappulat, LED-valot',
+    driverDgtModels: 'e-Board, Smart Board, USB-C (ei LED-valoja)',
     noBluetooth: 'Tämä selain ei tue Bluetoothia.',
     noHid: 'Tämä selain ei tue WebHID:tä.',
     noSerial: 'Tämä selain ei tue Web Serialia.',
+    noStreams: 'Sarjaportti ei salli lukemista eikä kirjoittamista.',
     connectFailed: 'Yhteyttä ei voitu muodostaa.',
+    gattFailed: 'GATT-yhteys epäonnistui.',
     noCardChosen: 'Lautaa ei valittu.',
     cardDisconnected: 'Laudan yhteys katkesi.',
     cardDisconnectedWhy: 'Laudan yhteys katkesi: {raison}',
@@ -3101,6 +3472,8 @@ export const fi: Traduction = {
     rowNext: 'Näytä rivin loppu',
     maiaDown: 'Maiaan ei saada yhteyttä.',
     engineCouldntPlay: 'Moottori ei voinut siirtää. Yritä uudelleen tai lataa sivu uudelleen.',
+    unreadableResponse: 'Palveluntarjoajan vastausta ei voi lukea.',
+    noStream: 'Palveluntarjoaja ei lähettänyt tietovirtaa.',
     evalOverTime: 'Arvion kehitys pelin aikana',
     previousMove: 'Edellinen siirto',
     seeYouSoon: 'Nähdään pian!',
@@ -3119,6 +3492,92 @@ export const fi: Traduction = {
       'Kysytäänkö paras siirto shakkimoottorilta?\n\nVastustaja saa tiedon pelin keskustelussa.',
   },
 
+  catalog: {
+    setStauntonHint: 'Turnausten standardi vuodesta 1849.',
+    setMeridaHint: 'Selkeät ääriviivat, hyvin luettava pienenäkin.',
+    setAlphaHint: 'Tukevat siluetit ilman turhia yksityiskohtia.',
+    setChessnutHint: 'Pelkistetty ja nykyaikainen.',
+    setFantasy: 'Fantasia',
+    setFantasyHint: 'Veistokselliset muodot, pehmeät varjot.',
+    setCeltic: 'Kelttiläinen',
+    setCelticHint: 'Punoksia ja kaiverrettuja viivoja.',
+    setSpatial: 'Avaruus',
+    setSpatialHint: 'Futuristisia muotoja perspektiivissä.',
+    setRhosHint: 'Tasaiset värit, vapaasti käytettävä.',
+    setPixelHint: 'Kunnianosoitus 8-bittisille laudoille.',
+    setLetter: 'Kirjaimet',
+    setLetterHint: 'Vain alkukirjaimet: paras luettavuus.',
+    boardAurore: 'Revontulet',
+    boardNoyer: 'Pähkinäpuu',
+    boardMarbre: 'Marmori',
+    boardArdoise: 'Liuskekivi',
+    boardMousse: 'Sammal',
+    boardPapier: 'Paperi',
+    boardNeon: 'Neon',
+    boardSepia: 'Seepia',
+    matIvory: 'Norsunluu',
+    matMarble: 'Marmori',
+    matGlass: 'Lasi',
+    colClassic: 'Norsunluu ja eebenpuu',
+    colClassicHint: 'Aidon turnaussetin värit.',
+    colPure: 'Valkoinen ja musta',
+    colPureHint: 'Suurin kontrasti, ei epäselvyyttä.',
+    colWood: 'Vaahtera ja pähkinäpuu',
+    colWoodHint: 'Kaksi lämmintä puulajia.',
+    colMarble: 'Marmori',
+    colMarbleHint: 'Kylmä ja kivinen.',
+    colTheme: 'Teeman mukaan',
+    colThemeHint: 'Nappulat saavat laudan värit.',
+    colCustom: 'Mukautettu',
+    colCustomHint: 'Valitse molemmat värit itse.',
+    careerGate: 'Ura vaatii tilin',
+    careerGateWhy:
+      'Kaksitoista lukua ja edistyminen, joka säilyy: siinä ei olisi järkeä, jos se katoaisi välilehden mukana.',
+    careerGain1: 'Tähdet, arvo ja saavutukset tallessa',
+    careerGain2: 'Jatka siitä, mihin jäit, millä laitteella tahansa',
+    careerGain3: 'Todellisen tasosi mukainen vastustaja, luku luvulta',
+    tourneyGate: 'Turnaukset vaativat tilin',
+    tourneyGateWhy:
+      'Areena parittaa pelaajia usean kierroksen ajan: sen täytyy löytää sinut pelien välissä.',
+    tourneyGain1: 'Luo areena ja ilmoita mukaan muita pelaajia',
+    tourneyGain2: 'Sijoitukset, jotka jatkuvat kierroksesta toiseen',
+    tourneyGain3: 'Yksinturnaukset tietokonetta vastaan, taulukon kera',
+    friendsGate: 'Kaverilista vaatii tilin',
+    friendsGateWhy: 'Kaverit löytävät toisensa käyttäjänimellä: siksi sellainen tarvitaan.',
+    friendsGain1: 'Haasta joku yhdellä napsautuksella, ilman linkkiä',
+    friendsGain2: 'Näe, kuka on paikalla ja kuka odottaa siirtoasi',
+    friendsGain3: 'Kutsulinkki omalla nimelläsi',
+    corrGate: 'Kirjeshakki vaatii tilin',
+    corrGateWhy:
+      'Päiviä kestävän pelin on tunnettava sinut joka kerta, muuten se katoaa ensimmäisen suljetun välilehden mukana.',
+    corrGain1: 'Useita pelejä yhtä aikaa, omaan tahtiin',
+    corrGain2: 'Laskuri, joka kertoo, missä on vuorosi',
+    corrGain3: 'Mitään ei tarvitse jättää auki siirtojen välillä',
+    statsGate: 'Tilastot vaativat tilin',
+    statsGateWhy: 'Ne lasketaan tallennetuista peleistäsi: ilman tiliä peli ei kuulu kenellekään.',
+    statsGain1: 'Tarkkuutesi ja arvioitu Elo, peli peliltä',
+    statsGain2: 'Eniten pelaamasi avaukset ja niiden tulokset',
+    statsGain3: 'Pelin vaihe, joka maksaa sinulle eniten pisteitä',
+    studiesGate: 'Tutkielmat vaativat tilin',
+    studiesGateWhy:
+      'Tutkielma on sinun ja löytyy seuraavallakin kerralla: on tiedettävä, kenen se on.',
+    studiesGain1: 'Kommentoituja asemia, tallessa ja jatkettavissa',
+    studiesGain2: 'Muunnelmasi tallessa kommentteineen',
+    dailyGate: 'Päivän haaste vaatii tilin',
+    dailyGateWhy:
+      'Sama asema kaikille, kerran päivässä: se on putki, ja putki lasketaan ajan mittaan.',
+    dailyGain1: 'Peräkkäiset päiväsi ja ennätyksesi',
+    dailyGain2: 'Päivän tavoitteet ja niiden pisteet',
+    dailyGain3: 'Tavalliset tehtävät ovat yhä vapaita ja rajattomia',
+  },
+
+  announce: {
+    fromTeam: 'Sananen tiimiltä',
+    forYou: 'Viesti sinulle',
+    signed: 'lähettäjä: {auteur}',
+    dismiss: 'Sulje viesti',
+  },
+
   admin: {
     title: 'Ylläpito',
     tabTools: 'Työkalut',
@@ -3128,6 +3587,7 @@ export const fi: Traduction = {
     tryAgain: 'Yritä hetken päästä.',
     serverDown: 'Palvelimeen ei saada yhteyttä.',
     modeComputer: 'Tietokonetta vastaan',
+    modeTournament: 'Turnaus',
     modeCorrespondence: 'Kirjeshakki',
     paceRapid: 'Nopea shakki',
     paceClassical: 'Klassinen',
@@ -3138,6 +3598,7 @@ export const fi: Traduction = {
     statusStalemate: 'Patti',
     filterAll: 'Kaikki',
     filterOnline: 'Paikalla',
+    actionImpossible: 'Toiminto ei onnistu.',
     search: 'Etsi',
     online: 'paikalla',
     gamesCount: '{n} peliä',
@@ -3151,9 +3612,47 @@ export const fi: Traduction = {
   },
 
   parts: {
+    avatarChess: 'Shakki',
+    avatarChessHint: 'Pelin nappulat, jotta pysytään aiheessa.',
+    avatarAnimals: 'Eläimet',
+    avatarAnimalsHint: 'Tunnistaa pienenäkin parhaiten.',
+    avatarCreatures: 'Olennot',
+    avatarCreaturesHint: 'Mielikuvituksen ystäville.',
+    avatarNature: 'Luonto',
+    avatarNatureHint: 'Yksinkertaista, selkeää, vaatimatonta.',
+    avatarObjects: 'Esineet',
+    avatarObjectsHint: 'Vähän luonnetta, ei maskottia.',
     checkmate: 'Matti',
+    gains: 'Voittaa {n} pistettä',
+    gainsOne: 'Voittaa {n} pisteen',
+    loses: 'Menettää {n} pistettä',
+    losesOne: 'Menettää {n} pisteen',
     evenTrade: 'Tasavaihto',
     safeSquare: 'Turvallinen ruutu',
+    withCheck: ' · shakki',
+    defaultVoice: 'oletusääni',
+    systemDefaultVoice: 'järjestelmän oletusääni',
+    neuralDown: 'Neuroäänipalvelin ei vastaa.',
+    engineSlow: 'Moottorin käynnistys kestää liian kauan.',
+    engineStopped: 'Moottori pysäytetty',
+    engineNotStarted: 'Moottoria ei käynnistetty',
+    analysisCancelled: 'Analyysi peruttu',
+    positionRejected: 'Virheellinen asema: moottori ei voi analysoida sitä.',
+    iaUnreadable: 'Palveluntarjoajan vastausta ei voi lukea.',
+    iaNoStream: 'Palveluntarjoaja ei lähettänyt tietovirtaa.',
+    loading3d: 'Ladataan 3D…',
+    iaModelUnavailable: 'Tämä malli ei ole käytettävissä avaimellasi. Valitse toinen luettelosta.',
+    iaKeyRefused: 'Avaimesi hylättiin. Tarkista se asetuksista.',
+    iaOutOfCredit: 'Saldosi tällä palveluntarjoajalla on lopussa.',
+    iaNoSuchModel: 'Tätä mallia ei ole palveluntarjoajalla. Valitse toinen.',
+    iaTooMany: 'Liian monta pyyntöä peräkkäin. Odota muutama sekunti.',
+    iaUnreachable:
+      'Palveluun ei saada yhteyttä. Jos se toimii omalla koneellasi, salli sen vastata verkkosivuille (Ollaman muuttuja OLLAMA_ORIGINS).',
+    iaTimeout: 'Palveluntarjoajan vastaus kesti liian kauan.',
+    iaPickModel: 'Valitse ensin malli.',
+    iaEnterKey: 'Syötä ensin avaimesi.',
+    iaServerError: 'Palveluntarjoajalla on ongelmia (virhe {code}). Yritä hetken päästä uudelleen.',
+    iaNoProvider: 'Palveluntarjoajaa ei ole määritetty.',
   },
 
   common: {
@@ -3161,6 +3660,9 @@ export const fi: Traduction = {
     moveNumber: 'Siirto {n}',
     moveNumberLower: 'siirto {n}',
     by: 'tekijä: {nom}',
+    assistant: 'Avustaja',
+    evaluation: 'Arvio: {valeur}',
+    gamesShort: '{n} p.',
     white: 'Valkea',
     black: 'Musta',
     bullet: 'Bullet',
