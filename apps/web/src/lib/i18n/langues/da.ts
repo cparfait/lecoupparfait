@@ -767,6 +767,7 @@ export const da: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privatlivspolitik',
     notificationsTitle: 'Notifikationer',
     deleteTitle: 'Slet din konto',
   },
@@ -832,6 +833,26 @@ export const da: Traduction = {
     alreadyDone: 'Det var allerede gjort',
     confirmed: 'Adressen er bekræftet',
     accountWorks: 'Din konto virker: kun adressen mangler at blive bekræftet.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} åbninger forklaret ud fra, hvad de vil, og ikke ud fra varianter: idéen, bondestrukturen, hver sides plan og fælden i de første ti træk.',
+    afterE4: 'Efter 1.e4',
+    afterE4Sub: 'Centrum tages med det samme, og de seks måder at svare på.',
+    afterD4: 'Efter 1.d4',
+    afterD4Sub: 'Langsommere, mere lukket, med planer på tredive træk.',
+    noCentrePawn: 'Ingen bonde i centrum',
+    noCentrePawnSub: 'Engelsk og Réti: centrum styres på afstand, med officerer.',
+    title: 'Hvad åbningerne handler om',
+    intro:
+      'Ingen varianter at lære udenad. Ti træk teori hjælper ikke, hvis du ikke ved, hvad du vil i det ellevte, og modstanderen forlader næsten altid bogen i det fjerde. Tilbage er planen: tre sætninger pr. åbning, og den gælder hele partiet.',
+    searchPlaceholder: 'Søg en åbning, en ECO-kode, en fælde…',
+    searchAria: 'Søg i åbningsarkene',
+    noMatch:
+      'Intet ark passer til »{recherche}«. Udforskeren kender alle 3.810 navngivne åbninger.',
+    explorerNote:
+      'Er din åbning her ikke? Udforskeren kender 3.810, genkender dem ved trækomstilling og viser statistik efter niveau.',
   },
 
   game: {
@@ -1271,6 +1292,7 @@ export const da: Traduction = {
     bestReturn: 'Det der giver mest lige nu',
     tierNamed: 'Trin',
     eloAndAbove: 'fra {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} greb, efter udbytte',
     practise: 'Brug det i praksis',
     practiseHint:
@@ -1285,6 +1307,7 @@ export const da: Traduction = {
     inGameSpeed: '({cadence}, partier: {parties})',
     inGameSpeedOne: '({cadence}, partier: {parties})',
     provisionalLeft: '— stadig foreløbigt: mindst {n} partier endnu',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3106,8 +3129,109 @@ export const da: Traduction = {
   },
 
   arbitrage: {
+    title: 'Dommerens huskeliste',
     paceRapid: 'Hurtigskak',
     paceBlitz: 'Lynskak',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Komme gennem et helt parti',
+    },
+    'pieces-en-prise': {
+      nom: 'Ikke forære flere brikker væk',
+    },
+    'voir-ladversaire': {
+      nom: 'Se, hvad modstanderen forbereder',
+    },
+    'un-plan': {
+      nom: 'Spille med en plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Åbne linjer',
+        },
+        'l-avant-poste': {
+          titre: 'Forposten',
+        },
+      },
+    },
+    technique: {
+      nom: 'Udnytte og holde stand',
+    },
+    prophylaxie: {
+      nom: 'Forebygge før fremstødet',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Intet hængende',
+      consigne:
+        'Gå dine brikker igennem før hvert træk: hvilke er angrebet, og af hvad? Træk ikke, før du har svaret.',
+      aRegarder:
+        'Hver gang kommentaren nævner en hængende brik, din eller modstanderens, viser temaet sig.',
+    },
+    fourchettes: {
+      nom: 'Gafler',
+      consigne:
+        'Led efter felter, hvor en springer rammer to brikker på én gang, dine eller modstanderens. Dronninger og bønder laver også gafler.',
+      aRegarder:
+        'Læg mærke til par af brikker på felter af samme farve, et springertræk fra hinanden.',
+    },
+    clouages: {
+      nom: 'Bindinger og spid',
+      consigne:
+        'Stil dine tunge officerer på linje med modstanderens brikker, og undgå at stille dine egne foran din konge eller dronning.',
+      aRegarder:
+        'Diagonalerne og linjerne, hvor modstanderens konge og dronning står: der opstår bindingerne.',
+    },
+    couloir: {
+      nom: 'Bagrækken',
+      consigne:
+        'Hold øje med begge bagrækker: modstanderens for at trænge ind, din egen for ikke at blive lukket inde. Tidligt et lufthul til kongen.',
+      aRegarder: 'Spørg efter hvert bytte af tunge officerer, hvem der styrer ottende række.',
+    },
+    developpement: {
+      nom: 'Få alle brikker ud',
+      consigne:
+        'En bonde i centrum, så en ny brik i hvert træk, til alt er ude og kongen er i sikkerhed. Ingen brik to gange.',
+      aRegarder:
+        'Tæl dine udviklede brikker i træk ti. Otte er fremragende; ved fire er det også temaet næste gang.',
+    },
+    colonnes: {
+      nom: 'Åbne linjer',
+      consigne:
+        'Find linjen uden bønder, og sæt et tårn der. Så det andet bag det første, og træng ind på syvende række.',
+      aRegarder:
+        'Bondestrukturen: den åbne linje er allerede tegnet der, der er intet at regne på.',
+    },
+    'avant-poste': {
+      nom: 'Forposten',
+      consigne:
+        'Find et fremskudt felt, som ingen fjendtlig bonde kan angribe, og sæt en springer der. Den bliver til det sidste.',
+      aRegarder:
+        'Felterne foran modstanderens tilbagestående bønder og dem, strukturen har opgivet for altid.',
+    },
+    'roi-expose': {
+      nom: 'Angrib kongen',
+      consigne:
+        'Tæl angribere og forsvarere før angrebet. Tre mod to er nok; to mod tre virker aldrig.',
+      aRegarder: 'Bondeskjoldet: så snart et felt åbner sig foran kongen, er temaet der.',
+    },
+    'pion-passe': {
+      nom: 'Fribonden',
+      consigne:
+        'Skab en fribonde, hvor du har flertal, skub den frem, og stil tårnet bagved. Bloker modstanderens med en springer.',
+      aRegarder:
+        'Så snart dronningerne er væk, tæl bønderne på hver fløj: flertallet siger, hvor du skal spille.',
+    },
+    'deux-faiblesses': {
+      nom: 'Princippet om to svagheder',
+      consigne:
+        'Fastlås en første svaghed, og åbn så en ny front i den anden ende. Forsvaret kan ikke dække begge.',
+      aRegarder:
+        'Isolerede, fordoblede og tilbagestående bønder på begge sider: det er de svagheder, man fastlåser.',
+    },
   },
 
   creditsNotes: {
@@ -3148,16 +3272,34 @@ export const da: Traduction = {
         theme: 'Fanget brik',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Åbne linjer',
+      },
+      'avant-poste': {
+        title: 'Forposten',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Fribonden',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lær, spil og bliv bedre til skak',
+    ogTitle: 'Le Coup Parfait — skak, endelig forklaret',
     androidApp: 'Android-appen',
+    privacy: 'Privatlivspolitik',
     deleteAccount: 'Slet din konto',
     installDesktop: 'Installer på computeren',
     about: 'Om',
     admin: 'Administration',
     friends: 'Venner',
     analysis: 'Analysér et parti',
+    sharedAnalysis: 'Et analyseret parti',
+    listen: 'Lyt til kurset',
     learn: 'Lær',
     levelTest: 'Niveautest',
     tier: 'Dit trin',
@@ -3170,17 +3312,27 @@ export const da: Traduction = {
     credits: 'Kreditering og licenser',
     editor: 'Stillingseditor',
     train: 'Træn',
+    study: 'Studie',
     studies: 'Studier',
     endgames: 'Slutspil',
     glossary: 'Ordliste',
+    opponents: 'De kunstige modstandere',
+    playFriend: 'Spil mod nogen',
+    playLichess: 'Mod en spiller på Lichess',
     play: 'Spil',
+    local: 'Samme skærm',
     computer: 'Mod computeren',
     computerDesc: 'Afstemte modstandere, fra det allerførste træk til stormester.',
+    liveGame: 'Direkte parti',
+    lesson: 'Læreparti',
     watch: 'Se et parti',
+    watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glemt adgangskode',
     elo: 'Elo-beregner',
+    arbitration: 'Dommerens huskeliste',
     tools: 'Værktøjer',
     draw: 'Lodtrækning',
+    stakes: 'Hvad åbningerne handler om',
     openings: 'Åbninger',
     more: 'Mere',
     settings: 'Indstillinger',
@@ -3189,8 +3341,10 @@ export const da: Traduction = {
     duel: 'Opgaveduel',
     reset: 'Ny adgangskode',
     stats: 'Statistik',
+    tournament: 'Turnering',
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mod computeren',
+    verify: 'Bekræftelse af adressen',
     vision: 'Brætsyn',
     lessonNotFound: 'Lektionen blev ikke fundet',
   },
@@ -3437,6 +3591,7 @@ export const da: Traduction = {
     tryAgain: 'Prøv igen om lidt.',
     serverDown: 'Serveren kan ikke nås.',
     modeComputer: 'Mod computeren',
+    modeTournament: 'Turnering',
     modeCorrespondence: 'Korrespondance',
     paceRapid: 'Hurtigskak',
     paceClassical: 'Klassisk',
@@ -3509,6 +3664,7 @@ export const da: Traduction = {
     moveNumber: 'Træk {n}',
     moveNumberLower: 'træk {n}',
     by: 'af {nom}',
+    assistant: 'Assistent',
     evaluation: 'Vurdering: {valeur}',
     gamesShort: '{n} p.',
     white: 'Hvid',

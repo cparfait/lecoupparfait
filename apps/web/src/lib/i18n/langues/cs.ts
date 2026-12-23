@@ -781,6 +781,7 @@ export const cs: Traduction = {
   },
 
   confidentialite: {
+    title: 'Zásady ochrany soukromí',
     notificationsTitle: 'Oznámení',
     deleteTitle: 'Smazat účet',
   },
@@ -844,6 +845,26 @@ export const cs: Traduction = {
     alreadyDone: 'Už to bylo hotové',
     confirmed: 'Adresa potvrzena',
     accountWorks: 'Tvůj účet funguje: zbývá jen potvrdit adresu.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Zahájení ({n}) vysvětlená tím, o co usilují, ne variantami: myšlenka, pěšcová struktura, plán obou stran a past v prvních deseti tazích.',
+    afterE4: 'Po 1.e4',
+    afterE4Sub: 'Centrum obsazené hned a šest způsobů odpovědi.',
+    afterD4: 'Po 1.d4',
+    afterD4Sub: 'Pomalejší, zavřenější, s plány na třicet tahů.',
+    noCentrePawn: 'Bez pěšce v centru',
+    noCentrePawnSub: 'Anglická a Rétiho hra: centrum se kontroluje zdálky, figurami.',
+    title: 'O co jde v zahájeních',
+    intro:
+      'Žádná varianta nazpaměť. Deset tahů teorie nepomůže, když v jedenáctém nevíš, co chceš, a soupeř skoro vždy opustí knihu ve čtvrtém. Zbývá plán: tři věty na zahájení a platí celou partii.',
+    searchPlaceholder: 'Hledat zahájení, kód ECO, past…',
+    searchAria: 'Hledat v kartách zahájení',
+    noMatch:
+      'Výrazu „{recherche}“ neodpovídá žádná karta. Průzkumník zná všech 3810 pojmenovaných zahájení.',
+    explorerNote:
+      'Tvé zahájení tu není? Průzkumník jich zná 3810, pozná je i při přehození tahů a ukáže statistiky podle úrovně.',
   },
 
   game: {
@@ -1312,6 +1333,7 @@ export const cs: Traduction = {
     bestReturn: 'Co se teď nejvíc vyplatí',
     tierNamed: 'Stupeň',
     eloAndAbove: 'od {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: 'Páky: {n}, podle přínosu',
     practise: 'Vyzkoušet v praxi',
     practiseHint:
@@ -1326,6 +1348,7 @@ export const cs: Traduction = {
     inGameSpeed: '({cadence}, partie: {parties})',
     inGameSpeedOne: '({cadence}, partie: {parties})',
     provisionalLeft: '— zatím předběžně: k ustálení chybí partií aspoň {n}',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3141,8 +3164,105 @@ export const cs: Traduction = {
   },
 
   arbitrage: {
+    title: 'Pomůcka pro rozhodčí',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Dohrát celou partii',
+    },
+    'pieces-en-prise': {
+      nom: 'Už nedarovat figury',
+    },
+    'voir-ladversaire': {
+      nom: 'Vidět, co soupeř chystá',
+    },
+    'un-plan': {
+      nom: 'Hrát s plánem',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Otevřené sloupce',
+        },
+        'l-avant-poste': {
+          titre: 'Předsunutá pozice',
+        },
+      },
+    },
+    technique: {
+      nom: 'Proměnit a udržet',
+    },
+    prophylaxie: {
+      nom: 'Nejdřív předcházet, pak postupovat',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Nic nenechat viset',
+      consigne:
+        'Před každým tahem projdi své figury: které jsou napadené a čím. Netáhni, dokud neznáš odpověď.',
+      aRegarder:
+        'Kdykoli komentář mluví o visící figuře, tvé nebo soupeřově, téma se právě ukazuje.',
+    },
+    fourchettes: {
+      nom: 'Vidličky',
+      consigne:
+        'Hledej pole, ze kterých jezdec dosáhne na dvě figury najednou, tvoje i soupeřovy. Vidličky dávají i dámy a pěšci.',
+      aRegarder: 'Všímej si dvojic figur na polích stejné barvy, na skok jezdcem od sebe.',
+    },
+    clouages: {
+      nom: 'Vazby a rentgeny',
+      consigne:
+        'Stav těžké figury do jedné linie se soupeřovými a nestav své před vlastního krále nebo dámu.',
+      aRegarder: 'Diagonály a sloupce, kde stojí soupeřův král a dáma: tam vznikají vazby.',
+    },
+    couloir: {
+      nom: 'Poslední řada',
+      consigne:
+        'Hlídej obě poslední řady: soupeřovu, abys tam pronikl, svou, aby tě tam nezavřel. Brzy udělej králi okénko.',
+      aRegarder: 'Po každé výměně těžkých figur se zeptej, kdo ovládá osmou řadu.',
+    },
+    developpement: {
+      nom: 'Vyvinout všechny figury',
+      consigne:
+        'Pěšec do centra, pak každým tahem nová figura, dokud není vše venku a král v bezpečí. Žádná figura dvakrát.',
+      aRegarder:
+        'V desátém tahu spočítej vyvinuté figury. Osm je výborné; čtyři znamenají, že tohle bude téma i příště.',
+    },
+    colonnes: {
+      nom: 'Otevřené sloupce',
+      consigne:
+        'Najdi sloupec bez pěšců a postav tam věž. Pak druhou za první a pronikni na sedmou řadu.',
+      aRegarder: 'Pěšcová struktura: otevřený sloupec je v ní už nakreslený, není co počítat.',
+    },
+    'avant-poste': {
+      nom: 'Předsunutá pozice',
+      consigne:
+        'Najdi předsunuté pole, které nenapadne žádný soupeřův pěšec, a postav tam jezdce. Zůstane tam do konce.',
+      aRegarder: 'Pole před opožděnými pěšci soupeře a ta, která jeho struktura navždy opustila.',
+    },
+    'roi-expose': {
+      nom: 'Útok na krále',
+      consigne:
+        'Před útokem spočítej útočníky a obránce. Tři proti dvěma stačí; dva proti třem nefunguje nikdy.',
+      aRegarder: 'Pěšcový kryt: jakmile se před králem otevře pole, téma je tu.',
+    },
+    'pion-passe': {
+      nom: 'Volný pěšec',
+      consigne:
+        'Vytvoř volného pěšce tam, kde máš většinu, postupuj s ním a věž dej za něj. Soupeřova zablokuj jezdcem.',
+      aRegarder:
+        'Jakmile zmizí dámy, spočítej pěšce na křídlech: většina řekne, na které straně hrát.',
+    },
+    'deux-faiblesses': {
+      nom: 'Princip dvou slabin',
+      consigne:
+        'Zafixuj první slabinu a pak otevři druhou frontu na opačném konci. Obrana nepokryje obě.',
+      aRegarder:
+        'Izolovaní, zdvojení a opoždění pěšci obou stran: to jsou slabiny, které se fixují.',
+    },
   },
 
   creditsNotes: {
@@ -3183,16 +3303,34 @@ export const cs: Traduction = {
         theme: 'Chycená figura',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Otevřené sloupce',
+      },
+      'avant-poste': {
+        title: 'Předsunutá pozice',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Volný pěšec',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — uč se, hraj a zlepšuj se v šachu',
+    ogTitle: 'Le Coup Parfait — šachy konečně vysvětlené',
     androidApp: 'Aplikace pro Android',
+    privacy: 'Zásady ochrany soukromí',
     deleteAccount: 'Smazat účet',
     installDesktop: 'Nainstalovat do počítače',
     about: 'O projektu',
     admin: 'Správa',
     friends: 'Přátelé',
     analysis: 'Analyzovat partii',
+    sharedAnalysis: 'Rozebraná partie',
+    listen: 'Poslouchat kurz',
     learn: 'Učit se',
     levelTest: 'Test úrovně',
     tier: 'Tvůj stupeň',
@@ -3205,17 +3343,27 @@ export const cs: Traduction = {
     credits: 'Poděkování a licence',
     editor: 'Editor pozic',
     train: 'Trénink',
+    study: 'Studie',
     studies: 'Studie',
     endgames: 'Koncovky',
     glossary: 'Slovníček',
+    opponents: 'Umělí soupeři',
+    playFriend: 'Hrát proti někomu',
+    playLichess: 'Proti někomu z Lichess',
     play: 'Hrát',
+    local: 'Na téže obrazovce',
     computer: 'Proti počítači',
     computerDesc: 'Dvacet pět úrovní, od úplně prvního tahu po velmistra.',
+    liveGame: 'Partie naživo',
+    lesson: 'Výuková partie',
     watch: 'Sledovat partii',
+    watchSomeone: 'Partie: {pseudo}',
     forgotten: 'Zapomenuté heslo',
     elo: 'Kalkulačka Elo',
+    arbitration: 'Pomůcka pro rozhodčí',
     tools: 'Nástroje',
     draw: 'Losování',
+    stakes: 'O co jde v zahájeních',
     openings: 'Zahájení',
     more: 'Více',
     settings: 'Nastavení',
@@ -3224,8 +3372,10 @@ export const cs: Traduction = {
     duel: 'Souboj v úlohách',
     reset: 'Nové heslo',
     stats: 'Statistiky',
+    tournament: 'Turnaj',
     tournaments: 'Turnaje',
     computerTournament: 'Turnaj proti počítači',
+    verify: 'Potvrzení adresy',
     vision: 'Pohled na šachovnici',
     lessonNotFound: 'Lekce nenalezena',
   },
@@ -3469,6 +3619,7 @@ export const cs: Traduction = {
     tryAgain: 'Zkus to za chvíli.',
     serverDown: 'Server je nedostupný.',
     modeComputer: 'Proti počítači',
+    modeTournament: 'Turnaj',
     modeCorrespondence: 'Korespondenční',
     paceRapid: 'Rapid',
     paceClassical: 'Klasický šach',
@@ -3541,6 +3692,7 @@ export const cs: Traduction = {
     moveNumber: 'Tah {n}',
     moveNumberLower: 'tah {n}',
     by: 'autor: {nom}',
+    assistant: 'Asistent',
     evaluation: 'Hodnocení: {valeur}',
     gamesShort: '{n} p.',
     white: 'Bílý',

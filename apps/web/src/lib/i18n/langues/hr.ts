@@ -762,6 +762,7 @@ export const hr: Traduction = {
   },
 
   confidentialite: {
+    title: 'Pravila privatnosti',
     notificationsTitle: 'Obavijesti',
     deleteTitle: 'Izbriši svoj račun',
   },
@@ -826,6 +827,26 @@ export const hr: Traduction = {
     alreadyDone: 'Već je bilo učinjeno',
     confirmed: 'Adresa potvrđena',
     accountWorks: 'Tvoj račun radi: preostaje samo potvrditi adresu.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Otvaranja ({n}) objašnjena ciljem, a ne varijantama: ideja, pješačka struktura, plan obiju strana i zamka u prvih deset poteza.',
+    afterE4: 'Nakon 1.e4',
+    afterE4Sub: 'Centar zauzet odmah, i šest načina da se odgovori.',
+    afterD4: 'Nakon 1.d4',
+    afterD4Sub: 'Sporije, zatvorenije, s planovima na trideset poteza.',
+    noCentrePawn: 'Bez pješaka u centru',
+    noCentrePawnSub: 'Englesko i Réti: centar se drži izdaleka, figurama.',
+    title: 'O čemu se radi u otvaranjima',
+    intro:
+      'Nema varijanti za učenje napamet. Deset poteza teorije ne vrijedi ako u jedanaestom ne znaš što želiš, a protivnik gotovo uvijek napusti knjigu u četvrtom. Ostaje plan: tri rečenice po otvaranju, i vrijedi cijelu partiju.',
+    searchPlaceholder: 'Traži otvaranje, ECO kod, zamku…',
+    searchAria: 'Traži u karticama otvaranja',
+    noMatch:
+      'Nijedna kartica ne odgovara izrazu „{recherche}“. Istraživač zna svih 3810 imenovanih otvaranja.',
+    explorerNote:
+      'Nema tvog otvaranja? Istraživač ih zna 3810, prepoznaje ih i kad se redoslijed promijeni i daje statistiku po razini.',
   },
 
   game: {
@@ -1260,6 +1281,7 @@ export const hr: Traduction = {
     bestReturn: 'Što se sada najviše isplati',
     tierNamed: 'Stupanj',
     eloAndAbove: 'od {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: 'Poluga: {n}, po koristi',
     practise: 'Primijeni u praksi',
     practiseHint:
@@ -1274,6 +1296,7 @@ export const hr: Traduction = {
     inGameSpeed: '({cadence}, partija: {parties})',
     inGameSpeedOne: '({cadence}, partija: {parties})',
     provisionalLeft: '— još privremeno: do stalne vrijednosti partija najmanje {n}',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3078,8 +3101,106 @@ export const hr: Traduction = {
   },
 
   arbitrage: {
+    title: 'Sudački podsjetnik',
     paceRapid: 'Ubrzani',
     paceBlitz: 'Brzopotezni',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Odigrati cijelu partiju',
+    },
+    'pieces-en-prise': {
+      nom: 'Više ne poklanjati figure',
+    },
+    'voir-ladversaire': {
+      nom: 'Vidjeti što protivnik sprema',
+    },
+    'un-plan': {
+      nom: 'Igrati s planom',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Otvorene linije',
+        },
+        'l-avant-poste': {
+          titre: 'Isturena točka',
+        },
+      },
+    },
+    technique: {
+      nom: 'Realizirati i izdržati',
+    },
+    prophylaxie: {
+      nom: 'Prvo spriječiti, pa napredovati',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Ništa ne ostavljati nezaštićeno',
+      consigne:
+        'Prije svakog poteza pregledaj svoje figure: koje su napadnute i čime. Ne igraj dok nemaš odgovor.',
+      aRegarder:
+        'Kad god komentar spomene nezaštićenu figuru, tvoju ili protivnikovu, pojavljuje se tema.',
+    },
+    fourchettes: {
+      nom: 'Vilice',
+      consigne:
+        'Traži polja s kojih skakač stiže do dvije figure odjednom, tvoje ili protivnikove. Vilice daju i dame i pješaci.',
+      aRegarder: 'Uoči parove figura na poljima iste boje, na skok skakača.',
+    },
+    clouages: {
+      nom: 'Vezivanja i ražnjevi',
+      consigne:
+        'Stavi teške figure u istu liniju s protivnikovima, a svoje ne slaži ispred svog kralja ili dame.',
+      aRegarder:
+        'Dijagonale i linije na kojima stoje protivnički kralj i dama: ondje nastaju vezivanja.',
+    },
+    couloir: {
+      nom: 'Zadnji red',
+      consigne:
+        'Pazi na oba zadnja reda: njegov da uđeš, svoj da te ne zatvori. Rano otvori kralju polje za zrak.',
+      aRegarder: 'Nakon svake izmjene teških figura pitaj se tko drži osmi red.',
+    },
+    developpement: {
+      nom: 'Izvesti sve figure',
+      consigne:
+        'Pješak u centar, pa svakim potezom nova figura, dok sve ne izađe i kralj ne bude siguran. Nijedna figura dvaput.',
+      aRegarder:
+        'U desetom potezu prebroji razvijene figure. Osam je odlično; ako su četiri, ista tema ostaje i sljedeći put.',
+    },
+    colonnes: {
+      nom: 'Otvorene linije',
+      consigne:
+        'Nađi liniju bez pješaka i stavi topa na nju. Zatim drugoga iza prvoga, i uđi na sedmi red.',
+      aRegarder: 'Pješačka struktura: otvorena linija već je nacrtana, nema se što računati.',
+    },
+    'avant-poste': {
+      nom: 'Isturena točka',
+      consigne:
+        'Nađi istureno polje koje nijedan protivnički pješak ne može napasti i stavi skakača na njega. Ostat će do kraja.',
+      aRegarder:
+        'Polja ispred zaostalih protivničkih pješaka i ona koja je njegova struktura zauvijek napustila.',
+    },
+    'roi-expose': {
+      nom: 'Napad na kralja',
+      consigne:
+        'Prije napada prebroji napadače i branitelje. Trojica protiv dvojice dovoljna su; dvojica protiv trojice nikad.',
+      aRegarder: 'Pješački zaklon: čim se otvori polje ispred kralja, tema je ondje.',
+    },
+    'pion-passe': {
+      nom: 'Slobodni pješak',
+      consigne:
+        'Stvori slobodnog pješaka gdje imaš većinu, guraj ga i stavi topa iza njega. Njegova zaustavi skakačem.',
+      aRegarder: 'Čim dame odu, prebroji pješake na svakom krilu: većina kaže gdje se igra.',
+    },
+    'deux-faiblesses': {
+      nom: 'Načelo dviju slabosti',
+      consigne:
+        'Učvrsti prvu slabost, pa otvori drugu frontu na suprotnom kraju. Obrana ne može pokriti obje.',
+      aRegarder:
+        'Izolirani, udvojeni i zaostali pješaci obiju strana: to su slabosti koje se učvršćuju.',
+    },
   },
 
   creditsNotes: {
@@ -3120,16 +3241,34 @@ export const hr: Traduction = {
         theme: 'Uhvaćena figura',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Otvorene linije',
+      },
+      'avant-poste': {
+        title: 'Isturena točka',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Slobodni pješak',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — uči, igraj i napreduj u šahu',
+    ogTitle: 'Le Coup Parfait — šah, napokon objašnjen',
     androidApp: 'Aplikacija za Android',
+    privacy: 'Pravila privatnosti',
     deleteAccount: 'Izbriši svoj račun',
     installDesktop: 'Instaliraj na računalo',
     about: 'O aplikaciji',
     admin: 'Administracija',
     friends: 'Prijatelji',
     analysis: 'Analiziraj partiju',
+    sharedAnalysis: 'Analizirana partija',
+    listen: 'Slušaj program',
     learn: 'Uči',
     levelTest: 'Test razine',
     tier: 'Tvoj stupanj',
@@ -3142,17 +3281,27 @@ export const hr: Traduction = {
     credits: 'Zasluge i licence',
     editor: 'Uređivač pozicija',
     train: 'Trening',
+    study: 'Studija',
     studies: 'Studije',
     endgames: 'Završnice',
     glossary: 'Pojmovnik',
+    opponents: 'Umjetni protivnici',
+    playFriend: 'Igraj protiv nekoga',
+    playLichess: 'Protiv igrača s Lichessa',
     play: 'Igraj',
+    local: 'Isti zaslon',
     computer: 'Protiv računala',
     computerDesc: 'Prilagođeni protivnici, od prvog poteza do velemajstora.',
+    liveGame: 'Partija uživo',
+    lesson: 'Poučna partija',
     watch: 'Gledaj partiju',
+    watchSomeone: 'Partija: {pseudo}',
     forgotten: 'Zaboravljena lozinka',
     elo: 'Elo kalkulator',
+    arbitration: 'Sudački podsjetnik',
     tools: 'Alati',
     draw: 'Ždrijeb',
+    stakes: 'O čemu se radi u otvaranjima',
     openings: 'Otvaranja',
     more: 'Više',
     settings: 'Postavke',
@@ -3161,8 +3310,10 @@ export const hr: Traduction = {
     duel: 'Dvoboj u zadacima',
     reset: 'Nova lozinka',
     stats: 'Statistika',
+    tournament: 'Turnir',
     tournaments: 'Turniri',
     computerTournament: 'Turnir protiv računala',
+    verify: 'Potvrda adrese',
     vision: 'Vizija ploče',
     lessonNotFound: 'Lekcija nije pronađena',
   },
@@ -3407,6 +3558,7 @@ export const hr: Traduction = {
     tryAgain: 'Pokušaj ponovno za koji trenutak.',
     serverDown: 'Poslužitelj nije dostupan.',
     modeComputer: 'Protiv računala',
+    modeTournament: 'Turnir',
     modeCorrespondence: 'Dopisni',
     paceRapid: 'Ubrzani',
     paceClassical: 'Klasični',
@@ -3479,6 +3631,7 @@ export const hr: Traduction = {
     moveNumber: 'Potez {n}',
     moveNumberLower: 'potez {n}',
     by: 'autor: {nom}',
+    assistant: 'Pomoćnik',
     evaluation: 'Procjena: {valeur}',
     gamesShort: '{n} p.',
     white: 'Bijeli',

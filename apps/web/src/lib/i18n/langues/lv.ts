@@ -761,6 +761,7 @@ export const lv: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privātuma politika',
     notificationsTitle: 'Paziņojumi',
     deleteTitle: 'Dzēst savu kontu',
   },
@@ -824,6 +825,26 @@ export const lv: Traduction = {
     alreadyDone: 'Tas jau bija izdarīts',
     confirmed: 'Adrese apstiprināta',
     accountWorks: 'Tavs konts darbojas: atliek tikai apstiprināt adresi.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Atklātnes ({n}), izskaidrotas ar to mērķi, nevis variantiem: ideja, bandinieku struktūra, katras puses plāns un lamatas pirmajos desmit gājienos.',
+    afterE4: 'Pēc 1.e4',
+    afterE4Sub: 'Centrs ieņemts uzreiz, un seši veidi, kā atbildēt.',
+    afterD4: 'Pēc 1.d4',
+    afterD4Sub: 'Lēnāk, slēgtāk, ar plāniem uz trīsdesmit gājieniem.',
+    noCentrePawn: 'Bez bandinieka centrā',
+    noCentrePawnSub: 'Angļu un Reti: centru pārvalda no attāluma ar figūrām.',
+    title: 'Par ko cīnās atklātnēs',
+    intro:
+      'Nav variantu, kas jāiekaļ. Desmit teorijas gājieni nepalīdz, ja vienpadsmitajā nezini, ko gribi, un pretinieks grāmatu gandrīz vienmēr pamet ceturtajā. Paliek plāns: trīs teikumi katrai atklātnei, un tas der visai partijai.',
+    searchPlaceholder: 'Meklē atklātni, ECO kodu, lamatas…',
+    searchAria: 'Meklēt atklātņu kartītēs',
+    noMatch:
+      'Neviena kartīte neatbilst „{recherche}”. Pārlūks zina visas 3810 nosauktās atklātnes.',
+    explorerNote:
+      'Tavas atklātnes te nav? Pārlūks zina 3810, atpazīst tās arī ar mainītu gājienu secību un rāda statistiku pa līmeņiem.',
   },
 
   game: {
@@ -1259,6 +1280,7 @@ export const lv: Traduction = {
     bestReturn: 'Kas tagad dod visvairāk',
     tierNamed: 'Pakāpiens',
     eloAndAbove: 'no {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: 'Paņēmieni: {n}, pēc ieguvuma',
     practise: 'Izmēģināt praksē',
     practiseHint:
@@ -1273,6 +1295,7 @@ export const lv: Traduction = {
     inGameSpeed: '({cadence}, partijas: {parties})',
     inGameSpeedOne: '({cadence}, partijas: {parties})',
     provisionalLeft: '— vēl pagaidu: līdz stabilam skaitlim partijas vismaz {n}',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3080,8 +3103,107 @@ export const lv: Traduction = {
   },
 
   arbitrage: {
+    title: 'Tiesneša atgādne',
     paceRapid: 'Ātrais šahs',
     paceBlitz: 'Zibensšahs',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Izspēlēt visu partiju',
+    },
+    'pieces-en-prise': {
+      nom: 'Vairs nedāvināt figūras',
+    },
+    'voir-ladversaire': {
+      nom: 'Redzēt, ko gatavo pretinieks',
+    },
+    'un-plan': {
+      nom: 'Spēlēt ar plānu',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Atklātās līnijas',
+        },
+        'l-avant-poste': {
+          titre: 'Priekšpostenis',
+        },
+      },
+    },
+    technique: {
+      nom: 'Realizēt un noturēt',
+    },
+    prophylaxie: {
+      nom: 'Vispirms novērst, tad virzīties',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Neko neatstāt neaizsargātu',
+      consigne:
+        'Pirms katra gājiena apskati savas figūras: kurām uzbrūk un ar ko? Neej, kamēr nezini atbildi.',
+      aRegarder:
+        'Ikreiz, kad komentārs piemin neaizsargātu figūru, tavu vai pretinieka, parādās šī tēma.',
+    },
+    fourchettes: {
+      nom: 'Dakšas',
+      consigne:
+        'Meklē lauciņus, no kuriem zirgs sasniedz divas figūras uzreiz, tavas vai pretinieka. Dakšas veido arī dāmas un bandinieki.',
+      aRegarder: 'Ievēro figūru pārus uz vienas krāsas lauciņiem zirga lēciena attālumā.',
+    },
+    clouages: {
+      nom: 'Sasaistes un iesmi',
+      consigne:
+        'Novieto savas smagās figūras vienā līnijā ar pretinieka figūrām, bet savējās neliec sava karaļa vai dāmas priekšā.',
+      aRegarder:
+        'Diagonāles un līnijas, kur stāv pretinieka karalis un dāma: tur dzimst sasaistes.',
+    },
+    couloir: {
+      nom: 'Pēdējā horizontāle',
+      consigne:
+        'Vēro abas malējās horizontāles: viņa, lai ielauztos, savu, lai netiktu ieslēgts karalis. Laikus izveido karalim gaisa lauciņu.',
+      aRegarder: 'Pēc katras smago figūru maiņas pajautā, kurš pārvalda astoto horizontāli.',
+    },
+    developpement: {
+      nom: 'Izvest visas figūras',
+      consigne:
+        'Bandinieks centrā, tad ar katru gājienu jauna figūra, līdz viss ir ārā un karalis drošībā. Neviena figūra divreiz.',
+      aRegarder:
+        'Desmitajā gājienā saskaiti attīstītās figūras. Astoņas ir lieliski; ja četras, šī būs arī nākamās reizes tēma.',
+    },
+    colonnes: {
+      nom: 'Atklātās līnijas',
+      consigne:
+        'Atrodi līniju bez bandiniekiem un noliec tur torni. Tad otro aiz pirmā un ielauzies septītajā horizontālē.',
+      aRegarder: 'Bandinieku struktūra: atklātā līnija tajā jau ir redzama, nav ko rēķināt.',
+    },
+    'avant-poste': {
+      nom: 'Priekšpostenis',
+      consigne:
+        'Atrodi izvirzītu lauciņu, kuram neviens pretinieka bandinieks nevar uzbrukt, un noliec tur zirgu. Tas paliks līdz beigām.',
+      aRegarder:
+        'Lauciņi pretinieka atpalikušo bandinieku priekšā un tie, no kuriem viņa struktūra atteikusies uz visiem laikiem.',
+    },
+    'roi-expose': {
+      nom: 'Uzbrukums karalim',
+      consigne:
+        'Pirms uzbrukuma saskaiti uzbrucējus un aizstāvjus. Trīs pret diviem pietiek; divi pret trim nekad nestrādā.',
+      aRegarder: 'Bandinieku aizsegs: tiklīdz karaļa priekšā atveras lauciņš, tēma ir klāt.',
+    },
+    'pion-passe': {
+      nom: 'Brīvais bandinieks',
+      consigne:
+        'Izveido brīvo bandinieku tur, kur tev ir vairākums, virzi to un torni liec aizmugurē. Pretinieka brīvo bloķē ar zirgu.',
+      aRegarder:
+        'Tiklīdz dāmas pazūd, saskaiti bandiniekus katrā spārnā: vairākums pasaka, kur spēlēt.',
+    },
+    'deux-faiblesses': {
+      nom: 'Divu vājumu princips',
+      consigne:
+        'Nofiksē pirmo vājumu, tad atver otru fronti pretējā malā. Aizsardzība nevar nosegt abus.',
+      aRegarder:
+        'Abu pušu izolētie, dubultotie un atpalikušie bandinieki: tie ir vājumi, ko fiksēt.',
+    },
   },
 
   creditsNotes: {
@@ -3122,16 +3244,34 @@ export const lv: Traduction = {
         theme: 'Noķerta figūra',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Atklātās līnijas',
+      },
+      'avant-poste': {
+        title: 'Priekšpostenis',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Brīvais bandinieks',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — mācies, spēlē un pilnveidojies šahā',
+    ogTitle: 'Le Coup Parfait — šahs, beidzot izskaidrots',
     androidApp: 'Android lietotne',
+    privacy: 'Privātuma politika',
     deleteAccount: 'Dzēst savu kontu',
     installDesktop: 'Instalēt datorā',
     about: 'Par lietotni',
     admin: 'Pārvaldība',
     friends: 'Draugi',
     analysis: 'Analizēt partiju',
+    sharedAnalysis: 'Analizēta partija',
+    listen: 'Klausīties programmu',
     learn: 'Mācīties',
     levelTest: 'Līmeņa tests',
     tier: 'Tava pakāpe',
@@ -3144,17 +3284,27 @@ export const lv: Traduction = {
     credits: 'Pateicības un licences',
     editor: 'Pozīciju redaktors',
     train: 'Treniņš',
+    study: 'Studija',
     studies: 'Studijas',
     endgames: 'Galotnes',
     glossary: 'Vārdnīca',
+    opponents: 'Mākslīgie pretinieki',
+    playFriend: 'Spēlēt pret kādu',
+    playLichess: 'Pret Lichess spēlētāju',
     play: 'Spēlēt',
+    local: 'Viens ekrāns',
     computer: 'Pret datoru',
     computerDesc: 'Pakāpeniski pretinieki, no pirmā gājiena līdz lielmeistaram.',
+    liveGame: 'Partija tiešraidē',
+    lesson: 'Mācību partija',
     watch: 'Skatīties partiju',
+    watchSomeone: 'Partija: {pseudo}',
     forgotten: 'Aizmirsta parole',
     elo: 'Elo kalkulators',
+    arbitration: 'Tiesneša atgādne',
     tools: 'Rīki',
     draw: 'Izloze',
+    stakes: 'Par ko cīnās atklātnēs',
     openings: 'Atklātnes',
     more: 'Vairāk',
     settings: 'Iestatījumi',
@@ -3163,8 +3313,10 @@ export const lv: Traduction = {
     duel: 'Uzdevumu duelis',
     reset: 'Jaunā parole',
     stats: 'Statistika',
+    tournament: 'Turnīrs',
     tournaments: 'Turnīri',
     computerTournament: 'Turnīrs pret datoru',
+    verify: 'Adreses apstiprināšana',
     vision: 'Galdiņa redzējums',
     lessonNotFound: 'Mācība nav atrasta',
   },
@@ -3410,6 +3562,7 @@ export const lv: Traduction = {
     tryAgain: 'Mēģini pēc brīža.',
     serverDown: 'Serveris nav sasniedzams.',
     modeComputer: 'Pret datoru',
+    modeTournament: 'Turnīrs',
     modeCorrespondence: 'Korespondence',
     paceRapid: 'Ātrais šahs',
     paceClassical: 'Klasiskais',
@@ -3482,6 +3635,7 @@ export const lv: Traduction = {
     moveNumber: 'Gājiens {n}',
     moveNumberLower: 'gājiens {n}',
     by: 'autors: {nom}',
+    assistant: 'Palīgs',
     evaluation: 'Novērtējums: {valeur}',
     gamesShort: '{n} p.',
     white: 'Baltie',

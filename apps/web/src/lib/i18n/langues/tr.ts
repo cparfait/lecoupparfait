@@ -784,6 +784,7 @@ export const tr: Traduction = {
   },
 
   confidentialite: {
+    title: 'Gizlilik politikası',
     notificationsTitle: 'Bildirimler',
     deleteTitle: 'Hesabını sil',
   },
@@ -849,6 +850,25 @@ export const tr: Traduction = {
     alreadyDone: 'Zaten yapılmıştı',
     confirmed: 'Adres onaylandı',
     accountWorks: 'Hesabın çalışıyor: yalnızca adresin onaylanması kaldı.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Varyantlarıyla değil amaçlarıyla anlatılan {n} açılış: fikir, piyon yapısı, iki tarafın planı ve ilk on hamledeki tuzak.',
+    afterE4: '1.e4 sonrası',
+    afterE4Sub: 'Merkez hemen alınır; cevap vermenin altı yolu.',
+    afterD4: '1.d4 sonrası',
+    afterD4Sub: 'Daha yavaş, daha kapalı, otuz hamle süren planlar.',
+    noCentrePawn: 'Merkezde piyon yok',
+    noCentrePawnSub: 'İngiliz ve Réti: merkez uzaktan, taşlarla kontrol edilir.',
+    title: 'Açılışlarda asıl mesele',
+    intro:
+      'Ezberlenecek varyant yok. On birinci hamlede ne aradığını bilmiyorsan on hamle teori işe yaramaz; rakibin de neredeyse her zaman dördüncüde kitaptan çıkar. Geriye plan kalır: her açılış için üç cümle ve oyun boyunca geçerli.',
+    searchPlaceholder: 'Açılış, ECO kodu ya da tuzak ara…',
+    searchAria: 'Açılış sayfalarında ara',
+    noMatch: '“{recherche}” ile eşleşen sayfa yok. Gezgin, adı olan 3.810 açılışın hepsini bilir.',
+    explorerNote:
+      'Açılışın burada yok mu? Gezgin 3.810 açılış bilir, hamle sırası değişse de tanır ve seviyeye göre istatistik verir.',
   },
 
   game: {
@@ -1320,6 +1340,7 @@ export const tr: Traduction = {
     bestReturn: 'Şu anda en çok kazandıran',
     tierNamed: 'Basamak',
     eloAndAbove: '{min} Elo ve üzeri',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} kaldıraç, getiri sırasıyla',
     practise: 'Uygulamaya geçir',
     practiseHint:
@@ -1334,6 +1355,7 @@ export const tr: Traduction = {
     inGameSpeed: '({cadence}, oyun: {parties})',
     inGameSpeedOne: '({cadence}, oyun: {parties})',
     provisionalLeft: '— henüz geçici: kesinleşmesi için en az {n} oyun',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3166,8 +3188,106 @@ export const tr: Traduction = {
   },
 
   arbitrage: {
+    title: 'Hakemlik notları',
     paceRapid: 'Hızlı',
     paceBlitz: 'Yıldırım',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Bir oyunu sonuna kadar götürmek',
+    },
+    'pieces-en-prise': {
+      nom: 'Artık taş hediye etmemek',
+    },
+    'voir-ladversaire': {
+      nom: 'Rakibin ne hazırladığını görmek',
+    },
+    'un-plan': {
+      nom: 'Planla oynamak',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Açık sütunlar',
+        },
+        'l-avant-poste': {
+          titre: 'İleri karakol',
+        },
+      },
+    },
+    technique: {
+      nom: 'Kazanca çevirmek ve direnmek',
+    },
+    prophylaxie: {
+      nom: 'İlerlemeden önce önlemek',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Hiçbir şeyi asılı bırakmamak',
+      consigne:
+        'Her hamleden önce taşlarını gözden geçir: hangileri saldırı altında ve neyle. Cevabı bulmadan oynama.',
+      aRegarder:
+        'Yorum asılı bir taştan söz ettiğinde, senin ya da rakibin, tema kendini gösteriyor demektir.',
+    },
+    fourchettes: {
+      nom: 'Çatallar',
+      consigne:
+        'Bir atın aynı anda iki taşa ulaşacağı kareleri ara, seninkilere de rakibinkilere de. Vezirler ve piyonlar da çatal atar.',
+      aRegarder: 'Aynı renk karelerde, aralarında bir at hamlesi olan taş çiftlerini bul.',
+    },
+    clouages: {
+      nom: 'Açmazlar ve şişler',
+      consigne:
+        'Ağır taşlarını rakibinkilerle aynı hatta diz; kendi taşlarını şahının ya da vezirinin önüne dizme.',
+      aRegarder: 'Rakip şah ve vezirin durduğu çaprazlar ve sütunlar: açmazlar orada doğar.',
+    },
+    couloir: {
+      nom: 'Son yatay',
+      consigne:
+        'İki son yatayı da izle: onunkine girmek, seninkinde sıkışmamak için. Şahına erkenden bir kaçış karesi aç.',
+      aRegarder: 'Her ağır taş değişiminden sonra sekizinci yatayı kimin tuttuğunu sor.',
+    },
+    developpement: {
+      nom: 'Bütün taşları çıkarmak',
+      consigne:
+        'Merkeze bir piyon, sonra her hamlede yeni bir taş; ta ki hepsi çıkana ve şah güvende olana dek. Hiçbir taş iki kez oynamasın.',
+      aRegarder:
+        'Onuncu hamlede gelişmiş taşlarını say. Sekiz mükemmel; dörtse bir sonraki çalışmanın teması da bu.',
+    },
+    colonnes: {
+      nom: 'Açık sütunlar',
+      consigne:
+        'Piyonsuz sütunu bul ve oraya bir kale koy. Sonra ikincisini arkasına, ardından yedinci yataya gir.',
+      aRegarder: 'Piyon yapısı: açık sütun zaten orada çizili, hesaplanacak bir şey yok.',
+    },
+    'avant-poste': {
+      nom: 'İleri karakol',
+      consigne:
+        'Hiçbir rakip piyonun saldıramayacağı ileri bir kare bul ve oraya bir at yerleştir. Sonuna kadar orada kalır.',
+      aRegarder:
+        'Rakibin geri kalmış piyonlarının önündeki kareler ve yapısının tamamen bıraktığı kareler.',
+    },
+    'roi-expose': {
+      nom: 'Şaha saldırmak',
+      consigne:
+        'Saldırıya geçmeden önce saldıranları ve savunanları say. İkiye karşı üç yeter; üçe karşı iki asla işe yaramaz.',
+      aRegarder: 'Piyon sığınağı: şahın önünde bir kare açılır açılmaz tema oradadır.',
+    },
+    'pion-passe': {
+      nom: 'Geçer piyon',
+      consigne:
+        'Çoğunlukta olduğun kanatta geçer piyon yarat, sür ve kaleni arkasına koy. Rakibinkini bir atla durdur.',
+      aRegarder:
+        'Vezirler gidince her kanattaki piyonları say: çoğunluk hangi tarafta oynayacağını söyler.',
+    },
+    'deux-faiblesses': {
+      nom: 'İki zayıflık ilkesi',
+      consigne:
+        'İlk zayıflığı sabitle, sonra öbür uçta ikinci bir cephe aç. Savunma ikisini birden tutamaz.',
+      aRegarder:
+        'İki tarafın izole, çift ve geri kalmış piyonları: sabitlenen zayıflıklar bunlardır.',
+    },
   },
 
   creditsNotes: {
@@ -3208,16 +3328,34 @@ export const tr: Traduction = {
         theme: 'Kapana kısılmış taş',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Açık sütunlar',
+      },
+      'avant-poste': {
+        title: 'İleri karakol',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Geçer piyon',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — satranç öğren, oyna, geliş',
+    ogTitle: 'Le Coup Parfait — satranç, sonunda açıklandı',
     androidApp: 'Android uygulaması',
+    privacy: 'Gizlilik politikası',
     deleteAccount: 'Hesabını sil',
     installDesktop: 'Bilgisayara yükle',
     about: 'Hakkında',
     admin: 'Yönetim',
     friends: 'Arkadaşlar',
     analysis: 'Bir oyunu analiz et',
+    sharedAnalysis: 'Analiz edilmiş bir oyun',
+    listen: 'Programı dinle',
     learn: 'Öğren',
     levelTest: 'Seviye testi',
     tier: 'Kademen',
@@ -3230,17 +3368,27 @@ export const tr: Traduction = {
     credits: 'Katkılar ve lisanslar',
     editor: 'Konum düzenleyici',
     train: 'Antrenman',
+    study: 'Etüt',
     studies: 'Etütler',
     endgames: 'Oyun sonları',
     glossary: 'Sözlük',
+    opponents: 'Yapay rakipler',
+    playFriend: 'Birine karşı oyna',
+    playLichess: "Lichess'ten birine karşı",
     play: 'Oyna',
+    local: 'Aynı ekranda',
     computer: 'Bilgisayara karşı',
     computerDesc: 'Yirmi beş seviye: ilk hamleden büyükustaya.',
+    liveGame: 'Canlı oyun',
+    lesson: 'Öğretici oyun',
     watch: 'Bir oyun izle',
+    watchSomeone: 'Oyun: {pseudo}',
     forgotten: 'Unutulan parola',
     elo: 'Elo hesaplayıcı',
+    arbitration: 'Hakemlik notları',
     tools: 'Araçlar',
     draw: 'Kura',
+    stakes: 'Açılışlarda asıl mesele',
     openings: 'Açılışlar',
     more: 'Daha fazla',
     settings: 'Tercihler',
@@ -3249,8 +3397,10 @@ export const tr: Traduction = {
     duel: 'Bulmaca düellosu',
     reset: 'Yeni şifre',
     stats: 'İstatistikler',
+    tournament: 'Turnuva',
     tournaments: 'Turnuvalar',
     computerTournament: 'Bilgisayara karşı turnuva',
+    verify: 'Adres onayı',
     vision: 'Tahta görüşü',
     lessonNotFound: 'Ders bulunamadı',
   },
@@ -3496,6 +3646,7 @@ export const tr: Traduction = {
     tryAgain: 'Birazdan yeniden dene.',
     serverDown: 'Sunucuya ulaşılamıyor.',
     modeComputer: 'Bilgisayara karşı',
+    modeTournament: 'Turnuva',
     modeCorrespondence: 'Yazışmalı',
     paceRapid: 'Hızlı',
     paceClassical: 'Klasik',
@@ -3568,6 +3719,7 @@ export const tr: Traduction = {
     moveNumber: 'Hamle {n}',
     moveNumberLower: 'hamle {n}',
     by: 'yazan: {nom}',
+    assistant: 'Asistan',
     evaluation: 'Değerlendirme: {valeur}',
     gamesShort: '{n} o.',
     white: 'Beyaz',

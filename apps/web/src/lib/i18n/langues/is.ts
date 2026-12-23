@@ -761,6 +761,7 @@ export const is: Traduction = {
   },
 
   confidentialite: {
+    title: 'Persónuverndarstefna',
     notificationsTitle: 'Tilkynningar',
     deleteTitle: 'Eyða aðganginum þínum',
   },
@@ -825,6 +826,26 @@ export const is: Traduction = {
     alreadyDone: 'Þetta var þegar búið',
     confirmed: 'Netfang staðfest',
     accountWorks: 'Reikningurinn virkar: aðeins á eftir að staðfesta netfangið.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Byrjanir ({n}) skýrðar út frá markmiði en ekki afbrigðum: hugmyndin, peðastaðan, áætlun beggja og gildran í fyrstu tíu leikjunum.',
+    afterE4: 'Eftir 1.e4',
+    afterE4Sub: 'Miðborðið tekið strax, og sex leiðir til að svara.',
+    afterD4: 'Eftir 1.d4',
+    afterD4Sub: 'Hægara, lokaðra, með áætlanir til þrjátíu leikja.',
+    noCentrePawn: 'Ekkert peð á miðborðinu',
+    noCentrePawnSub: 'Enski leikurinn og Réti: miðborðinu er stýrt úr fjarlægð með mönnum.',
+    title: 'Um hvað byrjanir snúast',
+    intro:
+      'Engin afbrigði til að læra utan að. Tíu leikir af fræðum gagnast ekki ef þú veist ekki hvað þú vilt í þeim ellefta, og mótherjinn yfirgefur bókina nær alltaf í þeim fjórða. Eftir stendur áætlunin: þrjár setningar á byrjun, og hún gildir alla skákina.',
+    searchPlaceholder: 'Leita að byrjun, ECO-kóða, gildru…',
+    searchAria: 'Leita í byrjanaspjöldum',
+    noMatch:
+      'Ekkert spjald passar við „{recherche}“. Könnuðurinn þekkir allar 3.810 nefndar byrjanir.',
+    explorerNote:
+      'Er byrjunin þín ekki hér? Könnuðurinn þekkir 3.810, ber kennsl á þær þótt leikjaröð breytist og sýnir tölfræði eftir styrkleika.',
   },
 
   game: {
@@ -1264,6 +1285,7 @@ export const is: Traduction = {
     bestReturn: 'Það sem skilar mestu núna',
     tierNamed: 'Þrep',
     eloAndAbove: '{min} Elo og yfir',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} atriði, eftir ávinningi',
     practise: 'Í framkvæmd',
     practiseHint:
@@ -1278,6 +1300,7 @@ export const is: Traduction = {
     inGameSpeed: '({cadence}, skákir: {parties})',
     inGameSpeedOne: '({cadence}, skákir: {parties})',
     provisionalLeft: '— enn til bráðabirgða: minnst {n} skákir í viðbót',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3095,8 +3118,106 @@ export const is: Traduction = {
   },
 
   arbitrage: {
+    title: 'Minnisblað skákstjóra',
     paceRapid: 'Atskák',
     paceBlitz: 'Hraðskák',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Komast í gegnum heila skák',
+    },
+    'pieces-en-prise': {
+      nom: 'Hætta að gefa menn',
+    },
+    'voir-ladversaire': {
+      nom: 'Sjá hvað mótherjinn undirbýr',
+    },
+    'un-plan': {
+      nom: 'Tefla með áætlun',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Opnar línur',
+        },
+        'l-avant-poste': {
+          titre: 'Framvörðurinn',
+        },
+      },
+    },
+    technique: {
+      nom: 'Nýta og verjast',
+    },
+    prophylaxie: {
+      nom: 'Fyrirbyggja áður en sótt er',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Skilja ekkert eftir óvaldað',
+      consigne:
+        'Farðu yfir mennina þína fyrir hvern leik: á hverja er ráðist, og með hverju? Ekki leika fyrr en svarið er komið.',
+      aRegarder:
+        'Í hvert sinn sem skýringin nefnir óvaldaðan mann, þinn eða mótherjans, birtist þemað.',
+    },
+    fourchettes: {
+      nom: 'Gafflar',
+      consigne:
+        'Leitaðu að reitum þar sem riddari nær tveimur mönnum í einu, þínum eða mótherjans. Drottningar og peð gera líka gaffla.',
+      aRegarder: 'Taktu eftir pörum manna á samlitum reitum með riddarastökk á milli.',
+    },
+    clouages: {
+      nom: 'Leppanir og teinar',
+      consigne:
+        'Stilltu þungu mönnunum þínum í línu við menn mótherjans og forðastu að raða þínum fyrir framan kónginn eða drottninguna þína.',
+      aRegarder:
+        'Skálínurnar og línurnar þar sem kóngur og drottning mótherjans standa: þar verða leppanir til.',
+    },
+    couloir: {
+      nom: 'Aftasta röðin',
+      consigne:
+        'Fylgstu með báðum öftustu röðunum: hans til að komast inn, þinni til að lokast ekki inni. Loftgat fyrir kónginn, snemma.',
+      aRegarder: 'Eftir hver uppskipti þungra manna skaltu spyrja hver ráði áttundu röðinni.',
+    },
+    developpement: {
+      nom: 'Koma öllum mönnum út',
+      consigne:
+        'Peð á miðborðið, svo nýr maður í hverjum leik þar til allt er komið út og kóngurinn öruggur. Enginn maður tvisvar.',
+      aRegarder:
+        'Teldu mennina sem eru komnir út í tíunda leik. Átta er frábært; séu þeir fjórir er þetta líka þema næsta tíma.',
+    },
+    colonnes: {
+      nom: 'Opnar línur',
+      consigne:
+        'Finndu línuna án peða og settu hrók þangað. Svo hinn á bak við, og farðu inn á sjöundu röðina.',
+      aRegarder: 'Peðastaðan: opna línan er þegar teiknuð þar, ekkert þarf að reikna.',
+    },
+    'avant-poste': {
+      nom: 'Framvörðurinn',
+      consigne:
+        'Finndu framskotinn reit sem ekkert peð mótherjans getur ráðist á og settu riddara þangað. Hann verður þar til loka.',
+      aRegarder:
+        'Reitirnir fyrir framan bakstæð peð mótherjans og þeir sem peðastaða hans hefur gefið eftir fyrir fullt og allt.',
+    },
+    'roi-expose': {
+      nom: 'Sókn að kóngi',
+      consigne:
+        'Teldu sóknarmenn og varnarmenn fyrir sóknina. Þrír gegn tveimur dugar; tveir gegn þremur gengur aldrei.',
+      aRegarder: 'Peðaskjólið: um leið og reitur opnast fyrir framan kónginn er þemað komið.',
+    },
+    'pion-passe': {
+      nom: 'Frípeðið',
+      consigne:
+        'Búðu til frípeð þar sem þú hefur meirihluta, ýttu því áfram og settu hrókinn fyrir aftan. Stöðvaðu hans með riddara.',
+      aRegarder:
+        'Þegar drottningarnar hverfa skaltu telja peðin á hvorum væng: meirihlutinn segir hvar á að tefla.',
+    },
+    'deux-faiblesses': {
+      nom: 'Reglan um tvo veikleika',
+      consigne:
+        'Festu fyrsta veikleikann og opnaðu svo aðra víglínu á hinum endanum. Vörnin ræður ekki við báða.',
+      aRegarder: 'Stök, tvípeð og bakstæð peð beggja: þetta eru veikleikarnir sem menn festa.',
+    },
   },
 
   creditsNotes: {
@@ -3137,16 +3258,34 @@ export const is: Traduction = {
         theme: 'Innilokaður maður',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Opnar línur',
+      },
+      'avant-poste': {
+        title: 'Framvörðurinn',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Frípeðið',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lærðu, tefldu og bættu þig í skák',
+    ogTitle: 'Le Coup Parfait — skákin, loksins útskýrð',
     androidApp: 'Android-forritið',
+    privacy: 'Persónuverndarstefna',
     deleteAccount: 'Eyða aðganginum þínum',
     installDesktop: 'Setja upp á tölvunni',
     about: 'Um vefinn',
     admin: 'Stjórnun',
     friends: 'Vinir',
     analysis: 'Greina skák',
+    sharedAnalysis: 'Greind skák',
+    listen: 'Hlusta á námsefnið',
     learn: 'Læra',
     levelTest: 'Getupróf',
     tier: 'Þrepið þitt',
@@ -3159,17 +3298,27 @@ export const is: Traduction = {
     credits: 'Þakkir og leyfi',
     editor: 'Stöðuritill',
     train: 'Þjálfun',
+    study: 'Rannsókn',
     studies: 'Rannsóknir',
     endgames: 'Endatöfl',
     glossary: 'Orðasafn',
+    opponents: 'Gervimótherjarnir',
+    playFriend: 'Tefla við einhvern',
+    playLichess: 'Gegn skákmanni á Lichess',
     play: 'Tefla',
+    local: 'Sami skjár',
     computer: 'Gegn tölvunni',
     computerDesc: 'Stilltir andstæðingar, frá allra fyrsta leik upp í stórmeistara.',
+    liveGame: 'Skák í beinni',
+    lesson: 'Kennsluskák',
     watch: 'Horfa á skák',
+    watchSomeone: 'Skák: {pseudo}',
     forgotten: 'Gleymt lykilorð',
     elo: 'Elo-reiknivél',
+    arbitration: 'Minnisblað skákstjóra',
     tools: 'Verkfæri',
     draw: 'Hlutkesti',
+    stakes: 'Um hvað byrjanir snúast',
     openings: 'Byrjanir',
     more: 'Meira',
     settings: 'Stillingar',
@@ -3178,8 +3327,10 @@ export const is: Traduction = {
     duel: 'Þrautaeinvígi',
     reset: 'Nýtt lykilorð',
     stats: 'Tölfræði',
+    tournament: 'Mót',
     tournaments: 'Mót',
     computerTournament: 'Mót gegn tölvunni',
+    verify: 'Staðfesting netfangs',
     vision: 'Borðsýn',
     lessonNotFound: 'Kennslan fannst ekki',
   },
@@ -3426,6 +3577,7 @@ export const is: Traduction = {
     tryAgain: 'Reyndu aftur eftir smástund.',
     serverDown: 'Ekki næst í þjóninn.',
     modeComputer: 'Gegn tölvunni',
+    modeTournament: 'Mót',
     modeCorrespondence: 'Bréfskák',
     paceRapid: 'Atskák',
     paceClassical: 'Kappskák',
@@ -3498,6 +3650,7 @@ export const is: Traduction = {
     moveNumber: 'Leikur {n}',
     moveNumberLower: 'leikur {n}',
     by: 'eftir {nom}',
+    assistant: 'Aðstoðarmaður',
     evaluation: 'Mat: {valeur}',
     gamesShort: '{n} sk.',
     white: 'Hvítur',

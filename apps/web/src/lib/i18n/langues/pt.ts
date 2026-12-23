@@ -804,6 +804,7 @@ export const pt: Traduction = {
   },
 
   confidentialite: {
+    title: 'Política de privacidade',
     notificationsTitle: 'Notificações',
     deleteTitle: 'Excluir sua conta',
   },
@@ -869,6 +870,26 @@ export const pt: Traduction = {
     alreadyDone: 'Já estava feito',
     confirmed: 'Endereço confirmado',
     accountWorks: 'Sua conta funciona: só falta confirmar o endereço.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} aberturas explicadas pelo que buscam, e não pelas variantes: a ideia, a estrutura de peões, o plano de cada lado e a armadilha dos dez primeiros lances.',
+    afterE4: 'Depois de 1.e4',
+    afterE4Sub: 'O centro tomado de imediato, e as seis formas de responder.',
+    afterD4: 'Depois de 1.d4',
+    afterD4Sub: 'Mais lento, mais fechado, com planos que duram trinta lances.',
+    noCentrePawn: 'Sem peão no centro',
+    noCentrePawnSub: 'A inglesa e a Réti: o centro é controlado de longe, com peças.',
+    title: 'O que está em jogo nas aberturas',
+    intro:
+      'Nenhuma variante para decorar. Saber dez lances de teoria não adianta se no décimo primeiro você não sabe o que busca, e o rival quase sempre sai do livro no quarto. O que fica é o plano: cabe em três frases por abertura e vale para a partida inteira.',
+    searchPlaceholder: 'Buscar uma abertura, um código ECO, uma armadilha…',
+    searchAria: 'Buscar nas fichas de aberturas',
+    noMatch:
+      'Nenhuma ficha corresponde a “{recherche}”. O explorador conhece as 3.810 aberturas com nome.',
+    explorerNote:
+      'Sua abertura não está aqui? O explorador conhece 3.810, reconhece por transposição e dá estatísticas por faixa de nível.',
   },
 
   game: {
@@ -1346,6 +1367,7 @@ export const pt: Traduction = {
     bestReturn: 'O que mais rende agora',
     tierNamed: 'Nível',
     eloAndAbove: '{min} Elo ou mais',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} alavancas, por ordem de retorno',
     practise: 'Colocar em prática',
     practiseHint:
@@ -1360,6 +1382,7 @@ export const pt: Traduction = {
     inGameSpeed: '({cadence}, partidas: {parties})',
     inGameSpeedOne: '({cadence}, partidas: {parties})',
     provisionalLeft: '— ainda provisório: faltam pelo menos {n} partidas para estabilizar',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3216,8 +3239,109 @@ export const pt: Traduction = {
   },
 
   arbitrage: {
+    title: 'Guia de arbitragem',
     paceRapid: 'Rápida',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Chegar ao fim de uma partida',
+    },
+    'pieces-en-prise': {
+      nom: 'Não entregar mais peças',
+    },
+    'voir-ladversaire': {
+      nom: 'Ver o que o adversário prepara',
+    },
+    'un-plan': {
+      nom: 'Jogar com um plano',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'As colunas abertas',
+        },
+        'l-avant-poste': {
+          titre: 'O posto avançado',
+        },
+      },
+    },
+    technique: {
+      nom: 'Converter e segurar',
+    },
+    prophylaxie: {
+      nom: 'Prevenir antes de avançar',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Não deixar nada pendurado',
+      consigne:
+        'Antes de cada lance, repasse suas peças: quais estão atacadas, e por quê. Só jogue depois de responder.',
+      aRegarder:
+        'Sempre que o comentário fala de uma peça pendurada, sua ou do rival, é o tema aparecendo.',
+    },
+    fourchettes: {
+      nom: 'Os garfos',
+      consigne:
+        'Procure as casas de onde um cavalo alcançaria duas peças ao mesmo tempo, suas ou do rival. Damas e peões também fazem garfos.',
+      aRegarder: 'Repare nos pares de peças em casas da mesma cor, a um salto de cavalo.',
+    },
+    clouages: {
+      nom: 'Cravadas e espetos',
+      consigne:
+        'Alinhe suas peças pesadas com as do rival e evite alinhar as suas na frente do seu rei ou da sua dama.',
+      aRegarder:
+        'As diagonais e colunas onde estão o rei e a dama do rival: é ali que nascem as cravadas.',
+    },
+    couloir: {
+      nom: 'A última fileira',
+      consigne:
+        'Vigie as duas últimas fileiras: a do rival para entrar, a sua para não ficar preso. Cedo, uma casa de fuga para o rei.',
+      aRegarder: 'Depois de cada troca de peças pesadas, pergunte quem controla a oitava fileira.',
+    },
+    developpement: {
+      nom: 'Desenvolver todas as peças',
+      consigne:
+        'Um peão no centro e depois uma peça nova a cada lance, até tudo sair e o rei ficar seguro. Nenhuma peça duas vezes.',
+      aRegarder:
+        'Conte as peças desenvolvidas no lance dez. Oito é excelente; com quatro, este será também o tema da próxima sessão.',
+    },
+    colonnes: {
+      nom: 'As colunas abertas',
+      consigne:
+        'Ache a coluna sem peões e ponha uma torre nela. Depois a segunda atrás da primeira, e entre na sétima fileira.',
+      aRegarder:
+        'A estrutura de peões: a coluna aberta já está desenhada nela, não há nada a calcular.',
+    },
+    'avant-poste': {
+      nom: 'O posto avançado',
+      consigne:
+        'Procure uma casa avançada que nenhum peão rival possa atacar e instale um cavalo. Ele ficará ali até o fim.',
+      aRegarder:
+        'As casas na frente dos peões atrasados do rival e as que a estrutura dele abandonou de vez.',
+    },
+    'roi-expose': {
+      nom: 'Atacar o rei',
+      consigne:
+        'Antes de atacar, conte atacantes e defensores. Três contra dois basta; dois contra três nunca dá certo.',
+      aRegarder:
+        'O abrigo de peões do rival: assim que uma casa se abre na frente do rei, o tema está ali.',
+    },
+    'pion-passe': {
+      nom: 'O peão passado',
+      consigne:
+        'Crie um peão passado onde você tem maioria, avance-o e ponha a torre atrás. Bloqueie o do rival com um cavalo.',
+      aRegarder:
+        'Assim que as damas saem, conte os peões de cada ala: a maioria diz de que lado jogar.',
+    },
+    'deux-faiblesses': {
+      nom: 'O princípio das duas fraquezas',
+      consigne:
+        'Fixe uma primeira fraqueza e abra uma segunda frente na outra ponta. A defesa não consegue cobrir as duas.',
+      aRegarder:
+        'Os peões isolados, dobrados e atrasados dos dois lados: são essas as fraquezas a fixar.',
+    },
   },
 
   creditsNotes: {
@@ -3258,16 +3382,34 @@ export const pt: Traduction = {
         theme: 'Peça presa',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'As colunas abertas',
+      },
+      'avant-poste': {
+        title: 'O posto avançado',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'O peão passado',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — aprender, jogar e melhorar no xadrez',
+    ogTitle: 'Le Coup Parfait — o xadrez, enfim explicado',
     androidApp: 'O aplicativo Android',
+    privacy: 'Política de privacidade',
     deleteAccount: 'Excluir sua conta',
     installDesktop: 'Instalar no computador',
     about: 'Sobre',
     admin: 'Administração',
     friends: 'Amigos',
     analysis: 'Analisar uma partida',
+    sharedAnalysis: 'Uma partida analisada',
+    listen: 'Ouvir o programa',
     learn: 'Aprender',
     levelTest: 'Teste de nível',
     tier: 'Seu nível',
@@ -3280,17 +3422,27 @@ export const pt: Traduction = {
     credits: 'Créditos e licenças',
     editor: 'Editor de posições',
     train: 'Treinar',
+    study: 'Estudo',
     studies: 'Estudos',
     endgames: 'Finais',
     glossary: 'Glossário',
+    opponents: 'Os adversários artificiais',
+    playFriend: 'Jogar contra alguém',
+    playLichess: 'Contra alguém do Lichess',
     play: 'Jogar',
+    local: 'Na mesma tela',
     computer: 'Contra o computador',
     computerDesc: 'Vinte e cinco níveis, do primeiro lance ao grande mestre.',
+    liveGame: 'Partida ao vivo',
+    lesson: 'Sessão de aprendizado',
     watch: 'Assistir a uma partida',
+    watchSomeone: 'Partida de {pseudo}',
     forgotten: 'Senha esquecida',
     elo: 'Calculadora de Elo',
+    arbitration: 'Guia de arbitragem',
     tools: 'Ferramentas',
     draw: 'Sorteio',
+    stakes: 'O que está em jogo nas aberturas',
     openings: 'Aberturas',
     more: 'Mais',
     settings: 'Preferências',
@@ -3299,8 +3451,10 @@ export const pt: Traduction = {
     duel: 'Duelo de puzzles',
     reset: 'Nova senha',
     stats: 'Estatísticas',
+    tournament: 'Torneio',
     tournaments: 'Torneios',
     computerTournament: 'Torneio contra o computador',
+    verify: 'Confirmação do endereço',
     vision: 'Visão',
     lessonNotFound: 'Lição não encontrada',
   },
@@ -3550,6 +3704,7 @@ export const pt: Traduction = {
     tryAgain: 'Tente de novo daqui a pouco.',
     serverDown: 'Não foi possível contatar o servidor.',
     modeComputer: 'Contra o computador',
+    modeTournament: 'Torneio',
     modeCorrespondence: 'Correspondência',
     paceRapid: 'Rápida',
     paceClassical: 'Clássica',
@@ -3622,6 +3777,7 @@ export const pt: Traduction = {
     moveNumber: 'Lance {n}',
     moveNumberLower: 'lance {n}',
     by: 'por {nom}',
+    assistant: 'Assistente',
     evaluation: 'Avaliação: {valeur}',
     gamesShort: '{n} p.',
     white: 'Brancas',

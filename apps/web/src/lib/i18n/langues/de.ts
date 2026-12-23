@@ -814,6 +814,7 @@ export const de: Traduction = {
   },
 
   confidentialite: {
+    title: 'Datenschutzerklärung',
     notificationsTitle: 'Mitteilungen',
     deleteTitle: 'Dein Konto löschen',
   },
@@ -879,6 +880,26 @@ export const de: Traduction = {
     alreadyDone: 'Das war schon erledigt',
     confirmed: 'Adresse bestätigt',
     accountWorks: 'Dein Konto funktioniert: Nur die Adresse ist noch zu bestätigen.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} Eröffnungen, erklärt durch ihr Ziel statt durch Varianten: die Idee, die Bauernstruktur, der Plan jeder Seite und die Falle in den ersten zehn Zügen.',
+    afterE4: 'Nach 1.e4',
+    afterE4Sub: 'Das Zentrum sofort besetzt, und sechs Arten zu antworten.',
+    afterD4: 'Nach 1.d4',
+    afterD4Sub: 'Langsamer, geschlossener, mit Plänen über dreißig Züge.',
+    noCentrePawn: 'Kein Bauer im Zentrum',
+    noCentrePawnSub: 'Englisch und Réti: Das Zentrum wird aus der Ferne mit Figuren kontrolliert.',
+    title: 'Worum es in den Eröffnungen geht',
+    intro:
+      'Keine Variante zum Auswendiglernen. Zehn Züge Theorie nützen nichts, wenn du im elften nicht weißt, was du willst, und der Gegner verlässt das Buch fast immer im vierten. Was bleibt, ist der Plan: Er passt in drei Sätze je Eröffnung und gilt für die ganze Partie.',
+    searchPlaceholder: 'Eröffnung, ECO-Code oder Falle suchen…',
+    searchAria: 'In den Eröffnungsblättern suchen',
+    noMatch:
+      'Kein Blatt passt zu „{recherche}“. Der Explorer kennt alle 3810 benannten Eröffnungen.',
+    explorerNote:
+      'Deine Eröffnung fehlt? Der Explorer kennt 3810, erkennt sie auch durch Zugumstellung und zeigt Statistiken nach Spielstärke.',
   },
 
   game: {
@@ -1363,6 +1384,7 @@ export const de: Traduction = {
     bestReturn: 'Was sich jetzt am meisten lohnt',
     tierNamed: 'Stufe',
     eloAndAbove: 'ab {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} Hebel, nach Ertrag geordnet',
     practise: 'In die Praxis umsetzen',
     practiseHint:
@@ -1377,6 +1399,7 @@ export const de: Traduction = {
     inGameSpeed: '({cadence}, Partien: {parties})',
     inGameSpeedOne: '({cadence}, Partien: {parties})',
     provisionalLeft: '— noch vorläufig: mindestens {n} Partien bis zur festen Zahl',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3251,8 +3274,109 @@ export const de: Traduction = {
   },
 
   arbitrage: {
+    title: 'Schiedsrichter-Merkblatt',
     paceRapid: 'Schnellschach',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Eine ganze Partie durchhalten',
+    },
+    'pieces-en-prise': {
+      nom: 'Keine Figuren mehr verschenken',
+    },
+    'voir-ladversaire': {
+      nom: 'Sehen, was der Gegner vorhat',
+    },
+    'un-plan': {
+      nom: 'Mit einem Plan spielen',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Offene Linien',
+        },
+        'l-avant-poste': {
+          titre: 'Der Vorposten',
+        },
+      },
+    },
+    technique: {
+      nom: 'Verwerten und standhalten',
+    },
+    prophylaxie: {
+      nom: 'Vorbeugen vor dem Vorgehen',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Nichts hängen lassen',
+      consigne:
+        'Geh vor jedem Zug deine Figuren durch: Welche sind angegriffen, und wovon? Zieh erst, wenn du die Antwort hast.',
+      aRegarder:
+        'Sobald der Kommentar von einer hängenden Figur spricht, deiner oder seiner, zeigt sich das Thema.',
+    },
+    fourchettes: {
+      nom: 'Gabeln',
+      consigne:
+        'Such Felder, von denen ein Springer zwei Figuren zugleich erreicht, deine wie die gegnerischen. Auch Damen und Bauern geben Gabeln.',
+      aRegarder:
+        'Achte auf Figurenpaare auf gleichfarbigen Feldern, einen Springerzug voneinander entfernt.',
+    },
+    clouages: {
+      nom: 'Fesselungen und Spieße',
+      consigne:
+        'Stell deine Schwerfiguren auf eine Linie mit den gegnerischen und stell deine nicht vor deinen König oder deine Dame.',
+      aRegarder:
+        'Die Diagonalen und Linien, auf denen König und Dame des Gegners stehen: Dort entstehen Fesselungen.',
+    },
+    couloir: {
+      nom: 'Die Grundreihe',
+      consigne:
+        'Behalte beide Grundreihen im Blick: seine zum Eindringen, deine, um nicht eingesperrt zu werden. Früh ein Luftloch für den König.',
+      aRegarder: 'Frag dich nach jedem Tausch von Schwerfiguren, wer die achte Reihe beherrscht.',
+    },
+    developpement: {
+      nom: 'Alle Figuren entwickeln',
+      consigne:
+        'Ein Bauer ins Zentrum, dann mit jedem Zug eine neue Figur, bis alles draußen und der König sicher ist. Keine Figur zweimal.',
+      aRegarder:
+        'Zähl im zehnten Zug deine entwickelten Figuren. Acht sind hervorragend; bei vier bleibt es auch nächstes Mal bei diesem Thema.',
+    },
+    colonnes: {
+      nom: 'Offene Linien',
+      consigne:
+        'Finde die Linie ohne Bauern und stell einen Turm darauf. Dann den zweiten dahinter, und dring auf die siebte Reihe ein.',
+      aRegarder:
+        'Die Bauernstruktur: Die offene Linie ist darin schon vorgezeichnet, zu rechnen gibt es nichts.',
+    },
+    'avant-poste': {
+      nom: 'Der Vorposten',
+      consigne:
+        'Such ein vorgeschobenes Feld, das kein gegnerischer Bauer angreifen kann, und setz einen Springer darauf. Dort bleibt er bis zum Schluss.',
+      aRegarder:
+        'Die Felder vor den rückständigen Bauern des Gegners und die, die seine Struktur endgültig aufgegeben hat.',
+    },
+    'roi-expose': {
+      nom: 'Den König angreifen',
+      consigne:
+        'Zähl vor dem Angriff Angreifer und Verteidiger. Drei gegen zwei reicht; zwei gegen drei klappt nie.',
+      aRegarder: 'Sein Bauernschutz: Sobald sich ein Feld vor dem König öffnet, ist das Thema da.',
+    },
+    'pion-passe': {
+      nom: 'Der Freibauer',
+      consigne:
+        'Bilde einen Freibauern, wo du die Mehrheit hast, schieb ihn vor und stell den Turm dahinter. Den gegnerischen blockiert ein Springer.',
+      aRegarder:
+        'Sobald die Damen weg sind, zähl die Bauern auf jedem Flügel: Die Mehrheit sagt, wo du spielst.',
+    },
+    'deux-faiblesses': {
+      nom: 'Das Prinzip der zwei Schwächen',
+      consigne:
+        'Leg eine erste Schwäche fest und eröffne dann am anderen Ende eine zweite Front. Beides kann die Verteidigung nicht decken.',
+      aRegarder:
+        'Isolierte, doppelte und rückständige Bauern auf beiden Seiten: Das sind die Schwächen, die man festlegt.',
+    },
   },
 
   creditsNotes: {
@@ -3293,16 +3417,34 @@ export const de: Traduction = {
         theme: 'Gefangene Figur',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Offene Linien',
+      },
+      'avant-poste': {
+        title: 'Der Vorposten',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Der Freibauer',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — Schach lernen, spielen, besser werden',
+    ogTitle: 'Le Coup Parfait — Schach, endlich erklärt',
     androidApp: 'Die Android-App',
+    privacy: 'Datenschutzerklärung',
     deleteAccount: 'Dein Konto löschen',
     installDesktop: 'Auf dem Computer installieren',
     about: 'Über',
     admin: 'Verwaltung',
     friends: 'Freunde',
     analysis: 'Eine Partie analysieren',
+    sharedAnalysis: 'Eine analysierte Partie',
+    listen: 'Lehrgang anhören',
     learn: 'Lernen',
     levelTest: 'Einstufungstest',
     tier: 'Deine Stufe',
@@ -3315,17 +3457,27 @@ export const de: Traduction = {
     credits: 'Danksagungen & Lizenzen',
     editor: 'Stellungseditor',
     train: 'Trainieren',
+    study: 'Studie',
     studies: 'Studien',
     endgames: 'Endspiele',
     glossary: 'Glossar',
+    opponents: 'Die künstlichen Gegner',
+    playFriend: 'Gegen jemanden spielen',
+    playLichess: 'Gegen jemanden auf Lichess',
     play: 'Spielen',
+    local: 'Am selben Bildschirm',
     computer: 'Gegen den Computer',
     computerDesc: 'Fünfundzwanzig Stufen, vom allerersten Zug bis zum Großmeister.',
+    liveGame: 'Laufende Partie',
+    lesson: 'Übungspartie mit Thema',
     watch: 'Eine Partie zuschauen',
+    watchSomeone: 'Partie von {pseudo}',
     forgotten: 'Passwort vergessen',
     elo: 'Elo-Rechner',
+    arbitration: 'Schiedsrichter-Merkblatt',
     tools: 'Werkzeuge',
     draw: 'Auslosung',
+    stakes: 'Worum es in den Eröffnungen geht',
     openings: 'Eröffnungen',
     more: 'Mehr',
     settings: 'Einstellungen',
@@ -3334,8 +3486,10 @@ export const de: Traduction = {
     duel: 'Aufgabenduell',
     reset: 'Neues Passwort',
     stats: 'Statistiken',
+    tournament: 'Turnier',
     tournaments: 'Turniere',
     computerTournament: 'Turnier gegen den Computer',
+    verify: 'Bestätigung der Adresse',
     vision: 'Brettblick',
     lessonNotFound: 'Lektion nicht gefunden',
   },
@@ -3585,6 +3739,7 @@ export const de: Traduction = {
     tryAgain: 'Versuch es gleich noch einmal.',
     serverDown: 'Der Server ist nicht erreichbar.',
     modeComputer: 'Gegen den Computer',
+    modeTournament: 'Turnier',
     modeCorrespondence: 'Fernschach',
     paceRapid: 'Schnellschach',
     paceClassical: 'Klassisch',
@@ -3658,6 +3813,7 @@ export const de: Traduction = {
     moveNumber: 'Zug {n}',
     moveNumberLower: 'Zug {n}',
     by: 'von {nom}',
+    assistant: 'Assistent',
     evaluation: 'Bewertung: {valeur}',
     gamesShort: '{n} P.',
     white: 'Weiß',

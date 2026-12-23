@@ -764,6 +764,7 @@ export const zh: Traduction = {
   },
 
   confidentialite: {
+    title: '隐私政策',
     notificationsTitle: '通知',
     deleteTitle: '删除你的账号',
   },
@@ -824,6 +825,23 @@ export const zh: Traduction = {
     alreadyDone: '之前已完成',
     confirmed: '地址已确认',
     accountWorks: '账号可以使用：只差确认地址。',
+  },
+
+  stakesList: {
+    pageIntro: '用目标而不是变例来讲解 {n} 个开局：思路、兵形结构、双方的计划，以及前十步的陷阱。',
+    afterE4: '1.e4 之后',
+    afterE4Sub: '立即占领中心，以及六种应对方式。',
+    afterD4: '1.d4 之后',
+    afterD4Sub: '更慢、更封闭，计划可延续三十步。',
+    noCentrePawn: '中心无兵',
+    noCentrePawnSub: '英国式开局和列蒂开局：用棋子从远处控制中心。',
+    title: '开局的要点',
+    intro:
+      '没有变例要背。如果第十一步不知道自己要什么，记住十步理论也没用，而对手几乎总在第四步就脱谱。剩下的是计划：每个开局三句话，整盘棋都适用。',
+    searchPlaceholder: '搜索开局、ECO 代码、陷阱……',
+    searchAria: '在开局卡片中搜索',
+    noMatch: '没有与“{recherche}”匹配的卡片。浏览器收录了全部 3,810 个有名称的开局。',
+    explorerNote: '没有你的开局？浏览器收录 3,810 个，能识别换序，并按水平提供统计。',
   },
 
   game: {
@@ -1273,6 +1291,7 @@ export const zh: Traduction = {
     bestReturn: '现在最值得练的',
     tierNamed: '阶段',
     eloAndAbove: '{min} Elo 以上',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} 个要点，按收益排序',
     practise: '付诸实践',
     practiseHint:
@@ -1287,6 +1306,7 @@ export const zh: Traduction = {
     inGameSpeed: '（{cadence}，对局：{parties}）',
     inGameSpeedOne: '（{cadence}，对局：{parties}）',
     provisionalLeft: '— 仍为暂定：至少还需 {n} 局才能稳定',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3051,8 +3071,91 @@ export const zh: Traduction = {
   },
 
   arbitrage: {
+    title: '裁判备忘',
     paceRapid: '快棋',
     paceBlitz: '闪电棋',
+  },
+
+  paliers: {
+    regles: {
+      nom: '下完一整盘棋',
+    },
+    'pieces-en-prise': {
+      nom: '不再白送棋子',
+    },
+    'voir-ladversaire': {
+      nom: '看出对手在准备什么',
+    },
+    'un-plan': {
+      nom: '有计划地下棋',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: '开放线',
+        },
+        'l-avant-poste': {
+          titre: '前哨',
+        },
+      },
+    },
+    technique: {
+      nom: '转化优势与坚守',
+    },
+    prophylaxie: {
+      nom: '先预防，再推进',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: '不留悬子',
+      consigne: '每步棋之前检查自己的棋子：哪些被攻击、被什么攻击。找到答案之前先别走。',
+      aRegarder: '每当评注提到悬子，无论是你的还是对方的，就是主题出现了。',
+    },
+    fourchettes: {
+      nom: '捉双',
+      consigne: '寻找一匹马能同时攻击两个棋子的格子，你的和对方的都看。后和兵也能捉双。',
+      aRegarder: '留意处在同色格上、相距一个马步的成对棋子。',
+    },
+    clouages: {
+      nom: '牵制与串击',
+      consigne: '让你的重子与对方的棋子处在同一条线上，避免把自己的棋子排在自己的王或后前面。',
+      aRegarder: '对方王和后所在的斜线和直线：牵制就在那里产生。',
+    },
+    couloir: {
+      nom: '底线',
+      consigne: '盯住两条底线：对方的用来突入，自己的要防止被困。早点给王留一个透气格。',
+      aRegarder: '每次兑换重子之后，问问自己谁控制着第八横线。',
+    },
+    developpement: {
+      nom: '出动全部棋子',
+      consigne: '中心走一个兵，然后每步出一个新子，直到全部出动、王也安全。同一个子不走两次。',
+      aRegarder: '第十步时数一数已出动的棋子。八个非常好；如果只有四个，下次训练还是这个主题。',
+    },
+    colonnes: {
+      nom: '开放线',
+      consigne: '找到没有兵的直线，放上一个车。再把第二个车放在后面，然后侵入第七横线。',
+      aRegarder: '兵形结构：开放线已经画在上面，不需要计算。',
+    },
+    'avant-poste': {
+      nom: '前哨',
+      consigne: '找一个对方的兵都攻击不到的前沿格子，把马安置在那里。它会一直留到最后。',
+      aRegarder: '对方落后兵前面的格子，以及其兵形永远放弃的格子。',
+    },
+    'roi-expose': {
+      nom: '攻王',
+      consigne: '发动进攻前，数一数进攻子和防守子。三对二足够；二对三从来行不通。',
+      aRegarder: '对方的兵形掩护：王前一旦出现空格，主题就来了。',
+    },
+    'pion-passe': {
+      nom: '通路兵',
+      consigne: '在你占多数的一侧制造通路兵，向前推进，把车放在它后面。用马封锁对方的通路兵。',
+      aRegarder: '后一离开棋盘，就数数两翼的兵：多数的一侧就是你该下的地方。',
+    },
+    'deux-faiblesses': {
+      nom: '两个弱点原则',
+      consigne: '先固定第一个弱点，再在另一端开辟第二战场。对方无法同时防守两处。',
+      aRegarder: '双方的孤兵、叠兵和落后兵：这些就是要固定的弱点。',
+    },
   },
 
   creditsNotes: {
@@ -3092,16 +3195,34 @@ export const zh: Traduction = {
         theme: '困子',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: '开放线',
+      },
+      'avant-poste': {
+        title: '前哨',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: '通路兵',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — 学棋、下棋、进步',
+    ogTitle: 'Le Coup Parfait — 终于讲明白的国际象棋',
     androidApp: 'Android 应用',
+    privacy: '隐私政策',
     deleteAccount: '删除你的账号',
     installDesktop: '安装到电脑',
     about: '关于',
     admin: '管理',
     friends: '好友',
     analysis: '分析一局棋',
+    sharedAnalysis: '一局分析过的棋',
+    listen: '收听课程',
     learn: '学习',
     levelTest: '水平测试',
     tier: '你的段位',
@@ -3114,17 +3235,27 @@ export const zh: Traduction = {
     credits: '鸣谢与许可',
     editor: '局面编辑器',
     train: '训练',
+    study: '研究',
     studies: '研究',
     endgames: '残局',
     glossary: '术语表',
+    opponents: '人工对手',
+    playFriend: '与人对弈',
+    playLichess: '与 Lichess 棋手对局',
     play: '对弈',
+    local: '同一块屏幕',
     computer: '与电脑对弈',
     computerDesc: '二十五个等级，从最初一步到特级大师。',
+    liveGame: '实时对局',
+    lesson: '教学对局',
     watch: '观看一局',
+    watchSomeone: '{pseudo} 的对局',
     forgotten: '忘记密码',
     elo: '等级分计算器',
+    arbitration: '裁判备忘',
     tools: '工具',
     draw: '抽签',
+    stakes: '开局的要点',
     openings: '开局',
     more: '更多',
     settings: '偏好设置',
@@ -3133,8 +3264,10 @@ export const zh: Traduction = {
     duel: '解题对决',
     reset: '新密码',
     stats: '统计',
+    tournament: '比赛',
     tournaments: '比赛',
     computerTournament: '与电脑的锦标赛',
+    verify: '地址确认',
     vision: '棋盘视野',
     lessonNotFound: '找不到课程',
   },
@@ -3371,6 +3504,7 @@ export const zh: Traduction = {
     tryAgain: '请稍后再试。',
     serverDown: '无法连接服务器。',
     modeComputer: '与电脑对弈',
+    modeTournament: '比赛',
     modeCorrespondence: '通信棋',
     paceRapid: '快棋',
     paceClassical: '慢棋',
@@ -3443,6 +3577,7 @@ export const zh: Traduction = {
     moveNumber: '第 {n} 步',
     moveNumberLower: '第 {n} 步',
     by: '作者：{nom}',
+    assistant: '助手',
     evaluation: '评估：{valeur}',
     gamesShort: '{n} 局',
     white: '白方',

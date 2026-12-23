@@ -741,6 +741,7 @@ export const he: Traduction = {
   },
 
   confidentialite: {
+    title: 'מדיניות פרטיות',
     notificationsTitle: 'התראות',
     deleteTitle: 'מחיקת החשבון שלך',
   },
@@ -801,6 +802,25 @@ export const he: Traduction = {
     alreadyDone: 'זה כבר נעשה',
     confirmed: 'הכתובת אושרה',
     accountWorks: 'החשבון שלך פועל: נשאר רק לאשר את הכתובת.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} פתיחות מוסברות לפי מה שהן מחפשות ולא לפי וריאנטים: הרעיון, מבנה החיילים, התוכנית של כל צד והמלכודת של עשרת המסעים הראשונים.',
+    afterE4: 'אחרי ⁦1.e4⁩',
+    afterE4Sub: 'המרכז נתפס מיד, ושש הדרכים להשיב.',
+    afterD4: 'אחרי ⁦1.d4⁩',
+    afterD4Sub: 'איטי יותר, סגור יותר, עם תוכניות לשלושים מסעים.',
+    noCentrePawn: 'בלי חייל במרכז',
+    noCentrePawnSub: 'האנגלית ורטי: שולטים במרכז מרחוק, עם כלים.',
+    title: 'על מה נאבקים בפתיחות',
+    intro:
+      'אין וריאנטים לשנן. עשרה מסעי תאוריה לא עוזרים אם במסע האחד־עשר לא ברור מה מחפשים, והיריב כמעט תמיד יוצא מהספר ברביעי. מה שנשאר הוא התוכנית: שלושה משפטים לפתיחה, והיא תקפה לכל המשחק.',
+    searchPlaceholder: 'חיפוש פתיחה, קוד ECO, מלכודת…',
+    searchAria: 'חיפוש בכרטיסי הפתיחות',
+    noMatch: 'אין כרטיס שמתאים ל„{recherche}”. הסייר מכיר את כל 3,810 הפתיחות שיש להן שם.',
+    explorerNote:
+      'הפתיחה שלך לא כאן? הסייר מכיר 3,810, מזהה אותן גם בסדר מסעים אחר ונותן סטטיסטיקה לפי רמה.',
   },
 
   game: {
@@ -1224,6 +1244,7 @@ export const he: Traduction = {
     bestReturn: 'מה הכי משתלם עכשיו',
     tierNamed: 'שלב',
     eloAndAbove: '{min} Elo ומעלה',
+    eloRange: '⁦{min} – {max}⁩ Elo',
     leversCount: '{n} מנופים, לפי תועלת',
     practise: 'בפועל',
     practiseHint:
@@ -1238,6 +1259,7 @@ export const he: Traduction = {
     inGameSpeed: '({cadence}, משחקים: {parties})',
     inGameSpeedOne: '({cadence}, משחקים: {parties})',
     provisionalLeft: '— עדיין זמני: דרושים לפחות {n} משחקים כדי להתייצב',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3000,8 +3022,99 @@ export const he: Traduction = {
   },
 
   arbitrage: {
+    title: 'תזכיר לשופטים',
     paceRapid: 'מהיר',
     paceBlitz: 'בליץ',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'לסיים משחק שלם',
+    },
+    'pieces-en-prise': {
+      nom: 'לא לתת עוד כלים במתנה',
+    },
+    'voir-ladversaire': {
+      nom: 'לראות מה היריב מכין',
+    },
+    'un-plan': {
+      nom: 'לשחק עם תוכנית',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'הטורים הפתוחים',
+        },
+        'l-avant-poste': {
+          titre: 'המוצב הקדמי',
+        },
+      },
+    },
+    technique: {
+      nom: 'לממש ולהחזיק מעמד',
+    },
+    prophylaxie: {
+      nom: 'למנוע לפני שמתקדמים',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'לא להשאיר כלי תלוי',
+      consigne: 'לפני כל מסע, מעבר על הכלים שלך: אילו מותקפים, ובמה? לא משחקים עד שיש תשובה.',
+      aRegarder: 'בכל פעם שההסבר מזכיר כלי תלוי, שלך או של היריב, הנושא מופיע.',
+    },
+    fourchettes: {
+      nom: 'מזלגות',
+      consigne:
+        'כדאי לחפש משבצות שמהן פרש מגיע לשני כלים בבת אחת, שלך או של היריב. גם מלכות וחיילים עושים מזלגות.',
+      aRegarder: 'לשים לב לזוגות כלים על משבצות באותו צבע, במרחק קפיצת פרש.',
+    },
+    clouages: {
+      nom: 'ריתוקים ושיפודים',
+      consigne:
+        'להעמיד את הכלים הכבדים בקו אחד עם כלי היריב, ולא לסדר את הכלים שלך לפני המלך או המלכה שלך.',
+      aRegarder: 'האלכסונים והטורים שבהם עומדים המלך והמלכה של היריב: שם נולדים הריתוקים.',
+    },
+    couloir: {
+      nom: 'השורה האחרונה',
+      consigne:
+        'לשמור על שתי השורות האחרונות: של היריב כדי לחדור, שלך כדי לא להינעל. מוקדם, משבצת מילוט למלך.',
+      aRegarder: 'אחרי כל חילוף של כלים כבדים, לשאול מי שולט בשורה השמינית.',
+    },
+    developpement: {
+      nom: 'להוציא את כל הכלים',
+      consigne: 'חייל במרכז, ואז כלי חדש בכל מסע עד שהכול בחוץ והמלך בטוח. שום כלי לא זז פעמיים.',
+      aRegarder:
+        'במסע העשירי, לספור את הכלים המפותחים. שמונה זה מצוין; אם ארבעה, זה הנושא גם בפעם הבאה.',
+    },
+    colonnes: {
+      nom: 'הטורים הפתוחים',
+      consigne:
+        'למצוא את הטור בלי חיילים ולשים בו צריח. אחר כך את השני מאחורי הראשון, ולהיכנס לשורה השביעית.',
+      aRegarder: 'מבנה החיילים: הטור הפתוח כבר מצויר בו, אין מה לחשב.',
+    },
+    'avant-poste': {
+      nom: 'המוצב הקדמי',
+      consigne:
+        'למצוא משבצת קדמית ששום חייל של היריב לא יכול לתקוף, ולהושיב בה פרש. הוא יישאר שם עד הסוף.',
+      aRegarder: 'המשבצות שלפני החיילים המפגרים של היריב, ואלה שהמבנה שלו ויתר עליהן לתמיד.',
+    },
+    'roi-expose': {
+      nom: 'התקפה על המלך',
+      consigne:
+        'לפני ההתקפה, לספור תוקפים ומגינים. שלושה נגד שניים מספיק; שניים נגד שלושה אף פעם לא עובד.',
+      aRegarder: 'מחסה החיילים: ברגע שנפתחת משבצת לפני המלך, הנושא שם.',
+    },
+    'pion-passe': {
+      nom: 'החייל העובר',
+      consigne:
+        'ליצור חייל עובר היכן שיש לך רוב, לקדם אותו ולשים את הצריח מאחוריו. את של היריב חוסמים בפרש.',
+      aRegarder: 'ברגע שהמלכות יורדות, לספור את החיילים בכל אגף: הרוב אומר באיזה צד לשחק.',
+    },
+    'deux-faiblesses': {
+      nom: 'עקרון שתי החולשות',
+      consigne: 'לקבע חולשה ראשונה, ואז לפתוח חזית שנייה בקצה השני. ההגנה לא יכולה לכסות את שתיהן.',
+      aRegarder: 'החיילים המבודדים, הכפולים והמפגרים של שני הצדדים: אלה החולשות שמקבעים.',
+    },
   },
 
   creditsNotes: {
@@ -3041,16 +3154,34 @@ export const he: Traduction = {
         theme: 'כלי לכוד',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'הטורים הפתוחים',
+      },
+      'avant-poste': {
+        title: 'המוצב הקדמי',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'החייל העובר',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — ללמוד, לשחק ולהשתפר בשחמט',
+    ogTitle: 'Le Coup Parfait — השחמט, סוף סוף מוסבר',
     androidApp: 'אפליקציית Android',
+    privacy: 'מדיניות פרטיות',
     deleteAccount: 'מחיקת החשבון שלך',
     installDesktop: 'התקנה במחשב',
     about: 'אודות',
     admin: 'ניהול',
     friends: 'חברים',
     analysis: 'ניתוח משחק',
+    sharedAnalysis: 'משחק מנותח',
+    listen: 'האזנה לתוכנית',
     learn: 'לימוד',
     levelTest: 'מבחן רמה',
     tier: 'הדרגה שלך',
@@ -3063,17 +3194,27 @@ export const he: Traduction = {
     credits: 'קרדיטים ורישיונות',
     editor: 'עורך עמדות',
     train: 'אימון',
+    study: 'לימוד',
     studies: 'לימודים',
     endgames: 'סיומים',
     glossary: 'מילון מונחים',
+    opponents: 'היריבים המלאכותיים',
+    playFriend: 'לשחק נגד מישהו',
+    playLichess: 'נגד שחקן מ־Lichess',
     play: 'משחק',
+    local: 'אותו מסך',
     computer: 'נגד המחשב',
     computerDesc: 'יריבים מכוילים, מהמסע הראשון ועד רב-אמן.',
+    liveGame: 'משחק חי',
+    lesson: 'משחק לימוד',
     watch: 'צפייה במשחק',
+    watchSomeone: 'המשחק של {pseudo}',
     forgotten: 'סיסמה שנשכחה',
     elo: 'מחשבון Elo',
+    arbitration: 'תזכיר לשופטים',
     tools: 'כלים',
     draw: 'הגרלה',
+    stakes: 'על מה נאבקים בפתיחות',
     openings: 'פתיחות',
     more: 'עוד',
     settings: 'הגדרות',
@@ -3082,8 +3223,10 @@ export const he: Traduction = {
     duel: 'דו־קרב חידות',
     reset: 'סיסמה חדשה',
     stats: 'סטטיסטיקה',
+    tournament: 'טורניר',
     tournaments: 'טורנירים',
     computerTournament: 'טורניר נגד המחשב',
+    verify: 'אישור הכתובת',
     vision: 'ראיית לוח',
     lessonNotFound: 'השיעור לא נמצא',
   },
@@ -3324,6 +3467,7 @@ export const he: Traduction = {
     tryAgain: 'כדאי לנסות עוד רגע.',
     serverDown: 'השרת לא זמין.',
     modeComputer: 'נגד המחשב',
+    modeTournament: 'טורניר',
     modeCorrespondence: 'התכתבות',
     paceRapid: 'מהיר',
     paceClassical: 'קלאסי',
@@ -3396,6 +3540,7 @@ export const he: Traduction = {
     moveNumber: 'מסע {n}',
     moveNumberLower: 'מסע {n}',
     by: 'מאת {nom}',
+    assistant: 'עוזר',
     evaluation: 'הערכה: ⁦{valeur}⁩',
     gamesShort: "{n} מ'",
     white: 'לבן',

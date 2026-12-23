@@ -792,6 +792,7 @@ export const ja: Traduction = {
   },
 
   confidentialite: {
+    title: 'プライバシーポリシー',
     notificationsTitle: '通知',
     deleteTitle: 'アカウントを削除',
   },
@@ -857,6 +858,26 @@ export const ja: Traduction = {
     alreadyDone: 'すでに完了しています',
     confirmed: 'アドレスを確認しました',
     accountWorks: 'アカウントは使えます。あとはアドレスの確認だけです。',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n}のオープニングを、変化ではなく狙いで説明します。考え方、ポーン構造、それぞれの計画、最初の10手の罠。',
+    afterE4: '1.e4 のあと',
+    afterE4Sub: 'すぐに中央を取る手と、6つの答え方。',
+    afterD4: '1.d4 のあと',
+    afterD4Sub: 'よりゆっくり、より閉じた展開。計画は30手続きます。',
+    noCentrePawn: '中央にポーンなし',
+    noCentrePawnSub: 'イングリッシュとレティ。離れた駒で中央を支配します。',
+    title: 'オープニングの狙い',
+    intro:
+      '暗記する変化はありません。11手目に何を目指すのかわからなければ、10手の定跡は役に立ちません。しかも相手はたいてい4手目で定跡を外れます。残るのは計画です。オープニングごとに3文、そして対局全体に通用します。',
+    searchPlaceholder: 'オープニング、ECOコード、罠を検索…',
+    searchAria: 'オープニングのページを検索',
+    noMatch:
+      '「{recherche}」に合うページはありません。エクスプローラーは名前のある3,810のオープニングをすべて収録しています。',
+    explorerNote:
+      '自分のオープニングがない？ エクスプローラーは3,810を収録し、手順前後でも見分け、レベル別の統計を示します。',
   },
 
   game: {
@@ -1324,6 +1345,7 @@ export const ja: Traduction = {
     bestReturn: '今いちばん伸びるもの',
     tierNamed: '段階：',
     eloAndAbove: '{min} Elo以上',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n}個の要点、効果の大きい順',
     practise: '実戦で試す',
     practiseHint:
@@ -1338,6 +1360,7 @@ export const ja: Traduction = {
     inGameSpeed: '（{cadence}、対局数：{parties}）',
     inGameSpeedOne: '（{cadence}、対局数：{parties}）',
     provisionalLeft: '— まだ暫定：確定まで最低{n}局',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3157,8 +3180,101 @@ export const ja: Traduction = {
   },
 
   arbitrage: {
+    title: '審判の早見表',
     paceRapid: 'ラピッド',
     paceBlitz: 'ブリッツ',
+  },
+
+  paliers: {
+    regles: {
+      nom: '1局を最後まで指す',
+    },
+    'pieces-en-prise': {
+      nom: 'もう駒をただで渡さない',
+    },
+    'voir-ladversaire': {
+      nom: '相手の準備を見抜く',
+    },
+    'un-plan': {
+      nom: '計画を持って指す',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'オープンファイル',
+        },
+        'l-avant-poste': {
+          titre: 'アウトポスト',
+        },
+      },
+    },
+    technique: {
+      nom: '勝ち切る、守り切る',
+    },
+    prophylaxie: {
+      nom: '進む前に防ぐ',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: '駒を浮かせない',
+      consigne:
+        '毎手の前に自分の駒を見回しましょう。どれが、何に攻撃されているか。答えが出るまで指しません。',
+      aRegarder: '解説が浮き駒の話をするたび、自分のでも相手のでも、テーマが現れています。',
+    },
+    fourchettes: {
+      nom: 'フォーク',
+      consigne:
+        'ナイトが2つの駒を同時に狙えるマスを探しましょう。自分の駒も相手の駒も。クイーンやポーンもフォークをします。',
+      aRegarder: '同じ色のマスにいて、ナイトの一跳びの距離にある駒のペアを見つけましょう。',
+    },
+    clouages: {
+      nom: 'ピンとスキュア',
+      consigne:
+        '自分の大駒を相手の駒と同じ線に並べ、自分のキングやクイーンの前に駒を並べるのは避けます。',
+      aRegarder: '相手のキングとクイーンがいる斜めと縦の線。ピンはそこで生まれます。',
+    },
+    couloir: {
+      nom: '最下段',
+      consigne:
+        '両方の最下段を見張りましょう。相手側は侵入のため、自分側は閉じ込められないため。早めにキングの逃げ道を。',
+      aRegarder: '大駒の交換のたびに、8段目を支配しているのは誰か考えましょう。',
+    },
+    developpement: {
+      nom: 'すべての駒を出す',
+      consigne:
+        '中央にポーンを1つ、それから毎手新しい駒を。全部が出て、キングが安全になるまで。同じ駒は2度動かしません。',
+      aRegarder:
+        '10手目に展開した駒を数えましょう。8つなら上出来。4つなら、次回のテーマもこれです。',
+    },
+    colonnes: {
+      nom: 'オープンファイル',
+      consigne:
+        'ポーンのない縦の線を見つけてルークを置きます。次に2つ目をその後ろに置き、7段目へ侵入します。',
+      aRegarder: 'ポーン構造。オープンファイルはもうそこに描かれていて、計算はいりません。',
+    },
+    'avant-poste': {
+      nom: 'アウトポスト',
+      consigne:
+        '相手のポーンが攻撃できない前方のマスを探し、ナイトを据えます。最後までそこに残ります。',
+      aRegarder: '相手の遅れたポーンの前のマスと、相手の構造が完全に手放したマス。',
+    },
+    'roi-expose': {
+      nom: 'キングを攻める',
+      consigne:
+        '攻める前に、攻め駒と守り駒を数えましょう。3対2なら十分、2対3は決してうまくいきません。',
+      aRegarder: 'ポーンの囲い。キングの前にマスが開いた瞬間、テーマが現れます。',
+    },
+    'pion-passe': {
+      nom: 'パスポーン',
+      consigne:
+        '多数のある側でパスポーンを作り、進め、後ろにルークを置きます。相手のパスポーンはナイトで止めましょう。',
+      aRegarder: 'クイーンが消えたら、両翼のポーンを数えましょう。多いほうが、指すべき側です。',
+    },
+    'deux-faiblesses': {
+      nom: '2つの弱点の原則',
+      consigne: 'まず1つ目の弱点を固定し、反対側に2つ目の戦線を開きます。相手は両方を守れません。',
+      aRegarder: '両者の孤立ポーン、ダブルポーン、遅れたポーン。固定すべき弱点はこれです。',
+    },
   },
 
   creditsNotes: {
@@ -3199,16 +3315,34 @@ export const ja: Traduction = {
         theme: '捕まった駒',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'オープンファイル',
+      },
+      'avant-poste': {
+        title: 'アウトポスト',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'パスポーン',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — チェスを学び、指し、上達する',
+    ogTitle: 'Le Coup Parfait — ようやくわかるチェス',
     androidApp: 'Androidアプリ',
+    privacy: 'プライバシーポリシー',
     deleteAccount: 'アカウントを削除',
     installDesktop: 'パソコンにインストール',
     about: 'このサイトについて',
     admin: '管理',
     friends: 'フレンド',
     analysis: '対局を解析する',
+    sharedAnalysis: '解析済みの対局',
+    listen: 'カリキュラムを聴く',
     learn: '学ぶ',
     levelTest: 'レベルテスト',
     tier: 'あなたの段階',
@@ -3221,17 +3355,27 @@ export const ja: Traduction = {
     credits: 'クレジットとライセンス',
     editor: '局面エディター',
     train: 'トレーニング',
+    study: 'スタディ',
     studies: 'スタディ',
     endgames: 'エンドゲーム',
     glossary: '用語集',
+    opponents: '人工の対戦相手',
+    playFriend: '誰かと対局',
+    playLichess: 'Lichess のプレーヤーと対局',
     play: '対局',
+    local: '同じ画面で',
     computer: 'コンピューターと対局',
     computerDesc: '25段階。はじめの一手からグランドマスターまで。',
+    liveGame: 'ライブ対局',
+    lesson: '指導対局',
     watch: '対局を観る',
+    watchSomeone: '{pseudo}の対局',
     forgotten: 'パスワードを忘れた',
     elo: 'レーティング計算機',
+    arbitration: '審判の早見表',
     tools: 'ツール',
     draw: '抽選',
+    stakes: 'オープニングの狙い',
     openings: 'オープニング',
     more: 'その他',
     settings: '設定',
@@ -3240,8 +3384,10 @@ export const ja: Traduction = {
     duel: 'パズル対決',
     reset: '新しいパスワード',
     stats: '統計',
+    tournament: 'トーナメント',
     tournaments: 'トーナメント',
     computerTournament: 'コンピューターとのトーナメント',
+    verify: 'アドレスの確認',
     vision: '盤の見え方',
     lessonNotFound: 'レッスンが見つかりません',
   },
@@ -3487,6 +3633,7 @@ export const ja: Traduction = {
     tryAgain: '少し後でもう一度お試しください。',
     serverDown: 'サーバーに接続できません。',
     modeComputer: 'コンピューターと対局',
+    modeTournament: 'トーナメント',
     modeCorrespondence: '通信対局',
     paceRapid: 'ラピッド',
     paceClassical: 'クラシカル',
@@ -3561,6 +3708,7 @@ export const ja: Traduction = {
     moveNumber: '{n} 手目',
     moveNumberLower: '{n} 手目',
     by: '作成：{nom}',
+    assistant: 'アシスタント',
     evaluation: '評価値：{valeur}',
     gamesShort: '{n}局',
     white: '白',

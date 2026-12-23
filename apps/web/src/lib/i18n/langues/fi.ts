@@ -769,6 +769,7 @@ export const fi: Traduction = {
   },
 
   confidentialite: {
+    title: 'Tietosuojakäytäntö',
     notificationsTitle: 'Ilmoitukset',
     deleteTitle: 'Poista tilisi',
   },
@@ -834,6 +835,26 @@ export const fi: Traduction = {
     alreadyDone: 'Se oli jo tehty',
     confirmed: 'Osoite vahvistettu',
     accountWorks: 'Tilisi toimii: vain osoitteen vahvistaminen puuttuu.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} avausta selitettynä tavoitteen eikä muunnelmien kautta: ajatus, sotilasrakenne, kummankin suunnitelma ja ansa kymmenen ensimmäisen siirron aikana.',
+    afterE4: '1.e4:n jälkeen',
+    afterE4Sub: 'Keskusta vallataan heti, ja kuusi tapaa vastata.',
+    afterD4: '1.d4:n jälkeen',
+    afterD4Sub: 'Hitaampaa, suljetumpaa, ja suunnitelmia kolmeksikymmeneksi siirroksi.',
+    noCentrePawn: 'Ei sotilasta keskustassa',
+    noCentrePawnSub: 'Englantilainen ja Réti: keskustaa hallitaan etäältä upseereilla.',
+    title: 'Mistä avauksissa on kyse',
+    intro:
+      'Ei opeteltavia muunnelmia. Kymmenen siirtoa teoriaa ei auta, jos et yhdennellätoista tiedä, mitä haluat, ja vastustaja jättää kirjan lähes aina neljännellä. Jää suunnitelma: kolme lausetta avausta kohti, ja se kantaa koko pelin.',
+    searchPlaceholder: 'Etsi avausta, ECO-koodia, ansaa…',
+    searchAria: 'Etsi avauskorteista',
+    noMatch:
+      'Mikään kortti ei vastaa hakua ”{recherche}”. Selain tuntee kaikki 3 810 nimettyä avausta.',
+    explorerNote:
+      'Eikö avauksesi ole täällä? Selain tuntee niitä 3 810, tunnistaa ne siirtojärjestyksestä riippumatta ja näyttää tilastot tasoittain.',
   },
 
   game: {
@@ -1271,6 +1292,7 @@ export const fi: Traduction = {
     bestReturn: 'Mikä kannattaa eniten juuri nyt',
     tierNamed: 'Askelma',
     eloAndAbove: '{min} Elo ja yli',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} keinoa hyödyn mukaan',
     practise: 'Käytäntöön',
     practiseHint:
@@ -1285,6 +1307,7 @@ export const fi: Traduction = {
     inGameSpeed: '({cadence}, pelejä: {parties})',
     inGameSpeedOne: '({cadence}, pelejä: {parties})',
     provisionalLeft: '— vielä alustava: vakiintumiseen vähintään {n} peliä',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3102,8 +3125,108 @@ export const fi: Traduction = {
   },
 
   arbitrage: {
+    title: 'Tuomarin muistilista',
     paceRapid: 'Nopea shakki',
     paceBlitz: 'Pikashakki',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Pelata peli loppuun asti',
+    },
+    'pieces-en-prise': {
+      nom: 'Ei enää ilmaisia nappuloita',
+    },
+    'voir-ladversaire': {
+      nom: 'Nähdä, mitä vastustaja valmistelee',
+    },
+    'un-plan': {
+      nom: 'Pelata suunnitelman mukaan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Avoimet linjat',
+        },
+        'l-avant-poste': {
+          titre: 'Etuvartio',
+        },
+      },
+    },
+    technique: {
+      nom: 'Hyödyntää ja kestää',
+    },
+    prophylaxie: {
+      nom: 'Ehkäistä ennen etenemistä',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Mitään ei jätetä suojatta',
+      consigne:
+        'Käy nappulasi läpi ennen jokaista siirtoa: mihin hyökätään, ja millä? Älä siirrä ennen kuin tiedät vastauksen.',
+      aRegarder:
+        'Aina kun kommentti mainitsee suojattoman nappulan, sinun tai vastustajan, teema näyttäytyy.',
+    },
+    fourchettes: {
+      nom: 'Haarukat',
+      consigne:
+        'Etsi ruutuja, joista ratsu yltää kahteen nappulaan yhtä aikaa, sinun tai vastustajan. Myös daamit ja sotilaat haarukoivat.',
+      aRegarder: 'Huomaa nappulaparit samanvärisillä ruuduilla ratsun hypyn päässä toisistaan.',
+    },
+    clouages: {
+      nom: 'Kiinnitykset ja vartaat',
+      consigne:
+        'Aseta raskaat upseerisi samaan linjaan vastustajan nappuloiden kanssa, äläkä pane omiasi oman kuninkaasi tai daamisi eteen.',
+      aRegarder:
+        'Lävistäjät ja linjat, joilla vastustajan kuningas ja daami seisovat: siellä kiinnitykset syntyvät.',
+    },
+    couloir: {
+      nom: 'Takarivi',
+      consigne:
+        'Tarkkaile molempia takarivejä: hänen, jotta pääset sisään, omaasi, ettet jää loukkuun. Kuninkaalle ajoissa pakoruutu.',
+      aRegarder:
+        'Kysy jokaisen raskaiden upseerien vaihdon jälkeen, kuka hallitsee kahdeksatta riviä.',
+    },
+    developpement: {
+      nom: 'Kaikki nappulat peliin',
+      consigne:
+        'Sotilas keskustaan, sitten joka siirrolla uusi nappula, kunnes kaikki on ulkona ja kuningas turvassa. Ei samaa nappulaa kahdesti.',
+      aRegarder:
+        'Laske kehitetyt nappulasi kymmenennellä siirrolla. Kahdeksan on erinomaista; jos niitä on neljä, sama teema jatkuu ensi kerralla.',
+    },
+    colonnes: {
+      nom: 'Avoimet linjat',
+      consigne:
+        'Etsi linja, jolla ei ole sotilaita, ja pane sille torni. Sitten toinen sen taakse, ja tunkeudu seitsemännelle riville.',
+      aRegarder: 'Sotilasrakenne: avoin linja on jo piirretty siihen, laskettavaa ei ole.',
+    },
+    'avant-poste': {
+      nom: 'Etuvartio',
+      consigne:
+        'Etsi pitkälle edennyt ruutu, johon mikään vastustajan sotilas ei voi hyökätä, ja aseta ratsu siihen. Se pysyy siellä loppuun asti.',
+      aRegarder:
+        'Ruudut vastustajan jälkeenjääneiden sotilaiden edessä ja ne, jotka rakenne on hylännyt lopullisesti.',
+    },
+    'roi-expose': {
+      nom: 'Hyökkäys kuningasta vastaan',
+      consigne:
+        'Laske hyökkääjät ja puolustajat ennen hyökkäystä. Kolme kahta vastaan riittää; kaksi kolmea vastaan ei toimi koskaan.',
+      aRegarder: 'Sotilassuoja: heti kun ruutu avautuu kuninkaan edessä, teema on siinä.',
+    },
+    'pion-passe': {
+      nom: 'Vapaasotilas',
+      consigne:
+        'Luo vapaasotilas sinne, missä sinulla on enemmistö, työnnä sitä ja pane torni sen taakse. Pysäytä vastustajan ratsulla.',
+      aRegarder:
+        'Heti kun daamit lähtevät, laske kummankin sivustan sotilaat: enemmistö kertoo, missä pelata.',
+    },
+    'deux-faiblesses': {
+      nom: 'Kahden heikkouden periaate',
+      consigne:
+        'Lukitse ensimmäinen heikkous ja avaa sitten toinen rintama toisessa päässä. Puolustus ei ehdi molempiin.',
+      aRegarder:
+        'Molempien eristetyt, kaksois- ja jälkeenjääneet sotilaat: nämä heikkoudet lukitaan.',
+    },
   },
 
   creditsNotes: {
@@ -3144,16 +3267,34 @@ export const fi: Traduction = {
         theme: 'Loukkuun jäänyt nappula',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Avoimet linjat',
+      },
+      'avant-poste': {
+        title: 'Etuvartio',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Vapaasotilas',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — opi, pelaa ja kehity shakissa',
+    ogTitle: 'Le Coup Parfait — shakki, vihdoin selitettynä',
     androidApp: 'Android-sovellus',
+    privacy: 'Tietosuojakäytäntö',
     deleteAccount: 'Poista tilisi',
     installDesktop: 'Asenna tietokoneelle',
     about: 'Tietoja',
     admin: 'Ylläpito',
     friends: 'Ystävät',
     analysis: 'Analysoi peli',
+    sharedAnalysis: 'Analysoitu peli',
+    listen: 'Kuuntele ohjelma',
     learn: 'Opi',
     levelTest: 'Tasotesti',
     tier: 'Tasosi',
@@ -3166,17 +3307,27 @@ export const fi: Traduction = {
     credits: 'Kiitokset ja lisenssit',
     editor: 'Aseman muokkain',
     train: 'Harjoittele',
+    study: 'Tutkielma',
     studies: 'Tutkielmat',
     endgames: 'Loppupelit',
     glossary: 'Sanasto',
+    opponents: 'Tekoälyvastustajat',
+    playFriend: 'Pelaa jotakuta vastaan',
+    playLichess: 'Lichess-pelaajaa vastaan',
     play: 'Pelaa',
+    local: 'Sama näyttö',
     computer: 'Tietokonetta vastaan',
     computerDesc: 'Porrastetut vastustajat, ensimmäisestä siirrosta suurmestariin.',
+    liveGame: 'Peli käynnissä',
+    lesson: 'Opetuspeli',
     watch: 'Katso peliä',
+    watchSomeone: 'Peli: {pseudo}',
     forgotten: 'Unohtunut salasana',
     elo: 'Elo-laskuri',
+    arbitration: 'Tuomarin muistilista',
     tools: 'Työkalut',
     draw: 'Arvonta',
+    stakes: 'Mistä avauksissa on kyse',
     openings: 'Avaukset',
     more: 'Lisää',
     settings: 'Asetukset',
@@ -3185,8 +3336,10 @@ export const fi: Traduction = {
     duel: 'Tehtäväkaksintaistelu',
     reset: 'Uusi salasana',
     stats: 'Tilastot',
+    tournament: 'Turnaus',
     tournaments: 'Turnaukset',
     computerTournament: 'Turnaus tietokonetta vastaan',
+    verify: 'Osoitteen vahvistus',
     vision: 'Laudan hahmotus',
     lessonNotFound: 'Oppituntia ei löydy',
   },
@@ -3434,6 +3587,7 @@ export const fi: Traduction = {
     tryAgain: 'Yritä hetken päästä.',
     serverDown: 'Palvelimeen ei saada yhteyttä.',
     modeComputer: 'Tietokonetta vastaan',
+    modeTournament: 'Turnaus',
     modeCorrespondence: 'Kirjeshakki',
     paceRapid: 'Nopea shakki',
     paceClassical: 'Klassinen',
@@ -3506,6 +3660,7 @@ export const fi: Traduction = {
     moveNumber: 'Siirto {n}',
     moveNumberLower: 'siirto {n}',
     by: 'tekijä: {nom}',
+    assistant: 'Avustaja',
     evaluation: 'Arvio: {valeur}',
     gamesShort: '{n} p.',
     white: 'Valkea',

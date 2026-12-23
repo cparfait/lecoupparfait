@@ -797,6 +797,7 @@ export const pl: Traduction = {
   },
 
   confidentialite: {
+    title: 'Polityka prywatności',
     notificationsTitle: 'Powiadomienia',
     deleteTitle: 'Usuń swoje konto',
   },
@@ -862,6 +863,26 @@ export const pl: Traduction = {
     alreadyDone: 'To już zrobione',
     confirmed: 'Adres potwierdzony',
     accountWorks: 'Konto działa: pozostaje tylko potwierdzić adres.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Debiuty ({n}) wyjaśnione przez cel, a nie warianty: idea, struktura pionów, plan każdej strony i pułapka z pierwszych dziesięciu ruchów.',
+    afterE4: 'Po 1.e4',
+    afterE4Sub: 'Centrum zajęte od razu i sześć sposobów odpowiedzi.',
+    afterD4: 'Po 1.d4',
+    afterD4Sub: 'Wolniejsze, bardziej zamknięte, z planami na trzydzieści ruchów.',
+    noCentrePawn: 'Bez piona w centrum',
+    noCentrePawnSub: 'Partia angielska i debiut Rétiego: centrum kontrolujesz z daleka, figurami.',
+    title: 'O co chodzi w debiutach',
+    intro:
+      'Żadnych wariantów na pamięć. Dziesięć ruchów teorii nic nie da, jeśli w jedenastym nie wiesz, czego chcesz, a rywal prawie zawsze opuszcza książkę w czwartym. Zostaje plan: trzy zdania na debiut, ważne przez całą partię.',
+    searchPlaceholder: 'Szukaj debiutu, kodu ECO, pułapki…',
+    searchAria: 'Szukaj w kartach debiutów',
+    noMatch:
+      'Żadna karta nie pasuje do „{recherche}”. Eksplorator zna wszystkie 3810 nazwanych debiutów.',
+    explorerNote:
+      'Nie ma twojego debiutu? Eksplorator zna ich 3810, rozpoznaje je przy przestawieniu ruchów i podaje statystyki według poziomu.',
   },
 
   game: {
@@ -1338,6 +1359,7 @@ export const pl: Traduction = {
     bestReturn: 'Co teraz daje najwięcej',
     tierNamed: 'Szczebel',
     eloAndAbove: 'od {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: 'Dźwignie: {n}, według zysku',
     practise: 'Zastosuj w praktyce',
     practiseHint:
@@ -1352,6 +1374,7 @@ export const pl: Traduction = {
     inGameSpeed: '({cadence}, partie: {parties})',
     inGameSpeedOne: '({cadence}, partie: {parties})',
     provisionalLeft: '— jeszcze tymczasowo: do ustalenia potrzeba partii: {n}',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3189,8 +3212,106 @@ export const pl: Traduction = {
   },
 
   arbitrage: {
+    title: 'Ściąga sędziowska',
     paceRapid: 'Szybkie',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Rozegrać całą partię',
+    },
+    'pieces-en-prise': {
+      nom: 'Nie oddawać już figur',
+    },
+    'voir-ladversaire': {
+      nom: 'Widzieć, co szykuje przeciwnik',
+    },
+    'un-plan': {
+      nom: 'Grać z planem',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Otwarte linie',
+        },
+        'l-avant-poste': {
+          titre: 'Placówka',
+        },
+      },
+    },
+    technique: {
+      nom: 'Realizować i utrzymywać',
+    },
+    prophylaxie: {
+      nom: 'Najpierw zapobiegać, potem ruszać',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Niczego nie podstawiać',
+      consigne:
+        'Przed każdym ruchem przejrzyj swoje figury: które są atakowane i czym. Nie grasz, dopóki nie znasz odpowiedzi.',
+      aRegarder:
+        'Gdy komentarz mówi o wiszącej figurze, twojej lub rywala, pojawia się właśnie ten temat.',
+    },
+    fourchettes: {
+      nom: 'Widełki',
+      consigne:
+        'Szukaj pól, z których skoczek sięgnie dwóch figur naraz, twoich lub rywala. Hetmany i piony też dają widełki.',
+      aRegarder: 'Wypatruj par figur na polach tego samego koloru, o skok skoczka od siebie.',
+    },
+    clouages: {
+      nom: 'Związania i rożny',
+      consigne:
+        'Ustawiaj ciężkie figury w linii z figurami rywala i nie ustawiaj swoich przed własnym królem ani hetmanem.',
+      aRegarder:
+        'Przekątne i linie, na których stoją król i hetman rywala: tam rodzą się związania.',
+    },
+    couloir: {
+      nom: 'Ostatnia linia',
+      consigne:
+        'Pilnuj obu ostatnich linii: rywala, by tam wejść, i swojej, by nie dać się zamknąć. Wcześnie zrób królowi okienko.',
+      aRegarder: 'Po każdej wymianie ciężkich figur zapytaj, kto kontroluje ósmą linię.',
+    },
+    developpement: {
+      nom: 'Wyprowadzić wszystkie figury',
+      consigne:
+        'Pion w centrum, potem w każdym ruchu nowa figura, aż wszystko wyjdzie, a król będzie bezpieczny. Żadna figura dwa razy.',
+      aRegarder:
+        'Policz rozwinięte figury w dziesiątym ruchu. Osiem to świetnie; przy czterech ten temat wróci w następnej sesji.',
+    },
+    colonnes: {
+      nom: 'Otwarte linie',
+      consigne:
+        'Znajdź linię bez pionów i postaw na niej wieżę. Potem drugą za pierwszą i wejdź na siódmą linię.',
+      aRegarder: 'Struktura pionów: otwarta linia jest już w niej narysowana, nie ma czego liczyć.',
+    },
+    'avant-poste': {
+      nom: 'Placówka',
+      consigne:
+        'Znajdź wysunięte pole, którego nie zaatakuje żaden pion rywala, i postaw tam skoczka. Zostanie do końca.',
+      aRegarder:
+        'Pola przed zacofanymi pionami rywala i te, które jego struktura oddała na zawsze.',
+    },
+    'roi-expose': {
+      nom: 'Atak na króla',
+      consigne:
+        'Przed atakiem policz atakujących i obrońców. Trzech na dwóch wystarczy; dwóch na trzech nigdy nie działa.',
+      aRegarder: 'Osłona z pionów: gdy tylko przed królem otwiera się pole, temat już tam jest.',
+    },
+    'pion-passe': {
+      nom: 'Wolny pion',
+      consigne:
+        'Stwórz wolnego piona tam, gdzie masz większość, posuwaj go i ustaw za nim wieżę. Piona rywala blokuj skoczkiem.',
+      aRegarder:
+        'Gdy znikną hetmany, policz piony na skrzydłach: większość mówi, po której stronie grać.',
+    },
+    'deux-faiblesses': {
+      nom: 'Zasada dwóch słabości',
+      consigne:
+        'Ustal pierwszą słabość, potem otwórz drugi front na drugim końcu. Obrona nie utrzyma obu.',
+      aRegarder: 'Izolowane, zdwojone i zacofane piony obu stron: to słabości, które się ustala.',
+    },
   },
 
   creditsNotes: {
@@ -3231,16 +3352,34 @@ export const pl: Traduction = {
         theme: 'Złapana figura',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Otwarte linie',
+      },
+      'avant-poste': {
+        title: 'Placówka',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Wolny pion',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — ucz się, graj, rozwijaj się w szachach',
+    ogTitle: 'Le Coup Parfait — szachy nareszcie wyjaśnione',
     androidApp: 'Aplikacja na Androida',
+    privacy: 'Polityka prywatności',
     deleteAccount: 'Usuń swoje konto',
     installDesktop: 'Zainstaluj na komputerze',
     about: 'O projekcie',
     admin: 'Administracja',
     friends: 'Znajomi',
     analysis: 'Przeanalizuj partię',
+    sharedAnalysis: 'Przeanalizowana partia',
+    listen: 'Słuchaj programu',
     learn: 'Nauka',
     levelTest: 'Test poziomu',
     tier: 'Twój poziom',
@@ -3253,17 +3392,27 @@ export const pl: Traduction = {
     credits: 'Podziękowania i licencje',
     editor: 'Edytor pozycji',
     train: 'Trening',
+    study: 'Studium',
     studies: 'Studia',
     endgames: 'Końcówki',
     glossary: 'Słowniczek',
+    opponents: 'Sztuczni przeciwnicy',
+    playFriend: 'Zagraj z kimś',
+    playLichess: 'Przeciwko komuś z Lichess',
     play: 'Graj',
+    local: 'Na tym samym ekranie',
     computer: 'Z komputerem',
     computerDesc: 'Dwadzieścia pięć poziomów, od pierwszego ruchu po arcymistrza.',
+    liveGame: 'Partia na żywo',
+    lesson: 'Partia szkoleniowa',
     watch: 'Obejrzyj partię',
+    watchSomeone: 'Partia: {pseudo}',
     forgotten: 'Zapomniane hasło',
     elo: 'Kalkulator Elo',
+    arbitration: 'Ściąga sędziowska',
     tools: 'Narzędzia',
     draw: 'Losowanie',
+    stakes: 'O co chodzi w debiutach',
     openings: 'Debiuty',
     more: 'Więcej',
     settings: 'Ustawienia',
@@ -3272,8 +3421,10 @@ export const pl: Traduction = {
     duel: 'Pojedynek na zadania',
     reset: 'Nowe hasło',
     stats: 'Statystyki',
+    tournament: 'Turniej',
     tournaments: 'Turnieje',
     computerTournament: 'Turniej z komputerem',
+    verify: 'Potwierdzenie adresu',
     vision: 'Wzrok szachisty',
     lessonNotFound: 'Nie znaleziono lekcji',
   },
@@ -3519,6 +3670,7 @@ export const pl: Traduction = {
     tryAgain: 'Spróbuj za chwilę.',
     serverDown: 'Serwer jest niedostępny.',
     modeComputer: 'Z komputerem',
+    modeTournament: 'Turniej',
     modeCorrespondence: 'Korespondencyjne',
     paceRapid: 'Szybkie',
     paceClassical: 'Klasyczne',
@@ -3591,6 +3743,7 @@ export const pl: Traduction = {
     moveNumber: 'Ruch {n}',
     moveNumberLower: 'ruch {n}',
     by: 'autor: {nom}',
+    assistant: 'Asystent',
     evaluation: 'Ocena: {valeur}',
     gamesShort: '{n} p.',
     white: 'Białe',

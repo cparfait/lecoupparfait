@@ -766,6 +766,7 @@ export const nb: Traduction = {
   },
 
   confidentialite: {
+    title: 'Personvernerklæring',
     notificationsTitle: 'Varsler',
     deleteTitle: 'Slett kontoen din',
   },
@@ -831,6 +832,26 @@ export const nb: Traduction = {
     alreadyDone: 'Det var allerede gjort',
     confirmed: 'Adressen er bekreftet',
     accountWorks: 'Kontoen fungerer: bare adressen gjenstår å bekrefte.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} åpninger forklart ut fra hva de vil, ikke ut fra varianter: ideen, bondestrukturen, planen til hver side og fella i de ti første trekkene.',
+    afterE4: 'Etter 1.e4',
+    afterE4Sub: 'Sentrum tas med en gang, og de seks måtene å svare på.',
+    afterD4: 'Etter 1.d4',
+    afterD4Sub: 'Langsommere, mer lukket, med planer på tretti trekk.',
+    noCentrePawn: 'Ingen bonde i sentrum',
+    noCentrePawnSub: 'Engelsk og Réti: sentrum styres på avstand, med offiserer.',
+    title: 'Hva åpningene handler om',
+    intro:
+      'Ingen varianter å pugge. Ti trekk teori hjelper ikke hvis du ikke vet hva du vil i det ellevte, og motstanderen forlater nesten alltid boka i det fjerde. Igjen står planen: tre setninger per åpning, og den gjelder hele partiet.',
+    searchPlaceholder: 'Søk en åpning, en ECO-kode, en felle…',
+    searchAria: 'Søk i åpningsarkene',
+    noMatch:
+      'Ingen ark passer til «{recherche}». Utforskeren kan alle de 3810 navngitte åpningene.',
+    explorerNote:
+      'Er ikke åpningen din her? Utforskeren kan 3810, kjenner dem igjen ved trekkomstilling og viser statistikk etter nivå.',
   },
 
   game: {
@@ -1272,6 +1293,7 @@ export const nb: Traduction = {
     bestReturn: 'Det som gir mest akkurat nå',
     tierNamed: 'Trinn',
     eloAndAbove: 'fra {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} grep, etter utbytte',
     practise: 'Bruk det i praksis',
     practiseHint:
@@ -1286,6 +1308,7 @@ export const nb: Traduction = {
     inGameSpeed: '({cadence}, partier: {parties})',
     inGameSpeedOne: '({cadence}, partier: {parties})',
     provisionalLeft: '— fortsatt foreløpig: minst {n} partier til',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3106,8 +3129,109 @@ export const nb: Traduction = {
   },
 
   arbitrage: {
+    title: 'Dommerens huskeliste',
     paceRapid: 'Hurtigsjakk',
     paceBlitz: 'Lynsjakk',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Komme gjennom et helt parti',
+    },
+    'pieces-en-prise': {
+      nom: 'Slutte å gi bort brikker',
+    },
+    'voir-ladversaire': {
+      nom: 'Se hva motstanderen forbereder',
+    },
+    'un-plan': {
+      nom: 'Spille med en plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Åpne linjer',
+        },
+        'l-avant-poste': {
+          titre: 'Forposten',
+        },
+      },
+    },
+    technique: {
+      nom: 'Utnytte og holde stand',
+    },
+    prophylaxie: {
+      nom: 'Forebygge før fremstøtet',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Ingenting hengende',
+      consigne:
+        'Gå gjennom brikkene dine før hvert trekk: hvilke er angrepet, og av hva? Ikke trekk før du har svaret.',
+      aRegarder:
+        'Hver gang kommentaren nevner en hengende brikke, din eller motstanderens, viser temaet seg.',
+    },
+    fourchettes: {
+      nom: 'Gafler',
+      consigne:
+        'Let etter felter der en springer når to brikker samtidig, dine eller motstanderens. Dronninger og bønder lager også gafler.',
+      aRegarder:
+        'Legg merke til par av brikker på felter av samme farge, et springertrekk fra hverandre.',
+    },
+    clouages: {
+      nom: 'Bindinger og spidd',
+      consigne:
+        'Still de tunge offiserene på linje med motstanderens brikker, og unngå å stille dine egne foran kongen eller dronningen din.',
+      aRegarder:
+        'Diagonalene og linjene der motstanderens konge og dronning står: der oppstår bindingene.',
+    },
+    couloir: {
+      nom: 'Bakrekken',
+      consigne:
+        'Hold øye med begge bakrekkene: motstanderens for å trenge inn, din egen for ikke å bli stengt inne. Tidlig et luftehull til kongen.',
+      aRegarder: 'Spør etter hvert bytte av tunge offiserer hvem som styrer åttende rad.',
+    },
+    developpement: {
+      nom: 'Få ut alle brikkene',
+      consigne:
+        'En bonde i sentrum, så en ny brikke i hvert trekk til alt er ute og kongen er trygg. Ingen brikke to ganger.',
+      aRegarder:
+        'Tell de utviklede brikkene i trekk ti. Åtte er utmerket; ved fire er dette temaet neste gang også.',
+    },
+    colonnes: {
+      nom: 'Åpne linjer',
+      consigne:
+        'Finn linjen uten bønder og sett et tårn der. Så det andre bak det første, og treng inn på sjuende rad.',
+      aRegarder:
+        'Bondestrukturen: den åpne linjen er allerede tegnet der, det er ingenting å regne på.',
+    },
+    'avant-poste': {
+      nom: 'Forposten',
+      consigne:
+        'Finn et framskutt felt som ingen fiendtlig bonde kan angripe, og sett en springer der. Den blir stående til slutten.',
+      aRegarder:
+        'Feltene foran motstanderens tilbakestående bønder, og de som strukturen har gitt opp for godt.',
+    },
+    'roi-expose': {
+      nom: 'Angripe kongen',
+      consigne:
+        'Tell angripere og forsvarere før angrepet. Tre mot to er nok; to mot tre virker aldri.',
+      aRegarder: 'Bondeskjoldet: så snart et felt åpner seg foran kongen, er temaet der.',
+    },
+    'pion-passe': {
+      nom: 'Fribonden',
+      consigne:
+        'Skap en fribonde der du har flertall, skyv den fram og sett tårnet bak. Blokker motstanderens med en springer.',
+      aRegarder:
+        'Så snart dronningene er borte, tell bøndene på hver fløy: flertallet sier hvor du skal spille.',
+    },
+    'deux-faiblesses': {
+      nom: 'Prinsippet om to svakheter',
+      consigne:
+        'Lås fast en første svakhet, og åpne så en ny front i den andre enden. Forsvaret kan ikke dekke begge.',
+      aRegarder:
+        'Isolerte, doble og tilbakestående bønder på begge sider: det er svakhetene man låser fast.',
+    },
   },
 
   creditsNotes: {
@@ -3148,16 +3272,34 @@ export const nb: Traduction = {
         theme: 'Fanget brikke',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Åpne linjer',
+      },
+      'avant-poste': {
+        title: 'Forposten',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Fribonden',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lær, spill og bli bedre i sjakk',
+    ogTitle: 'Le Coup Parfait — sjakk, endelig forklart',
     androidApp: 'Android-appen',
+    privacy: 'Personvernerklæring',
     deleteAccount: 'Slett kontoen din',
     installDesktop: 'Installer på datamaskinen',
     about: 'Om',
     admin: 'Administrasjon',
     friends: 'Venner',
     analysis: 'Analyser et parti',
+    sharedAnalysis: 'Et analysert parti',
+    listen: 'Lytt til kurset',
     learn: 'Lær',
     levelTest: 'Nivåtest',
     tier: 'Trinnet ditt',
@@ -3170,17 +3312,27 @@ export const nb: Traduction = {
     credits: 'Kreditering og lisenser',
     editor: 'Stillingsredigering',
     train: 'Trening',
+    study: 'Studie',
     studies: 'Studier',
     endgames: 'Sluttspill',
     glossary: 'Ordliste',
+    opponents: 'De kunstige motstanderne',
+    playFriend: 'Spill mot noen',
+    playLichess: 'Mot en spiller på Lichess',
     play: 'Spill',
+    local: 'Samme skjerm',
     computer: 'Mot datamaskinen',
     computerDesc: 'Tilpassede motstandere, fra det aller første trekket til stormester.',
+    liveGame: 'Direkte parti',
+    lesson: 'Læreparti',
     watch: 'Se et parti',
+    watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glemt passord',
     elo: 'Elo-kalkulator',
+    arbitration: 'Dommerens huskeliste',
     tools: 'Verktøy',
     draw: 'Loddtrekning',
+    stakes: 'Hva åpningene handler om',
     openings: 'Åpninger',
     more: 'Mer',
     settings: 'Innstillinger',
@@ -3189,8 +3341,10 @@ export const nb: Traduction = {
     duel: 'Oppgaveduell',
     reset: 'Nytt passord',
     stats: 'Statistikk',
+    tournament: 'Turnering',
     tournaments: 'Turneringer',
     computerTournament: 'Turnering mot datamaskinen',
+    verify: 'Bekreftelse av adressen',
     vision: 'Brettsyn',
     lessonNotFound: 'Fant ikke leksjonen',
   },
@@ -3439,6 +3593,7 @@ export const nb: Traduction = {
     tryAgain: 'Prøv igjen om litt.',
     serverDown: 'Får ikke kontakt med serveren.',
     modeComputer: 'Mot datamaskinen',
+    modeTournament: 'Turnering',
     modeCorrespondence: 'Korrespondanse',
     paceRapid: 'Hurtigsjakk',
     paceClassical: 'Klassisk',
@@ -3511,6 +3666,7 @@ export const nb: Traduction = {
     moveNumber: 'Trekk {n}',
     moveNumberLower: 'trekk {n}',
     by: 'av {nom}',
+    assistant: 'Assistent',
     evaluation: 'Vurdering: {valeur}',
     gamesShort: '{n} p.',
     white: 'Hvit',

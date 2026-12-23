@@ -796,6 +796,7 @@ export const hu: Traduction = {
   },
 
   confidentialite: {
+    title: 'Adatvédelmi szabályzat',
     notificationsTitle: 'Értesítések',
     deleteTitle: 'Fiók törlése',
   },
@@ -862,6 +863,25 @@ export const hu: Traduction = {
     alreadyDone: 'Ez már megtörtént',
     confirmed: 'Cím megerősítve',
     accountWorks: 'A fiókod működik: már csak a címet kell megerősíteni.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} megnyitás a céljukkal magyarázva, nem változatokkal: az ötlet, a gyalogszerkezet, mindkét fél terve és az első tíz lépés csapdája.',
+    afterE4: '1.e4 után',
+    afterE4Sub: 'A centrum rögtön elfoglalva, és hat válasz rá.',
+    afterD4: '1.d4 után',
+    afterD4Sub: 'Lassabb, zártabb, harminc lépésre szóló tervekkel.',
+    noCentrePawn: 'Gyalog nélkül a centrumban',
+    noCentrePawnSub: 'Az angol és a Réti: a centrumot távolról, tisztekkel ellenőrzöd.',
+    title: 'Miről szólnak a megnyitások',
+    intro:
+      'Nincs bemagolandó változat. Tíz lépés elmélet mit sem ér, ha a tizenegyediknél nem tudod, mit akarsz, az ellenfél pedig szinte mindig a negyediknél tér el a könyvtől. Marad a terv: megnyitásonként három mondat, és az egész játszmára érvényes.',
+    searchPlaceholder: 'Megnyitás, ECO-kód vagy csapda keresése…',
+    searchAria: 'Keresés a megnyitáslapok között',
+    noMatch: 'Nincs lap erre: „{recherche}”. A böngésző mind a 3810 elnevezett megnyitást ismeri.',
+    explorerNote:
+      'Nincs itt a megnyitásod? A böngésző 3810-et ismer, átmenettel is felismeri őket, és szintenként ad statisztikát.',
   },
 
   game: {
@@ -1339,6 +1359,7 @@ export const hu: Traduction = {
     bestReturn: 'Ami most a legtöbbet hozza',
     tierNamed: 'Fokozat',
     eloAndAbove: '{min} Élő vagy több',
+    eloRange: '{min} – {max} Élő',
     leversCount: '{n} fogás, haszon szerint',
     practise: 'A gyakorlatban',
     practiseHint:
@@ -1353,6 +1374,7 @@ export const hu: Traduction = {
     inGameSpeed: '({cadence}, játszma: {parties})',
     inGameSpeedOne: '({cadence}, játszma: {parties})',
     provisionalLeft: '— még ideiglenes: legalább {n} játszma kell a véglegeshez',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3197,8 +3219,107 @@ export const hu: Traduction = {
   },
 
   arbitrage: {
+    title: 'Versenybírói segédlet',
     paceRapid: 'Rapid',
     paceBlitz: 'Villám',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Végigjátszani egy játszmát',
+    },
+    'pieces-en-prise': {
+      nom: 'Nem ajándékozni több bábut',
+    },
+    'voir-ladversaire': {
+      nom: 'Látni, mire készül az ellenfél',
+    },
+    'un-plan': {
+      nom: 'Tervvel játszani',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Nyílt vonalak',
+        },
+        'l-avant-poste': {
+          titre: 'Az előőrs',
+        },
+      },
+    },
+    technique: {
+      nom: 'Értékesíteni és kitartani',
+    },
+    prophylaxie: {
+      nom: 'Előbb megelőzni, aztán előretörni',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Semmit nem hagyni lógni',
+      consigne:
+        'Minden lépés előtt nézd végig a bábuidat: melyiket támadják, és mi. Ne lépj, amíg nincs válaszod.',
+      aRegarder:
+        'Valahányszor a magyarázat lógó bábut említ, a tiédet vagy az ellenfélét, a téma jelentkezik.',
+    },
+    fourchettes: {
+      nom: 'Villák',
+      consigne:
+        'Keresd azokat a mezőket, ahonnan egy huszár egyszerre két bábut ér el, a tiédet vagy az ellenfélét. Vezér és gyalog is adhat villát.',
+      aRegarder: 'Figyeld az azonos színű mezőn álló bábupárokat, egy huszárugrásnyira egymástól.',
+    },
+    clouages: {
+      nom: 'Kötések és nyársak',
+      consigne:
+        'Állítsd a nehéztisztjeidet egy vonalba az ellenfél bábuival, a sajátjaidat pedig ne sorakoztasd a királyod vagy a vezéred elé.',
+      aRegarder:
+        'Az átlók és vonalak, ahol az ellenfél királya és vezére áll: ott születnek a kötések.',
+    },
+    couloir: {
+      nom: 'Az alapsor',
+      consigne:
+        'Figyeld mindkét alapsort: az övét, hogy betörj, a tiédet, hogy be ne zárjanak. Korán nyiss szellőzőt a királynak.',
+      aRegarder: 'Minden nehéztisztcsere után kérdezd meg, ki uralja a nyolcadik sort.',
+    },
+    developpement: {
+      nom: 'Minden bábut fejleszteni',
+      consigne:
+        'Egy gyalog a centrumba, aztán minden lépéssel új bábu, amíg minden kint nincs és a király biztonságban. Egyik bábu se lépjen kétszer.',
+      aRegarder:
+        'A tizedik lépésnél számold meg a kifejlesztett bábukat. Nyolc kiváló; négynél a következő alkalomnak is ez a témája.',
+    },
+    colonnes: {
+      nom: 'Nyílt vonalak',
+      consigne:
+        'Keresd meg a gyalog nélküli vonalat, és tegyél rá bástyát. Aztán a másodikat mögé, és törj be a hetedik sorra.',
+      aRegarder: 'A gyalogszerkezet: a nyílt vonal már látszik rajta, nincs mit számolni.',
+    },
+    'avant-poste': {
+      nom: 'Az előőrs',
+      consigne:
+        'Keress egy előretolt mezőt, amelyet egyetlen ellenséges gyalog sem támadhat, és tegyél oda huszárt. A végéig ott marad.',
+      aRegarder:
+        'Az elmaradt gyalogok előtti mezők, és azok, amelyeket az ellenfél szerkezete végleg feladott.',
+    },
+    'roi-expose': {
+      nom: 'A király támadása',
+      consigne:
+        'Támadás előtt számold meg a támadókat és a védőket. Három kettő ellen elég; kettő három ellen sosem működik.',
+      aRegarder: 'A gyalogfedezék: amint mező nyílik a király előtt, a téma ott van.',
+    },
+    'pion-passe': {
+      nom: 'A szabadgyalog',
+      consigne:
+        'Teremts szabadgyalogot ott, ahol többségben vagy, told előre, és tedd mögé a bástyát. Az ellenfélét huszárral állítsd meg.',
+      aRegarder:
+        'Amint a vezérek lekerülnek, számold meg a gyalogokat mindkét szárnyon: a többség megmondja, hol játssz.',
+    },
+    'deux-faiblesses': {
+      nom: 'A két gyengeség elve',
+      consigne:
+        'Rögzíts egy első gyengeséget, majd nyiss második frontot a másik végen. A védelem nem fedezheti mindkettőt.',
+      aRegarder:
+        'Mindkét fél elszigetelt, dupla és elmaradt gyalogjai: ezek a rögzítendő gyengeségek.',
+    },
   },
 
   creditsNotes: {
@@ -3239,16 +3360,34 @@ export const hu: Traduction = {
         theme: 'Csapdába esett bábu',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Nyílt vonalak',
+      },
+      'avant-poste': {
+        title: 'Az előőrs',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'A szabadgyalog',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — sakkot tanulni, játszani, fejlődni',
+    ogTitle: 'Le Coup Parfait — a sakk, végre elmagyarázva',
     androidApp: 'Az androidos alkalmazás',
+    privacy: 'Adatvédelmi szabályzat',
     deleteAccount: 'Fiók törlése',
     installDesktop: 'Telepítés számítógépre',
     about: 'Névjegy',
     admin: 'Adminisztráció',
     friends: 'Barátok',
     analysis: 'Játszma elemzése',
+    sharedAnalysis: 'Egy elemzett játszma',
+    listen: 'A tananyag meghallgatása',
     learn: 'Tanulás',
     levelTest: 'Szintfelmérő',
     tier: 'A szinted',
@@ -3261,17 +3400,27 @@ export const hu: Traduction = {
     credits: 'Köszönetnyilvánítás és licencek',
     editor: 'Állásszerkesztő',
     train: 'Edzés',
+    study: 'Tanulmány',
     studies: 'Tanulmányok',
     endgames: 'Végjátékok',
     glossary: 'Szószedet',
+    opponents: 'A mesterséges ellenfelek',
+    playFriend: 'Játék valaki ellen',
+    playLichess: 'Valaki ellen a Lichessről',
     play: 'Játék',
+    local: 'Ugyanazon a képernyőn',
     computer: 'A gép ellen',
     computerDesc: 'Huszonöt szint, a legelső lépéstől a nagymesterig.',
+    liveGame: 'Élő játszma',
+    lesson: 'Tanító játszma',
     watch: 'Játszma megtekintése',
+    watchSomeone: 'Játszma: {pseudo}',
     forgotten: 'Elfelejtett jelszó',
     elo: 'Élő-kalkulátor',
+    arbitration: 'Versenybírói segédlet',
     tools: 'Eszközök',
     draw: 'Sorsolás',
+    stakes: 'Miről szólnak a megnyitások',
     openings: 'Megnyitások',
     more: 'Több',
     settings: 'Beállítások',
@@ -3280,8 +3429,10 @@ export const hu: Traduction = {
     duel: 'Feladványpárbaj',
     reset: 'Új jelszó',
     stats: 'Statisztikák',
+    tournament: 'Verseny',
     tournaments: 'Versenyek',
     computerTournament: 'Verseny a számítógép ellen',
+    verify: 'A cím megerősítése',
     vision: 'Tábla-látás',
     lessonNotFound: 'A lecke nem található',
   },
@@ -3529,6 +3680,7 @@ export const hu: Traduction = {
     tryAgain: 'Próbáld újra kicsit később.',
     serverDown: 'A szerver nem érhető el.',
     modeComputer: 'A gép ellen',
+    modeTournament: 'Verseny',
     modeCorrespondence: 'Levelezési',
     paceRapid: 'Rapid',
     paceClassical: 'Klasszikus',
@@ -3601,6 +3753,7 @@ export const hu: Traduction = {
     moveNumber: '{n}. lépés',
     moveNumberLower: '{n}. lépés',
     by: 'szerző: {nom}',
+    assistant: 'Asszisztens',
     evaluation: 'Értékelés: {valeur}',
     gamesShort: '{n} p.',
     white: 'Világos',

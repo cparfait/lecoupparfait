@@ -805,6 +805,7 @@ export const nl: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privacybeleid',
     notificationsTitle: 'Meldingen',
     deleteTitle: 'Je account verwijderen',
   },
@@ -870,6 +871,25 @@ export const nl: Traduction = {
     alreadyDone: 'Het was al gebeurd',
     confirmed: 'Adres bevestigd',
     accountWorks: 'Je account werkt: alleen het adres moet nog worden bevestigd.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} openingen uitgelegd aan de hand van hun doel, niet van hun varianten: het idee, de pionnenstructuur, het plan van elke kant en de valstrik in de eerste tien zetten.',
+    afterE4: 'Na 1.e4',
+    afterE4Sub: 'Het centrum meteen bezet, en de zes manieren om te antwoorden.',
+    afterD4: 'Na 1.d4',
+    afterD4Sub: 'Trager, geslotener, met plannen van dertig zetten.',
+    noCentrePawn: 'Geen pion in het centrum',
+    noCentrePawnSub: 'Engels en Réti: je beheerst het centrum van een afstand, met stukken.',
+    title: 'Waar het om draait in de openingen',
+    intro:
+      'Geen variant om uit het hoofd te leren. Tien zetten theorie helpen niet als je op de elfde niet weet wat je zoekt, en je tegenstander verlaat het boek bijna altijd op de vierde. Wat blijft is het plan: drie zinnen per opening, en het geldt de hele partij.',
+    searchPlaceholder: 'Zoek een opening, een ECO-code, een valstrik…',
+    searchAria: 'Zoeken in de openingsbladen',
+    noMatch: 'Geen blad past bij „{recherche}”. De verkenner kent alle 3810 benoemde openingen.',
+    explorerNote:
+      'Staat je opening er niet bij? De verkenner kent er 3810, herkent ze ook via zetverwisseling en geeft statistieken per niveau.',
   },
 
   game: {
@@ -1348,6 +1368,7 @@ export const nl: Traduction = {
     bestReturn: 'Wat nu het meeste oplevert',
     tierNamed: 'Niveau',
     eloAndAbove: '{min} Elo en hoger',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} hefbomen, op volgorde van opbrengst',
     practise: 'In de praktijk brengen',
     practiseHint:
@@ -1362,6 +1383,7 @@ export const nl: Traduction = {
     inGameSpeed: '({cadence}, partijen: {parties})',
     inGameSpeedOne: '({cadence}, partijen: {parties})',
     provisionalLeft: '— nog voorlopig: minstens {n} partijen voor een vaste waarde',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3227,8 +3249,109 @@ export const nl: Traduction = {
   },
 
   arbitrage: {
+    title: 'Geheugensteun voor arbiters',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Een hele partij uitspelen',
+    },
+    'pieces-en-prise': {
+      nom: 'Geen stukken meer weggeven',
+    },
+    'voir-ladversaire': {
+      nom: 'Zien wat je tegenstander voorbereidt',
+    },
+    'un-plan': {
+      nom: 'Spelen met een plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Open lijnen',
+        },
+        'l-avant-poste': {
+          titre: 'De voorpost',
+        },
+      },
+    },
+    technique: {
+      nom: 'Verzilveren en standhouden',
+    },
+    prophylaxie: {
+      nom: 'Voorkomen voor je oprukt',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Niets laten hangen',
+      consigne:
+        'Loop voor elke zet je stukken langs: welke worden aangevallen, en waardoor. Je speelt pas als je het antwoord hebt.',
+      aRegarder:
+        'Telkens als het commentaar een hangend stuk noemt, van jou of van je tegenstander, laat het thema zich zien.',
+    },
+    fourchettes: {
+      nom: 'Vorken',
+      consigne:
+        'Zoek velden waar een paard twee stukken tegelijk zou raken, van jou of van je tegenstander. Dames en pionnen geven ook vorken.',
+      aRegarder: 'Let op paren stukken op velden van dezelfde kleur, een paardsprong uit elkaar.',
+    },
+    clouages: {
+      nom: 'Penningen en röntgenaanvallen',
+      consigne:
+        'Zet je zware stukken op één lijn met die van je tegenstander, en zet de jouwe niet voor je koning of dame.',
+      aRegarder:
+        'De diagonalen en lijnen waar de vijandelijke koning en dame staan: daar ontstaan penningen.',
+    },
+    couloir: {
+      nom: 'De onderste rij',
+      consigne:
+        'Houd beide onderste rijen in de gaten: die van je tegenstander om binnen te komen, de jouwe om niet opgesloten te raken. Geef je koning vroeg een luchtgaatje.',
+      aRegarder: 'Vraag je na elke ruil van zware stukken af wie de achtste rij beheerst.',
+    },
+    developpement: {
+      nom: 'Alle stukken ontwikkelen',
+      consigne:
+        'Een pion in het centrum, dan elke zet een nieuw stuk tot alles buiten staat en de koning veilig is. Geen stuk twee keer.',
+      aRegarder:
+        'Tel op zet tien je ontwikkelde stukken. Acht is uitstekend; bij vier is dit ook het thema van de volgende sessie.',
+    },
+    colonnes: {
+      nom: 'Open lijnen',
+      consigne:
+        'Zoek de lijn zonder pionnen en zet er een toren op. Dan de tweede erachter, en dring binnen op de zevende rij.',
+      aRegarder:
+        'De pionnenstructuur: de open lijn staat er al in getekend, er valt niets te berekenen.',
+    },
+    'avant-poste': {
+      nom: 'De voorpost',
+      consigne:
+        'Zoek een vooruitgeschoven veld dat geen vijandelijke pion kan aanvallen en zet er een paard neer. Dat blijft er tot het eind.',
+      aRegarder:
+        'De velden voor de achtergebleven pionnen, en die welke de vijandelijke structuur voorgoed heeft opgegeven.',
+    },
+    'roi-expose': {
+      nom: 'De koning aanvallen',
+      consigne:
+        'Tel voor de aanval de aanvallers en de verdedigers. Drie tegen twee is genoeg; twee tegen drie werkt nooit.',
+      aRegarder:
+        'De pionnenbeschutting: zodra er een veld voor de koning opengaat, is het thema daar.',
+    },
+    'pion-passe': {
+      nom: 'De vrijpion',
+      consigne:
+        'Maak een vrijpion waar je de meerderheid hebt, schuif hem op en zet je toren erachter. Blokkeer die van je tegenstander met een paard.',
+      aRegarder:
+        'Zodra de dames van het bord zijn, tel je de pionnen op elke vleugel: de meerderheid zegt waar je speelt.',
+    },
+    'deux-faiblesses': {
+      nom: 'Het principe van de twee zwaktes',
+      consigne:
+        'Leg een eerste zwakte vast en open dan een tweede front aan de andere kant. De verdediging kan ze niet allebei dekken.',
+      aRegarder:
+        'Geïsoleerde, dubbele en achtergebleven pionnen aan beide kanten: dat zijn de zwaktes die je vastlegt.',
+    },
   },
 
   creditsNotes: {
@@ -3269,16 +3392,34 @@ export const nl: Traduction = {
         theme: 'Ingesloten stuk',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Open lijnen',
+      },
+      'avant-poste': {
+        title: 'De voorpost',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'De vrijpion',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — schaken leren, spelen, beter worden',
+    ogTitle: 'Le Coup Parfait — schaken, eindelijk uitgelegd',
     androidApp: 'De Android-app',
+    privacy: 'Privacybeleid',
     deleteAccount: 'Je account verwijderen',
     installDesktop: 'Op de computer installeren',
     about: 'Over',
     admin: 'Beheer',
     friends: 'Vrienden',
     analysis: 'Een partij analyseren',
+    sharedAnalysis: 'Een geanalyseerde partij',
+    listen: 'Het programma beluisteren',
     learn: 'Leren',
     levelTest: 'Niveautest',
     tier: 'Jouw niveau',
@@ -3291,17 +3432,27 @@ export const nl: Traduction = {
     credits: 'Credits en licenties',
     editor: 'Stellingeditor',
     train: 'Trainen',
+    study: 'Studie',
     studies: 'Studies',
     endgames: 'Eindspelen',
     glossary: 'Woordenlijst',
+    opponents: 'De kunstmatige tegenstanders',
+    playFriend: 'Tegen iemand spelen',
+    playLichess: 'Tegen iemand op Lichess',
     play: 'Spelen',
+    local: 'Op hetzelfde scherm',
     computer: 'Tegen de computer',
     computerDesc: 'Vijfentwintig niveaus, van de allereerste zet tot grootmeester.',
+    liveGame: 'Lopende partij',
+    lesson: 'Leerpartij',
     watch: 'Een partij bekijken',
+    watchSomeone: 'Partij van {pseudo}',
     forgotten: 'Wachtwoord vergeten',
     elo: 'Elo-calculator',
+    arbitration: 'Geheugensteun voor arbiters',
     tools: 'Hulpmiddelen',
     draw: 'Loting',
+    stakes: 'Waar het om draait in de openingen',
     openings: 'Openingen',
     more: 'Meer',
     settings: 'Voorkeuren',
@@ -3310,8 +3461,10 @@ export const nl: Traduction = {
     duel: 'Puzzelduel',
     reset: 'Nieuw wachtwoord',
     stats: 'Statistieken',
+    tournament: 'Toernooi',
     tournaments: 'Toernooien',
     computerTournament: 'Toernooi tegen de computer',
+    verify: 'Bevestiging van het adres',
     vision: 'Bordblik',
     lessonNotFound: 'Les niet gevonden',
   },
@@ -3560,6 +3713,7 @@ export const nl: Traduction = {
     tryAgain: 'Probeer het zo nog eens.',
     serverDown: 'De server is niet bereikbaar.',
     modeComputer: 'Tegen de computer',
+    modeTournament: 'Toernooi',
     modeCorrespondence: 'Correspondentie',
     paceRapid: 'Rapid',
     paceClassical: 'Klassiek',
@@ -3633,6 +3787,7 @@ export const nl: Traduction = {
     moveNumber: 'Zet {n}',
     moveNumberLower: 'zet {n}',
     by: 'door {nom}',
+    assistant: 'Assistent',
     evaluation: 'Beoordeling: {valeur}',
     gamesShort: '{n} p.',
     white: 'Wit',

@@ -765,6 +765,7 @@ export const vi: Traduction = {
   },
 
   confidentialite: {
+    title: 'Chính sách quyền riêng tư',
     notificationsTitle: 'Thông báo',
     deleteTitle: 'Xóa tài khoản của bạn',
   },
@@ -829,6 +830,26 @@ export const vi: Traduction = {
     alreadyDone: 'Việc này đã xong từ trước',
     confirmed: 'Đã xác nhận địa chỉ',
     accountWorks: 'Tài khoản của bạn dùng được: chỉ còn xác nhận địa chỉ.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} khai cuộc được giải thích bằng mục tiêu, không phải bằng biến: ý tưởng, cấu trúc tốt, kế hoạch mỗi bên và cái bẫy trong mười nước đầu.',
+    afterE4: 'Sau 1.e4',
+    afterE4Sub: 'Chiếm trung tâm ngay, và sáu cách đáp lại.',
+    afterD4: 'Sau 1.d4',
+    afterD4Sub: 'Chậm hơn, đóng hơn, với những kế hoạch dài ba mươi nước.',
+    noCentrePawn: 'Không có tốt ở trung tâm',
+    noCentrePawnSub: 'Khai cuộc Anh và Réti: kiểm soát trung tâm từ xa bằng quân.',
+    title: 'Điều cốt lõi trong khai cuộc',
+    intro:
+      'Không có biến nào phải học thuộc. Biết mười nước lý thuyết cũng vô ích nếu đến nước mười một bạn không biết mình muốn gì, và đối thủ hầu như luôn rời sách ở nước thứ tư. Còn lại là kế hoạch: ba câu cho mỗi khai cuộc, đúng cho cả ván.',
+    searchPlaceholder: 'Tìm khai cuộc, mã ECO, cái bẫy…',
+    searchAria: 'Tìm trong các thẻ khai cuộc',
+    noMatch:
+      'Không có thẻ nào khớp với “{recherche}”. Trình khám phá biết đủ 3.810 khai cuộc có tên.',
+    explorerNote:
+      'Không thấy khai cuộc của bạn? Trình khám phá biết 3.810 khai cuộc, nhận ra cả khi đổi thứ tự nước đi và cho thống kê theo trình độ.',
   },
 
   game: {
@@ -1265,6 +1286,7 @@ export const vi: Traduction = {
     bestReturn: 'Điều đáng làm nhất lúc này',
     tierNamed: 'Bậc',
     eloAndAbove: '{min} Elo trở lên',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} điểm mấu chốt, theo lợi ích',
     practise: 'Đưa vào thực hành',
     practiseHint:
@@ -1279,6 +1301,7 @@ export const vi: Traduction = {
     inGameSpeed: '({cadence}, số ván: {parties})',
     inGameSpeedOne: '({cadence}, số ván: {parties})',
     provisionalLeft: '— còn tạm thời: cần ít nhất {n} ván nữa',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3088,8 +3111,104 @@ export const vi: Traduction = {
   },
 
   arbitrage: {
+    title: 'Ghi nhớ cho trọng tài',
     paceRapid: 'Cờ nhanh',
     paceBlitz: 'Cờ chớp',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Chơi trọn một ván cờ',
+    },
+    'pieces-en-prise': {
+      nom: 'Không còn biếu quân',
+    },
+    'voir-ladversaire': {
+      nom: 'Thấy điều đối thủ đang chuẩn bị',
+    },
+    'un-plan': {
+      nom: 'Chơi có kế hoạch',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Cột mở',
+        },
+        'l-avant-poste': {
+          titre: 'Tiền đồn',
+        },
+      },
+    },
+    technique: {
+      nom: 'Chuyển hóa và cầm cự',
+    },
+    prophylaxie: {
+      nom: 'Phòng ngừa trước khi tiến',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Không để quân nào treo',
+      consigne:
+        'Trước mỗi nước, hãy điểm lại các quân của bạn: quân nào bị tấn công, và bởi quân gì? Chưa có câu trả lời thì chưa đi.',
+      aRegarder:
+        'Mỗi khi lời bình nhắc đến một quân treo, của bạn hay của đối thủ, chủ đề đang xuất hiện.',
+    },
+    fourchettes: {
+      nom: 'Đòn đôi',
+      consigne:
+        'Tìm những ô mà mã chạm được hai quân cùng lúc, của bạn hay của đối thủ. Hậu và tốt cũng tạo đòn đôi.',
+      aRegarder: 'Để ý các cặp quân trên những ô cùng màu, cách nhau một bước mã.',
+    },
+    clouages: {
+      nom: 'Ghim và xiên',
+      consigne:
+        'Đặt các quân nặng của bạn thẳng hàng với quân đối thủ, và tránh xếp quân mình trước vua hay hậu của mình.',
+      aRegarder: 'Các đường chéo và cột nơi vua và hậu đối thủ đứng: đòn ghim sinh ra ở đó.',
+    },
+    couloir: {
+      nom: 'Hàng cuối',
+      consigne:
+        'Canh cả hai hàng cuối: của đối thủ để đột nhập, của bạn để không bị nhốt. Sớm mở một ô thoát cho vua.',
+      aRegarder: 'Sau mỗi lần đổi quân nặng, hãy hỏi ai đang kiểm soát hàng tám.',
+    },
+    developpement: {
+      nom: 'Đưa hết quân ra',
+      consigne:
+        'Một tốt vào trung tâm, rồi mỗi nước một quân mới cho đến khi tất cả đã ra và vua an toàn. Không quân nào đi hai lần.',
+      aRegarder:
+        'Đếm số quân đã phát triển ở nước mười. Tám là tuyệt vời; nếu là bốn, lần sau vẫn chủ đề này.',
+    },
+    colonnes: {
+      nom: 'Cột mở',
+      consigne:
+        'Tìm cột không có tốt và đặt một xe vào đó. Rồi xe thứ hai phía sau, và tiến vào hàng bảy.',
+      aRegarder: 'Cấu trúc tốt: cột mở đã hiện sẵn ở đó, không cần tính toán gì.',
+    },
+    'avant-poste': {
+      nom: 'Tiền đồn',
+      consigne:
+        'Tìm một ô phía trước mà không tốt nào của đối thủ tấn công được, và đặt mã vào đó. Nó sẽ ở lại đến cuối.',
+      aRegarder: 'Những ô trước tốt lạc hậu của đối thủ, và những ô mà cấu trúc của họ đã bỏ hẳn.',
+    },
+    'roi-expose': {
+      nom: 'Tấn công vua',
+      consigne:
+        'Trước khi tấn công, đếm quân công và quân thủ. Ba chọi hai là đủ; hai chọi ba không bao giờ thành công.',
+      aRegarder: 'Hàng tốt che vua: ngay khi một ô mở ra trước vua, chủ đề đã ở đó.',
+    },
+    'pion-passe': {
+      nom: 'Tốt thông',
+      consigne:
+        'Tạo tốt thông ở bên bạn có đa số, đẩy nó lên và đặt xe phía sau. Chặn tốt thông của đối thủ bằng mã.',
+      aRegarder: 'Ngay khi hai hậu rời bàn, đếm tốt ở mỗi cánh: bên đa số cho biết nên chơi ở đâu.',
+    },
+    'deux-faiblesses': {
+      nom: 'Nguyên tắc hai điểm yếu',
+      consigne:
+        'Cố định điểm yếu thứ nhất, rồi mở mặt trận thứ hai ở đầu kia. Hàng thủ không thể giữ cả hai.',
+      aRegarder:
+        'Tốt cô lập, tốt chồng và tốt lạc hậu của cả hai bên: đó là những điểm yếu cần cố định.',
+    },
   },
 
   creditsNotes: {
@@ -3130,16 +3249,34 @@ export const vi: Traduction = {
         theme: 'Quân bị bẫy',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Cột mở',
+      },
+      'avant-poste': {
+        title: 'Tiền đồn',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Tốt thông',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — học, chơi và tiến bộ trong cờ vua',
+    ogTitle: 'Le Coup Parfait — cờ vua, cuối cùng cũng được giải thích',
     androidApp: 'Ứng dụng Android',
+    privacy: 'Chính sách quyền riêng tư',
     deleteAccount: 'Xóa tài khoản của bạn',
     installDesktop: 'Cài trên máy tính',
     about: 'Giới thiệu',
     admin: 'Quản trị',
     friends: 'Bạn bè',
     analysis: 'Phân tích một ván',
+    sharedAnalysis: 'Một ván cờ đã phân tích',
+    listen: 'Nghe chương trình học',
     learn: 'Học',
     levelTest: 'Kiểm tra trình độ',
     tier: 'Bậc của bạn',
@@ -3152,17 +3289,27 @@ export const vi: Traduction = {
     credits: 'Ghi công và giấy phép',
     editor: 'Trình sửa thế cờ',
     train: 'Luyện tập',
+    study: 'Nghiên cứu',
     studies: 'Nghiên cứu',
     endgames: 'Tàn cuộc',
     glossary: 'Thuật ngữ',
+    opponents: 'Các đối thủ nhân tạo',
+    playFriend: 'Chơi với ai đó',
+    playLichess: 'Với người chơi trên Lichess',
     play: 'Chơi',
+    local: 'Cùng màn hình',
     computer: 'Đấu với máy',
     computerDesc: 'Các đối thủ được cân chỉnh, từ nước đi đầu tiên đến đại kiện tướng.',
+    liveGame: 'Ván cờ trực tiếp',
+    lesson: 'Ván cờ luyện tập',
     watch: 'Xem một ván',
+    watchSomeone: 'Ván cờ của {pseudo}',
     forgotten: 'Quên mật khẩu',
     elo: 'Máy tính Elo',
+    arbitration: 'Ghi nhớ cho trọng tài',
     tools: 'Công cụ',
     draw: 'Bốc thăm',
+    stakes: 'Điều cốt lõi trong khai cuộc',
     openings: 'Khai cuộc',
     more: 'Thêm',
     settings: 'Cài đặt',
@@ -3171,8 +3318,10 @@ export const vi: Traduction = {
     duel: 'Đấu câu đố',
     reset: 'Mật khẩu mới',
     stats: 'Thống kê',
+    tournament: 'Giải đấu',
     tournaments: 'Giải đấu',
     computerTournament: 'Giải đấu với máy tính',
+    verify: 'Xác nhận địa chỉ',
     vision: 'Nhìn bàn cờ',
     lessonNotFound: 'Không tìm thấy bài học',
   },
@@ -3417,6 +3566,7 @@ export const vi: Traduction = {
     tryAgain: 'Hãy thử lại sau giây lát.',
     serverDown: 'Không kết nối được máy chủ.',
     modeComputer: 'Đấu với máy',
+    modeTournament: 'Giải đấu',
     modeCorrespondence: 'Cờ thư',
     paceRapid: 'Cờ nhanh',
     paceClassical: 'Cờ tiêu chuẩn',
@@ -3490,6 +3640,7 @@ export const vi: Traduction = {
     moveNumber: 'Nước {n}',
     moveNumberLower: 'nước {n}',
     by: 'bởi {nom}',
+    assistant: 'Trợ lý',
     evaluation: 'Đánh giá: {valeur}',
     gamesShort: '{n} v.',
     white: 'Trắng',

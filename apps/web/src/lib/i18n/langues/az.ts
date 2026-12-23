@@ -764,6 +764,7 @@ export const az: Traduction = {
   },
 
   confidentialite: {
+    title: 'Məxfilik siyasəti',
     notificationsTitle: 'Bildirişlər',
     deleteTitle: 'Hesabını sil',
   },
@@ -829,6 +830,25 @@ export const az: Traduction = {
     alreadyDone: 'Artıq edilmişdi',
     confirmed: 'Ünvan təsdiqləndi',
     accountWorks: 'Hesabın işləyir: yalnız ünvanı təsdiqləmək qalıb.',
+  },
+
+  stakesList: {
+    pageIntro:
+      'Variantlarla deyil, məqsədi ilə izah olunan {n} debüt: ideya, piyada quruluşu, hər tərəfin planı və ilk on gedişdəki tələ.',
+    afterE4: '1.e4-dən sonra',
+    afterE4Sub: 'Mərkəz dərhal tutulur və cavab verməyin altı yolu.',
+    afterD4: '1.d4-dən sonra',
+    afterD4Sub: 'Daha yavaş, daha qapalı, otuz gedişlik planlarla.',
+    noCentrePawn: 'Mərkəzdə piyada yox',
+    noCentrePawnSub: 'İngilis və Reti: mərkəzə uzaqdan, fiqurlarla nəzarət olunur.',
+    title: 'Debütlərdə məsələ nədir',
+    intro:
+      'Əzbərləməli variant yoxdur. On birinci gedişdə nə istədiyini bilmirsənsə, on gediş nəzəriyyə kömək etmir, rəqib isə demək olar həmişə dördüncüdə kitabdan çıxır. Qalan plandır: hər debüt üçün üç cümlə, bütün partiya boyu keçərli.',
+    searchPlaceholder: 'Debüt, ECO kodu, tələ axtar…',
+    searchAria: 'Debüt vərəqlərində axtar',
+    noMatch: '“{recherche}” üçün vərəq yoxdur. Tədqiqatçı adı olan 3810 debütün hamısını tanıyır.',
+    explorerNote:
+      'Debütün burada yoxdur? Tədqiqatçı 3810 debüt bilir, gediş sırası dəyişsə də tanıyır və səviyyəyə görə statistika verir.',
   },
 
   game: {
@@ -1263,6 +1283,7 @@ export const az: Traduction = {
     bestReturn: 'İndi ən çox nə fayda verir',
     tierNamed: 'Pillə',
     eloAndAbove: '{min} Elo və yuxarı',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} vasitə, faydasına görə',
     practise: 'Təcrübədə',
     practiseHint:
@@ -1277,6 +1298,7 @@ export const az: Traduction = {
     inGameSpeed: '({cadence}, partiya: {parties})',
     inGameSpeedOne: '({cadence}, partiya: {parties})',
     provisionalLeft: '— hələ müvəqqəti: sabitləşmək üçün ən azı {n} partiya',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3083,8 +3105,109 @@ export const az: Traduction = {
   },
 
   arbitrage: {
+    title: 'Hakim yaddaşı',
     paceRapid: 'Rapid',
     paceBlitz: 'Blits',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Partiyanı sona çatdırmaq',
+    },
+    'pieces-en-prise': {
+      nom: 'Daha fiqur bağışlamamaq',
+    },
+    'voir-ladversaire': {
+      nom: 'Rəqibin nə hazırladığını görmək',
+    },
+    'un-plan': {
+      nom: 'Planla oynamaq',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Açıq xətlər',
+        },
+        'l-avant-poste': {
+          titre: 'Ön post',
+        },
+      },
+    },
+    technique: {
+      nom: 'Reallaşdırmaq və dayanmaq',
+    },
+    prophylaxie: {
+      nom: 'İrəliləməzdən əvvəl qarşısını almaq',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Heç nəyi müdafiəsiz qoymamaq',
+      consigne:
+        'Hər gedişdən əvvəl fiqurlarına bax: hansılara hücum var və nə ilə? Cavabı tapmadan oynama.',
+      aRegarder:
+        'Şərh hər dəfə müdafiəsiz fiqurdan danışanda, sənin və ya rəqibin, mövzu özünü göstərir.',
+    },
+    fourchettes: {
+      nom: 'Çəngəllər',
+      consigne:
+        'Atın eyni anda iki fiqura çatdığı xanaları axtar, sənin və ya rəqibin. Vəzirlər və piyadalar da çəngəl edir.',
+      aRegarder:
+        'Eyni rəngli xanalarda, bir at gedişi məsafəsində duran fiqur cütlərinə diqqət et.',
+    },
+    clouages: {
+      nom: 'Bağlamalar və şişlər',
+      consigne:
+        'Ağır fiqurlarını rəqibinkilərlə bir xəttə düz, özününküləri isə öz şahının və ya vəzirinin qarşısına düzmə.',
+      aRegarder:
+        'Rəqib şahının və vəzirinin durduğu diaqonallar və şaquli xətlər: bağlamalar orada yaranır.',
+    },
+    couloir: {
+      nom: 'Son üfüqi xətt',
+      consigne:
+        'Hər iki son xəttə göz qoy: onunkuna girmək, özününküdə qapanmamaq üçün. Şaha erkən hava xanası aç.',
+      aRegarder:
+        'Hər ağır fiqur dəyişməsindən sonra səkkizinci xəttə kimin nəzarət etdiyini soruş.',
+    },
+    developpement: {
+      nom: 'Bütün fiqurları çıxarmaq',
+      consigne:
+        'Mərkəzə bir piyada, sonra hər gedişdə yeni fiqur, hamısı çıxana və şah təhlükəsiz olana qədər. Heç bir fiqur iki dəfə oynamasın.',
+      aRegarder:
+        'Onuncu gedişdə inkişaf etmiş fiqurlarını say. Səkkiz əladır; dörddürsə, növbəti dəfənin mövzusu da budur.',
+    },
+    colonnes: {
+      nom: 'Açıq xətlər',
+      consigne:
+        'Piyadasız xətti tap və oraya top qoy. Sonra ikincini birincinin arxasına, və yeddinci xəttə gir.',
+      aRegarder: 'Piyada quruluşu: açıq xətt artıq orada görünür, hesablamağa heç nə yoxdur.',
+    },
+    'avant-poste': {
+      nom: 'Ön post',
+      consigne:
+        'Rəqibin heç bir piyadasının hücum edə bilmədiyi irəli xana tap və oraya at qoy. Sona qədər orada qalacaq.',
+      aRegarder:
+        'Rəqibin geri qalmış piyadalarının qarşısındakı xanalar və quruluşunun həmişəlik tərk etdiyi xanalar.',
+    },
+    'roi-expose': {
+      nom: 'Şaha hücum',
+      consigne:
+        'Hücumdan əvvəl hücum edənləri və müdafiəçiləri say. İkiyə qarşı üç kifayətdir; üçə qarşı iki heç vaxt alınmır.',
+      aRegarder: 'Piyada sığınacağı: şahın qarşısında xana açılan kimi mövzu oradadır.',
+    },
+    'pion-passe': {
+      nom: 'Keçid piyada',
+      consigne:
+        'Çoxluğun olduğu tərəfdə keçid piyada yarat, irəli sür və topu arxasına qoy. Rəqibinkini atla dayandır.',
+      aRegarder:
+        'Vəzirlər gedən kimi hər cinahda piyadaları say: çoxluq harada oynayacağını deyir.',
+    },
+    'deux-faiblesses': {
+      nom: 'İki zəiflik prinsipi',
+      consigne:
+        'Birinci zəifliyi sabitlə, sonra o biri başda ikinci cəbhə aç. Müdafiə ikisini də qoruya bilməz.',
+      aRegarder:
+        'Hər iki tərəfin təcrid olunmuş, qoşa və geri qalmış piyadaları: sabitlənən zəifliklər bunlardır.',
+    },
   },
 
   creditsNotes: {
@@ -3125,16 +3248,34 @@ export const az: Traduction = {
         theme: 'Tələyə düşən fiqur',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Açıq xətlər',
+      },
+      'avant-poste': {
+        title: 'Ön post',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Keçid piyada',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — şahmatı öyrən, oyna, inkişaf et',
+    ogTitle: 'Le Coup Parfait — şahmat, nəhayət izah olunub',
     androidApp: 'Android tətbiqi',
+    privacy: 'Məxfilik siyasəti',
     deleteAccount: 'Hesabını sil',
     installDesktop: 'Kompüterə quraşdır',
     about: 'Haqqında',
     admin: 'İdarəetmə',
     friends: 'Dostlar',
     analysis: 'Oyunu təhlil et',
+    sharedAnalysis: 'Təhlil olunmuş partiya',
+    listen: 'Proqramı dinlə',
     learn: 'Öyrən',
     levelTest: 'Səviyyə testi',
     tier: 'Sənin pillən',
@@ -3147,17 +3288,27 @@ export const az: Traduction = {
     credits: 'Təşəkkürlər və lisenziyalar',
     editor: 'Mövqe redaktoru',
     train: 'Məşq',
+    study: 'Araşdırma',
     studies: 'Araşdırmalar',
     endgames: 'Endşpillər',
     glossary: 'Lüğət',
+    opponents: 'Süni rəqiblər',
+    playFriend: 'Kiməsə qarşı oyna',
+    playLichess: 'Lichess oyunçusuna qarşı',
     play: 'Oyna',
+    local: 'Eyni ekran',
     computer: 'Kompüterə qarşı',
     computerDesc: 'İlk gedişdən qrossmeysterə qədər ölçülmüş rəqiblər.',
+    liveGame: 'Canlı partiya',
+    lesson: 'Tədris partiyası',
     watch: 'Oyuna bax',
+    watchSomeone: 'Partiya: {pseudo}',
     forgotten: 'Unudulmuş parol',
     elo: 'Elo kalkulyatoru',
+    arbitration: 'Hakim yaddaşı',
     tools: 'Alətlər',
     draw: 'Püşkatma',
+    stakes: 'Debütlərdə məsələ nədir',
     openings: 'Debütlər',
     more: 'Daha çox',
     settings: 'Ayarlar',
@@ -3166,8 +3317,10 @@ export const az: Traduction = {
     duel: 'Tapmaca dueli',
     reset: 'Yeni parol',
     stats: 'Statistika',
+    tournament: 'Turnir',
     tournaments: 'Turnirlər',
     computerTournament: 'Kompüterə qarşı turnir',
+    verify: 'Ünvanın təsdiqi',
     vision: 'Lövhə görümü',
     lessonNotFound: 'Dərs tapılmadı',
   },
@@ -3412,6 +3565,7 @@ export const az: Traduction = {
     tryAgain: 'Bir azdan cəhd et.',
     serverDown: 'Serverə qoşulmaq olmur.',
     modeComputer: 'Kompüterə qarşı',
+    modeTournament: 'Turnir',
     modeCorrespondence: 'Yazışma',
     paceRapid: 'Rapid',
     paceClassical: 'Klassik',
@@ -3484,6 +3638,7 @@ export const az: Traduction = {
     moveNumber: 'Gediş {n}',
     moveNumberLower: 'gediş {n}',
     by: 'müəllif: {nom}',
+    assistant: 'Köməkçi',
     evaluation: 'Qiymətləndirmə: {valeur}',
     gamesShort: '{n} o.',
     white: 'Ağlar',

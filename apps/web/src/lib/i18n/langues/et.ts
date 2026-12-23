@@ -762,6 +762,7 @@ export const et: Traduction = {
   },
 
   confidentialite: {
+    title: 'Privaatsuspoliitika',
     notificationsTitle: 'Teavitused',
     deleteTitle: 'Kustuta oma konto',
   },
@@ -827,6 +828,26 @@ export const et: Traduction = {
     alreadyDone: 'See oli juba tehtud',
     confirmed: 'Aadress kinnitatud',
     accountWorks: 'Sinu konto töötab: jääb vaid aadress kinnitada.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} avangut, seletatud eesmärgi, mitte variantide kaudu: idee, etturistruktuur, kummagi poole plaan ja lõks esimese kümne käigu sees.',
+    afterE4: 'Pärast 1.e4',
+    afterE4Sub: 'Kese hõivatakse kohe, ja kuus viisi vastata.',
+    afterD4: 'Pärast 1.d4',
+    afterD4Sub: 'Aeglasem, kinnisem, plaanidega kolmekümneks käiguks.',
+    noCentrePawn: 'Keskel pole etturit',
+    noCentrePawnSub: 'Inglise avang ja Réti: keset valitsetakse eemalt, viguritega.',
+    title: 'Mille nimel avangutes mängitakse',
+    intro:
+      'Ühtki varianti pole vaja pähe õppida. Kümme käiku teooriat ei aita, kui sa üheteistkümnendal ei tea, mida tahad, ja vastane lahkub raamatust peaaegu alati neljandal. Alles jääb plaan: kolm lauset avangu kohta ja see kehtib kogu partii.',
+    searchPlaceholder: 'Otsi avangut, ECO-koodi, lõksu…',
+    searchAria: 'Otsi avangukaartidelt',
+    noMatch:
+      'Ükski kaart ei vasta otsingule „{recherche}“. Uurija tunneb kõiki 3810 nimega avangut.',
+    explorerNote:
+      'Sinu avangut pole siin? Uurija tunneb neid 3810, tunneb need ära ka käikude vahetumisel ja annab statistikat tasemete kaupa.',
   },
 
   game: {
@@ -1263,6 +1284,7 @@ export const et: Traduction = {
     bestReturn: 'Mis praegu kõige rohkem annab',
     tierNamed: 'Aste',
     eloAndAbove: '{min} Elo ja üle',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} võtet kasu järgi',
     practise: 'Praktikasse',
     practiseHint:
@@ -1277,6 +1299,7 @@ export const et: Traduction = {
     inGameSpeed: '({cadence}, partiisid: {parties})',
     inGameSpeedOne: '({cadence}, partiisid: {parties})',
     provisionalLeft: '— veel esialgne: püsivaks väärtuseks vähemalt {n} partiid',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3080,8 +3103,106 @@ export const et: Traduction = {
   },
 
   arbitrage: {
+    title: 'Kohtuniku meelespea',
     paceRapid: 'Kiirmale',
     paceBlitz: 'Välkmale',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Mängida terve partii lõpuni',
+    },
+    'pieces-en-prise': {
+      nom: 'Enam mitte malendeid kinkida',
+    },
+    'voir-ladversaire': {
+      nom: 'Näha, mida vastane kavandab',
+    },
+    'un-plan': {
+      nom: 'Mängida plaaniga',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Avatud liinid',
+        },
+        'l-avant-poste': {
+          titre: 'Eelpost',
+        },
+      },
+    },
+    technique: {
+      nom: 'Realiseerida ja vastu pidada',
+    },
+    prophylaxie: {
+      nom: 'Ennetada enne edasiminekut',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Mitte midagi kaitseta jätta',
+      consigne:
+        'Vaata enne iga käiku oma malendid üle: milliseid rünnatakse ja millega? Ära käi enne, kui tead vastust.',
+      aRegarder:
+        'Iga kord, kui kommentaar mainib kaitseta malendit, sinu või vastase oma, näitab teema end.',
+    },
+    fourchettes: {
+      nom: 'Kahvlid',
+      consigne:
+        'Otsi välju, kust ratsu ulatub korraga kahe malendini, sinu või vastase omani. Kahvleid teevad ka lipud ja etturid.',
+      aRegarder: 'Märka malendipaare sama värvi väljadel, ratsuhüppe kaugusel teineteisest.',
+    },
+    clouages: {
+      nom: 'Seotused ja vardad',
+      consigne:
+        'Sea oma rasked vigurid vastase malenditega ühele joonele ja ära sea enda omi oma kuninga või lipu ette.',
+      aRegarder:
+        'Diagonaalid ja liinid, kus seisavad vastase kuningas ja lipp: seal sünnivad seotused.',
+    },
+    couloir: {
+      nom: 'Tagarida',
+      consigne:
+        'Jälgi mõlemat tagarida: vastase oma, et sisse tungida, enda oma, et mitte lõksu jääda. Tee kuningale varakult õhuauk.',
+      aRegarder: 'Küsi pärast iga raskete vigurite vahetust, kes valitseb kaheksandat rida.',
+    },
+    developpement: {
+      nom: 'Kõik vigurid mängu',
+      consigne:
+        'Ettur keskele, siis iga käiguga uus vigur, kuni kõik on väljas ja kuningas kaitstud. Ühtki vigurit kaks korda.',
+      aRegarder:
+        'Loe kümnendal käigul arendatud vigureid. Kaheksa on suurepärane; nelja puhul on see ka järgmise korra teema.',
+    },
+    colonnes: {
+      nom: 'Avatud liinid',
+      consigne:
+        'Leia liin, kus pole ettureid, ja pane sinna vanker. Siis teine esimese taha ja tungi seitsmendale reale.',
+      aRegarder: 'Etturistruktuur: avatud liin on seal juba näha, arvutada pole midagi.',
+    },
+    'avant-poste': {
+      nom: 'Eelpost',
+      consigne:
+        'Otsi ettepoole jääv väli, mida ükski vastase ettur ei saa rünnata, ja pane sinna ratsu. Ta jääb sinna lõpuni.',
+      aRegarder:
+        'Väljad vastase mahajäänud etturite ees ja need, millest tema struktuur on lõplikult loobunud.',
+    },
+    'roi-expose': {
+      nom: 'Rünnak kuningale',
+      consigne:
+        'Loe enne rünnakut ründajad ja kaitsjad. Kolm kahe vastu on küllalt; kaks kolme vastu ei toimi kunagi.',
+      aRegarder: 'Etturivari: niipea kui kuninga ees avaneb väli, on teema kohal.',
+    },
+    'pion-passe': {
+      nom: 'Vabaettur',
+      consigne:
+        'Loo vabaettur seal, kus sul on ülekaal, lükka seda edasi ja pane vanker selle taha. Vastase oma peata ratsuga.',
+      aRegarder: 'Niipea kui lipud kaovad, loe etturid mõlemal tiival: ülekaal ütleb, kus mängida.',
+    },
+    'deux-faiblesses': {
+      nom: 'Kahe nõrkuse põhimõte',
+      consigne:
+        'Fikseeri esimene nõrkus ja ava siis teises otsas teine rinne. Kaitse ei jõua mõlemat katta.',
+      aRegarder:
+        'Mõlema poole isoleeritud, topelt- ja mahajäänud etturid: need on nõrkused, mida fikseerida.',
+    },
   },
 
   creditsNotes: {
@@ -3122,16 +3243,34 @@ export const et: Traduction = {
         theme: 'Lõksu jäänud nupp',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Avatud liinid',
+      },
+      'avant-poste': {
+        title: 'Eelpost',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Vabaettur',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — õpi, mängi ja arene males',
+    ogTitle: 'Le Coup Parfait — male, lõpuks lahti seletatud',
     androidApp: 'Androidi rakendus',
+    privacy: 'Privaatsuspoliitika',
     deleteAccount: 'Kustuta oma konto',
     installDesktop: 'Paigalda arvutisse',
     about: 'Teave',
     admin: 'Haldus',
     friends: 'Sõbrad',
     analysis: 'Analüüsi partiid',
+    sharedAnalysis: 'Analüüsitud partii',
+    listen: 'Kuula programmi',
     learn: 'Õpi',
     levelTest: 'Tasemetest',
     tier: 'Sinu aste',
@@ -3144,17 +3283,27 @@ export const et: Traduction = {
     credits: 'Tänud ja litsentsid',
     editor: 'Seisu redaktor',
     train: 'Treening',
+    study: 'Uuring',
     studies: 'Uuringud',
     endgames: 'Lõppmängud',
     glossary: 'Sõnastik',
+    opponents: 'Tehisvastased',
+    playFriend: 'Mängi kellegi vastu',
+    playLichess: 'Lichessi mängija vastu',
     play: 'Mängi',
+    local: 'Sama ekraan',
     computer: 'Arvuti vastu',
     computerDesc: 'Astmeliselt tugevnevad vastased, esimesest käigust suurmeistrini.',
+    liveGame: 'Käimasolev partii',
+    lesson: 'Õppepartii',
     watch: 'Vaata partiid',
+    watchSomeone: 'Partii: {pseudo}',
     forgotten: 'Unustatud parool',
     elo: 'Elo kalkulaator',
+    arbitration: 'Kohtuniku meelespea',
     tools: 'Tööriistad',
     draw: 'Loosimine',
+    stakes: 'Mille nimel avangutes mängitakse',
     openings: 'Avangud',
     more: 'Veel',
     settings: 'Seaded',
@@ -3163,8 +3312,10 @@ export const et: Traduction = {
     duel: 'Ülesannete duell',
     reset: 'Uus parool',
     stats: 'Statistika',
+    tournament: 'Turniir',
     tournaments: 'Turniirid',
     computerTournament: 'Turniir arvuti vastu',
+    verify: 'Aadressi kinnitamine',
     vision: 'Lauanägemine',
     lessonNotFound: 'Õppetundi ei leitud',
   },
@@ -3411,6 +3562,7 @@ export const et: Traduction = {
     tryAgain: 'Proovi veidi hiljem.',
     serverDown: 'Serveriga ei saa ühendust.',
     modeComputer: 'Arvuti vastu',
+    modeTournament: 'Turniir',
     modeCorrespondence: 'Kirimale',
     paceRapid: 'Kiirmale',
     paceClassical: 'Klassikaline',
@@ -3483,6 +3635,7 @@ export const et: Traduction = {
     moveNumber: 'Käik {n}',
     moveNumberLower: 'käik {n}',
     by: 'autor: {nom}',
+    assistant: 'Abiline',
     evaluation: 'Hinnang: {valeur}',
     gamesShort: '{n} p.',
     white: 'Valge',

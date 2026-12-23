@@ -793,6 +793,7 @@ export const sv: Traduction = {
   },
 
   confidentialite: {
+    title: 'Integritetspolicy',
     notificationsTitle: 'Aviseringar',
     deleteTitle: 'Radera ditt konto',
   },
@@ -858,6 +859,25 @@ export const sv: Traduction = {
     alreadyDone: 'Det var redan gjort',
     confirmed: 'Adressen är bekräftad',
     accountWorks: 'Kontot fungerar: bara adressen återstår att bekräfta.',
+  },
+
+  stakesList: {
+    pageIntro:
+      '{n} öppningar förklarade genom vad de vill, inte genom varianter: idén, bondestrukturen, vardera sidans plan och fällan i de tio första dragen.',
+    afterE4: 'Efter 1.e4',
+    afterE4Sub: 'Centrum tas direkt, och de sex sätten att svara.',
+    afterD4: 'Efter 1.d4',
+    afterD4Sub: 'Långsammare, slutnare, med planer på trettio drag.',
+    noCentrePawn: 'Ingen bonde i centrum',
+    noCentrePawnSub: 'Engelskt och Réti: centrum kontrolleras på håll, med pjäser.',
+    title: 'Vad öppningarna går ut på',
+    intro:
+      'Ingen variant att plugga in. Tio drag teori hjälper inte om du inte vet vad du vill i det elfte, och motståndaren lämnar boken nästan alltid i det fjärde. Kvar är planen: tre meningar per öppning, och den gäller hela partiet.',
+    searchPlaceholder: 'Sök en öppning, en ECO-kod, en fälla…',
+    searchAria: 'Sök bland öppningsbladen',
+    noMatch: 'Inget blad matchar ”{recherche}”. Utforskaren kan alla 3 810 namngivna öppningar.',
+    explorerNote:
+      'Finns inte din öppning? Utforskaren kan 3 810, känner igen dem vid dragomkastning och ger statistik per nivå.',
   },
 
   game: {
@@ -1338,6 +1358,7 @@ export const sv: Traduction = {
     bestReturn: 'Vad som ger mest just nu',
     tierNamed: 'Steg',
     eloAndAbove: 'från {min} Elo',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} hävstänger, efter utdelning',
     practise: 'Omsätt i praktiken',
     practiseHint:
@@ -1352,6 +1373,7 @@ export const sv: Traduction = {
     inGameSpeed: '({cadence}, partier: {parties})',
     inGameSpeedOne: '({cadence}, partier: {parties})',
     provisionalLeft: '— ännu preliminärt: minst {n} partier till för ett säkert värde',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3196,8 +3218,108 @@ export const sv: Traduction = {
   },
 
   arbitrage: {
+    title: 'Domarens minneslista',
     paceRapid: 'Snabbschack',
     paceBlitz: 'Blixt',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Ta sig igenom ett helt parti',
+    },
+    'pieces-en-prise': {
+      nom: 'Sluta ge bort pjäser',
+    },
+    'voir-ladversaire': {
+      nom: 'Se vad motståndaren förbereder',
+    },
+    'un-plan': {
+      nom: 'Spela med en plan',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Öppna linjer',
+        },
+        'l-avant-poste': {
+          titre: 'Utposten',
+        },
+      },
+    },
+    technique: {
+      nom: 'Förvalta och hålla emot',
+    },
+    prophylaxie: {
+      nom: 'Förebygga före framstöten',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Inte lämna något hängande',
+      consigne:
+        'Gå igenom dina pjäser före varje drag: vilka är angripna, och av vad. Dra inte förrän du har svaret.',
+      aRegarder:
+        'Varje gång kommentaren nämner en hängande pjäs, din eller motståndarens, visar sig temat.',
+    },
+    fourchettes: {
+      nom: 'Gafflar',
+      consigne:
+        'Leta efter fält där en springare når två pjäser på en gång, dina eller motståndarens. Damer och bönder gör också gafflar.',
+      aRegarder: 'Se efter par av pjäser på fält av samma färg, ett springardrag isär.',
+    },
+    clouages: {
+      nom: 'Bindningar och spett',
+      consigne:
+        'Ställ dina tunga pjäser i linje med motståndarens, och ställ inte dina egna framför din kung eller dam.',
+      aRegarder:
+        'Diagonalerna och linjerna där motståndarens kung och dam står: där föds bindningarna.',
+    },
+    couloir: {
+      nom: 'Grundraden',
+      consigne:
+        'Bevaka båda grundraderna: motståndarens för att ta dig in, din egen för att inte bli instängd. Tidigt ett luftfält åt kungen.',
+      aRegarder: 'Fråga dig efter varje byte av tunga pjäser vem som behärskar åttonde raden.',
+    },
+    developpement: {
+      nom: 'Få ut alla pjäser',
+      consigne:
+        'En bonde i centrum, sedan en ny pjäs i varje drag tills allt är ute och kungen är trygg. Ingen pjäs två gånger.',
+      aRegarder:
+        'Räkna dina utvecklade pjäser i drag tio. Åtta är utmärkt; vid fyra är detta temat nästa gång också.',
+    },
+    colonnes: {
+      nom: 'Öppna linjer',
+      consigne:
+        'Hitta linjen utan bönder och ställ ett torn där. Sedan det andra bakom det första, och ta dig in på sjunde raden.',
+      aRegarder:
+        'Bondestrukturen: den öppna linjen är redan ritad där, det finns inget att räkna på.',
+    },
+    'avant-poste': {
+      nom: 'Utposten',
+      consigne:
+        'Leta efter ett framskjutet fält som ingen fientlig bonde kan angripa och ställ en springare där. Den står kvar till slutet.',
+      aRegarder:
+        'Fälten framför motståndarens efterblivna bönder och de som strukturen har övergett för gott.',
+    },
+    'roi-expose': {
+      nom: 'Angripa kungen',
+      consigne:
+        'Räkna angripare och försvarare före anfallet. Tre mot två räcker; två mot tre fungerar aldrig.',
+      aRegarder: 'Bondeskyddet: så fort ett fält öppnas framför kungen är temat där.',
+    },
+    'pion-passe': {
+      nom: 'Fribonden',
+      consigne:
+        'Skapa en fribonde där du har majoritet, driv fram den och ställ tornet bakom. Blockera motståndarens med en springare.',
+      aRegarder:
+        'Så fort damerna är borta, räkna bönderna på varje flygel: majoriteten säger var du ska spela.',
+    },
+    'deux-faiblesses': {
+      nom: 'Principen om två svagheter',
+      consigne:
+        'Fixera en första svaghet och öppna sedan en andra front i andra änden. Försvaret kan inte täcka båda.',
+      aRegarder:
+        'Isolerade, dubblerade och efterblivna bönder på båda sidor: det är svagheterna man fixerar.',
+    },
   },
 
   creditsNotes: {
@@ -3238,16 +3360,34 @@ export const sv: Traduction = {
         theme: 'Fångad pjäs',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Öppna linjer',
+      },
+      'avant-poste': {
+        title: 'Utposten',
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Fribonden',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — lär dig, spela och utvecklas i schack',
+    ogTitle: 'Le Coup Parfait — schack, äntligen förklarat',
     androidApp: 'Android-appen',
+    privacy: 'Integritetspolicy',
     deleteAccount: 'Radera ditt konto',
     installDesktop: 'Installera på datorn',
     about: 'Om',
     admin: 'Administration',
     friends: 'Vänner',
     analysis: 'Analysera ett parti',
+    sharedAnalysis: 'Ett analyserat parti',
+    listen: 'Lyssna på kursen',
     learn: 'Lär dig',
     levelTest: 'Nivåtest',
     tier: 'Din nivå',
@@ -3260,17 +3400,27 @@ export const sv: Traduction = {
     credits: 'Tack och licenser',
     editor: 'Ställningsredigerare',
     train: 'Träna',
+    study: 'Studie',
     studies: 'Studier',
     endgames: 'Slutspel',
     glossary: 'Ordlista',
+    opponents: 'De artificiella motståndarna',
+    playFriend: 'Spela mot någon',
+    playLichess: 'Mot någon på Lichess',
     play: 'Spela',
+    local: 'På samma skärm',
     computer: 'Mot datorn',
     computerDesc: 'Tjugofem nivåer, från allra första draget till stormästare.',
+    liveGame: 'Parti i direktsändning',
+    lesson: 'Lärparti',
     watch: 'Se ett parti',
+    watchSomeone: 'Parti: {pseudo}',
     forgotten: 'Glömt lösenord',
     elo: 'Elo-räknare',
+    arbitration: 'Domarens minneslista',
     tools: 'Verktyg',
     draw: 'Lottning',
+    stakes: 'Vad öppningarna går ut på',
     openings: 'Öppningar',
     more: 'Mer',
     settings: 'Inställningar',
@@ -3279,8 +3429,10 @@ export const sv: Traduction = {
     duel: 'Problemduell',
     reset: 'Nytt lösenord',
     stats: 'Statistik',
+    tournament: 'Turnering',
     tournaments: 'Turneringar',
     computerTournament: 'Turnering mot datorn',
+    verify: 'Bekräftelse av adressen',
     vision: 'Brädblick',
     lessonNotFound: 'Lektionen hittades inte',
   },
@@ -3527,6 +3679,7 @@ export const sv: Traduction = {
     tryAgain: 'Försök igen om en stund.',
     serverDown: 'Servern går inte att nå.',
     modeComputer: 'Mot datorn',
+    modeTournament: 'Turnering',
     modeCorrespondence: 'Korrespondens',
     paceRapid: 'Snabbschack',
     paceClassical: 'Klassiskt',
@@ -3599,6 +3752,7 @@ export const sv: Traduction = {
     moveNumber: 'Drag {n}',
     moveNumberLower: 'drag {n}',
     by: 'av {nom}',
+    assistant: 'Assistent',
     evaluation: 'Bedömning: {valeur}',
     gamesShort: '{n} p.',
     white: 'Vit',

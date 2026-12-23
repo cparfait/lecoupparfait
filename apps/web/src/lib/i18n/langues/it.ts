@@ -806,6 +806,7 @@ export const it: Traduction = {
   },
 
   confidentialite: {
+    title: 'Informativa sulla privacy',
     notificationsTitle: 'Notifiche',
     deleteTitle: 'Elimina il tuo account',
   },
@@ -872,6 +873,26 @@ export const it: Traduction = {
     alreadyDone: 'Era già fatto',
     confirmed: 'Indirizzo confermato',
     accountWorks: "Il tuo account funziona: resta solo da confermare l'indirizzo.",
+  },
+
+  stakesList: {
+    pageIntro:
+      "{n} aperture spiegate da ciò che cercano e non dalle varianti: l'idea, la struttura dei pedoni, il piano di ogni campo e la trappola delle prime dieci mosse.",
+    afterE4: 'Dopo 1.e4',
+    afterE4Sub: 'Il centro preso subito, e i sei modi di rispondere.',
+    afterD4: 'Dopo 1.d4',
+    afterD4Sub: 'Più lento, più chiuso, con piani che durano trenta mosse.',
+    noCentrePawn: 'Nessun pedone al centro',
+    noCentrePawnSub: "L'inglese e la Réti: il centro si controlla da lontano, con i pezzi.",
+    title: 'La posta in gioco nelle aperture',
+    intro:
+      "Nessuna variante da imparare a memoria. Sapere dieci mosse di teoria non serve se all'undicesima non sai cosa cerchi, e l'avversario esce dal libro quasi sempre alla quarta. Resta il piano: sta in tre frasi per apertura e vale per tutta la partita.",
+    searchPlaceholder: "Cerca un'apertura, un codice ECO, una trappola…",
+    searchAria: 'Cerca nelle schede di apertura',
+    noMatch:
+      "Nessuna scheda corrisponde a «{recherche}». L'esploratore conosce tutte le 3810 aperture con un nome.",
+    explorerNote:
+      "La tua apertura non c'è? L'esploratore ne conosce 3810, le riconosce per trasposizione e dà le statistiche per fascia di livello.",
   },
 
   game: {
@@ -1355,6 +1376,7 @@ export const it: Traduction = {
     bestReturn: 'Ciò che rende di più adesso',
     tierNamed: 'Livello',
     eloAndAbove: '{min} Elo e oltre',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} leve, in ordine di resa',
     practise: 'Metterlo in pratica',
     practiseHint:
@@ -1369,6 +1391,7 @@ export const it: Traduction = {
     inGameSpeed: '({cadence}, partite: {parties})',
     inGameSpeedOne: '({cadence}, partite: {parties})',
     provisionalLeft: '— ancora provvisorio: servono almeno {n} partite per stabilizzarlo',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3235,8 +3258,108 @@ export const it: Traduction = {
   },
 
   arbitrage: {
+    title: 'Promemoria di arbitraggio',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Arrivare in fondo a una partita',
+    },
+    'pieces-en-prise': {
+      nom: 'Non regalare più pezzi',
+    },
+    'voir-ladversaire': {
+      nom: "Vedere cosa prepara l'avversario",
+    },
+    'un-plan': {
+      nom: 'Giocare con un piano',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Le colonne aperte',
+        },
+        'l-avant-poste': {
+          titre: "L'avamposto",
+        },
+      },
+    },
+    technique: {
+      nom: 'Concretizzare e resistere',
+    },
+    prophylaxie: {
+      nom: 'Prevenire prima di avanzare',
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'Non lasciare nulla in presa',
+      consigne:
+        'Prima di ogni mossa passa in rassegna i tuoi pezzi: quali sono attaccati, e da cosa. Non muovi finché non hai risposto.',
+      aRegarder:
+        'Ogni volta che il commento parla di un pezzo in presa, tuo o suo, il tema si sta mostrando.',
+    },
+    fourchettes: {
+      nom: 'Le forchette',
+      consigne:
+        'Cerca le case da cui un cavallo raggiungerebbe due pezzi insieme, tuoi o suoi. Anche donne e pedoni fanno forchette.',
+      aRegarder: 'Individua coppie di pezzi su case dello stesso colore, a una mossa di cavallo.',
+    },
+    clouages: {
+      nom: 'Inchiodature e infilate',
+      consigne:
+        'Allinea i tuoi pezzi pesanti ai suoi ed evita di allineare i tuoi davanti al re o alla donna.',
+      aRegarder:
+        'Le diagonali e le colonne dove stanno il suo re e la sua donna: lì nascono le inchiodature.',
+    },
+    couloir: {
+      nom: "L'ultima traversa",
+      consigne:
+        "Sorveglia le due ultime traverse: la sua per entrarci, la tua per non restare chiuso. Presto una casa d'aria per il re.",
+      aRegarder: "Dopo ogni cambio di pezzi pesanti, chiediti chi controlla l'ottava traversa.",
+    },
+    developpement: {
+      nom: 'Sviluppare tutti i pezzi',
+      consigne:
+        'Un pedone al centro, poi un pezzo nuovo a ogni mossa finché tutto è fuori e il re al sicuro. Nessun pezzo due volte.',
+      aRegarder:
+        'Conta i pezzi sviluppati alla decima mossa. Otto è ottimo; quattro, e questo sarà il tema anche della prossima seduta.',
+    },
+    colonnes: {
+      nom: 'Le colonne aperte',
+      consigne:
+        'Trova la colonna senza pedoni e mettici una torre. Poi la seconda dietro la prima, ed entra in settima traversa.',
+      aRegarder:
+        "La struttura dei pedoni: la colonna aperta è già disegnata lì, non c'è nulla da calcolare.",
+    },
+    'avant-poste': {
+      nom: "L'avamposto",
+      consigne:
+        'Cerca una casa avanzata che nessun suo pedone possa attaccare e piazzaci un cavallo. Ci resterà fino alla fine.',
+      aRegarder:
+        'Le case davanti ai suoi pedoni arretrati e quelle che la sua struttura ha abbandonato per sempre.',
+    },
+    'roi-expose': {
+      nom: 'Attaccare il re',
+      consigne:
+        "Prima di lanciare l'attacco, conta attaccanti e difensori. Tre contro due basta; due contro tre non funziona mai.",
+      aRegarder: 'Il suo riparo di pedoni: appena si apre una casa davanti al re, il tema è lì.',
+    },
+    'pion-passe': {
+      nom: 'Il pedone passato',
+      consigne:
+        'Crea un pedone passato dove hai la maggioranza, spingilo e metti la torre dietro. Blocca il suo con un cavallo.',
+      aRegarder:
+        'Appena spariscono le donne, conta i pedoni di ogni ala: la maggioranza dice da che parte giocare.',
+    },
+    'deux-faiblesses': {
+      nom: 'Il principio delle due debolezze',
+      consigne:
+        "Fissa una prima debolezza, poi apri un secondo fronte all'altro capo. La sua difesa non può coprirle entrambe.",
+      aRegarder:
+        'I pedoni isolati, doppiati e arretrati dei due campi: sono queste le debolezze da fissare.',
+    },
   },
 
   creditsNotes: {
@@ -3277,16 +3400,34 @@ export const it: Traduction = {
         theme: 'Pezzo intrappolato',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Le colonne aperte',
+      },
+      'avant-poste': {
+        title: "L'avamposto",
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'Il pedone passato',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — imparare, giocare, migliorare a scacchi',
+    ogTitle: 'Le Coup Parfait — gli scacchi, finalmente spiegati',
     androidApp: "L'app Android",
+    privacy: 'Informativa sulla privacy',
     deleteAccount: 'Elimina il tuo account',
     installDesktop: 'Installa sul computer',
     about: 'Informazioni',
     admin: 'Amministrazione',
     friends: 'Amici',
     analysis: 'Analizza una partita',
+    sharedAnalysis: 'Una partita analizzata',
+    listen: 'Ascolta il programma',
     learn: 'Imparare',
     levelTest: 'Test di livello',
     tier: 'Il tuo livello',
@@ -3299,17 +3440,27 @@ export const it: Traduction = {
     credits: 'Crediti e licenze',
     editor: 'Editor di posizioni',
     train: 'Allenarsi',
+    study: 'Studio',
     studies: 'Studi',
     endgames: 'Finali',
     glossary: 'Glossario',
+    opponents: 'Gli avversari artificiali',
+    playFriend: 'Gioca contro qualcuno',
+    playLichess: 'Contro qualcuno su Lichess',
     play: 'Gioca',
+    local: 'Sullo stesso schermo',
     computer: 'Contro il computer',
     computerDesc: 'Venticinque livelli, dalla primissima mossa al grande maestro.',
+    liveGame: 'Partita in diretta',
+    lesson: 'Partita didattica',
     watch: 'Guarda una partita',
+    watchSomeone: 'Partita di {pseudo}',
     forgotten: 'Password dimenticata',
     elo: 'Calcolatore Elo',
+    arbitration: 'Promemoria di arbitraggio',
     tools: 'Strumenti',
     draw: 'Sorteggio',
+    stakes: 'La posta in gioco nelle aperture',
     openings: 'Aperture',
     more: 'Altro',
     settings: 'Preferenze',
@@ -3318,8 +3469,10 @@ export const it: Traduction = {
     duel: 'Duello di puzzle',
     reset: 'Nuova password',
     stats: 'Statistiche',
+    tournament: 'Torneo',
     tournaments: 'Tornei',
     computerTournament: 'Torneo contro il computer',
+    verify: "Conferma dell'indirizzo",
     vision: 'Colpo d’occhio',
     lessonNotFound: 'Lezione non trovata',
   },
@@ -3569,6 +3722,7 @@ export const it: Traduction = {
     tryAgain: 'Riprova tra un attimo.',
     serverDown: 'Il server non è raggiungibile.',
     modeComputer: 'Contro il computer',
+    modeTournament: 'Torneo',
     modeCorrespondence: 'Corrispondenza',
     paceRapid: 'Rapid',
     paceClassical: 'Classica',
@@ -3642,6 +3796,7 @@ export const it: Traduction = {
     moveNumber: 'Mossa {n}',
     moveNumberLower: 'mossa {n}',
     by: 'di {nom}',
+    assistant: 'Assistente',
     evaluation: 'Valutazione: {valeur}',
     gamesShort: '{n} p.',
     white: 'Bianco',

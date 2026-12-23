@@ -773,6 +773,7 @@ export const ca: Traduction = {
   },
 
   confidentialite: {
+    title: 'Política de privadesa',
     notificationsTitle: 'Notificacions',
     deleteTitle: 'Eliminar el teu compte',
   },
@@ -838,6 +839,26 @@ export const ca: Traduction = {
     alreadyDone: 'Ja estava fet',
     confirmed: 'Adreça confirmada',
     accountWorks: "El teu compte funciona: només falta confirmar l'adreça.",
+  },
+
+  stakesList: {
+    pageIntro:
+      "{n} obertures explicades pel que busquen i no per les variants: la idea, l'estructura de peons, el pla de cada bàndol i el parany de les deu primeres jugades.",
+    afterE4: "Després d'1.e4",
+    afterE4Sub: 'El centre ocupat de seguida, i les sis maneres de respondre.',
+    afterD4: "Després d'1.d4",
+    afterD4Sub: 'Més lent, més tancat, amb plans de trenta jugades.',
+    noCentrePawn: 'Sense peó al centre',
+    noCentrePawnSub: "L'anglesa i la Réti: el centre es controla de lluny, amb peces.",
+    title: 'Què hi ha en joc a les obertures',
+    intro:
+      "Cap variant per memoritzar. Saber deu jugades de teoria no serveix de res si a l'onzena no saps què busques, i el rival gairebé sempre surt del llibre a la quarta. Queda el pla: tres frases per obertura, i val per a tota la partida.",
+    searchPlaceholder: 'Busca una obertura, un codi ECO, un parany…',
+    searchAria: "Busca a les fitxes d'obertures",
+    noMatch:
+      "Cap fitxa coincideix amb «{recherche}». L'explorador coneix les 3.810 obertures amb nom.",
+    explorerNote:
+      "No hi ha la teva obertura? L'explorador en coneix 3.810, les reconeix per transposició i dona estadístiques per nivell.",
   },
 
   game: {
@@ -1283,6 +1304,7 @@ export const ca: Traduction = {
     bestReturn: 'El que ara rendeix més',
     tierNamed: 'Nivell',
     eloAndAbove: '{min} Elo o més',
+    eloRange: '{min} – {max} Elo',
     leversCount: '{n} palanques, per ordre de rendiment',
     practise: 'Posa-ho en pràctica',
     practiseHint:
@@ -1297,6 +1319,7 @@ export const ca: Traduction = {
     inGameSpeed: '({cadence}, partides: {parties})',
     inGameSpeedOne: '({cadence}, partides: {parties})',
     provisionalLeft: '— encara provisional: falten almenys {n} partides per estabilitzar-lo',
+    testedOn: ' ({date})',
   },
 
   principles: {
@@ -3125,8 +3148,109 @@ export const ca: Traduction = {
   },
 
   arbitrage: {
+    title: "Guia d'arbitratge",
     paceRapid: 'Ràpida',
     paceBlitz: 'Blitz',
+  },
+
+  paliers: {
+    regles: {
+      nom: 'Acabar una partida sencera',
+    },
+    'pieces-en-prise': {
+      nom: 'No regalar més peces',
+    },
+    'voir-ladversaire': {
+      nom: 'Veure què prepara el rival',
+    },
+    'un-plan': {
+      nom: 'Jugar amb un pla',
+      leviers: {
+        'les-colonnes-ouvertes': {
+          titre: 'Les columnes obertes',
+        },
+        'l-avant-poste': {
+          titre: "L'avançada",
+        },
+      },
+    },
+    technique: {
+      nom: 'Convertir i resistir',
+    },
+    prophylaxie: {
+      nom: "Prevenir abans d'avançar",
+    },
+  },
+
+  seances: {
+    'rien-en-prise': {
+      nom: 'No deixar res penjat',
+      consigne:
+        'Abans de cada jugada, repassa les teves peces: quines estan atacades i per què. No juguis fins que tinguis la resposta.',
+      aRegarder:
+        "Cada vegada que el comentari parla d'una peça penjada, teva o seva, és el tema que apareix.",
+    },
+    fourchettes: {
+      nom: 'Les forquilles',
+      consigne:
+        "Busca les caselles des d'on un cavall arribaria a dues peces alhora, teves o seves. Les dames i els peons també en fan.",
+      aRegarder:
+        "Fixa't en les parelles de peces en caselles del mateix color, a un salt de cavall.",
+    },
+    clouages: {
+      nom: 'Clavades i enfilades',
+      consigne:
+        'Alinea les teves peces pesants amb les seves i evita alinear les teves davant del teu rei o la teva dama.',
+      aRegarder:
+        'Les diagonals i les columnes on hi ha el seu rei i la seva dama: allà neixen les clavades.',
+    },
+    couloir: {
+      nom: "L'última fila",
+      consigne:
+        "Vigila les dues últimes files: la seva per entrar-hi, la teva per no quedar-hi tancat. Aviat, una casella d'aire per al rei.",
+      aRegarder: "Després de cada canvi de peces pesants, pregunta't qui controla la vuitena fila.",
+    },
+    developpement: {
+      nom: 'Treure totes les peces',
+      consigne:
+        'Un peó al centre i després una peça nova a cada jugada fins que tot sigui fora i el rei estigui segur. Cap peça dues vegades.',
+      aRegarder:
+        'Compta les peces desenvolupades a la jugada deu. Vuit és excel·lent; amb quatre, aquest serà també el tema de la pròxima sessió.',
+    },
+    colonnes: {
+      nom: 'Les columnes obertes',
+      consigne:
+        'Troba la columna sense peons i posa-hi una torre. Després la segona darrere la primera, i entra a la setena fila.',
+      aRegarder:
+        "L'estructura de peons: la columna oberta ja hi és dibuixada, no cal calcular res.",
+    },
+    'avant-poste': {
+      nom: "L'avançada",
+      consigne:
+        "Busca una casella avançada que cap peó seu pugui atacar i instal·la-hi un cavall. S'hi quedarà fins al final.",
+      aRegarder:
+        'Les caselles davant dels seus peons endarrerits i les que la seva estructura ha abandonat per sempre.',
+    },
+    'roi-expose': {
+      nom: 'Atacar el rei',
+      consigne:
+        "Abans d'atacar, compta atacants i defensors. Tres contra dos n'hi ha prou; dos contra tres no funciona mai.",
+      aRegarder: "El seu refugi de peons: quan s'obre una casella davant del rei, el tema és allà.",
+    },
+    'pion-passe': {
+      nom: 'El peó passat',
+      consigne:
+        "Crea un peó passat on tinguis majoria, avança'l i posa la torre al darrere. Bloqueja el seu amb un cavall.",
+      aRegarder:
+        'Quan marxen les dames, compta els peons de cada ala: la majoria diu a quina banda jugar.',
+    },
+    'deux-faiblesses': {
+      nom: 'El principi de les dues debilitats',
+      consigne:
+        "Fixa una primera debilitat i obre un segon front a l'altra punta. La defensa no pot cobrir-les totes dues.",
+      aRegarder:
+        'Els peons aïllats, doblats i endarrerits dels dos bàndols: aquestes són les debilitats que es fixen.',
+    },
   },
 
   creditsNotes: {
@@ -3167,16 +3291,34 @@ export const ca: Traduction = {
         theme: 'Peça atrapada',
       },
     },
+    milieu: {
+      'colonnes-ouvertes': {
+        title: 'Les columnes obertes',
+      },
+      'avant-poste': {
+        title: "L'avançada",
+      },
+    },
+    finale: {
+      'pion-passe': {
+        title: 'El peó passat',
+      },
+    },
   },
 
   meta: {
+    rootTitle: 'Le Coup Parfait — aprendre, jugar i millorar als escacs',
+    ogTitle: 'Le Coup Parfait — els escacs, per fi explicats',
     androidApp: "L'aplicació Android",
+    privacy: 'Política de privadesa',
     deleteAccount: 'Eliminar el teu compte',
     installDesktop: 'Instal·lar a l’ordinador',
     about: 'Quant a',
     admin: 'Administració',
     friends: 'Amics',
     analysis: 'Analitzar una partida',
+    sharedAnalysis: 'Una partida analitzada',
+    listen: 'Escoltar el programa',
     learn: 'Aprendre',
     levelTest: 'Prova de nivell',
     tier: 'El teu nivell',
@@ -3189,17 +3331,27 @@ export const ca: Traduction = {
     credits: 'Crèdits i llicències',
     editor: 'Editor de posicions',
     train: 'Entrenar',
+    study: 'Estudi',
     studies: 'Estudis',
     endgames: 'Finals',
     glossary: 'Glossari',
+    opponents: 'Els rivals artificials',
+    playFriend: 'Jugar contra algú',
+    playLichess: 'Contra algú de Lichess',
     play: 'Jugar',
+    local: 'Mateixa pantalla',
     computer: 'Contra l’ordinador',
     computerDesc: 'Rivals calibrats, des de la primera jugada fins a gran mestre.',
+    liveGame: 'Partida en directe',
+    lesson: 'Partida didàctica',
     watch: 'Mirar una partida',
+    watchSomeone: 'Partida de {pseudo}',
     forgotten: 'Contrasenya oblidada',
     elo: 'Calculadora Elo',
+    arbitration: "Guia d'arbitratge",
     tools: 'Eines',
     draw: 'Sorteig',
+    stakes: 'Què hi ha en joc a les obertures',
     openings: 'Obertures',
     more: 'Més',
     settings: 'Preferències',
@@ -3208,8 +3360,10 @@ export const ca: Traduction = {
     duel: 'Duel de problemes',
     reset: 'Contrasenya nova',
     stats: 'Estadístiques',
+    tournament: 'Torneig',
     tournaments: 'Tornejos',
     computerTournament: "Torneig contra l'ordinador",
+    verify: "Confirmació de l'adreça",
     vision: 'Visió',
     lessonNotFound: "No s'ha trobat la lliçó",
   },
@@ -3458,6 +3612,7 @@ export const ca: Traduction = {
     tryAgain: "Torna-ho a provar d'aquí a un moment.",
     serverDown: 'No es pot contactar amb el servidor.',
     modeComputer: 'Contra l’ordinador',
+    modeTournament: 'Torneig',
     modeCorrespondence: 'Correspondència',
     paceRapid: 'Ràpida',
     paceClassical: 'Clàssica',
@@ -3532,6 +3687,7 @@ export const ca: Traduction = {
     moveNumber: 'Jugada {n}',
     moveNumberLower: 'jugada {n}',
     by: 'per {nom}',
+    assistant: 'Assistent',
     evaluation: 'Avaluació: {valeur}',
     gamesShort: '{n} p.',
     white: 'Blanques',
