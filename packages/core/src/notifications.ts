@@ -14,7 +14,7 @@
  * (rappel du défi du jour). Le second ne peut pas importer les dictionnaires —
  * son image ne contient que `packages/core`, `packages/db` et `apps/server`.
  *
- * Le français et l'anglais s'écrivent en fonctions, dix autres langues en
+ * Le français et l'anglais s'écrivent en fonctions, dix-huit autres langues en
  * modèles à trous (`MODELES`). Toute autre langue reçoit l'anglais.
  */
 
@@ -289,6 +289,117 @@ const MODELES: Record<
     correspondance: ['{a} 走棋了', '轮到你了。剩余答复天数：{j}。'],
     defiDuJour: ['今日挑战在等你', '一道适合你水平的谜题，午夜前有效。'],
     essai: ['Le Coup Parfait', '一切正常：你的邀请会出现在这里。'],
+  },
+  ja: {
+    defi: ['{a}さんから対局のお誘い', '{c}。招待の期限は5分です。'],
+    duel: ['{a}さんからパズル対決の挑戦', '3分間、同じパズルで勝負。招待の期限は5分です。'],
+    amiDemande: [
+      '{a}さんが友達に追加したがっています',
+      '友達リストを開いて、承認するか断るか選びましょう。',
+    ],
+    amiAccepte: ['{a}さんと友達になりました', 'お互いの申請が重なりました。もう挑戦し合えます。'],
+    correspondance: ['{a}さんが指しました', 'あなたの番です。返答までの日数：{j}。'],
+    defiDuJour: ['今日の挑戦が待っています', 'あなたのレベルのパズルを1問、真夜中まで。'],
+    essai: ['Le Coup Parfait', '正常に動いています。招待はここに届きます。'],
+  },
+  ar: {
+    defi: ['دعوة إلى مباراة من {a}', '{c}. تنتهي الدعوة بعد خمس دقائق.'],
+    duel: ['تحدي ألغاز من {a}', 'ثلاث دقائق، والألغاز نفسها. تنتهي الدعوة بعد خمس دقائق.'],
+    amiDemande: ['طلب صداقة من {a}', 'افتح قائمة أصدقائك للقبول أو الرفض.'],
+    amiAccepte: ['أنت و{a} صديقان الآن', 'تلاقى طلباكما: يمكنكما الآن تحدي بعضكما.'],
+    correspondance: ['نقلة جديدة من {a}', 'الدور عليك. الأيام المتبقية للرد: {j}.'],
+    defiDuJour: ['تحدي اليوم في انتظارك', 'لغز واحد بمستواك، حتى منتصف الليل.'],
+    essai: ['Le Coup Parfait', 'كل شيء يعمل: هنا ستصل دعواتك.'],
+  },
+  ko: {
+    defi: ['{a} 님이 대국을 제안했습니다', '{c}. 초대는 5분 뒤에 만료됩니다.'],
+    duel: ['{a} 님이 퍼즐 대결을 신청했습니다', '3분 동안 같은 퍼즐. 초대는 5분 뒤에 만료됩니다.'],
+    amiDemande: ['{a} 님이 친구로 추가하고 싶어 합니다', '친구 목록을 열어 수락하거나 거절하세요.'],
+    amiAccepte: [
+      '{a} 님과 친구가 되었습니다',
+      '서로의 요청이 만났습니다. 이제 서로 도전할 수 있습니다.',
+    ],
+    correspondance: ['{a} 님이 수를 두었습니다', '내 차례입니다. 답할 수 있는 날: {j}일.'],
+    defiDuJour: ['오늘의 도전이 기다립니다', '내 수준에 맞는 퍼즐 하나, 자정까지.'],
+    essai: ['Le Coup Parfait', '잘 작동합니다. 초대가 여기로 옵니다.'],
+  },
+  uk: {
+    defi: ['{a} пропонує тобі партію', '{c}. Запрошення діє п’ять хвилин.'],
+    duel: [
+      '{a} викликає тебе на дуель у задачах',
+      'Три хвилини, ті самі задачі. Запрошення діє п’ять хвилин.',
+    ],
+    amiDemande: [
+      '{a} хоче додати тебе в друзі',
+      'Відкрий список друзів, щоб прийняти або відхилити.',
+    ],
+    amiAccepte: [
+      '{a} і ти тепер друзі',
+      'Ваші запити збіглися: тепер можна викликати одне одного.',
+    ],
+    correspondance: ['Новий хід: {a}', 'Твоя черга. Днів на відповідь: {j}.'],
+    defiDuJour: ['Завдання дня чекає на тебе', 'Одна задача твого рівня, до півночі.'],
+    essai: ['Le Coup Parfait', 'Усе працює: сюди надходитимуть запрошення.'],
+  },
+  vi: {
+    defi: ['{a} mời bạn chơi một ván', '{c}. Lời mời hết hạn sau năm phút.'],
+    duel: ['{a} thách bạn đấu câu đố', 'Ba phút, cùng các câu đố. Lời mời hết hạn sau năm phút.'],
+    amiDemande: ['{a} muốn kết bạn với bạn', 'Mở danh sách bạn bè để chấp nhận hoặc từ chối.'],
+    amiAccepte: [
+      'Bạn và {a} đã là bạn bè',
+      'Hai lời mời đã gặp nhau: giờ hai bạn có thể thách đấu nhau.',
+    ],
+    correspondance: ['{a} đã đi cờ', 'Đến lượt bạn. Số ngày để trả lời: {j}.'],
+    defiDuJour: [
+      'Thử thách hôm nay đang chờ bạn',
+      'Một câu đố đúng trình độ của bạn, đến nửa đêm.',
+    ],
+    essai: ['Le Coup Parfait', 'Mọi thứ hoạt động tốt: lời mời sẽ đến ở đây.'],
+  },
+  id: {
+    defi: ['{a} mengajakmu bermain', '{c}. Undangan berakhir dalam lima menit.'],
+    duel: [
+      '{a} menantangmu duel teka-teki',
+      'Tiga menit, teka-teki yang sama. Undangan berakhir dalam lima menit.',
+    ],
+    amiDemande: ['{a} ingin menambahkanmu', 'Buka daftar temanmu untuk menerima atau menolak.'],
+    amiAccepte: [
+      'Kamu dan {a} kini berteman',
+      'Permintaan kalian bertemu: sekarang kalian bisa saling menantang.',
+    ],
+    correspondance: ['{a} sudah melangkah', 'Giliranmu. Sisa hari untuk menjawab: {j}.'],
+    defiDuJour: [
+      'Tantangan hari ini menunggumu',
+      'Satu teka-teki sesuai levelmu, sampai tengah malam.',
+    ],
+    essai: ['Le Coup Parfait', 'Semuanya berfungsi: undanganmu akan tiba di sini.'],
+  },
+  cs: {
+    defi: ['{a} ti nabízí partii', '{c}. Pozvánka vyprší za pět minut.'],
+    duel: [
+      '{a} tě vyzývá na souboj v úlohách',
+      'Tři minuty, stejné úlohy. Pozvánka vyprší za pět minut.',
+    ],
+    amiDemande: ['{a} si tě chce přidat', 'Otevři seznam přátel a přijmi, nebo odmítni.'],
+    amiAccepte: [
+      '{a} a ty jste přátelé',
+      'Vaše žádosti se potkaly: teď se můžete navzájem vyzvat.',
+    ],
+    correspondance: ['Nový tah: {a}', 'Jsi na tahu. Dny na odpověď: {j}.'],
+    defiDuJour: ['Výzva dne na tebe čeká', 'Jedna úloha na tvé úrovni, do půlnoci.'],
+    essai: ['Le Coup Parfait', 'Všechno funguje: sem budou chodit pozvánky.'],
+  },
+  sv: {
+    defi: ['{a} vill spela ett parti', '{c}. Inbjudan går ut om fem minuter.'],
+    duel: [
+      '{a} utmanar dig på en problemduell',
+      'Tre minuter, samma problem. Inbjudan går ut om fem minuter.',
+    ],
+    amiDemande: ['{a} vill lägga till dig', 'Öppna din vänlista för att acceptera eller avböja.'],
+    amiAccepte: ['Du och {a} är vänner', 'Era förfrågningar möttes: nu kan ni utmana varandra.'],
+    correspondance: ['{a} har dragit', 'Din tur. Dagar kvar att svara: {j}.'],
+    defiDuJour: ['Dagens utmaning väntar på dig', 'Ett problem på din nivå, fram till midnatt.'],
+    essai: ['Le Coup Parfait', 'Allt fungerar: här kommer dina inbjudningar.'],
   },
 }
 

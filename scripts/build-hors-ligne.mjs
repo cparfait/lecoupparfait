@@ -92,7 +92,7 @@ const signatures = Object.entries({ en, ...TRADUCTIONS }).map(([code, dictionnai
 
 /**
  * Le coach a sa table, dans un fichier à elle (`i18n/coach.ts`). Sans signature,
- * les dix iraient dans le commun, et chacun garderait le coach en dix langues.
+ * toutes iraient dans le commun, et chacun garderait le coach dans toutes les langues.
  */
 for (const code of LANGUES_A_TABLE) {
   const { table } = await import(`../packages/core/src/phrases/${code}.ts`)

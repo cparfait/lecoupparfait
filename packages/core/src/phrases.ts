@@ -2,7 +2,7 @@
  * Les phrases du coach dans les langues qui n'ont pas leur propre code.
  *
  * `explain.ts` rédige le français et l'anglais dans le code : accords, articles
- * contractés, possessifs. Recopier ce code pour dix langues de plus, avec leurs
+ * contractés, possessifs. Recopier ce code pour dix-huit langues de plus, avec leurs
  * déclinaisons et leurs suffixes, l'aurait rendu illisible. Une langue ajoutée
  * est donc une **table** : des phrases entières, et pour chaque pièce les formes
  * que ces phrases réclament.
@@ -31,7 +31,26 @@
  */
 
 /** Les langues du coach qui passent par une table, dans l'ordre du registre. */
-export const LANGUES_A_TABLE = ['es', 'de', 'it', 'pt', 'nl', 'pl', 'ru', 'tr', 'hi', 'zh'] as const
+export const LANGUES_A_TABLE = [
+  'es',
+  'de',
+  'it',
+  'pt',
+  'nl',
+  'pl',
+  'ru',
+  'tr',
+  'hi',
+  'zh',
+  'ja',
+  'ar',
+  'ko',
+  'uk',
+  'vi',
+  'id',
+  'cs',
+  'sv',
+] as const
 
 export type LangueATable = (typeof LANGUES_A_TABLE)[number]
 
@@ -245,7 +264,7 @@ export interface TableDePhrases {
    * « 3 points », selon le pluriel de la langue (`Intl.PluralRules`). Seule
    * `other` est obligatoire ; `{n}` y est le nombre.
    */
-  points: { one?: string; few?: string; many?: string; other: string }
+  points: { one?: string; two?: string; few?: string; many?: string; other: string }
   phrases: Record<CleDePhrase, string>
 }
 

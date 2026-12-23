@@ -18,7 +18,7 @@ import {
 test('la langue du compte choisit le texte, et les autres langues lisent l’anglais', () => {
   assert.equal(langueDeNotification('fr'), 'fr')
   assert.equal(langueDeNotification('en'), 'en')
-  assert.equal(langueDeNotification('ja'), 'en')
+  assert.equal(langueDeNotification('fi'), 'en')
   // Un compte sans langue enregistrée garde le français d'avant.
   assert.equal(langueDeNotification(null), 'fr')
   assert.equal(langueDeNotification(undefined), 'fr')
@@ -31,7 +31,7 @@ test('le rappel du défi du jour n’est plus en français pour un compte anglai
   )
   assert.equal(texteDeNotification({ sujet: 'defiDuJour' }, 'fr').titre, 'Le défi du jour t’attend')
   assert.equal(
-    texteDeNotification({ sujet: 'defiDuJour' }, 'sv').titre,
+    texteDeNotification({ sujet: 'defiDuJour' }, 'fi').titre,
     'Your daily challenge is waiting',
   )
 })
