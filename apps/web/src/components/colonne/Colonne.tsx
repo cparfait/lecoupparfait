@@ -17,6 +17,7 @@ import clsx from 'clsx'
 import { pieceUrl } from '@/components/board/boardKit.ts'
 import { CASES } from '@/lib/colonne/cases.ts'
 import { useT } from '@/lib/i18n/index.tsx'
+import { usePreferences } from '@/lib/store/preferences.ts'
 
 /** Rangées montrées sur un écran étroit. */
 const FENETRE = 5
@@ -89,10 +90,12 @@ export function Colonne({ faites, className }: { faites: number; className?: str
 }
 
 function Piece({ type, className }: { type: 'p' | 'q'; className?: string }) {
+  // Le jeu du joueur, comme sur tous ses échiquiers.
+  const jeu = usePreferences((s) => s.pieceSet)
   return (
     /* eslint-disable-next-line @next/next/no-img-element -- Un SVG local, déjà à la bonne taille. */
     <img
-      src={pieceUrl('maison', 'w', type)}
+      src={pieceUrl(jeu, 'w', type)}
       alt=""
       className={clsx('h-[86%] w-[86%]', className)}
       draggable={false}
