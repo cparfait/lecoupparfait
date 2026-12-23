@@ -356,7 +356,7 @@ export default function OpeningsPage() {
 
           {history.length > 0 && (
             <Card className="mt-2 p-3 paysage:hidden">
-              <p className="font-mono text-[14px] leading-relaxed">
+              <p dir="ltr" className="font-mono text-[14px] leading-relaxed">
                 {history
                   .map((san, index) =>
                     index % 2 === 0

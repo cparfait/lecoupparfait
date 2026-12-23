@@ -443,9 +443,11 @@ export default function PalierPage() {
               )}
             >
               <span className="block text-[12px] tabular-nums text-faint">
-                {entree.max === Number.POSITIVE_INFINITY
-                  ? `${entree.min} +`
-                  : `${entree.min} – ${entree.max}`}
+                <bdi dir="ltr">
+                  {entree.max === Number.POSITIVE_INFINITY
+                    ? `${entree.min} +`
+                    : `${entree.min} – ${entree.max}`}
+                </bdi>
               </span>
               <span className="block text-[13px] font-semibold">{t(entree.nom)}</span>
             </button>

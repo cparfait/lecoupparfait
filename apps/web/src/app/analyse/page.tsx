@@ -1743,7 +1743,7 @@ export function ReviewScreen({
                           </button>
                         </span>
                       </div>
-                      <p className="mt-1 font-mono text-[14px]">
+                      <p dir="ltr" className="mt-1 font-mono text-[14px]">
                         {move.bestLine.map((san, index) => (
                           <span
                             key={index}

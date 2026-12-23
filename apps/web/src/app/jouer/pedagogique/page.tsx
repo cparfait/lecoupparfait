@@ -110,9 +110,13 @@ export default function SeancePage() {
                 )}
               >
                 <span className="block text-[12px] tabular-nums text-faint">
-                  {entree.max === Number.POSITIVE_INFINITY
-                    ? `${entree.min} +`
-                    : `${entree.min} – ${entree.max}`}
+                  {/* Isolé : en arabe, en hébreu et en persan, « 650 – 999 » se
+                      lisait « 999 – 650 ». */}
+                  <bdi dir="ltr">
+                    {entree.max === Number.POSITIVE_INFINITY
+                      ? `${entree.min} +`
+                      : `${entree.min} – ${entree.max}`}
+                  </bdi>
                 </span>
                 <span className="mt-0.5 block text-[13px] font-semibold leading-snug">
                   {t(entree.nom)}
