@@ -1115,7 +1115,89 @@ export const id: Traduction = {
   },
 
   ia: {
+    title: 'Asisten AI',
+    optional: 'Opsional. Semua yang lain di aplikasi berjalan tanpanya.',
+    blurbBefore:
+      'Penjelasan tiap langkah ditulis aplikasi sendiri, luring dan tanpa kunci. Dengan menghubungkan akunmu, kamu mendapat satu hal lagi:',
+    blurbStrong: 'seluruh partai ditinjau dan pertanyaanmu sendiri dijawab',
+    blurbAfter: '— “bagaimana kalau aku main lain?”, “kenapa petak itu lemah?”.',
+    enable: 'Aktifkan asisten',
+    enableHint: 'Dengan akunmu sendiri, atau layanan gratis yang tidak memerlukannya.',
+    provider: 'Penyedia',
+    onYourMachine: 'di komputermu',
+    keyRequired: 'perlu kunci',
+    keyOptional: 'kunci opsional',
+    apiKey: 'Kunci API',
+    pasteKey: 'Tempel kuncimu di sini',
+    keyOptionalPlaceholder: 'Biarkan kosong jika layanan tidak memintanya',
+    keyStorage:
+      'Hanya disimpan di peramban ini, tidak di server kami dan tidak terkait dengan akunmu.',
+    model: 'Model',
+    refreshList: 'Segarkan daftar',
+    pickModel: '— pilih model —',
+    savedModel: '{modele} (tersimpan)',
+    noModelLocal:
+      'Tidak ada model yang ditemukan. Jalankan layanannya, unduh sebuah model, lalu segarkan.',
+    noModelRemote:
+      'Masukkan kunci untuk melihat daftar, atau ketik pengenal model yang dipakai penyediamu.',
+    retiredModel:
+      'Model ini dari generasi yang sudah dihentikan. Panggilan pertama akan gagal, jadi pilih yang lebih baru.',
+    seeModels: 'Lihat model dari {fournisseur} ↗',
+    answerLength: 'Panjang jawaban',
+    lengthShort: 'sangat singkat',
+    lengthMedium: 'sedang',
+    lengthLong: 'panjang',
+    testConnection: 'Uji koneksi',
+    testOk: 'menjawab',
+    testKo: 'gagal',
+    answers: 'Asisten menjawab.',
+    noAnswer: 'Asisten tidak menjawab.',
+    remoteKeyBefore: 'Kuncimu tersimpan di peramban ini dan hanya dikirim ke',
+    remoteKeyMiddle: '. Karena peramban melarang panggilan langsung ke layanan ini, permintaannya',
+    remoteKeyStrong: 'melewati server ini',
+    remoteKeyAfter:
+      ', yang meneruskannya tanpa menyimpan apa pun. Pada server yang tidak kamu kelola sendiri, itu berarti memercayai pengelolanya; layanan lokal tidak punya kelemahan ini.',
+    localKeyBefore:
+      'Layanan ini berjalan di komputermu: perambanmu berbicara langsung dengannya, dan',
+    localKeyStrong: 'tidak ada yang melewati server kami',
+    localKeyAfter:
+      '. Jika panggilan gagal, biasanya layanan itu harus diizinkan menjawab halaman web (variabel',
+    localKeyEnd: 'untuk Ollama).',
+    keysCleared: 'Kunci dihapus dari peramban ini.',
+    clearKeys: 'Hapus semua kunciku dari peramban ini',
+    otherService: 'Layanan lain',
+    removeProvider: 'Hapus {nom}',
+    customName: 'Nama',
+    customUrl: 'Alamat API',
+    customUrlHint: 'Alamat dasar yang kompatibel dengan OpenAI, tanpa “/chat/completions”.',
     customAdd: 'Tambah',
+    addOpenAiService: 'Tambah layanan yang kompatibel dengan OpenAI',
+    badAddress: 'Alamat tidak valid.',
+    badAddressHint: 'Contoh: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Layanan kompatibel OpenAI',
+    groupFree: 'Gratis',
+    groupAccount: 'Dengan akunmu',
+    noKeyNeeded: 'tanpa kunci',
+    freeKey: 'kunci gratis',
+    someModelsFree: 'sebagian gratis',
+    getKey: 'Buat kunci di {fournisseur} ↗',
+    mayLog: 'Permintaan gratis mungkin disimpan oleh penyedia ini.',
+    nonCommercial: 'Gratis hanya untuk penggunaan nonkomersial.',
+    keyIsBilled: 'Gratis tanpa kunci. Jika kamu memasukkan kunci, pemakaian akan ditagih.',
+    emptyAnswer:
+      'Model tidak menjawab apa-apa. Coba lagi, atau pilih model lain di setelan asisten.',
+    freeLimit:
+      'Batas gratis layanan ini sudah tercapai. Pilih penyedia gratis lain, atau coba lagi nanti.',
+    cutShort: 'Jawaban berhenti sebelum selesai.',
+    gameTitle: 'Tinjauan partai oleh AI',
+    gameInvite:
+      'AI menelaah partaimu dari analisis mesin: apa yang menentukannya, dan apa yang perlu dilatih.',
+    gameConnect: 'Hubungkan AI',
+    gameStart: 'Tinjau partai',
+    gameWarning: 'Ditulis oleh AI, jadi bisa keliru. Angka dari mesin yang berlaku.',
+    gameSettings: 'Setelan asisten AI',
+    askHabit: 'Kesalahan apa yang terus berulang?',
+    askTraining: 'Apa yang harus kulatih minggu ini?',
   },
 
   commentary: {
@@ -1414,6 +1496,8 @@ export const id: Traduction = {
     phase: 'Fase partai',
     allPhases: 'Semua',
     middlegameShort: 'Permainan tengah',
+    spokenPrinciple: '{regle} {pourquoi} Kecuali: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Mempraktikkannya',
     practiseHint:
       'Prinsip yang dibaca tidak mengubah apa pun; prinsip yang diterapkan dua puluh kali berturut-turut mengubah segalanya. Karena itulah partai latihan mengumumkan tema sebelum dimulai.',
@@ -1793,6 +1877,48 @@ export const id: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Mat dasar',
+        texte:
+          'Mengemat raja sendirian: dengan menteri, benteng, dua benteng, dua gajah, dan akhirnya gajah dan kuda, satu-satunya yang butuh metode sungguhan. Tanpa teknik ini, unggul materi tidak ada gunanya.',
+      },
+      pawn: {
+        nom: 'Permainan akhir pion',
+        texte:
+          'Hanya raja dan pion. Terlihat paling sederhana, tetapi paling kejam: satu langkah longgar mengubah menang menjadi remis. Di sinilah kamu belajar oposisi dan aturan bujur sangkar.',
+      },
+      bishop: {
+        nom: 'Permainan akhir gajah',
+        texte:
+          'Gajah kuat di posisi terbuka tetapi hanya menguasai separuh petak. Dari situ muncul jebakan gajah salah warna, yang membuat permainan akhir unggul satu pion menjadi remis.',
+      },
+      knight: {
+        nom: 'Permainan akhir kuda',
+        texte:
+          'Kuda itu lambat: perlu beberapa langkah untuk menyeberangi papan. Di sini letak raja jauh lebih menentukan daripada letak kuda.',
+      },
+      'knight-bishop': {
+        nom: 'Gajah melawan kuda',
+        texte:
+          'Pertarungan klasik. Posisi terbuka dengan pion di kedua sayap: gajah berkuasa. Posisi tertutup dengan pion terkunci: kuda lebih unggul.',
+      },
+      'rook-pawn': {
+        nom: 'Permainan akhir benteng dan pion',
+        texte:
+          'Paling sering muncul di partai sungguhan. Lucena, Philidor, benteng di belakang pion bebas: beberapa posisi kunci cukup untuk menyelamatkan atau memenangkan ratusan partai.',
+      },
+      'rook-pieces': {
+        nom: 'Benteng melawan buah lain',
+        texte:
+          'Benteng melawan gajah, melawan kuda, melawan dua buah ringan. Kekuatan tak seimbang, tempat hitungan poin hampir tidak berarti.',
+      },
+      queen: {
+        nom: 'Permainan akhir menteri',
+        texte:
+          'Menteri memberi skak terus-menerus: permainan akhir ini berjalan di ujung pisau, antara menang paksa dan skak abadi.',
+      },
+    },
     configurations: '{n} konfigurasi',
     solvedOf: '{n} / {total} terpecahkan',
     drawHeld: 'Remis bertahan!',
@@ -1893,6 +2019,8 @@ export const id: Traduction = {
 
   stakes: {
     listenStakes: 'Dengarkan intinya: {nom}',
+    spoken:
+      '{nom}. {idee} Struktur: {structure} Rencana Putih: {planBlancs} Rencana Hitam: {planNoirs} Jebakannya: {piege}',
     forWhite: 'untuk putih',
     forBlack: 'untuk hitam',
     whitePlan: 'Rencana putih',
@@ -1938,6 +2066,28 @@ export const id: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Pembukaan sayap',
+        texte: 'Semua yang bukan 1.e4 maupun 1.d4 d5: Inggris, Réti, Belanda, Benoni.',
+      },
+      B: {
+        nom: 'Permainan setengah terbuka',
+        texte: '1.e4 dijawab selain 1…e5: Sisilia, Caro-Kann, Pirc, Skandinavia.',
+      },
+      C: {
+        nom: 'Permainan terbuka dan Prancis',
+        texte: '1.e4 e5: Spanyol, Italia, Gambit Raja, ditambah Pertahanan Prancis.',
+      },
+      D: {
+        nom: 'Permainan tertutup dan Grünfeld',
+        texte: '1.d4 d5: Gambit Menteri dengan cabangnya yang tak terhitung, ditambah Grünfeld.',
+      },
+      E: {
+        nom: 'Pertahanan India',
+        texte: '1.d4 Nf6 tanpa 2…d5: Nimzo-India, India Menteri, India Raja, Katalan.',
+      },
+    },
     englishName: 'Nama Inggris: {nom}',
     movesCount: '{n} langkah',
     movesCountOne: '{n} langkah',
@@ -1973,6 +2123,104 @@ export const id: Traduction = {
       'Kurang dari empat puluh partai di tingkat ini dari posisi ini: terlalu sedikit untuk mengatakan sesuatu yang jujur. Kamu sudah di luar jalur umum.',
     footer:
       '{parties} partai · langkah {coup} dari {total} yang tercakup · persentase kedua adalah skor pihak yang melangkah, remis dihitung setengah poin.',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Buah catur dan jalannya',
+      objectif: 'Menjalankan semua buah, dan mengenali skakmat.',
+    },
+    c2: {
+      titre: 'Jangan biarkan ada yang menggantung',
+      objectif: 'Sebelum tiap langkah, periksa apa yang bisa dimakan lawan.',
+    },
+    c3: {
+      titre: 'Keluarkan buahmu',
+      objectif: 'Kembangkan, rokade, kuasai pusat, dalam urutan itu.',
+    },
+    c4: {
+      titre: 'Garpu dan pin',
+      objectif: 'Temukan dua motif yang paling banyak memenangkan partai.',
+    },
+    c5: {
+      titre: 'Selesaikan partai yang menang',
+      objectif: 'Mat dengan menteri, lalu dengan benteng. Tanpa ragu.',
+    },
+    c6: {
+      titre: 'Bertahan dari serangan',
+      objectif: 'Jangan panik: bertahan, lalu pukul di pusat.',
+    },
+    c7: {
+      titre: 'Hitung materi',
+      objectif: 'Ketahui apakah pertukaran itu bagus sebelum melakukannya.',
+    },
+    c8: {
+      titre: 'Pembukaan milikmu sendiri',
+      objectif: 'Mainkan delapan langkah pertama tanpa berpikir, dengan warna apa pun.',
+    },
+    c9: {
+      titre: 'Terima atau tolak gambit',
+      objectif: 'Timbang pion yang ditawarkan dengan waktu yang harus dibayar.',
+    },
+    c10: {
+      titre: 'Permainan akhir pion',
+      objectif: 'Menangkan permainan akhir yang semua orang kalah: raja dan pion.',
+    },
+    c11: {
+      titre: 'Rencana, bukan langkah',
+      objectif: 'Pilih satu kelemahan lawan, lalu mainkan tiga langkah ke arahnya.',
+    },
+    c12: {
+      titre: 'Tanpa jaring pengaman',
+      objectif: 'Satu partai penuh, tanpa petunjuk dan tanpa komentar. Hanya kamu.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Langkah pertama',
+      condition: 'Selesaikan bab 1',
+    },
+    'sans-faute': {
+      nom: 'Tanpa cela',
+      condition: 'Raih tiga bintang di satu bab',
+    },
+    triplette: {
+      nom: 'Hat-trick',
+      condition: 'Tiga bintang di tiga bab',
+    },
+    tacticien: {
+      nom: 'Ahli taktik',
+      condition: 'Pecahkan 25 teka-teki karier',
+    },
+    erudit: {
+      nom: 'Berwawasan',
+      condition: 'Lihat kedua belas pelajaran karier',
+    },
+    revanche: {
+      nom: 'Balas dendam',
+      condition: 'Menang setelah tiga kekalahan beruntun',
+    },
+    expeditif: {
+      nom: 'Kilat',
+      condition: 'Menangkan partai dalam kurang dari 25 langkah',
+    },
+    chirurgien: {
+      nom: 'Tangan mantap',
+      condition: 'Menangkan duel tanpa minta bantuan',
+    },
+    'mi-chemin': {
+      nom: 'Setengah jalan',
+      condition: 'Capai bab 7',
+    },
+    'sans-filet': {
+      nom: 'Tanpa jaring pengaman',
+      condition: 'Selesaikan bab 12',
+    },
+    couronne: {
+      nom: 'Mahkota',
+      condition: 'Selesaikan seluruh karier',
+    },
   },
 
   career: {
@@ -3142,27 +3390,215 @@ export const id: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Bidak menggantung',
+      definition:
+        'Buah yang diserang tetapi kurang dijaga: lawan bisa memakannya dan unggul materi.',
     },
     fork: {
       name: 'Garpu',
+      definition:
+        'Satu buah menyerang dua sasaran atau lebih sekaligus. Karena hanya satu yang bisa diselamatkan, yang lain didapat.',
     },
     pin: {
       name: 'Pin',
+      definition:
+        'Buah yang tidak bisa bergerak tanpa membuka buah lebih berharga di belakangnya. Jika di belakangnya raja, menurut aturan ia sama sekali tak boleh bergerak.',
     },
     skewer: {
       name: 'Tusukan',
+      definition:
+        'Kebalikan pin: buah berharga ada di depan. Ia harus lari, dan saat lari meninggalkan yang di belakangnya.',
+    },
+    discoveredAttack: {
+      name: 'Serangan terbuka',
+      definition:
+        'Satu buah bergerak dan membuka jalur buah lain, yang tiba-tiba menghantam sasaran. Dua ancaman lahir dari satu langkah.',
+    },
+    doubleCheck: {
+      name: 'Skak ganda',
+      definition:
+        'Dua buah memberi skak bersamaan. Tidak ada penghalang yang membantu: raja wajib bergerak.',
+    },
+    removingTheDefender: {
+      name: 'Menyingkirkan penjaga',
+      definition:
+        'Kamu memakan atau mengusir buah yang menjaga sasaran, dan sasaran itu jatuh di langkah berikutnya.',
+    },
+    overloadedPiece: {
+      name: 'Buah kelebihan beban',
+      definition:
+        'Satu buah mengerjakan dua tugas bertahan sendirian. Alihkan dari satu sisi, sisi lain runtuh.',
+    },
+    trappedPiece: {
+      name: 'Buah terjebak',
+      definition:
+        'Buah yang diserang dan tidak punya petak aman lagi: sudah hilang, meski belum ada yang memakannya.',
     },
     backRankMate: {
       name: 'Mat baris belakang',
+      definition:
+        'Raja yang sudah rokade terkurung pionnya sendiri di baris belakang. Benteng atau menteri yang tiba di baris itu memberi mat.',
+    },
+    smotheredMate: {
+      name: 'Mat tercekik',
+      definition:
+        'Raja sepenuhnya dikelilingi buahnya sendiri; saat itu hanya kuda yang bisa memberi mat, karena hanya kuda yang melompatinya.',
+    },
+    mateIn1: {
+      name: 'Mat satu langkah',
+      definition: 'Satu langkah saja mengakhiri partai.',
+    },
+    mateIn2: {
+      name: 'Mat dua langkah',
+      definition: 'Mat paksa dalam dua langkah, apa pun jawaban lawan.',
+    },
+    mateIn3: {
+      name: 'Mat tiga langkah',
+      definition: 'Mat paksa dalam tiga langkah: tidak ada pertahanan yang menahannya.',
+    },
+    mateThreat: {
+      name: 'Ancaman mat',
+      definition: 'Mat datang di langkah berikutnya jika tidak ada yang dilakukan.',
     },
     sacrifice: {
       name: 'Pengorbanan',
+      definition:
+        'Materi diserahkan dengan sengaja untuk mendapat hal lain: serangan, jalur terbuka, raja yang terbuka.',
     },
     promotion: {
       name: 'Promosi',
+      definition:
+        'Pion yang mencapai baris terakhir berubah menjadi buah lain, hampir selalu menteri.',
+    },
+    underPromotion: {
+      name: 'Promosi rendah',
+      definition:
+        'Promosi selain menjadi menteri: sering kuda untuk skak penentu, atau benteng untuk menghindari pat.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'Pion yang maju dua petak bisa dimakan pion lawan seolah hanya maju satu, dan hanya tepat di langkah berikutnya.',
+    },
+    passedPawn: {
+      name: 'Pion bebas',
+      definition:
+        'Pion yang tak bisa dihentikan pion lawan mana pun, baik di lajurnya maupun lajur sebelah. Di permainan akhir nilainya seperti emas.',
+    },
+    protectedPassedPawn: {
+      name: 'Pion bebas terlindung',
+      definition:
+        'Pion bebas yang disokong pion lain: lawan bahkan tak bisa menahannya dengan raja tanpa kalah.',
+    },
+    isolatedPawn: {
+      name: 'Pion terisolasi',
+      definition:
+        'Pion tanpa teman di lajur sebelahnya: tak ada pion yang bisa menjaganya, jadi harus buah lain.',
+    },
+    doubledPawns: {
+      name: 'Pion ganda',
+      definition:
+        'Dua pion di lajur yang sama: saling menghalangi, sulit maju, dan bertahan lebih buruk.',
+    },
+    backwardPawn: {
+      name: 'Pion terbelakang',
+      definition:
+        'Pion yang tertinggal, tak lagi bisa disokong tetangganya, dan petak di depannya dikuasai lawan.',
+    },
+    outpost: {
+      name: 'Pos terdepan',
+      definition:
+        'Petak di depan yang dijaga pion dan tak bisa diserang pion lawan. Kuda di sana hampir tak tersentuh.',
+    },
+    bishopPair: {
+      name: 'Pasangan gajah',
+      definition:
+        'Memiliki kedua gajah saat lawan hanya punya satu: mereka menutup semua petak dan menakutkan di posisi terbuka.',
+    },
+    badBishop: {
+      name: 'Gajah buruk',
+      definition: 'Gajah yang terhalang pionnya sendiri, semuanya di petak sewarna dengannya.',
+    },
+    openFile: {
+      name: 'Lajur terbuka',
+      definition: 'Lajur tanpa satu pion pun: jalan tol benteng untuk masuk ke wilayah lawan.',
+    },
+    semiOpenFile: {
+      name: 'Lajur setengah terbuka',
+      definition: 'Lajur tanpa pionmu tetapi ada pion lawan: sasaran untuk diserang.',
+    },
+    seventhRank: {
+      name: 'Benteng di baris ketujuh',
+      definition:
+        'Benteng di baris ke-7 (ke-2 bagi Hitam) memakan pion dan mengurung raja. Dua benteng di sana sering menang sendiri.',
+    },
+    exposedKing: {
+      name: 'Raja terbuka',
+      definition:
+        'Raja tanpa perisai pion, dikelilingi petak yang dikuasai lawan: serangan sedang datang.',
+    },
+    kingSafety: {
+      name: 'Keamanan raja',
+      definition: 'Raja yang sudah rokade, dilindungi pionnya, jauh dari jalur terbuka.',
+    },
+    development: {
+      name: 'Perkembangan tertinggal',
+      definition:
+        'Buah yang masih di petak awal. Setiap langkah pembukaan sebaiknya mengeluarkan buah baru.',
+    },
+    centreControl: {
+      name: 'Penguasaan pusat',
+      definition:
+        'Empat petak tengah: siapa memegangnya mengendalikan partai, karena dari sana buah menjangkau ke segala arah.',
+    },
+    oppositeCastling: {
+      name: 'Rokade berlawanan',
+      definition:
+        'Kedua raja rokade ke sisi berbeda: masing-masing bisa melempar pion ke raja lawan tanpa membuka rajanya sendiri. Partai menjadi sangat tajam.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Gajah yang dikembangkan di b2/g2 (atau b7/g7), di belakang pion yang maju, menyapu diagonal panjang.',
+    },
+    opposition: {
+      name: 'Oposisi',
+      definition:
+        'Di permainan akhir raja dan pion, kedua raja berhadapan berjarak satu petak. Yang tidak mendapat giliran unggul posisi, dan itu sering menentukan seluruh partai.',
+    },
+    rookBehindPasser: {
+      name: 'Benteng di belakang pion bebas',
+      definition:
+        'Aturan Tarrasch: benteng berada di belakang pion bebas, milikmu untuk mendorong, milik lawan untuk menahan.',
+    },
+    wrongBishop: {
+      name: 'Gajah salah warna',
+      definition:
+        'Dengan pion lajur a atau h dan gajah yang tidak menguasai petak promosi, permainan akhir remis meski unggul satu pion.',
+    },
+    kingActivity: {
+      name: 'Raja aktif',
+      definition:
+        'Di permainan akhir, raja menjadi buah penyerang. Membawanya ke pusat sering lebih berharga daripada sebuah pion.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Wajib melangkah padahal setiap langkah memperburuk posisimu. Melewatkan giliran akan menyelamatkanmu, tetapi itu tidak boleh.',
+    },
+    blockade: {
+      name: 'Blokade',
+      definition:
+        'Menaruh buah tepat di depan pion bebas lawan untuk menghentikannya. Kuda adalah penahan terbaik.',
+    },
+    spaceAdvantage: {
+      name: 'Keunggulan ruang',
+      definition:
+        'Menguasai lebih banyak petak daripada lawan: buah mereka saling menginjak, buahmu leluasa bermanuver.',
+    },
+    xRayAttack: {
+      name: 'Serangan sinar-X',
+      definition:
+        'Buah jarak jauh bekerja menembus buah lain: ancamannya sudah ada, bahkan sebelum jalurnya terbuka.',
     },
   },
 
@@ -3210,6 +3646,87 @@ export const id: Traduction = {
     miss: {
       label: 'Kemenangan terlewat',
       description: 'Peluang terlewat: kemenangan atau mat sudah terjangkau.',
+    },
+  },
+
+  bots: {
+    novice: {
+      devise: 'Boleh kumakan?',
+      contre:
+        'Tinggalkan materi yang bisa kamu ambil kembali di langkah berikutnya: ia hampir selalu menggigit. Kembangkan buahmu selagi ia mengumpulkan, karena justru itu yang ia lupakan.',
+      lore1:
+        'Ukiran pertama dari seri ini, dan satu-satunya yang tak pernah dikerjakan ulang. Kayu lindennya masih berbekas pahat, telinganya terlalu besar untuk lehernya, dan semuanya condong ke depan. Pemahatnya tidak memperbaiki apa pun: dari ketidakseimbangan itulah datang kesan ingin terus maju.',
+      lore2:
+        'Di papan, ia melihat buah yang bisa dimakan lalu memakannya. Bukan karena rakus, tetapi karena percaya. Ia belum tahu bahwa buah bisa ditaruh di sana dengan sengaja. Ia lawan partai-partai pertamamu, dan akan belajar bersamamu.',
+      name: 'Pip',
+      blurb: 'Belajar bersamamu. Suka memakan buah, bahkan saat tidak seharusnya.',
+    },
+    prudent: {
+      devise: 'Silakan duluan.',
+      contre:
+        'Jangan beri pertukaran yang ia tunggu: simpan buahmu, ambil ruang, dan buka front kedua. Kekokohannya bertahan selama hanya ada satu tempat yang harus dijaga.',
+      lore1:
+        'Dipahat dari bongkah granit biru kelabu yang melewati musim dingin di luar; lumut di lekuknya tidak dibuang. Pelat besi di lehernya tak pernah terpakai, karena belum ada yang sampai sejauh itu.',
+      lore2:
+        'Ia rokade lebih awal, bertukar setiap kali ditawari, dan menolak apa pun yang tampak berisiko. Kamu tidak kalah dari Tembok karena kombinasi, melainkan karena lelah, setelah empat puluh langkah mencari celah yang tidak ada.',
+      name: 'Tembok',
+      blurb: 'Kokoh dan sabar. Rokade lebih awal, senang bertukar, dan tidak mengambil risiko.',
+    },
+    fonceur: {
+      devise: 'Urusan nanti.',
+      contre:
+        'Jangan mundur dari pion yang maju: setiap pion yang didorong tak akan kembali bertahan. Tukarkan penyerangnya, pegang pusat, dan serbuannya menjadi barisan kelemahan.',
+      lore1:
+        'Dicor terlalu panas, didinginkan terlalu cepat. Perunggunya retak saat membeku dan cahaya masih keluar dari celahnya. Pemahatnya menyimpan karya gagal itu: tak satu pun yang kemudian punya gerakan ini, telinga ke belakang, lubang hidung mengembang, sudah melesat.',
+      lore2:
+        'Ia mendorong pion ke arah rajamu tanpa bertanya apa yang ditinggalkannya. Sering berhasil, karena serangan cepat jarang bertemu pertahanan yang siap. Jika tidak berhasil, ia tak punya posisi lagi.',
+      name: 'Bara',
+      blurb: 'Menyerang dulu, berpikir kemudian. Mendorong pion ke arah rajamu tanpa menoleh.',
+    },
+    tacticien: {
+      devise: 'Lihat apa yang baru saja kamu tinggalkan?',
+      contre:
+        'Satu disiplin sudah cukup: setelah tiap langkahnya, lihat apa yang menggantung dan apa yang membidik apa. Ia tidak menciptakan retakan, ia memungutnya.',
+      lore1:
+        'Kristal buram yang dipotong dengan sisi bersih. Satu retakan menembus seluruh leher: terjadi di cetakan, tidak direncanakan, dan itulah yang pertama dilihat orang.',
+      lore2:
+        'Ia tidak berusaha menempatkan buahnya lebih baik; ia menunggu. Buah tanpa penjaga, dua buah di diagonal yang sama, raja yang bergerak sekali terlalu banyak: ia menemukannya, dan lebih dulu darimu. Di depan posisi yang sehat ia tak punya banyak kata; ia hidup dari kekacauan.',
+      name: 'Kilat',
+      blurb:
+        'Melihat kombinasi di mana-mana. Biarkan satu buah menggantung dan kamu akan menyesal.',
+    },
+    positionnel: {
+      devise: 'Tidak usah buru-buru.',
+      contre:
+        'Jangan biarkan ia berbenah dengan tenang. Ambil ruang lebih awal, ciptakan ketidakseimbangan selagi ia menyelesaikan perkembangan: ia bermain buruk di posisi yang tak bisa dirapikan.',
+      lore1:
+        'Kuningan berpatina dan kayu rosewood gelap, dipasang lurus mengikuti unting-unting. Mawar angin terukir di sisi lehernya; ia menunjuk arah yang tidak diikuti apa pun di patung itu. Ia alat, bukan pengelana.',
+      lore2:
+        'Ia tidak akan menyerangmu. Ia memperbaiki satu buah, lalu buah lain, lalu mengambil petak yang tidak kamu pahami gunanya. Tiga puluh langkah kemudian kamu mencari langkah dan tidak ada.',
+      name: 'Kompas',
+      blurb: 'Bermain pelan, memperbaiki buahnya satu per satu, dan mencekikmu tanpa kamu sadari.',
+    },
+    gambiteur: {
+      devise: 'Ayo, ambil saja.',
+      contre:
+        'Kamu boleh menerima, dengan satu syarat: kembalikan materinya begitu mulai memakan tempo. Satu pion lebih tidak berarti melawan tiga buah yang berkembang dan lajur terbuka ke rajamu.',
+      lore1:
+        'Resin berasap, dituang dua kali: garis luarnya berbayang, warnanya sedikit bergeser, dan tengkuknya larut di udara. Tak ada yang pernah bisa bilang persis di mana benda ini berakhir, begitu juga pemotong gambar otomatis.',
+      lore2:
+        'Ia menawarkan pion di pembukaan, kadang sebuah buah. Itu bukan kemurahan hati: yang ia beli adalah jalur terbuka dan dua tempo, dan ia tahu cara memakainya. Menolak sering kali pilihan yang tepat. Jarang ada yang melakukannya.',
+      name: 'Fatamorgana',
+      blurb: 'Menawarkan materi di pembukaan untuk membuka jalur. Terima dengan risiko sendiri.',
+    },
+    machine: {
+      devise: 'Tidak ada yang perlu ditambahkan.',
+      contre:
+        'Tak ada celah gaya untuk dimanfaatkan, dan memang itu intinya: turunkan levelnya jika ingin menang, biarkan di puncak jika ingin tahu posisimu. Kalah dari Orakel tidak berkata apa-apa tentangmu.',
+      lore1:
+        'Obsidian yang dipoles, tanpa serat, tanpa bekas alat. Satu-satunya dalam seri yang menatap lurus ke depan, dan satu-satunya yang simetris sempurna: tak ada sudut yang lebih menguntungkan.',
+      lore2:
+        'Tanpa kecenderungan, tanpa selera, tanpa hari buruk. Ia memainkan langkah terbaik yang ditemukan mesin, tidak lebih tidak kurang, melawanmu sama seperti melawan siapa pun. Enam lainnya ditahan agar sedikit mirip denganmu. Yang ini tidak.',
+      name: 'Orakel',
+      blurb: 'Tanpa gaya, tanpa ampun. Selalu langkah terbaik. Semoga beruntung.',
     },
   },
 
@@ -3331,6 +3848,154 @@ export const id: Traduction = {
       p2: 'Skakmat mengakhiri partai saat itu juga jika langkahnya sah: bendera yang jatuh sesudahnya tak mengubah apa pun.',
       p3: 'Menyerah dilakukan dengan mengucapkannya. Merebahkan raja atau mengulurkan tangan bukan hasil: umumkan, lalu tulis.',
       p4: 'Hukuman wasit, dari paling ringan: peringatan, tambahan waktu untuk lawan, pengurangan waktu, kalah, dikeluarkan dari turnamen.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Kontrol waktu',
+      definition:
+        'Waktu yang dimiliki tiap pemain. Ditulis dengan dua angka: **“3 | 2” berarti 3 menit di awal, ditambah 2 detik ke jammu untuk setiap langkah yang dimainkan**. Satu angka saja, “5 mnt”, berarti tidak ada yang kembali: waktu habis berarti kalah, meski unggul satu menteri. Kontrol waktu juga menentukan kategori partai, dan tiap kategori punya rating sendiri: bullet di bawah 3 menit, blitz sampai 10, rapid sampai 60, klasik di atasnya. Kamu maju jauh lebih cepat dengan bermain pelan.',
+    },
+    increment: {
+      name: 'Tambahan waktu',
+      definition:
+        'Detik yang kembali pada setiap langkah, angka kedua dari kontrol waktu. Tujuannya jelas: tidak kalah waktu di posisi menang hanya karena kurang beberapa detik untuk langkah-langkah akhir yang sudah jelas. Dengan tambahan 2 detik, partai tiga puluh langkah mengembalikan satu menit.',
+    },
+    roque: {
+      name: 'Rokade',
+      definition:
+        'Satu-satunya langkah yang memindahkan dua buah sekaligus: raja melangkah dua petak ke arah benteng, dan benteng melompatinya. Keduanya belum pernah bergerak, petak di antaranya kosong, dan raja tidak sedang diskak atau melewati petak yang diserang. Rokade pendek di sisi raja, rokade panjang di sisi menteri.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'Ketika pion maju dua petak dan mendarat di samping pion lawan, pion itu boleh memakannya seolah hanya maju satu petak. Harus dilakukan **segera**, tepat di langkah berikutnya, kalau tidak haknya hilang. Inilah aturan yang paling sering dilupakan pemula.',
+    },
+    promotion: {
+      name: 'Promosi',
+      definition:
+        'Pion yang mencapai baris terakhir wajib berubah menjadi menteri, benteng, gajah, atau kuda, sesuai pilihanmu dan tanpa melihat buah yang sudah dimakan. Hampir semua orang memilih menteri; kuda satu-satunya pilihan lain yang kadang berguna, karena hanya ia yang bergerak dengan cara yang tak bisa dilakukan menteri.',
+    },
+    'echec-et-mat': {
+      name: 'Skakmat',
+      definition:
+        'Raja diserang dan tidak ada langkah sah yang mengatasinya: tak bisa lari, tak bisa memakan penyerang, tak bisa menghalangi. Partai langsung berhenti. Inilah satu-satunya tujuan permainan; yang lain hanya cara.',
+    },
+    pat: {
+      name: 'Pat',
+      definition:
+        'Pihak yang mendapat giliran **tidak punya langkah sah sama sekali**, tetapi rajanya tidak diskak. Partai remis, berapa pun selisih materinya. Kekecewaan klasik pemula yang unggul satu menteri: pat adalah pelampung bagi yang sedang kalah.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remis karena pengulangan',
+      definition:
+        'Posisi yang sama, dengan giliran dan hak rokade yang sama, muncul tiga kali: partai remis. Sering terjadi lewat skak abadi, ketika satu pihak terus memberi skak karena kalau tidak ia kalah.',
+    },
+    'regle-des-cinquante': {
+      name: 'Aturan lima puluh langkah',
+      definition:
+        'Lima puluh langkah tiap pihak tanpa makan dan tanpa langkah pion: partai remis. Aturan ini mencegah permainan akhir yang tak bisa dimenangkan siapa pun berlangsung selamanya.',
+    },
+    'valeur-des-pieces': {
+      name: 'Nilai buah catur',
+      definition:
+        'Ukuran umum: pion 1, kuda dan gajah 3, benteng 5, menteri 9. Raja tak bernilai karena tak bisa ditukar. Angka ini perkiraan yang berguna, bukan kebenaran: kuda di tempat bagus sering lebih berharga daripada benteng yang terkurung.',
+    },
+    'paire-de-fous': {
+      name: 'Pasangan gajah',
+      definition:
+        'Memiliki kedua gajah saat lawan hanya punya satu. Tiap gajah hanya melihat satu warna petak; bersama-sama mereka menutup seluruh papan. Keunggulannya dihitung sekitar setengah pion, lebih besar di posisi terbuka.',
+    },
+    'mauvais-fou': {
+      name: 'Gajah buruk',
+      definition:
+        'Gajah yang pion-pionnya sendiri berdiri di petak sewarna dengannya. Ia tak bisa menjaga mereka, juga tak bisa melewatinya: buah seharga tiga poin yang kini bernilai satu. Di permainan akhir, gajah salah warna membuat posisi unggul satu pion menjadi remis.',
+    },
+    qualite: {
+      name: 'Kualitas',
+      definition:
+        'Selisih antara benteng dan buah ringan, kira-kira dua pion. “Menang kualitas” berarti mendapat benteng dengan memberi gajah atau kuda. “Mengorbankan kualitas” dilakukan dengan sengaja demi posisi yang lebih baik.',
+    },
+    'pion-passe': {
+      name: 'Pion bebas',
+      definition:
+        'Pion yang tak bisa lagi dihentikan pion lawan: tidak di lajurnya, tidak pula di dua lajur sebelahnya. Ia mengancam jadi menteri, sehingga lawan terpaksa mengawasinya. Di permainan akhir, sering kali inilah satu-satunya penentu.',
+    },
+    'pions-doubles': {
+      name: 'Pion ganda',
+      definition:
+        'Dua pion satu pihak di lajur yang sama, akibat sebuah pemakanan. Keduanya tak bisa saling menjaga dan sulit maju. Cacatnya nyata tetapi jarang menentukan: lajur terbuka yang menyertainya sering mengimbanginya.',
+    },
+    'pion-isole': {
+      name: 'Pion terisolasi',
+      definition:
+        'Pion tanpa teman di lajur sebelahnya: tak akan ada pion yang bisa menjaganya lagi. Kelemahan di permainan akhir, tetapi ruang dan petak yang diberikannya di permainan tengah menjadikannya senjata bagi yang pandai menyerang.',
+    },
+    ouverture: {
+      name: 'Pembukaan',
+      definition:
+        'Sepuluh sampai lima belas langkah pertama, saat kamu lebih menerapkan tiga prinsip daripada menghitung: kuasai pusat, keluarkan buah, amankan raja. Pembukaan punya nama karena sudah dipelajari berabad-abad.',
+    },
+    developpement: {
+      name: 'Perkembangan',
+      definition:
+        'Membawa buah dari petak awal ke petak tempat mereka berguna. Buah yang tertinggal di belakang tidak dihitung meski ada di papan. Membuang waktu di pembukaan berarti bermain tiga buah melawan lima.',
+    },
+    'milieu-de-partie': {
+      name: 'Permainan tengah',
+      definition:
+        'Fase ketika teori berhenti dan kamu harus mencari rencana sendiri. Hampir semua taktik terjadi di sini, dan di sinilah pemula paling banyak mendapat manfaat dari teka-teki.',
+    },
+    finale: {
+      name: 'Permainan akhir',
+      definition:
+        'Buah tinggal sedikit, dan raja tak lagi menjadi sasaran, melainkan buah kuat yang berjalan ke pusat. Aturan permainan tengah terbalik: ketelitian menggantikan inisiatif.',
+    },
+    transposition: {
+      name: 'Transposisi',
+      definition:
+        'Mencapai posisi yang sudah dikenal lewat urutan langkah yang berbeda. Karena itu pembukaan dikenali dari posisi yang dicapai, bukan dari urutan langkahnya.',
+    },
+    evaluation: {
+      name: 'Evaluasi',
+      definition:
+        'Nilai yang diberikan mesin, dihitung dalam pion: +1.0 berarti “Putih unggul setara satu pion”. Positif untuk Putih, negatif untuk Hitam. “M3” berarti mat dalam tiga langkah. Di bawah setengah pion, selisihnya tidak berarti apa-apa.',
+    },
+    centipion: {
+      name: 'Centipawn',
+      definition:
+        'Seperseratus pion, satuan internal mesin. “Rata-rata kehilangan 40 centipawn” berarti tiap langkah rata-rata merugi empat persepuluh pion dibanding langkah terbaik.',
+    },
+    precision: {
+      name: 'Akurasi',
+      definition:
+        'Persentase yang merangkum partai: seberapa dekat langkah yang dimainkan dengan yang terbaik. Dihitung dari peluang menang, bukan evaluasi mentah: kehilangan pion di posisi menang tidak sama dengan kehilangannya di posisi seimbang.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Peringkat kekuatan pemain. Mengalahkan yang lebih kuat memberi banyak, kalah dari yang lebih lemah mengurangi sebanyak itu. Pemula sekitar 400 sampai 800, pemain klub sekitar 1600, grandmaster di atas 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Versi Elo yang lebih halus, yang juga melacak **ketidakpastian** tentang levelmu. Setelah lama absen, rating bergerak lebih cepat: sistem tahu bahwa ia kurang mengenalmu. Inilah yang dipakai di sini.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Keadaan wajib melangkah padahal setiap langkah memperburuk posisi: melewatkan giliran akan lebih ringan, tetapi aturan melarangnya. Umum di permainan akhir, dan sering justru itulah mekanisme kemenangannya.',
+    },
+    initiative: {
+      name: 'Inisiatif',
+      definition:
+        'Memimpin partai: memaksa lawan menjawab ancamanmu alih-alih mengembangkan ancamannya. Tidak terhitung sebagai materi, tetapi sering berubah menjadi materi.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Satu langkah, dilihat sebagai satuan waktu. “Mendapat tempo” berarti memajukan permainanmu sambil memaksa lawan membuat langkah yang tidak memajukan permainannya, misalnya menyerang sebuah buah sambil mengembangkan buahmu.',
     },
   },
 
@@ -3591,6 +4256,211 @@ export const id: Traduction = {
         'Kunci kelemahan pertama, lalu buka front kedua di ujung lain. Pertahanan tak bisa menutup keduanya.',
       aRegarder:
         'Bidak terisolasi, bidak ganda, dan bidak tertinggal di kedua pihak: itulah kelemahan yang dikunci.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Putih rokade pendek: raja pergi dari e1 ke g1, dan benteng di h1 melompatinya lalu mendarat di f1. Satu langkah, dua buah.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Pion hitam baru saja maju dua petak untuk melewati pion putih. Pion putih tetap memakannya, mendarat di petak yang dilompati, seolah ia hanya maju satu.',
+    },
+    promotion: {
+      legende:
+        'Pion mencapai baris terakhir dan berubah. Hampir selalu menjadi menteri, tetapi pilihannya bebas, dan kadang hanya kuda yang menang.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Mat baris belakang: raja hitam terkurung pionnya sendiri, benteng tiba di baris kedelapan, dan tak ada jalan lari, penghalang, atau pemakan.',
+    },
+    pat: {
+      legende:
+        'Giliran Hitam dan tak ada langkah sah sama sekali, padahal rajanya tidak diskak. Partai remis: menteri putihlah yang merampas kemenangannya sendiri.',
+    },
+    'pion-passe': {
+      legende:
+        'Tak ada pion hitam yang bisa menghentikannya: tidak di depannya, tidak di lajur sebelahnya. Jalannya ke promosi terbuka, dan itulah nilainya di permainan akhir.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dua pion di lajur yang sama: yang belakang tak akan pernah menjaga yang depan, dan mereka maju beriringan. Harga biasa dari memakan ke arah pusat.',
+    },
+    'pion-isole': {
+      legende:
+        'Tak ada pion kawan di lajur sebelahnya: tak ada yang bisa menjaganya lagi. Sebuah buah harus melakukannya, dan buah yang sibuk menjaga tak mengerjakan hal lain.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Gajah bermain di petak terang, dan pionnya sendiri menempati petak terang di depannya. Ia memandang keluar lewat jerujinya sendiri: separuh papan tertutup oleh kubunya sendiri.',
+    },
+    zugzwang: {
+      legende:
+        'Hitam kalah bukan karena posisinya, melainkan karena wajib melangkah: langkah raja mana pun meloloskan pion putih. Andai boleh melewatkan giliran, ia selamat.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Satu gajah di petak terang, satu di petak gelap: di antara keduanya tak ada petak yang lolos. Itulah yang lebih berharga daripada gajah dan kuda di posisi terbuka.',
+    },
+    fork: {
+      legende:
+        'Satu buah, dua sasaran sekaligus: kuda memberi skak kepada raja dan menyerang benteng. Raja harus menjawab, dan benteng jatuh di langkah berikutnya.',
+    },
+    pin: {
+      legende:
+        'Kuda tak bisa bergerak lagi: ia akan membuka rajanya sendiri. Ia diam tanpa penjaga, dan kamu bisa menyerangnya dengan santai.',
+    },
+    skewer: {
+      legende:
+        'Pin yang terbalik: buah berharga ada di depan, ia harus keluar dari skak, dan yang dilindunginya di belakang dimakan.',
+    },
+    discoveredAttack: {
+      legende:
+        'Kuda menyingkir dan membuka jalan benteng yang memberi skak. Sekalian ia menyerang menteri: skaknya harus dijawab, dan tak ada yang menyelamatkan menteri.',
+    },
+    doubleCheck: {
+      legende:
+        'Dua buah memberi skak bersamaan. Tak ada pemakanan atau penghalang yang menjawab keduanya: raja harus bergerak, apa pun harganya.',
+    },
+    smotheredMate: {
+      legende:
+        'Raja terkurung buahnya sendiri, dan kuda, satu-satunya yang melompat, datang memberi mat di sudutnya. Tak ada yang bisa memakan kuda itu.',
+    },
+    backRankMate: {
+      legende:
+        'Ketiga pion belum pernah bergerak, dan raja tak punya jendela: benteng tiba di baris itu dan partai selesai. Inilah mat paling umum di antara pemula.',
+    },
+    mateIn1: {
+      legende:
+        'Satu langkah, selesai. Mencari mat satu langkah adalah latihan tercepat untuk belajar melihat petak yang tidak dimiliki raja lawan.',
+    },
+    removingTheDefender: {
+      legende:
+        'Benteng hitam menjaga baris belakang: kamu menukarnya, kuda memakan balik dan meninggalkan petak penting, lalu benteng kedua masuk. Yang diincar bukan sasarannya, melainkan penjaganya.',
+    },
+    hangingPiece: {
+      legende:
+        'Kuda diserang gajah dan tak ada yang menjaganya: dimakan gratis. Inilah pola pertama yang harus dicari, di setiap langkah, di kedua pihak.',
+    },
+    xRayAttack: {
+      legende:
+        'Dua benteng saling menatap di sepanjang lajur: apa pun yang berada di antaranya diserang dari dua sisi, dan serangannya “menembus” buah itu.',
+    },
+    underPromotion: {
+      legende:
+        'Promosi menjadi kuda alih-alih menteri: di sini hanya kuda yang memberi skak. Jarang, tetapi justru untuk kasus seperti inilah aturan memberi pilihan.',
+    },
+    opposition: {
+      legende:
+        'Kedua raja berhadapan berjarak satu petak, dan giliran Hitam: ia harus menyingkir, dan raja putih akan maju. Oposisi milik yang tidak mendapat giliran.',
+    },
+    fianchetto: {
+      legende:
+        'Gajah menempati diagonal panjang, di belakang pion yang maju satu petak. Di sana ia memegang garis terpanjang di papan dan menjaga raja yang sudah rokade di sampingnya.',
+    },
+    outpost: {
+      legende:
+        'Kuda di wilayah lawan, dilindungi pion, dan tak ada pion yang bisa mengusirnya. Di sana nilainya jauh melebihi benteng yang salah tempat.',
+    },
+    openFile: {
+      legende:
+        'Tak ada lagi pion di lajur ini: benteng melihat dari ujung ke ujung. Di sinilah tempat benteng, dan sering menjadi pintu masuk ke wilayah lawan.',
+    },
+    seventhRank: {
+      legende:
+        'Benteng menempati baris pion lawan: ia menyerang semuanya sekaligus dan mengurung raja di baris belakang. Benteng di baris ketujuh sering senilai satu pion.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Pion bebas yang dijaga pion lain: raja lawan tak bisa memakannya, juga tak bisa meninggalkannya. Inilah keunggulan paling menentukan di permainan akhir pion.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Benteng mendorong pionnya dari belakang: jangkauannya bertambah seiring pion maju, sedangkan benteng lawan kehilangan jangkauan. Aturan Tarrasch, dan masih berlaku.',
+    },
+    backwardPawn: {
+      legende:
+        'Pion c3 tertinggal dari tetangganya dan tak bisa maju tanpa hilang: tak ada pion kawan yang akan menjaganya. Petak di depannya adalah pos terdepan yang dihadiahkan.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Skakmat',
+      texte:
+        'Raja diserang dan tidak ada langkah sah yang mengatasinya: tak bisa lari, tak bisa memakan penyerang, tak bisa menghalangi. Partai langsung berhenti.',
+      terme: 'Skakmat',
+    },
+    stalemate: {
+      titre: 'Pat',
+      texte:
+        'Pihak yang mendapat giliran **tidak punya langkah sah sama sekali**, tetapi rajanya tidak diskak: partai remis, berapa pun selisih materinya. Di statistikmu, inilah baris yang perlu diawasi: pat hampir selalu kemenangan yang lepas di akhir partai karena raja lawan tidak disisakan petak.',
+      terme: 'Pat',
+    },
+    resigned: {
+      titre: 'Menyerah',
+      texte:
+        'Seorang pemain mengakui kalah dan menghentikan partai sebelum mat. Ini akhir paling umum di antara pemain berpengalaman: jika posisi sudah tanpa harapan, dua puluh langkah sisanya tidak mengajarkan apa pun. **Sebaliknya, menyerah terlalu cepat adalah kebiasaan mahal**: banyak posisi “kalah” masih bisa diselamatkan melawan lawan setingkatmu.',
+    },
+    timeout: {
+      titre: 'Waktu habis',
+      texte:
+        'Waktunya habis. Partai kalah meski unggul satu menteri penuh, kecuali lawan tak lagi punya cukup buah untuk mat; maka remis. **Banyak kekalahan waktu di kolom yang sama berarti kontrol waktunya terlalu pendek untuk cara bermainmu**, bukan kurang cepat: waktu tidak didapat dengan bermain lebih cepat, tetapi dengan lebih sedikit ragu.',
+      terme: 'Kontrol waktu',
+    },
+    draw: {
+      titre: 'Remis',
+      texte:
+        'Tidak ada yang menang: kesepakatan, posisi sama berulang tiga kali, lima puluh langkah tanpa makan dan tanpa langkah pion, atau materi tak cukup untuk mat. Tiap pihak mendapat setengah poin.',
+      terme: 'Remis karena pengulangan',
+    },
+    abandoned: {
+      titre: 'Lawan keluar',
+      texte:
+        'Seorang pemain meninggalkan partai sebelum selesai dan waktu tunggunya habis. Hasilnya mengikuti posisi dan aturan permainan: **jadi tidak selalu menang**, karena itu baris ini menghitung partai dan kemenangan secara terpisah.',
+    },
+    aborted: {
+      titre: 'Dibatalkan',
+      texte:
+        'Partai berhenti sebelum benar-benar dimulai, terlalu sedikit langkah untuk dihitung. Tidak memengaruhi rating maupun skor, dan ada di sini sekadar catatan.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Kurang dari 30 detik untuk seluruh partai. Lebih merupakan permainan ketangkasan daripada catur: kamu bermain dengan pola yang dikenal dan tangan, tidak pernah dengan perhitungan.',
+      terme: 'Kontrol waktu',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Kurang dari 3 menit per pemain. Kamu tidak lagi menghitung, kamu mengenali: inilah kontrol waktu yang paling menghargai latihan teka-teki, dan yang terburuk untuk belajar pembukaan.',
+      terme: 'Kontrol waktu',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Dari 3 sampai 10 menit per pemain. Cukup untuk membuat rencana, terlalu sedikit untuk memeriksanya. Paling banyak dimainkan daring, dan di sinilah jarak antara yang kamu tahu dan yang kamu mainkan paling lebar.',
+      terme: 'Kontrol waktu',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        'Dari 10 sampai 60 menit per pemain. Kontrol waktu pertama yang memberimu waktu menghitung varian sampai habis. **Di sinilah kamu maju paling cepat**: satu partai berisi lebih banyak keputusan matang daripada sepuluh partai bullet.',
+      terme: 'Kontrol waktu',
+    },
+    classical: {
+      titre: 'Klasik',
+      texte:
+        'Lebih dari satu jam per pemain. Kontrol waktu turnamen tatap muka: partainya sedikit, tetapi tiap partai dianalisis sesudahnya baris demi baris.',
+      terme: 'Kontrol waktu',
+    },
+    correspondence: {
+      titre: 'Korespondensi',
+      texte:
+        'Dari satu sampai empat belas hari per langkah. Kamu bermain di sela kegiatan lain dan boleh menggerakkan buah untuk melihat-lihat: format inilah yang paling baik mengajarkan permainan akhir.',
+      terme: 'Kontrol waktu',
     },
   },
 
@@ -4058,6 +4928,9 @@ export const id: Traduction = {
     by: 'oleh {nom}',
     assistant: 'Asisten',
     evaluation: 'Evaluasi: {valeur}',
+    minutes: '{n} mnt',
+    minutesPlusSeconds: '{min} mnt + {s} dtk',
+    seconds: '{n} dtk',
     gamesShort: '{n} p.',
     white: 'Putih',
     black: 'Hitam',

@@ -1160,7 +1160,87 @@ export const sv: Traduction = {
   },
 
   ia: {
+    title: 'AI-assistent',
+    optional: 'Valfritt. Allt annat i appen fungerar utan den.',
+    blurbBefore:
+      'Förklaringen till varje drag skrivs av appen själv, offline och utan nyckel. Kopplar du in ditt eget konto får du en sak till:',
+    blurbStrong: 'hela partier genomgångna och svar på dina egna frågor',
+    blurbAfter: '— ”vad händer om jag spelar något annat?”, ”varför är den rutan svag?”.',
+    enable: 'Slå på assistenten',
+    enableHint: 'Med ditt eget konto, eller en gratis tjänst som inte kräver något.',
+    provider: 'Leverantör',
+    onYourMachine: 'på din dator',
+    keyRequired: 'nyckel krävs',
+    keyOptional: 'nyckel valfri',
+    apiKey: 'API-nyckel',
+    pasteKey: 'Klistra in din nyckel här',
+    keyOptionalPlaceholder: 'Lämna tomt om tjänsten inte ber om någon',
+    keyStorage:
+      'Sparas bara i den här webbläsaren, aldrig på våra servrar och aldrig med ditt konto.',
+    model: 'Modell',
+    refreshList: 'Uppdatera listan',
+    pickModel: '— välj en modell —',
+    savedModel: '{modele} (sparad)',
+    noModelLocal: 'Ingen modell hittades. Starta tjänsten, ladda ner en modell och uppdatera.',
+    noModelRemote:
+      'Ange din nyckel för att se listan, eller skriv modellnamnet som din leverantör använder.',
+    retiredModel:
+      'Modellen hör till en utfasad generation. Den misslyckas vid första anropet, välj en nyare.',
+    seeModels: 'Se modellerna hos {fournisseur} ↗',
+    answerLength: 'Svarets längd',
+    lengthShort: 'mycket kort',
+    lengthMedium: 'lagom',
+    lengthLong: 'utförligt',
+    testConnection: 'Testa anslutningen',
+    testOk: 'svarar',
+    testKo: 'misslyckades',
+    answers: 'Assistenten svarar.',
+    noAnswer: 'Assistenten svarar inte.',
+    remoteKeyBefore: 'Din nyckel sparas i den här webbläsaren och skickas bara till',
+    remoteKeyMiddle: '. Webbläsare får inte anropa de här tjänsterna direkt, så begäran',
+    remoteKeyStrong: 'går via den här servern',
+    remoteKeyAfter:
+      ', som skickar den vidare utan att spara något. På en server du inte driver själv betyder det att lita på värden; en lokal tjänst har inte den nackdelen.',
+    localKeyBefore: 'Tjänsten körs på din dator: webbläsaren talar direkt med den och',
+    localKeyStrong: 'inget går via våra servrar',
+    localKeyAfter:
+      '. Om anropet misslyckas måste den oftast få tillåtelse att svara webbsidor (variabeln',
+    localKeyEnd: 'för Ollama).',
+    keysCleared: 'Nycklarna är raderade från den här webbläsaren.',
+    clearKeys: 'Radera alla mina nycklar från den här webbläsaren',
+    otherService: 'En annan tjänst',
+    removeProvider: 'Ta bort {nom}',
+    customName: 'Namn',
+    customUrl: 'API-adress',
+    customUrlHint: 'Den OpenAI-kompatibla grundadressen, utan ”/chat/completions”.',
     customAdd: 'Lägg till',
+    addOpenAiService: 'Lägg till en OpenAI-kompatibel tjänst',
+    badAddress: 'Ogiltig adress.',
+    badAddressHint: 'Till exempel: https://api.groq.com/openai/v1',
+    defaultCustomName: 'OpenAI-kompatibel tjänst',
+    groupFree: 'Gratis',
+    groupAccount: 'Med ditt konto',
+    noKeyNeeded: 'ingen nyckel behövs',
+    freeKey: 'gratis nyckel',
+    someModelsFree: 'delvis gratis',
+    getKey: 'Skapa en nyckel hos {fournisseur} ↗',
+    mayLog: 'Leverantören kan spara gratisförfrågningar.',
+    nonCommercial: 'Gratis endast för icke-kommersiellt bruk.',
+    keyIsBilled: 'Gratis utan nyckel. Anger du en nyckel debiteras användningen.',
+    emptyAnswer:
+      'Modellen svarade ingenting. Försök igen, eller välj en annan i assistentens inställningar.',
+    freeLimit:
+      'Tjänstens gratisgräns är nådd. Välj en annan gratis leverantör, eller försök senare.',
+    cutShort: 'Svaret slutade i förtid.',
+    gameTitle: 'Partigenomgång av en AI',
+    gameInvite:
+      'En AI går igenom ditt parti utifrån motorns analys: vad som avgjorde det och vad du bör öva på.',
+    gameConnect: 'Anslut en AI',
+    gameStart: 'Gå igenom partiet',
+    gameWarning: 'Skrivet av en AI: det kan bli fel. Motorns siffror gäller.',
+    gameSettings: 'Inställningar för AI-assistenten',
+    askHabit: 'Vilket misstag återkommer?',
+    askTraining: 'Vad ska jag öva på den här veckan?',
   },
 
   commentary: {
@@ -1471,6 +1551,8 @@ export const sv: Traduction = {
     phase: 'Fas i partiet',
     allPhases: 'Allt',
     middlegameShort: 'Mittspel',
+    spokenPrinciple: '{regle} {pourquoi} Utom: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Omsätt i praktiken',
     practiseHint:
       'En princip man läst ändrar ingenting; en princip man tillämpat tjugo gånger i rad ändrar allt. Just därför tillkännager lärpartierna ett tema innan de börjar.',
@@ -1856,6 +1938,48 @@ export const sv: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Grundläggande matter',
+        texte:
+          'Att sätta en ensam kung matt: med dam, torn, två torn, två löpare och till sist löpare och springare, den enda som kräver en riktig metod. Utan de här teknikerna är materialvinst inget värd.',
+      },
+      pawn: {
+        nom: 'Bondeslutspel',
+        texte:
+          'Bara kungar och bönder. De ser enklast ut och är mest obarmhärtiga: ett enda slarvigt drag gör vinst till remi. Här lär du dig oppositionen och kvadratregeln.',
+      },
+      bishop: {
+        nom: 'Löparslutspel',
+        texte:
+          'Löparen är stark i öppna ställningar men behärskar bara hälften av rutorna. Därav fällan med löpare av fel färg, som gör slutspel med en bonde mer till remi.',
+      },
+      knight: {
+        nom: 'Springarslutspel',
+        texte:
+          'Springaren är långsam: den behöver flera drag för att korsa brädet. Här betyder kungens plats mycket mer än springarens.',
+      },
+      'knight-bishop': {
+        nom: 'Löpare mot springare',
+        texte:
+          'Den klassiska duellen. Öppen ställning med bönder på båda flyglarna: löparen dominerar. Stängd ställning med låsta bönder: springaren tar över.',
+      },
+      'rook-pawn': {
+        nom: 'Tornslutspel med bönder',
+        texte:
+          'Överlägset vanligast i praktiken. Lucena, Philidor, tornet bakom fribonden: några få nyckelställningar räcker för att rädda eller vinna hundratals partier.',
+      },
+      'rook-pieces': {
+        nom: 'Torn mot pjäser',
+        texte:
+          'Torn mot löpare, mot springare, mot två lätta pjäser. Obalanserat material där poängräkningen nästan inte säger något.',
+      },
+      queen: {
+        nom: 'Damslutspel',
+        texte:
+          'Damen schackar gång på gång: de här slutspelen spelas på knivseggen, mellan forcerad vinst och evig schack.',
+      },
+    },
     configurations: '{n} konfigurationer',
     solvedOf: '{n} / {total} lösta',
     drawHeld: 'Remin hållen!',
@@ -1955,6 +2079,8 @@ export const sv: Traduction = {
 
   stakes: {
     listenStakes: 'Lyssna på vad det handlar om: {nom}',
+    spoken:
+      '{nom}. {idee} Strukturen: {structure} Vits plan: {planBlancs} Svarts plan: {planNoirs} Fällan: {piege}',
     forWhite: 'för vit',
     forBlack: 'för svart',
     whitePlan: 'Vits plan',
@@ -2000,6 +2126,28 @@ export const sv: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Flygelöppningar',
+        texte: 'Allt som varken är 1.e4 eller 1.d4 d5: Engelskt, Réti, Holländskt, Benoni.',
+      },
+      B: {
+        nom: 'Halvöppna spel',
+        texte: '1.e4 följt av något annat än 1…e5: Sicilianskt, Caro-Kann, Pirc, Skandinaviskt.',
+      },
+      C: {
+        nom: 'Öppna spel och Franskt',
+        texte: '1.e4 e5: Spanskt, Italienskt, Kungsgambit, och dessutom Franskt försvar.',
+      },
+      D: {
+        nom: 'Slutna spel och Grünfeld',
+        texte: '1.d4 d5: Damgambit med alla sina förgreningar, och dessutom Grünfeld.',
+      },
+      E: {
+        nom: 'Indiska försvar',
+        texte: '1.d4 Sf6 utan 2…d5: Nimzoindiskt, Damindiskt, Kungsindiskt, Katalanskt.',
+      },
+    },
     englishName: 'Engelskt namn: {nom}',
     movesCount: '{n} drag',
     movesCountOne: '{n} drag',
@@ -2046,6 +2194,104 @@ export const sv: Traduction = {
     footer:
       '{parties} partier · drag {coup} av {total} som täcks · den andra procenten är resultatet för den som är vid draget, remi räknas som en halv poäng.',
     masterGames: 'Mästarpartier',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Pjäserna och deras vägar',
+      objectif: 'Flytta varje pjäs och känna igen schackmatt.',
+    },
+    c2: {
+      titre: 'Lämna inget hängande',
+      objectif: 'Kolla före varje drag vad motståndaren kan ta.',
+    },
+    c3: {
+      titre: 'Få ut pjäserna',
+      objectif: 'Utveckla, rockera, ta centrum, i den ordningen.',
+    },
+    c4: {
+      titre: 'Gaffeln och bindningen',
+      objectif: 'Se de två motiv som vinner flest partier.',
+    },
+    c5: {
+      titre: 'Avsluta ett vunnet parti',
+      objectif: 'Sätt matt med dam, sedan med torn. Utan att tveka.',
+    },
+    c6: {
+      titre: 'Stå emot ett anfall',
+      objectif: 'Ingen panik: försvara, slå sedan till i centrum.',
+    },
+    c7: {
+      titre: 'Räkna materialet',
+      objectif: 'Veta om ett byte är bra innan du gör det.',
+    },
+    c8: {
+      titre: 'En egen öppning',
+      objectif: 'Spela de första åtta dragen utan att tänka, med båda färgerna.',
+    },
+    c9: {
+      titre: 'Ta emot eller avböja en gambit',
+      objectif: 'Väg den erbjudna bonden mot tiden den kostar.',
+    },
+    c10: {
+      titre: 'Bondeslutspel',
+      objectif: 'Vinn slutspelet som alla förlorar: kungar och bönder.',
+    },
+    c11: {
+      titre: 'Planen, inte draget',
+      objectif: 'Välj en svaghet hos motståndaren och spela tre drag mot den.',
+    },
+    c12: {
+      titre: 'Utan skyddsnät',
+      objectif: 'Ett helt parti utan tips och utan kommentar. Bara du.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Första steget',
+      condition: 'Klara kapitel 1',
+    },
+    'sans-faute': {
+      nom: 'Felfritt',
+      condition: 'Få tre stjärnor på ett kapitel',
+    },
+    triplette: {
+      nom: 'Hattrick',
+      condition: 'Tre stjärnor på tre kapitel',
+    },
+    tacticien: {
+      nom: 'Taktiker',
+      condition: 'Lös 25 karriärproblem',
+    },
+    erudit: {
+      nom: 'Beläst',
+      condition: 'Se alla tolv lektionerna i karriären',
+    },
+    revanche: {
+      nom: 'Revansch',
+      condition: 'Vinn efter tre förluster i rad',
+    },
+    expeditif: {
+      nom: 'Blixtsnabb',
+      condition: 'Vinn ett parti på mindre än 25 drag',
+    },
+    chirurgien: {
+      nom: 'Stadig hand',
+      condition: 'Vinn en duell utan att be om hjälp',
+    },
+    'mi-chemin': {
+      nom: 'Halvvägs',
+      condition: 'Nå kapitel 7',
+    },
+    'sans-filet': {
+      nom: 'Utan skyddsnät',
+      condition: 'Klara kapitel 12',
+    },
+    couronne: {
+      nom: 'Kronan',
+      condition: 'Klara hela karriären',
+    },
   },
 
   career: {
@@ -3217,27 +3463,213 @@ export const sv: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Hängande pjäs',
+      definition:
+        'En pjäs som är angripen och inte tillräckligt försvarad: motståndaren kan ta den och vinna material.',
     },
     fork: {
       name: 'Gaffel',
+      definition:
+        'En enda pjäs angriper två eller fler mål samtidigt. Bara ett kan räddas, så det andra vinns.',
     },
     pin: {
       name: 'Bindning',
+      definition:
+        'En pjäs kan inte flytta utan att blotta en mer värdefull bakom sig. Är det kungen som står bakom får den inte flytta alls.',
     },
     skewer: {
       name: 'Spett',
+      definition:
+        'Motsatsen till en bindning: den värdefulla pjäsen står framför. Den måste fly och överger då den bakom.',
+    },
+    discoveredAttack: {
+      name: 'Avdragsattack',
+      definition:
+        'En pjäs flyttar och öppnar linjen för en annan, som plötsligt slår mot ett mål. Två hot föds ur ett enda drag.',
+    },
+    doubleCheck: {
+      name: 'Dubbelschack',
+      definition:
+        'Två pjäser schackar samtidigt. Inget mellansättande hjälper: kungen måste flytta.',
+    },
+    removingTheDefender: {
+      name: 'Undanröja försvararen',
+      definition:
+        'Du slår eller jagar bort pjäsen som försvarar ett mål, och målet faller i nästa drag.',
+    },
+    overloadedPiece: {
+      name: 'Överbelastad pjäs',
+      definition:
+        'En pjäs sköter ensam två försvarsuppgifter. Locka bort den från den ena så rasar den andra.',
+    },
+    trappedPiece: {
+      name: 'Instängd pjäs',
+      definition:
+        'En angripen pjäs utan någon säker ruta kvar: den är förlorad, även om ingen har tagit den än.',
     },
     backRankMate: {
       name: 'Bakradsmatt',
+      definition:
+        'Kungen har rockerat och är instängd av sina egna bönder på bakraden. Ett torn eller en dam som når raden sätter matt.',
+    },
+    smotheredMate: {
+      name: 'Kvävmatt',
+      definition:
+        'Kungen är helt omringad av sina egna pjäser; då kan bara springaren sätta matt, för bara den hoppar över dem.',
+    },
+    mateIn1: {
+      name: 'Matt i ett drag',
+      definition: 'Ett enda drag avslutar partiet.',
+    },
+    mateIn2: {
+      name: 'Matt i två drag',
+      definition: 'En forcerad matt i två drag, vad motståndaren än svarar.',
+    },
+    mateIn3: {
+      name: 'Matt i tre drag',
+      definition: 'En forcerad matt i tre drag: inget försvar håller emot.',
+    },
+    mateThreat: {
+      name: 'Matthot',
+      definition: 'Matten kommer i nästa drag om inget görs.',
     },
     sacrifice: {
       name: 'Offer',
+      definition:
+        'Material ges bort med avsikt för att få något annat: ett anfall, en öppen linje, en blottad kung.',
     },
     promotion: {
       name: 'Förvandling',
+      definition: 'En bonde som når sista raden blir en annan pjäs, nästan alltid en dam.',
+    },
+    underPromotion: {
+      name: 'Underförvandling',
+      definition:
+        'Förvandling till något annat än dam: ofta en springare för en avgörande schack, eller ett torn för att undvika patt.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'En bonde som går två steg kan slås av en motståndarbonde som om den bara gått ett, men bara i draget direkt efter.',
+    },
+    passedPawn: {
+      name: 'Fribonde',
+      definition:
+        'En bonde som ingen motståndarbonde kan stoppa, varken på sin linje eller på grannlinjerna. I slutspelet är den guld värd.',
+    },
+    protectedPassedPawn: {
+      name: 'Garderad fribonde',
+      definition:
+        'En fribonde som stöds av en annan bonde: motståndaren kan inte ens blockera den med kungen utan att förlora.',
+    },
+    isolatedPawn: {
+      name: 'Isolerad bonde',
+      definition:
+        'En bonde utan granne på linjerna bredvid: ingen bonde kan försvara den, så en pjäs måste göra det.',
+    },
+    doubledPawns: {
+      name: 'Dubbelbönder',
+      definition:
+        'Två bönder på samma linje: de står i vägen för varandra, går fram dåligt och försvarar sämre.',
+    },
+    backwardPawn: {
+      name: 'Eftersläpande bonde',
+      definition:
+        'En bonde som blivit efter, som grannarna inte längre kan stödja och vars ruta framför kontrolleras av motståndaren.',
+    },
+    outpost: {
+      name: 'Utpost',
+      definition:
+        'En framskjuten ruta, försvarad av en bonde, som ingen motståndarbonde kan angripa. En springare där är nästan orörbar.',
+    },
+    bishopPair: {
+      name: 'Löparpar',
+      definition:
+        'Att ha båda löparna när motståndaren bara har en: de täcker alla rutor och blir fruktansvärda i en öppen ställning.',
+    },
+    badBishop: {
+      name: 'Dålig löpare',
+      definition: 'En löpare instängd av sina egna bönder, som alla står på rutor i dess färg.',
+    },
+    openFile: {
+      name: 'Öppen linje',
+      definition: 'En linje helt utan bönder: tornens motorväg in i motståndarens läger.',
+    },
+    semiOpenFile: {
+      name: 'Halvöppen linje',
+      definition: 'En linje utan egen bonde men med en motståndarbonde: ett mål att angripa.',
+    },
+    seventhRank: {
+      name: 'Torn på sjunde raden',
+      definition:
+        'Ett torn på sjunde raden (andra för svart) äter bönder och stänger in kungen. Två torn där vinner ofta på egen hand.',
+    },
+    exposedKing: {
+      name: 'Blottad kung',
+      definition:
+        'En kung utan bondesköld, omgiven av rutor som motståndaren kontrollerar: anfallet är på väg.',
+    },
+    kingSafety: {
+      name: 'Kungens säkerhet',
+      definition: 'En kung som rockerat, skyddad av sina bönder, långt från öppna linjer.',
+    },
+    development: {
+      name: 'Eftersläpande utveckling',
+      definition: 'Pjäser som ännu står på sina utgångsrutor. Varje öppningsdrag bör få ut en ny.',
+    },
+    centreControl: {
+      name: 'Kontroll över centrum',
+      definition:
+        'De fyra centrumrutorna: den som håller dem styr partiet, för därifrån verkar pjäserna åt alla håll.',
+    },
+    oppositeCastling: {
+      name: 'Motsatta rockader',
+      definition:
+        'Kungarna har rockerat åt varsitt håll: båda kan kasta fram bönder mot den andras kung utan att blotta sin egen. Partierna blir mycket skarpa.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'En löpare utvecklad till b2/g2 (eller b7/g7) bakom en framflyttad bonde, som sveper över långa diagonalen.',
+    },
+    opposition: {
+      name: 'Opposition',
+      definition:
+        'I bondeslutspel står kungarna mittemot varandra med en ruta emellan. Den som inte är vid draget vinner mark, och det avgör ofta hela partiet.',
+    },
+    rookBehindPasser: {
+      name: 'Torn bakom fribonden',
+      definition:
+        'Tarraschs regel: torn hör hemma bakom fribönder, dina egna för att driva på dem, motståndarens för att hålla tillbaka dem.',
+    },
+    wrongBishop: {
+      name: 'Löpare av fel färg',
+      definition:
+        'Med en bonde på a- eller h-linjen och en löpare som inte kontrollerar förvandlingsrutan är slutspelet remi, även med en bonde mer.',
+    },
+    kingActivity: {
+      name: 'Aktiv kung',
+      definition:
+        'I slutspelet blir kungen en anfallspjäs. Att föra den till centrum är ofta värt mer än en bonde.',
     },
     zugzwang: {
       name: 'Dragtvång',
+      definition:
+        'Att tvingas dra när varje drag försämrar ställningen. Att stå över skulle rädda dig, men det är inte tillåtet.',
+    },
+    blockade: {
+      name: 'Blockad',
+      definition:
+        'Att ställa en pjäs precis framför motståndarens fribonde för att stoppa den. Springaren är bäst på det.',
+    },
+    spaceAdvantage: {
+      name: 'Terrängfördel',
+      definition:
+        'Att kontrollera fler rutor än motståndaren: deras pjäser trampar på varandra, dina kan manövrera.',
+    },
+    xRayAttack: {
+      name: 'Röntgenattack',
+      definition:
+        'En långdistanspjäs verkar genom en annan: hotet finns redan, innan linjen ens har öppnats.',
     },
   },
 
@@ -3285,6 +3717,87 @@ export const sv: Traduction = {
     miss: {
       label: 'Missad chans',
       description: 'En missad chans: vinst eller matt fanns inom räckhåll.',
+    },
+  },
+
+  bots: {
+    novice: {
+      devise: 'Får jag ta den där?',
+      contre:
+        'Lämna material som du tar tillbaka i nästa drag: han nappar nästan varje gång. Och utveckla pjäserna medan han samlar, det är just det han glömmer.',
+      lore1:
+        'Seriens första skulptur, och den enda som aldrig gjorts om. Lindträet har kvar mejselspåren, öronen är för stora för halsen och allt lutar framåt. Skulptören rättade ingenting: det är ur den obalansen som blicken av att vilja vidare kommer.',
+      lore2:
+        'På brädet är det någon som ser en pjäs att ta och tar den. Inte av girighet, utan av tillit. Han har ännu inte lärt sig att en pjäs kan stå där med avsikt. Han är motståndaren i dina första partier och lär sig samtidigt som du.',
+      name: 'Pip',
+      blurb: 'Lär sig tillsammans med dig. Älskar att ta pjäser, även när han inte borde.',
+    },
+    prudent: {
+      devise: 'Efter dig.',
+      contre:
+        'Ge honom inte bytena han väntar på: behåll pjäserna, ta terräng och öppna en andra front. Hans soliditet håller så länge han bara har ett ställe att försvara.',
+      lore1:
+        'Huggen ur ett blågrått granitblock som stått ute över vintern; mossan i fördjupningarna fick vara kvar. Järnplåtarna på halsen har aldrig kommit till nytta, för inget har nått så långt.',
+      lore2:
+        'Han rockerar tidigt, byter så fort det erbjuds och avstår från allt som liknar en risk. Man förlorar inte mot Bålverk på en kombination utan av utmattning, efter fyrtio drags letande efter en öppning som inte fanns.',
+      name: 'Bålverk',
+      blurb: 'Solid och tålmodig. Rockerar tidigt, byter gärna och tar inga risker.',
+    },
+    fonceur: {
+      devise: 'Det ordnar sig sen.',
+      contre:
+        'Backa inte för de framryckande bönderna: varje bonde som gått fram kommer inte tillbaka för att försvara. Byt av hans angripare, håll centrum, och stormningen blir en rad svagheter.',
+      lore1:
+        'Gjuten för het, kyld för snabbt. Bronsen sprack när den stelnade och ljuset tränger fortfarande ut genom sprickorna. Skulptören behöll den misslyckade: ingen av de senare hade den rörelsen, öronen bakåt, näsborrarna vidgade, redan iväg.',
+      lore2:
+        'Han skjuter fram bönder mot din kung utan att fråga vad han lämnar efter sig. Det går ofta vägen, för ett snabbt anfall möter sällan ett färdigt försvar. När det inte går har han ingen ställning kvar.',
+      name: 'Glöd',
+      blurb: 'Anfaller först, tänker sen. Skjuter fram bönder mot din kung utan att se sig om.',
+    },
+    tacticien: {
+      devise: 'Såg du vad du just lämnade?',
+      contre:
+        'En enda vana räcker: titta efter vart och ett av hans drag på vad som hänger och vad som siktar på vad. Han skapar inte sprickorna, han plockar upp dem.',
+      lore1:
+        'Frostad kristall, slipad i rena facetter. En enda spricka går tvärs genom halsen: den uppstod i formen, den var inte planerad, och den är det första man ser.',
+      lore2:
+        'Han försöker inte ställa pjäserna bättre, han väntar. En oförsvarad pjäs, två pjäser på samma diagonal, en kung som flyttat en gång för mycket: han hittar det, och före dig. Mot en sund ställning har han inget särskilt att säga; han lever på oredan.',
+      name: 'Blixt',
+      blurb: 'Ser kombinationer överallt. Lämna en pjäs hängande så får du ångra dig.',
+    },
+    positionnel: {
+      devise: 'Ingen brådska.',
+      contre:
+        'Låt honom inte städa i lugn och ro. Ta terräng tidigt och skapa obalans medan han avslutar utvecklingen: han spelar dåligt i ställningar som inte går att ordna.',
+      lore1:
+        'Patinerad mässing och mörk palisander, resta efter lodlina. En kompassros är graverad på halsens sida; den pekar åt ett håll som inget i skulpturen följer. Det är ett instrument, inte en resenär.',
+      lore2:
+        'Han kommer inte att anfalla. Han förbättrar en pjäs, sedan en till, och tar en ruta du inte förstod meningen med. Trettio drag senare letar du efter ett drag och det finns inget.',
+      name: 'Kompass',
+      blurb:
+        'Spelar långsamt, förbättrar pjäserna en efter en och kväver dig utan att du märker det.',
+    },
+    gambiteur: {
+      devise: 'Ta den, du.',
+      contre:
+        'Du får tacka ja på ett villkor: ge tillbaka materialet så fort det börjar kosta tempon. En extra bonde är inget värd mot tre utvecklade pjäser och en öppen linje mot din kung.',
+      lore1:
+        'Rökfärgat harts, gjutet två gånger: konturen dubbleras, färgen skiftar en hårsmån och nacken löses upp i luften. Ingen har någonsin kunnat säga exakt var föremålet slutar, inte heller den automatiska friläggningen.',
+      lore2:
+        'Han erbjuder en bonde i öppningen, ibland en pjäs. Det är inte generositet: han köper öppna linjer och två tempon, och han vet vad han ska ha dem till. Att avböja är ofta rätt val. Det är sällan det man gör.',
+      name: 'Hägring',
+      blurb: 'Erbjuder material i öppningen för att öppna linjer. Ta emot på egen risk.',
+    },
+    machine: {
+      devise: 'Inget att tillägga.',
+      contre:
+        'Det finns ingen svaghet i stilen att utnyttja, och det är hela poängen: sänk nivån om du vill vinna, behåll den högst om du vill veta var du står. Att förlora mot Orakel säger inget om dig.',
+      lore1:
+        'Polerad obsidian, utan ådring och utan ett enda verktygsmärke. Den enda i serien som ser rakt fram, och den enda som är helt symmetrisk: ingen vinkel är mer smickrande än någon annan.',
+      lore2:
+        'Inga böjelser, inga favoriter, inga dåliga dagar. Den spelar bästa draget som motorn hittar, varken mer eller mindre, och lika bra mot dig som mot vem som helst. De andra sex hölls tillbaka för att likna dig lite. Inte den här.',
+      name: 'Orakel',
+      blurb: 'Ingen stil, ingen nåd. Bästa draget, varje gång. Lycka till.',
     },
   },
 
@@ -3406,6 +3919,154 @@ export const sv: Traduction = {
       p2: 'Matt avslutar partiet i samma ögonblick, om draget är regelenligt: en flagga som faller efteråt ändrar inget.',
       p3: 'Man ger upp genom att säga det. Att lägga ner kungen eller räcka fram handen är inget resultat: man meddelar det och skriver sedan ner det.',
       p4: 'Domarens straff, från lättast till tyngst: varning, extra tid till motståndaren, tidsavdrag, förlust, uteslutning ur turneringen.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Betänketid',
+      definition:
+        'Tiden varje spelare har. Den skrivs med två siffror: **”3 | 2” betyder 3 minuter från början, plus 2 sekunder på klockan för varje spelat drag**. En enda siffra, ”5 min”, betyder att inget kommer tillbaka: faller flaggan är partiet förlorat, även med en hel dam mer. Betänketiden avgör också partiets kategori, och varje kategori har sin egen rating: bullet under 3 minuter, blixt upp till 10, snabbschack upp till 60, klassiskt därutöver. Du utvecklas mycket fortare av att spela långsamt.',
+    },
+    increment: {
+      name: 'Tidstillägg',
+      definition:
+        'Sekunderna du får tillbaka för varje drag, betänketidens andra siffra. De har ett bestämt syfte: att du inte ska förlora på tid i en vunnen ställning för att det saknas några sekunder till de självklara sista dragen. Med 2 sekunders tillägg ger ett parti på trettio drag en minut tillbaka längs vägen.',
+    },
+    roque: {
+      name: 'Rockad',
+      definition:
+        'Det enda draget som flyttar två pjäser på en gång: kungen går två steg mot ett torn, som hoppar över honom. Ingen av dem får ha flyttat, rutorna emellan måste vara tomma, och kungen får inte stå i schack eller passera en angripen ruta. Kort rockad på kungsflygeln, lång på damflygeln.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'När en bonde går två steg och hamnar bredvid en motståndarbonde får den bonden slå den som om den bara gått ett. Det måste ske **omedelbart**, i nästa drag, annars är rätten förlorad. Det är regeln som nybörjare oftast glömmer.',
+    },
+    promotion: {
+      name: 'Förvandling',
+      definition:
+        'En bonde som når sista raden måste bli dam, torn, löpare eller springare, efter eget val och oavsett vilka pjäser som redan slagits. Nästan alla väljer dam; springaren är det enda andra val som ibland är nyttigt, för bara den går som en dam inte kan.',
+    },
+    'echec-et-mat': {
+      name: 'Schackmatt',
+      definition:
+        'Kungen är angripen och inget tillåtet drag hjälper: den kan varken fly, slå angriparen eller få något emellan. Partiet slutar genast. Det är spelets enda mål, allt annat är medel.',
+    },
+    pat: {
+      name: 'Patt',
+      definition:
+        'Den som är vid draget har **inget tillåtet drag alls**, men kungen står inte i schack. Partiet är remi, oavsett skillnaden i material. Det är den klassiska besvikelsen för nybörjaren med en dam mer: patten är livlinan för den som förlorar.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remi genom upprepning',
+      definition:
+        'Samma ställning, med samma spelare vid draget och samma rockadrättigheter, uppstår tre gånger: partiet är remi. Ofta genom evig schack, när en sida schackar utan slut för att den annars skulle förlora.',
+    },
+    'regle-des-cinquante': {
+      name: 'Femtiodragsregeln',
+      definition:
+        'Femtio drag från vardera sidan utan slag och utan bondedrag: partiet är remi. Regeln hindrar ett slutspel som ingen kan vinna från att pågå för evigt.',
+    },
+    'valeur-des-pieces': {
+      name: 'Pjäsernas värde',
+      definition:
+        'Den gemensamma måttstocken: bonde 1, springare och löpare 3, torn 5, dam 9. Kungen har inget värde, för den kan inte bytas. Siffrorna är en användbar uppskattning, inte en sanning: en välplacerad springare är ofta värd mer än ett instängt torn.',
+    },
+    'paire-de-fous': {
+      name: 'Löparpar',
+      definition:
+        'Att ha båda löparna när motståndaren bara har en. Varje löpare ser bara rutor av en färg; tillsammans täcker de hela brädet. Fördelen räknas till ungefär en halv bonde, mer i öppna ställningar.',
+    },
+    'mauvais-fou': {
+      name: 'Dålig löpare',
+      definition:
+        'En löpare vars egna bönder står på rutor i dess färg. Den kan varken försvara dem eller komma förbi: en pjäs som kostat tre poäng och nu är värd en. I slutspelet gör en löpare av fel färg ställningar med en bonde mer till remi.',
+    },
+    qualite: {
+      name: 'Kvalitet',
+      definition:
+        'Skillnaden mellan ett torn och en lätt pjäs, ungefär två bönder. ”Vinna kvalitet” är att ta ett torn mot en löpare eller springare. ”Offra kvalitet” gör man med avsikt, i utbyte mot en bättre ställning.',
+    },
+    'pion-passe': {
+      name: 'Fribonde',
+      definition:
+        'En bonde som ingen motståndarbonde längre kan stoppa, varken på dess linje eller på de två bredvid. Den hotar att bli dam, så motståndaren måste vakta den. I slutspelet är det ofta den som ensam avgör.',
+    },
+    'pions-doubles': {
+      name: 'Dubbelbönder',
+      definition:
+        'Två bönder av samma färg på samma linje, följden av ett slag. De kan inte försvara varandra och går fram dåligt. Bristen är verklig men sällan avgörande: den öppna linjen som följer med väger ofta upp den.',
+    },
+    'pion-isole': {
+      name: 'Isolerad bonde',
+      definition:
+        'En bonde utan granne på linjerna bredvid: ingen bonde kan någonsin försvara den. En svaghet i slutspelet, men terrängen och rutorna den ger i mittspelet gör den till ett vapen för den som kan anfalla.',
+    },
+    ouverture: {
+      name: 'Öppning',
+      definition:
+        'De första tio till femton dragen, där man följer tre principer snarare än räknar: ta centrum, få ut pjäserna, sätt kungen i säkerhet. Öppningar har namn eftersom de har studerats i århundraden.',
+    },
+    developpement: {
+      name: 'Utveckling',
+      definition:
+        'Att föra pjäserna från utgångsrutorna till rutor där de gör nytta. En pjäs som står kvar räknas inte, även om den är på brädet. Att förlora tid i öppningen är att spela tre pjäser mot fem.',
+    },
+    'milieu-de-partie': {
+      name: 'Mittspel',
+      definition:
+        'Fasen där teorin tar slut och du måste hitta planer själv. Här sker nästan all taktik, och här tjänar en nybörjare mest på att lösa problem.',
+    },
+    finale: {
+      name: 'Slutspel',
+      definition:
+        'Få pjäser är kvar, och kungen är inte längre en måltavla utan en stark pjäs som går mot centrum. Mittspelets regler vänds: precision ersätter initiativ.',
+    },
+    transposition: {
+      name: 'Dragomkastning',
+      definition:
+        'Att nå en känd ställning med en annan dragföljd än den vanliga. Därför känner man igen en öppning på ställningen, aldrig på dragens ordning.',
+    },
+    evaluation: {
+      name: 'Bedömning',
+      definition:
+        'Betyget som motorn ger, räknat i bönder: +1.0 betyder ”vit har motsvarande en bonde mer”. Plus är bra för vit, minus för svart. ”M3” anger matt i tre drag. Under en halv bonde betyder skillnaden ingenting.',
+    },
+    centipion: {
+      name: 'Centibonde',
+      definition:
+        'En hundradels bonde, motorernas inre enhet. En ”genomsnittlig förlust på 40 centibönder” betyder att varje drag i snitt kostade fyra tiondels bonde jämfört med det bästa.',
+    },
+    precision: {
+      name: 'Precision',
+      definition:
+        'En procentsats som sammanfattar ett parti: hur nära de spelade dragen var de bästa. Den räknas på vinstchanser, inte på den råa bedömningen: att tappa en bonde i vunnen ställning är inte samma sak som i en jämn.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Spelarnas rating. Att slå någon starkare ger mycket, att förlora mot någon svagare kostar lika mycket. En nybörjare har omkring 400 till 800, en klubbspelare omkring 1600, en stormästare över 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'En finare version av Elo som också följer **osäkerheten** kring din nivå. Efter ett långt uppehåll rör sig ratingen snabbare: systemet vet att det känner dig sämre. Det är den som används här.',
+    },
+    zugzwang: {
+      name: 'Dragtvång',
+      definition:
+        'En situation där du måste dra fast varje drag försämrar ställningen: du skulle förlora mindre på att stå över, men det förbjuder reglerna. Vanligt i slutspelet, och ofta själva mekanismen bakom vinsten.',
+    },
+    initiative: {
+      name: 'Initiativ',
+      definition:
+        'Att styra partiet: tvinga motståndaren att svara på dina hot i stället för att utveckla egna. Det räknas inte i material, men förvandlas ofta till material.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Ett drag, sett som en tidsenhet. Att ”vinna ett tempo” är att själv komma framåt medan motståndaren tvingas till ett drag som inte för dem framåt, till exempel genom att angripa en pjäs medan du utvecklar en egen.',
     },
   },
 
@@ -3666,6 +4327,211 @@ export const sv: Traduction = {
         'Fixera en första svaghet och öppna sedan en andra front i andra änden. Försvaret kan inte täcka båda.',
       aRegarder:
         'Isolerade, dubblerade och efterblivna bönder på båda sidor: det är svagheterna man fixerar.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Vit rockerar kort: kungen går från e1 till g1, och tornet på h1 hoppar över till f1. Ett drag, två pjäser.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Den svarta bonden har just gått två steg för att smita förbi den vita. Den vita slår den ändå och ställer sig på rutan som hoppades över, som om den bara gått ett.',
+    },
+    promotion: {
+      legende:
+        'Bonden når sista raden och förvandlas. Nästan alltid till dam, men valet är fritt, och ibland är det bara springaren som vinner.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Bakradsmatt: den svarta kungen är instängd av sina egna bönder, tornet når åttonde raden, och det finns ingen flykt, ingen blockering och inget slag.',
+    },
+    pat: {
+      legende:
+        'Svart är vid draget och har inget tillåtet drag alls, men kungen står inte i schack. Partiet är remi: det är den vita damen som berövat sig själv vinsten.',
+    },
+    'pion-passe': {
+      legende:
+        'Ingen svart bonde kan stoppa den längre: varken framför den eller på linjerna bredvid. Vägen till förvandling är fri, och det är det som gör den värdefull i slutspelet.',
+    },
+    'pions-doubles': {
+      legende:
+        'Två bönder på samma linje: den bakre kommer aldrig att skydda den främre, och de går fram efter varandra. Det vanliga priset för ett slag mot centrum.',
+    },
+    'pion-isole': {
+      legende:
+        'Ingen egen bonde på linjerna bredvid: ingen kan någonsin försvara den. En pjäs måste göra det, och en pjäs som är upptagen med försvar gör inget annat.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Löparen går på de ljusa rutorna, och dess egna bönder står på de ljusa rutorna framför den. Den tittar ut genom sitt eget galler: halva brädet är stängt av den egna sidan.',
+    },
+    zugzwang: {
+      legende:
+        'Svart förlorar inte på ställningen utan på skyldigheten att dra: vilket kungsdrag som helst släpper förbi den vita bonden. Att få stå över hade räddat dem.',
+    },
+    'paire-de-fous': {
+      legende:
+        'En löpare på de ljusa rutorna, en på de mörka: tillsammans undgår dem ingen ruta. Det är det som är värt mer än löpare och springare i en öppen ställning.',
+    },
+    fork: {
+      legende:
+        'En pjäs, två mål samtidigt: springaren schackar kungen och angriper tornet. Kungen måste svara, och tornet faller i nästa drag.',
+    },
+    pin: {
+      legende:
+        'Springaren kan inte röra sig längre: den skulle blotta sin egen kung. Den står kvar oförsvarad, och du kan angripa den i lugn och ro.',
+    },
+    skewer: {
+      legende:
+        'Den omvända bindningen: den värdefulla pjäsen står framför, måste gå ur schacken, och det den skyddade bakom sig blir taget.',
+    },
+    discoveredAttack: {
+      legende:
+        'Springaren kliver åt sidan och öppnar för tornet, som schackar. Samtidigt angriper den damen: schacken måste besvaras, och ingen kan rädda damen.',
+    },
+    doubleCheck: {
+      legende:
+        'Två pjäser schackar samtidigt. Inget slag och inget mellansättande svarar på båda: kungen måste flytta, kosta vad det kosta vill.',
+    },
+    smotheredMate: {
+      legende:
+        'Kungen är instängd av sina egna pjäser, och springaren, den enda som hoppar, kommer och sätter matt i hörnet. Inget kan ta springaren.',
+    },
+    backRankMate: {
+      legende:
+        'De tre bönderna har aldrig flyttat och kungen har ingen lucka: tornet når raden och partiet är slut. Det är den vanligaste matten mellan nybörjare.',
+    },
+    mateIn1: {
+      legende:
+        'Ett drag, sedan är det slut. Att leta efter matt i ett drag är övningen som snabbast lär dig se rutorna som motståndarens kung inte har.',
+    },
+    removingTheDefender: {
+      legende:
+        'Det svarta tornet höll bakraden: du byter av det, springaren slår tillbaka bort från den viktiga rutan, och det andra tornet går in. Man jagar inte målet utan det som vaktar målet.',
+    },
+    hangingPiece: {
+      legende:
+        'Springaren angrips av löparen och ingen försvarar den: den tas gratis. Det är det första mönstret att leta efter, varje drag, på båda sidor.',
+    },
+    xRayAttack: {
+      legende:
+        'De två tornen ser på varandra längs linjen: allt som kommer emellan angrips från två håll, och angreppet ”går igenom” pjäsen.',
+    },
+    underPromotion: {
+      legende:
+        'Förvandling till springare i stället för dam: här är det bara springaren som schackar. Ovanligt, men det är just för sådana fall som regeln lämnar valet fritt.',
+    },
+    opposition: {
+      legende:
+        'Kungarna står mittemot varandra med en ruta emellan, och svart är vid draget: svart måste vika undan och den vita kungen går fram. Oppositionen tillhör den som inte är vid draget.',
+    },
+    fianchetto: {
+      legende:
+        'Löparen tar plats på långa diagonalen, bakom sin bonde som gått ett steg. Där håller den brädets längsta linje och vaktar den rockerade kungen bredvid.',
+    },
+    outpost: {
+      legende:
+        'En springare i motståndarens läger, skyddad av en bonde, som ingen bonde kan jaga bort. Där är den värd mycket mer än ett illa placerat torn.',
+    },
+    openFile: {
+      legende:
+        'Ingen bonde kvar på linjen: tornet ser från ena änden till den andra. Där hör torn hemma, och det är ofta vägen in i motståndarens läger.',
+    },
+    seventhRank: {
+      legende:
+        'Tornet tar plats på motståndarböndernas rad: det angriper alla på en gång och stänger in kungen på bakraden. Ett torn på sjunde är ofta värt en bonde.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'En fribonde försvarad av en annan bonde: motståndarens kung kan varken ta den eller lämna den. Det är den mest avgörande fördelen i bondeslutspel.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Tornet skjuter på sin bonde bakifrån: det får längre räckvidd ju längre bonden går, medan motståndarens torn tappar sin. Tarraschs regel, och den gäller.',
+    },
+    backwardPawn: {
+      legende:
+        'Bonden på c3 har blivit efter sina grannar och kan inte gå fram utan att förloras: ingen egen bonde kommer någonsin att försvara den. Rutan framför den är en bortskänkt utpost.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Schackmatt',
+      texte:
+        'Kungen är angripen och inget tillåtet drag hjälper: den kan varken fly, slå angriparen eller få något emellan. Partiet slutar genast.',
+      terme: 'Schackmatt',
+    },
+    stalemate: {
+      titre: 'Patt',
+      texte:
+        'Den som är vid draget har **inget tillåtet drag alls**, men kungen står inte i schack: partiet är remi, oavsett skillnaden i material. I din statistik är det raden att hålla ögonen på: en patt är nästan alltid en vinst som gled undan på slutet, för att motståndarens kung inte fick någon ruta.',
+      terme: 'Patt',
+    },
+    resigned: {
+      titre: 'Uppgivet',
+      texte:
+        'En spelare insåg att partiet var förlorat och slutade före matten. Bland erfarna är det vanligaste avslutet: när ställningen är hopplös lär de sista tjugo dragen ingen något. **Att ge upp för tidigt är däremot en dyr vana**: många ”förlorade” ställningar räddas än mot någon på din egen nivå.',
+    },
+    timeout: {
+      titre: 'Tiden ute',
+      texte:
+        'Flaggan har fallit. Partiet är förlorat även med en hel dam mer, såvida inte motståndaren saknar material för matt; då är det remi. **Många tidsförluster i samma kolumn betyder en för kort betänketid för ditt sätt att spela**, inte brist på snabbhet: man vinner inte tid genom att spela fortare utan genom att tveka mindre.',
+      terme: 'Betänketid',
+    },
+    draw: {
+      titre: 'Remi',
+      texte:
+        'Ingen vinner: överenskommelse, samma ställning tre gånger, femtio drag utan slag och bondedrag, eller för lite material för matt. Båda får en halv poäng.',
+      terme: 'Remi genom upprepning',
+    },
+    abandoned: {
+      titre: 'Motståndaren lämnade',
+      texte:
+        'En spelare lämnade partiet utan att avsluta det och väntetiden tog slut. Resultatet följer ställningen och reglerna: **det är alltså inte alltid en vinst**, och därför räknar raden partier och vinster var för sig.',
+    },
+    aborted: {
+      titre: 'Avbrutet',
+      texte:
+        'Partiet slutade innan det börjat på riktigt, med för få drag för att räknas. Det påverkar varken rating eller resultat och finns här bara för ordningens skull.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Under 30 sekunder för hela partiet. Mer fingerfärdighet än schack: man spelar på bekanta mönster och med handen, aldrig genom att räkna.',
+      terme: 'Betänketid',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Under 3 minuter per spelare. Man räknar inte längre, man känner igen: betänketiden som belönar problemträning mest och är sämst för att lära sig en öppning.',
+      terme: 'Betänketid',
+    },
+    blitz: {
+      titre: 'Blixtschack',
+      texte:
+        'Från 3 till 10 minuter per spelare. Tillräckligt för en plan, för lite för att kontrollera den. Den mest spelade betänketiden på nätet, och den där klyftan mellan vad du kan och vad du spelar är störst.',
+      terme: 'Betänketid',
+    },
+    rapid: {
+      titre: 'Snabbschack',
+      texte:
+        'Från 10 till 60 minuter per spelare. Den första betänketiden där du hinner räkna en variant till slutet. **Det är här du blir bättre snabbast**: ett parti rymmer fler genomtänkta beslut än tio bulletpartier.',
+      terme: 'Betänketid',
+    },
+    classical: {
+      titre: 'Klassiskt',
+      texte:
+        'Mer än en timme per spelare. Betänketiden för turneringar vid brädet: få partier, men vart och ett analyseras efteråt variant för variant.',
+      terme: 'Betänketid',
+    },
+    correspondence: {
+      titre: 'Korrespondensschack',
+      texte:
+        'Från en till fjorton dagar per drag. Du spelar mellan andra saker och får flytta runt pjäserna för att titta: formatet som lär ut slutspel bäst.',
+      terme: 'Betänketid',
     },
   },
 
@@ -4131,6 +4997,9 @@ export const sv: Traduction = {
     by: 'av {nom}',
     assistant: 'Assistent',
     evaluation: 'Bedömning: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Vit',
     black: 'Svart',

@@ -1099,7 +1099,85 @@ export const vi: Traduction = {
   },
 
   ia: {
+    title: 'Trợ lý AI',
+    optional: 'Không bắt buộc. Mọi thứ khác trong ứng dụng vẫn chạy khi không có nó.',
+    blurbBefore:
+      'Lời giải thích cho từng nước do chính ứng dụng viết, ngoại tuyến và không cần khóa. Kết nối tài khoản của bạn sẽ thêm một điều nữa:',
+    blurbStrong: 'được xem lại cả ván cờ và đặt câu hỏi của riêng bạn',
+    blurbAfter: '— “nếu tôi đi nước khác thì sao?”, “vì sao ô đó yếu?”.',
+    enable: 'Bật trợ lý',
+    enableHint: 'Bằng tài khoản của bạn, hoặc một dịch vụ miễn phí không cần tài khoản.',
+    provider: 'Nhà cung cấp',
+    onYourMachine: 'trên máy của bạn',
+    keyRequired: 'cần khóa',
+    keyOptional: 'khóa tùy chọn',
+    apiKey: 'Khóa API',
+    pasteKey: 'Dán khóa vào đây',
+    keyOptionalPlaceholder: 'Để trống nếu dịch vụ không yêu cầu',
+    keyStorage:
+      'Chỉ lưu trong trình duyệt này, không lên máy chủ của chúng tôi, không gắn với tài khoản của bạn.',
+    model: 'Mô hình',
+    refreshList: 'Làm mới danh sách',
+    pickModel: '— chọn một mô hình —',
+    savedModel: '{modele} (đã lưu)',
+    noModelLocal: 'Không tìm thấy mô hình nào. Hãy khởi động dịch vụ, tải một mô hình rồi làm mới.',
+    noModelRemote: 'Nhập khóa để xem danh sách, hoặc gõ mã mô hình mà nhà cung cấp của bạn dùng.',
+    retiredModel:
+      'Mô hình này thuộc thế hệ đã ngừng. Nó sẽ lỗi ngay lần gọi đầu, hãy chọn mô hình mới hơn.',
+    seeModels: 'Xem các mô hình của {fournisseur} ↗',
+    answerLength: 'Độ dài câu trả lời',
+    lengthShort: 'rất ngắn',
+    lengthMedium: 'vừa phải',
+    lengthLong: 'chi tiết',
+    testConnection: 'Thử kết nối',
+    testOk: 'có trả lời',
+    testKo: 'thất bại',
+    answers: 'Trợ lý trả lời.',
+    noAnswer: 'Trợ lý không trả lời.',
+    remoteKeyBefore: 'Khóa của bạn được lưu trong trình duyệt này và chỉ gửi đến',
+    remoteKeyMiddle: '. Vì trình duyệt cấm gọi thẳng các dịch vụ này, yêu cầu',
+    remoteKeyStrong: 'đi qua máy chủ này',
+    remoteKeyAfter:
+      ', máy chủ chuyển tiếp mà không giữ lại gì. Trên một máy chủ không do bạn vận hành, điều đó nghĩa là tin tưởng người vận hành; dịch vụ chạy tại chỗ không có nhược điểm này.',
+    localKeyBefore: 'Dịch vụ này chạy trên máy của bạn: trình duyệt nói chuyện thẳng với nó, và',
+    localKeyStrong: 'không có gì đi qua máy chủ của chúng tôi',
+    localKeyAfter: '. Nếu lỗi, thường là do cần cho phép nó trả lời các trang web (biến',
+    localKeyEnd: 'đối với Ollama).',
+    keysCleared: 'Đã xóa khóa khỏi trình duyệt này.',
+    clearKeys: 'Xóa mọi khóa của tôi khỏi trình duyệt này',
+    otherService: 'Dịch vụ khác',
+    removeProvider: 'Gỡ {nom}',
+    customName: 'Tên',
+    customUrl: 'Địa chỉ API',
+    customUrlHint: 'Địa chỉ gốc tương thích OpenAI, không có “/chat/completions”.',
     customAdd: 'Thêm',
+    addOpenAiService: 'Thêm dịch vụ tương thích OpenAI',
+    badAddress: 'Địa chỉ không hợp lệ.',
+    badAddressHint: 'Ví dụ: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Dịch vụ tương thích OpenAI',
+    groupFree: 'Miễn phí',
+    groupAccount: 'Bằng tài khoản của bạn',
+    noKeyNeeded: 'không cần khóa',
+    freeKey: 'khóa miễn phí',
+    someModelsFree: 'miễn phí một phần',
+    getKey: 'Tạo khóa tại {fournisseur} ↗',
+    mayLog: 'Nhà cung cấp này có thể giữ lại các yêu cầu miễn phí.',
+    nonCommercial: 'Chỉ miễn phí cho mục đích phi thương mại.',
+    keyIsBilled: 'Miễn phí khi không có khóa. Nếu nhập khóa, bạn sẽ bị tính phí.',
+    emptyAnswer:
+      'Mô hình không trả lời gì. Hãy thử lại, hoặc chọn mô hình khác trong cài đặt trợ lý.',
+    freeLimit:
+      'Đã hết hạn mức miễn phí của dịch vụ này. Hãy chọn nhà cung cấp miễn phí khác, hoặc thử lại sau.',
+    cutShort: 'Câu trả lời dừng trước khi kết thúc.',
+    gameTitle: 'AI xem lại ván cờ',
+    gameInvite:
+      'AI đọc lại ván cờ của bạn dựa trên phân tích của máy: điều gì đã quyết định, và cần luyện gì.',
+    gameConnect: 'Kết nối AI',
+    gameStart: 'Xem lại ván cờ',
+    gameWarning: 'Do AI viết nên có thể sai. Số liệu của máy phân tích là chuẩn.',
+    gameSettings: 'Cài đặt trợ lý AI',
+    askHabit: 'Sai lầm nào cứ lặp lại?',
+    askTraining: 'Tuần này tôi nên luyện gì?',
   },
 
   commentary: {
@@ -1396,6 +1474,8 @@ export const vi: Traduction = {
     phase: 'Giai đoạn ván cờ',
     allPhases: 'Tất cả',
     middlegameShort: 'Trung cuộc',
+    spokenPrinciple: '{regle} {pourquoi} Trừ khi: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Áp dụng vào thực tế',
     practiseHint:
       'Một nguyên tắc chỉ đọc thì không thay đổi gì; một nguyên tắc áp dụng hai mươi lần liên tiếp thay đổi tất cả. Chính vì thế các ván hướng dẫn báo trước một chủ đề.',
@@ -1774,6 +1854,48 @@ export const vi: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Các thế chiếu hết cơ bản',
+        texte:
+          'Chiếu hết một vua đơn độc: bằng hậu, bằng xe, hai xe, hai tượng, và cuối cùng là tượng với mã, thế duy nhất cần một phương pháp thực sự. Thiếu những kỹ thuật này, hơn quân cũng vô ích.',
+      },
+      pawn: {
+        nom: 'Tàn cuộc tốt',
+        texte:
+          'Chỉ có vua và tốt. Trông đơn giản nhất mà cũng khắc nghiệt nhất: một nước lỏng tay biến thắng thành hòa. Đây là nơi học thế đối vua và quy tắc hình vuông.',
+      },
+      bishop: {
+        nom: 'Tàn cuộc tượng',
+        texte:
+          'Tượng mạnh ở thế cờ mở nhưng chỉ kiểm soát một nửa số ô. Từ đó có cái bẫy tượng sai màu, khiến những tàn cuộc hơn một tốt thành hòa.',
+      },
+      knight: {
+        nom: 'Tàn cuộc mã',
+        texte:
+          'Mã chậm: cần nhiều nước để băng qua bàn cờ. Ở những tàn cuộc này, vị trí của vua quan trọng hơn vị trí của mã rất nhiều.',
+      },
+      'knight-bishop': {
+        nom: 'Tượng đấu mã',
+        texte:
+          'Cặp đấu kinh điển. Thế mở, tốt ở cả hai cánh: tượng làm chủ. Thế đóng, tốt bị chặn: mã chiếm ưu thế.',
+      },
+      'rook-pawn': {
+        nom: 'Tàn cuộc xe và tốt',
+        texte:
+          'Phổ biến nhất trong thực chiến, vượt xa phần còn lại. Lucena, Philidor, xe đứng sau tốt thông: vài thế then chốt đủ để cứu hoặc thắng hàng trăm ván.',
+      },
+      'rook-pieces': {
+        nom: 'Xe đấu các quân',
+        texte:
+          'Xe đấu tượng, đấu mã, đấu hai quân nhẹ. Lực lượng không cân xứng, đếm điểm gần như không nói lên điều gì.',
+      },
+      queen: {
+        nom: 'Tàn cuộc hậu',
+        texte:
+          'Hậu chiếu liên tục: những tàn cuộc này diễn ra trên lưỡi dao, giữa thắng cưỡng bức và chiếu vĩnh viễn.',
+      },
+    },
     configurations: '{n} cấu hình',
     solvedOf: '{n} / {total} đã giải',
     drawHeld: 'Đã giữ được hòa!',
@@ -1873,6 +1995,8 @@ export const vi: Traduction = {
 
   stakes: {
     listenStakes: 'Nghe điều cốt yếu: {nom}',
+    spoken:
+      '{nom}. {idee} Cấu trúc: {structure} Kế hoạch của Trắng: {planBlancs} Kế hoạch của Đen: {planNoirs} Cái bẫy: {piege}',
     forWhite: 'cho trắng',
     forBlack: 'cho đen',
     whitePlan: 'Kế hoạch của trắng',
@@ -1917,6 +2041,28 @@ export const vi: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Khai cuộc cánh',
+        texte: 'Mọi thứ không phải 1.e4 cũng không phải 1.d4 d5: Anh, Réti, Hà Lan, Benoni.',
+      },
+      B: {
+        nom: 'Khai cuộc nửa mở',
+        texte: '1.e4 rồi đáp lại khác 1…e5: Sicilia, Caro-Kann, Pirc, Scandinavia.',
+      },
+      C: {
+        nom: 'Khai cuộc mở và phòng thủ Pháp',
+        texte: '1.e4 e5: Tây Ban Nha, Ý, Gambit Vua, cùng với phòng thủ Pháp.',
+      },
+      D: {
+        nom: 'Khai cuộc đóng và Grünfeld',
+        texte: '1.d4 d5: Gambit Hậu với vô số nhánh, cùng với Grünfeld.',
+      },
+      E: {
+        nom: 'Các phòng thủ Ấn Độ',
+        texte: '1.d4 Nf6 không có 2…d5: Nimzo-Ấn, Ấn Độ cánh hậu, Ấn Độ cánh vua, Catalan.',
+      },
+    },
     englishName: 'Tên tiếng Anh: {nom}',
     movesCount: '{n} nước',
     movesCountOne: '{n} nước',
@@ -1952,6 +2098,104 @@ export const vi: Traduction = {
       'Chưa đến bốn mươi ván ở trình độ này từ thế cờ này: quá ít để nói điều gì trung thực. Bạn đã ra ngoài lối mòn.',
     footer:
       '{parties} ván · nước {coup} trong {total} nước có số liệu · tỷ lệ thứ hai là kết quả của bên đến lượt, hòa tính nửa điểm.',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Các quân và đường đi',
+      objectif: 'Biết đi từng quân và nhận ra chiếu hết.',
+    },
+    c2: {
+      titre: 'Không để quân nào bị treo',
+      objectif: 'Trước mỗi nước, xem đối thủ có thể bắt gì.',
+    },
+    c3: {
+      titre: 'Đưa quân ra',
+      objectif: 'Phát triển, nhập thành, chiếm trung tâm, theo thứ tự đó.',
+    },
+    c4: {
+      titre: 'Đòn đôi và ghim',
+      objectif: 'Nhận ra hai đòn thắng nhiều ván nhất.',
+    },
+    c5: {
+      titre: 'Kết thúc một ván đang thắng',
+      objectif: 'Chiếu hết bằng hậu, rồi bằng xe. Không do dự.',
+    },
+    c6: {
+      titre: 'Trụ vững trước tấn công',
+      objectif: 'Đừng hoảng: phòng thủ, rồi đánh vào trung tâm.',
+    },
+    c7: {
+      titre: 'Tính lực lượng',
+      objectif: 'Biết một cuộc đổi quân có lợi hay không trước khi đổi.',
+    },
+    c8: {
+      titre: 'Khai cuộc của riêng bạn',
+      objectif: 'Đi tám nước đầu không cần nghĩ, dù cầm màu nào.',
+    },
+    c9: {
+      titre: 'Nhận hay từ chối gambit',
+      objectif: 'Cân nhắc giữa con tốt được mời và thời gian nó tốn.',
+    },
+    c10: {
+      titre: 'Tàn cuộc tốt',
+      objectif: 'Thắng thế tàn cuộc ai cũng thua: vua và tốt.',
+    },
+    c11: {
+      titre: 'Kế hoạch, không phải nước đi',
+      objectif: 'Chọn một điểm yếu của đối thủ và đi ba nước hướng về đó.',
+    },
+    c12: {
+      titre: 'Không lưới an toàn',
+      objectif: 'Trọn một ván, không gợi ý, không bình luận. Chỉ có bạn.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Bước đầu tiên',
+      condition: 'Hoàn thành chương 1',
+    },
+    'sans-faute': {
+      nom: 'Không tì vết',
+      condition: 'Đạt ba sao ở một chương',
+    },
+    triplette: {
+      nom: 'Cú ăn ba',
+      condition: 'Ba sao ở ba chương',
+    },
+    tacticien: {
+      nom: 'Nhà chiến thuật',
+      condition: 'Giải 25 câu đố của sự nghiệp',
+    },
+    erudit: {
+      nom: 'Uyên bác',
+      condition: 'Xem đủ mười hai bài học của sự nghiệp',
+    },
+    revanche: {
+      nom: 'Phục thù',
+      condition: 'Thắng sau ba ván thua liên tiếp',
+    },
+    expeditif: {
+      nom: 'Thần tốc',
+      condition: 'Thắng một ván trong chưa đến 25 nước',
+    },
+    chirurgien: {
+      nom: 'Bàn tay vững',
+      condition: 'Thắng một trận đấu mà không xin trợ giúp',
+    },
+    'mi-chemin': {
+      nom: 'Nửa chặng đường',
+      condition: 'Đến chương 7',
+    },
+    'sans-filet': {
+      nom: 'Không lưới an toàn',
+      condition: 'Hoàn thành chương 12',
+    },
+    couronne: {
+      nom: 'Vương miện',
+      condition: 'Hoàn thành toàn bộ sự nghiệp',
+    },
   },
 
   career: {
@@ -3107,27 +3351,203 @@ export const vi: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Quân treo',
+      definition: 'Quân bị tấn công mà không được bảo vệ đủ: đối thủ có thể bắt và hơn quân.',
     },
     fork: {
       name: 'Đòn đôi',
+      definition:
+        'Một quân tấn công hai mục tiêu trở lên cùng lúc. Mỗi lần chỉ cứu được một, nên mục tiêu kia bị bắt.',
     },
     pin: {
       name: 'Ghim',
+      definition:
+        'Một quân không thể đi mà không làm lộ quân giá trị hơn ở phía sau. Nếu phía sau là vua, luật không cho nó đi chút nào.',
     },
     skewer: {
       name: 'Xiên',
+      definition:
+        'Ngược với ghim: quân giá trị đứng trước. Nó phải chạy, và khi chạy nó bỏ lại quân phía sau.',
+    },
+    discoveredAttack: {
+      name: 'Tấn công mở',
+      definition:
+        'Một quân đi mở đường cho quân khác, bất ngờ đánh vào mục tiêu. Hai đe dọa sinh ra từ một nước.',
+    },
+    doubleCheck: {
+      name: 'Chiếu đôi',
+      definition: 'Hai quân chiếu cùng lúc. Không cách chắn nào có tác dụng: vua buộc phải đi.',
+    },
+    removingTheDefender: {
+      name: 'Loại bỏ quân phòng thủ',
+      definition: 'Bắt hoặc đuổi quân đang bảo vệ mục tiêu, và mục tiêu rơi ở nước sau.',
+    },
+    overloadedPiece: {
+      name: 'Quân quá tải',
+      definition:
+        'Một quân gánh một mình hai nhiệm vụ phòng thủ. Kéo nó khỏi bên này thì bên kia sụp.',
+    },
+    trappedPiece: {
+      name: 'Quân bị bắt nhốt',
+      definition: 'Quân bị tấn công và không còn ô an toàn: đã mất, dù chưa ai bắt.',
     },
     backRankMate: {
       name: 'Chiếu hết hàng cuối',
+      definition:
+        'Vua đã nhập thành bị chính tốt của mình nhốt ở hàng cuối. Xe hay hậu đến hàng đó là chiếu hết.',
+    },
+    smotheredMate: {
+      name: 'Chiếu hết ngạt',
+      definition:
+        'Vua bị quân mình vây kín; khi đó chỉ mã chiếu hết được, vì chỉ mã nhảy qua chúng.',
+    },
+    mateIn1: {
+      name: 'Chiếu hết trong một nước',
+      definition: 'Chỉ một nước là xong ván.',
+    },
+    mateIn2: {
+      name: 'Chiếu hết trong hai nước',
+      definition: 'Chiếu hết cưỡng bức trong hai nước, dù đối thủ đáp thế nào.',
+    },
+    mateIn3: {
+      name: 'Chiếu hết trong ba nước',
+      definition: 'Chiếu hết cưỡng bức trong ba nước: không cách thủ nào ngăn được.',
+    },
+    mateThreat: {
+      name: 'Đe dọa chiếu hết',
+      definition: 'Nếu không làm gì, nước sau sẽ là chiếu hết.',
     },
     sacrifice: {
       name: 'Thí quân',
+      definition:
+        'Cố ý bỏ quân để đổi lấy thứ khác: một đợt tấn công, một đường mở, một vua bị lộ.',
     },
     promotion: {
       name: 'Phong cấp',
+      definition: 'Tốt đến hàng cuối biến thành quân khác, hầu như luôn là hậu.',
+    },
+    underPromotion: {
+      name: 'Phong cấp thấp',
+      definition:
+        'Phong thành quân khác hậu: thường là mã để chiếu quyết định, hoặc xe để tránh hết nước đi.',
+    },
+    enPassant: {
+      name: 'Bắt tốt qua đường',
+      definition:
+        'Tốt tiến hai ô có thể bị tốt đối phương bắt như thể chỉ tiến một ô, và chỉ ngay nước kế tiếp.',
+    },
+    passedPawn: {
+      name: 'Tốt thông',
+      definition:
+        'Tốt mà không tốt đối phương nào chặn được, cả trên cột của nó lẫn hai cột bên. Ở tàn cuộc nó quý như vàng.',
+    },
+    protectedPassedPawn: {
+      name: 'Tốt thông được bảo vệ',
+      definition: 'Tốt thông có tốt khác đỡ: đối thủ dùng vua chặn cũng vẫn thua.',
+    },
+    isolatedPawn: {
+      name: 'Tốt cô lập',
+      definition: 'Tốt không có bạn ở cột kề: không tốt nào bảo vệ được, nên phải nhờ quân khác.',
+    },
+    doubledPawns: {
+      name: 'Tốt chồng',
+      definition: 'Hai tốt trên cùng một cột: vướng nhau, tiến kém và thủ yếu hơn.',
+    },
+    backwardPawn: {
+      name: 'Tốt lạc hậu',
+      definition:
+        'Tốt bị bỏ lại, tốt bên cạnh không đỡ được nữa, còn ô trước mặt thì đối thủ kiểm soát.',
+    },
+    outpost: {
+      name: 'Tiền đồn',
+      definition:
+        'Ô phía trước được tốt bảo vệ, không tốt đối phương nào tấn công được. Mã đứng đó gần như bất khả xâm phạm.',
+    },
+    bishopPair: {
+      name: 'Cặp tượng',
+      definition:
+        'Có đủ hai tượng khi đối thủ chỉ có một: chúng phủ mọi ô và rất đáng sợ ở thế mở.',
+    },
+    badBishop: {
+      name: 'Tượng xấu',
+      definition: 'Tượng bị chính tốt của mình nhốt, vì chúng đều đứng trên ô cùng màu.',
+    },
+    openFile: {
+      name: 'Cột mở',
+      definition: 'Cột không có tốt nào: xa lộ của xe, từ đó chúng vào trại đối phương.',
+    },
+    semiOpenFile: {
+      name: 'Cột nửa mở',
+      definition: 'Cột không có tốt của bạn nhưng có tốt đối phương: một mục tiêu để tấn công.',
+    },
+    seventhRank: {
+      name: 'Xe ở hàng bảy',
+      definition: 'Xe ở hàng 7 (hàng 2 với Đen) ăn tốt và nhốt vua. Hai xe ở đó thường tự thắng.',
+    },
+    exposedKing: {
+      name: 'Vua bị lộ',
+      definition:
+        'Vua không có lá chắn tốt, quanh nó là các ô đối thủ kiểm soát: đợt tấn công đang đến.',
+    },
+    kingSafety: {
+      name: 'An toàn của vua',
+      definition: 'Vua đã nhập thành, có tốt che, xa mọi đường mở.',
+    },
+    development: {
+      name: 'Phát triển chậm',
+      definition: 'Các quân vẫn ở ô ban đầu. Mỗi nước khai cuộc nên đưa ra một quân mới.',
+    },
+    centreControl: {
+      name: 'Kiểm soát trung tâm',
+      definition: 'Bốn ô giữa: ai giữ chúng thì điều khiển ván cờ, vì từ đó quân tỏa ra mọi hướng.',
+    },
+    oppositeCastling: {
+      name: 'Nhập thành ngược cánh',
+      definition:
+        'Hai vua nhập thành ở hai phía khác nhau: mỗi bên có thể ném tốt vào vua kia mà không làm lộ vua mình. Ván cờ trở nên rất gay gắt.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Tượng phát triển ở b2/g2 (hoặc b7/g7), sau một tốt đã tiến, quét đường chéo dài.',
+    },
+    opposition: {
+      name: 'Đối vua',
+      definition:
+        'Trong tàn cuộc vua và tốt, hai vua đứng đối nhau cách một ô. Bên không phải đi được lợi đất, và điều đó thường quyết định cả ván.',
+    },
+    rookBehindPasser: {
+      name: 'Xe sau tốt thông',
+      definition:
+        'Quy tắc Tarrasch: xe đứng sau tốt thông, của mình để đẩy, của đối thủ để giữ lại.',
+    },
+    wrongBishop: {
+      name: 'Tượng sai màu',
+      definition:
+        'Với tốt cột a hoặc h và tượng không kiểm soát ô phong cấp, tàn cuộc hòa dù hơn một tốt.',
+    },
+    kingActivity: {
+      name: 'Vua tích cực',
+      definition:
+        'Ở tàn cuộc, vua trở thành quân tấn công. Đưa vua vào trung tâm thường đáng giá hơn một tốt.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Buộc phải đi khi nước nào cũng làm thế cờ xấu đi. Bỏ lượt sẽ cứu được bạn, nhưng luật không cho.',
+    },
+    blockade: {
+      name: 'Phong tỏa',
+      definition:
+        'Đặt một quân ngay trước tốt thông của đối phương để chặn nó. Mã là quân chặn tốt nhất.',
+    },
+    spaceAdvantage: {
+      name: 'Lợi thế không gian',
+      definition: 'Kiểm soát nhiều ô hơn đối thủ: quân họ vướng nhau, quân bạn xoay trở tự do.',
+    },
+    xRayAttack: {
+      name: 'Tấn công tia X',
+      definition:
+        'Quân tầm xa tác động xuyên qua quân khác: đe dọa đã có sẵn, trước cả khi đường mở ra.',
     },
   },
 
@@ -3175,6 +3595,86 @@ export const vi: Traduction = {
     miss: {
       label: 'Bỏ lỡ chiến thắng',
       description: 'Cơ hội bị bỏ lỡ: chiến thắng hoặc chiếu hết đã trong tầm tay.',
+    },
+  },
+
+  bots: {
+    novice: {
+      devise: 'Cái này bắt được không?',
+      contre:
+        'Để lại quân mà bạn bắt lại được ở nước sau: gần như lần nào cậu ta cũng cắn câu. Và hãy phát triển quân trong lúc cậu ta gom, đó chính là điều cậu ta quên.',
+      lore1:
+        'Tác phẩm đầu tiên của loạt tượng, và là tác phẩm duy nhất chưa từng sửa lại. Gỗ đoạn còn vết đục, tai quá to so với cổ, cả khối chúi về trước. Người tạc không sửa gì: chính sự mất cân đối đó tạo ra vẻ háo hức muốn tiến lên.',
+      lore2:
+        'Trên bàn cờ, đó là người thấy quân bắt được là bắt. Không phải tham, mà là tin. Cậu ta chưa học được rằng một quân có thể được đặt ở đó có chủ ý. Đây là đối thủ của những ván đầu tiên, và sẽ học cùng lúc với bạn.',
+      name: 'Pip',
+      blurb: 'Học cùng bạn. Thích bắt quân, kể cả khi không nên.',
+    },
+    prudent: {
+      devise: 'Mời bạn trước.',
+      contre:
+        'Đừng cho anh ta những cuộc đổi quân anh ta chờ: giữ quân, chiếm không gian, mở mặt trận thứ hai. Sự vững chắc chỉ còn khi chỉ có một chỗ phải thủ.',
+      lore1:
+        'Tạc từ khối đá hoa cương xám xanh đã qua mùa đông ngoài trời; rêu trong các hốc không bị gỡ đi. Những tấm sắt tán vào cổ chưa bao giờ cần đến, vì chưa gì tới được đó.',
+      lore2:
+        'Anh ta nhập thành sớm, đổi quân mỗi khi được mời, và từ chối mọi thứ trông có vẻ liều. Bạn không thua Thành Lũy vì một đòn phối hợp, mà vì kiệt sức, sau bốn mươi nước tìm một khe hở không hề có.',
+      name: 'Thành Lũy',
+      blurb: 'Vững và kiên nhẫn. Nhập thành sớm, sẵn lòng đổi quân, không mạo hiểm.',
+    },
+    fonceur: {
+      devise: 'Rồi tính sau.',
+      contre:
+        'Đừng lùi trước hàng tốt đang tiến: tốt đã đẩy sẽ không quay về thủ. Đổi bớt quân tấn công, giữ trung tâm, và đợt xung phong thành một hàng điểm yếu.',
+      lore1:
+        'Đúc quá nóng, làm nguội quá nhanh. Đồng nứt khi đông lại và ánh sáng vẫn lọt qua các khe. Người đúc giữ lại bản hỏng: không bản nào sau đó có được chuyển động ấy, tai cụp về sau, mũi phồng lên, đã lao đi rồi.',
+      lore2:
+        'Anh ta đẩy tốt về phía vua bạn mà không hỏi mình để lại gì phía sau. Thường là được, vì đợt tấn công nhanh hiếm khi gặp hàng thủ sẵn sàng. Khi không được, anh ta chẳng còn thế cờ nào.',
+      name: 'Lửa',
+      blurb: 'Tấn công trước, nghĩ sau. Đẩy tốt về phía vua bạn mà không ngoái lại.',
+    },
+    tacticien: {
+      devise: 'Bạn thấy mình vừa bỏ lại gì chưa?',
+      contre:
+        'Chỉ cần một kỷ luật: sau mỗi nước của anh ta, xem quân nào đang treo và quân nào nhắm vào đâu. Anh ta không tạo ra vết nứt, anh ta nhặt chúng.',
+      lore1:
+        'Pha lê mờ cắt thành các mặt sắc nét. Một vết nứt duy nhất chạy suốt cổ: nó sinh ra trong khuôn, không hề dự tính, và là thứ đầu tiên người ta nhìn vào.',
+      lore2:
+        'Anh ta không tìm cách đặt quân tốt hơn, anh ta chờ. Một quân không được bảo vệ, hai quân trên cùng đường chéo, một vua đi thừa một lần: anh ta tìm ra, và tìm ra trước bạn. Trước một thế cờ lành mạnh anh ta chẳng có gì để nói; anh ta sống nhờ sự lộn xộn.',
+      name: 'Tia Chớp',
+      blurb: 'Thấy đòn phối hợp ở khắp nơi. Để quân treo là bạn sẽ hối tiếc.',
+    },
+    positionnel: {
+      devise: 'Không vội.',
+      contre:
+        'Đừng để anh ta yên ổn sắp xếp. Chiếm không gian sớm, tạo mất cân bằng khi anh ta chưa phát triển xong: anh ta chơi kém ở những thế không thể sắp cho gọn.',
+      lore1:
+        'Đồng thau lên nước và gỗ hồng sẫm, dựng thẳng theo dây dọi. Một hoa gió khắc bên cổ; nó chỉ về hướng mà không gì trong bức tượng đi theo. Đó là dụng cụ, không phải lữ khách.',
+      lore2:
+        'Anh ta sẽ không tấn công bạn. Anh ta cải thiện một quân, rồi quân nữa, rồi chiếm một ô mà bạn không hiểu để làm gì. Ba mươi nước sau, bạn tìm một nước để đi và không còn nước nào.',
+      name: 'La Bàn',
+      blurb: 'Chơi chậm, cải thiện từng quân một, và bóp nghẹt bạn lúc nào không hay.',
+    },
+    gambiteur: {
+      devise: 'Cứ lấy đi.',
+      contre:
+        'Bạn có thể nhận, với một điều kiện: trả lại quân ngay khi nó bắt đầu làm bạn mất nhịp. Một tốt hơn chẳng là gì trước ba quân đã phát triển và một cột mở vào vua bạn.',
+      lore1:
+        'Nhựa hun khói đổ hai lần: đường viền thành đôi, màu lệch đi một chút, gáy tan vào không khí. Chưa ai nói được chính xác vật thể dừng ở đâu, kể cả công cụ tách nền tự động.',
+      lore2:
+        'Anh ta mời một tốt ở khai cuộc, đôi khi cả một quân. Không phải hào phóng: thứ anh ta mua là đường mở và hai nhịp, và anh ta biết dùng chúng. Từ chối thường là lựa chọn đúng. Hiếm ai chọn thế.',
+      name: 'Ảo Ảnh',
+      blurb: 'Mời quân ở khai cuộc để mở đường. Nhận thì tự chịu rủi ro.',
+    },
+    machine: {
+      devise: 'Không có gì để thêm.',
+      contre:
+        'Không có thói quen nào để khai thác, và đó chính là chủ ý: hạ cấp độ nếu muốn thắng, giữ mức cao nhất nếu muốn biết mình ở đâu. Thua Nhà Tiên Tri không nói gì về bạn.',
+      lore1:
+        'Đá vỏ chai đánh bóng, không vân, không vết dụng cụ. Bức duy nhất trong loạt nhìn thẳng về trước, và duy nhất đối xứng tuyệt đối: không góc nào đẹp hơn góc nào.',
+      lore2:
+        'Không thiên lệch, không sở thích, không ngày tồi. Nó đi nước hay nhất mà máy tìm được, không hơn không kém, với bạn cũng như với bất cứ ai. Sáu đối thủ kia được kìm lại để giống bạn một chút. Đối thủ này thì không.',
+      name: 'Nhà Tiên Tri',
+      blurb: 'Không phong cách, không khoan nhượng. Luôn là nước hay nhất. Chúc may mắn.',
     },
   },
 
@@ -3296,6 +3796,154 @@ export const vi: Traduction = {
       p2: 'Chiếu hết kết thúc ván cờ ngay lúc đi, nếu nước đi hợp lệ: hết giờ sau đó không thay đổi gì.',
       p3: 'Đầu hàng bằng lời nói. Đặt vua nằm xuống hay chìa tay ra không phải là kết quả: nói ra rồi ghi lại.',
       p4: 'Các mức phạt của trọng tài, từ nhẹ đến nặng: nhắc nhở, cộng giờ cho đối thủ, trừ giờ, xử thua, loại khỏi giải.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Thời gian thi đấu',
+      definition:
+        'Thời gian mỗi người chơi có. Nó được viết bằng hai số: **“3 | 2” nghĩa là 3 phút ban đầu, cộng thêm 2 giây vào đồng hồ cho mỗi nước đã đi**. Một số duy nhất, “5 phút”, nghĩa là không được cộng gì: hết giờ là thua, dù đang hơn cả một hậu. Thời gian cũng quyết định thể loại ván cờ, và mỗi thể loại có hệ số riêng: bullet dưới 3 phút, blitz đến 10, rapid đến 60, trên nữa là cổ điển. Chơi chậm giúp bạn tiến bộ nhanh hơn nhiều.',
+    },
+    increment: {
+      name: 'Giây cộng thêm',
+      definition:
+        'Số giây được trả lại sau mỗi nước, con số thứ hai của thời gian thi đấu. Mục đích rất rõ: không thua giờ ở thế đang thắng chỉ vì thiếu vài giây để đi những nước hiển nhiên cuối cùng. Với 2 giây cộng thêm, một ván ba mươi nước trả lại cho bạn một phút.',
+    },
+    roque: {
+      name: 'Nhập thành',
+      definition:
+        'Nước duy nhất di chuyển hai quân cùng lúc: vua đi hai ô về phía xe, và xe nhảy qua vua. Cả hai chưa từng di chuyển, các ô ở giữa phải trống, vua không đang bị chiếu và không đi qua ô bị tấn công. Nhập thành ngắn ở cánh vua, nhập thành dài ở cánh hậu.',
+    },
+    'prise-en-passant': {
+      name: 'Bắt tốt qua đường',
+      definition:
+        'Khi một tốt tiến hai ô và đứng cạnh tốt đối phương, tốt đó có thể bắt nó như thể nó chỉ tiến một ô. Phải bắt **ngay lập tức**, ở nước kế tiếp, nếu không quyền này mất. Đây là luật người mới hay quên nhất.',
+    },
+    promotion: {
+      name: 'Phong cấp',
+      definition:
+        'Tốt đến hàng cuối bắt buộc biến thành hậu, xe, tượng hoặc mã, tùy bạn chọn, không phụ thuộc vào các quân đã bị bắt. Hầu như ai cũng chọn hậu; mã là lựa chọn khác duy nhất đôi khi có ích, vì chỉ nó đi được những nước hậu không đi được.',
+    },
+    'echec-et-mat': {
+      name: 'Chiếu hết',
+      definition:
+        'Vua bị tấn công và không nước hợp lệ nào cứu được: không chạy, không bắt quân tấn công, không chắn được. Ván cờ dừng ngay. Đó là mục đích duy nhất của trò chơi, mọi thứ khác chỉ là phương tiện.',
+    },
+    pat: {
+      name: 'Hết nước đi',
+      definition:
+        'Bên đến lượt **không còn nước hợp lệ nào**, nhưng vua không bị chiếu. Ván cờ hòa, dù chênh lệch quân thế nào. Đây là nỗi thất vọng quen thuộc của người mới đang hơn một hậu: hết nước đi là phao cứu sinh của bên đang thua.',
+    },
+    'nulle-par-repetition': {
+      name: 'Hòa do lặp lại',
+      definition:
+        'Cùng một thế cờ, cùng bên đến lượt và cùng quyền nhập thành, xuất hiện ba lần: ván cờ hòa. Thường xảy ra do chiếu vĩnh viễn, khi một bên chiếu mãi vì nếu không sẽ thua.',
+    },
+    'regle-des-cinquante': {
+      name: 'Luật năm mươi nước',
+      definition:
+        'Mỗi bên đi năm mươi nước mà không bắt quân, không đi tốt: ván cờ hòa. Luật này ngăn một tàn cuộc không ai biết cách thắng kéo dài mãi.',
+    },
+    'valeur-des-pieces': {
+      name: 'Giá trị các quân',
+      definition:
+        'Thước đo chung: tốt 1, mã và tượng 3, xe 5, hậu 9. Vua không có giá trị vì không thể đổi. Những con số này là ước lượng hữu ích, không phải chân lý: một mã đứng tốt thường đáng giá hơn một xe bị nhốt.',
+    },
+    'paire-de-fous': {
+      name: 'Cặp tượng',
+      definition:
+        'Có đủ hai tượng khi đối thủ chỉ có một. Mỗi tượng chỉ thấy ô một màu; cả hai cùng nhau phủ khắp bàn cờ. Lợi thế được tính khoảng nửa tốt, nhiều hơn ở thế mở.',
+    },
+    'mauvais-fou': {
+      name: 'Tượng xấu',
+      definition:
+        'Tượng mà tốt của mình đứng trên các ô cùng màu với nó. Nó không bảo vệ được chúng cũng không vượt qua được: một quân mua giá ba điểm nay chỉ đáng một. Ở tàn cuộc, tượng sai màu khiến những thế hơn một tốt thành hòa.',
+    },
+    qualite: {
+      name: 'Chênh lệch xe',
+      definition:
+        'Khoảng cách giữa xe và một quân nhẹ, chừng hai tốt. “Hơn chất” là được một xe đổi lấy tượng hoặc mã. “Thí chất” là làm điều đó có chủ ý, để đổi lấy thế cờ tốt hơn.',
+    },
+    'pion-passe': {
+      name: 'Tốt thông',
+      definition:
+        'Tốt mà không tốt đối phương nào còn chặn được: không ở cột của nó, cũng không ở hai cột bên. Nó dọa phong hậu, buộc đối thủ phải canh chừng. Ở tàn cuộc, thường chỉ mình nó quyết định.',
+    },
+    'pions-doubles': {
+      name: 'Tốt chồng',
+      definition:
+        'Hai tốt cùng bên trên cùng một cột, hậu quả của một lần bắt quân. Chúng không bảo vệ được nhau và tiến kém. Khuyết điểm có thật nhưng hiếm khi quyết định: cột mở đi kèm thường bù lại.',
+    },
+    'pion-isole': {
+      name: 'Tốt cô lập',
+      definition:
+        'Tốt không có bạn ở cột kề: không tốt nào còn bảo vệ được nó. Ở tàn cuộc là điểm yếu, nhưng không gian và các ô nó mang lại ở trung cuộc biến nó thành vũ khí cho người biết tấn công.',
+    },
+    ouverture: {
+      name: 'Khai cuộc',
+      definition:
+        'Mười đến mười lăm nước đầu, khi bạn áp dụng ba nguyên tắc hơn là tính toán: chiếm trung tâm, đưa quân ra, đặt vua vào chỗ an toàn. Khai cuộc có tên vì đã được nghiên cứu hàng thế kỷ.',
+    },
+    developpement: {
+      name: 'Phát triển quân',
+      definition:
+        'Đưa quân từ ô ban đầu đến ô mà chúng làm được việc. Quân ở lại phía sau không được tính, dù vẫn trên bàn cờ. Mất thời gian ở khai cuộc là chơi ba quân chống năm quân.',
+    },
+    'milieu-de-partie': {
+      name: 'Trung cuộc',
+      definition:
+        'Giai đoạn lý thuyết dừng lại và bạn phải tự tìm kế hoạch. Hầu hết đòn chiến thuật diễn ra ở đây, và đây là nơi người mới được lợi nhất từ việc luyện câu đố.',
+    },
+    finale: {
+      name: 'Tàn cuộc',
+      definition:
+        'Còn ít quân, vua thôi là mục tiêu và trở thành quân mạnh đi về trung tâm. Các quy tắc của trung cuộc đảo ngược: độ chính xác thay cho thế chủ động.',
+    },
+    transposition: {
+      name: 'Chuyển vị',
+      definition:
+        'Đến một thế cờ quen thuộc bằng thứ tự nước đi khác thường lệ. Vì vậy khai cuộc được nhận ra qua thế cờ đạt được, không bao giờ qua trình tự nước đi.',
+    },
+    evaluation: {
+      name: 'Đánh giá',
+      definition:
+        'Điểm máy cho, tính bằng tốt: +1.0 nghĩa là “Trắng hơn tương đương một tốt”. Dương là lợi cho Trắng, âm là lợi cho Đen. “M3” báo chiếu hết trong ba nước. Dưới nửa tốt, chênh lệch chẳng có ý nghĩa gì.',
+    },
+    centipion: {
+      name: 'Centipawn',
+      definition:
+        'Một phần trăm của tốt, đơn vị bên trong của máy. “Mất trung bình 40 centipawn” nghĩa là mỗi nước trung bình tốn bốn phần mười tốt so với nước hay nhất.',
+    },
+    precision: {
+      name: 'Độ chính xác',
+      definition:
+        'Tỷ lệ phần trăm tóm tắt ván cờ: các nước đã đi gần với nước hay nhất đến mức nào. Nó tính theo cơ hội thắng, không theo điểm đánh giá thô: mất một tốt ở thế đang thắng không giống mất ở thế cân bằng.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Thước đo trình độ người chơi. Thắng người mạnh hơn được nhiều điểm, thua người yếu hơn mất cũng nhiều như vậy. Người mới khoảng 400 đến 800, kỳ thủ câu lạc bộ khoảng 1600, đại kiện tướng trên 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Phiên bản tinh tế hơn của Elo, theo dõi cả **độ bất định** về trình độ của bạn. Sau thời gian vắng dài, hệ số thay đổi nhanh hơn: hệ thống biết rằng nó hiểu bạn kém hơn. Đây là hệ thống dùng ở đây.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Tình huống buộc phải đi trong khi nước nào cũng làm thế cờ tệ hơn: bỏ lượt sẽ mất ít hơn, nhưng luật cấm. Thường gặp ở tàn cuộc, và nhiều khi chính nó là cơ chế để thắng.',
+    },
+    initiative: {
+      name: 'Thế chủ động',
+      definition:
+        'Dẫn dắt ván cờ: buộc đối thủ đáp lại đe dọa của bạn thay vì phát triển đe dọa của họ. Nó không đếm được bằng quân, nhưng thường biến thành quân.',
+    },
+    tempo: {
+      name: 'Nhịp',
+      definition:
+        'Một nước đi, xem như đơn vị thời gian. “Được nhịp” là tiến lên trong khi buộc đối thủ đi một nước không giúp họ tiến, chẳng hạn vừa tấn công một quân vừa phát triển quân mình.',
     },
   },
 
@@ -3551,6 +4199,211 @@ export const vi: Traduction = {
         'Cố định điểm yếu thứ nhất, rồi mở mặt trận thứ hai ở đầu kia. Hàng thủ không thể giữ cả hai.',
       aRegarder:
         'Tốt cô lập, tốt chồng và tốt lạc hậu của cả hai bên: đó là những điểm yếu cần cố định.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Trắng nhập thành ngắn: vua đi từ e1 đến g1, xe ở h1 nhảy qua vua và đáp xuống f1. Một nước, hai quân.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Tốt đen vừa tiến hai ô để lách qua tốt trắng. Tốt trắng vẫn bắt nó, đứng vào ô bị nhảy qua, như thể nó chỉ tiến một ô.',
+    },
+    promotion: {
+      legende:
+        'Tốt đến hàng cuối và biến đổi. Hầu như luôn thành hậu, nhưng được tự do chọn, và đôi khi chỉ mã mới thắng.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Chiếu hết hàng cuối: vua đen bị chính tốt của mình nhốt, xe đến hàng thứ tám, không có đường chạy, không chắn được, không bắt được.',
+    },
+    pat: {
+      legende:
+        'Đến lượt Đen mà không còn nước hợp lệ nào, trong khi vua không bị chiếu. Ván cờ hòa: chính hậu trắng đã tự đánh mất chiến thắng.',
+    },
+    'pion-passe': {
+      legende:
+        'Không tốt đen nào còn chặn được: không ở phía trước, không ở cột bên. Đường đến phong cấp đã thông, và vì thế nó quý ở tàn cuộc.',
+    },
+    'pions-doubles': {
+      legende:
+        'Hai tốt trên cùng một cột: tốt sau không bao giờ bảo vệ được tốt trước, và chúng tiến nối đuôi nhau. Cái giá thường thấy khi bắt quân về phía trung tâm.',
+    },
+    'pion-isole': {
+      legende:
+        'Không có tốt bạn ở các cột bên: không ai còn bảo vệ được nó. Một quân sẽ phải làm việc đó, và quân bận thủ thì không làm được gì khác.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Tượng đi trên ô sáng, còn tốt của chính nó chiếm các ô sáng phía trước. Nó nhìn ra qua song sắt của mình: nửa bàn cờ bị chính phe mình đóng lại.',
+    },
+    zugzwang: {
+      legende:
+        'Đen thua không phải vì thế cờ mà vì buộc phải đi: nước vua nào cũng để tốt trắng đi qua. Nếu được bỏ lượt thì đã thoát.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Một tượng trên ô sáng, một tượng trên ô tối: giữa chúng không ô nào thoát. Đó là điều đáng giá hơn tượng và mã ở thế mở.',
+    },
+    fork: {
+      legende:
+        'Một quân, hai mục tiêu cùng lúc: mã chiếu vua và tấn công xe. Vua phải đáp lại, và xe rơi ở nước sau.',
+    },
+    pin: {
+      legende:
+        'Mã không đi được nữa: nó sẽ làm lộ vua mình. Nó đứng yên, không ai bảo vệ, và bạn có thể thong thả tấn công.',
+    },
+    skewer: {
+      legende:
+        'Ghim ngược lại: quân giá trị đứng trước, phải thoát khỏi chiếu, và quân nó che phía sau bị bắt.',
+    },
+    discoveredAttack: {
+      legende:
+        'Mã tránh sang, mở đường cho xe chiếu. Nó nhân đó tấn công hậu: phải đáp lại nước chiếu, và không ai cứu hậu.',
+    },
+    doubleCheck: {
+      legende:
+        'Hai quân chiếu cùng lúc. Không cách bắt hay chắn nào đáp được cả hai: vua phải đi, bằng mọi giá.',
+    },
+    smotheredMate: {
+      legende:
+        'Vua bị quân mình nhốt kín, và mã, quân duy nhất biết nhảy, đến chiếu hết trong góc. Không quân nào bắt được mã.',
+    },
+    backRankMate: {
+      legende:
+        'Ba tốt chưa từng đi, và vua không có cửa sổ: xe đến hàng đó là ván cờ dừng. Đây là kiểu chiếu hết phổ biến nhất giữa người mới.',
+    },
+    mateIn1: {
+      legende:
+        'Một nước là xong. Tìm chiếu hết trong một nước là bài tập dạy nhanh nhất cách thấy những ô mà vua đối phương không có.',
+    },
+    removingTheDefender: {
+      legende:
+        'Xe đen đang giữ hàng cuối: bạn đổi nó, mã bắt lại và rời khỏi ô quan trọng, rồi xe thứ hai vào. Bạn không nhắm vào mục tiêu, mà nhắm vào quân canh nó.',
+    },
+    hangingPiece: {
+      legende:
+        'Mã bị tượng tấn công và không ai bảo vệ: bị bắt không mất gì. Đây là mẫu đầu tiên cần tìm, ở mỗi nước, cho cả hai bên.',
+    },
+    xRayAttack: {
+      legende:
+        'Hai xe nhìn nhau dọc theo cột: quân nào xen vào giữa cũng bị tấn công từ hai phía, và đòn tấn công “xuyên qua” quân đó.',
+    },
+    underPromotion: {
+      legende:
+        'Phong thành mã thay vì hậu: ở đây chỉ mã mới chiếu được. Hiếm, nhưng chính vì những trường hợp này mà luật cho quyền chọn.',
+    },
+    opposition: {
+      legende:
+        'Hai vua đối mặt, cách một ô, và đến lượt Đen: Đen phải tránh ra, vua trắng sẽ tiến. Thế đối vua thuộc về bên không phải đi.',
+    },
+    fianchetto: {
+      legende:
+        'Tượng đứng trên đường chéo dài, sau tốt đã tiến một ô. Ở đó nó giữ đường dài nhất bàn cờ và che chở vua đã nhập thành bên cạnh.',
+    },
+    outpost: {
+      legende:
+        'Mã đứng trong trại đối phương, được tốt bảo vệ, và không tốt nào đuổi được. Ở đó nó đáng giá hơn nhiều so với một xe đứng tồi.',
+    },
+    openFile: {
+      legende:
+        'Không còn tốt nào trên cột: xe nhìn từ đầu này đến đầu kia. Đó là chỗ của xe, và thường là lối vào trại đối phương.',
+    },
+    seventhRank: {
+      legende:
+        'Xe đứng trên hàng tốt của đối phương: nó tấn công tất cả cùng lúc và nhốt vua ở hàng cuối. Xe ở hàng bảy thường đáng giá một tốt.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Tốt thông được tốt khác bảo vệ: vua đối phương không bắt được cũng không bỏ đi được. Đó là lợi thế quyết định nhất trong tàn cuộc tốt.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Xe đẩy tốt từ phía sau: tốt càng tiến, tầm của xe càng rộng, còn xe đối phương mất dần. Quy tắc Tarrasch, và nó vẫn đúng.',
+    },
+    backwardPawn: {
+      legende:
+        'Tốt c3 bị các bạn bỏ lại phía sau và không thể tiến mà không mất: không tốt bạn nào còn bảo vệ được nó. Ô trước mặt nó là một tiền đồn dâng cho đối thủ.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Chiếu hết',
+      texte:
+        'Vua bị tấn công và không nước hợp lệ nào cứu được: không chạy, không bắt quân tấn công, không chắn được. Ván cờ dừng ngay.',
+      terme: 'Chiếu hết',
+    },
+    stalemate: {
+      titre: 'Hết nước đi',
+      texte:
+        'Bên đến lượt **không còn nước hợp lệ nào**, nhưng vua không bị chiếu: ván cờ hòa, dù chênh lệch quân thế nào. Trong thống kê, đây là dòng cần để ý: hết nước đi gần như luôn là một ván thắng bị tuột ở cuối, vì không chừa cho vua đối phương một ô.',
+      terme: 'Hết nước đi',
+    },
+    resigned: {
+      titre: 'Xin thua',
+      texte:
+        'Một người nhận mình thua và dừng ván trước khi bị chiếu hết. Đây là cách kết thúc phổ biến nhất giữa người có kinh nghiệm: khi thế cờ vô vọng, đi nốt hai mươi nước chẳng dạy ai điều gì. **Ngược lại, xin thua quá sớm là thói quen đắt giá**: nhiều thế “thua” vẫn cứu được trước đối thủ ngang trình độ.',
+    },
+    timeout: {
+      titre: 'Hết giờ',
+      texte:
+        'Đồng hồ đã hết. Ván cờ thua dù hơn cả một hậu, trừ khi đối thủ không đủ quân để chiếu hết, khi đó là hòa. **Thua giờ nhiều trong cùng một cột nghĩa là thời gian quá ngắn so với cách chơi của bạn**, không phải bạn thiếu nhanh: không ai có thêm giờ nhờ đi nhanh hơn, mà nhờ bớt do dự.',
+      terme: 'Thời gian thi đấu',
+    },
+    draw: {
+      titre: 'Hòa',
+      texte:
+        'Không ai thắng: hai bên đồng ý, cùng một thế lặp lại ba lần, năm mươi nước không bắt quân và không đẩy tốt, hoặc không đủ quân để chiếu hết. Mỗi bên được nửa điểm.',
+      terme: 'Hòa do lặp lại',
+    },
+    abandoned: {
+      titre: 'Đối thủ đã rời đi',
+      texte:
+        'Một người rời ván khi chưa xong và thời gian chờ đã hết. Kết quả theo thế cờ và luật chơi: **nên không phải lúc nào cũng là thắng**, vì vậy dòng này đếm riêng số ván và số ván thắng.',
+    },
+    aborted: {
+      titre: 'Đã hủy',
+      texte:
+        'Ván cờ dừng trước khi thực sự bắt đầu, quá ít nước để được tính. Nó không ảnh hưởng đến hệ số hay thành tích, chỉ nằm đây để lưu lại.',
+    },
+    ultraBullet: {
+      titre: 'Siêu bullet',
+      texte:
+        'Dưới 30 giây cho cả ván. Là trò khéo tay hơn là cờ vua: bạn chơi theo mẫu quen và theo tay, không bao giờ tính toán.',
+      terme: 'Thời gian thi đấu',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Dưới 3 phút mỗi người. Không còn tính, chỉ nhận ra: đây là thể loại thưởng công luyện câu đố nhiều nhất, và tệ nhất để học khai cuộc.',
+      terme: 'Thời gian thi đấu',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Từ 3 đến 10 phút mỗi người. Đủ để có kế hoạch, quá ít để kiểm tra lại. Đây là thể loại được chơi nhiều nhất trên mạng, và là nơi khoảng cách giữa điều bạn biết và điều bạn đi lớn nhất.',
+      terme: 'Thời gian thi đấu',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        'Từ 10 đến 60 phút mỗi người. Thể loại đầu tiên cho bạn thời gian tính một biến đến cùng. **Đây là nơi bạn tiến bộ nhanh nhất**: một ván chứa nhiều quyết định có suy nghĩ hơn mười ván bullet.',
+      terme: 'Thời gian thi đấu',
+    },
+    classical: {
+      titre: 'Cổ điển',
+      texte:
+        'Hơn một giờ mỗi người. Thời gian của các giải trực tiếp: chơi ít ván, nhưng ván nào cũng được phân tích lại từng dòng.',
+      terme: 'Thời gian thi đấu',
+    },
+    correspondence: {
+      titre: 'Cờ thư tín',
+      texte:
+        'Từ một đến mười bốn ngày mỗi nước. Bạn chơi xen giữa những việc khác và được phép di chuyển quân để xem thử: đây là thể thức dạy tàn cuộc tốt nhất.',
+      terme: 'Thời gian thi đấu',
     },
   },
 
@@ -4015,6 +4868,9 @@ export const vi: Traduction = {
     by: 'bởi {nom}',
     assistant: 'Trợ lý',
     evaluation: 'Đánh giá: {valeur}',
+    minutes: '{n} phút',
+    minutesPlusSeconds: '{min} phút + {s} giây',
+    seconds: '{n} giây',
     gamesShort: '{n} v.',
     white: 'Trắng',
     black: 'Đen',
