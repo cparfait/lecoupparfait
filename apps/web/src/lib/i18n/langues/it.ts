@@ -3978,8 +3978,176 @@ export const it: Traduction = {
       },
     },
     mats: {
+      title: 'Saper dare matto',
+      description:
+        'Guadagnare una donna non serve a nulla se non sai concludere. Le cinque tecniche che chiudono una partita, dal matto del corridoio ai due alfieri.',
       'mat-couloir': {
         title: 'Il matto del corridoio',
+        summary: 'Il matto più frequente di tutti. E quello in cui è più facile cadere.',
+        e1: {
+          say: 'Guarda il re nero. Ha arroccato, è ben riparato… solo che i suoi stessi pedoni gli chiudono ogni uscita. È chiuso sulla sua ultima traversa.',
+        },
+        e2: {
+          say: 'Una torre che arriva su quella traversa dà matto subito. Vai.',
+          instruction: 'Trova il matto in una mossa',
+          hint: 'La torre va in cima alla sua colonna.',
+        },
+        e3: {
+          say: 'Scacco matto. Il re non può salire, è già in cima, e non può scendere, i suoi pedoni occupano le case. Si chiama matto del corridoio.',
+        },
+        e4: {
+          say: 'Il rimedio costa una mossa: spingere un pedone per aprire una casa di fuga. Qui il Nero ha giocato h6, e ora il suo re può scappare in h7.',
+        },
+        e5: {
+          say: "Fanne un'abitudine appena le tue torri lasciano la prima traversa: dai aria al tuo re. Ti salverà partite che avevi già vinto.",
+        },
+      },
+      'mat-escalier': {
+        title: 'Il matto della scala',
+        summary: 'Due torri, nessun calcolo: la tecnica si ripete fino al matto.',
+        e1: {
+          say: "Due torri bastano per dare matto a un re solo, anche senza l'aiuto del tuo. Il principio: una torre respinge il re, l'altra gli impedisce di tornare.",
+        },
+        e2: {
+          say: 'Comincia dando scacco con la torre in a2, sulla settima traversa. Il re nero dovrà salire.',
+          instruction: 'Gioca la torre in a7',
+          hint: 'La torre in a2 sale in a7.',
+        },
+        e3: {
+          say: "Il re nero può solo salire sull'ottava traversa. La torre in a7 ora gli vieta di ridiscendere.",
+        },
+        e4: {
+          say: "Ora l'altra torre viene a dare scacco sull'ottava traversa. È matto.",
+          instruction: 'Gioca la torre in b8',
+          hint: 'La torre in b1 sale fino in cima.',
+        },
+        e5: {
+          say: "Ecco la scala: le torri salgono un gradino a turno, il re arretra e finisce all'angolo. Nessun calcolo, solo il metodo. Quando il re si avvicina a una torre, la mandi all'altro capo della sua traversa.",
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Matto con re e torre',
+        summary:
+          'Il finale più frequente. Una torre non dà mai matto da sola: tutto dipende dal re.',
+        e1: {
+          say: 'Re e torre contro re solo. Una torre non dà mai matto da sola: prova quanto vuoi, ti mancherà sempre una casa. Il lavoro lo fa il tuo re, la torre dà solo il colpo finale.',
+        },
+        e2: {
+          say: 'Il metodo ha tre fasi. La torre taglia una traversa per impedire al re nero di ridiscendere. Il tuo re sale a raggiungerla. E quando i due re sono faccia a faccia, la torre dà matto.',
+        },
+        e3: {
+          say: "Ecco la posizione da riconoscere, ed è l'unica da ricordare. I due re sono faccia a faccia, con una casa in mezzo. Il tuo re da solo vieta le tre case che ha davanti: d7, e7 e f7. Al re nero restano solo d8 e f8, sulla sua traversa.",
+        },
+        e4: {
+          say: "E una torre prende un'intera traversa in una mossa. Vai.",
+          instruction: 'Trova il matto in una mossa',
+          hint: 'La torre va in cima alla sua colonna, il più lontano possibile dal re nero.',
+        },
+        e5: {
+          say: 'Scacco matto. La torre controlla d8, e8 e f8; il tuo re controlla d7, e7 e f7. Sei case in due, e non ne serve una di più.',
+        },
+        e6: {
+          say: 'Il primo errore, e di gran lunga il più comune: dare scacco troppo presto. Qui i re non sono faccia a faccia, sono sfalsati. La torre in h8 darebbe scacco, sì, ma il re nero scapperebbe in c7 e ci sarebbe tutto da rifare.',
+        },
+        e7: {
+          say: 'Quindi non dare quello scacco. Prima porta il re al suo posto, poi dai matto. In questo finale uno scacco che non è matto non ottiene nulla: ridà soltanto la libertà al re nemico.',
+        },
+        e8: {
+          say: 'Il secondo errore, e costa tutta la partita: mettere la torre proprio accanto al re. Guarda. Il re nero non è sotto scacco e non ha mosse. È stallo. Patta, con una torre intera in più.',
+        },
+        e9: {
+          say: "Da qui la regola: la torre dà matto dall'altro lato della scacchiera, mai accanto al re. Lontana è intoccabile e controlla tutta la traversa. Vicina viene mangiata oppure fa patta.",
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Matto con la donna',
+        summary: 'Il finale più frequente dopo una promozione. Da padroneggiare del tutto.',
+        e1: {
+          say: 'Re e donna contro re solo. Il metodo: con la donna stringi la gabbia intorno al re nemico, poi avvicini il tuo re per dare il colpo finale.',
+        },
+        e2: {
+          say: "Un trucco per trovare la casa, e il suo nome inganna: **il salto di cavallo**. Qui non c'è nessun cavallo; si intende la **forma del movimento**, la L. Le otto case segnate sono a un salto di cavallo dal re nero. Una donna su una di esse gli toglie quasi tutto senza mai chiuderlo del tutto: è così che si evita lo stallo.",
+        },
+        e3: {
+          say: 'Di queste otto case, la tua donna in d1 ne raggiunge solo quattro: d3, f3, g4 e d7. Scegli **d3**, due case dritto davanti a lei.',
+          instruction: 'Gioca la donna in d3',
+          hint: 'La donna sale di due case lungo la colonna: da d1 a d3.',
+        },
+        e4: {
+          say: "Guarda il risultato: il re nero aveva otto case, ora ne ha solo tre: e6, f6 e f4. E non è sotto scacco, ma non è stallo. Ripeti l'operazione ogni volta che si muove, e la gabbia si chiude da sola.",
+        },
+        e5: {
+          say: 'Attenzione alla trappola: qui la donna in f2 è attaccata al re nero, ma tocca al Nero e non ha nessuna mossa. Stallo. Patta. Una donna intera in più, e nessuna vittoria.',
+        },
+        e6: {
+          say: "La regola d'oro: non mettere mai la tua donna accanto al re nemico se il tuo re non la difende. Prima avvicinalo, poi dai matto.",
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Matto con i due alfieri',
+        summary:
+          'Due alfieri affiancati formano un muro che nessun re attraversa. Bisogna però vederlo.',
+        e1: {
+          say: "Due alfieri danno matto a un re solo, e sono l'unica coppia di pezzi leggeri che ci riesce sempre. Il principio: ognuno vede un solo colore di case, ma insieme vedono tutto.",
+        },
+        e2: {
+          say: 'Il matto arriva solo in un angolo o proprio lungo un bordo. Qui il re nero è già in h8, e il tuo re in g6 gli vieta g7 e h7. Gli resta una casa: g8.',
+        },
+        e3: {
+          say: "E quella casa è già sorvegliata dal tuo alfiere in c4, dall'altro capo della diagonale. Così il re nero è chiuso senza essere sotto scacco. Manca solo lo scacco.",
+        },
+        e4: {
+          say: 'Al tuo secondo alfiere, quello campo scuro, basta entrare nella grande diagonale per toccare h8.',
+          instruction: "Gioca l'alfiere in c3",
+          hint: "L'alfiere in d2 arretra di una casa sulla diagonale, in c3.",
+        },
+        e5: {
+          say: "Scacco matto. Ecco il muro: un alfiere dà scacco su una diagonale, l'altro copre la casa di fuga sulla diagonale vicina, e il tuo re controlla le due case che restano. Tutti e tre i pezzi sono indispensabili.",
+        },
+        e6: {
+          say: "La tecnica in una frase: metti i due alfieri uno accanto all'altro, formano una barriera che il re non può superare, poi spingi la barriera verso un bordo con il tuo re dietro. Non separare mai gli alfieri: il segreto è tutto qui.",
+        },
+      },
+      'mat-etouffe': {
+        title: 'Il matto affogato',
+        summary:
+          'Un cavallo dà matto a un re chiuso dai suoi stessi pezzi. Il più bello del gioco.',
+        e1: {
+          say: 'Guarda il re nero. Ha arroccato, è al sicuro, ed è chiuso: dalla sua stessa torre in g8 e dai suoi stessi pedoni in g7 e h7. Non ha una sola casa libera.',
+        },
+        e2: {
+          say: "Contro un re così, il cavallo è l'unico pezzo che conta. Una torre o una donna si possono catturare, o fermare mettendo un pezzo in mezzo. Un cavallo no: salta, e il suo scacco non si può mai parare così.",
+        },
+        e3: {
+          say: 'Il cavallo salta in f7. Da lì tocca h8, e niente può prenderlo o mettersi in mezzo.',
+          instruction: 'Gioca il cavallo in f7',
+          hint: 'Il cavallo in g5 fa una L fino a f7.',
+        },
+        e4: {
+          say: "Scacco matto con un cavallo e nient'altro. Si chiama matto affogato: il re muore soffocato dai suoi stessi difensori.",
+        },
+        e5: {
+          say: 'Ora la versione famosa, alla quale manca una cosa. I pedoni chiudono ancora il re, ma la torre è in f8: la casa g8 è libera. Il cavallo in f7 sarebbe solo uno scacco.',
+        },
+        e6: {
+          say: "Quindi bisogna bloccare g8, e l'unico pezzo che può andarci è la tua donna. La sacrificheremo lì.",
+        },
+        e7: {
+          say: 'La donna va in g8 e si lascia prendere. Non è persa per niente: il tuo cavallo in h6 sorveglia g8, quindi il re non può mangiarla. Può farlo solo la torre.',
+          instruction: 'Gioca la donna in g8',
+          hint: 'La donna in b3 percorre la diagonale fino a g8.',
+        },
+        e8: {
+          say: 'La torre ha dovuto prendere: era la sua unica mossa legale. E prendendo è finita proprio sulla casa da cui il suo re avrebbe potuto scappare.',
+        },
+        e9: {
+          say: "La gabbia l'ha chiusa il Nero stesso. Concludi.",
+          instruction: 'Trova il matto',
+          hint: 'Il cavallo in h6 salta in f7.',
+        },
+        e10: {
+          say: 'Una donna per un matto. Si chiama eredità di Philidor, ed è la combinazione più antica registrata nel gioco. Il riflesso da tenere: appena un re nemico ha arroccato e non ha casa di fuga, cerca un cavallo.',
+        },
       },
     },
     pieges: {

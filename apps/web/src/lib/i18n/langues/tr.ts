@@ -3905,8 +3905,173 @@ export const tr: Traduction = {
       },
     },
     mats: {
+      title: 'Mat etmeyi bilmek',
+      description:
+        'Oyunu bitiremiyorsan vezir kazanmanın bir faydası yok. Son yatay matından iki file, bir oyunu bitiren beş teknik.',
       'mat-couloir': {
         title: 'Son yatay matı',
+        summary: 'Matların en sık görüleni. Ve tuzağına en kolay düşüleni.',
+        e1: {
+          say: 'Siyah şaha bak. Rok yapmış, güzelce saklanmış… ama kendi piyonları bütün çıkışları kapatıyor. Son yatayında kapalı kalmış.',
+        },
+        e2: {
+          say: 'O yataya gelen bir kale hemen mat eder. Haydi.',
+          instruction: 'Bir hamlede matı bul',
+          hint: 'Kale dikeyinin en üstüne gider.',
+        },
+        e3: {
+          say: 'Şah mat. Şah yukarı çıkamıyor, zaten en üstte; aşağı da inemiyor, kareleri kendi piyonları tutuyor. Buna son yatay matı denir.',
+        },
+        e4: {
+          say: 'Çaresi bir hamle: bir piyonu sürüp kaçış karesi açmak. Burada siyah h6 oynamış ve şahı artık h7’ye kaçabilir.',
+        },
+        e5: {
+          say: 'Kalelerin son yataydan ayrılır ayrılmaz bunu alışkanlık yap: şahına biraz hava ver. Zaten kazandığın oyunları kurtarır.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Merdiven matı',
+        summary: 'İki kale, hesap yok: teknik mata kadar tekrarlanır.',
+        e1: {
+          say: 'Yalnız bir şahı mat etmek için iki kale yeter, kendi şahının yardımına bile gerek yok. İlke şu: bir kale şahı geri iter, öbürü geri gelmesini engeller.',
+        },
+        e2: {
+          say: 'a2’deki kaleyle yedinci yatayda şah çekerek başla. Siyah şah yukarı çıkmak zorunda kalacak.',
+          instruction: 'Kaleyi a7’ye oyna',
+          hint: 'a2’deki kale a7’ye çıkar.',
+        },
+        e3: {
+          say: 'Siyah şahın sekizinci yataya çıkmaktan başka seçeneği yok. a7’deki kale artık aşağı inmesine izin vermiyor.',
+        },
+        e4: {
+          say: 'Şimdi öbür kale sekizinci yatayda şah çekmeye geliyor. Bu mat.',
+          instruction: 'Kaleyi b8’e oyna',
+          hint: 'b1’deki kale en üste kadar gider.',
+        },
+        e5: {
+          say: 'Merdiven işte bu: kaleler sırayla birer basamak çıkar, şah geri çekilir ve sonunda köşeye sıkışır. Hesap yok, yalnızca yöntem. Şah kalelerden birine yaklaşınca onu yatayının öbür ucuna gönderirsin.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Şah ve kaleyle mat',
+        summary: 'En sık görülen oyun sonu. Kale tek başına asla mat etmez: her şey şaha bağlı.',
+        e1: {
+          say: 'Yalnız şaha karşı şah ve kale. Kale kendi başına asla mat etmez: istediğin kadar dene, hep bir kare eksik kalır. İşi yapan senin şahındır, kale yalnızca son darbeyi vurur.',
+        },
+        e2: {
+          say: 'Yöntemin üç aşaması var. Kale, siyah şah geri inmesin diye bir yatayı keser. Şahın yukarı, onun yanına yürür. İki şah karşı karşıya gelince kale mat eder.',
+        },
+        e3: {
+          say: 'Tanıman gereken konum bu ve aklında tutman gereken tek konum da bu. İki şah karşı karşıya, aralarında bir kare var. Şahın tek başına önündeki üç kareyi yasaklıyor: d7, e7 ve f7. Siyah şaha kendi yatayında yalnızca d8 ve f8 kalıyor.',
+        },
+        e4: {
+          say: 'Kale ise bir hamlede koca bir yatayı alır. Haydi.',
+          instruction: 'Bir hamlede matı bul',
+          hint: 'Kale dikeyinin en üstüne gider, siyah şahtan olabildiğince uzağa.',
+        },
+        e5: {
+          say: 'Şah mat. Kale d8, e8 ve f8’i tutuyor; şahın d7, e7 ve f7’yi tutuyor. İkisi birlikte altı kare ve bir tane fazlasına bile gerek yok.',
+        },
+        e6: {
+          say: 'İlk hata ve açık ara en yaygını: çok erken şah çekmek. Burada şahlar karşı karşıya değil, kaymış durumda. h8’e giden kale şah çeker, evet, ama siyah şah c7’ye kaçar ve her şeye baştan başlamak gerekir.',
+        },
+        e7: {
+          say: 'Yani o şahı çekme. Önce şahını yerine getir, sonra mat et. Bu oyun sonunda mat olmayan bir şah çekme hiçbir işe yaramaz: yalnızca rakip şaha özgürlüğünü geri verir.',
+        },
+        e8: {
+          say: 'İkinci hata bütün oyuna mal olur: kaleyi şahın hemen yanına koymak. Bak. Siyah şah tehdit altında değil ve hamlesi yok. Bu pat. Koca bir kale fazlayken beraberlik.',
+        },
+        e9: {
+          say: 'Kural buradan geliyor: kale tahtanın öbür ucundan mat eder, asla şahın dibinden değil. Uzaktayken dokunulmazdır ve bütün yatayı tutar. Yakındayken ya alınır ya da oyun berabere biter.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Vezirle mat',
+        summary: 'Terfiden sonra en sık görülen oyun sonu. Tam olarak öğrenmen gerekir.',
+        e1: {
+          say: 'Yalnız şaha karşı şah ve vezir. Yöntem: vezirle rakip şahın çevresindeki kafesi daraltırsın, sonra son darbe için kendi şahını yaklaştırırsın.',
+        },
+        e2: {
+          say: 'Kareyi bulmak için bir ipucu; adı yanıltıcı: **at sıçrayışı**. Burada at yok; kastedilen **hamlenin biçimi**, yani L. İşaretli sekiz kare siyah şahtan bir at sıçrayışı uzakta. Bunlardan birindeki vezir ona neredeyse hiçbir şey bırakmaz ama onu asla tamamen kapatmaz: pattan böyle kaçınılır.',
+        },
+        e3: {
+          say: 'O sekiz kareden d1’deki vezirin yalnızca dördüne ulaşıyor: d3, f3, g4 ve d7. **d3** karesini seç, tam önünde iki kare ileride.',
+          instruction: 'Veziri d3’e oyna',
+          hint: 'Vezir dikeyinde iki kare yukarı çıkar: d1’den d3’e.',
+        },
+        e4: {
+          say: 'Sonuca bak: siyah şahın sekiz karesi vardı, şimdi yalnızca üç karesi var: e6, f6 ve f4. Tehdit altında değil ama pat da değil. Her oynadığında aynı şeyi yinelersin ve kafes kendiliğinden kapanır.',
+        },
+        e5: {
+          say: 'Tuzağa dikkat: burada f2’deki vezir siyah şahın dibinde ama sıra siyahta ve hiç hamlesi yok. Pat. Beraberlik. Koca bir vezir fazla ve galibiyet yok.',
+        },
+        e6: {
+          say: 'Altın kural: kendi şahın korumuyorsa vezirini asla rakip şahın yanına koyma. Önce şahını yaklaştır, sonra mat et.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'İki fille mat',
+        summary: 'Yan yana iki fil hiçbir şahın geçemediği bir duvar örer. Yeter ki onu gör.',
+        e1: {
+          say: 'İki fil yalnız bir şahı mat eder ve bunu her zaman başaran tek hafif taş çiftidir. İlke şu: her biri tek renk kareleri görür ama birlikte her şeyi görürler.',
+        },
+        e2: {
+          say: 'Mat yalnızca bir köşede ya da kenarın dibinde olur. Burada siyah şah zaten h8’de ve g6’daki şahın ona g7 ile h7’yi yasaklıyor. Bir karesi kalıyor: g8.',
+        },
+        e3: {
+          say: 'O kareyi de c4’teki filin çaprazının öbür ucundan zaten gözlüyor. Yani siyah şah tehdit altında değil ama kapalı. Tek eksik şah çekmek.',
+        },
+        e4: {
+          say: 'İkinci filinin, koyu karelerdekinin, h8’e değmek için uzun çapraza geçmesi yeter.',
+          instruction: 'Fili c3’e oyna',
+          hint: 'd2’deki fil çaprazda bir kare gider, c3’e.',
+        },
+        e5: {
+          say: 'Şah mat. İşte duvar: bir fil bir çaprazda şah çekiyor, öbürü komşu çaprazdaki kaçış karesini tutuyor, şahın da kalan iki kareyi tutuyor. Üç taş da vazgeçilmez.',
+        },
+        e6: {
+          say: 'Teknik tek cümlede: iki filini yan yana getir, şahın geçemediği bir engel oluştururlar, sonra şahın arkada, engeli kenara doğru ilerlet. Filleri asla ayırma: bütün sır bu.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Boğma mat',
+        summary: 'Kendi taşlarının kapattığı bir şahı at mat eder. Oyunun en güzel matı.',
+        e1: {
+          say: 'Siyah şaha bak. Rok yapmış, güvende ve kapalı: g8’deki kendi kalesi, g7 ve h7’deki kendi piyonları yüzünden. Tek bir boş karesi yok.',
+        },
+        e2: {
+          say: 'Böyle bir şaha karşı önemli olan tek taş attır. Kale ya da vezir alınabilir veya araya taş konarak durdurulabilir. At durdurulamaz: atlar ve onun şahının önüne hiçbir şey konamaz.',
+        },
+        e3: {
+          say: 'At f7’ye atlıyor. Oradan h8’e değiyor ve hiçbir şey onu alamıyor ya da araya giremiyor.',
+          instruction: 'Atı f7’ye oyna',
+          hint: 'g5’teki at L çizerek f7’ye gider.',
+        },
+        e4: {
+          say: 'Yalnızca bir atla şah mat. Buna boğma mat denir: şah kendi savunucuları arasında boğulur.',
+        },
+        e5: {
+          say: 'Şimdi ünlü sürümü; burada bir şey eksik. Piyonlar şahı hâlâ kapatıyor ama kale f8’de: g8 karesi boş. f7’deki at yalnızca şah çekmiş olur.',
+        },
+        e6: {
+          say: 'Yani g8’i kapatmak gerek ve oraya gidebilecek tek taş senin vezirin. Onu orada feda edeceğiz.',
+        },
+        e7: {
+          say: 'Vezir g8’e gider ve kendini aldırır. Boşa gitmiyor: h6’daki atın g8’i gözlüyor, bu yüzden şah onu alamaz. Yalnızca kale alabilir.',
+          instruction: 'Veziri g8’e oyna',
+          hint: 'b3’teki vezir çapraz boyunca g8’e gider.',
+        },
+        e8: {
+          say: 'Kale almak zorundaydı; geçerli tek hamlesi buydu. Alırken de tam olarak şahının kaçabileceği kareye kondu.',
+        },
+        e9: {
+          say: 'Kafesi siyah kendi eliyle kapattı. Bitir.',
+          instruction: 'Matı bul',
+          hint: 'h6’daki at f7’ye atlar.',
+        },
+        e10: {
+          say: 'Bir mat için bir vezir. Buna Philidor’un mirası denir ve oyunun kayda geçmiş en eski kombinezonudur. Aklında kalması gereken refleks: rakip şah rok yapmışsa ve kaçış karesi yoksa bir at ara.',
+        },
       },
     },
     pieges: {

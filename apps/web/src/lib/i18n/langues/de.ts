@@ -3997,8 +3997,177 @@ export const de: Traduction = {
       },
     },
     mats: {
+      title: 'Mattsetzen können',
+      description:
+        'Eine Dame zu gewinnen nützt nichts, wenn du nicht abschließen kannst. Die fünf Techniken, die eine Partie beenden, vom Grundreihenmatt bis zu den zwei Läufern.',
       'mat-couloir': {
         title: 'Das Grundreihenmatt',
+        summary: 'Das häufigste Matt von allen. Und das, in das man am leichtesten hineinläuft.',
+        e1: {
+          say: 'Schau dir den schwarzen König an. Er hat rochiert, er steht schön geschützt … nur versperren ihm seine eigenen Bauern jeden Ausweg. Er ist auf seiner Grundreihe eingesperrt.',
+        },
+        e2: {
+          say: 'Ein Turm, der auf diese Reihe kommt, setzt sofort matt. Los.',
+          instruction: 'Finde das Matt in einem Zug',
+          hint: 'Der Turm geht ans obere Ende seiner Linie.',
+        },
+        e3: {
+          say: 'Schachmatt. Der König kann nicht hinauf, er steht schon ganz oben, und nicht hinunter, seine Bauern besetzen die Felder. Das nennt man Grundreihenmatt.',
+        },
+        e4: {
+          say: 'Das Gegenmittel kostet einen Zug: einen Bauern vorrücken und ein Fluchtfeld schaffen. Hier hat Schwarz h6 gespielt, und der König kann jetzt nach h7 entwischen.',
+        },
+        e5: {
+          say: 'Mach es dir zur Gewohnheit, sobald deine Türme die Grundreihe verlassen: Gib deinem König Luft. Das rettet dir Partien, die du schon gewonnen hattest.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Das Treppenmatt',
+        summary: 'Zwei Türme, kein Rechnen: Die Technik wiederholt sich bis zum Matt.',
+        e1: {
+          say: 'Zwei Türme genügen, um einen einzelnen König mattzusetzen, sogar ohne Hilfe deines eigenen. Das Prinzip: Ein Turm drängt den König zurück, der andere lässt ihn nicht wieder her.',
+        },
+        e2: {
+          say: 'Beginne mit einem Schach des Turms von a2 auf der siebten Reihe. Der schwarze König muss nach oben.',
+          instruction: 'Spiel den Turm nach a7',
+          hint: 'Der Turm auf a2 geht hinauf nach a7.',
+        },
+        e3: {
+          say: 'Dem schwarzen König bleibt nur der Weg auf die achte Reihe. Der Turm auf a7 verbietet ihm jetzt den Weg zurück.',
+        },
+        e4: {
+          say: 'Nun gibt der andere Turm Schach auf der achten Reihe. Das ist matt.',
+          instruction: 'Spiel den Turm nach b8',
+          hint: 'Der Turm auf b1 geht ganz nach oben.',
+        },
+        e5: {
+          say: 'Das ist die Treppe: Die Türme steigen abwechselnd eine Stufe, der König weicht zurück, und am Ende ist er eingeklemmt. Kein Rechnen, nur die Methode. Kommt der König einem Turm zu nahe, schickst du ihn ans andere Ende seiner Reihe.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Matt mit König und Turm',
+        summary:
+          'Das häufigste Endspiel. Ein Turm setzt nie allein matt: Auf den König kommt es an.',
+        e1: {
+          say: 'König und Turm gegen den einzelnen König. Ein Turm setzt nie von selbst matt: Versuch es, so lange du willst, immer fehlt ein Feld. Die Arbeit macht dein König, der Turm versetzt nur den letzten Schlag.',
+        },
+        e2: {
+          say: 'Die Methode hat drei Etappen. Der Turm sperrt eine Reihe, damit der schwarze König nicht wieder herunterkommt. Dein König läuft zu ihm hinauf. Und wenn sich die beiden Könige gegenüberstehen, setzt der Turm matt.',
+        },
+        e3: {
+          say: 'Das ist die Stellung, die du erkennen musst, und die einzige, die du dir merken musst. Die beiden Könige stehen sich gegenüber, ein Feld dazwischen. Dein König allein verbietet die drei Felder vor sich: d7, e7 und f7. Dem schwarzen König bleiben nur d8 und f8, auf seiner eigenen Reihe.',
+        },
+        e4: {
+          say: 'Und ein Turm nimmt mit einem Zug eine ganze Reihe. Los.',
+          instruction: 'Finde das Matt in einem Zug',
+          hint: 'Der Turm geht ans obere Ende seiner Linie, so weit wie möglich weg vom schwarzen König.',
+        },
+        e5: {
+          say: 'Schachmatt. Der Turm hält d8, e8 und f8; dein König hält d7, e7 und f7. Sechs Felder zu zweit, und keines mehr ist nötig.',
+        },
+        e6: {
+          say: 'Der erste Fehler, und mit Abstand der häufigste: zu früh Schach geben. Hier stehen sich die Könige nicht gegenüber, sie stehen versetzt. Der Turm auf h8 gäbe zwar Schach, aber der schwarze König liefe nach c7, und alles ginge von vorn los.',
+        },
+        e7: {
+          say: 'Gib dieses Schach also nicht. Bring erst deinen König in Position, dann setz matt. Ein Schach ohne Matt bringt in diesem Endspiel nichts: Es schenkt dem gegnerischen König nur die Freiheit zurück.',
+        },
+        e8: {
+          say: 'Der zweite Fehler, und er kostet die ganze Partie: den Turm direkt neben den König stellen. Schau. Der schwarze König steht nicht im Schach, und er hat keinen Zug. Das ist Patt. Remis, mit einem ganzen Turm mehr.',
+        },
+        e9: {
+          say: 'Daher die Regel: Der Turm setzt von der anderen Seite des Bretts matt, nie neben dem König. Weit weg ist er unantastbar und hält die ganze Reihe. Zu nah wird er geschlagen oder es ist remis.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Matt mit der Dame',
+        summary:
+          'Das häufigste Endspiel nach einer Umwandlung. Das musst du ganz sicher beherrschen.',
+        e1: {
+          say: 'König und Dame gegen den einzelnen König. Die Methode: Mit der Dame machst du den Käfig um den gegnerischen König immer kleiner, dann holst du deinen eigenen König für den letzten Schlag heran.',
+        },
+        e2: {
+          say: 'Ein Trick, um das Feld zu finden, und sein Name führt in die Irre: **der Springersprung**. Hier ist kein Springer; gemeint ist die **Form des Zugs**, das L. Die acht markierten Felder liegen einen Springersprung vom schwarzen König entfernt. Eine Dame auf einem davon nimmt ihm fast alles, ohne ihn je ganz einzusperren: So vermeidest du das Patt.',
+        },
+        e3: {
+          say: 'Von diesen acht Feldern erreicht deine Dame auf d1 nur vier: d3, f3, g4 und d7. Nimm **d3**, zwei Felder geradeaus vor ihr.',
+          instruction: 'Spiel die Dame nach d3',
+          hint: 'Die Dame geht auf ihrer Linie zwei Felder nach oben: von d1 nach d3.',
+        },
+        e4: {
+          say: 'Schau dir das Ergebnis an: Der schwarze König hatte acht Felder, jetzt hat er nur noch drei: e6, f6 und f4. Und er steht nicht im Schach, aber es ist kein Patt. Das wiederholst du bei jedem seiner Züge, und der Käfig schließt sich von selbst.',
+        },
+        e5: {
+          say: 'Vorsicht, Falle: Hier steht die Dame auf f2 direkt am schwarzen König, aber Schwarz ist am Zug und hat keinen einzigen. Patt. Remis. Eine ganze Dame mehr, und kein Sieg.',
+        },
+        e6: {
+          say: 'Die goldene Regel: Stell deine Dame nie neben den gegnerischen König, wenn dein eigener König sie nicht deckt. Hol ihn erst heran, danach setzt du matt.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Matt mit den zwei Läufern',
+        summary:
+          'Zwei Läufer nebeneinander bilden eine Wand, durch die kein König kommt. Man muss sie nur sehen.',
+        e1: {
+          say: 'Zwei Läufer setzen einen einzelnen König matt, und sie sind das einzige Paar Leichtfiguren, das es immer schafft. Das Prinzip: Jeder sieht nur eine Feldfarbe, aber zusammen sehen sie alles.',
+        },
+        e2: {
+          say: 'Das Matt gelingt nur in einer Ecke oder direkt am Rand. Hier steht der schwarze König schon auf h8, und dein König auf g6 verbietet ihm g7 und h7. Ihm bleibt ein Feld: g8.',
+        },
+        e3: {
+          say: 'Und dieses Feld bewacht schon dein Läufer auf c4, vom anderen Ende seiner Diagonale. Der schwarze König ist also eingesperrt, ohne im Schach zu stehen. Es fehlt nur noch das Schach.',
+        },
+        e4: {
+          say: 'Dein zweiter Läufer, der schwarzfeldrige, muss nur auf die lange Diagonale kommen, um h8 zu treffen.',
+          instruction: 'Spiel den Läufer nach c3',
+          hint: 'Der Läufer auf d2 geht auf der Diagonale ein Feld weiter, nach c3.',
+        },
+        e5: {
+          say: 'Schachmatt. Da ist die Wand: Ein Läufer gibt Schach auf einer Diagonale, der andere deckt das Fluchtfeld auf der Nachbardiagonale, und dein König hält die zwei übrigen Felder. Alle drei Figuren sind unverzichtbar.',
+        },
+        e6: {
+          say: 'Die Technik in einem Satz: Stell deine beiden Läufer nebeneinander, sie bilden eine Sperre, die der König nicht überquert, und schieb die Sperre dann an den Rand, mit deinem König dahinter. Trenne die Läufer nie — das ist das ganze Geheimnis.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Das erstickte Matt',
+        summary:
+          'Ein Springer setzt einen König matt, den seine eigenen Figuren eingesperrt haben. Das schönste Matt des Spiels.',
+        e1: {
+          say: 'Schau dir den schwarzen König an. Er hat rochiert, er ist in Sicherheit, und er ist eingesperrt — von seinem eigenen Turm auf g8 und seinen eigenen Bauern auf g7 und h7. Er hat kein einziges freies Feld.',
+        },
+        e2: {
+          say: 'Gegen so einen König zählt nur der Springer. Einen Turm oder eine Dame kann man schlagen oder mit einer Figur dazwischen abblocken. Einen Springer nicht: Er springt, und sein Schach lässt sich nie abblocken.',
+        },
+        e3: {
+          say: 'Der Springer springt nach f7. Von dort trifft er h8, und nichts kann ihn schlagen oder dazwischentreten.',
+          instruction: 'Spiel den Springer nach f7',
+          hint: 'Der Springer auf g5 macht ein L nach f7.',
+        },
+        e4: {
+          say: 'Schachmatt mit einem Springer und sonst nichts. Das nennt man ersticktes Matt: Der König erstickt an seinen eigenen Verteidigern.',
+        },
+        e5: {
+          say: 'Nun die berühmte Fassung, und hier fehlt etwas. Die Bauern sperren den König immer noch ein, aber der Turm steht auf f8: Das Feld g8 ist frei. Der Springer auf f7 gäbe nur Schach.',
+        },
+        e6: {
+          say: 'g8 muss also blockiert werden, und die einzige Figur, die dorthin kann, ist deine Dame. Wir werden sie dort opfern.',
+        },
+        e7: {
+          say: 'Die Dame geht nach g8 und lässt sich schlagen. Sie ist nicht verschenkt: Dein Springer auf h6 bewacht g8, der König kann sie also nicht nehmen. Nur der Turm kann es.',
+          instruction: 'Spiel die Dame nach g8',
+          hint: 'Die Dame auf b3 läuft die Diagonale entlang bis g8.',
+        },
+        e8: {
+          say: 'Der Turm musste schlagen, das war sein einziger legaler Zug. Und dabei ist er genau auf dem Feld gelandet, über das sein König hätte entkommen können.',
+        },
+        e9: {
+          say: 'Schwarz hat den Käfig selbst geschlossen. Mach Schluss.',
+          instruction: 'Finde das Matt',
+          hint: 'Der Springer auf h6 springt nach f7.',
+        },
+        e10: {
+          say: 'Eine Dame für ein Matt. Das heißt Philidors Vermächtnis und ist die älteste überlieferte Kombination des Spiels. Den Reflex solltest du behalten: Hat ein gegnerischer König rochiert und kein Fluchtfeld, such einen Springer.',
+        },
       },
     },
     pieges: {

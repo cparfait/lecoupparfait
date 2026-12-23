@@ -3928,8 +3928,175 @@ export const pl: Traduction = {
       },
     },
     mats: {
+      title: 'Umieć dać mata',
+      description:
+        'Zdobycie hetmana nic nie daje, jeśli nie umiesz dokończyć. Pięć technik, które kończą partię, od mata na ostatniej linii po dwa gońce.',
       'mat-couloir': {
         title: 'Mat na ostatniej linii',
+        summary: 'Najczęstszy mat ze wszystkich. I ten, w który najłatwiej wpaść.',
+        e1: {
+          say: 'Spójrz na czarnego króla. Zrobił roszadę, jest ładnie schowany… tyle że własne piony zamykają mu wszystkie wyjścia. Jest uwięziony w swoim ostatnim rzędzie.',
+        },
+        e2: {
+          say: 'Wieża, która wejdzie do tego rzędu, od razu daje mata. Śmiało.',
+          instruction: 'Znajdź mata w jednym ruchu',
+          hint: 'Wieża idzie na szczyt swojej kolumny.',
+        },
+        e3: {
+          say: 'Szach i mat. Król nie może iść w górę, jest już na samej górze, ani w dół, bo pola zajmują jego piony. To się nazywa mat na ostatniej linii.',
+        },
+        e4: {
+          say: 'Lekarstwo kosztuje jeden ruch: przesunąć piona i otworzyć pole ucieczki. Tutaj czarne zagrały h6 i ich król może teraz wymknąć się na h7.',
+        },
+        e5: {
+          say: 'Niech to będzie nawyk, gdy tylko twoje wieże opuszczą ostatni rząd: daj królowi trochę powietrza. Uratuje ci to partie, które już były wygrane.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Mat schodkowy',
+        summary: 'Dwie wieże, zero liczenia: technika powtarza się aż do mata.',
+        e1: {
+          say: 'Dwie wieże wystarczą, by zamatować samotnego króla, nawet bez pomocy twojego. Zasada: jedna wieża odpycha króla, druga nie pozwala mu wrócić.',
+        },
+        e2: {
+          say: 'Zacznij od szacha wieżą z a2, na siódmym rzędzie. Czarny król będzie musiał iść w górę.',
+          instruction: 'Zagraj wieżą na a7',
+          hint: 'Wieża z a2 idzie w górę na a7.',
+        },
+        e3: {
+          say: 'Czarny król nie ma wyboru, musi iść na ósmy rząd. Wieża na a7 nie pozwala mu już zejść.',
+        },
+        e4: {
+          say: 'Teraz druga wieża daje szacha na ósmym rzędzie. To mat.',
+          instruction: 'Zagraj wieżą na b8',
+          hint: 'Wieża z b1 idzie na samą górę.',
+        },
+        e5: {
+          say: 'To właśnie schodki: wieże na zmianę wspinają się o jeden stopień, król się cofa i w końcu jest przyparty do krawędzi. Żadnego liczenia, tylko metoda. Gdy król zbliża się do jednej z wież, odsyłasz ją na drugi koniec jej rzędu.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mat królem i wieżą',
+        summary: 'Najczęstsza końcówka. Wieża nigdy nie matuje sama: wszystko zależy od króla.',
+        e1: {
+          say: 'Król i wieża przeciw samotnemu królowi. Wieża nigdy nie da mata sama: próbuj, ile chcesz, zawsze zabraknie jednego pola. Pracę wykonuje twój król, wieża zadaje tylko ostatni cios.',
+        },
+        e2: {
+          say: 'Metoda ma trzy etapy. Wieża odcina rząd, żeby czarny król nie mógł zejść. Twój król idzie w górę, do niej. A gdy dwa króle staną naprzeciw siebie, wieża daje mata.',
+        },
+        e3: {
+          say: 'Oto pozycja, którą trzeba rozpoznać, i jedyna, którą trzeba zapamiętać. Dwa króle stoją naprzeciw siebie, a między nimi jest jedno pole. Twój król sam zabiera trzy pola przed sobą: d7, e7 i f7. Czarnemu królowi zostają tylko d8 i f8, w jego własnym rzędzie.',
+        },
+        e4: {
+          say: 'A wieża jednym ruchem zabiera cały rząd. Śmiało.',
+          instruction: 'Znajdź mata w jednym ruchu',
+          hint: 'Wieża idzie na szczyt swojej kolumny, jak najdalej od czarnego króla.',
+        },
+        e5: {
+          say: 'Szach i mat. Wieża trzyma d8, e8 i f8; twój król trzyma d7, e7 i f7. Razem sześć pól i ani jednego więcej nie potrzeba.',
+        },
+        e6: {
+          say: 'Pierwszy błąd, i zdecydowanie najczęstszy: za wczesny szach. Tutaj króle nie stoją naprzeciw siebie, są przesunięte. Wieża na h8 dałaby szacha, owszem, ale czarny król uciekłby na c7 i wszystko trzeba by zacząć od nowa.',
+        },
+        e7: {
+          say: 'Nie dawaj więc tego szacha. Najpierw ustaw króla, potem daj mata. Szach, który nie jest matem, nic w tej końcówce nie daje: tylko oddaje królowi przeciwnika wolność.',
+        },
+        e8: {
+          say: 'Drugi błąd, a kosztuje całą partię: postawienie wieży tuż obok króla. Spójrz. Czarny król nie jest szachowany i nie ma żadnego ruchu. To pat. Remis, przy całej wieży przewagi.',
+        },
+        e9: {
+          say: 'Stąd zasada: wieża matuje z drugiej strony szachownicy, nigdy tuż przy królu. Z daleka jest nietykalna i trzyma cały rząd. Z bliska zostaje zbita albo robi remis.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mat hetmanem',
+        summary: 'Najczęstsza końcówka po promocji. Trzeba ją mieć w małym palcu.',
+        e1: {
+          say: 'Król i hetman przeciw samotnemu królowi. Metoda: hetmanem zmniejszasz klatkę wokół króla przeciwnika, a potem przyprowadzasz swojego króla, żeby zadać ostatni cios.',
+        },
+        e2: {
+          say: 'Sztuczka, która pomaga znaleźć pole, a jej nazwa myli: **skok skoczka**. Nie ma tu żadnego skoczka; chodzi o **kształt ruchu**, o literę L. Osiem zaznaczonych pól leży o skok skoczka od czarnego króla. Hetman na jednym z nich zabiera mu prawie wszystko, ale nigdy nie zamyka go całkiem: tak unikasz pata.',
+        },
+        e3: {
+          say: 'Z tych ośmiu pól twój hetman z d1 dosięga tylko czterech: d3, f3, g4 i d7. Wybierz **d3**, dwa pola prosto przed nim.',
+          instruction: 'Zagraj hetmanem na d3',
+          hint: 'Hetman idzie dwa pola w górę swojej kolumny: z d1 na d3.',
+        },
+        e4: {
+          say: 'Zobacz efekt: czarny król miał osiem pól, a teraz ma tylko trzy: e6, f6 i f4. Nie jest szachowany, ale pata nie ma. Powtarzasz to po każdym jego ruchu, a klatka zamyka się sama.',
+        },
+        e5: {
+          say: 'Uwaga na pułapkę: tutaj hetman na f2 stoi tuż przy czarnym królu, ale ruch mają czarne i nie mają żadnego. Pat. Remis. Cały hetman przewagi i żadnej wygranej.',
+        },
+        e6: {
+          say: 'Złota zasada: nigdy nie stawiaj hetmana obok króla przeciwnika, jeśli nie broni go twój własny król. Najpierw go przyprowadź, potem daj mata.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mat dwoma gońcami',
+        summary:
+          'Dwa gońce obok siebie tworzą mur, przez który nie przejdzie żaden król. Trzeba go tylko zobaczyć.',
+        e1: {
+          say: 'Dwa gońce matują samotnego króla i są jedyną parą lekkich figur, której udaje się to zawsze. Zasada: każdy widzi pola tylko jednego koloru, ale razem widzą wszystko.',
+        },
+        e2: {
+          say: 'Mat jest możliwy tylko w rogu albo przy samej krawędzi. Tutaj czarny król jest już na h8, a twój król na g6 zabiera mu g7 i h7. Zostaje mu jedno pole: g8.',
+        },
+        e3: {
+          say: 'A tego pola pilnuje już twój goniec na c4, z drugiego końca swojej przekątnej. Czarny król jest więc zamknięty, choć nie jest szachowany. Brakuje tylko szacha.',
+        },
+        e4: {
+          say: 'Twój drugi goniec, ciemnopolowy, musi tylko wejść na długą przekątną, by dosięgnąć h8.',
+          instruction: 'Zagraj gońcem na c3',
+          hint: 'Goniec z d2 przesuwa się o jedno pole po przekątnej, na c3.',
+        },
+        e5: {
+          say: 'Szach i mat. Oto mur: jeden goniec daje szacha po przekątnej, drugi pilnuje pola ucieczki na sąsiedniej przekątnej, a twój król trzyma dwa pozostałe pola. Wszystkie trzy figury są niezbędne.',
+        },
+        e6: {
+          say: 'Technika w jednym zdaniu: ustaw oba gońce obok siebie, tworzą barierę, której król nie przekroczy, a potem przesuwaj barierę ku krawędzi, z królem za nią. Nigdy nie rozdzielaj gońców: na tym polega cały sekret.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Mat zduszony',
+        summary:
+          'Skoczek matuje króla, którego zamknęły jego własne figury. Najpiękniejszy mat w tej grze.',
+        e1: {
+          say: 'Spójrz na czarnego króla. Zrobił roszadę, jest bezpieczny i jest zamknięty: przez własną wieżę na g8 i własne piony na g7 i h7. Nie ma ani jednego wolnego pola.',
+        },
+        e2: {
+          say: 'Przeciw takiemu królowi liczy się tylko skoczek. Wieżę albo hetmana można zbić lub zasłonić się przed nimi figurą. Przed skoczkiem nie: on skacze i przed jego szachem nigdy nie da się zasłonić.',
+        },
+        e3: {
+          say: 'Skoczek skacze na f7. Stamtąd dosięga h8 i nic nie może go zbić ani stanąć na drodze.',
+          instruction: 'Zagraj skoczkiem na f7',
+          hint: 'Skoczek z g5 robi literę L na f7.',
+        },
+        e4: {
+          say: 'Szach i mat samym skoczkiem. To się nazywa mat zduszony: króla duszą jego właśni obrońcy.',
+        },
+        e5: {
+          say: 'Teraz słynna wersja, w której brakuje jednej rzeczy. Piony wciąż zamykają króla, ale wieża stoi na f8: pole g8 jest wolne. Skoczek na f7 dałby tylko szacha.',
+        },
+        e6: {
+          say: 'Trzeba więc zablokować g8, a jedyną figurą, która może tam wejść, jest twój hetman. Tam go poświęcimy.',
+        },
+        e7: {
+          say: 'Hetman idzie na g8 i daje się zbić. Nie jest to strata: twój skoczek na h6 pilnuje g8, więc król nie może go zbić. Może to zrobić tylko wieża.',
+          instruction: 'Zagraj hetmanem na g8',
+          hint: 'Hetman z b3 przebiega po przekątnej na g8.',
+        },
+        e8: {
+          say: 'Wieża musiała bić, to był jej jedyny dozwolony ruch. I bijąc, stanęła dokładnie na polu, przez które jej król mógł uciec.',
+        },
+        e9: {
+          say: 'Czarne same zamknęły klatkę. Dokończ.',
+          instruction: 'Znajdź mata',
+          hint: 'Skoczek z h6 skacze na f7.',
+        },
+        e10: {
+          say: 'Hetman za mata. To się nazywa dziedzictwo Philidora i jest to najstarsza zapisana kombinacja w tej grze. Odruch do zapamiętania: gdy tylko król przeciwnika jest po roszadzie i nie ma pola ucieczki, szukaj skoczka.',
+        },
       },
     },
     pieges: {

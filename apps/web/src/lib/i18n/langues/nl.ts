@@ -3971,8 +3971,177 @@ export const nl: Traduction = {
       },
     },
     mats: {
+      title: 'Kunnen matzetten',
+      description:
+        'Een dame winnen heeft geen zin als je het niet kunt afmaken. De vijf technieken die een partij beëindigen, van mat op de onderste rij tot de twee lopers.',
       'mat-couloir': {
-        title: 'Mat achter de paaltjes',
+        title: 'Mat op de onderste rij',
+        summary:
+          'Het vaakst voorkomende mat van allemaal. En het mat waar je het makkelijkst in loopt.',
+        e1: {
+          say: 'Kijk naar de zwarte koning. Hij heeft gerokeerd, hij staat netjes beschut… alleen versperren zijn eigen pionnen elke uitgang. Hij zit opgesloten op zijn onderste rij.',
+        },
+        e2: {
+          say: 'Een toren die op die rij komt, geeft meteen mat. Toe maar.',
+          instruction: 'Vind mat in één',
+          hint: 'De toren gaat naar het eind van zijn lijn.',
+        },
+        e3: {
+          say: 'Schaakmat. De koning kan niet omhoog, hij staat al bovenaan, en niet omlaag, want zijn pionnen bezetten de velden. Dat heet mat op de onderste rij.',
+        },
+        e4: {
+          say: 'Het tegengif kost één zet: een pion opspelen om een vluchtveld te maken. Hier heeft zwart h6 gespeeld, en de koning kan nu weg via h7.',
+        },
+        e5: {
+          say: 'Maak er een gewoonte van zodra je torens de onderste rij verlaten: geef je koning lucht. Het redt partijen die je al gewonnen had.',
+        },
+      },
+      'mat-escalier': {
+        title: 'Het trapmat',
+        summary: 'Twee torens, geen rekenwerk: de techniek herhaalt zich tot het mat is.',
+        e1: {
+          say: 'Twee torens zijn genoeg om een kale koning mat te zetten, zelfs zonder hulp van de jouwe. Het principe: de ene toren duwt de koning terug, de andere laat hem niet meer terugkomen.',
+        },
+        e2: {
+          say: 'Begin met schaak door de toren van a2, op de zevende rij. De zwarte koning moet omhoog.',
+          instruction: 'Speel de toren naar a7',
+          hint: 'De toren op a2 gaat omhoog naar a7.',
+        },
+        e3: {
+          say: 'De zwarte koning kan niets anders dan naar de achtste rij gaan. De toren op a7 verbiedt hem nu om terug te komen.',
+        },
+        e4: {
+          say: 'Nu geeft de andere toren schaak op de achtste rij. Dat is mat.',
+          instruction: 'Speel de toren naar b8',
+          hint: 'De toren op b1 gaat helemaal naar boven.',
+        },
+        e5: {
+          say: 'Dat is de trap: de torens klimmen om de beurt een trede, de koning wijkt en raakt uiteindelijk in het nauw. Geen rekenwerk, alleen de methode. Komt de koning dicht bij een toren, dan stuur je die naar het andere eind van zijn rij.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mat met koning en toren',
+        summary:
+          'Het vaakst voorkomende eindspel. Een toren geeft nooit alleen mat: het draait om de koning.',
+        e1: {
+          say: 'Koning en toren tegen een kale koning. Een toren geeft nooit op eigen kracht mat: probeer zo lang je wilt, je komt altijd één veld tekort. Je koning doet het werk, de toren geeft alleen de laatste klap.',
+        },
+        e2: {
+          say: 'De methode heeft drie stappen. De toren snijdt een rij af zodat de zwarte koning niet terug kan. Jouw koning loopt ernaartoe. En als de twee koningen tegenover elkaar staan, geeft de toren mat.',
+        },
+        e3: {
+          say: 'Dit is de stelling die je moet herkennen, en de enige die je moet onthouden. De twee koningen staan tegenover elkaar, met één veld ertussen. Je koning alleen verbiedt de drie velden voor hem: d7, e7 en f7. De zwarte koning houdt alleen d8 en f8 over, op zijn eigen rij.',
+        },
+        e4: {
+          say: 'En een toren pakt in één zet een hele rij. Toe maar.',
+          instruction: 'Vind mat in één',
+          hint: 'De toren gaat naar het eind van zijn lijn, zo ver mogelijk van de zwarte koning.',
+        },
+        e5: {
+          say: "Schaakmat. De toren houdt d8, e8 en f8; je koning houdt d7, e7 en f7. Zes velden met z'n tweeën, en er is er niet één meer nodig.",
+        },
+        e6: {
+          say: 'De eerste fout, en verreweg de meest gemaakte: te vroeg schaak geven. Hier staan de koningen niet tegenover elkaar, ze staan verschoven. De toren op h8 zou schaak geven, ja, maar de zwarte koning zou naar c7 lopen en alles moest opnieuw.',
+        },
+        e7: {
+          say: 'Geef dat schaak dus niet. Zet eerst je koning goed, geef daarna mat. Een schaak dat geen mat is, levert in dit eindspel niets op: het geeft de vijandelijke koning alleen zijn vrijheid terug.',
+        },
+        e8: {
+          say: 'De tweede fout, en die kost de hele partij: de toren pal naast de koning zetten. Kijk. De zwarte koning staat niet schaak, en hij heeft geen zet. Dat is pat. Remise, met een hele toren meer.',
+        },
+        e9: {
+          say: 'Vandaar de regel: de toren geeft mat van de andere kant van het bord, nooit vlak naast de koning. Ver weg is hij onaantastbaar en houdt hij de hele rij. Dichtbij wordt hij geslagen of is het remise.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mat met de dame',
+        summary: 'Het vaakst voorkomende eindspel na een promotie. Dat moet je helemaal beheersen.',
+        e1: {
+          say: 'Koning en dame tegen een kale koning. De methode: met de dame maak je de kooi om de vijandelijke koning steeds kleiner, daarna haal je je eigen koning erbij voor de laatste klap.',
+        },
+        e2: {
+          say: 'Een trucje om het veld te vinden, en de naam misleidt: **de paardensprong**. Er is hier geen paard; het gaat om de **vorm van de zet**, de L. De acht gemarkeerde velden liggen een paardensprong van de zwarte koning. Een dame op een daarvan neemt hem bijna alles af, zonder hem ooit helemaal op te sluiten: zo voorkom je pat.',
+        },
+        e3: {
+          say: 'Van die acht velden bereikt je dame op d1 er maar vier: d3, f3, g4 en d7. Neem **d3**, twee velden recht voor haar.',
+          instruction: 'Speel de dame naar d3',
+          hint: 'De dame gaat twee velden omhoog over haar lijn: van d1 naar d3.',
+        },
+        e4: {
+          say: 'Kijk naar het resultaat: de zwarte koning had acht velden, nu nog maar drie: e6, f6 en f4. En hij staat niet schaak, maar het is geen pat. Je herhaalt dit bij elke zet van hem, en de kooi sluit zich vanzelf.',
+        },
+        e5: {
+          say: 'Pas op voor de valstrik: hier staat de dame op f2 pal tegen de zwarte koning, maar zwart is aan zet en heeft er geen een. Pat. Remise. Een hele dame meer, en geen winst.',
+        },
+        e6: {
+          say: 'De gouden regel: zet je dame nooit naast de vijandelijke koning als je eigen koning haar niet dekt. Haal hem er eerst bij, geef daarna mat.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mat met de twee lopers',
+        summary:
+          'Twee lopers naast elkaar vormen een muur waar geen koning doorheen komt. Je moet hem alleen zien.',
+        e1: {
+          say: 'Twee lopers zetten een kale koning mat, en ze zijn het enige paar lichte stukken dat het altijd voor elkaar krijgt. Het principe: elk ziet maar één kleur velden, maar samen zien ze alles.',
+        },
+        e2: {
+          say: 'Mat lukt alleen in een hoek of vlak langs een rand. Hier staat de zwarte koning al op h8, en jouw koning op g6 verbiedt hem g7 en h7. Hij houdt één veld over: g8.',
+        },
+        e3: {
+          say: 'En dat veld wordt al bewaakt door je loper op c4, vanaf het andere eind van zijn diagonaal. De zwarte koning zit dus opgesloten zonder schaak te staan. Alleen het schaak ontbreekt nog.',
+        },
+        e4: {
+          say: 'Je tweede loper, die van de donkere velden, hoeft alleen maar op de lange diagonaal te komen om h8 te raken.',
+          instruction: 'Speel de loper naar c3',
+          hint: 'De loper op d2 gaat één veld verder op de diagonaal, naar c3.',
+        },
+        e5: {
+          say: 'Schaakmat. Daar is de muur: de ene loper geeft schaak over een diagonaal, de andere dekt het vluchtveld op de diagonaal ernaast, en je koning houdt de twee velden die overblijven. Alle drie de stukken zijn onmisbaar.',
+        },
+        e6: {
+          say: 'De techniek in één zin: zet je twee lopers naast elkaar, ze vormen een barrière waar de koning niet over komt, en schuif de barrière dan naar een rand met je koning erachter. Haal de lopers nooit uit elkaar: dat is het hele geheim.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'Het stikmat',
+        summary:
+          'Een paard zet een koning mat die door zijn eigen stukken is opgesloten. Het mooiste mat van het spel.',
+        e1: {
+          say: 'Kijk naar de zwarte koning. Hij heeft gerokeerd, hij staat veilig, en hij zit opgesloten: door zijn eigen toren op g8 en zijn eigen pionnen op g7 en h7. Hij heeft geen enkel vrij veld.',
+        },
+        e2: {
+          say: "Tegen zo'n koning telt alleen het paard. Een toren of een dame kun je slaan, of tegenhouden met een stuk ertussen. Een paard niet: het springt, en zijn schaak is nooit tegen te houden.",
+        },
+        e3: {
+          say: 'Het paard springt naar f7. Vandaar raakt het h8, en niets kan het slaan of ertussen komen.',
+          instruction: 'Speel het paard naar f7',
+          hint: 'Het paard op g5 maakt een L naar f7.',
+        },
+        e4: {
+          say: 'Schaakmat met een paard en verder niets. Dat heet stikmat: de koning stikt tussen zijn eigen verdedigers.',
+        },
+        e5: {
+          say: 'Nu de beroemde versie, en daar ontbreekt iets aan. De pionnen sluiten de koning nog steeds in, maar de toren staat op f8: het veld g8 is vrij. Het paard op f7 zou alleen maar schaak geven.',
+        },
+        e6: {
+          say: 'g8 moet dus geblokkeerd worden, en het enige stuk dat daarheen kan, is je dame. We gaan haar daar offeren.',
+        },
+        e7: {
+          say: 'De dame gaat naar g8 en laat zich slaan. Ze is niet zomaar weg: je paard op h6 bewaakt g8, dus de koning kan haar niet slaan. Alleen de toren kan dat.',
+          instruction: 'Speel de dame naar g8',
+          hint: 'De dame op b3 loopt over de diagonaal naar g8.',
+        },
+        e8: {
+          say: 'De toren moest slaan, het was de enige legale zet. En daardoor staat hij precies op het veld waarlangs zijn koning had kunnen ontsnappen.',
+        },
+        e9: {
+          say: 'Zwart heeft de kooi zelf gesloten. Maak het af.',
+          instruction: 'Vind het mat',
+          hint: 'Het paard op h6 springt naar f7.',
+        },
+        e10: {
+          say: 'Een dame voor een mat. Het heet de erfenis van Philidor, en het is de oudste opgetekende combinatie van het spel. De reflex om te onthouden: heeft een vijandelijke koning gerokeerd en geen vluchtveld, zoek dan een paard.',
+        },
       },
     },
     pieges: {

@@ -3976,8 +3976,175 @@ export const es: Traduction = {
       },
     },
     mats: {
+      title: 'Saber dar mate',
+      description:
+        'Ganar una dama no sirve de nada si no sabes rematar. Las cinco técnicas que terminan una partida, del mate del pasillo a los dos alfiles.',
       'mat-couloir': {
         title: 'El mate del pasillo',
+        summary: 'El mate más frecuente de todos. Y en el que es más fácil caer.',
+        e1: {
+          say: 'Mira el rey negro. Se ha enrocado, está bien resguardado… solo que sus propios peones le cierran todas las salidas. Está encerrado en su última fila.',
+        },
+        e2: {
+          say: 'Una torre que llega a esa fila da mate al instante. Adelante.',
+          instruction: 'Encuentra el mate en una',
+          hint: 'La torre va a lo alto de su columna.',
+        },
+        e3: {
+          say: 'Jaque mate. El rey no puede subir, ya está arriba del todo, y no puede bajar, sus peones ocupan las casillas. Eso se llama mate del pasillo.',
+        },
+        e4: {
+          say: 'El remedio cuesta una jugada: avanzar un peón para abrir una casilla de escape. Aquí las negras han jugado h6, y ahora su rey puede salir por h7.',
+        },
+        e5: {
+          say: 'Conviértelo en costumbre en cuanto tus torres dejen la última fila: dale aire a tu rey. Te salvará partidas que ya tenías ganadas.',
+        },
+      },
+      'mat-escalier': {
+        title: 'El mate de la escalera',
+        summary: 'Dos torres, ningún cálculo: la técnica se repite hasta el mate.',
+        e1: {
+          say: 'Dos torres bastan para dar mate a un rey solo, sin siquiera la ayuda del tuyo. El principio: una torre empuja al rey, la otra le impide volver.',
+        },
+        e2: {
+          say: 'Empieza dando jaque con la torre de a2, en la séptima fila. El rey negro tendrá que subir.',
+          instruction: 'Juega la torre a a7',
+          hint: 'La torre de a2 sube a a7.',
+        },
+        e3: {
+          say: 'El rey negro no tiene más remedio que subir a la octava fila. La torre de a7 ya le prohíbe bajar.',
+        },
+        e4: {
+          say: 'Ahora la otra torre viene a dar jaque en la octava fila. Es mate.',
+          instruction: 'Juega la torre a b8',
+          hint: 'La torre de b1 sube hasta arriba del todo.',
+        },
+        e5: {
+          say: 'Esa es la escalera: las torres suben un peldaño cada una por turno, el rey retrocede y acaba acorralado. Ningún cálculo, solo el método. Cuando el rey se acerca a una torre, la mandas al otro extremo de su fila.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mate con rey y torre',
+        summary: 'El final más frecuente. Una torre nunca da mate sola: todo depende del rey.',
+        e1: {
+          say: 'Rey y torre contra rey solo. Una torre nunca da mate por sí sola: por mucho que lo intentes, siempre te faltará una casilla. El trabajo lo hace tu rey; la torre solo da el golpe final.',
+        },
+        e2: {
+          say: 'El método tiene tres etapas. La torre corta una fila para que el rey negro no vuelva a bajar. Tu rey sube a reunirse con ella. Y cuando los dos reyes quedan frente a frente, la torre da mate.',
+        },
+        e3: {
+          say: 'Esta es la posición que hay que reconocer, y la única que hay que recordar. Los dos reyes están frente a frente, separados por una casilla. Tu rey solo ya prohíbe las tres casillas que tiene delante: d7, e7 y f7. Al rey negro solo le quedan d8 y f8, en su propia fila.',
+        },
+        e4: {
+          say: 'Y una torre toma una fila entera en una jugada. Adelante.',
+          instruction: 'Encuentra el mate en una',
+          hint: 'La torre va a lo alto de su columna, lo más lejos posible del rey negro.',
+        },
+        e5: {
+          say: 'Jaque mate. La torre controla d8, e8 y f8; tu rey controla d7, e7 y f7. Seis casillas entre los dos, y no hace falta ni una más.',
+        },
+        e6: {
+          say: 'El primer error, y con diferencia el más común: dar jaque demasiado pronto. Aquí los reyes no están frente a frente, están desplazados. La torre en h8 daría jaque, sí, pero el rey negro escaparía a c7 y habría que empezar de nuevo.',
+        },
+        e7: {
+          say: 'Así que no des ese jaque. Primero coloca tu rey, y luego da mate. En este final, un jaque que no es mate no consigue nada: solo le devuelve la libertad al rey enemigo.',
+        },
+        e8: {
+          say: 'El segundo error, y cuesta la partida entera: poner la torre justo al lado del rey. Mira. El rey negro no está en jaque y no tiene ninguna jugada. Es ahogado. Tablas, con una torre entera de más.',
+        },
+        e9: {
+          say: 'De ahí la regla: la torre da mate desde el otro lado del tablero, nunca pegada al rey. Lejos es intocable y controla toda la fila. Cerca, se la comen o hace tablas.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mate con la dama',
+        summary: 'El final más frecuente después de una promoción. Hay que dominarlo por completo.',
+        e1: {
+          say: 'Rey y dama contra rey solo. El método: con la dama vas encogiendo la jaula alrededor del rey enemigo, y luego acercas tu rey para dar el golpe final.',
+        },
+        e2: {
+          say: 'Un truco para encontrar la casilla, y su nombre engaña: **el salto de caballo**. Aquí no hay ningún caballo; hablamos de la **forma del movimiento**, la L. Las ocho casillas marcadas están a un salto de caballo del rey negro. Una dama en una de ellas le quita casi todo sin encerrarlo nunca del todo: eso es lo que evita el ahogado.',
+        },
+        e3: {
+          say: 'De esas ocho casillas, tu dama de d1 solo alcanza cuatro: d3, f3, g4 y d7. Elige **d3**, dos casillas justo delante de ella.',
+          instruction: 'Juega la dama a d3',
+          hint: 'La dama sube dos casillas por su columna: de d1 a d3.',
+        },
+        e4: {
+          say: 'Mira el resultado: el rey negro tenía ocho casillas y ahora solo tiene tres: e6, f6 y f4. Y no está en jaque, pero tampoco ahogado. Repites la operación cada vez que se mueve, y la jaula se cierra sola.',
+        },
+        e5: {
+          say: 'Cuidado con la trampa: aquí la dama en f2 está pegada al rey negro, pero juegan las negras y no tienen ninguna jugada. Ahogado. Tablas. Una dama entera de más, y ninguna victoria.',
+        },
+        e6: {
+          say: 'La regla de oro: nunca pongas tu dama junto al rey enemigo si tu propio rey no la defiende. Primero acércalo, después da mate.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mate con los dos alfiles',
+        summary:
+          'Dos alfiles, uno al lado del otro, forman un muro que ningún rey atraviesa. Pero hay que verlo.',
+        e1: {
+          say: 'Dos alfiles dan mate a un rey solo, y son la única pareja de piezas menores que lo consigue siempre. El principio: cada uno ve un solo color de casillas, pero juntos lo ven todo.',
+        },
+        e2: {
+          say: 'El mate solo llega en una esquina o pegado a un borde. Aquí el rey negro ya está en h8, y tu rey en g6 le prohíbe g7 y h7. Le queda una casilla: g8.',
+        },
+        e3: {
+          say: 'Y esa casilla ya la vigila tu alfil de c4, desde el otro extremo de su diagonal. Así que el rey negro está encerrado sin estar en jaque. Solo falta el jaque.',
+        },
+        e4: {
+          say: 'A tu segundo alfil, el de casillas oscuras, le basta con entrar en la gran diagonal para tocar h8.',
+          instruction: 'Juega el alfil a c3',
+          hint: 'El alfil de d2 retrocede una casilla en la diagonal, a c3.',
+        },
+        e5: {
+          say: 'Jaque mate. Ahí está el muro: un alfil da el jaque por una diagonal, el otro cubre la casilla de escape en la diagonal vecina, y tu rey controla las dos casillas que quedan. Las tres piezas son indispensables.',
+        },
+        e6: {
+          say: 'La técnica en una frase: pon los dos alfiles uno junto al otro, forman una barrera que el rey no puede cruzar, y haz avanzar la barrera hacia un borde con tu rey detrás. No separes nunca los alfiles: ahí está todo el secreto.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'El mate de la coz',
+        summary:
+          'Un caballo da mate a un rey encerrado por sus propias piezas. El más bonito del juego.',
+        e1: {
+          say: 'Mira el rey negro. Se ha enrocado, está a salvo, y está encerrado: por su propia torre en g8 y sus propios peones en g7 y h7. No tiene ni una casilla libre.',
+        },
+        e2: {
+          say: 'Contra un rey así, el caballo es la única pieza que cuenta. A una torre o a una dama se las puede capturar, o taparlas con una pieza en medio. A un caballo no: salta, y su jaque nunca se puede tapar.',
+        },
+        e3: {
+          say: 'El caballo salta a f7. Desde ahí toca h8, y nada puede capturarlo ni ponerse en medio.',
+          instruction: 'Juega el caballo a f7',
+          hint: 'El caballo de g5 hace una L hasta f7.',
+        },
+        e4: {
+          say: 'Jaque mate con un caballo y nada más. Eso es el mate de la coz, o mate ahogado: el rey muere asfixiado por sus propios defensores.',
+        },
+        e5: {
+          say: 'Ahora la versión famosa, a la que le falta una cosa. Los peones siguen encerrando al rey, pero la torre está en f8: la casilla g8 está libre. El caballo en f7 sería solo un jaque.',
+        },
+        e6: {
+          say: 'Así que hay que bloquear g8, y la única pieza que puede ir allí es tu dama. Vamos a sacrificarla.',
+        },
+        e7: {
+          say: 'La dama va a g8 y se deja tomar. No está perdida: tu caballo de h6 vigila g8, así que el rey no puede comérsela. Solo la torre puede.',
+          instruction: 'Juega la dama a g8',
+          hint: 'La dama de b3 recorre la diagonal hasta g8.',
+        },
+        e8: {
+          say: 'La torre ha tenido que tomar: era su única jugada legal. Y al tomar ha quedado justo en la casilla por la que su rey habría podido escapar.',
+        },
+        e9: {
+          say: 'Las propias negras han cerrado la jaula. Remata.',
+          instruction: 'Encuentra el mate',
+          hint: 'El caballo de h6 salta a f7.',
+        },
+        e10: {
+          say: 'Una dama a cambio de un mate. Se llama el legado de Philidor, y es la combinación más antigua registrada del juego. El reflejo que conviene guardar: en cuanto un rey enemigo está enrocado y sin casilla de escape, busca un caballo.',
+        },
       },
     },
     pieges: {

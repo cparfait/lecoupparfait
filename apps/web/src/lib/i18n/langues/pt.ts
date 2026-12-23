@@ -3959,8 +3959,175 @@ export const pt: Traduction = {
       },
     },
     mats: {
+      title: 'Saber dar mate',
+      description:
+        'Ganhar uma dama não adianta nada se você não sabe concluir. As cinco técnicas que encerram uma partida, do mate do corredor aos dois bispos.',
       'mat-couloir': {
         title: 'O mate do corredor',
+        summary: 'O mate mais frequente de todos. E aquele em que é mais fácil cair.',
+        e1: {
+          say: 'Olhe o rei preto. Ele rocou, está bem abrigado… só que os próprios peões fecham todas as saídas. Está preso na sua última fileira.',
+        },
+        e2: {
+          say: 'Uma torre que chega a essa fileira dá mate na hora. Vá em frente.',
+          instruction: 'Encontre o mate em um',
+          hint: 'A torre vai ao topo da coluna.',
+        },
+        e3: {
+          say: 'Xeque-mate. O rei não pode subir, já está no topo, e não pode descer, seus peões ocupam as casas. Isso se chama mate do corredor.',
+        },
+        e4: {
+          say: 'O remédio custa um lance: avançar um peão para abrir uma casa de fuga. Aqui as pretas jogaram h6, e agora o rei pode escapar por h7.',
+        },
+        e5: {
+          say: 'Faça disso um hábito assim que suas torres saírem da última fileira: dê ar ao seu rei. Isso vai salvar partidas que você já tinha ganho.',
+        },
+      },
+      'mat-escalier': {
+        title: 'O mate da escada',
+        summary: 'Duas torres, nenhum cálculo: a técnica se repete até o mate.',
+        e1: {
+          say: 'Duas torres bastam para dar mate a um rei sozinho, sem nem precisar da ajuda do seu. O princípio: uma torre empurra o rei, a outra impede que ele volte.',
+        },
+        e2: {
+          say: 'Comece dando xeque com a torre de a2, na sétima fileira. O rei preto vai ter que subir.',
+          instruction: 'Jogue a torre em a7',
+          hint: 'A torre de a2 sobe até a7.',
+        },
+        e3: {
+          say: 'O rei preto só pode subir para a oitava fileira. A torre em a7 agora o proíbe de descer de volta.',
+        },
+        e4: {
+          say: 'Agora a outra torre vem dar xeque na oitava fileira. É mate.',
+          instruction: 'Jogue a torre em b8',
+          hint: 'A torre de b1 vai até o topo.',
+        },
+        e5: {
+          say: 'Essa é a escada: as torres sobem um degrau de cada vez, em turnos, o rei recua e acaba encurralado. Nenhum cálculo, só o método. Quando o rei chega perto de uma torre, você a manda para a outra ponta da fileira.',
+        },
+      },
+      'mat-tour-roi': {
+        title: 'Mate com rei e torre',
+        summary: 'O final mais frequente. Uma torre nunca dá mate sozinha: tudo depende do rei.',
+        e1: {
+          say: 'Rei e torre contra rei sozinho. Uma torre nunca dá mate por conta própria: tente quanto quiser, sempre vai faltar uma casa. Quem faz o trabalho é o seu rei, a torre só dá o golpe final.',
+        },
+        e2: {
+          say: 'O método tem três etapas. A torre corta uma fileira para impedir o rei preto de descer de volta. Seu rei sobe até ela. E quando os dois reis ficam frente a frente, a torre dá mate.',
+        },
+        e3: {
+          say: 'Esta é a posição que você precisa reconhecer, e a única que precisa guardar. Os dois reis estão frente a frente, com uma casa entre eles. Seu rei sozinho proíbe as três casas à frente dele: d7, e7 e f7. Ao rei preto só restam d8 e f8, na própria fileira.',
+        },
+        e4: {
+          say: 'E uma torre toma uma fileira inteira num lance. Vá em frente.',
+          instruction: 'Encontre o mate em um',
+          hint: 'A torre vai ao topo da coluna, o mais longe possível do rei preto.',
+        },
+        e5: {
+          say: 'Xeque-mate. A torre controla d8, e8 e f8; seu rei controla d7, e7 e f7. Seis casas entre os dois, e não é preciso nem uma a mais.',
+        },
+        e6: {
+          say: 'O primeiro erro, e de longe o mais comum: dar xeque cedo demais. Aqui os reis não estão frente a frente, estão desencontrados. A torre em h8 daria xeque, sim, mas o rei preto fugiria para c7 e seria preciso refazer tudo.',
+        },
+        e7: {
+          say: 'Então não dê esse xeque. Primeiro coloque seu rei no lugar, depois dê mate. Neste final, um xeque que não é mate não consegue nada: só devolve a liberdade ao rei inimigo.',
+        },
+        e8: {
+          say: 'O segundo erro, e custa a partida inteira: colocar a torre bem ao lado do rei. Olhe. O rei preto não está em xeque e não tem nenhum lance. É afogamento. Empate, com uma torre inteira a mais.',
+        },
+        e9: {
+          say: 'Daí a regra: a torre dá mate do outro lado do tabuleiro, nunca ao lado do rei. De longe ela é intocável e controla a fileira toda. De perto, é comida ou empata.',
+        },
+      },
+      'mat-dame-roi': {
+        title: 'Mate com a dama',
+        summary:
+          'O final mais frequente depois de uma promoção. Precisa ser dominado por completo.',
+        e1: {
+          say: 'Rei e dama contra rei sozinho. O método: com a dama você encolhe a jaula em volta do rei inimigo, depois aproxima seu próprio rei para dar o golpe final.',
+        },
+        e2: {
+          say: 'Um truque para achar a casa, e o nome engana: **o salto do cavalo**. Não há cavalo nenhum aqui; estamos falando da **forma do movimento**, o L. As oito casas marcadas estão a um salto de cavalo do rei preto. Uma dama em uma delas tira quase tudo dele, sem nunca prendê-lo por completo: é isso que evita o afogamento.',
+        },
+        e3: {
+          say: 'Dessas oito casas, sua dama em d1 alcança só quatro: d3, f3, g4 e d7. Escolha **d3**, duas casas bem à frente dela.',
+          instruction: 'Jogue a dama em d3',
+          hint: 'A dama sobe duas casas na coluna: de d1 a d3.',
+        },
+        e4: {
+          say: 'Veja o resultado: o rei preto tinha oito casas, agora só tem três: e6, f6 e f4. E não está em xeque, mas também não é afogamento. Você repete a operação cada vez que ele se move, e a jaula se fecha sozinha.',
+        },
+        e5: {
+          say: 'Cuidado com a armadilha: aqui a dama em f2 está colada ao rei preto, mas é a vez das pretas e elas não têm nenhum lance. Afogamento. Empate. Uma dama inteira a mais, e nenhuma vitória.',
+        },
+        e6: {
+          say: 'A regra de ouro: nunca coloque sua dama ao lado do rei inimigo se o seu próprio rei não a defende. Aproxime-o primeiro, dê mate depois.',
+        },
+      },
+      'mat-deux-fous': {
+        title: 'Mate com os dois bispos',
+        summary:
+          'Dois bispos lado a lado formam um muro que nenhum rei atravessa. Mas é preciso enxergá-lo.',
+        e1: {
+          say: 'Dois bispos dão mate a um rei sozinho, e são a única dupla de peças menores que consegue isso sempre. O princípio: cada um vê uma só cor de casas, mas juntos veem tudo.',
+        },
+        e2: {
+          say: 'O mate só acontece num canto ou bem na borda. Aqui o rei preto já está em h8, e seu rei em g6 proíbe g7 e h7. Resta uma casa: g8.',
+        },
+        e3: {
+          say: 'E essa casa já é vigiada pelo seu bispo em c4, lá da outra ponta da diagonal. Então o rei preto está preso sem estar em xeque. Só falta o xeque.',
+        },
+        e4: {
+          say: 'Ao seu segundo bispo, o das casas escuras, basta entrar na grande diagonal para tocar h8.',
+          instruction: 'Jogue o bispo em c3',
+          hint: 'O bispo de d2 anda uma casa na diagonal, até c3.',
+        },
+        e5: {
+          say: 'Xeque-mate. Aí está o muro: um bispo dá o xeque por uma diagonal, o outro cobre a casa de fuga na diagonal vizinha, e seu rei controla as duas casas que restam. As três peças são indispensáveis.',
+        },
+        e6: {
+          say: 'A técnica em uma frase: coloque seus dois bispos lado a lado, eles formam uma barreira que o rei não atravessa, e depois avance a barreira até uma borda com seu rei atrás. Nunca separe os bispos: esse é todo o segredo.',
+        },
+      },
+      'mat-etouffe': {
+        title: 'O mate sufocado',
+        summary: 'Um cavalo dá mate a um rei preso pelas próprias peças. O mais bonito do jogo.',
+        e1: {
+          say: 'Olhe o rei preto. Ele rocou, está seguro, e está preso: pela própria torre em g8 e pelos próprios peões em g7 e h7. Não tem uma única casa livre.',
+        },
+        e2: {
+          say: 'Contra um rei assim, o cavalo é a única peça que conta. Uma torre ou uma dama podem ser capturadas, ou bloqueadas por uma peça no meio. Um cavalo não: ele pula, e seu xeque nunca pode ser bloqueado.',
+        },
+        e3: {
+          say: 'O cavalo pula para f7. De lá ele toca h8, e nada pode capturá-lo nem entrar no meio.',
+          instruction: 'Jogue o cavalo em f7',
+          hint: 'O cavalo de g5 faz um L até f7.',
+        },
+        e4: {
+          say: 'Xeque-mate com um cavalo e mais nada. Isso se chama mate sufocado: o rei morre sufocado pelos próprios defensores.',
+        },
+        e5: {
+          say: 'Agora a versão famosa, à qual falta uma coisa. Os peões ainda prendem o rei, mas a torre está em f8: a casa g8 está livre. O cavalo em f7 seria só um xeque.',
+        },
+        e6: {
+          say: 'Então é preciso bloquear g8, e a única peça que pode ir lá é a sua dama. Vamos sacrificá-la ali.',
+        },
+        e7: {
+          say: 'A dama vai para g8 e se deixa tomar. Não é de graça: seu cavalo em h6 vigia g8, então o rei não pode comê-la. Só a torre pode.',
+          instruction: 'Jogue a dama em g8',
+          hint: 'A dama de b3 percorre a diagonal até g8.',
+        },
+        e8: {
+          say: 'A torre teve que tomar: era o único lance legal. E, ao tomar, foi parar exatamente na casa por onde o rei poderia escapar.',
+        },
+        e9: {
+          say: 'As próprias pretas fecharam a jaula. Conclua.',
+          instruction: 'Encontre o mate',
+          hint: 'O cavalo de h6 pula para f7.',
+        },
+        e10: {
+          say: 'Uma dama por um mate. Chama-se legado de Philidor, e é a combinação mais antiga registrada no jogo. O reflexo a guardar: assim que um rei inimigo rocou e não tem casa de fuga, procure um cavalo.',
+        },
       },
     },
     pieges: {
