@@ -4155,26 +4155,253 @@ export const it: Traduction = {
         theme: 'Pezzo intrappolato',
       },
     },
+    ouverture: {
+      title: 'Aprire bene',
+      description:
+        'Bastano tre principi per giocare come si deve le prime dieci mosse di qualsiasi partita, senza imparare a memoria nemmeno una variante.',
+      'principes-ouverture': {
+        title: 'I tre principi',
+        summary: 'Centro, sviluppo, sicurezza del re. Tutto il resto viene da qui.',
+        e1: {
+          say: "L'apertura ha tre scopi, e solo tre. Occupare il centro. Far uscire i pezzi. Mettere il re al sicuro. Se le tue prime dieci mosse servono a questi tre fini, stai giocando bene.",
+        },
+        e2: {
+          say: 'Primo principio: il centro. Avanza di due case un pedone centrale. Gioca e4.',
+          instruction: 'Gioca il pedone in e4',
+          hint: 'Il pedone in e2 avanza di due case.',
+        },
+        e3: {
+          say: 'Ottimo. Quel pedone controlla d5 e f5, e libera la diagonale del tuo alfiere e quella della tua donna. Una mossa, tre vantaggi.',
+        },
+        e4: {
+          say: 'Secondo principio: lo sviluppo. Fai uscire un pezzo leggero verso il centro. Il cavallo in f3 è la mossa più naturale: attacca già il pedone in e5.',
+          instruction: 'Gioca il cavallo in f3',
+          hint: 'Il cavallo in g1 salta in f3.',
+        },
+        e5: {
+          say: "Continua così: fai uscire l'alfiere. In c4 punta f7, il punto più debole del campo nero a inizio partita.",
+          instruction: "Gioca l'alfiere in c4",
+          hint: "L'alfiere in f1 esce lungo la diagonale.",
+        },
+        e6: {
+          say: "Terzo principio: la sicurezza. I due pezzi sull'ala di re sono fuori, quindi puoi arroccare. Fallo adesso.",
+          instruction: 'Arrocca corto',
+          hint: 'Prendi il re e mettilo in g1.',
+        },
+        e7: {
+          say: "In quattro mosse hai un pedone al centro, due pezzi sviluppati e il re al sicuro. È un'apertura perfetta, e non hai imparato nulla a memoria.",
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'I quattro errori classici',
+        summary: "Quello che fanno tutti all'inizio, e perché costa così caro.",
+        e1: {
+          say: 'Errore numero uno: portare fuori la donna troppo presto. È una tentazione, è potente. Vediamo cosa succede.',
+        },
+        e2: {
+          say: 'Il Bianco gioca la donna in h5. Minaccia matto in f7, ma il Nero para facilmente e poi la insegue mentre sviluppa i pezzi guadagnando tempo.',
+        },
+        e3: {
+          say: 'Il Nero fa uscire un cavallo e intanto difende. Il Nero si sviluppa, il Bianco no. Ogni mossa che insegue la donna fa guadagnare un tempo.',
+        },
+        e4: {
+          say: 'Errore numero due: muovere due volte lo stesso pezzo in apertura. Ogni mossa dovrebbe far uscire un pezzo **nuovo**. Ci sono otto pezzi da sviluppare e solo una decina di mosse per farlo.',
+        },
+        e5: {
+          say: "Errore numero tre: mosse di pedone inutili sulle ali. a3 e h3 non sviluppano nulla, non prendono il centro e indeboliscono un po' la posizione. Due mosse sprecate.",
+        },
+        e6: {
+          say: 'Errore numero quattro: muovere il re. Non solo resta al centro, ma perde per sempre il diritto di arroccare. La partita sarà molto scomoda.',
+        },
+        e7: {
+          say: "Ricorda solo questo: un pezzo nuovo a ogni mossa, verso il centro, e l'arrocco prima della decima. Basta questo per evitarti l'ottanta per cento delle cattive aperture.",
+        },
+      },
+    },
     milieu: {
+      title: 'Il mediogioco',
+      description:
+        'I pezzi sono fuori, il re è al sicuro… e adesso? Ecco come trovare un piano invece di giocare a caso.',
       'colonnes-ouvertes': {
         title: 'Le colonne aperte',
+        summary: "Una colonna senza pedoni è un'autostrada. Appartiene alle torri.",
+        e1: {
+          say: "Una colonna aperta è una colonna senza alcun pedone, né bianco né nero. Qui si è appena aperta la colonna d: è la via d'ingresso nel campo nemico.",
+        },
+        e2: {
+          say: 'Mettici la tua torre. Nel mediogioco e nel finale, una torre su una colonna aperta vale molto più di una torre bloccata dietro i suoi pedoni.',
+          instruction: 'Gioca una torre in d1',
+          hint: 'Porta una delle tue torri in d1, dietro la tua donna.',
+        },
+        e3: {
+          say: 'Il principio va oltre: due torri raddoppiate sulla stessa colonna aperta sono quasi irresistibili. E una torre che arriva in settima traversa si divora i pedoni.',
+        },
+        e4: {
+          say: 'Quando nessuna colonna è aperta, cercane una **semiaperta**: nessun pedone tuo, ma uno nemico. Quel pedone diventa un bersaglio fisso.',
+        },
       },
       'avant-poste': {
         title: "L'avamposto",
+        summary: 'Una casa avanzata dove il tuo cavallo è intoccabile. Il sogno di ogni pezzo.',
+        e1: {
+          say: 'Un avamposto è una casa avanzata nel campo nemico, protetta da un tuo pedone, che nessun pedone nemico potrà mai attaccare.',
+        },
+        e2: {
+          say: 'Qui il cavallo in e5 è su un avamposto: nessun pedone nero potrà mai scacciarlo, perché i pedoni neri delle colonne d ed f sono già passati oltre o non ci sono più. Resterà lì tutta la partita.',
+        },
+        e3: {
+          say: 'Un cavallo su un avamposto nel cuore del campo nemico vale spesso una torre. Cerca queste case in modo sistematico: compaiono appena un avversario avanza i pedoni.',
+        },
+      },
+      'securite-roi': {
+        title: 'La sicurezza del re',
+        summary: "Tre pedoni intatti davanti a lui, o arriva l'attacco.",
+        e1: {
+          say: 'Un re arroccato con i tre pedoni intatti davanti è molto difficile da attaccare. È lo schieramento da conservare.',
+        },
+        e2: {
+          say: 'Ogni pedone che avanza davanti al re crea una debolezza permanente. Qui g6 ha indebolito le case f6 e h6, e soprattutto la grande diagonale.',
+        },
+        e3: {
+          say: 'Una regola semplice: avanza i pedoni davanti al tuo re solo se ci sei costretto, oppure per creare una casa di fuga. Ogni spinta è una porta che apri.',
+        },
+        e4: {
+          say: "E il corollario: quando attacchi un re, conta i suoi difensori. Se hai più pezzi all'attacco di quanti difensori ci sono intorno a lui, lancia l'attacco. Altrimenti, prima migliora i tuoi pezzi.",
+        },
       },
     },
     finale: {
+      title: 'I finali',
+      description:
+        'Pochi pezzi, moltissima precisione. È qui che si vincono le partite pari, ed è qui che quasi nessuno nei circoli ha mai studiato qualcosa.',
       'roi-actif': {
         title: 'Il re diventa un pezzo',
+        summary: 'Per tutta la partita si è nascosto. Nel finale va in prima linea.',
+        e1: {
+          say: "Finché ci sono le donne sulla scacchiera, il re si nasconde. Appena spariscono cambia tutto: il re diventa un pezzo d'attacco, forte più o meno come un cavallo.",
+        },
+        e2: {
+          say: 'Nel finale il primo riflesso è sempre lo stesso: centralizza il re. Un re al centro raggiunge entrambe le ali; un re nel suo angolo arriva sempre tardi.',
+        },
+        e3: {
+          say: 'Cammina con il re verso il centro.',
+          instruction: 'Avanza il re',
+          hint: 'Il re fa un passo verso il centro.',
+        },
+        e4: {
+          say: "Chi dimentica di attivare il re nel finale perde posizioni perfettamente difendibili. È probabilmente l'errore più costoso dai 1200 Elo in su.",
+        },
       },
       opposition: {
         title: "L'opposizione",
+        summary: 'Il duello dei re che decide ogni finale di pedoni.',
+        e1: {
+          say: "Due re faccia a faccia, con una casa in mezzo: è l'opposizione. Ed ecco il paradosso: chi **deve** muovere la perde, perché è costretto a cedere terreno.",
+        },
+        e2: {
+          say: "Qui tocca al Bianco, quindi l'opposizione ce l'ha il Nero. Il re bianco dovrà farsi da parte, e il re nero avanzerà.",
+        },
+        e3: {
+          say: "Per questo è decisiva. Re e pedone contro re: se il re che difende mantiene l'opposizione davanti al pedone, la partita è patta. Se la perde, il pedone passa.",
+        },
+        e4: {
+          say: "La tecnica per vincere: spingi il **re** prima del pedone. Il re apre la strada, il pedone segue. Spingere prima il pedone è l'errore classico che trasforma una vittoria in patta.",
+        },
+        e5: {
+          say: 'Ricorda la formula: in un finale di pedoni il re va per primo. Sempre.',
+        },
       },
       'regle-du-carre': {
         title: 'La regola del quadrato',
+        summary: "Un'occhiata ti dice se un re raggiunge un pedone.",
+        e1: {
+          say: "Il tuo pedone in a2 vuole diventare donna. Il re nero in h4 è lontano. Lo raggiunge? C'è un trucco per rispondere in un secondo, senza contare.",
+        },
+        e2: {
+          say: 'Disegna un quadrato con un lato che va dal pedone alla sua casa di promozione. Qui, da a2 ad a8: sei case. Il quadrato è quindi sei per sei, da a2 a f8.',
+        },
+        e3: {
+          say: 'La regola: se il re nemico è **dentro** quel quadrato, o può entrarci, raggiunge il pedone. Se è fuori e tocca a te, il pedone passa.',
+        },
+        e4: {
+          say: 'Qui il re nero è in h4, fuori dal quadrato. Se spingi il pedone, non lo raggiungerà mai. Una regola geometrica, nessun calcolo.',
+        },
+        e5: {
+          say: 'Attenzione: il quadrato si restringe a ogni spinta, ma un pedone che parte dalla seconda traversa può avanzare di due case, quindi in quel caso il quadrato si conta dalla terza traversa.',
+        },
       },
       'pion-passe': {
         title: 'Il pedone passato',
+        summary: 'Nessun pedone nemico può più fermarlo. Nel finale vale oro.',
+        e1: {
+          say: 'Un pedone passato è un pedone che nessun pedone nemico può più fermare: né sulla sua colonna né su quelle vicine. Non gli resta che correre.',
+        },
+        e2: {
+          say: "Nel finale un pedone passato costringe l'avversario a impegnare un pezzo per sorvegliarlo. È un vantaggio enorme, anche se non diventa mai donna.",
+        },
+        e3: {
+          say: 'Meglio ancora: il pedone passato **protetto**, sostenuto da un altro pedone. Il re avversario non può né prenderlo né bloccarlo a lungo.',
+        },
+        e4: {
+          say: 'E la regola di Tarrasch, assolutamente da ricordare: le torri vanno **dietro** ai pedoni passati. Dietro al tuo per spingerlo, dietro a quello avversario per frenarlo.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'I finali di torre',
+        summary:
+          'Philidor per salvare la patta, Lucena per vincere. Le due posizioni da sapere a memoria.',
+        e1: {
+          say: 'Quasi la metà dei finali sono finali di torre, e due posizioni te ne danno il cuore. Ecco la prima, la posizione di Philidor. Difendi con il Nero, con un pedone in meno. Il tuo re è davanti al pedone. La tua torre tiene la tua terza traversa, qui la sesta: il re bianco non può avanzare.',
+        },
+        e2: {
+          say: 'Il Bianco aveva un solo modo di fare progressi: spingere il pedone. Ma ora il suo re non ha più riparo davanti. È il segnale: la tua torre lascia la sesta traversa e scende fino in fondo, per dare scacchi da dietro.',
+          instruction: 'Porta la torre fino in fondo',
+          hint: 'La torre scende lungo la colonna b, il più lontano possibile dal re bianco: in b1.',
+        },
+        e3: {
+          say: 'Il re bianco si avvicina e minaccia matto in a8. Niente panico: scacco da dietro.',
+          instruction: 'Dai scacco sulla colonna f',
+          hint: 'La torre scorre lungo la prima traversa, da b1 a f1: scacco al re bianco.',
+        },
+        e4: {
+          say: 'E continui: scacco, scacco, scacco. Il re bianco non ha dove nascondersi, il suo pedone ora è davanti a lui, non dietro. Se si allontana per sfuggire agli scacchi, il pedone cade. È patta. Ricorda: torre sulla sesta traversa finché il pedone non ci è arrivato, e fino in fondo appena ci arriva.',
+        },
+        e5: {
+          say: 'Seconda posizione, quella di Lucena. Stavolta attacchi tu, con il Bianco. Il tuo pedone è a un passo dalla promozione, con il re davanti. La tua torre impedisce al re nero di attraversare la colonna f. Il problema: il tuo re è chiuso. Se esce, la torre nera lo tormenta di scacchi.',
+        },
+        e6: {
+          say: 'La risposta si chiama costruire il ponte. Prima di far uscire il re, porta la torre sulla quarta traversa. Più tardi farà da riparo.',
+          instruction: 'Porta la torre in f4',
+          hint: 'La torre va da f1 a f4, restando sulla colonna f.',
+        },
+        e7: {
+          say: 'Ora il re esce.',
+          instruction: 'Fai uscire il re in e7',
+          hint: 'Il re va in e7, accanto al suo pedone, che resta protetto.',
+        },
+        e8: {
+          say: 'Scacco. Il tuo re scende verso la torre, a zigzag, senza mai lasciare il pedone.',
+          instruction: 'Gioca il re in d6',
+          hint: 'In d6 il re protegge ancora il pedone in d7.',
+        },
+        e9: {
+          say: 'Un altro scacco. Lo zigzag continua.',
+          instruction: 'Gioca il re in e6',
+          hint: 'In e6 il re protegge ancora il pedone in d7.',
+        },
+        e10: {
+          say: 'Ancora uno. Manca un solo passo.',
+          instruction: 'Gioca il re in d5',
+          hint: 'Il re va in d5. Proprio dietro, la casa d4 è sulla traversa della tua torre.',
+        },
+        e11: {
+          say: 'Ecco perché la torre aspettava sulla quarta traversa. Mettila in mezzo: è il ponte. Protetta dal re, ferma gli scacchi per sempre.',
+          instruction: 'Metti in mezzo la torre in d4',
+          hint: 'La torre scorre da f4 a d4, tra il tuo re e la torre nera.',
+        },
+        e12: {
+          say: 'Niente più scacchi: il pedone diventa donna. Ricorda i due metodi. In difesa, Philidor: torre sulla sesta traversa, poi fino in fondo appena il pedone avanza. In attacco, Lucena: torre sulla quarta traversa, poi il re esce, e la torre fa il ponte.',
+        },
       },
     },
     tactique: {

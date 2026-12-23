@@ -4149,26 +4149,253 @@ export const nl: Traduction = {
         theme: 'Ingesloten stuk',
       },
     },
+    ouverture: {
+      title: 'Goed openen',
+      description:
+        'Drie principes zijn genoeg om de eerste tien zetten van elke partij netjes te spelen, zonder één variant uit je hoofd te leren.',
+      'principes-ouverture': {
+        title: 'De drie principes',
+        summary: 'Centrum, ontwikkeling, koningsveiligheid. Al het andere volgt daaruit.',
+        e1: {
+          say: 'De opening heeft drie doelen, en maar drie. Het centrum bezetten. Je stukken naar buiten brengen. Je koning in veiligheid brengen. Dienen je eerste tien zetten die drie doelen, dan speel je goed.',
+        },
+        e2: {
+          say: 'Eerste principe: het centrum. Speel een centrumpion twee velden op. Speel e4.',
+          instruction: 'Speel de pion naar e4',
+          hint: 'De pion op e2 gaat twee velden vooruit.',
+        },
+        e3: {
+          say: 'Uitstekend. Die pion beheerst d5 en f5, en maakt de diagonaal vrij van je loper en van je dame. Eén zet, drie voordelen.',
+        },
+        e4: {
+          say: 'Tweede principe: ontwikkeling. Breng een licht stuk naar buiten, richting het centrum. Het paard naar f3 is de natuurlijkste zet: het valt meteen de pion op e5 aan.',
+          instruction: 'Speel het paard naar f3',
+          hint: 'Het paard op g1 springt naar f3.',
+        },
+        e5: {
+          say: 'Ga zo door: breng je loper naar buiten. Op c4 mikt hij op f7, het zwakste punt van zwart in het begin van de partij.',
+          instruction: 'Speel de loper naar c4',
+          hint: 'De loper op f1 komt over de diagonaal naar buiten.',
+        },
+        e6: {
+          say: 'Derde principe: veiligheid. Je twee stukken op de koningsvleugel zijn eruit, dus je kunt rokeren. Doe het nu.',
+          instruction: 'Rokeer kort',
+          hint: 'Pak de koning en zet hem op g1.',
+        },
+        e7: {
+          say: 'In vier zetten heb je een pion in het centrum, twee ontwikkelde stukken en een veilige koning. Dat is een perfecte opening, en je hebt niets uit je hoofd geleerd.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'De vier klassieke fouten',
+        summary: 'Wat iedereen in het begin doet, en waarom het zo duur is.',
+        e1: {
+          say: 'Fout nummer één: de dame te vroeg naar buiten brengen. Het is verleidelijk, ze is machtig. Kijk wat er gebeurt.',
+        },
+        e2: {
+          say: 'Wit speelt de dame naar h5. Ze dreigt mat op f7, maar zwart pareert dat makkelijk en jaagt haar daarna op terwijl de zwarte stukken met tempowinst in het spel komen.',
+        },
+        e3: {
+          say: 'Zwart brengt een paard naar buiten en verdedigt tegelijk. Zwart ontwikkelt zich, wit niet. Elke zet die de dame opjaagt, wint een tempo.',
+        },
+        e4: {
+          say: 'Fout nummer twee: in de opening twee keer met hetzelfde stuk spelen. Elke zet hoort een **nieuw** stuk naar buiten te brengen. Er zijn acht stukken te ontwikkelen en je hebt er maar een zet of tien voor.',
+        },
+        e5: {
+          say: 'Fout nummer drie: nutteloze pionzetten op de vleugels. a3 en h3 ontwikkelen niets, pakken geen centrum en verzwakken de stelling een beetje. Twee zetten verspild.',
+        },
+        e6: {
+          say: 'Fout nummer vier: met de koning spelen. Hij blijft niet alleen in het midden staan, hij verliest ook voorgoed het recht om te rokeren. De partij wordt heel onaangenaam.',
+        },
+        e7: {
+          say: 'Onthoud alleen dit: elke zet een nieuw stuk, richting het centrum, en rokeren vóór zet tien. Dat alleen al bespaart je tachtig procent van de slechte openingen.',
+        },
+      },
+    },
     milieu: {
+      title: 'Het middenspel',
+      description:
+        'De stukken zijn eruit, de koning staat veilig… en nu? Zo vind je een plan in plaats van op goed geluk te spelen.',
       'colonnes-ouvertes': {
         title: 'Open lijnen',
+        summary: 'Een lijn zonder pionnen is een snelweg. Hij is van de torens.',
+        e1: {
+          say: 'Een open lijn is een lijn zonder ook maar één pion, wit of zwart. Hier is net de d-lijn opengegaan: dat is de weg naar het vijandelijke kamp.',
+        },
+        e2: {
+          say: 'Zet je toren erop. In het middenspel en het eindspel is een toren op een open lijn veel meer waard dan een toren die vastzit achter zijn pionnen.',
+          instruction: 'Speel een toren naar d1',
+          hint: 'Breng een van je torens naar d1, achter je dame.',
+        },
+        e3: {
+          say: 'Het principe gaat verder: twee torens verdubbeld op dezelfde open lijn zijn bijna niet te stoppen. En een toren die de zevende rij haalt, verslindt daar de pionnen.',
+        },
+        e4: {
+          say: 'Is er geen open lijn, zoek dan een **halfopen** lijn: zonder pion van jou, maar met een vijandelijke. Die pion wordt een vast doelwit.',
+        },
       },
       'avant-poste': {
         title: 'De voorpost',
+        summary: 'Een vooruitgeschoven veld waar je paard onaantastbaar is. De droom van elk stuk.',
+        e1: {
+          say: 'Een voorpost is een vooruitgeschoven veld in het vijandelijke kamp, gedekt door een van je pionnen, dat nooit door een vijandelijke pion kan worden aangevallen.',
+        },
+        e2: {
+          say: 'Het paard op e5 staat hier op een voorpost: geen zwarte pion kan het ooit verjagen, omdat de zwarte d- en f-pionnen al voorbij zijn of er niet meer zijn. Het blijft daar de hele partij staan.',
+        },
+        e3: {
+          say: 'Een paard op een voorpost, midden in het vijandelijke kamp, is vaak een toren waard. Zoek steevast naar zulke velden: ze ontstaan zodra je tegenstander pionnen opspeelt.',
+        },
+      },
+      'securite-roi': {
+        title: 'Koningsveiligheid',
+        summary: 'Drie onaangeroerde pionnen voor hem, of de aanval komt.',
+        e1: {
+          say: 'Een gerokeerde koning met drie onaangeroerde pionnen voor zich is heel moeilijk aan te vallen. Die opstelling moet je bewaren.',
+        },
+        e2: {
+          say: 'Elke pion die voor de koning opschuift, maakt een blijvende zwakte. Hier heeft g6 de velden f6 en h6 verzwakt, en vooral de lange diagonaal.',
+        },
+        e3: {
+          say: 'Een eenvoudige regel: speel de pionnen voor je koning alleen op als het moet, of om een vluchtveld te maken. Elke zet daar is een deur die je opent.',
+        },
+        e4: {
+          say: 'En het gevolg: val je een koning aan, tel dan zijn verdedigers. Heb je meer aanvallende stukken dan er verdedigers om hem heen staan, begin dan de aanval. Zo niet, verbeter dan eerst je stukken.',
+        },
       },
     },
     finale: {
+      title: 'Eindspelen',
+      description:
+        'Weinig stukken, heel veel precisie. Hier worden gelijke partijen gewonnen, en hier hebben de meeste clubspelers nooit iets geleerd.',
       'roi-actif': {
         title: 'De koning wordt een stuk',
+        summary: 'De hele partij verstopte hij zich. In het eindspel gaat hij naar het front.',
+        e1: {
+          say: 'Zolang de dames op het bord staan, verstopt de koning zich. Zodra ze weg zijn, verandert alles: de koning wordt een aanvalsstuk, ongeveer zo sterk als een paard.',
+        },
+        e2: {
+          say: 'In het eindspel is de eerste reflex altijd dezelfde: breng je koning naar het midden. Een koning in het centrum bereikt beide vleugels; een koning in zijn hoek komt altijd te laat.',
+        },
+        e3: {
+          say: 'Loop met je koning naar het centrum.',
+          instruction: 'Speel de koning vooruit',
+          hint: 'De koning doet één stap richting het centrum.',
+        },
+        e4: {
+          say: 'Wie in het eindspel vergeet de koning te activeren, verliest stellingen die prima te houden zijn. Vanaf 1200 Elo is dat waarschijnlijk de duurste fout.',
+        },
       },
       opposition: {
         title: 'De oppositie',
+        summary: 'Het duel van de koningen dat elk pionneneindspel beslist.',
+        e1: {
+          say: 'Twee koningen tegenover elkaar, met één veld ertussen: dat is de oppositie. En hier is de paradox: wie **moet** zetten, verliest haar, want die moet terrein prijsgeven.',
+        },
+        e2: {
+          say: 'Hier is wit aan zet, dus zwart heeft de oppositie. De witte koning moet opzij, en de zwarte koning rukt op.',
+        },
+        e3: {
+          say: 'Daarom is ze beslissend. Koning en pion tegen koning: houdt de verdedigende koning de oppositie voor de pion, dan is het remise. Verliest hij haar, dan komt de pion erdoor.',
+        },
+        e4: {
+          say: 'De winsttechniek: speel je **koning** op vóór je pion. De koning maakt de weg vrij, de pion volgt. Eerst de pion opspelen is de klassieke fout die winst in remise verandert.',
+        },
+        e5: {
+          say: 'Onthoud de formule: in een pionneneindspel gaat de koning voorop. Altijd.',
+        },
       },
       'regle-du-carre': {
-        title: 'De kwadraatregel',
+        title: 'De regel van het vierkant',
+        summary: 'Eén blik vertelt je of een koning een pion inhaalt.',
+        e1: {
+          say: 'Je pion op a2 wil dame worden. De zwarte koning op h4 is ver weg. Haalt hij hem in? Er is een trucje om dat in een seconde te weten, zonder te tellen.',
+        },
+        e2: {
+          say: 'Teken een vierkant met één zijde van de pion tot zijn promotieveld. Hier van a2 tot a8: zes velden. Het vierkant is dus zes bij zes, van a2 tot f8.',
+        },
+        e3: {
+          say: 'De regel: staat de vijandelijke koning **binnen** dat vierkant, of kan hij erin stappen, dan haalt hij de pion in. Staat hij erbuiten en ben jij aan zet, dan komt de pion erdoor.',
+        },
+        e4: {
+          say: 'Hier staat de zwarte koning op h4, buiten het vierkant. Speel je de pion op, dan haalt hij hem nooit in. Een meetkundige regel, geen rekenwerk.',
+        },
+        e5: {
+          say: 'Let op: het vierkant krimpt bij elke zet van de pion, maar een pion op zijn tweede rij mag twee velden vooruit, dus dan tel je het vierkant vanaf de derde rij.',
+        },
       },
       'pion-passe': {
         title: 'De vrijpion',
+        summary: 'Geen vijandelijke pion kan hem nog stoppen. In het eindspel is hij goud waard.',
+        e1: {
+          say: 'Een vrijpion is een pion die geen vijandelijke pion nog kan stoppen: niet op zijn eigen lijn en niet op de lijnen ernaast. Hij hoeft alleen nog te rennen.',
+        },
+        e2: {
+          say: 'In het eindspel dwingt een vrijpion je tegenstander om een stuk aan de bewaking te binden. Dat is een enorm voordeel, zelfs als hij nooit dame wordt.',
+        },
+        e3: {
+          say: 'Nog beter: de **gedekte** vrijpion, gesteund door een andere pion. De vijandelijke koning kan hem niet slaan en ook niet blijvend blokkeren.',
+        },
+        e4: {
+          say: 'En de regel van Tarrasch, die je echt moet onthouden: torens horen **achter** vrijpionnen. Achter die van jou om hem op te duwen, achter die van je tegenstander om hem tegen te houden.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Toreneindspelen',
+        summary:
+          'Philidor om de remise te redden, Lucena om te winnen. De twee stellingen die je uit je hoofd moet kennen.',
+        e1: {
+          say: 'Bijna de helft van alle eindspelen zijn toreneindspelen, en twee stellingen geven je de kern. Hier is de eerste, de stelling van Philidor. Je verdedigt met zwart, met een pion minder. Je koning staat voor de pion. Je toren houdt jouw derde rij, hier de zesde: de witte koning komt niet vooruit.',
+        },
+        e2: {
+          say: 'Wit had maar één manier om vooruit te komen: de pion opspelen. Maar nu heeft de witte koning geen beschutting meer voor zich. Dat is het sein: je toren verlaat de zesde rij en gaat helemaal naar beneden, om van achteren schaak te geven.',
+          instruction: 'Speel je toren helemaal naar beneden',
+          hint: 'De toren gaat over de b-lijn omlaag, zo ver mogelijk van de witte koning: naar b1.',
+        },
+        e3: {
+          say: 'De witte koning komt dichterbij en dreigt mat op a8. Geen paniek: schaak van achteren.',
+          instruction: 'Geef schaak op de f-lijn',
+          hint: 'De toren schuift over de eerste rij, van b1 naar f1: schaak aan de witte koning.',
+        },
+        e4: {
+          say: 'En zo ga je door: schaak, schaak, schaak. De witte koning kan zich nergens verstoppen, zijn pion staat nu voor hem, niet achter hem. Loopt hij weg voor de schaaks, dan valt de pion. Het is remise. Onthoud: je toren op de zesde rij zolang de pion daar nog niet is, en helemaal naar beneden zodra hij er wel is.',
+        },
+        e5: {
+          say: 'Tweede stelling, die van Lucena. Nu val jij aan, met wit. Je pion is één stap van promotie, met je koning ervoor. Je toren houdt de zwarte koning achter de f-lijn. Het probleem: je koning zit opgesloten. Stapt hij naar buiten, dan bestookt de zwarte toren hem met schaaks.',
+        },
+        e6: {
+          say: 'Het antwoord heet een brug bouwen. Breng je toren naar de vierde rij voordat je koning naar buiten stapt. Straks dient hij als beschutting.',
+          instruction: 'Breng de toren naar f4',
+          hint: 'De toren gaat van f1 naar f4 en blijft op de f-lijn.',
+        },
+        e7: {
+          say: 'Nu stapt de koning naar buiten.',
+          instruction: 'Breng de koning naar e7',
+          hint: 'De koning gaat naar e7, naast zijn pion, die gedekt blijft.',
+        },
+        e8: {
+          say: 'Schaak. Je koning loopt zigzaggend omlaag naar je toren en laat de pion nooit los.',
+          instruction: 'Speel de koning naar d6',
+          hint: 'Op d6 dekt de koning nog steeds de pion op d7.',
+        },
+        e9: {
+          say: 'Weer schaak. De zigzag gaat door.',
+          instruction: 'Speel de koning naar e6',
+          hint: 'Op e6 dekt de koning nog steeds de pion op d7.',
+        },
+        e10: {
+          say: 'Nog één. Nog maar een stap.',
+          instruction: 'Speel de koning naar d5',
+          hint: 'De koning gaat naar d5. Vlak erachter ligt d4, op de rij van je toren.',
+        },
+        e11: {
+          say: 'Daarom stond je toren te wachten op de vierde rij. Zet hem ertussen: dat is de brug. Gedekt door je koning maakt hij voorgoed een eind aan de schaaks.',
+          instruction: 'Zet de toren ertussen op d4',
+          hint: 'De toren schuift van f4 naar d4, tussen je koning en de zwarte toren.',
+        },
+        e12: {
+          say: 'Geen schaaks meer: de pion wordt dame. Onthoud de twee methodes. In de verdediging Philidor: toren op de zesde rij, dan helemaal naar beneden zodra de pion opschuift. In de aanval Lucena: toren naar de vierde rij, dan stapt de koning naar buiten, en de toren vormt de brug.',
+        },
       },
     },
     tactique: {

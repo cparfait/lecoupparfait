@@ -4152,26 +4152,253 @@ export const es: Traduction = {
         theme: 'Pieza atrapada',
       },
     },
+    ouverture: {
+      title: 'Abrir bien',
+      description:
+        'Bastan tres principios para jugar correctamente las diez primeras jugadas de cualquier partida, sin aprender ni una variante de memoria.',
+      'principes-ouverture': {
+        title: 'Los tres principios',
+        summary: 'Centro, desarrollo, seguridad del rey. Todo lo demás se deduce de ahí.',
+        e1: {
+          say: 'La apertura tiene tres objetivos, y solo tres. Ocupar el centro. Sacar las piezas. Poner al rey a salvo. Si tus diez primeras jugadas sirven a esos tres fines, estás jugando bien.',
+        },
+        e2: {
+          say: 'Primer principio: el centro. Avanza dos casillas un peón central. Juega e4.',
+          instruction: 'Juega el peón a e4',
+          hint: 'El peón de e2 avanza dos casillas.',
+        },
+        e3: {
+          say: 'Excelente. Ese peón controla d5 y f5, y libera la diagonal de tu alfil y la de tu dama. Una jugada, tres beneficios.',
+        },
+        e4: {
+          say: 'Segundo principio: el desarrollo. Saca una pieza menor hacia el centro. El caballo a f3 es la jugada más natural: ya ataca el peón de e5.',
+          instruction: 'Juega el caballo a f3',
+          hint: 'El caballo de g1 salta a f3.',
+        },
+        e5: {
+          say: 'Sigue así: saca el alfil. En c4 apunta a f7, el punto más débil del bando negro al principio de la partida.',
+          instruction: 'Juega el alfil a c4',
+          hint: 'El alfil de f1 sale por la diagonal.',
+        },
+        e6: {
+          say: 'Tercer principio: la seguridad. Tus dos piezas del flanco de rey ya han salido, así que puedes enrocar. Hazlo ahora.',
+          instruction: 'Haz el enroque corto',
+          hint: 'Toma el rey y ponlo en g1.',
+        },
+        e7: {
+          say: 'En cuatro jugadas tienes un peón en el centro, dos piezas desarrolladas y el rey a salvo. Es una apertura perfecta, y no has aprendido nada de memoria.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Los cuatro errores clásicos',
+        summary: 'Lo que hace todo el mundo al empezar, y por qué sale tan caro.',
+        e1: {
+          say: 'Error número uno: sacar la dama demasiado pronto. Es tentador, es poderosa. Veamos qué pasa.',
+        },
+        e2: {
+          say: 'Las blancas juegan la dama a h5. Amenaza mate en f7, pero las negras lo paran fácilmente y luego la persiguen mientras desarrollan sus piezas ganando tiempo.',
+        },
+        e3: {
+          say: 'Las negras sacan un caballo a la vez que defienden. Ellas se desarrollan, las blancas no. Cada jugada que persigue a la dama les hace ganar un tiempo.',
+        },
+        e4: {
+          say: 'Error número dos: mover dos veces la misma pieza en la apertura. Cada jugada debería sacar una pieza **nueva**. Hay ocho piezas que desarrollar y solo unas diez jugadas para hacerlo.',
+        },
+        e5: {
+          say: 'Error número tres: jugadas de peón inútiles en los flancos. a3 y h3 no desarrollan nada, no ocupan el centro y debilitan un poco la posición. Dos jugadas perdidas.',
+        },
+        e6: {
+          say: 'Error número cuatro: mover el rey. No solo se queda en el centro, sino que pierde para siempre el derecho a enrocar. La partida será muy incómoda.',
+        },
+        e7: {
+          say: 'Recuerda solo esto: una pieza nueva en cada jugada, hacia el centro, y el enroque antes de la jugada diez. Con eso evitarás el ochenta por ciento de las malas aperturas.',
+        },
+      },
+    },
     milieu: {
+      title: 'El medio juego',
+      description:
+        'Las piezas están fuera, el rey está a salvo… ¿y ahora qué? Así se encuentra un plan en vez de jugar al azar.',
       'colonnes-ouvertes': {
         title: 'Las columnas abiertas',
+        summary: 'Una columna sin peones es una autopista. Pertenece a las torres.',
+        e1: {
+          say: 'Una columna abierta es una columna sin ningún peón, ni blanco ni negro. Aquí acaba de abrirse la columna d: es la vía de entrada al campo enemigo.',
+        },
+        e2: {
+          say: 'Pon ahí tu torre. En el medio juego y en el final, una torre en una columna abierta vale mucho más que una torre atascada detrás de sus peones.',
+          instruction: 'Juega una torre a d1',
+          hint: 'Lleva una de tus torres a d1, detrás de tu dama.',
+        },
+        e3: {
+          say: 'El principio va más lejos: dos torres dobladas en la misma columna abierta son casi irresistibles. Y una torre que llega a la séptima fila devora allí los peones.',
+        },
+        e4: {
+          say: 'Cuando no hay ninguna columna abierta, busca una **semiabierta**: sin ningún peón tuyo, pero con uno enemigo. Ese peón se convierte en un blanco fijo.',
+        },
       },
       'avant-poste': {
         title: 'El puesto avanzado',
+        summary: 'Una casilla avanzada donde tu caballo es intocable. El sueño de toda pieza.',
+        e1: {
+          say: 'Un puesto avanzado es una casilla en campo enemigo, protegida por uno de tus peones, que ningún peón enemigo podrá atacar jamás.',
+        },
+        e2: {
+          say: 'Aquí el caballo de e5 está en un puesto avanzado: ningún peón negro podrá echarlo nunca, porque los peones negros de las columnas d y f ya han pasado de largo o no están. Se quedará ahí toda la partida.',
+        },
+        e3: {
+          say: 'Un caballo en un puesto avanzado, en el corazón del campo enemigo, vale a menudo una torre. Busca esas casillas sistemáticamente: aparecen en cuanto un rival avanza sus peones.',
+        },
+      },
+      'securite-roi': {
+        title: 'La seguridad del rey',
+        summary: 'Tres peones intactos delante de él, o llega el ataque.',
+        e1: {
+          say: 'Un rey enrocado con sus tres peones intactos delante es muy difícil de atacar. Esa es la estructura que hay que conservar.',
+        },
+        e2: {
+          say: 'Cada peón que avanza delante del rey crea una debilidad permanente. Aquí g6 ha debilitado las casillas f6 y h6, y sobre todo la gran diagonal.',
+        },
+        e3: {
+          say: 'Una regla sencilla: no avances los peones de delante de tu rey salvo que te obliguen, o para abrir una casilla de escape. Cada avance es una puerta que abres.',
+        },
+        e4: {
+          say: 'Y su consecuencia: cuando ataques a un rey, cuenta sus defensores. Si tienes más piezas atacantes que defensores hay a su alrededor, lanza el ataque. Si no, mejora primero tus piezas.',
+        },
       },
     },
     finale: {
+      title: 'Los finales',
+      description:
+        'Pocas piezas, muchísima precisión. Aquí se ganan las partidas igualadas, y aquí la mayoría de los jugadores de club nunca ha aprendido nada.',
       'roi-actif': {
-        title: 'El rey se convierte en pieza',
+        title: 'El rey se convierte en una pieza',
+        summary: 'Se ha escondido toda la partida. En el final, va al frente.',
+        e1: {
+          say: 'Mientras haya damas en el tablero, el rey se esconde. En cuanto desaparecen, todo cambia: el rey se vuelve una pieza de ataque, más o menos tan fuerte como un caballo.',
+        },
+        e2: {
+          say: 'En el final, el primer reflejo es siempre el mismo: centraliza tu rey. Un rey en el centro llega a los dos flancos; un rey en su esquina siempre llega tarde.',
+        },
+        e3: {
+          say: 'Camina con tu rey hacia el centro.',
+          instruction: 'Avanza el rey',
+          hint: 'El rey da un paso hacia el centro.',
+        },
+        e4: {
+          say: 'Quien olvida activar su rey en el final pierde posiciones perfectamente defendibles. Es probablemente el error más caro a partir de 1200 Elo.',
+        },
       },
       opposition: {
         title: 'La oposición',
+        summary: 'El duelo de reyes que decide todos los finales de peones.',
+        e1: {
+          say: 'Dos reyes frente a frente, separados por una casilla: eso es la oposición. Y aquí está la paradoja: quien **tiene** que mover la pierde, porque está obligado a ceder terreno.',
+        },
+        e2: {
+          say: 'Aquí juegan las blancas, así que la oposición la tienen las negras. El rey blanco tendrá que apartarse, y el rey negro avanzará.',
+        },
+        e3: {
+          say: 'Por eso es decisiva. Rey y peón contra rey: si el rey que defiende mantiene la oposición delante del peón, la partida es tablas. Si la pierde, el peón pasa.',
+        },
+        e4: {
+          say: 'La técnica para ganar: avanza tu **rey** antes que tu peón. El rey abre camino, el peón lo sigue. Avanzar primero el peón es el error clásico que convierte una victoria en tablas.',
+        },
+        e5: {
+          say: 'Recuerda la fórmula: en un final de peones, el rey va primero. Siempre.',
+        },
       },
       'regle-du-carre': {
         title: 'La regla del cuadrado',
+        summary: 'Un vistazo basta para saber si un rey alcanza a un peón.',
+        e1: {
+          say: 'Tu peón de a2 quiere coronar. El rey negro de h4 está lejos. ¿Lo alcanza? Hay un truco para responder en un segundo, sin contar.',
+        },
+        e2: {
+          say: 'Dibuja un cuadrado con un lado que vaya del peón a su casilla de promoción. Aquí, de a2 a a8: seis casillas. El cuadrado es, pues, de seis por seis, de a2 a f8.',
+        },
+        e3: {
+          say: 'La regla: si el rey enemigo está **dentro** de ese cuadrado, o puede entrar en él, alcanza al peón. Si está fuera y te toca jugar, el peón pasa.',
+        },
+        e4: {
+          say: 'Aquí el rey negro está en h4, fuera del cuadrado. Si avanzas el peón, nunca lo alcanzará. Una regla geométrica, sin ningún cálculo.',
+        },
+        e5: {
+          say: 'Atención: el cuadrado se encoge con cada avance del peón, pero un peón que sale de su segunda fila puede avanzar dos casillas, así que entonces el cuadrado se cuenta desde la tercera fila.',
+        },
       },
       'pion-passe': {
         title: 'El peón pasado',
+        summary: 'Ya ningún peón enemigo puede detenerlo. En el final vale su peso en oro.',
+        e1: {
+          say: 'Un peón pasado es un peón que ningún peón enemigo puede ya detener: ni en su columna ni en las vecinas. Solo le queda correr.',
+        },
+        e2: {
+          say: 'En el final, un peón pasado obliga a tu rival a dedicar una pieza a vigilarlo. Es una ventaja enorme, aunque no llegue a coronar nunca.',
+        },
+        e3: {
+          say: 'Mejor todavía: el peón pasado **protegido**, apoyado por otro peón. Tu rival no puede ni capturarlo ni bloquearlo mucho tiempo con su rey.',
+        },
+        e4: {
+          say: 'Y la regla de Tarrasch, que hay que recordar sí o sí: las torres van **detrás** de los peones pasados. Detrás del tuyo para empujarlo, detrás del de tu rival para frenarlo.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Los finales de torres',
+        summary:
+          'Philidor para salvar las tablas, Lucena para ganar. Las dos posiciones que hay que saber de memoria.',
+        e1: {
+          say: 'Casi la mitad de los finales son de torres, y dos posiciones te dan lo esencial. Esta es la primera, la posición de Philidor. Defiendes con las negras, con un peón de menos. Tu rey está delante del peón. Tu torre controla tu tercera fila, aquí la sexta: el rey blanco no puede avanzar.',
+        },
+        e2: {
+          say: 'Las blancas solo tenían una forma de progresar: avanzar el peón. Pero ahora su rey ya no tiene refugio por delante. Es la señal: tu torre deja la sexta fila y baja hasta el fondo, para dar jaques por detrás.',
+          instruction: 'Baja la torre hasta el fondo',
+          hint: 'La torre baja por la columna b, lo más lejos posible del rey blanco: hasta b1.',
+        },
+        e3: {
+          say: 'El rey blanco se acerca y amenaza mate en a8. Sin pánico: jaque por detrás.',
+          instruction: 'Da jaque en la columna f',
+          hint: 'La torre se desliza por la primera fila, de b1 a f1: jaque al rey blanco.',
+        },
+        e4: {
+          say: 'Y sigues: jaque, jaque, jaque. El rey blanco no tiene dónde esconderse, su peón está ahora delante de él, no detrás. Si se aleja para huir de los jaques, el peón cae. Son tablas. Recuerda: tu torre en la sexta fila mientras el peón no haya llegado, y hasta el fondo en cuanto llegue.',
+        },
+        e5: {
+          say: 'Segunda posición, la de Lucena. Esta vez atacas tú, con blancas. Tu peón está a un paso de coronar, con tu rey delante. Tu torre impide que el rey negro cruce la columna f. El problema: tu rey está encerrado. Si sale, la torre negra lo acosa a jaques.',
+        },
+        e6: {
+          say: 'La respuesta se llama construir el puente. Antes de sacar el rey, sube la torre a la cuarta fila. Más tarde será un refugio.',
+          instruction: 'Sube la torre a f4',
+          hint: 'La torre va de f1 a f4, sin salir de la columna f.',
+        },
+        e7: {
+          say: 'Ahora sale el rey.',
+          instruction: 'Saca el rey a e7',
+          hint: 'El rey va a e7, al lado de su peón, que sigue protegido.',
+        },
+        e8: {
+          say: 'Jaque. Tu rey baja hacia tu torre, en zigzag, sin soltar nunca el peón.',
+          instruction: 'Juega el rey a d6',
+          hint: 'En d6, el rey sigue protegiendo el peón de d7.',
+        },
+        e9: {
+          say: 'Otro jaque. El zigzag continúa.',
+          instruction: 'Juega el rey a e6',
+          hint: 'En e6, el rey sigue protegiendo el peón de d7.',
+        },
+        e10: {
+          say: 'Uno más. Solo queda un paso.',
+          instruction: 'Juega el rey a d5',
+          hint: 'El rey va a d5. Justo detrás, la casilla d4 está en la fila de tu torre.',
+        },
+        e11: {
+          say: 'Por eso esperaba tu torre en la cuarta fila. Ponla en medio: ese es el puente. Protegida por tu rey, detiene los jaques para siempre.',
+          instruction: 'Interpón la torre en d4',
+          hint: 'La torre se desliza de f4 a d4, entre tu rey y la torre negra.',
+        },
+        e12: {
+          say: 'Se acabaron los jaques: el peón corona. Recuerda las dos ideas. Al defender, Philidor: torre en la sexta fila, y hasta el fondo en cuanto el peón avanza. Al atacar, Lucena: torre a la cuarta fila, luego sale el rey, y la torre hace el puente.',
+        },
       },
     },
     tactique: {

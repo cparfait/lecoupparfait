@@ -4175,26 +4175,254 @@ export const de: Traduction = {
         theme: 'Gefangene Figur',
       },
     },
+    ouverture: {
+      title: 'Gut eröffnen',
+      description:
+        'Drei Prinzipien genügen, um die ersten zehn Züge jeder Partie ordentlich zu spielen, ohne eine einzige Variante auswendig zu lernen.',
+      'principes-ouverture': {
+        title: 'Die drei Prinzipien',
+        summary: 'Zentrum, Entwicklung, Königssicherheit. Alles andere ergibt sich daraus.',
+        e1: {
+          say: 'Die Eröffnung hat drei Ziele, und nur drei. Das Zentrum besetzen. Die Figuren herausbringen. Den König in Sicherheit bringen. Dienen deine ersten zehn Züge diesen drei Zielen, spielst du gut.',
+        },
+        e2: {
+          say: 'Erstes Prinzip: das Zentrum. Rück einen Zentralbauern zwei Felder vor. Spiel e4.',
+          instruction: 'Spiel den Bauern nach e4',
+          hint: 'Der Bauer auf e2 rückt zwei Felder vor.',
+        },
+        e3: {
+          say: 'Hervorragend. Dieser Bauer beherrscht d5 und f5 und öffnet die Diagonale deines Läufers und die deiner Dame. Ein Zug, drei Vorteile.',
+        },
+        e4: {
+          say: 'Zweites Prinzip: die Entwicklung. Bring eine Leichtfigur in Richtung Zentrum heraus. Der Springer nach f3 ist der natürlichste Zug: Er greift schon den Bauern auf e5 an.',
+          instruction: 'Spiel den Springer nach f3',
+          hint: 'Der Springer auf g1 springt nach f3.',
+        },
+        e5: {
+          say: 'Weiter so: Bring deinen Läufer heraus. Auf c4 zielt er auf f7, den schwächsten Punkt im schwarzen Lager zu Beginn der Partie.',
+          instruction: 'Spiel den Läufer nach c4',
+          hint: 'Der Läufer auf f1 kommt über die Diagonale heraus.',
+        },
+        e6: {
+          say: 'Drittes Prinzip: die Sicherheit. Beide Figuren am Königsflügel sind draußen, du kannst also rochieren. Tu es jetzt.',
+          instruction: 'Rochiere kurz',
+          hint: 'Nimm den König und stell ihn auf g1.',
+        },
+        e7: {
+          say: 'In vier Zügen hast du einen Bauern im Zentrum, zwei entwickelte Figuren und einen sicheren König. Das ist eine perfekte Eröffnung, und du hast nichts auswendig gelernt.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Die vier klassischen Fehler',
+        summary: 'Was am Anfang alle machen, und warum es so teuer ist.',
+        e1: {
+          say: 'Fehler Nummer eins: die Dame zu früh herausbringen. Es ist verlockend, sie ist mächtig. Schauen wir, was passiert.',
+        },
+        e2: {
+          say: 'Weiß spielt die Dame nach h5. Sie droht matt auf f7, aber Schwarz wehrt das leicht ab und jagt sie dann, während sich die schwarzen Figuren mit Tempogewinn entwickeln.',
+        },
+        e3: {
+          say: 'Schwarz bringt einen Springer heraus und verteidigt dabei. Schwarz entwickelt sich, Weiß nicht. Jeder Zug, der die Dame jagt, gewinnt ein Tempo.',
+        },
+        e4: {
+          say: 'Fehler Nummer zwei: in der Eröffnung zweimal mit derselben Figur ziehen. Jeder Zug sollte eine **neue** Figur herausbringen. Acht Figuren wollen entwickelt werden, und dafür bleiben nur etwa zehn Züge.',
+        },
+        e5: {
+          say: 'Fehler Nummer drei: unnütze Bauernzüge am Rand. a3 und h3 entwickeln nichts, nehmen kein Zentrum und schwächen die Stellung ein wenig. Zwei verlorene Züge.',
+        },
+        e6: {
+          say: 'Fehler Nummer vier: den König ziehen. Er bleibt nicht nur in der Mitte, er verliert auch für immer das Recht zu rochieren. Die Partie wird sehr unangenehm.',
+        },
+        e7: {
+          say: 'Merk dir nur das: jeden Zug eine neue Figur, Richtung Zentrum, und die Rochade vor dem zehnten Zug. Das allein erspart dir achtzig Prozent der schlechten Eröffnungen.',
+        },
+      },
+    },
     milieu: {
+      title: 'Das Mittelspiel',
+      description:
+        'Die Figuren sind draußen, der König ist sicher … und jetzt? So findest du einen Plan, statt aufs Geratewohl zu spielen.',
       'colonnes-ouvertes': {
         title: 'Offene Linien',
+        summary: 'Eine Linie ohne Bauern ist eine Autobahn. Sie gehört den Türmen.',
+        e1: {
+          say: 'Eine offene Linie ist eine Linie ganz ohne Bauern, weder weiße noch schwarze. Hier hat sich gerade die d-Linie geöffnet: Sie ist der Weg ins gegnerische Lager.',
+        },
+        e2: {
+          say: 'Stell deinen Turm darauf. Im Mittelspiel und im Endspiel ist ein Turm auf einer offenen Linie viel mehr wert als ein Turm, der hinter seinen Bauern festsitzt.',
+          instruction: 'Spiel einen Turm nach d1',
+          hint: 'Bring einen deiner Türme nach d1, hinter deine Dame.',
+        },
+        e3: {
+          say: 'Das Prinzip geht weiter: Zwei verdoppelte Türme auf derselben offenen Linie sind fast unwiderstehlich. Und ein Turm, der die siebte Reihe erreicht, frisst dort die Bauern.',
+        },
+        e4: {
+          say: 'Ist keine Linie offen, such eine **halboffene**: ohne eigenen Bauern, aber mit einem gegnerischen. Dieser Bauer wird zum festen Ziel.',
+        },
       },
       'avant-poste': {
         title: 'Der Vorposten',
+        summary:
+          'Ein vorgeschobenes Feld, auf dem dein Springer unantastbar ist. Der Traum jeder Figur.',
+        e1: {
+          say: 'Ein Vorposten ist ein vorgeschobenes Feld im gegnerischen Lager, gedeckt von einem deiner Bauern, das nie ein gegnerischer Bauer angreifen kann.',
+        },
+        e2: {
+          say: 'Der Springer auf e5 steht hier auf einem Vorposten: Kein schwarzer Bauer kann ihn je vertreiben, weil die schwarzen Bauern der d- und der f-Linie schon vorbei sind oder fehlen. Er bleibt dort die ganze Partie.',
+        },
+        e3: {
+          say: 'Ein Springer auf einem Vorposten mitten im gegnerischen Lager ist oft einen Turm wert. Such diese Felder systematisch: Sie entstehen, sobald auf der anderen Seite Bauern vorrücken.',
+        },
+      },
+      'securite-roi': {
+        title: 'Königssicherheit',
+        summary: 'Drei unberührte Bauern vor ihm, sonst kommt der Angriff.',
+        e1: {
+          say: 'Ein rochierter König mit drei unberührten Bauern vor sich ist sehr schwer anzugreifen. Diese Aufstellung gilt es zu erhalten.',
+        },
+        e2: {
+          say: 'Jeder Bauer, der vor dem König vorrückt, schafft eine dauerhafte Schwäche. Hier hat g6 die Felder f6 und h6 geschwächt, und vor allem die lange Diagonale.',
+        },
+        e3: {
+          say: 'Eine einfache Regel: Rück die Bauern vor deinem König nur vor, wenn du musst oder wenn du ein Fluchtfeld brauchst. Jeder Zug damit ist eine Tür, die du öffnest.',
+        },
+        e4: {
+          say: 'Und die Folgerung: Greifst du einen König an, zähl seine Verteidiger. Hast du mehr angreifende Figuren, als Verteidiger um ihn stehen, starte den Angriff. Sonst verbessere erst deine Figuren.',
+        },
       },
     },
     finale: {
+      title: 'Endspiele',
+      description:
+        'Wenige Figuren, sehr viel Genauigkeit. Hier werden ausgeglichene Partien gewonnen, und hier haben die meisten im Verein nie etwas gelernt.',
       'roi-actif': {
         title: 'Der König wird zur Figur',
+        summary: 'Die ganze Partie hat er sich versteckt. Im Endspiel geht er an die Front.',
+        e1: {
+          say: 'Solange die Damen auf dem Brett sind, versteckt sich der König. Sobald sie verschwinden, ändert sich alles: Der König wird zur Angriffsfigur, etwa so stark wie ein Springer.',
+        },
+        e2: {
+          say: 'Im Endspiel ist der erste Reflex immer derselbe: Zentralisiere deinen König. Ein König in der Mitte erreicht beide Flügel; ein König in der Ecke kommt immer zu spät.',
+        },
+        e3: {
+          say: 'Geh mit deinem König in Richtung Zentrum.',
+          instruction: 'Zieh den König vor',
+          hint: 'Der König macht einen Schritt in Richtung Zentrum.',
+        },
+        e4: {
+          say: 'Wer im Endspiel vergisst, den König zu aktivieren, verliert Stellungen, die gut zu halten wären. Ab 1200 Elo ist das wohl der teuerste Fehler.',
+        },
       },
       opposition: {
         title: 'Die Opposition',
+        summary: 'Das Duell der Könige, das jedes Bauernendspiel entscheidet.',
+        e1: {
+          say: 'Zwei Könige stehen sich gegenüber, ein Feld dazwischen: Das ist die Opposition. Und hier das Paradox: Wer ziehen **muss**, verliert sie, weil dieser König weichen muss.',
+        },
+        e2: {
+          say: 'Hier ist Weiß am Zug, also hat Schwarz die Opposition. Der weiße König muss zur Seite gehen, und der schwarze König rückt vor.',
+        },
+        e3: {
+          say: 'Darum ist sie entscheidend. König und Bauer gegen König: Behält der verteidigende König die Opposition vor dem Bauern, ist die Partie remis. Verliert er sie, kommt der Bauer durch.',
+        },
+        e4: {
+          say: 'Die Gewinntechnik: Rück mit dem **König** vor dem Bauern vor. Der König macht den Weg frei, der Bauer folgt. Zuerst den Bauern zu ziehen ist der klassische Fehler, der aus einem Sieg ein Remis macht.',
+        },
+        e5: {
+          say: 'Merk dir die Formel: Im Bauernendspiel geht der König voran. Immer.',
+        },
       },
       'regle-du-carre': {
         title: 'Die Quadratregel',
+        summary: 'Ein Blick sagt dir, ob ein König einen Bauern einholt.',
+        e1: {
+          say: 'Dein Bauer auf a2 will zur Dame werden. Der schwarze König auf h4 ist weit weg. Holt er ihn ein? Es gibt einen Trick, um das in einer Sekunde zu beantworten, ohne zu zählen.',
+        },
+        e2: {
+          say: 'Zeichne ein Quadrat, dessen eine Seite vom Bauern bis zu seinem Umwandlungsfeld reicht. Hier von a2 bis a8: sechs Felder. Das Quadrat ist also sechs mal sechs, von a2 bis f8.',
+        },
+        e3: {
+          say: 'Die Regel: Steht der gegnerische König **innerhalb** dieses Quadrats oder kann er es betreten, holt er den Bauern ein. Steht er außerhalb und du bist am Zug, kommt der Bauer durch.',
+        },
+        e4: {
+          say: 'Hier steht der schwarze König auf h4, außerhalb des Quadrats. Rückst du den Bauern vor, holt er ihn nie ein. Eine geometrische Regel, ganz ohne Rechnen.',
+        },
+        e5: {
+          say: 'Achtung: Das Quadrat schrumpft mit jedem Bauernzug, aber ein Bauer auf seiner zweiten Reihe darf zwei Felder vorrücken, also zählt man das Quadrat dann ab der dritten Reihe.',
+        },
       },
       'pion-passe': {
         title: 'Der Freibauer',
+        summary: 'Kein gegnerischer Bauer kann ihn mehr aufhalten. Im Endspiel ist er Gold wert.',
+        e1: {
+          say: 'Ein Freibauer ist ein Bauer, den kein gegnerischer Bauer mehr aufhalten kann: weder auf seiner Linie noch auf den Nachbarlinien. Er muss nur noch laufen.',
+        },
+        e2: {
+          say: 'Im Endspiel zwingt ein Freibauer die andere Seite, eine Figur zu seiner Bewachung abzustellen. Das ist ein enormer Vorteil, selbst wenn er nie zur Dame wird.',
+        },
+        e3: {
+          say: 'Noch besser: der **gedeckte** Freibauer, den ein anderer Bauer stützt. Der gegnerische König kann ihn weder schlagen noch dauerhaft blockieren.',
+        },
+        e4: {
+          say: 'Und die Tarrasch-Regel, die du dir unbedingt merken solltest: Türme gehören **hinter** die Freibauern. Hinter den eigenen, um ihn vorzuschieben, hinter den gegnerischen, um ihn aufzuhalten.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Turmendspiele',
+        summary:
+          'Philidor, um das Remis zu retten, Lucena, um zu gewinnen. Die zwei Stellungen, die man auswendig kennen muss.',
+        e1: {
+          say: 'Fast die Hälfte aller Endspiele sind Turmendspiele, und zwei Stellungen geben dir das Wesentliche. Hier die erste, die Philidor-Stellung. Du verteidigst mit Schwarz und hast einen Bauern weniger. Dein König steht vor dem Bauern. Dein Turm hält deine dritte Reihe, hier die sechste: Der weiße König kommt nicht voran.',
+        },
+        e2: {
+          say: 'Weiß hatte nur einen Weg, um voranzukommen: den Bauern vorrücken. Aber jetzt hat der weiße König vor sich keinen Schutz mehr. Das ist das Signal: Dein Turm verlässt die sechste Reihe und geht ganz nach hinten, um von dort Schach zu geben.',
+          instruction: 'Zieh den Turm ganz nach hinten',
+          hint: 'Der Turm geht auf der b-Linie hinunter, so weit weg vom weißen König wie möglich: nach b1.',
+        },
+        e3: {
+          say: 'Der weiße König kommt näher und droht matt auf a8. Keine Panik: Schach von hinten.',
+          instruction: 'Gib Schach auf der f-Linie',
+          hint: 'Der Turm gleitet auf der ersten Reihe von b1 nach f1: Schach dem weißen König.',
+        },
+        e4: {
+          say: 'Und so geht es weiter: Schach, Schach, Schach. Der weiße König kann sich nirgends verstecken, sein Bauer steht jetzt vor ihm, nicht hinter ihm. Läuft er vor den Schachs davon, fällt der Bauer. Das ist remis. Merk dir: Turm auf die sechste Reihe, solange der Bauer sie nicht erreicht hat, und ganz nach hinten, sobald er dort ist.',
+        },
+        e5: {
+          say: 'Zweite Stellung, die Lucena-Stellung. Diesmal greifst du an, mit Weiß. Dein Bauer ist einen Schritt von der Dame entfernt, dein König steht vor ihm. Dein Turm lässt den schwarzen König nicht über die f-Linie. Das Problem: Dein König ist eingesperrt. Kommt er heraus, jagt ihn der schwarze Turm mit Schachs.',
+        },
+        e6: {
+          say: 'Die Antwort heißt Brückenbau. Bevor dein König herauskommt, bring den Turm auf die vierte Reihe. Dort wird er später zum Schutz.',
+          instruction: 'Bring den Turm nach f4',
+          hint: 'Der Turm geht von f1 nach f4 und bleibt auf der f-Linie.',
+        },
+        e7: {
+          say: 'Jetzt kommt der König heraus.',
+          instruction: 'Bring den König nach e7',
+          hint: 'Der König geht nach e7, neben seinen Bauern, der gedeckt bleibt.',
+        },
+        e8: {
+          say: 'Schach. Dein König läuft im Zickzack zu deinem Turm hinunter und lässt den Bauern nie los.',
+          instruction: 'Spiel den König nach d6',
+          hint: 'Auf d6 deckt der König weiter den Bauern auf d7.',
+        },
+        e9: {
+          say: 'Noch ein Schach. Der Zickzack geht weiter.',
+          instruction: 'Spiel den König nach e6',
+          hint: 'Auf e6 deckt der König weiter den Bauern auf d7.',
+        },
+        e10: {
+          say: 'Noch eins. Nur ein Schritt fehlt.',
+          instruction: 'Spiel den König nach d5',
+          hint: 'Der König geht nach d5. Direkt dahinter liegt d4 auf der Reihe deines Turms.',
+        },
+        e11: {
+          say: 'Darum hat dein Turm auf der vierten Reihe gewartet. Stell ihn dazwischen: Das ist die Brücke. Vom König gedeckt, beendet er die Schachs endgültig.',
+          instruction: 'Stell den Turm auf d4 dazwischen',
+          hint: 'Der Turm gleitet von f4 nach d4, zwischen deinen König und den schwarzen Turm.',
+        },
+        e12: {
+          say: 'Keine Schachs mehr: Der Bauer wird zur Dame. Merk dir die zwei Verfahren. In der Verteidigung Philidor: Turm auf die sechste Reihe, dann ganz nach hinten, sobald der Bauer vorrückt. Im Angriff Lucena: Turm auf die vierte Reihe, dann kommt der König heraus, und der Turm baut die Brücke.',
+        },
       },
     },
     tactique: {

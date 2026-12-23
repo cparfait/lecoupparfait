@@ -4104,26 +4104,253 @@ export const pl: Traduction = {
         theme: 'Złapana figura',
       },
     },
+    ouverture: {
+      title: 'Dobre otwarcie',
+      description:
+        'Trzy zasady wystarczą, by porządnie rozegrać pierwszych dziesięć ruchów każdej partii, bez uczenia się na pamięć ani jednego wariantu.',
+      'principes-ouverture': {
+        title: 'Trzy zasady',
+        summary: 'Centrum, rozwój, bezpieczeństwo króla. Cała reszta z tego wynika.',
+        e1: {
+          say: 'Otwarcie ma trzy cele i tylko trzy. Zająć centrum. Wyprowadzić figury. Zabezpieczyć króla. Jeśli twoje pierwsze dziesięć ruchów służy tym trzem celom, grasz dobrze.',
+        },
+        e2: {
+          say: 'Pierwsza zasada: centrum. Przesuń centralnego piona o dwa pola. Zagraj e4.',
+          instruction: 'Zagraj pionem na e4',
+          hint: 'Pion z e2 idzie o dwa pola do przodu.',
+        },
+        e3: {
+          say: 'Świetnie. Ten pion kontroluje d5 i f5 oraz otwiera przekątną twojego gońca i hetmana. Jeden ruch, trzy korzyści.',
+        },
+        e4: {
+          say: 'Druga zasada: rozwój. Wyprowadź lekką figurę w stronę centrum. Skoczek na f3 to najbardziej naturalny ruch: od razu atakuje piona na e5.',
+          instruction: 'Zagraj skoczkiem na f3',
+          hint: 'Skoczek z g1 skacze na f3.',
+        },
+        e5: {
+          say: 'Dalej tak samo: wyprowadź gońca. Na c4 celuje w f7, najsłabszy punkt czarnych na początku partii.',
+          instruction: 'Zagraj gońcem na c4',
+          hint: 'Goniec z f1 wychodzi po przekątnej.',
+        },
+        e6: {
+          say: 'Trzecia zasada: bezpieczeństwo. Obie figury na skrzydle królewskim już wyszły, więc możesz zrobić roszadę. Zrób ją teraz.',
+          instruction: 'Zrób krótką roszadę',
+          hint: 'Weź króla i postaw go na g1.',
+        },
+        e7: {
+          say: 'W cztery ruchy masz piona w centrum, dwie rozwinięte figury i bezpiecznego króla. To doskonałe otwarcie, a niczego nie trzeba było uczyć się na pamięć.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Cztery klasyczne błędy',
+        summary: 'Co na początku robią wszyscy i dlaczego tak drogo to kosztuje.',
+        e1: {
+          say: 'Błąd numer jeden: za wczesne wyprowadzenie hetmana. To kuszące, jest potężny. Zobaczmy, co się dzieje.',
+        },
+        e2: {
+          say: 'Białe grają hetmanem na h5. Grozi mat na f7, ale czarne łatwo się bronią, a potem gonią hetmana, rozwijając figury z zyskiem tempa.',
+        },
+        e3: {
+          say: 'Czarne wyprowadzają skoczka i zarazem się bronią. One się rozwijają, białe nie. Każdy ruch, który goni hetmana, daje im tempo.',
+        },
+        e4: {
+          say: 'Błąd numer dwa: dwa ruchy tą samą figurą w otwarciu. Każdy ruch powinien wyprowadzać **nową** figurę. Do rozwinięcia jest osiem figur, a ruchów na to tylko około dziesięciu.',
+        },
+        e5: {
+          say: 'Błąd numer trzy: niepotrzebne ruchy pionami na skrzydłach. a3 i h3 niczego nie rozwijają, nie zajmują centrum i trochę osłabiają pozycję. Dwa stracone ruchy.',
+        },
+        e6: {
+          say: 'Błąd numer cztery: ruch królem. Nie dość, że zostaje w centrum, to jeszcze na zawsze traci prawo do roszady. Partia będzie bardzo niewygodna.',
+        },
+        e7: {
+          say: 'Zapamiętaj tylko tyle: w każdym ruchu nowa figura, w stronę centrum, i roszada przed dziesiątym ruchem. Samo to oszczędzi ci osiemdziesięciu procent złych otwarć.',
+        },
+      },
+    },
     milieu: {
+      title: 'Gra środkowa',
+      description:
+        'Figury wyszły, król jest bezpieczny… i co dalej? Oto jak znaleźć plan, zamiast grać na chybił trafił.',
       'colonnes-ouvertes': {
-        title: 'Otwarte linie',
+        title: 'Otwarte kolumny',
+        summary: 'Kolumna bez pionów to autostrada. Należy do wież.',
+        e1: {
+          say: 'Otwarta kolumna to kolumna, na której nie ma żadnego piona, ani białego, ani czarnego. Tutaj właśnie otworzyła się kolumna d: to droga do obozu przeciwnika.',
+        },
+        e2: {
+          say: 'Postaw na niej wieżę. W grze środkowej i w końcówce wieża na otwartej kolumnie jest warta znacznie więcej niż wieża uwięziona za swoimi pionami.',
+          instruction: 'Zagraj wieżą na d1',
+          hint: 'Przeprowadź jedną z wież na d1, za hetmana.',
+        },
+        e3: {
+          say: 'Ta zasada sięga dalej: dwie wieże zdwojone na tej samej otwartej kolumnie są prawie nie do zatrzymania. A wieża, która dotrze do siódmego rzędu, pożera tam piony.',
+        },
+        e4: {
+          say: 'Gdy żadna kolumna nie jest otwarta, szukaj **półotwartej**: bez twojego piona, ale z pionem przeciwnika. Ten pion staje się nieruchomym celem.',
+        },
       },
       'avant-poste': {
         title: 'Placówka',
+        summary: 'Wysunięte pole, na którym twój skoczek jest nietykalny. Marzenie każdej figury.',
+        e1: {
+          say: 'Placówka to wysunięte pole w obozie przeciwnika, bronione przez twojego piona, którego nigdy nie zaatakuje żaden pion przeciwnika.',
+        },
+        e2: {
+          say: 'Skoczek na e5 stoi tu na placówce: żaden czarny pion nigdy go nie przegoni, bo czarne piony z kolumn d i f już go minęły albo ich nie ma. Zostanie tam przez całą partię.',
+        },
+        e3: {
+          say: 'Skoczek na placówce w sercu obozu przeciwnika często jest wart tyle co wieża. Szukaj takich pól za każdym razem: pojawiają się, gdy tylko przeciwnik przesuwa piony.',
+        },
+      },
+      'securite-roi': {
+        title: 'Bezpieczeństwo króla',
+        summary: 'Trzy nietknięte piony przed nim, bo inaczej przychodzi atak.',
+        e1: {
+          say: 'Króla po roszadzie, z trzema nietkniętymi pionami przed sobą, bardzo trudno zaatakować. To ustawienie trzeba zachować.',
+        },
+        e2: {
+          say: 'Każdy pion, który rusza się sprzed króla, tworzy trwałą słabość. Tutaj g6 osłabiło pola f6 i h6, a przede wszystkim długą przekątną.',
+        },
+        e3: {
+          say: 'Prosta zasada: ruszaj piony sprzed króla tylko wtedy, gdy musisz, albo żeby zrobić pole ucieczki. Każdy taki ruch to drzwi, które otwierasz.',
+        },
+        e4: {
+          say: 'I wniosek: gdy atakujesz króla, policz jego obrońców. Jeśli masz więcej atakujących figur, niż jest wokół niego obrońców, zaczynaj atak. W przeciwnym razie najpierw popraw swoje figury.',
+        },
       },
     },
     finale: {
+      title: 'Końcówki',
+      description:
+        'Mało figur, bardzo dużo precyzji. To tutaj wygrywa się równe partie i to tutaj większość klubowych graczy nigdy się niczego nie uczyła.',
       'roi-actif': {
         title: 'Król staje się figurą',
+        summary: 'Przez całą partię się chował. W końcówce idzie na pierwszą linię.',
+        e1: {
+          say: 'Dopóki na szachownicy są hetmany, król się chowa. Gdy tylko znikną, wszystko się zmienia: król staje się figurą atakującą, mniej więcej tak silną jak skoczek.',
+        },
+        e2: {
+          say: 'W końcówce pierwszy odruch jest zawsze ten sam: zaprowadź króla do centrum. Król w centrum sięga obu skrzydeł; król w rogu zawsze się spóźnia.',
+        },
+        e3: {
+          say: 'Prowadź króla w stronę centrum.',
+          instruction: 'Rusz króla do przodu',
+          hint: 'Król robi jeden krok w stronę centrum.',
+        },
+        e4: {
+          say: 'Kto w końcówce zapomina uaktywnić króla, przegrywa pozycje, które spokojnie dało się obronić. Od 1200 Elo to chyba najkosztowniejszy błąd.',
+        },
       },
       opposition: {
         title: 'Opozycja',
+        summary: 'Pojedynek królów, który rozstrzyga każdą końcówkę pionową.',
+        e1: {
+          say: 'Dwa króle naprzeciw siebie, a między nimi jedno pole: to opozycja. I tu paradoks: kto **musi** się ruszyć, ten ją traci, bo musi ustąpić.',
+        },
+        e2: {
+          say: 'Tutaj ruch mają białe, więc opozycję mają czarne. Biały król będzie musiał zejść z drogi, a czarny pójdzie naprzód.',
+        },
+        e3: {
+          say: 'Dlatego jest decydująca. Król i pion przeciw królowi: jeśli broniący się król utrzyma opozycję przed pionem, jest remis. Jeśli ją straci, pion przechodzi.',
+        },
+        e4: {
+          say: 'Technika wygrywania: ruszaj **królem** przed pionem. Król toruje drogę, pion idzie za nim. Ruszenie najpierw pionem to klasyczny błąd, który zamienia wygraną w remis.',
+        },
+        e5: {
+          say: 'Zapamiętaj regułę: w końcówce pionowej król idzie pierwszy. Zawsze.',
+        },
       },
       'regle-du-carre': {
         title: 'Zasada kwadratu',
+        summary: 'Jedno spojrzenie mówi ci, czy król dogoni piona.',
+        e1: {
+          say: 'Twój pion na a2 chce zostać hetmanem. Czarny król na h4 jest daleko. Dogoni go? Jest sztuczka, która pozwala odpowiedzieć w sekundę, bez liczenia.',
+        },
+        e2: {
+          say: 'Narysuj kwadrat, którego jeden bok biegnie od piona do pola promocji. Tutaj od a2 do a8: sześć pól. Kwadrat ma więc sześć na sześć, od a2 do f8.',
+        },
+        e3: {
+          say: 'Zasada: jeśli król przeciwnika jest **wewnątrz** tego kwadratu albo może do niego wejść, dogoni piona. Jeśli jest na zewnątrz i to twój ruch, pion przechodzi.',
+        },
+        e4: {
+          say: 'Tutaj czarny król stoi na h4, poza kwadratem. Jeśli ruszysz pionem, nigdy go nie dogoni. Zasada geometryczna, żadnego liczenia.',
+        },
+        e5: {
+          say: 'Uwaga: kwadrat maleje z każdym ruchem piona, ale pion ze swojego drugiego rzędu może pójść o dwa pola, więc wtedy kwadrat liczy się od trzeciego rzędu.',
+        },
       },
       'pion-passe': {
         title: 'Wolny pion',
+        summary: 'Żaden pion przeciwnika już go nie zatrzyma. W końcówce jest na wagę złota.',
+        e1: {
+          say: 'Wolny pion to taki, którego nie zatrzyma już żaden pion przeciwnika: ani w jego kolumnie, ani w sąsiednich. Zostaje mu tylko biec.',
+        },
+        e2: {
+          say: 'W końcówce wolny pion zmusza przeciwnika do trzymania figury na jego straży. To ogromna przewaga, nawet jeśli nigdy nie zostanie hetmanem.',
+        },
+        e3: {
+          say: 'Jeszcze lepszy jest wolny pion **chroniony**, wsparty innym pionem. Król przeciwnika nie może go ani zbić, ani na dłużej zablokować.',
+        },
+        e4: {
+          say: 'I zasada Tarrascha, którą koniecznie trzeba zapamiętać: miejsce wież jest **za** wolnymi pionami. Za twoim, żeby go popychać, za pionem przeciwnika, żeby go powstrzymać.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Końcówki wieżowe',
+        summary:
+          'Philidor, żeby uratować remis, Lucena, żeby wygrać. Dwie pozycje, które trzeba znać na pamięć.',
+        e1: {
+          say: 'Prawie połowa końcówek to końcówki wieżowe, a dwie pozycje dają ci ich sedno. Oto pierwsza, pozycja Philidora. Bronisz się czarnymi, bez jednego piona. Twój król stoi przed pionem. Twoja wieża trzyma twój trzeci rząd, tutaj szósty: biały król nie może iść naprzód.',
+        },
+        e2: {
+          say: 'Białe miały tylko jeden sposób na postęp: ruszyć pionem. Ale teraz ich król nie ma już przed sobą schronienia. To sygnał: twoja wieża opuszcza szósty rząd i schodzi na sam dół, by dawać szachy od tyłu.',
+          instruction: 'Zejdź wieżą na sam dół',
+          hint: 'Wieża idzie w dół kolumny b, jak najdalej od białego króla: na b1.',
+        },
+        e3: {
+          say: 'Biały król podchodzi i grozi matem na a8. Bez paniki: szach od tyłu.',
+          instruction: 'Daj szacha w kolumnie f',
+          hint: 'Wieża przesuwa się po pierwszym rzędzie z b1 na f1: szach białemu królowi.',
+        },
+        e4: {
+          say: 'I tak dalej: szach, szach, szach. Biały król nie ma się gdzie schować, jego pion jest teraz przed nim, a nie za nim. Jeśli ucieknie przed szachami, pion pada. To remis. Zapamiętaj: wieża na szóstym rzędzie, dopóki pion do niego nie dotarł, a gdy tylko dotrze, na sam dół.',
+        },
+        e5: {
+          say: 'Druga pozycja, Luceny. Tym razem atakujesz ty, białymi. Twój pion jest o krok od promocji, a przed nim stoi twój król. Twoja wieża nie pozwala czarnemu królowi przejść przez kolumnę f. Problem: twój król jest zamknięty. Jeśli wyjdzie, czarna wieża będzie go nękać szachami.',
+        },
+        e6: {
+          say: 'Odpowiedź nazywa się budowaniem mostu. Zanim król wyjdzie, podnieś wieżę na czwarty rząd. Później będzie dla niego schronieniem.',
+          instruction: 'Podnieś wieżę na f4',
+          hint: 'Wieża idzie z f1 na f4 i zostaje w kolumnie f.',
+        },
+        e7: {
+          say: 'Teraz wychodzi król.',
+          instruction: 'Wyprowadź króla na e7',
+          hint: 'Król idzie na e7, obok swojego piona, który pozostaje broniony.',
+        },
+        e8: {
+          say: 'Szach. Twój król schodzi zygzakiem w stronę wieży i nigdy nie puszcza piona.',
+          instruction: 'Zagraj królem na d6',
+          hint: 'Z d6 król wciąż broni piona na d7.',
+        },
+        e9: {
+          say: 'Kolejny szach. Zygzak trwa.',
+          instruction: 'Zagraj królem na e6',
+          hint: 'Z e6 król wciąż broni piona na d7.',
+        },
+        e10: {
+          say: 'Jeszcze jeden. Został tylko krok.',
+          instruction: 'Zagraj królem na d5',
+          hint: 'Król idzie na d5. Tuż za nim pole d4 leży w rzędzie twojej wieży.',
+        },
+        e11: {
+          say: 'Dlatego twoja wieża czekała na czwartym rzędzie. Zasłoń się nią: to jest most. Broniona przez króla, kończy szachy na dobre.',
+          instruction: 'Zasłoń się wieżą na d4',
+          hint: 'Wieża przesuwa się z f4 na d4, między twojego króla a czarną wieżę.',
+        },
+        e12: {
+          say: 'Koniec szachów: pion zostaje hetmanem. Zapamiętaj obie metody. W obronie Philidor: wieża na szósty rząd, a gdy pion ruszy, na sam dół. W ataku Lucena: wieża na czwarty rząd, potem wychodzi król, a wieża buduje most.',
+        },
       },
     },
     tactique: {

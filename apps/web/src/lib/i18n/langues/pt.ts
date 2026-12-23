@@ -4135,26 +4135,253 @@ export const pt: Traduction = {
         theme: 'Peça presa',
       },
     },
+    ouverture: {
+      title: 'Abrir bem',
+      description:
+        'Três princípios bastam para jogar direito os dez primeiros lances de qualquer partida, sem decorar uma única variante.',
+      'principes-ouverture': {
+        title: 'Os três princípios',
+        summary: 'Centro, desenvolvimento, segurança do rei. Todo o resto vem daí.',
+        e1: {
+          say: 'A abertura tem três objetivos, e só três. Ocupar o centro. Tirar as peças de casa. Colocar o rei em segurança. Se os seus dez primeiros lances servem a esses três fins, você está jogando bem.',
+        },
+        e2: {
+          say: 'Primeiro princípio: o centro. Avance um peão central duas casas. Jogue e4.',
+          instruction: 'Jogue o peão em e4',
+          hint: 'O peão de e2 avança duas casas.',
+        },
+        e3: {
+          say: 'Excelente. Esse peão controla d5 e f5, e libera a diagonal do seu bispo e a da sua dama. Um lance, três benefícios.',
+        },
+        e4: {
+          say: 'Segundo princípio: o desenvolvimento. Saia com uma peça menor em direção ao centro. O cavalo em f3 é o lance mais natural: ele já ataca o peão em e5.',
+          instruction: 'Jogue o cavalo em f3',
+          hint: 'O cavalo de g1 pula para f3.',
+        },
+        e5: {
+          say: 'Continue: saia com o bispo. Em c4 ele mira f7, o ponto mais fraco do lado das pretas no começo da partida.',
+          instruction: 'Jogue o bispo em c4',
+          hint: 'O bispo de f1 sai pela diagonal.',
+        },
+        e6: {
+          say: 'Terceiro princípio: a segurança. Suas duas peças da ala do rei já saíram, então você pode rocar. Faça isso agora.',
+          instruction: 'Faça o roque pequeno',
+          hint: 'Pegue o rei e coloque em g1.',
+        },
+        e7: {
+          say: 'Em quatro lances você tem um peão no centro, duas peças desenvolvidas e o rei em segurança. É uma abertura perfeita, e você não decorou nada.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Os quatro erros clássicos',
+        summary: 'O que todo mundo faz no começo, e por que custa tão caro.',
+        e1: {
+          say: 'Erro número um: sair com a dama cedo demais. É tentador, ela é poderosa. Vamos ver o que acontece.',
+        },
+        e2: {
+          say: 'As brancas jogam a dama em h5. Ela ameaça mate em f7, mas as pretas defendem com facilidade e depois a perseguem enquanto desenvolvem as peças ganhando tempo.',
+        },
+        e3: {
+          say: 'As pretas saem com um cavalo e ao mesmo tempo defendem. Elas se desenvolvem, as brancas não. Cada lance que persegue a dama faz ganhar um tempo.',
+        },
+        e4: {
+          say: 'Erro número dois: mover a mesma peça duas vezes na abertura. Cada lance deveria tirar uma peça **nova**. São oito peças para desenvolver e só uns dez lances para isso.',
+        },
+        e5: {
+          say: 'Erro número três: lances de peão inúteis nas alas. a3 e h3 não desenvolvem nada, não ocupam o centro e enfraquecem um pouco a posição. Dois lances desperdiçados.',
+        },
+        e6: {
+          say: 'Erro número quatro: mover o rei. Além de ficar no centro, ele perde para sempre o direito de rocar. A partida vai ser muito desconfortável.',
+        },
+        e7: {
+          say: 'Lembre-se só disto: uma peça nova a cada lance, em direção ao centro, e o roque antes do lance dez. Só isso já evita oitenta por cento das aberturas ruins.',
+        },
+      },
+    },
     milieu: {
+      title: 'O meio-jogo',
+      description:
+        'As peças saíram, o rei está seguro… e agora? Veja como encontrar um plano em vez de jogar ao acaso.',
       'colonnes-ouvertes': {
         title: 'As colunas abertas',
+        summary: 'Uma coluna sem peões é uma rodovia. Ela pertence às torres.',
+        e1: {
+          say: 'Uma coluna aberta é uma coluna sem nenhum peão, nem branco nem preto. Aqui a coluna d acabou de se abrir: é o caminho para o campo inimigo.',
+        },
+        e2: {
+          say: 'Coloque sua torre nela. No meio-jogo e no final, uma torre numa coluna aberta vale muito mais do que uma torre presa atrás dos seus peões.',
+          instruction: 'Jogue uma torre em d1',
+          hint: 'Leve uma das suas torres para d1, atrás da sua dama.',
+        },
+        e3: {
+          say: 'O princípio vai além: duas torres dobradas na mesma coluna aberta são quase irresistíveis. E uma torre que chega à sétima fileira devora os peões por lá.',
+        },
+        e4: {
+          say: 'Quando não há coluna aberta, procure uma **semiaberta**: sem nenhum peão seu, mas com um peão inimigo. Esse peão vira um alvo fixo.',
+        },
       },
       'avant-poste': {
         title: 'O posto avançado',
+        summary: 'Uma casa avançada onde seu cavalo é intocável. O sonho de toda peça.',
+        e1: {
+          say: 'Um posto avançado é uma casa no campo inimigo, protegida por um dos seus peões, que nenhum peão inimigo poderá atacar.',
+        },
+        e2: {
+          say: 'Aqui o cavalo em e5 está num posto avançado: nenhum peão preto vai conseguir expulsá-lo, porque os peões pretos das colunas d e f já passaram ou não estão mais lá. Ele vai ficar ali a partida toda.',
+        },
+        e3: {
+          say: 'Um cavalo num posto avançado no coração do campo inimigo muitas vezes vale uma torre. Procure essas casas sempre: elas aparecem assim que o adversário avança os peões.',
+        },
+      },
+      'securite-roi': {
+        title: 'A segurança do rei',
+        summary: 'Três peões intactos à frente dele, ou o ataque chega.',
+        e1: {
+          say: 'Um rei rocado com os três peões intactos à frente é muito difícil de atacar. É essa a formação a preservar.',
+        },
+        e2: {
+          say: 'Cada peão que avança na frente do rei cria uma fraqueza permanente. Aqui g6 enfraqueceu as casas f6 e h6, e principalmente a grande diagonal.',
+        },
+        e3: {
+          say: 'Uma regra simples: só avance os peões da frente do seu rei se for obrigado, ou para abrir uma casa de fuga. Cada avanço é uma porta que você abre.',
+        },
+        e4: {
+          say: 'E a consequência: quando atacar um rei, conte os defensores. Se você tem mais peças atacando do que há defensores em volta dele, lance o ataque. Senão, melhore suas peças primeiro.',
+        },
       },
     },
     finale: {
+      title: 'Os finais',
+      description:
+        'Poucas peças, muita precisão. É aqui que se ganham as partidas iguais, e é aqui que a maioria dos jogadores de clube nunca aprendeu nada.',
       'roi-actif': {
-        title: 'O rei vira peça',
+        title: 'O rei vira uma peça',
+        summary: 'A partida toda ele se escondeu. No final, vai para a linha de frente.',
+        e1: {
+          say: 'Enquanto há damas no tabuleiro, o rei se esconde. Assim que elas somem, tudo muda: o rei vira uma peça de ataque, mais ou menos tão forte quanto um cavalo.',
+        },
+        e2: {
+          say: 'No final, o primeiro reflexo é sempre o mesmo: centralize o rei. Um rei no centro alcança as duas alas; um rei no canto sempre chega tarde.',
+        },
+        e3: {
+          say: 'Caminhe com seu rei para o centro.',
+          instruction: 'Avance o rei',
+          hint: 'O rei dá um passo em direção ao centro.',
+        },
+        e4: {
+          say: 'Quem esquece de ativar o rei no final perde posições perfeitamente defensáveis. É provavelmente o erro mais caro a partir de 1200 Elo.',
+        },
       },
       opposition: {
         title: 'A oposição',
+        summary: 'O duelo de reis que decide todo final de peões.',
+        e1: {
+          say: 'Dois reis frente a frente, com uma casa entre eles: isso é a oposição. E aqui está o paradoxo: quem **tem** que jogar a perde, porque é obrigado a ceder terreno.',
+        },
+        e2: {
+          say: 'Aqui é a vez das brancas, então a oposição é das pretas. O rei branco vai ter que sair do caminho, e o rei preto vai avançar.',
+        },
+        e3: {
+          say: 'Por isso ela é decisiva. Rei e peão contra rei: se o rei que defende mantém a oposição na frente do peão, a partida empata. Se a perde, o peão passa.',
+        },
+        e4: {
+          say: 'A técnica para vencer: avance o **rei** antes do peão. O rei abre caminho, o peão vem atrás. Avançar o peão primeiro é o erro clássico que transforma uma vitória em empate.',
+        },
+        e5: {
+          say: 'Lembre-se da fórmula: num final de peões, o rei vai primeiro. Sempre.',
+        },
       },
       'regle-du-carre': {
         title: 'A regra do quadrado',
+        summary: 'Uma olhada diz se um rei alcança um peão.',
+        e1: {
+          say: 'Seu peão em a2 quer virar dama. O rei preto em h4 está longe. Ele alcança? Existe um truque para responder em um segundo, sem contar.',
+        },
+        e2: {
+          say: 'Desenhe um quadrado com um lado que vai do peão até a casa de promoção. Aqui, de a2 a a8: seis casas. O quadrado é então de seis por seis, de a2 a f8.',
+        },
+        e3: {
+          say: 'A regra: se o rei inimigo está **dentro** desse quadrado, ou pode entrar nele, ele alcança o peão. Se está fora e é a sua vez, o peão passa.',
+        },
+        e4: {
+          say: 'Aqui o rei preto está em h4, fora do quadrado. Se você avançar o peão, ele nunca o alcança. Uma regra geométrica, nenhum cálculo.',
+        },
+        e5: {
+          say: 'Atenção: o quadrado encolhe a cada avanço do peão, mas um peão que sai da segunda fileira pode avançar duas casas, então nesse caso o quadrado é contado a partir da terceira fileira.',
+        },
       },
       'pion-passe': {
         title: 'O peão passado',
+        summary: 'Nenhum peão inimigo pode mais detê-lo. No final, vale ouro.',
+        e1: {
+          say: 'Um peão passado é um peão que nenhum peão inimigo pode mais deter: nem na coluna dele, nem nas vizinhas. Só lhe resta correr.',
+        },
+        e2: {
+          say: 'No final, um peão passado obriga o adversário a prender uma peça para vigiá-lo. É uma vantagem enorme, mesmo que ele nunca vire dama.',
+        },
+        e3: {
+          say: 'Melhor ainda: o peão passado **protegido**, apoiado por outro peão. O rei adversário não consegue nem tomá-lo nem bloqueá-lo por muito tempo.',
+        },
+        e4: {
+          say: 'E a regra de Tarrasch, que você precisa guardar: as torres ficam **atrás** dos peões passados. Atrás do seu para empurrá-lo, atrás do peão adversário para segurá-lo.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Os finais de torres',
+        summary:
+          'Philidor para salvar o empate, Lucena para vencer. As duas posições para saber de cor.',
+        e1: {
+          say: 'Quase metade dos finais são de torres, e duas posições dão a você o essencial. Esta é a primeira, a posição de Philidor. Você defende com as pretas, com um peão a menos. Seu rei está na frente do peão. Sua torre controla a sua terceira fileira, aqui a sexta: o rei branco não consegue avançar.',
+        },
+        e2: {
+          say: 'As brancas só tinham um jeito de progredir: avançar o peão. Mas agora o rei delas não tem mais abrigo à frente. É o sinal: sua torre deixa a sexta fileira e desce até o fundo, para dar xeques por trás.',
+          instruction: 'Desça a torre até o fundo',
+          hint: 'A torre desce pela coluna b, o mais longe possível do rei branco: até b1.',
+        },
+        e3: {
+          say: 'O rei branco se aproxima e ameaça mate em a8. Sem pânico: xeque por trás.',
+          instruction: 'Dê xeque na coluna f',
+          hint: 'A torre desliza pela primeira fileira, de b1 a f1: xeque no rei branco.',
+        },
+        e4: {
+          say: 'E você continua: xeque, xeque, xeque. O rei branco não tem onde se esconder, o peão agora está na frente dele, não atrás. Se ele se afasta para fugir dos xeques, o peão cai. É empate. Lembre-se: torre na sexta fileira enquanto o peão não chegou lá, e até o fundo assim que ele chegar.',
+        },
+        e5: {
+          say: 'Segunda posição, a de Lucena. Desta vez é você quem ataca, com as brancas. Seu peão está a um passo de virar dama, com o rei na frente. Sua torre impede o rei preto de cruzar a coluna f. O problema: seu rei está preso. Se ele sai, a torre preta o persegue com xeques.',
+        },
+        e6: {
+          say: 'A resposta se chama construir a ponte. Antes de sair com o rei, suba a torre para a quarta fileira. Mais tarde ela será um abrigo.',
+          instruction: 'Suba a torre para f4',
+          hint: 'A torre vai de f1 a f4, sem sair da coluna f.',
+        },
+        e7: {
+          say: 'Agora o rei sai.',
+          instruction: 'Saia com o rei para e7',
+          hint: 'O rei vai para e7, ao lado do peão, que continua protegido.',
+        },
+        e8: {
+          say: 'Xeque. Seu rei desce em direção à torre, em zigue-zague, sem nunca largar o peão.',
+          instruction: 'Jogue o rei em d6',
+          hint: 'Em d6, o rei ainda protege o peão em d7.',
+        },
+        e9: {
+          say: 'Outro xeque. O zigue-zague continua.',
+          instruction: 'Jogue o rei em e6',
+          hint: 'Em e6, o rei ainda protege o peão em d7.',
+        },
+        e10: {
+          say: 'Mais um. Falta só um passo.',
+          instruction: 'Jogue o rei em d5',
+          hint: 'O rei vai para d5. Logo atrás, a casa d4 está na fileira da sua torre.',
+        },
+        e11: {
+          say: 'É por isso que sua torre esperava na quarta fileira. Coloque-a no meio: essa é a ponte. Protegida pelo rei, ela acaba com os xeques de vez.',
+          instruction: 'Interponha a torre em d4',
+          hint: 'A torre desliza de f4 a d4, entre seu rei e a torre preta.',
+        },
+        e12: {
+          say: 'Acabaram os xeques: o peão vira dama. Lembre-se dos dois métodos. Na defesa, Philidor: torre na sexta fileira, depois até o fundo assim que o peão avança. No ataque, Lucena: torre na quarta fileira, depois o rei sai, e a torre faz a ponte.',
+        },
       },
     },
     tactique: {

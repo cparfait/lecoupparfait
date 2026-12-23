@@ -4079,26 +4079,253 @@ export const tr: Traduction = {
         theme: 'Kapana kısılmış taş',
       },
     },
+    ouverture: {
+      title: 'İyi açılış yapmak',
+      description:
+        'Üç ilke, herhangi bir oyunun ilk on hamlesini düzgün oynamaya yeter; tek bir varyant ezberlemeden.',
+      'principes-ouverture': {
+        title: 'Üç ilke',
+        summary: 'Merkez, gelişim, şah güvenliği. Geri kalan her şey bunlardan çıkar.',
+        e1: {
+          say: 'Açılışın üç amacı vardır, yalnızca üç. Merkezi tutmak. Taşları çıkarmak. Şahı güvene almak. İlk on hamlen bu üç amaca hizmet ediyorsa iyi oynuyorsun demektir.',
+        },
+        e2: {
+          say: 'Birinci ilke: merkez. Bir merkez piyonunu iki kare ilerlet. e4 oyna.',
+          instruction: 'Piyonu e4’e oyna',
+          hint: 'e2’deki piyon iki kare ilerler.',
+        },
+        e3: {
+          say: 'Mükemmel. Bu piyon d5 ve f5’i kontrol ediyor, filinin ve vezirinin çaprazını da açıyor. Bir hamle, üç kazanç.',
+        },
+        e4: {
+          say: 'İkinci ilke: gelişim. Merkeze doğru bir hafif taş çıkar. Atı f3’e oynamak en doğal hamledir: hemen e5’teki piyona saldırır.',
+          instruction: 'Atı f3’e oyna',
+          hint: 'g1’deki at f3’e atlar.',
+        },
+        e5: {
+          say: 'Devam et: filini çıkar. c4’ten f7’yi hedef alır, yani oyunun başında siyahın en zayıf noktasını.',
+          instruction: 'Fili c4’e oyna',
+          hint: 'f1’deki fil çapraz boyunca çıkar.',
+        },
+        e6: {
+          say: 'Üçüncü ilke: güvenlik. Şah kanadındaki iki taşın da çıktı, artık rok yapabilirsin. Şimdi yap.',
+          instruction: 'Kısa rok yap',
+          hint: 'Şahı al ve g1’e koy.',
+        },
+        e7: {
+          say: 'Dört hamlede merkezde bir piyonun, gelişmiş iki taşın ve güvende bir şahın var. Bu kusursuz bir açılış ve hiçbir şey ezberlemedin.',
+        },
+      },
+      'erreurs-ouverture': {
+        title: 'Dört klasik hata',
+        summary: 'Başlangıçta herkesin yaptığı şeyler ve neden bu kadar pahalıya patladıkları.',
+        e1: {
+          say: 'Bir numaralı hata: veziri çok erken çıkarmak. Çekici gelir, güçlü bir taştır. Bakalım ne oluyor.',
+        },
+        e2: {
+          say: 'Beyaz veziri h5’e oynuyor. f7’de mat tehdidi var ama siyah kolayca savunuyor, sonra da taşlarını tempo kazanarak geliştirirken veziri kovalıyor.',
+        },
+        e3: {
+          say: 'Siyah savunurken bir at çıkarıyor. Siyah gelişiyor, beyaz gelişmiyor. Veziri kovalayan her hamle bir tempo kazandırır.',
+        },
+        e4: {
+          say: 'İki numaralı hata: açılışta aynı taşı iki kez oynamak. Her hamle **yeni** bir taş çıkarmalı. Geliştirilecek sekiz taş ve bunun için yalnızca on kadar hamle var.',
+        },
+        e5: {
+          say: 'Üç numaralı hata: kanatlarda gereksiz piyon hamleleri. a3 ve h3 hiçbir şey geliştirmez, merkezi almaz ve konumu biraz zayıflatır. İki hamle boşa gider.',
+        },
+        e6: {
+          say: 'Dört numaralı hata: şahı oynamak. Merkezde kaldığı gibi rok hakkını da sonsuza dek kaybeder. Oyun çok rahatsız geçer.',
+        },
+        e7: {
+          say: 'Yalnızca şunu aklında tut: her hamlede yeni bir taş, merkeze doğru ve onuncu hamleden önce rok. Yalnızca bu bile seni kötü açılışların yüzde sekseninden korur.',
+        },
+      },
+    },
     milieu: {
+      title: 'Oyun ortası',
+      description:
+        'Taşlar çıktı, şah güvende… peki şimdi? Rastgele oynamak yerine plan bulmanın yolu burada.',
       'colonnes-ouvertes': {
-        title: 'Açık sütunlar',
+        title: 'Açık dikeyler',
+        summary: 'Üzerinde piyon olmayan dikey bir otoyoldur. Kalelere aittir.',
+        e1: {
+          say: 'Açık dikey, üzerinde beyaz ya da siyah hiçbir piyon olmayan dikeydir. Burada d dikeyi az önce açıldı: rakip kampa giden yol orası.',
+        },
+        e2: {
+          say: 'Kaleni oraya koy. Oyun ortasında ve oyun sonunda açık dikeydeki bir kale, piyonlarının arkasında sıkışmış bir kaleden çok daha değerlidir.',
+          instruction: 'Bir kaleyi d1’e oyna',
+          hint: 'Kalelerinden birini d1’e, vezirinin arkasına getir.',
+        },
+        e3: {
+          say: 'İlke daha da ileri gider: aynı açık dikeyde çiftlenmiş iki kaleye neredeyse karşı konulmaz. Yedinci yataya ulaşan kale de oradaki piyonları silip süpürür.',
+        },
+        e4: {
+          say: 'Açık dikey yoksa **yarı açık** bir dikey ara: senin piyonun yok ama rakibin piyonu var. O piyon sabit bir hedef olur.',
+        },
       },
       'avant-poste': {
         title: 'İleri karakol',
+        summary: 'Atının dokunulmaz olduğu ilerideki kare. Her taşın hayali.',
+        e1: {
+          say: 'İleri karakol, rakip kampta kendi piyonunun koruduğu ve hiçbir rakip piyonun asla saldıramayacağı bir karedir.',
+        },
+        e2: {
+          say: 'e5’teki at burada ileri karakolda: hiçbir siyah piyon onu kovamaz, çünkü siyahın d ve f piyonları ya çoktan geçip gitti ya da yok. Bütün oyun boyunca orada kalacak.',
+        },
+        e3: {
+          say: 'Rakip kampın kalbinde ileri karakoldaki bir at çoğu zaman bir kale eder. Bu kareleri hep ara: rakip piyonlarını sürer sürmez ortaya çıkarlar.',
+        },
+      },
+      'securite-roi': {
+        title: 'Şah güvenliği',
+        summary: 'Önünde el değmemiş üç piyon, yoksa saldırı gelir.',
+        e1: {
+          say: 'Rok yapmış ve önünde el değmemiş üç piyonu olan bir şaha saldırmak çok zordur. Korunması gereken düzen bu.',
+        },
+        e2: {
+          say: 'Şahın önünden ilerleyen her piyon kalıcı bir zayıflık yaratır. Burada g6 hem f6 ile h6 karelerini hem de en önemlisi uzun çaprazı zayıflattı.',
+        },
+        e3: {
+          say: 'Basit bir kural: şahının önündeki piyonları yalnızca mecbursan ya da kaçış karesi açmak için ilerlet. Her sürüş, açtığın bir kapıdır.',
+        },
+        e4: {
+          say: 'Ve sonucu: bir şaha saldırırken savunucularını say. Çevresindeki savunuculardan daha çok saldıran taşın varsa saldırıyı başlat. Yoksa önce taşlarını iyileştir.',
+        },
       },
     },
     finale: {
+      title: 'Oyun sonları',
+      description:
+        'Az taş, çok fazla kesinlik. Eşit oyunlar burada kazanılır ve kulüp oyuncularının çoğu burada hiçbir şey öğrenmemiştir.',
       'roi-actif': {
-        title: 'Şah bir taşa dönüşür',
+        title: 'Şah bir taşa dönüşüyor',
+        summary: 'Bütün oyun saklanıyordu. Oyun sonunda cepheye gider.',
+        e1: {
+          say: 'Vezirler tahtadayken şah saklanır. Onlar gidince her şey değişir: şah, aşağı yukarı bir at kadar güçlü bir saldırı taşı olur.',
+        },
+        e2: {
+          say: 'Oyun sonunda ilk refleks hep aynıdır: şahını merkeze getir. Merkezdeki şah iki kanada da yetişir; köşesindeki şah hep geç kalır.',
+        },
+        e3: {
+          say: 'Şahını merkeze doğru yürüt.',
+          instruction: 'Şahı ilerlet',
+          hint: 'Şah merkeze doğru bir adım atar.',
+        },
+        e4: {
+          say: 'Oyun sonunda şahını etkinleştirmeyi unutan, rahatça tutulabilecek konumları kaybeder. 1200 Elo’dan sonra belki de en pahalı hata budur.',
+        },
       },
       opposition: {
-        title: 'Karşıtlık',
+        title: 'Opozisyon',
+        summary: 'Her piyon oyun sonunu belirleyen şah düellosu.',
+        e1: {
+          say: 'Karşı karşıya duran iki şah, aralarında bir kare: opozisyon budur. Tuhaflık da burada: oynamak **zorunda** olan onu kaybeder, çünkü yer vermek zorundadır.',
+        },
+        e2: {
+          say: 'Burada sıra beyazda, yani opozisyon siyahta. Beyaz şah kenara çekilmek zorunda kalacak, siyah şah ilerleyecek.',
+        },
+        e3: {
+          say: 'Bu yüzden belirleyicidir. Şaha karşı şah ve piyon: savunan şah piyonun önünde opozisyonu korursa oyun berabere biter. Kaybederse piyon geçer.',
+        },
+        e4: {
+          say: 'Kazanma tekniği: **şahını** piyonundan önce ilerlet. Şah yolu açar, piyon arkadan gelir. Önce piyonu sürmek, galibiyeti beraberliğe çeviren klasik hatadır.',
+        },
+        e5: {
+          say: 'Formülü aklında tut: piyon oyun sonunda önce şah gider. Her zaman.',
+        },
       },
       'regle-du-carre': {
         title: 'Kare kuralı',
+        summary: 'Bir şahın piyonu yakalayıp yakalamadığını bir bakışta anlarsın.',
+        e1: {
+          say: 'a2’deki piyonun vezir olmak istiyor. h4’teki siyah şah uzakta. Onu yakalar mı? Saymadan, bir saniyede cevap vermenin bir yolu var.',
+        },
+        e2: {
+          say: 'Bir kenarı piyondan terfi karesine uzanan bir kare çiz. Burada a2’den a8’e: altı kare. Demek ki altıya altı, a2’den f8’e uzanan bir alan.',
+        },
+        e3: {
+          say: 'Kural: rakip şah bu alanın **içindeyse** ya da içine girebiliyorsa piyonu yakalar. Dışındaysa ve sıra sendeyse piyon geçer.',
+        },
+        e4: {
+          say: 'Burada siyah şah h4’te, alanın dışında. Piyonu sürersen onu asla yakalayamaz. Geometrik bir kural, hesap yok.',
+        },
+        e5: {
+          say: 'Dikkat: alan her piyon sürüşünde küçülür ama ikinci yatayından başlayan bir piyon iki kare ilerleyebilir; bu durumda alan üçüncü yataydan sayılır.',
+        },
       },
       'pion-passe': {
         title: 'Geçer piyon',
+        summary: 'Artık hiçbir rakip piyon onu durduramaz. Oyun sonunda altın değerindedir.',
+        e1: {
+          say: 'Geçer piyon, ne kendi dikeyinde ne komşu dikeylerde hiçbir rakip piyonun artık durduramadığı piyondur. Ona yalnızca koşmak kalır.',
+        },
+        e2: {
+          say: 'Oyun sonunda geçer piyon, rakibini onu gözetlemek için bir taş ayırmaya zorlar. Hiç vezir olmasa bile bu çok büyük bir üstünlüktür.',
+        },
+        e3: {
+          say: 'Daha da iyisi: başka bir piyonun desteklediği **korunan** geçer piyon. Rakip şah onu ne alabilir ne de uzun süre durdurabilir.',
+        },
+        e4: {
+          say: 'Bir de mutlaka hatırlanması gereken Tarrasch kuralı: kalelerin yeri geçer piyonların **arkasıdır**. Seninkinin arkasında onu itmek için, rakibinkinin arkasında onu tutmak için.',
+        },
+      },
+      'finales-de-tours': {
+        title: 'Kale oyun sonları',
+        summary:
+          'Beraberliği kurtarmak için Philidor, kazanmak için Lucena. Ezbere bilinmesi gereken iki konum.',
+        e1: {
+          say: 'Oyun sonlarının neredeyse yarısı kale oyun sonudur ve iki konum sana işin özünü verir. İşte ilki, Philidor konumu. Bir piyon eksikle siyahla savunuyorsun. Şahın piyonun önünde duruyor. Kalen senin üçüncü yatayını, burada altıncı yatayı tutuyor: beyaz şah ilerleyemiyor.',
+        },
+        e2: {
+          say: 'Beyazın ilerlemek için tek yolu vardı: piyonu sürmek. Ama artık şahının önünde sığınacak yer yok. İşaret bu: kalen altıncı yatayı bırakıp en dibe iner ve arkadan şah çeker.',
+          instruction: 'Kaleni en dibe indir',
+          hint: 'Kale b dikeyinden aşağı iner, beyaz şahtan olabildiğince uzağa: b1’e.',
+        },
+        e3: {
+          say: 'Beyaz şah yaklaşıyor ve a8’de mat tehdit ediyor. Panik yok: arkadan şah çek.',
+          instruction: 'f dikeyinde şah çek',
+          hint: 'Kale birinci yatayda b1’den f1’e kayar: beyaz şaha şah.',
+        },
+        e4: {
+          say: 'Ve sürdürürsün: şah, şah, şah. Beyaz şahın saklanacak yeri yok, piyonu artık arkasında değil önünde. Şahlardan kaçmak için uzaklaşırsa piyon düşer. Bu beraberlik. Aklında tut: piyon altıncı yataya varmadığı sürece kalen orada, varır varmaz en dipte.',
+        },
+        e5: {
+          say: 'İkinci konum, Lucena. Bu kez beyazla sen saldırıyorsun. Piyonun vezir olmaya bir adım uzakta, önünde de şahın var. Kalen siyah şahın f dikeyini geçmesini engelliyor. Sorun şu: şahın kapalı. Dışarı çıkarsa siyah kale onu şahlarla bunaltır.',
+        },
+        e6: {
+          say: 'Cevabın adı köprü kurmak. Şahın çıkmadan önce kaleni dördüncü yataya çıkar. İleride sığınak olacak.',
+          instruction: 'Kaleyi f4’e çıkar',
+          hint: 'Kale f1’den f4’e gider, f dikeyinde kalarak.',
+        },
+        e7: {
+          say: 'Şimdi şah çıkıyor.',
+          instruction: 'Şahı e7’ye çıkar',
+          hint: 'Şah e7’ye, korunmaya devam eden piyonunun yanına gider.',
+        },
+        e8: {
+          say: 'Şah. Şahın piyonunu hiç bırakmadan zikzak çizerek kalene doğru iner.',
+          instruction: 'Şahı d6’ya oyna',
+          hint: 'Şah d6’da hâlâ d7’deki piyonu koruyor.',
+        },
+        e9: {
+          say: 'Bir şah daha. Zikzak sürüyor.',
+          instruction: 'Şahı e6’ya oyna',
+          hint: 'Şah e6’da hâlâ d7’deki piyonu koruyor.',
+        },
+        e10: {
+          say: 'Bir tane daha. Yalnızca bir adım kaldı.',
+          instruction: 'Şahı d5’e oyna',
+          hint: 'Şah d5’e gider. Hemen arkasındaki d4 karesi kalenin yatayında.',
+        },
+        e11: {
+          say: 'Kalen dördüncü yatayda işte bunun için bekliyordu. Onu araya koy: köprü bu. Şahın koruduğu kale, şahları kesin olarak bitirir.',
+          instruction: 'Kaleyi araya, d4’e koy',
+          hint: 'Kale f4’ten d4’e kayar, şahınla siyah kalenin arasına.',
+        },
+        e12: {
+          say: 'Artık şah yok: piyon vezir oluyor. İki yöntemi aklında tut. Savunurken Philidor: kale altıncı yatayda, piyon ilerler ilerlemez en dibe. Saldırırken Lucena: kale dördüncü yataya, sonra şah çıkar, kale köprüyü kurar.',
+        },
       },
     },
     tactique: {
