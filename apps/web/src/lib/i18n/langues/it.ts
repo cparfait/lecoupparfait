@@ -285,6 +285,7 @@ export const it: Traduction = {
     summaryRated: 'partita classificata',
     summaryCoach: 'allenatore attivo',
     summaryPlain: 'senza commenti',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Caricamento del motore…',
     thinking: 'sta pensando…',
     engineLevel: 'Livello {niveau}',
@@ -334,6 +335,7 @@ export const it: Traduction = {
       'il servizio dei punteggi non era disponibile. La partita resta archiviata.',
     unratedUnknown: "il server non l'ha contata.",
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Senza limite',
     tcHelp3: 'Tre minuti a testa, senza incremento. Per i riflessi.',
     tcHelp5: 'Cinque minuti a testa, senza incremento.',
@@ -347,6 +349,7 @@ export const it: Traduction = {
     ladderLabel: 'Scegli il livello dell’avversario, da 1 a {n}',
     ladderCard: 'Livello {n}, {nom}, circa {elo} Elo',
     ladderLevel: 'Livello {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'già battuto',
     ladderTier: 'Fascia «{palier}». Non conosci il tuo livello?',
     ladderTest: 'Te lo dice il test di livello',
@@ -1175,7 +1178,87 @@ export const it: Traduction = {
   },
 
   ia: {
+    title: 'Assistente IA',
+    optional: 'Facoltativo. Tutto il resto dell’app funziona senza.',
+    blurbBefore:
+      'La spiegazione di ogni mossa la scrive l’app, offline e senza alcuna chiave. Collegando il tuo account aggiungi una cosa in più:',
+    blurbStrong: 'far rivedere una partita intera e fare le tue domande',
+    blurbAfter: ': «e se avessi giocato altro?», «perché quella casa è debole?».',
+    enable: 'Attiva l’assistente',
+    enableHint: 'Con il tuo account, o con un servizio gratuito che non lo richiede.',
+    provider: 'Fornitore',
+    onYourMachine: 'sul tuo computer',
+    keyRequired: 'chiave necessaria',
+    keyOptional: 'chiave facoltativa',
+    apiKey: 'Chiave API',
+    pasteKey: 'Incolla qui la tua chiave',
+    keyOptionalPlaceholder: 'Lascia vuoto se il servizio non la chiede',
+    keyStorage: 'Salvata solo in questo browser: mai sui nostri server, mai legata al tuo account.',
+    model: 'Modello',
+    refreshList: 'Aggiorna l’elenco',
+    pickModel: '— scegli un modello —',
+    savedModel: '{modele} (salvato)',
+    noModelLocal: 'Nessun modello rilevato. Avvia il servizio, scarica un modello, poi aggiorna.',
+    noModelRemote:
+      'Inserisci la chiave per vedere l’elenco, o scrivi l’identificativo del modello usato dal tuo fornitore.',
+    retiredModel:
+      'Questo modello è di una generazione ritirata. Fallirà alla prima chiamata: scegline uno più recente.',
+    seeModels: 'Vedi i modelli offerti da {fournisseur} ↗',
+    answerLength: 'Lunghezza delle risposte',
+    lengthShort: 'molto breve',
+    lengthMedium: 'misurata',
+    lengthLong: 'ampia',
+    testConnection: 'Prova la connessione',
+    testOk: 'risponde',
+    testKo: 'non riuscita',
+    answers: 'L’assistente risponde.',
+    noAnswer: 'L’assistente non risponde.',
+    remoteKeyBefore: 'La tua chiave è salvata in questo browser e viene inviata solo a',
+    remoteKeyMiddle:
+      '. Poiché i browser vietano di chiamare direttamente questi servizi, la richiesta',
+    remoteKeyStrong: 'passa da questo server',
+    remoteKeyAfter:
+      ', che la inoltra senza conservare nulla. Su un’istanza che non ospiti tu, questo significa fidarsi di chi la ospita; un servizio locale non ha questo inconveniente.',
+    localKeyBefore: 'Questo servizio gira sul tuo computer: il browser gli parla direttamente, e',
+    localKeyStrong: 'niente passa dai nostri server',
+    localKeyAfter:
+      '. Se la chiamata fallisce, di solito bisogna autorizzarlo a rispondere alle pagine web (variabile',
+    localKeyEnd: 'per Ollama).',
+    keysCleared: 'Chiavi cancellate da questo browser.',
+    clearKeys: 'Cancella tutte le mie chiavi da questo browser',
+    otherService: 'Altro servizio',
+    removeProvider: 'Rimuovi {nom}',
+    customName: 'Nome',
+    customUrl: 'Indirizzo dell’API',
+    customUrlHint: 'La radice compatibile con OpenAI, senza «/chat/completions».',
     customAdd: 'Aggiungi',
+    addOpenAiService: 'Aggiungi un servizio compatibile con OpenAI',
+    badAddress: 'Indirizzo non valido.',
+    badAddressHint: 'Per esempio: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Servizio compatibile con OpenAI',
+    groupFree: 'Gratuiti',
+    groupAccount: 'Con il tuo account',
+    noKeyNeeded: 'senza chiave',
+    freeKey: 'chiave gratuita',
+    someModelsFree: 'in parte gratuito',
+    getKey: 'Crea una chiave su {fournisseur} ↗',
+    mayLog: 'Questo fornitore può conservare le richieste gratuite.',
+    nonCommercial: 'Offerta gratuita solo per uso non commerciale.',
+    keyIsBilled: 'Gratis senza chiave. Se ne inserisci una, l’uso viene fatturato.',
+    emptyAnswer:
+      'Il modello non ha risposto nulla. Riprova, o scegline un altro nelle impostazioni dell’assistente.',
+    freeLimit:
+      'Il limite gratuito di questo servizio è stato raggiunto. Scegli un altro fornitore gratuito o riprova più tardi.',
+    cutShort: 'La risposta si è interrotta prima della fine.',
+    gameTitle: 'Il bilancio della partita di un’IA',
+    gameInvite:
+      'Un’IA rilegge la tua partita partendo dall’analisi del motore: che cosa l’ha decisa e su che cosa lavorare.',
+    gameConnect: 'Collega un’IA',
+    gameStart: 'Fai il bilancio della partita',
+    gameWarning: 'Scritto da un’IA: può sbagliare. Fanno fede i numeri del motore.',
+    gameSettings: 'Impostazioni dell’assistente IA',
+    askHabit: 'Quale errore ricorre di più?',
+    askTraining: 'Su che cosa dovrei lavorare questa settimana?',
   },
 
   commentary: {
@@ -1482,6 +1565,8 @@ export const it: Traduction = {
     phase: 'Fase della partita',
     allPhases: 'Tutto',
     middlegameShort: 'Mediogioco',
+    spokenPrinciple: '{regle} {pourquoi} Eccezione: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Metterli in pratica',
     practiseHint:
       'Un principio letto non cambia nulla; un principio applicato venti volte di fila cambia tutto. Le sessioni didattiche annunciano un tema prima di cominciare, proprio per questo.',
@@ -1681,6 +1766,7 @@ export const it: Traduction = {
     drawn: 'Patte',
     lost: 'Perse',
     accuracy: 'Precisione',
+    percent: '{n}%',
     lastGames: 'Ultime partite',
     noMistake: 'nessun errore',
     mistakes: '{n} errori',
@@ -1909,6 +1995,7 @@ export const it: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Nessuna mossa registrata.',
     noMoveHint: 'Collega una scacchiera elettronica e la partita si scriverà da sola.',
     intro:
@@ -1970,6 +2057,8 @@ export const it: Traduction = {
 
   stakes: {
     listenStakes: 'Ascolta la posta in gioco: {nom}',
+    spoken:
+      '{nom}. {idee} La struttura: {structure} Il piano del Bianco: {planBlancs} Il piano del Nero: {planNoirs} La trappola: {piege}',
     forWhite: 'per il Bianco',
     forBlack: 'per il Nero',
     whitePlan: 'Il piano del Bianco',
@@ -2526,6 +2615,7 @@ export const it: Traduction = {
     rankAria: 'Grado di carriera: {rang}, {xp} punti. Vedi la carriera',
     tierOf: 'Il tuo livello · {n} di {total}',
     tierUnknown: 'Il tuo livello',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: '{min} e oltre',
     estimatedAt: 'stimato a {elo}',
     tierAria: 'Livello {n} di {total}, {pct}% del percorso verso il prossimo',
@@ -2538,6 +2628,7 @@ export const it: Traduction = {
     chaptersAria: 'Capitolo {n} di {total}',
     stepDone: 'fatto',
     duelAgainst: 'Duello contro {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Continua',
     careerDone: 'Carriera completata',
     careerBlurb: '{n} capitoli, dalla prima mossa alla prima vittoria pulita.',
@@ -2819,6 +2910,7 @@ export const it: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Giulia\nMarco\nChiara\nLuca',
     title: 'Sorteggio',
     intro:
       "I colori di una partita, gli abbinamenti di un turno, l'ordine di gioco. Un sorteggio che tutti vedono e nessuno contesta.",
@@ -3246,27 +3338,217 @@ export const it: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Pezzo in presa',
+      definition:
+        'Un pezzo attaccato e non abbastanza difeso: l’altra parte può prenderlo e guadagnare materiale.',
     },
     fork: {
       name: 'Forchetta',
+      definition:
+        'Un solo pezzo attacca due o più bersagli insieme. Se ne può salvare uno alla volta, quindi l’altro è vinto.',
     },
     pin: {
       name: 'Inchiodatura',
+      definition:
+        'Un pezzo non può muoversi senza scoprirne uno più prezioso alle sue spalle. Se dietro c’è il re, non può muoversi affatto.',
     },
     skewer: {
       name: 'Infilata',
+      definition:
+        'L’inchiodatura al contrario: il pezzo prezioso sta davanti. Deve scappare, e così abbandona quello che sta dietro.',
+    },
+    discoveredAttack: {
+      name: 'Attacco di scoperta',
+      definition:
+        'Muovendo un pezzo si libera la linea di un altro, che all’improvviso colpisce un bersaglio. Due minacce nascono da una sola mossa.',
+    },
+    doubleCheck: {
+      name: 'Scacco doppio',
+      definition:
+        'Due pezzi danno scacco insieme. Interporre non serve: il re è costretto a muoversi.',
+    },
+    removingTheDefender: {
+      name: 'Eliminare il difensore',
+      definition:
+        'Catturi o scacci il pezzo che difende un bersaglio, che cade alla mossa successiva.',
+    },
+    overloadedPiece: {
+      name: 'Pezzo sovraccarico',
+      definition:
+        'Un pezzo svolge da solo due compiti di difesa. Distrailo da un lato e l’altro crolla.',
+    },
+    trappedPiece: {
+      name: 'Pezzo intrappolato',
+      definition:
+        'Un pezzo attaccato senza più case sicure: è perso, anche se nessuno l’ha ancora preso.',
     },
     backRankMate: {
       name: 'Matto del corridoio',
+      definition:
+        'Il re arroccato è chiuso dai propri pedoni sulla prima traversa. Una torre o una donna che arriva su quella traversa dà matto.',
+    },
+    smotheredMate: {
+      name: 'Matto affogato',
+      definition:
+        'Il re è completamente circondato dai propri pezzi; allora solo un cavallo può dargli matto, perché solo il cavallo li scavalca.',
+    },
+    mateIn1: {
+      name: 'Matto in uno',
+      definition: 'Una sola mossa chiude la partita.',
+    },
+    mateIn2: {
+      name: 'Matto in due',
+      definition: 'Un matto forzato in due mosse, qualunque sia la risposta.',
+    },
+    mateIn3: {
+      name: 'Matto in tre',
+      definition: 'Un matto forzato in tre mosse: nessuna difesa lo evita.',
+    },
+    mateThreat: {
+      name: 'Minaccia di matto',
+      definition: 'Il matto arriva alla prossima mossa se non si fa niente.',
     },
     sacrifice: {
       name: 'Sacrificio',
+      definition:
+        'Si dà materiale apposta per ottenere altro: un attacco, una linea aperta, un re scoperto.',
     },
     promotion: {
       name: 'Promozione',
+      definition:
+        'Un pedone che arriva all’ultima traversa diventa qualcos’altro, quasi sempre una donna.',
+    },
+    underPromotion: {
+      name: 'Sottopromozione',
+      definition:
+        'Promuovere a qualcosa di diverso da una donna: spesso un cavallo per uno scacco decisivo, o una torre per evitare lo stallo.',
+    },
+    enPassant: {
+      name: 'En passant',
+      definition:
+        'Un pedone che avanza di due case può essere catturato da un pedone avversario come se avesse avanzato di una sola, e solo alla mossa successiva.',
+    },
+    passedPawn: {
+      name: 'Pedone passato',
+      definition:
+        'Un pedone che nessun pedone avversario può fermare, né sulla sua colonna né su quelle vicine. Nel finale vale oro.',
+    },
+    protectedPassedPawn: {
+      name: 'Pedone passato protetto',
+      definition:
+        'Un pedone passato sostenuto da un altro pedone: l’altra parte non può nemmeno bloccarlo con il re senza perdere.',
+    },
+    isolatedPawn: {
+      name: 'Pedone isolato',
+      definition:
+        'Un pedone senza vicini sulle colonne adiacenti: nessun pedone può difenderlo, quindi deve farlo un pezzo.',
+    },
+    doubledPawns: {
+      name: 'Pedoni doppiati',
+      definition:
+        'Due pedoni sulla stessa colonna: si intralciano, avanzano male e difendono peggio.',
+    },
+    backwardPawn: {
+      name: 'Pedone arretrato',
+      definition:
+        'Un pedone rimasto indietro che i vicini non possono più sostenere, e la cui casa di avanzata è controllata dall’altra parte.',
+    },
+    outpost: {
+      name: 'Avamposto',
+      definition:
+        'Una casa avanzata, difesa da un pedone, che nessun pedone avversario può attaccare. Lì un cavallo è quasi intoccabile.',
+    },
+    bishopPair: {
+      name: 'Coppia degli alfieri',
+      definition:
+        'Avere entrambi gli alfieri quando l’altra parte ne ha uno solo: coprono tutte le case e diventano temibili in posizione aperta.',
+    },
+    badBishop: {
+      name: 'Alfiere cattivo',
+      definition: 'Un alfiere bloccato dai propri pedoni, tutti su case del suo colore.',
+    },
+    openFile: {
+      name: 'Colonna aperta',
+      definition:
+        'Una colonna senza nessun pedone: l’autostrada delle torri, da cui entrano nel campo avversario.',
+    },
+    semiOpenFile: {
+      name: 'Colonna semiaperta',
+      definition:
+        'Una colonna senza un tuo pedone ma con uno avversario: un bersaglio da attaccare.',
+    },
+    seventhRank: {
+      name: 'Torre in settima',
+      definition:
+        'Una torre in 7ª traversa (la 2ª per il Nero) mangia pedoni e chiude il re. Lì due torri spesso vincono da sole.',
+    },
+    exposedKing: {
+      name: 'Re scoperto',
+      definition:
+        'Un re senza scudo di pedoni, circondato da case controllate dall’altra parte: l’attacco è in arrivo.',
+    },
+    kingSafety: {
+      name: 'Sicurezza del re',
+      definition: 'Un re arroccato, protetto dai suoi pedoni, lontano da ogni linea aperta.',
+    },
+    development: {
+      name: 'Ritardo di sviluppo',
+      definition:
+        'Pezzi ancora sulle case di partenza. Ogni mossa d’apertura dovrebbe farne uscire uno nuovo.',
+    },
+    centreControl: {
+      name: 'Controllo del centro',
+      definition:
+        'Le quattro case centrali: chi le tiene conduce la partita, perché da lì i pezzi si irradiano in ogni direzione.',
+    },
+    oppositeCastling: {
+      name: 'Arrocchi opposti',
+      definition:
+        'I re hanno arroccato su lati opposti: ognuno può lanciare i pedoni contro il re dell’altro senza scoprire il proprio. Le partite diventano molto taglienti.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Un alfiere sviluppato in b2/g2 (o b7/g7), dietro a un pedone avanzato, che spazza la grande diagonale.',
+    },
+    opposition: {
+      name: 'Opposizione',
+      definition:
+        'Nei finali di re e pedoni, i re si fronteggiano a una casa di distanza. Chi non deve muovere guadagna terreno, e questo decide spesso tutta la partita.',
+    },
+    rookBehindPasser: {
+      name: 'Torre dietro al pedone passato',
+      definition:
+        'La regola di Tarrasch: le torri vanno dietro ai pedoni passati, i tuoi per spingerli, quelli avversari per frenarli.',
+    },
+    wrongBishop: {
+      name: 'Alfiere del colore sbagliato',
+      definition:
+        'Con un pedone di torre e un alfiere che non controlla la casa di promozione, il finale è patta anche con un pedone in più.',
+    },
+    kingActivity: {
+      name: 'Re attivo',
+      definition:
+        'Nel finale il re diventa un pezzo d’attacco. Centralizzarlo vale spesso più di un pedone.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Dover muovere quando ogni mossa peggiora la tua posizione. Passare ti salverebbe, ma non è permesso.',
+    },
+    blockade: {
+      name: 'Blocco',
+      definition:
+        'Mettere un pezzo proprio davanti a un pedone passato avversario per immobilizzarlo. Il cavallo è il miglior bloccante.',
+    },
+    spaceAdvantage: {
+      name: 'Vantaggio di spazio',
+      definition:
+        'Controllare più case dell’altra parte: i suoi pezzi si pestano i piedi, i tuoi possono manovrare.',
+    },
+    xRayAttack: {
+      name: 'Attacco ai raggi X',
+      definition:
+        'Un pezzo a lunga gittata agisce attraverso un altro: la minaccia esiste già, prima ancora che la linea si liberi.',
     },
   },
 
@@ -3315,6 +3597,86 @@ export const it: Traduction = {
     miss: {
       label: 'Occasione persa',
       description: "Un'occasione mancata: una vittoria o un matto era a portata.",
+    },
+  },
+
+  bots: {
+    novice: {
+      devise: 'Posso prenderlo?',
+      contre:
+        'Lasciagli materiale dove te lo riprendi alla mossa dopo: abbocca quasi sempre. E sviluppa i tuoi pezzi mentre raccoglie, perché è l’unica cosa che si dimentica di fare.',
+      lore1:
+        'La prima scultura della serie, e l’unica mai ritoccata. Il legno di tiglio mostra ancora i segni della sgorbia, le orecchie sono troppo grandi per il collo, e tutto pende in avanti. Niente è stato corretto: è da quello squilibrio che viene la sua aria di voler partire.',
+      lore2:
+        'Sulla scacchiera, è qualcuno che vede un pezzo da prendere e lo prende. Non per avidità, per fiducia. Non ha ancora imparato che un pezzo può essere lì apposta. È l’avversario delle tue prime partite, e imparerà insieme a te.',
+      name: 'Pip',
+      blurb: 'Impara con te. Adora mangiare pezzi, anche quando non dovrebbe.',
+    },
+    prudent: {
+      devise: 'Dopo di te.',
+      contre:
+        'Non dargli i cambi che aspetta: tieni i pezzi, prendi spazio e apri un secondo fronte. La sua solidità regge finché ha un solo posto da difendere.',
+      lore1:
+        'Ricavato da un blocco di granito grigio-azzurro che aveva passato l’inverno all’aperto; il muschio nelle cavità non è stato tolto. Le placche di ferro rivettate al collo non sono mai servite: niente è mai arrivato fin lì.',
+      lore2:
+        'Arrocca presto, cambia ogni volta che glielo offrono e rifiuta tutto ciò che somiglia a un rischio. Contro Bastione non si perde per una combinazione: si perde per sfinimento, dopo quaranta mosse passate a cercare un varco che non c’era.',
+      name: 'Bastione',
+      blurb: 'Solido e paziente. Arrocca presto, cambia volentieri e non corre rischi.',
+    },
+    fonceur: {
+      devise: 'Poi si vedrà.',
+      contre:
+        'Non indietreggiare davanti ai pedoni che avanzano: ogni pedone spinto è un pedone che non tornerà a difendere. Cambia i suoi attaccanti, tieni il centro, e il suo assalto diventa una fila di debolezze.',
+      lore1:
+        'Fuso troppo caldo, raffreddato troppo in fretta. Il bronzo si è crepato mentre si solidificava e la luce esce ancora dalle fessure. Il pezzo mal riuscito è rimasto: nessuno dei successivi aveva quel movimento, orecchie indietro, narici dilatate, già partito.',
+      lore2:
+        'Spinge i pedoni contro il tuo re senza chiedersi che cosa lascia dietro. Spesso funziona, perché un attacco veloce trova di rado una difesa pronta. Quando non funziona, non gli resta più nessuna posizione.',
+      name: 'Braciere',
+      blurb: 'Prima attacca, poi pensa. Lancia i pedoni contro il tuo re senza guardarsi indietro.',
+    },
+    tacticien: {
+      devise: 'Hai visto che cosa hai appena lasciato?',
+      contre:
+        'Basta una disciplina: dopo ogni sua mossa, guarda che cosa è in presa e che cosa punta su che cosa. Non crea le crepe, le raccoglie.',
+      lore1:
+        'Cristallo smerigliato, tagliato a sfaccettature nette. Una sola crepa attraversa il collo: è nata nello stampo, non era prevista, ed è la prima cosa che si guarda.',
+      lore2:
+        'Non cerca di piazzare meglio i suoi pezzi: aspetta. Un pezzo indifeso, due pezzi sulla stessa diagonale, un re che si è mosso una volta di troppo: lo trova, e prima di te. Contro una posizione sana non ha niente di speciale da dire; si nutre di disordine.',
+      name: 'Lampo',
+      blurb: 'Vede combinazioni ovunque. Lascia un pezzo in presa e te ne pentirai.',
+    },
+    positionnel: {
+      devise: 'Nessuna fretta.',
+      contre:
+        'Non lasciargli mettere in ordine in pace. Prendi spazio presto, crea uno squilibrio mentre finisce lo sviluppo: gioca male nelle posizioni che non si possono ordinare.',
+      lore1:
+        'Ottone patinato e palissandro scuro, montati a piombo. Sul lato del collo è incisa una rosa dei venti; indica una direzione che niente nella scultura segue. È uno strumento, non un viaggiatore.',
+      lore2:
+        'Non ti attaccherà. Migliorerà un pezzo, poi un altro, poi prenderà una casa di cui non avevi visto l’utilità. Trenta mosse dopo cercherai una mossa da giocare e non ce ne sarà nessuna.',
+      name: 'Bussola',
+      blurb: 'Gioca piano, migliora i pezzi uno a uno, e ti soffoca senza che te ne accorga.',
+    },
+    gambiteur: {
+      devise: 'Dai, prendilo.',
+      contre:
+        'Puoi accettare a una condizione: restituisci il materiale appena comincia a costarti dei tempi. Un pedone in più non vale niente contro tre pezzi sviluppati e una colonna aperta sul tuo re.',
+      lore1:
+        'Resina fumé, colata due volte: il contorno si sdoppia, il colore slitta di un soffio, e la nuca si dissolve nell’aria. Nessuno ha mai saputo dire dove finisca esattamente l’oggetto, nemmeno lo scontorno automatico.',
+      lore2:
+        'Offre un pedone in apertura, a volte un pezzo. Non è generosità: compra linee aperte e due tempi, e sa che cosa farne. Rifiutare è spesso la scelta giusta. Di rado è quella che si fa.',
+      name: 'Miraggio',
+      blurb: 'Offre materiale in apertura per aprire linee. Accetta a tuo rischio.',
+    },
+    machine: {
+      devise: 'Niente da aggiungere.',
+      contre:
+        'Non c’è nessun difetto di stile da sfruttare, ed è proprio questo il punto: abbassa il livello se vuoi vincere, lascialo al massimo se vuoi sapere a che punto sei. Perdere contro Oracolo non dice niente di te.',
+      lore1:
+        'Ossidiana lucidata, senza venature, senza un segno di attrezzo. È l’unica della serie che guarda dritto davanti a sé, e l’unica rigorosamente simmetrica: non c’è angolo da cui faccia più bella figura.',
+      lore2:
+        'Nessuna inclinazione, nessuna preferenza, nessuna giornata storta. Gioca la mossa migliore che il motore trova, né più né meno, e la gioca contro di te come contro chiunque. Gli altri sei sono stati frenati perché ti somigliassero un po’. Questo no.',
+      name: 'Oracolo',
+      blurb: 'Nessuno stile, nessuna pietà. La mossa migliore, sempre. Buona fortuna.',
     },
   },
 
@@ -3436,6 +3798,154 @@ export const it: Traduction = {
       p2: "Il matto chiude la partita nell'istante in cui è giocato, se la mossa è legale: una bandierina che cade dopo non cambia nulla.",
       p3: 'Si abbandona dicendolo. Coricare il re o tendere la mano non è un risultato: lo si annuncia, poi lo si scrive.',
       p4: "Le sanzioni dell'arbitro, dalla più lieve alla più grave: richiamo, tempo aggiunto all'avversario, tempo tolto, partita persa, esclusione dal torneo.",
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Cadenza',
+      definition:
+        'Il tempo di cui dispone ogni giocatore. Si scrive con due numeri: **«3 | 2» significa 3 minuti all’inizio, più 2 secondi aggiunti al tuo orologio per ogni mossa giocata**. Un numero solo, «5 min», significa che non si recupera niente: quando cade la bandierina la partita è persa, anche con una donna in più. La cadenza decide anche la categoria, e ognuna ha la sua classifica: bullet sotto i 3 minuti, blitz fino a 10, rapid fino a 60, classica oltre. Si migliora molto più in fretta giocando lentamente.',
+    },
+    increment: {
+      name: 'Incremento',
+      definition:
+        'I secondi restituiti a ogni mossa, il secondo numero della cadenza. Hanno uno scopo preciso: non perdere per il tempo in una posizione vinta perché mancano i pochi secondi necessari alle mosse ovvie della fine. Con 2 secondi di incremento, una partita di trenta mosse ti restituisce un minuto strada facendo.',
+    },
+    roque: {
+      name: 'Arrocco',
+      definition:
+        'L’unica mossa che sposta due pezzi insieme: il re fa due passi verso una torre, che lo scavalca. Nessuno dei due deve essersi mosso, le case in mezzo devono essere vuote, e il re non deve essere sotto scacco né attraversare una casa attaccata. Corto dal lato di re, lungo dal lato di donna.',
+    },
+    'prise-en-passant': {
+      name: 'En passant',
+      definition:
+        'Quando un pedone avanza di due case e si ferma accanto a un pedone avversario, questo può prenderlo come se avesse avanzato di una sola. La presa va fatta **subito**, alla mossa successiva, o il diritto è perso. È la regola che i principianti dimenticano più spesso.',
+    },
+    promotion: {
+      name: 'Promozione',
+      definition:
+        'Un pedone che arriva all’ultima traversa diventa obbligatoriamente donna, torre, alfiere o cavallo, a tua scelta e senza badare ai pezzi già catturati. Quasi tutti prendono la donna; il cavallo è l’unica altra scelta a volte utile, perché fa mosse che una donna non può fare.',
+    },
+    'echec-et-mat': {
+      name: 'Scacco matto',
+      definition:
+        'Il re è attaccato e nessuna mossa legale vi rimedia: non può scappare, né catturare l’attaccante, né interporre qualcosa. La partita finisce all’istante. È l’unico scopo del gioco: tutto il resto è un mezzo.',
+    },
+    pat: {
+      name: 'Stallo',
+      definition:
+        'Chi deve muovere non ha **nessuna mossa legale**, ma il suo re non è sotto scacco. La partita è patta, qualunque sia la differenza di materiale. È la delusione classica di chi comincia e ha una donna in più: lo stallo è il salvagente di chi perde.',
+    },
+    'nulle-par-repetition': {
+      name: 'Patta per ripetizione',
+      definition:
+        'La stessa posizione, con lo stesso giocatore al tratto e gli stessi diritti di arrocco, compare tre volte: la partita è patta. Ci si arriva spesso con lo scacco perpetuo, quando una parte dà scacco senza fine perché altrimenti perderebbe.',
+    },
+    'regle-des-cinquante': {
+      name: 'Regola delle cinquanta mosse',
+      definition:
+        'Cinquanta mosse per parte senza catture né mosse di pedone: la partita è patta. Evita che un finale che nessuno sa vincere duri per sempre.',
+    },
+    'valeur-des-pieces': {
+      name: 'Valore dei pezzi',
+      definition:
+        'Il metro universale: pedone 1, cavallo e alfiere 3, torre 5, donna 9. Il re non ha valore, perché non si può cambiare. Questi numeri sono un’approssimazione utile, non una verità: un cavallo ben piazzato vale spesso più di una torre chiusa.',
+    },
+    'paire-de-fous': {
+      name: 'Coppia degli alfieri',
+      definition:
+        'Avere entrambi gli alfieri quando l’altra parte ne ha uno solo. Ogni alfiere vede un solo colore di case; insieme coprono tutta la scacchiera. Il vantaggio è stimato in circa mezzo pedone, di più in una posizione aperta.',
+    },
+    'mauvais-fou': {
+      name: 'Alfiere cattivo',
+      definition:
+        'Un alfiere i cui pedoni stanno sul suo colore di case. Non riesce né a difenderli bene né a superarli: un pezzo pagato tre punti che ora ne vale uno. Nel finale, un alfiere del colore sbagliato rende patte posizioni con un pedone in più.',
+    },
+    qualite: {
+      name: 'La qualità',
+      definition:
+        'La differenza tra una torre e un pezzo minore, circa due pedoni. «Guadagnare la qualità» vuol dire prendere una torre in cambio di un alfiere o di un cavallo. «Sacrificare la qualità» si fa apposta, in cambio di una posizione migliore.',
+    },
+    'pion-passe': {
+      name: 'Pedone passato',
+      definition:
+        'Un pedone che nessun pedone avversario può più fermare: né sulla sua colonna né sulle due accanto. Minaccia di promuovere, e obbliga l’altra parte a sorvegliarlo. Nel finale è spesso l’unico fattore che decide.',
+    },
+    'pions-doubles': {
+      name: 'Pedoni doppiati',
+      definition:
+        'Due pedoni della stessa parte sulla stessa colonna, frutto di una cattura. Non possono difendersi a vicenda e avanzano male. Il difetto è reale ma raramente decisivo: la colonna aperta che li accompagna spesso compensa.',
+    },
+    'pion-isole': {
+      name: 'Pedone isolato',
+      definition:
+        'Un pedone senza vicini sulle colonne adiacenti: nessun pedone potrà mai difenderlo. Una debolezza nel finale, ma lo spazio e le case che dà nel mediogioco ne fanno un’arma per chi sa attaccare.',
+    },
+    ouverture: {
+      name: 'Apertura',
+      definition:
+        'Le prime dieci-quindici mosse, in cui si applicano tre principi più che calcolare: occupare il centro, far uscire i pezzi, mettere al sicuro il re. Le aperture hanno un nome perché si studiano da secoli.',
+    },
+    developpement: {
+      name: 'Sviluppo',
+      definition:
+        'Portare i pezzi dalle case di partenza a case in cui fanno qualcosa. Un pezzo rimasto in fondo non conta, anche se è sulla scacchiera. Perdere tempo in apertura è giocare con tre pezzi contro cinque.',
+    },
+    'milieu-de-partie': {
+      name: 'Mediogioco',
+      definition:
+        'La fase in cui la teoria finisce e i piani te li devi trovare da te. È qui che avviene quasi tutta la tattica, ed è qui che chi comincia guadagna di più lavorando sui problemi.',
+    },
+    finale: {
+      name: 'Finale',
+      definition:
+        'Restano pochi pezzi, e il re smette di essere un bersaglio e diventa un pezzo forte da portare verso il centro. Le regole del mediogioco si rovesciano: la precisione prende il posto dell’iniziativa.',
+    },
+    transposition: {
+      name: 'Trasposizione',
+      definition:
+        'Raggiungere una posizione nota con un ordine di mosse diverso dal solito. Per questo un’apertura si riconosce dalla posizione raggiunta, mai dalla sequenza delle mosse.',
+    },
+    evaluation: {
+      name: 'Valutazione',
+      definition:
+        'Il voto del motore, contato in pedoni: +1.0 significa «il Bianco ha l’equivalente di un pedone in più». Positivo favorisce il Bianco, negativo il Nero. «M3» annuncia matto in tre. Sotto il mezzo pedone, lo scarto non significa niente.',
+    },
+    centipion: {
+      name: 'Centipedone',
+      definition:
+        'Un centesimo di pedone, l’unità interna dei motori. Una «perdita media di 40 centipedoni» significa che ogni mossa è costata in media quattro decimi di pedone rispetto alla migliore.',
+    },
+    precision: {
+      name: 'Precisione',
+      definition:
+        'Una percentuale che riassume una partita: quanto le mosse giocate erano vicine alle migliori. Si calcola sulle probabilità di vittoria, non sulla valutazione grezza: perdere un pedone in una posizione vinta non conta come perderlo in una pari.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'La classifica dei giocatori. Battere qualcuno più forte rende molto, perdere con qualcuno più debole costa altrettanto. Chi comincia sta fra 400 e 800, un giocatore di circolo intorno a 1600, un grande maestro oltre 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Una versione più fine dell’Elo, che segue anche l’**incertezza** sul tuo livello. Dopo una lunga assenza la classifica si muove più in fretta: il sistema sa di conoscerti meno bene. È quella usata qui.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Una situazione in cui devi muovere quando ogni mossa peggiora la tua posizione: perderesti meno passando il turno, cosa che le regole vietano. Frequente nel finale, spesso è il meccanismo stesso della vittoria.',
+    },
+    initiative: {
+      name: 'Iniziativa',
+      definition:
+        'Condurre il gioco: costringere l’altra parte a rispondere alle tue minacce invece di sviluppare le proprie. Non si conta in materiale, ma spesso si trasforma in materiale.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Una mossa, vista come unità di tempo. «Guadagnare un tempo» è far avanzare il proprio gioco costringendo l’altra parte a una mossa che non fa avanzare il suo, per esempio attaccando un pezzo mentre ne sviluppi uno tuo.',
     },
   },
 
@@ -3699,6 +4209,211 @@ export const it: Traduction = {
     },
   },
 
+  positions: {
+    roque: {
+      legende:
+        'Arrocco corto del Bianco: il re va da e1 a g1, e la torre in h1 lo scavalca e si ferma in f1. Una mossa, due pezzi.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Il pedone nero è appena avanzato di due case per sgusciare accanto al pedone bianco. Il pedone bianco lo prende lo stesso: arriva sulla casa saltata, come se l’altro fosse avanzato di una sola.',
+    },
+    promotion: {
+      legende:
+        'Il pedone arriva all’ultima traversa e cambia. Quasi sempre in donna, ma la scelta è libera, e a volte solo il cavallo vince.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Il matto del corridoio: il re nero è chiuso dai propri pedoni, la torre arriva in ottava traversa, e non c’è fuga, né blocco, né cattura.',
+    },
+    pat: {
+      legende:
+        'Il Nero deve muovere e non ha nessuna mossa legale, eppure il suo re non è sotto scacco. La partita è patta: la donna bianca si è tolta la vittoria da sola.',
+    },
+    'pion-passe': {
+      legende:
+        'Nessun pedone nero può più fermarlo: né davanti, né sulle colonne vicine. La strada verso la promozione è libera, ed è questo che lo rende prezioso nel finale.',
+    },
+    'pions-doubles': {
+      legende:
+        'Due pedoni sulla stessa colonna: quello dietro non proteggerà mai quello davanti, e avanzano uno dietro l’altro. Il prezzo normale di una cattura verso il centro.',
+    },
+    'pion-isole': {
+      legende:
+        'Nessun pedone amico sulle colonne vicine: nessuno potrà mai difenderlo. Dovrà farlo un pezzo, e un pezzo occupato a difendere non fa altro.',
+    },
+    'mauvais-fou': {
+      legende:
+        'L’alfiere si muove sulle case chiare, e i suoi stessi pedoni occupano le case chiare davanti a lui. Guarda attraverso le proprie sbarre: mezza scacchiera gli è chiusa dai suoi.',
+    },
+    zugzwang: {
+      legende:
+        'Il Nero non è perso per la posizione ma per l’obbligo di muovere: qualsiasi mossa di re lascia passare il pedone bianco. Poter passare lo salverebbe.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Un alfiere sulle case chiare, uno sulle scure: insieme non lasciano scappare nessuna casa. Per questo valgono più di un alfiere e un cavallo in posizione aperta.',
+    },
+    fork: {
+      legende:
+        'Un pezzo, due bersagli insieme: il cavallo dà scacco al re e attacca la torre. Il re deve rispondere, e la torre cade alla mossa dopo.',
+    },
+    pin: {
+      legende:
+        'Il cavallo non può più muoversi: scoprirebbe il proprio re. Resta lì, indifeso, e puoi attaccarlo con calma.',
+    },
+    skewer: {
+      legende:
+        'L’inchiodatura al contrario: il pezzo prezioso è davanti, deve uscire dallo scacco, e ciò che copriva dietro viene preso.',
+    },
+    discoveredAttack: {
+      legende:
+        'Il cavallo si sposta e scopre la torre, che dà scacco. Ne approfitta per attaccare la donna: allo scacco bisogna rispondere, e nessuno salva la donna.',
+    },
+    doubleCheck: {
+      legende:
+        'Due pezzi danno scacco insieme. Nessuna cattura e nessuna interposizione risponde a entrambi: il re deve muoversi, costi quel che costi.',
+    },
+    smotheredMate: {
+      legende:
+        'Il re è chiuso dai propri pezzi, e il cavallo, l’unico che salta, viene a dargli matto nel suo angolo. Niente può prendere il cavallo.',
+    },
+    backRankMate: {
+      legende:
+        'I tre pedoni non si sono mai mossi e il re non ha una finestra: la torre arriva sulla traversa e la partita finisce. È il matto più comune tra principianti.',
+    },
+    mateIn1: {
+      legende:
+        'Una mossa, ed è finita. Cercare i matti in uno è l’esercizio che insegna più in fretta a vedere le case che mancano al re avversario.',
+    },
+    removingTheDefender: {
+      legende:
+        'La torre nera teneva l’ultima traversa: la cambi, il cavallo riprende lontano dalla casa che contava, e la seconda torre entra. Non si attacca il bersaglio, ma ciò che lo difende.',
+    },
+    hangingPiece: {
+      legende:
+        'Il cavallo è attaccato dall’alfiere e nessuno lo difende: si prende gratis. È il primo motivo da cercare, a ogni mossa, da entrambe le parti.',
+    },
+    xRayAttack: {
+      legende:
+        'Le due torri si guardano lungo la colonna: qualunque cosa si metta in mezzo sarà attaccata dai due lati, e l’attacco «attraversa» il pezzo.',
+    },
+    underPromotion: {
+      legende:
+        'Promuovere a cavallo invece che a donna: qui solo il cavallo dà scacco. È raro, ma è proprio per questi casi che la regola lascia la scelta.',
+    },
+    opposition: {
+      legende:
+        'I re si fronteggiano a una casa di distanza, e tocca al Nero: deve spostarsi, e il re bianco avanzerà. L’opposizione è di chi non deve muovere.',
+    },
+    fianchetto: {
+      legende:
+        'L’alfiere si sistema sulla grande diagonale, dietro al suo pedone avanzato di una casa. Lì tiene la linea più lunga della scacchiera e fa compagnia al re arroccato.',
+    },
+    outpost: {
+      legende:
+        'Un cavallo in campo avversario, protetto da un pedone, che nessun pedone può scacciare. Lì vale molto più di una torre mal piazzata.',
+    },
+    openFile: {
+      legende:
+        'Non c’è più nessun pedone sulla colonna: la torre vede da un capo all’altro. È lì che devono stare le torri, e spesso è l’ingresso nel campo avversario.',
+    },
+    seventhRank: {
+      legende:
+        'La torre si installa sulla traversa dei pedoni avversari: li attacca tutti insieme e chiude il re sulla sua ultima traversa. Una torre in settima vale spesso un pedone.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Un pedone passato difeso da un altro pedone: il re avversario non può né prenderlo né lasciarlo. È il vantaggio più decisivo nei finali di pedoni.',
+    },
+    rookBehindPasser: {
+      legende:
+        'La torre spinge il suo pedone da dietro: guadagna raggio man mano che il pedone avanza, mentre la torre avversaria lo perde. È la regola di Tarrasch, e funziona.',
+    },
+    backwardPawn: {
+      legende:
+        'Il pedone in c3 è rimasto dietro ai vicini e non può avanzare senza perdersi: nessun pedone amico lo difenderà mai. La casa davanti è un avamposto regalato.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Scacco matto',
+      texte:
+        'Il re è attaccato e nessuna mossa legale vi rimedia: non può scappare, né catturare l’attaccante, né interporre qualcosa. La partita finisce all’istante.',
+      terme: 'Scacco matto',
+    },
+    stalemate: {
+      titre: 'Stallo',
+      texte:
+        'Chi deve muovere non ha **nessuna mossa legale**, ma il suo re non è sotto scacco: la partita è patta, qualunque sia la differenza di materiale. Nelle tue statistiche è la riga da tenere d’occhio: uno stallo è quasi sempre una vittoria sfuggita alla fine, per non aver lasciato una casa al re avversario.',
+      terme: 'Stallo',
+    },
+    resigned: {
+      titre: 'Abbandono',
+      texte:
+        'Un giocatore ha dato la partita per persa e l’ha fermata prima del matto. È la fine più comune tra giocatori esperti: in una posizione senza speranza, giocare le venti mosse rimaste non insegna niente a nessuno. **Abbandonare troppo presto, invece, è un’abitudine che costa cara**: tante posizioni «perse» si salvano ancora contro qualcuno del tuo livello.',
+    },
+    timeout: {
+      titre: 'Tempo scaduto',
+      texte:
+        'La bandierina è caduta. La partita è persa anche con una donna intera in più, a meno che l’altra parte non abbia più abbastanza per dare matto, e allora è patta. **Tante sconfitte per il tempo nella stessa colonna indicano una cadenza troppo corta per il tuo modo di giocare**, non poca velocità: il tempo non si guadagna giocando più in fretta, ma esitando meno.',
+      terme: 'Cadenza',
+    },
+    draw: {
+      titre: 'Patta',
+      texte:
+        'Nessuno vince: accordo tra i giocatori, la stessa posizione ripetuta tre volte, cinquanta mosse senza catture né mosse di pedone, o materiale insufficiente per dare matto. Mezzo punto a testa.',
+      terme: 'Patta per ripetizione',
+    },
+    abandoned: {
+      titre: 'Partita lasciata',
+      texte:
+        'Un giocatore ha lasciato la partita senza finirla, e il tempo di attesa è scaduto. Il risultato segue la posizione e le regole del gioco: **quindi non è sempre una vittoria**, e per questo la riga conta a parte partite e vittorie.',
+    },
+    aborted: {
+      titre: 'Annullata',
+      texte:
+        'La partita si è fermata prima di cominciare davvero: troppe poche mosse perché conti. Non tocca né la classifica né il punteggio, ed è qui solo per memoria.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Meno di 30 secondi per tutta la partita. È un gioco di destrezza più che di scacchi: si gioca per schemi riconosciuti e di mano, mai calcolando.',
+      terme: 'Cadenza',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Meno di 3 minuti a testa. Non si calcola più, si riconosce: è la cadenza che premia di più il lavoro sui problemi, e la peggiore per imparare un’apertura.',
+      terme: 'Cadenza',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Da 3 a 10 minuti a testa. Abbastanza per un piano, troppo poco per verificarlo. È la cadenza più giocata online, e quella in cui è più grande la distanza tra ciò che sai e ciò che giochi.',
+      terme: 'Cadenza',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        'Da 10 a 60 minuti a testa. La prima cadenza in cui c’è il tempo di calcolare una linea fino in fondo. **È quella in cui si migliora più in fretta**: una partita contiene più decisioni ragionate di dieci bullet.',
+      terme: 'Cadenza',
+    },
+    classical: {
+      titre: 'Classica',
+      texte:
+        'Più di un’ora a testa. La cadenza dei tornei a tavolino: si giocano poche partite, ma ognuna viene analizzata dopo, riga per riga.',
+      terme: 'Cadenza',
+    },
+    correspondence: {
+      titre: 'Per corrispondenza',
+      texte:
+        'Da uno a quattordici giorni per mossa. Giochi tra una cosa e l’altra, e puoi muovere i pezzi per guardare: è il formato che insegna meglio i finali.',
+      terme: 'Cadenza',
+    },
+  },
+
   creditsNotes: {
     'pieces-chessnut': {
       note: 'Sobrio e attuale.',
@@ -3728,6 +4443,562 @@ export const it: Traduction = {
       question: 'Se arriva la mossa più fastidiosa, tiene?',
       comment:
         'Una sola mossa da esaminare: la più aggressiva che ha. Uno scacco, una presa, una minaccia di matto. Se regge quella, regge.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Occupa il centro con un pedone.',
+      pourquoi:
+        'Un pedone al centro prende spazio, apre linee ai tuoi pezzi e dà loro il doppio delle case rispetto a uno sul bordo.',
+      sauf: 'Le aperture che lo controllano da lontano (Est-Indiana, Siciliana) ci rinunciano apposta per colpirlo dopo.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Fai uscire i cavalli prima degli alfieri.',
+      pourquoi:
+        'Nella maggior parte delle aperture un cavallo ha una sola casa buona, un alfiere tre o quattro. Prima si gioca quello che si sa, e la scelta si tiene per dopo.',
+      sauf: 'I sistemi in cui l’alfiere esce per primo sono fatti proprio per questo: Londra, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Non muovere due volte lo stesso pezzo senza motivo.',
+      pourquoi:
+        'Ogni mossa persa è una mossa regalata. Sviluppare otto pezzi in otto mosse vuol dire arrivare al mediogioco con un esercito intero.',
+      sauf: 'Se una mossa avversaria attacca quel pezzo e ritirarlo è il male minore, ritiralo.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Arrocca presto, e dal lato giusto.',
+      pourquoi:
+        'Un re al centro è il bersaglio di ogni linea che si apre. L’arrocco mette al sicuro il re e al lavoro la torre in una sola mossa.',
+      sauf: 'Quando dall’altra parte hanno già arroccato sul lato opposto e la corsa dei pedoni è partita, il re può restare al centro per non offrire un bersaglio.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Non far uscire la donna troppo presto.',
+      pourquoi:
+        'Vale nove punti: tutto ciò che la attacca guadagna un tempo. Una donna uscita alla terza mossa passa le dieci successive a scappare.',
+      sauf: 'Alcune aperture la fanno uscire subito e lo accettano: la Scandinava, per esempio, dove si sistema in a5 con un piano.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Non spingere i pedoni laterali prima di esserti sviluppato.',
+      pourquoi:
+        'Un pedone che avanza non torna indietro, e lascia dietro di sé case che nessuno difenderà più.',
+      sauf: 'Un guadagno netto di tempo o di spazio (h3 per impedire un’inchiodatura, a4 per frenare l’espansione avversaria) vale la mossa.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Collega le torri.',
+      pourquoi:
+        'Quando fra loro non c’è più niente, lo sviluppo è finito: è il segnale che puoi cominciare a giocare per vincere.',
+      sauf: 'Niente, o quasi. È il principio più affidabile della lista.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Non cercare il matto in quattro.',
+      pourquoi:
+        'Il matto del barbiere e i suoi cugini perdono contro chiunque li conosca, e ci lasci tre tempi di sviluppo.',
+      sauf: 'Bisogna però conoscerli per pararli: a questo serve il capitolo «I matti d’apertura».',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Migliora il tuo pezzo peggiore.',
+      pourquoi:
+        'Quando non viene in mente nessun piano, la domanda «quale dei miei pezzi lavora meno?» ne produce uno ogni volta.',
+      sauf: 'Se c’è una tattica, viene prima: un piano non compensa un pezzo vinto lasciato sul tavolo.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Le torri vanno sulle colonne aperte.',
+      pourquoi:
+        'Una torre vale i suoi cinque punti solo se vede lontano. Su una colonna chiusa fissa il proprio pedone.',
+      sauf: 'Una colonna semiaperta con un pedone avversario debole vale più di una colonna aperta che non porta da nessuna parte.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Attacca dal lato in cui hai più spazio.',
+      pourquoi:
+        'Lo spazio si conta in pedoni avanzati. Attaccare dove stai stretto vuol dire attaccare con due pezzi contro quattro.',
+      sauf: 'Un re avversario scoperto giustifica l’attacco ovunque, anche uno contro tre.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Prima di attaccare su un’ala, metti in sicurezza il centro.',
+      pourquoi:
+        'Un attacco laterale si confuta con una mossa al centro: le linee si aprono dove sta il tuo re, e l’attacco non fa più in tempo.',
+      sauf: 'Con arrocchi opposti la corsa è partita, e contare i tempi sostituisce il principio.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Non cambiare senza sapere che cosa ti lascia il cambio.',
+      pourquoi:
+        'Ogni cambio semplifica, e semplificare favorisce chi ha più materiale. Se è l’altra parte, lo paghi tu.',
+      sauf: 'Cambiare per liberarti del pezzo che attacca il tuo re è quasi sempre un bene, anche quando stai peggio.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Due debolezze valgono più di una.',
+      pourquoi:
+        'Una posizione non cade quasi mai per un solo punto debole: ne crei un secondo all’altro capo, e la difesa non può più coprirli entrambi.',
+      sauf: 'Se la prima debolezza basta per guadagnare materiale subito, non cercare la seconda.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Guarda la mossa più cattiva prima di giocare la tua.',
+      pourquoi:
+        'È la versione breve della lista di controllo. Una sola mossa esaminata, la più aggressiva dell’altra parte, esclude quasi tutti gli errori gravi.',
+      sauf: 'Niente. Questo non ammette eccezioni.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Quando hai guadagnato materiale, semplifica.',
+      pourquoi:
+        'Un pezzo in più su una scacchiera vuota decide la partita; lo stesso pezzo in una posizione complicata si perde in una mossa.',
+      sauf: 'Non semplificare in un finale che è patta per natura: alfiere del colore sbagliato, pedone di torre isolato.',
+    },
+    'active-ton-roi': {
+      regle: 'Attiva il re.',
+      pourquoi:
+        'Senza donne il re diventa un pezzo forte e libero. Chi lo tiene in fondo gioca con un pezzo in meno.',
+      sauf: 'Finché restano le donne o due torri per parte, il re è un bersaglio.',
+    },
+    'la-tour-se-place': {
+      regle: 'La torre va dietro al pedone passato.',
+      pourquoi:
+        'Dietro, la torre guadagna spazio man mano che il pedone avanza, che sia tuo o dell’altra parte. Davanti, viene spinta via.',
+      sauf: 'In settima traversa una torre che mangia pedoni spesso fa meglio della regola.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Crea un pedone passato dal lato in cui hai la maggioranza.',
+      pourquoi:
+        'Due pedoni contro uno producono per forza un pedone passato. È il piano più meccanico di tutti i finali.',
+      sauf: 'Se la tua maggioranza è dal lato del re avversario, produrrà solo un pedone passato che lui ferma subito.',
+    },
+    'prends-l-opposition': {
+      regle: 'Prendi l’opposizione.',
+      pourquoi:
+        'Nei finali di re e pedoni vince chi costringe l’altro a cedere il passo. L’opposizione te lo dice in anticipo.',
+      sauf: 'Le posizioni con più pedoni si decidono prima contando i tempi; l’opposizione risolve solo i casi semplici.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Conta prima di correre.',
+      pourquoi:
+        'La regola del quadrato, o due colonne di calcoli: in cinque secondi sai se il re raggiunge il pedone. È più affidabile di qualsiasi intuizione.',
+      sauf: 'I pedoni che si intralciano rompono il quadrato: allora bisogna calcolare davvero.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Non avere fretta.',
+      pourquoi:
+        'Un finale vinto si vince migliorando la posizione mossa dopo mossa. La fretta è la prima causa di patta nelle posizioni vinte.',
+      sauf: 'Esiste la regola delle cinquanta mosse: se non si muove niente, prima o poi bisognerà spingere un pedone.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Cerca lo stallo quando stai perdendo.',
+      pourquoi:
+        'È il salvagente di chi è indietro, e funziona tanto meglio quanto più l’altra parte crede di aver già vinto.',
+      sauf: 'Non giocare per lo stallo a costo di una posizione ancora difendibile: non si scambia una patta probabile con una miracolosa.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Cambia i pezzi, non i pedoni.',
+      pourquoi:
+        'Con un pedone in più, ogni pezzo cambiato ti avvicina alla vittoria; ogni pedone cambiato te ne allontana.',
+      sauf: 'Esattamente il contrario quando hai un pedone in meno: cambia i pedoni e tieni i pezzi.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Un cavallo vuole un avamposto.',
+      pourquoi:
+        'Una casa avanzata che nessun pedone può attaccare, difesa da uno dei tuoi: il cavallo che ci si installa non se ne andrà.',
+      sauf: 'Un avamposto che non guarda niente di importante è solo una bella casa.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Un alfiere vuole diagonali aperte.',
+      pourquoi:
+        'Piazzarlo non costa niente, sbloccarlo costa tutto: si muovono i pedoni, non l’alfiere.',
+      sauf: 'Un alfiere può restare dietro ai suoi pedoni per tenerli, finché la posizione non si apre.',
+    },
+    'la-paire-de-fous': {
+      regle: 'La coppia degli alfieri ama le posizioni aperte.',
+      pourquoi:
+        'Insieme coprono i due colori di case: il vantaggio vale circa mezzo pedone, e più la posizione è aperta, più conta.',
+      sauf: 'In una posizione bloccata, un buon cavallo vale più di due alfieri che non vedono niente.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Non creare una debolezza di pedoni senza compenso.',
+      pourquoi:
+        'Un pedone isolato, doppiato o arretrato è un bersaglio permanente: non si muove più, e va sorvegliato.',
+      sauf: 'Il pedone isolato dà spazio e case nel mediogioco. È un difetto da finale che si paga in attività.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Le case deboli si prendono, non si rimpiangono.',
+      pourquoi:
+        'Una casa che nessun pedone avversario difende più va occupata con un pezzo, non contemplata.',
+      sauf: 'Occupare una casa debole con il tuo unico pezzo attivo può rendere passivo proprio quel pezzo.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Prima impedisci, poi agisci.',
+      pourquoi:
+        'La profilassi: vedere che cosa vuole fare l’altra parte e renderlo impossibile. È la capacità che separa 1900 da 2200.',
+      sauf: 'Se impedisci troppo, non fai niente. Ti serve anche un piano tuo.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Il pedone passato protetto è un vantaggio duraturo.',
+      pourquoi:
+        'Non si può prendere, va sorvegliato, e lega un pezzo avversario per il resto della partita.',
+      sauf: 'Da solo non vince niente: serve una seconda debolezza altrove.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Una colonna si conquista con due torri.',
+      pourquoi:
+        'La prima torre occupa, la seconda raddoppia. Così una colonna aperta diventa una penetrazione in settima.',
+      sauf: 'Se l’altra parte controlla la casa d’ingresso, raddoppiare non serve finché non gliela contendi.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'I pedoni non tornano indietro.',
+      pourquoi:
+        'Ogni spinta è definitiva. Per questo una struttura di pedoni racconta il resto della partita meglio della posizione dei pezzi.',
+      sauf: 'Niente. È una regola del gioco, non un principio.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Blocca il pedone passato avversario, meglio se con un cavallo.',
+      pourquoi:
+        'Un pedone bloccato non promuove più, e il cavallo che lo blocca conserva tutta la sua attività, al contrario di una torre.',
+      sauf: 'Se puoi vincerlo invece di bloccarlo, vincilo.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Un re scoperto cambia tutti i calcoli.',
+      pourquoi:
+        'Contro un re senza riparo, il materiale conta meno del numero di pezzi che lo guardano. È l’unica situazione in cui si sacrifica d’istinto.',
+      sauf: 'Un re scoperto ma ben difeso regge benissimo: conta attaccanti e difensori prima di dare via qualcosa.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Gli arrocchi opposti vogliono pedoni, non pezzi.',
+      pourquoi:
+        'Quando ognuno attacca sulla propria ala, i pedoni arrivano senza indebolire il proprio re. Vince il più veloce.',
+      sauf: 'Se l’attacco avversario è più veloce del tuo, bisogna difendere, e questo calcolo si fa mossa per mossa.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Cambia l’alfiere che difende il colore di case che attacchi.',
+      pourquoi:
+        'Togliere il difensore delle case scure intorno al re rende di colpo utili tutti i tuoi pezzi sulle case scure.',
+      sauf: 'Non a costo di due tempi, se l’attacco è una corsa.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Quando non sai che cosa fare, guarda i pedoni.',
+      pourquoi:
+        'La struttura dice dove attaccare, da che lato c’è spazio e quale finale ti aspetta. Risponde quando nient’altro lo fa.',
+      sauf: 'Niente: è il principio di riserva, e serve proprio quando gli altri tacciono.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Partita Italiana',
+      alias: 'italiana, partita italiana, giuoco piano',
+      idee: 'Lo sviluppo più diretto che ci sia: pedone al centro, cavallo, alfiere, e l’alfiere guarda f7, la casa più debole finché il re nero non ha arroccato.',
+      structure:
+        'Pedoni e4 contro e5, un centro simmetrico che resta chiuso finché qualcuno non gioca d4 o d5. Tutto si decide nel momento in cui quel centro si apre.',
+      planBlancs:
+        'Arroccare, poi c3 e d4 per costruire un grande centro di pedoni. Altrimenti la versione lenta: d3, Cbd2, Cf1-g3 e un attacco di pedoni sull’ala di re.',
+      planNoirs:
+        'La stessa cosa allo specchio, c6 e d5, oppure ...Cf6 verso la Difesa dei due Cavalli, più tagliente.',
+      piege:
+        'Non giocare mai Dh5 sperando nel matto del barbiere: il Nero para sviluppandosi, e tu spendi tre mosse per riportare a casa la donna.',
+    },
+    espagnole: {
+      nom: 'Partita Spagnola',
+      alias: 'spagnola, partita spagnola, ruy lopez',
+      idee: 'Attaccare il difensore invece del pedone: l’alfiere in b5 non prende e5, neutralizza il cavallo che lo difende.',
+      structure:
+        'Centro e4 contro e5, spesso richiuso da d3 e c3 dalla parte del Bianco. Sono partite che vanno avanti a lungo senza un solo cambio di pedoni.',
+      planBlancs:
+        'c3, d3, Cbd2, poi la manovra del cavallo verso f1 e g3 o e3. Ci si risistema con calma e dopo si attacca sull’ala di re.',
+      planNoirs:
+        'a6 per scacciare l’alfiere, poi d6, Ae7, 0-0, e la spinta ...b5 che guadagna spazio sull’ala di donna.',
+      piege:
+        'L’Arca di Noè: dopo a6, b5 e c4, i pedoni neri chiudono l’alfiere bianco in b3 e lo vincono di netto.',
+    },
+    'deux-cavaliers': {
+      nom: 'Difesa dei due Cavalli',
+      alias: 'difesa dei due cavalli, due cavalli, fegatello',
+      idee: 'Il Nero ignora la minaccia contro f7 e si sviluppa. È una scommessa sul calcolo: la posizione diventa subito tagliente.',
+      structure:
+        'Un centro aperto appena arriva d4 o d5. Nelle prime dieci mosse i pedoni contano meno del tempo.',
+      planBlancs:
+        'Cg5 per colpire subito f7, oppure il tranquillo d4. La prima porta al Fegatello, la seconda a una partita normale.',
+      planNoirs: 'Dopo Cg5 la risposta è d5, e soprattutto non riprendere in d5 con il cavallo.',
+      piege:
+        'Il Fegatello: 4.Cg5 d5 5.exd5 Cxd5 perde per 6.Cxf7 Rxf7 7.Df3+. La mossa giusta è 5…Ca5, che scaccia l’alfiere e tiene tutto.',
+    },
+    ecossaise: {
+      nom: 'Partita Scozzese',
+      alias: 'scozzese, partita scozzese',
+      idee: 'Aprire il centro alla terza mossa, prima che il Nero abbia finito di sistemarsi. Niente da memorizzare: i pezzi escono su case ovvie.',
+      structure:
+        'Il centro si apre subito. I pedoni bianchi e neri si cambiano in d4, e restano due schieramenti con i pezzi liberi.',
+      planBlancs:
+        'Riprendere in d4 con il cavallo, poi svilupparsi in fretta e occupare le colonne aperte. Le posizioni sono semplici e i tranelli rari.',
+      planNoirs:
+        '...Ac5 o ...Cf6 per attaccare il cavallo in d4 e ottenere lo stesso sviluppo libero.',
+      piege:
+        'Dopo 4…Ac5 non giocare Cxc6 in automatico: il Nero riprende con dxc6 e il suo alfiere in c5 diventa fortissimo sulla diagonale.',
+    },
+    'gambit-roi': {
+      nom: 'Gambetto di Re',
+      alias: 'gambetto di re',
+      idee: 'Dare un pedone per prendere tutto il centro e aprire la colonna f verso il re nero. La più romantica delle aperture e la più rischiosa.',
+      structure:
+        'Colonna f aperta per il Bianco, un pedone in più per il Nero, e la diagonale e1-h4 pericolosamente scoperta.',
+      planBlancs:
+        'Cf3, d4, Ac4 e attacco lungo la colonna f prima che il Nero consolidi il pedone in più.',
+      planNoirs:
+        'Restituire il pedone al momento giusto e puntare il re bianco: la casa g3 e la diagonale verso e1 sono i punti deboli.',
+      piege:
+        'Dopo 2.f4 exf4 non giocare 3.Cf3 g5 4.h4 senza sapere dove va la tua torre: la colonna h si apre in entrambe le direzioni.',
+    },
+    petroff: {
+      nom: 'Difesa Russa',
+      alias: 'difesa russa, russa, petrov, petroff',
+      idee: 'Rispondere a un attacco con un attacco simmetrico. L’apertura più solida contro 1.e4, e quella che porta a più patte.',
+      structure:
+        'Spesso un cambio di pedoni centrali e una posizione quasi simmetrica, in cui il minimo vantaggio si gioca su una sola colonna.',
+      planBlancs:
+        'Cxe5 e poi d4, oppure il tranquillo Cc3. Il vantaggio è minimo e ci vuole tempo per farlo fruttare.',
+      planNoirs:
+        'Dopo 3.Cxe5, gioca d6 per scacciare il cavallo prima di prendere in e4. Mai 3…Cxe4 subito.',
+      piege:
+        '3.Cxe5 Cxe4 perde materiale per 4.De2: il cavallo nero è attaccato e la colonna e gli si rivolta contro.',
+    },
+    philidor: {
+      nom: 'Difesa Philidor',
+      alias: 'philidor, difesa philidor',
+      idee: 'Tenere e5 con un pedone invece che con un pezzo. Solida e volutamente passiva: più avanti servirà un piano attivo.',
+      structure:
+        'Pedoni neri in e5 e d6 che chiudono l’alfiere in f8. Il Bianco ha più spazio senza dare niente in cambio.',
+      planBlancs:
+        'd4 per aprire, Cc3, Ac4, e approfittare dello spazio mentre il Nero sistema il suo alfiere.',
+      planNoirs:
+        'Cf6, Ae7, 0-0, poi cercare ...c6 e ...d5 per liberarsi. Senza quella spinta la posizione resta stretta.',
+      piege:
+        'Il matto di Légal: dopo 3…d6 4.Ac4 Ag4 5.h3 Ah5, prendere il cavallo in f3 regala matto in tre. Non inchiodare un cavallo che non puoi trattenere.',
+    },
+    sicilienne: {
+      nom: 'Difesa Siciliana',
+      alias: 'siciliana, difesa siciliana',
+      idee: 'Rifiutare la simmetria fin dalla prima mossa. Il Nero cambia un pedone laterale con uno centrale e ottiene la colonna c.',
+      structure:
+        'Dopo il cambio in d4, il Bianco ha un pedone in e4 e la colonna d; il Nero la colonna c aperta e la maggioranza al centro.',
+      planBlancs:
+        'Attacco sull’ala di re: f4, g4, e spesso arrocco lungo per lanciare i pedoni. La corsa è il tema dell’apertura.',
+      planNoirs:
+        'La colonna c verso il re bianco, la spinta ...b5, e un cavallo in c4 o d4. Conta i tempi prima di difendere.',
+      piege:
+        'Non prendere il pedone b2 con la donna senza contare: spesso resta intrappolata, e il Bianco ottiene l’attacco per un pedone.',
+    },
+    najdorf: {
+      nom: 'Siciliana Najdorf',
+      alias: 'najdorf',
+      idee: 'La mossa a6 prima di tutto: toglie la casa b5 ai pezzi bianchi e prepara ...b5 e ...e5 senza concessioni.',
+      structure:
+        'Un centro aperto, pedoni neri in d6 ed e6 o e5, e un buco permanente in d5 a cui il Bianco punta.',
+      planBlancs:
+        'Ae3, f3, Dd2, arrocco lungo, poi g4 e h4. Oppure il classico Ag5, che attacca subito.',
+      planNoirs:
+        '...e5 o ...e6, ...b5, e il contrattacco lungo la colonna c. La casa d5 si difende con i pezzi, non con i pedoni.',
+      piege:
+        'L’Attacco Inglese arriva in fretta: se lasci arrivare g4 e h4 senza fare niente, il tuo re arroccato cade in dieci mosse.',
+    },
+    francaise: {
+      nom: 'Difesa Francese',
+      alias: 'francese, difesa francese',
+      idee: 'Preparare ...d5 per colpire e4 alla mossa dopo, accettando un difetto noto: l’alfiere in c8 resta chiuso a lungo.',
+      structure:
+        'Una catena di pedoni e6-d5 contro e4-d4, spesso bloccata dopo e5. Il Bianco ha spazio sull’ala di re, il Nero la colonna c e la base d4 da attaccare.',
+      planBlancs: 'e5 per chiudere, poi attacco al re: f4, Cf3, e i pezzi verso h5 e g5.',
+      planNoirs:
+        'Colpire la base della catena con ...c5, e trovare una casa per l’alfiere in c8: b7 dopo ...b6, oppure a6.',
+      piege:
+        'Dopo 2.d4 d5 3.Cc3 Cf6 4.e5 non lasciare il cavallo in f6 senza case: finisce in d7 e il gioco nero soffoca.',
+    },
+    'caro-kann': {
+      nom: 'Difesa Caro-Kann',
+      alias: 'caro-kann, caro kann, difesa caro-kann',
+      idee: 'La Francese senza il suo difetto: si prepara ...d5 con il pedone c6 invece di e6, e l’alfiere in c8 conserva la sua diagonale.',
+      structure:
+        'Spesso un pedone nero in d5 cambiato con e4, una struttura sana e senza debolezze. I finali sono buoni per il Nero.',
+      planBlancs:
+        'La Spinta è e5 e l’avanzata c4; il Cambio è exd5 e una battaglia per lo spazio. In ogni caso, gioca in fretta per non far consolidare il Nero.',
+      planNoirs:
+        'Portare l’alfiere da c8 in f5 o g4 prima di giocare e6, svilupparsi con ordine e puntare al finale.',
+      piege:
+        'Dopo 2.d4 d5 3.exd5 cxd5 4.Ad3 non rispondere Ag4: f3 scaccia l’alfiere e perdi il tempo appena guadagnato.',
+    },
+    scandinave: {
+      nom: 'Difesa Scandinava',
+      alias: 'scandinava, difesa scandinava',
+      idee: 'Cambiare subito il pedone centrale, al prezzo di un’uscita precoce della donna che si accetta. La difesa più semplice da imparare contro 1.e4.',
+      structure:
+        'Un pedone bianco in d4, nessun pedone nero al centro, e una donna nera attiva in a5 o d6.',
+      planBlancs:
+        'Cc3 per guadagnare un tempo sulla donna, poi d4, Cf3, Ac4 e arrocco: lo sviluppo più rapido è tutto il vantaggio.',
+      planNoirs:
+        'La donna in a5 o d6, dove smettono di inseguirla, poi Cf6, c6, Af5, e6 e arrocco. Il piano è lo stesso in ogni partita.',
+      piege:
+        'Riportare la donna in d8 dopo 3.Cc3 regala due tempi. E se la donna va in a5, attenzione ad Ad2 seguito da Cd5.',
+    },
+    pirc: {
+      nom: 'Difesa Pirc',
+      alias: 'pirc, difesa pirc',
+      idee: 'Lasciare tutto il centro al Bianco, poi colpirlo con ...e5 o ...c5 quando è troppo grande per essere tenuto.',
+      structure:
+        'Un grande centro bianco in e4-d4, un alfiere nero in g7 sulla grande diagonale, e un re nero solido.',
+      planBlancs:
+        'f4 e l’Attacco Austriaco, oppure il tranquillo Ae2 e 0-0. Tenere il centro è l’unico obbligo.',
+      planNoirs:
+        'Ag7, 0-0, poi ...c5 o ...e5 secondo ciò che ha giocato il Bianco. L’alfiere in g7 deve finire per vedere d4.',
+      piege:
+        'Se dimentichi di colpire il centro, il Bianco gioca e5 e il tuo alfiere in g7 fissa il proprio cavallo fino alla fine.',
+    },
+    alekhine: {
+      nom: 'Difesa Alekhine',
+      alias: 'alekhine, difesa alekhine',
+      idee: 'Provocare e5 per far fare al pedone bianco un’avanzata che dovrà difendere, poi infastidirlo con ...d6.',
+      structure:
+        'Pedoni bianchi molto avanzati, spesso e5 e d4 o anche c4: tanto spazio, e altrettanti punti da tenere.',
+      planBlancs:
+        'I Quattro Pedoni, e5, d4, c4 e f4, se ti piace il rischio; altrimenti Cf3, Ae2 e una partita tranquilla di spazio.',
+      planNoirs:
+        '...d6 per attaccare e5, cambiare, e sfruttare le case che i pedoni bianchi si sono lasciati alle spalle.',
+      piege:
+        'All’inizio il cavallo nero viene scacciato tre volte di fila: conta bene le sue case di ritirata prima di impegnarlo.',
+    },
+    'gambit-dame': {
+      nom: 'Gambetto di Donna',
+      alias: 'gambetto di donna',
+      idee: 'Non è un vero gambetto: se il Nero prende in c4, il Bianco recupera il pedone quando vuole con e3 o Da4.',
+      structure:
+        'Tensione al centro tra c4 e d5. Tutto dipende da chi prende per primo, e con che cosa.',
+      planBlancs:
+        'Cc3, Cf3, Ag5, e3: ti sviluppi, mantieni la tensione, e l’attacco di minoranza sull’ala di donna arriva dopo.',
+      planNoirs:
+        'Tenere d5 con e6 o c6, oppure prendere in c4 e restituire il centro in cambio di sviluppo.',
+      piege:
+        'Il tranello dell’Elefante: dopo Ag5 Cbd7, prendere Cxd5 perde un pezzo per Cxd5 Axd8 Ab4+. Non prendere un pedone «inchiodato» che non lo è.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambetto di Donna accettato',
+      alias: 'gambetto di donna accettato',
+      idee: 'Restituire subito il centro per guadagnare tempo e piazzare i pezzi. Il Nero non terrà il pedone, e non è questo il punto.',
+      structure:
+        'Pedoni bianchi in e3-d4 contro un pedone nero da qualche parte sulla colonna c; il Bianco ha un centro mobile, il Nero la colonna c.',
+      planBlancs:
+        'e3 o e4, riprendere in c4, e spingere d4-d5 al momento giusto. Il pedone isolato che ne nasce è un’arma, non un difetto.',
+      planNoirs:
+        '...e6, ...c5 e ...Cc6 per attaccare d4. L’alfiere in c8 esce prima di restare chiuso.',
+      piege:
+        'Non cercare di tenere il pedone c4 con ...b5: il Bianco gioca a4 e la tua struttura sull’ala di donna crolla.',
+    },
+    slave: {
+      nom: 'Difesa Slava',
+      alias: 'slava, difesa slava',
+      idee: 'Difendere d5 con c6 invece che con e6: l’alfiere in c8 conserva la sua uscita, ed è tutta qui la differenza con il normale Gambetto di Donna.',
+      structure:
+        'Pedoni molto solidi in c6 e d5. Il Nero non ha debolezze, e nemmeno gioco finché non arriva ...dxc4 o ...e6.',
+      planBlancs: 'Cf3, Cc3, e3, poi Ad3 e 0-0; dopo si cerca e4 per aprire il centro.',
+      planNoirs:
+        '...dxc4 seguito da ...Af5 o ...b5, oppure il piano lento ...e6, ...Cbd7 e ...dxc4 più tardi.',
+      piege:
+        'Il tranello del Cambio: dopo 3…c6 4.cxd5 cxd5 la posizione è perfettamente simmetrica e non dà niente al Bianco. Fai quel cambio solo se vuoi la patta.',
+    },
+    londres: {
+      nom: 'Sistema Londra',
+      alias: 'sistema londra, londra',
+      idee: 'Far uscire l’alfiere prima di giocare e3, per non chiuderlo. Un sistema: le stesse sei mosse qualunque cosa giochi il Nero.',
+      structure:
+        'Pedoni bianchi in d4 ed e3, un pedone nero in d5, un centro chiuso. La partita si gioca sulla casa e5 e sull’ala di re.',
+      planBlancs:
+        'e3, Ad3, Cbd2, c3, poi Ce5 e un attacco lento al re nero. Niente da memorizzare, tutto da capire.',
+      planNoirs:
+        'Contendere e5 con ...Cbd7 e ...c5, oppure cambiare l’alfiere in f4 con ...Ad6. Senza quell’alfiere il sistema perde mordente.',
+      piege:
+        'Non giocare Ad3 prima che sia uscito l’alfiere in c8: il Nero risponde Af5 e cambia il tuo miglior attaccante.',
+    },
+    'nimzo-indienne': {
+      nom: 'Difesa Nimzo-Indiana',
+      alias: 'nimzo-indiana, nimzoindiana, difesa nimzo-indiana, nimzo',
+      idee: 'Inchiodare il cavallo in c3 per impedire e4. Il Nero cambia un alfiere con un cavallo e ottiene il controllo delle case chiare.',
+      structure:
+        'Spesso pedoni bianchi doppiati sulla colonna c dopo ...Axc3: una debolezza contro la coppia degli alfieri. Tutta la partita nasce da quel cambio.',
+      planBlancs:
+        'a3 per forzare il cambio, o Dc2 per evitarlo. Poi e4 a ogni costo, e la coppia degli alfieri in posizione aperta.',
+      planNoirs:
+        'Impedire e4 il più a lungo possibile, fissare i pedoni doppiati sulla colonna c e giocare ...c5, ...d6, ...Cc6.',
+      piege:
+        'Non regalare l’alfiere in b4: se se ne va senza aver provocato a3 o doppiato i pedoni, il Nero ha perso la coppia per niente.',
+    },
+    'est-indienne': {
+      nom: 'Difesa Est-Indiana',
+      alias: 'est-indiana, difesa est-indiana',
+      idee: 'Lasciare al Bianco tutto il centro, arroccare dietro all’alfiere in g7, poi far saltare tutto con ...e5.',
+      structure:
+        'Un grande centro bianco, una catena di pedoni, e una battaglia di ali: il Bianco su quella di donna, il Nero su quella di re.',
+      planBlancs:
+        'e4, Ae2, 0-0, poi d5 e la spinta c5 sull’ala di donna. Tieni il centro e non preoccuparti troppo presto dell’attacco nero.',
+      planNoirs:
+        '...e5, poi ...f5, ...g4 e i pedoni contro il re bianco. L’apertura più tagliente che ci sia contro 1.d4.',
+      piege:
+        'Se il centro si chiude con d5 e non hai giocato ...f5, il tuo attacco è senza munizioni: la corsa è persa prima di cominciare.',
+    },
+    grunfeld: {
+      nom: 'Difesa Grünfeld',
+      alias: 'grünfeld, grunfeld, difesa grünfeld',
+      idee: 'Colpire il centro ancora prima di arroccare. Il Nero cede il centro per attaccarlo con i pezzi: l’apertura ipermoderna per eccellenza.',
+      structure:
+        'Un grande centro di pedoni bianchi in c3-d4-e4 contro un alfiere in g7 e il pedone ...c5. Tutto dipende da quanto è solido quel centro.',
+      planBlancs:
+        'Costruire e4-d4-c3 e avanzare: se il centro regge, schiaccia. Ae3, Cf3, Ae2, 0-0.',
+      planNoirs:
+        '...Ag7, ...c5, ...Cc6 e pressione su d4. L’alfiere in g7 è il pezzo attorno a cui gira tutta la partita.',
+      piege:
+        'Non prendere troppo presto il pedone d4 con la donna: il Bianco guadagna due tempi e il tuo re non ha ancora arroccato.',
+    },
+    catalane: {
+      nom: 'Partita Catalana',
+      alias: 'catalana, partita catalana',
+      idee: 'Un alfiere in g2 che guarda d5 attraverso tutta la scacchiera. Una pressione lenta, senza rischi, e molto difficile da affrontare senza un piano.',
+      structure:
+        'Un pedone bianco in d4, un pedone nero in d5 spesso cambiato in c4, e una grande diagonale bianca aperta.',
+      planBlancs:
+        'Ag2, 0-0, Dc2 o Da4 per recuperare c4, poi e4 o pressione lungo la colonna c e contro d5.',
+      planNoirs:
+        'Tenere c4 con ...b5 e ...Ab7, oppure restituire il pedone e giocare ...c5 per aprire la diagonale del proprio alfiere.',
+      piege:
+        'Restituire il pedone c4 senza ottenere ...c5 in cambio lascia il Nero senza alcun gioco per venti mosse.',
+    },
+    hollandaise: {
+      nom: 'Difesa Olandese',
+      alias: 'olandese, difesa olandese',
+      idee: 'Giocare per ...e5 fin dalla prima mossa e ottenere un attacco sull’ala di re. Il prezzo è noto: la casa e6 e la diagonale verso il re sono indebolite.',
+      structure:
+        'Pedoni neri in f5 ed e6 o g6, un centro chiuso, e una colonna f che serve a entrambi.',
+      planBlancs:
+        'g3 e Ag2 per sfruttare le case chiare, oppure il Gambetto Staunton e4 per aprire subito.',
+      planNoirs:
+        '...Cf6, ...e6, ...Ae7, 0-0, poi ...De8 e ...e5. La spinta e5 è la ragione d’essere dell’apertura.',
+      piege:
+        'Attenzione a Dh5+ e all’alfiere in g5 nelle prime mosse: il buco in e6 e la diagonale h5-e8 sono il difetto della prima mossa.',
+    },
+    anglaise: {
+      nom: 'Partita Inglese',
+      alias: 'inglese, partita inglese',
+      idee: 'Una Siciliana a colori invertiti, con un tempo in più. Si mette d5 sotto controllo senza impegnare un solo pedone centrale.',
+      structure:
+        'Molto variabile: traspone in quasi tutto. È la sua forza, e il motivo per cui si gioca per sistema più che per teoria.',
+      planBlancs:
+        'Cc3, g3, Ag2, Cf3, 0-0, poi la spinta d4 o b4 secondo ciò che ha costruito il Nero.',
+      planNoirs:
+        '...e5 per la simmetria, ...Cf6 e ...e6 per trasporre nel Gambetto di Donna, o ...c5 per una battaglia sull’ala di donna.',
+      piege:
+        'Non giocare d4 troppo presto: trasporre nel Gambetto di Donna annulla il senso dell’apertura e ti porta nella teoria che l’Inglese evitava.',
+    },
+    reti: {
+      nom: 'Partita Réti',
+      alias: 'réti, reti, partita réti',
+      idee: 'Attaccare il pedone d5 a distanza, senza mettere un solo pedone al centro. Il centro si prende con i pezzi, non con i pedoni.',
+      structure:
+        'Nessun pedone bianco al centro all’inizio, un alfiere in g2, e una pressione duratura su d5 e c6.',
+      planBlancs:
+        'g3, Ag2, 0-0, b3 e Ab2: due alfieri sulle grandi diagonali, poi d4 o e4 quando la posizione è matura.',
+      planNoirs:
+        'Tenere d5 con ...c6 e ...e6, oppure prendere in c4 e giocare ...Af5 per far uscire l’alfiere prima di chiudere.',
+      piege:
+        'Prendere in c4 e cercare di tenere il pedone costa l’ala di donna: il Bianco gioca a4 e la struttura nera si sfalda.',
     },
   },
 
@@ -6261,6 +7532,9 @@ export const it: Traduction = {
     by: 'di {nom}',
     assistant: 'Assistente',
     evaluation: 'Valutazione: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Bianco',
     black: 'Nero',

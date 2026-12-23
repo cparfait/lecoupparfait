@@ -289,6 +289,7 @@ export const es: Traduction = {
     summaryRated: 'partida puntuada',
     summaryCoach: 'entrenador activado',
     summaryPlain: 'sin comentarios',
+    summaryLine: '{adversaire} · ≈ {elo} Elo · {couleur} · {cadence} · {mode}',
     engineLoading: 'Cargando el motor…',
     thinking: 'pensando…',
     engineLevel: 'Nivel {niveau}',
@@ -337,6 +338,7 @@ export const es: Traduction = {
       'el servicio de puntuación no estaba disponible. La partida queda guardada.',
     unratedUnknown: 'el servidor no la contó.',
     tcMinutes: '{m} min',
+    tcIncrement: '{m} + {s}',
     tcUnlimited: 'Sin límite',
     tcHelp3: 'Tres minutos cada uno, sin incremento. Para los reflejos.',
     tcHelp5: 'Cinco minutos cada uno, sin incremento.',
@@ -350,6 +352,7 @@ export const es: Traduction = {
     ladderLabel: 'Elegir el nivel del rival, de 1 a {n}',
     ladderCard: 'Nivel {n}, {nom}, unos {elo} Elo',
     ladderLevel: 'Nivel {n}',
+    ladderNameElo: '{nom} · ≈ {elo}',
     ladderBeaten: 'ya vencido',
     ladderTier: 'Categoría «{palier}». ¿No sabes tu nivel?',
     ladderTest: 'La prueba de nivel te lo dirá',
@@ -1176,7 +1179,89 @@ export const es: Traduction = {
   },
 
   ia: {
+    title: 'Asistente de IA',
+    optional: 'Opcional. Todo lo demás de la aplicación funciona sin él.',
+    blurbBefore:
+      'La explicación de cada jugada la escribe la aplicación, sin conexión y sin ninguna clave. Al conectar tu propia cuenta añades una cosa más:',
+    blurbStrong: 'hacer revisar una partida entera y plantear tus propias preguntas',
+    blurbAfter: ': «¿y si hubiera jugado otra cosa?», «¿por qué es débil esa casilla?».',
+    enable: 'Activar el asistente',
+    enableHint: 'Con tu propia cuenta, o con un servicio gratuito que no la pide.',
+    provider: 'Proveedor',
+    onYourMachine: 'en tu equipo',
+    keyRequired: 'clave obligatoria',
+    keyOptional: 'clave opcional',
+    apiKey: 'Clave de API',
+    pasteKey: 'Pega aquí tu clave',
+    keyOptionalPlaceholder: 'Déjalo vacío si el servicio no la pide',
+    keyStorage:
+      'Se guarda solo en este navegador: nunca en nuestros servidores, nunca ligada a tu cuenta.',
+    model: 'Modelo',
+    refreshList: 'Actualizar la lista',
+    pickModel: '— elige un modelo —',
+    savedModel: '{modele} (guardado)',
+    noModelLocal: 'Ningún modelo detectado. Arranca el servicio, descarga un modelo y actualiza.',
+    noModelRemote:
+      'Introduce tu clave para ver la lista, o escribe el identificador del modelo que usa tu proveedor.',
+    retiredModel:
+      'Este modelo es de una generación retirada. Fallará a la primera llamada: elige uno más reciente.',
+    seeModels: 'Ver los modelos que ofrece {fournisseur} ↗',
+    answerLength: 'Longitud de las respuestas',
+    lengthShort: 'muy breve',
+    lengthMedium: 'medida',
+    lengthLong: 'detallada',
+    testConnection: 'Probar la conexión',
+    testOk: 'responde',
+    testKo: 'error',
+    answers: 'El asistente responde.',
+    noAnswer: 'El asistente no responde.',
+    remoteKeyBefore: 'Tu clave se guarda en este navegador y solo se envía a',
+    remoteKeyMiddle:
+      '. Como los navegadores prohíben llamar directamente a estos servicios, la petición',
+    remoteKeyStrong: 'pasa por este servidor',
+    remoteKeyAfter:
+      ', que la reenvía sin conservar nada. En una instancia que no alojas tú, eso supone confiar en quien la aloja; un servicio local no tiene ese inconveniente.',
+    localKeyBefore:
+      'Este servicio funciona en tu equipo: tu navegador habla con él directamente, y',
+    localKeyStrong: 'nada pasa por nuestros servidores',
+    localKeyAfter:
+      '. Si la llamada falla, suele ser porque hay que autorizarlo a responder a páginas web (variable',
+    localKeyEnd: 'para Ollama).',
+    keysCleared: 'Claves borradas de este navegador.',
+    clearKeys: 'Borrar todas mis claves de este navegador',
+    otherService: 'Otro servicio',
+    removeProvider: 'Quitar {nom}',
+    customName: 'Nombre',
+    customUrl: 'Dirección de la API',
+    customUrlHint: 'La raíz compatible con OpenAI, sin «/chat/completions».',
     customAdd: 'Añadir',
+    addOpenAiService: 'Añadir un servicio compatible con OpenAI',
+    badAddress: 'Dirección no válida.',
+    badAddressHint: 'Por ejemplo: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Servicio compatible con OpenAI',
+    groupFree: 'Gratuitos',
+    groupAccount: 'Con tu cuenta',
+    noKeyNeeded: 'sin clave',
+    freeKey: 'clave gratuita',
+    someModelsFree: 'en parte gratuito',
+    getKey: 'Crear una clave en {fournisseur} ↗',
+    mayLog: 'Este proveedor puede conservar las peticiones gratuitas.',
+    nonCommercial: 'Oferta gratuita solo para uso no comercial.',
+    keyIsBilled: 'Gratis sin clave. Si introduces una, el uso se factura.',
+    emptyAnswer:
+      'El modelo no ha respondido nada. Inténtalo de nuevo o elige otro en los ajustes del asistente.',
+    freeLimit:
+      'Se ha alcanzado el límite gratuito de este servicio. Elige otro proveedor gratuito o inténtalo más tarde.',
+    cutShort: 'La respuesta se cortó antes del final.',
+    gameTitle: 'Balance de la partida por una IA',
+    gameInvite:
+      'Una IA repasa tu partida a partir del análisis del motor: qué la decidió y qué trabajar.',
+    gameConnect: 'Conectar una IA',
+    gameStart: 'Hacer el balance de la partida',
+    gameWarning: 'Escrito por una IA: puede equivocarse. Mandan las cifras del motor.',
+    gameSettings: 'Ajustes del asistente de IA',
+    askHabit: '¿Qué error se repite más?',
+    askTraining: '¿Qué debería trabajar esta semana?',
   },
 
   commentary: {
@@ -1482,6 +1567,8 @@ export const es: Traduction = {
     phase: 'Fase de la partida',
     allPhases: 'Todo',
     middlegameShort: 'Medio juego',
+    spokenPrinciple: '{regle} {pourquoi} Salvo: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Ponerlos en práctica',
     practiseHint:
       'Un principio leído no cambia nada; un principio aplicado veinte veces seguidas lo cambia todo. Las sesiones didácticas anuncian un tema antes de empezar, justo para eso.',
@@ -1678,6 +1765,7 @@ export const es: Traduction = {
     drawn: 'Tablas',
     lost: 'Perdidas',
     accuracy: 'Precisión',
+    percent: '{n} %',
     lastGames: 'Últimas partidas',
     noMistake: 'sin errores',
     mistakes: '{n} errores',
@@ -1906,6 +1994,7 @@ export const es: Traduction = {
   },
 
   clock: {
+    sideTime: '{camp} — {temps}',
     noMove: 'Ninguna jugada registrada.',
     noMoveHint: 'Conecta un tablero electrónico para que la partida se escriba sola.',
     intro:
@@ -1967,6 +2056,8 @@ export const es: Traduction = {
 
   stakes: {
     listenStakes: 'Escuchar lo que se juega en: {nom}',
+    spoken:
+      '{nom}. {idee} La estructura: {structure} El plan de las blancas: {planBlancs} El plan de las negras: {planNoirs} La trampa: {piege}',
     forWhite: 'para las blancas',
     forBlack: 'para las negras',
     whitePlan: 'El plan blanco',
@@ -2525,6 +2616,7 @@ export const es: Traduction = {
     rankAria: 'Rango de carrera: {rang}, {xp} puntos. Ver tu carrera',
     tierOf: 'Tu nivel · {n} de {total}',
     tierUnknown: 'Tu nivel',
+    tierBounds: '{min} – {max}',
     tierBoundsTop: '{min} o más',
     estimatedAt: 'estimado en {elo}',
     tierAria: 'Nivel {n} de {total}, {pct} % del camino hacia el siguiente',
@@ -2537,6 +2629,7 @@ export const es: Traduction = {
     chaptersAria: 'Capítulo {n} de {total}',
     stepDone: 'hecho',
     duelAgainst: 'Duelo contra {adversaire}',
+    aboutElo: '≈ {elo}',
     continue: 'Continuar',
     careerDone: 'Carrera terminada',
     careerBlurb: '{n} capítulos, de la primera jugada a la primera victoria limpia.',
@@ -2819,6 +2912,7 @@ export const es: Traduction = {
   },
 
   draw: {
+    namesPlaceholder: 'Lucía\nMateo\nCarmen\nJavier',
     title: 'Sorteo',
     intro:
       'Los colores de una partida, los emparejamientos de una ronda, el orden de paso. Un sorteo que todos ven y nadie discute.',
@@ -3244,27 +3338,215 @@ export const es: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Pieza colgada',
+      definition:
+        'Una pieza atacada y sin defensa suficiente: el rival puede tomarla y ganar material.',
     },
     fork: {
       name: 'Horquilla',
+      definition:
+        'Una sola pieza ataca dos o más objetivos a la vez. Como solo se puede salvar una cosa, la otra se gana.',
     },
     pin: {
       name: 'Clavada',
+      definition:
+        'Una pieza no puede moverse sin exponer otra más valiosa detrás. Si detrás está el rey, no puede moverse en absoluto.',
     },
     skewer: {
       name: 'Enfilada',
+      definition:
+        'La clavada al revés: la pieza valiosa está delante. Tiene que huir, y al huir abandona a la que está detrás.',
+    },
+    discoveredAttack: {
+      name: 'Ataque a la descubierta',
+      definition:
+        'Al mover una pieza se despeja la línea de otra, que de pronto golpea un objetivo. Dos amenazas nacen de una sola jugada.',
+    },
+    doubleCheck: {
+      name: 'Jaque doble',
+      definition:
+        'Dos piezas dan jaque a la vez. No sirve interponer nada: el rey está obligado a moverse.',
+    },
+    removingTheDefender: {
+      name: 'Eliminar al defensor',
+      definition:
+        'Capturas o echas a la pieza que defiende un objetivo, que cae en la jugada siguiente.',
+    },
+    overloadedPiece: {
+      name: 'Pieza sobrecargada',
+      definition:
+        'Una pieza hace ella sola dos trabajos de defensa. Distráela de un lado y el otro se derrumba.',
+    },
+    trappedPiece: {
+      name: 'Pieza atrapada',
+      definition:
+        'Una pieza atacada sin ninguna casilla segura: está perdida, aunque nadie la haya tomado todavía.',
     },
     backRankMate: {
       name: 'Mate del pasillo',
+      definition:
+        'El rey enrocado está encerrado por sus propios peones en su primera fila. Una torre o una dama que llega a esa fila da mate.',
+    },
+    smotheredMate: {
+      name: 'Mate de la coz',
+      definition:
+        'El rey está totalmente rodeado por sus propias piezas; solo un caballo puede darle mate entonces, porque solo el caballo salta por encima.',
+    },
+    mateIn1: {
+      name: 'Mate en uno',
+      definition: 'Una sola jugada termina la partida.',
+    },
+    mateIn2: {
+      name: 'Mate en dos',
+      definition: 'Un mate forzado en dos jugadas, responda lo que responda el rival.',
+    },
+    mateIn3: {
+      name: 'Mate en tres',
+      definition: 'Un mate forzado en tres jugadas: ninguna defensa lo evita.',
+    },
+    mateThreat: {
+      name: 'Amenaza de mate',
+      definition: 'El mate llega en la próxima jugada si no se hace nada.',
     },
     sacrifice: {
       name: 'Sacrificio',
+      definition:
+        'Se entrega material a propósito para conseguir otra cosa: un ataque, una línea abierta, un rey expuesto.',
     },
     promotion: {
-      name: 'Promoción',
+      name: 'Coronación',
+      definition:
+        'Un peón que llega a la última fila se convierte en otra cosa, casi siempre en dama.',
+    },
+    underPromotion: {
+      name: 'Subpromoción',
+      definition:
+        'Coronar otra pieza que no sea dama: a menudo un caballo para dar un jaque decisivo, o una torre para evitar el ahogado.',
+    },
+    enPassant: {
+      name: 'Al paso',
+      definition:
+        'Un peón que avanza dos casillas puede ser capturado por un peón rival como si hubiera avanzado solo una, y solo en la jugada siguiente.',
+    },
+    passedPawn: {
+      name: 'Peón pasado',
+      definition:
+        'Un peón que ningún peón rival puede detener, ni en su columna ni en las vecinas. En el final vale su peso en oro.',
+    },
+    protectedPassedPawn: {
+      name: 'Peón pasado protegido',
+      definition:
+        'Un peón pasado apoyado por otro peón: el rival ni siquiera puede bloquearlo con el rey sin perder.',
+    },
+    isolatedPawn: {
+      name: 'Peón aislado',
+      definition:
+        'Un peón sin vecino en las columnas contiguas: ningún peón puede defenderlo, así que tiene que hacerlo una pieza.',
+    },
+    doubledPawns: {
+      name: 'Peones doblados',
+      definition: 'Dos peones en la misma columna: se estorban, avanzan mal y defienden peor.',
+    },
+    backwardPawn: {
+      name: 'Peón retrasado',
+      definition:
+        'Un peón que se ha quedado atrás, que sus vecinos ya no pueden apoyar y cuya casilla de avance controla el rival.',
+    },
+    outpost: {
+      name: 'Puesto avanzado',
+      definition:
+        'Una casilla avanzada, defendida por un peón, que ningún peón rival puede atacar. Un caballo ahí es casi intocable.',
+    },
+    bishopPair: {
+      name: 'Pareja de alfiles',
+      definition:
+        'Tener los dos alfiles cuando el rival solo tiene uno: cubren todas las casillas y son temibles en una posición abierta.',
+    },
+    badBishop: {
+      name: 'Alfil malo',
+      definition: 'Un alfil bloqueado por sus propios peones, todos en casillas de su color.',
+    },
+    openFile: {
+      name: 'Columna abierta',
+      definition:
+        'Una columna sin ningún peón: la autopista de las torres, por la que entran en el campo rival.',
+    },
+    semiOpenFile: {
+      name: 'Columna semiabierta',
+      definition: 'Una columna sin peón tuyo, pero con un peón rival: un objetivo que atacar.',
+    },
+    seventhRank: {
+      name: 'Torre en séptima',
+      definition:
+        'Una torre en la séptima fila (la segunda para las negras) come peones y encierra al rey. Dos torres ahí suelen ganar solas.',
+    },
+    exposedKing: {
+      name: 'Rey expuesto',
+      definition:
+        'Un rey sin escudo de peones, rodeado de casillas que controla el rival: el ataque está en camino.',
+    },
+    kingSafety: {
+      name: 'Seguridad del rey',
+      definition: 'Un rey enrocado, protegido por sus peones, lejos de cualquier línea abierta.',
+    },
+    development: {
+      name: 'Retraso en el desarrollo',
+      definition:
+        'Piezas que siguen en sus casillas iniciales. Cada jugada de apertura debería sacar una nueva.',
+    },
+    centreControl: {
+      name: 'Control del centro',
+      definition:
+        'Las cuatro casillas centrales: quien las domina dirige la partida, porque desde ahí las piezas irradian en todas direcciones.',
+    },
+    oppositeCastling: {
+      name: 'Enroques opuestos',
+      definition:
+        'Los reyes han enrocado en lados opuestos: cada uno puede lanzar sus peones contra el otro rey sin exponer el suyo. Las partidas se vuelven muy agudas.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Un alfil desarrollado en b2/g2 (o b7/g7), detrás de un peón avanzado, que barre la gran diagonal.',
+    },
+    opposition: {
+      name: 'Oposición',
+      definition:
+        'En los finales de rey y peones, los reyes se miran a una casilla de distancia. Quien no tiene que mover gana terreno, y eso suele decidir toda la partida.',
+    },
+    rookBehindPasser: {
+      name: 'Torre detrás del peón pasado',
+      definition:
+        'La regla de Tarrasch: las torres van detrás de los peones pasados, los tuyos para empujarlos, los del rival para frenarlos.',
+    },
+    wrongBishop: {
+      name: 'Alfil del color equivocado',
+      definition:
+        'Con un peón de torre y un alfil que no controla la casilla de coronación, el final es tablas incluso con un peón de más.',
+    },
+    kingActivity: {
+      name: 'Rey activo',
+      definition:
+        'En el final, el rey se convierte en una pieza de ataque. Centralizarlo suele valer más que un peón.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Estar obligado a mover cuando cualquier jugada empeora tu posición. Pasar te salvaría, pero no está permitido.',
+    },
+    blockade: {
+      name: 'Bloqueo',
+      definition:
+        'Poner una pieza justo delante de un peón pasado rival para inmovilizarlo. El caballo es el mejor bloqueador.',
+    },
+    spaceAdvantage: {
+      name: 'Ventaja de espacio',
+      definition:
+        'Controlar más casillas que el rival: sus piezas se estorban, las tuyas pueden maniobrar.',
+    },
+    xRayAttack: {
+      name: 'Ataque de rayos X',
+      definition:
+        'Una pieza de largo alcance actúa a través de otra: la amenaza ya existe, incluso antes de que la línea se despeje.',
     },
   },
 
@@ -3313,6 +3595,86 @@ export const es: Traduction = {
     miss: {
       label: 'Ocasión perdida',
       description: 'Una ocasión perdida: había una victoria o un mate al alcance.',
+    },
+  },
+
+  bots: {
+    novice: {
+      devise: '¿Me lo puedo llevar?',
+      contre:
+        'Déjale material donde lo recuperas en la jugada siguiente: pica casi siempre. Y desarrolla tus piezas mientras recolecta, que es lo único que se le olvida hacer.',
+      lore1:
+        'La primera talla de la serie, y la única que nunca se retocó. La madera de tilo aún muestra las marcas de la gubia, las orejas son demasiado grandes para el cuello, y todo se inclina hacia delante. No se corrigió nada: de ese desequilibrio viene su aire de querer lanzarse.',
+      lore2:
+        'En el tablero, eso da alguien que ve una pieza que tomar y la toma. No por codicia, sino por confianza. Aún no ha aprendido que una pieza puede estar ahí a propósito. Es el rival de tus primeras partidas, y aprenderá a la vez que tú.',
+      name: 'Pip',
+      blurb: 'Aprende contigo. Le encanta comer piezas, incluso cuando no debería.',
+    },
+    prudent: {
+      devise: 'Usted primero.',
+      contre:
+        'No le des los cambios que espera: conserva tus piezas, gana espacio y abre un segundo frente. Su solidez aguanta mientras solo tenga un sitio que defender.',
+      lore1:
+        'Tallada en un bloque de granito gris azulado que había pasado el invierno a la intemperie; no se quitó el musgo de los huecos. Las placas de hierro remachadas al cuello nunca han servido para nada: nada ha llegado tan lejos.',
+      lore2:
+        'Enroca pronto, cambia siempre que se le ofrece y rechaza todo lo que parezca un riesgo. No se pierde contra Muralla por una combinación: se pierde por agotamiento, tras cuarenta jugadas buscando una brecha que no existía.',
+      name: 'Muralla',
+      blurb: 'Sólido y paciente. Enroca pronto, cambia con gusto y no corre riesgos.',
+    },
+    fonceur: {
+      devise: 'Ya veremos después.',
+      contre:
+        'No retrocedas ante los peones que avanzan: cada peón empujado es un peón que no volverá para defender. Cambia sus atacantes, sostén el centro, y su asalto se convierte en una fila de debilidades.',
+      lore1:
+        'Fundida demasiado caliente, enfriada demasiado deprisa. El bronce se agrietó al fraguar y la luz aún sale por las fisuras. Se conservó la pieza fallida: ninguna de las siguientes tenía ese movimiento, las orejas hacia atrás, los ollares abiertos, ya lanzada.',
+      lore2:
+        'Empuja sus peones contra tu rey sin preguntarse qué deja atrás. Funciona a menudo, porque un ataque que llega rápido rara vez encuentra una defensa preparada. Cuando no funciona, ya no le queda posición.',
+      name: 'Brasero',
+      blurb: 'Primero ataca y luego piensa. Lanza sus peones contra tu rey sin mirar atrás.',
+    },
+    tacticien: {
+      devise: '¿Has visto lo que acabas de dejar?',
+      contre:
+        'Basta una disciplina: después de cada una de sus jugadas, mira qué está colgado y qué apunta a qué. No crea las grietas, las recoge.',
+      lore1:
+        'Cristal esmerilado, tallado en facetas limpias. Una sola grieta atraviesa el cuello: apareció en el molde, no estaba prevista, y es lo primero que se mira.',
+      lore2:
+        'No intenta colocar mejor sus piezas: espera. Una pieza sin defensa, dos piezas en la misma diagonal, un rey que se ha movido una vez de más: lo encuentra, y antes que tú. Contra una posición sana no tiene nada especial que decir; se alimenta del desorden.',
+      name: 'Destello',
+      blurb: 'Ve combinaciones en todas partes. Deja una pieza colgada y lo lamentarás.',
+    },
+    positionnel: {
+      devise: 'Sin prisa.',
+      contre:
+        'No le dejes ordenar en paz. Gana espacio pronto, crea un desequilibrio mientras termina su desarrollo: juega mal en las posiciones que no se pueden ordenar.',
+      lore1:
+        'Latón patinado y palisandro oscuro, montados a plomo. En un lado del cuello hay grabada una rosa de los vientos; señala una dirección que nada en la escultura sigue. Es un instrumento, no un viajero.',
+      lore2:
+        'No te atacará. Mejorará una pieza, luego otra, luego tomará una casilla cuya utilidad no viste. Treinta jugadas después buscarás una jugada y no habrá ninguna.',
+      name: 'Brújula',
+      blurb: 'Juega despacio, mejora sus piezas una a una, y te asfixia sin que te des cuenta.',
+    },
+    gambiteur: {
+      devise: 'Venga, tómalo.',
+      contre:
+        'Puedes aceptar con una condición: devuelve el material en cuanto empiece a costarte tiempos. Un peón de más no vale nada contra tres piezas desarrolladas y una columna abierta hacia tu rey.',
+      lore1:
+        'Resina ahumada, vertida dos veces: el contorno se duplica, el color se desplaza un pelo, y la nuca se disuelve en el aire. Nadie ha sabido decir nunca dónde acaba exactamente el objeto, y el recorte automático tampoco.',
+      lore2:
+        'Ofrece un peón en la apertura, a veces una pieza. No es generosidad: compra líneas abiertas y dos tiempos, y sabe qué hacer con ellos. Rechazar suele ser lo correcto. Rara vez es lo que se hace.',
+      name: 'Espejismo',
+      blurb: 'Ofrece material en la apertura para abrir líneas. Acepta por tu cuenta y riesgo.',
+    },
+    machine: {
+      devise: 'Nada que añadir.',
+      contre:
+        'No hay ningún defecto de estilo que explotar, y de eso se trata: baja el nivel si quieres ganar, déjalo al máximo si quieres saber dónde estás. Perder contra Oráculo no dice nada de ti.',
+      lore1:
+        'Obsidiana pulida, sin vetas, sin una marca de herramienta. Es la única de la serie que mira de frente, y la única estrictamente simétrica: no hay ángulo desde el que salga más favorecida.',
+      lore2:
+        'Sin sesgos, sin preferencias, sin días malos. Juega la mejor jugada que encuentra el motor, ni más ni menos, y juega igual contra ti que contra cualquiera. A los otros seis se les frenó para que se te parecieran un poco. A este no.',
+      name: 'Oráculo',
+      blurb: 'Sin estilo, sin piedad. La mejor jugada, siempre. Suerte.',
     },
   },
 
@@ -3434,6 +3796,154 @@ export const es: Traduction = {
       p2: 'El mate termina la partida en el instante en que se hace, si la jugada es legal: una bandera que cae después no cambia nada.',
       p3: 'Se abandona diciéndolo. Tumbar el rey o tender la mano no es un resultado: se anuncia y luego se escribe.',
       p4: 'Las sanciones del árbitro, de la más leve a la más grave: advertencia, tiempo añadido al rival, tiempo restado, partida perdida, expulsión del torneo.',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Ritmo de juego',
+      definition:
+        'El tiempo que tiene cada jugador. Se escribe con dos números: **«3 | 2» significa 3 minutos al empezar, más 2 segundos añadidos a tu reloj por cada jugada**. Un solo número, «5 min», significa que no se recupera nada: cuando cae la bandera, la partida está perdida, incluso con una dama de más. El ritmo también decide la categoría de la partida, y cada una tiene su propia clasificación: bala por debajo de 3 minutos, relámpago hasta 10, rápida hasta 60, clásica más allá. Se progresa mucho más jugando despacio.',
+    },
+    increment: {
+      name: 'Incremento',
+      definition:
+        'Los segundos que se devuelven en cada jugada, el segundo número de un ritmo. Sirven para algo muy concreto: no perder por tiempo en una posición ganada porque falten los pocos segundos que hacen falta para las jugadas evidentes del final. Con 2 segundos de incremento, una partida de treinta jugadas te devuelve un minuto por el camino.',
+    },
+    roque: {
+      name: 'Enroque',
+      definition:
+        'La única jugada que mueve dos piezas a la vez: el rey da dos pasos hacia una torre, que salta por encima. Ninguno de los dos puede haberse movido, las casillas entre ellos deben estar vacías, y el rey no puede estar en jaque ni cruzar una casilla atacada. Enroque corto en el lado del rey, largo en el de la dama.',
+    },
+    'prise-en-passant': {
+      name: 'Al paso',
+      definition:
+        'Cuando un peón avanza dos casillas y queda al lado de un peón rival, este puede tomarlo como si hubiera avanzado solo una. La captura debe hacerse **inmediatamente**, en la jugada siguiente, o se pierde el derecho. Es la regla que más se les escapa a los principiantes.',
+    },
+    promotion: {
+      name: 'Coronación',
+      definition:
+        'Un peón que llega a la última fila se convierte, obligatoriamente, en dama, torre, alfil o caballo, a tu elección y sin tener en cuenta las piezas ya capturadas. Casi todo el mundo elige la dama; el caballo es la única otra opción útil a veces, porque solo él hace jugadas que una dama no puede.',
+    },
+    'echec-et-mat': {
+      name: 'Jaque mate',
+      definition:
+        'El rey está atacado y ninguna jugada legal lo remedia: no puede huir, ni capturar al atacante, ni interponer nada. La partida se detiene en el acto. Es el único objetivo del juego: todo lo demás es un medio.',
+    },
+    pat: {
+      name: 'Ahogado',
+      definition:
+        'El bando que mueve no tiene **ninguna jugada legal**, pero su rey no está en jaque. La partida es tablas, sea cual sea la diferencia de material. Es la decepción clásica de quien empieza y tiene una dama de más: el ahogado es el salvavidas de quien va perdiendo.',
+    },
+    'nulle-par-repetition': {
+      name: 'Tablas por repetición',
+      definition:
+        'La misma posición, con el mismo jugador al turno y los mismos derechos de enroque, aparece tres veces: la partida es tablas. A menudo se llega por jaque perpetuo, cuando un bando da jaque sin fin porque de otro modo perdería.',
+    },
+    'regle-des-cinquante': {
+      name: 'Regla de las cincuenta jugadas',
+      definition:
+        'Cincuenta jugadas por bando sin captura ni movimiento de peón: la partida es tablas. Evita que un final que nadie sabe ganar dure para siempre.',
+    },
+    'valeur-des-pieces': {
+      name: 'Valor de las piezas',
+      definition:
+        'La vara de medir universal: peón 1, caballo y alfil 3, torre 5, dama 9. El rey no tiene valor, porque no se puede cambiar. Estos números son una aproximación útil, no una verdad: un caballo bien situado suele valer más que una torre encerrada.',
+    },
+    'paire-de-fous': {
+      name: 'Pareja de alfiles',
+      definition:
+        'Tener los dos alfiles cuando el rival solo tiene uno. Cada alfil ve un solo color de casillas; juntos cubren todo el tablero. La ventaja se estima en medio peón, más en una posición abierta.',
+    },
+    'mauvais-fou': {
+      name: 'Alfil malo',
+      definition:
+        'Un alfil cuyos propios peones están en su color de casillas. No puede ni defenderlos bien ni pasar entre ellos: una pieza pagada a tres puntos que ahora vale uno. En el final, un alfil del color equivocado deja en tablas posiciones con un peón de más.',
+    },
+    qualite: {
+      name: 'La calidad',
+      definition:
+        'La diferencia entre una torre y una pieza menor, unos dos peones. «Ganar la calidad» es tomar una torre a cambio de un alfil o un caballo. «Sacrificar la calidad» se hace a propósito, a cambio de una posición mejor.',
+    },
+    'pion-passe': {
+      name: 'Peón pasado',
+      definition:
+        'Un peón que ningún peón rival puede detener ya: ni en su columna ni en las dos vecinas. Amenaza con coronar, lo que obliga al rival a vigilarlo. En el final suele ser el único factor que decide.',
+    },
+    'pions-doubles': {
+      name: 'Peones doblados',
+      definition:
+        'Dos peones del mismo bando en la misma columna, fruto de una captura. No pueden defenderse entre sí y avanzan mal. El defecto es real pero rara vez decisivo: la columna abierta que los acompaña suele compensarlo.',
+    },
+    'pion-isole': {
+      name: 'Peón aislado',
+      definition:
+        'Un peón sin vecino en las columnas contiguas: ningún peón podrá defenderlo nunca. Una debilidad en el final, pero el espacio y las casillas que da en el medio juego lo convierten en un arma para quien sabe atacar.',
+    },
+    ouverture: {
+      name: 'Apertura',
+      definition:
+        'Las primeras diez a quince jugadas, donde se aplican tres principios más que se calcula: ocupar el centro, sacar las piezas, poner al rey a salvo. Las aperturas tienen nombre porque se estudian desde hace siglos.',
+    },
+    developpement: {
+      name: 'Desarrollo',
+      definition:
+        'Llevar tus piezas de sus casillas iniciales a casillas donde hagan algo. Una pieza que se queda atrás no cuenta, aunque esté en el tablero. Perder tiempo en la apertura es jugar con tres piezas contra cinco.',
+    },
+    'milieu-de-partie': {
+      name: 'Medio juego',
+      definition:
+        'La fase en que se acaba la teoría y hay que encontrar planes por tu cuenta. Ahí ocurre casi toda la táctica, y ahí es donde quien empieza gana más trabajando los puzles.',
+    },
+    finale: {
+      name: 'Final',
+      definition:
+        'Quedan pocas piezas, y el rey deja de ser un blanco para convertirse en una pieza fuerte que se lleva hacia el centro. Las reglas del medio juego se invierten: la precisión sustituye a la iniciativa.',
+    },
+    transposition: {
+      name: 'Transposición',
+      definition:
+        'Llegar a una posición conocida por un orden de jugadas distinto del habitual. Por eso una apertura se reconoce por la posición alcanzada, nunca por la secuencia de jugadas.',
+    },
+    evaluation: {
+      name: 'Evaluación',
+      definition:
+        'La nota que da el motor, contada en peones: +1.0 significa «las blancas tienen el equivalente de un peón de más». Positiva favorece a las blancas, negativa a las negras. «M3» anuncia mate en tres. Por debajo de medio peón, la diferencia no significa nada.',
+    },
+    centipion: {
+      name: 'Centipeón',
+      definition:
+        'Una centésima de peón, la unidad interna de los motores. Una «pérdida media de 40 centipeones» significa que cada jugada costó de media cuatro décimas de peón respecto a la mejor.',
+    },
+    precision: {
+      name: 'Precisión',
+      definition:
+        'Un porcentaje que resume una partida: lo cerca que estuvieron las jugadas de las mejores. Se calcula sobre las posibilidades de ganar, no sobre la evaluación bruta: perder un peón en una posición ganada no cuenta igual que perderlo en una igualada.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'La clasificación de los jugadores. Vencer a alguien más fuerte da mucho, perder con alguien más débil cuesta lo mismo. Quien empieza está entre 400 y 800, un jugador de club hacia 1600, un gran maestro más allá de 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Una versión más fina del Elo, que también sigue la **incertidumbre** sobre tu nivel. Tras una larga ausencia, la clasificación se mueve más rápido: el sistema sabe que te conoce peor. Es la que se usa aquí.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Situación en la que estás obligado a mover cuando cualquier jugada empeora tu posición: perderías menos pasando el turno, cosa que las reglas prohíben. Frecuente en el final, a menudo es el mecanismo mismo de la victoria.',
+    },
+    initiative: {
+      name: 'Iniciativa',
+      definition:
+        'Llevar el juego: obligar al rival a responder a tus amenazas en vez de desarrollar las suyas. No se cuenta en material, pero muchas veces se convierte en material.',
+    },
+    tempo: {
+      name: 'Tiempo',
+      definition:
+        'Una jugada, vista como unidad de tiempo. «Ganar un tiempo» es avanzar tu juego obligando al rival a hacer una jugada que no avanza el suyo; por ejemplo, atacando una pieza mientras desarrollas otra.',
     },
   },
 
@@ -3697,6 +4207,211 @@ export const es: Traduction = {
     },
   },
 
+  positions: {
+    roque: {
+      legende:
+        'Enroque corto de las blancas: el rey va de e1 a g1, y la torre de h1 salta por encima y cae en f1. Una jugada, dos piezas.',
+    },
+    'prise-en-passant': {
+      legende:
+        'El peón negro acaba de avanzar dos casillas para escabullirse junto al peón blanco. El peón blanco lo toma igualmente: cae en la casilla saltada, como si solo hubiera avanzado una.',
+    },
+    promotion: {
+      legende:
+        'El peón llega a la última fila y cambia. Casi siempre a dama, pero la elección es libre, y el caballo es a veces la única jugada que gana.',
+    },
+    'echec-et-mat': {
+      legende:
+        'El mate del pasillo: el rey negro está encerrado por sus propios peones, la torre llega a la octava fila, y no hay huida, ni bloqueo, ni captura.',
+    },
+    pat: {
+      legende:
+        'Las negras tienen que mover y no tienen ninguna jugada legal, pero su rey no está en jaque. La partida es tablas: la propia dama blanca se ha robado la victoria.',
+    },
+    'pion-passe': {
+      legende:
+        'Ningún peón negro puede detenerlo ya: ni delante, ni en las columnas vecinas. Su camino a la coronación está libre, y eso es lo que lo hace valioso en el final.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dos peones en la misma columna: el de atrás nunca protegerá al de delante, y avanzan uno detrás del otro. El precio habitual de una captura hacia el centro.',
+    },
+    'pion-isole': {
+      legende:
+        'Ningún peón propio en las columnas vecinas: nadie podrá defenderlo nunca. Tendrá que hacerlo una pieza, y una pieza ocupada en defender no hace otra cosa.',
+    },
+    'mauvais-fou': {
+      legende:
+        'El alfil juega por las casillas claras, y sus propios peones ocupan las casillas claras que tiene delante. Mira a través de sus propios barrotes: medio tablero le está cerrado por los suyos.',
+    },
+    zugzwang: {
+      legende:
+        'Las negras no están perdidas por la posición, sino por la obligación de mover: cualquier jugada de rey deja pasar al peón blanco. Poder pasar las salvaría.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Un alfil en las casillas claras, otro en las oscuras: entre los dos, no se escapa ninguna casilla. Por eso valen más que un alfil y un caballo en una posición abierta.',
+    },
+    fork: {
+      legende:
+        'Una pieza, dos objetivos a la vez: el caballo da jaque al rey y ataca la torre. El rey tiene que responder, y la torre cae en la jugada siguiente.',
+    },
+    pin: {
+      legende:
+        'El caballo ya no puede moverse: expondría a su propio rey. Se queda ahí, sin defensa, y puedes atacarlo con calma.',
+    },
+    skewer: {
+      legende:
+        'La clavada al revés: la pieza valiosa está delante, tiene que salir del jaque, y lo que tapaba detrás se toma.',
+    },
+    discoveredAttack: {
+      legende:
+        'El caballo se aparta y destapa la torre, que da jaque. De paso ataca a la dama: hay que responder al jaque, y nadie puede salvar a la dama.',
+    },
+    doubleCheck: {
+      legende:
+        'Dos piezas dan jaque a la vez. Ninguna captura ni bloqueo responde a las dos: el rey tiene que moverse, cueste lo que cueste.',
+    },
+    smotheredMate: {
+      legende:
+        'El rey está encerrado por sus propias piezas, y el caballo, el único que salta, viene a darle mate en su rincón. Nada puede tomar al caballo.',
+    },
+    backRankMate: {
+      legende:
+        'Los tres peones no se han movido nunca y el rey no tiene ventana: la torre llega a la fila y la partida se acaba. Es el mate más común entre principiantes.',
+    },
+    mateIn1: {
+      legende:
+        'Una jugada, y se acabó. Buscar mates en uno es el ejercicio que más rápido enseña a ver las casillas que le faltan al rey rival.',
+    },
+    removingTheDefender: {
+      legende:
+        'La torre negra defendía la última fila: la cambias, el caballo retoma lejos de la casilla que importaba, y entra la segunda torre. No se ataca el objetivo, sino lo que lo guarda.',
+    },
+    hangingPiece: {
+      legende:
+        'El caballo está atacado por el alfil y nadie lo defiende: se toma gratis. Es el primer motivo que hay que buscar, en cada jugada, en los dos bandos.',
+    },
+    xRayAttack: {
+      legende:
+        'Las dos torres se miran por la columna: lo que se ponga entre ellas será atacado desde los dos lados, y el ataque «atraviesa» la pieza.',
+    },
+    underPromotion: {
+      legende:
+        'Coronar un caballo en vez de una dama: aquí solo el caballo da jaque. Es raro, pero para estos casos la regla deja la elección.',
+    },
+    opposition: {
+      legende:
+        'Los reyes se miran, a una casilla de distancia, y mueven las negras: tienen que apartarse, y el rey blanco avanzará. La oposición es de quien no tiene que mover.',
+    },
+    fianchetto: {
+      legende:
+        'El alfil se instala en la gran diagonal, detrás de su peón avanzado una casilla. Ahí domina la línea más larga del tablero y acompaña al rey enrocado.',
+    },
+    outpost: {
+      legende:
+        'Un caballo en campo rival, protegido por un peón, y que ningún peón puede echar. Ahí vale mucho más que una torre mal colocada.',
+    },
+    openFile: {
+      legende:
+        'Ya no queda ningún peón en la columna: la torre ve de punta a punta. Ese es el sitio de las torres, y a menudo la entrada al campo rival.',
+    },
+    seventhRank: {
+      legende:
+        'La torre se instala en la fila de los peones rivales: los ataca a todos a la vez y encierra al rey en su última fila. Una torre en séptima suele valer un peón.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Un peón pasado defendido por otro peón: el rey rival no puede ni tomarlo ni dejarlo. Es la ventaja más decisiva de los finales de peones.',
+    },
+    rookBehindPasser: {
+      legende:
+        'La torre empuja su peón desde atrás: gana alcance a medida que el peón avanza, mientras la torre rival lo pierde. La regla de Tarrasch, y se cumple.',
+    },
+    backwardPawn: {
+      legende:
+        'El peón de c3 se ha quedado detrás de sus vecinos y no puede avanzar sin perderse: ningún peón propio lo defenderá nunca. La casilla de delante es un puesto avanzado regalado.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Jaque mate',
+      texte:
+        'El rey está atacado y ninguna jugada legal lo remedia: no puede huir, ni capturar al atacante, ni interponer nada. La partida se detiene en el acto.',
+      terme: 'Jaque mate',
+    },
+    stalemate: {
+      titre: 'Ahogado',
+      texte:
+        'El bando que mueve no tiene **ninguna jugada legal**, pero su rey no está en jaque: la partida es tablas, sea cual sea la diferencia de material. En tus estadísticas es la línea que hay que vigilar: un ahogado es casi siempre una victoria que se escapa al final por no dejarle una casilla al rey rival.',
+      terme: 'Ahogado',
+    },
+    resigned: {
+      titre: 'Abandono',
+      texte:
+        'Un jugador dio la partida por perdida y la detuvo antes del mate. Es el final más común entre jugadores con experiencia: en una posición sin esperanza, jugar las veinte jugadas que faltan no enseña nada a nadie. **Abandonar demasiado pronto, en cambio, es una costumbre cara**: muchas posiciones «perdidas» todavía se salvan contra un rival de tu nivel.',
+    },
+    timeout: {
+      titre: 'Tiempo agotado',
+      texte:
+        'Ha caído la bandera. La partida está perdida incluso con una dama entera de más, salvo que al rival no le quede con qué dar mate, y entonces es tablas. **Muchas derrotas por tiempo en la misma columna indican un ritmo demasiado corto para tu forma de jugar**, no falta de rapidez: el tiempo no se gana jugando más deprisa, sino dudando menos.',
+      terme: 'Ritmo de juego',
+    },
+    draw: {
+      titre: 'Tablas',
+      texte:
+        'Nadie gana: acuerdo entre los jugadores, la misma posición repetida tres veces, cincuenta jugadas sin captura ni movimiento de peón, o material insuficiente para dar mate. Cada bando se lleva medio punto.',
+      terme: 'Tablas por repetición',
+    },
+    abandoned: {
+      titre: 'El rival se fue',
+      texte:
+        'Un jugador dejó la partida sin terminarla y se agotó el tiempo de espera. El resultado depende de la posición y de las reglas del juego: **así que no siempre es una victoria**, y por eso esta línea cuenta aparte sus partidas y sus victorias.',
+    },
+    aborted: {
+      titre: 'Anulada',
+      texte:
+        'La partida se detuvo antes de empezar de verdad: muy pocas jugadas para que cuente. No afecta ni a la clasificación ni al marcador, y solo aparece como constancia.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabala',
+      texte:
+        'Menos de 30 segundos para toda la partida. Es un juego de destreza más que de ajedrez: se juega por patrones reconocidos y con la mano, nunca calculando.',
+      terme: 'Ritmo de juego',
+    },
+    bullet: {
+      titre: 'Bala',
+      texte:
+        'Menos de 3 minutos por jugador. Ya no se calcula, se reconoce: es el ritmo que mejor recompensa el trabajo con puzles, y el peor para aprender una apertura.',
+      terme: 'Ritmo de juego',
+    },
+    blitz: {
+      titre: 'Relámpago',
+      texte:
+        'De 3 a 10 minutos por jugador. Da para un plan, no para comprobarlo. Es el ritmo más jugado en línea, y donde hay más distancia entre lo que sabes y lo que juegas.',
+      terme: 'Ritmo de juego',
+    },
+    rapid: {
+      titre: 'Rápida',
+      texte:
+        'De 10 a 60 minutos por jugador. El primer ritmo en que da tiempo a calcular una línea hasta el final. **Es en el que más rápido se mejora**: una partida contiene más decisiones pensadas que diez de bala.',
+      terme: 'Ritmo de juego',
+    },
+    classical: {
+      titre: 'Clásica',
+      texte:
+        'Más de una hora por jugador. El ritmo de los torneos de tablero: se juegan pocas partidas, pero cada una se analiza después línea por línea.',
+      terme: 'Ritmo de juego',
+    },
+    correspondence: {
+      titre: 'Por correspondencia',
+      texte:
+        'De uno a catorce días por jugada. Juegas entre otras cosas, y puedes mover las piezas para mirar: es el formato que mejor enseña los finales.',
+      terme: 'Ritmo de juego',
+    },
+  },
+
   creditsNotes: {
     'pieces-chessnut': {
       note: 'Sobrio y actual.',
@@ -3726,6 +4441,560 @@ export const es: Traduction = {
       question: 'Si hace la jugada más molesta, ¿aguanta?',
       comment:
         'Una sola jugada que examinar: la más agresiva que tenga. Un jaque, una captura, una amenaza de mate. Si aguanta esa, aguanta.',
+    },
+  },
+
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Ocupa el centro con un peón.',
+      pourquoi:
+        'Un peón en el centro gana espacio, abre líneas para tus piezas y les da el doble de casillas que uno en el borde del tablero.',
+      sauf: 'Las aperturas que lo controlan a distancia (India de Rey, Siciliana) renuncian a él a propósito para golpearlo después.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Saca los caballos antes que los alfiles.',
+      pourquoi:
+        'Un caballo solo tiene una buena casilla en la mayoría de las aperturas; un alfil tiene tres o cuatro. Se juega primero lo que se sabe, y se deja la elección para después.',
+      sauf: 'Los sistemas en que el alfil sale primero están hechos justo para eso: Londres, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'No muevas dos veces la misma pieza sin motivo.',
+      pourquoi:
+        'Cada jugada perdida es una jugada regalada. Desarrollar ocho piezas en ocho jugadas es llegar al medio juego con un ejército completo.',
+      sauf: 'Si una jugada rival ataca esa pieza y retirarla es el mal menor, retírala.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Enroca pronto, y en el lado correcto.',
+      pourquoi:
+        'Un rey en el centro es el blanco de cada línea que se abre. El enroque pone al rey a salvo y a la torre a trabajar en una sola jugada.',
+      sauf: 'Cuando el rival ya ha enrocado en el lado opuesto y la carrera de peones está en marcha, el rey puede quedarse en el centro para no ofrecer un blanco.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'No saques la dama demasiado pronto.',
+      pourquoi:
+        'Vale nueve puntos: todo lo que la ataca gana un tiempo. Una dama que sale en la jugada tres pasa las diez siguientes huyendo.',
+      sauf: 'Algunas aperturas la sacan enseguida y lo asumen: la Escandinava, por ejemplo, donde se instala en a5 con un plan.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'No empujes los peones de flanco antes de desarrollarte.',
+      pourquoi: 'Un peón que avanza no vuelve, y deja detrás casillas que ya nadie defenderá.',
+      sauf: 'Una ganancia clara de tiempo o de espacio (h3 para impedir una clavada, a4 para frenar la expansión rival) vale la jugada.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Conecta tus torres.',
+      pourquoi:
+        'Cuando ya no queda nada entre ellas, el desarrollo ha terminado: es la señal de que puedes empezar a jugar para ganar.',
+      sauf: 'Nada, o casi. Es el principio más fiable de la lista.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'No busques el mate en cuatro.',
+      pourquoi:
+        'El mate del pastor y sus primos pierden contra cualquiera que los conozca, y te dejas tres tiempos de desarrollo.',
+      sauf: 'Hay que conocerlos para pararlos: para eso está el capítulo «Los mates de apertura».',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Mejora tu peor pieza.',
+      pourquoi:
+        'Cuando no se te ocurre ningún plan, la pregunta «¿cuál de mis piezas trabaja menos?» da uno siempre.',
+      sauf: 'Si hay una táctica disponible, va primero: un plan no compensa una pieza ganada que se queda en la mesa.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Las torres van a las columnas abiertas.',
+      pourquoi:
+        'Una torre solo vale sus cinco puntos si ve lejos. En una columna cerrada, mira a su propio peón.',
+      sauf: 'Una columna semiabierta donde el rival tiene un peón débil vale más que una columna abierta que no lleva a ninguna parte.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Ataca en el lado donde tienes más espacio.',
+      pourquoi:
+        'El espacio se cuenta en peones avanzados. Atacar donde estás sin sitio es atacar con dos piezas contra cuatro.',
+      sauf: 'Un rey rival expuesto justifica atacar en cualquier parte, incluso uno contra tres.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Antes de atacar en un flanco, asegura el centro.',
+      pourquoi:
+        'Un ataque de flanco se refuta con una jugada en el centro: las líneas se abren donde está tu rey, y el ataque ya no llega a tiempo.',
+      sauf: 'Con enroques opuestos, la carrera está en marcha y contar tiempos sustituye al principio.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'No cambies piezas sin saber qué te deja el cambio.',
+      pourquoi:
+        'Todo cambio simplifica, y simplificar favorece a quien tiene más material. Si es el otro bando, lo pagas tú.',
+      sauf: 'Cambiar para librarte de la pieza que ataca a tu rey casi siempre es bueno, incluso estando peor.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Dos debilidades valen más que una.',
+      pourquoi:
+        'Una posición casi nunca cae por un solo punto débil: creas otro en la otra punta, y la defensa ya no puede cubrir los dos.',
+      sauf: 'Si la primera debilidad basta para ganar material ahora mismo, no busques la segunda.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Mira la jugada más dañina antes de hacer la tuya.',
+      pourquoi:
+        'Es la versión corta de la lista de control. Examinar una sola jugada, la más agresiva que tiene el rival, elimina casi todos los errores graves.',
+      sauf: 'Nada. Esta no admite excepción.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Cuando has ganado material, simplifica.',
+      pourquoi:
+        'Una pieza de más en un tablero vacío decide la partida; la misma pieza en una posición complicada se pierde en una jugada.',
+      sauf: 'No simplifiques hacia un final que es tablas por naturaleza: alfil del color equivocado, peón de torre aislado.',
+    },
+    'active-ton-roi': {
+      regle: 'Activa tu rey.',
+      pourquoi:
+        'Sin damas, el rey se convierte en una pieza fuerte y libre. Quien lo deja atrás juega con una pieza menos.',
+      sauf: 'Mientras queden las damas o dos torres por bando, el rey es un blanco.',
+    },
+    'la-tour-se-place': {
+      regle: 'La torre va detrás del peón pasado.',
+      pourquoi:
+        'Detrás, la torre gana espacio a medida que el peón avanza, sea tuyo o del rival. Delante, la van empujando.',
+      sauf: 'En la séptima fila, una torre que come peones suele hacerlo mejor que la regla.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Crea un peón pasado en el lado donde tienes mayoría.',
+      pourquoi:
+        'Dos peones contra uno producen un peón pasado a la fuerza. Es el plan más mecánico de todos los finales.',
+      sauf: 'Si tu mayoría está en el lado del rey rival, solo producirá un peón pasado que él detiene en el acto.',
+    },
+    'prends-l-opposition': {
+      regle: 'Toma la oposición.',
+      pourquoi:
+        'En los finales de rey y peones, gana quien obliga al otro a ceder el paso. La oposición permite saberlo de antemano.',
+      sauf: 'Las posiciones con varios peones se deciden primero contando tiempos; la oposición solo resuelve los casos simples.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Cuenta antes de correr.',
+      pourquoi:
+        'La regla del cuadrado, o dos columnas de cálculo: en cinco segundos sabes si el rey alcanza al peón. Es más fiable que cualquier intuición.',
+      sauf: 'Los peones que se estorban rompen el cuadrado: entonces hay que calcular de verdad.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'No te precipites.',
+      pourquoi:
+        'Un final ganado se gana mejorando la posición jugada tras jugada. La prisa es la primera causa de tablas en posiciones ganadas.',
+      sauf: 'Existe la regla de las cincuenta jugadas: si nada se mueve, habrá que acabar empujando un peón.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Busca el ahogado cuando vas perdiendo.',
+      pourquoi:
+        'Es el salvavidas de quien va por detrás, y funciona mejor cuanto más cree el otro que ya ha ganado.',
+      sauf: 'No juegues al ahogado a costa de una posición que aún se sostiene: no se cambian unas tablas probables por unas milagrosas.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Cambia piezas, no peones.',
+      pourquoi:
+        'Con un peón de más, cada pieza cambiada te acerca a la victoria; cada peón cambiado te aleja de ella.',
+      sauf: 'Exactamente al revés cuando tienes un peón menos: cambia peones y conserva las piezas.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Un caballo quiere un puesto avanzado.',
+      pourquoi:
+        'Una casilla avanzada que ningún peón puede atacar, defendida por uno tuyo: el caballo que se instala ahí ya no se irá.',
+      sauf: 'Un puesto avanzado que no mira nada importante es solo una casilla bonita.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Un alfil quiere diagonales abiertas.',
+      pourquoi:
+        'No cuesta nada colocarlo y cuesta todo desbloquearlo: se mueven los peones, no el alfil.',
+      sauf: 'Un alfil puede quedarse detrás de sus peones para sostenerlos, hasta que la posición se abra.',
+    },
+    'la-paire-de-fous': {
+      regle: 'A la pareja de alfiles le gustan las posiciones abiertas.',
+      pourquoi:
+        'Juntos cubren los dos colores de casilla: la ventaja vale más o menos medio peón, y cuanto más abierta la posición, más cuenta.',
+      sauf: 'En una posición bloqueada, un buen caballo vale más que dos alfiles que no ven nada.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'No crees una debilidad de peones sin compensación.',
+      pourquoi:
+        'Un peón aislado, doblado o retrasado es un blanco permanente: ya no se mueve, y hay que vigilarlo.',
+      sauf: 'El peón aislado da espacio y casillas en el medio juego. Es un defecto de final que se paga con actividad.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Las casillas débiles se toman, no se lamentan.',
+      pourquoi:
+        'Una casilla que ningún peón rival defiende ya se ocupa con una pieza, no se contempla.',
+      sauf: 'Ocupar una casilla débil con tu única pieza activa puede volver pasiva a esa pieza.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Impide antes de hacer.',
+      pourquoi:
+        'La profilaxis: ver lo que quiere hacer el rival y volverlo imposible. Es la habilidad que separa 1900 de 2200.',
+      sauf: 'Si impides demasiado, no haces nada. También necesitas un plan propio.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'El peón pasado protegido es una ventaja duradera.',
+      pourquoi:
+        'No se puede tomar, hay que vigilarlo, y ata a una pieza rival para el resto de la partida.',
+      sauf: 'No gana nada por sí solo: hace falta una segunda debilidad en otra parte.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Una columna se toma con dos torres.',
+      pourquoi:
+        'La primera torre ocupa, la segunda dobla. Así se convierte una columna abierta en una entrada por la séptima.',
+      sauf: 'Si el rival controla la casilla de entrada, doblar no consigue nada hasta que se la disputes.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Los peones no vuelven atrás.',
+      pourquoi:
+        'Cada avance es definitivo. Por eso una estructura de peones cuenta el resto de la partida mejor que la posición de las piezas.',
+      sauf: 'Nada. Es una regla del juego, no un principio.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Bloquea el peón pasado rival, a ser posible con un caballo.',
+      pourquoi:
+        'Un peón bloqueado ya no corona, y el caballo que lo bloquea conserva toda su actividad, al contrario que una torre.',
+      sauf: 'Si puedes ganarlo en vez de bloquearlo, gánalo.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Un rey expuesto cambia todos los cálculos.',
+      pourquoi:
+        'Contra un rey sin refugio, el material cuenta menos que el número de piezas que lo miran. Es la única situación en que se sacrifica por instinto.',
+      sauf: 'Un rey expuesto pero bien defendido aguanta muy bien: cuenta atacantes y defensores antes de entregar nada.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Los enroques opuestos piden peones, no piezas.',
+      pourquoi:
+        'Cuando cada bando ataca en su flanco, los peones llegan sin debilitar al propio rey. Gana el más rápido.',
+      sauf: 'Si el ataque rival es más rápido que el tuyo, hay que defender, y ese cálculo se hace jugada a jugada.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Cambia el alfil que defiende el color de casillas que atacas.',
+      pourquoi:
+        'Quitar al defensor de las casillas negras alrededor del rey vuelve útiles de golpe todas tus piezas de casillas negras.',
+      sauf: 'No a costa de dos tiempos si el ataque es una carrera.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Cuando no sepas qué hacer, mira los peones.',
+      pourquoi:
+        'La estructura dice dónde atacar, de qué lado está el espacio y qué final te espera. Responde cuando nada más lo hace.',
+      sauf: 'Nada: es el principio de reserva, y está ahí justo para cuando los demás callan.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Apertura Italiana',
+      alias: 'italiana, apertura italiana, giuoco piano',
+      idee: 'El desarrollo más directo que existe: peón en el centro, caballo, alfil, y el alfil mira a f7, la casilla más débil mientras el rey negro no haya enrocado.',
+      structure:
+        'Peones e4 contra e5, un centro simétrico que sigue cerrado hasta que alguien juega d4 o d5. Todo se decide en el momento en que ese centro se abre.',
+      planBlancs:
+        'Enrocar, luego c3 y d4 para construir un gran centro de peones. Si no se puede, la versión lenta: d3, Cbd2, Cf1-g3 y un ataque de peones en el flanco de rey.',
+      planNoirs:
+        'Lo mismo en espejo, c6 y d5, o bien ...Cf6 hacia la Defensa de los Dos Caballos, más aguda.',
+      piege:
+        'No juegues nunca Dh5 esperando el mate del pastor: las negras se defienden desarrollándose, y tú gastas tres jugadas en devolver la dama a casa.',
+    },
+    espagnole: {
+      nom: 'Apertura Española',
+      alias: 'española, apertura española, ruy lópez',
+      idee: 'Atacar al defensor y no al peón: el alfil en b5 no toma e5, neutraliza al caballo que lo guarda.',
+      structure:
+        'Centro e4 contra e5, a menudo cerrado de nuevo por d3 y c3 del lado blanco. Estas partidas duran mucho tiempo sin un solo cambio de peones.',
+      planBlancs:
+        'c3, d3, Cbd2, y luego la maniobra del caballo hacia f1 y g3 o e3. Se recoloca despacio y después se ataca en el flanco de rey.',
+      planNoirs:
+        'a6 para echar al alfil, luego d6, Ae7, 0-0, y el avance ...b5 que gana espacio en el flanco de dama.',
+      piege:
+        'El Arca de Noé: tras a6, b5 y c4, los peones negros encierran al alfil blanco en b3 y lo ganan limpiamente.',
+    },
+    'deux-cavaliers': {
+      nom: 'Defensa de los Dos Caballos',
+      alias: 'defensa de los dos caballos, dos caballos, fegatello',
+      idee: 'Las negras ignoran la amenaza contra f7 y se desarrollan. Es una apuesta por el cálculo: la posición se vuelve aguda al instante.',
+      structure:
+        'Un centro abierto en cuanto llega d4 o d5. En las diez primeras jugadas, los peones cuentan menos que el tiempo.',
+      planBlancs:
+        'Cg5 para golpear f7 enseguida, o el tranquilo d4. Lo primero lleva al Fegatello, lo segundo a una partida normal.',
+      planNoirs: 'Tras Cg5, la respuesta es d5, y sobre todo no retomar en d5 con el caballo.',
+      piege:
+        'El Fegatello: 4.Cg5 d5 5.exd5 Cxd5 pierde por 6.Cxf7 Rxf7 7.Df3+. La jugada correcta es 5…Ca5, que echa al alfil y lo conserva todo.',
+    },
+    ecossaise: {
+      nom: 'Apertura Escocesa',
+      alias: 'escocesa, apertura escocesa',
+      idee: 'Abrir el centro en la jugada tres, antes de que las negras terminen de instalarse. Nada que memorizar: las piezas salen a casillas evidentes.',
+      structure:
+        'El centro se abre enseguida. Los peones blancos y negros se cambian en d4 y quedan dos bandos con piezas libres.',
+      planBlancs:
+        'Retomar en d4 con el caballo, luego desarrollarse rápido y ocupar las columnas abiertas. Las posiciones son sencillas y las trampas, raras.',
+      planNoirs: '...Ac5 o ...Cf6 para atacar el caballo de d4 y lograr el mismo desarrollo libre.',
+      piege:
+        'Tras 4…Ac5, no juegues Cxc6 por reflejo: las negras retoman con dxc6 y su alfil de c5 se vuelve muy fuerte en la diagonal.',
+    },
+    'gambit-roi': {
+      nom: 'Gambito de Rey',
+      alias: 'gambito de rey',
+      idee: 'Entregar un peón para tomar todo el centro y abrir la columna f hacia el rey negro. La más romántica de las aperturas y la más arriesgada.',
+      structure:
+        'Columna f abierta para las blancas, un peón de más para las negras, y la diagonal e1-h4 peligrosamente desnuda.',
+      planBlancs:
+        'Cf3, d4, Ac4 y atacar por la columna f antes de que las negras consoliden su peón de más.',
+      planNoirs:
+        'Devolver el peón en el momento justo y apuntar al rey blanco: la casilla g3 y la diagonal hacia e1 son los puntos débiles.',
+      piege:
+        'Tras 2.f4 exf4, no juegues 3.Cf3 g5 4.h4 sin saber adónde va tu torre: la columna h se abre en los dos sentidos.',
+    },
+    petroff: {
+      nom: 'Defensa Petrov',
+      alias: 'petrov, defensa petrov, defensa rusa',
+      idee: 'Responder a un ataque con un ataque simétrico. La apertura más sólida contra 1.e4, y la que lleva a más tablas.',
+      structure:
+        'A menudo un cambio de peones centrales y una posición casi simétrica, donde la menor ventaja se juega en una sola columna.',
+      planBlancs:
+        'Cxe5 y luego d4, o el tranquilo Cc3. La ventaja es mínima y lleva mucho tiempo trabajarla.',
+      planNoirs:
+        'Tras 3.Cxe5, jugar d6 para echar al caballo antes de tomar en e4. Nunca 3…Cxe4 enseguida.',
+      piege:
+        '3.Cxe5 Cxe4 pierde material por 4.De2: el caballo negro está atacado y la columna e se vuelve contra él.',
+    },
+    philidor: {
+      nom: 'Defensa Philidor',
+      alias: 'philidor, defensa philidor',
+      idee: 'Sostener e5 con un peón y no con una pieza. Sólida, y pasiva a propósito: más adelante hará falta un plan activo.',
+      structure:
+        'Peones negros en e5 y d6 que encierran al alfil de f8. Las blancas tienen más espacio sin dar nada a cambio.',
+      planBlancs:
+        'd4 para abrir, Cc3, Ac4, y aprovechar el espacio mientras las negras resuelven su alfil.',
+      planNoirs:
+        'Cf6, Ae7, 0-0, y luego buscar ...c6 y ...d5 para liberarse. Sin ese avance, la posición sigue apretada.',
+      piege:
+        'El mate de Légal: tras 3…d6 4.Ac4 Ag4 5.h3 Ah5, tomar el caballo de f3 regala mate en tres. No claves un caballo que no puedes retener.',
+    },
+    sicilienne: {
+      nom: 'Defensa Siciliana',
+      alias: 'siciliana, defensa siciliana',
+      idee: 'Rechazar la simetría desde la primera jugada. Las negras cambian un peón de flanco por uno central y consiguen la columna c.',
+      structure:
+        'Tras el cambio en d4, las blancas tienen un peón en e4 y la columna d; las negras, la columna c abierta y mayoría en el centro.',
+      planBlancs:
+        'Ataque en el flanco de rey: f4, g4, y a menudo enroque largo para lanzar los peones. La carrera es el tema de la apertura.',
+      planNoirs:
+        'La columna c hacia el rey blanco, el avance ...b5, y un caballo en c4 o d4. Cuenta los tiempos antes de defender.',
+      piege:
+        'No tomes el peón de b2 con la dama sin contar: suele quedar atrapada, y las blancas ganan el ataque por un peón.',
+    },
+    najdorf: {
+      nom: 'Siciliana Najdorf',
+      alias: 'najdorf',
+      idee: 'La jugada a6 antes que nada: quita la casilla b5 a las piezas blancas y prepara ...b5 y ...e5 sin concesiones.',
+      structure:
+        'Un centro abierto, peones negros en d6 y e6 o e5, y un agujero permanente en d5 al que apuntan las blancas.',
+      planBlancs:
+        'Ae3, f3, Dd2, enroque largo, y luego g4 y h4. O el clásico Ag5, que ataca de inmediato.',
+      planNoirs:
+        '...e5 o ...e6, ...b5, y el contraataque por la columna c. La casilla d5 se defiende con piezas, no con peones.',
+      piege:
+        'El Ataque Inglés llega rápido: si dejas llegar g4 y h4 sin hacer nada, tu rey enrocado cae en diez jugadas.',
+    },
+    francaise: {
+      nom: 'Defensa Francesa',
+      alias: 'francesa, defensa francesa',
+      idee: 'Preparar ...d5 para golpear e4 en la jugada siguiente, aceptando un defecto conocido: el alfil de c8 queda encerrado mucho tiempo.',
+      structure:
+        'Una cadena de peones e6-d5 contra e4-d4, a menudo bloqueada tras e5. Las blancas tienen espacio en el flanco de rey; las negras, la columna c y la base d4 que atacar.',
+      planBlancs: 'e5 para cerrar, y luego atacar al rey: f4, Cf3, y las piezas hacia h5 y g5.',
+      planNoirs:
+        'Golpear la base de la cadena con ...c5, y encontrar una casilla para el alfil de c8: b7 tras ...b6, o a6.',
+      piege:
+        'Tras 2.d4 d5 3.Cc3 Cf6 4.e5, no dejes tu caballo de f6 sin casilla: acaba en d7 y el juego negro se ahoga.',
+    },
+    'caro-kann': {
+      nom: 'Defensa Caro-Kann',
+      alias: 'caro-kann, caro kann, defensa caro-kann',
+      idee: 'La Francesa sin su defecto: se prepara ...d5 con el peón c6 en vez de e6, y el alfil de c8 conserva su diagonal.',
+      structure:
+        'A menudo un peón negro de d5 cambiado por e4, una estructura sana y sin debilidades. Los finales son buenos para las negras.',
+      planBlancs:
+        'El Avance es e5 y el empuje c4; el Cambio es exd5 y una batalla por el espacio. En ambos casos, juega rápido para que las negras no se consoliden.',
+      planNoirs:
+        'Sacar el alfil de c8 a f5 o g4 antes de jugar e6, desarrollarse con limpieza y apuntar al final.',
+      piege:
+        'Tras 2.d4 d5 3.exd5 cxd5 4.Ad3, no respondas Ag4: f3 echa al alfil y pierdes el tiempo que acababas de ganar.',
+    },
+    scandinave: {
+      nom: 'Defensa Escandinava',
+      alias: 'escandinava, defensa escandinava',
+      idee: 'Cambiar el peón central de inmediato, a costa de una salida temprana de la dama que se acepta. La defensa más fácil de aprender contra 1.e4.',
+      structure:
+        'Un peón blanco en d4, ningún peón negro en el centro, y una dama negra activa en a5 o d6.',
+      planBlancs:
+        'Cc3 para ganar un tiempo sobre la dama, luego d4, Cf3, Ac4 y el enroque: desarrollarse más rápido es toda la ventaja.',
+      planNoirs:
+        'La dama a a5 o d6, una casilla donde dejan de perseguirla, y luego Cf6, c6, Af5, e6 y el enroque. El plan es el mismo en cada partida.',
+      piege:
+        'La dama de vuelta a d8 tras 3.Cc3 regala dos tiempos. Y si la dama va a a5, cuidado con Ad2 seguido de Cd5.',
+    },
+    pirc: {
+      nom: 'Defensa Pirc',
+      alias: 'pirc, defensa pirc',
+      idee: 'Dejar que las blancas tomen todo el centro, y golpearlo con ...e5 o ...c5 cuando sea demasiado grande para sostenerlo.',
+      structure:
+        'Un gran centro blanco en e4-d4, un alfil negro en g7 en la gran diagonal, y un rey negro sólido.',
+      planBlancs:
+        'f4 y el Ataque Austríaco, o el tranquilo Ae2 y 0-0. Sostener el centro es la única obligación.',
+      planNoirs:
+        'Ag7, 0-0, y luego ...c5 o ...e5 según lo que hayan jugado las blancas. El alfil de g7 tiene que acabar viendo d4.',
+      piege:
+        'Si olvidas golpear el centro, las blancas juegan e5 y tu alfil de g7 se queda mirando a su propio caballo hasta el final.',
+    },
+    alekhine: {
+      nom: 'Defensa Alekhine',
+      alias: 'alekhine, defensa alekhine',
+      idee: 'Provocar e5 para que el peón blanco haga un avance que tendrá que defender, y luego hostigarlo con ...d6.',
+      structure:
+        'Peones blancos muy avanzados, a menudo e5 y d4 o incluso c4: mucho espacio, y otros tantos puntos que sostener.',
+      planBlancs:
+        'Los Cuatro Peones, e5, d4, c4 y f4, si te gusta el riesgo; si no, Cf3, Ae2 y una partida tranquila de espacio.',
+      planNoirs:
+        '...d6 para atacar e5, cambiar, y aprovechar las casillas que los peones blancos han dejado atrás.',
+      piege:
+        'Al principio echan al caballo negro tres veces seguidas: cuenta bien sus casillas de retirada antes de lanzarlo.',
+    },
+    'gambit-dame': {
+      nom: 'Gambito de Dama',
+      alias: 'gambito de dama',
+      idee: 'No es un gambito de verdad: si las negras toman en c4, las blancas recuperan el peón cuando quieran con e3 o Da4.',
+      structure:
+        'Tensión en el centro entre c4 y d5. Todo depende de quién toma primero, y con qué.',
+      planBlancs:
+        'Cc3, Cf3, Ag5, e3: te desarrollas, mantienes la tensión, y el ataque de minorías en el flanco de dama llega después.',
+      planNoirs:
+        'Sostener d5 con e6 o c6, o tomar en c4 y devolver el centro a cambio de desarrollo.',
+      piege:
+        'La trampa del Elefante: tras Ag5 Cbd7, tomar Cxd5 pierde una pieza por Cxd5 Axd8 Ab4+. No tomes un peón «clavado» que no lo está.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambito de Dama Aceptado',
+      alias: 'gambito de dama aceptado',
+      idee: 'Devolver el centro enseguida para ganar tiempo y colocar las piezas. Las negras no conservarán el peón, y no se trata de eso.',
+      structure:
+        'Peones blancos en e3-d4 contra un peón negro en algún punto de la columna c; las blancas tienen un centro móvil, las negras la columna c.',
+      planBlancs:
+        'e3 o e4, retomar en c4, y empujar d4-d5 en el momento justo. El peón aislado que resulta es un arma, no un defecto.',
+      planNoirs:
+        '...e6, ...c5 y ...Cc6 para atacar d4. El alfil de c8 sale antes de quedar encerrado.',
+      piege:
+        'No intentes conservar el peón de c4 con ...b5: las blancas juegan a4 y tu estructura del flanco de dama se derrumba.',
+    },
+    slave: {
+      nom: 'Defensa Eslava',
+      alias: 'eslava, defensa eslava',
+      idee: 'Defender d5 con c6 en vez de e6: el alfil de c8 conserva su salida, y esa es toda la diferencia con el Gambito de Dama normal.',
+      structure:
+        'Peones muy sólidos en c6 y d5. Las negras no tienen debilidades, ni tampoco juego hasta que llega ...dxc4 o ...e6.',
+      planBlancs: 'Cf3, Cc3, e3, luego Ad3 y 0-0; después se busca e4 para abrir el centro.',
+      planNoirs:
+        '...dxc4 seguido de ...Af5 o ...b5, o el plan lento ...e6, ...Cbd7 y ...dxc4 más tarde.',
+      piege:
+        'La trampa del Cambio: tras 3…c6 4.cxd5 cxd5 la posición es estrictamente simétrica y no da nada a las blancas. Haz ese cambio solo si quieres tablas.',
+    },
+    londres: {
+      nom: 'Sistema Londres',
+      alias: 'sistema londres, londres',
+      idee: 'Sacar el alfil antes de jugar e3, para no encerrarlo. Un sistema: las mismas seis jugadas, jueguen lo que jueguen las negras.',
+      structure:
+        'Peones blancos en d4 y e3, un peón negro en d5, un centro cerrado. La partida se juega en la casilla e5 y en el flanco de rey.',
+      planBlancs:
+        'e3, Ad3, Cbd2, c3, y luego Ce5 y un ataque lento contra el rey negro. Nada que memorizar, todo que entender.',
+      planNoirs:
+        'Disputar e5 con ...Cbd7 y ...c5, o cambiar el alfil de f4 con ...Ad6. Sin ese alfil, el sistema pierde su mordiente.',
+      piege:
+        'No juegues Ad3 antes de que salga el alfil de c8: las negras responden Af5 y cambian tu mejor atacante.',
+    },
+    'nimzo-indienne': {
+      nom: 'Defensa Nimzoindia',
+      alias: 'nimzoindia, defensa nimzoindia, nimzo',
+      idee: 'Clavar el caballo de c3 para impedir e4. Las negras cambian un alfil por un caballo y consiguen el control de las casillas claras.',
+      structure:
+        'A menudo peones blancos doblados en c tras ...Axc3: una debilidad contra la pareja de alfiles. Toda la partida nace de ese cambio.',
+      planBlancs:
+        'a3 para forzar el cambio, o Dc2 para evitarlo. Después e4 cueste lo que cueste, y la pareja de alfiles en posición abierta.',
+      planNoirs:
+        'Impedir e4 el mayor tiempo posible, fijar los peones doblados de c y jugar ...c5, ...d6, ...Cc6.',
+      piege:
+        'No regales el alfil de b4: si se va sin haber provocado a3 ni doblado los peones, las negras han perdido la pareja gratis.',
+    },
+    'est-indienne': {
+      nom: 'Defensa India de Rey',
+      alias: 'india de rey, defensa india de rey',
+      idee: 'Dejar que las blancas tomen todo el centro, enrocar detrás del alfil de g7, y luego hacerlo saltar todo con ...e5.',
+      structure:
+        'Un gran centro blanco, una cadena de peones, y una batalla de flancos: las blancas en el de dama, las negras en el de rey.',
+      planBlancs:
+        'e4, Ae2, 0-0, luego d5 y el avance c5 en el flanco de dama. Sostén el centro y no te preocupes demasiado pronto por el ataque negro.',
+      planNoirs:
+        '...e5, luego ...f5, ...g4 y los peones contra el rey blanco. La apertura más aguda que hay contra 1.d4.',
+      piege:
+        'Si el centro se cierra con d5 y no has jugado ...f5, tu ataque no tiene munición: la carrera está perdida antes de empezar.',
+    },
+    grunfeld: {
+      nom: 'Defensa Grünfeld',
+      alias: 'grünfeld, grunfeld, defensa grünfeld',
+      idee: 'Golpear el centro incluso antes de enrocar. Las negras ceden el centro para atacarlo con piezas: la apertura hipermoderna por excelencia.',
+      structure:
+        'Un gran centro de peones blancos en c3-d4-e4 contra un alfil en g7 y el peón ...c5. Todo gira en torno a la solidez de ese centro.',
+      planBlancs:
+        'Construir e4-d4-c3 y avanzar: si el centro aguanta, aplasta. Ae3, Cf3, Ae2, 0-0.',
+      planNoirs:
+        '...Ag7, ...c5, ...Cc6 y presión sobre d4. El alfil de g7 es la pieza de la que trata toda la partida.',
+      piege:
+        'No tomes el peón de d4 con la dama demasiado pronto: las blancas ganan dos tiempos y tu rey aún no ha enrocado.',
+    },
+    catalane: {
+      nom: 'Apertura Catalana',
+      alias: 'catalana, apertura catalana',
+      idee: 'Un alfil en g2 que mira a d5 de punta a punta del tablero. Una presión lenta, sin riesgo, y muy difícil de afrontar sin un plan.',
+      structure:
+        'Un peón blanco en d4, un peón negro de d5 a menudo cambiado en c4, y una gran diagonal blanca abierta.',
+      planBlancs:
+        'Ag2, 0-0, Dc2 o Da4 para recuperar c4, y luego e4 o presión en la columna c y contra d5.',
+      planNoirs:
+        'Sostener c4 con ...b5 y ...Ab7, o devolver el peón y jugar ...c5 para abrir la diagonal del propio alfil.',
+      piege:
+        'Devolver el peón de c4 sin conseguir ...c5 a cambio deja a las negras sin ningún juego durante veinte jugadas.',
+    },
+    hollandaise: {
+      nom: 'Defensa Holandesa',
+      alias: 'holandesa, defensa holandesa',
+      idee: 'Jugar por ...e5 desde la primera jugada y conseguir un ataque en el flanco de rey. El precio es conocido: la casilla e6 y la diagonal hacia el rey quedan debilitadas.',
+      structure:
+        'Peones negros en f5 y e6 o g6, un centro cerrado, y una columna f que sirve a los dos bandos.',
+      planBlancs:
+        'g3 y Ag2 para aprovechar las casillas claras, o el Gambito Staunton e4 para abrir de inmediato.',
+      planNoirs:
+        '...Cf6, ...e6, ...Ae7, 0-0, luego ...De8 y ...e5. El avance e5 es la razón de ser de la apertura.',
+      piege:
+        'Cuidado con Dh5+ y el alfil en g5 en las primeras jugadas: el agujero de e6 y la diagonal h5-e8 son el defecto de la primera jugada.',
+    },
+    anglaise: {
+      nom: 'Apertura Inglesa',
+      alias: 'inglesa, apertura inglesa',
+      idee: 'Una Siciliana al revés, con un tiempo de más. Se controla d5 sin comprometer un solo peón central.',
+      structure:
+        'Muy variable: transpone a casi todo. Es su fuerza, y la razón por la que se juega por sistema más que por teoría.',
+      planBlancs:
+        'Cc3, g3, Ag2, Cf3, 0-0, y luego el avance d4 o b4 según lo que hayan construido las negras.',
+      planNoirs:
+        '...e5 por simetría, ...Cf6 y ...e6 para transponer al Gambito de Dama, o ...c5 para una batalla en el flanco de dama.',
+      piege:
+        'No juegues d4 demasiado pronto: transponer al Gambito de Dama anula el interés de la apertura y te lleva a la teoría que la Inglesa evitaba.',
+    },
+    reti: {
+      nom: 'Apertura Réti',
+      alias: 'réti, reti, apertura réti',
+      idee: 'Atacar el peón de d5 a distancia, sin poner un solo peón en el centro. El centro se toma con piezas, no con peones.',
+      structure:
+        'Ningún peón blanco en el centro al principio, un alfil en g2, y una presión duradera sobre d5 y c6.',
+      planBlancs:
+        'g3, Ag2, 0-0, b3 y Ab2: dos alfiles en las grandes diagonales, y luego d4 o e4 cuando la posición esté madura.',
+      planNoirs:
+        'Sostener d5 con ...c6 y ...e6, o tomar en c4 y jugar ...Af5 para sacar el alfil antes de cerrar.',
+      piege:
+        'Tomar en c4 e intentar conservar el peón cuesta el flanco de dama: las blancas juegan a4 y la estructura negra se deshace.',
     },
   },
 
@@ -6257,6 +7526,9 @@ export const es: Traduction = {
     by: 'por {nom}',
     assistant: 'Asistente',
     evaluation: 'Evaluación: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Blancas',
     black: 'Negras',
