@@ -4357,8 +4357,904 @@ export const it: Traduction = {
       },
     },
     pieges: {
+      title: 'Tendere ed evitare trappole',
+      description:
+        'Quattordici trappole d’apertura, imparate dai due lati: la tendi fino alla vittoria, poi la vedi arrivare e la eviti. Ognuna vive in un’apertura che si gioca davvero, e ogni scheda ti dice quanto costa se non abboccano.',
+      'piege-fegatello': {
+        title: 'Il Fegatello',
+        summary:
+          'Due pezzi su f7, un cavallo sacrificato e il re nero allo scoperto alla mossa sette. Poi l’unica mossa che confuta tutto.',
+        opening: 'Partita Italiana, Difesa dei Due Cavalli',
+        risk: 'Un cavallo',
+        theme: 'Re trascinato fuori',
+        caution:
+          'Dai un pezzo per un attacco, non per materiale. Se il Nero conosce la difesa Ca5, hai semplicemente un pezzo in meno e niente in cambio.',
+        e1: {
+          say: 'Il Fegatello, come il fegato in padella. Il Bianco dà un cavallo in f7 per trascinare fuori il re nero. Cominciamo tendendola noi.',
+        },
+        e2: {
+          say: 'Pedone di re, come sempre.',
+          instruction: 'Gioca e4',
+        },
+        e3: {
+          say: 'Cavallo in f3, che attacca e5.',
+          instruction: 'Gioca il cavallo in f3',
+        },
+        e4: {
+          say: 'E l’alfiere in c4. Guarda bene la sua diagonale: finisce in f7.',
+          instruction: 'Gioca l’alfiere in c4',
+        },
+        e5: {
+          say: 'Il Nero sviluppa il cavallo e ignora f7. Si può giocare, ma bisogna sapere che cosa arriva.',
+        },
+        e6: {
+          say: 'Cavallo in g5. Ora due pezzi attaccano f7, e f7 è difesa solo dal re.',
+          instruction: 'Gioca il cavallo in g5',
+        },
+        e7: {
+          say: 'Il Nero contrattacca al centro. Prendi il pedone.',
+          instruction: 'Prendi in d5 con il pedone e',
+        },
+        e8: {
+          say: 'Ecco l’errore. Riprendere in d5 con il cavallo lascia f7 senza difesa sufficiente. Tutta la trappola si regge su quella mossa.',
+        },
+        e9: {
+          say: 'Il cavallo prende f7. Dai un pezzo, e sai perché.',
+          instruction: 'Prendi in f7 con il cavallo',
+        },
+        e10: {
+          say: 'Donna in f3. Scacco, e intanto attacca il cavallo inchiodato in d5.',
+          instruction: 'Gioca la donna in f3',
+        },
+        e11: {
+          say: 'Il re nero è in mezzo alla scacchiera all’ottava mossa, il cavallo in d5 è attaccato due volte, e il Bianco ha ancora tutti i pezzi da sviluppare. Vale più di un pezzo.',
+        },
+        e12: {
+          say: 'Ora cambiamo lato. Giochi con il Nero, e devi evitare tutto questo.',
+        },
+        e13: {
+          say: 'Rispondi al centro.',
+          instruction: 'Gioca e5',
+        },
+        e14: {
+          say: 'Difendi il tuo pedone.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e15: {
+          say: 'Sviluppa il cavallo di re.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e16: {
+          say: 'Il cavallo arriva in g5. L’unica risposta è colpire al centro.',
+          instruction: 'Gioca d5',
+          hint: 'Il pedone in d7 avanza di due case: passando attacca l’alfiere in c4.',
+        },
+        e17: {
+          say: 'Ed ecco la mossa che confuta tutta la trappola: cavallo in a5. Attacca l’alfiere in c4 invece di riprendere in d5.',
+          instruction: 'Gioca il cavallo da c6 in a5',
+          hint: 'Non riprendere il pedone: è proprio quello che il Bianco aspetta. Punta l’alfiere.',
+        },
+        e18: {
+          say: 'L’alfiere deve scappare, f7 è attaccata ormai da un solo pezzo, e al peggio il Nero restituirà il pedone in d5. Una mossa, e il Fegatello non esiste più.',
+        },
+      },
+      'piege-elephant': {
+        title: 'La trappola dell’elefante',
+        summary:
+          'Un pedone che sembra cadere da solo, e una donna ceduta per guadagnare un pezzo. La trappola più redditizia del Gambetto di Donna.',
+        opening: 'Gambetto di Donna Rifiutato',
+        risk: 'Niente',
+        theme: 'Difensore sovraccarico',
+        caution:
+          'Non provochi niente: aspetti una presa in d5 che il Bianco non ha motivo di giocare. È una trappola di cui si approfitta, non una che si tende.',
+        e1: {
+          say: 'Questa si subisce più spesso di quanto si tenda. Giochi con il Nero, e lascerai che il Bianco prenda un pedone che non può prendere.',
+        },
+        e2: {
+          say: 'Rispondi in modo simmetrico.',
+          instruction: 'Gioca d5',
+        },
+        e3: {
+          say: 'Il Gambetto di Donna. Sostieni il pedone in d5 con il pedone e.',
+          instruction: 'Gioca e6',
+        },
+        e4: {
+          say: 'Sviluppa il cavallo di re.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e5: {
+          say: 'L’alfiere inchioda il tuo cavallo in f6 contro la donna. È a quell’inchiodatura che il Bianco crederà.',
+        },
+        e6: {
+          say: 'Cavallo da b8 in d7. Aggiunge un difensore a f6, e tende la trappola.',
+          instruction: 'Gioca il cavallo da b8 in d7',
+          hint: 'Il cavallo da b8 va in d7, da nessun’altra parte.',
+        },
+        e7: {
+          say: 'Riprendi con il pedone e.',
+          instruction: 'Prendi in d5 con il pedone in e6',
+        },
+        e8: {
+          say: 'Ecco. Il Bianco prende in d5 perché il tuo cavallo in f6 è inchiodato. Solo che non lo è davvero: quello che c’è dietro vale meno di quello che stai per guadagnare.',
+        },
+        e9: {
+          say: 'Prendi il cavallo con il tuo cavallo in f6. Sì, perdi la donna.',
+          instruction: 'Prendi in d5 con il cavallo in f6',
+          hint: 'Il cavallo inchiodato si muove lo stesso. Fallo.',
+        },
+        e10: {
+          say: 'E ora la mossa intorno a cui gira tutta la trappola: alfiere in b4, scacco.',
+          instruction: 'Gioca l’alfiere da f8 in b4',
+        },
+        e11: {
+          say: 'Il Bianco deve interporre la donna. Prendila.',
+          instruction: 'Prendi la donna in d2',
+        },
+        e12: {
+          say: 'E recuperi l’alfiere accampato nella tua casa d8.',
+          instruction: 'Prendi in d8 con il re',
+        },
+        e13: {
+          say: 'Fai i conti: hai dato una donna e un alfiere, hai ripreso una donna, un cavallo e un alfiere. Un pezzo in più, e la partita è vinta. Ricorda la lezione generale: un’inchiodatura contro la donna non vieta di muoversi, obbliga a calcolare.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'La trappola Kieninger',
+        summary:
+          'Un matto affogato all’ottava mossa, in piena apertura, perché un pedone preso di lato apre una colonna che nessuno aveva guardato.',
+        opening: 'Gambetto di Budapest',
+        risk: 'Un pedone',
+        theme: 'Matto affogato',
+        caution:
+          'Il Budapest dà un pedone alla seconda mossa e non sempre lo recupera. Contro una difesa corretta giochi una posizione un po’ peggiore.',
+        e1: {
+          say: 'Il Gambetto di Budapest, e il più bel matto d’apertura che ci sia. Giochi con il Nero.',
+        },
+        e2: {
+          say: 'Prima il cavallo in f6.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e3: {
+          say: 'E ora il gambetto: e5. Offri un pedone per attivare i pezzi.',
+          instruction: 'Gioca e5',
+        },
+        e4: {
+          say: 'Cavallo in g4. Torna a riprendersi il pedone in e5.',
+          instruction: 'Gioca il cavallo da f6 in g4',
+        },
+        e5: {
+          say: 'Il Bianco difende il pedone. Porta un secondo attaccante.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e6: {
+          say: 'Alfiere in b4, scacco. Non è una mossa a vuoto: costringerà il Bianco a coprirsi con il cavallo di b1.',
+          instruction: 'Gioca l’alfiere in b4',
+        },
+        e7: {
+          say: 'Donna in e7. Si mette sulla colonna e. Ricorda quella colonna, tutto il matto è lì.',
+          instruction: 'Gioca la donna in e7',
+        },
+        e8: {
+          say: 'Il Bianco attacca il tuo alfiere con a3. Una mossa naturale, ed è l’errore: si occupa del lato mentre il suo re è ancora al centro.',
+        },
+        e9: {
+          say: 'Ignora l’alfiere. Riprendi il pedone in e5 con il cavallo da g4.',
+          instruction: 'Prendi in e5 con il cavallo in g4',
+          hint: 'Prende il cavallo da g4, non quello in c6.',
+        },
+        e10: {
+          say: 'Il Bianco prende l’alfiere. Ora: cavallo in d3. Scacco matto.',
+          instruction: 'Gioca il cavallo da e5 in d3',
+          hint: 'Il cavallo in e5 salta in d3. Guarda la colonna e prima di dubitare.',
+        },
+        e11: {
+          say: 'Matto affogato. Il re non ha case: la sua donna, il suo alfiere e il suo cavallo lo circondano. E il pedone in e2 non può prendere il cavallo, perché lasciando e2 aprirebbe la colonna alla tua donna in e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'La trappola Lasker',
+        summary:
+          'L’unica trappola d’apertura in cui promuovere a donna perde e promuovere a cavallo vince. Una sottopromozione, alla settima mossa.',
+        opening: 'Gambetto di Donna Rifiutato, Controgambetto Albin',
+        risk: 'Un pedone',
+        theme: 'Sottopromozione',
+        caution:
+          'L’Albin è un gambetto: dai un pedone senza garanzie. La trappola scatta solo se il Bianco gioca il naturale Ad2 alla quinta mossa.',
+        e1: {
+          say: 'Il Controgambetto Albin. Giochi con il Nero, e finirai per promuovere un pedone a cavallo, non a donna.',
+        },
+        e2: {
+          say: 'Rispondi d5.',
+          instruction: 'Gioca d5',
+        },
+        e3: {
+          say: 'E l’Albin: e5.',
+          instruction: 'Gioca e5',
+        },
+        e4: {
+          say: 'Spingi il pedone d in d4. Lì sarà difficilissimo scacciarlo.',
+          instruction: 'Gioca d4',
+        },
+        e5: {
+          say: 'Il Bianco gioca e3 per liberarsi del pedone in d4. È l’errore della trappola: la mossa apre una diagonale verso il suo re.',
+        },
+        e6: {
+          say: 'Alfiere in b4, scacco.',
+          instruction: 'Gioca l’alfiere in b4',
+        },
+        e7: {
+          say: 'Prendi in e3 con il pedone di d4.',
+          instruction: 'Prendi in e3',
+        },
+        e8: {
+          say: 'Il Bianco prende il tuo alfiere e crede di stare bene. Intanto il tuo pedone in e3 è a due case dalla promozione, e f2 è tenuta solo dal re.',
+        },
+        e9: {
+          say: 'Prendi in f2, scacco.',
+          instruction: 'Prendi in f2 con il pedone in e3',
+        },
+        e10: {
+          say: 'E ora la mossa di cui parla questa lezione: prendi il cavallo in g1 e promuovi a **cavallo**. Con scacco.',
+          instruction: 'Prendi in g1 e promuovi a cavallo',
+          hint: 'Nella casa g1 c’è il cavallo bianco. Nella scelta della promozione prendi il cavallo, non la donna.',
+        },
+        e11: {
+          say: 'La torre riprende. Alfiere in g4, scacco, e la donna bianca è persa.',
+          instruction: 'Gioca l’alfiere in g4',
+        },
+        e12: {
+          say: 'Il re è sotto scacco lungo la diagonale e, qualunque cosa faccia, l’alfiere prende la donna in d1. Anche promuovere a donna avrebbe dato scacco, ma il Bianco l’avrebbe presa e non sarebbe rimasto nulla. È l’unica sottopromozione d’apertura che devi conoscere.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'L’Arca di Noè',
+        summary:
+          'Tre pedoni neri avanzano, e l’alfiere bianco si ritrova senza una sola casa. La trappola più antica della Spagnola.',
+        opening: 'Partita Spagnola',
+        risk: 'Niente',
         theme: 'Pezzo intrappolato',
+        caution:
+          'Serve che l’alfiere bianco si ritiri in b3 e che i tuoi pedoni a e b avancino senza controgioco. Non succede contro tutti.',
+        e1: {
+          say: 'La Partita Spagnola. Giochi con il Nero, e chiuderai l’alfiere bianco con i pedoni. Si chiama Arca di Noè perché la trappola è vecchia quanto il diluvio.',
+        },
+        e2: {
+          say: 'Rispondi e5.',
+          instruction: 'Gioca e5',
+        },
+        e3: {
+          say: 'Difendi il tuo pedone.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e4: {
+          say: 'L’alfiere in b5 attacca il difensore di e5. Scaccialo con a6.',
+          instruction: 'Gioca a6',
+        },
+        e5: {
+          say: 'Sostieni una seconda volta il pedone in e5.',
+          instruction: 'Gioca d6',
+        },
+        e6: {
+          say: 'Il Bianco apre il centro. Rispondi b5: l’alfiere è già a corto di case.',
+          instruction: 'Gioca b5',
+        },
+        e7: {
+          say: 'L’alfiere si rifugia in b3. Guarda le sue case di fuga: a2 e c2 sono occupate dai suoi pedoni, a4 e c4 saranno tenute dai tuoi. Non gli resta niente.',
+        },
+        e8: {
+          say: 'Cambia al centro: il cavallo prende d4.',
+          instruction: 'Prendi in d4 con il cavallo',
+        },
+        e9: {
+          say: 'Riprendi con il tuo pedone.',
+          instruction: 'Prendi in d4 con il pedone in e5',
+        },
+        e10: {
+          say: 'Ecco l’errore: la donna riprende in d4 invece di occuparsi dell’alfiere. Ora la insegui, e ogni mossa che la scaccia spinge i tuoi pedoni verso l’alfiere.',
+        },
+        e11: {
+          say: 'Pedone in c5: attacca la donna.',
+          instruction: 'Gioca c5',
+        },
+        e12: {
+          say: 'Alfiere in e6: la scacci di nuovo, e intanto ti sviluppi.',
+          instruction: 'Gioca l’alfiere in e6',
+        },
+        e13: {
+          say: 'Copriti dallo scacco con l’alfiere.',
+          instruction: 'Gioca l’alfiere in d7',
+        },
+        e14: {
+          say: 'E l’ultimo pedone: c4. L’alfiere in b3 è preso nella rete.',
+          instruction: 'Gioca c4',
+        },
+        e15: {
+          say: 'L’alfiere non ha case: i suoi pedoni bloccano a2 e c2, i tuoi tengono a4 e c4. Cade alla prossima mossa. Ricorda il meccanismo più dell’ordine delle mosse: i pedoni possono intrappolare un pezzo, e un alfiere che si ritira su un lato spesso è già perso.',
+        },
+      },
+      'piege-englund': {
+        title: 'La trappola Englund',
+        summary:
+          'Dai un pedone alla prima mossa e, se il Bianco sviluppa l’alfiere in modo naturale, prende matto all’ottava.',
+        opening: 'Gambetto Englund',
+        risk: 'Un pedone',
+        theme: 'Matto del corridoio',
+        caution:
+          'Questa trappola costa subito un pedone, e chi gioca bene non lo restituisce. Se alla sesta mossa arriva Cc3, hai una posizione peggiore e niente in cambio. Tienila per le partite veloci.',
+        e1: {
+          say: 'Il Bianco apre con d4. Il Gambetto Englund risponde offrendo subito un pedone, e tendendo una trappola che finisce in matto.',
+        },
+        e2: {
+          say: 'Spingi e5. Il Bianco lo prenderà, ed è proprio quello che vogliamo.',
+          instruction: 'Gioca e5',
+        },
+        e3: {
+          say: 'Il pedone è andato. Non lo riprendiamo: attacchiamo. Cavallo in c6, contro il pedone in e5.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e4: {
+          say: 'Il Bianco difende con il cavallo in f3. Aggiungi un altro attaccante: donna in e7.',
+          instruction: 'Gioca la donna in e7',
+        },
+        e5: {
+          say: 'Difende ancora con l’alfiere in f4. Ora la donna colpisce in b4: scacco, e tocca insieme l’alfiere in f4 e il pedone in b2.',
+          instruction: 'Gioca la donna in b4, con scacco',
+        },
+        e6: {
+          say: 'Si copre con l’alfiere in d2. Prendi il pedone in b2: la tua donna entra nel suo campo.',
+          instruction: 'Prendi in b2 con la donna',
+        },
+        e7: {
+          say: 'Ecco l’errore. L’alfiere va in c3 per attaccare la tua donna e chiudere la colonna. Sembra forte. Perde.',
+        },
+        e8: {
+          say: 'Alfiere in b4. Inchiodi l’alfiere in c3 contro il re: non può muoversi, e la tua donna è al sicuro.',
+          instruction: 'Gioca l’alfiere in b4',
+          hint: 'L’alfiere in f8 esce in b4, sulla diagonale che porta al re bianco in e1.',
+        },
+        e9: {
+          say: 'Il Bianco difende l’alfiere con la donna. Prendilo lo stesso.',
+          instruction: 'Prendi in c3 con l’alfiere',
+        },
+        e10: {
+          say: 'Riprende con la donna, e la casa c1 resta vuota. Donna in c1: scacco matto.',
+          instruction: 'Gioca la donna in c1',
+          hint: 'La prima traversa del Bianco è chiusa dal suo stesso cavallo in b1. La torre in a1 non può accorrere.',
+        },
+        e11: {
+          say: 'Guarda perché è matto: il cavallo in b1 non si è mai mosso, e impedisce alla propria torre in a1 di arrivare in c1. Il re non ha né fuga né difensori. Un matto del corridoio, in otto mosse.',
+        },
+        e12: {
+          say: 'Ora giochi con il Bianco, con la donna nera in b2. L’alfiere in c3 perde. C’è una mossa che tiene.',
+        },
+        e13: {
+          say: 'Cavallo in c3. Chiude la diagonale come l’alfiere, ma non può essere inchiodato al re nello stesso modo fatale.',
+          instruction: 'Gioca il cavallo in c3',
+          hint: 'In c3 deve andare un pezzo minore. Non quello che pensi.',
+        },
+        e14: {
+          say: 'L’alfiere arriva comunque in b4, ma l’inchiodatura non è più fatale: la tua torre in a1 tiene la prima traversa e la tua donna non è chiusa. Resti con un pedone in più. La lezione generale: quando ti offrono un pedone molto presto, il pericolo non è il pedone, è il pezzo che ti invitano a muovere.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'La canna da pesca',
+        summary:
+          'Appendi un cavallo in g4 come esca, aggiungi il pedone in h5, e chi abbocca prende matto lungo la colonna h.',
+        opening: 'Partita Spagnola',
+        risk: 'Un cavallo',
+        theme: 'Colonna aperta sul re arroccato',
+        caution:
+          'Se il Bianco non prende il cavallo, hai un cavallo in presa e un pedone h avanzato per niente. La trappola funziona solo contro chi cattura d’istinto.',
+        e1: {
+          say: 'La canna da pesca: un cavallo piazzato in g4 è l’esca, e il pedone in h5 è la lenza. Chi abbocca apre la colonna h sul proprio re.',
+        },
+        e2: {
+          say: 'Cominciamo con una Spagnola normalissima. Rispondi al centro.',
+          instruction: 'Gioca e5',
+        },
+        e3: {
+          say: 'Difendi il pedone con il cavallo.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e4: {
+          say: 'L’alfiere va in b5. Sviluppa il cavallo di re.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e5: {
+          say: 'Il Bianco arrocca. Ora l’esca: cavallo in g4. Non minaccia quasi niente, e può essere attaccato.',
+          instruction: 'Gioca il cavallo in g4',
+        },
+        e6: {
+          say: 'Il pedone in h3 attacca il tuo cavallo. Normalmente lo si ritirerebbe. Tu lo lascerai lì.',
+        },
+        e7: {
+          say: 'Spingi h5. Difendi il cavallo una volta e soprattutto prepari l’apertura della colonna h.',
+          instruction: 'Gioca h5',
+          hint: 'Il pedone in h7 avanza di due case. Il cavallo resta dov’è.',
+        },
+        e8: {
+          say: 'Il cavallo è stato preso. Riprendi con il pedone h: la colonna h si apre, e la tua torre in h8 guarda già il re bianco.',
+          instruction: 'Prendi in g4 con il pedone h',
+        },
+        e9: {
+          say: 'Il cavallo bianco si ritira in e1 per coprire h4. Porta lo stesso la donna in h4.',
+          instruction: 'Gioca la donna in h4',
+        },
+        e10: {
+          say: 'Il Bianco gioca f3 per scacciare il tuo pedone. Spingilo in g3: attacca h2, la casa che la tua donna vuole.',
+          instruction: 'Gioca g3',
+          hint: 'Il pedone in g4 avanza di una casa. Non cattura niente: difende.',
+        },
+        e11: {
+          say: 'Donna in h2. Il pedone in g3 la difende, il re non può prenderla, e non ha case. Matto.',
+          instruction: 'Gioca la donna in h2',
+        },
+        e12: {
+          say: 'Il meccanismo vale ben oltre questa trappola: un pedone che difende la casa in cui atterra la donna trasforma un semplice scacco in matto. Qui è il pedone in g3, ed è nato da un cavallo dato tre mosse prima.',
+        },
+        e13: {
+          say: 'Giochi con il Bianco. Il cavallo in g4 è attaccato, e h5 lo difende. Prenderlo apre la tua stessa colonna h. Non prenderlo.',
+        },
+        e14: {
+          say: 'Gioca d4, al centro. Ignori l’esca e apri la posizione: è sempre la risposta giusta a un attacco laterale prematuro.',
+          instruction: 'Gioca d4',
+          hint: 'Rispondi a un attacco laterale con una mossa al centro.',
+        },
+        e15: {
+          say: 'Il cavallo va a caccia in f2, ma è solo un pedone, e la tua posizione è sana. Ricorda la regola: a un attacco laterale si risponde al centro. Vale nei due sensi.',
+        },
+      },
+      'piege-damiano': {
+        title: 'La Difesa Damiano',
+        summary:
+          'Il Nero difende il pedone con f6. Dai un cavallo e quattro mosse dopo ti riprendi una torre.',
+        opening: 'Partita aperta',
+        risk: 'Niente',
+        theme: 'Re senza casa di fuga',
+        caution:
+          'Non è una trappola che tendi: è una punizione che devi saper dare quando capita. f6 è una brutta mossa, non un’esca.',
+        e1: {
+          say: 'La Difesa Damiano non è una difesa, è un errore. Ma sotto i 1000 è così comune che bisogna saperla punire.',
+        },
+        e2: {
+          say: 'Pedone di re.',
+          instruction: 'Gioca e4',
+        },
+        e3: {
+          say: 'Cavallo in f3, che attacca e5.',
+          instruction: 'Gioca il cavallo in f3',
+        },
+        e4: {
+          say: 'Ed ecco f6. Il Nero difende il pedone con l’unica mossa che toglie f6 al proprio re e apre la diagonale della tua donna verso e8.',
+        },
+        e5: {
+          say: 'Prendi in e5 con il cavallo. Lo dai via, e sai perché.',
+          instruction: 'Prendi in e5 con il cavallo',
+          hint: 'Il cavallo in f3 cattura il pedone in e5. Sì, viene subito ripreso.',
+        },
+        e6: {
+          say: 'Il Nero ha ripreso. Donna in h5, scacco. Il re non ha case: f6 è occupata dal suo stesso pedone.',
+          instruction: 'Gioca la donna in h5, con scacco',
+        },
+        e7: {
+          say: 'Il Nero si copre con g6. Prendi il pedone in e5 con scacco, e guarda la diagonale: ora la tua donna punta la torre in h8.',
+          instruction: 'Prendi in e5 con la donna',
+        },
+        e8: {
+          say: 'Il Nero para lo scacco con la donna. Prendi la torre.',
+          instruction: 'Prendi in h8 con la donna',
+          hint: 'La donna in e5 passa per f6 e g7 fino a h8.',
+        },
+        e9: {
+          say: 'Fai i conti: hai dato un cavallo, hai preso due pedoni e una torre. È un guadagno netto, e la posizione nera è in rovina.',
+        },
+        e10: {
+          say: 'Ora giochi con il Nero, e il cavallo ha appena preso in e5. Riprendere con il pedone perde. C’è una mossa che tiene.',
+        },
+        e11: {
+          say: 'Donna in e7. Non riprendi: attacchi il cavallo inchiodandolo contro il pedone in e4, e tieni coperto il tuo re.',
+          instruction: 'Gioca la donna in e7',
+          hint: 'Non prendere il cavallo. Attaccalo.',
+        },
+        e12: {
+          say: 'Il cavallo deve andarsene, e dopo guadagni il pedone in e4. Stai ancora un po’ peggio, ma sei in vita. La lezione: quando ti regalano un pezzo vicino al re, calcola prima che cosa succede se non lo prendi.',
+        },
+      },
+      'piege-petroff': {
+        title: 'La trappola della Russa',
+        summary:
+          'Il Nero copia le tue mosse una volta di troppo. Uno scacco di scoperta, e la sua donna cade.',
+        opening: 'Difesa Russa',
+        risk: 'Niente',
+        theme: 'Scacco di scoperta',
+        caution:
+          'Il Nero ha una difesa semplice e nota. Non contarci contro chi gioca davvero la Russa: è una trappola contro l’imitazione, non contro la teoria.',
+        e1: {
+          say: 'La Russa: il Nero risponde a un cavallo con un cavallo. L’idea è sana, ma copiare una mossa di troppo costa la donna.',
+        },
+        e2: {
+          say: 'Pedone di re.',
+          instruction: 'Gioca e4',
+        },
+        e3: {
+          say: 'Cavallo in f3. La risposta è cavallo in f6: il Nero non difende il suo pedone, attacca il tuo.',
+          instruction: 'Gioca il cavallo in f3',
+        },
+        e4: {
+          say: 'Prendi in e5. La tentazione sarà riprendere in modo simmetrico.',
+          instruction: 'Prendi in e5 con il cavallo',
+        },
+        e5: {
+          say: 'E il Nero ha preso in e4. È l’errore classico: i due cavalli sono al centro, ma tocca a te.',
+        },
+        e6: {
+          say: 'Donna in e2. Si mette sulla colonna del re nero, con il tuo cavallo in mezzo, ed è proprio quello che vuoi.',
+          instruction: 'Gioca la donna in e2',
+          hint: 'Allinea la tua donna con il re nero sulla colonna e.',
+        },
+        e7: {
+          say: 'Il cavallo nero si ritira in f6. Ora l’unica cosa tra la tua donna e il re nero è il tuo cavallo in e5. Se si muove, è scacco.',
+        },
+        e8: {
+          say: 'Cavallo in c6. Scacco di scoperta, e arrivando il cavallo attacca la donna nera.',
+          instruction: 'Gioca il cavallo in c6',
+          hint: 'Il cavallo in e5 parte attaccando la donna in d8 e scopre lo scacco della tua donna.',
+        },
+        e9: {
+          say: 'Il Nero deve rispondere allo scacco. La donna è ancora in presa.',
+          instruction: 'Prendi la donna in d8',
+        },
+        e10: {
+          say: 'Una donna per un cavallo. Il meccanismo da ricordare: un pezzo che parte scoprendo uno scacco può andare ovunque, anche in una casa difesa.',
+        },
+        e11: {
+          say: 'Giochi con il Nero. Il tuo cavallo è in e4, la donna bianca in e2, e dietro c’è il tuo re. Ritirare il cavallo perde la donna.',
+        },
+        e12: {
+          say: 'Donna in e7. Metti la donna davanti al re: ora, se il cavallo bianco parte, non c’è scoperta sul re, solo un cambio di donne.',
+          instruction: 'Gioca la donna in e7',
+          hint: 'Non muovere il cavallo. Proteggi la colonna e in un altro modo.',
+        },
+        e13: {
+          say: 'Il Bianco deve ritirarsi, tu riprendi il pedone, e la partita è pari. Ricorda: quando il tuo pezzo è inchiodato da una donna lontana, la risposta è spesso interporre la tua donna, non scappare.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'La trappola Mortimer',
+        summary:
+          'Ritiri apposta un cavallo sviluppato per offrire un pedone. Chi lo prende perde un pezzo.',
+        opening: 'Partita Spagnola',
+        risk: 'Un pedone e un tempo',
+        theme: 'Attacco doppio con scacco',
+        caution:
+          'Ritirare il cavallo in e7 è oggettivamente una brutta mossa: perdi un tempo e blocchi il tuo alfiere. Se il Bianco rifiuta, stai semplicemente peggio.',
+        e1: {
+          say: 'La trappola Mortimer ti chiede una mossa brutta: ritirare un cavallo sviluppato per offrire un pedone che non si può prendere.',
+        },
+        e2: {
+          say: 'Una Spagnola normale. Rispondi al centro.',
+          instruction: 'Gioca e5',
+        },
+        e3: {
+          say: 'Difendi il tuo pedone.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e4: {
+          say: 'Alfiere in b5. Sviluppa il cavallo di re.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e5: {
+          say: 'Il Bianco gioca d3, con calma. Guarda bene: la casa d2 ora è vuota, e la diagonale a5-e1 arriva fino al suo re. Tutta la trappola è lì.',
+        },
+        e6: {
+          say: 'Ritira il cavallo da c6 in e7. Lasci il pedone in e5. È voluto.',
+          instruction: 'Gioca il cavallo da c6 in e7',
+          hint: 'Il cavallo che si ritira è quello in c6, non quello in f6.',
+        },
+        e7: {
+          say: 'Il pedone è stato preso. Gioca c6: attacchi l’alfiere bianco e soprattutto apri alla tua donna la casa a5.',
+          instruction: 'Gioca c6',
+          hint: 'Il pedone in c7 avanza di una casa e attacca l’alfiere in b5.',
+        },
+        e8: {
+          say: 'L’alfiere si ritira in c4, e b5 è libera. Donna in a5: scacco, e guarda il cavallo in e5 lungo la quinta traversa.',
+          instruction: 'Gioca la donna in a5, con scacco',
+        },
+        e9: {
+          say: 'Il Bianco si copre con il cavallo in c3. Prendi il cavallo in e5.',
+          instruction: 'Prendi in e5 con la donna',
+        },
+        e10: {
+          say: 'Un pezzo per un pedone. La mossa che rende tutto possibile è d3: senza, a5 non era scacco, e la trappola non esisteva.',
+        },
+        e11: {
+          say: 'Giochi con il Bianco. Il cavallo nero si è appena ritirato in e7 e il pedone in e5 è gratis. Non prenderlo.',
+        },
+        e12: {
+          say: 'Arrocca. Ignori il pedone avvelenato e metti al sicuro il re: quello che il Nero ti ha appena regalato è un tempo, non un pedone.',
+          instruction: 'Arrocca corto',
+          hint: 'Il pedone in e5 è un’esca. Gioca la mossa più sana della posizione.',
+        },
+        e13: {
+          say: 'Il tuo re è al sicuro, il cavallo nero ha perso due mosse, e il pedone in e5 cadrà più tardi in buone condizioni. La regola: un pedone offerto con una mossa che sembra brutta è quasi sempre avvelenato.',
+        },
+      },
+      'piege-siberien': {
+        title: 'La trappola siberiana',
+        summary:
+          'Contro il Gambetto Smith-Morra, la tua donna e un cavallo si incontrano in h2. Il matto arriva alla decima mossa.',
+        opening: 'Siciliana, Gambetto Smith-Morra',
+        risk: 'Niente: hai già un pedone in più',
+        theme: 'Matto di donna sostenuta',
+        caution:
+          'La trappola scatta solo se il Bianco gioca h3 alla nona mossa. Chi conosce lo Smith-Morra gioca g3 e non ottieni niente, ma ti tieni il pedone.',
+        e1: {
+          say: 'Il Gambetto Smith-Morra: il Bianco dà un pedone per lo sviluppo. La trappola siberiana punisce chi lo gioca senza conoscerlo.',
+        },
+        e2: {
+          say: 'La Siciliana.',
+          instruction: 'Gioca c5',
+        },
+        e3: {
+          say: 'Il Bianco spinge d4. Prendi.',
+          instruction: 'Prendi in d4 con il pedone c',
+        },
+        e4: {
+          say: 'Ed ecco il gambetto: c3, che offre un secondo pedone per aprire linee. Accettiamo.',
+        },
+        e5: {
+          say: 'Prendi in c3.',
+          instruction: 'Prendi in c3 con il pedone d',
+        },
+        e6: {
+          say: 'Il Bianco riprende con il cavallo. Sviluppa il tuo.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e7: {
+          say: 'Gioca e6. Solida, e libera l’alfiere di re.',
+          instruction: 'Gioca e6',
+        },
+        e8: {
+          say: 'L’alfiere bianco arriva in c4. Donna in c7: si mette sulla diagonale che va dritta in h2, dietro al futuro re arroccato.',
+          instruction: 'Gioca la donna in c7',
+          hint: 'La donna esce in c7, sulla diagonale c7-h2.',
+        },
+        e9: {
+          say: 'Il Bianco arrocca. Sviluppa il cavallo di re.',
+          instruction: 'Gioca il cavallo in f6',
+        },
+        e10: {
+          say: 'Donna in e2 per il Bianco. Ora l’esca: cavallo in g4. Difende la casa h2, dove vuole andare la tua donna.',
+          instruction: 'Gioca il cavallo in g4',
+          hint: 'Il cavallo in f6 salta in g4. Guarda quale casa difende arrivando.',
+        },
+        e11: {
+          say: 'Il Bianco gioca h3 per scacciarlo. È l’errore: il pedone lascia h2, e alla tua donna basta atterrare lì, purché tu guadagni un tempo.',
+        },
+        e12: {
+          say: 'Cavallo in d4. Non ti ritiri: attacchi la donna bianca, e guadagni proprio il tempo che ti serve.',
+          instruction: 'Gioca il cavallo da c6 in d4',
+          hint: 'Il cavallo in c6 salta in d4 e attacca la donna in e2.',
+        },
+        e13: {
+          say: 'Il tuo cavallo viene preso. Donna in h2: il cavallo in g4 la difende, il re non può prenderla. Matto.',
+          instruction: 'Gioca la donna in h2',
+        },
+        e14: {
+          say: 'Bastano due pezzi, se uno difende la casa in cui atterra l’altro. È lo schema più redditizio degli scacchi, e lo vedrai ovunque.',
+        },
+        e15: {
+          say: 'Giochi con il Bianco. Il cavallo nero è appena arrivato in g4 e la donna nera guarda h2. h3 perde subito.',
+        },
+        e16: {
+          say: 'Gioca g3. Il pedone entra nella diagonale c7-h2: la donna non ha più strada, e la trappola non esiste più.',
+          instruction: 'Gioca g3',
+          hint: 'Non scacciare il cavallo. Taglia la diagonale della donna.',
+        },
+        e17: {
+          say: 'La minaccia è morta e puoi continuare con il tuo gambetto. Ricorda la risposta generale: contro una batteria di donna e pezzo, chiudere la linea è meglio che scacciare il pezzo.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'La trappola della Francese di Spinta',
+        summary:
+          'Attacchi il pedone in d4 tre volte. Se il Bianco sviluppa l’alfiere in d3, la catena crolla e guadagni un pedone.',
+        opening: 'Difesa Francese, Variante di Spinta',
+        risk: 'Niente',
+        theme: 'Difensore sovraccarico',
+        caution:
+          'Questa trappola guadagna un pedone, non un pezzo. In compenso capita di continuo, e la mossa perdente Ad3 è del tutto naturale.',
+        e1: {
+          say: 'La Francese di Spinta. Il Bianco blocca il centro, e tutta la partita gira intorno a un solo pedone: quello in d4.',
+        },
+        e2: {
+          say: 'La Francese comincia con e6.',
+          instruction: 'Gioca e6',
+        },
+        e3: {
+          say: 'E d5, per contestare il centro.',
+          instruction: 'Gioca d5',
+        },
+        e4: {
+          say: 'Il Bianco spinge e5 e chiude il centro. Il suo pedone in e5 è difeso da d4, e d4 è il vero bersaglio di tutta la variante.',
+        },
+        e5: {
+          say: 'Attacca la base: c5.',
+          instruction: 'Gioca c5',
+        },
+        e6: {
+          say: 'Il Bianco difende con c3. Aggiungi un attaccante: cavallo in c6.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e7: {
+          say: 'E il terzo: donna in b6. Il pedone in d4 è attaccato tre volte e difeso due.',
+          instruction: 'Gioca la donna in b6',
+          hint: 'La donna esce in b6, sulla diagonale che punta d4 e f2.',
+        },
+        e8: {
+          say: 'Ecco l’errore: alfiere in d3. Sembra sviluppo, ma toglie la casa al cavallo in b1 e non difende niente in d4.',
+        },
+        e9: {
+          say: 'Prendi in d4.',
+          instruction: 'Prendi in d4 con il pedone c',
+        },
+        e10: {
+          say: 'Il Bianco riprende con il pedone c. Prendi ancora, con il cavallo.',
+          instruction: 'Prendi in d4 con il cavallo',
+          hint: 'Il cavallo in c6 cattura in d4, anche se viene subito ripreso.',
+        },
+        e11: {
+          say: 'E tu riprendi con la donna. Atterra in d4 e intanto attacca l’alfiere in d3.',
+          instruction: 'Prendi in d4 con la donna',
+        },
+        e12: {
+          say: 'Un pedone pulito, e l’alfiere bianco deve ancora muoversi. Il meccanismo: conta attaccanti e difensori di un pedone, e colpisci appena il conto si sbilancia.',
+        },
+        e13: {
+          say: 'Giochi con il Bianco. Il pedone in d4 è attaccato tre volte. Ad3 perde un pedone. Trova la mossa che mantiene il conto.',
+        },
+        e14: {
+          say: 'Alfiere in e2. Modesta, ma lascia d3 al cavallo e non toglie nessun difensore a d4.',
+          instruction: 'Gioca l’alfiere in e2',
+          hint: 'Esce l’alfiere in f1, ma non nella casa che sembra più attiva.',
+        },
+        e15: {
+          say: 'Il conto regge e la posizione resta giocabile. Ricorda: in una struttura chiusa la casa più attiva non è sempre quella giusta, decide il numero dei difensori.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'La trappola del Gambetto di Donna Accettato',
+        summary:
+          'Il Nero prende il tuo pedone in c4 e cerca di tenerlo con b5. Due mosse dopo gli prendi la torre.',
+        opening: 'Gambetto di Donna Accettato',
+        risk: 'Un pedone',
+        theme: 'Grande diagonale aperta',
+        caution:
+          'La trappola scatta solo se il Nero gioca b5 e poi riprende in b5 con il pedone c. Chi gioca bene restituisce il pedone e non succede nulla.',
+        e1: {
+          say: 'Il Gambetto di Donna: offri il pedone in c4. Prenderlo è giocabilissimo, cercare di tenerlo no.',
+        },
+        e2: {
+          say: 'Cominciamo con d4.',
+          instruction: 'Gioca d4',
+        },
+        e3: {
+          say: 'E c4, il gambetto. Il Nero prende.',
+          instruction: 'Gioca c4',
+        },
+        e4: {
+          say: 'Gioca e3, con calma. Prepari il recupero del pedone con l’alfiere, e aspetti di vedere se il Nero prova a tenerlo.',
+          instruction: 'Gioca e3',
+          hint: 'Una modesta mossa di pedone che apre la diagonale dell’alfiere in f1.',
+        },
+        e5: {
+          say: 'Ed ecco b5. Il Nero vuole tenere il pedone a tutti i costi. Guarda che cosa è appena successo: la casa b7 è vuota, e la grande diagonale arriva fino alla torre in a8.',
+        },
+        e6: {
+          say: 'a4. Attacchi la catena alla base.',
+          instruction: 'Gioca a4',
+        },
+        e7: {
+          say: 'Il Nero difende con c6. Prendi in b5.',
+          instruction: 'Prendi in b5 con il pedone a',
+        },
+        e8: {
+          say: 'Riprende con il pedone c, ed è l’errore decisivo. Ora anche la casa c6 è vuota: la diagonale f3-a8 è completamente libera.',
+        },
+        e9: {
+          say: 'Donna in f3. Guarda la torre in a8 da un capo all’altro della scacchiera.',
+          instruction: 'Gioca la donna in f3',
+          hint: 'La donna esce in f3, sulla diagonale che passa per e4, d5, c6 e b7.',
+        },
+        e10: {
+          say: 'Il Nero si copre con il cavallo in c6, ma niente lo difende. Prendilo con scacco.',
+          instruction: 'Prendi in c6 con la donna',
+        },
+        e11: {
+          say: 'Il Nero si copre con l’alfiere in d7. Prendi la torre.',
+          instruction: 'Prendi in a8 con la donna',
+        },
+        e12: {
+          say: 'Una torre per un pedone. La lezione vale per ogni gambetto: il problema non è il pedone che hai preso, è la serie di mosse di pedone che inventi per tenerlo.',
+        },
+        e13: {
+          say: 'Giochi con il Nero, hai il pedone in c4, e il Bianco gioca a4. Difendere con c6 aprirà la diagonale. C’è molto di meglio.',
+        },
+        e14: {
+          say: 'Gioca e6. Lasci andare il pedone e ti sviluppi: il Gambetto di Donna Accettato si è sempre giocato così.',
+          instruction: 'Gioca e6',
+          hint: 'Smetti di difendere il pedone. Apri l’alfiere di re.',
+        },
+        e15: {
+          say: 'Il Bianco si riprende il pedone, tu hai una posizione sana, e la tua torre in a8 è ancora lì. Un pedone restituito al momento giusto vale più di uno tenuto in quello sbagliato.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'La trappola della Scozzese',
+        summary:
+          'Il Bianco cambia in c6 troppo presto. La tua donna colpisce insieme f2 e il cavallo, e ne esci con un pedone in più e il re bianco bloccato in mezzo.',
+        opening: 'Partita Scozzese',
+        risk: 'Niente',
+        theme: 'Attacco doppio di donna',
+        caution:
+          'Questa trappola guadagna un pedone e toglie l’arrocco al Bianco, non un pezzo. Esiste una difesa migliore di quella mostrata qui: il guadagno è modesto, ma reale.',
+        e1: {
+          say: 'La Scozzese apre il centro molto presto. Dà gioco alle due parti, e lascia una casa fragile: f2.',
+        },
+        e2: {
+          say: 'Rispondi al centro.',
+          instruction: 'Gioca e5',
+        },
+        e3: {
+          say: 'Difendi il tuo pedone.',
+          instruction: 'Gioca il cavallo in c6',
+        },
+        e4: {
+          say: 'Il Bianco spinge d4, la Scozzese. Prendi.',
+          instruction: 'Prendi in d4 con il pedone e',
+        },
+        e5: {
+          say: 'Il Bianco riprende con il cavallo. Alfiere in c5: esce puntando f2, la casa più debole del campo bianco.',
+          instruction: 'Gioca l’alfiere in c5',
+        },
+        e6: {
+          say: 'Ed ecco l’errore: il Bianco cambia in c6. Sembra innocuo, ma abbandona la difesa di f2 e lascia un cavallo senza protezione.',
+        },
+        e7: {
+          say: 'Donna in f6. Attacca f2 e il cavallo in c6 in una sola mossa.',
+          instruction: 'Gioca la donna in f6',
+          hint: 'La donna esce in f6: guarda la colonna f e la sesta traversa.',
+        },
+        e8: {
+          say: 'Il Bianco difende f2 con la donna in d2. Il cavallo in c6 ora è del tutto indifeso, ma c’è di meglio che prenderlo.',
+        },
+        e9: {
+          say: 'Prendi in f2 con scacco. Dai via la donna, e sai che cosa riprendi.',
+          instruction: 'Prendi in f2 con la donna, con scacco',
+          hint: 'Conta i pezzi che stanno per cadere prima di giudicare la mossa.',
+        },
+        e10: {
+          say: 'Il Bianco riprende. Alfiere in f2, ancora scacco, e questa volta prendi la sua donna.',
+          instruction: 'Prendi in f2 con l’alfiere',
+        },
+        e11: {
+          say: 'Il re riprende. E ora ti riprendi il cavallo in c6.',
+          instruction: 'Prendi in c6 con il pedone d',
+        },
+        e12: {
+          say: 'Somma: un pedone in più, e il re bianco al centro, che non potrà mai più arroccare. È poco ed è molto: a questo livello un re che non arrocca spesso perde da solo.',
+        },
+        e13: {
+          say: 'Giochi con il Bianco, cavallo in d4, alfiere nero in c5. Cambiare in c6 regala un pedone. Meglio svilupparsi.',
+        },
+        e14: {
+          say: 'Alfiere in e3. Difendi il cavallo in d4, rinforzi indirettamente f2 e offri il cambio dell’alfiere che ti dà fastidio.',
+          instruction: 'Gioca l’alfiere in e3',
+          hint: 'Sviluppa l’alfiere di donna sostenendo il cavallo in d4.',
+        },
+        e15: {
+          say: 'La donna nera arriva in f6, ma f2 è tenuta e niente è in presa. Ricorda: un cambio che «semplifica» è spesso un tempo regalato, controlla che cosa smette di difendere.',
+        },
       },
     },
     repertoire: {

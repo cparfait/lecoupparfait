@@ -4306,8 +4306,904 @@ export const pl: Traduction = {
       },
     },
     pieges: {
+      title: 'Zastawianie i unikanie pułapek',
+      description:
+        'Czternaście pułapek w otwarciu, poznanych z obu stron: zastawiasz ją aż do wygranej, a potem widzisz, jak nadchodzi, i jej unikasz. Każda żyje w otwarciu, które naprawdę się gra, a każdy opis mówi, ile kosztuje, gdy nikt się nie złapie.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'Dwie figury na f7, oddany skoczek i czarny król na otwartym polu w siódmym ruchu. A potem jedyny ruch, który to wszystko obala.',
+        opening: 'Partia włoska, obrona dwóch skoczków',
+        risk: 'Skoczek',
+        theme: 'Wyciągnięty król',
+        caution:
+          'Oddajesz figurę za atak, a nie za materiał. Jeśli czarne znają obronę Sa5, masz po prostu figurę mniej i nic w zamian.',
+        e1: {
+          say: 'Fegatello, po włosku „smażona wątróbka”. Białe oddają skoczka na f7, żeby wyciągnąć czarnego króla. Zaczynamy od jej zastawienia.',
+        },
+        e2: {
+          say: 'Pion królewski, jak zwykle.',
+          instruction: 'Zagraj e4',
+        },
+        e3: {
+          say: 'Skoczek na f3, atakuje e5.',
+          instruction: 'Zagraj skoczkiem na f3',
+        },
+        e4: {
+          say: 'I goniec na c4. Przyjrzyj się jego przekątnej: kończy się na f7.',
+          instruction: 'Zagraj gońcem na c4',
+        },
+        e5: {
+          say: 'Czarne rozwijają skoczka i nie zważają na f7. Da się tak grać, ale trzeba wiedzieć, co będzie dalej.',
+        },
+        e6: {
+          say: 'Skoczek na g5. Teraz dwie figury atakują f7, a broni go tylko król.',
+          instruction: 'Zagraj skoczkiem na g5',
+        },
+        e7: {
+          say: 'Czarne kontratakują w centrum. Zbij piona.',
+          instruction: 'Zbij na d5 pionem e',
+        },
+        e8: {
+          say: 'I jest błąd. Odbicie na d5 skoczkiem zostawia f7 bez dostatecznej obrony. Cała pułapka opiera się na tym jednym ruchu.',
+        },
+        e9: {
+          say: 'Skoczek bije f7. Oddajesz figurę i wiesz dlaczego.',
+          instruction: 'Zbij na f7 skoczkiem',
+        },
+        e10: {
+          say: 'Hetman na f3. Szach, a jednocześnie atakuje związanego skoczka na d5.',
+          instruction: 'Zagraj hetmanem na f3',
+        },
+        e11: {
+          say: 'Czarny król stoi w ósmym ruchu na środku szachownicy, skoczek na d5 jest atakowany dwa razy, a białe mają jeszcze wszystkie figury do rozwinięcia. To z nawiązką warte figury.',
+        },
+        e12: {
+          say: 'Teraz zamieniamy strony. Grasz czarnymi i masz tego wszystkiego uniknąć.',
+        },
+        e13: {
+          say: 'Odpowiedz w centrum.',
+          instruction: 'Zagraj e5',
+        },
+        e14: {
+          say: 'Broń swojego piona.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e15: {
+          say: 'Rozwiń skoczka królewskiego.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e16: {
+          say: 'Skoczek trafia na g5. Jedyna odpowiedź to uderzenie w centrum.',
+          instruction: 'Zagraj d5',
+          hint: 'Pion z d7 idzie o dwa pola: po drodze atakuje gońca na c4.',
+        },
+        e17: {
+          say: 'A oto ruch, który obala całą pułapkę: skoczek na a5. Atakuje gońca na c4, zamiast odbijać na d5.',
+          instruction: 'Zagraj skoczkiem z c6 na a5',
+          hint: 'Nie odbijaj piona: właśnie na to czekają białe. Zajmij się gońcem.',
+        },
+        e18: {
+          say: 'Goniec musi uciekać, f7 atakuje już tylko jedna figura, a czarne w najgorszym razie oddadzą piona na d5. Jeden ruch i Fegatello przestaje istnieć.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Pułapka słonia',
+        summary:
+          'Pion, który jakby sam spadał, i hetman oddany, by zyskać figurę. Najbardziej opłacalna pułapka w gambicie hetmańskim.',
+        opening: 'Nieprzyjęty gambit hetmański',
+        risk: 'Nic',
+        theme: 'Przeciążony obrońca',
+        caution:
+          'Niczego nie prowokujesz: czekasz na bicie na d5, do którego białe nie mają powodu. Z tej pułapki się korzysta, a nie ją zastawia.',
+        e1: {
+          say: 'W tę częściej się wpada, niż się ją zastawia. Grasz czarnymi i pozwolisz białym zbić piona, którego zbić nie mogą.',
+        },
+        e2: {
+          say: 'Odpowiedz symetrycznie.',
+          instruction: 'Zagraj d5',
+        },
+        e3: {
+          say: 'Gambit hetmański. Wesprzyj swojego piona na d5 pionem e.',
+          instruction: 'Zagraj e6',
+        },
+        e4: {
+          say: 'Rozwiń skoczka królewskiego.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e5: {
+          say: 'Goniec wiąże twojego skoczka na f6 z hetmanem. To w to związanie białe uwierzą.',
+        },
+        e6: {
+          say: 'Skoczek z b8 na d7. Dodaje obrońcę polu f6 i zastawia pułapkę.',
+          instruction: 'Zagraj skoczkiem z b8 na d7',
+          hint: 'Skoczek z b8 idzie na d7, nigdzie indziej.',
+        },
+        e7: {
+          say: 'Odbij pionem e.',
+          instruction: 'Zbij na d5 pionem z e6',
+        },
+        e8: {
+          say: 'Proszę. Białe biją na d5, bo twój skoczek na f6 jest związany. Tyle że nie jest naprawdę: to, co stoi za nim, jest warte mniej niż to, co zaraz zyskasz.',
+        },
+        e9: {
+          say: 'Zbij skoczka swoim skoczkiem z f6. Tak, tracisz hetmana.',
+          instruction: 'Zbij na d5 skoczkiem z f6',
+          hint: 'Związany skoczek i tak się rusza. Zrób to.',
+        },
+        e10: {
+          say: 'A teraz ruch, o który chodzi w całej pułapce: goniec na b4, szach.',
+          instruction: 'Zagraj gońcem z f8 na b4',
+        },
+        e11: {
+          say: 'Białe muszą zasłonić się hetmanem. Zbij go.',
+          instruction: 'Zbij hetmana na d2',
+        },
+        e12: {
+          say: 'I odzyskujesz gońca, który rozsiadł się na twoim polu d8.',
+          instruction: 'Zbij na d8 królem',
+        },
+        e13: {
+          say: 'Policz: oddajesz hetmana i gońca, odzyskujesz hetmana, skoczka i gońca. Figura więcej i partia wygrana. Zapamiętaj ogólną lekcję: związanie z hetmanem nie zakazuje ruchu, tylko wymaga obliczeń.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Pułapka Kieningera',
+        summary:
+          'Zduszony mat w ósmym ruchu, w środku otwarcia, bo pion zbity na skrzydle otwiera kolumnę, na którą nikt nie patrzył.',
+        opening: 'Gambit budapeszteński',
+        risk: 'Pion',
+        theme: 'Mat zduszony',
+        caution:
+          'Gambit budapeszteński oddaje piona w drugim ruchu i nie zawsze go odzyskuje. Przeciw poprawnej obronie grasz nieco gorszą pozycję.',
+        e1: {
+          say: 'Gambit budapeszteński i najpiękniejszy mat w otwarciu, jaki istnieje. Grasz czarnymi.',
+        },
+        e2: {
+          say: 'Najpierw skoczek na f6.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e3: {
+          say: 'A teraz gambit: e5. Oferujesz piona, by uaktywnić figury.',
+          instruction: 'Zagraj e5',
+        },
+        e4: {
+          say: 'Skoczek na g4. Wraca po piona na e5.',
+          instruction: 'Zagraj skoczkiem z f6 na g4',
+        },
+        e5: {
+          say: 'Białe bronią piona. Sprowadź drugiego atakującego.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e6: {
+          say: 'Goniec na b4, szach. To nie jest pusty ruch: zmusi białe do zasłonięcia się skoczkiem z b1.',
+          instruction: 'Zagraj gońcem na b4',
+        },
+        e7: {
+          say: 'Hetman na e7. Zajmuje kolumnę e. Zapamiętaj tę kolumnę, cały mat jest właśnie tam.',
+          instruction: 'Zagraj hetmanem na e7',
+        },
+        e8: {
+          say: 'Białe atakują gońca ruchem a3. Naturalny ruch i zarazem błąd: zajmują się skrzydłem, a ich król wciąż stoi w centrum.',
+        },
+        e9: {
+          say: 'Nie zważaj na gońca. Odbij piona na e5 skoczkiem z g4.',
+          instruction: 'Zbij na e5 skoczkiem z g4',
+          hint: 'Bije skoczek z g4, a nie ten z c6.',
+        },
+        e10: {
+          say: 'Białe biją gońca. Teraz: skoczek na d3. Szach-mat.',
+          instruction: 'Zagraj skoczkiem z e5 na d3',
+          hint: 'Skoczek z e5 skacze na d3. Zanim zwątpisz, spójrz na kolumnę e.',
+        },
+        e11: {
+          say: 'Mat zduszony. Król nie ma pola: otaczają go jego hetman, goniec i skoczek. A pion na e2 nie może zbić skoczka, bo schodząc z e2, otworzyłby kolumnę dla twojego hetmana na e7.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Pułapka Laskera',
+        summary:
+          'Jedyna pułapka w otwarciu, w której promocja na hetmana przegrywa, a na skoczka wygrywa. Słaba promocja w siódmym ruchu.',
+        opening: 'Nieprzyjęty gambit hetmański, kontrgambit Albina',
+        risk: 'Pion',
+        theme: 'Słaba promocja',
+        caution:
+          'Kontrgambit Albina to gambit: oddajesz piona bez żadnej gwarancji. Pułapka działa tylko wtedy, gdy białe zagrają naturalne Gd2 w piątym ruchu.',
+        e1: {
+          say: 'Kontrgambit Albina. Grasz czarnymi i na koniec wypromujesz piona na skoczka, a nie na hetmana.',
+        },
+        e2: {
+          say: 'Odpowiedz d5.',
+          instruction: 'Zagraj d5',
+        },
+        e3: {
+          say: 'I Albin: e5.',
+          instruction: 'Zagraj e5',
+        },
+        e4: {
+          say: 'Pchnij piona d na d4. Bardzo trudno będzie go stamtąd usunąć.',
+          instruction: 'Zagraj d4',
+        },
+        e5: {
+          say: 'Białe grają e3, żeby pozbyć się piona na d4. To błąd w tej pułapce: ruch otwiera przekątną do ich króla.',
+        },
+        e6: {
+          say: 'Goniec na b4, szach.',
+          instruction: 'Zagraj gońcem na b4',
+        },
+        e7: {
+          say: 'Zbij na e3 pionem z d4.',
+          instruction: 'Zbij na e3',
+        },
+        e8: {
+          say: 'Białe biją gońca i myślą, że stoją dobrze. Tymczasem twój pion na e3 jest dwa pola od promocji, a f2 trzyma tylko król.',
+        },
+        e9: {
+          say: 'Zbij na f2, szach.',
+          instruction: 'Zbij na f2 pionem z e3',
+        },
+        e10: {
+          say: 'A teraz ruch, o którym jest ta lekcja: zbij skoczka na g1 i promuj na **skoczka**. Z szachem.',
+          instruction: 'Zbij na g1 i promuj na skoczka',
+          hint: 'Na polu g1 stoi biały skoczek. Przy promocji wybierz skoczka, a nie hetmana.',
+        },
+        e11: {
+          say: 'Wieża odbija. Goniec na g4, szach, i biały hetman jest stracony.',
+          instruction: 'Zagraj gońcem na g4',
+        },
+        e12: {
+          say: 'Król jest szachowany po przekątnej i cokolwiek zrobi, goniec zbije hetmana na d1. Promocja na hetmana też dałaby szacha, ale białe by go zbiły i nic by nie zostało. To jedyna słaba promocja w otwarciu, którą trzeba znać.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Arka Noego',
+        summary:
+          'Trzy czarne piony idą naprzód i biały goniec zostaje bez ani jednego pola. Najstarsza pułapka w partii hiszpańskiej.',
+        opening: 'Partia hiszpańska',
+        risk: 'Nic',
         theme: 'Złapana figura',
+        caution:
+          'Biały goniec musi cofnąć się na b3, a twoje piony a i b muszą iść bez kontrgry. Nie z każdym się to udaje.',
+        e1: {
+          say: 'Partia hiszpańska. Grasz czarnymi i zamkniesz białego gońca pionami. Nazywa się to arką Noego, bo pułapka jest stara jak potop.',
+        },
+        e2: {
+          say: 'Odpowiedz e5.',
+          instruction: 'Zagraj e5',
+        },
+        e3: {
+          say: 'Broń swojego piona.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e4: {
+          say: 'Goniec na b5 atakuje obrońcę e5. Przegoń go ruchem a6.',
+          instruction: 'Zagraj a6',
+        },
+        e5: {
+          say: 'Wesprzyj piona na e5 po raz drugi.',
+          instruction: 'Zagraj d6',
+        },
+        e6: {
+          say: 'Białe otwierają centrum. Odpowiedz b5: gońcowi już brakuje pól.',
+          instruction: 'Zagraj b5',
+        },
+        e7: {
+          say: 'Goniec chowa się na b3. Spójrz na jego pola ucieczki: a2 i c2 zajmują jego własne piony, a4 i c4 obejmą twoje. Nic mu nie zostaje.',
+        },
+        e8: {
+          say: 'Wymień w centrum: skoczek bije d4.',
+          instruction: 'Zbij na d4 skoczkiem',
+        },
+        e9: {
+          say: 'Odbij pionem.',
+          instruction: 'Zbij na d4 pionem z e5',
+        },
+        e10: {
+          say: 'I jest błąd: hetman odbija na d4, zamiast zadbać o gońca. Teraz go gonisz, a każdy taki ruch pcha twoje piony w stronę gońca.',
+        },
+        e11: {
+          say: 'Pion na c5: atakuje hetmana.',
+          instruction: 'Zagraj c5',
+        },
+        e12: {
+          say: 'Goniec na e6: znów go przeganiasz i przy okazji się rozwijasz.',
+          instruction: 'Zagraj gońcem na e6',
+        },
+        e13: {
+          say: 'Zasłoń się gońcem przed szachem.',
+          instruction: 'Zagraj gońcem na d7',
+        },
+        e14: {
+          say: 'I ostatni pion: c4. Goniec na b3 wpadł w sieć.',
+          instruction: 'Zagraj c4',
+        },
+        e15: {
+          say: 'Goniec nie ma pola: jego własne piony blokują a2 i c2, twoje trzymają a4 i c4. W następnym ruchu padnie. Zapamiętaj mechanizm, a nie kolejność ruchów: piony potrafią złapać figurę, a goniec cofający się na skrzydło często jest już stracony.',
+        },
+      },
+      'piege-englund': {
+        title: 'Pułapka Englunda',
+        summary:
+          'Oddajesz piona w pierwszym ruchu, a jeśli białe naturalnie rozwiną gońca, dostają mata w ósmym.',
+        opening: 'Gambit Englunda',
+        risk: 'Pion',
+        theme: 'Mat na ostatniej linii',
+        caution:
+          'Ta pułapka od razu kosztuje piona, a dobry gracz go nie odda. Jeśli w szóstym ruchu padnie Sc3, masz gorszą pozycję i nic w zamian. Zostaw ją na szybkie partie.',
+        e1: {
+          say: 'Białe zaczynają d4. Gambit Englunda od razu oferuje piona i zastawia pułapkę, która kończy się matem.',
+        },
+        e2: {
+          say: 'Pchnij e5. Białe go zbiją i właśnie o to nam chodzi.',
+          instruction: 'Zagraj e5',
+        },
+        e3: {
+          say: 'Piona nie ma. Nie odzyskujemy go: atakujemy. Skoczek na c6, przeciw pionowi na e5.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e4: {
+          say: 'Białe bronią skoczkiem na f3. Dodaj kolejnego atakującego: hetman na e7.',
+          instruction: 'Zagraj hetmanem na e7',
+        },
+        e5: {
+          say: 'Bronią znowu, gońcem na f4. Teraz hetman uderza na b4: szach, a przy tym trafia gońca na f4 i piona na b2.',
+          instruction: 'Zagraj hetmanem na b4, z szachem',
+        },
+        e6: {
+          say: 'Białe zasłaniają się gońcem na d2. Zbij piona na b2: twój hetman wchodzi do ich obozu.',
+          instruction: 'Zbij na b2 hetmanem',
+        },
+        e7: {
+          say: 'Oto błąd. Goniec idzie na c3, żeby zaatakować hetmana i zamknąć kolumnę. Wygląda mocno. Przegrywa.',
+        },
+        e8: {
+          say: 'Goniec na b4. Wiążesz gońca na c3 z królem: nie może się ruszyć, a twój hetman jest bezpieczny.',
+          instruction: 'Zagraj gońcem na b4',
+          hint: 'Goniec z f8 wychodzi na b4, na przekątną prowadzącą do białego króla na e1.',
+        },
+        e9: {
+          say: 'Białe bronią gońca hetmanem. Zbij go mimo to.',
+          instruction: 'Zbij na c3 gońcem',
+        },
+        e10: {
+          say: 'Odbijają hetmanem i pole c1 zostaje puste. Hetman na c1: szach-mat.',
+          instruction: 'Zagraj hetmanem na c1',
+          hint: 'Pierwszy rząd białych blokuje ich własny skoczek na b1. Wieża z a1 nie może przyjść z pomocą.',
+        },
+        e11: {
+          say: 'Zobacz, dlaczego to mat: skoczek na b1 nigdy się nie ruszył i nie wpuszcza własnej wieży z a1 na c1. Król nie ma ani ucieczki, ani obrońcy. Mat na ostatniej linii w ośmiu ruchach.',
+        },
+        e12: {
+          say: 'Teraz grasz białymi, a czarny hetman stoi na b2. Goniec na c3 przegrywa. Jest ruch, który trzyma.',
+        },
+        e13: {
+          say: 'Skoczek na c3. Zamyka przekątną tak samo jak goniec, ale nie da się go związać z królem w równie zabójczy sposób.',
+          instruction: 'Zagraj skoczkiem na c3',
+          hint: 'Na c3 musi trafić lekka figura. Nie ta, o której myślisz.',
+        },
+        e14: {
+          say: 'Goniec i tak idzie na b4, ale związanie nie jest już zabójcze: wieża na a1 pilnuje pierwszego rzędu, a hetman nie jest zamknięty. Zostajesz z pionem więcej. Ogólna lekcja: gdy ktoś bardzo wcześnie oferuje piona, groźny nie jest pion, tylko figura, którą zachęca się ciebie ruszyć.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Wędka',
+        summary:
+          'Podstawiasz skoczka na g4 jako przynętę, dokładasz piona na h5, a kto się złapie, dostaje mata w kolumnie h.',
+        opening: 'Partia hiszpańska',
+        risk: 'Skoczek',
+        theme: 'Otwarta kolumna na króla po roszadzie',
+        caution:
+          'Jeśli białe nie zbiją skoczka, masz wiszącego skoczka i wysunięty pion h za nic. Pułapka działa tylko na kogoś, kto bije odruchowo.',
+        e1: {
+          say: 'Wędka: skoczek zaparkowany na g4 to przynęta, a pion na h5 to żyłka. Kto się złapie, otwiera kolumnę h na własnego króla.',
+        },
+        e2: {
+          say: 'Zaczynamy od zupełnie zwykłej partii hiszpańskiej. Odpowiedz w centrum.',
+          instruction: 'Zagraj e5',
+        },
+        e3: {
+          say: 'Broń piona skoczkiem.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e4: {
+          say: 'Goniec idzie na b5. Rozwiń skoczka królewskiego.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e5: {
+          say: 'Białe robią roszadę. Teraz przynęta: skoczek na g4. Prawie niczym nie grozi i można go zaatakować.',
+          instruction: 'Zagraj skoczkiem na g4',
+        },
+        e6: {
+          say: 'Pion na h3 atakuje twojego skoczka. Normalnie by się go cofnęło. Ty go tam zostawisz.',
+        },
+        e7: {
+          say: 'Pchnij h5. Raz bronisz skoczka, a przede wszystkim przygotowujesz otwarcie kolumny h.',
+          instruction: 'Zagraj h5',
+          hint: 'Pion z h7 idzie o dwa pola. Skoczek zostaje tam, gdzie jest.',
+        },
+        e8: {
+          say: 'Skoczek zbity. Odbij pionem h: kolumna h się otwiera, a twoja wieża na h8 już patrzy na białego króla.',
+          instruction: 'Zbij na g4 pionem h',
+        },
+        e9: {
+          say: 'Biały skoczek cofa się na e1, żeby pilnować h4. Mimo to przenieś hetmana na h4.',
+          instruction: 'Zagraj hetmanem na h4',
+        },
+        e10: {
+          say: 'Białe grają f3, żeby przegonić piona. Pchnij go na g3: atakuje h2, pole, którego chce twój hetman.',
+          instruction: 'Zagraj g3',
+          hint: 'Pion z g4 idzie o jedno pole. Niczego nie bije: broni.',
+        },
+        e11: {
+          say: 'Hetman na h2. Pion na g3 go broni, król nie może bić i nie ma pola. Mat.',
+          instruction: 'Zagraj hetmanem na h2',
+        },
+        e12: {
+          say: 'Ten mechanizm sięga daleko poza tę pułapkę: pion broniący pola, na którym ląduje hetman, zamienia zwykłego szacha w mata. Tutaj to pion na g3, a wziął się ze skoczka oddanego trzy ruchy wcześniej.',
+        },
+        e13: {
+          say: 'Grasz białymi. Skoczek na g4 jest atakowany, a broni go h5. Zbicie go otwiera twoją własną kolumnę h. Nie bij.',
+        },
+        e14: {
+          say: 'Zagraj d4, w centrum. Nie zważasz na przynętę i otwierasz pozycję: to zawsze dobra odpowiedź na przedwczesny atak na skrzydle.',
+          instruction: 'Zagraj d4',
+          hint: 'Na atak na skrzydle odpowiedz ruchem w centrum.',
+        },
+        e15: {
+          say: 'Skoczek idzie na łowy na f2, ale to tylko pion, a twoja pozycja jest zdrowa. Zapamiętaj zasadę: na atak na skrzydle odpowiada się w centrum. Działa w obie strony.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Obrona Damiano',
+        summary:
+          'Czarne bronią piona ruchem f6. Oddajesz skoczka i cztery ruchy później dostajesz wieżę.',
+        opening: 'Partia otwarta',
+        risk: 'Nic',
+        theme: 'Król bez pola ucieczki',
+        caution:
+          'To nie jest pułapka, którą się zastawia: to kara, którą trzeba umieć wymierzyć, gdy nadarzy się okazja. f6 to zły ruch, nie przynęta.',
+        e1: {
+          say: 'Obrona Damiano to nie obrona, tylko błąd. Ale poniżej 1000 jest tak częsta, że trzeba umieć ją ukarać.',
+        },
+        e2: {
+          say: 'Pion królewski.',
+          instruction: 'Zagraj e4',
+        },
+        e3: {
+          say: 'Skoczek na f3, atakuje e5.',
+          instruction: 'Zagraj skoczkiem na f3',
+        },
+        e4: {
+          say: 'I jest f6. Czarne bronią piona jedynym ruchem, który odbiera f6 własnemu królowi i otwiera twojemu hetmanowi przekątną na e8.',
+        },
+        e5: {
+          say: 'Zbij na e5 skoczkiem. Oddajesz go i wiesz dlaczego.',
+          instruction: 'Zbij na e5 skoczkiem',
+          hint: 'Skoczek z f3 bije piona na e5. Tak, zaraz zostanie zbity.',
+        },
+        e6: {
+          say: 'Czarne odbiły. Hetman na h5, szach. Król nie ma pola: f6 zajmuje jego własny pion.',
+          instruction: 'Zagraj hetmanem na h5, z szachem',
+        },
+        e7: {
+          say: 'Czarne zasłaniają się g6. Zbij piona na e5 z szachem i spójrz na przekątną: twój hetman celuje teraz w wieżę na h8.',
+          instruction: 'Zbij na e5 hetmanem',
+        },
+        e8: {
+          say: 'Czarne zasłaniają się hetmanem. Zbij wieżę.',
+          instruction: 'Zbij na h8 hetmanem',
+          hint: 'Hetman z e5 idzie przez f6 i g7 na h8.',
+        },
+        e9: {
+          say: 'Policz: za skoczka masz dwa piony i wieżę. To wyraźny zysk, a pozycja czarnych jest w ruinie.',
+        },
+        e10: {
+          say: 'Teraz grasz czarnymi, a skoczek właśnie zbił na e5. Odbicie pionem przegrywa. Jest ruch, który trzyma.',
+        },
+        e11: {
+          say: 'Hetman na e7. Nie odbijasz: atakujesz skoczka, wiążąc go z pionem na e4, i nie odsłaniasz króla.',
+          instruction: 'Zagraj hetmanem na e7',
+          hint: 'Nie bij skoczka. Zaatakuj go.',
+        },
+        e12: {
+          say: 'Skoczek musi odejść, a potem zyskujesz piona na e4. Wciąż stoisz trochę gorzej, ale żyjesz. Lekcja: gdy ktoś podaje ci figurę blisko twojego króla, najpierw policz, co będzie, jeśli jej nie weźmiesz.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Pułapka w obronie rosyjskiej',
+        summary:
+          'Czarne kopiują twoje ruchy o jeden raz za dużo. Szach z odsłony i ich hetman pada.',
+        opening: 'Obrona rosyjska',
+        risk: 'Nic',
+        theme: 'Szach z odsłony',
+        caution:
+          'Czarne mają prostą, znaną obronę. Nie licz na to z kimś, kto naprawdę gra obronę rosyjską: to pułapka na naśladowanie, nie na teorię.',
+        e1: {
+          say: 'Obrona rosyjska: na skoczka czarne odpowiadają skoczkiem. Pomysł jest zdrowy, ale skopiowanie o jeden ruch za dużo kosztuje hetmana.',
+        },
+        e2: {
+          say: 'Pion królewski.',
+          instruction: 'Zagraj e4',
+        },
+        e3: {
+          say: 'Skoczek na f3. Odpowiedź to skoczek na f6: czarne nie bronią swojego piona, tylko atakują twojego.',
+          instruction: 'Zagraj skoczkiem na f3',
+        },
+        e4: {
+          say: 'Zbij na e5. Czarne będzie kusiło, żeby odbić symetrycznie.',
+          instruction: 'Zbij na e5 skoczkiem',
+        },
+        e5: {
+          say: 'I zbiły na e4. To klasyczny błąd: oba skoczki są w centrum, ale teraz twój ruch.',
+        },
+        e6: {
+          say: 'Hetman na e2. Staje w kolumnie czarnego króla, z twoim własnym skoczkiem pośrodku, i dokładnie o to ci chodzi.',
+          instruction: 'Zagraj hetmanem na e2',
+          hint: 'Ustaw hetmana w jednej linii z czarnym królem, w kolumnie e.',
+        },
+        e7: {
+          say: 'Czarny skoczek cofa się na f6. Teraz między twoim hetmanem a czarnym królem stoi tylko twój skoczek na e5. Jeśli się ruszy, będzie szach.',
+        },
+        e8: {
+          say: 'Skoczek na c6. Szach z odsłony, a skoczek od razu atakuje czarnego hetmana.',
+          instruction: 'Zagraj skoczkiem na c6',
+          hint: 'Skoczek z e5 odchodzi, atakując hetmana na d8, i odsłania szacha twojego hetmana.',
+        },
+        e9: {
+          say: 'Czarne muszą odpowiedzieć na szacha. Hetman nadal wisi.',
+          instruction: 'Zbij hetmana na d8',
+        },
+        e10: {
+          say: 'Hetman za skoczka. Mechanizm do zapamiętania: figura, która odchodzi z szachem z odsłony, może iść wszędzie, nawet na bronione pole.',
+        },
+        e11: {
+          say: 'Grasz czarnymi. Twój skoczek stoi na e4, biały hetman na e2, a za skoczkiem jest twój król. Cofnięcie skoczka traci hetmana.',
+        },
+        e12: {
+          say: 'Hetman na e7. Stawiasz hetmana przed królem: jeśli teraz biały skoczek odejdzie, nie ma odsłony na króla, tylko wymiana hetmanów.',
+          instruction: 'Zagraj hetmanem na e7',
+          hint: 'Nie ruszaj skoczka. Osłoń kolumnę e inaczej.',
+        },
+        e13: {
+          say: 'Białe muszą się cofnąć, odzyskujesz piona i partia jest równa. Zapamiętaj: gdy twoją figurę wiąże daleki hetman, odpowiedzią często jest wstawienie własnego hetmana, a nie ucieczka.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Pułapka Mortimera',
+        summary:
+          'Celowo cofasz rozwiniętego skoczka, żeby zaoferować piona. Kto go zbije, traci figurę.',
+        opening: 'Partia hiszpańska',
+        risk: 'Pion i tempo',
+        theme: 'Podwójny atak z szachem',
+        caution:
+          'Cofnięcie skoczka na e7 to obiektywnie zły ruch: tracisz tempo i blokujesz własnego gońca. Jeśli białe odmówią, po prostu stoisz gorzej.',
+        e1: {
+          say: 'Pułapka Mortimera wymaga brzydkiego ruchu: cofasz rozwiniętego skoczka, by zaoferować piona, którego nie wolno zbić.',
+        },
+        e2: {
+          say: 'Zwykła partia hiszpańska. Odpowiedz w centrum.',
+          instruction: 'Zagraj e5',
+        },
+        e3: {
+          say: 'Broń swojego piona.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e4: {
+          say: 'Goniec na b5. Rozwiń skoczka królewskiego.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e5: {
+          say: 'Białe spokojnie grają d3. Przyjrzyj się: pole d2 jest teraz puste, a przekątna a5-e1 biegnie aż do ich króla. Cała pułapka jest właśnie tam.',
+        },
+        e6: {
+          say: 'Cofnij skoczka z c6 na e7. Oddajesz piona na e5. To celowe.',
+          instruction: 'Zagraj skoczkiem z c6 na e7',
+          hint: 'Cofa się skoczek z c6, a nie ten z f6.',
+        },
+        e7: {
+          say: 'Pion zbity. Zagraj c6: atakujesz białego gońca, a przede wszystkim otwierasz hetmanowi pole a5.',
+          instruction: 'Zagraj c6',
+          hint: 'Pion z c7 idzie o jedno pole i atakuje gońca na b5.',
+        },
+        e8: {
+          say: 'Goniec cofa się na c4 i b5 jest wolne. Hetman na a5: szach, a przy tym patrzy wzdłuż piątego rzędu na skoczka na e5.',
+          instruction: 'Zagraj hetmanem na a5, z szachem',
+        },
+        e9: {
+          say: 'Białe zasłaniają się skoczkiem na c3. Zbij skoczka na e5.',
+          instruction: 'Zbij na e5 hetmanem',
+        },
+        e10: {
+          say: 'Figura za piona. Wszystko umożliwił ruch d3: bez niego a5 nie byłoby szachem, a pułapka by nie istniała.',
+        },
+        e11: {
+          say: 'Grasz białymi. Czarny skoczek właśnie cofnął się na e7, a pion na e5 jest za darmo. Nie bij go.',
+        },
+        e12: {
+          say: 'Zrób roszadę. Nie zważasz na zatrutego piona i chowasz króla: to, co czarne ci właśnie dały, to tempo, a nie pion.',
+          instruction: 'Zrób krótką roszadę',
+          hint: 'Pion na e5 to przynęta. Zagraj najzdrowszy ruch w tej pozycji.',
+        },
+        e13: {
+          say: 'Twój król jest bezpieczny, czarny skoczek stracił dwa ruchy, a pion na e5 padnie później na dobrych warunkach. Zasada: pion zaoferowany ruchem, który wygląda na zły, jest prawie zawsze zatruty.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Pułapka syberyjska',
+        summary:
+          'W gambicie Smitha-Morry twój hetman i skoczek spotykają się na h2. Mat pada w dziesiątym ruchu.',
+        opening: 'Obrona sycylijska, gambit Smitha-Morry',
+        risk: 'Nic: masz już piona więcej',
+        theme: 'Mat wspartym hetmanem',
+        caution:
+          'Pułapka działa tylko wtedy, gdy białe w dziewiątym ruchu zagrają h3. Kto zna gambit Smitha-Morry, gra g3 i nic nie zyskujesz, ale zachowujesz piona.',
+        e1: {
+          say: 'Gambit Smitha-Morry: białe oddają piona za rozwój. Pułapka syberyjska to kara za granie go bez znajomości rzeczy.',
+        },
+        e2: {
+          say: 'Obrona sycylijska.',
+          instruction: 'Zagraj c5',
+        },
+        e3: {
+          say: 'Białe grają d4. Bij.',
+          instruction: 'Zbij na d4 pionem c',
+        },
+        e4: {
+          say: 'I jest gambit: c3, oferta drugiego piona za otwarte linie. Przyjmujemy.',
+        },
+        e5: {
+          say: 'Zbij na c3.',
+          instruction: 'Zbij na c3 pionem d',
+        },
+        e6: {
+          say: 'Białe odbijają skoczkiem. Rozwiń swojego.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e7: {
+          say: 'Zagraj e6. Solidnie, i uwalnia gońca królewskiego.',
+          instruction: 'Zagraj e6',
+        },
+        e8: {
+          say: 'Biały goniec trafia na c4. Hetman na c7: staje na przekątnej biegnącej prosto do h2, za ich przyszłą roszadę.',
+          instruction: 'Zagraj hetmanem na c7',
+          hint: 'Hetman wychodzi na c7, na przekątną c7-h2.',
+        },
+        e9: {
+          say: 'Białe robią roszadę. Rozwiń skoczka królewskiego.',
+          instruction: 'Zagraj skoczkiem na f6',
+        },
+        e10: {
+          say: 'Białe grają hetmanem na e2. Teraz przynęta: skoczek na g4. Broni pola h2, na które chce wejść twój hetman.',
+          instruction: 'Zagraj skoczkiem na g4',
+          hint: 'Skoczek z f6 skacze na g4. Zobacz, jakiego pola tam broni.',
+        },
+        e11: {
+          say: 'Białe grają h3, żeby go przegonić. To błąd: pion nie zasłania już h2 i hetman musi tam tylko wylądować, o ile zyskasz tempo.',
+        },
+        e12: {
+          say: 'Skoczek na d4. Nie cofasz się: atakujesz białego hetmana i zyskujesz dokładnie to tempo, którego potrzebujesz.',
+          instruction: 'Zagraj skoczkiem z c6 na d4',
+          hint: 'Skoczek z c6 skacze na d4 i atakuje hetmana na e2.',
+        },
+        e13: {
+          say: 'Skoczek zbity. Hetman na h2: broni go skoczek z g4, król nie może bić. Mat.',
+          instruction: 'Zagraj hetmanem na h2',
+        },
+        e14: {
+          say: 'Wystarczą dwie figury, jeśli jedna broni pola, na którym ląduje druga. To najbardziej opłacalny schemat w szachach i zobaczysz go wszędzie.',
+        },
+        e15: {
+          say: 'Grasz białymi. Czarny skoczek właśnie stanął na g4, a czarny hetman patrzy na h2. h3 przegrywa od razu.',
+        },
+        e16: {
+          say: 'Zagraj g3. Pion wchodzi na przekątną c7-h2: hetman nie ma już drogi, a pułapka przestaje istnieć.',
+          instruction: 'Zagraj g3',
+          hint: 'Nie przeganiaj skoczka. Przetnij przekątną hetmana.',
+        },
+        e17: {
+          say: 'Groźba nie żyje i możesz grać swój gambit dalej. Zapamiętaj ogólną odpowiedź: przeciw baterii hetmana i figury lepiej zamknąć linię, niż przeganiać figurę.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Pułapka francuska',
+        summary:
+          'Atakujesz piona na d4 trzy razy. Jeśli białe rozwiną gońca na d3, łańcuch się sypie i zyskujesz piona.',
+        opening: 'Obrona francuska, wariant zamknięty',
+        risk: 'Nic',
+        theme: 'Przeciążony obrońca',
+        caution:
+          'Ta pułapka zyskuje piona, nie figurę. Za to zdarza się bez przerwy, a przegrywający ruch Gd3 jest zupełnie naturalny.',
+        e1: {
+          say: 'Wariant zamknięty obrony francuskiej. Białe blokują centrum i cała partia kręci się wokół jednego piona: tego na d4.',
+        },
+        e2: {
+          say: 'Obrona francuska zaczyna się od e6.',
+          instruction: 'Zagraj e6',
+        },
+        e3: {
+          say: 'I d5, by podważyć centrum.',
+          instruction: 'Zagraj d5',
+        },
+        e4: {
+          say: 'Białe grają e5 i zamykają centrum. Ich piona na e5 broni d4, a d4 to prawdziwy cel całego wariantu.',
+        },
+        e5: {
+          say: 'Zaatakuj podstawę: c5.',
+          instruction: 'Zagraj c5',
+        },
+        e6: {
+          say: 'Białe bronią c3. Dodaj atakującego: skoczek na c6.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e7: {
+          say: 'I trzeci: hetman na b6. Pion na d4 jest atakowany trzy razy, a broniony dwa.',
+          instruction: 'Zagraj hetmanem na b6',
+          hint: 'Hetman wychodzi na b6, na przekątną celującą w d4 i f2.',
+        },
+        e8: {
+          say: 'Oto błąd: goniec na d3. Wygląda jak rozwój, ale zabiera pole skoczkowi z b1 i niczego nie broni na d4.',
+        },
+        e9: {
+          say: 'Zbij na d4.',
+          instruction: 'Zbij na d4 pionem c',
+        },
+        e10: {
+          say: 'Białe odbijają pionem c. Bij jeszcze raz, skoczkiem.',
+          instruction: 'Zbij na d4 skoczkiem',
+          hint: 'Skoczek z c6 bije na d4, choć zaraz zostanie zbity.',
+        },
+        e11: {
+          say: 'A ty odbijasz hetmanem. Ląduje na d4 i przy okazji atakuje gońca na d3.',
+          instruction: 'Zbij na d4 hetmanem',
+        },
+        e12: {
+          say: 'Czysty pion, a biały goniec i tak musi jeszcze odejść. Mechanizm: policz atakujących i obrońców piona i uderz, gdy tylko rachunek się przechyli.',
+        },
+        e13: {
+          say: 'Grasz białymi. Pion na d4 jest atakowany trzy razy. Gd3 traci piona. Znajdź ruch, który utrzymuje rachunek.',
+        },
+        e14: {
+          say: 'Goniec na e2. Skromnie, ale zostawia d3 skoczkowi i nie odbiera d4 żadnego obrońcy.',
+          instruction: 'Zagraj gońcem na e2',
+          hint: 'Goniec z f1 wychodzi, ale nie na pole, które wygląda na najaktywniejsze.',
+        },
+        e15: {
+          say: 'Rachunek się zgadza i pozycja jest grywalna. Zapamiętaj: w zamkniętej strukturze najaktywniejsze pole nie zawsze jest właściwe, decyduje liczba obrońców.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Pułapka w przyjętym gambicie hetmańskim',
+        summary:
+          'Czarne biją piona na c4 i próbują go utrzymać ruchem b5. Dwa ruchy później bijesz ich wieżę.',
+        opening: 'Przyjęty gambit hetmański',
+        risk: 'Pion',
+        theme: 'Otwarta wielka przekątna',
+        caution:
+          'Pułapka działa tylko wtedy, gdy czarne zagrają b5, a potem odbiją na b5 pionem c. Kto gra poprawnie, oddaje piona i nic się nie dzieje.',
+        e1: {
+          say: 'Gambit hetmański: oferujesz piona na c4. Zbicie go jest w pełni grywalne, próba utrzymania już nie.',
+        },
+        e2: {
+          say: 'Zaczynamy od d4.',
+          instruction: 'Zagraj d4',
+        },
+        e3: {
+          say: 'I c4, gambit. Czarne biją.',
+          instruction: 'Zagraj c4',
+        },
+        e4: {
+          say: 'Zagraj spokojnie e3. Szykujesz się do odzyskania piona gońcem i czekasz, czy czarne spróbują go utrzymać.',
+          instruction: 'Zagraj e3',
+          hint: 'Skromny ruch pionem, który otwiera przekątną gońca z f1.',
+        },
+        e5: {
+          say: 'I jest b5. Czarne chcą utrzymać piona za wszelką cenę. Zobacz, co się właśnie stało: pole b7 jest puste, a wielka przekątna prowadzi do wieży na a8.',
+        },
+        e6: {
+          say: 'a4. Atakujesz łańcuch u podstawy.',
+          instruction: 'Zagraj a4',
+        },
+        e7: {
+          say: 'Czarne bronią c6. Zbij na b5.',
+          instruction: 'Zbij na b5 pionem a',
+        },
+        e8: {
+          say: 'Czarne odbijają pionem c i to jest decydujący błąd. Teraz puste jest też pole c6: przekątna f3-a8 jest całkiem wolna.',
+        },
+        e9: {
+          say: 'Hetman na f3. Patrzy na wieżę na a8 przez całą szachownicę.',
+          instruction: 'Zagraj hetmanem na f3',
+          hint: 'Hetman wychodzi na f3, na przekątną przez e4, d5, c6 i b7.',
+        },
+        e10: {
+          say: 'Czarne zasłaniają się skoczkiem na c6, ale nic go nie broni. Zbij go z szachem.',
+          instruction: 'Zbij na c6 hetmanem',
+        },
+        e11: {
+          say: 'Czarne zasłaniają się gońcem na d7. Zbij wieżę.',
+          instruction: 'Zbij na a8 hetmanem',
+        },
+        e12: {
+          say: 'Wieża za piona. Lekcja dotyczy każdego gambitu: problemem nie jest zbity pion, tylko seria ruchów pionami, które wymyślasz, żeby go utrzymać.',
+        },
+        e13: {
+          say: 'Grasz czarnymi, masz piona na c4, a białe grają a4. Obrona ruchem c6 otworzy przekątną. Jest coś dużo lepszego.',
+        },
+        e14: {
+          say: 'Zagraj e6. Puszczasz piona i się rozwijasz: tak zawsze grano przyjęty gambit hetmański.',
+          instruction: 'Zagraj e6',
+          hint: 'Przestań bronić piona. Otwórz gońca królewskiego.',
+        },
+        e15: {
+          say: 'Białe odzyskują piona, masz zdrową pozycję, a twoja wieża na a8 wciąż tam stoi. Pion oddany we właściwej chwili jest lepszy niż zatrzymany w niewłaściwej.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'Pułapka szkocka',
+        summary:
+          'Białe za wcześnie wymieniają na c6. Twój hetman trafia naraz f2 i skoczka, a ty wychodzisz z pionem więcej i białym królem uwięzionym w środku.',
+        opening: 'Partia szkocka',
+        risk: 'Nic',
+        theme: 'Podwójny atak hetmanem',
+        caution:
+          'Ta pułapka zyskuje piona i odbiera białym roszadę, ale nie zyskuje figury. Białe mają lepszą obronę niż pokazana tutaj: zysk jest skromny, ale prawdziwy.',
+        e1: {
+          say: 'Partia szkocka bardzo wcześnie otwiera centrum. Daje to grę obu stronom i zostawia jedno kruche pole: f2.',
+        },
+        e2: {
+          say: 'Odpowiedz w centrum.',
+          instruction: 'Zagraj e5',
+        },
+        e3: {
+          say: 'Broń swojego piona.',
+          instruction: 'Zagraj skoczkiem na c6',
+        },
+        e4: {
+          say: 'Białe grają d4, partia szkocka. Bij.',
+          instruction: 'Zbij na d4 pionem e',
+        },
+        e5: {
+          say: 'Białe odbijają skoczkiem. Goniec na c5: wychodzi i celuje w f2, najsłabsze pole w białym obozie.',
+          instruction: 'Zagraj gońcem na c5',
+        },
+        e6: {
+          say: 'I oto błąd: białe wymieniają na c6. Wygląda niewinnie, ale porzuca obronę f2 i zostawia skoczka bez ochrony.',
+        },
+        e7: {
+          say: 'Hetman na f6. Jednym ruchem atakuje f2 i skoczka na c6.',
+          instruction: 'Zagraj hetmanem na f6',
+          hint: 'Hetman wychodzi na f6: spójrz na kolumnę f i szósty rząd.',
+        },
+        e8: {
+          say: 'Białe bronią f2 hetmanem na d2. Skoczek na c6 jest teraz zupełnie bez obrony, ale jest coś lepszego niż go zbić.',
+        },
+        e9: {
+          say: 'Zbij na f2 z szachem. Oddajesz hetmana i wiesz, co dostaniesz z powrotem.',
+          instruction: 'Zbij na f2 hetmanem, z szachem',
+          hint: 'Zanim ocenisz ruch, policz figury, które zaraz padną.',
+        },
+        e10: {
+          say: 'Białe odbijają. Goniec na f2, znów szach, i tym razem bijesz ich hetmana.',
+          instruction: 'Zbij na f2 gońcem',
+        },
+        e11: {
+          say: 'Król odbija. A teraz odzyskujesz skoczka na c6.',
+          instruction: 'Zbij na c6 pionem d',
+        },
+        e12: {
+          say: 'Podsumuj: pion więcej, a biały król w środku i już nigdy nie zrobi roszady. To mało i zarazem dużo: na tym poziomie król bez roszady często przegrywa sam z siebie.',
+        },
+        e13: {
+          say: 'Grasz białymi, skoczek na d4, czarny goniec na c5. Wymiana na c6 oddaje piona. Lepiej się rozwijaj.',
+        },
+        e14: {
+          say: 'Goniec na e3. Bronisz skoczka na d4, pośrednio wzmacniasz f2 i proponujesz wymianę gońca, który ci przeszkadza.',
+          instruction: 'Zagraj gońcem na e3',
+          hint: 'Rozwiń gońca hetmańskiego, wspierając skoczka na d4.',
+        },
+        e15: {
+          say: 'Czarny hetman idzie na f6, ale f2 jest bronione i nic nie wisi. Zapamiętaj: wymiana, która „upraszcza”, to często podarowane tempo, sprawdź, czego przestaje bronić.',
+        },
       },
     },
     repertoire: {

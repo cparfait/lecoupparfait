@@ -4279,8 +4279,902 @@ export const tr: Traduction = {
       },
     },
     pieges: {
+      title: 'Tuzak kurmak ve atlatmak',
+      description:
+        'On dört açılış tuzağı, iki taraftan da öğrenilir: önce kazanana kadar kurarsın, sonra geldiğini görür ve atlatırsın. Her biri gerçekten oynanan bir açılışta yaşar ve her tanıtım, yemi yutmazlarsa bunun neye mal olduğunu söyler.',
+      'piege-fegatello': {
+        title: 'Fegatello',
+        summary:
+          'f7’ye iki taş, verilen bir at ve yedinci hamlede açıkta kalan siyah şah. Sonra da hepsini çürüten tek hamle.',
+        opening: 'İtalyan Açılışı, İki At Savunması',
+        risk: 'Bir at',
+        theme: 'Dışarı çekilen şah',
+        caution:
+          'Bir taşı malzeme için değil, saldırı için verirsin. Siyah Aa5 savunmasını biliyorsa karşılığı olmadan bir taş geridesin.',
+        e1: {
+          say: 'Fegatello, İtalyancada “kızarmış ciğer”. Beyaz, siyah şahı dışarı çekmek için f7’de bir at verir. Önce tuzağı biz kuruyoruz.',
+        },
+        e2: {
+          say: 'Şah piyonu, her zamanki gibi.',
+          instruction: 'e4 oyna',
+        },
+        e3: {
+          say: 'At f3’e, e5’e saldırır.',
+          instruction: 'Atı f3’e oyna',
+        },
+        e4: {
+          say: 'Ve fil c4’e. Çaprazına iyi bak: f7’de biter.',
+          instruction: 'Fili c4’e oyna',
+        },
+        e5: {
+          say: 'Siyah atını geliştirir ve f7’yi umursamaz. Oynanabilir ama arkasından ne geleceğini bilmek gerekir.',
+        },
+        e6: {
+          say: 'At g5’e. Artık f7’ye iki taş saldırıyor ve f7’yi yalnızca şah koruyor.',
+          instruction: 'Atı g5’e oyna',
+        },
+        e7: {
+          say: 'Siyah merkezde karşı saldırıya geçer. Piyonu al.',
+          instruction: 'd5’te e piyonuyla al',
+        },
+        e8: {
+          say: 'İşte hata. d5’te atla geri almak f7’yi yeterli savunmadan yoksun bırakır. Bütün tuzak o tek hamleye dayanır.',
+        },
+        e9: {
+          say: 'At f7’yi alır. Bir taş veriyorsun ve nedenini biliyorsun.',
+          instruction: 'f7’de atla al',
+        },
+        e10: {
+          say: 'Vezir f3’e. Şah, ve aynı anda d5’teki açmazda olan ata saldırır.',
+          instruction: 'Veziri f3’e oyna',
+        },
+        e11: {
+          say: 'Sekizinci hamlede siyah şah tahtanın ortasında, d5’teki at iki kez saldırı altında ve beyazın geliştireceği bütün taşları duruyor. Bu, bir taşa fazlasıyla değer.',
+        },
+        e12: {
+          say: 'Şimdi taraf değiştiriyoruz. Siyahla oynuyorsun ve bütün bunlardan kaçınman gerek.',
+        },
+        e13: {
+          say: 'Merkezde cevap ver.',
+          instruction: 'e5 oyna',
+        },
+        e14: {
+          say: 'Piyonunu koru.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e15: {
+          say: 'Şah kanadı atını geliştir.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e16: {
+          say: 'At g5’e geliyor. Tek cevap merkezde vurmak.',
+          instruction: 'd5 oyna',
+          hint: 'd7’deki piyon iki kare ilerler: geçerken c4’teki file saldırır.',
+        },
+        e17: {
+          say: 'Ve işte bütün tuzağı çürüten hamle: at a5’e. d5’te geri almak yerine c4’teki file saldırır.',
+          instruction: 'Atı c6’dan a5’e oyna',
+          hint: 'Piyonu geri alma: beyazın beklediği tam da bu. Filin peşine düş.',
+        },
+        e18: {
+          say: 'Fil kaçmak zorunda, f7’ye artık tek taş saldırıyor ve siyah en kötü ihtimalle d5’teki piyonu geri verir. Tek hamle, ve Fegatello diye bir şey kalmaz.',
+        },
+      },
+      'piege-elephant': {
+        title: 'Fil tuzağı',
+        summary:
+          'Kendiliğinden düşer gibi görünen bir piyon ve bir taş kazanmak için verilen bir vezir. Vezir Gambiti’nin en kazançlı tuzağı.',
+        opening: 'Reddedilmiş Vezir Gambiti',
+        risk: 'Hiçbir şey',
+        theme: 'Aşırı yüklü savunan',
+        caution:
+          'Hiçbir şeyi kışkırtmazsın: beyazın oynaması için bir neden olmayan d5’teki alışı beklersin. Bu, kurduğun değil, yararlandığın bir tuzaktır.',
+        e1: {
+          say: 'Bu tuzak kurulmaktan çok yenir. Siyahla oynuyorsun ve beyazın, alamayacağı bir piyonu almasına izin vereceksin.',
+        },
+        e2: {
+          say: 'Simetrik cevap ver.',
+          instruction: 'd5 oyna',
+        },
+        e3: {
+          say: 'Vezir Gambiti. d5’teki piyonunu e piyonuyla destekle.',
+          instruction: 'e6 oyna',
+        },
+        e4: {
+          say: 'Şah kanadı atını geliştir.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e5: {
+          say: 'Fil, f6’daki atını vezirine karşı açmaza alıyor. Beyaz işte bu açmaza inanacak.',
+        },
+        e6: {
+          say: 'At b8’den d7’ye. f6’ya bir savunan ekler ve tuzağı kurar.',
+          instruction: 'Atı b8’den d7’ye oyna',
+          hint: 'b8’deki at d7’ye gider, başka hiçbir yere değil.',
+        },
+        e7: {
+          say: 'e piyonunla geri al.',
+          instruction: 'd5’te e6’daki piyonla al',
+        },
+        e8: {
+          say: 'İşte. Beyaz d5’te alır, çünkü f6’daki atın açmazda. Ama aslında değil: arkasında duran, kazanmak üzere olduğundan daha az değerli.',
+        },
+        e9: {
+          say: 'Atı f6’daki atınla al. Evet, veziri kaybediyorsun.',
+          instruction: 'd5’te f6’daki atla al',
+          hint: 'Açmazdaki at yine de oynar. Yap bunu.',
+        },
+        e10: {
+          say: 'Şimdi de bütün tuzağın döndüğü hamle: fil b4’e, şah.',
+          instruction: 'Fili f8’den b4’e oyna',
+        },
+        e11: {
+          say: 'Beyaz vezirini araya koymak zorunda. Al onu.',
+          instruction: 'd2’deki veziri al',
+        },
+        e12: {
+          say: 'Ve d8 karene yerleşmiş fili geri alırsın.',
+          instruction: 'd8’de şahla al',
+        },
+        e13: {
+          say: 'Say: bir vezir ve bir fil verdin; bir vezir, bir at ve bir fil aldın. Bir taş önde ve oyun kazanıldı. Genel dersi aklında tut: vezire karşı açmaz oynamayı yasaklamaz, hesap yapmayı gerektirir.',
+        },
+      },
+      'piege-kieninger': {
+        title: 'Kieninger tuzağı',
+        summary:
+          'Sekizinci hamlede, açılışın ortasında bir boğma mat; çünkü kanatta alınan bir piyon, kimsenin bakmadığı bir dikeyi açar.',
+        opening: 'Budapeşte Gambiti',
+        risk: 'Bir piyon',
+        theme: 'Boğma mat',
+        caution:
+          'Budapeşte ikinci hamlede bir piyon verir ve onu her zaman geri almaz. Doğru savunmaya karşı biraz daha kötü bir konum oynarsın.',
+        e1: {
+          say: 'Budapeşte Gambiti ve var olan en güzel açılış matı. Siyahla oynuyorsun.',
+        },
+        e2: {
+          say: 'Önce at f6’ya.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e3: {
+          say: 'Şimdi de gambit: e5. Taşlarını etkinleştirmek için bir piyon sunuyorsun.',
+          instruction: 'e5 oyna',
+        },
+        e4: {
+          say: 'At g4’e. e5’teki piyonun peşine düşüyor.',
+          instruction: 'Atı f6’dan g4’e oyna',
+        },
+        e5: {
+          say: 'Beyaz piyonunu korur. İkinci bir saldıran getir.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e6: {
+          say: 'Fil b4’e, şah. Boş bir hamle değil: beyazı b1’deki atıyla kapatmaya zorlayacak.',
+          instruction: 'Fili b4’e oyna',
+        },
+        e7: {
+          say: 'Vezir e7’ye. e dikeyini tutar. O dikeyi aklında tut, bütün mat orada.',
+          instruction: 'Veziri e7’ye oyna',
+        },
+        e8: {
+          say: 'Beyaz a3 ile filine saldırır. Doğal bir hamle ve hatanın ta kendisi: şahı hâlâ merkezdeyken kanatla uğraşıyor.',
+        },
+        e9: {
+          say: 'Fili boş ver. e5’teki piyonu g4’teki atla geri al.',
+          instruction: 'e5’te g4’teki atla al',
+          hint: 'Alan at g4’teki, c6’daki değil.',
+        },
+        e10: {
+          say: 'Beyaz fili alır. Şimdi: at d3’e. Şah mat.',
+          instruction: 'Atı e5’ten d3’e oyna',
+          hint: 'e5’teki at d3’e atlar. Şüphe etmeden önce e dikeyine bak.',
+        },
+        e11: {
+          say: 'Boğma mat. Şahın karesi yok: veziri, fili ve atı onu çevreliyor. e2’deki piyon da atı alamaz, çünkü e2’den ayrılırsa dikeyi e7’deki vezirine açar.',
+        },
+      },
+      'piege-lasker': {
+        title: 'Lasker tuzağı',
+        summary:
+          'Vezire terfinin kaybettiği, ata terfinin kazandığı tek açılış tuzağı. Yedinci hamlede bir düşük terfi.',
+        opening: 'Reddedilmiş Vezir Gambiti, Albin Karşı Gambiti',
+        risk: 'Bir piyon',
+        theme: 'Düşük terfi',
+        caution:
+          'Albin bir gambittir: hiçbir garanti olmadan bir piyon verirsin. Tuzak yalnızca beyaz beşinci hamlede doğal Fd2’yi oynarsa işler.',
+        e1: {
+          say: 'Albin Karşı Gambiti. Siyahla oynuyorsun ve sonunda bir piyonu vezire değil, ata terfi ettireceksin.',
+        },
+        e2: {
+          say: 'd5 ile cevap ver.',
+          instruction: 'd5 oyna',
+        },
+        e3: {
+          say: 'Ve Albin: e5.',
+          instruction: 'e5 oyna',
+        },
+        e4: {
+          say: 'd piyonunu d4’e sür. Oradan sökmek çok zor olacak.',
+          instruction: 'd4 oyna',
+        },
+        e5: {
+          say: 'Beyaz, d4’teki piyondan kurtulmak için e3 oynar. Tuzağın hatası bu: hamle kendi şahına doğru bir çapraz açar.',
+        },
+        e6: {
+          say: 'Fil b4’e, şah.',
+          instruction: 'Fili b4’e oyna',
+        },
+        e7: {
+          say: 'd4’teki piyonunla e3’te al.',
+          instruction: 'e3’te al',
+        },
+        e8: {
+          say: 'Beyaz filini alır ve iyi durduğunu sanır. Bu arada e3’teki piyonun terfiye iki kare uzakta ve f2’yi yalnızca şah tutuyor.',
+        },
+        e9: {
+          say: 'f2’de al, şah.',
+          instruction: 'f2’de e3’teki piyonla al',
+        },
+        e10: {
+          say: 'Şimdi de bu dersin konusu olan hamle: g1’deki atı al ve **ata** terfi et. Şah çekerek.',
+          instruction: 'g1’de al ve ata terfi et',
+          hint: 'g1 karesinde beyaz at duruyor. Terfi seçiminde veziri değil, atı seç.',
+        },
+        e11: {
+          say: 'Kale geri alır. Fil g4’e, şah, ve beyaz vezir kaybedildi.',
+          instruction: 'Fili g4’e oyna',
+        },
+        e12: {
+          say: 'Şah çaprazda şah altında ve ne yaparsa yapsın fil d1’deki veziri alır. Vezire terfi de şah çekerdi ama beyaz onu alırdı ve geriye hiçbir şey kalmazdı. Bilmen gereken tek açılış düşük terfisi budur.',
+        },
+      },
       'piege-arche-de-noe': {
+        title: 'Nuh’un Gemisi',
+        summary:
+          'Üç siyah piyon ilerler ve beyaz filin tek bir karesi kalmaz. İspanyol Açılışı’nın en eski tuzağı.',
+        opening: 'İspanyol Açılışı',
+        risk: 'Hiçbir şey',
         theme: 'Kapana kısılmış taş',
+        caution:
+          'Bunun için beyaz filin b3’e çekilmesi ve a ile b piyonlarının karşı oyun olmadan ilerlemesi gerekir. Bu herkese karşı olmaz.',
+        e1: {
+          say: 'İspanyol Açılışı. Siyahla oynuyorsun ve beyaz fili piyonlarla hapsedeceksin. Adı Nuh’un Gemisi, çünkü tuzak tufan kadar eski.',
+        },
+        e2: {
+          say: 'e5 ile cevap ver.',
+          instruction: 'e5 oyna',
+        },
+        e3: {
+          say: 'Piyonunu koru.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e4: {
+          say: 'b5’teki fil e5’in savunanına saldırıyor. a6 ile kov onu.',
+          instruction: 'a6 oyna',
+        },
+        e5: {
+          say: 'e5’teki piyonunu ikinci kez destekle.',
+          instruction: 'd6 oyna',
+        },
+        e6: {
+          say: 'Beyaz merkezi açar. b5 ile cevap ver: filin kareleri şimdiden azaldı.',
+          instruction: 'b5 oyna',
+        },
+        e7: {
+          say: 'Fil b3’e sığınır. Kaçış karelerine bak: a2 ve c2 kendi piyonlarıyla dolu, a4 ve c4’ü seninkiler tutacak. Hiçbir yeri kalmadı.',
+        },
+        e8: {
+          say: 'Merkezde değiş: at d4’ü alır.',
+          instruction: 'd4’te atla al',
+        },
+        e9: {
+          say: 'Piyonunla geri al.',
+          instruction: 'd4’te e5’teki piyonla al',
+        },
+        e10: {
+          say: 'İşte hata: beyaz file bakmak yerine d4’te vezirle geri alır. Şimdi onu kovalarsın ve her kovalama hamlesi piyonlarını file doğru iter.',
+        },
+        e11: {
+          say: 'Piyon c5’e: vezire saldırır.',
+          instruction: 'c5 oyna',
+        },
+        e12: {
+          say: 'Fil e6’ya: veziri yine kovalarsın ve bu arada gelişirsin.',
+          instruction: 'Fili e6’ya oyna',
+        },
+        e13: {
+          say: 'Şahı filinle kapat.',
+          instruction: 'Fili d7’ye oyna',
+        },
+        e14: {
+          say: 'Ve son piyon: c4. b3’teki fil ağa yakalandı.',
+          instruction: 'c4 oyna',
+        },
+        e15: {
+          say: 'Filin karesi yok: kendi piyonları a2 ve c2’yi kapatıyor, seninkiler a4 ve c4’ü tutuyor. Bir sonraki hamlede düşer. Hamle sırasını değil, mekanizmayı aklında tut: piyonlar bir taşı kapana kıstırabilir ve kanada çekilen bir fil çoğu zaman zaten kaybedilmiştir.',
+        },
+      },
+      'piege-englund': {
+        title: 'Englund tuzağı',
+        summary:
+          'İlk hamlede bir piyon verirsin ve beyaz filini doğal biçimde geliştirirse sekizinci hamlede mat olur.',
+        opening: 'Englund Gambiti',
+        risk: 'Bir piyon',
+        theme: 'Son yatay matı',
+        caution:
+          'Bu tuzak hemen bir piyona mal olur ve iyi oynayan biri onu geri vermez. Altıncı hamlede Ac3 gelirse konumun daha kötüdür ve karşılığında hiçbir şeyin yoktur. Onu hızlı oyunlara sakla.',
+        e1: {
+          say: 'Beyaz d4 ile açar. Englund Gambiti hemen bir piyon sunarak cevap verir ve matla biten bir tuzak kurar.',
+        },
+        e2: {
+          say: 'e5 sür. Beyaz onu alacak ve bizim istediğimiz de bu.',
+          instruction: 'e5 oyna',
+        },
+        e3: {
+          say: 'Piyon gitti. Onu geri kazanmıyoruz: saldırıyoruz. At c6’ya, e5’teki piyona karşı.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e4: {
+          say: 'Beyaz f3’teki atla korur. Bir saldıran daha ekle: vezir e7’ye.',
+          instruction: 'Veziri e7’ye oyna',
+        },
+        e5: {
+          say: 'Beyaz f4’teki fille yeniden korur. Şimdi vezir b4’e vurur: şah, ve aynı anda f4’teki file ve b2’deki piyona dokunur.',
+          instruction: 'Şah çekerek veziri b4’e oyna',
+        },
+        e6: {
+          say: 'Beyaz d2’deki fille kapatır. b2’deki piyonu al: vezirin onun cephesine giriyor.',
+          instruction: 'b2’de vezirle al',
+        },
+        e7: {
+          say: 'İşte hata. Fil, vezirine saldırmak ve dikeyi kapatmak için c3’e gelir. Güçlü görünür. Kaybeder.',
+        },
+        e8: {
+          say: 'Fil b4’e. c3’teki fili şaha karşı açmaza alırsın: oynayamaz ve vezirin güvende.',
+          instruction: 'Fili b4’e oyna',
+          hint: 'f8’deki fil b4’e, e1’deki beyaz şaha giden çapraza çıkar.',
+        },
+        e9: {
+          say: 'Beyaz fili vezirle korur. Yine de al onu.',
+          instruction: 'c3’te fille al',
+        },
+        e10: {
+          say: 'Beyaz vezirle geri alır ve c1 karesi boşalır. Vezir c1’e: şah mat.',
+          instruction: 'Veziri c1’e oyna',
+          hint: 'Beyazın birinci yatayını b1’deki kendi atı kapatıyor. a1’deki kale yardıma gelemez.',
+        },
+        e11: {
+          say: 'Neden mat olduğuna bak: b1’deki at hiç oynamadı ve a1’deki kendi kalesinin c1’e ulaşmasını engelliyor. Şahın ne kaçışı ne savunanı var. Sekiz hamlede bir son yatay matı.',
+        },
+        e12: {
+          say: 'Şimdi beyazla oynuyorsun, siyah vezir b2’de. Filin c3’e gelmesi kaybettirir. Tutan bir hamle var.',
+        },
+        e13: {
+          say: 'At c3’e. Çaprazı tıpkı fil gibi kapatır ama şaha karşı aynı ölümcül biçimde açmaza alınamaz.',
+          instruction: 'Atı c3’e oyna',
+          hint: 'c3’e hafif bir taş gelmeli. Düşündüğün taş değil.',
+        },
+        e14: {
+          say: 'Fil yine b4’e gelir ama açmaz artık ölümcül değil: a1’deki kalen birinci yatayı tutuyor ve vezirin sıkışmış değil. Bir piyon önde kalırsın. Genel ders: sana çok erken bir piyon sunulduğunda tehlike piyon değil, oynamaya davet edildiğin taştır.',
+        },
+      },
+      'piege-canne-a-peche': {
+        title: 'Olta',
+        summary:
+          'g4’te bir atı yem olarak asarsın, h5’teki piyonu eklersin ve yemi yutan h dikeyinden mat olur.',
+        opening: 'İspanyol Açılışı',
+        risk: 'Bir at',
+        theme: 'Rok atmış şaha açık dikey',
+        caution:
+          'Beyaz atı almazsa boşuna asılı bir atın ve ilerlemiş bir h piyonun olur. Tuzak yalnızca refleksle alan birine karşı işler.',
+        e1: {
+          say: 'Olta: g4’e park etmiş at yemdir, h5’teki piyon da misina. Yutan, h dikeyini kendi şahına açar.',
+        },
+        e2: {
+          say: 'Gayet normal bir İspanyol ile başlıyoruz. Merkezde cevap ver.',
+          instruction: 'e5 oyna',
+        },
+        e3: {
+          say: 'Piyonunu atla koru.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e4: {
+          say: 'Fil b5’e geliyor. Şah kanadı atını geliştir.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e5: {
+          say: 'Beyaz rok atar. Şimdi yem: at g4’e. Neredeyse hiçbir şeyi tehdit etmez ve saldırıya açıktır.',
+          instruction: 'Atı g4’e oyna',
+        },
+        e6: {
+          say: 'h3’teki piyon atına saldırıyor. Normalde geri çekilir. Sen onu orada bırakacaksın.',
+        },
+        e7: {
+          say: 'h5 sür. Atı bir kez korursun ve en önemlisi h dikeyini açmaya hazırlanırsın.',
+          instruction: 'h5 oyna',
+          hint: 'h7’deki piyon iki kare ilerler. At olduğu yerde kalır.',
+        },
+        e8: {
+          say: 'Atı aldılar. h piyonuyla geri al: h dikeyi açılır ve h8’deki kalen şimdiden beyaz şaha bakıyor.',
+          instruction: 'g4’te h piyonuyla al',
+        },
+        e9: {
+          say: 'Beyaz at h4’ü tutmak için e1’e çekilir. Yine de veziri h4’e getir.',
+          instruction: 'Veziri h4’e oyna',
+        },
+        e10: {
+          say: 'Beyaz piyonunu kovmak için f3 oynar. Onu g3’e sür: vezirinin istediği kare olan h2’ye saldırır.',
+          instruction: 'g3 oyna',
+          hint: 'g4’teki piyon bir kare ilerler. Hiçbir şey almaz, korur.',
+        },
+        e11: {
+          say: 'Vezir h2’ye. g3’teki piyon onu korur, şah alamaz ve karesi de yok. Mat.',
+          instruction: 'Veziri h2’ye oyna',
+        },
+        e12: {
+          say: 'Bu mekanizma tuzağın çok ötesinde önemlidir: vezirin indiği kareyi koruyan bir piyon, sıradan bir şahı mata çevirir. Burada o g3’teki piyon ve üç hamle önce verilen bir attan doğdu.',
+        },
+        e13: {
+          say: 'Beyazla oynuyorsun. g4’teki at saldırı altında ve onu h5 koruyor. Almak kendi h dikeyini açar. Alma.',
+        },
+        e14: {
+          say: 'd4 oyna, merkezde. Yemi görmezden gelir ve konumunu açarsın: erken bir kanat saldırısına her zaman doğru cevap budur.',
+          instruction: 'd4 oyna',
+          hint: 'Kanat saldırısına merkezde bir hamleyle cevap ver.',
+        },
+        e15: {
+          say: 'At f2’de ava çıkar ama bu yalnızca bir piyon ve konumun sağlam. Kuralı aklında tut: kanat saldırısına merkezde cevap verilir. İki yönde de geçerli.',
+        },
+      },
+      'piege-damiano': {
+        title: 'Damiano Savunması',
+        summary: 'Siyah piyonu f6 ile korur. Bir at verirsin ve dört hamle sonra bir kale alırsın.',
+        opening: 'Açık oyun',
+        risk: 'Hiçbir şey',
+        theme: 'Kaçış karesi olmayan şah',
+        caution:
+          'Bu kurduğun bir tuzak değil: fırsat çıktığında vermeyi bilmen gereken bir ceza. f6 kötü bir hamledir, yem değil.',
+        e1: {
+          say: 'Damiano Savunması bir savunma değil, bir hatadır. Ama 1000’in altında o kadar sık görülür ki cezalandırmayı bilmen gerekir.',
+        },
+        e2: {
+          say: 'Şah piyonu.',
+          instruction: 'e4 oyna',
+        },
+        e3: {
+          say: 'At f3’e, e5’e saldırır.',
+          instruction: 'Atı f3’e oyna',
+        },
+        e4: {
+          say: 'Ve işte f6. Siyah piyonu, kendi şahından f6’yı alan ve vezirinin e8’e giden çaprazını açan tek hamleyle korur.',
+        },
+        e5: {
+          say: 'e5’te atla al. Onu veriyorsun ve nedenini biliyorsun.',
+          instruction: 'e5’te atla al',
+          hint: 'f3’teki at e5’teki piyonu alır. Evet, hemen geri alınır.',
+        },
+        e6: {
+          say: 'Geri aldılar. Vezir h5’e, şah. Şahın karesi yok: f6 kendi piyonuyla dolu.',
+          instruction: 'Şah çekerek veziri h5’e oyna',
+        },
+        e7: {
+          say: 'Siyah g6 ile kapatır. e5’teki piyonu şah çekerek al ve çapraza bak: vezirin artık h8’deki kaleyi hedefliyor.',
+          instruction: 'e5’te vezirle al',
+        },
+        e8: {
+          say: 'Siyah şahı veziriyle kapatır. Kaleyi al.',
+          instruction: 'h8’de vezirle al',
+          hint: 'e5’teki vezir f6 ve g7 üzerinden h8’e gider.',
+        },
+        e9: {
+          say: 'Say: bir at verdin, iki piyon ve bir kale aldın. Bu açık bir kazanç ve siyahın konumu harabe.',
+        },
+        e10: {
+          say: 'Şimdi siyahla oynuyorsun ve at az önce e5’te aldı. Piyonla geri almak kaybettirir. Tutan bir hamle var.',
+        },
+        e11: {
+          say: 'Vezir e7’ye. Geri almazsın: ata, e4’teki piyona karşı açmaza alarak saldırır ve şahını kapalı tutarsın.',
+          instruction: 'Veziri e7’ye oyna',
+          hint: 'Atı alma. Ona saldır.',
+        },
+        e12: {
+          say: 'At gitmek zorunda ve ardından e4’teki piyonu kazanırsın. Hâlâ biraz kötüsün ama hayattasın. Ders: şahının yanında sana bir taş sunulduğunda önce almazsan ne olacağını hesapla.',
+        },
+      },
+      'piege-petroff': {
+        title: 'Petrov tuzağı',
+        summary: 'Siyah hamlelerini bir kez fazla kopyalar. Açarak şah, ve veziri düşer.',
+        opening: 'Petrov Savunması',
+        risk: 'Hiçbir şey',
+        theme: 'Açarak şah',
+        caution:
+          'Siyahın basit ve bilinen bir savunması var. Petrov’u gerçekten oynayan birine karşı buna güvenme: bu, teoriye değil taklide karşı bir tuzak.',
+        e1: {
+          say: 'Petrov: siyah ata atla cevap verir. Fikir sağlam ama bir hamle fazla kopyalamak vezire mal olur.',
+        },
+        e2: {
+          say: 'Şah piyonu.',
+          instruction: 'e4 oyna',
+        },
+        e3: {
+          say: 'At f3’e. Cevap at f6’ya: siyah kendi piyonunu korumaz, seninkine saldırır.',
+          instruction: 'Atı f3’e oyna',
+        },
+        e4: {
+          say: 'e5’te al. Siyahın içinden simetrik geri almak gelecek.',
+          instruction: 'e5’te atla al',
+        },
+        e5: {
+          say: 'Ve e4’te aldılar. Klasik hata bu: iki at da merkezde ama sıra sende.',
+        },
+        e6: {
+          say: 'Vezir e2’ye. Siyah şahın dikeyine, arada kendi atınla yerleşir; ve istediğin de tam bu.',
+          instruction: 'Veziri e2’ye oyna',
+          hint: 'Vezirini e dikeyinde siyah şahla aynı hizaya getir.',
+        },
+        e7: {
+          say: 'Siyah at f6’ya çekilir. Artık vezirinle siyah şah arasında duran tek şey e5’teki atın. Oynarsa şah olur.',
+        },
+        e8: {
+          say: 'At c6’ya. Açarak şah, ve at varır varmaz siyah vezire saldırır.',
+          instruction: 'Atı c6’ya oyna',
+          hint: 'e5’teki at d8’deki vezire saldırarak gider ve vezirinin şahını açar.',
+        },
+        e9: {
+          say: 'Siyah şaha cevap vermek zorunda. Vezir hâlâ asılı.',
+          instruction: 'd8’deki veziri al',
+        },
+        e10: {
+          say: 'Bir ata karşı bir vezir. Akılda kalacak mekanizma: açarak şahla giden bir taş her yere gidebilir, korunan bir kareye bile.',
+        },
+        e11: {
+          say: 'Siyahla oynuyorsun. Atın e4’te, beyaz vezir e2’de ve atının arkasında şahın var. Atı çekmek veziri kaybettirir.',
+        },
+        e12: {
+          say: 'Vezir e7’ye. Vezirini şahının önüne koyarsın: şimdi beyaz at giderse şaha açarak saldırı olmaz, yalnızca vezir değişimi olur.',
+          instruction: 'Veziri e7’ye oyna',
+          hint: 'Atı oynatma. e dikeyini başka bir yolla koru.',
+        },
+        e13: {
+          say: 'Beyaz çekilmek zorunda, piyonu geri kazanırsın ve oyun eşittir. Aklında tut: taşın uzaktaki bir vezir yüzünden açmazdaysa cevap çoğu zaman kaçmak değil, kendi vezirini araya koymaktır.',
+        },
+      },
+      'piege-mortimer': {
+        title: 'Mortimer tuzağı',
+        summary:
+          'Bir piyon sunmak için gelişmiş bir atı bilerek geri çekersin. Onu alan bir taş kaybeder.',
+        opening: 'İspanyol Açılışı',
+        risk: 'Bir piyon ve bir tempo',
+        theme: 'Şah çekerek çifte saldırı',
+        caution:
+          'Atı e7’ye çekmek nesnel olarak kötü bir hamledir: bir tempo kaybeder ve kendi filini kapatırsın. Beyaz kabul etmezse düpedüz daha kötüsün.',
+        e1: {
+          say: 'Mortimer tuzağı senden çirkin bir hamle ister: alınamayacak bir piyon sunmak için gelişmiş bir atı geri çekmek.',
+        },
+        e2: {
+          say: 'Normal bir İspanyol. Merkezde cevap ver.',
+          instruction: 'e5 oyna',
+        },
+        e3: {
+          say: 'Piyonunu koru.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e4: {
+          say: 'Fil b5’e. Şah kanadı atını geliştir.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e5: {
+          say: 'Beyaz sakince d3 oynar. İyi bak: d2 karesi artık boş ve a5-e1 çaprazı doğruca onun şahına iniyor. Bütün tuzak tam orada.',
+        },
+        e6: {
+          say: 'c6’daki atını e7’ye çek. e5’teki piyonu bırakıyorsun. Bilerek.',
+          instruction: 'Atı c6’dan e7’ye oyna',
+          hint: 'Geri çekilen at c6’daki, f6’daki değil.',
+        },
+        e7: {
+          say: 'Piyonu aldılar. c6 oyna: beyaz file saldırırsın ve en önemlisi vezirine a5 karesini açarsın.',
+          instruction: 'c6 oyna',
+          hint: 'c7’deki piyon bir kare ilerler ve b5’teki file saldırır.',
+        },
+        e8: {
+          say: 'Fil c4’e çekilir ve b5 boşalır. Vezir a5’e: şah, ve beşinci yatay boyunca e5’teki ata bakar.',
+          instruction: 'Şah çekerek veziri a5’e oyna',
+        },
+        e9: {
+          say: 'Beyaz c3’teki atla kapatır. e5’teki atı al.',
+          instruction: 'e5’te vezirle al',
+        },
+        e10: {
+          say: 'Bir piyona karşı bir taş. Bunu mümkün kılan hamle d3: o olmasa a5 şah olmazdı ve tuzak da olmazdı.',
+        },
+        e11: {
+          say: 'Beyazla oynuyorsun. Siyah at az önce e7’ye çekildi ve e5’teki piyon bedava. Onu alma.',
+        },
+        e12: {
+          say: 'Rok at. Zehirli piyonu görmezden gelir ve şahını güvene alırsın: siyahın sana az önce verdiği şey bir piyon değil, bir tempo.',
+          instruction: 'Kısa rok yap',
+          hint: 'e5’teki piyon yem. Konumun en sağlam hamlesini oyna.',
+        },
+        e13: {
+          say: 'Şahın güvende, siyah at iki hamle kaybetti ve e5’teki piyon daha sonra iyi koşullarda düşecek. Kural: kötü görünen bir hamleyle sunulan piyon neredeyse her zaman zehirlidir.',
+        },
+      },
+      'piege-siberien': {
+        title: 'Sibirya tuzağı',
+        summary:
+          'Smith-Morra Gambiti’ne karşı vezirinle bir at h2’de buluşur. Mat onuncu hamlede gelir.',
+        opening: 'Sicilya, Smith-Morra Gambiti',
+        risk: 'Hiçbir şey: zaten bir piyon öndesin',
+        theme: 'Destekli vezir matı',
+        caution:
+          'Tuzak yalnızca beyaz dokuzuncu hamlede h3 oynarsa işler. Smith-Morra’yı bilen g3 oynar ve hiçbir şey elde edemezsin ama piyonun sende kalır.',
+        e1: {
+          say: 'Smith-Morra Gambiti: beyaz gelişim için bir piyon verir. Sibirya tuzağı onu bilmeden oynamanın cezasıdır.',
+        },
+        e2: {
+          say: 'Sicilya.',
+          instruction: 'c5 oyna',
+        },
+        e3: {
+          say: 'Beyaz d4 sürer. Al.',
+          instruction: 'd4’te c piyonuyla al',
+        },
+        e4: {
+          say: 'Ve işte gambit: c3, hatları açmak için ikinci bir piyon sunuluyor. Kabul ediyoruz.',
+        },
+        e5: {
+          say: 'c3’te al.',
+          instruction: 'c3’te d piyonuyla al',
+        },
+        e6: {
+          say: 'Beyaz atla geri alır. Sen de atını geliştir.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e7: {
+          say: 'e6 oyna. Sağlam, ve şah kanadı filini serbest bırakır.',
+          instruction: 'e6 oyna',
+        },
+        e8: {
+          say: 'Beyaz fil c4’e gelir. Vezir c7’ye: ileride rok atacak şahın yanındaki h2’ye doğruca inen çapraza yerleşir.',
+          instruction: 'Veziri c7’ye oyna',
+          hint: 'Vezir c7’ye, c7-h2 çaprazına çıkar.',
+        },
+        e9: {
+          say: 'Beyaz rok atar. Şah kanadı atını geliştir.',
+          instruction: 'Atı f6’ya oyna',
+        },
+        e10: {
+          say: 'Beyaz vezirini e2’ye oynar. Şimdi yem: at g4’e. Vezirinin gitmek istediği h2 karesini korur.',
+          instruction: 'Atı g4’e oyna',
+          hint: 'f6’daki at g4’e atlar. Varınca hangi kareyi koruduğuna bak.',
+        },
+        e11: {
+          say: 'Beyaz onu kovmak için h3 oynar. Hata bu: piyon h2’den ayrılır ve bir tempo kazanırsan vezirinin oraya inmesi yeter.',
+        },
+        e12: {
+          say: 'At d4’e. Geri çekilmezsin: beyaz vezire saldırır ve tam da ihtiyacın olan tempoyu kazanırsın.',
+          instruction: 'Atı c6’dan d4’e oyna',
+          hint: 'c6’daki at d4’e atlar ve e2’deki vezire saldırır.',
+        },
+        e13: {
+          say: 'Atını aldılar. Vezir h2’ye: g4’teki at onu korur, şah alamaz. Mat.',
+          instruction: 'Veziri h2’ye oyna',
+        },
+        e14: {
+          say: 'İki taş yeter, biri öbürünün indiği kareyi koruyorsa. Bu satrancın en kazançlı kalıbıdır ve onu her yerde göreceksin.',
+        },
+        e15: {
+          say: 'Beyazla oynuyorsun. Siyah at az önce g4’e indi ve siyah vezir h2’ye bakıyor. h3 anında kaybettirir.',
+        },
+        e16: {
+          say: 'g3 oyna. Piyon c7-h2 çaprazına girer: vezirin yolu kalmaz ve tuzak artık yoktur.',
+          instruction: 'g3 oyna',
+          hint: 'Atı kovma. Vezirin çaprazını kes.',
+        },
+        e17: {
+          say: 'Tehdit öldü ve gambitine devam edebilirsin. Genel cevabı aklında tut: vezir ve taş bataryasına karşı hattı kapatmak, taşı kovalamaktan iyidir.',
+        },
+      },
+      'piege-francaise-avance': {
+        title: 'Fransız İlerleme tuzağı',
+        summary:
+          'd4’teki piyona üç kez saldırırsın. Beyaz filini d3’e geliştirirse zincir çöker ve bir piyon kazanırsın.',
+        opening: 'Fransız Savunması, İlerleme Varyantı',
+        risk: 'Hiçbir şey',
+        theme: 'Aşırı yüklü savunan',
+        caution:
+          'Bu tuzak bir taş değil, bir piyon kazandırır. Buna karşılık sürekli karşına çıkar ve kaybettiren Fd3 hamlesi son derece doğaldır.',
+        e1: {
+          say: 'Fransız İlerleme Varyantı. Beyaz merkezi kilitler ve bütün oyun tek bir piyonun etrafında döner: d4’teki.',
+        },
+        e2: {
+          say: 'Fransız e6 ile başlar.',
+          instruction: 'e6 oyna',
+        },
+        e3: {
+          say: 'Ve merkeze meydan okuyan d5.',
+          instruction: 'd5 oyna',
+        },
+        e4: {
+          say: 'Beyaz e5 sürer ve merkezi kapatır. e5’teki piyonunu d4 korur ve bütün varyantın asıl hedefi d4’tür.',
+        },
+        e5: {
+          say: 'Tabana saldır: c5.',
+          instruction: 'c5 oyna',
+        },
+        e6: {
+          say: 'Beyaz c3 ile korur. Bir saldıran ekle: at c6’ya.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e7: {
+          say: 'Ve üçüncüsü: vezir b6’ya. d4’teki piyon üç kez saldırı altında, iki kez korunuyor.',
+          instruction: 'Veziri b6’ya oyna',
+          hint: 'Vezir b6’ya, d4 ve f2’yi hedefleyen çapraza çıkar.',
+        },
+        e8: {
+          say: 'İşte hata: fil d3’e. Gelişim gibi görünür ama b1’deki atın karesini alır ve d4’te hiçbir şeyi korumaz.',
+        },
+        e9: {
+          say: 'd4’te al.',
+          instruction: 'd4’te c piyonuyla al',
+        },
+        e10: {
+          say: 'Beyaz c piyonuyla geri alır. Yine al, bu kez atla.',
+          instruction: 'd4’te atla al',
+          hint: 'c6’daki at hemen geri alınsa da d4’te alır.',
+        },
+        e11: {
+          say: 'Ve sen vezirle geri alırsın. d4’e iner ve yol üstünde d3’teki file saldırır.',
+          instruction: 'd4’te vezirle al',
+        },
+        e12: {
+          say: 'Tertemiz bir piyon, üstelik beyaz filin hâlâ oynaması gerek. Mekanizma: bir piyonun saldıranlarını ve savunanlarını say, hesap bozulduğu anda vur.',
+        },
+        e13: {
+          say: 'Beyazla oynuyorsun. d4’teki piyon üç kez saldırı altında. Fd3 bir piyon kaybettirir. Hesabı koruyan hamleyi bul.',
+        },
+        e14: {
+          say: 'Fil e2’ye. Mütevazı ama d3’ü ata bırakır ve d4’ten hiçbir savunanı eksiltmez.',
+          instruction: 'Fili e2’ye oyna',
+          hint: 'f1’deki fil çıkar ama en etkin görünen kareye değil.',
+        },
+        e15: {
+          say: 'Hesap tutuyor ve konum oynanabilir kalıyor. Aklında tut: kapalı bir yapıda en etkin kare her zaman doğru kare değildir, savunanların sayısı belirler.',
+        },
+      },
+      'piege-gambit-dame-accepte': {
+        title: 'Kabul Edilmiş Vezir Gambiti tuzağı',
+        summary:
+          'Siyah c4’teki piyonunu alır ve onu b5 ile tutmaya çalışır. İki hamle sonra kalesini alırsın.',
+        opening: 'Kabul Edilmiş Vezir Gambiti',
+        risk: 'Bir piyon',
+        theme: 'Açık uzun çapraz',
+        caution:
+          'Tuzak yalnızca siyah b5 oynar ve sonra b5’te c piyonuyla geri alırsa işler. Doğru oynayan piyonu geri verir ve hiçbir şey olmaz.',
+        e1: {
+          say: 'Vezir Gambiti: c4’teki piyonu sunarsın. Onu almak gayet oynanabilir, tutmaya çalışmak değil.',
+        },
+        e2: {
+          say: 'd4 ile başlıyoruz.',
+          instruction: 'd4 oyna',
+        },
+        e3: {
+          say: 'Ve c4, gambit. Siyah alır.',
+          instruction: 'c4 oyna',
+        },
+        e4: {
+          say: 'Sakince e3 oyna. Piyonu filinle geri kazanmaya hazırlanır ve siyahın onu tutmaya çalışıp çalışmayacağını beklersin.',
+          instruction: 'e3 oyna',
+          hint: 'f1’deki filin çaprazını açan mütevazı bir piyon hamlesi.',
+        },
+        e5: {
+          say: 'Ve işte b5. Siyah piyonu ne pahasına olursa olsun tutmak istiyor. Bunun ne yaptığına bak: b7 karesi boş ve uzun çapraz a8’deki kaleye gidiyor.',
+        },
+        e6: {
+          say: 'a4. Zincire tabanından saldırırsın.',
+          instruction: 'a4 oyna',
+        },
+        e7: {
+          say: 'Siyah c6 ile korur. b5’te al.',
+          instruction: 'b5’te a piyonuyla al',
+        },
+        e8: {
+          say: 'Siyah c piyonuyla geri alır ve belirleyici hata bu. Şimdi c6 karesi de boş: f3-a8 çaprazı tamamen açık.',
+        },
+        e9: {
+          say: 'Vezir f3’e. Tahtanın bir ucundan a8’deki kaleye bakar.',
+          instruction: 'Veziri f3’e oyna',
+          hint: 'Vezir f3’e; e4, d5, c6 ve b7’den geçen çapraza çıkar.',
+        },
+        e10: {
+          say: 'Siyah c6’daki atla kapatır ama onu hiçbir şey korumuyor. Onu şah çekerek al.',
+          instruction: 'c6’da vezirle al',
+        },
+        e11: {
+          say: 'Siyah d7’deki fille kapatır. Kaleyi al.',
+          instruction: 'a8’de vezirle al',
+        },
+        e12: {
+          say: 'Bir piyona karşı bir kale. Ders her gambit için geçerli: sorun aldığın piyon değil, onu tutmak için uydurduğun piyon hamleleri dizisidir.',
+        },
+        e13: {
+          say: 'Siyahla oynuyorsun, c4’teki piyon sende ve beyaz a4 oynuyor. c6 ile korumak çaprazı açacak. Çok daha iyisi var.',
+        },
+        e14: {
+          say: 'e6 oyna. Piyonu bırakır ve gelişirsin: Kabul Edilmiş Vezir Gambiti hep böyle oynanmıştır.',
+          instruction: 'e6 oyna',
+          hint: 'Piyonu korumayı bırak. Şah kanadı filini aç.',
+        },
+        e15: {
+          say: 'Beyaz piyonunu geri alır, senin sağlam bir konumun var ve a8’deki kalen hâlâ yerinde. Doğru anda geri verilen piyon, yanlış anda tutulandan iyidir.',
+        },
+      },
+      'piege-ecossaise': {
+        title: 'İskoç tuzağı',
+        summary:
+          'Beyaz c6’da çok erken değişir. Vezirin aynı anda f2’yi ve atı vurur; bir piyon önde çıkarsın ve beyaz şah ortada kalır.',
+        opening: 'İskoç Açılışı',
+        risk: 'Hiçbir şey',
+        theme: 'Vezirle çifte saldırı',
+        caution:
+          'Bu tuzak bir piyon ve beyazın rok hakkını kazandırır, bir taş değil. Beyazın burada gösterilenden daha iyi bir savunması var: kazanç mütevazı ama gerçek.',
+        e1: {
+          say: 'İskoç merkezi çok erken açar. Bu iki tarafa da oyun verir ve kırılgan bir kare bırakır: f2.',
+        },
+        e2: {
+          say: 'Merkezde cevap ver.',
+          instruction: 'e5 oyna',
+        },
+        e3: {
+          say: 'Piyonunu koru.',
+          instruction: 'Atı c6’ya oyna',
+        },
+        e4: {
+          say: 'Beyaz d4 sürer, İskoç. Al.',
+          instruction: 'd4’te e piyonuyla al',
+        },
+        e5: {
+          say: 'Beyaz atla geri alır. Fil c5’e: beyaz cephenin en zayıf karesi olan f2’yi hedefleyerek çıkar.',
+          instruction: 'Fili c5’e oyna',
+        },
+        e6: {
+          say: 'Ve işte hata: beyaz c6’da değişir. Zararsız görünür ama f2’nin savunmasını bırakır ve bir atı korumasız kılar.',
+        },
+        e7: {
+          say: 'Vezir f6’ya. Tek hamlede f2’ye ve c6’daki ata saldırır.',
+          instruction: 'Veziri f6’ya oyna',
+          hint: 'Vezir f6’ya çıkar: f dikeyine ve altıncı yataya bak.',
+        },
+        e8: {
+          say: 'Beyaz f2’yi d2’deki vezirle korur. c6’daki at artık tamamen korumasız ama onu almaktan daha iyisi var.',
+        },
+        e9: {
+          say: 'f2’de şah çekerek al. Vezirini veriyorsun ve karşılığında ne alacağını biliyorsun.',
+          instruction: 'Şah çekerek f2’de vezirle al',
+          hint: 'Hamleyi yargılamadan önce düşecek taşları say.',
+        },
+        e10: {
+          say: 'Beyaz geri alır. Fil f2’ye, yine şah, ve bu kez onun vezirini alırsın.',
+          instruction: 'f2’de fille al',
+        },
+        e11: {
+          say: 'Şah geri alır. Şimdi de c6’daki atı geri kazanırsın.',
+          instruction: 'c6’da d piyonuyla al',
+        },
+        e12: {
+          say: 'Topla: bir piyon fazla ve beyaz şah ortada, bir daha asla rok atamaz. Bu hem az hem çok: bu düzeyde rok atmayan bir şah çoğu zaman kendiliğinden kaybeder.',
+        },
+        e13: {
+          say: 'Beyazla oynuyorsun, at d4’te, siyah fil c5’te. c6’da değişmek bir piyon hediye eder. Onun yerine geliş.',
+        },
+        e14: {
+          say: 'Fil e3’e. d4’teki atını korur, f2’yi dolaylı olarak sağlamlaştırır ve seni rahatsız eden fili değişmeyi önerirsin.',
+          instruction: 'Fili e3’e oyna',
+          hint: 'd4’teki atı desteklerken vezir kanadı filini geliştir.',
+        },
+        e15: {
+          say: 'Siyah vezir f6’ya gelir ama f2 tutuluyor ve hiçbir şey asılı değil. Aklında tut: “sadeleştiren” bir değişim çoğu zaman hediye edilmiş bir tempodur, artık neyi korumadığına bak.',
+        },
       },
     },
     repertoire: {
