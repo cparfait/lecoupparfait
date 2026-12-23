@@ -31,7 +31,7 @@ export default function MoiPage() {
   return (
     <div className="page max-w-[1080px]">
       <header className="mb-6 lg:mb-10">
-        <h1 className="titre-affiche truncate text-[2.3rem] lg:text-[3.4rem]">
+        <h1 className="titre-affiche -my-[0.2em] truncate py-[0.2em] text-[2.3rem] lg:text-[3.4rem]">
           {identite ? identite.username : t('moi.visiteur')}
         </h1>
         {identite && !coupe && <RangDeCarriere />}

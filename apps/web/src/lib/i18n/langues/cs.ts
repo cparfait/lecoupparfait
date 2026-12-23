@@ -16,6 +16,10 @@ export const cs: Traduction = {
   },
 
   nav: {
+    today: 'Dnes',
+    me: 'Já',
+    everything: 'Všechno ostatní',
+    everythingHint: 'Celá aplikace, seřazená podle toho, co chceš dělat',
     restOfSection: 'Zbytek sekce {rubrique}',
     home: 'Domů',
     play: 'Hrát',
@@ -104,6 +108,8 @@ export const cs: Traduction = {
     editorHint: 'sestavit pozici',
     levelTest: 'Test úrovně',
     levelTestHint: 'šest minut a zjistíš, jak na tom jsi',
+    firstWin: 'První výhra',
+    firstWinHint: 'figury a mat, rovnou při hře',
     progress: 'Zlepšit se',
     listen: 'Poslouchat kurz',
     listenHint: 'lekce čtené nahlas',
@@ -153,12 +159,192 @@ export const cs: Traduction = {
     startTitle: 'Kde začít?',
     discoverTitle: 'Šachy teprve objevuji',
     discoverHint: 'První lekce · {lecon} · {minutes} min',
+    discoverWin: 'Vyhraj svou první partii',
+    resumeTitle: 'Pokračovat, kde to skončilo',
+    resumeHint: '{etape} · {n} / {total}',
     knowTitle: 'Hrát už umím',
     knowHint: 'Test úrovně · pozic: {n}',
     playTitle: 'Chci si jen zahrát',
     playHint: 'Proti počítači · úrovní: {n} · bez účtu',
     catalogTitle: 'Dost na celé roky zlepšování',
     dailyNeedsAccount: 'Vyžaduje bezplatný účet — ten hlídá tvou sérii dní',
+  },
+
+  colonne: {
+    metaTitle: 'Dnes',
+    metaDesc: 'Osm krátkých cvičení na tvé úrovni. Na konci se tvůj pěšec promění v dámu.',
+    avance: '{n} z {total} polí',
+    debutTitre: 'Osm polí.',
+    debutPhrase: 'Na konci se tvůj pěšec promění v dámu.',
+    resteTitre: 'Zbývá polí: {n}.',
+    resteTitreUne: 'Zbývá jedno pole.',
+    restePhrase: 'A tvůj pěšec se promění v dámu.',
+    finiTitre: 'Dáma!',
+    finiPhrase: 'Další sloupec na tebe čeká zítra.',
+    commencer: 'Začít',
+    continuer: 'Pokračovat',
+    encore: 'Ještě jeden sloupec',
+    jouerPartie: 'Zahrát partii',
+    choisir: 'Vlastní výběr',
+    aide: 'Pomoz mi',
+    aideCoup: 'Ukaž mi tah',
+    juste: 'Přesně tak.',
+    justeMat: 'Mat.',
+    rate: 'Tenhle ne. Hledej dál.',
+    suite: 'Dobře. A teď?',
+    serie: 'Série: {n} dní.',
+    serieUne: 'První den tvé série.',
+    visiteurTitre: 'Šachy, osm polí denně.',
+    visiteurPhrase: 'Neumíš hrát? První výhra je pět minut daleko.',
+    visiteurDebuter: 'Jdeme na to',
+    visiteurReprendre: 'Pokračovat, kde to skončilo',
+    visiteurSait: 'Hrát už umím',
+    q: {
+      mat: 'Najdi cestu k matu.',
+      matUn: 'Mat jedním tahem.',
+      matDeux: 'Mat dvěma tahy.',
+      prise: 'Co můžeš vzít?',
+      dame: 'Tvůj pěšec se může stát dámou.',
+      roque: 'Schovej krále: udělej rošádu.',
+      passant: 'Vezmi pěšce mimochodem.',
+      double: 'Napadni dvě věci najednou.',
+      clouage: 'Svaž jezdce s jeho dámou.',
+      decouverte: 'Táhni jednou figurou, šach dá jiná.',
+      parade: 'Šach! Zavři cestu.',
+      saut: 'Přeskoč svým jezdcem.',
+      centre: 'Obsaď centrum pěšcem.',
+      sortie: 'Vyveď střelce.',
+      gagnant: 'Najdi nejlepší tah.',
+      erreur: 'Tenhle tah ti unikl. A teď?',
+    },
+  },
+
+  ecrans: {
+    quetes: 'Úloha a úkoly dne',
+    theme: 'Tematická partie',
+    apprendre: 'Učit se',
+    lecons: 'Lekce',
+    programme: 'Program',
+    principes: 'Zásady',
+    lexique: 'Slovníček',
+    puzzles: 'Úlohy',
+    monNiveau: 'Na mé úrovni',
+    defi: 'Úloha dne',
+    rush: 'Na čas',
+    duel: 'Souboj',
+    vision: 'Poznávání polí',
+    ouvertures: 'Zahájení',
+    explorer: 'Prozkoumat',
+    reviser: 'Procvičit moje',
+    idees: 'Myšlenky',
+    finales: 'Koncovky',
+    carriere: 'Kariéra',
+    quelquun: 'S někým',
+    unAmi: 'S kamarádem',
+    surLichess: 'Na Lichess',
+    correspondance: 'Korespondenčně',
+    memeEcran: 'Na téhle obrazovce',
+    tournois: 'Turnaje',
+    arenes: 'Arény',
+    enDirect: 'Živé partie',
+    progres: 'Můj pokrok',
+    palier: 'Můj stupeň',
+    erreurs: 'Moje chyby',
+    coach: 'Můj trenér',
+    chiffres: 'Moje čísla',
+    analyse: 'Analýza',
+    unePartie: 'Partie',
+    unePosition: 'Pozice',
+    etudes: 'Moje studie',
+    amis: 'Přátelé',
+    mesAmis: 'Moji přátelé',
+    classement: 'Žebříček',
+    pendule: 'Hodiny',
+  },
+
+  moi: {
+    chercher: 'Hledat v aplikaci',
+    rien: 'Nic se tak nejmenuje.',
+    title: 'Já',
+    metaDesc: 'Tvoje dny, úroveň, partie a přátelé.',
+    visiteur: 'Ty',
+    jours: 'Poslední dny: {n}',
+    joursFaits: 'Dny se hrou: {faits} z {n}',
+    legende: 'Pěšec: den se hrou. Dáma: sloupec dokončen.',
+    compte: 'Vytvoř si účet, ať ti dny a partie zůstanou.',
+    creer: 'Vytvořit účet',
+    parties: 'Moje partie',
+    erreurs: 'Moje chyby k zopakování',
+    amis: 'Moji přátelé',
+    chiffres: 'Moje čísla',
+    analyser: 'Analyzovat partii',
+    reste: 'Všechno ostatní',
+    reglages: 'Nastavení',
+  },
+
+  jouerNu: {
+    niveauSur: 'Úroveň {n} z {total}',
+    moinsFort: 'Slabší',
+    plusFort: 'Silnější',
+    sansPendule: 'Bez hodin',
+    minutes: '{n} min',
+    pendule: 'Hodiny',
+    jouer: 'Hrát',
+    quelquun: 'Hrát s někým',
+    reprendre: 'Pokračovat v partii',
+    regler: 'Vybrat barvu, nápovědu…',
+    autres: 'Další způsoby hry',
+  },
+
+  debut: {
+    accueilTitre: 'Vyhraj svou první partii.',
+    accueilPhrase: 'Poprvé u šachovnice? Výborně. Začneme spolu.',
+    commencer: 'Jdeme na to',
+    saitDeja: 'Hrát už umím',
+    chemin: 'Krok {n} / {total}',
+    etoiles: 'Hvězdy k sebrání: {cases}',
+    montre: 'Ukaž mi to',
+    bravo: 'Bravo!',
+    pat: 'Král by byl zavřený, ale ne napadený: remíza. Zkus něco jiného.',
+    tourPerdue: 'Pozor, král by ti vzal věž. Zkus něco jiného.',
+    pasMat: 'Ještě ne: může utéct. Zkus něco jiného.',
+    finTitre: 'Mat!',
+    finPhrase: 'První výhra.',
+    vraiePartie: 'Zahrát celou partii',
+    lecons: 'Prohlédnout lekce',
+    recommencer: 'Začít znovu',
+    tour: {
+      titre: 'Věž',
+      phrase: 'Chodí rovně. Posbírej hvězdy!',
+    },
+    fou: {
+      titre: 'Střelec',
+      phrase: 'Klouže po diagonálách.',
+    },
+    dame: {
+      titre: 'Dáma',
+      phrase: 'Rovně i šikmo: nejsilnější ze všech.',
+    },
+    cavalier: {
+      titre: 'Jezdec',
+      phrase: 'Skáče: dvě pole a pak jedno do strany.',
+    },
+    roi: {
+      titre: 'Král',
+      phrase: 'Vždy jen o jedno pole. Je třeba ho chránit.',
+    },
+    pion: {
+      titre: 'Pěšec',
+      phrase: 'Chodí rovně a bere šikmo. Na konci se promění v dámu!',
+    },
+    mat: {
+      titre: 'Mat',
+      phrase: 'Jedna věž zavírá králi cestu. Zaútoč druhou!',
+    },
+    victoire: {
+      titre: 'Jsi na tahu',
+      phrase: 'Zbyl jen král. Zatlač ho k okraji, jednou věží po druhé.',
+    },
   },
 
   opponent: {
@@ -1125,7 +1311,84 @@ export const cs: Traduction = {
   },
 
   ia: {
+    title: 'Asistent AI',
+    optional: 'Volitelné. Všechno ostatní v aplikaci funguje i bez něj.',
+    blurbBefore:
+      'Vysvětlení každého tahu píše sama aplikace, offline a bez klíče. Připojením vlastního účtu přidáš ještě jedno:',
+    blurbStrong: 'rozbor celé partie a odpovědi na vlastní otázky',
+    blurbAfter: '— „co kdybych zahrál jinak?“, „proč je to pole slabé?“.',
+    enable: 'Zapnout asistenta',
+    enableHint: 'S vlastním účtem, nebo s bezplatnou službou, která ho nepotřebuje.',
+    provider: 'Poskytovatel',
+    onYourMachine: 'na tvém počítači',
+    keyRequired: 'klíč nutný',
+    keyOptional: 'klíč nepovinný',
+    apiKey: 'Klíč API',
+    pasteKey: 'Sem vlož svůj klíč',
+    keyOptionalPlaceholder: 'Nech prázdné, pokud služba klíč nechce',
+    keyStorage: 'Uloženo jen v tomto prohlížeči, nikdy na našich serverech ani u tvého účtu.',
+    model: 'Model',
+    refreshList: 'Obnovit seznam',
+    pickModel: '— vyber model —',
+    savedModel: '{modele} (uložený)',
+    noModelLocal: 'Žádný model nenalezen. Spusť službu, stáhni model a obnov seznam.',
+    noModelRemote:
+      'Zadej klíč a uvidíš seznam, nebo napiš označení modelu, které používá tvůj poskytovatel.',
+    retiredModel:
+      'Tento model patří k vyřazené generaci. Selže hned při prvním dotazu, vyber novější.',
+    seeModels: 'Zobrazit modely {fournisseur} ↗',
+    answerLength: 'Délka odpovědi',
+    lengthShort: 'velmi krátká',
+    lengthMedium: 'přiměřená',
+    lengthLong: 'podrobná',
+    testConnection: 'Vyzkoušet spojení',
+    testOk: 'odpovídá',
+    testKo: 'selhalo',
+    answers: 'Asistent odpovídá.',
+    noAnswer: 'Asistent neodpovídá.',
+    remoteKeyBefore: 'Tvůj klíč je uložen v tomto prohlížeči a posílá se jen na',
+    remoteKeyMiddle: '. Prohlížeče zakazují volat tyto služby přímo, takže dotaz',
+    remoteKeyStrong: 'prochází tímto serverem',
+    remoteKeyAfter:
+      ', který ho předá dál a nic si nenechá. Na serveru, který neprovozuješ, to znamená důvěřovat provozovateli; místní služba tuhle nevýhodu nemá.',
+    localKeyBefore: 'Tato služba běží na tvém počítači: prohlížeč s ní mluví přímo a',
+    localKeyStrong: 'přes naše servery nic neprochází',
+    localKeyAfter:
+      '. Když dotaz selže, většinou je potřeba službě povolit odpovídat webovým stránkám (proměnná',
+    localKeyEnd: 'u Ollamy).',
+    keysCleared: 'Klíče z tohoto prohlížeče smazány.',
+    clearKeys: 'Smazat všechny mé klíče z tohoto prohlížeče',
+    otherService: 'Jiná služba',
+    removeProvider: 'Odebrat {nom}',
+    customName: 'Název',
+    customUrl: 'Adresa API',
+    customUrlHint: 'Základní adresa kompatibilní s OpenAI, bez „/chat/completions“.',
     customAdd: 'Přidat',
+    addOpenAiService: 'Přidat službu kompatibilní s OpenAI',
+    badAddress: 'Neplatná adresa.',
+    badAddressHint: 'Například: https://api.groq.com/openai/v1',
+    defaultCustomName: 'Služba kompatibilní s OpenAI',
+    groupFree: 'Zdarma',
+    groupAccount: 'S vlastním účtem',
+    noKeyNeeded: 'bez klíče',
+    freeKey: 'klíč zdarma',
+    someModelsFree: 'částečně zdarma',
+    getKey: 'Vytvořit klíč u {fournisseur} ↗',
+    mayLog: 'Bezplatné dotazy si tento poskytovatel může uchovávat.',
+    nonCommercial: 'Zdarma jen pro nekomerční použití.',
+    keyIsBilled: 'Bez klíče zdarma. Když klíč zadáš, používání se účtuje.',
+    emptyAnswer: 'Model nic neodpověděl. Zkus to znovu, nebo v nastavení asistenta vyber jiný.',
+    freeLimit:
+      'Bezplatný limit této služby je vyčerpán. Vyber jiného bezplatného poskytovatele, nebo to zkus později.',
+    cutShort: 'Odpověď skončila předčasně.',
+    gameTitle: 'Rozbor partie od AI',
+    gameInvite: 'AI projde tvou partii podle analýzy enginu: co ji rozhodlo a na čem pracovat.',
+    gameConnect: 'Připojit AI',
+    gameStart: 'Rozebrat partii',
+    gameWarning: 'Napsala to AI, může se mýlit. Rozhodující jsou čísla enginu.',
+    gameSettings: 'Nastavení asistenta AI',
+    askHabit: 'Která chyba se opakuje?',
+    askTraining: 'Na čem mám tento týden pracovat?',
   },
 
   commentary: {
@@ -1426,6 +1689,8 @@ export const cs: Traduction = {
     phase: 'Fáze partie',
     allPhases: 'Vše',
     middlegameShort: 'Střední hra',
+    spokenPrinciple: '{regle} {pourquoi} Výjimka: {sauf}',
+    spokenMemo: '{rang}. {question} {comment}',
     practise: 'Vyzkoušet v praxi',
     practiseHint:
       'Přečtená zásada nic nezmění; zásada použitá dvacetkrát za sebou změní všechno. Proto výukové partie předem oznamují téma.',
@@ -1749,6 +2014,48 @@ export const cs: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Základní maty',
+        texte:
+          'Jak zmatit osamělého krále: dámou, věží, dvěma věžemi, dvěma střelci a nakonec střelcem a jezdcem, což jediné chce skutečnou metodu. Bez těchto technik je zisk materiálu k ničemu.',
+      },
+      pawn: {
+        nom: 'Pěšcové koncovky',
+        texte:
+          'Jen králové a pěšci. Na pohled nejjednodušší, ve skutečnosti nejnemilosrdnější: jediný nepřesný tah promění výhru v remízu. Tady se učí opozice a pravidlo čtverce.',
+      },
+      bishop: {
+        nom: 'Střelcové koncovky',
+        texte:
+          'Střelec je silný v otevřených pozicích, ale ovládá jen polovinu polí. Odtud past střelce špatné barvy, která z koncovek s pěšcem navíc dělá remízu.',
+      },
+      knight: {
+        nom: 'Jezdcové koncovky',
+        texte:
+          'Jezdec je pomalý: přes šachovnici potřebuje několik tahů. V těchto koncovkách záleží na postavení krále mnohem víc než na jezdci.',
+      },
+      'knight-bishop': {
+        nom: 'Střelec proti jezdci',
+        texte:
+          'Klasický souboj. Otevřená pozice a pěšci na obou křídlech: vládne střelec. Uzavřená pozice a zablokovaní pěšci: navrch má jezdec.',
+      },
+      'rook-pawn': {
+        nom: 'Věžové koncovky s pěšci',
+        texte:
+          'V praxi zdaleka nejčastější. Lucena, Philidor, věž za volným pěšcem: pár klíčových pozic stačí k záchraně nebo výhře stovek partií.',
+      },
+      'rook-pieces': {
+        nom: 'Věž proti figurám',
+        texte:
+          'Věž proti střelci, proti jezdci, proti dvěma lehkým figurám. Nevyrovnaný materiál, kde počítání bodů skoro nic neříká.',
+      },
+      queen: {
+        nom: 'Dámské koncovky',
+        texte:
+          'Dáma dává šach za šachem: tyhle koncovky se hrají na ostří nože, mezi vynucenou výhrou a věčným šachem.',
+      },
+    },
     configurations: 'Konfigurace: {n}',
     solvedOf: 'Vyřešeno: {n} / {total}',
     drawHeld: 'Remíza udržena!',
@@ -1847,6 +2154,8 @@ export const cs: Traduction = {
 
   stakes: {
     listenStakes: 'Poslechnout, oč jde: {nom}',
+    spoken:
+      '{nom}. {idee} Struktura: {structure} Plán bílého: {planBlancs} Plán černého: {planNoirs} Past: {piege}',
     forWhite: 'za bílého',
     forBlack: 'za černého',
     whitePlan: 'Plán bílého',
@@ -1890,6 +2199,28 @@ export const cs: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Křídelní zahájení',
+        texte: 'Vše, co není 1.e4 ani 1.d4 d5: anglická, Rétiho, holandská, Benoni.',
+      },
+      B: {
+        nom: 'Polootevřené hry',
+        texte: '1.e4 a odpověď jiná než 1…e5: sicilská, Caro-Kann, Pircova, skandinávská.',
+      },
+      C: {
+        nom: 'Otevřené hry a francouzská',
+        texte: '1.e4 e5: španělská, italská, královský gambit a k tomu francouzská obrana.',
+      },
+      D: {
+        nom: 'Zavřené hry a Grünfeldova',
+        texte: '1.d4 d5: dámský gambit s nesčetnými větvemi a k tomu Grünfeldova obrana.',
+      },
+      E: {
+        nom: 'Indické obrany',
+        texte: '1.d4 Jf6 bez 2…d5: Nimcovičova, dámská indická, královská indická, katalánská.',
+      },
+    },
     englishName: 'Anglický název: {nom}',
     movesCount: 'tahů: {n}',
     movesCountOne: 'tahů: {n}',
@@ -1934,6 +2265,104 @@ export const cs: Traduction = {
     footer:
       'Partie: {parties} · tah {coup} z {total} pokrytých · druhé procento je výsledek strany na tahu, remíza se počítá za půl bodu.',
     masterGames: 'Partie mistrů',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Figury a jejich cesty',
+      objectif: 'Táhnout každou figurou a poznat mat.',
+    },
+    c2: {
+      titre: 'Nic nenechat viset',
+      objectif: 'Před každým tahem zkontrolovat, co může soupeř vzít.',
+    },
+    c3: {
+      titre: 'Vyvést figury',
+      objectif: 'Vývin, rošáda, centrum, přesně v tomto pořadí.',
+    },
+    c4: {
+      titre: 'Vidlička a vazba',
+      objectif: 'Vidět dva motivy, které vyhrávají nejvíc partií.',
+    },
+    c5: {
+      titre: 'Dotáhnout vyhranou partii',
+      objectif: 'Dát mat dámou, pak věží. Bez váhání.',
+    },
+    c6: {
+      titre: 'Ustát útok',
+      objectif: 'Žádná panika: ubránit se a pak udeřit v centru.',
+    },
+    c7: {
+      titre: 'Počítat materiál',
+      objectif: 'Vědět, jestli je výměna dobrá, ještě než k ní dojde.',
+    },
+    c8: {
+      titre: 'Vlastní zahájení',
+      objectif: 'Zahrát prvních osm tahů bez přemýšlení, oběma barvami.',
+    },
+    c9: {
+      titre: 'Přijmout, nebo odmítnout gambit',
+      objectif: 'Zvážit nabízeného pěšce proti času, který stojí.',
+    },
+    c10: {
+      titre: 'Pěšcové koncovky',
+      objectif: 'Vyhrát koncovku, kterou všichni prohrávají: králové a pěšci.',
+    },
+    c11: {
+      titre: 'Plán, ne tah',
+      objectif: 'Vybrat slabinu v soupeřově táboře a zahrát tři tahy k ní.',
+    },
+    c12: {
+      titre: 'Bez záchranné sítě',
+      objectif: 'Celá partie bez nápověd a bez komentáře. Jen ty.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'První krok',
+      condition: 'Dokončit kapitolu 1',
+    },
+    'sans-faute': {
+      nom: 'Bez chyby',
+      condition: 'Získat tři hvězdy v jedné kapitole',
+    },
+    triplette: {
+      nom: 'Hattrick',
+      condition: 'Tři hvězdy ve třech kapitolách',
+    },
+    tacticien: {
+      nom: 'Taktické oko',
+      condition: 'Vyřešit 25 úloh kariéry',
+    },
+    erudit: {
+      nom: 'Učenost',
+      condition: 'Projít všech dvanáct lekcí kariéry',
+    },
+    revanche: {
+      nom: 'Odveta',
+      condition: 'Vyhrát po třech prohrách v řadě',
+    },
+    expeditif: {
+      nom: 'Expres',
+      condition: 'Vyhrát partii za méně než 25 tahů',
+    },
+    chirurgien: {
+      nom: 'Pevná ruka',
+      condition: 'Vyhrát duel bez pomoci',
+    },
+    'mi-chemin': {
+      nom: 'V půli cesty',
+      condition: 'Dojít do kapitoly 7',
+    },
+    'sans-filet': {
+      nom: 'Bez záchranné sítě',
+      condition: 'Dokončit kapitolu 12',
+    },
+    couronne: {
+      nom: 'Koruna',
+      condition: 'Dokončit celou kariéru',
+    },
   },
 
   career: {
@@ -2259,7 +2688,7 @@ export const cs: Traduction = {
     effectsHigh: 'Efektní',
     effectsLow: 'Výkon',
     effectsDetail:
-      'Efektní: sklo, stíny, záře a odrazy. Výkon: vše vypnuto, stejná aplikace, jen lehčí.',
+      'Efektní režim: stíny, odlesky a kontaktní stíny ve 3D. Úsporný režim: to vše vypnuto, stejná aplikace, jen střídmější a mnohem lehčí.',
     sound: 'Zvuk',
     soundEffects: 'Zvukové efekty',
     soundEffectsHint: 'Jiný zvuk pro tah, braní a šach.',
@@ -2890,6 +3319,7 @@ export const cs: Traduction = {
   },
 
   quests: {
+    column: 'Vystoupat osm polí',
     left: 'Dnes ti zbývá úkolů: {n}.',
     leftOne: 'Dnes ti zbývá {n} úkol.',
     doneToast: 'Body: +{xp}',
@@ -3047,27 +3477,210 @@ export const cs: Traduction = {
   motifs: {
     hangingPiece: {
       name: 'Visící figura',
+      definition:
+        'Napadená figura, která není dost bráněná: soupeř ji může vzít a získat materiál.',
     },
     fork: {
       name: 'Vidlička',
+      definition:
+        'Jedna figura napadne dva nebo víc cílů najednou. Zachránit jde jen jeden, takže druhý padne.',
     },
     pin: {
       name: 'Vazba',
+      definition:
+        'Figura se nemůže hnout, aniž by odkryla cennější za sebou. Je-li za ní král, podle pravidel nesmí táhnout vůbec.',
     },
     skewer: {
       name: 'Rentgen',
+      definition: 'Opak vazby: cenná figura stojí vpředu. Musí utéct a tím opustí tu za sebou.',
+    },
+    discoveredAttack: {
+      name: 'Odtažný útok',
+      definition:
+        'Jedna figura odtáhne a uvolní linii druhé, která náhle udeří na cíl. Z jednoho tahu vzniknou dvě hrozby.',
+    },
+    doubleCheck: {
+      name: 'Dvojitý šach',
+      definition: 'Dvě figury dávají šach zároveň. Žádné zakrytí nepomůže: král musí táhnout.',
+    },
+    removingTheDefender: {
+      name: 'Odstranění obránce',
+      definition: 'Sebereš nebo zaženeš figuru, která brání cíl, a ten dalším tahem padne.',
+    },
+    overloadedPiece: {
+      name: 'Přetížená figura',
+      definition:
+        'Jedna figura sama zvládá dvě obranné práce. Odlákej ji od jedné a druhá se zhroutí.',
+    },
+    trappedPiece: {
+      name: 'Chycená figura',
+      definition:
+        'Napadená figura, které nezbylo bezpečné pole: je ztracená, i když ji ještě nikdo nevzal.',
     },
     backRankMate: {
       name: 'Mat na poslední řadě',
+      definition:
+        'Král po rošádě je na poslední řadě zavřený vlastními pěšci. Věž nebo dáma, která na tu řadu dorazí, dá mat.',
+    },
+    smotheredMate: {
+      name: 'Dušený mat',
+      definition:
+        'Král je zcela obklopen vlastními figurami; mat mu pak může dát jen jezdec, protože jediný je přeskočí.',
+    },
+    mateIn1: {
+      name: 'Mat jedním tahem',
+      definition: 'Jediný tah ukončí partii.',
+    },
+    mateIn2: {
+      name: 'Mat druhým tahem',
+      definition: 'Vynucený mat dvěma tahy, ať soupeř odpoví cokoli.',
+    },
+    mateIn3: {
+      name: 'Mat třetím tahem',
+      definition: 'Vynucený mat třemi tahy: žádná obrana ho nezadrží.',
+    },
+    mateThreat: {
+      name: 'Hrozba matu',
+      definition: 'Když se nic neudělá, příštím tahem přijde mat.',
     },
     sacrifice: {
       name: 'Oběť',
+      definition:
+        'Materiál se dává záměrně, aby přinesl něco jiného: útok, otevřenou linii, odkrytého krále.',
     },
     promotion: {
       name: 'Proměna',
+      definition:
+        'Pěšec, který dojde na poslední řadu, se promění v jinou figuru, skoro vždy v dámu.',
+    },
+    underPromotion: {
+      name: 'Slabá proměna',
+      definition:
+        'Proměna v něco jiného než dámu: často v jezdce kvůli rozhodujícímu šachu, nebo ve věž, aby nevznikl pat.',
+    },
+    enPassant: {
+      name: 'Braní mimochodem',
+      definition:
+        'Pěšce, který postoupil o dvě pole, může soupeřův pěšec vzít, jako by postoupil jen o jedno, ale jen hned dalším tahem.',
+    },
+    passedPawn: {
+      name: 'Volný pěšec',
+      definition:
+        'Pěšec, kterého nezastaví žádný soupeřův pěšec ani na jeho sloupci, ani na sousedních. V koncovce má cenu zlata.',
+    },
+    protectedPassedPawn: {
+      name: 'Krytý volný pěšec',
+      definition:
+        'Volný pěšec podepřený jiným pěšcem: soupeř ho ani králem nezablokuje, aniž by prohrál.',
+    },
+    isolatedPawn: {
+      name: 'Izolovaný pěšec',
+      definition:
+        'Pěšec bez souseda na vedlejších sloupcích: žádný pěšec ho neubrání, takže musí figura.',
+    },
+    doubledPawns: {
+      name: 'Zdvojení pěšci',
+      definition: 'Dva pěšci na jednom sloupci: překážejí si, špatně postupují a hůř brání.',
+    },
+    backwardPawn: {
+      name: 'Opožděný pěšec',
+      definition:
+        'Pěšec, který zůstal pozadu, sousedé ho už nepodepřou a pole před ním ovládá soupeř.',
+    },
+    outpost: {
+      name: 'Předsunuté pole',
+      definition:
+        'Pole vpředu, bráněné pěšcem, na které nemůže zaútočit žádný soupeřův pěšec. Jezdec je tam skoro nedotknutelný.',
+    },
+    bishopPair: {
+      name: 'Dvojice střelců',
+      definition:
+        'Mít oba střelce, když soupeř má jen jednoho: pokryjí všechna pole a v otevřené pozici jsou obávaní.',
+    },
+    badBishop: {
+      name: 'Špatný střelec',
+      definition: 'Střelec zavřený vlastními pěšci, kteří stojí na polích jeho barvy.',
+    },
+    openFile: {
+      name: 'Otevřený sloupec',
+      definition: 'Sloupec bez jediného pěšce: dálnice věží, kterou vnikají do soupeřova tábora.',
+    },
+    semiOpenFile: {
+      name: 'Polootevřený sloupec',
+      definition: 'Sloupec bez tvého pěšce, ale se soupeřovým: cíl k útoku.',
+    },
+    seventhRank: {
+      name: 'Věž na sedmé řadě',
+      definition:
+        'Věž na 7. řadě (pro černého na 2.) sbírá pěšce a zavírá krále. Dvě věže tam často vyhrají samy.',
+    },
+    exposedKing: {
+      name: 'Odkrytý král',
+      definition: 'Král bez štítu pěšců, kolem pole ovládaná soupeřem: útok je na cestě.',
+    },
+    kingSafety: {
+      name: 'Bezpečí krále',
+      definition: 'Král po rošádě, chráněný svými pěšci, daleko od otevřených linií.',
+    },
+    development: {
+      name: 'Zaostalý vývin',
+      definition:
+        'Figury, které ještě stojí na výchozích polích. Každý tah v zahájení by měl vyvést novou.',
+    },
+    centreControl: {
+      name: 'Ovládání centra',
+      definition:
+        'Čtyři středová pole: kdo je drží, řídí partii, protože odtud figury působí na všechny strany.',
+    },
+    oppositeCastling: {
+      name: 'Opačné rošády',
+      definition:
+        'Králové udělali rošádu na opačné strany: každý může hnát pěšce na cizího krále, aniž odkryje svého. Partie jsou pak velmi ostré.',
+    },
+    fianchetto: {
+      name: 'Fianchetto',
+      definition:
+        'Střelec vyvinutý na b2/g2 (nebo b7/g7) za postoupeným pěšcem, který ovládá dlouhou diagonálu.',
+    },
+    opposition: {
+      name: 'Opozice',
+      definition:
+        'V pěšcových koncovkách stojí králové proti sobě přes jedno pole. Kdo není na tahu, získává prostor, a to často rozhodne celou partii.',
+    },
+    rookBehindPasser: {
+      name: 'Věž za volným pěšcem',
+      definition:
+        'Tarraschovo pravidlo: věže patří za volné pěšce, za vlastní, aby je tlačily, za soupeřovy, aby je brzdily.',
+    },
+    wrongBishop: {
+      name: 'Střelec špatné barvy',
+      definition:
+        'S krajním pěšcem (sloupec a nebo h) a střelcem, který neovládá pole proměny, je koncovka remízová i s pěšcem navíc.',
+    },
+    kingActivity: {
+      name: 'Aktivní král',
+      definition:
+        'V koncovce se král stává útočnou figurou. Dostat ho do centra má často větší cenu než pěšec.',
     },
     zugzwang: {
       name: 'Zugzwang',
+      definition:
+        'Musíš táhnout, i když každý tah pozici zhorší. Vynechat tah by tě zachránilo, jenže to se nesmí.',
+    },
+    blockade: {
+      name: 'Blokáda',
+      definition:
+        'Postavit figuru přímo před soupeřova volného pěšce a zastavit ho. Nejlepší blokér je jezdec.',
+    },
+    spaceAdvantage: {
+      name: 'Prostorová převaha',
+      definition:
+        'Ovládat víc polí než soupeř: jeho figury si šlapou na nohy, tvoje mohou manévrovat.',
+    },
+    xRayAttack: {
+      name: 'Rentgenový útok',
+      definition:
+        'Dalekonosná figura působí skrz jinou: hrozba už existuje, ještě než se linie uvolní.',
     },
   },
 
@@ -3118,6 +3731,86 @@ export const cs: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Můžu si to vzít?',
+      contre:
+        'Nech mu materiál, který dalším tahem dostaneš zpátky: skočí na to skoro pokaždé. A vyvíjej figury, zatímco on sbírá, protože právě na to zapomíná.',
+      lore1:
+        'První řezba série a jediná, která se nikdy nepřepracovala. Lipové dřevo nese stopy dláta, uši jsou na ten krk moc velké a celé se to naklání dopředu. Sochař nic neopravil: právě z té nerovnováhy pochází výraz někoho, kdo chce dál.',
+      lore2:
+        'Na šachovnici je to někdo, kdo vidí figuru k braní a vezme ji. Ne z chamtivosti, z důvěry. Ještě neví, že tam figura může stát schválně. Je to soupeř tvých prvních partií a bude se učit zároveň s tebou.',
+      name: 'Pip',
+      blurb: 'Učí se spolu s tebou. Rád bere figury, i když by neměl.',
+    },
+    prudent: {
+      devise: 'Až po vás.',
+      contre:
+        'Nedávej mu výměny, na které čeká: nech si figury, ber prostor a otevři druhou frontu. Jeho pevnost drží, dokud má bránit jen jedno místo.',
+      lore1:
+        'Vytesaný z modrošedé žuly, která přezimovala venku; mech v prohlubních zůstal. Železné pláty na krku nikdy k ničemu nebyly, protože tak daleko se nic nedostalo.',
+      lore2:
+        'Brzy udělá rošádu, mění, kdykoli to jde, a odmítá vše, co vypadá riskantně. S Hradbou se neprohrává kvůli kombinaci, ale z vyčerpání, po čtyřiceti tazích hledání skuliny, která tam nebyla.',
+      name: 'Hradba',
+      blurb: 'Pevný a trpělivý. Brzy rošáduje, ochotně mění a neriskuje.',
+    },
+    fonceur: {
+      devise: 'To se uvidí potom.',
+      contre:
+        'Neustupuj před postupujícími pěšci: každý vysunutý pěšec se už bránit nevrátí. Vyměň mu útočníky, drž centrum a z jeho náporu bude řada slabin.',
+      lore1:
+        'Odlitý příliš horký, zchlazený příliš rychle. Bronz při tuhnutí popraskal a trhlinami dodnes prochází světlo. Sochař si zmetek nechal: žádný pozdější neměl ten pohyb, uši dozadu, nozdry rozšířené, už dávno pryč.',
+      lore2:
+        'Žene pěšce na tvého krále a neptá se, co nechává za sebou. Často to vyjde, protože rychlý útok málokdy narazí na hotovou obranu. Když to nevyjde, nemá už žádnou pozici.',
+      name: 'Žár',
+      blurb: 'Nejdřív útočí, pak přemýšlí. Žene pěšce na tvého krále a neohlíží se.',
+    },
+    tacticien: {
+      devise: 'Vidíš, co zůstalo viset?',
+      contre:
+        'Stačí jedna zásada: po každém jeho tahu se podívej, co visí a co na co míří. On trhliny nedělá, on je sbírá.',
+      lore1:
+        'Matný křišťál řezaný do čistých plošek. Jediná prasklina prochází celým krkem: vznikla ve formě, nikdo ji neplánoval, a je to první, na co se člověk podívá.',
+      lore2:
+        'Nesnaží se stavět figury lépe, čeká. Nebráněná figura, dvě figury na stejné diagonále, král, který táhl jednou zbytečně: najde to, a dřív než ty. Zdravé pozici nemá co říct; živí ho nepořádek.',
+      name: 'Blesk',
+      blurb: 'Všude vidí kombinace. Nech figuru viset a budeš litovat.',
+    },
+    positionnel: {
+      devise: 'Není kam spěchat.',
+      contre:
+        'Nenech ho v klidu uklízet. Brzy zaber prostor a vytvoř nerovnováhu, než dokončí vývin: v pozicích, které se nedají srovnat, hraje špatně.',
+      lore1:
+        'Patinovaná mosaz a tmavý palisandr, postavené podle olovnice. Na boku krku je vyrytá větrná růžice; ukazuje směr, kterého se v soše nic nedrží. Je to přístroj, ne poutník.',
+      lore2:
+        'Nezaútočí na tebe. Zlepší jednu figuru, pak další, pak obsadí pole, jehož smysl nevidíš. O třicet tahů později budeš hledat tah a žádný nebude.',
+      name: 'Kompas',
+      blurb: 'Hraje pomalu, zlepšuje figury jednu po druhé a nenápadně tě udusí.',
+    },
+    gambiteur: {
+      devise: 'Jen si vezmi.',
+      contre:
+        'Přijmout můžeš, s jednou podmínkou: vrať materiál, jakmile začne stát tempa. Pěšec navíc nemá cenu proti třem vyvinutým figurám a otevřenému sloupci na tvého krále.',
+      lore1:
+        'Zakouřená pryskyřice, litá dvakrát: obrys se zdvojuje, barva se o vlásek posouvá a týl se rozpouští ve vzduchu. Nikdo nikdy nedokázal přesně říct, kde ten předmět končí, ani automatický ořez.',
+      lore2:
+        'V zahájení nabídne pěšce, někdy figuru. Není to štědrost: kupuje si otevřené linie a dvě tempa a ví, co s nimi. Odmítnout bývá správné. Málokdo to udělá.',
+      name: 'Přelud',
+      blurb: 'V zahájení nabízí materiál, aby otevřel linie. Přijmi na vlastní riziko.',
+    },
+    machine: {
+      devise: 'Není co dodat.',
+      contre:
+        'Není tu žádná slabina stylu k využití, a o to právě jde: sniž úroveň, když chceš vyhrát, nech ji nahoře, když chceš vědět, jak na tom jsi. Prohra s Orákulem o tobě nic neříká.',
+      lore1:
+        'Leštěný obsidián bez žilek a bez stopy nástroje. Jediný ze série hledí přímo před sebe a jediný je přesně souměrný: z žádného úhlu není lichotivější než z jiného.',
+      lore2:
+        'Žádné sklony, žádné záliby, žádné špatné dny. Hraje nejlepší tah, který engine najde, nic víc a nic míň, a proti tobě stejně jako proti komukoli. Ostatních šest bylo přibrzděno, aby se ti trochu podobali. Tenhle ne.',
+      name: 'Orákulum',
+      blurb: 'Žádný styl, žádné slitování. Pokaždé nejlepší tah. Hodně štěstí.',
+    },
+  },
+
   niveaux: {
     debutant: 'Začátečník',
     apprenti: 'Učedník',
@@ -3160,6 +3853,154 @@ export const cs: Traduction = {
     quiet: {
       attire: 'hrát tiché tahy',
       repousse: 'nikdy nehrát v klidu',
+    },
+  },
+
+  glossaire: {
+    cadence: {
+      name: 'Časová kontrola',
+      definition:
+        'Čas, který má každý hráč. Píše se dvěma čísly: **„3 | 2“ znamená 3 minuty na začátek a 2 sekundy navíc na hodiny za každý zahraný tah**. Jediné číslo, „5 min“, znamená, že se nic nevrací: spadne praporek a partie je prohraná, i s dámou navíc. Časová kontrola určuje také kategorii partie a každá má vlastní rating: bullet pod 3 minuty, blitz do 10, rapid do 60, dál klasické. Pomalou hrou se zlepšuješ mnohem rychleji.',
+    },
+    increment: {
+      name: 'Přídavek',
+      definition:
+        'Sekundy, které se s každým tahem vracejí, druhé číslo časové kontroly. Mají přesný účel: neprohrát na čas vyhranou pozici jen proto, že chybí pár sekund na poslední samozřejmé tahy. S přídavkem 2 sekundy ti partie o třiceti tazích cestou vrátí minutu.',
+    },
+    roque: {
+      name: 'Rošáda',
+      definition:
+        'Jediný tah, který přesune dvě figury najednou: král udělá dva kroky k věži a ta ho přeskočí. Ani jeden předtím nesměl táhnout, pole mezi nimi musí být prázdná a král nesmí být v šachu ani přecházet přes napadené pole. Malá rošáda na královském křídle, velká na dámském.',
+    },
+    'prise-en-passant': {
+      name: 'Braní mimochodem',
+      definition:
+        'Když pěšec postoupí o dvě pole a stane vedle soupeřova pěšce, může ho ten vzít, jako by postoupil jen o jedno. Vzít se musí **okamžitě**, hned dalším tahem, jinak právo zaniká. Na tohle pravidlo začátečníci zapomínají nejčastěji.',
+    },
+    promotion: {
+      name: 'Proměna',
+      definition:
+        'Pěšec, který dojde na poslední řadu, se povinně změní v dámu, věž, střelce nebo jezdce, podle tvé volby a bez ohledu na už vzaté figury. Skoro každý bere dámu; jediná další občas užitečná volba je jezdec, protože dělá tahy, které dáma neumí.',
+    },
+    'echec-et-mat': {
+      name: 'Mat',
+      definition:
+        'Král je napaden a žádný povolený tah to nenapraví: nemůže utéct, vzít útočníka ani se zakrýt. Partie okamžitě končí. To je jediný cíl hry, všechno ostatní jsou prostředky.',
+    },
+    pat: {
+      name: 'Pat',
+      definition:
+        'Strana na tahu **nemá žádný povolený tah**, ale její král není v šachu. Partie je remíza, ať je rozdíl v materiálu jakýkoli. Klasické zklamání začátečníka s dámou navíc: pat je záchranné lano toho, kdo prohrává.',
+    },
+    'nulle-par-repetition': {
+      name: 'Remíza opakováním',
+      definition:
+        'Stejná pozice, se stejným hráčem na tahu a stejnými právy na rošádu, nastane potřetí: remíza. Často věčným šachem, kdy jedna strana šachuje bez konce, protože jinak by prohrála.',
+    },
+    'regle-des-cinquante': {
+      name: 'Pravidlo padesáti tahů',
+      definition:
+        'Padesát tahů každé strany bez braní a bez tahu pěšcem: remíza. Pravidlo brání tomu, aby se koncovka, kterou nikdo neumí vyhrát, táhla věčně.',
+    },
+    'valeur-des-pieces': {
+      name: 'Hodnota figur',
+      definition:
+        'Obecné měřítko: pěšec 1, jezdec a střelec 3, věž 5, dáma 9. Král cenu nemá, protože ho nejde vyměnit. Ta čísla jsou užitečný odhad, ne pravda: dobře postavený jezdec má často větší cenu než zavřená věž.',
+    },
+    'paire-de-fous': {
+      name: 'Dvojice střelců',
+      definition:
+        'Mít oba střelce, když soupeř má jen jednoho. Každý střelec vidí jen pole jedné barvy; společně pokryjí celou šachovnici. Výhoda se počítá asi za půl pěšce, v otevřené pozici víc.',
+    },
+    'mauvais-fou': {
+      name: 'Špatný střelec',
+      definition:
+        'Střelec, jehož vlastní pěšci stojí na polích jeho barvy. Nemůže je bránit ani se přes ně dostat: figura zaplacená třemi body, která teď stojí za jeden. V koncovce střelec špatné barvy zremizuje pozice s pěšcem navíc.',
+    },
+    qualite: {
+      name: 'Kvalita',
+      definition:
+        'Rozdíl mezi věží a lehkou figurou, asi dva pěšci. „Získat kvalitu“ znamená vzít věž za střelce nebo jezdce. „Obětovat kvalitu“ se dělá záměrně, výměnou za lepší pozici.',
+    },
+    'pion-passe': {
+      name: 'Volný pěšec',
+      definition:
+        'Pěšec, kterého už žádný soupeřův pěšec nezastaví ani na jeho sloupci, ani na dvou vedlejších. Hrozí proměnou, a tak ho soupeř musí hlídat. V koncovce často rozhodne právě on.',
+    },
+    'pions-doubles': {
+      name: 'Zdvojení pěšci',
+      definition:
+        'Dva pěšci jedné strany na stejném sloupci, následek braní. Nemohou se bránit navzájem a špatně postupují. Vada je skutečná, ale málokdy rozhodující: otevřený sloupec, který k tomu patří, ji často vynahradí.',
+    },
+    'pion-isole': {
+      name: 'Izolovaný pěšec',
+      definition:
+        'Pěšec bez souseda na vedlejších sloupcích: žádný pěšec ho už nikdy neubrání. V koncovce slabina, ale prostor a pole, která dává ve střední hře, z něj dělají zbraň pro toho, kdo umí útočit.',
+    },
+    ouverture: {
+      name: 'Zahájení',
+      definition:
+        'Prvních deset až patnáct tahů, kdy se spíš než počítat drží tři zásady: obsadit centrum, vyvést figury, dát krále do bezpečí. Zahájení mají jména, protože se studují celá staletí.',
+    },
+    developpement: {
+      name: 'Vývin',
+      definition:
+        'Dostat figury z výchozích polí tam, kde něco dělají. Figura, která zůstala vzadu, se nepočítá, i když na šachovnici je. Ztrácet čas v zahájení znamená hrát třemi figurami proti pěti.',
+    },
+    'milieu-de-partie': {
+      name: 'Střední hra',
+      definition:
+        'Fáze, kde končí teorie a plány musíš hledat sám. Odehrává se tu skoro všechna taktika a začátečník tu nejvíc těží z řešení úloh.',
+    },
+    finale: {
+      name: 'Koncovka',
+      definition:
+        'Figur zbývá málo a král přestává být terčem: stává se silnou figurou, která jde do centra. Pravidla střední hry se obracejí: přesnost nahrazuje iniciativu.',
+    },
+    transposition: {
+      name: 'Převedení',
+      definition:
+        'Dojít do známé pozice jiným pořadím tahů než obvykle. Proto se zahájení pozná podle dosažené pozice, nikdy podle sledu tahů.',
+    },
+    evaluation: {
+      name: 'Hodnocení',
+      definition:
+        'Známka od enginu počítaná v pěšcích: +1.0 znamená „bílý je na tom, jako by měl pěšce navíc“. Kladné je pro bílého, záporné pro černého. „M3“ ohlašuje mat třemi tahy. Rozdíl pod půl pěšce nic neznamená.',
+    },
+    centipion: {
+      name: 'Centipěšec',
+      definition:
+        'Setina pěšce, vnitřní jednotka enginů. „Průměrná ztráta 40 centipěšců“ znamená, že každý tah stál v průměru čtyři desetiny pěšce proti tomu nejlepšímu.',
+    },
+    precision: {
+      name: 'Přesnost',
+      definition:
+        'Procento, které shrnuje partii: jak blízko byly zahrané tahy těm nejlepším. Počítá se ze šancí na výhru, ne z holého hodnocení: ztratit pěšce ve vyhrané pozici není totéž jako v rovné.',
+    },
+    elo: {
+      name: 'Elo',
+      definition:
+        'Výkonnost hráčů. Výhra nad silnějším přinese hodně, prohra se slabším stojí stejně tolik. Začátečník má kolem 400 až 800, klubový hráč kolem 1600, velmistr přes 2500.',
+    },
+    'glicko-2': {
+      name: 'Glicko-2',
+      definition:
+        'Jemnější verze Ela, která sleduje i **nejistotu** o tvé úrovni. Po delší pauze se rating hýbe rychleji: systém ví, že tě zná hůř. Tady se používá právě on.',
+    },
+    zugzwang: {
+      name: 'Zugzwang',
+      definition:
+        'Situace, kdy musíš táhnout, i když každý tah pozici zhorší: vynecháním tahu by se ztratilo míň, jenže to pravidla zakazují. V koncovce častý, a často je to právě ten mechanismus, kterým se vyhrává.',
+    },
+    initiative: {
+      name: 'Iniciativa',
+      definition:
+        'Vést partii: nutit soupeře odpovídat na tvoje hrozby, místo aby rozvíjel svoje. V materiálu se nepočítá, ale často se v něj promění.',
+    },
+    tempo: {
+      name: 'Tempo',
+      definition:
+        'Tah chápaný jako jednotka času. „Získat tempo“ znamená postoupit ve své hře a soupeře přinutit k tahu, který ho dál neposune, třeba napadnout figuru a přitom vyvinout vlastní.',
     },
   },
 
@@ -3419,6 +4260,211 @@ export const cs: Traduction = {
     },
   },
 
+  positions: {
+    roque: {
+      legende:
+        'Malá rošáda bílého: král jde z e1 na g1 a věž z h1 ho přeskočí na f1. Jeden tah, dvě figury.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Černý pěšec právě postoupil o dvě pole, aby proklouzl kolem bílého. Bílý pěšec ho přesto vezme a stane na přeskočeném poli, jako by černý postoupil jen o jedno.',
+    },
+    promotion: {
+      legende:
+        'Pěšec dojde na poslední řadu a promění se. Skoro vždy v dámu, ale volba je na tobě a někdy vyhrává jen jezdec.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Mat na poslední řadě: černého krále zavřeli vlastní pěšci, věž dorazí na osmou řadu a není úniku, zakrytí ani braní.',
+    },
+    pat: {
+      legende:
+        'Černý je na tahu a nemá žádný povolený tah, a přece jeho král není v šachu. Remíza: bílá dáma se o výhru připravila sama.',
+    },
+    'pion-passe': {
+      legende:
+        'Žádný černý pěšec ho už nezastaví: ani před ním, ani na vedlejších sloupcích. Cesta k proměně je volná, a proto je v koncovce tak cenný.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dva pěšci na stejném sloupci: zadní předního nikdy neubrání a jdou jeden za druhým. Běžná cena za braní směrem do centra.',
+    },
+    'pion-isole': {
+      legende:
+        'Na vedlejších sloupcích není žádný vlastní pěšec: nikdo ho už neubrání. Bude to muset udělat figura, a ta, co brání, nedělá nic jiného.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Střelec chodí po světlých polích a jeho vlastní pěšci stojí na světlých polích před ním. Dívá se ven skrz vlastní mříže: půlku šachovnice mu zavřeli jeho lidé.',
+    },
+    zugzwang: {
+      legende:
+        'Černý neprohrává kvůli pozici, ale kvůli povinnosti táhnout: každý tah králem pustí bílého pěšce dál. Kdyby mohl tah vynechat, zachránil by se.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Jeden střelec na světlých polích, druhý na tmavých: neunikne jim žádné pole. Právě proto mají v otevřené pozici větší cenu než střelec a jezdec.',
+    },
+    fork: {
+      legende:
+        'Jedna figura, dva cíle najednou: jezdec dává šach králi a napadá věž. Král musí odpovědět a věž dalším tahem padne.',
+    },
+    pin: {
+      legende:
+        'Jezdec se už nemůže hnout: odkryl by vlastního krále. Zůstává stát nebráněný a útočit na něj můžeš v klidu.',
+    },
+    skewer: {
+      legende:
+        'Obrácená vazba: cenná figura je vpředu, musí uhnout ze šachu a to, co za sebou kryla, padne.',
+    },
+    discoveredAttack: {
+      legende:
+        'Jezdec uhne a odkryje věž, která dává šach. Využije toho a napadne dámu: na šach se musí odpovědět a dámu nemá kdo zachránit.',
+    },
+    doubleCheck: {
+      legende:
+        'Dvě figury dávají šach zároveň. Žádné braní ani zakrytí nevyřeší oba: král musí táhnout, ať to stojí cokoli.',
+    },
+    smotheredMate: {
+      legende:
+        'Krále zavřely vlastní figury a jezdec, jediný, kdo skáče, mu dá v rohu mat. Jezdce nemá co vzít.',
+    },
+    backRankMate: {
+      legende:
+        'Tři pěšci nikdy netáhli a král nemá okénko: věž dorazí na řadu a partie končí. Mezi začátečníky nejčastější mat.',
+    },
+    mateIn1: {
+      legende:
+        'Jeden tah a je konec. Hledání matů jedním tahem tě nejrychleji naučí vidět pole, která soupeřův král nemá.',
+    },
+    removingTheDefender: {
+      legende:
+        'Černá věž držela poslední řadu: vyměníš ji, jezdec bere zpátky a odejde z důležitého pole a druhá věž vnikne dovnitř. Nejde se po cíli, ale po tom, kdo ho hlídá.',
+    },
+    hangingPiece: {
+      legende:
+        'Na jezdce útočí střelec a nikdo ho nebrání: bere se zadarmo. Tenhle obraz hledej jako první, každý tah a na obou stranách.',
+    },
+    xRayAttack: {
+      legende:
+        'Dvě věže se na sebe dívají po sloupci: cokoli mezi ně vstoupí, bude napadeno z obou stran a útok figurou „projde“.',
+    },
+    underPromotion: {
+      legende:
+        'Proměna v jezdce místo v dámu: tady dává šach jen jezdec. Vzácné, ale právě kvůli takovým případům pravidlo nechává volbu.',
+    },
+    opposition: {
+      legende:
+        'Králové stojí proti sobě přes jedno pole a táhne černý: musí uhnout a bílý král postoupí. Opozice patří tomu, kdo není na tahu.',
+    },
+    fianchetto: {
+      legende:
+        'Střelec se usadí na dlouhé diagonále za pěšcem posunutým o jedno pole. Drží tam nejdelší linii šachovnice a hlídá vedle sebe krále po rošádě.',
+    },
+    outpost: {
+      legende:
+        'Jezdec v soupeřově táboře, krytý pěšcem, kterého žádný pěšec nevyžene. Má tam mnohem větší cenu než špatně postavená věž.',
+    },
+    openFile: {
+      legende:
+        'Na sloupci nezbyl žádný pěšec: věž vidí od jednoho konce ke druhému. Sem věže patří a často tudy vede cesta do soupeřova tábora.',
+    },
+    seventhRank: {
+      legende:
+        'Věž se usadí na řadě soupeřových pěšců: napadá všechny najednou a zavírá krále na poslední řadě. Věž na sedmé má často cenu pěšce.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Volný pěšec krytý jiným pěšcem: soupeřův král ho nemůže vzít ani opustit. Nejrozhodnější výhoda v pěšcových koncovkách.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Věž tlačí svého pěšce zezadu: jak pěšec postupuje, její dosah roste, zatímco soupeřova věž ho ztrácí. Tarraschovo pravidlo, a platí.',
+    },
+    backwardPawn: {
+      legende:
+        'Pěšec c3 zůstal za sousedy a nemůže postoupit, aniž by padl: žádný vlastní pěšec ho už neubrání. Pole před ním je darované předsunuté pole.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Mat',
+      texte:
+        'Král je napaden a žádný povolený tah to nenapraví: nemůže utéct, vzít útočníka ani se zakrýt. Partie okamžitě končí.',
+      terme: 'Mat',
+    },
+    stalemate: {
+      titre: 'Pat',
+      texte:
+        'Strana na tahu **nemá žádný povolený tah**, ale její král není v šachu: partie je remíza, ať je rozdíl v materiálu jakýkoli. Ve statistikách je to řádek, který stojí za sledování: pat je skoro vždy výhra, která na konci utekla, protože soupeřovu králi nezbylo pole.',
+      terme: 'Pat',
+    },
+    resigned: {
+      titre: 'Vzdání',
+      texte:
+        'Hráč uznal prohru a ukončil partii před matem. Mezi zkušenými je to nejčastější konec: když je pozice beznadějná, zbylých dvacet tahů nikoho nic nenaučí. **Vzdávat se moc brzy je naopak drahý zvyk**: spousta „prohraných“ pozic se proti stejně silnému soupeři ještě zachrání.',
+    },
+    timeout: {
+      titre: 'Vypršel čas',
+      texte:
+        'Praporek spadl. Partie je prohraná i s celou dámou navíc, ledaže soupeř nemá čím dát mat, pak je remíza. **Hodně proher na čas ve stejném sloupci znamená příliš krátké tempo pro tvůj způsob hry**, ne nedostatek rychlosti: čas se nezíská rychlejším hraním, ale menším váháním.',
+      terme: 'Časová kontrola',
+    },
+    draw: {
+      titre: 'Remíza',
+      texte:
+        'Nikdo nevyhrál: dohoda hráčů, stejná pozice potřetí, padesát tahů bez braní a bez tahu pěšcem, nebo málo materiálu na mat. Každá strana dostane půl bodu.',
+      terme: 'Remíza opakováním',
+    },
+    abandoned: {
+      titre: 'Soupeř odešel',
+      texte:
+        'Hráč odešel z partie, aniž ji dohrál, a čekací doba vypršela. Výsledek se řídí pozicí a pravidly: **není to tedy vždy výhra**, a proto tenhle řádek počítá partie a výhry zvlášť.',
+    },
+    aborted: {
+      titre: 'Zrušeno',
+      texte:
+        'Partie skončila dřív, než pořádně začala, s příliš málo tahy na to, aby se počítala. Nemá vliv na rating ani na skóre a je tu jen pro pořádek.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Méně než 30 sekund na celou partii. Je to spíš hra na zručnost než šachy: hraje se podle známých vzorů a rukou, nikdy výpočtem.',
+      terme: 'Časová kontrola',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Méně než 3 minuty na hráče. Už se nepočítá, poznává se: tohle tempo nejlíp odmění trénink úloh a nejhůř se v něm učí zahájení.',
+      terme: 'Časová kontrola',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Od 3 do 10 minut na hráče. Dost na plán, málo na jeho ověření. Online se hraje nejvíc a je v něm největší rozdíl mezi tím, co víš, a tím, co zahraješ.',
+      terme: 'Časová kontrola',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        'Od 10 do 60 minut na hráče. První tempo, kde je čas spočítat variantu do konce. **Tady se zlepšuješ nejrychleji**: v jedné partii je víc promyšlených rozhodnutí než v deseti bulletech.',
+      terme: 'Časová kontrola',
+    },
+    classical: {
+      titre: 'Klasické',
+      texte:
+        'Víc než hodina na hráče. Tempo turnajů naživo: partií je málo, ale každá se pak rozebírá variantu po variantě.',
+      terme: 'Časová kontrola',
+    },
+    correspondence: {
+      titre: 'Korespondenční',
+      texte:
+        'Od jednoho do čtrnácti dnů na tah. Hraje se mezi jinými věcmi a figurami smíš pohybovat na zkoušku: tenhle formát učí koncovky nejlépe.',
+      terme: 'Časová kontrola',
+    },
+  },
+
   creditsNotes: {
     'pieces-chessnut': {
       note: 'Střídmé a současné.',
@@ -3515,6 +4561,8 @@ export const cs: Traduction = {
     analysis: 'Analyzovat partii',
     sharedAnalysis: 'Rozebraná partie',
     learn: 'Učit se',
+    debut: 'První výhra',
+    debutDesc: 'Poprvé u šachů? Figury, mat a první vyhraná partie za pár minut.',
     levelTest: 'Test úrovně',
     tier: 'Tvůj stupeň',
     principles: 'Zásady a tahák',
@@ -3543,7 +4591,7 @@ export const cs: Traduction = {
     forgotten: 'Zapomenuté heslo',
     stakes: 'O co jde v zahájeních',
     openings: 'Zahájení',
-    more: 'Více',
+    more: 'Všechno ostatní',
     settings: 'Nastavení',
     puzzles: 'Úlohy',
     rush: 'Puzzle rush',
@@ -3706,6 +4754,8 @@ export const cs: Traduction = {
   },
 
   catalog: {
+    setMaison: 'Vlastní',
+    setMaisonHint: 'Šest plných siluet, čitelných i v malé velikosti.',
     setStauntonHint: 'Turnajový standard od roku 1849.',
     setMeridaHint: 'Ostré obrysy, velmi čitelné i v malém.',
     setAlphaHint: 'Plné siluety bez zbytečných detailů.',
@@ -3872,6 +4922,9 @@ export const cs: Traduction = {
     by: 'autor: {nom}',
     assistant: 'Asistent',
     evaluation: 'Hodnocení: {valeur}',
+    minutes: '{n} min',
+    minutesPlusSeconds: '{min} min + {s} s',
+    seconds: '{n} s',
     gamesShort: '{n} p.',
     white: 'Bílý',
     black: 'Černý',
