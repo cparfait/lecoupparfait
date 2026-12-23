@@ -59,6 +59,14 @@ export default function CreditsPage() {
   )
 }
 
+/**
+ * Une empreinte de commit compte quarante caractères sans une coupure possible :
+ * elle élargissait toute la page sur un téléphone. Sept suffisent à la désigner.
+ */
+function versionLisible(version: string): string {
+  return /^[0-9a-f]{40}$/.test(version) ? version.slice(0, 7) : version
+}
+
 function Section({ titre, credits }: { titre: string; credits: Credit[] }) {
   const t = useT()
 
@@ -76,7 +84,7 @@ function Section({ titre, credits }: { titre: string; credits: Credit[] }) {
                 className="font-semibold text-accent hover:underline"
               >
                 {credit.nom}
-                {credit.version ? ` ${credit.version}` : ''}
+                {credit.version ? ` ${versionLisible(credit.version)}` : ''}
               </a>
               <span className="text-xs text-muted">
                 {t('credits.by', { auteur: credit.auteur })}
