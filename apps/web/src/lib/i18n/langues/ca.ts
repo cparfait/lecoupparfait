@@ -793,8 +793,59 @@ export const ca: Traduction = {
 
   confidentialite: {
     title: 'Política de privadesa',
+    intro:
+      "Què sap de tu Le Coup Parfait, per què, durant quant de temps i com esborrar-ho tot. Sense anuncis, sense mesura d'audiència, sense revenda: res d'això no existeix aquí.",
+    updated: 'Actualitzat: {date}',
+    whoTitle: "Qui n'és responsable",
+    who: "Aquest lloc és una instància de Le Coup Parfait, un programari lliure. El gestiona el seu administrador, l'única persona amb accés al servidor i a la base de dades.",
+    contact: 'Per a qualsevol pregunta sobre les teves dades: {contact}.',
+    contactUnknown:
+      "Per a qualsevol pregunta sobre les teves dades, escriu a l'administrador d'aquesta instància.",
+    withoutAccountTitle: 'Sense compte',
+    withoutAccount:
+      'Pots jugar, aprendre i analitzar sense compte. Les preferències i el progrés es queden aleshores al teu navegador: el servidor no els veu. Només es desa una galeta, la de la llengua, perquè els missatges del servidor facin servir la correcta (un any).',
+    accountTitle: 'Amb compte',
+    accountPublic:
+      "El teu nom d'usuari, avatar, puntuacions, estadístiques i partides recents. Són públics: així funciona una classificació.",
+    accountPassword: 'Una empremta (hash) de la contrasenya, mai la contrasenya mateixa.',
+    accountGoogle:
+      "Si entres amb Google: l'identificador del teu compte de Google i, si està verificada, l'adreça de correu. Google, per la seva banda, sap que entres a Le Coup Parfait.",
+    accountEmail:
+      'La teva adreça de correu, si la dones: només serveix per recuperar la contrasenya.',
+    accountProgress:
+      'Les teves partides, el progrés (lliçons, problemes, carrera, repte del dia), les anàlisis i els estudis desats, els comptes que segueix el teu entrenador, les amistats i els reptes.',
+    accountSessions:
+      'Les teves sessions, amb el nom del navegador perquè reconeguis els teus dispositius, i la galeta que manté la sessió oberta (30 dies).',
     notificationsTitle: 'Notificacions',
+    notifications:
+      "Si les actives, el dispositiu es registra amb el teu fus horari, perquè el recordatori diari arribi a l'hora correcta. En un navegador, el contingut va xifrat només per a ell: Google, Mozilla o Apple el transmeten sense poder-lo llegir. A l'aplicació Android passa per Firebase Cloud Messaging, de Google, que en pot llegir el títol i el text, per exemple «Algú et convida a jugar». «Deixar de rebre-les» esborra el registre.",
+    outsideTitle: 'Què surt del servidor',
+    outsideTablebase:
+      "Finals de set peces o menys: només s'envia la posició a les taules de finals de Lichess.",
+    outsideImport:
+      "Importar les teves partides: el nom d'usuari que escrius s'envia a chess.com o Lichess.",
+    outsideLichess:
+      "Jugar a Lichess, si vincules el compte: el teu navegador parla directament amb Lichess, que veu les teves partides i la teva adreça IP. L'autorització es queda al teu dispositiu i no arriba mai a aquest servidor. «Desvincular» la revoca.",
+    outsideCoach:
+      "El teu entrenador, si li deixes seguir un compte: el teu nom d'usuari de Chess.com o Lichess es desa aquí, i el nostre servidor hi llegeix les teves partides regularment, fins que ho aturis.",
+    outsideAi:
+      "L'assistent d'IA, si el configures: la posició o les jugades, l'anàlisi i la teva pregunta van al proveïdor triat (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sense els noms dels jugadors. La teva clau, si cal, passa per aquest servidor, que no la desa ni l'escriu en cap registre. Un model local, com Ollama, el crida directament el teu navegador.",
+    outsideEmail: 'Els correus de recuperació de contrasenya, enviats a la teva adreça.',
+    outsideVoice:
+      'La síntesi de veu del navegador pot fer servir un servei en línia, segons el sistema. La veu pròpia del servidor no en surt.',
+    outsideNothingElse:
+      "Res més: cap tipus de lletra, script ni imatge no es carrega des d'un altre lloc.",
+    chatTitle: 'El xat a les partides',
+    chat: "Els missatges d'una partida en directe només es conserven mentre dura. Si en denuncies un, es desa amb el nom de qui l'ha escrit perquè l'administrador el pugui llegir, i s'esborra com a màxim al cap de 90 dies. Els jugadors que bloqueges es queden al teu navegador.",
+    retentionTitle: 'Quant de temps',
+    retention:
+      'Les teves dades es conserven mentre existeixi el compte. Les sessions caduquen al cap de 30 dies. La base de dades es copia cada dia i cada còpia es guarda 14 dies: les dades esborrades desapareixen del tot al cap de dues setmanes.',
     deleteTitle: 'Eliminar el teu compte',
+    delete:
+      "Pots suprimir el compte quan vulguis, des del perfil o des de la pàgina dedicada, a l'aplicació i al navegador. S'esborra tot el que és només teu. Les teves partides, que també són dels teus rivals, queden amb un nom anònim, sense res que et senyali.",
+    rightsTitle: 'Els teus drets',
+    rights:
+      "Pots demanar una còpia de les teves dades, la correcció o la supressió escrivint al contacte indicat més amunt. En cas de desacord, també pots adreçar-te a l'autoritat de protecció de dades.",
   },
 
   horsLigne: {
@@ -3205,36 +3256,267 @@ export const ca: Traduction = {
 
   arbitrage: {
     title: "Guia d'arbitratge",
+    intro:
+      "Les situacions que es donen als tornejos i què en diuen les Lleis dels Escacs de la FIDE, edició 2023. El reglament del torneig pot precisar alguns punts: preval. En cas de dubte, atura els rellotges i crida l'àrbitre.",
+    sections: 'Seccions',
+    disclaimer:
+      'Un resum, no el text oficial: valen les Lleis dels Escacs de la FIDE en la versió vigent, i cada competició pot afegir normes pròpies.',
+    paceSlow: 'Lenta',
     paceRapid: 'Ràpida',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Peça tocada',
+      p1: "Una peça tocada expressament s'ha de moure si és teva i capturar si és del rival, sempre que una jugada legal ho permeti.",
+      p2: 'Per centrar una peça es diu «composo» abans de tocar-la, i només quan és el teu torn.',
+      p3: "La jugada està feta quan deixes la peça a la casella i completada quan prems el rellotge. Entre una cosa i l'altra no hi ha marxa enrere.",
+      p4: "Per enrocar es toca primer el rei, o el rei i la torre alhora. Si toques primer la torre, en aquella jugada ja no pots enrocar amb ella: l'has de moure.",
+      p5: 'La jugada es fa amb una sola mà, i aquesta mateixa mà prem el rellotge.',
+    },
+    'coup-illegal': {
+      titre: 'Jugada il·legal',
+      p1: "Rei deixat en escac, peça fora de la seva línia, enroc no permès, promoció oblidada: es torna a la posició anterior i s'aplica la regla de la peça tocada.",
+      p2: 'Primera jugada il·legal completada: dos minuts més per al rival. Segona del mateix jugador: partida perduda, o taules si el rival no pot fer mat.',
+      p3: 'Tan bon punt es detecta, encara que siguin unes quantes jugades després: es torna a la posició anterior.',
+      p4: 'Només si el rival encara no ha fet la jugada següent. Després, la jugada il·legal val i la partida continua.',
+      p5: 'El rei no es captura mai: capturar-lo és una jugada il·legal, no una victòria.',
+      p6: 'Jugar amb les dues mans o prémer el rellotge sense haver mogut es sanciona com una jugada il·legal.',
+    },
+    pendule: {
+      titre: 'Rellotge i bandera',
+      p1: 'Bandera caiguda, partida perduda, tret que el rival no pugui fer mat amb cap sèrie de jugades legals: taules.',
+      p2: "L'àrbitre constata la caiguda de la bandera i l'anuncia.",
+      p3: "Sense un àrbitre a cada tauler, és el jugador qui ha de reclamar la caiguda; l'àrbitre no l'assenyala.",
+      p4: "Les dues banderes caigudes sense saber quina primer: taules en l'últim període, i sempre en ràpides o blitz.",
+      p5: "No es prem el rellotge abans de moure, no s'hi deixa el dit, no s'aixeca ni s'hi pica.",
+      p6: "Per cridar l'àrbitre s'aturen els dos rellotges. Cap altre motiu ho permet.",
+    },
+    nulle: {
+      titre: 'Les taules: oferir, reclamar, constatar',
+      p1: "S'ofereixen taules després de moure i abans de prémer el rellotge. El rival accepta dient-ho i rebutja movent. Insistir-hi molesta, i es sanciona.",
+      p2: "Triple repetició: la mateixa posició, el mateix torn, els mateixos drets d'enroc i de captura al pas, tres vegades, no necessàriament seguides.",
+      p3: 'Cinquanta jugades: cinquanta per bàndol sense captures ni moviments de peó.',
+      p4: "Per reclamar-les, qui té el torn escriu la jugada que produeix la posició, no la fa, atura els rellotges i crida l'àrbitre. Correcta: taules. Incorrecta: dos minuts per al rival, i s'ha de fer la jugada escrita.",
+      p5: "Sense reclamació, l'àrbitre declara taules a la cinquena repetició o a les setanta-cinc jugades sense captura ni moviment de peó.",
+      p6: "Posició morta: ja ningú no pot fer mat (rei sol, rei i alfil, rei i cavall). La partida és taules a l'instant, encara que després caigui una bandera.",
+      p7: "Aquí, en línia: la triple repetició i les cinquanta jugades s'apliquen soles, sense reclamar. A la caiguda de bandera val la reserva de l'article 6.9: taules si el rival ja no podia fer mat.",
+    },
+    'coups-speciaux': {
+      titre: 'Enroc, promoció, captura al pas',
+      p1: "No hi ha enroc si el rei o la torre ja s'han mogut, si el rei està en escac, o si passa per una casella atacada o hi acaba. La torre, en canvi, pot estar atacada o passar per una casella atacada.",
+      p2: "La promoció és obligatòria i la peça es tria, no ha de ser una dama. L'elecció queda feta quan la nova peça toca la casella.",
+      p3: "Una torre cap per avall és una torre. Si falta la peça que vols, atures els rellotges i la demanes a l'àrbitre.",
+      p4: 'La captura al pas només és possible en la jugada immediatament posterior al doble pas del peó.',
+    },
+    notation: {
+      titre: 'Anotar la partida',
+      p1: "S'anota jugada a jugada, de manera llegible i en notació algebraica, la teva i la del rival. És prohibit anotar la jugada abans de fer-la, tret de reclamar taules.",
+      p2: "Amb menys de cinc minuts i sense un increment d'almenys trenta segons pots deixar d'anotar. La planella es completa passat el control.",
+      p3: 'No és obligatori anotar.',
+      p4: "La planella és de l'organització. Al final, els dos jugadors hi escriuen el resultat i la signen.",
+    },
+    telephone: {
+      titre: 'Telèfons, sortides, conducta',
+      p1: "Telèfons i qualsevol aparell que comuniqui: prohibits a la zona de joc. El reglament pot admetre'n un d'apagat, dins d'una bossa i fora de l'abast.",
+      p2: "Un telèfon que sona o es manipula: partida perduda, tret d'una sanció menor prevista. Guanya el rival, o taules si no pot fer mat.",
+      p3: "Qui té el torn no surt de la zona de joc. Ningú no en surt sense permís de l'àrbitre.",
+      p4: "Ni apunts, ni anàlisi a la sala, ni consells de tercers, ni res que molesti el rival. Desobeir l'àrbitre ja és una falta.",
+    },
+    resultat: {
+      titre: 'Retard, abandó, resultat',
+      p1: "Retard: la tolerància és la del reglament del torneig, zero per defecte a la FIDE, sovint trenta minuts o una hora en els reglaments francesos. Passada, partida perduda, tret que l'àrbitre decideixi una altra cosa.",
+      p2: 'El mat acaba la partida en el moment en què es juga, si la jugada és legal: una bandera que cau després no canvia res.',
+      p3: "S'abandona dient-ho. Ajeure el rei o allargar la mà no és un resultat: s'anuncia i després s'escriu.",
+      p4: "Les sancions de l'àrbitre, de la més lleu a la més greu: advertiment, temps per al rival, temps restat, partida perduda, expulsió del torneig.",
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Acabar una partida sencera',
+      promesse:
+        "Saps com es mouen les peces. El que et fa perdre encara no és l'estratègia: és una regla oblidada o una partida guanyada que no saps rematar.",
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Les tres regles que tothom oblida',
+          pourquoi:
+            "L'enroc, la captura al pas i la promoció decideixen més partides en aquest nivell que tota la resta junta. Creure il·legal una captura al pas costa un peó i la convicció que el rival ha fet trampa.",
+        },
+        'mater-avec-roi': {
+          titre: 'Fer mat amb rei i torre',
+          pourquoi:
+            "És el final on s'arriba més sovint sense saber-lo guanyar. Taules per la regla dels cinquanta moviments amb tant d'avantatge: passa, i deu minuts ho eviten.",
+        },
+        'mater-avec-la': {
+          titre: 'Fer mat amb la dama sense ofegar',
+          pourquoi:
+            "L'ofegat és la decepció clàssica de qui té una dama de més. Hi ha un mètode que l'evita, sempre el mateix.",
+        },
+        'combien-vaut-chaque': {
+          titre: 'Què val cada peça',
+          pourquoi:
+            "Canviar una torre per un cavall «perquè és un canvi» costa dos peons. L'escala no s'endevina, s'aprèn una vegada.",
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Reconèixer un mat en una',
+          pourquoi:
+            "Abans de buscar un pla cal veure el mat quan hi és. També és el que s'entrena més de pressa: cinquanta posicions i l'ull ho fa sol.",
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'No regalar més peces',
+      promesse:
+        'Saps acabar una partida i fer mat. El que ara et costa més punts no és subtil: una peça deixada en una casella atacada, i la partida canvia de mans.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Veure què penja',
+          pourquoi:
+            "En aquest nivell, la majoria de partides les decideix una peça sense defensa, no una combinació. És l'únic reflex que val centenars de punts.",
+        },
+        'la-fourchette-de': {
+          titre: 'La forquilla de cavall',
+          pourquoi:
+            'El cavall és la peça que els principiants veuen pitjor i la que més castiga. Una forquilla decideix una partida de cada tres en aquest nivell.',
+        },
+        'les-quatre-mats': {
+          titre: 'Els quatre mats on es cau',
+          pourquoi:
+            'Pastor, boig, Légal, Shilling: els pateixes tots en les deu primeres partides sense entendre res. Conèixer-los és parar-los sense pensar.',
+        },
+        'le-mat-du': {
+          titre: 'El mat del passadís',
+          pourquoi:
+            "Tres peons davant del rei enrocat i una torre que arriba a l'última fila. És el mat més freqüent a tots els nivells.",
+        },
+        'les-trois-principes': {
+          titre: "Els tres principis de l'obertura",
+          pourquoi:
+            'Cap teoria: un peó al centre, les peces fora, el rei segur. Tres idees basten per no estar mai més perdut a la jugada deu.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Veure què prepara el rival',
+      promesse:
+        'Ja no regales peces. El que et frena és que mires les teves jugades i no les seves: les tàctiques més cares són les que no has vist venir.',
+      leviers: {
+        'le-clouage': {
+          titre: 'La clavada',
+          pourquoi:
+            'Una peça davant del rei ja no es pot moure, i tothom la pot atacar. És el motiu que més es pateix cap als 1000 punts sense posar-hi nom.',
+        },
+        'l-attaque-a': {
+          titre: "L'atac a la descoberta",
+          pourquoi:
+            "Una jugada que obre la línia d'una altra peça: dues amenaces en una. Impossible de parar si no l'has vist mai.",
+        },
+        'le-memo-avant': {
+          titre: 'La llista abans de cada jugada',
+          pourquoi:
+            "Quatre preguntes, deu segons: què ha canviat, què ataca, què deixo penjat, s'aguanta la meva jugada. És la diferència mesurable entre 1000 i 1300.",
+        },
+        'le-mat-en': {
+          titre: 'El mat en dues',
+          pourquoi:
+            "Dues jugades d'anticipació, forçades. És l'exercici que ensenya a calcular, i serveix també on no hi ha mat.",
+        },
+        'les-quatre-erreurs': {
+          titre: "Els quatre errors clàssics d'obertura",
+          pourquoi:
+            "La dama massa d'hora, la mateixa peça dues vegades, els peons laterals, l'enroc oblidat. Cada costum costa un temps per partida.",
+        },
+      },
     },
     'un-plan': {
       nom: 'Jugar amb un pla',
+      promesse:
+        "Veus la tàctica dels dos bàndols. El problema és un altre: quan no hi ha res per capturar no saps què fer, i esperes que el rival s'equivoqui.",
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Les columnes obertes',
+          pourquoi:
+            "La primera pregunta d'un mig joc tranquil: on van les meves torres? La resposta és gairebé sempre la mateixa i es llegeix en l'estructura de peons.",
         },
         'l-avant-poste': {
           titre: "L'avançada",
+          pourquoi:
+            'Un cavall en una casella que cap peó pot atacar val més que una torre mal posada. És la primera idea posicional que de debò canvia partides.',
+        },
+        'les-enjeux-de': {
+          titre: 'Què busca la teva obertura',
+          pourquoi:
+            "Deu jugades de teoria no serveixen si a l'onzena no saps què busques. El pla hi cap en tres frases per obertura.",
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminar el defensor',
+          pourquoi:
+            "La tàctica al servei d'un pla: treus la peça que ho aguanta tot i la posició cau sola.",
+        },
+        'la-securite-du': {
+          titre: 'La seguretat dels dos reis',
+          pourquoi:
+            'Saber quan atacar el rei rival i quan és el teu el que corre perill. Els atacs prematurs costen més que els perduts.',
         },
       },
     },
     technique: {
       nom: 'Convertir i resistir',
+      promesse:
+        'Jugues amb plans i ja no et sorprenen. Falta tècnica: posicions guanyades que acaben en taules i finals jugats per instint.',
+      leviers: {
+        'l-opposition': {
+          titre: "L'oposició",
+          pourquoi:
+            "La idea sense la qual cap final de peons no es guanya ni s'aguanta. S'aprèn en una lliçó i serveix tota la vida.",
+        },
+        'la-regle-du': {
+          titre: 'La regla del quadrat',
+          pourquoi:
+            "Saber d'un cop d'ull si el rei atrapa el peó. Substitueix un càlcul de sis jugades per una mirada, i no falla mai.",
+        },
+        'les-finales-objectif': {
+          titre: 'Finals amb objectiu anunciat',
+          pourquoi:
+            "3568 posicions classificades, amb l'objectiu donat (guanyar o aguantar les taules) i un ordinador que defensa tan bé com es pot. L'entrenament més rendible d'aquest nivell.",
+        },
+        'le-sacrifice-qui': {
+          titre: 'El sacrifici que es calcula',
+          pourquoi:
+            "Cap als 1600 es fallen menys sacrificis dels que es juguen malament. L'exercici ensenya a comprovar abans de donar.",
+        },
+        'le-roi-devient': {
+          titre: 'El rei es converteix en peça',
+          pourquoi:
+            "En el final, el rei ataca. Qui s'estanca aquí el deixa amagat per reflex i perd temps a cada jugada.",
+        },
+      },
     },
     prophylaxie: {
       nom: "Prevenir abans d'avançar",
+      promesse:
+        "Tens la tècnica i els plans. El que et separa dels 2200 és jugar contra les idees de l'altre, no només per les teves, i no perdre mai més una partida guanyada.",
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Enfilades i atacs de raigs X',
+          pourquoi:
+            'Els motius que continuen costant cars a alt nivell, perquè actuen a través de les peces i es comproven malament amb poc temps.',
+        },
+        'le-zugzwang': {
+          titre: 'El zugzwang',
+          pourquoi:
+            "L'únic mecanisme de victòria en molts finals: el rival està obligat a jugar i tota jugada ho empitjora. Es prepara, no es troba.",
+        },
+        'relire-ses-propres': {
+          titre: 'Rellegir les teves partides',
+          pourquoi:
+            'Aquí les lliçons generals aporten poc: el que queda per corregir és personal i només es llegeix en un lloc, les teves partides.',
+        },
+        'les-positions-ou': {
+          titre: 'Posicions on tot està defensat',
+          pourquoi:
+            "El sacrifici posicional i l'atac a llarg termini: el que queda quan no hi ha tàctica. És allà on es guanyen els punts per sobre de 1900.",
+        },
+      },
     },
   },
 
@@ -3342,6 +3624,16 @@ export const ca: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Què val cada peça',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'El mat del passadís',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Peça atrapada',
@@ -3356,8 +3648,28 @@ export const ca: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'El rei es converteix en peça',
+      },
+      opposition: {
+        title: "L'oposició",
+      },
+      'regle-du-carre': {
+        title: 'La regla del quadrat',
+      },
       'pion-passe': {
         title: 'El peó passat',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'La clavada',
+      },
+      decouverte: {
+        title: "L'atac a la descoberta",
+      },
+      'elimination-defenseur': {
+        title: 'Eliminar el defensor',
       },
     },
   },

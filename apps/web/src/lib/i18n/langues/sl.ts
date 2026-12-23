@@ -781,8 +781,56 @@ export const sl: Traduction = {
 
   confidentialite: {
     title: 'Pravilnik o zasebnosti',
+    intro:
+      'Kaj Le Coup Parfait ve o tebi, zakaj, kako dolgo in kako vse izbrišeš. Brez oglasov, brez merjenja obiska, brez preprodaje: ničesar od tega tu ni.',
+    updated: 'Posodobljeno: {date}',
+    whoTitle: 'Kdo je odgovoren',
+    who: 'To spletno mesto je namestitev programa Le Coup Parfait, ki je prosta programska oprema. Vodi ga njegov skrbnik in samo on ima dostop do strežnika in podatkovne baze.',
+    contact: 'Za vsako vprašanje o tvojih podatkih: {contact}.',
+    contactUnknown: 'Za vsako vprašanje o tvojih podatkih piši skrbniku te namestitve.',
+    withoutAccountTitle: 'Brez računa',
+    withoutAccount:
+      'Igraš, se učiš in analiziraš lahko brez računa. Nastavitve in napredek takrat ostanejo v tvojem brskalniku: strežnik jih ne vidi. Shrani se en piškotek, za jezik, da so sporočila strežnika v pravem (eno leto).',
+    accountTitle: 'Z računom',
+    accountPublic:
+      'Uporabniško ime, avatar, ratingi, statistika in nedavne partije. So javni: tako deluje lestvica.',
+    accountPassword: 'Zgoščena vrednost (hash) gesla, nikoli samo geslo.',
+    accountGoogle:
+      'Če se prijaviš z Googlom: identifikator Googlovega računa in, če je potrjen, e-poštni naslov. Google pa izve, da se prijavljaš v Le Coup Parfait.',
+    accountEmail: 'E-poštni naslov, če ga daš: služi samo za obnovitev gesla.',
+    accountProgress:
+      'Tvoje partije, napredek (lekcije, problemi, kariera, izziv dneva), shranjene analize in študije, računi, ki jih spremlja tvoj trener, prijatelji in izzivi.',
+    accountSessions:
+      'Tvoje seje z imenom brskalnika, da prepoznaš svoje naprave, in piškotek, ki te ohranja v prijavi (30 dni).',
     notificationsTitle: 'Obvestila',
+    notifications:
+      'Če jih vklopiš, se naprava registrira s tvojim časovnim pasom, da dnevni opomnik pride ob pravem času. V brskalniku je vsebina šifrirana samo zanj: Google, Mozilla ali Apple jo posredujejo, ne da bi jo mogli prebrati. V aplikaciji Android gre prek Googlovega Firebase Cloud Messaginga, ki lahko prebere naslov in besedilo, na primer „Nekdo te vabi na partijo“. „Ne prejemaj več“ izbriše registracijo.',
+    outsideTitle: 'Kaj zapusti strežnik',
+    outsideTablebase:
+      'Končnice z največ sedmimi figurami: v baze končnic Lichess se pošlje samo pozicija.',
+    outsideImport: 'Uvoz partij: vpisano uporabniško ime se pošlje na chess.com ali Lichess.',
+    outsideLichess:
+      'Igra na Lichessu, če povežeš račun: tvoj brskalnik govori neposredno z Lichessom, ki vidi tvoje partije in naslov IP. Dovoljenje ostane na tvoji napravi in nikoli ne pride na ta strežnik. „Prekini povezavo“ ga prekliče.',
+    outsideCoach:
+      'Tvoj trener, če mu dovoliš spremljati račun: tvoje ime na Chess.com ali Lichess se hrani tukaj, naš strežnik pa tam redno bere tvoje partije, dokler tega ne ustaviš.',
+    outsideAi:
+      'Pomočnik UI, če ga nastaviš: pozicija ali poteze, analiza in tvoje vprašanje gredo izbranemu ponudniku (OpenAI, Anthropic, Google, Mistral, OVHcloud…), brez imen igralcev. Ključ, če je potreben, gre prek tega strežnika, ki ga ne hrani in ne zapiše v noben dnevnik. Lokalni model, kot je Ollama, kliče neposredno tvoj brskalnik.',
+    outsideEmail: 'Sporočila za obnovitev gesla, na tvoj naslov.',
+    outsideVoice:
+      'Sinteza govora v brskalniku lahko, odvisno od sistema, uporablja spletno storitev. Lastni glas strežnika ostane na strežniku.',
+    outsideNothingElse:
+      'Nič drugega: nobena pisava, skript ali slika se ne naloži z drugega mesta.',
+    chatTitle: 'Klepet v partijah',
+    chat: 'Sporočila partije v živo se hranijo samo, dokler traja. Če katero prijaviš, se shrani z uporabniškim imenom avtorja, da ga skrbnik lahko prebere, in izbriše najpozneje po 90 dneh. Igralci, ki jih blokiraš, ostanejo v tvojem brskalniku.',
+    retentionTitle: 'Kako dolgo',
+    retention:
+      'Podatki ostanejo, dokler obstaja račun. Seje potečejo po 30 dneh. Baza se varnostno kopira vsak dan in vsaka kopija se hrani 14 dni: izbrisani podatki torej po dveh tednih povsem izginejo.',
     deleteTitle: 'Izbriši svoj račun',
+    delete:
+      'Račun lahko izbrišeš kadar koli, v profilu ali na posebni strani, v aplikaciji in v brskalniku. Izbriše se vse, kar je samo tvoje. Partije, ki so tudi od tvojih nasprotnikov, ostanejo pod anonimnim imenom, brez česar koli, kar kaže nate.',
+    rightsTitle: 'Tvoje pravice',
+    rights:
+      'Zahtevaš lahko kopijo svojih podatkov, njihov popravek ali izbris, tako da pišeš na zgoraj navedeni stik. Če se ne strinjaš, se lahko obrneš tudi na organ za varstvo podatkov.',
   },
 
   horsLigne: {
@@ -3149,36 +3197,267 @@ export const sl: Traduction = {
 
   arbitrage: {
     title: 'Sodniški opomnik',
+    intro:
+      'Položaji s turnirjev in kaj o njih pravijo Pravila šaha FIDE, izdaja 2023. Pravilnik turnirja lahko posamezne točke natančneje določi: ima prednost. Če dvomiš, ustavi uri in pokliči sodnika.',
+    sections: 'Razdelki',
+    disclaimer:
+      'Povzetek, ne uradno besedilo: veljajo Pravila šaha FIDE v trenutni različici, vsako tekmovanje pa lahko doda svoja določila.',
+    paceSlow: 'Klasično',
     paceRapid: 'Pospešeni',
     paceBlitz: 'Hitropotezni',
+    'touche-joue': {
+      titre: 'Dotaknjeno — igrano',
+      p1: 'Z namenoma dotaknjeno svojo figuro je treba vleči, nasprotnikovo pa vzeti, če to dovoljuje pravilna poteza.',
+      p2: 'Če želiš figuro popraviti, rečeš „popravljam“, preden se je dotakneš, in le, ko si na potezi.',
+      p3: 'Poteza je odigrana, ko figuro spustiš na polje, in končana, ko pritisneš uro. Vmes ni poti nazaj.',
+      p4: 'Pri rokadi se najprej dotakneš kralja ali kralja in trdnjave hkrati. Če se najprej dotakneš trdnjave, v tej potezi z njo ne moreš več rokirati: z njo moraš vleči.',
+      p5: 'Poteza se vleče z eno roko in z isto roko se pritisne ura.',
+    },
+    'coup-illegal': {
+      titre: 'Nepravilna poteza',
+      p1: 'Kralj ostane v šahu, figura zunaj svoje linije, nedovoljena rokada, pozabljena promocija: vrne se pozicija pred potezo, za dotaknjeno pa velja „dotaknjeno — igrano“.',
+      p2: 'Prva končana nepravilna poteza: dve minuti nasprotniku. Druga istega igralca: poraz ali remi, če nasprotnik ne more matirati.',
+      p3: 'Takoj ko se opazi, tudi nekaj potez pozneje: vrne se pozicija pred njo.',
+      p4: 'Le dokler nasprotnik ni odigral naslednje poteze. Potem nepravilna poteza ostane in partija se nadaljuje.',
+      p5: 'Kralj se nikoli ne vzame: vzeti kralja je nepravilna poteza, ne zmaga.',
+      p6: 'Igranje z obema rokama ali pritisk na uro brez poteze se kaznuje kot nepravilna poteza.',
+    },
+    pendule: {
+      titre: 'Ura in zastavica',
+      p1: 'Zastavica je padla, partija je izgubljena, razen če nasprotnik ne more matirati z nobenim zaporedjem pravilnih potez: remi.',
+      p2: 'Sodnik ugotovi padec zastavice in ga objavi.',
+      p3: 'Če ni sodnika pri vsaki šahovnici, padec prijavi igralec; sodnik nanj ne opozori.',
+      p4: 'Padli sta obe in ne ve se, katera prej: remi v zadnjem obdobju, v pospešenem in hitropoteznem vedno.',
+      p5: 'Ure se ne pritiska pred potezo, prsta se ne drži na njej, ne dviguje se je in ne udarja.',
+      p6: 'Za klic sodnika ustaviš obe uri. Noben drug razlog tega ne dovoljuje.',
+    },
+    nulle: {
+      titre: 'Remi: ponuditi, zahtevati, ugotoviti',
+      p1: 'Remi se ponudi po svoji potezi in pred pritiskom na uro. Nasprotnik sprejme z besedo, zavrne s potezo. Nenehno ponujanje moti in se kaznuje.',
+      p2: 'Trikratna ponovitev: ista pozicija, ista stran na potezi, iste pravice do rokade in en passant, trikrat, ne nujno zapored.',
+      p3: 'Petdeset potez: po petdeset z vsake strani brez jemanja in brez poteze s kmetom.',
+      p4: 'Za zahtevo igralec na potezi zapiše potezo, ki da pozicijo, je ne odigra, ustavi uri in pokliče sodnika. Pravilno: remi. Napačno: dve minuti nasprotniku, zapisano potezo pa je treba odigrati.',
+      p5: 'Brez zahteve sodnik razglasi remi ob peti ponovitvi ali po 75 potezah brez jemanja in poteze s kmetom.',
+      p6: 'Mrtva pozicija: nihče več ne more matirati (sam kralj, kralj in lovec, kralj in skakač). Partija je takoj remi, tudi če potem pade zastavica.',
+      p7: 'Tukaj, na spletu: trikratna ponovitev in pravilo petdesetih potez veljata sama, brez zahteve. Ob padcu zastavice velja izjema iz člena 6.9: remi, če nasprotnik ni mogel več matirati.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokada, promocija, en passant',
+      p1: 'Rokade ni, če sta kralj ali trdnjava že vlekla, če je kralj v šahu, gre čez napadeno polje ali na njem konča. Trdnjava pa je lahko napadena in gre lahko čez napadeno polje.',
+      p2: 'Promocija je obvezna, figura pa po izbiri, ne nujno dama. Izbira je opravljena, ko se nova figura dotakne polja.',
+      p3: 'Narobe obrnjena trdnjava je trdnjava. Če želene figure ni, ustaviš uri in zanjo prosiš sodnika.',
+      p4: 'En passant je mogoč le v potezi takoj po dvojnem koraku kmeta.',
+    },
+    notation: {
+      titre: 'Zapisovanje partije',
+      p1: 'Zapisuje se poteza za potezo, čitljivo, v algebrski notaciji, svoje in nasprotnikove. Prepovedano je zapisati potezo, preden je odigrana, razen pri zahtevi za remi.',
+      p2: 'Pod petimi minutami in brez dodatka vsaj tridesetih sekund lahko nehaš zapisovati. Po časovni kontroli se zapisnik dopolni.',
+      p3: 'Zapisovanje ni obvezno.',
+      p4: 'Zapisnik pripada organizatorju. Na koncu oba igralca vpišeta rezultat in podpišeta.',
+    },
+    telephone: {
+      titre: 'Telefoni, odhod, vedenje',
+      p1: 'Telefoni in vse, kar omogoča komunikacijo: v igralnem prostoru prepovedano. Pravilnik lahko dovoli izklopljeno napravo v torbi, zunaj dosega.',
+      p2: 'Telefon, ki zazvoni ali se uporablja: poraz, če pravilnik ne določa milejše kazni. Zmaga nasprotnik ali remi, če ne more matirati.',
+      p3: 'Kdor je na potezi, ne zapusti igralnega prostora. Nihče ga ne zapusti brez soglasja sodnika.',
+      p4: 'Brez zapiskov, brez analize v dvorani, brez nasvetov drugih, nič, kar moti nasprotnika. Neupoštevanje sodnika je že samo prekršek.',
+    },
+    resultat: {
+      titre: 'Zamuda, predaja, rezultat',
+      p1: 'Zamuda: dovoljeni čas določa pravilnik turnirja, pri FIDE privzeto nič, v francoskih pravilnikih pogosto trideset minut ali ura. Potem poraz, če sodnik ne odloči drugače.',
+      p2: 'Mat konča partijo v trenutku, ko je odigran, če je poteza pravilna: zastavica, ki pade pozneje, ne spremeni ničesar.',
+      p3: 'Preda se z besedo. Položiti kralja ali ponuditi roko ni rezultat: objaviš ga, nato zapišeš.',
+      p4: 'Sodnikove kazni od najmilejše: opomin, čas nasprotniku, odvzet čas, poraz, izključitev s turnirja.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Odigrati celo partijo',
+      promesse:
+        'Veš, kako se figure premikajo. Partij ti še ne jemlje strategija, ampak pozabljeno pravilo ali dobljena partija, ki je ne znaš končati.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Tri pravila, ki jih vsi pozabijo',
+          pourquoi:
+            'Rokada, en passant in promocija na tej ravni odločijo več partij kot vse drugo skupaj. Kdor misli, da en passant ni dovoljen, izgubi kmeta in verjame, da je nasprotnik goljufal.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat s kraljem in trdnjavo',
+          pourquoi:
+            'Končnica, do katere pridemo najpogosteje, a je ne znamo dobiti. Remi po pravilu petdesetih potez s tolikšno prednostjo: zgodi se, deset minut pa to prepreči.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat z damo brez pata',
+          pourquoi:
+            'Pat je klasično razočaranje z damo več. Obstaja en način, kako se mu izogniti, vedno isti.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Koliko je vredna katera figura',
+          pourquoi:
+            'Dati trdnjavo za skakača, „ker je to menjava“, stane dva kmeta. Vrednosti se ne ugiba, naučimo se jih enkrat.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Prepoznati mat v eni potezi',
+          pourquoi:
+            'Preden iščeš načrt, moraš videti mat, ko je tam. To se tudi najhitreje vadi: petdeset pozicij in oko to stori samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nič več podarjenih figur',
+      promesse:
+        'Znaš končati partijo in matirati. Največ točk zdaj odnese nekaj preprostega: figura na napadenem polju, in partija se obrne.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Videti, kaj visi',
+          pourquoi:
+            'Na tej stopnji večino partij odloči nebranjena figura, ne kombinacija. To je edini refleks, vreden več sto točk.',
+        },
+        'la-fourchette-de': {
+          titre: 'Skakačeve vilice',
+          pourquoi:
+            'Začetniki najslabše vidijo poteze skakača, ta pa najbolj kaznuje. Vilice tu odločijo vsako tretjo partijo.',
+        },
+        'les-quatre-mats': {
+          titre: 'Štirje mati, v katere se ujamemo',
+          pourquoi:
+            'Šuštarski, norčev, Légalov, Shilling: v prvih desetih partijah doživiš vse, ne da bi vedeli, kaj se je zgodilo. Kdor jih pozna, se brani brez premisleka.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na zadnji vrsti',
+          pourquoi:
+            'Trije kmetje pred rokiranim kraljem in trdnjava, ki pride na zadnjo vrsto. Najpogostejši mat na vseh ravneh.',
+        },
+        'les-trois-principes': {
+          titre: 'Tri načela otvoritve',
+          pourquoi:
+            'Brez teorije: kmet v središče, figure ven, kralj na varnem. Tri ideje zadoščajo, da v deseti potezi nisi več na izgubi.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Videti, kaj pripravlja nasprotnik',
+      promesse:
+        'Figur ne podarjaš več. Zavira te to, da gledaš svoje poteze, ne pa njegovih: najdražja je taktika, ki je ni bilo videti vnaprej.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Vezava',
+          pourquoi:
+            'Figura pred kraljem se ne more več premakniti, napade pa jo lahko vsak. Okoli 1000 točk ta motiv najpogosteje boli, ne da bi mu poznali ime.',
+        },
+        'l-attaque-a': {
+          titre: 'Odkriti napad',
+          pourquoi:
+            'Poteza, ki odpre linijo drugi figuri: dve grožnji hkrati. Ne da se ubraniti, če ga ne poznaš.',
+        },
+        'le-memo-avant': {
+          titre: 'Preverjanje pred vsako potezo',
+          pourquoi:
+            'Štiri vprašanja, deset sekund: kaj se je spremenilo, kaj napada, kaj puščam viseti, ali moja poteza drži. To je merljiva razlika med 1000 in 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat v dveh potezah',
+          pourquoi:
+            'Dve izsiljeni potezi naprej. Vaja uči računati in pomaga tudi tam, kjer mata ni.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Štiri klasične napake v otvoritvi',
+          pourquoi:
+            'Dama prezgodaj, ista figura dvakrat, robni kmetje, pozabljena rokada. Vsaka navada stane tempo na partijo.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Igrati z načrtom',
+      promesse:
+        'Vidiš taktiko obeh strani. Težava je drugje: ko ni česa vzeti, ne veš, kaj storiti, in čakaš na napako drugega.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Odprte linije',
+          pourquoi:
+            'Prvo vprašanje mirne središnjice: kam gredo trdnjave? Odgovor je skoraj vedno isti in se bere iz kmečke strukture.',
         },
         'l-avant-poste': {
           titre: 'Predstraža',
+          pourquoi:
+            'Skakač na polju, ki ga noben kmet ne more napasti, je vreden več kot slabo postavljena trdnjava. Prva pozicijska ideja, ki res spreminja partije.',
+        },
+        'les-enjeux-de': {
+          titre: 'Kaj hoče tvoja otvoritev',
+          pourquoi:
+            'Deset potez teorije ne pomaga, če v enajsti ne veš, kaj iščeš. Načrt so trije stavki na otvoritev.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Odstranitev branilca',
+          pourquoi:
+            'Taktika v službi načrta: vzameš figuro, ki vse drži, in pozicija se sesuje sama.',
+        },
+        'la-securite-du': {
+          titre: 'Varnost obeh kraljev',
+          pourquoi:
+            'Vedeti, kdaj napasti nasprotnikovega kralja in kdaj je v nevarnosti tvoj. Prezgodnji napadi stanejo več kot zamujeni.',
         },
       },
     },
     technique: {
       nom: 'Uresničiti in vzdržati',
+      promesse:
+        'Igraš z načrtom in te ne presenetijo več. Manjka tehnika: dobljene pozicije, ki se končajo z remijem, in končnice po občutku.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozicija',
+          pourquoi:
+            'Brez te ideje se nobena kmečka končnica ne dobi in ne drži. Naučiš se je v eni lekciji in služi vse življenje.',
+        },
+        'la-regle-du': {
+          titre: 'Pravilo kvadrata',
+          pourquoi:
+            'Z enim pogledom vedeti, ali kralj ujame kmeta. Nadomesti računanje šestih potez in se nikoli ne zmoti.',
+        },
+        'les-finales-objectif': {
+          titre: 'Končnice z danim ciljem',
+          pourquoi:
+            '3568 urejenih pozicij z danim ciljem (zmagaj ali zadrži remi) in računalnikom, ki se brani, kar najbolje gre. Najkoristnejši trening te stopnje.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Žrtev, ki se da izračunati',
+          pourquoi:
+            'Okoli 1600 se manj žrtev spregleda, kot se odigra slabih. Vaja uči preveriti, preden daš.',
+        },
+        'le-roi-devient': {
+          titre: 'Kralj postane figura',
+          pourquoi:
+            'V končnici kralj napada. Kdor tu obstane, ga iz navade skriva in z vsako potezo izgublja tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Najprej preprečiti, nato napredovati',
+      promesse:
+        'Imaš tehniko in načrte. Do 2200 manjka igra proti zamislim drugega, ne le za svoje, in da nikoli več ne izgubiš dobljene partije.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Ražnji in rentgen',
+          pourquoi:
+            'Motivi, ki so dragi tudi na visoki ravni, ker delujejo skozi figure in se v časovni stiski slabo preverijo.',
+        },
+        'le-zugzwang': {
+          titre: 'Nujnica',
+          pourquoi:
+            'V mnogih končnicah edina pot do zmage: nasprotnik mora vleči, vsaka poteza pa vse poslabša. Pripravi se, ne najde se.',
+        },
+        'relire-ses-propres': {
+          titre: 'Branje lastnih partij',
+          pourquoi:
+            'Splošne lekcije tu malo dajo: kar ostane za popraviti, je osebno in se bere le na enem mestu, v tvojih partijah.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozicije, kjer je vse branjeno',
+          pourquoi:
+            'Pozicijska žrtev in dolgoročni napad: kar ostane, ko taktike ni. Tam se osvajajo točke nad 1900.',
+        },
+      },
     },
   },
 
@@ -3283,6 +3562,16 @@ export const sl: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Koliko je vredna katera figura',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na zadnji vrsti',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Ujeta figura',
@@ -3297,8 +3586,28 @@ export const sl: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kralj postane figura',
+      },
+      opposition: {
+        title: 'Opozicija',
+      },
+      'regle-du-carre': {
+        title: 'Pravilo kvadrata',
+      },
       'pion-passe': {
         title: 'Prosti kmet',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Vezava',
+      },
+      decouverte: {
+        title: 'Odkriti napad',
+      },
+      'elimination-defenseur': {
+        title: 'Odstranitev branilca',
       },
     },
   },

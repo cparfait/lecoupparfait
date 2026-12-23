@@ -781,8 +781,57 @@ export const lv: Traduction = {
 
   confidentialite: {
     title: 'Privātuma politika',
+    intro:
+      'Ko Le Coup Parfait par tevi zina, kāpēc, cik ilgi un kā visu izdzēst. Bez reklāmām, bez apmeklējuma mērīšanas, bez datu pārdošanas: nekā tāda šeit nav.',
+    updated: 'Atjaunināts: {date}',
+    whoTitle: 'Kas ir atbildīgs',
+    who: 'Šī vietne ir Le Coup Parfait instalācija. Tā ir brīva programmatūra. To uztur vietnes administrators, un tikai viņam ir piekļuve serverim un datubāzei.',
+    contact: 'Jautājumiem par taviem datiem: {contact}.',
+    contactUnknown: 'Ja ir jautājumi par taviem datiem, raksti šīs vietnes administratoram.',
+    withoutAccountTitle: 'Bez konta',
+    withoutAccount:
+      'Vari spēlēt, mācīties un analizēt bez konta. Iestatījumi un progress tad paliek tavā pārlūkā: serveris tos neredz. Tiek saglabāta viena sīkdatne, valodai, lai servera ziņojumi būtu pareizajā (viens gads).',
+    accountTitle: 'Ar kontu',
+    accountPublic:
+      'Tavs lietotājvārds, avatars, reitingi, statistika un pēdējās partijas. Tie ir publiski: tā darbojas rangs.',
+    accountPassword: 'Tavas paroles jaucējvērtība (hash), nekad pati parole.',
+    accountGoogle:
+      'Ja ienāc ar Google: tava Google konta identifikators un, ja tā ir apstiprināta, e-pasta adrese. Google savukārt uzzina, ka ienāc Le Coup Parfait.',
+    accountEmail: 'Tava e-pasta adrese, ja to norādi: tā vajadzīga tikai paroles atjaunošanai.',
+    accountProgress:
+      'Tavas partijas, progress (nodarbības, uzdevumi, karjera, dienas izaicinājums), saglabātās analīzes un studijas, konti, kuriem seko tavs treneris, draugi un izaicinājumi.',
+    accountSessions:
+      'Tavas sesijas ar pārlūka nosaukumu, lai atpazītu savas ierīces, un sīkdatne, kas uztur pieteikšanos (30 dienas).',
     notificationsTitle: 'Paziņojumi',
+    notifications:
+      'Ja tos ieslēdz, ierīce tiek reģistrēta ar tavu laika joslu, lai ikdienas atgādinājums pienāktu laikā. Pārlūkā saturs ir šifrēts tikai tam: Google, Mozilla vai Apple to nodod, nevarot izlasīt. Android lietotnē tas iet caur Google Firebase Cloud Messaging, kas var izlasīt virsrakstu un tekstu, piemēram, „Kāds aicina tevi uz partiju”. „Vairs nesaņemt” izdzēš reģistrāciju.',
+    outsideTitle: 'Kas atstāj serveri',
+    outsideTablebase:
+      'Galotnes ar ne vairāk kā septiņām figūrām: uz Lichess galotņu datubāzēm tiek sūtīta tikai pozīcija.',
+    outsideImport:
+      'Partiju importēšana: ievadītais lietotājvārds tiek sūtīts uz chess.com vai Lichess.',
+    outsideLichess:
+      'Spēle Lichess vietnē, ja piesaisti kontu: tavs pārlūks sazinās tieši ar Lichess, kas redz tavas partijas un IP adresi. Atļauja paliek tavā ierīcē un nekad nenonāk šajā serverī. „Atsaistīt” to atsauc.',
+    outsideCoach:
+      'Tavs treneris, ja ļauj tam sekot kontam: tavs Chess.com vai Lichess lietotājvārds glabājas šeit, un mūsu serveris tur regulāri lasa tavas partijas, līdz to aptur.',
+    outsideAi:
+      'MI palīgs, ja to iestati: pozīcija vai gājieni, analīze un tavs jautājums tiek sūtīti izvēlētajam pakalpojumam (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez spēlētāju vārdiem. Atslēga, ja tā vajadzīga, iet caur šo serveri, kas to neglabā un neieraksta nevienā žurnālā. Vietējo modeli, piemēram, Ollama, tavs pārlūks izsauc tieši.',
+    outsideEmail: 'Paroles atjaunošanas vēstules uz tavu adresi.',
+    outsideVoice:
+      'Pārlūka runas sintēze atkarībā no sistēmas var izmantot tiešsaistes pakalpojumu. Paša servera balss paliek serverī.',
+    outsideNothingElse:
+      'Nekas cits: neviens fonts, skripts vai attēls netiek ielādēts no citas vietnes.',
+    chatTitle: 'Tērzēšana partijās',
+    chat: 'Tiešsaistes partijas ziņojumi glabājas tikai tās laikā. Ja par kādu ziņo, tas tiek saglabāts ar autora lietotājvārdu, lai administrators varētu to izlasīt, un tiek dzēsts vēlākais pēc 90 dienām. Bloķētie spēlētāji paliek tavā pārlūkā.',
+    retentionTitle: 'Cik ilgi',
+    retention:
+      'Dati paliek, kamēr pastāv konts. Sesijas beidzas pēc 30 dienām. Datubāzei katru dienu veido rezerves kopiju, un katru glabā 14 dienas: izdzēstie dati pilnībā pazūd pēc divām nedēļām.',
     deleteTitle: 'Dzēst savu kontu',
+    delete:
+      'Kontu vari dzēst jebkurā laikā, no profila vai īpašās lapas, lietotnē un pārlūkā. Tiek dzēsts viss, kas ir tikai tavs. Partijas, kas pieder arī pretiniekiem, paliek ar anonīmu vārdu, un nekas tajās uz tevi nenorāda.',
+    rightsTitle: 'Tavas tiesības',
+    rights:
+      'Vari lūgt savu datu kopiju, labošanu vai dzēšanu, rakstot uz iepriekš norādīto kontaktu. Ja nepiekrīti, vari vērsties arī datu aizsardzības iestādē.',
   },
 
   horsLigne: {
@@ -3160,36 +3209,266 @@ export const lv: Traduction = {
 
   arbitrage: {
     title: 'Tiesneša atgādne',
+    intro:
+      'Situācijas, kas gadās turnīros, un ko par tām saka FIDE Šaha noteikumi, 2023. gada izdevums. Turnīra nolikums var precizēt atsevišķus punktus, un tas ir noteicošais. Ja rodas šaubas, apturi pulksteņus un sauc tiesnesi.',
+    sections: 'Sadaļas',
+    disclaimer:
+      'Kopsavilkums, nevis oficiālais teksts: spēkā ir FIDE Šaha noteikumi pašreizējā redakcijā, un katras sacensības var pievienot savus nosacījumus.',
+    paceSlow: 'Klasiskais',
     paceRapid: 'Ātrais šahs',
     paceBlitz: 'Zibensšahs',
+    'touche-joue': {
+      titre: 'Pieskāries — ej',
+      p1: 'Ar tīši aiztiktu savu figūru jāizdara gājiens, bet pretinieka figūra jāsit, ja to ļauj atļauts gājiens.',
+      p2: 'Lai figūru pielabotu, pirms pieskaršanās saka „laboju”, un tikai savā gājiena kārtā.',
+      p3: 'Gājiens ir izdarīts, kad figūra palaista uz lauciņa, un pabeigts, kad nospiests pulkstenis. Starp šiem brīžiem atpakaļceļa nav.',
+      p4: 'Rokādē vispirms pieskaras karalim vai karalim un tornim reizē. Ja vispirms aiztiec torni, ar to šajā gājienā vairs nevar izdarīt rokādi: jāiet ar to.',
+      p5: 'Gājienu izdara ar vienu roku, un ar to pašu roku nospiež pulksteni.',
+    },
+    'coup-illegal': {
+      titre: 'Neatļauts gājiens',
+      p1: 'Karalis atstāts šahā, figūra ārpus savas līnijas, neatļauta rokāde, aizmirsta bandinieka pārvēršana: atgriežas pozīcijā pirms gājiena, un aiztiktajam piemēro noteikumu „pieskāries — ej”.',
+      p2: 'Pirmais pabeigtais neatļautais gājiens: divas minūtes pretiniekam. Otrais tam pašam spēlētājam: zaudējums vai neizšķirts, ja pretinieks nevar pieteikt matu.',
+      p3: 'Tiklīdz to pamana, pat pēc vairākiem gājieniem: atgriežas pozīcijā pirms tā.',
+      p4: 'Tikai kamēr pretinieks nav izdarījis nākamo gājienu. Pēc tam neatļautais gājiens paliek spēkā un partija turpinās.',
+      p5: 'Karali nekad nesit: karaļa sišana ir neatļauts gājiens, nevis uzvara.',
+      p6: 'Spēlēšanu ar abām rokām vai pulksteņa nospiešanu bez gājiena soda kā neatļautu gājienu.',
+    },
+    pendule: {
+      titre: 'Pulkstenis un karodziņš',
+      p1: 'Karodziņš nokritis, partija zaudēta, ja vien pretinieks var pieteikt matu ar kādu atļautu gājienu virkni; citādi neizšķirts.',
+      p2: 'Tiesnesis konstatē karodziņa krišanu un to paziņo.',
+      p3: 'Ja pie katra galdiņa nav tiesneša, par krišanu paziņo spēlētājs; tiesnesis uz to nenorāda.',
+      p4: 'Nokrituši abi, un nav zināms, kurš pirmais: neizšķirts pēdējā posmā, bet ātrajā šahā un zibenī vienmēr.',
+      p5: 'Pulksteni nespiež pirms gājiena, netur uz tā pirkstu, neceļ un nesit pa to.',
+      p6: 'Lai pasauktu tiesnesi, aptur abus pulksteņus. Neviens cits iemesls to neļauj.',
+    },
+    nulle: {
+      titre: 'Neizšķirts: piedāvāt, pieprasīt, konstatēt',
+      p1: 'Neizšķirtu piedāvā pēc sava gājiena un pirms pulksteņa nospiešanas. Pretinieks piekrīt vārdiski, atsakās ar gājienu. Nemitīgi piedāvājumi traucē, un par tiem soda.',
+      p2: 'Trīskārša atkārtošanās: tā pati pozīcija, tā pati gājiena kārta, tās pašas rokādes un sišanas garāmejot tiesības, trīs reizes, ne obligāti pēc kārtas.',
+      p3: 'Piecdesmit gājieni: piecdesmit katrai pusei bez sišanas un bandinieka gājiena.',
+      p4: 'Lai pieprasītu, spēlētājs, kura gājiens, pieraksta gājienu, kas rada pozīciju, to neizdara, aptur pulksteņus un sauc tiesnesi. Pareizi: neizšķirts. Nepareizi: divas minūtes pretiniekam, un pierakstītais gājiens jāizdara.',
+      p5: 'Bez pieprasījuma tiesnesis pasludina neizšķirtu piektajā atkārtojumā vai pēc 75 gājieniem bez sišanas un bandinieka gājiena.',
+      p6: 'Mirusi pozīcija: matu vairs nevar pieteikt neviens (karalis viens, karalis un laidnis, karalis un zirgs). Partija uzreiz ir neizšķirta, pat ja pēc tam nokrīt karodziņš.',
+      p7: 'Šeit, tiešsaistē: trīskāršo atkārtošanos un piecdesmit gājienu noteikumu piemēro automātiski, bez pieprasījuma. Karodziņam krītot, spēkā ir 6.9. panta atruna: neizšķirts, ja pretinieks vairs nevarēja pieteikt matu.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokāde, pārvēršana, sišana garāmejot',
+      p1: 'Rokādes nav, ja karalis vai tornis jau ir gājis, ja karalis ir šahā, šķērso uzbruktu lauciņu vai nonāk uz tā. Savukārt tornis drīkst būt uzbrukts vai šķērsot uzbruktu lauciņu.',
+      p2: 'Pārvēršana ir obligāta, figūra pēc izvēles, ne obligāti dāma. Izvēle izdarīta, tiklīdz jaunā figūra pieskaras lauciņam.',
+      p3: 'Apgriezts tornis ir tornis. Ja vajadzīgās figūras nav, apturi pulksteņus un palūdz to tiesnesim.',
+      p4: 'Sist garāmejot var tikai gājienā tūlīt pēc bandinieka dubultsoļa.',
+    },
+    notation: {
+      titre: 'Partijas pierakstīšana',
+      p1: 'Pieraksta gājienu pēc gājiena, salasāmi, algebriskajā notācijā, savus un pretinieka. Aizliegts pierakstīt gājienu pirms izdarīšanas, izņemot neizšķirta pieprasīšanai.',
+      p2: 'Mazāk par piecām minūtēm un bez vismaz trīsdesmit sekunžu piemaksas drīksti pierakstu pārtraukt. Veidlapu papildina pēc laika kontroles.',
+      p3: 'Pierakstīt nav obligāti.',
+      p4: 'Veidlapa pieder rīkotājam. Beigās abi spēlētāji uzraksta rezultātu un parakstās.',
+    },
+    telephone: {
+      titre: 'Telefoni, iziešana, uzvedība',
+      p1: 'Telefoni un visas saziņas ierīces: spēles zonā aizliegtas. Nolikums var atļaut izslēgtu ierīci somā, nepieejamā vietā.',
+      p2: 'Telefons, kas zvana vai tiek lietots: zaudējums, ja nolikums neparedz vieglāku sodu. Uzvar pretinieks, vai neizšķirts, ja viņš nevar pieteikt matu.',
+      p3: 'Spēlētājs, kura gājiens, neatstāj spēles zonu. Neviens to neatstāj bez tiesneša atļaujas.',
+      p4: 'Nekādu piezīmju, analīzes zālē, citu padomu, nekā, kas traucē pretinieku. Nepaklausība tiesnesim jau pati ir pārkāpums.',
+    },
+    resultat: {
+      titre: 'Kavēšanās, padošanās, rezultāts',
+      p1: 'Kavēšanās: pieļaujamo laiku nosaka turnīra nolikums, FIDE pēc noklusējuma nulle, Francijas nolikumos bieži trīsdesmit minūtes vai stunda. Pēc tam zaudējums, ja tiesnesis nelemj citādi.',
+      p2: 'Mats beidz partiju tajā pašā mirklī, ja gājiens ir atļauts: vēlāk nokritis karodziņš neko nemaina.',
+      p3: 'Padodas ar vārdiem. Nolikt karali vai sniegt roku nav rezultāts: to paziņo un tad pieraksta.',
+      p4: 'Tiesneša sodi, sākot no vieglākā: brīdinājums, laiks pretiniekam, laika atņemšana, zaudējums, izslēgšana no turnīra.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Izspēlēt visu partiju',
+      promesse:
+        'Tu zini, kā iet figūras. Partijas pagaidām atņem nevis stratēģija, bet aizmirsts noteikums vai uzvarēta partija, ko neproti pabeigt.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trīs noteikumi, kurus visi aizmirst',
+          pourquoi:
+            'Rokāde, sišana garāmejot un bandinieka pārvēršana šajā līmenī izšķir vairāk partiju nekā viss pārējais kopā. Kas sišanu garāmejot uzskata par neatļautu, zaudē bandinieku un tic, ka pretinieks krāpies.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mats ar karali un torni',
+          pourquoi:
+            'Galotne, līdz kurai nonāk visbiežāk, neprotot to uzvarēt. Neizšķirts pēc piecdesmit gājienu noteikuma ar tādu pārsvaru: tā gadās, un desmit minūtes to novērš.',
+        },
+        'mater-avec-la': {
+          titre: 'Mats ar dāmu bez pata',
+          pourquoi:
+            'Pats ir klasiska vilšanās ar lieku dāmu. Ir viens veids, kā no tā izvairīties, vienmēr tas pats.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Cik vērta ir katra figūra',
+          pourquoi:
+            'Atdot torni par zirgu, „jo tā ir maiņa”, maksā divus bandiniekus. Vērtības neuzmin, tās iemācās vienreiz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Pazīt matu vienā gājienā',
+          pourquoi:
+            'Pirms meklē plānu, jāredz mats, kad tas ir uz galda. To arī visātrāk trenēt: piecdesmit pozīcijas, un acs to dara pati.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Vairs nedāvināt figūras',
+      promesse:
+        'Tu proti pabeigt partiju un pieteikt matu. Visvairāk punktu tagad atņem kaut kas vienkāršs: figūra uz uzbrukta lauciņa, un partija apgriežas.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Redzēt, kas ir neaizsargāts',
+          pourquoi:
+            'Šajā pakāpienā vairumu partiju izšķir neaizsargāta figūra, nevis kombinācija. Tas ir vienīgais reflekss, kas ir simtiem punktu vērts.',
+        },
+        'la-fourchette-de': {
+          titre: 'Zirga dakša',
+          pourquoi:
+            'Iesācēji vissliktāk redz zirga gājienus, un tas soda visvairāk. Dakša te izšķir katru trešo partiju.',
+        },
+        'les-quatre-mats': {
+          titre: 'Četri mati, kuros iekrīt',
+          pourquoi:
+            'Bērnu, muļķa, Legāla, Šiliņa: pirmajās desmit partijās piedzīvosi visus, nesaprotot, kas noticis. Kas tos zina, atvaira bez domāšanas.',
+        },
+        'le-mat-du': {
+          titre: 'Pēdējās rindas mats',
+          pourquoi:
+            'Trīs bandinieki rokādi izdarījuša karaļa priekšā un tornis, kas nonāk pēdējā rindā. Biežākais mats jebkurā līmenī.',
+        },
+        'les-trois-principes': {
+          titre: 'Trīs atklātnes principi',
+          pourquoi:
+            'Nekādas teorijas: bandinieks centrā, figūras ārā, karalis drošībā. Pietiek ar trim idejām, lai desmitajā gājienā vairs nebūtu zaudēts.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Redzēt, ko gatavo pretinieks',
+      promesse:
+        'Tu vairs nedāvini figūras. Tevi bremzē tas, ka skaties uz saviem gājieniem, nevis pretinieka: visdārgākā ir taktika, kuras tuvošanos neredzēji.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Piesaiste',
+          pourquoi:
+            'Figūra karaļa priekšā vairs nevar kustēties, un visi var tai uzbrukt. Ap 1000 punktiem no šī motīva cieš visbiežāk, nezinot tā nosaukumu.',
+        },
+        'l-attaque-a': {
+          titre: 'Atklātais uzbrukums',
+          pourquoi:
+            'Gājiens, kas atver līniju citai figūrai: divi draudi reizē. Nav atvairāms, ja nekad nav redzēts.',
+        },
+        'le-memo-avant': {
+          titre: 'Pārbaude pirms katra gājiena',
+          pourquoi:
+            'Četri jautājumi, desmit sekundes: kas mainījās, kam uzbrūk, ko atstāju neaizsargātu, vai mans gājiens tur. Tā ir izmērāmā starpība starp 1000 un 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mats divos gājienos',
+          pourquoi:
+            'Divi piespiedu gājieni uz priekšu. Vingrinājums māca rēķināt un palīdz arī tur, kur mata nav.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Četras klasiskās atklātnes kļūdas',
+          pourquoi:
+            'Dāma par agru, tā pati figūra divreiz, malējie bandinieki, aizmirsta rokāde. Katrs ieradums maksā vienu tempu partijā.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spēlēt ar plānu',
+      promesse:
+        'Tu redzi abu pušu taktiku. Grūtības ir citur: kad nav ko sist, nezini, ko darīt, un gaidi pretinieka kļūdu.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Atklātās līnijas',
+          pourquoi:
+            'Pirmais jautājums mierīgā vidusspēlē: kurp torņi? Atbilde gandrīz vienmēr ir tā pati un nolasāma bandinieku struktūrā.',
         },
         'l-avant-poste': {
           titre: 'Priekšpostenis',
+          pourquoi:
+            'Zirgs uz lauciņa, kuram neuzbrūk neviens bandinieks, ir vērts vairāk nekā slikti nolikts tornis. Pirmā pozicionālā ideja, kas tiešām maina partijas.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ko grib tava atklātne',
+          pourquoi:
+            'Desmit teorijas gājieni nepalīdz, ja vienpadsmitajā nezini, ko meklē. Plāns ir trīs teikumi katrai atklātnei.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Aizstāvja novēršana',
+          pourquoi: 'Taktika plāna kalpībā: paņem figūru, kas visu tur, un pozīcija sabrūk pati.',
+        },
+        'la-securite-du': {
+          titre: 'Abu karaļu drošība',
+          pourquoi:
+            'Zināt, kad uzbrukt pretinieka karalim un kad briesmās ir tavējais. Pāragri uzbrukumi maksā vairāk nekā palaisti garām.',
         },
       },
     },
     technique: {
       nom: 'Realizēt un noturēt',
+      promesse:
+        'Tu spēlē ar plānu un neļaujies pārsteigumiem. Trūkst tehnikas: uzvarētas pozīcijas beidzas neizšķirti, un galotnes spēlē pēc izjūtas.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozīcija',
+          pourquoi:
+            'Bez šīs idejas nevienu bandinieku galotni neuzvar un nenotur. To iemācās vienā nodarbībā, un tā kalpo visu mūžu.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrāta likums',
+          pourquoi:
+            'Ar vienu skatienu zināt, vai karalis noķers bandinieku. Tas aizstāj sešu gājienu aprēķinu un nekad nekļūdās.',
+        },
+        'les-finales-objectif': {
+          titre: 'Galotnes ar norādītu mērķi',
+          pourquoi:
+            '3568 sakārtotas pozīcijas ar norādītu mērķi (uzvarēt vai noturēt neizšķirtu) un dators, kas aizsargājas, cik labi vien iespējams. Šī pakāpiena vērtīgākais treniņš.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Upuris, ko var aprēķināt',
+          pourquoi:
+            'Ap 1600 palaiž garām mazāk upuru, nekā izspēlē sliktus. Vingrinājums māca pārbaudīt, pirms atdod.',
+        },
+        'le-roi-devient': {
+          titre: 'Karalis kļūst par figūru',
+          pourquoi:
+            'Galotnē karalis uzbrūk. Kas te iestrēgst, aiz ieraduma to slēpj un ar katru gājienu zaudē tempu.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Vispirms novērst, tad virzīties',
+      promesse:
+        'Tev ir tehnika un plāni. No 2200 šķir spēle pret pretinieka idejām, ne tikai savu dēļ, un tas, ka vairs nekad nezaudē uzvarētu partiju.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Iesmi un rentgena uzbrukumi',
+          pourquoi:
+            'Motīvi, kas ir dārgi arī augstā līmenī, jo tie darbojas cauri figūrām un laika trūkumā tos slikti pārbauda.',
+        },
+        'le-zugzwang': {
+          titre: 'Cugcvangs',
+          pourquoi:
+            'Daudzās galotnēs vienīgais ceļš uz uzvaru: pretiniekam jāizdara gājiens, un katrs gājiens visu pasliktina. To sagatavo, nevis atrod.',
+        },
+        'relire-ses-propres': {
+          titre: 'Pārlasīt savas partijas',
+          pourquoi:
+            'Vispārīgas nodarbības te dod maz: labojamais ir personisks un lasāms tikai vienā vietā, tavās partijās.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozīcijas, kur viss ir aizsargāts',
+          pourquoi:
+            'Pozicionāls upuris un ilgtermiņa uzbrukums: tas, kas paliek, kad taktikas nav. Tur iegūst punktus virs 1900.',
+        },
+      },
     },
   },
 
@@ -3295,6 +3574,16 @@ export const lv: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Cik vērta ir katra figūra',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Pēdējās rindas mats',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Noķerta figūra',
@@ -3309,8 +3598,28 @@ export const lv: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Karalis kļūst par figūru',
+      },
+      opposition: {
+        title: 'Opozīcija',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrāta likums',
+      },
       'pion-passe': {
         title: 'Brīvais bandinieks',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Piesaiste',
+      },
+      decouverte: {
+        title: 'Atklātais uzbrukums',
+      },
+      'elimination-defenseur': {
+        title: 'Aizstāvja novēršana',
       },
     },
   },

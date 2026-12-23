@@ -109,7 +109,9 @@ export function PolitiqueConfidentialite({ contact }: { contact: string | null }
       </div>
 
       <p className="mt-8 text-sm text-faint">
-        {t('confidentialite.updated', { date })} ·{' '}
+        {/* Le navigateur n'a pas toujours les dates de la langue (islandais,
+            arménien, géorgien…) : on garde celle que le serveur a écrite. */}
+        <span suppressHydrationWarning>{t('confidentialite.updated', { date })}</span> ·{' '}
         <Link href="/a-propos" className="text-accent hover:underline">
           {t('nav.about')}
         </Link>

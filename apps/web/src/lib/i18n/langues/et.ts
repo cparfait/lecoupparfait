@@ -782,8 +782,57 @@ export const et: Traduction = {
 
   confidentialite: {
     title: 'Privaatsuspoliitika',
+    intro:
+      'Mida Le Coup Parfait sinu kohta teab, miks, kui kaua ja kuidas kõik kustutada. Ei reklaame, ei külastajate mõõtmist, ei andmete müüki: midagi sellist siin ei ole.',
+    updated: 'Uuendatud: {date}',
+    whoTitle: 'Kes vastutab',
+    who: 'See sait on Le Coup Parfait paigaldus. Programm on vaba tarkvara. Saiti peab selle haldur ja ainult temal on ligipääs serverile ja andmebaasile.',
+    contact: 'Küsimused sinu andmete kohta: {contact}.',
+    contactUnknown: 'Kui sul on oma andmete kohta küsimusi, kirjuta selle saidi haldurile.',
+    withoutAccountTitle: 'Ilma kontota',
+    withoutAccount:
+      'Saad mängida, õppida ja analüüsida ilma kontota. Seaded ja edenemine jäävad siis sinu brauserisse: server neid ei näe. Salvestatakse üks küpsis, keele jaoks, et serveri teated oleksid õiges keeles (üks aasta).',
+    accountTitle: 'Kontoga',
+    accountPublic:
+      'Sinu kasutajanimi, avatar, reitingud, statistika ja viimased partiid. Need on avalikud: nii edetabel töötab.',
+    accountPassword: 'Sinu parooli räsi (hash), mitte kunagi parool ise.',
+    accountGoogle:
+      "Kui logid sisse Google'iga: sinu Google'i konto tunnus ja e-posti aadress, kui see on kinnitatud. Google saab omakorda teada, et logid Le Coup Parfaiti sisse.",
+    accountEmail:
+      'Sinu e-posti aadress, kui selle annad: seda kasutatakse ainult parooli taastamiseks.',
+    accountProgress:
+      'Sinu partiid, edenemine (õppetunnid, ülesanded, karjäär, päeva väljakutse), salvestatud analüüsid ja uuringud, treeneri jälgitavad kontod, sõbrad ja väljakutsed.',
+    accountSessions:
+      'Sinu seansid koos brauseri nimega, et oma seadmed ära tunneksid, ja küpsis, mis hoiab sind sisse logituna (30 päeva).',
     notificationsTitle: 'Teavitused',
+    notifications:
+      "Kui need sisse lülitad, registreeritakse seade koos sinu ajavööndiga, et igapäevane meeldetuletus tuleks õigel ajal. Brauseris on sisu krüpteeritud ainult selle jaoks: Google, Mozilla või Apple edastab selle, suutmata seda lugeda. Androidi rakenduses liigub see läbi Google'i Firebase Cloud Messagingu, mis saab lugeda pealkirja ja teksti, näiteks „Keegi kutsub sind mängima“. „Lõpeta teavitused“ kustutab registreeringu.",
+    outsideTitle: 'Mis serverist lahkub',
+    outsideTablebase:
+      'Kuni seitsme malendiga lõppmängud: Lichessi lõppmängutabelitesse saadetakse ainult seis.',
+    outsideImport: 'Partiide import: sisestatud kasutajanimi saadetakse chess.com-i või Lichessi.',
+    outsideLichess:
+      'Mängimine Lichessis, kui konto seod: sinu brauser suhtleb otse Lichessiga, mis näeb sinu partiisid ja IP-aadressi. Luba jääb sinu seadmesse ega jõua kunagi sellesse serverisse. „Katkesta seos“ tühistab selle.',
+    outsideCoach:
+      'Sinu treener, kui lased tal kontot jälgida: sinu Chess.com-i või Lichessi kasutajanimi hoitakse siin ja meie server loeb seal regulaarselt sinu partiisid, kuni selle peatad.',
+    outsideAi:
+      'Tehisaru abiline, kui selle seadistad: seis või käigud, analüüs ja sinu küsimus lähevad valitud teenusepakkujale (OpenAI, Anthropic, Google, Mistral, OVHcloud…) ilma mängijate nimedeta. Sinu võti, kui seda on vaja, liigub läbi selle serveri, mis seda ei salvesta ega kirjuta ühtegi logisse. Kohalikku mudelit, näiteks Ollamat, kutsub sinu brauser otse.',
+    outsideEmail: 'Parooli taastamise kirjad sinu aadressile.',
+    outsideVoice:
+      'Brauseri kõnesüntees võib süsteemist olenevalt kasutada veebiteenust. Serveri enda hääl jääb serverisse.',
+    outsideNothingElse:
+      'Ei midagi muud: ühtegi fonti, skripti ega pilti ei laadita teiselt saidilt.',
+    chatTitle: 'Vestlus partiides',
+    chat: 'Reaalajas partii sõnumeid hoitakse ainult partii ajal. Kui mõnest teatad, salvestatakse see koos autori kasutajanimega, et haldur saaks seda lugeda, ja kustutatakse hiljemalt 90 päeva pärast. Blokeeritud mängijad jäävad sinu brauserisse.',
+    retentionTitle: 'Kui kaua',
+    retention:
+      'Andmed püsivad seni, kuni konto on olemas. Seansid aeguvad 30 päevaga. Andmebaas varundatakse iga päev ja iga koopiat hoitakse 14 päeva: kustutatud andmed kaovad seega lõplikult kahe nädalaga.',
     deleteTitle: 'Kustuta oma konto',
+    delete:
+      'Saad konto igal ajal kustutada, oma profiililt või eraldi lehelt, rakenduses ja brauseris. Kustutatakse kõik, mis on ainult sinu. Partiid, mis kuuluvad ka vastastele, jäävad anonüümse nime alla ja miski neis ei viita sulle.',
+    rightsTitle: 'Sinu õigused',
+    rights:
+      'Võid küsida oma andmete koopiat, parandamist või kustutamist, kirjutades ülaltoodud kontaktile. Kui sa ei nõustu, võid pöörduda ka andmekaitseasutuse poole.',
   },
 
   horsLigne: {
@@ -3160,36 +3209,267 @@ export const et: Traduction = {
 
   arbitrage: {
     title: 'Kohtuniku meelespea',
+    intro:
+      'Turniiridel ette tulevad olukorrad ja see, mida ütlevad nende kohta FIDE malereeglid, 2023. aasta väljaanne. Turniiri juhend võib mõnd punkti täpsustada ja see on ülimuslik. Kahtluse korral peata kellad ja kutsu kohtunik.',
+    sections: 'Jaotised',
+    disclaimer:
+      'Kokkuvõte, mitte ametlik tekst: määravad on kehtivad FIDE malereeglid ja iga võistlus võib lisada oma sätteid.',
+    paceSlow: 'Aeglane',
     paceRapid: 'Kiirmale',
     paceBlitz: 'Välkmale',
+    'touche-joue': {
+      titre: 'Puudutatud nupp',
+      p1: 'Tahtlikult puudutatud oma nupuga tuleb käia ja vastase nupp tuleb lüüa, kui lubatud käik seda võimaldab.',
+      p2: 'Nupu sättimiseks öeldakse enne puudutamist „j’adoube“, ja ainult oma käigukorral.',
+      p3: 'Käik on tehtud, kui nupp on väljale lahti lastud, ja lõpetatud, kui kella on vajutatud. Vahepeal tagasiteed ei ole.',
+      p4: 'Vangerdamisel puudutatakse esmalt kuningat või kuningat ja vankrit korraga. Kui puudutad enne vankrit, ei saa sellega sel käigul enam vangerdada: sellega tuleb käia.',
+      p5: 'Käik tehakse ühe käega ja sama käega vajutatakse kella.',
+    },
+    'coup-illegal': {
+      titre: 'Reeglivastane käik',
+      p1: 'Kuningas jäetud tulle, nupp oma liinilt väljas, lubamatu vangerdus, unustatud etturi muutmine: naastakse käigueelsesse seisu ja puudutatud nupule kehtib puudutamise reegel.',
+      p2: 'Esimene lõpetatud reeglivastane käik: vastasele kaks minutit. Sama mängija teine: kaotus, või viik, kui vastane ei saa matti panna.',
+      p3: 'Niipea kui märgatakse, ka mitu käiku hiljem: naastakse sellele eelnenud seisu.',
+      p4: 'Ainult seni, kuni vastane pole teinud järgmist käiku. Pärast seda jääb reeglivastane käik kehtima ja partii jätkub.',
+      p5: 'Kuningat ei lööda kunagi: tema löömine on reeglivastane käik, mitte võit.',
+      p6: 'Kahe käega mängimist või kella vajutamist ilma käiguta karistatakse nagu reeglivastast käiku.',
+    },
+    pendule: {
+      titre: 'Kell ja lipp',
+      p1: 'Lipp kukkus, partii kaotatud, välja arvatud juhul, kui vastane ei saa matti panna ühegi lubatud käikude jadaga: viik.',
+      p2: 'Kohtunik teeb lipu kukkumise kindlaks ja teatab sellest.',
+      p3: 'Kui iga laua juures kohtunikku pole, peab kukkumise nõudma mängija; kohtunik sellele ei osuta.',
+      p4: 'Mõlemad lipud kukkunud ja pole teada, kumb enne: viik viimases perioodis, kiir- ja välkmales alati.',
+      p5: 'Kella ei vajutata enne käiku, sõrme ei hoita sellel, kella ei tõsteta ega lööda.',
+      p6: 'Kohtuniku kutsumiseks peatatakse mõlemad kellad. Ükski muu põhjus seda ei luba.',
+    },
+    nulle: {
+      titre: 'Viik: pakkuda, nõuda, tuvastada',
+      p1: 'Viiki pakutakse pärast oma käiku ja enne kella vajutamist. Vastane nõustub sõnaga, keeldub käiguga. Pidev pakkumine häirib ja selle eest karistatakse.',
+      p2: 'Kolmekordne kordus: sama seis, sama käigukord, samad vangerduse ja möödaminnes löömise õigused, kolm korda, mitte tingimata järjest.',
+      p3: 'Viiskümmend käiku: kummaltki viiskümmend ilma löömise ja etturikäiguta.',
+      p4: 'Nõudmiseks kirjutab käigul olija üles käigu, mis seisu tekitab, ei tee seda, peatab kellad ja kutsub kohtuniku. Õige: viik. Vale: vastasele kaks minutit ja kirjutatud käik tuleb teha.',
+      p5: 'Nõudmata kuulutab kohtunik viigi välja viiendal kordusel või pärast 75 käiku ilma löömise ja etturikäiguta.',
+      p6: 'Surnud seis: keegi ei saa enam matti panna (üksik kuningas, kuningas ja oda, kuningas ja ratsu). Partii on kohe viik, isegi kui hiljem lipp kukub.',
+      p7: 'Siin veebis: kolmekordne kordus ja viiekümne käigu reegel rakenduvad ise, ilma nõudmata. Lipu kukkumisel kehtib artikli 6.9 erand: viik, kui vastane ei saanud enam matti panna.',
+    },
+    'coups-speciaux': {
+      titre: 'Vangerdus, etturi muutumine, möödaminnes löömine',
+      p1: 'Vangerdada ei saa, kui kuningas või vanker on juba käinud, kui kuningas on tules, läbib rünnatud välja või jõuab sellele. Vanker aga võib olla rünnatud või läbida rünnatud välja.',
+      p2: 'Etturi muutmine on kohustuslik ja nupp vabalt valitav, mitte tingimata lipp. Valik on tehtud, kui uus nupp välja puudutab.',
+      p3: 'Tagurpidi vanker on vanker. Kui soovitud nupp puudub, peata kellad ja küsi seda kohtunikult.',
+      p4: 'Möödaminnes saab lüüa ainult käigul vahetult pärast etturi topeltsammu.',
+    },
+    notation: {
+      titre: 'Partii kirjutamine',
+      p1: 'Kirjutatakse käik käigu järel, loetavalt ja algebralises notatsioonis, enda ja vastase omad. Käiku ei tohi enne tegemist üles kirjutada, välja arvatud viigi nõudmiseks.',
+      p2: 'Alla viie minuti ja ilma vähemalt kolmekümnesekundilise lisata võid kirjutamise lõpetada. Leht täiendatakse pärast ajakontrolli.',
+      p3: 'Kirjutamine ei ole kohustuslik.',
+      p4: 'Partiileht kuulub korraldajale. Lõpus kirjutavad mõlemad mängijad tulemuse ja annavad allkirja.',
+    },
+    telephone: {
+      titre: 'Telefonid, lahkumine, käitumine',
+      p1: 'Telefonid ja kõik sidevahendid: mängualal keelatud. Juhend võib lubada väljalülitatud seadet kotis, käeulatusest eemal.',
+      p2: 'Telefon, mis heliseb või mida käsitsetakse: kaotus, kui juhend ei näe ette leebemat karistust. Vastane võidab, või viik, kui matt pole võimalik.',
+      p3: 'Käigul olija ei lahku mängualalt. Keegi ei lahku sealt kohtuniku loata.',
+      p4: 'Ei märkmeid, ei analüüsi saalis, ei kõrvaliste nõu, ei midagi vastast häirivat. Kohtuniku eiramine on juba iseenesest rikkumine.',
+    },
+    resultat: {
+      titre: 'Hilinemine, alistumine, tulemus',
+      p1: 'Hilinemine: lubatud aeg on turniiri juhendis, FIDE-l vaikimisi null, Prantsuse juhendites sageli kolmkümmend minutit või tund. Edasi kaotus, kui kohtunik ei otsusta teisiti.',
+      p2: 'Matt lõpetab partii samal hetkel, kui käik on lubatud: hiljem kukkunud lipp ei muuda midagi.',
+      p3: 'Alistutakse sõnaga. Kuninga pikali panek või käe ulatamine ei ole tulemus: see öeldakse ja siis kirjutatakse.',
+      p4: 'Kohtuniku karistused leebemast alates: hoiatus, lisaaeg vastasele, aja vähendamine, kaotus, turniirilt eemaldamine.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Mängida terve partii lõpuni',
+      promesse:
+        'Sa tead, kuidas nupud käivad. Partiisid ei vii veel strateegia, vaid unustatud reegel või võidetud partii, mida sa ei oska lõpetada.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Kolm reeglit, mille kõik unustavad',
+          pourquoi:
+            'Vangerdus, möödaminnes löömine ja etturi muutumine otsustavad sel tasemel rohkem partiisid kui kõik muu kokku. Kes peab möödaminnes löömist keelatuks, kaotab etturi ja usub, et vastane tegi sohki.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt kuninga ja vankriga',
+          pourquoi:
+            'Lõppmäng, milleni jõutakse kõige sagedamini, oskamata seda võita. Viik viiekümne käigu reegli järgi nii suure eelisega: seda juhtub, ja kümme minutit hoiab selle ära.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt lipuga ilma patita',
+          pourquoi:
+            'Patt on klassikaline pettumus, kui sul on lipp rohkem. On üks viis seda vältida, alati sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Kui palju iga nupp väärt on',
+          pourquoi:
+            'Vankri vahetamine ratsu vastu, „sest see on vahetus“, maksab kaks etturit. Väärtusi ei arvata, need õpitakse ühe korra.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tunne ära ühekäiguline matt',
+          pourquoi:
+            'Enne kui otsid plaani, pead nägema matti, kui see on olemas. Seda on ka kõige kiirem harjutada: viiskümmend seisu ja silm teeb seda ise.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Enam mitte malendeid kinkida',
+      promesse:
+        'Sa oskad partii lõpetada ja matti panna. Kõige rohkem punkte viib nüüd midagi lihtsat: nupp rünnatud väljal, ja partii pöördub.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Näe, mis on kaitseta',
+          pourquoi:
+            'Sel astmel otsustab enamiku partiisid kaitseta nupp, mitte kombinatsioon. See on ainus refleks, mis on väärt sadu punkte.',
+        },
+        'la-fourchette-de': {
+          titre: 'Ratsu kahvel',
+          pourquoi:
+            'Algajad näevad ratsu käike kõige halvemini ja ratsu karistab kõige rohkem. Kahvel otsustab siin iga kolmanda partii.',
+        },
+        'les-quatre-mats': {
+          titre: 'Neli matti, millesse langetakse',
+          pourquoi:
+            'Lapsematt, lollimatt, Légal, Shilling: esimeses kümnes partiis kohtad neid kõiki, mõistmata, mis juhtus. Kes neid tunneb, tõrjub need mõtlemata.',
+        },
+        'le-mat-du': {
+          titre: 'Viimase rea matt',
+          pourquoi:
+            'Kolm etturit vangerdanud kuninga ees ja vanker, mis jõuab viimasele reale. Kõige sagedasem matt igal tasemel.',
+        },
+        'les-trois-principes': {
+          titre: 'Avangu kolm põhimõtet',
+          pourquoi:
+            'Ei mingit teooriat: ettur keskele, nupud välja, kuningas kaitstud. Kolmest mõttest piisab, et kümnendal käigul enam mitte kaotusseisus olla.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Näha, mida vastane kavandab',
+      promesse:
+        'Sa ei kingi enam nuppe ära. Sind pidurdab see, et vaatad oma käike, mitte vastase omi: kõige kallim on taktika, mille tulekut sa ei näinud.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Sidumine',
+          pourquoi:
+            'Kuninga ees olev nupp ei saa enam liikuda ja kõik võivad seda rünnata. Umbes 1000 punkti juures kannatatakse selle motiivi all kõige sagedamini, teadmata selle nime.',
+        },
+        'l-attaque-a': {
+          titre: 'Avarünnak',
+          pourquoi:
+            'Käik, mis avab liini teisele nupule: kaks ähvardust korraga. Võimatu tõrjuda, kui sa pole seda kunagi näinud.',
+        },
+        'le-memo-avant': {
+          titre: 'Kontroll enne iga käiku',
+          pourquoi:
+            'Neli küsimust, kümme sekundit: mis muutus, mida rünnatakse, mille jätan kaitseta, kas mu käik peab vastu. See on mõõdetav vahe 1000 ja 1300 vahel.',
+        },
+        'le-mat-en': {
+          titre: 'Matt kahe käiguga',
+          pourquoi:
+            'Kaks sunnitud käiku ette. Harjutus õpetab arvutama ja aitab ka seal, kus matti ei ole.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Neli klassikalist avanguviga',
+          pourquoi:
+            'Lipp liiga vara, sama nupp kaks korda, äärmised etturid, unustatud vangerdus. Iga harjumus maksab ühe tempo partii kohta.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Mängida plaaniga',
+      promesse:
+        'Sa näed mõlema poole taktikat. Mure on mujal: kui midagi pole lüüa, ei tea sa, mida teha, ja ootad teise viga.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Avatud liinid',
+          pourquoi:
+            'Rahuliku keskmängu esimene küsimus: kuhu vankrid? Vastus on peaaegu alati sama ja paistab etturistruktuurist.',
         },
         'l-avant-poste': {
           titre: 'Eelpost',
+          pourquoi:
+            'Ratsu väljal, mida ükski ettur ei saa rünnata, on väärt rohkem kui halvasti paigutatud vanker. Esimene positsiooniline mõte, mis partiisid tõesti muudab.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mida su avang tahab',
+          pourquoi:
+            'Kümme käiku teooriat ei aita, kui üheteistkümnendal ei tea, mida otsid. Plaan on kolm lauset avangu kohta.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Kaitsja kõrvaldamine',
+          pourquoi:
+            'Taktika plaani teenistuses: võtad nupu, mis kõike hoiab, ja seis variseb ise kokku.',
+        },
+        'la-securite-du': {
+          titre: 'Mõlema kuninga julgeolek',
+          pourquoi:
+            'Teada, millal rünnata vastase kuningat ja millal on ohus sinu oma. Enneaegsed rünnakud maksavad rohkem kui kasutamata jäänud.',
         },
       },
     },
     technique: {
       nom: 'Realiseerida ja vastu pidada',
+      promesse:
+        'Sa mängid plaaniga ega lase end üllatada. Puudu on tehnika: võidetud seisud lõpevad viigiga ja lõppmänge mängitakse tunde järgi.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opositsioon',
+          pourquoi:
+            'Ilma selle mõtteta ei võideta ega hoita ühtki etturilõppmängu. Selle õpib ühe õppetunniga ja see teenib terve elu.',
+        },
+        'la-regle-du': {
+          titre: 'Ruudu reegel',
+          pourquoi:
+            'Näha ühe pilguga, kas kuningas jõuab etturile järele. See asendab kuue käigu arvutuse ega eksi kunagi.',
+        },
+        'les-finales-objectif': {
+          titre: 'Lõppmängud antud eesmärgiga',
+          pourquoi:
+            '3568 järjestatud seisu antud eesmärgiga (võida või hoia viiki) ja arvuti, mis kaitseb nii hästi kui võimalik. Selle astme kasulikem treening.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Ohver, mida saab arvutada',
+          pourquoi:
+            'Umbes 1600 juures jääb ohvreid nägemata vähem, kui neid halvasti mängitakse. Harjutus õpetab kontrollima, enne kui annad.',
+        },
+        'le-roi-devient': {
+          titre: 'Kuningas muutub nupuks',
+          pourquoi:
+            'Lõppmängus kuningas ründab. Kes siin takerdub, peidab ta harjumusest ära ja kaotab iga käiguga tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Ennetada enne edasiminekut',
+      promesse:
+        'Sul on tehnika ja plaanid. 2200-st lahutab sind mäng teise ideede vastu, mitte ainult enda omade nimel, ja see, et enam kunagi võidetud partiid ei kaota.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Vardad ja röntgenrünnakud',
+          pourquoi:
+            'Motiivid, mis on kallid ka kõrgel tasemel, sest need mõjuvad läbi nuppude ja ajahädas kontrollitakse neid halvasti.',
+        },
+        'le-zugzwang': {
+          titre: 'Käigusund',
+          pourquoi:
+            'Paljudes lõppmängudes ainus tee võidule: vastane peab käima ja iga käik teeb asja hullemaks. Seda valmistatakse ette, seda ei leita.',
+        },
+        'relire-ses-propres': {
+          titre: 'Oma partiide ülelugemine',
+          pourquoi:
+            'Üldised õppetunnid annavad siin vähe: parandada jääb isiklik, ja seda saab lugeda ainult ühest kohast, sinu partiidest.',
+        },
+        'les-positions-ou': {
+          titre: 'Seisud, kus kõik on kaitstud',
+          pourquoi:
+            'Positsiooniline ohver ja pikaajaline rünnak: see, mis jääb, kui taktikat pole. Sealt tulevad punktid üle 1900.',
+        },
+      },
     },
   },
 
@@ -3294,6 +3574,16 @@ export const et: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Kui palju iga nupp väärt on',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Viimase rea matt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Lõksu jäänud nupp',
@@ -3308,8 +3598,28 @@ export const et: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kuningas muutub nupuks',
+      },
+      opposition: {
+        title: 'Opositsioon',
+      },
+      'regle-du-carre': {
+        title: 'Ruudu reegel',
+      },
       'pion-passe': {
         title: 'Vabaettur',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Sidumine',
+      },
+      decouverte: {
+        title: 'Avarünnak',
+      },
+      'elimination-defenseur': {
+        title: 'Kaitsja kõrvaldamine',
       },
     },
   },

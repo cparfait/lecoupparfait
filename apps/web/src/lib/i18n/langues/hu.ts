@@ -816,8 +816,58 @@ export const hu: Traduction = {
 
   confidentialite: {
     title: 'Adatvédelmi szabályzat',
+    intro:
+      'Mit tud rólad a Le Coup Parfait, miért, meddig, és hogyan törölhető minden. Nincs hirdetés, nincs látogatottságmérés, nincs továbbadás: ilyesmi itt nem létezik.',
+    updated: 'Frissítve: {date}',
+    whoTitle: 'Ki a felelős',
+    who: 'Ez az oldal a Le Coup Parfait nevű szabad szoftver egy példánya. Az üzemeltetője működteti, és csak ő fér hozzá a szerverhez és az adatbázishoz.',
+    contact: 'Az adataiddal kapcsolatos bármely kérdésben: {contact}.',
+    contactUnknown:
+      'Az adataiddal kapcsolatos bármely kérdésben írj ennek a példánynak az üzemeltetőjének.',
+    withoutAccountTitle: 'Fiók nélkül',
+    withoutAccount:
+      'Fiók nélkül is játszhatsz, tanulhatsz és elemezhetsz. A beállításaid és a haladásod ilyenkor a böngésződben maradnak: a szerver nem látja őket. Egyetlen süti kerül mentésre, a nyelvhez, hogy a szerver üzenetei a megfelelőn szóljanak (egy év).',
+    accountTitle: 'Fiókkal',
+    accountPublic:
+      'A felhasználóneved, az avatárod, a pontszámaid, a statisztikáid és a legutóbbi játszmáid. Nyilvánosak: így működik egy ranglista.',
+    accountPassword: 'A jelszavad lenyomata (hash), soha nem maga a jelszó.',
+    accountGoogle:
+      'Ha Google-lel lépsz be: a Google-fiókod azonosítója és, ha igazolt, az e-mail-címed. A Google pedig megtudja, hogy belépsz a Le Coup Parfait-ra.',
+    accountEmail: 'Az e-mail-címed, ha megadod: csak a jelszó visszaállítására szolgál.',
+    accountProgress:
+      'A játszmáid, a haladásod (leckék, feladványok, karrier, napi kihívás), a mentett elemzéseid és tanulmányaid, az edződ által követett fiókok, a barátaid és a kihívásaid.',
+    accountSessions:
+      'A munkameneteid a böngésző nevével, hogy felismerd az eszközeidet, és a süti, amely bejelentkezve tart (30 nap).',
     notificationsTitle: 'Értesítések',
+    notifications:
+      'Ha bekapcsolod őket, az eszköz az időzónáddal együtt kerül regisztrálásra, hogy a napi emlékeztető jókor érkezzen. Böngészőben a tartalom csak annak a böngészőnek van titkosítva: a Google, a Mozilla vagy az Apple úgy továbbítja, hogy nem tudja elolvasni. Az Android-alkalmazásban a Google Firebase Cloud Messaging szolgáltatásán megy át, amely olvashatja a címet és a szöveget, például: „Valaki játszani hív”. A(z) „Ne kapjak többet” törli a regisztrációt.',
+    outsideTitle: 'Mi hagyja el a szervert',
+    outsideTablebase:
+      'Legfeljebb hét bábos végjátékok: csak az állás megy a Lichess végjáték-adatbázisaihoz.',
+    outsideImport:
+      'Játszmáid importálása: a beírt felhasználónév a chess.com-hoz vagy a Lichesshez kerül.',
+    outsideLichess:
+      'Játék a Lichessen, ha összekapcsolod a fiókod: a böngésződ közvetlenül a Lichess-szel beszél, amely látja a játszmáidat és az IP-címedet. Az engedély az eszközödön marad, és soha nem jut el erre a szerverre. A(z) „Leválasztás” visszavonja.',
+    outsideCoach:
+      'Az edződ, ha engeded, hogy kövessen egy fiókot: a Chess.com- vagy Lichess-felhasználóneved itt tárolódik, és a szerverünk rendszeresen olvassa ott a játszmáidat, amíg le nem állítod.',
+    outsideAi:
+      'Az MI-asszisztens, ha beállítod: az állás vagy a lépések, az elemzés és a kérdésed a választott szolgáltatóhoz megy (OpenAI, Anthropic, Google, Mistral, OVHcloud…), a játékosok neve nélkül. A kulcsod, ha kell, ezen a szerveren halad át, amely nem tárolja, és semmilyen naplóba nem írja be. Helyi modellt, például az Ollamát, közvetlenül a böngésződ hívja.',
+    outsideEmail: 'A jelszó-visszaállító e-mailek, a címedre.',
+    outsideVoice:
+      'A böngésződ beszédszintézise a rendszertől függően online szolgáltatást használhat. A szerver saját hangja a szerveren marad.',
+    outsideNothingElse:
+      'Semmi más: sem betűtípus, sem szkript, sem kép nem töltődik be más oldalról.',
+    chatTitle: 'Csevegés a játszmákban',
+    chat: 'Az élő játszma üzenetei csak a játszma idejére maradnak meg. Ha jelentesz egyet, a szerzője felhasználónevével együtt mentésre kerül, hogy az üzemeltető elolvashassa, majd legkésőbb 90 nap múlva törlődik. A letiltott játékosok listája a böngésződben marad.',
+    retentionTitle: 'Meddig',
+    retention:
+      'Az adataid addig maradnak, amíg a fiókod létezik. A munkamenetek 30 nap után lejárnak. Az adatbázisról naponta készül mentés, amely 14 napig marad meg: a törölt adatok tehát két hét után teljesen eltűnnek.',
     deleteTitle: 'Fiók törlése',
+    delete:
+      'A fiókodat bármikor törölheted, a profilodból vagy a külön oldalról, az alkalmazásban és a böngészőben is. Minden törlődik, ami csak a tiéd. A játszmáid, amelyek az ellenfeleidé is, névtelenül maradnak meg, semmi nem utal rád.',
+    rightsTitle: 'A jogaid',
+    rights:
+      'A fenti elérhetőségen kérheted az adataid másolatát, javítását vagy törlését. Ha nem értesz egyet, az adatvédelmi hatósághoz is fordulhatsz.',
   },
 
   horsLigne: {
@@ -3275,36 +3325,267 @@ export const hu: Traduction = {
 
   arbitrage: {
     title: 'Versenybírói segédlet',
+    intro:
+      'Versenyeken előforduló helyzetek, és amit a FIDE sakkszabályainak 2023-as kiadása mond róluk. A versenykiírás pontosíthat egyes pontokat: az az elsődleges. Kétség esetén állítsd meg az órát, és hívd a bírót.',
+    sections: 'Szakaszok',
+    disclaimer:
+      'Összefoglaló, nem a hivatalos szöveg: a FIDE hatályos sakkszabályai az irányadók, és minden verseny hozzáteheti a saját előírásait.',
+    paceSlow: 'Hosszú',
     paceRapid: 'Rapid',
     paceBlitz: 'Villám',
+    'touche-joue': {
+      titre: 'Fogott báb lép',
+      p1: 'A szándékosan megérintett saját bábbal lépni kell, az ellenfélét ütni kell, ha ezt szabályos lépés lehetővé teszi.',
+      p2: 'Ha igazítani akarsz egy bábot, érintés előtt mondd: „igazítok”, és csak akkor, ha te jössz.',
+      p3: 'A lépés megtörtént, ha a bábot elengedted a mezőjén, és befejezett, ha megnyomtad az órát. A kettő között nincs visszaút.',
+      p4: 'Sáncoláskor előbb a királyt érinted, vagy a királyt és a bástyát együtt. Ha a bástyát fogtad meg előbb, azzal ebben a lépésben már nem sáncolhatsz: lépned kell vele.',
+      p5: 'Egy kézzel lépsz, és ugyanazzal a kézzel nyomod meg az órát.',
+    },
+    'coup-illegal': {
+      titre: 'Szabálytalan lépés',
+      p1: 'Sakkban hagyott király, vonaláról letért báb, tiltott sáncolás, elfelejtett átváltozás: vissza a lépés előtti állásba, és a megérintett bábra a „fogott báb lép” érvényes.',
+      p2: 'Első befejezett szabálytalan lépés: két perc az ellenfélnek. Ugyanannak a játékosnak a másodiknál: vesztett játszma, vagy döntetlen, ha az ellenfél nem tud mattot adni.',
+      p3: 'Amint észreveszik, akár több lépéssel később is: vissza az előtte lévő állásba.',
+      p4: 'Csak addig, amíg az ellenfél nem tette meg a következő lépését. Utána a szabálytalan lépés marad, és a játszma folytatódik.',
+      p5: 'A királyt soha nem ütjük: a király leütése szabálytalan lépés, nem győzelem.',
+      p6: 'Két kézzel játszani vagy lépés nélkül megnyomni az órát szabálytalan lépésnek számít.',
+    },
+    pendule: {
+      titre: 'Óra és zászló',
+      p1: 'Leesett a zászló, elveszett a játszma, kivéve, ha az ellenfél semmilyen szabályos lépéssorral nem tud mattot adni: döntetlen.',
+      p2: 'A bíró megállapítja a zászlóesést, és bejelenti.',
+      p3: 'Ha nincs bíró minden táblánál, a játékosnak kell igényelnie; a bíró nem szól.',
+      p4: 'Mindkét zászló leesett, és nem tudni, melyik előbb: döntetlen az utolsó szakaszban, rapidban és villámban mindig.',
+      p5: 'Az órát nem nyomjuk meg lépés előtt, nem tartjuk rajta az ujjunkat, nem emeljük fel és nem ütjük meg.',
+      p6: 'A bíró hívásához mindkét órát megállítjuk. Más ok nem engedi.',
+    },
+    nulle: {
+      titre: 'Döntetlen: ajánlani, igényelni, megállapítani',
+      p1: 'Döntetlent a saját lépésed után, az óra megnyomása előtt ajánlasz. Az ellenfél szóval fogadja el, lépéssel utasítja el. Az állandó ajánlgatás zavaró, és büntetik.',
+      p2: 'Háromszori ismétlés: ugyanaz az állás, ugyanaz a fél lép, ugyanazok a sáncolási és en passant jogok, háromszor, nem feltétlenül egymás után.',
+      p3: 'Ötven lépés: mindkét oldalon ötven, ütés és gyaloglépés nélkül.',
+      p4: 'Igényléshez a soron lévő játékos leírja az állást létrehozó lépést, nem lépi meg, megállítja az órákat, és hívja a bírót. Helyes: döntetlen. Téves: két perc az ellenfélnek, és a leírt lépést meg kell lépni.',
+      p5: 'Igény nélkül a bíró az ötödik ismétlésnél vagy hetvenöt ütés és gyaloglépés nélküli lépés után döntetlent hirdet.',
+      p6: 'Holt állás: már senki nem adhat mattot (egyedül a király, király és futó, király és huszár). Azonnal döntetlen, akkor is, ha utána leesik egy zászló.',
+      p7: 'Itt, online: a háromszori ismétlés és az ötvenlépéses szabály magától érvényesül. Zászlóesésnél a 6.9. cikk kivétele él: döntetlen, ha az ellenfél már nem adhatott mattot.',
+    },
+    'coups-speciaux': {
+      titre: 'Sáncolás, átváltozás, en passant',
+      p1: 'Nincs sáncolás, ha a király vagy a bástya már lépett, ha a király sakkban áll, támadott mezőn halad át vagy oda érkezik. A bástya viszont állhat támadásban, és áthaladhat támadott mezőn.',
+      p2: 'Az átváltozás kötelező, a báb szabadon választható, nem csak vezér lehet. A választás akkor végleges, amikor az új báb a mezőhöz ér.',
+      p3: 'A fejjel lefelé álló bástya bástya. Ha hiányzik a kívánt báb, megállítod az órákat, és kéred a bírótól.',
+      p4: 'En passant ütni csak közvetlenül a gyalog kettős lépése után lehet.',
+    },
+    notation: {
+      titre: 'A játszma írása',
+      p1: 'Lépésről lépésre, olvashatóan, algebrai jelöléssel írod a sajátodat és az ellenfélét. Előre leírni a lépést tilos, kivéve döntetlen igénylésekor.',
+      p2: 'Öt perc alatt, legalább harminc másodperces többletidő nélkül abbahagyhatod az írást. Az időellenőrzés után pótolod.',
+      p3: 'Írni nem kötelező.',
+      p4: 'A játszmalap a szervezőé. A végén mindkét játékos ráírja az eredményt, és aláírja.',
+    },
+    telephone: {
+      titre: 'Telefon, távozás, viselkedés',
+      p1: 'Telefon és minden kommunikáló eszköz tilos a játéktérben. A kiírás engedhet kikapcsolt eszközt, táskában, elérhetetlen helyen.',
+      p2: 'Megszólaló vagy kézbe vett telefon: vesztett játszma, ha a kiírás nem enyhébb. Az ellenfél nyer, vagy döntetlen, ha nem adhat mattot.',
+      p3: 'Aki lépésre következik, nem hagyja el a játékteret. A bíró engedélye nélkül senki sem hagyja el.',
+      p4: 'Se jegyzet, se elemzés a teremben, se tanács mástól, se bármi, ami zavarja az ellenfelet. A bírónak nem engedelmeskedni már maga is vétség.',
+    },
+    resultat: {
+      titre: 'Késés, feladás, eredmény',
+      p1: 'Késés: a türelmi idő a versenykiírás szerinti, a FIDE-nél alapból nulla, a francia kiírásokban gyakran harminc perc vagy egy óra. Azon túl vesztes játszma, ha a bíró másként nem dönt.',
+      p2: 'A matt a lépés pillanatában lezárja a játszmát, ha szabályos: az utána leeső zászló nem számít.',
+      p3: 'Feladni szóval kell. A király eldöntése vagy a kéznyújtás nem eredmény: bejelented, majd leírod.',
+      p4: 'A bíró büntetései az enyhétől a súlyosig: figyelmeztetés, többletidő az ellenfélnek, időlevonás, vesztett játszma, kizárás a versenyből.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Végigjátszani egy játszmát',
+      promesse:
+        'Tudod, hogyan lépnek a bábok. Még nem a stratégia miatt vesztesz, hanem egy elfelejtett szabály vagy egy nyert játszma miatt, amelyet nem tudsz befejezni.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Három szabály, amelyet mindenki elfelejt',
+          pourquoi:
+            'A sáncolás, az en passant és az átváltozás ezen a szinten több játszmát dönt el, mint minden más együtt. Aki szabálytalannak hiszi az en passant ütést, gyalogot veszít, és azt gondolja, az ellenfél csalt.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt királlyal és bástyával',
+          pourquoi:
+            'Ehhez a végjátékhoz jutsz a leggyakrabban úgy, hogy nem tudod megnyerni. Döntetlen az ötvenlépéses szabállyal ekkora előnyben: megesik, és tíz perc megelőzi.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt vezérrel, patt nélkül',
+          pourquoi:
+            'A patt a klasszikus csalódás vezérelőnyben. Egy módszer elkerüli, mindig ugyanaz.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Mennyit ér egy-egy báb',
+          pourquoi:
+            'Bástyát adni huszárért, „mert ez csere”, két gyalogba kerül. Az értékeket nem kitalálni kell, hanem egyszer megtanulni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Egylépéses matt felismerése',
+          pourquoi:
+            'Mielőtt tervet keresel, látnod kell a mattot, ha ott van. Ez gyakorolható a leggyorsabban: ötven állás, és a szemed magától megtalálja.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nem ajándékozni több bábut',
+      promesse:
+        'Be tudsz fejezni egy játszmát, és tudsz mattot adni. Most egy egyszerű dolog viszi el a legtöbb pontot: egy támadott mezőn hagyott báb, és fordul a játszma.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Látni, mi lóg',
+          pourquoi:
+            'Ezen a fokon a játszmák többségét egy védtelen báb dönti el, nem kombináció. Ez az egyetlen reflex, amely több száz pontot ér.',
+        },
+        'la-fourchette-de': {
+          titre: 'A huszárvilla',
+          pourquoi:
+            'A kezdők a huszár lépéseit látják a legrosszabbul, és az büntet a legjobban. Itt minden harmadik játszmát villa dönt el.',
+        },
+        'les-quatre-mats': {
+          titre: 'A négy matt, amelybe belesétálsz',
+          pourquoi:
+            'Susztermatt, bolondmatt, Légal, Shilling: az első tíz játszmádban mindet megkapod, és nem érted, mi történt. Aki ismeri, gondolkodás nélkül kivédi.',
+        },
+        'le-mat-du': {
+          titre: 'Alapsori matt',
+          pourquoi:
+            'Három gyalog a sáncolt király előtt, és egy bástya az utolsó soron. Minden szinten ez a leggyakoribb matt.',
+        },
+        'les-trois-principes': {
+          titre: 'A megnyitás három elve',
+          pourquoi:
+            'Semmi elmélet: gyalog a centrumba, bábok a játékba, király biztonságban. Három gondolat elég, hogy a tizedik lépésnél már ne állj vesztésre.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Látni, mire készül az ellenfél',
+      promesse:
+        'Már nem ajándékozol el bábokat. Az fog vissza, hogy a saját lépéseidet nézed, nem az övéit: az a taktika kerül a legtöbbe, amelyet nem láttál jönni.',
+      leviers: {
+        'le-clouage': {
+          titre: 'A kötés',
+          pourquoi:
+            'A király előtt álló báb nem mozdulhat, és bárki támadhatja. 1000 pont körül ezt a motívumot szenvedik el a legtöbbször, név nélkül.',
+        },
+        'l-attaque-a': {
+          titre: 'A felfedett támadás',
+          pourquoi:
+            'Lépés, amely egy másik báb vonalát nyitja meg: két fenyegetés egyszerre. Kivédhetetlen, ha sosem láttad.',
+        },
+        'le-memo-avant': {
+          titre: 'Ellenőrző lista minden lépés előtt',
+          pourquoi:
+            'Négy kérdés, tíz másodperc: mi változott, mit támad, mit hagyok lógva, jó-e a lépésem. Ez a mérhető különbség 1000 és 1300 között.',
+        },
+        'le-mat-en': {
+          titre: 'Kétlépéses matt',
+          pourquoi:
+            'Két kényszerített lépés előre. Ez a gyakorlat tanít meg számolni, és matt nélküli állásokban is segít.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'A négy klasszikus megnyitási hiba',
+          pourquoi:
+            'Korai vezér, ugyanaz a báb kétszer, szélső gyalogok, elfelejtett sáncolás. Mindegyik szokás egy tempóba kerül játszmánként.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Tervvel játszani',
+      promesse:
+        'Mindkét oldalon látod a taktikát. Máshol a gond: ha nincs mit ütni, nem tudod, mit tegyél, és az ellenfél hibájára vársz.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Nyílt vonalak',
+          pourquoi:
+            'Egy nyugodt középjáték első kérdése: hová menjenek a bástyáim? A válasz szinte mindig ugyanaz, és a gyalogszerkezetből olvasható ki.',
         },
         'l-avant-poste': {
           titre: 'Az előőrs',
+          pourquoi:
+            'Az a huszár, amelyet egyetlen gyalog sem támadhat, többet ér egy rosszul álló bástyánál. Az első pozíciós gondolat, amely tényleg változtat.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mit akar a megnyitásod',
+          pourquoi:
+            'Tíz lépés elmélet semmit sem ér, ha a tizenegyediknél nem tudod, mit keresel. A terv megnyitásonként három mondat.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'A védő eltávolítása',
+          pourquoi:
+            'Taktika egy terv szolgálatában: elveszed azt a bábot, amely mindent tart, és az állás magától összeomlik.',
+        },
+        'la-securite-du': {
+          titre: 'Mindkét király biztonsága',
+          pourquoi:
+            'Tudni, mikor támadd az ellenfél királyát, és mikor a tiéd van veszélyben. A korai támadás többe kerül, mint az elmulasztott.',
         },
       },
     },
     technique: {
       nom: 'Értékesíteni és kitartani',
+      promesse:
+        'Tervvel játszol, és már nem lepnek meg. A technika hiányzik: döntetlenre végződő nyert állások és ösztönből játszott végjátékok.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Az oppozíció',
+          pourquoi:
+            'E nélkül egyetlen gyalogvégjáték sem nyerhető vagy tartható. Egy lecke alatt megtanulható, és egy életre szól.',
+        },
+        'la-regle-du': {
+          titre: 'A négyzetszabály',
+          pourquoi:
+            'Egy pillantással tudni, hogy a király utoléri-e a gyalogot. Hat lépés számolását váltja ki, és sosem téved.',
+        },
+        'les-finales-objectif': {
+          titre: 'Végjátékok megadott céllal',
+          pourquoi:
+            '3568 rendezett állás megadott céllal (nyerni vagy döntetlent tartani) és egy géppel, amely a lehető legjobban védekezik. E fok leghasznosabb edzése.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'A kiszámítható áldozat',
+          pourquoi:
+            '1600 körül kevesebb áldozatot hagynak ki, mint ahány rosszat játszanak. A gyakorlat arra tanít, hogy adás előtt ellenőrizz.',
+        },
+        'le-roi-devient': {
+          titre: 'A király bábbá válik',
+          pourquoi:
+            'A végjátékban a király támad. Aki itt megreked, megszokásból elrejti, és minden lépéssel tempót veszít.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Előbb megelőzni, aztán előretörni',
+      promesse:
+        'Megvan a technika és a terv. A 2200-hoz az kell, hogy az ellenfél elképzelései ellen is játssz, ne csak a sajátjaidért, és többé ne veszíts el nyert játszmát.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Nyársak és röntgentámadások',
+          pourquoi:
+            'Magas szinten is drága motívumok, mert bábokon át hatnak, és időzavarban nehéz ellenőrizni őket.',
+        },
+        'le-zugzwang': {
+          titre: 'Lépéskényszer',
+          pourquoi:
+            'Sok végjátékban az egyetlen út a nyeréshez: az ellenfélnek lépnie kell, és minden lépés ront. Ezt előkészíteni kell, nem megtalálni.',
+        },
+        'relire-ses-propres': {
+          titre: 'A saját játszmáid újraolvasása',
+          pourquoi:
+            'Itt az általános leckék keveset adnak: ami javítanivaló maradt, személyes, és csak egy helyen olvasható, a saját játszmáidban.',
+        },
+        'les-positions-ou': {
+          titre: 'Állások, ahol minden védve van',
+          pourquoi:
+            'A pozíciós áldozat és a hosszú távú támadás: ami marad, ha nincs taktika. Ott szerezhetők az 1900 fölötti pontok.',
+        },
+      },
     },
   },
 
@@ -3410,6 +3691,16 @@ export const hu: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Mennyit ér egy-egy báb',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Alapsori matt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Csapdába esett bábu',
@@ -3424,8 +3715,28 @@ export const hu: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'A király bábbá válik',
+      },
+      opposition: {
+        title: 'Az oppozíció',
+      },
+      'regle-du-carre': {
+        title: 'A négyzetszabály',
+      },
       'pion-passe': {
         title: 'A szabadgyalog',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'A kötés',
+      },
+      decouverte: {
+        title: 'A felfedett támadás',
+      },
+      'elimination-defenseur': {
+        title: 'A védő eltávolítása',
       },
     },
   },

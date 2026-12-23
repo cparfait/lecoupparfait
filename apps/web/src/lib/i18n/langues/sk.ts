@@ -777,8 +777,56 @@ export const sk: Traduction = {
 
   confidentialite: {
     title: 'Zásady ochrany súkromia',
+    intro:
+      'Čo o tebe Le Coup Parfait vie, prečo, ako dlho a ako to všetko zmazať. Žiadne reklamy, žiadne meranie návštevnosti, žiadny predaj údajov: nič z toho tu nie je.',
+    updated: 'Aktualizované: {date}',
+    whoTitle: 'Kto zodpovedá',
+    who: 'Tento web je inštancia Le Coup Parfait, slobodného softvéru. Prevádzkuje ju jej správca a len ten má prístup k serveru a databáze.',
+    contact: 'S otázkami o svojich údajoch píš na: {contact}.',
+    contactUnknown: 'S otázkami o svojich údajoch píš správcovi tejto inštancie.',
+    withoutAccountTitle: 'Bez účtu',
+    withoutAccount:
+      'Hrať, učiť sa a analyzovať sa dá aj bez účtu. Nastavenia a postup potom zostávajú v prehliadači: server ich nevidí. Ukladá sa jediný súbor cookie, pre jazyk, aby správy servera boli v správnom (jeden rok).',
+    accountTitle: 'S účtom',
+    accountPublic:
+      'Používateľské meno, avatar, ratingy, štatistiky a posledné partie. Sú verejné: tak funguje rebríček.',
+    accountPassword: 'Odtlačok (hash) hesla, nikdy nie samotné heslo.',
+    accountGoogle:
+      'Pri prihlásení cez Google: identifikátor účtu Google a, ak je overená, e-mailová adresa. Google sa zase dozvie, že sa prihlasuješ do Le Coup Parfait.',
+    accountEmail: 'E-mailová adresa, ak ju zadáš: slúži len na obnovu hesla.',
+    accountProgress:
+      'Tvoje partie, postup (lekcie, úlohy, kariéra, výzva dňa), uložené analýzy a štúdie, účty, ktoré sleduje tvoj tréner, priatelia a výzvy.',
+    accountSessions:
+      'Tvoje relácie s názvom prehliadača, aby sa dali zariadenia spoznať, a súbor cookie, ktorý drží prihlásenie (30 dní).',
     notificationsTitle: 'Upozornenia',
+    notifications:
+      'Keď ich zapneš, zariadenie sa zaregistruje s tvojím časovým pásmom, aby denná pripomienka prišla včas. V prehliadači je obsah zašifrovaný len preň: Google, Mozilla alebo Apple ho odovzdajú bez toho, aby ho mohli prečítať. V aplikácii pre Android ide cez Firebase Cloud Messaging od Googlu, ktorý môže čítať nadpis aj text, napríklad „Niekto ťa pozýva hrať“. „Už nedostávať“ registráciu zmaže.',
+    outsideTitle: 'Čo opúšťa server',
+    outsideTablebase:
+      'Koncovky s najviac siedmimi figúrami: do databáz koncoviek Lichess sa posiela len pozícia.',
+    outsideImport:
+      'Import partií: zadané používateľské meno sa posiela na chess.com alebo Lichess.',
+    outsideLichess:
+      'Hra na Lichess, ak prepojíš účet: prehliadač hovorí priamo s Lichess, ktorý vidí tvoje partie a IP adresu. Oprávnenie zostáva v tvojom zariadení a na tento server sa nikdy nedostane. „Odpojiť“ ho zruší.',
+    outsideCoach:
+      'Tréner, ak mu dovolíš sledovať účet: tvoje meno na Chess.com alebo Lichess sa tu uchováva a náš server tam pravidelne číta tvoje partie, kým to nezastavíš.',
+    outsideAi:
+      'AI asistent, ak ho nastavíš: pozícia alebo ťahy, analýza a tvoja otázka idú k zvolenému poskytovateľovi (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez mien hráčov. Kľúč, ak je potrebný, prechádza týmto serverom, ktorý ho neuchováva ani nezapisuje do žiadneho záznamu. Miestny model, napríklad Ollama, volá priamo prehliadač.',
+    outsideEmail: 'E-maily na obnovu hesla, na tvoju adresu.',
+    outsideVoice:
+      'Hlasová syntéza prehliadača môže podľa systému používať online službu. Vlastný hlas servera zostáva na serveri.',
+    outsideNothingElse: 'Nič ďalšie: žiadne písmo, skript ani obrázok sa nenačítava z iného webu.',
+    chatTitle: 'Chat v partiách',
+    chat: 'Správy zo živej partie sa uchovávajú len počas partie. Keď nejakú nahlásiš, uloží sa s menom autora, aby ju správca mohol prečítať, a najneskôr po 90 dňoch sa zmaže. Zablokovaní hráči zostávajú v tvojom prehliadači.',
+    retentionTitle: 'Ako dlho',
+    retention:
+      'Údaje zostávajú, kým existuje účet. Relácie vypršia po 30 dňoch. Databáza sa zálohuje každý deň a každá záloha sa drží 14 dní: zmazané údaje teda po dvoch týždňoch zmiznú úplne.',
     deleteTitle: 'Odstrániť účet',
+    delete:
+      'Účet môžeš zmazať kedykoľvek, z profilu alebo zo zvláštnej stránky, v aplikácii aj v prehliadači. Zmaže sa všetko, čo patrí len tebe. Partie, ktoré patria aj súperom, zostanú pod anonymným menom a nič v nich na teba neukazuje.',
+    rightsTitle: 'Tvoje práva',
+    rights:
+      'O kópiu svojich údajov, ich opravu alebo zmazanie môžeš požiadať na vyššie uvedenom kontakte. Pri nezhode sa môžeš obrátiť aj na úrad na ochranu osobných údajov.',
   },
 
   horsLigne: {
@@ -3137,36 +3185,267 @@ export const sk: Traduction = {
 
   arbitrage: {
     title: 'Pomôcka pre rozhodcov',
+    intro:
+      'Situácie z turnajov a čo o nich hovoria Pravidlá šachu FIDE, vydanie 2023. Poriadok turnaja môže niektoré body spresniť a má prednosť. V pochybnostiach zastav hodiny a zavolaj rozhodcu.',
+    sections: 'Oddiely',
+    disclaimer:
+      'Súhrn, nie oficiálny text: platia Pravidlá šachu FIDE v aktuálnom znení a každá súťaž môže pridať vlastné ustanovenia.',
+    paceSlow: 'Vážne',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Dotknuté — hrané',
+      p1: 'Úmyselne dotknutou vlastnou figúrou sa musí ťahať a súperovu brať, ak to dovoľuje prípustný ťah.',
+      p2: 'Kto chce figúru zrovnať, povie „upravujem“ skôr, než sa jej dotkne, a len keď je na ťahu.',
+      p3: 'Ťah je vykonaný, keď je figúra pustená na pole, a dokončený po stlačení hodín. Medzi tým niet cesty späť.',
+      p4: 'Pri rošáde sa najprv berie kráľ, alebo kráľ a veža naraz. Keď sa prvej dotkneš veže, týmto ťahom s ňou už nemožno rošovať: musíš ňou ťahať.',
+      p5: 'Ťahá sa jednou rukou a tou istou rukou sa stláčajú hodiny.',
+    },
+    'coup-illegal': {
+      titre: 'Neprípustný ťah',
+      p1: 'Kráľ ponechaný v šachu, figúra mimo svojej línie, nedovolená rošáda, zabudnutá premena: vracia sa pozícia pred ťahom a na dotknuté platí „dotknuté — hrané“.',
+      p2: 'Prvý dokončený neprípustný ťah: súper dostane dve minúty. Druhý u toho istého hráča: prehra, alebo remíza, keď súper nemôže dať mat.',
+      p3: 'Len čo si to niekto všimne, aj o niekoľko ťahov neskôr: vracia sa pozícia pred ním.',
+      p4: 'Len kým súper nevykonal ďalší ťah. Potom neprípustný ťah platí a hrá sa ďalej.',
+      p5: 'Kráľ sa nikdy neberie: vziať kráľa je neprípustný ťah, nie výhra.',
+      p6: 'Hrať oboma rukami alebo stlačiť hodiny bez ťahu sa trestá ako neprípustný ťah.',
+    },
+    pendule: {
+      titre: 'Hodiny a zástavka',
+      p1: 'Zástavka spadla, partia je prehratá, ibaže súper nemôže dať mat nijakým radom prípustných ťahov: remíza.',
+      p2: 'Rozhodca zistí pád zástavky a oznámi ho.',
+      p3: 'Ak nie je rozhodca pri každej šachovnici, pád reklamuje hráč; rozhodca naň neupozorní.',
+      p4: 'Spadli obe a nevie sa, ktorá skôr: remíza v poslednej časti, v rapide a blesku vždy.',
+      p5: 'Hodiny sa nestláčajú pred ťahom, nedrží sa na nich prst, nedvíhajú sa a neudiera sa do nich.',
+      p6: 'Na privolanie rozhodcu sa zastavia oboje hodiny. Žiadny iný dôvod to nedovoľuje.',
+    },
+    nulle: {
+      titre: 'Remíza: ponúknuť, reklamovať, zistiť',
+      p1: 'Remíza sa ponúka po vlastnom ťahu a pred stlačením hodín. Súper prijme slovom, odmietne ťahom. Neustále ponúkanie ruší a trestá sa.',
+      p2: 'Trojité opakovanie: rovnaká pozícia, rovnaká strana na ťahu, rovnaké práva na rošádu a branie mimochodom, trikrát, nie nutne za sebou.',
+      p3: 'Päťdesiat ťahov: päťdesiat na každej strane bez brania a ťahu pešiakom.',
+      p4: 'Kto reklamuje, je na ťahu, zapíše ťah, ktorý pozíciu vytvorí, nezahrá ho, zastaví hodiny a zavolá rozhodcu. Správne: remíza. Chybne: súperovi dve minúty a zapísaný ťah sa musí zahrať.',
+      p5: 'Bez reklamácie vyhlási rozhodca remízu pri piatom opakovaní alebo po 75 ťahoch bez brania a ťahu pešiakom.',
+      p6: 'Mŕtva pozícia: mat už nemôže dať nikto (samotný kráľ, kráľ a strelec, kráľ a jazdec). Partia je hneď remíza, aj keď potom spadne zástavka.',
+      p7: 'Tu online: trojité opakovanie a päťdesiat ťahov sa uplatnia samy, bez reklamácie. Pri páde zástavky platí výnimka z článku 6.9: remíza, keď súper už nemohol dať mat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rošáda, premena, branie mimochodom',
+      p1: 'Rošáda nejde, keď kráľ alebo veža už ťahali, keď je kráľ v šachu, prechádza napadnutým poľom alebo na ňom skončí. Veža však napadnutá byť môže a cez napadnuté pole prejsť smie.',
+      p2: 'Premena je povinná a figúra ľubovoľná, nie nutne dáma. Voľba platí, len čo sa nová figúra dotkne poľa.',
+      p3: 'Veža hore nohami je veža. Ak figúra chýba, zastav hodiny a vypýtaj si ju od rozhodcu.',
+      p4: 'Branie mimochodom ide len v ťahu hneď po dvojkroku pešiaka.',
+    },
+    notation: {
+      titre: 'Zápis partie',
+      p1: 'Zapisuje sa ťah po ťahu, čitateľne, v algebrickej notácii, svoje aj súperove. Zapísať svoj ťah vopred je zakázané, okrem reklamácie remízy.',
+      p2: 'Pod päť minút a bez prídavku aspoň tridsiatich sekúnd smieš prestať zapisovať. Po časovej kontrole sa zápis doplní.',
+      p3: 'Zapisovať nie je povinné.',
+      p4: 'Partiár patrí usporiadateľovi. Nakoniec naň obaja hráči napíšu výsledok a podpíšu sa.',
+    },
+    telephone: {
+      titre: 'Telefóny, odchod, správanie',
+      p1: 'Telefóny a všetko, čo komunikuje: v hracom priestore zakázané. Poriadok môže povoliť vypnutý prístroj v taške, mimo dosahu.',
+      p2: 'Telefón zazvoní alebo s ním niekto narába: prehra, ak poriadok neurčuje miernejší trest. Vyhráva súper, alebo remíza, keď mat dať nemôže.',
+      p3: 'Kto je na ťahu, neopúšťa hrací priestor. Nikto ho neopúšťa bez súhlasu rozhodcu.',
+      p4: 'Žiadne poznámky, analýza v sále, rady tretích osôb ani nič, čo ruší súpera. Neposlúchnuť rozhodcu je samo osebe priestupok.',
+    },
+    resultat: {
+      titre: 'Meškanie, vzdanie, výsledok',
+      p1: 'Meškanie: toleranciu určuje poriadok turnaja, vo FIDE bežne nula, vo francúzskych poriadkoch často tridsať minút alebo hodina. Potom kontumácia, ak rozhodca nerozhodne inak.',
+      p2: 'Mat ukončí partiu v okamihu ťahu, ak je prípustný: zástavka spadnutá potom nič nemení.',
+      p3: 'Vzdáva sa slovom. Položiť kráľa alebo podať ruku nie je výsledok: oznámi sa a potom zapíše.',
+      p4: 'Tresty rozhodcu od najmiernejšieho: napomenutie, čas navyše súperovi, odpočítaný čas, prehra, vylúčenie z turnaja.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Dohrať celú partiu',
+      promesse:
+        'Vieš, ako figúry ťahajú. O partie ťa zatiaľ nepripravuje stratégia, ale zabudnuté pravidlo alebo vyhratá partia, ktorú nevieš dotiahnuť.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Tri pravidlá, na ktoré všetci zabúdajú',
+          pourquoi:
+            'Rošáda, branie mimochodom a premena rozhodujú na tejto úrovni viac partií než všetko ostatné dokopy. Kto má branie mimochodom za nedovolené, stratí pešiaka a verí, že súper podvádza.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat kráľom a vežou',
+          pourquoi:
+            'Koncovka, ku ktorej sa dôjde najčastejšie a nevie sa vyhrať. Remíza podľa päťdesiatich ťahov s takou prevahou: stáva sa to a desať minút tomu zabráni.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat dámou bez patu',
+          pourquoi:
+            'Pat je klasické sklamanie s dámou navyše. Existuje jeden spôsob, ako sa mu vyhnúť, vždy ten istý.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Akú má ktorá figúra cenu',
+          pourquoi:
+            'Vymeniť vežu za jazdca, „lebo je to výmena“, stojí dvoch pešiakov. Stupnica sa neuhádne, naučí sa raz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Spoznať mat jedným ťahom',
+          pourquoi:
+            'Skôr než hľadáš plán, musíš vidieť mat, keď tam je. Je to aj najrýchlejšie cvičenie: päťdesiat pozícií a oko to zvládne samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Už nedarovať figúry',
+      promesse:
+        'Vieš dohrať partiu a dať mat. Najviac bodov teraz stojí niečo prosté: figúra na napadnutom poli a partia sa otočí.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vidieť, čo visí',
+          pourquoi:
+            'Na tomto stupni väčšinou rozhoduje nekrytá figúra, nie kombinácia. Je to jediný reflex, ktorý má cenu stoviek bodov.',
+        },
+        'la-fourchette-de': {
+          titre: 'Jazdcova vidlička',
+          pourquoi:
+            'Ťahy jazdca vidia začiatočníci najhoršie a trestá najviac. Vidlička tu rozhoduje každú tretiu partiu.',
+        },
+        'les-quatre-mats': {
+          titre: 'Štyri maty, do ktorých sa padá',
+          pourquoi:
+            'Šustrovský, bláznov, Légalov, Shilling: v prvých desiatich partiách ťa stretnú všetky a nebudeš vedieť, čo sa stalo. Kto ich pozná, odvráti ich bez rozmýšľania.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na poslednom rade',
+          pourquoi:
+            'Traja pešiaci pred kráľom po rošáde a veža, ktorá príde na posledný rad. Najčastejší mat na každej úrovni.',
+        },
+        'les-trois-principes': {
+          titre: 'Tri zásady otvorenia',
+          pourquoi:
+            'Žiadna teória: pešiak do centra, figúry von, kráľ v bezpečí. Tri myšlienky stačia, aby v desiatom ťahu už nebolo prehraté.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Vidieť, čo súper chystá',
+      promesse:
+        'Figúry už nedaruješ. Brzdí ťa, že hľadíš na svoje ťahy, a nie na jeho: najdrahšia je taktika, ktorú nebolo vidieť prichádzať.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Väzba',
+          pourquoi:
+            'Figúra pred kráľom už nemôže ťahať a napadnúť ju môže každý. Okolo 1000 bodov sa týmto motívom trpí najčastejšie bez toho, aby sa poznalo jeho meno.',
+        },
+        'l-attaque-a': {
+          titre: 'Odťažný útok',
+          pourquoi:
+            'Ťah, ktorý otvorí líniu inej figúre: dve hrozby naraz. Neodvrátiš ho, ak ho nepoznáš.',
+        },
+        'le-memo-avant': {
+          titre: 'Kontrola pred každým ťahom',
+          pourquoi:
+            'Štyri otázky, desať sekúnd: čo sa zmenilo, čo napáda, čo nechávam visieť, drží môj ťah. To je merateľný rozdiel medzi 1000 a 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat druhým ťahom',
+          pourquoi:
+            'Dva vynútené ťahy dopredu. Cvičenie učí počítať a pomáha aj tam, kde mat nie je.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Štyri klasické chyby v otvorení',
+          pourquoi:
+            'Dáma priskoro, tá istá figúra dvakrát, krajní pešiaci, zabudnutá rošáda. Každý zvyk stojí tempo na partiu.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Hrať s plánom',
+      promesse:
+        'Vidíš taktiku oboch strán. Ťažkosť je inde: keď nie je čo brať, nevieš, čo robiť, a čakáš na súperovu chybu.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Otvorené stĺpce',
+          pourquoi:
+            'Prvá otázka pokojnej strednej hry: kam s vežami? Odpoveď je skoro vždy rovnaká a číta sa z pešiakovej štruktúry.',
         },
         'l-avant-poste': {
           titre: 'Predsunutá pozícia',
+          pourquoi:
+            'Jazdec na poli, ktoré nenapadne žiadny pešiak, má väčšiu cenu než zle stojaca veža. Prvá pozičná myšlienka, ktorá naozaj mení partie.',
+        },
+        'les-enjeux-de': {
+          titre: 'O čo ide tvojmu otvoreniu',
+          pourquoi:
+            'Desať ťahov teórie nepomôže, keď v jedenástom nevieš, čo hľadáš. Plán sú tri vety na otvorenie.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Odstránenie obrancu',
+          pourquoi:
+            'Taktika v službách plánu: vezmeš figúru, ktorá všetko drží, a pozícia sa zrúti sama.',
+        },
+        'la-securite-du': {
+          titre: 'Bezpečie oboch kráľov',
+          pourquoi:
+            'Vedieť, kedy útočiť na súperovho kráľa a kedy je v ohrození ten tvoj. Predčasné útoky stoja viac než premárnené.',
         },
       },
     },
     technique: {
       nom: 'Premeniť a udržať',
+      promesse:
+        'Hráš s plánom a nenecháš sa prekvapiť. Chýba technika: vyhraté pozície končia remízou a koncovky sa hrajú podľa citu.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozícia',
+          pourquoi:
+            'Bez nej sa žiadna pešiaková koncovka nevyhrá ani neudrží. Naučíš sa ju v jednej lekcii a slúži celý život.',
+        },
+        'la-regle-du': {
+          titre: 'Pravidlo štvorca',
+          pourquoi:
+            'Na jeden pohľad vedieť, či kráľ dobehne pešiaka. Nahradí výpočet na šesť ťahov a nikdy sa nemýli.',
+        },
+        'les-finales-objectif': {
+          titre: 'Koncovky s daným cieľom',
+          pourquoi:
+            '3568 zoradených pozícií s daným cieľom (vyhrať alebo udržať remízu) a počítač, ktorý sa bráni, ako najlepšie sa dá. Najvýnosnejší tréning tohto stupňa.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Obeť, ktorá sa dá spočítať',
+          pourquoi:
+            'Okolo 1600 sa menej obetí prehliadne, než koľko sa ich zahrá zle. Cvičenie učí preveriť, skôr než niečo dáš.',
+        },
+        'le-roi-devient': {
+          titre: 'Kráľ sa stáva figúrou',
+          pourquoi:
+            'V koncovke kráľ útočí. Kto sa tu zasekne, zo zvyku ho schováva a každým ťahom stráca tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Najprv predchádzať, potom postupovať',
+      promesse:
+        'Máš techniku aj plány. Od 2200 ťa delí hra proti súperovým myšlienkam, nielen pre tie vlastné, a už nikdy neprehrať vyhratú partiu.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Röntgeny',
+          pourquoi:
+            'Motívy, ktoré zostávajú drahé aj na vysokej úrovni, lebo pôsobia cez figúry a v časovej tiesni sa zle kontrolujú.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'V mnohých koncovkách jediná cesta k výhre: súper musí ťahať a každý ťah všetko zhorší. Pripravuje sa, nenachádza.',
+        },
+        'relire-ses-propres': {
+          titre: 'Čítať vlastné partie',
+          pourquoi:
+            'Všeobecné lekcie tu prinášajú málo: zostáva opraviť to osobné a prečítať sa to dá na jedinom mieste, v tvojich partiách.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozície, kde je všetko kryté',
+          pourquoi:
+            'Pozičná obeť a dlhodobý útok: to, čo zostane, keď žiadna taktika nie je. Tam sa získavajú body nad 1900.',
+        },
+      },
     },
   },
 
@@ -3271,6 +3550,16 @@ export const sk: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Akú má ktorá figúra cenu',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na poslednom rade',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Chytená figúra',
@@ -3285,8 +3574,28 @@ export const sk: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kráľ sa stáva figúrou',
+      },
+      opposition: {
+        title: 'Opozícia',
+      },
+      'regle-du-carre': {
+        title: 'Pravidlo štvorca',
+      },
       'pion-passe': {
         title: 'Voľný pešiak',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Väzba',
+      },
+      decouverte: {
+        title: 'Odťažný útok',
+      },
+      'elimination-defenseur': {
+        title: 'Odstránenie obrancu',
       },
     },
   },

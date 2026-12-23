@@ -782,8 +782,58 @@ export const lt: Traduction = {
 
   confidentialite: {
     title: 'Privatumo politika',
+    intro:
+      'Ką Le Coup Parfait apie tave žino, kodėl, kiek laiko ir kaip viską ištrinti. Jokių reklamų, jokio lankomumo matavimo, jokio duomenų pardavimo: nieko tokio čia nėra.',
+    updated: 'Atnaujinta: {date}',
+    whoTitle: 'Kas atsakingas',
+    who: 'Ši svetainė yra laisvosios programos Le Coup Parfait diegimas. Ją prižiūri jos administratorius, ir tik jis turi prieigą prie serverio ir duomenų bazės.',
+    contact: 'Klausimais apie tavo duomenis: {contact}.',
+    contactUnknown: 'Klausimais apie tavo duomenis rašyk šios svetainės administratoriui.',
+    withoutAccountTitle: 'Be paskyros',
+    withoutAccount:
+      'Gali žaisti, mokytis ir analizuoti be paskyros. Nustatymai ir pažanga tada lieka tavo naršyklėje: serveris jų nemato. Išsaugomas vienas slapukas, kalbai, kad serverio pranešimai būtų tinkama kalba (vieneri metai).',
+    accountTitle: 'Su paskyra',
+    accountPublic:
+      'Tavo vartotojo vardas, avataras, reitingai, statistika ir naujausios partijos. Jie vieši: taip veikia reitingų lentelė.',
+    accountPassword: 'Tavo slaptažodžio maiša (hash), niekada pats slaptažodis.',
+    accountGoogle:
+      'Jei prisijungi su Google: tavo Google paskyros identifikatorius ir, jei patvirtintas, el. pašto adresas. Google savo ruožtu sužino, kad jungiesi prie Le Coup Parfait.',
+    accountEmail:
+      'Tavo el. pašto adresas, jei jį nurodai: jis naudojamas tik slaptažodžiui atkurti.',
+    accountProgress:
+      'Tavo partijos, pažanga (pamokos, uždaviniai, karjera, dienos iššūkis), išsaugotos analizės ir studijos, paskyros, kurias seka tavo treneris, draugai ir iššūkiai.',
+    accountSessions:
+      'Tavo seansai su naršyklės pavadinimu, kad atpažintum savo įrenginius, ir slapukas, kuris palaiko prisijungimą (30 dienų).',
     notificationsTitle: 'Pranešimai',
+    notifications:
+      'Jei juos įjungi, įrenginys užregistruojamas su tavo laiko juosta, kad dienos priminimas ateitų laiku. Naršyklėje turinys užšifruotas tik jai: Google, Mozilla ar Apple jį perduoda negalėdami perskaityti. „Android“ programėlėje jis eina per Google Firebase Cloud Messaging, kuri gali skaityti antraštę ir tekstą, pavyzdžiui, „Kažkas kviečia tave žaisti“. „Nebegauti“ ištrina registraciją.',
+    outsideTitle: 'Kas palieka serverį',
+    outsideTablebase:
+      'Endšpiliai su ne daugiau kaip septyniomis figūromis: į Lichess endšpilių bazes siunčiama tik pozicija.',
+    outsideImport:
+      'Partijų importas: įvestas vartotojo vardas siunčiamas į chess.com arba Lichess.',
+    outsideLichess:
+      'Žaidimas Lichess svetainėje, jei susieji paskyrą: tavo naršyklė bendrauja tiesiai su Lichess, kuri mato tavo partijas ir IP adresą. Leidimas lieka tavo įrenginyje ir niekada nepatenka į šį serverį. „Atsieti“ jį atšaukia.',
+    outsideCoach:
+      'Tavo treneris, jei leidi jam sekti paskyrą: tavo Chess.com ar Lichess vartotojo vardas saugomas čia, o mūsų serveris ten reguliariai skaito tavo partijas, kol tai sustabdysi.',
+    outsideAi:
+      'DI padėjėjas, jei jį nustatai: pozicija ar ėjimai, analizė ir tavo klausimas siunčiami pasirinktam teikėjui (OpenAI, Anthropic, Google, Mistral, OVHcloud…), be žaidėjų vardų. Raktas, jei jo reikia, eina per šį serverį, kuris jo nesaugo ir neįrašo į jokį žurnalą. Vietinį modelį, pavyzdžiui, Ollama, tavo naršyklė kviečia tiesiogiai.',
+    outsideEmail: 'Slaptažodžio atkūrimo laiškai tavo adresu.',
+    outsideVoice:
+      'Naršyklės kalbos sintezė, priklausomai nuo sistemos, gali naudoti internetinę paslaugą. Paties serverio balsas lieka serveryje.',
+    outsideNothingElse:
+      'Nieko daugiau: joks šriftas, scenarijus ar paveikslėlis neįkeliamas iš kitos svetainės.',
+    chatTitle: 'Pokalbiai partijose',
+    chat: 'Tiesioginės partijos žinutės saugomos tik jos metu. Jei apie kurią nors praneši, ji išsaugoma su autoriaus vartotojo vardu, kad administratorius galėtų perskaityti, ir ištrinama vėliausiai po 90 dienų. Užblokuoti žaidėjai lieka tavo naršyklėje.',
+    retentionTitle: 'Kiek laiko',
+    retention:
+      'Duomenys lieka, kol yra paskyra. Seansai baigiasi po 30 dienų. Duomenų bazės kopija daroma kasdien, ir kiekviena saugoma 14 dienų: ištrinti duomenys visiškai dingsta po dviejų savaičių.',
     deleteTitle: 'Ištrinti savo paskyrą',
+    delete:
+      'Paskyrą gali ištrinti bet kada, iš profilio arba specialaus puslapio, programėlėje ir naršyklėje. Ištrinama viskas, kas yra tik tavo. Partijos, kurios priklauso ir varžovams, lieka anoniminiu vardu, be nieko, kas rodytų į tave.',
+    rightsTitle: 'Tavo teisės',
+    rights:
+      'Gali prašyti savo duomenų kopijos, juos pataisyti ar ištrinti, rašydami aukščiau nurodytu kontaktu. Jei nesutinki, gali kreiptis ir į duomenų apsaugos instituciją.',
   },
 
   horsLigne: {
@@ -3166,36 +3216,267 @@ export const lt: Traduction = {
 
   arbitrage: {
     title: 'Teisėjo atmintinė',
+    intro:
+      'Situacijos, pasitaikančios turnyruose, ir ką apie jas sako FIDE šachmatų taisyklės, 2023 m. leidimas. Turnyro nuostatai gali patikslinti kai kuriuos punktus, ir jie svarbesni. Kilus abejonių, sustabdyk laikrodžius ir kviesk teisėją.',
+    sections: 'Skyriai',
+    disclaimer:
+      'Tai santrauka, o ne oficialus tekstas: galioja dabartinės FIDE šachmatų taisyklės, o kiekvienos varžybos gali pridėti savo nuostatų.',
+    paceSlow: 'Klasikiniai',
     paceRapid: 'Greitieji',
     paceBlitz: 'Žaibo',
+    'touche-joue': {
+      titre: 'Palietei — eik',
+      p1: 'Tyčia paliesta sava figūra reikia eiti, o varžovo figūrą reikia kirsti, jei tai leidžia taisyklingas ėjimas.',
+      p2: 'Norint pataisyti figūrą, prieš paliečiant sakoma „taisau“, ir tik savo ėjimo metu.',
+      p3: 'Ėjimas padarytas, kai figūra paleista langelyje, ir užbaigtas, kai paspaustas laikrodis. Tarp jų kelio atgal nėra.',
+      p4: 'Rokiruojantis pirma paliečiamas karalius arba karalius ir bokštas kartu. Palietus pirma bokštą, tuo ėjimu su juo rokiruotis nebegalima: juo reikia eiti.',
+      p5: 'Ėjimas daromas viena ranka, ir ta pačia ranka spaudžiamas laikrodis.',
+    },
+    'coup-illegal': {
+      titre: 'Netaisyklingas ėjimas',
+      p1: 'Karalius paliktas po šachu, figūra nuklydo nuo savo linijos, neleistina rokiruotė, užmirštas virtimas: grįžtama į poziciją prieš ėjimą, o paliestai figūrai taikoma taisyklė „palietei — eik“.',
+      p2: 'Pirmas užbaigtas netaisyklingas ėjimas: dvi minutės varžovui. Antras to paties žaidėjo: pralaimėjimas arba lygiosios, jei varžovas negali duoti mato.',
+      p3: 'Vos pastebėjus, net po kelių ėjimų: grįžtama į poziciją prieš jį.',
+      p4: 'Tik kol varžovas nepadarė kito ėjimo. Vėliau netaisyklingas ėjimas lieka galioti ir partija tęsiama.',
+      p5: 'Karalius niekada nekertamas: jį nukirsti yra netaisyklingas ėjimas, o ne pergalė.',
+      p6: 'Žaidimas abiem rankomis ar laikrodžio paspaudimas be ėjimo baudžiamas kaip netaisyklingas ėjimas.',
+    },
+    pendule: {
+      titre: 'Laikrodis ir vėliavėlė',
+      p1: 'Vėliavėlė nukrito, partija pralaimėta, nebent varžovas negali duoti mato jokia taisyklingų ėjimų seka: lygiosios.',
+      p2: 'Teisėjas nustato vėliavėlės kritimą ir jį paskelbia.',
+      p3: 'Jei prie kiekvienos lentos nėra teisėjo, apie kritimą pareiškia žaidėjas; teisėjas to nenurodo.',
+      p4: 'Nukrito abi ir nežinia, kuri pirma: paskutiniame etape lygiosios, o greituosiuose ir žaibo visada.',
+      p5: 'Laikrodis nespaudžiamas prieš ėjimą, pirštas ant jo nelaikomas, jis nekilnojamas ir nedaužomas.',
+      p6: 'Teisėjui pakviesti sustabdomi abu laikrodžiai. Jokia kita priežastis to neleidžia.',
+    },
+    nulle: {
+      titre: 'Lygiosios: siūlyti, reikalauti, nustatyti',
+      p1: 'Lygiosios siūlomos po savo ėjimo ir prieš spaudžiant laikrodį. Varžovas sutinka žodžiu, atsisako ėjimu. Nuolatinis siūlymas trukdo ir baudžiamas.',
+      p2: 'Trijų kartų pasikartojimas: ta pati pozicija, ta pati eilė eiti, tos pačios rokiruotės ir kirtimo prasilenkiant teisės, tris kartus, nebūtinai iš eilės.',
+      p3: 'Penkiasdešimt ėjimų: po penkiasdešimt kiekvienos pusės be kirtimo ir be pėstininko ėjimo.',
+      p4: 'Reikalaudamas žaidėjas, kurio eilė, užrašo ėjimą, sukuriantį poziciją, jo nedaro, sustabdo laikrodžius ir kviečia teisėją. Teisingai: lygiosios. Klaidingai: dvi minutės varžovui, o užrašytą ėjimą reikia padaryti.',
+      p5: 'Be reikalavimo teisėjas skelbia lygiąsias po penkto pasikartojimo arba po 75 ėjimų be kirtimo ir be pėstininko ėjimo.',
+      p6: 'Mirusi pozicija: mato nebegali duoti niekas (vienas karalius, karalius ir rikis, karalius ir žirgas). Partija iškart baigiasi lygiosiomis, net jei vėliau nukrinta vėliavėlė.',
+      p7: 'Čia, internete: trijų kartų pasikartojimas ir penkiasdešimties ėjimų taisyklė taikomi savaime, be reikalavimo. Nukritus vėliavėlei galioja 6.9 straipsnio išlyga: lygiosios, jei varžovas nebegalėjo duoti mato.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokiruotė, virtimas, kirtimas prasilenkiant',
+      p1: 'Rokiruotis negalima, jei karalius ar bokštas jau ėjo, jei karalius po šachu, eina per puolamą langelį arba į jį atsistoja. Bokštas gali būti puolamas ar eiti per puolamą langelį.',
+      p2: 'Virtimas privalomas, o figūra pasirenkama, nebūtinai valdovė. Pasirinkta, kai naujoji figūra paliečia langelį.',
+      p3: 'Apverstas bokštas yra bokštas. Jei norimos figūros nėra, sustabdyk laikrodžius ir paprašyk jos teisėjo.',
+      p4: 'Kirsti prasilenkiant galima tik ėjimu iškart po pėstininko dvigubo žingsnio.',
+    },
+    notation: {
+      titre: 'Partijos užrašymas',
+      p1: 'Rašomas ėjimas po ėjimo, įskaitomai, algebrine notacija, savo ir varžovo. Draudžiama užrašyti ėjimą prieš jį darant, išskyrus reikalaujant lygiųjų.',
+      p2: 'Likus mažiau nei penkioms minutėms ir be bent trisdešimties sekundžių priedo gali neberašyti. Lapas užpildomas po laiko kontrolės.',
+      p3: 'Rašyti neprivaloma.',
+      p4: 'Partijos lapas priklauso rengėjui. Pabaigoje abu žaidėjai įrašo rezultatą ir pasirašo.',
+    },
+    telephone: {
+      titre: 'Telefonai, išėjimas, elgesys',
+      p1: 'Telefonai ir visi ryšio įrenginiai žaidimo zonoje draudžiami. Nuostatai gali leisti išjungtą įrenginį krepšyje, nepasiekiamoje vietoje.',
+      p2: 'Telefonas suskamba ar paimamas į rankas: pralaimėjimas, jei nuostatai nenumato švelnesnės bausmės. Laimi varžovas arba lygiosios, jei jis negali duoti mato.',
+      p3: 'Žaidėjas, kurio eilė, nepalieka žaidimo zonos. Niekas jos nepalieka be teisėjo leidimo.',
+      p4: 'Jokių užrašų, analizės salėje, kitų patarimų, nieko, kas trukdo varžovui. Neklausyti teisėjo jau yra pažeidimas.',
+    },
+    resultat: {
+      titre: 'Vėlavimas, pasidavimas, rezultatas',
+      p1: 'Vėlavimas: leistiną laiką nustato turnyro nuostatai, FIDE pagal nutylėjimą nulis, prancūzų nuostatuose dažnai trisdešimt minučių ar valanda. Vėliau pralaimėjimas, jei teisėjas nenusprendžia kitaip.',
+      p2: 'Matas baigia partiją tą pačią akimirką, jei ėjimas taisyklingas: vėliau nukritusi vėliavėlė nieko nekeičia.',
+      p3: 'Pasiduodama žodžiu. Paguldyti karalių ar ištiesti ranką nėra rezultatas: jis paskelbiamas, paskui užrašomas.',
+      p4: 'Teisėjo bausmės nuo švelniausios: įspėjimas, laikas varžovui, laiko atėmimas, pralaimėjimas, pašalinimas iš turnyro.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Sužaisti visą partiją',
+      promesse:
+        'Žinai, kaip juda figūros. Partijų kol kas neatima strategija, o užmiršta taisyklė arba laimėta partija, kurios nemoki užbaigti.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trys taisyklės, kurias visi pamiršta',
+          pourquoi:
+            'Rokiruotė, kirtimas prasilenkiant ir pėstininko virtimas šiame lygyje nulemia daugiau partijų nei visa kita kartu. Kas mano, kad kirsti prasilenkiant negalima, praranda pėstininką ir tiki, kad varžovas sukčiavo.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matas karaliumi ir bokštu',
+          pourquoi:
+            'Endšpilis, kurį pasieki dažniausiai, dar nemokant jo laimėti. Lygiosios pagal penkiasdešimties ėjimų taisyklę su tokia persvara: pasitaiko, o dešimt minučių tam užkerta kelią.',
+        },
+        'mater-avec-la': {
+          titre: 'Matas valdove be pato',
+          pourquoi:
+            'Patas – klasikinis nusivylimas turint viena valdove daugiau. Yra vienas būdas jo išvengti, visada tas pats.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Kiek verta kiekviena figūra',
+          pourquoi:
+            'Atiduoti bokštą už žirgą, „nes tai mainai“, kainuoja du pėstininkus. Verčių nespėliojama, jų išmokstama vieną kartą.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Atpažinti matą vienu ėjimu',
+          pourquoi:
+            'Prieš ieškant plano reikia pamatyti matą, kai jis yra. Tai ir greičiausiai treniruojama: penkiasdešimt pozicijų, ir akis tai daro pati.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nebedovanoti figūrų',
+      promesse:
+        'Moki užbaigti partiją ir duoti matą. Daugiausia taškų dabar atima paprastas dalykas: figūra užpultame langelyje, ir partija apsiverčia.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Matyti, kas neapginta',
+          pourquoi:
+            'Šioje pakopoje daugumą partijų nulemia neapginta figūra, o ne kombinacija. Tai vienintelis refleksas, vertas šimtų taškų.',
+        },
+        'la-fourchette-de': {
+          titre: 'Žirgo šakutė',
+          pourquoi:
+            'Pradedantieji prasčiausiai mato žirgo ėjimus, o jis baudžia labiausiai. Šakutė čia nulemia kas trečią partiją.',
+        },
+        'les-quatre-mats': {
+          titre: 'Keturi matai, į kuriuos pakliūvama',
+          pourquoi:
+            'Vaikiškas, kvailio, Legalio, Šilingo: per pirmąsias dešimt partijų patirsi visus ir nesuprasi, kas įvyko. Kas juos žino, atremia negalvodamas.',
+        },
+        'le-mat-du': {
+          titre: 'Paskutinės eilės matas',
+          pourquoi:
+            'Trys pėstininkai prieš karalių po rokiruotės ir bokštas, pasiekiantis paskutinę eilę. Dažniausias matas bet kuriame lygyje.',
+        },
+        'les-trois-principes': {
+          titre: 'Trys debiuto principai',
+          pourquoi:
+            'Jokios teorijos: pėstininkas centre, figūros išvestos, karalius saugus. Trijų idėjų užtenka, kad dešimtą ėjimą partija nebebūtų pralaimėta.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Matyti, ką ruošia varžovas',
+      promesse:
+        'Figūrų nebedovanoji. Stabdo tai, kad žiūri į savo ėjimus, o ne į jo: brangiausia yra taktika, kurios nematei ateinant.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Surišimas',
+          pourquoi:
+            'Figūra prieš karalių nebegali judėti, o pulti ją gali visi. Apie 1000 taškų nuo šio motyvo kenčiama dažniausiai, nežinant jo pavadinimo.',
+        },
+        'l-attaque-a': {
+          titre: 'Atidengtas puolimas',
+          pourquoi:
+            'Ėjimas, atveriantis liniją kitai figūrai: dvi grėsmės iš karto. Neatremsi, jei niekada nematei.',
+        },
+        'le-memo-avant': {
+          titre: 'Patikra prieš kiekvieną ėjimą',
+          pourquoi:
+            'Keturi klausimai, dešimt sekundžių: kas pasikeitė, kas puolama, ką palieku neapgintą, ar mano ėjimas laikosi. Tai išmatuojamas skirtumas tarp 1000 ir 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matas dviem ėjimais',
+          pourquoi:
+            'Du priverstiniai ėjimai į priekį. Pratimas moko skaičiuoti ir padeda ten, kur mato nėra.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Keturios klasikinės debiuto klaidos',
+          pourquoi:
+            'Valdovė per anksti, ta pati figūra du kartus, kraštiniai pėstininkai, užmiršta rokiruotė. Kiekvienas įprotis kainuoja vieną tempą per partiją.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Žaisti su planu',
+      promesse:
+        'Matai abiejų pusių taktiką. Bėda kitur: kai nėra ko kirsti, nežinai, ką daryti, ir lauki varžovo klaidos.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Atviros vertikalės',
+          pourquoi:
+            'Pirmas ramaus mitelšpilio klausimas: kur eina bokštai? Atsakymas beveik visada tas pats ir matomas pėstininkų struktūroje.',
         },
         'l-avant-poste': {
           titre: 'Forpostas',
+          pourquoi:
+            'Žirgas langelyje, kurio nepuola joks pėstininkas, vertas daugiau nei blogai stovintis bokštas. Pirma pozicinė idėja, kuri tikrai keičia partijas.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ko nori tavo debiutas',
+          pourquoi:
+            'Dešimt teorijos ėjimų nepadės, jei vienuoliktą nežinai, ko ieškai. Planas – trys sakiniai vienam debiutui.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Gynėjo pašalinimas',
+          pourquoi:
+            'Taktika plano tarnyboje: paimi figūrą, kuri viską laiko, ir pozicija griūva pati.',
+        },
+        'la-securite-du': {
+          titre: 'Abiejų karalių saugumas',
+          pourquoi:
+            'Žinoti, kada pulti varžovo karalių ir kada pavojuje tavasis. Ankstyvi puolimai kainuoja daugiau nei praleisti.',
         },
       },
     },
     technique: {
       nom: 'Realizuoti ir atsilaikyti',
+      promesse:
+        'Žaidi pagal planą ir nebesileidi užklumpamas. Trūksta technikos: laimėtos pozicijos baigiasi lygiosiomis, o endšpiliai žaidžiami iš nuojautos.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozicija',
+          pourquoi:
+            'Be šios idėjos nelaimimas ir neišlaikomas joks pėstininkų endšpilis. Išmokstama per vieną pamoką, tarnauja visą gyvenimą.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrato taisyklė',
+          pourquoi:
+            'Vienu žvilgsniu žinoti, ar karalius pavys pėstininką. Ji pakeičia šešių ėjimų skaičiavimą ir niekada neklysta.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endšpiliai su nurodytu tikslu',
+          pourquoi:
+            '3568 surūšiuotos pozicijos su nurodytu tikslu (laimėti arba išlaikyti lygiąsias) ir kompiuteris, kuris ginasi kuo geriau. Naudingiausia šios pakopos treniruotė.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Auka, kurią galima apskaičiuoti',
+          pourquoi:
+            'Apie 1600 aukų praleidžiama mažiau, nei jų sužaidžiama blogai. Pratimas moko patikrinti prieš atiduodant.',
+        },
+        'le-roi-devient': {
+          titre: 'Karalius tampa figūra',
+          pourquoi:
+            'Endšpilyje karalius puola. Kas čia užstringa, iš įpročio jį slepia ir kiekvienu ėjimu praranda tempą.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Pirma užkirsti kelią, tada žengti',
+      promesse:
+        'Turi techniką ir planus. Iki 2200 trūksta žaidimo prieš varžovo idėjas, ne tik dėl savų, ir daugiau niekada nepralaimėti laimėtos partijos.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Iešmai ir rentgeno puolimai',
+          pourquoi:
+            'Motyvai, brangūs ir aukštame lygyje, nes veikia per figūras, o trūkstant laiko prastai patikrinami.',
+        },
+        'le-zugzwang': {
+          titre: 'Cugcvangas',
+          pourquoi:
+            'Daugelyje endšpilių vienintelis kelias į pergalę: varžovas privalo eiti, ir kiekvienas ėjimas viską blogina. Jis parengiamas, o ne randamas.',
+        },
+        'relire-ses-propres': {
+          titre: 'Savo partijų skaitymas iš naujo',
+          pourquoi:
+            'Bendros pamokos čia duoda mažai: taisytini dalykai asmeniški ir perskaitomi vienoje vietoje, tavo partijose.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozicijos, kur viskas apginta',
+          pourquoi:
+            'Pozicinė auka ir ilgalaikis puolimas: tai, kas lieka, kai taktikos nėra. Ten ir pelnomi taškai virš 1900.',
+        },
+      },
     },
   },
 
@@ -3300,6 +3581,16 @@ export const lt: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Kiek verta kiekviena figūra',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Paskutinės eilės matas',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pagauta figūra',
@@ -3314,8 +3605,28 @@ export const lt: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Karalius tampa figūra',
+      },
+      opposition: {
+        title: 'Opozicija',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrato taisyklė',
+      },
       'pion-passe': {
         title: 'Praeinamasis pėstininkas',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Surišimas',
+      },
+      decouverte: {
+        title: 'Atidengtas puolimas',
+      },
+      'elimination-defenseur': {
+        title: 'Gynėjo pašalinimas',
       },
     },
   },

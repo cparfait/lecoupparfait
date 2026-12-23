@@ -787,8 +787,59 @@ export const da: Traduction = {
 
   confidentialite: {
     title: 'Privatlivspolitik',
+    intro:
+      'Hvad Le Coup Parfait ved om dig, hvorfor, hvor længe, og hvordan du sletter det hele. Ingen reklamer, ingen besøgsmåling, intet videresalg: intet af det findes her.',
+    updated: 'Opdateret: {date}',
+    whoTitle: 'Hvem der er ansvarlig',
+    who: 'Dette websted er en installation af Le Coup Parfait, som er fri software. Det drives af sin administrator, den eneste med adgang til serveren og databasen.',
+    contact: 'Ved spørgsmål om dine data: {contact}.',
+    contactUnknown:
+      'Ved spørgsmål om dine data kan du skrive til administratoren af denne installation.',
+    withoutAccountTitle: 'Uden konto',
+    withoutAccount:
+      'Du kan spille, lære og analysere uden konto. Dine indstillinger og fremskridt bliver så i din browser: serveren ser dem ikke. Der gemmes én cookie, til sproget, så serverens beskeder kommer på det rigtige (et år).',
+    accountTitle: 'Med konto',
+    accountPublic:
+      'Dit brugernavn, din avatar, dine ratingtal, statistikker og seneste partier. De er offentlige: sådan virker en rangliste.',
+    accountPassword: 'En hash af din adgangskode, aldrig selve adgangskoden.',
+    accountGoogle:
+      'Hvis du logger ind med Google: din Google-kontos id og, hvis den er bekræftet, din e-mailadresse. Google får til gengæld at vide, at du logger ind på Le Coup Parfait.',
+    accountEmail:
+      'Din e-mailadresse, hvis du oplyser den: den bruges kun til at gendanne adgangskoden.',
+    accountProgress:
+      'Dine partier, dine fremskridt (lektioner, opgaver, karriere, dagens udfordring), gemte analyser og studier, de konti din træner følger, dine venner og udfordringer.',
+    accountSessions:
+      'Dine sessioner med browserens navn, så du kan genkende dine enheder, og den cookie, der holder dig logget ind (30 dage).',
     notificationsTitle: 'Notifikationer',
+    notifications:
+      'Slår du dem til, registreres enheden med din tidszone, så den daglige påmindelse kommer på det rigtige tidspunkt. I en browser er indholdet krypteret kun til den: Google, Mozilla eller Apple sender det videre uden at kunne læse det. I Android-appen går det gennem Googles Firebase Cloud Messaging, som kan læse titel og tekst, for eksempel „Nogen inviterer dig til et parti“. „Stop med at modtage dem“ sletter registreringen.',
+    outsideTitle: 'Hvad der forlader serveren',
+    outsideTablebase:
+      "Slutspil med højst syv brikker: kun stillingen sendes til Lichess' slutspilstabeller.",
+    outsideImport:
+      'Import af dine partier: det brugernavn, du skriver, sendes til chess.com eller Lichess.',
+    outsideLichess:
+      'Spil på Lichess, hvis du forbinder din konto: din browser taler direkte med Lichess, som ser dine partier og din IP-adresse. Tilladelsen bliver på din enhed og når aldrig denne server. „Afbryd forbindelsen“ trækker den tilbage.',
+    outsideCoach:
+      'Din træner, hvis den må følge en konto: dit brugernavn på Chess.com eller Lichess gemmes her, og vores server læser jævnligt dine partier dér, til du stopper det.',
+    outsideAi:
+      'AI-assistenten, hvis du sætter den op: stillingen eller trækkene, analysen og dit spørgsmål går til den valgte udbyder (OpenAI, Anthropic, Google, Mistral, OVHcloud…), uden spillernes navne. Din nøgle, hvis den er nødvendig, går gennem denne server, som hverken gemmer den eller skriver den i en log. En lokal model som Ollama kaldes direkte fra din browser.',
+    outsideEmail: 'E-mails til gendannelse af adgangskoden, til din adresse.',
+    outsideVoice:
+      'Browserens talesyntese kan, afhængigt af dit system, bruge en onlinetjeneste. Serverens egen stemme bliver på serveren.',
+    outsideNothingElse:
+      'Intet andet: ingen skrifttype, intet script og intet billede hentes fra et andet websted.',
+    chatTitle: 'Chatten i partier',
+    chat: 'Beskeder i et liveparti gemmes kun, mens partiet varer. Anmelder du en, gemmes den med forfatterens brugernavn, så administratoren kan læse den, og slettes efter højst 90 dage. De spillere, du blokerer, bliver i din browser.',
+    retentionTitle: 'Hvor længe',
+    retention:
+      'Dine data bliver, så længe din konto findes. Sessioner udløber efter 30 dage. Databasen sikkerhedskopieres hver dag, og hver kopi gemmes i 14 dage: slettede data er altså helt væk efter to uger.',
     deleteTitle: 'Slet din konto',
+    delete:
+      'Du kan slette din konto når som helst, fra din profil eller den særlige side, i appen og i browseren. Alt, hvad der kun er dit, slettes. Dine partier, som også er modstandernes, bliver under et anonymt navn, uden noget der peger på dig.',
+    rightsTitle: 'Dine rettigheder',
+    rights:
+      'Du kan bede om en kopi af dine data, få dem rettet eller slettet ved at skrive til kontakten ovenfor. Er du uenig, kan du også henvende dig til datatilsynet.',
   },
 
   horsLigne: {
@@ -3186,36 +3237,267 @@ export const da: Traduction = {
 
   arbitrage: {
     title: 'Dommerens huskeliste',
+    intro:
+      "Situationer fra turneringer, og hvad FIDE's skakregler, udgave 2023, siger om dem. Turneringsreglementet kan præcisere visse punkter: det går forud. Er du i tvivl, så stop urene og tilkald dommeren.",
+    sections: 'Afsnit',
+    disclaimer:
+      "Et resumé, ikke den officielle tekst: FIDE's gældende skakregler er afgørende, og hver turnering kan tilføje egne bestemmelser.",
+    paceSlow: 'Lang',
     paceRapid: 'Hurtigskak',
     paceBlitz: 'Lynskak',
+    'touche-joue': {
+      titre: 'Rørt brik',
+      p1: 'En brik, der røres med vilje, skal flyttes, hvis den er din, og slås, hvis den er modstanderens, forudsat at et lovligt træk tillader det.',
+      p2: 'For at rette en brik siger du „j’adoube“, før du rører den, og kun når du er i trækket.',
+      p3: 'Trækket er udført, når brikken er sluppet på feltet, og fuldført, når uret er trykket. Derimellem er der ingen vej tilbage.',
+      p4: 'Ved rokade rører du kongen først, eller konge og tårn samtidig. Rører du tårnet først, kan du ikke rokere med det i det træk: du skal flytte det.',
+      p5: 'Trækket udføres med én hånd, og samme hånd trykker på uret.',
+    },
+    'coup-illegal': {
+      titre: 'Ulovligt træk',
+      p1: 'Kongen efterladt i skak, en brik uden for sin linje, ulovlig rokade, glemt forvandling: man går tilbage til stillingen før trækket, og reglen om rørt brik gælder.',
+      p2: 'Første fuldførte ulovlige træk: to minutter ekstra til modstanderen. Andet af samme spiller: tabt parti, eller remis hvis modstanderen ikke kan sætte mat.',
+      p3: 'Så snart det opdages, også flere træk senere: man går tilbage til stillingen før det.',
+      p4: 'Kun så længe modstanderen ikke har udført sit næste træk. Derefter står det ulovlige træk, og partiet fortsætter.',
+      p5: 'Kongen slås aldrig: at slå den er et ulovligt træk, ikke en gevinst.',
+      p6: 'At spille med to hænder eller trykke på uret uden at have trukket straffes som et ulovligt træk.',
+    },
+    pendule: {
+      titre: 'Ur og flag',
+      p1: 'Flaget er faldet, partiet tabt, medmindre modstanderen ikke kan sætte mat med nogen række lovlige træk: remis.',
+      p2: 'Dommeren konstaterer, at flaget er faldet, og meddeler det.',
+      p3: 'Uden en dommer ved hvert bræt skal spilleren gøre krav på det; dommeren gør ikke opmærksom på det.',
+      p4: 'Begge flag er faldet, og ingen ved hvilket først: remis i sidste periode, og altid i hurtigskak og lynskak.',
+      p5: 'Man trykker ikke på uret før trækket, holder ikke fingeren på det, løfter det ikke og slår ikke på det.',
+      p6: 'For at tilkalde dommeren stopper man begge ure. Ingen anden grund tillader det.',
+    },
+    nulle: {
+      titre: 'Remis: tilbyde, kræve, konstatere',
+      p1: 'Man tilbyder remis efter sit træk og før uret trykkes. Modstanderen siger ja med ord, nej med et træk. Gentagne tilbud generer og straffes.',
+      p2: 'Trefoldig gentagelse: samme stilling, samme side i trækket, samme ret til rokade og en passant, tre gange, ikke nødvendigvis i træk.',
+      p3: 'Halvtreds træk: halvtreds fra hver side uden slag og uden bondetræk.',
+      p4: 'For at kræve remis skriver spilleren i trækket det træk ned, der giver stillingen, udfører det ikke, stopper urene og tilkalder dommeren. Korrekt: remis. Forkert: to minutter til modstanderen, og det noterede træk skal spilles.',
+      p5: 'Uden krav erklærer dommeren remis ved femte gentagelse eller efter 75 træk uden slag og bondetræk.',
+      p6: 'Død stilling: ingen kan længere sætte mat (konge alene, konge og løber, konge og springer). Partiet er remis med det samme, også hvis et flag falder bagefter.',
+      p7: 'Her, online: trefoldig gentagelse og halvtredstræksreglen gælder af sig selv, uden krav. Når flaget falder, gælder forbeholdet i artikel 6.9: remis, hvis modstanderen ikke længere kunne sætte mat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, forvandling, en passant',
+      p1: 'Ingen rokade, hvis kongen eller tårnet allerede har flyttet, hvis kongen står i skak, passerer et angrebet felt eller ender på det. Tårnet må derimod gerne være angrebet eller passere et angrebet felt.',
+      p2: 'Forvandling er obligatorisk, og brikken vælges frit, ikke nødvendigvis en dronning. Valget er truffet, når den nye brik rører feltet.',
+      p3: 'Et tårn på hovedet er et tårn. Mangler den brik, du vil have, stopper du urene og beder dommeren om den.',
+      p4: 'En passant er kun muligt i trækket lige efter bondens dobbeltskridt.',
+    },
+    notation: {
+      titre: 'Notere partiet',
+      p1: 'Man noterer træk for træk, læseligt og i algebraisk notation, sine egne og modstanderens. Det er forbudt at skrive trækket ned, før det spilles, undtagen for at kræve remis.',
+      p2: 'Under fem minutter og uden mindst tredive sekunders tillæg må du holde op med at notere. Listen udfyldes efter tidskontrollen.',
+      p3: 'Ingen pligt til at notere.',
+      p4: 'Noteringslisten tilhører arrangøren. Til sidst skriver begge spillere resultatet på den og underskriver.',
+    },
+    telephone: {
+      titre: 'Telefoner, forlade salen, opførsel',
+      p1: 'Telefoner og alt, der kan kommunikere: forbudt i spilleområdet. Reglementet kan tillade et slukket apparat i en taske, uden for rækkevidde.',
+      p2: 'En telefon, der ringer eller bruges: tabt parti, medmindre reglementet har en mildere straf. Modstanderen vinder, eller remis hvis mat ikke er mulig.',
+      p3: 'Den, der er i trækket, forlader ikke spilleområdet. Ingen forlader det uden dommerens tilladelse.',
+      p4: 'Ingen notater, ingen analyse i salen, ingen råd fra andre, intet der generer modstanderen. Ikke at følge dommeren er i sig selv en forseelse.',
+    },
+    resultat: {
+      titre: 'Forsinkelse, opgivelse, resultat',
+      p1: 'Forsinkelse: tolerancen står i turneringsreglementet, som standard nul hos FIDE, ofte tredive minutter eller en time i franske reglementer. Derefter tabt, medmindre dommeren beslutter andet.',
+      p2: 'Mat slutter partiet i samme øjeblik, hvis trækket er lovligt: et flag, der falder bagefter, ændrer intet.',
+      p3: 'Man opgiver ved at sige det. At lægge kongen ned eller række hånden frem er ikke et resultat: man meddeler det og skriver det så ned.',
+      p4: 'Dommerens straffe, fra mildest til strengest: advarsel, ekstra tid til modstanderen, tidsfradrag, tabt parti, udelukkelse fra turneringen.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Komme gennem et helt parti',
+      promesse:
+        'Du ved, hvordan brikkerne går. Det, der får dig til at tabe, er ikke strategi endnu: det er en glemt regel eller et vundet parti, du ikke kan afslutte.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De tre regler, alle glemmer',
+          pourquoi:
+            'Rokade, en passant og forvandling afgør flere partier på dette niveau end alt andet tilsammen. Tror du, en passant er ulovligt, koster det en bonde og troen på, at modstanderen snød.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat med konge og tårn',
+          pourquoi:
+            'Det slutspil, man oftest når uden at kunne vinde det. Remis efter halvtredstræksreglen med så stor fordel: det sker, og ti minutter forhindrer det.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat med dronningen uden pat',
+          pourquoi:
+            'Pat er den klassiske skuffelse med en dronning mere. Der er én metode, som undgår det, altid den samme.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hvad hver brik er værd',
+          pourquoi:
+            'At bytte et tårn for en springer, „fordi det er et bytte“, koster to bønder. Skalaen gætter man ikke, man lærer den én gang.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Genkend mat i ét træk',
+          pourquoi:
+            'Før du leder efter en plan, skal du se matten, når den er der. Det er også det hurtigste at øve: halvtreds stillinger, så gør øjet det selv.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Ikke forære flere brikker væk',
+      promesse:
+        'Du kan afslutte et parti og sætte mat. Det, der nu koster flest point, er enkelt: en brik på et angrebet felt, og partiet vender.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Se, hvad der hænger',
+          pourquoi:
+            'På dette trin afgøres de fleste partier af en udækket brik, ikke en kombination. Det er den ene refleks, der er flere hundrede point værd.',
+        },
+        'la-fourchette-de': {
+          titre: 'Springergaflen',
+          pourquoi:
+            'Springerens træk er dem, begyndere ser dårligst, og den straffer hårdest. En gaffel afgør her hvert tredje parti.',
+        },
+        'les-quatre-mats': {
+          titre: 'De fire matter, man går i',
+          pourquoi:
+            'Skolemat, narremat, Légal, Shilling: du møder dem alle i dine første ti partier uden at forstå det. Kender du dem, afværger du dem uden at tænke.',
+        },
+        'le-mat-du': {
+          titre: 'Mat på bagerste række',
+          pourquoi:
+            'Tre bønder foran den rokerede konge og et tårn, der når sidste række. Den hyppigste mat på alle niveauer.',
+        },
+        'les-trois-principes': {
+          titre: 'De tre åbningsprincipper',
+          pourquoi:
+            'Ingen teori: en bonde i centrum, brikkerne ud, kongen i sikkerhed. Tre idéer er nok til ikke længere at stå tabt i træk ti.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Se, hvad modstanderen forbereder',
+      promesse:
+        'Du forærer ikke brikker væk mere. Det, der bremser dig, er, at du ser på dine egne træk og ikke hans: dyrest er den taktik, du ikke så komme.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bindingen',
+          pourquoi:
+            'En brik foran kongen kan ikke flytte, og alle må angribe den. Omkring 1000 point er det det motiv, man oftest rammes af uden at kende navnet.',
+        },
+        'l-attaque-a': {
+          titre: 'Afdækningsangrebet',
+          pourquoi:
+            'Et træk, der åbner linjen for en anden brik: to trusler i én. Umuligt at afværge, hvis du aldrig har set det.',
+        },
+        'le-memo-avant': {
+          titre: 'Tjeklisten før hvert træk',
+          pourquoi:
+            'Fire spørgsmål, ti sekunder: hvad er ændret, hvad angriber han, hvad lader jeg hænge, holder mit træk. Det er den målbare forskel mellem 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat i to træk',
+          pourquoi:
+            'To tvungne træk frem. Øvelsen lærer dig at regne og hjælper også, hvor der ingen mat er.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De fire klassiske åbningsfejl',
+          pourquoi:
+            'Dronningen for tidligt, samme brik to gange, randbønder, glemt rokade. Hver vane koster et tempo pr. parti.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spille med en plan',
+      promesse:
+        'Du ser taktikken for begge sider. Problemet er et andet: når der ikke er noget at slå, ved du ikke, hvad du skal gøre, og venter på en fejl.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Åbne linjer',
+          pourquoi:
+            'Første spørgsmål i et roligt midtspil: hvor skal mine tårne hen? Svaret er næsten altid det samme og ses i bondestrukturen.',
         },
         'l-avant-poste': {
           titre: 'Forposten',
+          pourquoi:
+            'En springer på et felt, ingen bonde kan angribe, er mere værd end et dårligt placeret tårn. Den første positionelle idé, der virkelig ændrer partier.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hvad din åbning vil',
+          pourquoi:
+            'Ti træk teori hjælper ikke, hvis du i det ellevte ikke ved, hvad du søger. Planen er tre sætninger pr. åbning.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjern forsvareren',
+          pourquoi:
+            'Taktik i en plans tjeneste: du fjerner den brik, der holder det hele, og stillingen falder af sig selv.',
+        },
+        'la-securite-du': {
+          titre: 'Begge kongers sikkerhed',
+          pourquoi:
+            'At vide, hvornår man angriber modstanderens konge, og hvornår ens egen er i fare. For tidlige angreb koster mere end forpassede.',
         },
       },
     },
     technique: {
       nom: 'Udnytte og holde stand',
+      promesse:
+        'Du spiller med planer og bliver ikke længere overrasket. Det, der mangler, er teknik: vundne stillinger, der ender remis, og slutspil på fornemmelsen.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppositionen',
+          pourquoi:
+            'Uden den idé vindes eller holdes intet bondeslutspil. Den læres på én lektion og bruges hele livet.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadratreglen',
+          pourquoi:
+            'At se med ét blik, om kongen når bonden. Den erstatter en beregning på seks træk og tager aldrig fejl.',
+        },
+        'les-finales-objectif': {
+          titre: 'Slutspil med oplyst mål',
+          pourquoi:
+            '3568 ordnede stillinger med målet angivet (vind eller hold remis) og en computer, der forsvarer sig bedst muligt. Trinnets mest givende træning.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Offeret, der kan regnes ud',
+          pourquoi:
+            'Omkring 1600 overses færre ofre, end der spilles dårlige. Øvelsen lærer dig at tjekke, før du giver.',
+        },
+        'le-roi-devient': {
+          titre: 'Kongen bliver en brik',
+          pourquoi:
+            'I slutspillet angriber kongen. Den, der går i stå her, gemmer den af vane og taber tempo i hvert træk.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Forebygge før fremstødet',
+      promesse:
+        'Du har teknikken og planerne. Det, der skiller dig fra 2200, er at spille mod den andens idéer, ikke kun for dine egne, og aldrig mere tabe et vundet parti.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spid og røntgenangreb',
+          pourquoi:
+            'Motiver, der stadig er dyre på højt niveau, fordi de virker gennem brikker og tjekkes dårligt i tidnød.',
+        },
+        'le-zugzwang': {
+          titre: 'Træktvang',
+          pourquoi:
+            'I mange slutspil den eneste vej til gevinst: modstanderen skal trække, og hvert træk gør det værre. Den forberedes, den findes ikke.',
+        },
+        'relire-ses-propres': {
+          titre: 'Genlæs dine egne partier',
+          pourquoi:
+            'Her giver generelle lektioner lidt: det, der mangler, er personligt og kan kun læses ét sted, i dine partier.',
+        },
+        'les-positions-ou': {
+          titre: 'Stillinger, hvor alt er dækket',
+          pourquoi:
+            'Det positionelle offer og det langsigtede angreb: det, der er tilbage, når der ingen taktik er. Dér hentes pointene over 1900.',
+        },
+      },
     },
   },
 
@@ -3323,6 +3605,16 @@ export const da: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hvad hver brik er værd',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat på bagerste række',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Fanget brik',
@@ -3337,8 +3629,28 @@ export const da: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kongen bliver en brik',
+      },
+      opposition: {
+        title: 'Oppositionen',
+      },
+      'regle-du-carre': {
+        title: 'Kvadratreglen',
+      },
       'pion-passe': {
         title: 'Fribonden',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bindingen',
+      },
+      decouverte: {
+        title: 'Afdækningsangrebet',
+      },
+      'elimination-defenseur': {
+        title: 'Fjern forsvareren',
       },
     },
   },

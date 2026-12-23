@@ -789,8 +789,58 @@ export const fi: Traduction = {
 
   confidentialite: {
     title: 'Tietosuojakäytäntö',
+    intro:
+      'Mitä Le Coup Parfait tietää sinusta, miksi, kuinka kauan ja miten poistat kaiken. Ei mainoksia, ei kävijäseurantaa, ei tietojen myyntiä: mitään niistä ei täällä ole.',
+    updated: 'Päivitetty: {date}',
+    whoTitle: 'Kuka vastaa',
+    who: 'Tämä sivusto on Le Coup Parfait -ohjelman asennus. Ohjelma on vapaa. Sivustoa pitää sen ylläpitäjä, ja vain hänellä on pääsy palvelimeen ja tietokantaan.',
+    contact: 'Kysymykset tiedoistasi: {contact}.',
+    contactUnknown: 'Jos sinulla on kysyttävää tiedoistasi, kirjoita tämän sivuston ylläpitäjälle.',
+    withoutAccountTitle: 'Ilman tiliä',
+    withoutAccount:
+      'Voit pelata, oppia ja analysoida ilman tiliä. Asetukset ja edistyminen jäävät silloin selaimeesi: palvelin ei näe niitä. Vain yksi eväste tallennetaan, kieltä varten, jotta palvelimen viestit tulevat oikealla kielellä (vuosi).',
+    accountTitle: 'Tilin kanssa',
+    accountPublic:
+      'Käyttäjänimesi, avatarisi, vahvuuslukusi, tilastosi ja viimeisimmät pelisi. Ne ovat julkisia: niin ranking toimii.',
+    accountPassword: 'Salasanasi tiiviste (hash), ei koskaan itse salasanaa.',
+    accountGoogle:
+      'Jos kirjaudut Googlella: Google-tilisi tunniste ja sähköpostiosoitteesi, jos se on vahvistettu. Google puolestaan saa tietää, että kirjaudut Le Coup Parfaitiin.',
+    accountEmail:
+      'Sähköpostiosoitteesi, jos annat sen: sitä käytetään vain salasanan palauttamiseen.',
+    accountProgress:
+      'Pelisi, edistymisesi (oppitunnit, tehtävät, ura, päivän haaste), tallennetut analyysit ja tutkielmat, valmentajasi seuraamat tilit, ystäväsi ja haasteesi.',
+    accountSessions:
+      'Istuntosi selaimen nimen kanssa, jotta tunnistat laitteesi, ja eväste, joka pitää sinut kirjautuneena (30 päivää).',
     notificationsTitle: 'Ilmoitukset',
+    notifications:
+      'Jos otat ne käyttöön, laite rekisteröidään aikavyöhykkeesi kanssa, jotta päivittäinen muistutus tulee oikeaan aikaan. Selaimessa sisältö on salattu vain sille: Google, Mozilla tai Apple välittää sen voimatta lukea sitä. Android-sovelluksessa se kulkee Googlen Firebase Cloud Messagingin kautta, joka voi lukea otsikon ja tekstin, esimerkiksi ”Joku kutsuu sinut pelaamaan”. ”Lopeta ilmoitukset” poistaa rekisteröinnin.',
+    outsideTitle: 'Mitä palvelimelta lähtee',
+    outsideTablebase:
+      'Enintään seitsemän nappulan loppupelit: vain asema lähetetään Lichessin loppupelitietokantoihin.',
+    outsideImport:
+      'Peliesi tuonti: kirjoittamasi käyttäjänimi lähetetään chess.comiin tai Lichessiin.',
+    outsideLichess:
+      'Pelaaminen Lichessissä, jos yhdistät tilisi: selaimesi on suoraan yhteydessä Lichessiin, joka näkee pelisi ja IP-osoitteesi. Lupa pysyy laitteellasi eikä koskaan päädy tälle palvelimelle. ”Katkaise yhteys” peruu sen.',
+    outsideCoach:
+      'Valmentajasi, jos annat sen seurata tiliä: Chess.com- tai Lichess-käyttäjänimesi säilytetään täällä, ja palvelimemme lukee pelisi sieltä säännöllisesti, kunnes lopetat sen.',
+    outsideAi:
+      'Tekoälyavustaja, jos otat sen käyttöön: asema tai siirrot, analyysi ja kysymyksesi menevät valitsemallesi palveluntarjoajalle (OpenAI, Anthropic, Google, Mistral, OVHcloud…) ilman pelaajien nimiä. Avaimesi, jos sitä tarvitaan, kulkee tämän palvelimen kautta, mutta sitä ei tallenneta eikä kirjata lokiin. Paikallista mallia, kuten Ollamaa, selaimesi kutsuu suoraan.',
+    outsideEmail: 'Salasanan palautusviestit osoitteeseesi.',
+    outsideVoice:
+      'Selaimesi puhesynteesi voi järjestelmästä riippuen käyttää verkkopalvelua. Palvelimen oma ääni pysyy palvelimella.',
+    outsideNothingElse:
+      'Ei muuta: yhtään fonttia, skriptiä tai kuvaa ei ladata toiselta sivustolta.',
+    chatTitle: 'Pelien keskustelu',
+    chat: 'Reaaliaikaisen pelin viestit säilyvät vain pelin ajan. Jos ilmoitat viestistä, se tallennetaan kirjoittajan käyttäjänimen kanssa ylläpitäjän luettavaksi ja poistetaan viimeistään 90 päivän kuluttua. Estämäsi pelaajat jäävät selaimeesi.',
+    retentionTitle: 'Kuinka kauan',
+    retention:
+      'Tietosi säilyvät niin kauan kuin tilisi on olemassa. Istunnot vanhenevat 30 päivässä. Tietokanta varmuuskopioidaan joka päivä, ja kukin kopio säilytetään 14 päivää: poistetut tiedot katoavat siis kokonaan kahdessa viikossa.',
     deleteTitle: 'Poista tilisi',
+    delete:
+      'Voit poistaa tilisi milloin tahansa profiilistasi tai erilliseltä sivulta, sovelluksessa ja selaimessa. Kaikki, mikä on vain sinun, poistetaan. Pelisi, jotka ovat myös vastustajiesi, jäävät nimettöminä, eikä mikään niissä viittaa sinuun.',
+    rightsTitle: 'Oikeutesi',
+    rights:
+      'Voit pyytää kopion tiedoistasi tai niiden oikaisua tai poistoa kirjoittamalla yllä olevaan yhteystietoon. Jos olet eri mieltä, voit kääntyä myös tietosuojaviranomaisen puoleen.',
   },
 
   horsLigne: {
@@ -3182,36 +3232,267 @@ export const fi: Traduction = {
 
   arbitrage: {
     title: 'Tuomarin muistilista',
+    intro:
+      'Turnauksissa eteen tulevat tilanteet ja mitä FIDEn shakkisäännöt, vuoden 2023 laitos, niistä sanovat. Turnauksen säännöt voivat tarkentaa kohtia, ja ne menevät edelle. Jos olet epävarma, pysäytä kellot ja kutsu tuomari.',
+    sections: 'Osiot',
+    disclaimer:
+      'Tiivistelmä, ei virallinen teksti: FIDEn voimassa olevat shakkisäännöt ratkaisevat, ja jokainen kilpailu voi lisätä omia määräyksiään.',
+    paceSlow: 'Pitkä',
     paceRapid: 'Nopea shakki',
     paceBlitz: 'Pikashakki',
+    'touche-joue': {
+      titre: 'Kosketettu nappula',
+      p1: 'Tahallaan kosketettua omaa nappulaa on siirrettävä ja vastustajan nappula on lyötävä, jos laillinen siirto sen sallii.',
+      p2: 'Nappulaa asetellessasi sanot ”j’adoube” ennen koskemista ja vain omalla vuorollasi.',
+      p3: 'Siirto on tehty, kun nappula on päästetty irti ruutuunsa, ja valmis, kun kelloa on painettu. Välissä ei ole paluuta.',
+      p4: 'Linnoittaessa kosketaan ensin kuningasta tai kuningasta ja tornia yhtä aikaa. Jos kosket ensin tornia, sillä ei voi enää linnoittaa tällä siirrolla: sitä on siirrettävä.',
+      p5: 'Siirto tehdään yhdellä kädellä, ja samalla kädellä painetaan kelloa.',
+    },
+    'coup-illegal': {
+      titre: 'Laiton siirto',
+      p1: 'Kuningas jätetty shakkiin, nappula linjaltaan syrjässä, kielletty linnoitus, unohtunut korotus: palataan siirtoa edeltävään asemaan, ja kosketettuun nappulaan pätee kosketussääntö.',
+      p2: 'Ensimmäinen valmis laiton siirto: vastustajalle kaksi minuuttia. Saman pelaajan toinen: tappio, tai tasapeli, jos vastustaja ei voi tehdä mattia.',
+      p3: 'Heti kun se huomataan, vaikka useita siirtoja myöhemmin: palataan sitä edeltävään asemaan.',
+      p4: 'Vain kunnes vastustaja on tehnyt seuraavan siirtonsa. Sen jälkeen laiton siirto jää voimaan ja peli jatkuu.',
+      p5: 'Kuningasta ei koskaan lyödä: sen lyöminen on laiton siirto, ei voitto.',
+      p6: 'Kahdella kädellä pelaaminen tai kellon painaminen ilman siirtoa rangaistaan kuin laiton siirto.',
+    },
+    pendule: {
+      titre: 'Kello ja lippu',
+      p1: 'Lippu putosi, peli hävitty, ellei vastustaja voi tehdä mattia millään laillisten siirtojen sarjalla: tasapeli.',
+      p2: 'Tuomari toteaa lipun putoamisen ja ilmoittaa siitä.',
+      p3: 'Jos joka laudalla ei ole tuomaria, pelaajan on vaadittava sitä; tuomari ei huomauta asiasta.',
+      p4: 'Molemmat liput pudonneet eikä tiedetä kumpi ensin: tasapeli viimeisellä jaksolla, ja aina nopeassa ja pikashakissa.',
+      p5: 'Kelloa ei paineta ennen siirtoa, sormea ei pidetä sen päällä, sitä ei nosteta eikä lyödä.',
+      p6: 'Tuomarin kutsumiseksi pysäytetään molemmat kellot. Mikään muu syy ei oikeuta siihen.',
+    },
+    nulle: {
+      titre: 'Tasapeli: tarjota, vaatia, todeta',
+      p1: 'Tasapeliä tarjotaan oman siirron jälkeen ennen kellon painamista. Vastustaja hyväksyy sanomalla, hylkää siirtämällä. Jatkuva tarjoaminen häiritsee ja siitä rangaistaan.',
+      p2: 'Kolminkertainen toisto: sama asema, sama siirtovuoro, samat linnoitus- ja ohestalyöntioikeudet, kolme kertaa, ei välttämättä peräkkäin.',
+      p3: 'Viisikymmentä siirtoa: viisikymmentä kummaltakin ilman lyöntiä ja sotilaan siirtoa.',
+      p4: 'Vaatiakseen vuorossa oleva kirjoittaa siirron, joka tuottaa aseman, ei tee sitä, pysäyttää kellot ja kutsuu tuomarin. Oikein: tasapeli. Väärin: vastustajalle kaksi minuuttia, ja kirjoitettu siirto on tehtävä.',
+      p5: 'Ilman vaatimusta tuomari julistaa tasapelin viidennestä toistosta tai 75 siirrosta ilman lyöntiä ja sotilaan siirtoa.',
+      p6: 'Kuollut asema: kukaan ei voi enää tehdä mattia (pelkkä kuningas, kuningas ja lähetti, kuningas ja ratsu). Peli on heti tasan, vaikka lippu putoaisi myöhemmin.',
+      p7: 'Täällä verkossa: kolminkertainen toisto ja viidenkymmenen siirron sääntö toimivat itsestään, ilman vaatimusta. Lipun pudotessa pätee artiklan 6.9 varaus: tasapeli, jos vastustaja ei voinut enää tehdä mattia.',
+    },
+    'coups-speciaux': {
+      titre: 'Linnoitus, korotus, ohestalyönti',
+      p1: 'Ei linnoitusta, jos kuningas tai torni on jo liikkunut, jos kuningas on shakissa, kulkee uhatun ruudun yli tai päätyy sellaiseen. Torni sen sijaan saa olla uhattuna tai kulkea uhatun ruudun yli.',
+      p2: 'Korotus on pakollinen ja nappula vapaasti valittava, ei välttämättä kuningatar. Valinta on tehty, kun uusi nappula koskettaa ruutua.',
+      p3: 'Ylösalaisin oleva torni on torni. Jos haluamasi nappula puuttuu, pysäytä kellot ja pyydä sitä tuomarilta.',
+      p4: 'Ohestalyönti on mahdollinen vain heti sotilaan kaksoisaskelta seuraavalla siirrolla.',
+    },
+    notation: {
+      titre: 'Pelin kirjaaminen',
+      p1: 'Kirjataan siirto siirrolta, luettavasti ja algebrallisesti, omat ja vastustajan. Siirtoa ei saa kirjoittaa ennen sen tekemistä, paitsi tasapeliä vaadittaessa.',
+      p2: 'Alle viisi minuuttia eikä vähintään kolmenkymmenen sekunnin lisäystä: kirjaamisen saa lopettaa. Pöytäkirja täydennetään aikarajan jälkeen.',
+      p3: 'Kirjaaminen ei ole pakollista.',
+      p4: 'Pöytäkirja kuuluu järjestäjälle. Lopuksi molemmat pelaajat kirjoittavat tuloksen ja allekirjoittavat.',
+    },
+    telephone: {
+      titre: 'Puhelimet, poistuminen, käytös',
+      p1: 'Puhelimet ja kaikki viestivät laitteet: kielletty pelialueella. Säännöt voivat sallia suljetun laitteen laukussa, ulottumattomissa.',
+      p2: 'Puhelin, joka soi tai jota käsitellään: tappio, elleivät säännöt määrää lievempää. Vastustaja voittaa, tai tasapeli, jos matti ei ole mahdollinen.',
+      p3: 'Vuorossa oleva ei poistu pelialueelta. Kukaan ei poistu sieltä ilman tuomarin lupaa.',
+      p4: 'Ei muistiinpanoja, ei analyysiä salissa, ei ulkopuolisten neuvoja, ei mitään vastustajaa häiritsevää. Tuomarin ohjeen rikkominen on jo itsessään rike.',
+    },
+    resultat: {
+      titre: 'Myöhästyminen, luovutus, tulos',
+      p1: 'Myöhästyminen: sallittu aika on turnauksen säännöissä, FIDEllä oletuksena nolla, ranskalaisissa säännöissä usein kolmekymmentä minuuttia tai tunti. Sen jälkeen tappio, ellei tuomari päätä toisin.',
+      p2: 'Matti päättää pelin siirron hetkellä, jos siirto on laillinen: sen jälkeen pudonnut lippu ei muuta mitään.',
+      p3: 'Luovutetaan sanomalla se. Kuninkaan kaataminen tai käden ojentaminen ei ole tulos: se ilmoitetaan ja sitten kirjoitetaan.',
+      p4: 'Tuomarin rangaistukset lievimmästä alkaen: varoitus, lisäaika vastustajalle, ajan vähennys, tappio, sulkeminen turnauksesta.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Pelata peli loppuun asti',
+      promesse:
+        'Tiedät, miten nappulat liikkuvat. Pelejä ei vielä vie strategia vaan unohtunut sääntö tai voitettu peli, jota et osaa viedä loppuun.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Kolme sääntöä, jotka kaikki unohtavat',
+          pourquoi:
+            'Linnoitus, ohestalyönti ja korotus ratkaisevat tällä tasolla enemmän pelejä kuin kaikki muu yhteensä. Joka luulee ohestalyöntiä laittomaksi, menettää sotilaan ja uskoo vastustajan huijanneen.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matti kuninkaalla ja tornilla',
+          pourquoi:
+            'Loppupeli, johon päädytään useimmin osaamatta voittaa sitä. Tasapeli viidenkymmenen siirron säännöllä valtavasta edusta: niin käy, ja kymmenen minuuttia estää sen.',
+        },
+        'mater-avec-la': {
+          titre: 'Matti kuningattarella ilman pattia',
+          pourquoi:
+            'Patti on klassinen pettymys, kun on kuningatar enemmän. Yksi keino välttää sen, aina sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Nappuloiden arvot',
+          pourquoi:
+            'Tornin vaihtaminen ratsuun, ”koska se on vaihto”, maksaa kaksi sotilasta. Arvoja ei arvata, ne opitaan kerran.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tunnista yhden siirron matti',
+          pourquoi:
+            'Ennen kuin etsit suunnitelmaa, on nähtävä matti, kun se on siinä. Se on myös nopein harjoitella: viisikymmentä asemaa, ja silmä tekee sen itse.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Ei enää ilmaisia nappuloita',
+      promesse:
+        'Osaat viedä pelin loppuun ja tehdä matin. Eniten pisteitä vie nyt jokin yksinkertainen: nappula uhatulla ruudulla, ja peli kääntyy.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Näe, mikä on puolustamatta',
+          pourquoi:
+            'Tällä askelmalla useimmat pelit ratkaisee puolustamaton nappula, ei kombinaatio. Se on ainoa refleksi, joka on satojen pisteiden arvoinen.',
+        },
+        'la-fourchette-de': {
+          titre: 'Ratsun haarukka',
+          pourquoi:
+            'Aloittelijat näkevät ratsun siirrot huonoimmin, ja se rankaisee eniten. Haarukka ratkaisee täällä joka kolmannen pelin.',
+        },
+        'les-quatre-mats': {
+          titre: 'Neljä mattia, joihin langetaan',
+          pourquoi:
+            'Koululaisen matti, hölmön matti, Légal, Shilling: kohtaat ne kaikki kymmenessä ensimmäisessä pelissä ymmärtämättä mitään. Joka tuntee ne, torjuu ne miettimättä.',
+        },
+        'le-mat-du': {
+          titre: 'Takarivin matti',
+          pourquoi:
+            'Kolme sotilasta linnoitetun kuninkaan edessä ja torni, joka pääsee viimeiselle riville. Yleisin matti joka tasolla.',
+        },
+        'les-trois-principes': {
+          titre: 'Avauksen kolme periaatetta',
+          pourquoi:
+            'Ei teoriaa: sotilas keskustaan, nappulat ulos, kuningas turvaan. Kolme ajatusta riittää, ettei kymmenennellä siirrolla olla enää tappiolla.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Nähdä, mitä vastustaja valmistelee',
+      promesse:
+        'Et enää lahjoita nappuloita. Sinua jarruttaa se, että katsot omia siirtojasi etkä vastustajan: kallein on taktiikka, jota et nähnyt tulevan.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Kiinnitys',
+          pourquoi:
+            'Kuninkaan edessä oleva nappula ei voi enää liikkua, ja kaikki voivat uhata sitä. Noin 1000 pisteessä tämä kuvio satuttaa useimmin, eikä sen nimeä tunneta.',
+        },
+        'l-attaque-a': {
+          titre: 'Paljastushyökkäys',
+          pourquoi:
+            'Siirto, joka avaa linjan toiselle nappulalle: kaksi uhkaa yhdessä. Mahdoton torjua, jos sitä ei ole koskaan nähnyt.',
+        },
+        'le-memo-avant': {
+          titre: 'Tarkistuslista ennen joka siirtoa',
+          pourquoi:
+            'Neljä kysymystä, kymmenen sekuntia: mikä muuttui, mitä uhataan, mitä jätän puolustamatta, kestääkö siirtoni. Se on mitattava ero 1000:n ja 1300:n välillä.',
+        },
+        'le-mat-en': {
+          titre: 'Kahden siirron matti',
+          pourquoi:
+            'Kaksi pakotettua siirtoa eteenpäin. Harjoitus opettaa laskemaan ja auttaa myös siellä, missä mattia ei ole.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Avauksen neljä klassista virhettä',
+          pourquoi:
+            'Kuningatar liian aikaisin, sama nappula kahdesti, reunasotilaat, unohtunut linnoitus. Jokainen tapa maksaa yhden tempon pelissä.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Pelata suunnitelman mukaan',
+      promesse:
+        'Näet molempien taktiikat. Ongelma on muualla: kun mitään ei voi lyödä, et tiedä mitä tehdä ja odotat toisen virhettä.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Avoimet linjat',
+          pourquoi:
+            'Rauhallisen keskipelin ensimmäinen kysymys: minne tornit? Vastaus on lähes aina sama, ja sen näkee sotilasrakenteesta.',
         },
         'l-avant-poste': {
           titre: 'Etuvartio',
+          pourquoi:
+            'Ratsu ruudussa, jota mikään sotilas ei voi uhata, on arvokkaampi kuin huonosti seisova torni. Ensimmäinen asemallinen ajatus, joka todella muuttaa pelejä.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mitä avauksesi haluaa',
+          pourquoi:
+            'Kymmenen siirtoa teoriaa ei auta, jos yhdennellätoista et tiedä mitä etsit. Suunnitelma on kolme lausetta avausta kohden.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Puolustajan poistaminen',
+          pourquoi:
+            'Taktiikka suunnitelman palveluksessa: poistat nappulan, joka pitää kaiken koossa, ja asema sortuu itsestään.',
+        },
+        'la-securite-du': {
+          titre: 'Molempien kuninkaiden turvallisuus',
+          pourquoi:
+            'Tietää, milloin hyökätä vastustajan kuninkaan kimppuun ja milloin oma on vaarassa. Liian aikaiset hyökkäykset maksavat enemmän kuin väliin jääneet.',
         },
       },
     },
     technique: {
       nom: 'Hyödyntää ja kestää',
+      promesse:
+        'Pelaat suunnitelmalla etkä enää ylläty. Tekniikka puuttuu: voitetut asemat päättyvät tasapeliin ja loppupelit pelataan vaistolla.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppositio',
+          pourquoi:
+            'Ilman tätä ajatusta mitään sotilasloppupeliä ei voiteta eikä pidetä. Sen oppii yhdellä oppitunnilla, ja se kestää koko elämän.',
+        },
+        'la-regle-du': {
+          titre: 'Neliösääntö',
+          pourquoi:
+            'Nähdä yhdellä silmäyksellä, saako kuningas sotilaan kiinni. Se korvaa kuuden siirron laskemisen eikä koskaan erehdy.',
+        },
+        'les-finales-objectif': {
+          titre: 'Loppupelit, joissa on tavoite',
+          pourquoi:
+            '3568 järjestettyä asemaa, tavoite annettuna (voita tai pidä tasapeli), ja tietokone, joka puolustaa niin hyvin kuin mahdollista. Tämän askelman hyödyllisin harjoitus.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Uhraus, jonka voi laskea',
+          pourquoi:
+            'Noin 1600:ssa uhrauksia jää väliin vähemmän kuin niitä pelataan väärin. Harjoitus opettaa tarkistamaan ennen kuin annat.',
+        },
+        'le-roi-devient': {
+          titre: 'Kuninkaasta tulee nappula',
+          pourquoi:
+            'Loppupelissä kuningas hyökkää. Joka jämähtää tähän, piilottaa sen tottumuksesta ja menettää tempon joka siirrolla.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Ehkäistä ennen etenemistä',
+      promesse:
+        'Sinulla on tekniikka ja suunnitelmat. 2200:sta erottaa vielä se, että pelaa toisen ajatuksia vastaan eikä vain omiensa puolesta, eikä koskaan enää häviä voitettua peliä.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Vartaat ja röntgenhyökkäykset',
+          pourquoi:
+            'Kuviot, jotka ovat kalliita korkeallakin tasolla, koska ne vaikuttavat nappuloiden läpi ja jäävät aikapulassa tarkistamatta.',
+        },
+        'le-zugzwang': {
+          titre: 'Siirtopakko',
+          pourquoi:
+            'Monessa loppupelissä ainoa tie voittoon: vastustajan on siirrettävä, ja jokainen siirto pahentaa asemaa. Se valmistellaan, sitä ei löydetä.',
+        },
+        'relire-ses-propres': {
+          titre: 'Omien pelien lukeminen uudelleen',
+          pourquoi:
+            'Yleiset oppitunnit antavat tässä vähän: korjattava on henkilökohtaista, ja sen voi lukea vain yhdestä paikasta, omista peleistäsi.',
+        },
+        'les-positions-ou': {
+          titre: 'Asemat, joissa kaikki on puolustettu',
+          pourquoi:
+            'Asemallinen uhraus ja pitkän aikavälin hyökkäys: se, mitä jää, kun taktiikkaa ei ole. Siellä saadaan pisteet yli 1900:n.',
+        },
+      },
     },
   },
 
@@ -3318,6 +3599,16 @@ export const fi: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Nappuloiden arvot',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Takarivin matti',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Loukkuun jäänyt nappula',
@@ -3332,8 +3623,28 @@ export const fi: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kuninkaasta tulee nappula',
+      },
+      opposition: {
+        title: 'Oppositio',
+      },
+      'regle-du-carre': {
+        title: 'Neliösääntö',
+      },
       'pion-passe': {
         title: 'Vapaasotilas',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Kiinnitys',
+      },
+      decouverte: {
+        title: 'Paljastushyökkäys',
+      },
+      'elimination-defenseur': {
+        title: 'Puolustajan poistaminen',
       },
     },
   },

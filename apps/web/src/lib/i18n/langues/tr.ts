@@ -804,8 +804,57 @@ export const tr: Traduction = {
 
   confidentialite: {
     title: 'Gizlilik politikası',
+    intro:
+      'Le Coup Parfait senin hakkında ne biliyor, neden, ne kadar süreyle ve hepsi nasıl silinir. Reklam yok, ziyaretçi ölçümü yok, satış yok: burada bunların hiçbiri yok.',
+    updated: 'Güncelleme: {date}',
+    whoTitle: 'Kim sorumlu',
+    who: "Bu site, özgür bir yazılım olan Le Coup Parfait'nin bir kurulumudur. Onu yöneticisi işletir; sunucuya ve veritabanına yalnızca o erişebilir.",
+    contact: 'Verilerinle ilgili her soru için: {contact}.',
+    contactUnknown: 'Verilerinle ilgili her soru için bu kurulumun yöneticisine yaz.',
+    withoutAccountTitle: 'Hesapsız',
+    withoutAccount:
+      'Hesapsız oynayabilir, öğrenebilir ve analiz yapabilirsin. O zaman ayarların ve ilerlemen tarayıcında kalır: sunucu görmez. Tek bir çerez bırakılır, dil için; böylece sunucu iletileri doğru dilde gelir (bir yıl).',
+    accountTitle: 'Hesapla',
+    accountPublic:
+      'Kullanıcı adın, avatarın, puanların, istatistiklerin ve son oyunların. Herkese açıktır: sıralama tablosu böyle işler.',
+    accountPassword: 'Parolanın özeti (hash), asla parolanın kendisi değil.',
+    accountGoogle:
+      "Google ile giriş yaparsan: Google hesabının kimliği ve doğrulanmışsa e-posta adresin. Google da Le Coup Parfait'ye giriş yaptığını öğrenir.",
+    accountEmail: 'Verirsen e-posta adresin: yalnızca parolanı kurtarmaya yarar.',
+    accountProgress:
+      'Oyunların, ilerlemen (dersler, problemler, kariyer, günün görevi), kayıtlı analizlerin ve çalışmaların, antrenörünün izlediği hesaplar, arkadaşların ve meydan okumaların.',
+    accountSessions:
+      'Cihazlarını tanıman için tarayıcı adıyla birlikte oturumların ve oturumunu açık tutan çerez (30 gün).',
     notificationsTitle: 'Bildirimler',
+    notifications:
+      "Açarsan cihaz, günlük hatırlatma doğru saatte gelsin diye saat diliminle kaydedilir. Tarayıcıda içerik yalnızca o tarayıcı için şifrelenir: Google, Mozilla ya da Apple okuyamadan iletir. Android uygulamasında Google'ın Firebase Cloud Messaging hizmetinden geçer; başlığı ve metni okuyabilir, örneğin “Biri seni oynamaya davet ediyor”. “Artık alma” kaydı siler.",
+    outsideTitle: 'Sunucudan ne çıkar',
+    outsideTablebase:
+      'Yedi taş ya da daha azıyla oyun sonları: Lichess oyun sonu tablolarına yalnızca konum gönderilir.',
+    outsideImport:
+      "Oyunlarını içe aktarma: yazdığın kullanıcı adı chess.com ya da Lichess'e gönderilir.",
+    outsideLichess:
+      "Lichess'te oynamak, hesabını bağlarsan: tarayıcın doğrudan Lichess ile konuşur; Lichess oyunlarını ve IP adresini görür. Yetki cihazında kalır, bu sunucuya hiç ulaşmaz. “Bağlantıyı kes” onu geri alır.",
+    outsideCoach:
+      'Antrenörün, bir hesabı izlemesine izin verirsen: Chess.com ya da Lichess kullanıcı adın burada saklanır ve sunucumuz, sen durdurana dek oyunlarını orada düzenli olarak okur.',
+    outsideAi:
+      'Yapay zekâ yardımcısı, kurarsan: konum ya da hamleler, analiz ve sorun seçtiğin sağlayıcıya gider (OpenAI, Anthropic, Google, Mistral, OVHcloud…), oyuncu adları olmadan. Gerekiyorsa anahtarın bu sunucudan geçer; sunucu onu saklamaz ve hiçbir günlüğe yazmaz. Ollama gibi yerel bir model doğrudan tarayıcından çağrılır.',
+    outsideEmail: 'Adresine gönderilen parola kurtarma e-postaları.',
+    outsideVoice:
+      'Tarayıcının ses sentezi, sistemine göre çevrim içi bir hizmet kullanabilir. Sunucunun kendi sesi sunucuda kalır.',
+    outsideNothingElse:
+      'Başka hiçbir şey: hiçbir yazı tipi, betik ya da görsel başka bir siteden yüklenmez.',
+    chatTitle: 'Oyunlardaki sohbet',
+    chat: 'Canlı bir oyundaki iletiler yalnızca oyun süresince saklanır. Birini bildirirsen, yöneticinin okuyabilmesi için yazarının kullanıcı adıyla kaydedilir ve en geç 90 gün sonra silinir. Engellediğin oyuncular tarayıcında kalır.',
+    retentionTitle: 'Ne kadar süre',
+    retention:
+      'Verilerin hesabın var oldukça kalır. Oturumlar 30 gün sonra sona erer. Veritabanı her gün yedeklenir ve her yedek 14 gün tutulur: silinen veriler iki hafta sonra tamamen yok olur.',
     deleteTitle: 'Hesabını sil',
+    delete:
+      'Hesabını istediğin an, profilinden ya da ayrılmış sayfadan, uygulamada ya da tarayıcıda silebilirsin. Yalnızca sana ait her şey silinir. Rakiplerine de ait olan oyunların anonim bir adla kalır, seni gösteren hiçbir şey kalmaz.',
+    rightsTitle: 'Hakların',
+    rights:
+      'Yukarıdaki iletişim adresine yazarak verilerinin bir kopyasını, düzeltilmesini ya da silinmesini isteyebilirsin. Anlaşamazsan veri koruma kurumuna da başvurabilirsin.',
   },
 
   horsLigne: {
@@ -3245,36 +3294,267 @@ export const tr: Traduction = {
 
   arbitrage: {
     title: 'Hakemlik notları',
+    intro:
+      "Turnuvalarda karşılaşılan durumlar ve FIDE Satranç Kuralları'nın 2023 sürümünün bunlar hakkında söylediği. Turnuva yönergesi bazı noktaları ayrıntılandırabilir: o önce gelir. Şüphede kalırsan saatleri durdur ve hakemi çağır.",
+    sections: 'Bölümler',
+    disclaimer:
+      "Bu bir özet, resmî metin değil: geçerli olan FIDE Satranç Kuralları'nın yürürlükteki sürümüdür, her yarışma kendi hükümlerini ekleyebilir.",
+    paceSlow: 'Klasik',
     paceRapid: 'Hızlı',
     paceBlitz: 'Yıldırım',
+    'touche-joue': {
+      titre: 'Dokunulan taş',
+      p1: 'Bilerek dokunulan taş seninse oynanır, rakibinse alınır, yeter ki kurallı bir hamle buna izin versin.',
+      p2: 'Bir taşı düzeltmek için dokunmadan önce “j’adoube” denir ve yalnızca sıra sendeyken.',
+      p3: 'Hamle, taş karesine bırakılınca yapılmış, saate basılınca tamamlanmış olur. İkisi arasında geri dönüş yoktur.',
+      p4: 'Rokta önce şaha ya da şahla kaleye birlikte dokunulur. Önce kaleye dokunduysan o hamlede onunla rok yapılamaz, kaleyi oynaman gerekir.',
+      p5: 'Hamle tek elle yapılır ve saate aynı elle basılır.',
+    },
+    'coup-illegal': {
+      titre: 'Kural dışı hamle',
+      p1: 'Şah tehdit altında bırakılmış, taş hattından çıkmış, izinsiz rok, unutulan terfi: hamle öncesi konuma dönülür ve dokunulan taş kuralı uygulanır.',
+      p2: 'Tamamlanan ilk kural dışı hamle: rakibe iki dakika. Aynı oyuncunun ikincisi: oyun kaybı, rakip mat edemiyorsa beraberlik.',
+      p3: 'Fark edildiği anda, birkaç hamle sonra bile olsa: ondan önceki konuma dönülür.',
+      p4: 'Yalnızca rakip sonraki hamlesini yapmadıysa. Sonrasında kural dışı hamle geçerli kalır ve oyun sürer.',
+      p5: 'Şah asla alınmaz: şahı almak kural dışı hamledir, galibiyet değil.',
+      p6: 'İki elle oynamak ya da hamle yapmadan saate basmak, kural dışı hamle gibi cezalandırılır.',
+    },
+    pendule: {
+      titre: 'Saat ve bayrak',
+      p1: 'Bayrak düştü, oyun kaybedildi; rakip hiçbir kurallı hamle dizisiyle mat edemiyorsa beraberlik.',
+      p2: 'Hakem bayrağın düştüğünü saptar ve duyurur.',
+      p3: 'Her masada hakem yoksa düşüşü oyuncu iddia eder; hakem bunu belirtmez.',
+      p4: 'İki bayrak da düşmüş, hangisi önce belli değil: son sürede beraberlik, hızlı ve yıldırımda her zaman.',
+      p5: 'Hamleden önce saate basılmaz, parmak üzerinde tutulmaz, saat kaldırılmaz, ona vurulmaz.',
+      p6: 'Hakemi çağırmak için iki saat de durdurulur. Başka hiçbir neden buna izin vermez.',
+    },
+    nulle: {
+      titre: 'Beraberlik: önermek, istemek, saptamak',
+      p1: 'Beraberlik, hamleni yaptıktan sonra ve saate basmadan önce önerilir. Rakip sözle kabul, hamleyle reddeder. Sürekli önermek rahatsız eder ve cezalandırılır.',
+      p2: 'Üç kez tekrar: aynı konum, aynı sıra, aynı rok ve geçerken alma hakları, üç kez, art arda olması gerekmez.',
+      p3: 'Elli hamle: iki tarafın da taş almadan ve piyon sürmeden ellişer hamlesi.',
+      p4: 'İstemek için sıradaki oyuncu konumu doğuran hamleyi yazar, oynamaz, saatleri durdurur ve hakemi çağırır. Doğruysa beraberlik. Yanlışsa rakibe iki dakika ve yazılan hamle oynanır.',
+      p5: 'İstek olmasa da hakem beşinci tekrarda ya da alış ve piyon hamlesi olmadan geçen yetmiş beşinci hamlede beraberlik ilan eder.',
+      p6: 'Ölü konum: artık kimse mat edemez (yalnız şah, şah ve fil, şah ve at). Oyun o anda berabere biter, sonra bayrak düşse bile.',
+      p7: 'Burada, çevrim içi: üç kez tekrar ve elli hamle kuralı istek olmadan kendiliğinden uygulanır. Bayrak düşünce 6.9 maddesinin istisnası geçerlidir: rakip artık mat edemiyorsa beraberlik.',
+    },
+    'coups-speciaux': {
+      titre: 'Rok, terfi, geçerken alma',
+      p1: 'Şah ya da kale daha önce oynadıysa, şah tehdit altındaysa, saldırılan bir kareden geçiyor ya da oraya varıyorsa rok yoktur. Kale ise saldırı altında olabilir ya da saldırılan kareden geçebilir.',
+      p2: 'Terfi zorunludur, taş serbestçe seçilir, vezir olması gerekmez. Seçim, yeni taş kareye değdiği anda yapılmış sayılır.',
+      p3: 'Ters duran kale kaledir. İstediğin taş yoksa saatleri durdurup hakemden istersin.',
+      p4: 'Geçerken alma yalnızca piyonun iki karelik hamlesinin hemen ardından mümkündür.',
+    },
+    notation: {
+      titre: 'Oyunu yazmak',
+      p1: 'Hamle hamle, okunaklı ve cebirsel notasyonla, hem seninki hem rakibinki yazılır. Hamleni oynamadan yazmak yasaktır, beraberlik istemek dışında.',
+      p2: 'Beş dakikadan az süre ve en az otuz saniyelik ekleme yoksa yazmayı bırakabilirsin. Süre kontrolünden sonra kâğıt tamamlanır.',
+      p3: 'Yazma zorunluluğu yoktur.',
+      p4: 'Notasyon kâğıdı düzenleyiciye aittir. Sonunda iki oyuncu da sonucu yazıp imzalar.',
+    },
+    telephone: {
+      titre: 'Telefon, çıkış, davranış',
+      p1: 'Telefon ve iletişim kuran her cihaz oyun alanında yasaktır. Yönerge, kapalı ve çantada, erişilmez bir cihaza izin verebilir.',
+      p2: 'Çalan ya da ellenen telefon: yönerge daha hafif ceza öngörmüyorsa oyun kaybı. Rakip kazanır, mat edemiyorsa beraberlik.',
+      p3: 'Sıradaki oyuncu oyun alanından çıkmaz. Hakemin izni olmadan kimse çıkmaz.',
+      p4: 'Not yok, salonda analiz yok, üçüncü kişiden öğüt yok, rakibi rahatsız eden hiçbir şey yok. Hakeme uymamak başlı başına ihlaldir.',
+    },
+    resultat: {
+      titre: 'Gecikme, terk, sonuç',
+      p1: "Gecikme: tolerans turnuva yönergesindekidir; FIDE'de varsayılan sıfır, Fransız yönergelerinde çoğu kez otuz dakika ya da bir saat. Aşılırsa, hakem başka karar vermezse hükmen yenilgi.",
+      p2: 'Hamle kurallıysa mat, oynandığı anda oyunu bitirir: sonradan düşen bayrak hiçbir şeyi değiştirmez.',
+      p3: 'Oyun, söylenerek terk edilir. Şahı yatırmak ya da el uzatmak sonuç değildir: önce duyurulur, sonra yazılır.',
+      p4: 'Hakemin cezaları, hafiften ağıra: uyarı, rakibe süre ekleme, süre düşme, oyun kaybı, turnuvadan çıkarma.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Bir oyunu sonuna kadar götürmek',
+      promesse:
+        'Taşların nasıl gittiğini biliyorsun. Sana oyun kaybettiren henüz strateji değil: unutulan bir kural ya da bitiremediğin kazanılmış bir oyun.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Herkesin unuttuğu üç kural',
+          pourquoi:
+            'Rok, geçerken alma ve terfi bu seviyede geri kalan her şeyden çok oyun belirler. Geçerken almayı kural dışı sanmak bir piyona ve rakibin hile yaptığı inancına mal olur.',
+        },
+        'mater-avec-roi': {
+          titre: 'Şah ve kaleyle mat',
+          pourquoi:
+            'En sık ulaşılan ama kazanması bilinmeyen oyun sonu. Bunca üstünlükle elli hamle kuralından beraberlik: olur, on dakika bunu önler.',
+        },
+        'mater-avec-la': {
+          titre: 'Pat yapmadan vezirle mat',
+          pourquoi:
+            'Pat, bir vezir önde olanın klasik hayal kırıklığıdır. Bunu önleyen tek bir yöntem var, hep aynısı.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Her taşın değeri',
+          pourquoi:
+            '“Değişim işte” diye kaleyi ata vermek iki piyona mal olur. Ölçek tahmin edilmez, bir kez öğrenilir.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tek hamlede matı tanımak',
+          pourquoi:
+            'Plan aramadan önce, oradayken matı görmek gerekir. En hızlı çalışılan şey de budur: elli konum ve göz bunu kendi yapar.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Artık taş hediye etmemek',
+      promesse:
+        'Bir oyunu bitirebiliyor ve mat edebiliyorsun. Şimdi en çok puan kaybettiren ince bir şey değil: saldırı altındaki karede bırakılan bir taş ve oyun el değiştirir.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Asılı olanı görmek',
+          pourquoi:
+            'Bu basamakta oyunların çoğunu bir kombinezon değil, savunmasız bir taş belirler. Yüzlerce puan değerindeki tek refleks budur.',
+        },
+        'la-fourchette-de': {
+          titre: 'At çatalı',
+          pourquoi:
+            'Yeni başlayanların hamlelerini en az gördüğü taş attır, en çok cezalandıran da odur. Bu seviyede her üç oyundan birini bir çatal belirler.',
+        },
+        'les-quatre-mats': {
+          titre: 'Düşülen dört mat',
+          pourquoi:
+            'Çoban, aptal, Légal, Shilling: ilk on oyununda hepsini yersin ve ne olduğunu anlamazsın. Bilen, düşünmeden savuşturur.',
+        },
+        'le-mat-du': {
+          titre: 'Son yatay matı',
+          pourquoi:
+            'Rok yapmış şahın önünde üç piyon ve son yataya inen bir kale. Her seviyede en sık görülen mat.',
+        },
+        'les-trois-principes': {
+          titre: 'Açılışın üç ilkesi',
+          pourquoi:
+            'Ezber yok: merkeze bir piyon, taşlar dışarı, şah güvende. Onuncu hamlede bir daha kaybetmiş olmamak için üç fikir yeter.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Rakibin ne hazırladığını görmek',
+      promesse:
+        'Artık taş hediye etmiyorsun. Seni tutan, kendi hamlelerine bakıp onunkilere bakmaman: pahalıya patlayan taktikler, geldiğini görmediklerindir.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Açmaz',
+          pourquoi:
+            'Şahın önündeki taş artık oynayamaz ve herkes ona saldırabilir. 1000 puan civarında adını bilmeden en çok çekilen motif budur.',
+        },
+        'l-attaque-a': {
+          titre: 'Açarak saldırı',
+          pourquoi:
+            'Başka bir taşın hattını açan hamle: tek hamlede iki tehdit. Hiç görmediysen savuşturamazsın.',
+        },
+        'le-memo-avant': {
+          titre: 'Her hamleden önce kontrol listesi',
+          pourquoi:
+            'Dört soru, on saniye: ne değişti, neye saldırıyor, neyi asılı bırakıyorum, hamlem tutuyor mu. 1000 ile 1300 arasındaki ölçülebilir fark budur.',
+        },
+        'le-mat-en': {
+          titre: 'İki hamlede mat',
+          pourquoi:
+            'Zorunlu iki hamle ilerisi. Hesaplamayı öğreten alıştırma budur ve mat olmayan konumlarda da işe yarar.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Dört klasik açılış hatası',
+          pourquoi:
+            'Veziri erken çıkarmak, aynı taşı iki kez oynamak, kenar piyonlarını sürmek, roku unutmak. Her alışkanlık oyun başına bir tempoya mal olur.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Planla oynamak',
+      promesse:
+        'Taktikleri iki tarafta da görüyorsun. Sorun başka: alacak bir şey yokken ne yapacağını bilmiyor, rakibin hatasını bekliyorsun.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Açık sütunlar',
+          pourquoi:
+            'Sakin bir oyun ortasının ilk sorusu: kalelerim nereye? Cevap neredeyse hep aynıdır ve piyon yapısından okunur.',
         },
         'l-avant-poste': {
           titre: 'İleri karakol',
+          pourquoi:
+            'Hiçbir piyonun saldıramadığı karedeki at, kötü yerleşmiş bir kaleden değerlidir. Oyunları gerçekten değiştiren ilk konumsal fikir budur.',
+        },
+        'les-enjeux-de': {
+          titre: 'Açılışın ne istiyor',
+          pourquoi:
+            'On birincide ne aradığını bilmiyorsan on hamle teori işe yaramaz. Plan, açılış başına üç cümledir.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Savunanı ortadan kaldırmak',
+          pourquoi:
+            'Bir plana hizmet eden taktik: her şeyi tutan taşı alırsın ve konum kendiliğinden çöker.',
+        },
+        'la-securite-du': {
+          titre: 'İki şahın güvenliği',
+          pourquoi:
+            'Rakip şaha ne zaman saldırılacağını ve ne zaman kendi şahının tehlikede olduğunu bilmek. Erken saldırılar kaçırılanlardan pahalıdır.',
         },
       },
     },
     technique: {
       nom: 'Kazanca çevirmek ve direnmek',
+      promesse:
+        'Planla oynuyor ve artık gafil avlanmıyorsun. Eksik olan teknik: berabere biten kazanç konumları ve içgüdüyle oynanan oyun sonları.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Karşıtlık',
+          pourquoi:
+            'Bu fikir olmadan hiçbir piyon sonu kazanılmaz ya da tutulmaz. Bir derste öğrenilir, ömür boyu işe yarar.',
+        },
+        'la-regle-du': {
+          titre: 'Kare kuralı',
+          pourquoi:
+            'Şahın piyona yetişip yetişmeyeceğini bir bakışta bilmek. Altı hamlelik hesabın yerini tek bakış alır ve hiç yanılmaz.',
+        },
+        'les-finales-objectif': {
+          titre: 'Hedefi belli oyun sonları',
+          pourquoi:
+            'Hedefi verilmiş (kazan ya da beraberliği tut) 3.568 sıralı konum ve olabildiğince iyi savunan bir bilgisayar. Bu basamağın en verimli çalışması.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Hesaplanabilen feda',
+          pourquoi:
+            '1600 civarında kaçırılan fedalardan çok kötü feda oynanır. Alıştırma, vermeden önce kontrol etmeyi öğretir.',
+        },
+        'le-roi-devient': {
+          titre: 'Şah bir taşa dönüşür',
+          pourquoi:
+            'Oyun sonunda şah saldırır. Bu basamakta takılanlar onu alışkanlıkla saklar ve her hamlede tempo kaybeder.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'İlerlemeden önce önlemek',
+      promesse:
+        'Tekniğin ve planların var. 2200 ile arandaki fark, yalnız kendi fikirlerin için değil rakibinkilere karşı oynamak ve bir daha kazanılmış oyun kaybetmemek.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Şişler ve röntgen saldırıları',
+          pourquoi:
+            'Yüksek seviyede de pahalı kalan motifler, çünkü taşların arasından etki eder ve süre baskısında iyi denetlenmezler.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Birçok oyun sonunda tek kazanma yolu: rakip oynamak zorundadır ve her hamle durumu kötüleştirir. Bulunmaz, hazırlanır.',
+        },
+        'relire-ses-propres': {
+          titre: 'Kendi oyunlarını yeniden okumak',
+          pourquoi:
+            'Burada genel dersler az şey katar: düzeltilecek olan kişiseldir ve tek yerde okunur, kendi oyunlarında.',
+        },
+        'les-positions-ou': {
+          titre: 'Her şeyin savunulduğu konumlar',
+          pourquoi:
+            'Konumsal feda ve uzun vadeli saldırı: hiç taktik yokken geriye kalan. 1900 üstü puanlar orada kazanılır.',
+        },
+      },
     },
   },
 
@@ -3379,6 +3659,16 @@ export const tr: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Her taşın değeri',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Son yatay matı',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Kapana kısılmış taş',
@@ -3393,8 +3683,28 @@ export const tr: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Şah bir taşa dönüşür',
+      },
+      opposition: {
+        title: 'Karşıtlık',
+      },
+      'regle-du-carre': {
+        title: 'Kare kuralı',
+      },
       'pion-passe': {
         title: 'Geçer piyon',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Açmaz',
+      },
+      decouverte: {
+        title: 'Açarak saldırı',
+      },
+      'elimination-defenseur': {
+        title: 'Savunanı ortadan kaldırmak',
       },
     },
   },

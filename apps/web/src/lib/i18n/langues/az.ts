@@ -784,8 +784,56 @@ export const az: Traduction = {
 
   confidentialite: {
     title: 'Məxfilik siyasəti',
+    intro:
+      'Le Coup Parfait sənin haqqında nə bilir, niyə, nə qədər müddətə və hər şeyi necə silmək olar. Reklam yoxdur, ziyarətçi ölçmə yoxdur, məlumat satışı yoxdur: burada bunların heç biri yoxdur.',
+    updated: 'Yeniləndi: {date}',
+    whoTitle: 'Kim cavabdehdir',
+    who: 'Bu sayt azad proqram olan Le Coup Parfait-in bir quraşdırmasıdır. Onu öz administratoru idarə edir və serverə, verilənlər bazasına yalnız onun girişi var.',
+    contact: 'Məlumatlarınla bağlı suallar üçün: {contact}.',
+    contactUnknown: 'Məlumatlarınla bağlı suallar üçün bu saytın administratoruna yaz.',
+    withoutAccountTitle: 'Hesabsız',
+    withoutAccount:
+      'Hesab olmadan oynaya, öyrənə və təhlil edə bilərsən. Ayarların və irəliləyişin onda brauzerində qalır: server onları görmür. Yalnız bir kuki saxlanılır, dil üçün, ki serverin mesajları düzgün dildə olsun (bir il).',
+    accountTitle: 'Hesabla',
+    accountPublic:
+      'İstifadəçi adın, avatarın, reytinqlərin, statistikan və son oyunların. Bunlar açıqdır: reytinq cədvəli belə işləyir.',
+    accountPassword: 'Parolunun heşi, heç vaxt parolun özü yox.',
+    accountGoogle:
+      'Google ilə daxil olursansa: Google hesabının identifikatoru və təsdiqlənibsə, e-poçt ünvanın. Google da öz növbəsində Le Coup Parfait-ə daxil olduğunu bilir.',
+    accountEmail: 'E-poçt ünvanın, versən: yalnız parolu bərpa etmək üçündür.',
+    accountProgress:
+      'Oyunların, irəliləyişin (dərslər, tapşırıqlar, karyera, günün çağırışı), saxlanmış təhlillər və etüdlər, məşqçinin izlədiyi hesablar, dostların və çağırışların.',
+    accountSessions:
+      'Seansların, cihazlarını tanıman üçün brauzerin adı ilə, və səni daxil olmuş saxlayan kuki (30 gün).',
     notificationsTitle: 'Bildirişlər',
+    notifications:
+      'Onları yandırsan, cihaz saat qurşağınla birlikdə qeyd olunur ki, gündəlik xatırlatma vaxtında gəlsin. Brauzerdə məzmun yalnız onun üçün şifrələnir: Google, Mozilla və ya Apple onu oxuya bilmədən ötürür. Android tətbiqində o, Google-un Firebase Cloud Messaging xidmətindən keçir və bu xidmət başlığı və mətni oxuya bilər, məsələn, “Kimsə səni oyuna dəvət edir”. “Daha alma” qeydiyyatı silir.',
+    outsideTitle: 'Serverdən nə çıxır',
+    outsideTablebase:
+      'Yeddi və ya daha az fiqurlu endşpillər: Lichess endşpil bazalarına yalnız mövqe göndərilir.',
+    outsideImport:
+      'Oyunlarını gətirmək: yazdığın istifadəçi adı chess.com-a və ya Lichess-ə göndərilir.',
+    outsideLichess:
+      'Hesabını bağlasan, Lichess-də oynamaq: brauzerin birbaşa Lichess ilə danışır, o da oyunlarını və IP ünvanını görür. İcazə cihazında qalır və bu serverə heç vaxt çatmır. “Bağlantını kəs” onu ləğv edir.',
+    outsideCoach:
+      'Məşqçin, hesabı izləməsinə icazə versən: Chess.com və ya Lichess istifadəçi adın burada saxlanılır və sən dayandırana qədər serverimiz orada oyunlarını müntəzəm oxuyur.',
+    outsideAi:
+      'Süni intellekt köməkçisi, qursan: mövqe və ya gedişlər, təhlil və sualın seçdiyin xidmətə (OpenAI, Anthropic, Google, Mistral, OVHcloud…) oyunçuların adları olmadan gedir. Açarın, lazımdırsa, bu serverdən keçir, amma saxlanılmır və heç bir jurnala yazılmır. Ollama kimi yerli modeli brauzerin birbaşa çağırır.',
+    outsideEmail: 'Parolu bərpa məktubları, ünvanına.',
+    outsideVoice:
+      'Brauzerinin nitq sintezi, sistemindən asılı olaraq, onlayn xidmətdən istifadə edə bilər. Serverin öz səsi serverdə qalır.',
+    outsideNothingElse: 'Başqa heç nə: heç bir şrift, skript və ya şəkil başqa saytdan yüklənmir.',
+    chatTitle: 'Oyunlarda söhbət',
+    chat: 'Canlı oyunun mesajları yalnız oyun boyu saxlanılır. Birindən şikayət etsən, administratorun oxuması üçün müəllifin istifadəçi adı ilə saxlanılır və ən geci 90 günə silinir. Blokladığın oyunçular brauzerində qalır.',
+    retentionTitle: 'Nə qədər müddətə',
+    retention:
+      'Məlumatların hesabın olduğu müddətdə qalır. Seanslar 30 gündən sonra bitir. Bazanın hər gün ehtiyat nüsxəsi çıxarılır və hər nüsxə 14 gün saxlanılır: silinmiş məlumatlar iki həftəyə tamamilə yox olur.',
     deleteTitle: 'Hesabını sil',
+    delete:
+      'Hesabını istənilən vaxt profilindən və ya xüsusi səhifədən, tətbiqdə və brauzerdə silə bilərsən. Yalnız sənin olan hər şey silinir. Rəqiblərinə də aid olan oyunların anonim adla qalır və orada səni göstərən heç nə olmur.',
+    rightsTitle: 'Hüquqların',
+    rights:
+      'Yuxarıdakı əlaqəyə yazaraq məlumatlarının surətini, düzəldilməsini və ya silinməsini istəyə bilərsən. Razı deyilsənsə, məlumatların qorunması orqanına da müraciət edə bilərsən.',
   },
 
   horsLigne: {
@@ -3161,36 +3209,267 @@ export const az: Traduction = {
 
   arbitrage: {
     title: 'Hakim yaddaşı',
+    intro:
+      'Turnirlərdə rast gəlinən vəziyyətlər və FIDE Şahmat Qaydalarının 2023-cü il nəşrinin onlar haqqında dedikləri. Turnir əsasnaməsi bəzi bəndləri dəqiqləşdirə bilər və üstün sayılır. Şübhə olduqda saatları dayandır və hakimi çağır.',
+    sections: 'Bölmələr',
+    disclaimer:
+      'Bu, xülasədir, rəsmi mətn deyil: FIDE Şahmat Qaydalarının cari redaksiyası əsasdır və hər yarış öz müddəalarını əlavə edə bilər.',
+    paceSlow: 'Klassik',
     paceRapid: 'Rapid',
     paceBlitz: 'Blits',
+    'touche-joue': {
+      titre: 'Toxundun — get',
+      p1: 'Qəsdən toxunulmuş öz fiqurunla getməlisən, rəqibinkini isə vurmalısan, əgər qaydalı gediş buna imkan verirsə.',
+      p2: 'Fiquru düzəltmək üçün toxunmazdan əvvəl “düzəldirəm” deyilir, yalnız öz növbəndə.',
+      p3: 'Fiqur xanada buraxılanda gediş edilmiş, saat basılanda tamamlanmış sayılır. Bu ikisinin arasında geri yol yoxdur.',
+      p4: 'Rokirovkada əvvəl şaha və ya eyni anda şahla topa toxunulur. Əvvəl topa toxunsan, həmin gedişdə onunla rokirovka olmaz: topla getməlisən.',
+      p5: 'Gediş bir əllə edilir və saat da həmin əllə basılır.',
+    },
+    'coup-illegal': {
+      titre: 'Qaydasız gediş',
+      p1: 'Şah altında qalan şah, xəttindən çıxan fiqur, icazəsiz rokirovka, unudulan çevrilmə: gedişdən əvvəlki mövqeyə qayıdılır, toxunulan fiqura “toxundun — get” qaydası tətbiq olunur.',
+      p2: 'İlk tamamlanmış qaydasız gediş: rəqibə iki dəqiqə. Eyni oyunçunun ikincisi: məğlubiyyət, rəqib mat edə bilmirsə, heç-heçə.',
+      p3: 'Görülən kimi, hətta bir neçə gediş sonra: ondan əvvəlki mövqeyə qayıdılır.',
+      p4: 'Yalnız rəqib növbəti gedişini etməyibsə. Sonra qaydasız gediş qüvvədə qalır və partiya davam edir.',
+      p5: 'Şah heç vaxt vurulmur: onu vurmaq qaydasız gedişdir, qələbə deyil.',
+      p6: 'İki əllə oynamaq və ya gediş etmədən saatı basmaq qaydasız gediş kimi cəzalandırılır.',
+    },
+    pendule: {
+      titre: 'Saat və bayraq',
+      p1: 'Bayraq düşdü, partiya uduzuldu; rəqib heç bir qaydalı gediş ardıcıllığı ilə mat edə bilmirsə, heç-heçə.',
+      p2: 'Hakim bayrağın düşməsini müəyyən edir və elan edir.',
+      p3: 'Hər lövhədə hakim yoxdursa, düşməni oyunçu bildirir; hakim bunu göstərmir.',
+      p4: 'Hər iki bayraq düşüb və hansının əvvəl olduğu bilinmir: son mərhələdə heç-heçə, sürətli və blitsdə həmişə.',
+      p5: 'Gedişdən əvvəl saat basılmır, barmaq üstündə saxlanmır, saat qaldırılmır və vurulmur.',
+      p6: 'Hakimi çağırmaq üçün hər iki saat dayandırılır. Başqa heç bir səbəb buna icazə vermir.',
+    },
+    nulle: {
+      titre: 'Heç-heçə: təklif, tələb, müəyyən etmə',
+      p1: 'Heç-heçə öz gedişindən sonra, saatı basmazdan əvvəl təklif olunur. Rəqib sözlə razılaşır, gedişlə imtina edir. Dayanmadan təklif etmək mane olur və cəzalandırılır.',
+      p2: 'Üçqat təkrar: eyni mövqe, eyni növbə, eyni rokirovka və keçərkən vurma hüquqları, üç dəfə, ardıcıl olması vacib deyil.',
+      p3: 'Əlli gediş: hər tərəfdən əlli gediş, vurmadan və piyada gedişi olmadan.',
+      p4: 'Tələb üçün növbəsi çatan oyunçu mövqeni yaradan gedişi yazır, etmir, saatları dayandırır və hakimi çağırır. Doğru: heç-heçə. Səhv: rəqibə iki dəqiqə, yazılmış gediş isə edilməlidir.',
+      p5: 'Tələb olmadan hakim beşinci təkrarda və ya vurma və piyada gedişi olmayan 75 gedişdən sonra heç-heçə elan edir.',
+      p6: 'Ölü mövqe: artıq heç kim mat edə bilməz (tək şah, şah və fil, şah və at). Partiya dərhal heç-heçədir, sonra bayraq düşsə belə.',
+      p7: 'Burada, onlayn: üçqat təkrar və əlli gediş qaydası tələbsiz, özü tətbiq olunur. Bayraq düşəndə 6.9 maddəsinin istisnası keçərlidir: rəqib artıq mat edə bilmirdisə, heç-heçə.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokirovka, çevrilmə, keçərkən vurma',
+      p1: 'Şah və ya top artıq gedibsə, şah hücum altındadırsa, hücum olunan xanadan keçir və ya ora çatırsa, rokirovka yoxdur. Top isə hücum altında ola və ya belə xanadan keçə bilər.',
+      p2: 'Çevrilmə məcburidir, fiqur isə seçimə görədir, mütləq vəzir deyil. Yeni fiqur xanaya toxunan kimi seçim edilmiş sayılır.',
+      p3: 'Tərs qoyulmuş top topdur. İstədiyin fiqur yoxdursa, saatları dayandır və onu hakimdən istə.',
+      p4: 'Keçərkən vurma yalnız piyadanın iki xanalıq gedişindən dərhal sonrakı gedişdə mümkündür.',
+    },
+    notation: {
+      titre: 'Partiyanın yazılması',
+      p1: 'Gediş-gediş, oxunaqlı, cəbri notasiya ilə, həm özününkü, həm rəqibinki yazılır. Gedişi etməzdən əvvəl yazmaq qadağandır, heç-heçə tələbi istisna olmaqla.',
+      p2: 'Beş dəqiqədən az qalıbsa və ən azı otuz saniyəlik əlavə yoxdursa, yazmağı dayandıra bilərsən. Vaxt nəzarətindən sonra vərəq tamamlanır.',
+      p3: 'Yazmaq məcburi deyil.',
+      p4: 'Vərəq təşkilatçıya məxsusdur. Sonda hər iki oyunçu nəticəni yazıb imzalayır.',
+    },
+    telephone: {
+      titre: 'Telefonlar, çıxmaq, davranış',
+      p1: 'Telefon və istənilən rabitə cihazı oyun zonasında qadağandır. Əsasnamə çantada, əlçatmaz yerdə söndürülmüş cihaza icazə verə bilər.',
+      p2: 'Zəng çalan və ya ələ alınan telefon: məğlubiyyət, əsasnamə daha yüngül cəza nəzərdə tutmursa. Rəqib qalib gəlir, mat edə bilmirsə, heç-heçə.',
+      p3: 'Növbəsi çatan oyunçu oyun zonasını tərk etmir. Hakimin icazəsi olmadan heç kim çıxmır.',
+      p4: 'Nə qeyd, nə zalda təhlil, nə başqasının məsləhəti, nə də rəqibə mane olan bir şey. Hakimə tabe olmamaq özü pozuntudur.',
+    },
+    resultat: {
+      titre: 'Gecikmə, təslim, nəticə',
+      p1: 'Gecikmə: icazə verilən vaxt turnir əsasnaməsindədir, FIDE-də standart sıfır, fransız əsasnamələrində çox vaxt otuz dəqiqə və ya bir saat. Ondan sonra məğlubiyyət, hakim başqa qərar verməsə.',
+      p2: 'Gediş qaydalıdırsa, mat partiyanı həmin an bitirir: sonra düşən bayraq heç nəyi dəyişmir.',
+      p3: 'Sözlə təslim olunur. Şahı yatırmaq və ya əl uzatmaq nəticə deyil: elan edilir, sonra yazılır.',
+      p4: 'Hakimin cəzaları, yüngüldən ağıra: xəbərdarlıq, rəqibə vaxt, vaxtın azaldılması, məğlubiyyət, turnirdən kənarlaşdırma.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Partiyanı sona çatdırmaq',
+      promesse:
+        'Fiqurların necə getdiyini bilirsən. Partiyaları hələ strategiya yox, unudulmuş qayda və ya bitirə bilmədiyin udulmuş partiya aparır.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Hamının unutduğu üç qayda',
+          pourquoi:
+            'Rokirovka, keçərkən vurma və çevrilmə bu səviyyədə qalan hər şeydən çox partiya həll edir. Keçərkən vurmanı qaydasız sayan bir piyada itirir və rəqibin aldatdığına inanır.',
+        },
+        'mater-avec-roi': {
+          titre: 'Şah və topla mat',
+          pourquoi:
+            'Ən çox gəlinən, amma udmağı bilinməyən endşpil. Bu qədər üstünlüklə əlli gediş qaydasına görə heç-heçə: olur, on dəqiqə isə bunun qarşısını alır.',
+        },
+        'mater-avec-la': {
+          titre: 'Vəzirlə patsız mat',
+          pourquoi:
+            'Pat artıq vəziri olanın klassik məyusluğudur. Ondan qaçmağın bir yolu var, həmişə eyni.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hər fiqur neçə xal dəyər',
+          pourquoi:
+            '“Dəyişmədir” deyə topu ata vermək iki piyadaya başa gəlir. Dəyərlər təxmin edilmir, bir dəfə öyrənilir.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Bir gedişə matı tanımaq',
+          pourquoi:
+            'Plan axtarmazdan əvvəl oradakı matı görmək lazımdır. Ən tez məşq edilən də budur: əlli mövqe, sonra göz özü tapır.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Daha fiqur bağışlamamaq',
+      promesse:
+        'Partiyanı bitirməyi və mat etməyi bacarırsan. İndi ən çox xalı sadə bir şey aparır: hücum altındakı xanada qalan fiqur, və partiya dönür.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Müdafiəsiz olanı görmək',
+          pourquoi:
+            'Bu pillədə partiyaların çoxunu kombinasiya yox, müdafiəsiz fiqur həll edir. Yüzlərlə xala dəyən tək refleks budur.',
+        },
+        'la-fourchette-de': {
+          titre: 'At çəngəli',
+          pourquoi:
+            'Yeni başlayanlar ən pis atın gedişlərini görür, ən çox cəzalandıran da odur. Çəngəl burada hər üçüncü partiyanı həll edir.',
+        },
+        'les-quatre-mats': {
+          titre: 'Düşülən dörd mat',
+          pourquoi:
+            'Uşaq, axmaq, Leqal, Şillinq: ilk on partiyada hamısı ilə rastlaşırsan və nə baş verdiyini anlamırsan. Bilən düşünmədən dəf edir.',
+        },
+        'le-mat-du': {
+          titre: 'Son sırada mat',
+          pourquoi:
+            'Rokirovka etmiş şahın önündə üç piyada və son sıraya çatan top. Hər səviyyədə ən çox rast gəlinən mat.',
+        },
+        'les-trois-principes': {
+          titre: 'Debütün üç prinsipi',
+          pourquoi:
+            'Heç bir nəzəriyyə: mərkəzdə piyada, fiqurlar çıxarılıb, şah təhlükəsizdə. Onuncu gedişdə artıq uduzmamaq üçün üç fikir bəsdir.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Rəqibin nə hazırladığını görmək',
+      promesse:
+        'Daha fiqur bağışlamırsan. Səni ləngidən öz gedişlərinə baxıb onunkulara baxmamağındır: ən bahalısı gəldiyini görmədiyin taktikadır.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bağlama',
+          pourquoi:
+            'Şahın önündəki fiqur daha tərpənə bilmir, ona isə hamı hücum edə bilər. 1000 xal ətrafında adı bilinmədən ən çox zərər verən motiv budur.',
+        },
+        'l-attaque-a': {
+          titre: 'Açılan hücum',
+          pourquoi:
+            'Başqa fiqurun xəttini açan gediş: birdən iki hədə. Heç görməmisənsə, dəf etmək olmur.',
+        },
+        'le-memo-avant': {
+          titre: 'Hər gedişdən əvvəl yoxlama',
+          pourquoi:
+            'Dörd sual, on saniyə: nə dəyişdi, nəyə hücum edir, nəyi müdafiəsiz qoyuram, gedişim dözürmü. 1000 ilə 1300 arasındakı ölçülən fərq budur.',
+        },
+        'le-mat-en': {
+          titre: 'İki gedişə mat',
+          pourquoi:
+            'İrəliyə iki məcburi gediş. Bu tapşırıq hesablamağı öyrədir və mat olmayan yerdə də kömək edir.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Debütün dörd klassik səhvi',
+          pourquoi:
+            'Vəzir çox tez, eyni fiqur iki dəfə, kənar piyadalar, unudulmuş rokirovka. Hər vərdiş partiyada bir tempə başa gəlir.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Planla oynamaq',
+      promesse:
+        'Hər iki tərəfin taktikasını görürsən. Problem başqa yerdədir: vurmağa heç nə olmayanda nə edəcəyini bilmir və rəqibin səhvini gözləyirsən.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Açıq xətlər',
+          pourquoi:
+            'Sakit mittelşpilin ilk sualı: toplar hara? Cavab demək olar həmişə eynidir və piyada quruluşundan oxunur.',
         },
         'l-avant-poste': {
           titre: 'Ön post',
+          pourquoi:
+            'Heç bir piyadanın hücum edə bilmədiyi xanadakı at pis yerləşmiş topdan dəyərlidir. Partiyaları həqiqətən dəyişən ilk mövqe ideyası.',
+        },
+        'les-enjeux-de': {
+          titre: 'Debütün nə istəyir',
+          pourquoi:
+            'On birincidə nə axtardığını bilmirsənsə, on gedişlik nəzəriyyə kömək etməz. Plan hər debüt üçün üç cümlədir.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Müdafiəçini aradan götürmək',
+          pourquoi:
+            'Planın xidmətində taktika: hər şeyi saxlayan fiquru götürürsən, mövqe özü dağılır.',
+        },
+        'la-securite-du': {
+          titre: 'Hər iki şahın təhlükəsizliyi',
+          pourquoi:
+            'Rəqib şaha nə vaxt hücum etməyi və öz şahının nə vaxt təhlükədə olduğunu bilmək. Vaxtsız hücumlar buraxılanlardan baha başa gəlir.',
         },
       },
     },
     technique: {
       nom: 'Reallaşdırmaq və dayanmaq',
+      promesse:
+        'Planla oynayırsan və daha qəfil yaxalanmırsan. Çatışmayan texnikadır: heç-heçə bitən udulmuş mövqelər və duyğu ilə oynanan endşpillər.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppozisiya',
+          pourquoi:
+            'Bu ideyasız heç bir piyada endşpili udulmur və saxlanmır. Bir dərsdə öyrənilir, ömür boyu işə yarayır.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrat qaydası',
+          pourquoi:
+            'Şahın piyadaya çatıb-çatmayacağını bir baxışla bilmək. Altı gedişlik hesabı əvəz edir və heç vaxt yanılmır.',
+        },
+        'les-finales-objectif': {
+          titre: 'Hədəfi bəlli endşpillər',
+          pourquoi:
+            'Hədəfi göstərilmiş (ud və ya heç-heçəni saxla) 3568 sıralanmış mövqe və mümkün qədər yaxşı müdafiə olunan kompüter. Bu pillənin ən faydalı məşqi.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Hesablana bilən qurban',
+          pourquoi:
+            '1600 ətrafında buraxılan qurbanlar pis oynananlardan azdır. Tapşırıq verməzdən əvvəl yoxlamağı öyrədir.',
+        },
+        'le-roi-devient': {
+          titre: 'Şah fiqura çevrilir',
+          pourquoi:
+            'Endşpildə şah hücum edir. Burada ilişən onu vərdişlə gizlədir və hər gedişdə temp itirir.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'İrəliləməzdən əvvəl qarşısını almaq',
+      promesse:
+        'Texnikan və planların var. 2200-dən səni ayıran təkcə öz ideyaların üçün yox, rəqibinkilərə qarşı oynamaq və udulmuş partiyanı daha heç vaxt uduzmamaqdır.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Şişlər və rentgen hücumları',
+          pourquoi:
+            'Yüksək səviyyədə də bahalı qalan motivlər, çünki fiqurların içindən təsir edir və vaxt azlığında pis yoxlanır.',
+        },
+        'le-zugzwang': {
+          titre: 'Suqsvanq',
+          pourquoi:
+            'Bir çox endşpildə qələbənin tək yolu: rəqib getməyə məcburdur və hər gediş vəziyyəti pisləşdirir. O tapılmır, hazırlanır.',
+        },
+        'relire-ses-propres': {
+          titre: 'Öz partiyalarını yenidən oxumaq',
+          pourquoi:
+            'Burada ümumi dərslər az şey verir: düzəldiləcək olan şəxsidir və yalnız bir yerdə oxunur, öz partiyalarında.',
+        },
+        'les-positions-ou': {
+          titre: 'Hər şeyin qorunduğu mövqelər',
+          pourquoi:
+            'Mövqe qurbanı və uzunmüddətli hücum: taktika olmayanda qalan şey. 1900-dən yuxarı xallar orada qazanılır.',
+        },
+      },
     },
   },
 
@@ -3298,6 +3577,16 @@ export const az: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hər fiqur neçə xal dəyər',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Son sırada mat',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Tələyə düşən fiqur',
@@ -3312,8 +3601,28 @@ export const az: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Şah fiqura çevrilir',
+      },
+      opposition: {
+        title: 'Oppozisiya',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrat qaydası',
+      },
       'pion-passe': {
         title: 'Keçid piyada',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bağlama',
+      },
+      decouverte: {
+        title: 'Açılan hücum',
+      },
+      'elimination-defenseur': {
+        title: 'Müdafiəçini aradan götürmək',
       },
     },
   },

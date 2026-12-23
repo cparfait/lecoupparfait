@@ -824,8 +824,57 @@ export const pt: Traduction = {
 
   confidentialite: {
     title: 'Política de privacidade',
+    intro:
+      'O que Le Coup Parfait sabe sobre você, por quê, por quanto tempo e como apagar tudo. Sem anúncios, sem medição de audiência, sem revenda: nada disso existe aqui.',
+    updated: 'Atualizado: {date}',
+    whoTitle: 'Quem é responsável',
+    who: 'Este site é uma instância de Le Coup Parfait, um software livre. É mantido por seu administrador, a única pessoa com acesso ao servidor e ao banco de dados.',
+    contact: 'Para qualquer pergunta sobre seus dados: {contact}.',
+    contactUnknown:
+      'Para qualquer pergunta sobre seus dados, escreva ao administrador desta instância.',
+    withoutAccountTitle: 'Sem conta',
+    withoutAccount:
+      'Você pode jogar, aprender e analisar sem conta. Suas preferências e seu progresso ficam então no seu navegador: o servidor não os vê. Um único cookie é gravado, o do idioma, para que as mensagens do servidor usem o certo (um ano).',
+    accountTitle: 'Com conta',
+    accountPublic:
+      'Seu nome de usuário, avatar, pontuações, estatísticas e partidas recentes. São públicos: é assim que funciona uma classificação.',
+    accountPassword: 'Um hash da sua senha, nunca a senha em si.',
+    accountGoogle:
+      'Se você entra com o Google: o identificador da sua conta Google e, se verificado, seu e-mail. O Google, por sua vez, fica sabendo que você entra no Le Coup Parfait.',
+    accountEmail: 'Seu e-mail, se você informar: ele só serve para recuperar a senha.',
+    accountProgress:
+      'Suas partidas, seu progresso (lições, puzzles, carreira, desafio do dia), suas análises e estudos salvos, as contas que seu treinador acompanha, suas amizades e seus desafios.',
+    accountSessions:
+      'Suas sessões, com o nome do navegador para você reconhecer seus aparelhos, e o cookie que mantém você conectado (30 dias).',
     notificationsTitle: 'Notificações',
+    notifications:
+      'Se você as ativar, o aparelho é registrado com o seu fuso horário, para que o lembrete diário chegue na hora certa. Em um navegador, o conteúdo é criptografado só para ele: Google, Mozilla ou Apple o repassam sem poder ler. No aplicativo Android, passa pelo Firebase Cloud Messaging, do Google, que pode ler o título e o texto, por exemplo “Alguém convida você para jogar”. “Parar de receber” apaga o registro.',
+    outsideTitle: 'O que sai do servidor',
+    outsideTablebase:
+      'Finais com sete peças ou menos: só a posição é enviada às tabelas de finais do Lichess.',
+    outsideImport:
+      'Importar suas partidas: o nome de usuário digitado é enviado ao chess.com ou ao Lichess.',
+    outsideLichess:
+      'Jogar no Lichess, se você vincular sua conta: seu navegador fala diretamente com o Lichess, que vê suas partidas e seu endereço IP. A autorização fica no seu aparelho e nunca chega a este servidor. “Desvincular” a revoga.',
+    outsideCoach:
+      'Seu treinador, se você o deixar acompanhar uma conta: seu nome de usuário do Chess.com ou do Lichess fica guardado aqui, e nosso servidor lê suas partidas lá regularmente, até você interromper.',
+    outsideAi:
+      'O assistente de IA, se você o configurar: a posição ou os lances, a análise e sua pergunta vão para o provedor escolhido (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sem os nomes dos jogadores. Sua chave, se necessária, passa por este servidor, que não a guarda nem a escreve em nenhum log. Um modelo local, como o Ollama, é chamado diretamente do seu navegador.',
+    outsideEmail: 'Os e-mails de recuperação de senha, enviados ao seu endereço.',
+    outsideVoice:
+      'A síntese de voz do seu navegador pode usar um serviço on-line, conforme o sistema. A voz do próprio servidor fica no servidor.',
+    outsideNothingElse: 'Nada mais: nenhuma fonte, script ou imagem é carregada de outro site.',
+    chatTitle: 'O chat nas partidas',
+    chat: 'As mensagens de uma partida ao vivo só são guardadas enquanto ela dura. Se você denunciar uma, ela é salva com o nome de usuário do autor para que o administrador possa ler, e apagada em no máximo 90 dias. Os jogadores que você bloqueia ficam no seu navegador.',
+    retentionTitle: 'Por quanto tempo',
+    retention:
+      'Seus dados ficam enquanto sua conta existir. As sessões expiram após 30 dias. O banco de dados é copiado todos os dias e cada cópia é mantida por 14 dias: dados apagados somem de vez depois de duas semanas.',
     deleteTitle: 'Excluir sua conta',
+    delete:
+      'Você pode excluir sua conta quando quiser, pelo perfil ou pela página dedicada, no aplicativo e no navegador. Tudo o que é só seu é apagado. Suas partidas, que também são dos seus adversários, ficam sob um nome anônimo, sem nada que aponte para você.',
+    rightsTitle: 'Seus direitos',
+    rights:
+      'Você pode pedir uma cópia dos seus dados, a correção ou a exclusão deles escrevendo ao contato indicado acima. Se discordar, também pode procurar a autoridade de proteção de dados do seu país.',
   },
 
   horsLigne: {
@@ -3296,36 +3345,267 @@ export const pt: Traduction = {
 
   arbitrage: {
     title: 'Guia de arbitragem',
+    intro:
+      'As situações que aparecem em torneios e o que dizem delas as Leis do Xadrez da FIDE, edição 2023. O regulamento do torneio pode detalhar alguns pontos: ele prevalece. Na dúvida, pare os relógios e chame o árbitro.',
+    sections: 'Seções',
+    disclaimer:
+      'Um resumo, não o texto oficial: valem as Leis do Xadrez da FIDE na versão em vigor, e cada competição pode acrescentar suas próprias regras.',
+    paceSlow: 'Lenta',
     paceRapid: 'Rápida',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Peça tocada',
+      p1: 'Uma peça tocada de propósito deve ser movida se for sua e capturada se for do adversário, desde que um lance legal permita.',
+      p2: 'Para centralizar uma peça, diz-se “ajeito” antes de tocá-la, e só na sua vez.',
+      p3: 'O lance está feito quando a peça é solta na casa e completado quando o relógio é acionado. Entre os dois, não há volta.',
+      p4: 'Para rocar, toca-se primeiro o rei, ou rei e torre juntos. Se tocar primeiro a torre, não dá mais para rocar com ela nesse lance: é preciso movê-la.',
+      p5: 'O lance é feito com uma só mão, e é essa mão que aciona o relógio.',
+    },
+    'coup-illegal': {
+      titre: 'Lance ilegal',
+      p1: 'Rei deixado em xeque, peça fora da sua linha, roque não permitido, promoção esquecida: volta-se à posição anterior e vale a regra da peça tocada.',
+      p2: 'Primeiro lance ilegal completado: dois minutos a mais para o adversário. Segundo do mesmo jogador: partida perdida, ou empate se o adversário não puder dar mate.',
+      p3: 'Assim que for notado, mesmo vários lances depois: volta-se à posição anterior a ele.',
+      p4: 'Só se o adversário ainda não tiver feito o lance seguinte. Depois disso, o lance ilegal vale e a partida continua.',
+      p5: 'O rei nunca é capturado: capturá-lo é um lance ilegal, não uma vitória.',
+      p6: 'Jogar com as duas mãos ou acionar o relógio sem ter jogado é punido como lance ilegal.',
+    },
+    pendule: {
+      titre: 'Relógio e queda de seta',
+      p1: 'Seta caída, partida perdida, a menos que o adversário não possa dar mate por nenhuma sequência de lances legais: empate.',
+      p2: 'O árbitro constata a queda da seta e a anuncia.',
+      p3: 'Sem um árbitro em cada tabuleiro, cabe ao jogador reclamar a queda; o árbitro não a aponta.',
+      p4: 'As duas setas caídas sem saber qual primeiro: empate no último período, e sempre no rápido ou blitz.',
+      p5: 'Não se aciona o relógio antes de jogar, não se deixa o dedo nele, não se levanta nem se bate nele.',
+      p6: 'Para chamar o árbitro, param-se os dois relógios. Nenhum outro motivo permite pará-los.',
+    },
+    nulle: {
+      titre: 'O empate: propor, reclamar, constatar',
+      p1: 'Propõe-se empate depois de jogar e antes de acionar o relógio. O adversário aceita falando, recusa jogando. Propor sem parar atrapalha, e é punido.',
+      p2: 'Tripla repetição: a mesma posição, com o mesmo lado a jogar e os mesmos direitos de roque e en passant, três vezes, não necessariamente seguidas.',
+      p3: 'Cinquenta lances: cinquenta de cada lado sem captura nem lance de peão.',
+      p4: 'Para reclamar, quem tem a vez anota o lance que produz a posição, não o joga, para os relógios e chama o árbitro. Certa: empate. Errada: dois minutos ao adversário, e o lance anotado deve ser jogado.',
+      p5: 'Sem reclamação, o árbitro declara empate na quinta repetição ou no septuagésimo quinto lance sem captura nem lance de peão.',
+      p6: 'Posição morta: ninguém mais pode dar mate (rei só, rei e bispo, rei e cavalo). A partida empata na hora, mesmo que uma seta caia depois.',
+      p7: 'Aqui, on-line: a tripla repetição e os cinquenta lances são aplicados sozinhos, sem reclamação. Na queda da seta vale a ressalva do artigo 6.9: empate se o adversário não podia mais dar mate.',
+    },
+    'coups-speciaux': {
+      titre: 'Roque, promoção, en passant',
+      p1: 'Não há roque se o rei ou a torre já se moveram, se o rei está em xeque, ou se passa por uma casa atacada ou termina nela. A torre, porém, pode estar atacada ou passar por uma casa atacada.',
+      p2: 'A promoção é obrigatória e a peça é à escolha, não necessariamente uma dama. A escolha está feita quando a nova peça toca a casa.',
+      p3: 'Uma torre de cabeça para baixo é uma torre. Se faltar a peça que você quer, pare os relógios e peça ao árbitro.',
+      p4: 'O en passant só é possível no lance logo após o avanço duplo do peão.',
+    },
+    notation: {
+      titre: 'Anotar a partida',
+      p1: 'Anota-se lance a lance, de forma legível e em notação algébrica, o seu e o do adversário. É proibido anotar o seu lance antes de jogá-lo, exceto para reclamar empate.',
+      p2: 'Com menos de cinco minutos e sem acréscimo de pelo menos trinta segundos, você pode parar de anotar. A planilha é completada depois do controle.',
+      p3: 'Não há obrigação de anotar.',
+      p4: 'A planilha pertence à organização. No fim, os dois jogadores escrevem o resultado e assinam.',
+    },
+    telephone: {
+      titre: 'Telefones, saídas, conduta',
+      p1: 'Telefones e qualquer aparelho que se comunique: proibidos na área de jogo. O regulamento pode permitir um desligado, guardado na bolsa, fora de alcance.',
+      p2: 'Telefone que toca ou é manuseado: partida perdida, salvo punição menor prevista. O adversário vence, ou empate se não puder dar mate.',
+      p3: 'Quem tem a vez não sai da área de jogo. Ninguém sai dela sem autorização do árbitro.',
+      p4: 'Sem anotações, sem análise no salão, sem conselho de terceiros, nada que incomode o adversário. Desobedecer ao árbitro já é uma infração.',
+    },
+    resultat: {
+      titre: 'Atraso, desistência, resultado',
+      p1: 'Atraso: a tolerância é a do regulamento do torneio, zero por padrão na FIDE, muitas vezes trinta minutos ou uma hora nos regulamentos franceses. Depois disso, derrota por ausência, salvo decisão do árbitro.',
+      p2: 'O mate encerra a partida no instante em que é jogado, se o lance for legal: uma seta que cai depois não muda nada.',
+      p3: 'Desiste-se falando. Deitar o rei ou estender a mão não é um resultado: anuncia-se, depois se escreve.',
+      p4: 'As punições do árbitro, da mais leve à mais grave: advertência, tempo a mais para o adversário, tempo a menos, partida perdida, exclusão do torneio.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Chegar ao fim de uma partida',
+      promesse:
+        'Você sabe como as peças se movem. O que faz perder ainda não é a estratégia: é uma regra esquecida ou uma partida ganha que você não sabe concluir.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'As três regras que todos esquecem',
+          pourquoi:
+            'Roque, en passant e promoção decidem mais partidas neste nível do que todo o resto junto. Achar ilegal uma captura en passant custa um peão e a convicção de que o adversário trapaceou.',
+        },
+        'mater-avec-roi': {
+          titre: 'Dar mate com rei e torre',
+          pourquoi:
+            'É o final a que mais se chega sem saber vencer. Empate pela regra dos cinquenta lances com tanta vantagem: acontece, e dez minutos evitam.',
+        },
+        'mater-avec-la': {
+          titre: 'Dar mate com a dama sem afogar',
+          pourquoi:
+            'O afogamento é a decepção clássica de quem tem uma dama a mais. Há um método que o evita, sempre o mesmo.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Quanto vale cada peça',
+          pourquoi:
+            'Trocar uma torre por um cavalo “porque é uma troca” custa dois peões. A escala não se adivinha, aprende-se uma vez.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Reconhecer um mate em um',
+          pourquoi:
+            'Antes de buscar um plano, é preciso ver o mate quando ele está lá. É também o mais rápido de treinar: cinquenta posições e o olho faz sozinho.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Não entregar mais peças',
+      promesse:
+        'Você sabe terminar uma partida e dar mate. O que mais custa pontos agora não é sutil: uma peça deixada em casa atacada, e a partida muda de dono.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Ver o que está pendurado',
+          pourquoi:
+            'Neste nível, a maioria das partidas é decidida por uma peça sem defesa, não por uma combinação. É o único reflexo que vale centenas de pontos.',
+        },
+        'la-fourchette-de': {
+          titre: 'O garfo de cavalo',
+          pourquoi:
+            'O cavalo é a peça cujos lances os iniciantes menos veem, e a que mais castiga. Um garfo decide uma em cada três partidas neste nível.',
+        },
+        'les-quatre-mats': {
+          titre: 'Os quatro mates em que se cai',
+          pourquoi:
+            'Pastor, louco, Légal, Shilling: você leva todos nas dez primeiras partidas sem entender. Conhecê-los é defendê-los sem pensar.',
+        },
+        'le-mat-du': {
+          titre: 'O mate do corredor',
+          pourquoi:
+            'Três peões na frente do rei rocado e uma torre que chega à última fileira. É o mate mais frequente em todos os níveis.',
+        },
+        'les-trois-principes': {
+          titre: 'Os três princípios da abertura',
+          pourquoi:
+            'Nada de teoria: um peão no centro, as peças para fora, o rei seguro. Três ideias bastam para não estar mais perdido no lance dez.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Ver o que o adversário prepara',
+      promesse:
+        'Você não entrega mais peças. O que trava agora é olhar os seus lances e não os dele: as táticas mais caras são as que você não viu chegar.',
+      leviers: {
+        'le-clouage': {
+          titre: 'A cravada',
+          pourquoi:
+            'Uma peça na frente do rei não pode mais se mover, e todos podem atacá-la. É o tema que mais se sofre perto dos 1000 pontos sem dar nome.',
+        },
+        'l-attaque-a': {
+          titre: 'O ataque descoberto',
+          pourquoi:
+            'Um lance que abre a linha de outra peça: duas ameaças de uma vez. Impossível defender se você nunca viu.',
+        },
+        'le-memo-avant': {
+          titre: 'A lista antes de cada lance',
+          pourquoi:
+            'Quatro perguntas, dez segundos: o que mudou, o que ele ataca, o que deixo pendurado, meu lance se sustenta. É a diferença mensurável entre 1000 e 1300.',
+        },
+        'le-mat-en': {
+          titre: 'O mate em dois',
+          pourquoi:
+            'Dois lances à frente, forçados. É o exercício que ensina a calcular, e serve também em posições sem mate.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Os quatro erros clássicos de abertura',
+          pourquoi:
+            'Dama cedo demais, a mesma peça duas vezes, peões das pontas, roque esquecido. Cada hábito custa um tempo por partida.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Jogar com um plano',
+      promesse:
+        'Você vê as táticas dos dois lados. O problema é outro: quando não há nada para capturar, você não sabe o que fazer e espera o erro do outro.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'As colunas abertas',
+          pourquoi:
+            'A primeira pergunta de um meio-jogo tranquilo: para onde vão minhas torres? A resposta é quase sempre a mesma e se lê na estrutura de peões.',
         },
         'l-avant-poste': {
           titre: 'O posto avançado',
+          pourquoi:
+            'Um cavalo numa casa que nenhum peão pode atacar vale mais que uma torre mal colocada. É a primeira ideia posicional que muda partidas de verdade.',
+        },
+        'les-enjeux-de': {
+          titre: 'O que sua abertura busca',
+          pourquoi:
+            'Dez lances de teoria não adiantam se no décimo primeiro você não sabe o que procura. O plano cabe em três frases por abertura.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminar o defensor',
+          pourquoi:
+            'A tática a serviço de um plano: você tira a peça que segura tudo e a posição desaba sozinha.',
+        },
+        'la-securite-du': {
+          titre: 'A segurança dos dois reis',
+          pourquoi:
+            'Saber quando atacar o rei adversário e quando é o seu que corre perigo. Ataques prematuros custam mais que ataques perdidos.',
         },
       },
     },
     technique: {
       nom: 'Converter e segurar',
+      promesse:
+        'Você joga com planos e não é mais surpreendido. Falta técnica: posições ganhas que terminam empatadas e finais jogados por instinto.',
+      leviers: {
+        'l-opposition': {
+          titre: 'A oposição',
+          pourquoi:
+            'A ideia sem a qual nenhum final de peões se ganha ou se segura. Aprende-se em uma lição e serve para a vida toda.',
+        },
+        'la-regle-du': {
+          titre: 'A regra do quadrado',
+          pourquoi:
+            'Saber num relance se o rei alcança o peão. Troca um cálculo de seis lances por um olhar, e nunca erra.',
+        },
+        'les-finales-objectif': {
+          titre: 'Finais com objetivo anunciado',
+          pourquoi:
+            '3.568 posições classificadas, com o objetivo dado (ganhar ou segurar o empate) e um computador que defende o melhor possível. É o treino mais rentável deste nível.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'O sacrifício que se calcula',
+          pourquoi:
+            'Perto dos 1600, perdem-se menos sacrifícios do que se jogam ruins. O exercício ensina a conferir antes de dar.',
+        },
+        'le-roi-devient': {
+          titre: 'O rei vira peça',
+          pourquoi:
+            'No final, o rei ataca. Quem estaciona aqui o deixa escondido por reflexo e perde tempos a cada lance.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prevenir antes de avançar',
+      promesse:
+        'Você tem a técnica e os planos. O que ainda separa dos 2200 é jogar contra as ideias do outro, não só pelas suas, e nunca mais perder uma partida ganha.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Espetos e ataques de raio X',
+          pourquoi:
+            'Os temas que continuam caros em alto nível, porque agem através das peças e são mal conferidos no apuro de tempo.',
+        },
+        'le-zugzwang': {
+          titre: 'O zugzwang',
+          pourquoi:
+            'O único mecanismo de vitória em muitos finais: o adversário é obrigado a jogar e todo lance piora tudo. Ele se prepara, não se encontra.',
+        },
+        'relire-ses-propres': {
+          titre: 'Reler suas próprias partidas',
+          pourquoi:
+            'Aqui as lições gerais ajudam pouco: o que falta corrigir é pessoal e só se lê em um lugar, as suas partidas.',
+        },
+        'les-positions-ou': {
+          titre: 'Posições em que tudo está defendido',
+          pourquoi:
+            'O sacrifício posicional e o ataque a longo prazo: o que resta quando não há tática. É ali que se ganham os pontos acima de 1900.',
+        },
+      },
     },
   },
 
@@ -3433,6 +3713,16 @@ export const pt: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Quanto vale cada peça',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'O mate do corredor',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Peça presa',
@@ -3447,8 +3737,28 @@ export const pt: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'O rei vira peça',
+      },
+      opposition: {
+        title: 'A oposição',
+      },
+      'regle-du-carre': {
+        title: 'A regra do quadrado',
+      },
       'pion-passe': {
         title: 'O peão passado',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'A cravada',
+      },
+      decouverte: {
+        title: 'O ataque descoberto',
+      },
+      'elimination-defenseur': {
+        title: 'Eliminar o defensor',
       },
     },
   },

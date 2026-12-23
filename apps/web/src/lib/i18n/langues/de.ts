@@ -834,8 +834,58 @@ export const de: Traduction = {
 
   confidentialite: {
     title: 'Datenschutzerklärung',
+    intro:
+      'Was Le Coup Parfait über dich weiß, warum, wie lange und wie du alles löschst. Keine Werbung, keine Reichweitenmessung, kein Weiterverkauf: Nichts davon gibt es hier.',
+    updated: 'Aktualisiert: {date}',
+    whoTitle: 'Wer verantwortlich ist',
+    who: 'Diese Website ist eine Instanz von Le Coup Parfait, einer freien Software. Betrieben wird sie von ihrer Administration, die als Einzige Zugang zum Server und seiner Datenbank hat.',
+    contact: 'Bei Fragen zu deinen Daten: {contact}.',
+    contactUnknown: 'Bei Fragen zu deinen Daten schreib der Administration dieser Instanz.',
+    withoutAccountTitle: 'Ohne Konto',
+    withoutAccount:
+      'Du kannst ohne Konto spielen, lernen und analysieren. Deine Einstellungen und dein Fortschritt bleiben dann in deinem Browser: Der Server sieht sie nicht. Es wird ein einziges Cookie gesetzt, für deine Sprache, damit Servermeldungen in der richtigen erscheinen (ein Jahr).',
+    accountTitle: 'Mit Konto',
+    accountPublic:
+      'Dein Benutzername, Avatar, deine Wertungen, Statistiken und letzten Partien. Sie sind öffentlich: So funktioniert eine Rangliste.',
+    accountPassword: 'Ein Hash deines Passworts, nie das Passwort selbst.',
+    accountGoogle:
+      'Wenn du dich mit Google anmeldest: die Kennung deines Google-Kontos und, falls bestätigt, deine E-Mail-Adresse. Google erfährt seinerseits, dass du dich bei Le Coup Parfait anmeldest.',
+    accountEmail:
+      'Deine E-Mail-Adresse, wenn du eine angibst: Sie dient nur zum Zurücksetzen des Passworts.',
+    accountProgress:
+      'Deine Partien, dein Fortschritt (Lektionen, Puzzles, Karriere, Tagesaufgabe), deine gespeicherten Analysen und Studien, die Konten, denen dein Trainer folgt, deine Freundschaften und Herausforderungen.',
+    accountSessions:
+      'Deine Sitzungen mit dem Namen des Browsers, damit du deine Geräte erkennst, und das Cookie, das dich angemeldet hält (30 Tage).',
     notificationsTitle: 'Mitteilungen',
+    notifications:
+      'Wenn du sie einschaltest, wird das Gerät mit deiner Zeitzone registriert, damit die tägliche Erinnerung zur richtigen Zeit kommt. In einem Browser ist der Inhalt nur für ihn verschlüsselt: Google, Mozilla oder Apple leiten ihn weiter, ohne ihn lesen zu können. In der Android-App läuft er über Firebase Cloud Messaging von Google, das Titel und Text lesen kann, zum Beispiel „Jemand lädt dich zum Spielen ein“. „Nicht mehr empfangen“ löscht die Registrierung.',
+    outsideTitle: 'Was den Server verlässt',
+    outsideTablebase:
+      'Endspiele mit höchstens sieben Figuren: Nur die Stellung geht an die Endspieldatenbanken von Lichess.',
+    outsideImport:
+      'Import deiner Partien: Der eingegebene Benutzername geht an chess.com oder Lichess.',
+    outsideLichess:
+      'Spielen auf Lichess, wenn du dein Konto verknüpfst: Dein Browser spricht direkt mit Lichess, das deine Partien und deine IP-Adresse sieht. Die Berechtigung bleibt auf deinem Gerät und erreicht diesen Server nie. „Trennen“ widerruft sie.',
+    outsideCoach:
+      'Dein Trainer, wenn er einem Konto folgen darf: Dein Benutzername bei Chess.com oder Lichess wird hier gespeichert, und unser Server liest deine Partien dort regelmäßig, bis du es beendest.',
+    outsideAi:
+      'Der KI-Assistent, wenn du ihn einrichtest: Stellung oder Züge, die Analyse und deine Frage gehen an den gewählten Anbieter (OpenAI, Anthropic, Google, Mistral, OVHcloud…), ohne die Namen der Spieler. Dein Schlüssel, falls nötig, läuft über diesen Server, der ihn weder speichert noch protokolliert. Ein lokales Modell wie Ollama wird direkt aus deinem Browser aufgerufen.',
+    outsideEmail: 'E-Mails zum Zurücksetzen des Passworts, an deine Adresse.',
+    outsideVoice:
+      'Die Sprachausgabe deines Browsers kann je nach System einen Onlinedienst nutzen. Die eigene Stimme des Servers bleibt auf dem Server.',
+    outsideNothingElse:
+      'Sonst nichts: Keine Schrift, kein Skript und kein Bild wird von einer anderen Website geladen.',
+    chatTitle: 'Der Chat in Partien',
+    chat: 'Nachrichten einer Live-Partie werden nur während der Partie aufbewahrt. Meldest du eine, wird sie mit dem Benutzernamen des Absenders gespeichert, damit die Administration sie lesen kann, und nach höchstens 90 Tagen gelöscht. Blockierte Spieler bleiben in deinem Browser gespeichert.',
+    retentionTitle: 'Wie lange',
+    retention:
+      'Deine Daten bleiben, solange dein Konto besteht. Sitzungen laufen nach 30 Tagen ab. Die Datenbank wird täglich gesichert, jede Sicherung wird 14 Tage aufbewahrt: Gelöschte Daten sind also nach zwei Wochen vollständig weg.',
     deleteTitle: 'Dein Konto löschen',
+    delete:
+      'Du kannst dein Konto jederzeit löschen, im Profil oder auf der eigenen Seite, in der App wie im Browser. Alles, was nur dir gehört, wird gelöscht. Deine Partien, die auch deinen Gegnern gehören, bleiben unter einem anonymen Namen, ohne jeden Hinweis auf dich.',
+    rightsTitle: 'Deine Rechte',
+    rights:
+      'Du kannst eine Kopie deiner Daten, ihre Berichtigung oder Löschung verlangen: Schreib an den oben genannten Kontakt. Bist du nicht einverstanden, kannst du dich auch an deine Datenschutzbehörde wenden.',
   },
 
   horsLigne: {
@@ -3331,36 +3381,267 @@ export const de: Traduction = {
 
   arbitrage: {
     title: 'Schiedsrichter-Merkblatt',
+    intro:
+      'Situationen aus dem Turnier und was die FIDE-Schachregeln, Ausgabe 2023, dazu sagen. Die Turnierordnung kann Punkte genauer regeln: Sie hat Vorrang. Im Zweifel die Uhren anhalten und den Schiedsrichter rufen.',
+    sections: 'Abschnitte',
+    disclaimer:
+      'Eine Zusammenfassung, nicht der amtliche Text: Es gelten die FIDE-Schachregeln in der aktuellen Fassung, und jede Ausschreibung kann eigene Bestimmungen hinzufügen.',
+    paceSlow: 'Langsam',
     paceRapid: 'Schnellschach',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Berührt, geführt',
+      p1: 'Eine absichtlich berührte Figur muss gezogen werden, wenn es die eigene ist, und geschlagen, wenn es eine gegnerische ist, sofern ein regelgemäßer Zug das erlaubt.',
+      p2: 'Zum Zurechtrücken sagt man vor dem Berühren „j’adoube“, und nur, wenn man selbst am Zug ist.',
+      p3: 'Ein Zug ist ausgeführt, wenn die Figur auf ihrem Feld losgelassen wurde, und abgeschlossen, wenn die Uhr gedrückt ist. Dazwischen gibt es kein Zurück.',
+      p4: 'Zur Rochade berührt man zuerst den König oder König und Turm zugleich. Zuerst den Turm berührt: Mit ihm ist in diesem Zug keine Rochade mehr möglich, er muss ziehen.',
+      p5: 'Man zieht mit einer Hand, und dieselbe Hand drückt die Uhr.',
+    },
+    'coup-illegal': {
+      titre: 'Regelwidriger Zug',
+      p1: 'König bleibt im Schach, Figur abseits ihrer Linie, unerlaubte Rochade, vergessene Umwandlung: Man kehrt zur Stellung davor zurück, und für das Berührte gilt „berührt, geführt“.',
+      p2: 'Erster abgeschlossener regelwidriger Zug: zwei Minuten mehr für den Gegner. Zweiter desselben Spielers: Partie verloren, remis, wenn der Gegner nicht mattsetzen kann.',
+      p3: 'Sobald es bemerkt wird, auch mehrere Züge später: Man kehrt zur Stellung davor zurück.',
+      p4: 'Nur solange der Gegner seinen nächsten Zug noch nicht gemacht hat. Danach gilt der regelwidrige Zug, und die Partie geht weiter.',
+      p5: 'Der König wird nie geschlagen: Ihn zu schlagen ist ein regelwidriger Zug, kein Sieg.',
+      p6: 'Mit zwei Händen ziehen oder die Uhr drücken, ohne gezogen zu haben, wird wie ein regelwidriger Zug bestraft.',
+    },
+    pendule: {
+      titre: 'Uhr und Zeitüberschreitung',
+      p1: 'Zeit abgelaufen, Partie verloren, außer der Gegner kann mit keiner Folge regelgemäßer Züge mattsetzen: remis.',
+      p2: 'Der Schiedsrichter stellt das Fallen des Blättchens fest und gibt es bekannt.',
+      p3: 'Ohne Schiedsrichter an jedem Brett muss der Spieler die Zeitüberschreitung reklamieren; der Schiedsrichter weist nicht darauf hin.',
+      p4: 'Beide Blättchen gefallen, Reihenfolge unbekannt: remis in der letzten Zeitperiode und immer im Schnell- oder Blitzschach.',
+      p5: 'Man drückt die Uhr nicht vor dem Zug, lässt den Finger nicht darauf, hebt sie nicht hoch und schlägt nicht darauf.',
+      p6: 'Um den Schiedsrichter zu rufen, hält man beide Uhren an. Kein anderer Grund erlaubt das.',
+    },
+    nulle: {
+      titre: 'Remis: anbieten, beantragen, feststellen',
+      p1: 'Remis bietet man nach dem eigenen Zug und vor dem Drücken der Uhr an. Der Gegner nimmt mündlich an oder lehnt durch einen Zug ab. Ständiges Anbieten stört und wird bestraft.',
+      p2: 'Dreifache Wiederholung: dieselbe Stellung, derselbe Spieler am Zug, dieselben Rochade- und En-passant-Rechte, dreimal, nicht unbedingt hintereinander.',
+      p3: 'Fünfzig Züge: fünfzig Züge jeder Seite ohne Schlagen und ohne Bauernzug.',
+      p4: 'Zum Beantragen schreibt der Spieler am Zug den Zug auf, der die Stellung herbeiführt, spielt ihn nicht, hält die Uhren an und ruft den Schiedsrichter. Richtig: remis. Falsch: zwei Minuten für den Gegner, und der notierte Zug muss gespielt werden.',
+      p5: 'Ohne Antrag erklärt der Schiedsrichter bei der fünften Wiederholung oder nach 75 Zügen ohne Schlagen und Bauernzug remis.',
+      p6: 'Tote Stellung: Niemand kann mehr mattsetzen (König allein, König und Läufer, König und Springer). Die Partie ist sofort remis, auch wenn danach ein Blättchen fällt.',
+      p7: 'Hier online: Dreifache Wiederholung und Fünfzig-Züge-Regel greifen automatisch, ohne Antrag. Bei Zeitablauf gilt die Ausnahme von Artikel 6.9: remis, wenn der Gegner nicht mehr mattsetzen konnte.',
+    },
+    'coups-speciaux': {
+      titre: 'Rochade, Umwandlung, en passant',
+      p1: 'Keine Rochade, wenn König oder Turm schon gezogen haben, der König im Schach steht oder über ein angegriffenes Feld zieht oder dort landet. Der Turm dagegen darf angegriffen sein oder ein angegriffenes Feld überqueren.',
+      p2: 'Die Umwandlung ist Pflicht, die Figur frei wählbar, nicht unbedingt eine Dame. Die Wahl gilt, sobald die neue Figur das Feld berührt.',
+      p3: 'Ein umgedrehter Turm ist ein Turm. Fehlt die gewünschte Figur, hält man die Uhren an und bittet den Schiedsrichter darum.',
+      p4: 'En passant geht nur im Zug unmittelbar nach dem Doppelschritt des Bauern.',
+    },
+    notation: {
+      titre: 'Partie mitschreiben',
+      p1: 'Zug für Zug, leserlich und in algebraischer Notation, die eigenen und die gegnerischen. Den eigenen Zug vorher aufzuschreiben ist verboten, außer um Remis zu beantragen.',
+      p2: 'Unter fünf Minuten Restzeit und ohne mindestens dreißig Sekunden Zugabe darf man aufhören mitzuschreiben. Nach der Zeitkontrolle ergänzt man das Formular.',
+      p3: 'Keine Pflicht zum Mitschreiben.',
+      p4: 'Das Partieformular gehört dem Veranstalter. Am Ende tragen beide das Ergebnis ein und unterschreiben.',
+    },
+    telephone: {
+      titre: 'Telefone, Verlassen, Verhalten',
+      p1: 'Telefone und alles, was kommuniziert: im Turnierbereich verboten. Die Turnierordnung kann ein ausgeschaltetes Gerät erlauben, in einer Tasche und außer Reichweite.',
+      p2: 'Ein Telefon klingelt oder wird benutzt: Partie verloren, sofern keine mildere Strafe vorgesehen ist. Der Gegner gewinnt, oder remis, wenn er nicht mattsetzen kann.',
+      p3: 'Wer am Zug ist, verlässt den Turniersaal nicht. Niemand verlässt den Turnierbereich ohne Erlaubnis des Schiedsrichters.',
+      p4: 'Keine Notizen, keine Analyse im Saal, kein Rat von Dritten, nichts, was den Gegner stört. Dem Schiedsrichter nicht zu folgen ist schon ein Verstoß.',
+    },
+    resultat: {
+      titre: 'Verspätung, Aufgabe, Ergebnis',
+      p1: 'Verspätung: Es gilt die Wartezeit der Turnierordnung, bei der FIDE null als Vorgabe, in französischen Ordnungen oft dreißig Minuten oder eine Stunde. Danach kampflos verloren, sofern der Schiedsrichter nicht anders entscheidet.',
+      p2: 'Matt beendet die Partie im Augenblick des Zuges, wenn er regelgemäß ist: Ein später fallendes Blättchen ändert nichts.',
+      p3: 'Man gibt auf, indem man es sagt. Den König umlegen oder die Hand reichen ist kein Ergebnis: Man sagt es an und schreibt es dann auf.',
+      p4: 'Die Strafen des Schiedsrichters, von leicht bis schwer: Verwarnung, Zeitgutschrift für den Gegner, Zeitabzug, Partieverlust, Ausschluss vom Turnier.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Eine ganze Partie durchhalten',
+      promesse:
+        'Du weißt, wie die Figuren ziehen. Was dich Partien kostet, ist noch nicht die Strategie, sondern eine vergessene Regel oder eine gewonnene Partie, die du nicht zu Ende bringst.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Die drei Regeln, die alle vergessen',
+          pourquoi:
+            'Rochade, en passant und Umwandlung entscheiden auf diesem Niveau mehr Partien als alles andere zusammen. Wer ein Schlagen en passant für illegal hält, verliert einen Bauern und glaubt, der Gegner habe betrogen.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt mit König und Turm',
+          pourquoi:
+            'Das Endspiel, das man am häufigsten erreicht, ohne es gewinnen zu können. Remis nach der Fünfzig-Züge-Regel trotz großem Vorteil: Das kommt vor, und zehn Minuten verhindern es.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt mit der Dame ohne Patt',
+          pourquoi:
+            'Patt ist die klassische Enttäuschung mit einer Mehrdame. Es gibt eine Methode dagegen, immer dieselbe.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Was jede Figur wert ist',
+          pourquoi:
+            'Einen Turm gegen einen Springer zu tauschen, „weil es ein Tausch ist“, kostet zwei Bauern. Die Skala errät man nicht, man lernt sie einmal.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Matt in einem Zug erkennen',
+          pourquoi:
+            'Bevor du einen Plan suchst, musst du das Matt sehen, wenn es da ist. Es ist auch am schnellsten zu üben: fünfzig Stellungen, und das Auge macht es allein.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Keine Figuren mehr verschenken',
+      promesse:
+        'Du kommst durch eine Partie und kannst mattsetzen. Die meisten Punkte kostet jetzt nichts Feines: eine Figur auf einem angegriffenen Feld, und die Partie kippt.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Sehen, was hängt',
+          pourquoi:
+            'Auf dieser Stufe entscheidet meist eine ungedeckte Figur, keine Kombination. Es ist der eine Reflex, der mehrere Hundert Wertungspunkte bringt.',
+        },
+        'la-fourchette-de': {
+          titre: 'Die Springergabel',
+          pourquoi:
+            'Die Züge des Springers sehen Anfänger am schlechtesten, und er bestraft am härtesten. Eine Gabel entscheidet hier jede dritte Partie.',
+        },
+        'les-quatre-mats': {
+          titre: 'Die vier Matts, in die man läuft',
+          pourquoi:
+            'Schäfermatt, Narrenmatt, Légal, Shilling: Du erlebst alle in deinen ersten zehn Partien und weißt nicht, was geschehen ist. Wer sie kennt, pariert sie ohne Nachdenken.',
+        },
+        'le-mat-du': {
+          titre: 'Das Grundreihenmatt',
+          pourquoi:
+            'Drei Bauern vor dem rochierten König und ein Turm auf der letzten Reihe. Das häufigste Mattbild auf jedem Niveau.',
+        },
+        'les-trois-principes': {
+          titre: 'Die drei Eröffnungsprinzipien',
+          pourquoi:
+            'Keine Theorie: ein Bauer im Zentrum, die Figuren heraus, der König in Sicherheit. Drei Ideen genügen, um im zehnten Zug nie mehr verloren zu stehen.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Sehen, was der Gegner vorhat',
+      promesse:
+        'Du verschenkst keine Figuren mehr. Jetzt bremst dich, dass du auf deine Züge schaust und nicht auf seine: Teuer sind die Taktiken, die du nicht kommen sahst.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Die Fesselung',
+          pourquoi:
+            'Eine Figur vor dem König kann nicht mehr ziehen, und alle dürfen sie angreifen. Um 1000 Punkte erleidet man kein Motiv öfter, ohne es zu benennen.',
+        },
+        'l-attaque-a': {
+          titre: 'Der Abzugsangriff',
+          pourquoi:
+            'Ein Zug, der die Linie einer anderen Figur öffnet: zwei Drohungen auf einmal. Nicht zu parieren, wenn man ihn nie gesehen hat.',
+        },
+        'le-memo-avant': {
+          titre: 'Die Checkliste vor jedem Zug',
+          pourquoi:
+            'Vier Fragen, zehn Sekunden: Was hat sich geändert, was greift er an, was lasse ich hängen, hält mein Zug? Das ist der messbare Unterschied zwischen 1000 und 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt in zwei Zügen',
+          pourquoi:
+            'Zwei erzwungene Züge voraus. Die Übung lehrt das Rechnen und hilft auch in Stellungen ohne Matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Die vier klassischen Eröffnungsfehler',
+          pourquoi:
+            'Die Dame zu früh, dieselbe Figur zweimal, Randbauern ziehen, die Rochade vergessen. Vier Gewohnheiten, und jede kostet ein Tempo pro Partie.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Mit einem Plan spielen',
+      promesse:
+        'Du siehst die Taktik auf beiden Seiten. Das Problem liegt woanders: Gibt es nichts zu schlagen, weißt du nicht weiter und wartest auf einen Fehler.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Offene Linien',
+          pourquoi:
+            'Die erste Frage im ruhigen Mittelspiel: Wohin mit den Türmen? Die Antwort ist fast immer dieselbe und steht in der Bauernstruktur.',
         },
         'l-avant-poste': {
           titre: 'Der Vorposten',
+          pourquoi:
+            'Ein Springer auf einem Feld, das kein Bauer angreifen kann, ist mehr wert als ein schlecht stehender Turm. Die erste Positionsidee, die Partien wirklich verändert.',
+        },
+        'les-enjeux-de': {
+          titre: 'Was deine Eröffnung will',
+          pourquoi:
+            'Zehn Züge Theorie nützen nichts, wenn du im elften nicht weißt, was du suchst. Der Plan passt in drei Sätze je Eröffnung.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Den Verteidiger beseitigen',
+          pourquoi:
+            'Taktik im Dienst eines Plans: Du nimmst die Figur weg, die alles zusammenhält, und die Stellung bricht von selbst ein.',
+        },
+        'la-securite-du': {
+          titre: 'Königssicherheit auf beiden Seiten',
+          pourquoi:
+            'Wissen, wann man den König angreift und wann der eigene in Gefahr ist. Verfrühte Angriffe kosten mehr als verpasste.',
         },
       },
     },
     technique: {
       nom: 'Verwerten und standhalten',
+      promesse:
+        'Du spielst mit Plan und lässt dich nicht mehr überraschen. Es fehlt Technik: Gewinnstellungen, die remis enden, und Endspiele nach Gefühl.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Die Opposition',
+          pourquoi:
+            'Ohne diese Idee wird kein Bauernendspiel gewonnen oder gehalten. Man lernt sie in einer Lektion, und sie dient ein Leben lang.',
+        },
+        'la-regle-du': {
+          titre: 'Die Quadratregel',
+          pourquoi:
+            'Auf einen Blick wissen, ob der König den Bauern einholt. Sie ersetzt eine Rechnung von sechs Zügen und irrt nie.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endspiele mit klarem Ziel',
+          pourquoi:
+            '3568 geordnete Stellungen mit genanntem Ziel (gewinnen oder remis halten) und einem Computer, der bestmöglich verteidigt. Das lohnendste Training auf dieser Stufe.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Das berechenbare Opfer',
+          pourquoi:
+            'Um 1600 verpasst man weniger Opfer, als man schlechte spielt. Die Übung lehrt, vor dem Geben zu prüfen.',
+        },
+        'le-roi-devient': {
+          titre: 'Der König wird zur Figur',
+          pourquoi:
+            'Im Endspiel greift der König an. Wer hier stehen bleibt, versteckt ihn aus Reflex und verliert mit jedem Zug Tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Vorbeugen vor dem Vorgehen',
+      promesse:
+        'Du hast Technik und Pläne. Bis 2200 fehlt noch, gegen die Ideen des anderen zu spielen, nicht nur für deine, und nie wieder eine gewonnene Partie zu verlieren.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spieße und Röntgenangriffe',
+          pourquoi:
+            'Motive, die auch auf hohem Niveau teuer bleiben, weil sie durch Figuren hindurch wirken und in Zeitnot schlecht geprüft werden.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'In vielen Endspielen der einzige Weg zum Gewinn: Der Gegner muss ziehen, und jeder Zug verschlechtert alles. Man bereitet ihn vor, man findet ihn nicht.',
+        },
+        'relire-ses-propres': {
+          titre: 'Die eigenen Partien nachlesen',
+          pourquoi:
+            'Hier bringen allgemeine Lektionen wenig: Was bleibt, ist persönlich und steht nur an einem Ort, in deinen Partien.',
+        },
+        'les-positions-ou': {
+          titre: 'Stellungen, in denen alles gedeckt ist',
+          pourquoi:
+            'Positionsopfer und langfristiger Angriff: was bleibt, wenn es keine Taktik gibt. Dort holt man die Punkte über 1900.',
+        },
+      },
     },
   },
 
@@ -3468,6 +3749,16 @@ export const de: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Was jede Figur wert ist',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Das Grundreihenmatt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Gefangene Figur',
@@ -3482,8 +3773,28 @@ export const de: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Der König wird zur Figur',
+      },
+      opposition: {
+        title: 'Die Opposition',
+      },
+      'regle-du-carre': {
+        title: 'Die Quadratregel',
+      },
       'pion-passe': {
         title: 'Der Freibauer',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Die Fesselung',
+      },
+      decouverte: {
+        title: 'Der Abzugsangriff',
+      },
+      'elimination-defenseur': {
+        title: 'Den Verteidiger beseitigen',
       },
     },
   },

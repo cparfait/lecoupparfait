@@ -813,8 +813,59 @@ export const sv: Traduction = {
 
   confidentialite: {
     title: 'Integritetspolicy',
+    intro:
+      'Vad Le Coup Parfait vet om dig, varför, hur länge och hur du raderar allt. Inga annonser, ingen besöksmätning, ingen vidareförsäljning: inget sådant finns här.',
+    updated: 'Uppdaterad: {date}',
+    whoTitle: 'Vem som ansvarar',
+    who: 'Den här webbplatsen är en installation av Le Coup Parfait, en fri programvara. Den drivs av sin administratör, den enda med tillgång till servern och databasen.',
+    contact: 'För alla frågor om dina uppgifter: {contact}.',
+    contactUnknown:
+      'För alla frågor om dina uppgifter, skriv till administratören för den här installationen.',
+    withoutAccountTitle: 'Utan konto',
+    withoutAccount:
+      'Du kan spela, lära dig och analysera utan konto. Inställningar och framsteg stannar då i din webbläsare: servern ser dem inte. En enda kaka sparas, för språket, så att serverns meddelanden kommer på rätt språk (ett år).',
+    accountTitle: 'Med konto',
+    accountPublic:
+      'Ditt användarnamn, din avatar, dina rankingtal, din statistik och dina senaste partier. De är offentliga: så fungerar en topplista.',
+    accountPassword: 'En hash av ditt lösenord, aldrig själva lösenordet.',
+    accountGoogle:
+      'Om du loggar in med Google: ditt Google-kontos id och, om den är bekräftad, din e-postadress. Google får i sin tur veta att du loggar in på Le Coup Parfait.',
+    accountEmail:
+      'Din e-postadress, om du anger den: den används bara för att återställa lösenordet.',
+    accountProgress:
+      'Dina partier, dina framsteg (lektioner, problem, karriär, dagens utmaning), sparade analyser och studier, konton som din tränare följer, dina vänner och utmaningar.',
+    accountSessions:
+      'Dina sessioner, med webbläsarens namn så att du känner igen dina enheter, och kakan som håller dig inloggad (30 dagar).',
     notificationsTitle: 'Aviseringar',
+    notifications:
+      'Slår du på dem registreras enheten med din tidszon, så att den dagliga påminnelsen kommer i rätt tid. I en webbläsare är innehållet krypterat bara för den: Google, Mozilla eller Apple förmedlar det utan att kunna läsa det. I Android-appen går det via Googles Firebase Cloud Messaging, som kan läsa titel och text, till exempel ”Någon bjuder in dig till ett parti”. ”Sluta ta emot” raderar registreringen.',
+    outsideTitle: 'Vad som lämnar servern',
+    outsideTablebase:
+      'Slutspel med högst sju pjäser: bara ställningen skickas till Lichess slutspelstabeller.',
+    outsideImport:
+      'Import av partier: användarnamnet du skriver skickas till chess.com eller Lichess.',
+    outsideLichess:
+      'Spela på Lichess, om du kopplar ditt konto: webbläsaren talar direkt med Lichess, som ser dina partier och din IP-adress. Behörigheten stannar på din enhet och når aldrig den här servern. ”Koppla från” återkallar den.',
+    outsideCoach:
+      'Din tränare, om den får följa ett konto: ditt användarnamn på Chess.com eller Lichess sparas här, och vår server läser dina partier där regelbundet tills du stoppar det.',
+    outsideAi:
+      'AI-assistenten, om du ställer in den: ställningen eller dragen, analysen och din fråga går till vald leverantör (OpenAI, Anthropic, Google, Mistral, OVHcloud…), utan spelarnas namn. Din nyckel, om en behövs, passerar den här servern, som varken sparar den eller skriver den i någon logg. En lokal modell, som Ollama, anropas direkt från din webbläsare.',
+    outsideEmail: 'E-post för att återställa lösenordet, till din adress.',
+    outsideVoice:
+      'Webbläsarens talsyntes kan, beroende på system, använda en onlinetjänst. Serverns egen röst stannar på servern.',
+    outsideNothingElse:
+      'Inget mer: inget typsnitt, skript eller bild laddas från en annan webbplats.',
+    chatTitle: 'Chatten i partier',
+    chat: 'Meddelanden i ett liveparti sparas bara så länge partiet pågår. Anmäler du ett sparas det med avsändarens användarnamn så att administratören kan läsa det, och raderas efter högst 90 dagar. Spelare du blockerar stannar i din webbläsare.',
+    retentionTitle: 'Hur länge',
+    retention:
+      'Dina uppgifter finns kvar så länge kontot finns. Sessioner upphör efter 30 dagar. Databasen säkerhetskopieras varje dag och varje kopia sparas i 14 dagar: raderade uppgifter är alltså helt borta efter två veckor.',
     deleteTitle: 'Radera ditt konto',
+    delete:
+      'Du kan radera ditt konto när som helst, från profilen eller den särskilda sidan, i appen och i webbläsaren. Allt som bara är ditt raderas. Dina partier, som också är motståndarnas, finns kvar under ett anonymt namn, utan något som pekar på dig.',
+    rightsTitle: 'Dina rättigheter',
+    rights:
+      'Du kan begära en kopia av dina uppgifter, rättelse eller radering genom att skriva till kontakten ovan. Är du inte nöjd kan du också vända dig till dataskyddsmyndigheten.',
   },
 
   horsLigne: {
@@ -3275,36 +3326,267 @@ export const sv: Traduction = {
 
   arbitrage: {
     title: 'Domarens minneslista',
+    intro:
+      'Situationer som uppstår i turneringar, och vad FIDE:s schackregler, 2023 års utgåva, säger om dem. Turneringens bestämmelser kan precisera vissa punkter och går före. Är du osäker, stoppa klockorna och kalla på domaren.',
+    sections: 'Avsnitt',
+    disclaimer:
+      'En sammanfattning, inte den officiella texten: FIDE:s gällande schackregler är det som räknas, och varje tävling kan lägga till egna bestämmelser.',
+    paceSlow: 'Lång',
     paceRapid: 'Snabbschack',
     paceBlitz: 'Blixt',
+    'touche-joue': {
+      titre: 'Rörd pjäs',
+      p1: 'En avsiktligt rörd pjäs måste flyttas om den är din och slås om den är motståndarens, förutsatt att ett regelenligt drag tillåter det.',
+      p2: 'För att rätta till en pjäs säger du ”j’adoube” innan du rör den, och bara när du är vid draget.',
+      p3: 'Draget är utfört när pjäsen släppts på sitt fält och fullbordat när klockan tryckts. Däremellan finns ingen återvändo.',
+      p4: 'Vid rockad rör du kungen först, eller kung och torn samtidigt. Rör du tornet först kan du inte rockera med det i det draget: du måste flytta det.',
+      p5: 'Draget görs med en hand, och samma hand trycker på klockan.',
+    },
+    'coup-illegal': {
+      titre: 'Regelvidrigt drag',
+      p1: 'Kung kvar i schack, pjäs utanför sin linje, otillåten rockad, glömd promovering: man går tillbaka till ställningen före draget, och regeln om rörd pjäs gäller.',
+      p2: 'Första fullbordade regelvidriga draget: två minuter extra till motståndaren. Andra av samma spelare: förlust, eller remi om motståndaren inte kan sätta matt.',
+      p3: 'Så snart det upptäcks, även flera drag senare: man går tillbaka till ställningen före det.',
+      p4: 'Bara så länge motståndaren inte har gjort sitt nästa drag. Därefter står draget fast och partiet fortsätter.',
+      p5: 'Kungen slås aldrig: att slå den är ett regelvidrigt drag, ingen vinst.',
+      p6: 'Att spela med två händer eller trycka på klockan utan att ha dragit bestraffas som ett regelvidrigt drag.',
+    },
+    pendule: {
+      titre: 'Klocka och flagga',
+      p1: 'Flaggan har fallit, partiet är förlorat, om inte motståndaren saknar varje följd av regelenliga drag till matt: remi.',
+      p2: 'Domaren konstaterar att flaggan fallit och meddelar det.',
+      p3: 'Finns ingen domare vid varje bräde är det spelaren som ska påtala det; domaren säger inget.',
+      p4: 'Båda flaggorna har fallit och ingen vet vilken först: remi i sista perioden, och alltid i snabbschack och blixt.',
+      p5: 'Man trycker inte på klockan före draget, håller inte fingret på den, lyfter den inte och slår inte på den.',
+      p6: 'För att kalla på domaren stoppar man båda klockorna. Inget annat skäl tillåter det.',
+    },
+    nulle: {
+      titre: 'Remi: erbjuda, kräva, konstatera',
+      p1: 'Remi erbjuds efter eget drag och innan klockan trycks. Motståndaren antar muntligt, avböjer med ett drag. Upprepade bud stör och bestraffas.',
+      p2: 'Trefaldig upprepning: samma ställning, samma spelare vid draget, samma rätt till rockad och en passant, tre gånger, inte nödvändigtvis i följd.',
+      p3: 'Femtio drag: femtio från var sida utan slag och utan bondedrag.',
+      p4: 'För att kräva remi skriver spelaren vid draget upp draget som ger ställningen, spelar det inte, stoppar klockorna och kallar på domaren. Rätt: remi. Fel: två minuter till motståndaren, och det antecknade draget måste spelas.',
+      p5: 'Utan krav förklarar domaren remi vid femte upprepningen eller efter 75 drag utan slag och bondedrag.',
+      p6: 'Död ställning: ingen kan längre sätta matt (ensam kung, kung och löpare, kung och springare). Partiet är genast remi, även om en flagga faller efteråt.',
+      p7: 'Här, online: trefaldig upprepning och femtiodragsregeln tillämpas av sig själva, utan krav. När flaggan faller gäller förbehållet i artikel 6.9: remi om motståndaren inte längre kunde sätta matt.',
+    },
+    'coups-speciaux': {
+      titre: 'Rockad, promovering, en passant',
+      p1: 'Ingen rockad om kungen eller tornet redan flyttat, om kungen står i schack, passerar ett angripet fält eller hamnar på det. Tornet däremot får vara angripet eller passera ett angripet fält.',
+      p2: 'Promovering är obligatorisk och pjäsen valfri, inte nödvändigtvis en dam. Valet är gjort när den nya pjäsen rör vid fältet.',
+      p3: 'Ett upp och nedvänt torn är ett torn. Saknas pjäsen du vill ha stoppar du klockorna och ber domaren om den.',
+      p4: 'En passant går bara i draget direkt efter bondens dubbelsteg.',
+    },
+    notation: {
+      titre: 'Anteckna partiet',
+      p1: 'Man antecknar drag för drag, läsligt och i algebraisk notation, sina egna och motståndarens. Att skriva sitt drag i förväg är förbjudet, utom för att kräva remi.',
+      p2: 'Under fem minuter och utan minst trettio sekunders tillägg får du sluta anteckna. Protokollet kompletteras efter tidskontrollen.',
+      p3: 'Ingen skyldighet att anteckna.',
+      p4: 'Protokollet tillhör arrangören. Till sist skriver båda spelarna resultatet och signerar.',
+    },
+    telephone: {
+      titre: 'Telefoner, lämna, uppträdande',
+      p1: 'Telefoner och allt som kommunicerar: förbjudet i spelområdet. Bestämmelserna kan tillåta en avstängd apparat i en väska, utom räckhåll.',
+      p2: 'En telefon som ringer eller används: förlust, om inte ett mildare straff är föreskrivet. Motståndaren vinner, eller remi om matt inte är möjlig.',
+      p3: 'Den som är vid draget lämnar inte spelområdet. Ingen lämnar det utan domarens tillåtelse.',
+      p4: 'Inga anteckningar, ingen analys i salen, inga råd från andra, inget som stör motståndaren. Att inte följa domaren är i sig en förseelse.',
+    },
+    resultat: {
+      titre: 'Försening, uppgivet, resultat',
+      p1: 'Försening: toleransen står i turneringens bestämmelser, normalt noll hos FIDE, ofta trettio minuter eller en timme i franska bestämmelser. Därefter förlust, om inte domaren beslutar annat.',
+      p2: 'Matt avslutar partiet i samma ögonblick, om draget är regelenligt: en flagga som faller efteråt ändrar inget.',
+      p3: 'Man ger upp genom att säga det. Att lägga ner kungen eller räcka fram handen är inget resultat: man meddelar det och skriver sedan ner det.',
+      p4: 'Domarens straff, från lättast till tyngst: varning, extra tid till motståndaren, tidsavdrag, förlust, uteslutning ur turneringen.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Ta sig igenom ett helt parti',
+      promesse:
+        'Du vet hur pjäserna går. Det som får dig att förlora är inte strategin än: det är en glömd regel eller ett vunnet parti du inte kan avsluta.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De tre reglerna alla glömmer',
+          pourquoi:
+            'Rockad, en passant och promovering avgör fler partier på den här nivån än allt annat tillsammans. Att tro att en passant är otillåtet kostar en bonde och övertygelsen att motståndaren fuskade.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt med kung och torn',
+          pourquoi:
+            'Det slutspel man oftast når utan att kunna vinna det. Remi enligt femtiodragsregeln med så stort övertag: det händer, och tio minuter förebygger det.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt med damen utan patt',
+          pourquoi:
+            'Patt är den klassiska besvikelsen med en dam mer. Det finns en metod som undviker det, alltid samma.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Vad varje pjäs är värd',
+          pourquoi:
+            'Att byta ett torn mot en springare ”för att det är ett byte” kostar två bönder. Skalan gissar man inte, man lär sig den en gång.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Känna igen matt i ett drag',
+          pourquoi:
+            'Innan du letar efter en plan måste du se matten när den finns där. Det går också snabbast att öva: femtio ställningar, sedan gör ögat det själv.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Sluta ge bort pjäser',
+      promesse:
+        'Du kan avsluta ett parti och sätta matt. Det som kostar mest poäng nu är inget subtilt: en pjäs på ett angripet fält, och partiet vänder.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Se vad som hänger',
+          pourquoi:
+            'På det här steget avgörs de flesta partier av en ogarderad pjäs, inte av en kombination. Det är den enda reflex som är värd flera hundra poäng.',
+        },
+        'la-fourchette-de': {
+          titre: 'Springargaffeln',
+          pourquoi:
+            'Springarens drag är de som nybörjare ser sämst, och den straffar hårdast. En gaffel avgör här vart tredje parti.',
+        },
+        'les-quatre-mats': {
+          titre: 'De fyra matter man går på',
+          pourquoi:
+            'Skolmatt, narrmatt, Légal, Shilling: du råkar ut för alla i dina tio första partier utan att förstå. Den som kan dem parerar utan att tänka.',
+        },
+        'le-mat-du': {
+          titre: 'Bottenradsmatten',
+          pourquoi:
+            'Tre bönder framför den rockerade kungen och ett torn som når sista raden. Den vanligaste matten på alla nivåer.',
+        },
+        'les-trois-principes': {
+          titre: 'De tre öppningsprinciperna',
+          pourquoi:
+            'Ingen teori: en bonde i centrum, pjäserna ut, kungen säker. Tre idéer räcker för att inte längre stå förlorad i drag tio.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Se vad motståndaren förbereder',
+      promesse:
+        'Du skänker inte bort pjäser längre. Det som bromsar är att du ser på dina egna drag och inte hans: dyrast är den taktik du inte såg komma.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bindningen',
+          pourquoi:
+            'En pjäs framför kungen kan inte flytta, och alla får angripa den. Runt 1000 poäng är det motivet man oftast råkar ut för utan att kunna namnet.',
+        },
+        'l-attaque-a': {
+          titre: 'Avdragsattacken',
+          pourquoi:
+            'Ett drag som öppnar linjen för en annan pjäs: två hot i ett. Omöjligt att parera om du aldrig sett det.',
+        },
+        'le-memo-avant': {
+          titre: 'Checklistan före varje drag',
+          pourquoi:
+            'Fyra frågor, tio sekunder: vad har ändrats, vad angriper han, vad lämnar jag hängande, håller mitt drag. Det är den mätbara skillnaden mellan 1000 och 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt i två drag',
+          pourquoi:
+            'Två tvingande drag framåt. Övningen lär dig räkna, och hjälper även där det inte finns någon matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De fyra klassiska öppningsfelen',
+          pourquoi:
+            'Damen för tidigt, samma pjäs två gånger, kantbönder, glömd rockad. Varje vana kostar ett tempo per parti.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spela med en plan',
+      promesse:
+        'Du ser taktiken på båda sidor. Problemet är ett annat: när det inte finns något att slå vet du inte vad du ska göra, och väntar på den andres misstag.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Öppna linjer',
+          pourquoi:
+            'Första frågan i ett lugnt mittspel: vart ska tornen? Svaret är nästan alltid detsamma och syns i bondestrukturen.',
         },
         'l-avant-poste': {
           titre: 'Utposten',
+          pourquoi:
+            'En springare på ett fält ingen bonde kan angripa är värd mer än ett dåligt placerat torn. Den första positionella idé som verkligen ändrar partier.',
+        },
+        'les-enjeux-de': {
+          titre: 'Vad din öppning vill',
+          pourquoi:
+            'Tio drag teori hjälper inte om du i det elfte inte vet vad du söker. Planen ryms i tre meningar per öppning.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Undanröj försvararen',
+          pourquoi:
+            'Taktik i en plans tjänst: du tar bort pjäsen som håller ihop allt, och ställningen faller av sig själv.',
+        },
+        'la-securite-du': {
+          titre: 'Båda kungarnas säkerhet',
+          pourquoi:
+            'Att veta när man ska angripa motståndarens kung och när ens egen är i fara. Förhastade angrepp kostar mer än missade.',
         },
       },
     },
     technique: {
       nom: 'Förvalta och hålla emot',
+      promesse:
+        'Du spelar med planer och låter dig inte överraskas. Det som saknas är teknik: vunna ställningar som blir remi och slutspel på känn.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppositionen',
+          pourquoi:
+            'Utan den idén vinns eller hålls inget bondeslutspel. Den lärs på en lektion och räcker hela livet.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadratregeln',
+          pourquoi:
+            'Att med en blick veta om kungen hinner ikapp bonden. Den ersätter en beräkning på sex drag och har aldrig fel.',
+        },
+        'les-finales-objectif': {
+          titre: 'Slutspel med angivet mål',
+          pourquoi:
+            '3568 ordnade ställningar med målet angivet (vinn eller håll remi) och en dator som försvarar sig så bra det går. Stegets mest lönsamma träning.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Offret som går att räkna',
+          pourquoi:
+            'Runt 1600 missas färre offer än det spelas dåliga. Övningen lär dig kontrollera innan du ger.',
+        },
+        'le-roi-devient': {
+          titre: 'Kungen blir en pjäs',
+          pourquoi:
+            'I slutspelet angriper kungen. Den som fastnar här gömmer den av gammal vana och tappar tempo i varje drag.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Förebygga före framstöten',
+      promesse:
+        'Du har tekniken och planerna. Det som skiljer dig från 2200 är att spela mot den andres idéer, inte bara för dina egna, och att aldrig mer förlora ett vunnet parti.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spett och röntgenangrepp',
+          pourquoi:
+            'Motiv som är dyra även på hög nivå, eftersom de verkar genom pjäser och kontrolleras dåligt i tidsnöd.',
+        },
+        'le-zugzwang': {
+          titre: 'Dragtvång',
+          pourquoi:
+            'Enda vägen till vinst i många slutspel: motståndaren måste dra och varje drag gör det värre. Man förbereder det, man hittar det inte.',
+        },
+        'relire-ses-propres': {
+          titre: 'Läsa om dina egna partier',
+          pourquoi:
+            'Här ger allmänna lektioner lite: det som återstår är personligt och går bara att läsa på ett ställe, i dina partier.',
+        },
+        'les-positions-ou': {
+          titre: 'Ställningar där allt är garderat',
+          pourquoi:
+            'Positionsoffret och det långsiktiga angreppet: det som återstår när ingen taktik finns. Där tas poängen över 1900.',
+        },
+      },
     },
   },
 
@@ -3411,6 +3693,16 @@ export const sv: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Vad varje pjäs är värd',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Bottenradsmatten',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Fångad pjäs',
@@ -3425,8 +3717,28 @@ export const sv: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kungen blir en pjäs',
+      },
+      opposition: {
+        title: 'Oppositionen',
+      },
+      'regle-du-carre': {
+        title: 'Kvadratregeln',
+      },
       'pion-passe': {
         title: 'Fribonden',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bindningen',
+      },
+      decouverte: {
+        title: 'Avdragsattacken',
+      },
+      'elimination-defenseur': {
+        title: 'Undanröj försvararen',
       },
     },
   },

@@ -817,8 +817,56 @@ export const pl: Traduction = {
 
   confidentialite: {
     title: 'Polityka prywatności',
+    intro:
+      'Co Le Coup Parfait o tobie wie, dlaczego, jak długo i jak to wszystko usunąć. Bez reklam, bez mierzenia oglądalności, bez odsprzedaży: niczego takiego tu nie ma.',
+    updated: 'Zaktualizowano: {date}',
+    whoTitle: 'Kto odpowiada',
+    who: 'Ta strona to instancja Le Coup Parfait, wolnego oprogramowania. Prowadzi ją administrator i tylko on ma dostęp do serwera i jego bazy danych.',
+    contact: 'W sprawie swoich danych pisz: {contact}.',
+    contactUnknown: 'W sprawie swoich danych napisz do administratora tej instancji.',
+    withoutAccountTitle: 'Bez konta',
+    withoutAccount:
+      'Możesz grać, uczyć się i analizować bez konta. Ustawienia i postępy zostają wtedy w twojej przeglądarce: serwer ich nie widzi. Zapisywane jest jedno ciasteczko, dla języka, aby komunikaty serwera były we właściwym (rok).',
+    accountTitle: 'Z kontem',
+    accountPublic:
+      'Nazwa użytkownika, awatar, rankingi, statystyki i ostatnie partie. Są publiczne: tak działa ranking graczy.',
+    accountPassword: 'Skrót hasła, nigdy samo hasło.',
+    accountGoogle:
+      'Jeśli logujesz się przez Google: identyfikator konta Google i, jeśli jest potwierdzony, adres e-mail. Google wie z kolei, że logujesz się do Le Coup Parfait.',
+    accountEmail: 'Adres e-mail, jeśli go podasz: służy tylko do odzyskania hasła.',
+    accountProgress:
+      'Twoje partie, postępy (lekcje, zadania, kariera, wyzwanie dnia), zapisane analizy i studia, konta śledzone przez trenera, znajomi i wyzwania.',
+    accountSessions:
+      'Twoje sesje z nazwą przeglądarki, by dało się rozpoznać urządzenia, oraz ciasteczko podtrzymujące zalogowanie (30 dni).',
     notificationsTitle: 'Powiadomienia',
+    notifications:
+      'Jeśli je włączysz, urządzenie zostaje zarejestrowane z twoją strefą czasową, aby codzienne przypomnienie przychodziło o właściwej porze. W przeglądarce treść jest zaszyfrowana tylko dla niej: Google, Mozilla lub Apple przekazują ją, nie mogąc jej odczytać. W aplikacji Android przechodzi przez Firebase Cloud Messaging firmy Google, które może odczytać tytuł i tekst, na przykład „Ktoś zaprasza cię do gry”. „Nie odbieraj więcej” usuwa rejestrację.',
+    outsideTitle: 'Co opuszcza serwer',
+    outsideTablebase:
+      'Końcówki z najwyżej siedmioma figurami: do tablic końcówek Lichess trafia tylko pozycja.',
+    outsideImport: 'Import partii: wpisana nazwa użytkownika trafia do chess.com lub Lichess.',
+    outsideLichess:
+      'Gra na Lichess, jeśli połączysz konto: przeglądarka rozmawia bezpośrednio z Lichess, które widzi twoje partie i adres IP. Upoważnienie zostaje na twoim urządzeniu i nigdy nie trafia na ten serwer. „Odłącz” je cofa.',
+    outsideCoach:
+      'Trener, jeśli pozwolisz mu śledzić konto: twoja nazwa z Chess.com lub Lichess jest tu przechowywana, a nasz serwer regularnie czyta tam twoje partie, dopóki tego nie zatrzymasz.',
+    outsideAi:
+      'Asystent AI, jeśli go skonfigurujesz: pozycja lub ruchy, analiza i twoje pytanie trafiają do wybranego dostawcy (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez nazw graczy. Klucz, jeśli jest potrzebny, przechodzi przez ten serwer, który go nie przechowuje ani nie zapisuje w żadnym dzienniku. Model lokalny, jak Ollama, wywołuje bezpośrednio przeglądarka.',
+    outsideEmail: 'E-maile do odzyskania hasła, wysyłane na twój adres.',
+    outsideVoice:
+      'Synteza mowy w przeglądarce może, zależnie od systemu, korzystać z usługi online. Własny głos serwera zostaje na serwerze.',
+    outsideNothingElse:
+      'Nic więcej: żadna czcionka, skrypt ani obraz nie są ładowane z innej strony.',
+    chatTitle: 'Czat w partiach',
+    chat: 'Wiadomości z partii na żywo są przechowywane tylko w czasie jej trwania. Zgłoszona wiadomość zostaje zapisana z nazwą autora, aby administrator mógł ją przeczytać, i usunięta najpóźniej po 90 dniach. Zablokowani gracze zostają w twojej przeglądarce.',
+    retentionTitle: 'Jak długo',
+    retention:
+      'Dane pozostają, dopóki istnieje konto. Sesje wygasają po 30 dniach. Kopia bazy powstaje codziennie i jest trzymana 14 dni: usunięte dane znikają więc całkowicie po dwóch tygodniach.',
     deleteTitle: 'Usuń swoje konto',
+    delete:
+      'Konto możesz usunąć w każdej chwili, z profilu lub z osobnej strony, w aplikacji i w przeglądarce. Wszystko, co należy tylko do ciebie, zostaje skasowane. Partie, które należą też do rywali, pozostają pod anonimową nazwą, bez niczego, co wskazuje na ciebie.',
+    rightsTitle: 'Twoje prawa',
+    rights:
+      'Możesz poprosić o kopię swoich danych, ich poprawienie lub usunięcie, pisząc na podany wyżej kontakt. W razie sporu możesz też zwrócić się do organu ochrony danych.',
   },
 
   horsLigne: {
@@ -3269,36 +3317,267 @@ export const pl: Traduction = {
 
   arbitrage: {
     title: 'Ściąga sędziowska',
+    intro:
+      'Sytuacje z turniejów i to, co mówią o nich Przepisy gry FIDE, wydanie 2023. Regulamin turnieju może doprecyzować niektóre punkty i ma pierwszeństwo. W razie wątpliwości zatrzymaj zegar i wezwij sędziego.',
+    sections: 'Działy',
+    disclaimer:
+      'To streszczenie, nie tekst oficjalny: obowiązują aktualne Przepisy gry FIDE, a każde zawody mogą dodać własne postanowienia.',
+    paceSlow: 'Klasyczne',
     paceRapid: 'Szybkie',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Dotknięta — idzie',
+      p1: 'Celowo dotkniętą własną figurą trzeba zagrać, a figurę rywala zbić, o ile pozwala na to przepisowe posunięcie.',
+      p2: 'Aby poprawić figurę, mówi się „poprawiam” przed dotknięciem i tylko we własnej kolejce.',
+      p3: 'Ruch jest wykonany, gdy figura zostanie puszczona na polu, a ukończony po naciśnięciu zegara. Między jednym a drugim nie ma odwrotu.',
+      p4: 'Przy roszadzie najpierw dotyka się króla albo króla i wieży naraz. Najpierw wieża: nie wolno już nią w tym ruchu roszować, trzeba nią zagrać.',
+      p5: 'Ruch wykonuje się jedną ręką i tą samą ręką naciska zegar.',
+    },
+    'coup-illegal': {
+      titre: 'Ruch nieprzepisowy',
+      p1: 'Król zostawiony pod szachem, figura poza swoją linią, niedozwolona roszada, zapomniana promocja: wraca się do pozycji sprzed ruchu, a dla dotkniętej figury działa zasada „dotknięta — idzie”.',
+      p2: 'Pierwszy ukończony ruch nieprzepisowy: dwie minuty dla rywala. Drugi tego samego gracza: przegrana, albo remis, jeśli rywal nie może dać mata.',
+      p3: 'Gdy tylko to zauważono, nawet kilka ruchów później: wraca się do pozycji sprzed niego.',
+      p4: 'Tylko póki rywal nie wykonał następnego ruchu. Potem ruch nieprzepisowy zostaje i gra toczy się dalej.',
+      p5: 'Króla nigdy się nie bije: zbicie króla to ruch nieprzepisowy, nie wygrana.',
+      p6: 'Gra dwiema rękami albo naciśnięcie zegara bez ruchu jest karane jak ruch nieprzepisowy.',
+    },
+    pendule: {
+      titre: 'Zegar i chorągiewka',
+      p1: 'Chorągiewka opadła, partia przegrana, chyba że rywal nie może dać mata żadną serią przepisowych ruchów: remis.',
+      p2: 'Sędzia stwierdza opadnięcie chorągiewki i je ogłasza.',
+      p3: 'Bez sędziego przy każdej szachownicy opadnięcie zgłasza gracz; sędzia na nie nie wskazuje.',
+      p4: 'Opadły obie i nie wiadomo, która pierwsza: remis w ostatnim okresie, a w szybkich i blitzu zawsze.',
+      p5: 'Zegara nie naciska się przed ruchem, nie trzyma się na nim palca, nie podnosi się go i nie uderza.',
+      p6: 'Aby wezwać sędziego, zatrzymuje się oba zegary. Żaden inny powód na to nie pozwala.',
+    },
+    nulle: {
+      titre: 'Remis: proponować, reklamować, stwierdzać',
+      p1: 'Remis proponuje się po swoim ruchu, a przed naciśnięciem zegara. Rywal przyjmuje słownie, odrzuca ruchem. Ciągłe propozycje przeszkadzają i są karane.',
+      p2: 'Trzykrotne powtórzenie: ta sama pozycja, ta sama strona na posunięciu, te same prawa do roszady i bicia w przelocie, trzy razy, niekoniecznie z rzędu.',
+      p3: 'Pięćdziesiąt ruchów: po pięćdziesiąt z każdej strony bez bicia i bez ruchu pionem.',
+      p4: 'Aby reklamować, gracz na posunięciu zapisuje ruch dający pozycję, nie wykonuje go, zatrzymuje zegar i wzywa sędziego. Słusznie: remis. Niesłusznie: dwie minuty dla rywala, a zapisany ruch trzeba zagrać.',
+      p5: 'Bez reklamacji sędzia ogłasza remis przy piątym powtórzeniu lub po 75 ruchach bez bicia i ruchu pionem.',
+      p6: 'Martwa pozycja: nikt nie może już dać mata (sam król, król i goniec, król i skoczek). Remis od razu, nawet jeśli potem opadnie chorągiewka.',
+      p7: 'Tutaj, online: trzykrotne powtórzenie i pięćdziesiąt ruchów działają same, bez reklamacji. Przy opadłej chorągiewce obowiązuje zastrzeżenie artykułu 6.9: remis, jeśli rywal nie mógł już dać mata.',
+    },
+    'coups-speciaux': {
+      titre: 'Roszada, promocja, bicie w przelocie',
+      p1: 'Nie ma roszady, gdy król lub wieża już się ruszyły, gdy król jest szachowany, przechodzi przez atakowane pole albo na nim staje. Wieża może być atakowana i przejść przez atakowane pole.',
+      p2: 'Promocja jest obowiązkowa, a figura dowolna, niekoniecznie hetman. Wybór zapada, gdy nowa figura dotknie pola.',
+      p3: 'Odwrócona wieża to wieża. Gdy brakuje figury, zatrzymuje się zegar i prosi o nią sędziego.',
+      p4: 'Bicie w przelocie jest możliwe tylko w ruchu tuż po podwójnym kroku piona.',
+    },
+    notation: {
+      titre: 'Zapis partii',
+      p1: 'Zapisuje się ruch po ruchu, czytelnie, w notacji algebraicznej, swoje i rywala. Nie wolno zapisać ruchu przed jego wykonaniem, chyba że reklamuje się remis.',
+      p2: 'Poniżej pięciu minut i bez dodatku co najmniej trzydziestu sekund można przestać zapisywać. Po kontroli czasu zapis się uzupełnia.',
+      p3: 'Zapis nie jest obowiązkowy.',
+      p4: 'Zapis partii należy do organizatora. Na koniec obaj gracze wpisują wynik i podpisują.',
+    },
+    telephone: {
+      titre: 'Telefony, wychodzenie, zachowanie',
+      p1: 'Telefony i wszystko, co służy łączności: zakazane na terenie gry. Regulamin może dopuścić wyłączone urządzenie w torbie, poza zasięgiem.',
+      p2: 'Telefon dzwoni lub jest używany: przegrana, chyba że regulamin przewiduje łagodniejszą karę. Wygrywa rywal, albo remis, jeśli nie może dać mata.',
+      p3: 'Gracz na posunięciu nie opuszcza terenu gry. Nikt nie opuszcza go bez zgody sędziego.',
+      p4: 'Żadnych notatek, analizy na sali, rad osób trzecich ani niczego, co przeszkadza rywalowi. Niepodporządkowanie się sędziemu samo jest wykroczeniem.',
+    },
+    resultat: {
+      titre: 'Spóźnienie, poddanie, wynik',
+      p1: 'Spóźnienie: tolerancję określa regulamin turnieju, w FIDE domyślnie zero, we francuskich regulaminach często trzydzieści minut albo godzina. Potem walkower, chyba że sędzia zdecyduje inaczej.',
+      p2: 'Mat kończy partię w chwili zagrania, jeśli ruch jest przepisowy: chorągiewka opadła później niczego nie zmienia.',
+      p3: 'Poddać się znaczy to powiedzieć. Położenie króla czy podanie ręki to nie wynik: ogłasza się go, a potem zapisuje.',
+      p4: 'Kary sędziego od najlżejszej: ostrzeżenie, dodany czas rywalowi, odjęty czas, przegrana, wykluczenie z turnieju.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Rozegrać całą partię',
+      promesse:
+        'Wiesz, jak chodzą figury. Partii nie odbiera ci jeszcze strategia, tylko zapomniana zasada albo wygrana pozycja, której nie umiesz dokończyć.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trzy zasady, o których wszyscy zapominają',
+          pourquoi:
+            'Roszada, bicie w przelocie i promocja rozstrzygają na tym poziomie więcej partii niż cała reszta razem. Kto uważa bicie w przelocie za nielegalne, traci piona i jest pewien, że rywal oszukał.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat królem i wieżą',
+          pourquoi:
+            'To końcówka, do której dochodzi się najczęściej, nie umiejąc jej wygrać. Remis przez pięćdziesiąt ruchów mimo przewagi: zdarza się, a dziesięć minut temu zapobiega.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat hetmanem bez pata',
+          pourquoi:
+            'Pat to klasyczne rozczarowanie z hetmanem więcej. Jest jedna metoda, która go unika, zawsze ta sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Ile warta jest każda figura',
+          pourquoi:
+            'Wymiana wieży na skoczka, „bo to wymiana”, kosztuje dwa piony. Skali się nie zgaduje, uczy się jej raz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Rozpoznać mata w jednym ruchu',
+          pourquoi:
+            'Zanim poszukasz planu, musisz zobaczyć mata, gdy jest na desce. To też najszybciej się ćwiczy: pięćdziesiąt pozycji i oko robi to samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nie oddawać już figur',
+      promesse:
+        'Umiesz doprowadzić partię do końca i dać mata. Najwięcej punktów kosztuje teraz rzecz prosta: figura na atakowanym polu i partia się odwraca.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Widzieć, co wisi',
+          pourquoi:
+            'Na tym szczeblu partie rozstrzyga zwykle niebroniona figura, nie kombinacja. To jedyny odruch wart kilkuset punktów.',
+        },
+        'la-fourchette-de': {
+          titre: 'Widełki skoczka',
+          pourquoi:
+            'Ruchy skoczka początkujący widzą najgorzej, a karze on najmocniej. Widełki decydują tu o co trzeciej partii.',
+        },
+        'les-quatre-mats': {
+          titre: 'Cztery maty, w które się wpada',
+          pourquoi:
+            'Szewski, głupiego, Légala, Shilling: trafisz na wszystkie w pierwszych dziesięciu partiach, nie wiedząc, co się stało. Kto je zna, broni się bez namysłu.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na ostatniej linii',
+          pourquoi:
+            'Trzy piony przed królem po roszadzie i wieża wchodząca na ostatnią linię. Najczęstszy mat na każdym poziomie.',
+        },
+        'les-trois-principes': {
+          titre: 'Trzy zasady debiutu',
+          pourquoi:
+            'Żadnej teorii: pion w centrum, figury wyprowadzone, król bezpieczny. Trzy idee wystarczą, by w dziesiątym ruchu już nie przegrywać.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Widzieć, co szykuje przeciwnik',
+      promesse:
+        'Nie oddajesz już figur. Hamuje cię to, że patrzysz na swoje ruchy, a nie na jego: najdroższa taktyka to ta, której nie widać z góry.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Związanie',
+          pourquoi:
+            'Figura przed królem nie może się ruszyć, a każdy może ją zaatakować. Około 1000 punktów cierpi się przez ten motyw najczęściej, nie znając jego nazwy.',
+        },
+        'l-attaque-a': {
+          titre: 'Atak z odsłony',
+          pourquoi:
+            'Ruch, który otwiera linię innej figurze: dwie groźby naraz. Nie do obrony, jeśli nigdy się go nie widziało.',
+        },
+        'le-memo-avant': {
+          titre: 'Lista przed każdym ruchem',
+          pourquoi:
+            'Cztery pytania, dziesięć sekund: co się zmieniło, co atakuje rywal, co zostawiam bez obrony, czy mój ruch się trzyma. To mierzalna różnica między 1000 a 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat w dwóch ruchach',
+          pourquoi:
+            'Dwa wymuszone ruchy naprzód. Ćwiczenie uczy liczyć i pomaga też tam, gdzie mata nie ma.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Cztery klasyczne błędy debiutu',
+          pourquoi:
+            'Hetman za wcześnie, ta sama figura dwa razy, skrajne piony, zapomniana roszada. Każdy nawyk kosztuje tempo na partię.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Grać z planem',
+      promesse:
+        'Widzisz taktykę obu stron. Kłopot jest gdzie indziej: gdy nie ma czego bić, nie wiesz, co robić, i czekasz na błąd rywala.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Otwarte linie',
+          pourquoi:
+            'Pierwsze pytanie spokojnej gry środkowej: dokąd idą wieże? Odpowiedź jest prawie zawsze ta sama i widać ją w strukturze pionów.',
         },
         'l-avant-poste': {
           titre: 'Placówka',
+          pourquoi:
+            'Skoczek na polu, którego nie zaatakuje żaden pion, jest wart więcej niż źle stojąca wieża. To pierwsza idea pozycyjna, która naprawdę zmienia partie.',
+        },
+        'les-enjeux-de': {
+          titre: 'Czego chce twój debiut',
+          pourquoi:
+            'Dziesięć ruchów teorii nic nie da, jeśli w jedenastym nie wiesz, czego szukasz. Plan to trzy zdania na debiut.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Usunięcie obrońcy',
+          pourquoi:
+            'Taktyka w służbie planu: zabierasz figurę, która wszystko trzyma, i pozycja wali się sama.',
+        },
+        'la-securite-du': {
+          titre: 'Bezpieczeństwo obu królów',
+          pourquoi:
+            'Wiedzieć, kiedy atakować króla rywala, a kiedy zagrożony jest własny. Przedwczesne ataki kosztują więcej niż przegapione.',
         },
       },
     },
     technique: {
       nom: 'Realizować i utrzymywać',
+      promesse:
+        'Grasz z planem i nie dajesz się zaskoczyć. Brakuje techniki: wygrane pozycje kończą się remisem, a końcówki gra się na wyczucie.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozycja',
+          pourquoi:
+            'Idea, bez której nie wygrasz ani nie utrzymasz żadnej końcówki pionowej. Uczysz się jej w jednej lekcji, służy całe życie.',
+        },
+        'la-regle-du': {
+          titre: 'Zasada kwadratu',
+          pourquoi:
+            'Jednym spojrzeniem wiedzieć, czy król dogoni piona. Zastępuje liczenie na sześć ruchów i nigdy się nie myli.',
+        },
+        'les-finales-objectif': {
+          titre: 'Końcówki z podanym celem',
+          pourquoi:
+            '3568 uporządkowanych pozycji z podanym celem (wygrać albo utrzymać remis) i komputerem, który broni się najlepiej, jak można. Najbardziej opłacalny trening na tym szczeblu.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Poświęcenie, które da się policzyć',
+          pourquoi:
+            'Około 1600 mniej poświęceń się przeocza, niż gra złych. Ćwiczenie uczy sprawdzać, zanim się odda.',
+        },
+        'le-roi-devient': {
+          titre: 'Król staje się figurą',
+          pourquoi:
+            'W końcówce król atakuje. Kto utknął na tym szczeblu, odruchowo go chowa i traci tempa w każdym ruchu.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Najpierw zapobiegać, potem ruszać',
+      promesse:
+        'Masz technikę i plany. Od 2200 dzieli cię gra przeciw pomysłom rywala, a nie tylko dla własnych, i to, by już nigdy nie przegrać wygranej partii.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Rożny i ataki rentgenowskie',
+          pourquoi:
+            'Motywy, które drogo kosztują także na wysokim poziomie, bo działają przez figury i w niedoczasie źle się je sprawdza.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'W wielu końcówkach jedyna droga do wygranej: rywal musi się ruszyć, a każdy ruch pogarsza sprawę. Przygotowuje się go, a nie znajduje.',
+        },
+        'relire-ses-propres': {
+          titre: 'Czytać własne partie',
+          pourquoi:
+            'Ogólne lekcje dają tu niewiele: to, co zostało do poprawy, jest osobiste i można to przeczytać w jednym miejscu, w twoich partiach.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozycje, w których wszystko jest bronione',
+          pourquoi:
+            'Poświęcenie pozycyjne i długofalowy atak: to, co zostaje, gdy nie ma taktyki. Tam zdobywa się punkty powyżej 1900.',
+        },
+      },
     },
   },
 
@@ -3403,6 +3682,16 @@ export const pl: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Ile warta jest każda figura',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na ostatniej linii',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Złapana figura',
@@ -3417,8 +3706,28 @@ export const pl: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Król staje się figurą',
+      },
+      opposition: {
+        title: 'Opozycja',
+      },
+      'regle-du-carre': {
+        title: 'Zasada kwadratu',
+      },
       'pion-passe': {
         title: 'Wolny pion',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Związanie',
+      },
+      decouverte: {
+        title: 'Atak z odsłony',
+      },
+      'elimination-defenseur': {
+        title: 'Usunięcie obrońcy',
       },
     },
   },

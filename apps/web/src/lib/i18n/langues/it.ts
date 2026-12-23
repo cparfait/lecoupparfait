@@ -826,8 +826,58 @@ export const it: Traduction = {
 
   confidentialite: {
     title: 'Informativa sulla privacy',
+    intro:
+      'Che cosa Le Coup Parfait sa di te, perché, per quanto tempo e come cancellare tutto. Niente pubblicità, niente misurazione del pubblico, niente rivendita: qui non esiste nulla di tutto ciò.',
+    updated: 'Aggiornato: {date}',
+    whoTitle: 'Chi è responsabile',
+    who: "Questo sito è un'istanza di Le Coup Parfait, un software libero. Lo gestisce il suo amministratore, il solo ad accedere al server e al suo database.",
+    contact: 'Per qualsiasi domanda sui tuoi dati: {contact}.',
+    contactUnknown:
+      "Per qualsiasi domanda sui tuoi dati, scrivi all'amministratore di questa istanza.",
+    withoutAccountTitle: 'Senza account',
+    withoutAccount:
+      'Puoi giocare, imparare e analizzare senza account. Preferenze e progressi restano allora nel tuo browser: il server non li vede. Viene salvato un solo cookie, per la lingua, così i messaggi del server usano quella giusta (un anno).',
+    accountTitle: 'Con un account',
+    accountPublic:
+      'Nome utente, avatar, punteggi, statistiche e partite recenti. Sono pubblici: è così che funziona una classifica.',
+    accountPassword: "Un'impronta (hash) della tua password, mai la password stessa.",
+    accountGoogle:
+      "Se accedi con Google: l'identificativo del tuo account Google e, se verificato, il tuo indirizzo email. Google, da parte sua, sa che accedi a Le Coup Parfait.",
+    accountEmail: 'Il tuo indirizzo email, se lo dai: serve solo a recuperare la password.',
+    accountProgress:
+      'Le tue partite, i tuoi progressi (lezioni, puzzle, carriera, sfida del giorno), le analisi e gli studi salvati, gli account che segue il tuo allenatore, i tuoi amici e le tue sfide.',
+    accountSessions:
+      'Le tue sessioni, con il nome del browser per riconoscere i tuoi dispositivi, e il cookie che ti tiene collegato (30 giorni).',
     notificationsTitle: 'Notifiche',
+    notifications:
+      "Se le attivi, il dispositivo viene registrato con il tuo fuso orario, così il promemoria quotidiano arriva all'ora giusta. In un browser il contenuto è cifrato solo per lui: Google, Mozilla o Apple lo trasmettono senza poterlo leggere. Nell'app Android passa da Firebase Cloud Messaging, di Google, che può leggerne titolo e testo, per esempio «Qualcuno ti invita a giocare». «Non riceverle più» cancella la registrazione.",
+    outsideTitle: 'Che cosa esce dal server',
+    outsideTablebase:
+      'Finali con sette pezzi o meno: solo la posizione viene inviata alle tablebase di Lichess.',
+    outsideImport:
+      'Importare le partite: il nome utente che scrivi viene inviato a chess.com o Lichess.',
+    outsideLichess:
+      "Giocare su Lichess, se colleghi il tuo account: il tuo browser parla direttamente con Lichess, che vede le tue partite e il tuo indirizzo IP. L'autorizzazione resta sul tuo dispositivo e non arriva mai a questo server. «Scollega» la revoca.",
+    outsideCoach:
+      'Il tuo allenatore, se gli lasci seguire un account: il tuo nome utente di Chess.com o Lichess è conservato qui e il nostro server legge lì le tue partite regolarmente, finché non lo fermi.',
+    outsideAi:
+      "L'assistente IA, se lo configuri: la posizione o le mosse, l'analisi e la tua domanda vanno al fornitore scelto (OpenAI, Anthropic, Google, Mistral, OVHcloud…), senza i nomi dei giocatori. La tua chiave, se serve, passa da questo server, che non la conserva e non la scrive in alcun registro. Un modello locale, come Ollama, è chiamato direttamente dal tuo browser.",
+    outsideEmail: 'Le email di recupero della password, inviate al tuo indirizzo.',
+    outsideVoice:
+      'La sintesi vocale del tuo browser può usare un servizio online, a seconda del sistema. La voce del server resta sul server.',
+    outsideNothingElse:
+      "Nient'altro: nessun carattere, script o immagine è caricato da un altro sito.",
+    chatTitle: 'La chat nelle partite',
+    chat: "I messaggi di una partita dal vivo si conservano solo per la sua durata. Se ne segnali uno, viene salvato con il nome utente dell'autore perché l'amministratore possa leggerlo, poi cancellato entro 90 giorni. I giocatori che blocchi restano nel tuo browser.",
+    retentionTitle: 'Per quanto tempo',
+    retention:
+      'I tuoi dati restano finché esiste il tuo account. Le sessioni scadono dopo 30 giorni. Il database è salvato ogni giorno e ogni copia è tenuta 14 giorni: i dati cancellati spariscono quindi del tutto dopo due settimane.',
     deleteTitle: 'Elimina il tuo account',
+    delete:
+      "Puoi eliminare il tuo account quando vuoi, dal profilo o dalla pagina dedicata, nell'app come nel browser. Tutto ciò che è solo tuo viene cancellato. Le tue partite, che sono anche dei tuoi avversari, restano sotto un nome anonimo, senza nulla che porti a te.",
+    rightsTitle: 'I tuoi diritti',
+    rights:
+      'Puoi chiedere una copia dei tuoi dati, la loro correzione o cancellazione scrivendo al contatto indicato sopra. In caso di disaccordo puoi rivolgerti anche alla tua autorità per la protezione dei dati.',
   },
 
   horsLigne: {
@@ -3315,36 +3365,267 @@ export const it: Traduction = {
 
   arbitrage: {
     title: 'Promemoria di arbitraggio',
+    intro:
+      "Le situazioni che capitano nei tornei e ciò che ne dice il Regolamento FIDE degli scacchi, edizione 2023. Il regolamento del torneo può precisare alcuni punti: ha la precedenza. Nel dubbio, ferma gli orologi e chiama l'arbitro.",
+    sections: 'Sezioni',
+    disclaimer:
+      'Un riassunto, non il testo ufficiale: fa fede il Regolamento FIDE nella versione in vigore, e ogni competizione può aggiungere le proprie norme.',
+    paceSlow: 'Lenta',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Pezzo toccato',
+      p1: "Un pezzo toccato di proposito va mosso se è tuo e catturato se è dell'avversario, purché una mossa legale lo consenta.",
+      p2: 'Per centrare un pezzo si dice «acconcio» prima di toccarlo, e solo quando tocca a te.',
+      p3: "La mossa è eseguita quando il pezzo è lasciato sulla sua casa e completata quando si preme l'orologio. Tra le due cose non si torna indietro.",
+      p4: 'Per arroccare si tocca prima il re, oppure re e torre insieme. Se tocchi prima la torre, in quella mossa non puoi più arroccare con essa: devi muoverla.',
+      p5: "Si muove con una sola mano, ed è quella mano a premere l'orologio.",
+    },
+    'coup-illegal': {
+      titre: 'Mossa illegale',
+      p1: 'Re lasciato sotto scacco, pezzo fuori dalla sua linea, arrocco non permesso, promozione dimenticata: si torna alla posizione precedente e per ciò che è stato toccato vale la regola del pezzo toccato.',
+      p2: "Prima mossa illegale completata: due minuti in più all'avversario. Seconda dello stesso giocatore: partita persa, o patta se l'avversario non può dare matto.",
+      p3: 'Appena ci si accorge, anche diverse mosse dopo: si torna alla posizione precedente.',
+      p4: "Solo se l'avversario non ha ancora fatto la mossa successiva. Dopo, la mossa illegale resta e la partita continua.",
+      p5: 'Il re non si cattura mai: catturarlo è una mossa illegale, non una vittoria.',
+      p6: "Giocare con due mani o premere l'orologio senza aver mosso è punito come una mossa illegale.",
+    },
+    pendule: {
+      titre: 'Orologio e bandierina',
+      p1: "Bandierina caduta, partita persa, a meno che l'avversario non possa dare matto con nessuna serie di mosse legali: patta.",
+      p2: "L'arbitro constata la caduta della bandierina e la annuncia.",
+      p3: "Senza un arbitro a ogni scacchiera, tocca al giocatore reclamare la caduta; l'arbitro non la segnala.",
+      p4: "Entrambe le bandierine cadute senza sapere quale per prima: patta nell'ultimo periodo, e sempre a gioco rapido o lampo.",
+      p5: "Non si preme l'orologio prima di muovere, non ci si tiene sopra il dito, non lo si solleva e non lo si colpisce.",
+      p6: "Per chiamare l'arbitro si fermano entrambi gli orologi. Nessun altro motivo lo consente.",
+    },
+    nulle: {
+      titre: 'La patta: offrire, reclamare, constatare',
+      p1: "La patta si offre dopo aver mosso e prima di premere l'orologio. L'avversario accetta a voce, rifiuta muovendo. Offrirla di continuo disturba, ed è punito.",
+      p2: 'Triplice ripetizione: stessa posizione, stesso giocatore al tratto, stessi diritti di arrocco e di en passant, tre volte, non per forza di seguito.',
+      p3: 'Cinquanta mosse: cinquanta per parte senza catture né mosse di pedone.',
+      p4: "Per reclamarla, chi è al tratto scrive la mossa che crea la posizione, non la gioca, ferma gli orologi e chiama l'arbitro. Corretta: patta. Errata: due minuti all'avversario, e la mossa scritta va giocata.",
+      p5: "Senza reclamo, l'arbitro dichiara patta alla quinta ripetizione o alla settantacinquesima mossa senza catture né mosse di pedone.",
+      p6: "Posizione morta: nessuno può più dare matto (re solo, re e alfiere, re e cavallo). La partita è patta all'istante, anche se poi cade una bandierina.",
+      p7: "Qui, online: triplice ripetizione e cinquanta mosse scattano da sole, senza reclamo. Alla caduta della bandierina vale la riserva dell'articolo 6.9: patta se l'avversario non poteva più dare matto.",
+    },
+    'coups-speciaux': {
+      titre: 'Arrocco, promozione, en passant',
+      p1: 'Niente arrocco se il re o la torre si sono già mossi, se il re è sotto scacco, o se attraversa una casa attaccata o vi arriva. La torre invece può essere attaccata o passare su una casa attaccata.',
+      p2: 'La promozione è obbligatoria e il pezzo è a scelta, non per forza una donna. La scelta è fatta quando il nuovo pezzo tocca la casa.',
+      p3: "Una torre capovolta è una torre. Se manca il pezzo che vuoi, fermi gli orologi e lo chiedi all'arbitro.",
+      p4: 'La presa en passant è possibile solo nella mossa subito dopo il doppio passo del pedone.',
+    },
+    notation: {
+      titre: 'Scrivere la partita',
+      p1: "Si scrive mossa per mossa, in modo leggibile e in notazione algebrica, la propria e quella dell'avversario. È vietato scrivere la propria mossa prima di giocarla, salvo per reclamare patta.",
+      p2: 'Sotto i cinque minuti e senza un incremento di almeno trenta secondi puoi smettere di scrivere. Il formulario si completa passato il controllo.',
+      p3: 'Nessun obbligo di scrivere.',
+      p4: "Il formulario appartiene all'organizzatore. Alla fine i due giocatori vi scrivono il risultato e lo firmano.",
+    },
+    telephone: {
+      titre: 'Telefoni, uscite, comportamento',
+      p1: "Telefoni e ogni dispositivo che comunica: vietati nell'area di gioco. Il regolamento può ammetterne uno spento, in una borsa, fuori portata.",
+      p2: "Telefono che suona o viene usato: partita persa, salvo sanzione minore prevista. Vince l'avversario, o patta se non può dare matto.",
+      p3: "Chi è al tratto non lascia l'area di gioco. Nessuno la lascia senza il consenso dell'arbitro.",
+      p4: "Niente appunti, niente analisi in sala, niente consigli di terzi, nulla che disturbi l'avversario. Disobbedire all'arbitro è già un'infrazione.",
+    },
+    resultat: {
+      titre: 'Ritardo, abbandono, risultato',
+      p1: "Ritardo: la tolleranza è quella del regolamento del torneo, zero di norma alla FIDE, spesso trenta minuti o un'ora nei regolamenti francesi. Oltre, partita persa, salvo diversa decisione dell'arbitro.",
+      p2: "Il matto chiude la partita nell'istante in cui è giocato, se la mossa è legale: una bandierina che cade dopo non cambia nulla.",
+      p3: 'Si abbandona dicendolo. Coricare il re o tendere la mano non è un risultato: lo si annuncia, poi lo si scrive.',
+      p4: "Le sanzioni dell'arbitro, dalla più lieve alla più grave: richiamo, tempo aggiunto all'avversario, tempo tolto, partita persa, esclusione dal torneo.",
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Arrivare in fondo a una partita',
+      promesse:
+        'Sai come si muovono i pezzi. A farti perdere non è ancora la strategia: è una regola dimenticata o una partita vinta che non sai concludere.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Le tre regole che tutti dimenticano',
+          pourquoi:
+            "Arrocco, presa en passant e promozione decidono più partite a questo livello di tutto il resto messo insieme. Credere illegale una presa en passant costa un pedone e la convinzione che l'avversario abbia barato.",
+        },
+        'mater-avec-roi': {
+          titre: 'Dare matto con re e torre',
+          pourquoi:
+            'È il finale a cui si arriva più spesso senza saperlo vincere. Patta per la regola delle cinquanta mosse con tutto quel vantaggio: succede, e dieci minuti lo evitano.',
+        },
+        'mater-avec-la': {
+          titre: 'Dare matto con la donna senza stallo',
+          pourquoi:
+            "Lo stallo è la delusione classica di chi ha una donna in più. C'è un metodo che lo evita, sempre lo stesso.",
+        },
+        'combien-vaut-chaque': {
+          titre: 'Quanto vale ogni pezzo',
+          pourquoi:
+            'Cambiare una torre con un cavallo «perché è un cambio» costa due pedoni. La scala non si indovina, si impara una volta.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Riconoscere un matto in una',
+          pourquoi:
+            "Prima di cercare un piano bisogna vedere il matto quando c'è. È anche la cosa più rapida da allenare: cinquanta posizioni e l'occhio fa da solo.",
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Non regalare più pezzi',
+      promesse:
+        'Sai finire una partita e dare matto. Ciò che ora ti costa più punti non è sottile: un pezzo lasciato su una casa attaccata, e la partita cambia padrone.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vedere ciò che è in presa',
+          pourquoi:
+            "A questo livello quasi tutte le partite le decide un pezzo indifeso, non una combinazione. È l'unico riflesso che vale centinaia di punti.",
+        },
+        'la-fourchette-de': {
+          titre: 'La forchetta di cavallo',
+          pourquoi:
+            'Il cavallo è il pezzo le cui mosse i principianti vedono meno, e quello che punisce di più. Una forchetta decide una partita su tre a questo livello.',
+        },
+        'les-quatre-mats': {
+          titre: 'I quattro matti in cui si cade',
+          pourquoi:
+            'Barbiere, imbecille, Légal, Shilling: li subisci tutti nelle prime dieci partite senza capire. Conoscerli vuol dire pararli senza pensarci.',
+        },
+        'le-mat-du': {
+          titre: 'Il matto del corridoio',
+          pourquoi:
+            'Tre pedoni davanti al re arroccato e una torre che arriva in ultima traversa. È il matto più frequente a ogni livello.',
+        },
+        'les-trois-principes': {
+          titre: "I tre principi dell'apertura",
+          pourquoi:
+            'Nessuna teoria: un pedone al centro, i pezzi fuori, il re al sicuro. Tre idee bastano per non essere più persi alla decima mossa.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: "Vedere cosa prepara l'avversario",
+      promesse:
+        'Non regali più pezzi. Ti frena il fatto di guardare le tue mosse e non le sue: le tattiche più care sono quelle che non hai visto arrivare.',
+      leviers: {
+        'le-clouage': {
+          titre: "L'inchiodatura",
+          pourquoi:
+            'Un pezzo davanti al re non può più muoversi, e tutti possono attaccarlo. È il motivo più subìto intorno ai 1000 punti senza dargli un nome.',
+        },
+        'l-attaque-a': {
+          titre: "L'attacco di scoperta",
+          pourquoi:
+            "Una mossa che apre la linea di un altro pezzo: due minacce in una. Impossibile da parare se non l'hai mai visto.",
+        },
+        'le-memo-avant': {
+          titre: 'La lista prima di ogni mossa',
+          pourquoi:
+            'Quattro domande, dieci secondi: cosa ha cambiato, cosa attacca, cosa lascio in presa, la mia mossa regge. È la differenza misurabile tra 1000 e 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Il matto in due',
+          pourquoi:
+            "Due mosse di anticipo, forzate. È l'esercizio che insegna a calcolare, e serve anche dove il matto non c'è.",
+        },
+        'les-quatre-erreurs': {
+          titre: 'I quattro errori classici in apertura',
+          pourquoi:
+            'Donna fuori troppo presto, stesso pezzo mosso due volte, pedoni laterali spinti, arrocco dimenticato. Ogni abitudine costa un tempo a partita.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Giocare con un piano',
+      promesse:
+        "Vedi le tattiche dei due campi. Il problema è altrove: quando non c'è nulla da prendere non sai cosa fare e aspetti l'errore dell'altro.",
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Le colonne aperte',
+          pourquoi:
+            'La prima domanda di un mediogioco tranquillo: dove vanno le mie torri? La risposta è quasi sempre la stessa e si legge nella struttura dei pedoni.',
         },
         'l-avant-poste': {
           titre: "L'avamposto",
+          pourquoi:
+            'Un cavallo su una casa che nessun pedone può attaccare vale più di una torre messa male. È la prima idea posizionale che cambia davvero le partite.',
+        },
+        'les-enjeux-de': {
+          titre: 'Cosa cerca la tua apertura',
+          pourquoi:
+            "Dieci mosse di teoria non servono se all'undicesima non sai cosa cerchi. Il piano sta in tre frasi per apertura.",
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminare il difensore',
+          pourquoi:
+            'La tattica al servizio di un piano: togli il pezzo che tiene insieme tutto e la posizione crolla da sola.',
+        },
+        'la-securite-du': {
+          titre: 'La sicurezza dei due re',
+          pourquoi:
+            'Sapere quando attaccare il re avversario e quando è il tuo a rischiare. Gli attacchi prematuri costano più di quelli mancati.',
         },
       },
     },
     technique: {
       nom: 'Concretizzare e resistere',
+      promesse:
+        'Giochi con dei piani e non ti fai più sorprendere. Manca la tecnica: posizioni vinte che finiscono patte e finali giocati a istinto.',
+      leviers: {
+        'l-opposition': {
+          titre: "L'opposizione",
+          pourquoi:
+            "L'idea senza la quale nessun finale di pedoni si vince o si tiene. Si impara in una lezione e serve per tutta la vita.",
+        },
+        'la-regle-du': {
+          titre: 'La regola del quadrato',
+          pourquoi:
+            "Sapere a colpo d'occhio se il re raggiunge il pedone. Sostituisce un calcolo di sei mosse con uno sguardo, e non sbaglia mai.",
+        },
+        'les-finales-objectif': {
+          titre: 'Finali con obiettivo dichiarato',
+          pourquoi:
+            "3568 posizioni classificate, con l'obiettivo indicato (vincere o tenere la patta) e un computer che difende al meglio. È l'allenamento più redditizio di questo livello.",
+        },
+        'le-sacrifice-qui': {
+          titre: 'Il sacrificio che si calcola',
+          pourquoi:
+            "Verso i 1600 si mancano meno sacrifici di quanti se ne giochino di sbagliati. L'esercizio insegna a verificare prima di dare.",
+        },
+        'le-roi-devient': {
+          titre: 'Il re diventa un pezzo',
+          pourquoi:
+            'Nel finale il re attacca. Chi si blocca qui lo tiene nascosto per riflesso e perde tempi a ogni mossa.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prevenire prima di avanzare',
+      promesse:
+        "Hai tecnica e piani. Dai 2200 ti separa ancora il giocare contro le idee dell'altro, non solo per le tue, e non perdere più una partita vinta.",
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Infilate e attacchi a raggi X',
+          pourquoi:
+            'I motivi che restano cari anche ad alto livello, perché agiscono attraverso i pezzi e si controllano male in zeitnot.',
+        },
+        'le-zugzwang': {
+          titre: 'Lo zugzwang',
+          pourquoi:
+            "L'unico meccanismo vincente in molti finali: l'avversario è obbligato a muovere e ogni mossa peggiora tutto. Si prepara, non si trova.",
+        },
+        'relire-ses-propres': {
+          titre: 'Rileggere le proprie partite',
+          pourquoi:
+            'Qui le lezioni generali danno poco: ciò che resta da correggere è personale e si legge in un solo posto, le tue partite.',
+        },
+        'les-positions-ou': {
+          titre: 'Posizioni dove tutto è difeso',
+          pourquoi:
+            "Il sacrificio posizionale e l'attacco a lungo termine: ciò che resta quando non c'è tattica. Lì si vincono i punti sopra i 1900.",
+        },
+      },
     },
   },
 
@@ -3451,6 +3732,16 @@ export const it: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Quanto vale ogni pezzo',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Il matto del corridoio',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pezzo intrappolato',
@@ -3465,8 +3756,28 @@ export const it: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Il re diventa un pezzo',
+      },
+      opposition: {
+        title: "L'opposizione",
+      },
+      'regle-du-carre': {
+        title: 'La regola del quadrato',
+      },
       'pion-passe': {
         title: 'Il pedone passato',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: "L'inchiodatura",
+      },
+      decouverte: {
+        title: "L'attacco di scoperta",
+      },
+      'elimination-defenseur': {
+        title: 'Eliminare il difensore',
       },
     },
   },

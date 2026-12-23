@@ -785,8 +785,56 @@ export const vi: Traduction = {
 
   confidentialite: {
     title: 'Chính sách quyền riêng tư',
+    intro:
+      'Le Coup Parfait biết gì về bạn, vì sao, trong bao lâu và cách xóa tất cả. Không quảng cáo, không đo lượt truy cập, không bán lại dữ liệu: ở đây không có những thứ đó.',
+    updated: 'Cập nhật: {date}',
+    whoTitle: 'Ai chịu trách nhiệm',
+    who: 'Trang này là một bản cài đặt của Le Coup Parfait, một phần mềm tự do. Trang do quản trị viên vận hành, và chỉ người đó truy cập được máy chủ và cơ sở dữ liệu.',
+    contact: 'Mọi câu hỏi về dữ liệu của bạn: {contact}.',
+    contactUnknown: 'Mọi câu hỏi về dữ liệu của bạn, hãy viết cho quản trị viên của trang này.',
+    withoutAccountTitle: 'Khi không có tài khoản',
+    withoutAccount:
+      'Bạn có thể chơi, học và phân tích mà không cần tài khoản. Khi đó cài đặt và tiến độ nằm trong trình duyệt của bạn: máy chủ không thấy. Chỉ lưu một cookie, cho ngôn ngữ, để thông báo của máy chủ đúng thứ tiếng (một năm).',
+    accountTitle: 'Khi có tài khoản',
+    accountPublic:
+      'Tên người dùng, ảnh đại diện, điểm rating, thống kê và các ván gần đây. Chúng công khai: bảng xếp hạng hoạt động như vậy.',
+    accountPassword: 'Mã băm (hash) của mật khẩu, không bao giờ là chính mật khẩu.',
+    accountGoogle:
+      'Nếu bạn đăng nhập bằng Google: mã định danh tài khoản Google và địa chỉ email nếu đã xác minh. Về phía mình, Google biết bạn đăng nhập vào Le Coup Parfait.',
+    accountEmail: 'Địa chỉ email, nếu bạn cung cấp: chỉ dùng để khôi phục mật khẩu.',
+    accountProgress:
+      'Các ván cờ, tiến độ (bài học, câu đố, sự nghiệp, thử thách trong ngày), phân tích và bài nghiên cứu đã lưu, các tài khoản mà huấn luyện viên theo dõi, bạn bè và lời thách đấu.',
+    accountSessions:
+      'Các phiên đăng nhập, kèm tên trình duyệt để bạn nhận ra thiết bị của mình, và cookie giữ bạn đăng nhập (30 ngày).',
     notificationsTitle: 'Thông báo',
+    notifications:
+      'Nếu bật, thiết bị được đăng ký cùng múi giờ của bạn để lời nhắc hằng ngày đến đúng giờ. Trong trình duyệt, nội dung được mã hóa chỉ cho trình duyệt đó: Google, Mozilla hay Apple chuyển đi mà không đọc được. Trong ứng dụng Android, nội dung đi qua Firebase Cloud Messaging của Google, dịch vụ này đọc được tiêu đề và nội dung, ví dụ “Có người mời bạn chơi”. “Ngừng nhận” xóa đăng ký.',
+    outsideTitle: 'Những gì rời khỏi máy chủ',
+    outsideTablebase:
+      'Tàn cuộc từ bảy quân trở xuống: chỉ thế cờ được gửi đến cơ sở dữ liệu tàn cuộc của Lichess.',
+    outsideImport: 'Nhập các ván cờ: tên người dùng bạn gõ được gửi đến chess.com hoặc Lichess.',
+    outsideLichess:
+      'Chơi trên Lichess, nếu bạn liên kết tài khoản: trình duyệt nói chuyện trực tiếp với Lichess, nơi thấy các ván cờ và địa chỉ IP của bạn. Quyền truy cập nằm trên thiết bị của bạn và không bao giờ đến máy chủ này. “Hủy liên kết” thu hồi quyền đó.',
+    outsideCoach:
+      'Huấn luyện viên, nếu bạn cho theo dõi một tài khoản: tên của bạn trên Chess.com hoặc Lichess được lưu ở đây, và máy chủ của chúng tôi đọc các ván của bạn ở đó đều đặn cho đến khi bạn dừng lại.',
+    outsideAi:
+      'Trợ lý AI, nếu bạn thiết lập: thế cờ hoặc nước đi, phân tích và câu hỏi của bạn được gửi đến nhà cung cấp bạn chọn (OpenAI, Anthropic, Google, Mistral, OVHcloud…), không kèm tên người chơi. Khóa của bạn, nếu cần, đi qua máy chủ này nhưng không được lưu hay ghi vào nhật ký nào. Mô hình cục bộ như Ollama được trình duyệt gọi trực tiếp.',
+    outsideEmail: 'Email khôi phục mật khẩu, gửi đến địa chỉ của bạn.',
+    outsideVoice:
+      'Bộ tổng hợp giọng nói của trình duyệt có thể dùng dịch vụ trực tuyến, tùy hệ thống. Giọng của chính máy chủ ở lại trên máy chủ.',
+    outsideNothingElse:
+      'Không còn gì khác: không phông chữ, tập lệnh hay hình ảnh nào được tải từ trang khác.',
+    chatTitle: 'Trò chuyện trong ván',
+    chat: 'Tin nhắn trong ván trực tiếp chỉ được giữ trong lúc chơi. Nếu bạn báo cáo một tin, tin đó được lưu cùng tên người viết để quản trị viên đọc, và bị xóa chậm nhất sau 90 ngày. Danh sách người bạn chặn nằm trong trình duyệt của bạn.',
+    retentionTitle: 'Trong bao lâu',
+    retention:
+      'Dữ liệu còn lại chừng nào tài khoản còn. Phiên đăng nhập hết hạn sau 30 ngày. Cơ sở dữ liệu được sao lưu mỗi ngày, mỗi bản giữ 14 ngày: vì vậy dữ liệu đã xóa biến mất hoàn toàn sau hai tuần.',
     deleteTitle: 'Xóa tài khoản của bạn',
+    delete:
+      'Bạn có thể xóa tài khoản bất cứ lúc nào, từ hồ sơ hoặc trang riêng, trong ứng dụng và trình duyệt. Mọi thứ chỉ thuộc về bạn đều bị xóa. Các ván cờ, vốn cũng là của đối thủ, được giữ dưới tên ẩn danh, không còn gì chỉ đến bạn.',
+    rightsTitle: 'Quyền của bạn',
+    rights:
+      'Bạn có thể yêu cầu bản sao dữ liệu, sửa hoặc xóa chúng bằng cách viết đến liên hệ ở trên. Nếu không đồng ý, bạn cũng có thể liên hệ cơ quan bảo vệ dữ liệu.',
   },
 
   horsLigne: {
@@ -3168,36 +3216,266 @@ export const vi: Traduction = {
 
   arbitrage: {
     title: 'Ghi nhớ cho trọng tài',
+    intro:
+      'Các tình huống gặp ở giải đấu và những gì Luật Cờ vua FIDE, bản 2023, nói về chúng. Điều lệ giải có thể quy định rõ thêm một số điểm và được ưu tiên. Khi nghi ngờ, hãy dừng đồng hồ và gọi trọng tài.',
+    sections: 'Các phần',
+    disclaimer:
+      'Đây là bản tóm tắt, không phải văn bản chính thức: Luật Cờ vua FIDE hiện hành là căn cứ, và mỗi giải có thể thêm quy định riêng.',
+    paceSlow: 'Cờ chậm',
     paceRapid: 'Cờ nhanh',
     paceBlitz: 'Cờ chớp',
+    'touche-joue': {
+      titre: 'Chạm quân phải đi',
+      p1: 'Quân cố ý chạm vào thì phải đi nếu là của mình, phải ăn nếu là của đối thủ, miễn là có nước hợp lệ cho phép.',
+      p2: 'Để sửa quân cho ngay ngắn, nói “j’adoube” trước khi chạm, và chỉ khi đến lượt mình.',
+      p3: 'Nước đi được thực hiện khi buông quân ở ô của nó, và hoàn tất khi bấm đồng hồ. Giữa hai lúc đó không được đi lại.',
+      p4: 'Khi nhập thành, chạm vua trước, hoặc chạm vua và xe cùng lúc. Nếu chạm xe trước thì nước này không nhập thành với xe đó được nữa: phải đi xe.',
+      p5: 'Đi quân bằng một tay, và chính tay đó bấm đồng hồ.',
+    },
+    'coup-illegal': {
+      titre: 'Nước đi sai luật',
+      p1: 'Vua vẫn bị chiếu, quân đi chệch đường, nhập thành trái phép, quên phong cấp: trở về thế cờ trước nước đó, và quân đã chạm áp dụng luật chạm quân.',
+      p2: 'Nước sai luật đã hoàn tất lần đầu: đối thủ được thêm hai phút. Lần thứ hai của cùng người chơi: thua, hoặc hòa nếu đối thủ không thể chiếu hết.',
+      p3: 'Ngay khi phát hiện, dù đã qua vài nước: trở về thế cờ trước đó.',
+      p4: 'Chỉ khi đối thủ chưa đi nước tiếp theo. Sau đó nước sai luật vẫn có hiệu lực và ván cờ tiếp tục.',
+      p5: 'Không bao giờ được ăn vua: ăn vua là nước sai luật, không phải chiến thắng.',
+      p6: 'Đi bằng hai tay, hoặc bấm đồng hồ khi chưa đi, bị phạt như nước sai luật.',
+    },
+    pendule: {
+      titre: 'Đồng hồ và hết giờ',
+      p1: 'Hết giờ là thua, trừ khi đối thủ không thể chiếu hết bằng bất kỳ chuỗi nước hợp lệ nào: hòa.',
+      p2: 'Trọng tài xác nhận hết giờ và thông báo.',
+      p3: 'Nếu không có trọng tài ở từng bàn, người chơi phải tự khiếu nại; trọng tài không nhắc.',
+      p4: 'Cả hai cùng hết giờ mà không rõ ai trước: hòa ở giai đoạn cuối, và luôn hòa trong cờ nhanh và cờ chớp.',
+      p5: 'Không bấm đồng hồ trước khi đi, không để ngón tay trên đó, không nhấc lên, không đập.',
+      p6: 'Để gọi trọng tài, dừng cả hai đồng hồ. Không lý do nào khác được phép dừng.',
+    },
+    nulle: {
+      titre: 'Hòa cờ: đề nghị, yêu cầu, xác nhận',
+      p1: 'Đề nghị hòa sau khi đi và trước khi bấm đồng hồ. Đối thủ đồng ý bằng lời, từ chối bằng cách đi quân. Đề nghị liên tục là quấy rầy và bị phạt.',
+      p2: 'Lặp lại ba lần: cùng thế cờ, cùng bên đến lượt, cùng quyền nhập thành và bắt tốt qua đường, ba lần, không cần liên tiếp.',
+      p3: 'Năm mươi nước: mỗi bên năm mươi nước không ăn quân và không đi tốt.',
+      p4: 'Để yêu cầu, người đến lượt ghi nước tạo ra thế cờ đó, không đi, dừng đồng hồ và gọi trọng tài. Đúng: hòa. Sai: đối thủ thêm hai phút, và phải đi nước đã ghi.',
+      p5: 'Không có yêu cầu, trọng tài tuyên bố hòa khi lặp lại lần thứ năm hoặc sau 75 nước không ăn quân và không đi tốt.',
+      p6: 'Thế cờ chết: không ai còn chiếu hết được (chỉ còn vua, vua và tượng, vua và mã). Hòa ngay, dù sau đó có người hết giờ.',
+      p7: 'Ở đây, trực tuyến: lặp lại ba lần và luật năm mươi nước tự động áp dụng, không cần yêu cầu. Khi hết giờ, áp dụng ngoại lệ của điều 6.9: hòa nếu đối thủ không còn chiếu hết được.',
+    },
+    'coups-speciaux': {
+      titre: 'Nhập thành, phong cấp, bắt tốt qua đường',
+      p1: 'Không được nhập thành nếu vua hoặc xe đã đi, nếu vua đang bị chiếu, đi qua ô bị tấn công hoặc dừng ở đó. Xe thì có thể đang bị tấn công hoặc đi qua ô bị tấn công.',
+      p2: 'Phong cấp là bắt buộc và quân do bạn chọn, không nhất thiết là hậu. Lựa chọn đã xong khi quân mới chạm ô.',
+      p3: 'Xe lật ngược vẫn là xe. Nếu thiếu quân bạn muốn, dừng đồng hồ và xin trọng tài.',
+      p4: 'Chỉ bắt tốt qua đường được ở nước ngay sau khi tốt tiến hai ô.',
+    },
+    notation: {
+      titre: 'Ghi biên bản',
+      p1: 'Ghi từng nước, dễ đọc, bằng ký hiệu đại số, cả của mình và của đối thủ. Cấm ghi nước trước khi đi, trừ khi yêu cầu hòa.',
+      p2: 'Còn dưới năm phút và không được cộng ít nhất ba mươi giây: bạn có thể ngừng ghi. Bổ sung biên bản sau khi qua mốc thời gian.',
+      p3: 'Không bắt buộc ghi.',
+      p4: 'Biên bản thuộc về ban tổ chức. Cuối ván, cả hai ghi kết quả và ký tên.',
+    },
+    telephone: {
+      titre: 'Điện thoại, rời chỗ, ứng xử',
+      p1: 'Điện thoại và mọi thiết bị liên lạc: bị cấm trong khu vực thi đấu. Điều lệ có thể cho phép thiết bị đã tắt, để trong túi, ngoài tầm tay.',
+      p2: 'Điện thoại reo hoặc bị sử dụng: thua, trừ khi điều lệ quy định mức phạt nhẹ hơn. Đối thủ thắng, hoặc hòa nếu không thể chiếu hết.',
+      p3: 'Người đến lượt không rời khu vực thi đấu. Không ai rời khỏi đó nếu trọng tài không đồng ý.',
+      p4: 'Không ghi chú, không phân tích trong phòng đấu, không nhận lời khuyên, không làm gì gây phiền đối thủ. Không nghe trọng tài đã là vi phạm.',
+    },
+    resultat: {
+      titre: 'Đi muộn, đầu hàng, kết quả',
+      p1: 'Đi muộn: thời gian cho phép theo điều lệ giải, FIDE mặc định là không phút, điều lệ của Pháp thường là ba mươi phút hoặc một giờ. Quá hạn thì xử thua, trừ khi trọng tài quyết định khác.',
+      p2: 'Chiếu hết kết thúc ván cờ ngay lúc đi, nếu nước đi hợp lệ: hết giờ sau đó không thay đổi gì.',
+      p3: 'Đầu hàng bằng lời nói. Đặt vua nằm xuống hay chìa tay ra không phải là kết quả: nói ra rồi ghi lại.',
+      p4: 'Các mức phạt của trọng tài, từ nhẹ đến nặng: nhắc nhở, cộng giờ cho đối thủ, trừ giờ, xử thua, loại khỏi giải.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Chơi trọn một ván cờ',
+      promesse:
+        'Bạn đã biết cách đi quân. Thứ khiến bạn thua chưa phải là chiến lược, mà là một luật bị quên hoặc một ván thắng mà bạn không biết kết thúc.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Ba luật mà ai cũng quên',
+          pourquoi:
+            'Nhập thành, bắt tốt qua đường và phong cấp quyết định ở trình độ này nhiều ván hơn mọi thứ khác cộng lại. Tưởng bắt tốt qua đường là sai luật thì mất một tốt và tin rằng đối thủ gian lận.',
+        },
+        'mater-avec-roi': {
+          titre: 'Chiếu hết bằng vua và xe',
+          pourquoi:
+            'Tàn cuộc hay gặp nhất mà lại không biết cách thắng. Hòa vì luật năm mươi nước khi đang hơn nhiều: có xảy ra, và mười phút là tránh được.',
+        },
+        'mater-avec-la': {
+          titre: 'Chiếu hết bằng hậu mà không bí nước',
+          pourquoi:
+            'Hòa do hết nước đi là nỗi thất vọng kinh điển khi hơn một hậu. Có một cách để tránh, lúc nào cũng vậy.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Giá trị từng quân',
+          pourquoi:
+            'Đổi xe lấy mã “vì đó là đổi quân” là mất hai tốt. Thang điểm không đoán được, chỉ cần học một lần.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Nhận ra chiếu hết trong một nước',
+          pourquoi:
+            'Trước khi tìm kế hoạch, phải thấy nước chiếu hết khi nó ở đó. Đây cũng là thứ luyện nhanh nhất: năm mươi thế cờ, rồi mắt tự thấy.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Không còn biếu quân',
+      promesse:
+        'Bạn biết kết thúc ván cờ và chiếu hết. Điều làm mất nhiều điểm nhất bây giờ rất đơn giản: một quân để ở ô bị tấn công, và ván cờ đảo chiều.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Thấy quân đang treo',
+          pourquoi:
+            'Ở bậc này, phần lớn ván cờ do một quân không được bảo vệ quyết định, không phải đòn phối hợp. Đó là phản xạ duy nhất đáng giá hàng trăm điểm.',
+        },
+        'la-fourchette-de': {
+          titre: 'Đòn bắt đôi của mã',
+          pourquoi:
+            'Nước đi của mã là thứ người mới khó thấy nhất, và nó cũng trừng phạt nặng nhất. Ở đây cứ ba ván thì một ván do bắt đôi quyết định.',
+        },
+        'les-quatre-mats': {
+          titre: 'Bốn kiểu chiếu hết hay mắc',
+          pourquoi:
+            'Scholar, Fool, Légal, Shilling: bạn sẽ gặp đủ trong mười ván đầu mà không hiểu chuyện gì xảy ra. Biết rồi thì chống được mà không cần nghĩ.',
+        },
+        'le-mat-du': {
+          titre: 'Chiếu hết hàng cuối',
+          pourquoi:
+            'Ba tốt trước vua đã nhập thành và một xe xuống hàng cuối. Kiểu chiếu hết phổ biến nhất ở mọi trình độ.',
+        },
+        'les-trois-principes': {
+          titre: 'Ba nguyên tắc khai cuộc',
+          pourquoi:
+            'Không cần lý thuyết: một tốt ở trung tâm, đưa quân ra, vua an toàn. Ba ý là đủ để không còn thua ngay ở nước thứ mười.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Thấy điều đối thủ đang chuẩn bị',
+      promesse:
+        'Bạn không còn cho không quân nữa. Điều kìm bạn lại là nhìn nước của mình mà không nhìn nước của đối thủ: đắt nhất là đòn bạn không thấy trước.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Ghim quân',
+          pourquoi:
+            'Quân đứng trước vua không đi được nữa, và ai cũng tấn công được nó. Quanh mức 1000 điểm, đây là mô típ hay dính nhất mà không biết tên.',
+        },
+        'l-attaque-a': {
+          titre: 'Tấn công mở',
+          pourquoi:
+            'Một nước mở đường cho quân khác: hai mối đe dọa cùng lúc. Không chống được nếu chưa từng thấy.',
+        },
+        'le-memo-avant': {
+          titre: 'Danh sách kiểm tra trước mỗi nước',
+          pourquoi:
+            'Bốn câu hỏi, mười giây: điều gì vừa đổi, đối thủ đang tấn công gì, mình để treo gì, nước của mình có vững không. Đó là khác biệt đo được giữa 1000 và 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Chiếu hết trong hai nước',
+          pourquoi:
+            'Tính trước hai nước bắt buộc. Bài tập này dạy cách tính, và có ích cả khi không có chiếu hết.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Bốn lỗi khai cuộc kinh điển',
+          pourquoi:
+            'Ra hậu quá sớm, đi một quân hai lần, đẩy tốt biên, quên nhập thành. Mỗi thói quen làm mất một nhịp mỗi ván.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Chơi có kế hoạch',
+      promesse:
+        'Bạn thấy đòn chiến thuật của cả hai bên. Vấn đề ở chỗ khác: khi không có gì để ăn, bạn không biết làm gì và chờ đối thủ sai.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Cột mở',
+          pourquoi:
+            'Câu hỏi đầu tiên của trung cuộc yên tĩnh: xe đi đâu? Câu trả lời gần như luôn giống nhau và đọc được từ cấu trúc tốt.',
         },
         'l-avant-poste': {
           titre: 'Tiền đồn',
+          pourquoi:
+            'Một mã ở ô không tốt nào tấn công được đáng giá hơn một xe đứng sai chỗ. Ý tưởng thế trận đầu tiên thật sự thay đổi ván cờ.',
+        },
+        'les-enjeux-de': {
+          titre: 'Khai cuộc của bạn muốn gì',
+          pourquoi:
+            'Mười nước lý thuyết chẳng ích gì nếu đến nước mười một không biết mình tìm gì. Kế hoạch gói trong ba câu cho mỗi khai cuộc.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Loại bỏ quân bảo vệ',
+          pourquoi: 'Chiến thuật phục vụ kế hoạch: bỏ quân đang giữ tất cả, và thế cờ tự sụp đổ.',
+        },
+        'la-securite-du': {
+          titre: 'An toàn của cả hai vua',
+          pourquoi:
+            'Biết khi nào tấn công vua đối phương và khi nào vua mình gặp nguy. Tấn công quá sớm đắt hơn tấn công bị bỏ lỡ.',
         },
       },
     },
     technique: {
       nom: 'Chuyển hóa và cầm cự',
+      promesse:
+        'Bạn chơi có kế hoạch và không còn bị bất ngờ. Điều còn thiếu là kỹ thuật: thế thắng kết thúc hòa và tàn cuộc chơi theo cảm tính.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Đối vua',
+          pourquoi:
+            'Thiếu ý này thì không tàn cuộc tốt nào thắng hay giữ được. Học trong một bài, dùng cả đời.',
+        },
+        'la-regle-du': {
+          titre: 'Quy tắc hình vuông',
+          pourquoi:
+            'Liếc một cái là biết vua có đuổi kịp tốt không. Nó thay cho việc tính sáu nước và không bao giờ sai.',
+        },
+        'les-finales-objectif': {
+          titre: 'Tàn cuộc có mục tiêu rõ ràng',
+          pourquoi:
+            '3568 thế cờ được sắp xếp, có mục tiêu cho sẵn (thắng hoặc giữ hòa) và máy tính phòng thủ tốt nhất có thể. Bài luyện có lợi nhất ở bậc này.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Đòn thí quân tính được',
+          pourquoi:
+            'Quanh mức 1600, số lần bỏ lỡ thí quân ít hơn số lần thí sai. Bài tập dạy kiểm tra trước khi cho.',
+        },
+        'le-roi-devient': {
+          titre: 'Vua trở thành quân chiến đấu',
+          pourquoi:
+            'Ở tàn cuộc, vua tấn công. Ai mắc lại ở đây thường giấu vua theo thói quen và mất nhịp ở từng nước.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Phòng ngừa trước khi tiến',
+      promesse:
+        'Bạn có kỹ thuật và kế hoạch. Khoảng cách tới 2200 là chơi chống lại ý tưởng của đối thủ, không chỉ vì ý tưởng của mình, và không bao giờ thua một ván đã thắng nữa.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Đòn xiên và tia X',
+          pourquoi:
+            'Những mô típ vẫn đắt giá ở trình độ cao, vì chúng tác động xuyên qua quân và khó kiểm tra khi thiếu thời gian.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Con đường thắng duy nhất trong nhiều tàn cuộc: đối thủ buộc phải đi và nước nào cũng làm mọi thứ tệ hơn. Nó được chuẩn bị, không phải tình cờ gặp.',
+        },
+        'relire-ses-propres': {
+          titre: 'Đọc lại ván cờ của mình',
+          pourquoi:
+            'Đến đây bài học chung ít tác dụng: điều còn phải sửa là của riêng bạn và chỉ đọc được ở một nơi, trong các ván của bạn.',
+        },
+        'les-positions-ou': {
+          titre: 'Những thế cờ mà mọi quân đều được bảo vệ',
+          pourquoi:
+            'Thí quân thế trận và tấn công dài hạn: thứ còn lại khi không có chiến thuật. Điểm trên 1900 nằm ở đó.',
+        },
+      },
     },
   },
 
@@ -3300,6 +3578,16 @@ export const vi: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Giá trị từng quân',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Chiếu hết hàng cuối',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Quân bị bẫy',
@@ -3314,8 +3602,28 @@ export const vi: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Vua trở thành quân chiến đấu',
+      },
+      opposition: {
+        title: 'Đối vua',
+      },
+      'regle-du-carre': {
+        title: 'Quy tắc hình vuông',
+      },
       'pion-passe': {
         title: 'Tốt thông',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Ghim quân',
+      },
+      decouverte: {
+        title: 'Tấn công mở',
+      },
+      'elimination-defenseur': {
+        title: 'Loại bỏ quân bảo vệ',
       },
     },
   },

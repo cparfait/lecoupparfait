@@ -781,8 +781,58 @@ export const is: Traduction = {
 
   confidentialite: {
     title: 'Persónuverndarstefna',
+    intro:
+      'Hvað Le Coup Parfait veit um þig, hvers vegna, hve lengi og hvernig öllu er eytt. Engar auglýsingar, engar mælingar á heimsóknum, engin endursala: ekkert af þessu er hér.',
+    updated: 'Uppfært: {date}',
+    whoTitle: 'Hver ber ábyrgð',
+    who: 'Þessi vefur er uppsetning á Le Coup Parfait, sem er frjáls hugbúnaður. Umsjónaraðili hans rekur hann og hefur einn aðgang að þjóninum og gagnagrunninum.',
+    contact: 'Spurningar um gögnin þín: {contact}.',
+    contactUnknown: 'Ef þú hefur spurningar um gögnin þín skaltu skrifa umsjónaraðila þessa vefs.',
+    withoutAccountTitle: 'Án aðgangs',
+    withoutAccount:
+      'Þú getur teflt, lært og greint án aðgangs. Stillingar og framfarir eru þá í vafranum þínum: þjónninn sér þær ekki. Ein vefkaka er vistuð, fyrir tungumálið, svo skilaboð þjónsins séu á réttu máli (eitt ár).',
+    accountTitle: 'Með aðgangi',
+    accountPublic:
+      'Notandanafn, auðkennismynd, stig, tölfræði og nýlegar skákir. Þetta er opinbert: þannig virkar stigalisti.',
+    accountPassword: 'Tætigildi (hash) lykilorðsins, aldrei lykilorðið sjálft.',
+    accountGoogle:
+      'Ef þú skráir þig inn með Google: auðkenni Google-reikningsins og netfangið ef það er staðfest. Google fær á móti að vita að þú skráir þig inn á Le Coup Parfait.',
+    accountEmail:
+      'Netfangið þitt ef þú gefur það upp: það er aðeins notað til að endurheimta lykilorðið.',
+    accountProgress:
+      'Skákirnar þínar, framfarir (kennslustundir, þrautir, ferill, áskorun dagsins), vistaðar greiningar og rannsóknir, reikningar sem þjálfarinn fylgist með, vinir þínir og áskoranir.',
+    accountSessions:
+      'Innskráningar þínar með nafni vafrans svo þú þekkir tækin þín, og vefkakan sem heldur þér inni (30 dagar).',
     notificationsTitle: 'Tilkynningar',
+    notifications:
+      'Ef þú kveikir á þeim er tækið skráð með tímabeltinu þínu svo daglega áminningin berist á réttum tíma. Í vafra er innihaldið dulkóðað fyrir hann einan: Google, Mozilla eða Apple koma því áfram án þess að geta lesið það. Í Android-forritinu fer það um Firebase Cloud Messaging frá Google, sem getur lesið titil og texta, til dæmis „Einhver býður þér í skák“. „Hætta að fá þær“ eyðir skráningunni.',
+    outsideTitle: 'Hvað fer út af þjóninum',
+    outsideTablebase:
+      'Endatöfl með sjö mönnum eða færri: aðeins staðan er send í endataflagrunna Lichess.',
+    outsideImport:
+      'Að flytja inn skákir: notandanafnið sem þú slærð inn er sent til chess.com eða Lichess.',
+    outsideLichess:
+      'Að tefla á Lichess ef þú tengir reikninginn: vafrinn talar beint við Lichess, sem sér skákirnar þínar og IP-töluna. Heimildin er áfram í tækinu þínu og berst aldrei þessum þjóni. „Aftengja“ afturkallar hana.',
+    outsideCoach:
+      'Þjálfarinn ef þú leyfir honum að fylgjast með reikningi: notandanafn þitt á Chess.com eða Lichess er geymt hér og þjónninn okkar les skákirnar þínar þar reglulega þar til þú stöðvar það.',
+    outsideAi:
+      'Gervigreindaraðstoðin ef þú setur hana upp: staðan eða leikirnir, greiningin og spurningin fara til þess þjónustuaðila sem þú velur (OpenAI, Anthropic, Google, Mistral, OVHcloud…), án nafna skákmanna. Lykillinn þinn, ef hans er þörf, fer um þennan þjón sem hvorki geymir hann né skrifar í skrá. Vafrinn kallar beint á staðbundið líkan eins og Ollama.',
+    outsideEmail: 'Tölvupóstur til að endurheimta lykilorð, á netfangið þitt.',
+    outsideVoice:
+      'Talgerving vafrans getur notað netþjónustu, eftir kerfinu þínu. Eigin rödd þjónsins er áfram á þjóninum.',
+    outsideNothingElse:
+      'Ekkert annað: ekkert letur, engin skrifta og engin mynd er sótt af öðrum vef.',
+    chatTitle: 'Spjallið í skákum',
+    chat: 'Skilaboð í lifandi skák eru aðeins geymd á meðan á henni stendur. Ef þú tilkynnir skilaboð eru þau vistuð með notandanafni höfundar svo umsjónaraðilinn geti lesið þau, og þeim eytt eftir í mesta lagi 90 daga. Þeir sem þú lokar á eru geymdir í vafranum þínum.',
+    retentionTitle: 'Hve lengi',
+    retention:
+      'Gögnin eru geymd á meðan aðgangurinn er til. Innskráningar renna út eftir 30 daga. Gagnagrunnurinn er afritaður daglega og hvert afrit geymt í 14 daga: eydd gögn eru því alveg horfin eftir tvær vikur.',
     deleteTitle: 'Eyða aðganginum þínum',
+    delete:
+      'Þú getur eytt aðganginum hvenær sem er, í prófílnum eða á sérstakri síðu, í forritinu og í vafranum. Öllu sem er aðeins þitt er eytt. Skákirnar þínar, sem andstæðingarnir eiga líka, standa áfram undir nafnlausu heiti og ekkert bendir á þig.',
+    rightsTitle: 'Réttindi þín',
+    rights:
+      'Þú getur beðið um afrit af gögnunum þínum, leiðréttingu eða eyðingu með því að skrifa á tengiliðinn hér að ofan. Ef þú ert ósammála geturðu líka leitað til persónuverndar.',
   },
 
   horsLigne: {
@@ -3175,36 +3225,267 @@ export const is: Traduction = {
 
   arbitrage: {
     title: 'Minnisblað skákstjóra',
+    intro:
+      'Aðstæður sem koma upp á mótum og það sem skáklög FIDE, útgáfa 2023, segja um þær. Mótsreglur geta skýrt einstök atriði: þær ganga fyrir. Ef vafi leikur á, stöðvaðu klukkurnar og kallaðu á skákdómarann.',
+    sections: 'Kaflar',
+    disclaimer:
+      'Samantekt, ekki opinberi textinn: gildandi skáklög FIDE ráða, og hvert mót getur bætt við eigin ákvæðum.',
+    paceSlow: 'Löng',
     paceRapid: 'Atskák',
     paceBlitz: 'Hraðskák',
+    'touche-joue': {
+      titre: 'Snertur maður',
+      p1: 'Manni sem snertur er viljandi verður að leika ef hann er þinn og drepa hann ef hann er andstæðingsins, svo framarlega sem löglegur leikur leyfir það.',
+      p2: 'Til að laga mann á reitnum segirðu „laga“ áður en þú snertir hann, og aðeins þegar þú átt leik.',
+      p3: 'Leik er leikið þegar manninum er sleppt á reitnum og honum lokið þegar ýtt er á klukkuna. Þar á milli verður ekki aftur snúið.',
+      p4: 'Við hrókun snertirðu kónginn fyrst, eða kóng og hrók samtímis. Ef þú snertir hrókinn fyrst geturðu ekki hrókað með honum í þeim leik: þú verður að leika honum.',
+      p5: 'Leikið er með annarri hendi og sama hönd ýtir á klukkuna.',
+    },
+    'coup-illegal': {
+      titre: 'Ólöglegur leikur',
+      p1: 'Kóngur skilinn eftir í skák, maður utan línu sinnar, óleyfileg hrókun, gleymd uppvakning: farið er aftur í stöðuna á undan og reglan um snertan mann gildir.',
+      p2: 'Fyrsti ólöglegi leikurinn sem er lokið: tvær mínútur til andstæðingsins. Annar hjá sama skákmanni: tapað, eða jafntefli ef andstæðingurinn getur ekki mátað.',
+      p3: 'Um leið og það sést, jafnvel nokkrum leikjum síðar: farið er aftur í stöðuna á undan honum.',
+      p4: 'Aðeins á meðan andstæðingurinn hefur ekki leikið næsta leik. Eftir það stendur ólöglegi leikurinn og skákin heldur áfram.',
+      p5: 'Kóngurinn er aldrei drepinn: að drepa hann er ólöglegur leikur, ekki sigur.',
+      p6: 'Að tefla með báðum höndum eða ýta á klukkuna án þess að leika er refsivert eins og ólöglegur leikur.',
+    },
+    pendule: {
+      titre: 'Klukka og fall',
+      p1: 'Fallin á tíma, skákin töpuð, nema andstæðingurinn geti ekki mátað með neinni röð löglegra leikja: jafntefli.',
+      p2: 'Dómarinn staðfestir fallið og tilkynnir það.',
+      p3: 'Ef ekki er dómari við hvert borð þarf skákmaðurinn að gera kröfu; dómarinn bendir ekki á það.',
+      p4: 'Báðir fallnir og ekki vitað hvor var á undan: jafntefli í síðasta tímabili, og alltaf í atskák og hraðskák.',
+      p5: 'Ekki er ýtt á klukkuna fyrir leik, fingri ekki haldið á henni, henni ekki lyft og ekki slegið í hana.',
+      p6: 'Til að kalla á dómarann eru báðar klukkur stöðvaðar. Engin önnur ástæða leyfir það.',
+    },
+    nulle: {
+      titre: 'Jafntefli: bjóða, krefjast, staðfesta',
+      p1: 'Jafntefli er boðið eftir eigin leik og áður en ýtt er á klukkuna. Andstæðingurinn þiggur með orðum, hafnar með leik. Síendurtekin boð trufla og eru refsiverð.',
+      p2: 'Þreföld endurtekning: sama staða, sami á leik, sami réttur til hrókunar og framhjáhlaups, þrisvar, ekki endilega í röð.',
+      p3: 'Fimmtíu leikir: fimmtíu hjá hvorum án dráps og án peðsleiks.',
+      p4: 'Til að krefjast skrifar sá sem á leik niður leikinn sem gefur stöðuna, leikur honum ekki, stöðvar klukkurnar og kallar á dómarann. Rétt: jafntefli. Rangt: tvær mínútur til andstæðingsins og leiknum sem var skrifaður verður að leika.',
+      p5: 'Án kröfu lýsir dómarinn yfir jafntefli við fimmtu endurtekningu eða eftir 75 leiki án dráps og peðsleiks.',
+      p6: 'Dauð staða: enginn getur lengur mátað (kóngur einn, kóngur og biskup, kóngur og riddari). Jafntefli strax, jafnvel þótt einhver falli á tíma síðar.',
+      p7: 'Hér á netinu: þreföld endurtekning og fimmtíu leikja reglan gilda sjálfkrafa, án kröfu. Við fall á tíma gildir fyrirvari greinar 6.9: jafntefli ef andstæðingurinn gat ekki lengur mátað.',
+    },
+    'coups-speciaux': {
+      titre: 'Hrókun, uppvakning, framhjáhlaup',
+      p1: 'Engin hrókun ef kóngur eða hrókur hefur þegar hreyft sig, ef kóngurinn er í skák, fer yfir reit sem ráðist er á eða lendir á honum. Hrókurinn má hins vegar vera í uppnámi eða fara yfir slíkan reit.',
+      p2: 'Uppvakning er skylda og maðurinn frjáls, ekki endilega drottning. Valið er gert þegar nýi maðurinn snertir reitinn.',
+      p3: 'Hrókur á hvolfi er hrókur. Ef manninn sem þú vilt vantar stöðvarðu klukkurnar og biður dómarann um hann.',
+      p4: 'Framhjáhlaup er aðeins mögulegt í leiknum strax eftir tvöfalt skref peðsins.',
+    },
+    notation: {
+      titre: 'Að skrá skákina',
+      p1: 'Skráð er leik fyrir leik, læsilega, með algebruritun, eigin leiki og andstæðingsins. Bannað er að skrá leikinn áður en honum er leikið, nema til að krefjast jafnteflis.',
+      p2: 'Undir fimm mínútum og án að minnsta kosti þrjátíu sekúndna viðbótar máttu hætta að skrá. Blaðið er fyllt út eftir tímamörkin.',
+      p3: 'Engin skylda að skrá.',
+      p4: 'Skorblaðið er eign mótshaldara. Í lokin skrifa báðir úrslitin og undirrita.',
+    },
+    telephone: {
+      titre: 'Símar, útganga, framkoma',
+      p1: 'Símar og öll samskiptatæki: bönnuð á skáksvæðinu. Mótsreglur geta leyft slökkt tæki í tösku, utan seilingar.',
+      p2: 'Sími sem hringir eða er handleikinn: tapað, nema reglur kveði á um vægari refsingu. Andstæðingurinn vinnur, eða jafntefli ef hann getur ekki mátað.',
+      p3: 'Sá sem á leik yfirgefur ekki skáksvæðið. Enginn yfirgefur það án leyfis dómarans.',
+      p4: 'Engar glósur, engin greining í salnum, engin ráð frá öðrum, ekkert sem truflar andstæðinginn. Að hlýða ekki dómaranum er brot út af fyrir sig.',
+    },
+    resultat: {
+      titre: 'Seinkun, uppgjöf, úrslit',
+      p1: 'Seinkun: svigrúmið er það sem mótsreglur segja, sjálfgefið núll hjá FIDE, oft þrjátíu mínútur eða klukkustund í frönskum reglum. Eftir það tap, nema dómarinn ákveði annað.',
+      p2: 'Mát lýkur skákinni á því augnabliki, ef leikurinn er löglegur: fall á tíma eftir það breytir engu.',
+      p3: 'Maður gefst upp með því að segja það. Að leggja kónginn eða rétta fram höndina eru ekki úrslit: þau eru tilkynnt og síðan skrifuð.',
+      p4: 'Refsingar dómarans, frá vægustu: áminning, viðbótartími til andstæðings, tímafrádráttur, tap, brottvísun af móti.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Komast í gegnum heila skák',
+      promesse:
+        'Þú veist hvernig mennirnir ganga. Það sem tapar skákum er ekki herfræðin enn: það er gleymd regla eða unnin skák sem þú kannt ekki að klára.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Reglurnar þrjár sem allir gleyma',
+          pourquoi:
+            'Hrókun, framhjáhlaup og uppvakning ráða fleiri skákum á þessu stigi en allt annað til samans. Sá sem heldur að framhjáhlaup sé ólöglegt missir peð og telur að andstæðingurinn hafi svindlað.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mát með kóngi og hrók',
+          pourquoi:
+            'Endataflið sem oftast kemur upp án þess að kunna að vinna það. Jafntefli eftir fimmtíu leikja reglunni með slíka yfirburði: það gerist, og tíu mínútur koma í veg fyrir það.',
+        },
+        'mater-avec-la': {
+          titre: 'Mát með drottningu án þess að patta',
+          pourquoi:
+            'Patt eru sígild vonbrigði með drottningu yfir. Ein aðferð kemur í veg fyrir það, alltaf sú sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hvers virði hver maður er',
+          pourquoi:
+            'Að láta hrók fyrir riddara „af því að það eru skipti“ kostar tvö peð. Kvarðann giskar maður ekki á, hann er lærður einu sinni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Sjáðu mát í einum leik',
+          pourquoi:
+            'Áður en þú leitar að áætlun þarftu að sjá mátið þegar það er þarna. Það er líka fljótlegast að æfa: fimmtíu stöður og augað gerir það sjálft.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Hætta að gefa menn',
+      promesse:
+        'Þú getur klárað skák og mátað. Það sem kostar flest stig núna er einfalt: maður á reit sem ráðist er á, og skákin snýst við.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Sjáðu hvað er óvaldað',
+          pourquoi:
+            'Á þessu þrepi ræður óvaldaður maður flestum skákum, ekki flétta. Þetta er eina viðbragðið sem er nokkur hundruð stiga virði.',
+        },
+        'la-fourchette-de': {
+          titre: 'Riddaragaffallinn',
+          pourquoi:
+            'Byrjendur sjá riddaraleikina verst og riddarinn refsar mest. Gaffall ræður hér þriðju hverri skák.',
+        },
+        'les-quatre-mats': {
+          titre: 'Mátin fjögur sem fólk gengur í',
+          pourquoi:
+            'Heimaskítsmát, fíflamát, Légal, Shilling: þú lendir í þeim öllum í fyrstu tíu skákunum án þess að skilja neitt. Sá sem þekkir þau verst án umhugsunar.',
+        },
+        'le-mat-du': {
+          titre: 'Borðmátið',
+          pourquoi:
+            'Þrjú peð fyrir framan hrókaðan kóng og hrókur sem kemst upp í borð. Algengasta mátið á öllum stigum.',
+        },
+        'les-trois-principes': {
+          titre: 'Þrjár meginreglur byrjunar',
+          pourquoi:
+            'Engin fræði: peð á miðborðið, mennina út, kónginn í öryggi. Þrjár hugmyndir nægja til að standa ekki lengur til taps í tíunda leik.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Sjá hvað mótherjinn undirbýr',
+      promesse:
+        'Þú gefur ekki lengur menn. Það sem heldur aftur af þér er að þú horfir á þína leiki en ekki hans: dýrust er taktíkin sem þú sást ekki koma.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Leppunin',
+          pourquoi:
+            'Maður fyrir framan kónginn getur ekki hreyft sig og allir mega ráðast á hann. Um 1000 stig er þetta stefið sem oftast bítur án þess að nafnið sé þekkt.',
+        },
+        'l-attaque-a': {
+          titre: 'Fráskákarárásin',
+          pourquoi:
+            'Leikur sem opnar línu fyrir annan mann: tvær hótanir í einni. Ómögulegt að verjast ef þú hefur aldrei séð það.',
+        },
+        'le-memo-avant': {
+          titre: 'Gátlistinn fyrir hvern leik',
+          pourquoi:
+            'Fjórar spurningar, tíu sekúndur: hvað breyttist, á hvað er ráðist, hvað skil ég eftir óvaldað, stenst leikurinn minn. Það er mælanlegi munurinn á 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mát í tveimur',
+          pourquoi:
+            'Tveir þvingaðir leikir fram í tímann. Æfingin kennir að reikna og hjálpar líka þar sem ekkert mát er.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Fjórar sígildar byrjanavillur',
+          pourquoi:
+            'Drottningin of snemma, sami maður tvisvar, jaðarpeð, gleymd hrókun. Hver venja kostar einn leik í skák.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Tefla með áætlun',
+      promesse:
+        'Þú sérð taktík beggja. Vandinn er annar: þegar ekkert er að drepa veistu ekki hvað þú átt að gera og bíður eftir mistökum.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Opnar línur',
+          pourquoi:
+            'Fyrsta spurningin í rólegu miðtafli: hvert fara hrókarnir? Svarið er nær alltaf það sama og sést á peðastöðunni.',
         },
         'l-avant-poste': {
           titre: 'Framvörðurinn',
+          pourquoi:
+            'Riddari á reit sem ekkert peð getur ráðist á er meira virði en illa staddur hrókur. Fyrsta stöðuhugmyndin sem breytir skákum í raun.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hvað byrjunin þín vill',
+          pourquoi:
+            'Tíu fræðileikir hjálpa ekki ef þú veist ekki í þeim ellefta að hverju þú leitar. Áætlunin er þrjár setningar á byrjun.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjarlægðu verjandann',
+          pourquoi:
+            'Taktík í þágu áætlunar: þú tekur manninn sem heldur öllu og staðan hrynur af sjálfu sér.',
+        },
+        'la-securite-du': {
+          titre: 'Öryggi beggja kónga',
+          pourquoi:
+            'Að vita hvenær á að sækja að kóngi hins og hvenær þinn er í hættu. Ótímabærar sóknir kosta meira en þær sem fórust fyrir.',
         },
       },
     },
     technique: {
       nom: 'Nýta og verjast',
+      promesse:
+        'Þú teflir með áætlun og lætur ekki koma þér á óvart. Það vantar tækni: unnar stöður sem enda með jafntefli og endatöfl tefld af tilfinningu.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Andspænið',
+          pourquoi:
+            'Án þess vinnst hvorki né helst nokkurt peðsendatafl. Það lærist í einni kennslustund og endist ævina.',
+        },
+        'la-regle-du': {
+          titre: 'Ferningsreglan',
+          pourquoi:
+            'Að sjá í einni svipan hvort kóngurinn nær peðinu. Hún kemur í stað sex leikja útreiknings og bregst aldrei.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endatöfl með gefnu markmiði',
+          pourquoi:
+            '3568 flokkaðar stöður með gefnu markmiði (vinna eða halda jafntefli) og tölva sem verst eins vel og hægt er. Gagnlegasta æfing þessa þreps.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Fórnin sem má reikna',
+          pourquoi:
+            'Um 1600 fara færri fórnir forgörðum en tefldar eru rangt. Æfingin kennir að athuga áður en gefið er.',
+        },
+        'le-roi-devient': {
+          titre: 'Kóngurinn verður að manni',
+          pourquoi:
+            'Í endatafli sækir kóngurinn. Sá sem staðnar hér felur hann af vana og tapar tíma í hverjum leik.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Fyrirbyggja áður en sótt er',
+      promesse:
+        'Þú hefur tæknina og áætlanirnar. Það sem skilur þig frá 2200 er að tefla gegn hugmyndum hins, ekki aðeins fyrir þínar, og tapa aldrei aftur unninni skák.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Teinar og röntgenárásir',
+          pourquoi:
+            'Stef sem eru enn dýr á háu stigi, því þau virka í gegnum menn og eru illa skoðuð í tímahraki.',
+        },
+        'le-zugzwang': {
+          titre: 'Leikþröng',
+          pourquoi:
+            'Í mörgum endatöflum eina leiðin til vinnings: andstæðingurinn verður að leika og hver leikur gerir illt verra. Hún er undirbúin, ekki fundin.',
+        },
+        'relire-ses-propres': {
+          titre: 'Lestu þínar eigin skákir',
+          pourquoi:
+            'Hér gefa almennar kennslustundir lítið: það sem eftir er að laga er persónulegt og sést aðeins á einum stað, í skákunum þínum.',
+        },
+        'les-positions-ou': {
+          titre: 'Stöður þar sem allt er valdað',
+          pourquoi:
+            'Stöðufórnin og langtímasóknin: það sem eftir er þegar engin taktík er. Þar vinnast stigin yfir 1900.',
+        },
+      },
     },
   },
 
@@ -3309,6 +3590,16 @@ export const is: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hvers virði hver maður er',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Borðmátið',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Innilokaður maður',
@@ -3323,8 +3614,28 @@ export const is: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kóngurinn verður að manni',
+      },
+      opposition: {
+        title: 'Andspænið',
+      },
+      'regle-du-carre': {
+        title: 'Ferningsreglan',
+      },
       'pion-passe': {
         title: 'Frípeðið',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Leppunin',
+      },
+      decouverte: {
+        title: 'Fráskákarárásin',
+      },
+      'elimination-defenseur': {
+        title: 'Fjarlægðu verjandann',
       },
     },
   },

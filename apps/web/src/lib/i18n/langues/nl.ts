@@ -825,8 +825,59 @@ export const nl: Traduction = {
 
   confidentialite: {
     title: 'Privacybeleid',
+    intro:
+      'Wat Le Coup Parfait over je weet, waarom, hoe lang, en hoe je alles wist. Geen reclame, geen bezoekersmeting, geen doorverkoop: dat bestaat hier allemaal niet.',
+    updated: 'Bijgewerkt: {date}',
+    whoTitle: 'Wie verantwoordelijk is',
+    who: 'Deze site is een instantie van Le Coup Parfait, vrije software. Ze wordt beheerd door haar beheerder, de enige met toegang tot de server en de database.',
+    contact: 'Voor elke vraag over je gegevens: {contact}.',
+    contactUnknown:
+      'Voor elke vraag over je gegevens kun je de beheerder van deze instantie schrijven.',
+    withoutAccountTitle: 'Zonder account',
+    withoutAccount:
+      'Je kunt zonder account spelen, leren en analyseren. Je voorkeuren en voortgang blijven dan in je browser: de server ziet ze niet. Er wordt één cookie geplaatst, voor je taal, zodat servermeldingen de juiste gebruiken (een jaar).',
+    accountTitle: 'Met een account',
+    accountPublic:
+      'Je gebruikersnaam, avatar, ratings, statistieken en recente partijen. Ze zijn openbaar: zo werkt een ranglijst.',
+    accountPassword: 'Een hash van je wachtwoord, nooit het wachtwoord zelf.',
+    accountGoogle:
+      'Als je met Google inlogt: de id van je Google-account en, indien geverifieerd, je e-mailadres. Google weet op zijn beurt dat je bij Le Coup Parfait inlogt.',
+    accountEmail:
+      'Je e-mailadres, als je het geeft: het dient alleen om je wachtwoord te herstellen.',
+    accountProgress:
+      'Je partijen, je voortgang (lessen, puzzels, carrière, dagelijkse uitdaging), je opgeslagen analyses en studies, de accounts die je trainer volgt, je vrienden en je uitdagingen.',
+    accountSessions:
+      'Je sessies, met de naam van je browser zodat je je apparaten herkent, en de cookie die je ingelogd houdt (30 dagen).',
     notificationsTitle: 'Meldingen',
+    notifications:
+      'Zet je ze aan, dan wordt het apparaat geregistreerd met je tijdzone, zodat de dagelijkse herinnering op tijd komt. In een browser is de inhoud alleen voor die browser versleuteld: Google, Mozilla of Apple geven hem door zonder hem te kunnen lezen. In de Android-app loopt het via Firebase Cloud Messaging van Google, dat titel en tekst kan lezen, bijvoorbeeld „Iemand nodigt je uit om te spelen”. „Niet meer ontvangen” wist de registratie.',
+    outsideTitle: 'Wat de server verlaat',
+    outsideTablebase:
+      'Eindspelen met zeven stukken of minder: alleen de stelling gaat naar de eindspeldatabases van Lichess.',
+    outsideImport:
+      'Je partijen importeren: de gebruikersnaam die je typt gaat naar chess.com of Lichess.',
+    outsideLichess:
+      'Spelen op Lichess, als je je account koppelt: je browser praat rechtstreeks met Lichess, dat je partijen en je IP-adres ziet. De toestemming blijft op je apparaat en bereikt deze server nooit. „Ontkoppelen” trekt haar in.',
+    outsideCoach:
+      'Je trainer, als je hem een account laat volgen: je gebruikersnaam op Chess.com of Lichess wordt hier bewaard, en onze server leest je partijen daar regelmatig, tot je het stopt.',
+    outsideAi:
+      'De AI-assistent, als je hem instelt: de stelling of de zetten, de analyse en je vraag gaan naar de gekozen aanbieder (OpenAI, Anthropic, Google, Mistral, OVHcloud…), zonder de namen van de spelers. Je sleutel, indien nodig, gaat via deze server, die hem niet bewaart en in geen enkel logboek schrijft. Een lokaal model, zoals Ollama, wordt rechtstreeks vanuit je browser aangeroepen.',
+    outsideEmail: 'E-mails om je wachtwoord te herstellen, naar je adres.',
+    outsideVoice:
+      'De spraaksynthese van je browser kan, afhankelijk van je systeem, een onlinedienst gebruiken. De eigen stem van de server blijft op de server.',
+    outsideNothingElse:
+      'Verder niets: geen lettertype, script of afbeelding wordt van een andere site geladen.',
+    chatTitle: 'De chat in partijen',
+    chat: 'Berichten in een livepartij worden alleen bewaard zolang de partij duurt. Meld je er een, dan wordt het opgeslagen met de gebruikersnaam van de schrijver zodat de beheerder het kan lezen, en na hoogstens 90 dagen gewist. De spelers die je blokkeert blijven in je browser.',
+    retentionTitle: 'Hoe lang',
+    retention:
+      'Je gegevens blijven zolang je account bestaat. Sessies verlopen na 30 dagen. Van de database wordt elke dag een back-up gemaakt, die 14 dagen wordt bewaard: gewiste gegevens zijn dus na twee weken helemaal weg.',
     deleteTitle: 'Je account verwijderen',
+    delete:
+      'Je kunt je account altijd verwijderen, vanuit je profiel of de speciale pagina, in de app en in de browser. Alles wat alleen van jou is, wordt gewist. Je partijen, die ook van je tegenstanders zijn, blijven onder een anonieme naam, zonder iets dat naar jou wijst.',
+    rightsTitle: 'Je rechten',
+    rights:
+      'Je kunt een kopie van je gegevens vragen, of correctie of verwijdering, door te schrijven naar het contact hierboven. Ben je het niet eens, dan kun je ook terecht bij de autoriteit voor gegevensbescherming.',
   },
 
   horsLigne: {
@@ -3306,36 +3357,267 @@ export const nl: Traduction = {
 
   arbitrage: {
     title: 'Geheugensteun voor arbiters',
+    intro:
+      'Situaties uit toernooien, en wat de FIDE-regels voor het schaakspel, editie 2023, erover zeggen. Het toernooireglement kan punten nader regelen: dat gaat voor. Bij twijfel de klokken stilzetten en de arbiter roepen.',
+    sections: 'Onderdelen',
+    disclaimer:
+      'Een samenvatting, niet de officiële tekst: de geldende FIDE-regels zijn bepalend, en elk toernooi kan eigen bepalingen toevoegen.',
+    paceSlow: 'Lang',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Aanraken is zetten',
+      p1: 'Een opzettelijk aangeraakt stuk moet je spelen als het van jou is en slaan als het van de ander is, mits een reglementaire zet dat toelaat.',
+      p2: 'Om een stuk recht te zetten zeg je „j’adoube” voor je het aanraakt, en alleen als je aan zet bent.',
+      p3: 'Een zet is gedaan als het stuk op zijn veld is losgelaten en voltooid als de klok is ingedrukt. Daartussen kun je niet terug.',
+      p4: 'Bij de rokade raak je eerst de koning aan, of koning en toren tegelijk. Eerst de toren: dan kun je er deze zet niet meer mee rokeren en moet je hem spelen.',
+      p5: 'Je zet met één hand, en met diezelfde hand druk je de klok in.',
+    },
+    'coup-illegal': {
+      titre: 'Onreglementaire zet',
+      p1: 'Koning in schaak gelaten, stuk naast zijn lijn, verboden rokade, vergeten promotie: je gaat terug naar de stelling ervoor, en voor wat is aangeraakt geldt aanraken is zetten.',
+      p2: 'Eerste voltooide onreglementaire zet: twee minuten extra voor de ander. Tweede van dezelfde speler: partij verloren, remise als de ander geen mat kan geven.',
+      p3: 'Zodra het wordt opgemerkt, ook enkele zetten later: je gaat terug naar de stelling ervoor.',
+      p4: 'Alleen zolang de ander zijn volgende zet niet heeft gedaan. Daarna blijft de zet staan en gaat de partij door.',
+      p5: 'De koning wordt nooit geslagen: hem slaan is een onreglementaire zet, geen winst.',
+      p6: 'Met twee handen spelen of de klok indrukken zonder te zetten wordt bestraft als een onreglementaire zet.',
+    },
+    pendule: {
+      titre: 'Klok en vlag',
+      p1: 'Vlag gevallen, partij verloren, tenzij de ander met geen enkele reeks reglementaire zetten mat kan geven: remise.',
+      p2: 'De arbiter stelt het vallen van de vlag vast en meldt het.',
+      p3: 'Zonder arbiter bij elk bord moet de speler het vallen claimen; de arbiter wijst er niet op.',
+      p4: 'Beide vlaggen gevallen en onbekend welke eerst: remise in de laatste periode, en altijd bij rapid of blitz.',
+      p5: 'Je drukt de klok niet in voor je zet, houdt je vinger er niet op, tilt hem niet op en slaat er niet op.',
+      p6: 'Om de arbiter te roepen zet je beide klokken stil. Geen andere reden staat dat toe.',
+    },
+    nulle: {
+      titre: 'Remise: aanbieden, claimen, vaststellen',
+      p1: 'Je biedt remise aan na je zet en voor je de klok indrukt. De ander neemt aan door het te zeggen, weigert door te zetten. Steeds aanbieden is hinderlijk en wordt bestraft.',
+      p2: 'Drievoudige herhaling: dezelfde stelling, dezelfde speler aan zet, dezelfde rechten op rokade en en passant, drie keer, niet per se achter elkaar.',
+      p3: 'Vijftig zetten: vijftig per kant zonder slaan en zonder pionzet.',
+      p4: 'Om te claimen schrijft wie aan zet is de zet op die de stelling oplevert, speelt hem niet, zet de klokken stil en roept de arbiter. Terecht: remise. Onterecht: twee minuten voor de ander, en de genoteerde zet moet worden gespeeld.',
+      p5: 'Zonder claim verklaart de arbiter remise bij de vijfde herhaling of na 75 zetten zonder slaan of pionzet.',
+      p6: 'Dode stelling: niemand kan nog mat geven (alleen koning, koning en loper, koning en paard). De partij is meteen remise, ook als er daarna een vlag valt.',
+      p7: 'Hier, online: drievoudige herhaling en de vijftigzettenregel gelden vanzelf, zonder claim. Bij een gevallen vlag geldt het voorbehoud van artikel 6.9: remise als de ander geen mat meer kon geven.',
+    },
+    'coups-speciaux': {
+      titre: 'Rokade, promotie, en passant',
+      p1: 'Geen rokade als de koning of toren al heeft gezet, als de koning schaak staat, of over een aangevallen veld gaat of daar uitkomt. De toren mag wel aangevallen staan of over een aangevallen veld gaan.',
+      p2: 'Promotie is verplicht en het stuk is vrij te kiezen, niet per se een dame. De keuze staat vast als het nieuwe stuk het veld raakt.',
+      p3: 'Een omgekeerde toren is een toren. Ontbreekt het stuk dat je wilt, dan zet je de klokken stil en vraag je het aan de arbiter.',
+      p4: 'En passant kan alleen in de zet direct na de dubbele pas van de pion.',
+    },
+    notation: {
+      titre: 'De partij noteren',
+      p1: 'Je noteert zet voor zet, leesbaar en in algebraïsche notatie, die van jou en die van de ander. Je zet vooraf opschrijven is verboden, behalve om remise te claimen.',
+      p2: 'Onder de vijf minuten en zonder minstens dertig seconden toevoeging mag je stoppen met noteren. Na de tijdcontrole vul je het formulier aan.',
+      p3: 'Noteren is niet verplicht.',
+      p4: 'Het notatieformulier is van de organisatie. Aan het eind schrijven beide spelers de uitslag erop en tekenen ze.',
+    },
+    telephone: {
+      titre: 'Telefoons, weggaan, gedrag',
+      p1: 'Telefoons en elk apparaat dat communiceert: verboden in de speelzone. Het reglement kan een uitgeschakeld toestel toestaan, in een tas en buiten bereik.',
+      p2: 'Een telefoon die afgaat of wordt gebruikt: partij verloren, tenzij het reglement een lichtere straf kent. De ander wint, of remise als mat niet kan.',
+      p3: 'Wie aan zet is verlaat de speelzone niet. Niemand verlaat die zonder toestemming van de arbiter.',
+      p4: 'Geen aantekeningen, geen analyse in de zaal, geen advies van derden, niets wat de ander stoort. De arbiter niet volgen is al een overtreding.',
+    },
+    resultat: {
+      titre: 'Te laat, opgeven, uitslag',
+      p1: 'Te laat: de speling staat in het toernooireglement, standaard nul bij de FIDE, vaak dertig minuten of een uur in Franse reglementen. Daarna verlies, tenzij de arbiter anders beslist.',
+      p2: 'Mat beëindigt de partij op het moment van de zet, als die reglementair is: een vlag die later valt verandert niets.',
+      p3: 'Je geeft op door het te zeggen. De koning omleggen of een hand geven is geen uitslag: je meldt het en schrijft het dan op.',
+      p4: 'De straffen van de arbiter, van licht naar zwaar: waarschuwing, extra tijd voor de ander, tijdaftrek, partijverlies, uitsluiting van het toernooi.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Een hele partij uitspelen',
+      promesse:
+        'Je weet hoe de stukken gaan. Wat je partijen kost is nog geen strategie: het is een vergeten regel of een gewonnen partij die je niet kunt afmaken.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De drie regels die iedereen vergeet',
+          pourquoi:
+            'Rokade, en passant en promotie beslissen op dit niveau meer partijen dan al het andere samen. Wie en passant slaan voor ongeldig houdt, verliest een pion en denkt dat de ander valsspeelt.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat met koning en toren',
+          pourquoi:
+            "Het eindspel dat je het vaakst bereikt zonder het te kunnen winnen. Remise door de vijftigzettenregel met zo'n voorsprong: het gebeurt, en tien minuten voorkomen het.",
+        },
+        'mater-avec-la': {
+          titre: 'Mat met de dame zonder pat',
+          pourquoi:
+            'Pat is de klassieke teleurstelling met een dame meer. Er is één methode die het voorkomt, altijd dezelfde.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Wat elk stuk waard is',
+          pourquoi:
+            'Een toren tegen een paard ruilen „omdat het een ruil is” kost twee pionnen. De schaal raad je niet, je leert hem één keer.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Mat in één herkennen',
+          pourquoi:
+            'Voor je een plan zoekt, moet je het mat zien als het er staat. Het is ook het snelst te oefenen: vijftig stellingen en je oog doet het vanzelf.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Geen stukken meer weggeven',
+      promesse:
+        'Je komt een partij door en kunt matzetten. Wat nu de meeste punten kost is niets subtiels: een stuk op een aangevallen veld, en de partij kantelt.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Zien wat er hangt',
+          pourquoi:
+            'Op dit niveau beslist meestal een ongedekt stuk, geen combinatie. Het is de ene reflex die honderden ratingpunten waard is.',
+        },
+        'la-fourchette-de': {
+          titre: 'De paardvork',
+          pourquoi:
+            'De zetten van het paard zien beginners het slechtst, en het straft het hardst. Een vork beslist hier één op de drie partijen.',
+        },
+        'les-quatre-mats': {
+          titre: 'De vier matbeelden waar je in loopt',
+          pourquoi:
+            'Herdersmat, narrenmat, Légal, Shilling: je krijgt ze allemaal in je eerste tien partijen zonder te snappen wat er gebeurde. Ken je ze, dan pareer je ze zonder nadenken.',
+        },
+        'le-mat-du': {
+          titre: 'Mat achter de paaltjes',
+          pourquoi:
+            'Drie pionnen voor de gerokeerde koning en een toren die op de laatste rij komt. Het meest voorkomende matbeeld op elk niveau.',
+        },
+        'les-trois-principes': {
+          titre: 'De drie openingsprincipes',
+          pourquoi:
+            'Geen theorie: een pion in het centrum, de stukken eruit, de koning veilig. Drie ideeën zijn genoeg om op zet tien nooit meer verloren te staan.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Zien wat je tegenstander voorbereidt',
+      promesse:
+        'Je geeft geen stukken meer weg. Wat je nu remt: je kijkt naar je eigen zetten en niet naar de zijne. De duurste tactiek is die je niet zag aankomen.',
+      leviers: {
+        'le-clouage': {
+          titre: 'De penning',
+          pourquoi:
+            'Een stuk voor de koning kan niet meer weg, en iedereen mag het aanvallen. Rond 1000 punten is dit het motief dat je het vaakst ondergaat zonder het te benoemen.',
+        },
+        'l-attaque-a': {
+          titre: 'De aftrekaanval',
+          pourquoi:
+            'Een zet die de lijn van een ander stuk opent: twee dreigingen in één. Niet te pareren als je het nooit gezien hebt.',
+        },
+        'le-memo-avant': {
+          titre: 'De checklist voor elke zet',
+          pourquoi:
+            'Vier vragen, tien seconden: wat is er veranderd, wat valt hij aan, wat laat ik hangen, klopt mijn zet. Het meetbare verschil tussen 1000 en 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat in twee',
+          pourquoi:
+            'Twee gedwongen zetten vooruit. De oefening leert je rekenen, en helpt ook in stellingen zonder mat.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De vier klassieke openingsfouten',
+          pourquoi:
+            'De dame te vroeg, twee keer hetzelfde stuk, randpionnen schuiven, de rokade vergeten. Elke gewoonte kost een tempo per partij.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spelen met een plan',
+      promesse:
+        'Je ziet de tactiek aan beide kanten. Het probleem zit elders: valt er niets te slaan, dan weet je niet wat te doen en wacht je op een fout.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Open lijnen',
+          pourquoi:
+            'De eerste vraag in een rustig middenspel: waar gaan mijn torens heen? Het antwoord is bijna altijd hetzelfde en staat in de pionnenstructuur.',
         },
         'l-avant-poste': {
           titre: 'De voorpost',
+          pourquoi:
+            'Een paard op een veld dat geen pion kan aanvallen is meer waard dan een slecht staande toren. Het eerste positionele idee dat partijen echt verandert.',
+        },
+        'les-enjeux-de': {
+          titre: 'Wat je opening wil',
+          pourquoi:
+            'Tien zetten theorie helpen niet als je op de elfde niet weet wat je zoekt. Het plan past in drie zinnen per opening.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'De verdediger uitschakelen',
+          pourquoi:
+            'Tactiek in dienst van een plan: je haalt het stuk weg dat alles bijeenhoudt, en de stelling stort vanzelf in.',
+        },
+        'la-securite-du': {
+          titre: 'Koningsveiligheid aan beide kanten',
+          pourquoi:
+            'Weten wanneer je de vijandelijke koning aanvalt en wanneer de jouwe gevaar loopt. Te vroege aanvallen kosten meer dan gemiste.',
         },
       },
     },
     technique: {
       nom: 'Verzilveren en standhouden',
+      promesse:
+        'Je speelt met plannen en laat je niet meer verrassen. Wat ontbreekt is techniek: gewonnen stellingen die remise worden en eindspelen op gevoel.',
+      leviers: {
+        'l-opposition': {
+          titre: 'De oppositie',
+          pourquoi:
+            'Zonder dit idee win of houd je geen pionneneindspel. Je leert het in één les en het dient je leven lang.',
+        },
+        'la-regle-du': {
+          titre: 'De kwadraatregel',
+          pourquoi:
+            'In één blik weten of de koning de pion inhaalt. Het vervangt een berekening van zes zetten en is nooit fout.',
+        },
+        'les-finales-objectif': {
+          titre: 'Eindspelen met een doel',
+          pourquoi:
+            '3568 geordende stellingen met het doel erbij (winnen of remise houden) en een computer die zo goed mogelijk verdedigt. De nuttigste training op dit niveau.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Het berekenbare offer',
+          pourquoi:
+            'Rond 1600 mis je minder offers dan je er slechte speelt. De oefening leert je controleren voor je geeft.',
+        },
+        'le-roi-devient': {
+          titre: 'De koning wordt een stuk',
+          pourquoi:
+            'In het eindspel valt de koning aan. Wie hier blijft steken, verstopt hem uit gewoonte en verliest elke zet tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Voorkomen voor je oprukt',
+      promesse:
+        'Je hebt techniek en plannen. Wat je nog van 2200 scheidt: tegen de ideeën van de ander spelen, niet alleen voor de jouwe, en nooit meer een gewonnen partij verliezen.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Röntgenaanvallen',
+          pourquoi:
+            'Motieven die ook op hoog niveau duur blijven, omdat ze dwars door stukken heen werken en in tijdnood slecht gecontroleerd worden.',
+        },
+        'le-zugzwang': {
+          titre: 'Zetdwang',
+          pourquoi:
+            'In veel eindspelen de enige weg naar winst: de ander moet zetten en elke zet maakt het erger. Je bereidt het voor, je vindt het niet.',
+        },
+        'relire-ses-propres': {
+          titre: 'Je eigen partijen nalezen',
+          pourquoi:
+            'Algemene lessen brengen hier weinig: wat overblijft is persoonlijk en staat maar op één plek, in je eigen partijen.',
+        },
+        'les-positions-ou': {
+          titre: 'Stellingen waarin alles gedekt is',
+          pourquoi:
+            'Het positionele offer en de aanval op lange termijn: wat overblijft als er geen tactiek is. Daar haal je de punten boven 1900.',
+        },
+      },
     },
   },
 
@@ -3443,6 +3725,16 @@ export const nl: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Wat elk stuk waard is',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat achter de paaltjes',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Ingesloten stuk',
@@ -3457,8 +3749,28 @@ export const nl: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'De koning wordt een stuk',
+      },
+      opposition: {
+        title: 'De oppositie',
+      },
+      'regle-du-carre': {
+        title: 'De kwadraatregel',
+      },
       'pion-passe': {
         title: 'De vrijpion',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'De penning',
+      },
+      decouverte: {
+        title: 'De aftrekaanval',
+      },
+      'elimination-defenseur': {
+        title: 'De verdediger uitschakelen',
       },
     },
   },

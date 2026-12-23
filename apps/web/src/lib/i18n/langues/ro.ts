@@ -825,8 +825,58 @@ export const ro: Traduction = {
 
   confidentialite: {
     title: 'Politica de confidențialitate',
+    intro:
+      'Ce știe Le Coup Parfait despre tine, de ce, cât timp și cum ștergi totul. Fără reclame, fără măsurarea audienței, fără revânzare: nimic din toate astea nu există aici.',
+    updated: 'Actualizat: {date}',
+    whoTitle: 'Cine răspunde',
+    who: 'Acest site este o instanță a Le Coup Parfait, un software liber. Îl întreține administratorul lui, singurul cu acces la server și la baza de date.',
+    contact: 'Pentru orice întrebare despre datele tale: {contact}.',
+    contactUnknown:
+      'Pentru orice întrebare despre datele tale, scrie administratorului acestei instanțe.',
+    withoutAccountTitle: 'Fără cont',
+    withoutAccount:
+      'Poți juca, învăța și analiza fără cont. Preferințele și progresul rămân atunci în browserul tău: serverul nu le vede. Se salvează un singur cookie, pentru limbă, ca mesajele serverului să fie în cea potrivită (un an).',
+    accountTitle: 'Cu cont',
+    accountPublic:
+      'Numele de utilizator, avatarul, punctajele, statisticile și partidele recente. Sunt publice: așa funcționează un clasament.',
+    accountPassword: 'O amprentă (hash) a parolei, niciodată parola însăși.',
+    accountGoogle:
+      'Dacă intri cu Google: identificatorul contului Google și, dacă e verificată, adresa de e-mail. Google, la rândul lui, află că intri în Le Coup Parfait.',
+    accountEmail: 'Adresa de e-mail, dacă o dai: servește doar la recuperarea parolei.',
+    accountProgress:
+      'Partidele tale, progresul (lecții, probleme, carieră, provocarea zilei), analizele și studiile salvate, conturile urmărite de antrenor, prietenii și provocările tale.',
+    accountSessions:
+      'Sesiunile tale, cu numele browserului ca să-ți recunoști dispozitivele, și cookie-ul care te ține conectat (30 de zile).',
     notificationsTitle: 'Notificări',
+    notifications:
+      'Dacă le activezi, dispozitivul e înregistrat cu fusul tău orar, ca memento-ul zilnic să vină la ora potrivită. Într-un browser, conținutul e criptat doar pentru el: Google, Mozilla sau Apple îl transmit fără să-l poată citi. În aplicația Android trece prin Firebase Cloud Messaging, de la Google, care poate citi titlul și textul, de exemplu „Cineva te invită la joc”. „Nu le mai primi” șterge înregistrarea.',
+    outsideTitle: 'Ce iese de pe server',
+    outsideTablebase:
+      'Finaluri cu cel mult șapte piese: doar poziția e trimisă la tablele de finaluri Lichess.',
+    outsideImport:
+      'Importul partidelor: numele de utilizator scris e trimis la chess.com sau Lichess.',
+    outsideLichess:
+      'Joc pe Lichess, dacă îți legi contul: browserul vorbește direct cu Lichess, care îți vede partidele și adresa IP. Autorizarea rămâne pe dispozitivul tău și nu ajunge niciodată la acest server. „Dezleagă” o revocă.',
+    outsideCoach:
+      'Antrenorul, dacă îl lași să urmărească un cont: numele tău de pe Chess.com sau Lichess e păstrat aici, iar serverul nostru îți citește acolo partidele regulat, până îl oprești.',
+    outsideAi:
+      'Asistentul AI, dacă îl configurezi: poziția sau mutările, analiza și întrebarea ta ajung la furnizorul ales (OpenAI, Anthropic, Google, Mistral, OVHcloud…), fără numele jucătorilor. Cheia ta, dacă e nevoie, trece prin acest server, care nu o păstrează și nu o scrie în niciun jurnal. Un model local, ca Ollama, e apelat direct din browserul tău.',
+    outsideEmail: 'E-mailurile de recuperare a parolei, trimise la adresa ta.',
+    outsideVoice:
+      'Sinteza vocală a browserului poate folosi un serviciu online, în funcție de sistem. Vocea proprie a serverului rămâne pe server.',
+    outsideNothingElse:
+      'Nimic altceva: niciun font, script sau imagine nu se încarcă de pe alt site.',
+    chatTitle: 'Chatul din partide',
+    chat: 'Mesajele dintr-o partidă live se păstrează doar cât durează ea. Dacă raportezi unul, e salvat cu numele autorului ca administratorul să-l poată citi, apoi șters în cel mult 90 de zile. Jucătorii pe care îi blochezi rămân în browserul tău.',
+    retentionTitle: 'Cât timp',
+    retention:
+      'Datele tale rămân cât timp există contul. Sesiunile expiră după 30 de zile. Baza de date e salvată zilnic și fiecare copie e ținută 14 zile: datele șterse dispar deci complet după două săptămâni.',
     deleteTitle: 'Șterge-ți contul',
+    delete:
+      'Îți poți șterge contul oricând, din profil sau din pagina dedicată, în aplicație și în browser. Tot ce e doar al tău se șterge. Partidele tale, care sunt și ale adversarilor, rămân sub un nume anonim, fără nimic care să ducă la tine.',
+    rightsTitle: 'Drepturile tale',
+    rights:
+      'Poți cere o copie a datelor tale, corectarea sau ștergerea lor scriind la contactul de mai sus. Dacă nu ești de acord, te poți adresa și autorității pentru protecția datelor.',
   },
 
   horsLigne: {
@@ -3290,36 +3340,267 @@ export const ro: Traduction = {
 
   arbitrage: {
     title: 'Ghid de arbitraj',
+    intro:
+      'Situațiile întâlnite la turnee și ce spun despre ele Regulile șahului FIDE, ediția 2023. Regulamentul turneului poate preciza unele puncte: el are întâietate. Dacă ai îndoieli, oprește ceasurile și cheamă arbitrul.',
+    sections: 'Secțiuni',
+    disclaimer:
+      'Un rezumat, nu textul oficial: sunt valabile Regulile șahului FIDE în versiunea în vigoare, iar fiecare competiție poate adăuga prevederi proprii.',
+    paceSlow: 'Clasic',
     paceRapid: 'Rapid',
     paceBlitz: 'Blitz',
+    'touche-joue': {
+      titre: 'Piesa atinsă',
+      p1: 'O piesă atinsă intenționat trebuie mutată dacă e a ta și capturată dacă e a adversarului, cu condiția ca o mutare legală să permită asta.',
+      p2: 'Ca să aranjezi o piesă, spui „aranjez” înainte de a o atinge, și numai când ești la mutare.',
+      p3: 'Mutarea e făcută când piesa e lăsată pe câmpul ei și încheiată când e apăsat ceasul. Între cele două nu există cale înapoi.',
+      p4: 'La rocadă atingi întâi regele, sau regele și turnul deodată. Dacă atingi întâi turnul, nu mai poți face rocada cu el la mutarea asta: trebuie să-l muți.',
+      p5: 'Se mută cu o singură mână, și tot ea apasă ceasul.',
+    },
+    'coup-illegal': {
+      titre: 'Mutare ilegală',
+      p1: 'Rege lăsat în șah, piesă ieșită de pe linia ei, rocadă nepermisă, promovare uitată: se revine la poziția dinainte, iar pentru ce s-a atins se aplică regula piesei atinse.',
+      p2: 'Prima mutare ilegală încheiată: două minute în plus adversarului. A doua a aceluiași jucător: partidă pierdută, sau remiză dacă adversarul nu poate da mat.',
+      p3: 'De îndată ce se observă, chiar câteva mutări mai târziu: se revine la poziția dinaintea ei.',
+      p4: 'Numai cât timp adversarul nu a făcut mutarea următoare. După aceea mutarea ilegală rămâne și partida continuă.',
+      p5: 'Regele nu se capturează niciodată: să-l iei e o mutare ilegală, nu o victorie.',
+      p6: 'Să joci cu două mâini sau să apeși ceasul fără să fi mutat se pedepsește ca o mutare ilegală.',
+    },
+    pendule: {
+      titre: 'Ceas și steguleț',
+      p1: 'Steguleț căzut, partidă pierdută, afară de cazul în care adversarul nu poate da mat prin nicio serie de mutări legale: remiză.',
+      p2: 'Arbitrul constată căderea stegulețului și o anunță.',
+      p3: 'Fără un arbitru la fiecare tablă, jucătorul trebuie să reclame căderea; arbitrul nu o semnalează.',
+      p4: 'Ambele stegulețe căzute, fără să se știe care întâi: remiză în ultima perioadă, și mereu la rapid sau blitz.',
+      p5: 'Nu apeși ceasul înainte de a muta, nu ții degetul pe el, nu îl ridici, nu îl lovești.',
+      p6: 'Ca să chemi arbitrul oprești ambele ceasuri. Niciun alt motiv nu permite oprirea lor.',
+    },
+    nulle: {
+      titre: 'Remiza: propunere, reclamare, constatare',
+      p1: 'Propui remiză după ce muți și înainte de a apăsa ceasul. Adversarul acceptă spunând-o, refuză mutând. Propunerile repetate deranjează și se pedepsesc.',
+      p2: 'Tripla repetiție: aceeași poziție, aceeași parte la mutare, aceleași drepturi de rocadă și en passant, de trei ori, nu neapărat la rând.',
+      p3: 'Cincizeci de mutări: câte cincizeci de fiecare parte, fără captură și fără mutare de pion.',
+      p4: 'Ca să reclame, cel la mutare scrie mutarea care produce poziția, nu o joacă, oprește ceasurile și cheamă arbitrul. Corect: remiză. Greșit: două minute adversarului, iar mutarea scrisă trebuie jucată.',
+      p5: 'Fără reclamare, arbitrul declară remiză la a cincea repetiție sau la a 75-a mutare fără captură și fără mutare de pion.',
+      p6: 'Poziție moartă: nimeni nu mai poate da mat (rege singur, rege și nebun, rege și cal). Partida e remiză pe loc, chiar dacă apoi cade un steguleț.',
+      p7: 'Aici, online: tripla repetiție și cele cincizeci de mutări se aplică singure, fără reclamare. La căderea stegulețului e valabilă rezerva articolului 6.9: remiză dacă adversarul nu mai putea da mat.',
+    },
+    'coups-speciaux': {
+      titre: 'Rocadă, promovare, en passant',
+      p1: 'Fără rocadă dacă regele sau turnul au mutat deja, dacă regele e în șah, trece peste un câmp atacat sau ajunge pe el. Turnul, în schimb, poate fi atacat sau poate trece peste un câmp atacat.',
+      p2: 'Promovarea e obligatorie, iar piesa e la alegere, nu neapărat damă. Alegerea e făcută când noua piesă atinge câmpul.',
+      p3: 'Un turn întors cu susul în jos e un turn. Dacă lipsește piesa dorită, oprești ceasurile și o ceri arbitrului.',
+      p4: 'En passant e posibil doar la mutarea imediat următoare pasului dublu al pionului.',
+    },
+    notation: {
+      titre: 'Notarea partidei',
+      p1: 'Notezi mutare cu mutare, lizibil, în notație algebrică, pe a ta și pe a adversarului. E interzis să-ți scrii mutarea înainte de a o juca, în afară de reclamarea remizei.',
+      p2: 'Sub cinci minute și fără un increment de cel puțin treizeci de secunde poți înceta să notezi. Completezi foaia după controlul timpului.',
+      p3: 'Nu e obligatoriu să notezi.',
+      p4: 'Foaia de partidă aparține organizatorului. La final, ambii jucători scriu rezultatul și semnează.',
+    },
+    telephone: {
+      titre: 'Telefoane, plecare, conduită',
+      p1: 'Telefoane și orice aparat care comunică: interzise în spațiul de joc. Regulamentul poate permite unul oprit, într-o geantă, inaccesibil.',
+      p2: 'Telefon care sună sau e folosit: partidă pierdută, dacă regulamentul nu prevede o pedeapsă mai mică. Câștigă adversarul, sau remiză dacă nu poate da mat.',
+      p3: 'Cine e la mutare nu părăsește spațiul de joc. Nimeni nu îl părăsește fără acordul arbitrului.',
+      p4: 'Fără notițe, fără analiză în sală, fără sfaturi de la terți, nimic care să deranjeze adversarul. Nesupunerea față de arbitru e deja o abatere.',
+    },
+    resultat: {
+      titre: 'Întârziere, abandon, rezultat',
+      p1: 'Întârziere: toleranța e cea din regulamentul turneului, zero implicit la FIDE, adesea treizeci de minute sau o oră în regulamentele franceze. Peste ea, pierdere prin neprezentare, dacă arbitrul nu decide altfel.',
+      p2: 'Matul încheie partida în clipa în care e jucat, dacă mutarea e legală: un steguleț căzut după aceea nu schimbă nimic.',
+      p3: 'Se abandonează spunând-o. Să culci regele sau să întinzi mâna nu e un rezultat: îl anunți, apoi îl scrii.',
+      p4: 'Pedepsele arbitrului, de la cea mai ușoară la cea mai grea: avertisment, timp adăugat adversarului, timp scăzut, partidă pierdută, excludere din turneu.',
+    },
   },
 
   paliers: {
     regles: {
       nom: 'Să duci o partidă până la capăt',
+      promesse:
+        'Știi cum se mută piesele. Ce te face să pierzi nu e încă strategia: e o regulă uitată sau o partidă câștigată pe care nu știi să o închei.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Cele trei reguli pe care le uită toți',
+          pourquoi:
+            'Rocada, en passant și promovarea decid la acest nivel mai multe partide decât tot restul la un loc. Cine crede că en passant e ilegal pierde un pion și rămâne convins că adversarul a trișat.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat cu regele și turnul',
+          pourquoi:
+            'E finalul la care se ajunge cel mai des fără să știi să-l câștigi. Remiză prin regula celor cincizeci de mutări cu atâta avantaj: se întâmplă, iar zece minute o previn.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat cu dama, fără pat',
+          pourquoi:
+            'Patul e dezamăgirea clasică a celui cu o damă în plus. Există o metodă care îl evită, mereu aceeași.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Cât valorează fiecare piesă',
+          pourquoi:
+            'Să dai un turn pe un cal „fiindcă e un schimb” costă doi pioni. Scara nu se ghicește, se învață o dată.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Recunoaște un mat într-o mutare',
+          pourquoi:
+            'Înainte să cauți un plan, trebuie să vezi matul când e acolo. E și cel mai rapid de exersat: cincizeci de poziții și ochiul o face singur.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Să nu mai dăruiești piese',
+      promesse:
+        'Știi să termini o partidă și să dai mat. Ce te costă acum cele mai multe puncte nu e subtil: o piesă lăsată pe un câmp atacat, și partida se întoarce.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vezi ce e neapărat',
+          pourquoi:
+            'La această treaptă, cele mai multe partide le decide o piesă neapărată, nu o combinație. E singurul reflex care valorează sute de puncte.',
+        },
+        'la-fourchette-de': {
+          titre: 'Furculița calului',
+          pourquoi:
+            'Mutările calului se văd cel mai greu la început, iar el pedepsește cel mai tare. O furculiță decide aici una din trei partide.',
+        },
+        'les-quatre-mats': {
+          titre: 'Cele patru maturi în care se cade',
+          pourquoi:
+            'Al ciobanului, al nebunului, Légal, Shilling: le primești pe toate în primele zece partide fără să înțelegi. Cine le știe le parează fără să se gândească.',
+        },
+        'le-mat-du': {
+          titre: 'Matul pe ultima linie',
+          pourquoi:
+            'Trei pioni în fața regelui după rocadă și un turn care ajunge pe ultima linie. Cel mai frecvent mat, la orice nivel.',
+        },
+        'les-trois-principes': {
+          titre: 'Cele trei principii ale deschiderii',
+          pourquoi:
+            'Fără teorie: un pion în centru, piesele afară, regele în siguranță. Trei idei ajung ca să nu mai fii pierdut la mutarea zece.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Să vezi ce pregătește adversarul',
+      promesse:
+        'Nu mai dăruiești piese. Te frânează faptul că te uiți la mutările tale, nu la ale lui: tacticile cele mai scumpe sunt cele pe care nu le-ai văzut venind.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Legarea',
+          pourquoi:
+            'O piesă din fața regelui nu mai poate muta, și toți o pot ataca. E motivul suferit cel mai des pe la 1000 de puncte, fără să i se știe numele.',
+        },
+        'l-attaque-a': {
+          titre: 'Atacul prin descoperire',
+          pourquoi:
+            'O mutare care deschide linia altei piese: două amenințări deodată. Imposibil de parat dacă nu l-ai văzut niciodată.',
+        },
+        'le-memo-avant': {
+          titre: 'Lista dinaintea fiecărei mutări',
+          pourquoi:
+            'Patru întrebări, zece secunde: ce s-a schimbat, ce atacă, ce las neapărat, ține mutarea mea. E diferența măsurabilă între 1000 și 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matul în două',
+          pourquoi:
+            'Două mutări înainte, forțate. E exercițiul care te învață să calculezi și ajută și în poziții fără mat.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Cele patru greșeli clasice în deschidere',
+          pourquoi:
+            'Dama prea devreme, aceeași piesă de două ori, pionii de margine, rocada uitată. Fiecare obicei costă un tempo pe partidă.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Să joci cu un plan',
+      promesse:
+        'Vezi tactica ambelor tabere. Problema e în altă parte: când nu e nimic de capturat, nu știi ce să faci și aștepți greșeala celuilalt.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Coloanele deschise',
+          pourquoi:
+            'Prima întrebare a unui joc de mijloc liniștit: unde merg turnurile? Răspunsul e aproape mereu același și se citește în structura de pioni.',
         },
         'l-avant-poste': {
           titre: 'Avanpostul',
+          pourquoi:
+            'Un cal pe un câmp pe care niciun pion nu-l poate ataca valorează mai mult decât un turn prost plasat. Prima idee pozițională care schimbă cu adevărat partide.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ce caută deschiderea ta',
+          pourquoi:
+            'Zece mutări de teorie nu ajută dacă la a unsprezecea nu știi ce cauți. Planul are trei fraze de deschidere.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminarea apărătorului',
+          pourquoi:
+            'Tactica în slujba unui plan: iei piesa care ține totul și poziția se prăbușește singură.',
+        },
+        'la-securite-du': {
+          titre: 'Siguranța ambilor regi',
+          pourquoi:
+            'Să știi când ataci regele advers și când al tău e în pericol. Atacurile premature costă mai mult decât cele ratate.',
         },
       },
     },
     technique: {
       nom: 'Să valorifici și să reziști',
+      promesse:
+        'Joci cu planuri și nu te mai lași surprins. Lipsește tehnica: poziții câștigate care se termină remiză și finaluri jucate din instinct.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opoziția',
+          pourquoi:
+            'Ideea fără de care niciun final de pioni nu se câștigă și nu se ține. Se învață într-o lecție și servește toată viața.',
+        },
+        'la-regle-du': {
+          titre: 'Regula pătratului',
+          pourquoi:
+            'Să știi dintr-o privire dacă regele prinde pionul. Înlocuiește un calcul de șase mutări și nu greșește niciodată.',
+        },
+        'les-finales-objectif': {
+          titre: 'Finaluri cu obiectiv anunțat',
+          pourquoi:
+            '3568 de poziții ordonate, cu obiectivul dat (câștigă sau ține remiza) și un computer care se apără cât de bine se poate. Cel mai rentabil antrenament al treptei.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Sacrificiul care se calculează',
+          pourquoi:
+            'Pe la 1600 se ratează mai puține sacrificii decât se joacă proaste. Exercițiul te învață să verifici înainte să dai.',
+        },
+        'le-roi-devient': {
+          titre: 'Regele devine piesă',
+          pourquoi:
+            'În final, regele atacă. Cine rămâne blocat aici îl ascunde din reflex și pierde tempouri la fiecare mutare.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Să previi înainte de a avansa',
+      promesse:
+        'Ai tehnica și planurile. Până la 2200 mai lipsește jocul împotriva ideilor celuilalt, nu doar pentru ale tale, și să nu mai pierzi niciodată o partidă câștigată.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Frigărui și atacuri cu raze X',
+          pourquoi:
+            'Motivele care rămân scumpe și la nivel înalt, fiindcă acționează prin piese și se verifică prost în criză de timp.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Singurul mecanism de câștig în multe finaluri: adversarul e obligat să mute și orice mutare strică totul. Se pregătește, nu se găsește.',
+        },
+        'relire-ses-propres': {
+          titre: 'Recitirea propriilor partide',
+          pourquoi:
+            'Aici lecțiile generale aduc puțin: ce rămâne de corectat e personal și se citește într-un singur loc, partidele tale.',
+        },
+        'les-positions-ou': {
+          titre: 'Poziții în care totul e apărat',
+          pourquoi:
+            'Sacrificiul pozițional și atacul pe termen lung: ce rămâne când nu există tactică. Acolo se câștigă punctele de peste 1900.',
+        },
+      },
     },
   },
 
@@ -3427,6 +3708,16 @@ export const ro: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Cât valorează fiecare piesă',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Matul pe ultima linie',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Piesă prinsă',
@@ -3441,8 +3732,28 @@ export const ro: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Regele devine piesă',
+      },
+      opposition: {
+        title: 'Opoziția',
+      },
+      'regle-du-carre': {
+        title: 'Regula pătratului',
+      },
       'pion-passe': {
         title: 'Pionul liber',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Legarea',
+      },
+      decouverte: {
+        title: 'Atacul prin descoperire',
+      },
+      'elimination-defenseur': {
+        title: 'Eliminarea apărătorului',
       },
     },
   },
