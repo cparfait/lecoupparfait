@@ -785,8 +785,56 @@ export const vi: Traduction = {
 
   confidentialite: {
     title: 'Chính sách quyền riêng tư',
+    intro:
+      'Le Coup Parfait biết gì về bạn, vì sao, trong bao lâu và cách xóa tất cả. Không quảng cáo, không đo lượt truy cập, không bán lại dữ liệu: ở đây không có những thứ đó.',
+    updated: 'Cập nhật: {date}',
+    whoTitle: 'Ai chịu trách nhiệm',
+    who: 'Trang này là một bản cài đặt của Le Coup Parfait, một phần mềm tự do. Trang do quản trị viên vận hành, và chỉ người đó truy cập được máy chủ và cơ sở dữ liệu.',
+    contact: 'Mọi câu hỏi về dữ liệu của bạn: {contact}.',
+    contactUnknown: 'Mọi câu hỏi về dữ liệu của bạn, hãy viết cho quản trị viên của trang này.',
+    withoutAccountTitle: 'Khi không có tài khoản',
+    withoutAccount:
+      'Bạn có thể chơi, học và phân tích mà không cần tài khoản. Khi đó cài đặt và tiến độ nằm trong trình duyệt của bạn: máy chủ không thấy. Chỉ lưu một cookie, cho ngôn ngữ, để thông báo của máy chủ đúng thứ tiếng (một năm).',
+    accountTitle: 'Khi có tài khoản',
+    accountPublic:
+      'Tên người dùng, ảnh đại diện, điểm rating, thống kê và các ván gần đây. Chúng công khai: bảng xếp hạng hoạt động như vậy.',
+    accountPassword: 'Mã băm (hash) của mật khẩu, không bao giờ là chính mật khẩu.',
+    accountGoogle:
+      'Nếu bạn đăng nhập bằng Google: mã định danh tài khoản Google và địa chỉ email nếu đã xác minh. Về phía mình, Google biết bạn đăng nhập vào Le Coup Parfait.',
+    accountEmail: 'Địa chỉ email, nếu bạn cung cấp: chỉ dùng để khôi phục mật khẩu.',
+    accountProgress:
+      'Các ván cờ, tiến độ (bài học, câu đố, sự nghiệp, thử thách trong ngày), phân tích và bài nghiên cứu đã lưu, các tài khoản mà huấn luyện viên theo dõi, bạn bè và lời thách đấu.',
+    accountSessions:
+      'Các phiên đăng nhập, kèm tên trình duyệt để bạn nhận ra thiết bị của mình, và cookie giữ bạn đăng nhập (30 ngày).',
     notificationsTitle: 'Thông báo',
+    notifications:
+      'Nếu bật, thiết bị được đăng ký cùng múi giờ của bạn để lời nhắc hằng ngày đến đúng giờ. Trong trình duyệt, nội dung được mã hóa chỉ cho trình duyệt đó: Google, Mozilla hay Apple chuyển đi mà không đọc được. Trong ứng dụng Android, nội dung đi qua Firebase Cloud Messaging của Google, dịch vụ này đọc được tiêu đề và nội dung, ví dụ “Có người mời bạn chơi”. “Ngừng nhận” xóa đăng ký.',
+    outsideTitle: 'Những gì rời khỏi máy chủ',
+    outsideTablebase:
+      'Tàn cuộc từ bảy quân trở xuống: chỉ thế cờ được gửi đến cơ sở dữ liệu tàn cuộc của Lichess.',
+    outsideImport: 'Nhập các ván cờ: tên người dùng bạn gõ được gửi đến chess.com hoặc Lichess.',
+    outsideLichess:
+      'Chơi trên Lichess, nếu bạn liên kết tài khoản: trình duyệt nói chuyện trực tiếp với Lichess, nơi thấy các ván cờ và địa chỉ IP của bạn. Quyền truy cập nằm trên thiết bị của bạn và không bao giờ đến máy chủ này. “Hủy liên kết” thu hồi quyền đó.',
+    outsideCoach:
+      'Huấn luyện viên, nếu bạn cho theo dõi một tài khoản: tên của bạn trên Chess.com hoặc Lichess được lưu ở đây, và máy chủ của chúng tôi đọc các ván của bạn ở đó đều đặn cho đến khi bạn dừng lại.',
+    outsideAi:
+      'Trợ lý AI, nếu bạn thiết lập: thế cờ hoặc nước đi, phân tích và câu hỏi của bạn được gửi đến nhà cung cấp bạn chọn (OpenAI, Anthropic, Google, Mistral, OVHcloud…), không kèm tên người chơi. Khóa của bạn, nếu cần, đi qua máy chủ này nhưng không được lưu hay ghi vào nhật ký nào. Mô hình cục bộ như Ollama được trình duyệt gọi trực tiếp.',
+    outsideEmail: 'Email khôi phục mật khẩu, gửi đến địa chỉ của bạn.',
+    outsideVoice:
+      'Bộ tổng hợp giọng nói của trình duyệt có thể dùng dịch vụ trực tuyến, tùy hệ thống. Giọng của chính máy chủ ở lại trên máy chủ.',
+    outsideNothingElse:
+      'Không còn gì khác: không phông chữ, tập lệnh hay hình ảnh nào được tải từ trang khác.',
+    chatTitle: 'Trò chuyện trong ván',
+    chat: 'Tin nhắn trong ván trực tiếp chỉ được giữ trong lúc chơi. Nếu bạn báo cáo một tin, tin đó được lưu cùng tên người viết để quản trị viên đọc, và bị xóa chậm nhất sau 90 ngày. Danh sách người bạn chặn nằm trong trình duyệt của bạn.',
+    retentionTitle: 'Trong bao lâu',
+    retention:
+      'Dữ liệu còn lại chừng nào tài khoản còn. Phiên đăng nhập hết hạn sau 30 ngày. Cơ sở dữ liệu được sao lưu mỗi ngày, mỗi bản giữ 14 ngày: vì vậy dữ liệu đã xóa biến mất hoàn toàn sau hai tuần.',
     deleteTitle: 'Xóa tài khoản của bạn',
+    delete:
+      'Bạn có thể xóa tài khoản bất cứ lúc nào, từ hồ sơ hoặc trang riêng, trong ứng dụng và trình duyệt. Mọi thứ chỉ thuộc về bạn đều bị xóa. Các ván cờ, vốn cũng là của đối thủ, được giữ dưới tên ẩn danh, không còn gì chỉ đến bạn.',
+    rightsTitle: 'Quyền của bạn',
+    rights:
+      'Bạn có thể yêu cầu bản sao dữ liệu, sửa hoặc xóa chúng bằng cách viết đến liên hệ ở trên. Nếu không đồng ý, bạn cũng có thể liên hệ cơ quan bảo vệ dữ liệu.',
   },
 
   horsLigne: {

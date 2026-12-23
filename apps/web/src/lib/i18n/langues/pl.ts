@@ -817,8 +817,56 @@ export const pl: Traduction = {
 
   confidentialite: {
     title: 'Polityka prywatności',
+    intro:
+      'Co Le Coup Parfait o tobie wie, dlaczego, jak długo i jak to wszystko usunąć. Bez reklam, bez mierzenia oglądalności, bez odsprzedaży: niczego takiego tu nie ma.',
+    updated: 'Zaktualizowano: {date}',
+    whoTitle: 'Kto odpowiada',
+    who: 'Ta strona to instancja Le Coup Parfait, wolnego oprogramowania. Prowadzi ją administrator i tylko on ma dostęp do serwera i jego bazy danych.',
+    contact: 'W sprawie swoich danych pisz: {contact}.',
+    contactUnknown: 'W sprawie swoich danych napisz do administratora tej instancji.',
+    withoutAccountTitle: 'Bez konta',
+    withoutAccount:
+      'Możesz grać, uczyć się i analizować bez konta. Ustawienia i postępy zostają wtedy w twojej przeglądarce: serwer ich nie widzi. Zapisywane jest jedno ciasteczko, dla języka, aby komunikaty serwera były we właściwym (rok).',
+    accountTitle: 'Z kontem',
+    accountPublic:
+      'Nazwa użytkownika, awatar, rankingi, statystyki i ostatnie partie. Są publiczne: tak działa ranking graczy.',
+    accountPassword: 'Skrót hasła, nigdy samo hasło.',
+    accountGoogle:
+      'Jeśli logujesz się przez Google: identyfikator konta Google i, jeśli jest potwierdzony, adres e-mail. Google wie z kolei, że logujesz się do Le Coup Parfait.',
+    accountEmail: 'Adres e-mail, jeśli go podasz: służy tylko do odzyskania hasła.',
+    accountProgress:
+      'Twoje partie, postępy (lekcje, zadania, kariera, wyzwanie dnia), zapisane analizy i studia, konta śledzone przez trenera, znajomi i wyzwania.',
+    accountSessions:
+      'Twoje sesje z nazwą przeglądarki, by dało się rozpoznać urządzenia, oraz ciasteczko podtrzymujące zalogowanie (30 dni).',
     notificationsTitle: 'Powiadomienia',
+    notifications:
+      'Jeśli je włączysz, urządzenie zostaje zarejestrowane z twoją strefą czasową, aby codzienne przypomnienie przychodziło o właściwej porze. W przeglądarce treść jest zaszyfrowana tylko dla niej: Google, Mozilla lub Apple przekazują ją, nie mogąc jej odczytać. W aplikacji Android przechodzi przez Firebase Cloud Messaging firmy Google, które może odczytać tytuł i tekst, na przykład „Ktoś zaprasza cię do gry”. „Nie odbieraj więcej” usuwa rejestrację.',
+    outsideTitle: 'Co opuszcza serwer',
+    outsideTablebase:
+      'Końcówki z najwyżej siedmioma figurami: do tablic końcówek Lichess trafia tylko pozycja.',
+    outsideImport: 'Import partii: wpisana nazwa użytkownika trafia do chess.com lub Lichess.',
+    outsideLichess:
+      'Gra na Lichess, jeśli połączysz konto: przeglądarka rozmawia bezpośrednio z Lichess, które widzi twoje partie i adres IP. Upoważnienie zostaje na twoim urządzeniu i nigdy nie trafia na ten serwer. „Odłącz” je cofa.',
+    outsideCoach:
+      'Trener, jeśli pozwolisz mu śledzić konto: twoja nazwa z Chess.com lub Lichess jest tu przechowywana, a nasz serwer regularnie czyta tam twoje partie, dopóki tego nie zatrzymasz.',
+    outsideAi:
+      'Asystent AI, jeśli go skonfigurujesz: pozycja lub ruchy, analiza i twoje pytanie trafiają do wybranego dostawcy (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez nazw graczy. Klucz, jeśli jest potrzebny, przechodzi przez ten serwer, który go nie przechowuje ani nie zapisuje w żadnym dzienniku. Model lokalny, jak Ollama, wywołuje bezpośrednio przeglądarka.',
+    outsideEmail: 'E-maile do odzyskania hasła, wysyłane na twój adres.',
+    outsideVoice:
+      'Synteza mowy w przeglądarce może, zależnie od systemu, korzystać z usługi online. Własny głos serwera zostaje na serwerze.',
+    outsideNothingElse:
+      'Nic więcej: żadna czcionka, skrypt ani obraz nie są ładowane z innej strony.',
+    chatTitle: 'Czat w partiach',
+    chat: 'Wiadomości z partii na żywo są przechowywane tylko w czasie jej trwania. Zgłoszona wiadomość zostaje zapisana z nazwą autora, aby administrator mógł ją przeczytać, i usunięta najpóźniej po 90 dniach. Zablokowani gracze zostają w twojej przeglądarce.',
+    retentionTitle: 'Jak długo',
+    retention:
+      'Dane pozostają, dopóki istnieje konto. Sesje wygasają po 30 dniach. Kopia bazy powstaje codziennie i jest trzymana 14 dni: usunięte dane znikają więc całkowicie po dwóch tygodniach.',
     deleteTitle: 'Usuń swoje konto',
+    delete:
+      'Konto możesz usunąć w każdej chwili, z profilu lub z osobnej strony, w aplikacji i w przeglądarce. Wszystko, co należy tylko do ciebie, zostaje skasowane. Partie, które należą też do rywali, pozostają pod anonimową nazwą, bez niczego, co wskazuje na ciebie.',
+    rightsTitle: 'Twoje prawa',
+    rights:
+      'Możesz poprosić o kopię swoich danych, ich poprawienie lub usunięcie, pisząc na podany wyżej kontakt. W razie sporu możesz też zwrócić się do organu ochrony danych.',
   },
 
   horsLigne: {

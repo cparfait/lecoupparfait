@@ -781,8 +781,58 @@ export const is: Traduction = {
 
   confidentialite: {
     title: 'Persónuverndarstefna',
+    intro:
+      'Hvað Le Coup Parfait veit um þig, hvers vegna, hve lengi og hvernig öllu er eytt. Engar auglýsingar, engar mælingar á heimsóknum, engin endursala: ekkert af þessu er hér.',
+    updated: 'Uppfært: {date}',
+    whoTitle: 'Hver ber ábyrgð',
+    who: 'Þessi vefur er uppsetning á Le Coup Parfait, sem er frjáls hugbúnaður. Umsjónaraðili hans rekur hann og hefur einn aðgang að þjóninum og gagnagrunninum.',
+    contact: 'Spurningar um gögnin þín: {contact}.',
+    contactUnknown: 'Ef þú hefur spurningar um gögnin þín skaltu skrifa umsjónaraðila þessa vefs.',
+    withoutAccountTitle: 'Án aðgangs',
+    withoutAccount:
+      'Þú getur teflt, lært og greint án aðgangs. Stillingar og framfarir eru þá í vafranum þínum: þjónninn sér þær ekki. Ein vefkaka er vistuð, fyrir tungumálið, svo skilaboð þjónsins séu á réttu máli (eitt ár).',
+    accountTitle: 'Með aðgangi',
+    accountPublic:
+      'Notandanafn, auðkennismynd, stig, tölfræði og nýlegar skákir. Þetta er opinbert: þannig virkar stigalisti.',
+    accountPassword: 'Tætigildi (hash) lykilorðsins, aldrei lykilorðið sjálft.',
+    accountGoogle:
+      'Ef þú skráir þig inn með Google: auðkenni Google-reikningsins og netfangið ef það er staðfest. Google fær á móti að vita að þú skráir þig inn á Le Coup Parfait.',
+    accountEmail:
+      'Netfangið þitt ef þú gefur það upp: það er aðeins notað til að endurheimta lykilorðið.',
+    accountProgress:
+      'Skákirnar þínar, framfarir (kennslustundir, þrautir, ferill, áskorun dagsins), vistaðar greiningar og rannsóknir, reikningar sem þjálfarinn fylgist með, vinir þínir og áskoranir.',
+    accountSessions:
+      'Innskráningar þínar með nafni vafrans svo þú þekkir tækin þín, og vefkakan sem heldur þér inni (30 dagar).',
     notificationsTitle: 'Tilkynningar',
+    notifications:
+      'Ef þú kveikir á þeim er tækið skráð með tímabeltinu þínu svo daglega áminningin berist á réttum tíma. Í vafra er innihaldið dulkóðað fyrir hann einan: Google, Mozilla eða Apple koma því áfram án þess að geta lesið það. Í Android-forritinu fer það um Firebase Cloud Messaging frá Google, sem getur lesið titil og texta, til dæmis „Einhver býður þér í skák“. „Hætta að fá þær“ eyðir skráningunni.',
+    outsideTitle: 'Hvað fer út af þjóninum',
+    outsideTablebase:
+      'Endatöfl með sjö mönnum eða færri: aðeins staðan er send í endataflagrunna Lichess.',
+    outsideImport:
+      'Að flytja inn skákir: notandanafnið sem þú slærð inn er sent til chess.com eða Lichess.',
+    outsideLichess:
+      'Að tefla á Lichess ef þú tengir reikninginn: vafrinn talar beint við Lichess, sem sér skákirnar þínar og IP-töluna. Heimildin er áfram í tækinu þínu og berst aldrei þessum þjóni. „Aftengja“ afturkallar hana.',
+    outsideCoach:
+      'Þjálfarinn ef þú leyfir honum að fylgjast með reikningi: notandanafn þitt á Chess.com eða Lichess er geymt hér og þjónninn okkar les skákirnar þínar þar reglulega þar til þú stöðvar það.',
+    outsideAi:
+      'Gervigreindaraðstoðin ef þú setur hana upp: staðan eða leikirnir, greiningin og spurningin fara til þess þjónustuaðila sem þú velur (OpenAI, Anthropic, Google, Mistral, OVHcloud…), án nafna skákmanna. Lykillinn þinn, ef hans er þörf, fer um þennan þjón sem hvorki geymir hann né skrifar í skrá. Vafrinn kallar beint á staðbundið líkan eins og Ollama.',
+    outsideEmail: 'Tölvupóstur til að endurheimta lykilorð, á netfangið þitt.',
+    outsideVoice:
+      'Talgerving vafrans getur notað netþjónustu, eftir kerfinu þínu. Eigin rödd þjónsins er áfram á þjóninum.',
+    outsideNothingElse:
+      'Ekkert annað: ekkert letur, engin skrifta og engin mynd er sótt af öðrum vef.',
+    chatTitle: 'Spjallið í skákum',
+    chat: 'Skilaboð í lifandi skák eru aðeins geymd á meðan á henni stendur. Ef þú tilkynnir skilaboð eru þau vistuð með notandanafni höfundar svo umsjónaraðilinn geti lesið þau, og þeim eytt eftir í mesta lagi 90 daga. Þeir sem þú lokar á eru geymdir í vafranum þínum.',
+    retentionTitle: 'Hve lengi',
+    retention:
+      'Gögnin eru geymd á meðan aðgangurinn er til. Innskráningar renna út eftir 30 daga. Gagnagrunnurinn er afritaður daglega og hvert afrit geymt í 14 daga: eydd gögn eru því alveg horfin eftir tvær vikur.',
     deleteTitle: 'Eyða aðganginum þínum',
+    delete:
+      'Þú getur eytt aðganginum hvenær sem er, í prófílnum eða á sérstakri síðu, í forritinu og í vafranum. Öllu sem er aðeins þitt er eytt. Skákirnar þínar, sem andstæðingarnir eiga líka, standa áfram undir nafnlausu heiti og ekkert bendir á þig.',
+    rightsTitle: 'Réttindi þín',
+    rights:
+      'Þú getur beðið um afrit af gögnunum þínum, leiðréttingu eða eyðingu með því að skrifa á tengiliðinn hér að ofan. Ef þú ert ósammála geturðu líka leitað til persónuverndar.',
   },
 
   horsLigne: {

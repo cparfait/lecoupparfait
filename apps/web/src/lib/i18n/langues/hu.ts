@@ -816,8 +816,58 @@ export const hu: Traduction = {
 
   confidentialite: {
     title: 'Adatvédelmi szabályzat',
+    intro:
+      'Mit tud rólad a Le Coup Parfait, miért, meddig, és hogyan törölhető minden. Nincs hirdetés, nincs látogatottságmérés, nincs továbbadás: ilyesmi itt nem létezik.',
+    updated: 'Frissítve: {date}',
+    whoTitle: 'Ki a felelős',
+    who: 'Ez az oldal a Le Coup Parfait nevű szabad szoftver egy példánya. Az üzemeltetője működteti, és csak ő fér hozzá a szerverhez és az adatbázishoz.',
+    contact: 'Az adataiddal kapcsolatos bármely kérdésben: {contact}.',
+    contactUnknown:
+      'Az adataiddal kapcsolatos bármely kérdésben írj ennek a példánynak az üzemeltetőjének.',
+    withoutAccountTitle: 'Fiók nélkül',
+    withoutAccount:
+      'Fiók nélkül is játszhatsz, tanulhatsz és elemezhetsz. A beállításaid és a haladásod ilyenkor a böngésződben maradnak: a szerver nem látja őket. Egyetlen süti kerül mentésre, a nyelvhez, hogy a szerver üzenetei a megfelelőn szóljanak (egy év).',
+    accountTitle: 'Fiókkal',
+    accountPublic:
+      'A felhasználóneved, az avatárod, a pontszámaid, a statisztikáid és a legutóbbi játszmáid. Nyilvánosak: így működik egy ranglista.',
+    accountPassword: 'A jelszavad lenyomata (hash), soha nem maga a jelszó.',
+    accountGoogle:
+      'Ha Google-lel lépsz be: a Google-fiókod azonosítója és, ha igazolt, az e-mail-címed. A Google pedig megtudja, hogy belépsz a Le Coup Parfait-ra.',
+    accountEmail: 'Az e-mail-címed, ha megadod: csak a jelszó visszaállítására szolgál.',
+    accountProgress:
+      'A játszmáid, a haladásod (leckék, feladványok, karrier, napi kihívás), a mentett elemzéseid és tanulmányaid, az edződ által követett fiókok, a barátaid és a kihívásaid.',
+    accountSessions:
+      'A munkameneteid a böngésző nevével, hogy felismerd az eszközeidet, és a süti, amely bejelentkezve tart (30 nap).',
     notificationsTitle: 'Értesítések',
+    notifications:
+      'Ha bekapcsolod őket, az eszköz az időzónáddal együtt kerül regisztrálásra, hogy a napi emlékeztető jókor érkezzen. Böngészőben a tartalom csak annak a böngészőnek van titkosítva: a Google, a Mozilla vagy az Apple úgy továbbítja, hogy nem tudja elolvasni. Az Android-alkalmazásban a Google Firebase Cloud Messaging szolgáltatásán megy át, amely olvashatja a címet és a szöveget, például: „Valaki játszani hív”. A(z) „Ne kapjak többet” törli a regisztrációt.',
+    outsideTitle: 'Mi hagyja el a szervert',
+    outsideTablebase:
+      'Legfeljebb hét bábos végjátékok: csak az állás megy a Lichess végjáték-adatbázisaihoz.',
+    outsideImport:
+      'Játszmáid importálása: a beírt felhasználónév a chess.com-hoz vagy a Lichesshez kerül.',
+    outsideLichess:
+      'Játék a Lichessen, ha összekapcsolod a fiókod: a böngésződ közvetlenül a Lichess-szel beszél, amely látja a játszmáidat és az IP-címedet. Az engedély az eszközödön marad, és soha nem jut el erre a szerverre. A(z) „Leválasztás” visszavonja.',
+    outsideCoach:
+      'Az edződ, ha engeded, hogy kövessen egy fiókot: a Chess.com- vagy Lichess-felhasználóneved itt tárolódik, és a szerverünk rendszeresen olvassa ott a játszmáidat, amíg le nem állítod.',
+    outsideAi:
+      'Az MI-asszisztens, ha beállítod: az állás vagy a lépések, az elemzés és a kérdésed a választott szolgáltatóhoz megy (OpenAI, Anthropic, Google, Mistral, OVHcloud…), a játékosok neve nélkül. A kulcsod, ha kell, ezen a szerveren halad át, amely nem tárolja, és semmilyen naplóba nem írja be. Helyi modellt, például az Ollamát, közvetlenül a böngésződ hívja.',
+    outsideEmail: 'A jelszó-visszaállító e-mailek, a címedre.',
+    outsideVoice:
+      'A böngésződ beszédszintézise a rendszertől függően online szolgáltatást használhat. A szerver saját hangja a szerveren marad.',
+    outsideNothingElse:
+      'Semmi más: sem betűtípus, sem szkript, sem kép nem töltődik be más oldalról.',
+    chatTitle: 'Csevegés a játszmákban',
+    chat: 'Az élő játszma üzenetei csak a játszma idejére maradnak meg. Ha jelentesz egyet, a szerzője felhasználónevével együtt mentésre kerül, hogy az üzemeltető elolvashassa, majd legkésőbb 90 nap múlva törlődik. A letiltott játékosok listája a böngésződben marad.',
+    retentionTitle: 'Meddig',
+    retention:
+      'Az adataid addig maradnak, amíg a fiókod létezik. A munkamenetek 30 nap után lejárnak. Az adatbázisról naponta készül mentés, amely 14 napig marad meg: a törölt adatok tehát két hét után teljesen eltűnnek.',
     deleteTitle: 'Fiók törlése',
+    delete:
+      'A fiókodat bármikor törölheted, a profilodból vagy a külön oldalról, az alkalmazásban és a böngészőben is. Minden törlődik, ami csak a tiéd. A játszmáid, amelyek az ellenfeleidé is, névtelenül maradnak meg, semmi nem utal rád.',
+    rightsTitle: 'A jogaid',
+    rights:
+      'A fenti elérhetőségen kérheted az adataid másolatát, javítását vagy törlését. Ha nem értesz egyet, az adatvédelmi hatósághoz is fordulhatsz.',
   },
 
   horsLigne: {

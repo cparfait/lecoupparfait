@@ -781,8 +781,57 @@ export const lv: Traduction = {
 
   confidentialite: {
     title: 'Privātuma politika',
+    intro:
+      'Ko Le Coup Parfait par tevi zina, kāpēc, cik ilgi un kā visu izdzēst. Bez reklāmām, bez apmeklējuma mērīšanas, bez datu pārdošanas: nekā tāda šeit nav.',
+    updated: 'Atjaunināts: {date}',
+    whoTitle: 'Kas ir atbildīgs',
+    who: 'Šī vietne ir Le Coup Parfait instalācija. Tā ir brīva programmatūra. To uztur vietnes administrators, un tikai viņam ir piekļuve serverim un datubāzei.',
+    contact: 'Jautājumiem par taviem datiem: {contact}.',
+    contactUnknown: 'Ja ir jautājumi par taviem datiem, raksti šīs vietnes administratoram.',
+    withoutAccountTitle: 'Bez konta',
+    withoutAccount:
+      'Vari spēlēt, mācīties un analizēt bez konta. Iestatījumi un progress tad paliek tavā pārlūkā: serveris tos neredz. Tiek saglabāta viena sīkdatne, valodai, lai servera ziņojumi būtu pareizajā (viens gads).',
+    accountTitle: 'Ar kontu',
+    accountPublic:
+      'Tavs lietotājvārds, avatars, reitingi, statistika un pēdējās partijas. Tie ir publiski: tā darbojas rangs.',
+    accountPassword: 'Tavas paroles jaucējvērtība (hash), nekad pati parole.',
+    accountGoogle:
+      'Ja ienāc ar Google: tava Google konta identifikators un, ja tā ir apstiprināta, e-pasta adrese. Google savukārt uzzina, ka ienāc Le Coup Parfait.',
+    accountEmail: 'Tava e-pasta adrese, ja to norādi: tā vajadzīga tikai paroles atjaunošanai.',
+    accountProgress:
+      'Tavas partijas, progress (nodarbības, uzdevumi, karjera, dienas izaicinājums), saglabātās analīzes un studijas, konti, kuriem seko tavs treneris, draugi un izaicinājumi.',
+    accountSessions:
+      'Tavas sesijas ar pārlūka nosaukumu, lai atpazītu savas ierīces, un sīkdatne, kas uztur pieteikšanos (30 dienas).',
     notificationsTitle: 'Paziņojumi',
+    notifications:
+      'Ja tos ieslēdz, ierīce tiek reģistrēta ar tavu laika joslu, lai ikdienas atgādinājums pienāktu laikā. Pārlūkā saturs ir šifrēts tikai tam: Google, Mozilla vai Apple to nodod, nevarot izlasīt. Android lietotnē tas iet caur Google Firebase Cloud Messaging, kas var izlasīt virsrakstu un tekstu, piemēram, „Kāds aicina tevi uz partiju”. „Vairs nesaņemt” izdzēš reģistrāciju.',
+    outsideTitle: 'Kas atstāj serveri',
+    outsideTablebase:
+      'Galotnes ar ne vairāk kā septiņām figūrām: uz Lichess galotņu datubāzēm tiek sūtīta tikai pozīcija.',
+    outsideImport:
+      'Partiju importēšana: ievadītais lietotājvārds tiek sūtīts uz chess.com vai Lichess.',
+    outsideLichess:
+      'Spēle Lichess vietnē, ja piesaisti kontu: tavs pārlūks sazinās tieši ar Lichess, kas redz tavas partijas un IP adresi. Atļauja paliek tavā ierīcē un nekad nenonāk šajā serverī. „Atsaistīt” to atsauc.',
+    outsideCoach:
+      'Tavs treneris, ja ļauj tam sekot kontam: tavs Chess.com vai Lichess lietotājvārds glabājas šeit, un mūsu serveris tur regulāri lasa tavas partijas, līdz to aptur.',
+    outsideAi:
+      'MI palīgs, ja to iestati: pozīcija vai gājieni, analīze un tavs jautājums tiek sūtīti izvēlētajam pakalpojumam (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez spēlētāju vārdiem. Atslēga, ja tā vajadzīga, iet caur šo serveri, kas to neglabā un neieraksta nevienā žurnālā. Vietējo modeli, piemēram, Ollama, tavs pārlūks izsauc tieši.',
+    outsideEmail: 'Paroles atjaunošanas vēstules uz tavu adresi.',
+    outsideVoice:
+      'Pārlūka runas sintēze atkarībā no sistēmas var izmantot tiešsaistes pakalpojumu. Paša servera balss paliek serverī.',
+    outsideNothingElse:
+      'Nekas cits: neviens fonts, skripts vai attēls netiek ielādēts no citas vietnes.',
+    chatTitle: 'Tērzēšana partijās',
+    chat: 'Tiešsaistes partijas ziņojumi glabājas tikai tās laikā. Ja par kādu ziņo, tas tiek saglabāts ar autora lietotājvārdu, lai administrators varētu to izlasīt, un tiek dzēsts vēlākais pēc 90 dienām. Bloķētie spēlētāji paliek tavā pārlūkā.',
+    retentionTitle: 'Cik ilgi',
+    retention:
+      'Dati paliek, kamēr pastāv konts. Sesijas beidzas pēc 30 dienām. Datubāzei katru dienu veido rezerves kopiju, un katru glabā 14 dienas: izdzēstie dati pilnībā pazūd pēc divām nedēļām.',
     deleteTitle: 'Dzēst savu kontu',
+    delete:
+      'Kontu vari dzēst jebkurā laikā, no profila vai īpašās lapas, lietotnē un pārlūkā. Tiek dzēsts viss, kas ir tikai tavs. Partijas, kas pieder arī pretiniekiem, paliek ar anonīmu vārdu, un nekas tajās uz tevi nenorāda.',
+    rightsTitle: 'Tavas tiesības',
+    rights:
+      'Vari lūgt savu datu kopiju, labošanu vai dzēšanu, rakstot uz iepriekš norādīto kontaktu. Ja nepiekrīti, vari vērsties arī datu aizsardzības iestādē.',
   },
 
   horsLigne: {

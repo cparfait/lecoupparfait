@@ -789,8 +789,58 @@ export const fi: Traduction = {
 
   confidentialite: {
     title: 'Tietosuojakäytäntö',
+    intro:
+      'Mitä Le Coup Parfait tietää sinusta, miksi, kuinka kauan ja miten poistat kaiken. Ei mainoksia, ei kävijäseurantaa, ei tietojen myyntiä: mitään niistä ei täällä ole.',
+    updated: 'Päivitetty: {date}',
+    whoTitle: 'Kuka vastaa',
+    who: 'Tämä sivusto on Le Coup Parfait -ohjelman asennus. Ohjelma on vapaa. Sivustoa pitää sen ylläpitäjä, ja vain hänellä on pääsy palvelimeen ja tietokantaan.',
+    contact: 'Kysymykset tiedoistasi: {contact}.',
+    contactUnknown: 'Jos sinulla on kysyttävää tiedoistasi, kirjoita tämän sivuston ylläpitäjälle.',
+    withoutAccountTitle: 'Ilman tiliä',
+    withoutAccount:
+      'Voit pelata, oppia ja analysoida ilman tiliä. Asetukset ja edistyminen jäävät silloin selaimeesi: palvelin ei näe niitä. Vain yksi eväste tallennetaan, kieltä varten, jotta palvelimen viestit tulevat oikealla kielellä (vuosi).',
+    accountTitle: 'Tilin kanssa',
+    accountPublic:
+      'Käyttäjänimesi, avatarisi, vahvuuslukusi, tilastosi ja viimeisimmät pelisi. Ne ovat julkisia: niin ranking toimii.',
+    accountPassword: 'Salasanasi tiiviste (hash), ei koskaan itse salasanaa.',
+    accountGoogle:
+      'Jos kirjaudut Googlella: Google-tilisi tunniste ja sähköpostiosoitteesi, jos se on vahvistettu. Google puolestaan saa tietää, että kirjaudut Le Coup Parfaitiin.',
+    accountEmail:
+      'Sähköpostiosoitteesi, jos annat sen: sitä käytetään vain salasanan palauttamiseen.',
+    accountProgress:
+      'Pelisi, edistymisesi (oppitunnit, tehtävät, ura, päivän haaste), tallennetut analyysit ja tutkielmat, valmentajasi seuraamat tilit, ystäväsi ja haasteesi.',
+    accountSessions:
+      'Istuntosi selaimen nimen kanssa, jotta tunnistat laitteesi, ja eväste, joka pitää sinut kirjautuneena (30 päivää).',
     notificationsTitle: 'Ilmoitukset',
+    notifications:
+      'Jos otat ne käyttöön, laite rekisteröidään aikavyöhykkeesi kanssa, jotta päivittäinen muistutus tulee oikeaan aikaan. Selaimessa sisältö on salattu vain sille: Google, Mozilla tai Apple välittää sen voimatta lukea sitä. Android-sovelluksessa se kulkee Googlen Firebase Cloud Messagingin kautta, joka voi lukea otsikon ja tekstin, esimerkiksi ”Joku kutsuu sinut pelaamaan”. ”Lopeta ilmoitukset” poistaa rekisteröinnin.',
+    outsideTitle: 'Mitä palvelimelta lähtee',
+    outsideTablebase:
+      'Enintään seitsemän nappulan loppupelit: vain asema lähetetään Lichessin loppupelitietokantoihin.',
+    outsideImport:
+      'Peliesi tuonti: kirjoittamasi käyttäjänimi lähetetään chess.comiin tai Lichessiin.',
+    outsideLichess:
+      'Pelaaminen Lichessissä, jos yhdistät tilisi: selaimesi on suoraan yhteydessä Lichessiin, joka näkee pelisi ja IP-osoitteesi. Lupa pysyy laitteellasi eikä koskaan päädy tälle palvelimelle. ”Katkaise yhteys” peruu sen.',
+    outsideCoach:
+      'Valmentajasi, jos annat sen seurata tiliä: Chess.com- tai Lichess-käyttäjänimesi säilytetään täällä, ja palvelimemme lukee pelisi sieltä säännöllisesti, kunnes lopetat sen.',
+    outsideAi:
+      'Tekoälyavustaja, jos otat sen käyttöön: asema tai siirrot, analyysi ja kysymyksesi menevät valitsemallesi palveluntarjoajalle (OpenAI, Anthropic, Google, Mistral, OVHcloud…) ilman pelaajien nimiä. Avaimesi, jos sitä tarvitaan, kulkee tämän palvelimen kautta, mutta sitä ei tallenneta eikä kirjata lokiin. Paikallista mallia, kuten Ollamaa, selaimesi kutsuu suoraan.',
+    outsideEmail: 'Salasanan palautusviestit osoitteeseesi.',
+    outsideVoice:
+      'Selaimesi puhesynteesi voi järjestelmästä riippuen käyttää verkkopalvelua. Palvelimen oma ääni pysyy palvelimella.',
+    outsideNothingElse:
+      'Ei muuta: yhtään fonttia, skriptiä tai kuvaa ei ladata toiselta sivustolta.',
+    chatTitle: 'Pelien keskustelu',
+    chat: 'Reaaliaikaisen pelin viestit säilyvät vain pelin ajan. Jos ilmoitat viestistä, se tallennetaan kirjoittajan käyttäjänimen kanssa ylläpitäjän luettavaksi ja poistetaan viimeistään 90 päivän kuluttua. Estämäsi pelaajat jäävät selaimeesi.',
+    retentionTitle: 'Kuinka kauan',
+    retention:
+      'Tietosi säilyvät niin kauan kuin tilisi on olemassa. Istunnot vanhenevat 30 päivässä. Tietokanta varmuuskopioidaan joka päivä, ja kukin kopio säilytetään 14 päivää: poistetut tiedot katoavat siis kokonaan kahdessa viikossa.',
     deleteTitle: 'Poista tilisi',
+    delete:
+      'Voit poistaa tilisi milloin tahansa profiilistasi tai erilliseltä sivulta, sovelluksessa ja selaimessa. Kaikki, mikä on vain sinun, poistetaan. Pelisi, jotka ovat myös vastustajiesi, jäävät nimettöminä, eikä mikään niissä viittaa sinuun.',
+    rightsTitle: 'Oikeutesi',
+    rights:
+      'Voit pyytää kopion tiedoistasi tai niiden oikaisua tai poistoa kirjoittamalla yllä olevaan yhteystietoon. Jos olet eri mieltä, voit kääntyä myös tietosuojaviranomaisen puoleen.',
   },
 
   horsLigne: {

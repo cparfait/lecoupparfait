@@ -782,8 +782,57 @@ export const et: Traduction = {
 
   confidentialite: {
     title: 'Privaatsuspoliitika',
+    intro:
+      'Mida Le Coup Parfait sinu kohta teab, miks, kui kaua ja kuidas kõik kustutada. Ei reklaame, ei külastajate mõõtmist, ei andmete müüki: midagi sellist siin ei ole.',
+    updated: 'Uuendatud: {date}',
+    whoTitle: 'Kes vastutab',
+    who: 'See sait on Le Coup Parfait paigaldus. Programm on vaba tarkvara. Saiti peab selle haldur ja ainult temal on ligipääs serverile ja andmebaasile.',
+    contact: 'Küsimused sinu andmete kohta: {contact}.',
+    contactUnknown: 'Kui sul on oma andmete kohta küsimusi, kirjuta selle saidi haldurile.',
+    withoutAccountTitle: 'Ilma kontota',
+    withoutAccount:
+      'Saad mängida, õppida ja analüüsida ilma kontota. Seaded ja edenemine jäävad siis sinu brauserisse: server neid ei näe. Salvestatakse üks küpsis, keele jaoks, et serveri teated oleksid õiges keeles (üks aasta).',
+    accountTitle: 'Kontoga',
+    accountPublic:
+      'Sinu kasutajanimi, avatar, reitingud, statistika ja viimased partiid. Need on avalikud: nii edetabel töötab.',
+    accountPassword: 'Sinu parooli räsi (hash), mitte kunagi parool ise.',
+    accountGoogle:
+      "Kui logid sisse Google'iga: sinu Google'i konto tunnus ja e-posti aadress, kui see on kinnitatud. Google saab omakorda teada, et logid Le Coup Parfaiti sisse.",
+    accountEmail:
+      'Sinu e-posti aadress, kui selle annad: seda kasutatakse ainult parooli taastamiseks.',
+    accountProgress:
+      'Sinu partiid, edenemine (õppetunnid, ülesanded, karjäär, päeva väljakutse), salvestatud analüüsid ja uuringud, treeneri jälgitavad kontod, sõbrad ja väljakutsed.',
+    accountSessions:
+      'Sinu seansid koos brauseri nimega, et oma seadmed ära tunneksid, ja küpsis, mis hoiab sind sisse logituna (30 päeva).',
     notificationsTitle: 'Teavitused',
+    notifications:
+      "Kui need sisse lülitad, registreeritakse seade koos sinu ajavööndiga, et igapäevane meeldetuletus tuleks õigel ajal. Brauseris on sisu krüpteeritud ainult selle jaoks: Google, Mozilla või Apple edastab selle, suutmata seda lugeda. Androidi rakenduses liigub see läbi Google'i Firebase Cloud Messagingu, mis saab lugeda pealkirja ja teksti, näiteks „Keegi kutsub sind mängima“. „Lõpeta teavitused“ kustutab registreeringu.",
+    outsideTitle: 'Mis serverist lahkub',
+    outsideTablebase:
+      'Kuni seitsme malendiga lõppmängud: Lichessi lõppmängutabelitesse saadetakse ainult seis.',
+    outsideImport: 'Partiide import: sisestatud kasutajanimi saadetakse chess.com-i või Lichessi.',
+    outsideLichess:
+      'Mängimine Lichessis, kui konto seod: sinu brauser suhtleb otse Lichessiga, mis näeb sinu partiisid ja IP-aadressi. Luba jääb sinu seadmesse ega jõua kunagi sellesse serverisse. „Katkesta seos“ tühistab selle.',
+    outsideCoach:
+      'Sinu treener, kui lased tal kontot jälgida: sinu Chess.com-i või Lichessi kasutajanimi hoitakse siin ja meie server loeb seal regulaarselt sinu partiisid, kuni selle peatad.',
+    outsideAi:
+      'Tehisaru abiline, kui selle seadistad: seis või käigud, analüüs ja sinu küsimus lähevad valitud teenusepakkujale (OpenAI, Anthropic, Google, Mistral, OVHcloud…) ilma mängijate nimedeta. Sinu võti, kui seda on vaja, liigub läbi selle serveri, mis seda ei salvesta ega kirjuta ühtegi logisse. Kohalikku mudelit, näiteks Ollamat, kutsub sinu brauser otse.',
+    outsideEmail: 'Parooli taastamise kirjad sinu aadressile.',
+    outsideVoice:
+      'Brauseri kõnesüntees võib süsteemist olenevalt kasutada veebiteenust. Serveri enda hääl jääb serverisse.',
+    outsideNothingElse:
+      'Ei midagi muud: ühtegi fonti, skripti ega pilti ei laadita teiselt saidilt.',
+    chatTitle: 'Vestlus partiides',
+    chat: 'Reaalajas partii sõnumeid hoitakse ainult partii ajal. Kui mõnest teatad, salvestatakse see koos autori kasutajanimega, et haldur saaks seda lugeda, ja kustutatakse hiljemalt 90 päeva pärast. Blokeeritud mängijad jäävad sinu brauserisse.',
+    retentionTitle: 'Kui kaua',
+    retention:
+      'Andmed püsivad seni, kuni konto on olemas. Seansid aeguvad 30 päevaga. Andmebaas varundatakse iga päev ja iga koopiat hoitakse 14 päeva: kustutatud andmed kaovad seega lõplikult kahe nädalaga.',
     deleteTitle: 'Kustuta oma konto',
+    delete:
+      'Saad konto igal ajal kustutada, oma profiililt või eraldi lehelt, rakenduses ja brauseris. Kustutatakse kõik, mis on ainult sinu. Partiid, mis kuuluvad ka vastastele, jäävad anonüümse nime alla ja miski neis ei viita sulle.',
+    rightsTitle: 'Sinu õigused',
+    rights:
+      'Võid küsida oma andmete koopiat, parandamist või kustutamist, kirjutades ülaltoodud kontaktile. Kui sa ei nõustu, võid pöörduda ka andmekaitseasutuse poole.',
   },
 
   horsLigne: {

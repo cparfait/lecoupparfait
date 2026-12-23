@@ -813,8 +813,59 @@ export const sv: Traduction = {
 
   confidentialite: {
     title: 'Integritetspolicy',
+    intro:
+      'Vad Le Coup Parfait vet om dig, varför, hur länge och hur du raderar allt. Inga annonser, ingen besöksmätning, ingen vidareförsäljning: inget sådant finns här.',
+    updated: 'Uppdaterad: {date}',
+    whoTitle: 'Vem som ansvarar',
+    who: 'Den här webbplatsen är en installation av Le Coup Parfait, en fri programvara. Den drivs av sin administratör, den enda med tillgång till servern och databasen.',
+    contact: 'För alla frågor om dina uppgifter: {contact}.',
+    contactUnknown:
+      'För alla frågor om dina uppgifter, skriv till administratören för den här installationen.',
+    withoutAccountTitle: 'Utan konto',
+    withoutAccount:
+      'Du kan spela, lära dig och analysera utan konto. Inställningar och framsteg stannar då i din webbläsare: servern ser dem inte. En enda kaka sparas, för språket, så att serverns meddelanden kommer på rätt språk (ett år).',
+    accountTitle: 'Med konto',
+    accountPublic:
+      'Ditt användarnamn, din avatar, dina rankingtal, din statistik och dina senaste partier. De är offentliga: så fungerar en topplista.',
+    accountPassword: 'En hash av ditt lösenord, aldrig själva lösenordet.',
+    accountGoogle:
+      'Om du loggar in med Google: ditt Google-kontos id och, om den är bekräftad, din e-postadress. Google får i sin tur veta att du loggar in på Le Coup Parfait.',
+    accountEmail:
+      'Din e-postadress, om du anger den: den används bara för att återställa lösenordet.',
+    accountProgress:
+      'Dina partier, dina framsteg (lektioner, problem, karriär, dagens utmaning), sparade analyser och studier, konton som din tränare följer, dina vänner och utmaningar.',
+    accountSessions:
+      'Dina sessioner, med webbläsarens namn så att du känner igen dina enheter, och kakan som håller dig inloggad (30 dagar).',
     notificationsTitle: 'Aviseringar',
+    notifications:
+      'Slår du på dem registreras enheten med din tidszon, så att den dagliga påminnelsen kommer i rätt tid. I en webbläsare är innehållet krypterat bara för den: Google, Mozilla eller Apple förmedlar det utan att kunna läsa det. I Android-appen går det via Googles Firebase Cloud Messaging, som kan läsa titel och text, till exempel ”Någon bjuder in dig till ett parti”. ”Sluta ta emot” raderar registreringen.',
+    outsideTitle: 'Vad som lämnar servern',
+    outsideTablebase:
+      'Slutspel med högst sju pjäser: bara ställningen skickas till Lichess slutspelstabeller.',
+    outsideImport:
+      'Import av partier: användarnamnet du skriver skickas till chess.com eller Lichess.',
+    outsideLichess:
+      'Spela på Lichess, om du kopplar ditt konto: webbläsaren talar direkt med Lichess, som ser dina partier och din IP-adress. Behörigheten stannar på din enhet och når aldrig den här servern. ”Koppla från” återkallar den.',
+    outsideCoach:
+      'Din tränare, om den får följa ett konto: ditt användarnamn på Chess.com eller Lichess sparas här, och vår server läser dina partier där regelbundet tills du stoppar det.',
+    outsideAi:
+      'AI-assistenten, om du ställer in den: ställningen eller dragen, analysen och din fråga går till vald leverantör (OpenAI, Anthropic, Google, Mistral, OVHcloud…), utan spelarnas namn. Din nyckel, om en behövs, passerar den här servern, som varken sparar den eller skriver den i någon logg. En lokal modell, som Ollama, anropas direkt från din webbläsare.',
+    outsideEmail: 'E-post för att återställa lösenordet, till din adress.',
+    outsideVoice:
+      'Webbläsarens talsyntes kan, beroende på system, använda en onlinetjänst. Serverns egen röst stannar på servern.',
+    outsideNothingElse:
+      'Inget mer: inget typsnitt, skript eller bild laddas från en annan webbplats.',
+    chatTitle: 'Chatten i partier',
+    chat: 'Meddelanden i ett liveparti sparas bara så länge partiet pågår. Anmäler du ett sparas det med avsändarens användarnamn så att administratören kan läsa det, och raderas efter högst 90 dagar. Spelare du blockerar stannar i din webbläsare.',
+    retentionTitle: 'Hur länge',
+    retention:
+      'Dina uppgifter finns kvar så länge kontot finns. Sessioner upphör efter 30 dagar. Databasen säkerhetskopieras varje dag och varje kopia sparas i 14 dagar: raderade uppgifter är alltså helt borta efter två veckor.',
     deleteTitle: 'Radera ditt konto',
+    delete:
+      'Du kan radera ditt konto när som helst, från profilen eller den särskilda sidan, i appen och i webbläsaren. Allt som bara är ditt raderas. Dina partier, som också är motståndarnas, finns kvar under ett anonymt namn, utan något som pekar på dig.',
+    rightsTitle: 'Dina rättigheter',
+    rights:
+      'Du kan begära en kopia av dina uppgifter, rättelse eller radering genom att skriva till kontakten ovan. Är du inte nöjd kan du också vända dig till dataskyddsmyndigheten.',
   },
 
   horsLigne: {

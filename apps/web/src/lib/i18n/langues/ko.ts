@@ -774,8 +774,55 @@ export const ko: Traduction = {
 
   confidentialite: {
     title: '개인정보 처리방침',
+    intro:
+      'Le Coup Parfait가 나에 대해 무엇을, 왜, 얼마나 오래 알고 있는지, 그리고 모두 지우는 방법이에요. 광고도, 방문 측정도, 데이터 판매도 여기에는 없어요.',
+    updated: '업데이트: {date}',
+    whoTitle: '누가 책임지나요',
+    who: '이 사이트는 자유 소프트웨어 Le Coup Parfait를 설치해 운영하는 곳이에요. 관리자가 운영하고, 서버와 데이터베이스에는 관리자만 접근할 수 있어요.',
+    contact: '내 데이터에 대한 문의: {contact}',
+    contactUnknown: '내 데이터에 대해 궁금한 점은 이 사이트의 관리자에게 써 주세요.',
+    withoutAccountTitle: '계정이 없을 때',
+    withoutAccount:
+      '계정 없이도 두고, 배우고, 분석할 수 있어요. 이때 설정과 진도는 브라우저에만 남고 서버는 볼 수 없어요. 서버 메시지가 알맞은 언어로 나오도록 언어 쿠키 하나만 저장해요(1년).',
+    accountTitle: '계정이 있을 때',
+    accountPublic: '사용자 이름, 아바타, 레이팅, 통계, 최근 대국이에요. 순위표를 위해 공개돼요.',
+    accountPassword: '비밀번호의 해시만 저장하고, 비밀번호 자체는 절대 저장하지 않아요.',
+    accountGoogle:
+      'Google로 로그인하면 Google 계정 식별자와, 인증된 경우 이메일 주소를 저장해요. Google도 Le Coup Parfait에 로그인한다는 사실을 알게 돼요.',
+    accountEmail: '이메일 주소를 알려 준 경우, 비밀번호를 되찾을 때만 써요.',
+    accountProgress:
+      '대국, 진도(레슨, 퍼즐, 커리어, 오늘의 도전), 저장한 분석과 연구, 코치가 지켜보는 계정, 친구와 도전이에요.',
+    accountSessions:
+      '기기를 알아볼 수 있도록 브라우저 이름이 붙은 로그인 세션과, 로그인을 유지하는 쿠키예요(30일).',
     notificationsTitle: '알림',
+    notifications:
+      '알림을 켜면 매일 알림이 제때 오도록 기기가 시간대와 함께 등록돼요. 브라우저에서는 내용이 그 브라우저만 읽도록 암호화되어 Google, Mozilla, Apple은 읽지 못한 채 전달만 해요. Android 앱에서는 Google의 Firebase Cloud Messaging을 거치는데, ‘누군가 대국에 초대했어요’ 같은 제목과 본문을 읽을 수 있어요. ‘그만 받기’을(를) 누르면 등록이 지워져요.',
+    outsideTitle: '서버 밖으로 나가는 것',
+    outsideTablebase:
+      '기물이 일곱 개 이하인 엔드게임: 포지션만 Lichess 엔드게임 데이터베이스로 보내요.',
+    outsideImport: '대국 가져오기: 입력한 사용자 이름을 chess.com이나 Lichess로 보내요.',
+    outsideLichess:
+      '계정을 연결해 Lichess에서 두는 경우: 브라우저가 Lichess와 직접 통신하고, Lichess는 대국과 IP 주소를 볼 수 있어요. 허가는 내 기기에만 남고 이 서버에는 오지 않아요. ‘연결 해제’을(를) 누르면 취소돼요.',
+    outsideCoach:
+      '코치가 계정을 지켜보게 한 경우: Chess.com이나 Lichess 사용자 이름을 여기에 저장하고, 멈출 때까지 서버가 그곳의 대국을 정기적으로 읽어요.',
+    outsideAi:
+      'AI 도우미를 설정한 경우: 포지션이나 수순, 분석, 질문이 선택한 제공업체(OpenAI, Anthropic, Google, Mistral, OVHcloud 등)로 가요. 선수 이름은 빠져요. 키가 필요하면 이 서버를 거치지만 저장하지도, 기록에 남기지도 않아요. Ollama 같은 로컬 모델은 브라우저가 직접 호출해요.',
+    outsideEmail: '비밀번호 재설정 메일은 내 주소로 보내요.',
+    outsideVoice:
+      '브라우저의 음성 합성은 시스템에 따라 온라인 서비스를 쓸 수 있어요. 서버 자체 음성은 서버 밖으로 나가지 않아요.',
+    outsideNothingElse:
+      '그 밖에는 없어요. 글꼴, 스크립트, 이미지 어느 것도 다른 사이트에서 불러오지 않아요.',
+    chatTitle: '대국 중 채팅',
+    chat: '실시간 대국의 메시지는 대국 중에만 보관해요. 신고한 메시지는 관리자가 읽을 수 있게 작성자의 사용자 이름과 함께 저장되고, 늦어도 90일 뒤에 지워져요. 차단한 사람 목록은 브라우저에 남아요.',
+    retentionTitle: '얼마나 오래',
+    retention:
+      '데이터는 계정이 있는 동안 남아요. 세션은 30일 뒤 만료돼요. 데이터베이스는 매일 백업하고 백업마다 14일 동안 보관해요. 그래서 지운 데이터는 2주 뒤 완전히 사라져요.',
     deleteTitle: '계정 삭제',
+    delete:
+      '프로필이나 전용 페이지에서 앱과 브라우저 모두 언제든 계정을 삭제할 수 있어요. 나만의 데이터는 모두 지워져요. 상대의 것이기도 한 대국은 나를 가리키는 것 없이 익명으로 남아요.',
+    rightsTitle: '나의 권리',
+    rights:
+      '위 연락처로 써서 데이터 사본, 정정, 삭제를 요청할 수 있어요. 동의할 수 없다면 개인정보 보호 기관에도 문의할 수 있어요.',
   },
 
   horsLigne: {

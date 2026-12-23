@@ -777,8 +777,56 @@ export const sk: Traduction = {
 
   confidentialite: {
     title: 'Zásady ochrany súkromia',
+    intro:
+      'Čo o tebe Le Coup Parfait vie, prečo, ako dlho a ako to všetko zmazať. Žiadne reklamy, žiadne meranie návštevnosti, žiadny predaj údajov: nič z toho tu nie je.',
+    updated: 'Aktualizované: {date}',
+    whoTitle: 'Kto zodpovedá',
+    who: 'Tento web je inštancia Le Coup Parfait, slobodného softvéru. Prevádzkuje ju jej správca a len ten má prístup k serveru a databáze.',
+    contact: 'S otázkami o svojich údajoch píš na: {contact}.',
+    contactUnknown: 'S otázkami o svojich údajoch píš správcovi tejto inštancie.',
+    withoutAccountTitle: 'Bez účtu',
+    withoutAccount:
+      'Hrať, učiť sa a analyzovať sa dá aj bez účtu. Nastavenia a postup potom zostávajú v prehliadači: server ich nevidí. Ukladá sa jediný súbor cookie, pre jazyk, aby správy servera boli v správnom (jeden rok).',
+    accountTitle: 'S účtom',
+    accountPublic:
+      'Používateľské meno, avatar, ratingy, štatistiky a posledné partie. Sú verejné: tak funguje rebríček.',
+    accountPassword: 'Odtlačok (hash) hesla, nikdy nie samotné heslo.',
+    accountGoogle:
+      'Pri prihlásení cez Google: identifikátor účtu Google a, ak je overená, e-mailová adresa. Google sa zase dozvie, že sa prihlasuješ do Le Coup Parfait.',
+    accountEmail: 'E-mailová adresa, ak ju zadáš: slúži len na obnovu hesla.',
+    accountProgress:
+      'Tvoje partie, postup (lekcie, úlohy, kariéra, výzva dňa), uložené analýzy a štúdie, účty, ktoré sleduje tvoj tréner, priatelia a výzvy.',
+    accountSessions:
+      'Tvoje relácie s názvom prehliadača, aby sa dali zariadenia spoznať, a súbor cookie, ktorý drží prihlásenie (30 dní).',
     notificationsTitle: 'Upozornenia',
+    notifications:
+      'Keď ich zapneš, zariadenie sa zaregistruje s tvojím časovým pásmom, aby denná pripomienka prišla včas. V prehliadači je obsah zašifrovaný len preň: Google, Mozilla alebo Apple ho odovzdajú bez toho, aby ho mohli prečítať. V aplikácii pre Android ide cez Firebase Cloud Messaging od Googlu, ktorý môže čítať nadpis aj text, napríklad „Niekto ťa pozýva hrať“. „Už nedostávať“ registráciu zmaže.',
+    outsideTitle: 'Čo opúšťa server',
+    outsideTablebase:
+      'Koncovky s najviac siedmimi figúrami: do databáz koncoviek Lichess sa posiela len pozícia.',
+    outsideImport:
+      'Import partií: zadané používateľské meno sa posiela na chess.com alebo Lichess.',
+    outsideLichess:
+      'Hra na Lichess, ak prepojíš účet: prehliadač hovorí priamo s Lichess, ktorý vidí tvoje partie a IP adresu. Oprávnenie zostáva v tvojom zariadení a na tento server sa nikdy nedostane. „Odpojiť“ ho zruší.',
+    outsideCoach:
+      'Tréner, ak mu dovolíš sledovať účet: tvoje meno na Chess.com alebo Lichess sa tu uchováva a náš server tam pravidelne číta tvoje partie, kým to nezastavíš.',
+    outsideAi:
+      'AI asistent, ak ho nastavíš: pozícia alebo ťahy, analýza a tvoja otázka idú k zvolenému poskytovateľovi (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez mien hráčov. Kľúč, ak je potrebný, prechádza týmto serverom, ktorý ho neuchováva ani nezapisuje do žiadneho záznamu. Miestny model, napríklad Ollama, volá priamo prehliadač.',
+    outsideEmail: 'E-maily na obnovu hesla, na tvoju adresu.',
+    outsideVoice:
+      'Hlasová syntéza prehliadača môže podľa systému používať online službu. Vlastný hlas servera zostáva na serveri.',
+    outsideNothingElse: 'Nič ďalšie: žiadne písmo, skript ani obrázok sa nenačítava z iného webu.',
+    chatTitle: 'Chat v partiách',
+    chat: 'Správy zo živej partie sa uchovávajú len počas partie. Keď nejakú nahlásiš, uloží sa s menom autora, aby ju správca mohol prečítať, a najneskôr po 90 dňoch sa zmaže. Zablokovaní hráči zostávajú v tvojom prehliadači.',
+    retentionTitle: 'Ako dlho',
+    retention:
+      'Údaje zostávajú, kým existuje účet. Relácie vypršia po 30 dňoch. Databáza sa zálohuje každý deň a každá záloha sa drží 14 dní: zmazané údaje teda po dvoch týždňoch zmiznú úplne.',
     deleteTitle: 'Odstrániť účet',
+    delete:
+      'Účet môžeš zmazať kedykoľvek, z profilu alebo zo zvláštnej stránky, v aplikácii aj v prehliadači. Zmaže sa všetko, čo patrí len tebe. Partie, ktoré patria aj súperom, zostanú pod anonymným menom a nič v nich na teba neukazuje.',
+    rightsTitle: 'Tvoje práva',
+    rights:
+      'O kópiu svojich údajov, ich opravu alebo zmazanie môžeš požiadať na vyššie uvedenom kontakte. Pri nezhode sa môžeš obrátiť aj na úrad na ochranu osobných údajov.',
   },
 
   horsLigne: {

@@ -782,8 +782,56 @@ export const hr: Traduction = {
 
   confidentialite: {
     title: 'Pravila privatnosti',
+    intro:
+      'Što Le Coup Parfait zna o tebi, zašto, koliko dugo i kako sve izbrisati. Bez oglasa, bez mjerenja posjećenosti, bez preprodaje: ničega od toga ovdje nema.',
+    updated: 'Ažurirano: {date}',
+    whoTitle: 'Tko je odgovoran',
+    who: 'Ova je stranica instalacija programa Le Coup Parfait, slobodnog softvera. Vodi je njezin administrator i samo on ima pristup poslužitelju i bazi podataka.',
+    contact: 'Za svako pitanje o tvojim podacima: {contact}.',
+    contactUnknown: 'Za svako pitanje o tvojim podacima piši administratoru ove instalacije.',
+    withoutAccountTitle: 'Bez računa',
+    withoutAccount:
+      'Možeš igrati, učiti i analizirati bez računa. Postavke i napredak tada ostaju u tvojem pregledniku: poslužitelj ih ne vidi. Sprema se jedan kolačić, za jezik, da poruke poslužitelja budu na pravom (godinu dana).',
+    accountTitle: 'S računom',
+    accountPublic:
+      'Korisničko ime, avatar, rejtinzi, statistika i nedavne partije. Javni su: tako radi ljestvica.',
+    accountPassword: 'Sažetak (hash) lozinke, nikad sama lozinka.',
+    accountGoogle:
+      'Ako se prijavljuješ preko Googlea: identifikator Google računa i, ako je potvrđena, adresa e-pošte. Google sa svoje strane saznaje da se prijavljuješ na Le Coup Parfait.',
+    accountEmail: 'Adresa e-pošte, ako je daš: služi samo za vraćanje lozinke.',
+    accountProgress:
+      'Tvoje partije, napredak (lekcije, problemi, karijera, izazov dana), spremljene analize i studije, računi koje prati tvoj trener, prijatelji i izazovi.',
+    accountSessions:
+      'Tvoje sesije s imenom preglednika, da prepoznaš svoje uređaje, i kolačić koji održava prijavu (30 dana).',
     notificationsTitle: 'Obavijesti',
+    notifications:
+      'Ako ih uključiš, uređaj se registrira s tvojom vremenskom zonom, da dnevni podsjetnik stigne na vrijeme. U pregledniku je sadržaj šifriran samo za njega: Google, Mozilla ili Apple ga prenose, a ne mogu ga pročitati. U Android aplikaciji prolazi kroz Googleov Firebase Cloud Messaging, koji može pročitati naslov i tekst, na primjer „Netko te poziva na partiju”. „Ne primaj više” briše registraciju.',
+    outsideTitle: 'Što napušta poslužitelj',
+    outsideTablebase:
+      'Završnice s najviše sedam figura: u baze završnica Lichessa šalje se samo pozicija.',
+    outsideImport: 'Uvoz partija: korisničko ime koje upišeš šalje se na chess.com ili Lichess.',
+    outsideLichess:
+      'Igra na Lichessu, ako povežeš račun: tvoj preglednik razgovara izravno s Lichessom, koji vidi tvoje partije i IP adresu. Dopuštenje ostaje na tvojem uređaju i nikad ne stiže na ovaj poslužitelj. „Prekini vezu” ga poništava.',
+    outsideCoach:
+      'Tvoj trener, ako mu dopustiš da prati račun: korisničko ime s Chess.coma ili Lichessa čuva se ovdje, a naš poslužitelj ondje redovito čita tvoje partije dok to ne zaustaviš.',
+    outsideAi:
+      'AI pomoćnik, ako ga postaviš: pozicija ili potezi, analiza i tvoje pitanje idu odabranom pružatelju (OpenAI, Anthropic, Google, Mistral, OVHcloud…), bez imena igrača. Ključ, ako je potreban, prolazi kroz ovaj poslužitelj, koji ga ne čuva niti upisuje u ikakav dnevnik. Lokalni model, poput Ollame, poziva izravno tvoj preglednik.',
+    outsideEmail: 'Poruke za vraćanje lozinke, na tvoju adresu.',
+    outsideVoice:
+      'Sinteza govora u pregledniku može, ovisno o sustavu, koristiti internetsku uslugu. Vlastiti glas poslužitelja ostaje na poslužitelju.',
+    outsideNothingElse:
+      'Ništa drugo: nijedan font, skripta ni slika ne učitava se s druge stranice.',
+    chatTitle: 'Čavrljanje u partijama',
+    chat: 'Poruke iz partije uživo čuvaju se samo dok ona traje. Ako neku prijaviš, sprema se s korisničkim imenom autora da je administrator može pročitati, i briše se najkasnije za 90 dana. Igrači koje blokiraš ostaju u tvojem pregledniku.',
+    retentionTitle: 'Koliko dugo',
+    retention:
+      'Podaci ostaju dok postoji račun. Sesije istječu nakon 30 dana. Baza se sigurnosno kopira svaki dan, a svaka se kopija čuva 14 dana: izbrisani podaci potpuno nestaju nakon dva tjedna.',
     deleteTitle: 'Izbriši svoj račun',
+    delete:
+      'Račun možeš izbrisati kad god želiš, s profila ili s posebne stranice, u aplikaciji i u pregledniku. Briše se sve što je samo tvoje. Partije, koje pripadaju i tvojim protivnicima, ostaju pod anonimnim imenom, bez ičega što upućuje na tebe.',
+    rightsTitle: 'Tvoja prava',
+    rights:
+      'Možeš zatražiti kopiju svojih podataka, njihov ispravak ili brisanje, pisanjem na gore navedeni kontakt. Ako se ne slažeš, možeš se obratiti i tijelu za zaštitu podataka.',
   },
 
   horsLigne: {

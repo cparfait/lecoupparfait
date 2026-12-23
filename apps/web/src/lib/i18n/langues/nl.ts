@@ -825,8 +825,59 @@ export const nl: Traduction = {
 
   confidentialite: {
     title: 'Privacybeleid',
+    intro:
+      'Wat Le Coup Parfait over je weet, waarom, hoe lang, en hoe je alles wist. Geen reclame, geen bezoekersmeting, geen doorverkoop: dat bestaat hier allemaal niet.',
+    updated: 'Bijgewerkt: {date}',
+    whoTitle: 'Wie verantwoordelijk is',
+    who: 'Deze site is een instantie van Le Coup Parfait, vrije software. Ze wordt beheerd door haar beheerder, de enige met toegang tot de server en de database.',
+    contact: 'Voor elke vraag over je gegevens: {contact}.',
+    contactUnknown:
+      'Voor elke vraag over je gegevens kun je de beheerder van deze instantie schrijven.',
+    withoutAccountTitle: 'Zonder account',
+    withoutAccount:
+      'Je kunt zonder account spelen, leren en analyseren. Je voorkeuren en voortgang blijven dan in je browser: de server ziet ze niet. Er wordt één cookie geplaatst, voor je taal, zodat servermeldingen de juiste gebruiken (een jaar).',
+    accountTitle: 'Met een account',
+    accountPublic:
+      'Je gebruikersnaam, avatar, ratings, statistieken en recente partijen. Ze zijn openbaar: zo werkt een ranglijst.',
+    accountPassword: 'Een hash van je wachtwoord, nooit het wachtwoord zelf.',
+    accountGoogle:
+      'Als je met Google inlogt: de id van je Google-account en, indien geverifieerd, je e-mailadres. Google weet op zijn beurt dat je bij Le Coup Parfait inlogt.',
+    accountEmail:
+      'Je e-mailadres, als je het geeft: het dient alleen om je wachtwoord te herstellen.',
+    accountProgress:
+      'Je partijen, je voortgang (lessen, puzzels, carrière, dagelijkse uitdaging), je opgeslagen analyses en studies, de accounts die je trainer volgt, je vrienden en je uitdagingen.',
+    accountSessions:
+      'Je sessies, met de naam van je browser zodat je je apparaten herkent, en de cookie die je ingelogd houdt (30 dagen).',
     notificationsTitle: 'Meldingen',
+    notifications:
+      'Zet je ze aan, dan wordt het apparaat geregistreerd met je tijdzone, zodat de dagelijkse herinnering op tijd komt. In een browser is de inhoud alleen voor die browser versleuteld: Google, Mozilla of Apple geven hem door zonder hem te kunnen lezen. In de Android-app loopt het via Firebase Cloud Messaging van Google, dat titel en tekst kan lezen, bijvoorbeeld „Iemand nodigt je uit om te spelen”. „Niet meer ontvangen” wist de registratie.',
+    outsideTitle: 'Wat de server verlaat',
+    outsideTablebase:
+      'Eindspelen met zeven stukken of minder: alleen de stelling gaat naar de eindspeldatabases van Lichess.',
+    outsideImport:
+      'Je partijen importeren: de gebruikersnaam die je typt gaat naar chess.com of Lichess.',
+    outsideLichess:
+      'Spelen op Lichess, als je je account koppelt: je browser praat rechtstreeks met Lichess, dat je partijen en je IP-adres ziet. De toestemming blijft op je apparaat en bereikt deze server nooit. „Ontkoppelen” trekt haar in.',
+    outsideCoach:
+      'Je trainer, als je hem een account laat volgen: je gebruikersnaam op Chess.com of Lichess wordt hier bewaard, en onze server leest je partijen daar regelmatig, tot je het stopt.',
+    outsideAi:
+      'De AI-assistent, als je hem instelt: de stelling of de zetten, de analyse en je vraag gaan naar de gekozen aanbieder (OpenAI, Anthropic, Google, Mistral, OVHcloud…), zonder de namen van de spelers. Je sleutel, indien nodig, gaat via deze server, die hem niet bewaart en in geen enkel logboek schrijft. Een lokaal model, zoals Ollama, wordt rechtstreeks vanuit je browser aangeroepen.',
+    outsideEmail: 'E-mails om je wachtwoord te herstellen, naar je adres.',
+    outsideVoice:
+      'De spraaksynthese van je browser kan, afhankelijk van je systeem, een onlinedienst gebruiken. De eigen stem van de server blijft op de server.',
+    outsideNothingElse:
+      'Verder niets: geen lettertype, script of afbeelding wordt van een andere site geladen.',
+    chatTitle: 'De chat in partijen',
+    chat: 'Berichten in een livepartij worden alleen bewaard zolang de partij duurt. Meld je er een, dan wordt het opgeslagen met de gebruikersnaam van de schrijver zodat de beheerder het kan lezen, en na hoogstens 90 dagen gewist. De spelers die je blokkeert blijven in je browser.',
+    retentionTitle: 'Hoe lang',
+    retention:
+      'Je gegevens blijven zolang je account bestaat. Sessies verlopen na 30 dagen. Van de database wordt elke dag een back-up gemaakt, die 14 dagen wordt bewaard: gewiste gegevens zijn dus na twee weken helemaal weg.',
     deleteTitle: 'Je account verwijderen',
+    delete:
+      'Je kunt je account altijd verwijderen, vanuit je profiel of de speciale pagina, in de app en in de browser. Alles wat alleen van jou is, wordt gewist. Je partijen, die ook van je tegenstanders zijn, blijven onder een anonieme naam, zonder iets dat naar jou wijst.',
+    rightsTitle: 'Je rechten',
+    rights:
+      'Je kunt een kopie van je gegevens vragen, of correctie of verwijdering, door te schrijven naar het contact hierboven. Ben je het niet eens, dan kun je ook terecht bij de autoriteit voor gegevensbescherming.',
   },
 
   horsLigne: {

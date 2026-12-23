@@ -804,8 +804,57 @@ export const tr: Traduction = {
 
   confidentialite: {
     title: 'Gizlilik politikası',
+    intro:
+      'Le Coup Parfait senin hakkında ne biliyor, neden, ne kadar süreyle ve hepsi nasıl silinir. Reklam yok, ziyaretçi ölçümü yok, satış yok: burada bunların hiçbiri yok.',
+    updated: 'Güncelleme: {date}',
+    whoTitle: 'Kim sorumlu',
+    who: "Bu site, özgür bir yazılım olan Le Coup Parfait'nin bir kurulumudur. Onu yöneticisi işletir; sunucuya ve veritabanına yalnızca o erişebilir.",
+    contact: 'Verilerinle ilgili her soru için: {contact}.',
+    contactUnknown: 'Verilerinle ilgili her soru için bu kurulumun yöneticisine yaz.',
+    withoutAccountTitle: 'Hesapsız',
+    withoutAccount:
+      'Hesapsız oynayabilir, öğrenebilir ve analiz yapabilirsin. O zaman ayarların ve ilerlemen tarayıcında kalır: sunucu görmez. Tek bir çerez bırakılır, dil için; böylece sunucu iletileri doğru dilde gelir (bir yıl).',
+    accountTitle: 'Hesapla',
+    accountPublic:
+      'Kullanıcı adın, avatarın, puanların, istatistiklerin ve son oyunların. Herkese açıktır: sıralama tablosu böyle işler.',
+    accountPassword: 'Parolanın özeti (hash), asla parolanın kendisi değil.',
+    accountGoogle:
+      "Google ile giriş yaparsan: Google hesabının kimliği ve doğrulanmışsa e-posta adresin. Google da Le Coup Parfait'ye giriş yaptığını öğrenir.",
+    accountEmail: 'Verirsen e-posta adresin: yalnızca parolanı kurtarmaya yarar.',
+    accountProgress:
+      'Oyunların, ilerlemen (dersler, problemler, kariyer, günün görevi), kayıtlı analizlerin ve çalışmaların, antrenörünün izlediği hesaplar, arkadaşların ve meydan okumaların.',
+    accountSessions:
+      'Cihazlarını tanıman için tarayıcı adıyla birlikte oturumların ve oturumunu açık tutan çerez (30 gün).',
     notificationsTitle: 'Bildirimler',
+    notifications:
+      "Açarsan cihaz, günlük hatırlatma doğru saatte gelsin diye saat diliminle kaydedilir. Tarayıcıda içerik yalnızca o tarayıcı için şifrelenir: Google, Mozilla ya da Apple okuyamadan iletir. Android uygulamasında Google'ın Firebase Cloud Messaging hizmetinden geçer; başlığı ve metni okuyabilir, örneğin “Biri seni oynamaya davet ediyor”. “Artık alma” kaydı siler.",
+    outsideTitle: 'Sunucudan ne çıkar',
+    outsideTablebase:
+      'Yedi taş ya da daha azıyla oyun sonları: Lichess oyun sonu tablolarına yalnızca konum gönderilir.',
+    outsideImport:
+      "Oyunlarını içe aktarma: yazdığın kullanıcı adı chess.com ya da Lichess'e gönderilir.",
+    outsideLichess:
+      "Lichess'te oynamak, hesabını bağlarsan: tarayıcın doğrudan Lichess ile konuşur; Lichess oyunlarını ve IP adresini görür. Yetki cihazında kalır, bu sunucuya hiç ulaşmaz. “Bağlantıyı kes” onu geri alır.",
+    outsideCoach:
+      'Antrenörün, bir hesabı izlemesine izin verirsen: Chess.com ya da Lichess kullanıcı adın burada saklanır ve sunucumuz, sen durdurana dek oyunlarını orada düzenli olarak okur.',
+    outsideAi:
+      'Yapay zekâ yardımcısı, kurarsan: konum ya da hamleler, analiz ve sorun seçtiğin sağlayıcıya gider (OpenAI, Anthropic, Google, Mistral, OVHcloud…), oyuncu adları olmadan. Gerekiyorsa anahtarın bu sunucudan geçer; sunucu onu saklamaz ve hiçbir günlüğe yazmaz. Ollama gibi yerel bir model doğrudan tarayıcından çağrılır.',
+    outsideEmail: 'Adresine gönderilen parola kurtarma e-postaları.',
+    outsideVoice:
+      'Tarayıcının ses sentezi, sistemine göre çevrim içi bir hizmet kullanabilir. Sunucunun kendi sesi sunucuda kalır.',
+    outsideNothingElse:
+      'Başka hiçbir şey: hiçbir yazı tipi, betik ya da görsel başka bir siteden yüklenmez.',
+    chatTitle: 'Oyunlardaki sohbet',
+    chat: 'Canlı bir oyundaki iletiler yalnızca oyun süresince saklanır. Birini bildirirsen, yöneticinin okuyabilmesi için yazarının kullanıcı adıyla kaydedilir ve en geç 90 gün sonra silinir. Engellediğin oyuncular tarayıcında kalır.',
+    retentionTitle: 'Ne kadar süre',
+    retention:
+      'Verilerin hesabın var oldukça kalır. Oturumlar 30 gün sonra sona erer. Veritabanı her gün yedeklenir ve her yedek 14 gün tutulur: silinen veriler iki hafta sonra tamamen yok olur.',
     deleteTitle: 'Hesabını sil',
+    delete:
+      'Hesabını istediğin an, profilinden ya da ayrılmış sayfadan, uygulamada ya da tarayıcıda silebilirsin. Yalnızca sana ait her şey silinir. Rakiplerine de ait olan oyunların anonim bir adla kalır, seni gösteren hiçbir şey kalmaz.',
+    rightsTitle: 'Hakların',
+    rights:
+      'Yukarıdaki iletişim adresine yazarak verilerinin bir kopyasını, düzeltilmesini ya da silinmesini isteyebilirsin. Anlaşamazsan veri koruma kurumuna da başvurabilirsin.',
   },
 
   horsLigne: {

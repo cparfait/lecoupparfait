@@ -781,8 +781,56 @@ export const sl: Traduction = {
 
   confidentialite: {
     title: 'Pravilnik o zasebnosti',
+    intro:
+      'Kaj Le Coup Parfait ve o tebi, zakaj, kako dolgo in kako vse izbrišeš. Brez oglasov, brez merjenja obiska, brez preprodaje: ničesar od tega tu ni.',
+    updated: 'Posodobljeno: {date}',
+    whoTitle: 'Kdo je odgovoren',
+    who: 'To spletno mesto je namestitev programa Le Coup Parfait, ki je prosta programska oprema. Vodi ga njegov skrbnik in samo on ima dostop do strežnika in podatkovne baze.',
+    contact: 'Za vsako vprašanje o tvojih podatkih: {contact}.',
+    contactUnknown: 'Za vsako vprašanje o tvojih podatkih piši skrbniku te namestitve.',
+    withoutAccountTitle: 'Brez računa',
+    withoutAccount:
+      'Igraš, se učiš in analiziraš lahko brez računa. Nastavitve in napredek takrat ostanejo v tvojem brskalniku: strežnik jih ne vidi. Shrani se en piškotek, za jezik, da so sporočila strežnika v pravem (eno leto).',
+    accountTitle: 'Z računom',
+    accountPublic:
+      'Uporabniško ime, avatar, ratingi, statistika in nedavne partije. So javni: tako deluje lestvica.',
+    accountPassword: 'Zgoščena vrednost (hash) gesla, nikoli samo geslo.',
+    accountGoogle:
+      'Če se prijaviš z Googlom: identifikator Googlovega računa in, če je potrjen, e-poštni naslov. Google pa izve, da se prijavljaš v Le Coup Parfait.',
+    accountEmail: 'E-poštni naslov, če ga daš: služi samo za obnovitev gesla.',
+    accountProgress:
+      'Tvoje partije, napredek (lekcije, problemi, kariera, izziv dneva), shranjene analize in študije, računi, ki jih spremlja tvoj trener, prijatelji in izzivi.',
+    accountSessions:
+      'Tvoje seje z imenom brskalnika, da prepoznaš svoje naprave, in piškotek, ki te ohranja v prijavi (30 dni).',
     notificationsTitle: 'Obvestila',
+    notifications:
+      'Če jih vklopiš, se naprava registrira s tvojim časovnim pasom, da dnevni opomnik pride ob pravem času. V brskalniku je vsebina šifrirana samo zanj: Google, Mozilla ali Apple jo posredujejo, ne da bi jo mogli prebrati. V aplikaciji Android gre prek Googlovega Firebase Cloud Messaginga, ki lahko prebere naslov in besedilo, na primer „Nekdo te vabi na partijo“. „Ne prejemaj več“ izbriše registracijo.',
+    outsideTitle: 'Kaj zapusti strežnik',
+    outsideTablebase:
+      'Končnice z največ sedmimi figurami: v baze končnic Lichess se pošlje samo pozicija.',
+    outsideImport: 'Uvoz partij: vpisano uporabniško ime se pošlje na chess.com ali Lichess.',
+    outsideLichess:
+      'Igra na Lichessu, če povežeš račun: tvoj brskalnik govori neposredno z Lichessom, ki vidi tvoje partije in naslov IP. Dovoljenje ostane na tvoji napravi in nikoli ne pride na ta strežnik. „Prekini povezavo“ ga prekliče.',
+    outsideCoach:
+      'Tvoj trener, če mu dovoliš spremljati račun: tvoje ime na Chess.com ali Lichess se hrani tukaj, naš strežnik pa tam redno bere tvoje partije, dokler tega ne ustaviš.',
+    outsideAi:
+      'Pomočnik UI, če ga nastaviš: pozicija ali poteze, analiza in tvoje vprašanje gredo izbranemu ponudniku (OpenAI, Anthropic, Google, Mistral, OVHcloud…), brez imen igralcev. Ključ, če je potreben, gre prek tega strežnika, ki ga ne hrani in ne zapiše v noben dnevnik. Lokalni model, kot je Ollama, kliče neposredno tvoj brskalnik.',
+    outsideEmail: 'Sporočila za obnovitev gesla, na tvoj naslov.',
+    outsideVoice:
+      'Sinteza govora v brskalniku lahko, odvisno od sistema, uporablja spletno storitev. Lastni glas strežnika ostane na strežniku.',
+    outsideNothingElse:
+      'Nič drugega: nobena pisava, skript ali slika se ne naloži z drugega mesta.',
+    chatTitle: 'Klepet v partijah',
+    chat: 'Sporočila partije v živo se hranijo samo, dokler traja. Če katero prijaviš, se shrani z uporabniškim imenom avtorja, da ga skrbnik lahko prebere, in izbriše najpozneje po 90 dneh. Igralci, ki jih blokiraš, ostanejo v tvojem brskalniku.',
+    retentionTitle: 'Kako dolgo',
+    retention:
+      'Podatki ostanejo, dokler obstaja račun. Seje potečejo po 30 dneh. Baza se varnostno kopira vsak dan in vsaka kopija se hrani 14 dni: izbrisani podatki torej po dveh tednih povsem izginejo.',
     deleteTitle: 'Izbriši svoj račun',
+    delete:
+      'Račun lahko izbrišeš kadar koli, v profilu ali na posebni strani, v aplikaciji in v brskalniku. Izbriše se vse, kar je samo tvoje. Partije, ki so tudi od tvojih nasprotnikov, ostanejo pod anonimnim imenom, brez česar koli, kar kaže nate.',
+    rightsTitle: 'Tvoje pravice',
+    rights:
+      'Zahtevaš lahko kopijo svojih podatkov, njihov popravek ali izbris, tako da pišeš na zgoraj navedeni stik. Če se ne strinjaš, se lahko obrneš tudi na organ za varstvo podatkov.',
   },
 
   horsLigne: {

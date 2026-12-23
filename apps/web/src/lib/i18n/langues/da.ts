@@ -787,8 +787,59 @@ export const da: Traduction = {
 
   confidentialite: {
     title: 'Privatlivspolitik',
+    intro:
+      'Hvad Le Coup Parfait ved om dig, hvorfor, hvor længe, og hvordan du sletter det hele. Ingen reklamer, ingen besøgsmåling, intet videresalg: intet af det findes her.',
+    updated: 'Opdateret: {date}',
+    whoTitle: 'Hvem der er ansvarlig',
+    who: 'Dette websted er en installation af Le Coup Parfait, som er fri software. Det drives af sin administrator, den eneste med adgang til serveren og databasen.',
+    contact: 'Ved spørgsmål om dine data: {contact}.',
+    contactUnknown:
+      'Ved spørgsmål om dine data kan du skrive til administratoren af denne installation.',
+    withoutAccountTitle: 'Uden konto',
+    withoutAccount:
+      'Du kan spille, lære og analysere uden konto. Dine indstillinger og fremskridt bliver så i din browser: serveren ser dem ikke. Der gemmes én cookie, til sproget, så serverens beskeder kommer på det rigtige (et år).',
+    accountTitle: 'Med konto',
+    accountPublic:
+      'Dit brugernavn, din avatar, dine ratingtal, statistikker og seneste partier. De er offentlige: sådan virker en rangliste.',
+    accountPassword: 'En hash af din adgangskode, aldrig selve adgangskoden.',
+    accountGoogle:
+      'Hvis du logger ind med Google: din Google-kontos id og, hvis den er bekræftet, din e-mailadresse. Google får til gengæld at vide, at du logger ind på Le Coup Parfait.',
+    accountEmail:
+      'Din e-mailadresse, hvis du oplyser den: den bruges kun til at gendanne adgangskoden.',
+    accountProgress:
+      'Dine partier, dine fremskridt (lektioner, opgaver, karriere, dagens udfordring), gemte analyser og studier, de konti din træner følger, dine venner og udfordringer.',
+    accountSessions:
+      'Dine sessioner med browserens navn, så du kan genkende dine enheder, og den cookie, der holder dig logget ind (30 dage).',
     notificationsTitle: 'Notifikationer',
+    notifications:
+      'Slår du dem til, registreres enheden med din tidszone, så den daglige påmindelse kommer på det rigtige tidspunkt. I en browser er indholdet krypteret kun til den: Google, Mozilla eller Apple sender det videre uden at kunne læse det. I Android-appen går det gennem Googles Firebase Cloud Messaging, som kan læse titel og tekst, for eksempel „Nogen inviterer dig til et parti“. „Stop med at modtage dem“ sletter registreringen.',
+    outsideTitle: 'Hvad der forlader serveren',
+    outsideTablebase:
+      "Slutspil med højst syv brikker: kun stillingen sendes til Lichess' slutspilstabeller.",
+    outsideImport:
+      'Import af dine partier: det brugernavn, du skriver, sendes til chess.com eller Lichess.',
+    outsideLichess:
+      'Spil på Lichess, hvis du forbinder din konto: din browser taler direkte med Lichess, som ser dine partier og din IP-adresse. Tilladelsen bliver på din enhed og når aldrig denne server. „Afbryd forbindelsen“ trækker den tilbage.',
+    outsideCoach:
+      'Din træner, hvis den må følge en konto: dit brugernavn på Chess.com eller Lichess gemmes her, og vores server læser jævnligt dine partier dér, til du stopper det.',
+    outsideAi:
+      'AI-assistenten, hvis du sætter den op: stillingen eller trækkene, analysen og dit spørgsmål går til den valgte udbyder (OpenAI, Anthropic, Google, Mistral, OVHcloud…), uden spillernes navne. Din nøgle, hvis den er nødvendig, går gennem denne server, som hverken gemmer den eller skriver den i en log. En lokal model som Ollama kaldes direkte fra din browser.',
+    outsideEmail: 'E-mails til gendannelse af adgangskoden, til din adresse.',
+    outsideVoice:
+      'Browserens talesyntese kan, afhængigt af dit system, bruge en onlinetjeneste. Serverens egen stemme bliver på serveren.',
+    outsideNothingElse:
+      'Intet andet: ingen skrifttype, intet script og intet billede hentes fra et andet websted.',
+    chatTitle: 'Chatten i partier',
+    chat: 'Beskeder i et liveparti gemmes kun, mens partiet varer. Anmelder du en, gemmes den med forfatterens brugernavn, så administratoren kan læse den, og slettes efter højst 90 dage. De spillere, du blokerer, bliver i din browser.',
+    retentionTitle: 'Hvor længe',
+    retention:
+      'Dine data bliver, så længe din konto findes. Sessioner udløber efter 30 dage. Databasen sikkerhedskopieres hver dag, og hver kopi gemmes i 14 dage: slettede data er altså helt væk efter to uger.',
     deleteTitle: 'Slet din konto',
+    delete:
+      'Du kan slette din konto når som helst, fra din profil eller den særlige side, i appen og i browseren. Alt, hvad der kun er dit, slettes. Dine partier, som også er modstandernes, bliver under et anonymt navn, uden noget der peger på dig.',
+    rightsTitle: 'Dine rettigheder',
+    rights:
+      'Du kan bede om en kopi af dine data, få dem rettet eller slettet ved at skrive til kontakten ovenfor. Er du uenig, kan du også henvende dig til datatilsynet.',
   },
 
   horsLigne: {

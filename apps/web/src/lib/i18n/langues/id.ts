@@ -793,8 +793,58 @@ export const id: Traduction = {
 
   confidentialite: {
     title: 'Kebijakan privasi',
+    intro:
+      'Apa yang Le Coup Parfait ketahui tentangmu, mengapa, berapa lama, dan cara menghapus semuanya. Tanpa iklan, tanpa pengukuran pengunjung, tanpa penjualan data: semua itu tidak ada di sini.',
+    updated: 'Diperbarui: {date}',
+    whoTitle: 'Siapa yang bertanggung jawab',
+    who: 'Situs ini adalah instalasi Le Coup Parfait, sebuah perangkat lunak bebas. Situs ini dikelola oleh administratornya, satu-satunya yang punya akses ke server dan basis datanya.',
+    contact: 'Untuk pertanyaan tentang datamu: {contact}.',
+    contactUnknown: 'Untuk pertanyaan tentang datamu, tulis ke administrator situs ini.',
+    withoutAccountTitle: 'Tanpa akun',
+    withoutAccount:
+      'Kamu bisa bermain, belajar, dan menganalisis tanpa akun. Pengaturan dan kemajuanmu tetap di peramban: server tidak melihatnya. Hanya satu kuki yang disimpan, untuk bahasa, agar pesan dari server memakai bahasa yang benar (satu tahun).',
+    accountTitle: 'Dengan akun',
+    accountPublic:
+      'Nama pengguna, avatar, rating, statistik, dan partai terbarumu. Semuanya publik: begitulah cara kerja peringkat.',
+    accountPassword: 'Hash kata sandimu, tidak pernah kata sandinya sendiri.',
+    accountGoogle:
+      'Jika kamu masuk dengan Google: pengenal akun Google-mu dan, jika terverifikasi, alamat emailmu. Google sendiri jadi tahu bahwa kamu masuk ke Le Coup Parfait.',
+    accountEmail:
+      'Alamat emailmu, jika kamu memberikannya: hanya dipakai untuk memulihkan kata sandi.',
+    accountProgress:
+      'Partaimu, kemajuanmu (pelajaran, teka-teki, karier, tantangan hari ini), analisis dan studi yang disimpan, akun yang diikuti pelatihmu, teman dan tantanganmu.',
+    accountSessions:
+      'Sesi masukmu, dengan nama peramban agar kamu mengenali perangkatmu, dan kuki yang membuatmu tetap masuk (30 hari).',
     notificationsTitle: 'Notifikasi',
+    notifications:
+      'Jika diaktifkan, perangkat didaftarkan bersama zona waktumu agar pengingat harian datang tepat waktu. Di peramban, isinya dienkripsi hanya untuk peramban itu: Google, Mozilla, atau Apple meneruskannya tanpa bisa membacanya. Di aplikasi Android, isinya lewat Firebase Cloud Messaging milik Google, yang bisa membaca judul dan teksnya, misalnya “Seseorang mengajakmu bermain”. “Berhenti menerima” menghapus pendaftaran itu.',
+    outsideTitle: 'Apa yang keluar dari server',
+    outsideTablebase:
+      'Permainan akhir dengan tujuh buah atau kurang: hanya posisinya yang dikirim ke basis data permainan akhir Lichess.',
+    outsideImport:
+      'Mengimpor partaimu: nama pengguna yang kamu ketik dikirim ke chess.com atau Lichess.',
+    outsideLichess:
+      'Bermain di Lichess, jika kamu menautkan akun: perambanmu berbicara langsung dengan Lichess, yang melihat partai dan alamat IP-mu. Izinnya tetap di perangkatmu dan tidak pernah sampai ke server ini. “Putuskan” mencabutnya.',
+    outsideCoach:
+      'Pelatihmu, jika kamu membiarkannya mengikuti sebuah akun: nama penggunamu di Chess.com atau Lichess disimpan di sini, dan server kami rutin membaca partaimu di sana sampai kamu menghentikannya.',
+    outsideAi:
+      'Asisten AI, jika kamu menyiapkannya: posisi atau langkah, analisis, dan pertanyaanmu dikirim ke penyedia yang kamu pilih (OpenAI, Anthropic, Google, Mistral, OVHcloud…), tanpa nama pemain. Kuncimu, jika diperlukan, lewat server ini, yang tidak menyimpannya dan tidak menulisnya di log mana pun. Model lokal seperti Ollama dipanggil langsung oleh perambanmu.',
+    outsideEmail: 'Email pemulihan kata sandi, ke alamatmu.',
+    outsideVoice:
+      'Sintesis suara perambanmu bisa memakai layanan daring, tergantung sistemmu. Suara milik server sendiri tetap di server.',
+    outsideNothingElse:
+      'Tidak ada yang lain: tidak ada fon, skrip, atau gambar yang dimuat dari situs lain.',
+    chatTitle: 'Obrolan dalam partai',
+    chat: 'Pesan dalam partai langsung hanya disimpan selama partai berlangsung. Jika kamu melaporkannya, pesan itu disimpan dengan nama penulisnya agar administrator bisa membacanya, lalu dihapus paling lambat setelah 90 hari. Pemain yang kamu blokir tetap tercatat di perambanmu.',
+    retentionTitle: 'Berapa lama',
+    retention:
+      'Datamu tersimpan selama akunmu ada. Sesi berakhir setelah 30 hari. Basis data dicadangkan setiap hari dan tiap cadangan disimpan 14 hari: jadi data yang dihapus hilang sepenuhnya setelah dua minggu.',
     deleteTitle: 'Hapus akunmu',
+    delete:
+      'Kamu bisa menghapus akun kapan saja, dari profil atau halaman khusus, di aplikasi dan di peramban. Semua yang hanya milikmu dihapus. Partaimu, yang juga milik lawanmu, tetap ada dengan nama anonim, tanpa apa pun yang menunjuk kepadamu.',
+    rightsTitle: 'Hak-hakmu',
+    rights:
+      'Kamu bisa meminta salinan datamu, perbaikan, atau penghapusannya dengan menulis ke kontak di atas. Jika tidak setuju, kamu juga bisa menghubungi otoritas perlindungan data.',
   },
 
   horsLigne: {

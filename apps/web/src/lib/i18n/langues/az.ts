@@ -784,8 +784,56 @@ export const az: Traduction = {
 
   confidentialite: {
     title: 'Məxfilik siyasəti',
+    intro:
+      'Le Coup Parfait sənin haqqında nə bilir, niyə, nə qədər müddətə və hər şeyi necə silmək olar. Reklam yoxdur, ziyarətçi ölçmə yoxdur, məlumat satışı yoxdur: burada bunların heç biri yoxdur.',
+    updated: 'Yeniləndi: {date}',
+    whoTitle: 'Kim cavabdehdir',
+    who: 'Bu sayt azad proqram olan Le Coup Parfait-in bir quraşdırmasıdır. Onu öz administratoru idarə edir və serverə, verilənlər bazasına yalnız onun girişi var.',
+    contact: 'Məlumatlarınla bağlı suallar üçün: {contact}.',
+    contactUnknown: 'Məlumatlarınla bağlı suallar üçün bu saytın administratoruna yaz.',
+    withoutAccountTitle: 'Hesabsız',
+    withoutAccount:
+      'Hesab olmadan oynaya, öyrənə və təhlil edə bilərsən. Ayarların və irəliləyişin onda brauzerində qalır: server onları görmür. Yalnız bir kuki saxlanılır, dil üçün, ki serverin mesajları düzgün dildə olsun (bir il).',
+    accountTitle: 'Hesabla',
+    accountPublic:
+      'İstifadəçi adın, avatarın, reytinqlərin, statistikan və son oyunların. Bunlar açıqdır: reytinq cədvəli belə işləyir.',
+    accountPassword: 'Parolunun heşi, heç vaxt parolun özü yox.',
+    accountGoogle:
+      'Google ilə daxil olursansa: Google hesabının identifikatoru və təsdiqlənibsə, e-poçt ünvanın. Google da öz növbəsində Le Coup Parfait-ə daxil olduğunu bilir.',
+    accountEmail: 'E-poçt ünvanın, versən: yalnız parolu bərpa etmək üçündür.',
+    accountProgress:
+      'Oyunların, irəliləyişin (dərslər, tapşırıqlar, karyera, günün çağırışı), saxlanmış təhlillər və etüdlər, məşqçinin izlədiyi hesablar, dostların və çağırışların.',
+    accountSessions:
+      'Seansların, cihazlarını tanıman üçün brauzerin adı ilə, və səni daxil olmuş saxlayan kuki (30 gün).',
     notificationsTitle: 'Bildirişlər',
+    notifications:
+      'Onları yandırsan, cihaz saat qurşağınla birlikdə qeyd olunur ki, gündəlik xatırlatma vaxtında gəlsin. Brauzerdə məzmun yalnız onun üçün şifrələnir: Google, Mozilla və ya Apple onu oxuya bilmədən ötürür. Android tətbiqində o, Google-un Firebase Cloud Messaging xidmətindən keçir və bu xidmət başlığı və mətni oxuya bilər, məsələn, “Kimsə səni oyuna dəvət edir”. “Daha alma” qeydiyyatı silir.',
+    outsideTitle: 'Serverdən nə çıxır',
+    outsideTablebase:
+      'Yeddi və ya daha az fiqurlu endşpillər: Lichess endşpil bazalarına yalnız mövqe göndərilir.',
+    outsideImport:
+      'Oyunlarını gətirmək: yazdığın istifadəçi adı chess.com-a və ya Lichess-ə göndərilir.',
+    outsideLichess:
+      'Hesabını bağlasan, Lichess-də oynamaq: brauzerin birbaşa Lichess ilə danışır, o da oyunlarını və IP ünvanını görür. İcazə cihazında qalır və bu serverə heç vaxt çatmır. “Bağlantını kəs” onu ləğv edir.',
+    outsideCoach:
+      'Məşqçin, hesabı izləməsinə icazə versən: Chess.com və ya Lichess istifadəçi adın burada saxlanılır və sən dayandırana qədər serverimiz orada oyunlarını müntəzəm oxuyur.',
+    outsideAi:
+      'Süni intellekt köməkçisi, qursan: mövqe və ya gedişlər, təhlil və sualın seçdiyin xidmətə (OpenAI, Anthropic, Google, Mistral, OVHcloud…) oyunçuların adları olmadan gedir. Açarın, lazımdırsa, bu serverdən keçir, amma saxlanılmır və heç bir jurnala yazılmır. Ollama kimi yerli modeli brauzerin birbaşa çağırır.',
+    outsideEmail: 'Parolu bərpa məktubları, ünvanına.',
+    outsideVoice:
+      'Brauzerinin nitq sintezi, sistemindən asılı olaraq, onlayn xidmətdən istifadə edə bilər. Serverin öz səsi serverdə qalır.',
+    outsideNothingElse: 'Başqa heç nə: heç bir şrift, skript və ya şəkil başqa saytdan yüklənmir.',
+    chatTitle: 'Oyunlarda söhbət',
+    chat: 'Canlı oyunun mesajları yalnız oyun boyu saxlanılır. Birindən şikayət etsən, administratorun oxuması üçün müəllifin istifadəçi adı ilə saxlanılır və ən geci 90 günə silinir. Blokladığın oyunçular brauzerində qalır.',
+    retentionTitle: 'Nə qədər müddətə',
+    retention:
+      'Məlumatların hesabın olduğu müddətdə qalır. Seanslar 30 gündən sonra bitir. Bazanın hər gün ehtiyat nüsxəsi çıxarılır və hər nüsxə 14 gün saxlanılır: silinmiş məlumatlar iki həftəyə tamamilə yox olur.',
     deleteTitle: 'Hesabını sil',
+    delete:
+      'Hesabını istənilən vaxt profilindən və ya xüsusi səhifədən, tətbiqdə və brauzerdə silə bilərsən. Yalnız sənin olan hər şey silinir. Rəqiblərinə də aid olan oyunların anonim adla qalır və orada səni göstərən heç nə olmur.',
+    rightsTitle: 'Hüquqların',
+    rights:
+      'Yuxarıdakı əlaqəyə yazaraq məlumatlarının surətini, düzəldilməsini və ya silinməsini istəyə bilərsən. Razı deyilsənsə, məlumatların qorunması orqanına da müraciət edə bilərsən.',
   },
 
   horsLigne: {

@@ -784,8 +784,54 @@ export const zh: Traduction = {
 
   confidentialite: {
     title: '隐私政策',
+    intro:
+      'Le Coup Parfait 了解你的哪些信息、原因、保存多久，以及如何全部删除。没有广告，没有访问量统计，也不转卖：这些在这里都不存在。',
+    updated: '更新日期：{date}',
+    whoTitle: '由谁负责',
+    who: '本网站是自由软件 Le Coup Parfait 的一个实例，由其管理员运营，只有管理员能访问服务器和数据库。',
+    contact: '有关你数据的任何问题：{contact}。',
+    contactUnknown: '有关你数据的任何问题，请写信给本实例的管理员。',
+    withoutAccountTitle: '没有账号时',
+    withoutAccount:
+      '没有账号也可以下棋、学习和分析。这时你的设置和进度只留在浏览器里，服务器看不到。只保存一个语言 Cookie，让服务器的消息使用正确的语言（一年）。',
+    accountTitle: '有账号时',
+    accountPublic:
+      '你的用户名、头像、等级分、统计和最近的对局。它们是公开的：排行榜就是这样运作的。',
+    accountPassword: '你密码的哈希值，绝不是密码本身。',
+    accountGoogle:
+      '如果用 Google 登录：你的 Google 账号标识，以及已验证的电子邮箱。Google 一方也会知道你登录了 Le Coup Parfait。',
+    accountEmail: '你提供的电子邮箱：仅用于找回密码。',
+    accountProgress:
+      '你的对局、进度（课程、战术题、生涯、每日挑战）、保存的分析和研究、教练跟踪的账号、你的好友和挑战。',
+    accountSessions:
+      '你的登录会话，附浏览器名称以便你认出自己的设备，以及保持登录的 Cookie（30天）。',
     notificationsTitle: '通知',
+    notifications:
+      '如果开启，设备会连同你的时区一起登记，使每日提醒准时到达。在浏览器中，内容只为该浏览器加密：Google、Mozilla 或 Apple 只负责转发，无法阅读。在 Android 应用中，通知经过 Google 的 Firebase Cloud Messaging，它可以读到标题和正文，例如“有人邀请你下棋”。“不再接收”会删除登记。',
+    outsideTitle: '哪些数据会离开服务器',
+    outsideTablebase: '不超过七个棋子的残局：只把局面发送到 Lichess 残局库。',
+    outsideImport: '导入对局：你输入的用户名会发送到 chess.com 或 Lichess。',
+    outsideLichess:
+      '如果关联账号在 Lichess 上下棋：你的浏览器直接与 Lichess 通信，Lichess 能看到你的对局和 IP 地址。授权保存在你的设备上，从不到达本服务器。“取消关联”会撤销授权。',
+    outsideCoach:
+      '如果让教练跟踪某个账号：你的 Chess.com 或 Lichess 用户名保存在这里，我们的服务器会定期读取你在那里的对局，直到你停止为止。',
+    outsideAi:
+      '如果设置了 AI 助手：局面或着法、分析和你的问题会发送给你选择的服务商（OpenAI、Anthropic、Google、Mistral、OVHcloud……），不含棋手姓名。如需密钥，它会经过本服务器，但不会被保存，也不会写入任何日志。Ollama 等本地模型由你的浏览器直接调用。',
+    outsideEmail: '找回密码的邮件，发送到你的邮箱。',
+    outsideVoice:
+      '浏览器的语音合成可能会使用在线服务，取决于你的系统。服务器自带的语音留在服务器上。',
+    outsideNothingElse: '除此之外没有别的：没有任何字体、脚本或图片从其他网站加载。',
+    chatTitle: '对局中的聊天',
+    chat: '实时对局中的消息只在对局期间保留。如果你举报某条消息，它会连同作者的用户名保存，供管理员查看，最迟90天后删除。你屏蔽的棋手名单留在你的浏览器里。',
+    retentionTitle: '保存多久',
+    retention:
+      '只要账号存在，数据就会保留。会话在30天后过期。数据库每天备份，每份备份保留14天：因此已删除的数据在两周后彻底消失。',
     deleteTitle: '删除你的账号',
+    delete:
+      '你可以随时在个人资料或专门页面删除账号，应用和浏览器中都可以。只属于你的一切都会删除。对局也属于你的对手，因此以匿名保留，不会指向你。',
+    rightsTitle: '你的权利',
+    rights:
+      '你可以写信给上述联系人，索取数据副本，或要求更正、删除。如有异议，也可以联系你所在地的数据保护机构。',
   },
 
   horsLigne: {

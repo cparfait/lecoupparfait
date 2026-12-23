@@ -824,8 +824,57 @@ export const pt: Traduction = {
 
   confidentialite: {
     title: 'Política de privacidade',
+    intro:
+      'O que Le Coup Parfait sabe sobre você, por quê, por quanto tempo e como apagar tudo. Sem anúncios, sem medição de audiência, sem revenda: nada disso existe aqui.',
+    updated: 'Atualizado: {date}',
+    whoTitle: 'Quem é responsável',
+    who: 'Este site é uma instância de Le Coup Parfait, um software livre. É mantido por seu administrador, a única pessoa com acesso ao servidor e ao banco de dados.',
+    contact: 'Para qualquer pergunta sobre seus dados: {contact}.',
+    contactUnknown:
+      'Para qualquer pergunta sobre seus dados, escreva ao administrador desta instância.',
+    withoutAccountTitle: 'Sem conta',
+    withoutAccount:
+      'Você pode jogar, aprender e analisar sem conta. Suas preferências e seu progresso ficam então no seu navegador: o servidor não os vê. Um único cookie é gravado, o do idioma, para que as mensagens do servidor usem o certo (um ano).',
+    accountTitle: 'Com conta',
+    accountPublic:
+      'Seu nome de usuário, avatar, pontuações, estatísticas e partidas recentes. São públicos: é assim que funciona uma classificação.',
+    accountPassword: 'Um hash da sua senha, nunca a senha em si.',
+    accountGoogle:
+      'Se você entra com o Google: o identificador da sua conta Google e, se verificado, seu e-mail. O Google, por sua vez, fica sabendo que você entra no Le Coup Parfait.',
+    accountEmail: 'Seu e-mail, se você informar: ele só serve para recuperar a senha.',
+    accountProgress:
+      'Suas partidas, seu progresso (lições, puzzles, carreira, desafio do dia), suas análises e estudos salvos, as contas que seu treinador acompanha, suas amizades e seus desafios.',
+    accountSessions:
+      'Suas sessões, com o nome do navegador para você reconhecer seus aparelhos, e o cookie que mantém você conectado (30 dias).',
     notificationsTitle: 'Notificações',
+    notifications:
+      'Se você as ativar, o aparelho é registrado com o seu fuso horário, para que o lembrete diário chegue na hora certa. Em um navegador, o conteúdo é criptografado só para ele: Google, Mozilla ou Apple o repassam sem poder ler. No aplicativo Android, passa pelo Firebase Cloud Messaging, do Google, que pode ler o título e o texto, por exemplo “Alguém convida você para jogar”. “Parar de receber” apaga o registro.',
+    outsideTitle: 'O que sai do servidor',
+    outsideTablebase:
+      'Finais com sete peças ou menos: só a posição é enviada às tabelas de finais do Lichess.',
+    outsideImport:
+      'Importar suas partidas: o nome de usuário digitado é enviado ao chess.com ou ao Lichess.',
+    outsideLichess:
+      'Jogar no Lichess, se você vincular sua conta: seu navegador fala diretamente com o Lichess, que vê suas partidas e seu endereço IP. A autorização fica no seu aparelho e nunca chega a este servidor. “Desvincular” a revoga.',
+    outsideCoach:
+      'Seu treinador, se você o deixar acompanhar uma conta: seu nome de usuário do Chess.com ou do Lichess fica guardado aqui, e nosso servidor lê suas partidas lá regularmente, até você interromper.',
+    outsideAi:
+      'O assistente de IA, se você o configurar: a posição ou os lances, a análise e sua pergunta vão para o provedor escolhido (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sem os nomes dos jogadores. Sua chave, se necessária, passa por este servidor, que não a guarda nem a escreve em nenhum log. Um modelo local, como o Ollama, é chamado diretamente do seu navegador.',
+    outsideEmail: 'Os e-mails de recuperação de senha, enviados ao seu endereço.',
+    outsideVoice:
+      'A síntese de voz do seu navegador pode usar um serviço on-line, conforme o sistema. A voz do próprio servidor fica no servidor.',
+    outsideNothingElse: 'Nada mais: nenhuma fonte, script ou imagem é carregada de outro site.',
+    chatTitle: 'O chat nas partidas',
+    chat: 'As mensagens de uma partida ao vivo só são guardadas enquanto ela dura. Se você denunciar uma, ela é salva com o nome de usuário do autor para que o administrador possa ler, e apagada em no máximo 90 dias. Os jogadores que você bloqueia ficam no seu navegador.',
+    retentionTitle: 'Por quanto tempo',
+    retention:
+      'Seus dados ficam enquanto sua conta existir. As sessões expiram após 30 dias. O banco de dados é copiado todos os dias e cada cópia é mantida por 14 dias: dados apagados somem de vez depois de duas semanas.',
     deleteTitle: 'Excluir sua conta',
+    delete:
+      'Você pode excluir sua conta quando quiser, pelo perfil ou pela página dedicada, no aplicativo e no navegador. Tudo o que é só seu é apagado. Suas partidas, que também são dos seus adversários, ficam sob um nome anônimo, sem nada que aponte para você.',
+    rightsTitle: 'Seus direitos',
+    rights:
+      'Você pode pedir uma cópia dos seus dados, a correção ou a exclusão deles escrevendo ao contato indicado acima. Se discordar, também pode procurar a autoridade de proteção de dados do seu país.',
   },
 
   horsLigne: {

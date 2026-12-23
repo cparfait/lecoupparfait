@@ -793,8 +793,59 @@ export const ca: Traduction = {
 
   confidentialite: {
     title: 'Política de privadesa',
+    intro:
+      "Què sap de tu Le Coup Parfait, per què, durant quant de temps i com esborrar-ho tot. Sense anuncis, sense mesura d'audiència, sense revenda: res d'això no existeix aquí.",
+    updated: 'Actualitzat: {date}',
+    whoTitle: "Qui n'és responsable",
+    who: "Aquest lloc és una instància de Le Coup Parfait, un programari lliure. El gestiona el seu administrador, l'única persona amb accés al servidor i a la base de dades.",
+    contact: 'Per a qualsevol pregunta sobre les teves dades: {contact}.',
+    contactUnknown:
+      "Per a qualsevol pregunta sobre les teves dades, escriu a l'administrador d'aquesta instància.",
+    withoutAccountTitle: 'Sense compte',
+    withoutAccount:
+      'Pots jugar, aprendre i analitzar sense compte. Les preferències i el progrés es queden aleshores al teu navegador: el servidor no els veu. Només es desa una galeta, la de la llengua, perquè els missatges del servidor facin servir la correcta (un any).',
+    accountTitle: 'Amb compte',
+    accountPublic:
+      "El teu nom d'usuari, avatar, puntuacions, estadístiques i partides recents. Són públics: així funciona una classificació.",
+    accountPassword: 'Una empremta (hash) de la contrasenya, mai la contrasenya mateixa.',
+    accountGoogle:
+      "Si entres amb Google: l'identificador del teu compte de Google i, si està verificada, l'adreça de correu. Google, per la seva banda, sap que entres a Le Coup Parfait.",
+    accountEmail:
+      'La teva adreça de correu, si la dones: només serveix per recuperar la contrasenya.',
+    accountProgress:
+      'Les teves partides, el progrés (lliçons, problemes, carrera, repte del dia), les anàlisis i els estudis desats, els comptes que segueix el teu entrenador, les amistats i els reptes.',
+    accountSessions:
+      'Les teves sessions, amb el nom del navegador perquè reconeguis els teus dispositius, i la galeta que manté la sessió oberta (30 dies).',
     notificationsTitle: 'Notificacions',
+    notifications:
+      "Si les actives, el dispositiu es registra amb el teu fus horari, perquè el recordatori diari arribi a l'hora correcta. En un navegador, el contingut va xifrat només per a ell: Google, Mozilla o Apple el transmeten sense poder-lo llegir. A l'aplicació Android passa per Firebase Cloud Messaging, de Google, que en pot llegir el títol i el text, per exemple «Algú et convida a jugar». «Deixar de rebre-les» esborra el registre.",
+    outsideTitle: 'Què surt del servidor',
+    outsideTablebase:
+      "Finals de set peces o menys: només s'envia la posició a les taules de finals de Lichess.",
+    outsideImport:
+      "Importar les teves partides: el nom d'usuari que escrius s'envia a chess.com o Lichess.",
+    outsideLichess:
+      "Jugar a Lichess, si vincules el compte: el teu navegador parla directament amb Lichess, que veu les teves partides i la teva adreça IP. L'autorització es queda al teu dispositiu i no arriba mai a aquest servidor. «Desvincular» la revoca.",
+    outsideCoach:
+      "El teu entrenador, si li deixes seguir un compte: el teu nom d'usuari de Chess.com o Lichess es desa aquí, i el nostre servidor hi llegeix les teves partides regularment, fins que ho aturis.",
+    outsideAi:
+      "L'assistent d'IA, si el configures: la posició o les jugades, l'anàlisi i la teva pregunta van al proveïdor triat (OpenAI, Anthropic, Google, Mistral, OVHcloud…), sense els noms dels jugadors. La teva clau, si cal, passa per aquest servidor, que no la desa ni l'escriu en cap registre. Un model local, com Ollama, el crida directament el teu navegador.",
+    outsideEmail: 'Els correus de recuperació de contrasenya, enviats a la teva adreça.',
+    outsideVoice:
+      'La síntesi de veu del navegador pot fer servir un servei en línia, segons el sistema. La veu pròpia del servidor no en surt.',
+    outsideNothingElse:
+      "Res més: cap tipus de lletra, script ni imatge no es carrega des d'un altre lloc.",
+    chatTitle: 'El xat a les partides',
+    chat: "Els missatges d'una partida en directe només es conserven mentre dura. Si en denuncies un, es desa amb el nom de qui l'ha escrit perquè l'administrador el pugui llegir, i s'esborra com a màxim al cap de 90 dies. Els jugadors que bloqueges es queden al teu navegador.",
+    retentionTitle: 'Quant de temps',
+    retention:
+      'Les teves dades es conserven mentre existeixi el compte. Les sessions caduquen al cap de 30 dies. La base de dades es copia cada dia i cada còpia es guarda 14 dies: les dades esborrades desapareixen del tot al cap de dues setmanes.',
     deleteTitle: 'Eliminar el teu compte',
+    delete:
+      "Pots suprimir el compte quan vulguis, des del perfil o des de la pàgina dedicada, a l'aplicació i al navegador. S'esborra tot el que és només teu. Les teves partides, que també són dels teus rivals, queden amb un nom anònim, sense res que et senyali.",
+    rightsTitle: 'Els teus drets',
+    rights:
+      "Pots demanar una còpia de les teves dades, la correcció o la supressió escrivint al contacte indicat més amunt. En cas de desacord, també pots adreçar-te a l'autoritat de protecció de dades.",
   },
 
   horsLigne: {

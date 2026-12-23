@@ -825,8 +825,58 @@ export const ro: Traduction = {
 
   confidentialite: {
     title: 'Politica de confidențialitate',
+    intro:
+      'Ce știe Le Coup Parfait despre tine, de ce, cât timp și cum ștergi totul. Fără reclame, fără măsurarea audienței, fără revânzare: nimic din toate astea nu există aici.',
+    updated: 'Actualizat: {date}',
+    whoTitle: 'Cine răspunde',
+    who: 'Acest site este o instanță a Le Coup Parfait, un software liber. Îl întreține administratorul lui, singurul cu acces la server și la baza de date.',
+    contact: 'Pentru orice întrebare despre datele tale: {contact}.',
+    contactUnknown:
+      'Pentru orice întrebare despre datele tale, scrie administratorului acestei instanțe.',
+    withoutAccountTitle: 'Fără cont',
+    withoutAccount:
+      'Poți juca, învăța și analiza fără cont. Preferințele și progresul rămân atunci în browserul tău: serverul nu le vede. Se salvează un singur cookie, pentru limbă, ca mesajele serverului să fie în cea potrivită (un an).',
+    accountTitle: 'Cu cont',
+    accountPublic:
+      'Numele de utilizator, avatarul, punctajele, statisticile și partidele recente. Sunt publice: așa funcționează un clasament.',
+    accountPassword: 'O amprentă (hash) a parolei, niciodată parola însăși.',
+    accountGoogle:
+      'Dacă intri cu Google: identificatorul contului Google și, dacă e verificată, adresa de e-mail. Google, la rândul lui, află că intri în Le Coup Parfait.',
+    accountEmail: 'Adresa de e-mail, dacă o dai: servește doar la recuperarea parolei.',
+    accountProgress:
+      'Partidele tale, progresul (lecții, probleme, carieră, provocarea zilei), analizele și studiile salvate, conturile urmărite de antrenor, prietenii și provocările tale.',
+    accountSessions:
+      'Sesiunile tale, cu numele browserului ca să-ți recunoști dispozitivele, și cookie-ul care te ține conectat (30 de zile).',
     notificationsTitle: 'Notificări',
+    notifications:
+      'Dacă le activezi, dispozitivul e înregistrat cu fusul tău orar, ca memento-ul zilnic să vină la ora potrivită. Într-un browser, conținutul e criptat doar pentru el: Google, Mozilla sau Apple îl transmit fără să-l poată citi. În aplicația Android trece prin Firebase Cloud Messaging, de la Google, care poate citi titlul și textul, de exemplu „Cineva te invită la joc”. „Nu le mai primi” șterge înregistrarea.',
+    outsideTitle: 'Ce iese de pe server',
+    outsideTablebase:
+      'Finaluri cu cel mult șapte piese: doar poziția e trimisă la tablele de finaluri Lichess.',
+    outsideImport:
+      'Importul partidelor: numele de utilizator scris e trimis la chess.com sau Lichess.',
+    outsideLichess:
+      'Joc pe Lichess, dacă îți legi contul: browserul vorbește direct cu Lichess, care îți vede partidele și adresa IP. Autorizarea rămâne pe dispozitivul tău și nu ajunge niciodată la acest server. „Dezleagă” o revocă.',
+    outsideCoach:
+      'Antrenorul, dacă îl lași să urmărească un cont: numele tău de pe Chess.com sau Lichess e păstrat aici, iar serverul nostru îți citește acolo partidele regulat, până îl oprești.',
+    outsideAi:
+      'Asistentul AI, dacă îl configurezi: poziția sau mutările, analiza și întrebarea ta ajung la furnizorul ales (OpenAI, Anthropic, Google, Mistral, OVHcloud…), fără numele jucătorilor. Cheia ta, dacă e nevoie, trece prin acest server, care nu o păstrează și nu o scrie în niciun jurnal. Un model local, ca Ollama, e apelat direct din browserul tău.',
+    outsideEmail: 'E-mailurile de recuperare a parolei, trimise la adresa ta.',
+    outsideVoice:
+      'Sinteza vocală a browserului poate folosi un serviciu online, în funcție de sistem. Vocea proprie a serverului rămâne pe server.',
+    outsideNothingElse:
+      'Nimic altceva: niciun font, script sau imagine nu se încarcă de pe alt site.',
+    chatTitle: 'Chatul din partide',
+    chat: 'Mesajele dintr-o partidă live se păstrează doar cât durează ea. Dacă raportezi unul, e salvat cu numele autorului ca administratorul să-l poată citi, apoi șters în cel mult 90 de zile. Jucătorii pe care îi blochezi rămân în browserul tău.',
+    retentionTitle: 'Cât timp',
+    retention:
+      'Datele tale rămân cât timp există contul. Sesiunile expiră după 30 de zile. Baza de date e salvată zilnic și fiecare copie e ținută 14 zile: datele șterse dispar deci complet după două săptămâni.',
     deleteTitle: 'Șterge-ți contul',
+    delete:
+      'Îți poți șterge contul oricând, din profil sau din pagina dedicată, în aplicație și în browser. Tot ce e doar al tău se șterge. Partidele tale, care sunt și ale adversarilor, rămân sub un nume anonim, fără nimic care să ducă la tine.',
+    rightsTitle: 'Drepturile tale',
+    rights:
+      'Poți cere o copie a datelor tale, corectarea sau ștergerea lor scriind la contactul de mai sus. Dacă nu ești de acord, te poți adresa și autorității pentru protecția datelor.',
   },
 
   horsLigne: {

@@ -782,8 +782,58 @@ export const lt: Traduction = {
 
   confidentialite: {
     title: 'Privatumo politika',
+    intro:
+      'Ką Le Coup Parfait apie tave žino, kodėl, kiek laiko ir kaip viską ištrinti. Jokių reklamų, jokio lankomumo matavimo, jokio duomenų pardavimo: nieko tokio čia nėra.',
+    updated: 'Atnaujinta: {date}',
+    whoTitle: 'Kas atsakingas',
+    who: 'Ši svetainė yra laisvosios programos Le Coup Parfait diegimas. Ją prižiūri jos administratorius, ir tik jis turi prieigą prie serverio ir duomenų bazės.',
+    contact: 'Klausimais apie tavo duomenis: {contact}.',
+    contactUnknown: 'Klausimais apie tavo duomenis rašyk šios svetainės administratoriui.',
+    withoutAccountTitle: 'Be paskyros',
+    withoutAccount:
+      'Gali žaisti, mokytis ir analizuoti be paskyros. Nustatymai ir pažanga tada lieka tavo naršyklėje: serveris jų nemato. Išsaugomas vienas slapukas, kalbai, kad serverio pranešimai būtų tinkama kalba (vieneri metai).',
+    accountTitle: 'Su paskyra',
+    accountPublic:
+      'Tavo vartotojo vardas, avataras, reitingai, statistika ir naujausios partijos. Jie vieši: taip veikia reitingų lentelė.',
+    accountPassword: 'Tavo slaptažodžio maiša (hash), niekada pats slaptažodis.',
+    accountGoogle:
+      'Jei prisijungi su Google: tavo Google paskyros identifikatorius ir, jei patvirtintas, el. pašto adresas. Google savo ruožtu sužino, kad jungiesi prie Le Coup Parfait.',
+    accountEmail:
+      'Tavo el. pašto adresas, jei jį nurodai: jis naudojamas tik slaptažodžiui atkurti.',
+    accountProgress:
+      'Tavo partijos, pažanga (pamokos, uždaviniai, karjera, dienos iššūkis), išsaugotos analizės ir studijos, paskyros, kurias seka tavo treneris, draugai ir iššūkiai.',
+    accountSessions:
+      'Tavo seansai su naršyklės pavadinimu, kad atpažintum savo įrenginius, ir slapukas, kuris palaiko prisijungimą (30 dienų).',
     notificationsTitle: 'Pranešimai',
+    notifications:
+      'Jei juos įjungi, įrenginys užregistruojamas su tavo laiko juosta, kad dienos priminimas ateitų laiku. Naršyklėje turinys užšifruotas tik jai: Google, Mozilla ar Apple jį perduoda negalėdami perskaityti. „Android“ programėlėje jis eina per Google Firebase Cloud Messaging, kuri gali skaityti antraštę ir tekstą, pavyzdžiui, „Kažkas kviečia tave žaisti“. „Nebegauti“ ištrina registraciją.',
+    outsideTitle: 'Kas palieka serverį',
+    outsideTablebase:
+      'Endšpiliai su ne daugiau kaip septyniomis figūromis: į Lichess endšpilių bazes siunčiama tik pozicija.',
+    outsideImport:
+      'Partijų importas: įvestas vartotojo vardas siunčiamas į chess.com arba Lichess.',
+    outsideLichess:
+      'Žaidimas Lichess svetainėje, jei susieji paskyrą: tavo naršyklė bendrauja tiesiai su Lichess, kuri mato tavo partijas ir IP adresą. Leidimas lieka tavo įrenginyje ir niekada nepatenka į šį serverį. „Atsieti“ jį atšaukia.',
+    outsideCoach:
+      'Tavo treneris, jei leidi jam sekti paskyrą: tavo Chess.com ar Lichess vartotojo vardas saugomas čia, o mūsų serveris ten reguliariai skaito tavo partijas, kol tai sustabdysi.',
+    outsideAi:
+      'DI padėjėjas, jei jį nustatai: pozicija ar ėjimai, analizė ir tavo klausimas siunčiami pasirinktam teikėjui (OpenAI, Anthropic, Google, Mistral, OVHcloud…), be žaidėjų vardų. Raktas, jei jo reikia, eina per šį serverį, kuris jo nesaugo ir neįrašo į jokį žurnalą. Vietinį modelį, pavyzdžiui, Ollama, tavo naršyklė kviečia tiesiogiai.',
+    outsideEmail: 'Slaptažodžio atkūrimo laiškai tavo adresu.',
+    outsideVoice:
+      'Naršyklės kalbos sintezė, priklausomai nuo sistemos, gali naudoti internetinę paslaugą. Paties serverio balsas lieka serveryje.',
+    outsideNothingElse:
+      'Nieko daugiau: joks šriftas, scenarijus ar paveikslėlis neįkeliamas iš kitos svetainės.',
+    chatTitle: 'Pokalbiai partijose',
+    chat: 'Tiesioginės partijos žinutės saugomos tik jos metu. Jei apie kurią nors praneši, ji išsaugoma su autoriaus vartotojo vardu, kad administratorius galėtų perskaityti, ir ištrinama vėliausiai po 90 dienų. Užblokuoti žaidėjai lieka tavo naršyklėje.',
+    retentionTitle: 'Kiek laiko',
+    retention:
+      'Duomenys lieka, kol yra paskyra. Seansai baigiasi po 30 dienų. Duomenų bazės kopija daroma kasdien, ir kiekviena saugoma 14 dienų: ištrinti duomenys visiškai dingsta po dviejų savaičių.',
     deleteTitle: 'Ištrinti savo paskyrą',
+    delete:
+      'Paskyrą gali ištrinti bet kada, iš profilio arba specialaus puslapio, programėlėje ir naršyklėje. Ištrinama viskas, kas yra tik tavo. Partijos, kurios priklauso ir varžovams, lieka anoniminiu vardu, be nieko, kas rodytų į tave.',
+    rightsTitle: 'Tavo teisės',
+    rights:
+      'Gali prašyti savo duomenų kopijos, juos pataisyti ar ištrinti, rašydami aukščiau nurodytu kontaktu. Jei nesutinki, gali kreiptis ir į duomenų apsaugos instituciją.',
   },
 
   horsLigne: {
