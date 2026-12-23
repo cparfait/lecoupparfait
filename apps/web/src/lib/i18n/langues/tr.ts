@@ -182,6 +182,25 @@ export const tr: Traduction = {
 
   credits: {
     title: 'Katkılar ve lisanslar',
+    engines: 'Motorlar ve kurallar',
+    datasets: 'Veriler',
+    assets: 'Grafik ve sesler',
+    libraries: 'Kitaplıklar',
+    intro:
+      'Le Coup Parfait, başkalarının özgür emeği olmasa var olamazdı. Aşağıdakilerin hepsi lisansına uygun kullanılır ve bu sayfa da bunun parçasıdır: bu lisansların birkaçı kaynak gösterilmesini açıkça ister.',
+    licenceTitle: "Le Coup Parfait'nin lisansı",
+    licenceBefore: "Le Coup Parfait'nin lisansı:",
+    licenceStrong: 'GNU Affero General Public License v3 veya sonrası',
+    licenceAfter:
+      '. Bu seçim rastgele değil: Stockfish GPL lisanslıdır ve onu içeren her eser uyumlu bir lisans almak zorundadır. AGPL, çevrimiçi hizmetler için belirleyici bir madde ekler: değiştirilmiş bir sürümü barındıran, kaynak kodunu yayımlamalıdır.',
+    licenceConcretely:
+      'Uygulamada: kullanabilir, değiştirebilir, arkadaşların için barındırabilir, yeniden dağıtabilirsin. Tek yükümlülük, sonrakilere de aynı hakkı bırakmak.',
+    nonCommercialBefore: 'Şu lisanslı taş takımları:',
+    nonCommercialAfter:
+      '(ticari olmayan kullanım), ne kadar güzel olsalar da bilerek dışarıda bırakıldı: bu madde özgür dağıtımı olanaksız kılardı.',
+    moreAboutProject: 'Proje hakkında daha fazlası',
+    by: '{auteur}',
+    librariesCount: 'Uygulamada yer alan {n} kitaplık.',
   },
 
   play: {
@@ -2601,7 +2620,44 @@ export const tr: Traduction = {
   },
 
   about: {
+    licence: 'Özgür yazılım · AGPL-3.0',
+    title: 'Le Coup Parfait hakkında',
+    whatBefore: "Le Coup Parfait'nin amacı",
+    whatStrong: 'öğrenmek',
+    whatAfter:
+      ', yalnızca oynamak değil. Fark tek bir şeyde: hata yaptığında araç sana sadece bir sayı göstermez, neyi kaçırdığını satranççıların kullandığı sözcüklerle söyler.',
+    freeTitle: 'Neden ücretsiz',
+    free1:
+      "Çünkü burada hiçbir şey pahalı değil. Motor, Stockfish, özgür ve ücretsiz. Açılış ve problem verileri kamu malı, Lichess'in armağanı. Taşlar ve sesler özgür lisanslı. Ses, bu sunucuda çalışan özgür bir modelden ya da işletim sisteminden gelir: hiçbiri ücretli bir hizmetten geçmez.",
+    free2:
+      'Geriye yalnızca barındırma kalıyor ve bu uygulama mütevazı bir makinede çalışacak şekilde yapıldı. Ücretli özellik, abonelik ya da günlük sınır yok; ileride de planlanmıyor.',
+    dataTitle: 'Verilerine ne oluyor',
+    data1:
+      'İzleyici yok, reklam yok, ziyaretçi ölçümü yok. Yazı tipleri bu sunucudan gelir, IP adresin başka yere gitmesin diye. Yine de dışarı çıkanlar, o da yalnızca kullandığında (Lichess tablolarına gönderilen oyun sonları, oyunlarını içe aktarma, yapay zekâ asistanı, bildirimler), gizlilik politikasında anlatılır.',
+    data2:
+      'Tercihlerin tarayıcında durur. Hesap açarsan kullanıcı adını, parolanın özetini, puanlarını, oyunlarını ve ilerlemeni saklarız. E-posta isteğe bağlıdır ve yalnızca unutulan parolayı kurtarmaya yarar. Hesabını istediğin an silebilirsin.',
+    privacyLink: 'Gizlilik politikasını oku',
     howTitle: 'Nasıl işliyor',
+    how1: "İki motor birlikte çalışır. Tarayıcında Stockfish'in WebAssembly sürümü her hamleden sonra hiçbir yere bir şey göndermeden anında görüş bildirir. Sunucuda yerel bir sürüm, tam oyun analizleri için tüm gücüyle çalışır.",
+    how2Before: 'Açıklamalar bir dil modelinden değil, bu proje için yazılmış bir',
+    how2Strong: 'geometrik çözümleyiciden',
+    how2After:
+      'gelir: tahtada çatalları, açmazları, şişleri, geçer piyonları ve ileri karakolları, kırk kadar motifi tanır ve metni bunlardan yazar. Bu yüzden söylediği her şey tahtada doğrulanabilir ve aynı konum her zaman aynı açıklamayı verir.',
+    selfHostTitle: 'Kendin barındır',
+    selfHostBefore:
+      'Kod AGPL lisanslı. İndirebilir, değiştirebilir ve evinde çalıştırabilirsin: tek bir',
+    selfHostAfter:
+      'yeterli. Zaten böyle düşünüldü: sen ve arkadaşların için, kimseye bağlı olmayan bir kurulum.',
+    numbersTitle: 'Birkaç sayıyla',
+    openings: 'adı olan açılış',
+    puzzles: 'taktik problemi',
+    lessons: 'rehberli ders',
+    levels: 'rakip seviyesi',
+    personalities: 'kişilik, her biri kendi tarzında',
+    chapters: 'kariyer bölümü',
+    words: 'yalın dille açıklanan sözcük',
+    tablebases: 'taş: kusursuz oynanan oyun sonları',
+    credits: 'Kullanılan kaynakların emeği geçenleri ve lisansları',
   },
 
   lesson: {

@@ -184,6 +184,25 @@ export const zh: Traduction = {
 
   credits: {
     title: '鸣谢与许可',
+    engines: '引擎与规则',
+    datasets: '数据集',
+    assets: '图像与音效',
+    libraries: '程序库',
+    intro:
+      '没有他人的自由劳动，就没有 Le Coup Parfait。以下内容均按其许可使用，本页面也是其中一部分：好几项许可明确要求署名。',
+    licenceTitle: 'Le Coup Parfait 的许可',
+    licenceBefore: 'Le Coup Parfait 的许可是',
+    licenceStrong: 'GNU Affero General Public License v3 或更高版本',
+    licenceAfter:
+      '。这并非随意选择：Stockfish 采用 GPL，任何包含它的作品都必须采用兼容的许可。AGPL 为在线服务增加了关键条款：托管修改版的人必须公开其源代码。',
+    licenceConcretely:
+      '实际上：你可以使用、修改、为朋友托管、再分发。唯一的义务是让后来者也能这样做。',
+    nonCommercialBefore: '采用以下许可的棋子套装：',
+    nonCommercialAfter:
+      '（非商业用途）。它们再漂亮也被有意排除，因为该条款会使自由再分发无法实现。',
+    moreAboutProject: '更多项目信息',
+    by: '作者：{auteur}',
+    librariesCount: '应用中包含的 {n} 个库。',
   },
 
   play: {
@@ -2502,7 +2521,42 @@ export const zh: Traduction = {
   },
 
   about: {
+    licence: '自由软件 · AGPL-3.0',
+    title: '关于 Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait 是一个国际象棋平台，目的是',
+    whatStrong: '学习',
+    whatAfter:
+      '，而不只是下棋。区别只有一点：当你走错时，它不只显示一个数字，而是用棋手之间的语言告诉你错过了什么。',
+    freeTitle: '为什么免费',
+    free1:
+      '因为这里没有什么是昂贵的。引擎 Stockfish 自由且免费。开局和战术题数据属于公有领域，由 Lichess 提供。棋子和音效采用自由许可。语音来自运行在本服务器上的自由模型，或来自你的操作系统：都不经过付费服务。',
+    free2:
+      '剩下的只有托管费用，而这个应用在普通机器上就能运行。所以没有付费功能，没有订阅，没有每日限制，将来也不打算有。',
+    dataTitle: '你的数据会怎样',
+    data1:
+      '没有跟踪器，没有广告，没有访问统计。字体由本服务器提供，正是为了不让你的 IP 地址流向别处。仍会发出的内容，而且只在你使用时（提交给 Lichess 残局库的残局、导入对局、AI 助手、通知），在隐私政策中有详细说明。',
+    data2:
+      '你的偏好保存在浏览器中。如果创建账号，我们会保存用户名、密码的散列值、等级分、对局和进度。电子邮箱是可选的，只用于找回密码。你可以随时删除账号。',
+    privacyLink: '阅读隐私政策',
     howTitle: '测试方式',
+    how1: '两个引擎协同工作。在浏览器中，WebAssembly 版 Stockfish 在每步棋后立即给出意见，不向任何地方发送数据。在服务器上，原生版本全力运行，完成整局分析。',
+    how2Before: '讲解不是来自语言模型，而是来自',
+    how2Strong: '几何分析器',
+    how2After:
+      '，它专为本项目编写：能识别棋盘上的捉双、牵制、串击、通路兵和前哨等约四十种主题，并据此写出文字。因此它说的内容总能在棋盘上验证，同一局面永远得到同样的讲解。',
+    selfHostTitle: '自行托管',
+    selfHostBefore: '代码采用 AGPL 许可。你可以下载、修改并在家中运行：只需一条',
+    selfHostAfter: '即可。这正是设计初衷：为你和朋友提供一个独立的实例，不依赖任何人。',
+    numbersTitle: '几个数字',
+    openings: '个有名称的开局',
+    puzzles: '道战术题',
+    lessons: '节引导课程',
+    levels: '级对手',
+    personalities: '种个性，各有风格',
+    chapters: '个生涯章节',
+    words: '个用浅显语言解释的词',
+    tablebases: '子以内：完美残局',
+    credits: '所用资源的致谢与许可',
   },
 
   lesson: {

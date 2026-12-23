@@ -187,6 +187,25 @@ export const es: Traduction = {
 
   credits: {
     title: 'Créditos y licencias',
+    engines: 'Motores y reglas',
+    datasets: 'Datos',
+    assets: 'Gráficos y sonidos',
+    libraries: 'Bibliotecas',
+    intro:
+      'Le Coup Parfait no existiría sin el trabajo libre de otras personas. Todo lo que sigue se reutiliza respetando su licencia, y esta página forma parte de ello: varias de esas licencias exigen citar a sus autores.',
+    licenceTitle: 'La licencia de Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait se publica bajo la',
+    licenceStrong: 'GNU Affero General Public License v3 o posterior',
+    licenceAfter:
+      '. No es una elección al azar: Stockfish está bajo GPL y toda obra que lo integre debe adoptar una licencia compatible. La AGPL añade una cláusula decisiva para un servicio en línea: quien aloje una versión modificada debe publicar su código fuente.',
+    licenceConcretely:
+      'En la práctica: puedes usarlo, modificarlo, alojarlo para tus amigos y redistribuirlo. La única obligación es dejar que los siguientes hagan lo mismo.',
+    nonCommercialBefore: 'Los juegos de piezas con licencia',
+    nonCommercialAfter:
+      '(uso no comercial) se han descartado a propósito, por bonitos que sean: su cláusula haría imposible la redistribución libre.',
+    moreAboutProject: 'Más sobre el proyecto',
+    by: 'por {auteur}',
+    librariesCount: 'Las {n} bibliotecas integradas en la aplicación.',
   },
 
   play: {
@@ -2662,7 +2681,44 @@ export const es: Traduction = {
   },
 
   about: {
+    licence: 'Software libre · AGPL-3.0',
+    title: 'Acerca de Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait es una plataforma de ajedrez pensada para',
+    whatStrong: 'aprender',
+    whatAfter:
+      ', no solo para jugar. La diferencia está en una cosa: cuando cometes un error, la herramienta no se limita a mostrar un número, te dice qué se te escapó, con las palabras que usan los ajedrecistas.',
+    freeTitle: 'Por qué es gratis',
+    free1:
+      'Porque aquí nada cuesta caro. El motor, Stockfish, es libre y gratuito. Los datos de aperturas y problemas son de dominio público, cedidos por Lichess. Las piezas y los sonidos tienen licencia libre. La voz viene de un modelo libre que funciona en este servidor o de tu sistema operativo: ninguna pasa por un servicio de pago.',
+    free2:
+      'Solo queda el alojamiento, y esta aplicación está hecha para funcionar en una máquina modesta. No hay funciones de pago, ni suscripción, ni límite diario, y nada de eso está previsto para más adelante.',
+    dataTitle: 'Qué pasa con tus datos',
+    data1:
+      'Ningún rastreador, ninguna publicidad, ninguna medición de audiencia. Las fuentes se sirven desde este servidor para que tu dirección IP no salga a otra parte. Lo que sí sale, y solo cuando lo usas (finales enviados a las tablas de Lichess, importación de tus partidas, asistente de IA, notificaciones), se detalla en la política de privacidad.',
+    data2:
+      'Tus preferencias viven en tu navegador. Si creas una cuenta, guardamos tu nombre de usuario, una huella de tu contraseña, tus puntuaciones, tus partidas y tu progreso. El correo es opcional y solo sirve para recuperar una contraseña olvidada. Puedes eliminar tu cuenta cuando quieras.',
+    privacyLink: 'Leer la política de privacidad',
     howTitle: 'Cómo funciona',
+    how1: 'Dos motores trabajan juntos. En tu navegador, una versión WebAssembly de Stockfish opina al instante tras cada jugada, sin enviar nada a ninguna parte. En el servidor, una versión nativa trabaja a plena potencia para los análisis completos.',
+    how2Before: 'Las explicaciones no vienen de un modelo de lenguaje, sino de un',
+    how2Strong: 'analizador geométrico',
+    how2After:
+      'escrito para este proyecto: reconoce en el tablero horquillas, clavadas, enfiladas, peones pasados y puestos avanzados, unos cuarenta motivos, y redacta a partir de ahí. Por eso lo que afirma siempre se puede comprobar en el tablero, y la misma posición da siempre la misma explicación.',
+    selfHostTitle: 'Alójalo en tu casa',
+    selfHostBefore:
+      'El código tiene licencia AGPL. Puedes descargarlo, modificarlo y ejecutarlo en casa: basta con un',
+    selfHostAfter:
+      'y listo. Es incluso el uso previsto: una instancia para ti y tus amigos, sin depender de nadie.',
+    numbersTitle: 'En unas cifras',
+    openings: 'aperturas con nombre',
+    puzzles: 'problemas tácticos',
+    lessons: 'lecciones guiadas',
+    levels: 'niveles de rivales',
+    personalities: 'personalidades, cada una con su estilo',
+    chapters: 'capítulos de carrera',
+    words: 'palabras explicadas con claridad',
+    tablebases: 'piezas: finales jugados a la perfección',
+    credits: 'Créditos y licencias de los recursos usados',
   },
 
   lesson: {

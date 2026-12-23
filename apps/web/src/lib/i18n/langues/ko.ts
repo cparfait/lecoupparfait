@@ -155,6 +155,25 @@ export const ko: Traduction = {
 
   credits: {
     title: '출처 및 라이선스',
+    engines: '엔진과 규칙',
+    datasets: '데이터',
+    assets: '그래픽과 소리',
+    libraries: '라이브러리',
+    intro:
+      'Le Coup Parfait는 다른 사람들의 자유로운 작업 없이는 없었을 거예요. 아래의 모든 것은 라이선스에 따라 사용했고, 이 페이지도 그 일부예요. 여러 라이선스가 출처 표시를 분명히 요구해요.',
+    licenceTitle: 'Le Coup Parfait의 라이선스',
+    licenceBefore: 'Le Coup Parfait의 라이선스는',
+    licenceStrong: 'GNU Affero General Public License v3 이상',
+    licenceAfter:
+      '이에요. 우연한 선택이 아니에요. Stockfish는 GPL이고, 이를 포함하는 저작물은 호환되는 라이선스를 써야 해요. AGPL은 온라인 서비스에 결정적인 조항을 더해요. 수정판을 호스팅하는 사람은 소스 코드를 공개해야 해요.',
+    licenceConcretely:
+      '실제로는 쓰고, 고치고, 친구들을 위해 호스팅하고, 다시 배포할 수 있어요. 의무는 하나, 다음 사람도 똑같이 할 수 있게 하는 거예요.',
+    nonCommercialBefore: '다음 라이선스의 기물 세트는',
+    nonCommercialAfter:
+      '(비상업용) 아무리 아름다워도 일부러 뺐어요. 그 조항이 자유로운 재배포를 불가능하게 만들기 때문이에요.',
+    moreAboutProject: '프로젝트 더 알아보기',
+    by: '제작: {auteur}',
+    librariesCount: '앱에 포함된 라이브러리 {n}개.',
   },
 
   play: {
@@ -2488,7 +2507,43 @@ export const ko: Traduction = {
   },
 
   about: {
+    licence: '자유 소프트웨어 · AGPL-3.0',
+    title: 'Le Coup Parfait 소개',
+    whatBefore: 'Le Coup Parfait는 체스 플랫폼이에요. 목적은',
+    whatStrong: '배우기',
+    whatAfter:
+      ', 두기만이 아니에요. 차이는 하나예요. 실수했을 때 숫자만 보여 주지 않고, 무엇을 놓쳤는지 체스 플레이어들이 쓰는 말로 알려 줘요.',
+    freeTitle: '왜 무료인가요',
+    free1:
+      '여기에는 비싼 것이 없으니까요. 엔진 Stockfish는 자유롭고 무료예요. 오프닝과 퍼즐 데이터는 Lichess가 제공한 퍼블릭 도메인이에요. 기물과 소리는 자유 라이선스예요. 음성은 이 서버의 자유 모델이나 운영체제에서 나와요. 어느 것도 유료 서비스를 거치지 않아요.',
+    free2:
+      '남는 것은 호스팅뿐이고, 이 앱은 소박한 컴퓨터에서도 돌아가도록 만들었어요. 그래서 유료 기능도, 구독도, 하루 제한도 없고, 앞으로도 계획이 없어요.',
+    dataTitle: '내 데이터는 어떻게 되나요',
+    data1:
+      '추적기도, 광고도, 방문자 측정도 없어요. 글꼴은 이 서버에서 보내요. IP 주소가 다른 곳으로 가지 않게 하려는 거예요. 그래도 나가는 것, 그것도 사용할 때만 나가는 것(Lichess 테이블베이스로 보내는 엔드게임, 대국 가져오기, AI 도우미, 알림)은 개인정보 처리방침에 자세히 있어요.',
+    data2:
+      '설정은 브라우저에 저장돼요. 계정을 만들면 사용자 이름, 비밀번호 해시, 레이팅, 대국, 진행 상황을 보관해요. 이메일은 선택이고 잊은 비밀번호를 되찾을 때만 써요. 계정은 언제든 삭제할 수 있어요.',
+    privacyLink: '개인정보 처리방침 읽기',
     howTitle: '진행 방식',
+    how1: '두 엔진이 함께 일해요. 브라우저에서는 WebAssembly판 Stockfish가 매 수 뒤 바로 의견을 내고, 어디에도 아무것도 보내지 않아요. 서버에서는 네이티브판이 전력을 다해 대국 전체를 분석해요.',
+    how2Before: '해설은 언어 모델이 쓰지 않아요. 쓰는 것은',
+    how2Strong: '기하학적 분석기',
+    how2After:
+      '예요. 이 프로젝트를 위해 만들었고, 체스판에서 포크, 핀, 스큐어, 통과한 폰, 전초기지 등 마흔 가지쯤의 모티프를 알아보고 그것으로 글을 써요. 그래서 하는 말은 언제나 체스판에서 확인할 수 있고, 같은 포지션은 늘 같은 해설이 나와요.',
+    selfHostTitle: '직접 호스팅하기',
+    selfHostBefore: '코드는 AGPL이에요. 내려받아 고치고 집에서 돌릴 수 있어요.',
+    selfHostAfter:
+      '하나면 충분해요. 원래 그렇게 쓰라고 만들었어요. 나와 친구들만의, 누구에게도 기대지 않는 서버로요.',
+    numbersTitle: '숫자로 보기',
+    openings: '이름 있는 오프닝',
+    puzzles: '전술 퍼즐',
+    lessons: '안내 레슨',
+    levels: '상대 레벨',
+    personalities: '저마다 스타일이 다른 성격',
+    chapters: '커리어 장',
+    words: '쉬운 말로 풀이한 용어',
+    tablebases: '기물 이하: 완벽하게 두는 엔드게임',
+    credits: '사용한 자료의 출처와 라이선스',
   },
 
   lesson: {

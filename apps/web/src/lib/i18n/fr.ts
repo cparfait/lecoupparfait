@@ -198,6 +198,10 @@ export const fr = {
 
   credits: {
     title: 'Crédits & licences',
+    engines: 'Moteurs et règles',
+    datasets: 'Jeux de données',
+    assets: 'Ressources graphiques et sonores',
+    libraries: 'Bibliothèques',
     intro:
       'Le Coup Parfait n’aurait pas pu exister sans le travail libre d’autres personnes. Tout ce qui suit est réutilisé dans le respect de sa licence — et cette page en fait partie : plusieurs de ces licences exigent explicitement l’attribution.',
     licenceTitle: 'La licence du Coup Parfait',

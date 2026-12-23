@@ -156,6 +156,25 @@ export const az: Traduction = {
 
   credits: {
     title: 'Təşəkkürlər və lisenziyalar',
+    engines: 'Mühərriklər və qaydalar',
+    datasets: 'Məlumatlar',
+    assets: 'Qrafika və səslər',
+    libraries: 'Kitabxanalar',
+    intro:
+      'Le Coup Parfait başqalarının azad əməyi olmasa mövcud olmazdı. Aşağıdakıların hamısı öz lisenziyasına uyğun istifadə olunur və bu səhifə də onun bir hissəsidir: bir neçə lisenziya müəlliflərin göstərilməsini açıq tələb edir.',
+    licenceTitle: 'Le Coup Parfait lisenziyası',
+    licenceBefore: 'Le Coup Parfait-in lisenziyası:',
+    licenceStrong: 'GNU Affero General Public License v3 və ya daha yeni',
+    licenceAfter:
+      '. Seçim təsadüfi deyil: Stockfish GPL altındadır və onu özündə saxlayan hər əsər uyğun lisenziya seçməlidir. AGPL onlayn xidmət üçün həlledici şərt əlavə edir: dəyişdirilmiş versiyanı yerləşdirən onun mənbə kodunu açıqlamalıdır.',
+    licenceConcretely:
+      'Əməldə: ondan istifadə edə, onu dəyişə, dostların üçün yerləşdirə və yaya bilərsən. Yeganə öhdəlik növbətilərə də eyni haqqı verməkdir.',
+    nonCommercialBefore: 'Bu lisenziyalı fiqur dəstləri:',
+    nonCommercialAfter:
+      '(qeyri-kommersiya), nə qədər gözəl olsalar da, bilərəkdən kənarda qalıb: bu şərt azad yayılmanı qeyri-mümkün edərdi.',
+    moreAboutProject: 'Layihə haqqında daha çox',
+    by: 'müəllif: {auteur}',
+    librariesCount: 'Tətbiqə daxil olan {n} kitabxana.',
   },
 
   play: {
@@ -2517,7 +2536,43 @@ export const az: Traduction = {
   },
 
   about: {
+    licence: 'Azad proqram · AGPL-3.0',
+    title: 'Le Coup Parfait haqqında',
+    whatBefore: 'Le Coup Parfait şahmat platformasıdır, məqsədi',
+    whatStrong: 'öyrənmək',
+    whatAfter:
+      ', təkcə oynamaq deyil. Fərq bir şeydədir: səhv edəndə alət sadəcə rəqəm göstərmir, nəyin gözündən qaçdığını şahmatçıların öz sözləri ilə deyir.',
+    freeTitle: 'Niyə pulsuzdur',
+    free1:
+      'Çünki burada heç nə baha deyil. Stockfish mühərriki azad və pulsuzdur. Debüt və tapşırıq məlumatları ictimai mülkiyyətdir, Lichess-in hədiyyəsidir. Fiqurlar və səslər azad lisenziyalıdır. Nitq səsi bu serverdəki azad modeldən və ya əməliyyat sistemindən gəlir: heç biri ödənişli xidmətdən keçmir.',
+    free2:
+      'Qalan yalnız hostinqdir, bu tətbiq isə sadə kompüterdə də işləyir. Ona görə ödənişli funksiya, abunə və ya gündəlik limit yoxdur, gələcəkdə də planlaşdırılmır.',
+    dataTitle: 'Məlumatlarına nə olur',
+    data1:
+      'İzləyici yoxdur, reklam yoxdur, ziyarət ölçümü yoxdur. Şriftlər bu serverdən gəlir ki, IP ünvanın başqa yerə getməsin. Yenə də çölə çıxanlar, o da yalnız istifadə edəndə (Lichess cədvəllərinə göndərilən endşpillər, partiyaların idxalı, Sİ köməkçisi, bildirişlər), məxfilik siyasətində izah olunur.',
+    data2:
+      'Ayarların brauzerində qalır. Hesab yaratsan, istifadəçi adını, parolun heşini, reytinqləri, partiyaları və irəliləyişi saxlayırıq. E-poçt məcburi deyil və yalnız unudulmuş parolu bərpa etməyə yarayır. Hesabını istənilən vaxt silə bilərsən.',
+    privacyLink: 'Məxfilik siyasətini oxu',
     howTitle: 'Necə işləyir',
+    how1: 'İki mühərrik birlikdə işləyir. Brauzerdə Stockfish-in WebAssembly versiyası hər gedişdən sonra heç yerə heç nə göndərmədən dərhal rəy bildirir. Serverdə yerli versiya bütöv partiyaların təhlili üçün tam güclə işləyir.',
+    how2Before: 'İzahları dil modeli yox, bu layihə üçün yazılmış',
+    how2Strong: 'həndəsi analizator',
+    how2After:
+      'yazır: taxtada çəngəlləri, bağlamaları, şişləri, keçid piyadaları və ön postları, qırxa yaxın motivi tanıyır və mətni onlardan qurur. Ona görə dediyi hər şeyi taxtada yoxlamaq olar və eyni mövqe həmişə eyni izahı verir.',
+    selfHostTitle: 'Özündə yerləşdir',
+    selfHostBefore: 'Kod AGPL lisenziyalıdır. Onu yükləyə, dəyişə və evdə işlədə bilərsən: bircə',
+    selfHostAfter:
+      'kifayətdir. Elə belə də düşünülüb: sənin və dostların üçün, heç kimdən asılı olmayan quraşdırma.',
+    numbersTitle: 'Rəqəmlərlə',
+    openings: 'adlandırılmış debüt',
+    puzzles: 'taktiki tapşırıq',
+    lessons: 'bələdçili dərs',
+    levels: 'rəqib səviyyəsi',
+    personalities: 'şəxsiyyət, hər biri öz üslubunda',
+    chapters: 'karyera fəsli',
+    words: 'sadə dillə izah olunmuş söz',
+    tablebases: 'fiqur: qüsursuz oynanan endşpillər',
+    credits: 'İstifadə olunan resursların müəllifləri və lisenziyaları',
   },
 
   lesson: {

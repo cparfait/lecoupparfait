@@ -181,6 +181,25 @@ export const cs: Traduction = {
 
   credits: {
     title: 'Poděkování a licence',
+    engines: 'Enginy a pravidla',
+    datasets: 'Data',
+    assets: 'Grafika a zvuky',
+    libraries: 'Knihovny',
+    intro:
+      'Le Coup Parfait by nevznikl bez svobodné práce jiných. Vše níže se používá podle své licence a tato stránka k tomu patří: několik licencí výslovně vyžaduje uvedení autorů.',
+    licenceTitle: 'Licence Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait vychází pod',
+    licenceStrong: 'GNU Affero General Public License v3 nebo novější',
+    licenceAfter:
+      '. Není to náhoda: Stockfish je pod GPL a každé dílo, které ho obsahuje, musí zvolit slučitelnou licenci. AGPL přidává rozhodující podmínku pro online službu: kdo provozuje upravenou verzi, musí zveřejnit její zdrojový kód.',
+    licenceConcretely:
+      'V praxi: můžeš ji používat, upravovat, provozovat pro přátele i dál šířit. Jedinou povinností je dovolit dalším totéž.',
+    nonCommercialBefore: 'Sady figur pod licencí',
+    nonCommercialAfter:
+      '(nekomerční použití) jsme záměrně vynechali, jakkoli jsou krásné: jejich podmínka by znemožnila volné šíření.',
+    moreAboutProject: 'Více o projektu',
+    by: 'autor: {auteur}',
+    librariesCount: 'Knihovny obsažené v aplikaci: {n}.',
   },
 
   play: {
@@ -2578,7 +2597,43 @@ export const cs: Traduction = {
   },
 
   about: {
+    licence: 'Svobodný software · AGPL-3.0',
+    title: 'O Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait je šachová platforma vytvořená k',
+    whatStrong: 'učení',
+    whatAfter:
+      ', nejen ke hraní. Rozdíl je v jediné věci: když uděláš chybu, nástroj neukáže jen číslo, ale řekne, co ti uniklo, slovy, která šachisté používají.',
+    freeTitle: 'Proč je zdarma',
+    free1:
+      'Protože tu nic není drahé. Engine Stockfish je svobodný a zdarma. Data o zahájeních a úlohách jsou volná, darovaná Lichessem. Figury a zvuky mají svobodné licence. Hlas pochází ze svobodného modelu na tomto serveru nebo z tvého operačního systému: nic nejde přes placenou službu.',
+    free2:
+      'Zbývá jen hosting a tahle aplikace běží i na skromném stroji. Žádné placené funkce, žádné předplatné, žádný denní limit, a nic z toho se nechystá ani později.',
+    dataTitle: 'Co se děje s tvými daty',
+    data1:
+      'Žádné sledování, žádná reklama, žádné měření návštěvnosti. Písma posílá tento server, právě aby tvá IP adresa nešla jinam. Co přece jen odchází, a jen když to používáš (koncovky do tabulek Lichess, import partií, asistent AI, oznámení), popisují zásady ochrany soukromí.',
+    data2:
+      'Nastavení žije v tvém prohlížeči. Pokud si založíš účet, uchováme uživatelské jméno, otisk hesla, ratingy, partie a pokrok. E-mail je nepovinný a slouží jen k obnově zapomenutého hesla. Účet můžeš kdykoli smazat.',
+    privacyLink: 'Přečíst zásady ochrany soukromí',
     howTitle: 'Jak to funguje',
+    how1: 'Dva enginy pracují společně. V prohlížeči verze Stockfishe ve WebAssembly okamžitě posoudí každý tah a nic nikam neposílá. Na serveru běží nativní verze na plný výkon pro rozbory celých partií.',
+    how2Before: 'Vysvětlení nepíše jazykový model, ale',
+    how2Strong: 'geometrický analyzátor',
+    how2After:
+      'napsaný pro tento projekt: na šachovnici pozná vidličky, vazby, rentgeny, volné pěšce a předsunuté pozice, asi čtyřicet motivů, a z nich text skládá. Proto lze vše ověřit na šachovnici a stejná pozice dá vždy stejné vysvětlení.',
+    selfHostTitle: 'Provozuj si to doma',
+    selfHostBefore: 'Kód je pod licencí AGPL. Můžeš ho stáhnout, upravit a spustit doma: jedno',
+    selfHostAfter:
+      'stačí. Tak je to i zamýšleno: vlastní instance pro tebe a přátele, na nikom nezávislá.',
+    numbersTitle: 'V číslech',
+    openings: 'pojmenovaná zahájení',
+    puzzles: 'taktické úlohy',
+    lessons: 'lekce s průvodcem',
+    levels: 'úrovně soupeřů',
+    personalities: 'osobnosti, každá se svým stylem',
+    chapters: 'kapitoly kariéry',
+    words: 'slova vysvětlená srozumitelně',
+    tablebases: 'figur: dokonale hrané koncovky',
+    credits: 'Autoři a licence použitých zdrojů',
   },
 
   lesson: {

@@ -156,6 +156,25 @@ export const lt: Traduction = {
 
   credits: {
     title: 'Padėkos ir licencijos',
+    engines: 'Varikliai ir taisyklės',
+    datasets: 'Duomenys',
+    assets: 'Grafika ir garsai',
+    libraries: 'Bibliotekos',
+    intro:
+      'Le Coup Parfait nebūtų be laisvo kitų žmonių darbo. Visa, kas žemiau, naudojama pagal savo licenciją, ir šis puslapis yra jos dalis: kelios licencijos aiškiai reikalauja nurodyti autorius.',
+    licenceTitle: 'Le Coup Parfait licencija',
+    licenceBefore: 'Le Coup Parfait platinamas pagal',
+    licenceStrong: 'GNU Affero General Public License v3 arba naujesnę',
+    licenceAfter:
+      '. Pasirinkimas neatsitiktinis: „Stockfish“ turi GPL, ir kiekvienas jį įtraukiantis kūrinys privalo rinktis suderinamą licenciją. AGPL prideda internetinei paslaugai lemiamą sąlygą: kas talpina pakeistą versiją, turi paskelbti jos pirminį kodą.',
+    licenceConcretely:
+      'Praktiškai: gali jį naudoti, keisti, talpinti draugams ir platinti toliau. Vienintelė pareiga – leisti kitiems daryti tą patį.',
+    nonCommercialBefore: 'Figūrų rinkiniai su licencija',
+    nonCommercialAfter:
+      '(nekomerciniam naudojimui) sąmoningai palikti nuošalyje, kad ir kokie gražūs: ši sąlyga padarytų laisvą platinimą neįmanomą.',
+    moreAboutProject: 'Daugiau apie projektą',
+    by: 'autorius: {auteur}',
+    librariesCount: 'Programėlėje esančios bibliotekos: {n}.',
   },
 
   play: {
@@ -2522,7 +2541,44 @@ export const lt: Traduction = {
   },
 
   about: {
+    licence: 'Laisva programinė įranga · AGPL-3.0',
+    title: 'Apie Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait yra šachmatų platforma, sukurta',
+    whatStrong: 'mokytis',
+    whatAfter:
+      ', o ne tik žaisti. Skirtumas vienas: kai suklysti, įrankis ne tik parodo skaičių, bet ir pasako, kas liko nepastebėta, pačių šachmatininkų žodžiais.',
+    freeTitle: 'Kodėl tai nemokama',
+    free1:
+      'Nes čia nieko brangaus nėra. Variklis „Stockfish“ laisvas ir nemokamas. Debiutų ir uždavinių duomenys yra viešoji nuosavybė, „Lichess“ dovana. Figūros ir garsai turi laisvas licencijas. Balsas ateina iš laisvo modelio šiame serveryje arba iš tavo operacinės sistemos: nė vienas neina per mokamą paslaugą.',
+    free2:
+      'Lieka tik priegloba, o ši programėlė veikia ir kukliame kompiuteryje. Todėl nėra nei mokamų funkcijų, nei prenumeratos, nei dienos ribos, ir nieko tokio neplanuojama vėliau.',
+    dataTitle: 'Kas nutinka tavo duomenims',
+    data1:
+      'Jokių sekiklių, jokios reklamos, jokio lankomumo matavimo. Šriftai ateina iš šio serverio būtent tam, kad tavo IP adresas nekeliautų kitur. Kas vis dėlto išeina, ir tik tada, kai tuo naudojiesi (endšpiliai į „Lichess“ lenteles, partijų importas, DI pagalbininkas, pranešimai), aprašyta privatumo politikoje.',
+    data2:
+      'Nustatymai laikomi tavo naršyklėje. Jei susikuri paskyrą, saugome vartotojo vardą, slaptažodžio maišą, reitingus, partijas ir pažangą. El. pašto adresas neprivalomas ir skirtas tik pamirštam slaptažodžiui atkurti. Paskyrą gali ištrinti bet kada.',
+    privacyLink: 'Skaityti privatumo politiką',
     howTitle: 'Kaip tai veikia',
+    how1: 'Du varikliai dirba kartu. Naršyklėje „Stockfish“ „WebAssembly“ versija iš karto po kiekvieno ėjimo pasako nuomonę, nieko niekur nesiųsdama. Serveryje vietinė versija visa galia analizuoja ištisas partijas.',
+    how2Before: 'Paaiškinimus rašo ne kalbos modelis, o',
+    how2Strong: 'geometrinis analizatorius',
+    how2After:
+      'sukurtas šiam projektui: jis lentoje atpažįsta šakutes, surišimus, iešmus, praeinamuosius pėstininkus ir forpostus, apie keturiasdešimt motyvų, ir rašo jais remdamasis. Todėl viską, ką jis teigia, galima patikrinti lentoje, o ta pati pozicija visada duoda tą patį paaiškinimą.',
+    selfHostTitle: 'Laikyk pas save',
+    selfHostBefore:
+      'Kodui taikoma AGPL licencija. Gali jį atsisiųsti, keisti ir paleisti namuose: vieno',
+    selfHostAfter:
+      'pakanka. Taip ir sumanyta: atskiras diegimas tau ir draugams, nepriklausantis nuo nieko.',
+    numbersTitle: 'Skaičiais',
+    openings: 'pavadinti debiutai',
+    puzzles: 'taktikos uždaviniai',
+    lessons: 'pamokos su vedliu',
+    levels: 'varžovų lygiai',
+    personalities: 'asmenybės, kiekviena savo stiliaus',
+    chapters: 'karjeros skyriai',
+    words: 'paprastai paaiškinti žodžiai',
+    tablebases: 'figūros: nepriekaištingai sužaisti endšpiliai',
+    credits: 'Naudotų išteklių autoriai ir licencijos',
   },
 
   lesson: {

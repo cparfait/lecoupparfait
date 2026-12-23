@@ -186,6 +186,25 @@ export const ro: Traduction = {
 
   credits: {
     title: 'Mulțumiri și licențe',
+    engines: 'Motoare și reguli',
+    datasets: 'Date',
+    assets: 'Grafică și sunete',
+    libraries: 'Biblioteci',
+    intro:
+      'Le Coup Parfait n-ar exista fără munca liberă a altora. Tot ce urmează e refolosit conform licenței sale, iar această pagină face parte din asta: mai multe licențe cer explicit menționarea autorilor.',
+    licenceTitle: 'Licența Le Coup Parfait',
+    licenceBefore: 'Le Coup Parfait este publicat sub',
+    licenceStrong: 'GNU Affero General Public License v3 sau ulterioară',
+    licenceAfter:
+      '. Alegerea nu e întâmplătoare: Stockfish e sub GPL și orice lucrare care îl include trebuie să adopte o licență compatibilă. AGPL adaugă o clauză decisivă pentru un serviciu online: cine găzduiește o versiune modificată trebuie să-i publice codul sursă.',
+    licenceConcretely:
+      'Practic: îl poți folosi, modifica, găzdui pentru prieteni și redistribui. Singura obligație e să-i lași pe următorii să facă la fel.',
+    nonCommercialBefore: 'Seturile de piese sub licența',
+    nonCommercialAfter:
+      '(uz necomercial) au fost lăsate deoparte intenționat, oricât de frumoase ar fi: clauza lor ar face imposibilă redistribuirea liberă.',
+    moreAboutProject: 'Mai multe despre proiect',
+    by: 'de {auteur}',
+    librariesCount: 'Cele {n} biblioteci incluse în aplicație.',
   },
 
   play: {
@@ -2645,7 +2664,43 @@ export const ro: Traduction = {
   },
 
   about: {
+    licence: 'Software liber · AGPL-3.0',
+    title: 'Despre Le Coup Parfait',
+    whatBefore: 'Le Coup Parfait este o platformă de șah făcută pentru a',
+    whatStrong: 'învăța',
+    whatAfter:
+      ', nu doar pentru a juca. Diferența stă într-un singur lucru: când greșești, instrumentul nu arată doar un număr, ci îți spune ce ți-a scăpat, cu vorbele pe care le folosesc șahiștii.',
+    freeTitle: 'De ce e gratuit',
+    free1:
+      'Pentru că aici nimic nu costă mult. Motorul, Stockfish, e liber și gratuit. Datele despre deschideri și probleme sunt în domeniul public, oferite de Lichess. Piesele și sunetele au licențe libere. Vocea vine de la un model liber care rulează pe acest server sau de la sistemul tău de operare: niciuna nu trece printr-un serviciu plătit.',
+    free2:
+      'Rămâne doar găzduirea, iar aplicația e făcută să ruleze pe o mașină modestă. Nu există deci funcții plătite, abonament sau limită zilnică, și nimic din toate acestea nu e prevăzut pentru mai târziu.',
+    dataTitle: 'Ce se întâmplă cu datele tale',
+    data1:
+      'Niciun tracker, nicio reclamă, nicio măsurare a audienței. Fonturile vin de pe acest server, tocmai ca adresa ta IP să nu ajungă în altă parte. Ce pleacă totuși, și numai când folosești (finaluri trimise la tabelele Lichess, importul partidelor, asistentul IA, notificările), e detaliat în politica de confidențialitate.',
+    data2:
+      'Preferințele tale stau în browser. Dacă îți faci cont, păstrăm numele de utilizator, o amprentă a parolei, ratingurile, partidele și progresul. Adresa de e-mail e opțională și servește doar la recuperarea unei parole uitate. Îți poți șterge contul oricând.',
+    privacyLink: 'Citește politica de confidențialitate',
     howTitle: 'Cum funcționează',
+    how1: 'Două motoare lucrează împreună. În browser, o versiune WebAssembly a lui Stockfish își dă părerea imediat după fiecare mutare, fără să trimită nimic nicăieri. Pe server, o versiune nativă rulează la putere maximă pentru analizele complete.',
+    how2Before: 'Explicațiile nu vin de la un model lingvistic, ci de la un',
+    how2Strong: 'analizor geometric',
+    how2After:
+      'scris pentru acest proiect: recunoaște pe tablă furculițe, legări, frigări, pioni liberi și avanposturi, vreo patruzeci de motive, și scrie pornind de aici. De aceea, tot ce afirmă se poate verifica pe tablă, iar aceeași poziție dă mereu aceeași explicație.',
+    selfHostTitle: 'Găzduiește-l chiar tu',
+    selfHostBefore: 'Codul e sub licența AGPL. Îl poți descărca, modifica și rula acasă: un singur',
+    selfHostAfter:
+      'ajunge. Asta e chiar ideea: o instanță pentru tine și prietenii tăi, fără să depinzi de nimeni.',
+    numbersTitle: 'În câteva cifre',
+    openings: 'deschideri cu nume',
+    puzzles: 'probleme tactice',
+    lessons: 'lecții ghidate',
+    levels: 'niveluri de adversari',
+    personalities: 'personalități, fiecare cu stilul ei',
+    chapters: 'capitole de carieră',
+    words: 'cuvinte explicate pe înțeles',
+    tablebases: 'piese: finaluri jucate perfect',
+    credits: 'Autorii și licențele resurselor folosite',
   },
 
   lesson: {

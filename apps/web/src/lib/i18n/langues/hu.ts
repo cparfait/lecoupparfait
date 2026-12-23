@@ -182,6 +182,25 @@ export const hu: Traduction = {
 
   credits: {
     title: 'Köszönetnyilvánítás és licencek',
+    engines: 'Motorok és szabályok',
+    datasets: 'Adatok',
+    assets: 'Grafika és hangok',
+    libraries: 'Könyvtárak',
+    intro:
+      'A Le Coup Parfait nem létezne mások szabad munkája nélkül. Minden alábbit a licence szerint használunk, és ez az oldal is ennek része: több licenc kifejezetten kéri a szerzők megnevezését.',
+    licenceTitle: 'A Le Coup Parfait licence',
+    licenceBefore: 'A Le Coup Parfait licence:',
+    licenceStrong: 'GNU Affero General Public License v3 vagy újabb',
+    licenceAfter:
+      '. Ez nem véletlen: a Stockfish GPL alatt áll, és minden mű, amely tartalmazza, összeférő licencet kell válasszon. Az AGPL egy online szolgáltatásnál döntő feltételt ad hozzá: aki módosított változatot futtat, közzé kell tennie a forráskódját.',
+    licenceConcretely:
+      'A gyakorlatban: használhatod, módosíthatod, futtathatod a barátaidnak, továbbadhatod. Az egyetlen kötelesség, hogy a következők is ezt tehessék.',
+    nonCommercialBefore: 'A következő licencű bábukészleteket:',
+    nonCommercialAfter:
+      '(nem kereskedelmi használat) szándékosan kihagytuk, bármilyen szépek: a feltételük lehetetlenné tenné a szabad terjesztést.',
+    moreAboutProject: 'Még a projektről',
+    by: 'szerző: {auteur}',
+    librariesCount: 'Az alkalmazásba épített {n} könyvtár.',
   },
 
   play: {
@@ -2630,7 +2649,43 @@ export const hu: Traduction = {
   },
 
   about: {
+    licence: 'Szabad szoftver · AGPL-3.0',
+    title: 'A Le Coup Parfait névjegye',
+    whatBefore: 'A Le Coup Parfait sakkplatform, amelynek célja a',
+    whatStrong: 'tanulás',
+    whatAfter:
+      ', nem csak a játék. A különbség egyetlen dologban rejlik: ha hibázol, az eszköz nem csupán egy számot mutat, hanem elmondja, mi kerülte el a figyelmed, a sakkozók szavaival.',
+    freeTitle: 'Miért ingyenes',
+    free1:
+      'Mert itt semmi sem drága. A motor, a Stockfish, szabad és ingyenes. A megnyitások és feladványok adatai közkincsek, a Lichess ajándékai. A bábuk és a hangok szabad licencűek. A beszédhang egy ezen a szerveren futó szabad modelltől vagy az operációs rendszeredtől jön: egyik sem fizetős szolgáltatás.',
+    free2:
+      'Csak a tárhely marad, és ez az alkalmazás szerény gépen is elfut. Nincs tehát fizetős funkció, előfizetés vagy napi korlát, és később sem tervezünk ilyet.',
+    dataTitle: 'Mi történik az adataiddal',
+    data1:
+      'Nincs követés, nincs reklám, nincs látogatottságmérés. A betűtípusokat ez a szerver adja, éppen azért, hogy az IP-címed ne kerüljön máshová. Ami mégis kimegy, és csak akkor, ha használod (végjátékok a Lichess tábláihoz, játszmák importja, MI-asszisztens, értesítések), azt az adatvédelmi szabályzat részletezi.',
+    data2:
+      'A beállításaid a böngésződben vannak. Ha fiókot hozol létre, tároljuk a felhasználóneved, a jelszavad lenyomatát, az értékszámaid, a játszmáid és a haladásod. Az e-mail-cím nem kötelező, csak az elfelejtett jelszó visszaállítására való. A fiókodat bármikor törölheted.',
+    privacyLink: 'Az adatvédelmi szabályzat elolvasása',
     howTitle: 'Hogyan működik',
+    how1: 'Két motor dolgozik együtt. A böngésződben a Stockfish WebAssembly változata minden lépés után azonnal véleményt mond, és semmit sem küld sehová. A szerveren egy natív változat teljes erővel fut a teljes játszmák elemzéséhez.',
+    how2Before: 'A magyarázatokat nem nyelvi modell írja, hanem egy',
+    how2Strong: 'geometriai elemző,',
+    how2After:
+      'amely ehhez a projekthez készült: felismeri a táblán a villákat, kötéseket, nyársakat, szabadgyalogokat és előőrsöket, mintegy negyven motívumot, és ezekből ír. Ezért amit állít, az mindig ellenőrizhető a táblán, és ugyanaz az állás mindig ugyanazt a magyarázatot adja.',
+    selfHostTitle: 'Futtasd magad',
+    selfHostBefore: 'A kód AGPL licencű. Letöltheted, módosíthatod és otthon futtathatod: egyetlen',
+    selfHostAfter:
+      'elég. Így is terveztük: egy saját példány neked és a barátaidnak, senkitől sem függve.',
+    numbersTitle: 'Néhány számban',
+    openings: 'elnevezett megnyitás',
+    puzzles: 'taktikai feladvány',
+    lessons: 'vezetett lecke',
+    levels: 'ellenfélszint',
+    personalities: 'személyiség, mind saját stílussal',
+    chapters: 'karrierfejezet',
+    words: 'közérthetően elmagyarázott szó',
+    tablebases: 'bábu: tökéletesen játszott végjátékok',
+    credits: 'A felhasznált források szerzői és licencei',
   },
 
   lesson: {
