@@ -3483,6 +3483,86 @@ export const pt: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Posso pegar isso?',
+      contre:
+        'Deixe material onde você recupera no lance seguinte: ele morde a isca quase sempre. E desenvolva suas peças enquanto ele recolhe, que é a única coisa que ele esquece de fazer.',
+      lore1:
+        'O primeiro entalhe da série, e o único que nunca foi retocado. A madeira de tília ainda mostra as marcas da goiva, as orelhas são grandes demais para o pescoço, e tudo pende para a frente. Nada foi corrigido: é desse desequilíbrio que vem o ar de quem quer partir.',
+      lore2:
+        'No tabuleiro, isso dá alguém que vê uma peça para capturar e captura. Não por ganância, por confiança. Ainda não aprendeu que uma peça pode estar ali de propósito. É o adversário das suas primeiras partidas, e vai aprender junto com você.',
+      name: 'Pip',
+      blurb: 'Aprende junto com você. Adora capturar peças, mesmo quando não deveria.',
+    },
+    prudent: {
+      devise: 'Você primeiro.',
+      contre:
+        'Não dê as trocas que ele espera: guarde suas peças, ganhe espaço e abra uma segunda frente. A solidez dele aguenta enquanto só houver um lugar para defender.',
+      lore1:
+        'Talhado em um bloco de granito cinza-azulado que tinha passado o inverno ao relento; o musgo dos vãos não foi retirado. As placas de ferro rebitadas no pescoço nunca serviram para nada: nada jamais chegou tão longe.',
+      lore2:
+        'Roca cedo, troca sempre que oferecem e recusa tudo o que pareça risco. Não se perde para o Muralha por uma combinação: perde-se por cansaço, depois de quarenta lances procurando uma brecha que não existia.',
+      name: 'Muralha',
+      blurb: 'Sólido e paciente. Roca cedo, troca de bom grado e não corre riscos.',
+    },
+    fonceur: {
+      devise: 'Depois a gente vê.',
+      contre:
+        'Não recue diante dos peões que avançam: cada peão avançado é um peão que não volta para defender. Troque os atacantes dele, segure o centro, e o assalto vira uma fila de fraquezas.',
+      lore1:
+        'Fundido quente demais, resfriado rápido demais. O bronze rachou ao endurecer e a luz ainda sai pelas fissuras. A peça defeituosa foi mantida: nenhuma das seguintes tinha esse movimento, orelhas para trás, narinas abertas, já em disparada.',
+      lore2:
+        'Empurra os peões contra o seu rei sem se perguntar o que deixa para trás. Muitas vezes funciona, porque um ataque rápido raramente encontra uma defesa pronta. Quando não funciona, não sobra posição nenhuma.',
+      name: 'Brasa',
+      blurb: 'Ataca primeiro, pensa depois. Avança os peões contra o seu rei sem olhar para trás.',
+    },
+    tacticien: {
+      devise: 'Você viu o que acabou de deixar?',
+      contre:
+        'Basta uma disciplina: depois de cada lance dele, olhe o que está pendurado e o que mira o quê. Ele não cria as rachaduras, ele as recolhe.',
+      lore1:
+        'Cristal fosco, cortado em facetas nítidas. Uma única rachadura atravessa o pescoço: surgiu no molde, não estava prevista, e é a primeira coisa que se olha.',
+      lore2:
+        'Ele não tenta colocar melhor as peças: ele espera. Uma peça sem defesa, duas peças na mesma diagonal, um rei que se mexeu uma vez a mais: ele acha, e antes de você. Contra uma posição saudável não tem nada de especial a dizer; é da desordem que ele se alimenta.',
+      name: 'Lampejo',
+      blurb: 'Vê combinações em toda parte. Deixe uma peça pendurada e você vai se arrepender.',
+    },
+    positionnel: {
+      devise: 'Sem pressa.',
+      contre:
+        'Não deixe que ele arrume tudo em paz. Ganhe espaço cedo, crie um desequilíbrio enquanto ele termina o desenvolvimento: joga mal em posições que não dá para pôr em ordem.',
+      lore1:
+        'Latão patinado e jacarandá escuro, montados no prumo. Há uma rosa dos ventos gravada no lado do pescoço; aponta para uma direção que nada na escultura segue. É um instrumento, não um viajante.',
+      lore2:
+        'Ele não vai atacar você. Vai melhorar uma peça, depois outra, depois tomar uma casa cuja utilidade você não viu. Trinta lances depois você vai procurar um lance para fazer e não haverá nenhum.',
+      name: 'Bússola',
+      blurb: 'Joga devagar, melhora as peças uma a uma, e sufoca você sem que perceba.',
+    },
+    gambiteur: {
+      devise: 'Vai, pode pegar.',
+      contre:
+        'Você pode aceitar com uma condição: devolva o material assim que ele começar a custar tempos. Um peão a mais não vale nada contra três peças desenvolvidas e uma coluna aberta para o seu rei.',
+      lore1:
+        'Resina fumê, despejada duas vezes: o contorno se duplica, a cor desliza um fio de cabelo, e a nuca se dissolve no ar. Ninguém jamais soube dizer onde o objeto termina exatamente, nem o recorte automático.',
+      lore2:
+        'Oferece um peão na abertura, às vezes uma peça. Não é generosidade: ele compra linhas abertas e dois tempos, e sabe o que fazer com isso. Recusar costuma ser a escolha certa. Raramente é a que se faz.',
+      name: 'Miragem',
+      blurb: 'Oferece material na abertura para abrir linhas. Aceite por sua conta e risco.',
+    },
+    machine: {
+      devise: 'Nada a acrescentar.',
+      contre:
+        'Não há nenhum defeito de estilo para explorar, e é essa a ideia: baixe o nível se quiser ganhar, deixe no máximo se quiser saber onde você está. Perder para o Oráculo não diz nada sobre você.',
+      lore1:
+        'Obsidiana polida, sem veios, sem uma marca de ferramenta. É a única da série que olha para a frente, e a única rigorosamente simétrica: não existe ângulo que a favoreça mais que outro.',
+      lore2:
+        'Sem viés, sem preferência, sem dias ruins. Joga o melhor lance que o motor encontra, nem mais nem menos, e joga tão bem contra você quanto contra qualquer um. Os outros seis foram contidos para se parecerem um pouco com você. Este não.',
+      name: 'Oráculo',
+      blurb: 'Sem estilo, sem piedade. O melhor lance, sempre. Boa sorte.',
+    },
+  },
+
   niveaux: {
     debutant: 'Iniciante',
     apprenti: 'Aprendiz',
@@ -4010,6 +4090,211 @@ export const pt: Traduction = {
         'Fixe uma primeira fraqueza e abra uma segunda frente na outra ponta. A defesa não consegue cobrir as duas.',
       aRegarder:
         'Os peões isolados, dobrados e atrasados dos dois lados: são essas as fraquezas a fixar.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Roque pequeno das brancas: o rei vai de e1 para g1, e a torre de h1 salta por cima dele e para em f1. Um lance, duas peças.',
+    },
+    'prise-en-passant': {
+      legende:
+        'O peão preto acabou de avançar duas casas para escapar ao lado do peão branco. O peão branco o captura mesmo assim: vai para a casa pulada, como se ele tivesse avançado só uma.',
+    },
+    promotion: {
+      legende:
+        'O peão chega à última fileira e muda. Quase sempre vira dama, mas a escolha é livre, e às vezes só o cavalo ganha.',
+    },
+    'echec-et-mat': {
+      legende:
+        'O mate do corredor: o rei preto está preso pelos próprios peões, a torre chega à oitava fileira, e não há fuga, nem bloqueio, nem captura.',
+    },
+    pat: {
+      legende:
+        'As pretas têm que jogar e não têm nenhum lance legal, mas o rei delas não está em xeque. A partida é empate: a própria dama branca roubou de si a vitória.',
+    },
+    'pion-passe': {
+      legende:
+        'Nenhum peão preto pode mais detê-lo: nem na frente dele, nem nas colunas vizinhas. O caminho até a promoção está livre, e é isso que o torna valioso no final.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dois peões na mesma coluna: o de trás nunca vai proteger o da frente, e eles avançam um atrás do outro. O preço comum de uma captura na direção do centro.',
+    },
+    'pion-isole': {
+      legende:
+        'Nenhum peão amigo nas colunas vizinhas: ninguém poderá defendê-lo. Uma peça terá que fazer isso, e peça ocupada em defender não faz mais nada.',
+    },
+    'mauvais-fou': {
+      legende:
+        'O bispo anda pelas casas claras, e os próprios peões ocupam as casas claras à frente dele. Ele olha através das próprias grades: metade do tabuleiro está fechada pelo seu próprio lado.',
+    },
+    zugzwang: {
+      legende:
+        'As pretas não estão perdidas pela posição, mas pela obrigação de jogar: qualquer lance de rei deixa o peão branco passar. Poder passar a vez as salvaria.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Um bispo nas casas claras, outro nas escuras: juntos, nenhuma casa escapa. Por isso valem mais que um bispo e um cavalo em posição aberta.',
+    },
+    fork: {
+      legende:
+        'Uma peça, dois alvos ao mesmo tempo: o cavalo dá xeque no rei e ataca a torre. O rei tem que responder, e a torre cai no lance seguinte.',
+    },
+    pin: {
+      legende:
+        'O cavalo não pode mais se mexer: ele exporia o próprio rei. Fica ali, sem defesa, e você pode atacá-lo com calma.',
+    },
+    skewer: {
+      legende:
+        'A cravada ao contrário: a peça valiosa está na frente, tem que sair do xeque, e o que ela cobria atrás é capturado.',
+    },
+    discoveredAttack: {
+      legende:
+        'O cavalo sai do caminho e abre a torre, que dá xeque. Ele aproveita para atacar a dama: é preciso responder ao xeque, e ninguém salva a dama.',
+    },
+    doubleCheck: {
+      legende:
+        'Duas peças dão xeque ao mesmo tempo. Nenhuma captura ou interposição responde às duas: o rei tem que se mover, custe o que custar.',
+    },
+    smotheredMate: {
+      legende:
+        'O rei está preso pelas próprias peças, e o cavalo, o único que salta, vem dar mate no canto. Nada pode capturar o cavalo.',
+    },
+    backRankMate: {
+      legende:
+        'Os três peões nunca se mexeram e o rei não tem janela: a torre chega à fileira e a partida acaba. É o mate mais comum entre iniciantes.',
+    },
+    mateIn1: {
+      legende:
+        'Um lance, e acabou. Procurar mates em um é o exercício que mais rápido ensina a ver as casas que faltam ao rei adversário.',
+    },
+    removingTheDefender: {
+      legende:
+        'A torre preta segurava a última fileira: você a troca, o cavalo retoma longe da casa que importava, e a segunda torre entra. Não se ataca o alvo, mas o que o protege.',
+    },
+    hangingPiece: {
+      legende:
+        'O cavalo está atacado pelo bispo e ninguém o defende: é capturado de graça. É o primeiro motivo a procurar, em cada lance, dos dois lados.',
+    },
+    xRayAttack: {
+      legende:
+        'As duas torres se olham pela coluna: o que ficar entre elas será atacado dos dois lados, e o ataque “atravessa” a peça.',
+    },
+    underPromotion: {
+      legende:
+        'Promover a cavalo em vez de dama: aqui só o cavalo dá xeque. É raro, mas é para casos assim que a regra deixa a escolha.',
+    },
+    opposition: {
+      legende:
+        'Os reis se encaram, a uma casa de distância, e é a vez das pretas: elas têm que dar passagem, e o rei branco vai avançar. A oposição é de quem não tem que jogar.',
+    },
+    fianchetto: {
+      legende:
+        'O bispo se instala na grande diagonal, atrás do peão avançado uma casa. Ali ele domina a linha mais longa do tabuleiro e faz companhia ao rei rocado.',
+    },
+    outpost: {
+      legende:
+        'Um cavalo no campo adversário, protegido por um peão, e que nenhum peão pode expulsar. Ali ele vale muito mais que uma torre mal colocada.',
+    },
+    openFile: {
+      legende:
+        'Não há mais nenhum peão na coluna: a torre enxerga de ponta a ponta. É o lugar das torres, e muitas vezes a entrada para o campo adversário.',
+    },
+    seventhRank: {
+      legende:
+        'A torre se instala na fileira dos peões adversários: ataca todos de uma vez e prende o rei na última fileira. Uma torre na sétima costuma valer um peão.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Um peão passado defendido por outro peão: o rei adversário não pode nem capturá-lo nem largá-lo. É a vantagem mais decisiva nos finais de peões.',
+    },
+    rookBehindPasser: {
+      legende:
+        'A torre empurra o peão por trás: ganha alcance conforme o peão avança, enquanto a torre adversária perde. É a regra de Tarrasch, e ela funciona.',
+    },
+    backwardPawn: {
+      legende:
+        'O peão c3 ficou para trás dos vizinhos e não pode avançar sem se perder: nenhum peão amigo vai defendê-lo. A casa à frente dele é um posto avançado dado de presente.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Xeque-mate',
+      texte:
+        'O rei está atacado e nenhum lance legal resolve: ele não pode fugir, nem capturar o atacante, nem interpor nada. A partida acaba na hora.',
+      terme: 'Xeque-mate',
+    },
+    stalemate: {
+      titre: 'Afogamento',
+      texte:
+        'O lado que joga não tem **nenhum lance legal**, mas seu rei não está em xeque: a partida é empate, seja qual for a diferença de material. Nas suas estatísticas é a linha para ficar de olho: um afogamento é quase sempre uma vitória que escapou no fim por não deixar uma casa para o rei adversário.',
+      terme: 'Afogamento',
+    },
+    resigned: {
+      titre: 'Desistência',
+      texte:
+        'Um jogador considerou a partida perdida e parou antes do mate. É o fim mais comum entre jogadores experientes: em posição sem esperança, jogar os vinte lances que faltam não ensina nada a ninguém. **Desistir cedo demais, por outro lado, é um hábito caro**: muita posição “perdida” ainda se salva contra alguém do seu nível.',
+    },
+    timeout: {
+      titre: 'Tempo esgotado',
+      texte:
+        'A bandeira caiu. A partida está perdida mesmo com uma dama inteira a mais, a não ser que o adversário não tenha mais como dar mate, e aí é empate. **Muitas derrotas por tempo na mesma coluna indicam um ritmo curto demais para o seu jeito de jogar**, não falta de velocidade: tempo não se ganha jogando mais rápido, e sim hesitando menos.',
+      terme: 'Ritmo de jogo',
+    },
+    draw: {
+      titre: 'Empate',
+      texte:
+        'Ninguém ganha: acordo entre os jogadores, a mesma posição repetida três vezes, cinquenta lances sem captura nem lance de peão, ou material insuficiente para dar mate. Cada lado leva meio ponto.',
+      terme: 'Empate por repetição',
+    },
+    abandoned: {
+      titre: 'Adversário saiu',
+      texte:
+        'Um jogador deixou a partida sem terminá-la, e o tempo de espera se esgotou. O resultado segue a posição e as regras do jogo: **então nem sempre é vitória**, e por isso esta linha conta separadamente partidas e vitórias.',
+    },
+    aborted: {
+      titre: 'Cancelada',
+      texte:
+        'A partida parou antes de começar de verdade: lances de menos para contar. Não mexe na classificação nem no placar, e está aqui só como registro.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Menos de 30 segundos para a partida inteira. É mais um jogo de destreza que de xadrez: joga-se por padrões reconhecidos e no reflexo, nunca calculando.',
+      terme: 'Ritmo de jogo',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Menos de 3 minutos por jogador. Não se calcula mais, se reconhece: é o ritmo que mais recompensa o treino com problemas, e o pior para aprender uma abertura.',
+      terme: 'Ritmo de jogo',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'De 3 a 10 minutos por jogador. Dá para um plano, não para conferi-lo. É o ritmo mais jogado on-line, e aquele em que é maior a distância entre o que você sabe e o que você joga.',
+      terme: 'Ritmo de jogo',
+    },
+    rapid: {
+      titre: 'Rápida',
+      texte:
+        'De 10 a 60 minutos por jogador. O primeiro ritmo em que dá tempo de calcular uma linha até o fim. **É nele que se evolui mais rápido**: uma partida tem mais decisões pensadas que dez de bullet.',
+      terme: 'Ritmo de jogo',
+    },
+    classical: {
+      titre: 'Clássica',
+      texte:
+        'Mais de uma hora por jogador. O ritmo dos torneios presenciais: jogam-se poucas partidas, mas cada uma é analisada depois, linha por linha.',
+      terme: 'Ritmo de jogo',
+    },
+    correspondence: {
+      titre: 'Por correspondência',
+      texte:
+        'De um a catorze dias por lance. Você joga entre uma coisa e outra, e pode mexer as peças para olhar: é o formato que melhor ensina os finais.',
+      terme: 'Ritmo de jogo',
     },
   },
 

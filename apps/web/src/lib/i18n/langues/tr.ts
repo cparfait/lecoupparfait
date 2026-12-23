@@ -3433,6 +3433,86 @@ export const tr: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Bunu alabilir miyim?',
+      contre:
+        'Bir sonraki hamlede geri alacağın yerde malzeme bırak: neredeyse her seferinde yutar. O toplarken sen taşlarını geliştir, çünkü unuttuğu tek şey budur.',
+      lore1:
+        'Serinin ilk oyması ve hiç elden geçirilmeyen teki. Ihlamur ağacında oluklu keskinin izleri hâlâ görülür, kulakları boynuna göre büyüktür ve her şey öne eğilir. Hiçbir şey düzeltilmedi: ileri atılmak ister gibi duruşu bu dengesizlikten gelir.',
+      lore2:
+        'Tahtada bu, alınacak bir taş görünce alan biri demektir. Açgözlülükten değil, güvenden. Bir taşın oraya bilerek konabileceğini henüz öğrenmemiştir. İlk oyunlarının rakibidir ve seninle birlikte öğrenecektir.',
+      name: 'Pip',
+      blurb: 'Seninle birlikte öğreniyor. Taş almayı sever, almaması gerektiğinde bile.',
+    },
+    prudent: {
+      devise: 'Önce siz.',
+      contre:
+        'Beklediği değişimleri verme: taşlarını tut, alan kazan ve ikinci bir cephe aç. Sağlamlığı, savunacak tek yeri olduğu sürece dayanır.',
+      lore1:
+        'Kışı dışarıda geçirmiş mavi-gri bir granit bloktan yontuldu; oyuklardaki yosun temizlenmedi. Boynuna perçinlenen demir levhalar hiçbir işe yaramadı: şimdiye dek hiçbir şey o kadar ilerleyemedi.',
+      lore2:
+        'Erken rok yapar, her önerilen değişimi kabul eder ve riske benzeyen her şeyi reddeder. Sur’a bir kombinezonla kaybedilmez: var olmayan bir gedik aranan kırk hamlenin ardından yorgunluktan kaybedilir.',
+      name: 'Sur',
+      blurb: 'Sağlam ve sabırlı. Erken rok yapar, seve seve değişir, risk almaz.',
+    },
+    fonceur: {
+      devise: 'Sonrasına bakarız.',
+      contre:
+        'İlerleyen piyonların önünde geri çekilme: sürülen her piyon, savunmaya dönmeyecek bir piyondur. Saldıran taşlarını değiş, merkezi tut, hücumu bir sıra zayıflığa dönüşür.',
+      lore1:
+        'Fazla sıcak döküldü, fazla hızlı soğudu. Bronz donarken çatladı ve ışık hâlâ çatlaklardan sızar. Kusurlu parça saklandı: sonrakilerin hiçbirinde bu devinim yoktu; kulaklar geride, burun delikleri açık, çoktan yola çıkmış.',
+      lore2:
+        'Ardında ne bıraktığını sormadan piyonlarını şahına sürer. Çoğu zaman işe yarar, çünkü hızlı gelen saldırı nadiren hazır bir savunma bulur. İşe yaramadığında elinde hiç konum kalmaz.',
+      name: 'Kor',
+      blurb: 'Önce saldırır, sonra düşünür. Arkasına bakmadan piyonlarını şahına sürer.',
+    },
+    tacticien: {
+      devise: 'Az önce ne bıraktığını gördün mü?',
+      contre:
+        'Tek bir disiplin yeter: her hamlesinden sonra neyin asılı kaldığına ve neyin neyi hedeflediğine bak. Çatlakları o açmaz, toplar.',
+      lore1:
+        'Buzlu kristal, temiz yüzeylerle kesilmiş. Boynu boydan boya tek bir çatlak geçer: kalıpta oluştu, planlanmamıştı ve ilk bakılan şey odur.',
+      lore2:
+        'Taşlarını daha iyi yerleştirmeye çalışmaz, bekler. Savunmasız bir taş, aynı çaprazda iki taş, bir kez fazla oynamış bir şah: onu bulur, hem de senden önce. Sağlıklı bir konuma karşı söyleyecek özel bir şeyi yoktur; düzensizlikle beslenir.',
+      name: 'Şimşek',
+      blurb: 'Her yerde kombinezon görür. Bir taşını asılı bırak, pişman olursun.',
+    },
+    positionnel: {
+      devise: 'Acele yok.',
+      contre:
+        'Rahatça düzen kurmasına izin verme. Erken alan kazan, gelişimini bitirirken bir dengesizlik yarat: düzene sokulamayan konumlarda kötü oynar.',
+      lore1:
+        'Patinalı pirinç ve koyu gül ağacı, şakul ile dikilmiş. Boynunun yanına bir rüzgâr gülü kazınmıştır; heykelde hiçbir şeyin izlemediği bir yönü gösterir. O bir alettir, yolcu değil.',
+      lore2:
+        'Sana saldırmaz. Bir taşını iyileştirir, sonra bir başkasını, sonra ne işe yaradığını görmediğin bir kareyi alır. Otuz hamle sonra oynayacak hamle ararsın ve hiç yoktur.',
+      name: 'Pusula',
+      blurb: 'Yavaş oynar, taşlarını tek tek iyileştirir ve sen fark etmeden seni boğar.',
+    },
+    gambiteur: {
+      devise: 'Hadi, al.',
+      contre:
+        'Tek bir koşulla kabul edebilirsin: tempo kaybettirmeye başlar başlamaz malzemeyi geri ver. Fazla bir piyon, gelişmiş üç taşa ve şahına açılan bir hatta karşı hiçbir şey etmez.',
+      lore1:
+        'İki kez dökülmüş füme reçine: çevre çizgisi ikilenir, renk kıl payı kayar, ense havada erir. Nesnenin tam olarak nerede bittiğini kimse söyleyemedi, otomatik kırpma da.',
+      lore2:
+        'Açılışta bir piyon, bazen bir taş sunar. Cömertlik değildir: açık hatlar ve iki tempo satın alır ve bunlarla ne yapacağını bilir. Reddetmek çoğu zaman doğru seçimdir. Nadiren yapılan seçimdir.',
+      name: 'Serap',
+      blurb: 'Hatları açmak için açılışta malzeme verir. Kabul etmek sana kalmış.',
+    },
+    machine: {
+      devise: 'Eklenecek bir şey yok.',
+      contre:
+        'Yararlanılacak bir üslup kusuru yoktur ve bütün mesele de budur: kazanmak istiyorsan seviyeyi düşür, nerede olduğunu bilmek istiyorsan en üstte bırak. Kâhin’e kaybetmek senin hakkında hiçbir şey söylemez.',
+      lore1:
+        'Cilalı obsidyen, ne damar ne alet izi. Serinin dümdüz önüne bakan ve tam simetrik olan tek parçası: onu daha hoş gösteren bir açı yoktur.',
+      lore2:
+        'Eğilimi yok, tercihi yok, kötü günü yok. Motorun bulduğu en iyi hamleyi oynar, ne eksik ne fazla; sana karşı da herkese karşı olduğu kadar iyi. Öteki altısı sana biraz benzesinler diye frenlendi. Bu frenlenmedi.',
+      name: 'Kâhin',
+      blurb: 'Üslup yok, merhamet yok. Her seferinde en iyi hamle. Bol şans.',
+    },
+  },
+
   niveaux: {
     debutant: 'Başlangıç',
     apprenti: 'Çırak',
@@ -3957,6 +4037,211 @@ export const tr: Traduction = {
         'İlk zayıflığı sabitle, sonra öbür uçta ikinci bir cephe aç. Savunma ikisini birden tutamaz.',
       aRegarder:
         'İki tarafın izole, çift ve geri kalmış piyonları: sabitlenen zayıflıklar bunlardır.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Beyazın kısa roku: şah e1’den g1’e gider, h1’deki kale üstünden atlayıp f1’e konar. Tek hamle, iki taş.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Siyah piyon, beyaz piyonun yanından sıyrılmak için az önce iki kare ilerledi. Beyaz piyon onu yine de alır: yalnızca bir kare gitmiş gibi, atladığı kareye konar.',
+    },
+    promotion: {
+      legende:
+        'Piyon son yataya ulaşır ve değişir. Neredeyse hep vezire, ama seçim serbesttir ve bazen yalnızca at kazandırır.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Son yatay matı: siyah şah kendi piyonlarıyla kapanmıştır, kale sekizinci yataya gelir; ne kaçış, ne kapatma, ne de alış vardır.',
+    },
+    pat: {
+      legende:
+        'Hamle siyahındır ve hiçbir kurallı hamlesi yoktur, oysa şahı şah altında değildir. Oyun beraberedir: beyaz vezir galibiyeti kendi elinden almıştır.',
+    },
+    'pion-passe': {
+      legende:
+        'Artık hiçbir siyah piyon onu durduramaz: ne önünde ne komşu dikeylerde. Terfi yolu açıktır ve onu oyun sonunda değerli kılan da budur.',
+    },
+    'pions-doubles': {
+      legende:
+        'Aynı dikeyde iki piyon: arkadaki öndekini asla korumaz ve biri diğerinin ardından ilerler. Merkeze doğru bir alışın olağan bedeli.',
+    },
+    'pion-isole': {
+      legende:
+        'Komşu dikeylerde kendi piyonu yoktur: onu kimse savunamaz. Bunu bir taş yapmak zorundadır ve savunmayla uğraşan taş başka bir şey yapmaz.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Fil açık renkli karelerde oynar, kendi piyonları da önündeki açık renkli kareleri doldurur. Kendi parmaklıklarının ardından bakar: tahtanın yarısını ona kendi tarafı kapatmıştır.',
+    },
+    zugzwang: {
+      legende:
+        'Siyah konum yüzünden değil, oynama zorunluluğu yüzünden kaybeder: her şah hamlesi beyaz piyonu geçirir. Pas geçebilse kurtulurdu.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Bir fil açık karelerde, biri koyu karelerde: ikisinden hiçbir kare kaçmaz. Bu yüzden açık konumda bir fil ve bir attan değerlidirler.',
+    },
+    fork: {
+      legende:
+        'Bir taş, aynı anda iki hedef: at şaha şah çeker ve kaleye saldırır. Şah cevap vermek zorundadır, kale sonraki hamlede düşer.',
+    },
+    pin: {
+      legende:
+        'At artık kımıldayamaz: kendi şahını açığa çıkarırdı. Savunmasız durur, sen de ona rahatça saldırabilirsin.',
+    },
+    skewer: {
+      legende:
+        'Açmazın tersi: değerli taş öndedir, şahtan çıkmak zorundadır ve arkasında koruduğu şey alınır.',
+    },
+    discoveredAttack: {
+      legende:
+        'At kenara çekilir ve şah çeken kaleyi açar. Bu arada vezire saldırır: şaha cevap verilmelidir ve veziri kurtaracak kimse yoktur.',
+    },
+    doubleCheck: {
+      legende:
+        'İki taş aynı anda şah çeker. Hiçbir alış ya da araya girme ikisine birden cevap vermez: şah ne pahasına olursa olsun oynamalıdır.',
+    },
+    smotheredMate: {
+      legende:
+        'Şah kendi taşlarıyla kapanmıştır ve atlayabilen tek taş olan at gelip onu köşesinde mat eder. Atı hiçbir şey alamaz.',
+    },
+    backRankMate: {
+      legende:
+        'Üç piyon hiç oynamamıştır ve şahın kaçış penceresi yoktur: kale yataya gelir ve oyun biter. Yeni başlayanlar arasında en sık görülen mattır.',
+    },
+    mateIn1: {
+      legende:
+        'Bir hamle ve bitti. Bir hamlede mat aramak, rakip şahın eksik karelerini görmeyi en hızlı öğreten alıştırmadır.',
+    },
+    removingTheDefender: {
+      legende:
+        'Siyah kale son yatayı tutuyordu: onu değişirsin, at geri alırken önemli kareden ayrılır ve ikinci kale içeri girer. Hedefe değil, onu koruyana saldırılır.',
+    },
+    hangingPiece: {
+      legende:
+        'Fil ata saldırıyordur ve onu kimse savunmaz: bedavaya alınır. Her hamlede, iki tarafta da aranacak ilk motif budur.',
+    },
+    xRayAttack: {
+      legende:
+        'İki kale dikey boyunca birbirine bakar: aralarına giren her şeye iki yandan saldırılır ve saldırı taşın “içinden geçer”.',
+    },
+    underPromotion: {
+      legende:
+        'Vezir yerine ata terfi: burada yalnızca at şah çeker. Nadirdir, ama kural seçimi tam da bu durumlar için bırakır.',
+    },
+    opposition: {
+      legende:
+        'Şahlar bir kare arayla karşı karşıyadır ve hamle siyahındır: yol vermek zorundadır, beyaz şah ilerler. Opozisyon, oynamak zorunda olmayanındır.',
+    },
+    fianchetto: {
+      legende:
+        'Fil, bir kare ilerlemiş piyonunun arkasında uzun çapraza yerleşir. Orada tahtanın en uzun hattını tutar ve rok yapmış şaha eşlik eder.',
+    },
+    outpost: {
+      legende:
+        'Rakip alanda, bir piyonla korunan ve hiçbir piyonun kovamadığı bir at. Orada kötü yerleşmiş bir kaleden çok daha değerlidir.',
+    },
+    openFile: {
+      legende:
+        'Dikeyde hiç piyon kalmamıştır: kale bir uçtan öbür uca görür. Kalelerin yeri orasıdır ve çoğu zaman rakip alana giriş kapısıdır.',
+    },
+    seventhRank: {
+      legende:
+        'Kale rakip piyonların yatayına yerleşir: hepsine birden saldırır ve şahı son yatayına hapseder. Yedinci yataydaki kale çoğu zaman bir piyon değerindedir.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Başka bir piyonun savunduğu geçer piyon: rakip şah onu ne alabilir ne bırakabilir. Piyon oyun sonlarının en belirleyici avantajıdır.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Kale piyonunu arkadan iter: piyon ilerledikçe menzili artar, rakip kaleninki azalır. Tarrasch kuralı, ve işler.',
+    },
+    backwardPawn: {
+      legende:
+        'c3 piyonu komşularının gerisinde kalmıştır ve kaybedilmeden ilerleyemez: onu artık hiçbir piyon savunmaz. Önündeki kare hediye edilmiş bir ileri karakoldur.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Şah mat',
+      texte:
+        'Şaha saldırılıyordur ve hiçbir kurallı hamle çözmez: kaçamaz, saldıranı alamaz, araya bir şey koyamaz. Oyun o anda biter.',
+      terme: 'Şah mat',
+    },
+    stalemate: {
+      titre: 'Pat',
+      texte:
+        'Hamle sırası gelenin **hiçbir kurallı hamlesi yoktur** ama şahı şah altında değildir: malzeme farkı ne olursa olsun oyun beraberedir. İstatistiklerinde gözünün üstünde olması gereken satır budur: pat neredeyse her zaman, rakip şaha bir kare bırakılmadığı için sonda kaçırılmış bir galibiyettir.',
+      terme: 'Pat',
+    },
+    resigned: {
+      titre: 'Terk',
+      texte:
+        'Bir oyuncu oyunu kaybedilmiş sayıp mattan önce bitirdi. Deneyimli oyuncular arasında en sık görülen son budur: umutsuz konumda kalan yirmi hamle kimseye bir şey öğretmez. **Çok erken terk etmek ise pahalı bir alışkanlıktır**: “kayıp” sanılan pek çok konum, kendi seviyendeki birine karşı hâlâ kurtarılır.',
+    },
+    timeout: {
+      titre: 'Süre bitti',
+      texte:
+        'Bayrak düştü. Fazladan koca bir vezirle bile oyun kaybedilir; rakibin mat edecek taşı kalmamışsa beraberedir. **Aynı sütunda süreden çok sayıda yenilgi, temponun oynayış biçimine göre kısa olduğunu gösterir**, yavaşlığı değil: zaman daha hızlı oynayarak değil, daha az duraksayarak kazanılır.',
+      terme: 'Oyun temposu',
+    },
+    draw: {
+      titre: 'Beraberlik',
+      texte:
+        'Kimse kazanmaz: oyuncuların anlaşması, aynı konumun üç kez tekrarı, taş alınmadan ve piyon oynanmadan geçen elli hamle ya da mat için yetersiz malzeme. İki taraf da yarım puan alır.',
+      terme: 'Tekrarla beraberlik',
+    },
+    abandoned: {
+      titre: 'Rakip ayrıldı',
+      texte:
+        'Bir oyuncu oyunu bitirmeden ayrıldı ve bekleme süresi doldu. Sonuç konuma ve oyunun kurallarına göre belirlenir: **yani her zaman galibiyet değildir**, bu satır da oyunları ve galibiyetleri bu yüzden ayrı sayar.',
+    },
+    aborted: {
+      titre: 'İptal edildi',
+      texte:
+        'Oyun gerçekten başlamadan durdu: sayılmak için çok az hamle. Puana da skora da dokunmaz, yalnızca kayıt olarak buradadır.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Bütün oyun için 30 saniyeden az. Satrançtan çok el becerisi oyunudur: tanıdık kalıplarla ve elle oynanır, asla hesapla değil.',
+      terme: 'Oyun temposu',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Oyuncu başına 3 dakikadan az. Artık hesaplanmaz, tanınır: bulmaca çalışmasını en çok ödüllendiren, açılış öğrenmek için ise en kötü tempodur.',
+      terme: 'Oyun temposu',
+    },
+    blitz: {
+      titre: 'Yıldırım',
+      texte:
+        'Oyuncu başına 3 ile 10 dakika. Plana yeter, onu denetlemeye yetmez. Çevrim içinde en çok oynanan tempodur ve bildiğinle oynadığın arasındaki farkın en büyük olduğu yerdir.',
+      terme: 'Oyun temposu',
+    },
+    rapid: {
+      titre: 'Hızlı',
+      texte:
+        'Oyuncu başına 10 ile 60 dakika. Bir varyantı sonuna kadar hesaplamaya zaman bulunan ilk tempo. **En hızlı burada gelişilir**: bir oyunda on bullet oyunundan daha çok düşünülmüş karar vardır.',
+      terme: 'Oyun temposu',
+    },
+    classical: {
+      titre: 'Klasik',
+      texte:
+        'Oyuncu başına bir saatten fazla. Tahta başı turnuvalarının temposu: az oyun oynanır, ama her biri sonra satır satır analiz edilir.',
+      terme: 'Oyun temposu',
+    },
+    correspondence: {
+      titre: 'Yazışmalı',
+      texte:
+        'Hamle başına bir ile on dört gün. Başka işlerin arasında oynarsın ve bakmak için taşları oynatabilirsin: oyun sonlarını en iyi öğreten biçimdir.',
+      terme: 'Oyun temposu',
     },
   },
 

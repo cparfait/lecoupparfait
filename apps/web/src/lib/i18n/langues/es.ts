@@ -3504,6 +3504,86 @@ export const es: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: '¿Me lo puedo llevar?',
+      contre:
+        'Déjale material donde lo recuperas en la jugada siguiente: pica casi siempre. Y desarrolla tus piezas mientras recolecta, que es lo único que se le olvida hacer.',
+      lore1:
+        'La primera talla de la serie, y la única que nunca se retocó. La madera de tilo aún muestra las marcas de la gubia, las orejas son demasiado grandes para el cuello, y todo se inclina hacia delante. No se corrigió nada: de ese desequilibrio viene su aire de querer lanzarse.',
+      lore2:
+        'En el tablero, eso da alguien que ve una pieza que tomar y la toma. No por codicia, sino por confianza. Aún no ha aprendido que una pieza puede estar ahí a propósito. Es el rival de tus primeras partidas, y aprenderá a la vez que tú.',
+      name: 'Pip',
+      blurb: 'Aprende contigo. Le encanta comer piezas, incluso cuando no debería.',
+    },
+    prudent: {
+      devise: 'Usted primero.',
+      contre:
+        'No le des los cambios que espera: conserva tus piezas, gana espacio y abre un segundo frente. Su solidez aguanta mientras solo tenga un sitio que defender.',
+      lore1:
+        'Tallada en un bloque de granito gris azulado que había pasado el invierno a la intemperie; no se quitó el musgo de los huecos. Las placas de hierro remachadas al cuello nunca han servido para nada: nada ha llegado tan lejos.',
+      lore2:
+        'Enroca pronto, cambia siempre que se le ofrece y rechaza todo lo que parezca un riesgo. No se pierde contra Muralla por una combinación: se pierde por agotamiento, tras cuarenta jugadas buscando una brecha que no existía.',
+      name: 'Muralla',
+      blurb: 'Sólido y paciente. Enroca pronto, cambia con gusto y no corre riesgos.',
+    },
+    fonceur: {
+      devise: 'Ya veremos después.',
+      contre:
+        'No retrocedas ante los peones que avanzan: cada peón empujado es un peón que no volverá para defender. Cambia sus atacantes, sostén el centro, y su asalto se convierte en una fila de debilidades.',
+      lore1:
+        'Fundida demasiado caliente, enfriada demasiado deprisa. El bronce se agrietó al fraguar y la luz aún sale por las fisuras. Se conservó la pieza fallida: ninguna de las siguientes tenía ese movimiento, las orejas hacia atrás, los ollares abiertos, ya lanzada.',
+      lore2:
+        'Empuja sus peones contra tu rey sin preguntarse qué deja atrás. Funciona a menudo, porque un ataque que llega rápido rara vez encuentra una defensa preparada. Cuando no funciona, ya no le queda posición.',
+      name: 'Brasero',
+      blurb: 'Primero ataca y luego piensa. Lanza sus peones contra tu rey sin mirar atrás.',
+    },
+    tacticien: {
+      devise: '¿Has visto lo que acabas de dejar?',
+      contre:
+        'Basta una disciplina: después de cada una de sus jugadas, mira qué está colgado y qué apunta a qué. No crea las grietas, las recoge.',
+      lore1:
+        'Cristal esmerilado, tallado en facetas limpias. Una sola grieta atraviesa el cuello: apareció en el molde, no estaba prevista, y es lo primero que se mira.',
+      lore2:
+        'No intenta colocar mejor sus piezas: espera. Una pieza sin defensa, dos piezas en la misma diagonal, un rey que se ha movido una vez de más: lo encuentra, y antes que tú. Contra una posición sana no tiene nada especial que decir; se alimenta del desorden.',
+      name: 'Destello',
+      blurb: 'Ve combinaciones en todas partes. Deja una pieza colgada y lo lamentarás.',
+    },
+    positionnel: {
+      devise: 'Sin prisa.',
+      contre:
+        'No le dejes ordenar en paz. Gana espacio pronto, crea un desequilibrio mientras termina su desarrollo: juega mal en las posiciones que no se pueden ordenar.',
+      lore1:
+        'Latón patinado y palisandro oscuro, montados a plomo. En un lado del cuello hay grabada una rosa de los vientos; señala una dirección que nada en la escultura sigue. Es un instrumento, no un viajero.',
+      lore2:
+        'No te atacará. Mejorará una pieza, luego otra, luego tomará una casilla cuya utilidad no viste. Treinta jugadas después buscarás una jugada y no habrá ninguna.',
+      name: 'Brújula',
+      blurb: 'Juega despacio, mejora sus piezas una a una, y te asfixia sin que te des cuenta.',
+    },
+    gambiteur: {
+      devise: 'Venga, tómalo.',
+      contre:
+        'Puedes aceptar con una condición: devuelve el material en cuanto empiece a costarte tiempos. Un peón de más no vale nada contra tres piezas desarrolladas y una columna abierta hacia tu rey.',
+      lore1:
+        'Resina ahumada, vertida dos veces: el contorno se duplica, el color se desplaza un pelo, y la nuca se disuelve en el aire. Nadie ha sabido decir nunca dónde acaba exactamente el objeto, y el recorte automático tampoco.',
+      lore2:
+        'Ofrece un peón en la apertura, a veces una pieza. No es generosidad: compra líneas abiertas y dos tiempos, y sabe qué hacer con ellos. Rechazar suele ser lo correcto. Rara vez es lo que se hace.',
+      name: 'Espejismo',
+      blurb: 'Ofrece material en la apertura para abrir líneas. Acepta por tu cuenta y riesgo.',
+    },
+    machine: {
+      devise: 'Nada que añadir.',
+      contre:
+        'No hay ningún defecto de estilo que explotar, y de eso se trata: baja el nivel si quieres ganar, déjalo al máximo si quieres saber dónde estás. Perder contra Oráculo no dice nada de ti.',
+      lore1:
+        'Obsidiana pulida, sin vetas, sin una marca de herramienta. Es la única de la serie que mira de frente, y la única estrictamente simétrica: no hay ángulo desde el que salga más favorecida.',
+      lore2:
+        'Sin sesgos, sin preferencias, sin días malos. Juega la mejor jugada que encuentra el motor, ni más ni menos, y juega igual contra ti que contra cualquiera. A los otros seis se les frenó para que se te parecieran un poco. A este no.',
+      name: 'Oráculo',
+      blurb: 'Sin estilo, sin piedad. La mejor jugada, siempre. Suerte.',
+    },
+  },
+
   niveaux: {
     debutant: 'Principiante',
     apprenti: 'Aprendiz',
@@ -4030,6 +4110,211 @@ export const es: Traduction = {
         'Fija una primera debilidad y abre un segundo frente en el otro extremo. Su defensa no puede cubrir las dos.',
       aRegarder:
         'Los peones aislados, doblados y retrasados de ambos bandos: esas son las debilidades que se fijan.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Enroque corto de las blancas: el rey va de e1 a g1, y la torre de h1 salta por encima y cae en f1. Una jugada, dos piezas.',
+    },
+    'prise-en-passant': {
+      legende:
+        'El peón negro acaba de avanzar dos casillas para escabullirse junto al peón blanco. El peón blanco lo toma igualmente: cae en la casilla saltada, como si solo hubiera avanzado una.',
+    },
+    promotion: {
+      legende:
+        'El peón llega a la última fila y cambia. Casi siempre a dama, pero la elección es libre, y el caballo es a veces la única jugada que gana.',
+    },
+    'echec-et-mat': {
+      legende:
+        'El mate del pasillo: el rey negro está encerrado por sus propios peones, la torre llega a la octava fila, y no hay huida, ni bloqueo, ni captura.',
+    },
+    pat: {
+      legende:
+        'Las negras tienen que mover y no tienen ninguna jugada legal, pero su rey no está en jaque. La partida es tablas: la propia dama blanca se ha robado la victoria.',
+    },
+    'pion-passe': {
+      legende:
+        'Ningún peón negro puede detenerlo ya: ni delante, ni en las columnas vecinas. Su camino a la coronación está libre, y eso es lo que lo hace valioso en el final.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dos peones en la misma columna: el de atrás nunca protegerá al de delante, y avanzan uno detrás del otro. El precio habitual de una captura hacia el centro.',
+    },
+    'pion-isole': {
+      legende:
+        'Ningún peón propio en las columnas vecinas: nadie podrá defenderlo nunca. Tendrá que hacerlo una pieza, y una pieza ocupada en defender no hace otra cosa.',
+    },
+    'mauvais-fou': {
+      legende:
+        'El alfil juega por las casillas claras, y sus propios peones ocupan las casillas claras que tiene delante. Mira a través de sus propios barrotes: medio tablero le está cerrado por los suyos.',
+    },
+    zugzwang: {
+      legende:
+        'Las negras no están perdidas por la posición, sino por la obligación de mover: cualquier jugada de rey deja pasar al peón blanco. Poder pasar las salvaría.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Un alfil en las casillas claras, otro en las oscuras: entre los dos, no se escapa ninguna casilla. Por eso valen más que un alfil y un caballo en una posición abierta.',
+    },
+    fork: {
+      legende:
+        'Una pieza, dos objetivos a la vez: el caballo da jaque al rey y ataca la torre. El rey tiene que responder, y la torre cae en la jugada siguiente.',
+    },
+    pin: {
+      legende:
+        'El caballo ya no puede moverse: expondría a su propio rey. Se queda ahí, sin defensa, y puedes atacarlo con calma.',
+    },
+    skewer: {
+      legende:
+        'La clavada al revés: la pieza valiosa está delante, tiene que salir del jaque, y lo que tapaba detrás se toma.',
+    },
+    discoveredAttack: {
+      legende:
+        'El caballo se aparta y destapa la torre, que da jaque. De paso ataca a la dama: hay que responder al jaque, y nadie puede salvar a la dama.',
+    },
+    doubleCheck: {
+      legende:
+        'Dos piezas dan jaque a la vez. Ninguna captura ni bloqueo responde a las dos: el rey tiene que moverse, cueste lo que cueste.',
+    },
+    smotheredMate: {
+      legende:
+        'El rey está encerrado por sus propias piezas, y el caballo, el único que salta, viene a darle mate en su rincón. Nada puede tomar al caballo.',
+    },
+    backRankMate: {
+      legende:
+        'Los tres peones no se han movido nunca y el rey no tiene ventana: la torre llega a la fila y la partida se acaba. Es el mate más común entre principiantes.',
+    },
+    mateIn1: {
+      legende:
+        'Una jugada, y se acabó. Buscar mates en uno es el ejercicio que más rápido enseña a ver las casillas que le faltan al rey rival.',
+    },
+    removingTheDefender: {
+      legende:
+        'La torre negra defendía la última fila: la cambias, el caballo retoma lejos de la casilla que importaba, y entra la segunda torre. No se ataca el objetivo, sino lo que lo guarda.',
+    },
+    hangingPiece: {
+      legende:
+        'El caballo está atacado por el alfil y nadie lo defiende: se toma gratis. Es el primer motivo que hay que buscar, en cada jugada, en los dos bandos.',
+    },
+    xRayAttack: {
+      legende:
+        'Las dos torres se miran por la columna: lo que se ponga entre ellas será atacado desde los dos lados, y el ataque «atraviesa» la pieza.',
+    },
+    underPromotion: {
+      legende:
+        'Coronar un caballo en vez de una dama: aquí solo el caballo da jaque. Es raro, pero para estos casos la regla deja la elección.',
+    },
+    opposition: {
+      legende:
+        'Los reyes se miran, a una casilla de distancia, y mueven las negras: tienen que apartarse, y el rey blanco avanzará. La oposición es de quien no tiene que mover.',
+    },
+    fianchetto: {
+      legende:
+        'El alfil se instala en la gran diagonal, detrás de su peón avanzado una casilla. Ahí domina la línea más larga del tablero y acompaña al rey enrocado.',
+    },
+    outpost: {
+      legende:
+        'Un caballo en campo rival, protegido por un peón, y que ningún peón puede echar. Ahí vale mucho más que una torre mal colocada.',
+    },
+    openFile: {
+      legende:
+        'Ya no queda ningún peón en la columna: la torre ve de punta a punta. Ese es el sitio de las torres, y a menudo la entrada al campo rival.',
+    },
+    seventhRank: {
+      legende:
+        'La torre se instala en la fila de los peones rivales: los ataca a todos a la vez y encierra al rey en su última fila. Una torre en séptima suele valer un peón.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Un peón pasado defendido por otro peón: el rey rival no puede ni tomarlo ni dejarlo. Es la ventaja más decisiva de los finales de peones.',
+    },
+    rookBehindPasser: {
+      legende:
+        'La torre empuja su peón desde atrás: gana alcance a medida que el peón avanza, mientras la torre rival lo pierde. La regla de Tarrasch, y se cumple.',
+    },
+    backwardPawn: {
+      legende:
+        'El peón de c3 se ha quedado detrás de sus vecinos y no puede avanzar sin perderse: ningún peón propio lo defenderá nunca. La casilla de delante es un puesto avanzado regalado.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Jaque mate',
+      texte:
+        'El rey está atacado y ninguna jugada legal lo remedia: no puede huir, ni capturar al atacante, ni interponer nada. La partida se detiene en el acto.',
+      terme: 'Jaque mate',
+    },
+    stalemate: {
+      titre: 'Ahogado',
+      texte:
+        'El bando que mueve no tiene **ninguna jugada legal**, pero su rey no está en jaque: la partida es tablas, sea cual sea la diferencia de material. En tus estadísticas es la línea que hay que vigilar: un ahogado es casi siempre una victoria que se escapa al final por no dejarle una casilla al rey rival.',
+      terme: 'Ahogado',
+    },
+    resigned: {
+      titre: 'Abandono',
+      texte:
+        'Un jugador dio la partida por perdida y la detuvo antes del mate. Es el final más común entre jugadores con experiencia: en una posición sin esperanza, jugar las veinte jugadas que faltan no enseña nada a nadie. **Abandonar demasiado pronto, en cambio, es una costumbre cara**: muchas posiciones «perdidas» todavía se salvan contra un rival de tu nivel.',
+    },
+    timeout: {
+      titre: 'Tiempo agotado',
+      texte:
+        'Ha caído la bandera. La partida está perdida incluso con una dama entera de más, salvo que al rival no le quede con qué dar mate, y entonces es tablas. **Muchas derrotas por tiempo en la misma columna indican un ritmo demasiado corto para tu forma de jugar**, no falta de rapidez: el tiempo no se gana jugando más deprisa, sino dudando menos.',
+      terme: 'Ritmo de juego',
+    },
+    draw: {
+      titre: 'Tablas',
+      texte:
+        'Nadie gana: acuerdo entre los jugadores, la misma posición repetida tres veces, cincuenta jugadas sin captura ni movimiento de peón, o material insuficiente para dar mate. Cada bando se lleva medio punto.',
+      terme: 'Tablas por repetición',
+    },
+    abandoned: {
+      titre: 'El rival se fue',
+      texte:
+        'Un jugador dejó la partida sin terminarla y se agotó el tiempo de espera. El resultado depende de la posición y de las reglas del juego: **así que no siempre es una victoria**, y por eso esta línea cuenta aparte sus partidas y sus victorias.',
+    },
+    aborted: {
+      titre: 'Anulada',
+      texte:
+        'La partida se detuvo antes de empezar de verdad: muy pocas jugadas para que cuente. No afecta ni a la clasificación ni al marcador, y solo aparece como constancia.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabala',
+      texte:
+        'Menos de 30 segundos para toda la partida. Es un juego de destreza más que de ajedrez: se juega por patrones reconocidos y con la mano, nunca calculando.',
+      terme: 'Ritmo de juego',
+    },
+    bullet: {
+      titre: 'Bala',
+      texte:
+        'Menos de 3 minutos por jugador. Ya no se calcula, se reconoce: es el ritmo que mejor recompensa el trabajo con puzles, y el peor para aprender una apertura.',
+      terme: 'Ritmo de juego',
+    },
+    blitz: {
+      titre: 'Relámpago',
+      texte:
+        'De 3 a 10 minutos por jugador. Da para un plan, no para comprobarlo. Es el ritmo más jugado en línea, y donde hay más distancia entre lo que sabes y lo que juegas.',
+      terme: 'Ritmo de juego',
+    },
+    rapid: {
+      titre: 'Rápida',
+      texte:
+        'De 10 a 60 minutos por jugador. El primer ritmo en que da tiempo a calcular una línea hasta el final. **Es en el que más rápido se mejora**: una partida contiene más decisiones pensadas que diez de bala.',
+      terme: 'Ritmo de juego',
+    },
+    classical: {
+      titre: 'Clásica',
+      texte:
+        'Más de una hora por jugador. El ritmo de los torneos de tablero: se juegan pocas partidas, pero cada una se analiza después línea por línea.',
+      terme: 'Ritmo de juego',
+    },
+    correspondence: {
+      titre: 'Por correspondencia',
+      texte:
+        'De uno a catorce días por jugada. Juegas entre otras cosas, y puedes mover las piezas para mirar: es el formato que mejor enseña los finales.',
+      terme: 'Ritmo de juego',
     },
   },
 

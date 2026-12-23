@@ -3457,6 +3457,87 @@ export const pl: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Mogę to wziąć?',
+      contre:
+        'Zostaw mu materiał tam, gdzie odzyskasz go w następnym ruchu: prawie zawsze się skusi. A gdy zbiera, rozwijaj figury, bo to jedyna rzecz, o której zapomina.',
+      lore1:
+        'Pierwsza rzeźba serii i jedyna, której nigdy nie poprawiano. W lipowym drewnie wciąż widać ślady dłuta, uszy są za duże w stosunku do szyi, a całość pochyla się do przodu. Niczego nie skorygowano: z tej nierównowagi bierze się jego chęć, by ruszyć.',
+      lore2:
+        'Na szachownicy daje to kogoś, kto widzi figurę do zbicia i ją bije. Nie z chciwości, z ufności. Nie wie jeszcze, że figura może tam stać celowo. To przeciwnik twoich pierwszych partii i będzie się uczyć razem z tobą.',
+      name: 'Pip',
+      blurb: 'Uczy się razem z tobą. Uwielbia zbijać figury, nawet gdy nie powinien.',
+    },
+    prudent: {
+      devise: 'Proszę przodem.',
+      contre:
+        'Nie dawaj mu wymian, na które czeka: zachowaj figury, zdobywaj przestrzeń i otwórz drugi front. Jego solidność trzyma się, dopóki broni tylko jednego miejsca.',
+      lore1:
+        'Wykuty z bloku szaroniebieskiego granitu, który przezimował na dworze; mchu z zagłębień nie usunięto. Żelazne płyty przynitowane do szyi nigdy się nie przydały: nic nigdy tak daleko nie doszło.',
+      lore2:
+        'Wcześnie robi roszadę, wymienia, gdy tylko się da, i odrzuca wszystko, co pachnie ryzykiem. Z Bastionem nie przegrywa się przez kombinację: przegrywa się ze zmęczenia, po czterdziestu ruchach szukania luki, której nie było.',
+      name: 'Bastion',
+      blurb: 'Solidny i cierpliwy. Wcześnie robi roszadę, chętnie wymienia i nie ryzykuje.',
+    },
+    fonceur: {
+      devise: 'Potem się zobaczy.',
+      contre:
+        'Nie cofaj się przed idącymi pionami: żaden wysunięty pion nie wróci do obrony. Wymieniaj jego atakujących, trzymaj centrum, a jego szturm zamieni się w szereg słabości.',
+      lore1:
+        'Odlany za gorąco, ostudzony za szybko. Brąz popękał przy zastyganiu i światło wciąż wychodzi przez szczeliny. Nieudany egzemplarz zachowano: żaden późniejszy nie miał tego ruchu, uszy położone, chrapy rozwarte, już w pędzie.',
+      lore2:
+        'Pcha piony na twojego króla, nie pytając, co zostawia za sobą. Często się udaje, bo szybki atak rzadko trafia na gotową obronę. Gdy się nie uda, nie zostaje mu już żadna pozycja.',
+      name: 'Żar',
+      blurb:
+        'Najpierw atakuje, potem myśli. Pcha piony na twojego króla, nie oglądając się za siebie.',
+    },
+    tacticien: {
+      devise: 'Widać, co tu właśnie zostało?',
+      contre:
+        'Wystarczy jedna zasada: po każdym jego ruchu sprawdź, co wisi i co na co celuje. On nie tworzy pęknięć, on je zbiera.',
+      lore1:
+        'Matowy kryształ, szlifowany w czyste fasety. Jedno pęknięcie biegnie przez całą szyję: powstało w formie, nie było planowane i to na nie patrzy się najpierw.',
+      lore2:
+        'Nie próbuje lepiej ustawić figur, tylko czeka. Niebroniona figura, dwie figury na jednej przekątnej, król, który ruszył się o raz za dużo: znajdzie to, i to przed tobą. Przeciw zdrowej pozycji nie ma nic szczególnego do powiedzenia; żywi się nieporządkiem.',
+      name: 'Błysk',
+      blurb: 'Wszędzie widzi kombinacje. Zostaw wiszącą figurę, a pożałujesz.',
+    },
+    positionnel: {
+      devise: 'Bez pośpiechu.',
+      contre:
+        'Nie daj mu spokojnie układać. Wcześnie zajmij przestrzeń, zaburz równowagę, gdy kończy rozwój: źle gra w pozycjach, których nie da się uporządkować.',
+      lore1:
+        'Patynowany mosiądz i ciemny palisander, ustawione według pionu. Z boku szyi wyryto różę wiatrów; wskazuje kierunek, którego nic w rzeźbie nie słucha. To instrument, a nie podróżnik.',
+      lore2:
+        'Nie zaatakuje cię. Ulepszy jedną figurę, potem drugą, potem zajmie pole, którego sensu nie było widać. Trzydzieści ruchów później będziesz szukać ruchu i żadnego nie będzie.',
+      name: 'Kompas',
+      blurb: 'Gra powoli, ulepsza figury jedną po drugiej i dusi cię niepostrzeżenie.',
+    },
+    gambiteur: {
+      devise: 'No dalej, bierz.',
+      contre:
+        'Możesz przyjąć pod jednym warunkiem: oddaj materiał, gdy tylko zacznie kosztować cię tempa. Dodatkowy pion nic nie znaczy przeciw trzem rozwiniętym figurom i otwartej linii na twojego króla.',
+      lore1:
+        'Przydymiona żywica, lana dwa razy: kontur się dwoi, kolor przesuwa się o włos, a kark rozpływa się w powietrzu. Nikt nigdy nie umiał powiedzieć, gdzie dokładnie kończy się przedmiot, automatyczne wycinanie też nie.',
+      lore2:
+        'W otwarciu oddaje piona, czasem figurę. To nie hojność: kupuje otwarte linie i dwa tempa, i wie, co z nimi zrobić. Odmowa jest często słuszna. Rzadko się ją wybiera.',
+      name: 'Miraż',
+      blurb: 'Oddaje materiał w otwarciu, by otworzyć linie. Przyjmujesz na własne ryzyko.',
+    },
+    machine: {
+      devise: 'Nic do dodania.',
+      contre:
+        'Nie ma tu wady stylu do wykorzystania i o to właśnie chodzi: obniż poziom, jeśli chcesz wygrać, zostaw najwyższy, jeśli chcesz wiedzieć, na czym stoisz. Porażka z Wyrocznią nic o tobie nie mówi.',
+      lore1:
+        'Polerowany obsydian, bez usłojenia, bez śladu narzędzia. Jako jedyna w serii patrzy prosto przed siebie i jako jedyna jest ściśle symetryczna: z żadnej strony nie wygląda korzystniej.',
+      lore2:
+        'Bez skłonności, bez upodobań, bez gorszych dni. Gra najlepszy ruch, jaki znajdzie silnik, ani więcej, ani mniej, i gra tak samo dobrze przeciw tobie, jak przeciw każdemu. Pozostałą szóstkę przyhamowano, by trochę cię przypominała. Tej nie.',
+      name: 'Wyrocznia',
+      blurb: 'Bez stylu, bez litości. Zawsze najlepszy ruch. Powodzenia.',
+    },
+  },
+
   niveaux: {
     debutant: 'Początkujący',
     apprenti: 'Uczeń',
@@ -3981,6 +4062,211 @@ export const pl: Traduction = {
       consigne:
         'Ustal pierwszą słabość, potem otwórz drugi front na drugim końcu. Obrona nie utrzyma obu.',
       aRegarder: 'Izolowane, zdwojone i zacofane piony obu stron: to słabości, które się ustala.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Krótka roszada białych: król idzie z e1 na g1, a wieża z h1 przeskakuje nad nim na f1. Jeden ruch, dwie figury.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Czarny pion właśnie poszedł o dwa pola, by przemknąć obok białego. Biały i tak go bije: staje na przeskoczonym polu, jakby tamten poszedł tylko o jedno.',
+    },
+    promotion: {
+      legende:
+        'Pion dochodzi do ostatniego rzędu i się zmienia. Prawie zawsze w hetmana, ale wybór jest wolny, a czasem wygrywa tylko skoczek.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Mat na ostatniej linii: czarnego króla zamykają własne piony, wieża wchodzi na ósmy rząd i nie ma ucieczki, zasłony ani bicia.',
+    },
+    pat: {
+      legende:
+        'Czarne mają ruch i nie mają ani jednego legalnego, a jednak ich król nie jest w szachu. Partia jest remisowa: biały hetman sam odebrał sobie wygraną.',
+    },
+    'pion-passe': {
+      legende:
+        'Żaden czarny pion już go nie zatrzyma: ani przed nim, ani w sąsiednich kolumnach. Droga do promocji jest wolna i to czyni go cennym w końcówce.',
+    },
+    'pions-doubles': {
+      legende:
+        'Dwa piony w jednej kolumnie: tylny nigdy nie obroni przedniego i idą jeden za drugim. Zwykła cena bicia w stronę centrum.',
+    },
+    'pion-isole': {
+      legende:
+        'Żadnego własnego piona w sąsiednich kolumnach: nikt go nigdy nie obroni. Musi to zrobić figura, a figura zajęta obroną nie robi nic innego.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Goniec chodzi po białych polach, a jego własne piony stoją na białych polach przed nim. Patrzy przez własne kraty: pół szachownicy zamknęli mu swoi.',
+    },
+    zugzwang: {
+      legende:
+        'Czarne nie przegrywają przez pozycję, lecz przez obowiązek ruchu: każdy ruch króla przepuszcza białego piona. Możliwość spasowania by je uratowała.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Jeden goniec na białych polach, drugi na czarnych: razem nie umknie im żadne pole. Dlatego w otwartej pozycji są warte więcej niż goniec i skoczek.',
+    },
+    fork: {
+      legende:
+        'Jedna figura, dwa cele naraz: skoczek szachuje króla i atakuje wieżę. Król musi odpowiedzieć, a wieża pada w następnym ruchu.',
+    },
+    pin: {
+      legende:
+        'Skoczek nie może się już ruszyć: odsłoniłby własnego króla. Stoi niebroniony i można go spokojnie atakować.',
+    },
+    skewer: {
+      legende:
+        'Odwrócone związanie: cenna figura stoi z przodu, musi wyjść spod szacha, a to, co osłaniała za sobą, zostaje zbite.',
+    },
+    discoveredAttack: {
+      legende:
+        'Skoczek schodzi z drogi i odsłania wieżę, która szachuje. Przy okazji atakuje hetmana: na szacha trzeba odpowiedzieć, a hetmana nie ma kto ratować.',
+    },
+    doubleCheck: {
+      legende:
+        'Dwie figury szachują jednocześnie. Żadne bicie ani zasłona nie odpowie na obie: król musi się ruszyć za wszelką cenę.',
+    },
+    smotheredMate: {
+      legende:
+        'Króla zamykają jego własne figury, a skoczek, jedyny, który skacze, matuje go w rogu. Nic nie może zbić skoczka.',
+    },
+    backRankMate: {
+      legende:
+        'Trzy piony nigdy się nie ruszyły, a król nie ma okienka: wieża wchodzi na linię i partia się kończy. To najczęstszy mat wśród początkujących.',
+    },
+    mateIn1: {
+      legende:
+        'Jeden ruch i koniec. Szukanie matów w jednym to ćwiczenie, które najszybciej uczy widzieć pola, których brakuje królowi przeciwnika.',
+    },
+    removingTheDefender: {
+      legende:
+        'Czarna wieża trzymała ostatnią linię: wymieniasz ją, skoczek odbija i schodzi z ważnego pola, a druga wieża wchodzi. Nie atakuje się celu, tylko to, co go pilnuje.',
+    },
+    hangingPiece: {
+      legende:
+        'Goniec atakuje skoczka, a nikt go nie broni: bije się go za darmo. To pierwszy motyw, którego trzeba szukać, w każdym ruchu, po obu stronach.',
+    },
+    xRayAttack: {
+      legende:
+        'Dwie wieże patrzą na siebie w kolumnie: cokolwiek stanie między nimi, będzie atakowane z dwóch stron, a atak „przechodzi” przez figurę.',
+    },
+    underPromotion: {
+      legende:
+        'Promocja na skoczka zamiast na hetmana: tutaj tylko skoczek daje szacha. Rzadkość, ale właśnie dla takich przypadków zasada zostawia wybór.',
+    },
+    opposition: {
+      legende:
+        'Królowie stoją naprzeciw siebie, jedno pole od siebie, i ruch mają czarne: muszą ustąpić, a biały król pójdzie naprzód. Opozycję ma ten, kto nie musi się ruszać.',
+    },
+    fianchetto: {
+      legende:
+        'Goniec staje na długiej przekątnej, za pionem wysuniętym o jedno pole. Trzyma tam najdłuższą linię szachownicy i towarzyszy królowi po roszadzie.',
+    },
+    outpost: {
+      legende:
+        'Skoczek w obozie przeciwnika, broniony przez piona, którego żaden pion nie przegoni. Tam jest wart znacznie więcej niż źle ustawiona wieża.',
+    },
+    openFile: {
+      legende:
+        'W kolumnie nie ma już żadnego piona: wieża widzi od końca do końca. Tam jest miejsce wież i często tędy wchodzi się do obozu przeciwnika.',
+    },
+    seventhRank: {
+      legende:
+        'Wieża staje na rzędzie pionów przeciwnika: atakuje wszystkie naraz i zamyka króla na ostatniej linii. Wieża na siódmym rzędzie jest często warta piona.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Wolny pion broniony przez innego piona: król przeciwnika nie może go ani zbić, ani zostawić. To najbardziej rozstrzygająca przewaga w końcówkach pionowych.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Wieża popycha piona od tyłu: zyskuje zasięg, gdy pion idzie naprzód, a wieża przeciwnika go traci. Zasada Tarrascha i to działa.',
+    },
+    backwardPawn: {
+      legende:
+        'Pion z c3 został za sąsiadami i nie może iść naprzód bez straty: żaden własny pion już go nie obroni. Pole przed nim to podarowana placówka.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Szach-mat',
+      texte:
+        'Król jest atakowany i żaden legalny ruch temu nie zaradzi: nie może uciec, zbić atakującego ani się zasłonić. Partia kończy się od razu.',
+      terme: 'Szach-mat',
+    },
+    stalemate: {
+      titre: 'Pat',
+      texte:
+        'Strona, która ma ruch, nie ma **żadnego legalnego ruchu**, ale jej król nie jest w szachu: partia jest remisowa bez względu na różnicę materiału. W twoich statystykach warto pilnować tej linii: pat to prawie zawsze wygrana, która uciekła pod koniec, bo królowi przeciwnika nie zostawiono pola.',
+      terme: 'Pat',
+    },
+    resigned: {
+      titre: 'Poddanie',
+      texte:
+        'Gracz uznał partię za przegraną i zakończył ją przed matem. To najczęstszy koniec wśród doświadczonych graczy: w beznadziejnej pozycji ostatnie dwadzieścia ruchów niczego nikogo nie nauczy. **Zbyt wczesne poddawanie się to za to kosztowny nawyk**: wiele „przegranych” pozycji da się jeszcze uratować przeciw komuś na twoim poziomie.',
+    },
+    timeout: {
+      titre: 'Koniec czasu',
+      texte:
+        'Chorągiewka spadła. Partia jest przegrana nawet z całym hetmanem więcej, chyba że przeciwnikowi nie zostało dość, by dać mata, wtedy jest remis. **Wiele porażek na czas w tej samej kolumnie oznacza tempo za krótkie na twój sposób gry**, a nie brak szybkości: czasu nie zyskuje się, grając szybciej, tylko mniej się wahając.',
+      terme: 'Tempo gry',
+    },
+    draw: {
+      titre: 'Remis',
+      texte:
+        'Nikt nie wygrywa: zgoda graczy, trzy razy ta sama pozycja, pięćdziesiąt ruchów bez bicia i bez ruchu pionem albo za mało materiału na mata. Każda strona dostaje pół punktu.',
+      terme: 'Remis przez powtórzenie',
+    },
+    abandoned: {
+      titre: 'Przeciwnik odszedł',
+      texte:
+        'Gracz opuścił partię, nie kończąc jej, i minął czas oczekiwania. Wynik zależy od pozycji i zasad gry: **nie zawsze jest to więc wygrana** i dlatego ta linia osobno liczy partie i wygrane.',
+    },
+    aborted: {
+      titre: 'Przerwana',
+      texte:
+        'Partia skończyła się, zanim naprawdę się zaczęła: za mało ruchów, by się liczyła. Nie wpływa na ranking ani na wynik i jest tu tylko dla porządku.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Poniżej 30 sekund na całą partię. To bardziej gra zręcznościowa niż szachy: gra się rozpoznanymi wzorcami i ręką, nigdy liczeniem.',
+      terme: 'Tempo gry',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Poniżej 3 minut na gracza. Już się nie liczy, tylko rozpoznaje: to tempo najlepiej nagradza trening na zadaniach i jest najgorsze do nauki otwarcia.',
+      terme: 'Tempo gry',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Od 3 do 10 minut na gracza. Dość na plan, za mało, by go sprawdzić. To najczęściej grane tempo online i to, w którym różnica między wiedzą a grą jest największa.',
+      terme: 'Tempo gry',
+    },
+    rapid: {
+      titre: 'Szybkie',
+      texte:
+        'Od 10 do 60 minut na gracza. Pierwsze tempo, w którym starcza czasu, by policzyć wariant do końca. **W nim najszybciej robi się postępy**: jedna partia zawiera więcej przemyślanych decyzji niż dziesięć bulletów.',
+      terme: 'Tempo gry',
+    },
+    classical: {
+      titre: 'Klasyczne',
+      texte:
+        'Ponad godzina na gracza. Tempo turniejów przy szachownicy: gra się niewiele partii, ale każdą analizuje się potem linia po linii.',
+      terme: 'Tempo gry',
+    },
+    correspondence: {
+      titre: 'Korespondencyjne',
+      texte:
+        'Od jednego do czternastu dni na ruch. Grasz między innymi zajęciami i możesz przesuwać figury, żeby popatrzeć: ten format najlepiej uczy końcówek.',
+      terme: 'Tempo gry',
     },
   },
 

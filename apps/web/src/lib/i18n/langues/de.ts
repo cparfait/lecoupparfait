@@ -3526,6 +3526,88 @@ export const de: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Darf ich das nehmen?',
+      contre:
+        'Lass ihm Material dort, wo du es im nächsten Zug zurückholst: Er beißt fast immer an. Und entwickle dich, während er einsammelt, denn genau das vergisst er.',
+      lore1:
+        'Die erste Schnitzerei der Reihe und die einzige, die nie überarbeitet wurde. Im Lindenholz sieht man noch die Spuren des Hohleisens, die Ohren sind zu groß für den Hals, und alles neigt sich nach vorn. Nichts wurde korrigiert: Aus diesem Ungleichgewicht kommt sein Drang nach vorn.',
+      lore2:
+        'Auf dem Brett ergibt das jemanden, der eine Figur sieht und sie nimmt. Nicht aus Gier, aus Vertrauen. Er hat noch nicht gelernt, dass eine Figur absichtlich dort stehen kann. Er ist der Gegner deiner ersten Partien und lernt zur selben Zeit wie du.',
+      name: 'Pip',
+      blurb: 'Lernt mit dir. Schnappt sich gern Figuren, auch wenn er es lassen sollte.',
+    },
+    prudent: {
+      devise: 'Nach dir.',
+      contre:
+        'Gib ihm nicht die Tauschgeschäfte, auf die er wartet: Behalte deine Figuren, nimm Raum und eröffne eine zweite Front. Seine Festigkeit hält, solange er nur einen Ort verteidigen muss.',
+      lore1:
+        'Aus einem blaugrauen Granitblock gehauen, der den Winter draußen verbracht hatte; das Moos in den Vertiefungen blieb dran. Die am Hals vernieteten Eisenplatten haben nie einen Zweck erfüllt: So weit ist nie etwas gekommen.',
+      lore2:
+        'Er rochiert früh, tauscht, sooft man es anbietet, und lehnt alles ab, was nach Risiko aussieht. Gegen Bollwerk verliert man nicht durch eine Kombination, sondern aus Erschöpfung, nach vierzig Zügen Suche nach einer Lücke, die es nicht gab.',
+      name: 'Bollwerk',
+      blurb: 'Solide und geduldig. Rochiert früh, tauscht gern und geht kein Risiko ein.',
+    },
+    fonceur: {
+      devise: 'Das sehen wir dann.',
+      contre:
+        'Weich nicht vor den vorrückenden Bauern zurück: Jeder vorgeschobene Bauer kommt nicht zum Verteidigen zurück. Tausche seine Angreifer, halte das Zentrum, und sein Sturm wird zu einer Reihe von Schwächen.',
+      lore1:
+        'Zu heiß gegossen, zu schnell abgekühlt. Die Bronze riss beim Erstarren, und noch immer dringt Licht durch die Risse. Das misslungene Stück blieb: Keines der späteren hatte diese Bewegung, die Ohren angelegt, die Nüstern gebläht, schon unterwegs.',
+      lore2:
+        'Er schiebt seine Bauern auf deinen König, ohne zu fragen, was er zurücklässt. Das klappt oft, weil ein schneller Angriff selten auf eine fertige Verteidigung trifft. Klappt es nicht, hat er gar keine Stellung mehr.',
+      name: 'Glut',
+      blurb:
+        'Greift erst an und denkt danach. Schiebt Bauern auf deinen König, ohne zurückzuschauen.',
+    },
+    tacticien: {
+      devise: 'Hast du gesehen, was du da stehen gelassen hast?',
+      contre:
+        'Eine Gewohnheit genügt: Schau nach jedem seiner Züge, was hängt und was worauf zielt. Er schafft die Risse nicht, er sammelt sie ein.',
+      lore1:
+        'Mattiertes Kristall mit sauberen Facetten. Ein einziger Riss läuft quer durch den Hals: Er entstand in der Form, war nicht geplant und ist das Erste, worauf man schaut.',
+      lore2:
+        'Er versucht nicht, seine Figuren besser zu stellen, er wartet. Eine ungedeckte Figur, zwei Figuren auf derselben Diagonale, ein König, der einmal zu oft gezogen hat: Er findet es, und zwar vor dir. Gegen eine gesunde Stellung hat er nichts Besonderes zu sagen; er lebt von der Unordnung.',
+      name: 'Funke',
+      blurb: 'Sieht überall Kombinationen. Lass eine Figur hängen, und du bereust es.',
+    },
+    positionnel: {
+      devise: 'Keine Eile.',
+      contre:
+        'Lass ihn nicht in Ruhe aufräumen. Nimm früh Raum, schaffe ein Ungleichgewicht, während er sich noch entwickelt: In Stellungen, die sich nicht ordnen lassen, spielt er schlecht.',
+      lore1:
+        'Patiniertes Messing und dunkles Palisander, mit dem Lot ausgerichtet. Seitlich am Hals ist eine Windrose eingraviert; sie zeigt in eine Richtung, der nichts an der Skulptur folgt. Es ist ein Instrument, kein Reisender.',
+      lore2:
+        'Er wird dich nicht angreifen. Er verbessert eine Figur, dann noch eine, dann nimmt er ein Feld, dessen Nutzen du nicht gesehen hast. Dreißig Züge später suchst du einen Zug, und es gibt keinen.',
+      name: 'Kompass',
+      blurb:
+        'Spielt langsam, verbessert eine Figur nach der anderen und erstickt dich, ohne dass du es merkst.',
+    },
+    gambiteur: {
+      devise: 'Na los, nimm schon.',
+      contre:
+        'Du darfst annehmen, unter einer Bedingung: Gib das Material zurück, sobald es dich Tempi kostet. Ein Mehrbauer ist nichts wert gegen drei entwickelte Figuren und eine offene Linie zu deinem König.',
+      lore1:
+        'Rauchiges Harz, zweimal gegossen: Der Umriss verdoppelt sich, die Farbe verrutscht um ein Haar, und der Nacken löst sich in der Luft auf. Niemand konnte je genau sagen, wo das Objekt aufhört, auch das automatische Freistellen nicht.',
+      lore2:
+        'Er bietet in der Eröffnung einen Bauern an, manchmal eine Figur. Das ist keine Großzügigkeit: Er kauft offene Linien und zwei Tempi und weiß, was er damit anfängt. Ablehnen ist oft richtig. Selten tut man es.',
+      name: 'Fata Morgana',
+      blurb: 'Bietet in der Eröffnung Material, um Linien zu öffnen. Annahme auf eigene Gefahr.',
+    },
+    machine: {
+      devise: 'Nichts hinzuzufügen.',
+      contre:
+        'Es gibt keine Stilschwäche zum Ausnutzen, und genau darum geht es: Senk die Stufe, wenn du gewinnen willst, lass sie oben, wenn du wissen willst, wo du stehst. Gegen Orakel zu verlieren sagt nichts über dich.',
+      lore1:
+        'Polierter Obsidian, keine Maserung, keine Werkzeugspur. Als Einzige der Reihe schaut sie geradeaus, und als Einzige ist sie streng symmetrisch: Aus keinem Winkel wirkt sie schmeichelhafter.',
+      lore2:
+        'Keine Vorlieben, keine schlechten Tage. Es spielt den besten Zug, den die Engine findet, nicht mehr und nicht weniger, gegen dich genauso gut wie gegen alle anderen. Die sechs anderen wurden gebremst, damit sie dir ein wenig ähneln. Dieses nicht.',
+      name: 'Orakel',
+      blurb: 'Kein Stil, keine Gnade. Immer der beste Zug. Viel Glück.',
+    },
+  },
+
   niveaux: {
     debutant: 'Anfänger',
     apprenti: 'Lehrling',
@@ -4053,6 +4135,211 @@ export const de: Traduction = {
         'Leg eine erste Schwäche fest und eröffne dann am anderen Ende eine zweite Front. Beides kann die Verteidigung nicht decken.',
       aRegarder:
         'Isolierte, doppelte und rückständige Bauern auf beiden Seiten: Das sind die Schwächen, die man festlegt.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Kurze Rochade von Weiß: Der König geht von e1 nach g1, und der Turm von h1 springt über ihn nach f1. Ein Zug, zwei Figuren.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Der schwarze Bauer ist gerade zwei Felder vorgerückt, um am weißen Bauern vorbeizuschlüpfen. Der weiße schlägt ihn trotzdem und landet auf dem übersprungenen Feld, als wäre er nur eins gezogen.',
+    },
+    promotion: {
+      legende:
+        'Der Bauer erreicht die letzte Reihe und verwandelt sich. Fast immer in eine Dame, aber die Wahl ist frei, und manchmal gewinnt nur der Springer.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Das Grundreihenmatt: Der schwarze König ist von eigenen Bauern eingesperrt, der Turm kommt auf die achte Reihe, und es gibt weder Flucht noch Blockade noch Schlagen.',
+    },
+    pat: {
+      legende:
+        'Schwarz ist am Zug und hat keinen einzigen legalen Zug, und doch steht der König nicht im Schach. Die Partie ist remis: Die weiße Dame hat sich selbst um den Sieg gebracht.',
+    },
+    'pion-passe': {
+      legende:
+        'Kein schwarzer Bauer kann ihn mehr aufhalten: nicht vor ihm, nicht auf den Nachbarlinien. Sein Weg zur Umwandlung ist frei, und das macht ihn im Endspiel so wertvoll.',
+    },
+    'pions-doubles': {
+      legende:
+        'Zwei Bauern auf derselben Linie: Der hintere wird den vorderen nie decken, und sie ziehen hintereinander her. Der übliche Preis für ein Schlagen zum Zentrum hin.',
+    },
+    'pion-isole': {
+      legende:
+        'Kein eigener Bauer auf den Nachbarlinien: Niemand wird ihn je decken können. Eine Figur muss es tun, und eine Figur, die verteidigt, tut nichts anderes.',
+    },
+    'mauvais-fou': {
+      legende:
+        'Der Läufer zieht auf den weißen Feldern, und seine eigenen Bauern stehen auf den weißen Feldern vor ihm. Er schaut durch die eigenen Gitterstäbe: Das halbe Brett versperren ihm die eigenen Leute.',
+    },
+    zugzwang: {
+      legende:
+        'Schwarz ist nicht wegen der Stellung verloren, sondern wegen des Zugzwangs: Jeder Königszug lässt den weißen Bauern durch. Aussetzen zu dürfen wäre die Rettung.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Ein Läufer auf den weißen Feldern, einer auf den schwarzen: Zusammen entgeht ihnen kein Feld. Darum sind sie in offener Stellung mehr wert als Läufer und Springer.',
+    },
+    fork: {
+      legende:
+        'Eine Figur, zwei Ziele zugleich: Der Springer gibt dem König Schach und greift den Turm an. Der König muss reagieren, und im nächsten Zug fällt der Turm.',
+    },
+    pin: {
+      legende:
+        'Der Springer kann nicht mehr ziehen: Er würde den eigenen König entblößen. Er bleibt ungedeckt stehen, und du kannst ihn in Ruhe angreifen.',
+    },
+    skewer: {
+      legende:
+        'Die umgekehrte Fesselung: Die wertvolle Figur steht vorn, sie muss aus dem Schach gehen, und was sie dahinter schützte, wird geschlagen.',
+    },
+    discoveredAttack: {
+      legende:
+        'Der Springer tritt zur Seite und gibt den Turm frei, der Schach bietet. Dabei greift er die Dame an: Das Schach muss beantwortet werden, und niemand rettet die Dame.',
+    },
+    doubleCheck: {
+      legende:
+        'Zwei Figuren geben gleichzeitig Schach. Kein Schlagen und kein Dazwischenziehen beantwortet beide: Der König muss ziehen, koste es, was es wolle.',
+    },
+    smotheredMate: {
+      legende:
+        'Der König ist von eigenen Figuren eingesperrt, und der Springer, der einzige, der springt, setzt ihn in der Ecke matt. Nichts kann den Springer schlagen.',
+    },
+    backRankMate: {
+      legende:
+        'Die drei Bauern haben nie gezogen, und der König hat kein Luftloch: Der Turm kommt auf die Reihe, und die Partie ist aus. Das ist das häufigste Matt unter Anfängern.',
+    },
+    mateIn1: {
+      legende:
+        'Ein Zug, und es ist vorbei. Matts in eins zu suchen ist die Übung, mit der man am schnellsten die Felder sieht, die dem gegnerischen König fehlen.',
+    },
+    removingTheDefender: {
+      legende:
+        'Der schwarze Turm hielt die Grundreihe: Du tauschst ihn ab, der Springer schlägt zurück und verlässt das wichtige Feld, und der zweite Turm dringt ein. Man greift nicht das Ziel an, sondern das, was es bewacht.',
+    },
+    hangingPiece: {
+      legende:
+        'Der Läufer greift den Springer an, und niemand deckt ihn: Er wird umsonst geschlagen. Das ist das erste Motiv, nach dem man sucht, in jedem Zug, auf beiden Seiten.',
+    },
+    xRayAttack: {
+      legende:
+        'Die beiden Türme schauen sich auf der Linie an: Was zwischen sie gerät, wird von beiden Seiten angegriffen, und der Angriff geht durch die Figur „hindurch“.',
+    },
+    underPromotion: {
+      legende:
+        'Umwandlung in einen Springer statt in eine Dame: Hier gibt nur der Springer Schach. Selten, aber genau für solche Fälle lässt die Regel die Wahl.',
+    },
+    opposition: {
+      legende:
+        'Die Könige stehen sich mit einem Feld Abstand gegenüber, und Schwarz ist am Zug: Er muss ausweichen, und der weiße König rückt vor. Die Opposition hat, wer nicht ziehen muss.',
+    },
+    fianchetto: {
+      legende:
+        'Der Läufer steht auf der langen Diagonale, hinter seinem um ein Feld vorgerückten Bauern. Dort hält er die längste Linie des Brettes und bleibt beim rochierten König.',
+    },
+    outpost: {
+      legende:
+        'Ein Springer im gegnerischen Lager, von einem Bauern gedeckt, den kein Bauer vertreiben kann. Dort ist er weit mehr wert als ein schlecht stehender Turm.',
+    },
+    openFile: {
+      legende:
+        'Kein Bauer mehr auf der Linie: Der Turm sieht von einem Ende zum anderen. Dort gehören Türme hin, und oft führt da der Weg ins gegnerische Lager.',
+    },
+    seventhRank: {
+      legende:
+        'Der Turm steht auf der Reihe der gegnerischen Bauern: Er greift alle zugleich an und sperrt den König auf der Grundreihe ein. Ein Turm auf der siebten ist oft einen Bauern wert.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Ein Freibauer, den ein anderer Bauer deckt: Der gegnerische König kann ihn weder schlagen noch allein lassen. Das ist der entscheidendste Vorteil im Bauernendspiel.',
+    },
+    rookBehindPasser: {
+      legende:
+        'Der Turm schiebt seinen Bauern von hinten: Er gewinnt Reichweite, je weiter der Bauer kommt, während der gegnerische Turm sie verliert. Die Tarrasch-Regel, und sie stimmt.',
+    },
+    backwardPawn: {
+      legende:
+        'Der Bauer auf c3 ist hinter seinen Nachbarn zurückgeblieben und kann nicht vorrücken, ohne verloren zu gehen: Kein eigener Bauer wird ihn je decken. Das Feld davor ist ein geschenkter Vorposten.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Schachmatt',
+      texte:
+        'Der König ist angegriffen, und kein legaler Zug hilft: Er kann nicht fliehen, den Angreifer nicht schlagen und nichts dazwischenziehen. Die Partie endet sofort.',
+      terme: 'Schachmatt',
+    },
+    stalemate: {
+      titre: 'Patt',
+      texte:
+        'Die Seite am Zug hat **keinen einzigen legalen Zug**, aber ihr König steht nicht im Schach: Die Partie ist remis, egal wie groß der Materialunterschied ist. In deinen Statistiken lohnt sich der Blick auf diese Zeile: Ein Patt ist fast immer ein am Ende verschenkter Sieg, weil dem gegnerischen König kein Feld blieb.',
+      terme: 'Patt',
+    },
+    resigned: {
+      titre: 'Aufgabe',
+      texte:
+        'Jemand hat die Partie verloren gegeben und vor dem Matt beendet. Das ist unter Erfahrenen das häufigste Ende: In hoffnungsloser Stellung lernt niemand etwas aus den letzten zwanzig Zügen. **Zu früh aufzugeben ist dagegen eine teure Gewohnheit**: Viele „verlorene“ Stellungen rettet man noch gegen jemanden auf dem eigenen Niveau.',
+    },
+    timeout: {
+      titre: 'Zeit abgelaufen',
+      texte:
+        'Das Blättchen ist gefallen. Die Partie ist sogar mit einer ganzen Dame mehr verloren, außer die Gegenseite hat nicht mehr genug zum Mattsetzen, dann ist sie remis. **Viele Niederlagen auf Zeit in derselben Spalte bedeuten eine zu kurze Bedenkzeit für deine Spielweise**, nicht fehlendes Tempo: Zeit gewinnt man nicht durch schnelleres Spielen, sondern durch weniger Zögern.',
+      terme: 'Bedenkzeit',
+    },
+    draw: {
+      titre: 'Remis',
+      texte:
+        'Niemand gewinnt: Einigung, dreimal dieselbe Stellung, fünfzig Züge ohne Schlagen und ohne Bauernzug oder zu wenig Material zum Mattsetzen. Jede Seite bekommt einen halben Punkt.',
+      terme: 'Remis durch Wiederholung',
+    },
+    abandoned: {
+      titre: 'Partie verlassen',
+      texte:
+        'Jemand hat die Partie verlassen, ohne sie zu beenden, und die Wartezeit lief ab. Das Ergebnis richtet sich nach der Stellung und den Spielregeln: **Es ist also nicht immer ein Sieg**, und darum zählt diese Zeile Partien und Siege getrennt.',
+    },
+    aborted: {
+      titre: 'Abgebrochen',
+      texte:
+        'Die Partie endete, bevor sie richtig begonnen hatte: zu wenige Züge, um zu zählen. Sie berührt weder Wertung noch Ergebnis und steht nur der Vollständigkeit halber hier.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Unter 30 Sekunden für die ganze Partie. Das ist eher ein Geschicklichkeitsspiel als Schach: Man spielt nach erkannten Mustern und aus dem Handgelenk, nie nach Berechnung.',
+      terme: 'Bedenkzeit',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Unter 3 Minuten pro Seite. Man rechnet nicht mehr, man erkennt: Diese Bedenkzeit belohnt das Üben mit Aufgaben am besten und eignet sich am schlechtesten, um eine Eröffnung zu lernen.',
+      terme: 'Bedenkzeit',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        '3 bis 10 Minuten pro Seite. Genug für einen Plan, zu wenig, um ihn zu prüfen. Das ist online die meistgespielte Bedenkzeit, und nirgends liegen Wissen und Spiel weiter auseinander.',
+      terme: 'Bedenkzeit',
+    },
+    rapid: {
+      titre: 'Schnellschach',
+      texte:
+        '10 bis 60 Minuten pro Seite. Die erste Bedenkzeit, in der man eine Variante zu Ende rechnen kann. **Hier verbessert man sich am schnellsten**: Eine Partie enthält mehr durchdachte Entscheidungen als zehn Bullet-Partien.',
+      terme: 'Bedenkzeit',
+    },
+    classical: {
+      titre: 'Klassisch',
+      texte:
+        'Mehr als eine Stunde pro Seite. Die Bedenkzeit der Turniere am Brett: Man spielt wenige Partien, aber jede wird danach Zug für Zug analysiert.',
+      terme: 'Bedenkzeit',
+    },
+    correspondence: {
+      titre: 'Fernschach',
+      texte:
+        'Ein bis vierzehn Tage pro Zug. Du spielst zwischendurch und darfst die Figuren zum Ausprobieren bewegen: Kein Format lehrt Endspiele besser.',
+      terme: 'Bedenkzeit',
     },
   },
 

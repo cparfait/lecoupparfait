@@ -3500,6 +3500,88 @@ export const nl: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Mag ik dat pakken?',
+      contre:
+        'Laat materiaal staan waar je het de volgende zet terugpakt: hij hapt bijna altijd. En ontwikkel je stukken terwijl hij verzamelt, want dat is het enige wat hij vergeet.',
+      lore1:
+        'Het eerste houtsnijwerk van de reeks, en het enige dat nooit is bijgewerkt. In het lindehout zie je nog de sporen van de guts, de oren zijn te groot voor de hals, en alles helt naar voren. Er is niets verbeterd: uit die scheve stand komt zijn drang om vooruit te gaan.',
+      lore2:
+        'Op het bord geeft dat iemand die een stuk ziet en het pakt. Niet uit hebzucht, uit vertrouwen. Hij heeft nog niet geleerd dat een stuk er expres kan staan. Hij is de tegenstander van je eerste partijen, en hij leert tegelijk met jou.',
+      name: 'Pip',
+      blurb: 'Leert met je mee. Pakt graag stukken, ook als dat niet zou moeten.',
+    },
+    prudent: {
+      devise: 'Na jou.',
+      contre:
+        'Geef hem niet de ruilen waarop hij wacht: houd je stukken, pak ruimte en open een tweede front. Zijn degelijkheid houdt stand zolang hij maar één plek hoeft te verdedigen.',
+      lore1:
+        'Gehakt uit een blok blauwgrijs graniet dat de winter buiten had gestaan; het mos in de holtes is blijven zitten. De ijzeren platen die op de hals zijn geklonken hebben nooit ergens voor gediend: zo ver is niets ooit gekomen.',
+      lore2:
+        'Hij rokeert vroeg, ruilt zodra het kan en weigert alles wat naar risico ruikt. Van Bolwerk verlies je niet door een combinatie: je verliest van vermoeidheid, na veertig zetten zoeken naar een opening die er niet was.',
+      name: 'Bolwerk',
+      blurb: 'Degelijk en geduldig. Rokeert vroeg, ruilt graag en neemt geen risico.',
+    },
+    fonceur: {
+      devise: 'Dat zien we dan wel.',
+      contre:
+        'Wijk niet voor de oprukkende pionnen: elke opgespeelde pion komt niet terug om te verdedigen. Ruil zijn aanvallers, houd het centrum, en zijn bestorming wordt een rij zwaktes.',
+      lore1:
+        'Te heet gegoten, te snel afgekoeld. Het brons barstte bij het stollen en het licht komt nog steeds door de scheuren. Het mislukte stuk is bewaard: geen van de latere had die beweging, oren naar achteren, neusgaten wijd, al vertrokken.',
+      lore2:
+        'Hij jaagt zijn pionnen op je koning af zonder zich af te vragen wat hij achterlaat. Dat werkt vaak, want een snelle aanval treft zelden een verdediging die klaarstaat. Werkt het niet, dan heeft hij helemaal geen stelling meer.',
+      name: 'Vuurgloed',
+      blurb:
+        'Valt eerst aan, denkt daarna na. Stuurt pionnen op je koning af zonder achterom te kijken.',
+    },
+    tacticien: {
+      devise: 'Zag je wat je net liet staan?',
+      contre:
+        'Eén gewoonte is genoeg: kijk na elke zet van hem wat er hangt en wat waarop mikt. Hij maakt de scheuren niet, hij raapt ze op.',
+      lore1:
+        'Matglas kristal, in strakke facetten geslepen. Eén barst loopt dwars door de hals: hij ontstond in de mal, was niet gepland, en is het eerste waar je naar kijkt.',
+      lore2:
+        'Hij probeert zijn stukken niet beter neer te zetten, hij wacht. Een ongedekt stuk, twee stukken op dezelfde diagonaal, een koning die één keer te vaak heeft bewogen: hij vindt het, en eerder dan jij. Tegen een gezonde stelling heeft hij niets bijzonders te zeggen; hij leeft van wanorde.',
+      name: 'Bliksem',
+      blurb: 'Ziet overal combinaties. Laat een stuk hangen en je krijgt er spijt van.',
+    },
+    positionnel: {
+      devise: 'Geen haast.',
+      contre:
+        'Laat hem niet rustig opruimen. Pak vroeg ruimte, maak iets onevenwichtigs terwijl hij zijn ontwikkeling afmaakt: hij speelt slecht in stellingen die niet op orde te krijgen zijn.',
+      lore1:
+        'Gepatineerd messing en donker palissander, zuiver in het lood gezet. In de zijkant van de hals is een windroos gegraveerd; die wijst een richting aan die niets in het beeld volgt. Het is een instrument, geen reiziger.',
+      lore2:
+        'Hij valt je niet aan. Hij verbetert een stuk, dan nog een, en neemt dan een veld waarvan je het nut niet zag. Dertig zetten later zoek je een zet en is er geen.',
+      name: 'Kompas',
+      blurb:
+        'Speelt langzaam, verbetert zijn stukken één voor één en verstikt je zonder dat je het merkt.',
+    },
+    gambiteur: {
+      devise: 'Toe maar, pak het.',
+      contre:
+        'Je mag het aannemen, op één voorwaarde: geef het materiaal terug zodra het je tempo’s gaat kosten. Een pion meer is niets waard tegen drie ontwikkelde stukken en een open lijn naar je koning.',
+      lore1:
+        'Rookkleurige hars, twee keer gegoten: de omtrek verdubbelt, de kleur verschuift een haartje, en de nek lost op in de lucht. Niemand heeft ooit precies kunnen zeggen waar het voorwerp ophoudt, het automatisch uitsnijden ook niet.',
+      lore2:
+        'Hij biedt in de opening een pion aan, soms een stuk. Dat is geen gulheid: hij koopt open lijnen en twee tempo’s, en weet wat hij ermee moet. Weigeren is vaak de juiste keuze. Zelden is het de keuze die je maakt.',
+      name: 'Luchtspiegeling',
+      blurb: 'Biedt in de opening materiaal aan om lijnen te openen. Aannemen op eigen risico.',
+    },
+    machine: {
+      devise: 'Niets toe te voegen.',
+      contre:
+        'Er is geen stijlfout om te benutten, en daar gaat het juist om: verlaag het niveau als je wilt winnen, laat het bovenaan als je wilt weten waar je staat. Verliezen van Orakel zegt niets over jou.',
+      lore1:
+        'Gepolijst obsidiaan, geen nerf, geen spoor van gereedschap. Het is het enige beeld van de reeks dat recht vooruit kijkt, en het enige dat strikt symmetrisch is: uit geen enkele hoek oogt het flatteuzer.',
+      lore2:
+        'Geen neiging, geen voorkeur, geen slechte dagen. Het speelt de beste zet die de engine vindt, niet meer en niet minder, tegen jou net zo goed als tegen ieder ander. De andere zes zijn afgeremd om een beetje op jou te lijken. Deze niet.',
+      name: 'Orakel',
+      blurb: 'Geen stijl, geen genade. De beste zet, elke keer. Succes.',
+    },
+  },
+
   niveaux: {
     debutant: 'Beginner',
     apprenti: 'Leerling',
@@ -4027,6 +4109,211 @@ export const nl: Traduction = {
         'Leg een eerste zwakte vast en open dan een tweede front aan de andere kant. De verdediging kan ze niet allebei dekken.',
       aRegarder:
         'Geïsoleerde, dubbele en achtergebleven pionnen aan beide kanten: dat zijn de zwaktes die je vastlegt.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Wit rokeert kort: de koning gaat van e1 naar g1, en de toren van h1 springt over hem heen naar f1. Eén zet, twee stukken.',
+    },
+    'prise-en-passant': {
+      legende:
+        'De zwarte pion is net twee velden opgeschoven om langs de witte pion te glippen. De witte pion slaat hem toch en komt op het overgeslagen veld, alsof hij er maar één was gegaan.',
+    },
+    promotion: {
+      legende:
+        'De pion bereikt de laatste rij en verandert. Bijna altijd in een dame, maar de keuze is vrij, en soms wint alleen het paard.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Mat op de onderste rij: de zwarte koning zit opgesloten achter zijn eigen pionnen, de toren komt op de achtste rij, en er is geen vlucht, geen blokkade en geen slag.',
+    },
+    pat: {
+      legende:
+        'Zwart moet zetten en heeft geen enkele legale zet, en toch staat de koning niet schaak. De partij is remise: de witte dame heeft zichzelf de winst ontnomen.',
+    },
+    'pion-passe': {
+      legende:
+        'Geen zwarte pion kan hem nog tegenhouden: niet ervoor, niet op de lijnen ernaast. Zijn weg naar promotie is vrij, en dat maakt hem in het eindspel zo waardevol.',
+    },
+    'pions-doubles': {
+      legende:
+        'Twee pionnen op dezelfde lijn: de achterste zal de voorste nooit dekken, en ze schuiven achter elkaar op. De gewone prijs van slaan naar het centrum.',
+    },
+    'pion-isole': {
+      legende:
+        'Geen eigen pion op de lijnen ernaast: niemand zal hem ooit kunnen dekken. Een stuk moet het doen, en een stuk dat verdedigt doet niets anders.',
+    },
+    'mauvais-fou': {
+      legende:
+        'De loper gaat over de witte velden, en zijn eigen pionnen staan op de witte velden voor hem. Hij kijkt door zijn eigen tralies: het halve bord is door zijn eigen kamp afgesloten.',
+    },
+    zugzwang: {
+      legende:
+        'Zwart is niet verloren door de stelling maar door de zetplicht: elke koningszet laat de witte pion door. Mogen passen zou de redding zijn.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Een loper op de witte velden, een op de zwarte: samen ontgaat ze geen veld. Daarom zijn ze in een open stelling meer waard dan een loper en een paard.',
+    },
+    fork: {
+      legende:
+        'Eén stuk, twee doelen tegelijk: het paard geeft de koning schaak en valt de toren aan. De koning moet reageren, en op de volgende zet valt de toren.',
+    },
+    pin: {
+      legende:
+        'Het paard kan niet meer bewegen: het zou zijn eigen koning blootgeven. Het blijft ongedekt staan, en je kunt het rustig aanvallen.',
+    },
+    skewer: {
+      legende:
+        'De omgekeerde penning: het waardevolle stuk staat vooraan, het moet uit het schaak, en wat het erachter afschermde wordt geslagen.',
+    },
+    discoveredAttack: {
+      legende:
+        'Het paard stapt opzij en maakt de toren vrij, die schaak geeft. Meteen valt het de dame aan: het schaak moet worden beantwoord, en niemand redt de dame.',
+    },
+    doubleCheck: {
+      legende:
+        'Twee stukken geven tegelijk schaak. Slaan of ertussen zetten beantwoordt ze niet allebei: de koning moet bewegen, koste wat het kost.',
+    },
+    smotheredMate: {
+      legende:
+        'De koning zit opgesloten tussen zijn eigen stukken, en het paard, het enige dat springt, zet hem in zijn hoek mat. Niets kan het paard slaan.',
+    },
+    backRankMate: {
+      legende:
+        'De drie pionnen hebben nooit bewogen en de koning heeft geen vluchtluik: de toren komt op de rij en de partij is uit. Het is het meest voorkomende mat onder beginners.',
+    },
+    mateIn1: {
+      legende:
+        'Eén zet, en het is voorbij. Mat in één zoeken is de oefening waarmee je het snelst de velden leert zien die de vijandelijke koning niet heeft.',
+    },
+    removingTheDefender: {
+      legende:
+        'De zwarte toren hield de onderste rij: je ruilt hem, het paard slaat terug en verlaat het veld dat ertoe deed, en de tweede toren komt binnen. Je valt niet het doel aan, maar wat het bewaakt.',
+    },
+    hangingPiece: {
+      legende:
+        'De loper valt het paard aan en niemand dekt het: het wordt gratis geslagen. Dit is het eerste motief om naar te zoeken, elke zet, aan beide kanten.',
+    },
+    xRayAttack: {
+      legende:
+        'De twee torens kijken elkaar over de lijn aan: wat ertussen komt wordt van twee kanten aangevallen, en de aanval gaat “door” het stuk heen.',
+    },
+    underPromotion: {
+      legende:
+        'Promoveren tot paard in plaats van dame: hier geeft alleen het paard schaak. Zeldzaam, maar juist voor zulke gevallen laat de regel de keuze vrij.',
+    },
+    opposition: {
+      legende:
+        'De koningen staan tegenover elkaar met één veld ertussen, en zwart is aan zet: die moet wijken, en de witte koning rukt op. De oppositie heeft wie niet aan zet is.',
+    },
+    fianchetto: {
+      legende:
+        'De loper staat op de lange diagonaal, achter zijn pion die één veld is opgeschoven. Daar beheerst hij de langste lijn van het bord en blijft hij bij de gerokeerde koning.',
+    },
+    outpost: {
+      legende:
+        'Een paard in het vijandelijke kamp, gedekt door een pion, dat geen pion kan verjagen. Daar is het veel meer waard dan een slecht geplaatste toren.',
+    },
+    openFile: {
+      legende:
+        'Geen pion meer op de lijn: de toren kijkt van het ene eind naar het andere. Daar horen torens, en vaak is het de weg naar het vijandelijke kamp.',
+    },
+    seventhRank: {
+      legende:
+        'De toren staat op de rij van de vijandelijke pionnen: hij valt ze allemaal tegelijk aan en sluit de koning op de onderste rij op. Een toren op de zevende is vaak een pion waard.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Een vrijpion gedekt door een andere pion: de vijandelijke koning kan hem niet slaan en ook niet loslaten. Het is het beslissendste voordeel in pionneneindspelen.',
+    },
+    rookBehindPasser: {
+      legende:
+        'De toren duwt zijn pion van achteren: hij krijgt meer bereik naarmate de pion oprukt, terwijl de vijandelijke toren het verliest. De regel van Tarrasch, en hij klopt.',
+    },
+    backwardPawn: {
+      legende:
+        'De pion op c3 is achter zijn buren gebleven en kan niet oprukken zonder verloren te gaan: geen eigen pion zal hem ooit dekken. Het veld ervoor is een cadeau gegeven voorpost.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Schaakmat',
+      texte:
+        'De koning wordt aangevallen en geen enkele legale zet helpt: hij kan niet vluchten, de aanvaller niet slaan en niets ertussen zetten. De partij stopt meteen.',
+      terme: 'Schaakmat',
+    },
+    stalemate: {
+      titre: 'Pat',
+      texte:
+        'Wie aan zet is heeft **geen enkele legale zet**, maar de koning staat niet schaak: de partij is remise, hoe groot het materiaalverschil ook is. In je statistieken is dit de regel om in de gaten te houden: pat is bijna altijd een winst die aan het eind wegglipt, omdat de vijandelijke koning geen veld overhield.',
+      terme: 'Pat',
+    },
+    resigned: {
+      titre: 'Opgegeven',
+      texte:
+        'Een speler vond de partij verloren en stopte voor het mat. Het is het meest voorkomende einde tussen ervaren spelers: in een hopeloze stelling leert niemand iets van de laatste twintig zetten. **Te vroeg opgeven is daarentegen een dure gewoonte**: veel “verloren” stellingen zijn nog te redden tegen iemand van je eigen niveau.',
+    },
+    timeout: {
+      titre: 'Tijd op',
+      texte:
+        'De vlag is gevallen. De partij is verloren, zelfs met een hele dame meer, tenzij de tegenstander niet genoeg over heeft om mat te geven, dan is het remise. **Veel verliespartijen op tijd in dezelfde kolom betekenen een te kort speeltempo voor jouw manier van spelen**, geen gebrek aan snelheid: tijd win je niet door sneller te spelen, maar door minder te aarzelen.',
+      terme: 'Speeltempo',
+    },
+    draw: {
+      titre: 'Remise',
+      texte:
+        'Niemand wint: overeenkomst tussen de spelers, drie keer dezelfde stelling, vijftig zetten zonder slaan en zonder pionzet, of te weinig materiaal om mat te geven. Elke kant krijgt een half punt.',
+      terme: 'Remise door herhaling',
+    },
+    abandoned: {
+      titre: 'Tegenstander vertrokken',
+      texte:
+        'Een speler verliet de partij zonder die af te maken, en de wachttijd liep af. De uitslag volgt de stelling en de spelregels: **het is dus niet altijd winst**, en daarom telt deze regel partijen en winstpartijen apart.',
+    },
+    aborted: {
+      titre: 'Afgebroken',
+      texte:
+        'De partij stopte voordat ze echt begonnen was: te weinig zetten om mee te tellen. Ze raakt rating noch score en staat hier alleen ter informatie.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Minder dan 30 seconden voor de hele partij. Het is meer een behendigheidsspel dan schaken: je speelt op herkende patronen en op gevoel in je hand, nooit op berekening.',
+      terme: 'Speeltempo',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Minder dan 3 minuten per speler. Je rekent niet meer, je herkent: dit tempo beloont het oefenen met puzzels het meest, en is het slechtste om een opening te leren.',
+      terme: 'Speeltempo',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        '3 tot 10 minuten per speler. Genoeg voor een plan, te weinig om het te controleren. Het is online het meest gespeelde tempo, en dat waar het verschil tussen wat je weet en wat je speelt het grootst is.',
+      terme: 'Speeltempo',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        '10 tot 60 minuten per speler. Het eerste tempo waarin je tijd hebt om een variant tot het eind door te rekenen. **Hierin ga je het snelst vooruit**: één partij bevat meer doordachte beslissingen dan tien bulletpartijen.',
+      terme: 'Speeltempo',
+    },
+    classical: {
+      titre: 'Klassiek',
+      texte:
+        'Meer dan een uur per speler. Het tempo van toernooien aan het bord: je speelt weinig partijen, maar elke partij wordt daarna regel voor regel geanalyseerd.',
+      terme: 'Speeltempo',
+    },
+    correspondence: {
+      titre: 'Correspondentie',
+      texte:
+        'Eén tot veertien dagen per zet. Je speelt tussen de bedrijven door, en je mag de stukken verschuiven om te kijken: deze vorm leert je eindspelen het best.',
+      terme: 'Speeltempo',
     },
   },
 

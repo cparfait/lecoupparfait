@@ -3508,6 +3508,86 @@ export const it: Traduction = {
     },
   },
 
+  bots: {
+    novice: {
+      devise: 'Posso prenderlo?',
+      contre:
+        'Lasciagli materiale dove te lo riprendi alla mossa dopo: abbocca quasi sempre. E sviluppa i tuoi pezzi mentre raccoglie, perché è l’unica cosa che si dimentica di fare.',
+      lore1:
+        'La prima scultura della serie, e l’unica mai ritoccata. Il legno di tiglio mostra ancora i segni della sgorbia, le orecchie sono troppo grandi per il collo, e tutto pende in avanti. Niente è stato corretto: è da quello squilibrio che viene la sua aria di voler partire.',
+      lore2:
+        'Sulla scacchiera, è qualcuno che vede un pezzo da prendere e lo prende. Non per avidità, per fiducia. Non ha ancora imparato che un pezzo può essere lì apposta. È l’avversario delle tue prime partite, e imparerà insieme a te.',
+      name: 'Pip',
+      blurb: 'Impara con te. Adora mangiare pezzi, anche quando non dovrebbe.',
+    },
+    prudent: {
+      devise: 'Dopo di te.',
+      contre:
+        'Non dargli i cambi che aspetta: tieni i pezzi, prendi spazio e apri un secondo fronte. La sua solidità regge finché ha un solo posto da difendere.',
+      lore1:
+        'Ricavato da un blocco di granito grigio-azzurro che aveva passato l’inverno all’aperto; il muschio nelle cavità non è stato tolto. Le placche di ferro rivettate al collo non sono mai servite: niente è mai arrivato fin lì.',
+      lore2:
+        'Arrocca presto, cambia ogni volta che glielo offrono e rifiuta tutto ciò che somiglia a un rischio. Contro Bastione non si perde per una combinazione: si perde per sfinimento, dopo quaranta mosse passate a cercare un varco che non c’era.',
+      name: 'Bastione',
+      blurb: 'Solido e paziente. Arrocca presto, cambia volentieri e non corre rischi.',
+    },
+    fonceur: {
+      devise: 'Poi si vedrà.',
+      contre:
+        'Non indietreggiare davanti ai pedoni che avanzano: ogni pedone spinto è un pedone che non tornerà a difendere. Cambia i suoi attaccanti, tieni il centro, e il suo assalto diventa una fila di debolezze.',
+      lore1:
+        'Fuso troppo caldo, raffreddato troppo in fretta. Il bronzo si è crepato mentre si solidificava e la luce esce ancora dalle fessure. Il pezzo mal riuscito è rimasto: nessuno dei successivi aveva quel movimento, orecchie indietro, narici dilatate, già partito.',
+      lore2:
+        'Spinge i pedoni contro il tuo re senza chiedersi che cosa lascia dietro. Spesso funziona, perché un attacco veloce trova di rado una difesa pronta. Quando non funziona, non gli resta più nessuna posizione.',
+      name: 'Braciere',
+      blurb: 'Prima attacca, poi pensa. Lancia i pedoni contro il tuo re senza guardarsi indietro.',
+    },
+    tacticien: {
+      devise: 'Hai visto che cosa hai appena lasciato?',
+      contre:
+        'Basta una disciplina: dopo ogni sua mossa, guarda che cosa è in presa e che cosa punta su che cosa. Non crea le crepe, le raccoglie.',
+      lore1:
+        'Cristallo smerigliato, tagliato a sfaccettature nette. Una sola crepa attraversa il collo: è nata nello stampo, non era prevista, ed è la prima cosa che si guarda.',
+      lore2:
+        'Non cerca di piazzare meglio i suoi pezzi: aspetta. Un pezzo indifeso, due pezzi sulla stessa diagonale, un re che si è mosso una volta di troppo: lo trova, e prima di te. Contro una posizione sana non ha niente di speciale da dire; si nutre di disordine.',
+      name: 'Lampo',
+      blurb: 'Vede combinazioni ovunque. Lascia un pezzo in presa e te ne pentirai.',
+    },
+    positionnel: {
+      devise: 'Nessuna fretta.',
+      contre:
+        'Non lasciargli mettere in ordine in pace. Prendi spazio presto, crea uno squilibrio mentre finisce lo sviluppo: gioca male nelle posizioni che non si possono ordinare.',
+      lore1:
+        'Ottone patinato e palissandro scuro, montati a piombo. Sul lato del collo è incisa una rosa dei venti; indica una direzione che niente nella scultura segue. È uno strumento, non un viaggiatore.',
+      lore2:
+        'Non ti attaccherà. Migliorerà un pezzo, poi un altro, poi prenderà una casa di cui non avevi visto l’utilità. Trenta mosse dopo cercherai una mossa da giocare e non ce ne sarà nessuna.',
+      name: 'Bussola',
+      blurb: 'Gioca piano, migliora i pezzi uno a uno, e ti soffoca senza che te ne accorga.',
+    },
+    gambiteur: {
+      devise: 'Dai, prendilo.',
+      contre:
+        'Puoi accettare a una condizione: restituisci il materiale appena comincia a costarti dei tempi. Un pedone in più non vale niente contro tre pezzi sviluppati e una colonna aperta sul tuo re.',
+      lore1:
+        'Resina fumé, colata due volte: il contorno si sdoppia, il colore slitta di un soffio, e la nuca si dissolve nell’aria. Nessuno ha mai saputo dire dove finisca esattamente l’oggetto, nemmeno lo scontorno automatico.',
+      lore2:
+        'Offre un pedone in apertura, a volte un pezzo. Non è generosità: compra linee aperte e due tempi, e sa che cosa farne. Rifiutare è spesso la scelta giusta. Di rado è quella che si fa.',
+      name: 'Miraggio',
+      blurb: 'Offre materiale in apertura per aprire linee. Accetta a tuo rischio.',
+    },
+    machine: {
+      devise: 'Niente da aggiungere.',
+      contre:
+        'Non c’è nessun difetto di stile da sfruttare, ed è proprio questo il punto: abbassa il livello se vuoi vincere, lascialo al massimo se vuoi sapere a che punto sei. Perdere contro Oracolo non dice niente di te.',
+      lore1:
+        'Ossidiana lucidata, senza venature, senza un segno di attrezzo. È l’unica della serie che guarda dritto davanti a sé, e l’unica rigorosamente simmetrica: non c’è angolo da cui faccia più bella figura.',
+      lore2:
+        'Nessuna inclinazione, nessuna preferenza, nessuna giornata storta. Gioca la mossa migliore che il motore trova, né più né meno, e la gioca contro di te come contro chiunque. Gli altri sei sono stati frenati perché ti somigliassero un po’. Questo no.',
+      name: 'Oracolo',
+      blurb: 'Nessuno stile, nessuna pietà. La mossa migliore, sempre. Buona fortuna.',
+    },
+  },
+
   niveaux: {
     debutant: 'Principiante',
     apprenti: 'Apprendista',
@@ -4034,6 +4114,211 @@ export const it: Traduction = {
         "Fissa una prima debolezza, poi apri un secondo fronte all'altro capo. La sua difesa non può coprirle entrambe.",
       aRegarder:
         'I pedoni isolati, doppiati e arretrati dei due campi: sono queste le debolezze da fissare.',
+    },
+  },
+
+  positions: {
+    roque: {
+      legende:
+        'Arrocco corto del Bianco: il re va da e1 a g1, e la torre in h1 lo scavalca e si ferma in f1. Una mossa, due pezzi.',
+    },
+    'prise-en-passant': {
+      legende:
+        'Il pedone nero è appena avanzato di due case per sgusciare accanto al pedone bianco. Il pedone bianco lo prende lo stesso: arriva sulla casa saltata, come se l’altro fosse avanzato di una sola.',
+    },
+    promotion: {
+      legende:
+        'Il pedone arriva all’ultima traversa e cambia. Quasi sempre in donna, ma la scelta è libera, e a volte solo il cavallo vince.',
+    },
+    'echec-et-mat': {
+      legende:
+        'Il matto del corridoio: il re nero è chiuso dai propri pedoni, la torre arriva in ottava traversa, e non c’è fuga, né blocco, né cattura.',
+    },
+    pat: {
+      legende:
+        'Il Nero deve muovere e non ha nessuna mossa legale, eppure il suo re non è sotto scacco. La partita è patta: la donna bianca si è tolta la vittoria da sola.',
+    },
+    'pion-passe': {
+      legende:
+        'Nessun pedone nero può più fermarlo: né davanti, né sulle colonne vicine. La strada verso la promozione è libera, ed è questo che lo rende prezioso nel finale.',
+    },
+    'pions-doubles': {
+      legende:
+        'Due pedoni sulla stessa colonna: quello dietro non proteggerà mai quello davanti, e avanzano uno dietro l’altro. Il prezzo normale di una cattura verso il centro.',
+    },
+    'pion-isole': {
+      legende:
+        'Nessun pedone amico sulle colonne vicine: nessuno potrà mai difenderlo. Dovrà farlo un pezzo, e un pezzo occupato a difendere non fa altro.',
+    },
+    'mauvais-fou': {
+      legende:
+        'L’alfiere si muove sulle case chiare, e i suoi stessi pedoni occupano le case chiare davanti a lui. Guarda attraverso le proprie sbarre: mezza scacchiera gli è chiusa dai suoi.',
+    },
+    zugzwang: {
+      legende:
+        'Il Nero non è perso per la posizione ma per l’obbligo di muovere: qualsiasi mossa di re lascia passare il pedone bianco. Poter passare lo salverebbe.',
+    },
+    'paire-de-fous': {
+      legende:
+        'Un alfiere sulle case chiare, uno sulle scure: insieme non lasciano scappare nessuna casa. Per questo valgono più di un alfiere e un cavallo in posizione aperta.',
+    },
+    fork: {
+      legende:
+        'Un pezzo, due bersagli insieme: il cavallo dà scacco al re e attacca la torre. Il re deve rispondere, e la torre cade alla mossa dopo.',
+    },
+    pin: {
+      legende:
+        'Il cavallo non può più muoversi: scoprirebbe il proprio re. Resta lì, indifeso, e puoi attaccarlo con calma.',
+    },
+    skewer: {
+      legende:
+        'L’inchiodatura al contrario: il pezzo prezioso è davanti, deve uscire dallo scacco, e ciò che copriva dietro viene preso.',
+    },
+    discoveredAttack: {
+      legende:
+        'Il cavallo si sposta e scopre la torre, che dà scacco. Ne approfitta per attaccare la donna: allo scacco bisogna rispondere, e nessuno salva la donna.',
+    },
+    doubleCheck: {
+      legende:
+        'Due pezzi danno scacco insieme. Nessuna cattura e nessuna interposizione risponde a entrambi: il re deve muoversi, costi quel che costi.',
+    },
+    smotheredMate: {
+      legende:
+        'Il re è chiuso dai propri pezzi, e il cavallo, l’unico che salta, viene a dargli matto nel suo angolo. Niente può prendere il cavallo.',
+    },
+    backRankMate: {
+      legende:
+        'I tre pedoni non si sono mai mossi e il re non ha una finestra: la torre arriva sulla traversa e la partita finisce. È il matto più comune tra principianti.',
+    },
+    mateIn1: {
+      legende:
+        'Una mossa, ed è finita. Cercare i matti in uno è l’esercizio che insegna più in fretta a vedere le case che mancano al re avversario.',
+    },
+    removingTheDefender: {
+      legende:
+        'La torre nera teneva l’ultima traversa: la cambi, il cavallo riprende lontano dalla casa che contava, e la seconda torre entra. Non si attacca il bersaglio, ma ciò che lo difende.',
+    },
+    hangingPiece: {
+      legende:
+        'Il cavallo è attaccato dall’alfiere e nessuno lo difende: si prende gratis. È il primo motivo da cercare, a ogni mossa, da entrambe le parti.',
+    },
+    xRayAttack: {
+      legende:
+        'Le due torri si guardano lungo la colonna: qualunque cosa si metta in mezzo sarà attaccata dai due lati, e l’attacco «attraversa» il pezzo.',
+    },
+    underPromotion: {
+      legende:
+        'Promuovere a cavallo invece che a donna: qui solo il cavallo dà scacco. È raro, ma è proprio per questi casi che la regola lascia la scelta.',
+    },
+    opposition: {
+      legende:
+        'I re si fronteggiano a una casa di distanza, e tocca al Nero: deve spostarsi, e il re bianco avanzerà. L’opposizione è di chi non deve muovere.',
+    },
+    fianchetto: {
+      legende:
+        'L’alfiere si sistema sulla grande diagonale, dietro al suo pedone avanzato di una casa. Lì tiene la linea più lunga della scacchiera e fa compagnia al re arroccato.',
+    },
+    outpost: {
+      legende:
+        'Un cavallo in campo avversario, protetto da un pedone, che nessun pedone può scacciare. Lì vale molto più di una torre mal piazzata.',
+    },
+    openFile: {
+      legende:
+        'Non c’è più nessun pedone sulla colonna: la torre vede da un capo all’altro. È lì che devono stare le torri, e spesso è l’ingresso nel campo avversario.',
+    },
+    seventhRank: {
+      legende:
+        'La torre si installa sulla traversa dei pedoni avversari: li attacca tutti insieme e chiude il re sulla sua ultima traversa. Una torre in settima vale spesso un pedone.',
+    },
+    protectedPassedPawn: {
+      legende:
+        'Un pedone passato difeso da un altro pedone: il re avversario non può né prenderlo né lasciarlo. È il vantaggio più decisivo nei finali di pedoni.',
+    },
+    rookBehindPasser: {
+      legende:
+        'La torre spinge il suo pedone da dietro: guadagna raggio man mano che il pedone avanza, mentre la torre avversaria lo perde. È la regola di Tarrasch, e funziona.',
+    },
+    backwardPawn: {
+      legende:
+        'Il pedone in c3 è rimasto dietro ai vicini e non può avanzare senza perdersi: nessun pedone amico lo difenderà mai. La casa davanti è un avamposto regalato.',
+    },
+  },
+
+  explications: {
+    checkmate: {
+      titre: 'Scacco matto',
+      texte:
+        'Il re è attaccato e nessuna mossa legale vi rimedia: non può scappare, né catturare l’attaccante, né interporre qualcosa. La partita finisce all’istante.',
+      terme: 'Scacco matto',
+    },
+    stalemate: {
+      titre: 'Stallo',
+      texte:
+        'Chi deve muovere non ha **nessuna mossa legale**, ma il suo re non è sotto scacco: la partita è patta, qualunque sia la differenza di materiale. Nelle tue statistiche è la riga da tenere d’occhio: uno stallo è quasi sempre una vittoria sfuggita alla fine, per non aver lasciato una casa al re avversario.',
+      terme: 'Stallo',
+    },
+    resigned: {
+      titre: 'Abbandono',
+      texte:
+        'Un giocatore ha dato la partita per persa e l’ha fermata prima del matto. È la fine più comune tra giocatori esperti: in una posizione senza speranza, giocare le venti mosse rimaste non insegna niente a nessuno. **Abbandonare troppo presto, invece, è un’abitudine che costa cara**: tante posizioni «perse» si salvano ancora contro qualcuno del tuo livello.',
+    },
+    timeout: {
+      titre: 'Tempo scaduto',
+      texte:
+        'La bandierina è caduta. La partita è persa anche con una donna intera in più, a meno che l’altra parte non abbia più abbastanza per dare matto, e allora è patta. **Tante sconfitte per il tempo nella stessa colonna indicano una cadenza troppo corta per il tuo modo di giocare**, non poca velocità: il tempo non si guadagna giocando più in fretta, ma esitando meno.',
+      terme: 'Cadenza',
+    },
+    draw: {
+      titre: 'Patta',
+      texte:
+        'Nessuno vince: accordo tra i giocatori, la stessa posizione ripetuta tre volte, cinquanta mosse senza catture né mosse di pedone, o materiale insufficiente per dare matto. Mezzo punto a testa.',
+      terme: 'Patta per ripetizione',
+    },
+    abandoned: {
+      titre: 'Partita lasciata',
+      texte:
+        'Un giocatore ha lasciato la partita senza finirla, e il tempo di attesa è scaduto. Il risultato segue la posizione e le regole del gioco: **quindi non è sempre una vittoria**, e per questo la riga conta a parte partite e vittorie.',
+    },
+    aborted: {
+      titre: 'Annullata',
+      texte:
+        'La partita si è fermata prima di cominciare davvero: troppe poche mosse perché conti. Non tocca né la classifica né il punteggio, ed è qui solo per memoria.',
+    },
+    ultraBullet: {
+      titre: 'Ultrabullet',
+      texte:
+        'Meno di 30 secondi per tutta la partita. È un gioco di destrezza più che di scacchi: si gioca per schemi riconosciuti e di mano, mai calcolando.',
+      terme: 'Cadenza',
+    },
+    bullet: {
+      titre: 'Bullet',
+      texte:
+        'Meno di 3 minuti a testa. Non si calcola più, si riconosce: è la cadenza che premia di più il lavoro sui problemi, e la peggiore per imparare un’apertura.',
+      terme: 'Cadenza',
+    },
+    blitz: {
+      titre: 'Blitz',
+      texte:
+        'Da 3 a 10 minuti a testa. Abbastanza per un piano, troppo poco per verificarlo. È la cadenza più giocata online, e quella in cui è più grande la distanza tra ciò che sai e ciò che giochi.',
+      terme: 'Cadenza',
+    },
+    rapid: {
+      titre: 'Rapid',
+      texte:
+        'Da 10 a 60 minuti a testa. La prima cadenza in cui c’è il tempo di calcolare una linea fino in fondo. **È quella in cui si migliora più in fretta**: una partita contiene più decisioni ragionate di dieci bullet.',
+      terme: 'Cadenza',
+    },
+    classical: {
+      titre: 'Classica',
+      texte:
+        'Più di un’ora a testa. La cadenza dei tornei a tavolino: si giocano poche partite, ma ognuna viene analizzata dopo, riga per riga.',
+      terme: 'Cadenza',
+    },
+    correspondence: {
+      titre: 'Per corrispondenza',
+      texte:
+        'Da uno a quattordici giorni per mossa. Giochi tra una cosa e l’altra, e puoi muovere i pezzi per guardare: è il formato che insegna meglio i finali.',
+      terme: 'Cadenza',
     },
   },
 
