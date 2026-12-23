@@ -17,12 +17,14 @@ import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { joursDuCalendrier, lireJours, reunirJours, type JourPasse } from '@/lib/daily/quotidien.ts'
 import { useI18n } from '@/lib/i18n/index.tsx'
 import { langue } from '@/lib/i18n/langues.ts'
+import { usePreferences } from '@/lib/store/preferences.ts'
 
 const COLONNES = 8
 
 export function Calendrier() {
   const { t, locale } = useI18n()
   const { etat } = useQuotidien()
+  const jeu = usePreferences((s) => s.pieceSet)
   const [duServeur, setDuServeur] = useState<JourPasse[]>([])
 
   useEffect(() => {
@@ -85,7 +87,7 @@ export function Calendrier() {
               {entree?.dame !== undefined && entree && (
                 /* eslint-disable-next-line @next/next/no-img-element -- Un SVG local, déjà à la bonne taille. */
                 <img
-                  src={pieceUrl('maison', 'w', entree.dame ? 'q' : 'p')}
+                  src={pieceUrl(jeu, 'w', entree.dame ? 'q' : 'p')}
                   alt=""
                   className="h-[84%] w-[84%]"
                 />
