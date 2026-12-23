@@ -29,11 +29,13 @@ import {
   themesPour,
   type SeancesFaites,
 } from '@/lib/game/seance.ts'
-import { useT } from '@/lib/i18n/index.tsx'
+import { enIncise } from '@/lib/i18n/incise.ts'
+import { useI18n, useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 
 export default function SeancePage() {
   const t = useT()
+  const { locale } = useI18n()
   const [palierId, setPalierId] = useState<string | null>(null)
   const [themeId, setThemeId] = useState<string | null>(null)
   const [commente, setCommente] = useState(true)
@@ -218,7 +220,7 @@ export default function SeancePage() {
               <p className="mt-1.5 text-[14px] leading-relaxed text-muted">{t(theme.aRegarder)}</p>
               <p className="mt-3 text-[13px] font-semibold text-faint">{t('session.atTheEnd')}</p>
               <p className="mt-1.5 text-[14px] leading-relaxed text-muted">
-                {t('session.debriefPromise', { theme: t(theme.nom).toLowerCase() })}
+                {t('session.debriefPromise', { theme: enIncise(t(theme.nom), locale) })}
               </p>
             </div>
           )}
