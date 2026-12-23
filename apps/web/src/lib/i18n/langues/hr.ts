@@ -2347,6 +2347,8 @@ export const hr: Traduction = {
     pieceRook: 'Top',
     pieceBishop: 'Lovac',
     pieceKnight: 'Skakač',
+    pieceKing: 'Kralj',
+    piecePawn: 'Pješak',
     disconnect: 'Prekini vezu',
     upsideDown: 'Ploča je okrenuta naopako: uzeli smo to u obzir, ništa ne mijenjaj.',
     noLeds: 'Ova ploča nema lampice: polja za ispravak navedena su ovdje.',

@@ -2356,6 +2356,8 @@ export const lt: Traduction = {
     pieceRook: 'Bokštas',
     pieceBishop: 'Rikis',
     pieceKnight: 'Žirgas',
+    pieceKing: 'Karalius',
+    piecePawn: 'Pėstininkas',
     disconnect: 'Atjungti',
     upsideDown: 'Lenta pastatyta atvirkščiai: į tai atsižvelgta, nieko nekeisk.',
     noLeds: 'Ši lenta neturi lempučių: taisytini langeliai surašyti čia.',

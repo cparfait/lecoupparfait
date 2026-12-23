@@ -2386,6 +2386,8 @@ export const ca: Traduction = {
     pieceRook: 'Torre',
     pieceBishop: 'Alfil',
     pieceKnight: 'Cavall',
+    pieceKing: 'Rei',
+    piecePawn: 'Peó',
     disconnect: 'Desconnecta',
     upsideDown: 'Tauler posat al revés: ja ho tenim en compte, no canviïs res.',
     noLeds: 'Aquest tauler no té llums: les caselles per corregir surten aquí.',

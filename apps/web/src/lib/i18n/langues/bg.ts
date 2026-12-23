@@ -2357,6 +2357,8 @@ export const bg: Traduction = {
     pieceRook: 'Топ',
     pieceBishop: 'Офицер',
     pieceKnight: 'Кон',
+    pieceKing: 'Цар',
+    piecePawn: 'Пешка',
     disconnect: 'Прекъсни връзката',
     upsideDown: 'Дъската е обърната: отчитаме го, не променяй нищо.',
     noLeds: 'Тази дъска няма светлини: полетата за поправка са изписани тук.',

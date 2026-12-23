@@ -2340,6 +2340,8 @@ export const sr: Traduction = {
     pieceRook: 'Топ',
     pieceBishop: 'Ловац',
     pieceKnight: 'Скакач',
+    pieceKing: 'Краљ',
+    piecePawn: 'Пешак',
     disconnect: 'Прекини везу',
     upsideDown: 'Табла је окренута наопако: узели смо то у обзир, ништа не мењај.',
     noLeds: 'Ова табла нема лампице: поља за исправку су наведена овде.',

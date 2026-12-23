@@ -1980,6 +1980,48 @@ export const en: Dictionary = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Elementary mates',
+        texte:
+          'Mating a lone king: with a queen, a rook, two rooks, two bishops, and finally bishop and knight, the only one that takes a real method. Without these techniques, winning material is worth nothing.',
+      },
+      pawn: {
+        nom: 'Pawn endgames',
+        texte:
+          'Kings and pawns only. The simplest to look at and the least forgiving: a single loose move turns a win into a draw. This is where you learn the opposition and the rule of the square.',
+      },
+      bishop: {
+        nom: 'Bishop endgames',
+        texte:
+          'The bishop is strong in open positions but only controls half the squares. Hence the wrong-coloured bishop trap, which draws endgames that should be won a pawn up.',
+      },
+      knight: {
+        nom: 'Knight endgames',
+        texte:
+          'The knight is slow: it needs several moves to cross the board. These endgames turn on where the king stands, far more than the knight.',
+      },
+      'knight-bishop': {
+        nom: 'Bishop against knight',
+        texte:
+          'The classic match-up. Open position with pawns on both wings: the bishop rules. Closed position with blocked pawns: the knight takes over.',
+      },
+      'rook-pawn': {
+        nom: 'Rook and pawn endgames',
+        texte:
+          'By far the most common in real games. Lucena, Philidor, the rook behind the passed pawn: a few key positions are enough to save or win hundreds of games.',
+      },
+      'rook-pieces': {
+        nom: 'Rook against pieces',
+        texte:
+          'Rook against bishop, against knight, against two minor pieces. Unbalanced material, where the point count says almost nothing.',
+      },
+      queen: {
+        nom: 'Queen endgames',
+        texte:
+          'The queen gives check after check: these endgames are played on a knife edge, between a forced win and perpetual check.',
+      },
+    },
     configurations: '{n} configurations',
     solvedOf: '{n} / {total} solved',
     drawHeld: 'Draw held!',
@@ -2200,6 +2242,104 @@ export const en: Dictionary = {
       '{parties} games · move {coup} of {total} covered · the second percentage is the score of the side to move, a draw counting as half a point.',
 
     masterGames: 'Master games',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'The pieces and how they move',
+      objectif: 'Move every piece, and recognise a checkmate.',
+    },
+    c2: {
+      titre: 'Leave nothing hanging',
+      objectif: 'Before every move, check what your opponent can take.',
+    },
+    c3: {
+      titre: 'Bring out your pieces',
+      objectif: 'Develop, castle, take the centre, in that order.',
+    },
+    c4: {
+      titre: 'The fork and the pin',
+      objectif: 'Spot the two motifs that win the most games.',
+    },
+    c5: {
+      titre: 'Finish a won game',
+      objectif: 'Mate with a queen, then with a rook. No hesitation.',
+    },
+    c6: {
+      titre: 'Hold against an attack',
+      objectif: "Don't panic: defend, then strike in the centre.",
+    },
+    c7: {
+      titre: 'Count the material',
+      objectif: 'Know whether a trade is good before you make it.',
+    },
+    c8: {
+      titre: 'An opening of your own',
+      objectif: 'Play the first eight moves without thinking, with either colour.',
+    },
+    c9: {
+      titre: 'Take or decline a gambit',
+      objectif: 'Weigh the pawn on offer against the time it costs.',
+    },
+    c10: {
+      titre: 'Pawn endgames',
+      objectif: 'Win the endgame everyone loses: kings and pawns.',
+    },
+    c11: {
+      titre: 'The plan, not the move',
+      objectif: 'Pick a weakness in the enemy camp, and play three moves towards it.',
+    },
+    c12: {
+      titre: 'No safety net',
+      objectif: 'A whole game, no hints and no commentary. Just you.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'First step',
+      condition: 'Finish chapter 1',
+    },
+    'sans-faute': {
+      nom: 'Flawless',
+      condition: 'Earn three stars on a chapter',
+    },
+    triplette: {
+      nom: 'Hat-trick',
+      condition: 'Three stars on three chapters',
+    },
+    tacticien: {
+      nom: 'Tactician',
+      condition: 'Solve 25 career puzzles',
+    },
+    erudit: {
+      nom: 'Scholar',
+      condition: 'See all twelve career lessons',
+    },
+    revanche: {
+      nom: 'Revenge',
+      condition: 'Win after three losses in a row',
+    },
+    expeditif: {
+      nom: 'Speedster',
+      condition: 'Win a game in under 25 moves',
+    },
+    chirurgien: {
+      nom: 'Surgeon',
+      condition: 'Win a duel without asking for help',
+    },
+    'mi-chemin': {
+      nom: 'Halfway',
+      condition: 'Reach chapter 7',
+    },
+    'sans-filet': {
+      nom: 'No safety net',
+      condition: 'Finish chapter 12',
+    },
+    couronne: {
+      nom: 'The crown',
+      condition: 'Finish the whole career',
+    },
   },
 
   career: {
@@ -2640,6 +2780,8 @@ export const en: Dictionary = {
     pieceRook: 'Rook',
     pieceBishop: 'Bishop',
     pieceKnight: 'Knight',
+    pieceKing: 'King',
+    piecePawn: 'Pawn',
     disconnect: 'Disconnect',
     upsideDown: 'Board set up the other way round — that is taken into account, nothing to change.',
     noLeds:

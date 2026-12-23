@@ -2463,6 +2463,8 @@ export const sv: Traduction = {
     pieceRook: 'Torn',
     pieceBishop: 'Löpare',
     pieceKnight: 'Springare',
+    pieceKing: 'Kung',
+    piecePawn: 'Bonde',
     disconnect: 'Koppla från',
     upsideDown: 'Brädet står åt andra hållet: vi tar hänsyn till det, ändra inget.',
     noLeds: 'Brädet har inga lampor: rutorna att rätta står här.',

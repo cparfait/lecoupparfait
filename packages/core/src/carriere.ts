@@ -68,7 +68,8 @@ export type IconeCarriere =
 export interface Chapitre {
   /** Rang, de 1 à 12. Sert de clé partout. */
   numero: number
-  titre: string
+  /** Clé de dictionnaire, comme `objectif`. */
+  titre: CleDeTexte
   /**
    * L'objectif, en une phrase, à la deuxième personne.
    *
@@ -76,7 +77,7 @@ export interface Chapitre {
    * objectif qu'on n'atteindra pas — c'est la raison d'être de ce champ, et
    * c'est pourquoi il est obligatoire.
    */
-  objectif: string
+  objectif: CleDeTexte
   /** Identifiant de la leçon d'entrée, dans `apps/web/src/lib/lessons`. */
   lecon: string
   /** Thème des puzzles, tel que l'API `/api/puzzles` l'attend. */
@@ -139,8 +140,8 @@ export interface Chapitre {
 export const CHAPITRES: readonly Chapitre[] = [
   {
     numero: 1,
-    titre: 'Les pièces et leur route',
-    objectif: 'Savoir déplacer chaque pièce, et reconnaître un échec et mat.',
+    titre: 'chapitres.c1.titre',
+    objectif: 'chapitres.c1.objectif',
     lecon: 'echiquier',
     theme: 'mateIn1',
     puzzles: 3,
@@ -153,8 +154,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 2,
-    titre: 'Ne rien laisser en prise',
-    objectif: 'Vérifier, avant chaque coup, ce que l’adversaire peut prendre.',
+    titre: 'chapitres.c2.titre',
+    objectif: 'chapitres.c2.objectif',
     lecon: 'piece-en-prise',
     theme: 'hangingPiece',
     puzzles: 5,
@@ -167,8 +168,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 3,
-    titre: 'Sortir ses pièces',
-    objectif: 'Développer, roquer, occuper le centre — dans cet ordre.',
+    titre: 'chapitres.c3.titre',
+    objectif: 'chapitres.c3.objectif',
     lecon: 'principes-ouverture',
     theme: 'hangingPiece',
     puzzles: 5,
@@ -181,8 +182,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 4,
-    titre: 'La fourchette et le clouage',
-    objectif: 'Repérer les deux motifs qui gagnent le plus de parties.',
+    titre: 'chapitres.c4.titre',
+    objectif: 'chapitres.c4.objectif',
     lecon: 'fourchette',
     theme: 'fork',
     puzzles: 5,
@@ -195,8 +196,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 5,
-    titre: 'Conclure une partie gagnée',
-    objectif: 'Mater avec une dame, puis avec une tour. Sans hésiter.',
+    titre: 'chapitres.c5.titre',
+    objectif: 'chapitres.c5.objectif',
     // Les deux mats élémentaires ont chacun leur leçon ; le chapitre n'en porte
     // qu'une, et c'est la dame, par laquelle l'objectif commence. `mat-escalier`
     // y figurait : un mat à deux tours, qui n'est aucun des deux annoncés.
@@ -212,8 +213,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 6,
-    titre: 'Tenir face à une attaque',
-    objectif: 'Ne pas paniquer : défendre, puis frapper au centre.',
+    titre: 'chapitres.c6.titre',
+    objectif: 'chapitres.c6.objectif',
     lecon: 'securite-roi',
     theme: 'backRankMate',
     puzzles: 5,
@@ -226,8 +227,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 7,
-    titre: 'Compter le matériel',
-    objectif: 'Savoir si un échange est bon avant de le faire.',
+    titre: 'chapitres.c7.titre',
+    objectif: 'chapitres.c7.objectif',
     lecon: 'valeurs',
     // Gagner du matériel sur une pièce qui ne peut plus fuir : c'est compter,
     // et non une enfilade, motif géométrique sans rapport avec la leçon.
@@ -242,8 +243,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 8,
-    titre: 'Une ouverture à soi',
-    objectif: 'Jouer les huit premiers coups sans réfléchir, des deux couleurs.',
+    titre: 'chapitres.c8.titre',
+    objectif: 'chapitres.c8.objectif',
     lecon: 'italienne',
     theme: 'discoveredAttack',
     puzzles: 5,
@@ -256,8 +257,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 9,
-    titre: 'Accepter ou refuser un gambit',
-    objectif: 'Décider entre le pion offert et le temps qu’il coûte.',
+    titre: 'chapitres.c9.titre',
+    objectif: 'chapitres.c9.objectif',
     lecon: 'gambit-dame',
     theme: 'sacrifice',
     puzzles: 5,
@@ -270,8 +271,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 10,
-    titre: 'Les finales de pions',
-    objectif: 'Gagner la finale que tout le monde perd : roi et pions.',
+    titre: 'chapitres.c10.titre',
+    objectif: 'chapitres.c10.objectif',
     lecon: 'opposition',
     theme: 'promotion',
     puzzles: 5,
@@ -284,8 +285,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 11,
-    titre: 'Le plan, pas le coup',
-    objectif: 'Choisir une faiblesse adverse, et jouer trois coups vers elle.',
+    titre: 'chapitres.c11.titre',
+    objectif: 'chapitres.c11.objectif',
     lecon: 'avant-poste',
     // Un coup calme qui prépare plutôt qu'il ne prend : le plus proche d'un
     // plan que la base de puzzles, toute tactique, sache offrir. Le zugzwang,
@@ -301,8 +302,8 @@ export const CHAPITRES: readonly Chapitre[] = [
   },
   {
     numero: 12,
-    titre: 'Sans filet',
-    objectif: 'Une partie entière, sans indice et sans commentaire. Juste toi.',
+    titre: 'chapitres.c12.titre',
+    objectif: 'chapitres.c12.objectif',
     lecon: 'elimination-defenseur',
     theme: 'mateIn2',
     puzzles: 5,
@@ -513,9 +514,9 @@ export function etoilesPour(options: { aides: number; defaites: number }): numbe
 
 export interface HautFait {
   id: string
-  nom: string
+  nom: CleDeTexte
   /** Ce qu'il faut faire, dit à l'avance. Un secret ne motive personne. */
-  condition: string
+  condition: CleDeTexte
   icone: IconeCarriere
 }
 
@@ -528,55 +529,70 @@ export interface HautFait {
  * compris pour ceux qu'on n'a pas encore.
  */
 export const HAUTS_FAITS: readonly HautFait[] = [
-  { id: 'premier-pas', nom: 'Premier pas', condition: 'Terminer le chapitre 1', icone: 'pousse' },
+  {
+    id: 'premier-pas',
+    nom: 'hautsFaits.premier-pas.nom',
+    condition: 'hautsFaits.premier-pas.condition',
+    icone: 'pousse',
+  },
   {
     id: 'sans-faute',
-    nom: 'Sans faute',
-    condition: 'Décrocher trois étoiles sur un chapitre',
+    nom: 'hautsFaits.sans-faute.nom',
+    condition: 'hautsFaits.sans-faute.condition',
     icone: 'etoile',
   },
   {
     id: 'triplette',
-    nom: 'Triplette',
-    condition: 'Trois étoiles sur trois chapitres',
+    nom: 'hautsFaits.triplette.nom',
+    condition: 'hautsFaits.triplette.condition',
     icone: 'etincelles',
   },
   {
     id: 'tacticien',
-    nom: 'Tacticien',
-    condition: 'Réussir 25 puzzles en carrière',
+    nom: 'hautsFaits.tacticien.nom',
+    condition: 'hautsFaits.tacticien.condition',
     icone: 'eclair',
   },
   {
     id: 'erudit',
-    nom: 'Érudit',
-    condition: 'Voir les douze leçons de la carrière',
+    nom: 'hautsFaits.erudit.nom',
+    condition: 'hautsFaits.erudit.condition',
     icone: 'livres',
   },
   {
     id: 'revanche',
-    nom: 'Revanche',
-    condition: 'Gagner après trois défaites d’affilée',
+    nom: 'hautsFaits.revanche.nom',
+    condition: 'hautsFaits.revanche.condition',
     icone: 'flamme',
   },
   {
     id: 'expeditif',
-    nom: 'Expéditif',
-    condition: 'Gagner une partie en moins de 25 coups',
+    nom: 'hautsFaits.expeditif.nom',
+    condition: 'hautsFaits.expeditif.condition',
     icone: 'vent',
   },
   {
     id: 'chirurgien',
-    nom: 'Chirurgien',
-    condition: 'Gagner un duel sans avoir demandé d’aide',
+    nom: 'hautsFaits.chirurgien.nom',
+    condition: 'hautsFaits.chirurgien.condition',
     icone: 'cible',
   },
-  { id: 'mi-chemin', nom: 'À mi-chemin', condition: 'Atteindre le chapitre 7', icone: 'montagne' },
-  { id: 'sans-filet', nom: 'Sans filet', condition: 'Terminer le chapitre 12', icone: 'sommet' },
+  {
+    id: 'mi-chemin',
+    nom: 'hautsFaits.mi-chemin.nom',
+    condition: 'hautsFaits.mi-chemin.condition',
+    icone: 'montagne',
+  },
+  {
+    id: 'sans-filet',
+    nom: 'hautsFaits.sans-filet.nom',
+    condition: 'hautsFaits.sans-filet.condition',
+    icone: 'sommet',
+  },
   {
     id: 'couronne',
-    nom: 'La couronne',
-    condition: 'Terminer la carrière entière',
+    nom: 'hautsFaits.couronne.nom',
+    condition: 'hautsFaits.couronne.condition',
     icone: 'couronne',
   },
 ] as const

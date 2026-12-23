@@ -462,7 +462,7 @@ function LigneRepliee({
 
       <div className="min-w-0 flex-1">
         <p className={clsx('truncate text-sm font-semibold', verrouille && 'text-muted')}>
-          {chapitre.numero}. {chapitre.titre}
+          {chapitre.numero}. {tCoeur(t, chapitre.titre)}
         </p>
         <p className="truncate text-[12px] text-faint">
           {tCoeur(t, personnalite.name)} · {elo} Elo
@@ -544,9 +544,11 @@ function CarteCourante({
               {t('career.chapterOf', { n: chapitre.numero, total: CHAPITRES.length })}
             </p>
             <h2 className="font-display text-[1.35rem] font-bold leading-tight tracking-tight">
-              {chapitre.titre}
+              {tCoeur(t, chapitre.titre)}
             </h2>
-            <p className="mt-1 text-[14px] leading-snug text-muted">{chapitre.objectif}</p>
+            <p className="mt-1 text-[14px] leading-snug text-muted">
+              {tCoeur(t, chapitre.objectif)}
+            </p>
           </div>
         </div>
 
@@ -651,7 +653,7 @@ function HautsFaits({ obtenus }: { obtenus: string[] }) {
           return (
             <div
               key={fait.id}
-              title={fait.condition}
+              title={tCoeur(t, fait.condition)}
               className={clsx(
                 'flex items-center gap-2 rounded-[var(--radius-sm)] border px-2 py-1.5',
                 acquis
@@ -671,10 +673,10 @@ function HautsFaits({ obtenus }: { obtenus: string[] }) {
                     !acquis && 'text-faint',
                   )}
                 >
-                  {fait.nom}
+                  {tCoeur(t, fait.nom)}
                 </span>
                 <span className="block truncate text-[12px] leading-tight text-faint">
-                  {fait.condition}
+                  {tCoeur(t, fait.condition)}
                 </span>
               </span>
             </div>

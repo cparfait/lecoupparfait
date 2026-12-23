@@ -1962,6 +1962,48 @@ export const it: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Matti elementari',
+        texte:
+          'Dare matto a un re solo: con la donna, con la torre, con due torri, con due alfieri e infine con alfiere e cavallo, l’unico che richiede un vero metodo. Senza queste tecniche, guadagnare materiale non serve a nulla.',
+      },
+      pawn: {
+        nom: 'Finali di pedoni',
+        texte:
+          'Solo re e pedoni. I più semplici in apparenza e i più spietati: una sola mossa imprecisa trasforma una vittoria in patta. È qui che si imparano l’opposizione e la regola del quadrato.',
+      },
+      bishop: {
+        nom: 'Finali di alfieri',
+        texte:
+          'L’alfiere è forte nelle posizioni aperte ma controlla solo metà delle case. Da qui la trappola dell’alfiere di colore sbagliato, che rende patti finali vinti con un pedone in più.',
+      },
+      knight: {
+        nom: 'Finali di cavalli',
+        texte:
+          'Il cavallo è lento: gli servono più mosse per attraversare la scacchiera. In questi finali conta la posizione del re molto più di quella del cavallo.',
+      },
+      'knight-bishop': {
+        nom: 'Alfiere contro cavallo',
+        texte:
+          'Il confronto classico. Posizione aperta e pedoni su entrambe le ali: domina l’alfiere. Posizione chiusa e pedoni bloccati: il cavallo ha la meglio.',
+      },
+      'rook-pawn': {
+        nom: 'Finali di torri e pedoni',
+        texte:
+          'Di gran lunga i più frequenti nella pratica. Lucena, Philidor, la torre dietro il pedone passato: poche posizioni chiave bastano a salvare o vincere centinaia di partite.',
+      },
+      'rook-pieces': {
+        nom: 'Torre contro pezzi',
+        texte:
+          'Torre contro alfiere, contro cavallo, contro due pezzi leggeri. Forze squilibrate in cui il conto dei punti non dice quasi nulla.',
+      },
+      queen: {
+        nom: 'Finali di donne',
+        texte:
+          'La donna dà scacco senza sosta: questi finali si giocano sul filo del rasoio, tra vittoria forzata e scacco perpetuo.',
+      },
+    },
     configurations: '{n} configurazioni',
     solvedOf: '{n} / {total} risolti',
     drawHeld: 'Patta tenuta!',
@@ -2179,6 +2221,104 @@ export const it: Traduction = {
     footer:
       '{parties} partite · mossa {coup} di {total} coperte · la seconda percentuale è il punteggio di chi muove, la patta vale mezzo punto.',
     masterGames: 'Partite di maestri',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'I pezzi e la loro strada',
+      objectif: 'Saper muovere ogni pezzo e riconoscere uno scacco matto.',
+    },
+    c2: {
+      titre: 'Non lasciare nulla in presa',
+      objectif: 'Controllare, prima di ogni mossa, che cosa può catturare l’avversario.',
+    },
+    c3: {
+      titre: 'Far uscire i pezzi',
+      objectif: 'Sviluppare, arroccare, occupare il centro, in quest’ordine.',
+    },
+    c4: {
+      titre: 'La forchetta e l’inchiodatura',
+      objectif: 'Riconoscere i due motivi che vincono più partite.',
+    },
+    c5: {
+      titre: 'Chiudere una partita vinta',
+      objectif: 'Dare matto con la donna, poi con la torre. Senza esitare.',
+    },
+    c6: {
+      titre: 'Resistere a un attacco',
+      objectif: 'Niente panico: difendere, poi colpire al centro.',
+    },
+    c7: {
+      titre: 'Contare il materiale',
+      objectif: 'Sapere se un cambio è buono prima di farlo.',
+    },
+    c8: {
+      titre: 'Un’apertura tutta tua',
+      objectif: 'Giocare le prime otto mosse senza pensare, con entrambi i colori.',
+    },
+    c9: {
+      titre: 'Accettare o rifiutare un gambetto',
+      objectif: 'Scegliere tra il pedone offerto e il tempo che costa.',
+    },
+    c10: {
+      titre: 'I finali di pedoni',
+      objectif: 'Vincere il finale che tutti perdono: re e pedoni.',
+    },
+    c11: {
+      titre: 'Il piano, non la mossa',
+      objectif: 'Scegliere una debolezza avversaria e giocare tre mosse verso di essa.',
+    },
+    c12: {
+      titre: 'Senza rete',
+      objectif: 'Una partita intera, senza aiuti e senza commenti. Solo tu.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Primo passo',
+      condition: 'Finire il capitolo 1',
+    },
+    'sans-faute': {
+      nom: 'Senza errori',
+      condition: 'Ottenere tre stelle in un capitolo',
+    },
+    triplette: {
+      nom: 'Tripletta',
+      condition: 'Tre stelle in tre capitoli',
+    },
+    tacticien: {
+      nom: 'Occhio tattico',
+      condition: 'Risolvere 25 puzzle della carriera',
+    },
+    erudit: {
+      nom: 'Erudizione',
+      condition: 'Vedere le dodici lezioni della carriera',
+    },
+    revanche: {
+      nom: 'Rivincita',
+      condition: 'Vincere dopo tre sconfitte di fila',
+    },
+    expeditif: {
+      nom: 'Lampo',
+      condition: 'Vincere una partita in meno di 25 mosse',
+    },
+    chirurgien: {
+      nom: 'Mano ferma',
+      condition: 'Vincere un duello senza chiedere aiuto',
+    },
+    'mi-chemin': {
+      nom: 'A metà strada',
+      condition: 'Raggiungere il capitolo 7',
+    },
+    'sans-filet': {
+      nom: 'Senza rete',
+      condition: 'Finire il capitolo 12',
+    },
+    couronne: {
+      nom: 'La corona',
+      condition: 'Finire l’intera carriera',
+    },
   },
 
   career: {
@@ -2601,6 +2741,8 @@ export const it: Traduction = {
     pieceRook: 'Torre',
     pieceBishop: 'Alfiere',
     pieceKnight: 'Cavallo',
+    pieceKing: 'Re',
+    piecePawn: 'Pedone',
     disconnect: 'Scollega',
     upsideDown: 'Scacchiera girata al contrario: ne teniamo conto, non cambiare nulla.',
     noLeds: 'Questa scacchiera non ha LED: le case da correggere sono elencate qui.',

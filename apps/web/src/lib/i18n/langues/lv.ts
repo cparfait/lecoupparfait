@@ -2353,6 +2353,8 @@ export const lv: Traduction = {
     pieceRook: 'Tornis',
     pieceBishop: 'Laidnis',
     pieceKnight: 'Zirgs',
+    pieceKing: 'Karalis',
+    piecePawn: 'Bandinieks',
     disconnect: 'Atvienot',
     upsideDown: 'Galdiņš novietots otrādi: tas ir ņemts vērā, neko nemaini.',
     noLeds: 'Šim galdiņam nav gaismiņu: labojamie lauciņi uzskaitīti šeit.',

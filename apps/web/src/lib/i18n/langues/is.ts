@@ -2363,6 +2363,8 @@ export const is: Traduction = {
     pieceRook: 'Hrókur',
     pieceBishop: 'Biskup',
     pieceKnight: 'Riddari',
+    pieceKing: 'Kóngur',
+    piecePawn: 'Peð',
     disconnect: 'Aftengja',
     upsideDown: 'Borðið snýr öfugt: tekið er tillit til þess, breyttu engu.',
     noLeds: 'Borðið hefur engin ljós: reitirnir sem þarf að laga eru taldir upp hér.',

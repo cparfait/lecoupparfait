@@ -2339,6 +2339,8 @@ export const sl: Traduction = {
     pieceRook: 'Trdnjava',
     pieceBishop: 'Lovec',
     pieceKnight: 'Skakač',
+    pieceKing: 'Kralj',
+    piecePawn: 'Kmet',
     disconnect: 'Prekini povezavo',
     upsideDown: 'Šahovnica stoji obrnjeno: to upoštevamo, ničesar ne spreminjaj.',
     noLeds: 'Ta šahovnica nima lučk: polja za popravek so navedena tukaj.',

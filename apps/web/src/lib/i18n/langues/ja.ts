@@ -2426,6 +2426,8 @@ export const ja: Traduction = {
     pieceRook: 'ルーク',
     pieceBishop: 'ビショップ',
     pieceKnight: 'ナイト',
+    pieceKing: 'キング',
+    piecePawn: 'ポーン',
     disconnect: '切断',
     upsideDown: '盤が逆向きですが、対応済みなのでそのままで大丈夫です。',
     noLeds: 'この盤にはライトがないため、直すマスをここに表示します。',

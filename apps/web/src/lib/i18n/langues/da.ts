@@ -2369,6 +2369,8 @@ export const da: Traduction = {
     pieceRook: 'Tårn',
     pieceBishop: 'Løber',
     pieceKnight: 'Springer',
+    pieceKing: 'Konge',
+    piecePawn: 'Bonde',
     disconnect: 'Afbryd',
     upsideDown: 'Brættet står omvendt: det tager vi højde for, du skal intet ændre.',
     noLeds: 'Brættet har ingen lys: felterne, der skal rettes, står her.',

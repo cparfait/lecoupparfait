@@ -2485,6 +2485,8 @@ export const el: Traduction = {
     pieceRook: 'Πύργος',
     pieceBishop: 'Αξιωματικός',
     pieceKnight: 'Ίππος',
+    pieceKing: 'Βασιλιάς',
+    piecePawn: 'Πιόνι',
     disconnect: 'Αποσύνδεση',
     upsideDown: 'Η σκακιέρα είναι ανάποδα: το λαμβάνουμε υπόψη, μην αλλάξεις τίποτα.',
     noLeds: 'Η σκακιέρα δεν έχει φωτάκια: τα τετράγωνα προς διόρθωση γράφονται εδώ.',

@@ -2475,6 +2475,8 @@ export const ro: Traduction = {
     pieceRook: 'Turn',
     pieceBishop: 'Nebun',
     pieceKnight: 'Cal',
+    pieceKing: 'Rege',
+    piecePawn: 'Pion',
     disconnect: 'Deconectează',
     upsideDown: 'Tabla e așezată invers: ținem cont, nu schimba nimic.',
     noLeds: 'Tabla aceasta nu are lumini: câmpurile de corectat sunt afișate aici.',

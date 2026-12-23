@@ -98,7 +98,7 @@ check(
 check('carrière terminée = 13', CARRIERE_TERMINEE === 13)
 
 for (const c of CHAPITRES) {
-  const prefixe = `chapitre ${String(c.numero).padStart(2)} · ${c.titre}`
+  const prefixe = `chapitre ${String(c.numero).padStart(2)} · ${resoudre(c.titre)}`
   check(`${prefixe} — leçon « ${c.lecon} »`, lecons.has(c.lecon), 'aucune leçon de cet identifiant')
   check(
     `${prefixe} — thème « ${c.theme} »`,
@@ -107,7 +107,10 @@ for (const c of CHAPITRES) {
   )
   check(`${prefixe} — niveau ${c.niveau}`, c.niveau >= 1 && c.niveau <= BOT_LEVELS.length)
   check(`${prefixe} — adversaire`, Boolean(BOT_PERSONALITIES[c.adversaire]), c.adversaire)
-  check(`${prefixe} — objectif rédigé`, c.objectif.length > 20 && c.objectif.endsWith('.'))
+  check(
+    `${prefixe} — objectif rédigé`,
+    resoudre(c.objectif).length > 20 && resoudre(c.objectif).endsWith('.'),
+  )
   check(`${prefixe} — teinte hexadécimale`, /^#[0-9a-f]{6}$/i.test(c.teinte), c.teinte)
   if (
     lecons.has(c.lecon) &&
@@ -117,7 +120,7 @@ for (const c of CHAPITRES) {
   ) {
     const elo = BOT_LEVELS[c.niveau - 1].elo
     console.log(
-      `  ✓ ${String(c.numero).padStart(2)}. ${c.titre.padEnd(30)} ${resoudre(BOT_PERSONALITIES[c.adversaire].name).padEnd(9)} ${String(elo).padStart(4)} Elo`,
+      `  ✓ ${String(c.numero).padStart(2)}. ${resoudre(c.titre).padEnd(30)} ${resoudre(BOT_PERSONALITIES[c.adversaire].name).padEnd(9)} ${String(elo).padStart(4)} Elo`,
     )
   }
 }

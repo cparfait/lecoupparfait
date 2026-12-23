@@ -1961,6 +1961,48 @@ export const es: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Mates elementales',
+        texte:
+          'Dar mate a un rey solo: con dama, con torre, con dos torres, con dos alfiles y, por último, con alfil y caballo, el único que exige un método de verdad. Sin estas técnicas, ganar material no sirve de nada.',
+      },
+      pawn: {
+        nom: 'Finales de peones',
+        texte:
+          'Solo reyes y peones. Los más simples en apariencia y los más implacables: una sola jugada imprecisa convierte una victoria en tablas. Aquí se aprenden la oposición y la regla del cuadrado.',
+      },
+      bishop: {
+        nom: 'Finales de alfiles',
+        texte:
+          'El alfil es fuerte en posiciones abiertas, pero solo controla la mitad de las casillas. De ahí la trampa del alfil del color equivocado, que hace tablas finales ganados con un peón de más.',
+      },
+      knight: {
+        nom: 'Finales de caballos',
+        texte:
+          'El caballo es lento: necesita varias jugadas para cruzar el tablero. Estos finales dependen de la posición del rey mucho más que de la del caballo.',
+      },
+      'knight-bishop': {
+        nom: 'Alfil contra caballo',
+        texte:
+          'El duelo clásico. Posición abierta y peones en ambos flancos: manda el alfil. Posición cerrada y peones bloqueados: el caballo toma ventaja.',
+      },
+      'rook-pawn': {
+        nom: 'Finales de torres y peones',
+        texte:
+          'Con diferencia, los más frecuentes en la práctica. Lucena, Philidor, la torre detrás del peón pasado: unas pocas posiciones clave bastan para salvar o ganar cientos de partidas.',
+      },
+      'rook-pieces': {
+        nom: 'Torre contra piezas',
+        texte:
+          'Torre contra alfil, contra caballo, contra dos piezas menores. Fuerzas desiguales en las que contar puntos no dice casi nada.',
+      },
+      queen: {
+        nom: 'Finales de damas',
+        texte:
+          'La dama da jaque sin parar: estos finales se juegan al filo, entre la victoria forzada y el jaque perpetuo.',
+      },
+    },
     configurations: '{n} configuraciones',
     solvedOf: '{n} / {total} resueltos',
     drawHeld: '¡Tablas aguantadas!',
@@ -2178,6 +2220,104 @@ export const es: Traduction = {
     footer:
       '{parties} partidas · jugada {coup} de {total} cubiertas · el segundo porcentaje es la puntuación de quien juega; las tablas cuentan medio punto.',
     masterGames: 'Partidas de maestros',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Las piezas y su camino',
+      objectif: 'Saber mover cada pieza y reconocer un jaque mate.',
+    },
+    c2: {
+      titre: 'No dejar nada colgado',
+      objectif: 'Comprobar, antes de cada jugada, qué puede capturar el rival.',
+    },
+    c3: {
+      titre: 'Sacar las piezas',
+      objectif: 'Desarrollar, enrocar, ocupar el centro, en ese orden.',
+    },
+    c4: {
+      titre: 'La horquilla y la clavada',
+      objectif: 'Detectar los dos motivos que más partidas ganan.',
+    },
+    c5: {
+      titre: 'Rematar una partida ganada',
+      objectif: 'Dar mate con dama y luego con torre. Sin dudar.',
+    },
+    c6: {
+      titre: 'Aguantar un ataque',
+      objectif: 'Sin pánico: defender y luego golpear en el centro.',
+    },
+    c7: {
+      titre: 'Contar el material',
+      objectif: 'Saber si un cambio es bueno antes de hacerlo.',
+    },
+    c8: {
+      titre: 'Una apertura propia',
+      objectif: 'Jugar las ocho primeras jugadas sin pensar, con ambos colores.',
+    },
+    c9: {
+      titre: 'Aceptar o rechazar un gambito',
+      objectif: 'Decidir entre el peón ofrecido y el tiempo que cuesta.',
+    },
+    c10: {
+      titre: 'Los finales de peones',
+      objectif: 'Ganar el final que todo el mundo pierde: rey y peones.',
+    },
+    c11: {
+      titre: 'El plan, no la jugada',
+      objectif: 'Elegir una debilidad rival y hacer tres jugadas hacia ella.',
+    },
+    c12: {
+      titre: 'Sin red',
+      objectif: 'Una partida entera, sin pistas ni comentarios. Solo tú.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Primer paso',
+      condition: 'Terminar el capítulo 1',
+    },
+    'sans-faute': {
+      nom: 'Sin fallos',
+      condition: 'Conseguir tres estrellas en un capítulo',
+    },
+    triplette: {
+      nom: 'Triplete',
+      condition: 'Tres estrellas en tres capítulos',
+    },
+    tacticien: {
+      nom: 'Mente táctica',
+      condition: 'Resolver 25 puzles de la carrera',
+    },
+    erudit: {
+      nom: 'Erudición',
+      condition: 'Ver las doce lecciones de la carrera',
+    },
+    revanche: {
+      nom: 'Revancha',
+      condition: 'Ganar después de tres derrotas seguidas',
+    },
+    expeditif: {
+      nom: 'Vía rápida',
+      condition: 'Ganar una partida en menos de 25 jugadas',
+    },
+    chirurgien: {
+      nom: 'Pulso firme',
+      condition: 'Ganar un duelo sin pedir ayuda',
+    },
+    'mi-chemin': {
+      nom: 'A medio camino',
+      condition: 'Llegar al capítulo 7',
+    },
+    'sans-filet': {
+      nom: 'Sin red',
+      condition: 'Terminar el capítulo 12',
+    },
+    couronne: {
+      nom: 'La corona',
+      condition: 'Terminar la carrera entera',
+    },
   },
 
   career: {
@@ -2600,6 +2740,8 @@ export const es: Traduction = {
     pieceRook: 'Torre',
     pieceBishop: 'Alfil',
     pieceKnight: 'Caballo',
+    pieceKing: 'Rey',
+    piecePawn: 'Peón',
     disconnect: 'Desconectar',
     upsideDown: 'Tablero colocado al revés: ya lo tenemos en cuenta, no cambies nada.',
     noLeds:

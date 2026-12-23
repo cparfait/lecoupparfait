@@ -2,13 +2,14 @@
  * Le texte des notifications poussées.
  *
  * Elles partaient toutes en français, quelle que soit la langue du compte. On
- * vérifie ici la règle de langue — français, anglais, et l'anglais pour tout le
- * reste — et que chaque sujet s'écrit dans les deux langues.
+ * vérifie ici la règle de langue — celles du cœur, et l'anglais pour tout le reste —
+ * et que chaque sujet s'écrit dans chacune.
  */
 
 import { strict as assert } from 'node:assert'
 import { test } from 'node:test'
 import {
+  LANGUES_A_TABLE,
   langueDeNotification,
   texteDeNotification,
   type SujetDeNotification,
@@ -30,12 +31,12 @@ test('le rappel du défi du jour n’est plus en français pour un compte anglai
   )
   assert.equal(texteDeNotification({ sujet: 'defiDuJour' }, 'fr').titre, 'Le défi du jour t’attend')
   assert.equal(
-    texteDeNotification({ sujet: 'defiDuJour' }, 'de').titre,
+    texteDeNotification({ sujet: 'defiDuJour' }, 'sv').titre,
     'Your daily challenge is waiting',
   )
 })
 
-test('chaque sujet s’écrit dans les deux langues, avec ses valeurs', () => {
+test('chaque sujet s’écrit dans chaque langue, avec ses valeurs', () => {
   const sujets: SujetDeNotification[] = [
     { sujet: 'defi', auteur: 'Alice', minutes: 3, increment: 2 },
     { sujet: 'duel', auteur: 'Alice' },
@@ -50,6 +51,14 @@ test('chaque sujet s’écrit dans les deux langues, avec ses valeurs', () => {
     const en = texteDeNotification(sujet, 'en')
     assert.ok(fr.titre && fr.corps && en.titre && en.corps, sujet.sujet)
     if ('auteur' in sujet) assert.ok(en.titre.includes('Alice'), sujet.sujet)
+    for (const langue of LANGUES_A_TABLE) {
+      const { titre, corps } = texteDeNotification(sujet, langue)
+      assert.ok(titre && corps && !/[{}]/.test(titre + corps), `${langue} ${sujet.sujet}`)
+      if ('auteur' in sujet) assert.ok(titre.includes('Alice'), `${langue} ${sujet.sujet}`)
+      if (sujet.sujet === 'defi') assert.match(corps, /^3 min \+ 2 s/)
+      if (sujet.sujet === 'correspondance') assert.match(corps, /3/)
+      assert.notEqual(corps, en.corps, `${langue} ${sujet.sujet}`)
+    }
     if (sujet.sujet !== 'essai') assert.notEqual(fr.corps, en.corps, sujet.sujet)
   }
   assert.match(texteDeNotification(sujets[0]!, 'en').corps, /^3 min \+ 2 s/)

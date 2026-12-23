@@ -1948,6 +1948,48 @@ export const pt: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Mates elementares',
+        texte:
+          'Dar mate em um rei sozinho: com a dama, com a torre, com duas torres, com dois bispos e, por fim, com bispo e cavalo, o único que exige um método de verdade. Sem essas técnicas, ganhar material não serve para nada.',
+      },
+      pawn: {
+        nom: 'Finais de peões',
+        texte:
+          'Só reis e peões. Os mais simples na aparência e os mais implacáveis: um único lance impreciso transforma uma vitória em empate. É aqui que se aprendem a oposição e a regra do quadrado.',
+      },
+      bishop: {
+        nom: 'Finais de bispos',
+        texte:
+          'O bispo é forte em posições abertas, mas só controla metade das casas. Daí a armadilha do bispo da cor errada, que empata finais ganhos com um peão a mais.',
+      },
+      knight: {
+        nom: 'Finais de cavalos',
+        texte:
+          'O cavalo é lento: precisa de vários lances para atravessar o tabuleiro. Nesses finais, a posição do rei conta muito mais que a do cavalo.',
+      },
+      'knight-bishop': {
+        nom: 'Bispo contra cavalo',
+        texte:
+          'O confronto clássico. Posição aberta e peões nas duas alas: o bispo domina. Posição fechada e peões bloqueados: o cavalo leva vantagem.',
+      },
+      'rook-pawn': {
+        nom: 'Finais de torres e peões',
+        texte:
+          'De longe os mais frequentes na prática. Lucena, Philidor, a torre atrás do peão passado: algumas posições-chave bastam para salvar ou ganhar centenas de partidas.',
+      },
+      'rook-pieces': {
+        nom: 'Torre contra peças',
+        texte:
+          'Torre contra bispo, contra cavalo, contra duas peças menores. Forças desequilibradas em que a contagem de pontos não diz quase nada.',
+      },
+      queen: {
+        nom: 'Finais de damas',
+        texte:
+          'A dama dá xeque sem parar: esses finais são jogados no fio da navalha, entre a vitória forçada e o xeque perpétuo.',
+      },
+    },
     configurations: '{n} configurações',
     solvedOf: '{n} / {total} resolvidos',
     drawHeld: 'Empate garantido!',
@@ -2164,6 +2206,104 @@ export const pt: Traduction = {
     footer:
       '{parties} partidas · lance {coup} de {total} cobertos · a segunda porcentagem é a pontuação de quem joga, empate vale meio ponto.',
     masterGames: 'Partidas de mestres',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'As peças e seus caminhos',
+      objectif: 'Saber mover cada peça e reconhecer um xeque-mate.',
+    },
+    c2: {
+      titre: 'Não deixar nada pendurado',
+      objectif: 'Verificar, antes de cada lance, o que o adversário pode capturar.',
+    },
+    c3: {
+      titre: 'Tirar as peças de casa',
+      objectif: 'Desenvolver, rocar, ocupar o centro, nessa ordem.',
+    },
+    c4: {
+      titre: 'O garfo e a cravada',
+      objectif: 'Enxergar os dois temas que mais ganham partidas.',
+    },
+    c5: {
+      titre: 'Concluir uma partida ganha',
+      objectif: 'Dar mate com a dama e depois com a torre. Sem hesitar.',
+    },
+    c6: {
+      titre: 'Resistir a um ataque',
+      objectif: 'Sem pânico: defender e depois golpear no centro.',
+    },
+    c7: {
+      titre: 'Contar o material',
+      objectif: 'Saber se uma troca é boa antes de fazê-la.',
+    },
+    c8: {
+      titre: 'Uma abertura só sua',
+      objectif: 'Jogar os oito primeiros lances sem pensar, com as duas cores.',
+    },
+    c9: {
+      titre: 'Aceitar ou recusar um gambito',
+      objectif: 'Decidir entre o peão oferecido e o tempo que ele custa.',
+    },
+    c10: {
+      titre: 'Os finais de peões',
+      objectif: 'Ganhar o final que todo mundo perde: rei e peões.',
+    },
+    c11: {
+      titre: 'O plano, não o lance',
+      objectif: 'Escolher uma fraqueza adversária e fazer três lances em direção a ela.',
+    },
+    c12: {
+      titre: 'Sem rede',
+      objectif: 'Uma partida inteira, sem dicas e sem comentários. Só você.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Primeiro passo',
+      condition: 'Terminar o capítulo 1',
+    },
+    'sans-faute': {
+      nom: 'Sem erros',
+      condition: 'Conquistar três estrelas em um capítulo',
+    },
+    triplette: {
+      nom: 'Trinca',
+      condition: 'Três estrelas em três capítulos',
+    },
+    tacticien: {
+      nom: 'Olho tático',
+      condition: 'Resolver 25 puzzles da carreira',
+    },
+    erudit: {
+      nom: 'Erudição',
+      condition: 'Ver as doze lições da carreira',
+    },
+    revanche: {
+      nom: 'Revanche',
+      condition: 'Ganhar depois de três derrotas seguidas',
+    },
+    expeditif: {
+      nom: 'A jato',
+      condition: 'Ganhar uma partida em menos de 25 lances',
+    },
+    chirurgien: {
+      nom: 'Mão firme',
+      condition: 'Ganhar um duelo sem pedir ajuda',
+    },
+    'mi-chemin': {
+      nom: 'No meio do caminho',
+      condition: 'Chegar ao capítulo 7',
+    },
+    'sans-filet': {
+      nom: 'Sem rede',
+      condition: 'Terminar o capítulo 12',
+    },
+    couronne: {
+      nom: 'A coroa',
+      condition: 'Terminar a carreira inteira',
+    },
   },
 
   career: {
@@ -2582,6 +2722,8 @@ export const pt: Traduction = {
     pieceRook: 'Torre',
     pieceBishop: 'Bispo',
     pieceKnight: 'Cavalo',
+    pieceKing: 'Rei',
+    piecePawn: 'Peão',
     disconnect: 'Desconectar',
     upsideDown: 'Tabuleiro montado ao contrário: já levamos em conta, não mude nada.',
     noLeds: 'Este tabuleiro não tem luzes: as casas a corrigir aparecem aqui, não no tabuleiro.',

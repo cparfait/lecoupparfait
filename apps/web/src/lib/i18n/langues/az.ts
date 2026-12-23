@@ -2347,6 +2347,8 @@ export const az: Traduction = {
     pieceRook: 'Top',
     pieceBishop: 'Fil',
     pieceKnight: 'At',
+    pieceKing: 'Şah',
+    piecePawn: 'Piyada',
     disconnect: 'Ayır',
     upsideDown: 'Taxta tərsinə qoyulub: bunu nəzərə almışıq, heç nə dəyişmə.',
     noLeds: 'Bu taxtanın işıqları yoxdur: düzəldiləsi xanalar burada yazılır.',

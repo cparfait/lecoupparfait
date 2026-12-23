@@ -2322,6 +2322,8 @@ export const ko: Traduction = {
     pieceRook: '룩',
     pieceBishop: '비숍',
     pieceKnight: '나이트',
+    pieceKing: '킹',
+    piecePawn: '폰',
     disconnect: '연결 끊기',
     upsideDown: '보드가 반대로 놓였지만 반영했으니 그대로 두세요.',
     noLeds: '이 보드에는 불빛이 없어 고칠 칸을 여기에 표시합니다.',

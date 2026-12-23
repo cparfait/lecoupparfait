@@ -2019,6 +2019,48 @@ export const fr = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Mats élémentaires',
+        texte:
+          'Mater un roi seul : à la dame, à la tour, à deux tours, aux deux fous, et enfin au fou et cavalier — le seul qui demande une vraie méthode. Sans ces techniques, gagner du matériel ne sert à rien.',
+      },
+      pawn: {
+        nom: 'Finales de pions',
+        texte:
+          'Rois et pions seuls. Les plus simples en apparence et les plus impitoyables : un seul coup imprécis transforme un gain en nulle. C’est là qu’on apprend l’opposition et la règle du carré.',
+      },
+      bishop: {
+        nom: 'Finales de fous',
+        texte:
+          'Le fou est fort en position ouverte mais ne contrôle que la moitié des cases. D’où le piège du fou de mauvaise couleur, qui annule des finales pourtant gagnées d’un pion.',
+      },
+      knight: {
+        nom: 'Finales de cavaliers',
+        texte:
+          'Le cavalier est lent : il lui faut plusieurs coups pour traverser l’échiquier. Ces finales se jouent donc sur le placement du roi bien plus que sur celui du cavalier.',
+      },
+      'knight-bishop': {
+        nom: 'Fou contre cavalier',
+        texte:
+          'La confrontation classique. Position ouverte et pions sur les deux ailes : le fou domine. Position fermée et pions bloqués : le cavalier prend l’avantage.',
+      },
+      'rook-pawn': {
+        nom: 'Finales de tours et pions',
+        texte:
+          'De loin les plus fréquentes de toute la pratique. Lucena, Philidor, la tour derrière le pion passé : quelques positions clés suffisent à sauver ou gagner des centaines de parties.',
+      },
+      'rook-pieces': {
+        nom: 'Tour contre pièces',
+        texte:
+          'Tour contre fou, contre cavalier, contre deux pièces légères. Des rapports de force déséquilibrés où le compte de points ne dit presque rien.',
+      },
+      queen: {
+        nom: 'Finales de dames',
+        texte:
+          'La dame donne échec sans arrêt : ces finales se jouent au fil de l’épée, entre gain forcé et échec perpétuel.',
+      },
+    },
     configurations: '{n} configurations',
     solvedOf: '{n} / {total} réussies',
     drawHeld: 'Nulle tenue !',
@@ -2244,6 +2286,104 @@ export const fr = {
       '{parties} parties · coup {coup} sur {total} couverts · le second pourcentage est le score du camp au trait, nulle comptée pour un demi-point.',
 
     masterGames: 'Parties de maîtres',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Les pièces et leur route',
+      objectif: 'Savoir déplacer chaque pièce, et reconnaître un échec et mat.',
+    },
+    c2: {
+      titre: 'Ne rien laisser en prise',
+      objectif: 'Vérifier, avant chaque coup, ce que l’adversaire peut prendre.',
+    },
+    c3: {
+      titre: 'Sortir ses pièces',
+      objectif: 'Développer, roquer, occuper le centre — dans cet ordre.',
+    },
+    c4: {
+      titre: 'La fourchette et le clouage',
+      objectif: 'Repérer les deux motifs qui gagnent le plus de parties.',
+    },
+    c5: {
+      titre: 'Conclure une partie gagnée',
+      objectif: 'Mater avec une dame, puis avec une tour. Sans hésiter.',
+    },
+    c6: {
+      titre: 'Tenir face à une attaque',
+      objectif: 'Ne pas paniquer : défendre, puis frapper au centre.',
+    },
+    c7: {
+      titre: 'Compter le matériel',
+      objectif: 'Savoir si un échange est bon avant de le faire.',
+    },
+    c8: {
+      titre: 'Une ouverture à soi',
+      objectif: 'Jouer les huit premiers coups sans réfléchir, des deux couleurs.',
+    },
+    c9: {
+      titre: 'Accepter ou refuser un gambit',
+      objectif: 'Décider entre le pion offert et le temps qu’il coûte.',
+    },
+    c10: {
+      titre: 'Les finales de pions',
+      objectif: 'Gagner la finale que tout le monde perd : roi et pions.',
+    },
+    c11: {
+      titre: 'Le plan, pas le coup',
+      objectif: 'Choisir une faiblesse adverse, et jouer trois coups vers elle.',
+    },
+    c12: {
+      titre: 'Sans filet',
+      objectif: 'Une partie entière, sans indice et sans commentaire. Juste toi.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Premier pas',
+      condition: 'Terminer le chapitre 1',
+    },
+    'sans-faute': {
+      nom: 'Sans faute',
+      condition: 'Décrocher trois étoiles sur un chapitre',
+    },
+    triplette: {
+      nom: 'Triplette',
+      condition: 'Trois étoiles sur trois chapitres',
+    },
+    tacticien: {
+      nom: 'Tacticien',
+      condition: 'Réussir 25 puzzles en carrière',
+    },
+    erudit: {
+      nom: 'Érudit',
+      condition: 'Voir les douze leçons de la carrière',
+    },
+    revanche: {
+      nom: 'Revanche',
+      condition: 'Gagner après trois défaites d’affilée',
+    },
+    expeditif: {
+      nom: 'Expéditif',
+      condition: 'Gagner une partie en moins de 25 coups',
+    },
+    chirurgien: {
+      nom: 'Chirurgien',
+      condition: 'Gagner un duel sans avoir demandé d’aide',
+    },
+    'mi-chemin': {
+      nom: 'À mi-chemin',
+      condition: 'Atteindre le chapitre 7',
+    },
+    'sans-filet': {
+      nom: 'Sans filet',
+      condition: 'Terminer le chapitre 12',
+    },
+    couronne: {
+      nom: 'La couronne',
+      condition: 'Terminer la carrière entière',
+    },
   },
 
   career: {
@@ -2695,6 +2835,8 @@ export const fr = {
     pieceRook: 'Tour',
     pieceBishop: 'Fou',
     pieceKnight: 'Cavalier',
+    pieceKing: 'Roi',
+    piecePawn: 'Pion',
     disconnect: 'Débrancher',
     upsideDown: 'Plateau posé à l’envers — c’est pris en compte, rien à changer.',
     noLeds:

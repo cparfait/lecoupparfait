@@ -1971,6 +1971,48 @@ export const de: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: 'Elementare Matts',
+        texte:
+          'Einen einzelnen König mattsetzen: mit Dame, mit Turm, mit zwei Türmen, mit zwei Läufern und schließlich mit Läufer und Springer, dem einzigen Matt, das eine echte Methode verlangt. Ohne diese Techniken nützt Materialgewinn nichts.',
+      },
+      pawn: {
+        nom: 'Bauernendspiele',
+        texte:
+          'Nur Könige und Bauern. Scheinbar die einfachsten und zugleich die gnadenlosesten: Ein einziger ungenauer Zug macht aus einem Gewinn ein Remis. Hier lernt man die Opposition und die Quadratregel.',
+      },
+      bishop: {
+        nom: 'Läuferendspiele',
+        texte:
+          'Der Läufer ist stark in offenen Stellungen, beherrscht aber nur die Hälfte der Felder. Daher die Falle des falschfarbigen Läufers, die Endspiele mit einem Mehrbauern remis macht.',
+      },
+      knight: {
+        nom: 'Springerendspiele',
+        texte:
+          'Der Springer ist langsam: Er braucht mehrere Züge, um das Brett zu überqueren. In diesen Endspielen zählt die Stellung des Königs weit mehr als die des Springers.',
+      },
+      'knight-bishop': {
+        nom: 'Läufer gegen Springer',
+        texte:
+          'Das klassische Duell. Offene Stellung und Bauern auf beiden Flügeln: Der Läufer dominiert. Geschlossene Stellung und blockierte Bauern: Der Springer ist im Vorteil.',
+      },
+      'rook-pawn': {
+        nom: 'Turmendspiele mit Bauern',
+        texte:
+          'Mit Abstand die häufigsten in der Praxis. Lucena, Philidor, der Turm hinter dem Freibauern: Wenige Schlüsselstellungen genügen, um Hunderte Partien zu retten oder zu gewinnen.',
+      },
+      'rook-pieces': {
+        nom: 'Turm gegen Figuren',
+        texte:
+          'Turm gegen Läufer, gegen Springer, gegen zwei Leichtfiguren. Ungleiche Kräfte, bei denen das Zählen der Punkte fast nichts aussagt.',
+      },
+      queen: {
+        nom: 'Damenendspiele',
+        texte:
+          'Die Dame gibt ein Schach nach dem anderen: Diese Endspiele stehen auf Messers Schneide, zwischen erzwungenem Gewinn und Dauerschach.',
+      },
+    },
     configurations: '{n} Konstellationen',
     solvedOf: '{n} / {total} gelöst',
     drawHeld: 'Remis gehalten!',
@@ -2191,6 +2233,104 @@ export const de: Traduction = {
     footer:
       '{parties} Partien · Zug {coup} von {total} erfasst · der zweite Prozentsatz ist die Ausbeute der Seite am Zug, Remis zählt halb.',
     masterGames: 'Meisterpartien',
+  },
+
+  chapitres: {
+    c1: {
+      titre: 'Die Figuren und ihre Wege',
+      objectif: 'Jede Figur ziehen können und ein Schachmatt erkennen.',
+    },
+    c2: {
+      titre: 'Nichts hängen lassen',
+      objectif: 'Vor jedem Zug prüfen, was der Gegner schlagen kann.',
+    },
+    c3: {
+      titre: 'Die Figuren entwickeln',
+      objectif: 'Entwickeln, rochieren, das Zentrum besetzen, in dieser Reihenfolge.',
+    },
+    c4: {
+      titre: 'Gabel und Fesselung',
+      objectif: 'Die zwei Motive erkennen, die die meisten Partien gewinnen.',
+    },
+    c5: {
+      titre: 'Eine gewonnene Partie beenden',
+      objectif: 'Mit der Dame mattsetzen, dann mit dem Turm. Ohne Zögern.',
+    },
+    c6: {
+      titre: 'Einem Angriff standhalten',
+      objectif: 'Keine Panik: verteidigen, dann im Zentrum zuschlagen.',
+    },
+    c7: {
+      titre: 'Material zählen',
+      objectif: 'Wissen, ob ein Tausch gut ist, bevor man ihn macht.',
+    },
+    c8: {
+      titre: 'Eine eigene Eröffnung',
+      objectif: 'Die ersten acht Züge ohne Nachdenken spielen, mit beiden Farben.',
+    },
+    c9: {
+      titre: 'Ein Gambit annehmen oder ablehnen',
+      objectif: 'Abwägen: der angebotene Bauer oder die Zeit, die er kostet.',
+    },
+    c10: {
+      titre: 'Bauernendspiele',
+      objectif: 'Das Endspiel gewinnen, das alle verlieren: König und Bauern.',
+    },
+    c11: {
+      titre: 'Der Plan, nicht der Zug',
+      objectif: 'Eine gegnerische Schwäche wählen und drei Züge auf sie zu spielen.',
+    },
+    c12: {
+      titre: 'Ohne Netz',
+      objectif: 'Eine ganze Partie ohne Tipps und ohne Kommentar. Nur du.',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: 'Erster Schritt',
+      condition: 'Kapitel 1 abschließen',
+    },
+    'sans-faute': {
+      nom: 'Fehlerfrei',
+      condition: 'Drei Sterne in einem Kapitel holen',
+    },
+    triplette: {
+      nom: 'Dreierpack',
+      condition: 'Drei Sterne in drei Kapiteln',
+    },
+    tacticien: {
+      nom: 'Taktikgespür',
+      condition: '25 Karriere-Aufgaben lösen',
+    },
+    erudit: {
+      nom: 'Bücherwissen',
+      condition: 'Alle zwölf Lektionen der Karriere ansehen',
+    },
+    revanche: {
+      nom: 'Revanche',
+      condition: 'Nach drei Niederlagen in Folge gewinnen',
+    },
+    expeditif: {
+      nom: 'Eiltempo',
+      condition: 'Eine Partie in weniger als 25 Zügen gewinnen',
+    },
+    chirurgien: {
+      nom: 'Ruhige Hand',
+      condition: 'Ein Duell ohne Hilfe gewinnen',
+    },
+    'mi-chemin': {
+      nom: 'Halbzeit',
+      condition: 'Kapitel 7 erreichen',
+    },
+    'sans-filet': {
+      nom: 'Ohne Netz',
+      condition: 'Kapitel 12 abschließen',
+    },
+    couronne: {
+      nom: 'Die Krone',
+      condition: 'Die ganze Karriere abschließen',
+    },
   },
 
   career: {
@@ -2613,6 +2753,8 @@ export const de: Traduction = {
     pieceRook: 'Turm',
     pieceBishop: 'Läufer',
     pieceKnight: 'Springer',
+    pieceKing: 'König',
+    piecePawn: 'Bauer',
     disconnect: 'Trennen',
     upsideDown: 'Brett andersherum aufgestellt: Das wird berücksichtigt, du musst nichts ändern.',
     noLeds:

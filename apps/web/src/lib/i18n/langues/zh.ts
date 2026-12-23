@@ -1844,6 +1844,44 @@ export const zh: Traduction = {
   },
 
   endgames: {
+    familles: {
+      basic: {
+        nom: '基本杀法',
+        texte:
+          '将死孤王：用后、用车、用双车、用双象，最后是用象和马，只有这一种需要真正的方法。没有这些技术，多吃子也没有用。',
+      },
+      pawn: {
+        nom: '兵类残局',
+        texte:
+          '只有王和兵。看起来最简单，实际上最无情：一步不准，胜局就变和局。对王和方形区法则就在这里学。',
+      },
+      bishop: {
+        nom: '象类残局',
+        texte:
+          '象在开放局面中很强，但只能控制一半的格子。错色象的陷阱由此而来：多一个兵的残局也会下成和棋。',
+      },
+      knight: {
+        nom: '马类残局',
+        texte: '马走得慢：要好几步才能横穿棋盘。这类残局里，王的位置远比马的位置重要。',
+      },
+      'knight-bishop': {
+        nom: '象对马',
+        texte: '经典的较量。局面开放、两翼都有兵：象占优。局面封闭、兵被堵住：马更好。',
+      },
+      'rook-pawn': {
+        nom: '车兵残局',
+        texte:
+          '实战中最常见的残局。卢塞纳、菲利多尔、通路兵后面的车：几个关键局面就足以挽救或赢下成百上千盘棋。',
+      },
+      'rook-pieces': {
+        nom: '车对轻子',
+        texte: '车对象，车对马，车对两个轻子。子力不平衡，数分几乎说明不了什么。',
+      },
+      queen: {
+        nom: '后类残局',
+        texte: '后可以不停地将军：这类残局如走刀锋，一边是强制取胜，一边是长将。',
+      },
+    },
     configurations: '{n} 种配置',
     solvedOf: '已解决 {n} / {total}',
     drawHeld: '守住和棋！',
@@ -2048,6 +2086,104 @@ export const zh: Traduction = {
     footer:
       '{parties} 局 · 涵盖 {total} 步中的第 {coup} 步 · 第二个百分比是行棋方的得分率，和棋算半分。',
     masterGames: '大师对局',
+  },
+
+  chapitres: {
+    c1: {
+      titre: '棋子与走法',
+      objectif: '会走每一种棋子，并认得出将死。',
+    },
+    c2: {
+      titre: '不留悬子',
+      objectif: '每走一步之前，先看对手能吃什么。',
+    },
+    c3: {
+      titre: '出动棋子',
+      objectif: '出子、易位、占中心，按这个顺序。',
+    },
+    c4: {
+      titre: '捉双与牵制',
+      objectif: '认出赢棋最多的两种战术。',
+    },
+    c5: {
+      titre: '拿下胜局',
+      objectif: '先用后将死，再用车将死，毫不犹豫。',
+    },
+    c6: {
+      titre: '顶住进攻',
+      objectif: '不要慌：先防守，再在中心反击。',
+    },
+    c7: {
+      titre: '计算子力',
+      objectif: '在兑换之前就知道它划不划算。',
+    },
+    c8: {
+      titre: '自己的开局',
+      objectif: '执白执黑，前八步都能不假思索地走出来。',
+    },
+    c9: {
+      titre: '接受还是拒绝弃兵',
+      objectif: '在送上门的兵和它耗费的时间之间做选择。',
+    },
+    c10: {
+      titre: '兵类残局',
+      objectif: '赢下人人都会输的残局：王和兵。',
+    },
+    c11: {
+      titre: '看计划，不只看一步',
+      objectif: '选定对手的一个弱点，朝它走三步。',
+    },
+    c12: {
+      titre: '没有保护网',
+      objectif: '完整的一盘棋，没有提示，没有讲解，只有你。',
+    },
+  },
+
+  hautsFaits: {
+    'premier-pas': {
+      nom: '第一步',
+      condition: '完成第 1 章',
+    },
+    'sans-faute': {
+      nom: '零失误',
+      condition: '在一章中拿到三颗星',
+    },
+    triplette: {
+      nom: '三连星',
+      condition: '在三章中都拿到三颗星',
+    },
+    tacticien: {
+      nom: '战术眼光',
+      condition: '解出 25 道生涯谜题',
+    },
+    erudit: {
+      nom: '博学',
+      condition: '看完生涯的十二节课',
+    },
+    revanche: {
+      nom: '复仇',
+      condition: '连输三盘后取胜',
+    },
+    expeditif: {
+      nom: '快车',
+      condition: '25 步以内赢下一盘棋',
+    },
+    chirurgien: {
+      nom: '稳健之手',
+      condition: '不求助赢下一场对决',
+    },
+    'mi-chemin': {
+      nom: '半程',
+      condition: '到达第 7 章',
+    },
+    'sans-filet': {
+      nom: '没有保护网',
+      condition: '完成第 12 章',
+    },
+    couronne: {
+      nom: '王冠',
+      condition: '完成整个生涯',
+    },
   },
 
   career: {
@@ -2445,6 +2581,8 @@ export const zh: Traduction = {
     pieceRook: '车',
     pieceBishop: '象',
     pieceKnight: '马',
+    pieceKing: '王',
+    piecePawn: '兵',
     disconnect: '断开连接',
     upsideDown: '棋盘方向相反：已自动处理，无需改动。',
     noLeds: '这块棋盘没有指示灯：需要纠正的格子列在这里。',

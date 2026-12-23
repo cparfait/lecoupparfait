@@ -2382,6 +2382,8 @@ export const id: Traduction = {
     pieceRook: 'Benteng',
     pieceBishop: 'Gajah',
     pieceKnight: 'Kuda',
+    pieceKing: 'Raja',
+    piecePawn: 'Pion',
     disconnect: 'Putuskan',
     upsideDown: 'Papan terpasang terbalik: sudah diperhitungkan, tidak perlu diubah.',
     noLeds: 'Papan ini tidak punya lampu: petak yang harus diperbaiki ditulis di sini.',

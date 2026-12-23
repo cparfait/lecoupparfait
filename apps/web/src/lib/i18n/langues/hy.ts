@@ -2358,6 +2358,8 @@ export const hy: Traduction = {
     pieceRook: 'Նավակ',
     pieceBishop: 'Փիղ',
     pieceKnight: 'Ձի',
+    pieceKing: 'Արքա',
+    piecePawn: 'Զինվոր',
     disconnect: 'Անջատել',
     upsideDown: 'Տախտակը շրջված է․ դա հաշվի է առնված, ոչինչ մի փոխիր։',
     noLeds: 'Այս տախտակը լույսեր չունի․ ուղղելու վանդակները գրված են այստեղ։',
