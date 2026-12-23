@@ -388,6 +388,14 @@ h4 {
   border-radius: var(--radius-sm);
 }
 
+/* Sauf sur un titre que la page annonce elle-même (« Dame ! », « Gagné ! ») :
+   il reçoit le focus pour être lu à voix haute, on ne peut rien y faire. Le
+   cadre le faisait passer pour un champ de saisie. `outline-none` sur le titre
+   ne suffit pas : la règle ci-dessus, hors calque, l'emporte sur Tailwind. */
+:is(h1, h2, h3)[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
 /* Barres de défilement discrètes mais présentes */
 * {
   scrollbar-width: thin;
