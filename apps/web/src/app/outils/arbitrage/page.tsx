@@ -316,7 +316,7 @@ export default async function ArbitragePage() {
                     />
                     <span className="min-w-0">
                       {point.cadences && (
-                        <span className="mr-1.5 inline-flex gap-1 align-middle">
+                        <span className="me-1.5 inline-flex gap-1 align-middle">
                           {point.cadences.map((cadence) => (
                             <Chip key={cadence} tone={cadence === 'lente' ? 'accent' : 'warning'}>
                               {t(CADENCES[cadence])}
