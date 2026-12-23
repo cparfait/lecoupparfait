@@ -27,6 +27,7 @@ import { avancerQuete, etatDuJour, reprendreDepuisLeServeur } from '@/lib/daily/
 import { useQuotidien } from '@/lib/daily/useQuotidien.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { playSound } from '@/lib/sound.ts'
+import { usePreferences } from '@/lib/store/preferences.ts'
 
 export default function ColonnePage() {
   return (
@@ -197,6 +198,8 @@ function Couronnement({ onEncore }: { onEncore: () => void }) {
     titre.current?.focus({ preventScroll: true })
   }, [])
 
+  const jeu = usePreferences((s) => s.pieceSet)
+
   return (
     <>
       <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden" aria-hidden>
@@ -209,7 +212,7 @@ function Couronnement({ onEncore }: { onEncore: () => void }) {
         <span className="grid aspect-square w-[min(64vw,38dvh)] shrink-0 place-items-center bg-[var(--case-foncee)] paysage:w-[62dvh]">
           {/* eslint-disable-next-line @next/next/no-img-element -- Un SVG local, déjà à la bonne taille. */}
           <img
-            src={pieceUrl('maison', 'w', 'q')}
+            src={pieceUrl(jeu, 'w', 'q')}
             alt=""
             className="animate-colonne-monter h-[88%] w-[88%]"
           />

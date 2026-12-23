@@ -239,7 +239,7 @@ const DEFAULTS: Preferences = {
   */
   notation: 'figurine',
   theme: 'aurora',
-  pieceSet: 'maison',
+  pieceSet: 'staunton',
   boardStyle: 'aurore',
   view: '2d',
   pieceMaterial: 'ivoire',
@@ -323,7 +323,7 @@ export const usePreferences = create<PreferencesStore>()(
     }),
     {
       name: 'coupparfait.preferences',
-      version: 8,
+      version: 9,
       /**
        * Reprise des réglages enregistrés par une version antérieure.
        *
@@ -358,11 +358,10 @@ export const usePreferences = create<PreferencesStore>()(
         // existait, la case aussi, et rien ne la lisait. On retire la clé des
         // réglages enregistrés pour qu'elle ne survive pas au type.
         if (from < 7) delete (state as Record<string, unknown>).confirmMove
-        // v8 : les pièces de la maison remplacent le jeu d'origine. On ne
-        // touche qu'à qui l'avait encore : un jeu choisi exprès reste choisi.
-        if (from < 8) {
-          if (state.pieceSet === 'staunton') state.pieceSet = 'maison'
-        }
+        // v9 : la v8 avait posé les pièces « Maison » à la place du jeu
+        // d'origine, sans que personne l'ait demandé. On le rend. Le jeu
+        // reste au choix dans Préférences.
+        if (from < 9 && state.pieceSet === 'maison') state.pieceSet = 'staunton'
         return state as Preferences
       },
       /**
@@ -540,7 +539,6 @@ export const PIECE_SETS: Array<{
   labelKey: TranslationKey
   blurbKey: TranslationKey
 }> = [
-  { id: 'maison', labelKey: 'catalog.setMaison', blurbKey: 'catalog.setMaisonHint' },
   { id: 'staunton', labelKey: 'catalog.setStaunton', blurbKey: 'catalog.setStauntonHint' },
   { id: 'merida', labelKey: 'catalog.setMerida', blurbKey: 'catalog.setMeridaHint' },
   { id: 'alpha', labelKey: 'catalog.setAlpha', blurbKey: 'catalog.setAlphaHint' },
@@ -551,6 +549,7 @@ export const PIECE_SETS: Array<{
   { id: 'rhosgfx', labelKey: 'catalog.setRhos', blurbKey: 'catalog.setRhosHint' },
   { id: 'pixel', labelKey: 'catalog.setPixel', blurbKey: 'catalog.setPixelHint' },
   { id: 'letter', labelKey: 'catalog.setLetter', blurbKey: 'catalog.setLetterHint' },
+  { id: 'maison', labelKey: 'catalog.setMaison', blurbKey: 'catalog.setMaisonHint' },
 ]
 
 export const BOARD_STYLES: Array<{
