@@ -9,6 +9,7 @@
  * ou un damier de façon éclairée.
  */
 
+import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import { Bell, BrainCircuit, Grid3x3, Palette, RotateCcw, Volume2, Zap } from 'lucide-react'
 import clsx from 'clsx'
@@ -38,6 +39,7 @@ import {
   type PieceColourId,
   type PieceSetId,
 } from '@/lib/store/preferences.ts'
+import { PAGES_APPLICATION } from '@/lib/navigation.ts'
 import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
 import type { TranslationKey } from '@/lib/i18n/index.tsx'
 import { languesProposees } from '@/lib/i18n/langues.ts'
@@ -842,6 +844,26 @@ export default function PreferencesPage() {
           </p>
         </div>
       </div>
+
+      {/* Ce qu'on ne lit qu'une fois. Le pied de page ne paraît que sur grand
+          écran : au téléphone, c'est d'ici qu'on y va. */}
+      <nav
+        aria-label={t('bits.secondaryLinks')}
+        className="mt-10 flex flex-wrap gap-x-6 border-t border-line pt-3 lg:hidden"
+      >
+        {PAGES_APPLICATION.map((page) => (
+          <Link
+            key={page.href}
+            href={page.href}
+            className={clsx(
+              'inline-flex min-h-11 items-center text-[14px] font-medium text-muted hover:text-ink hover:underline',
+              page.bureau && 'pointer-coarse:hidden',
+            )}
+          >
+            {t(page.labelKey)}
+          </Link>
+        ))}
+      </nav>
     </div>
   )
 }

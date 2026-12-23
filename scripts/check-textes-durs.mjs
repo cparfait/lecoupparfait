@@ -56,7 +56,6 @@ const HORS = [
   'lib/ia/contexte',
   'lib/ia/relais',
   'lib/speech',
-  'app/outils/arbitrage',
   'app/global-error',
   'app/api',
   // Côté serveur : journaux, courriels d'administration, fournisseurs d'IA et

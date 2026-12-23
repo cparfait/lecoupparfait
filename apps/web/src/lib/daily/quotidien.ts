@@ -21,6 +21,7 @@
  * l'autre.
  */
 
+import { JOURS_DU_CALENDRIER } from './jours.ts'
 import { QUETES, quetePar, xpPour, type Quete, type QueteId } from './quetes.ts'
 
 export { QUETES, XP_TOTAL, type Quete, type QueteId } from './quetes.ts'
@@ -210,6 +211,62 @@ export function xpDuJour(etat: EtatQuotidien): number {
   return xpPour(etat.avancement as Record<string, number>)
 }
 
+// ─────────────────────────────────────────────────────────────────────────────
+//  Les jours passés
+// ─────────────────────────────────────────────────────────────────────────────
+
+export interface JourPasse {
+  jour: string
+  /** La colonne du jour a été finie, et pas seulement une autre quête. */
+  dame: boolean
+}
+
+const CLE_JOURS = 'coupparfait.jours'
+
+function cleDesJours(): string {
+  return compte ? `${CLE_JOURS}:${compte}` : CLE_JOURS
+}
+
+/** Les jours où l'on a fait quelque chose sur cet appareil, du plus ancien au plus récent. */
+export function lireJours(): JourPasse[] {
+  if (typeof window === 'undefined') return []
+  try {
+    const lus = JSON.parse(window.localStorage.getItem(cleDesJours()) ?? '[]') as JourPasse[]
+    return Array.isArray(lus) ? lus.filter((entree) => typeof entree?.jour === 'string') : []
+  } catch {
+    return []
+  }
+}
+
+/** Réunit deux listes de jours : le même jour vu deux fois garde sa dame. */
+export function reunirJours(...listes: JourPasse[][]): JourPasse[] {
+  const parJour = new Map<string, boolean>()
+  for (const { jour, dame } of listes.flat()) {
+    parJour.set(jour, dame || (parJour.get(jour) ?? false))
+  }
+  return [...parJour]
+    .map(([jour, dame]) => ({ jour, dame }))
+    .sort((a, b) => a.jour.localeCompare(b.jour))
+}
+
+function retenirJour(etat: EtatQuotidien): void {
+  try {
+    const jours = reunirJours(lireJours(), [
+      { jour: etat.jour, dame: queteFaite(etat, 'colonne') },
+    ]).slice(-JOURS_DU_CALENDRIER)
+    window.localStorage.setItem(cleDesJours(), JSON.stringify(jours))
+  } catch {
+    // Sans stockage, le calendrier ne montrera que ce que le serveur sait.
+  }
+}
+
+/** Les `JOURS_DU_CALENDRIER` jours qui finissent aujourd'hui, dans l'ordre. */
+export function joursDuCalendrier(aujourdhui: string): string[] {
+  const jours = [aujourdhui]
+  while (jours.length < JOURS_DU_CALENDRIER) jours.unshift(jourPrecedent(jours[0]!))
+  return jours
+}
+
 export interface ResultatAvancement {
   etat: EtatQuotidien
   /** La quête vient d'être terminée à l'instant — de quoi féliciter, une fois. */
@@ -253,6 +310,7 @@ export function avancerQuete(id: QueteId, pas = 1): ResultatAvancement {
   }
 
   ecrire(suivant)
+  if (terminee) retenirJour(suivant)
   void synchroniser(suivant)
 
   return { etat: suivant, queteTerminee: terminee ? quete : null, serieAugmentee }

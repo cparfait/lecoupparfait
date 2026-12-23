@@ -358,7 +358,7 @@ export function GameOverDialog({
         <div
           className="-mx-5 flex items-end gap-4 border-b border-line/60 px-5 pt-5 text-left"
           style={{
-            background: `linear-gradient(to bottom, color-mix(in oklab, ${teinte} 30%, transparent), color-mix(in oklab, ${teinte} 8%, transparent))`,
+            background: `color-mix(in oklab, ${teinte} 16%, var(--surface))`,
           }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element -- Pièces et portraits sont des fichiers locaux déjà à la bonne taille. */}

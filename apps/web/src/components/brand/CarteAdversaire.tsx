@@ -1,19 +1,11 @@
 'use client'
 
 /**
- * La carte d'un adversaire, comme une pièce sous vitrine.
+ * La carte d'un adversaire : sa sculpture sur un aplat de sa matière.
  *
- * Sept rectangles gris avec un portrait au milieu, c'était un formulaire. Les
- * portraits sont des sculptures photographiées en studio — bois, bronze,
- * cristal, obsidienne — et une sculpture se présente sous un projecteur, pas
- * dans une case. La carte devient donc une vitrine : un faisceau de lumière
- * tombe du haut dans la teinte de la matière, la pièce projette une ombre
- * colorée, et la carte s'incline légèrement vers la souris comme un objet
- * qu'on tourne entre ses doigts, avec un reflet qui glisse sur le verre.
- *
- * Tout est en CSS et en trois variables mises à jour au survol : aucun rendu
- * React par mouvement de souris. Sur un écran tactile, il n'y a pas de survol
- * et la carte reste d'aplomb — le projecteur et l'ombre suffisent.
+ * Elle s'incline légèrement vers la souris, comme un objet qu'on tourne entre
+ * ses doigts. Deux variables CSS mises à jour au survol : aucun rendu React par
+ * mouvement. Au doigt, pas de survol, et la carte reste d'aplomb.
  */
 
 import { useCallback, useRef } from 'react'
@@ -54,8 +46,6 @@ export function CarteAdversaire({
     const y = (event.clientY - cadre.top) / cadre.height
     element.style.setProperty('--rx', `${((0.5 - y) * 2 * INCLINAISON).toFixed(2)}deg`)
     element.style.setProperty('--ry', `${((x - 0.5) * 2 * INCLINAISON).toFixed(2)}deg`)
-    element.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`)
-    element.style.setProperty('--my', `${(y * 100).toFixed(1)}%`)
   }, [])
 
   const relacher = useCallback(() => {
@@ -79,22 +69,13 @@ export function CarteAdversaire({
           '--teinte': teinte,
           '--rx': '0deg',
           '--ry': '0deg',
-          '--mx': '50%',
-          '--my': '30%',
           transform: 'perspective(700px) rotateX(var(--rx)) rotateY(var(--ry))',
           transformStyle: 'preserve-3d',
-          // Le fond : la matière en haut, la nuit en bas — comme une vitrine
-          // éclairée par le dessus.
-          background: [
-            'radial-gradient(70% 55% at 50% 18%, color-mix(in oklab, var(--teinte) 55%, transparent), transparent 70%)',
-            'linear-gradient(180deg, color-mix(in oklab, var(--teinte) 26%, var(--surface)), color-mix(in oklab, var(--teinte) 6%, var(--bg-elev)) 70%)',
-          ].join(', '),
+          background: 'color-mix(in oklab, var(--teinte) 18%, var(--surface))',
           borderColor: actif
             ? 'var(--accent)'
             : 'color-mix(in oklab, var(--teinte) 50%, var(--border))',
-          boxShadow: actif
-            ? '0 0 0 1px var(--accent), 0 0 34px -6px var(--accent), inset 0 1px 0 rgb(255 255 255 / 0.22)'
-            : 'inset 0 1px 0 rgb(255 255 255 / 0.16), 0 10px 24px -14px color-mix(in oklab, var(--teinte) 70%, black)',
+          boxShadow: actif ? '0 0 0 2px var(--accent)' : undefined,
         } as React.CSSProperties
       }
       className={clsx(
@@ -104,28 +85,10 @@ export function CarteAdversaire({
         actif ? 'scale-[1.04]' : 'saturate-[.85] hover:saturate-100',
       )}
     >
-      {/* Le reflet qui glisse sur le verre, sous la souris. */}
-      <span
-        aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-150 group-hover:opacity-100"
-        style={{
-          background:
-            'radial-gradient(60% 45% at var(--mx) var(--my), rgb(255 255 255 / 0.22), transparent 70%)',
-        }}
-      />
-
-      {/* Le socle lumineux sous la pièce : un disque de la teinte, écrasé. */}
-      <span
-        aria-hidden
-        className="pointer-events-none absolute left-1/2 top-[3.6rem] h-3 w-14 -translate-x-1/2 rounded-full blur-md"
-        style={{ background: 'color-mix(in oklab, var(--teinte) 80%, transparent)' }}
-      />
-
       <span
         className="relative transition-transform duration-200 ease-out group-hover:scale-110"
         style={{
           transform: 'translateZ(24px)',
-          filter: 'drop-shadow(0 10px 12px color-mix(in oklab, var(--teinte) 65%, transparent))',
         }}
       >
         <PortraitAdversaire personality={personnalite} size={56} />

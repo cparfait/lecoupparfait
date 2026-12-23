@@ -21,6 +21,9 @@ Récupérés depuis [lichess-org/lila](https://github.com/lichess-org/lila/tree/
 | `pixel`               | `piece/pixel`     | therealqtpi                 | AGPL-3.0-or-later |
 | `letter`              | `piece/letter`    | usolando                    | AGPL-3.0-or-later |
 
+Le jeu `maison`, celui d’origine de l’application, est dessiné pour le projet
+par `scripts/build-pieces.mjs` et n’emprunte rien : il suit la licence du dépôt.
+
 > Les jeux de pièces publiés sous licence **CC BY-NC-SA** (usage non commercial)
 > ont été délibérément écartés : leur clause non commerciale est incompatible
 > avec une redistribution libre du projet.

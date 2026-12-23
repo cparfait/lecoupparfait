@@ -106,6 +106,7 @@ export function SetupScreen({
   onReprendre,
   suggererNiveau = false,
   personnaliteVoulue = null,
+  niveauVoulu = null,
 }: {
   initial: Setup
   onStart: (setup: Setup) => void
@@ -127,6 +128,8 @@ export function SetupScreen({
    * refuserait de sortir des paliers de Mirage serait une barre cassée.
    */
   personnaliteVoulue?: BotPersonalityId | null
+  /** Échelon demandé par l'adresse. Il l'emporte sur les suggestions. */
+  niveauVoulu?: number | null
 }) {
   const t = useT()
   const bcp47 = langue(useI18n().locale).bcp47
@@ -237,14 +240,17 @@ export function SetupScreen({
     setLevel((actuel) => niveauProche(personnaliteVoulue, actuel))
   }, [personnaliteVoulue])
   useEffect(() => {
-    if (!suggererNiveau || toucheRef.current) return
+    if (niveauVoulu !== null && !toucheRef.current) setLevel(niveauVoulu)
+  }, [niveauVoulu])
+  useEffect(() => {
+    if (!suggererNiveau || toucheRef.current || niveauVoulu !== null) return
     if (!progress?.tracked || progress.defeated < 1) return
     const habituel = Math.min(BOT_LEVELS.length, progress.defeated)
     // Venu d'une fiche, on garde l'adversaire demandé et l'on approche
     // seulement la force habituelle : la progression ne doit pas défaire le
     // clic sur « Jouer contre Mirage ».
     setLevel(personnaliteVoulue ? niveauProche(personnaliteVoulue, habituel) : habituel)
-  }, [progress, suggererNiveau, personnaliteVoulue])
+  }, [progress, suggererNiveau, personnaliteVoulue, niveauVoulu])
 
   const bot = botLevel(level)
   const personality = BOT_PERSONALITIES[bot.personality]

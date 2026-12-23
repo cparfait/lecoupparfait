@@ -31,7 +31,6 @@ import {
 } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
 import { ButtonLink, Skeleton } from '@/components/ui/index.tsx'
-import { TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
 import { titreDEtape } from '@/lib/carriere/textes.ts'
 import { useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
@@ -84,15 +83,7 @@ export function ProchaineEtape({ progression }: { progression: Progression | nul
       aria-labelledby="prochaine-etape"
       className="glass relative flex flex-col gap-3 overflow-hidden p-4 lg:gap-[18px] lg:p-6"
     >
-      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin, dans la
-          lumière de sa matière : le duel est ce vers quoi mène l'étape. */}
-      <span
-        className="pointer-events-none absolute inset-0 lg:hidden"
-        style={{
-          background: `radial-gradient(75% 60% at 100% 0%, color-mix(in oklab, ${TEINTES_ADVERSAIRES[adversaire.id]} 38%, transparent), transparent 75%)`,
-        }}
-        aria-hidden
-      />
+      {/* Sur téléphone, l'adversaire du chapitre attend dans le coin, : le duel est ce vers quoi mène l'étape. */}
       <PortraitAdversaire
         personality={adversaire}
         size={104}

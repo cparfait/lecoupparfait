@@ -250,7 +250,7 @@ function PanneauSerie({ etat, serie }: { etat: EtatQuotidien | null; serie: numb
                 une navigation de toute façon. */}
             {}
             <a
-              href="/#aujourdhui"
+              href="/progresser#aujourdhui"
               className="mt-1 flex items-center justify-between rounded-[var(--radius-sm)] px-1 py-1.5 text-[14px] font-medium transition-colors hover:bg-surface-hover"
             >
               {t('streak.otherQuests', { n: QUETES.length - 1 })}

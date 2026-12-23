@@ -1,247 +1,195 @@
 'use client'
 
 /**
- * Choix du mode de jeu.
+ * Jouer : un adversaire, une pendule, un bouton.
  *
- * Sept portes, à la même taille, dans l'ordre de ce qu'on vient chercher :
- * jouer une partie tout de suite, contre la machine ou contre quelqu'un, puis
- * le reste. La carrière n'est plus ici : elle vit dans « Progresser », au
- * cœur de « Ton chemin », où le palier dit où l'on en est et le chapitre ce
- * qu'il faut faire ensuite. Deux entrées pour un même parcours en faisaient
- * deux parcours.
+ * L'écran listait sept façons de jouer et sept portraits, puis menait à un
+ * formulaire de quarante-six commandes. Neuf fois sur dix, on veut une partie
+ * tout de suite : elle est là, à la bonne force, et le reste attend dessous.
  *
- * Toutes les cartes sont de la même forme et de la même couleur — celle de la
- * rubrique, sur la pastille seulement. Deux grandes et cinq petites disaient
- * que « Regarder une partie » pesait moins ; l'ordre le dit aussi bien, et la
- * page se lit d'un coup d'œil.
+ * La force de départ est la même que sur l'écran de réglages : la dernière
+ * qu'on a battue, sinon celle que `suggestedLevel` conseille, sinon la plus
+ * douce.
  */
 
-import type { CSSProperties } from 'react'
-import Link from 'next/link'
+import { useEffect, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { Minus, Plus } from 'lucide-react'
 import clsx from 'clsx'
-import { ArrowRight, Cpu, Eye, Globe, Mail, MonitorSmartphone, Trophy, Users } from 'lucide-react'
-import { BOT_PERSONALITIES } from '@coupparfait/core'
+import { BOT_LEVELS, BOT_PERSONALITIES, botLevel, suggestedLevel } from '@coupparfait/core'
 import { PortraitAdversaire } from '@/components/brand/PortraitAdversaire.tsx'
-import { cadreDuPortrait, TEINTES_ADVERSAIRES } from '@/lib/adversaires.ts'
-import { CarteDestination } from '@/components/ui/CarteDestination.tsx'
-import { Defilement } from '@/components/ui/Defilement.tsx'
-import { TitreDePage, TitreDeSection } from '@/components/ui/index.tsx'
+import { ListeDEcrans } from '@/components/layout/ListeDEcrans.tsx'
+import { Button, ButtonLink } from '@/components/ui/index.tsx'
+import { useNiveauRetenu } from '@/lib/apprendre/useNiveauRetenu.ts'
+import { chargerPartieEnCours } from '@/lib/game/partieEnCours.ts'
 import { useT } from '@/lib/i18n/index.tsx'
-import { SECTIONS } from '@/lib/navigation.ts'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
+import { ecransDe } from '@/lib/navigation.ts'
+import type { Progression } from './ordinateur/progression.ts'
 
-const TEINTE = SECTIONS.find((s) => s.id === 'jouer')?.teinte
-
-const MODES = [
-  {
-    href: '/jouer/ordinateur',
-    icon: Cpu,
-    titleKey: 'play.vsComputer',
-    blurbKey: 'play.vsComputerBlurb',
-    detailKey: 'play.vsComputerDetail',
-  },
-  {
-    href: '/jouer/ami',
-    icon: Users,
-    titleKey: 'play.vsFriend',
-    blurbKey: 'play.vsFriendBlurb',
-    detailKey: 'play.vsFriendDetail',
-  },
-  {
-    href: '/jouer/lichess',
-    icon: Globe,
-    titleKey: 'nav.lichess',
-    blurbKey: 'lichess.blurb',
-    detailKey: 'lichess.detail',
-  },
-  {
-    href: '/correspondance',
-    icon: Mail,
-    titleKey: 'play.correspondence',
-    blurbKey: 'play.correspondenceBlurb',
-    detailKey: 'play.correspondenceDetail',
-  },
-  {
-    href: '/jouer/local',
-    icon: MonitorSmartphone,
-    titleKey: 'play.localGame',
-    blurbKey: 'play.localBlurb',
-    detailKey: 'play.localDetail',
-  },
-  {
-    href: '/tournois',
-    icon: Trophy,
-    titleKey: 'play.arena',
-    blurbKey: 'play.arenaBlurb',
-    detailKey: 'play.arenaDetail',
-  },
-  {
-    href: '/jouer/regarder',
-    icon: Eye,
-    titleKey: 'play.watchGame',
-    blurbKey: 'play.watchBlurb',
-    detailKey: 'play.watchDetail',
-  },
+/** Les cadences proposées ici ; les seize autres sont dans les réglages. */
+const PENDULES = [
+  { id: '0+0', minutes: 0 },
+  { id: '600+5', minutes: 10 },
+  { id: '180+2', minutes: 3 },
 ] as const
 
-export default function PlayLobbyPage() {
+/** Les autres écrans de l'onglet : les deux premiers sont déjà en grand. */
+const AUTRES = ecransDe('/jouer').filter(({ id }) => id !== 'ordinateur' && id !== 'quelquun')
+
+export default function JouerPage() {
   const t = useT()
-  /* La langue du **contenu** pour les sept portraits : leurs noms et leurs
-     phrases sont écrits dans le cœur, en français et en anglais seulement.
-     Voir `localeDuContenu`. */
+  const router = useRouter()
+  const estime = useNiveauRetenu()
+  const [battu, setBattu] = useState<number | null | undefined>(undefined)
+  const [choisi, setChoisi] = useState<number | null>(null)
+  const [pendule, setPendule] = useState<(typeof PENDULES)[number]['id']>('0+0')
+  const [aReprendre, setAReprendre] = useState(false)
+
+  useEffect(() => {
+    let vivant = true
+    void fetch('/api/progression', { cache: 'no-store' })
+      .then((r) => (r.ok ? (r.json() as Promise<Progression>) : null))
+      .catch(() => null)
+      .then((p) => vivant && setBattu(p?.tracked && p.defeated >= 1 ? p.defeated : null))
+    void chargerPartieEnCours().then((partie) => vivant && setAReprendre(partie !== null))
+    return () => {
+      vivant = false
+    }
+  }, [])
+
+  const conseille = battu ?? (estime ? suggestedLevel(estime.elo) : 1)
+  const niveau = choisi ?? Math.min(BOT_LEVELS.length, conseille)
+  // Tant qu'on ne sait pas, le nom et la force restent masqués : sans cela, un
+  // habitué voyait passer Pion avant le sien.
+  const pret = choisi !== null || (battu !== undefined && estime !== undefined)
+  const bot = botLevel(niveau)
+  const adversaire = BOT_PERSONALITIES[bot.personality]
 
   return (
-    <div className="page">
-      <TitreDePage intro={t('play.lobbyIntro')}>{t('play.title')}</TitreDePage>
-
-      <EnTeteTelephone />
-
-      <div className="grille-cartes">
-        {MODES.map(({ href, icon, titleKey, blurbKey, detailKey }, index) => (
-          <CarteDestination
-            key={href}
-            href={href}
-            icon={icon}
-            teinte={TEINTE}
-            titre={t(titleKey)}
-            phrase={t(blurbKey)}
-            phraseCourte={href === '/correspondance' ? t('play.correspondenceShort') : undefined}
-            detail={t(detailKey)}
-            // En grand au-dessus de la liste sur téléphone : voir `EnTeteTelephone`.
-            className={clsx('animate-slide-up', index === 0 && 'max-md:hidden')}
-            style={{ animationDelay: `${index * 50}ms` }}
+    <div className="page max-w-[1080px]">
+      <h1 className="sr-only">{t('jouerNu.jouer')}</h1>
+      <div className="mx-auto grid w-full max-w-[460px] gap-5 paysage:max-w-none paysage:grid-cols-[auto_minmax(0,1fr)] paysage:items-center paysage:gap-8 lg:max-w-none lg:grid-cols-[minmax(0,1fr)_minmax(0,440px)] lg:items-center lg:gap-16">
+        {/* L'adversaire, sur sa case. */}
+        <div className="mx-auto relative aspect-square w-[min(100%,calc(100dvh-36rem))] min-w-[150px] bg-[var(--case-foncee)] lg:w-[min(100%,68dvh)] paysage:w-[calc(100dvh-8rem)]">
+          <PortraitAdversaire
+            personality={adversaire}
+            size={520}
+            className={clsx(
+              'absolute inset-[6%] !h-[88%] !w-[88%] transition-opacity duration-200',
+              !pret && 'opacity-0',
+            )}
           />
-        ))}
-      </div>
-
-      {/* ── Aperçu des personnalités ─────────────────────────────────── */}
-      <section className="mt-12 max-md:hidden">
-        <TitreDeSection
-          hint={t('play.opponentsHint')}
-          action={
-            <Link href="/jouer/adversaires" className="lien shrink-0">
-              {t('play.allPortraits')}
-            </Link>
-          }
-        >
-          {t('play.opponentsTitle')}
-        </TitreDeSection>
-
-        {/* Des cartes, comme tout le reste de la page.
-
-            Elles n'en avaient pas — « ces sept-là ne sont pas des boutons, on
-            fait leur connaissance », disait le commentaire. Sauf qu'ils en
-            sont : chacun est un lien vers sa fiche. Et posés en texte nu sous
-            huit cartes de verre, ils se lisaient comme une note de bas de
-            page, alors que c'est la galerie des adversaires — ce que
-            l'application a de plus reconnaissable.
-
-            Elles reprennent donc la grammaire des cartes de destination : le
-            portrait dans un cadre à la teinte de sa sculpture, le nom en
-            police d'affichage, la phrase en dessous, et le halo de cette même
-            teinte qui s'allume au survol (`carte-porte`). La teinte vient de
-            `lib/adversaires`, partagée avec l'écran de configuration. */}
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          {Object.values(BOT_PERSONALITIES).map((personality, index) => {
-            const teinte = TEINTES_ADVERSAIRES[personality.id]
-            return (
-              <Link
-                key={personality.id}
-                href={`/jouer/adversaires/${personality.id}`}
-                className="group glass carte-porte animate-slide-up relative flex items-start gap-3.5 overflow-hidden p-4"
-                style={
-                  { '--teinte-porte': teinte, animationDelay: `${index * 50}ms` } as CSSProperties
-                }
-              >
-                <span
-                  className="grid h-[60px] w-[52px] shrink-0 place-items-center rounded-[14px] transition-transform duration-300 group-hover:scale-105"
-                  style={cadreDuPortrait(teinte)}
-                  aria-hidden
-                >
-                  <PortraitAdversaire personality={personality} size={46} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block font-display text-[16px] font-bold tracking-[-0.015em]">
-                    {tCoeur(t, personality.name)}
-                  </span>
-                  <span className="mt-1 block text-[13px] leading-relaxed text-muted">
-                    {tCoeur(t, personality.blurb)}
-                  </span>
-                </span>
-              </Link>
-            )
-          })}
         </div>
-      </section>
-    </div>
-  )
-}
 
-/**
- * Le haut de la page, sur téléphone seulement.
- *
- * Sept portraits sculptés sont ce que l'application a de plus reconnaissable,
- * et ils attendaient au troisième écran, réduits à une vignette. Ici, la partie
- * qu'on vient jouer neuf fois sur dix tient en une bannière, et ses adversaires
- * défilent juste dessous. Les autres façons de jouer suivent, en liste.
- */
-function EnTeteTelephone() {
-  const t = useT()
-  const adversaires = Object.values(BOT_PERSONALITIES)
-  const vedette = BOT_PERSONALITIES.novice
+        <div className="flex flex-col gap-4 lg:gap-6">
+          <div className="grid grid-cols-[60px_minmax(0,1fr)_60px] items-center gap-3">
+            <Button
+              variant="secondary"
+              className="!h-[60px] !px-0"
+              aria-label={t('jouerNu.moinsFort')}
+              title={t('jouerNu.moinsFort')}
+              disabled={!pret || niveau <= 1}
+              onClick={() => setChoisi(niveau - 1)}
+            >
+              <Minus size={22} aria-hidden />
+            </Button>
+            <div
+              aria-live="polite"
+              className={clsx('text-center transition-opacity', !pret && 'opacity-0')}
+            >
+              <p className="titre-affiche text-[2.2rem] lg:text-[3rem]">
+                {tCoeur(t, adversaire.name)}
+              </p>
+              <p className="mt-1 text-[14px] font-medium tabular-nums text-muted">
+                {t('jouerNu.niveauSur', { n: niveau, total: BOT_LEVELS.length })}
+              </p>
+            </div>
+            <Button
+              variant="secondary"
+              className="!h-[60px] !px-0"
+              aria-label={t('jouerNu.plusFort')}
+              title={t('jouerNu.plusFort')}
+              disabled={!pret || niveau >= BOT_LEVELS.length}
+              onClick={() => setChoisi(niveau + 1)}
+            >
+              <Plus size={22} aria-hidden />
+            </Button>
+          </div>
 
-  return (
-    <div className="mb-6 md:hidden">
-      <Link
-        href="/jouer/ordinateur"
-        className="bouton-lumineux relative block overflow-hidden rounded-[var(--radius)] p-5"
-      >
-        <span className="relative z-10 block max-w-[62%]">
-          <span className="titre-affiche block text-[1.55rem]">{t('play.vsComputer')}</span>
-          <span className="mt-2 block text-[14px] leading-snug opacity-90">
-            {t('nav.vsComputerHint')}
-          </span>
-          <span className="mt-4 inline-flex min-h-10 items-center gap-2 whitespace-nowrap rounded-full bg-[var(--accent-contrast)] px-4 text-[14px] font-semibold text-[var(--accent-deep)]">
-            {t('play.start')}
-            <ArrowRight size={16} className="rtl:-scale-x-100" aria-hidden />
-          </span>
-        </span>
-        <PortraitAdversaire
-          personality={vedette}
-          size={150}
-          className="absolute -bottom-5 end-1 drop-shadow-[0_12px_18px_rgb(0_0_0/.35)]"
-        />
-      </Link>
+          <p className="min-h-[1.45em] text-balance text-center text-[17px] leading-[1.45] text-muted">
+            {pret && tCoeur(t, adversaire.devise)}
+          </p>
 
-      <div className="mb-2.5 mt-6 flex items-center justify-between gap-3">
-        <h2 className="font-display text-[1.15rem] font-bold leading-tight tracking-tight">
-          {t('play.opponentsTitle')}
-        </h2>
-        <Link
-          href="/jouer/adversaires"
-          className="lien -my-2 inline-flex min-h-11 shrink-0 items-center text-[14px]"
-        >
-          {t('play.allPortraits')}
-        </Link>
-      </div>
-      <Defilement className="-mx-4 sm:-mx-6" classeRangee="gap-2.5 px-4 pb-1 sm:px-6">
-        {adversaires.map((personality) => (
-          <Link
-            key={personality.id}
-            href={`/jouer/adversaires/${personality.id}`}
-            className="flex w-[136px] shrink-0 flex-col items-center overflow-hidden rounded-[var(--radius)] px-3 pb-3 pt-4 text-center"
-            style={cadreDuPortrait(TEINTES_ADVERSAIRES[personality.id])}
+          <div
+            role="radiogroup"
+            aria-label={t('jouerNu.pendule')}
+            className="grid grid-cols-[1.4fr_1fr_1fr] gap-2"
           >
-            <PortraitAdversaire personality={personality} size={92} />
-            <span className="mt-2.5 block font-display text-[15px] font-bold tracking-[-0.015em]">
-              {tCoeur(t, personality.name)}
-            </span>
-            <span className="mt-0.5 block text-balance text-[12px] leading-snug text-muted">
-              {tCoeur(t, personality.devise)}
-            </span>
-          </Link>
-        ))}
-      </Defilement>
+            {PENDULES.map(({ id, minutes }) => (
+              <button
+                key={id}
+                type="button"
+                role="radio"
+                aria-checked={pendule === id}
+                onClick={() => setPendule(id)}
+                className={clsx(
+                  'min-h-12 rounded-[var(--radius-sm)] border-2 px-2 text-[15px] font-semibold transition-colors',
+                  pendule === id
+                    ? 'border-ink text-ink'
+                    : 'border-line text-muted hover:border-line-strong',
+                )}
+              >
+                {minutes === 0 ? t('jouerNu.sansPendule') : t('jouerNu.minutes', { n: minutes })}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <Button
+              variant="primary"
+              size="lg"
+              fullWidth
+              className="min-h-[60px] text-[18px]"
+              disabled={!pret}
+              onClick={() =>
+                router.push(
+                  `/jouer/ordinateur?direct=1&niveau=${niveau}&tc=${encodeURIComponent(pendule)}`,
+                )
+              }
+            >
+              {t('jouerNu.jouer')}
+            </Button>
+            {aReprendre && (
+              <ButtonLink
+                href="/jouer/ordinateur?reprendre=1"
+                variant="outline"
+                size="lg"
+                fullWidth
+                className="min-h-[60px] text-[18px]"
+              >
+                {t('jouerNu.reprendre')}
+              </ButtonLink>
+            )}
+            <ButtonLink
+              href="/jouer/ami"
+              variant="secondary"
+              size="lg"
+              fullWidth
+              className="min-h-[60px] text-[18px]"
+            >
+              {t('jouerNu.quelquun')}
+            </ButtonLink>
+            <ButtonLink href="/jouer/ordinateur" variant="ghost" size="md" fullWidth>
+              {t('jouerNu.regler')}
+            </ButtonLink>
+          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto mt-8 max-w-[460px] lg:mt-16 lg:max-w-none">
+        <ListeDEcrans ecrans={AUTRES} />
+      </div>
     </div>
   )
 }
