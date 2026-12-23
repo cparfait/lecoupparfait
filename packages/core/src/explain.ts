@@ -27,9 +27,11 @@ import { VERDICT_PHRASE } from './classify.ts'
 import { pieceEnTete, sanToSpeech } from './parole.ts'
 import { detectMoveMotifs, detectPositionMotifs } from './motifs.ts'
 import { advantageLabel } from './eval.ts'
+import { enumerer, lettresDeLaTable, phrase } from './phrases.ts'
+import type { CleDePhrase, Locale } from './phrases.ts'
 import type { CleDeTexte, DetectedMotif, MotifId, MoveQuality, Score } from './types.ts'
 
-export type Locale = 'fr' | 'en'
+export type { Locale } from './phrases.ts'
 
 // ─────────────────────────────────────────────────────────────────────────────
 //  Notation localisée
@@ -81,7 +83,17 @@ export type Notation = 'lettres' | 'figurine'
  */
 export function localiseSan(san: string, locale: Locale, notation: Notation = 'lettres'): string {
   if (notation === 'figurine') return sanToFigurine(san)
-  return locale === 'fr' ? sanToFrench(san) : san
+  if (locale === 'fr') return sanToFrench(san)
+  const lettres = lettresDeLaTable(locale)
+  if (!lettres || san.startsWith('O-O')) return san
+  return san.replace(/[NBRQK]/g, (lettre) => lettres[lettre as 'N'])
+}
+
+/** La lettre d'une pièce dans la notation de cette langue. */
+function lettreDePiece(piece: PieceSymbol, locale: Locale): string {
+  if (locale === 'fr') return SAN_LETTER_FR[piece]
+  const anglaise = SAN_LETTER_EN[piece]
+  return anglaise === '' ? '' : localiseSan(anglaise, locale)
 }
 
 /** Le glyphe figurine, et la pièce qu'il dessine. */
@@ -102,8 +114,7 @@ const FIGURINE_PIECES: Record<string, PieceSymbol> = {
  * à sa lettre avant de parler, ce qui redonne exactement la phrase d'avant.
  */
 export function figurinesEnLettres(text: string, locale: Locale): string {
-  const letters = locale === 'fr' ? SAN_LETTER_FR : SAN_LETTER_EN
-  return text.replace(/[♔♕♖♗♘]/g, (glyph) => letters[FIGURINE_PIECES[glyph]!]!)
+  return text.replace(/[♔♕♖♗♘]/g, (glyph) => lettreDePiece(FIGURINE_PIECES[glyph]!, locale))
 }
 
 /**
@@ -172,31 +183,55 @@ export function pourquoiCeCoup(fenBefore: string, uci: string, locale: Locale): 
     ? `${PIECE_ARTICLE[move.piece]} ${piece} en ${arrivee}`
     : `the ${piece} on ${arrivee}`
 
-  let phrase: string
-  if (vises.length >= 2) {
-    const deux = vises.slice(0, 2).map(({ type, square }) => nomme(type, square))
-    phrase = fr
-      ? `${majuscule(sujet)} attaque en même temps ${deux[0]} et ${deux[1]} : l’un des deux tombe.`
-      : `${majuscule(sujet)} attacks ${deux[0]} and ${deux[1]} at once: one of them falls.`
-  } else {
-    const seul = nomme(vises[0]!.type, vises[0]!.square)
-    phrase = fr ? `${majuscule(sujet)} attaque ${seul}.` : `${majuscule(sujet)} attacks ${seul}.`
-  }
-
-  // Ce qui couvre la case d'arrivée. C'est la question suivante — « et il ne se
-  // fait pas prendre ? » — et elle vient toujours.
   const defenseurs = board
     .attackers(arrivee, mover)
     .map((square) => ({ square, piece: board.get(square) }))
     .filter((entree) => entree.piece)
   const defenseur = defenseurs[0]
+
+  const traduite = pourquoiTraduit(locale, move.piece, arrivee, vises, defenseur)
+  if (traduite) return traduite
+
+  let texte: string
+  if (vises.length >= 2) {
+    const deux = vises.slice(0, 2).map(({ type, square }) => nomme(type, square))
+    texte = fr
+      ? `${majuscule(sujet)} attaque en même temps ${deux[0]} et ${deux[1]} : l’un des deux tombe.`
+      : `${majuscule(sujet)} attacks ${deux[0]} and ${deux[1]} at once: one of them falls.`
+  } else {
+    const seul = nomme(vises[0]!.type, vises[0]!.square)
+    texte = fr ? `${majuscule(sujet)} attaque ${seul}.` : `${majuscule(sujet)} attacks ${seul}.`
+  }
+
+  // Ce qui couvre la case d'arrivée. C'est la question suivante — « et il ne se
+  // fait pas prendre ? » — et elle vient toujours.
   if (defenseur?.piece) {
-    phrase += fr
+    texte += fr
       ? ` Il est défendu par ${nomme(defenseur.piece.type, defenseur.square)}.`
       : ` It is defended by ${nomme(defenseur.piece.type, defenseur.square)}.`
   }
 
-  return phrase
+  return texte
+}
+
+/** La même réponse dans une langue à table, ou `null` si elle n'en a pas. */
+function pourquoiTraduit(
+  locale: Locale,
+  piece: PieceSymbol,
+  arrivee: Square,
+  vises: Array<{ type: PieceSymbol; square: Square }>,
+  defenseur: { square: Square; piece?: { type: PieceSymbol } | undefined } | undefined,
+): string | null {
+  const [x, y] = vises.map(({ type, square }) => phrase(locale, 'cible', { p: type, c: square }))
+  if (!x) return null
+  const sujet = { p: piece, c: arrivee }
+  const attaque = y
+    ? phrase(locale, 'pourquoi.deux', { ...sujet, x, y })
+    : phrase(locale, 'pourquoi.un', { ...sujet, x })
+  if (!attaque) return null
+  if (!defenseur?.piece) return attaque
+  const par = phrase(locale, 'defenseur', { p: defenseur.piece.type, c: defenseur.square })
+  return attaque + (phrase(locale, 'pourquoi.defendu', { x: par ?? '' }) ?? '')
 }
 
 /** Première lettre en capitale, pour commencer une phrase. */
@@ -221,6 +256,12 @@ function majuscule(texte: string): string {
  */
 export function describeMoveInWords(san: string, locale: Locale): string {
   const fr = locale === 'fr'
+  const roque = san.startsWith('O-O-O')
+    ? phrase(locale, 'mots.grandRoque')
+    : san.startsWith('O-O')
+      ? phrase(locale, 'mots.petitRoque')
+      : null
+  if (roque) return roque
   if (san.startsWith('O-O-O')) {
     return fr
       ? 'grand roque : le roi se met à l’abri du côté de la dame'
@@ -233,7 +274,7 @@ export function describeMoveInWords(san: string, locale: Locale): string {
   }
 
   const found = pieceEnTete(san, SAN_LETTER_EN) ?? (fr ? pieceEnTete(san, SAN_LETTER_FR) : null)
-  const piece = found ? PIECE_NAMES[found.piece][locale] : fr ? 'pion' : 'pawn'
+  const piece = PIECE_NAMES[found?.piece ?? 'p'][fr ? 'fr' : 'en']
   const feminine = found?.piece === 'r' || found?.piece === 'q'
 
   let rest = found ? san.slice(found.length) : san
@@ -257,6 +298,16 @@ export function describeMoveInWords(san: string, locale: Locale): string {
   const promu = promotion ? promotedPiece(promotion[1]!) : null
   rest = rest.replace(/=[QRBNDTFC]/, '')
   const target = rest.slice(-2)
+
+  const traduit = phrase(locale, capture ? 'mots.prend' : 'mots.va', {
+    p: found?.piece ?? 'p',
+    c: target,
+  })
+  if (traduit) {
+    const devient = promu ? phrase(locale, 'mots.promotion', { p: promu }) : ''
+    const fin = mate ? phrase(locale, 'mots.mat') : check ? phrase(locale, 'mots.echec') : ''
+    return traduit + (devient ?? '') + (fin ?? '')
+  }
 
   if (!fr) {
     const verb = capture ? `takes on ${target}` : `goes to ${target}`
@@ -299,7 +350,7 @@ function promotedPiece(letter: string): PieceSymbol {
 
 /** « le cavalier », « la dame » — accord de l'article français. */
 function pieceWithArticle(type: PieceSymbol, locale: Locale): string {
-  if (locale === 'en') return `the ${PIECE_NAMES[type].en}`
+  if (locale !== 'fr') return `the ${PIECE_NAMES[type].en}`
   const feminine = type === 'r' || type === 'q'
   return `${feminine ? 'la' : 'le'} ${PIECE_NAMES[type].fr}`
 }
@@ -313,7 +364,7 @@ function pieceWithArticle(type: PieceSymbol, locale: Locale): string {
  */
 function pieceWithPossessive(type: PieceSymbol, ctx: ExplainContext): string {
   const sien = estLeLecteur(ctx)
-  if (ctx.locale === 'en') return `${sien ? 'your' : 'their'} ${PIECE_NAMES[type].en}`
+  if (ctx.locale !== 'fr') return `${sien ? 'your' : 'their'} ${PIECE_NAMES[type].en}`
   const feminine = type === 'r' || type === 'q'
   const forme = feminine ? 'ta' : 'ton'
   return `${sien ? forme : TROISIEME[forme]!} ${PIECE_NAMES[type].fr}`
@@ -322,7 +373,7 @@ function pieceWithPossessive(type: PieceSymbol, ctx: ExplainContext): string {
 /** Valeur en pions, pour dire « tu perds trois pions de matériel ». */
 function materialWord(centipawns: number, locale: Locale): string {
   const pawns = Math.round(centipawns / 100)
-  if (locale === 'en') return `${pawns} point${pawns > 1 ? 's' : ''} of material`
+  if (locale !== 'fr') return `${pawns} point${pawns > 1 ? 's' : ''} of material`
   return `${pawns} point${pawns > 1 ? 's' : ''} de matériel`
 }
 
@@ -914,8 +965,116 @@ const PHRASES_EN: Partial<Record<MotifId, Pick<MotifCopy, 'sentence'>>> = {
 export function motifCopy(id: MotifId, locale: Locale): MotifCopy | null {
   const motif = MOTIFS_FR[id]
   if (!motif) return null
-  const anglaise = locale === 'en' ? PHRASES_EN[id] : undefined
-  return anglaise ? { ...motif, sentence: anglaise.sentence } : motif
+  if (locale === 'fr') return motif
+  const repli = PHRASES_EN[id]?.sentence ?? motif.sentence
+  return { ...motif, sentence: (m, ctx) => phraseDuMotif(id, m, ctx) ?? repli(m, ctx) }
+}
+
+/**
+ * Les motifs dont la phrase existe en deux versions, selon qu'ils profitent au
+ * lecteur ou à son adversaire.
+ */
+const MOTIFS_A_DEUX_VOIX = new Set<MotifId>([
+  'mateIn1',
+  'mateThreat',
+  'bishopPair',
+  'badBishop',
+  'openFile',
+  'kingSafety',
+  'centreControl',
+  'opposition',
+  'rookBehindPasser',
+  'wrongBishop',
+  'spaceAdvantage',
+])
+
+/** La phrase d'un motif dans une langue à table, ou `null` si elle n'y est pas. */
+function phraseDuMotif(id: MotifId, m: DetectedMotif, ctx: ExplainContext): string | null {
+  const { locale } = ctx
+  const en = (square: Square | undefined) => (square && ctx.board.get(square)?.type) || 'x'
+  const [un, deux, trois] = m.squares
+  const dites = (cases: Square[]) => enumerer(locale, cases, 'et') ?? cases.join(' and ')
+  const variables: Record<string, string | number> = {
+    c: un ?? '',
+    d: deux ?? '',
+    e: trois ?? '',
+    p: en(un),
+  }
+  const voix = pourLeJoueur(m, ctx) ? 'toi' : 'lui'
+
+  switch (id) {
+    case 'hangingPiece': {
+      const cle = !m.detail?.ownBlunder
+        ? 'hangingPiece.gain'
+        : estLeLecteur(ctx)
+          ? 'hangingPiece.toi'
+          : 'hangingPiece.lui'
+      const points = Math.round(Number(m.detail?.gain ?? 0) / 100)
+      return phrase(locale, cle, { ...variables, p: (m.detail?.piece as string) ?? 'p', points })
+    }
+    case 'fork':
+      return phrase(locale, 'fork', {
+        ...variables,
+        p: (m.detail?.piece as string) ?? 'n',
+        n: Number(m.detail?.targetCount ?? 2),
+        cases: dites(m.squares.slice(1)),
+      })
+    case 'pin':
+    case 'skewer': {
+      const x = phrase(locale, 'cible', { p: en(trois), c: trois ?? '' })
+      const cle = id === 'pin' && m.detail?.absolute === true ? 'pin.absolu' : id
+      return phrase(locale, cle, {
+        ...variables,
+        p: en(deux),
+        c: deux ?? '',
+        d: trois ?? '',
+        x: x ?? '',
+      })
+    }
+    case 'discoveredAttack':
+      return phrase(
+        locale,
+        m.detail?.check ? 'discoveredAttack.echec' : 'discoveredAttack',
+        variables,
+      )
+    case 'removingTheDefender':
+    case 'overloadedPiece':
+      return phrase(locale, id, { ...variables, cases: dites(m.squares.slice(1)) })
+    case 'mateIn2':
+    case 'mateIn3': {
+      const suite = (m.detail?.line as string[] | undefined)?.map((san) => citer(san, ctx))
+      return phrase(locale, `mateIn.${voix}`, {
+        n: id === 'mateIn2' ? 2 : 3,
+        ligne: suite ? `: ${suite.join(' ')}` : '',
+      })
+    }
+    case 'sacrifice': {
+      const points = Math.round(Number(m.detail?.material ?? 0) / 100)
+      const quality = ctx.quality
+      const perdant =
+        quality === 'blunder' ||
+        quality === 'mistake' ||
+        quality === 'inaccuracy' ||
+        quality === 'miss'
+      const gagnant = quality === 'brilliant' || quality === 'great' || quality === 'best'
+      const cle = perdant ? 'sacrifice.perdant' : gagnant ? 'sacrifice.gagnant' : 'sacrifice'
+      return phrase(locale, cle, { ...variables, points })
+    }
+    case 'underPromotion': {
+      const vers = m.detail?.to
+      return phrase(locale, id, { p: vers === 'n' || vers === 'r' ? vers : 'b' })
+    }
+    case 'development':
+      return phrase(locale, id, { n: m.squares.length, cases: squares(m) })
+    case 'xRayAttack':
+      return phrase(locale, id, { cases: m.squares.join(' – ') })
+    default:
+      return phrase(
+        locale,
+        (MOTIFS_A_DEUX_VOIX.has(id) ? `${id}.${voix}` : id) as CleDePhrase,
+        variables,
+      )
+  }
 }
 
 /**
@@ -1142,9 +1301,10 @@ export function explainMove(input: MoveExplanationInput): MoveExplanation {
   // chance d'être lue jusqu'au bout.
   if (input.openingName) {
     body.unshift(
-      fr
-        ? `Tu es encore dans les coups connus : cette position porte un nom, ${input.openingName}.`
-        : `You are still in known moves: this position has a name, the ${input.openingName}.`,
+      phrase(input.locale, 'connu', { nom: input.openingName }) ??
+        (fr
+          ? `Tu es encore dans les coups connus : cette position porte un nom, ${input.openingName}.`
+          : `You are still in known moves: this position has a name, the ${input.openingName}.`),
     )
   }
 
@@ -1161,9 +1321,10 @@ export function explainMove(input: MoveExplanationInput): MoveExplanation {
       .map((s) => localiseSan(s, input.locale, input.notation))
     const why = explainBetterMove(input, best)
     const example = exempleDeSuite(line, input, fr)
-    betterMove = fr
-      ? `Mieux valait ${best}.${why ? ` ${why}` : ''}${example}`
-      : `Better was ${best}.${why ? ` ${why}` : ''}${example}`
+    const mieux =
+      phrase(input.locale, 'mieux', { coup: best }) ??
+      (fr ? `Mieux valait ${best}.` : `Better was ${best}.`)
+    betterMove = `${mieux}${why ? ` ${why}` : ''}${example}`
     // Deuxième, juste après la cause — pas en fin de liste. Le panneau
     // commenté, sa réécoute et la relecture guidée n'affichent que deux
     // paragraphes : sur Da5, gaffe, le clouage et la pièce piégée les
@@ -1224,28 +1385,39 @@ export function explainMove(input: MoveExplanationInput): MoveExplanation {
  */
 function exempleDeSuite(line: string[], input: MoveExplanationInput, fr: boolean): string {
   if (line.length < 2) return ''
+  const { locale } = input
+  const exemple = (ligne: string) => {
+    const traduit = phrase(locale, 'exemple', { ligne })
+    if (traduit) return ` ${traduit}`
+    return fr ? ` Par exemple : ${ligne}.` : ` For example: ${ligne}.`
+  }
 
   // Forme brève au-delà d'un certain niveau : « d4 e6 Cc3 d5 ». Qui lit la
   // notation couramment n'a pas besoin qu'on lui rappelle que les coups
   // alternent, et se lasserait d'une phrase de vingt mots à chaque coup.
   if (input.suiteDetaillee === false) {
-    const brut = line.slice(0, 4).join(' ')
-    return fr ? ` Par exemple : ${brut}.` : ` For example: ${brut}.`
+    return exemple(line.slice(0, 4).join(' '))
   }
 
   const jeSuisLAuteur = (input.lecteur ?? input.mover) === input.mover
+
+  const traduits = line.slice(0, 4).map((c, i) => {
+    if (i % 2 === 0) return phrase(locale, jeSuisLAuteur ? 'suite.tuJoues' : 'suite.ilJoue', { c })
+    return phrase(locale, jeSuisLAuteur ? 'suite.ilRepond' : 'suite.tuReponds', { c })
+  })
+  if (traduits.every((morceau) => morceau !== null)) return exemple(traduits.join(', '))
 
   if (!fr) {
     const moi = jeSuisLAuteur ? 'you play' : 'they play'
     const lui = jeSuisLAuteur ? 'they reply' : 'you reply'
     const parts = line.slice(0, 4).map((san, i) => `${i % 2 === 0 ? moi : lui} ${san}`)
-    return ` For example: ${parts.join(', ')}.`
+    return exemple(parts.join(', '))
   }
 
   const moi = jeSuisLAuteur ? 'tu joues' : 'il joue'
   const lui = jeSuisLAuteur ? 'il répond' : 'tu réponds'
   const parts = line.slice(0, 4).map((san, i) => `${i % 2 === 0 ? moi : lui} ${san}`)
-  return ` Par exemple : ${parts.join(', ')}.`
+  return exemple(parts.join(', '))
 }
 
 /**
@@ -1275,13 +1447,17 @@ function explainBetterMove(input: MoveExplanationInput, localisedBest: string): 
       san: localisedBest,
     }
 
-    if (probe.isCheckmate()) return fr ? 'C’était mat.' : 'That was mate.'
+    if (probe.isCheckmate()) {
+      return phrase(input.locale, 'cetaitMat') ?? (fr ? 'C’était mat.' : 'That was mate.')
+    }
 
     // Une prise se juge au matériel, pas au développement : décrire « une pièce
     // de plus dans le jeu » là où l'on ramasse un cavalier passe à côté.
     const done = probe.history({ verbose: true }).at(-1)
     if (done?.captured) {
-      const taken = PIECE_NAMES[done.captured][input.locale]
+      const traduite = phrase(input.locale, 'ceCoupPrend', { p: done.captured, c: done.to })
+      if (traduite) return traduite
+      const taken = PIECE_NAMES[done.captured][fr ? 'fr' : 'en']
       return fr
         ? `Ce coup prend ${PIECE_ARTICLE[done.captured]} ${taken} en ${done.to}.`
         : `This move takes the ${taken} on ${done.to}.`
@@ -1322,6 +1498,11 @@ function explainBetterMove(input: MoveExplanationInput, localisedBest: string): 
 }
 
 function buildHeadline(input: MoveExplanationInput, san: string, fr: boolean): string {
+  const traduit = phrase(input.locale, `titre.${input.quality}`, {
+    san,
+    n: Math.round(input.winLoss),
+  })
+  if (traduit) return traduit
   const label = VERDICT_PHRASE[input.quality][fr ? 'fr' : 'en']
   switch (input.quality) {
     case 'brilliant':
@@ -1366,6 +1547,13 @@ function buildHeadline(input: MoveExplanationInput, san: string, fr: boolean): s
 function buildEvaluationSentence(input: MoveExplanationInput, fr: boolean): string {
   const score = input.scoreAfter
   const label = advantageLabel(score)
+  const traduite =
+    score.type === 'mate'
+      ? phrase(input.locale, score.value > 0 ? 'apres.matBlanc' : 'apres.matNoir', {
+          n: Math.abs(score.value),
+        })
+      : phrase(input.locale, `apres.${label}`)
+  if (traduite) return traduite
   const map: Record<string, { fr: string; en: string }> = {
     blancGagne: { fr: 'les Blancs ont une position gagnante', en: 'White is winning' },
     blancMieux: { fr: 'les Blancs sont nettement mieux', en: 'White is clearly better' },
@@ -1375,21 +1563,21 @@ function buildEvaluationSentence(input: MoveExplanationInput, fr: boolean): stri
     noirMieux: { fr: 'les Noirs sont nettement mieux', en: 'Black is clearly better' },
     noirGagne: { fr: 'les Noirs ont une position gagnante', en: 'Black is winning' },
   }
-  const phrase = map[label]![fr ? 'fr' : 'en']
+  const bilan = map[label]![fr ? 'fr' : 'en']
 
   // Mat annoncé : le nombre de coups est la seule chose qui compte, et elle se
   // comprend sans explication.
   if (score.type === 'mate') {
     const moves = Math.abs(score.value)
     const detail = fr ? `mat en ${moves} coup${moves > 1 ? 's' : ''}` : `mate in ${moves}`
-    return fr ? `Après ce coup, ${phrase} — ${detail}.` : `After this move, ${phrase} — ${detail}.`
+    return fr ? `Après ce coup, ${bilan} — ${detail}.` : `After this move, ${bilan} — ${detail}.`
   }
 
   if (label === 'egal') {
-    return fr ? `Après ce coup, ${phrase}.` : `After this move, ${phrase}.`
+    return fr ? `Après ce coup, ${bilan}.` : `After this move, ${bilan}.`
   }
 
-  return fr ? `Après ce coup, ${phrase}.` : `After this move, ${phrase}.`
+  return fr ? `Après ce coup, ${bilan}.` : `After this move, ${bilan}.`
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1424,6 +1612,7 @@ function describeQuietMove(
   const fr = ctx.locale === 'fr'
   const board = ctx.board
   const mover = input.mover
+  const voix = estLeLecteur(ctx) ? 'toi' : 'lui'
 
   // Les cases nommées dans le texte sont renvoyées pour être surlignées : lire
   // « ton cavalier attaque le pion en e5 » sans savoir où est e5 ne sert à rien
@@ -1441,9 +1630,10 @@ function describeQuietMove(
     const king = board.findPiece({ type: 'k', color: mover })[0]
     return {
       sentences: [
-        fr
-          ? `${capitalise(sonA(ctx, 'ton'))} roi se met à l'abri ${side}, derrière ses pions, et ${sonA(ctx, 'ta')} tour rejoint le jeu par le centre. C'est le coup le plus rentable de l'ouverture : deux problèmes réglés d'un coup.`
-          : `Your king tucks away ${side} behind its pawns, and the rook joins the game through the centre. The best-value move in the opening: two problems solved at once.`,
+        phrase(ctx.locale, `roque.${input.san.startsWith('O-O-O') ? 'grand' : 'petit'}.${voix}`) ??
+          (fr
+            ? `${capitalise(sonA(ctx, 'ton'))} roi se met à l'abri ${side}, derrière ses pions, et ${sonA(ctx, 'ta')} tour rejoint le jeu par le centre. C'est le coup le plus rentable de l'ouverture : deux problèmes réglés d'un coup.`
+            : `Your king tucks away ${side} behind its pawns, and the rook joins the game through the centre. The best-value move in the opening: two problems solved at once.`),
       ],
       squares: king ? [king] : [],
     }
@@ -1486,20 +1676,26 @@ function describeQuietMove(
   if (enemies.length > 0) {
     const list = enemies
       .slice(0, 3)
-      .map((square) => `${pieceAt(ctx, square)} en ${square}`)
-      .join(fr ? ' et ' : ' and ')
+      .map(
+        (square) =>
+          phrase(ctx.locale, 'cible', { p: board.get(square)?.type ?? 'x', c: square }) ??
+          `${pieceAt(ctx, square)} ${fr ? 'en' : 'on'} ${square}`,
+      )
+      .join(phrase(ctx.locale, 'et') ?? (fr ? ' et ' : ' and '))
     cited.push(...enemies.slice(0, 3))
     sentences.push(
-      fr
-        ? `Depuis ${to}, ${pieceWithPossessive(piece.type, ctx)} attaque ${list}.`
-        : `From ${to}, ${pieceWithPossessive(piece.type, ctx)} attacks ${list}.`,
+      phrase(ctx.locale, `attaque.${voix}`, { p: piece.type, c: to, liste: list }) ??
+        (fr
+          ? `Depuis ${to}, ${pieceWithPossessive(piece.type, ctx)} attaque ${list}.`
+          : `From ${to}, ${pieceWithPossessive(piece.type, ctx)} attacks ${list}.`),
     )
   } else if (centre.length > 0) {
     cited.push(...centre)
     sentences.push(
-      fr
-        ? `Ce coup prend le contrôle de ${centre.join(' et ')} au centre — c'est l'espace qui décide de la liberté de ${sonA(ctx, 'tes')} pièces.`
-        : `This takes control of ${centre.join(' and ')} in the centre — space decides how freely your pieces move.`,
+      phrase(ctx.locale, `centre.${voix}`, { cases: enumerer(ctx.locale, centre, 'et') ?? '' }) ??
+        (fr
+          ? `Ce coup prend le contrôle de ${centre.join(' et ')} au centre — c'est l'espace qui décide de la liberté de ${sonA(ctx, 'tes')} pièces.`
+          : `This takes control of ${centre.join(' and ')} in the centre — space decides how freely your pieces move.`),
     )
   }
 
@@ -1509,9 +1705,14 @@ function describeQuietMove(
     const first = defended[0]!
     cited.push(first)
     sentences.push(
-      fr
-        ? `${capitalise(pieceWithPossessive(piece.type, ctx))} en ${to} protège désormais ${pieceAt(ctx, first)} en ${first}.`
-        : `Your ${PIECE_NAMES[piece.type].en} on ${to} now defends the piece on ${first}.`,
+      phrase(ctx.locale, `protege.${voix}`, {
+        p: piece.type,
+        c: to,
+        x: phrase(ctx.locale, 'cible', { p: board.get(first)?.type ?? 'x', c: first }) ?? '',
+      }) ??
+        (fr
+          ? `${capitalise(pieceWithPossessive(piece.type, ctx))} en ${to} protège désormais ${pieceAt(ctx, first)} en ${first}.`
+          : `Your ${PIECE_NAMES[piece.type].en} on ${to} now defends the piece on ${first}.`),
     )
   }
 
@@ -1527,15 +1728,18 @@ function describeQuietMove(
     // m'avoir échappé, et il a fallu lire une vraie analyse pour la voir.
     const sien = estLeLecteur(ctx)
     sentences.push(
-      fr
-        ? asleep.length === 1
-          ? sien
-            ? 'Une pièce de plus dans le jeu. Il t’en reste une au fond : sors-la avant de lancer quoi que ce soit.'
-            : 'Une pièce de plus dans son jeu. Il lui en reste une au fond.'
-          : sien
-            ? `Une pièce de plus dans le jeu. Il t’en reste ${asleep.length} au fond — une attaque menée à deux pièces échoue presque toujours.`
-            : `Une pièce de plus dans son jeu. Il lui en reste ${asleep.length} au fond — une attaque menée à deux pièces échoue presque toujours.`
-        : `Another piece in play. ${asleep.length} still at home — an attack with two pieces almost never works.`,
+      phrase(ctx.locale, asleep.length === 1 ? `reste.un.${voix}` : `reste.${voix}`, {
+        n: asleep.length,
+      }) ??
+        (fr
+          ? asleep.length === 1
+            ? sien
+              ? 'Une pièce de plus dans le jeu. Il t’en reste une au fond : sors-la avant de lancer quoi que ce soit.'
+              : 'Une pièce de plus dans son jeu. Il lui en reste une au fond.'
+            : sien
+              ? `Une pièce de plus dans le jeu. Il t’en reste ${asleep.length} au fond — une attaque menée à deux pièces échoue presque toujours.`
+              : `Une pièce de plus dans son jeu. Il lui en reste ${asleep.length} au fond — une attaque menée à deux pièces échoue presque toujours.`
+          : `Another piece in play. ${asleep.length} still at home — an attack with two pieces almost never works.`),
     )
   }
 
@@ -1560,9 +1764,10 @@ function describeQuietMove(
     ) {
       cited.push(fianchetto as Square)
       sentences.push(
-        fr
-          ? `Ce coup ouvre la diagonale : ${sonA(ctx, 'ton')} fou peut venir en ${fianchetto} et balayer le grand axe depuis l'abri.`
-          : `This opens the diagonal: your bishop can come to ${fianchetto} and rake the long diagonal from safety.`,
+        phrase(ctx.locale, `ouvreLeFou.${voix}`, { c: fianchetto }) ??
+          (fr
+            ? `Ce coup ouvre la diagonale : ${sonA(ctx, 'ton')} fou peut venir en ${fianchetto} et balayer le grand axe depuis l'abri.`
+            : `This opens the diagonal: your bishop can come to ${fianchetto} and rake the long diagonal from safety.`),
       )
     }
 
@@ -1572,9 +1777,10 @@ function describeQuietMove(
     if (sentences.length === 0 && (file === 'a' || file === 'h')) {
       const denied = `${file === 'a' ? 'b' : 'g'}${rank + forward}` as Square
       sentences.push(
-        fr
-          ? `Ce coup retire ${denied} aux pièces adverses. C'est un coup d'attente : il ne crée rien, il empêche.`
-          : `This takes ${denied} away from the enemy pieces — a waiting move: it creates nothing, it prevents.`,
+        phrase(ctx.locale, 'attente', { c: denied }) ??
+          (fr
+            ? `Ce coup retire ${denied} aux pièces adverses. C'est un coup d'attente : il ne crée rien, il empêche.`
+            : `This takes ${denied} away from the enemy pieces — a waiting move: it creates nothing, it prevents.`),
       )
     }
 
@@ -1587,9 +1793,10 @@ function describeQuietMove(
       if (behind.length > 0) {
         cited.push(behind[0]!)
         sentences.push(
-          fr
-            ? `${capitalise(sonA(ctx, 'ton'))} pion en ${to} en soutient un autre en ${behind[0]} : deux pions qui se tiennent valent bien plus que deux pions isolés.`
-            : `Your pawn on ${to} supports another on ${behind[0]} — two connected pawns are worth far more than two loose ones.`,
+          phrase(ctx.locale, `soutien.${voix}`, { c: to, d: behind[0]! }) ??
+            (fr
+              ? `${capitalise(sonA(ctx, 'ton'))} pion en ${to} en soutient un autre en ${behind[0]} : deux pions qui se tiennent valent bien plus que deux pions isolés.`
+              : `Your pawn on ${to} supports another on ${behind[0]} — two connected pawns are worth far more than two loose ones.`),
         )
       }
     }
@@ -1598,13 +1805,14 @@ function describeQuietMove(
     if (sentences.length === 0) {
       const advanced = mover === 'w' ? rank >= 4 : rank <= 5
       sentences.push(
-        fr
-          ? advanced
-            ? `Ce pion avance en ${to} et prend du terrain : chaque case gagnée est une case de moins pour les pièces adverses.`
-            : `Ce pion prépare le terrain sans s'exposer : il ouvre une case à ses pièces sans se mettre à portée.`
-          : advanced
-            ? `This pawn advances to ${to} and claims space — every square gained is one less for the enemy pieces.`
-            : `This pawn prepares the ground without exposing itself.`,
+        phrase(ctx.locale, advanced ? 'avance' : 'prepare', { c: to }) ??
+          (fr
+            ? advanced
+              ? `Ce pion avance en ${to} et prend du terrain : chaque case gagnée est une case de moins pour les pièces adverses.`
+              : `Ce pion prépare le terrain sans s'exposer : il ouvre une case à ses pièces sans se mettre à portée.`
+            : advanced
+              ? `This pawn advances to ${to} and claims space — every square gained is one less for the enemy pieces.`
+              : `This pawn prepares the ground without exposing itself.`),
       )
     }
   }
@@ -1618,9 +1826,10 @@ function describeQuietMove(
     if (pawns.length === 0) {
       cited.push(to)
       sentences.push(
-        fr
-          ? `La colonne ${file} est dégagée devant ${sonA(ctx, 'ta')} tour : c'est là qu'elle vaut le plus cher.`
-          : `The ${file}-file is clear in front of your rook — that is where it is worth most.`,
+        phrase(ctx.locale, `colonneLibre.${voix}`, { c: file }) ??
+          (fr
+            ? `La colonne ${file} est dégagée devant ${sonA(ctx, 'ta')} tour : c'est là qu'elle vaut le plus cher.`
+            : `The ${file}-file is clear in front of your rook — that is where it is worth most.`),
       )
     }
   }
@@ -1662,6 +1871,7 @@ function decrirePrise(
 
   const fr = ctx.locale === 'fr'
   const sien = estLeLecteur(ctx)
+  const voix = sien ? 'toi' : 'lui'
 
   // Une reprise par case de départ : une prise-promotion en compte quatre.
   const repreneurs = [
@@ -1675,14 +1885,16 @@ function decrirePrise(
     .sort((a, b) => SIMPLE_VALUES[a[1]] - SIMPLE_VALUES[b[1]])
     .slice(0, 2)
   const liste = repreneurs
-    .map(([square, type]) =>
-      fr
-        ? `${pieceWithArticle(type, 'fr')} en ${square}`
-        : `the ${PIECE_NAMES[type].en} on ${square}`,
+    .map(
+      ([square, type]) =>
+        phrase(ctx.locale, 'avec', { p: type, c: square }) ??
+        (fr
+          ? `${pieceWithArticle(type, 'fr')} en ${square}`
+          : `the ${PIECE_NAMES[type].en} on ${square}`),
     )
-    .join(fr ? ' ou ' : ' or ')
+    .join(phrase(ctx.locale, 'ou') ?? (fr ? ' ou ' : ' or '))
 
-  const nom = (type: PieceSymbol) => PIECE_NAMES[type][ctx.locale]
+  const nom = (type: PieceSymbol) => PIECE_NAMES[type][fr ? 'fr' : 'en']
   const feminine = captured === 'r' || captured === 'q'
   let sentence = fr
     ? sien
@@ -1694,6 +1906,19 @@ function decrirePrise(
 
   const donne = SIMPLE_VALUES[mine]
   const recu = SIMPLE_VALUES[captured]
+
+  const traduite = phrase(ctx.locale, `prise.${voix}`, { p: captured, c: to })
+  if (traduite) {
+    const bilan = (cle: 'sansReprise' | 'echange' | 'change') =>
+      ` ${phrase(ctx.locale, `${cle}.${voix}`, { c: to, liste, a: captured, b: mine }) ?? ''}`
+    if (repreneurs.length === 0) return { sentence: traduite + bilan('sansReprise'), squares: [] }
+    if (recu < donne) return { sentence: traduite, squares: [] }
+    return {
+      sentence: traduite + bilan(donne === recu ? 'echange' : 'change'),
+      squares: repreneurs.map(([square]) => square),
+    }
+  }
+
   if (repreneurs.length === 0) {
     sentence += fr
       ? sien
@@ -1766,8 +1991,10 @@ function buildSpeech(
   body: string[],
   fr: boolean,
 ): string {
-  const spoken = sanToSpeech(input.san, fr ? 'fr' : 'en')
-  const verdict = VERDICT_PHRASE[input.quality][fr ? 'fr' : 'en']
+  const verdictTraduit = phrase(input.locale, `verdict.${input.quality}`)
+  // Sans table chargée, la phrase est en anglais : le coup s'épelle comme elle.
+  const spoken = sanToSpeech(input.san, verdictTraduit || fr ? input.locale : 'en')
+  const verdict = verdictTraduit ?? VERDICT_PHRASE[input.quality][fr ? 'fr' : 'en']
   // Les coups cités dans la phrase reviennent à leur lettre : un glyphe ne se
   // prononce pas, et la voix sautait le mot entier.
   const first = body[0] ? figurinesEnLettres(stripMarkup(body[0]), input.locale) : ''

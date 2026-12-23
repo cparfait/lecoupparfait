@@ -12,6 +12,7 @@
  */
 
 import { Chess } from 'chess.js'
+import type { Locale } from './phrases.ts'
 import type { OpeningEntry } from './types.ts'
 
 /** Format compact produit par `scripts/build-openings.mjs`. */
@@ -57,7 +58,7 @@ export class OpeningBook {
   }
 
   /** Ouverture correspondant à une position déjà connue, par son EPD. */
-  byEpdKey(epd: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch | null {
+  byEpdKey(epd: string, locale: Locale = 'fr'): OpeningMatch | null {
     const match = this.byEpd.get(epd)
     if (!match) return null
     return { ...match, label: locale === 'fr' ? match.nameFr : match.name }
@@ -72,7 +73,7 @@ export class OpeningBook {
   }
 
   /** Ouverture correspondant exactement à une position, ou `null`. */
-  lookup(fen: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch | null {
+  lookup(fen: string, locale: Locale = 'fr'): OpeningMatch | null {
     const match = this.byEpd.get(toEpd(fen))
     if (!match) return null
     return { ...match, label: locale === 'fr' ? match.nameFr : match.name }
@@ -87,10 +88,7 @@ export class OpeningBook {
    * @param sanMoves coups de la partie en notation algébrique
    * @returns l'ouverture la plus précise atteinte, et à quel demi-coup
    */
-  identify(
-    sanMoves: string[],
-    locale: 'fr' | 'en' = 'fr',
-  ): (OpeningMatch & { atPly: number }) | null {
+  identify(sanMoves: string[], locale: Locale = 'fr'): (OpeningMatch & { atPly: number }) | null {
     const board = new Chess()
     let best: (OpeningMatch & { atPly: number }) | null = null
 
@@ -124,10 +122,7 @@ export class OpeningBook {
    * On s'arrête à la profondeur du livre : au-delà, aucun coup ne peut plus
    * rien trouver, et essayer les trente coups légaux ne coûterait que du temps.
    */
-  continuations(
-    fen: string,
-    locale: 'fr' | 'en' = 'fr',
-  ): Array<{ san: string; match: OpeningMatch }> {
+  continuations(fen: string, locale: Locale = 'fr'): Array<{ san: string; match: OpeningMatch }> {
     const board = new Chess(fen, { skipValidation: true })
 
     // Nombre de demi-coups déjà joués, déduit du numéro de coup et du trait.
@@ -177,7 +172,7 @@ export class OpeningBook {
   }
 
   /** Recherche par nom, pour la barre de recherche de l'explorateur. */
-  search(query: string, limit = 20, locale: 'fr' | 'en' = 'fr'): OpeningMatch[] {
+  search(query: string, limit = 20, locale: Locale = 'fr'): OpeningMatch[] {
     const needle = normalise(query)
     if (needle.length < 2) return []
     const results: Array<{ match: OpeningMatch; score: number }> = []
@@ -208,7 +203,7 @@ export class OpeningBook {
   }
 
   /** Toutes les ouvertures d'un volume ECO (A à E). */
-  byVolume(volume: string, locale: 'fr' | 'en' = 'fr'): OpeningMatch[] {
+  byVolume(volume: string, locale: Locale = 'fr'): OpeningMatch[] {
     const prefix = volume.toUpperCase()
     return [...this.byEpd.values()]
       .filter((m) => m.eco.startsWith(prefix))
@@ -220,7 +215,7 @@ export class OpeningBook {
    * Familles d'ouvertures : le premier segment du nom, avec le nombre de
    * variantes recensées. C'est l'arborescence de la page « Ouvertures ».
    */
-  families(locale: 'fr' | 'en' = 'fr'): Array<{ name: string; count: number; eco: string }> {
+  families(locale: Locale = 'fr'): Array<{ name: string; count: number; eco: string }> {
     const map = new Map<string, { count: number; eco: string }>()
     for (const match of this.byEpd.values()) {
       const label = locale === 'fr' ? match.nameFr : match.name

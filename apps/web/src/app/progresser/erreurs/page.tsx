@@ -38,7 +38,7 @@ import {
 import { useIdentite } from '@/lib/auth/useIdentite.ts'
 import { jourLocal } from '@/lib/daily/quotidien.ts'
 import { useLegalMoves } from '@/lib/game/useLegalMoves.ts'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
+import { localeBilingue, useT } from '@/lib/i18n/index.tsx'
 import { tCoeur } from '@/lib/i18n/resoudre.ts'
 import { useSan } from '@/lib/notation.ts'
 import { playMoveFor, playSound } from '@/lib/sound.ts'
@@ -270,7 +270,7 @@ function Seance({ donnees, titre }: { donnees: Donnees; titre: React.ReactNode }
   const t = useT()
   const san = useSan()
   const date = useDate()
-  const locale = usePreferences((state) => localeDuContenu(state.locale))
+  const locale = usePreferences((state) => localeBilingue(state.locale))
 
   const [indice, setIndice] = useState(0)
   const [phase, setPhase] = useState<Phase>('cherche')

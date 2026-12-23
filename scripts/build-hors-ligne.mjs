@@ -31,6 +31,7 @@ import { gzipSync } from 'node:zlib'
 import { PAGES_HORS_LIGNE, routeDeLaPage } from '../apps/web/src/lib/pagesHorsLigne.ts'
 import { en } from '../apps/web/src/lib/i18n/en.ts'
 import { TRADUCTIONS } from '../apps/web/src/lib/i18n/langues/index.ts'
+import { LANGUES_A_TABLE } from '../packages/core/src/phrases.ts'
 
 const web = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'apps', 'web')
 const next = join(web, '.next')
@@ -79,10 +80,24 @@ function phrases(noeud) {
  * De quoi reconnaître le fichier d'une langue : sa plus longue phrase sans
  * caractère que la compilation réécrit.
  */
+function laPlusLongue(textes) {
+  const candidates = textes.filter((phrase) => !/['"`\\\n]/.test(phrase))
+  return candidates.sort((a, b) => b.length - a.length)[0] ?? null
+}
+
+const signaturesDuCoach = []
 const signatures = Object.entries({ en, ...TRADUCTIONS }).map(([code, dictionnaire]) => {
-  const candidates = phrases(dictionnaire).filter((phrase) => !/['"`\\\n]/.test(phrase))
-  return [code, candidates.sort((a, b) => b.length - a.length)[0] ?? null]
+  return [code, laPlusLongue(phrases(dictionnaire))]
 })
+
+/**
+ * Le coach a sa table, dans un fichier à elle (`i18n/coach.ts`). Sans signature,
+ * les dix iraient dans le commun, et chacun garderait le coach en dix langues.
+ */
+for (const code of LANGUES_A_TABLE) {
+  const { table } = await import(`../packages/core/src/phrases/${code}.ts`)
+  signaturesDuCoach.push([code, laPlusLongue(Object.values(table.phrases))])
+}
 
 const contenus = new Map()
 const contenu = (fichier) => {
@@ -94,7 +109,9 @@ const contenu = (fichier) => {
 function langueDuFichier(fichier) {
   if (!fichier.endsWith('.js')) return null
   const texte = contenu(fichier)
-  const trouvees = signatures.filter(([, phrase]) => phrase && texte.includes(phrase))
+  const trouvees = [...signatures, ...signaturesDuCoach].filter(
+    ([, phrase]) => phrase && texte.includes(phrase),
+  )
   return trouvees.length === 1 ? trouvees[0][0] : null
 }
 

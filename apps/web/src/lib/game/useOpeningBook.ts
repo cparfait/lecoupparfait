@@ -8,6 +8,7 @@
  * par session, on garde l'index en mémoire, et toutes les pages le partagent.
  */
 
+import type { Locale } from '@coupparfait/core/phrases'
 import { useEffect, useMemo, useState } from 'react'
 import { OpeningBook, loadOpeningBook } from '@coupparfait/core'
 
@@ -70,7 +71,7 @@ export function useOpeningBook(): { book: OpeningBook | null; ready: boolean } {
  */
 export function useCurrentOpening(
   sanMoves: string[],
-  locale: 'fr' | 'en' = 'fr',
+  locale: Locale = 'fr',
 ): { eco: string; name: string; ply: number } | null {
   const { book } = useOpeningBook()
   const key = sanMoves.join(' ')
