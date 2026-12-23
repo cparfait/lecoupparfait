@@ -500,6 +500,17 @@ function possessif(
 }
 
 /**
+ * Le possessif de celui à qui le motif **nuit**.
+ *
+ * Un mauvais fou est signalé au bénéfice du camp d'en face : « tes pions
+ * l'étouffent » s'adressait donc au joueur dont le fou se portait bien.
+ */
+function possessifDuPerdant(m: DetectedMotif, ctx: ExplainContext, forme: 'ton' | 'tes'): string {
+  if (ctx.locale !== 'fr') return pourLeJoueur(m, ctx) ? 'their' : 'your'
+  return pourLeJoueur(m, ctx) ? TROISIEME[forme]! : forme
+}
+
+/**
  * « tu ouvres » / « ton adversaire ouvre ».
  *
  * Le français ne se contente pas de changer le pronom : il change aussi la
@@ -576,17 +587,21 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
       if (m.detail?.ownBlunder) {
         return `${capitalise(pieceWithPossessive(type, ctx))} en ${square} reste sans défense suffisante : ${accordDe(type).il} sera repris${accordDe(type).e}, et c'est ${materialWord(gain, 'fr')} de perdus.`
       }
+      if (!pourLeJoueur(m, ctx)) {
+        const feminine = type === 'r' || type === 'q'
+        return `${feminine ? 'Ta' : 'Ton'} ${PIECE_NAMES[type].fr} en ${square} est en danger : ${materialWord(gain, 'fr')} en jeu.`
+      }
       return `${capitalise(pieceWithArticle(type, 'fr'))} adverse en ${square} est en prise — ${materialWord(gain, 'fr')} à récupérer.`
     },
   },
   fork: {
     name: 'motifs.fork.name',
     definition: 'motifs.fork.definition',
-    sentence: (m, _ctx) => {
+    sentence: (m, ctx) => {
       const type = (m.detail?.piece as PieceSymbol) ?? 'n'
       const count = Number(m.detail?.targetCount ?? 2)
       const targets = m.squares.slice(1).join(' et ')
-      return `Fourchette : ${pieceWithArticle(type, 'fr')} en ${m.squares[0]} attaque ${count} pièces d'un coup (${targets}). L'adversaire ne peut pas tout sauver.`
+      return `Fourchette : ${pieceWithArticle(type, 'fr')} en ${m.squares[0]} attaque ${count} pièces d'un coup (${targets}).${pourLeJoueur(m, ctx) ? " L'adversaire ne peut pas tout sauver." : ''}`
     },
   },
   pin: {
@@ -597,7 +612,7 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
       const back = m.squares[2]
       const absolute = m.detail?.absolute === true
       return absolute
-        ? `Clouage absolu : ${pieceAt(ctx, front)} en ${front} est collé${accord(ctx, front).e} devant son roi en ${back}. ${accord(ctx, front).Il} ne peut plus bouger du tout, tu peux l'attaquer à loisir.`
+        ? `Clouage absolu : ${pieceAt(ctx, front)} en ${front} est collé${accord(ctx, front).e} devant son roi en ${back}. ${accord(ctx, front).Il} ne peut plus bouger du tout${pourLeJoueur(m, ctx) ? ", tu peux l'attaquer à loisir" : ''}.`
         : `Clouage : ${pieceAt(ctx, front)} en ${front} ne peut pas s'écarter sans livrer ${pieceAt(ctx, back)} en ${back}.`
     },
   },
@@ -783,7 +798,7 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
     name: 'motifs.badBishop.name',
     definition: 'motifs.badBishop.definition',
     sentence: (m, ctx) =>
-      `Mauvais fou en ${m.squares[0]} : ${possessif(m, ctx, 'tes')} pions occupent les cases de sa couleur et l'étouffent.`,
+      `Mauvais fou en ${m.squares[0]} : ${possessifDuPerdant(m, ctx, 'tes')} pions occupent les cases de sa couleur et l'étouffent.`,
   },
   openFile: {
     name: 'motifs.openFile.name',
@@ -806,8 +821,10 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
   exposedKing: {
     name: 'motifs.exposedKing.name',
     definition: 'motifs.exposedKing.definition',
-    sentence: (m) =>
-      `Le roi adverse en ${m.squares[0]} est à découvert. C'est le moment d'amener des pièces vers lui plutôt que de compter le matériel.`,
+    sentence: (m, ctx) =>
+      pourLeJoueur(m, ctx)
+        ? `Le roi adverse en ${m.squares[0]} est à découvert. C'est le moment d'amener des pièces vers lui plutôt que de compter le matériel.`
+        : `Ton roi en ${m.squares[0]} est à découvert. Mets-le à l'abri avant de lancer une attaque.`,
   },
   kingSafety: {
     name: 'motifs.kingSafety.name',
@@ -820,8 +837,11 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
   development: {
     name: 'motifs.development.name',
     definition: 'motifs.development.definition',
-    sentence: (m) =>
-      `Il reste ${m.squares.length} pièces sur leur case de départ (${squares(m)}). Sors-les avant de lancer une attaque.`,
+    // Le motif profite à qui a déjà sorti les siennes.
+    sentence: (m, ctx) =>
+      pourLeJoueur(m, ctx)
+        ? `L'adversaire a encore ${m.squares.length} pièces sur leur case de départ (${squares(m)}). Ouvre le jeu avant qu'elles ne sortent.`
+        : `Il te reste ${m.squares.length} pièces sur leur case de départ (${squares(m)}). Sors-les avant de lancer une attaque.`,
   },
   centreControl: {
     name: 'motifs.centreControl.name',
@@ -863,7 +883,7 @@ const MOTIFS_FR: Partial<Record<MotifId, MotifCopy>> = {
     name: 'motifs.wrongBishop.name',
     definition: 'motifs.wrongBishop.definition',
     sentence: (m, ctx) =>
-      `Fou de mauvaise couleur : ${possessif(m, ctx, 'ton')} fou ne contrôle pas la case de promotion, la finale est théoriquement nulle.`,
+      `Fou de mauvaise couleur : ${possessifDuPerdant(m, ctx, 'ton')} fou ne contrôle pas la case de promotion, la finale est théoriquement nulle.`,
   },
   kingActivity: {
     name: 'motifs.kingActivity.name',
@@ -978,13 +998,11 @@ const MOTIFS_A_DEUX_VOIX = new Set<MotifId>([
   'mateIn1',
   'mateThreat',
   'bishopPair',
-  'badBishop',
   'openFile',
   'kingSafety',
   'centreControl',
   'opposition',
   'rookBehindPasser',
-  'wrongBishop',
   'spaceAdvantage',
 ])
 
@@ -1005,7 +1023,9 @@ function phraseDuMotif(id: MotifId, m: DetectedMotif, ctx: ExplainContext): stri
   switch (id) {
     case 'hangingPiece': {
       const cle = !m.detail?.ownBlunder
-        ? 'hangingPiece.gain'
+        ? pourLeJoueur(m, ctx)
+          ? 'hangingPiece.gain'
+          : 'hangingPiece.perte'
         : estLeLecteur(ctx)
           ? 'hangingPiece.toi'
           : 'hangingPiece.lui'
@@ -1013,7 +1033,7 @@ function phraseDuMotif(id: MotifId, m: DetectedMotif, ctx: ExplainContext): stri
       return phrase(locale, cle, { ...variables, p: (m.detail?.piece as string) ?? 'p', points })
     }
     case 'fork':
-      return phrase(locale, 'fork', {
+      return phrase(locale, voix === 'toi' ? 'fork' : 'fork.subie', {
         ...variables,
         p: (m.detail?.piece as string) ?? 'n',
         n: Number(m.detail?.targetCount ?? 2),
@@ -1064,8 +1084,17 @@ function phraseDuMotif(id: MotifId, m: DetectedMotif, ctx: ExplainContext): stri
       const vers = m.detail?.to
       return phrase(locale, id, { p: vers === 'n' || vers === 'r' ? vers : 'b' })
     }
+    case 'exposedKing':
+      return phrase(locale, voix === 'toi' ? id : 'exposedKing.subi', variables)
+    // Un fou gêné profite au camp d'en face : la phrase parle de son propriétaire.
+    case 'badBishop':
+    case 'wrongBishop':
+      return phrase(locale, `${id}.${voix === 'toi' ? 'lui' : 'toi'}`, variables)
     case 'development':
-      return phrase(locale, id, { n: m.squares.length, cases: squares(m) })
+      return phrase(locale, voix === 'toi' ? 'development.adverse' : id, {
+        n: m.squares.length,
+        cases: squares(m),
+      })
     case 'xRayAttack':
       return phrase(locale, id, { cases: m.squares.join(' – ') })
     default:

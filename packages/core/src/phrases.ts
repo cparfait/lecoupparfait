@@ -79,7 +79,9 @@ export const CLES_DE_PHRASE = [
   'hangingPiece.toi',
   'hangingPiece.lui',
   'hangingPiece.gain',
+  'hangingPiece.perte',
   'fork',
+  'fork.subie',
   'pin.absolu',
   'pin',
   'skewer',
@@ -118,9 +120,11 @@ export const CLES_DE_PHRASE = [
   'semiOpenFile',
   'seventhRank',
   'exposedKing',
+  'exposedKing.subi',
   'kingSafety.toi',
   'kingSafety.lui',
   'development',
+  'development.adverse',
   'centreControl.toi',
   'centreControl.lui',
   'oppositeCastling',
@@ -259,6 +263,10 @@ const ANGLAIS: Partial<Record<CleDePhrase, string>> = {
   et: ' and ',
   ou: ' or ',
   'hangingPiece.lui': 'Their {p|nu} on {c} is left undefended: {points} to be won.',
+  'hangingPiece.perte': 'Your {p|nu} on {c} is under attack: {points} at stake.',
+  'exposedKing.subi': 'Your king on {c} is exposed. Get it to safety before you attack.',
+  'development.adverse':
+    'Your opponent still has {n} pieces on their starting squares ({cases}). Open the game before they come out.',
   'roque.petit.lui':
     'Their king tucks away on the kingside behind its pawns, and the rook joins the game through the centre.',
   'roque.grand.lui':

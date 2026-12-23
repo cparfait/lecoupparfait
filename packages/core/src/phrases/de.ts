@@ -91,7 +91,9 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       '{p|Gegner} auf {c} ist nicht ausreichend gedeckt und geht verloren: {points} zu holen.',
     'hangingPiece.gain': '{p|Gegner} auf {c} hängt: {points} zu holen.',
+    'hangingPiece.perte': '{p|Dein} auf {c} ist in Gefahr: Es geht um {points}.',
     fork: 'Gabel: {p|der} auf {c} greift {n} Figuren auf einmal an ({cases}). Der Gegner kann nicht alles retten.',
+    'fork.subie': 'Gabel: {p|der} auf {c} greift {n} Figuren auf einmal an ({cases}).',
     'pin.absolu':
       'Absolute Fesselung: {p|der} auf {c} steht vor dem eigenen König auf {d} und kann überhaupt nicht mehr ziehen. Ein ideales Angriffsziel.',
     pin: 'Fesselung: {p|der} auf {c} kann nicht wegziehen, ohne {x} preiszugeben.',
@@ -155,11 +157,15 @@ export const table: TableDePhrases = {
       'Turm auf der siebten Reihe, auf {c}: Er räumt Bauern ab und hält den König auf der Grundreihe fest.',
     exposedKing:
       'Der gegnerische König auf {c} steht ungeschützt. Jetzt lohnt es sich, Figuren zu ihm zu bringen, statt Material zu zählen.',
+    'exposedKing.subi':
+      'Dein König auf {c} steht ungeschützt. Bring ihn in Sicherheit, bevor du angreifst.',
     'kingSafety.toi': 'Dein König steht sicher: Du kannst unbesorgt an den Flügeln spielen.',
     'kingSafety.lui':
       'Der gegnerische König steht sicher: Ein direkter Angriff auf ihn wird teuer.',
     development:
       '{n} Figuren stehen noch auf ihren Ausgangsfeldern ({cases}). Entwickle sie, bevor du angreifst.',
+    'development.adverse':
+      'Beim Gegner stehen noch {n} Figuren auf ihrem Ausgangsfeld ({cases}). Öffne das Spiel, bevor sie herauskommen.',
     'centreControl.toi':
       'Du beherrschst das Zentrum: Deine Figuren haben mehr Felder als die gegnerischen.',
     'centreControl.lui':

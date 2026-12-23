@@ -72,7 +72,9 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       '{p|Nu} przeciwnika na {c} nie ma wystarczającej obrony i padnie, a to {points} do zdobycia.',
     'hangingPiece.gain': '{p|Nu} przeciwnika na {c} wisi: {points} do zdobycia.',
+    'hangingPiece.perte': '{p|Twoj} na {c} jest w niebezpieczeństwie: {points} do stracenia.',
     fork: 'Widełki: {p|nu} na {c} atakuje kilka figur naraz ({cases}). Przeciwnik nie uratuje wszystkiego.',
+    'fork.subie': 'Widełki: {p|nu} na {c} atakuje kilka figur naraz ({cases}).',
     'pin.absolu':
       'Związanie absolutne: {p|nu} na {c} jest {p|zwiazany}, bo dalej stoi własny król na {d}. Ruch jest niemożliwy, więc można spokojnie atakować.',
     pin: 'Związanie: {p|nu} na {c} nie może odejść, bo odda {x}.',
@@ -129,11 +131,14 @@ export const table: TableDePhrases = {
     seventhRank: 'Wieża na siódmej linii, na {c}: zbiera piony i zamyka króla na ostatniej linii.',
     exposedKing:
       'Król przeciwnika na {c} jest odsłonięty. Pora prowadzić figury w jego stronę, zamiast liczyć materiał.',
+    'exposedKing.subi': 'Twój król na {c} jest odsłonięty. Zabezpiecz go, zanim zaczniesz atak.',
     'kingSafety.toi': 'Twój król jest bezpieczny: możesz śmiało grać na skrzydłach.',
     'kingSafety.lui':
       'Król przeciwnika jest bezpieczny: bezpośredni atak na niego będzie kosztował.',
     development:
       'Figury wciąż na polach początkowych: {n} ({cases}). Wyprowadź je, zanim zaatakujesz.',
+    'development.adverse':
+      'Figury przeciwnika na polach wyjściowych: {n} ({cases}). Otwórz grę, zanim wyjdą.',
     'centreControl.toi': 'Panujesz w centrum: twoje figury mają więcej pól niż figury przeciwnika.',
     'centreControl.lui': 'Przeciwnik panuje w centrum: jego figury mają więcej pól niż twoje.',
     oppositeCastling:

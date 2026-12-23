@@ -101,7 +101,9 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       '{p|Suo} in {c} resta senza difesa sufficiente: cadrà, e sono {points} da guadagnare.',
     'hangingPiece.gain': '{p|Suo} in {c} è in presa: {points} da guadagnare.',
+    'hangingPiece.perte': '{p|Tuo} in {c} è in pericolo: {points} in gioco.',
     fork: 'Forchetta: {p|il} in {c} attacca {n} pezzi in un colpo ({cases}). L’avversario non può salvare tutto.',
+    'fork.subie': 'Forchetta: {p|il} in {c} attacca {n} pezzi in un colpo ({cases}).',
     'pin.absolu':
       'Inchiodatura assoluta: {p|il} in {c} è {p|inchiodato} davanti al proprio re in {d}. Non può più muoversi, lo si può attaccare con calma.',
     pin: 'Inchiodatura: {p|il} in {c} non può spostarsi senza cedere {x}.',
@@ -163,11 +165,15 @@ export const table: TableDePhrases = {
       'Torre in settima, in {c}: fa strage di pedoni e chiude il re sull’ultima traversa.',
     exposedKing:
       'Il re avversario in {c} è scoperto. È il momento di portare pezzi verso di lui, più che di contare il materiale.',
+    'exposedKing.subi':
+      'Il tuo re in {c} è scoperto. Mettilo al sicuro prima di lanciare un attacco.',
     'kingSafety.toi': 'Il tuo re è ben protetto: puoi giocare sulle ali senza paura.',
     'kingSafety.lui':
       'Il re avversario è ben protetto: un attacco diretto contro di lui costerà caro.',
     development:
       'Restano {n} pezzi sulla casa di partenza ({cases}). Falli uscire prima di lanciare un attacco.',
+    'development.adverse':
+      'L’avversario ha ancora {n} pezzi nella casa di partenza ({cases}). Apri il gioco prima che escano.',
     'centreControl.toi': 'Domini il centro: i tuoi pezzi hanno più case di quelli avversari.',
     'centreControl.lui':
       'Il tuo avversario domina il centro: i suoi pezzi hanno più case dei tuoi.',

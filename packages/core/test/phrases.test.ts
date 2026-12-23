@@ -18,9 +18,11 @@ import {
   enregistrerPhrases,
   explainMove,
   localiseSan,
+  motifCopy,
   phrase,
   pourquoiCeCoup,
   type Locale,
+  type MotifId,
   type MoveQuality,
   type TableDePhrases,
 } from '../src/index.ts'
@@ -123,7 +125,7 @@ describe('les tables de phrases', () => {
           assert.ok(table.formes[minuscule], `${langue} ${cle} réclame la forme ${forme}`)
         }
         // « {n} pièces » se passe de nombre là où le pluriel en dépendrait.
-        if (cle === 'fork') continue
+        if (cle.startsWith('fork')) continue
         assert.equal(trous(modele), trous(reference.phrases[cle]), `${langue} ${cle}`)
       }
     }
@@ -180,5 +182,43 @@ describe('les tables de phrases', () => {
       phrase('ru', 'hangingPiece.gain', { p: 'r', c: 'a1', points: 5 }),
       'Ладья соперника на a1 под боем: можно выиграть 5 очков материала.',
     )
+  })
+
+  it('ne se trompent pas de camp', () => {
+    // Tour noire en e8, roi blanc à découvert : le lecteur est tour à tour
+    // celui à qui le motif profite et celui à qui il nuit.
+    const board = new Chess('4r1k1/5ppp/8/8/8/2N5/5PPP/4K3 w - - 0 1')
+    const dire = (locale: Locale, id: MotifId, lecteur: 'w' | 'b', detail = {}) =>
+      motifCopy(id, locale)!.sentence(
+        { id, side: 'b', squares: ['c3', 'e1', 'g1'], weight: 1, detail },
+        { board, locale, mover: 'b', lecteur, san: 'Rxc3', quality: 'good' },
+      )
+    const prise = { piece: 'n', gain: 300 }
+    assert.match(dire('fr', 'hangingPiece', 'b', prise), /^Le cavalier adverse/)
+    assert.match(dire('fr', 'hangingPiece', 'w', prise), /^Ton cavalier en c3 est en danger/)
+    assert.match(dire('en', 'hangingPiece', 'w', prise), /^Your knight on c3/)
+    assert.match(dire('fr', 'fork', 'b'), /tout sauver/)
+    assert.doesNotMatch(dire('fr', 'fork', 'w'), /tout sauver/)
+    assert.match(dire('fr', 'exposedKing', 'w'), /^Ton roi/)
+    assert.match(dire('en', 'exposedKing', 'w'), /^Your king/)
+    // Le mauvais fou est celui du camp d'en face.
+    assert.match(dire('fr', 'badBishop', 'w'), /tes pions/)
+    assert.match(dire('fr', 'badBishop', 'b'), /ses pions/)
+    assert.match(dire('en', 'badBishop', 'w'), /your pawns/)
+    assert.match(dire('es', 'badBishop', 'w'), /tus peones/)
+    assert.match(dire('fr', 'wrongBishop', 'w'), /ton fou/)
+    assert.match(dire('fr', 'development', 'w'), /^Il te reste/)
+    assert.match(dire('fr', 'development', 'b'), /^L'adversaire/)
+    for (const langue of LANGUES_A_TABLE) {
+      for (const id of [
+        'hangingPiece',
+        'fork',
+        'exposedKing',
+        'badBishop',
+        'development',
+      ] as const) {
+        assert.notEqual(dire(langue, id, 'w', prise), dire(langue, id, 'b', prise), langue + id)
+      }
+    }
   })
 })

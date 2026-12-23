@@ -69,7 +69,9 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       '{p|Rival} em {c} fica sem defesa suficiente: vai cair, e são {points} a ganhar.',
     'hangingPiece.gain': '{p|Rival} em {c} está sem defesa: {points} a ganhar.',
+    'hangingPiece.perte': '{p|Seu} em {c} está em perigo: {points} em jogo.',
     fork: 'Garfo: {p|o} em {c} ataca {n} peças de uma vez ({cases}). O adversário não consegue salvar tudo.',
+    'fork.subie': 'Garfo: {p|o} em {c} ataca {n} peças de uma vez ({cases}).',
     'pin.absolu':
       'Cravada absoluta: {p|o} em {c} está {p|cravado} na frente do próprio rei em {d}. Não pode mais se mover, dá para atacar com calma.',
     pin: 'Cravada: {p|o} em {c} não pode sair sem entregar {x}.',
@@ -128,11 +130,14 @@ export const table: TableDePhrases = {
     seventhRank: 'Torre na sétima, em {c}: ela varre os peões e prende o rei na última fileira.',
     exposedKing:
       'O rei adversário em {c} está exposto. É hora de levar peças até ele, mais do que de contar material.',
+    'exposedKing.subi': 'Seu rei em {c} está exposto. Proteja o rei antes de lançar um ataque.',
     'kingSafety.toi': 'Seu rei está bem protegido: você pode jogar nas alas sem medo.',
     'kingSafety.lui':
       'O rei adversário está bem protegido: um ataque direto contra ele vai custar caro.',
     development:
       'Ainda há {n} peças na casa inicial ({cases}). Tire-as de lá antes de lançar um ataque.',
+    'development.adverse':
+      'O adversário ainda tem {n} peças na casa inicial ({cases}). Abra o jogo antes que elas saiam.',
     'centreControl.toi': 'Você domina o centro: suas peças têm mais casas que as do adversário.',
     'centreControl.lui':
       'Seu adversário domina o centro: as peças dele têm mais casas que as suas.',

@@ -49,7 +49,9 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       'Su {p|nu} en {c} se queda sin defensa suficiente: caerá, y son {points} menos.',
     'hangingPiece.gain': '{p|El} rival en {c} está sin defensa: {points} por ganar.',
+    'hangingPiece.perte': 'Tu {p|nu} en {c} está en peligro: {points} en juego.',
     fork: 'Horquilla: {p|el} en {c} ataca {n} piezas de golpe ({cases}). El rival no puede salvarlo todo.',
+    'fork.subie': 'Horquilla: {p|el} en {c} ataca {n} piezas de golpe ({cases}).',
     'pin.absolu':
       'Clavada absoluta: {p|el} en {c} está {p|clavado} delante de su rey en {d}. No puede moverse en absoluto, así que se puede atacar con calma.',
     pin: 'Clavada: {p|el} en {c} no puede apartarse sin entregar {x}.',
@@ -109,11 +111,15 @@ export const table: TableDePhrases = {
       'Torre en la séptima, en {c}: barre los peones y encierra al rey en su última fila.',
     exposedKing:
       'El rey rival en {c} está al descubierto. Es el momento de llevar piezas hacia él, más que de contar el material.',
+    'exposedKing.subi':
+      'Tu rey en {c} está al descubierto. Ponlo a salvo antes de lanzar un ataque.',
     'kingSafety.toi': 'Tu rey está bien resguardado: puedes jugar en los flancos sin miedo.',
     'kingSafety.lui':
       'El rey rival está bien resguardado: un ataque directo contra él saldrá caro.',
     development:
       'Quedan {n} piezas en su casilla inicial ({cases}). Sácalas antes de lanzar un ataque.',
+    'development.adverse':
+      'Al rival le quedan {n} piezas en su casilla inicial ({cases}). Abre el juego antes de que salgan.',
     'centreControl.toi': 'Dominas el centro: tus piezas tienen más casillas que las del rival.',
     'centreControl.lui': 'Tu rival domina el centro: sus piezas tienen más casillas que las tuyas.',
     oppositeCastling:

@@ -46,9 +46,11 @@ export const table: TableDePhrases = {
     'hangingPiece.lui':
       '{p|Rivaal} op {c} is onvoldoende gedekt en gaat verloren: {points} te winnen.',
     'hangingPiece.gain': '{p|Rivaal} op {c} hangt: {points} te winnen.',
+    'hangingPiece.perte': 'Je {p|nu} op {c} is in gevaar: er staan {points} op het spel.',
     fork: 'Vork: {p|de} op {c} valt {n} stukken tegelijk aan ({cases}). Je tegenstander kan niet alles redden.',
+    'fork.subie': 'Vork: {p|de} op {c} valt {n} stukken tegelijk aan ({cases}).',
     'pin.absolu':
-      'Absolute penning: {p|de} op {c} staat vast voor de eigen koning op {d} en kan helemaal niet meer weg. Je kunt rustig aanvallen.',
+      'Absolute penning: {p|de} op {c} staat vast voor de eigen koning op {d} en kan helemaal niet meer weg. Een ideaal doelwit.',
     pin: 'Penning: {p|de} op {c} kan niet opzij zonder {x} weg te geven.',
     skewer: 'Röntgenaanval: {p|de} op {c} moet weg en laat daarmee {x} vallen.',
     'discoveredAttack.echec':
@@ -106,10 +108,13 @@ export const table: TableDePhrases = {
     seventhRank: 'Toren op de zevende rij, op {c}: hij ruimt pionnen op en sluit de koning op.',
     exposedKing:
       'De vijandelijke koning op {c} staat bloot. Nu is het tijd om stukken naar hem toe te brengen, niet om materiaal te tellen.',
+    'exposedKing.subi': 'Je koning op {c} staat bloot. Breng hem in veiligheid voordat je aanvalt.',
     'kingSafety.toi': 'Je koning staat veilig: je kunt zonder zorgen op de vleugels spelen.',
     'kingSafety.lui': 'De vijandelijke koning staat veilig: een directe aanval op hem wordt duur.',
     development:
       'Er staan nog {n} stukken op hun beginveld ({cases}). Breng ze eruit voor je aanvalt.',
+    'development.adverse':
+      'Je tegenstander heeft nog {n} stukken op hun beginveld ({cases}). Open het spel voordat ze eruit komen.',
     'centreControl.toi':
       'Je beheerst het centrum: je stukken hebben meer velden dan die van je tegenstander.',
     'centreControl.lui':

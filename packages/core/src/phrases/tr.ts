@@ -43,7 +43,9 @@ export const table: TableDePhrases = {
       '{c} karesindeki {p|senin} yeterince korunmuyor: alınacak ve {points} kaybedeceksin.',
     'hangingPiece.lui': '{c} karesindeki {p|rakip} yeterince korunmuyor: {points} kazanılabilir.',
     'hangingPiece.gain': '{c} karesindeki {p|rakip} asılı: {points} kazanılabilir.',
+    'hangingPiece.perte': '{c} karesindeki {p|senin} tehlikede: {points} kaybedebilirsin.',
     fork: 'Çatal: {c} karesindeki {p|nu} aynı anda {n} taşı tehdit ediyor ({cases}). Rakip hepsini kurtaramaz.',
+    'fork.subie': 'Çatal: {c} karesindeki {p|nu} aynı anda {n} taşı tehdit ediyor ({cases}).',
     'pin.absolu':
       'Mutlak açmaz: {c} karesindeki {p|nu}, {d} karesindeki kendi şahının önünde kilitli. Hiç oynayamaz, rahatça saldırılabilir.',
     pin: 'Açmaz: {c} karesindeki {p|nu} çekilirse {x} kaptırır.',
@@ -101,10 +103,13 @@ export const table: TableDePhrases = {
       'Kale yedinci yatayda, {c} karesinde: piyonları toplar ve şahı son yataya kapatır.',
     exposedKing:
       '{c} karesindeki rakip şah açıkta. Malzeme saymak yerine ona doğru taş getirme zamanı.',
+    'exposedKing.subi': '{c} karesindeki şahın açıkta. Saldırıya geçmeden önce onu güvene al.',
     'kingSafety.toi': 'Şahın güvende: kanatlarda korkmadan oynayabilirsin.',
     'kingSafety.lui': 'Rakip şah güvende: ona doğrudan saldırmak pahalıya patlar.',
     development:
       '{n} taş hâlâ başlangıç karesinde ({cases}). Saldırıya geçmeden önce onları çıkar.',
+    'development.adverse':
+      'Rakibin {n} taşı hâlâ başlangıç karesinde ({cases}). Onlar çıkmadan oyunu aç.',
     'centreControl.toi': 'Merkez sende: taşlarının rakibinkinden daha çok karesi var.',
     'centreControl.lui': 'Merkez rakibinde: onun taşlarının seninkilerden daha çok karesi var.',
     oppositeCastling:
