@@ -4565,6 +4565,559 @@ export const sv: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Ta centrum med en bonde.',
+      pourquoi:
+        'En bonde i centrum tar terräng, öppnar linjer för dina pjäser och ger dem dubbelt så många rutor som vid brädets kant.',
+      sauf: 'Öppningarna som kontrollerar centrum på avstånd, som kungsindiskt och sicilianskt, ger bort det med flit för att sedan slå till mot det.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Få ut springarna före löparna.',
+      pourquoi:
+        'I de flesta öppningar har en springare bara en bra ruta, en löpare tre eller fyra. Spela först det du vet och spara valet till senare.',
+      sauf: 'Systemen där löparen går ut först är byggda just för det: London, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Flytta inte samma pjäs två gånger utan skäl.',
+      pourquoi:
+        'Varje förlorat drag är ett bortskänkt drag. Åtta pjäser på åtta drag är att nå mittspelet med hela armén.',
+      sauf: 'Om motståndarens drag angriper pjäsen och reträtt är det minst dåliga, backa.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rockera tidigt, och åt rätt håll.',
+      pourquoi:
+        'En kung i centrum är målet för varje linje som öppnas. Rockaden sätter kungen i säkerhet och tornet i arbete på ett enda drag.',
+      sauf: 'När motståndaren redan har rockerat åt andra hållet och bonderacet är igång kan kungen stå kvar i centrum för att inte bli en måltavla.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Ta inte ut damen för tidigt.',
+      pourquoi:
+        'Hon är värd nio poäng: allt som angriper henne vinner ett tempo. En dam som går ut i drag tre ägnar de tio följande åt att fly.',
+      sauf: 'Några öppningar tar ut henne direkt och räknar med det, som skandinaviskt, där hon slår sig ner på a5 med en plan.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Skjut inte fram kantbönderna innan du har utvecklat.',
+      pourquoi:
+        'En bonde som går fram kommer inte tillbaka, och den lämnar rutor efter sig som ingen längre kan försvara.',
+      sauf: 'En klar vinst i tid eller terräng är värd draget: h3 mot en bindning, a4 för att stoppa motståndarens expansion.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Koppla ihop tornen.',
+      pourquoi:
+        'När inget står mellan dem är utvecklingen klar: signalen att du kan börja spela för vinst.',
+      sauf: 'Nästan inget. Det är listans mest pålitliga princip.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Jaga inte matt i fyra drag.',
+      pourquoi:
+        'Skolmatten och dess släktingar förlorar mot alla som kan dem, och du hamnar tre tempon efter i utvecklingen.',
+      sauf: 'Du måste ändå kunna dem för att avvärja dem: därför finns kapitlet ”Matter i öppningen”.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Förbättra din sämsta pjäs.',
+      pourquoi:
+        'När ingen plan syns ger frågan ”vilken av mina pjäser gör minst nytta?” dig alltid en.',
+      sauf: 'Finns det taktik går den först: ingen plan väger upp en pjäs som kunde ha vunnits.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Torn hör hemma på öppna linjer.',
+      pourquoi:
+        'Ett torn är värt sina fem poäng bara om det ser långt. På en stängd linje stirrar det på sin egen bonde.',
+      sauf: 'En halvöppen linje med en svag motståndarbonde är bättre än en öppen linje som inte leder någonstans.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Angrip på den sida där du har mest utrymme.',
+      pourquoi:
+        'Utrymme räknas i framskjutna bönder. Att angripa där det är trångt är att gå med två pjäser mot fyra.',
+      sauf: 'En blottad motståndarkung motiverar angrepp var som helst, även en mot tre.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Säkra centrum innan du angriper på en flygel.',
+      pourquoi:
+        'Ett flygelangrepp vederläggs av ett drag i centrum: linjerna öppnas där din kung står, och angreppet hinner inte fram.',
+      sauf: 'Vid rockad åt olika håll är kapplöpningen igång, och då ersätter temporäkningen principen.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Byt inte utan att veta vad som blir kvar.',
+      pourquoi:
+        'Varje byte förenklar, och förenkling gynnar den som har mer material. Är det motståndaren så får du betala.',
+      sauf: 'Att byta bort pjäsen som angriper din kung är nästan alltid bra, även när du står sämre.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Två svagheter är bättre än en.',
+      pourquoi:
+        'En ställning faller nästan aldrig på en enda svag punkt: skapa en till i andra änden, så hinner försvaret inte med båda.',
+      sauf: 'Räcker den första svagheten för att vinna material nu, leta inte efter den andra.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Se på motståndarens elakaste drag innan du spelar.',
+      pourquoi:
+        'Kortversionen av checklistan. Att granska ett enda drag, det mest aggressiva, utesluter nästan alla bortsättningar.',
+      sauf: 'Inget. Den här principen har inga undantag.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Förenkla när du har vunnit material.',
+      pourquoi:
+        'En extra pjäs på ett tomt bräde avgör partiet; samma pjäs i en komplicerad ställning går förlorad på ett drag.',
+      sauf: 'Förenkla inte till ett slutspel som är remi av naturen: löpare av fel färg, isolerad bonde på a- eller h-linjen.',
+    },
+    'active-ton-roi': {
+      regle: 'Aktivera kungen.',
+      pourquoi:
+        'Utan damer blir kungen en stark och fri pjäs. Den som låter honom stå kvar spelar med en pjäs mindre.',
+      sauf: 'Så länge damerna eller två torn var finns kvar är kungen en måltavla.',
+    },
+    'la-tour-se-place': {
+      regle: 'Tornet hör hemma bakom fribonden.',
+      pourquoi:
+        'Bakifrån får tornet mer utrymme när bonden går fram, vare sig den är din eller motståndarens. Framifrån trängs det tillbaka.',
+      sauf: 'På sjunde raden är ett torn som äter bönder ofta bättre än regeln.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Skapa en fribonde på den sida där du har majoritet.',
+      pourquoi:
+        'Två bönder mot en ger med tvång en fribonde. Det är slutspelets mest mekaniska plan.',
+      sauf: 'Ligger din majoritet på motståndarkungens sida ger den bara en fribonde som han stoppar direkt.',
+    },
+    'prends-l-opposition': {
+      regle: 'Ta oppositionen.',
+      pourquoi:
+        'I bondeslutspel vinner den som tvingar den andra att vika undan. Oppositionen låter dig veta det i förväg.',
+      sauf: 'Ställningar med många bönder avgörs först genom att räkna tempon; oppositionen avgör bara de enkla fallen.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Räkna innan du springer.',
+      pourquoi:
+        'Kvadratregeln, eller enkel räkning: på fem sekunder vet du om kungen hinner ifatt bonden. Det är säkrare än all intuition.',
+      sauf: 'Bönder som står i vägen för varandra förstör kvadraten: då måste du räkna på riktigt.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Ha inte bråttom.',
+      pourquoi:
+        'Ett vunnet slutspel vinns genom att förbättra ställningen drag för drag. Brådska är den främsta orsaken till remi i vunna ställningar.',
+      sauf: 'Femtiodragsregeln finns: om inget händer måste en bonde förr eller senare skjutas fram.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Leta efter patt när du förlorar.',
+      pourquoi:
+        'Det är livlinan för den som ligger under, och den fungerar bäst när motståndaren tror sig ha vunnit.',
+      sauf: 'Spela inte på patt om ställningen fortfarande går att hålla: en trolig remi byter man inte mot en mirakulös.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Byt pjäser, inte bönder.',
+      pourquoi:
+        'Med en extra bonde för varje pjäsbyte dig närmare vinsten, medan varje bondebyte för dig längre bort.',
+      sauf: 'Precis tvärtom när du har en bonde mindre: byt bönder och behåll pjäserna.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'En springare vill ha en utpost.',
+      pourquoi:
+        'En framskjuten ruta som ingen bonde kan angripa och som din egen försvarar: springaren som slår sig ner där går inte därifrån.',
+      sauf: 'En utpost som inte ser något viktigt är bara en vacker ruta.',
+    },
+    'un-fou-veut-des': {
+      regle: 'En löpare vill ha öppna diagonaler.',
+      pourquoi:
+        'Att ställa den kostar inget, att öppna vägen kostar allt: man flyttar bönderna, inte löparen.',
+      sauf: 'En löpare kan stå bakom sina bönder och stötta dem tills ställningen öppnas.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Löparparet gillar öppna ställningar.',
+      pourquoi:
+        'Tillsammans täcker de båda färgerna: fördelen är ungefär en halv bonde, och ju öppnare ställning, desto mer.',
+      sauf: 'I en låst ställning är en bra springare värd mer än två löpare som inte ser något.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Skapa inga bondesvagheter utan kompensation.',
+      pourquoi:
+        'En isolerad, dubblerad eller eftersläpande bonde är en ständig måltavla: den rör sig inte längre och måste vaktas.',
+      sauf: 'Den isolerade bonden ger terräng och rutor i mittspelet. Den är en slutspelsbrist som betalas med aktivitet.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Svaga rutor ska tas, inte ångras.',
+      pourquoi:
+        'En ruta som ingen motståndarbonde längre försvarar ska besättas med en pjäs, inte beundras.',
+      sauf: 'Att besätta en svag ruta med din enda aktiva pjäs kan göra även den passiv.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Förebygg innan du går framåt.',
+      pourquoi:
+        'Profylax: att se vad motståndaren vill och göra det omöjligt. Det är den förmågan som skiljer 1900 från 2200.',
+      sauf: 'Den som bara förebygger får inget gjort. Du behöver en egen plan också.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'En skyddad fribonde är en varaktig fördel.',
+      pourquoi:
+        'Den kan inte tas, den måste vaktas, och den binder en motståndarpjäs resten av partiet.',
+      sauf: 'Ensam vinner den inget: du behöver en andra svaghet på ett annat ställe.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'En linje tas med två torn.',
+      pourquoi:
+        'Det första tornet besätter, det andra dubblerar. Så blir en öppen linje ett intrång på sjunde raden.',
+      sauf: 'Om motståndaren kontrollerar ingångsrutan ger dubbleringen inget förrän du har utmanat den.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Bönder går inte baklänges.',
+      pourquoi:
+        'Varje framstöt är slutgiltig. Därför berättar bondestrukturen mer om resten av partiet än pjäsernas placering.',
+      sauf: 'Inget. Det är en spelregel, inte en princip.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Blockera motståndarens fribonde, helst med en springare.',
+      pourquoi:
+        'En blockerad bonde blir inte dam, och springaren som blockerar behåller hela sin aktivitet, till skillnad från ett torn.',
+      sauf: 'Kan du vinna den i stället för att blockera, vinn den.',
+    },
+    'un-roi-expose-change': {
+      regle: 'En blottad kung ändrar alla kalkyler.',
+      pourquoi:
+        'Mot en kung utan skydd räknas materialet mindre än antalet pjäser som siktar på honom. Det är enda läget där man offrar på känsla.',
+      sauf: 'En blottad men väl försvarad kung klarar sig utmärkt: räkna angripare och försvarare innan du ger bort något.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Rockad åt olika håll kräver bönder, inte pjäser.',
+      pourquoi:
+        'När båda angriper på sin egen flygel går bönderna fram utan att försvaga din egen kung. Den snabbaste vinner.',
+      sauf: 'Är deras angrepp snabbare än ditt måste du försvara dig, och det räknas drag för drag.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Byt bort löparen som försvarar den rutfärg du angriper.',
+      pourquoi:
+        'Tar du bort försvararen av de mörka rutorna runt kungen blir alla dina pjäser på mörka rutor plötsligt användbara.',
+      sauf: 'Inte om det kostar två tempon och angreppet är en kapplöpning.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'När du inte vet vad du ska göra, titta på bönderna.',
+      pourquoi:
+        'Strukturen säger var du ska angripa, på vilken sida utrymmet finns och vilket slutspel som väntar. Den svarar när inget annat gör det.',
+      sauf: 'Inget. Det är reservprincipen, och den finns just för när de andra tystnar.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Italienskt parti',
+      alias: 'italienskt parti, italienskt, italiensk, giuoco piano',
+      idee: 'Den mest direkta utveckling som finns: bonde i centrum, springare, löpare, och löparen ser på f7, den svagaste rutan så länge den svarta kungen inte har rockerat.',
+      structure:
+        'Bönderna e4 mot e5, ett symmetriskt centrum som är stängt tills någon spelar d4 eller d5. Allt avgörs när det centrumet öppnas.',
+      planBlancs:
+        'Rockera, sedan c3 och d4 för att bygga ett stort bondecentrum. Går det inte, den långsamma varianten: d3, Sbd2, Sf1-g3 och ett bondeangrepp på kungsflygeln.',
+      planNoirs:
+        'Samma sak spegelvänt, c6 och d5, eller ...Sf6 mot tvåspringarspelet, som är skarpare.',
+      piege:
+        'Spela aldrig Dh5 i hopp om skolmatt: svart försvarar sig medan de utvecklar, och du lägger tre drag på att få hem damen.',
+    },
+    espagnole: {
+      nom: 'Spanskt parti',
+      alias: 'spanskt parti, spanskt, spansk, ruy lopez',
+      idee: 'Angrip försvararen i stället för bonden: löparen på b5 tar inte e5, den oskadliggör springaren som vaktar den.',
+      structure:
+        'Centrum e4 mot e5, som vit ofta stänger igen med d3 och c3. Partierna går länge utan ett enda bondebyte.',
+      planBlancs:
+        'c3, d3, Sbd2, sedan springarmanövern till f1 och g3 eller e3. Man grupperar om långsamt och angriper sedan på kungsflygeln.',
+      planNoirs:
+        'a6 för att jaga löparen, sedan d6, Le7, 0-0 och framstöten ...b5 som tar terräng på damflygeln.',
+      piege:
+        'Noaks ark: efter a6, b5 och c4 stänger de svarta bönderna in den vita löparen på b3 och vinner den rakt av.',
+    },
+    'deux-cavaliers': {
+      nom: 'Tvåspringarspelet',
+      alias: 'tvåspringarspelet, tvåspringarspel, fegatello',
+      idee: 'Svart struntar i hotet mot f7 och utvecklar. Det är en satsning på beräkning: ställningen blir skarp direkt.',
+      structure:
+        'Ett centrum som öppnas så fort d4 eller d5 kommer. I de tio första dragen betyder bönder mindre än tid.',
+      planBlancs:
+        'Sg5 för att slå mot f7 genast, eller det lugna d4. Det första leder till Fegatello, det andra till ett vanligt parti.',
+      planNoirs:
+        'Efter Sg5 är svaret d5, och framför allt ska du inte slå tillbaka på d5 med springaren.',
+      piege:
+        'Fegatello: 4.Sg5 d5 5.exd5 Sxd5 förlorar mot 6.Sxf7 Kxf7 7.Df3+. Rätt drag är 5…Sa5, som jagar löparen och behåller allt.',
+    },
+    ecossaise: {
+      nom: 'Skotskt parti',
+      alias: 'skotskt parti, skotskt, skotsk',
+      idee: 'Öppna centrum i tredje draget, innan svart har hunnit installera sig. Inget att lära utantill: pjäserna går till självklara rutor.',
+      structure:
+        'Centrum öppnas genast. En vit och en svart bonde byts på d4, och två läger med fria pjäser återstår.',
+      planBlancs:
+        'Slå tillbaka på d4 med springaren, utveckla sedan snabbt och besätt de öppna linjerna. Ställningarna är enkla och fällorna få.',
+      planNoirs:
+        '...Lc5 eller ...Sf6 för att angripa springaren på d4 och få samma fria utveckling.',
+      piege:
+        'Efter 4…Lc5, spela inte Sxc6 på ren reflex: svart slår tillbaka med dxc6 och löparen på c5 blir mycket stark på diagonalen.',
+    },
+    'gambit-roi': {
+      nom: 'Kungsgambit',
+      alias: 'kungsgambit, kungsgambiten',
+      idee: 'Ge en bonde för att ta hela centrum och öppna f-linjen mot den svarta kungen. Den mest romantiska öppningen och den mest riskabla.',
+      structure:
+        'Öppen f-linje för vit, en extra bonde för svart, och diagonalen e1-h4 farligt blottad.',
+      planBlancs: 'Sf3, d4, Lc4 och angrepp längs f-linjen innan svart säkrar sin extra bonde.',
+      planNoirs:
+        'Ge tillbaka bonden i rätt ögonblick och sikta på den vita kungen: rutan g3 och diagonalen mot e1 är de svaga punkterna.',
+      piege:
+        'Efter 2.f4 exf4, spela inte 3.Sf3 g5 4.h4 utan att veta vart ditt torn ska: h-linjen öppnas åt båda håll.',
+    },
+    petroff: {
+      nom: 'Ryskt parti',
+      alias: 'ryskt parti, petrovs försvar, petrov',
+      idee: 'Svara på ett angrepp med ett symmetriskt angrepp. Den mest solida öppningen mot 1.e4, och den som ger flest remier.',
+      structure:
+        'Ofta byts centrumbönderna och ställningen blir nästan symmetrisk, där minsta fördel spelas ut på en enda linje.',
+      planBlancs:
+        'Sxe5 och sedan d4, eller det lugna Sc3. Fördelen är minimal och tar lång tid att arbeta med.',
+      planNoirs:
+        'Efter 3.Sxe5, spela d6 för att jaga springaren innan du tar på e4. Aldrig 3…Sxe4 direkt.',
+      piege:
+        '3.Sxe5 Sxe4 förlorar material på 4.De2: den svarta springaren är angripen och e-linjen vänds mot den.',
+    },
+    philidor: {
+      nom: 'Philidors försvar',
+      alias: 'philidors försvar, philidor',
+      idee: 'Håll e5 med en bonde i stället för en pjäs. Solitt och medvetet passivt: senare behövs en aktiv plan.',
+      structure:
+        'Svarta bönder på e5 och d6 stänger in löparen på f8. Vit har mer terräng utan att betala något.',
+      planBlancs:
+        'd4 för att öppna, Sc3, Lc4, och utnyttja terrängen medan svart ordnar med sin löpare.',
+      planNoirs:
+        'Sf6, Le7, 0-0, sök sedan ...c6 och ...d5 för att bryta dig fri. Utan den framstöten förblir ställningen trång.',
+      piege:
+        'Légals matt: efter 3…d6 4.Lc4 Lg4 5.h3 Lh5 tillåter slaget på springaren på f3 matt i tre. Bind inte en springare du inte kan hålla.',
+    },
+    sicilienne: {
+      nom: 'Sicilianskt försvar',
+      alias: 'sicilianskt försvar, sicilianskt, siciliansk, sicilianskan',
+      idee: 'Säg nej till symmetrin redan i första draget. Svart byter en flygelbonde mot en centrumbonde och får c-linjen.',
+      structure:
+        'Efter bytet på d4 har vit en bonde på e4 och d-linjen, svart en öppen c-linje och majoritet i centrum.',
+      planBlancs:
+        'Angrip på kungsflygeln: f4, g4, och ofta lång rockad för att skicka fram bönderna. Kapplöpningen är öppningens tema.',
+      planNoirs:
+        'C-linjen mot den vita kungen, framstöten ...b5 och en springare på c4 eller d4. Räkna tempona innan du försvarar dig.',
+      piege:
+        'Ta inte bonden på b2 med damen utan att räkna: hon fångas ofta, och vit får angreppet för en bonde.',
+    },
+    najdorf: {
+      nom: 'Siciliansk Najdorf',
+      alias: 'najdorf',
+      idee: 'Draget a6 före allt annat: det tar ifrån de vita pjäserna rutan b5 och förbereder ...b5 och ...e5 utan eftergifter.',
+      structure:
+        'Öppet centrum, svarta bönder på d6 och e6 eller e5, och ett bestående hål på d5 som vit siktar på.',
+      planBlancs:
+        'Le3, f3, Dd2, lång rockad, sedan g4 och h4. Eller det klassiska Lg5, som angriper genast.',
+      planNoirs:
+        '...e5 eller ...e6, ...b5 och motangreppet längs c-linjen. Rutan d5 försvaras med pjäser, inte med bönder.',
+      piege:
+        'Engelska angreppet kommer fort: låter du g4 och h4 komma utan att göra något faller din rockerade kung på tio drag.',
+    },
+    francaise: {
+      nom: 'Franskt försvar',
+      alias: 'franskt försvar, franskt, fransk, franskan',
+      idee: 'Förbered ...d5 för att slå mot e4 i nästa drag, med en känd nackdel: löparen på c8 förblir instängd länge.',
+      structure:
+        'Bondekedjan e6-d5 mot e4-d4, ofta låst efter e5. Vit har terräng på kungsflygeln, svart har c-linjen och basen d4 att angripa.',
+      planBlancs: 'e5 för att stänga, angrip sedan kungen: f4, Sf3 och pjäserna mot h5 och g5.',
+      planNoirs:
+        'Slå mot kedjans bas med ...c5, och hitta en ruta åt löparen på c8: b7 efter ...b6, eller a6.',
+      piege:
+        'Efter 2.d4 d5 3.Sc3 Sf6 4.e5, lämna inte springaren på f6 utan ruta: den hamnar på d7 och svarts spel kvävs.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kann',
+      alias: 'caro-kann, caro kann, caro-kanns försvar',
+      idee: 'Franskan utan dess brist: du förbereder ...d5 med c6-bonden i stället för e6, och löparen på c8 behåller sin diagonal.',
+      structure:
+        'Ofta en svart bonde på d5 som byts mot e4, en sund struktur och inga svagheter. Slutspelen är bra för svart.',
+      planBlancs:
+        'Avancemang betyder e5 och framstöten c4; avbyte betyder exd5 och kamp om terrängen. Spela snabbt i båda fallen, så att svart inte hinner befästa sig.',
+      planNoirs:
+        'Få ut löparen på c8 till f5 eller g4 innan du spelar e6, utveckla rent och sikta på slutspelet.',
+      piege:
+        'Efter 2.d4 d5 3.exd5 cxd5 4.Ld3, svara inte Lg4: löparen jagas av f3 och du förlorar det tempo du nyss vann.',
+    },
+    scandinave: {
+      nom: 'Skandinaviskt',
+      alias: 'skandinaviskt, skandinaviskt försvar, skandinavisk',
+      idee: 'Byt centrumbonden direkt, till priset av en tidig damutflykt som du accepterar. Det enklaste försvaret att lära sig mot 1.e4.',
+      structure:
+        'En vit bonde på d4, ingen svart bonde i centrum och en aktiv svart dam på a5 eller d6.',
+      planBlancs:
+        'Sc3 för att vinna ett tempo på damen, sedan d4, Sf3, Lc4 och rockad: snabbare utveckling är hela fördelen.',
+      planNoirs:
+        'Damen till a5 eller d6, där hon inte längre jagas, sedan Sf6, c6, Lf5, e6 och rockad. Planen är densamma i varje parti.',
+      piege:
+        'Damen tillbaka till d8 efter 3.Sc3 skänker bort två tempon. Och går hon till a5, se upp för Ld2 följt av Sd5.',
+    },
+    pirc: {
+      nom: 'Pirc',
+      alias: 'pirc, pircs försvar, pirc-försvar',
+      idee: 'Låt vit ta hela centrum och slå sedan mot det med ...e5 eller ...c5 när det blivit för stort att hålla.',
+      structure:
+        'Ett stort vitt centrum på e4-d4, en svart löpare på g7 längs långa diagonalen och en solid svart kung.',
+      planBlancs:
+        'f4 och österrikiska angreppet, eller det lugna Le2 och 0-0. Att hålla centrum är den enda skyldigheten.',
+      planNoirs:
+        'Lg7, 0-0, sedan ...c5 eller ...e5 beroende på vad vit har spelat. Löparen på g7 måste till slut se d4.',
+      piege:
+        'Glömmer du att slå mot centrum spelar vit e5, och din löpare på g7 stirrar på sin egen springare till slutet.',
+    },
+    alekhine: {
+      nom: 'Aljechins försvar',
+      alias: 'aljechins försvar, aljechin',
+      idee: 'Provocera fram e5 så att den vita bonden går dit där den måste försvaras, och stör den sedan med ...d6.',
+      structure:
+        'Mycket framskjutna vita bönder, ofta e5 och d4 eller till och med c4: mycket terräng, och lika många punkter att hålla.',
+      planBlancs:
+        'Fyrbondevarianten, e5, d4, c4, f4, om du gillar risk; annars Sf3, Le2 och ett lugnt terrängspel.',
+      planNoirs:
+        '...d6 för att angripa e5, byt, och utnyttja rutorna som de vita bönderna lämnat bakom sig.',
+      piege:
+        'Den svarta springaren jagas tre gånger i rad i början: räkna dess reträttrutor noga innan du skickar iväg den.',
+    },
+    'gambit-dame': {
+      nom: 'Damgambit',
+      alias: 'damgambit, damgambiten',
+      idee: 'Det är ingen riktig gambit: tar svart på c4 får vit tillbaka bonden när som helst med e3 eller Da4.',
+      structure:
+        'Spänning i centrum mellan c4 och d5. Allt beror på vem som tar först, och med vad.',
+      planBlancs:
+        'Sc3, Sf3, Lg5, e3: du utvecklar, behåller spänningen, och minoritetsangreppet på damflygeln kommer senare.',
+      planNoirs: 'Håll d5 med e6 eller c6, eller ta på c4 och ge tillbaka centrum mot utveckling.',
+      piege:
+        'Elefantfällan: efter Lg5 Sbd7 förlorar slaget Sxd5 en pjäs på Sxd5 Lxd8 Lb4+. Ta inte en ”bunden” bonde som inte är bunden.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Antagen damgambit',
+      alias: 'antagen damgambit, antagna damgambiten',
+      idee: 'Ge tillbaka centrum direkt för att vinna tid och placera pjäserna. Svart kan inte behålla bonden, och det är inte heller meningen.',
+      structure:
+        'Vita bönder på e3-d4 mot en svart någonstans på c-linjen; vit har ett rörligt centrum, svart c-linjen.',
+      planBlancs:
+        'e3 eller e4, slå tillbaka på c4 och skjut d4-d5 i rätt ögonblick. Den isolerade bonden som uppstår är ett vapen, ingen brist.',
+      planNoirs:
+        '...e6, ...c5 och ...Sc6 för att angripa d4. Löparen på c8 går ut innan den stängs in.',
+      piege:
+        'Försök inte behålla bonden på c4 med ...b5: vit spelar a4 och din struktur på damflygeln rasar.',
+    },
+    slave: {
+      nom: 'Slaviskt försvar',
+      alias: 'slaviskt försvar, slaviskt, slavisk',
+      idee: 'Försvara d5 med c6 i stället för e6: löparen på c8 behåller sin väg ut, och det är hela skillnaden mot den vanliga damgambiten.',
+      structure:
+        'Mycket solida bönder på c6 och d5. Svart har inga svagheter, men inte heller något spel förrän ...dxc4 eller ...e6 har spelats.',
+      planBlancs: 'Sf3, Sc3, e3, sedan Ld3 och 0-0; därefter söker du e4 för att öppna centrum.',
+      planNoirs:
+        '...dxc4 följt av ...Lf5 eller ...b5, eller den långsamma planen ...e6, ...Sbd7 och senare ...dxc4.',
+      piege:
+        'Avbytesfällan: efter 3…c6 4.cxd5 cxd5 är ställningen helt symmetrisk och ger vit ingenting. Byt så bara om du vill ha remi.',
+    },
+    londres: {
+      nom: 'Londonsystemet',
+      alias: 'londonsystemet, londonsystem, london',
+      idee: 'Få ut löparen innan du spelar e3, så att den inte stängs in. Ett system: samma sex drag vad svart än spelar.',
+      structure:
+        'Vita bönder på d4 och e3, en svart på d5, stängt centrum. Partiet spelas på rutan e5 och på kungsflygeln.',
+      planBlancs:
+        'e3, Ld3, Sbd2, c3, sedan Se5 och ett långsamt angrepp mot den svarta kungen. Inget att lära utantill, allt att förstå.',
+      planNoirs:
+        'Kämpa om e5 med ...Sbd7 och ...c5, eller byt löparen på f4 med ...Ld6. När den är borta förlorar systemet sin udd.',
+      piege:
+        'Spela inte Ld3 innan löparen på c8 har gått ut: svart svarar Lf5 och byter bort din bästa angripare.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimzoindiskt försvar',
+      alias: 'nimzoindiskt försvar, nimzoindiskt, nimzoindisk, nimzo',
+      idee: 'Bind springaren på c3 för att stoppa e4. Svart byter en löpare mot en springare och får kontroll över de ljusa rutorna.',
+      structure:
+        'Ofta dubbla vita c-bönder efter ...Lxc3: en svaghet mot löparparet. Hela partiet börjar med det bytet.',
+      planBlancs:
+        'a3 för att tvinga fram bytet, eller Dc2 för att undvika det. Sedan e4 till varje pris, och löparparet i en öppen ställning.',
+      planNoirs:
+        'Hindra e4 så länge som möjligt, lås de dubbla c-bönderna och spela ...c5, ...d6, ...Sc6.',
+      piege:
+        'Ge inte bort löparen på b4 för inget: går den utan att ha provocerat a3 eller dubblerat bönderna har svart förlorat löparparet gratis.',
+    },
+    'est-indienne': {
+      nom: 'Kungsindiskt försvar',
+      alias: 'kungsindiskt försvar, kungsindiskt, kungsindisk',
+      idee: 'Låt vit ta hela centrum, rockera bakom löparen på g7 och spräng sedan alltihop med ...e5.',
+      structure:
+        'Ett stort vitt centrum, en bondekedja och en strid mellan flyglarna: vit på damflygeln, svart på kungsflygeln.',
+      planBlancs:
+        'e4, Le2, 0-0, sedan d5 och framstöten c5 på damflygeln. Håll centrum och oroa dig inte för tidigt för svarts angrepp.',
+      planNoirs:
+        '...e5, sedan ...f5, ...g4 och bönderna mot den vita kungen. Den skarpaste öppningen mot 1.d4.',
+      piege:
+        'Stängs centrum med d5 och du inte har spelat ...f5 saknar angreppet ammunition: kapplöpningen är förlorad innan den börjat.',
+    },
+    grunfeld: {
+      nom: 'Grünfelds försvar',
+      alias: 'grünfelds försvar, grünfeld, grunfeld',
+      idee: 'Slå mot centrum redan före rockaden. Svart ger upp centrum för att angripa det med pjäser: den hypermoderna öppningen framför andra.',
+      structure:
+        'Ett stort vitt bondecentrum på c3-d4-e4 mot löparen på g7 och bönderna ...c5. Allt hänger på hur solitt det centrumet är.',
+      planBlancs: 'Bygg e4-d4-c3 och gå framåt: håller centrum så krossar det. Le3, Sf3, Le2, 0-0.',
+      planNoirs: '...Lg7, ...c5, ...Sc6 och tryck mot d4. Hela partiet handlar om löparen på g7.',
+      piege:
+        'Ta inte bonden på d4 med damen för tidigt: vit vinner två tempon och din kung har inte rockerat än.',
+    },
+    catalane: {
+      nom: 'Katalansk öppning',
+      alias: 'katalansk öppning, katalanskt, katalansk',
+      idee: 'En löpare på g2 som ser på d5 tvärs över hela brädet. Långsamt tryck utan risk, och mycket svårt att möta utan plan.',
+      structure:
+        'En vit bonde på d4, en svart på d5 som ofta byts på c4, och en öppen lång vit diagonal.',
+      planBlancs:
+        'Lg2, 0-0, Dc2 eller Da4 för att återta c4, sedan e4 eller tryck längs c-linjen och mot d5.',
+      planNoirs:
+        'Håll c4 med ...b5 och ...Lb7, eller ge tillbaka bonden och spela ...c5 för att öppna din egen löpares diagonal.',
+      piege:
+        'Att ge tillbaka bonden på c4 utan att få ...c5 i utbyte lämnar svart helt utan spel i tjugo drag.',
+    },
+    hollandaise: {
+      nom: 'Holländskt försvar',
+      alias: 'holländskt försvar, holländskt, holländsk',
+      idee: 'Spela för ...e5 från första draget och få ett angrepp på kungsflygeln. Priset är känt: rutan e6 och diagonalen mot kungen försvagas.',
+      structure:
+        'Svarta bönder på f5 och e6 eller g6, stängt centrum och en f-linje som tjänar båda sidor.',
+      planBlancs:
+        'g3 och Lg2 för att utnyttja de ljusa rutorna, eller Stauntongambiten e4 för att öppna genast.',
+      planNoirs:
+        '...Sf6, ...e6, ...Le7, 0-0, sedan ...De8 och ...e5. Framstöten e5 är hela meningen med öppningen.',
+      piege:
+        'Se upp för Dh5+ och löparen på g5 i de första dragen: hålet på e6 och diagonalen h5-e8 är första dragets svaghet.',
+    },
+    anglaise: {
+      nom: 'Engelsk öppning',
+      alias: 'engelsk öppning, engelskt parti, engelskt, engelsk',
+      idee: 'En omvänd siciliansk med ett extra tempo. Du får d5 under kontroll utan att binda en enda centrumbonde.',
+      structure:
+        'Mycket föränderlig: den går över i nästan allt. Det är dess styrka, och skälet till att den spelas som system snarare än som teori.',
+      planBlancs:
+        'Sc3, g3, Lg2, Sf3, 0-0, sedan framstöten d4 eller b4 beroende på vad svart har byggt.',
+      planNoirs:
+        '...e5 för symmetri, ...Sf6 och ...e6 för att gå över i damgambiten, eller ...c5 för en strid på damflygeln.',
+      piege:
+        'Spela inte d4 för tidigt: att gå över i damgambiten tar bort poängen med öppningen och för dig in i den teori den skulle undvika.',
+    },
+    reti: {
+      nom: 'Rétis öppning',
+      alias: 'rétis öppning, réti, reti',
+      idee: 'Angrip bonden på d5 på avstånd, utan att ställa en enda bonde i centrum. Centrum tas med pjäser, inte med bönder.',
+      structure:
+        'Ingen vit bonde i centrum från början, en löpare på g2 och ett varaktigt tryck mot d5 och c6.',
+      planBlancs:
+        'g3, Lg2, 0-0, b3 och Lb2: två löpare på de långa diagonalerna, sedan d4 eller e4 när ställningen är mogen.',
+      planNoirs:
+        'Håll d5 med ...c6 och ...e6, eller ta på c4 och spela ...Lf5 för att få ut löparen innan du stänger.',
+      piege:
+        'Att ta på c4 och försöka behålla bonden kostar damflygeln: vit spelar a4 och den svarta strukturen faller isär.',
+    },
+  },
+
   lecons: {
     bases: {
       valeurs: {

@@ -4438,6 +4438,538 @@ export const vi: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Chiếm trung tâm bằng một tốt.',
+      pourquoi:
+        'Tốt ở trung tâm chiếm không gian, mở đường cho các quân và cho chúng nhiều ô gấp đôi so với quân ở mép bàn cờ.',
+      sauf: 'Những khai cuộc kiểm soát trung tâm từ xa, như Ấn Độ cánh vua, Sicilia, cố ý nhường nó để sau đó phản công.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Đưa mã ra trước tượng.',
+      pourquoi:
+        'Trong hầu hết khai cuộc, mã chỉ có một ô tốt, tượng có ba bốn ô. Đi trước điều đã rõ, để dành lựa chọn cho sau.',
+      sauf: 'Những hệ thống đưa tượng ra trước được dựng nên đúng vì điều đó: London, fianchetto.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Đừng đi cùng một quân hai lần mà không có lý do.',
+      pourquoi:
+        'Mỗi nước mất là một nước tặng cho đối thủ. Phát triển tám quân trong tám nước là vào trung cuộc với cả đội quân.',
+      sauf: 'Nếu một nước của đối thủ tấn công quân đó và lùi là ít hại nhất, hãy lùi.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Nhập thành sớm, và đúng cánh.',
+      pourquoi:
+        'Vua ở giữa là mục tiêu của mọi đường được mở. Nhập thành đưa vua vào chỗ an toàn và cho xe làm việc chỉ trong một nước.',
+      sauf: 'Khi đối thủ đã nhập thành ở cánh kia và cuộc đua tốt đã bắt đầu, vua có thể ở lại giữa để không tạo mục tiêu.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Đừng đưa hậu ra quá sớm.',
+      pourquoi:
+        'Hậu đáng giá chín điểm: quân nào tấn công nó cũng được nhịp. Hậu ra ở nước thứ ba sẽ mất mười nước sau để chạy.',
+      sauf: 'Vài khai cuộc đưa hậu ra ngay và chấp nhận điều đó, như Scandinavia, nơi hậu đứng ở a5 với kế hoạch rõ ràng.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Đừng đẩy tốt biên trước khi phát triển xong.',
+      pourquoi: 'Tốt đã tiến không quay lại, và để lại phía sau những ô không ai còn bảo vệ.',
+      sauf: 'Được thời gian hay không gian rõ ràng thì đáng một nước: h3 để ngăn ghim, a4 để chặn đối thủ mở rộng.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Nối hai xe.',
+      pourquoi:
+        'Khi giữa chúng không còn gì, việc phát triển đã xong: đó là tín hiệu bạn có thể bắt đầu chơi để thắng.',
+      sauf: 'Gần như không có. Đây là nguyên tắc đáng tin nhất trong danh sách.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Đừng tìm chiếu hết trong bốn nước.',
+      pourquoi:
+        'Chiếu hết học trò và họ hàng của nó thua bất kỳ ai biết chúng, và bạn chậm ba nhịp phát triển.',
+      sauf: 'Vẫn phải biết để chống đỡ: chương “Chiếu hết trong khai cuộc” có mặt vì thế.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Cải thiện quân tệ nhất của bạn.',
+      pourquoi:
+        'Khi không thấy kế hoạch nào, câu hỏi “quân nào của tôi làm việc ít nhất?” lần nào cũng cho ra một kế hoạch.',
+      sauf: 'Nếu có đòn chiến thuật thì nó đi trước: không kế hoạch nào bù được một quân thắng được mà bỏ lại trên bàn.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Xe thuộc về các cột mở.',
+      pourquoi:
+        'Xe chỉ đáng năm điểm khi nó nhìn được xa. Trên cột đóng, nó chỉ nhìn tốt của mình.',
+      sauf: 'Cột nửa mở có tốt yếu của đối thủ tốt hơn cột mở chẳng dẫn đến đâu.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Tấn công ở phía bạn có nhiều không gian hơn.',
+      pourquoi:
+        'Không gian được tính bằng những tốt đã tiến. Tấn công nơi chật chội là đem hai quân đánh bốn quân.',
+      sauf: 'Vua đối phương hở cho phép tấn công ở bất cứ đâu, kể cả một chọi ba.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Trước khi tấn công ở cánh, hãy giữ vững trung tâm.',
+      pourquoi:
+        'Đòn tấn công cánh bị bác bỏ bằng một nước ở trung tâm: đường mở ngay chỗ vua bạn, và đòn tấn công không kịp đến.',
+      sauf: 'Khi hai bên nhập thành khác cánh, cuộc đua bắt đầu và đếm nhịp thay cho nguyên tắc.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Đừng đổi quân khi chưa biết còn lại gì.',
+      pourquoi:
+        'Mỗi lần đổi là đơn giản hóa, và đơn giản hóa có lợi cho bên hơn quân. Nếu đó là đối thủ, bạn chịu thiệt.',
+      sauf: 'Đổi để loại quân đang tấn công vua mình hầu như luôn tốt, kể cả khi đang kém hơn.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Hai điểm yếu hơn một.',
+      pourquoi:
+        'Một thế cờ hiếm khi sụp đổ vì một điểm yếu duy nhất: tạo điểm thứ hai ở đầu kia, và bên thủ không lo nổi cả hai.',
+      sauf: 'Nếu điểm yếu đầu tiên đủ để thắng quân ngay, đừng tìm điểm thứ hai.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Nhìn nước hiểm nhất của đối thủ trước khi đi.',
+      pourquoi:
+        'Đây là bản rút gọn của danh sách kiểm tra. Chỉ xét một nước, nước hung hãn nhất của họ, đã loại gần hết sai lầm nặng.',
+      sauf: 'Không có. Nguyên tắc này không có ngoại lệ.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'Khi đã hơn quân, hãy đơn giản hóa.',
+      pourquoi:
+        'Hơn một quân trên bàn cờ trống là quyết định ván cờ; vẫn quân đó ở thế phức tạp có thể mất trong một nước.',
+      sauf: 'Đừng đơn giản hóa vào tàn cuộc vốn hòa: tượng sai màu, tốt cô lập ở cột a hoặc h.',
+    },
+    'active-ton-roi': {
+      regle: 'Cho vua hoạt động.',
+      pourquoi:
+        'Không còn hậu, vua trở thành quân mạnh và tự do. Ai để vua ở phía sau là chơi thiếu một quân.',
+      sauf: 'Chừng nào còn hậu hoặc mỗi bên còn hai xe, vua vẫn là mục tiêu.',
+    },
+    'la-tour-se-place': {
+      regle: 'Xe đứng sau tốt thông.',
+      pourquoi:
+        'Ở phía sau, xe càng rộng đường khi tốt tiến, dù là tốt của bạn hay của đối thủ. Ở phía trước, nó bị đẩy lùi.',
+      sauf: 'Ở hàng bảy, xe ăn tốt thường tốt hơn là theo quy tắc.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Tạo tốt thông ở phía bạn có đa số.',
+      pourquoi:
+        'Hai tốt chống một chắc chắn sinh ra tốt thông. Đó là kế hoạch máy móc nhất của tàn cuộc.',
+      sauf: 'Nếu đa số của bạn ở phía vua đối phương, nó chỉ tạo ra một tốt thông bị chặn ngay tại chỗ.',
+    },
+    'prends-l-opposition': {
+      regle: 'Giành thế đối vua.',
+      pourquoi:
+        'Trong tàn cuộc vua và tốt, ai buộc bên kia nhường đường thì thắng. Thế đối vua cho bạn biết trước điều đó.',
+      sauf: 'Thế cờ nhiều tốt quyết định trước hết bằng cách đếm nhịp; đối vua chỉ giải quyết những trường hợp đơn giản.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Đếm trước khi chạy.',
+      pourquoi:
+        'Quy tắc hình vuông, hoặc một phép đếm đơn giản: trong năm giây bạn biết vua có đuổi kịp tốt không. Đáng tin hơn mọi trực giác.',
+      sauf: 'Các tốt cản nhau làm hỏng hình vuông: khi đó phải tính thật.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Đừng vội.',
+      pourquoi:
+        'Tàn cuộc thắng được thắng bằng cách cải thiện thế cờ từng nước một. Vội vàng là nguyên nhân số một khiến thế thắng thành hòa.',
+      sauf: 'Có luật năm mươi nước: nếu không gì thay đổi, sớm muộn cũng phải đẩy một tốt.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Tìm hết nước đi khi đang thua.',
+      pourquoi:
+        'Đó là phao cứu sinh của bên đang kém, và càng hiệu quả khi đối thủ tưởng mình đã thắng.',
+      sauf: 'Đừng đánh cho hết nước đi mà bỏ một thế còn giữ được: không ai đổi một ván hòa khả thi lấy một ván hòa thần kỳ.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Đổi quân, đừng đổi tốt.',
+      pourquoi:
+        'Khi hơn một tốt, mỗi lần đổi quân đưa bạn gần chiến thắng hơn; mỗi lần đổi tốt đưa bạn ra xa.',
+      sauf: 'Hoàn toàn ngược lại khi kém một tốt: đổi tốt và giữ quân.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Mã muốn có tiền đồn.',
+      pourquoi:
+        'Một ô phía trước mà không tốt nào tấn công được, lại được tốt của bạn bảo vệ: mã đứng đó sẽ không rời đi.',
+      sauf: 'Tiền đồn không nhìn vào điều gì quan trọng chỉ là một ô đẹp.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Tượng muốn các đường chéo mở.',
+      pourquoi: 'Đặt tượng không tốn gì, khai thông cho nó mới tốn: ta đi tốt, không đi tượng.',
+      sauf: 'Tượng có thể ở sau tốt để giữ chúng, cho đến khi thế cờ mở ra.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Cặp tượng thích thế mở.',
+      pourquoi:
+        'Cùng nhau chúng phủ cả hai màu ô: lợi thế chừng nửa tốt, và thế càng mở thì càng lớn.',
+      sauf: 'Ở thế bị khóa, một mã tốt đáng giá hơn hai tượng chẳng thấy gì.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Đừng tạo điểm yếu tốt mà không được bù lại.',
+      pourquoi:
+        'Tốt cô lập, tốt chồng hay tốt lạc hậu là mục tiêu vĩnh viễn: nó không đi được nữa và phải có người canh.',
+      sauf: 'Tốt cô lập cho không gian và các ô ở trung cuộc. Đó là khuyết điểm của tàn cuộc, trả bằng sự năng động.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Ô yếu là để chiếm, không phải để tiếc.',
+      pourquoi:
+        'Ô mà không tốt đối phương nào còn bảo vệ thì phải chiếm bằng một quân, đừng ngắm nó.',
+      sauf: 'Chiếm ô yếu bằng quân năng động duy nhất có thể khiến chính quân đó thành thụ động.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Ngăn chặn trước khi tiến lên.',
+      pourquoi:
+        'Phòng ngừa: thấy điều đối thủ muốn làm và khiến nó không thể xảy ra. Đó là kỹ năng phân biệt 1900 với 2200.',
+      sauf: 'Ngăn chặn quá nhiều thì chẳng làm được gì. Bạn cũng cần kế hoạch của riêng mình.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Tốt thông được bảo vệ là lợi thế lâu dài.',
+      pourquoi:
+        'Nó không bị bắt được, phải bị canh chừng, và giữ chân một quân đối phương đến hết ván.',
+      sauf: 'Một mình nó không thắng: bạn cần điểm yếu thứ hai ở nơi khác.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Chiếm cột bằng hai xe.',
+      pourquoi:
+        'Xe thứ nhất chiếm, xe thứ hai chồng lên. Nhờ vậy cột mở biến thành đường xâm nhập hàng bảy.',
+      sauf: 'Nếu đối thủ kiểm soát ô xâm nhập, chồng xe vô ích chừng nào bạn chưa tranh được ô đó.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Tốt không đi lùi.',
+      pourquoi:
+        'Mỗi lần đẩy là vĩnh viễn. Vì thế cấu trúc tốt kể về phần còn lại của ván cờ rõ hơn vị trí các quân.',
+      sauf: 'Không có. Đây là luật chơi, không phải nguyên tắc.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Chặn tốt thông của đối thủ, tốt nhất là bằng mã.',
+      pourquoi:
+        'Tốt bị chặn không phong hậu được nữa, và mã chặn nó vẫn giữ trọn sự năng động, khác với xe.',
+      sauf: 'Nếu bắt được nó thay vì chỉ chặn, hãy bắt.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Vua hở thay đổi mọi tính toán.',
+      pourquoi:
+        'Trước một vua không nơi trú, quân số kém quan trọng hơn số quân đang nhắm vào nó. Đây là lúc duy nhất thí quân theo trực giác.',
+      sauf: 'Vua hở nhưng được thủ tốt vẫn trụ rất vững: đếm quân công và quân thủ trước khi cho đi thứ gì.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Nhập thành khác cánh cần tốt, không cần quân.',
+      pourquoi:
+        'Khi mỗi bên tấn công ở cánh của mình, tốt tiến lên mà không làm yếu vua mình. Ai nhanh hơn thì thắng.',
+      sauf: 'Nếu đòn của họ nhanh hơn của bạn, phải phòng thủ, và điều đó được tính từng nước một.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Đổi tượng đang giữ màu ô mà bạn tấn công.',
+      pourquoi:
+        'Loại quân bảo vệ các ô tối quanh vua khiến mọi quân đi ô tối của bạn bỗng trở nên hữu ích.',
+      sauf: 'Đừng trả giá hai nhịp nếu cuộc tấn công là một cuộc đua.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Khi không biết làm gì, hãy nhìn các tốt.',
+      pourquoi:
+        'Cấu trúc cho biết nên tấn công ở đâu, không gian ở phía nào và tàn cuộc nào đang chờ. Nó trả lời khi mọi thứ khác im lặng.',
+      sauf: 'Không có. Đây là nguyên tắc dự phòng, có mặt đúng cho lúc các nguyên tắc khác im tiếng.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Khai cuộc Ý',
+      alias: 'khai cuộc ý, ván cờ ý, giuoco piano',
+      idee: 'Cách phát triển trực tiếp nhất: tốt ở trung tâm, mã, tượng, và tượng nhìn vào f7, ô yếu nhất chừng nào vua đen chưa nhập thành.',
+      structure:
+        'Tốt e4 chống e5, một trung tâm đối xứng đóng kín cho đến khi có người đi d4 hoặc d5. Mọi thứ được quyết định lúc trung tâm ấy mở ra.',
+      planBlancs:
+        'Nhập thành, rồi c3 và d4 để dựng một trung tâm tốt lớn. Nếu không được thì đi chậm: d3, Nbd2, Nf1-g3 và tấn công bằng tốt ở cánh vua.',
+      planNoirs:
+        'Cùng việc đó như soi gương, c6 và d5, hoặc ...Nf6 để sang phòng thủ Hai Mã, sắc bén hơn.',
+      piege:
+        'Đừng bao giờ đi Qh5 để mong chiếu hết học trò: Đen vừa đỡ vừa phát triển, còn bạn mất ba nước để đưa hậu về.',
+    },
+    espagnole: {
+      nom: 'Khai cuộc Tây Ban Nha',
+      alias: 'khai cuộc tây ban nha, tây ban nha, ruy lopez',
+      idee: 'Tấn công quân bảo vệ thay vì tấn công tốt: tượng ở b5 không bắt e5, nó vô hiệu hóa con mã đang giữ ô ấy.',
+      structure:
+        'Trung tâm e4 chống e5, thường được Trắng đóng lại bằng d3 và c3. Những ván này kéo dài mà không đổi tốt nào.',
+      planBlancs:
+        'c3, d3, Nbd2, rồi đưa mã về f1 và đến g3 hoặc e3. Bạn sắp xếp lại từ từ, sau đó mới tấn công cánh vua.',
+      planNoirs: 'a6 để đuổi tượng, rồi d6, Be7, 0-0, và đẩy ...b5 để giành không gian ở cánh hậu.',
+      piege: 'Con thuyền Noah: sau a6, b5 và c4, các tốt đen nhốt tượng trắng ở b3 và bắt trọn nó.',
+    },
+    'deux-cavaliers': {
+      nom: 'Phòng thủ Hai Mã',
+      alias: 'phòng thủ hai mã, hai mã, fegatello, fried liver',
+      idee: 'Đen phớt lờ đe dọa vào f7 và phát triển quân. Đây là canh bạc về tính toán: thế cờ sắc bén ngay lập tức.',
+      structure:
+        'Trung tâm mở ngay khi có d4 hoặc d5. Trong mười nước đầu, tốt kém quan trọng hơn thời gian.',
+      planBlancs:
+        'Ng5 để đánh ngay vào f7, hoặc d4 êm ả. Cách đầu dẫn đến Fegatello, cách sau dẫn đến một ván bình thường.',
+      planNoirs: 'Sau Ng5, câu trả lời là d5, và nhất là đừng bắt lại ở d5 bằng mã.',
+      piege:
+        'Fegatello: 4.Ng5 d5 5.exd5 Nxd5 thua vì 6.Nxf7 Kxf7 7.Qf3+. Nước đúng là 5…Na5, đuổi tượng và giữ được mọi thứ.',
+    },
+    ecossaise: {
+      nom: 'Khai cuộc Scotland',
+      alias: 'khai cuộc scotland, scotland, scotch',
+      idee: 'Mở trung tâm ngay nước thứ ba, trước khi Đen ổn định. Không phải học thuộc gì: các quân ra những ô hiển nhiên.',
+      structure:
+        'Trung tâm mở ngay. Tốt trắng và tốt đen đổi nhau ở d4, còn lại hai phe với các quân tự do.',
+      planBlancs:
+        'Bắt lại ở d4 bằng mã, rồi phát triển nhanh và chiếm các cột mở. Thế cờ đơn giản, ít bẫy.',
+      planNoirs: '...Bc5 hoặc ...Nf6 để tấn công mã ở d4 và cũng phát triển tự do như vậy.',
+      piege:
+        'Sau 4…Bc5, đừng đi Nxc6 theo phản xạ: Đen bắt lại bằng dxc6 và tượng ở c5 trở nên rất mạnh trên đường chéo.',
+    },
+    'gambit-roi': {
+      nom: 'Gambit Vua',
+      alias: 'gambit vua',
+      idee: 'Cho một tốt để chiếm cả trung tâm và mở cột f về phía vua đen. Khai cuộc lãng mạn nhất và mạo hiểm nhất.',
+      structure: 'Cột f mở cho Trắng, Đen hơn một tốt, và đường chéo e1-h4 trống trải nguy hiểm.',
+      planBlancs: 'Nf3, d4, Bc4 rồi tấn công theo cột f trước khi Đen củng cố tốt hơn của mình.',
+      planNoirs:
+        'Trả lại tốt đúng lúc và nhắm vào vua trắng: ô g3 và đường chéo đến e1 là những điểm yếu.',
+      piege:
+        'Sau 2.f4 exf4, đừng đi 3.Nf3 g5 4.h4 khi chưa biết xe của mình đi đâu: cột h mở cho cả hai bên.',
+    },
+    petroff: {
+      nom: 'Phòng thủ Petrov',
+      alias: 'phòng thủ petrov, petrov, phòng thủ nga',
+      idee: 'Đáp lại đòn tấn công bằng một đòn đối xứng. Khai cuộc vững nhất chống 1.e4, và cũng dẫn đến nhiều ván hòa nhất.',
+      structure:
+        'Thường đổi các tốt trung tâm và ra thế gần như đối xứng, nơi lợi thế nhỏ nhất được chơi trên một cột duy nhất.',
+      planBlancs:
+        'Nxe5 rồi d4, hoặc Nc3 êm ả. Lợi thế rất nhỏ và phải mất nhiều thời gian để khai thác.',
+      planNoirs: 'Sau 3.Nxe5, đi d6 để đuổi mã trước khi bắt ở e4. Đừng bao giờ 3…Nxe4 ngay.',
+      piege: '3.Nxe5 Nxe4 mất quân vì 4.Qe2: mã đen bị tấn công và cột e quay lại chống nó.',
+    },
+    philidor: {
+      nom: 'Phòng thủ Philidor',
+      alias: 'phòng thủ philidor, philidor',
+      idee: 'Giữ e5 bằng tốt thay vì bằng quân. Vững và cố ý thụ động: sau này sẽ cần một kế hoạch năng động.',
+      structure:
+        'Tốt đen ở e5 và d6 nhốt tượng f8. Trắng có nhiều không gian hơn mà không phải trả gì.',
+      planBlancs: 'd4 để mở, Nc3, Bc4, và tận dụng không gian trong lúc Đen lo cho tượng của mình.',
+      planNoirs:
+        'Nf6, Be7, 0-0, rồi tìm ...c6 và ...d5 để giải phóng. Không có nước đẩy ấy, thế cờ vẫn chật chội.',
+      piege:
+        'Chiếu hết Légal: sau 3…d6 4.Bc4 Bg4 5.h3 Bh5, bắt mã ở f3 là để đối phương chiếu hết trong ba nước. Đừng ghim con mã bạn không giữ nổi.',
+    },
+    sicilienne: {
+      nom: 'Phòng thủ Sicilia',
+      alias: 'phòng thủ sicilia, sicilia',
+      idee: 'Từ chối sự đối xứng ngay nước đầu. Đen đổi một tốt cánh lấy một tốt trung tâm và có cột c.',
+      structure:
+        'Sau khi đổi ở d4, Trắng có tốt e4 và cột d; Đen có cột c mở và đa số ở trung tâm.',
+      planBlancs:
+        'Tấn công cánh vua: f4, g4, và thường nhập thành dài để tung các tốt. Cuộc đua là chủ đề của khai cuộc này.',
+      planNoirs:
+        'Cột c về phía vua trắng, nước đẩy ...b5, và một mã ở c4 hoặc d4. Đếm nhịp trước khi phòng thủ.',
+      piege:
+        'Đừng lấy tốt b2 bằng hậu mà không tính: hậu hay bị nhốt, và Trắng đổi một tốt lấy cả đòn tấn công.',
+    },
+    najdorf: {
+      nom: 'Sicilia Najdorf',
+      alias: 'najdorf',
+      idee: 'Nước a6 trước mọi thứ: nó lấy đi ô b5 của các quân trắng và chuẩn bị ...b5 và ...e5 mà không nhượng bộ gì.',
+      structure:
+        'Trung tâm mở, tốt đen ở d6 và e6 hoặc e5, và một lỗ hổng vĩnh viễn ở d5 mà Trắng nhắm tới.',
+      planBlancs: 'Be3, f3, Qd2, nhập thành dài, rồi g4 và h4. Hoặc Bg5 cổ điển, tấn công ngay.',
+      planNoirs:
+        '...e5 hoặc ...e6, ...b5, và phản công theo cột c. Ô d5 được giữ bằng quân, không bằng tốt.',
+      piege:
+        'Đòn tấn công Anh đến nhanh: nếu để g4 và h4 đi tới mà không làm gì, vua đã nhập thành sẽ sụp sau mười nước.',
+    },
+    francaise: {
+      nom: 'Phòng thủ Pháp',
+      alias: 'phòng thủ pháp',
+      idee: 'Chuẩn bị ...d5 để đánh vào e4 ở nước sau, chấp nhận một nhược điểm ai cũng biết: tượng c8 bị nhốt rất lâu.',
+      structure:
+        'Chuỗi tốt e6-d5 chống e4-d4, thường bị khóa sau e5. Trắng có không gian cánh vua, Đen có cột c và chân chuỗi d4 để tấn công.',
+      planBlancs: 'e5 để đóng, rồi tấn công vua: f4, Nf3, và các quân hướng về h5 và g5.',
+      planNoirs: 'Đánh vào chân chuỗi bằng ...c5, và tìm chỗ cho tượng c8: b7 sau ...b6, hoặc a6.',
+      piege:
+        'Sau 2.d4 d5 3.Nc3 Nf6 4.e5, đừng để mã ở f6 không có ô lui: nó phải về d7 và thế trận của Đen ngạt thở.',
+    },
+    'caro-kann': {
+      nom: 'Phòng thủ Caro-Kann',
+      alias: 'phòng thủ caro-kann, caro-kann, caro kann',
+      idee: 'Phòng thủ Pháp không có khuyết điểm: bạn chuẩn bị ...d5 bằng tốt c6 thay vì e6, và tượng c8 giữ được đường chéo.',
+      structure:
+        'Thường tốt đen d5 đổi lấy e4, cấu trúc lành mạnh và không điểm yếu. Các tàn cuộc đều tốt cho Đen.',
+      planBlancs:
+        'Biến Tiến tốt là e5 và nước đẩy c4; biến Đổi là exd5 và cuộc chiến giành không gian. Cách nào cũng phải đi nhanh để Đen không kịp củng cố.',
+      planNoirs:
+        'Đưa tượng c8 ra f5 hoặc g4 trước khi đi e6, phát triển gọn gàng và nhắm đến tàn cuộc.',
+      piege:
+        'Sau 2.d4 d5 3.exd5 cxd5 4.Bd3, đừng đáp Bg4: tượng bị f3 đuổi và bạn mất nhịp vừa được.',
+    },
+    scandinave: {
+      nom: 'Phòng thủ Scandinavia',
+      alias: 'phòng thủ scandinavia, scandinavia',
+      idee: 'Đổi ngay tốt trung tâm, chấp nhận hậu phải ra sớm. Phòng thủ dễ học nhất để chống 1.e4.',
+      structure:
+        'Tốt trắng ở d4, không tốt đen nào ở trung tâm, và hậu đen năng động ở a5 hoặc d6.',
+      planBlancs:
+        'Nc3 để được nhịp trên hậu, rồi d4, Nf3, Bc4 và nhập thành: phát triển nhanh hơn là toàn bộ lợi thế.',
+      planNoirs:
+        'Hậu đến a5 hoặc d6, nơi nó không còn bị đuổi, rồi Nf6, c6, Bf5, e6 và nhập thành. Ván nào cũng cùng kế hoạch.',
+      piege:
+        'Đưa hậu về d8 sau 3.Nc3 là nhường không hai nhịp. Còn nếu hậu đến a5, hãy coi chừng Bd2 rồi Nd5.',
+    },
+    pirc: {
+      nom: 'Phòng thủ Pirc',
+      alias: 'phòng thủ pirc, pirc',
+      idee: 'Để Trắng chiếm cả trung tâm, rồi đánh vào nó bằng ...e5 hoặc ...c5 khi nó đã quá lớn để giữ.',
+      structure:
+        'Trung tâm trắng lớn ở e4-d4, tượng đen ở g7 trên đường chéo dài, và vua đen vững chắc.',
+      planBlancs:
+        'f4 và đòn tấn công Áo, hoặc Be2 êm ả và 0-0. Giữ trung tâm là nghĩa vụ duy nhất.',
+      planNoirs:
+        'Bg7, 0-0, rồi ...c5 hoặc ...e5 tùy Trắng đã đi gì. Tượng g7 cuối cùng phải nhìn được d4.',
+      piege:
+        'Nếu quên đánh vào trung tâm, Trắng đi e5 và tượng g7 của bạn nhìn chính con mã của mình đến hết ván.',
+    },
+    alekhine: {
+      nom: 'Phòng thủ Alekhine',
+      alias: 'phòng thủ alekhine, alekhine',
+      idee: 'Khiêu khích e5 để tốt trắng tiến đến chỗ phải bảo vệ, rồi quấy nhiễu nó bằng ...d6.',
+      structure:
+        'Tốt trắng tiến rất xa, thường là e5 và d4, có khi cả c4: nhiều không gian, và cũng ngần ấy điểm phải giữ.',
+      planBlancs:
+        'Bốn Tốt, e5, d4, c4, f4, nếu bạn thích mạo hiểm; nếu không thì Nf3, Be2 và lối chơi không gian êm ả.',
+      planNoirs: '...d6 để tấn công e5, đổi, và khai thác những ô tốt trắng để lại phía sau.',
+      piege: 'Mã đen bị đuổi ba lần liền ở đầu ván: hãy đếm kỹ các ô rút lui trước khi đưa nó vào.',
+    },
+    'gambit-dame': {
+      nom: 'Gambit Hậu',
+      alias: 'gambit hậu',
+      idee: 'Đây không phải gambit thật: nếu Đen bắt ở c4, Trắng lấy lại tốt lúc nào cũng được bằng e3 hoặc Qa4.',
+      structure:
+        'Sức căng ở trung tâm giữa c4 và d5. Mọi thứ tùy thuộc vào ai bắt trước và bắt bằng gì.',
+      planBlancs:
+        'Nc3, Nf3, Bg5, e3: bạn phát triển, giữ sức căng, và đòn tấn công thiểu số ở cánh hậu đến sau.',
+      planNoirs:
+        'Giữ d5 bằng e6 hoặc c6, hoặc bắt ở c4 và trả lại trung tâm để đổi lấy phát triển.',
+      piege:
+        'Bẫy Voi: sau Bg5 Nbd7, bắt Nxd5 mất một quân vì Nxd5 Bxd8 Bb4+. Đừng bắt một tốt “bị ghim” mà thật ra không bị ghim.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Gambit Hậu được nhận',
+      alias: 'gambit hậu được nhận',
+      idee: 'Trả lại trung tâm ngay để được thời gian và bố trí quân. Đen sẽ không giữ được tốt, và đó cũng không phải mục đích.',
+      structure:
+        'Tốt trắng ở e3-d4 chống một tốt đen đâu đó trên cột c; Trắng có trung tâm linh động, Đen có cột c.',
+      planBlancs:
+        'e3 hoặc e4, bắt lại ở c4, và đẩy d4-d5 đúng lúc. Tốt cô lập sinh ra là vũ khí, không phải khuyết điểm.',
+      planNoirs: '...e6, ...c5 và ...Nc6 để tấn công d4. Tượng c8 ra trước khi bị nhốt.',
+      piege: 'Đừng cố giữ tốt c4 bằng ...b5: Trắng đi a4 và cấu trúc cánh hậu của bạn sụp đổ.',
+    },
+    slave: {
+      nom: 'Phòng thủ Slav',
+      alias: 'phòng thủ slav, slav',
+      idee: 'Bảo vệ d5 bằng c6 thay vì e6: tượng c8 giữ được lối ra, và đó là toàn bộ khác biệt với Gambit Hậu thông thường.',
+      structure:
+        'Tốt rất vững ở c6 và d5. Đen không có điểm yếu, nhưng cũng chưa có gì để chơi khi chưa đi ...dxc4 hoặc ...e6.',
+      planBlancs: 'Nf3, Nc3, e3, rồi Bd3 và 0-0; sau đó tìm e4 để mở trung tâm.',
+      planNoirs:
+        '...dxc4 rồi ...Bf5 hoặc ...b5, hoặc kế hoạch chậm ...e6, ...Nbd7 và sau đó ...dxc4.',
+      piege:
+        'Bẫy của biến Đổi: sau 3…c6 4.cxd5 cxd5, thế cờ hoàn toàn đối xứng và Trắng chẳng được gì. Chỉ đổi như vậy nếu bạn muốn hòa.',
+    },
+    londres: {
+      nom: 'Hệ thống London',
+      alias: 'hệ thống london, london',
+      idee: 'Đưa tượng ra trước khi đi e3 để không nhốt nó. Đây là một hệ thống: cùng sáu nước dù Đen đi gì.',
+      structure:
+        'Tốt trắng ở d4 và e3, tốt đen ở d5, trung tâm đóng. Ván cờ diễn ra ở ô e5 và cánh vua.',
+      planBlancs:
+        'e3, Bd3, Nbd2, c3, rồi Ne5 và tấn công chậm vào vua đen. Không phải thuộc gì, chỉ cần hiểu.',
+      planNoirs:
+        'Tranh ô e5 bằng ...Nbd7 và ...c5, hoặc đổi tượng f4 bằng ...Bd6. Mất tượng ấy, hệ thống hết sắc bén.',
+      piege:
+        'Đừng đi Bd3 trước khi tượng c8 ra: Đen đáp Bf5 và đổi mất quân tấn công tốt nhất của bạn.',
+    },
+    'nimzo-indienne': {
+      nom: 'Phòng thủ Nimzo-Ấn Độ',
+      alias: 'phòng thủ nimzo-ấn độ, nimzo-ấn độ, nimzo',
+      idee: 'Ghim mã ở c3 để ngăn e4. Đen đổi tượng lấy mã và kiểm soát các ô sáng.',
+      structure:
+        'Tốt c trắng thường bị chồng sau ...Bxc3: một điểm yếu đổi lấy cặp tượng. Cả ván cờ bắt đầu từ lần đổi ấy.',
+      planBlancs:
+        'a3 để ép đổi, hoặc Qc2 để tránh. Rồi e4 bằng mọi giá, và cặp tượng trong thế mở.',
+      planNoirs: 'Ngăn e4 càng lâu càng tốt, cố định các tốt c chồng và đi ...c5, ...d6, ...Nc6.',
+      piege:
+        'Đừng cho không tượng ở b4: nếu nó rời đi mà không khiêu khích a3 hay làm chồng tốt, Đen mất cặp tượng chẳng được gì.',
+    },
+    'est-indienne': {
+      nom: 'Phòng thủ Ấn Độ cánh vua',
+      alias: 'phòng thủ ấn độ cánh vua, ấn độ cánh vua',
+      idee: 'Để Trắng chiếm toàn bộ trung tâm, nhập thành sau tượng g7, rồi phá tung tất cả bằng ...e5.',
+      structure:
+        'Trung tâm trắng lớn, một chuỗi tốt, và trận chiến hai cánh: Trắng ở cánh hậu, Đen ở cánh vua.',
+      planBlancs:
+        'e4, Be2, 0-0, rồi d5 và đẩy c5 ở cánh hậu. Giữ trung tâm và đừng lo đòn tấn công của Đen quá sớm.',
+      planNoirs:
+        '...e5, rồi ...f5, ...g4 và các tốt lao vào vua trắng. Khai cuộc sắc bén nhất chống 1.d4.',
+      piege:
+        'Nếu trung tâm đóng bằng d5 mà bạn chưa đi ...f5, đòn tấn công không có đạn: cuộc đua thua trước khi bắt đầu.',
+    },
+    grunfeld: {
+      nom: 'Phòng thủ Grünfeld',
+      alias: 'phòng thủ grünfeld, grünfeld, grunfeld',
+      idee: 'Đánh vào trung tâm trước cả khi nhập thành. Đen nhường trung tâm để tấn công nó bằng quân: khai cuộc siêu hiện đại tiêu biểu.',
+      structure:
+        'Trung tâm tốt trắng lớn ở c3-d4-e4 chống tượng g7 và các tốt ...c5. Mọi thứ tùy vào trung tâm ấy vững đến đâu.',
+      planBlancs:
+        'Dựng e4-d4-c3 rồi tiến: nếu trung tâm trụ được, nó nghiền nát. Be3, Nf3, Be2, 0-0.',
+      planNoirs: '...Bg7, ...c5, ...Nc6 và ép vào d4. Cả ván cờ xoay quanh tượng g7.',
+      piege: 'Đừng lấy tốt d4 bằng hậu quá sớm: Trắng được hai nhịp và vua bạn chưa nhập thành.',
+    },
+    catalane: {
+      nom: 'Khai cuộc Catalan',
+      alias: 'khai cuộc catalan, catalan',
+      idee: 'Tượng ở g2 nhìn vào d5 xuyên cả bàn cờ. Áp lực chậm, không rủi ro, rất khó chống nếu không có kế hoạch.',
+      structure: 'Tốt trắng ở d4, tốt đen ở d5 thường đổi ở c4, và đường chéo trắng dài mở toang.',
+      planBlancs: 'Bg2, 0-0, Qc2 hoặc Qa4 để lấy lại c4, rồi e4 hoặc ép theo cột c và vào d5.',
+      planNoirs:
+        'Giữ c4 bằng ...b5 và ...Bb7, hoặc trả tốt rồi đi ...c5 để mở đường chéo cho tượng của mình.',
+      piege:
+        'Trả tốt c4 mà không được ...c5 đổi lại khiến Đen không có gì để chơi suốt hai mươi nước.',
+    },
+    hollandaise: {
+      nom: 'Phòng thủ Hà Lan',
+      alias: 'phòng thủ hà lan, hà lan',
+      idee: 'Hướng đến ...e5 ngay từ nước đầu và có đòn tấn công cánh vua. Cái giá ai cũng biết: ô e6 và đường chéo đến vua bị yếu.',
+      structure: 'Tốt đen ở f5 và e6 hoặc g6, trung tâm đóng, và cột f có ích cho cả hai bên.',
+      planBlancs: 'g3 và Bg2 để khai thác các ô sáng, hoặc Gambit Staunton e4 để mở ngay.',
+      planNoirs:
+        '...Nf6, ...e6, ...Be7, 0-0, rồi ...Qe8 và ...e5. Nước đẩy e5 là toàn bộ mục đích của khai cuộc.',
+      piege:
+        'Coi chừng Qh5+ và tượng ở g5 trong vài nước đầu: lỗ hổng e6 và đường chéo h5-e8 là khuyết điểm của nước đầu tiên.',
+    },
+    anglaise: {
+      nom: 'Khai cuộc Anh',
+      alias: 'khai cuộc anh',
+      idee: 'Một Sicilia đảo ngược, thêm một nhịp. Bạn kiểm soát d5 mà chưa cam kết tốt trung tâm nào.',
+      structure:
+        'Rất biến hóa: nó chuyển được sang hầu như mọi thứ. Đó là sức mạnh của nó, và là lý do người ta chơi nó theo hệ thống hơn là theo lý thuyết.',
+      planBlancs: 'Nc3, g3, Bg2, Nf3, 0-0, rồi đẩy d4 hoặc b4 tùy Đen đã dựng gì.',
+      planNoirs:
+        '...e5 để đối xứng, ...Nf6 và ...e6 để chuyển sang Gambit Hậu, hoặc ...c5 để chiến đấu ở cánh hậu.',
+      piege:
+        'Đừng đi d4 quá sớm: chuyển sang Gambit Hậu làm mất ý nghĩa của khai cuộc và đưa bạn vào đúng lý thuyết mà nó muốn tránh.',
+    },
+    reti: {
+      nom: 'Khai cuộc Réti',
+      alias: 'khai cuộc réti, réti, reti',
+      idee: 'Tấn công tốt d5 từ xa mà không đặt tốt nào ở trung tâm. Trung tâm được chiếm bằng quân, không bằng tốt.',
+      structure:
+        'Ban đầu không có tốt trắng ở trung tâm, tượng ở g2, và áp lực lâu dài lên d5 và c6.',
+      planBlancs:
+        'g3, Bg2, 0-0, b3 và Bb2: hai tượng trên các đường chéo dài, rồi d4 hoặc e4 khi thế cờ đã chín.',
+      planNoirs:
+        'Giữ d5 bằng ...c6 và ...e6, hoặc bắt ở c4 rồi đi ...Bf5 để đưa tượng ra trước khi đóng lại.',
+      piege:
+        'Bắt ở c4 rồi cố giữ tốt phải trả giá bằng cánh hậu: Trắng đi a4 và cấu trúc đen tan rã.',
+    },
+  },
+
   lecons: {
     bases: {
       valeurs: {

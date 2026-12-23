@@ -4497,6 +4497,539 @@ export const cs: Traduction = {
     },
   },
 
+  principesListe: {
+    'occupe-le-centre-avec': {
+      regle: 'Obsaď centrum pěšcem.',
+      pourquoi:
+        'Pěšec v centru zabírá prostor, otevírá linie tvým figurám a dává jim dvakrát víc polí než na okraji šachovnice.',
+      sauf: 'Zahájení, která centrum kontrolují z dálky, jako královská indická nebo sicilská obrana, ho přenechávají záměrně, aby na něj pak udeřila.',
+    },
+    'sors-les-cavaliers-avant': {
+      regle: 'Vyváděj jezdce dřív než střelce.',
+      pourquoi:
+        'Ve většině zahájení má jezdec jen jedno dobré pole, střelec tři nebo čtyři. Nejdřív hraj to, co víš, a volbu si nech na později.',
+      sauf: 'Systémy, kde střelec vychází první, jsou postavené právě na tom: londýnský, fianketo.',
+    },
+    'ne-bouge-pas-deux': {
+      regle: 'Netáhni bezdůvodně dvakrát stejnou figurou.',
+      pourquoi:
+        'Každý ztracený tah je darovaný tah. Osm figur v osmi tazích znamená vstoupit do střední hry s celou armádou.',
+      sauf: 'Když soupeřův tah na tu figuru zaútočí a ústup je nejmenší zlo, ustup.',
+    },
+    'roque-tot-et-du': {
+      regle: 'Rošuj brzy a na správnou stranu.',
+      pourquoi:
+        'Král v centru je terčem každé otevřené linie. Rošáda jedním tahem schová krále a zapojí věž.',
+      sauf: 'Když už soupeř rošoval na opačnou stranu a závod pěšců běží, může král zůstat v centru, aby nenabízel terč.',
+    },
+    'ne-sors-pas-la': {
+      regle: 'Nevyváděj dámu příliš brzy.',
+      pourquoi:
+        'Má cenu devíti bodů: cokoli na ni zaútočí, získá tempo. Dáma vyvedená třetím tahem dalších deset utíká.',
+      sauf: 'Některá zahájení ji vyvádějí hned a počítají s tím, například skandinávská obrana, kde se s plánem usadí na a5.',
+    },
+    'ne-pousse-pas-les': {
+      regle: 'Netáhni krajními pěšci, dokud nemáš hotový vývin.',
+      pourquoi:
+        'Pěšec, který postoupí, se nevrací a nechává za sebou pole, která už nikdo neubrání.',
+      sauf: 'Jasný zisk času nebo prostoru za tah stojí: h3 proti vazbě, a4 proti soupeřovu rozpínání.',
+    },
+    'connecte-tes-tours': {
+      regle: 'Spoj věže.',
+      pourquoi:
+        'Když mezi nimi nic nezbývá, vývin je hotový: to je znamení, že se dá začít hrát na výhru.',
+      sauf: 'Skoro nic. Je to nejspolehlivější zásada na seznamu.',
+    },
+    'ne-cherche-pas-le': {
+      regle: 'Nehoň se za matem čtyřmi tahy.',
+      pourquoi:
+        'Ševcovský mat a jeho příbuzní prohrávají s každým, kdo je zná, a ty zůstaneš o tři tempa pozadu ve vývinu.',
+      sauf: 'Znát je ale musíš, aby ses jim ubránil: od toho je kapitola „Maty v zahájení“.',
+    },
+    'ameliore-ta-pire-piece': {
+      regle: 'Zlepši svou nejhorší figuru.',
+      pourquoi:
+        'Když tě nenapadá žádný plán, otázka „která moje figura pracuje nejmíň?“ ho pokaždé najde.',
+      sauf: 'Když je po ruce taktika, má přednost: žádný plán nenahradí figuru, která se dala získat.',
+    },
+    'les-tours-vont-sur': {
+      regle: 'Věže patří na otevřené sloupce.',
+      pourquoi:
+        'Věž má cenu svých pěti bodů, jen když vidí daleko. Na zavřeném sloupci zírá na vlastního pěšce.',
+      sauf: 'Polootevřený sloupec se slabým soupeřovým pěšcem je lepší než otevřený, který nikam nevede.',
+    },
+    'attaque-du-cote-ou': {
+      regle: 'Útoč tam, kde máš víc prostoru.',
+      pourquoi:
+        'Prostor se měří postouplými pěšci. Útočit tam, kde je těsno, znamená jít dvěma figurami na čtyři.',
+      sauf: 'Odkrytý soupeřův král ospravedlní útok kdekoli, i jednoho proti třem.',
+    },
+    'avant-d-attaquer-sur': {
+      regle: 'Než zaútočíš na křídle, zajisti centrum.',
+      pourquoi:
+        'Útok na křídle vyvrací tah v centru: linie se otevřou u tvého krále a útok už nestihne dorazit.',
+      sauf: 'Při rošádách na opačné strany běží závod a zásadu nahrazuje počítání temp.',
+    },
+    'n-echange-pas-sans': {
+      regle: 'Nevyměňuj, dokud nevíš, co ti zůstane.',
+      pourquoi:
+        'Každá výměna zjednodušuje a zjednodušení pomáhá tomu, kdo má víc materiálu. Když je to soupeř, platíš ty.',
+      sauf: 'Výměna, která odstraní figuru útočící na tvého krále, je skoro vždy dobrá, i když stojíš hůř.',
+    },
+    'deux-faiblesses-valent-mieux': {
+      regle: 'Dvě slabiny jsou víc než jedna.',
+      pourquoi:
+        'Pozice málokdy padne kvůli jedinému slabému místu: vytvoř druhé na opačném konci a obrana nepokryje obě.',
+      sauf: 'Když první slabina stačí k zisku materiálu hned teď, druhou nehledej.',
+    },
+    'regarde-le-coup-le': {
+      regle: 'Než zahraješ, podívej se na nejhorší tah, který má soupeř.',
+      pourquoi:
+        'Krátká verze kontrolního seznamu. Prověřit jediný tah, ten nejútočnější, vyloučí skoro všechny hrubky.',
+      sauf: 'Nic. Tahle zásada výjimku nemá.',
+    },
+    'quand-tu-as-gagne': {
+      regle: 'S materiálem navíc zjednodušuj.',
+      pourquoi:
+        'Figura navíc na prázdné šachovnici rozhodne partii; stejná figura ve složité pozici se ztratí jedním tahem.',
+      sauf: 'Nezjednodušuj do koncovky, která je ze své podstaty remízová: střelec špatné barvy, izolovaný pěšec na sloupci a nebo h.',
+    },
+    'active-ton-roi': {
+      regle: 'Zapoj krále.',
+      pourquoi: 'Bez dam je král silná a volná figura. Kdo ho nechá vzadu, hraje bez figury.',
+      sauf: 'Dokud jsou na šachovnici dámy nebo dvě věže na každé straně, je král terčem.',
+    },
+    'la-tour-se-place': {
+      regle: 'Věž patří za volného pěšce.',
+      pourquoi:
+        'Zezadu věž získává prostor, jak pěšec postupuje, ať je tvůj, nebo soupeřův. Zepředu je vytlačována.',
+      sauf: 'Na sedmé řadě je věž, která bere pěšce, často lepší než pravidlo.',
+    },
+    'cree-un-pion-passe': {
+      regle: 'Vytvoř volného pěšce tam, kde máš převahu.',
+      pourquoi:
+        'Dva pěšci proti jednomu volného pěšce vynutí. Je to nejmechaničtější plán celé koncovky.',
+      sauf: 'Když je tvá převaha na straně soupeřova krále, vznikne jen volný pěšec, kterého král hned zastaví.',
+    },
+    'prends-l-opposition': {
+      regle: 'Získej opozici.',
+      pourquoi:
+        'V pěšcových koncovkách vyhrává ten, kdo druhého donutí uhnout. Opozice ti to řekne předem.',
+      sauf: 'Pozice s více pěšci rozhoduje nejdřív počítání temp; opozice řeší jen jednoduché případy.',
+    },
+    'compte-avant-de-courir': {
+      regle: 'Než se rozběhneš, počítej.',
+      pourquoi:
+        'Pravidlo čtverce, nebo prosté počítání: za pět sekund víš, jestli král pěšce dožene. Je to spolehlivější než jakákoli intuice.',
+      sauf: 'Pěšci, kteří si překážejí, čtverec rozbijí: pak je třeba počítat doopravdy.',
+    },
+    'ne-te-precipite-pas': {
+      regle: 'Nespěchej.',
+      pourquoi:
+        'Vyhraná koncovka se vyhrává zlepšováním pozice tah po tahu. Spěch je hlavní příčina remíz ve vyhraných pozicích.',
+      sauf: 'Existuje pravidlo padesáti tahů: když se nic nemění, jednou se musí táhnout pěšcem.',
+    },
+    'cherche-le-pat-quand': {
+      regle: 'Když prohráváš, hledej pat.',
+      pourquoi:
+        'Je to záchranné lano toho, kdo je pozadu, a funguje nejlíp, když si soupeř myslí, že už vyhrál.',
+      sauf: 'Nehraj na pat za cenu pozice, která se ještě dá udržet: pravděpodobná remíza se nemění za zázračnou.',
+    },
+    'echange-les-pieces-pas': {
+      regle: 'Vyměňuj figury, ne pěšce.',
+      pourquoi:
+        'S pěšcem navíc tě každá výměna figur přiblíží k výhře a každá výměna pěšců od ní vzdálí.',
+      sauf: 'O pěšce méně je to přesně naopak: vyměňuj pěšce a figury si nech.',
+    },
+    'un-cavalier-veut-un': {
+      regle: 'Jezdec chce předsunuté pole.',
+      pourquoi:
+        'Postouplé pole, na které nezaútočí žádný pěšec a které kryje tvůj: jezdec, který se tam usadí, už neodejde.',
+      sauf: 'Předsunuté pole, ze kterého není vidět nic důležitého, je jen hezké pole.',
+    },
+    'un-fou-veut-des': {
+      regle: 'Střelec chce otevřené diagonály.',
+      pourquoi:
+        'Postavit ho nic nestojí, uvolnit mu cestu stojí všechno: táhne se pěšci, ne střelcem.',
+      sauf: 'Střelec může zůstat za pěšci a držet je, dokud se pozice neotevře.',
+    },
+    'la-paire-de-fous': {
+      regle: 'Dvojice střelců má ráda otevřené pozice.',
+      pourquoi:
+        'Společně kryjí obě barvy polí: výhoda je asi půl pěšce, a čím otevřenější pozice, tím víc platí.',
+      sauf: 'V zablokované pozici má dobrý jezdec větší cenu než dva střelci, kteří nic nevidí.',
+    },
+    'ne-cree-pas-de': {
+      regle: 'Nevytvářej pěšcové slabiny bez náhrady.',
+      pourquoi:
+        'Izolovaný, zdvojený nebo opožděný pěšec je trvalý terč: už se nehne a musí se hlídat.',
+      sauf: 'Izolovaný pěšec dává ve střední hře prostor a pole. Je to vada koncovky, za kterou se platí aktivitou.',
+    },
+    'les-cases-faibles-se': {
+      regle: 'Slabá pole se obsazují, nelituje se jich.',
+      pourquoi: 'Pole, které už žádný soupeřův pěšec nebrání, se obsazuje figurou, ne obdivuje.',
+      sauf: 'Obsadit slabé pole jedinou aktivní figurou ji může taky učinit pasivní.',
+    },
+    'empeche-avant-de-faire': {
+      regle: 'Než půjdeš vpřed, předcházej.',
+      pourquoi:
+        'Profylaxe: vidět, co soupeř chce, a znemožnit mu to. Právě tahle dovednost dělí 1900 od 2200.',
+      sauf: 'Kdo jen předchází, nic neudělá. Potřebuješ i vlastní plán.',
+    },
+    'le-pion-passe-protege': {
+      regle: 'Krytý volný pěšec je trvalá výhoda.',
+      pourquoi: 'Nejde vzít, musí se hlídat a do konce partie váže soupeřovu figuru.',
+      sauf: 'Sám nic nevyhraje: potřebuješ druhou slabinu jinde.',
+    },
+    'une-colonne-se-prend': {
+      regle: 'Sloupec se obsazuje dvěma věžemi.',
+      pourquoi:
+        'První obsadí, druhá zdvojí. Tak se otevřený sloupec promění v průnik na sedmou řadu.',
+      sauf: 'Když soupeř kontroluje vstupní pole, zdvojení nic nepřinese, dokud se o něj neutkáš.',
+    },
+    'les-pions-ne-reviennent': {
+      regle: 'Pěšci se nevracejí.',
+      pourquoi:
+        'Každý postup je definitivní. Proto pěšcová struktura vypráví zbytek partie líp než postavení figur.',
+      sauf: 'Nic. Je to pravidlo hry, ne zásada.',
+    },
+    'bloque-le-pion-passe': {
+      regle: 'Zablokuj soupeřova volného pěšce, nejlépe jezdcem.',
+      pourquoi:
+        'Zablokovaný pěšec se nepromění a jezdec, který ho blokuje, si nechává celou aktivitu, na rozdíl od věže.',
+      sauf: 'Když ho můžeš získat, a ne jen blokovat, získej ho.',
+    },
+    'un-roi-expose-change': {
+      regle: 'Odkrytý král mění všechny výpočty.',
+      pourquoi:
+        'Proti králi bez úkrytu váží materiál méně než počet figur, které na něj míří. Jen tady se obětuje podle citu.',
+      sauf: 'Odkrytý, ale dobře bráněný král vydrží hodně: než něco dáš, spočítej útočníky a obránce.',
+    },
+    'les-roques-opposes-veulent': {
+      regle: 'Rošády na opačné strany chtějí pěšce, ne figury.',
+      pourquoi:
+        'Když každý útočí na svém křídle, pěšci postupují, aniž by oslabili tvého krále. Rychlejší vyhrává.',
+      sauf: 'Když je soupeřův útok rychlejší, musíš se bránit, a to se počítá tah po tahu.',
+    },
+    'echange-le-fou-qui': {
+      regle: 'Vyměň střelce, který brání barvu polí, na niž útočíš.',
+      pourquoi:
+        'Odstranit obránce tmavých polí kolem krále znamená, že všechny tvé figury na tmavých polích jsou najednou užitečné.',
+      sauf: 'Ne za cenu dvou temp, když je útok závodem.',
+    },
+    'quand-tu-ne-sais': {
+      regle: 'Když nevíš, co dělat, podívej se na pěšce.',
+      pourquoi:
+        'Struktura říká, kde útočit, na čí straně je prostor a jaká koncovka tě čeká. Odpovídá, když ostatní mlčí.',
+      sauf: 'Nic. Je to záložní zásada a je tu právě pro chvíli, kdy ostatní mlčí.',
+    },
+  },
+
+  fiches: {
+    italienne: {
+      nom: 'Italská hra',
+      alias: 'italská hra, italskou hru, italské hře, italská, giuoco piano',
+      idee: 'Nejpřímější vývin, jaký existuje: pěšec do centra, jezdec, střelec, a střelec míří na f7, nejslabší pole, dokud černý král nerošoval.',
+      structure:
+        'Pěšci e4 proti e5, symetrické centrum, které zůstává zavřené, dokud někdo nezahraje d4 nebo d5. O všem rozhodne chvíle, kdy se to centrum otevře.',
+      planBlancs:
+        'Rošáda, pak c3 a d4 a stavba velkého pěšcového centra. Když to nejde, pomalejší verze: d3, Jbd2, Jf1-g3 a pěšcový útok na královském křídle.',
+      planNoirs: 'Totéž zrcadlově, c6 a d5, nebo ...Jf6 a obrana dvou jezdců, která je ostřejší.',
+      piege:
+        'Nikdy nehraj Dh5 v naději na ševcovský mat: černý se ubrání vývinem a ty strávíš tři tahy tím, že vracíš dámu domů.',
+    },
+    espagnole: {
+      nom: 'Španělská hra',
+      alias: 'španělská hra, španělskou hru, španělské hře, španělská, ruy lopez',
+      idee: 'Útočit na obránce, ne na pěšce: střelec na b5 nebere e5, vyřadí jezdce, který ho hlídá.',
+      structure:
+        'Centrum e4 proti e5, které bílý často znovu zavírá tahy d3 a c3. Takové partie trvají dlouho bez jediné výměny pěšců.',
+      planBlancs:
+        'c3, d3, Jbd2, potom manévr jezdce na f1 a g3 nebo e3. Figury se pomalu přeskupí a pak se útočí na královském křídle.',
+      planNoirs:
+        'a6 zažene střelce, pak d6, Se7, 0-0 a postup ...b5, který získá prostor na dámském křídle.',
+      piege:
+        'Noemova archa: po a6, b5 a c4 zavřou černí pěšci bílého střelce na b3 a čistě ho vyhrají.',
+    },
+    'deux-cavaliers': {
+      nom: 'Obrana dvou jezdců',
+      alias: 'obrana dvou jezdců, obranu dvou jezdců, obraně dvou jezdců, fegatello',
+      idee: 'Černý nechá hrozbu na f7 být a vyvíjí se. Je to sázka na propočet: pozice je hned ostrá.',
+      structure:
+        'Centrum se otevře, jakmile přijde d4 nebo d5. V prvních deseti tazích váží pěšci méně než čas.',
+      planBlancs:
+        'Jg5 a hned úder na f7, nebo klidné d4. První vede k fegatellu, druhé k obyčejné partii.',
+      planNoirs: 'Na Jg5 se odpovídá d5, a hlavně se nebere zpátky na d5 jezdcem.',
+      piege:
+        'Fegatello: 4.Jg5 d5 5.exd5 Jxd5 prohrává kvůli 6.Jxf7 Kxf7 7.Df3+. Správný tah je 5…Ja5, který zažene střelce a nic neztratí.',
+    },
+    ecossaise: {
+      nom: 'Skotská hra',
+      alias: 'skotská hra, skotskou hru, skotské hře, skotská',
+      idee: 'Otevřít centrum třetím tahem, dřív než se černý usadí. Nic se neučí nazpaměť: figury jdou na samozřejmá pole.',
+      structure:
+        'Centrum se otevře hned. Bílý a černý pěšec se vymění na d4 a zbudou dva tábory s volnými figurami.',
+      planBlancs:
+        'Vzít zpět na d4 jezdcem, rychle se vyvinout a obsadit otevřené sloupce. Pozice jsou jednoduché a pasti vzácné.',
+      planNoirs: '...Sc5 nebo ...Jf6, napadnout jezdce na d4 a mít stejně volný vývin.',
+      piege:
+        'Po 4…Sc5 nehraj automaticky Jxc6: černý bere dxc6 a jeho střelec na c5 je na diagonále velmi silný.',
+    },
+    'gambit-roi': {
+      nom: 'Královský gambit',
+      alias: 'královský gambit, královského gambitu',
+      idee: 'Dát pěšce, zabrat celé centrum a otevřít sloupec f k černému králi. Nejromantičtější zahájení a nejriskantnější.',
+      structure:
+        'Bílý má otevřený sloupec f, černý pěšce navíc a diagonála e1-h4 je nebezpečně holá.',
+      planBlancs: 'Jf3, d4, Sc4 a útok po sloupci f, než si černý pěšce navíc upevní.',
+      planNoirs:
+        'Vrátit pěšce ve správnou chvíli a mířit na bílého krále: slabá místa jsou pole g3 a diagonála k e1.',
+      piege:
+        'Po 2.f4 exf4 nehraj 3.Jf3 g5 4.h4, dokud nevíš, kam půjde tvá věž: sloupec h se otevírá oběma směry.',
+    },
+    petroff: {
+      nom: 'Petrovova obrana',
+      alias: 'petrovova obrana, petrovovu obranu, petrovově obraně, ruská obrana',
+      idee: 'Odpovědět na útok souměrným útokem. Nejpevnější zahájení proti 1.e4 a také to, které nejčastěji končí remízou.',
+      structure:
+        'Často výměna centrálních pěšců a skoro symetrická pozice, kde se nejmenší výhoda hraje na jediném sloupci.',
+      planBlancs: 'Jxe5 a pak d4, nebo klidné Jc3. Výhoda je nepatrná a pracuje se s ní dlouho.',
+      planNoirs: 'Po 3.Jxe5 hraj d6, zažeň jezdce a teprve pak ber na e4. Nikdy hned 3…Jxe4.',
+      piege:
+        '3.Jxe5 Jxe4 ztrácí materiál kvůli 4.De2: černý jezdec je napaden a sloupec e se obrátí proti němu.',
+    },
+    philidor: {
+      nom: 'Philidorova obrana',
+      alias: 'philidorova obrana, philidorovu obranu, philidorově obraně, philidor',
+      idee: 'Držet e5 pěšcem, ne figurou. Pevné a záměrně pasivní: později bude potřeba aktivní plán.',
+      structure:
+        'Černí pěšci na e5 a d6 zavírají střelce f8. Bílý má víc prostoru a nic za něj neplatí.',
+      planBlancs: 'd4 a otevření, Jc3, Sc4 a využití prostoru, zatímco černý řeší svého střelce.',
+      planNoirs:
+        'Jf6, Se7, 0-0 a pak ...c6 a ...d5 k osvobození. Bez toho postupu zůstává pozice stísněná.',
+      piege:
+        'Légalův mat: po 3…d6 4.Sc4 Sg4 5.h3 Sh5 dovolí braní jezdce na f3 mat třemi tahy. Nevaž jezdce, kterého neudržíš.',
+    },
+    sicilienne: {
+      nom: 'Sicilská obrana',
+      alias: 'sicilská obrana, sicilskou obranu, sicilské obraně, sicilská',
+      idee: 'Odmítnout symetrii hned prvním tahem. Černý mění křídelního pěšce za centrálního a získává sloupec c.',
+      structure:
+        'Po výměně na d4 má bílý pěšce e4 a sloupec d, černý otevřený sloupec c a převahu v centru.',
+      planBlancs:
+        'Útok na královském křídle: f4, g4 a často velká rošáda, aby se rozjeli pěšci. Závod je tématem celého zahájení.',
+      planNoirs:
+        'Sloupec c k bílému králi, postup ...b5 a jezdec na c4 nebo d4. Než se začneš bránit, spočítej tempa.',
+      piege: 'Neber pěšce b2 dámou bez propočtu: často se chytí a bílý má za pěšce útok.',
+    },
+    najdorf: {
+      nom: 'Sicilská, najdorfská varianta',
+      alias: 'najdorf, najdorfská varianta, najdorfskou variantu',
+      idee: 'Nejdřív ze všeho tah a6: bere bílým figurám pole b5 a připravuje ...b5 a ...e5 bez ústupků.',
+      structure:
+        'Otevřené centrum, černí pěšci na d6 a e6 nebo e5 a trvalá díra na d5, na kterou bílý míří.',
+      planBlancs: 'Se3, f3, Dd2, velká rošáda, pak g4 a h4. Nebo klasické Sg5, které útočí hned.',
+      planNoirs:
+        '...e5 nebo ...e6, ...b5 a protiútok po sloupci c. Pole d5 se brání figurami, ne pěšci.',
+      piege:
+        'Anglický útok je rychlý: když necháš g4 a h4 přijít a nic neuděláš, tvůj král po rošádě padne do deseti tahů.',
+    },
+    francaise: {
+      nom: 'Francouzská obrana',
+      alias: 'francouzská obrana, francouzskou obranu, francouzské obraně, francouzská',
+      idee: 'Připravit ...d5 a dalším tahem udeřit na e4, se známou nevýhodou: střelec c8 zůstane dlouho zavřený.',
+      structure:
+        'Pěšcový řetěz e6-d5 proti e4-d4, po e5 často zablokovaný. Bílý má prostor na královském křídle, černý sloupec c a základnu d4 jako cíl.',
+      planBlancs: 'e5 a zavření, pak útok na krále: f4, Jf3 a figury k h5 a g5.',
+      planNoirs:
+        'Udeřit na základnu řetězu tahem ...c5 a najít místo střelci c8: b7 po ...b6, nebo a6.',
+      piege:
+        'Po 2.d4 d5 3.Jc3 Jf6 4.e5 nenechávej jezdce na f6 bez pole: skončí na d7 a hra černého se dusí.',
+    },
+    'caro-kann': {
+      nom: 'Caro-Kannova obrana',
+      alias: 'caro-kannova obrana, caro-kannovu obranu, caro-kannově obraně, caro-kann, caro kann',
+      idee: 'Francouzská bez své vady: ...d5 připravuje pěšec c6, ne e6, a střelec c8 si nechává diagonálu.',
+      structure:
+        'Černý pěšec d5 se často vymění za e4, struktura je zdravá a bez slabin. Koncovky jsou pro černého dobré.',
+      planBlancs:
+        'Postupová varianta znamená e5 a tah c4, výměnná exd5 a boj o prostor. V obou hraj rychle, ať se černý nestihne upevnit.',
+      planNoirs:
+        'Vyvést střelce c8 na f5 nebo g4 dřív než e6, čistě se vyvinout a mířit do koncovky.',
+      piege:
+        'Po 2.d4 d5 3.exd5 cxd5 4.Sd3 neodpovídej Sg4: střelce zažene f3 a právě získané tempo je pryč.',
+    },
+    scandinave: {
+      nom: 'Skandinávská obrana',
+      alias: 'skandinávská obrana, skandinávskou obranu, skandinávské obraně, skandinávská',
+      idee: 'Hned vyměnit centrálního pěšce za cenu brzkého výpadu dámy, se kterým počítáš. Nejjednodušší obrana proti 1.e4.',
+      structure: 'Bílý pěšec na d4, žádný černý pěšec v centru a aktivní černá dáma na a5 nebo d6.',
+      planBlancs:
+        'Jc3 a zisk tempa na dámě, pak d4, Jf3, Sc4 a rošáda: rychlejší vývin je celá výhoda.',
+      planNoirs:
+        'Dáma na a5 nebo d6, kde ji už nikdo nehoní, pak Jf6, c6, Sf5, e6 a rošáda. Plán je pokaždé stejný.',
+      piege:
+        'Dáma zpět na d8 po 3.Jc3 dává dvě tempa za nic. A když jde na a5, pozor na Sd2 a následné Jd5.',
+    },
+    pirc: {
+      nom: 'Pircova obrana',
+      alias: 'pircova obrana, pircovu obranu, pircově obraně, pirc',
+      idee: 'Nechat bílého zabrat celé centrum a udeřit na něj ...e5 nebo ...c5, až bude příliš velké, aby šlo udržet.',
+      structure:
+        'Velké bílé centrum e4-d4, černý střelec na g7 na dlouhé diagonále a pevný černý král.',
+      planBlancs:
+        'f4 a rakouský útok, nebo klidné Se2 a 0-0. Jedinou povinností je udržet centrum.',
+      planNoirs:
+        'Sg7, 0-0, pak ...c5 nebo ...e5 podle toho, co zahrál bílý. Střelec g7 musí nakonec vidět na d4.',
+      piege:
+        'Když na centrum zapomeneš udeřit, bílý zahraje e5 a tvůj střelec g7 se až do konce dívá na vlastního jezdce.',
+    },
+    alekhine: {
+      nom: 'Aljechinova obrana',
+      alias: 'aljechinova obrana, aljechinovu obranu, aljechinově obraně, aljechin',
+      idee: 'Vyprovokovat e5, aby bílý pěšec postoupil tam, kde se musí bránit, a pak ho obtěžovat tahem ...d6.',
+      structure:
+        'Hodně postouplí bílí pěšci, často e5 a d4 nebo i c4: spousta prostoru a stejně tolik bodů, které je třeba držet.',
+      planBlancs:
+        'Čtyři pěšci, e5, d4, c4, f4, jestli tě láká riziko; jinak Jf3, Se2 a klidná hra na prostor.',
+      planNoirs: '...d6 a útok na e5, výměna a využití polí, která za sebou bílí pěšci nechali.',
+      piege:
+        'Černého jezdce na začátku třikrát za sebou zaženou: než ho vyšleš, dobře spočítej pole pro ústup.',
+    },
+    'gambit-dame': {
+      nom: 'Dámský gambit',
+      alias: 'dámský gambit, dámského gambitu',
+      idee: 'Není to skutečný gambit: když černý vezme na c4, bílý získá pěšce zpět, kdy chce, tahem e3 nebo Da4.',
+      structure: 'Napětí v centru mezi c4 a d5. Všechno závisí na tom, kdo vezme první a čím.',
+      planBlancs:
+        'Jc3, Jf3, Sg5, e3: vyvíjíš se, držíš napětí a menšinový útok na dámském křídle přijde později.',
+      planNoirs: 'Držet d5 tahem e6 nebo c6, nebo vzít na c4 a vrátit centrum výměnou za vývin.',
+      piege:
+        'Sloní past: po Sg5 Jbd7 ztrácí braní Jxd5 figuru kvůli Jxd5 Sxd8 Sb4+. Neber „vázaného“ pěšce, který vázaný není.',
+    },
+    'gambit-dame-accepte': {
+      nom: 'Přijatý dámský gambit',
+      alias: 'přijatý dámský gambit, přijatého dámského gambitu',
+      idee: 'Hned vrátit centrum, získat čas a rozestavět figury. Pěšce si černý neudrží a o to ani nejde.',
+      structure:
+        'Bílí pěšci e3-d4 proti černému někde na sloupci c; bílý má pohyblivé centrum, černý sloupec c.',
+      planBlancs:
+        'e3 nebo e4, vzít zpět na c4 a ve správnou chvíli postoupit d4-d5. Vzniklý izolovaný pěšec je zbraň, ne vada.',
+      planNoirs: '...e6, ...c5 a ...Jc6 a útok na d4. Střelec c8 vyjde dřív, než ho zavřou.',
+      piege:
+        'Nesnaž se udržet pěšce c4 tahem ...b5: bílý zahraje a4 a struktura dámského křídla se zhroutí.',
+    },
+    slave: {
+      nom: 'Slovanská obrana',
+      alias: 'slovanská obrana, slovanskou obranu, slovanské obraně, slovanská',
+      idee: 'Bránit d5 tahem c6, ne e6: střelec c8 si nechá cestu ven a v tom je celý rozdíl proti běžnému dámskému gambitu.',
+      structure:
+        'Velmi pevní pěšci na c6 a d5. Černý nemá slabiny, ale ani hru, dokud nezahraje ...dxc4 nebo ...e6.',
+      planBlancs: 'Jf3, Jc3, e3, potom Sd3 a 0-0; pak se hledá e4 k otevření centra.',
+      planNoirs:
+        '...dxc4 a po něm ...Sf5 nebo ...b5, nebo pomalý plán ...e6, ...Jbd7 a později ...dxc4.',
+      piege:
+        'Past výměnné varianty: po 3…c6 4.cxd5 cxd5 je pozice zcela symetrická a bílému nic nedává. Měň takhle, jen když chceš remízu.',
+    },
+    londres: {
+      nom: 'Londýnský systém',
+      alias: 'londýnský systém, londýnského systému, londýnský',
+      idee: 'Vyvést střelce dřív než e3, aby se nezavřel. Je to systém: stejných šest tahů, ať černý hraje cokoli.',
+      structure:
+        'Bílí pěšci na d4 a e3, černý na d5, zavřené centrum. Hraje se o pole e5 a na královském křídle.',
+      planBlancs:
+        'e3, Sd3, Jbd2, c3, pak Je5 a pomalý útok na černého krále. Nic se neučí nazpaměť, všemu je třeba rozumět.',
+      planNoirs:
+        'Bojovat o e5 tahy ...Jbd7 a ...c5, nebo vyměnit střelce f4 tahem ...Sd6. Bez toho střelce systém ztrácí zuby.',
+      piege:
+        'Nehraj Sd3, dokud střelec c8 nevyšel: černý odpoví Sf5 a vymění tvého nejlepšího útočníka.',
+    },
+    'nimzo-indienne': {
+      nom: 'Nimcovičova indická obrana',
+      alias:
+        'nimcovičova indická obrana, nimcovičovu indickou obranu, nimcovičova indická, nimcovič',
+      idee: 'Svázat jezdce na c3 a zabránit e4. Černý mění střelce za jezdce a získá kontrolu nad světlými poli.',
+      structure:
+        'Po ...Sxc3 má bílý často zdvojené pěšce na c: slabina proti dvojici střelců. Celá partie začíná touhle výměnou.',
+      planBlancs:
+        'a3 a vynucení výměny, nebo Dc2 a vyhnutí se jí. Pak e4 za každou cenu a dvojice střelců v otevřené pozici.',
+      planNoirs: 'Co nejdéle bránit e4, zafixovat zdvojené pěšce na c a hrát ...c5, ...d6, ...Jc6.',
+      piege:
+        'Nedávej střelce z b4 zadarmo: když odejde, aniž vyprovokoval a3 nebo zdvojil pěšce, černý ztratil dvojici pro nic.',
+    },
+    'est-indienne': {
+      nom: 'Královská indická obrana',
+      alias:
+        'královská indická obrana, královskou indickou obranu, královské indické obraně, královská indická',
+      idee: 'Nechat bílému celé centrum, zarošovat za střelce g7 a pak to všechno vyhodit do vzduchu tahem ...e5.',
+      structure:
+        'Velké bílé centrum, pěšcový řetěz a bitva křídel: bílý na dámském, černý na královském.',
+      planBlancs:
+        'e4, Se2, 0-0, pak d5 a postup c5 na dámském křídle. Drž centrum a neboj se útoku černého předčasně.',
+      planNoirs:
+        '...e5, potom ...f5, ...g4 a pěšci na bílého krále. Nejostřejší zahájení proti 1.d4.',
+      piege:
+        'Když se centrum zavře tahem d5 a ...f5 ještě nepadlo, tvůj útok nemá střelivo: závod je prohraný ještě před startem.',
+    },
+    grunfeld: {
+      nom: 'Grünfeldova obrana',
+      alias: 'grünfeldova obrana, grünfeldovu obranu, grünfeldově obraně, grünfeld',
+      idee: 'Udeřit na centrum ještě před rošádou. Černý centrum přenechá, aby na ně útočil figurami: vzorové hypermoderní zahájení.',
+      structure:
+        'Velké bílé pěšcové centrum c3-d4-e4 proti střelci g7 a pěšcům ...c5. Všechno závisí na tom, jak je to centrum pevné.',
+      planBlancs: 'Postavit e4-d4-c3 a jít vpřed: když centrum vydrží, drtí. Se3, Jf3, Se2, 0-0.',
+      planNoirs: '...Sg7, ...c5, ...Jc6 a tlak na d4. Celá partie se točí kolem střelce g7.',
+      piege: 'Neber pěšce d4 dámou příliš brzy: bílý získá dvě tempa a tvůj král ještě nerošoval.',
+    },
+    catalane: {
+      nom: 'Katalánské zahájení',
+      alias: 'katalánské zahájení, katalánského zahájení, katalánská, katalánský',
+      idee: 'Střelec na g2 hledí na d5 přes celou šachovnici. Pomalý tlak bez rizika, kterému se bez plánu čelí velmi těžko.',
+      structure:
+        'Bílý pěšec na d4, černý na d5, často vyměněný na c4, a otevřená dlouhá bílá diagonála.',
+      planBlancs: 'Sg2, 0-0, Dc2 nebo Da4 a zisk c4 zpět, potom e4 nebo tlak po sloupci c a na d5.',
+      planNoirs:
+        'Držet c4 tahy ...b5 a ...Sb7, nebo pěšce vrátit a zahrát ...c5, aby se otevřela diagonála vlastnímu střelci.',
+      piege: 'Vrátit pěšce c4 a nezískat za to ...c5 nechá černého dvacet tahů úplně bez hry.',
+    },
+    hollandaise: {
+      nom: 'Holandská obrana',
+      alias: 'holandská obrana, holandskou obranu, holandské obraně, holandská',
+      idee: 'Hrát od prvního tahu na ...e5 a získat útok na královském křídle. Cena je známá: slábne pole e6 a diagonála ke králi.',
+      structure:
+        'Černí pěšci na f5 a e6 nebo g6, zavřené centrum a sloupec f, který slouží oběma stranám.',
+      planBlancs: 'g3 a Sg2 k využití světlých polí, nebo Stauntonův gambit e4 a hned otevřít.',
+      planNoirs:
+        '...Jf6, ...e6, ...Se7, 0-0, pak ...De8 a ...e5. Postup e5 je celý smysl zahájení.',
+      piege:
+        'V prvních tazích pozor na Dh5+ a střelce na g5: díra na e6 a diagonála h5-e8 jsou vadou prvního tahu.',
+    },
+    anglaise: {
+      nom: 'Anglická hra',
+      alias: 'anglická hra, anglickou hru, anglické hře, anglická',
+      idee: 'Obrácená sicilská s tempem navíc. Dostaneš d5 pod kontrolu a nezavážeš se ani jedním centrálním pěšcem.',
+      structure:
+        'Velmi proměnlivá: přechází skoro do všeho. To je její síla a důvod, proč se hraje jako systém, ne jako teorie.',
+      planBlancs: 'Jc3, g3, Sg2, Jf3, 0-0, pak postup d4 nebo b4 podle toho, co černý postavil.',
+      planNoirs:
+        '...e5 pro symetrii, ...Jf6 a ...e6 k převedení do dámského gambitu, nebo ...c5 k boji na dámském křídle.',
+      piege:
+        'Nehraj d4 příliš brzy: převedení do dámského gambitu zruší smysl zahájení a pošle tě do teorie, které se vyhýbalo.',
+    },
+    reti: {
+      nom: 'Rétiho hra',
+      alias: 'rétiho hra, rétiho hru, rétiho zahájení, réti',
+      idee: 'Útočit na pěšce d5 z dálky a nedat do centra ani jednoho pěšce. Centrum se bere figurami, ne pěšci.',
+      structure: 'Na začátku žádný bílý pěšec v centru, střelec na g2 a trvalý tlak na d5 a c6.',
+      planBlancs:
+        'g3, Sg2, 0-0, b3 a Sb2: dva střelci na dlouhých diagonálách, pak d4 nebo e4, až pozice dozraje.',
+      planNoirs:
+        'Držet d5 tahy ...c6 a ...e6, nebo vzít na c4 a zahrát ...Sf5, aby střelec vyšel před zavřením.',
+      piege:
+        'Vzít na c4 a snažit se pěšce udržet stojí dámské křídlo: bílý zahraje a4 a černá struktura se rozpadne.',
+    },
+  },
+
   lecons: {
     bases: {
       valeurs: {
