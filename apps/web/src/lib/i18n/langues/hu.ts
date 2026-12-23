@@ -1405,6 +1405,12 @@ export const hu: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'a játszmapontszámod alapján',
+      puzzle: 'a feladványpontszámod alapján becsülve',
+      test: 'a szintfelmérőd alapján',
+      declare: 'a regisztrációkor megadottak alapján',
+    },
     title: 'A szinted',
     intro:
       'A tananyag nem fejezetek szerint, hanem aszerint, mi kerül a te szinteden a legtöbb pontba. Itt nincs új tudnivaló, csak a sorrend.',
@@ -2414,6 +2420,7 @@ export const hu: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, üres',
     pieces: {
       wp: 'Világos gyalog',
       wn: 'Világos huszár',

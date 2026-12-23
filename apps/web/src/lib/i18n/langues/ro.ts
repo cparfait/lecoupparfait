@@ -1415,6 +1415,12 @@ export const ro: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'după clasamentul tău din partide',
+      puzzle: 'estimat după clasamentul din puzzle-uri',
+      test: 'după testul tău de nivel',
+      declare: 'după ce ai declarat la înscriere',
+    },
     title: 'Treapta ta',
     intro:
       'Programul ordonat nu pe capitole, ci după ce te costă cele mai multe puncte la nivelul tău. Nimic nou de învățat aici, doar ordinea.',
@@ -2428,6 +2434,7 @@ export const ro: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, goală',
     pieces: {
       wp: 'Pion alb',
       wn: 'Cal alb',

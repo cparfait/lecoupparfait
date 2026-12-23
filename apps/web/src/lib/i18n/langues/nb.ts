@@ -1339,6 +1339,12 @@ export const nb: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'ut fra partiratingen din',
+      puzzle: 'anslått fra oppgaveratingen din',
+      test: 'ut fra nivåtesten din',
+      declare: 'ut fra det du oppga ved registrering',
+    },
     title: 'Trinnet ditt',
     intro:
       'Programmet, ordnet ikke etter kapitler, men etter hva som koster deg flest poeng på ditt nivå. Ikke noe nytt å lære her, bare rekkefølgen.',
@@ -2325,6 +2331,7 @@ export const nb: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tomt',
     pieces: {
       wp: 'Hvit bonde',
       wn: 'Hvit springer',

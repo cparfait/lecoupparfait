@@ -1559,6 +1559,12 @@ export const fr = {
   },
 
   tier: {
+    sources: {
+      partie: 'd’après ton classement en partie',
+      puzzle: 'estimé d’après ton classement de puzzles',
+      test: 'd’après ton test de niveau',
+      declare: 'd’après ce que tu as déclaré à l’inscription',
+    },
     title: 'Ton palier',
     intro:
       'Le programme rangé non plus par chapitres, mais par ce qui coûte le plus de points à ton niveau. Rien de nouveau à apprendre ici — seulement l’ordre dans lequel le faire.',
@@ -2163,6 +2169,32 @@ export const fr = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Ouvertures de flanc',
+        texte:
+          'Tout ce qui ne commence ni par 1.e4 ni par 1.d4 d5 : l’anglaise, la Réti, la hollandaise, le Benoni.',
+      },
+      B: {
+        nom: 'Semi-ouvertes',
+        texte:
+          '1.e4 suivi d’autre chose que 1…e5 : la sicilienne, la Caro-Kann, la Pirc, la scandinave.',
+      },
+      C: {
+        nom: 'Ouvertes et française',
+        texte:
+          '1.e4 e5 : l’espagnole, l’italienne, le gambit du roi, ainsi que la défense française.',
+      },
+      D: {
+        nom: 'Fermées et Grünfeld',
+        texte: '1.d4 d5 : le gambit dame et ses innombrables ramifications, plus la Grünfeld.',
+      },
+      E: {
+        nom: 'Indiennes',
+        texte:
+          '1.d4 Cf6 sans 2…d5 : la nimzo-indienne, l’ouest-indienne, l’est-indienne, la catalane.',
+      },
+    },
     englishName: 'Nom anglais : {nom}',
     movesCount: '{n} coups',
     movesCountOne: '{n} coup',
@@ -2621,6 +2653,7 @@ export const fr = {
   },
 
   editor: {
+    emptySquare: '{c}, vide',
     // Le nom d'une pièce s'accorde à sa couleur : « Tour blanche », « Roi blanc ».
     pieces: {
       wp: 'Pion blanc',

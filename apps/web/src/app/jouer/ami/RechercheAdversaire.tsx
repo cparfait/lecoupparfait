@@ -17,11 +17,10 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { Loader2, Search } from 'lucide-react'
 import clsx from 'clsx'
-import { SPEED_LABELS, TIME_CONTROLS } from '@coupparfait/core'
+import { TIME_CONTROLS } from '@coupparfait/core'
 import { Button, Card, SectionTitle } from '@/components/ui/index.tsx'
-import { localeDuContenu, useT } from '@/lib/i18n/index.tsx'
+import { useT } from '@/lib/i18n/index.tsx'
 import { deGaucheADroite } from '@/lib/i18n/sens.ts'
-import { usePreferences } from '@/lib/store/preferences.ts'
 import { useAppariement } from '@/lib/game/useAppariement.ts'
 
 /**
@@ -59,7 +58,6 @@ export function RechercheAdversaire({
 }) {
   const t = useT()
   const router = useRouter()
-  const contenu = usePreferences((state) => localeDuContenu(state.locale))
   const [cadence, setCadence] = useState(
     CADENCES.includes(cadenceInitiale) ? cadenceInitiale : '300+3',
   )
@@ -153,7 +151,7 @@ export function RechercheAdversaire({
         })}
       </div>
       <p className="mt-2 text-xs leading-relaxed text-faint">
-        {t('appariement.categoryNote', { categorie: SPEED_LABELS[categorie][contenu] })}
+        {t('appariement.categoryNote', { categorie: t(`common.${categorie}`) })}
       </p>
 
       {erreur && (

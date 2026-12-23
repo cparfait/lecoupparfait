@@ -1514,6 +1514,12 @@ export const de: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'nach deiner Partiewertung',
+      puzzle: 'geschätzt nach deiner Aufgabenwertung',
+      test: 'nach deinem Einstufungstest',
+      declare: 'nach deiner Angabe bei der Anmeldung',
+    },
     title: 'Deine Stufe',
     intro:
       'Der Lehrplan, geordnet nicht nach Kapiteln, sondern danach, was dich auf deinem Niveau am meisten Punkte kostet. Hier gibt es nichts Neues zu lernen, nur die Reihenfolge.',
@@ -2114,6 +2120,31 @@ export const de: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Flankeneröffnungen',
+        texte:
+          'Alles, was weder mit 1.e4 noch mit 1.d4 d5 beginnt: Englisch, Réti, Holländisch, Benoni.',
+      },
+      B: {
+        nom: 'Halboffene Spiele',
+        texte:
+          '1.e4, gefolgt von etwas anderem als 1…e5: Sizilianisch, Caro-Kann, Pirc, Skandinavisch.',
+      },
+      C: {
+        nom: 'Offene Spiele und Französisch',
+        texte: '1.e4 e5: Spanisch, Italienisch, Königsgambit, dazu die Französische Verteidigung.',
+      },
+      D: {
+        nom: 'Geschlossene Spiele und Grünfeld',
+        texte:
+          '1.d4 d5: das Damengambit mit seinen unzähligen Verzweigungen, dazu Grünfeld-Indisch.',
+      },
+      E: {
+        nom: 'Indische Verteidigungen',
+        texte: '1.d4 Sf6 ohne 2…d5: Nimzo-Indisch, Damenindisch, Königsindisch, Katalanisch.',
+      },
+    },
     englishName: 'Englischer Name: {nom}',
     movesCount: '{n} Züge',
     movesCountOne: '{n} Zug',
@@ -2541,6 +2572,7 @@ export const de: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, leer',
     pieces: {
       wp: 'Weißer Bauer',
       wn: 'Weißer Springer',

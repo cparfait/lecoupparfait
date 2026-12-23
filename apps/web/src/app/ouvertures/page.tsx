@@ -43,12 +43,9 @@ export default function OpeningsPage() {
   /*
     La langue du **contenu**, et non celle de l'interface.
 
-    L'interface existe dans trente-six langues ; les explications de coups, les
-    définitions de motifs et les noms d'ouvertures sont rédigés, pas traduits,
-    et le cœur ne les produit qu'en français et en anglais. Toute frontière vers
-    le cœur passe donc par `localeDuContenu`, qui ramène les trente-quatre
-    autres à l'anglais. Sans cela, choisir le polonais produirait des phrases
-    qui n'existent pas.
+    Le cœur compose ses phrases dans une douzaine de langues ; l'interface en a
+    trois fois plus. Toute frontière vers le cœur passe donc par
+    `localeDuContenu`, qui ramène les autres à l'anglais.
   */
   const locale = usePreferences((state) => localeDuContenu(state.locale))
 
@@ -501,7 +498,7 @@ export default function OpeningsPage() {
                     setVolume(volume === entry.id ? null : entry.id)
                     setQuery('')
                   }}
-                  title={entry.description.fr}
+                  title={t(entry.description)}
                   className={clsx(
                     // 26 points de haut ne se visent pas au pouce : la zone
                     // touchable monte à 36 sans changer la typographie.
@@ -511,14 +508,16 @@ export default function OpeningsPage() {
                       : 'border-line text-muted hover:bg-surface-hover',
                   )}
                 >
-                  {entry.id} · {entry.name.fr}
+                  {entry.id} · {t(entry.name)}
                 </button>
               ))}
             </div>
 
             {volume && (
               <p className="mt-2.5 text-xs leading-relaxed text-muted">
-                {ECO_VOLUMES.find((entry) => entry.id === volume)?.description.fr}
+                {ECO_VOLUMES.filter((entry) => entry.id === volume).map((entry) =>
+                  t(entry.description),
+                )}
               </p>
             )}
           </Card>

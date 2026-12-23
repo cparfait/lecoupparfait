@@ -1521,6 +1521,12 @@ export const en: Dictionary = {
   },
 
   tier: {
+    sources: {
+      partie: 'from your game rating',
+      puzzle: 'estimated from your puzzle rating',
+      test: 'from your level test',
+      declare: 'from what you told us when signing up',
+    },
     title: 'Your tier',
     intro:
       'The curriculum ordered not by chapters but by what costs you the most points at your level. Nothing new to learn here — only the order in which to do it.',
@@ -2124,6 +2130,28 @@ export const en: Dictionary = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Flank openings',
+        texte: 'Everything that is neither 1.e4 nor 1.d4 d5: English, Réti, Dutch, Benoni.',
+      },
+      B: {
+        nom: 'Semi-open games',
+        texte: '1.e4 followed by anything but 1…e5: Sicilian, Caro-Kann, Pirc, Scandinavian.',
+      },
+      C: {
+        nom: 'Open games and French',
+        texte: '1.e4 e5: Ruy Lopez, Italian, King’s Gambit, plus the French Defence.',
+      },
+      D: {
+        nom: 'Closed games and Grünfeld',
+        texte: '1.d4 d5: the Queen’s Gambit and its countless branches, plus the Grünfeld.',
+      },
+      E: {
+        nom: 'Indian defences',
+        texte: '1.d4 Nf6 without 2…d5: Nimzo-Indian, Queen’s Indian, King’s Indian, Catalan.',
+      },
+    },
     englishName: 'English name: {nom}',
     movesCount: '{n} moves',
     movesCountOne: '{n} move',
@@ -2571,6 +2599,7 @@ export const en: Dictionary = {
   },
 
   editor: {
+    emptySquare: '{c}, empty',
     pieces: {
       wp: 'White pawn',
       wn: 'White knight',

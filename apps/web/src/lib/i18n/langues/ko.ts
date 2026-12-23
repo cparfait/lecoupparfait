@@ -1312,6 +1312,12 @@ export const ko: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: '대국 레이팅 기준',
+      puzzle: '퍼즐 레이팅으로 추정',
+      test: '레벨 테스트 기준',
+      declare: '가입할 때 알려 준 내용 기준',
+    },
     title: '내 단계',
     intro:
       '장 순서가 아니라 지금 레벨에서 점수를 가장 많이 잃는 순서로 정리한 과정입니다. 새로 배울 내용은 없고 순서만 있습니다.',
@@ -2275,6 +2281,7 @@ export const ko: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, 비어 있음',
     pieces: {
       wp: '백 폰',
       wn: '백 나이트',

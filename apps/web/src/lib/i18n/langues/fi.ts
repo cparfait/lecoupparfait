@@ -1337,6 +1337,12 @@ export const fi: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'pelireitinkisi mukaan',
+      puzzle: 'arvio tehtäväreitingistäsi',
+      test: 'tasotestisi mukaan',
+      declare: 'rekisteröityessä ilmoitetun mukaan',
+    },
     title: 'Tasosi',
     intro:
       'Ohjelma, joka ei etene luvuittain vaan sen mukaan, mikä maksaa sinulle tasollasi eniten pisteitä. Ei uutta opittavaa, vain järjestys.',
@@ -2319,6 +2325,7 @@ export const fi: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tyhjä',
     pieces: {
       wp: 'Valkea sotilas',
       wn: 'Valkea ratsu',

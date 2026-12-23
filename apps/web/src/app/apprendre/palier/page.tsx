@@ -38,7 +38,7 @@ import {
   TrendingUp,
 } from 'lucide-react'
 import clsx from 'clsx'
-import { motifCopy, SPEED_LABELS, type MotifId, type SpeedCategory } from '@coupparfait/core'
+import { motifCopy, type MotifId, type SpeedCategory } from '@coupparfait/core'
 import { AutresDeLaSection } from '@/components/layout/AutresDeLaSection.tsx'
 import { Button, ButtonLink, Card, Chip, TitreDePage } from '@/components/ui/index.tsx'
 import { EnTeteDeCarte } from '@/components/ui/EnTeteDeCarte.tsx'
@@ -86,12 +86,9 @@ export default function PalierPage() {
   /*
     La langue du **contenu**, et non celle de l'interface.
 
-    L'interface existe dans trente-six langues ; les explications de coups, les
-    définitions de motifs et les noms d'ouvertures sont rédigés, pas traduits,
-    et le cœur ne les produit qu'en français et en anglais. Toute frontière vers
-    le cœur passe donc par `localeDuContenu`, qui ramène les trente-quatre
-    autres à l'anglais. Sans cela, choisir le polonais produirait des phrases
-    qui n'existent pas.
+    Le cœur compose ses phrases dans une douzaine de langues ; l'interface en a
+    trois fois plus. Toute frontière vers le cœur passe donc par
+    `localeDuContenu`, qui ramène les autres à l'anglais.
   */
   const locale = usePreferences((state) => localeDuContenu(state.locale))
   const t = useT()
@@ -185,12 +182,12 @@ export default function PalierPage() {
                 {niveau.elo}
               </p>
               <p className="text-[13px] leading-relaxed text-muted">
-                {LIBELLE_SOURCE[niveau.source]}
+                {t(LIBELLE_SOURCE[niveau.source])}
                 {diagnostic?.partie && niveau.source === 'partie' && (
                   <>
                     {' '}
                     {t(diagnostic.partie.parties > 1 ? 'tier.inGameSpeed' : 'tier.inGameSpeedOne', {
-                      cadence: SPEED_LABELS[diagnostic.partie.categorie][locale].toLowerCase(),
+                      cadence: t(`common.${diagnostic.partie.categorie}`).toLowerCase(),
                       parties: diagnostic.partie.parties,
                     })}
                     {diagnostic.partie.provisoire &&

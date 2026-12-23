@@ -1338,6 +1338,12 @@ export const da: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'ud fra din partirating',
+      puzzle: 'anslået ud fra din opgaverating',
+      test: 'ud fra din niveautest',
+      declare: 'ud fra det, du oplyste ved tilmeldingen',
+    },
     title: 'Dit trin',
     intro:
       'Programmet, ordnet ikke efter kapitler, men efter hvad der koster dig flest point på dit niveau. Intet nyt at lære her, kun rækkefølgen.',
@@ -2322,6 +2328,7 @@ export const da: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, tomt',
     pieces: {
       wp: 'Hvid bonde',
       wn: 'Hvid springer',

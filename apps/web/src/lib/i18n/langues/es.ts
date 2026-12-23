@@ -1506,6 +1506,12 @@ export const es: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'según tu clasificación en partidas',
+      puzzle: 'estimado según tu clasificación de puzles',
+      test: 'según tu prueba de nivel',
+      declare: 'según lo que indicaste al registrarte',
+    },
     title: 'Tu nivel',
     intro:
       'El programa ordenado no por capítulos, sino por lo que más puntos te cuesta a tu nivel. Aquí no hay nada nuevo que aprender: solo el orden en que hacerlo.',
@@ -2103,6 +2109,29 @@ export const es: Traduction = {
   },
 
   openings: {
+    volumes: {
+      A: {
+        nom: 'Aperturas de flanco',
+        texte:
+          'Todo lo que no empieza ni por 1.e4 ni por 1.d4 d5: inglesa, Réti, holandesa, Benoni.',
+      },
+      B: {
+        nom: 'Semiabiertas',
+        texte: '1.e4 seguido de algo distinto de 1…e5: siciliana, Caro-Kann, Pirc, escandinava.',
+      },
+      C: {
+        nom: 'Abiertas y francesa',
+        texte: '1.e4 e5: española, italiana, gambito de rey, además de la defensa francesa.',
+      },
+      D: {
+        nom: 'Cerradas y Grünfeld',
+        texte: '1.d4 d5: el gambito de dama y sus innumerables ramas, más la Grünfeld.',
+      },
+      E: {
+        nom: 'Indias',
+        texte: '1.d4 Cf6 sin 2…d5: nimzoindia, india de dama, india de rey, catalana.',
+      },
+    },
     englishName: 'Nombre inglés: {nom}',
     movesCount: '{n} jugadas',
     movesCountOne: '{n} jugada',
@@ -2530,6 +2559,7 @@ export const es: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, vacía',
     pieces: {
       wp: 'Peón blanco',
       wn: 'Caballo blanco',

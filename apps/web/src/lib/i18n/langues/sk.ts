@@ -1316,6 +1316,12 @@ export const sk: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'podľa tvojho hodnotenia v partiách',
+      puzzle: 'odhad podľa hodnotenia v úlohách',
+      test: 'podľa testu úrovne',
+      declare: 'podľa údaja z registrácie',
+    },
     title: 'Tvoj stupeň',
     intro:
       'Program usporiadaný nie podľa kapitol, ale podľa toho, čo ťa na tvojej úrovni stojí najviac bodov. Nič nové na učenie, len poradie.',
@@ -2287,6 +2293,7 @@ export const sk: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, prázdne',
     pieces: {
       wp: 'Biely pešiak',
       wn: 'Biely jazdec',

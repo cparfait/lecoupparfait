@@ -1331,6 +1331,12 @@ export const is: Traduction = {
   },
 
   tier: {
+    sources: {
+      partie: 'eftir skákstigum þínum',
+      puzzle: 'áætlað út frá þrautastigum þínum',
+      test: 'eftir stöðuprófinu þínu',
+      declare: 'eftir því sem þú gafst upp við skráningu',
+    },
     title: 'Þrepið þitt',
     intro:
       'Námsefnið, ekki raðað eftir köflum heldur eftir því sem kostar þig flest stig á þínu getustigi. Ekkert nýtt að læra hér, aðeins röðin.',
@@ -2316,6 +2322,7 @@ export const is: Traduction = {
   },
 
   editor: {
+    emptySquare: '{c}, autt',
     pieces: {
       wp: 'Hvítt peð',
       wn: 'Hvítur riddari',
