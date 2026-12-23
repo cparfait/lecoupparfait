@@ -3175,29 +3175,189 @@ export const vi: Traduction = {
   paliers: {
     regles: {
       nom: 'Chơi trọn một ván cờ',
+      promesse:
+        'Bạn đã biết cách đi quân. Thứ khiến bạn thua chưa phải là chiến lược, mà là một luật bị quên hoặc một ván thắng mà bạn không biết kết thúc.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Ba luật mà ai cũng quên',
+          pourquoi:
+            'Nhập thành, bắt tốt qua đường và phong cấp quyết định ở trình độ này nhiều ván hơn mọi thứ khác cộng lại. Tưởng bắt tốt qua đường là sai luật thì mất một tốt và tin rằng đối thủ gian lận.',
+        },
+        'mater-avec-roi': {
+          titre: 'Chiếu hết bằng vua và xe',
+          pourquoi:
+            'Tàn cuộc hay gặp nhất mà lại không biết cách thắng. Hòa vì luật năm mươi nước khi đang hơn nhiều: có xảy ra, và mười phút là tránh được.',
+        },
+        'mater-avec-la': {
+          titre: 'Chiếu hết bằng hậu mà không bí nước',
+          pourquoi:
+            'Hòa do hết nước đi là nỗi thất vọng kinh điển khi hơn một hậu. Có một cách để tránh, lúc nào cũng vậy.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Giá trị từng quân',
+          pourquoi:
+            'Đổi xe lấy mã “vì đó là đổi quân” là mất hai tốt. Thang điểm không đoán được, chỉ cần học một lần.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Nhận ra chiếu hết trong một nước',
+          pourquoi:
+            'Trước khi tìm kế hoạch, phải thấy nước chiếu hết khi nó ở đó. Đây cũng là thứ luyện nhanh nhất: năm mươi thế cờ, rồi mắt tự thấy.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Không còn biếu quân',
+      promesse:
+        'Bạn biết kết thúc ván cờ và chiếu hết. Điều làm mất nhiều điểm nhất bây giờ rất đơn giản: một quân để ở ô bị tấn công, và ván cờ đảo chiều.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Thấy quân đang treo',
+          pourquoi:
+            'Ở bậc này, phần lớn ván cờ do một quân không được bảo vệ quyết định, không phải đòn phối hợp. Đó là phản xạ duy nhất đáng giá hàng trăm điểm.',
+        },
+        'la-fourchette-de': {
+          titre: 'Đòn bắt đôi của mã',
+          pourquoi:
+            'Nước đi của mã là thứ người mới khó thấy nhất, và nó cũng trừng phạt nặng nhất. Ở đây cứ ba ván thì một ván do bắt đôi quyết định.',
+        },
+        'les-quatre-mats': {
+          titre: 'Bốn kiểu chiếu hết hay mắc',
+          pourquoi:
+            'Scholar, Fool, Légal, Shilling: bạn sẽ gặp đủ trong mười ván đầu mà không hiểu chuyện gì xảy ra. Biết rồi thì chống được mà không cần nghĩ.',
+        },
+        'le-mat-du': {
+          titre: 'Chiếu hết hàng cuối',
+          pourquoi:
+            'Ba tốt trước vua đã nhập thành và một xe xuống hàng cuối. Kiểu chiếu hết phổ biến nhất ở mọi trình độ.',
+        },
+        'les-trois-principes': {
+          titre: 'Ba nguyên tắc khai cuộc',
+          pourquoi:
+            'Không cần lý thuyết: một tốt ở trung tâm, đưa quân ra, vua an toàn. Ba ý là đủ để không còn thua ngay ở nước thứ mười.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Thấy điều đối thủ đang chuẩn bị',
+      promesse:
+        'Bạn không còn cho không quân nữa. Điều kìm bạn lại là nhìn nước của mình mà không nhìn nước của đối thủ: đắt nhất là đòn bạn không thấy trước.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Ghim quân',
+          pourquoi:
+            'Quân đứng trước vua không đi được nữa, và ai cũng tấn công được nó. Quanh mức 1000 điểm, đây là mô típ hay dính nhất mà không biết tên.',
+        },
+        'l-attaque-a': {
+          titre: 'Tấn công mở',
+          pourquoi:
+            'Một nước mở đường cho quân khác: hai mối đe dọa cùng lúc. Không chống được nếu chưa từng thấy.',
+        },
+        'le-memo-avant': {
+          titre: 'Danh sách kiểm tra trước mỗi nước',
+          pourquoi:
+            'Bốn câu hỏi, mười giây: điều gì vừa đổi, đối thủ đang tấn công gì, mình để treo gì, nước của mình có vững không. Đó là khác biệt đo được giữa 1000 và 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Chiếu hết trong hai nước',
+          pourquoi:
+            'Tính trước hai nước bắt buộc. Bài tập này dạy cách tính, và có ích cả khi không có chiếu hết.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Bốn lỗi khai cuộc kinh điển',
+          pourquoi:
+            'Ra hậu quá sớm, đi một quân hai lần, đẩy tốt biên, quên nhập thành. Mỗi thói quen làm mất một nhịp mỗi ván.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Chơi có kế hoạch',
+      promesse:
+        'Bạn thấy đòn chiến thuật của cả hai bên. Vấn đề ở chỗ khác: khi không có gì để ăn, bạn không biết làm gì và chờ đối thủ sai.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Cột mở',
+          pourquoi:
+            'Câu hỏi đầu tiên của trung cuộc yên tĩnh: xe đi đâu? Câu trả lời gần như luôn giống nhau và đọc được từ cấu trúc tốt.',
         },
         'l-avant-poste': {
           titre: 'Tiền đồn',
+          pourquoi:
+            'Một mã ở ô không tốt nào tấn công được đáng giá hơn một xe đứng sai chỗ. Ý tưởng thế trận đầu tiên thật sự thay đổi ván cờ.',
+        },
+        'les-enjeux-de': {
+          titre: 'Khai cuộc của bạn muốn gì',
+          pourquoi:
+            'Mười nước lý thuyết chẳng ích gì nếu đến nước mười một không biết mình tìm gì. Kế hoạch gói trong ba câu cho mỗi khai cuộc.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Loại bỏ quân bảo vệ',
+          pourquoi: 'Chiến thuật phục vụ kế hoạch: bỏ quân đang giữ tất cả, và thế cờ tự sụp đổ.',
+        },
+        'la-securite-du': {
+          titre: 'An toàn của cả hai vua',
+          pourquoi:
+            'Biết khi nào tấn công vua đối phương và khi nào vua mình gặp nguy. Tấn công quá sớm đắt hơn tấn công bị bỏ lỡ.',
         },
       },
     },
     technique: {
       nom: 'Chuyển hóa và cầm cự',
+      promesse:
+        'Bạn chơi có kế hoạch và không còn bị bất ngờ. Điều còn thiếu là kỹ thuật: thế thắng kết thúc hòa và tàn cuộc chơi theo cảm tính.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Đối vua',
+          pourquoi:
+            'Thiếu ý này thì không tàn cuộc tốt nào thắng hay giữ được. Học trong một bài, dùng cả đời.',
+        },
+        'la-regle-du': {
+          titre: 'Quy tắc hình vuông',
+          pourquoi:
+            'Liếc một cái là biết vua có đuổi kịp tốt không. Nó thay cho việc tính sáu nước và không bao giờ sai.',
+        },
+        'les-finales-objectif': {
+          titre: 'Tàn cuộc có mục tiêu rõ ràng',
+          pourquoi:
+            '3568 thế cờ được sắp xếp, có mục tiêu cho sẵn (thắng hoặc giữ hòa) và máy tính phòng thủ tốt nhất có thể. Bài luyện có lợi nhất ở bậc này.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Đòn thí quân tính được',
+          pourquoi:
+            'Quanh mức 1600, số lần bỏ lỡ thí quân ít hơn số lần thí sai. Bài tập dạy kiểm tra trước khi cho.',
+        },
+        'le-roi-devient': {
+          titre: 'Vua trở thành quân chiến đấu',
+          pourquoi:
+            'Ở tàn cuộc, vua tấn công. Ai mắc lại ở đây thường giấu vua theo thói quen và mất nhịp ở từng nước.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Phòng ngừa trước khi tiến',
+      promesse:
+        'Bạn có kỹ thuật và kế hoạch. Khoảng cách tới 2200 là chơi chống lại ý tưởng của đối thủ, không chỉ vì ý tưởng của mình, và không bao giờ thua một ván đã thắng nữa.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Đòn xiên và tia X',
+          pourquoi:
+            'Những mô típ vẫn đắt giá ở trình độ cao, vì chúng tác động xuyên qua quân và khó kiểm tra khi thiếu thời gian.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Con đường thắng duy nhất trong nhiều tàn cuộc: đối thủ buộc phải đi và nước nào cũng làm mọi thứ tệ hơn. Nó được chuẩn bị, không phải tình cờ gặp.',
+        },
+        'relire-ses-propres': {
+          titre: 'Đọc lại ván cờ của mình',
+          pourquoi:
+            'Đến đây bài học chung ít tác dụng: điều còn phải sửa là của riêng bạn và chỉ đọc được ở một nơi, trong các ván của bạn.',
+        },
+        'les-positions-ou': {
+          titre: 'Những thế cờ mà mọi quân đều được bảo vệ',
+          pourquoi:
+            'Thí quân thế trận và tấn công dài hạn: thứ còn lại khi không có chiến thuật. Điểm trên 1900 nằm ở đó.',
+        },
+      },
     },
   },
 
@@ -3300,6 +3460,16 @@ export const vi: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Giá trị từng quân',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Chiếu hết hàng cuối',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Quân bị bẫy',
@@ -3314,8 +3484,28 @@ export const vi: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Vua trở thành quân chiến đấu',
+      },
+      opposition: {
+        title: 'Đối vua',
+      },
+      'regle-du-carre': {
+        title: 'Quy tắc hình vuông',
+      },
       'pion-passe': {
         title: 'Tốt thông',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Ghim quân',
+      },
+      decouverte: {
+        title: 'Tấn công mở',
+      },
+      'elimination-defenseur': {
+        title: 'Loại bỏ quân bảo vệ',
       },
     },
   },

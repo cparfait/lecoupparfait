@@ -3252,29 +3252,190 @@ export const tr: Traduction = {
   paliers: {
     regles: {
       nom: 'Bir oyunu sonuna kadar götürmek',
+      promesse:
+        'Taşların nasıl gittiğini biliyorsun. Sana oyun kaybettiren henüz strateji değil: unutulan bir kural ya da bitiremediğin kazanılmış bir oyun.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Herkesin unuttuğu üç kural',
+          pourquoi:
+            'Rok, geçerken alma ve terfi bu seviyede geri kalan her şeyden çok oyun belirler. Geçerken almayı kural dışı sanmak bir piyona ve rakibin hile yaptığı inancına mal olur.',
+        },
+        'mater-avec-roi': {
+          titre: 'Şah ve kaleyle mat',
+          pourquoi:
+            'En sık ulaşılan ama kazanması bilinmeyen oyun sonu. Bunca üstünlükle elli hamle kuralından beraberlik: olur, on dakika bunu önler.',
+        },
+        'mater-avec-la': {
+          titre: 'Pat yapmadan vezirle mat',
+          pourquoi:
+            'Pat, bir vezir önde olanın klasik hayal kırıklığıdır. Bunu önleyen tek bir yöntem var, hep aynısı.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Her taşın değeri',
+          pourquoi:
+            '“Değişim işte” diye kaleyi ata vermek iki piyona mal olur. Ölçek tahmin edilmez, bir kez öğrenilir.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tek hamlede matı tanımak',
+          pourquoi:
+            'Plan aramadan önce, oradayken matı görmek gerekir. En hızlı çalışılan şey de budur: elli konum ve göz bunu kendi yapar.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Artık taş hediye etmemek',
+      promesse:
+        'Bir oyunu bitirebiliyor ve mat edebiliyorsun. Şimdi en çok puan kaybettiren ince bir şey değil: saldırı altındaki karede bırakılan bir taş ve oyun el değiştirir.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Asılı olanı görmek',
+          pourquoi:
+            'Bu basamakta oyunların çoğunu bir kombinezon değil, savunmasız bir taş belirler. Yüzlerce puan değerindeki tek refleks budur.',
+        },
+        'la-fourchette-de': {
+          titre: 'At çatalı',
+          pourquoi:
+            'Yeni başlayanların hamlelerini en az gördüğü taş attır, en çok cezalandıran da odur. Bu seviyede her üç oyundan birini bir çatal belirler.',
+        },
+        'les-quatre-mats': {
+          titre: 'Düşülen dört mat',
+          pourquoi:
+            'Çoban, aptal, Légal, Shilling: ilk on oyununda hepsini yersin ve ne olduğunu anlamazsın. Bilen, düşünmeden savuşturur.',
+        },
+        'le-mat-du': {
+          titre: 'Son yatay matı',
+          pourquoi:
+            'Rok yapmış şahın önünde üç piyon ve son yataya inen bir kale. Her seviyede en sık görülen mat.',
+        },
+        'les-trois-principes': {
+          titre: 'Açılışın üç ilkesi',
+          pourquoi:
+            'Ezber yok: merkeze bir piyon, taşlar dışarı, şah güvende. Onuncu hamlede bir daha kaybetmiş olmamak için üç fikir yeter.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Rakibin ne hazırladığını görmek',
+      promesse:
+        'Artık taş hediye etmiyorsun. Seni tutan, kendi hamlelerine bakıp onunkilere bakmaman: pahalıya patlayan taktikler, geldiğini görmediklerindir.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Açmaz',
+          pourquoi:
+            'Şahın önündeki taş artık oynayamaz ve herkes ona saldırabilir. 1000 puan civarında adını bilmeden en çok çekilen motif budur.',
+        },
+        'l-attaque-a': {
+          titre: 'Açarak saldırı',
+          pourquoi:
+            'Başka bir taşın hattını açan hamle: tek hamlede iki tehdit. Hiç görmediysen savuşturamazsın.',
+        },
+        'le-memo-avant': {
+          titre: 'Her hamleden önce kontrol listesi',
+          pourquoi:
+            'Dört soru, on saniye: ne değişti, neye saldırıyor, neyi asılı bırakıyorum, hamlem tutuyor mu. 1000 ile 1300 arasındaki ölçülebilir fark budur.',
+        },
+        'le-mat-en': {
+          titre: 'İki hamlede mat',
+          pourquoi:
+            'Zorunlu iki hamle ilerisi. Hesaplamayı öğreten alıştırma budur ve mat olmayan konumlarda da işe yarar.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Dört klasik açılış hatası',
+          pourquoi:
+            'Veziri erken çıkarmak, aynı taşı iki kez oynamak, kenar piyonlarını sürmek, roku unutmak. Her alışkanlık oyun başına bir tempoya mal olur.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Planla oynamak',
+      promesse:
+        'Taktikleri iki tarafta da görüyorsun. Sorun başka: alacak bir şey yokken ne yapacağını bilmiyor, rakibin hatasını bekliyorsun.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Açık sütunlar',
+          pourquoi:
+            'Sakin bir oyun ortasının ilk sorusu: kalelerim nereye? Cevap neredeyse hep aynıdır ve piyon yapısından okunur.',
         },
         'l-avant-poste': {
           titre: 'İleri karakol',
+          pourquoi:
+            'Hiçbir piyonun saldıramadığı karedeki at, kötü yerleşmiş bir kaleden değerlidir. Oyunları gerçekten değiştiren ilk konumsal fikir budur.',
+        },
+        'les-enjeux-de': {
+          titre: 'Açılışın ne istiyor',
+          pourquoi:
+            'On birincide ne aradığını bilmiyorsan on hamle teori işe yaramaz. Plan, açılış başına üç cümledir.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Savunanı ortadan kaldırmak',
+          pourquoi:
+            'Bir plana hizmet eden taktik: her şeyi tutan taşı alırsın ve konum kendiliğinden çöker.',
+        },
+        'la-securite-du': {
+          titre: 'İki şahın güvenliği',
+          pourquoi:
+            'Rakip şaha ne zaman saldırılacağını ve ne zaman kendi şahının tehlikede olduğunu bilmek. Erken saldırılar kaçırılanlardan pahalıdır.',
         },
       },
     },
     technique: {
       nom: 'Kazanca çevirmek ve direnmek',
+      promesse:
+        'Planla oynuyor ve artık gafil avlanmıyorsun. Eksik olan teknik: berabere biten kazanç konumları ve içgüdüyle oynanan oyun sonları.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Karşıtlık',
+          pourquoi:
+            'Bu fikir olmadan hiçbir piyon sonu kazanılmaz ya da tutulmaz. Bir derste öğrenilir, ömür boyu işe yarar.',
+        },
+        'la-regle-du': {
+          titre: 'Kare kuralı',
+          pourquoi:
+            'Şahın piyona yetişip yetişmeyeceğini bir bakışta bilmek. Altı hamlelik hesabın yerini tek bakış alır ve hiç yanılmaz.',
+        },
+        'les-finales-objectif': {
+          titre: 'Hedefi belli oyun sonları',
+          pourquoi:
+            'Hedefi verilmiş (kazan ya da beraberliği tut) 3.568 sıralı konum ve olabildiğince iyi savunan bir bilgisayar. Bu basamağın en verimli çalışması.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Hesaplanabilen feda',
+          pourquoi:
+            '1600 civarında kaçırılan fedalardan çok kötü feda oynanır. Alıştırma, vermeden önce kontrol etmeyi öğretir.',
+        },
+        'le-roi-devient': {
+          titre: 'Şah bir taşa dönüşür',
+          pourquoi:
+            'Oyun sonunda şah saldırır. Bu basamakta takılanlar onu alışkanlıkla saklar ve her hamlede tempo kaybeder.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'İlerlemeden önce önlemek',
+      promesse:
+        'Tekniğin ve planların var. 2200 ile arandaki fark, yalnız kendi fikirlerin için değil rakibinkilere karşı oynamak ve bir daha kazanılmış oyun kaybetmemek.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Şişler ve röntgen saldırıları',
+          pourquoi:
+            'Yüksek seviyede de pahalı kalan motifler, çünkü taşların arasından etki eder ve süre baskısında iyi denetlenmezler.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Birçok oyun sonunda tek kazanma yolu: rakip oynamak zorundadır ve her hamle durumu kötüleştirir. Bulunmaz, hazırlanır.',
+        },
+        'relire-ses-propres': {
+          titre: 'Kendi oyunlarını yeniden okumak',
+          pourquoi:
+            'Burada genel dersler az şey katar: düzeltilecek olan kişiseldir ve tek yerde okunur, kendi oyunlarında.',
+        },
+        'les-positions-ou': {
+          titre: 'Her şeyin savunulduğu konumlar',
+          pourquoi:
+            'Konumsal feda ve uzun vadeli saldırı: hiç taktik yokken geriye kalan. 1900 üstü puanlar orada kazanılır.',
+        },
+      },
     },
   },
 
@@ -3379,6 +3540,16 @@ export const tr: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Her taşın değeri',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Son yatay matı',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Kapana kısılmış taş',
@@ -3393,8 +3564,28 @@ export const tr: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Şah bir taşa dönüşür',
+      },
+      opposition: {
+        title: 'Karşıtlık',
+      },
+      'regle-du-carre': {
+        title: 'Kare kuralı',
+      },
       'pion-passe': {
         title: 'Geçer piyon',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Açmaz',
+      },
+      decouverte: {
+        title: 'Açarak saldırı',
+      },
+      'elimination-defenseur': {
+        title: 'Savunanı ortadan kaldırmak',
       },
     },
   },

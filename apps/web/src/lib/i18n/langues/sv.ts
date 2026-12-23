@@ -3282,29 +3282,190 @@ export const sv: Traduction = {
   paliers: {
     regles: {
       nom: 'Ta sig igenom ett helt parti',
+      promesse:
+        'Du vet hur pjäserna går. Det som får dig att förlora är inte strategin än: det är en glömd regel eller ett vunnet parti du inte kan avsluta.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De tre reglerna alla glömmer',
+          pourquoi:
+            'Rockad, en passant och promovering avgör fler partier på den här nivån än allt annat tillsammans. Att tro att en passant är otillåtet kostar en bonde och övertygelsen att motståndaren fuskade.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt med kung och torn',
+          pourquoi:
+            'Det slutspel man oftast når utan att kunna vinna det. Remi enligt femtiodragsregeln med så stort övertag: det händer, och tio minuter förebygger det.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt med damen utan patt',
+          pourquoi:
+            'Patt är den klassiska besvikelsen med en dam mer. Det finns en metod som undviker det, alltid samma.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Vad varje pjäs är värd',
+          pourquoi:
+            'Att byta ett torn mot en springare ”för att det är ett byte” kostar två bönder. Skalan gissar man inte, man lär sig den en gång.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Känna igen matt i ett drag',
+          pourquoi:
+            'Innan du letar efter en plan måste du se matten när den finns där. Det går också snabbast att öva: femtio ställningar, sedan gör ögat det själv.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Sluta ge bort pjäser',
+      promesse:
+        'Du kan avsluta ett parti och sätta matt. Det som kostar mest poäng nu är inget subtilt: en pjäs på ett angripet fält, och partiet vänder.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Se vad som hänger',
+          pourquoi:
+            'På det här steget avgörs de flesta partier av en ogarderad pjäs, inte av en kombination. Det är den enda reflex som är värd flera hundra poäng.',
+        },
+        'la-fourchette-de': {
+          titre: 'Springargaffeln',
+          pourquoi:
+            'Springarens drag är de som nybörjare ser sämst, och den straffar hårdast. En gaffel avgör här vart tredje parti.',
+        },
+        'les-quatre-mats': {
+          titre: 'De fyra matter man går på',
+          pourquoi:
+            'Skolmatt, narrmatt, Légal, Shilling: du råkar ut för alla i dina tio första partier utan att förstå. Den som kan dem parerar utan att tänka.',
+        },
+        'le-mat-du': {
+          titre: 'Bottenradsmatten',
+          pourquoi:
+            'Tre bönder framför den rockerade kungen och ett torn som når sista raden. Den vanligaste matten på alla nivåer.',
+        },
+        'les-trois-principes': {
+          titre: 'De tre öppningsprinciperna',
+          pourquoi:
+            'Ingen teori: en bonde i centrum, pjäserna ut, kungen säker. Tre idéer räcker för att inte längre stå förlorad i drag tio.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Se vad motståndaren förbereder',
+      promesse:
+        'Du skänker inte bort pjäser längre. Det som bromsar är att du ser på dina egna drag och inte hans: dyrast är den taktik du inte såg komma.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bindningen',
+          pourquoi:
+            'En pjäs framför kungen kan inte flytta, och alla får angripa den. Runt 1000 poäng är det motivet man oftast råkar ut för utan att kunna namnet.',
+        },
+        'l-attaque-a': {
+          titre: 'Avdragsattacken',
+          pourquoi:
+            'Ett drag som öppnar linjen för en annan pjäs: två hot i ett. Omöjligt att parera om du aldrig sett det.',
+        },
+        'le-memo-avant': {
+          titre: 'Checklistan före varje drag',
+          pourquoi:
+            'Fyra frågor, tio sekunder: vad har ändrats, vad angriper han, vad lämnar jag hängande, håller mitt drag. Det är den mätbara skillnaden mellan 1000 och 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt i två drag',
+          pourquoi:
+            'Två tvingande drag framåt. Övningen lär dig räkna, och hjälper även där det inte finns någon matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De fyra klassiska öppningsfelen',
+          pourquoi:
+            'Damen för tidigt, samma pjäs två gånger, kantbönder, glömd rockad. Varje vana kostar ett tempo per parti.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spela med en plan',
+      promesse:
+        'Du ser taktiken på båda sidor. Problemet är ett annat: när det inte finns något att slå vet du inte vad du ska göra, och väntar på den andres misstag.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Öppna linjer',
+          pourquoi:
+            'Första frågan i ett lugnt mittspel: vart ska tornen? Svaret är nästan alltid detsamma och syns i bondestrukturen.',
         },
         'l-avant-poste': {
           titre: 'Utposten',
+          pourquoi:
+            'En springare på ett fält ingen bonde kan angripa är värd mer än ett dåligt placerat torn. Den första positionella idé som verkligen ändrar partier.',
+        },
+        'les-enjeux-de': {
+          titre: 'Vad din öppning vill',
+          pourquoi:
+            'Tio drag teori hjälper inte om du i det elfte inte vet vad du söker. Planen ryms i tre meningar per öppning.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Undanröj försvararen',
+          pourquoi:
+            'Taktik i en plans tjänst: du tar bort pjäsen som håller ihop allt, och ställningen faller av sig själv.',
+        },
+        'la-securite-du': {
+          titre: 'Båda kungarnas säkerhet',
+          pourquoi:
+            'Att veta när man ska angripa motståndarens kung och när ens egen är i fara. Förhastade angrepp kostar mer än missade.',
         },
       },
     },
     technique: {
       nom: 'Förvalta och hålla emot',
+      promesse:
+        'Du spelar med planer och låter dig inte överraskas. Det som saknas är teknik: vunna ställningar som blir remi och slutspel på känn.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppositionen',
+          pourquoi:
+            'Utan den idén vinns eller hålls inget bondeslutspel. Den lärs på en lektion och räcker hela livet.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadratregeln',
+          pourquoi:
+            'Att med en blick veta om kungen hinner ikapp bonden. Den ersätter en beräkning på sex drag och har aldrig fel.',
+        },
+        'les-finales-objectif': {
+          titre: 'Slutspel med angivet mål',
+          pourquoi:
+            '3568 ordnade ställningar med målet angivet (vinn eller håll remi) och en dator som försvarar sig så bra det går. Stegets mest lönsamma träning.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Offret som går att räkna',
+          pourquoi:
+            'Runt 1600 missas färre offer än det spelas dåliga. Övningen lär dig kontrollera innan du ger.',
+        },
+        'le-roi-devient': {
+          titre: 'Kungen blir en pjäs',
+          pourquoi:
+            'I slutspelet angriper kungen. Den som fastnar här gömmer den av gammal vana och tappar tempo i varje drag.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Förebygga före framstöten',
+      promesse:
+        'Du har tekniken och planerna. Det som skiljer dig från 2200 är att spela mot den andres idéer, inte bara för dina egna, och att aldrig mer förlora ett vunnet parti.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spett och röntgenangrepp',
+          pourquoi:
+            'Motiv som är dyra även på hög nivå, eftersom de verkar genom pjäser och kontrolleras dåligt i tidsnöd.',
+        },
+        'le-zugzwang': {
+          titre: 'Dragtvång',
+          pourquoi:
+            'Enda vägen till vinst i många slutspel: motståndaren måste dra och varje drag gör det värre. Man förbereder det, man hittar det inte.',
+        },
+        'relire-ses-propres': {
+          titre: 'Läsa om dina egna partier',
+          pourquoi:
+            'Här ger allmänna lektioner lite: det som återstår är personligt och går bara att läsa på ett ställe, i dina partier.',
+        },
+        'les-positions-ou': {
+          titre: 'Ställningar där allt är garderat',
+          pourquoi:
+            'Positionsoffret och det långsiktiga angreppet: det som återstår när ingen taktik finns. Där tas poängen över 1900.',
+        },
+      },
     },
   },
 
@@ -3411,6 +3572,16 @@ export const sv: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Vad varje pjäs är värd',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Bottenradsmatten',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Fångad pjäs',
@@ -3425,8 +3596,28 @@ export const sv: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kungen blir en pjäs',
+      },
+      opposition: {
+        title: 'Oppositionen',
+      },
+      'regle-du-carre': {
+        title: 'Kvadratregeln',
+      },
       'pion-passe': {
         title: 'Fribonden',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bindningen',
+      },
+      decouverte: {
+        title: 'Avdragsattacken',
+      },
+      'elimination-defenseur': {
+        title: 'Undanröj försvararen',
       },
     },
   },

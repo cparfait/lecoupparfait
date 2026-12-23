@@ -3208,29 +3208,190 @@ export const id: Traduction = {
   paliers: {
     regles: {
       nom: 'Menyelesaikan satu partai penuh',
+      promesse:
+        'Kamu tahu cara bidak-bidak bergerak. Yang membuatmu kalah belum strategi, melainkan aturan yang terlupa atau partai menang yang tak bisa kamu tuntaskan.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Tiga aturan yang dilupakan semua orang',
+          pourquoi:
+            'Rokade, en passant, dan promosi menentukan lebih banyak partai di tingkat ini daripada gabungan semua hal lain. Mengira en passant tidak sah berarti kehilangan satu pion dan yakin lawan curang.',
+        },
+        'mater-avec-roi': {
+          titre: 'Skakmat dengan raja dan benteng',
+          pourquoi:
+            'Permainan akhir yang paling sering muncul tanpa tahu cara memenangkannya. Remis karena aturan lima puluh langkah dengan keunggulan sebesar itu: bisa terjadi, dan sepuluh menit mencegahnya.',
+        },
+        'mater-avec-la': {
+          titre: 'Skakmat dengan menteri tanpa stalemate',
+          pourquoi:
+            'Stalemate adalah kekecewaan klasik saat unggul satu menteri. Ada satu cara menghindarinya, selalu sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Nilai setiap buah',
+          pourquoi:
+            'Menukar benteng dengan kuda “karena itu pertukaran” merugikan dua pion. Nilainya bukan ditebak, cukup dipelajari sekali.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Mengenali skakmat satu langkah',
+          pourquoi:
+            'Sebelum mencari rencana, kamu harus melihat skakmat saat itu ada. Ini juga yang paling cepat dilatih: lima puluh posisi, lalu mata menemukannya sendiri.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Berhenti memberi buah gratis',
+      promesse:
+        'Kamu bisa menyelesaikan partai dan membuat skakmat. Yang kini paling banyak menghabiskan poin itu sederhana: satu buah di petak yang diserang, dan partai berbalik.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Melihat yang menggantung',
+          pourquoi:
+            'Di tingkat ini, sebagian besar partai ditentukan oleh buah tanpa penjagaan, bukan kombinasi. Inilah satu-satunya refleks yang bernilai ratusan poin.',
+        },
+        'la-fourchette-de': {
+          titre: 'Garpu kuda',
+          pourquoi:
+            'Langkah kuda paling sulit dilihat pemula, dan kuda paling keras menghukum. Di sini satu dari tiga partai ditentukan oleh garpu.',
+        },
+        'les-quatre-mats': {
+          titre: 'Empat skakmat yang sering menjebak',
+          pourquoi:
+            'Scholar, Fool, Légal, Shilling: semuanya menimpamu dalam sepuluh partai pertama tanpa kamu paham. Yang mengenalnya menangkis tanpa berpikir.',
+        },
+        'le-mat-du': {
+          titre: 'Skakmat baris belakang',
+          pourquoi:
+            'Tiga pion di depan raja yang sudah rokade dan benteng yang tiba di baris terakhir. Skakmat paling umum di semua tingkat.',
+        },
+        'les-trois-principes': {
+          titre: 'Tiga prinsip pembukaan',
+          pourquoi:
+            'Tanpa teori: satu pion di tengah, buah keluar, raja aman. Tiga gagasan cukup agar tak lagi kalah di langkah kesepuluh.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Melihat apa yang disiapkan lawan',
+      promesse:
+        'Kamu tak lagi membuang buah. Yang menahanmu adalah melihat langkahmu, bukan langkahnya: taktik termahal adalah yang tidak kamu lihat datang.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Pin',
+          pourquoi:
+            'Buah di depan raja tak bisa bergerak lagi, dan semua boleh menyerangnya. Sekitar 1000 poin, inilah motif yang paling sering merugikan tanpa diketahui namanya.',
+        },
+        'l-attaque-a': {
+          titre: 'Serangan terbuka',
+          pourquoi:
+            'Langkah yang membuka garis buah lain: dua ancaman sekaligus. Mustahil ditangkis kalau belum pernah melihatnya.',
+        },
+        'le-memo-avant': {
+          titre: 'Daftar periksa sebelum tiap langkah',
+          pourquoi:
+            'Empat pertanyaan, sepuluh detik: apa yang berubah, apa yang diserang, apa yang kubiarkan menggantung, apakah langkahku kokoh. Itulah beda terukur antara 1000 dan 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Skakmat dua langkah',
+          pourquoi:
+            'Dua langkah paksa ke depan. Latihan ini mengajari berhitung, dan berguna juga di posisi tanpa skakmat.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Empat kesalahan klasik pembukaan',
+          pourquoi:
+            'Menteri terlalu dini, buah yang sama dua kali, pion pinggir, rokade terlupa. Tiap kebiasaan menghabiskan satu tempo per partai.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Bermain dengan rencana',
+      promesse:
+        'Kamu melihat taktik kedua pihak. Masalahnya di tempat lain: saat tak ada yang bisa dimakan, kamu tak tahu harus apa dan menunggu lawan keliru.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Lajur terbuka',
+          pourquoi:
+            'Pertanyaan pertama di permainan tengah yang tenang: ke mana bentengku? Jawabannya hampir selalu sama dan terbaca dari struktur pion.',
         },
         'l-avant-poste': {
           titre: 'Pos terdepan',
+          pourquoi:
+            'Kuda di petak yang tak bisa diserang pion mana pun lebih berharga daripada benteng yang salah tempat. Gagasan posisi pertama yang benar-benar mengubah partai.',
+        },
+        'les-enjeux-de': {
+          titre: 'Yang dicari pembukaanmu',
+          pourquoi:
+            'Sepuluh langkah teori tak berguna jika di langkah kesebelas kamu tak tahu mencari apa. Rencananya cukup tiga kalimat per pembukaan.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Menyingkirkan penjaga',
+          pourquoi:
+            'Taktik yang melayani rencana: singkirkan buah yang menahan semuanya, dan posisi runtuh sendiri.',
+        },
+        'la-securite-du': {
+          titre: 'Keamanan kedua raja',
+          pourquoi:
+            'Tahu kapan menyerang raja lawan dan kapan rajamu yang terancam. Serangan terlalu dini lebih mahal daripada yang terlewat.',
         },
       },
     },
     technique: {
       nom: 'Mewujudkan dan bertahan',
+      promesse:
+        'Kamu bermain dengan rencana dan tak lagi terkejut. Yang kurang adalah teknik: posisi menang yang berakhir remis dan permainan akhir berdasarkan naluri.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oposisi',
+          pourquoi:
+            'Tanpa gagasan ini tak ada permainan akhir pion yang bisa dimenangkan atau dipertahankan. Dipelajari dalam satu pelajaran, berguna seumur hidup.',
+        },
+        'la-regle-du': {
+          titre: 'Aturan persegi',
+          pourquoi:
+            'Sekali lihat tahu apakah raja mengejar pion. Menggantikan hitungan enam langkah dan tak pernah salah.',
+        },
+        'les-finales-objectif': {
+          titre: 'Permainan akhir dengan tujuan jelas',
+          pourquoi:
+            '3568 posisi terurut dengan tujuan yang diberikan (menang atau menahan remis) dan komputer yang bertahan sebaik mungkin. Latihan paling berharga di tingkat ini.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Pengorbanan yang dapat dihitung',
+          pourquoi:
+            'Sekitar 1600, pengorbanan yang terlewat lebih sedikit daripada yang dimainkan salah. Latihan ini mengajari memeriksa sebelum memberi.',
+        },
+        'le-roi-devient': {
+          titre: 'Raja menjadi buah tempur',
+          pourquoi:
+            'Di permainan akhir, raja menyerang. Yang tertahan di sini menyembunyikannya karena kebiasaan dan kehilangan tempo tiap langkah.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Mencegah sebelum maju',
+      promesse:
+        'Kamu punya teknik dan rencana. Jarakmu ke 2200 adalah bermain melawan gagasan lawan, bukan hanya demi gagasanmu, dan tak pernah lagi kalah di partai yang sudah menang.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Tusukan dan serangan sinar-X',
+          pourquoi:
+            'Motif yang tetap mahal di tingkat tinggi, karena bekerja menembus buah dan sulit diperiksa saat waktu menipis.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Satu-satunya jalan menang di banyak permainan akhir: lawan wajib melangkah dan setiap langkah memperburuk keadaan. Ia disiapkan, bukan ditemukan.',
+        },
+        'relire-ses-propres': {
+          titre: 'Membaca ulang partaimu',
+          pourquoi:
+            'Di sini pelajaran umum sedikit membantu: yang tersisa untuk diperbaiki bersifat pribadi dan hanya terbaca di satu tempat, partaimu sendiri.',
+        },
+        'les-positions-ou': {
+          titre: 'Posisi yang semuanya terjaga',
+          pourquoi:
+            'Pengorbanan posisional dan serangan jangka panjang: yang tersisa saat tak ada taktik. Di sanalah poin di atas 1900 diraih.',
+        },
+      },
     },
   },
 
@@ -3337,6 +3498,16 @@ export const id: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Nilai setiap buah',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Skakmat baris belakang',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Bidak terjebak',
@@ -3351,8 +3522,28 @@ export const id: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Raja menjadi buah tempur',
+      },
+      opposition: {
+        title: 'Oposisi',
+      },
+      'regle-du-carre': {
+        title: 'Aturan persegi',
+      },
       'pion-passe': {
         title: 'Bidak bebas',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Pin',
+      },
+      decouverte: {
+        title: 'Serangan terbuka',
+      },
+      'elimination-defenseur': {
+        title: 'Menyingkirkan penjaga',
       },
     },
   },

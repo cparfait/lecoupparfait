@@ -3313,29 +3313,190 @@ export const nl: Traduction = {
   paliers: {
     regles: {
       nom: 'Een hele partij uitspelen',
+      promesse:
+        'Je weet hoe de stukken gaan. Wat je partijen kost is nog geen strategie: het is een vergeten regel of een gewonnen partij die je niet kunt afmaken.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De drie regels die iedereen vergeet',
+          pourquoi:
+            'Rokade, en passant en promotie beslissen op dit niveau meer partijen dan al het andere samen. Wie en passant slaan voor ongeldig houdt, verliest een pion en denkt dat de ander valsspeelt.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat met koning en toren',
+          pourquoi:
+            "Het eindspel dat je het vaakst bereikt zonder het te kunnen winnen. Remise door de vijftigzettenregel met zo'n voorsprong: het gebeurt, en tien minuten voorkomen het.",
+        },
+        'mater-avec-la': {
+          titre: 'Mat met de dame zonder pat',
+          pourquoi:
+            'Pat is de klassieke teleurstelling met een dame meer. Er is één methode die het voorkomt, altijd dezelfde.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Wat elk stuk waard is',
+          pourquoi:
+            'Een toren tegen een paard ruilen „omdat het een ruil is” kost twee pionnen. De schaal raad je niet, je leert hem één keer.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Mat in één herkennen',
+          pourquoi:
+            'Voor je een plan zoekt, moet je het mat zien als het er staat. Het is ook het snelst te oefenen: vijftig stellingen en je oog doet het vanzelf.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Geen stukken meer weggeven',
+      promesse:
+        'Je komt een partij door en kunt matzetten. Wat nu de meeste punten kost is niets subtiels: een stuk op een aangevallen veld, en de partij kantelt.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Zien wat er hangt',
+          pourquoi:
+            'Op dit niveau beslist meestal een ongedekt stuk, geen combinatie. Het is de ene reflex die honderden ratingpunten waard is.',
+        },
+        'la-fourchette-de': {
+          titre: 'De paardvork',
+          pourquoi:
+            'De zetten van het paard zien beginners het slechtst, en het straft het hardst. Een vork beslist hier één op de drie partijen.',
+        },
+        'les-quatre-mats': {
+          titre: 'De vier matbeelden waar je in loopt',
+          pourquoi:
+            'Herdersmat, narrenmat, Légal, Shilling: je krijgt ze allemaal in je eerste tien partijen zonder te snappen wat er gebeurde. Ken je ze, dan pareer je ze zonder nadenken.',
+        },
+        'le-mat-du': {
+          titre: 'Mat achter de paaltjes',
+          pourquoi:
+            'Drie pionnen voor de gerokeerde koning en een toren die op de laatste rij komt. Het meest voorkomende matbeeld op elk niveau.',
+        },
+        'les-trois-principes': {
+          titre: 'De drie openingsprincipes',
+          pourquoi:
+            'Geen theorie: een pion in het centrum, de stukken eruit, de koning veilig. Drie ideeën zijn genoeg om op zet tien nooit meer verloren te staan.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Zien wat je tegenstander voorbereidt',
+      promesse:
+        'Je geeft geen stukken meer weg. Wat je nu remt: je kijkt naar je eigen zetten en niet naar de zijne. De duurste tactiek is die je niet zag aankomen.',
+      leviers: {
+        'le-clouage': {
+          titre: 'De penning',
+          pourquoi:
+            'Een stuk voor de koning kan niet meer weg, en iedereen mag het aanvallen. Rond 1000 punten is dit het motief dat je het vaakst ondergaat zonder het te benoemen.',
+        },
+        'l-attaque-a': {
+          titre: 'De aftrekaanval',
+          pourquoi:
+            'Een zet die de lijn van een ander stuk opent: twee dreigingen in één. Niet te pareren als je het nooit gezien hebt.',
+        },
+        'le-memo-avant': {
+          titre: 'De checklist voor elke zet',
+          pourquoi:
+            'Vier vragen, tien seconden: wat is er veranderd, wat valt hij aan, wat laat ik hangen, klopt mijn zet. Het meetbare verschil tussen 1000 en 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat in twee',
+          pourquoi:
+            'Twee gedwongen zetten vooruit. De oefening leert je rekenen, en helpt ook in stellingen zonder mat.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De vier klassieke openingsfouten',
+          pourquoi:
+            'De dame te vroeg, twee keer hetzelfde stuk, randpionnen schuiven, de rokade vergeten. Elke gewoonte kost een tempo per partij.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spelen met een plan',
+      promesse:
+        'Je ziet de tactiek aan beide kanten. Het probleem zit elders: valt er niets te slaan, dan weet je niet wat te doen en wacht je op een fout.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Open lijnen',
+          pourquoi:
+            'De eerste vraag in een rustig middenspel: waar gaan mijn torens heen? Het antwoord is bijna altijd hetzelfde en staat in de pionnenstructuur.',
         },
         'l-avant-poste': {
           titre: 'De voorpost',
+          pourquoi:
+            'Een paard op een veld dat geen pion kan aanvallen is meer waard dan een slecht staande toren. Het eerste positionele idee dat partijen echt verandert.',
+        },
+        'les-enjeux-de': {
+          titre: 'Wat je opening wil',
+          pourquoi:
+            'Tien zetten theorie helpen niet als je op de elfde niet weet wat je zoekt. Het plan past in drie zinnen per opening.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'De verdediger uitschakelen',
+          pourquoi:
+            'Tactiek in dienst van een plan: je haalt het stuk weg dat alles bijeenhoudt, en de stelling stort vanzelf in.',
+        },
+        'la-securite-du': {
+          titre: 'Koningsveiligheid aan beide kanten',
+          pourquoi:
+            'Weten wanneer je de vijandelijke koning aanvalt en wanneer de jouwe gevaar loopt. Te vroege aanvallen kosten meer dan gemiste.',
         },
       },
     },
     technique: {
       nom: 'Verzilveren en standhouden',
+      promesse:
+        'Je speelt met plannen en laat je niet meer verrassen. Wat ontbreekt is techniek: gewonnen stellingen die remise worden en eindspelen op gevoel.',
+      leviers: {
+        'l-opposition': {
+          titre: 'De oppositie',
+          pourquoi:
+            'Zonder dit idee win of houd je geen pionneneindspel. Je leert het in één les en het dient je leven lang.',
+        },
+        'la-regle-du': {
+          titre: 'De kwadraatregel',
+          pourquoi:
+            'In één blik weten of de koning de pion inhaalt. Het vervangt een berekening van zes zetten en is nooit fout.',
+        },
+        'les-finales-objectif': {
+          titre: 'Eindspelen met een doel',
+          pourquoi:
+            '3568 geordende stellingen met het doel erbij (winnen of remise houden) en een computer die zo goed mogelijk verdedigt. De nuttigste training op dit niveau.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Het berekenbare offer',
+          pourquoi:
+            'Rond 1600 mis je minder offers dan je er slechte speelt. De oefening leert je controleren voor je geeft.',
+        },
+        'le-roi-devient': {
+          titre: 'De koning wordt een stuk',
+          pourquoi:
+            'In het eindspel valt de koning aan. Wie hier blijft steken, verstopt hem uit gewoonte en verliest elke zet tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Voorkomen voor je oprukt',
+      promesse:
+        'Je hebt techniek en plannen. Wat je nog van 2200 scheidt: tegen de ideeën van de ander spelen, niet alleen voor de jouwe, en nooit meer een gewonnen partij verliezen.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Röntgenaanvallen',
+          pourquoi:
+            'Motieven die ook op hoog niveau duur blijven, omdat ze dwars door stukken heen werken en in tijdnood slecht gecontroleerd worden.',
+        },
+        'le-zugzwang': {
+          titre: 'Zetdwang',
+          pourquoi:
+            'In veel eindspelen de enige weg naar winst: de ander moet zetten en elke zet maakt het erger. Je bereidt het voor, je vindt het niet.',
+        },
+        'relire-ses-propres': {
+          titre: 'Je eigen partijen nalezen',
+          pourquoi:
+            'Algemene lessen brengen hier weinig: wat overblijft is persoonlijk en staat maar op één plek, in je eigen partijen.',
+        },
+        'les-positions-ou': {
+          titre: 'Stellingen waarin alles gedekt is',
+          pourquoi:
+            'Het positionele offer en de aanval op lange termijn: wat overblijft als er geen tactiek is. Daar haal je de punten boven 1900.',
+        },
+      },
     },
   },
 
@@ -3443,6 +3604,16 @@ export const nl: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Wat elk stuk waard is',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat achter de paaltjes',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Ingesloten stuk',
@@ -3457,8 +3628,28 @@ export const nl: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'De koning wordt een stuk',
+      },
+      opposition: {
+        title: 'De oppositie',
+      },
+      'regle-du-carre': {
+        title: 'De kwadraatregel',
+      },
       'pion-passe': {
         title: 'De vrijpion',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'De penning',
+      },
+      decouverte: {
+        title: 'De aftrekaanval',
+      },
+      'elimination-defenseur': {
+        title: 'De verdediger uitschakelen',
       },
     },
   },

@@ -3167,29 +3167,190 @@ export const et: Traduction = {
   paliers: {
     regles: {
       nom: 'Mängida terve partii lõpuni',
+      promesse:
+        'Sa tead, kuidas nupud käivad. Partiisid ei vii veel strateegia, vaid unustatud reegel või võidetud partii, mida sa ei oska lõpetada.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Kolm reeglit, mille kõik unustavad',
+          pourquoi:
+            'Vangerdus, möödaminnes löömine ja etturi muutumine otsustavad sel tasemel rohkem partiisid kui kõik muu kokku. Kes peab möödaminnes löömist keelatuks, kaotab etturi ja usub, et vastane tegi sohki.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt kuninga ja vankriga',
+          pourquoi:
+            'Lõppmäng, milleni jõutakse kõige sagedamini, oskamata seda võita. Viik viiekümne käigu reegli järgi nii suure eelisega: seda juhtub, ja kümme minutit hoiab selle ära.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt lipuga ilma patita',
+          pourquoi:
+            'Patt on klassikaline pettumus, kui sul on lipp rohkem. On üks viis seda vältida, alati sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Kui palju iga nupp väärt on',
+          pourquoi:
+            'Vankri vahetamine ratsu vastu, „sest see on vahetus“, maksab kaks etturit. Väärtusi ei arvata, need õpitakse ühe korra.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tunne ära ühekäiguline matt',
+          pourquoi:
+            'Enne kui otsid plaani, pead nägema matti, kui see on olemas. Seda on ka kõige kiirem harjutada: viiskümmend seisu ja silm teeb seda ise.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Enam mitte malendeid kinkida',
+      promesse:
+        'Sa oskad partii lõpetada ja matti panna. Kõige rohkem punkte viib nüüd midagi lihtsat: nupp rünnatud väljal, ja partii pöördub.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Näe, mis on kaitseta',
+          pourquoi:
+            'Sel astmel otsustab enamiku partiisid kaitseta nupp, mitte kombinatsioon. See on ainus refleks, mis on väärt sadu punkte.',
+        },
+        'la-fourchette-de': {
+          titre: 'Ratsu kahvel',
+          pourquoi:
+            'Algajad näevad ratsu käike kõige halvemini ja ratsu karistab kõige rohkem. Kahvel otsustab siin iga kolmanda partii.',
+        },
+        'les-quatre-mats': {
+          titre: 'Neli matti, millesse langetakse',
+          pourquoi:
+            'Lapsematt, lollimatt, Légal, Shilling: esimeses kümnes partiis kohtad neid kõiki, mõistmata, mis juhtus. Kes neid tunneb, tõrjub need mõtlemata.',
+        },
+        'le-mat-du': {
+          titre: 'Viimase rea matt',
+          pourquoi:
+            'Kolm etturit vangerdanud kuninga ees ja vanker, mis jõuab viimasele reale. Kõige sagedasem matt igal tasemel.',
+        },
+        'les-trois-principes': {
+          titre: 'Avangu kolm põhimõtet',
+          pourquoi:
+            'Ei mingit teooriat: ettur keskele, nupud välja, kuningas kaitstud. Kolmest mõttest piisab, et kümnendal käigul enam mitte kaotusseisus olla.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Näha, mida vastane kavandab',
+      promesse:
+        'Sa ei kingi enam nuppe ära. Sind pidurdab see, et vaatad oma käike, mitte vastase omi: kõige kallim on taktika, mille tulekut sa ei näinud.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Sidumine',
+          pourquoi:
+            'Kuninga ees olev nupp ei saa enam liikuda ja kõik võivad seda rünnata. Umbes 1000 punkti juures kannatatakse selle motiivi all kõige sagedamini, teadmata selle nime.',
+        },
+        'l-attaque-a': {
+          titre: 'Avarünnak',
+          pourquoi:
+            'Käik, mis avab liini teisele nupule: kaks ähvardust korraga. Võimatu tõrjuda, kui sa pole seda kunagi näinud.',
+        },
+        'le-memo-avant': {
+          titre: 'Kontroll enne iga käiku',
+          pourquoi:
+            'Neli küsimust, kümme sekundit: mis muutus, mida rünnatakse, mille jätan kaitseta, kas mu käik peab vastu. See on mõõdetav vahe 1000 ja 1300 vahel.',
+        },
+        'le-mat-en': {
+          titre: 'Matt kahe käiguga',
+          pourquoi:
+            'Kaks sunnitud käiku ette. Harjutus õpetab arvutama ja aitab ka seal, kus matti ei ole.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Neli klassikalist avanguviga',
+          pourquoi:
+            'Lipp liiga vara, sama nupp kaks korda, äärmised etturid, unustatud vangerdus. Iga harjumus maksab ühe tempo partii kohta.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Mängida plaaniga',
+      promesse:
+        'Sa näed mõlema poole taktikat. Mure on mujal: kui midagi pole lüüa, ei tea sa, mida teha, ja ootad teise viga.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Avatud liinid',
+          pourquoi:
+            'Rahuliku keskmängu esimene küsimus: kuhu vankrid? Vastus on peaaegu alati sama ja paistab etturistruktuurist.',
         },
         'l-avant-poste': {
           titre: 'Eelpost',
+          pourquoi:
+            'Ratsu väljal, mida ükski ettur ei saa rünnata, on väärt rohkem kui halvasti paigutatud vanker. Esimene positsiooniline mõte, mis partiisid tõesti muudab.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mida su avang tahab',
+          pourquoi:
+            'Kümme käiku teooriat ei aita, kui üheteistkümnendal ei tea, mida otsid. Plaan on kolm lauset avangu kohta.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Kaitsja kõrvaldamine',
+          pourquoi:
+            'Taktika plaani teenistuses: võtad nupu, mis kõike hoiab, ja seis variseb ise kokku.',
+        },
+        'la-securite-du': {
+          titre: 'Mõlema kuninga julgeolek',
+          pourquoi:
+            'Teada, millal rünnata vastase kuningat ja millal on ohus sinu oma. Enneaegsed rünnakud maksavad rohkem kui kasutamata jäänud.',
         },
       },
     },
     technique: {
       nom: 'Realiseerida ja vastu pidada',
+      promesse:
+        'Sa mängid plaaniga ega lase end üllatada. Puudu on tehnika: võidetud seisud lõpevad viigiga ja lõppmänge mängitakse tunde järgi.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opositsioon',
+          pourquoi:
+            'Ilma selle mõtteta ei võideta ega hoita ühtki etturilõppmängu. Selle õpib ühe õppetunniga ja see teenib terve elu.',
+        },
+        'la-regle-du': {
+          titre: 'Ruudu reegel',
+          pourquoi:
+            'Näha ühe pilguga, kas kuningas jõuab etturile järele. See asendab kuue käigu arvutuse ega eksi kunagi.',
+        },
+        'les-finales-objectif': {
+          titre: 'Lõppmängud antud eesmärgiga',
+          pourquoi:
+            '3568 järjestatud seisu antud eesmärgiga (võida või hoia viiki) ja arvuti, mis kaitseb nii hästi kui võimalik. Selle astme kasulikem treening.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Ohver, mida saab arvutada',
+          pourquoi:
+            'Umbes 1600 juures jääb ohvreid nägemata vähem, kui neid halvasti mängitakse. Harjutus õpetab kontrollima, enne kui annad.',
+        },
+        'le-roi-devient': {
+          titre: 'Kuningas muutub nupuks',
+          pourquoi:
+            'Lõppmängus kuningas ründab. Kes siin takerdub, peidab ta harjumusest ära ja kaotab iga käiguga tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Ennetada enne edasiminekut',
+      promesse:
+        'Sul on tehnika ja plaanid. 2200-st lahutab sind mäng teise ideede vastu, mitte ainult enda omade nimel, ja see, et enam kunagi võidetud partiid ei kaota.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Vardad ja röntgenrünnakud',
+          pourquoi:
+            'Motiivid, mis on kallid ka kõrgel tasemel, sest need mõjuvad läbi nuppude ja ajahädas kontrollitakse neid halvasti.',
+        },
+        'le-zugzwang': {
+          titre: 'Käigusund',
+          pourquoi:
+            'Paljudes lõppmängudes ainus tee võidule: vastane peab käima ja iga käik teeb asja hullemaks. Seda valmistatakse ette, seda ei leita.',
+        },
+        'relire-ses-propres': {
+          titre: 'Oma partiide ülelugemine',
+          pourquoi:
+            'Üldised õppetunnid annavad siin vähe: parandada jääb isiklik, ja seda saab lugeda ainult ühest kohast, sinu partiidest.',
+        },
+        'les-positions-ou': {
+          titre: 'Seisud, kus kõik on kaitstud',
+          pourquoi:
+            'Positsiooniline ohver ja pikaajaline rünnak: see, mis jääb, kui taktikat pole. Sealt tulevad punktid üle 1900.',
+        },
+      },
     },
   },
 
@@ -3294,6 +3455,16 @@ export const et: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Kui palju iga nupp väärt on',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Viimase rea matt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Lõksu jäänud nupp',
@@ -3308,8 +3479,28 @@ export const et: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kuningas muutub nupuks',
+      },
+      opposition: {
+        title: 'Opositsioon',
+      },
+      'regle-du-carre': {
+        title: 'Ruudu reegel',
+      },
       'pion-passe': {
         title: 'Vabaettur',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Sidumine',
+      },
+      decouverte: {
+        title: 'Avarünnak',
+      },
+      'elimination-defenseur': {
+        title: 'Kaitsja kõrvaldamine',
       },
     },
   },

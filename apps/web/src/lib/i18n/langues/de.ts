@@ -3338,29 +3338,190 @@ export const de: Traduction = {
   paliers: {
     regles: {
       nom: 'Eine ganze Partie durchhalten',
+      promesse:
+        'Du weißt, wie die Figuren ziehen. Was dich Partien kostet, ist noch nicht die Strategie, sondern eine vergessene Regel oder eine gewonnene Partie, die du nicht zu Ende bringst.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Die drei Regeln, die alle vergessen',
+          pourquoi:
+            'Rochade, en passant und Umwandlung entscheiden auf diesem Niveau mehr Partien als alles andere zusammen. Wer ein Schlagen en passant für illegal hält, verliert einen Bauern und glaubt, der Gegner habe betrogen.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt mit König und Turm',
+          pourquoi:
+            'Das Endspiel, das man am häufigsten erreicht, ohne es gewinnen zu können. Remis nach der Fünfzig-Züge-Regel trotz großem Vorteil: Das kommt vor, und zehn Minuten verhindern es.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt mit der Dame ohne Patt',
+          pourquoi:
+            'Patt ist die klassische Enttäuschung mit einer Mehrdame. Es gibt eine Methode dagegen, immer dieselbe.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Was jede Figur wert ist',
+          pourquoi:
+            'Einen Turm gegen einen Springer zu tauschen, „weil es ein Tausch ist“, kostet zwei Bauern. Die Skala errät man nicht, man lernt sie einmal.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Matt in einem Zug erkennen',
+          pourquoi:
+            'Bevor du einen Plan suchst, musst du das Matt sehen, wenn es da ist. Es ist auch am schnellsten zu üben: fünfzig Stellungen, und das Auge macht es allein.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Keine Figuren mehr verschenken',
+      promesse:
+        'Du kommst durch eine Partie und kannst mattsetzen. Die meisten Punkte kostet jetzt nichts Feines: eine Figur auf einem angegriffenen Feld, und die Partie kippt.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Sehen, was hängt',
+          pourquoi:
+            'Auf dieser Stufe entscheidet meist eine ungedeckte Figur, keine Kombination. Es ist der eine Reflex, der mehrere Hundert Wertungspunkte bringt.',
+        },
+        'la-fourchette-de': {
+          titre: 'Die Springergabel',
+          pourquoi:
+            'Die Züge des Springers sehen Anfänger am schlechtesten, und er bestraft am härtesten. Eine Gabel entscheidet hier jede dritte Partie.',
+        },
+        'les-quatre-mats': {
+          titre: 'Die vier Matts, in die man läuft',
+          pourquoi:
+            'Schäfermatt, Narrenmatt, Légal, Shilling: Du erlebst alle in deinen ersten zehn Partien und weißt nicht, was geschehen ist. Wer sie kennt, pariert sie ohne Nachdenken.',
+        },
+        'le-mat-du': {
+          titre: 'Das Grundreihenmatt',
+          pourquoi:
+            'Drei Bauern vor dem rochierten König und ein Turm auf der letzten Reihe. Das häufigste Mattbild auf jedem Niveau.',
+        },
+        'les-trois-principes': {
+          titre: 'Die drei Eröffnungsprinzipien',
+          pourquoi:
+            'Keine Theorie: ein Bauer im Zentrum, die Figuren heraus, der König in Sicherheit. Drei Ideen genügen, um im zehnten Zug nie mehr verloren zu stehen.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Sehen, was der Gegner vorhat',
+      promesse:
+        'Du verschenkst keine Figuren mehr. Jetzt bremst dich, dass du auf deine Züge schaust und nicht auf seine: Teuer sind die Taktiken, die du nicht kommen sahst.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Die Fesselung',
+          pourquoi:
+            'Eine Figur vor dem König kann nicht mehr ziehen, und alle dürfen sie angreifen. Um 1000 Punkte erleidet man kein Motiv öfter, ohne es zu benennen.',
+        },
+        'l-attaque-a': {
+          titre: 'Der Abzugsangriff',
+          pourquoi:
+            'Ein Zug, der die Linie einer anderen Figur öffnet: zwei Drohungen auf einmal. Nicht zu parieren, wenn man ihn nie gesehen hat.',
+        },
+        'le-memo-avant': {
+          titre: 'Die Checkliste vor jedem Zug',
+          pourquoi:
+            'Vier Fragen, zehn Sekunden: Was hat sich geändert, was greift er an, was lasse ich hängen, hält mein Zug? Das ist der messbare Unterschied zwischen 1000 und 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt in zwei Zügen',
+          pourquoi:
+            'Zwei erzwungene Züge voraus. Die Übung lehrt das Rechnen und hilft auch in Stellungen ohne Matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Die vier klassischen Eröffnungsfehler',
+          pourquoi:
+            'Die Dame zu früh, dieselbe Figur zweimal, Randbauern ziehen, die Rochade vergessen. Vier Gewohnheiten, und jede kostet ein Tempo pro Partie.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Mit einem Plan spielen',
+      promesse:
+        'Du siehst die Taktik auf beiden Seiten. Das Problem liegt woanders: Gibt es nichts zu schlagen, weißt du nicht weiter und wartest auf einen Fehler.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Offene Linien',
+          pourquoi:
+            'Die erste Frage im ruhigen Mittelspiel: Wohin mit den Türmen? Die Antwort ist fast immer dieselbe und steht in der Bauernstruktur.',
         },
         'l-avant-poste': {
           titre: 'Der Vorposten',
+          pourquoi:
+            'Ein Springer auf einem Feld, das kein Bauer angreifen kann, ist mehr wert als ein schlecht stehender Turm. Die erste Positionsidee, die Partien wirklich verändert.',
+        },
+        'les-enjeux-de': {
+          titre: 'Was deine Eröffnung will',
+          pourquoi:
+            'Zehn Züge Theorie nützen nichts, wenn du im elften nicht weißt, was du suchst. Der Plan passt in drei Sätze je Eröffnung.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Den Verteidiger beseitigen',
+          pourquoi:
+            'Taktik im Dienst eines Plans: Du nimmst die Figur weg, die alles zusammenhält, und die Stellung bricht von selbst ein.',
+        },
+        'la-securite-du': {
+          titre: 'Königssicherheit auf beiden Seiten',
+          pourquoi:
+            'Wissen, wann man den König angreift und wann der eigene in Gefahr ist. Verfrühte Angriffe kosten mehr als verpasste.',
         },
       },
     },
     technique: {
       nom: 'Verwerten und standhalten',
+      promesse:
+        'Du spielst mit Plan und lässt dich nicht mehr überraschen. Es fehlt Technik: Gewinnstellungen, die remis enden, und Endspiele nach Gefühl.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Die Opposition',
+          pourquoi:
+            'Ohne diese Idee wird kein Bauernendspiel gewonnen oder gehalten. Man lernt sie in einer Lektion, und sie dient ein Leben lang.',
+        },
+        'la-regle-du': {
+          titre: 'Die Quadratregel',
+          pourquoi:
+            'Auf einen Blick wissen, ob der König den Bauern einholt. Sie ersetzt eine Rechnung von sechs Zügen und irrt nie.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endspiele mit klarem Ziel',
+          pourquoi:
+            '3568 geordnete Stellungen mit genanntem Ziel (gewinnen oder remis halten) und einem Computer, der bestmöglich verteidigt. Das lohnendste Training auf dieser Stufe.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Das berechenbare Opfer',
+          pourquoi:
+            'Um 1600 verpasst man weniger Opfer, als man schlechte spielt. Die Übung lehrt, vor dem Geben zu prüfen.',
+        },
+        'le-roi-devient': {
+          titre: 'Der König wird zur Figur',
+          pourquoi:
+            'Im Endspiel greift der König an. Wer hier stehen bleibt, versteckt ihn aus Reflex und verliert mit jedem Zug Tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Vorbeugen vor dem Vorgehen',
+      promesse:
+        'Du hast Technik und Pläne. Bis 2200 fehlt noch, gegen die Ideen des anderen zu spielen, nicht nur für deine, und nie wieder eine gewonnene Partie zu verlieren.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spieße und Röntgenangriffe',
+          pourquoi:
+            'Motive, die auch auf hohem Niveau teuer bleiben, weil sie durch Figuren hindurch wirken und in Zeitnot schlecht geprüft werden.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'In vielen Endspielen der einzige Weg zum Gewinn: Der Gegner muss ziehen, und jeder Zug verschlechtert alles. Man bereitet ihn vor, man findet ihn nicht.',
+        },
+        'relire-ses-propres': {
+          titre: 'Die eigenen Partien nachlesen',
+          pourquoi:
+            'Hier bringen allgemeine Lektionen wenig: Was bleibt, ist persönlich und steht nur an einem Ort, in deinen Partien.',
+        },
+        'les-positions-ou': {
+          titre: 'Stellungen, in denen alles gedeckt ist',
+          pourquoi:
+            'Positionsopfer und langfristiger Angriff: was bleibt, wenn es keine Taktik gibt. Dort holt man die Punkte über 1900.',
+        },
+      },
     },
   },
 
@@ -3468,6 +3629,16 @@ export const de: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Was jede Figur wert ist',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Das Grundreihenmatt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Gefangene Figur',
@@ -3482,8 +3653,28 @@ export const de: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Der König wird zur Figur',
+      },
+      opposition: {
+        title: 'Die Opposition',
+      },
+      'regle-du-carre': {
+        title: 'Die Quadratregel',
+      },
       'pion-passe': {
         title: 'Der Freibauer',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Die Fesselung',
+      },
+      decouverte: {
+        title: 'Der Abzugsangriff',
+      },
+      'elimination-defenseur': {
+        title: 'Den Verteidiger beseitigen',
       },
     },
   },

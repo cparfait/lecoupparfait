@@ -3165,29 +3165,189 @@ export const hr: Traduction = {
   paliers: {
     regles: {
       nom: 'Odigrati cijelu partiju',
+      promesse:
+        'Znaš kako se figure kreću. Partije ti još ne odnosi strategija, nego zaboravljeno pravilo ili dobivena partija koju ne znaš završiti.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Tri pravila koja svi zaborave',
+          pourquoi:
+            'Rokada, en passant i promocija na ovoj razini odlučuju više partija nego sve ostalo zajedno. Tko misli da en passant nije dopušten, gubi pješaka i vjeruje da je protivnik varao.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat kraljem i topom',
+          pourquoi:
+            'Završnica do koje se najčešće dođe, a ne zna se dobiti. Remi po pravilu pedeset poteza uz toliku prednost: događa se, a deset minuta to sprječava.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat damom bez pata',
+          pourquoi:
+            'Pat je klasično razočaranje s damom više. Postoji jedan način da se izbjegne, uvijek isti.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Koliko vrijedi koja figura',
+          pourquoi:
+            'Dati topa za skakača „jer je to zamjena” stoji dva pješaka. Vrijednosti se ne pogađaju, uče se jednom.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Prepoznati mat u jednom potezu',
+          pourquoi:
+            'Prije nego što tražiš plan, treba vidjeti mat kad je tu. To se i najbrže vježba: pedeset pozicija i oko to radi samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Više ne poklanjati figure',
+      promesse:
+        'Znaš završiti partiju i matirati. Najviše bodova sada odnosi nešto jednostavno: figura na napadnutom polju, i partija se okrene.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vidjeti što visi',
+          pourquoi:
+            'Na ovom stupnju većinu partija odlučuje nebranjena figura, a ne kombinacija. To je jedini refleks koji vrijedi stotine bodova.',
+        },
+        'la-fourchette-de': {
+          titre: 'Skakačeva vilica',
+          pourquoi:
+            'Početnici najslabije vide poteze skakača, a on najviše kažnjava. Vilica ovdje odlučuje svaku treću partiju.',
+        },
+        'les-quatre-mats': {
+          titre: 'Četiri mata u koja se upada',
+          pourquoi:
+            'Šusterski, ludin, Légalov, Shilling: u prvih deset partija doživiš ih sve, a ne znaš što se dogodilo. Tko ih zna, brani se bez razmišljanja.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na zadnjem redu',
+          pourquoi:
+            'Tri pješaka ispred rokiranog kralja i top koji stiže na zadnji red. Najčešći mat na svakoj razini.',
+        },
+        'les-trois-principes': {
+          titre: 'Tri načela otvaranja',
+          pourquoi:
+            'Bez teorije: pješak u središte, figure van, kralj na sigurnom. Tri ideje dovoljne su da u desetom potezu više ne stojiš na gubitak.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Vidjeti što protivnik sprema',
+      promesse:
+        'Više ne poklanjaš figure. Koči te to što gledaš svoje poteze, a ne njegove: najskuplja je taktika koja se nije vidjela unaprijed.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Vezivanje',
+          pourquoi:
+            'Figura ispred kralja više se ne može pomaknuti, a svi je mogu napasti. Oko 1000 bodova taj se motiv najčešće trpi, a da mu se ne zna ime.',
+        },
+        'l-attaque-a': {
+          titre: 'Otkriveni napad',
+          pourquoi:
+            'Potez koji otvara liniju drugoj figuri: dvije prijetnje odjednom. Ne može se obraniti ako se nikad nije vidio.',
+        },
+        'le-memo-avant': {
+          titre: 'Provjera prije svakog poteza',
+          pourquoi:
+            'Četiri pitanja, deset sekundi: što se promijenilo, što napada, što ostavljam da visi, drži li moj potez. To je mjerljiva razlika između 1000 i 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat u dva poteza',
+          pourquoi:
+            'Dva iznuđena poteza unaprijed. Vježba uči računanju i pomaže i tamo gdje mata nema.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Četiri klasične pogreške u otvaranju',
+          pourquoi:
+            'Dama prerano, ista figura dvaput, krajnji pješaci, zaboravljena rokada. Svaka navika stoji tempo po partiji.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Igrati s planom',
+      promesse:
+        'Vidiš taktiku obiju strana. Problem je drugdje: kad nema što uzeti, ne znaš što raditi i čekaš tuđu pogrešku.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Otvorene linije',
+          pourquoi:
+            'Prvo pitanje mirne središnjice: kamo idu topovi? Odgovor je gotovo uvijek isti i čita se iz pješačke strukture.',
         },
         'l-avant-poste': {
           titre: 'Isturena točka',
+          pourquoi:
+            'Skakač na polju koje nijedan pješak ne može napasti vrijedi više od loše postavljenog topa. Prva pozicijska ideja koja zaista mijenja partije.',
+        },
+        'les-enjeux-de': {
+          titre: 'Što želi tvoje otvaranje',
+          pourquoi:
+            'Deset poteza teorije ne pomaže ako u jedanaestom ne znaš što tražiš. Plan su tri rečenice po otvaranju.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Uklanjanje branitelja',
+          pourquoi: 'Taktika u službi plana: uzmeš figuru koja sve drži i pozicija se sama sruši.',
+        },
+        'la-securite-du': {
+          titre: 'Sigurnost obaju kraljeva',
+          pourquoi:
+            'Znati kad napadati protivničkog kralja, a kad je tvoj u opasnosti. Preuranjeni napadi stoje više od propuštenih.',
         },
       },
     },
     technique: {
       nom: 'Realizirati i izdržati',
+      promesse:
+        'Igraš po planu i više te ne iznenađuju. Nedostaje tehnika: dobivene pozicije koje završe remijem i završnice po osjećaju.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozicija',
+          pourquoi:
+            'Bez te ideje nijedna se pješačka završnica ne dobiva niti drži. Uči se u jednoj lekciji i služi cijeli život.',
+        },
+        'la-regle-du': {
+          titre: 'Pravilo kvadrata',
+          pourquoi:
+            'Jednim pogledom znati stiže li kralj pješaka. Zamjenjuje račun od šest poteza i nikad ne griješi.',
+        },
+        'les-finales-objectif': {
+          titre: 'Završnice sa zadanim ciljem',
+          pourquoi:
+            '3568 poredanih pozicija sa zadanim ciljem (pobijedi ili održi remi) i računalom koje se brani najbolje moguće. Najkorisniji trening ovog stupnja.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Žrtva koja se može izračunati',
+          pourquoi:
+            'Oko 1600 manje se žrtava propusti nego što se odigra loših. Vježba uči provjeriti prije nego što daš.',
+        },
+        'le-roi-devient': {
+          titre: 'Kralj postaje figura',
+          pourquoi:
+            'U završnici kralj napada. Tko ovdje zastane, po navici ga skriva i svakim potezom gubi tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prvo spriječiti, pa napredovati',
+      promesse:
+        'Imaš tehniku i planove. Do 2200 nedostaje igra protiv tuđih ideja, a ne samo za svoje, i da više nikad ne izgubiš dobivenu partiju.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Ražnjevi i rendgen',
+          pourquoi:
+            'Motivi koji su skupi i na visokoj razini, jer djeluju kroz figure i slabo se provjeravaju u cajtnotu.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'U mnogim završnicama jedini put do pobjede: protivnik mora vući, a svaki potez pogoršava stvar. Priprema se, ne nalazi se.',
+        },
+        'relire-ses-propres': {
+          titre: 'Čitanje vlastitih partija',
+          pourquoi:
+            'Opće lekcije ovdje malo daju: ono što ostaje ispraviti osobno je i čita se samo na jednom mjestu, u tvojim partijama.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozicije u kojima je sve branjeno',
+          pourquoi:
+            'Pozicijska žrtva i dugoročni napad: ono što ostaje kad taktike nema. Ondje se osvajaju bodovi iznad 1900.',
+        },
+      },
     },
   },
 
@@ -3292,6 +3452,16 @@ export const hr: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Koliko vrijedi koja figura',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na zadnjem redu',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Uhvaćena figura',
@@ -3306,8 +3476,28 @@ export const hr: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kralj postaje figura',
+      },
+      opposition: {
+        title: 'Opozicija',
+      },
+      'regle-du-carre': {
+        title: 'Pravilo kvadrata',
+      },
       'pion-passe': {
         title: 'Slobodni pješak',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Vezivanje',
+      },
+      decouverte: {
+        title: 'Otkriveni napad',
+      },
+      'elimination-defenseur': {
+        title: 'Uklanjanje branitelja',
       },
     },
   },

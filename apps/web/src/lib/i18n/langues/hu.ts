@@ -3282,29 +3282,190 @@ export const hu: Traduction = {
   paliers: {
     regles: {
       nom: 'Végigjátszani egy játszmát',
+      promesse:
+        'Tudod, hogyan lépnek a bábok. Még nem a stratégia miatt vesztesz, hanem egy elfelejtett szabály vagy egy nyert játszma miatt, amelyet nem tudsz befejezni.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Három szabály, amelyet mindenki elfelejt',
+          pourquoi:
+            'A sáncolás, az en passant és az átváltozás ezen a szinten több játszmát dönt el, mint minden más együtt. Aki szabálytalannak hiszi az en passant ütést, gyalogot veszít, és azt gondolja, az ellenfél csalt.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt királlyal és bástyával',
+          pourquoi:
+            'Ehhez a végjátékhoz jutsz a leggyakrabban úgy, hogy nem tudod megnyerni. Döntetlen az ötvenlépéses szabállyal ekkora előnyben: megesik, és tíz perc megelőzi.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt vezérrel, patt nélkül',
+          pourquoi:
+            'A patt a klasszikus csalódás vezérelőnyben. Egy módszer elkerüli, mindig ugyanaz.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Mennyit ér egy-egy báb',
+          pourquoi:
+            'Bástyát adni huszárért, „mert ez csere”, két gyalogba kerül. Az értékeket nem kitalálni kell, hanem egyszer megtanulni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Egylépéses matt felismerése',
+          pourquoi:
+            'Mielőtt tervet keresel, látnod kell a mattot, ha ott van. Ez gyakorolható a leggyorsabban: ötven állás, és a szemed magától megtalálja.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nem ajándékozni több bábut',
+      promesse:
+        'Be tudsz fejezni egy játszmát, és tudsz mattot adni. Most egy egyszerű dolog viszi el a legtöbb pontot: egy támadott mezőn hagyott báb, és fordul a játszma.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Látni, mi lóg',
+          pourquoi:
+            'Ezen a fokon a játszmák többségét egy védtelen báb dönti el, nem kombináció. Ez az egyetlen reflex, amely több száz pontot ér.',
+        },
+        'la-fourchette-de': {
+          titre: 'A huszárvilla',
+          pourquoi:
+            'A kezdők a huszár lépéseit látják a legrosszabbul, és az büntet a legjobban. Itt minden harmadik játszmát villa dönt el.',
+        },
+        'les-quatre-mats': {
+          titre: 'A négy matt, amelybe belesétálsz',
+          pourquoi:
+            'Susztermatt, bolondmatt, Légal, Shilling: az első tíz játszmádban mindet megkapod, és nem érted, mi történt. Aki ismeri, gondolkodás nélkül kivédi.',
+        },
+        'le-mat-du': {
+          titre: 'Alapsori matt',
+          pourquoi:
+            'Három gyalog a sáncolt király előtt, és egy bástya az utolsó soron. Minden szinten ez a leggyakoribb matt.',
+        },
+        'les-trois-principes': {
+          titre: 'A megnyitás három elve',
+          pourquoi:
+            'Semmi elmélet: gyalog a centrumba, bábok a játékba, király biztonságban. Három gondolat elég, hogy a tizedik lépésnél már ne állj vesztésre.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Látni, mire készül az ellenfél',
+      promesse:
+        'Már nem ajándékozol el bábokat. Az fog vissza, hogy a saját lépéseidet nézed, nem az övéit: az a taktika kerül a legtöbbe, amelyet nem láttál jönni.',
+      leviers: {
+        'le-clouage': {
+          titre: 'A kötés',
+          pourquoi:
+            'A király előtt álló báb nem mozdulhat, és bárki támadhatja. 1000 pont körül ezt a motívumot szenvedik el a legtöbbször, név nélkül.',
+        },
+        'l-attaque-a': {
+          titre: 'A felfedett támadás',
+          pourquoi:
+            'Lépés, amely egy másik báb vonalát nyitja meg: két fenyegetés egyszerre. Kivédhetetlen, ha sosem láttad.',
+        },
+        'le-memo-avant': {
+          titre: 'Ellenőrző lista minden lépés előtt',
+          pourquoi:
+            'Négy kérdés, tíz másodperc: mi változott, mit támad, mit hagyok lógva, jó-e a lépésem. Ez a mérhető különbség 1000 és 1300 között.',
+        },
+        'le-mat-en': {
+          titre: 'Kétlépéses matt',
+          pourquoi:
+            'Két kényszerített lépés előre. Ez a gyakorlat tanít meg számolni, és matt nélküli állásokban is segít.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'A négy klasszikus megnyitási hiba',
+          pourquoi:
+            'Korai vezér, ugyanaz a báb kétszer, szélső gyalogok, elfelejtett sáncolás. Mindegyik szokás egy tempóba kerül játszmánként.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Tervvel játszani',
+      promesse:
+        'Mindkét oldalon látod a taktikát. Máshol a gond: ha nincs mit ütni, nem tudod, mit tegyél, és az ellenfél hibájára vársz.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Nyílt vonalak',
+          pourquoi:
+            'Egy nyugodt középjáték első kérdése: hová menjenek a bástyáim? A válasz szinte mindig ugyanaz, és a gyalogszerkezetből olvasható ki.',
         },
         'l-avant-poste': {
           titre: 'Az előőrs',
+          pourquoi:
+            'Az a huszár, amelyet egyetlen gyalog sem támadhat, többet ér egy rosszul álló bástyánál. Az első pozíciós gondolat, amely tényleg változtat.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mit akar a megnyitásod',
+          pourquoi:
+            'Tíz lépés elmélet semmit sem ér, ha a tizenegyediknél nem tudod, mit keresel. A terv megnyitásonként három mondat.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'A védő eltávolítása',
+          pourquoi:
+            'Taktika egy terv szolgálatában: elveszed azt a bábot, amely mindent tart, és az állás magától összeomlik.',
+        },
+        'la-securite-du': {
+          titre: 'Mindkét király biztonsága',
+          pourquoi:
+            'Tudni, mikor támadd az ellenfél királyát, és mikor a tiéd van veszélyben. A korai támadás többe kerül, mint az elmulasztott.',
         },
       },
     },
     technique: {
       nom: 'Értékesíteni és kitartani',
+      promesse:
+        'Tervvel játszol, és már nem lepnek meg. A technika hiányzik: döntetlenre végződő nyert állások és ösztönből játszott végjátékok.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Az oppozíció',
+          pourquoi:
+            'E nélkül egyetlen gyalogvégjáték sem nyerhető vagy tartható. Egy lecke alatt megtanulható, és egy életre szól.',
+        },
+        'la-regle-du': {
+          titre: 'A négyzetszabály',
+          pourquoi:
+            'Egy pillantással tudni, hogy a király utoléri-e a gyalogot. Hat lépés számolását váltja ki, és sosem téved.',
+        },
+        'les-finales-objectif': {
+          titre: 'Végjátékok megadott céllal',
+          pourquoi:
+            '3568 rendezett állás megadott céllal (nyerni vagy döntetlent tartani) és egy géppel, amely a lehető legjobban védekezik. E fok leghasznosabb edzése.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'A kiszámítható áldozat',
+          pourquoi:
+            '1600 körül kevesebb áldozatot hagynak ki, mint ahány rosszat játszanak. A gyakorlat arra tanít, hogy adás előtt ellenőrizz.',
+        },
+        'le-roi-devient': {
+          titre: 'A király bábbá válik',
+          pourquoi:
+            'A végjátékban a király támad. Aki itt megreked, megszokásból elrejti, és minden lépéssel tempót veszít.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Előbb megelőzni, aztán előretörni',
+      promesse:
+        'Megvan a technika és a terv. A 2200-hoz az kell, hogy az ellenfél elképzelései ellen is játssz, ne csak a sajátjaidért, és többé ne veszíts el nyert játszmát.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Nyársak és röntgentámadások',
+          pourquoi:
+            'Magas szinten is drága motívumok, mert bábokon át hatnak, és időzavarban nehéz ellenőrizni őket.',
+        },
+        'le-zugzwang': {
+          titre: 'Lépéskényszer',
+          pourquoi:
+            'Sok végjátékban az egyetlen út a nyeréshez: az ellenfélnek lépnie kell, és minden lépés ront. Ezt előkészíteni kell, nem megtalálni.',
+        },
+        'relire-ses-propres': {
+          titre: 'A saját játszmáid újraolvasása',
+          pourquoi:
+            'Itt az általános leckék keveset adnak: ami javítanivaló maradt, személyes, és csak egy helyen olvasható, a saját játszmáidban.',
+        },
+        'les-positions-ou': {
+          titre: 'Állások, ahol minden védve van',
+          pourquoi:
+            'A pozíciós áldozat és a hosszú távú támadás: ami marad, ha nincs taktika. Ott szerezhetők az 1900 fölötti pontok.',
+        },
+      },
     },
   },
 
@@ -3410,6 +3571,16 @@ export const hu: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Mennyit ér egy-egy báb',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Alapsori matt',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Csapdába esett bábu',
@@ -3424,8 +3595,28 @@ export const hu: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'A király bábbá válik',
+      },
+      opposition: {
+        title: 'Az oppozíció',
+      },
+      'regle-du-carre': {
+        title: 'A négyzetszabály',
+      },
       'pion-passe': {
         title: 'A szabadgyalog',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'A kötés',
+      },
+      decouverte: {
+        title: 'A felfedett támadás',
+      },
+      'elimination-defenseur': {
+        title: 'A védő eltávolítása',
       },
     },
   },

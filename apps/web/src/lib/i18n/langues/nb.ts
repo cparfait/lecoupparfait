@@ -3193,29 +3193,190 @@ export const nb: Traduction = {
   paliers: {
     regles: {
       nom: 'Komme gjennom et helt parti',
+      promesse:
+        'Du vet hvordan brikkene går. Det som får deg til å tape er ikke strategi ennå: det er en glemt regel eller et vunnet parti du ikke klarer å avslutte.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'De tre reglene alle glemmer',
+          pourquoi:
+            'Rokade, en passant og forvandling avgjør flere partier på dette nivået enn alt annet til sammen. Å tro at en passant er ulovlig koster en bonde og troen på at motstanderen jukset.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matt med konge og tårn',
+          pourquoi:
+            'Sluttspillet man oftest når uten å kunne vinne det. Remis etter femtitrekksregelen med så stor fordel: det skjer, og ti minutter hindrer det.',
+        },
+        'mater-avec-la': {
+          titre: 'Matt med dronningen uten patt',
+          pourquoi:
+            'Patt er den klassiske skuffelsen med en dronning mer. Det finnes én metode som unngår det, alltid den samme.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hva hver brikke er verdt',
+          pourquoi:
+            'Å bytte et tårn mot en springer «fordi det er et bytte» koster to bønder. Skalaen gjetter man ikke, man lærer den én gang.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Kjenn igjen matt i ett trekk',
+          pourquoi:
+            'Før du leter etter en plan, må du se matten når den er der. Det er også raskest å øve på: femti stillinger, så gjør øyet det selv.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Slutte å gi bort brikker',
+      promesse:
+        'Du kan avslutte et parti og sette matt. Det som nå koster flest poeng er enkelt: en brikke på et angrepet felt, og partiet snur.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Se hva som henger',
+          pourquoi:
+            'På dette trinnet avgjøres de fleste partier av en udekket brikke, ikke en kombinasjon. Det er den ene refleksen som er verdt flere hundre poeng.',
+        },
+        'la-fourchette-de': {
+          titre: 'Springergaffelen',
+          pourquoi:
+            'Springerens trekk er de nybegynnere ser dårligst, og den straffer hardest. En gaffel avgjør her hvert tredje parti.',
+        },
+        'les-quatre-mats': {
+          titre: 'De fire mattene man går på',
+          pourquoi:
+            'Skolematt, narrematt, Légal, Shilling: du får alle i dine ti første partier uten å skjønne det. Kan du dem, avverger du dem uten å tenke.',
+        },
+        'le-mat-du': {
+          titre: 'Matt på bakerste rad',
+          pourquoi:
+            'Tre bønder foran den rokerte kongen og et tårn som når siste rad. Den vanligste matten på alle nivåer.',
+        },
+        'les-trois-principes': {
+          titre: 'De tre åpningsprinsippene',
+          pourquoi:
+            'Ingen teori: en bonde i sentrum, brikkene ut, kongen trygg. Tre ideer er nok til ikke lenger å stå tapt i trekk ti.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Se hva motstanderen forbereder',
+      promesse:
+        'Du gir ikke bort brikker lenger. Det som bremser deg er at du ser på dine egne trekk og ikke hans: dyrest er taktikken du ikke så komme.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bindingen',
+          pourquoi:
+            'En brikke foran kongen kan ikke flytte, og alle kan angripe den. Rundt 1000 poeng er dette motivet man oftest rammes av uten å kjenne navnet.',
+        },
+        'l-attaque-a': {
+          titre: 'Avdekkingsangrepet',
+          pourquoi:
+            'Et trekk som åpner linjen for en annen brikke: to trusler i én. Umulig å avverge hvis du aldri har sett det.',
+        },
+        'le-memo-avant': {
+          titre: 'Sjekklisten før hvert trekk',
+          pourquoi:
+            'Fire spørsmål, ti sekunder: hva er endret, hva angriper han, hva lar jeg henge, holder trekket mitt. Det er den målbare forskjellen mellom 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matt i to trekk',
+          pourquoi:
+            'To tvungne trekk fram. Øvelsen lærer deg å regne, og hjelper også der det ikke er noen matt.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'De fire klassiske åpningsfeilene',
+          pourquoi:
+            'Dronningen for tidlig, samme brikke to ganger, kantbønder, glemt rokade. Hver vane koster et tempo per parti.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spille med en plan',
+      promesse:
+        'Du ser taktikken på begge sider. Problemet er et annet: når det ikke er noe å slå, vet du ikke hva du skal gjøre, og venter på en feil.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Åpne linjer',
+          pourquoi:
+            'Første spørsmål i et rolig midtspill: hvor skal tårnene? Svaret er nesten alltid det samme og ses i bondestrukturen.',
         },
         'l-avant-poste': {
           titre: 'Forposten',
+          pourquoi:
+            'En springer på et felt ingen bonde kan angripe er verdt mer enn et dårlig plassert tårn. Den første posisjonelle ideen som virkelig endrer partier.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hva åpningen din vil',
+          pourquoi:
+            'Ti trekk teori hjelper ikke hvis du i det ellevte ikke vet hva du leter etter. Planen er tre setninger per åpning.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjern forsvareren',
+          pourquoi:
+            'Taktikk i en plans tjeneste: du fjerner brikken som holder alt, og stillingen faller av seg selv.',
+        },
+        'la-securite-du': {
+          titre: 'Begge kongers sikkerhet',
+          pourquoi:
+            'Å vite når man angriper motstanderens konge, og når ens egen er i fare. For tidlige angrep koster mer enn tapte.',
         },
       },
     },
     technique: {
       nom: 'Utnytte og holde stand',
+      promesse:
+        'Du spiller med planer og blir ikke lenger overrasket. Det som mangler er teknikk: vunne stillinger som ender i remis, og sluttspill på følelsen.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opposisjonen',
+          pourquoi:
+            'Uten den ideen vinnes eller holdes ikke noe bondesluttspill. Den læres på én leksjon og varer livet ut.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadratregelen',
+          pourquoi:
+            'Å se med ett blikk om kongen rekker bonden. Den erstatter en beregning på seks trekk og tar aldri feil.',
+        },
+        'les-finales-objectif': {
+          titre: 'Sluttspill med oppgitt mål',
+          pourquoi:
+            '3568 ordnede stillinger med målet oppgitt (vinn eller hold remis) og en datamaskin som forsvarer seg best mulig. Trinnets mest lønnsomme trening.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Offeret som kan regnes ut',
+          pourquoi:
+            'Rundt 1600 overses færre offer enn det spilles dårlige. Øvelsen lærer deg å sjekke før du gir.',
+        },
+        'le-roi-devient': {
+          titre: 'Kongen blir en brikke',
+          pourquoi:
+            'I sluttspillet angriper kongen. Den som står fast her, gjemmer den av vane og taper tempo i hvert trekk.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Forebygge før fremstøtet',
+      promesse:
+        'Du har teknikken og planene. Det som skiller deg fra 2200 er å spille mot den andres ideer, ikke bare for dine egne, og aldri mer tape et vunnet parti.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Spidd og røntgenangrep',
+          pourquoi:
+            'Motiver som fortsatt er dyre på høyt nivå, fordi de virker gjennom brikker og sjekkes dårlig i tidsnød.',
+        },
+        'le-zugzwang': {
+          titre: 'Trekktvang',
+          pourquoi:
+            'I mange sluttspill den eneste veien til seier: motstanderen må trekke, og hvert trekk gjør det verre. Den forberedes, den finnes ikke.',
+        },
+        'relire-ses-propres': {
+          titre: 'Les dine egne partier på nytt',
+          pourquoi:
+            'Her gir generelle leksjoner lite: det som gjenstår er personlig og kan bare leses ett sted, i partiene dine.',
+        },
+        'les-positions-ou': {
+          titre: 'Stillinger der alt er dekket',
+          pourquoi:
+            'Det posisjonelle offeret og det langsiktige angrepet: det som er igjen når det ikke finnes taktikk. Der hentes poengene over 1900.',
+        },
+      },
     },
   },
 
@@ -3323,6 +3484,16 @@ export const nb: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hva hver brikke er verdt',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Matt på bakerste rad',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Fanget brikke',
@@ -3337,8 +3508,28 @@ export const nb: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kongen blir en brikke',
+      },
+      opposition: {
+        title: 'Opposisjonen',
+      },
+      'regle-du-carre': {
+        title: 'Kvadratregelen',
+      },
       'pion-passe': {
         title: 'Fribonden',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bindingen',
+      },
+      decouverte: {
+        title: 'Avdekkingsangrepet',
+      },
+      'elimination-defenseur': {
+        title: 'Fjern forsvareren',
       },
     },
   },

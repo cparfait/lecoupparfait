@@ -3276,29 +3276,190 @@ export const pl: Traduction = {
   paliers: {
     regles: {
       nom: 'Rozegrać całą partię',
+      promesse:
+        'Wiesz, jak chodzą figury. Partii nie odbiera ci jeszcze strategia, tylko zapomniana zasada albo wygrana pozycja, której nie umiesz dokończyć.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trzy zasady, o których wszyscy zapominają',
+          pourquoi:
+            'Roszada, bicie w przelocie i promocja rozstrzygają na tym poziomie więcej partii niż cała reszta razem. Kto uważa bicie w przelocie za nielegalne, traci piona i jest pewien, że rywal oszukał.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat królem i wieżą',
+          pourquoi:
+            'To końcówka, do której dochodzi się najczęściej, nie umiejąc jej wygrać. Remis przez pięćdziesiąt ruchów mimo przewagi: zdarza się, a dziesięć minut temu zapobiega.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat hetmanem bez pata',
+          pourquoi:
+            'Pat to klasyczne rozczarowanie z hetmanem więcej. Jest jedna metoda, która go unika, zawsze ta sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Ile warta jest każda figura',
+          pourquoi:
+            'Wymiana wieży na skoczka, „bo to wymiana”, kosztuje dwa piony. Skali się nie zgaduje, uczy się jej raz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Rozpoznać mata w jednym ruchu',
+          pourquoi:
+            'Zanim poszukasz planu, musisz zobaczyć mata, gdy jest na desce. To też najszybciej się ćwiczy: pięćdziesiąt pozycji i oko robi to samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nie oddawać już figur',
+      promesse:
+        'Umiesz doprowadzić partię do końca i dać mata. Najwięcej punktów kosztuje teraz rzecz prosta: figura na atakowanym polu i partia się odwraca.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Widzieć, co wisi',
+          pourquoi:
+            'Na tym szczeblu partie rozstrzyga zwykle niebroniona figura, nie kombinacja. To jedyny odruch wart kilkuset punktów.',
+        },
+        'la-fourchette-de': {
+          titre: 'Widełki skoczka',
+          pourquoi:
+            'Ruchy skoczka początkujący widzą najgorzej, a karze on najmocniej. Widełki decydują tu o co trzeciej partii.',
+        },
+        'les-quatre-mats': {
+          titre: 'Cztery maty, w które się wpada',
+          pourquoi:
+            'Szewski, głupiego, Légala, Shilling: trafisz na wszystkie w pierwszych dziesięciu partiach, nie wiedząc, co się stało. Kto je zna, broni się bez namysłu.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na ostatniej linii',
+          pourquoi:
+            'Trzy piony przed królem po roszadzie i wieża wchodząca na ostatnią linię. Najczęstszy mat na każdym poziomie.',
+        },
+        'les-trois-principes': {
+          titre: 'Trzy zasady debiutu',
+          pourquoi:
+            'Żadnej teorii: pion w centrum, figury wyprowadzone, król bezpieczny. Trzy idee wystarczą, by w dziesiątym ruchu już nie przegrywać.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Widzieć, co szykuje przeciwnik',
+      promesse:
+        'Nie oddajesz już figur. Hamuje cię to, że patrzysz na swoje ruchy, a nie na jego: najdroższa taktyka to ta, której nie widać z góry.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Związanie',
+          pourquoi:
+            'Figura przed królem nie może się ruszyć, a każdy może ją zaatakować. Około 1000 punktów cierpi się przez ten motyw najczęściej, nie znając jego nazwy.',
+        },
+        'l-attaque-a': {
+          titre: 'Atak z odsłony',
+          pourquoi:
+            'Ruch, który otwiera linię innej figurze: dwie groźby naraz. Nie do obrony, jeśli nigdy się go nie widziało.',
+        },
+        'le-memo-avant': {
+          titre: 'Lista przed każdym ruchem',
+          pourquoi:
+            'Cztery pytania, dziesięć sekund: co się zmieniło, co atakuje rywal, co zostawiam bez obrony, czy mój ruch się trzyma. To mierzalna różnica między 1000 a 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat w dwóch ruchach',
+          pourquoi:
+            'Dwa wymuszone ruchy naprzód. Ćwiczenie uczy liczyć i pomaga też tam, gdzie mata nie ma.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Cztery klasyczne błędy debiutu',
+          pourquoi:
+            'Hetman za wcześnie, ta sama figura dwa razy, skrajne piony, zapomniana roszada. Każdy nawyk kosztuje tempo na partię.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Grać z planem',
+      promesse:
+        'Widzisz taktykę obu stron. Kłopot jest gdzie indziej: gdy nie ma czego bić, nie wiesz, co robić, i czekasz na błąd rywala.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Otwarte linie',
+          pourquoi:
+            'Pierwsze pytanie spokojnej gry środkowej: dokąd idą wieże? Odpowiedź jest prawie zawsze ta sama i widać ją w strukturze pionów.',
         },
         'l-avant-poste': {
           titre: 'Placówka',
+          pourquoi:
+            'Skoczek na polu, którego nie zaatakuje żaden pion, jest wart więcej niż źle stojąca wieża. To pierwsza idea pozycyjna, która naprawdę zmienia partie.',
+        },
+        'les-enjeux-de': {
+          titre: 'Czego chce twój debiut',
+          pourquoi:
+            'Dziesięć ruchów teorii nic nie da, jeśli w jedenastym nie wiesz, czego szukasz. Plan to trzy zdania na debiut.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Usunięcie obrońcy',
+          pourquoi:
+            'Taktyka w służbie planu: zabierasz figurę, która wszystko trzyma, i pozycja wali się sama.',
+        },
+        'la-securite-du': {
+          titre: 'Bezpieczeństwo obu królów',
+          pourquoi:
+            'Wiedzieć, kiedy atakować króla rywala, a kiedy zagrożony jest własny. Przedwczesne ataki kosztują więcej niż przegapione.',
         },
       },
     },
     technique: {
       nom: 'Realizować i utrzymywać',
+      promesse:
+        'Grasz z planem i nie dajesz się zaskoczyć. Brakuje techniki: wygrane pozycje kończą się remisem, a końcówki gra się na wyczucie.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozycja',
+          pourquoi:
+            'Idea, bez której nie wygrasz ani nie utrzymasz żadnej końcówki pionowej. Uczysz się jej w jednej lekcji, służy całe życie.',
+        },
+        'la-regle-du': {
+          titre: 'Zasada kwadratu',
+          pourquoi:
+            'Jednym spojrzeniem wiedzieć, czy król dogoni piona. Zastępuje liczenie na sześć ruchów i nigdy się nie myli.',
+        },
+        'les-finales-objectif': {
+          titre: 'Końcówki z podanym celem',
+          pourquoi:
+            '3568 uporządkowanych pozycji z podanym celem (wygrać albo utrzymać remis) i komputerem, który broni się najlepiej, jak można. Najbardziej opłacalny trening na tym szczeblu.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Poświęcenie, które da się policzyć',
+          pourquoi:
+            'Około 1600 mniej poświęceń się przeocza, niż gra złych. Ćwiczenie uczy sprawdzać, zanim się odda.',
+        },
+        'le-roi-devient': {
+          titre: 'Król staje się figurą',
+          pourquoi:
+            'W końcówce król atakuje. Kto utknął na tym szczeblu, odruchowo go chowa i traci tempa w każdym ruchu.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Najpierw zapobiegać, potem ruszać',
+      promesse:
+        'Masz technikę i plany. Od 2200 dzieli cię gra przeciw pomysłom rywala, a nie tylko dla własnych, i to, by już nigdy nie przegrać wygranej partii.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Rożny i ataki rentgenowskie',
+          pourquoi:
+            'Motywy, które drogo kosztują także na wysokim poziomie, bo działają przez figury i w niedoczasie źle się je sprawdza.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'W wielu końcówkach jedyna droga do wygranej: rywal musi się ruszyć, a każdy ruch pogarsza sprawę. Przygotowuje się go, a nie znajduje.',
+        },
+        'relire-ses-propres': {
+          titre: 'Czytać własne partie',
+          pourquoi:
+            'Ogólne lekcje dają tu niewiele: to, co zostało do poprawy, jest osobiste i można to przeczytać w jednym miejscu, w twoich partiach.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozycje, w których wszystko jest bronione',
+          pourquoi:
+            'Poświęcenie pozycyjne i długofalowy atak: to, co zostaje, gdy nie ma taktyki. Tam zdobywa się punkty powyżej 1900.',
+        },
+      },
     },
   },
 
@@ -3403,6 +3564,16 @@ export const pl: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Ile warta jest każda figura',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na ostatniej linii',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Złapana figura',
@@ -3417,8 +3588,28 @@ export const pl: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Król staje się figurą',
+      },
+      opposition: {
+        title: 'Opozycja',
+      },
+      'regle-du-carre': {
+        title: 'Zasada kwadratu',
+      },
       'pion-passe': {
         title: 'Wolny pion',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Związanie',
+      },
+      decouverte: {
+        title: 'Atak z odsłony',
+      },
+      'elimination-defenseur': {
+        title: 'Usunięcie obrońcy',
       },
     },
   },

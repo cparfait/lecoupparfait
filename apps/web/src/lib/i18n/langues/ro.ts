@@ -3297,29 +3297,190 @@ export const ro: Traduction = {
   paliers: {
     regles: {
       nom: 'Să duci o partidă până la capăt',
+      promesse:
+        'Știi cum se mută piesele. Ce te face să pierzi nu e încă strategia: e o regulă uitată sau o partidă câștigată pe care nu știi să o închei.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Cele trei reguli pe care le uită toți',
+          pourquoi:
+            'Rocada, en passant și promovarea decid la acest nivel mai multe partide decât tot restul la un loc. Cine crede că en passant e ilegal pierde un pion și rămâne convins că adversarul a trișat.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat cu regele și turnul',
+          pourquoi:
+            'E finalul la care se ajunge cel mai des fără să știi să-l câștigi. Remiză prin regula celor cincizeci de mutări cu atâta avantaj: se întâmplă, iar zece minute o previn.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat cu dama, fără pat',
+          pourquoi:
+            'Patul e dezamăgirea clasică a celui cu o damă în plus. Există o metodă care îl evită, mereu aceeași.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Cât valorează fiecare piesă',
+          pourquoi:
+            'Să dai un turn pe un cal „fiindcă e un schimb” costă doi pioni. Scara nu se ghicește, se învață o dată.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Recunoaște un mat într-o mutare',
+          pourquoi:
+            'Înainte să cauți un plan, trebuie să vezi matul când e acolo. E și cel mai rapid de exersat: cincizeci de poziții și ochiul o face singur.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Să nu mai dăruiești piese',
+      promesse:
+        'Știi să termini o partidă și să dai mat. Ce te costă acum cele mai multe puncte nu e subtil: o piesă lăsată pe un câmp atacat, și partida se întoarce.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vezi ce e neapărat',
+          pourquoi:
+            'La această treaptă, cele mai multe partide le decide o piesă neapărată, nu o combinație. E singurul reflex care valorează sute de puncte.',
+        },
+        'la-fourchette-de': {
+          titre: 'Furculița calului',
+          pourquoi:
+            'Mutările calului se văd cel mai greu la început, iar el pedepsește cel mai tare. O furculiță decide aici una din trei partide.',
+        },
+        'les-quatre-mats': {
+          titre: 'Cele patru maturi în care se cade',
+          pourquoi:
+            'Al ciobanului, al nebunului, Légal, Shilling: le primești pe toate în primele zece partide fără să înțelegi. Cine le știe le parează fără să se gândească.',
+        },
+        'le-mat-du': {
+          titre: 'Matul pe ultima linie',
+          pourquoi:
+            'Trei pioni în fața regelui după rocadă și un turn care ajunge pe ultima linie. Cel mai frecvent mat, la orice nivel.',
+        },
+        'les-trois-principes': {
+          titre: 'Cele trei principii ale deschiderii',
+          pourquoi:
+            'Fără teorie: un pion în centru, piesele afară, regele în siguranță. Trei idei ajung ca să nu mai fii pierdut la mutarea zece.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Să vezi ce pregătește adversarul',
+      promesse:
+        'Nu mai dăruiești piese. Te frânează faptul că te uiți la mutările tale, nu la ale lui: tacticile cele mai scumpe sunt cele pe care nu le-ai văzut venind.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Legarea',
+          pourquoi:
+            'O piesă din fața regelui nu mai poate muta, și toți o pot ataca. E motivul suferit cel mai des pe la 1000 de puncte, fără să i se știe numele.',
+        },
+        'l-attaque-a': {
+          titre: 'Atacul prin descoperire',
+          pourquoi:
+            'O mutare care deschide linia altei piese: două amenințări deodată. Imposibil de parat dacă nu l-ai văzut niciodată.',
+        },
+        'le-memo-avant': {
+          titre: 'Lista dinaintea fiecărei mutări',
+          pourquoi:
+            'Patru întrebări, zece secunde: ce s-a schimbat, ce atacă, ce las neapărat, ține mutarea mea. E diferența măsurabilă între 1000 și 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matul în două',
+          pourquoi:
+            'Două mutări înainte, forțate. E exercițiul care te învață să calculezi și ajută și în poziții fără mat.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Cele patru greșeli clasice în deschidere',
+          pourquoi:
+            'Dama prea devreme, aceeași piesă de două ori, pionii de margine, rocada uitată. Fiecare obicei costă un tempo pe partidă.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Să joci cu un plan',
+      promesse:
+        'Vezi tactica ambelor tabere. Problema e în altă parte: când nu e nimic de capturat, nu știi ce să faci și aștepți greșeala celuilalt.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Coloanele deschise',
+          pourquoi:
+            'Prima întrebare a unui joc de mijloc liniștit: unde merg turnurile? Răspunsul e aproape mereu același și se citește în structura de pioni.',
         },
         'l-avant-poste': {
           titre: 'Avanpostul',
+          pourquoi:
+            'Un cal pe un câmp pe care niciun pion nu-l poate ataca valorează mai mult decât un turn prost plasat. Prima idee pozițională care schimbă cu adevărat partide.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ce caută deschiderea ta',
+          pourquoi:
+            'Zece mutări de teorie nu ajută dacă la a unsprezecea nu știi ce cauți. Planul are trei fraze de deschidere.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminarea apărătorului',
+          pourquoi:
+            'Tactica în slujba unui plan: iei piesa care ține totul și poziția se prăbușește singură.',
+        },
+        'la-securite-du': {
+          titre: 'Siguranța ambilor regi',
+          pourquoi:
+            'Să știi când ataci regele advers și când al tău e în pericol. Atacurile premature costă mai mult decât cele ratate.',
         },
       },
     },
     technique: {
       nom: 'Să valorifici și să reziști',
+      promesse:
+        'Joci cu planuri și nu te mai lași surprins. Lipsește tehnica: poziții câștigate care se termină remiză și finaluri jucate din instinct.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opoziția',
+          pourquoi:
+            'Ideea fără de care niciun final de pioni nu se câștigă și nu se ține. Se învață într-o lecție și servește toată viața.',
+        },
+        'la-regle-du': {
+          titre: 'Regula pătratului',
+          pourquoi:
+            'Să știi dintr-o privire dacă regele prinde pionul. Înlocuiește un calcul de șase mutări și nu greșește niciodată.',
+        },
+        'les-finales-objectif': {
+          titre: 'Finaluri cu obiectiv anunțat',
+          pourquoi:
+            '3568 de poziții ordonate, cu obiectivul dat (câștigă sau ține remiza) și un computer care se apără cât de bine se poate. Cel mai rentabil antrenament al treptei.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Sacrificiul care se calculează',
+          pourquoi:
+            'Pe la 1600 se ratează mai puține sacrificii decât se joacă proaste. Exercițiul te învață să verifici înainte să dai.',
+        },
+        'le-roi-devient': {
+          titre: 'Regele devine piesă',
+          pourquoi:
+            'În final, regele atacă. Cine rămâne blocat aici îl ascunde din reflex și pierde tempouri la fiecare mutare.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Să previi înainte de a avansa',
+      promesse:
+        'Ai tehnica și planurile. Până la 2200 mai lipsește jocul împotriva ideilor celuilalt, nu doar pentru ale tale, și să nu mai pierzi niciodată o partidă câștigată.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Frigărui și atacuri cu raze X',
+          pourquoi:
+            'Motivele care rămân scumpe și la nivel înalt, fiindcă acționează prin piese și se verifică prost în criză de timp.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'Singurul mecanism de câștig în multe finaluri: adversarul e obligat să mute și orice mutare strică totul. Se pregătește, nu se găsește.',
+        },
+        'relire-ses-propres': {
+          titre: 'Recitirea propriilor partide',
+          pourquoi:
+            'Aici lecțiile generale aduc puțin: ce rămâne de corectat e personal și se citește într-un singur loc, partidele tale.',
+        },
+        'les-positions-ou': {
+          titre: 'Poziții în care totul e apărat',
+          pourquoi:
+            'Sacrificiul pozițional și atacul pe termen lung: ce rămâne când nu există tactică. Acolo se câștigă punctele de peste 1900.',
+        },
+      },
     },
   },
 
@@ -3427,6 +3588,16 @@ export const ro: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Cât valorează fiecare piesă',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Matul pe ultima linie',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Piesă prinsă',
@@ -3441,8 +3612,28 @@ export const ro: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Regele devine piesă',
+      },
+      opposition: {
+        title: 'Opoziția',
+      },
+      'regle-du-carre': {
+        title: 'Regula pătratului',
+      },
       'pion-passe': {
         title: 'Pionul liber',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Legarea',
+      },
+      decouverte: {
+        title: 'Atacul prin descoperire',
+      },
+      'elimination-defenseur': {
+        title: 'Eliminarea apărătorului',
       },
     },
   },

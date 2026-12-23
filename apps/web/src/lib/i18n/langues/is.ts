@@ -3182,29 +3182,190 @@ export const is: Traduction = {
   paliers: {
     regles: {
       nom: 'Komast í gegnum heila skák',
+      promesse:
+        'Þú veist hvernig mennirnir ganga. Það sem tapar skákum er ekki herfræðin enn: það er gleymd regla eða unnin skák sem þú kannt ekki að klára.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Reglurnar þrjár sem allir gleyma',
+          pourquoi:
+            'Hrókun, framhjáhlaup og uppvakning ráða fleiri skákum á þessu stigi en allt annað til samans. Sá sem heldur að framhjáhlaup sé ólöglegt missir peð og telur að andstæðingurinn hafi svindlað.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mát með kóngi og hrók',
+          pourquoi:
+            'Endataflið sem oftast kemur upp án þess að kunna að vinna það. Jafntefli eftir fimmtíu leikja reglunni með slíka yfirburði: það gerist, og tíu mínútur koma í veg fyrir það.',
+        },
+        'mater-avec-la': {
+          titre: 'Mát með drottningu án þess að patta',
+          pourquoi:
+            'Patt eru sígild vonbrigði með drottningu yfir. Ein aðferð kemur í veg fyrir það, alltaf sú sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hvers virði hver maður er',
+          pourquoi:
+            'Að láta hrók fyrir riddara „af því að það eru skipti“ kostar tvö peð. Kvarðann giskar maður ekki á, hann er lærður einu sinni.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Sjáðu mát í einum leik',
+          pourquoi:
+            'Áður en þú leitar að áætlun þarftu að sjá mátið þegar það er þarna. Það er líka fljótlegast að æfa: fimmtíu stöður og augað gerir það sjálft.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Hætta að gefa menn',
+      promesse:
+        'Þú getur klárað skák og mátað. Það sem kostar flest stig núna er einfalt: maður á reit sem ráðist er á, og skákin snýst við.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Sjáðu hvað er óvaldað',
+          pourquoi:
+            'Á þessu þrepi ræður óvaldaður maður flestum skákum, ekki flétta. Þetta er eina viðbragðið sem er nokkur hundruð stiga virði.',
+        },
+        'la-fourchette-de': {
+          titre: 'Riddaragaffallinn',
+          pourquoi:
+            'Byrjendur sjá riddaraleikina verst og riddarinn refsar mest. Gaffall ræður hér þriðju hverri skák.',
+        },
+        'les-quatre-mats': {
+          titre: 'Mátin fjögur sem fólk gengur í',
+          pourquoi:
+            'Heimaskítsmát, fíflamát, Légal, Shilling: þú lendir í þeim öllum í fyrstu tíu skákunum án þess að skilja neitt. Sá sem þekkir þau verst án umhugsunar.',
+        },
+        'le-mat-du': {
+          titre: 'Borðmátið',
+          pourquoi:
+            'Þrjú peð fyrir framan hrókaðan kóng og hrókur sem kemst upp í borð. Algengasta mátið á öllum stigum.',
+        },
+        'les-trois-principes': {
+          titre: 'Þrjár meginreglur byrjunar',
+          pourquoi:
+            'Engin fræði: peð á miðborðið, mennina út, kónginn í öryggi. Þrjár hugmyndir nægja til að standa ekki lengur til taps í tíunda leik.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Sjá hvað mótherjinn undirbýr',
+      promesse:
+        'Þú gefur ekki lengur menn. Það sem heldur aftur af þér er að þú horfir á þína leiki en ekki hans: dýrust er taktíkin sem þú sást ekki koma.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Leppunin',
+          pourquoi:
+            'Maður fyrir framan kónginn getur ekki hreyft sig og allir mega ráðast á hann. Um 1000 stig er þetta stefið sem oftast bítur án þess að nafnið sé þekkt.',
+        },
+        'l-attaque-a': {
+          titre: 'Fráskákarárásin',
+          pourquoi:
+            'Leikur sem opnar línu fyrir annan mann: tvær hótanir í einni. Ómögulegt að verjast ef þú hefur aldrei séð það.',
+        },
+        'le-memo-avant': {
+          titre: 'Gátlistinn fyrir hvern leik',
+          pourquoi:
+            'Fjórar spurningar, tíu sekúndur: hvað breyttist, á hvað er ráðist, hvað skil ég eftir óvaldað, stenst leikurinn minn. Það er mælanlegi munurinn á 1000 og 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mát í tveimur',
+          pourquoi:
+            'Tveir þvingaðir leikir fram í tímann. Æfingin kennir að reikna og hjálpar líka þar sem ekkert mát er.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Fjórar sígildar byrjanavillur',
+          pourquoi:
+            'Drottningin of snemma, sami maður tvisvar, jaðarpeð, gleymd hrókun. Hver venja kostar einn leik í skák.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Tefla með áætlun',
+      promesse:
+        'Þú sérð taktík beggja. Vandinn er annar: þegar ekkert er að drepa veistu ekki hvað þú átt að gera og bíður eftir mistökum.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Opnar línur',
+          pourquoi:
+            'Fyrsta spurningin í rólegu miðtafli: hvert fara hrókarnir? Svarið er nær alltaf það sama og sést á peðastöðunni.',
         },
         'l-avant-poste': {
           titre: 'Framvörðurinn',
+          pourquoi:
+            'Riddari á reit sem ekkert peð getur ráðist á er meira virði en illa staddur hrókur. Fyrsta stöðuhugmyndin sem breytir skákum í raun.',
+        },
+        'les-enjeux-de': {
+          titre: 'Hvað byrjunin þín vill',
+          pourquoi:
+            'Tíu fræðileikir hjálpa ekki ef þú veist ekki í þeim ellefta að hverju þú leitar. Áætlunin er þrjár setningar á byrjun.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Fjarlægðu verjandann',
+          pourquoi:
+            'Taktík í þágu áætlunar: þú tekur manninn sem heldur öllu og staðan hrynur af sjálfu sér.',
+        },
+        'la-securite-du': {
+          titre: 'Öryggi beggja kónga',
+          pourquoi:
+            'Að vita hvenær á að sækja að kóngi hins og hvenær þinn er í hættu. Ótímabærar sóknir kosta meira en þær sem fórust fyrir.',
         },
       },
     },
     technique: {
       nom: 'Nýta og verjast',
+      promesse:
+        'Þú teflir með áætlun og lætur ekki koma þér á óvart. Það vantar tækni: unnar stöður sem enda með jafntefli og endatöfl tefld af tilfinningu.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Andspænið',
+          pourquoi:
+            'Án þess vinnst hvorki né helst nokkurt peðsendatafl. Það lærist í einni kennslustund og endist ævina.',
+        },
+        'la-regle-du': {
+          titre: 'Ferningsreglan',
+          pourquoi:
+            'Að sjá í einni svipan hvort kóngurinn nær peðinu. Hún kemur í stað sex leikja útreiknings og bregst aldrei.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endatöfl með gefnu markmiði',
+          pourquoi:
+            '3568 flokkaðar stöður með gefnu markmiði (vinna eða halda jafntefli) og tölva sem verst eins vel og hægt er. Gagnlegasta æfing þessa þreps.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Fórnin sem má reikna',
+          pourquoi:
+            'Um 1600 fara færri fórnir forgörðum en tefldar eru rangt. Æfingin kennir að athuga áður en gefið er.',
+        },
+        'le-roi-devient': {
+          titre: 'Kóngurinn verður að manni',
+          pourquoi:
+            'Í endatafli sækir kóngurinn. Sá sem staðnar hér felur hann af vana og tapar tíma í hverjum leik.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Fyrirbyggja áður en sótt er',
+      promesse:
+        'Þú hefur tæknina og áætlanirnar. Það sem skilur þig frá 2200 er að tefla gegn hugmyndum hins, ekki aðeins fyrir þínar, og tapa aldrei aftur unninni skák.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Teinar og röntgenárásir',
+          pourquoi:
+            'Stef sem eru enn dýr á háu stigi, því þau virka í gegnum menn og eru illa skoðuð í tímahraki.',
+        },
+        'le-zugzwang': {
+          titre: 'Leikþröng',
+          pourquoi:
+            'Í mörgum endatöflum eina leiðin til vinnings: andstæðingurinn verður að leika og hver leikur gerir illt verra. Hún er undirbúin, ekki fundin.',
+        },
+        'relire-ses-propres': {
+          titre: 'Lestu þínar eigin skákir',
+          pourquoi:
+            'Hér gefa almennar kennslustundir lítið: það sem eftir er að laga er persónulegt og sést aðeins á einum stað, í skákunum þínum.',
+        },
+        'les-positions-ou': {
+          titre: 'Stöður þar sem allt er valdað',
+          pourquoi:
+            'Stöðufórnin og langtímasóknin: það sem eftir er þegar engin taktík er. Þar vinnast stigin yfir 1900.',
+        },
+      },
     },
   },
 
@@ -3309,6 +3470,16 @@ export const is: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hvers virði hver maður er',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Borðmátið',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Innilokaður maður',
@@ -3323,8 +3494,28 @@ export const is: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kóngurinn verður að manni',
+      },
+      opposition: {
+        title: 'Andspænið',
+      },
+      'regle-du-carre': {
+        title: 'Ferningsreglan',
+      },
       'pion-passe': {
         title: 'Frípeðið',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Leppunin',
+      },
+      decouverte: {
+        title: 'Fráskákarárásin',
+      },
+      'elimination-defenseur': {
+        title: 'Fjarlægðu verjandann',
       },
     },
   },

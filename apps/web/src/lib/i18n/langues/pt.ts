@@ -3303,29 +3303,190 @@ export const pt: Traduction = {
   paliers: {
     regles: {
       nom: 'Chegar ao fim de uma partida',
+      promesse:
+        'Você sabe como as peças se movem. O que faz perder ainda não é a estratégia: é uma regra esquecida ou uma partida ganha que você não sabe concluir.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'As três regras que todos esquecem',
+          pourquoi:
+            'Roque, en passant e promoção decidem mais partidas neste nível do que todo o resto junto. Achar ilegal uma captura en passant custa um peão e a convicção de que o adversário trapaceou.',
+        },
+        'mater-avec-roi': {
+          titre: 'Dar mate com rei e torre',
+          pourquoi:
+            'É o final a que mais se chega sem saber vencer. Empate pela regra dos cinquenta lances com tanta vantagem: acontece, e dez minutos evitam.',
+        },
+        'mater-avec-la': {
+          titre: 'Dar mate com a dama sem afogar',
+          pourquoi:
+            'O afogamento é a decepção clássica de quem tem uma dama a mais. Há um método que o evita, sempre o mesmo.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Quanto vale cada peça',
+          pourquoi:
+            'Trocar uma torre por um cavalo “porque é uma troca” custa dois peões. A escala não se adivinha, aprende-se uma vez.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Reconhecer um mate em um',
+          pourquoi:
+            'Antes de buscar um plano, é preciso ver o mate quando ele está lá. É também o mais rápido de treinar: cinquenta posições e o olho faz sozinho.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Não entregar mais peças',
+      promesse:
+        'Você sabe terminar uma partida e dar mate. O que mais custa pontos agora não é sutil: uma peça deixada em casa atacada, e a partida muda de dono.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Ver o que está pendurado',
+          pourquoi:
+            'Neste nível, a maioria das partidas é decidida por uma peça sem defesa, não por uma combinação. É o único reflexo que vale centenas de pontos.',
+        },
+        'la-fourchette-de': {
+          titre: 'O garfo de cavalo',
+          pourquoi:
+            'O cavalo é a peça cujos lances os iniciantes menos veem, e a que mais castiga. Um garfo decide uma em cada três partidas neste nível.',
+        },
+        'les-quatre-mats': {
+          titre: 'Os quatro mates em que se cai',
+          pourquoi:
+            'Pastor, louco, Légal, Shilling: você leva todos nas dez primeiras partidas sem entender. Conhecê-los é defendê-los sem pensar.',
+        },
+        'le-mat-du': {
+          titre: 'O mate do corredor',
+          pourquoi:
+            'Três peões na frente do rei rocado e uma torre que chega à última fileira. É o mate mais frequente em todos os níveis.',
+        },
+        'les-trois-principes': {
+          titre: 'Os três princípios da abertura',
+          pourquoi:
+            'Nada de teoria: um peão no centro, as peças para fora, o rei seguro. Três ideias bastam para não estar mais perdido no lance dez.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Ver o que o adversário prepara',
+      promesse:
+        'Você não entrega mais peças. O que trava agora é olhar os seus lances e não os dele: as táticas mais caras são as que você não viu chegar.',
+      leviers: {
+        'le-clouage': {
+          titre: 'A cravada',
+          pourquoi:
+            'Uma peça na frente do rei não pode mais se mover, e todos podem atacá-la. É o tema que mais se sofre perto dos 1000 pontos sem dar nome.',
+        },
+        'l-attaque-a': {
+          titre: 'O ataque descoberto',
+          pourquoi:
+            'Um lance que abre a linha de outra peça: duas ameaças de uma vez. Impossível defender se você nunca viu.',
+        },
+        'le-memo-avant': {
+          titre: 'A lista antes de cada lance',
+          pourquoi:
+            'Quatro perguntas, dez segundos: o que mudou, o que ele ataca, o que deixo pendurado, meu lance se sustenta. É a diferença mensurável entre 1000 e 1300.',
+        },
+        'le-mat-en': {
+          titre: 'O mate em dois',
+          pourquoi:
+            'Dois lances à frente, forçados. É o exercício que ensina a calcular, e serve também em posições sem mate.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Os quatro erros clássicos de abertura',
+          pourquoi:
+            'Dama cedo demais, a mesma peça duas vezes, peões das pontas, roque esquecido. Cada hábito custa um tempo por partida.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Jogar com um plano',
+      promesse:
+        'Você vê as táticas dos dois lados. O problema é outro: quando não há nada para capturar, você não sabe o que fazer e espera o erro do outro.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'As colunas abertas',
+          pourquoi:
+            'A primeira pergunta de um meio-jogo tranquilo: para onde vão minhas torres? A resposta é quase sempre a mesma e se lê na estrutura de peões.',
         },
         'l-avant-poste': {
           titre: 'O posto avançado',
+          pourquoi:
+            'Um cavalo numa casa que nenhum peão pode atacar vale mais que uma torre mal colocada. É a primeira ideia posicional que muda partidas de verdade.',
+        },
+        'les-enjeux-de': {
+          titre: 'O que sua abertura busca',
+          pourquoi:
+            'Dez lances de teoria não adiantam se no décimo primeiro você não sabe o que procura. O plano cabe em três frases por abertura.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminar o defensor',
+          pourquoi:
+            'A tática a serviço de um plano: você tira a peça que segura tudo e a posição desaba sozinha.',
+        },
+        'la-securite-du': {
+          titre: 'A segurança dos dois reis',
+          pourquoi:
+            'Saber quando atacar o rei adversário e quando é o seu que corre perigo. Ataques prematuros custam mais que ataques perdidos.',
         },
       },
     },
     technique: {
       nom: 'Converter e segurar',
+      promesse:
+        'Você joga com planos e não é mais surpreendido. Falta técnica: posições ganhas que terminam empatadas e finais jogados por instinto.',
+      leviers: {
+        'l-opposition': {
+          titre: 'A oposição',
+          pourquoi:
+            'A ideia sem a qual nenhum final de peões se ganha ou se segura. Aprende-se em uma lição e serve para a vida toda.',
+        },
+        'la-regle-du': {
+          titre: 'A regra do quadrado',
+          pourquoi:
+            'Saber num relance se o rei alcança o peão. Troca um cálculo de seis lances por um olhar, e nunca erra.',
+        },
+        'les-finales-objectif': {
+          titre: 'Finais com objetivo anunciado',
+          pourquoi:
+            '3.568 posições classificadas, com o objetivo dado (ganhar ou segurar o empate) e um computador que defende o melhor possível. É o treino mais rentável deste nível.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'O sacrifício que se calcula',
+          pourquoi:
+            'Perto dos 1600, perdem-se menos sacrifícios do que se jogam ruins. O exercício ensina a conferir antes de dar.',
+        },
+        'le-roi-devient': {
+          titre: 'O rei vira peça',
+          pourquoi:
+            'No final, o rei ataca. Quem estaciona aqui o deixa escondido por reflexo e perde tempos a cada lance.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prevenir antes de avançar',
+      promesse:
+        'Você tem a técnica e os planos. O que ainda separa dos 2200 é jogar contra as ideias do outro, não só pelas suas, e nunca mais perder uma partida ganha.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Espetos e ataques de raio X',
+          pourquoi:
+            'Os temas que continuam caros em alto nível, porque agem através das peças e são mal conferidos no apuro de tempo.',
+        },
+        'le-zugzwang': {
+          titre: 'O zugzwang',
+          pourquoi:
+            'O único mecanismo de vitória em muitos finais: o adversário é obrigado a jogar e todo lance piora tudo. Ele se prepara, não se encontra.',
+        },
+        'relire-ses-propres': {
+          titre: 'Reler suas próprias partidas',
+          pourquoi:
+            'Aqui as lições gerais ajudam pouco: o que falta corrigir é pessoal e só se lê em um lugar, as suas partidas.',
+        },
+        'les-positions-ou': {
+          titre: 'Posições em que tudo está defendido',
+          pourquoi:
+            'O sacrifício posicional e o ataque a longo prazo: o que resta quando não há tática. É ali que se ganham os pontos acima de 1900.',
+        },
+      },
     },
   },
 
@@ -3433,6 +3594,16 @@ export const pt: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Quanto vale cada peça',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'O mate do corredor',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Peça presa',
@@ -3447,8 +3618,28 @@ export const pt: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'O rei vira peça',
+      },
+      opposition: {
+        title: 'A oposição',
+      },
+      'regle-du-carre': {
+        title: 'A regra do quadrado',
+      },
       'pion-passe': {
         title: 'O peão passado',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'A cravada',
+      },
+      decouverte: {
+        title: 'O ataque descoberto',
+      },
+      'elimination-defenseur': {
+        title: 'Eliminar o defensor',
       },
     },
   },

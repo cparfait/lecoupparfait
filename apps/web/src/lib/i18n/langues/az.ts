@@ -3168,29 +3168,190 @@ export const az: Traduction = {
   paliers: {
     regles: {
       nom: 'Partiyanı sona çatdırmaq',
+      promesse:
+        'Fiqurların necə getdiyini bilirsən. Partiyaları hələ strategiya yox, unudulmuş qayda və ya bitirə bilmədiyin udulmuş partiya aparır.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Hamının unutduğu üç qayda',
+          pourquoi:
+            'Rokirovka, keçərkən vurma və çevrilmə bu səviyyədə qalan hər şeydən çox partiya həll edir. Keçərkən vurmanı qaydasız sayan bir piyada itirir və rəqibin aldatdığına inanır.',
+        },
+        'mater-avec-roi': {
+          titre: 'Şah və topla mat',
+          pourquoi:
+            'Ən çox gəlinən, amma udmağı bilinməyən endşpil. Bu qədər üstünlüklə əlli gediş qaydasına görə heç-heçə: olur, on dəqiqə isə bunun qarşısını alır.',
+        },
+        'mater-avec-la': {
+          titre: 'Vəzirlə patsız mat',
+          pourquoi:
+            'Pat artıq vəziri olanın klassik məyusluğudur. Ondan qaçmağın bir yolu var, həmişə eyni.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Hər fiqur neçə xal dəyər',
+          pourquoi:
+            '“Dəyişmədir” deyə topu ata vermək iki piyadaya başa gəlir. Dəyərlər təxmin edilmir, bir dəfə öyrənilir.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Bir gedişə matı tanımaq',
+          pourquoi:
+            'Plan axtarmazdan əvvəl oradakı matı görmək lazımdır. Ən tez məşq edilən də budur: əlli mövqe, sonra göz özü tapır.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Daha fiqur bağışlamamaq',
+      promesse:
+        'Partiyanı bitirməyi və mat etməyi bacarırsan. İndi ən çox xalı sadə bir şey aparır: hücum altındakı xanada qalan fiqur, və partiya dönür.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Müdafiəsiz olanı görmək',
+          pourquoi:
+            'Bu pillədə partiyaların çoxunu kombinasiya yox, müdafiəsiz fiqur həll edir. Yüzlərlə xala dəyən tək refleks budur.',
+        },
+        'la-fourchette-de': {
+          titre: 'At çəngəli',
+          pourquoi:
+            'Yeni başlayanlar ən pis atın gedişlərini görür, ən çox cəzalandıran da odur. Çəngəl burada hər üçüncü partiyanı həll edir.',
+        },
+        'les-quatre-mats': {
+          titre: 'Düşülən dörd mat',
+          pourquoi:
+            'Uşaq, axmaq, Leqal, Şillinq: ilk on partiyada hamısı ilə rastlaşırsan və nə baş verdiyini anlamırsan. Bilən düşünmədən dəf edir.',
+        },
+        'le-mat-du': {
+          titre: 'Son sırada mat',
+          pourquoi:
+            'Rokirovka etmiş şahın önündə üç piyada və son sıraya çatan top. Hər səviyyədə ən çox rast gəlinən mat.',
+        },
+        'les-trois-principes': {
+          titre: 'Debütün üç prinsipi',
+          pourquoi:
+            'Heç bir nəzəriyyə: mərkəzdə piyada, fiqurlar çıxarılıb, şah təhlükəsizdə. Onuncu gedişdə artıq uduzmamaq üçün üç fikir bəsdir.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Rəqibin nə hazırladığını görmək',
+      promesse:
+        'Daha fiqur bağışlamırsan. Səni ləngidən öz gedişlərinə baxıb onunkulara baxmamağındır: ən bahalısı gəldiyini görmədiyin taktikadır.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Bağlama',
+          pourquoi:
+            'Şahın önündəki fiqur daha tərpənə bilmir, ona isə hamı hücum edə bilər. 1000 xal ətrafında adı bilinmədən ən çox zərər verən motiv budur.',
+        },
+        'l-attaque-a': {
+          titre: 'Açılan hücum',
+          pourquoi:
+            'Başqa fiqurun xəttini açan gediş: birdən iki hədə. Heç görməmisənsə, dəf etmək olmur.',
+        },
+        'le-memo-avant': {
+          titre: 'Hər gedişdən əvvəl yoxlama',
+          pourquoi:
+            'Dörd sual, on saniyə: nə dəyişdi, nəyə hücum edir, nəyi müdafiəsiz qoyuram, gedişim dözürmü. 1000 ilə 1300 arasındakı ölçülən fərq budur.',
+        },
+        'le-mat-en': {
+          titre: 'İki gedişə mat',
+          pourquoi:
+            'İrəliyə iki məcburi gediş. Bu tapşırıq hesablamağı öyrədir və mat olmayan yerdə də kömək edir.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Debütün dörd klassik səhvi',
+          pourquoi:
+            'Vəzir çox tez, eyni fiqur iki dəfə, kənar piyadalar, unudulmuş rokirovka. Hər vərdiş partiyada bir tempə başa gəlir.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Planla oynamaq',
+      promesse:
+        'Hər iki tərəfin taktikasını görürsən. Problem başqa yerdədir: vurmağa heç nə olmayanda nə edəcəyini bilmir və rəqibin səhvini gözləyirsən.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Açıq xətlər',
+          pourquoi:
+            'Sakit mittelşpilin ilk sualı: toplar hara? Cavab demək olar həmişə eynidir və piyada quruluşundan oxunur.',
         },
         'l-avant-poste': {
           titre: 'Ön post',
+          pourquoi:
+            'Heç bir piyadanın hücum edə bilmədiyi xanadakı at pis yerləşmiş topdan dəyərlidir. Partiyaları həqiqətən dəyişən ilk mövqe ideyası.',
+        },
+        'les-enjeux-de': {
+          titre: 'Debütün nə istəyir',
+          pourquoi:
+            'On birincidə nə axtardığını bilmirsənsə, on gedişlik nəzəriyyə kömək etməz. Plan hər debüt üçün üç cümlədir.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Müdafiəçini aradan götürmək',
+          pourquoi:
+            'Planın xidmətində taktika: hər şeyi saxlayan fiquru götürürsən, mövqe özü dağılır.',
+        },
+        'la-securite-du': {
+          titre: 'Hər iki şahın təhlükəsizliyi',
+          pourquoi:
+            'Rəqib şaha nə vaxt hücum etməyi və öz şahının nə vaxt təhlükədə olduğunu bilmək. Vaxtsız hücumlar buraxılanlardan baha başa gəlir.',
         },
       },
     },
     technique: {
       nom: 'Reallaşdırmaq və dayanmaq',
+      promesse:
+        'Planla oynayırsan və daha qəfil yaxalanmırsan. Çatışmayan texnikadır: heç-heçə bitən udulmuş mövqelər və duyğu ilə oynanan endşpillər.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppozisiya',
+          pourquoi:
+            'Bu ideyasız heç bir piyada endşpili udulmur və saxlanmır. Bir dərsdə öyrənilir, ömür boyu işə yarayır.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrat qaydası',
+          pourquoi:
+            'Şahın piyadaya çatıb-çatmayacağını bir baxışla bilmək. Altı gedişlik hesabı əvəz edir və heç vaxt yanılmır.',
+        },
+        'les-finales-objectif': {
+          titre: 'Hədəfi bəlli endşpillər',
+          pourquoi:
+            'Hədəfi göstərilmiş (ud və ya heç-heçəni saxla) 3568 sıralanmış mövqe və mümkün qədər yaxşı müdafiə olunan kompüter. Bu pillənin ən faydalı məşqi.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Hesablana bilən qurban',
+          pourquoi:
+            '1600 ətrafında buraxılan qurbanlar pis oynananlardan azdır. Tapşırıq verməzdən əvvəl yoxlamağı öyrədir.',
+        },
+        'le-roi-devient': {
+          titre: 'Şah fiqura çevrilir',
+          pourquoi:
+            'Endşpildə şah hücum edir. Burada ilişən onu vərdişlə gizlədir və hər gedişdə temp itirir.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'İrəliləməzdən əvvəl qarşısını almaq',
+      promesse:
+        'Texnikan və planların var. 2200-dən səni ayıran təkcə öz ideyaların üçün yox, rəqibinkilərə qarşı oynamaq və udulmuş partiyanı daha heç vaxt uduzmamaqdır.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Şişlər və rentgen hücumları',
+          pourquoi:
+            'Yüksək səviyyədə də bahalı qalan motivlər, çünki fiqurların içindən təsir edir və vaxt azlığında pis yoxlanır.',
+        },
+        'le-zugzwang': {
+          titre: 'Suqsvanq',
+          pourquoi:
+            'Bir çox endşpildə qələbənin tək yolu: rəqib getməyə məcburdur və hər gediş vəziyyəti pisləşdirir. O tapılmır, hazırlanır.',
+        },
+        'relire-ses-propres': {
+          titre: 'Öz partiyalarını yenidən oxumaq',
+          pourquoi:
+            'Burada ümumi dərslər az şey verir: düzəldiləcək olan şəxsidir və yalnız bir yerdə oxunur, öz partiyalarında.',
+        },
+        'les-positions-ou': {
+          titre: 'Hər şeyin qorunduğu mövqelər',
+          pourquoi:
+            'Mövqe qurbanı və uzunmüddətli hücum: taktika olmayanda qalan şey. 1900-dən yuxarı xallar orada qazanılır.',
+        },
+      },
     },
   },
 
@@ -3298,6 +3459,16 @@ export const az: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Hər fiqur neçə xal dəyər',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Son sırada mat',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Tələyə düşən fiqur',
@@ -3312,8 +3483,28 @@ export const az: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Şah fiqura çevrilir',
+      },
+      opposition: {
+        title: 'Oppozisiya',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrat qaydası',
+      },
       'pion-passe': {
         title: 'Keçid piyada',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Bağlama',
+      },
+      decouverte: {
+        title: 'Açılan hücum',
+      },
+      'elimination-defenseur': {
+        title: 'Müdafiəçini aradan götürmək',
       },
     },
   },

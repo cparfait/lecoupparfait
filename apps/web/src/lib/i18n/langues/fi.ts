@@ -3189,29 +3189,190 @@ export const fi: Traduction = {
   paliers: {
     regles: {
       nom: 'Pelata peli loppuun asti',
+      promesse:
+        'Tiedät, miten nappulat liikkuvat. Pelejä ei vielä vie strategia vaan unohtunut sääntö tai voitettu peli, jota et osaa viedä loppuun.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Kolme sääntöä, jotka kaikki unohtavat',
+          pourquoi:
+            'Linnoitus, ohestalyönti ja korotus ratkaisevat tällä tasolla enemmän pelejä kuin kaikki muu yhteensä. Joka luulee ohestalyöntiä laittomaksi, menettää sotilaan ja uskoo vastustajan huijanneen.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matti kuninkaalla ja tornilla',
+          pourquoi:
+            'Loppupeli, johon päädytään useimmin osaamatta voittaa sitä. Tasapeli viidenkymmenen siirron säännöllä valtavasta edusta: niin käy, ja kymmenen minuuttia estää sen.',
+        },
+        'mater-avec-la': {
+          titre: 'Matti kuningattarella ilman pattia',
+          pourquoi:
+            'Patti on klassinen pettymys, kun on kuningatar enemmän. Yksi keino välttää sen, aina sama.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Nappuloiden arvot',
+          pourquoi:
+            'Tornin vaihtaminen ratsuun, ”koska se on vaihto”, maksaa kaksi sotilasta. Arvoja ei arvata, ne opitaan kerran.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Tunnista yhden siirron matti',
+          pourquoi:
+            'Ennen kuin etsit suunnitelmaa, on nähtävä matti, kun se on siinä. Se on myös nopein harjoitella: viisikymmentä asemaa, ja silmä tekee sen itse.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Ei enää ilmaisia nappuloita',
+      promesse:
+        'Osaat viedä pelin loppuun ja tehdä matin. Eniten pisteitä vie nyt jokin yksinkertainen: nappula uhatulla ruudulla, ja peli kääntyy.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Näe, mikä on puolustamatta',
+          pourquoi:
+            'Tällä askelmalla useimmat pelit ratkaisee puolustamaton nappula, ei kombinaatio. Se on ainoa refleksi, joka on satojen pisteiden arvoinen.',
+        },
+        'la-fourchette-de': {
+          titre: 'Ratsun haarukka',
+          pourquoi:
+            'Aloittelijat näkevät ratsun siirrot huonoimmin, ja se rankaisee eniten. Haarukka ratkaisee täällä joka kolmannen pelin.',
+        },
+        'les-quatre-mats': {
+          titre: 'Neljä mattia, joihin langetaan',
+          pourquoi:
+            'Koululaisen matti, hölmön matti, Légal, Shilling: kohtaat ne kaikki kymmenessä ensimmäisessä pelissä ymmärtämättä mitään. Joka tuntee ne, torjuu ne miettimättä.',
+        },
+        'le-mat-du': {
+          titre: 'Takarivin matti',
+          pourquoi:
+            'Kolme sotilasta linnoitetun kuninkaan edessä ja torni, joka pääsee viimeiselle riville. Yleisin matti joka tasolla.',
+        },
+        'les-trois-principes': {
+          titre: 'Avauksen kolme periaatetta',
+          pourquoi:
+            'Ei teoriaa: sotilas keskustaan, nappulat ulos, kuningas turvaan. Kolme ajatusta riittää, ettei kymmenennellä siirrolla olla enää tappiolla.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Nähdä, mitä vastustaja valmistelee',
+      promesse:
+        'Et enää lahjoita nappuloita. Sinua jarruttaa se, että katsot omia siirtojasi etkä vastustajan: kallein on taktiikka, jota et nähnyt tulevan.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Kiinnitys',
+          pourquoi:
+            'Kuninkaan edessä oleva nappula ei voi enää liikkua, ja kaikki voivat uhata sitä. Noin 1000 pisteessä tämä kuvio satuttaa useimmin, eikä sen nimeä tunneta.',
+        },
+        'l-attaque-a': {
+          titre: 'Paljastushyökkäys',
+          pourquoi:
+            'Siirto, joka avaa linjan toiselle nappulalle: kaksi uhkaa yhdessä. Mahdoton torjua, jos sitä ei ole koskaan nähnyt.',
+        },
+        'le-memo-avant': {
+          titre: 'Tarkistuslista ennen joka siirtoa',
+          pourquoi:
+            'Neljä kysymystä, kymmenen sekuntia: mikä muuttui, mitä uhataan, mitä jätän puolustamatta, kestääkö siirtoni. Se on mitattava ero 1000:n ja 1300:n välillä.',
+        },
+        'le-mat-en': {
+          titre: 'Kahden siirron matti',
+          pourquoi:
+            'Kaksi pakotettua siirtoa eteenpäin. Harjoitus opettaa laskemaan ja auttaa myös siellä, missä mattia ei ole.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Avauksen neljä klassista virhettä',
+          pourquoi:
+            'Kuningatar liian aikaisin, sama nappula kahdesti, reunasotilaat, unohtunut linnoitus. Jokainen tapa maksaa yhden tempon pelissä.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Pelata suunnitelman mukaan',
+      promesse:
+        'Näet molempien taktiikat. Ongelma on muualla: kun mitään ei voi lyödä, et tiedä mitä tehdä ja odotat toisen virhettä.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Avoimet linjat',
+          pourquoi:
+            'Rauhallisen keskipelin ensimmäinen kysymys: minne tornit? Vastaus on lähes aina sama, ja sen näkee sotilasrakenteesta.',
         },
         'l-avant-poste': {
           titre: 'Etuvartio',
+          pourquoi:
+            'Ratsu ruudussa, jota mikään sotilas ei voi uhata, on arvokkaampi kuin huonosti seisova torni. Ensimmäinen asemallinen ajatus, joka todella muuttaa pelejä.',
+        },
+        'les-enjeux-de': {
+          titre: 'Mitä avauksesi haluaa',
+          pourquoi:
+            'Kymmenen siirtoa teoriaa ei auta, jos yhdennellätoista et tiedä mitä etsit. Suunnitelma on kolme lausetta avausta kohden.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Puolustajan poistaminen',
+          pourquoi:
+            'Taktiikka suunnitelman palveluksessa: poistat nappulan, joka pitää kaiken koossa, ja asema sortuu itsestään.',
+        },
+        'la-securite-du': {
+          titre: 'Molempien kuninkaiden turvallisuus',
+          pourquoi:
+            'Tietää, milloin hyökätä vastustajan kuninkaan kimppuun ja milloin oma on vaarassa. Liian aikaiset hyökkäykset maksavat enemmän kuin väliin jääneet.',
         },
       },
     },
     technique: {
       nom: 'Hyödyntää ja kestää',
+      promesse:
+        'Pelaat suunnitelmalla etkä enää ylläty. Tekniikka puuttuu: voitetut asemat päättyvät tasapeliin ja loppupelit pelataan vaistolla.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Oppositio',
+          pourquoi:
+            'Ilman tätä ajatusta mitään sotilasloppupeliä ei voiteta eikä pidetä. Sen oppii yhdellä oppitunnilla, ja se kestää koko elämän.',
+        },
+        'la-regle-du': {
+          titre: 'Neliösääntö',
+          pourquoi:
+            'Nähdä yhdellä silmäyksellä, saako kuningas sotilaan kiinni. Se korvaa kuuden siirron laskemisen eikä koskaan erehdy.',
+        },
+        'les-finales-objectif': {
+          titre: 'Loppupelit, joissa on tavoite',
+          pourquoi:
+            '3568 järjestettyä asemaa, tavoite annettuna (voita tai pidä tasapeli), ja tietokone, joka puolustaa niin hyvin kuin mahdollista. Tämän askelman hyödyllisin harjoitus.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Uhraus, jonka voi laskea',
+          pourquoi:
+            'Noin 1600:ssa uhrauksia jää väliin vähemmän kuin niitä pelataan väärin. Harjoitus opettaa tarkistamaan ennen kuin annat.',
+        },
+        'le-roi-devient': {
+          titre: 'Kuninkaasta tulee nappula',
+          pourquoi:
+            'Loppupelissä kuningas hyökkää. Joka jämähtää tähän, piilottaa sen tottumuksesta ja menettää tempon joka siirrolla.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Ehkäistä ennen etenemistä',
+      promesse:
+        'Sinulla on tekniikka ja suunnitelmat. 2200:sta erottaa vielä se, että pelaa toisen ajatuksia vastaan eikä vain omiensa puolesta, eikä koskaan enää häviä voitettua peliä.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Vartaat ja röntgenhyökkäykset',
+          pourquoi:
+            'Kuviot, jotka ovat kalliita korkeallakin tasolla, koska ne vaikuttavat nappuloiden läpi ja jäävät aikapulassa tarkistamatta.',
+        },
+        'le-zugzwang': {
+          titre: 'Siirtopakko',
+          pourquoi:
+            'Monessa loppupelissä ainoa tie voittoon: vastustajan on siirrettävä, ja jokainen siirto pahentaa asemaa. Se valmistellaan, sitä ei löydetä.',
+        },
+        'relire-ses-propres': {
+          titre: 'Omien pelien lukeminen uudelleen',
+          pourquoi:
+            'Yleiset oppitunnit antavat tässä vähän: korjattava on henkilökohtaista, ja sen voi lukea vain yhdestä paikasta, omista peleistäsi.',
+        },
+        'les-positions-ou': {
+          titre: 'Asemat, joissa kaikki on puolustettu',
+          pourquoi:
+            'Asemallinen uhraus ja pitkän aikavälin hyökkäys: se, mitä jää, kun taktiikkaa ei ole. Siellä saadaan pisteet yli 1900:n.',
+        },
+      },
     },
   },
 
@@ -3318,6 +3479,16 @@ export const fi: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Nappuloiden arvot',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Takarivin matti',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Loukkuun jäänyt nappula',
@@ -3332,8 +3503,28 @@ export const fi: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kuninkaasta tulee nappula',
+      },
+      opposition: {
+        title: 'Oppositio',
+      },
+      'regle-du-carre': {
+        title: 'Neliösääntö',
+      },
       'pion-passe': {
         title: 'Vapaasotilas',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Kiinnitys',
+      },
+      decouverte: {
+        title: 'Paljastushyökkäys',
+      },
+      'elimination-defenseur': {
+        title: 'Puolustajan poistaminen',
       },
     },
   },

@@ -3133,29 +3133,173 @@ export const zh: Traduction = {
   paliers: {
     regles: {
       nom: '下完一整盘棋',
+      promesse:
+        '你已经知道棋子怎么走。让你输棋的还不是战略，而是忘记的规则，或赢定却收不了尾的棋局。',
+      leviers: {
+        'les-trois-regles': {
+          titre: '人人都会忘的三条规则',
+          pourquoi:
+            '在这个水平，王车易位、吃过路兵和升变决定的棋局比其他一切加起来还多。以为吃过路兵不合规，会丢掉一个兵，还认定对手作弊。',
+        },
+        'mater-avec-roi': {
+          titre: '用王和车将杀',
+          pourquoi:
+            '最常走到却不会赢的残局。优势巨大却因五十回合规则和棋：这种事会发生，花十分钟就能避免。',
+        },
+        'mater-avec-la': {
+          titre: '用后将杀而不逼和',
+          pourquoi: '多一个后却下成逼和，是最典型的遗憾。有一种方法可以避免，永远是同一种。',
+        },
+        'combien-vaut-chaque': {
+          titre: '每个棋子值多少',
+          pourquoi: '“反正是交换”就拿车换马，要亏两个兵。分值不是猜的，学一次就会。',
+        },
+        'reconnaitre-un-mat': {
+          titre: '认出一步杀',
+          pourquoi:
+            '寻找计划之前，先要看见眼前的将杀。这也是练得最快的：五十个局面，眼睛就会自己找到。',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: '不再白送棋子',
+      promesse:
+        '你能下完一盘棋，也会将杀。现在最丢分的并不复杂：把棋子留在受攻击的格子上，棋局就此翻转。',
+      leviers: {
+        'voir-ce-qui': {
+          titre: '看见没有保护的棋子',
+          pourquoi:
+            '在这个阶段，决定多数棋局的是一个无保护的棋子，而不是组合。这是唯一值几百分的本能反应。',
+        },
+        'la-fourchette-de': {
+          titre: '马的捉双',
+          pourquoi:
+            '初学者最看不清马的走法，而它的惩罚也最重。在这个水平，每三盘就有一盘由捉双决定。',
+        },
+        'les-quatre-mats': {
+          titre: '容易中招的四种杀法',
+          pourquoi:
+            '学者杀、愚人杀、莱加尔杀、先令杀：头十盘里你会全部碰上，却不明白发生了什么。认识它们，就能不假思索地化解。',
+        },
+        'le-mat-du': {
+          titre: '底线杀',
+          pourquoi: '易位后的王前有三个兵，一个车冲到底线。各个水平最常见的将杀。',
+        },
+        'les-trois-principes': {
+          titre: '开局三原则',
+          pourquoi:
+            '不用背理论：兵占中心，棋子出动，王要安全。三个想法就足以让你在第十步时不再输定。',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: '看出对手在准备什么',
+      promesse:
+        '你不再白送棋子。拖住你的是只看自己的棋，不看对方的：最贵的战术，是你没看到它来的那些。',
+      leviers: {
+        'le-clouage': {
+          titre: '牵制',
+          pourquoi:
+            '王前面的棋子动弹不得，谁都可以攻击它。1000分左右，这是吃亏最多却叫不出名字的主题。',
+        },
+        'l-attaque-a': {
+          titre: '闪击',
+          pourquoi: '一步棋打开另一个棋子的线路：一着两个威胁。没见过就挡不住。',
+        },
+        'le-memo-avant': {
+          titre: '每步棋前的检查清单',
+          pourquoi:
+            '四个问题，十秒钟：什么变了，对方在攻击什么，我留下了什么没保护，这步棋站得住吗。这就是1000与1300之间可以衡量的差别。',
+        },
+        'le-mat-en': {
+          titre: '两步杀',
+          pourquoi: '向前看两步强制着法。这个练习教你计算，在没有将杀的局面里也有用。',
+        },
+        'les-quatre-erreurs': {
+          titre: '开局的四个经典错误',
+          pourquoi: '后出动太早、同一个棋子走两次、乱推边兵、忘记易位。每个习惯每盘都要丢一先。',
+        },
+      },
     },
     'un-plan': {
       nom: '有计划地下棋',
+      promesse:
+        '双方的战术你都看得到。问题在别处：没有东西可吃时，你不知道该做什么，只等对手犯错。',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: '开放线',
+          pourquoi: '平静中局的第一个问题：我的车该去哪里？答案几乎总是一样，看兵形就知道。',
         },
         'l-avant-poste': {
           titre: '前哨',
+          pourquoi:
+            '马站在任何兵都攻不到的格子上，比位置不好的车更值钱。这是第一个真正改变棋局的局面思想。',
+        },
+        'les-enjeux-de': {
+          titre: '你的开局想要什么',
+          pourquoi: '如果第十一步不知道自己在找什么，背十步理论也没用。每个开局的计划只需三句话。',
+        },
+        'eliminer-le-defenseur': {
+          titre: '消除保护',
+          pourquoi: '为计划服务的战术：拿掉支撑一切的棋子，局面就自己垮掉。',
+        },
+        'la-securite-du': {
+          titre: '双方王的安全',
+          pourquoi: '知道何时进攻对方的王，何时危险的是自己的王。过早的进攻比错过的进攻代价更大。',
         },
       },
     },
     technique: {
       nom: '转化优势与坚守',
+      promesse: '你按计划下棋，不再被打个措手不及。缺的是技术：赢定的局面下成和棋，残局全凭感觉。',
+      leviers: {
+        'l-opposition': {
+          titre: '对王',
+          pourquoi: '不懂这个概念，任何兵残局都赢不了也守不住。一课就能学会，终身受用。',
+        },
+        'la-regle-du': {
+          titre: '正方形法则',
+          pourquoi: '一眼看出王能不能追上兵。它代替六步的计算，而且从不出错。',
+        },
+        'les-finales-objectif': {
+          titre: '有明确目标的残局',
+          pourquoi:
+            '3568个分类局面，目标写明（取胜或守和），由电脑以最佳方式防守。这是本阶段收益最高的训练。',
+        },
+        'le-sacrifice-qui': {
+          titre: '可以算清的弃子',
+          pourquoi: '1600分左右，错过的弃子比下错的弃子少。这个练习教你先验证再弃。',
+        },
+        'le-roi-devient': {
+          titre: '王成为战斗力',
+          pourquoi: '残局中王要进攻。停在这一阶段的人习惯把王藏起来，每步都在丢先。',
+        },
+      },
     },
     prophylaxie: {
       nom: '先预防，再推进',
+      promesse:
+        '你有技术，也有计划。离2200还差的是：不只为自己的想法下棋，也要对抗对方的想法，并且不再输掉赢定的棋。',
+      leviers: {
+        'les-enfilades-et': {
+          titre: '串击与透视攻击',
+          pourquoi: '高水平中依然代价很高的主题，因为它们隔着棋子起作用，时间紧张时很难查清。',
+        },
+        'le-zugzwang': {
+          titre: '楚茨文克',
+          pourquoi:
+            '许多残局中唯一的取胜手段：对手必须走棋，而每一步都让局面更糟。它要靠准备，不是碰巧遇到。',
+        },
+        'relire-ses-propres': {
+          titre: '重读自己的对局',
+          pourquoi:
+            '到了这里，通用课程帮助不大：剩下要改的是你个人的问题，只能在一个地方读到，就是你自己的对局。',
+        },
+        'les-positions-ou': {
+          titre: '一切都有保护的局面',
+          pourquoi: '局面性弃子和长期进攻：没有战术时剩下的东西。1900以上的分数就在那里取得。',
+        },
+      },
     },
   },
 
@@ -3244,6 +3388,16 @@ export const zh: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: '每个棋子值多少',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: '底线杀',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: '困子',
@@ -3258,8 +3412,28 @@ export const zh: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: '王成为战斗力',
+      },
+      opposition: {
+        title: '对王',
+      },
+      'regle-du-carre': {
+        title: '正方形法则',
+      },
       'pion-passe': {
         title: '通路兵',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: '牵制',
+      },
+      decouverte: {
+        title: '闪击',
+      },
+      'elimination-defenseur': {
+        title: '消除保护',
       },
     },
   },

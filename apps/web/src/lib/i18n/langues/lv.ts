@@ -3167,29 +3167,189 @@ export const lv: Traduction = {
   paliers: {
     regles: {
       nom: 'Izspēlēt visu partiju',
+      promesse:
+        'Tu zini, kā iet figūras. Partijas pagaidām atņem nevis stratēģija, bet aizmirsts noteikums vai uzvarēta partija, ko neproti pabeigt.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trīs noteikumi, kurus visi aizmirst',
+          pourquoi:
+            'Rokāde, sišana garāmejot un bandinieka pārvēršana šajā līmenī izšķir vairāk partiju nekā viss pārējais kopā. Kas sišanu garāmejot uzskata par neatļautu, zaudē bandinieku un tic, ka pretinieks krāpies.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mats ar karali un torni',
+          pourquoi:
+            'Galotne, līdz kurai nonāk visbiežāk, neprotot to uzvarēt. Neizšķirts pēc piecdesmit gājienu noteikuma ar tādu pārsvaru: tā gadās, un desmit minūtes to novērš.',
+        },
+        'mater-avec-la': {
+          titre: 'Mats ar dāmu bez pata',
+          pourquoi:
+            'Pats ir klasiska vilšanās ar lieku dāmu. Ir viens veids, kā no tā izvairīties, vienmēr tas pats.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Cik vērta ir katra figūra',
+          pourquoi:
+            'Atdot torni par zirgu, „jo tā ir maiņa”, maksā divus bandiniekus. Vērtības neuzmin, tās iemācās vienreiz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Pazīt matu vienā gājienā',
+          pourquoi:
+            'Pirms meklē plānu, jāredz mats, kad tas ir uz galda. To arī visātrāk trenēt: piecdesmit pozīcijas, un acs to dara pati.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Vairs nedāvināt figūras',
+      promesse:
+        'Tu proti pabeigt partiju un pieteikt matu. Visvairāk punktu tagad atņem kaut kas vienkāršs: figūra uz uzbrukta lauciņa, un partija apgriežas.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Redzēt, kas ir neaizsargāts',
+          pourquoi:
+            'Šajā pakāpienā vairumu partiju izšķir neaizsargāta figūra, nevis kombinācija. Tas ir vienīgais reflekss, kas ir simtiem punktu vērts.',
+        },
+        'la-fourchette-de': {
+          titre: 'Zirga dakša',
+          pourquoi:
+            'Iesācēji vissliktāk redz zirga gājienus, un tas soda visvairāk. Dakša te izšķir katru trešo partiju.',
+        },
+        'les-quatre-mats': {
+          titre: 'Četri mati, kuros iekrīt',
+          pourquoi:
+            'Bērnu, muļķa, Legāla, Šiliņa: pirmajās desmit partijās piedzīvosi visus, nesaprotot, kas noticis. Kas tos zina, atvaira bez domāšanas.',
+        },
+        'le-mat-du': {
+          titre: 'Pēdējās rindas mats',
+          pourquoi:
+            'Trīs bandinieki rokādi izdarījuša karaļa priekšā un tornis, kas nonāk pēdējā rindā. Biežākais mats jebkurā līmenī.',
+        },
+        'les-trois-principes': {
+          titre: 'Trīs atklātnes principi',
+          pourquoi:
+            'Nekādas teorijas: bandinieks centrā, figūras ārā, karalis drošībā. Pietiek ar trim idejām, lai desmitajā gājienā vairs nebūtu zaudēts.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Redzēt, ko gatavo pretinieks',
+      promesse:
+        'Tu vairs nedāvini figūras. Tevi bremzē tas, ka skaties uz saviem gājieniem, nevis pretinieka: visdārgākā ir taktika, kuras tuvošanos neredzēji.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Piesaiste',
+          pourquoi:
+            'Figūra karaļa priekšā vairs nevar kustēties, un visi var tai uzbrukt. Ap 1000 punktiem no šī motīva cieš visbiežāk, nezinot tā nosaukumu.',
+        },
+        'l-attaque-a': {
+          titre: 'Atklātais uzbrukums',
+          pourquoi:
+            'Gājiens, kas atver līniju citai figūrai: divi draudi reizē. Nav atvairāms, ja nekad nav redzēts.',
+        },
+        'le-memo-avant': {
+          titre: 'Pārbaude pirms katra gājiena',
+          pourquoi:
+            'Četri jautājumi, desmit sekundes: kas mainījās, kam uzbrūk, ko atstāju neaizsargātu, vai mans gājiens tur. Tā ir izmērāmā starpība starp 1000 un 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mats divos gājienos',
+          pourquoi:
+            'Divi piespiedu gājieni uz priekšu. Vingrinājums māca rēķināt un palīdz arī tur, kur mata nav.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Četras klasiskās atklātnes kļūdas',
+          pourquoi:
+            'Dāma par agru, tā pati figūra divreiz, malējie bandinieki, aizmirsta rokāde. Katrs ieradums maksā vienu tempu partijā.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Spēlēt ar plānu',
+      promesse:
+        'Tu redzi abu pušu taktiku. Grūtības ir citur: kad nav ko sist, nezini, ko darīt, un gaidi pretinieka kļūdu.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Atklātās līnijas',
+          pourquoi:
+            'Pirmais jautājums mierīgā vidusspēlē: kurp torņi? Atbilde gandrīz vienmēr ir tā pati un nolasāma bandinieku struktūrā.',
         },
         'l-avant-poste': {
           titre: 'Priekšpostenis',
+          pourquoi:
+            'Zirgs uz lauciņa, kuram neuzbrūk neviens bandinieks, ir vērts vairāk nekā slikti nolikts tornis. Pirmā pozicionālā ideja, kas tiešām maina partijas.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ko grib tava atklātne',
+          pourquoi:
+            'Desmit teorijas gājieni nepalīdz, ja vienpadsmitajā nezini, ko meklē. Plāns ir trīs teikumi katrai atklātnei.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Aizstāvja novēršana',
+          pourquoi: 'Taktika plāna kalpībā: paņem figūru, kas visu tur, un pozīcija sabrūk pati.',
+        },
+        'la-securite-du': {
+          titre: 'Abu karaļu drošība',
+          pourquoi:
+            'Zināt, kad uzbrukt pretinieka karalim un kad briesmās ir tavējais. Pāragri uzbrukumi maksā vairāk nekā palaisti garām.',
         },
       },
     },
     technique: {
       nom: 'Realizēt un noturēt',
+      promesse:
+        'Tu spēlē ar plānu un neļaujies pārsteigumiem. Trūkst tehnikas: uzvarētas pozīcijas beidzas neizšķirti, un galotnes spēlē pēc izjūtas.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozīcija',
+          pourquoi:
+            'Bez šīs idejas nevienu bandinieku galotni neuzvar un nenotur. To iemācās vienā nodarbībā, un tā kalpo visu mūžu.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrāta likums',
+          pourquoi:
+            'Ar vienu skatienu zināt, vai karalis noķers bandinieku. Tas aizstāj sešu gājienu aprēķinu un nekad nekļūdās.',
+        },
+        'les-finales-objectif': {
+          titre: 'Galotnes ar norādītu mērķi',
+          pourquoi:
+            '3568 sakārtotas pozīcijas ar norādītu mērķi (uzvarēt vai noturēt neizšķirtu) un dators, kas aizsargājas, cik labi vien iespējams. Šī pakāpiena vērtīgākais treniņš.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Upuris, ko var aprēķināt',
+          pourquoi:
+            'Ap 1600 palaiž garām mazāk upuru, nekā izspēlē sliktus. Vingrinājums māca pārbaudīt, pirms atdod.',
+        },
+        'le-roi-devient': {
+          titre: 'Karalis kļūst par figūru',
+          pourquoi:
+            'Galotnē karalis uzbrūk. Kas te iestrēgst, aiz ieraduma to slēpj un ar katru gājienu zaudē tempu.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Vispirms novērst, tad virzīties',
+      promesse:
+        'Tev ir tehnika un plāni. No 2200 šķir spēle pret pretinieka idejām, ne tikai savu dēļ, un tas, ka vairs nekad nezaudē uzvarētu partiju.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Iesmi un rentgena uzbrukumi',
+          pourquoi:
+            'Motīvi, kas ir dārgi arī augstā līmenī, jo tie darbojas cauri figūrām un laika trūkumā tos slikti pārbauda.',
+        },
+        'le-zugzwang': {
+          titre: 'Cugcvangs',
+          pourquoi:
+            'Daudzās galotnēs vienīgais ceļš uz uzvaru: pretiniekam jāizdara gājiens, un katrs gājiens visu pasliktina. To sagatavo, nevis atrod.',
+        },
+        'relire-ses-propres': {
+          titre: 'Pārlasīt savas partijas',
+          pourquoi:
+            'Vispārīgas nodarbības te dod maz: labojamais ir personisks un lasāms tikai vienā vietā, tavās partijās.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozīcijas, kur viss ir aizsargāts',
+          pourquoi:
+            'Pozicionāls upuris un ilgtermiņa uzbrukums: tas, kas paliek, kad taktikas nav. Tur iegūst punktus virs 1900.',
+        },
+      },
     },
   },
 
@@ -3295,6 +3455,16 @@ export const lv: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Cik vērta ir katra figūra',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Pēdējās rindas mats',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Noķerta figūra',
@@ -3309,8 +3479,28 @@ export const lv: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Karalis kļūst par figūru',
+      },
+      opposition: {
+        title: 'Opozīcija',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrāta likums',
+      },
       'pion-passe': {
         title: 'Brīvais bandinieks',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Piesaiste',
+      },
+      decouverte: {
+        title: 'Atklātais uzbrukums',
+      },
+      'elimination-defenseur': {
+        title: 'Aizstāvja novēršana',
       },
     },
   },

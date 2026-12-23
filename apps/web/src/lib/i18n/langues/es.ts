@@ -3321,29 +3321,190 @@ export const es: Traduction = {
   paliers: {
     regles: {
       nom: 'Terminar una partida entera',
+      promesse:
+        'Sabes cómo se mueven las piezas. Lo que te hace perder aún no es la estrategia: es una regla olvidada o una partida ganada que no sabes rematar.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Las tres reglas que todos olvidan',
+          pourquoi:
+            'El enroque, la captura al paso y la promoción deciden más partidas a este nivel que todo lo demás junto. Creer ilegal una captura al paso cuesta un peón y la convicción de que el rival hizo trampa.',
+        },
+        'mater-avec-roi': {
+          titre: 'Dar mate con rey y torre',
+          pourquoi:
+            'Es el final al que más se llega sin saber ganarlo. Tablas por la regla de los cincuenta movimientos con toda una ventaja: ocurre, y diez minutos lo evitan.',
+        },
+        'mater-avec-la': {
+          titre: 'Dar mate con la dama sin ahogar',
+          pourquoi:
+            'El ahogado es la decepción clásica de quien tiene una dama de más. Hay un método que lo evita, siempre el mismo.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Cuánto vale cada pieza',
+          pourquoi:
+            'Cambiar una torre por un caballo «porque es un cambio» cuesta dos peones. La escala no se adivina, se aprende una vez.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Reconocer un mate en una',
+          pourquoi:
+            'Antes de buscar un plan hay que ver el mate cuando está. Es también lo que más rápido se entrena: cincuenta posiciones y el ojo lo hace solo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'No regalar más piezas',
+      promesse:
+        'Sabes terminar una partida y dar mate. Lo que más puntos te cuesta ahora no es sutil: una pieza dejada en una casilla atacada, y la partida cambia de manos.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Ver lo que está colgado',
+          pourquoi:
+            'En este nivel, la mayoría de las partidas las decide una pieza sin defender, no una combinación. Es el único reflejo que vale varios cientos de puntos.',
+        },
+        'la-fourchette-de': {
+          titre: 'La horquilla de caballo',
+          pourquoi:
+            'El caballo es la pieza cuyas jugadas peor ven los principiantes y la que más castiga. Una horquilla decide una partida de cada tres a este nivel.',
+        },
+        'les-quatre-mats': {
+          titre: 'Los cuatro mates en los que se cae',
+          pourquoi:
+            'Pastor, loco, Légal, Shilling: los sufres todos en tus diez primeras partidas sin entender qué pasó. Conocerlos es pararlos sin pensar.',
+        },
+        'le-mat-du': {
+          titre: 'El mate del pasillo',
+          pourquoi:
+            'Tres peones delante del rey enrocado y una torre que llega a la última fila. Es el mate más frecuente a todos los niveles.',
+        },
+        'les-trois-principes': {
+          titre: 'Los tres principios de la apertura',
+          pourquoi:
+            'Nada de teoría: un peón al centro, las piezas fuera, el rey a salvo. Tres ideas bastan para no estar perdido en la jugada diez.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Ver lo que prepara el rival',
+      promesse:
+        'Ya no regalas piezas. Lo que te frena es que miras tus jugadas y no las suyas: las tácticas que más cuestan son las que no viste venir.',
+      leviers: {
+        'le-clouage': {
+          titre: 'La clavada',
+          pourquoi:
+            'Una pieza delante del rey ya no puede moverse, y todos pueden atacarla. Es el motivo que más se sufre hacia los 1000 puntos sin ponerle nombre.',
+        },
+        'l-attaque-a': {
+          titre: 'El ataque a la descubierta',
+          pourquoi:
+            'Una jugada que abre la línea de otra pieza: dos amenazas en un movimiento. Imposible de parar si nunca lo has visto.',
+        },
+        'le-memo-avant': {
+          titre: 'La lista antes de cada jugada',
+          pourquoi:
+            'Cuatro preguntas, diez segundos: qué acaba de cambiar, qué ataca, qué dejo colgado, se sostiene mi jugada. Es la diferencia medible entre 1000 y 1300.',
+        },
+        'le-mat-en': {
+          titre: 'El mate en dos',
+          pourquoi:
+            'Dos jugadas de anticipación, forzadas. Es el ejercicio que enseña a calcular, y sirve también en posiciones sin mate.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Los cuatro errores clásicos de apertura',
+          pourquoi:
+            'Sacar la dama demasiado pronto, mover dos veces la misma pieza, empujar los peones de los lados, olvidar el enroque. Cada costumbre cuesta un tiempo por partida.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Jugar con un plan',
+      promesse:
+        'Ves la táctica de los dos lados. El problema es otro: cuando no hay nada que capturar no sabes qué hacer, y esperas a que el rival se equivoque.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Las columnas abiertas',
+          pourquoi:
+            'La primera pregunta de un medio juego tranquilo: ¿adónde van mis torres? La respuesta es casi siempre la misma y se lee en la estructura de peones.',
         },
         'l-avant-poste': {
           titre: 'El puesto avanzado',
+          pourquoi:
+            'Un caballo en una casilla que ningún peón puede atacar vale más que una torre mal colocada. Es la primera idea posicional que de verdad cambia partidas.',
+        },
+        'les-enjeux-de': {
+          titre: 'Lo que busca tu apertura',
+          pourquoi:
+            'Diez jugadas de teoría no sirven si en la undécima no sabes qué buscas. El plan cabe en tres frases por apertura.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminar al defensor',
+          pourquoi:
+            'La táctica al servicio de un plan: quitas la pieza que lo sostiene todo y la posición se derrumba sola.',
+        },
+        'la-securite-du': {
+          titre: 'La seguridad de los dos reyes',
+          pourquoi:
+            'Saber cuándo atacar al rey rival y cuándo el que corre peligro es el tuyo. Los ataques prematuros cuestan más que los no lanzados.',
         },
       },
     },
     technique: {
       nom: 'Convertir y resistir',
+      promesse:
+        'Juegas con planes y ya no te sorprenden. Falta técnica: posiciones ganadas que acaban en tablas y finales jugados por instinto.',
+      leviers: {
+        'l-opposition': {
+          titre: 'La oposición',
+          pourquoi:
+            'La idea sin la cual ningún final de peones se gana ni se sostiene. Se aprende en una lección y sirve toda la vida.',
+        },
+        'la-regle-du': {
+          titre: 'La regla del cuadrado',
+          pourquoi:
+            'Saber de un vistazo si el rey alcanza al peón. Sustituye un cálculo de seis jugadas por una mirada, y nunca falla.',
+        },
+        'les-finales-objectif': {
+          titre: 'Finales con objetivo anunciado',
+          pourquoi:
+            '3568 posiciones clasificadas, con el objetivo dado (ganar o sostener las tablas) y un ordenador que defiende lo mejor posible. Es el entrenamiento más rentable de este nivel.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'El sacrificio que se calcula',
+          pourquoi:
+            'Hacia los 1600 se fallan menos sacrificios de los que se juegan mal. El ejercicio enseña a comprobar antes de dar.',
+        },
+        'le-roi-devient': {
+          titre: 'El rey se convierte en pieza',
+          pourquoi:
+            'En el final, el rey ataca. Quien se estanca aquí lo deja escondido por reflejo y pierde tiempos en cada jugada.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prevenir antes de avanzar',
+      promesse:
+        'Tienes la técnica y los planes. Lo que te separa aún de los 2200 es jugar contra las ideas del otro, y no perder nunca más una partida ganada.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Enfiladas y ataques de rayos X',
+          pourquoi:
+            'Los motivos que siguen costando caro a alto nivel, porque actúan a través de las piezas y se comprueban mal con el reloj apretando.',
+        },
+        'le-zugzwang': {
+          titre: 'El zugzwang',
+          pourquoi:
+            'El único mecanismo de victoria en muchos finales: el rival está obligado a mover y toda jugada empeora su posición. Se prepara, no se encuentra.',
+        },
+        'relire-ses-propres': {
+          titre: 'Releer tus propias partidas',
+          pourquoi:
+            'Aquí las lecciones generales aportan poco: lo que queda por corregir es personal y solo se lee en un sitio, tus partidas.',
+        },
+        'les-positions-ou': {
+          titre: 'Posiciones donde todo está defendido',
+          pourquoi:
+            'El sacrificio posicional y el ataque a largo plazo: lo que queda cuando no hay táctica alguna. Ahí se ganan los puntos por encima de 1900.',
+        },
+      },
     },
   },
 
@@ -3450,6 +3611,16 @@ export const es: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Cuánto vale cada pieza',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'El mate del pasillo',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pieza atrapada',
@@ -3464,8 +3635,28 @@ export const es: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'El rey se convierte en pieza',
+      },
+      opposition: {
+        title: 'La oposición',
+      },
+      'regle-du-carre': {
+        title: 'La regla del cuadrado',
+      },
       'pion-passe': {
         title: 'El peón pasado',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'La clavada',
+      },
+      decouverte: {
+        title: 'El ataque a la descubierta',
+      },
+      'elimination-defenseur': {
+        title: 'Eliminar al defensor',
       },
     },
   },

@@ -3212,29 +3212,190 @@ export const ca: Traduction = {
   paliers: {
     regles: {
       nom: 'Acabar una partida sencera',
+      promesse:
+        "Saps com es mouen les peces. El que et fa perdre encara no és l'estratègia: és una regla oblidada o una partida guanyada que no saps rematar.",
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Les tres regles que tothom oblida',
+          pourquoi:
+            "L'enroc, la captura al pas i la promoció decideixen més partides en aquest nivell que tota la resta junta. Creure il·legal una captura al pas costa un peó i la convicció que el rival ha fet trampa.",
+        },
+        'mater-avec-roi': {
+          titre: 'Fer mat amb rei i torre',
+          pourquoi:
+            "És el final on s'arriba més sovint sense saber-lo guanyar. Taules per la regla dels cinquanta moviments amb tant d'avantatge: passa, i deu minuts ho eviten.",
+        },
+        'mater-avec-la': {
+          titre: 'Fer mat amb la dama sense ofegar',
+          pourquoi:
+            "L'ofegat és la decepció clàssica de qui té una dama de més. Hi ha un mètode que l'evita, sempre el mateix.",
+        },
+        'combien-vaut-chaque': {
+          titre: 'Què val cada peça',
+          pourquoi:
+            "Canviar una torre per un cavall «perquè és un canvi» costa dos peons. L'escala no s'endevina, s'aprèn una vegada.",
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Reconèixer un mat en una',
+          pourquoi:
+            "Abans de buscar un pla cal veure el mat quan hi és. També és el que s'entrena més de pressa: cinquanta posicions i l'ull ho fa sol.",
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'No regalar més peces',
+      promesse:
+        'Saps acabar una partida i fer mat. El que ara et costa més punts no és subtil: una peça deixada en una casella atacada, i la partida canvia de mans.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Veure què penja',
+          pourquoi:
+            "En aquest nivell, la majoria de partides les decideix una peça sense defensa, no una combinació. És l'únic reflex que val centenars de punts.",
+        },
+        'la-fourchette-de': {
+          titre: 'La forquilla de cavall',
+          pourquoi:
+            'El cavall és la peça que els principiants veuen pitjor i la que més castiga. Una forquilla decideix una partida de cada tres en aquest nivell.',
+        },
+        'les-quatre-mats': {
+          titre: 'Els quatre mats on es cau',
+          pourquoi:
+            'Pastor, boig, Légal, Shilling: els pateixes tots en les deu primeres partides sense entendre res. Conèixer-los és parar-los sense pensar.',
+        },
+        'le-mat-du': {
+          titre: 'El mat del passadís',
+          pourquoi:
+            "Tres peons davant del rei enrocat i una torre que arriba a l'última fila. És el mat més freqüent a tots els nivells.",
+        },
+        'les-trois-principes': {
+          titre: "Els tres principis de l'obertura",
+          pourquoi:
+            'Cap teoria: un peó al centre, les peces fora, el rei segur. Tres idees basten per no estar mai més perdut a la jugada deu.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Veure què prepara el rival',
+      promesse:
+        'Ja no regales peces. El que et frena és que mires les teves jugades i no les seves: les tàctiques més cares són les que no has vist venir.',
+      leviers: {
+        'le-clouage': {
+          titre: 'La clavada',
+          pourquoi:
+            'Una peça davant del rei ja no es pot moure, i tothom la pot atacar. És el motiu que més es pateix cap als 1000 punts sense posar-hi nom.',
+        },
+        'l-attaque-a': {
+          titre: "L'atac a la descoberta",
+          pourquoi:
+            "Una jugada que obre la línia d'una altra peça: dues amenaces en una. Impossible de parar si no l'has vist mai.",
+        },
+        'le-memo-avant': {
+          titre: 'La llista abans de cada jugada',
+          pourquoi:
+            "Quatre preguntes, deu segons: què ha canviat, què ataca, què deixo penjat, s'aguanta la meva jugada. És la diferència mesurable entre 1000 i 1300.",
+        },
+        'le-mat-en': {
+          titre: 'El mat en dues',
+          pourquoi:
+            "Dues jugades d'anticipació, forçades. És l'exercici que ensenya a calcular, i serveix també on no hi ha mat.",
+        },
+        'les-quatre-erreurs': {
+          titre: "Els quatre errors clàssics d'obertura",
+          pourquoi:
+            "La dama massa d'hora, la mateixa peça dues vegades, els peons laterals, l'enroc oblidat. Cada costum costa un temps per partida.",
+        },
+      },
     },
     'un-plan': {
       nom: 'Jugar amb un pla',
+      promesse:
+        "Veus la tàctica dels dos bàndols. El problema és un altre: quan no hi ha res per capturar no saps què fer, i esperes que el rival s'equivoqui.",
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Les columnes obertes',
+          pourquoi:
+            "La primera pregunta d'un mig joc tranquil: on van les meves torres? La resposta és gairebé sempre la mateixa i es llegeix en l'estructura de peons.",
         },
         'l-avant-poste': {
           titre: "L'avançada",
+          pourquoi:
+            'Un cavall en una casella que cap peó pot atacar val més que una torre mal posada. És la primera idea posicional que de debò canvia partides.',
+        },
+        'les-enjeux-de': {
+          titre: 'Què busca la teva obertura',
+          pourquoi:
+            "Deu jugades de teoria no serveixen si a l'onzena no saps què busques. El pla hi cap en tres frases per obertura.",
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminar el defensor',
+          pourquoi:
+            "La tàctica al servei d'un pla: treus la peça que ho aguanta tot i la posició cau sola.",
+        },
+        'la-securite-du': {
+          titre: 'La seguretat dels dos reis',
+          pourquoi:
+            'Saber quan atacar el rei rival i quan és el teu el que corre perill. Els atacs prematurs costen més que els perduts.',
         },
       },
     },
     technique: {
       nom: 'Convertir i resistir',
+      promesse:
+        'Jugues amb plans i ja no et sorprenen. Falta tècnica: posicions guanyades que acaben en taules i finals jugats per instint.',
+      leviers: {
+        'l-opposition': {
+          titre: "L'oposició",
+          pourquoi:
+            "La idea sense la qual cap final de peons no es guanya ni s'aguanta. S'aprèn en una lliçó i serveix tota la vida.",
+        },
+        'la-regle-du': {
+          titre: 'La regla del quadrat',
+          pourquoi:
+            "Saber d'un cop d'ull si el rei atrapa el peó. Substitueix un càlcul de sis jugades per una mirada, i no falla mai.",
+        },
+        'les-finales-objectif': {
+          titre: 'Finals amb objectiu anunciat',
+          pourquoi:
+            "3568 posicions classificades, amb l'objectiu donat (guanyar o aguantar les taules) i un ordinador que defensa tan bé com es pot. L'entrenament més rendible d'aquest nivell.",
+        },
+        'le-sacrifice-qui': {
+          titre: 'El sacrifici que es calcula',
+          pourquoi:
+            "Cap als 1600 es fallen menys sacrificis dels que es juguen malament. L'exercici ensenya a comprovar abans de donar.",
+        },
+        'le-roi-devient': {
+          titre: 'El rei es converteix en peça',
+          pourquoi:
+            "En el final, el rei ataca. Qui s'estanca aquí el deixa amagat per reflex i perd temps a cada jugada.",
+        },
+      },
     },
     prophylaxie: {
       nom: "Prevenir abans d'avançar",
+      promesse:
+        "Tens la tècnica i els plans. El que et separa dels 2200 és jugar contra les idees de l'altre, no només per les teves, i no perdre mai més una partida guanyada.",
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Enfilades i atacs de raigs X',
+          pourquoi:
+            'Els motius que continuen costant cars a alt nivell, perquè actuen a través de les peces i es comproven malament amb poc temps.',
+        },
+        'le-zugzwang': {
+          titre: 'El zugzwang',
+          pourquoi:
+            "L'únic mecanisme de victòria en molts finals: el rival està obligat a jugar i tota jugada ho empitjora. Es prepara, no es troba.",
+        },
+        'relire-ses-propres': {
+          titre: 'Rellegir les teves partides',
+          pourquoi:
+            'Aquí les lliçons generals aporten poc: el que queda per corregir és personal i només es llegeix en un lloc, les teves partides.',
+        },
+        'les-positions-ou': {
+          titre: 'Posicions on tot està defensat',
+          pourquoi:
+            "El sacrifici posicional i l'atac a llarg termini: el que queda quan no hi ha tàctica. És allà on es guanyen els punts per sobre de 1900.",
+        },
+      },
     },
   },
 
@@ -3342,6 +3503,16 @@ export const ca: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Què val cada peça',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'El mat del passadís',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Peça atrapada',
@@ -3356,8 +3527,28 @@ export const ca: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'El rei es converteix en peça',
+      },
+      opposition: {
+        title: "L'oposició",
+      },
+      'regle-du-carre': {
+        title: 'La regla del quadrat',
+      },
       'pion-passe': {
         title: 'El peó passat',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'La clavada',
+      },
+      decouverte: {
+        title: "L'atac a la descoberta",
+      },
+      'elimination-defenseur': {
+        title: 'Eliminar el defensor',
       },
     },
   },

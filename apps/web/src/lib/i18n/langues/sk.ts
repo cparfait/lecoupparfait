@@ -3144,29 +3144,190 @@ export const sk: Traduction = {
   paliers: {
     regles: {
       nom: 'Dohrať celú partiu',
+      promesse:
+        'Vieš, ako figúry ťahajú. O partie ťa zatiaľ nepripravuje stratégia, ale zabudnuté pravidlo alebo vyhratá partia, ktorú nevieš dotiahnuť.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Tri pravidlá, na ktoré všetci zabúdajú',
+          pourquoi:
+            'Rošáda, branie mimochodom a premena rozhodujú na tejto úrovni viac partií než všetko ostatné dokopy. Kto má branie mimochodom za nedovolené, stratí pešiaka a verí, že súper podvádza.',
+        },
+        'mater-avec-roi': {
+          titre: 'Mat kráľom a vežou',
+          pourquoi:
+            'Koncovka, ku ktorej sa dôjde najčastejšie a nevie sa vyhrať. Remíza podľa päťdesiatich ťahov s takou prevahou: stáva sa to a desať minút tomu zabráni.',
+        },
+        'mater-avec-la': {
+          titre: 'Mat dámou bez patu',
+          pourquoi:
+            'Pat je klasické sklamanie s dámou navyše. Existuje jeden spôsob, ako sa mu vyhnúť, vždy ten istý.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Akú má ktorá figúra cenu',
+          pourquoi:
+            'Vymeniť vežu za jazdca, „lebo je to výmena“, stojí dvoch pešiakov. Stupnica sa neuhádne, naučí sa raz.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Spoznať mat jedným ťahom',
+          pourquoi:
+            'Skôr než hľadáš plán, musíš vidieť mat, keď tam je. Je to aj najrýchlejšie cvičenie: päťdesiat pozícií a oko to zvládne samo.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Už nedarovať figúry',
+      promesse:
+        'Vieš dohrať partiu a dať mat. Najviac bodov teraz stojí niečo prosté: figúra na napadnutom poli a partia sa otočí.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vidieť, čo visí',
+          pourquoi:
+            'Na tomto stupni väčšinou rozhoduje nekrytá figúra, nie kombinácia. Je to jediný reflex, ktorý má cenu stoviek bodov.',
+        },
+        'la-fourchette-de': {
+          titre: 'Jazdcova vidlička',
+          pourquoi:
+            'Ťahy jazdca vidia začiatočníci najhoršie a trestá najviac. Vidlička tu rozhoduje každú tretiu partiu.',
+        },
+        'les-quatre-mats': {
+          titre: 'Štyri maty, do ktorých sa padá',
+          pourquoi:
+            'Šustrovský, bláznov, Légalov, Shilling: v prvých desiatich partiách ťa stretnú všetky a nebudeš vedieť, čo sa stalo. Kto ich pozná, odvráti ich bez rozmýšľania.',
+        },
+        'le-mat-du': {
+          titre: 'Mat na poslednom rade',
+          pourquoi:
+            'Traja pešiaci pred kráľom po rošáde a veža, ktorá príde na posledný rad. Najčastejší mat na každej úrovni.',
+        },
+        'les-trois-principes': {
+          titre: 'Tri zásady otvorenia',
+          pourquoi:
+            'Žiadna teória: pešiak do centra, figúry von, kráľ v bezpečí. Tri myšlienky stačia, aby v desiatom ťahu už nebolo prehraté.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Vidieť, čo súper chystá',
+      promesse:
+        'Figúry už nedaruješ. Brzdí ťa, že hľadíš na svoje ťahy, a nie na jeho: najdrahšia je taktika, ktorú nebolo vidieť prichádzať.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Väzba',
+          pourquoi:
+            'Figúra pred kráľom už nemôže ťahať a napadnúť ju môže každý. Okolo 1000 bodov sa týmto motívom trpí najčastejšie bez toho, aby sa poznalo jeho meno.',
+        },
+        'l-attaque-a': {
+          titre: 'Odťažný útok',
+          pourquoi:
+            'Ťah, ktorý otvorí líniu inej figúre: dve hrozby naraz. Neodvrátiš ho, ak ho nepoznáš.',
+        },
+        'le-memo-avant': {
+          titre: 'Kontrola pred každým ťahom',
+          pourquoi:
+            'Štyri otázky, desať sekúnd: čo sa zmenilo, čo napáda, čo nechávam visieť, drží môj ťah. To je merateľný rozdiel medzi 1000 a 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Mat druhým ťahom',
+          pourquoi:
+            'Dva vynútené ťahy dopredu. Cvičenie učí počítať a pomáha aj tam, kde mat nie je.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Štyri klasické chyby v otvorení',
+          pourquoi:
+            'Dáma priskoro, tá istá figúra dvakrát, krajní pešiaci, zabudnutá rošáda. Každý zvyk stojí tempo na partiu.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Hrať s plánom',
+      promesse:
+        'Vidíš taktiku oboch strán. Ťažkosť je inde: keď nie je čo brať, nevieš, čo robiť, a čakáš na súperovu chybu.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Otvorené stĺpce',
+          pourquoi:
+            'Prvá otázka pokojnej strednej hry: kam s vežami? Odpoveď je skoro vždy rovnaká a číta sa z pešiakovej štruktúry.',
         },
         'l-avant-poste': {
           titre: 'Predsunutá pozícia',
+          pourquoi:
+            'Jazdec na poli, ktoré nenapadne žiadny pešiak, má väčšiu cenu než zle stojaca veža. Prvá pozičná myšlienka, ktorá naozaj mení partie.',
+        },
+        'les-enjeux-de': {
+          titre: 'O čo ide tvojmu otvoreniu',
+          pourquoi:
+            'Desať ťahov teórie nepomôže, keď v jedenástom nevieš, čo hľadáš. Plán sú tri vety na otvorenie.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Odstránenie obrancu',
+          pourquoi:
+            'Taktika v službách plánu: vezmeš figúru, ktorá všetko drží, a pozícia sa zrúti sama.',
+        },
+        'la-securite-du': {
+          titre: 'Bezpečie oboch kráľov',
+          pourquoi:
+            'Vedieť, kedy útočiť na súperovho kráľa a kedy je v ohrození ten tvoj. Predčasné útoky stoja viac než premárnené.',
         },
       },
     },
     technique: {
       nom: 'Premeniť a udržať',
+      promesse:
+        'Hráš s plánom a nenecháš sa prekvapiť. Chýba technika: vyhraté pozície končia remízou a koncovky sa hrajú podľa citu.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozícia',
+          pourquoi:
+            'Bez nej sa žiadna pešiaková koncovka nevyhrá ani neudrží. Naučíš sa ju v jednej lekcii a slúži celý život.',
+        },
+        'la-regle-du': {
+          titre: 'Pravidlo štvorca',
+          pourquoi:
+            'Na jeden pohľad vedieť, či kráľ dobehne pešiaka. Nahradí výpočet na šesť ťahov a nikdy sa nemýli.',
+        },
+        'les-finales-objectif': {
+          titre: 'Koncovky s daným cieľom',
+          pourquoi:
+            '3568 zoradených pozícií s daným cieľom (vyhrať alebo udržať remízu) a počítač, ktorý sa bráni, ako najlepšie sa dá. Najvýnosnejší tréning tohto stupňa.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Obeť, ktorá sa dá spočítať',
+          pourquoi:
+            'Okolo 1600 sa menej obetí prehliadne, než koľko sa ich zahrá zle. Cvičenie učí preveriť, skôr než niečo dáš.',
+        },
+        'le-roi-devient': {
+          titre: 'Kráľ sa stáva figúrou',
+          pourquoi:
+            'V koncovke kráľ útočí. Kto sa tu zasekne, zo zvyku ho schováva a každým ťahom stráca tempo.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Najprv predchádzať, potom postupovať',
+      promesse:
+        'Máš techniku aj plány. Od 2200 ťa delí hra proti súperovým myšlienkam, nielen pre tie vlastné, a už nikdy neprehrať vyhratú partiu.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Röntgeny',
+          pourquoi:
+            'Motívy, ktoré zostávajú drahé aj na vysokej úrovni, lebo pôsobia cez figúry a v časovej tiesni sa zle kontrolujú.',
+        },
+        'le-zugzwang': {
+          titre: 'Zugzwang',
+          pourquoi:
+            'V mnohých koncovkách jediná cesta k výhre: súper musí ťahať a každý ťah všetko zhorší. Pripravuje sa, nenachádza.',
+        },
+        'relire-ses-propres': {
+          titre: 'Čítať vlastné partie',
+          pourquoi:
+            'Všeobecné lekcie tu prinášajú málo: zostáva opraviť to osobné a prečítať sa to dá na jedinom mieste, v tvojich partiách.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozície, kde je všetko kryté',
+          pourquoi:
+            'Pozičná obeť a dlhodobý útok: to, čo zostane, keď žiadna taktika nie je. Tam sa získavajú body nad 1900.',
+        },
+      },
     },
   },
 
@@ -3271,6 +3432,16 @@ export const sk: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Akú má ktorá figúra cenu',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Mat na poslednom rade',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Chytená figúra',
@@ -3285,8 +3456,28 @@ export const sk: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Kráľ sa stáva figúrou',
+      },
+      opposition: {
+        title: 'Opozícia',
+      },
+      'regle-du-carre': {
+        title: 'Pravidlo štvorca',
+      },
       'pion-passe': {
         title: 'Voľný pešiak',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Väzba',
+      },
+      decouverte: {
+        title: 'Odťažný útok',
+      },
+      'elimination-defenseur': {
+        title: 'Odstránenie obrancu',
       },
     },
   },

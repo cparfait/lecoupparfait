@@ -3173,29 +3173,190 @@ export const lt: Traduction = {
   paliers: {
     regles: {
       nom: 'Sužaisti visą partiją',
+      promesse:
+        'Žinai, kaip juda figūros. Partijų kol kas neatima strategija, o užmiršta taisyklė arba laimėta partija, kurios nemoki užbaigti.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Trys taisyklės, kurias visi pamiršta',
+          pourquoi:
+            'Rokiruotė, kirtimas prasilenkiant ir pėstininko virtimas šiame lygyje nulemia daugiau partijų nei visa kita kartu. Kas mano, kad kirsti prasilenkiant negalima, praranda pėstininką ir tiki, kad varžovas sukčiavo.',
+        },
+        'mater-avec-roi': {
+          titre: 'Matas karaliumi ir bokštu',
+          pourquoi:
+            'Endšpilis, kurį pasieki dažniausiai, dar nemokant jo laimėti. Lygiosios pagal penkiasdešimties ėjimų taisyklę su tokia persvara: pasitaiko, o dešimt minučių tam užkerta kelią.',
+        },
+        'mater-avec-la': {
+          titre: 'Matas valdove be pato',
+          pourquoi:
+            'Patas – klasikinis nusivylimas turint viena valdove daugiau. Yra vienas būdas jo išvengti, visada tas pats.',
+        },
+        'combien-vaut-chaque': {
+          titre: 'Kiek verta kiekviena figūra',
+          pourquoi:
+            'Atiduoti bokštą už žirgą, „nes tai mainai“, kainuoja du pėstininkus. Verčių nespėliojama, jų išmokstama vieną kartą.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Atpažinti matą vienu ėjimu',
+          pourquoi:
+            'Prieš ieškant plano reikia pamatyti matą, kai jis yra. Tai ir greičiausiai treniruojama: penkiasdešimt pozicijų, ir akis tai daro pati.',
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Nebedovanoti figūrų',
+      promesse:
+        'Moki užbaigti partiją ir duoti matą. Daugiausia taškų dabar atima paprastas dalykas: figūra užpultame langelyje, ir partija apsiverčia.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Matyti, kas neapginta',
+          pourquoi:
+            'Šioje pakopoje daugumą partijų nulemia neapginta figūra, o ne kombinacija. Tai vienintelis refleksas, vertas šimtų taškų.',
+        },
+        'la-fourchette-de': {
+          titre: 'Žirgo šakutė',
+          pourquoi:
+            'Pradedantieji prasčiausiai mato žirgo ėjimus, o jis baudžia labiausiai. Šakutė čia nulemia kas trečią partiją.',
+        },
+        'les-quatre-mats': {
+          titre: 'Keturi matai, į kuriuos pakliūvama',
+          pourquoi:
+            'Vaikiškas, kvailio, Legalio, Šilingo: per pirmąsias dešimt partijų patirsi visus ir nesuprasi, kas įvyko. Kas juos žino, atremia negalvodamas.',
+        },
+        'le-mat-du': {
+          titre: 'Paskutinės eilės matas',
+          pourquoi:
+            'Trys pėstininkai prieš karalių po rokiruotės ir bokštas, pasiekiantis paskutinę eilę. Dažniausias matas bet kuriame lygyje.',
+        },
+        'les-trois-principes': {
+          titre: 'Trys debiuto principai',
+          pourquoi:
+            'Jokios teorijos: pėstininkas centre, figūros išvestos, karalius saugus. Trijų idėjų užtenka, kad dešimtą ėjimą partija nebebūtų pralaimėta.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: 'Matyti, ką ruošia varžovas',
+      promesse:
+        'Figūrų nebedovanoji. Stabdo tai, kad žiūri į savo ėjimus, o ne į jo: brangiausia yra taktika, kurios nematei ateinant.',
+      leviers: {
+        'le-clouage': {
+          titre: 'Surišimas',
+          pourquoi:
+            'Figūra prieš karalių nebegali judėti, o pulti ją gali visi. Apie 1000 taškų nuo šio motyvo kenčiama dažniausiai, nežinant jo pavadinimo.',
+        },
+        'l-attaque-a': {
+          titre: 'Atidengtas puolimas',
+          pourquoi:
+            'Ėjimas, atveriantis liniją kitai figūrai: dvi grėsmės iš karto. Neatremsi, jei niekada nematei.',
+        },
+        'le-memo-avant': {
+          titre: 'Patikra prieš kiekvieną ėjimą',
+          pourquoi:
+            'Keturi klausimai, dešimt sekundžių: kas pasikeitė, kas puolama, ką palieku neapgintą, ar mano ėjimas laikosi. Tai išmatuojamas skirtumas tarp 1000 ir 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Matas dviem ėjimais',
+          pourquoi:
+            'Du priverstiniai ėjimai į priekį. Pratimas moko skaičiuoti ir padeda ten, kur mato nėra.',
+        },
+        'les-quatre-erreurs': {
+          titre: 'Keturios klasikinės debiuto klaidos',
+          pourquoi:
+            'Valdovė per anksti, ta pati figūra du kartus, kraštiniai pėstininkai, užmiršta rokiruotė. Kiekvienas įprotis kainuoja vieną tempą per partiją.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Žaisti su planu',
+      promesse:
+        'Matai abiejų pusių taktiką. Bėda kitur: kai nėra ko kirsti, nežinai, ką daryti, ir lauki varžovo klaidos.',
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Atviros vertikalės',
+          pourquoi:
+            'Pirmas ramaus mitelšpilio klausimas: kur eina bokštai? Atsakymas beveik visada tas pats ir matomas pėstininkų struktūroje.',
         },
         'l-avant-poste': {
           titre: 'Forpostas',
+          pourquoi:
+            'Žirgas langelyje, kurio nepuola joks pėstininkas, vertas daugiau nei blogai stovintis bokštas. Pirma pozicinė idėja, kuri tikrai keičia partijas.',
+        },
+        'les-enjeux-de': {
+          titre: 'Ko nori tavo debiutas',
+          pourquoi:
+            'Dešimt teorijos ėjimų nepadės, jei vienuoliktą nežinai, ko ieškai. Planas – trys sakiniai vienam debiutui.',
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Gynėjo pašalinimas',
+          pourquoi:
+            'Taktika plano tarnyboje: paimi figūrą, kuri viską laiko, ir pozicija griūva pati.',
+        },
+        'la-securite-du': {
+          titre: 'Abiejų karalių saugumas',
+          pourquoi:
+            'Žinoti, kada pulti varžovo karalių ir kada pavojuje tavasis. Ankstyvi puolimai kainuoja daugiau nei praleisti.',
         },
       },
     },
     technique: {
       nom: 'Realizuoti ir atsilaikyti',
+      promesse:
+        'Žaidi pagal planą ir nebesileidi užklumpamas. Trūksta technikos: laimėtos pozicijos baigiasi lygiosiomis, o endšpiliai žaidžiami iš nuojautos.',
+      leviers: {
+        'l-opposition': {
+          titre: 'Opozicija',
+          pourquoi:
+            'Be šios idėjos nelaimimas ir neišlaikomas joks pėstininkų endšpilis. Išmokstama per vieną pamoką, tarnauja visą gyvenimą.',
+        },
+        'la-regle-du': {
+          titre: 'Kvadrato taisyklė',
+          pourquoi:
+            'Vienu žvilgsniu žinoti, ar karalius pavys pėstininką. Ji pakeičia šešių ėjimų skaičiavimą ir niekada neklysta.',
+        },
+        'les-finales-objectif': {
+          titre: 'Endšpiliai su nurodytu tikslu',
+          pourquoi:
+            '3568 surūšiuotos pozicijos su nurodytu tikslu (laimėti arba išlaikyti lygiąsias) ir kompiuteris, kuris ginasi kuo geriau. Naudingiausia šios pakopos treniruotė.',
+        },
+        'le-sacrifice-qui': {
+          titre: 'Auka, kurią galima apskaičiuoti',
+          pourquoi:
+            'Apie 1600 aukų praleidžiama mažiau, nei jų sužaidžiama blogai. Pratimas moko patikrinti prieš atiduodant.',
+        },
+        'le-roi-devient': {
+          titre: 'Karalius tampa figūra',
+          pourquoi:
+            'Endšpilyje karalius puola. Kas čia užstringa, iš įpročio jį slepia ir kiekvienu ėjimu praranda tempą.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Pirma užkirsti kelią, tada žengti',
+      promesse:
+        'Turi techniką ir planus. Iki 2200 trūksta žaidimo prieš varžovo idėjas, ne tik dėl savų, ir daugiau niekada nepralaimėti laimėtos partijos.',
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Iešmai ir rentgeno puolimai',
+          pourquoi:
+            'Motyvai, brangūs ir aukštame lygyje, nes veikia per figūras, o trūkstant laiko prastai patikrinami.',
+        },
+        'le-zugzwang': {
+          titre: 'Cugcvangas',
+          pourquoi:
+            'Daugelyje endšpilių vienintelis kelias į pergalę: varžovas privalo eiti, ir kiekvienas ėjimas viską blogina. Jis parengiamas, o ne randamas.',
+        },
+        'relire-ses-propres': {
+          titre: 'Savo partijų skaitymas iš naujo',
+          pourquoi:
+            'Bendros pamokos čia duoda mažai: taisytini dalykai asmeniški ir perskaitomi vienoje vietoje, tavo partijose.',
+        },
+        'les-positions-ou': {
+          titre: 'Pozicijos, kur viskas apginta',
+          pourquoi:
+            'Pozicinė auka ir ilgalaikis puolimas: tai, kas lieka, kai taktikos nėra. Ten ir pelnomi taškai virš 1900.',
+        },
+      },
     },
   },
 
@@ -3300,6 +3461,16 @@ export const lt: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Kiek verta kiekviena figūra',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Paskutinės eilės matas',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pagauta figūra',
@@ -3314,8 +3485,28 @@ export const lt: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Karalius tampa figūra',
+      },
+      opposition: {
+        title: 'Opozicija',
+      },
+      'regle-du-carre': {
+        title: 'Kvadrato taisyklė',
+      },
       'pion-passe': {
         title: 'Praeinamasis pėstininkas',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: 'Surišimas',
+      },
+      decouverte: {
+        title: 'Atidengtas puolimas',
+      },
+      'elimination-defenseur': {
+        title: 'Gynėjo pašalinimas',
       },
     },
   },

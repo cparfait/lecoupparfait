@@ -3322,29 +3322,190 @@ export const it: Traduction = {
   paliers: {
     regles: {
       nom: 'Arrivare in fondo a una partita',
+      promesse:
+        'Sai come si muovono i pezzi. A farti perdere non è ancora la strategia: è una regola dimenticata o una partita vinta che non sai concludere.',
+      leviers: {
+        'les-trois-regles': {
+          titre: 'Le tre regole che tutti dimenticano',
+          pourquoi:
+            "Arrocco, presa en passant e promozione decidono più partite a questo livello di tutto il resto messo insieme. Credere illegale una presa en passant costa un pedone e la convinzione che l'avversario abbia barato.",
+        },
+        'mater-avec-roi': {
+          titre: 'Dare matto con re e torre',
+          pourquoi:
+            'È il finale a cui si arriva più spesso senza saperlo vincere. Patta per la regola delle cinquanta mosse con tutto quel vantaggio: succede, e dieci minuti lo evitano.',
+        },
+        'mater-avec-la': {
+          titre: 'Dare matto con la donna senza stallo',
+          pourquoi:
+            "Lo stallo è la delusione classica di chi ha una donna in più. C'è un metodo che lo evita, sempre lo stesso.",
+        },
+        'combien-vaut-chaque': {
+          titre: 'Quanto vale ogni pezzo',
+          pourquoi:
+            'Cambiare una torre con un cavallo «perché è un cambio» costa due pedoni. La scala non si indovina, si impara una volta.',
+        },
+        'reconnaitre-un-mat': {
+          titre: 'Riconoscere un matto in una',
+          pourquoi:
+            "Prima di cercare un piano bisogna vedere il matto quando c'è. È anche la cosa più rapida da allenare: cinquanta posizioni e l'occhio fa da solo.",
+        },
+      },
     },
     'pieces-en-prise': {
       nom: 'Non regalare più pezzi',
+      promesse:
+        'Sai finire una partita e dare matto. Ciò che ora ti costa più punti non è sottile: un pezzo lasciato su una casa attaccata, e la partita cambia padrone.',
+      leviers: {
+        'voir-ce-qui': {
+          titre: 'Vedere ciò che è in presa',
+          pourquoi:
+            "A questo livello quasi tutte le partite le decide un pezzo indifeso, non una combinazione. È l'unico riflesso che vale centinaia di punti.",
+        },
+        'la-fourchette-de': {
+          titre: 'La forchetta di cavallo',
+          pourquoi:
+            'Il cavallo è il pezzo le cui mosse i principianti vedono meno, e quello che punisce di più. Una forchetta decide una partita su tre a questo livello.',
+        },
+        'les-quatre-mats': {
+          titre: 'I quattro matti in cui si cade',
+          pourquoi:
+            'Barbiere, imbecille, Légal, Shilling: li subisci tutti nelle prime dieci partite senza capire. Conoscerli vuol dire pararli senza pensarci.',
+        },
+        'le-mat-du': {
+          titre: 'Il matto del corridoio',
+          pourquoi:
+            'Tre pedoni davanti al re arroccato e una torre che arriva in ultima traversa. È il matto più frequente a ogni livello.',
+        },
+        'les-trois-principes': {
+          titre: "I tre principi dell'apertura",
+          pourquoi:
+            'Nessuna teoria: un pedone al centro, i pezzi fuori, il re al sicuro. Tre idee bastano per non essere più persi alla decima mossa.',
+        },
+      },
     },
     'voir-ladversaire': {
       nom: "Vedere cosa prepara l'avversario",
+      promesse:
+        'Non regali più pezzi. Ti frena il fatto di guardare le tue mosse e non le sue: le tattiche più care sono quelle che non hai visto arrivare.',
+      leviers: {
+        'le-clouage': {
+          titre: "L'inchiodatura",
+          pourquoi:
+            'Un pezzo davanti al re non può più muoversi, e tutti possono attaccarlo. È il motivo più subìto intorno ai 1000 punti senza dargli un nome.',
+        },
+        'l-attaque-a': {
+          titre: "L'attacco di scoperta",
+          pourquoi:
+            "Una mossa che apre la linea di un altro pezzo: due minacce in una. Impossibile da parare se non l'hai mai visto.",
+        },
+        'le-memo-avant': {
+          titre: 'La lista prima di ogni mossa',
+          pourquoi:
+            'Quattro domande, dieci secondi: cosa ha cambiato, cosa attacca, cosa lascio in presa, la mia mossa regge. È la differenza misurabile tra 1000 e 1300.',
+        },
+        'le-mat-en': {
+          titre: 'Il matto in due',
+          pourquoi:
+            "Due mosse di anticipo, forzate. È l'esercizio che insegna a calcolare, e serve anche dove il matto non c'è.",
+        },
+        'les-quatre-erreurs': {
+          titre: 'I quattro errori classici in apertura',
+          pourquoi:
+            'Donna fuori troppo presto, stesso pezzo mosso due volte, pedoni laterali spinti, arrocco dimenticato. Ogni abitudine costa un tempo a partita.',
+        },
+      },
     },
     'un-plan': {
       nom: 'Giocare con un piano',
+      promesse:
+        "Vedi le tattiche dei due campi. Il problema è altrove: quando non c'è nulla da prendere non sai cosa fare e aspetti l'errore dell'altro.",
       leviers: {
         'les-colonnes-ouvertes': {
           titre: 'Le colonne aperte',
+          pourquoi:
+            'La prima domanda di un mediogioco tranquillo: dove vanno le mie torri? La risposta è quasi sempre la stessa e si legge nella struttura dei pedoni.',
         },
         'l-avant-poste': {
           titre: "L'avamposto",
+          pourquoi:
+            'Un cavallo su una casa che nessun pedone può attaccare vale più di una torre messa male. È la prima idea posizionale che cambia davvero le partite.',
+        },
+        'les-enjeux-de': {
+          titre: 'Cosa cerca la tua apertura',
+          pourquoi:
+            "Dieci mosse di teoria non servono se all'undicesima non sai cosa cerchi. Il piano sta in tre frasi per apertura.",
+        },
+        'eliminer-le-defenseur': {
+          titre: 'Eliminare il difensore',
+          pourquoi:
+            'La tattica al servizio di un piano: togli il pezzo che tiene insieme tutto e la posizione crolla da sola.',
+        },
+        'la-securite-du': {
+          titre: 'La sicurezza dei due re',
+          pourquoi:
+            'Sapere quando attaccare il re avversario e quando è il tuo a rischiare. Gli attacchi prematuri costano più di quelli mancati.',
         },
       },
     },
     technique: {
       nom: 'Concretizzare e resistere',
+      promesse:
+        'Giochi con dei piani e non ti fai più sorprendere. Manca la tecnica: posizioni vinte che finiscono patte e finali giocati a istinto.',
+      leviers: {
+        'l-opposition': {
+          titre: "L'opposizione",
+          pourquoi:
+            "L'idea senza la quale nessun finale di pedoni si vince o si tiene. Si impara in una lezione e serve per tutta la vita.",
+        },
+        'la-regle-du': {
+          titre: 'La regola del quadrato',
+          pourquoi:
+            "Sapere a colpo d'occhio se il re raggiunge il pedone. Sostituisce un calcolo di sei mosse con uno sguardo, e non sbaglia mai.",
+        },
+        'les-finales-objectif': {
+          titre: 'Finali con obiettivo dichiarato',
+          pourquoi:
+            "3568 posizioni classificate, con l'obiettivo indicato (vincere o tenere la patta) e un computer che difende al meglio. È l'allenamento più redditizio di questo livello.",
+        },
+        'le-sacrifice-qui': {
+          titre: 'Il sacrificio che si calcola',
+          pourquoi:
+            "Verso i 1600 si mancano meno sacrifici di quanti se ne giochino di sbagliati. L'esercizio insegna a verificare prima di dare.",
+        },
+        'le-roi-devient': {
+          titre: 'Il re diventa un pezzo',
+          pourquoi:
+            'Nel finale il re attacca. Chi si blocca qui lo tiene nascosto per riflesso e perde tempi a ogni mossa.',
+        },
+      },
     },
     prophylaxie: {
       nom: 'Prevenire prima di avanzare',
+      promesse:
+        "Hai tecnica e piani. Dai 2200 ti separa ancora il giocare contro le idee dell'altro, non solo per le tue, e non perdere più una partita vinta.",
+      leviers: {
+        'les-enfilades-et': {
+          titre: 'Infilate e attacchi a raggi X',
+          pourquoi:
+            'I motivi che restano cari anche ad alto livello, perché agiscono attraverso i pezzi e si controllano male in zeitnot.',
+        },
+        'le-zugzwang': {
+          titre: 'Lo zugzwang',
+          pourquoi:
+            "L'unico meccanismo vincente in molti finali: l'avversario è obbligato a muovere e ogni mossa peggiora tutto. Si prepara, non si trova.",
+        },
+        'relire-ses-propres': {
+          titre: 'Rileggere le proprie partite',
+          pourquoi:
+            'Qui le lezioni generali danno poco: ciò che resta da correggere è personale e si legge in un solo posto, le tue partite.',
+        },
+        'les-positions-ou': {
+          titre: 'Posizioni dove tutto è difeso',
+          pourquoi:
+            "Il sacrificio posizionale e l'attacco a lungo termine: ciò che resta quando non c'è tattica. Lì si vincono i punti sopra i 1900.",
+        },
+      },
     },
   },
 
@@ -3451,6 +3612,16 @@ export const it: Traduction = {
   },
 
   lecons: {
+    bases: {
+      valeurs: {
+        title: 'Quanto vale ogni pezzo',
+      },
+    },
+    mats: {
+      'mat-couloir': {
+        title: 'Il matto del corridoio',
+      },
+    },
     pieges: {
       'piege-arche-de-noe': {
         theme: 'Pezzo intrappolato',
@@ -3465,8 +3636,28 @@ export const it: Traduction = {
       },
     },
     finale: {
+      'roi-actif': {
+        title: 'Il re diventa un pezzo',
+      },
+      opposition: {
+        title: "L'opposizione",
+      },
+      'regle-du-carre': {
+        title: 'La regola del quadrato',
+      },
       'pion-passe': {
         title: 'Il pedone passato',
+      },
+    },
+    tactique: {
+      clouage: {
+        title: "L'inchiodatura",
+      },
+      decouverte: {
+        title: "L'attacco di scoperta",
+      },
+      'elimination-defenseur': {
+        title: 'Eliminare il difensore',
       },
     },
   },
